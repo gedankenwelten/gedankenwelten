@@ -67,6 +67,7 @@ Mattei ist Großnichte von Teresa Mattei (*1921–2013*), einer der jüngsten Mi
 ## Empfehlenswerte Videos & Vorträge
 
 - [Ökonomin Clara Mattei über die Geschichte von Austeritätspolitik — Jung & Naiv: Folge 822](https://www.youtube.com/watch?v=TDFzziArmEs) — Ausführliches ~3h-Interview über Austerität, Faschismus, Fabrikräte und FREE
+- [Clara Mattei Debunks 4 Myths About Capitalism | Full Lecture](https://www.youtube.com/watch?v=4C6qXS7ptdk) — Vorlesung am Tulsa Community College (veröffentlicht 18.11.2026, 50 Min.): vier Mythen über den Kapitalismus, von der Einhegung der Allmende bis zu Kaleckis Arbeitslosigkeit als Disziplin
 - [FREE YouTube-Kanal](https://www.youtube.com/@freefreeforum) — Matteis eigene Gesprächsreihe mit Ökonomen, Steueranwälten und Aktivisten
 
 ---
@@ -103,4 +104,4 @@ Mattei bezeichnet sich als *antikapitalistisch* — nicht als kommunistisch oder
 
 ## Gedankenwelten-Notes
 
-- [[Clara Mattei — Geschichte der Austeritaetspolitik]] — Jung & Naiv Folge 822: Ausführliches Interview über *The Capital Order*, Fabrikräte, Liberalismus-Faschismus-Konvergenz, FREE und partizipatives Budgetieren
+- [[Clara Mattei — Geschichte der Austeritaetspolitik]] — Jung & Naiv Folge 822: Ausführliches Interview über *The Capital Order*, Fabrikräte, Liberalismus-Faschismus-Konvergenz, FREE und partizipatives Budgetieren; seit 28.11.2026 vertieft mit der Vorlesung in Tulsa (Wood, Polanyi, Pantaleoni und De Stefani, Kalecki)

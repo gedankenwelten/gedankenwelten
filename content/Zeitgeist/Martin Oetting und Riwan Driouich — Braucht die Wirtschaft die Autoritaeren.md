@@ -279,7 +279,7 @@ Damit verschiebt sich seine Europa-These. Ein Kapitalismus ohne Wachstum *kann* 
 
 ### → [[Clara Mattei — Geschichte der Austeritaetspolitik|Clara Mattei — Geschichte der Austeritätspolitik]]
 
-Mattei liefert die Geschichte zu Driouichs Satz, dass sich ein Teil der Eliten nach rechts wendet, wenn die alte Ordnung nicht mehr hält: Montagu Norman von der Bank of England nannte Mussolini „the right man at a critical moment“, der Liberale Einaudi lobte dessen Haushaltspolitik. Ihre Trinität der Austerität, fiskalisch, industriell, monetär, mit unabhängigen Zentralbanken, deckt sich fast mit Driouichs Liste der Umleitung von Löhnen und Steuern zu den Gewinnen. Die Reibung: Mattei nennt Austerität „the necessary tool“, eine Funktion mit Absicht, und steht damit dort, wohin Oetting Driouichs „effectively“ zuspitzt.
+Mattei liefert die Geschichte zu Driouichs Satz, dass sich ein Teil der Eliten nach rechts wendet, wenn die alte Ordnung nicht mehr hält: Montagu Norman von der Bank of England nannte Mussolini „the right man at a critical moment“, der Liberale Einaudi lobte dessen Haushaltspolitik. Ihre Trinität der Austerität, fiskalisch, industriell, monetär, mit unabhängigen Zentralbanken, deckt sich fast mit Driouichs Liste der Umleitung von Löhnen und Steuern zu den Gewinnen. Die Reibung: Mattei nennt Austerität „the necessary tool“, eine Funktion des Systems (böse Absicht Einzelner weist sie als Erklärung ausdrücklich zurück), und steht damit dort, wohin Oetting Driouichs „effectively“ zuspitzt.
 
 ### → [[Isabella Weber — Antifaschistische Wirtschaftspolitik]]
 
