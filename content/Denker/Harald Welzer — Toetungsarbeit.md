@@ -307,6 +307,11 @@ Die öffentliche Seite des Gedächtnisses, dessen private Seite Welzer untersuch
 
 Babyn Jar mit allen Gliedern der Kette: das Sonderkommando, das schoss, die Wehrmacht, die absperrte, und ukrainische Hilfspolizisten, die die Menschen zur Schlucht brachten.
 
+### → [[Lucie Kluge — Goebbels Telefonistin erinnert sich#Antisemitismus ohne das Wort|Lucie Kluge — Goebbels’ Telefonistin erinnert sich]]
+
+Die Stufe vor den Enkeln: Eine Zeitzeugin hellt 1997 sich selbst auf („in der Partei, aber keine Antisemiten“), und im selben Gespräch bleiben die alten Bilder stehen.
+
+
 ---
 
 ## Weiterdenken

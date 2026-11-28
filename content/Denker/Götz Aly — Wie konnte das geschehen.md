@@ -379,6 +379,11 @@ Die andere Seite derselben Frage: was die Alliierten wussten und warum es in Gro
 
 Der Historiker Stefan Creuzberger erzählt, wie die Bundesrepublik genau das, was Aly für das erste halbe Jahr im Osten zusammenrechnet, jahrzehntelang aus der Erinnerung hielt. Die breite Öffentlichkeit erreichte es erst über die Forschung, Gorbatschow und die Wehrmachtsausstellung.
 
+### → [[Lucie Kluge — Goebbels Telefonistin erinnert sich#„Sie haben uns viel gegeben“|Lucie Kluge — Goebbels’ Telefonistin erinnert sich]]
+
+Eine frühe Anhängerin lässt im April 1945 die Pelze der Ministergattin hängen, weil man sich am Unglück anderer nicht bereichert. Neben Alys Versteigerungslisten zeigt die Szene, wie weit dieser Anstand reichte und wo er aufhörte.
+
+
 ---
 
 ## Weiterdenken

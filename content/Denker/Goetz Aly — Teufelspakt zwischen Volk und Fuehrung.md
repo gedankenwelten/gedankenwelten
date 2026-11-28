@@ -262,3 +262,8 @@ Der Teufelspakt im Kammerspiel, 1906: Aus drei Tätern wird ein Kollektiv, als d
 ### → [[Warum waehlen Menschen Autoritaere|Panorama: Warum wählen Menschen Autoritäre?]]
 
 Alys „Mit Wasser kochen“ ist dort Anker der Frage „Was lehrt Weimar?“, neben der Wirtschaftsgeschichte der NSDAP-Wahl (Austerität, Bankenkrise, Pogrom-Gedächtnis). Seine enttäuschte Aufsteiger-Generation steht zugleich in der Frage nach dem materiellen Kern.
+
+### → [[Lucie Kluge — Goebbels Telefonistin erinnert sich#Antisemitismus ohne das Wort|Lucie Kluge — Goebbels’ Telefonistin erinnert sich]]
+
+Alys „milder“ Antisemitismus aus der Nähe: Eine Parteigenossin der Kampfzeit nennt ihre Familie „keine Antisemiten“ und kann das Isidor-Lied 1997 noch singen.
+

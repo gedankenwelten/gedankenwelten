@@ -349,6 +349,11 @@ Am taz-Abend über Misiks *Erziehung zur Grausamkeit* vertritt die Reporterin An
 
 Die Anwältin zeigt, wie Täter die Schande nutzen, die sich an die Opfer heftet, und verlangt für die Täter selbst einen Ort, an dem sie zugeben können, was sie getan haben.
 
+### → [[Lucie Kluge — Goebbels Telefonistin erinnert sich#Der Herr Doktor und die Kartoffelsuppe|Lucie Kluge — Goebbels’ Telefonistin erinnert sich]]
+
+Eine Anhängerin, 1997 befragt, zieht die Hand vor Hitler zurück und bleibt Goebbels treu, weil er „uns alle beim Namen“ kannte: ein anderes Gesehenwerden, das ebenso gegen das Wissen um die Verbrechen hält.
+
+
 ---
 
 ## Weiterdenken

@@ -396,6 +396,11 @@ Ein Berater verspricht bewaffneten Beamten „federal immunity“, ein Kommandeu
 
 Weil fand den Raum für das Denken zwanzig Jahre vor Eichmann in einem kleinen Abstand zwischen Impuls und Handlung, den die Gewalt auffrisst. Arendt macht daraus eine Pflicht des Einzelnen, Weil beschreibt eine Macht, die ihn wegnimmt.
 
+### → [[Lucie Kluge — Goebbels Telefonistin erinnert sich#Der 20. Juli am Klappenschrank|Lucie Kluge — Goebbels’ Telefonistin erinnert sich]]
+
+Über ihre Leitung lief am 20. Juli das Gespräch, mit dem der Umsturz in Berlin kippte; sie tat, was eine Telefonistin tut. Ihr Dank an Goebbels im April 1945 klingt eher nach Gefolgschaft als nach Gehorsam.
+
+
 ---
 
 ## Weiterdenken

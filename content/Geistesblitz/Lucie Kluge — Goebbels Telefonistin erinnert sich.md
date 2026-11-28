@@ -254,7 +254,41 @@ Dass Menschen eine Auskunft meiden, die sie in die Pflicht nähme, lässt sich a
 
 ## Verbindungen
 
-*(folgt)*
+### → [[Götz Aly — Wie konnte das geschehen#Der Kochtopf und die Goethe-Ausgabe|Götz Aly — Wie konnte das geschehen?]]
+
+Aly erzählt, wie Hamburgerinnen und Hamburger Hausrat „aus nichtarischem Besitz“ ersteigerten; er spricht von 400.000, der Historiker Frank Bajohr zählt mindestens 100.000, so der Faktencheck der Note. Wer einmal einen Kochtopf gekauft hatte, wollte nicht, dass die Besitzer zurückkamen. Neben Kluges Mantelszene sieht man denselben Anstand an zwei Orten: wach vor Magda Goebbels’ Kleiderschrank, still vor dem, was zwölf Jahre lang aus jüdischen Wohnungen kam.
+
+### → [[Goetz Aly — Teufelspakt zwischen Volk und Fuehrung#Antisemitismus als Neidstruktur|Götz Aly — Der Teufelspakt zwischen Volk und Führung]]
+
+Aly nennt den deutschen Antisemitismus „milde“ und „osmotisch“, einen Neid, der sich als Gerechtigkeitsgefühl tarnt und den niemand beim Namen nennen muss. Kluge liefert beide Seiten: einen Goebbels, der „von Anfang an“ Antisemit war, und eine Familie, die „keine Antisemiten“ war und doch das Isidor-Lied „mit Vergnügen“ sang. Ihre späte Erklärung, er habe „die Intelligenz der Juden ausschalten“ wollen, klingt wie der Neid, von dem Aly spricht; das ist unsere Lesart, und die Zahlen Alys schränkt der Faktencheck seiner Note ein.
+
+### → [[Geistesblitz/Wolfgang Niess — Der 9. November#Wie viele machten mit?|Wolfgang Niess — Der 9. November]]
+
+In Niess’ Nachbesprechung liest Frank Bajohr aus den Stimmungsberichten, dass der Pogrom mehrheitlich abgelehnt wurde, die Gesetze gegen Juden aber auf breiten Konsens stießen; Peter Longerich hält die Berichte für ein Konstrukt der Berichterstatter. Kluge ist dieser Befund in einer Person: „sehr dagegen“ in der Pogromnacht, und im selben Interview „Hauptsache die Juden ausschalten“ als das Ziel, das sie Goebbels zuschreibt.
+
+### → [[Hannah Arendt — Die Banalität des Bösen#Gehorsam oder Gefolgschaft?|Hannah Arendt — Die Banalität des Bösen]]
+
+Am 20. Juli tat Kluge, was eine Telefonistin tut: verbinden. Arendt lässt die Entlastung durch Gehorsam nicht gelten, im Politischen sei Gehorsam ein anderes Wort für Zustimmung, und die Gefolgschaftsforschung in der Nachbesprechung jener Note findet, dass weitermacht, wer sich mit Anführer und Ziel identifiziert. Kluges Dank an der Treppe, „Herr Doktor, Sie haben uns viel gegeben“, klingt eher nach dieser Identifikation als nach einem Befehl.
+
+### → [[Stephan Marks und Aladin El-Mafaalani — Unter der Wut die Scham#Hitlers Blick|Stephan Marks und Aladin El-Mafaalani — Unter der Wut die Scham]]
+
+Marks’ Team befragte ab 1998 alte Anhängerinnen und Anhänger Hitlers; viele sagten gleich nach dem Satz über die Verbrechen: „Aber er hat mir in die Augen geschaut.“ Kluge, ein Jahr zuvor interviewt, zieht die Hand vor Hitler zurück. Ihr Gesehenwerden ist ein anderes, „der kannte uns alle beim Namen“, und auch bei ihr hält es gegen das Wissen aus Rowno. Marks’ Erklärung aus der Erziehung vor 1933 hält der Faktencheck seiner Note für nicht eindeutig belegt.
+
+### → [[Julie Pagis — Psychologie der charismatischen Kontrolle#Der Prophet als Blender Charisma und Betrug|Julie Pagis — Die Psychologie der Kontrolle]]
+
+Pagis fand die Stärke ihres „roten Propheten“ darin, dass er sich als jemand Außergewöhnliches ausgab. Kluges Goebbels gewinnt mit dem Gegenteil, dem Grünzeug am Tellerrand und dem Klavier auf dem Dampfer. Dass sie zugleich sieht, wie er die Leute „geistig verbraucht“, löst die Bindung nicht: Nähe überdauert hier den klaren Blick.
+
+### → [[Harald Welzer — Toetungsarbeit#Opa war kein Nazi — die Erfindung der Großeltern|Harald Welzer — Tötungsarbeit]]
+
+Welzers Team zeichnete von 1997 bis 2000 Familiengespräche auf und fand, dass die Enkel ihre Großeltern besser machen, als diese sich selbst beschrieben. Kluges Interview stammt aus dem Jahr, in dem die Studie begann, und zeigt die Stufe davor: Die Zeitzeugin hellt sich selbst auf („in der Partei, aber keine Antisemiten“), während die alten Bilder im selben Gespräch stehen bleiben.
+
+### → [[Irina Scherbakowa und Alice Bota — Erinnern ist Widerstand#Propaganda wirkt, wo man ihr glauben will|Irina Scherbakowa und Alice Bota — Erinnern ist Widerstand]]
+
+Die Brücke ins Heute. Propaganda wirke nur, wo man ihr glauben will, sagt Scherbakowa über Russland: Die Leute wissen, was geschieht, und wollen es nicht wissen. Den Vergleich mit dem Nationalsozialismus zieht sie selbst, für das Wegsehen, nicht für die Taten. Kluges „Wozu? Ob du das weißt?“ ist dieses Nicht-wissen-Wollen aus der Nähe.
+
+### → [[Panorama/Wie werden gewoehnliche Menschen zu Taetern#Was weiß, wer nur dabei ist?|Wie werden gewöhnliche Menschen zu Tätern? — Was weiß, wer nur dabei ist?]]
+
+Die Frage, in die die Nachbesprechung dieser Note führt: was die wussten, die nur dabei waren, und was das Wissen in ihnen auslöste.
 
 ---
 

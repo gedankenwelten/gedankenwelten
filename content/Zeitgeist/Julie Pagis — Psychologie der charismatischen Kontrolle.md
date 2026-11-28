@@ -201,3 +201,8 @@ Aly zeigt am NS-Regime, wie Gefolgschaft durch materielle und psychische Belohnu
 ### → [[Marcant und Maren — Kindheit in der Neonazi-Szene]]
 
 Auch Maren, aufgewachsen in einer Neonazi-Familie, die sie im Rückblick an eine Sekte erinnert, schützten die Bindungen nach außen, nur dass ein Kind sie nicht selbst wählen kann.
+
+### → [[Lucie Kluge — Goebbels Telefonistin erinnert sich#Der Herr Doktor und die Kartoffelsuppe|Lucie Kluge — Goebbels’ Telefonistin erinnert sich]]
+
+Charisma durch das Gewöhnliche: Der kommende Propagandaminister isst mit den Anhängern Kartoffelsuppe, und die Bindung einer jungen Frau hält bis 1997, obwohl sie sah, dass er die Leute „geistig verbraucht“.
+

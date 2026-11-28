@@ -487,6 +487,10 @@ Die Schwester-Note mit derselben Stimme: Scherbakowa allein über das Erbe des S
 
 Hier spricht der Präsident des Landes, für dessen Gerichte Memorial dokumentiert. Er nennt einen Frieden gerecht, wenn ein Weg zur Strafe sichtbar wird, „vielleicht nicht jetzt“, und begründet es von der anderen Seite her als Bota: mit der Rache der Opfer, nicht mit der Rückkehr der Täter.
 
+### → [[Lucie Kluge — Goebbels Telefonistin erinnert sich#Verschwiegen, und keine Männer|Lucie Kluge — Goebbels’ Telefonistin erinnert sich]]
+
+Das Nicht-wissen-Wollen aus der Nähe: Eine Telefonistin an der Leitung des Propagandaministers hört nach einem ertappten Versuch nicht mehr hin, „wozu? Ob du das weißt?“
+
 
 ---
 
