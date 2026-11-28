@@ -15,7 +15,7 @@ status: offen
 konfidenz: 70%
 review-takt: 30-tage
 eroeffnet: 2026-10-11
-aktualisiert: 2026-11-07
+aktualisiert: 2026-11-28
 description: "Ein Kind als Köder an der Haustür, ein Mann im Käfig, Menschen in Länder geflogen, die nicht ihre sind. Wer Menschen zum Mittel macht, erntet, was er sät, und nennt es dann Beweis."
 ---
 
@@ -402,7 +402,7 @@ José Castro Rivera (23.10.2025).
 | **Krome**, Miami | 1.102 Häftlinge bei 882 Plätzen, ein Würgegriff ohne Lebensgefahr bei einer Zellendurchsuchung (OIG-26-29). Vier Tote seit Januar 2025. |
 | **Delaney Hall**, Newark | 60 Eil-Klagen wegen verweigerter Medizin, Hungerstreik im Mai 2026. Senator Andy Kim wurde am Eingang mit Pfefferspray getroffen, der Gouverneurin der Zutritt verweigert ([The Hill](https://thehill.com/homenews/senate/5894457-andy-kim-pepper-sprayed-delaney-hall/)). |
 | **26 Federal Plaza**, New York | Richter Lewis Kaplan nannte die Haftzellen im Bürohochhaus eine „black site“ und die Bedingungen verfassungswidrig; ICE habe *„sanitized the record“* ([Urteil, 24.09.2026](https://www.nysd.uscourts.gov/sites/default/files/2026-09/Opinion%20%28Dkt%20186%29.pdf)). |
-| **Dilley**, Texas | Familienhaft mit Säuglingen ab zwei Monaten, zwei Masernfälle. Der fünfjährige **Liam Conejo Ramos** kam hierher, nachdem Beamte ihn in Minneapolis laut Schulleitung als „Köder“ an die Haustür geführt hatten; ein Richter ordnete seine Freilassung an ([MPR](https://www.mprnews.org/story/2026/01/21/ice-detains-5year-old-minnesota-boy-lawyer-says-agents-used-him-as-bait)). |
+| **Dilley**, Texas | Familienhaft mit Säuglingen ab zwei Monaten, zwei Masernfälle. Der fünfjährige **Liam Conejo Ramos** kam hierher, nachdem Beamte ihn in Minneapolis laut Schulleitung als „Köder“ an die Haustür geführt hatten; ein Richter ordnete seine Freilassung an ([MPR](https://www.mprnews.org/story/2026/01/21/ice-detains-5year-old-minnesota-boy-lawyer-says-agents-used-him-as-bait)). Weihnachten 2025: Fünf Familien schildern unter Eid einen Santa, Fotos und für die Kinder wenig oder nichts; ICE bestätigt Besuch und Fotos und bestreitet den Rest. Die Thanksgiving-Geschichte ist nicht belegt (→ Verlauf 28.11.2026). Seit November finden hier auch Anhörungen für Familien statt, die nicht in Haft sind. |
 | **Gegenbeispiel: Chantilly**, Virginia | Der Generalinspekteur fand **keine** Belege für den berichteten Wasser- und Essensentzug (OIG-26-07). Auch das gehört hierher. |
 
 ### Verschwunden
@@ -687,6 +687,58 @@ Das vollständige Dossier mit Wortlaut, Rechtsprechung und Stimmen liegt bei den
 
 ## Verlauf
 
+### 2026-11-28 — Dilley: Weihnachten unter Eid, Thanksgiving offen (Konfidenz 70 % → 70 %)
+
+**Befund:** Zu Thanksgiving ging eine Geschichte um die Welt. Ein Jahr zuvor seien Kinder im Familienlager Dilley vor
+ein gedecktes Buffet geführt worden, dann habe es geheißen, das Essen sei nur fürs Personal
+([The Bulwark, 25.11.2026](https://www.thebulwark.com/p/a-cruel-thanksgiving-for-the-kids-in-dilley-texas-ice-dhs-detention)).
+Die Geschichte hat zwei Hälften, und die Akten tragen sie verschieden weit.
+
+*Thanksgiving 2025* geht auf eine einzige Familie zurück. Ein russisches Paar mit drei Kindern, damals über 120 Tage in
+Haft, erzählte es im Februar NBC News; das Ministerium äußerte sich dazu nicht
+([NBC, 13.02.2026](https://www.nbcnews.com/news/us-news/russian-family-ice-detention-dilley-texas-nightmare-immigration-rcna258377)).
+Im März wiederholte es die Juristin Elora Mukherjee, Leiterin der Immigrants' Rights Clinic der Columbia Law School, bei
+einem Forum der Senatsdemokraten ([Aufnahme, ab 48:14](https://www.youtube.com/watch?v=2Zp4pVeF-ww&t=2894)). Mukherjee
+ist die Anwältin dieser Familie, also keine zweite Quelle. Snopes hat 54 eidesstattliche Erklärungen aus dem
+Flores-Verfahren durchgesehen, Thanksgiving kommt in keiner vor; die Geschichte bleibt dort unbewertet
+([Snopes, 27.11.2026](https://www.snopes.com/news/2026/11/27/thanksgiving-texas-ice-dinner/)). In der Einreichung vom März
+haben wir sie ebenfalls nicht gefunden.
+
+*Weihnachten 2025* steht dagegen in fünf Erklärungen verschiedener Familien, eingereicht am 20.03.2026 beim
+Bundesgericht in Los Angeles ([Flores, Dok. 1748](https://www.courtlistener.com/docket/4145012/jenny-l-flores-v-edwin-meese/?page=19#entry-1748)).
+Die Einzelheiten gehen auseinander, das Muster nicht: ein Mann im Santa-Kostüm, Fotos, und für die Kinder wenig oder
+nichts. In einer Erklärung bekommen nur die sitzenden Kinder eine Tüte Chips, nachdem das Personal die anderen
+angeschrien hat. In einer anderen stößt der Santa Kinder weg, die ihn umarmen wollen, *„a photo opportunity“*. In einer
+dritten fotografiert der Leiter die Kinder neben einem Wagen voller Süßigkeiten, dann heißt es *„These chips aren't for
+you“*, und der Wagen wird hinausgeschoben: *„They were simply used as decorations for pretty photos.“* Dieselbe
+Einreichung belegt mit mehreren Erklärungen Würmer und Schimmel im Essen. Der eigene Bericht der Regierung räumt einen
+Vorfall mit verfärbtem Gemüse und *„bugs in the food“* ein (Dok. 1749-1, S. 17).
+
+*Seit November:* Familien, die nicht in Haft sind, werden zu ihren Anhörungen nach Dilley geladen, nach den Gesprächen
+von El País rund 20 Menschen. Wer nicht erscheint, riskiert eine Abschiebungsanordnung in Abwesenheit. ICE bestätigt die
+Anhörungen im Lager ([El País, 19.11.2026](https://english.elpais.com/usa/2026-11-19/show-up-or-risk-deportation-the-dilemma-facing-dozens-of-migrant-families-summoned-to-a-texas-detention-center.html);
+[TPR, 23.11.2026](https://www.tpr.org/border-immigration/2026-11-23/immigration-court-hearings-move-to-dilley-detention-center-raising-concerns-for-san-antonio-families)).
+Die gewählte Gouverneurin Gina Hinojosa (Demokratin) will privaten Betreibern mit der Lizenzhoheit des Staates verbieten,
+Kinder festzuhalten (*„that's child abuse“*, [The Hill, 20.11.2026](https://thehill.com/homenews/6234489-hinojosa-plans-end-family-detention/)).
+Die Kläger im Flores-Verfahren haben am 20.11. einen neuen Antrag gestellt: Kinder würden nicht über ihre Rechte
+belehrt. Die Anhörung ist am 08.01.2027 ([Dok. 1848](https://youthlaw.org/wp-content/uploads/family-declarations-from-dilley_nov-20-2026-combined.pdf)).
+
+**Deutung:** Die belegte Hälfte trifft den Kern dieser Spur genauer als die virale. Eltern beschreiben unter Eid Kinder,
+die für ein Foto gebraucht und danach weggeschickt werden. Das ist, wörtlich genommen, ein Mensch als bloßes Mittel. Die
+Konfidenz bewegt sich trotzdem nicht. Gemessen wird hier die Folge, und Erklärungen unter Eid beschreiben einen Tag, nicht
+die Jahre danach. Neu ist die Richtung des Lagers: Dilley wird vom Haftort zum Gerichtsort für Familien, die bisher frei
+waren. Und erstmals kündigt ein Staat an, das Lager mit eigenem Recht zu schließen. Gelingt das, gehört es unter die
+Schwächungs-Bedingung „Kurs korrigiert“, mit dem Vorbehalt, dass es ein Staat wäre und nicht die Regierung.
+
+**Gegenbeobachtung (Pflicht):** Die Szene, die am weitesten lief, ist die am schlechtesten belegte. DHS nennt sie
+*„absolutely FALSE“*: Feiertagsessen gebe es in den Speisesälen, Feiern des Personals in Räumen ohne Zutritt für
+Inhaftierte, Süßigkeiten blieben bei den Kindern. Den Besuch des Santa samt Fotos bestätigt ICE, *„the sole
+restriction was that children could not sit on his lap“* ([Newsweek, 27.11.2026](https://www.newsweek.com/ice-denies-teasing-children-with-thanksgiving-feast-12772557)).
+CoreCivic, der Betreiber, warnt, Erklärungen aus einem Rechtsstreit seien keine festgestellten Tatsachen
+([Scripps, 25.11.2026](https://www.scrippsnews.com/investigations/ice-inc/detained-families-cast-new-scrutiny-on-ice-lockup-in-sworn-statements)).
+Das stimmt: Gesammelt haben sie die Anwälte der Kläger, geprüft hat sie bisher kein Gericht. Belege legen DHS und
+CoreCivic für ihr Dementi allerdings ebenso wenig vor (Snopes).
+
 ### 2026-11-07 — Der Architekt wird Stabschef (Konfidenz 70 % → 70 %)
 
 **Befund:** Am 6. November 2026, drei Tage nach Midterms, bei denen laut AP-Befragung rund sechs von zehn Wählern den
@@ -753,6 +805,9 @@ Gewaltunterbrecher wissenschaftlich schwach belegt.
 >   gelernt haben, und dass Verantwortung trotzdem Verantwortung bleibt. Und darum steht dort auch, dass die
 >   Achtsamkeit als Gewaltunterbrecher kaum belegt ist. Ein Blick, der höher sein will, muss auch die eigene Lieblingsidee
 >   prüfen.
+> - **28.11.2026:** Die Thanksgiving-Geschichte passte so gut zur These, dass sie zuerst geprüft werden musste. Sie
+>   hielt nicht, die weniger bekannte Weihnachtsszene schon. Snopes war schneller als wir. Wer eine Geschichte
+>   erzählt bekommt, die zur eigenen These passt, liest zuerst die Akte.
 > - **Wachpunkt:** Wenn Kriminalität und Gewalt dort, wo der Vollzug am härtesten ist, messbar sinken, gehört das hier
 >   hin, so prominent wie die Toten. Wenn sich die Kinder erholen, ebenso.
 
@@ -814,6 +869,11 @@ Der Gedanke, der aus dieser Spur wuchs. Er sucht Ricards Stein nicht beim Staat,
 - [ICE Detainee Death Reporting](https://www.ice.gov/detain/detainee-death-reporting) · [The Trace, Schussregister](https://datahub.thetrace.org/dataset/federal-immigration-agent-shootings/) · [Third Country Deportation Watch](https://www.thirdcountrydeportationwatch.org/) · [ProPublica, US-Bürger in Gewahrsam](https://projects.propublica.org/american-citizens-detained-dhs-civil-rights/)
 - [TRAC Quick Facts](https://tracreports.org/immigration/quickfacts/) · [Deportation Data Project](https://deportationdata.org/) · [Prison Policy Initiative](https://www.prisonpolicy.org/blog/2026/10/06/ice_collaboration/) · [Vera](https://www.vera.org/publications/ten-things-we-know-from-the-latest-ice-detention-data-august-2026)
 - [NYC, Erklärung von Bürgermeister Mamdani zu Marble Hill (08.10.2026)](https://www.nyc.gov/mayors-office/news/2026/10/mayor-zohran-kwame-mamdani-releases-statement-on-ice-shooting-) · [Guardian, „Abolish ICE“: Mamdani, AOC (09.10.2026)](https://www.theguardian.com/us-news/2026/oct/09/abolish-ice-mamdani-aoc-new-york-shooting) · [Latin Times, was die Bodycams zeigen und was fehlt (10.10.2026)](https://www.latintimes.com/ice-marble-hill-shooting-what-nypds-bodycam-shows-whats-still-missing-600043)
+
+**Dilley (28.11.2026)**
+- [Flores-Verfahren bei CourtListener (Dok. 1748, Erklärungen; Dok. 1749-1, Erwiderung)](https://www.courtlistener.com/docket/4145012/jenny-l-flores-v-edwin-meese/?page=19#entry-1748) · [Antrag vom 20.11.2026 mit Erklärungen (NCYL)](https://youthlaw.org/wp-content/uploads/family-declarations-from-dilley_nov-20-2026-combined.pdf)
+- [NBC, die russische Familie (13.02.2026)](https://www.nbcnews.com/news/us-news/russian-family-ice-detention-dilley-texas-nightmare-immigration-rcna258377) · [Forum der Senatsdemokraten, 17.03.2026](https://www.youtube.com/watch?v=2Zp4pVeF-ww&t=2894) · [The Bulwark (25.11.2026)](https://www.thebulwark.com/p/a-cruel-thanksgiving-for-the-kids-in-dilley-texas-ice-dhs-detention) · [Snopes (27.11.2026)](https://www.snopes.com/news/2026/11/27/thanksgiving-texas-ice-dinner/) · [Newsweek, Dementi von DHS (27.11.2026)](https://www.newsweek.com/ice-denies-teasing-children-with-thanksgiving-feast-12772557) · [Scripps (25.11.2026)](https://www.scrippsnews.com/investigations/ice-inc/detained-families-cast-new-scrutiny-on-ice-lockup-in-sworn-statements)
+- [El País, Anhörungen im Lager (19.11.2026)](https://english.elpais.com/usa/2026-11-19/show-up-or-risk-deportation-the-dilemma-facing-dozens-of-migrant-families-summoned-to-a-texas-detention-center.html) · [TPR (23.11.2026)](https://www.tpr.org/border-immigration/2026-11-23/immigration-court-hearings-move-to-dilley-detention-center-raising-concerns-for-san-antonio-families) · [The Hill, Hinojosas Lizenzplan (20.11.2026)](https://thehill.com/homenews/6234489-hinojosa-plans-end-family-detention/)
 
 **Deutschland**
 - [BR24, AfD-Fraktion will Abschiebe-Polizei nach Trumps Vorbild](https://www.br.de/nachrichten/bayern/afd-fraktion-will-abschiebe-polizei-nach-trumps-vorbild-ice,V995hdW) · [BR24, Wie Experten die AfD-Pläne sehen](https://www.br.de/nachrichten/bayern/abschiebetrupp-aehnlich-wie-ice-wie-experten-afd-plaene-sehen,V9UPrH3) · [VG Köln, 13 L 1109/25](https://www.vg-koeln.nrw.de/behoerde/presse/Pressemitteilungen/05_26022026/index.php) · [CAIN, Tote im Nordirland-Konflikt](https://cain.ulster.ac.uk/sutton/tables/Year.html)

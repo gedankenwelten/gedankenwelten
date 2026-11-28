@@ -22,6 +22,40 @@ Die Gedankenwelten (luc)
 
 *Alles fließt — auch eine Gedankenwelt. Hier sammelt sich, was zuletzt entstanden ist.*
 
+### Zeitgeist
+
+> **28.11.** — [[Zeitgeist/Franziska Davies — Der Holodomor|Franziska Davies — Der Holodomor]]
+>
+> Der Hunger von 1932/33 war nicht gegen die Ukraine geplant, aber er wurde gegen sie benutzt. Die Historikerin Franziska Davies erzählt, wie Stalin einer Nation das Rückgrat brechen wollte und warum so lange kaum jemand davon sprach.
+
+> **25.11.** — [[Zeitgeist/Thomas Biebricher — Die Krise der Konservativen|Thomas Biebricher — Die Krise der Konservativen]]
+>
+> Konservativ heißt bewahren. Thomas Biebricher fragt, warum ausgerechnet Konservative das disruptivste Wirtschaftssystem verteidigen, und zieht die Grenze nach rechts dort, wo jemand das Haus einreißen will.
+
+> **25.11.** — [[Zeitgeist/ZDF — Weil du mir gehoerst|ZDF — Weil du mir gehörst]]
+>
+> 104 Frauen wurden 2024 in Deutschland von ihrem Partner oder Ex-Partner getötet. Eine ZDF-Recherche liest ihre Akten und findet Taten, die sich ankündigen, und einen Staat, der zu spät hinsieht.
+
+> **25.11.** — [[Zeitgeist/Michael Liebreich — Warum saubere Energie nicht aufzuhalten ist|Michael Liebreich — Warum saubere Energie nicht aufzuhalten ist]]
+>
+> Die Energiewende sei gescheitert, heißt es. Michael Liebreich hält dagegen: Sie gelingt, nur sieht sie anders aus, als man dachte. Ein Modell aus vier Zeilen zeigt, wie die Fossilen verdrängt werden, ohne Verbot.
+
+> **25.11.** — [[Zeitgeist/Anita Engels — Klimawende und kollektives Handeln|Anita Engels — Klimawende und kollektives Handeln]]
+>
+> Die Wissenschaft hat das Problem längst beschrieben, und es hat wenig geändert. Die Soziologin Anita Engels erklärt, warum die Klimawende stockt, und macht aus jedem Grund einen Ansatzpunkt.
+
+> → *21 weitere in* [[Zeitgeist]]
+
+### Spuren
+
+> **28.11.** — [[Spuren/ICE-ist-die-Wuerde-des-Menschen-antastbar|ICE — ist die Würde des Menschen antastbar?]]
+>
+> Ein Kind als Köder an der Haustür, ein Mann im Käfig, Menschen in Länder geflogen, die nicht ihre sind. Wer Menschen zum Mittel macht, erntet, was er sät, und nennt es dann Beweis.
+
+> **21.11.** — [[Spuren/Gen-Z-regelt-und-was-danach-geregelt-wird|Gen Z regelt — und was danach geregelt wird]]
+>
+> Nach den Gen-Z-Protesten brannten Barrikaden, und wer die Täter waren, war schnell gesagt. Diese Spur stellt keine These auf. Sie wartet ab, was die Ermittlungen zeigen, und zählt, ob über die Forderungen noch gesprochen wird.
+
 ### Denker
 
 > **26.11.** — [[Denker/Hanno Sauer — Klasse|Hanno Sauer — Klasse]]
@@ -43,8 +77,6 @@ Die Gedankenwelten (luc)
 > **21.11.** — [[Denker/Aladin El-Mafaalani — Misstrauensgemeinschaften und was die AfD wirklich stoppt (taz FUTURZWEI-Talk)|Aladin El-Mafaalani — Misstrauensgemeinschaften und was die AfD wirklich stoppt]]
 >
 > In zwanzig Jahren haben sich die Einstellungen kaum bewegt, neu ist, dass Misstrauische einander finden. Entzaubern lasse sich das nicht, meint Aladin El-Mafaalani; Wahlen zeigen Ausnahmen.
-
-> → *3 weitere in* [[Denker]]
 
 ### Panorama
 
@@ -69,30 +101,6 @@ Die Gedankenwelten (luc)
 > Was wie viele nationale Bewegungen aussieht, teilt Netzwerke, Geldgeber und Erzählungen. Das Panorama kartiert die globale Rechte von CPAC und Atlas bis Palantir, was ihr entgegensteht und was bleibt, wenn sie abgewählt wird.
 
 > → *20 weitere in* [[Panorama]]
-
-### Zeitgeist
-
-> **25.11.** — [[Zeitgeist/Thomas Biebricher — Die Krise der Konservativen|Thomas Biebricher — Die Krise der Konservativen]]
->
-> Konservativ heißt bewahren. Thomas Biebricher fragt, warum ausgerechnet Konservative das disruptivste Wirtschaftssystem verteidigen, und zieht die Grenze nach rechts dort, wo jemand das Haus einreißen will.
-
-> **25.11.** — [[Zeitgeist/ZDF — Weil du mir gehoerst|ZDF — Weil du mir gehörst]]
->
-> 104 Frauen wurden 2024 in Deutschland von ihrem Partner oder Ex-Partner getötet. Eine ZDF-Recherche liest ihre Akten und findet Taten, die sich ankündigen, und einen Staat, der zu spät hinsieht.
-
-> **25.11.** — [[Zeitgeist/Michael Liebreich — Warum saubere Energie nicht aufzuhalten ist|Michael Liebreich — Warum saubere Energie nicht aufzuhalten ist]]
->
-> Die Energiewende sei gescheitert, heißt es. Michael Liebreich hält dagegen: Sie gelingt, nur sieht sie anders aus, als man dachte. Ein Modell aus vier Zeilen zeigt, wie die Fossilen verdrängt werden, ohne Verbot.
-
-> **25.11.** — [[Zeitgeist/Anita Engels — Klimawende und kollektives Handeln|Anita Engels — Klimawende und kollektives Handeln]]
->
-> Die Wissenschaft hat das Problem längst beschrieben, und es hat wenig geändert. Die Soziologin Anita Engels erklärt, warum die Klimawende stockt, und macht aus jedem Grund einen Ansatzpunkt.
-
-> **25.11.** — [[Zeitgeist/Miriam Rehm — Was der Staat ueber Reiche nicht wissen will|Miriam Rehm — Was der Staat über Reiche nicht wissen will]]
->
-> Über die Armen weiß der Staat fast alles, über die Reichsten fast nichts. Die Ökonomin Miriam Rehm erklärt, wie man Vermögen misst, das niemand meldet, und warum sie die Lücke nicht für Zufall hält.
-
-> → *29 weitere in* [[Zeitgeist]]
 
 ### GoodNews
 
@@ -123,16 +131,6 @@ Die Gedankenwelten (luc)
 > Zellen, die nicht mehr teilen wollen, eine Schweineniere für 130 Tage, Eizellen aus der Haut eines toten Nashorns: Die Zellforschung lernt eingreifen. Wie weit wollen wir gehen?
 
 > → *3 weitere in* [[Geistesblitz]]
-
-### Spuren
-
-> **21.11.** — [[Spuren/Gen-Z-regelt-und-was-danach-geregelt-wird|Gen Z regelt — und was danach geregelt wird]]
->
-> Nach den Gen-Z-Protesten brannten Barrikaden, und wer die Täter waren, war schnell gesagt. Diese Spur stellt keine These auf. Sie wartet ab, was die Ermittlungen zeigen, und zählt, ob über die Forderungen noch gesprochen wird.
-
-> **20.11.** — [[Spuren/Ueber-sie-ohne-sie-wer-entscheidet-ueber-die-Kleinen|Über sie, ohne sie — wer entscheidet über die Kleinen?]]
->
-> 1938 hieß es in Prag „über uns ohne uns“. Diese Spur prüft an den Verhandlungen über die Ukraine, Venezuela und Taiwan, ob die Großen wieder den Rahmen ziehen, bevor die Betroffenen am Tisch sitzen.
 
 ### Kultur
 
