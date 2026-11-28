@@ -31,6 +31,14 @@ Drei, vier Sätze: was, woher, wozu.
 Die erste Note ist die große. Die Bestands-Notes werden über die Karte nach vorn geholt, nicht über ein
 hochgesetztes `aktualisiert:`.
 
+## 2026-11-28 · Holodomor-Gedenktag
+
+Am vierten Samstag im November, um 16 Uhr, steht die Ukraine still und stellt Kerzen ins Fenster. Sie gedenkt der Millionen Menschen, die 1932/33 verhungerten, in einem Hunger, den die sowjetische Führung unter Stalin herbeigeführt hatte. *Holodomor* heißt Tötung durch Hunger. Präsident Leonid Kutschma führte den Gedenktag 1998 per Dekret ein, Kanada begeht ihn seit 2008. Im Westen kannten ihn lange nur wenige; 2022 nannte der Bundestag den Holodomor ein Menschheitsverbrechen und teilte die Einordnung als Völkermord. Die Notes fragen, wessen Tote ein Land erinnert und warum diese so lange fehlten.
+
+- [[Irina Scherbakowa — Der lange Schatten des Stalinismus]] — der Terror und der Hunger, mit dem, was die Forschung über die Zahl der Toten weiß
+- [[Stefan Creuzberger — Geschichtspolitik Deutschland und Russland]] — warum die Bundesrepublik die Toten im Osten so lange kaum sah
+- [[Irina Scherbakowa und Alice Bota — Erinnern ist Widerstand]] — wie Russland die Erinnerung besetzt und was Memorial dagegenhält
+
 ## 2026-11-25 · Internationaler Tag zur Beseitigung von Gewalt gegen Frauen
 
 Am 25. November 1960 ließ der dominikanische Diktator Rafael Trujillo drei Schwestern ermorden: Patria, Minerva und María Teresa Mirabal, im Widerstand *Las Mariposas* genannt, die Schmetterlinge. 1981 erklärten Feministinnen aus Lateinamerika und der Karibik ihren Todestag zum Gedenktag, 1999 übernahmen ihn die Vereinten Nationen. Er eröffnet sechzehn Tage, die am 10. Dezember enden, dem Tag der Menschenrechte. Diese Tage verbinden die Gewalt in der eigenen Wohnung mit der Frage nach den Menschenrechten. Zwei neue Notes lesen beide Seiten: die Akten von 104 getöteten Frauen und die Sicht einer Anwältin, die seit fast dreißig Jahren Betroffene vertritt.
