@@ -6379,3 +6379,12 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Vita** | [[DenkerVita/Franziska Davies]] |
 | **Gedenktag** | [Dekret Nr. 1310/98](https://www.president.gov.ua/documents/131098-5115) · [Bundestag, Drucksache 20/4681](https://dserver.bundestag.de/btd/20/046/2004681.pdf) |
 | **Transkripte** | `Gedankenwelten/Transkripte/Davies_Ukraine_Nation_Transkript.txt` · `Gedankenwelten/Transkripte/Davies_Holodomor_Transkript.txt` (YouTube-Untertitel, je 100 % Abdeckung) |
+
+## Lucie Kluge — Goebbels’ Telefonistin erinnert sich (Interview 1997)
+
+| | |
+|---|---|
+| **Video** | [Goebbels’ Telefonistin erinnert sich: Der 20. Juli 1944 und Hitlers letzte Tage — Lucie Kluge (1997)](https://www.youtube.com/watch?v=9vqT1UXw-jE) (Xerxes – It’s All About History, Reihe „Ungehörte Zeitzeugen“, 25.11.2026; aufgezeichnet 23.04.1997 in Hamburg) |
+| **Notiz** | [[Lucie Kluge — Goebbels Telefonistin erinnert sich]] |
+| **Vita** | [[DenkerVita/Lucie Kluge]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Kluge_Goebbels_Telefonistin_Transkript.txt` |

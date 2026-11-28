@@ -46,6 +46,54 @@ Die Gedankenwelten (luc)
 
 > → *23 weitere in* [[Zeitgeist]]
 
+### Geistesblitz
+
+> **28.11.** — [[Geistesblitz/Lucie Kluge — Goebbels Telefonistin erinnert sich|Lucie Kluge — Goebbels’ Telefonistin erinnert sich]]
+>
+> Eine frühe Anhängerin, später Telefonistin im Haus Goebbels, erzählt 1997 vom Kartoffelsuppen-Doktor, vom 20. Juli am Klappenschrank und von dem, was sie nicht hören wollte.
+
+> **24.11.** — [[Geistesblitz/Jacob Beautemps — Made in Germany Awards 2026 Verleihung|Made in Germany Awards 2026 — Die Verleihung: wohin das Geld geht]]
+>
+> Das Publikum wählte fünf Sieger, die Agentur für Sprunginnovationen drei Projekte für ihr Geld, und nur eines stand auf beiden Listen. Ein Abend gegen die schlechte Laune, und was er über Wagnis verrät.
+
+> **23.11.** — [[Geistesblitz/ARTE — Unsere Zellen 1, Henrietta Lacks und das Feuer des Lebens|ARTE — Unsere Zellen 1: Henrietta Lacks und das Feuer des Lebens]]
+>
+> Die Zellen einer Frau, die 1951 starb, teilen sich bis heute in Laboren der ganzen Welt. Gefragt hat sie niemand. Eine Reise in die Zelle, die bei dieser Schuld beginnt.
+
+> **23.11.** — [[Geistesblitz/Peter Schoenswetter — Wie in den Alpen neue Arten entstehen|Peter Schönswetter — Wie in den Alpen neue Arten entstehen]]
+>
+> Eine Art kann in einer Generation entstehen und an einem Waldrand wieder verschwinden: Der Botaniker Peter Schönswetter liest die Alpenflora als laufendes Experiment der Evolution.
+
+> **23.11.** — [[Geistesblitz/Oliver Trapp — Chemische Wege zum Ursprung des Lebens|Oliver Trapp — Chemische Wege zum Ursprung des Lebens]]
+>
+> Gab es schon Auslese, bevor es Leben gab? Der Chemiker Oliver Trapp sucht Moleküle, die sich selbst verändern, und mit ihnen die Evolution eine Stufe früher, als man sie vermutet.
+
+> → *4 weitere in* [[Geistesblitz]]
+
+### Panorama
+
+> **28.11.** — [[Panorama/Wie werden gewoehnliche Menschen zu Taetern|Wie werden gewöhnliche Menschen zu Tätern?]]
+>
+> Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
+
+> **26.11.** — [[Panorama/Wie viel Ueberwachung vertraegt die Freiheit|Wie viel Überwachung verträgt die Freiheit?]]
+>
+> Orwells Teleschirm brauchte einen Beobachter. Die Überwachung von heute braucht nur ein Archiv, das alles verknüpft. Vier offene Fragen: ob sie wirkt, was sie mit Menschen macht, wo sie kippt, und ob ein anderer Anbieter etwas ändert.
+
+> **26.11.** — [[Panorama/Wie viel Reichtum vertraegt eine Demokratie|Wie viel Reichtum verträgt eine Demokratie?]]
+>
+> Was bewirkt eine Vermögensteuer, was darf man erben, braucht Reichtum eine Grenze, wem gehört was, wem gehören die Emissionen, und ist Neid ein Argument? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
+
+> **26.11.** — [[Panorama/Forschung|Forschung]]
+>
+> Wofür ist das Labor verantwortlich, wer bezahlt es, wie weit darf man ihm glauben, und was ändert die Maschine daran? Fünf offene Fragen an die Forschung und die Stimmen, die sich an ihnen reiben.
+
+> **26.11.** — [[Panorama/Geopolitik|Geopolitik]]
+>
+> „Die Starken tun, was sie können, die Schwachen erleiden, was sie müssen“ — ein Satz von 416 v. Chr., der bis heute wie ein Naturgesetz klingt. Fünf offene Fragen dazu, ob er eins ist.
+
+> → *21 weitere in* [[Panorama]]
+
 ### Spuren
 
 > **28.11.** — [[Spuren/ICE-ist-die-Wuerde-des-Menschen-antastbar|ICE — ist die Würde des Menschen antastbar?]]
@@ -82,59 +130,11 @@ Die Gedankenwelten (luc)
 >
 > In zwanzig Jahren haben sich die Einstellungen kaum bewegt, neu ist, dass Misstrauische einander finden. Entzaubern lasse sich das nicht, meint Aladin El-Mafaalani; Wahlen zeigen Ausnahmen.
 
-### Panorama
-
-> **26.11.** — [[Panorama/Wie viel Ueberwachung vertraegt die Freiheit|Wie viel Überwachung verträgt die Freiheit?]]
->
-> Orwells Teleschirm brauchte einen Beobachter. Die Überwachung von heute braucht nur ein Archiv, das alles verknüpft. Vier offene Fragen: ob sie wirkt, was sie mit Menschen macht, wo sie kippt, und ob ein anderer Anbieter etwas ändert.
-
-> **26.11.** — [[Panorama/Wie viel Reichtum vertraegt eine Demokratie|Wie viel Reichtum verträgt eine Demokratie?]]
->
-> Was bewirkt eine Vermögensteuer, was darf man erben, braucht Reichtum eine Grenze, wem gehört was, wem gehören die Emissionen, und ist Neid ein Argument? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
-
-> **26.11.** — [[Panorama/Forschung|Forschung]]
->
-> Wofür ist das Labor verantwortlich, wer bezahlt es, wie weit darf man ihm glauben, und was ändert die Maschine daran? Fünf offene Fragen an die Forschung und die Stimmen, die sich an ihnen reiben.
-
-> **26.11.** — [[Panorama/Geopolitik|Geopolitik]]
->
-> „Die Starken tun, was sie können, die Schwachen erleiden, was sie müssen“ — ein Satz von 416 v. Chr., der bis heute wie ein Naturgesetz klingt. Fünf offene Fragen dazu, ob er eins ist.
-
-> **26.11.** — [[Panorama/Autoritaerer Internationalismus|Autoritärer Internationalismus — Die globale Rechte]]
->
-> Was wie viele nationale Bewegungen aussieht, teilt Netzwerke, Geldgeber und Erzählungen. Das Panorama kartiert die globale Rechte von CPAC und Atlas bis Palantir, was ihr entgegensteht und was bleibt, wenn sie abgewählt wird.
-
-> → *20 weitere in* [[Panorama]]
-
 ### GoodNews
 
 > **25.11.** — [[GoodNews/Good News - Wenn du glaubst die Welt geht unter|Good News — Wenn du glaubst, die Welt geht unter]]
 >
 > Ein Kanal für gute Nachrichten fragt, warum sich alles wie Untergang anfühlt. Die Antwort liegt im eigenen Kopf, im Geschäft der Nachrichten und in der Menge, die uns täglich erreicht.
-
-### Geistesblitz
-
-> **24.11.** — [[Geistesblitz/Jacob Beautemps — Made in Germany Awards 2026 Verleihung|Made in Germany Awards 2026 — Die Verleihung: wohin das Geld geht]]
->
-> Das Publikum wählte fünf Sieger, die Agentur für Sprunginnovationen drei Projekte für ihr Geld, und nur eines stand auf beiden Listen. Ein Abend gegen die schlechte Laune, und was er über Wagnis verrät.
-
-> **23.11.** — [[Geistesblitz/ARTE — Unsere Zellen 1, Henrietta Lacks und das Feuer des Lebens|ARTE — Unsere Zellen 1: Henrietta Lacks und das Feuer des Lebens]]
->
-> Die Zellen einer Frau, die 1951 starb, teilen sich bis heute in Laboren der ganzen Welt. Gefragt hat sie niemand. Eine Reise in die Zelle, die bei dieser Schuld beginnt.
-
-> **23.11.** — [[Geistesblitz/Peter Schoenswetter — Wie in den Alpen neue Arten entstehen|Peter Schönswetter — Wie in den Alpen neue Arten entstehen]]
->
-> Eine Art kann in einer Generation entstehen und an einem Waldrand wieder verschwinden: Der Botaniker Peter Schönswetter liest die Alpenflora als laufendes Experiment der Evolution.
-
-> **23.11.** — [[Geistesblitz/Oliver Trapp — Chemische Wege zum Ursprung des Lebens|Oliver Trapp — Chemische Wege zum Ursprung des Lebens]]
->
-> Gab es schon Auslese, bevor es Leben gab? Der Chemiker Oliver Trapp sucht Moleküle, die sich selbst verändern, und mit ihnen die Evolution eine Stufe früher, als man sie vermutet.
-
-> **23.11.** — [[Geistesblitz/ARTE — Unsere Zellen 2, Altern, Schweineniere und die letzten Nashoerner|ARTE — Unsere Zellen 2: Altern, Schweineniere und die letzten Nashörner]]
->
-> Zellen, die nicht mehr teilen wollen, eine Schweineniere für 130 Tage, Eizellen aus der Haut eines toten Nashorns: Die Zellforschung lernt eingreifen. Wie weit wollen wir gehen?
-
-> → *3 weitere in* [[Geistesblitz]]
 
 ### Kultur
 

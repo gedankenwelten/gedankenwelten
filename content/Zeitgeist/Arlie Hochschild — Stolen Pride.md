@@ -82,7 +82,7 @@ Dasselbe hörte sie von Evangelikalen-Führern: „Wir benutzen ihn nur für uns
 
 ### Der Scham-Schild: Trumps Anti-Beschämungs-Ritual in vier Momenten
 
-[▶ 20:03] — Das Herzstück des Gesprächs. Hochschild entwickelte ihre These nicht *über* die Menschen in Pikeville, sondern *mit* ihnen — sie nennt ihre Gesprächspartner „co-theorists". Trumps Ritual läuft in vier Momenten ab:
+[▶ 20:03] — Das Herzstück des Gesprächs. Hochschild entwickelte ihre These nicht *über* die Menschen in Pikeville, sondern *mit* ihnen — sie nennt zwei von ihnen, Roger Ford und den Bürgermeister Andrew Scott, „co-theorists". Trumps Ritual läuft in vier Momenten ab:
 
 1. **Transgression** — Trump sagt etwas Unsagbares („Immigranten sind Vergewaltiger und Diebe").
 2. **Beschämung** — Die Kommentatoren-Klasse beschämt ihn: Das kann ein Präsident nicht sagen. Macy's nimmt seine Hemden aus dem Sortiment.

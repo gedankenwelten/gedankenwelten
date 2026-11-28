@@ -492,6 +492,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Stefan Kolev|Stefan Kolev]]** — Ökonom und Ideenhistoriker des Ordoliberalismus (*1981 in Sofia), Professor in Zwickau, Leiter des Ludwig-Erhard-Forums, seit 2025 im Beraterkreis von Ministerin Reiche; *Wohlstand für Junge* (2026): Preis-Leistungs-Verhältnis des Staates, Auswanderung und innere Emigration der Jungen
 
+**[[DenkerVita/Lucie Kluge|Lucie Kluge]]** — Zeitzeugin aus dem Umfeld von Goebbels, nach eigener Darstellung frühe Berliner NSDAP-Anhängerin und ab 1943 Telefonistin in seinem Haushalt, am 20. Juli 1944 am Apparat
+
 ## L
 
 **[[DenkerVita/Henrietta Lacks|Henrietta Lacks]]** — Patientin und Mutter aus Baltimore (1920–1951), aus deren Krebszellen ohne ihr Wissen die HeLa-Zelllinie wuchs; ihre Geschichte steht für Einwilligung, Rassismus in der Medizin und die Frage, wem der Körper gehört

@@ -164,6 +164,13 @@ Kompakte Stichpunkte, **max. 300 Wörter**:
 >   („Gefährlichkeits-Scores“, ein Zitat, das es nicht gibt), Jakob (Desinformation als „Kernfeld“), Schaupp
 >   („Klassenkollaboration der Gewerkschaften“), Redecker („nicht Rassenideologie“, ihre Note sagt das
 >   Gegenteil). Andreas: „kannst gerne machen“.
+> - **Beim Verdichten weder Motiv noch Zeit verschieben** (seit 28.11.2026). Wer einen Mechanismus beschreibt,
+>   wird in der Kernthese nicht zum Vertreter einer Absicht: Aus „Funktion des Systems“ wird nicht „bewusstes
+>   Werkzeug“. Und wer sagt, eine Lehre sei nach 1918 *eingesetzt* worden, hat nicht gesagt, sie sei damals
+>   *erfunden* worden. Anlass: Die Mattei-Vita (April 2026) machte aus ihrer Systemanalyse eine Absichtsthese,
+>   obwohl sie böse Absicht als Erklärung ausdrücklich ablehnt (Jung & Naiv 822, ▶ 165:21), und ließ Ökonomen
+>   die Grenznutzenlehre nach 1918 „erfinden“, die aus den 1870ern stammt. Der Fehler wanderte in drei weitere
+>   Dateien.
 > - **Steigerungen nur mit Quelle, die genau diesen Grad trägt** (seit 29.10.2026): „der genaueste“, „als
 >   Einziger“, „vollständig offengelegt“, „bundesweit bekannt“, „gilt als die Stimme“. Sonst eine Stufe tiefer
 >   („einer der wenigen“, „auf Nachfrage“) oder mit Namen der Quelle („der Forward nannte ihn …“). Herkunft
