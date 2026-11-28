@@ -80,7 +80,10 @@ Die Kritik von 2004 galt weniger ihr als dem Umgang mit ihr: Köhler warf der AR
 
 ## Verbindungen zu anderen Denkern
 
-*(wird von Montaigne befüllt)*
+- [[DenkerVita/Götz Aly|Götz Aly]] — Aly erklärt das Mitmachen aus Gefälligkeiten, Neid und Mitwissen; Kluges Zeugnis zeigt diese Verstrickung von innen, an einer Frau, die die Pelze hängen ließ und dem Minister dankte.
+- [[DenkerVita/Stephan Marks|Stephan Marks]] — Er befragte ab 1998 Menschen aus Kluges Generation, die Hitler gefolgt waren, und fand das Erlebnis, gesehen zu werden; bei Kluge heißt es „der kannte uns alle beim Namen“.
+- [[DenkerVita/Harald Welzer|Harald Welzer]] — Für ihn ist Erinnerung ein Gespräch, in dem sich Gesehenes, Gelesenes und Erzähltes mischen; Kluge sagt selbst, manches habe sie „im Fernsehen“ gehört.
+- [[DenkerVita/Julie Pagis|Julie Pagis]] — Pagis versteht Charisma als Beziehung, nicht als Eigenschaft; Kluges Bindung an den „Herrn Doktor“ entstand am Suppentopf und hielt bis 1997.
 
 ## Gedankenwelten-Notes
 

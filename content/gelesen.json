@@ -14,13 +14,13 @@
    "aufrufe": 63
   },
   {
-   "pfad": "/DenkerVita/Hans-Maggi",
+   "pfad": "/DenkerVita/Mark-Reicher",
    "leser": 55,
-   "aufrufe": 60
+   "aufrufe": 61
   },
   {
-   "pfad": "/DenkerVita/Mark-Reicher",
-   "leser": 54,
+   "pfad": "/DenkerVita/Hans-Maggi",
+   "leser": 55,
    "aufrufe": 60
   },
   {
@@ -310,8 +310,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 20,
-     "aufrufe": 24
+     "leser": 21,
+     "aufrufe": 25
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
@@ -624,13 +624,13 @@
      "aufrufe": 63
     },
     {
-     "pfad": "/DenkerVita/Hans-Maggi",
+     "pfad": "/DenkerVita/Mark-Reicher",
      "leser": 55,
-     "aufrufe": 60
+     "aufrufe": 61
     },
     {
-     "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 54,
+     "pfad": "/DenkerVita/Hans-Maggi",
+     "leser": 55,
      "aufrufe": 60
     },
     {
@@ -930,8 +930,8 @@
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 149,
-     "aufrufe": 161
+     "leser": 150,
+     "aufrufe": 162
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
@@ -1235,8 +1235,8 @@
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 149,
-     "aufrufe": 161
+     "leser": 150,
+     "aufrufe": 162
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
@@ -1535,8 +1535,8 @@
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 44,
-     "aufrufe": 44
+     "leser": 45,
+     "aufrufe": 45
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",

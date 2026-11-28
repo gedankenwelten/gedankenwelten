@@ -392,6 +392,11 @@ Am selben 9. November eröffnet: Die Spur fragt, ob Gewalt aus Überzeugung heut
 ### → [[Geistesblitz/Hedwig Richter — Petitionen statt Barrikaden|Hedwig Richter — Petitionen statt Barrikaden]]
 Die Gegenstimme zu Niess' 1918, eine Tagesnote zum 12. November. Die Historikerin Hedwig Richter nennt das Frauenwahlrecht weniger ein Geschenk der Revolution als die Frucht von Petitionen, Vereinen und Wahlreformen um 1900, und sie verweist auf Länder wie Neuseeland, wo es Jahrzehnte vor dem Krieg kam. Niess' drei Tage sind bei ihr der Augenblick, in dem eine lange Vorarbeit ankam. Die Note schließt, dass es vermutlich beides brauchte, den langen Atem der Petitionen und den Moment, in dem die alte Ordnung keinen Einspruch mehr erheben konnte.
 
+### → [[Geistesblitz/Lucie Kluge — Goebbels Telefonistin erinnert sich#Antisemitismus ohne das Wort|Lucie Kluge — Goebbels’ Telefonistin erinnert sich]]
+
+Bajohrs Befund in einer Person: Kluge war gegen den Pogrom, „sehr dagegen“, und nennt im selben Interview als Goebbels’ Ziel, die Juden aus Ämtern und Banken „auszuschalten“.
+
+
 ---
 
 ## Weiterdenken
