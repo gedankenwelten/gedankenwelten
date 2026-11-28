@@ -6,7 +6,7 @@
   {
    "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
    "leser": 98,
-   "aufrufe": 117
+   "aufrufe": 116
   },
   {
    "pfad": "/DenkerVita/Manuel-Koschi-Politik",
@@ -274,11 +274,6 @@
    "aufrufe": 5
   },
   {
-   "pfad": "/Denker/Carel-van-Schaik-und-Kai-Michel-Die-drei-Naturen-des-Menschen",
-   "leser": 4,
-   "aufrufe": 4
-  },
-  {
    "pfad": "/Denker/Edgar-Morin-Das-komplexe-Denken",
    "leser": 4,
    "aufrufe": 4
@@ -302,6 +297,11 @@
    "pfad": "/DenkerVita/Petra-Gehring",
    "leser": 4,
    "aufrufe": 4
+  },
+  {
+   "pfad": "/DenkerVita/Ronnie-Vuine",
+   "leser": 4,
+   "aufrufe": 4
   }
  ],
  "zeitraeume": {
@@ -321,12 +321,7 @@
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
      "leser": 15,
-     "aufrufe": 16
-    },
-    {
-     "pfad": "/DenkerVita/Byung-Chul-Han",
-     "leser": 9,
-     "aufrufe": 11
+     "aufrufe": 15
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -336,6 +331,11 @@
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
      "leser": 9,
+     "aufrufe": 9
+    },
+    {
+     "pfad": "/DenkerVita/Byung-Chul-Han",
+     "leser": 8,
      "aufrufe": 9
     },
     {
@@ -616,7 +616,7 @@
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
      "leser": 98,
-     "aufrufe": 117
+     "aufrufe": 116
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
@@ -884,11 +884,6 @@
      "aufrufe": 5
     },
     {
-     "pfad": "/Denker/Carel-van-Schaik-und-Kai-Michel-Die-drei-Naturen-des-Menschen",
-     "leser": 4,
-     "aufrufe": 4
-    },
-    {
      "pfad": "/Denker/Edgar-Morin-Das-komplexe-Denken",
      "leser": 4,
      "aufrufe": 4
@@ -912,6 +907,11 @@
      "pfad": "/DenkerVita/Petra-Gehring",
      "leser": 4,
      "aufrufe": 4
+    },
+    {
+     "pfad": "/DenkerVita/Ronnie-Vuine",
+     "leser": 4,
+     "aufrufe": 4
     }
    ]
   },
@@ -921,7 +921,7 @@
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
      "leser": 1035,
-     "aufrufe": 1247
+     "aufrufe": 1246
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1226,7 +1226,7 @@
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
      "leser": 1035,
-     "aufrufe": 1247
+     "aufrufe": 1246
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",

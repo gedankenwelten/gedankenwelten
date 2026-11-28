@@ -2,8 +2,8 @@
 title: "Wie werden gewöhnliche Menschen zu Tätern?"
 date: 2026-10-10
 erstellt: 2026-10-10
-aktualisiert: 2026-11-13
-description: "Gedankenlos, überzeugt oder nur dabei: Vier offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden und was manche von ihnen davon abhielt."
+aktualisiert: 2026-11-28
+description: "Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren."
 raetsel: "Einer reicht das Blatt weiter. Einer behält die Hände leer."
 panorama-art: wachsend
 tags:
@@ -29,7 +29,7 @@ tags:
 </details>
 
 > [!abstract] Worum es geht
-> Die Täter des Holocaust waren in ihrer großen Mehrheit keine Ungeheuer, sondern Polizisten, Beamte, Nachbarn und Familienväter. Seit Hannah Arendt 1963 von der Banalität des Bösen sprach, streiten Philosophie, Geschichte und Psychologie darüber, was sie dazu gemacht hat: fehlendes Urteil, Überzeugung, Gruppendruck, Vorteil oder ein Apparat, in dem keiner mehr zuständig ist. Dieses Panorama stellt drei Fragen, an denen sich die Stimmen der Gedankenwelten reiben — ob die Täter gedankenlos oder überzeugt waren, was sie mitmachen ließ, und was die wenigen abhielt, die nicht mitmachten. Zu jeder Frage der Stand der Forschung, wo es einen gibt.
+> Die Täter des Holocaust waren in ihrer großen Mehrheit keine Ungeheuer, sondern Polizisten, Beamte, Nachbarn und Familienväter. Seit Hannah Arendt 1963 von der Banalität des Bösen sprach, streiten Philosophie, Geschichte und Psychologie darüber, was sie dazu gemacht hat: fehlendes Urteil, Überzeugung, Gruppendruck, Vorteil oder ein Apparat, in dem keiner mehr zuständig ist. Dieses Panorama stellt fünf Fragen, an denen sich die Stimmen der Gedankenwelten reiben — ob die Täter gedankenlos oder überzeugt waren, was sie mitmachen ließ, was die wenigen abhielt, die nicht mitmachten, ob man zum Täter gemacht wird, und was die wussten, die nur dabei waren. Zu jeder Frage der Stand der Forschung, wo es einen gibt.
 
 > [!info] Ein wachsendes Panorama
 > Die meisten Panoramen sind Momentaufnahmen. Dieses wächst: Wenn eine Note in ihrer *Nachbesprechung* eine dieser Fragen vertieft, kommt ihre Stimme hierher, und was sie an Forschung mitbringt, auch. Die erste war [[Hannah Arendt — Die Banalität des Bösen|Hannah Arendt — Die Banalität des Bösen]] im Oktober 2026. Den Forschungsstand zu den Rettern und Verweigerern haben wir kurz darauf selbst nachgetragen. Unten steht, welche Notes seither dazukamen.
@@ -188,6 +188,43 @@ Auch die Gegenwart kann wecken, was in der Kindheit angelegt ist. Wo Bedrohung o
 
 ---
 
+## Was weiß, wer nur dabei ist?
+
+Zwischen dem Täter und dem Zuschauer steht der Mitwisser: die Telefonistin, die Nachbarin, der Soldat auf Heimaturlaub. Dass es Wissen gab, ist nicht mehr umstritten; offen ist, wie viel, bei wem und was es auslöste. Besatzungsbeamte und Soldaten wussten vom Mord an den sowjetischen Juden, und mit den Heimaturlauben kam es in die Familien, so fasst der Historiker Michael Wildt den Stand zusammen ([Wildt 2008](https://hsozkult.geschichte.hu-berlin.de/rezensionen/2008-1-200.pdf), Sammelbesprechung). Eine Befragung in vier deutschen Städten, sechzig Jahre danach, fand je nach Stadt 27 bis 29 Prozent, die vor Kriegsende davon erfahren hatten, und weitere 10 bis 13 Prozent, die es vermuteten; erfahren hatten sie es meist von Menschen, die sie kannten ([Johnson & Reuband 2005](https://d-nb.info/979682045), Befragung im Rückblick). Hochgerechnet schätzt Karl-Heinz Reuband ein Drittel der Deutschen, Eric Johnson eher die Hälfte; die Befragten waren damals jung, und die Erinnerung ist alt.
+
+Die Einzelheiten des Massenmords unterlagen strikter Geheimhaltung, doch sie wurde immer wieder durchbrochen ([Longerich 2006](https://d-nb.info/977567214), Monografie). Wissen können ist aber nicht wissen wollen, wendet Wildt gegen Bernward Dörner ein, der aus den Drohungen in der Tageszeitung auf allgemeines Wissen schließt. Wer wollte, konnte: Der Celler Techniker Karl Dürkefelden setzte sich 1942/43 vor allem aus BBC-Sendungen ein realistisches Bild der Massenverbrechen zusammen. Wer nicht wollte, hatte das Gesetz auf seiner Seite. Seit dem 1. September 1939 stand auf das Abhören ausländischer Sender Zuchthaus, und die Verordnung erwartete, dass jeder Deutsche es „zur Anstandspflicht erhebt“, nicht hinzuhören ([Verordnung über außerordentliche Rundfunkmaßnahmen](https://germanhistorydocs.org/de/deutschland-nationalsozialismus-1933-1945/verordnung-des-ministerrates-fuer-die-reichsverteidigung-ueber-ausserordentliche-rundfunkmassnahmen-datiert-auf-den-1-september-1939-und-veroeffentlicht-am-7-september-1939), Quelle).
+
+Wo das Wissen ankam, weckte es selten Mitgefühl. Nach der Kriegswende 1942/43 löste es Bestrafungserwartungen und Vergeltungsängste aus und führte eher zu Schuldabwehr und Aufrechnung als zu Scham ([Bajohr & Pohl 2006](https://d-nb.info/98003826X), Monografie). Bombenangriffe wurden als „Strafgericht“ für die Taten an den Juden gedeutet; Frank Bajohr liest darin auch eine Aufrechnung, Dörner nur die Furcht vor Rache (nach Wildt). Das Regime half nach: Seine Propaganda signalisierte der Bevölkerung, so gibt der Verlag Longerichs Befund wieder, sie sei zur Mitwisserin und Komplizin geworden und auf Gedeih und Verderb an das Regime gebunden.
+
+Dass Menschen eine Auskunft meiden, die sie in die Pflicht nähme, lässt sich auch messen. Wer nachsehen kann, was die eigene Wahl einem anderen antut, es aber lassen darf, lässt es in vier von zehn Fällen, und die Großzügigkeit sinkt dabei um 15,6 Prozentpunkte ([Vu u. a. 2023](https://doi.org/10.1037/bul0000398), Meta-Analyse). Das Nichtwissen schützt das Selbstbild, man hätte ja anständig gehandelt, wenn man es gewusst hätte ([Grossman & van der Weele 2016](https://doi.org/10.1093/jeea/jvw001), Modell mit Experimenten), und gewolltes Nichtwissen ist nach einer Übersichtsarbeit keine Ausnahme, sondern ein Werkzeug, auch zum Schutz vor dem eigenen Gefühl ([Hertwig & Engel 2016](https://doi.org/10.1177/1745691616635594), Übersichtsarbeit). Gemessen wurde das an Spielen um kleine Summen, ohne Terror und ohne Krieg. Dass es in einer Diktatur ebenso wirkt, ist ein Schluss, kein Befund.
+
+**Die Stimmen**
+
+- **[[Götz Aly — Wie konnte das geschehen#Sie wussten es|Götz Aly]]:** Die Deutschen wussten es, das zeigen Tagebücher und Feldpost; Thomas Mann rief ihnen zu, sie wüssten es und wollten es lieber nicht wissen, und am Tisch der Stuttgarterin Anna Haag fürchteten 1941 auch die Regimegegner die Rache mehr als Hitlers Sieg.
+- **[[Lucie Kluge — Goebbels Telefonistin erinnert sich#Verschwiegen, und keine Männer|Lucie Kluge]]:** Sie versuchte am Klappenschrank mitzuhören, wurde ertappt und fragte sich danach „wozu? Ob du das weißt?“; „schwarz“ gehört habe sie nie, und auf den Bericht aus Rowno galt ihre Sorge zuerst den Folgen: „das rächt sich doch mal“.
+- **[[Erich Fromm — Haben oder Sein#7. Kollektive Verdrängung — das gesellschaftliche Unbewusste|Erich Fromm]]:** Die meisten sagten ehrlich, sie hätten nichts gewusst, und hätten es wissen können, wenn sie es nicht verdrängt hätten; die Forschung findet weit mehr Wissen, als Fromm annahm (so der Faktencheck der Note).
+- **[[Hannah Arendt — Zur Person#Der Abgrund 1943|Hannah Arendt]]:** Die Gegenseite des Nichtwissens: Als sie 1943 von Auschwitz hörte, glaubte sie es zunächst nicht, bis die Beweise kamen.
+- **[[Michael Fleming — Was die Alliierten wussten#Zensur, die niemand befehlen musste|Michael Fleming]]:** Auch in London kamen die Nachrichten an; eingebauter Zweifel und eine Zensur, die niemand befehlen musste, hielten sie klein (gestützt vor allem auf seine eigene Archivarbeit).
+- **[[Jens-Christian Wagner — Buchenwald und deutsche Erinnerung#Der Zaun war die Gesellschaft|Jens-Christian Wagner]]:** Das System beruhte geradezu auf Mitwisserschaft, und das Mitmachen bis zum letzten Tag war ihre Folge.
+- **[[Geistesblitz/Wolfgang Niess — Der 9. November#1938 Die Bühne für einen bestellten Volkszorn|Wolfgang Niess]]:** Nach dem Pogrom wurde das Morden den Blicken der Bevölkerung entzogen; die eigene Nachbesprechung der Note schränkt ein, das gelte für die Gaskammern, nicht für den Raub.
+- **[[Franziska Davies — Der Holodomor#Man konnte es wissen|Franziska Davies]]:** Über den Hunger in der Ukraine 1932/33 gilt dasselbe in anderem Land: Man konnte es wissen, wenn man es wissen wollte.
+
+<details><summary>Weitere Stimmen (6)</summary>
+
+- **[[Götz Aly — Wie konnte das geschehen#Der Kochtopf und die Goethe-Ausgabe|Götz Aly]]:** Der Staat entlastete die Gewissen, während die Nachbarn ersteigerten, was den Deportierten gehört hatte; man sah es wie in einem Schattenspiel.
+- **[[Goetz Aly — Teufelspakt zwischen Volk und Fuehrung#Die Geschichte des Vaters — und die Grenzen des Erzählens|Götz Aly]]:** Der eigene Vater hatte jahrzehntelang „von nichts gewusst“ und wurde erst im Alter gesprächiger.
+- **[[Harald Welzer — Toetungsarbeit#Opa war kein Nazi — die Erfindung der Großeltern|Harald Welzer]]:** Nach dem Krieg machen die Enkel die Großeltern besser, als sie waren; das Nichtwissen wandert ins Familiengedächtnis.
+- **[[Irina Scherbakowa und Alice Bota — Erinnern ist Widerstand#Propaganda wirkt, wo man ihr glauben will|Irina Scherbakowa]]:** Im heutigen Russland wissen die Leute, was geschieht, und wollen es nicht wissen; den Vergleich zieht sie für das Wegsehen, nicht für die Taten.
+- **[[Götz Aly — Wie konnte das geschehen#Kraft durch Furcht|Götz Aly]]:** Das Regime verstrickte gezielt; zum alliierten Flugblatt „Kraft durch Furcht“ notierte Goebbels, so unrecht hätten sie gar nicht.
+- **[[Robert Musil — Die Verwirrungen des Zoeglings Toerless#Törleß, der Zuschauer — Faszination statt Mitleid|Robert Musil]]:** Das Gegenbild: ein Zuschauer, der alles wissen will und gerade darum kein Mitleid hat.
+
+</details>
+
+> [!question] Die Reibung
+> Fromm hält das Nichtwissen der meisten für ehrlich, weil verdrängt; Aly sagt, sie wussten fast alles; Arendt konnte es nicht glauben, als man es ihr sagte; und Kluge erzählt ihr Nichthören als Anstand, mit einem Wort, das das Regime vorgegeben hatte. *Wenn Nichtwissen sich wie Anstand anfühlen kann und Wissen zuerst die Angst um sich selbst weckt — woran erkennt man von außen, wo Verdrängen aufhört und Wegsehen beginnt, und hätte das Hinhören irgendetwas geändert?*
+
+---
+
 ## Nachbesprechungen, die hierher führen
 
 | Datum | Note | vertieft |
@@ -201,6 +238,7 @@ Auch die Gegenwart kann wecken, was in der Kindheit angelegt ist. Wo Bedrohung o
 | 09.11.2026 | [[Geistesblitz/Wolfgang Niess — Der 9. November#Wie viele machten mit?\|Wolfgang Niess — Der 9. November]] | Gehorsam, Gruppe oder Gelegenheit, am Novemberpogrom: Gross 2013 (zehn Prozent ohne Herleitung), Steinweis 2009, Bajohr 2016 und Longerich 2006 zu den Stimmungsberichten, Voigtländer & Voth 2012, Adena u. a. 2015, Hermann 2008 (Hitler statt Goebbels) |
 | 10.11.2026 | [[Simone Weil — Die Ilias oder das Poem der Gewalt#Nachbesprechung|Simone Weil — Die Ilias oder das Poem der Gewalt]] | Gehorsam, Gruppe oder Gelegenheit: Ruanda als zweiter Radiofall (Yanagizawa-Drott 2014, Straus 2007), Entmenschlichung folgt der Gewalt auch (Kteily 2015), Täter erkennen ihre Opfer (Mariot 2020, Bloom), Frühwarnung in der Praxis (UN-Raster 2014, Buerger & Benesch 2024) · Pfeifer als Stimme |
 | 13.11.2026 | [[Erich Fromm — Psychoanalyse des Faschismus#Nachbesprechung|Erich Fromm — Psychoanalyse des Faschismus]] | Wird man zum Täter gemacht, von der Gegenwart her: Bedrohung weckt Autoritarismus (Onraet 2013 über 91 Länder, Onraet 2014 Längsschnitt), Autoritarismus und Dominanzorientierung als zwei Haltungen statt einer Struktur, Erblichkeit (Osborne u. a. 2023, McCourt 1999) · Fromm-Stimme geschärft |
+| 28.11.2026 | [[Lucie Kluge — Goebbels Telefonistin erinnert sich#Nachbesprechung|Lucie Kluge — Goebbels’ Telefonistin erinnert sich]] | Neue Frage „Was weiß, wer nur dabei ist?“: Johnson & Reuband 2005, Wildt 2008 (wissen können, wissen wollen; Dürkefelden), Rundfunkverordnung 1939 („Anstandspflicht“), Bajohr & Pohl 2006 (Vergeltungsangst statt Scham), Longerich 2006 (Mitwisser), Vu u. a. 2023 (Meta-Analyse), Grossman & van der Weele 2016, Hertwig & Engel 2016 · Aly, Kluge, Fromm, Arendt, Fleming, Wagner, Niess, Davies als Stimmen |
 
 ---
 

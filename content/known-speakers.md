@@ -1589,3 +1589,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Franziska Davies
 **Status:** ✓ Vollanalyse → [[DenkerVita/Franziska Davies]]
+
+## Lucie Kluge
+**Status:** ✓ Vollanalyse → [[DenkerVita/Lucie Kluge]]

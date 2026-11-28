@@ -257,7 +257,7 @@ Hüther beschreibt, wie frühe Lösungen (Kontrolle, Leistung, Anpassung) sich i
 
 ### → [[Zeitgeist/Arlie Hochschild — Stolen Pride|Hochschild — Stolen Pride]]
 
-Hochschild zeigt die politische Trajektorie von Scham, die nicht bearbeitet wird: Das Stolz-Paradox (Individualismus → Selbstbeschuldigung) internalisiert Verluste als Scham — und Trump als Scham-Bergmann bietet die Externalisierung an, die Brählers Selbstmitgefühls-Arbeit auf anderem Weg leisten würde. Brählers Gabelung zwischen Scham als Niederzwingen und Scham als Einladung zur Fürsorge hat hier eine gesellschaftliche Entsprechung: Populismus ist die kollektive Variante des Niederzwingens.
+Hochschild zeigt die politische Trajektorie von Scham, die nicht bearbeitet wird: Das Stolz-Paradox (Individualismus → Selbstbeschuldigung) internalisiert Verluste als Scham — und Trump als Scham-Bergmann bietet die Externalisierung an, die Brählers Selbstmitgefühls-Arbeit auf anderem Weg leisten würde. Brähler nennt Scham und Selbstmitgefühl „Gegenspieler"; als gesellschaftliche Entsprechung lässt sich, so unsere Einordnung, das Zurückbrüllen lesen, mit dem die Scham nach außen geht, statt bearbeitet zu werden.
 
 ### → [[Tobias Ruether — Wie Sucht im Gehirn entsteht]]
 
