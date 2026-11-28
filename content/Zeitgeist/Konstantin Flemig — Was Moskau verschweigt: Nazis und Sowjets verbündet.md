@@ -248,3 +248,7 @@ Ein Pole im Widerstand gegen beide Besatzer, später von den Kommunisten hingeri
 ### → [[Stefan Creuzberger — Geschichtspolitik Deutschland und Russland|Stefan Creuzberger — Wie Deutschland den Krieg im Osten erinnerte]]
 
 Die deutsche Gegenprobe: Der Historiker Stefan Creuzberger zeigt, wie spät und wie sehr nach der Politik auch die deutsche Erinnerung an den Vernichtungskrieg im Osten kam. Russlands Krieg gegen die Ukraine, sagt er, befreie nicht von der Schuld gegenüber den Völkern der Sowjetunion.
+
+### → [[Franziska Davies — Die Ukraine als Nation#1939, 1941, Babyn Jar|Franziska Davies — Die Ukraine als Nation]]
+
+Was der Pakt vor Ort bedeutete: ab 1939 Sowjetisierung und Terror in der heutigen Westukraine, 1941 die Pogrome nach den NKWD-Morden, und die Grenze, dass es unter sowjetischer Besatzung keinen Genozid an den Juden gab.

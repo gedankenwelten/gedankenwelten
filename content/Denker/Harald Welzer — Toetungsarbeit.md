@@ -303,6 +303,10 @@ Weil schrieb 1939/40, Gewalt versteinere die Seelen der Täter so sehr wie die d
 
 Die öffentliche Seite des Gedächtnisses, dessen private Seite Welzer untersucht: Der Historiker Stefan Creuzberger zeigt, wie die Bundesrepublik den Krieg im Osten auf Stalingrad, Vertreibung und die „saubere Wehrmacht“ verkürzte, während er in den Familien weiterlebte.
 
+### → [[Franziska Davies — Die Ukraine als Nation#1939, 1941, Babyn Jar|Franziska Davies — Die Ukraine als Nation]]
+
+Babyn Jar mit allen Gliedern der Kette: das Sonderkommando, das schoss, die Wehrmacht, die absperrte, und ukrainische Hilfspolizisten, die die Menschen zur Schlucht brachten.
+
 ---
 
 ## Weiterdenken

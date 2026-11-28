@@ -6366,3 +6366,14 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Notiz** | [[Denker/Hanno Sauer — Klasse]] |
 | **Vita** | [[DenkerVita/Hanno Sauer]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Sauer_Klasse_Transkript.txt` (YouTube-Untertitel, 100 % Abdeckung) |
+
+## Franziska Davies — Die Ukraine als Nation und der Holodomor (RHI-Kontexte)
+
+| | |
+|---|---|
+| **Gespräch, Teil 1** | [Entstehung einer Nation. Die Ukraine im 19. und 20. Jahrhundert](https://www.youtube.com/watch?v=iEyuMcW2-L8) (Roman Herzog Institut, 04.04.2024, 80 Min.) |
+| **Gespräch, Teil 2** | [Ukraine: Die Geschichte des Holodomor](https://www.youtube.com/watch?v=qfGYeo_cgEE) (Roman Herzog Institut, 18.04.2024, 74 Min.) |
+| **Notizen** | [[Zeitgeist/Franziska Davies — Die Ukraine als Nation]] · [[Zeitgeist/Franziska Davies — Der Holodomor]] (Tagesnote zum Holodomor-Gedenktag 2026) |
+| **Vita** | [[DenkerVita/Franziska Davies]] |
+| **Gedenktag** | [Dekret Nr. 1310/98](https://www.president.gov.ua/documents/131098-5115) · [Bundestag, Drucksache 20/4681](https://dserver.bundestag.de/btd/20/046/2004681.pdf) |
+| **Transkripte** | `Gedankenwelten/Transkripte/Davies_Ukraine_Nation_Transkript.txt` · `Gedankenwelten/Transkripte/Davies_Holodomor_Transkript.txt` (YouTube-Untertitel, je 100 % Abdeckung) |

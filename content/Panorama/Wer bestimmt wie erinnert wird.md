@@ -219,6 +219,14 @@ Die Wähler, die hier eine „geänderte Gedenkkultur“ möglich machen würden
 ### → [[Spuren/AfD-an-der-Macht-die-Probe-auf-das-Gutachten|Spur: AfD an der Macht]]
 Die Spur misst, ob eine AfD mit Machtmitteln einlöst, was das Gutachten befürchtet; die Erinnerungspolitik ist eines ihrer Prüffelder.
 
+### → [[Franziska Davies — Der Holodomor#Ein Denkmal an der Autobahnausfahrt|Franziska Davies — Der Holodomor]]
+
+Vom verbotenen Gedenken zum Staatsgedenken: Kutschmas Dekret von 1998, Juschtschenkos Genozid-Museum in Kiew und das Charkiwer Denkmal an einer Autobahnausfahrt.
+
+### → [[Franziska Davies — Die Ukraine als Nation#Bandera, und was er heute bedeutet|Franziska Davies — Die Ukraine als Nation]]
+
+Der ukrainische Fall: Bandera als „ein Held, den die Ukraine nicht braucht“, seine Statue in Drohobytsch nahe dem Gedenken an Bruno Schulz, und ein Streit über Wolhynien, den eine polnische Familie bis nach dem Sieg vertagt.
+
 ---
 
 ## Weiterdenken

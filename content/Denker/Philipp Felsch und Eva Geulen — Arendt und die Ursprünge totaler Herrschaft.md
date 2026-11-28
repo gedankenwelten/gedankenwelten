@@ -325,6 +325,10 @@ Geulens Satz über 1990 trifft auf einen Historiker, der den 3. Oktober „büro
 
 Hampe sieht in Gewalt und Desorientierung die Mischung, die Kooperation zerstört, weil der mögliche Verbündete ein Spitzel sein kann; das ist die Vereinzelung, die der Terror bei Arendt bis zur Verlassenheit treibt.
 
+### → [[Franziska Davies — Der Holodomor#Vergleichen heißt nicht gleichsetzen|Franziska Davies — Der Holodomor]]
+
+Arendts Vergleich als Werkzeug: Die Historikerin hält ihn für selbstverständlich, nennt das gemeinsame Morden an Polens Eliten „absolut vergleichbar“ und zieht die Grenze beim Holocaust.
+
 ---
 
 ## Weiterdenken

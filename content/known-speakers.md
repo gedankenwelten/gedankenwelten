@@ -1586,3 +1586,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Michael Liebreich
 **Status:** ✓ Vollanalyse → [[DenkerVita/Michael Liebreich]]
+
+## Franziska Davies
+**Status:** ✓ Vollanalyse → [[DenkerVita/Franziska Davies]]
