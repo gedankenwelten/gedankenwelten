@@ -214,6 +214,11 @@
    "aufrufe": 5
   },
   {
+   "pfad": "/DenkerVita/Arlie-Russell-Hochschild",
+   "leser": 5,
+   "aufrufe": 5
+  },
+  {
    "pfad": "/DenkerVita/Thomas-Eichstaedt",
    "leser": 5,
    "aufrufe": 5
@@ -275,11 +280,6 @@
   },
   {
    "pfad": "/Denker/Edgar-Morin-Das-komplexe-Denken",
-   "leser": 4,
-   "aufrufe": 4
-  },
-  {
-   "pfad": "/DenkerVita/Arlie-Russell-Hochschild",
    "leser": 4,
    "aufrufe": 4
   },
@@ -824,6 +824,11 @@
      "aufrufe": 5
     },
     {
+     "pfad": "/DenkerVita/Arlie-Russell-Hochschild",
+     "leser": 5,
+     "aufrufe": 5
+    },
+    {
      "pfad": "/DenkerVita/Thomas-Eichstaedt",
      "leser": 5,
      "aufrufe": 5
@@ -885,11 +890,6 @@
     },
     {
      "pfad": "/Denker/Edgar-Morin-Das-komplexe-Denken",
-     "leser": 4,
-     "aufrufe": 4
-    },
-    {
-     "pfad": "/DenkerVita/Arlie-Russell-Hochschild",
      "leser": 4,
      "aufrufe": 4
     },
@@ -1674,6 +1674,11 @@
      "aufrufe": 5
     },
     {
+     "pfad": "/DenkerVita/Arlie-Russell-Hochschild",
+     "leser": 5,
+     "aufrufe": 5
+    },
+    {
      "pfad": "/DenkerVita/Hannah-Arendt",
      "leser": 5,
      "aufrufe": 5
@@ -1705,11 +1710,6 @@
     },
     {
      "pfad": "/Geistesblitz/Manfred-Spitzer-KI,-Gehirn-und-Lernen",
-     "leser": 4,
-     "aufrufe": 4
-    },
-    {
-     "pfad": "/DenkerVita/Arlie-Russell-Hochschild",
      "leser": 4,
      "aufrufe": 4
     },

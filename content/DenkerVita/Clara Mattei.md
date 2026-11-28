@@ -4,6 +4,7 @@ description: "Austerität als Klassenpolitik: Die Ökonomin Clara Mattei zeigt, 
 date: 2026-04-25
 aktualisiert: 2026-04-25
 tags: [denker-vita, kapitalismus, austerität, faschismus]
+raetsel: "Sie widmet ein Buch über Ordnung einem, der im Kerker schwieg."
 ---
 
 # Clara Mattei — DenkerVita
@@ -21,13 +22,13 @@ tags: [denker-vita, kapitalismus, austerität, faschismus]
 ## Biographischer Snapshot
 
 > [!info] Wer spricht?
-> **Clara Elisabetta Mattei** (*1988, italienisch-amerikanisch*) — Ökonomin, Professorin an der University of Tulsa, Oklahoma. Großnichte der italienischen Partisanin Teresa Mattei, die in den Widerstand gegen die Nazi-Besatzung ging.
+> **Clara Elisabetta Mattei** (*1988, italienisch-amerikanisch*) — Ökonomin, seit 2024 Professorin an der University of Tulsa, Oklahoma. Großnichte der italienischen Partisanin Teresa Mattei, die in den Widerstand gegen die Nazi-Besatzung ging.
 >
-> Studium der Philosophie in Pavia und Cambridge; Promotion in Ökonomie an der Scuola Superiore Sant'Anna, Pisa (2016). Zuvor ~10 Jahre an der New School for Social Research, NYC.
+> Studium der Philosophie in Pavia und Cambridge; Promotion in Ökonomie an der Scuola Superiore Sant'Anna, Pisa, gemeinsam mit der Universität Straßburg (2016). 2016–2024 an der New School for Social Research, NYC.
 >
 > Hauptwerk: *The Capital Order: How Economists Invented Austerity and Paved the Way to Fascism* (2022) — dt. *Die Ordnung des Kapitals* (Brumaire Verlag, 2025)
-> Weiteres Buch: *Escape from Capitalism* (Simon & Schuster, 2026)
-> Auszeichnungen: Herbert Baxter Adams Prize (2023), FT Best Book Economics 2022
+> Weiteres Buch: *Escape from Capitalism* (Simon & Schuster, 2026) — dt. *Escape from Capitalism. Eine Intervention* (Rowohlt Polaris, 2026)
+> Auszeichnungen: Herbert Baxter Adams Prize der American Historical Association (2023), Hans-Matthöfer-Preis (2026); *The Capital Order* stand auf der Liste der zehn besten Wirtschaftsbücher 2022 der *Financial Times*
 > Gründerin: FREE — Forum for Real Economic Emancipation ([freefreeforum.org](http://freefreeforum.org))
 > Kernthemen: Politische Ökonomie, Geschichte des Kapitalismus, Austerität als strukturelles Merkmal, Kontinuität zwischen Liberalismus und Faschismus
 
@@ -39,28 +40,31 @@ Clara Mattei wächst zwischen den Welten auf — geboren in den USA, wo ihre Elt
 
 In Italien besucht sie das öffentliche Schulsystem, das in den 1990ern noch besser angesehen war als private Schulen. Ein Libanonkrieg politisiert sie als Jugendliche (sie selbst sagt „2001, I believe“, gemeint ist wohl der Krieg von 2006). Ein Geschichtslehrer gibt ihr ein Buch, das sie Ilan Pappé zuschreibt: links die israelische, rechts die palästinensische Geschichte. Die Beschreibung passt eher auf *La storia dell'altro* (PRIME, 2003) ([Video ▶ 38:39](https://www.youtube.com/watch?v=TDFzziArmEs&t=2319)).
 
-Sie studiert Philosophie in Pavia, verbringt ein Jahr in Cambridge (Trinity College), macht ihren Master in Pavia und promoviert in Ökonomie an der Scuola Superiore Sant'Anna in Pisa (Doppelpromotion mit Strasbourg, 2016). An der New School for Social Research in New York — dem intellektuellen Exil der europäischen Linken — lehrt sie fast zehn Jahre lang Ökonomie. Anwar Shaikh, heterodoxer Ökonom an der New School, war der erste, der ihre Forschung ernst nahm.
+Sie studiert Philosophie in Pavia, verbringt ein Jahr in Cambridge (Trinity College), macht ihren Master in Pavia und promoviert in Ökonomie an der Scuola Superiore Sant'Anna in Pisa (Doppelpromotion mit Strasbourg, 2016). An die New School for Social Research in New York, das intellektuelle Exil der europäischen Linken, kommt sie um 2014 als Gastwissenschaftlerin, um dort ihre Dissertation zu schreiben; von 2016 bis 2024 lehrt sie dort Ökonomie, zuletzt als Associate Professor (sie selbst spricht von „fast zehn Jahren“). Anwar Shaikh, heterodoxer Ökonom an der New School, war der erste, der ihre Forschung ernst nahm; er stellte sie ein. Als er im Herbst 2026 stirbt, widmet sie ihm ihre nächste Vorlesung.
 
-2022 wechselt sie bewusst nach Tulsa, Oklahoma — weg vom akademischen Elfenbeinturm, hinein in eine der ungleichsten Städte der USA. Dort gründet sie FREE und organisiert partizipatives Budgetieren mit 400+ Teilnehmern, von denen sich die meisten nicht als „links" bezeichnen. 2025 kündigt sie den Wechsel an das John Jay College of Criminal Justice (CUNY) an — zurück nach New York, aber in ein öffentliches System.
+Im August 2024 wechselt sie als Professorin an die University of Tulsa, Oklahoma, nach eigenen Worten, um aus dem geschlossenen Kreis auch linker Akademiker herauszukommen. 2025 leitet sie dort das neu gegründete Center for Heterodox Economics. Vor allem aber gründet sie FREE, ein Forum, in dem Bürger selbst bestimmen, was sie über Wirtschaft lernen wollen; zu einer Versammlung über das partizipative Budget kommen 400 Menschen, die sich nach ihren Worten überhaupt nicht als „links" verstehen. Im April 2026 kündigt sie bei Jung & Naiv an, in etwa einem Jahr an das John Jay College of Criminal Justice (CUNY) zu wechseln, zurück nach New York, aber in ein öffentliches System; FREE in Tulsa will sie weiterführen. Im November 2026 lehrt sie noch in Tulsa.
 
-Mattei ist Großnichte von Teresa Mattei (*1921–2013*), einer der jüngsten Mitglieder der Verfassunggebenden Versammlung Italiens (1946), und von Gianfranco Mattei, der sich in einem Foltergefängnis der Nazi-Besatzung 1944 mit Schnürsenkeln das Leben nahm, um unter Folter keine Kameraden zu verraten.
+Mattei ist Großnichte von Teresa Mattei (*1921–2013*), einer der jüngsten Mitglieder der Verfassunggebenden Versammlung Italiens (1946), und von Gianfranco Mattei, der sich im Februar 1944 im Gefängnis der deutschen Besatzer in der Via Tasso in Rom das Leben nahm, um unter Folter keine Kameraden zu verraten (Clara Mattei sagt, mit Schnürsenkeln; die Partisanenvereinigung [ANPI](https://www.anpi.it/biografia/gianfranco-mattei) nennt den Hosengürtel). Ihm ist *The Capital Order* gewidmet.
 
 ---
 
 ## Bücher & Publikationen
 
 - **The Capital Order: How Economists Invented Austerity and Paved the Way to Fascism** (2022)
-  University of Chicago Press · [Genialokal](https://www.genialokal.de/Suche/?q=clara+mattei+capital+order)
-  → FT Best Book Economics 2022, Herbert Baxter Adams Prize 2023
+  University of Chicago Press · ISBN 978-0-226-81839-9 (Taschenbuch 2025: 978-0-226-83674-4) · [genialokal](https://www.genialokal.de/suche/?q=9780226818399)
+  → Herbert Baxter Adams Prize 2023, Hans-Matthöfer-Preis 2026; auf der FT-Liste der besten Wirtschaftsbücher 2022
 
 - **Die Ordnung des Kapitals: Wie Ökonomen die Austerität erfanden und dem Faschismus den Weg bereiteten** (2025)
-  Brumaire Verlag · Übers. Thomas Zimmermann · [Genialokal](https://www.genialokal.de/Suche/?q=clara+mattei+die+ordnung+des+kapitals)
+  Brumaire Verlag · Übers. Thomas Zimmermann · ISBN 978-3-948608-56-9 (Neuauflage 2026: 978-3-69151-066-9) · [genialokal](https://www.genialokal.de/suche/?q=9783948608569)
 
-- **L'Economia è Politica** (2023)
-  Fuoriscena Edizioni
+- **L'economia è politica. Tutto quello che non vediamo dell'economia e che nessuno racconta** (2023)
+  Fuoriscena · ISBN 979-12-225-0000-3
 
 - **Escape from Capitalism** (2026)
-  Simon & Schuster · [Genialokal](https://www.genialokal.de/Suche/?q=clara+mattei+escape+from+capitalism)
+  Simon & Schuster · ISBN 978-1-668-08514-1
+
+- **Escape from Capitalism. Eine Intervention** (2026)
+  Rowohlt Polaris · Übers. Jürgen Neubauer · ISBN 978-3-499-02062-9 · [genialokal](https://www.genialokal.de/suche/?q=9783499020629)
 
 ---
 
@@ -76,28 +80,30 @@ Mattei ist Großnichte von Teresa Mattei (*1921–2013*), einer der jüngsten Mi
 
 1. **Austerität ist kein Politikfehler — sie ist der Kern des Kapitalismus.** Ohne Austerität kann der Kapitalismus die Klassenverhältnisse nicht stabilisieren. Die „Trinität der Austerität" (fiskalisch, industriell, monetär) sichert Lohnabhängigkeit und private Kapitalakkumulation.
 
-2. **Liberalismus und Faschismus konvergieren ökonomisch.** Der einzige Unterschied ist die Methode: Faschisten verbieten Gewerkschaften und foltern; Liberale schaffen unabhängige Zentralbanken und technokratische Institutionen. Das ökonomische Programm — Austerität — ist identisch.
+2. **Liberalismus und Faschismus konvergieren ökonomisch.** Zwei Wege führen bei ihr zum selben Ergebnis: Faschisten verbieten Gewerkschaften, foltern und morden; Liberale setzen auf unabhängige Zentralbanken und Technokratie. Das ökonomische Programm, die Austerität, ist im Kern dasselbe.
 
-3. **Die neoklassische Ökonomie wurde gezielt als Gegenwaffe konstruiert.** Nach dem Ersten Weltkrieg, als die Arbeitswerttheorie die Arbeiter ermächtigte, erfanden Ökonomen die Grenznutzentheorie, um Klassenkonflikte unsichtbar zu machen und Reichtum als Verdienst des „tugendhaften Sparers" zu legitimieren.
+3. **Die neoklassische Ökonomie wurde zur Gegenwaffe.** Entstanden ist die Grenznutzenlehre schon im späten 19. Jahrhundert. Nach dem Ersten Weltkrieg, als die Arbeitswerttheorie die Arbeiter ermächtigte, verbreiteten Ökonomen wie Maffeo Pantaleoni und Alberto De Stefani sie als „reine Ökonomie“ gegen die Arbeiterbewegung: Klassenkonflikte verschwinden, Reichtum gilt als Verdienst des „tugendhaften Sparers".
 
 4. **Demokratisierung der Wirtschaft erfordert Rätestrukturen.** Inspiriert von den Fabrikräten (Gramsci, 1920) organisiert Mattei partizipatives Budgetieren als konkreten Schritt zur ökonomischen Emanzipation — Reform dient der Revolution (Rosa Luxemburg).
 
-5. **Militärausgaben sind politisch sicherer als Sozialausgaben.** Sozialausgaben reduzieren Marktabhängigkeit und ermächtigen Menschen — das ist für den Kapitalismus gefährlicher als Kriege. Deshalb wird die Wirtschaft über Militär statt über Soziales angekurbelt.
+5. **Militärausgaben sind politisch sicherer als Sozialausgaben.** Sozialausgaben verringern die Abhängigkeit vom Markt und stärken die Menschen; Rüstung subventioniert private Investoren, ohne das zu tun. Darum, so Mattei, wird die Wirtschaft lieber über das Militär angekurbelt als über das Soziale.
+
+6. **Arbeitslosigkeit ist kein Unfall, sie diszipliniert.** Mit Michał Kalecki (1943) sieht sie in der Arbeitslosigkeit das Mittel, das Lohnarbeit erzwingt; dauerhafte Vollbeschäftigung sei im Kapitalismus nur autoritär zu haben. Kalecki selbst ließ diese Frage offen (→ [[Clara Mattei — Geschichte der Austeritaetspolitik#Arbeitslosigkeit als Disziplin|Note]]).
 
 ---
 
 ## Politische Einordnung
 
-Mattei bezeichnet sich als *antikapitalistisch* — nicht als kommunistisch oder sozialistisch, weil beide Begriffe historisch diskreditiert seien. Sie sieht den historisch realisierten Sozialismus (einschließlich USSR und Berlinguers Italien) als selbst auster: unfähig, die Lohnrelation zu überwinden. Ihre Position ist am ehesten als autonomistisch-marxistisch zu beschreiben — inspiriert von Gramsci, Luxemburg und der Tradition der Arbeiterselbstverwaltung.
+Mattei bezeichnet sich als *antikapitalistisch* — nicht als kommunistisch oder sozialistisch, weil beide Begriffe historisch diskreditiert seien. Auch die europäische Linke habe die Austerität mitgetragen, sagt sie, etwa Enrico Berlinguer, der Chef der Kommunistischen Partei Italiens, in den 1970ern; und der historisch realisierte Kommunismus der Sowjetunion sei selbst auster gewesen, weil er das Lohnverhältnis nicht überwand. Ihre Bezugspunkte sind Gramsci, Rosa Luxemburg und die Tradition der Arbeiterselbstverwaltung. Die Ursache der Austerität sucht sie in den Zwängen des Systems, ausdrücklich nicht in der bösen Absicht Einzelner.
 
 ---
 
 ## Verbindungen zu anderen Denkern
 
 - [[DenkerVita/Erich Fromm]] — Fromms „Haben oder Sein"-Kritik beschreibt die psychische Dimension dessen, was Mattei ökonomisch analysiert: der „tugendhafte Sparer" als Idealtypus der Haben-Orientierung
-- [[DenkerVita/Heiner Flassbeck]] — Flassbeck teilt die Kritik an neoklassischer Ökonomie und Austeritätspolitik, bleibt aber im keynesianischen Rahmen — genau die Position, die Mattei als zu unpolitisch kritisiert
+- [[DenkerVita/Heiner Flassbeck]] — Flassbeck teilt die Kritik an neoklassischer Ökonomie und Austeritätspolitik, bleibt aber im keynesianischen Rahmen; eine progressive Kritik dieser Art, die Austerität für einen Denkfehler hält, nennt Mattei am Beispiel von Mark Blyth zu unpolitisch
 - [[DenkerVita/Maurice Hoefgen]] — Höfgens MMT-Perspektive auf Staatsfinanzierung ergänzt Matteis strukturelle Austeritäts-Analyse, geht aber nicht an die Eigentumsfrage
-- [[DenkerVita/Marcel Fratzscher|Marcel Fratzscher]] — der Gegenfall zu ihrer These. Fratzscher behandelt die Sparlogik als Denkfehler, der sich mit Daten korrigieren lässt, und widerlegt sie öffentlich seit Jahren; für Mattei ist sie ein Werkzeug zur Herstellung von Marktabhängigkeit und überlebt deshalb jede Widerlegung. Aus ihrer Sicht sind seine „guten Schulden" keine unglückliche Formulierung, sondern die Grenze dessen, was ein Institutspräsident sagen kann.
+- [[DenkerVita/Marcel Fratzscher|Marcel Fratzscher]] — der Gegenfall zu ihrer These. Fratzscher behandelt die Sparlogik als Denkfehler, der sich mit Daten korrigieren lässt, und widerlegt sie öffentlich seit Jahren; für Mattei ist sie ein Werkzeug zur Herstellung von Marktabhängigkeit und überlebt deshalb jede Widerlegung. Liest man ihn mit Mattei, wären seine „guten Schulden" die Grenze dessen, was ein Institutspräsident sagen kann (unsere Zuspitzung; über Fratzscher hat sie sich nicht geäußert).
 - [[DenkerVita/Daron Acemoglu|Daron Acemoglu]] — sein Modell sieht Repression statt Umverteilung erst ab einem Kipppunkt; für Mattei gehört sie zum Kern des Kapitalismus
 
 ---

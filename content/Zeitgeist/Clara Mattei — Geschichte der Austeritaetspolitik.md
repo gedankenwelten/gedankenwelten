@@ -40,13 +40,13 @@ Quelle: [Ökonomin Clara Mattei über die Geschichte von Austeritätspolitik —
 Zweite Quelle (seit 28.11.2026): [Clara Mattei Debunks 4 Myths About Capitalism | Full Lecture](https://www.youtube.com/watch?v=4C6qXS7ptdk) — Vorlesung „Rethinking Capitalism: What Does Our Economy Cost Us?“ in der International Scholars Series des Tulsa Community College, veröffentlicht am 18.11.2026 auf dem Kanal von FREE, Matteis eigener Organisation; 50 Minuten, die Fragerunde aus der Beschreibung ist nicht enthalten. Absätze aus dieser Vorlesung beginnen mit „In Tulsa“, ihre Zeitstempel führen in dieses Video.
 
 > [!info] Wer spricht?
-> **Clara Elisabetta Mattei** (*1988, italienisch-amerikanisch*) — Ökonomin, Professorin an der University of Tulsa, Oklahoma. Großnichte der italienischen Partisanin Teresa Mattei, die in den Widerstand gegen die Nazi-Besatzung ging.
+> **Clara Elisabetta Mattei** (*1988, italienisch-amerikanisch*) — Ökonomin, seit 2024 Professorin an der University of Tulsa, Oklahoma. Großnichte der italienischen Partisanin Teresa Mattei, die in den Widerstand gegen die Nazi-Besatzung ging.
 >
-> Studium der Philosophie in Pavia und Cambridge; Promotion in Ökonomie an der Scuola Superiore Sant'Anna, Pisa (2016). Zuvor ~10 Jahre an der New School for Social Research, NYC.
+> Studium der Philosophie in Pavia und Cambridge; Promotion in Ökonomie an der Scuola Superiore Sant'Anna, Pisa, gemeinsam mit der Universität Straßburg (2016). 2016–2024 an der New School for Social Research, NYC.
 >
 > Hauptwerk: *The Capital Order: How Economists Invented Austerity and Paved the Way to Fascism* (2022) — dt. *Die Ordnung des Kapitals* (Brumaire Verlag, 2025)
-> Weiteres Buch: *Escape from Capitalism* (Simon & Schuster, 2026)
-> Auszeichnungen: Herbert Baxter Adams Prize (2023), FT Best Book Economics 2022
+> Weiteres Buch: *Escape from Capitalism* (Simon & Schuster, 2026) — dt. *Escape from Capitalism. Eine Intervention* (Rowohlt Polaris, 2026)
+> Auszeichnungen: Herbert Baxter Adams Prize der American Historical Association (2023), Hans-Matthöfer-Preis (2026); *The Capital Order* auf der Liste der zehn besten Wirtschaftsbücher 2022 der *Financial Times*
 > Gründerin: FREE — Forum for Real Economic Emancipation ([freefreeforum.org](http://freefreeforum.org))
 > Kernthemen: Politische Ökonomie, Geschichte des Kapitalismus, Austerität als strukturelles Merkmal, Kontinuität zwischen Liberalismus und Faschismus
 > → [[DenkerVita/Clara Mattei|DenkerVita]]
