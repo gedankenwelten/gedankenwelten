@@ -28,6 +28,10 @@ Die Gedankenwelten (luc)
 >
 > Der Hunger von 1932/33 war nicht gegen die Ukraine geplant, aber er wurde gegen sie benutzt. Die Historikerin Franziska Davies erzählt, wie Stalin einer Nation das Rückgrat brechen wollte und warum so lange kaum jemand davon sprach.
 
+> **28.11.** — [[Zeitgeist/Clara Mattei — Geschichte der Austeritaetspolitik|Clara Mattei — Geschichte der Austeritätspolitik]]
+>
+> Für Clara Mattei funktioniert Austerität genau so, wie sie gedacht war: Nach 1918 gegen Fabrikräte und Streiks erfunden, hält sie Arbeitende diszipliniert und die Ordnung stabil.
+
 > **28.11.** — [[Zeitgeist/Franziska Davies — Die Ukraine als Nation|Franziska Davies — Die Ukraine als Nation]]
 >
 > Eine Sprache, die es angeblich nicht gab, wurde trotzdem verboten. Die Historikerin Franziska Davies erzählt, wie die Ukraine zwischen zwei Imperien zur Nation wurde, und warum ihre Geschichte ohne die jüdische nicht zu verstehen ist.
@@ -40,17 +44,17 @@ Die Gedankenwelten (luc)
 >
 > 104 Frauen wurden 2024 in Deutschland von ihrem Partner oder Ex-Partner getötet. Eine ZDF-Recherche liest ihre Akten und findet Taten, die sich ankündigen, und einen Staat, der zu spät hinsieht.
 
-> **25.11.** — [[Zeitgeist/Michael Liebreich — Warum saubere Energie nicht aufzuhalten ist|Michael Liebreich — Warum saubere Energie nicht aufzuhalten ist]]
->
-> Die Energiewende sei gescheitert, heißt es. Michael Liebreich hält dagegen: Sie gelingt, nur sieht sie anders aus, als man dachte. Ein Modell aus vier Zeilen zeigt, wie die Fossilen verdrängt werden, ohne Verbot.
-
-> → *22 weitere in* [[Zeitgeist]]
+> → *23 weitere in* [[Zeitgeist]]
 
 ### Spuren
 
 > **28.11.** — [[Spuren/ICE-ist-die-Wuerde-des-Menschen-antastbar|ICE — ist die Würde des Menschen antastbar?]]
 >
 > Ein Kind als Köder an der Haustür, ein Mann im Käfig, Menschen in Länder geflogen, die nicht ihre sind. Wer Menschen zum Mittel macht, erntet, was er sät, und nennt es dann Beweis.
+
+> **28.11.** — [[Spuren/USA-ICE-Einwanderungsvollzug-im-Schatten-der-Aufmerksamkeit|USA und ICE — Einwanderungsvollzug im Schatten der Aufmerksamkeit]]
+>
+> Der Vollzug eskaliert, während die Kameras weiterziehen — richterliche Bremsen dämpfen das Tempo, aber nicht die Richtung. Unsichtbarkeit als Bedingung, nicht als Begleiterscheinung.
 
 > **21.11.** — [[Spuren/Gen-Z-regelt-und-was-danach-geregelt-wird|Gen Z regelt — und was danach geregelt wird]]
 >

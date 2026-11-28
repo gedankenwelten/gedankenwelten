@@ -9,10 +9,10 @@ tags:
   - menschenrechte
   - year-2026
 status: offen
-konfidenz: 82%
+konfidenz: 78%
 review-takt: 21-tage
 eroeffnet: 2026-06-14
-aktualisiert: 2026-11-15
+aktualisiert: 2026-11-28
 description: "Der Vollzug eskaliert, während die Kameras weiterziehen — richterliche Bremsen dämpfen das Tempo, aber nicht die Richtung. Unsichtbarkeit als Bedingung, nicht als Begleiterscheinung."
 ---
 
@@ -39,7 +39,7 @@ description: "Der Vollzug eskaliert, während die Kameras weiterziehen — richt
 
 ## Die These
 
-> **Stand (Konfidenz 82 %, seit 04.11.2026):** Der ICE-Vollzug eskaliert *messbar* (Rekordfestnahmen,
+> **Stand (Konfidenz 78 %, seit 28.11.2026):** Der ICE-Vollzug eskaliert *messbar* (Rekordfestnahmen,
 > Zugriffe ohne individuellen Tatverdacht, Erosion des due process, dokumentierte Fälle zu Unrecht
 > festgehaltener US-Bürger), während die mediale Aufmerksamkeit nachlässt. Die institutionellen
 > Bremsen — Gerichte, Kongress-Aufsicht — **verlangsamen, stoppen aber die Eskalation nicht**. Die
@@ -56,6 +56,66 @@ description: "Der Vollzug eskaliert, während die Kameras weiterziehen — richt
 **Kalt, wenn:** Politikwechsel beendet das Thema ohne neue Daten.
 
 ## Verlauf
+
+### 2026-11-28 — Zwei Drittel an der Grenze, und die Zahlen gehen aus (Konfidenz 82 % → 78 %)
+
+**Befund:** *(1) Die Aufteilung.* Der Auftrag aus dem letzten Eintrag ist erledigt, und das Ergebnis trifft die These an
+ihrer empfindlichsten Stelle. Marc Rosenblum, bis Juli 2026 zehneinhalb Jahre Leiter der Statistikstelle des
+Heimatschutzministeriums, hat für das Migration Policy Institute die rund 980.000 Abschiebungen vom 20.01.2025 bis
+31.07.2026 aufgeteilt. **69 %** betrafen Menschen, die an der Grenze aufgegriffen wurden: 35 % schickte der Grenzschutz
+direkt zurück, 34 % schob ICE nach einem Verfahren ab. Der Anteil aus dem Landesinneren wächst: 28 % im Jahr 2025, 34 %
+im ersten Halbjahr 2026, 39 % im Juli; im Monat von 8.000 auf 19.000. Hochgerechnet kommt ICE im Haushaltsjahr 2026
+auf etwa 230.000 Abschiebungen nach Festnahmen im Landesinneren, *„slightly below the levels reached in FY 2008 and FY
+2009“* (235.000 und 238.000). Verurteilt waren 20 % aller Abgeschobenen. Die drei Millionen Ausreisen, die das
+Ministerium nennt, hält Rosenblum für *„highly unlikely“*, er schätzt 1,3 bis 2,4 Millionen
+([MPI](https://www.migrationpolicy.org/publication/us-deportations-second-trump)). Dazu passt eine begutachtete Studie
+über 1,6 Millionen ICE-Festnahmen seit 2015: Der Anteil Verurteilter fiel 2025 besonders stark, auch wenn man die
+Festnahme-Methode herausrechnet ([East, Patler & Cox 2026](https://doi.org/10.1073/pnas.2618096123), *PNAS*).
+
+*(2) Die Zahlen gehen aus.* Die letzte Haftstatistik von ICE ist eine Datei vom 20.07.2026; die Seite wurde am 27.10.
+aktualisiert, neue Zahlen kamen nicht ([ICE](https://www.ice.gov/detain/detention-management)). TRAC steht darum
+weiter bei 65.765 Inhaftierten am 11.07. ([TRAC](https://tracreports.org/immigration/quickfacts/)). Für die
+Abschiebeflüge zahlt ICE der Firma CSI Aviation bis zu 305,7 Mio. $ ohne Ausschreibung und hat den Vertrag so geändert,
+dass die Maschinen auf öffentlichen Tracking-Seiten nicht mehr erscheinen. Ein neuer Auftrag über bis zu 1,28 Mrd. $
+lässt künftig CSI auch die Passagierlisten erstellen ([Guardian, 18.11.](https://www.theguardian.com/us-news/2026/nov/18/ice-deportation-flights-csi-deal)).
+
+*(3) Gerichte.* In Colorado nahm ICE Menschen, die ein Richter freigelassen hatte, binnen Minuten wieder fest, mindestens
+18 in sechs Wochen. Richterin Charlotte Sweeney stellte am 18.11. Missachtung des Gerichts fest, ICE habe *„made a mockery
+of court orders“*. Weitere Schritte unterließ sie, weil ICE die Praxis eingestellt hat
+([Guardian, 20.11.](https://www.theguardian.com/us-news/2026/nov/20/ice-rearrest-judge-mockery-court-orders)). Der
+Supreme Court nahm am 13.11. *Mullin v. RAICES* an, die Aussetzung des Asylrechts an der Grenze. Bis zum Urteil, wohl im
+Frühjahr, gilt sie weiter ([SCOTUSblog](https://www.scotusblog.com/2026/11/supreme-court-agrees-to-hear-case-on-trump-administrations-suspension-of-asylum/)).
+
+*(4) Ein Fall.* Am 21.11. nahmen Beamte in Zivil auf der Fluggastbrücke in Seattle-Tacoma einen Vater und seine Tochter
+fest, unterwegs zu einer Taufe. Laut ihrer Anwältin kamen beide 2015 legal mit Touristenvisa ins Land, die nach sechs
+Monaten abliefen; beide haben gültige Arbeitserlaubnisse, ihre Anträge auf Asyl und Green Card laufen
+([KUOW](https://www.kuow.org/immigration/2026-11-23/attorney-says-father-daughter-arrested-on-sea-tac-jetway-were-following-legal-pathways)).
+DHS wirft der Tochter vor, heißen Kaffee auf die Beamten geschüttet zu haben, ihr Mann bestreitet das
+([CBS](https://www.cbsnews.com/news/ice-arrest-seattle-airport-husband/)).
+
+*(5) Wer es sieht.* 74 % der Latinos haben im letzten halben Jahr von Festnahmen oder Razzien in ihrer Gegend gesehen oder
+gehört, im Oktober 2025 waren es 59 % ([Pew, 23.11.](https://www.pewresearch.org/short-reads/2026/11/23/74-of-us-latinos-say-theyve-seen-or-heard-about-ice-activity-in-their-local-area/)).
+
+**Deutung:** Die vorregistrierte Gegenbedingung *„statistisch überzeichnet“* trifft zum Teil zu, und das kostet
+Konfidenz. Der Rekord ist zu zwei Dritteln ein Grenzrekord, und im Landesinneren liegt der Vollzug etwa auf dem Stand
+von Obamas erstem Amtsjahr, nicht darüber. Gehalten wird die These vom Trend: Der Anteil aus dem Landesinneren steigt
+seit Monaten, die Verurteilten werden weniger. Die zweite Hälfte der These, die Unsichtbarkeit, wird stärker, aber
+anders als gedacht: nicht weil niemand hinsieht, sondern weil es weniger zu sehen gibt. Haftzahlen erscheinen seit Juli
+nicht mehr, die Flugzeuge verschwinden von den Karten. Pew erinnert daran, für wen der Schatten gilt: Wer betroffen
+ist, sieht es immer öfter, die übrige Öffentlichkeit immer seltener.
+
+**Gegenbeobachtung (Pflicht):** **(1)** Colorado zeigt, dass ein Gericht eine Praxis beenden kann, auch wenn die
+Missachtung folgenlos blieb. **(2)** Rosenblum nennt die Gesamtzahl von 980.000 *„in line with the department's public
+statements“*; das Ministerium übertreibt bei den Abschiebungen nicht, nur bei den Ausreisen. **(3)** Die Aufgriffe an
+der Grenze sind auf einem historischen Tief. Für Simon Hankinson von der konservativen Heritage Foundation ist das der
+Erfolg der Politik, die meisten Ankommenden hätten ohnehin keinen Anspruch auf Asyl
+([NPR, 27.11.](https://www.npr.org/2026/11/27/nx-s1-6037854/trump-effectively-ended-asylum-supreme-court)).
+**(4)** Der DIGNITY Act, der Langansässigen einen Weg zum Aufenthalt öffnen würde, hat seit dem 16.11. 56 Unterstützer,
+darunter den Republikaner Carlos Gimenez ([Salazar](https://salazar.house.gov/media/press-releases/dignity-act-surpasses-50-co-sponsors-expanding-bipartisan-support-congress)).
+Einer Maßnahme ist Trumps *„work a deal“* bisher nicht gefolgt.
+
+**Für den nächsten Sweep:** ob ICE die Haftstatistik wieder veröffentlicht, und neue Daten des Deportation Data Project
+nach dem 31.07.
 
 ### 2026-11-15 — Rekordjahr, und die Frage, was gezählt wird (Konfidenz 82 % → 82 %)
 
@@ -1148,6 +1208,10 @@ sich wieder schließt.
 >   Grenze wird zur Hausaufgabe, nicht zur Fußnote. Die zweite Versuchung ist Trumps „too tough“: Es wäre leicht, den
 >   Satz als Taktik abzutun, weil am nächsten Tag Miller Stabschef wurde. Er steht als Wort im Befund, und gemessen wird,
 >   ob ihm etwas folgt.
+> - **28.11.2026:** Die Hausaufgabe ist gemacht, und sie ging gegen die Spur aus. Die Versuchung war, die Aufteilung
+>   kleinzureden: Der Trend steigt doch. Aber registriert war die Frage nach dem Niveau, und das Niveau im Landesinneren
+>   ist das von 2008. Darum −4, nicht null. Die zweite Versuchung lief umgekehrt: Fehlende Daten lassen sich leicht als
+>   Absicht lesen. Belegt ist nur, *dass* sie fehlen, nicht, warum.
 
 ## Verbindungen
 

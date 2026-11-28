@@ -205,9 +205,10 @@ werden **469 Haftorte**, die Website von ICE nennt 208 ([Vera](https://www.vera.
 Über **6.200 Kinder** waren in der zweiten Amtszeit in Haft; in Dilley blieben mehr als die Hälfte länger als die
 20 Tage, die der Flores-Vergleich erlaubt ([Texas Tribune](https://www.texastribune.org/2026/08/12/texas-immigration-ice-detention-children-dilley/)).
 
-**Tote in Haft:** 33 im Jahr 2025, 26 von Januar bis September 2026 nach ICE-eigenen Berichten, dazu mindestens
-ein Mensch, den ICE im Koma „entließ“ und darum nicht zählt. Das Haushaltsjahr 2026 ist mit 37 Toten das tödlichste
-seit Beginn der Zählung. Eine begutachtete Studie im JAMA zeigt die Kurve: Die Sterberate fiel von 127,7 je 100.000
+**Tote in Haft:** 33 im Jahr 2025, 26 von Januar bis September 2026 nach ICE-eigenen Berichten und vier im Oktober,
+dazu mindestens ein Mensch, den ICE im Koma „entließ“ und darum nicht zählt. Das Haushaltsjahr 2026 ist mit 38 Toten
+das tödlichste seit Beginn der Zählung (Stand 28.11.2026; die Tabelle von ICE führt 39, einer davon starb laut eigenem
+Bericht erst im Oktober). Eine begutachtete Studie im JAMA zeigt die Kurve: Die Sterberate fiel von 127,7 je 100.000
 Personenjahre (2004) auf 23,6 (2013–16) und liegt im angebrochenen Haushaltsjahr 2026 wieder bei **88,9**
 ([Basu et al., JAMA 2026](https://doi.org/10.1001/jama.2026.3719); die Zahlen stammen aus
 Berichten über die Studie, der Volltext ist noch unter Embargo). Die Namen stehen im Register.
@@ -323,9 +324,13 @@ ist die Version der Behörde, wo nichts anderes steht. Bei den meisten liegt ein
 vorerkrankten Menschen; ob Vernachlässigung oder Schicksal, lässt sich aus den Berichten allein nicht sagen.
 Rechtsmedizinisch als Tötung festgestellt ist bisher **ein** Fall.*
 
-<details><summary>Die 60 Namen, 2025 und 2026</summary>
+<details><summary>Die 64 Namen, 2025 und 2026</summary>
 
 **2026**
+- 29.10. · Fran Gregory Portillo Zapata, 53, Venezuela · Karnes, TX, gestorben im Krankenhaus in San Antonio · Herzstillstand; die Tabelle von ICE nennt den 30.08., laut ICE-eigenem [Bericht](https://www.ice.gov/doclib/foia/reports/ddrFranPortilloZapata.pdf) der Tag seiner Festnahme; die Familie bestreitet, dass er chronisch krank war ([El Nacional](https://www.elnacional.com/2026/11/ice-confirma-muerte-de-venezolano-bajo-su-custodia-en-un-hospital-de-texas/))
+- 24.10. · Guillermo Pascual Verganza, 43, Guatemala · Otay Mesa, San Diego · leblos in einer Sicherungszelle; ICE meldete ihn unter einem anderen Namen, die Rechtsmedizin stellte ihn richtig ([KPBS](https://www.kpbs.org/news/border-immigration/2026/10/29/medical-examiner-corrects-id-of-man-who-died-in-ice-custody-at-otay-mesa-detention-center))
+- 23.10. · Luis Sandoval, 48, El Salvador · Folkston, GA · mit einer Schlinge um den Hals gefunden, Ursache wird untersucht ([ICE](https://www.ice.gov/news/releases/criminal-alien-el-salvador-dies-ice-custody-georgia))
+- 17.10. · Emiliano Andrade-Covarrubias, 56, Mexiko · Laredo, TX · leblos im Bett, Ursache unbekannt ([ICE](https://www.ice.gov/news/releases/criminal-alien-mexico-passes-away-ice-custody-texas))
 - 29.09. · Julian Curo-Churata, 47, Peru · Monroe, LA · Autopsie ausstehend
 - 18.09. · Carlos Josué Marchena-Marchena, 36, Costa Rica · Winn, LA · ICE: „proper medical care“; Familie und Zellennachbar: Insulin ausgelassen bei Typ-1-Diabetes; dritter Tod in Winn seit April ([NBC](https://www.nbcnews.com/news/us-news/costa-rican-man-complained-lack-care-diabetes-death-ice-custody-family-rcna599374))
 - 23.08. · Lian Yong Wei, 51, China · Saipan · unbekannt
@@ -686,6 +691,64 @@ Das vollständige Dossier mit Wortlaut, Rechtsprechung und Stimmen liegt bei den
 ---
 
 ## Verlauf
+
+### 2026-11-28 — Sweep: vier Tote im Oktober, die erste Forschung zur Sicherheit (Konfidenz 70 % → 70 %)
+
+**Befund:** *(1) Sterben in Haft.* Im Oktober starben vier Menschen in ICE-Haft, die Namen stehen im Register. Einer
+wurde mit einer Schlinge um den Hals gefunden, einer unter falschem Namen gemeldet, bis die Rechtsmedizin ihn
+richtigstellte. Den vierten, Fran Gregory Portillo Zapata, führt die Tabelle von ICE unter dem 30.08.; nach dem eigenen
+Bericht der Behörde war das der Tag seiner Festnahme, gestorben ist er am 29.10. Die Nachrichtenagentur EFE zählt ihn als
+30. Toten in ICE-Haft im Jahr 2026 ([El Nacional](https://www.elnacional.com/2026/11/ice-confirma-muerte-de-venezolano-bajo-su-custodia-en-un-hospital-de-texas/)).
+Senator Andy Kim (Demokrat, New Jersey) will die Frist für die öffentlichen Todesberichte von 90 auf 30 Tage senken.
+Er will auch Tote bei Festnahmen erfassen; seit Juni meldet ICE nicht mehr, wer nach der Entlassung aus der Haft stirbt
+([TIME, 19.11.](https://time.com/article/2026/11/19/democratic-senator-ICE-deaths-bill/)). Zu Chaofeng Ge, gestorben im
+August 2025 in Moshannon, zeigen Akten, dass er zweimal um chinesischsprachige Zellennachbarn gebeten hatte
+([Documented NY, 06.11.](https://documentedny.com/2026/11/06/chinese-detainee-chaofeng-ge-ice-neglect-death/)). In
+Port Isabel, Texas, ließ ICE sich von einem Bundesrichter erlauben, zwei Hungerstreikende zwangsernähren zu lassen
+([Guardian, 20.11.](https://www.theguardian.com/us-news/2026/nov/20/ice-cuba-hunger-strike-force-feeding)).
+
+*(2) Schüsse.* Für Oscar Belgal, den Mann aus Marble Hill, lehnte ein Bundesrichter in New York die Freilassung ab. Dass
+ihm vor der Festnahme keine Ladung zugestellt worden war, sei *„merely a technical error“*, und ob die Beamten
+übermäßige Gewalt anwandten, gehöre nicht in dieses Verfahren
+([Guardian, 21.11.](https://www.theguardian.com/us-news/2026/nov/21/new-york-judge-ice-shooting-immigration)). Am 02.11.
+erschoss ein Beamter des Grenzschutzes bei Laredo den 44-jährigen Ernesto Quintana. Laut texanischer Polizei hatte
+Quintana beschleunigt und einen Beamten verletzt, der zweite schoss
+([TPR, 18.11.](https://www.tpr.org/border-immigration/2026-11-18/texas-department-of-public-safety-identifies-laredo-man-fatally-shot-by-border-patrol-agent)).
+
+*(3) Was der Vollzug bringt.* Zum ersten Mal gibt es Forschung zu der Bedingung, an der die Spur am meisten hängt. Forscher
+um John Donohue von der Stanford Law School haben untersucht, was die Abkommen bewirken, mit denen
+lokale Polizei für ICE arbeitet (287(g)), mit FBI-Daten von 2000 bis 2024. Festnahmen wegen kleiner Delikte steigen um
+etwa 7 %, *„with no corresponding decreases in offense rates or serious crime“*
+([Donohue u. a. 2026](https://doi.org/10.3386/w36026), Arbeitspapier, nicht begutachtet). Die Ausweitung seit 2025
+erfassen die Daten nicht. 48 Fachleute, die der Council on Criminal Justice im September versammelte, suchten nach
+den Gründen, warum die Morde seit 2022 zurückgehen. Den verstärkten Einwanderungsvollzug hielten weniger als ein Viertel
+für einen Faktor ([CCJ, 07.10.](https://counciloncj.org/whats-driving-the-homicide-decline/)).
+
+*(4) Was er anrichtet.* In Florida senkte der Vollzug 2025 die Testergebnisse spanischsprachiger Schüler, im Land
+geborener wie zugewanderter ([Figlio & Özek 2025](https://doi.org/10.3386/w34452), Arbeitspapier). Bei hispanischen
+Erwachsenen ging 2023/24 jede zusätzliche Festnahme je 10.000 Nicht-Staatsbürger mit 0,15 schlechten psychischen Tagen
+im Monat einher. Für 2025 finden die Autoren innerhalb der Bundesstaaten keinen solchen Zusammenhang mehr und vermuten,
+dass der Vollzug überall gleichzeitig zugenommen hat
+([Aslım u. a. 2026](https://doi.org/10.64898/2026.07.02.26357125), Preprint).
+
+*(5) Drittstaaten.* Der Supreme Court verhandelt am 09.12. über die Abschiebungen in Drittstaaten
+([DHS v. D.V.D.](https://www.supremecourt.gov/docket/docketfiles/html/public/26-426.html)).
+
+**Deutung:** Die Arbeit von Donohue trifft eine vorregistrierte Bedingung fast wörtlich: Die Kriminalität sinkt dort, wo
+der Vollzug mitarbeitet, nicht stärker als anderswo. Sie stützt die These, kann sie aber nicht tragen. Sie ist nicht
+begutachtet und misst das Programm vor 2025, nicht die Welle danach. Darum bleibt die Konfidenz bei 70 %. Die Toten im
+Oktober setzen die Kurve fort, die das Register zeigt. Die falsch datierte Zeile in der Tabelle von ICE ist ein
+kleiner Fehler, aber er hat eine Richtung: Er schiebt einen Toten in ein abgeschlossenes Jahr und hält das neue Jahr
+leer.
+
+**Gegenbeobachtung (Pflicht):** Die Morde gehen seit 2022 tatsächlich zurück, und das ist ein Gewinn an Sicherheit, den
+Anhänger des Vollzugs für sich verbuchen. Die Fachleute schreiben ihn kaum dem Vollzug zu, widerlegt ist ein Beitrag
+damit aber nicht. Tom Homan, der Grenzbeauftragte des Weißen Hauses, sagte im Mai, die Sterberate in ICE-Haft liege *„far
+below“* der in den Gefängnissen der Staaten und des Bundes (TIME). Bei Laredo wurde ein Beamter verletzt, bevor
+geschossen wurde, und das Ministerium berichtet aus Long Beach von Beamten, die eine wütende Menge umringte, während die
+örtliche Polizei abzog ([DHS, 25.11.](https://www.dhs.gov/news/2026/11/25/dhs-blasts-sanctuary-politicians-california-abandoning-ice-officers-surrounded)).
+Und der Preprint zur psychischen Gesundheit findet für 2025 gerade keinen messbaren Zusammenhang mehr; dass er das mit
+der Allgegenwart des Vollzugs erklärt, ist eine Vermutung der Autoren.
 
 ### 2026-11-28 — Dilley: Weihnachten unter Eid, Thanksgiving offen (Konfidenz 70 % → 70 %)
 

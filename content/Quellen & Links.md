@@ -2805,6 +2805,8 @@ tags:
 | **Video** | [Ökonomin Clara Mattei über die Geschichte von Austeritätspolitik — Jung & Naiv: Folge 822](https://www.youtube.com/watch?v=TDFzziArmEs) |
 | **Notiz** | [[Clara Mattei — Geschichte der Austeritaetspolitik]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Mattei_Austeritaet_Transkript.txt` |
+| **Zweite Quelle** | [Clara Mattei Debunks 4 Myths About Capitalism \| Full Lecture](https://www.youtube.com/watch?v=4C6qXS7ptdk) (Tulsa Community College, FREE, 18.11.2026) |
+| **Transkript** | `Gedankenwelten/Transkripte/Mattei_Vier_Mythen_Transkript.txt` |
 
 ## Markus Reisner — Lage an der Straße von Hormus (April 2026)
 
