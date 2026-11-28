@@ -518,6 +518,9 @@ Auf dem re:publica-Panel verteidigt der CDU-Abgeordnete Johannes Volkmann den Au
 
 Im Oktober 2026 zitiert Hans-Georg Maaßen Steinkes „Plädoyer für die Abschaffung des Verfassungsschutzes“ im Innenausschuss und räumt ein, Steinkes Ausgangspunkt sei ein anderer. Den Schluss teilt er nicht: Steinke will das Verbotsverfahren, Maaßen dem Amt die Beobachtung von Parteien ganz nehmen. In derselben Anhörung wird über minderjährige V-Leute gestritten, und Steinkes Einwand gegen bezahlte Quellen stellt sich dort neu.
 
+### → [[Franziska Davies — Der Holodomor#Genozid oder genozidal|Franziska Davies — Der Holodomor]]
+
+Dasselbe Wort aus derselben Vorsicht: Die Historikerin spricht beim Hunger von 1932/33 von „genozidaler Politik“, weil sich die Absicht nur aus den Maßnahmen lesen lässt; bei Putins Krieg urteilt sie deutlicher.
 
 ---
 

@@ -515,6 +515,13 @@ Wüstenberg teilt Scherbakowas Grundsatz und zeigt ihn an Albanien, wo ohne Aufa
 
 Selenskyj nennt Putin „einen durch und durch sowjetischen Menschen“ und die Sowjetunion ein Aquarium, das zerfällt, weil die Fische vergleichen. Scherbakowas Neunziger zeigen, warum das Vergleichen allein nicht reichte, und Selenskyjs Waffenruhe an der jetzigen Linie ist die Probe auf ihren Satz vom aufgezwungenen Quasi-Frieden.
 
+### → [[Franziska Davies — Der Holodomor#Warum so wenige sprachen|Franziska Davies — Der Holodomor]]
+
+Die ukrainische Seite desselben Schweigens: Bauern ohne Tagebücher, Täter, die aus Scham schwiegen, und ein Hunger, den die sowjetische Ideologie nie stattfinden ließ.
+
+### → [[Franziska Davies — Die Ukraine als Nation#Perejaslaw, zwei Lesarten eines Schwurs|Franziska Davies — Die Ukraine als Nation]]
+
+Woher Putins Geschichtsstoff kommt: Die „Wiedervereinigung“ von Perejaslaw ist ein Mythos des 19. Jahrhunderts, entstanden als Antwort auf die ukrainische Nationalbewegung.
 
 ---
 

@@ -357,6 +357,9 @@ Der Schlussvortrag derselben Ringvorlesung: Creuzberger fragt, wessen Tote das d
 
 Was Creuzberger dem deutschen Gedächtnis vorhält, sagt der ukrainische Präsident aus der eigenen Familie: Seine Verwandten wurden von den Nazis ermordet, die Ukraine war ganz besetzt. Er geht dabei weiter als der Historiker und sagt, Russland sei gar nicht besetzt gewesen, was an Krasnodar und am Kaukasus scheitert.
 
+### → [[Franziska Davies — Die Ukraine als Nation#Schewtschenko und Gogol|Franziska Davies — Die Ukraine als Nation]]
+
+Das Kapitel, das hier nur am Ende vorkommt: wie die Ukraine im deutschen Blick hinter Russland verschwand, bis hin zu Gogol, den man für einen Russen hielt.
 
 ---
 

@@ -279,6 +279,10 @@ Münkler erzählt die Geschichte der Repräsentation als Filter, der die Demokra
 
 Ardalan Ibrahim erzählt im selben Studio Baberowskis „Am Volk vorbei“ als Parteiprogramm: Wahl als Aristokratie, Athen und das Los als eigentliche Demokratie, die Pyramide als Naturprozess. Beim Staatsvolk stellt er die Frage dessen, der am Rand steht.
 
+### → [[Franziska Davies — Der Holodomor#Ein Hunger, der zum Werkzeug wurde|Franziska Davies — Der Holodomor]]
+
+Nicht geplant, aber benutzt: Die Historikerin liest aus den Maßnahmen eine Richtung gegen die ukrainische Nation, wo Baberowski die Dynamik der Gewalt selbst sieht.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

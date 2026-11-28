@@ -264,6 +264,10 @@ Christine Schliesser legt Bonhoeffer so aus, dass auch Nicht-Handeln eine Handlu
 ### → [[Christoph Safferling — Nuernberg und die Ohnmacht des Voelkerrechts#Im Keller der Rosenburg|Christoph Safferling — Nürnberg und die Ohnmacht des Völkerrechts]]
 Fleming zeigt das Archiv, das schon im Krieg für das Recht arbeitete, Safferling, was danach in Westdeutschland mit dem Recht geschah: Staatsanwälte leisteten Mosaikarbeit über Zeugen in New York und Haifa, ohne diplomatische Beziehungen nach Polen, also ohne das Material, dessen Weg Fleming verfolgt.
 
+### → [[Franziska Davies — Der Holodomor#Man konnte es wissen|Franziska Davies — Der Holodomor]]
+
+Ein Jahrzehnt früher dasselbe Muster: Gareth Jones berichtete vom Hunger in der Ukraine, Walter Duranty von der *New York Times* sprach von Engpässen, und geglaubt wurde, was man glauben wollte.
+
 ---
 
 ## Weiterdenken

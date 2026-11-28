@@ -33,8 +33,10 @@ hochgesetztes `aktualisiert:`.
 
 ## 2026-11-28 · Holodomor-Gedenktag
 
-Am vierten Samstag im November, um 16 Uhr, steht die Ukraine still und stellt Kerzen ins Fenster. Sie gedenkt der Millionen Menschen, die 1932/33 verhungerten, in einem Hunger, den die sowjetische Führung unter Stalin herbeigeführt hatte. *Holodomor* heißt Tötung durch Hunger. Präsident Leonid Kutschma führte den Gedenktag 1998 per Dekret ein, Kanada begeht ihn seit 2008. Im Westen kannten ihn lange nur wenige; 2022 nannte der Bundestag den Holodomor ein Menschheitsverbrechen und teilte die Einordnung als Völkermord. Die Notes fragen, wessen Tote ein Land erinnert und warum diese so lange fehlten.
+Am vierten Samstag im November, um 16 Uhr, hält die Ukraine eine Schweigeminute, und auf den Plätzen, an den Denkmälern und in den Kirchen brennen Kerzen. Sie gedenkt der Millionen Menschen, die 1932/33 verhungerten, in einem Hunger, den die sowjetische Führung unter Stalin herbeigeführt hatte. *Holodomor* heißt Tötung durch Hunger. Präsident Leonid Kutschma führte den Gedenktag 1998 per Dekret ein, Kanada begeht ihn seit 2008. Im Westen kannten ihn lange nur wenige; 2022 nannte der Bundestag den Holodomor ein Menschheitsverbrechen und teilte die Einordnung als Völkermord. Die Notes fragen, wessen Tote ein Land erinnert und warum diese so lange fehlten.
 
+- [[Franziska Davies — Der Holodomor]]
+- [[Franziska Davies — Die Ukraine als Nation]] — der erste Teil des Gesprächs: wie die Ukraine zwischen zwei Imperien zur Nation wurde
 - [[Irina Scherbakowa — Der lange Schatten des Stalinismus]] — der Terror und der Hunger, mit dem, was die Forschung über die Zahl der Toten weiß
 - [[Stefan Creuzberger — Geschichtspolitik Deutschland und Russland]] — warum die Bundesrepublik die Toten im Osten so lange kaum sah
 - [[Irina Scherbakowa und Alice Bota — Erinnern ist Widerstand]] — wie Russland die Erinnerung besetzt und was Memorial dagegenhält

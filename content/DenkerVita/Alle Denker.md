@@ -222,6 +222,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Dietmar Dath|Dietmar Dath]]** — Schriftsteller, Journalist und Übersetzer (*1970; Spex-Chefredakteur, FAZ), marxistischer Science-Fiction-Romancier; Verschwendung als Überschuss, Produktion statt bloßer Verteilung, Science Fiction als Denkmaschine; *Die Abschaffung der Arten*, *Maschinenwinter*, *Niegeschichte*, *Gentzen*
 
+**[[DenkerVita/Franziska Davies|Franziska Davies]]** — Osteuropa-Historikerin (ZZF Potsdam), erzählt die Ukraine, Polen und Russland vom Rand des Imperiums her; Holodomor als genozidale Gewalt, Kritik am deutschen Blick auf Moskau
+
 **[[DenkerVita/Riwan Driouich|Riwan Driouich]]** — Politische Ökonomie / Postwachstum, erklärt den Aufstieg der extremen Rechten aus der Wachstumsabhängigkeit eines stagnierenden Kapitalismus
 
 ## E

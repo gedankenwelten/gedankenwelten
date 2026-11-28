@@ -28,6 +28,10 @@ Die Gedankenwelten (luc)
 >
 > Der Hunger von 1932/33 war nicht gegen die Ukraine geplant, aber er wurde gegen sie benutzt. Die Historikerin Franziska Davies erzählt, wie Stalin einer Nation das Rückgrat brechen wollte und warum so lange kaum jemand davon sprach.
 
+> **28.11.** — [[Zeitgeist/Franziska Davies — Die Ukraine als Nation|Franziska Davies — Die Ukraine als Nation]]
+>
+> Eine Sprache, die es angeblich nicht gab, wurde trotzdem verboten. Die Historikerin Franziska Davies erzählt, wie die Ukraine zwischen zwei Imperien zur Nation wurde, und warum ihre Geschichte ohne die jüdische nicht zu verstehen ist.
+
 > **25.11.** — [[Zeitgeist/Thomas Biebricher — Die Krise der Konservativen|Thomas Biebricher — Die Krise der Konservativen]]
 >
 > Konservativ heißt bewahren. Thomas Biebricher fragt, warum ausgerechnet Konservative das disruptivste Wirtschaftssystem verteidigen, und zieht die Grenze nach rechts dort, wo jemand das Haus einreißen will.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Die Energiewende sei gescheitert, heißt es. Michael Liebreich hält dagegen: Sie gelingt, nur sieht sie anders aus, als man dachte. Ein Modell aus vier Zeilen zeigt, wie die Fossilen verdrängt werden, ohne Verbot.
 
-> **25.11.** — [[Zeitgeist/Anita Engels — Klimawende und kollektives Handeln|Anita Engels — Klimawende und kollektives Handeln]]
->
-> Die Wissenschaft hat das Problem längst beschrieben, und es hat wenig geändert. Die Soziologin Anita Engels erklärt, warum die Klimawende stockt, und macht aus jedem Grund einen Ansatzpunkt.
-
-> → *21 weitere in* [[Zeitgeist]]
+> → *22 weitere in* [[Zeitgeist]]
 
 ### Spuren
 

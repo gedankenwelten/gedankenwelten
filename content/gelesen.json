@@ -10,8 +10,8 @@
   },
   {
    "pfad": "/DenkerVita/Manuel-Koschi-Politik",
-   "leser": 55,
-   "aufrufe": 62
+   "leser": 56,
+   "aufrufe": 63
   },
   {
    "pfad": "/DenkerVita/Hans-Maggi",
@@ -49,14 +49,14 @@
    "aufrufe": 21
   },
   {
-   "pfad": "/DenkerVita/Der-Dara",
-   "leser": 16,
+   "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
+   "leser": 17,
    "aufrufe": 17
   },
   {
-   "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
+   "pfad": "/DenkerVita/Der-Dara",
    "leser": 16,
-   "aufrufe": 16
+   "aufrufe": 17
   },
   {
    "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
@@ -335,8 +335,8 @@
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
-     "leser": 8,
-     "aufrufe": 8
+     "leser": 9,
+     "aufrufe": 9
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
@@ -364,7 +364,17 @@
      "aufrufe": 5
     },
     {
+     "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
+     "leser": 5,
+     "aufrufe": 5
+    },
+    {
      "pfad": "/Denker/Erich-Fromm-Psychoanalyse-des-Faschismus",
+     "leser": 5,
+     "aufrufe": 5
+    },
+    {
+     "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
      "leser": 5,
      "aufrufe": 5
     },
@@ -382,16 +392,6 @@
      "pfad": "/DenkerVita/Sascha-Chaimowicz",
      "leser": 4,
      "aufrufe": 5
-    },
-    {
-     "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-     "leser": 4,
-     "aufrufe": 4
-    },
-    {
-     "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-     "leser": 4,
-     "aufrufe": 4
     },
     {
      "pfad": "/DenkerVita/Hartmut-Rosa",
@@ -620,8 +620,8 @@
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
-     "leser": 55,
-     "aufrufe": 62
+     "leser": 56,
+     "aufrufe": 63
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
@@ -659,14 +659,14 @@
      "aufrufe": 21
     },
     {
-     "pfad": "/DenkerVita/Der-Dara",
-     "leser": 16,
+     "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
+     "leser": 17,
      "aufrufe": 17
     },
     {
-     "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
+     "pfad": "/DenkerVita/Der-Dara",
      "leser": 16,
-     "aufrufe": 16
+     "aufrufe": 17
     },
     {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
@@ -945,18 +945,18 @@
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
-     "leser": 100,
-     "aufrufe": 112
+     "leser": 101,
+     "aufrufe": 113
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-     "leser": 80,
-     "aufrufe": 91
+     "leser": 81,
+     "aufrufe": 92
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-     "leser": 67,
-     "aufrufe": 74
+     "leser": 68,
+     "aufrufe": 75
     },
     {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
@@ -1250,18 +1250,18 @@
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
-     "leser": 100,
-     "aufrufe": 112
+     "leser": 101,
+     "aufrufe": 113
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-     "leser": 80,
-     "aufrufe": 91
+     "leser": 81,
+     "aufrufe": 92
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-     "leser": 67,
-     "aufrufe": 74
+     "leser": 68,
+     "aufrufe": 75
     },
     {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
@@ -1540,16 +1540,16 @@
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
-     "leser": 42,
-     "aufrufe": 42
-    },
-    {
-     "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 23,
-     "aufrufe": 23
+     "leser": 43,
+     "aufrufe": 43
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
+     "leser": 24,
+     "aufrufe": 24
+    },
+    {
+     "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
      "leser": 23,
      "aufrufe": 23
     },
@@ -1594,12 +1594,12 @@
      "aufrufe": 10
     },
     {
-     "pfad": "/DenkerVita/Christian-Bauckhage",
-     "leser": 8,
-     "aufrufe": 8
+     "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
+     "leser": 9,
+     "aufrufe": 9
     },
     {
-     "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
+     "pfad": "/DenkerVita/Christian-Bauckhage",
      "leser": 8,
      "aufrufe": 8
     },
@@ -1799,11 +1799,6 @@
      "aufrufe": 3
     },
     {
-     "pfad": "/DenkerVita/Leonie-Heims",
-     "leser": 3,
-     "aufrufe": 3
-    },
-    {
      "pfad": "/Zeitgeist/Susan-Neiman-Nennen-wir-es-boese",
      "leser": 2,
      "aufrufe": 2
@@ -1825,6 +1820,11 @@
     },
     {
      "pfad": "/Zeitgeist/Morpheus-Whistleblower-mundtot-machen",
+     "leser": 2,
+     "aufrufe": 2
+    },
+    {
+     "pfad": "/Zeitgeist/Philipp-Blom-Die-strauchelnde-Welt",
      "leser": 2,
      "aufrufe": 2
     }

@@ -366,6 +366,9 @@ Sanyal will verstehen, ohne zu teilen, und warnt: Wer den anderen ein Monster ne
 
 Selenskyj teilt Thumanns Blick auf den Antrieb („egal, wer Präsident ist, solange Putin da ist“). Er glaubt aber, vorbeugende Sanktionen hätten den Angriff 2022 verhindert, und widerspricht damit der Folgerung, auf das Verhalten des Westens komme es kaum an.
 
+### → [[Franziska Davies — Die Ukraine als Nation#Ein Imperium, das sich für eine Nation hält|Franziska Davies — Die Ukraine als Nation]]
+
+Auch die Historikerin sieht Russland aus sich selbst heraus handeln, datiert den Antrieb aber älter: eine Nation, die sich über das Imperium definiert, mit einer Arroganz gegenüber der Ukraine, die weit über Putin hinausreicht.
 
 ---
 
