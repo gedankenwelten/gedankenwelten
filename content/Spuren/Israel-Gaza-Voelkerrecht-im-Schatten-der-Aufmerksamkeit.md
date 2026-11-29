@@ -10,10 +10,10 @@ tags:
   - geopolitik
   - year-2026
 status: offen
-konfidenz: 50%
+konfidenz: 47%
 review-takt: 21-tage
 eroeffnet: 2026-06-14
-aktualisiert: 2026-11-08
+aktualisiert: 2026-11-29
 presseschau_aktualisiert: 2026-08-24
 description: "Recht wird nicht verweigert, sondern vertagt — bis niemand mehr hinsieht. Eine Spur über das Versanden der Rechenschaft, wenn die Kameras weiterziehen."
 ---
@@ -41,7 +41,7 @@ description: "Recht wird nicht verweigert, sondern vertagt — bis niemand mehr 
 
 ## Die These
 
-> **Stand (Konfidenz 50 %, seit 08.11.2026):** Während die Aufmerksamkeit abebbt, läuft die humanitäre Krise trotz
+> **Stand (Konfidenz 47 %, seit 29.11.2026):** Während die Aufmerksamkeit abebbt, läuft die humanitäre Krise trotz
 > „Waffenstillstand" weiter, und die völkerrechtlichen Verfahren bewegen sich in extremer Langsamkeit.
 > **Recht wird nicht verweigert, sondern vertagt** — Fristen bis 2027/2029, Haftbefehle ohne Vollzug —
 > bis der öffentliche Druck versandet. Die nachlassende Aufmerksamkeit korreliert mit nachlassender
@@ -61,6 +61,102 @@ description: "Recht wird nicht verweigert, sondern vertagt — bis niemand mehr 
 **Kalt, wenn:** dauerhafte politische Lösung, Thema legitim abgeschlossen.
 
 ## Verlauf
+
+### 2026-11-29 — Ein Urteil nach sieben Jahren, anderswo (Konfidenz 50 % → 47 %)
+
+**Befund:** *(1) Was gehalten hat, zuerst.* Am **19.11.** stellte der Internationale Gerichtshof im Verfahren Gambia
+gegen Myanmar fest, dass Myanmar an den Rohingya Völkermord begangen hat. Das Urteil ist endgültig, Myanmar soll binnen
+zwei Jahren zur Wiedergutmachung vortragen ([UN News, 19.11.](https://news.un.org/en/story/2026/11/1168836)). Neun der
+fünfzehn Richter trugen es; eingereicht war die Klage 2019
+([Reuters, Nachdruck Spokesman-Review, 20.11.](https://www.spokesman.com/stories/2026/nov/20/myanmar-genocide-judgment-may-bolster-gaza-case-ag/)).
+Südafrikas Außenminister Ronald Lamola nannte es einen Präzedenzfall von *„great significance“* für die Klage gegen
+Israel, über die laut Reuters nicht vor 2029 verhandelt wird. Am **23.11.** erklärte Bundesrichter Jesse Furman in New
+York den Teil der Sanktionsverfügung, der Dienste für den Strafgerichtshof verbietet, für verfassungswidrig, dauerhaft
+und für alle, nicht nur für die Kläger; die Sanktionen insgesamt bleiben
+([The Intercept, 24.11.](https://theintercept.com/2026/11/24/icc-sanctions-palestine-israel-human-rights/), Klägerin ist
+DAWN). Das Europaparlament forderte am **25.11.** mit 438 zu 168 Stimmen, das Abwehrgesetz gegen die Sanktionen zu
+aktivieren ([europawire, 26.11.](https://news.europawire.eu/european-parliament-urges-coordinated-eu-safeguards-for-the-international-criminal-court/eu-press-release/2026/11/26/10/55/04/189604/)).
+Großbritannien sanktionierte am **17.11.** erstmals acht Bau- und Immobilienfirmen aus den Siedlungen
+([gov.uk](https://www.gov.uk/government/news/uk-cracks-down-on-companies-building-settlements-in-the-west-bank-and-groups-blocking-aid-access-into-gaza)).
+
+*(2) Die Gerichte im eigenen Fall.* Beim IGH gibt es im Verfahren Südafrika gegen Israel weiter keinen Eintrag nach dem
+22.09. ([ICJ, Fall 192](https://www.icj-cij.org/case/192), abgerufen am 29.11.). Beim Strafgerichtshof fanden wir in der
+Palästina-Situation keine öffentliche Entscheidung, keine Festnahme, kein Ersuchen; die Seiten des Gerichts ließen sich
+nicht lesen, das ist also ein Suchbefund. Zum Vergleich, im selben Gericht: Putin besuchte am 19. und 20.11.
+Tadschikistan, wurde nicht festgenommen, und Tadschikistan erklärte am 20.11. seinen Austritt. Human Rights Watch zählt
+damit sieben angekündigte Austritte und zitiert die Richter vom Juni, die Immunität von Regierungschefs dritter Staaten
+sei vor dem Gericht *„not opposable“*
+([HRW, Briefing zur Versammlung, Nachdruck Mirage News](https://www.miragenews.com/hrw-briefing-note-for-25th-icc-assembly-of-1782334/)).
+Die Vertragsstaatenversammlung beginnt morgen in Den Haag.
+
+*(3) Israel ohne neue Regierung.* Die Knesset ist seit dem 10.11. vereidigt, Netanjahu regiert geschäftsführend. Den
+Auftrag hat Gadi Eisenkot (Yashar), den 67 der 120 Abgeordneten empfahlen, Frist 06.12.
+([ABC, 26.11.](https://www.abc.net.au/news/2026-11-26/eisenkot-vows-to-form-israeli-government-by-end-of-week/107429976)).
+Am 28.11. bot Netanjahu ihm in einer Rotation die erste Amtszeit als Regierungschef an; Eisenkot gab ihm 24 Stunden
+([Times of Israel, 28.11.](https://www.timesofisrael.com/in-major-concession-netanyahu-offers-eisenkot-first-turn-as-pm-in-unity-government/)).
+
+*(4) Die EU, wieder „noch nicht“.* Die Kommission habe beim Abwehrgesetz *„yet to act“*, schreibt Human Rights Watch
+(ebd.). Eine Bürgerinitiative für die Aussetzung des Assoziierungsabkommens wurde am 12.11. mit mehr als einer Million
+Unterschriften eingereicht, die Kommission muss bis Mai 2027 antworten
+([Eunews, 12.11.](https://www.eunews.it/en/2026/11/12/the-eu-commission-is-due-to-respond-by-may-to-the-request-to-suspend-the-agreement-with-israel/)).
+In der Plenardebatte am 24.11. sagte Kommissarin Hadja Lahbib: *„we are deadlocked in our positions“*; die Aussetzung
+des Abkommens liege seit 14 Monaten auf Eis, sagte die Abgeordnete Cecilia Strada
+([Eunews, 24.11.](https://www.eunews.it/en/2026/11/24/gaza-is-back-on-the-agenda-at-the-plenary-session-in-strasbourg-and-meps-are-insisting-stop-the-agreement-with-israel-but-the-debate-leaves-a-bitter-taste/)).
+
+*(5) Die Lage der Menschen.* OCHA zählt nach Angaben des Gesundheitsministeriums seit Beginn der Waffenruhe **1.679
+Getötete und 6.100 Verletzte**, Stand 23.11. (am 02.11.: 1.593); 600 Helfer sind seit Oktober 2023 getötet worden
+([OCHA, 26.11.](https://www.ochaopt.org/content/humanitarian-situation-report-26-november-2026)). Die Lieferungen über
+Ägypten, die Israel am 01.11. ausgesetzt hatte, liefen nach vier Tagen wieder; der befürchtete Einbruch bei den warmen
+Mahlzeiten blieb aus. Das Welternährungsprogramm verteilt wegen fehlenden Geldes nur noch jeden zweiten Monat
+([OCHA, 18.11.](https://www.ochaopt.org/content/humanitarian-situation-report-18-november-2026)). Mit dem Winter kam
+Regen in die Zelte; über 40.000 Unterkünfte wurden beschädigt, ein neun Monate altes Kind starb an Unterkühlung
+(OCHA, 18.11.). Eine begonnene Entwaffnung der Hamas meldet niemand; das Board of Peace drängt Israel, die nächsten
+Schritte des Plans freizugeben: *„We've run out of time to wait“*
+([Israel Hayom, 29.11.](https://www.israelhayom.com/2026/11/29/us-presses-israel-to-advance-trumps-gaza-plan)).
+
+*(6) Westjordanland.* Armee und Inlandsgeheimdienst verzeichnen 2026 bisher 42 % mehr „nationalistische“ Straftaten von
+Siedlern als im ganzen Jahr 2025, als es 867 waren; Eisenkot nennt das *„Jewish terror“*
+([Times of Israel, 29.11.](https://www.timesofisrael.com/palestinian-vehicles-burned-overnight-video-shows-settler-shoving-spanish-reporter/)).
+Laut Peace Now hat der Planungsrat 2026 bisher 13.479 Wohneinheiten in Siedlungen vorangebracht, 1.515 davon in der Zeit
+der geschäftsführenden Regierung ([Peace Now](https://peacenow.org.il/en/advancement-of-1515hu)).
+
+*(7) Der Tag.* Zum Welttag der Solidarität mit dem palästinensischen Volk, heute, schreibt UN-Generalsekretär Guterres:
+*„solidarity must mean more than bearing witness to suffering. It must mean acting to end it — and putting a stop to the
+unlawful occupation.“* ([UN, SG/SM/23391](https://press.un.org/en/2026/sgsm23391.doc.htm)). Gerichte nennt er nicht.
+
+*(8) Die Aufmerksamkeit.* Die GDELT-Abfrage wie am 08.11.: November 0,28 % (Oktober 0,36 %), nach Juni und April der niedrigste
+Monat seit September 2025; Spitzen am 08. und 15.11.
+([GDELT, abgefragt am 29.11.](https://api.gdeltproject.org/api/v2/doc/doc?query=gaza%20sourcelang:english&mode=timelinevol)).
+Im Oktober fehlen 13 Tage, im November vier.
+
+**Deutung:** Das Urteil zu Myanmar trifft eine der registrierten Widerlegungsbedingungen fast wörtlich: Die langen Fristen
+im eigenen Fall sind ICJ-Normaltempo. Sieben Jahre von der Klage zum Urteil, und Südafrikas eigener Fall liegt im Takt,
+den es am 17.09. selbst beantragt hatte. Die gerichtliche Säule der These trägt damit noch weniger als seit dem 17.09.
+Der Vergleich mit Putin schwächt eine zweite Verbindung. Dass Haftbefehle folgenlos bleiben, gilt auch dort, wo die
+Aufmerksamkeit hoch ist; mit dem Nachlassen der Berichte über Gaza hat es wenig zu tun. Dazu kommt, dass in diesem Monat
+die Aufmerksamkeit weiter fiel, während ein Gericht in New York, das Europaparlament und London handelten. Für die
+behauptete Kopplung ist das die falsche Richtung. Getragen wird die These weiter von der politischen Schiene. Die
+Kommission hat wieder nicht entschieden, und mit der Bürgerinitiative kommt eine neue Frist hinzu, Mai 2027. Die
+humanitäre Lage hat sich nicht verbessert, zwei befürchtete Verschlechterungen sind aber ausgeblieben. Die Konfidenz
+sinkt um drei Punkte. Über die Absicht der Kommission sagt dieser Sweep so wenig wie der letzte.
+
+*Worauf wir schauen:* die Vertragsstaatenversammlung (30.11.–07.12.); ob Eisenkot bis zum 06.12. eine Regierung bildet,
+dann stellt sich die Immunitätsfrage für Netanjahu neu; Südafrikas Replik im November 2027.
+
+**Gegenbeobachtung (Pflicht):** **(1)** Das Urteil zu Myanmar kann den eigenen Fall auch beschleunigen oder verschärfen,
+weil der Gerichtshof jetzt einen Maßstab für den Vorsatz gesetzt hat. Wer es als Beleg für bloßes Normaltempo liest,
+übersieht, dass sich die Rechtslage bewegt hat. Juristen warnen in Just Security, das Urteil mache das
+Völkermordrecht unsicherer, und nennen dabei Israel
+([Just Security, 23.11.](https://www.justsecurity.org/165595/gambia-myanmar-unsettling-law-of-genocide/)). **(2)** Israel
+begründet die Lage mit der Hamas. Der Leiter der Behörde COGAT sagte, solange die Hamas sich weigere, die Waffen
+abzugeben, *„it bears direct responsibility“* ([JPost, 24.11.](https://www.jpost.com/middle-east/article-915924)); seit
+der Waffenruhe wurden laut Armee sieben Soldaten und ein ziviler Auftragnehmer getötet
+([France 24, 18.11.](https://www.france24.com/en/middle-east/20261118-gazans-flee-shelters-as-israeli-army-launches-ground-operation-beyond-yellow-line)).
+Der Generaldirektor des Board of Peace, Nickolay Mladenov, sagt beides: eine Waffenruhe, in der Zivilisten sterben, sei keine,
+die die Menschen in Gaza spüren, und auch Waffen und Tunnel untergrüben den Prozess (JPost, ebd.). **(3)** Die
+austretenden Staaten begründen ihren Schritt mit der Politisierung des Gerichts (HRW, ebd.); das ist ein Vorwurf, kein
+Befund, aber er zeigt, dass Folgenlosigkeit auch gewollt sein kann. **(4)** Die Opferzahlen stammen vom Ministerium unter
+der De-facto-Behörde. **(5)** Das „noch nicht“ der EU kann weiter an den Abstimmungsregeln liegen.
 
 ### 2026-11-08 — Dreimal „noch nicht“ (Konfidenz 48 % → 50 %)
 
@@ -489,6 +585,15 @@ sind **nicht per se** Beweis strategischer Vertagung. Der Waffenstillstand brach
 > markiert. Russland fehlt im Spektrum weiter, China ist nur aus zweiter Hand zitiert.
 
 
+> [!question] Sweep 29.11.2026 — der Welttag als Sog
+> Dieser Sweep fiel auf den Welttag der Solidarität, und eine andere Werkstatt-Sitzung schrieb gleichzeitig die
+> Tageskarte dazu. Das zieht in eine Richtung: Ein Tag der Solidarität lädt ein, die These zu bestätigen. Darum stand
+> das Urteil zu Myanmar zuerst da, obwohl es auf den ersten Blick die Spur stützt („das Gericht kann es ja“). Beim
+> zweiten Hinsehen schwächt es sie, weil es zeigt, wie lange ein solches Verfahren auch ohne Vertagung dauert. Der
+> Vergleich mit Putin war der verordnete Prüfschritt, und er hat wieder etwas gezeigt, was die Spur ungern sieht:
+> Folgenlosigkeit gibt es auch bei voller Aufmerksamkeit. Drei Angaben sind herausgefallen, weil sie sich an der Seite
+> nicht fanden, darunter ein Zitat der EU-Außenbeauftragten. Russland fehlt im Spektrum weiter.
+
 ## Stimmenspektrum
 
 *Tiefen-Sweep 08.11.2026 — Rechenschaft und Hilfe stocken, die Institution wird bedrängt:*
@@ -566,6 +671,11 @@ Ein Vergleichsfall außerhalb von Gaza: Chlorbomben der sudanesischen Armee sind
 ### → [[Christoph Safferling — Nuernberg und die Ohnmacht des Voelkerrechts]]
 
 Ein Völkerrechtler nennt die Achse, die diese Spur noch nicht misst: die Verhinderungspflicht der Vertragsstaaten und eine mögliche Prüfung deutscher Beihilfe durch den Generalbundesanwalt. Ob sich unter den Pressebedingungen in Gaza ein Völkermord feststellen lässt, beantwortet er mit „Nein“.
+
+### → [[Karim El-Gawhary — Subjekte ihrer eigenen Geschichte]]
+
+Der Kompass eines Korrespondenten, „Völkerrecht, Menschenrechte, Rechtsstaatlichkeit“: Karim El-Gawhary über ängstliche Redaktionen, die zwei deutschen Lehren aus dem Holocaust und das Wort Besatzung (Jung & Naiv 857, 15.10.2026). Seine Prognose, ein Wahlsieg des Likud ändere wenig, entstand vor der Knesset-Wahl.
+
 
 ## Quellen
 

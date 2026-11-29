@@ -251,6 +251,10 @@ Die Note verarbeitet Ben-Gvirs Podcast-Aufruf zu nächtlichen Tötungen und die 
 
 Die Gewaltforscherin Hanna Pfeifer trennt die Legitimation von Gewalt von ihrer Legitimität und nennt Selbstverteidigung legitim; Simone Weil hält dagegen, dass Gewalt auch die Seele dessen versteinert, der sie zu Recht ausübt. Ayalons gerechter Krieg mit Verfallsdatum steht zwischen beiden.
 
+### → [[Karim El-Gawhary — Subjekte ihrer eigenen Geschichte]]
+
+Ayalons zweite Schin-Bet-Lektion, gesagt von einem Korrespondenten, der 35 Jahre aus Kairo berichtete: „Es wird keine Sicherheit für Israelis geben, wenn es keine Rechte für Palästinenser gibt.“ Wo Ayalon das Wort Genozid juristisch ablehnt, lässt El-Gawhary es liegen und redet über die Struktur der Besatzung.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

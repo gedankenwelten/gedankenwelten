@@ -3,6 +3,9 @@ title: Known Speakers — DenkerVita Index
 tags: [meta]
 ---
 
+## Karim El-Gawhary
+**Status:** ✓ Vollanalyse — [[DenkerVita/Karim El-Gawhary]]
+
 ## Hanno Sauer
 **Status:** ✓ Vollanalyse — [[DenkerVita/Hanno Sauer]]
 

@@ -252,6 +252,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Eva von Redecker|Eva von Redecker]]** — Philosophin, kritische Theoretikerin; Sorgearbeit als privatisiertes Eigentum, Bleibefreiheit als Freiheitsbegriff, neuer Faschismus als Phantombesitz-Logik; Autorin *Revolution für das Leben*, *Bleibefreiheit*, *Dieser Drang nach Härte*
 
+**[[DenkerVita/Karim El-Gawhary|Karim El-Gawhary]]** — Journalist, Nahost-Korrespondent in Kairo seit 1991 (taz, ARD-Hörfunk, 22 Jahre ORF), der Menschen zu Subjekten ihrer eigenen Geschichte machen will
+
 **[[DenkerVita/Giulia Enders|Giulia Enders]]** — Ärztin, Gastroenterologin und Wissenschaftskommunikatorin (*1990, Mannheim); Science-Slam-Siegerin 2012; *Darm mit Charme* (2014, über 40 Sprachen) machte den Darm salonfähig; *Organisch* (2025)
 
 ## F

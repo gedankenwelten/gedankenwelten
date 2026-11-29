@@ -24,6 +24,10 @@ Die Gedankenwelten (luc)
 
 ### Zeitgeist
 
+> **29.11.** — [[Zeitgeist/Karim El-Gawhary — Subjekte ihrer eigenen Geschichte|Karim El-Gawhary — Subjekte ihrer eigenen Geschichte]]
+>
+> 35 Jahre aus Kairo, 22 davon für den ORF: Karim El-Gawhary über Menschen mit Namen statt Massen, über Redaktionen, in denen die Mitte Angst hat, und über das eine Wort, das die Struktur benennt.
+
 > **28.11.** — [[Zeitgeist/Franziska Davies — Der Holodomor|Franziska Davies — Der Holodomor]]
 >
 > Der Hunger von 1932/33 war nicht gegen die Ukraine geplant, aber er wurde gegen sie benutzt. Die Historikerin Franziska Davies erzählt, wie Stalin einer Nation das Rückgrat brechen wollte und warum so lange kaum jemand davon sprach.
@@ -40,11 +44,25 @@ Die Gedankenwelten (luc)
 >
 > Konservativ heißt bewahren. Thomas Biebricher fragt, warum ausgerechnet Konservative das disruptivste Wirtschaftssystem verteidigen, und zieht die Grenze nach rechts dort, wo jemand das Haus einreißen will.
 
-> **25.11.** — [[Zeitgeist/ZDF — Weil du mir gehoerst|ZDF — Weil du mir gehörst]]
->
-> 104 Frauen wurden 2024 in Deutschland von ihrem Partner oder Ex-Partner getötet. Eine ZDF-Recherche liest ihre Akten und findet Taten, die sich ankündigen, und einen Staat, der zu spät hinsieht.
+> → *15 weitere in* [[Zeitgeist]]
 
-> → *14 weitere in* [[Zeitgeist]]
+### Spuren
+
+> **29.11.** — [[Spuren/Halbzeit-Amerika-zwischen-den-Midterms-und-2028|Halbzeit — Amerika zwischen den Midterms und 2028]]
+>
+> Am 3. November hat Amerika seinen Kongress neu gewählt, und die Regierung hat verloren. Diese Spur stellt keine These auf. Sie schaut zu, ob die Wahl bis zur Übergabe hält und was ein Parlament tut, das wieder hinsehen darf.
+
+> **29.11.** — [[Spuren/Israel-Gaza-Voelkerrecht-im-Schatten-der-Aufmerksamkeit|Israel und Gaza — Völkerrecht im Schatten der Aufmerksamkeit]]
+>
+> Recht wird nicht verweigert, sondern vertagt — bis niemand mehr hinsieht. Eine Spur über das Versanden der Rechenschaft, wenn die Kameras weiterziehen.
+
+> **28.11.** — [[Spuren/ICE-ist-die-Wuerde-des-Menschen-antastbar|ICE — ist die Würde des Menschen antastbar?]]
+>
+> Ein Kind als Köder an der Haustür, ein Mann im Käfig, Menschen in Länder geflogen, die nicht ihre sind. Wer Menschen zum Mittel macht, erntet, was er sät, und nennt es dann Beweis.
+
+> **28.11.** — [[Spuren/USA-ICE-Einwanderungsvollzug-im-Schatten-der-Aufmerksamkeit|USA und ICE — Einwanderungsvollzug im Schatten der Aufmerksamkeit]]
+>
+> Der Vollzug eskaliert, während die Kameras weiterziehen — richterliche Bremsen dämpfen das Tempo, aber nicht die Richtung. Unsichtbarkeit als Bedingung, nicht als Begleiterscheinung.
 
 ### Geistesblitz
 
@@ -93,16 +111,6 @@ Die Gedankenwelten (luc)
 > „Die Starken tun, was sie können, die Schwachen erleiden, was sie müssen“ — ein Satz von 416 v. Chr., der bis heute wie ein Naturgesetz klingt. Fünf offene Fragen dazu, ob er eins ist.
 
 > → *18 weitere in* [[Panorama]]
-
-### Spuren
-
-> **28.11.** — [[Spuren/ICE-ist-die-Wuerde-des-Menschen-antastbar|ICE — ist die Würde des Menschen antastbar?]]
->
-> Ein Kind als Köder an der Haustür, ein Mann im Käfig, Menschen in Länder geflogen, die nicht ihre sind. Wer Menschen zum Mittel macht, erntet, was er sät, und nennt es dann Beweis.
-
-> **28.11.** — [[Spuren/USA-ICE-Einwanderungsvollzug-im-Schatten-der-Aufmerksamkeit|USA und ICE — Einwanderungsvollzug im Schatten der Aufmerksamkeit]]
->
-> Der Vollzug eskaliert, während die Kameras weiterziehen — richterliche Bremsen dämpfen das Tempo, aber nicht die Richtung. Unsichtbarkeit als Bedingung, nicht als Begleiterscheinung.
 
 ### Denker
 

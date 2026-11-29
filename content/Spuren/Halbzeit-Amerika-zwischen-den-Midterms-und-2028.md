@@ -14,7 +14,7 @@ status: offen
 spur-art: beobachtung
 review-takt: 14-tage
 eroeffnet: 2026-10-29
-aktualisiert: 2026-11-15
+aktualisiert: 2026-11-29
 description: "Am 3. November hat Amerika seinen Kongress neu gewählt, und die Regierung hat verloren. Diese Spur stellt keine These auf. Sie schaut zu, ob die Wahl bis zur Übergabe hält und was ein Parlament tut, das wieder hinsehen darf."
 raetsel: "Das Passwort klebte am Schloss. Geöffnet hat trotzdem niemand."
 ---
@@ -47,33 +47,30 @@ raetsel: "Das Passwort klebte am Schloss. Geöffnet hat trotzdem niemand."
 
 ## Lagebild
 
-*Stand 15.11.2026. Wird bei jedem Sweep neu geschrieben, das Alte steht im Verlauf (die Zahlen vom Morgen nach
-der Wahl im Eintrag vom 04.11.). Alle Zahlen sind Hochrechnungen der Sender, amtlich bestätigt ist noch nichts.*
+*Stand 29.11.2026. Wird bei jedem Sweep neu geschrieben, das Alte steht im Verlauf (die Zahlen vom Morgen nach
+der Wahl im Eintrag vom 04.11., der Zwischenstand vom 15.11. dort).*
 
-Die Demokraten haben beide Kammern gewonnen. Im Senat zählt NBC jetzt 55 Sitze für sie und 44 für die
-Republikaner, nachdem die Sender am 13.11. auch Mississippi für den Demokraten Scott Colom ausgerufen haben. Offen
-ist nur noch Alaska, wo Mary Peltola nach NBC mit 49,9 zu 46,0 % vor Dan Sullivan liegt. Für das
-Repräsentantenhaus schätzt NBC 259 demokratische Sitze
-([NBC, Stand 15.11.](https://www.nbcnews.com/politics/2026-elections/senate-results) ·
-[NBC Live](https://www.nbcnews.com/politics/2026-election/live-blog/midterm-election-results-2026-news-trump-live-updates-rcna605763)).
-Mit dem Sieg von Jonathan Kreiss-Tomkins in Alaska stellen die Demokraten künftig 30 der 50 Gouverneure
-([Deutschlandfunk, 15.11.](https://www.deutschlandfunk.de/demokrat-gewinnt-gouverneurswahl-in-alaska-100.html)).
+Die Demokraten haben beide Kammern gewonnen, und inzwischen steht auch fest, wie hoch. Im Senat halten sie ab
+Januar 56 von 100 Sitzen, ihre größte Mehrheit seit 2011; neun Sitze haben die Seite gewechselt. Im
+Repräsentantenhaus kommen sie auf mindestens 259 Sitze, so viele wie seit 1992 nicht mehr. Drei Rennen sind noch offen,
+zwei in Louisiana (Stichwahl am 12.12.) und eins in Minnesota, wo nachgezählt wird
+([Yahoo News, Stand 24.11.](https://www.yahoo.com/news/politics/article/final-2026-midterm-election-results-democrats-reach-258-house-seats-their-most-since-1992-as-foxx-concedes-in-north-carolina-what-they-can-and-cant-do-next-182515399.html)).
+Alaska, das letzte offene Senatsrennen, ist amtlich: Mary Peltola gewann mit 50,1 zu 45,8 %, ohne dass die
+Präferenzstimmen ausgezählt werden mussten. Die Wahlbehörde zertifizierte am 23.11., zwei Tage vor ihrem Termin
+([ADN, 23.11.](https://www.adn.com/politics/2026/11/23/division-of-elections-certifies-alaska-election-results/)).
 
-Am Wahlabend erkennt Trump das Ergebnis an: *„Yes, sure I'll accept them. Why wouldn't I?“* Die Schuld gibt er den
-Kandidaten, den Iran-Krieg nennt er eine Last für seine Partei, und für die Zeit danach kündigt er Vetos an
-([CBS](https://www.cbsnews.com/live-updates/election-day-2026-midterms/)). Am 9. November rückt er davon ab und
-fragt auf Truth Social, ohne Belege: *„Does anybody really believe that this ‚Election‘ was honest?“*
-([Al Jazeera, 09.11.](https://www.aljazeera.com/news/2026/11/9/trump-reverses-stance-alleges-fraud-in-recent-us-midterm-elections)).
-*(Nachgetragen 16.11.2026, cortex-lint.)* Am Wahltag selbst hielten die
-Gerichte die Grenze, die sie vorher gezogen hatten. Die Klage gegen Alaska ist abgewiesen, die Regierung geht in
-Berufung.
+Am Wahlabend erkannte Trump das Ergebnis an, am 9. November rückte er davon ab und fragte ohne Belege, ob jemand die
+Wahl für ehrlich halte ([Al Jazeera, 09.11.](https://www.aljazeera.com/news/2026/11/9/trump-reverses-stance-alleges-fraud-in-recent-us-midterm-elections)).
+Eine Handlung folgte darauf bisher nicht, eher das Gegenteil: Das Justizministerium hat seine Berufung im Fall
+Alaska am 19.11. fallen gelassen, und Dan Sullivan hat am 24.11. eingeräumt. Weiter laufen die Strafermittlungen zum
+zweiten „Dan Sullivan“ auf dem Stimmzettel.
 
-Bis der neue Kongress am 3. Januar 2027 zusammentritt, regieren die alten republikanischen Mehrheiten weiter. Im
-Weißen Haus ist seit dem 9. November Stephen Miller Stabschef. Ein Amtsenthebungsverfahren gegen Kriegsminister
-Hegseth hat das Repräsentantenhaus am 10. November in den Justizausschuss verwiesen, wo es bis zum Ende der
-Legislatur liegen kann. Als Nächstes schauen wir darauf, wie Alaska ausgeht, ob die Staaten fristgerecht
-zertifizieren, was der alte Senat noch bestätigt, und auf das Dreiertreffen Trumps mit Putin und Xi am 19. November
-in Shenzhen.
+Bis zum 3. Januar regieren die alten Mehrheiten. Am 11. Dezember läuft das Geld für die Regierung aus, und der
+Iran-Krieg ist zur Haushaltsfrage geworden. Die künftige Mehrheit bereitet sich vor: Hakeem Jeffries ist als
+Speaker nominiert, Jamie Raskin hat die Ministerien aufgefordert, Akten zu sichern, und das Weiße Haus hat schon
+geantwortet, es sei dazu nicht verpflichtet. Als Nächstes schauen wir auf den 1. Dezember (Wahl der
+demokratischen Senatsführung, Ausschussabstimmung über Gary Lawkowski), den 11. Dezember (Haushalt) und den
+G20-Gipfel in Doral am 14. und 15. Dezember.
 
 ---
 
@@ -145,8 +142,10 @@ Keine These, aber feste Stellen, an denen hingesehen wird. Jede gilt für **beid
 |---|---|---|
 | bis 03.11.2026 | Frühwahl und Briefwahl | Beteiligung; Klagen um Wählerlisten |
 | **03.11.2026** | **Wahltag** | Repräsentantenhaus (435), Senat (35), Gouverneure, Volksabstimmungen (u. a. Prop 40) |
-| November | Auszählung, Nachzählungen | knappe Rennen, Gerichtsverfahren |
-| November/Dezember | Zertifizierung in den Staaten, Fristen je nach Landesrecht | Alaska (Klage des Justizministeriums am 01.11. abgewiesen, Berufung); Mississippi (28 Stimmen Abstand in der Wahlnacht); Los Angeles (Supreme Court lässt die Briefstimmen am 02.11. zählen) |
+| November | Auszählung, Nachzählungen | knappe Rennen, Gerichtsverfahren; Endstand Senat 56 zu 44 (17.11.) |
+| November/Dezember | Zertifizierung in den Staaten, Fristen je nach Landesrecht | Alaska zertifiziert am 23.11., Berufung des Justizministeriums am 19.11. fallen gelassen; Mississippi (8.031 Stimmen Abstand, Frist 03.12.); Minnesota 1 (Nachzählung, Zertifizierung 08.12.); Louisiana 5 und 6 (Stichwahl 12.12.) |
+| **11.12.2026** | **Haushaltsfrist** | Überbrückung oder Stillstand; Auflagen zum Iran-Krieg |
+| 14./15.12.2026 | G20-Gipfel in Doral | ob Putin kommt (offen, Kreml 26.11.) |
 | **03.01.2027, 12 Uhr** | **Neuer Kongress** | alte Mandate enden; Wahl des Speakers, Vereidigung |
 | 2027 | erste Vorladungen, Anhörungen, Haushalt | ob und wie der Kongress aufsieht |
 | **07.11.2028** | **Präsidentschaftswahl** | Ende der Beobachtung |
@@ -313,6 +312,102 @@ den *„Bazillus“*, der *„in diesem Kulturkampf auch die Demokraten erfasst�
 ---
 
 ## Verlauf
+
+### 2026-11-29 — Alaska zertifiziert, die Klage fallen gelassen, die Akten im Blick
+
+**Befund:** *Beim Zählen und bei der Zertifizierung.* Am 17.11. riefen die Sender Alaska für Mary Peltola aus, damit
+war der Senat mit 56 zu 44 entschieden. Am 19.11. beantragte das Justizministerium beim Bundesberufungsgericht, den
+Fall für erledigt zu erklären, das Urteil der ersten Instanz aufzuheben und die Klage dann abweisen zu lassen; die
+Anwälte des republikanisch regierten Staates hatten sie „meritless“ genannt
+([ADN/AP, 19.11.](https://www.adn.com/politics/2026/11/19/trump-administration-moves-to-have-lawsuit-dismissed-in-challenge-to-alaskas-us-senate-race/)).
+Am 23.11. zertifizierte die Wahlbehörde: Peltola 144.583 Stimmen, Sullivan 132.022, der zweite Dan Sullivan 4.767
+([ADN, 23.11.](https://www.adn.com/politics/2026/11/23/division-of-elections-certifies-alaska-election-results/)).
+Eine Anfechtung vor dem Landesgericht ist bis zum 03.12. möglich
+([Democracy Docket](https://www.democracydocket.com/news-alerts/alaska-certifies-democratic-senate-win-starting-clock-for-next-wave-of-challenges/)).
+In Mississippi liegen die Ergebnisse aller 82 Counties vor, Scott Colom führt mit 8.031 Stimmen, Cindy Hyde-Smith
+hat am 11.11. eingeräumt; die förmliche Erklärung hat bis zum 03.12. Zeit
+([Clarion Ledger, 17.11.](https://www.clarionledger.com/story/news/politics/elections/2026/11/17/how-many-votes-did-winner-scott-colom-get-in-ms-us-senate-election/92757373007/)).
+Arizona hat am 23.11. zertifiziert, ohne dass ein County Betrug behauptet hätte
+([KJZZ, 23.11.](https://www.kjzz.org/elections/2026-11-23/arizonas-leaders-certify-midterm-results-counties-dont-claim-fraud)).
+Eine verweigerte Zertifizierung haben wir nirgends gefunden. In Fulton County geht es weiter um 2020: Am 24.11.
+ordnete eine Richterin an, dem Wahlausschuss des Staates eine Kopie der vom FBI beschlagnahmten Stimmzettel zu
+übergeben, am 25.11. setzte sie die Anordnung aus, weil das County Berufung einlegte
+([PBS/AP](https://www.pbs.org/newshour/politics/georgias-fulton-county-ordered-to-give-copy-of-2020-election-records-seized-by-fbi-to-state-board) ·
+[The Hill](https://thehill.com/regulation/court-battles/6244110-judge-blocks-ballot-return)).
+
+*Bei der Anerkennung.* Sullivan räumte am 24.11. ein: *„I accept the results certified by the Division of
+Elections.“* Er fügte hinzu, er vertraue darauf, dass die laufenden Ermittlungen die offenen Fragen beantworten
+([ADN, 24.11.](https://www.adn.com/politics/2026/11/24/sen-dan-sullivan-concedes-alaskas-us-senate-race-to-mary-peltola/)).
+Vorher hatte er vom größten Wahlbetrugsskandal in der Geschichte Alaskas gesprochen. Die Strafermittlungen von
+Justizministerium und Landespolizei laufen weiter, Anklagen gibt es keine. Eine Äußerung Trumps zur Zertifizierung
+haben wir nicht gefunden.
+
+*Bis zur Übergabe.* Am 19.11. lehnte der Senat die Iran-Kriegsvollmachten-Resolution des Repräsentantenhauses mit
+48 zu 51 ab ([Roll Call, 19.11.](https://www.rollcall.com/2026/11/19/iran-resolution-blocked-in-first-war-powers-vote-since-midterms)).
+Über den Haushalt, der am 11.12. ausläuft, wird verhandelt, im Gespräch ist eine Überbrückung bis April samt
+Verteidigungsgesetz; Munition und Nachschub sollen bezahlt werden, der Krieg selbst nach dem Willen mancher nicht.
+Trumps Forderung nach 350 Mrd. Dollar zusätzlich fürs Pentagon fehlen nach republikanischen Quellen die Stimmen.
+Mehrheitsführer Thune: *„No deals yet.“* ([The Hill, 24.11.](https://thehill.com/homenews/senate/6238725-senate-negotiators-avoid-shutdown/)).
+Trump sagte der New York Post, der Krieg sei *„up until really the end of January“* finanziert
+([Antiwar.com, 25.11.](https://news.antiwar.com/2026/11/25/trump-takes-a-shot-at-democrats-threatening-to-cut-iran-war-funding/),
+eine kriegsgegnerische Seite, die die Post zitiert). Gary Lawkowski wurde am 18.11. im Geheimdienstausschuss
+angehört, seine Rolle bei den Begnadigungen nannte er „very limited“; abgestimmt wird am 01.12.
+([Legis1, 25.11.](https://legis1.com/news/gary-lawkowski-pressed-on-pardons-ahead-of-dec-1)). Neue Begnadigungen gab
+es im Fenster nicht. Am 09.11. hatte Trump in „60 Minutes“ *„tremendous numbers of pardons“* angekündigt
+([ABC](https://abcnews.com/Politics/trump-plans-tremendous-numbers-pardons-2nd-half-term/story?id=137968247)).
+Zur Amtsenthebung Hegseths gab es keine Bewegung.
+
+*Danach, schon vorher.* Die Demokraten im Repräsentantenhaus nominierten Hakeem Jeffries am 18.11. mit 251 zu 11 für
+das Amt des Speakers ([NPR, 18.11.](https://www.npr.org/2026/11/18/nx-s1-6043183/hakeem-jeffries-house-democrats-leadership-votes)).
+Jamie Raskin, voraussichtlich künftiger Vorsitzender des Justizausschusses, forderte Justizministerium, FBI, ICE und
+weitere Behörden auf, bis zum 03.12. Akten zu sichern: *„There is significant evidence that Trump Administration
+officials have engaged in the widespread destruction, mutilation, and concealment of government records.“* Der
+Rechtsberater des Weißen Hauses, Will Scharf, antwortete, Anfragen von Ranking Members *„do not trigger any
+obligation“* ([Al Jazeera, 20.11.](https://www.aljazeera.com/news/2026/11/20/top-us-democrat-warns-trump-admin-against-destroying-records),
+das den Brief eingesehen hat). Im Senat wählen die Demokraten am 01.12. ihre Führung, Chuck Schumer gegen Chris Van
+Hollen; Trump schrieb, mit Schumer werde er *„very hard“* zusammenarbeiten können
+([Al Jazeera, 22.11.](https://www.aljazeera.com/news/2026/11/22/trump-criticises-schumer-amid-push-for-new-democrat-leadership-in-us-senate)).
+
+*Quer dazu: nach außen.* Das Dreiertreffen mit Putin und Xi in Shenzhen am 19.11. endete mit einer gemeinsamen
+Erklärung ohne Verpflichtungen: mehr Öl und Gas, ein Bekenntnis, dass ein Atomkrieg keine Sieger kennen und nie
+entfesselt werden dürfe, ein Satz gegen den Internationalen Strafgerichtshof. Iran kommt darin nicht vor
+([CBS](https://www.cbsnews.com/news/trump-xi-putin-china-apec-summit/) ·
+[RFE/RL](https://www.rferl.org/a/trump-xi-putin-summit-four-key-takeaways/33902100.html)). Im Golf von Oman setzte
+ein US-Flugzeug am 26.11. einen Frachter fest, laut CENTCOM das sechste Schiff der Blockade
+([CBS, 27.11.](https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/)); Iran
+griff am 18.11. erstmals seit Wochen Bahrain und Kuwait an (RFE/RL). Neue US-Schläge auf iranisches Gebiet fanden wir
+nicht. Ob Putin zum G20-Gipfel in Doral kommt, sei nicht entschieden, sagte der Kreml am 26.11.
+([Public Radio of Armenia](https://en.armradio.am/2026/11/26/putin-yet-to-decide-on-attending-g20-summit-in-miami-peskov/)).
+
+*Die konservativen Stimmen, nachgeholt.* Die National Review fragte vor der Wahl, ob 2026 wie 2006 werde, und
+antwortete am 25.11.: *„it turns out no, much worse than that!“*
+([NR, Morning Jolt](https://www.nationalreview.com/the-morning-jolt/don-t-get-blindsided)). Yuval Levin schreibt,
+Wahlkreiszuschnitt, Geld und selbst Eingriffe in die Wahl zählten nur in sehr knappen Rennen: *„they can all get
+washed away when one party wins big enough“* (Free Press, 13.11., gelesen in einer
+[Spiegelung](https://www.welcomestack.org/p/how-landslides-renew-american-politics)). The Dispatch erwartet, dass
+Trump in seinen letzten zwei Jahren draußen mehr Freiheit hat als im Inneren und der Außenpolitik den Vorrang gibt
+([X, 23.11.](https://x.com/thedispatch/status/2124978800270405789), der Artikel selbst hinter der Bezahlschranke).
+Von der MAGA-nahen Seite rät American Greatness dem alten Kongress, vor dem 3. Januar Verteidigungshaushalt und
+Richter im Paket festzuschreiben ([27.11.](https://amgreatness.com/2026/11/27/the-republican-congresss-crucial-final-30-days-before-oblivion)).
+
+**Deutung:** Die Stelle „bei der Zertifizierung“ ist fast abgeschlossen, und sie hat gehalten. Die Drohungen aus dem
+Oktober, die Klage, die Ankündigung des Gouverneurs, das Wort vom manipulierten Ergebnis, endeten nicht in einer
+Verweigerung. Geblieben ist eine Strafermittlung, deren Ausgang offen ist. Bei der Anerkennung hat sich die Lage seit
+dem 09.11. nicht verschlechtert, sie ist aber auch nicht wiederhergestellt: Trump hat seine Zweifel nicht
+zurückgenommen, er hat nur nicht danach gehandelt. Die Stelle „danach“ hat schon vor dem 3. Januar begonnen. Mit
+Raskins Brief und Scharfs Antwort stehen sich die beiden Lesarten der Aufsicht schon gegenüber, bevor die neue
+Mehrheit ein Recht hat, etwas zu verlangen. Nach außen ist die Lage nicht ruhig, aber sie ist auch nicht eskaliert;
+für Theveßens These ergibt sich daraus noch nichts.
+
+**Gegenbeobachtung:** (1) Dass das Justizministerium die Klage fallen ließ, kann auch heißen, dass es sie nach der
+Zertifizierung für aussichtslos hielt, nicht, dass es eingelenkt hat; die Strafermittlung läuft mit großem Aufwand
+weiter. (2) Scharfs Antwort ist juristisch vertretbar: Im alten Kongress haben Ranking Members tatsächlich kein
+Recht auf Akten. Ein Befund für „Verweigerung“ wird daraus erst, wenn der neue Ausschuss mit Vorladung fragt und
+keine Antwort bekommt. (3) Die Blockade und die Festsetzungen gehören zu einem Krieg, der vor der Wahl begann; neu ist
+seit der Wahl keine Eskalation. (4) Auch auf der anderen Seite wird an den Regeln gedreht: Demokraten in Maryland,
+New York und Wisconsin erwägen neue Wahlkreiskarten, schreiben die Politikwissenschaftler Schneer und Palmer
+([Boston Globe, 29.11.](https://bostonglobe.com/2026/11/29/opinion/democrats-midterms-gerrymandering-redistricting-reform)),
+und der Streit zwischen Schumer und Van Hollen bremst die Haushaltsgespräche (The Hill, 24.11.).
 
 ### 2026-11-15 — Mississippi, Alaska, eine verpasste Abstimmung
 
@@ -566,6 +661,13 @@ allen voran Koschi und das ZDF.
   Regierung zu lesen. Gehalten hat er aber, weil elf Demokraten fehlten. Wer nur auf die Regierung schaut, übersieht
   die Opposition, und die Stellen „bis zur Übergabe“ und „danach“ messen beide. Den Nachtrag aus konservativer Sicht,
   den der 04.11. versprochen hat, haben wir in diesem Sweep wieder nicht geschafft.
+- **Die Stimme, die wir nachholten (29.11.).** Zweimal versprochen, jetzt geschafft: Die konservativen Stimmen
+  stehen im Verlauf, vier an der Zahl. Dabei zeigte sich, wie leicht sie zum Schmuck werden. Zitiert man sie, weil
+  sie uns recht geben (die National Review räumt die Niederlage ein, Levin hält den Wahlkreiszuschnitt für
+  zweitrangig), dann sind sie Zeugen für uns, nicht Gegenstimmen. Eine Gegenstimme ist Scharfs Brief, und den
+  haben wir nur aus zweiter Hand, über Al Jazeera. Die zweite Versuchung dieses Sweeps: Dass alles gehalten hat,
+  liest sich gut, und darum liegt es nahe, die laufende Strafermittlung als Nachspiel zu behandeln. Sie ist eine
+  offene Stelle.
 - **Ein Wort, das wir meiden.** „Manipulation“ benennt eine Absicht. Wo die Absicht nicht belegt ist, schreiben
   wir, was geschah: Klage, Liste, Durchsuchung, Werbespot.
 

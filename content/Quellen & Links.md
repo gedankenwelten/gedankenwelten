@@ -6388,3 +6388,12 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Notiz** | [[Lucie Kluge — Goebbels Telefonistin erinnert sich]] |
 | **Vita** | [[DenkerVita/Lucie Kluge]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Kluge_Goebbels_Telefonistin_Transkript.txt` |
+
+## Karim El-Gawhary — Subjekte ihrer eigenen Geschichte (Jung & Naiv 857, 2026)
+
+| | |
+|---|---|
+| **Video** | [Journalist & Nahost-Korrespondent Karim El-Gawhary — Jung & Naiv: Folge 857](https://www.youtube.com/watch?v=lfZQd3iVy-o) |
+| **Notiz** | [[Karim El-Gawhary — Subjekte ihrer eigenen Geschichte]] |
+| **Transkript** | `Gedankenwelten/Transkripte/ElGawhary_JungNaiv857_Transkript.txt` |
+| **Podcast** | [Nahost. Nah dran](https://www.podcast.de/podcast/3726381/nahost-nah-dran) |

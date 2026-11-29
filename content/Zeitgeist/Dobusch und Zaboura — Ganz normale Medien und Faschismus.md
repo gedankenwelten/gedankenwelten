@@ -207,6 +207,11 @@ Uwe Krüger kritisiert dieselben Berufsnormen von der anderen Seite her: einen M
 
 Drei ZDF-Korrespondenten bringen Beispiele „auf beiden Seiten wohlgemerkt“, und Ulf Röller sieht den „Bazillus“ auch bei den Demokraten; ob das Ausgewogenheit vorführt oder einen Befund trägt, ist hier die Frage.
 
+### → [[Karim El-Gawhary — Subjekte ihrer eigenen Geschichte]]
+
+Was der Vortrag als Struktur beschreibt, schildert ein Korrespondent aus der Praxis: Karim El-Gawhary erzählt von einer „riesigen Gruppe in der Mitte“, die vor allem um ihre Karriere fürchtet. Er fragt, ob man in Butscha auch erst die Stellungnahme der Armee abgewartet hätte.
+
+
 ---
 
 ## Weiterdenken

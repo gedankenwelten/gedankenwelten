@@ -234,6 +234,10 @@ Am Tag nach der Knesset-Wahl traut Katrin Eigendorf den Institutionen zu, die Li
 
 Das Panorama liest alle sieben Gespräche dieser Reise nebeneinander — und zeigt, was keine Einzelnote zeigen kann: Beim Wort *Genozid* gehen alle drei denkbaren Wege auseinander, beim Druck von außen steht einer gegen alle, und trotzdem beschreiben alle sieben dasselbe Nicht-Sehen.
 
+### → [[Karim El-Gawhary — Subjekte ihrer eigenen Geschichte]]
+
+Der Blick von außen auf dieselbe Selbstzensur: Karim El-Gawhary beschreibt deutschsprachige Redaktionen, in denen eine „riesige Gruppe in der Mitte“ vor allem Angst hat, etwas falsch zu machen. Eine Armee-Tour nach Gaza hätte er nie angenommen: „Das Beste ist, du triffst keinen einzigen Palästinenser.“
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

@@ -33,8 +33,9 @@ hochgesetztes `aktualisiert:`.
 
 ## 2026-11-29 · Internationaler Tag der Solidarität mit dem palästinensischen Volk
 
-Am 29. November 1947 beschlossen die Vereinten Nationen, Palästina in zwei Staaten zu teilen. Dreißig Jahre später machten sie das Datum zum Tag der Solidarität mit dem palästinensischen Volk. Er erinnert daran, dass der zweite dieser Staaten bis heute fehlt. Die Notes erzählen von Menschen auf beiden Seiten, die im Verlust nicht die Rache wählten, und von einem früheren israelischen Geheimdienstchef, der sagt, Israelis würden erst sicher sein, wenn Palästinenser Hoffnung haben.
+Am 29. November 1947 beschlossen die Vereinten Nationen, Palästina in zwei Staaten zu teilen. Dreißig Jahre später machten sie das Datum zum Tag der Solidarität mit dem palästinensischen Volk. Er erinnert daran, dass der zweite dieser Staaten bis heute fehlt. Ein Korrespondent, der 35 Jahre aus Kairo berichtete, erzählt, warum die Menschen in Gaza für ein Publikum in Wien oder Berlin Namen und Gesichter brauchen. Die anderen Notes erzählen von Menschen auf beiden Seiten, die im Verlust nicht die Rache wählten, und von einem früheren israelischen Geheimdienstchef, der sagt, Israelis würden erst sicher sein, wenn Palästinenser Hoffnung haben.
 
+- [[Karim El-Gawhary — Subjekte ihrer eigenen Geschichte]]
 - [[Inon und Abu Sarah - The Future is Peace]]
 - [[Ami Ayalon — Wir haben den Krieg gewonnen]] — der frühere Chef des Schin Bet über einen Sieg, den Israel 2002 hätte annehmen können
 - [[Yonatan Zeigen — A Place For Us All]]
