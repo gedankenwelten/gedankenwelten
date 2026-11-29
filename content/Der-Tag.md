@@ -39,6 +39,7 @@ Am 29. November 1947 beschlossen die Vereinten Nationen, Palästina in zwei Staa
 - [[Inon und Abu Sarah - The Future is Peace]]
 - [[Ami Ayalon — Wir haben den Krieg gewonnen]] — der frühere Chef des Schin Bet über einen Sieg, den Israel 2002 hätte annehmen können
 - [[Yonatan Zeigen — A Place For Us All]]
+- [[Spuren/Israel-Gaza-Voelkerrecht-im-Schatten-der-Aufmerksamkeit|Israel und Gaza — Völkerrecht im Schatten der Aufmerksamkeit]] — eine Spur, die seit Juni verfolgt, ob Rechenschaft verweigert oder nur vertagt wird; zum heutigen Tag hat sie ihre eigene These ein Stück zurückgenommen
 
 ## 2026-11-28 · Holodomor-Gedenktag
 
