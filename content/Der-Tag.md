@@ -31,6 +31,14 @@ Drei, vier Sätze: was, woher, wozu.
 Die erste Note ist die große. Die Bestands-Notes werden über die Karte nach vorn geholt, nicht über ein
 hochgesetztes `aktualisiert:`.
 
+## 2026-11-29 · Internationaler Tag der Solidarität mit dem palästinensischen Volk
+
+Am 29. November 1947 beschlossen die Vereinten Nationen, Palästina in zwei Staaten zu teilen. Dreißig Jahre später machten sie das Datum zum Tag der Solidarität mit dem palästinensischen Volk. Er erinnert daran, dass der zweite dieser Staaten bis heute fehlt. Die Notes erzählen von Menschen auf beiden Seiten, die im Verlust nicht die Rache wählten, und von einem früheren israelischen Geheimdienstchef, der sagt, Israelis würden erst sicher sein, wenn Palästinenser Hoffnung haben.
+
+- [[Inon und Abu Sarah - The Future is Peace]]
+- [[Ami Ayalon — Wir haben den Krieg gewonnen]] — der frühere Chef des Schin Bet über einen Sieg, den Israel 2002 hätte annehmen können
+- [[Yonatan Zeigen — A Place For Us All]]
+
 ## 2026-11-28 · Holodomor-Gedenktag
 
 Am vierten Samstag im November, um 16 Uhr, hält die Ukraine eine Schweigeminute, und auf den Plätzen, an den Denkmälern und in den Kirchen brennen Kerzen. Sie gedenkt der Millionen Menschen, die 1932/33 verhungerten, in einem Hunger, den die sowjetische Führung unter Stalin herbeigeführt hatte. *Holodomor* heißt Tötung durch Hunger. Präsident Leonid Kutschma führte den Gedenktag 1998 per Dekret ein, Kanada begeht ihn seit 2008. Im Westen kannten ihn lange nur wenige; 2022 nannte der Bundestag den Holodomor ein Menschheitsverbrechen und teilte die Einordnung als Völkermord. Die Notes fragen, wessen Tote ein Land erinnert und warum diese so lange fehlten.
