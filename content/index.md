@@ -44,7 +44,7 @@ Die Gedankenwelten (luc)
 >
 > 104 Frauen wurden 2024 in Deutschland von ihrem Partner oder Ex-Partner getötet. Eine ZDF-Recherche liest ihre Akten und findet Taten, die sich ankündigen, und einen Staat, der zu spät hinsieht.
 
-> → *23 weitere in* [[Zeitgeist]]
+> → *14 weitere in* [[Zeitgeist]]
 
 ### Geistesblitz
 
@@ -68,7 +68,7 @@ Die Gedankenwelten (luc)
 >
 > Gab es schon Auslese, bevor es Leben gab? Der Chemiker Oliver Trapp sucht Moleküle, die sich selbst verändern, und mit ihnen die Evolution eine Stufe früher, als man sie vermutet.
 
-> → *4 weitere in* [[Geistesblitz]]
+> → *3 weitere in* [[Geistesblitz]]
 
 ### Panorama
 
@@ -92,7 +92,7 @@ Die Gedankenwelten (luc)
 >
 > „Die Starken tun, was sie können, die Schwachen erleiden, was sie müssen“ — ein Satz von 416 v. Chr., der bis heute wie ein Naturgesetz klingt. Fünf offene Fragen dazu, ob er eins ist.
 
-> → *21 weitere in* [[Panorama]]
+> → *18 weitere in* [[Panorama]]
 
 ### Spuren
 
@@ -103,10 +103,6 @@ Die Gedankenwelten (luc)
 > **28.11.** — [[Spuren/USA-ICE-Einwanderungsvollzug-im-Schatten-der-Aufmerksamkeit|USA und ICE — Einwanderungsvollzug im Schatten der Aufmerksamkeit]]
 >
 > Der Vollzug eskaliert, während die Kameras weiterziehen — richterliche Bremsen dämpfen das Tempo, aber nicht die Richtung. Unsichtbarkeit als Bedingung, nicht als Begleiterscheinung.
-
-> **21.11.** — [[Spuren/Gen-Z-regelt-und-was-danach-geregelt-wird|Gen Z regelt — und was danach geregelt wird]]
->
-> Nach den Gen-Z-Protesten brannten Barrikaden, und wer die Täter waren, war schnell gesagt. Diese Spur stellt keine These auf. Sie wartet ab, was die Ermittlungen zeigen, und zählt, ob über die Forderungen noch gesprochen wird.
 
 ### Denker
 
@@ -125,10 +121,6 @@ Die Gedankenwelten (luc)
 > **23.11.** — [[Denker/Martyna Linartas — Unverdiente Ungleichheit|Martyna Linartas — Unverdiente Ungleichheit]]
 >
 > Was man besitzt, hänge in Deutschland mehr vom Erbe ab als von der Leistung, sagt Martyna Linartas. Sie zeigt, wie Vermögensungleichheit zur Frage der Demokratie wird, und schlägt ein Grunderbe vor.
-
-> **21.11.** — [[Denker/Aladin El-Mafaalani — Misstrauensgemeinschaften und was die AfD wirklich stoppt (taz FUTURZWEI-Talk)|Aladin El-Mafaalani — Misstrauensgemeinschaften und was die AfD wirklich stoppt]]
->
-> In zwanzig Jahren haben sich die Einstellungen kaum bewegt, neu ist, dass Misstrauische einander finden. Entzaubern lasse sich das nicht, meint Aladin El-Mafaalani; Wahlen zeigen Ausnahmen.
 
 ### GoodNews
 

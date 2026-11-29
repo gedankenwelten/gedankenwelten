@@ -72,6 +72,17 @@ Gedankenwelten/
 >    wird vor dem Einsetzen auf Arbeitsnotizen geprüft („Empfehlung“, „streichen“, „ersetzt den alten Callout“);
 >    der Grep steht in `gedankenwelt`, Schritt 5b. Anlass: sechs solcher Notizen im Faktencheck der El-Mafaalani-Note.
 >
+> 7. **Was stehen bleibt, auch lesen** (seit 28.11.2026, Andreas' Ja): Der Fremden-Test sieht nur, was sich
+>    geändert hat. Verbindungen, die unverändert bleiben, werden darum trotzdem gegen die verlinkte Vita oder
+>    Note gelesen: Steht der Begriff, die Position, die Formel dort wirklich? Wenn nicht, ist es unsere Brücke,
+>    und so steht sie dann auch da („so unsere Einordnung“, „X nennt Y nicht“). Mit Steigerungen („ist die
+>    Ethnografie zu“, „dasselbe Phänomen“, „erklärt“) ebenso.
+>    **Warum:** Bei der Hochschild-Vita (Fremden-Test am 22.11.) blieben alle vier Verbindungen unberührt. Bei
+>    Aristarch am 28.11. trugen dann vier davon Fehler, zum Beispiel Brähler mit einer Formel („Scham als
+>    Niederzwingen“), die nur in einem Verbindungssatz unserer Brähler-Note stand und von dort weitergewandert
+>    war. Verbindungssätze haben keine Vorlage und altern still; beim Umschreiben ist es am billigsten, sie
+>    einmal mitzulesen.
+>
 > **Wann:** beim Modernisieren und Nachschärfen, bei Vertiefungen (heraklit), bei Panoramen und Vitas, also
 > überall, wo eigene Sätze umgeschrieben werden. **Nicht** bei reinen Korrekturen (aristarch, Tippfehler,
 > Namen). Er ersetzt weder Transkript noch Faktencheck: Einen Fehler, der vorher und nachher gleich dasteht,
