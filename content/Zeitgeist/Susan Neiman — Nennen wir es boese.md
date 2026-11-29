@@ -369,6 +369,11 @@ Auf dem re:publica-Panel zieht die palästinensische Menschenrechtsaktivistin Jo
 
 Hampe greift zwei von Neimans drei Quellen an, den verzerrten Darwin als Sozialdarwinismus und Foucaults Konstruktivismus, den er heute von „sehr machtgierigen Leuten missbraucht“ sieht.
 
+### → [[Karim El-Gawhary — Subjekte ihrer eigenen Geschichte]]
+
+Dieselbe Warnung, anders gewichtet: Karim El-Gawhary sagt, wenn alles Antisemitismus heiße, werde der Begriff stumpf, und er hätte als Jude in Deutschland Angst „wegen dieser Vermischung“. Im selben Atemzug benennt er „wirklich grauenvolle Dinge“ in der Palästina-Solidarität.
+
+
 ---
 
 ## Weiterdenken

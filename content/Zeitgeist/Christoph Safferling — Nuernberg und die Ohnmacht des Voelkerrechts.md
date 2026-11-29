@@ -474,6 +474,11 @@ Wüstenberg erklärt, warum Südafrika Nürnberg ausdrücklich nicht folgte und 
 
 Ein halbes Jahr nach diesem Gespräch erklären Trump, Xi und Putin in Shenzhen die Immunität von Staatsvertretern für „von überragender Bedeutung“, und Rubio zitiert Pompeius gegen den Strafgerichtshof. Das ist das Gegenteil des Nürnberger Grundsatzes, dass auch Staatsoberhäupter haften.
 
+### → [[Karim El-Gawhary — Subjekte ihrer eigenen Geschichte]]
+
+Die Lehre aus Nürnberg trifft hier auf die andere deutsche Lehre aus dem Holocaust: Karim El-Gawhary sieht die Staatsräson und die internationale Gerichtsbarkeit „fast diametral gegeneinander“. Er verlangt mindestens eine offene Diskussion „darüber, dass da was clasht“.
+
+
 ---
 
 ## Weiterdenken

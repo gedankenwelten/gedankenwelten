@@ -231,6 +231,10 @@ Die gespiegelten Biografien sind gelebte Betrauerbarkeit — das gemeinsame Trau
 
 Weil nennt die Freundschaft zwischen Todfeinden die höchste Gnade des Krieges. Die Gewaltforscherin Hanna Pfeifer antwortet, dafür brauche es harte Arbeit, Vermittler und Verfahren, und sie widerspricht jeder Symmetrie, die eine Asymmetrie verdeckt. Diese Spannung leben die beiden.
 
+### → [[Karim El-Gawhary — Subjekte ihrer eigenen Geschichte]]
+
+Was die beiden in ihren Verben üben, verlangt der Korrespondent Karim El-Gawhary von der Berichterstattung: Menschen zu „Subjekten ihrer eigenen Geschichte“ zu machen, gerade die Palästinenser in Gaza, die in deutschsprachigen Medien oft nur als Masse vorkamen.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

@@ -221,6 +221,10 @@ Der direkte Zusammenprall zweier Wirklichkeiten: Johnson analysiert, wie das Lei
 
 Das Panorama liest alle sieben Gespräche dieser Reise nebeneinander — und zeigt, was keine Einzelnote zeigen kann: Beim Wort *Genozid* gehen alle drei denkbaren Wege auseinander, beim Druck von außen steht einer gegen alle, und trotzdem beschreiben alle sieben dasselbe Nicht-Sehen.
 
+### → [[Karim El-Gawhary — Subjekte ihrer eigenen Geschichte]]
+
+Die Gegenrechnung zu Medads „Klar“: Für den langjährigen ORF-Korrespondenten Karim El-Gawhary gibt es keine Sicherheit für Israelis ohne Rechte für Palästinenser. Sein Kompass ist genau das Völkerrecht, das Medad für das Werk gesinnungsgeleiteter Professoren hält.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte
