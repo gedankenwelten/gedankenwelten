@@ -44,7 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Konservativ heißt bewahren. Thomas Biebricher fragt, warum ausgerechnet Konservative das disruptivste Wirtschaftssystem verteidigen, und zieht die Grenze nach rechts dort, wo jemand das Haus einreißen will.
 
-> → *15 weitere in* [[Zeitgeist]]
+> → *11 weitere in* [[Zeitgeist]]
 
 ### Spuren
 
@@ -86,7 +86,7 @@ Die Gedankenwelten (luc)
 >
 > Gab es schon Auslese, bevor es Leben gab? Der Chemiker Oliver Trapp sucht Moleküle, die sich selbst verändern, und mit ihnen die Evolution eine Stufe früher, als man sie vermutet.
 
-> → *3 weitere in* [[Geistesblitz]]
+> → *1 weitere in* [[Geistesblitz]]
 
 ### Panorama
 
@@ -110,7 +110,7 @@ Die Gedankenwelten (luc)
 >
 > „Die Starken tun, was sie können, die Schwachen erleiden, was sie müssen“ — ein Satz von 416 v. Chr., der bis heute wie ein Naturgesetz klingt. Fünf offene Fragen dazu, ob er eins ist.
 
-> → *18 weitere in* [[Panorama]]
+> → *16 weitere in* [[Panorama]]
 
 ### Denker
 
