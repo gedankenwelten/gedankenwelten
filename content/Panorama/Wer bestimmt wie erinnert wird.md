@@ -227,6 +227,10 @@ Vom verbotenen Gedenken zum Staatsgedenken: Kutschmas Dekret von 1998, Juschtsch
 
 Der ukrainische Fall: Bandera als „ein Held, den die Ukraine nicht braucht“, seine Statue in Drohobytsch nahe dem Gedenken an Bruno Schulz, und ein Streit über Wolhynien, den eine polnische Familie bis nach dem Sieg vertagt.
 
+### → [[Y-Kollektiv — Wie AIDS die 80er veraenderte#Still beerdigt|Y-Kollektiv — Wie AIDS die 80er veränderte]]
+
+Viele AIDS-Tote der Achtziger und Neunziger wurden still beerdigt, ohne die Menschen, mit denen sie gelebt hatten. Ein Neffe holt seinen Onkel Jahrzehnte später über Fremde zurück. Der Welt-AIDS-Tag gedenkt der Toten, die so aus dem Erinnern fielen.
+
 ---
 
 ## Weiterdenken

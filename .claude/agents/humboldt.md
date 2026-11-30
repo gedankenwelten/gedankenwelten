@@ -175,6 +175,18 @@ Kompakte Stichpunkte, **max. 300 Wörter**:
 >   Einziger“, „vollständig offengelegt“, „bundesweit bekannt“, „gilt als die Stimme“. Sonst eine Stufe tiefer
 >   („einer der wenigen“, „auf Nachfrage“) oder mit Namen der Quelle („der Forward nannte ihn …“). Herkunft
 >   nicht aus der Sprache schließen: „deutschsprachig“, nicht „deutsch“ (Etkes, Kalayo, Gelegs, 29.10.2026).
+> - **Netzwerk und Rollen mit dem Wort der Quelle** (seit 30.11.2026). Gründer, Mitglied, Sprecher, Referent,
+>   „kooperiert eng“, „arbeitet für“: Das Rollenwort kommt aus einer Quelle, die man selbst gelesen hat, und
+>   bleibt dabei. Wer auf der Gründungsseite als „Unterstützer“ steht, wird nicht zum „Mitgründer“; ein einzelner
+>   Vortrag ist keine „enge Zusammenarbeit“. Ein Wikipedia-Einzelnachweis, der sich nicht öffnen lässt (tot,
+>   Paywall, 403), zählt nicht: Dann bleibt nur, was eine lesbare Quelle trägt. Dasselbe gilt für Aussagen über
+>   ein ganzes Verhalten („nie bestritten“, „stets“, „hat sich nie distanziert“): nur mit Quelle, sonst
+>   beschreiben, was belegt ist. Was ein Interviewer über Dritte sagt, steht mit seinem Namen da, nicht als
+>   unsere Tatsache. **Warum:** Genau diese Sätze würde ein Anwalt zuerst angreifen, weil es Tatsachen-
+>   behauptungen sind, keine Meinung. In der Tillschneider-Vita (Aristarch, 30.11.2026) hielten alle Zitate,
+>   aber „Mitgründer von Ein Prozent“, „arbeitet eng mit dem IfS zusammen“, „Referent bei Compact“ und „nie
+>   bestritten“ stammten aus der Wikipedia oder waren zu glatt, und die Angabe über zwei frühere HDJ-Funktionäre
+>   stand als unsere da, obwohl sie von der Interviewerin kam. Andreas: „mach das gerne“.
 - Kein Fließtext im Briefing, nur Stichpunkte
 - Keine Rückfragen
 - Wenn nichts gefunden: kurz notieren was recherchiert / nicht gefunden wurde

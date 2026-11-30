@@ -1595,3 +1595,15 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Lucie Kluge
 **Status:** ✓ Vollanalyse → [[DenkerVita/Lucie Kluge]]
+
+## Phillip Syvarth
+**Status:** ✓ Vollanalyse → [[DenkerVita/Phillip Syvarth]]
+
+## Hans Jäger
+**Status:** ✓ Vollanalyse → [[DenkerVita/Hans Jaeger]]
+
+## Rita Süssmuth
+**Status:** ✓ Vollanalyse → [[DenkerVita/Rita Suessmuth]]
+
+## Sabrina Bernd
+**Status:** ✓ Vollanalyse → [[DenkerVita/Sabrina Bernd]]

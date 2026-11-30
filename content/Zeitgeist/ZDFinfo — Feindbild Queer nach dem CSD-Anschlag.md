@@ -343,6 +343,10 @@ Hunklingers Satz vom Teil der Macht, den man abgeben muss, steht im wachsenden P
 
 Was der Film für den Queerhass zeigt, behauptet die Anwältin mit Theweleit für den Frauenhass: dass er Attentäter verbindet, die einander sonst bekämpfen.
 
+### → [[Y-Kollektiv — Wie AIDS die 80er veraenderte|Y-Kollektiv — Wie AIDS die 80er veränderte]]
+
+Die Vorgeschichte: AIDS traf in den Achtzigern eine Szene, die gerade erst aus dem Schatten von § 175 trat, und ein bayerischer Minister forderte, den „Rand“ „auszudünnen“. Der Film endet mit dem CSD 2025 unter Druck, ein Jahr vor dem Anschlag in Berlin.
+
 ---
 
 ## Weiterdenken

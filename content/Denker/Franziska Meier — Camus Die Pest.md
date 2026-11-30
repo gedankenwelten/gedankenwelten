@@ -266,6 +266,10 @@ Was hinter Tarrous Satz steht, jeder trage die Pest in sich. Morisi verfolgt Cam
 ### → [[Simplicissimus — Der Freiwillige von Auschwitz]]
 Ein Widerstand, der kein Heldentum sein wollte und nach dem Tod zum Heldenmythos wurde; die Frage, was eine Erzählung aus ihren Helfern macht.
 
+### → [[Y-Kollektiv — Wie AIDS die 80er veraenderte#Ein Arzt hinter geschlossener Tür|Y-Kollektiv — Wie AIDS die 80er veränderte]]
+
+Ein Arzt der AIDS-Krise als Gegenbild zu Rieux' Flucht ins Abstrakte, so unsere Lesart: Hans Jäger machte in München die körperliche Untersuchung selbst zur Therapie, weil die Kranken sahen, dass er keine Angst hatte, sie anzufassen. Ein Freund der Kranken beschreibt dagegen eine Distanz, die an Rieux erinnert: Er habe irgendwann „dicht gemacht“.
+
 ---
 
 ## Weiterdenken

@@ -301,6 +301,10 @@ Die spontane Hilfe gibt es auch dort, wo das Netz dicht ist: Auf dem Weg vom All
 ### → [[Zeitgeist/Martin Oetting und Riwan Driouich — Braucht die Wirtschaft die Autoritaeren|Martin Oetting und Riwan Driouich — Braucht die Wirtschaft die Autoritären?]]
 Das Kuchenbild von der anderen Seite: Driouich fragt, was ein Verteilungskampf ohne Wachstum mit der Politik macht, Prainsack, was er mit dem Denken der Menschen macht.
 
+### → [[Y-Kollektiv — Wie AIDS die 80er veraenderte#Die Straße, die Kondome, das Vertrauen|Y-Kollektiv — Wie AIDS die 80er veränderte]]
+
+Die Gabelung zwischen offener und schließender Solidarität gab es schon einmal, bei AIDS. Rita Süssmuth appellierte an „Eigenverantwortung und Solidarität“, der bayerische Maßnahmenkatalog setzte auf Zwangstests bei Gruppen, die die Kriterien nicht beeinflussen konnten. Dass Prainsacks drei Bedingungen für giftigen Ausschluss dort zutreffen, ist unsere Einordnung.
+
 ---
 
 ## Weiterdenken

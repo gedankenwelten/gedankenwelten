@@ -31,6 +31,15 @@ Drei, vier Sätze: was, woher, wozu.
 Die erste Note ist die große. Die Bestands-Notes werden über die Karte nach vorn geholt, nicht über ein
 hochgesetztes `aktualisiert:`.
 
+## 2026-12-01 · Welt-AIDS-Tag
+
+Am 1. Dezember 1988 wurde der Welt-AIDS-Tag zum ersten Mal begangen; die Idee hatten zwei Pressereferenten des AIDS-Programms der Weltgesundheitsorganisation. Er gedenkt der Toten, in Deutschland nach Schätzung des Robert Koch-Instituts rund 35.000 Menschen mit HIV seit Beginn der Epidemie, und hält wach, was die Krankheit schwerer macht, als sie sein müsste: Schweigen und Scham. Heute ist HIV behandelbar, und doch starben 2025 weltweit 570.000 Menschen an den Folgen. Die Notes erzählen von einem Neffen, der in München seinen Onkel sucht, von einer Ministerin, die auf Aufklärung statt Zwang setzte, und von einem Philosophen, nach dessen Tod 1984 sein Partner eine der ersten AIDS-Hilfen Frankreichs gründete.
+
+- [[Y-Kollektiv — Wie AIDS die 80er veraenderte]]
+- [[DenkerVita/Rita Suessmuth|Rita Süssmuth]] — „Wir müssen die Krankheit bekämpfen, nicht die Kranken“: die Gesundheitsministerin, die sich 1987 gegen den bayerischen Maßnahmenkatalog stellte
+- [[DenkerVita/Michel Foucault|Michel Foucault]] — der Philosoph der Disziplin starb 1984 an den Folgen von AIDS; sein Lebenspartner Daniel Defert gründete daraufhin AIDES
+- [[DenkerVita/Barbie Breakout|Barbie Breakout]] — die Berliner Drag Queen spricht offen über ihr Leben mit HIV
+
 ## 2026-11-30 · Cities for Life, Städte gegen die Todesstrafe
 
 Am 30. November 1786 schaffte das Großherzogtum Toskana als erster Staat der Welt die Todesstrafe ab. Seit 2002 erinnert die Gemeinschaft Sant'Egidio an diesem Tag daran: Städte in aller Welt lassen ein Wahrzeichen leuchten, vom Kolosseum in Rom bis zum Obelisken in Buenos Aires, in diesem Jahr zum 25. Mal. 145 Länder richten nicht mehr hin, per Gesetz oder in der Praxis, und doch zählte Amnesty für 2025 mindestens 2.707 Hinrichtungen, China nicht mitgerechnet, so viele wie seit 1981 nicht, die meisten davon in Iran. Die Notes erzählen von einem Schriftsteller, dem der Vater vom Schafott eine Übelkeit mitbrachte, die zu seinem Kompass wurde.
