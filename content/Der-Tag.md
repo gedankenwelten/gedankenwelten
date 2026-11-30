@@ -31,6 +31,13 @@ Drei, vier Sätze: was, woher, wozu.
 Die erste Note ist die große. Die Bestands-Notes werden über die Karte nach vorn geholt, nicht über ein
 hochgesetztes `aktualisiert:`.
 
+## 2026-11-30 · Cities for Life, Städte gegen die Todesstrafe
+
+Am 30. November 1786 schaffte das Großherzogtum Toskana als erster Staat der Welt die Todesstrafe ab. Seit 2002 erinnert die Gemeinschaft Sant'Egidio an diesem Tag daran: Städte in aller Welt lassen ein Wahrzeichen leuchten, vom Kolosseum in Rom bis zum Obelisken in Buenos Aires, in diesem Jahr zum 25. Mal. 145 Länder richten nicht mehr hin, per Gesetz oder in der Praxis, und doch zählte Amnesty für 2025 mindestens 2.707 Hinrichtungen, China nicht mitgerechnet, so viele wie seit 1981 nicht, die meisten davon in Iran. Die Notes erzählen von einem Schriftsteller, dem der Vater vom Schafott eine Übelkeit mitbrachte, die zu seinem Kompass wurde.
+
+- [[Eve Morisi — Camus gegen die Todesstrafe]]
+- [[Alice Kaplan — Wie Der Fremde ein Klassiker wurde]] — wie Camus die Abschaffung der Todesstrafe forderte und später dem Präsidenten schrieb, um Algerier vor der Guillotine zu retten
+
 ## 2026-11-29 · Internationaler Tag der Solidarität mit dem palästinensischen Volk
 
 Am 29. November 1947 beschlossen die Vereinten Nationen, Palästina in zwei Staaten zu teilen. Dreißig Jahre später machten sie das Datum zum Tag der Solidarität mit dem palästinensischen Volk. Er erinnert daran, dass der zweite dieser Staaten bis heute fehlt. Ein Korrespondent, der 35 Jahre aus Kairo berichtete, erzählt, warum die Menschen in Gaza für ein Publikum in Wien oder Berlin Namen und Gesichter brauchen. Die anderen Notes erzählen von Menschen auf beiden Seiten, die im Verlust nicht die Rache wählten, und von einem früheren israelischen Geheimdienstchef, der sagt, Israelis würden erst sicher sein, wenn Palästinenser Hoffnung haben.
