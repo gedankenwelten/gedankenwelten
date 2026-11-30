@@ -30,8 +30,8 @@
   },
   {
    "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
-   "leser": 27,
-   "aufrufe": 28
+   "leser": 28,
+   "aufrufe": 29
   },
   {
    "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -50,8 +50,8 @@
   },
   {
    "pfad": "/DenkerVita/Der-Dara",
-   "leser": 16,
-   "aufrufe": 17
+   "leser": 17,
+   "aufrufe": 18
   },
   {
    "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
@@ -139,6 +139,11 @@
    "aufrufe": 9
   },
   {
+   "pfad": "/DenkerVita/Ralf-Stockmann",
+   "leser": 7,
+   "aufrufe": 8
+  },
+  {
    "pfad": "/DenkerVita/Kolja-Moeller",
    "leser": 7,
    "aufrufe": 7
@@ -157,11 +162,6 @@
    "pfad": "/Zeitgeist/Jan-Keno-Janssen-Nvidia-Tokenextremismus",
    "leser": 6,
    "aufrufe": 8
-  },
-  {
-   "pfad": "/DenkerVita/Ralf-Stockmann",
-   "leser": 6,
-   "aufrufe": 7
   },
   {
    "pfad": "/Zeitgeist/Jihan-Alomar-Gefangen-vom-Islamischen-Staat",
@@ -354,6 +354,11 @@
      "aufrufe": 6
     },
     {
+     "pfad": "/DenkerVita/Der-Dara",
+     "leser": 6,
+     "aufrufe": 6
+    },
+    {
      "pfad": "/DenkerVita/Christian-Bauckhage",
      "leser": 5,
      "aufrufe": 6
@@ -370,11 +375,6 @@
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-     "leser": 5,
-     "aufrufe": 5
-    },
-    {
-     "pfad": "/DenkerVita/Der-Dara",
      "leser": 5,
      "aufrufe": 5
     },
@@ -404,11 +404,6 @@
      "aufrufe": 6
     },
     {
-     "pfad": "/Denker/Platon-Das-Höhlengleichnis",
-     "leser": 4,
-     "aufrufe": 5
-    },
-    {
      "pfad": "/DenkerVita/Hartmut-Rosa",
      "leser": 4,
      "aufrufe": 4
@@ -419,7 +414,17 @@
      "aufrufe": 5
     },
     {
+     "pfad": "/Denker/Platon-Das-Höhlengleichnis",
+     "leser": 3,
+     "aufrufe": 4
+    },
+    {
      "pfad": "/DenkerVita/Freddy-Leppin",
+     "leser": 3,
+     "aufrufe": 3
+    },
+    {
+     "pfad": "/DenkerVita/Ralf-Stockmann",
      "leser": 3,
      "aufrufe": 3
     },
@@ -434,12 +439,12 @@
      "aufrufe": 3
     },
     {
-     "pfad": "/DenkerVita/Kerstin-Paschke",
+     "pfad": "/DenkerVita/Dietmar-Dath",
      "leser": 2,
-     "aufrufe": 4
+     "aufrufe": 3
     },
     {
-     "pfad": "/DenkerVita/Dietmar-Dath",
+     "pfad": "/DenkerVita/Kerstin-Paschke",
      "leser": 2,
      "aufrufe": 3
     },
@@ -474,17 +479,7 @@
      "aufrufe": 2
     },
     {
-     "pfad": "/DenkerVita/Jacob-Beautemps",
-     "leser": 2,
-     "aufrufe": 2
-    },
-    {
      "pfad": "/DenkerVita/Kalayo",
-     "leser": 2,
-     "aufrufe": 2
-    },
-    {
-     "pfad": "/DenkerVita/Ralf-Stockmann",
      "leser": 2,
      "aufrufe": 2
     },
@@ -607,6 +602,11 @@
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
      "leser": 1,
      "aufrufe": 2
+    },
+    {
+     "pfad": "/Denker/Catrin-Misselhorn-Grundfragen-der-Maschinenethik",
+     "leser": 1,
+     "aufrufe": 1
     }
    ]
   },
@@ -640,8 +640,8 @@
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
-     "leser": 27,
-     "aufrufe": 28
+     "leser": 28,
+     "aufrufe": 29
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -660,8 +660,8 @@
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
-     "leser": 16,
-     "aufrufe": 17
+     "leser": 17,
+     "aufrufe": 18
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
@@ -749,6 +749,11 @@
      "aufrufe": 9
     },
     {
+     "pfad": "/DenkerVita/Ralf-Stockmann",
+     "leser": 7,
+     "aufrufe": 8
+    },
+    {
      "pfad": "/DenkerVita/Kolja-Moeller",
      "leser": 7,
      "aufrufe": 7
@@ -767,11 +772,6 @@
      "pfad": "/Zeitgeist/Jan-Keno-Janssen-Nvidia-Tokenextremismus",
      "leser": 6,
      "aufrufe": 8
-    },
-    {
-     "pfad": "/DenkerVita/Ralf-Stockmann",
-     "leser": 6,
-     "aufrufe": 7
     },
     {
      "pfad": "/Zeitgeist/Jihan-Alomar-Gefangen-vom-Islamischen-Staat",
@@ -940,8 +940,8 @@
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
-     "leser": 130,
-     "aufrufe": 153
+     "leser": 131,
+     "aufrufe": 154
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
@@ -980,8 +980,8 @@
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
-     "leser": 29,
-     "aufrufe": 32
+     "leser": 30,
+     "aufrufe": 33
     },
     {
      "pfad": "/DenkerVita/Hartmut-Rosa",
@@ -1049,14 +1049,14 @@
      "aufrufe": 18
     },
     {
+     "pfad": "/DenkerVita/Ralf-Stockmann",
+     "leser": 16,
+     "aufrufe": 17
+    },
+    {
      "pfad": "/DenkerVita/Marcant",
      "leser": 15,
      "aufrufe": 22
-    },
-    {
-     "pfad": "/DenkerVita/Ralf-Stockmann",
-     "leser": 15,
-     "aufrufe": 16
     },
     {
      "pfad": "/DenkerVita/Valentina-Chiofalo",
@@ -1245,8 +1245,8 @@
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
-     "leser": 130,
-     "aufrufe": 153
+     "leser": 131,
+     "aufrufe": 154
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
@@ -1285,8 +1285,8 @@
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
-     "leser": 29,
-     "aufrufe": 32
+     "leser": 30,
+     "aufrufe": 33
     },
     {
      "pfad": "/DenkerVita/Hartmut-Rosa",
@@ -1354,14 +1354,14 @@
      "aufrufe": 18
     },
     {
+     "pfad": "/DenkerVita/Ralf-Stockmann",
+     "leser": 16,
+     "aufrufe": 17
+    },
+    {
      "pfad": "/DenkerVita/Marcant",
      "leser": 15,
      "aufrufe": 22
-    },
-    {
-     "pfad": "/DenkerVita/Ralf-Stockmann",
-     "leser": 15,
-     "aufrufe": 16
     },
     {
      "pfad": "/DenkerVita/Valentina-Chiofalo",
@@ -1555,8 +1555,8 @@
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
-     "leser": 21,
-     "aufrufe": 21
+     "leser": 22,
+     "aufrufe": 22
     },
     {
      "pfad": "/DenkerVita/Kalayo",
@@ -1579,12 +1579,12 @@
      "aufrufe": 12
     },
     {
-     "pfad": "/Denker/Platon-Das-Höhlengleichnis",
-     "leser": 11,
-     "aufrufe": 11
+     "pfad": "/DenkerVita/Der-Dara",
+     "leser": 12,
+     "aufrufe": 12
     },
     {
-     "pfad": "/DenkerVita/Der-Dara",
+     "pfad": "/Denker/Platon-Das-Höhlengleichnis",
      "leser": 11,
      "aufrufe": 11
     },
@@ -1629,6 +1629,11 @@
      "aufrufe": 7
     },
     {
+     "pfad": "/DenkerVita/Ralf-Stockmann",
+     "leser": 7,
+     "aufrufe": 7
+    },
+    {
      "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
      "leser": 7,
      "aufrufe": 7
@@ -1650,11 +1655,6 @@
     },
     {
      "pfad": "/DenkerVita/Albert-Camus",
-     "leser": 6,
-     "aufrufe": 6
-    },
-    {
-     "pfad": "/DenkerVita/Ralf-Stockmann",
      "leser": 6,
      "aufrufe": 6
     },
