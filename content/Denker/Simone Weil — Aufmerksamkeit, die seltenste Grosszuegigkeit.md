@@ -414,6 +414,10 @@ Fred von Allmen dreht Bengerts Satz um: Nicht die Fülle macht das Geben möglic
 
 Der Ilias-Essay, Passage für Passage kommentiert von der Gewaltforscherin Hanna Pfeifer. Sie widerspricht der Symmetrie, die diese Note als Symmetrie der Wirkung rettet: Für Sklaverei und Kolonialismus treffe nicht einmal die Wirkung beide Seiten.
 
+### → [[Y-Kollektiv — Wie AIDS die 80er veraenderte#Ein Arzt hinter geschlossener Tür|Y-Kollektiv — Wie AIDS die 80er veränderte]]
+
+Eine mögliche Antwort auf die Frage, was die Berufe schulden, deren Kern das Zuhören ist: Der Arzt Hans Jäger bot den ersten AIDS-Kranken Münchens zuerst Verständnis und eine Untersuchung ohne Angst, als es kein Medikament gab. Es ist dieselbe Geste wie Dianas Händedruck von 1987, an den die Publikumsrunde erinnert.
+
 ---
 
 ## Weiterdenken

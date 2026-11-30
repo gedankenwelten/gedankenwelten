@@ -228,3 +228,7 @@ Loreys Figur der Freiheit als Köder bekommt belegte Fälle aus dem Alltag, Keep
 
 Biebricher kam über Foucaults Vorlesungen und den Freiburger Ordoliberalismus zur Neoliberalismus-Forschung. Er erinnert daran, dass man Foucault früher als Gegner der Identitätspolitik las, nicht als ihren Gewährsmann.
 
+### → [[Y-Kollektiv — Wie AIDS die 80er veraenderte#Testen, melden, tätowieren?|Y-Kollektiv — Wie AIDS die 80er veränderte]]
+
+Ein Fall für Foucaults drei Stufen der Macht, gelesen von uns und nicht von den beiden: Bayern antwortete 1987 auf AIDS mit Recht und Disziplin (Zwangstest, Polizei), Rita Süssmuth mit Aufklärung und „Eigenverantwortung“, also eher mit Selbstführung. Foucault selbst starb 1984 an AIDS.
+

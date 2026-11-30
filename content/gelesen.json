@@ -5,28 +5,28 @@
  "pfade": [
   {
    "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-   "leser": 93,
-   "aufrufe": 110
+   "leser": 91,
+   "aufrufe": 108
   },
   {
    "pfad": "/DenkerVita/Mark-Reicher",
-   "leser": 66,
-   "aufrufe": 72
+   "leser": 67,
+   "aufrufe": 73
   },
   {
    "pfad": "/DenkerVita/Hans-Maggi",
-   "leser": 60,
-   "aufrufe": 65
+   "leser": 61,
+   "aufrufe": 66
   },
   {
    "pfad": "/DenkerVita/Manuel-Koschi-Politik",
-   "leser": 54,
-   "aufrufe": 59
+   "leser": 53,
+   "aufrufe": 58
   },
   {
    "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-   "leser": 39,
-   "aufrufe": 43
+   "leser": 40,
+   "aufrufe": 44
   },
   {
    "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
@@ -139,11 +139,6 @@
    "aufrufe": 9
   },
   {
-   "pfad": "/DenkerVita/Ralf-Stockmann",
-   "leser": 7,
-   "aufrufe": 8
-  },
-  {
    "pfad": "/DenkerVita/Kolja-Moeller",
    "leser": 7,
    "aufrufe": 7
@@ -164,6 +159,11 @@
    "aufrufe": 8
   },
   {
+   "pfad": "/DenkerVita/Ralf-Stockmann",
+   "leser": 6,
+   "aufrufe": 7
+  },
+  {
    "pfad": "/Zeitgeist/Jihan-Alomar-Gefangen-vom-Islamischen-Staat",
    "leser": 6,
    "aufrufe": 7
@@ -180,11 +180,6 @@
   },
   {
    "pfad": "/Geistesblitz/Christian-Bauckhage-Schon-wieder-Dekaden-vergangen",
-   "leser": 5,
-   "aufrufe": 7
-  },
-  {
-   "pfad": "/Panorama/Was-macht-die-KI-aus-unserem-Denken",
    "leser": 5,
    "aufrufe": 7
   },
@@ -230,6 +225,11 @@
   },
   {
    "pfad": "/DenkerVita/Marina-Klimchuk",
+   "leser": 4,
+   "aufrufe": 6
+  },
+  {
+   "pfad": "/Panorama/Was-macht-die-KI-aus-unserem-Denken",
    "leser": 4,
    "aufrufe": 6
   },
@@ -310,13 +310,13 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 33,
-     "aufrufe": 37
+     "leser": 34,
+     "aufrufe": 38
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 18,
-     "aufrufe": 22
+     "leser": 19,
+     "aufrufe": 23
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
@@ -335,8 +335,8 @@
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-     "leser": 8,
-     "aufrufe": 9
+     "leser": 9,
+     "aufrufe": 10
     },
     {
      "pfad": "/DenkerVita/Sascha-Chaimowicz",
@@ -444,11 +444,6 @@
      "aufrufe": 3
     },
     {
-     "pfad": "/DenkerVita/Kerstin-Paschke",
-     "leser": 2,
-     "aufrufe": 3
-    },
-    {
      "pfad": "/GoodNews/Good-News-Gute-Nachrichten-April-2026",
      "leser": 2,
      "aufrufe": 3
@@ -504,17 +499,22 @@
      "aufrufe": 2
     },
     {
+     "pfad": "/Gedanken/Das-unsichtbare-Netzwerk-Die-Macht-in-Dir",
+     "leser": 2,
+     "aufrufe": 2
+    },
+    {
      "pfad": "/GoodNews/Good-News-Gute-Nachrichten-August-2026",
      "leser": 2,
      "aufrufe": 2
     },
     {
-     "pfad": "/Panorama/Was-macht-Schule-mit-uns",
+     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-November-2026",
      "leser": 2,
      "aufrufe": 2
     },
     {
-     "pfad": "/Zeitgeist/DW-Reporter-AfD-und-rechte-Influencer-in-Sachsen-Anhalt",
+     "pfad": "/Panorama/Was-macht-Schule-mit-uns",
      "leser": 2,
      "aufrufe": 2
     },
@@ -555,11 +555,6 @@
     },
     {
      "pfad": "/DenkerVita/Andreas-Puettmann",
-     "leser": 1,
-     "aufrufe": 2
-    },
-    {
-     "pfad": "/DenkerVita/Judith-Mangelsdorf",
      "leser": 1,
      "aufrufe": 2
     },
@@ -607,6 +602,11 @@
      "pfad": "/Denker/Catrin-Misselhorn-Grundfragen-der-Maschinenethik",
      "leser": 1,
      "aufrufe": 1
+    },
+    {
+     "pfad": "/Denker/Eva-von-Redecker-Dieser-Drang-nach-Härte",
+     "leser": 1,
+     "aufrufe": 1
     }
    ]
   },
@@ -615,28 +615,28 @@
    "pfade": [
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 93,
-     "aufrufe": 110
+     "leser": 91,
+     "aufrufe": 108
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 66,
-     "aufrufe": 72
+     "leser": 67,
+     "aufrufe": 73
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 60,
-     "aufrufe": 65
+     "leser": 61,
+     "aufrufe": 66
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
-     "leser": 54,
-     "aufrufe": 59
+     "leser": 53,
+     "aufrufe": 58
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-     "leser": 39,
-     "aufrufe": 43
+     "leser": 40,
+     "aufrufe": 44
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
@@ -749,11 +749,6 @@
      "aufrufe": 9
     },
     {
-     "pfad": "/DenkerVita/Ralf-Stockmann",
-     "leser": 7,
-     "aufrufe": 8
-    },
-    {
      "pfad": "/DenkerVita/Kolja-Moeller",
      "leser": 7,
      "aufrufe": 7
@@ -774,6 +769,11 @@
      "aufrufe": 8
     },
     {
+     "pfad": "/DenkerVita/Ralf-Stockmann",
+     "leser": 6,
+     "aufrufe": 7
+    },
+    {
      "pfad": "/Zeitgeist/Jihan-Alomar-Gefangen-vom-Islamischen-Staat",
      "leser": 6,
      "aufrufe": 7
@@ -790,11 +790,6 @@
     },
     {
      "pfad": "/Geistesblitz/Christian-Bauckhage-Schon-wieder-Dekaden-vergangen",
-     "leser": 5,
-     "aufrufe": 7
-    },
-    {
-     "pfad": "/Panorama/Was-macht-die-KI-aus-unserem-Denken",
      "leser": 5,
      "aufrufe": 7
     },
@@ -840,6 +835,11 @@
     },
     {
      "pfad": "/DenkerVita/Marina-Klimchuk",
+     "leser": 4,
+     "aufrufe": 6
+    },
+    {
+     "pfad": "/Panorama/Was-macht-die-KI-aus-unserem-Denken",
      "leser": 4,
      "aufrufe": 6
     },
@@ -930,13 +930,13 @@
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 163,
-     "aufrufe": 175
+     "leser": 164,
+     "aufrufe": 176
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 132,
-     "aufrufe": 144
+     "leser": 133,
+     "aufrufe": 145
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
@@ -950,8 +950,8 @@
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-     "leser": 85,
-     "aufrufe": 97
+     "leser": 86,
+     "aufrufe": 98
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
@@ -1235,13 +1235,13 @@
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 163,
-     "aufrufe": 175
+     "leser": 164,
+     "aufrufe": 176
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 132,
-     "aufrufe": 144
+     "leser": 133,
+     "aufrufe": 145
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
@@ -1255,8 +1255,8 @@
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-     "leser": 85,
-     "aufrufe": 97
+     "leser": 86,
+     "aufrufe": 98
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
@@ -1535,18 +1535,18 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 49,
-     "aufrufe": 49
+     "leser": 50,
+     "aufrufe": 50
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
-     "leser": 42,
-     "aufrufe": 42
+     "leser": 41,
+     "aufrufe": 41
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-     "leser": 27,
-     "aufrufe": 27
+     "leser": 28,
+     "aufrufe": 28
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
@@ -1629,11 +1629,6 @@
      "aufrufe": 7
     },
     {
-     "pfad": "/DenkerVita/Ralf-Stockmann",
-     "leser": 7,
-     "aufrufe": 7
-    },
-    {
      "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
      "leser": 7,
      "aufrufe": 7
@@ -1655,6 +1650,11 @@
     },
     {
      "pfad": "/DenkerVita/Albert-Camus",
+     "leser": 6,
+     "aufrufe": 6
+    },
+    {
+     "pfad": "/DenkerVita/Ralf-Stockmann",
      "leser": 6,
      "aufrufe": 6
     },

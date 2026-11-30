@@ -6397,3 +6397,15 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Notiz** | [[Karim El-Gawhary — Subjekte ihrer eigenen Geschichte]] |
 | **Transkript** | `Gedankenwelten/Transkripte/ElGawhary_JungNaiv857_Transkript.txt` |
 | **Podcast** | [Nahost. Nah dran](https://www.podcast.de/podcast/3726381/nahost-nah-dran) |
+
+## Y-Kollektiv / Wie AIDS die 80er veränderte (Tagesnote Welt-AIDS-Tag 2026)
+
+| | |
+|---|---|
+| **Reportage** | [Wie AIDS die wilden 80er veränderte – Auf den Spuren von Onkel Fred](https://www.youtube.com/watch?v=uHJby-Zmm-Y) — Y-History / Y-Kollektiv, 01.12.2025; Autor Phillip Syvarth, Regie Isabel Hahn, Radio Bremen und BR, Produktion DOKNESS (Bremedia) |
+| **Podcast** | [I Will Survive – Der Kampf gegen die AIDS-Krise](https://podcasts.apple.com/de/podcast/i-will-survive-der-kampf-gegen-die-aids-krise/id1742787475) — BR 2024, Host Phillip Syvarth |
+| **Archiv** | [Forum Queeres Archiv München](https://forummuenchen.org/) |
+| **Notiz** | [[Zeitgeist/Y-Kollektiv — Wie AIDS die 80er veraenderte]] |
+| **Viten** | [[DenkerVita/Phillip Syvarth]] · [[DenkerVita/Hans Jaeger]] · [[DenkerVita/Rita Suessmuth]] · [[DenkerVita/Sabrina Bernd]] |
+| **Transkript** | `Gedankenwelten/Transkripte/YKollektiv_AIDS_Onkel_Fred_Transkript.txt` (Sprecher der Archivszenen an Einblendungen und Standbildern bestimmt) |
+| **Fund** | /kairos am 30.11.2026 für den 01.12., Fund von außen (YouTube-Suche) |

@@ -86,6 +86,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## B
 
+**[[DenkerVita/Sabrina Bernd|Sabrina Bernd]]** — Zeitzeugin der queeren Szene Münchens seit 1973, engagiert im Forum Queeres Archiv; erzählt von der Freiheit vor AIDS und den Toten danach
+
 **[[DenkerVita/Thomas Biebricher|Thomas Biebricher]]** — Politikwissenschaftler (Politische Theorie, Goethe-Universität Frankfurt), erforscht den Neoliberalismus und die Krise des Konservatismus zwischen Mitte und rechts außen
 
 **[[DenkerVita/Matthias Bäcker|Matthias Bäcker]]** — Verfassungsrechtler (Universität Mainz), Sicherheits- und Datenschutzrecht; hält die heimlichen „Schutzmaßnahmen“ des Verfassungsschutzes für offensichtlich verfassungswidrig: Ein Rechtsstaat greift offen und rechtsschutzfähig ein
@@ -389,6 +391,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Ivan Krastev|Ivan Krastev]]** — Bulgarischer Politikwissenschaftler (Wien/Sofia); Illiberale Welle als Imitations-Rebellion, Demokratie braucht Zukunftsglauben, "unsere Träume europäisch — unsere Albträume national"
 
 ## J
+
+**[[DenkerVita/Hans Jaeger|Hans Jäger]]** — Internist und HIV-Arzt der ersten Stunde, baute ab 1984 die Immunschwäche-Ambulanz in München-Schwabing auf; Begleitung statt Angst
 
 **[[DenkerVita/Daniel Jung|Daniel Jung]]** — Mathematik-Youtuber („Mathe by Daniel Jung“), Bildungsunternehmer (Köln); Lernen im KI-Zeitalter: Reibung statt fertiger Lösung, Aufmerksamkeit und Empfehlungssysteme, sokratischer KI-Tutor
 
@@ -759,6 +763,10 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Rainer Rothfuss|Rainer Rothfuß]]** — Politische Geographie, AfD-Bundestagsabgeordneter, der Weltpolitik als Ringen um Eurasien liest und für einen Ausgleich mit Russland wirbt
 
 ## S
+
+**[[DenkerVita/Rita Suessmuth|Rita Süssmuth]]** — CDU, Gesundheitsministerin (1985–88) und Bundestagspräsidentin (1988–98); AIDS-Aufklärung statt Ausgrenzung, gegen den bayerischen Maßnahmenkatalog
+
+**[[DenkerVita/Phillip Syvarth|Phillip Syvarth]]** — Y-Kollektiv-Reporter, Host des BR-Podcasts *I Will Survive* (2024) über die AIDS-Krise in München; Autor des Y-History-Films über Onkel Fred
 
 **[[DenkerVita/Hanno Sauer|Hanno Sauer]]** — Philosophie, Moralpsychologie (Utrecht), liest Klasse an den Statussignalen, mit denen wir Rang zeigen, verbergen und vererben.
 

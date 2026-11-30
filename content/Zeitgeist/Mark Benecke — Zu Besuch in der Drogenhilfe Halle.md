@@ -305,6 +305,10 @@ Schadensminderung als Satz von der Straße: Wenn er einem Süchtigen einmal am T
 
 Portugal nach 25 Jahren Entkriminalisierung, die andere Seite der Oregon-Frage im Weiterdenken dieser Note. Die Forschung bestätigt den Kern mit Vorsicht, und die Lehre ist das Netz um das Gesetz: Kommissionen, Methadon, Wohnung, Arbeit. Genau dieses Netz muss in Halle jedes Jahr neu um Geld bitten.
 
+### → [[Y-Kollektiv — Wie AIDS die 80er veraenderte#Testen, melden, tätowieren?|Y-Kollektiv — Wie AIDS die 80er veränderte]]
+
+Die Logik der geschützten Tür als Probe in der Geschichte: Als Bayern 1987 Zwangstests ankündigte, gingen in München die freiwilligen Tests zurück. Ein Ort, an dem man gefasst werden kann, erreicht die Gefährdeten nicht, damals beim HIV-Test wie heute beim Spritzentausch, so unsere Einordnung.
+
 ---
 
 ## Weiterdenken

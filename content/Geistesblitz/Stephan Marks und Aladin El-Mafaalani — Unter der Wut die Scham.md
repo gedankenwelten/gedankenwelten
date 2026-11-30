@@ -353,6 +353,10 @@ Die Anwältin zeigt, wie Täter die Schande nutzen, die sich an die Opfer heftet
 
 Eine Anhängerin, 1997 befragt, zieht die Hand vor Hitler zurück und bleibt Goebbels treu, weil er „uns alle beim Namen“ kannte: ein anderes Gesehenwerden, das ebenso gegen das Wissen um die Verbrechen hält.
 
+### → [[Y-Kollektiv — Wie AIDS die 80er veraenderte#„Hoffentlich ist es Krebs“|Y-Kollektiv — Wie AIDS die 80er veränderte]]
+
+Ein junger Mann wünscht sich 2013 bei seiner Diagnose lieber Krebs als HIV, weil er das Urteil der anderen fürchtet. Das ist ein Beispiel für Marks' Unterscheidung von Scham und Schande, so unsere Einordnung. Und ein Münchner Arzt schuf in den Achtzigern so etwas wie einen Raum der Würde, bevor es Medikamente gab.
+
 
 ---
 
