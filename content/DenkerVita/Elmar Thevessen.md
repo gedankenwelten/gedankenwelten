@@ -78,3 +78,4 @@ Theveßen steht im liberal-demokratischen Spektrum des öffentlich-rechtlichen J
 - [[Zeitgeist/auslandsjournal — Putins Zielscheibe Europa|Putins Zielscheibe Europa — Der Tag, an dem Berlin es beim Namen nannte]]
 - [[Zeitgeist/auslandsjournal — Trump im Autokraten-Zirkus|Trump im Autokraten-Zirkus — Was die Bilder aus Shenzhen sagen]]
 - [[Zeitgeist/auslandsjournal — Trumps Buddies|Trumps Buddies — Was Freundschaft kostet]]
+- [[Zeitgeist/auslandsjournal — Lassen wir Putin gewinnen|Lassen wir Putin gewinnen? — Ein Streit über Stärke]] — Der Trump Effekt #84: Polen und das Baltikum, Estland auf der Karte, „für 80 Jahre wussten wir es“, Nico Langes Antwort ohne Eskalation

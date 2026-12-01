@@ -300,3 +300,7 @@ Dieselbe Stimme, ausführlich: Hier sagt Herrmann den 10-%-Satz im Vorbeigehen, 
 ### → [[Zeitgeist/Patrick Kaczmarczyk — Droht die naechste Gaspreiskrise|Patrick Kaczmarczyk — Droht die nächste Gaspreiskrise?]]
 
 Was aus der Prognose wurde: Öl kam mit amerikanischer Eskorte durch die Meerenge, Katars Flüssiggas nicht, und der Gaspreis in Europa stieg im Oktober über 100 Euro.
+
+### → [[Andrew Fraser — Dhakas giftiger Alltag]]
+
+Savar, wo 2013 Rana Plaza einstürzte, ist heute auch der Ort, an den Dhakas Gerbereien umgesiedelt wurden; ihr Abwasser vergiftet dort den Dhaleshwari. Die Nachbesprechung führt den Befund dieser Folge weiter: Der Accord nach Rana Plaza gilt für Textil, nicht für Gerbereien, und die Lieferkettenpflichten in der EU und in Deutschland sind seither weiter geschrumpft.

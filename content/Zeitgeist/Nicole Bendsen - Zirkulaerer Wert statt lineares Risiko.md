@@ -214,6 +214,10 @@ Bendsens Beobachtung, dass „Externalität" harmlos klingt, obwohl die Kosten n
 
 Das EU-Verbot, neue Kleidung zu vernichten, ist ein Fall ihrer These: Vernichten war jahrelang billiger als prüfen, reinigen und neu verpacken. Die Note setzt dabei auf die Offenlegungspflicht, also genau auf das Reporting, dem Bendsen wenig zutraut.
 
+### → [[Andrew Fraser — Dhakas giftiger Alltag]]
+
+Wie „Externalitäten“ aussehen, wenn sie ankommen: ein Fluss fast ohne Sauerstoff, Chrom aus Gerbereien, die man umgesiedelt hat, statt ihr Abwasser zu reinigen. Die Nachbesprechung dort zeigt auch eine Grenze des Bewertungs-Hebels: Wo die Kläranlage Sache des Staates ist, lenken strengere Siegel das Leder nur auf einen Markt, der weniger fragt.
+
 ---
 
 ## Weiterdenken

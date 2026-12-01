@@ -2,7 +2,7 @@
 title: "Forschung"
 date: 2026-09-28
 erstellt: 2026-09-28
-aktualisiert: 2026-11-26
+aktualisiert: 2026-12-01
 description: "Wofür ist das Labor verantwortlich, wer bezahlt es, wie weit darf man ihm glauben, und was ändert die Maschine daran? Fünf offene Fragen an die Forschung und die Stimmen, die sich an ihnen reiben."
 panorama-art: wachsend
 tags:
@@ -45,6 +45,8 @@ Die Geschichte kennt beide Haltungen. Fritz Haber erfand die Ammoniaksynthese un
 Die Öffentlichkeit will mehr, als Weber zugestand. In 68 Ländern wünschen sich 83 Prozent, dass Forschende mit der Öffentlichkeit sprechen; nur eine Minderheit lehnt ab, dass sie sich für bestimmte politische Maßnahmen einsetzen (23 Prozent) oder stärker an politischen Entscheidungen mitwirken (21 Prozent) ([Cologna u. a. 2025](https://doi.org/10.1038/s41562-024-02090-5), Befragung). Sachliche Stellungnahmen kosten die Glaubwürdigkeit meist wenig ([Kotcher et al. 2017](https://doi.org/10.1080/17524032.2016.1275736)), auch Protest schadet ihr in einem großen US-Experiment nicht ([Dablander et al. 2025](https://doi.org/10.1098/rsos.241001)). Eine Wahlempfehlung der Zeitschrift *Nature* dagegen senkte bei den Anhängern der Gegenseite das Vertrauen in die Wissenschaft insgesamt ([Zhang 2023](https://doi.org/10.1038/s41562-023-01537-5)). Einordnen wird gewünscht, Parteinahme bestraft. Wie man Forschende beurteilt, die ihr eigenes Produkt empfehlen, ist kaum untersucht.
 
 Wer zieht dann die Grenze, wenn nicht das Labor? Eine Antwort ist die Konsensuskonferenz nach dänischem Vorbild: Geloste Laien beraten eine Technik und geben ein Votum ab. In München taten das 2019 Bürgerinnen und Bürger zur Xenotransplantation, anfangs skeptisch, am Ende mit einem „Ja, aber“ ([Kögel & Marckmann 2021](https://doi.org/10.30965/9783957437525), Bericht über ein Verfahren). Dass Information Zustimmung bringt, ist aber keine Regel: Bei der ersten deutschen Bürgerkonferenz, 2001 in Dresden zur Gendiagnostik, stieg die Ablehnung der Präimplantationsdiagnostik unter den Gelosten von 22 auf 59 Prozent ([Zimmer 2002](https://doi.org/10.14512/tatup.11.3-4.151), Begleitstudie, kleine Gruppe). Und bei der Genomeditierung hielt die geforderte Beteiligung meist nur fest, was die lautesten Gruppen ohnehin meinten ([Conley u. a. 2023](https://doi.org/10.1080/15265161.2023.2207502), Analyse von fünf Organisationen).
+
+Was eine Forschungsanstalt nicht prüft, hat vor Gericht kaum Folgen. In Bangladesch wurden ab den 1970er Jahren Millionen Rohrbrunnen gebohrt, finanziert von UNICEF, der Weltbank und anderen, getestet auf Keime, Salz und Eisen, nicht auf Arsen. Der British Geological Survey untersuchte 1992 Grundwasser im Land, ebenfalls ohne Arsen. Ein vergifteter Brunnennutzer, Binod Sutradhar, verklagte den Träger des Instituts; das britische Oberhaus wies die Klage 2006 ab, weil keine Sorgfaltspflicht gegenüber Dorfbewohnern in Bangladesch bestehe ([House of Lords 2006, Sutradhar v NERC](https://publications.parliament.uk/pa/ld200506/ldjudgmt/jd060705/sutrad-1.htm), Urteil). Die spätere Hilfe war billig und wirksam: Tests und rot-grüne Markierung schützten in einem Gebiet etwa 130.000 Menschen für weniger als einen Dollar pro Kopf ([Jamil u. a. 2019](https://doi.org/10.1021/acs.est.9b01375), Langzeitstudie). Der Fall ergänzt Weber und Collingridge um eine dritte Lage: Hier wusste niemand zu früh zu viel; man prüfte das Naheliegende nicht (→ [[Zeitgeist/Andrew Fraser — Dhakas giftiger Alltag#Arsen, eine Hilfe, die vergiftete|Andrew Fraser — Dhakas giftiger Alltag]]).
 
 **Die Stimmen**
 
@@ -257,6 +259,7 @@ Dass das Genie ein Team ist, wusste schon die Wissenschaftssoziologie der 1960er
 | 17.11.2026 | [[Walther Ziegler — Hegel in 60 Minuten#Nachbesprechung|Walther Ziegler — Hegel in 60 Minuten]] | Braucht Wissen Grenzgänger? Mehrfachentdeckungen (Merton 1961, Ogburn & Thomas 1922): das Genie als funktionales Gegenstück vieler; aus der Frage „Machen Einzelne Geschichte?“ |
 | 23.11.2026 | [[Geistesblitz/ARTE — Unsere Zellen 2, Altern, Schweineniere und die letzten Nashoerner#Bürger beraten Biomedizin\|ARTE — Unsere Zellen 2]] | Bürger beraten Biomedizin: Münchner Bürgerkonferenz zur Xenotransplantation (Kögel & Marckmann 2021), Dresden 2001 (Zimmer 2002), Allum 2008, Leino 2022, australische Bürgerjury Genomeditierung, Conley 2023, Dryzek & Tucker 2008 · Marckmann als Stimme |
 | 26.11.2026 | [[Denker/Michael Hampe — Konkurrenz oder Kooperation#Macht Konkurrenz kreativ?\|Michael Hampe — Konkurrenz oder Kooperation]] | Wer bezahlt die Forschung? Druck und Kreativität: Yerkes & Dodson 1908 (Teigen 1994), Salehi u. a. 2010, Byron u. a. 2010 und 2012, Gross 2020, Smaldino & McElreath 2016, Packalen & Bhattacharya 2020, Brogaard u. a. 2018; Befristung (Destatis 2026, BuWiK 2025), WissZeitVG-Reform 12.11.2026 |
+| 01.12.2026 | [[Zeitgeist/Andrew Fraser — Dhakas giftiger Alltag#Arsen, eine Hilfe, die vergiftete\|Andrew Fraser — Dhakas giftiger Alltag]] | Arsen in Bangladeschs Brunnen: nicht geprüft (Sutradhar v NERC 2006), was half (Chen 2007, Jamil 2019, Pfaff 2017), Rückwechsel und Keime (Buchmann 2019), Filter im Alltag (Karar & Ahsan 2026), Sterblichkeit (Wu 2025) |
 
 ---
 

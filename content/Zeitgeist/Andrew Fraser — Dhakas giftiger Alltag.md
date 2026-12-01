@@ -131,6 +131,52 @@ Das Video lässt eine Frage offen, die es selbst gestreift hat: Woher kommt das 
 
 ---
 
+## Nachbesprechung
+
+*Drei Fragen, die das Video offen lässt: Ist Smog ein Schicksal? Wie konnte eine Hilfe zur Vergiftung werden? Und wer bezahlt am Ende?*
+
+### Wie Städte ihren Smog losgeworden sind
+
+Fraser zeigt eine Stadt, die im Rauch steht, und endet mit „ein Schritt vor, zwei zurück“. Andere Städte standen schon einmal so da. In London starben beim Great Smog im Dezember 1952 nachweislich rund 4.000 Menschen; die Clean Air Acts von 1956 und 1968 verboten schwarzen Rauch und schrieben in den Städten rauchfreie Brennstoffe vor. Schnell ging es nicht: Wegen der Übergangsfristen starben 1962 noch einmal 750 Londoner an einem Smog ([Met Office](https://weather.metoffice.gov.uk/learn-about/weather/case-studies/great-smog)). Die Spätfolge trugen die Kleinsten: Wer den Smog im ersten Lebensjahr erlebte, hatte als Kind deutlich häufiger Asthma ([Bharadwaj u. a. 2016](https://doi.org/10.1164/rccm.201603-0451oc), natürliches Experiment, breite Unsicherheit).
+
+Das große Beispiel unserer Zeit ist China. Von 2013 bis 2017 sank die Feinstaubbelastung, gewichtet nach Bevölkerung, landesweit von 61,8 auf 42,0 µg/m³, und zwar fast ganz durch weniger Emissionen, nicht durch günstiges Wetter. Am meisten brachten strengere Normen für die Industrie, der Umbau von Kesseln, die Stilllegung alter Werke und sauberere Brennstoffe in den Haushalten ([Zhang u. a. 2019](https://doi.org/10.1073/pnas.1907956116), Modellstudie). Peking meldet für 2024 rund 30 µg/m³, zwei Drittel weniger als 2013, aber immer noch das Sechsfache des WHO-Richtwerts ([Stadtregierung Peking 2025](https://english.beijing.gov.cn/latest/news/202505/t20250512_4086480.html), amtliche Angabe).
+
+Der Erfolg hat Schattenseiten, und sie sind lehrreich für Dhaka. Als der Norden Chinas im Winter 2017 von Kohle auf Gas umstellte, wurde das Gas im Süden knapp, und dort stieg der Feinstaub, während er um Peking fiel ([Wang u. a. 2020](https://doi.org/10.1073/pnas.2007513117), Modellstudie). Und als China seine Messstationen automatisierte, stiegen die gemeldeten Werte über Nacht um ein Drittel: Ein Teil des früheren Rückgangs stand nur auf dem Papier ([Greenstone u. a. 2020](https://doi.org/10.1257/aeri.20200373), quasi-experimentell). Delhi zeigt die andere Seite. Sein nationales Luftprogramm steckt zwei Drittel des Geldes in die Bekämpfung von Straßenstaub und je ein Prozent in Industrie und Haushaltsbrennstoffe; 2024 lag die Stadt bei 105 µg/m³ ([CREA 2025](https://energyandcleanair.org/publication/tracing-the-hazy-air-2025-progress-report-on-national-clean-air-programme-ncap/), Bericht).
+
+Und Bangladesch selbst? Seit dem Ziegelgesetz von 2013 sind die alten Öfen mit festem Schornstein verboten. Die meisten wurden zu Zickzack-Öfen umgebaut, die den Luftstrom umlenken und richtig betrieben zu den saubersten Öfen Südasiens gehören ([Weyant u. a. 2014](https://doi.org/10.1021/es500186g), Messung an 13 Öfen). Richtig betrieben: Bei Feldbesuchen fanden Gutachter Öfen, an denen nur der Schornstein versetzt war, trockene Wasserkanäle, fehlende Sprinkler; im Kohleverbrauch gerechnet bringt der Umbau nur etwa ein Achtel weniger Emissionen ([Brick Sector Roadmap 2019](https://www.ccacoalition.org/sites/default/files/resources/2019_Report_Bangladesh%20Brick%20Sector%20Roadmap.pdf)). Was ohne Geld wirkt, zeigt ein Feldversuch mit 276 Öfen: Zwei Drittel übernahmen bessere Betriebsweisen, sparten ein Zehntel Brennstoff und machten bessere Ziegel ([Brooks u. a. 2024](https://doi.org/10.3386/w32794), Working Paper, nicht begutachtet).
+
+Die sauberen Lösungen haben einen Preis, und er fällt nicht bei allen gleich an. Ein moderner Tunnelofen kostet rund 4 Millionen Dollar und braucht ein Viertel der Arbeiter eines alten Ofens; die Branche beschäftigt eine Million Menschen, und Gas ist für Ziegelöfen wegen der Knappheit nicht zugelassen (ebenda). Im Nachbarland Pakistan bezahlen die Ziegelfamilien die winterlichen Smog-Verbote mit Stillstand ohne Lohn, während ihre Schulden weiterlaufen (→ [[Patrick Legun — Die Ziegelsklaven von Lahore#Wie man in die Sklaverei gerät|Die Ziegelsklaven von Lahore]]). Saubere Luft lässt sich bauen, London und Peking beweisen es. Ob Dhaka sie bekommt, hängt daran, wer die Rechnung trägt.
+
+→ Weiter im Panorama: **[[Wie weit darf der Staat lenken#Wen soll der Staat schützen, und vor wem?|Wen soll der Staat schützen, und vor wem?]]**, mit Scobel, Poschardt, Maio und der Frage, wen ein Schutz trifft, der alle schützen soll.
+
+### Arsen, eine Hilfe, die vergiftete
+
+Im Video ist das Arsen eine Geschichte ohne Täter: Man bohrte Brunnen gegen das verseuchte Oberflächenwasser, und das Grundwasser war vergiftet. Die Akten erzählen mehr. UNICEF, die Weltbank und andere finanzierten Millionen flacher Handpumpen; geprüft wurde auf Keime, Salz und Eisen, nicht auf Arsen, das damals nicht zu den Standardtests gehörte. Ein Hydrogeologe sagte später vor Gericht, die Qualität des Grundwassers sei von Regierung und Gebern „weitgehend vernachlässigt“ worden ([House of Lords 2006, Sutradhar v NERC](https://publications.parliament.uk/pa/ld200506/ldjudgmt/jd060705/sutrad-1.htm), Urteil).
+
+Der Fall dahinter ist ein Lehrstück. Der British Geological Survey prüfte 1992 im Rahmen eines britisch mitfinanzierten Projekts Grundwasser in Bangladesch, nur eben nicht auf Arsen. Binod Sutradhar, der seit Jahren aus einem Rohrbrunnen trank und an Arsenvergiftung erkrankt war, verklagte den Träger des Instituts. Das britische Oberhaus wies die Klage 2006 ab: Eine Forschungsanstalt habe gegenüber Dorfbewohnern in Bangladesch keine Sorgfaltspflicht ([Urteil, Teil 2](https://publications.parliament.uk/pa/ld200506/ldjudgmt/jd060705/sutrad-2.htm)). Juristisch mag das schlüssig sein. Die Frage, wer für das verantwortlich ist, was man nicht geprüft hat, bleibt damit offen.
+
+Was seither geholfen hat, ist erstaunlich billig. Nach Tests, roter und grüner Markierung und Aufklärung wechselten in einer großen Kohorte binnen zwei Jahren 58 Prozent der Menschen mit belastetem Brunnen zu einem sicheren, und ihr Arsen im Urin sank um fast die Hälfte ([Chen u. a. 2007](https://doi.org/10.1289/ehp.9833), Kohortenstudie). In 18 Jahren Beobachtung eines Gebiets mit 380.000 Menschen schützte das bloße Testen etwa 130.000 Menschen für weniger als einen Dollar pro Kopf; mehr als 900 staatliche Tiefbrunnen erreichten dagegen kaum 7.000, für 150 Dollar pro Kopf ([Jamil u. a. 2019](https://doi.org/10.1021/acs.est.9b01375), Langzeitstudie). Filter halfen im Alltag wenig: Im größten Feldversuch waren nach anderthalb Jahren noch 31 von 622 in Gebrauch, und weil man Arsen nicht schmeckt, merkt niemand, wenn einer versagt ([Karar & Ahsan 2026](https://doi.org/10.31223/x5zj8n), Übersicht, Preprint).
+
+Zwei Einschränkungen gehören dazu. Information verblasst: Nach der nationalen Testkampagne kannte zwei Jahre später jeder fünfte Haushalt den Status seines Brunnens nicht mehr ([Pfaff u. a. 2017](https://doi.org/10.2166/washdev.2017.136), Erhebung). Und der Rückweg kann töten. Wer vom Rohrbrunnen zu weiter entfernten Quellen zurückwechselte, holte sich oft wieder Keime; in solchen Haushalten stieg die Kindersterblichkeit ([Buchmann u. a. 2019](https://doi.org/10.3386/w25729), Working Paper, nicht begutachtet). Die Brunnen hatten also tatsächlich vor dem geschützt, wogegen man sie gebohrt hatte. Human Rights Watch fand zudem, dass Abgeordnete neue staatliche Wasserstellen gern an ihre Anhänger vergeben ([HRW 2016](https://www.hrw.org/report/2016/04/06/nepotism-and-neglect/failing-response-arsenic-drinking-water-bangladeshs-rural), Bericht).
+
+Wie viel es bringt, wenn das Arsen weniger wird, zeigt eine Langzeitstudie aus Bangladesch: Wo die Belastung sank, sank auch die Sterblichkeit an chronischen Krankheiten deutlich ([Wu u. a. 2025](https://doi.org/10.1001/jama.2025.19161), Kohortenstudie). Vorbei ist die Krise nicht: Nach Daten von 2019 tranken noch 15 Millionen Menschen Wasser über dem nationalen Grenzwert ([Pakkos, Alcamo & Shamsudduha 2026](https://doi.org/10.1080/02508060.2026.2633948), begutachtete Auswertung). Was die Geschichte lehrt, lässt sich aus diesen Belegen ablesen: Das Übel, gegen das man hilft, prüft man gründlich, das, was man selbst ins Spiel bringt, oft nicht. Und Wissen schützt nur, solange man es wiederholt.
+
+→ Weiter im Panorama: **[[Forschung#Wofür ist Forschung verantwortlich?|Wofür ist Forschung verantwortlich?]]**, mit Weber, Yaghi, Göpel und der Frage, ob das Labor die Folgen kennen muss, die es nicht geprüft hat.
+
+### Wer zahlt für billiges Leder
+
+Fraser nennt die Exportzahl der Lederbranche, sagt aber nicht, wohin das Leder geht. Ein Teil der Antwort ist überraschend. Nur acht Unternehmen in Bangladesch tragen das Zertifikat der Leather Working Group, des wichtigsten Umweltsiegels für Gerbereien, und die Betriebe in Savar scheitern daran vor allem wegen der Kläranlage, die nur teilweise arbeitet. Darum verkaufen sie ihr Leder billig nach China, wo es weiterverarbeitet und teurer in den Westen exportiert wird ([The Business Standard, 24.05.2026](https://www.tbsnews.net/economy/industry/tannery-industry-still-struggling-8-yrs-after-relocating-savar-hazaribagh-1447156)); bei einer Prüfung von 20 Gerbereien kam keine über 51 Prozent der geforderten Punkte ([The Business Standard, 14.05.2026](https://www.tbsnews.net/economy/industry/poor-environment-compliance-savar-tanneries-forcing-leather-industry-out-global)). Leder vom Dhaleshwari kann so in europäischen Waren landen, ohne dass man ihm die Herkunft noch ansieht; das ist unsere Ableitung aus beiden Berichten.
+
+Bei der Kleidung ist der Weg kürzer. Die EU nahm im Fiskaljahr 2025/26 fast die Hälfte der Bekleidungsexporte Bangladeschs ab, für gut 19 Milliarden Dollar ([UNB nach Zahlen des Export Promotion Bureau, 07.07.2026](https://unb.com.bd/category/Business/eu-share-erodes-as-bangladesh-rmg-exports-slip-164-to-3870-billion-in-fy26/190081)). Dass Druck von den Abnehmern wirken kann, zeigt der Accord, den Marken und Gewerkschaften nach dem Einsturz von Rana Plaza 2013 schlossen, bei dem über 1.100 Menschen starben: Von rund 158.000 Sicherheitsmängeln in 1.766 Fabriken sind 81 Prozent behoben ([Fortschrittsbericht, September 2026](https://internationalaccord.org/wp-content/uploads/2026/11/RSC-BSA-Progress-Rate-Report_SEPT-2026_FINAL.pdf)). Das Abkommen gilt aber für die Textil- und Bekleidungsindustrie, Gerbereien liegen außerhalb.
+
+Die Gesetze, die Unternehmen für ihre Lieferketten in die Pflicht nehmen sollten, sind in diesem Jahr kleiner geworden. Die EU-Richtlinie gilt nach ihrer Abschwächung nur noch für Unternehmen mit mehr als 5.000 Beschäftigten und 1,5 Milliarden Euro Umsatz, und erst ab Juli 2029 ([Europäisches Parlament, 16.12.2025](https://www.europarl.europa.eu/news/en/press-room/20251211IPR32164/simplified-sustainability-reporting-and-due-diligence-rules-for-businesses)). In Deutschland prüft die Aufsichtsbehörde seit Oktober 2025 keine Berichte mehr, und der Koalitionsausschuss will die Schwelle auf die europäische anheben ([Beschluss vom 02.07.2026, Maßnahme 29](https://www.bundesregierung.de/resource/blob/2196306/2445592/bc8e5e160d879f0bdd593121a96a45d2/2026-07-02-koaausschuss-data.pdf)). Die meisten Mittelständler, die heute darunter fallen, wären dann draußen; auch das ist unsere Ableitung aus den Schwellen.
+
+Hier liegt die Spannung, die das Video nur streift. Strengere Siegel und Pflichten machen Savar nicht sauberer, solange die Kläranlage nicht läuft. Sie lenken das Leder auf einen Markt, der weniger fragt, und für die Kläranlage ist der Staat Bangladesch zuständig, keine Marke. Shammi Haque und Pia Stendera halten im taz-Gespräch den Boykott für den falschesten Hebel, weil er nur Arbeitsplätze vernichtet, und sehen die Verantwortung bei Unternehmen und Politik (→ [[taz Reingehen — Wer das Öl hat, hat das Sagen#Was bleibt — das Dilemma der Konsumenten|Das Dilemma der Konsumenten]]). Die Theologin Christine Schliesser führt Karl Jaspers' vier Arten der Schuld bis zur Näherin in Bangladesch, mit der uns der Einkauf verbindet, und sagt am Ende lieber „Verantwortung“ als „Schuld“, weil Schuld lähmt (→ [[Dietrich Bonhoeffer — Theorie der Dummheit#Wer verantwortlich handelt, wird schuldig|Wer verantwortlich handelt, wird schuldig]]).
+
+→ Weiter im Panorama: **[[Warum Kinder arbeiten#Einkaufen der kleinere Hebel|Einkaufen, der kleinere Hebel]]**, wo derselbe Befund beim Kakao steht: Siegel helfen weniger, als sie versprechen, und wer nur auf den Einkauf setzt, verschiebt die Ware zu Abnehmern, die weniger genau hinsehen.
+
+---
+
 ## Faktencheck
 
 > [!warning] Vereinfacht — „Die giftigste Stadt der Welt“
@@ -222,7 +268,37 @@ Das Video lässt eine Frage offen, die es selbst gestreift hat: Woher kommt das 
 
 ## Verbindungen
 
-VERBINDUNGEN-PLATZHALTER
+### → [[Patrick Legun — Die Ziegelsklaven von Lahore]]
+
+Auch dort steht der Smog über der Stadt und kommt aus demselben Ofen wie die Geschichte darunter: Was Legun in Lahore zuerst bemerkt, ist die Luft, im Umland findet er die Ziegeleien. Er greift ein und kauft eine Familie frei, Fraser filmt und fährt weiter. Beide bleiben Besucher mit der Kamera; Legun sagt es selbst, bei Fraser kippt der Ekel am Ende in den Satz, die Leute hätten Besseres verdient. Ob an Dhakas Öfen dieselbe Schuldbindung herrscht wie an der pakistanischen *peshgi*, zeigt diese Reportage nicht.
+
+### → [[Hans Maggi — Sokotra]]
+
+Zwei Reise-YouTuber, zwei entgegengesetzte Schieflagen des Blicks. Maggi sieht auf Sokotra zufriedene Menschen und gibt zu, dass sein Bild verzerrt sein muss, weil er der exotische Gast ist. Fraser beginnt mit einer Rangliste der Giftigkeit und kommt erst im Lauf des Films bei den Menschen an. Auch auf Sokotra liegt Plastik an jedem Strand, und Leute trinken die letzten Tropfen aus weggeworfenen Flaschen. Zusammen zeigen die beiden Filme, wie sehr das Gelingen wie das Elend am Blick des Besuchers hängt, so unsere Einordnung.
+
+### → [[Karim El-Gawhary — Subjekte ihrer eigenen Geschichte]]
+
+El-Gawharys Leitfaden ist, Menschen zu Subjekten ihrer eigenen Geschichte zu machen. Frasers Titel spricht von „Millionen“, die vergiftet werden, also von einer Masse; im Film reden dann der Mann am Ufer, die Begleiter und Salma Begum, und das wichtigste Argument entsteht im Streit auf dem Markt. Liest man Fraser mit El-Gawhary, liegt der Weg vom Elendsblick zur Aufklärung genau in diesem Übergang von der Zahl zur Stimme. El-Gawhary selbst nennt Fraser nicht.
+
+### → [[Nicole Bendsen - Zirkulaerer Wert statt lineares Risiko]]
+
+Bendsen findet, das Wort „Externalitäten“ klinge „fast harmlos“. Am Buriganga und am Dhaleshwari sieht man, wohin solche Schäden wandern, und der Umzug der Gerbereien verlegt sie nur an einen anderen Fluss. Zugleich zeigt die Nachbesprechung eine Grenze ihres Hebels, der bei Unternehmen und Banken ansetzt: Strengere Siegel lenken das Leder aus Savar nach China, und die Kläranlage ist Sache des Staates. Das ist unsere Ableitung, Bendsen spricht nicht über Bangladesch.
+
+### → [[Adam Tooze und Maja Goepel — Die Polykrise]]
+
+Göpel sagt, Klimagase sehe, höre, fühle und rieche man nicht, darum brauche es einen Preis, um sie fassbar zu machen. Über das Arsen heißt es im Al-Jazeera-Ausschnitt fast dasselbe, und die rote und grüne Farbe an den Pumpen ist eine solche Übersetzung ins Sichtbare, die wirkt und ohne Wiederholung verblasst. Schärfer reibt sich Göpels Satz, der Zielkonflikt zwischen Sozialem und Ökologischem sei ein „Designversagen“: An Dhakas Ziegelöfen kostet ein sauberer Tunnelofen rund 4 Millionen Dollar und braucht ein Viertel der Arbeiter. Ob ihre These auch dort trägt, wo ein Land arm ist, bleibt offen; sie spricht über Europa.
+
+### → [[Good News - Gute Nachrichten Mai 2026]]
+
+Die Gegenstimme zu Frasers „ein Schritt vor, zwei zurück“: Eine Studie über 19 Städte zeigt, dass gerade die schmutzigsten die größten Fortschritte machen, an der Spitze Peking. Die Nachbesprechung hier liefert die Einschränkungen nach: Als der Norden Chinas von Kohle auf Gas umstellte, stieg der Feinstaub im Süden, ein Teil des früheren Rückgangs stand nur auf dem Papier, und Delhi steckt sein Geld vor allem in Straßenstaub.
+
+### → [[Vijay Prashad — Marxismus als Methode]]
+
+Prashads beste Geschichte handelt von einer Verwaltung in Kerala, die nachsieht, warum Mädchen der Schule fernbleiben, und den Grund beseitigt: kostenlose Binden. Frasers „Womit? Mit eurem verseuchten Wasser?“ ist dieselbe Wendung, weg von der Einsicht der Betroffenen, hin zu dem, was ihnen fehlt; in der Nachbesprechung schützt das bloße Testen der Brunnen Zehntausende für weniger als einen Dollar pro Kopf. Die Prashad-Note wendet ein, dass Kerala auf gut bereitetem Boden steht, und auch in Bangladesch verblasst das Wissen um rote Brunnen, wenn niemand es wiederholt. Die Brücke ist unsere.
+
+### → [[WDR — Schmutzige Schokolade]]
+
+Auch dort fließt Gift durch das Dorf, Glyphosat statt Chrom, und ein Hafenarbeiter sagt: „Da, wo der Kakao hingeht, verdienen alle. Und wir hier verdienen nichts.“ Der WDR fragt bei den Abnehmern nach und bekommt Antworten auf Papier; bei Fraser kommt kein Unternehmen vor, erst die Nachbesprechung verfolgt das Leder über China in den Westen. Die Schokoladen-Note zeigt auch, was Frasers Film fehlt: einen Ort, an dem es anders geht.
 
 ---
 

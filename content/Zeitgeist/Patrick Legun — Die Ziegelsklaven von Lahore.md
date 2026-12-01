@@ -282,6 +282,10 @@ Beckert liefert den historischen Rahmen, in den diese Ziegelei passt. Sein Argum
 
 Darity zeigt an den USA, was in Lahore erst bevorsteht: was mit einer Gruppe geschieht, die aus der Unfreiheit ohne Startkapital entlassen wird. Seine Rechnung — die Lücke reproduziert sich über Vererbung und braucht keinen Täter mehr — ist die Prognose für jede freigekaufte Familie, der man Miete für drei Monate zahlt. Und sein Begriff der *reconstruction exhaustion*, der Erschöpfung nach der Befreiung, beschreibt genau das Risiko, das Legun benennt, wenn er sagt, es breche ihm das Herz, die anderen zurückzulassen.
 
+### → [[Andrew Fraser — Dhakas giftiger Alltag]]
+
+Dieselben Öfen im Nachbarland, gesehen über die Luft: Fraser endet in Dhaka an den Ziegelöfen, deren Staub ganze Familien orange färbt, und erzählt, wie Bangladesch die Branche loswerden wollte und sie wiederkam. Die Nachbesprechung dort zeigt, was die saubere Lösung kostet, rund 4 Millionen Dollar je Tunnelofen und drei von vier Arbeitsplätzen, und verweist auf Lahore, wo die Familien die winterlichen Smog-Verbote mit Stillstand ohne Lohn bezahlen. Legun kauft frei, Fraser filmt und fährt weiter.
+
 ---
 
 ### → [[Jihan Alomar — Gefangen vom Islamischen Staat]]

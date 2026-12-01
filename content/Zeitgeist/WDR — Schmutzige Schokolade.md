@@ -207,6 +207,10 @@ Tscharntke erforscht in Peru, wie Kakaoanbau und Artenschutz zusammengehen könn
 ### → [[Zeitgeist/Maria Furtwaengler — Das Ende der Insekten|Maria Furtwängler — Das Ende der Insekten]]
 Glyphosat aus der Sicht der Insekten: dieselbe EU-Zulassung bis 2033, dort mit dem Blick auf Bienen und Beistoffe.
 
+### → [[Andrew Fraser — Dhakas giftiger Alltag]]
+
+Derselbe Weg einer Ware mit einem anderen Gift: In Bangladesch zahlt der Dhaleshwari für das Gerben von Leder, das zum Teil über China in westliche Waren geht. Die Nachbesprechung dort kommt zum selben Befund wie das Panorama beim Kakao: Wer nur auf den Einkauf setzt, verschiebt die Ware zu Abnehmern, die weniger genau hinsehen.
+
 ---
 
 ## Weiterdenken

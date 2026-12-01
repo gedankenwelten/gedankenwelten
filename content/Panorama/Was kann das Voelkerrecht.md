@@ -75,6 +75,8 @@ Der Vorwurf ist so alt wie das Völkerstrafrecht. In Nürnberg sparten die Ankl�
 
 Der Internationale Strafgerichtshof erbte den Vorwurf in neuer Gestalt. Seine ersten 39 Angeklagten waren Afrikaner, die erste Ermittlung außerhalb Afrikas begann 2016 in Georgien ([Dancy & Montal 2017](https://doi.org/10.1017/ajil.2017.70)). Die Feindseligkeit der Afrikanischen Union verdeckte allerdings tiefe Spaltungen unter den afrikanischen Staaten ([Mills 2012](https://doi.org/10.1353/hrq.2012.0030)), und viele Fälle hatten afrikanische Regierungen selbst nach Den Haag überwiesen, meist gegen Rebellen ([Ba 2020, *States of Justice*](https://doi.org/10.1017/9781108771818)). Die Selektivität steckt auch im Statut: Dass Angriffskriege von Nichtvertragsstaaten nur über den Sicherheitsrat verfolgt werden können, war ein Kompromiss, den die ständigen Mitglieder in Kampala 2010 durchsetzten ([EJIL:Talk!](https://www.ejiltalk.org/what-exactly-was-agreed-in-kampala-on-the-crime-of-aggression/)). Mit den Haftbefehlen gegen Putin und Netanjahu traf das Gericht erstmals Regierungschefs, die mächtige Verbündete haben, und die Reaktion darauf — Sanktionen aus Washington, Austrittsdrohungen — ist selbst ein Befund über die Frage.
 
+Seit Oktober 2026 stellt ein Prozess in Hamburg die Frage von der anderen Seite. Angeklagt ist ein ukrainischer Offizier, als Mittäter eines Kriegsverbrechens des Angriffs auf zivile Objekte: der Sprengung von Nord Stream ([Generalbundesanwalt, 02.07.2026](https://www.generalbundesanwalt.de/SharedDocs/Pressemitteilungen/DE/2026/Pressemitteilung-vom-02-07-2026.html)). Der Bundesgerichtshof hielt es für „highly unlikely“, dass er sich auf das Kombattantenprivileg berufen kann, weil es verdeckte Einsätze nicht deckt und die Pipelines zivile Güter waren ([BGH, 15.01.2026](https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026_en/2026012.html)). Die Kriegsvölkerrechtler Schmitt und McLaughlin sehen ein klares Ziel ziviler Art und das Recht im Krieg für alle Seiten gleich bindend, halten einen Freispruch über den Befehl aber für möglich, weil die USA die Lehre vom „kriegserhaltenden“ Ziel offiziell vertreten ([Schmitt & McLaughlin, Just Security, 10.11.2026](https://www.justsecurity.org/163881/germany-ukraine-nord-stream-prosecution/)). Ein Warschauer Gericht hatte 2025 die Auslieferung eines zweiten Verdächtigen abgelehnt, weil eine Sprengung im „gerechten, defensiven Krieg“ kein Verbrechen sein könne ([Notes from Poland, 17.10.2025](https://notesfrompoland.com/2025/10/17/polish-court-refuses-to-extradite-ukrainian-nord-stream-sabotage-suspect-to-germany/)). Hier trifft das Recht den Angegriffenen, und gerade daran zeigt sich, ob es für alle gilt oder nur für alle, die es erreicht.
+
 **Die Stimmen**
 
 - **[[Christoph Safferling — Nuernberg und die Ohnmacht des Voelkerrechts#Publikumsfragen|Christoph Safferling]]:** Seit Jugoslawien, Ruanda und Den Haag gelten die Kriterien für alle; mit jedem Fall wird der Vorwurf der Siegerjustiz kleiner, auch wenn die Selektivität das „massive Glaubwürdigkeitsproblem“ bleibt.
@@ -85,17 +87,21 @@ Der Internationale Strafgerichtshof erbte den Vorwurf in neuer Gestalt. Seine er
 - **[[Hanna Notte und Sergey Lagodinsky — Globales Kraeftemessen#Multipolar ist nicht multilateral|Sergey Lagodinsky]]:** Der Irakkrieg war der Sündenfall; das Doppelmoral-Argument wird nicht falsch, weil Russland es benutzt.
 - **[[Torsten Heinrich — Die NATO-Luege und wie aus Funken Rechtfertigung wird#Whataboutism, die alte sowjetische Taktik|Torsten Heinrich]]:** Der Doppelmoral-Vorwurf ist oft eine Technik, dem Gegenüber das Recht zur Kritik zu nehmen.
 - **[[Vijay Prashad — Marxismus als Methode#„Eine großartige Idee" — das Völkerrecht|Vijay Prashad]]:** Die UN-Charta ist „wie Poesie“ und wird ständig gebrochen, aber nicht von Sambia, Simbabwe oder Jamaika.
+- **[[Bojan Pancevski — Die wahre Geschichte der Nord-Stream-Sprengung#Kriegsverbrechen vor einem deutschen Gericht|Bojan Pancevski]]:** Ein Schuldspruch gegen den ukrainischen Offizier wäre „kontrovers“, weil die russischen Täter unerreichbar bleiben; als „erster im Westen“ verurteilt wäre er nur unter den regulären Soldaten (Finnland verurteilte 2025 einen Milizionär).
 
-<details><summary>Weitere Stimmen (3)</summary>
+<details><summary>Weitere Stimmen (4)</summary>
 
 - **[[Christoph Safferling — Nuernberg und die Ohnmacht des Voelkerrechts#Was man 1945 weglassen musste|Christoph Safferling]]:** Schon die Gründer sparten die eigenen Verbrechen aus, von Jim Crow bis zu den politischen Gruppen der Genozidkonvention.
 - **[[MONITOR — Irankrieg und das Ende des Völkerrechts#Erosion des Völkerrechts — oder nur eine schwierige Phase?|Diba Mirzaei]]:** „Bei Russland sagen wir klar ‚Völkerrechtsbruch‘. Beim Iran heißt es plötzlich ‚kompliziert‘. Das spüren die Menschen.“
 - **[[Konstantin Flemig — Sudan Massaker el Fashir und die VAE#Das Versagen der Weltgemeinschaft|Konstantin Flemig]]:** Selektivität durch Schweigen: Die Emirate rüsten die RSF auf, und kaum jemand nennt sie beim Namen.
 
+- **[[Torsten Heinrich — Was die Tagesschau verschweigt#Ukraine-Krieg Geopolitik und Völkerrecht|Torsten Heinrich]]:** Recht zum Krieg und Recht im Krieg strikt trennen: Auch im illegitimen Krieg gibt es legitime Kriegshandlungen, und umgekehrt kann der Verteidiger im Krieg Unrecht tun.
 </details>
 
 > [!question] Die Reibung
 > Jaff und Prashad sehen in der Selektivität das Wesen des Systems, Heinrich in ihrem Vorwurf vor allem eine Waffe, Safferling eine Wunde, die mit jedem Fall kleiner wird. *Woran würde man erkennen, dass sie wirklich heilt — an einem Haftbefehl gegen einen westlichen Regierungschef, an seiner Vollstreckung, oder an etwas ganz anderem?*
+>
+> Pancevski und der Warschauer Richter drehen die Frage um. *Beweist ein Urteil gegen einen ukrainischen Offizier die Unparteilichkeit des Rechts oder nur seine Reichweite, die trifft, wer in die EU reist?*
 
 ---
 
@@ -181,6 +187,7 @@ Neben dem Recht steht das Wort. Es wird benutzt, bevor ein Gericht urteilt, als 
 | 17.11.2026 | [[Ralf K. Wuestenberg — Versoehnung und Amnestie#Was wurde aus dem Tausch Wahrheit gegen Straffreiheit?\|Wüstenberg — Wahrheit gegen Straffreiheit]] | Schreckt es ab: Amnestien seit Barrios Altos (2001) und El Mozote (2012), Kolumbiens JEP als abgestufter Tausch (La Popa 2025), Ansorg & Kurtenbach 2023. Tagesnote Buß- und Bettag |
 | 24.11.2026 | [[Wolodymyr Selenskyj — Ein Praesident im Krieg#Frieden vor Gerechtigkeit?\|Wolodymyr Selenskyj — Ein Präsident im Krieg]] | Schreckt es ab: Frieden vor Gerechtigkeit? Loyle & Appel 2017, Lie u. a. 2007, Uganda und Dayton, Stand des Sondertribunals und der Butscha-Verfahren |
 | 01.12.2026 | [[Konstantin Flemig — Verschleppte Kinder der Ukraine#Die Hürde der Absicht\|Konstantin Flemig — Verschleppte Kinder der Ukraine]] | Neue Frage *Wann ist es Völkermord?*: Bosnien 2007, Kroatien 2015, Myanmar 19.11.2026 (9:6, Sondervotum), Art. II e als Rest des kulturellen Völkermords (Bilsky & Klagsbrun 2018, Moodrick-Even Khen 2024), Ukraine (Ioffe 2023, Azarov u. a. 2023, Shaw 2023) |
+| 01.12.2026 | [[Bojan Pancevski — Die wahre Geschichte der Nord-Stream-Sprengung#Ist die Sprengung ein Kriegsverbrechen?\|Bojan Pancevski — Nord-Stream-Sprengung]] | Ist es Siegerjustiz? umgekehrt: der Prozess in Hamburg (§ 11 VStGB), BGH zum Kombattantenprivileg, Schmitt & McLaughlin, Warschauer Auslieferungsurteil |
 
 ---
 

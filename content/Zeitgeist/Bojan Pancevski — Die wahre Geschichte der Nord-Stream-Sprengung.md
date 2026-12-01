@@ -212,6 +212,50 @@ Dann folgt der Satz, der den Abend über das Thrillerhafte hinaushebt. Manche se
 
 ---
 
+## Nachbesprechung
+
+*Drei Fragen, die der Abend aufwirft und nicht beantwortet: was man über das Gesagte hinaus weiß.*
+
+### Ist die Sprengung ein Kriegsverbrechen?
+
+Pancevski ahnt, dass ein Schuldspruch in Hamburg als kontrovers empfunden würde, weil ausgerechnet ein ukrainischer Verteidiger verurteilt würde, während die russischen Täter unerreichbar bleiben ([▶ 41:08](https://www.youtube.com/watch?v=sW0anFCrfnE&t=2468)). Juristisch hängt die Frage an einer Unterscheidung, die alt ist und hier unbequem wird: das Recht *zum* Krieg und das Recht *im* Krieg. Dass die Ukraine sich verteidigen darf, bestreitet niemand. Ob sie dabei jedes Ziel angreifen darf, ist eine andere Frage.
+
+Der Bundesgerichtshof hat im Haftverfahren schon eine Linie gezogen. Es sei „highly unlikely“, dass sich der Angeklagte auf das Kombattantenprivileg berufen könne, weil es verdeckte Einsätze nicht deckt und die Pipelines zivile Güter waren; ob es ein Kriegsverbrechen war, ließ der Senat offen ([BGH, Pressemitteilung zum Beschluss vom 10.12.2025](https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026_en/2026012.html)). Dass Gaseinnahmen den Krieg finanzieren, macht eine zivile Anlage nach dieser Linie noch nicht zum militärischen Ziel. Diese sogenannte *war-sustaining*-Lehre vertreten die USA offiziell, die meisten Staaten und die großen Handbücher lehnen sie ab.
+
+Die gründlichste Analyse bisher stammt von den Kriegsvölkerrechtlern Michael Schmitt und Rob McLaughlin. Sie nennen die Röhren eindeutig zivil, zumal im September 2022 keine von beiden Geld einbrachte, und halten fest, dass das Recht im Krieg alle Seiten gleich bindet, „whatever the justice of their cause“. Und doch halten sie einen Freispruch vom Kriegsverbrechen für möglich: Der Befehl sei nicht „offensichtlich rechtswidrig“ gewesen, solange eine Großmacht die *war-sustaining*-Lehre vertritt ([Schmitt & McLaughlin, Just Security, 10.11.2026](https://www.justsecurity.org/163881/germany-ukraine-nord-stream-prosecution/)). Der Völkerrechtler Stefan Talmon zählt die Sprengung ausdrücklich zu den ukrainischen Verstößen gegen das Völkerrecht, ohne dem Land das Recht auf Verteidigung abzusprechen ([Talmon, EJIL:Talk!, 30.11.2026](https://www.ejiltalk.org/even-the-good-guys-do-not-always-get-everything-right-an-international-law-assessment-of-the-ukrainian-attacks-on-russian-ships-in-libya/)).
+
+Die Gegenposition kam aus Warschau. Der Richter, der 2025 die Auslieferung des Tauchers Wolodymyr Z. ablehnte, nannte die Sprengung in einem „gerechten, defensiven Krieg“ eine militärische Handlung, die unter keinen Umständen ein Verbrechen sein könne ([Notes from Poland, 17.10.2025](https://notesfrompoland.com/2025/10/17/polish-court-refuses-to-extradite-ukrainian-nord-stream-sabotage-suspect-to-germany/)). Damit legt er die gerechte Sache auf die Waagschale, auf der nur das Mittel liegen sollte, so unsere Einordnung. Der Marinerechtler Wolff Heintschel von Heinegg beobachtet allerdings, dass viele Staaten zu ukrainischen Angriffen auf russische Exporttanker schweigen und die Lehre im Kontext dieses Angriffskriegs still hinnehmen könnten ([Heintschel von Heinegg, Articles of War, 08.12.2025](https://lieber.westpoint.edu/ukrainian-attacks-against-gambian-flagged-oil-tankers-black-sea/)). Das Recht bewegt sich, während in Hamburg darüber verhandelt wird.
+
+Pancevskis Unbehagen trifft damit etwas Wirkliches, nur anders herum, als der Vorwurf der Siegerjustiz es sonst meint. Ein Gericht kann nur über die urteilen, die es erreicht, und das sind die, die in die EU reisen.
+
+→ Weiter im Panorama: **[[Panorama/Was kann das Voelkerrecht#Ist es Siegerjustiz?|Ist es Siegerjustiz?]]**, mit Christoph Safferling, Ronen Steinke und Torsten Heinrich.
+
+### Hatten Merkel und ihre Kritiker beide recht?
+
+Pancevski sagt, beide hätten recht behalten: Merkel, weil das billige Gas der Industrie Wachstum brachte, die Kritiker, weil Putin es zur Waffe machte ([▶ 5:19](https://www.youtube.com/watch?v=sW0anFCrfnE&t=319)). Den ersten Teil hat, soweit wir sehen, niemand beziffert, wie viel das russische Röhrengas zum deutschen Wachstum beitrug. Den zweiten Teil kann man inzwischen messen, und das Ergebnis ist überraschender, als beide Lager erwarteten.
+
+Vor dem Gasstopp schätzten Ökonomen um Rüdiger Bachmann die Kosten eines Ausstiegs auf 0,5 bis 3 Prozent der Wirtschaftsleistung, weil Firmen und Haushalte ausweichen können ([Bachmann u. a. 2024](https://doi.org/10.1111/ecca.12546), Modellrechnung); andere sagten 6 bis 12 Prozent voraus. Im Nachhinein zeigt eine Auswertung, dass das Ausweichen trug: Deutschland ersetzte das russische Gas durch andere Importe und senkte den Verbrauch um rund ein Fünftel, die Industrie um 26 Prozent. Die Wirtschaft schrumpfte ein Quartal leicht und stagnierte dann, die energieintensiven Branchen brachen stark ein ([Moll, Schularick & Zachmann 2023](https://doi.org/10.1353/eca.2023.a935431), Auswertung im Nachhinein). Die Waffe, so liest sich das, wirkte heftig, aber kurz.
+
+Dagegen steht eine Rechnung, die den politischen Preis mitzählt. Tom Krebs und Isabella Weber beziffern den Verlust der ganzen Energiekrise 2022 auf vier Prozent der Wirtschaftsleistung, die Reallöhne fielen so stark wie in keinem Jahr der Nachkriegszeit, und der Aufstieg der AfD im Sommer 2022 fiel in die Zeit der späten Gaspreisbremse ([Krebs & Weber 2024](https://peri.umass.edu/wp-content/uploads/joomla/images/publication/WP597.pdf), Arbeitspapier, nicht begutachtet). Das berührt den Satz, den Pancevski aus Berlin mitbringt: Wirtschaftlich war der Ausstieg zu verkraften, politisch war er schwer zu tragen.
+
+Und die Abhängigkeit ist nicht verschwunden, sie ist umgezogen. 2025 kamen 44 Prozent der deutschen Gasimporte aus Norwegen, durch Leitungen am Grund der Nordsee ([Bundesnetzagentur, 09.01.2026](https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260109_JahresRueckblickGAS.html)). Der Ökonom Patrick Kaczmarczyk warnt, man habe sich mit dem Flüssiggas aus den USA neue Erpressbarkeiten eingehandelt. Norwegen ist ein anderer Partner als Russland, aber die Röhren liegen genauso offen da.
+
+→ Weiter im Panorama: **[[Panorama/Wie umgehen mit Russland#Isolieren oder reden?|Isolieren oder reden?]]**, mit Ivan Krastev, Michael Thumann und Patrick Kaczmarczyk.
+
+### Wie schützt man, was am Meeresgrund liegt?
+
+Es sei „absolut unmöglich“, die Boote auf der Ostsee zu kontrollieren, sagt Pancevski ([▶ 31:09](https://www.youtube.com/watch?v=sW0anFCrfnE&t=1869)). Seit 2022 hat die Ostsee nach einer Studie von Roos mehr mutmaßliche Angriffe auf Unterwasser-Infrastruktur erlebt als jedes andere Meer, und Europa hat reagiert: Die NATO startete im Januar 2025 *Baltic Sentry* mit Fregatten, Aufklärern und Marinedrohnen ([NATO, 14.01.2025](https://nato.int/en/news-and-events/articles/news/2025/01/14/nato-launches-baltic-sentry-to-increase-critical-infrastructure-security)), die EU legte einen Aktionsplan zur Kabelsicherheit vor, und in Deutschland gilt seit März 2026 das KRITIS-Dachgesetz mit Mindeststandards für den physischen Schutz.
+
+Die Gerichte zeigen, wie schwer schon der erste Schritt ist. Die meisten Kabelbrüche weltweit sind Unfälle, durch Fischerei und Anker. Den Fall der *Newnew Polar Bear*, deren Anker 2023 die Gasleitung Balticconnector zerriss, ließ die Staatsanwaltschaft in Hongkong im November 2026 fallen, weil Zeugen vom chinesischen Festland nicht erreichbar waren ([Safety4Sea nach Reuters, 19.11.2026](https://safety4sea.com/hong-kong-drops-criminal-damage-case-against-captain-over-baltic-pipeline-incident/)). Verurteilt ist bisher eine einzige Crew: Im November 2026 schickte das Bezirksgericht Helsinki den russischen Kapitän und den Bootsmann der *Fitburg* wegen schwerer Sabotage für dreieinhalb und knapp drei Jahre in Haft, einen Auftraggeber stellte es nicht fest ([AP, 05.11.2026](https://apnews.com/article/finland-baltic-fitburg-undersea-cables-damage-russia-cad289ba853cf13b126e9e44ee87ea04)).
+
+Die Forschung ist vorsichtig. Klassische Abschreckung greife am Meeresgrund kaum, weil die Taten abstreitbar sind und unter der Schwelle eines bewaffneten Angriffs bleiben; Entdecken schrecke nur ab, wenn die Antwort vorher erklärt ist ([Roos 2026](https://doi.org/10.31374/sjms.650), Theoriearbeit). Und Schutz kann selbst verwundbar machen: Wer die Lage der Leitungen veröffentlicht, schützt sie vor Ankern und zeigt sie zugleich jedem, der sie sucht ([Neal 2026](https://doi.org/10.1093/ia/iiaf229), konzeptionell). Wie gut die neuen Maßnahmen wirken, hat noch niemand gemessen.
+
+Nord Stream fügt dem eine Lehre hinzu, die in keinem Aktionsplan steht. Der folgenreichste Anschlag am Grund der Ostsee galt zuerst als russisch und war nach dem Stand der Anklage eine Operation aus einem befreundeten Land. Eine Abschreckung, die vorher erklärt sein muss, braucht eine Zuschreibung, und gerade die kam hier erst nach Jahren.
+
+→ Weiter im Panorama: **[[Panorama/Wie umgehen mit Russland#Wie schützt man sich vor dem hybriden Krieg?|Wie schützt man sich vor dem hybriden Krieg?]]**, mit Nicole Zettl-Schabath, Hanna Notte und Marina Kormbaki.
+
+---
+
 ## Faktencheck
 
 > [!warning] Vereinfacht — Ein „Startup“, ganz privat finanziert

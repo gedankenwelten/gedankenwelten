@@ -222,3 +222,7 @@ Benecke liefert die forensische Datengrundlage — CO₂-Vorhersagen der 1970er 
 ### → [[GoodNews/Good News - Gute Nachrichten Mai 2026 Teil 2]]
 
 Zweiter Teil der Mai-Ausgabe: Chiles Meeresschutzgebiet (Juan-Fernández-Seebär, 800-faches Wachstum), 133-Staaten-Einigung auf Vogelkorridore, Solar-Langzeitstudie (Degradation halb so schnell), Kindersterblichkeit −60% seit 1990, Mpox-Sieg im DRC, Frankreichs Geschlechterquote. Der Serienpart mit dem stärksten Gesundheits- und Demokratie-Schwerpunkt.
+
+### → [[Andrew Fraser — Dhakas giftiger Alltag]]
+
+Die andere Seite der Luftqualitäts-Meldung: Dhaka gehört zu den Städten, in denen der Fortschritt noch aussteht, auch wenn die Werte langsam sinken. Die Nachbesprechung dort legt neben Peking die Schattenseiten des chinesischen Erfolgs, mehr Feinstaub im Süden während der Gasknappheit und einen Rückgang, der zum Teil nur auf dem Papier stand, und fragt, wer in Dhaka die Rechnung für saubere Luft trägt.

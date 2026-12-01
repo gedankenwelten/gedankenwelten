@@ -460,6 +460,10 @@ Beamte, die genug wussten und es „beiseitelegen“ wollten: der historische Fa
 
 Der Bonhoeffer-Forscher Wüstenberg fragt, wann der politische Gebrauch der Versöhnung einen „unerlaubten moralischen Kompromiss“ erzwingt, die billige Gnade nach einer Diktatur. Südafrikas Wahrheitskommission verlangte darum Wahrheit statt Reue und zeigt, was geschieht, wenn die Strafe für die Schweigenden ausbleibt.
 
+### → [[Andrew Fraser — Dhakas giftiger Alltag]]
+
+Schliessers Linie bis zur Näherin in Bangladesch bekommt dort einen Ort: Flüsse, die einen Teil dessen bezahlen, was in Europa billig im Laden liegt. Die Nachbesprechung greift ihren Schritt von der Schuld zur Verantwortung auf, als Frage, wie viel davon sich am Ende der Lieferkette einlösen lässt.
+
 ---
 
 ## Weiterdenken
