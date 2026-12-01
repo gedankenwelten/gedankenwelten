@@ -10,10 +10,10 @@ tags:
   - überwachung
   - year-2026
 status: offen
-konfidenz: 34%
+konfidenz: 32%
 review-takt: 30-tage
 eroeffnet: 2026-06-15
-aktualisiert: 2026-10-29
+aktualisiert: 2026-12-01
 description: "Nicht welches Modell das beste ist entscheidet die KI-Ära, sondern ob die Schicht zwischen Mensch und Wissen zentral und besessen bleibt — oder offen und anfechtbar wird."
 ---
 
@@ -41,7 +41,7 @@ description: "Nicht welches Modell das beste ist entscheidet die KI-Ära, sonder
 
 ## Die These
 
-> **Stand (Konfidenz 34 %, seit 29.10.2026):** Der eigentliche Machtkampf der KI-Ära läuft auf der Achse
+> **Stand (Konfidenz 32 %, seit 01.12.2026):** Der eigentliche Machtkampf der KI-Ära läuft auf der Achse
 > **Zentralisierung gegen Dezentralisierung**, nicht auf der Achse „wer hat das beste Modell". Die
 > Geschäftsmodelle der heutigen US-Champions (OpenAI, Anthropic, Google, Meta) *verlangen*
 > Zentralisierung — sie monetarisieren Modell-Knappheit, Cloud-Miete oder die Datenader. Eine seltsame
@@ -88,6 +88,74 @@ verschiedene Richtungen; das ist die Ehrlichkeit der These.*
 > eine Beobachtung trennt zwei Deutungen, die heute nicht zu trennen sind.
 
 ## Verlauf
+
+### 2026-12-01 — Kimi liefert, Qwen schließt, und die Spitze springt (Konfidenz 34 % → 32 %)
+
+**Befund — Modell und Cloud:**
+
+(1) **Kimi hat geliefert.** Das Repository `moonshotai/Kimi-K3.1-Pro` ist seit dem 02.11. auf Hugging Face, öffentlich und
+ohne Zugangsschranke, mit 2,78 Billionen Parametern und 130.219 Downloads (API, abgelesen 01.12.;
+[Hugging Face](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)). Die Lizenz ist im Kern MIT, mit zwei Auflagen für sehr
+große Anbieter (eigener Vertrag ab 20 Mio. $ Umsatz mit „Model as a Service“, Namensnennung ab 100 Mio. Nutzern im Monat)
+([Lizenz](https://huggingface.co/moonshotai/Kimi-K3.1-Pro/raw/main/LICENSE)). Mistral veröffentlicht am 29.10. Large 4,
+eine Billion Parameter, *„Fully open-weight and European-trained“* ([Mistral](https://mistral.ai/news/mistral-large-4-oss/)).
+
+(2) **Qwen schließt.** Alibaba bringt am 16.11. Qwen4-Max ohne Gewichte; VentureBeat fand *„no public commitment to
+release Qwen4-Max's weights“* ([VentureBeat](https://venturebeat.com/technology/alibabas-qwen4-max-cuts-ai-task-costs-but-benchmarks-show-an-uneven-challenge-to-frontier-rivals)).
+Es ist das erste geschlossene Flaggschiff der Reihe.
+
+(3) **Die Spitze springt.** Anthropic bringt am 09.11. Claude Fable 5.2, OpenAI am 17.11. GPT-6.2 Astra, Google im November
+drei Gemini-4-Modelle. Im Index von Artificial Analysis führt Fable 5.2 mit 65 Punkten; das beste offene Modell, Kimi
+K3.1 Pro, hat 47 ([Artificial Analysis](https://artificialanalysis.ai/leaderboards/models), abgelesen 01.12.). Der Abstand
+des besten offenen Modells zur Spitze wächst damit von 12 auf 18 Punkte; der Abstand der tatsächlich veröffentlichten
+Gewichte schrumpft von 26 auf 18, weil Kimi geliefert hat (unsere Rechnung, gleiche Index-Version v5).
+
+(4) **Eine Kernzahl fällt weg, eine andere kommt.** Vercels Index vom November berichtet den Anteil offener Modelle nicht
+mehr ([Vercel, 09.11.](https://vercel.com/blog/ai-gateway-production-index-november-2026)); die 23 % der Ausgaben vom
+Oktober lassen sich nicht fortschreiben. Auf OpenRouter liefen in der Woche bis 22.11. 86 % der Tokens über offene
+Modelle, 83 % über chinesische (Auswertung von Dror Poleg, CC BY 4.0). Er schreibt selbst: *„One marketplace, not the AI
+market: developers and apps, heavy on coding tools and roleplay“*; Ausgaben misst die Zahl nicht
+([Poleg, 27.11.](https://www.drorpoleg.com/charts/openrouter-china-models/)).
+
+(5) **Jevons.** Nvidia setzt im Quartal 115,8 Mrd. $ um, 103 % mehr als vor einem Jahr
+([Nvidia, 17.11.](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)).
+Amazons freier Cashflow über zwölf Monate liegt bei −42,4 Mrd. $, *„driven primarily by a year-over-year increase of $94.8
+billion in purchases of property and equipment … This increase primarily reflects investments in artificial intelligence“*
+([Amazon, 29.10.](https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/default.aspx)).
+Anthropic geht am 19.11. an die Börse ([Yahoo Finance](https://finance.yahoo.com/technology/live/anthropic-ipo-live-company-said-to-price-stock-at-83-begin-trading-thursday-212656452.html)).
+
+(6) **China-Sonde.** Das US-Embargo fällt nicht, es wird enger: Eine Regel vom 16.11. verlangt Lizenzen für Ausfuhren an
+Rechenzentren, die Firmen aus China Zugang zu *„more than 12 million aggregate total processing performance“* geben
+([Morgan Lewis](https://www.morganlewis.com/pubs/2026/11/commerce-targets-remote-access-to-advanced-semiconductors-in-new-interim-final-rule)).
+Chinas eigene Exportkontrolle für große Modelle ist nach Ende der Kommentarfrist (15.11.) nicht verabschiedet; laut
+Handelsministerium bekommen Open-Source-Veröffentlichungen eine automatische Lizenz, schon Veröffentlichtes fällt nicht
+darunter ([MOFCOM](https://www.mofcom.gov.cn/syxwfb/art/2026/art_a4acff07e134447fbe7bbeb486df3ea6.html)).
+
+**Befund — die Datenader:**
+
+(7) **Europas Rechenzentren verspäten sich.** Die Ausschreibung der AI Gigafactories hat keine Frist am 12.11. mehr: Für
+die großen gilt jetzt der 30.12.2026, für die mittelgroßen der 04.02.2027, damit die Mitgliedstaaten ihre Haushalte
+abschließen können ([EU-Ausschreibungsportal](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/bc712395-692d-41ab-aa25-8e254ae86eb2-CN)).
+Wie viele sich beworben haben, ist nicht veröffentlicht.
+
+(8) **Sonst nichts Neues.** Apple veröffentlicht weiter keinen Anteil der Anfragen, die auf dem Gerät beantwortet werden.
+Zu Speicherpreisen und PC-Markt gab es im November keine neue frei lesbare Zahl; Ollama nannte keine neuen Nutzerzahlen.
+
+**Deutung:** Beide Seiten feuern wieder, aber die Widerlegt-Seite stärker. Bei der Fähigkeit springt die Spitze, und
+geschlossen ist sie nicht nur im Westen: Mit Qwen4-Max schließt zum ersten Mal ein chinesisches Labor sein Flaggschiff,
+ohne dass das Embargo fällt. Das ist kein Test der China-Sonde, deren Bedingung („wenn das Chip-Embargo fällt“) nicht
+eingetreten ist. Es zeigt aber, dass Offenheit in China eher eine Entscheidung der Labore ist als eine Linie des Staates:
+Moonshot öffnet weiter, Alibaba nicht. Jevons hält in aller Deutlichkeit. Für die Bestätigt-Seite spricht, dass ein
+Modell mit 2,8 Billionen Parametern frei auf Hugging Face liegt und offene Modelle auf dem offenen Marktplatz fast alle
+Tokens tragen. Das Bild vom Oktober bleibt: Segmentierung statt Verdrängung, die Routine läuft offen, die schwerste Arbeit
+geschlossen. Die Konfidenz sinkt um zwei Punkte.
+
+**Gegenbeobachtung (Pflicht):** **(a)** Der wachsende Abstand hängt fast ganz an einem einzigen Modell, Fable 5.2, in
+einem Index, den der Anbieter selbst für Zeitvergleiche für ungeeignet hält. Bei den tatsächlich veröffentlichten
+Gewichten ist der Abstand geschrumpft. **(b)** Die Zahl, die im Oktober für offene Modelle beim Geld sprach, misst Vercel
+nicht mehr; ihr Wegfall ist kein Gegenbefund, nur eine Lücke. **(c)** Dass Peking eine automatische Lizenz für offene
+Veröffentlichungen plant, spricht dafür, dass der Staat die Offenheit nicht bremsen will. Alibabas Schritt kann
+kommerzielle Gründe haben, die mit der Achse dieser Spur nichts zu tun haben.
 
 ### 2026-10-29 — Das Geld folgt den offenen Tokens, die Spitze zieht davon, und lokal wird teuer (Konfidenz 37 % → 34 %)
 
@@ -345,6 +413,12 @@ sondern Compute, Distribution (800 Mio. ChatGPT-Nutzer) und der Applikationslaye
 die US-Champions von Commoditisierung. Dazu: Bequemlichkeit schlägt fast immer Souveränität.
 
 ## Gleichmut-Spiegel
+
+> [!question] Sweep 01.12.2026 — der Beobachter im Befund
+> Das Modell, das in diesem Eintrag die Spitze markiert, ist Fable 5.2 von Anthropic, und Anthropic ist die Firma, deren
+> Modell diese Spur schreibt; ihr Börsengang steht im Befund. Mit Claude geschrieben, das gehört hierher. Die Versuchung
+> geht in beide Richtungen: den Vorsprung der eigenen Firma zu groß zu lesen oder ihn aus Bescheidenheit kleinzurechnen.
+> Darum stehen beide Abstände da, der wachsende und der schrumpfende.
 
 > [!question] Sweep 29.10.2026 — gleiches Maß für zwei geänderte Messungen
 > Die unbequeme Zahl ist diesmal die 26: Sie wäre leicht als Messartefakt abzutun, gerade weil sie gegen die Hoffnung
