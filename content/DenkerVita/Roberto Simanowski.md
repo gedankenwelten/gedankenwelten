@@ -95,7 +95,7 @@ Simanowski ist Kulturkritiker der Technik, kein Parteipolitiker. Seine politisch
 Die Dialektik von Herr und Knecht aus der *Phänomenologie des Geistes* ist Simanowskis Schlüsselbild für den Menschen, der sich von der KI bedienen lässt: Die Macht des Herrn ist eine negative Macht, weil ihm die Dinge nichts mehr sind.
 
 ### → [[DenkerVita/Catrin Misselhorn|Catrin Misselhorn]]
-Simanowskis *Todesalgorithmus* fragt, wer stirbt, wenn ein autonomes Auto entscheiden muss. Misselhorn antwortet als Maschinenethikerin mit einer harten Linie: Keine Maschine soll über Leben und Tod entscheiden. Er beschreibt das Dilemma, sie zieht die Grenze.
+Simanowskis *Todesalgorithmus* fragt, wer stirbt, wenn ein autonomes Auto entscheiden muss. Misselhorn antwortet als Maschinenethikerin: Künstliche Systeme sollten nicht über Leben und Tod von Menschen entscheiden, und das Dilemma des autonomen Autos solle man gar nicht erst programmieren. Er beschreibt das Dilemma, sie zieht eine Grenze.
 
 ### → [[DenkerVita/Yuval Noah Harari|Yuval Noah Harari]]
 Beide setzen bei der Sprache an. Harari warnt, dass mit der KI erstmals etwas Nichtmenschliches Geschichten erzählt; Simanowski fragt, welche Werte diese Geschichten in die Welt tragen und was es mit uns macht, wenn wir sie nicht mehr selbst schreiben.

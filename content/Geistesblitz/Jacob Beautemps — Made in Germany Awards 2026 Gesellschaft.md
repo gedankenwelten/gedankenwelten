@@ -292,7 +292,7 @@ Wie riskant KI im Kinderzimmer sein kann, zeigte ein Test der Verbraucherorganis
 
 ### → [[Denker/Catrin Misselhorn — Grundfragen der Maschinenethik#Tech-Solutionismus und die Dialektik des Technischen|Catrin Misselhorn — Grundfragen der Maschinenethik]]
 
-Die stärkste Gegenstimme zu halloHelga. Misselhorn beobachtet, dass gegen den Pflegenotstand vor allem Begleitmaschinen gegen Einsamkeit gebaut werden, weil unsere Neigung zur Vermenschlichung sie billig macht, und hält dagegen, soziale Probleme ließen sich nicht technisch lösen; auch vor dem Fernseher fühlten sich Ältere weniger einsam. Grahms „ergänzen, nicht ersetzen“ ist fast wörtlich ihr erster Grundsatz. Ihre Frage an Helga lautet darum, ob die Stimme die politischen Antworten verdrängt: Pflegekräfte, Nachbarschaft, Ehrenamt.
+Die stärkste Gegenstimme zu halloHelga. Misselhorn beobachtet, dass gegen den Pflegenotstand vor allem Begleitmaschinen gegen Einsamkeit gebaut werden, weil unsere Neigung zur Vermenschlichung sie billig macht, und warnt davor, soziale Probleme technisch lösen zu wollen; auch vor dem Fernseher fühlten sich Ältere weniger einsam. Grahms „ergänzen, nicht ersetzen“ ist fast wörtlich ihr erster Grundsatz. Ihre Frage an Helga lautet darum, ob die Stimme die politischen Antworten verdrängt: Pflegekräfte, Nachbarschaft, Ehrenamt.
 
 ### → [[Geistesblitz/Emergence — Das dunkle Wissen der KI#Gibt es Wissen, das sich nicht abschreiben lässt?|Emergence — Das dunkle Wissen der KI]]
 

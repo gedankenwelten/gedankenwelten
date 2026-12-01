@@ -244,7 +244,7 @@ Ein Theoriemodell zum Pol der Türme: Je mehr Maschinen arbeiten, desto teurer w
 
 ### → [[Catrin Misselhorn — Grundfragen der Maschinenethik]]
 
-Misselhorns erster Grundsatz (KI soll Selbstbestimmung fördern, nicht ersetzen) gibt der Spur ihr ethisches Kriterium: Die Verletzung liegt darin, dass KI ausgerechnet das Genuin-Menschliche ersetzt — Kunst, Journalismus, soziale Beziehungen — statt der „dull, dirty, dangerous"-Jobs.
+Misselhorns erster Grundsatz (KI soll Selbstbestimmung fördern, nicht ersetzen) gibt der Spur ihr ethisches Kriterium: Die Verletzung liegt darin, dass KI ausgerechnet das Genuin-Menschliche ersetzt — Kunst, Journalismus, soziale Beziehungen — statt der „blöden, dreckigen, langweiligen Jobs“, wie sie sagt.
 
 ---
 

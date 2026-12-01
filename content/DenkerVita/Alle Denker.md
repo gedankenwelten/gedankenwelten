@@ -620,7 +620,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Michel Friedman|Michel Friedman]]** — Jurist, Publizist, Fernsehmoderator; Kind polnisch-jüdischer Holocaust-Überlebender; Heuchelei als demokratischer Befund, Antisemitismus als Querspektrum-Phänomen
 
-**[[DenkerVita/Catrin Misselhorn|Catrin Misselhorn]]** — Philosophin (Prof. Universität Göttingen); Vordenkerin der Maschinen- und Roboterethik in Deutschland; drei Grundsätze moralischer Maschinen (Selbstbestimmung fördern, nicht über Leben/Tod entscheiden, menschliche Letztverantwortung), Empathie als Moralquelle auch gegenüber Robotern, Uncanny Valley, gemäßigter Naturalismus; *Grundfragen der Maschinenethik*, *Künstliche Intelligenz und Empathie*
+**[[DenkerVita/Catrin Misselhorn|Catrin Misselhorn]]** — Philosophin (Prof. Universität Göttingen, seit 12/2026 im Deutschen Ethikrat); Maschinen- und Roboterethik: Maschinen handeln moralisch, verantworten aber nicht; drei Grundsätze (Selbstbestimmung fördern, nicht über Leben/Tod entscheiden, menschliche Verantwortung), Empathie mit Robotern als Illusion, die indirekt zählt, Uncanny Valley, gemäßigter Naturalismus; *Grundfragen der Maschinenethik*, *Künstliche Intelligenz und Empathie*
 
 **[[DenkerVita/Robert Misik|Robert Misik]]** — Journalist und politischer Schriftsteller (geb. 1966 Wien), taz-Kolumnist, kuratiert im Bruno Kreisky Forum „Genial dagegen“; liest mit Freud, Adorno und Löwenthal, wie rechte Agitation ihre Anhänger zur Grausamkeit erzieht; *Erziehung zur Grausamkeit* (2026)
 
