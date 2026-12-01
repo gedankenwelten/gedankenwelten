@@ -305,6 +305,10 @@ Heinrich teilt mit Flemig den Habitus des *positionierten* Fachmanns, der Partei
 
 Das Meta-Thema im Kern: Wer darf mit welcher Selbstgewissheit den Deutungsrahmen setzen? Prechts Prominenz prägt einen Begriff („nichts zu holen"), den Flemig als Begriffsmacht entlarvt — während er selbst in dieselbe Allzuständigkeit kippt. Die *Haltung des Lernenden* ist das Gegengift gegen beide.
 
+### → [[Zeitgeist/auslandsjournal — Lassen wir Putin gewinnen#Estland auf der Karte|Der Trump-Effekt #84 — Lassen wir Putin gewinnen?]]
+
+Ein halbes Jahr später hält Theveßen eine Karte des Baltikums in die Kamera und fragt, was geschieht, wenn Russland in Estland beginnt. Eigendorf hält dagegen, Russland gehe nie das große Risiko ein.
+
 ---
 
 ### → [[WDR Europaforum — Frieden schaffen mit immer mehr Waffen]]

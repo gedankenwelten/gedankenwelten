@@ -6447,3 +6447,13 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Viten** | [[DenkerVita/Phillip Syvarth]] · [[DenkerVita/Hans Jaeger]] · [[DenkerVita/Rita Suessmuth]] · [[DenkerVita/Sabrina Bernd]] |
 | **Transkript** | `Gedankenwelten/Transkripte/YKollektiv_AIDS_Onkel_Fred_Transkript.txt` (Sprecher der Archivszenen an Einblendungen und Standbildern bestimmt) |
 | **Fund** | /kairos am 30.11.2026 für den 01.12., Fund von außen (YouTube-Suche) |
+
+## ZDF auslandsjournal / Der Trump-Effekt #84 — Lassen wir Putin gewinnen? (01.12.2026)
+
+| | |
+|---|---|
+| **Podcast** | [Putin, NATO und die Ukraine \| Der Trump Effekt #84 \| auslandsjournal – der Podcast](https://www.youtube.com/watch?v=Q3Hquh70Rno) — ZDFheute Nachrichten, aufgezeichnet 01.12.2026, 10 Uhr; Produktion BosePark Productions für das ZDF auslandsjournal |
+| **Im Gespräch zitiert** | [MD Meets: Jared Kushner (25.11.2026)](https://shows.acast.com/md-meets/episodes/jared-kushner-inside-the-negotiations-with-putin) · [Yale HRL, Counting the Taken (30.11.2026)](https://ysph.yale.edu/download-file/dbbd8c9e-0615-435a-896c-e361311211c8/) · [Onet, 27.11.2026](https://wiadomosci.onet.pl/kraj/zrodla-w-rzadzie-polska-zaangazowalaby-sie-militarnie-by-pomoc-panstwom-baltyckim/v7xys78) |
+| **Notiz** | [[Zeitgeist/auslandsjournal — Lassen wir Putin gewinnen]] |
+| **Viten** | [[DenkerVita/Ulf Roeller]] · [[DenkerVita/Katrin Eigendorf]] · [[DenkerVita/Elmar Thevessen]] |
+| **Transkript** | `Gedankenwelten/Transkripte/auslandsjournal_TrumpEffekt84_Putin_NATO_Ukraine_Transkript.txt` (Sprecher per Stimmlage und Standbild getrennt) |

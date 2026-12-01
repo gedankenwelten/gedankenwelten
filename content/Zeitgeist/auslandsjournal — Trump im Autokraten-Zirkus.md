@@ -329,6 +329,10 @@ Thumann beschreibt aus Moskau dieselbe Szene an der Tür und liest darin, Trump 
 
 Die Folge danach (#83) nimmt Röllers offene Frage nach Trumps Interesse wieder auf und beantwortet sie mit Geld und Bewunderung. Den Mann, der hier noch Kellner war, nennt Trump nun öffentlich „My friend“.
 
+### → [[Zeitgeist/auslandsjournal — Lassen wir Putin gewinnen#Verhandeln mit dem Putin, der da ist|Der Trump-Effekt #84 — Lassen wir Putin gewinnen?]]
+
+Zwölf Tage später spielt Röller die Gegenseite seiner eigenen Gegengeschichte: Europas Stärke sei bisher „Verlautbarungspolitik“. Wieder endet er bei der Frage, ob Europa notfalls kämpfen würde.
+
 ---
 
 ## Weiterdenken
