@@ -323,6 +323,10 @@ Dalios acht Machtgrößen von unten gelesen ergeben Prashads Hyperimperialismus:
 
 Auch Sergey Lagodinsky verwirft die „Multipolarität“, aus der Gegenrichtung: Für den grünen Europaabgeordneten heißt sie „mehr Herrscher“ statt gemeinsamer Normen. Hanna Notte zeigt, wie Moskau gerade die Doppelmoral-Erfahrung, die Prashad schildert, im Globalen Süden zur Waffe macht.
 
+### → [[Andrew Fraser — Dhakas giftiger Alltag]]
+
+Die Kerala-Geschichte hat in Bangladesch ein Gegenstück: Das bloße Testen und Markieren der Brunnen schützte in einem Gebiet etwa 130.000 Menschen für weniger als einen Dollar pro Kopf, teure staatliche Tiefbrunnen erreichten kaum 7.000. Auf dem Fischmarkt fragt Fraser zurück, womit man den Fisch waschen solle, wenn das Wasser verseucht ist, dieselbe Wendung von der Einsicht der Betroffenen zu dem, was ihnen fehlt. Die Brücke ist unsere.
+
 ---
 
 ## Weiterdenken

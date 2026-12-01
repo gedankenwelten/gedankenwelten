@@ -3,6 +3,7 @@ title: "Lassen wir Putin gewinnen? — Ein Streit über Stärke"
 description: "Ein Moderator, der zweimal den Anwalt der Gegenseite spielt, und zwei, die ihm widersprechen: Drei ZDF-Korrespondenten streiten, ob Europa aus Stärke verhandeln kann, solange es seine Stärke vor allem verkündet."
 date: 01.12.2026
 aktualisiert: 01.12.2026
+raetsel: "Zwei stehen und spannen die Muskeln. Verloren hat, wer zuerst ausatmet."
 tags:
   - zeitgeist
   - gespräch
@@ -29,6 +30,16 @@ stimme:
 ---
 
 # Lassen wir Putin gewinnen? — Ein Streit über Stärke
+
+![[assets/auslandsjournal-Lassen-wir-Putin-gewinnen-banner.jpg|Gemälde in kristallinen, sich überlagernden Lichtflächen: Eine graue Küste im Nebel, auf dem stillen Wasser links zwei kleine Segelschiffe dicht nebeneinander, rechts auf einer Landzunge ein Leuchtturm mit rotem Licht, dessen Strahlen sich im Dunst in viele Prismen brechen.|1200]]
+
+<details><summary>🎨</summary>
+
+**Lyonel Feininger** — die Ostseebilder: Küste, Schiffe und Licht, in durchscheinende Flächen zerlegt, als wäre der Nebel selbst aus Glas. Röller beginnt die Folge mit dem Gefühl, vieles liege „im Nebel“, und Theveßen hält eine Karte der baltischen Küste in die Kamera, mit einem roten Punkt bei Estland. Darum die Ostsee im Dunst, zwei Schiffe, die auf dem Wasser stillstehen wie zwei, die sich messen, und ein Leuchtturm, dessen rotes Licht da ist, aber im Nebel zerfällt: ein Signal, von dem niemand sicher weiß, wie weit es reicht. Feininger, weil seine Bilder Klarheit und Ungewissheit in derselben Fläche halten. Die Maschine hat dem Bild eine Signatur in seiner Art hinzugefügt; sie ist entfernt.
+
+*Prompt:* Painting in the style of Lyonel Feininger's Baltic Sea pictures: a wide misty coastline dissolved into crystalline prismatic planes of grey, pale blue and ochre, thick fog breaking into faceted shafts of light. Far out on the water two small sailing ships stand facing each other bow to bow, motionless in the haze, sails taut. At the upper edge of the coast a single small red light glows like a dot on a map. On a low headland a lighthouse whose beam is weak and broken by the fog. Translucent overlapping geometric planes, fine ruled lines, cool calm palette with one warm red accent, wide panoramic composition, no text, no signature, no lettering, no people
+
+</details>
 
 <details><summary>✒️</summary>
 

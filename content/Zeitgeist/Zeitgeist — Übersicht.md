@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*404 Notes — automatisch generiert · nach Thema sortiert*
+*405 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -297,6 +297,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Koshi Politik — Truth Social 13: Supreme Court und Zölle|Koschi Politik — Truth Social 13: Supreme Court und Zölle]] — Ein Präsident, der den Supreme Court aus Trotz kleinschreibt. Koschi liest Trumps Wut über das Zoll-Urteil und den Streit ums Geburtsortsprinzip als Symptom eines größeren Abbaus.
 - [[Zeitgeist/Koshi Politik — Truth Social 14: Ilhan Omar und State of the Union|Koschi Politik — Truth Social 14: Ilhan Omar und State of the Union]] — Trump fordert, zwei gewählte US-Staatsbürgerinnen „zurückzuschicken“. Koschi zeigt, wie aus einer Privatfehde gekürztes Gesundheitsgeld für Minnesotas Ärmste wird.
 - [[Zeitgeist/Koshi Politik — Wer profitiert vom Iran-Krieg|Koschi Politik — Wer profitiert vom Iran-Krieg?]] — Cui bono? Koschi folgt beim Iran-Krieg dem Geld: ein Flugzeug aus Katar, Krypto-Milliarden aus den Emiraten, saudische Milliarden für Kushner – und das Versprechen vom Friedenskandidaten.
+- [[Zeitgeist/auslandsjournal — Lassen wir Putin gewinnen|Lassen wir Putin gewinnen? — Ein Streit über Stärke]] — Ein Moderator, der zweimal den Anwalt der Gegenseite spielt, und zwei, die ihm widersprechen: Drei ZDF-Korrespondenten streiten, ob Europa aus Stärke verhandeln kann, solange es seine Stärke vor allem verkündet.
 - [[Zeitgeist/Maria Furtwaengler — Das Ende der Insekten|Maria Furtwängler — Das Ende der Insekten?]] — Drei Stunden Autobahn, fast kein Insekt auf der Scheibe. Maria Furtwängler sucht die Ursache und findet sie auf dem Acker — bei Bauern, die selbst nicht mehr weiterwissen.
 - [[Zeitgeist/Markus Reisner — Strasse von Hormus fragil|Markus Reisner — Lage an der Straße von Hormus ist fragil]] — Militärisch überlegen heißt nicht strategisch gewonnen. Markus Reisner zeigt, wie der Iran mit Schnellbooten und Minen die Straße von Hormus hält und das Patt zur Gefahr wird.
 - [[Zeitgeist/Max Blumenthal & Chris Hedges — Wie Israel Trump in den Krieg trieb|Max Blumenthal & Chris Hedges — Wie Israel Trump in den Krieg trieb]] — Für Max Blumenthal hat Israel Trump über Jahre in den Iran-Krieg gedrängt, mit Spendern, Beratern und Angst. Belegtes und Spekulatives liegen dicht beieinander; der Faktencheck trennt sie.

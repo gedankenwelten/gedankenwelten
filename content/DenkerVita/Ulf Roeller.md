@@ -96,3 +96,4 @@ Zu seinem Handwerk gehört, dass er Vermutungen als Vermutungen kennzeichnet. Se
 - [[Panorama/Wie umgehen mit Russland]] — als Stimme zu den Low-Level-Agenten
 - [[Zeitgeist/auslandsjournal — Trump im Autokraten-Zirkus|Trump im Autokraten-Zirkus — Was die Bilder aus Shenzhen sagen]]
 - [[Zeitgeist/auslandsjournal — Trumps Buddies|Trumps Buddies — Was Freundschaft kostet]] — Der Trump Effekt #83: Huangs Rückkehr als Industriepolitik oder Bereicherung, „Länder haben keine Freunde“, die Mauer-Geste als Kriegspartei-Debatte, „als Vater von zwei Söhnen … ich weiß das nicht“
+- [[Zeitgeist/auslandsjournal — Lassen wir Putin gewinnen|Lassen wir Putin gewinnen? — Ein Streit über Stärke]] — Der Trump Effekt #84: moderiert und spielt zweimal die Gegenthese („mit dem Putin verhandeln, der da ist“, „Verlautbarungspolitik“), Artikel 5 als „Stück Papier“, Diktaturen als Posing-Wettbewerb

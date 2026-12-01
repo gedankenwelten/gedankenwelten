@@ -99,7 +99,9 @@ Er esse nichts, was vom Aussterben bedroht ist, und wahrscheinlich nichts Abseit
 
 ## Verbindungen zu anderen Denkern
 
-*(folgt)*
+- [[DenkerVita/Hans Maggi|Hans Maggi]] — Beide filmen sich selbst unterwegs, unter lauten Titeln. Maggi sucht die Begegnung und weiß, dass ihm als Gast das Lächeln gilt; Fraser geht dem Gift nach und stellt die Menschen erst am Ende in den Mittelpunkt.
+- [[DenkerVita/Patrick Legun|Patrick Legun]] — Derselbe Rauch über Lahore und Dhaka, aus denselben Ziegelöfen, und zwei Rollen davor: Legun kauft eine Familie frei und sagt offen, dass er der Besucher mit der Kamera bleibt; Fraser dokumentiert und fährt weiter.
+- [[DenkerVita/Karim El-Gawhary|Karim El-Gawhary]] — El-Gawhary sucht „das erste Dorf nach der Front“ und will Menschen zu Subjekten ihrer eigenen Geschichte machen, Fraser wählt seine Themen nach eigenen Worten nach Vorschaubild und Aufhänger. Dass seine Filme trotzdem bei den Leuten vor Ort enden, macht den Vergleich lohnend (so unsere Einordnung; El-Gawhary nennt Fraser nicht).
 
 ---
 

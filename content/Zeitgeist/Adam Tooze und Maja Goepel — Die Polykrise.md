@@ -409,6 +409,10 @@ Die unbequeme Ergänzung zur ökologischen Diagnose. Orain hält fest, dass „a
 
 Die politische Vorgeschichte von 2024: Dasselbe Paar streitet auf der Utopie-Konferenz, ob sich ein Ziel jenseits der Lager formulieren lässt — Göpel mit Grundgesetz und Nachhaltigkeitszielen, Tooze mit Mehrheit statt Konsens.
 
+### → [[Andrew Fraser — Dhakas giftiger Alltag]]
+
+Göpels Satz, man sehe, höre und rieche Klimagase nicht, hat in Bangladesch eine Entsprechung im Arsen, das man nicht sieht, nicht schmeckt und nicht riecht; dort wurde es durch rote und grüne Farbe an den Pumpen sichtbar gemacht. Ihre These vom „Designversagen“ statt Zielkonflikt bekommt an Dhakas Ziegelöfen eine harte Probe, denn die saubere Technik kostet dort Millionen und drei von vier Arbeitsplätzen. Die Übertragung ist unsere.
+
 ---
 
 ## Weiterdenken

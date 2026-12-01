@@ -335,6 +335,10 @@ El-Gawharys zweite Lehre aus dem Holocaust, die internationale Gerichtsbarkeit a
 
 Die Spur misst, was aus El-Gawharys Kompass wird, wenn die Aufmerksamkeit sinkt: ob das Recht verweigert wird oder nur vertagt. Sie trägt auch nach, was die Folge vom 15. Oktober noch nicht wissen konnte (Stand 29.11.2026). Nach der Knesset-Wahl hat Gadi Eisenkot den Auftrag zur Regierungsbildung, Netanjahu regiert geschäftsführend; die Aussetzung des EU-Assoziierungsabkommens liegt weiter auf Eis, und auf eine Bürgerinitiative mit über einer Million Unterschriften muss die Kommission bis Mai 2027 antworten. Und die Spur korrigiert sich selbst: Weil der Gerichtshof im Fall Gambia gegen Myanmar nach sieben Jahren urteilte, liest sie die langen Fristen im Verfahren gegen Israel inzwischen eher als Normaltempo denn als Verschleppung.
 
+### → [[Andrew Fraser — Dhakas giftiger Alltag]]
+
+Eine Reportage, an der sich El-Gawharys Leitfaden in einem ganz anderen Feld prüfen lässt. Der Titel spricht von Millionen, die vergiftet werden, im Film reden der Mann am Ufer, die Begleiter und eine Frau, die lange nicht wusste, dass das Brunnenwasser sie krank machte. Seine Themen wählt Fraser nach eigenen Worten danach, ob es ein Vorschaubild und einen Aufhänger gibt. Die Gegenüberstellung ist unsere.
+
 ---
 
 ## Weiterdenken

@@ -2,7 +2,7 @@
 title: "Wie umgehen mit Russland?"
 date: 2026-10-04
 erstellt: 2026-10-04
-aktualisiert: 2026-11-24
+aktualisiert: 2026-12-01
 description: "Ein Nachbar, der in fünfzig Jahren noch da ist, und ein Krieg, der jetzt geführt wird. Fünf offene Fragen zum Umgang mit Russland — und die Stimmen, die sich an ihnen reiben."
 raetsel: "Zwei Stühle, ein Tisch. Einer ist aufgestanden. Wer klopft zuerst?"
 panorama-art: wachsend
@@ -101,6 +101,8 @@ Für die größere Frage — wann Verhandlungen über ein Kriegsende tragen, wie
 
 Auch über Geschichte wurde geredet, und auch dieser Kanal ist fast zu. Die Deutsch-Russische Historikerkommission, 1997 auf Initiative Kohls und Jelzins eingesetzt, setzte ihre Arbeit nach dem 24. Februar 2022 von deutscher Seite aus; für 2025 plante die Kulturstaatsministerin keine Mittel mehr ein, und ein Kolloquium im Juni 2025 sollte nun die „neoimperiale Geschichtsideologie“ Moskaus „demaskieren“ ([t-online, 23.10.2024](https://www.t-online.de/nachrichten/deutschland/gesellschaft/id_100509470/ukrainekrieg-droht-deutsch-russischer-kommission-von-helmut-kohl-das-aus-.html); [Kolloquium 2025](https://web.archive.org/web/2025/https://www.deutsch-russische-geschichtskommission.de/kolloquien/kolloquium-2025/)). In Russland ist Geschichte seit 2014 Strafrecht, zuletzt erweitert im April 2026 um die Leugnung eines „Genozids am sowjetischen Volk“ ([StGB RF Art. 354.1](https://www.consultant.ru/document/cons_doc_LAW_10699/be763c1b6a1402144cabfe17a0e2d602d4bb7598/)). Geblieben ist die Kriegsgräberfürsorge: Der Volksbund hat in Russland zwischen 1992 und 2024 rund 463.000 deutsche Kriegstote geborgen, und die Bundesregierung nennt das einen der wenigen Bereiche mit erhaltenen Gesprächskanälen ([hib, 31.10.2025](https://www.bundestag.de/presse/hib/kurzmeldungen-1118546)). Mit der Ukraine arbeitet seit 2015 eine eigene Historikerkommission ([DUHK](https://www.duhk.org/)).
 
+Was die Abkopplung von russischem Gas gekostet hat, lässt sich inzwischen messen. Vorher schätzten Ökonomen 0,5 bis 3 Prozent der Wirtschaftsleistung ([Bachmann u. a. 2024](https://doi.org/10.1111/ecca.12546), Modellrechnung). Hinterher zeigte sich: Deutschland ersetzte das Gas durch andere Importe, senkte den Verbrauch um rund ein Fünftel, die Wirtschaft schrumpfte ein Quartal leicht, die energieintensiven Branchen brachen stark ein ([Moll, Schularick & Zachmann 2023](https://doi.org/10.1353/eca.2023.a935431), Auswertung im Nachhinein). Tom Krebs und Isabella Weber rechnen für die ganze Energiekrise 2022 vier Prozent Verlust und den stärksten Reallohnrückgang der Nachkriegszeit, zeitgleich mit dem Aufstieg der AfD ([Krebs & Weber 2024](https://peri.umass.edu/wp-content/uploads/joomla/images/publication/WP597.pdf), Arbeitspapier). Wirtschaftlich zu verkraften, politisch schwer zu tragen: Laut Bojan Pancevski sind manche in Berlin darum erleichtert, dass die Sprengung von Nord Stream ihnen die Entscheidung abgenommen hat.
+
 **Die Stimmen**
 
 - **[[Michael Thumann — Putins Plan fuer Europa#Verhandeln, aber nicht in Moskau|Michael Thumann]]:** Reden ja, aber nicht in Moskau und nicht zu Putins Bedingungen, zuerst auf der Ebene der Sicherheitsberater; Wandel durch Handel habe nur mit einer „saturierten“ Sowjetunion getragen.
@@ -114,8 +116,9 @@ Auch über Geschichte wurde geredet, und auch dieser Kanal ist fast zu. Die Deut
 - **[[Irina Scherbakowa und Alice Bota — Erinnern ist Widerstand#Eine gefrorene Zeit|Maria Kalesnikava]]:** Nach fünf Jahren Haft: „Ich weiß, wie die Hölle aussieht. Deshalb sage ich, jedes Menschenleben ist kostbar und muss gerettet werden“ — im Oktober 2026 unterschrieb sie einen Brief, der Europa zum Verhandeln drängt.
 - **[[Irina Scherbakowa und Alice Bota — Erinnern ist Widerstand#Lohnt sich ein Gefangenendeal?|Mikalai Statkewitsch]]:** Wer Gefangene freikauft, belebt den Markt: Mehr Käufer heißen mehr Gewinn für den Verkäufer, und an Nachschub fehlt es dem Regime nicht.
 - **[[Stefan Creuzberger — Geschichtspolitik Deutschland und Russland#Was noch nicht angekommen ist|Stefan Creuzberger]]:** Der Historiker, selbst Mitglied der Kommission, verurteilt den Krieg „ganz entschieden“ und sagt doch: Mit Russland werde es sich ändern, „das ist sicher“, dann müsse Deutschland sich der Ukraine, Belarus und Russland wieder öffnen.
+- **[[Bojan Pancevski — Die wahre Geschichte der Nord-Stream-Sprengung#Stahl und Beton gewordener Handel|Bojan Pancevski]]:** Nord Stream war Wandel durch Handel „aus Stahl und Beton“; Merkel und ihre Kritiker hätten beide recht behalten, das billige Gas brachte Wachstum, und Putin machte es zur Waffe.
 
-<details><summary>Weitere Stimmen (15)</summary>
+<details><summary>Weitere Stimmen (17)</summary>
 
 - **[[Uwe Krueger — Mainstream und kritische Journalistik#Der Euromaidan in Tagesschau und heute|Uwe Krüger]]** (2017): In Tagesschau und heute sprachen 2014 prowestliche Stimmen viermal so lang wie prorussische, die Rollen waren „gut gegen böse“ verteilt; die Note fragt nach, wo in diesen beiden Töpfen die Ukrainer selbst blieben.
 - **[[Torsten Heinrich — Was die Tagesschau verschweigt#„Wären nicht weniger Menschen gestorben" — Die Appeasement-Falle|Torsten Heinrich]]:** Putin zeige „die klassische Krankheit eines Spielers“ — Georgien, Krim, 2022; wer ihn nicht stoppt, bestärkt ihn.
@@ -135,6 +138,8 @@ Auch über Geschichte wurde geredet, und auch dieser Kanal ist fast zu. Die Deut
 
 - **[[Irina Scherbakowa und Alice Bota — Erinnern ist Widerstand#Ist Memorial gescheitert?|Irina Scherbakowa]]:** Memorial wurde immer dorthin gedrängt, „wo Geschichte zu einer Politik geworden ist“; heute sei die russische Geschichtspolitik „vollständig entmoralisiert“, ein Gespräch über die Vergangenheit hat dort keinen Partner mehr.
 
+- **[[Ivan Krastev — Wie zukunftsfaehig ist Europa#Europa als reaktives Verteidigungsprojekt Vier zerschlagene Annahmen|Ivan Krastev]]:** Dass wirtschaftliche Verflechtung Frieden bedeute, war naiv, „aber es hatte Jahrzehnte funktioniert“.
+- **[[Patrick Kaczmarczyk — Droht die naechste Gaspreiskrise#Von Moskau nach Washington|Patrick Kaczmarczyk]]:** Weg von Russland, hin zum Flüssiggas der USA heißt neue Erpressbarkeiten; das Problem ist die Abhängigkeit selbst.
 </details>
 
 > [!question] Die Reibung
@@ -233,6 +238,8 @@ Was eine Gesellschaft von unten trägt, ist besser untersucht, allerdings an Kat
 
 Wie viel Raum die zweite Rolle hat, zeigen Umfragen, die man nicht direkt nebeneinanderlegen darf. In Finnland wollen 78 Prozent, dass sich das Land im Angriffsfall bewaffnet verteidigt, und vier von fünf würden sich „nach eigenen Fähigkeiten“ beteiligen, eine Frage, die die Hilfe ohne Waffe mitzählt ([Yle, 9.12.2025](https://yle.fi/a/74-20198657)). In Deutschland würden 34 Prozent der unter 50-Jährigen selbst zur Waffe greifen, 49 Prozent könnten sich vorstellen, im Bevölkerungsschutz zu helfen (Bevölkerungsbefragung des ZMSBw, April/Mai 2026, laut [Euronews, 22.09.2026](https://de.euronews.com/my-europe/2026/09/22/studie-deutsche-verteidigung-wehrdienst), hypothetische Angaben) — hier wird die Hilfe ohne Waffe getrennt gefragt. Und die Bereitschaft hat eine soziale Bedingung: In ungleichen Ländern sind gerade die Wohlhabenden weniger bereit, für ihr Land zu kämpfen ([Anderson, Getmansky & Hirsch-Hoefler 2018](https://doi.org/10.1017/s0007123417000679), sechs Wellen des World Values Survey). Was Zivilschutz und Vorräte gegen Sabotage oder zur Abschreckung beitragen, hat bisher niemand gemessen. Mehr in der Nachbesprechung [[Mithu Sanyal und Seyda Kurt — Entgegenkommen, wenn es feindlich wird#Was macht eine Gesellschaft sicher?|Was macht eine Gesellschaft sicher?]].
 
+Am Meeresgrund ist schon die Zuschreibung schwer. Die meisten Kabelbrüche sind Unfälle durch Fischerei und Anker; den Fall des Frachters, dessen Anker 2023 die Gasleitung Balticconnector zerriss, ließ Hongkong im November 2026 fallen ([Safety4Sea nach Reuters, 19.11.2026](https://safety4sea.com/hong-kong-drops-criminal-damage-case-against-captain-over-baltic-pipeline-incident/)), verurteilt ist bisher eine einzige Crew, die der *Fitburg*, ohne festgestellten Auftraggeber ([AP, 05.11.2026](https://apnews.com/article/finland-baltic-fitburg-undersea-cables-damage-russia-cad289ba853cf13b126e9e44ee87ea04)). Klassische Abschreckung greife dort kaum, Entdecken schrecke nur ab, wenn die Antwort vorher erklärt ist ([Roos 2026](https://doi.org/10.31374/sjms.650), Theoriearbeit), und wer die Lage der Leitungen veröffentlicht, schützt sie vor Ankern und zeigt sie zugleich Angreifern ([Neal 2026](https://doi.org/10.1093/ia/iiaf229), konzeptionell). Der folgenreichste Anschlag in der Ostsee, Nord Stream, galt zuerst als russisch und war nach dem Stand der Anklage eine ukrainische Operation.
+
 **Die Stimmen**
 
 - **[[Hanna Notte und Sergey Lagodinsky — Globales Kraeftemessen#Publikumsfragen|Hanna Notte]]:** Abschreckung durch Vorsorge nach finnischem Vorbild, Abschreckung durch Bestrafung, mit der sich Europa schwertut — und keine hundertprozentige Resilienz in einer offenen Gesellschaft, deren Wegwerfagenten meist angeheuerte Dritte sind.
@@ -243,6 +250,8 @@ Wie viel Raum die zweite Rolle hat, zeigen Umfragen, die man nicht direkt nebene
 - **[[Mithu Sanyal und Seyda Kurt — Entgegenkommen, wenn es feindlich wird#Was macht euch sicher?|Şeyda Kurt]]:** Gefragt, was sie sicher macht, nennen ihre Nachbarinnen in Köln-Kalk bezahlbare Mieten, Ärzte, Hilfe in der Krise und Beziehungen, kaum Polizei — und was man mit eigenen Händen aufgebaut hat, gibt man nicht preis.
 - **[[Mithu Sanyal und Seyda Kurt — Entgegenkommen, wenn es feindlich wird#Ich verteidige nicht mich, ich verteidige einen Staat|Mithu Sanyal]]:** Statt Wehrdienst die Wahl zwischen Bundeswehr und „sozialer Selbstverteidigung“, also lernen, beim Stromausfall solidarisch zu bleiben und die Müllabfuhr am Laufen zu halten — wer Soldat wird, verteidigt nicht sich, sondern wartet auf den Befehl eines Offiziers.
 - **[[Lars Wienand — Russentrolle und russische Desinformation#Wer macht den Fake groß?|Lars Wienand]]:** Viel Troll-Aufwand verpufft ungesehen, groß wird ein Fake erst, wenn echte Presse ihn trägt — und jeder Bericht darüber landet als Arbeitsnachweis im Projektbericht der Moskauer Agentur; darum erst über gebündelte Wellen schreiben, Vorwürfe nicht wiederholen, Fälschungen nur mit FAKE-Stempel zeigen.
+- **[[Bojan Pancevski — Die wahre Geschichte der Nord-Stream-Sprengung#Andromeda Taucher, Jacht, 250.000 Dollar|Bojan Pancevski]]:** Es sei „absolut unmöglich“, die Boote auf der Ostsee zu kontrollieren; eine Segeljacht für rund 250.000 Dollar genügte gegen ein Projekt für zwanzig Milliarden.
+- **[[Zettl-Schabath, Fischer, Strotmann — Angriffsziel Infrastruktur#Wer war es? Die drei Stufen der Attribution|Nicole Zettl-Schabath]]:** Am Anfang steht die Frage, ob es überhaupt ein Angriff war oder ein Fehler; danach trennt sie technische, politische und rechtliche Zuschreibung.
 
 <details><summary>Weitere Stimmen (15)</summary>
 
@@ -286,6 +295,7 @@ Wie viel Raum die zweite Rolle hat, zeigen Umfragen, die man nicht direkt nebene
 | 15.11.2026 | [[Stefan Creuzberger — Geschichtspolitik Deutschland und Russland#Kann man mit Russland über Geschichte reden?\|Creuzberger — Wie Deutschland den Krieg im Osten erinnerte]] | Kann man mit Russland über Geschichte reden? (Historikerkommission 2022–2025, Volksbund-Kanal, StGB Art. 354.1 2014/2021/2026, Verfassung Art. 67.1, Putin-Essay 2021, Belarus-Gesetz 2022, Ukraine 2015/2023, DUHK, Snyder 2017; Belavusau u. a. 2021, Cherviatsova 2020) → *Isolieren oder reden?* |
 | 23.11.2026 | [[Michael Thumann — Putins Plan fuer Europa#Nachbesprechung|Michael Thumann — Was Putin von Europa will]] | Reagiert Russland oder treibt es? (McFaul 2020, Götz 2021, Sarotte 2019, Edinger 2022) · Atomdrohung und die Erklärung von Shenzhen (Sechser & Fuhrmann 2013, Beardsley & Asal 2009, Talmadge u. a. 2024, Freedman 2023) · Wandel durch Handel (Papayoanou 1997, Copeland 1996, Bunde 2022) |
 | 24.11.2026 | [[Wolodymyr Selenskyj — Ein Praesident im Krieg#Krim 2014 Hätte Widerstand den Krieg verhindert?\|Wolodymyr Selenskyj — Ein Präsident im Krieg]] | Schreckt Stärke ab: Hätte Widerstand auf der Krim 2014 den Krieg verhindert? Protokoll des Sicherheitsrats, RAND 2017, Ngo 2024, Bukkvoll 2016 |
+| 01.12.2026 | [[Bojan Pancevski — Die wahre Geschichte der Nord-Stream-Sprengung#Nachbesprechung\|Bojan Pancevski — Nord-Stream-Sprengung]] | Isolieren oder reden? Kosten der Abkopplung (Bachmann u. a. 2024, Moll/Schularick/Zachmann 2023, Krebs & Weber 2024) · Hybrider Krieg: Infrastruktur am Meeresgrund (Fitburg, Balticconnector, Roos 2026, Neal 2026) |
 
 ---
 

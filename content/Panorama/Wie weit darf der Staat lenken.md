@@ -2,7 +2,7 @@
 title: "Wie weit darf der Staat lenken?"
 date: 2026-11-07
 erstellt: 2026-11-07
-aktualisiert: 2026-11-25
+aktualisiert: 2026-12-01
 description: "Jedes Regal ist schon gestaltet, fragt sich nur, von wem. Vier offene Fragen: Wo endet der Schubs, wer trägt die Verantwortung, was trägt die Mehrheit mit, und wen soll der Staat vor wem schützen?"
 raetsel: "Der Weg war frei. Nur das Gefälle hatte jemand gebaut."
 panorama-art: wachsend
@@ -138,6 +138,8 @@ Und Schutz kann die treffen, die er schützen soll. Die Corona-Jahre sind dafür
 
 Am Kopftuch wird die Frage zur Doppelfrage: Schützt ein Verbot die Mädchen, die es tragen müssen, oder trifft es die, die es tragen wollen? Für das französische Schulverbot von 2004 fanden Abdelgadir und Fouka seltenere Abschlüsse muslimischer Schülerinnen und ein stärkeres Gefühl, diskriminiert zu werden ([Abdelgadir & Fouka 2020](https://doi.org/10.1017/s0003055420000106), quasi-experimentell); für den Erlass von 1994 fand eine zweite Studie bessere Abschlüsse ([Maurin & Navarrete 2023](https://doi.org/10.1093/epolic/eiac069), quasi-experimentell), die eine Nachrechnung mit der erfragten statt der geschätzten Religion wieder umkehrt ([Montpetit 2026](https://warwick.ac.uk/fac/soc/economics/research/workingpapers/2026/twerp_1610-montpetit.pdf), Arbeitspapier). Ob ein Verbot die Frau schützt, die das Tuch nicht will, hat keine dieser Studien gemessen. Der Zürcher Kantonsrat beauftragte im August 2026 die Regierung mit einem Verbot an Schulen und berief sich auf Frankreich, ohne Quelle.
 
+Saubere Luft ist der Fall, in dem ein Schutz alle meint und doch nicht alle gleich trifft. Chinas Luftprogramm senkte den Feinstaub von 2013 bis 2017 landesweit um ein Drittel, vor allem über strengere Industrienormen ([Zhang u. a. 2019](https://doi.org/10.1073/pnas.1907956116), Modellstudie); als der Norden im Winter 2017 von Kohle auf Gas umstellte, wurde das Gas im Süden knapp, und dort stieg der Feinstaub ([Wang u. a. 2020](https://doi.org/10.1073/pnas.2007513117), Modellstudie). In Bangladesch braucht ein sauberer Tunnelofen ein Viertel der Arbeiter eines alten Ziegelofens ([Brick Sector Roadmap 2019](https://www.ccacoalition.org/sites/default/files/resources/2019_Report_Bangladesh%20Brick%20Sector%20Roadmap.pdf)), und in Pakistan bezahlen die Ziegelfamilien die winterlichen Smog-Verbote mit Stillstand ohne Lohn, während ihre Schulden weiterlaufen (→ [[Patrick Legun — Die Ziegelsklaven von Lahore#Wie man in die Sklaverei gerät|Die Ziegelsklaven von Lahore]]). Geschützt werden Millionen Lungen; die Rechnung landet, wenn niemand sie verteilt, bei denen, die am Ofen stehen (→ [[Zeitgeist/Andrew Fraser — Dhakas giftiger Alltag#Wie Städte ihren Smog losgeworden sind|Andrew Fraser — Dhakas giftiger Alltag]]).
+
 **Die Stimmen**
 
 - **[[Geistesblitz/Gert Scobel — Zuckersteuer, Nudging und die Frage der Schuld#Fünf Denkfehler der freien Wahl|Gert Scobel]]:** Jeder hat das Recht, sich zu ruinieren; niemand hat das Recht, das Ruinieren anderer zu erleichtern und es Freiheit zu nennen.
@@ -171,6 +173,7 @@ Am Kopftuch wird die Frage zur Doppelfrage: Schützt ein Verbot die Mädchen, di
 | 15.11.2026 | [[Zeitgeist/SRF — Junge Muslimas und ihr Kopftuch#Was bewirken Kopftuchverbote?\|SRF — Junge Muslimas und ihr Kopftuch]] | Wen soll der Staat schützen? Was Kopftuchverbote bewirken: Frankreich 1994 und 2004, Bewerbungsexperiment, die Zürcher Motion |
 | 25.11.2026 | [[Zeitgeist/Anita Engels — Klimawende und kollektives Handeln#Einzelner oder System\|Anita Engels — Klimawende und kollektives Handeln]] | Wer trägt die Verantwortung? Rollen statt Konsum (IPCC, Chancel, Hampton & Whitmarsh, Attari) |
 | 25.11.2026 | [[Zeitgeist/Anita Engels — Klimawende und kollektives Handeln#Die billige Zustimmung\|Anita Engels — Klimawende und kollektives Handeln]] | Was trägt die Mehrheit mit? Die unterschätzte Mehrheit, Heizungsgesetz, Schweiz |
+| 01.12.2026 | [[Zeitgeist/Andrew Fraser — Dhakas giftiger Alltag#Wie Städte ihren Smog losgeworden sind\|Andrew Fraser — Dhakas giftiger Alltag]] | Wen soll der Staat schützen? Saubere Luft und wer sie bezahlt: London 1952/1956, China 2013–2017 (Zhang 2019, Wang 2020, Greenstone 2020), Delhi (CREA 2025), Zickzack-Öfen in Bangladesch (Weyant 2014, Brooks 2024) |
 
 ---
 
