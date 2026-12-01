@@ -110,7 +110,7 @@ Welzers Tötungsarbeit ist der dunkelste Fall der ältesten Maschine: eine Arbei
 
 ### → [[Catrin Misselhorn — Grundfragen der Maschinenethik]]
 
-Misselhorns Meta-Reflexion zur Verantwortungslücke antwortet auf den leeren Turm: Wer den Mechanismus strategisch wählt, um sich der Verantwortung zu entziehen, hat genau dadurch wieder Verantwortung — die herrenlose Macht bekommt einen Namen zurück.
+Misselhorns Meta-Reflexion zur Verantwortungslücke antwortet auf den leeren Turm: Wer die Lücke absichtlich nutzt, um sich der Verantwortung zu entziehen, verhält sich gerade dadurch moralisch schlecht und kann sich nicht herausreden — die Lücke selbst bleibt, sagt sie, aber die herrenlose Macht bekommt einen Namen zurück.
 
 ### → [[Geistesblitz/Coy, Kurz, Hunger, RYBN — Algorithmen die zocken|Algorithmen, die zocken]]
 

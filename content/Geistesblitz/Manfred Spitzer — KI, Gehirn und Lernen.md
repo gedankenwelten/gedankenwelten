@@ -363,7 +363,7 @@ Beide sind Hirnforscher mit pädagogischem Anspruch — und beide kritisieren Sc
 
 ### → [[Catrin Misselhorn — Grundfragen der Maschinenethik]]
 
-Die empirische Flanke zu Misselhorns begrifflichem Rechnen-vs-Denken: Spitzers Neurobiologie stützt von der Gehirnseite, was sie philosophisch begründet — gelebter gemäßigter Naturalismus, in dem Evidenz die Begriffe stützt, aber nicht ersetzt.
+Die empirische Flanke zu Misselhorns begrifflichem Rechnen-vs-Denken: Spitzer argumentiert von der Gehirnseite, sie philosophisch, und so unsere Brücke: Ihr gemäßigter Naturalismus lässt Befunde die Begriffe stützen, aber nicht ersetzen.
 
 ---
 

@@ -61,7 +61,7 @@ Wer zieht dann die Grenze, wenn nicht das Labor? Eine Antwort ist die Konsensusk
 <details><summary>Weitere Stimmen (4)</summary>
 
 - **[[DenkerVita/Torsten Wilholt#Kernthesen|Torsten Wilholt]]:** Forschungsfreiheit hat drei Begründungen, keine davon absolut; wo ihre Grenze liegt, muss öffentlich abgewogen werden.
-- **[[Catrin Misselhorn — Grundfragen der Maschinenethik#Tech-Solutionismus und die Dialektik des Technischen|Catrin Misselhorn]]:** Soziale Probleme lassen sich technisch nicht lösen, ein Einwand gegen jedes „ich liefere nur die Lösung“.
+- **[[Catrin Misselhorn — Grundfragen der Maschinenethik#Tech-Solutionismus und die Dialektik des Technischen|Catrin Misselhorn]]:** Wer soziale Probleme technisch lösen will, geht in ihren Augen eine „ganz große Gefahr“ ein, ein Einwand gegen jedes „ich liefere nur die Lösung“.
 - **[[Hartmut Rosa — Resonanz und Unverfügbarkeit#3. Unverfügbarkeit — das Monster, das wir selbst erschaffen|Hartmut Rosa]]:** Oppenheimers Triumph über die Materie schlug in die größte Unkontrollierbarkeit um, die die Menschheit kennt.
 - **[[Immanuel Kant — Was ist Aufklärung?#Öffentlicher vs. privater Vernunftgebrauch — Kants Institutionenlösung|Immanuel Kant]]:** Der Gelehrte muss vor der Welt jederzeit frei räsonieren dürfen, auch gegen die eigene Institution.
 

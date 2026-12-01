@@ -22,6 +22,20 @@ Die Gedankenwelten (luc)
 
 *Alles fließt — auch eine Gedankenwelt. Hier sammelt sich, was zuletzt entstanden ist.*
 
+### Denker
+
+> **01.12.** — [[Denker/Catrin Misselhorn — Grundfragen der Maschinenethik|Catrin Misselhorn — Grundfragen der Maschinenethik]]
+>
+> Maschinen können handeln, aber nicht verantworten — Misselhorns drei Grundsätze ziehen die Grenze, hinter die kein Komfort der Automatisierung zurückführen darf.
+
+> **26.11.** — [[Denker/Hanno Sauer — Klasse|Hanno Sauer — Klasse]]
+>
+> Wer zeigt, was er hat, steht in der Mitte; wer es versteckt, steht darüber. Der Philosoph Hanno Sauer liest Klasse als Spiel versteckter Signale, aus dem kaum einer aussteigen kann, und fragt, was sich trotzdem verbessern lässt.
+
+> **26.11.** — [[Denker/Michael Hampe — Konkurrenz oder Kooperation|Michael Hampe — Konkurrenz oder Kooperation]]
+>
+> Die Natur kennt Kampf und Kooperation. Wer nur den Kampf sieht, so Michael Hampe, liest Herrschaft hinein, vom Sozialdarwinismus bis zum Intelligenzdünkel der Tech Bros.
+
 ### Spuren
 
 > **01.12.** — [[Spuren/Zurueck-in-die-EU-wer-kehrt-zurueck|Zurück in die EU — und wer kehrt zurück: das Vereinigte Königreich oder seine Teile?]]
@@ -107,20 +121,6 @@ Die Gedankenwelten (luc)
 > „Die Starken tun, was sie können, die Schwachen erleiden, was sie müssen“ — ein Satz von 416 v. Chr., der bis heute wie ein Naturgesetz klingt. Fünf offene Fragen dazu, ob er eins ist.
 
 > → *15 weitere in* [[Panorama]]
-
-### Denker
-
-> **26.11.** — [[Denker/Hanno Sauer — Klasse|Hanno Sauer — Klasse]]
->
-> Wer zeigt, was er hat, steht in der Mitte; wer es versteckt, steht darüber. Der Philosoph Hanno Sauer liest Klasse als Spiel versteckter Signale, aus dem kaum einer aussteigen kann, und fragt, was sich trotzdem verbessern lässt.
-
-> **26.11.** — [[Denker/Michael Hampe — Konkurrenz oder Kooperation|Michael Hampe — Konkurrenz oder Kooperation]]
->
-> Die Natur kennt Kampf und Kooperation. Wer nur den Kampf sieht, so Michael Hampe, liest Herrschaft hinein, vom Sozialdarwinismus bis zum Intelligenzdünkel der Tech Bros.
-
-> **23.11.** — [[Denker/Sven Beckert — Kapitalismus als Weltrevolution|Sven Beckert — Kapitalismus als Weltrevolution]]
->
-> Die Sklaverei ist nicht die Vorgeschichte des Kapitalismus, sondern ein Teil von ihm — und Barbados 1670 war eine der ersten kapitalistischen Gesellschaften, lange vor der industriellen Revolution.
 
 ### GoodNews
 
