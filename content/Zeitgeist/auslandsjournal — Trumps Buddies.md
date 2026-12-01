@@ -435,6 +435,10 @@ Die stärkste Gegenstimme. Eigendorf sagt, das Narrativ von AfD und BSW, es sei 
 
 Arendt liebt „nur meine Freunde“ und hält es für ein „sehr großes Verhängnis“, wenn man „die Liebe an den Verhandlungstisch bringt“; Politik laufe über das, was zwischen den Menschen liegt. Das ist die genaueste Kritik am „Beste-Freunde-Syndrom“, und sie trifft auch Röllers Gegenformel, Länder hätten nur Interessen: Arendt braucht beides, Freundschaft und den Abstand der Verhandlung, sauber getrennt. Am Ende desselben Abschnitts steht ihr Satz, man müsse einen Preis für die Freiheit zahlen, aber sie zahle ihn nicht gern. Gemeint ist bei ihr kein Krieg, aber es ist der Ton, in dem die drei am Schluss antworten.
 
+### → [[Zeitgeist/auslandsjournal — Lassen wir Putin gewinnen#Verhandeln mit dem Putin, der da ist|Der Trump-Effekt #84 — Lassen wir Putin gewinnen?]]
+
+Eine Woche später kehrt Theveßens „Selbstmord aus Angst vor dem eigenen Tod“ wieder, diesmal gegen eine Kapitulation aus Verhandlungsschwäche, und Röller spielt den Anwalt der Gegenseite.
+
 ---
 
 ## Weiterdenken

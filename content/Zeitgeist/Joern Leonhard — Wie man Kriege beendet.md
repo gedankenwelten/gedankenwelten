@@ -408,6 +408,10 @@ Thumann beantwortet die Frage, ob Putin zu sättigen ist, mit Nein: Wandel durch
 
 Röller nennt Putins Kalkül eine Wette aufs Durchhalten. Am Ende fragen drei ZDF-Korrespondenten als Eltern, wie weit sie für Europas Freiheit gehen würden, genau die Frage nach den Toten, die Demokratien laut Leonhard begründen müssen.
 
+### → [[Zeitgeist/auslandsjournal — Lassen wir Putin gewinnen#Wann tragen Verhandlungen über ein Kriegsende?|Der Trump-Effekt #84 — Lassen wir Putin gewinnen?]]
+
+Röller stellt Leonhards Frage nach dem faulen Frieden an die Gegenwart: Wäre ein Gebietsverzicht im europäischen Interesse Nachgeben oder Vernunft? Die Nachbesprechung dort legt die Forschung zum Kriegsende daneben (Fearon, Slantchev, Werner).
+
 ---
 
 ## Weiterdenken

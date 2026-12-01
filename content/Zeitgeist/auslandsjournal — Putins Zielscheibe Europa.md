@@ -377,6 +377,10 @@ In Folge #79 kehrt das Muster teilweise wieder (die Zahl 150, ausgelassene Gegen
 
 Drei Monate später fühlt sich Russland nach Eigendorfs Eindruck in der Oberhand, und Putins Wette aufs Durchhalten bekommt Futter aus dem EU-Haushaltsstreit. Theveßen zitiert den Mueller-Bericht nun richtig: Die Kundgebungen kamen von der Internet Research Agency, nicht vom GRU.
 
+### → [[Zeitgeist/auslandsjournal — Lassen wir Putin gewinnen#Kollabieren Diktaturen plötzlich?|Der Trump-Effekt #84 — Lassen wir Putin gewinnen?]]
+
+Drei Monate später sagt Eigendorf dasselbe leiser („So stark ist Russland nicht“), und Röller meint, Diktaturen würden in ihrer Stabilität oft überschätzt. Die Nachbesprechung dort prüft das an Kuran, Treisman und Lachapelle.
+
 ---
 
 ## Weiterdenken

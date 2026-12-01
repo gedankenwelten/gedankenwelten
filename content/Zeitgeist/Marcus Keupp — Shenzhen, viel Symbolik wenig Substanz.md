@@ -209,6 +209,9 @@ Thumann teilt Keupps Misstrauen gegen Putins Wort und rät trotzdem zum Gespräc
 
 Einen Monat vor Shenzhen hofft Selenskyj, Trump könne Putin „sehr leicht“ an den Tisch bringen, wenn er die beschlossenen Sanktionen nutzt, und nennt eine Waffenruhe an der jetzigen Linie schon den großen Kompromiss. Dazu gehört sein Streit mit Trump über den Diesel, dessen Ausgang Keupps Faktencheck festhält.
 
+### → [[Zeitgeist/auslandsjournal — Lassen wir Putin gewinnen#Verhandeln mit dem Putin, der da ist|Der Trump-Effekt #84 — Lassen wir Putin gewinnen?]]
+
+Zwölf Tage später streiten drei ZDF-Korrespondenten über Keupps Reihenfolge: Röller will verhandeln „mit dem Putin, der da ist“, Eigendorf und Theveßen erst aus Stärke.
 
 ---
 

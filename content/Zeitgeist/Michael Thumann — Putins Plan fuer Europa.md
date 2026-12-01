@@ -374,6 +374,10 @@ Selenskyj teilt Thumanns Blick auf den Antrieb („egal, wer Präsident ist, sol
 
 Auch die Historikerin sieht Russland aus sich selbst heraus handeln, datiert den Antrieb aber älter: eine Nation, die sich über das Imperium definiert, mit einer Arroganz gegenüber der Ukraine, die weit über Putin hinausreicht.
 
+### → [[Zeitgeist/auslandsjournal — Lassen wir Putin gewinnen#Radioaktiver Staub auf den Stiefeln|Der Trump-Effekt #84 — Lassen wir Putin gewinnen?]]
+
+Röller nennt den Atom-Satz von Shenzhen „nichts wert“, weil kein politischer Wille dahinterstehe, das Gegenurteil zu Thumanns „übersehenem Zugeständnis“. Eigendorf zeigt dazu Solowjows Drohung mit radioaktivem Staub.
+
 ---
 
 ## Weiterdenken

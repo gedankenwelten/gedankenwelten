@@ -375,6 +375,10 @@ Ein historischer Fall für Gleichklang ohne Befehl: 1942 beriet der Informations
 
 Die Historikerin Claudia Wittig (BSW) sagt, die Erzählungen über die Jahre seit 1990 widersprächen sich faktisch kaum, sie seien nur verschieden aufgeladen. Die Unterscheidung von Sachverhalt und Deutung zeigt, wo dieser Satz trägt und wo er 2022 aufhört.
 
+### → [[Zeitgeist/auslandsjournal — Lassen wir Putin gewinnen#Kein lupenreiner Demokrat|Der Trump-Effekt #84 — Lassen wir Putin gewinnen?]]
+
+Röller fragt, ob ukrainische und europäische Interessen deckungsgleich sind, und Eigendorf erzählt, Selenskyjs Umfeld vergebe die großen Interviews an westliche statt an ukrainische Medien. Beides gehört zur Frage, wer im eigenen Krieg spricht.
+
 ---
 
 ## Weiterdenken

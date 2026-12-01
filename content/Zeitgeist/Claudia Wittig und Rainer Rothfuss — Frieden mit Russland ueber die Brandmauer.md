@@ -449,6 +449,10 @@ Die Gegenstimme zum ersten Schritt. Der Militärökonom hält schon das Reden ü
 
 Theveßen nennt die Forderung, Rüstungsausgaben zu streichen, „Selbstmord aus Angst vor dem eigenen Tod“, eine Anspielung auf Bismarck. Röller fragt, ob Europa bereit wäre, seine Freiheit notfalls mit der Waffe zu verteidigen, und weiß als Vater keine Antwort.
 
+### → [[Zeitgeist/auslandsjournal — Lassen wir Putin gewinnen#Verhandeln mit dem Putin, der da ist|Der Trump-Effekt #84 — Lassen wir Putin gewinnen?]]
+
+Die Gegenrichtung: Drei ZDF-Korrespondenten halten Stärke für die Voraussetzung jeder Verhandlung und streiten nur über die Reihenfolge. Röller beschreibt Oppositionen in vielen Ländern, die „verhandelt doch mit Putin“ fordern.
+
 ---
 
 ## Weiterdenken
