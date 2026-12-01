@@ -14,10 +14,10 @@ tags:
   - transhumanismus
   - year-2026
 status: offen
-konfidenz: 75%
+konfidenz: 77%
 review-takt: 30-tage
 eroeffnet: 2026-06-25
-aktualisiert: 2026-10-29
+aktualisiert: 2026-12-01
 description: Eine datierte Apokalypse verstreicht — und die Frist springt nicht auf ein neues Datum, sie verdampft. Über geschlossene Kreise und die Tür, die ein Irrtum braucht.
 aliases:
   - Loosh
@@ -52,7 +52,7 @@ aliases:
 
 ## Die These
 
-> **Stand (Konfidenz 75 %, seit 29.10.2026):** Eine datierte Prophezeiung stirbt nicht an ihrer Widerlegung. Sie **verliert
+> **Stand (Konfidenz 77 %, seit 01.12.2026):** Eine datierte Prophezeiung stirbt nicht an ihrer Widerlegung. Sie **verliert
 > die Peripherie und behält den Kern**, und die Frist springt dabei nicht auf ein neues Datum — sie löst
 > sich in undatierte Dauerware auf. Aus dem prüfbaren Versprechen („am 26. Juni") wird ein unprüfbarer
 > Prozess („es läuft bereits, du merkst es nur noch nicht"), und das Weltbild wandert vom Außen ins
@@ -101,6 +101,71 @@ und die These hat den Kern überschätzt).
 ---
 
 ## Verlauf
+
+### 2026-12-01 — Der innere Solarflash, und vier Bücher (Konfidenz 75 % → 77 %)
+
+**Befund:** Zwölf Videos seit dem 30.10., abgelesen am 01.12. (yt-dlp; 17.900 Abonnenten). Die jüngsten Werte sind
+noch nicht ausgereift.
+
+| Datum | Titel (gekürzt) | Views | Likes | Komm. |
+|---|---|---|---|---|
+| 30.10. | Der Solar-Flash: Das Erwachen der „Seele“ in der Traumdimension | 25.295 | 1.221 | 54 |
+| 03.11. | Der Solar-Flash: Es ist wahr! Die Wissenschaft beweist die Matrix-Simulation | 30.225 | 830 | 32 |
+| 09.11. | Der Solar-Flash und der spirituelle Tod | 25.233 | 1.200 | 55 |
+| 10.11. | „Endlich! Mein 2. Buch: Der Solar-Flash und die Götterdämmerung“ (5 Min.) | 3.561 | 452 | 50 |
+| 11.11. | Die Lazarus-Physik und das heilige Fest — Das Hörbuch | 17.428 | 596 | 36 |
+| 12.11. | „Das Buch ist angekommen …“ (7 Min.) | 11.511 | 492 | 63 |
+| 17.11. | Das Phantom-Zeitalter und die Lügen der Matrix | 15.253 | 434 | 38 |
+| 19.11. | Buch „Das wahre Geheimnis um das Christusöl“ (9 Min.) | 7.710 | 475 | 17 |
+| 21.11. | Die Matrix und das Reich im Inneren: Die Lazarus-Physik und der G-Kern | 23.871 | 1.049 | 33 |
+| 24.11. | „Ein kleines Buch-Geschenk für euch: Leos Reise zum Weihnachtsmann“ (5 Min.) | 5.441 | 365 | 7 |
+| 25.11. | **Der Solar-Flash: Nur der Weg ins Innere führt zu Freiheit** (5 Min.) | 11.230 | 434 | 10 |
+| 27.11. | Die Lazarus-Physik und das Leben nach dem Tod | 25.668 | 936 | 27 |
+
+**(1) Kein neues Stichdatum.** Weder in Titeln noch in Beschreibungen, und in den Untertiteln von neun der zwölf
+Videos (alle Langvideos ab 30.10. außer dem Hörbuch vom 11.11., dazu drei Buch-Ankündigungen) kein künftiger Termin. Das einzige Datum ist ein
+historisches (Jacobo Grinberg, verschwunden am 8. Dezember 1994, im Video vom 03.11.).
+
+**(2) Die Wanderung nach innen steht jetzt im Titel.** Am 29.10. stand sie in zwei Sätzen gesprochenen Textes, die
+Titel trugen das äußere Ereignis. Am 25.11. heißt das Video *„Der Solar-Flash: Nur der Weg ins Innere führt zu
+Freiheit“*, und über sein erstes Buch sagt der Sprecher, *„dass die wahre Freiheit nicht durch einen äußeren Knall
+geschieht, sondern in dem Augenblick, in dem unser Bewusstsein erwacht“* ([▶ 2:59](https://www.youtube.com/watch?v=M6s-9X1v3Uk&t=179)).
+Am 27.11. bekommt der Flash den Namen dafür: ein Lichtimpuls, *„in der Lazarus-Physik als innerer Solarflash erfahren“*
+([▶ 13:53](https://www.youtube.com/watch?v=3kJTDxUWCaw&t=833)). Der Solar-Flash steht noch in fünf der zwölf Titel
+(davor zwölf von vierzehn); an seine Stelle tritt die „Lazarus-Physik“.
+
+**(3) Zugleich verkauft das neue Buch den äußeren Knall.** In der Ankündigung des zweiten Buchs am 10.11.: *„wo stehen
+wir, wenn das Licht ausgeht und der Solarflash den Himmel durchbricht?“* ([▶ 3:42](https://www.youtube.com/watch?v=tvVkvlmodv8&t=222)).
+Das erste sei *„nach nur wenigen Tagen komplett ausverkauft“* gewesen ([▶ 1:14](https://www.youtube.com/watch?v=tvVkvlmodv8&t=74);
+Selbstauskunft; am 01.12. führt Amazon es als lieferbar, mit neun Bewertungen und
+im Schnitt drei Sternen).
+
+**(4) Aus der Prophezeiung wird eine Buchreihe.** Am 25.11. spricht der Sprecher von *„meine[n] vier Bücher[n]“*
+([▶ 2:30](https://www.youtube.com/watch?v=M6s-9X1v3Uk&t=150)). In sechs Wochen erschienen nach dem ersten (15.10.)
+*Der Solar-Flash und die Götterdämmerung: Gefangen in der Matrix-Simulation* (10.11., [Amazon](https://www.amazon.de/dp/B0HR6C8WRN), dort mit dem Zusatz „888“), *Das wahre Geheimnis
+um das Christusöl* (19.11.) und ein Weihnachtsbuch für Kinder, *Leos Reise zum Weihnachtsmann* (24.11.). Sechs der zwölf
+Videos sind Buchwerbung oder Hörbuch.
+
+**(5) Die Reichweite fällt nicht.** Die Langvideos liegen bei 15.000–30.000 Views wie im Oktober. Likes: 434–1.221; ein
+Langvideo (17.11.) und das kurze vom 25.11. liegen unter 500.
+
+**Deutung:** Die Bewegung, die ich am 01.08. zu früh und am 29.10. vorsichtig gelesen habe, ist jetzt nicht mehr nur im
+gesprochenen Wort zu sehen. Sie steht auf der Verpackung, und sie hat einen eigenen Namen bekommen: Der Flash ist ein
+innerer Vorgang, und ein innerer Vorgang kann nicht ausbleiben. Die Doppelung vom Oktober bleibt aber bestehen, sie hat
+nur die Seite gewechselt: Die Videos lehren den inneren Flash, das neue Buch verkauft den äußeren. Das stützt die These,
+denn das Datum kehrt nicht zurück, auch nicht im Buch. Neu ist, wohin die Energie geht: Was im Juni ein Termin war, ist
+jetzt eine Reihe von Büchern bis hin zum Kinderbuch. Die Bedingung „kein neues hartes Stichdatum bis 31.12.“ ist
+erfüllt. Der Sockel über 500 Likes hält bei den meisten Langvideos, nicht bei allen. Die Konfidenz steigt um zwei Punkte,
+nicht mehr, weil die Like-Bedingung schon im September nichts maß. Am 31.12. entscheidet sich die zweite Registrierung.
+
+**Gegenbeobachtung (Pflicht):** **(a)** Die These sagt, der Kern bleibe, *während die Reichweite fällt*. Die Reichweite
+fällt nicht, sie liegt so hoch wie im Oktober. Was hier bleibt, ist kein geschrumpfter Kern, sondern ein Publikum in
+voller Größe. Die Spur misst also eher, was mit dem Inhalt geschieht, als was mit den Menschen geschieht. **(b)** Ein
+Autor, der vier Bücher in sechs Wochen herausbringt, hat Gründe, kein Datum zu setzen, die mit der geplatzten Frist
+nichts zu tun haben: Ein Datum würde den Buchverkauf befristen. Die Auflösung der Frist kann Geschäftslogik sein, nicht
+Glaubenslogik, und von außen lässt sich das nicht trennen. **(c)** Der innere Strang lief von Beginn an mit (→ Gegenbeobachtung
+29.10. c); dass er jetzt im Titel steht, kann auch heißen, dass der Kanal für ein neues Thema, die „Lazarus-Physik“, den
+alten Namen nur noch als Marke mitführt.
 
 ### 2026-10-29 — Der Flash im Titel, der Abgrund im Inneren (Konfidenz 74 % → 75 %)
 
@@ -754,6 +819,18 @@ Zugehörigkeit anbietet.
 
 ## Gleichmut-Spiegel
 
+> [!question] Sweep 01.12. — Entwurf, von dir zu prüfen
+> - **Jetzt liegt die Bestätigung auf dem Tisch, und ich will sie.** „Der innere Solarflash“ ist fast wörtlich, was ich
+>   im Sommer vorhergesagt habe. Genau dann liest man am wenigsten genau hin. Darum steht in der Deutung auch, dass das
+>   neue Buch den äußeren Knall weiter verkauft, und in der Gegenbeobachtung, dass die Reichweite nicht fällt, wie die
+>   These es annimmt.
+> - **Die Erklärung, die ich nicht mag.** Vier Bücher in sechs Wochen legen nahe, dass hier weniger ein Glaube mit
+>   seinem Ausbleiben ringt als ein Autor mit seinem Absatz. Für meine These ist die Glaubenslogik interessanter;
+>   wahrscheinlicher ist sie deshalb nicht.
+> - **Was ich nicht weiß.** Ob das erste Buch wirklich ausverkauft war, wie viele Exemplare es gibt und bei welchem
+>   Verlag die neuen erscheinen. Gelesen habe ich nur die Amazon-Seite des zweiten Buchs; das erste ist dort heute
+>   lieferbar, was zu einem Druck auf Bestellung passen würde.
+
 > [!question] Sweep 29.10. — Entwurf, von dir zu prüfen
 > - **Die Lesart, die ich schon einmal zurücknehmen musste, liegt wieder nahe.** Zwei Sätze über den Flash, auf
 >   den man „nicht mehr wartet“, passen genau zur ursprünglichen These. Darum hebe ich die Konfidenz nur um einen
@@ -896,6 +973,14 @@ angekündigtes Ereignis. Solange keines kommt, stützt der Fall die These vom ha
 eines, wird er interessanter als die ganze bisherige Spur. Zweitens, ob die **Frequenz** hält (zuletzt
 etwa alle zwei Wochen). Drittens, ob das Geschäftsmodell mitwandert: In fast jeder Videobeschreibung
 stehen Affiliate-Blöcke — ein KI-Kurs, ein Datenlösch-Dienst, Selbsthypnose-Programme.
+
+**Nachgemessen am 01.12.2026.** Neun Videos seit der Grundlinie, rund zwei im Monat, mit einer Lücke vom 22.09.
+bis 20.10. Kein künftiges Datum. Die Daten in den Titeln zeigen jetzt nach hinten: *„They Planned Everything in 1992.
+It's All Written“* (23.11.: 1.029.580 Views, 32.921 Likes) und *„The Plan Was Never Secret. IT WAS ALL PUBLISHED IN
+1997“* (30.11.). Das Ereignis liegt nicht mehr vor, sondern hinter einem: Es ist schon beschlossen, man muss es nur
+lesen. Die stärkste Folge des Zeitraums: *„The Most Dangerous Interview Ever Recorded?“* (17.08.: 2.674.744 Views). Die
+Beschreibung vom 30.11. trägt neu den Satz *„Interpretations are presented as possibilities, not claims“*, daneben
+weiter Werbung für einen Datenlösch-Dienst. Nachgereift: „Reality Is Broken“ (29.07.) von 197.627 auf 594.147 Views.
 
 **Was der Fall nicht ist.** Kein Beleg für die registrierte These und kein Anlass, sie zu erweitern. Er
 läuft mit, bis entweder ein zweiter und dritter Fall dasselbe zeigen — dann wird daraus eine Muster-Spur

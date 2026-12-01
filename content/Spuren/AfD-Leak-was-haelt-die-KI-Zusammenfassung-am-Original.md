@@ -14,7 +14,7 @@ status: offen
 konfidenz: 62%
 review-takt: 14-tage
 eroeffnet: 2026-10-22
-aktualisiert: 2026-11-08
+aktualisiert: 2026-12-01
 description: "Ein Hacker lässt 421.000 Mails von einer KI zusammenfassen, und alle lesen die Zusammenfassung. Diese Spur wartet auf die Redaktionen, die das Original lesen."
 raetsel: "Wer nur die Zusammenfassung liest, liest den, der zusammengefasst hat."
 ---
@@ -89,6 +89,67 @@ Vier Fälle, die IT-Mario am 21.10.2026 aus der Zusammenfassung vorgestellt hat 
 **Was als „Redaktion mit Originalzugang“ zählt:** ein Medium, das ausdrücklich schreibt, die Originaldatei geprüft zu haben (CORRECTIV, ZDF frontal/OCCRP, Spiegel, SZ/NDR/WDR und vergleichbare). Wer nur Screenshots oder die Zusammenfassung zitiert, zählt nicht, auch nicht seriöse Medien.
 
 ## Verlauf
+
+### 2026-12-01 — Kein weiterer Fall, und „kalt“ rückt näher (Konfidenz 62 % → 62 %)
+
+**Befund:** *(1) Die Prüffälle.* Seit dem 08.11. hat keine Redaktion mit Originalzugang einen weiteren Fall aufgegriffen.
+CORRECTIV fasst am 17.11. zusammen, was bisher aus dem Leak berichtet wurde; Börde, die Sticker und die Amadeu Antonio
+Stiftung kommen darin nicht vor, zu P4 nur der bekannte Stand: Interne Mails *„legen … nahe, dass Parteichefin Alice
+Weidel früher von illegalen Zahlungen aus der Schweiz gewusst haben könnte“*
+([CORRECTIV, 17.11.](https://correctiv.org/aktuelles/afd/2026/11/17/afd-leak-ueberblick-spenden-rechtsextremismus-machtkampf/)).
+„98 %“ und „Angriffsmodus“ sind weiterhin nirgends bestätigt. **Zu P1 nachgetragen:** Ein Dossier über den Kreisverband
+Börde lag dem Bundesvorstand schon 2018 vor, 79 Seiten, öffentlich berichtet. Der Bundesvorstand beschloss damals
+Parteiausschlussverfahren gegen zwei Personen aus dem Kreisverband, darunter den Kreisschatzmeister; von Bombenanschlägen
+schreibt die Meldung nichts ([Mitteldeutsche Zeitung via presseportal, 15.10.2018](https://www.presseportal.de/pm/47409/4087612)).
+Wie bei P4 ist der Kern also seit Jahren bekannt, neu wäre nur das Interne.
+
+*(2) Die Zusammenfassung als Ganzes.* Ein Urteil einer Redaktion mit Originalzugang gibt es weiter nicht. Ein unabhängiger Datenanalyst, keine Redaktion, hat die Arbeitsdateien der Hacker im Archiv beschrieben: Die „key
+findings“ ihres Briefings entstanden aus *„~263,000 keyword-ranked records → 490 scored by a model → 136 rated
+high/critical → hand-checked sample“* ([Analyse, englisch](https://erik.gdn/docs/afd-emails/en/)). Das widerspricht der
+AfD-Darstellung *„keywords, not context“* (→ 08.11.), ist aber die Lesart eines Einzelnen.
+
+*(3) Die Echtheit der Rohdaten.* Neue Prüfungen von Redaktionen sind nicht bekannt geworden. Derselbe Analyst hat
+die DKIM-Signaturen geprüft: *„100,929 emails (24%) carry a DKIM signature“*, davon *„27,120 verify completely“* und
+*„33,805 have a text that no longer matches what the sender signed“*. 94 % der geänderten liegen in einem einzigen
+Postfach (Bundesschiedsgericht, Februar 2015 bis 17.09.2019) und brechen an einem Tag ab; betroffen sind dort fast alle
+Absender, auch PayPal-Belege. In allen übrigen Postfächern sind es 3,3 %. Sein Schluss: Das Muster passe zu einer Software,
+die die gespeicherten Mails beim Umzug neu kodiert hat, und *„A broken signature doesn't prove a forgery“* (ebd.). Eine
+Redaktion hat das nicht geprüft.
+
+*(4) Der Hacker.* Gefasst ist niemand, die Spuren führen in die USA ([Euronews, 11.11.](https://de.euronews.com/2026/11/11/millionenstrafe-moglich-wird-eine-gehackte-spenderliste-der-afd-zum-verhangnis)).
+Zum Motiv nachgetragen, was die Zeit im Oktober zitierte (gelesen in der Wiedergabe bei heise): *„Politisch nicht in dem
+Sinne, dass wir eine andere Partei unterstützen“*, es gehe um Transparenz, *„Die Dokumente enthalten besorgniserregende
+Hinweise auf finanzielles Fehlverhalten“* ([heise, 23.10.](https://www.heise.de/news/AfD-Leak-Mutmassliche-Taeter-bekennen-sich-11498375.html)).
+
+*(5) Daneben.* Die AfD benachrichtigt am 13.11. nach der Datenschutz-Grundverordnung Journalisten, Spender und Mitglieder,
+meldet eine Strafanzeige und warnt, *„E-Mail-Inhalte [können] mittels Künstlicher Intelligenz (KI) verfälscht sowie als
+Fake-E-Mails veröffentlicht werden“* ([AfD](https://www.afd.de/datenpanne/)). Hubigs Bund-Länder-Arbeitsgruppe ist noch
+nicht eingesetzt; vor der Innenministerkonferenz erwartet Bremens Innensenatorin einen Beschluss dazu
+([epd via evangelisch.de, 30.11.](https://www.evangelisch.de/inhalte/261554/30-11-2026/forderung-nach-afd-verbotsverfahren-vor-innenministerkonferenz)).
+Neue Fälschungen sind nicht bekannt geworden.
+
+**Deutung:** Keine Bedingung ist ausgelöst, und die Konfidenz bleibt. In gut drei Wochen kam kein Prüffall dazu, die
+Berichte werden seltener, und die Übersicht von CORRECTIV lässt P1 bis P3 aus. Bleibt es so, endet die Spur am 31.01.2027
+„kalt“: Sie hätte dann zu wenig Daten, um über die Zusammenfassung zu urteilen. Zwei Funde verschieben die Begründung,
+nicht die Bedingungen. Die Beschreibung der Arbeitsdateien spricht für mehr Sorgfalt, als die AfD behauptet; dass P1 wie
+P4 einen seit 2018 öffentlichen Kern hat, spricht dafür, dass die Zusammenfassung an Bekanntes anknüpft und nicht erfindet.
+Die DKIM-Zahlen verlangen eine offene Klarstellung: Die dritte Widerlegt-Bedingung lautet, dass *die Rohdaten in größerem
+Umfang manipuliert sind*, mit gescheiterten DKIM-Prüfungen als Beispiel. Wörtlich am Beispiel gemessen, wäre ein Drittel
+der signierten Mails „gescheitert“. Die Bedingung prüft aber Manipulation, und dafür gibt es keinen Befund: Das Muster
+ist technisch, betrifft ein Postfach und endet an einem Tag, und keine Redaktion meldet Fälschungen im Datensatz. Ich zähle
+die Bedingung darum als nicht ausgelöst. Wer das für ein verschobenes Tor hält, findet den Grund in diesem Absatz.
+
+**Gegenbeobachtung (Pflicht):** **(a)** Die DKIM-Zahl schneidet in beide Richtungen. Wer die Echtheit bezweifeln will,
+hat jetzt die Zahl „ein Drittel geändert“, und ihre harmlose Erklärung stammt von einem Einzelnen. **(b)** Dass P1 bis P3
+nicht auftauchen, kann an der Gewichtung der Redaktionen liegen oder daran, dass sie am Original nicht tragen; von außen
+ist das weiter nicht zu unterscheiden. Die Berliner Zeitung hat nach eigener Aussage über 100.000 Mails aus dem
+Bundesschiedsgericht zu Sachsen-Anhalt am Original geprüft; ob Börde darin vorkommt, verdeckt die Bezahlschranke.
+**(c)** Die Beschreibung der Triage sagt, wie die Hacker gearbeitet haben wollen, nicht, ob die einzelne Zusammenfassung
+stimmt.
+
+*Korrektur dieser Spur, 01.12.:* Im Eintrag vom 22.10. stand zu P1, es gehe um einen Bericht an den Bundesvorstand, „nach
+dem nichts geschah“. Das war unsere Einordnung, keine Quelle trug sie; laut Mitteldeutscher Zeitung leitete der
+Bundesvorstand 2018 Ausschlussverfahren ein. Der Halbsatz ist gestrichen.
 
 ### 2026-11-08 — Ein Fall von vier am Original (Konfidenz 60 % → 62 %)
 
@@ -167,7 +228,7 @@ ergänzt um die des Kölner Stadt-Anzeigers (→ Nebenbeobachtung).
 
 **Befund:** Der IT-Anwalt Chan-jo Jun ([Video](https://www.youtube.com/watch?v=qPalyxeWueU), 21.10.2026) hält das Material in einem Verbotsverfahren für verwertbar. Am ersten NPD-Verfahren sei nicht rechtswidrig erlangtes Material gescheitert, sondern fehlende Staatsferne, nämlich V-Leute in der Partei ([▶ 0:00](https://www.youtube.com/watch?v=qPalyxeWueU&t=0)). Ein privater Hack sei etwas anderes, und eine Fernwirkung („fruit of the poisonous tree“) kenne das deutsche Recht so nicht ([▶ 2:02](https://www.youtube.com/watch?v=qPalyxeWueU&t=122)). Juristisch zählten nicht die abstoßendsten Einzelfälle, sondern zwei Dinge: die **Zurechnung** zur Partei (z. B. Entscheidungen des Schiedsgerichts, Kenntnis der Führung) und das **planmäßige Vorgehen** (Strategiepapiere) ([▶ 4:04](https://www.youtube.com/watch?v=qPalyxeWueU&t=244), [▶ 8:05](https://www.youtube.com/watch?v=qPalyxeWueU&t=485)). Zur Leak-Seite sagt er: KI-Zusammenfassungen geben eine „grobe Idee“, „am Schluss braucht man die Originalquellen“. Für Neugierige rät er vom Torrent ab, weil man dabei selbst weiterverbreitet. Das Privileg nach § 202d StGB gilt Journalisten ([▶ 6:05](https://www.youtube.com/watch?v=qPalyxeWueU&t=365), [▶ 7:05](https://www.youtube.com/watch?v=qPalyxeWueU&t=425)).
 
-**Deutung:** Zu den vier Fällen sagt das nichts, darum bleibt die Konfidenz, wo sie ist. Es schärft aber, **warum** die These zählt: Vor Gericht hilft die Zusammenfassung gar nicht, nur das Original. Und es zeigt, welcher Prüffall das größte Gewicht hätte: **P1 (Börde)** ist genau die Art Zurechnung, die Jun meint, ein Bericht an den Bundesvorstand, nach dem nichts geschah. Bestätigt eine Redaktion P1 am Original, gehört der Befund auch in die Schwester-Spur [[Spuren/AfD-an-der-Macht-die-Probe-auf-das-Gutachten|AfD an der Macht]]. Die Arbeitsregeln dieser Spur (kein Download, Zusammenfassung nie Befund) decken sich mit seiner Empfehlung.
+**Deutung:** Zu den vier Fällen sagt das nichts, darum bleibt die Konfidenz, wo sie ist. Es schärft aber, **warum** die These zählt: Vor Gericht hilft die Zusammenfassung gar nicht, nur das Original. Und es zeigt, welcher Prüffall das größte Gewicht hätte: **P1 (Börde)** ist genau die Art Zurechnung, die Jun meint, ein Bericht an den Bundesvorstand. *(Halbsatz „nach dem nichts geschah“ am 01.12. gestrichen, → Verlauf 01.12.)* Bestätigt eine Redaktion P1 am Original, gehört der Befund auch in die Schwester-Spur [[Spuren/AfD-an-der-Macht-die-Probe-auf-das-Gutachten|AfD an der Macht]]. Die Arbeitsregeln dieser Spur (kein Download, Zusammenfassung nie Befund) decken sich mit seiner Empfehlung.
 
 **Gegenbeobachtung:** Jun ist kein neutraler Beobachter. Er streitet seit Jahren öffentlich gegen Hass im Netz und bewirbt am Ende sein Buch „Rechtsstaat offline“. Die Verwertbarkeit ist seine Einschätzung, keine Rechtsprechung. Beim Steuer-CD-Beschluss sagt er selbst, das Bundesverfassungsgericht habe die Frage nicht in der Sache entschieden. Und LTO und taz sehen im Hack zugleich einen Eingriff in das Fernmeldegeheimnis.
 
@@ -213,6 +274,15 @@ Die AfD-Seite nutzt die Fälschungen, um das ganze Leak unglaubwürdig zu machen
 - **Wo ich Bestätigung verlange:** P4 rastete als Treffer ein, weil der Satz „Ich weiß, dass sie es wusste“ genau das sagt, was die Zusammenfassung behauptet. Das ZDF schreibt im selben Absatz, dass er keine Belege nannte. Diese Einschränkung steht darum im Befund und bremst die Konfidenz.
 - **Wo ich abwehre:** Die Auskunft des mutmaßlichen Urhebers nimmt der Spur einen ihrer Gründe für Vorsicht. Die Versuchung wäre, sie als Schutzbehauptung abzutun, weil die Erzählung „parteiische Quelle“ bequem war. Sie steht als Selbstauskunft neben der früheren Aussage der Hacker, keine von beiden entscheidet.
 - **Was ich nicht sehe:** Spiegel, SZ und Standard hinter der Bezahlschranke. Ein Fall kann dort längst stehen.
+
+### 2026-12-01 — zweiter Review
+
+- **Wo ich Bestätigung verlange:** Die Beschreibung der Arbeitsdateien („hand-checked sample“) und der alte Börde-Kern
+  sprechen für die These, und beides lässt sich leicht als Bestätigung lesen. Keines von beiden ist ein Fall am Original.
+  Darum bleibt die Konfidenz.
+- **Wo ich abwehre:** Die DKIM-Zahl hätte ich gern als technische Fußnote behandelt. Sie berührt eine registrierte
+  Bedingung, also steht sie im Befund, und meine Lesart der Bedingung steht offen in der Deutung, zum Widersprechen.
+- **Was ich nicht sehe:** Die Berliner Zeitung, Spiegel, SZ und Tagesspiegel hinter der Bezahlschranke, die Zeit gar nicht.
 
 ## Verbindungen
 

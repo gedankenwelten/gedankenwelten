@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*400 Notes — automatisch generiert · nach Thema sortiert*
+*401 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -453,6 +453,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Karim El-Gawhary — Subjekte ihrer eigenen Geschichte|Karim El-Gawhary — Subjekte ihrer eigenen Geschichte]] — 35 Jahre aus Kairo, 22 davon für den ORF: Karim El-Gawhary über Menschen mit Namen statt Massen, über Redaktionen, in denen die Mitte Angst hat, und über das eine Wort, das die Struktur benennt.
 - [[Zeitgeist/MDR exactly — Kinder im Burnout|MDR exactly — Kinder im Burnout, zwischen Angst und Überforderung]] — Eine Zehntklässlerin, für die Schule der ganze Lebensinhalt war, bis nichts mehr ging. Was junge Menschen heute belastet, was ihnen hilft, und die Frage, ob Erwachsene sie zu sehr schützen oder zu wenig hören.
 - [[Zeitgeist/Schwarz und Obermaier — Vom Smartphone ins Gericht|Schwarz & Obermaier — Vom Smartphone ins Gericht]] — Ein Tweet, ein Prahlvideo, ein heimlich gefilmtes Geständnis: Wie digitale Beweise einen Münchner Scharfschützen belasten — und warum die Bundesanwaltschaft trotzdem nicht ermittelt.
+- [[Zeitgeist/Y-Kollektiv — Wie AIDS die 80er veraenderte|Y-Kollektiv — Wie AIDS die 80er veränderte]] — Ein Neffe sucht den Onkel, den AIDS ihm nahm, und findet eine Stadt, die zwischen Zwangstest und Aufklärung wählen musste. Eine Reportage über München, die Angst und das, was von ihr blieb.
 
 ### Philosophie & Psychologie
 

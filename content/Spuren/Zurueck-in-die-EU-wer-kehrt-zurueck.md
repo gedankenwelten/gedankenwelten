@@ -11,10 +11,10 @@ tags:
   - demokratie
   - year-2026
 status: offen
-konfidenz: 57%
+konfidenz: 58%
 review-takt: 30-tage
 eroeffnet: 2026-09-20
-aktualisiert: 2026-10-29
+aktualisiert: 2026-12-01
 description: "Zehn Jahre nach dem Brexit zeigen alle Zahlen zurück nach Europa. Offen ist nur, wer ankommt — das Königreich als Ganzes oder seine Teile einzeln. Zwei Wege, die einander ausschließen."
 ---
 
@@ -173,6 +173,68 @@ selbst liegt jenseits jeder ehrlichen Frist, das Nachgeben einer Linie nicht. Ki
 
 ## Verlauf
 
+### 2026-12-01 — Ein Kriterium auch für Europa, und Burnham ist in Schottland beliebter als Swinney (Konfidenz 57 % → 58 %)
+
+**Befund:**
+- **Der Gipfel am 20.11.** brachte drei Abkommen: einen gemeinsamen Veterinärraum mit dynamischer Angleichung (die
+  meisten Kontrollen fallen ab 01.03.2028), die Verknüpfung der Emissionshandelssysteme ab 2028 und ein Jugendprogramm
+  (18–31 Jahre, 100.000 Visa im Jahr, erste Reisen spätestens Januar 2030). Erasmus+ ab 2027 ist bestätigt
+  ([Gemeinsame Erklärung](https://assets.publishing.service.gov.uk/media/6b003dbde43662b58d107613/EU-UK_Summit_Joint_Statement_2026.docx.pdf) ·
+  [SPICe, 26.11.](https://spice-spotlight.scot/2026/11/26/the-second-uk-eu-summit-closer-alignment/)). Das Gesetz
+  dazu kommt am 07.12. in die zweite Lesung ([ITV, 26.11.](https://www.itv.com/news/2026-11-26/mps-to-be-given-first-vote-on-andy-burnhams-new-eu-deal-next-month)).
+  Farage: *„today we're rejoining a chunk of [the single market]“* ([ITV, 20.11.](https://www.itv.com/news/2026-11-20/uk-eu-relationship-at-turning-point-as-burnham-agrees-new-deal-with-brussels)).
+- **Weg B, die roten Linien.** Burnham hat sie im November dreimal bekräftigt, zuletzt am 16.11.: *„we will do nothing
+  that crosses our red lines this side of a General Election. However, after the Summit, we will initiate a discussion
+  with our EU partners about options for our long-term relationship“* ([gov.uk](https://www.gov.uk/government/speeches/pm-speech-at-the-lord-mayors-banquet-16-november-2026)).
+  Nach dem Gipfel nennt er das Paket *„probably the limit“* dessen, was vor der nächsten Wahl gehe; die nächsten zwölf
+  Monate seien zum Nachdenken da, seine Sicht auf die Optionen soll im Zehnjahresplan im Dezember stehen
+  ([ITV, 20.11.](https://www.itv.com/news/2026-11-20/burnham-kicks-off-discussions-about-whether-uk-should-rejoin-the-eu-after-summit)).
+  Am 23.11. im Unterhaus: Ein Wiedereintritt ohne Referendum wäre *„unthinkable“*, und *„There is no fixed
+  destination“* ([RTÉ](https://www.rte.ie/news/2026/1123/1600380-burnham-brexit/)). Europaminister Falconer am 22.11.:
+  *„All options are on the table“* ([LBC](https://www.lbc.co.uk/politics/uk-politics/europe-minister-refuses-to-rule-out-rejoin-eu/)).
+- **Brüssel.** Kallas will *„small steps“* zum Wiedereintritt, warnt aber vor *„certain traumas“*
+  ([EUobserver, 12.11.](https://euobserver.com/248679/eus-kallas-wants-next-weeks-ukeu-summit-to-kickstart-small-steps-to-rejoin/)).
+  EU-Diplomaten: London müsse wählen zwischen Binnenmarkt, Wiedereintritt und Status quo
+  ([EUobserver, 19.11.](https://euobserver.com/249992/uk-eu-summit-to-see-mutual-love-bombing-but-british-must-decide-what-to-do-next/)).
+- **Umfragen Wiedereintritt.** Ein Experiment von YouGov (13.10.–02.11., n = 12.150) zeigt, wie sehr die Zustimmung an
+  den Bedingungen hängt: zu den alten Bedingungen (Rabatt, kein Euro, kein Schengen) 56 zu 26, mit Euro und ohne Rabatt
+  35–36 zu 43. *„anti-Brexit sentiment … should not be mistaken for an unconditional desire to return“*
+  ([YouGov](https://yougov.com/en-gb/articles/55989-rejoin-referendum-the-terms-of-a-deal-make-a-big-difference-to-voting-intention)).
+  Nur 37 % halten den Wiedereintritt für die richtige Priorität, 45 % für die falsche; 58 % halten den Austritt für falsch
+  ([YouGov, Feldzeit 02.–13.11.](https://yougov.com/en-gb/articles/55982-public-opinion-on-a-rejoin-referendum)).
+- **Weg A.** Keine Section-30-Order, kein Datum für einen Grenzentscheid, kein Referendumsweg für Wales. Ipsos für STV
+  (12.–18.11.): ohne Unentschiedene 50 zu 50. Die Unabhängigkeit steht auf Platz 12 der wichtigsten Themen. Burnham ist
+  der einzige Spitzenpolitiker mit positiver Bilanz (+4), auch 49 % der SNP-Anhänger sind mit ihm zufrieden, Swinney
+  steht bei −19. Nur 21 % meinen, Burnham verstehe Schottlands Probleme
+  ([Ipsos, 25.11.](https://www.ipsos.com/en-uk/recovery-labour-and-conservatives-scotland-burnham-rated-most-popular-leader)).
+  Die schottische Regierung bleibt beim Ziel, der EU wieder beizutreten (Gethins, SPICe oben). Wales' Erster Minister ap
+  Iorwerth fordert keinen Referendumsweg, sondern Weg B: Binnenmarkt und Zollunion *„on the table“*
+  ([gov.wales, 19.11.](https://www.gov.wales/put-single-market-and-customs-union-on-the-table-welsh-fm-tells-uk-pm-ahead-of-eu-uk-summit)).
+  Nordirland: LucidTalk misst 46 zu 42 für den Verbleib, der Abstand schrumpft
+  ([TheJournal](https://www.thejournal.ie/four-percentage-points-between-both-sides-of-unity-debate-in-the-north-7220633-Nov2026/));
+  Nordirland-Minister Bryant zum Grenzentscheid: *„I don't detect that's the situation now“*
+  ([PA via Stratford Herald, 19.11.](https://www.stratford-herald.com/national/northern-ireland-secretary-says-border-poll-at-his-discretion-174492/)).
+- **Spanien** hat am 29.11. gewählt, PP und Vox haben eine Mehrheit
+  ([Euronews](https://www.euronews.com/2026/11/29/spains-popular-party-wins-election-secures-majority-with-far-right-vox)).
+  Zu einem Beitritt Schottlands hat sich keine der beiden Parteien seither geäußert.
+
+**Deutung:** Keine Bedingung ist ausgelöst. Die Europa-Linie bewegt sich weiter über den Zeitplan und die Sprache, nicht
+über den Inhalt: Das Paket ist Vorfeld (Veterinär, Jugendmobilität), auch wenn die dynamische Angleichung weiter geht als
+alles seit 2020. Neu ist die Struktur. Linie 2 hat jetzt, wie Linie 1, ein ausgesprochenes Kriterium: ohne Referendum
+undenkbar. Damit verspricht derselbe Premier eine Abstimmung über Europa und verweigert eine über Schottland, und beide
+Male hängt er sich an die Zustimmung der Bevölkerung. Zur Kannibalisierung gibt es einen ersten Datenpunkt, der in die
+Richtung der These zeigt: Die Unabhängigkeit rutscht in der Bedeutung ab, und der Premier, der nach Europa rückt, ist auch
+bei SNP-Anhängern beliebt. Prüfbar ist die Teil-Widerlegung aber erst, wenn eine Linie fällt. Der Zehnjahresplan im
+Dezember ist die nächste Wegmarke: Nennt er die Mitgliedschaft als Ziel, wäre die zweite Bedingung für Weg B berührt.
+
+**Gegenbeobachtung (Pflicht):** **(a)** Der Druck hinter Weg B ist weicher, als die Zahl vom Oktober (52 zu 27) nahelegte.
+Ohne Rabatt schrumpft der Vorsprung, mit Euro kippt er, und genau diese Bedingungen nennt Brüssel. Die Lücke zwischen
+Bereuen und Umkehren hat sich nicht geschlossen, sie zeigt sich jetzt als Frage nach dem Preis. **(b)** Die Ipsos-Zahl
+stammt von einem anderen Institut als die Oktoberwerte, Ipsos selbst nennt keinen Trend beim Ja. Burnhams Beliebtheit in
+Schottland kann an seiner Person liegen, nicht an seiner Europapolitik. **(c)** „Probably the limit“ ist ebenso gut eine
+Grenze wie ein Versprechen: Wer das Paket zum Maximum dieser Legislatur erklärt, schiebt jede echte Entscheidung über die
+nächste Wahl hinaus, und dann ist offen, wer regiert.
+
 ### 2026-10-29 — Die rote Linie bekommt ein Ablaufdatum (Konfidenz 55 % → 57 %)
 
 **Befund:**
@@ -299,6 +361,12 @@ und ob eine solche trägt, ist genau die offene Frage dieser Spur.
 ---
 
 ## Gleichmut-Spiegel
+
+> [!question] Sweep 01.12.2026 — Entwurf, von dir zu prüfen
+> Die Ipsos-Zahl passt so gut zur Kannibalisierung, dass ich sie zuerst als Beleg las. Sie ist ein Datenpunkt eines
+> anderen Instituts, und die einfachere Erklärung (ein beliebter neuer Premier) erklärt dasselbe. Darum steigt die
+> Konfidenz nur um einen Punkt. Abgewehrt hätte ich gern die YouGov-Experimente: Sie nehmen der Europa-Seite den Schwung,
+> auf dem der Anstieg im Oktober beruhte.
 
 > [!question] Sweep 29.10.2026 — Entwurf, von dir zu prüfen
 > „Go all the way“ und die Freizügigkeits-Debatte laden ein, eine gefallene Linie zu sehen. Formal ist keine gefallen,
