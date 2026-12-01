@@ -254,6 +254,10 @@ Kaczmarczyk fragt, was Europa geben muss, damit grüne Importe aus Nordafrika ke
 
 Dieselbe Richtung der Abhängigkeit in einem anderen Stoff. Souveränität heißt dort, in [[Buettner und Kaufmann — KI-Souveraenitaet in Europa#Souveränität ohne Isolation — Büttners Selbstkorrektur|Büttners Selbstkorrektur]], vom Tisch aufstehen zu können, weil es eine echte Alternative gibt. Genau daran misst unsere Nachbesprechung das Flüssiggas: ersetzbar, solange andere Anbieter frei haben, und nicht mehr, sobald Katar hinter der Meerenge liegt.
 
+### → [[Zeitgeist/Bojan Pancevski — Die wahre Geschichte der Nord-Stream-Sprengung#Hatten Merkel und ihre Kritiker beide recht?|Bojan Pancevski — Die wahre Geschichte der Nord-Stream-Sprengung]]
+
+Der WSJ-Reporter Bojan Pancevski erwartet, dass Europa irgendwann wieder russisches Gas kauft, „das ist mal geographisch so“. Kaczmarczyks Antwort steht hier: Das Problem ist die Abhängigkeit selbst, nicht der Lieferant. Die Nachbesprechung dort zeigt, wohin sie umgezogen ist: 44 Prozent der deutschen Gasimporte kamen 2025 aus Norwegen, durch Leitungen, die so offen am Meeresgrund liegen wie Nord Stream.
+
 ---
 
 ## Weiterdenken

@@ -231,6 +231,10 @@ Heinrichs geographisches Trichter-Argument (nordeuropäische Tiefebene → Moska
 
 Heinrichs Jus ad bellum vs. Jus in bello ist die praktische Anwendung von Kellers theoretischer Frage: Hat das Völkerrecht noch Zähne? Beide argumentieren Ja — aber nur wenn Staaten es aktiv verteidigen. Heinrichs Büchse-der-Pandora-These (Grenzverschiebungen dürfen nicht belohnt werden) ist Kellers Argument von der Praxisseite
 
+### → [[Zeitgeist/Bojan Pancevski — Die wahre Geschichte der Nord-Stream-Sprengung#Ist die Sprengung ein Kriegsverbrechen?|Bojan Pancevski — Die wahre Geschichte der Nord-Stream-Sprengung]]
+
+Heinrichs „selbst wenn die Ukraine verantwortlich war“ ist inzwischen eine Anklage: In Hamburg steht ein ukrainischer Offizier wegen eines Kriegsverbrechens vor Gericht. Dort wird Heinrichs Trennung von Jus ad bellum und Jus in bello zur Probe am Verteidiger. Der Bundesgerichtshof hält das Kombattantenprivileg für kaum anwendbar, ein Warschauer Richter nannte die Sprengung in einem gerechten Verteidigungskrieg dagegen kein Verbrechen. Heinrichs politische Antwort, die Unterstützung trotzdem nicht einzustellen, lässt die juristische Frage offen.
+
 ### → [[MONITOR — Irankrieg und das Ende des Völkerrechts]]
 
 Heinrichs Völkerrechts-Rahmen (Jus ad bellum/Jus in bello) lässt sich 1:1 auf MONITORs Iran-Analyse übertragen: Wo beginnt die Rechtswidrigkeit? Und: Kann ein Staat innerhalb eines illegitimen Krieges noch legal handeln?

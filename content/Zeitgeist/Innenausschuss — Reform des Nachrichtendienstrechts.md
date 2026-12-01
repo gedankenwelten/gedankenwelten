@@ -288,6 +288,10 @@ Konstantin Kuhle verlangt, dass für jede staatliche Entscheidung am Ende ein Mi
 
 Nach der Drohne von Leipzig fragt der Presseclub, was Deutschland gegen russische Sabotage in der Hand hat. Andrey Gurkov trennt dabei Wegwerfagenten aus dem kleinkriminellen Milieu von professionellen Schläfern. Manns' Begründung für einen BND, der im Ausland entgegenwirkt, setzt genau dort an; die Kehrseite ist Görlitz' Warnung vor kleinen Operationen, die sich verselbständigen.
 
+### → [[Zeitgeist/Bojan Pancevski — Die wahre Geschichte der Nord-Stream-Sprengung|Bojan Pancevski — Die wahre Geschichte der Nord-Stream-Sprengung]]
+
+Maaßen zählt Nord Stream zu den Anschlägen, die das Bundesamt nicht verhindert habe. Pancevskis Rekonstruktion und die Anklage zeigen den Weg der Täter: ausgeführt vor Bornholm, vorbereitet mit einer in Rostock gecharterten Jacht, eingegrenzt, wie ein BKA-Beamter vor Gericht sagte, auch anhand eines geheimen Hinweises beim Verfassungsschutz. Schwerer wiegt die Nähe zu Görlitz' Warnung, so unsere Lesart: Pancevski beschreibt ukrainische Einheiten mit „Startup-Kultur“, in der nach seiner Recherche von 2024 selbst ein Stopp-Befehl des Präsidenten nicht griff.
+
 ### → [[Alexander Thiele — Rechtspopulismus und der demokratische Verfassungsstaat]]
 
 Thiele beobachtet, dass die Einstufung durch den Verfassungsschutz inzwischen als Monstranz vorangetragen wird: „seht her, sie wollen uns weghaben“. Vosgeraus Satz, das Amt diene der Unterdrückung der Opposition, ist diese Bewegung im Ausschuss. Zugleich teilt Thiele eine Sorge von Bäcker und Görlitz: Er hält es für falsch, Wählbarkeit am Urteil des Verfassungsschutzes festzumachen, und Bäcker fürchtet Übermittlungen an Vereine und Banken über Menschen, die nichts Verbotenes tun.

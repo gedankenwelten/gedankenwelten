@@ -358,6 +358,10 @@ Die Nachbesprechung dort endet mit der Frage, ob ein Gegner zu sättigen ist, un
 
 Merkel nennt militärische Abschreckung und Diplomatie die zwei Seiten einer Medaille und erzählt, wie ihr Vorschlag von 2021, die Europäer sollten ein eigenes Gesprächsformat mit Putin finden, an der fehlenden gemeinsamen Haltung scheiterte. Thumann wirft gerade ihren Regierungsjahren vor, die eine Seite abgebaut zu haben, „ein gigantisches einseitiges Abrüstungsprogramm“. Sein Rat am Ende, als Europäer mit Putin zu reden, nur nicht in Moskau, liegt trotzdem nah an ihrem Vorschlag.
 
+### → [[Zeitgeist/Bojan Pancevski — Die wahre Geschichte der Nord-Stream-Sprengung#Hatten Merkel und ihre Kritiker beide recht?|Bojan Pancevski — Die wahre Geschichte der Nord-Stream-Sprengung]]
+
+Der WSJ-Reporter Bojan Pancevski nennt Nord Stream Wandel durch Handel „aus Stahl und Beton“. Die Idee habe „bis zu einem gewissen Grad“ funktioniert, Merkel und ihre Kritiker hätten beide recht behalten. Thumanns Bedingung, der Handel trage nur mit einem saturierten Gegenüber, ist die stärkste Gegenstimme zu dieser Bilanz. Die Nachbesprechung dort misst die zweite Hälfte nach: Die Gaswaffe wirkte heftig, aber kurz, wirtschaftlich war der Ausstieg zu verkraften, politisch schwer zu tragen.
+
 ### → [[Zeitgeist/Mithu Sanyal und Seyda Kurt — Entgegenkommen, wenn es feindlich wird#Den Gegner verstehen|Mithu Sanyal und Şeyda Kurt — Entgegenkommen, wenn es feindlich wird]]
 
 Sanyal will verstehen, ohne zu teilen, und warnt: Wer den anderen ein Monster nennt, kommt nicht mehr weiter. Thumann tut das Erste ausdrücklich, er nimmt die russische Begründung Stück für Stück auseinander, weil man sie kennen müsse, um ihr etwas zu entgegnen. Dann gerät er doch in den Ton, den Sanyal meint, mit dem „falsch verhakt im Hirn“ und Trumps „beschränkter Intellektualität“. Im selben Abschnitt berichtet Göpel, Putin habe nach jedem Anruf aus Berlin härter angegriffen, und das stützt Thumanns Satz, mit Freundlichkeit habe man sich nicht herauskaufen können.

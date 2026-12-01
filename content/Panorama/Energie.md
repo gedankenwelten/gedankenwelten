@@ -447,6 +447,10 @@ Netzausbau und Genehmigungsdauer sind dort der konkrete Fall für die Frage, wor
 
 Beitrag zur Frage nach dem trojanischen Pferd: Die Nachfrage nach SMR kommt heute vor allem von Rechenzentren und Industriestandorten, während der Reaktor im Netz gegen die Mittagssonne verliert. Dazu die 400-Stunden-Rechnung, die SMR als Reserve für die Dunkelflaute ausschließt.
 
+### → [[Zeitgeist/Bojan Pancevski — Die wahre Geschichte der Nord-Stream-Sprengung#Was die Sprengung wert war|Bojan Pancevski — Die wahre Geschichte der Nord-Stream-Sprengung]]
+
+Die geopolitische Seite der Gasfrage, die dieses Panorama kaum berührt: Der WSJ-Reporter Bojan Pancevski erwartet, Europa werde wieder russisches Gas kaufen, weil neue Gaskraftwerke Gas brauchen, „das ist mal geographisch so“. Die Rechnung zur Dunkelflaute ist die Gegenprobe, ob dieser Bedarf überhaupt entstehen muss.
+
 ---
 
 ## Weiterdenken

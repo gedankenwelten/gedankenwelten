@@ -368,6 +368,10 @@ Fünf Wochen früher, ebenfalls bei der Körber-Stiftung, steht Zettl-Schabaths 
 
 Leipzig ist der Fall einer politischen Zuschreibung ohne veröffentlichte Belege; die Journalisten bauen die Indizienkette selbst nach. Ihre Frage nach der Kette, die überzeugt, und der, die vor Gericht hält, ist genau die Lücke zwischen Zettl-Schabaths zweiter und dritter Stufe. Paris ging am 9. November den anderen Weg und nannte Indizien öffentlich: zwei Arten, wie eine Demokratie eine Attribution öffentlich macht.
 
+### → [[Zeitgeist/Bojan Pancevski — Die wahre Geschichte der Nord-Stream-Sprengung#Ein Blitzerfoto auf Rügen|Bojan Pancevski — Die wahre Geschichte der Nord-Stream-Sprengung]]
+
+Ein physischer Fall für die drei Stufen, der sie in ungewohnter Reihenfolge nimmt, so unsere Lesart. Die technische Spur bestand aus Mietverträgen, Radarfotos auf Rügen und einer Bildersuche, die rechtliche kam mit der Anklage gegen einen ukrainischen Offizier, und eine politische Zuschreibung aus Berlin blieb aus. Zettl-Schabaths „so what?“ wird dort unbequem: Was folgt, wenn der Täter aus einem Land kommt, das man unterstützt?
+
 ### → [[republica26 — Wie gelingt die Energiewende#Zuschauerfragen Demokratisierung, Europa, dezentral gegen zentral|re:publica 26 — Wie gelingt die Energiewende]]
 
 Die stärkste Gegenstimme zu Fischers Microgrids. Amprion-Chef Christoph Müller hält die industrielle Basis dezentral für nicht darstellbar und liest die Ukraine als Lehre im Verbundnetz, Fischer als Lehre in Inseln; die Gaskraftwerke hält Müller für Bedingung, Fischer für die falsche Richtung. Dazu Janina Mützes Umfrage: Drei Viertel sorgen sich vor Angriffen auf kritische Infrastruktur, während der Strom im Schnitt 15 Minuten im Jahr ausfällt.

@@ -252,7 +252,7 @@ Die Forschung ist vorsichtig. Klassische Abschreckung greife am Meeresgrund kaum
 
 Nord Stream fügt dem eine Lehre hinzu, die in keinem Aktionsplan steht. Der folgenreichste Anschlag am Grund der Ostsee galt zuerst als russisch und war nach dem Stand der Anklage eine Operation aus einem befreundeten Land. Eine Abschreckung, die vorher erklärt sein muss, braucht eine Zuschreibung, und gerade die kam hier erst nach Jahren.
 
-→ Weiter im Panorama: **[[Panorama/Wie umgehen mit Russland#Wie schützt man sich vor dem hybriden Krieg?|Wie schützt man sich vor dem hybriden Krieg?]]**, mit Nicole Zettl-Schabath, Hanna Notte und Marina Kormbaki.
+→ Weiter im Panorama: **[[Panorama/Wie umgehen mit Russland#Wie schützt man sich vor dem hybriden Krieg?|Wie schützt man sich vor dem hybriden Krieg?]]**, mit Kerstin Zettl-Schabath, Hanna Notte und Marina Kormbaki.
 
 ---
 
@@ -334,7 +334,41 @@ Nord Stream fügt dem eine Lehre hinzu, die in keinem Aktionsplan steht. Der fol
 
 ## Verbindungen
 
-VERBINDUNGEN_PLATZHALTER
+### → [[Zeitgeist/Presseclub — Drohnen, Sprengstoff, Sabotage#Das kommunikative Dilemma — und Nord Stream als Gegenprobe|Presseclub — Drohnen, Sprengstoff, Sabotage]]
+
+Im Presseclub streiten Jörg Diehl und Andrey Gurkov über genau diesen Fall. Diehl sieht keinerlei Zweifel an einem ukrainischen Kommando in einer militärischen Befehlsstruktur, Gurkov sieht Russland als Nutznießer und sagt: „Sie sagt Anklage, ich will ein Gerichtsurteil.“ Pancevski gibt beiden etwas und keinem alles: eine Täterschaft, die er für sicher hält, aber eine „Startup“-Gruppe statt einer glatten Befehlskette, und neben Gurkovs Nutznießer einen zweiten, Gesprächspartner in Berlin, denen es recht ist, nicht mehr entscheiden zu müssen. Wem eine Tat nützt, sagt in beiden Fällen nicht, wer sie begangen hat.
+
+### → [[Zeitgeist/Zettl-Schabath, Fischer, Strotmann — Angriffsziel Infrastruktur#Wer war es? Die drei Stufen der Attribution|Zettl-Schabath, Fischer, Strotmann — Angriffsziel Infrastruktur]]
+
+Die Politikwissenschaftlerin Kerstin Zettl-Schabath trennt drei Stufen der Zuschreibung: die technische, die politische durch eine Regierung und die rechtliche mit gerichtsfesten Beweisen. Nord Stream nimmt sie in ungewohnter Reihenfolge, so unsere Lesart. Die technische Spur waren Mietverträge, Radarfotos und eine Bildersuche, die rechtliche kam mit der Anklage, und eine politische Zuschreibung aus Berlin blieb aus. Ihr „so what?“, was folgt, wenn man den Täter benennt, stellt sich hier mit umgekehrtem Vorzeichen, denn er kommt aus einem Land, das man unterstützt.
+
+### → [[Zeitgeist/Innenausschuss — Reform des Nachrichtendienstrechts#Der BND draußen|Innenausschuss — Reform des Nachrichtendienstrechts]]
+
+In der Anhörung will Luca Manns einen BND, der im Ausland nicht nur sammelt, sondern entgegenwirkt, bis zur Sabotage von Tatmitteln. Franziska Görlitz warnt vor kleinen Operationen, die sich verselbständigen, bevor das Parlament davon erfährt. Pancevskis „Startup-Kultur“ ist, so unsere Lesart, der Ernstfall dieser Warnung in einem anderen Land: Einheiten, die Befehle befolgen und doch „ihre eigene Sache“ machen, privat finanziert. Nach seiner Recherche von 2024 griff dort selbst ein Stopp-Befehl des Präsidenten nicht; Saluschnyj bestreitet das.
+
+### → [[Zeitgeist/Torsten Heinrich — Was die Tagesschau verschweigt#Warum unterstützen? Nord Stream und die Büchse der Pandora|Torsten Heinrich — Was dir die Tagesschau verschweigt]]
+
+Der Historiker Torsten Heinrich trennt das Recht zum Krieg vom Recht im Krieg und hält fest, dass auch der Aggressor im Krieg legitim handeln kann. Dieselbe Trennung bindet den Verteidiger, und darüber wird in Hamburg verhandelt. Nord Stream nimmt Heinrich als Testfall: Selbst wenn die Ukraine es war, folge daraus nicht, die Unterstützung einzustellen. Pancevski macht aus Heinrichs „selbst wenn“ eine erzählte Täterschaft und lässt offen, was Heinrich offen lässt: was ein Unterstützer dann verlangen darf.
+
+### → [[Zeitgeist/Michael Thumann — Putins Plan fuer Europa#Wandel durch Handel|Michael Thumann — Was Putin von Europa will]]
+
+Die stärkste Gegenstimme zu Pancevskis versöhnlicher Bilanz, nach der Merkel und ihre Kritiker beide recht behielten. Der Moskau-Korrespondent Michael Thumann hält Wandel durch Handel nur gegenüber der saturierten Sowjetunion für tragfähig, nicht gegenüber einem Putin, der zurückhaben will. Die Nachbesprechung dort zieht Forschung nach, wonach enge Verflechtung mit einer Macht, die den Zustand umstürzen will, die eigene Abwehr schwächt. Nach dieser Lesart hat die Röhre Deutschland eher geschwächt als Russland gewandelt.
+
+### → [[Zeitgeist/Patrick Kaczmarczyk — Droht die naechste Gaspreiskrise#Von Moskau nach Washington|Patrick Kaczmarczyk — Droht die nächste Gaspreiskrise?]]
+
+Pancevski glaubt, Europa werde irgendwann wieder russisches Gas kaufen, „das ist mal geographisch so“. Der Ökonom Patrick Kaczmarczyk setzt dagegen, das Problem sei die Abhängigkeit selbst und nicht der Lieferant; beim Flüssiggas habe Deutschland sie nur von Moskau nach Washington verlegt, unabhängig machten erst Erneuerbare und Netze. Für Pancevskis Satz, Energie sei vor allem wegen der Kriege teuer, nicht wegen der Sprengung, liefert er die Mechanik: das Gas, das am Golf festsitzt, und Speicher, die im Herbst halb leer waren.
+
+### → [[Zeitgeist/Wolodymyr Selenskyj — Ein Praesident im Krieg#Butscha|Wolodymyr Selenskyj — Ein Präsident im Krieg]]
+
+Nach Butscha, sagt Selenskyj, könne man nicht einfach alles vergeben und wieder Gas oder Diesel kaufen und verkaufen. Das ist, so unsere Lesart, der Gedanke, den Pancevski den Saboteuren zuschreibt: Eine intakte Röhre hätte Deutsche und Russen wieder zusammengebracht. Wie nah der Präsident dem Plan war, ist strittig. Pancevski schrieb 2024, er habe ihn gebilligt und vergeblich zu stoppen versucht; Selenskyj bestreitet jede Beteiligung der Ukraine.
+
+### → [[Zeitgeist/Uwe Krueger — Netzwerke der Meinungsmacht#Beweist Nähe Einfluss?|Uwe Krüger — Netzwerke der Meinungsmacht]]
+
+Der Medienforscher Uwe Krüger untersucht Journalisten, die den Eliten nahe sind, über die sie schreiben. Die Nachbesprechung dort findet Belege, dass persönlicher Kontakt mit freundlicherer Berichterstattung einhergeht, ohne dass die Richtung geklärt wäre. Pancevskis Nähe gilt den Tätern und ihren Vorgesetzten statt den Mächtigen, die Frage bleibt dieselbe: Wie viel von der Geschichte ist die Fassung der Quelle? Eines erfüllt er, was die Nachbesprechung dort verlangt: Er legt die Nähe offen, mit dem Satz, er habe die Menschen gekannt, die es getan haben.
+
+### → [[Panorama/Energie#Die Dunkelflaute schließen — die 104,6-Gigawatt-Rechnung|Energie]]
+
+Pancevskis Prognose ruht auf einer Annahme über den Bedarf: Deutschland plane neue Gaskraftwerke, das Gas müsse von irgendwo kommen. Das Panorama hält die Rechnung eines Gutachters dagegen, nach der sich die Dunkelflaute nach dem Kohleausstieg ohne neue Gaskraftwerke schließen ließe, mit umgerüsteten Anlagen und grünem Wasserstoff. Die Schwachstellen dieser Rechnung nennt es selbst. Trägt sie auch nur zum Teil, ist die Geographie weniger Schicksal, als Pancevski meint.
 
 ---
 

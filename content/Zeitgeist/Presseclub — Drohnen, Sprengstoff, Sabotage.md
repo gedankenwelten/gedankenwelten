@@ -358,6 +358,10 @@ Auf einem Berliner Podium nennt die BSW-Politikerin Claudia Wittig den Leipziger
 
 Was Deutschland in der Hand hat, beantwortet die Bundesregierung mit einem neuen BND-Gesetz. In der Anhörung begründet Luca Manns es mit den Wegwerfagenten, die für 800 Euro handeln, während die Auftraggeber außer Reichweite sitzen. Franziska Görlitz warnt vor kleinen Operationen, die sich verselbständigen, bevor das Parlament davon erfährt.
 
+### → [[Zeitgeist/Bojan Pancevski — Die wahre Geschichte der Nord-Stream-Sprengung#Was die Sprengung wert war|Bojan Pancevski — Die wahre Geschichte der Nord-Stream-Sprengung]]
+
+Die Gegenprobe dieser Sendung, ausführlich erzählt: Der WSJ-Reporter Bojan Pancevski rekonstruiert die Operation aus großer Nähe zu den Tätern. Diehls „militärische Befehlsstruktur“ heißt bei ihm „Startup-Kultur“, Einheiten, die Befehle befolgen und doch ihre eigene Sache machen; das Hamburger Gericht sah nach der bisherigen Beweisaufnahme eine staatliche Billigung gestützt. Neben Gurkovs Nutznießer Russland stellt Pancevski einen zweiten: Gesprächspartner aus den Regierungen Scholz und Merz, denen es recht sei, über die Pipeline nicht mehr entscheiden zu müssen.
+
 ---
 
 ## Weiterdenken
