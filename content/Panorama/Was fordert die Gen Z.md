@@ -609,6 +609,10 @@ Die Altersgrenze aus der Grundrechte-Tabelle, dort mit der Forschung und den Sti
 ### → [[Panorama/Was mit 17 geschah|Was mit 17 geschah]]
 Weggabelungen aus der Jugend. Wer mit 17 auf die Straße geht, steht an einer.
 
+### → [[GoodNews/Good News - Gute Nachrichten November 2026 Teil 2|Good News — Gute Nachrichten November 2026 Teil 2]]
+
+Dasselbe Klimaschutzprogramm stellte Umweltminister Schneider am 23.09.2026 bei den Vereinten Nationen als deutschen Fahrplan aus den fossilen Energien vor; das Ministerium bestätigt, dass der Plan bereits beschlossene Maßnahmen bündelt.
+
 ---
 
 ## Weiterdenken

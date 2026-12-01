@@ -22,6 +22,30 @@ Die Gedankenwelten (luc)
 
 *Alles fließt — auch eine Gedankenwelt. Hier sammelt sich, was zuletzt entstanden ist.*
 
+### Zeitgeist
+
+> **01.12.** — [[Zeitgeist/Konstantin Flemig — Verschleppte Kinder der Ukraine|Verschleppte Kinder der Ukraine: Was die Yale-Zählung zeigt]]
+>
+> Bis zu 38.601 Kinder aus der Ukraine hat Russland seit 2022 weggebracht, die meisten in Lager, manche in fremde Familien. Konstantin Flemig liest den Yale-Bericht und trennt Befund und Urteil.
+
+> **01.12.** — [[Zeitgeist/Bojan Pancevski — Die wahre Geschichte der Nord-Stream-Sprengung|Bojan Pancevski — Die wahre Geschichte der Nord-Stream-Sprengung]]
+>
+> Eine Segeljacht, vier Taucher, 250.000 Dollar: Bojan Pancevski erzählt, wie ukrainische Offiziere Nord Stream sprengten und ein Blitzerfoto auf Rügen half, sie zu finden. Offen bleibt, wem die Tat diente.
+
+> **01.12.** — [[Zeitgeist/Andrew Fraser — Dhakas giftiger Alltag|Andrew Fraser — Dhakas giftiger Alltag]]
+>
+> In Dhaka macht krank, was man zum Leben braucht: das Wasser, das Essen, die Luft. Eine Reportage folgt dem Gift vom Fluss bis in die Lunge, und die Ziegel, aus denen die Stadt wächst, gehören dazu.
+
+> **30.11.** — [[Zeitgeist/Y-Kollektiv — Wie AIDS die 80er veraenderte|Y-Kollektiv — Wie AIDS die 80er veränderte]]
+>
+> Ein Neffe sucht den Onkel, den AIDS ihm nahm, und findet eine Stadt, die zwischen Zwangstest und Aufklärung wählen musste. Eine Reportage über München, die Angst und das, was von ihr blieb.
+
+> **29.11.** — [[Zeitgeist/Karim El-Gawhary — Subjekte ihrer eigenen Geschichte|Karim El-Gawhary — Subjekte ihrer eigenen Geschichte]]
+>
+> 35 Jahre aus Kairo, 22 davon für den ORF: Karim El-Gawhary über Menschen mit Namen statt Massen, über Redaktionen, in denen die Mitte Angst hat, und über das eine Wort, das die Struktur benennt.
+
+> → *12 weitere in* [[Zeitgeist]]
+
 ### Denker
 
 > **01.12.** — [[Denker/Catrin Misselhorn — Grundfragen der Maschinenethik|Catrin Misselhorn — Grundfragen der Maschinenethik]]
@@ -42,6 +66,10 @@ Die Gedankenwelten (luc)
 >
 > Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben.
 
+> **01.12.** — [[Panorama/Was kann das Voelkerrecht|Was kann das Völkerrecht?]]
+>
+> Klare Normen, kaum Vollstreckung, ein Gericht, das seine eigenen Richter nicht schützen kann. Vier offene Fragen: Schreckt das Völkerrecht ab, ist es Siegerjustiz, wer setzt es durch, und wann ist es Völkermord?
+
 > **28.11.** — [[Panorama/Wie werden gewoehnliche Menschen zu Taetern|Wie werden gewöhnliche Menschen zu Tätern?]]
 >
 > Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
@@ -53,10 +81,6 @@ Die Gedankenwelten (luc)
 > **26.11.** — [[Panorama/Wie viel Reichtum vertraegt eine Demokratie|Wie viel Reichtum verträgt eine Demokratie?]]
 >
 > Was bewirkt eine Vermögensteuer, was darf man erben, braucht Reichtum eine Grenze, wem gehört was, wem gehören die Emissionen, und ist Neid ein Argument? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
-
-> **26.11.** — [[Panorama/Forschung|Forschung]]
->
-> Wofür ist das Labor verantwortlich, wer bezahlt es, wie weit darf man ihm glauben, und was ändert die Maschine daran? Fünf offene Fragen an die Forschung und die Stimmen, die sich an ihnen reiben.
 
 > → *16 weitere in* [[Panorama]]
 
@@ -84,29 +108,11 @@ Die Gedankenwelten (luc)
 
 > → *3 weitere in* [[Spuren]]
 
-### Zeitgeist
+### GoodNews
 
-> **30.11.** — [[Zeitgeist/Y-Kollektiv — Wie AIDS die 80er veraenderte|Y-Kollektiv — Wie AIDS die 80er veränderte]]
+> **01.12.** — [[GoodNews/Good News - Gute Nachrichten November 2026 Teil 2|Good News — Gute Nachrichten November 2026 Teil 2]]
 >
-> Ein Neffe sucht den Onkel, den AIDS ihm nahm, und findet eine Stadt, die zwischen Zwangstest und Aufklärung wählen musste. Eine Reportage über München, die Angst und das, was von ihr blieb.
-
-> **29.11.** — [[Zeitgeist/Karim El-Gawhary — Subjekte ihrer eigenen Geschichte|Karim El-Gawhary — Subjekte ihrer eigenen Geschichte]]
->
-> 35 Jahre aus Kairo, 22 davon für den ORF: Karim El-Gawhary über Menschen mit Namen statt Massen, über Redaktionen, in denen die Mitte Angst hat, und über das eine Wort, das die Struktur benennt.
-
-> **28.11.** — [[Zeitgeist/Franziska Davies — Der Holodomor|Franziska Davies — Der Holodomor]]
->
-> Der Hunger von 1932/33 war nicht gegen die Ukraine geplant, aber er wurde gegen sie benutzt. Die Historikerin Franziska Davies erzählt, wie Stalin einer Nation das Rückgrat brechen wollte und warum so lange kaum jemand davon sprach.
-
-> **28.11.** — [[Zeitgeist/Clara Mattei — Geschichte der Austeritaetspolitik|Clara Mattei — Geschichte der Austeritätspolitik]]
->
-> Für Clara Mattei funktioniert Austerität genau so, wie sie gedacht war: Nach 1918 gegen Fabrikräte und Streiks erfunden, hält sie Arbeitende diszipliniert und die Ordnung stabil.
-
-> **28.11.** — [[Zeitgeist/Franziska Davies — Die Ukraine als Nation|Franziska Davies — Die Ukraine als Nation]]
->
-> Eine Sprache, die es angeblich nicht gab, wurde trotzdem verboten. Die Historikerin Franziska Davies erzählt, wie die Ukraine zwischen zwei Imperien zur Nation wurde, und warum ihre Geschichte ohne die jüdische nicht zu verstehen ist.
-
-> → *9 weitere in* [[Zeitgeist]]
+> Zehn gute Meldungen, einige davon Urkunden für längst Erreichtes. Was offen bleibt, steht in den Quellen des Kanals selbst: Restminen, ein verfehltes Klimaziel, Savanne unter dem Pflug.
 
 ### Geistesblitz
 
@@ -121,12 +127,6 @@ Die Gedankenwelten (luc)
 > **23.11.** — [[Geistesblitz/ARTE — Unsere Zellen 1, Henrietta Lacks und das Feuer des Lebens|ARTE — Unsere Zellen 1: Henrietta Lacks und das Feuer des Lebens]]
 >
 > Die Zellen einer Frau, die 1951 starb, teilen sich bis heute in Laboren der ganzen Welt. Gefragt hat sie niemand. Eine Reise in die Zelle, die bei dieser Schuld beginnt.
-
-### GoodNews
-
-> **25.11.** — [[GoodNews/Good News - Wenn du glaubst die Welt geht unter|Good News — Wenn du glaubst, die Welt geht unter]]
->
-> Ein Kanal für gute Nachrichten fragt, warum sich alles wie Untergang anfühlt. Die Antwort liegt im eigenen Kopf, im Geschäft der Nachrichten und in der Menge, die uns täglich erreicht.
 
 ### Kultur
 

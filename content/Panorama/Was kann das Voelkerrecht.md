@@ -2,8 +2,8 @@
 title: "Was kann das Völkerrecht?"
 date: 2026-10-05
 erstellt: 2026-10-05
-aktualisiert: 2026-11-24
-description: "Klare Normen, kaum Vollstreckung, ein Gericht, das seine eigenen Richter nicht schützen kann. Drei offene Fragen: Schreckt das Völkerrecht ab, ist es Siegerjustiz, und wer setzt es durch?"
+aktualisiert: 2026-12-01
+description: "Klare Normen, kaum Vollstreckung, ein Gericht, das seine eigenen Richter nicht schützen kann. Vier offene Fragen: Schreckt das Völkerrecht ab, ist es Siegerjustiz, wer setzt es durch, und wann ist es Völkermord?"
 raetsel: "Der Platz ist leer. Die Waage steht. Nur die Schatten bewegen sich."
 panorama-art: wachsend
 tags:
@@ -30,7 +30,7 @@ tags:
 </details>
 
 > [!abstract] Worum es geht
-> Klare Normen, kaum Vollstreckung, ein Gericht, das seine eigenen Richter nicht vor Sanktionen schützen kann. Seit Russland die Ukraine überfiel, die USA und Israel den Iran bombardieren und in Den Haag über Gaza verhandelt wird, heißt es oft, das Völkerrecht sei am Ende. Die einen halten es für ein Werkzeug der Starken, die anderen für das Einzige, was zwischen uns und dem Recht des Stärkeren steht. Dieses Panorama stellt drei Fragen, an denen sich die Stimmen der Gedankenwelten reiben: ob das Völkerrecht überhaupt etwas bewirkt, ob es nur die Verlierer trifft, und wer es durchsetzen soll, wenn die Mächtigsten es nicht wollen. Zu jeder Frage der Stand der Forschung, wo es einen gibt.
+> Klare Normen, kaum Vollstreckung, ein Gericht, das seine eigenen Richter nicht vor Sanktionen schützen kann. Seit Russland die Ukraine überfiel, die USA und Israel den Iran bombardieren und in Den Haag über Gaza verhandelt wird, heißt es oft, das Völkerrecht sei am Ende. Die einen halten es für ein Werkzeug der Starken, die anderen für das Einzige, was zwischen uns und dem Recht des Stärkeren steht. Dieses Panorama stellt vier Fragen, an denen sich die Stimmen der Gedankenwelten reiben: ob das Völkerrecht überhaupt etwas bewirkt, ob es nur die Verlierer trifft, wer es durchsetzen soll, wenn die Mächtigsten es nicht wollen, und wann ein Verbrechen Völkermord heißen darf. Zu jeder Frage der Stand der Forschung, wo es einen gibt.
 
 > [!info] Ein wachsendes Panorama
 > Die meisten Panoramen sind Momentaufnahmen. Dieses wächst: Wenn eine Note in ihrer *Nachbesprechung* eine dieser Fragen vertieft, kommt ihre Stimme hierher, und was sie an Forschung mitbringt, auch. Die erste war [[Christoph Safferling — Nuernberg und die Ohnmacht des Voelkerrechts|Christoph Safferling bei Jung & Naiv]] im Oktober 2026. Unten steht, welche Notes seither dazukamen.
@@ -139,6 +139,38 @@ Im Cyberraum fehlt sogar die Schwelle, an der Durchsetzung ansetzen könnte. Das
 
 ---
 
+## Wann ist es Völkermord?
+
+Völkermord ist das einzige Verbrechen, das über die Tat hinaus eine besondere Absicht verlangt: die Absicht, eine nationale, ethnische, rassische oder religiöse Gruppe „als solche ganz oder teilweise zu zerstören“ (Konvention von 1948, Art. II). Wo kein Plan ausgesprochen vorliegt, muss diese Absicht nach der Rechtsprechung des Internationalen Gerichtshofs der einzig vernünftige Schluss aus den Belegen sein, und „zerstören“ heißt physisch oder biologisch, nicht kulturell. An diesem Maßstab scheiterten die meisten Klagen: 2007 galt allein Srebrenica als Völkermord, Serbien hatte ihn nur nicht verhindert; 2015 wies der Gerichtshof die Klagen Kroatiens und Serbiens gegeneinander ab. Am 19. November 2026 nahm er die Hürde zum ersten Mal und sprach Myanmar des Völkermords an den Rohingya schuldig, mit neun zu sechs Stimmen ([UN News](https://news.un.org/en/story/2026/11/1168836)). Die Mehrheit sagt, sie bleibe beim alten Maßstab; die sechs Abweichenden halten ihr vor, ihn „substantially“ zu senken, während sie vorgebe, ihm treu zu bleiben ([gemeinsames Sondervotum, Abs. 96](https://www.courthousenews.com/wp-content/uploads/2026/11/the-gambia-v-myanmar-icj-6-judges-dissent-opinion.pdf)). Ob das Recht damit fester oder offener geworden ist, ist strittig ([Cohen & Shany, Just Security](https://www.justsecurity.org/165595/gambia-myanmar-unsettling-law-of-genocide/)).
+
+Die alte Streitlinie verläuft zwischen Kultur und Körper. Raphael Lemkin, der das Wort erfand, sah den Kern des Völkermords auch in der Zerstörung einer Kultur; die Konvention schloss das 1948 aus ([Bilsky & Klagsbrun 2018](https://doi.org/10.1093/ejil/chy025), Fachaufsatz). Übrig blieb allein die gewaltsame Überführung von Kindern in eine andere Gruppe (Art. II e), eine Vorschrift, die Gerichte kaum je angewandt haben ([Moodrick-Even Khen 2024](https://doi.org/10.1163/15718182-32010004), Fachaufsatz). Das Myanmar-Urteil hat sie aus dem Schlaf geholt: Kinder seien die „biologische Zukunft“ einer Gruppe, ihr Wegnehmen zerstreue sie und treffe ihre Fähigkeit, sich zu erneuern (Abs. 290). Das Sondervotum hält dagegen, eine Gruppe am Bewahren ihrer Sprache und Kultur zu hindern, sei keine physische oder biologische Zerstörung (Abs. 7). Auf genau dieser Linie liegen die Kinder, die Russland aus der Ukraine weggebracht hat. Die Forschung ist geteilt: Yulia Ioffe hält einen Völkermord dort für stark nahegelegt und vor Gericht für schwer beweisbar ([Ioffe 2023](https://doi.org/10.1080/14623528.2023.2228085), Forumsbeitrag), Skeptiker wie William Schabas sahen 2022 keine erkennbare besondere Absicht, wie Martin Shaw berichtet, der selbst von Völkermord spricht ([Shaw 2023](https://doi.org/10.1080/14623528.2023.2185372), Aufsatz). Ein Gericht, das darüber urteilen könnte, gibt es noch nicht: Die Haftbefehle des Strafgerichtshofs lauten auf Kriegsverbrechen, und das Verfahren der Ukraine gegen Russland vor dem Gerichtshof dreht sich seit 2024 um den russischen Vorwurf gegen die Ukraine ([[Konstantin Flemig — Verschleppte Kinder der Ukraine#Die Hürde der Absicht|Nachbesprechung]]).
+
+Neben dem Recht steht das Wort. Es wird benutzt, bevor ein Gericht urteilt, als Warnung, als Druck, als Anklage, und es wird missbraucht: Russland begründete seinen Angriff 2022 mit einem angeblichen Völkermord im Donbass. Den Streit über das Wort im Gaza-Krieg haben die Zeugen eines anderen Panoramas nebeneinander, [[Panorama/Sieben Zeugen, kein Konsens#Das Wort|Sieben Zeugen, kein Konsens]].
+
+**Die Stimmen**
+
+- **[[Konstantin Flemig — Verschleppte Kinder der Ukraine#Bewertung ist nicht Urteil|Konstantin Flemig]]:** Die Verschleppung der Kinder gehöre laut Definition zum Völkermord; ob es einer ist, entscheide die Absicht, und die Resolution des Europarats sei eine politische Bewertung, kein Urteil.
+- **[[Franziska Davies — Der Holodomor#Und heute|Franziska Davies]]:** Beim Holodomor sagt die Historikerin „genozidal“, weil die Absicht nur indirekt nachweisbar sei; Putins Politik nennt sie genozidal wegen der verschleppten Kinder und der offen erklärten Absicht. Gerichtlich festgestellt ist das nicht.
+- **[[Ronen Steinke — Meinungsfreiheit Voelkermord und Verfassungsschutz#Völkermord der Streit mit Tilo Jung|Ronen Steinke]]:** Mit Kai Ambos hält der Jurist die Hürde für „verdammt hoch“; das Wort früh zu rufen, sei „das aktivistische Argument“, gut gemeint, aber keine Aufklärung.
+- **[[Christoph Safferling — Nuernberg und die Ohnmacht des Voelkerrechts#Gaza, die Verhinderungspflicht und Deutschland|Christoph Safferling]]:** Dass Israel als Staat Völkermord betreibe, kann er schwer glauben; Vernichtungsabsicht einzelner Soldaten oder Generäle hält er für sicher und verlegt die Frage auf die Pflicht zur Verhinderung.
+- **[[Ami Ayalon — Wir haben den Krieg gewonnen#Das Wort, das er nicht sagt|Ami Ayalon]]:** „Genozid ist ein Rechtsbegriff“; Gaza nennt der frühere Geheimdienstchef ein Kriegsverbrechen, keinen Genozid.
+- **[[Sari Nusseibeh — Die Geduld des Philosophen#„Vergesst die Rechtsbegriffe"|Sari Nusseibeh]]:** Der Philosoph weist die juristische Frage zurück, das Etikett sei ihm gleich; zählen sollen die Tatsachen und der Plan, Gaza zu leeren.
+- **[[Helen Keller — Voelkerrecht zahnloser Tiger#Trump, Iran und die Grenze zum Genozid|Helen Keller]]:** Trumps „Eine ganze Zivilisation wird heute sterben“ sei völkerrechtlich die Ankündigung eines Genozids; ob Rhetorik ohne Handlungsabsicht dafür reicht, ist umstritten.
+
+<details><summary>Weitere Stimmen (4)</summary>
+
+- **[[Karim El-Gawhary — Subjekte ihrer eigenen Geschichte#Das Wort Besatzung|Karim El-Gawhary]]:** Statt über das Wort Völkermord will der Korrespondent über Besatzung reden, weil es dort um die Struktur gehe.
+- **[[Torsten Heinrich — Die NATO-Luege und wie aus Funken Rechtfertigung wird#Der Völkermord, der keiner war|Torsten Heinrich]]:** Der russische Vorwurf eines Völkermords im Donbass hält den UN-Zahlen nicht stand, rund 70 Prozent der Toten waren Soldaten.
+- **[[Jung und Naiv — 1 Jahr Kanzler Merz#Der Gaza-Streit Wo Diskussionen zerfallen|Albrecht von Lucke]]:** Als Deutscher dürfe man das Wort nicht leichtfertig gebrauchen, solange der Gerichtshof nicht geurteilt hat; Gastgeber Tilo Jung hält dagegen und nennt es Völkermord.
+- **[[Konstantin Flemig — Sudan Massaker el Fashir und die VAE#Das Versagen der Weltgemeinschaft|Konstantin Flemig]]:** Beim Sudan spricht er ohne Vorbehalt von Völkermord; die USA stuften die RSF 2025 so ein. Den Abstand zu seiner Vorsicht bei der Ukraine ziehen wir, er selbst nicht.
+
+</details>
+
+> [!question] Die Reibung
+> Steinke, Ayalon und Safferling halten das Wort für einen Rechtsbegriff, der ein Gericht braucht; Davies und Keller urteilen vorher, weil die Absicht ausgesprochen werde; Nusseibeh will vom Wort nichts mehr wissen, weil es den Streit von den Toten auf die Begriffe lenkt. Und das Gericht selbst ist sich nicht einig, wo seine Schwelle liegt. *Wenn ein Urteil sieben Jahre dauert und neun zu sechs ausgeht: Wem gehört das Wort in der Zwischenzeit, und was verliert es, wenn man es zu früh benutzt, oder zu spät?*
+
+---
+
 ## Nachbesprechungen, die hierher führen
 
 | Datum | Note | vertieft |
@@ -148,6 +180,7 @@ Im Cyberraum fehlt sogar die Schwelle, an der Durchsetzung ansetzen könnte. Das
 | 10.11.2026 | [[Zettl-Schabath, Fischer, Strotmann — Angriffsziel Infrastruktur#Nachbesprechung\|Zettl-Schabath, Fischer, Strotmann — Angriffsziel Infrastruktur]] | Wer setzt es durch? Wo Sabotage im Cyberraum zum Angriff wird: GGE 2013/2015, Frankreich vs. Großbritannien zur Souveränität, NATO kumulativ, Tallinn ohne Bindung (Efrony & Shany 2018); Kühltruhen-Sabotage als Testfall, Antwort mit Strafrecht und Sanktionen |
 | 17.11.2026 | [[Ralf K. Wuestenberg — Versoehnung und Amnestie#Was wurde aus dem Tausch Wahrheit gegen Straffreiheit?\|Wüstenberg — Wahrheit gegen Straffreiheit]] | Schreckt es ab: Amnestien seit Barrios Altos (2001) und El Mozote (2012), Kolumbiens JEP als abgestufter Tausch (La Popa 2025), Ansorg & Kurtenbach 2023. Tagesnote Buß- und Bettag |
 | 24.11.2026 | [[Wolodymyr Selenskyj — Ein Praesident im Krieg#Frieden vor Gerechtigkeit?\|Wolodymyr Selenskyj — Ein Präsident im Krieg]] | Schreckt es ab: Frieden vor Gerechtigkeit? Loyle & Appel 2017, Lie u. a. 2007, Uganda und Dayton, Stand des Sondertribunals und der Butscha-Verfahren |
+| 01.12.2026 | [[Konstantin Flemig — Verschleppte Kinder der Ukraine#Die Hürde der Absicht\|Konstantin Flemig — Verschleppte Kinder der Ukraine]] | Neue Frage *Wann ist es Völkermord?*: Bosnien 2007, Kroatien 2015, Myanmar 19.11.2026 (9:6, Sondervotum), Art. II e als Rest des kulturellen Völkermords (Bilsky & Klagsbrun 2018, Moodrick-Even Khen 2024), Ukraine (Ioffe 2023, Azarov u. a. 2023, Shaw 2023) |
 
 ---
 

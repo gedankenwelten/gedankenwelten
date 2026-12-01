@@ -80,6 +80,7 @@ Sein Buch *Freiheit unter Feuer* erscheint beim Heyne Verlag — ein Bericht üb
 - [[Zeitgeist/Konstantin Flemig — Ukraine Gebietsgewinne 2026]] — Frontanalyse Ukraine, Drohnenkrieg, russische Verluste
 - [[Zeitgeist/Konstantin Flemig — Sudan Massaker el Fashir und die VAE]] — Sudan-Krieg, VAE-Rolle, vergessene Krisenregion
 - [[Zeitgeist/Konstantin Flemig — Sudan Chlorbomben im vergessenen Krieg]] — Chlorbomben der sudanesischen Armee (2024), Herkunft des Chlors offen, Erosion des Chemiewaffenverbots in einem vergessenen Krieg
+- [[Zeitgeist/Konstantin Flemig — Verschleppte Kinder der Ukraine]] — Yale-Bericht über bis zu 38.601 nach Russland gebrachte Kinder, das Wort „Evakuierung“, die Hürde der Absicht beim Völkermord
 - [[Zeitgeist/Konstantin Flemig — US-Seeblockade gegen Iran]] — Geopolitik Straße von Hormuz, US-Militärpräsenz
 - [[Zeitgeist/Konstantin Flemig — Deutschland als Ruestungs-Grossmacht]] — Rheinmetall, Zeitenwende als Industriemotor, Munitionsproduktion
 - [[Zeitgeist/Konstantin Flemig — Was Moskau verschweigt: Nazis und Sowjets verbündet]] — Rapallo 1922, Hitler-Stalin-Pakt 1939, Basis Nord, Gestapo-NKWD, Katin — Geschichtsfälschung als Putin-Staatspropaganda

@@ -285,6 +285,10 @@ Teil 3 der Reihe. Der Satz aus dem Off, Artenvielfalt entstehe durch Mosaiklands
 ### → [[Zeitgeist/WDR — Schmutzige Schokolade|WDR — Schmutzige Schokolade]]
 Glyphosat auf den Kakaofeldern der Elfenbeinküste, wo der Film es im Flusswasser messen lässt.
 
+### → [[GoodNews/Good News - Gute Nachrichten November 2026 Teil 2|Good News — Gute Nachrichten November 2026 Teil 2]]
+
+Wie Südkorea fast alle Speisereste verwertet und warum die Tonne mit Waage nur misst, was schon weggeworfen ist; auch dort hilft die Trennung von Verlust und Verschwendung, die Leppins Zahl braucht.
+
 ---
 
 ## Weiterdenken
