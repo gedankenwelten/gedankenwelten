@@ -492,6 +492,10 @@ Hier spricht der Präsident des Landes, für dessen Gerichte Memorial dokumentie
 Das Nicht-wissen-Wollen aus der Nähe: Eine Telefonistin an der Leitung des Propagandaministers hört nach einem ertappten Versuch nicht mehr hin, „wozu? Ob du das weißt?“
 
 
+### → [[Konstantin Flemig — Verschleppte Kinder der Ukraine#Haftbefehl, Rückholung und ein Labor ohne Geld|Konstantin Flemig — Verschleppte Kinder der Ukraine]]
+
+Das Yale-Lab zählt die verschleppten Kinder für ein Verfahren, für das es bisher kein zuständiges Gericht gibt, und hängt an privaten Spenden. Es ist dieselbe Arbeit wie die Memorials, mit derselben offenen Frage, ob sie einmal jemand verhandelt.
+
 ---
 
 ## Weiterdenken

@@ -276,6 +276,10 @@ Dieselbe Wendung von Verlust in öffentliche Arbeit statt in Rache, mit einem en
 
 Johnson misst, wie Desinteresse hergestellt wird — zwei Jahre Sonntags-Talkshows ohne eine einzige palästinensische Stimme. Alomar benennt dieselbe Maschine von der anderen Seite: Ihre größte Angst war nicht der IS, sondern dass die Menschen kein Interesse zeigen. Sie hat sich eine Schulaula genommen, ohne auf ein Mikrofon zu warten.
 
+### → [[Konstantin Flemig — Verschleppte Kinder der Ukraine#Bewertung ist nicht Urteil|Konstantin Flemig — Bewertung ist nicht Urteil]]
+
+Umerziehung und militärische Ausbildung belegt der Yale-Bericht auch für einen Teil der Kinder, die Russland aus der Ukraine weggebracht hat. Dort aber spricht der Täter von Rettung, und ob es Völkermord ist, hängt an einer Absicht, die erst ein Gericht feststellen müsste. Die Gegenüberstellung ist unsere.
+
 ---
 
 ## Weiterdenken

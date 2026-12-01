@@ -28,6 +28,10 @@ Die Gedankenwelten (luc)
 >
 > Bis zu 38.601 Kinder aus der Ukraine hat Russland seit 2022 weggebracht, die meisten in Lager, manche in fremde Familien. Konstantin Flemig liest den Yale-Bericht und trennt Befund und Urteil.
 
+> **01.12.** — [[Zeitgeist/auslandsjournal — Lassen wir Putin gewinnen|Lassen wir Putin gewinnen? — Ein Streit über Stärke]]
+>
+> Ein Moderator, der zweimal den Anwalt der Gegenseite spielt, und zwei, die ihm widersprechen: Drei ZDF-Korrespondenten streiten, ob Europa aus Stärke verhandeln kann, solange es seine Stärke vor allem verkündet.
+
 > **01.12.** — [[Zeitgeist/Bojan Pancevski — Die wahre Geschichte der Nord-Stream-Sprengung|Bojan Pancevski — Die wahre Geschichte der Nord-Stream-Sprengung]]
 >
 > Eine Segeljacht, vier Taucher, 250.000 Dollar: Bojan Pancevski erzählt, wie ukrainische Offiziere Nord Stream sprengten und ein Blitzerfoto auf Rügen half, sie zu finden. Offen bleibt, wem die Tat diente.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Ein Neffe sucht den Onkel, den AIDS ihm nahm, und findet eine Stadt, die zwischen Zwangstest und Aufklärung wählen musste. Eine Reportage über München, die Angst und das, was von ihr blieb.
 
-> **29.11.** — [[Zeitgeist/Karim El-Gawhary — Subjekte ihrer eigenen Geschichte|Karim El-Gawhary — Subjekte ihrer eigenen Geschichte]]
->
-> 35 Jahre aus Kairo, 22 davon für den ORF: Karim El-Gawhary über Menschen mit Namen statt Massen, über Redaktionen, in denen die Mitte Angst hat, und über das eine Wort, das die Struktur benennt.
-
-> → *12 weitere in* [[Zeitgeist]]
+> → *13 weitere in* [[Zeitgeist]]
 
 ### Denker
 

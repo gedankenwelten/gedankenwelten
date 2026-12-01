@@ -297,6 +297,10 @@ Der Gewalthistoriker Baberowski erklärt Massenmord aus der Dynamik der Tat, „
 
 Der Holodomor zeigt die Frage von beiden Enden: ein Staat, der ihn zum Nicht-Ereignis erklärte und eine Tagebuchschreiberin ins Lager schickte, und ein Staat, der ihn per Dekret und Museum ins Zentrum der Erinnerung holte. Dazwischen steht Charkiw, wo die Stadt das Denkmal an eine Autobahnausfahrt stellte.
 
+### → [[Konstantin Flemig — Verschleppte Kinder der Ukraine#Bewertung ist nicht Urteil|Konstantin Flemig — Bewertung ist nicht Urteil]]
+
+Was Davies als eines ihrer zwei Merkmale nennt, die Verschleppung von Kindern, zählt der Yale-Bericht von 2026: bis zu 38.601 Kinder, die meisten für Wochen in Lagern, Umerziehung belegt für 162 von 372 Gruppen. Flemig überlässt die Frage der Absicht ausdrücklich einem Gericht und schließt vorsichtiger als Davies hier.
+
 ---
 
 ## Weiterdenken

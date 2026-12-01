@@ -252,3 +252,7 @@ Die deutsche Gegenprobe: Der Historiker Stefan Creuzberger zeigt, wie spät und 
 ### → [[Franziska Davies — Die Ukraine als Nation#1939, 1941, Babyn Jar|Franziska Davies — Die Ukraine als Nation]]
 
 Was der Pakt vor Ort bedeutete: ab 1939 Sowjetisierung und Terror in der heutigen Westukraine, 1941 die Pogrome nach den NKWD-Morden, und die Grenze, dass es unter sowjetischer Besatzung keinen Genozid an den Juden gab.
+
+### → [[Konstantin Flemig — Verschleppte Kinder der Ukraine#Was mit den Kindern geschieht|Konstantin Flemig — Was mit den Kindern geschieht]]
+
+Später zählt Flemig, wohin diese Erziehung auch führt: Laut Yale-Bericht wurden mindestens 38 Gruppen mit bis zu 3.285 Kindern aus der Ukraine militärisch ausgebildet. Was sie inhaltlich lernen, sagt der Bericht nicht.

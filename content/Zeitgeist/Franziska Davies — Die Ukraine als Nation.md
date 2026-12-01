@@ -227,6 +227,10 @@ Das Panorama fragt, ob Kollaborateur und Partisan in denselben Kranz gehören, u
 
 Scherbakowa beschreibt, wie Putins Geschichtspolitik mit einer „russischen Welt“ jenseits der Grenzen dem Nachbarn das Recht auf Unabhängigkeit abspricht. Davies erklärt, woher der Stoff kommt: Die „Wiedervereinigung zweier Völker“ von Perejaslaw entstand im 19. Jahrhundert als Antwort auf die ukrainische Nationalbewegung. Scherbakowa beschreibt den Gebrauch, Davies die Herkunft.
 
+### → [[Konstantin Flemig — Verschleppte Kinder der Ukraine#Die nächste Generation|Konstantin Flemig — Die nächste Generation]]
+
+Was im 19. Jahrhundert eine Sprache traf, trifft nach dem Yale-Bericht seit 2022 Kinder: Russifizierung, „um die ukrainische Identität zu beseitigen“. Die Linie vom Walujew-Zirkular zu den Lagern ziehen wir, nicht Davies.
+
 ---
 
 ## Weiterdenken
