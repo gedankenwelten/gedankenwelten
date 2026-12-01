@@ -49,13 +49,13 @@
    "aufrufe": 20
   },
   {
-   "pfad": "/DenkerVita/Der-Dara",
-   "leser": 17,
-   "aufrufe": 17
+   "pfad": "/DenkerVita/Lucie-Kluge",
+   "leser": 18,
+   "aufrufe": 19
   },
   {
-   "pfad": "/DenkerVita/Lucie-Kluge",
-   "leser": 16,
+   "pfad": "/DenkerVita/Der-Dara",
+   "leser": 17,
    "aufrufe": 17
   },
   {
@@ -319,14 +319,14 @@
      "aufrufe": 19
     },
     {
+     "pfad": "/DenkerVita/Lucie-Kluge",
+     "leser": 18,
+     "aufrufe": 19
+    },
+    {
      "pfad": "/DenkerVita/Hans-Maggi",
      "leser": 17,
      "aufrufe": 21
-    },
-    {
-     "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 16,
-     "aufrufe": 17
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -659,13 +659,13 @@
      "aufrufe": 20
     },
     {
-     "pfad": "/DenkerVita/Der-Dara",
-     "leser": 17,
-     "aufrufe": 17
+     "pfad": "/DenkerVita/Lucie-Kluge",
+     "leser": 18,
+     "aufrufe": 19
     },
     {
-     "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 16,
+     "pfad": "/DenkerVita/Der-Dara",
+     "leser": 17,
      "aufrufe": 17
     },
     {
@@ -1034,6 +1034,11 @@
      "aufrufe": 19
     },
     {
+     "pfad": "/DenkerVita/Lucie-Kluge",
+     "leser": 18,
+     "aufrufe": 19
+    },
+    {
      "pfad": "/Zeitgeist/Koshi-Politik-MAGA-2.0:-Die-Geburt-der-desillusionisierten-Basis",
      "leser": 17,
      "aufrufe": 19
@@ -1047,11 +1052,6 @@
      "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
      "leser": 16,
      "aufrufe": 18
-    },
-    {
-     "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 16,
-     "aufrufe": 17
     },
     {
      "pfad": "/DenkerVita/Ralf-Stockmann",
@@ -1339,6 +1339,11 @@
      "aufrufe": 19
     },
     {
+     "pfad": "/DenkerVita/Lucie-Kluge",
+     "leser": 18,
+     "aufrufe": 19
+    },
+    {
      "pfad": "/Zeitgeist/Koshi-Politik-MAGA-2.0:-Die-Geburt-der-desillusionisierten-Basis",
      "leser": 17,
      "aufrufe": 19
@@ -1352,11 +1357,6 @@
      "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
      "leser": 16,
      "aufrufe": 18
-    },
-    {
-     "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 16,
-     "aufrufe": 17
     },
     {
      "pfad": "/DenkerVita/Ralf-Stockmann",
@@ -1575,8 +1575,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 13,
-     "aufrufe": 13
+     "leser": 14,
+     "aufrufe": 14
     },
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
