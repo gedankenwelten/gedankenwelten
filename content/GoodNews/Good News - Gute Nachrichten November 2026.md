@@ -307,6 +307,10 @@ Das deutsche Gegenstück zur Abregelung in China, die bei den drei Terawatt fehl
 
 Was Leppin hier als Gründungsgeschichte erzählt, baut er acht Tage später zum ganzen Argument aus; die Nachbesprechung dort fragt, wem eine andere Auswahl überhaupt hilft.
 
+### → [[GoodNews/Good News - Gute Nachrichten November 2026 Teil 2|Good News — Gute Nachrichten November 2026 Teil 2]]
+
+Teil 2 der November-Ausgabe sieht dieselbe Ungleichheit zwischen Gründen und Erhalten von der anderen Seite: Mehrere seiner guten Nachrichten sind Urkunden für längst Erreichtes, und jede Urkunde verpflichtet, den Zustand zu halten. Die Frühfeuer in Afrikas Savannen dort sind das Gegenstück zu den Nashörnern, die das Gras kurz halten.
+
 ---
 
 ## Weiterdenken

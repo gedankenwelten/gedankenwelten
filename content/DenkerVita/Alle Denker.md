@@ -260,6 +260,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## F
 
+**[[DenkerVita/Andrew Fraser|Andrew Fraser]]** — Reise- und Reportage-YouTuber, filmt seit 2023 Lebensweisen und Umweltschäden in Süd- und Südostasien, zuvor Co-Host der Best Ever Food Review Show
+
 **[[DenkerVita/Gerlinde Feiel-Schmidt|Gerlinde Feiel-Schmidt]]** — Vortragende der Neuen Akropolis Wien (Treffpunkt Philosophie), Physiotherapeutin und Osteopathin; Menschenbild, Aristoteles, Glück als Übung
 
 **[[DenkerVita/Mathias Fischer|Mathias Fischer]]** — Informatiker, Professor für Rechnernetze (Uni Hamburg); Angriffserkennung und Sicherheit kritischer Infrastrukturen, Verteidigung in der Tiefe statt Burggraben
@@ -679,6 +681,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Dirk Oschmann|Dirk Oschmann]]** — Literaturwissenschaftler (Leipzig), liest „den Osten“ als westdeutsche Zuschreibung und die Ost-West-Ungleichheit als materielle Frage; Gegenspieler von Kowalczuks „Freiheitsschock“
 
 ## P
+
+**[[DenkerVita/Bojan Pancevski|Bojan Pancevski]]** — Journalismus, Chefkorrespondent für europäische Politik beim Wall Street Journal, rekonstruierte die Nord-Stream-Sprengung durch eine ukrainische Gruppe
 
 **[[DenkerVita/Hanna Pfeifer|Hanna Pfeifer]]** — Politikwissenschaft, Gewalt- und Konfliktforschung; leitet am IFSH Hamburg den Forschungsbereich Gesellschaftlicher Frieden und Innere Sicherheit und erforscht, wie islamistische und jihadistische Akteure in Westasien und Nordafrika Ordnung bilden; las 2022 Simone Weils Ilias-Essay als Gewaltforscherin
 

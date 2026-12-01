@@ -3,6 +3,9 @@ title: Known Speakers — DenkerVita Index
 tags: [meta]
 ---
 
+## Bojan Pancevski
+**Status:** ✓ Vollanalyse — [[DenkerVita/Bojan Pancevski]]
+
 ## Karim El-Gawhary
 **Status:** ✓ Vollanalyse — [[DenkerVita/Karim El-Gawhary]]
 
@@ -1607,3 +1610,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Sabrina Bernd
 **Status:** ✓ Vollanalyse → [[DenkerVita/Sabrina Bernd]]
+
+## Andrew Fraser
+**Status:** ✓ Vollanalyse → [[DenkerVita/Andrew Fraser]]

@@ -7,6 +7,27 @@ tags:
 ---
 
 
+## Bojan Pancevski — Die wahre Geschichte der Nord-Stream-Sprengung
+
+| | |
+|---|---|
+| **Vortrag / Video** | [Die wahre Geschichte der Nordstream-Sprengung](https://www.youtube.com/watch?v=sW0anFCrfnE) (DER STANDARD, *Thema des Tages* live auf der Buch Wien, 01.12.2026) |
+| **Buch** | Bojan Pancevski, *Die Nord-Stream-Sprengung* (HarperCollins 2026) |
+| **Zum Fall** | [WSJ, 15.08.2024](https://www.wsj.com/world/europe/nord-stream-pipeline-explosion-real-story-da24839c) · [Generalbundesanwalt, Anklage 02.07.2026](https://www.generalbundesanwalt.de/SharedDocs/Pressemitteilungen/DE/2026/Pressemitteilung-vom-02-07-2026.html) · [Reum u. a. 2025](https://doi.org/10.1038/s41467-024-53780-7) (Methanmenge) |
+| **Notiz** | [[Bojan Pancevski — Die wahre Geschichte der Nord-Stream-Sprengung]] |
+| **Vita** | [[DenkerVita/Bojan Pancevski]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Pancevski_NordStream_Transkript.txt` |
+
+## Andrew Fraser — Dhakas giftiger Alltag
+
+| | |
+|---|---|
+| **Vortrag / Video** | [Inside the World's Most Toxic Megacity](https://www.youtube.com/watch?v=A4Sy335uL-E) (Andrew Fraser, 28.11.2026) |
+| **Im Video eingeblendet** | [Amin u. a. 2024, *Int J Food Microbiol*](https://doi.org/10.1016/j.ijfoodmicro.2024.110717) (Salmonellen in Fisch aus Dhakas Märkten) · Weltbank-Bericht zur Luftqualität · Bangladesh Brick Sector Roadmap 2019–2030 |
+| **Notiz** | [[Andrew Fraser — Dhakas giftiger Alltag]] |
+| **Vita** | [[DenkerVita/Andrew Fraser]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Fraser_Dhaka_Transkript.txt` |
+
 ## Michael Hampe — Konkurrenz oder Kooperation (Jung & Naiv 858)
 
 | | |
@@ -558,6 +579,14 @@ tags:
 | **Notiz** | [[GoodNews/Good News - Wenn du glaubst die Welt geht unter]] · [[DenkerVita/Freddy Leppin]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Leppin_WorldEnding_Transkript.txt` |
 
+## Freddy Leppin — Your Monthly Dose of Good News, November 2026 (Teil 2)
+
+| | |
+|---|---|
+| **Video** | [Your Monthly Dose of Good News · November](https://www.youtube.com/watch?v=9w37FM7acbY) — Good News, 27.11.2026, 17:23 Min. · [Quellenliste](https://good-news.notion.site/Your-Monthly-Dose-of-Good-News-November-Part-2-42560ebea8a38075aa86e17c5b5a1c2e) |
+| **Notiz** | [[GoodNews/Good News - Gute Nachrichten November 2026 Teil 2]] · [[DenkerVita/Freddy Leppin]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Leppin_GoodNews_November_Teil2_Transkript.txt` |
+
 ## Freddy Leppin — Your Monthly Dose of Good News, November 2026
 
 | | |
@@ -637,6 +666,15 @@ tags:
 | **Vortrag / Video** | [Schlimmster Bürgerkrieg der Welt – jetzt mit MASSENVERNICHTUNGSWAFFEN!](https://www.youtube.com/watch?v=0-EV7XRWuZI) |
 | **Notiz** | [[Zeitgeist/Konstantin Flemig — Sudan Chlorbomben im vergessenen Krieg]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Flemig_Sudan_Chemiewaffen_Transkript.txt` |
+
+## Konstantin Flemig — Verschleppte Kinder der Ukraine
+
+| | |
+|---|---|
+| **Vortrag / Video** | [Neue Hinweise auf Genozid durch Russland: Verschleppte Kinder // Dezember 2026](https://www.youtube.com/watch?v=h3QdKtEADpw) |
+| **Primärquelle** | [Counting the Taken, Yale Humanitarian Research Lab, 30.11.2026](https://ysph.yale.edu/news-article/counting-the-taken-38601-of-ukraines-children-moved-to-russia-and-occupied-crimea/) |
+| **Notiz** | [[Zeitgeist/Konstantin Flemig — Verschleppte Kinder der Ukraine]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Flemig_Kinder_Transkript.txt` |
 
 ## StreitClub #19 — Extremismus und der Schutz der Demokratie (08.09.2026)
 

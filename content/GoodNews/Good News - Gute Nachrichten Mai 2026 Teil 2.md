@@ -212,6 +212,10 @@ Die Solar-Degradationsstudie (0,5–0,6%/Jahr statt 1%) liefert ein starkes empi
 
 Beide Notes revidieren pessimistische Annahmen über Erneuerbare nach oben: CPG-Geothermie erzeugt doppelt so viel Wärme wie klassische Systeme, Solarpanele degradieren nur halb so schnell wie angenommen. Dasselbe Muster — Technologie performt besser als die Modelle — macht die Energiewende wirtschaftlich attraktiver als die öffentliche Debatte suggeriert.
 
+### → [[GoodNews/Good News - Gute Nachrichten November 2026 Teil 2|Good News — Gute Nachrichten November 2026 Teil 2]]
+
+Im November meldet Leppin auch den Kosovo als minenfrei. Dort hat aber nur der HALO Trust seine Mission beendet, und 10,2 Quadratkilometer belastetes Land bleiben bei den Behörden des Landes. Den Unterschied zu Kroatien macht die Erklärung gegenüber der Ottawa-Konvention, die der Kosovo nicht abgeben kann.
+
 ---
 
 ## Weiterdenken

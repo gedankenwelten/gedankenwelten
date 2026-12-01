@@ -341,6 +341,10 @@ Ein Glyphosat-Fall mit Drehtür: In der Furtwängler-Doku verteidigt Matthias Be
 
 Die Netzrenditen nennt Patrick Kaczmarczyk in der Gaskrise 2026 als einen der Gründe, warum der Umbau für alle teurer wird; im Bundestag hat er sie als Sachverständiger für überhöht erklärt.
 
+### → [[GoodNews/Good News - Gute Nachrichten November 2026 Teil 2|Good News — Gute Nachrichten November 2026 Teil 2]]
+
+Dieselbe Regierung stellt bei den Vereinten Nationen einen Fahrplan aus den fossilen Energien vor, während Umweltverbände auf neue Gaskraftwerke und die Biotreppe verweisen. Die amerikanischen Speicher dort wachsen gerade über längere Laufzeiten, im Schnitt 3,5 Stunden.
+
 ---
 
 ## Weiterdenken
