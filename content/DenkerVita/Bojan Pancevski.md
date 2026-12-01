@@ -58,7 +58,11 @@ Auszeichnungen nennt das *Wall Street Journal*: Er gehörte zu Teams, die den Wi
 
 ## Verbindungen zu anderen Denkern
 
-*(wird von Montaigne befüllt)*
+- [[DenkerVita/Andrey Gurkov|Andrey Gurkov]] — Gurkov verlangt im Presseclub für Nord Stream ein Urteil statt einer Anklage und sieht Russland als Nutznießer; Pancevski war sich ein Jahr nach der Tat „hundertprozentig sicher“, weil er die Täter kannte, und berichtet von Erleichterung in Berlin, dass die Pipeline keine Entscheidung mehr verlangt.
+- [[DenkerVita/Michael Thumann|Michael Thumann]] — Pancevski lässt Merkel und ihre Kritiker beide recht behalten; Thumann hält Wandel durch Handel nur gegenüber der saturierten Sowjetunion für tragfähig.
+- [[DenkerVita/Wolodymyr Selenskyj|Wolodymyr Selenskyj]] — Nach Pancevskis Recherche von 2024 billigte Selenskyj den Plan und versuchte dann vergeblich, ihn zu stoppen; Selenskyj bestreitet jede Beteiligung der Ukraine, und in Wien sagt Pancevski nur, der Präsident habe sich „offiziell“ distanziert.
+- [[DenkerVita/Luca Manns|Luca Manns]] — Manns will einen BND, der im Ausland entgegenwirkt, bis zur Sabotage von Tatmitteln; Pancevskis ukrainische „Startup-Kultur“ zeigt, so unsere Lesart, wie schwer sich solche Einheiten politisch halten lassen.
+- [[DenkerVita/Patrick Kaczmarczyk|Patrick Kaczmarczyk]] — Pancevski erwartet, dass Europa aus geographischen Gründen wieder russisches Gas kauft; Kaczmarczyk sieht das Problem in der Abhängigkeit selbst und den Ausweg in Erneuerbaren und Netzen.
 
 ## Gedankenwelten-Notes
 

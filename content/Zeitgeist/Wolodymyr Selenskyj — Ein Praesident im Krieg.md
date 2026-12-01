@@ -347,6 +347,10 @@ Selenskyj nennt die Ukraine das „Land Nummer zwei“ der Sowjetunion, ihre Sch
 
 Selenskyjs Satz „egal, wer Präsident ist, solange Putin da ist“ liegt nah an Thumanns These, Russland handle aus sich selbst heraus und kaum als Antwort auf den Westen. Zugleich glaubt Selenskyj, vorbeugende Sanktionen hätten den Angriff verhindert, und setzt damit auf eine Wirkung von außen, die Thumann gering schätzt. Unsere Nachbesprechung kommt für die Krim zu einem verwandten Schluss: Widerstand hätte eher den Preis verändert als das Ziel.
 
+### → [[Zeitgeist/Bojan Pancevski — Die wahre Geschichte der Nord-Stream-Sprengung#Was die Sprengung wert war|Bojan Pancevski — Die wahre Geschichte der Nord-Stream-Sprengung]]
+
+Selenskyjs Satz, man könne nach Butscha nicht wieder Gas kaufen und verkaufen, hat ein Echo in der Ostsee, so unsere Lesart: Die Saboteure, die der WSJ-Reporter Bojan Pancevski beschreibt, wollten verhindern, dass Deutsche und Russen wieder handeln. Ob Selenskyj den Plan kannte, ist strittig. Pancevski schrieb 2024, er habe ihn gebilligt und dann zu stoppen versucht, Selenskyj bestreitet jede Beteiligung. Die Frage nach der Gerechtigkeit kehrt in Hamburg zurück: Dort steht ein ukrainischer Offizier vor Gericht.
+
 ### → [[Ruben Mawick — Als Sanitaeter an der Ukraine-Front|Ruben Mawick — Als Sanitäter an der Ukraine-Front]]
 
 Selenskyj ließ in Butscha nichts anrühren und holte die Journalisten, damit die Welt es sieht; Moskau sprach sofort von Inszenierung. Bei Mawick ist diese Lüge in Deutschland angekommen: Auf einer Demo hörte der Gastgeber, die Toten seien bezahlte Schauspieler gewesen, und der Sanitäter nennt das „klassische russische Desinformation“. Darum wiegt die Warnung, dass Selenskyjs zu hohe Zahl von 500 Toten in einem Grab gerade den Leugnern nützt.

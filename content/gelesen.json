@@ -54,13 +54,13 @@
    "aufrufe": 17
   },
   {
-   "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
+   "pfad": "/DenkerVita/Lucie-Kluge",
    "leser": 16,
-   "aufrufe": 16
+   "aufrufe": 17
   },
   {
-   "pfad": "/DenkerVita/Lucie-Kluge",
-   "leser": 15,
+   "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
+   "leser": 16,
    "aufrufe": 16
   },
   {
@@ -325,8 +325,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 15,
-     "aufrufe": 16
+     "leser": 16,
+     "aufrufe": 17
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -664,13 +664,13 @@
      "aufrufe": 17
     },
     {
-     "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
+     "pfad": "/DenkerVita/Lucie-Kluge",
      "leser": 16,
-     "aufrufe": 16
+     "aufrufe": 17
     },
     {
-     "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 15,
+     "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
+     "leser": 16,
      "aufrufe": 16
     },
     {
@@ -1049,6 +1049,11 @@
      "aufrufe": 18
     },
     {
+     "pfad": "/DenkerVita/Lucie-Kluge",
+     "leser": 16,
+     "aufrufe": 17
+    },
+    {
      "pfad": "/DenkerVita/Ralf-Stockmann",
      "leser": 16,
      "aufrufe": 17
@@ -1062,11 +1067,6 @@
      "pfad": "/DenkerVita/Giulia-Enders",
      "leser": 15,
      "aufrufe": 19
-    },
-    {
-     "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 15,
-     "aufrufe": 16
     },
     {
      "pfad": "/DenkerVita/Valentina-Chiofalo",
@@ -1354,6 +1354,11 @@
      "aufrufe": 18
     },
     {
+     "pfad": "/DenkerVita/Lucie-Kluge",
+     "leser": 16,
+     "aufrufe": 17
+    },
+    {
      "pfad": "/DenkerVita/Ralf-Stockmann",
      "leser": 16,
      "aufrufe": 17
@@ -1367,11 +1372,6 @@
      "pfad": "/DenkerVita/Giulia-Enders",
      "leser": 15,
      "aufrufe": 19
-    },
-    {
-     "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 15,
-     "aufrufe": 16
     },
     {
      "pfad": "/DenkerVita/Valentina-Chiofalo",

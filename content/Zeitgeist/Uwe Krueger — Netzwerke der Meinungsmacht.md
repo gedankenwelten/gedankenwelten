@@ -306,6 +306,10 @@ Weisbands Satz, die AfD „lügt in den Fakten, aber sie spricht eine emotionale
 
 Beide Nachbesprechungs-Fäden führen hierher: *Lenkt jemand, oder lenkt die Routine?* und *Wann wird Misstrauen blind?*.
 
+### → [[Zeitgeist/Bojan Pancevski — Die wahre Geschichte der Nord-Stream-Sprengung#Instinkt und Zugang|Bojan Pancevski — Die wahre Geschichte der Nord-Stream-Sprengung]]
+
+Nähe als Recherchekapital, an einem Fall fern von Bilderberg und Davos: Der WSJ-Reporter Bojan Pancevski kannte ukrainische Geheimdienstler und Offiziere aus seiner Zeit an der Front und erfuhr die Geschichte der Nord-Stream-Sprengung zu großen Teilen von den Beteiligten. Unsere Note fragt dort, was hier über Journalisten und Eliten gefragt wird: Wer die Geschichte von seinen Quellen bekommt, bekommt sie auch in deren Fassung. Dass Pancevski seine Nähe offen ausspricht, erfüllt die Forderung dieser Nachbesprechung, auflösen kann es die Frage nicht.
+
 ### → [[DenkerVita/Uwe Krüger|Uwe Krüger — DenkerVita]]
 
 ---
