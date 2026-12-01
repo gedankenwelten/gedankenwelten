@@ -132,7 +132,7 @@ Flemig spricht an dieser Stelle in der Sprache der Strategie, in Kapital und Ver
 
 > *„Entscheidend ist letztendlich die Absicht. Für einen Völkermord muss nachgewiesen werden, dass die Täter die ukrainische Gruppe als solche ganz oder teilweise zerstören wollten. Das ist eine sehr, sehr hohe Hürde.“*
 
-Darum seien Verurteilungen wegen Völkermords so selten; Kriegsverbrechen seien viel leichter nachzuweisen. Er verweist auf das Verfahren vor dem Internationalen Gerichtshof gegen Israel und auf den Fall Myanmar. Dass der Gerichtshof zwölf Tage vor dem Video, am 19. November 2026, Myanmar des Völkermords an den Rohingya schuldig gesprochen hat, sagt er nicht. Nach UN-Angaben ist es das erste solche Urteil gegen einen Staat, nach sieben Jahren Verfahren. Die Hürde ist hoch, und sie ist zu nehmen.
+Darum seien Verurteilungen wegen Völkermords so selten; Kriegsverbrechen seien viel leichter nachzuweisen. Er verweist auf das Verfahren vor dem Internationalen Gerichtshof gegen Israel und auf den Fall Myanmar. Dass der Gerichtshof zwölf Tage vor dem Video, am 19. November 2026, Myanmar des Völkermords an den Rohingya schuldig gesprochen hat, sagt er nicht. Nach UN-Angaben ist es das erste solche Urteil gegen einen Staat, nach sieben Jahren Verfahren. Die Hürde ist hoch, und ein Gericht hat sie genommen.
 
 [▶ 10:42](https://www.youtube.com/watch?v=h3QdKtEADpw&t=642)
 
@@ -238,6 +238,34 @@ Bleibt die Frage, wer überhaupt urteilen könnte. Der Strafgerichtshof richtet 
 ---
 
 ## Verbindungen
+
+### → [[Franziska Davies — Der Holodomor#Genozid oder genozidal|Franziska Davies — Der Holodomor]]
+
+Woher der Maßstab kommt, an dem Flemig am Ende zögert. Beim Holodomor gibt es keinen Befehl, der die Absicht ausspricht, also liest die Historikerin sie aus den Maßnahmen und wählt das Wort „genozidal“ neben dem engen Rechtsbegriff. Bei Putins Krieg urteilt sie deutlicher als Flemig, gestützt auf zwei Merkmale der Konvention, eines davon die Verschleppung von Kindern, und auf die ausgesprochene Absicht. Sie ist damit die stärkste Gegenstimme zu unserem Satz, der vorsichtige Schluss sei der genauere; ihre eigene Note hält fest, dass ihr Urteil begründet, gerichtlich aber nicht festgestellt ist.
+
+### → [[Franziska Davies — Die Ukraine als Nation#Verboten, weil es sie nicht gab|Franziska Davies — Die Ukraine als Nation]]
+
+Der Yale-Bericht spricht von einer Russifizierung, „um die ukrainische Identität zu beseitigen“. Davies zeigt, wie alt das Muster ist: russifizierte Eliten, 1863 das Verbot einer Sprache, die es angeblich nie gab. Über Kinder spricht sie dort nicht; die Linie von diesem Verbot zu den Lagern ziehen wir.
+
+### → [[Christoph Safferling — Nuernberg und die Ohnmacht des Voelkerrechts#Haftbefehle, die nicht greifen|Christoph Safferling — Haftbefehle, die nicht greifen]]
+
+Was Flemig nur vermutet („glaube ich“), begründet der Völkerstrafrechtler: Der Strafgerichtshof wählte die Verschleppung, weil sie sich aus offenen Quellen lückenlos belegen ließ, russische Familien rühmten sich in sozialen Netzwerken, ukrainische Kinder „umzuerziehen“. Das Yale-Lab arbeitet mit derselben Art Material. Die Selbstdarstellung belegt die Tat, nicht die Absicht, und genau an dieser Lücke endet Flemig.
+
+### → [[Schwarz und Obermaier — Vom Smartphone ins Gericht#Linkage Evidence — woran Völkerstrafverfahren scheitern|Schwarz und Obermaier — Vom Smartphone ins Gericht]]
+
+Völkerstrafverfahren scheitern nach Alexander Schwarz meist an der Verbindung von Tat und Person, an der Frage, wer mit welchem Vorsatz handelte. Die Yale-Zählung belegt Tat und Koordination; für den Völkermord fehlt die härteste Form dieser Verbindung. Die Ukraine nennt Schwarz als Fall, in dem die Bundesanwaltschaft binnen Wochen ermittelte. Hier hängt, so unsere Lesart, schon das Sammeln am Geld und das Urteil an einem Gericht, das noch keinen Fall hat.
+
+### → [[Irina Scherbakowa und Alice Bota — Erinnern ist Widerstand#Dokumentieren für ein Tribunal, das noch niemand einberufen hat|Scherbakowa und Bota — Erinnern ist Widerstand]]
+
+Memorial sammelt im Exil mit ukrainischen Menschenrechtlern Berichte für Prozesse, die es noch nicht gibt. Das ist dieselbe Arbeit wie die des Yale-Labs, mit derselben offenen Frage, ob sie je jemand verhandelt. Über die Kinder sprechen Scherbakowa und Bota nicht.
+
+### → [[Jihan Alomar — Gefangen vom Islamischen Staat#Was die Männer sagten|Jihan Alomar — Gefangen vom Islamischen Staat]]
+
+Wie die Absicht aussieht, wenn die Täter sie selbst aussprechen: Die Männer des IS sagten den jesidischen Frauen, was sie mit ihnen vorhatten, und jüngere Jungen wurden umerzogen oder als Kindersoldaten rekrutiert. Umerziehung und militärische Ausbildung belegt der Yale-Bericht auch für einen Teil der ukrainischen Kinder. Der Unterschied liegt dort, wo Flemig die Hürde sieht: In Sindschar sprachen es die Täter aus, in der Ukraine heißt das offizielle Wort Evakuierung. Die Gegenüberstellung ist unsere.
+
+### → [[Konstantin Flemig — Was Moskau verschweigt: Nazis und Sowjets verbündet#Der 9. Mai als Staatswaffe|Konstantin Flemig — Der 9. Mai als Staatswaffe]]
+
+Im früheren Video zeigt Flemig, wie Russland die eigenen Kinder erzieht: Neugeborene in Uniform, Kindergartenkinder in Papppanzern. Was in den Lagern als prorussische Umerziehung geschieht, beschreibt der Yale-Bericht nicht im Einzelnen; dass dort dieselbe Pädagogik auf Kinder der anderen Seite trifft, ist unsere Vermutung.
 
 ---
 

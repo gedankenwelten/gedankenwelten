@@ -479,6 +479,10 @@ Ein halbes Jahr nach diesem Gespräch erklären Trump, Xi und Putin in Shenzhen 
 Die Lehre aus Nürnberg trifft hier auf die andere deutsche Lehre aus dem Holocaust: Karim El-Gawhary sieht die Staatsräson und die internationale Gerichtsbarkeit „fast diametral gegeneinander“. Er verlangt mindestens eine offene Diskussion „darüber, dass da was clasht“.
 
 
+### → [[Konstantin Flemig — Verschleppte Kinder der Ukraine#Haftbefehl, Rückholung und ein Labor ohne Geld|Konstantin Flemig — Haftbefehl, Rückholung und ein Labor ohne Geld]]
+
+Flemig äußert als Vermutung, was Safferling hier begründet: Das Gericht wählte den Tatbestand, der sich schnell beweisen ließ. Der Yale-Bericht von 2026 stützt sich auf dieselbe Art offener russischer Quellen und spricht darum von Kriegsverbrechen, nicht von Völkermord.
+
 ---
 
 ## Weiterdenken

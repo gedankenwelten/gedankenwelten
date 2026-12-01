@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*401 Notes — automatisch generiert · nach Thema sortiert*
+*404 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -324,6 +324,7 @@ Jede Note folgt einer eigenen Struktur:
 
 ### Geopolitik & Krieg
 
+- [[Zeitgeist/Bojan Pancevski — Die wahre Geschichte der Nord-Stream-Sprengung|Bojan Pancevski — Die wahre Geschichte der Nord-Stream-Sprengung]] — Eine Segeljacht, vier Taucher, 250.000 Dollar: Bojan Pancevski erzählt, wie ukrainische Offiziere Nord Stream sprengten und ein Blitzerfoto auf Rügen half, sie zu finden. Offen bleibt, wem die Tat diente.
 - [[Zeitgeist/Die Neuen Zwanziger — Salon Lektueren Januar 2026|Die Neuen Zwanziger — Salon Lektüren Januar 2026]] — Für Patrick Kaczmarczyk zerfällt die Weltordnung an der Ignoranz des Westens gegenüber dem globalen Süden. Der Salon vom Januar 2026 liest dazu Dagmar Herzog über den Körper des neuen Faschismus.
 - [[Zeitgeist/Dirk Specht — Das Ende des Erdoels beginnt jetzt|Dirk Specht — Das Ende des Erdöls beginnt jetzt]] — Hormus schließt, und Asien verbietet und ermöglicht zugleich, China füllt die Tanks, Deutschland zahlt einen Tankrabatt. Ein Ökonom sieht die Wende kommen, auch gegen die eigene Regierung.
 - [[Zeitgeist/Elif Eralp — Berlin-Wahl 2026 bei Jung und Naiv|Elif Eralp — Berlin-Wahl 2026 bei Jung & Naiv]] — Siebzehn Tage vor dem Wahlsieg sagt Elif Eralp bei Tilo Jung, was sie will, und verweigert die eine Zahl, an der man sie messen könnte. Ein Protokoll des Versprechens, bevor es Macht wird.
@@ -359,6 +360,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Torsten Heinrich — Die NATO-Luege und wie aus Funken Rechtfertigung wird|Torsten Heinrich — Die NATO-Lüge und wie aus Funken Rechtfertigung wird]] — Wie aus einem wahren Funken eine Rechtfertigung wird — ein Historiker räumt der Gegenseite ein, was ihr zusteht, und zeigt genau dort, wo die Lüge beginnt.
 - [[Zeitgeist/Torsten Heinrich — Was die Tagesschau verschweigt|Torsten Heinrich — Was dir die Tagesschau verschweigt]] — Neutralität hält Torsten Heinrich für eine Lüge, Objektivität nicht. Ein langes Gespräch über Quellenkritik, Völkerrecht in der Ukraine und in Gaza – und seinen Weg von der AfD nach Panama.
 - [[Zeitgeist/Torsten Heinrich — Ukraine bewusst geopfert|Torsten Heinrich — Wird die Ukraine bewusst geopfert, um Russland zu schwächen?]] — Dass ein langer Krieg Europa nützt, heißt nicht, dass er so geplant war. Torsten Heinrich trennt Nutzen von Absicht und beschreibt eine Ukraine mit zu viel zum Sterben, zu wenig zum Siegen.
+- [[Zeitgeist/Konstantin Flemig — Verschleppte Kinder der Ukraine|Verschleppte Kinder der Ukraine: Was die Yale-Zählung zeigt]] — Bis zu 38.601 Kinder aus der Ukraine hat Russland seit 2022 weggebracht, die meisten in Lager, manche in fremde Familien. Konstantin Flemig liest den Yale-Bericht und trennt Befund und Urteil.
 - [[Zeitgeist/ZDF — Wehrdienst verweigern|Wehrdienst verweigern? Eine Frage des Gewissens]] — Ein Pfarrer, der einst verweigerte, zieht Flecktarn an. Ein Sanitäter, der getötet hat, nennt sich Pazifist. Vier Menschen suchen, was ihr Gewissen sagt, wenn der Staat wieder fragt.
 - [[Zeitgeist/Thomas Laschyk — Wer den Spritpreis macht|Wer den Spritpreis macht]] — Der Tankrabatt tut, was er soll, und genau darin liegt der Fehler: Thomas Laschyk sucht hinter dem Streit um ein paar Cent den Markt, der die Preise macht.
 - [[Zeitgeist/Yisrael Medad — Der Siedler und sein Recht|Yisrael Medad — Der Siedler und sein Recht]] — Ein Siedler seit 45 Jahren erklärt ruhig, warum das Völkerrecht irrt, warum es keinen palästinensischen Staat geben wird — und sagt auf die härteste Frage des Gesprächs schlicht: klar.
@@ -392,6 +394,7 @@ Jede Note folgt einer eigenen Struktur:
 
 - [[Zeitgeist/Demirovic und Lorey — Foucaults Gouvernementalitaet|Alex Demirović und Isabell Lorey — Foucaults Gouvernementalität]] — Für Foucault hat der Staat kein Wesen, er ist der Effekt einer Regierungskunst. Alex Demirović und Isabell Lorey lesen mit ihm den Neoliberalismus: eine Macht, die über die Freiheit regiert.
 - [[Zeitgeist/Andreas Loeschel — Strom NEU DENKEN|Andreas Löschel — Strom NEU DENKEN]] — Negative Strompreise sind kein Marktversagen, sondern ein Designproblem — und die Standortdebatte müsste auf Energiestückkosten schauen, nicht auf die Kilowattstunde.
+- [[Zeitgeist/Andrew Fraser — Dhakas giftiger Alltag|Andrew Fraser — Dhakas giftiger Alltag]] — In Dhaka macht krank, was man zum Leben braucht: das Wasser, das Essen, die Luft. Eine Reportage folgt dem Gift vom Fluss bis in die Lunge, und die Ziegel, aus denen die Stadt wächst, gehören dazu.
 - [[Zeitgeist/Annette Kehnel — Vom Mittelalter für die Zukunft lernen|Annette Kehnel — Vom Mittelalter für die Zukunft lernen]] — Für die Historikerin Annette Kehnel ist das finstere Mittelalter eine Erfindung der Moderne. Sie erzählt von Fischern, die ihren See schonten. Geschichte schult den Möglichkeitssinn.
 - [[Zeitgeist/Beraterkreis BMWE — Kurzgutachten Energiekrise 2026|Beraterkreis BMWE — Kurzgutachten Energiekrise 2026]] — Preise sollen sprechen, auch wenn es wehtut. Vier Ökonomen beraten die Wirtschaftsministerin im März 2026 zum Krieg am Golf, und der Herbst prüft, was sie vorhersahen.
 - [[Zeitgeist/Buettner und Kaufmann — KI-Souveraenitaet in Europa|Büttner & Kaufmann — KI-Souveränität in Europa]] — Souveränität ist Wahlfreiheit, nicht Isolation — über Europas 90%-Abhängigkeit von US-Tech und Vertrauen als europäischen Gegenentwurf.

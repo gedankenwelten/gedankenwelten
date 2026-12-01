@@ -231,6 +231,10 @@ Safferling erwartet, dass der Generalbundesanwalt die deutsche Mitverantwortung 
 ### → [[Michael Fleming — Was die Alliierten wussten]]
 Dieselbe These achtzig Jahre früher: Die Nachrichten über den Holocaust kamen an, es fehlte die Reaktion; Beweise seien notwendig, aber allein nicht ausreichend.
 
+### → [[Konstantin Flemig — Verschleppte Kinder der Ukraine#Haftbefehl, Rückholung und ein Labor ohne Geld|Konstantin Flemig — Ein Labor ohne Geld]]
+
+Hier fehlt, so unsere Lesart, nicht der Wille, Beweise zu nutzen, sondern bald das Geld, sie zu sammeln: Dem Yale-Lab, das die verschleppten Kinder zählt, reichen die privaten Spenden laut CNN bis etwa Weihnachten 2026.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte
