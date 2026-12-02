@@ -2,7 +2,7 @@
 title: "Wie weit darf der Staat lenken?"
 date: 2026-11-07
 erstellt: 2026-11-07
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-02
 description: "Jedes Regal ist schon gestaltet, fragt sich nur, von wem. Vier offene Fragen: Wo endet der Schubs, wer trägt die Verantwortung, was trägt die Mehrheit mit, und wen soll der Staat vor wem schützen?"
 raetsel: "Der Weg war frei. Nur das Gefälle hatte jemand gebaut."
 panorama-art: wachsend
@@ -52,6 +52,8 @@ Die Philosophie hat genau an dieser Stelle angesetzt. Der Verhaltensökonom Robe
 
 Empirisch sieht die Sache ruhiger aus, als der Streit klingt. Eine Übersicht über die Forschung findet, dass Nudges nicht davon abhängen, verborgen zu bleiben, und dass sich Menschen nicht in etwas schubsen lassen, das sie nicht wollen ([de Ridder u. a. 2021](https://doi.org/10.1177/1745691621995183), Übersichtsarbeit). Eine philosophische Übersicht über die Einwände, von Autonomie über Manipulation und Würde bis zur Verdrängung struktureller Reformen, kommt zum Schluss, dass sie das Programm nicht widerlegen, aber ein Urteil im Einzelfall verlangen ([Schmidt & Engelen 2020](https://doi.org/10.1111/phc3.12658), Übersichtsarbeit). Und wie stark Nudges überhaupt wirken, ist selbst umstritten, seit eine Neuauswertung nach Korrektur für den Publikationsbias im Mittel fast nichts mehr fand (→ [[Geistesblitz/Gert Scobel — Zuckersteuer, Nudging und die Frage der Schuld#Was bleibt vom Nudge?|Was bleibt vom Nudge?]]).
 
+Wo Menschen als Bürger anders urteilen denn als Käufer, liegt ein Argument fürs Lenken, und beim Fleisch ist diese Lücke vermessen. Was Menschen in Befragungen zu zahlen angeben, liegt im Mittel 21 Prozent über dem, was sie tatsächlich zahlen ([Schmidt & Bijmolt 2019](https://doi.org/10.1007/s11747-019-00666-6), Meta-Analyse), und im Selbstbedienungsregal stammten 2024 gut 86 Prozent des Schweinefleischs aus Haltungsstufe 2 (→ [[Zeitgeist/MONITOR — Fleischindustrie Menschen als Ware#Was kostet billiges Fleisch?|MONITOR — Fleischindustrie]]). Ob der Staat daraus schließen darf, was die Leute eigentlich wollen, ist genau die Frage, an der Sugden ansetzt.
+
 **Die Stimmen**
 
 - **[[Denker/Sibylle Anderl — Bequeme neue Welt#Der Schubs und die Ölfirma|Sibylle Anderl]]:** Nudging bleibt Bevormundung, weil ein anderer entscheidet, was gut für mich ist; erträglich ist es nur, wo Einigkeit über das Gute besteht. Von ihrer Uhr lässt sie sich trotzdem ins Bett schicken.
@@ -77,6 +79,8 @@ Wie groß der Hebel des Einzelnen ist, hängt davon ab, welchen Einzelnen man me
 
 Der Befund ist damit zweiteilig. Die Verdrängung tritt auf, wo der kleine Schritt als genug erscheint. Im wirklichen Leben gehen privates und politisches Handeln eher zusammen, wobei offen bleibt, was davon Ursache ist.
 
+Einen Fall, in dem der Gesetzgeber die Verantwortung ausdrücklich beim System festgemacht hat, liefert die Fleischindustrie. Seit 2021 darf im Kern der Branche nicht mehr über Werkverträge gearbeitet werden, die Konzerne sind selbst Arbeitgeber. Die Evaluation fand übernommene Belegschaften, Lohnfortzahlung und korrekt erfasste Arbeitszeiten ([BMAS 2024](https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2024/bessere-arbeitsbedingungen-in-der-fleischindustrie.html), Auftragsevaluation), und das Bundesverfassungsgericht hielt das Verbot im Januar 2026. Die Verantwortung wanderte trotzdem weiter, an eine Stelle vor der Einreise: Die Schulden für die Anwerbung entstehen jetzt in Kerala und Vietnam (→ [[Zeitgeist/MONITOR — Fleischindustrie Menschen als Ware#Hat das Gesetz von 2021 gewirkt?|MONITOR — Fleischindustrie]]).
+
 **Die Stimmen**
 
 - **[[Geistesblitz/Gert Scobel — Zuckersteuer, Nudging und die Frage der Schuld#Kein Schubs, ein Gesetz|Gert Scobel]]:** Die Frage ist nicht Steuer ja oder nein, sondern wer entlastet wird, der Bürger oder der Verursacher.
@@ -88,8 +92,9 @@ Der Befund ist damit zweiteilig. Die Verdrängung tritt auf, wo der kleine Schri
 - **[[Zeitgeist/Anita Engels — Klimawende und kollektives Handeln#Einzelner oder System|Anita Engels]]:** Der ständige Appell an den Einzelnen sei eine „Ersatzgeschichte“; gegen klimafreundliches Leben hat sie nichts, der Hebel liege dort, wo man sich mit anderen organisiert.
 - **[[Geistesblitz/Jutta Roosen — Wie wirksam sind Zuckersteuer und Co#Fazit und Fragerunde Die Umwelt nicht unterschätzen|Jutta Roosen]]:** Aufklärung setzt Zeit, Kraft und Willensstärke voraus; darum muss man die Verlockung verringern, statt nur zu informieren.
 
-<details><summary>Weitere Stimmen (1)</summary>
+<details><summary>Weitere Stimmen (2)</summary>
 
+- **[[Zeitgeist/MONITOR — Fleischindustrie Menschen als Ware#Westfleisch und die organisierte Ahnungslosigkeit|Mimi Vu]]:** Die Unternehmen tragen die Verantwortung für die Anwerbung, auch wenn eine Agentur vermittelt hat; sie können nicht sagen, sie wüssten von nichts.
 - **[[Zeitgeist/Studio Bonn — Extremer Reichtum#Das Glück abschaffen|Elizabeth Anderson]]** (dort referiert): Ein Staat, der jedes Pech ausgleichen will, muss prüfen, wer selbst schuld ist, und macht die Benachteiligten zu Fällen.
 
 </details>
@@ -110,6 +115,8 @@ Das Dilemma dahinter benennt ein systematisches Review über 200 Studien: Am mei
 Beim Klima kommt etwas hinzu: Die Mehrheit weiß nichts von sich. Weltweit wären 69 Prozent bereit, ein Prozent ihres Einkommens für den Klimaschutz abzugeben, geschätzt werden 43 ([Andre u. a. 2024](https://doi.org/10.1038/s41558-024-01925-3), Befragung in 125 Ländern). In Deutschland befürworten 59 Prozent Windräder im eigenen Wohnumfeld, vermutet wird ein Drittel ([Ariadne 2023](https://www.kopernikus-projekte.de/aktuelles/news/ariadne_nachhaltigkeitsbarometer2023)). Wer sich allein glaubt, schweigt eher ([Geiger & Swim 2016](https://doi.org/10.1016/j.jenvp.2016.05.002), Experimente). Wird es konkret und teuer, kippt eher das Vertrauen als die Zustimmung zum Ziel: Wer 2023 vom Heizungsgesetz hohe Kosten erwartete, wollte danach weniger zahlen und traute der Regierung weniger ([Kramer, Konc & Steckel 2026](https://doi.org/10.33774/apsa-2026-gpqmg), Preprint). Die Schweiz lehnte 2021 ein CO₂-Gesetz mit Abgaben ab und nahm 2023 dasselbe Ziel mit Förderung statt Abgaben an.
 
 Für die deutsche Zuckerabgabe hängt die Mehrheit an der Frage. Forsa fand im August 2026 55 Prozent für eine „Sonderabgabe auf zuckerhaltige Getränke“, unter Unionsanhängern 76 Prozent, bei den Grünen 87 ([n-tv, 01.09.2026](https://www.n-tv.de/politik/Mehrheit-der-Deutschen-fuer-Zuckersteuer-besonders-hohe-Zustimmung-bei-Gruenen-id31253572.html)). YouGov fand im selben Monat, mit Mehrfachantworten, 43 Prozent dafür und 44 Prozent, die grundsätzlich keine neue Steuer wollen ([Thieme, 28.08.2026](https://praxis.thieme.de/news/zuckersteuer-softdrinks-umfrage-deutschland-gespalten/)). Ein halbes Jahr zuvor hatte der CDU-Parteitag eine Herstellerabgabe abgelehnt.
+
+Für Fleisch liegt ein ausgearbeiteter Vorschlag bereit: Die Borchert-Kommission empfahl 2020 eine Tierwohlabgabe von 40 Cent je Kilo, sozial abgefedert, und löste sich 2023 auf, weil die Finanzierung ausblieb. In einem Abstimmungsexperiment fand nur die niedrigste getestete Steuerstufe eine Mehrheit, und Tierwohl überzeugte als Begründung eher als Klimaschutz ([Perino & Schwickert 2023](https://doi.org/10.1038/s43016-023-00696-y), Experiment; → [[Zeitgeist/MONITOR — Fleischindustrie Menschen als Ware#Was kostet billiges Fleisch?|MONITOR — Fleischindustrie]]).
 
 **Die Stimmen**
 
@@ -174,6 +181,8 @@ Saubere Luft ist der Fall, in dem ein Schutz alle meint und doch nicht alle glei
 | 25.11.2026 | [[Zeitgeist/Anita Engels — Klimawende und kollektives Handeln#Einzelner oder System\|Anita Engels — Klimawende und kollektives Handeln]] | Wer trägt die Verantwortung? Rollen statt Konsum (IPCC, Chancel, Hampton & Whitmarsh, Attari) |
 | 25.11.2026 | [[Zeitgeist/Anita Engels — Klimawende und kollektives Handeln#Die billige Zustimmung\|Anita Engels — Klimawende und kollektives Handeln]] | Was trägt die Mehrheit mit? Die unterschätzte Mehrheit, Heizungsgesetz, Schweiz |
 | 01.12.2026 | [[Zeitgeist/Andrew Fraser — Dhakas giftiger Alltag#Wie Städte ihren Smog losgeworden sind\|Andrew Fraser — Dhakas giftiger Alltag]] | Wen soll der Staat schützen? Saubere Luft und wer sie bezahlt: London 1952/1956, China 2013–2017 (Zhang 2019, Wang 2020, Greenstone 2020), Delhi (CREA 2025), Zickzack-Öfen in Bangladesch (Weyant 2014, Brooks 2024) |
+| 02.12.2026 | [[Zeitgeist/MONITOR — Fleischindustrie Menschen als Ware#Hat das Gesetz von 2021 gewirkt?\|MONITOR — Fleischindustrie Menschen als Ware]] | Wer trägt die Verantwortung? Das Werkvertragsverbot von 2021 und wohin die Verantwortung wanderte (BMAS 2024, Erol & Schulten 2025, BVerfG 2026, Gottlieb 2026) |
+| 02.12.2026 | [[Zeitgeist/MONITOR — Fleischindustrie Menschen als Ware#Was kostet billiges Fleisch?\|MONITOR — Fleischindustrie Menschen als Ware]] | Wo endet der Schubs? und Was trägt die Mehrheit mit? Zahlungsbereitschaft gegen Kauf (Clark 2017, Schmidt & Bijmolt 2019), Borchert-Abgabe, Perino & Schwickert 2023, Verteilung (Roosen 2022) |
 
 ---
 
