@@ -43,12 +43,15 @@ python3 .claude/scripts/sprecher_check.py abdeckung "URL" "DATEI.vtt"   # Exit 1
 python3 .claude/scripts/sprecher_check.py reaktion  "URL"              # Reaktionsvideo → Original suchen
 python3 .claude/scripts/sprecher_check.py schnitte  "URL" --transkript "DATEI.vtt"   # Schnittkanten = Sprecherwechsel
 python3 .claude/scripts/sprecher_check.py stimmlage "URL" --transkript "DATEI.vtt" --ref Gast=3:10-3:20 --ref Interviewer=4:43-4:51   # wer spricht, nach Grundton
+python3 .claude/scripts/sprecher_check.py stimmabdruck "URL" --ref A=7:00-7:44,9:30-11:40 --ref B=7:52-8:38 --test A=23:05-26:00 --transkript "DATEI.vtt"   # wer spricht, nach Klangfarbe (ähnliche Stimmen)
 ```
 
 Bei Reaktionsvideos ist das Original die Quelle; ohne Original werden die Sprecher vor dem Schreiben getrennt.
 Ablauf → `gedankenwelt` Schritt 4a.
 
-**Grundton neben dem Standbild** (seit 20.11.2026). Das Bild schneidet oft auf den Zuhörer, dann sagt es nichts. `stimmlage` misst je Sekunde den Grundton und ordnet ihn Referenzstimmen zu, die man an zwei eindeutigen Stellen setzt (Vorstellung, Standbild mit offenem Mund). Bei Wendy Brown (INET) trennte es Brown (~165 Hz) und Rob Johnson (~107 Hz) genau an den Stellen, an denen drei Sätze Johnsons als Browns in der Note standen. Immer mit `--ref`; die automatische Zweiteilung ist grob. Zwei Stimmen ähnlicher Lage trennt es schlecht, dann bleibt es beim Bild und beim Inhalt.
+**Grundton neben dem Standbild** (seit 20.11.2026). Das Bild schneidet oft auf den Zuhörer, dann sagt es nichts. `stimmlage` misst je Sekunde den Grundton und ordnet ihn Referenzstimmen zu, die man an zwei eindeutigen Stellen setzt (Vorstellung, Standbild mit offenem Mund). Bei Wendy Brown (INET) trennte es Brown (~165 Hz) und Rob Johnson (~107 Hz) genau an den Stellen, an denen drei Sätze Johnsons als Browns in der Note standen. Immer mit `--ref`; die automatische Zweiteilung ist grob. Zwei Stimmen ähnlicher Lage trennt es schlecht; dann hilft `stimmabdruck`.
+
+**Klangfarbe, wenn der Grundton nicht reicht** (seit 02.12.2026). `stimmabdruck` vergleicht die Klangfarbe (MFCC) statt der Tonhöhe und lernt je Sprecher ein kleines Modell aus Referenzstellen. Referenzen lang wählen (zusammen eine Minute und mehr je Stimme, mehrere Stellen mit Komma) und nur dort, wo der Sprecher sicher ist; mit `--test` an weiteren sicheren Stellen die Trefferquote messen, bevor man der Zuordnung traut. Anlass: Meller und Michel bei Einmischen! klingen fast gleich (~121 und ~128 Hz), das Video zeigt nur ein Logo; der Grundton flackerte, der Abdruck lag an drei Prüfstrecken in 108 von 113 Fenstern richtig. Die Zuordnung als `<Präfix>_Sprecher.txt` neben das Transkript legen, dann können Sherlock und spätere Prüfungen sie lesen.
 
 **Standbilder zur Sprecher-Bestimmung selbst ansehen, nicht an Ollama schicken** (seit 05.11.2026). Frame mit
 ffmpeg ziehen, mit `Read` öffnen, selbst urteilen. Ein Bild kostet so kaum Speicher, und das Urteil darüber, wer spricht,

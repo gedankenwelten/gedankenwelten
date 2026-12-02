@@ -26,7 +26,7 @@ Die Gedankenwelten (luc)
 
 > **02.12.** — [[Zeitgeist/ARTE Re — Europas Fluesse ohne Wasser|ARTE Re — Europas Flüsse ohne Wasser]]
 >
-> Ein Rheinschiff fährt mit einem Drittel seiner Ladung, die Fracht kostet viermal so viel, und unter dem Kiel bleibt ein Schullineal Wasser. Eine Reportage über die Kosten, die man an der Zapfsäule nicht sieht.
+> Ein Rheinschiff fährt mit einem Drittel seiner Ladung, die Fracht kostet viermal so viel, und unter dem Kiel bleibt ein Schullineal Wasser. Eine Reportage über Schiffer, Mühlen und Kosten, die auf keinem Preisschild stehen.
 
 > **02.12.** — [[Zeitgeist/Mario Buchinger — Es gibt keine Renaissance der Kernenergie|Mario Buchinger — Es gibt keine Renaissance der Kernenergie]]
 >
@@ -62,9 +62,17 @@ Die Gedankenwelten (luc)
 
 ### Panorama
 
+> **02.12.** — [[Panorama/Warum waehlen Menschen Autoritaere|Warum wählen Menschen Autoritäre?]]
+>
+> Aus Not oder aus Überzeugung, aus Kränkung oder aus Kalkül? Sechs offene Fragen dazu, warum Menschen autoritär wählen, von Weimar bis Schwerin, und die Stimmen, die sich an ihnen reiben.
+
 > **02.12.** — [[Panorama/Wie weit darf der Staat lenken|Wie weit darf der Staat lenken?]]
 >
 > Jedes Regal ist schon gestaltet, fragt sich nur, von wem. Vier offene Fragen: Wo endet der Schubs, wer trägt die Verantwortung, was trägt die Mehrheit mit, und wen soll der Staat vor wem schützen?
+
+> **02.12.** — [[Panorama/Geopolitik|Geopolitik]]
+>
+> „Die Starken tun, was sie können, die Schwachen erleiden, was sie müssen“ — ein Satz von 416 v. Chr., der bis heute wie ein Naturgesetz klingt. Fünf offene Fragen dazu, ob er eins ist.
 
 > **01.12.** — [[Panorama/Was macht die KI aus unserem Denken|Was macht die KI aus unserem Denken?]]
 >
@@ -73,14 +81,6 @@ Die Gedankenwelten (luc)
 > **01.12.** — [[Panorama/Wie umgehen mit Russland|Wie umgehen mit Russland?]]
 >
 > Ein Nachbar, der in fünfzig Jahren noch da ist, und ein Krieg, der jetzt geführt wird. Fünf offene Fragen zum Umgang mit Russland — und die Stimmen, die sich an ihnen reiben.
-
-> **01.12.** — [[Panorama/Forschung|Forschung]]
->
-> Wofür ist das Labor verantwortlich, wer bezahlt es, wie weit darf man ihm glauben, und was ändert die Maschine daran? Fünf offene Fragen an die Forschung und die Stimmen, die sich an ihnen reiben.
-
-> **01.12.** — [[Panorama/Was kann das Voelkerrecht|Was kann das Völkerrecht?]]
->
-> Klare Normen, kaum Vollstreckung, ein Gericht, das seine eigenen Richter nicht schützen kann. Vier offene Fragen: Schreckt das Völkerrecht ab, ist es Siegerjustiz, wer setzt es durch, und wann ist es Völkermord?
 
 > → *16 weitere in* [[Panorama]]
 

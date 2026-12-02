@@ -38,6 +38,18 @@ Andreas, 31.10.: „mach das bitte mit den sprechern trennen.“ Darum zwei bill
       Lachen stören, an Sprecherwechseln liegt es eine Sekunde daneben. Ohne --ref ist die Zweiteilung grob
       (tiefere Stellen der hohen Stimme kippen nach „tief“), darum immer Referenzen setzen. Werkzeug fürs
       Urteil, kein Urteil.
+  sprecher_check.py stimmabdruck <URL|ID|audio> --ref A=von-bis[,von-bis] --ref B=von-bis[,…]
+                     [--test A=von-bis] [--von --bis] [--transkript datei.vtt] [--fenster 3] [--glatt 6]
+      Seit 02.12.2026. Für zwei Stimmen ähnlicher Lage, an denen `stimmlage` flackert: vergleicht die
+      Klangfarbe statt des Grundtons (MFCC, 19 Koeffizienten, je Sprecher ein kleines Gauß-Mischmodell aus
+      den Referenzstellen) und ordnet jedes Fenster dem wahrscheinlicheren Sprecher zu. Referenzen lang
+      wählen (zusammen ≥ 1 Minute je Stimme, mehrere Stellen mit Komma) und nur dort, wo der Sprecher
+      sicher ist (Vorstellung, Anrede mit Namen, „da gebe ich an X weiter“). Mit --test an weiteren sicheren
+      Stellen die Trefferquote messen, bevor man der Ausgabe traut. Strecken unter --glatt Sekunden werden
+      dem Nachbarn zugeschlagen. Anlass: Meller und Michel bei Einmischen! (~121 und ~128 Hz) — der Grundton
+      trennte sie nicht, der Abdruck lag an drei Prüfstrecken in 108 von 113 Fenstern richtig. Stimmen im
+      selben Raum mit demselben Mikrofon trennt er gut; Telefon-Einspieler oder Musik verschieben ihn.
+      Werkzeug fürs Urteil, kein Urteil: an den Kanten den Inhalt mitlesen.
 """
 import argparse, json, os, re, subprocess, sys, tempfile
 
@@ -265,6 +277,126 @@ def stimmlage(a):
           " „?“ heißt: keine Referenz passt (dritte Stimme, Musik, Lachen).")
 
 
+
+def _mfcc(x, sr=16000):
+    """MFCC (19, ohne c0) und Rahmenenergie; 25-ms-Fenster, 10-ms-Schritt."""
+    import numpy as np
+    from scipy.fft import dct
+    n_fft, hop, win = 512, 160, 400
+    x = np.append(x[0], x[1:] - 0.97 * x[:-1])
+    n = 1 + (len(x) - win) // hop
+    if n <= 0:
+        return np.zeros((0, 19)), np.zeros(0)
+    def mel(h): return 2595 * np.log10(1 + h / 700)
+    def hz(m): return 700 * (10 ** (m / 2595) - 1)
+    pts = hz(np.linspace(mel(60), mel(7600), 42))
+    b = np.floor((n_fft + 1) * pts / sr).astype(int)
+    fb = np.zeros((40, n_fft // 2 + 1))
+    for i in range(1, 41):
+        l, c, r = b[i - 1], b[i], b[i + 1]
+        fb[i - 1, l:c] = (np.arange(l, c) - l) / max(c - l, 1)
+        fb[i - 1, c:r] = (r - np.arange(c, r)) / max(r - c, 1)
+    out_c, out_e = [], []
+    for k in range(0, n, 20000):  # in Blöcken, damit lange Aufnahmen in den Speicher passen
+        idx = np.arange(win)[None, :] + hop * np.arange(k, min(n, k + 20000))[:, None]
+        spec = np.abs(np.fft.rfft(x[idx] * np.hamming(win), n_fft)) ** 2
+        out_e.append(np.log(spec.sum(1) + 1e-10))
+        out_c.append(dct(np.log(spec @ fb.T + 1e-10), type=2, axis=1, norm="ortho")[:, 1:20])
+    return np.vstack(out_c), np.concatenate(out_e)
+
+
+def _gmm(X, k=16, it=25):
+    import numpy as np
+    rng = np.random.default_rng(0)
+    mu = X[rng.choice(len(X), k, replace=False)]; var = np.tile(X.var(0), (k, 1)); w = np.ones(k) / k
+    for _ in range(it):
+        ll = _ll(X, w, mu, var, komp=True)
+        r = np.exp(ll - ll.max(1, keepdims=True)); r /= r.sum(1, keepdims=True)
+        nk = r.sum(0) + 1e-6
+        w = nk / nk.sum(); mu = (r.T @ X) / nk[:, None]; var = (r.T @ X ** 2) / nk[:, None] - mu ** 2 + 1e-3
+    return w, mu, var
+
+
+def _ll(X, w, mu, var, komp=False):
+    import numpy as np
+    ll = (-0.5 * (((X[:, None, :] - mu[None]) ** 2) / var[None]).sum(2)
+          - 0.5 * np.log(2 * np.pi * var).sum(1)[None] + np.log(w)[None])
+    if komp:
+        return ll
+    m = ll.max(1, keepdims=True)
+    return (m + np.log(np.exp(ll - m).sum(1, keepdims=True)))[:, 0]
+
+
+def stimmabdruck(a):
+    import numpy as np
+    with tempfile.TemporaryDirectory() as d:
+        x = _ton(a.quelle, d)
+    C, E = _mfcc(x)
+    laut = E > (np.percentile(E, 90) - 6)            # Pausen und Rauschen raus
+    def rahmen(sp):
+        r0, r1 = (sec(v) for v in sp.split("-"))
+        return slice(int(r0 * 100), int(r1 * 100))
+    refs = {}
+    for r in a.ref:
+        name, spans = r.split("=", 1)
+        for sp in spans.split(","):
+            sl = rahmen(sp)
+            refs.setdefault(name, []).append(C[sl][laut[sl]])
+    if len(refs) < 2:
+        sys.exit("Mindestens zwei Sprecher mit --ref angeben.")
+    alle = np.vstack([np.vstack(v) for v in refs.values()])
+    MU, SD = alle.mean(0), alle.std(0) + 1e-6
+    modelle = {n: _gmm((np.vstack(v) - MU) / SD) for n, v in refs.items()}
+    print("Referenzen: " + " · ".join(f"{n} {sum(len(v) for v in vs) / 100:.0f} s" for n, vs in refs.items()))
+    per = int(a.fenster * 100)
+    def zuordnen(t0, t1):
+        out = []
+        for i in range(int(t0 * 100), int(t1 * 100), per):
+            sl = slice(i, i + per); k = laut[sl]
+            if k.sum() < per * 0.3:
+                continue
+            Xs = (C[sl][k] - MU) / SD
+            sc = {n: _ll(Xs, *m).mean() for n, m in modelle.items()}
+            out.append((i / 100, max(sc, key=sc.get)))
+        return out
+    for t in a.test or []:
+        name, sp = t.split("=", 1)
+        r0, r1 = (sec(v) for v in sp.split("-"))
+        res = zuordnen(r0, r1)
+        print(f"Test {name} {sp}: {sum(1 for _, n in res if n == name)}/{len(res)} Fenster richtig")
+    t0 = sec(a.von) if a.von else 0
+    t1 = sec(a.bis) if a.bis else len(E) / 100
+    res = zuordnen(t0, t1)
+    strecken = []
+    for t, n in res:
+        if strecken and strecken[-1][2] == n:
+            strecken[-1][1] = t + a.fenster
+        else:
+            strecken.append([t, t + a.fenster, n])
+    geaendert = True
+    while geaendert and len(strecken) > 1:   # kurze Strecken dem längeren Nachbarn zuschlagen
+        geaendert = False
+        for i, s_ in enumerate(strecken):
+            if s_[1] - s_[0] < a.glatt:
+                j = i - 1 if i > 0 else i + 1
+                strecken[j][0] = min(strecken[j][0], s_[0]); strecken[j][1] = max(strecken[j][1], s_[1])
+                strecken.pop(i); geaendert = True
+                break
+        neu = []
+        for s_ in strecken:
+            if neu and neu[-1][2] == s_[2]:
+                neu[-1][1] = s_[1]
+            else:
+                neu.append(s_)
+        strecken = neu
+    tx = cues(a.transkript) if a.transkript else []
+    print(f"\n{'von':>8} {'bis':>8} {'Sprecher':<12}  Textanfang")
+    for s0, s1, n in strecken:
+        text = " ".join(t for c0, t in tx if s0 <= c0 < s1)[:70]
+        print(f"{hms(s0):>8} {hms(s1):>8} {n:<12}  {text}")
+    print(f"\nStrecken unter {a.glatt:g} s sind dem Nachbarn zugeschlagen. An den Wechseln den Inhalt mitlesen.")
+
+
 REAKT = re.compile(r"reag|reakt|react|kommentier|analysier[et] .*vortrag|spricht:|rechnet .*ab|\| ?\w+ reagiert", re.I)
 
 
@@ -293,4 +425,10 @@ if __name__ == "__main__":
     s.add_argument("--transkript"); s.add_argument("--von"); s.add_argument("--bis")
     s.add_argument("--ref", action="append", help="Name=von-bis an einer eindeutigen Stelle, mehrfach")
     s.add_argument("--schritt", type=float, default=1.0); s.set_defaults(f=stimmlage)
+    s = sub.add_parser("stimmabdruck"); s.add_argument("quelle", help="YouTube-URL/ID oder lokale Ton-/Videodatei")
+    s.add_argument("--ref", action="append", required=True, help="Name=von-bis[,von-bis] an sicheren Stellen, je Sprecher")
+    s.add_argument("--test", action="append", help="Name=von-bis an weiteren sicheren Stellen: Trefferquote")
+    s.add_argument("--transkript"); s.add_argument("--von"); s.add_argument("--bis")
+    s.add_argument("--fenster", type=float, default=3.0); s.add_argument("--glatt", type=float, default=6.0)
+    s.set_defaults(f=stimmabdruck)
     a = p.parse_args(); a.f(a)

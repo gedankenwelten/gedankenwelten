@@ -2,7 +2,7 @@
 title: "Geopolitik"
 date: 2026-10-28
 erstellt: 2026-10-28
-aktualisiert: 2026-11-26
+aktualisiert: 2026-12-02
 description: "„Die Starken tun, was sie können, die Schwachen erleiden, was sie müssen“ — ein Satz von 416 v. Chr., der bis heute wie ein Naturgesetz klingt. Fünf offene Fragen dazu, ob er eins ist."
 raetsel: "Auf der Karte war die Insel klein. Auf der Insel war sie alles."
 panorama-art: wachsend
@@ -59,6 +59,8 @@ Am 20. Januar 2026 hat Kanadas Premierminister Mark Carney in Davos den Satz von
 
 Wer das Recht des Stärkeren mit der Natur begründet, kann sich auf die Biologie nur halb berufen. Sie kennt Kampf und Kooperation, und Martin Nowak nennt fünf Wege, auf denen die Selektion Kooperation hervorbringt ([Nowak 2006](https://doi.org/10.1126/science.1133755), Übersichtsarbeit). Michael Tomasellos Interdependenz-Hypothese lässt menschliche Zusammenarbeit aus gemeinsamer Nahrungssuche entstehen, ihr Hochskalieren auf ganze Gruppen aber aus der Konkurrenz zwischen Gruppen ([Tomasello u. a. 2012](https://doi.org/10.1086/668207), theoretischer Aufsatz). Stephen Jay Gould, der Kropotkins *Mutual Aid* in Teilen rehabilitierte, zog daraus den Schluss, der hier am meisten zählt: Die Natur liefere *„no basis for our moral values“* ([Gould 1988](https://www.marxists.org/subject/science/essays/kropotkin.htm), Essay). Der Sozialdarwinist und der Realist lesen beide ihre Lage in die Natur hinein.
 
+Wie die Gegenseite die Sphären heute ausspricht, zeigte der Gipfel von Shenzhen am 19. November 2026. Gefragt nach einem neuen Jalta, antwortete Putin: „Was war denn schlecht an Jalta?“ Dort habe niemand die Welt in Einflusszonen aufgeteilt, man habe die Realitäten nach dem Krieg festgehalten, „und in den heutigen Konflikten wird man sich mit den Realitäten abfinden müssen“ ([Kreml, Wortprotokoll](http://kremlin.ru/events/president/transcripts/81305), russisch, unsere Übersetzung). Der Historiker Christian Goeschel erkennt in dieser Logik die Großraumlehre Carl Schmitts von 1939 wieder, in der „raumfremde Mächte“ nicht eingreifen dürfen, und den Kern der Achse Rom–Berlin ([[Zeitgeist/Christian Goeschel — Mussolini und Hitler#Die Welt in Sphären|Goeschel]]; den Gipfel selbst kannte er beim Gespräch noch nicht).
+
 **Die Stimmen**
 
 - **[[WDR Europaforum — Frieden schaffen mit immer mehr Waffen#Egon Bahr gegen Butscha|Jan van Aken]]:** Das Sicherheitsdilemma ernst nehmen und Rüstung so bauen, dass sie verteidigen, aber nicht angreifen kann, Egon Bahrs „strukturelle Nichtangriffsfähigkeit“.
@@ -69,6 +71,7 @@ Wer das Recht des Stärkeren mit der Natur begründet, kann sich auf die Biologi
 - **[[Zhao Tingyang, Forst und Williams — Tianxia und die Bedeutungen der Demokratie#Tianxia Die Welt als politischer Ausgangspunkt|Zhao Tingyang]]:** Westliches Denken beginnt beim Einzelnen oder beim Staat und fragt dann nach Kooperation; er beginnt bei der Welt, denn *„existence presupposes co-existence“*.
 - **[[PhoenixRunde — Machtpoker in Peking, Trump trifft Xi#Das Ende der liberalen Globalisierung|Thomas Jäger]]:** Für den Westen war Globalisierung der Zweck, in Peking und Moskau immer ein Mittel zum machtpolitischen Aufstieg, nützlich, solange sie nützte.
 - **[[Michael Hampe — Konkurrenz oder Kooperation#Mäuse im Labyrinth, Mikroben auf dem Thron|Michael Hampe]]:** Die Natur kennt Kampf und Hilfe zugleich; wer aus ihr nur den Kampf herausliest wie der Sozialdarwinismus, begründet Herrschaft mit *„einer falschen Naturwissenschaft“*.
+- **[[Zeitgeist/Christian Goeschel — Mussolini und Hitler#Die Welt in Sphären|Christian Goeschel]]:** Die Aufteilung der Welt in Interessensphären war Carl Schmitts Entwurf und der Kern der Achse Rom–Berlin, die die Ordnung des Völkerbunds durch eine ersetzen wollte, „in der einzig und allein das Recht des Stärkeren galt“; wer auf einen Gipfel von Trump, Xi und Putin hofft, spiele „mit dem Feuer“.
 
 > [!question] Die Reibung
 > Wenn der Satz von Melos ein Naturgesetz wäre, müsste man ihn nicht ständig aussprechen. *Wenn der Realismus vor allem bei denen wirkt, die an ihn glauben, beschreibt der Realist die Welt dann, oder macht er sie?*
@@ -197,7 +200,7 @@ Und manchmal setzen sich die Kleinen wieder an den Tisch. Grönland und Dänemar
 | 21.11.2026 | [[Patrick Kaczmarczyk — Droht die naechste Gaspreiskrise#Nachbesprechung\|Patrick Kaczmarczyk — Droht die nächste Gaspreiskrise?]] | Was können die Kleinen: Abhängigkeit vom US-Flüssiggas (Bundesnetzagentur 2025: 10,3 % der Importe über deutsche Terminals, davon 96 % aus den USA; EU-Zusage 750 Mrd. $), Pipeline gegen Schiff als Knoten nach Farrell & Newman |
 | 21.11.2026 | [[Zeitgeist/auslandsjournal — Trump im Autokraten-Zirkus#Nachbesprechung\|auslandsjournal — Trump im Autokraten-Zirkus]] | Wer sitzt am Tisch: Shenzhen ohne Ukraine und Europa, Kiel Institut 11/2026 (EU über 60 % der Budgethilfe, USA ohne neue Hilfe), Nilsson 2012, Stedman 1997; Stimmen Röller, Keupp |
 | 26.11.2026 | [[Denker/Michael Hampe — Konkurrenz oder Kooperation#Kooperation statt Kampf?\|Michael Hampe — Konkurrenz oder Kooperation]] | Ist das Recht des Stärkeren ein Naturgesetz? Kooperation in der Evolution: Nowak 2006, Tomasello u. a. 2012, Choi & Bowles 2007 (eingeschränkt von von Pein u. a. 2026), Mykorrhiza und die Kritik am Wood Wide Web (Karst u. a. 2023), Gould 1988 über Kropotkin |
-
+| 02.12.2026 | [[Zeitgeist/Christian Goeschel — Mussolini und Hitler#Shenzhen die Bühne von 2026\|Christian Goeschel — Mussolini und Hitler]] | Ist das Recht des Stärkeren ein Naturgesetz? → Shenzhen mit Goeschels Augen: Putins „Was war denn schlecht an Jalta?“, Erklärung vom 19.11. (Immunität, Atomformel), Show als Substanz gegen „Bildtermin“ (Keupp, Steimer) · Goeschel als Stimme |
 ---
 
 ## Verbindungen
