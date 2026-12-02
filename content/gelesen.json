@@ -5,8 +5,8 @@
  "pfade": [
   {
    "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-   "leser": 89,
-   "aufrufe": 103
+   "leser": 88,
+   "aufrufe": 102
   },
   {
    "pfad": "/DenkerVita/Mark-Reicher",
@@ -20,8 +20,8 @@
   },
   {
    "pfad": "/DenkerVita/Manuel-Koschi-Politik",
-   "leser": 45,
-   "aufrufe": 50
+   "leser": 44,
+   "aufrufe": 49
   },
   {
    "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
@@ -404,11 +404,6 @@
      "aufrufe": 5
     },
     {
-     "pfad": "/Denker/Platon-Das-Höhlengleichnis",
-     "leser": 3,
-     "aufrufe": 4
-    },
-    {
      "pfad": "/DenkerVita/Freddy-Leppin",
      "leser": 3,
      "aufrufe": 3
@@ -432,6 +427,11 @@
      "pfad": "/DenkerVita/Giulia-Enders",
      "leser": 2,
      "aufrufe": 4
+    },
+    {
+     "pfad": "/Denker/Platon-Das-Höhlengleichnis",
+     "leser": 2,
+     "aufrufe": 3
     },
     {
      "pfad": "/DenkerVita/Dietmar-Dath",
@@ -615,8 +615,8 @@
    "pfade": [
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 89,
-     "aufrufe": 103
+     "leser": 88,
+     "aufrufe": 102
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -630,8 +630,8 @@
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
-     "leser": 45,
-     "aufrufe": 50
+     "leser": 44,
+     "aufrufe": 49
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",

@@ -421,6 +421,9 @@ python3 .claude/scripts/sprecher_check.py stimmlage "URL" --transkript "DATEI.vt
    Bei Zweiergesprächen mit Mann und Frau (oder deutlich verschiedenen Stimmlagen) zeigt `stimmlage` mit je einer
    Referenzstelle die Wechsel in einem Lauf; an den Kanten trotzdem ins Standbild sehen (seit 20.11.2026, Brown/INET:
    Johnsons Spirale und „moral legitimacy“ standen als Browns Sätze in der Note).
+   Klingen zwei Stimmen ähnlich (zwei Männer, zwei Frauen) und gibt das Bild nichts her, `stimmabdruck` (Klangfarbe statt
+   Grundton) mit langen Referenzen und `--test` an sicheren Stellen; die Zuordnung als `<Präfix>_Sprecher.txt` neben das
+   Transkript legen (seit 02.12.2026, Meller/Michel bei Einmischen!: 108 von 113 Prüffenstern richtig).
 4. **Jedes Zitat mit Sprecher und Zeitmarke** (→ aristoteles, „Was andere sagen: nur mit Zeitmarke“). Ein
    Zitat, das sich keiner Stelle zuordnen lässt, bleibt draußen.
 5. **Synchronisierte und zweisprachige Sendungen** (seit 01.11.2026; Sternstunde, Arte, Talkshows mit
