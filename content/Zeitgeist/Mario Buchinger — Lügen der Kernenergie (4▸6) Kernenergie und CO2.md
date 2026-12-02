@@ -1,8 +1,9 @@
 ---
 date: 2026-03-23
 title: "Mario Buchinger — Lügen der Kernenergie (4/6): Kernenergie ist CO₂-arm"
-description: "Ist Atomstrom CO₂-frei? Mario Buchinger liest die IPCC-Daten genauer, folgt dem Uran durch seinen Lebenszyklus und nennt den Atommüll eine zweite planetare Grenze."
-aktualisiert: 2026-04-05
+description: "Atomstrom ist nicht CO₂-frei, sagt Mario Buchinger, und hat recht. Nach dem Weltklimarat liegt er aber etwa gleichauf mit Wind. Dazu Uran, Atommüll und eine Warnung für die Zukunft."
+aktualisiert: 2026-12-02
+raetsel: "Wie warnt man jemanden, der unsere Sprache nie gehört haben wird?"
 tags:
   - zeitgeist
   - kernenergie
@@ -13,7 +14,7 @@ tags:
   - atommüll
   - ipcc
   - uran
-  - year-2024
+  - year-2025
 aliases:
   - Buchinger Kernenergie CO2
   - Lügen Kernenergie 4
@@ -31,11 +32,15 @@ aliases:
 
 </details>
 
+> [!abstract] Worum es geht
+> Ist Atomstrom CO₂-frei? Nein, sagt Mario Buchinger, keine Stromquelle ist das, und darin hat er recht. Den Medianwert des Weltklimarats von 12 Gramm je Kilowattstunde hält er für missbraucht und setzt einen Mittelwert von 66 Gramm dagegen, der aus einer älteren Studie stammt. Nach dem Weltklimarat liegt Atomstrom etwa gleichauf mit Windstrom. Tragfähiger sind seine anderen Punkte: Kosten, Uran aus wenigen Ländern und ein Abfall, vor dem man Menschen in hunderttausend Jahren noch warnen muss.
+
 Quelle: [Lügen der Kernenergie — Folge 4/6](https://www.youtube.com/watch?v=3sc6b0Wf0FQ) (#RestartThinking)
 Serie: [[Mario Buchinger — Es gibt keine Renaissance der Kernenergie]]
 
 > [!info] Wer spricht?
-> **Mario Buchinger** — Physiker, Transformationsexperte, #RestartThinking (Österreich). Diese Folge ist die vierte von sechs in der Serie *GesternKleber Fails: Lügen der Kernenergie*, in der Buchinger die gängigsten Pro-AKW-Argumente systematisch widerlegt.
+> **Mario Buchinger** — promovierter Physiker aus Göttingen, früher bei Daimler und Bosch Rexroth, heute Berater mit dem RestartThinking Institut in Tirol; seine Beratung arbeitet auch an Energieprojekten. Diese Folge ist die vierte von sechs in der Serie *Lügen der Kernenergie* im Format #GesternKleber Fails (August 2025), in der er gängige Pro-AKW-Argumente widerlegen will.
+> → [[DenkerVita/Mario Buchinger|DenkerVita]]
 
 ---
 
@@ -44,7 +49,6 @@ Serie: [[Mario Buchinger — Es gibt keine Renaissance der Kernenergie]]
 ### Lüge Nr. 4: „Kernenergie ist CO₂-frei"
 
 [▶ 3:06](https://www.youtube.com/watch?v=3sc6b0Wf0FQ&t=186)
-
 
 Die Behauptung, Kernenergie sei CO₂-frei, ist nach Buchinger schon logisch unhaltbar: **Keine Energieform ist CO₂-frei.** Die sinnvolle Frage ist, ob eine Energiequelle ihren Treibhausgasrucksack — der beim Bau, Betrieb und Abbau entsteht — über die Lebensdauer kompensieren kann.
 
@@ -57,14 +61,15 @@ Die Behauptung, Kernenergie sei CO₂-frei, ist nach Buchinger schon logisch unh
 
 [▶ 6:08](https://www.youtube.com/watch?v=3sc6b0Wf0FQ&t=368)
 
-
 Die Pro-AKW-Community zitiert selektiv aus dem **IPCC AR5** (Fünfter Sachstandsbericht, 2014/15):
 
 - Sie verwenden den **Medianwert** von **12 g CO₂-Äquivalenten/kWh** für Kernenergie.
-- Sie ignorieren die extreme **Schwankungsbreite**: Der AR5 enthält auch Werte von 3,7 g bis über 110 g/kWh.
-- Der Median ist nicht der arithmetische Durchschnitt — er sagt nichts darüber aus, welche Werte im Einzelfall realistisch sind.
+- Sie übersehen die **Schwankungsbreite**: Der AR5 nennt für Kernkraft Werte von 3,7 bis 110 g/kWh.
+- Der Median ist der mittlere Wert aller Studien, der Größe nach sortiert, kein Durchschnitt.
 
-Eine Metastudie von **2021** (in Buchingers Quellenverzeichnis) fasst den Forschungsstand zusammen:
+Das stimmt alles. Auch bei den Erneuerbaren gebe es „ein paar Ausreißer“, räumt er ein, die Werte nennt er nicht: Wind an Land liegt dort im Median bei 11 g, Wind auf See bei 12 g, Photovoltaik bei 41 bis 48 g, und die Spanne der Freiflächen-PV (18 bis 180 g) ist breiter als die der Kernkraft ([IPCC 2014](https://www.ipcc.ch/site/assets/uploads/2018/02/ipcc_wg3_ar5_annex-iii.pdf), Weltklimarat).
+
+Als neueren Stand zitiert Buchinger eine „Publikation aus dem Jahr 2021" *(die Zahlen stammen aus einer Übersicht von 2008, älter als der AR5 → [[#Faktencheck|Faktencheck]])*:
 
 | Metrik | Wert |
 |---|---|
@@ -74,14 +79,16 @@ Eine Metastudie von **2021** (in Buchingers Quellenverzeichnis) fasst den Forsch
 
 Die Bandbreite bleibt so groß, weil sie von zwei schwer berechenbaren Faktoren abhängt:
 1. **Uranqualität und Herkunft** — Je geringer der Erzgehalt, desto mehr Energie (und CO₂) für die Aufbereitung.
-2. **Rückbau und Entsorgung** — Diese Kosten sind für kein einziges AKW der Welt vollständig abgeschlossen oder berechnet.
+2. **Rückbau und Entsorgung**, deren Emissionen man noch nicht kenne, sagt Buchinger. Für die Endlagerung stimmt das; zurückgebaut wurden dagegen schon ganze Anlagen, in Deutschland etwa Niederaichbach, Kahl und Großwelzheim ([GRS](https://www.grs.de/de/aktuelles/wissensdossiers/stilllegung-der-letzte-lebensabschnitt-eines-kernkraftwerks)).
 
 ---
+
+> [!question] Weitergedacht
+> Beide Seiten greifen in dieselbe Tabelle und ziehen die Zahl heraus, die ihnen passt. *Woran erkennt man als Laie, welcher Wert der belastbare ist, ohne selbst Lebenszyklusanalysen lesen zu können?*
 
 ### Was der IPCC AR6 wirklich sagt
 
 [▶ 10:41](https://www.youtube.com/watch?v=3sc6b0Wf0FQ&t=641)
-
 
 Der neueste IPCC-Bericht (AR6, 2021–2023) bewertet Energiequellen nach ihrem **Beitrag zur Treibhausgasreduktion** in Relation zu den **Kosten**:
 
@@ -91,6 +98,8 @@ Der neueste IPCC-Bericht (AR6, 2021–2023) bewertet Energiequellen nach ihrem *
 
 > Kernenergie ist sauberer als Kohle oder Gas — was laut Buchinger „keine Kunst ist" — aber sie kann mit Erneuerbaren **nie mithalten**.
 
+Die Abbildung, auf die er sich stützt, zeigt das Minderungspotenzial bis 2030. Im Energiekapitel desselben Berichts steht auch: Kernkraft könne kohlenstoffarme Energie in großem Maßstab liefern, mit hoher Sicherheit, leide aber unter Kostenüberschreitungen, hohem Kapitalbedarf und der ungelösten Endlagerung ([IPCC 2022](https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Chapter06.pdf), Weltklimarat).
+
 ---
 
 ### Warum der CO₂-Rucksack bei Kernenergie nie endet: Uran
@@ -98,11 +107,11 @@ Der neueste IPCC-Bericht (AR6, 2021–2023) bewertet Energiequellen nach ihrem *
 Uran wächst nicht auf Bäumen:
 
 - In der Natur dominiert **Uran-238**, das nicht spaltbar ist und für AKWs nicht genutzt werden kann.
-- Es muss auf **6–10 % Uran-235** angereichert werden (für Kernwaffen: 80–90 %).
+- Es muss angereichert werden, laut Buchinger auf „etwa 6 bis 10 %“ Uran-235 *(für Leichtwasserreaktoren sind es 3 bis 5 % → [[#Faktencheck|Faktencheck]])*, für Kernwaffen auf 80 bis 90 %.
 - Die Anreicherung erfolgt über **Zentrifugen** — energieintensiv, mit CO₂-Rucksack.
 - Ein Brennstab muss nach ca. **5 Jahren** ausgetauscht werden. Das Nachfüttern mit frischem Uran läuft über die gesamte Betriebszeit.
-- Eine Wiederaufbereitung alter Brennstäbe ist theoretisch möglich — findet in der Praxis kaum statt, weil sie sich **nicht rechnet**.
-- Hauptlieferländer: **Kasachstan, Russland** — also dieselbe geopolitische Abhängigkeit, die man bei fossilen Energien kritisiert.
+- Wiederaufarbeitung finde nicht statt, weil sie sich **nicht rechne**, sagt Buchinger *(in La Hague und Sellafield wird wiederaufgearbeitet, wirtschaftlich attraktiv ist es tatsächlich kaum → [[#Faktencheck|Faktencheck]])*.
+- Das Uran komme oft aus „dubiosen Ländern wie z. B. Kasachstan oder Russland". In die EU lieferten 2025 vor allem Kanada und Kasachstan, Russland stand für knapp 16 % des Natururans ([WNN 2026](https://www.world-nuclear-news.org/articles/us-eu-bodies-report-on-nuclear-fuel-market-situation)).
 
 ---
 
@@ -110,39 +119,53 @@ Uran wächst nicht auf Bäumen:
 
 [▶ 13:43](https://www.youtube.com/watch?v=3sc6b0Wf0FQ&t=823)
 
+Jenseits der CO₂-Bilanz verweist Buchinger auf eine weitere **planetare Grenze** des Stockholm Resilience Centre: das Einbringen **neuartiger Substanzen** in die Natur, zu denen er radioaktive Stoffe zählt. Als überschritten gilt diese Grenze seit einer Studie von 2022, die das allerdings mit der Flut an Chemikalien begründet und Plastik hervorhebt; Atommüll nennt sie in ihrer Zusammenfassung nicht ([Persson u. a. 2022](https://doi.org/10.1021/acs.est.1c04158)).
 
-Jenseits der CO₂-Bilanz verletzt Kernenergie eine weitere **planetare Grenze** des Stockholm Resilience Institute: das Einbringen **neuartiger Substanzen** in die Natur. Radioaktivität ist explizit Teil davon.
+- Uran-235 hat eine Halbwertszeit von **704 Millionen Jahren**, sagt Buchinger. Gefährlich machen den hochradioaktiven Abfall allerdings vor allem Spaltprodukte und Transurane: Die meisten zerfallen innerhalb weniger Jahre ([ENSI](https://ensi.admin.ch/de/technisches-forum/chemische-zusammensetzung-halbwertszeiten-und-toxizitaet-von-hochaktiven-abfaellen-haa/)), gefährlich bleibt der Abfall trotzdem über Hunderttausende Jahre ([BGE](https://www.bge.de/de/endlagersuche/fragen-und-antworten/)).
+- In Deutschland muss ein Endlager ihn für eine **Million Jahre** sicher einschließen.
+- Ob das gelingt, ist eine Wette, deren Ausgang erst ferne Nachfahren kennen werden.
 
-- Uran-235 hat eine Halbwertzeit von **704 Millionen Jahren**.
-- Atommüll muss über eine **Million Jahre** sicher gelagert werden.
-- Kein einziges Endlager der Welt ist auf diese Zeitskala gesichert.
+**Atomsemiotik:** Ein Forschungsfeld, das fragt, wie man ein Atommülllager so kennzeichnet, dass Lebewesen in 50.000, 300.000 oder 500.000 Jahren die Gefahr noch verstehen. Buchingers Bild: Hätten die Ägypter zur Zeit der großen Pyramiden Atommüll in der Wüste vergraben und mit Hieroglyphen gewarnt, hätte ihn längst ein Archäologe geöffnet. Dass der Müll heute noch „fast genauso" strahlen würde, stimmt nicht, die Aktivität wäre stark gesunken *(→ [[#Faktencheck|Faktencheck]])*; dass er noch gefährlich wäre, schon.
 
-**Atomsemiotik:** Das Forschungsfeld innerhalb der Linguistik, das sich fragt, wie man ein Atommülllager so kennzeichnet, dass Lebewesen in 50.000, 300.000 oder 500.000 Jahren die Gefahr noch verstehen. Sprache ändert sich — Ägyptische Hieroglyphen aus der Zeit der großen Pyramiden (~2000–3000 v. Chr.) wären von der damaligen Gegenwart bis heute schon verfallen. Hätten die Ägypter Atommüll vergraben, wäre er längst aufgegraben worden.
+> [!question] Weitergedacht
+> Kein Zeichen der Menschheit ist so alt, wie das Warnschild über einem Endlager halten müsste. *Ist es klüger, den Ort zu kennzeichnen, oder ihn so gut zu verstecken, dass niemand ihn sucht?*
+
+---
+
+## Was seither geschah
+
+*Stand: 02.12.2026. Das Video erschien im August 2025.*
+
+**Das erste Endlager darf in Betrieb gehen.** Am 22. Oktober 2026 erteilte die finnische Regierung dem Endlager Onkalo bei Olkiluoto die Betriebsgenehmigung, als erstem Endlager für abgebrannte Brennelemente weltweit. Es darf bis zu 6.500 Tonnen Uran aufnehmen, rund 3.300 Behälter, und soll bis in die 2120er Jahre befüllt und dann verschlossen werden ([WNN 2026](https://www.world-nuclear-news.org/articles/posiva-given-go-ahead-to-operate-finnish-used-fuel-repository)). In Deutschland soll der Standort nach jetziger Planung erst zur Mitte des Jahrhunderts feststehen; ursprünglich war 2031 vorgesehen ([BGE](https://www.bge.de/de/endlagersuche/fragen-und-antworten/)).
+
+**Uran aus Russland, weniger als gedacht, mehr als gewollt.** 2025 kam das Natururan für die EU vor allem aus Kanada und Kasachstan; der Anteil russischer Herkunft lag bei knapp 16 %. Bis Ende 2025 hatten alle Betreiber russischer Reaktoren vom Typ WWER in der EU Lieferverträge mit anderen Herstellern, die EU-Kommission will russische Kernbrennstoffe ganz ersetzen ([WNN 2026](https://www.world-nuclear-news.org/articles/us-eu-bodies-report-on-nuclear-fuel-market-situation)).
+
+**Das grüne Etikett hält vorerst.** Das Gericht der EU wies am 10. September 2025 Österreichs Klage gegen die Einstufung von Kernenergie und Gas als nachhaltige Investitionen ab ([EuG 2025](https://curia.europa.eu/jcms/upload/docs/application/pdf/2025-09/cp250113de.pdf)). Österreich legte Rechtsmittel beim Europäischen Gerichtshof ein ([BMLUK 2025](https://www.bmluk.gv.at/service/presse/klima-umwelt/2025/oesterreich-legt-rechtsmittel-gegen-taxonomie-urteil-ein.html)); entschieden ist das noch nicht.
 
 ---
 
 ## Faktencheck
 
 > [!success] Bestätigt: IPCC AR5 enthält Medianwert 12 g CO₂-Äq./kWh für Kernenergie
-> Dieser Wert ist tatsächlich im AR5 dokumentiert. Buchingers Einordnung — dass er nur der Medianwert einer sehr breiten Streuung ist — ist methodisch korrekt und entscheidend für die Interpretation.
+> Dieser Wert ist tatsächlich im AR5 dokumentiert. Dass er der Median einer breiten Streuung ist, sagt Buchinger zu Recht; der Median ist aber gerade die Kennzahl, die gegen Ausreißer in beide Richtungen schützt, und er liegt gleichauf mit Wind.
 
-> [!success] Bestätigt: Schwankungsbreite 1,4–288 g CO₂-Äq./kWh (Stand 2021)
-> Die hohe Varianz in Lebenszyklusanalysen für Kernenergie ist gut belegt und in der Fachliteratur anerkannt. Die Haupttreiber — Uranqualität und unbekannte Rückbaukosten — sind reale methodische Probleme.
+> [!danger] Falsch: 1,4 bis 288 g, im Mittel 66 g, sei der Stand von 2021
+> Genau diese Werte, 1,4 bis 288 g und ein Mittelwert von 66 g, stammen aus einer Übersicht des Energieforschers Benjamin Sovacool von 2008, der 19 Lebenszyklusstudien auswertete ([Sovacool 2008](https://doi.org/10.1016/j.enpol.2008.04.017), Übersichtsarbeit). Sie sind also älter als der AR5, den Buchinger als veraltet abtut, und nicht methodisch angeglichen; am oberen Ende stehen Studien, die schlechte Uranerze annehmen, Sovacool nennt als Beispiel eine mit 112 bis 166 g. Die Arbeit von 2021 in Buchingers Quellenverzeichnis behandelt, wie viel Kernkraft zum Klimaschutz beitragen kann, nicht neue Lebenszykluswerte ([Muellner u. a. 2021](https://doi.org/10.1016/j.enpol.2021.112363)). Dass die Werte je nach Uranerz und Annahmen stark streuen, ist richtig.
 
-> [!success] Bestätigt: IPCC AR6 zeigt marginalen Beitrag von Kernenergie zur Treibhausgasreduktion
-> Im AR6 (Mitigationsband, 2022) wird Kernenergie explizit mit kleinem Reduktionspotenzial bei hohen Kosten dargestellt. Der Vergleich mit Wind/Solar ist korrekt wiedergegeben.
+> [!success] Bestätigt, mit Ergänzung: Im AR6 liegt Kernkraft bis 2030 hinter Wind und Sonne
+> In der Übersicht der Minderungsoptionen bis 2030 (Abbildung SPM.7) hat Kernenergie ein deutlich kleineres und teureres Potenzial als Wind- und Solarenergie; die Kosten für die Langzeitlagerung des Atommülls sind darin eingerechnet ([IPCC 2022](https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_SummaryForPolicymakers.pdf)). „Marginal" ist Buchingers Wort. Das Energiekapitel urteilt ausgewogener: „Nuclear power can deliver low-carbon energy at scale (high confidence)", zugleich mit Kostenüberschreitungen, hohem Investitionsbedarf, offener Endlagerung und wechselnder Akzeptanz ([IPCC 2022, Kap. 6](https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Chapter06.pdf)).
 
-> [!success] Bestätigt: Uran-235 muss auf 6–10 % angereichert werden
-> Technisch korrekt. Zivile Leichtwasserreaktoren benötigen auf ~3–5 % angereichertes Uran (Buchinger nennt 6–10 % — leicht hoch, aber in der Größenordnung korrekt). Waffengrade liegt bei >90 %.
+> [!warning] Vereinfacht: Anreicherung auf „6 bis 10 %"
+> Natururan enthält etwa 0,7 % Uran-235; für Leichtwasserreaktoren wird es auf etwa 3 bis 5 % angereichert ([urantransport.de](https://urantransport.de/hintergrund/uran-ein-rundgang-zum-thema/3-urananreicherung/)). Buchingers Wert ist rund doppelt so hoch. Für sein Argument, dass Anreicherung Energie kostet und immer wieder neu anfällt, ändert das wenig.
 
-> [!success] Bestätigt: Atommüll strahlt über sehr lange Zeiträume, kein gesichertes Endlager existiert
-> Kein Land der Welt hat ein betriebenes, auf geologische Zeitskalen gesichertes Endlager für hochradioaktiven Abfall. Finnland ist am weitesten (Onkalo), aber noch nicht abgeschlossen.
+> [!success] Bestätigt, Stand Dezember 2026: Ein erstes Endlager hat die Betriebserlaubnis
+> Am 22. Oktober 2026 erteilte die finnische Regierung dem Endlager Onkalo als erstem der Welt die Betriebsgenehmigung für abgebrannte Brennelemente, für bis zu 6.500 Tonnen Uran aus Olkiluoto und Loviisa; eingelagert werden soll bis in die 2120er Jahre ([WNN 2026](https://www.world-nuclear-news.org/articles/posiva-given-go-ahead-to-operate-finnish-used-fuel-repository)). Ob es eine Million Jahre hält, kann niemand prüfen. In Deutschland rechnet das Umweltministerium mit einer Standortentscheidung zur Mitte des Jahrhunderts ([BGE](https://www.bge.de/de/endlagersuche/fragen-und-antworten/)).
 
 > [!warning] Vereinfacht: „Kernenergie kann CO₂-Rucksack nie kompensieren"
 > Buchinger meint damit, dass der Rucksack durch kontinuierlichen Uranbedarf fortlaufend neu entsteht — das ist korrekt. Allerdings ist die Aussage im strengen Sinne unscharf: Eine einzelne Kilowattstunde Kernstrom hat über die Betriebszeit deutlich weniger CO₂-Rucksack als Kohle. Der Punkt ist, dass Erneuerbare schneller und vollständiger amortisieren.
 
-> [!warning] Vereinfacht: Arithmetischer Durchschnitt von 66 g CO₂-Äq./kWh als Realwert
-> Dieser Wert ist der Durchschnitt über eine sehr breite Studienauswahl — er ist nicht der „typische" Wert. Je nach Anlage, Uranquelle und Berechnungsgrundlage kann der reale Wert deutlich darunter oder darüber liegen. Für ein modernes AKW mit europäischen Erzen liegt er realistisch bei 30–60 g — immer noch deutlich höher als Wind/PV (4–12 g), aber nicht automatisch bei 66 g.
+> [!warning] Vereinfacht: 66 g als typischer Wert
+> Ein Mittelwert über 19 Studien von sehr unterschiedlicher Güte ist kein typischer Wert. Der Weltklimarat nennt im AR5 für Kernkraft einen Median von 12 g CO₂-Äquivalent je Kilowattstunde, für Wind an Land 11 g, auf See 12 g und für Photovoltaik 41 bis 48 g ([IPCC 2014](https://www.ipcc.ch/site/assets/uploads/2018/02/ipcc_wg3_ar5_annex-iii.pdf), Weltklimarat). Nach diesen Zahlen ist Atomstrom im Lebenszyklus etwa so klimafreundlich wie Windstrom. Buchingers stärkeres Argument liegt anderswo: bei Kosten und Bauzeit, also dabei, wie viel CO₂ ein Euro oder ein Jahr vermeidet.
 
 ---
 
@@ -150,20 +173,30 @@ Jenseits der CO₂-Bilanz verletzt Kernenergie eine weitere **planetare Grenze**
 
 ### → [[Mario Buchinger — Es gibt keine Renaissance der Kernenergie]]
 
-Hauptnote zur Serie. Diese Folge vertieft Falschaussage 3 aus dem Überblicksvideo und liefert die methodische Detailarbeit zur CO₂-Bilanz, auf die die Hauptnote verweist.
+Buchingers Überblicksvideo vom März 2026 fasst die Serie zusammen; seine „Falschaussage 3" greift diese Folge auf.
 
 ### → [[Dietrich Bonhoeffer — Theorie der Dummheit]]
 
-Die Frustration Buchingers über das ständige Wiederholen längst widerlegter Argumente (IPCC AR5 Median, „CO₂-frei") illustriert Bonhoeffers Diagnose: Wer etwas nicht wahrhaben will, lässt Fakten nicht an sich heran.
+Buchinger ärgert sich über Argumente, die immer wiederkehren, etwa „CO₂-frei". Bonhoeffers Diagnose, dass Fakten nicht durchdringen, wo jemand etwas nicht wahrhaben will, gilt dabei in beide Richtungen: Der AR5-Median, den er für missbraucht hält, ist bis heute nicht widerlegt.
 
 ### → [[Rainer Mausfeld — Warum schweigen die Lämmer]]
 
-Die selektive Nutzung wissenschaftlicher Daten (nur der Medianwert, nicht die Streuung) ist eine klassische Form von Agenda-Setting, wie Mausfeld sie als Kerntechnik politischer Desinformation beschreibt.
+Wer aus einer Tabelle nur die Zahl nimmt, die passt, lenkt den Blick. Das tun hier beide Seiten: die einen mit dem Median, Buchinger mit einem alten Mittelwert. Mausfeld beschreibt solche Lenkung als Meinungsmanagement von oben; die Anwendung auf eine Fachdebatte ist unsere.
 
 ### → [[Andreas Kemper — Technofaschismus und die AfD]]
 
-Kempers Analyse, dass Technologieversprechen als politisches Instrument eingesetzt werden, gilt auch für Kernenergie: Die Verzögerung der Energiewende durch unrealistische Atomversprechen begünstigt den fossilen Status quo.
+Kemper beschreibt, wie Technik zum politischen Instrument wird. Ob Versprechen neuer Reaktoren den Umbau verzögern und so den fossilen Status quo stützen, ist unsere Übertragung auf die Atomdebatte; in seiner Note kommt Kernenergie nicht vor.
 
 ### → [[Breaking Lab — CO2-Geothermie und Factor 2 Energy]]
 
-Direkte Antwort auf Buchingers CO₂-Bilanz-Argumentation: CPG-Geothermie sequestriert CO₂ dauerhaft im Gestein — nicht nur CO₂-arm, sondern aktiv CO₂-senkend, während Kernkraft nur das Netto-CO₂ aus Bau und Uranförderung vermeiden kann.
+Ein Gegenstück zu Buchingers CO₂-Bilanz: CO₂-Geothermie nutzt Kohlendioxid als Wärmeträger, vermeidet Emissionen und soll das CO₂ dabei dauerhaft im Gestein einschließen. Bisher ist das ein Versprechen; die Demonstrationsanlage hat noch keinen Standort.
+
+---
+
+## Weiterdenken
+
+> [!question] Was Sokrates vielleicht gefragt hätte
+> - Wenn Atomstrom im Lebenszyklus etwa so wenig CO₂ ausstößt wie Windstrom: *Bleibt die Frage nach dem Klima dann eine Frage der Gramm, oder wird sie eine Frage von Kosten und Zeit?*
+> - Buchinger verwirft eine Zahl als veraltet und ersetzt sie durch eine ältere. *Wie oft prüfen wir das Alter einer Zahl, die uns recht gibt?*
+> - Uran kommt aus Kanada, Kasachstan und Russland, auch Wind- und Solaranlagen brauchen Rohstoffe aus wenigen Ländern. *Gibt es eine Energie ohne Abhängigkeit, oder nur verschiedene Arten davon?*
+> - Ein Endlager muss eine Million Jahre halten, länger als es Menschen unserer Art gibt. *Was schulden wir jemandem, von dem wir nicht wissen, ob er uns verstehen wird?*

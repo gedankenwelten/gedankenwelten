@@ -196,7 +196,7 @@ Warum geht es hier und dort nicht? Der Manager der Kooperative, Francisco Soto, 
 Das Panorama, zu dem dieser Film gehört. Es stellt die Jungen von den Kakaofeldern neben Kevin in der bolivianischen Silbermine, die Mädchen in fremden Haushalten und die Kinder an den Ziegelöfen — und fragt, warum sie arbeiten und was ihnen hilft. Die Lieferkette für unsere Schokolade ist dort der kleinere, aber sichtbarste Teil.
 
 ### → [[Patrick Legun — Die Ziegelsklaven von Lahore]]
-Dieselbe Rechnung an einem anderen Ort: ein Lohn, der nur aufgeht, wenn Kinder mitarbeiten, eine Schuld, die bindet. In Lahore ist es der Vorschuss des Ofenbesitzers, an der Elfenbeinküste der Vermittler, der dem Vater in Benin das Kind abkauft.
+Dieselbe Rechnung an einem anderen Ort: ein Familienlohn, für den die Kinder mitarbeiten, eine Schuld, die bindet. In Lahore ist es der Vorschuss des Ofenbesitzers, an der Elfenbeinküste der Vermittler, der dem Vater in Benin das Kind abkauft.
 
 ### → [[MONITOR — Fleischindustrie Menschen als Ware]]
 Auch dort ein Vermittler, der Menschen über Grenzen bringt, und ein Abnehmer, der von nichts wissen will. Die Fleischindustrie holt die Arbeiter nach Deutschland, die Schokoladenindustrie lässt die Kinder dort, wo der Kakao wächst. In beiden Fällen endet die Verantwortung an der Stelle, an der ein Unterauftrag beginnt.

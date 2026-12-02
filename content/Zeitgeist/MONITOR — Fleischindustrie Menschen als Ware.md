@@ -1,7 +1,8 @@
 ---
 title: "MONITOR — Wie die Fleischindustrie Menschen zur Ware macht"
 description: "„Drei bestellen, zwei bezahlen“ – ein Mengenrabatt auf Menschen. MONITOR zeigt, wie die Fleischindustrie Arbeiter aus Indien bis Vietnam über Schulden an sich bindet."
-aktualisiert: 2026-08-01
+aktualisiert: 2026-12-02
+raetsel: "Der dritte war umsonst. Seine Mutter hatte ihn mit Gold bezahlt."
 date: 2026-04-20
 tags:
   - zeitgeist
@@ -17,10 +18,23 @@ aliases:
 
 # MONITOR — Wie die Fleischindustrie Menschen zur Ware macht
 
+![[assets/MONITOR-Fleischindustrie-Menschen-als-Ware-banner.jpg|Holzschnitt in Schwarz und Weiß: Eine alte Frau schüttet goldene Armreifen auf den Tisch eines Mannes im Anzug. Daneben tragen Männer in weißen Kitteln Eisenkugeln an Ketten aus einer Fabrik, über deren Tor ein Preisschild 3 für 2 hängt.|1200]]
+
+<details><summary>🎨</summary>
+
+**Frans Masereel** — Holzschnitt, grob gestochene schwarze Flächen, ein einziger Goldton. Links ein Dorf unter Palmen, wo eine Mutter ihren Schmuck an den Vermittler gibt, rechts die Fabrik mit dem Preisschild über dem Tor, dazwischen die Reihe der Männer mit Kugel und Kette. Masereel erzählte in seinen Romanen in Bildern ohne Worte vom Arbeiter zwischen Maschine und Stadt; seine Hand trägt die Kette vom Gold der Familie bis zum Mengenrabatt am Werkstor, ohne dass ein Gesicht erkennbar sein muss.
+
+*Prompt:* Rough black and white woodcut in the style of Frans Masereel, thick gouged lines, heavy black masses, the grain of the woodblock visible. Wide panoramic composition. On the left, a small village house under coconut palms, an old mother pours her golden bangles into the open hands of a broker in a suit sitting at a table with a ledger; the bangles are the only touch of gold colour. A narrow road leads across carved sea waves to the right, where a huge windowless meat factory stands with one tall chimney, its gate a dark open mouth. A long line of tall adult men, young workers in white butcher coats, rubber boots and hairnets, walks bent forward into the gate, each dragging a heavy iron ball on a chain. Above the gate hangs an oversized shop price tag on a string with the words 3 FÜR 2. Cold sky of carved parallel lines. Faces simplified, no photorealism.
+
+</details>
+
+> [!abstract] Worum es geht
+> „Drei bestellen, zwei bezahlen“: Eine Vermittlerin bietet der Fleischindustrie Arbeiter im Mengenrabatt an. MONITOR begleitet junge Männer aus Kerala und Vietnam, deren Familien Gold verkaufen und Kredite aufnehmen, um rund 10.000 Euro Vermittlungsgebühr aufzubringen. In Deutschland stehen sie dann als angebliche Fachkräfte für den Lohn von Hilfsarbeitern am Band. Wer in der Probezeit krank wird, verliert die Stelle und bald auch das Recht zu bleiben, die Schulden behält er. Eine zugespielte Liste führt zu Westfleischs eigener Anwerbung in Vietnam, und der Minister, der einst von „organisierter Verantwortungslosigkeit“ sprach, antwortet nur noch schriftlich.
+
 Quelle: [Wie die Fleischindustrie Menschen zur Ware macht – MONITOR](https://www.youtube.com/watch?v=uwLr_F-jGFQ)
 
 > [!info] Wer spricht?
-> **MONITOR** (WDR/ARD) — Das investigative Politikmagazin des WDR. Autoren: **Luc Oeppert** und **Julius Baumeister**. Experten im Beitrag: Gewerkschafter **Sebastian Zöppel** (NGG Osnabrück), Pfarrer **Peter Kossen** (Lengerich, langjähriger Beobachter der Fleischindustrie), Menschenrechtsexpertin **Mimi Wu**. Im Fokus: **Westfleisch** (einer der größten Fleischkonzerne Europas), Vermittlerin **Janan S.** (GG&C GmbH) und anonymisierte Arbeiter aus Indien und Vietnam. Stand: 20.04.2026.
+> **MONITOR** (WDR/ARD) — Das investigative Politikmagazin des WDR. Autoren: **Luc Oeppert** und **Julius Baumeister**. Experten im Beitrag: Gewerkschafter **Sebastian Zöppel** (NGG Osnabrück), Pfarrer **Peter Kossen** (Lengerich, langjähriger Beobachter der Fleischindustrie), Menschenrechtsexpertin **Mimi Vu** (Raise Partners, Vietnam). Im Fokus: **Westfleisch** (einer der größten Fleischkonzerne Europas), Vermittlerin **Janan S.** (GG&C GmbH) und anonymisierte Arbeiter aus Indien und Vietnam. Stand: 20.04.2026.
 
 ---
 
@@ -40,6 +54,9 @@ Was diese Recherche von früheren Enthüllungen unterscheidet: Es geht nicht meh
 
 > [!note] Eigene Einschätzung
 > Das Fachkräfteeinwanderungsgesetz war als Fortschritt gedacht — offene Türen für qualifizierte Menschen. Was MONITOR zeigt, ist die dunkle Seite dieser Offenheit: Ohne flankierende Schutzmaßnahmen wird ein Einwanderungsgesetz zum Werkzeug der Ausbeutung. Die Akademiker-Klausel entpuppt sich als Feigenblatt — sie qualifiziert auf dem Papier, was am Fließband dann irrelevant ist.
+
+> [!question] Weitergedacht
+> Ein Gesetz, das Qualifikation belohnen will, macht einen Informatiker zum Hilfsarbeiter mit Fleischer-Visum. *Liegt der Fehler im Gesetz oder in seinem Vollzug, und wer müsste ihn eigentlich bemerken?*
 
 ### Die Ökonomie der Abhängigkeit
 
@@ -63,9 +80,12 @@ Ein Mengenrabatt auf Menschen. Was als Supermarkt-Sprache daherkommt, offenbart 
 > [!note] Eigene Einschätzung
 > Hier zeigt sich, was Marx mit der *Verdinglichung* des Arbeiters meinte — nicht als abstrakte Theorie, sondern als konkrete Geschäftspraxis im Jahr 2026. Die Sprache verrät alles: „Kandidaten", „Vermittlungsgebühr", „kein Risiko", „kostenlos". In dieser Sprache gibt es keine Menschen mehr, nur noch Posten auf einer Rechnung.
 
+> [!question] Weitergedacht
+> Kaum einer ihrer Sätze wäre für sich genommen verboten. *Woran erkennt man Unrecht, das in der Sprache des Kundendienstes daherkommt, wenn außer Reportern mit falschem Namen niemand mithört?*
+
 ### Westfleisch und die organisierte Ahnungslosigkeit
 
-[▶ 10:19](https://www.youtube.com/watch?v=uwLr_F-jGFQ&t=619) — Westfleisch reagiert auf die Recherche mit einem klassischen Muster: Man zeigt sich *„schockiert"*, distanziert sich von den Agenturen, verspricht Besserung. Man wolle zukünftig Bewerbende *„vor unseriös agierenden lokalen Agenturen schützen"*. Menschenrechtsexpertin Mimi Wu durchschaut das: *„Die Unternehmen tragen die Verantwortung. Sie können nicht einfach sagen, oh, ich weiß von nichts."*
+[▶ 10:19](https://www.youtube.com/watch?v=uwLr_F-jGFQ&t=619) — Westfleisch reagiert auf die Recherche mit einem klassischen Muster: Man zeigt sich *„schockiert"*, distanziert sich von den Agenturen, verspricht Besserung. Man wolle zukünftig Bewerbende *„vor unseriös agierenden lokalen Agenturen schützen"*. Menschenrechtsexpertin Mimi Vu durchschaut das: *„Die Unternehmen tragen die Verantwortung. Sie können nicht einfach sagen, oh, ich weiß von nichts."*
 
 [▶ 17:32](https://www.youtube.com/watch?v=uwLr_F-jGFQ&t=1052) — Doch dann der Wendepunkt der Recherche: Eine geheime, von Westfleisch selbst angefertigte Liste wird den Reportern zugespielt. Darauf stehen Namen vietnamesischer Arbeiter — und an wen sie für die Vermittlung tausende Euro gezahlt haben. Darunter: eine hochrangige Managerin von *Westfleisch Vietnam*, also von Westfleischs eigener Recruiting-Struktur. Das Unternehmen, das sich von Vermittlungsagenturen distanziert, betreibt offenbar *selbst* das Geschäft.
 
@@ -86,6 +106,25 @@ Ein Mengenrabatt auf Menschen. Was als Supermarkt-Sprache daherkommt, offenbart 
 
 Das ist die eigentliche Botschaft des Films: Nicht einzelne „schwarze Schafe" sind das Problem, sondern ein System, das Ausbeutung nicht als Betriebsunfall produziert, sondern als Geschäftsmodell. Der Preiskampf im Supermarktregal endet am Fließband einer Fleischfabrik in Ostwestfalen, wo ein indischer Informatiker mit 10.000 Euro Schulden Fleisch schneidet, bis seine Hände nicht mehr können.
 
+> [!question] Weitergedacht
+> Kossen erinnert daran, dass die Branche früher gut bezahlte. *Wie viel teurer müsste ein Kilo Fleisch werden, damit das wieder gilt, und wer von uns würde es dann noch kaufen?*
+
+---
+
+## Was seither geschah
+
+*Stand: 02.12.2026*
+
+**Westfleisch antwortet.** Am Tag nach der Ausstrahlung sprach Personalvorstand Carsten Schruck mit [top agrar](https://www.topagrar.com/markt/news/westfleisch-wir-stehen-fur-unsere-mitarbeitenden-ein-20024952.html). Den Vorwurf der Ausbeutung weist er zurück. Er bestätigt aber, dass lokale Agenturen Bewerbern „teils fünfstellige Beträge bis zu 15.000 €“ abverlangt hätten, entgegen den Verträgen mit der beauftragten Vermittlungsfirma, von der sich Westfleisch getrennt habe. Künftig schicke das Unternehmen eigene Leute nach Indien und Vietnam und beschränke die Kosten auf Reise und Visum, mit Quittung. Mit Betriebsrat und externem Ombudsmann setze man ein finanzielles Unterstützungspaket für Betroffene auf, teils sei schon gezahlt. Damals arbeiteten 231 Menschen aus Vietnam und 196 aus Indien bei Westfleisch. Zu den Vermittlungspauschalen, die Westfleisch in Vietnam nach eigener Bestätigung gegenüber MONITOR selbst erhoben hatte ([tagesschau.de](https://www.tagesschau.de/investigativ/monitor/fleischindustrie-arbeitskraefte-ausbeutung-100.html)), sagt das Interview nichts. Wie groß das Paket wurde und wer es bekam, haben wir nicht gefunden.
+
+**Der Minister bleibt dabei.** Auf Anfrage sah Karl-Josef Laumann keinen Grund, die rechtlichen Rahmenbedingungen zu ändern ([tagesschau.de, 21.04.2026](https://www.tagesschau.de/investigativ/monitor/fleischindustrie-arbeitskraefte-ausbeutung-100.html)). Wer nach der Einreise nicht in einer qualifizierten Beschäftigung eingesetzt oder bezahlt werde, für den liege ein rechtlicher Verstoß vor. Das klingt strenger als Zöppels „bedingt gesehen legal“. Ob ein solcher Verstoß auch bemerkt wird, ist eine andere Frage, und darauf antwortete die Landesregierung im Juni selbst.
+
+**Was das Land weiß.** Die SPD-Abgeordneten Lena Teschlade und Thorsten Klute fragten im Mai im Landtag nach ([Kleine Anfrage 7898](https://opal.landtag.nrw.de/portal/WWW/dokumentenarchiv/Dokument/MMD18-19111.pdf)). Aus der [Antwort der Landesregierung vom 12. Juni](https://opal.landtag.nrw.de/portal/WWW/dokumentenarchiv/Dokument/MMD18-19868.pdf): Von 2021 bis März 2026 berieten die Beratungsstellen 570 Fälle aus der Fleischindustrie, je Fall ein bis drei Menschen. Die Arbeitsschutzverwaltung kontrollierte seit 2021 Betriebe mit mehr als 100 Beschäftigten 1.894-mal und stellte 2.103 Verstöße fest. Wie viele Beschäftigte aus Drittstaaten eine andere Arbeit tun als die, mit der sie eingereist sind, also genau der Fall dieser Recherche, dazu liegen der Landesregierung „keine Daten vor“. Gegen Vermittlungsgebühren setzt sie auf kostenlose Beratung der Arbeitgeber über die NRW Fachkräfteagentur International, denn die Verantwortung für einen fairen Weg liege bei ihnen, und auf Bundesebene auf ein Gütesiegel für Anwerbeagenturen.
+
+**Der Zoll.** Laut WDR geht der Zoll Hinweisen auf Arbeitsausbeutung nach. Das NRW-Arbeitsministerium hatte die Vorwürfe schon Monate vorher gekannt und bei einer Prüfung keine Unregelmäßigkeiten festgestellt (so die [junge Welt, 23.04.2026](https://www.jungewelt.de/artikel/521400.lebensmittelindustrie-fachkraft-nur-auf-dem-papier.html), die den WDR wiedergibt). Ein Ergebnis haben wir bis heute nicht gefunden.
+
+**Schon vorher bekannt.** Ganz neu war das alles nicht. Im Februar 2026 hatten *Die Zeit* und das Münsteraner Portal RUMS über Gebühren für Arbeiter aus Vietnam und Indien berichtet, in einem Fall bis zu 13.000 Euro ([WDR, 06.02.2026](https://www1.wdr.de/nachrichten/westfalen-lippe/westfleisch-arbeitskraefte-vietnam-100.html)). Neben dem Fachkräfteweg, um den es im Film geht, nutzte Westfleisch laut WDR auch die Kurzzeitbeschäftigung, die eine Anstellung für bis zu acht Monate erlaubt.
+
 ---
 
 ## Faktencheck
@@ -97,7 +136,7 @@ Das ist die eigentliche Botschaft des Films: Nicht einzelne „schwarze Schafe" 
 > Das Fachkräfteeinwanderungsgesetz (§ 18a, 18b AufenthG) setzt einen akademischen Abschluss voraus, verlangt aber keine Passgenauigkeit zwischen Qualifikation und Tätigkeit. [Bundesministerium für Arbeit und Soziales — Fachkräfteeinwanderungsgesetz](https://www.bmas.de/DE/Arbeit/Fachkraeftesicherung/fachkraefteeinwanderungsgesetz.html)
 
 > [!warning] Vereinfacht — „Moderne Sklaverei"
-> Der Film verwendet den Begriff bewusst, und Mimi Wu spricht von „modern slavery". Die ILO-Definition umfasst Zwangsarbeit und Schuldknechtschaft. Das MONITOR-beschriebene System erfüllt Merkmale der Schuldknechtschaft (debt bondage), erreicht aber nicht in allen Fällen die volle Definition von Zwangsarbeit, da die Arbeiter formal freiwillig kommen und theoretisch kündigen können — auch wenn die ökonomische Realität das faktisch verhindert. Quelle: [ILO — What is forced labour](https://www.ilo.org/topics/forced-labour/definition-forced-labour-modern-slavery-and-human-trafficking)
+> Der Film verwendet den Begriff bewusst, und Mimi Vu spricht von „modern slavery". Die ILO-Definition umfasst Zwangsarbeit und Schuldknechtschaft. Das MONITOR-beschriebene System erfüllt Merkmale der Schuldknechtschaft (debt bondage), erreicht aber nicht in allen Fällen die volle Definition von Zwangsarbeit, da die Arbeiter formal freiwillig kommen und theoretisch kündigen können — auch wenn die ökonomische Realität das faktisch verhindert. Quelle: [ILO — What is forced labour](https://www.ilo.org/topics/forced-labour/definition-forced-labour-modern-slavery-and-human-trafficking)
 
 > [!success] Bestätigt — Tönnies-Skandal und politische Reaktion 2020
 > Der Tönnies-Ausbruch (COVID-19, Juni 2020) führte zum Arbeitsschutzkontrollgesetz (2021), das Werkverträge und Leiharbeit in der Fleischindustrie verbot. Quelle: [Bundesgesetzblatt — Arbeitsschutzkontrollgesetz](https://www.bgbl.de/xaver/bgbl/start.xav?startbk=Bundesanzeiger_BGBl&jumpTo=bgbl120s3334.pdf)
@@ -157,5 +196,14 @@ Gabriel fragt, ob Kapitalismus ethisch sein kann. Die Fleischindustrie liefert d
 
 ### → [[Patrick Legun — Die Ziegelsklaven von Lahore]]
 
-Derselbe Mechanismus in einer anderen Rechtsordnung. Was hier die legale Vermittlungsgebühr leistet, leistet in pakistanischen Ziegeleien die *peshgi* — ein Kredit, dessen Sicherheit der Schuldner selbst ist. Pakistan hat das Verbot seit 1992 und keine Durchsetzung, Deutschland hat die Durchsetzung und keine Lücke im Gesetz. Das Paar zeigt, dass Schuldknechtschaft kein Zustand armer Länder beschreibt, sondern eine Vertragsform, die entsteht, wo jemand ohne Alternative unterschreibt.
+Derselbe Mechanismus in einer anderen Rechtsordnung. Was hier die Vermittlungsgebühr leistet, die ein Gewerkschafter „bedingt gesehen legal“ nennt, leistet in pakistanischen Ziegeleien die *peshgi* — ein Kredit, dessen Sicherheit der Schuldner selbst ist. Pakistan hat das Verbot seit 1992 und keine Durchsetzung, Deutschland eine Grauzone, die niemand schließt. Das Paar zeigt, dass Schuldknechtschaft kein Zustand armer Länder beschreibt, sondern eine Vertragsform, die entsteht, wo jemand ohne Alternative unterschreibt.
 
+---
+
+## Weiterdenken
+
+> [!question] Was Sokrates vielleicht gefragt hätte
+> - Wenn Schulden wirksamer disziplinieren als jede Aufsicht: *Reicht ein Verbot von Vermittlungsgebühren, solange in Kerala niemand auf anderem Weg an 10.000 Euro und einen deutschen Lohn kommt?*
+> - Westfleisch will künftig selbst in Indien und Vietnam anwerben. *Wird es besser, wenn Arbeitgeber und Vermittler dieselbe Firma sind, oder liegt die Macht dann nur an einer Stelle?*
+> - Der Faktencheck hält fest, dass die Arbeiter formal kündigen können. *Wie frei ist eine Kündigung, die man sich nicht leisten kann?* Die Ziegeleien in [[Patrick Legun — Die Ziegelsklaven von Lahore|Lahore]] stellen dieselbe Frage unter anderem Recht.
+> - Viele, sagt Westfleisch, wollen nach der Saison weitermachen. *Was wäre das stärkste Argument für diese Anwerbung, aus der Sicht eines jungen Mannes in Kerala, der trotz allem kommen will?*

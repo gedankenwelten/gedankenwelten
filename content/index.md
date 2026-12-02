@@ -24,27 +24,27 @@ Die Gedankenwelten (luc)
 
 ### Zeitgeist
 
-> **01.12.** — [[Zeitgeist/Konstantin Flemig — Verschleppte Kinder der Ukraine|Verschleppte Kinder der Ukraine: Was die Yale-Zählung zeigt]]
+> **02.12.** — [[Zeitgeist/Mario Buchinger — Es gibt keine Renaissance der Kernenergie|Mario Buchinger — Es gibt keine Renaissance der Kernenergie]]
 >
-> Bis zu 38.601 Kinder aus der Ukraine hat Russland seit 2022 weggebracht, die meisten in Lager, manche in fremde Familien. Konstantin Flemig liest den Yale-Bericht und trennt Befund und Urteil.
+> Bezahlbar, zuverlässig, emissionsarm: so nannte von der Leyen die Kernenergie. Der Physiker Mario Buchinger hält alles drei für falsch. Vieles trägt, einiges übertreibt er.
 
-> **01.12.** — [[Zeitgeist/auslandsjournal — Lassen wir Putin gewinnen|Lassen wir Putin gewinnen? — Ein Streit über Stärke]]
+> **02.12.** — [[Zeitgeist/Mario Buchinger — Lügen der Kernenergie (1▸6) Kernenergie ist sicher|Mario Buchinger — Lügen der Kernenergie (1/6): Kernenergie ist sicher]]
 >
-> Ein Moderator, der zweimal den Anwalt der Gegenseite spielt, und zwei, die ihm widersprechen: Drei ZDF-Korrespondenten streiten, ob Europa aus Stärke verhandeln kann, solange es seine Stärke vor allem verkündet.
+> Ein Physiker nennt die Kernenergie Hochrisiko, gerade weil er sie kennt: Keine Versicherung deckt einen Supergau. Auftakt von Mario Buchingers sechsteiliger Reihe.
 
-> **01.12.** — [[Zeitgeist/Bojan Pancevski — Die wahre Geschichte der Nord-Stream-Sprengung|Bojan Pancevski — Die wahre Geschichte der Nord-Stream-Sprengung]]
+> **02.12.** — [[Zeitgeist/Mario Buchinger — Lügen der Kernenergie (2▸6) Kernenergie und Erneuerbare|Mario Buchinger — Lügen der Kernenergie (2/6): Kernenergie und Erneuerbare]]
 >
-> Eine Segeljacht, vier Taucher, 250.000 Dollar: Bojan Pancevski erzählt, wie ukrainische Offiziere Nord Stream sprengten und ein Blitzerfoto auf Rügen half, sie zu finden. Offen bleibt, wem die Tat diente.
+> Ein Kraftwerk, das sich nur rechnet, wenn es durchläuft, passt schlecht zu Wind und Sonne. Mario Buchinger stützt sich dafür auf den RWE-Chef und überzieht beim Blackout in Spanien.
 
-> **01.12.** — [[Zeitgeist/Andrew Fraser — Dhakas giftiger Alltag|Andrew Fraser — Dhakas giftiger Alltag]]
+> **02.12.** — [[Zeitgeist/Patrick Legun — Die Ziegelsklaven von Lahore|Patrick Legun — Die Ziegelsklaven von Lahore]]
 >
-> In Dhaka macht krank, was man zum Leben braucht: das Wasser, das Essen, die Luft. Eine Reportage folgt dem Gift vom Fluss bis in die Lunge, und die Ziegel, aus denen die Stadt wächst, gehören dazu.
+> Ein Kredit in der Not, ein Vertrag, den niemand lesen kann — und eine Familie, die drei Generationen später noch Ziegel formt für eine Schuld, deren Anfang der Vater nicht kennt.
 
-> **30.11.** — [[Zeitgeist/Y-Kollektiv — Wie AIDS die 80er veraenderte|Y-Kollektiv — Wie AIDS die 80er veränderte]]
+> **02.12.** — [[Zeitgeist/Mario Buchinger — Lügen der Kernenergie (3▸6) Kernenergie ist wirtschaftlich|Mario Buchinger — Lügen der Kernenergie (3/6): Kernenergie ist wirtschaftlich]]
 >
-> Ein Neffe sucht den Onkel, den AIDS ihm nahm, und findet eine Stadt, die zwischen Zwangstest und Aufklärung wählen musste. Eine Reportage über München, die Angst und das, was von ihr blieb.
+> Bis zu 49 Cent je Kilowattstunde, 17 Jahre Bauzeit: Mario Buchinger rechnet vor, warum neue Kernkraft so teuer ist. Für abgeschriebene Reaktoren gilt seine Rechnung nicht, und bei den Subventionen rechnet er zu grob.
 
-> → *13 weitere in* [[Zeitgeist]]
+> → *21 weitere in* [[Zeitgeist]]
 
 ### Denker
 
