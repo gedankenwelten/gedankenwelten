@@ -2,7 +2,7 @@
 title: "Wann soll der Staat Unternehmer sein?"
 date: 2026-11-25
 erstellt: 2026-11-25
-aktualisiert: 2026-11-25
+aktualisiert: 2026-12-02
 description: "Eigentum bindet, Wettbewerb bricht Macht, und wer entscheidet, wer führt? Vier offene Fragen zum Staat als Eigentümer und Lenker, von Ahlen 1947 bis zum Nvidia-Chef 2026."
 raetsel: "Zwei Hände greifen nach einem Schlüssel. Wo die Tür ist, fragt keiner."
 panorama-art: wachsend
@@ -94,6 +94,8 @@ Beim Netz ist das Argument für öffentliches Eigentum am stärksten: Wo kein We
 
 Die deutschen Rückkäufe ergeben ein gemischtes Bild. Berlin kaufte 2021 sein Stromnetz für 2,14 Milliarden Euro zurück und investiert seither so viel wie nie, nur investieren private Netzbetreiber gerade auch Rekordsummen. Hamburg hat seine Netze nach dem Volksentscheid von 2013 zurückgekauft, sie führen gut hundert Millionen im Jahr an die Stadt ab, und trotzdem zahlen Hamburger Haushalte hohe Netzentgelte. Wer das Netz besitzt, bestimmt, wohin der Gewinn fließt, billiger wird es dadurch nicht von selbst. Den stärksten Einwand liefern die Niederlande: Dort müssen die Verteilnetze per Gesetz öffentlich sein, und heute können Kommunen und Provinzen das Eigenkapital für den Ausbau nicht aufbringen, der Staat springt mit Kapitalspritzen ein ([Stedin](https://www.stedingroep.nl/eng/press-and-media/persberichten/agreement-on-the-terms-of-the-governments-shareholdings-in-regional-grid-operators)). Bei öffentlichem Eigentum verschwinde das Risiko nicht, sagt der Oxforder Ökonom Dieter Helm, es wandere zum Steuerzahler ([Helm 2023](https://dieterhelm.co.uk/economics/the-cost-of-capital-the-regulatory-asset-base-and-risk/)). In Deutschland laufen viele Konzessionen Anfang der 2030er-Jahre aus ([Reppert 2024](https://doi.org/10.1080/03003930.2024.2424811)); dann stellt sich die Frage in Hunderten Rathäusern neu.
 
+Wie der Eigentümer verdient, bestimmt die Regulierung. Ein Netz verdient nicht am Strom, der durchfließt, sondern am Kapital, das in ihm steckt; die Bundesnetzagentur gesteht für neue Anlagen seit 2024 rund sieben Prozent Eigenkapitalrendite vor Steuern zu ([BNetzA](https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2024/20240124_EKZins.html)). Eine große Studie über amerikanische Tarifverfahren fand, dass genehmigte Renditen systematisch über den tatsächlichen Kapitalkosten liegen und jeder Prozentpunkt mehr drei bis vier Prozent mehr Kapital in die Bücher bringt, auf Kosten der Kunden ([Dunkle Werner & Jarvis 2026](https://doi.org/10.1016/j.jpubeco.2026.105654), Primärstudie). Beim Gas wird daraus eine Verteilungsfrage: Über neunzig Prozent der Gasverteilnetze werden nach 2045 nicht mehr gebraucht, und wer nicht umsteigen kann, trägt am Ende steigende Entgelte ([Agora Energiewende 2023](https://www.agora-energiewende.de/fileadmin/Projekte/2022/2022-06_DE_Gasverteilnetze/2023-04-18_PM_Gasverteilnetze_AgoraEW.pdf)). Bei den Übertragungsnetzen kauft sich der Bund inzwischen zurück, seit Juli 2026 mit 25,1 Prozent an TenneT Germany ([BMWE](https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/07/20260703-bundeseinstieg-bei-tennet-germany.html)); die Abgabe des E.ON-Netzes 2009 war eine Auflage im EU-Kartellverfahren (→ [[Zeitgeist/Greenpeace — Katherina Reiche und die Gasindustrie#Wem dient das Netz?|Greenpeace — Katherina Reiche und die Gasindustrie]]).
+
 **Die Stimmen**
 
 - **[[Tom Krebs — Wege aus der Krise und neoliberale Maerchen#Wo kein Wettbewerb ist, kostet das Kapital nur|Tom Krebs]]:** Im natürlichen Monopol bringt privates Kapital nur Kosten, keinen Wettbewerb; der Eigentümer muss aber auch wollen.
@@ -134,7 +136,7 @@ Die Forschung sieht das Problem weniger im Eigentum als in der Verbindung. Wird 
 | 31.10.2026 | [[Tom Krebs — Kapital und Krise#Hält Staatseigentum Industrie im Land?\|Tom Krebs — Kapital und Krise]] | Hält Staatseigentum Industrie im Land? Beyer & Höpner 2003, Prabowo u. a. 2017, Bertrand u. a. 2018, Wang & Shailer 2017, Beuselinck u. a. 2017, Steffen u. a. 2022, vier deutsche Hütten, British Steel, Ilva |
 | 22.11.2026 | [[Isabella Weber — Antifaschistische Wirtschaftspolitik#Ahlen oder Erhard?\|Isabella Weber — Antifaschistische Wirtschaftspolitik]] | Wer soll wirtschaftliche Macht brechen? Ahlener Programm, Hessen 1946, Generalstreik 1948, Freiburger Kreis, Bonefeld 2017, Köhler & Nientiedt 2021, Fevre 2026, Shearmur 2006 |
 | 25.11.2026 | [[Zeitgeist/auslandsjournal — Trumps Buddies#Wenn der Präsident bestimmt, wer ein Unternehmen führt\|auslandsjournal — Trumps Buddies]] | Darf eine Regierung bestimmen, wer ein Unternehmen führt? Kennedy und US Steel 1962, GM 2009, Intel und golden share 2025, Faccio 2006, Acemoglu u. a. 2016, Fan u. a. 2007 · Anlass des Panoramas |
-
+| 02.12.2026 | [[Zeitgeist/Greenpeace — Katherina Reiche und die Gasindustrie#Wem dient das Netz?\|Greenpeace — Katherina Reiche und die Gasindustrie]] | Wem sollen die Netze gehören? Rendite-Regulierung (BNetzA 2024, Dunkle Werner & Jarvis 2026), Gasnetz-Spirale (Agora 2023), Bundeseinstieg TenneT 2026 · aus der Nachbesprechungs-Analyse vom 02.12. nachgetragen (Waise seit 10.10.) |
 ---
 
 ## Verbindungen
