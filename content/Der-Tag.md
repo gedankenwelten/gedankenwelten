@@ -31,14 +31,23 @@ Drei, vier Sätze: was, woher, wozu.
 Die erste Note ist die große. Die Bestands-Notes werden über die Karte nach vorn geholt, nicht über ein
 hochgesetztes `aktualisiert:`.
 
+## 2026-12-02 · Internationaler Tag für die Abschaffung der Sklaverei
+
+Am 2. Dezember 1949 nahm die UN-Generalversammlung die Konvention gegen den Menschenhandel an; daran erinnert dieser Tag. In diesem Jahr ist es hundert Jahre her, dass in Genf das Sklavereiabkommen des Völkerbunds unterzeichnet wurde. Abgeschafft ist die Sklaverei trotzdem nicht: Für 2021 schätzt die Internationale Arbeitsorganisation rund 50 Millionen Menschen in Zwangsarbeit oder Zwangsehe, zehn Millionen mehr als fünf Jahre zuvor, und mehr als die Hälfte der Zwangsarbeit findet in Ländern mittleren und hohen Einkommens statt. Die Notes folgen einem Faden, der heute meist Schulden heißt: ein Kredit an einem Ziegelofen bei Lahore, eine Vermittlungsgebühr für einen Platz am Fließband in Deutschland.
+
+- [[Patrick Legun — Die Ziegelsklaven von Lahore]]
+- [[MONITOR — Fleischindustrie Menschen als Ware]] — dieselbe Schuldenfalle, mitten in der deutschen Fleischindustrie
+- [[Sven Beckert — Kapitalismus als Weltrevolution]] — der Historiker, für den die Sklaverei kein Vorspiel des Kapitalismus war, sondern ein Teil von ihm
+- [[Warum Kinder arbeiten]] — die schlimmsten Formen der Kinderarbeit, auf die der Tag zielt, und warum ein Verbot allein die Not verschiebt
+
 ## 2026-12-01 · Welt-AIDS-Tag
 
 Am 1. Dezember 1988 wurde der Welt-AIDS-Tag zum ersten Mal begangen; die Idee hatten zwei Pressereferenten des AIDS-Programms der Weltgesundheitsorganisation. Er gedenkt der Toten, in Deutschland nach Schätzung des Robert Koch-Instituts rund 35.000 Menschen mit HIV seit Beginn der Epidemie, und hält wach, was die Krankheit schwerer macht, als sie sein müsste: Schweigen und Scham. Heute ist HIV behandelbar, und doch starben 2025 weltweit 570.000 Menschen an den Folgen. Die Notes erzählen von einem Neffen, der in München seinen Onkel sucht, von einer Ministerin, die auf Aufklärung statt Zwang setzte, und von einem Philosophen, nach dessen Tod 1984 sein Partner eine der ersten AIDS-Hilfen Frankreichs gründete.
 
 - [[Y-Kollektiv — Wie AIDS die 80er veraenderte]]
-- [[DenkerVita/Rita Suessmuth|Rita Süssmuth]] — „Wir müssen die Krankheit bekämpfen, nicht die Kranken“: die Gesundheitsministerin, die sich 1987 gegen den bayerischen Maßnahmenkatalog stellte
-- [[DenkerVita/Michel Foucault|Michel Foucault]] — der Philosoph der Disziplin starb 1984 an den Folgen von AIDS; sein Lebenspartner Daniel Defert gründete daraufhin AIDES
-- [[DenkerVita/Barbie Breakout|Barbie Breakout]] — die Berliner Drag Queen spricht offen über ihr Leben mit HIV
+- [[Gedankenwelten/DenkerVita/Rita Suessmuth|Rita Süssmuth]] — „Wir müssen die Krankheit bekämpfen, nicht die Kranken“: die Gesundheitsministerin, die sich 1987 gegen den bayerischen Maßnahmenkatalog stellte
+- [[Gedankenwelten/DenkerVita/Michel Foucault|Michel Foucault]] — der Philosoph der Disziplin starb 1984 an den Folgen von AIDS; sein Lebenspartner Daniel Defert gründete daraufhin AIDES
+- [[Gedankenwelten/DenkerVita/Barbie Breakout|Barbie Breakout]] — die Berliner Drag Queen spricht offen über ihr Leben mit HIV
 
 ## 2026-11-30 · Cities for Life, Städte gegen die Todesstrafe
 
