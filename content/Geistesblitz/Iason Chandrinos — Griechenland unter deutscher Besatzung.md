@@ -307,6 +307,10 @@ Die deutsche Tagesnote zur selben Frage. Wolfgang Niess will den 9. November zum
 
 Dasselbe Vergessen, von Deutschland aus gesehen: Der Historiker Stefan Creuzberger zeigt, wie der Antikommunismus der Bundesrepublik auch die sowjetischen Opfer des Vernichtungskriegs aus der Erinnerung hielt. Dort war es die Feindschaft, die verdrängte, in Griechenland die Partnerschaft.
 
+### → [[Zeitgeist/Christian Goeschel — Mussolini und Hitler#Kein Hanswurst|Christian Goeschel — Mussolini und Hitler]]
+
+Der Historiker Christian Goeschel erzählt denselben Morgen aus der Achse heraus. Am 28. Oktober 1940, genau achtzehn Jahre nach dem Marsch auf Rom, scheiterte Mussolinis „Parallelkrieg“ an der griechischen Armee; die Wehrmacht musste eingreifen, und von da an war Deutschland die dominante Macht. In italienischen Kreisen hieß Mussolini bald „der Gauleiter Italiens“.
+
 ---
 
 ## Weiterdenken

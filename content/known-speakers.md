@@ -1616,3 +1616,9 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Mario Buchinger
 **Status:** ✓ Vollanalyse → [[DenkerVita/Mario Buchinger]]
+
+## Harald Meller
+**Status:** ✓ Vollanalyse → [[DenkerVita/Harald Meller]]
+
+## Christian Goeschel
+**Status:** ✓ Vollanalyse → [[DenkerVita/Christian Goeschel]]

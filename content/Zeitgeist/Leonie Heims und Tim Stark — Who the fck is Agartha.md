@@ -223,6 +223,9 @@ Das Panorama zieht die lange Linie hinter dem Agartha-Fall: Vom OK-Zeichen über
 
 Dass eine Tat wie ein Spiel aussieht, macht sie nicht unpolitisch. Genau dieses Argument benutzte Tillschneider 2020, als er den Anschlag von Halle zur „Ego-Shooter“-Sequenz eines Verwirrten erklärte — die Verpackung als Beweis, dass kein Inhalt drin war.
 
+### → [[Geistesblitz/Harald Meller und Kai Michel — Im Herzen der Macht#Heinrich in der Zigarettenschachtel|Harald Meller und Kai Michel — Im Herzen der Macht]]
+
+Was hier „Beweise produzieren“ heißt, haben der Archäologe Harald Meller und der Historiker Kai Michel am Grab nachgeprüft. Himmler, der sich nach Meller für die Wiedergeburt Heinrichs I. hielt, bekam von seinen Archäologen einen „Heinrich“: den Schädel einer Frau, wohl einer Stiftspröpstin. Michel nennt das „befohlene, erwünschte Funde“; heute deckt dieselbe Wissenschaft, mit Genetik, die Fälschung auf.
 
 ---
 

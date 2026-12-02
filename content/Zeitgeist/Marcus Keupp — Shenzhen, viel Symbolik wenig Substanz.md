@@ -213,6 +213,10 @@ Einen Monat vor Shenzhen hofft Selenskyj, Trump könne Putin „sehr leicht“ a
 
 Zwölf Tage später streiten drei ZDF-Korrespondenten über Keupps Reihenfolge: Röller will verhandeln „mit dem Putin, der da ist“, Eigendorf und Theveßen erst aus Stärke.
 
+### → [[Zeitgeist/Christian Goeschel — Mussolini und Hitler#Die Show als Politik|Christian Goeschel — Mussolini und Hitler]]
+
+Die Gegenprobe zu „viel Symbolik, wenig Substanz“. Der Historiker Christian Goeschel hat die Planungsakten der Treffen von Mussolini und Hitler gelesen: Substanzielle Gespräche gab es kaum, und trotzdem habe die Performance „durchaus politische Substanz“ gehabt, weil sie die Achse inszenierte, bevor es einen Vertrag gab. In der Sache steht er neben Keupp: Eine Welt in Interessensphären erinnert ihn an Carl Schmitt.
+
 ---
 
 ## Weiterdenken

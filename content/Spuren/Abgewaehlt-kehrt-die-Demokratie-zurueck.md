@@ -425,6 +425,10 @@ Zur Spur passt, ohne ihr Fall zu sein: Die US-Midterms 2026 nehmen Trump beide K
 
 Die Vorgeschichte des serbischen Falls: der Studentenaufstand nach Novi Sad, gefilmt bis zum Sommer 2025, mit der RTS-Blockade, die an einer Ausschreibung für den Medienrat endete.
 
+### → [[Zeitgeist/Christian Goeschel — Mussolini und Hitler#Vergleichen heißt nicht gleichsetzen|Christian Goeschel — Mussolini und Hitler]]
+
+Der Historiker Christian Goeschel nennt Orbáns Abwahl als Beleg, dass auch fest im Sattel Sitzende in freien Wahlen scheitern, und hofft, dass Wähler Rechtspopulisten abwählen, die „einfach nicht liefern“. Die Gastgeberin Jenny Günther hält dagegen, dass gewählte Autoritäre die Institutionen umbauen. Beide streiten über den ersten Schritt dieser Spur; was nach der Abwahl kommt, lassen sie offen.
+
 ---
 
 ## Quellen

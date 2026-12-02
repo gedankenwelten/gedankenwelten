@@ -231,6 +231,10 @@ Der ukrainische Fall: Bandera als „ein Held, den die Ukraine nicht braucht“,
 
 Viele AIDS-Tote der Achtziger und Neunziger wurden still beerdigt, ohne die Menschen, mit denen sie gelebt hatten. Ein Neffe holt seinen Onkel Jahrzehnte später über Fremde zurück. Der Welt-AIDS-Tag gedenkt der Toten, die so aus dem Erinnern fielen.
 
+### → [[Geistesblitz/Harald Meller und Kai Michel — Im Herzen der Macht#Keine deutschen Kaiser|Harald Meller und Kai Michel — Im Herzen der Macht]]
+
+Was eine Regierung am Geschichtsbild ändern will, hat eine Vorgeschichte im Boden. Harald Meller, Landesarchäologe von Sachsen-Anhalt, und Kai Michel erzählen, wie Himmler in Quedlinburg seinen „ersten deutschen König“ ausgraben ließ und den Schädel einer Stiftsdame bekam. Den Anspruch, eine deutsche Linie bis zu den Ottonen zu ziehen, nennt Meller einen Missbrauch von Geschichte im Dienst „einer aktuellen Ideologie“. Zur Landespolitik sagt er im Gespräch nichts.
+
 ---
 
 ## Weiterdenken

@@ -278,3 +278,7 @@ Redeckers stärkste Ursachenerklärung — der Umschlag des latenten Vorurteils 
 ### → [[Robin Celikates — Faschisierung, Hoffnung und die Krise des Systems]]
 
 Skenderovics Faschisierungsbegriff, ausgebaut von einem Kritischen Theoretiker: Für Celikates beginnt der Prozess in der Mitte, beim Verschieben realer Krisen auf markierte Minderheiten. Auch er verwirft die Hufeisentheorie, „politisch wirklich fatal“.
+
+### → [[Zeitgeist/Christian Goeschel — Mussolini und Hitler#Vergleichen heißt nicht gleichsetzen|Christian Goeschel — Mussolini und Hitler]]
+
+Der Historiker Christian Goeschel steht auf der anderen Seite der Analogie-Frage: „Vergleichen ist nicht dasselbe wie Gleichsetzung.“ Man könne die AfD mit den italienischen Faschisten und den Nationalsozialisten vergleichen, ohne sie gleichzusetzen; Ernst Nolte habe diese Grenze im Historikerstreit verwischt. Über Meloni urteilt er milder als seine Gastgeberin, und den größten Unterschied zur Zwischenkriegszeit sieht er darin, dass heutige Rechtspopulisten gewählt werden.

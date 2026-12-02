@@ -312,3 +312,7 @@ Niess erzählt die zwei deutschen Erinnerungen an einem einzigen Datum. Die DDR 
 ### → [[Stefan Creuzberger — Geschichtspolitik Deutschland und Russland|Stefan Creuzberger — Wie Deutschland den Krieg im Osten erinnerte]]
 
 Dieselbe Diagnose für beide deutsche Staaten, aber eine andere Erklärung für den Wandel: Der Historiker Stefan Creuzberger sieht den Anstoß weniger bei den Enkeln als bei Gorbatschow und den geöffneten Moskauer Archiven. Er rückt die sowjetischen Toten in den Blick, zu denen auch die in Buchenwald erschossenen Kriegsgefangenen gehören.
+
+### → [[Geistesblitz/Harald Meller und Kai Michel — Im Herzen der Macht#Keine deutschen Kaiser|Harald Meller und Kai Michel — Im Herzen der Macht]]
+
+Die ältere Schicht der Umdeutung. Der Archäologe Harald Meller und der Historiker Kai Michel zeigen, wie die Nationalsozialisten das Mittelalter für sich zurechtgruben, von Himmlers Heinrich-Kult in Quedlinburg bis zur Schamanin, die zum Mann erklärt wurde. Ottos Familie nennt Michel eine „slawisch-fränkisch-byzantinische Koproduktion“. Wagner und die beiden beziehen sich nicht aufeinander; gemeinsam ist ihnen der Befund, dass Geschichte als Beleg für eine fertige Weltanschauung benutzt wird.
