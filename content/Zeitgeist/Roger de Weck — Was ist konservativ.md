@@ -400,6 +400,10 @@ Burkes Erbe, an der Geschichte des Frauenwahlrechts gezeigt. Die Historikerin He
 
 Biebricher zieht dieselbe Grenze am Gestus statt an der Demokratie: Rechtsradikal wird, wer nichts mehr bewahren, sondern das Haus einreißen will. Bei Merkel widerspricht er: Ihre Ära sei unkonservativ gewesen, weil sie von der Substanz lebte.
 
+### → [[Zeitgeist/Christian Goeschel — Mussolini und Hitler#Weder Putsch noch Wahlsieg|Christian Goeschel — Mussolini und Hitler]]
+
+Die historische Nahaufnahme zu de Wecks Satz über die Liberalkonservativen. Der Historiker Christian Goeschel zeigt, dass weder Mussolini noch Hitler sich an die Macht putschten oder gewählt wurden: Der König ernannte den einen, Hindenburg den anderen, während ihre Bewegungen Gewalt und Parlamentsarbeit verbanden. Seine Lehre für heute liegt nahe bei de Weck: Demokraten dürfen sich nicht nur verteidigen, sie müssen die Agenda selbst setzen.
+
 ---
 
 ## Weiterdenken

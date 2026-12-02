@@ -258,6 +258,10 @@ Beide entmoralisieren denselben Befund: Der Mensch ist evolutionär fehl am Plat
 
 Hampe zeigt den Sozialdarwinismus ebenfalls als schlechte Biologie und hält ihm Kropotkins gegenseitige Hilfe und Tomasellos kooperative Jäger entgegen.
 
+### → [[Geistesblitz/Harald Meller und Kai Michel — Im Herzen der Macht#Wozu das alles?|Harald Meller und Kai Michel — Im Herzen der Macht]]
+
+Michel trägt die Diagnose vom Ausnahmezustand ins 10. Jahrhundert. Mit dem Archäologen Harald Meller erzählt er die Ottonen als Welt der Warlords, in der neunzig bis fünfundneunzig Prozent unfrei lebten und das Christentum vor allem den einen Herrscher legitimierte, und schließt mit demselben Gedanken wie hier: Die Welt, die uns normal erscheint, sei alles andere als normal.
+
 ---
 
 ## Weiterdenken

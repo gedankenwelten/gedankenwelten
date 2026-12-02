@@ -279,3 +279,6 @@ Ein schwarzer Schwan aus der Botanik: Der Kleine Strahlensame bringt an bis zu f
 
 Versuch und Irrtum vor der Amöbe: Der Chemiker Oliver Trapp sucht Auslese schon bei Molekülen, die sich selbst abwandeln, und hält den blinden Versuch nur für den allerersten Schritt. Offen bleibt bei ihm, was Poppers Bild voraussetzt, nämlich dass das Gelungene behalten wird.
 
+### → [[Geistesblitz/Harald Meller und Kai Michel — Im Herzen der Macht#Keine deutschen Kaiser|Harald Meller und Kai Michel — Im Herzen der Macht]]
+
+Ein archäologischer Fall gegen den Historizismus. Der Landesarchäologe Harald Meller lehnt es ab, Heinrich I. zum ersten Deutschen zu machen: Eine lineare deutsche Geschichte folge dem Nationalismus des 19. Jahrhunderts und diene „einer aktuellen Ideologie“. Sein Ko-Autor Kai Michel nennt die Wissenschaft den Hauptfeind totalitärer Systeme, weil sie keine vorgefertigten Wahrheiten produziere. Die Brücke zu Popper ist unsere.

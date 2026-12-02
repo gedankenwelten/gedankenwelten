@@ -322,6 +322,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Felix Goldbach|Felix Goldbach]]** — Energiewende-YouTuber und Speaker aus Hannover, Banker und Betriebswirt mit Vergangenheit in der Speicherbranche (FENECON); rechnet Photovoltaik, Speicher und Wärmepumpe als Investition vor, Co-Host von *Alles wird Strom* — mit Geschäftsinteresse (Vermittlungsplattform Money for Future)
 
+**[[DenkerVita/Christian Goeschel|Christian Goeschel]]** — Historiker in Manchester, der die Allianz von Mussolini und Hitler als inszenierte Freundschaft liest und Faschismus vergleicht, ohne gleichzusetzen; *Mussolini und Hitler* (2018/19), *München 38* (2026, mit Daniel Hedinger)
+
 ## H
 
 **[[DenkerVita/Dijana Hrka|Dijana Hrka]]** — Mutter eines der 16 Toten des Vordach-Einsturzes von Novi Sad; 16 Tage Hungerstreik vor dem Parlament (November 2025) für Wahrheit und Verantwortung
@@ -641,6 +643,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Rainer Mühlhoff|Rainer Mühlhoff]]** — Philosoph und Mathematiker, Professor für Ethik der KI an der Universität Osnabrück; *Künstliche Intelligenz und der neue Faschismus* (Reclam 2025, Preis „Das politische Buch 2026"), prädiktive Privatheit, Zweckbindung für KI-Modelle, die Tech-Industrie als „Betriebssystem von Staatsmacht"
 
 **[[DenkerVita/Mario Buchinger|Mario Buchinger]]** — Physiker und Transformationsberater (RestartThinking Institut, Tirol), früher Produktionssysteme bei Daimler und Bosch Rexroth; Reihe „Lügen der Kernenergie“ (2025): Versicherbarkeit, Kosten, kleine Reaktoren als „PowerPoint-Reaktoren“
+
+**[[DenkerVita/Harald Meller|Harald Meller]]** — Landesarchäologe von Sachsen-Anhalt, der mit Grabungen und alter DNA die Schriftquellen gegenprüft, von der Himmelsscheibe von Nebra bis zum Grab Ottos des Großen; mit Kai Michel *Die Evolution der Gewalt* (2024), *Im Herzen der Macht* (2026)
 
 ## N
 

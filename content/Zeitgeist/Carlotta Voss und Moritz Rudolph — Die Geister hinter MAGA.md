@@ -535,3 +535,7 @@ Das deutsche Gegenstück zu Dresden — ebenfalls ein Leseclub, ebenfalls die En
 ### → [[Arnd Henze — Bonhoeffer und die Neue Rechte]]
 
 Zwei Fälle derselben Operation, mit unterschiedlichem Ausgang. Voß nimmt Leo Strauss ausdrücklich gegen seine Vereinnahmung in Schutz. Henze zeigt am Bonhoeffer-Bild der Neuen Rechten, was passiert, wenn diese Verteidigung ausbleibt: Ein Denker wird zur Verfügungsmasse, und schuld ist nicht nur, wer ihn kapert, sondern auch das liberale Milieu, das ihn vorher zur kontextlosen Ikone hat verkommen lassen. Diese Mitschuld-These reimt sich auf Voß' Satz, man mache sich mit dieser Veranstaltung „auch ein bisschen schuldig". Beide Notes fragen dasselbe: Wann nützt Lesen der Sache, und wann dem Gegner?
+
+### → [[Zeitgeist/Christian Goeschel — Mussolini und Hitler#Die Welt in Sphären|Christian Goeschel — Mussolini und Hitler]]
+
+Der Historiker Christian Goeschel liefert die Vorgeschichte zur Großraum-Lesart. Die Idee, die USA, Russland und China könnten die Welt unter sich aufteilen, erinnert ihn an die faschistischen Entwürfe der dreißiger und vierziger Jahre, besonders an Carl Schmitt. Genau darum sei es bei der Achse gegangen: die regelbasierte Ordnung des Völkerbunds durch eine zu ersetzen, „in der einzig und allein das Recht des Stärkeren galt“.

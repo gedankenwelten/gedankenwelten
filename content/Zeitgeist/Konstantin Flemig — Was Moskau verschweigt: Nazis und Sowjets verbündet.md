@@ -256,3 +256,7 @@ Was der Pakt vor Ort bedeutete: ab 1939 Sowjetisierung und Terror in der heutige
 ### → [[Konstantin Flemig — Verschleppte Kinder der Ukraine#Was mit den Kindern geschieht|Konstantin Flemig — Was mit den Kindern geschieht]]
 
 Später zählt Flemig, wohin diese Erziehung auch führt: Laut Yale-Bericht wurden mindestens 38 Gruppen mit bis zu 3.285 Kindern aus der Ukraine militärisch ausgebildet. Was sie inhaltlich lernen, sagt der Bericht nicht.
+
+### → [[Zeitgeist/Christian Goeschel — Mussolini und Hitler#Die Legende von der Parenthese|Christian Goeschel — Mussolini und Hitler]]
+
+Der andere Verbündete, der vergessen wollte. Der Historiker Christian Goeschel beschreibt, wie Italien nach 1945 die Achse zum Tabu machte und den Faschismus zur „Parenthese“ in seiner langen Geschichte erklärte. Anders als in Russland ist der Antifaschismus dort Verfassungsauftrag; das Schweigen über die eigene Rolle als Partner Hitlers gab es trotzdem.

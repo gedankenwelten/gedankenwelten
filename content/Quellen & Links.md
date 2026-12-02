@@ -6457,3 +6457,23 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Notiz** | [[Zeitgeist/auslandsjournal — Lassen wir Putin gewinnen]] |
 | **Viten** | [[DenkerVita/Ulf Roeller]] · [[DenkerVita/Katrin Eigendorf]] · [[DenkerVita/Elmar Thevessen]] |
 | **Transkript** | `Gedankenwelten/Transkripte/auslandsjournal_TrumpEffekt84_Putin_NATO_Ukraine_Transkript.txt` (Sprecher per Stimmlage und Standbild getrennt) |
+
+## Einmischen! / Harald Meller und Kai Michel — Im Herzen der Macht (02.12.2026)
+
+| | |
+|---|---|
+| **Podcast** | [Game of Thrones aber in echt — Einmischen! Politik Podcast](https://www.youtube.com/watch?v=w2gIWVdM1jY&t=326) — Jenny Günther, 02.12.2026, Teil 5:26–1:26:19 |
+| **Buch** | [Meller, Michel: *Im Herzen der Macht*](https://www.dtv.de/buch/im-herzen-der-macht-28502) — dtv 2026 |
+| **Notiz** | [[Geistesblitz/Harald Meller und Kai Michel — Im Herzen der Macht]] |
+| **Viten** | [[DenkerVita/Harald Meller]] (neu) · [[DenkerVita/Kai Michel]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Einmischen_MellerGoeschel_Transkript.txt` (Lücke 38:40–40:50 per Whisper nachgetragen; Sprecher per Stimmabdruck: `Einmischen_MellerGoeschel_Sprecher_Teil1.txt`) |
+
+## Einmischen! / Christian Goeschel — Mussolini und Hitler (02.12.2026)
+
+| | |
+|---|---|
+| **Podcast** | [Game of Thrones aber in echt — Einmischen! Politik Podcast](https://www.youtube.com/watch?v=w2gIWVdM1jY&t=5179) — Jenny Günther, 02.12.2026, Teil ab 1:26:19 |
+| **Buch** | [Goeschel: *Mussolini und Hitler*](https://www.suhrkamp.de/buch/christian-goeschel-mussolini-und-hitler-t-9783518428917) — Suhrkamp 2019 |
+| **Notiz** | [[Zeitgeist/Christian Goeschel — Mussolini und Hitler]] |
+| **Vita** | [[DenkerVita/Christian Goeschel]] (neu) |
+| **Transkript** | `Gedankenwelten/Transkripte/Einmischen_MellerGoeschel_Transkript.txt` |

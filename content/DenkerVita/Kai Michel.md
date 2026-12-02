@@ -33,6 +33,7 @@ tags: [denker-vita, philosophie, psychologie, religion, deutschland, evolution]
 | [Das Rätsel der Schamanin](https://www.genialokal.de/suche/?q=Das+Raetsel+der+Schamanin+Meller+Michel) | 2022 | Mit Harald Meller. Über die Schamanin von Bad Dürrenberg — archäologische Reise zu unseren Anfängen. |
 | [Mensch sein. Von der Evolution für die Zukunft lernen](https://www.genialokal.de/suche/?q=Mensch+sein+van+Schaik+Michel) | 2023 | Mit van Schaik. Synthese der Trilogie: die „drei Naturen des Menschen" und was wir aus der Humanevolution für die Zukunft lernen können. |
 | [Die Evolution der Gewalt. Warum wir Frieden wollen, aber Kriege führen](https://www.genialokal.de/suche/?q=Die+Evolution+der+Gewalt+Meller+Michel+van+Schaik) | 2024 | Mit Harald Meller und Carel van Schaik. Shortlist Preis der Leipziger Buchmesse 2025. Warum Krieg uns nicht in den Genen steckt. |
+| [Im Herzen der Macht. Deutschlands dunkle Anfänge: eine archäologische Spurensuche](https://www.genialokal.de/Suche/?q=9783423285025) | 2026 | Mit Harald Meller (dtv). Die Ottonen im Licht neuer Grabungen und alter DNA, von der Öffnung des Grabes Ottos des Großen bis zu den SS-Grabungen in Quedlinburg. |
 
 ## Empfehlenswerte Videos & Vorträge
 - [Ist der Mensch im Grunde gut? — Sternstunde Religion (SRF, 2023)](https://www.youtube.com/watch?v=FpLob9R3azk) — Kai Michel und Carel van Schaik im Gespräch über *Mensch sein*, die drei Naturen und die Frage nach dem menschlichen Wesen in Krisenzeiten.
@@ -61,3 +62,4 @@ Michel argumentiert aus einer säkular-aufklärerischen, evolutionär informiert
 
 ## Gedankenwelten-Notes
 - [[Carel van Schaik und Kai Michel — Die drei Naturen des Menschen]]
+- [[Geistesblitz/Harald Meller und Kai Michel — Im Herzen der Macht|Harald Meller und Kai Michel — Im Herzen der Macht]]

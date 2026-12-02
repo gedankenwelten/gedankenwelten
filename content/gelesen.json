@@ -30,13 +30,13 @@
   },
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
-   "leser": 33,
-   "aufrufe": 36
+   "leser": 34,
+   "aufrufe": 37
   },
   {
    "pfad": "/DenkerVita/Stephan-Bartunek",
-   "leser": 30,
-   "aufrufe": 32
+   "leser": 31,
+   "aufrufe": 33
   },
   {
    "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
@@ -61,7 +61,7 @@
   {
    "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
    "leser": 17,
-   "aufrufe": 20
+   "aufrufe": 21
   },
   {
    "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
@@ -149,11 +149,6 @@
    "aufrufe": 7
   },
   {
-   "pfad": "/Zeitgeist/Ardalan-Ibrahim-Die-Partei-fuer-Losdemokratie",
-   "leser": 7,
-   "aufrufe": 7
-  },
-  {
    "pfad": "/Zeitgeist/Energiesubventionen-Deutschland-Atomkraft-vs.-Erneuerbare-Energien",
    "leser": 7,
    "aufrufe": 7
@@ -177,6 +172,11 @@
    "pfad": "/Zeitgeist/Jihan-Alomar-Gefangen-vom-Islamischen-Staat",
    "leser": 6,
    "aufrufe": 7
+  },
+  {
+   "pfad": "/Zeitgeist/Ardalan-Ibrahim-Die-Partei-fuer-Losdemokratie",
+   "leser": 6,
+   "aufrufe": 6
   },
   {
    "pfad": "/Zeitgeist/Konstantin-Flemig-Reaktion-auf-Precht,-Russland-und-die-Grenzen-der-Expertise",
@@ -310,8 +310,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 33,
-     "aufrufe": 36
+     "leser": 34,
+     "aufrufe": 37
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -331,7 +331,12 @@
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
      "leser": 17,
-     "aufrufe": 20
+     "aufrufe": 21
+    },
+    {
+     "pfad": "/DenkerVita/Stephan-Bartunek",
+     "leser": 11,
+     "aufrufe": 11
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
@@ -340,11 +345,6 @@
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
-     "leser": 10,
-     "aufrufe": 10
-    },
-    {
-     "pfad": "/DenkerVita/Stephan-Bartunek",
      "leser": 10,
      "aufrufe": 10
     },
@@ -384,11 +384,6 @@
      "aufrufe": 6
     },
     {
-     "pfad": "/Denker/Platon-Das-Höhlengleichnis",
-     "leser": 4,
-     "aufrufe": 5
-    },
-    {
      "pfad": "/Denker/Edgar-Morin-Das-komplexe-Denken",
      "leser": 4,
      "aufrufe": 4
@@ -407,6 +402,11 @@
      "pfad": "/DenkerVita/Marina-Klimchuk",
      "leser": 3,
      "aufrufe": 5
+    },
+    {
+     "pfad": "/Denker/Platon-Das-Höhlengleichnis",
+     "leser": 3,
+     "aufrufe": 4
     },
     {
      "pfad": "/DenkerVita/Freddy-Leppin",
@@ -640,13 +640,13 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 33,
-     "aufrufe": 36
+     "leser": 34,
+     "aufrufe": 37
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
-     "leser": 30,
-     "aufrufe": 32
+     "leser": 31,
+     "aufrufe": 33
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
@@ -671,7 +671,7 @@
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
      "leser": 17,
-     "aufrufe": 20
+     "aufrufe": 21
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
@@ -759,11 +759,6 @@
      "aufrufe": 7
     },
     {
-     "pfad": "/Zeitgeist/Ardalan-Ibrahim-Die-Partei-fuer-Losdemokratie",
-     "leser": 7,
-     "aufrufe": 7
-    },
-    {
      "pfad": "/Zeitgeist/Energiesubventionen-Deutschland-Atomkraft-vs.-Erneuerbare-Energien",
      "leser": 7,
      "aufrufe": 7
@@ -787,6 +782,11 @@
      "pfad": "/Zeitgeist/Jihan-Alomar-Gefangen-vom-Islamischen-Staat",
      "leser": 6,
      "aufrufe": 7
+    },
+    {
+     "pfad": "/Zeitgeist/Ardalan-Ibrahim-Die-Partei-fuer-Losdemokratie",
+     "leser": 6,
+     "aufrufe": 6
     },
     {
      "pfad": "/Zeitgeist/Konstantin-Flemig-Reaktion-auf-Precht,-Russland-und-die-Grenzen-der-Expertise",
@@ -975,8 +975,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 33,
-     "aufrufe": 36
+     "leser": 34,
+     "aufrufe": 37
     },
     {
      "pfad": "/Denker/Rainer-Mausfeld-Warum-schweigen-die-Lämmer",
@@ -990,8 +990,8 @@
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
-     "leser": 30,
-     "aufrufe": 32
+     "leser": 31,
+     "aufrufe": 33
     },
     {
      "pfad": "/DenkerVita/Hartmut-Rosa",
@@ -1041,7 +1041,7 @@
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
      "leser": 17,
-     "aufrufe": 20
+     "aufrufe": 21
     },
     {
      "pfad": "/Zeitgeist/Koshi-Politik-MAGA-2.0:-Die-Geburt-der-desillusionisierten-Basis",
@@ -1280,8 +1280,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 33,
-     "aufrufe": 36
+     "leser": 34,
+     "aufrufe": 37
     },
     {
      "pfad": "/Denker/Rainer-Mausfeld-Warum-schweigen-die-Lämmer",
@@ -1295,8 +1295,8 @@
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
-     "leser": 30,
-     "aufrufe": 32
+     "leser": 31,
+     "aufrufe": 33
     },
     {
      "pfad": "/DenkerVita/Hartmut-Rosa",
@@ -1346,7 +1346,7 @@
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
      "leser": 17,
-     "aufrufe": 20
+     "aufrufe": 21
     },
     {
      "pfad": "/Zeitgeist/Koshi-Politik-MAGA-2.0:-Die-Geburt-der-desillusionisierten-Basis",
@@ -1545,8 +1545,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 28,
-     "aufrufe": 28
+     "leser": 29,
+     "aufrufe": 29
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
@@ -1565,8 +1565,8 @@
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
-     "leser": 19,
-     "aufrufe": 19
+     "leser": 20,
+     "aufrufe": 20
     },
     {
      "pfad": "/DenkerVita/Kalayo",
@@ -1629,11 +1629,6 @@
      "aufrufe": 7
     },
     {
-     "pfad": "/Zeitgeist/Ardalan-Ibrahim-Die-Partei-fuer-Losdemokratie",
-     "leser": 7,
-     "aufrufe": 7
-    },
-    {
      "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
      "leser": 7,
      "aufrufe": 7
@@ -1650,6 +1645,11 @@
     },
     {
      "pfad": "/Denker/Rainer-Mausfeld-Warum-schweigen-die-Lämmer",
+     "leser": 6,
+     "aufrufe": 6
+    },
+    {
+     "pfad": "/Zeitgeist/Ardalan-Ibrahim-Die-Partei-fuer-Losdemokratie",
      "leser": 6,
      "aufrufe": 6
     },

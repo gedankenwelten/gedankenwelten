@@ -24,6 +24,10 @@ Die Gedankenwelten (luc)
 
 ### Zeitgeist
 
+> **02.12.** — [[Zeitgeist/ARTE Re — Europas Fluesse ohne Wasser|ARTE Re — Europas Flüsse ohne Wasser]]
+>
+> Ein Rheinschiff fährt mit einem Drittel seiner Ladung, die Fracht kostet viermal so viel, und unter dem Kiel bleibt ein Schullineal Wasser. Eine Reportage über die Kosten, die man an der Zapfsäule nicht sieht.
+
 > **02.12.** — [[Zeitgeist/Mario Buchinger — Es gibt keine Renaissance der Kernenergie|Mario Buchinger — Es gibt keine Renaissance der Kernenergie]]
 >
 > Bezahlbar, zuverlässig, emissionsarm: so nannte von der Leyen die Kernenergie. Der Physiker Mario Buchinger hält alles drei für falsch. Vieles trägt, einiges übertreibt er.
@@ -40,11 +44,21 @@ Die Gedankenwelten (luc)
 >
 > Ein Kredit in der Not, ein Vertrag, den niemand lesen kann — und eine Familie, die drei Generationen später noch Ziegel formt für eine Schuld, deren Anfang der Vater nicht kennt.
 
-> **02.12.** — [[Zeitgeist/Mario Buchinger — Lügen der Kernenergie (3▸6) Kernenergie ist wirtschaftlich|Mario Buchinger — Lügen der Kernenergie (3/6): Kernenergie ist wirtschaftlich]]
->
-> Bis zu 49 Cent je Kilowattstunde, 17 Jahre Bauzeit: Mario Buchinger rechnet vor, warum neue Kernkraft so teuer ist. Für abgeschriebene Reaktoren gilt seine Rechnung nicht, und bei den Subventionen rechnet er zu grob.
+> → *23 weitere in* [[Zeitgeist]]
 
-> → *21 weitere in* [[Zeitgeist]]
+### Geistesblitz
+
+> **02.12.** — [[Geistesblitz/Harald Meller und Kai Michel — Im Herzen der Macht|Harald Meller und Kai Michel — Im Herzen der Macht]]
+>
+> Himmler suchte den ersten König der Deutschen und bekam den Schädel einer Stiftsdame. Was Gräber, Zähne und alte DNA über die Ottonen verraten, die sich nie als Deutsche sahen.
+
+> **28.11.** — [[Geistesblitz/Lucie Kluge — Goebbels Telefonistin erinnert sich|Lucie Kluge — Goebbels’ Telefonistin erinnert sich]]
+>
+> Eine frühe Anhängerin, später Telefonistin im Haus Goebbels, erzählt 1997 vom Kartoffelsuppen-Doktor, vom 20. Juli am Klappenschrank und von dem, was sie nicht hören wollte.
+
+> **24.11.** — [[Geistesblitz/Jacob Beautemps — Made in Germany Awards 2026 Verleihung|Made in Germany Awards 2026 — Die Verleihung: wohin das Geld geht]]
+>
+> Das Publikum wählte fünf Sieger, die Agentur für Sprunginnovationen drei Projekte für ihr Geld, und nur eines stand auf beiden Listen. Ein Abend gegen die schlechte Laune, und was er über Wagnis verrät.
 
 ### Panorama
 
@@ -113,20 +127,6 @@ Die Gedankenwelten (luc)
 > **01.12.** — [[GoodNews/Good News - Gute Nachrichten November 2026 Teil 2|Good News — Gute Nachrichten November 2026 Teil 2]]
 >
 > Zehn gute Meldungen, einige davon Urkunden für längst Erreichtes. Was offen bleibt, steht in den Quellen des Kanals selbst: Restminen, ein verfehltes Klimaziel, Savanne unter dem Pflug.
-
-### Geistesblitz
-
-> **28.11.** — [[Geistesblitz/Lucie Kluge — Goebbels Telefonistin erinnert sich|Lucie Kluge — Goebbels’ Telefonistin erinnert sich]]
->
-> Eine frühe Anhängerin, später Telefonistin im Haus Goebbels, erzählt 1997 vom Kartoffelsuppen-Doktor, vom 20. Juli am Klappenschrank und von dem, was sie nicht hören wollte.
-
-> **24.11.** — [[Geistesblitz/Jacob Beautemps — Made in Germany Awards 2026 Verleihung|Made in Germany Awards 2026 — Die Verleihung: wohin das Geld geht]]
->
-> Das Publikum wählte fünf Sieger, die Agentur für Sprunginnovationen drei Projekte für ihr Geld, und nur eines stand auf beiden Listen. Ein Abend gegen die schlechte Laune, und was er über Wagnis verrät.
-
-> **23.11.** — [[Geistesblitz/ARTE — Unsere Zellen 1, Henrietta Lacks und das Feuer des Lebens|ARTE — Unsere Zellen 1: Henrietta Lacks und das Feuer des Lebens]]
->
-> Die Zellen einer Frau, die 1951 starb, teilen sich bis heute in Laboren der ganzen Welt. Gefragt hat sie niemand. Eine Reise in die Zelle, die bei dieser Schuld beginnt.
 
 ### Kultur
 
