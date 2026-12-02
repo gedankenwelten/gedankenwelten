@@ -55,8 +55,8 @@
   },
   {
    "pfad": "/DenkerVita/Der-Dara",
-   "leser": 17,
-   "aufrufe": 17
+   "leser": 18,
+   "aufrufe": 18
   },
   {
    "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
@@ -239,11 +239,6 @@
    "aufrufe": 5
   },
   {
-   "pfad": "/Zeitgeist/Maja-Goepel-Mut-zur-Zukunft",
-   "leser": 5,
-   "aufrufe": 5
-  },
-  {
    "pfad": "/Zeitgeist/Marcant-und-Maren-Kindheit-in-der-Neonazi-Szene",
    "leser": 5,
    "aufrufe": 5
@@ -302,6 +297,11 @@
    "pfad": "/DenkerVita/Freddy-Leppin",
    "leser": 4,
    "aufrufe": 4
+  },
+  {
+   "pfad": "/DenkerVita/Mae-Bengert",
+   "leser": 4,
+   "aufrufe": 4
   }
  ],
  "zeitraeume": {
@@ -349,14 +349,14 @@
      "aufrufe": 10
     },
     {
-     "pfad": "/DenkerVita/Sascha-Chaimowicz",
-     "leser": 7,
+     "pfad": "/DenkerVita/Der-Dara",
+     "leser": 8,
      "aufrufe": 8
     },
     {
-     "pfad": "/DenkerVita/Der-Dara",
+     "pfad": "/DenkerVita/Sascha-Chaimowicz",
      "leser": 7,
-     "aufrufe": 7
+     "aufrufe": 8
     },
     {
      "pfad": "/DenkerVita/Byung-Chul-Han",
@@ -389,12 +389,12 @@
      "aufrufe": 5
     },
     {
-     "pfad": "/DenkerVita/Christian-Bauckhage",
+     "pfad": "/Denker/Edgar-Morin-Das-komplexe-Denken",
      "leser": 4,
-     "aufrufe": 5
+     "aufrufe": 4
     },
     {
-     "pfad": "/Denker/Edgar-Morin-Das-komplexe-Denken",
+     "pfad": "/DenkerVita/Christian-Bauckhage",
      "leser": 4,
      "aufrufe": 4
     },
@@ -450,6 +450,11 @@
     },
     {
      "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
+     "leser": 2,
+     "aufrufe": 2
+    },
+    {
+     "pfad": "/Denker/Silvia-Rivera-Cusicanqui-Dekolonisierung-und-lo-Chixi",
      "leser": 2,
      "aufrufe": 2
     },
@@ -602,11 +607,6 @@
      "pfad": "/Denker/Eva-von-Redecker-Dieser-Drang-nach-Härte",
      "leser": 1,
      "aufrufe": 1
-    },
-    {
-     "pfad": "/Denker/Hannah-Arendt-Zur-Person",
-     "leser": 1,
-     "aufrufe": 1
     }
    ]
   },
@@ -665,8 +665,8 @@
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
-     "leser": 17,
-     "aufrufe": 17
+     "leser": 18,
+     "aufrufe": 18
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
@@ -849,11 +849,6 @@
      "aufrufe": 5
     },
     {
-     "pfad": "/Zeitgeist/Maja-Goepel-Mut-zur-Zukunft",
-     "leser": 5,
-     "aufrufe": 5
-    },
-    {
      "pfad": "/Zeitgeist/Marcant-und-Maren-Kindheit-in-der-Neonazi-Szene",
      "leser": 5,
      "aufrufe": 5
@@ -910,6 +905,11 @@
     },
     {
      "pfad": "/DenkerVita/Freddy-Leppin",
+     "leser": 4,
+     "aufrufe": 4
+    },
+    {
+     "pfad": "/DenkerVita/Mae-Bengert",
      "leser": 4,
      "aufrufe": 4
     }
@@ -985,8 +985,8 @@
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
-     "leser": 31,
-     "aufrufe": 34
+     "leser": 32,
+     "aufrufe": 35
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -1290,8 +1290,8 @@
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
-     "leser": 31,
-     "aufrufe": 34
+     "leser": 32,
+     "aufrufe": 35
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -1579,17 +1579,17 @@
      "aufrufe": 14
     },
     {
+     "pfad": "/DenkerVita/Der-Dara",
+     "leser": 13,
+     "aufrufe": 13
+    },
+    {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
      "leser": 12,
      "aufrufe": 12
     },
     {
      "pfad": "/DenkerVita/Byung-Chul-Han",
-     "leser": 12,
-     "aufrufe": 12
-    },
-    {
-     "pfad": "/DenkerVita/Der-Dara",
      "leser": 12,
      "aufrufe": 12
     },
