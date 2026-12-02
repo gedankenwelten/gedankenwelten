@@ -646,6 +646,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Harald Meller|Harald Meller]]** — Landesarchäologe von Sachsen-Anhalt, der mit Grabungen und alter DNA die Schriftquellen gegenprüft, von der Himmelsscheibe von Nebra bis zum Grab Ottos des Großen; mit Kai Michel *Die Evolution der Gewalt* (2024), *Im Herzen der Macht* (2026)
 
+**[[DenkerVita/Nick Maynard|Nick Maynard]]** — Chirurgie, Oxforder Chirurg und Vorsitzender von Medical Aid for Palestinians, der als Augenzeuge über die Angriffe auf Gazas Gesundheitswesen spricht.
+
 ## N
 
 **[[DenkerVita/Paul Ninus Naujoks|Paul Ninus Naujoks]]** — Autor, Speaker und trans Aktivist aus Hamburg (*1995), erzählt in Kurzgeschichten vom Weg eines trans Mannes in die Männlichkeit
@@ -772,6 +774,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Rainer Rothfuss|Rainer Rothfuß]]** — Politische Geographie, AfD-Bundestagsabgeordneter, der Weltpolitik als Ringen um Eurasien liest und für einen Ausgleich mit Russland wirbt
 
+**[[DenkerVita/Catherine Royle|Catherine Royle]]** — Diplomatie und Sicherheitspolitik, frühere britische Diplomatin und NATO-Beraterin, heute Principal des Somerville College in Oxford, die Außenpolitik als Abwägen von Interessen beschreibt.
+
 ## S
 
 **[[DenkerVita/Rita Suessmuth|Rita Süssmuth]]** — CDU, Gesundheitsministerin (1985–88) und Bundestagspräsidentin (1988–98); AIDS-Aufklärung statt Ausgrenzung, gegen den bayerischen Maßnahmenkatalog
@@ -851,6 +855,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Mustafa Suleyman|Mustafa Suleyman]]** — KI-Unternehmer, Mitgründer von DeepMind und Inflection, CEO von Microsoft AI; warnt vor der Welle, die er mitbaut, und vor KI, die wie eine Person erscheint
 
 **[[DenkerVita/Wolodymyr Selenskyj|Wolodymyr Selenskyj]]** — Präsident der Ukraine seit 2019, vorher Komiker und Produzent bei Kwartal 95; führt das Land seit dem russischen Großangriff 2022 und sagt, ein Waffenstillstand an der jetzigen Linie sei schon der große Kompromiss
+
+**[[DenkerVita/Tankred Stoebe|Tankred Stöbe]]** — Notfallmedizin und humanitäre Hilfe, früherer Präsident von Ärzte ohne Grenzen Deutschland, der den Schutz von Krankenhäusern in jedem Krieg einfordert.
 
 ## T
 

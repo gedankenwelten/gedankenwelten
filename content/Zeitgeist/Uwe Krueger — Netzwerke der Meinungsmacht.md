@@ -312,6 +312,10 @@ Nähe als Recherchekapital, an einem Fall fern von Bilderberg und Davos: Der WSJ
 
 ### → [[DenkerVita/Uwe Krüger|Uwe Krüger — DenkerVita]]
 
+### → [[Jung und Naiv — Bombardierte Krankenhaeuser in Gaza|Jung & Naiv — Bombardierte Krankenhäuser in Gaza]]
+
+Stöbe und Maynard führen Krügers Vorwurf doppelter Standards bei bombardierten Krankenhäusern an einem neuen Paar fort, Ukraine gegen Gaza.
+
 ---
 
 ## Weiterdenken

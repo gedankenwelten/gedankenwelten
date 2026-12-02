@@ -676,6 +676,9 @@ Ein Völkerrechtler nennt die Achse, die diese Spur noch nicht misst: die Verhin
 
 Der Kompass eines Korrespondenten, „Völkerrecht, Menschenrechte, Rechtsstaatlichkeit“: Karim El-Gawhary über ängstliche Redaktionen, die zwei deutschen Lehren aus dem Holocaust und das Wort Besatzung (Jung & Naiv 857, 15.10.2026). Seine Prognose, ein Wahlsieg des Likud ändere wenig, entstand vor der Knesset-Wahl.
 
+### → [[Jung und Naiv — Bombardierte Krankenhaeuser in Gaza|Jung & Naiv — Bombardierte Krankenhäuser in Gaza]]
+
+Stöbe und die Nachbesprechung zeigen die These der Spur am einzelnen Krankenhaus: Untersuchungen kommen fast nie oder erst nach Druck von außen, und die ständige Ermittlungskommission darf ohne Zustimmung der Parteien nicht tätig werden.
 
 ## Quellen
 

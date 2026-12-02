@@ -6485,3 +6485,12 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Reportage** | [Europas Flüsse ohne Wasser \| ARTE Re:](https://www.youtube.com/watch?v=mqprp70-UJw) — ARTE, 26.11.2026, 30 Min. · [Mediathek](https://www.arte.tv/de/videos/130406-006-A/re-europas-fluesse-ohne-wasser/) |
 | **Notiz** | [[Zeitgeist/ARTE Re — Europas Fluesse ohne Wasser]] |
 | **Transkript** | `Gedankenwelten/Transkripte/ARTE_Re_Fluesse_ohne_Wasser_Transkript.txt` (Sprecher per Standbild und Grundton geprüft) |
+
+## Jung & Naiv — Bombardierte Krankenhäuser in Gaza (02.12.2026)
+
+| | |
+|---|---|
+| **Panel** | [Bombing hospitals: Gaza & the German-British Complicity \| German British Conference 2026](https://www.youtube.com/watch?v=wrSL5pDX28I) — Jung & Naiv, aufgenommen 28.11.2026 in Oxford, 68 Min. |
+| **Notiz** | [[Zeitgeist/Jung und Naiv — Bombardierte Krankenhaeuser in Gaza]] |
+| **Viten** | [[DenkerVita/Catherine Royle]] · [[DenkerVita/Tankred Stoebe]] · [[DenkerVita/Nick Maynard]] (alle neu) |
+| **Transkript** | `Gedankenwelten/Transkripte/Oxford_Gaza_Kliniken_Transkript.txt` (Sprecher per Standbild und Stimmabdruck: `Oxford_Gaza_Kliniken_Sprecher.txt`) |

@@ -44,7 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Ein Kredit in der Not, ein Vertrag, den niemand lesen kann — und eine Familie, die drei Generationen später noch Ziegel formt für eine Schuld, deren Anfang der Vater nicht kennt.
 
-> → *23 weitere in* [[Zeitgeist]]
+> → *24 weitere in* [[Zeitgeist]]
 
 ### Geistesblitz
 

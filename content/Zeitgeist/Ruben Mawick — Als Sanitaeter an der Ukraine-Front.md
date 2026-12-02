@@ -289,6 +289,9 @@ Das wachsende Panorama zur Großzügigkeit führt diese Note als Stimme unter �
 
 Der Präsident erzählt, wie er nach der Befreiung durch Butscha ging, die Journalisten holen ließ und danach zum ersten Mal töten wollte. Die Lüge von der Inszenierung, die Mawick als Desinformation zurückweist, hat er von Anfang an kommen sehen; seine eigene Zahl von 500 Toten in einem Grab ist allerdings zu hoch.
 
+### → [[Jung und Naiv — Bombardierte Krankenhaeuser in Gaza|Jung & Naiv — Bombardierte Krankenhäuser in Gaza]]
+
+Stöbe misst Gaza und die Ukraine am selben Maßstab, und Ärzte ohne Grenzen musste dort über 80 Dörfer aufgeben, die es mit mobilen Kliniken versorgte; Mawicks getarnte Krankenwagen sind die Frontseite desselben Befunds.
 
 ---
 

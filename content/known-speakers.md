@@ -1622,3 +1622,12 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Christian Goeschel
 **Status:** ✓ Vollanalyse → [[DenkerVita/Christian Goeschel]]
+
+## Catherine Royle
+**Status:** ✓ Vollanalyse → [[DenkerVita/Catherine Royle]]
+
+## Tankred Stöbe
+**Status:** ✓ Vollanalyse → [[DenkerVita/Tankred Stoebe]]
+
+## Nick Maynard
+**Status:** ✓ Vollanalyse → [[DenkerVita/Nick Maynard]]

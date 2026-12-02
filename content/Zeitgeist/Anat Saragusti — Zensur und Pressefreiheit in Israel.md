@@ -228,6 +228,10 @@ Die Ergänzung eine Ebene tiefer: Wo Saragusti beschreibt, wie Redaktionen aufh�
 
 Am Tag nach der Knesset-Wahl traut Katrin Eigendorf den Institutionen zu, die Likud-Anfechtung arabischer Stimmen abzuwehren — die Probe auf den Befund, dass sie halten, aber allein.
 
+### → [[Jung und Naiv — Bombardierte Krankenhaeuser in Gaza|Jung & Naiv — Bombardierte Krankenhäuser in Gaza]]
+
+Saragusti benennt ihre Neigung, an fehlende Absicht zu glauben, selbst; Maynard kennzeichnet die Gegenrichtung mit „I believe“, und dazwischen steht die Unterscheidung im Einzelfall, die sie verlangt.
+
 ---
 
 ### → [[Panorama/Sieben Zeugen, kein Konsens|Sieben Zeugen, kein Konsens]]

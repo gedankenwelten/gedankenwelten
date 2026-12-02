@@ -149,6 +149,7 @@ Seine Stärke liegt nach unserer Einschätzung im Format selbst. Drei Stunden oh
 - Folge 850 · [[Ardalan Ibrahim — Die Partei fuer Losdemokratie|Ardalan Ibrahim — Die Partei für Losdemokratie]]
 - Folge 853 · [[Tom Krebs — Wege aus der Krise und neoliberale Maerchen|Tom Krebs — Wege aus der Krise, Vergesellschaftung und neoliberale Märchen]]
 - Folge 855 · [[Robin Celikates — Faschisierung, Hoffnung und die Krise des Systems]]
+- Panel in Oxford (German British Conference, Nov. 2026) · [[Jung und Naiv — Bombardierte Krankenhaeuser in Gaza|Bombardierte Krankenhäuser: Gaza, die Diplomatie und die Frage nach der Mitschuld]]
 
 ---
 

@@ -61,6 +61,8 @@ Wer das Recht des Stärkeren mit der Natur begründet, kann sich auf die Biologi
 
 Wie die Gegenseite die Sphären heute ausspricht, zeigte der Gipfel von Shenzhen am 19. November 2026. Gefragt nach einem neuen Jalta, antwortete Putin: „Was war denn schlecht an Jalta?“ Dort habe niemand die Welt in Einflusszonen aufgeteilt, man habe die Realitäten nach dem Krieg festgehalten, „und in den heutigen Konflikten wird man sich mit den Realitäten abfinden müssen“ ([Kreml, Wortprotokoll](http://kremlin.ru/events/president/transcripts/81305), russisch, unsere Übersetzung). Der Historiker Christian Goeschel erkennt in dieser Logik die Großraumlehre Carl Schmitts von 1939 wieder, in der „raumfremde Mächte“ nicht eingreifen dürfen, und den Kern der Achse Rom–Berlin ([[Zeitgeist/Christian Goeschel — Mussolini und Hitler#Die Welt in Sphären|Goeschel]]; den Gipfel selbst kannte er beim Gespräch noch nicht).
 
+Ob Werte die Außenpolitik binden, lässt sich am Rüstungsexport messen. Für die USA, Großbritannien, Frankreich und Deutschland finden die meisten Studien nach dem Kalten Krieg keinen oder nur einen schwachen Einfluss der Menschenrechtslage im Empfängerland ([Perkins & Neumayer 2010](https://doi.org/10.1016/j.geoforum.2009.09.011), Panelstudie). Zugleich haben Normen wie das Landminenverbot auch Staaten verändert, die es nie unterschrieben ([Price 1998](https://doi.org/10.1162/002081898550671), Fallstudie), und sie geben dort zuerst nach, wo die Bedrohung wächst: Estland, Lettland und Litauen haben das Abkommen im Dezember 2025 verlassen, Finnland und Polen wollten folgen ([Arms Control Association 2026](https://www.armscontrol.org/act/2026-01/news/countries-leave-mine-ban-treaty)).
+
 **Die Stimmen**
 
 - **[[WDR Europaforum — Frieden schaffen mit immer mehr Waffen#Egon Bahr gegen Butscha|Jan van Aken]]:** Das Sicherheitsdilemma ernst nehmen und Rüstung so bauen, dass sie verteidigen, aber nicht angreifen kann, Egon Bahrs „strukturelle Nichtangriffsfähigkeit“.
@@ -72,6 +74,13 @@ Wie die Gegenseite die Sphären heute ausspricht, zeigte der Gipfel von Shenzhen
 - **[[PhoenixRunde — Machtpoker in Peking, Trump trifft Xi#Das Ende der liberalen Globalisierung|Thomas Jäger]]:** Für den Westen war Globalisierung der Zweck, in Peking und Moskau immer ein Mittel zum machtpolitischen Aufstieg, nützlich, solange sie nützte.
 - **[[Michael Hampe — Konkurrenz oder Kooperation#Mäuse im Labyrinth, Mikroben auf dem Thron|Michael Hampe]]:** Die Natur kennt Kampf und Hilfe zugleich; wer aus ihr nur den Kampf herausliest wie der Sozialdarwinismus, begründet Herrschaft mit *„einer falschen Naturwissenschaft“*.
 - **[[Zeitgeist/Christian Goeschel — Mussolini und Hitler#Die Welt in Sphären|Christian Goeschel]]:** Die Aufteilung der Welt in Interessensphären war Carl Schmitts Entwurf und der Kern der Achse Rom–Berlin, die die Ordnung des Völkerbunds durch eine ersetzen wollte, „in der einzig und allein das Recht des Stärkeren galt“; wer auf einen Gipfel von Trump, Xi und Putin hofft, spiele „mit dem Feuer“.
+- **[[Jung und Naiv — Bombardierte Krankenhaeuser in Gaza#Interessen statt Ethik|Catherine Royle]]:** Außenpolitik folge Interessen, nicht der Ethik; die Regeln nach 1945 sollten wenigstens einige Schwache schützen, jetzt sei die Macht zurück, und weil sich die menschliche Natur nicht ändere, werde es so bleiben. Waffen an Israel würde sie selbst trotzdem nicht liefern.
+
+<details><summary>Weitere Stimmen (1)</summary>
+
+- **[[Susan Neiman — Nennen wir es boese#Die Ideologie, die keiner für eine hält|Susan Neiman]]:** Dass alle nur Macht und Geld wollen, sei eine Ideologie, die schon Thrasymachos vertrat, heute gestützt auf einen verkürzten Adam Smith und einen verzerrten Darwin; wer sie für Natur hält, hat schon verloren.
+
+</details>
 
 > [!question] Die Reibung
 > Wenn der Satz von Melos ein Naturgesetz wäre, müsste man ihn nicht ständig aussprechen. *Wenn der Realismus vor allem bei denen wirkt, die an ihn glauben, beschreibt der Realist die Welt dann, oder macht er sie?*
@@ -201,6 +210,8 @@ Und manchmal setzen sich die Kleinen wieder an den Tisch. Grönland und Dänemar
 | 21.11.2026 | [[Zeitgeist/auslandsjournal — Trump im Autokraten-Zirkus#Nachbesprechung\|auslandsjournal — Trump im Autokraten-Zirkus]] | Wer sitzt am Tisch: Shenzhen ohne Ukraine und Europa, Kiel Institut 11/2026 (EU über 60 % der Budgethilfe, USA ohne neue Hilfe), Nilsson 2012, Stedman 1997; Stimmen Röller, Keupp |
 | 26.11.2026 | [[Denker/Michael Hampe — Konkurrenz oder Kooperation#Kooperation statt Kampf?\|Michael Hampe — Konkurrenz oder Kooperation]] | Ist das Recht des Stärkeren ein Naturgesetz? Kooperation in der Evolution: Nowak 2006, Tomasello u. a. 2012, Choi & Bowles 2007 (eingeschränkt von von Pein u. a. 2026), Mykorrhiza und die Kritik am Wood Wide Web (Karst u. a. 2023), Gould 1988 über Kropotkin |
 | 02.12.2026 | [[Zeitgeist/Christian Goeschel — Mussolini und Hitler#Shenzhen die Bühne von 2026\|Christian Goeschel — Mussolini und Hitler]] | Ist das Recht des Stärkeren ein Naturgesetz? → Shenzhen mit Goeschels Augen: Putins „Was war denn schlecht an Jalta?“, Erklärung vom 19.11. (Immunität, Atomformel), Show als Substanz gegen „Bildtermin“ (Keupp, Steimer) · Goeschel als Stimme |
+| 02.12.2026 | [[Jung und Naiv — Bombardierte Krankenhaeuser in Gaza#Folgt Außenpolitik nur Interessen?\|Jung & Naiv — Bombardierte Krankenhäuser in Gaza]] | Ist das Recht des Stärkeren ein Naturgesetz? Folgt Außenpolitik nur Interessen: Robin Cook 1997 und Osttimor, Rüstungsexporte und Menschenrechte (Perkins & Neumayer 2010, Platte & Leuffen 2016, Blanton 2005, Erickson 2015), EU-Kriterium 2 und Hoge Raad 2025, Landminen (Price 1998) und die Austritte 2025/26 · Royle und Neiman als Stimmen |
+
 ---
 
 ## Verbindungen
