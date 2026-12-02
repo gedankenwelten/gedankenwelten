@@ -245,7 +245,7 @@ Crenshaw denkt dieselbe strukturelle Ungleichheit juristisch als Intersektionali
 
 ### → [[Patrick Legun — Die Ziegelsklaven von Lahore]]
 
-Wilkersons Trennschärfe — *if you can act your way out of it, it’s class* — findet in Amba ihren Fall: Sie kennt weder Grund noch Ende ihrer Schuld und kann sich nicht herausarbeiten, weil die Rechnung ihr nicht gehört. Auch die kalendarische Klammer trägt: Die Entschädigung, die 1834 an die Halter ging, hat ihre Entsprechung in einem Gesetz von 1992, das Schulden für erloschen erklärt und die Familien trotzdem in der Ziegelei lässt.
+Wilkersons Trennschärfe — *if you can act your way out of it, it’s class* — findet in Ambar, dem Vater der Familie, ihren Fall: Er kennt weder Grund noch Ende seiner Schuld und kann sich nicht herausarbeiten, weil die Rechnung ein anderer führt. Dazu, so unsere Lesart, eine kalendarische Klammer: Die Entschädigung, die nach 1834 an die Halter ging, hat ihre Entsprechung in einem Gesetz von 1992, das Schulden für erloschen erklärt und die Familien trotzdem in der Ziegelei lässt.
 
 ### → [[William Darity Jr — Das oekonomische Erbe des Rassismus]]
 

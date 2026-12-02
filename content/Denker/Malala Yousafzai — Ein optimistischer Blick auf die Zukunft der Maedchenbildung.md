@@ -181,7 +181,7 @@ Die leiseste, aber tragfähige Brücke. Malalas hellste analytische Passage — 
 
 ### → [[Patrick Legun — Die Ziegelsklaven von Lahore]]
 
-Zwei Notes aus demselben Land, die an einem Scharnier ineinandergreifen: dem Vertrag, den man nicht lesen kann. Die ganze Konstruktion der Schuldknechtschaft in den pakistanischen Ziegeleien hängt am Analphabetismus — und Amba, die dort tausend Ziegel am Tag formt, antwortet auf die Frage, was sie täte, wenn sie frei wäre, wortwörtlich mit Malalas Anliegen: ihre Kinder unterrichten lassen. Der Bruch zählt genauso: Manche Familien reagieren im Moment ihrer Befreiung gar nicht, weil sie dafür keine Reaktion vorrätig haben.
+Zwei Notes aus demselben Land, die an einem Scharnier ineinandergreifen: dem Vertrag, den man nicht lesen kann. Die ganze Konstruktion der Schuldknechtschaft in den pakistanischen Ziegeleien hängt am Analphabetismus — und Ambar, Vater einer Familie, die dort tausend Ziegel am Tag formen muss, antwortet auf die Frage, was er täte, wenn er frei wäre, mit Malalas Anliegen: seine Kinder unterrichten, sie ausbilden. Der Bruch zählt genauso: Manche Familien reagieren im Moment ihrer Befreiung gar nicht, weil sie dafür keine Reaktion vorrätig haben.
 
 ---
 

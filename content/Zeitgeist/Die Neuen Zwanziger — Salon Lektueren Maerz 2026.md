@@ -54,7 +54,7 @@ Der Untertitel ist Programm: Nicht der Fürst und seine *Doubles*, sondern seine
 
 #### Fernethik und das strategische Kalkül
 
-Ein Kernbegriff des Buches: **Fernethik** — das Handeln in der Ferne, entkoppelt von der unmittelbaren Nahwelt. Politisches Handeln ist nicht Unwissenheit oder Dummheit, sondern strategisches Kalkül. Stefan wendet das auf die deutsche Politik an: Wenn Lars Klingbeil die Familienversicherung abschaffen will, „weiß der ganz genau, was das für einzelne Haushalte bedeutet." Die Kritik an Gilda Sahebi und anderen sei, dass sie Politikern unterstellen, etwas zu *übersehen* — „Nein, die übersehen nichts. Das ist eine Interessenpolitik, die knallhart durchgesetzt wird." [▶ 96:16]
+Ein Kernbegriff des Buches: **Fernethik** — das Handeln in der Ferne, entkoppelt von der unmittelbaren Nahwelt. Politisches Handeln ist nicht Unwissenheit oder Dummheit, sondern strategisches Kalkül. Wolfgang wendet das auf die deutsche Politik an: Wenn Lars Klingbeil vorschlägt, die Familienversicherung abzuschaffen, „weiß der ganz genau, was das für einzelne Haushalte bedeutet." Die Kritik an Gilda Sahebi und anderen sei, dass sie Politikern unterstellen, etwas zu *übersehen* — „Das ist eine Interessenpolitik, die knallhart durchgesetzt wird“, und: „die übersehen nichts.“ [▶ 96:16]
 
 #### Loyalität als Sünde — Die Genesis-Erzählung
 

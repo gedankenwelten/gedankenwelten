@@ -640,6 +640,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Rainer Mühlhoff|Rainer Mühlhoff]]** — Philosoph und Mathematiker, Professor für Ethik der KI an der Universität Osnabrück; *Künstliche Intelligenz und der neue Faschismus* (Reclam 2025, Preis „Das politische Buch 2026"), prädiktive Privatheit, Zweckbindung für KI-Modelle, die Tech-Industrie als „Betriebssystem von Staatsmacht"
 
+**[[DenkerVita/Mario Buchinger|Mario Buchinger]]** — Physiker und Transformationsberater (RestartThinking Institut, Tirol), früher Produktionssysteme bei Daimler und Bosch Rexroth; Reihe „Lügen der Kernenergie“ (2025): Versicherbarkeit, Kosten, kleine Reaktoren als „PowerPoint-Reaktoren“
+
 ## N
 
 **[[DenkerVita/Paul Ninus Naujoks|Paul Ninus Naujoks]]** — Autor, Speaker und trans Aktivist aus Hamburg (*1995), erzählt in Kurzgeschichten vom Weg eines trans Mannes in die Männlichkeit

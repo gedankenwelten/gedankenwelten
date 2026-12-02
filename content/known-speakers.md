@@ -1613,3 +1613,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Andrew Fraser
 **Status:** ✓ Vollanalyse → [[DenkerVita/Andrew Fraser]]
+
+## Mario Buchinger
+**Status:** ✓ Vollanalyse → [[DenkerVita/Mario Buchinger]]

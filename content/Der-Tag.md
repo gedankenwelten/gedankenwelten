@@ -45,9 +45,9 @@ Am 2. Dezember 1949 nahm die UN-Generalversammlung die Konvention gegen den Mens
 Am 1. Dezember 1988 wurde der Welt-AIDS-Tag zum ersten Mal begangen; die Idee hatten zwei Pressereferenten des AIDS-Programms der Weltgesundheitsorganisation. Er gedenkt der Toten, in Deutschland nach Schätzung des Robert Koch-Instituts rund 35.000 Menschen mit HIV seit Beginn der Epidemie, und hält wach, was die Krankheit schwerer macht, als sie sein müsste: Schweigen und Scham. Heute ist HIV behandelbar, und doch starben 2025 weltweit 570.000 Menschen an den Folgen. Die Notes erzählen von einem Neffen, der in München seinen Onkel sucht, von einer Ministerin, die auf Aufklärung statt Zwang setzte, und von einem Philosophen, nach dessen Tod 1984 sein Partner eine der ersten AIDS-Hilfen Frankreichs gründete.
 
 - [[Y-Kollektiv — Wie AIDS die 80er veraenderte]]
-- [[Gedankenwelten/DenkerVita/Rita Suessmuth|Rita Süssmuth]] — „Wir müssen die Krankheit bekämpfen, nicht die Kranken“: die Gesundheitsministerin, die sich 1987 gegen den bayerischen Maßnahmenkatalog stellte
-- [[Gedankenwelten/DenkerVita/Michel Foucault|Michel Foucault]] — der Philosoph der Disziplin starb 1984 an den Folgen von AIDS; sein Lebenspartner Daniel Defert gründete daraufhin AIDES
-- [[Gedankenwelten/DenkerVita/Barbie Breakout|Barbie Breakout]] — die Berliner Drag Queen spricht offen über ihr Leben mit HIV
+- [[DenkerVita/Rita Suessmuth|Rita Süssmuth]] — „Wir müssen die Krankheit bekämpfen, nicht die Kranken“: die Gesundheitsministerin, die sich 1987 gegen den bayerischen Maßnahmenkatalog stellte
+- [[DenkerVita/Michel Foucault|Michel Foucault]] — der Philosoph der Disziplin starb 1984 an den Folgen von AIDS; sein Lebenspartner Daniel Defert gründete daraufhin AIDES
+- [[DenkerVita/Barbie Breakout|Barbie Breakout]] — die Berliner Drag Queen spricht offen über ihr Leben mit HIV
 
 ## 2026-11-30 · Cities for Life, Städte gegen die Todesstrafe
 

@@ -335,7 +335,7 @@ Und wer an die Wurzel will, landet bei einer Politik, die mit Kinderarbeit auf d
 Dieselbe Lieferkette, die Frage einer Schülerin: Darf Europa mit Diktaturen handeln? Lieferkettengesetz und Zwangsarbeitsverbot sind dort Werkzeuge zwischen „weiter so“ und „Abbruch“.
 
 ### → [[Patrick Legun — Die Ziegelsklaven von Lahore]]
-Dieselbe Mechanik wie in Punjab und Sindh, aus der Nähe: ein Vertrag, den man nicht lesen kann, ein Familienlohn, der nur mit den Kindern aufgeht, und eine Schuld, die sich vererbt. Amba sagt, was sie täte, wenn sie frei wäre: ihre Kinder unterrichten lassen.
+Dieselbe Mechanik wie in Punjab und Sindh, aus der Nähe: ein Vertrag, den man nicht lesen kann, ein Familienlohn, für den die Kinder mitarbeiten, und eine Schuld, die sich vererbt. Ambar, der Vater der Familie, sagt, was er täte, wenn er frei wäre: seine Kinder unterrichten, sie ausbilden.
 
 ### → [[Malala Yousafzai — Ein optimistischer Blick auf die Zukunft der Maedchenbildung|Malala Yousafzai — Mädchenbildung]]
 Malala beschreibt Bildung als die Fähigkeit, ein eigenes Leben zu träumen. Die Mädchen in fremden Küchen sind die, denen genau das zuerst genommen wird, und die keine Statistik zählt.

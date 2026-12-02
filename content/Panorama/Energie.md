@@ -81,9 +81,9 @@ Der Haushaltsstrompreis von durchschnittlich gut 37 Cent je Kilowattstunde beste
 
 ### Kernenergie: Die ewige Ablenkung
 
-[[Mario Buchinger — Es gibt keine Renaissance der Kernenergie]] dekonstruiert den Kernenergie-Hype mit Zahlen: Olkiluoto (Finnland): von 3 auf 11 Mrd. € (+267 %, 14 Jahre Verzug). Flamanville (Frankreich): von 3,3 auf 23,7 Mrd. € (+618 %). CO₂-Bilanz bei schlechteren Erzen: 40–100+ g/kWh. Kernkraft liefert heute knapp ein Zehntel des Weltstroms. Die ersten kommerziellen SMR sollen nach Einschätzung der IEA um 2030 in Betrieb gehen, in Kanada ist der erste im Bau ([IEA](https://www.iea.org/reports/the-path-to-a-new-era-for-nuclear-energy/executive-summary)); ob sie die versprochenen Kosten erreichen, ist offen.
+[[Mario Buchinger — Es gibt keine Renaissance der Kernenergie]] dekonstruiert den Kernenergie-Hype mit Zahlen: Olkiluoto (Finnland): von 3 auf 11 Mrd. € (+267 %, 14 Jahre Verzug). Flamanville (Frankreich): von 3,3 auf 23,7 Mrd. € (+618 %). Für die CO₂-Bilanz nennt er bei schlechteren Erzen 40 bis über 100 g je kWh; der Weltklimarat gibt im Median 12 g an, gleichauf mit Wind ([IPCC AR5, Annex III](https://www.ipcc.ch/site/assets/uploads/2018/02/ipcc_wg3_ar5_annex-iii.pdf)). Kernkraft liefert heute knapp ein Zehntel des Weltstroms. Die ersten kommerziellen SMR sollen nach Einschätzung der IEA um 2030 in Betrieb gehen, in Kanada ist der erste im Bau ([IEA](https://www.iea.org/reports/the-path-to-a-new-era-for-nuclear-energy/executive-summary)); ob sie die versprochenen Kosten erreichen, ist offen.
 
-Buchinger zeigt: Die Kernenergie-Debatte ist ein **Fossil-Lobby-Werkzeug** — solange über AKW-Rückkehr diskutiert wird, werden keine Erneuerbaren gebaut. Die CDU-Forderung nach „Technologieoffenheit" ist ein rhetorischer Trick: offen für alles *außer* den schnellsten und günstigsten Lösungen.
+Buchinger vermutet, dass es manchen Befürwortern, auch in Kreisen der fossilen Lobby, weniger um die Kernenergie geht als darum, die Erneuerbaren auszubremsen: Geld und Zeit, die in teuren, langsamen Reaktoren gebunden sind, fehlen dem Ausbau, und die Lücke füllen Kohle und Gas.
 
 → [Lösungsansatz ↓](#faktenbasierte-technologiebewertung)
 
