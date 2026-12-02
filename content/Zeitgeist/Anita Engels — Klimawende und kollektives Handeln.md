@@ -376,6 +376,10 @@ Für das, was nach dem Scheitern bleibt, gibt es Hinweise aus Bioenergiedörfern
 
 ## Verbindungen
 
+### → [[Zeitgeist/ARTE Re — Europas Fluesse ohne Wasser#Wer zahlt, wer plant|ARTE Re — Europas Flüsse ohne Wasser]]
+
+Engels' Befund, dass die Aufmerksamkeit fürs Klima nicht abebbt, hat am Rhein eine Gegenprobe: Dort kommt und geht das Interesse am konkreten Schaden mit dem Pegel.
+
 ### → [[Zeitgeist/Tilo Wesche - Rechte der Natur Eigentum Kolonialismus|Tilo Wesche — Rechte der Natur, Eigentum & Kolonialismus]]
 
 Auch bei Wesche zieht Tilo Jung das Gespräch zum Eigentum, und der Philosoph geht einen anderen Weg als die Soziologin. Engels fragt in [[#Spielregeln oder Eigentum]], ob man sein Eigentum nutzen darf, „unbegrenzt Schaden anzurichten“, und antwortet mit Artikel 14. Wesche macht die Natur selbst zur Rechtsträgerin, deren Zerstörung dann ein Rechtsbruch wäre. Am deutlichsten trennt sie der Rebound-Effekt: Engels sagt „Kann ich nicht verhindern“, Wesche meint, man bekomme ihn nur in den Griff, wenn man der Natur von vornherein Rechte gibt, statt nach ökonomischer Effizienz zu arbeiten.

@@ -408,6 +408,10 @@ Staiy selbst entkommt dem Muster übrigens nicht ganz. Sein Video beginnt mit ei
 
 ## Verbindungen
 
+### → [[Zeitgeist/ARTE Re — Europas Fluesse ohne Wasser#Was seither geschah|ARTE Re — Europas Flüsse ohne Wasser]]
+
+Was der „Knopf“ hätte sein können und wann die Regierung dann doch Stellung bezog, zeigt die Rhein-Reportage samt Nachtrag.
+
 ### → [[Zeitgeist/Staiy — News Briefwahl, Femizid und Erbschaftssteuer (28.08.2026)|Staiy — News Briefwahl, Femizid und Erbschaftssteuer (28.08.2026)]]
 
 Die Folge neun Tage später, nach demselben Prinzip gebaut und mit dem gegenläufigen Befund. Hier hält fünf unverbundene Meldungen ein Reflex zusammen: Wer antworten müsste, wechselt den Kanal — das Schweigen als Technik. Dort ist die Antwort jedes Mal längst gegeben, nachgerechnet und veröffentlicht, und trägt trotzdem nicht. Zwei Formen desselben Ausfalls: einmal fehlt die Auskunft, einmal liegt sie vor und wirkt nicht. Zusammengelesen ergibt sich die unbequemere Diagnose — mehr Transparenz löst das Problem nicht, weil es nie ein Informationsproblem war.

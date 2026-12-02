@@ -2,7 +2,7 @@
 title: "Wann darf der Staat Preise setzen?"
 date: 2026-10-10
 erstellt: 2026-10-10
-aktualisiert: 2026-11-22
+aktualisiert: 2026-12-02
 description: "Zwei Ökonominnen bauten 2022 dieselbe Gaspreisbremse und erzählen sie verschieden, als Signal und als Schutz. Drei offene Fragen: Muss der Preis in der Knappheit sprechen, wer bekommt die Entlastung, und wer verdient am Deckel?"
 raetsel: "Eine Hand liegt über der Waage. Wessen Ärmel das ist, sagt keiner."
 panorama-art: wachsend
@@ -131,6 +131,8 @@ Spanien und Portugal griffen dort ein, wo der Strompreis entsteht. Der Deckel au
 Eine leise Form von Marktmacht wird seit 2018 untersucht: der gemeinsame Besitz konkurrierender Firmen durch dieselben großen Fondsgesellschaften. Höhere Flugpreise fanden Azar, Schmalz und Tecu ([Azar u. a. 2018](https://doi.org/10.1111/jofi.12698), Einzelstudie); eine Übersichtsarbeit von 2024 findet mit den glaubwürdigsten Methoden „relativ wenig" Belege, dass er den Wettbewerb senkt, geschrieben allerdings von Autoren aus dem Lager der Kritiker ([Gerardi u. a. 2024](https://doi.org/10.1146/annurev-financial-082123-105841), Übersichtsarbeit).
 Eine dritte Form von Macht braucht weder Absprache noch Besitz, nur Information. Auf dem Kraftstoffmarkt wirkt die Pflicht, Preise zu veröffentlichen, nach beiden Seiten: In Deutschland senkte sie nach dem Start 2013 die Preise um einige Cent ([Montag, Sagimuldina & Winter 2026](https://doi.org/10.1086/734145), begutachtet), im australischen Perth half eine Meldepflicht für den Preis des nächsten Tages BP, den Markt auf gemeinsame Muster zu bringen ([Byrne & de Roos 2019](https://doi.org/10.1257/aer.20170116), Fallstudie). Eine Übersichtsarbeit rät darum zu bequemen Daten für die Kunden und nur aufbereiteten für die Anbieter ([Byrne u. a. 2026](https://doi.org/10.2139/ssrn.7221838), Arbeitspapier). Wo die Antwort Zerschlagung heißen soll, ist die Evidenz alt und zwiespältig: Die US-Gesetze, die Raffinerien eigene Tankstellen verboten, machten das Benzin eher teurer, und was zählte, war die Zahl der Unabhängigen (→ [[Thomas Laschyk — Wer den Spritpreis macht#Würde Zerschlagen die Preise senken?|Würde Zerschlagen die Preise senken?]]).
 
+Wie schwer Kosten und Aufschläge zu trennen sind, zeigt das Niedrigwasser am Rhein. Wenn die Tanker nur noch einen Teil laden können, steigen die Frachtraten, und regional steigen die Kraftstoffpreise. 2026 wuchs der Abstand zwischen Tankstellen in Rheinnähe und weit entfernten zwischen Juli und September um rund 2 Cent je Liter Diesel und 3 Cent je Liter Benzin; ausdrücklich nicht als reiner Effekt des Niedrigwassers, weil sich die regionalen Raffineriemargen nicht abtrennen ließen ([Bundesbank, November 2026](https://publikationen.bundesbank.de/publikationen-de/berichte-studien/monatsberichte/monatsbericht-november-2026-1013166?article=konjunktur-in-deutschland-1013086#Auswirkungen-des-Niedrigwassers-am-Rhein-2026-auf-die-Kraftstoffpreise-in-Deutschland)). 2018 lag der Aufschlag in Köln bei knapp elf Cent, und die Autoren hielten neben den Transportkosten auch Preiszyklen im Oligopol für möglich ([de Haas, Herold & Schäfer 2019](https://doi.org/10.1007/s10273-019-2447-3), Kurzanalyse). Das Kartellamt sah 2018 und 2022 den Süden am teuersten, wo zum Niedrigwasser eine ausgefallene Raffinerie kam, 2026 den Westen (→ [[Zeitgeist/ARTE Re — Europas Fluesse ohne Wasser#Was kostet ein trockener Rhein?|ARTE Re — Europas Flüsse ohne Wasser]]).
+
 **Die Stimmen**
 
 - **[[Isabella Weber — Antifaschistische Wirtschaftspolitik#Die sichtbaren Hände|Isabella Weber]]** — Hinter der unsichtbaren Hand verbergen sich *„die sehr sichtbaren Hände sehr großer Unternehmen“*; bei Wohnen, Energie und Nahrung können Märkte nicht funktionieren.
@@ -177,6 +179,7 @@ Eine dritte Form von Macht braucht weder Absprache noch Besitz, nur Information.
 | 21.11.2026 | [[Beraterkreis BMWE — Kurzgutachten Energiekrise 2026\|Beraterkreis BMWE — Kurzgutachten Energiekrise 2026]] | die Gegenstimme aus dem Ministerium: Preissignal, keine Reserve, keine Übergewinnsteuer, Kartellamt, und was der Herbst daraus machte |
 | 22.11.2026 | [[Isabella Weber — Antifaschistische Wirtschaftspolitik#Deckeln statt überweisen\|Isabella Weber — Vier Wochen später (Surplus)]] | Wer bekommt die Entlastung? Der Deckel als Versicherung gegen den Schock, die Überweisung als Risiko beim Einzelnen; dazu die Bauform der Bremse 2023 und die steuerpflichtige Pauschale |
 | 22.11.2026 | [[Thomas Laschyk — Wer den Spritpreis macht#Nachbesprechung\|Thomas Laschyk — Wer den Spritpreis macht]] | Knappheit oder Marktmacht am Kraftstoffmarkt: Transparenz als zweischneidiges Werkzeug (Dänemark 1993, Perth, Montag u. a. 2026, Chile, Übersicht 2026, Höchstpreis als Treffpunkt) und Entflechtung (US-Divorcement, Maryland, Hastings, § 32f, CMA 2023) |
+| 02.12.2026 | [[Zeitgeist/ARTE Re — Europas Fluesse ohne Wasser#Was kostet ein trockener Rhein?\|ARTE Re — Europas Flüsse ohne Wasser]] | Knappheit oder Marktmacht beim Niedrigwasser: regionale Kraftstoffaufschläge 2018 und 2026 (de Haas 2019, Bundesbank 2026), Kosten, die im Verbraucherpreis kaum auftauchen |
 
 ---
 

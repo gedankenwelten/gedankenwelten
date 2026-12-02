@@ -2,7 +2,7 @@
 title: "Wie handelt eine Demokratie?"
 date: 2026-09-27
 erstellt: 2026-09-27
-aktualisiert: 2026-11-21
+aktualisiert: 2026-12-02
 description: "Vom Willen zur Tat: Woran bleibt eine Demokratie hängen, wer berät und wer entscheidet, muss sie langsam sein, was kostet ein gebrochenes Versprechen, wer bewacht die Handelnden, und mit wem fängt sie nach einer Diktatur neu an? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben."
 panorama-art: wachsend
 tags:
@@ -159,6 +159,8 @@ Ob Handeln der Zustimmung vorausgehen darf, lässt sich an Maßnahmen prüfen, d
 
 Die Gegenbewegung sind Beschleunigungsgesetze, die Beteiligung und Klagerechte beschneiden. Ob sie beschleunigen, ist kaum untersucht. Umweltverbände klagen rund 69-mal im Jahr und gewinnen in über der Hälfte der Fälle ganz oder teilweise, bei allen Verwaltungsklagen sind es zwölf Prozent ([UfU für das Umweltbundesamt 2025](https://www.ufu.de/wp-content/uploads/2025/03/250214_UfU-PM_Rechtsschutz-in-Umweltangelegenheiten-1.pdf)). Der Sachverständigenrat für Umweltfragen findet für die Klage als Bremse keine empirische Stütze und warnt vor „symbolischer Handlungsdynamik“ ([SRU 2026](https://www.umweltrat.de/SharedDocs/Downloads/DE/04_Stellungnahmen/2024_2028/2026_02_SN_Beschleunigung.html)). Und einmal hat das Bundesverfassungsgericht die Eile selbst gestoppt: Im Juli 2023 hielt es die Abstimmung über das Gebäudeenergiegesetz an, weil die Abgeordneten zu wenig Zeit zum Beraten hatten ([BVerfG](https://www.bundesverfassungsgericht.de/SharedDocs/Pressemitteilungen/DE/2023/bvg23-063.html)).
 
+Wie lange Vorsorge braucht, wenn die Krise vorbei ist, zeigt der Rhein. Nach dem Niedrigwasser 2018 beschloss das Verkehrsministerium 2019 einen Aktionsplan; die Wasserstandsvorhersagen wurden besser, die zentrale Baumaßnahme, die Vertiefung der Fahrrinne am Mittelrhein, hatte im Herbst 2026 für keinen Abschnitt einen Planfeststellungsbeschluss ([WSV](https://www.abladeoptimierung-mittelrhein.wsv.de/Webs/Projektseite/Mittelrheinoptimierung/DE/01_Startseite/startseite_node.html)). Ein Gesetz, das sie beschleunigen sollte, wurde Ende 2023 aufgehoben, und das Verfahren lief wieder auf dem gewöhnlichen Weg. Als das Wasser 2026 tiefer fiel als je gemessen, stand die Branche vor derselben Lage wie 2018 (→ [[Zeitgeist/ARTE Re — Europas Fluesse ohne Wasser#Fluss, Schiene oder Straße?|ARTE Re — Europas Flüsse ohne Wasser]]).
+
 **Die Stimmen**
 
 - **[[Herfried Münkler — Europas Platz in der neuen Weltordnung#Was folgen soll|Herfried Münkler]]:** „Jetzt wird Schnellschach gespielt“; ein Europa mit 27 Vetos ist nicht zugfähig und braucht eine Führungsgruppe.
@@ -170,8 +172,9 @@ Die Gegenbewegung sind Beschleunigungsgesetze, die Beteiligung und Klagerechte b
 - **[[Dirk Specht — Das Ende des Erdoels beginnt jetzt#Die Maschine in Peking|Dirk Specht]]:** Chinas Staat sei im Kern eine „hervorragend aufgestellte Technokratie“, die ihre Pläne übererfülle, während Deutschland sich an Ziele gewöhnt habe, „die wir alle nicht glauben“; er möge das System nicht, es sei Autokratie und könne unter Xi kippen.
 - **[Die Gleichstellungsbeauftragte der Universität Gießen](https://www.youtube.com/watch?v=FKgygB8FLF4&t=2534)** (aus dem Publikum, [▶ 42:14](https://www.youtube.com/watch?v=FKgygB8FLF4&t=2534)): Unter dem Stichwort Entbürokratisierung heißt es in Hochschule und Stadtparlament gerade, man brauche keine Gleichstellungsbeauftragten mehr, deren Aufgabe doch sei, das Grundgesetz durchzusetzen; als sie sich zu „Entdemokratisierung“ verspricht, sagt sie, das sei wohl ihre eigentliche Angst [▶ 43:44](https://www.youtube.com/watch?v=FKgygB8FLF4&t=2624).
 
-<details><summary>Weitere Stimmen (15)</summary>
+<details><summary>Weitere Stimmen (16)</summary>
 
+- **[[Zeitgeist/ARTE Re — Europas Fluesse ohne Wasser#Ein Schullineal unter dem Kiel|Tobias Zöller]]** (Binnenschiffer): Seit 40 Jahren, schätzt er, würden am Niederrhein Liegeplätze geplant; „bis die da sind, glaube ich, bin ich schon in Rente.“ Man rede immer erst darüber, wenn es so weit ist.
 - **[Stefan Brandt](https://www.youtube.com/watch?v=FKgygB8FLF4&t=1568)** (Direktor des Futurium, im Gespräch mit Spoun, [▶ 26:08](https://www.youtube.com/watch?v=FKgygB8FLF4&t=1568)): In einer *„Verrechtlichungsschleife“* muss jede Entscheidung juristisch abgesichert werden, und die *„Anlassgesetzgebung“* macht aus jedem Fehltritt eine neue Vorschrift [▶ 47:33](https://www.youtube.com/watch?v=FKgygB8FLF4&t=2853); Entbürokratisierung ist für ihn ein Akt der Großzügigkeit, ausdrücklich nicht das Streichen der Beauftragten [▶ 48:18](https://www.youtube.com/watch?v=FKgygB8FLF4&t=2898).
 - **[[Susanne Weigelin-Schwiedrzik — Chinas Neuordnung der Welt#Die Angst der Partei ist eine Innenangst|Susanne Weigelin-Schwiedrzik]]:** Hinter Chinas Plan steht die Angst der Partei vor Kontrollverlust; mit Kollegen dort kann sie heute nicht mehr reden, *„ich würde sie gefährden“*.
 - **[[Walther Ziegler — Popper in 60 Minuten#Der Stückwerk-Ingenieur — Politik als Versuch und Irrtum|Karl Popper]]** (bei Walther Ziegler): Kleine, korrigierbare Schritte statt des großen Umbaus.
@@ -380,6 +383,7 @@ Vor dem Personal steht die Frage, wer die neue Ordnung schreibt. Hegel hielt es 
 | 17.11.2026 | [[Walther Ziegler — Hegel in 60 Minuten#Nachbesprechung|Walther Ziegler — Hegel in 60 Minuten]] | Mit wem fängt eine Demokratie neu an? Wer die Verfassung schreibt: Grundgesetz (Frankfurter Dokumente, Provisorium), Japan 1946/47, Irak 2005; Downes & Monten 2013, Law 2018, Elkins, Ginsburg & Melton 2009; neue Reibung |
 | 21.11.2026 | [[Gehring und Giessmann — Digitale Unabhaengigkeit und monetaere Souveraenitaet#Nachbesprechung\|Gehring & Gießmann — Digitale Unabhängigkeit und monetäre Souveränität]] | Warum bleibt die Sachfrage stecken? Zugang und Einfluss: Dür u. a. 2015, Kastner 2017, Whittlestone & Klitgaard 2024, Binderkrantz u. a. 2020 · Beraten oder entscheiden? Bürgergutachten digitaler Euro (ZEVEDI 2024), Theuwis u. a. 2025, Jacquet & van der Does 2020, Muradova u. a. 2023 |
 | 21.11.2026 | [[Aladin El-Mafaalani — Misstrauensgemeinschaften und was die AfD wirklich stoppt (taz FUTURZWEI-Talk)#Kostet Ankündigen Vertrauen?\|Aladin El-Mafaalani — Misstrauensgemeinschaften]] | Kostet schon die Ankündigung? Erwartungen nach vorn (MacKuen u. a. 1992), Erwartungs-Enttäuschungs-Modell (Zhang u. a. 2021, Van Ryzin 2013, Grimmelikhuijsen & Porumbescu 2017), Verfahren vor Leistung (van der Meer & Hakhverdian 2017); Modernisierungsagenda 2025/26 und Merz im DeutschlandTrend |
+| 02.12.2026 | [[Zeitgeist/ARTE Re — Europas Fluesse ohne Wasser#Fluss, Schiene oder Straße?\|ARTE Re — Europas Flüsse ohne Wasser]] | Gründlich oder schnell? Aktionsplan Niedrigwasser 2019, Vertiefung am Mittelrhein ohne Planfeststellung, Verlagerung auf Straße und Schiene |
 
 ---
 
