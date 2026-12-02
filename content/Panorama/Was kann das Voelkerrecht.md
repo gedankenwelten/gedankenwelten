@@ -2,7 +2,7 @@
 title: "Was kann das Völkerrecht?"
 date: 2026-10-05
 erstellt: 2026-10-05
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-02
 description: "Klare Normen, kaum Vollstreckung, ein Gericht, das seine eigenen Richter nicht schützen kann. Vier offene Fragen: Schreckt das Völkerrecht ab, ist es Siegerjustiz, wer setzt es durch, und wann ist es Völkermord?"
 raetsel: "Der Platz ist leer. Die Waage steht. Nur die Schatten bewegen sich."
 panorama-art: wachsend
@@ -115,6 +115,8 @@ Was Friedenstruppen leisten, ist dagegen gut untersucht, und der Befund ist deut
 
 Im Cyberraum fehlt sogar die Schwelle, an der Durchsetzung ansetzen könnte. Dass Völkerrecht und Charta dort gelten, steht seit dem UN-Expertenbericht von 2013 fest ([UN-Dok. A/68/98](https://documents.un.org/api/symbol/access?s=A/68/98&l=en&t=pdf)). Wo eine Sabotage aber zur verbotenen Gewalt oder zum bewaffneten Angriff wird, legt jeder Staat selbst aus: Großbritannien kennt unterhalb der Einmischung kein Verbot, Frankreich sieht in jedem zurechenbaren Angriff auf seinem Boden eine Souveränitätsverletzung, und ob Staaten dem Tallinn-Handbuch folgen, ist offen ([Efrony & Shany 2018](https://doi.org/10.1017/ajil.2018.86), Fallstudien zur Staatenpraxis). Als Iran im Oktober 2026 nach französischer Zuschreibung die Kühlung in über 700 Supermärkten sabotierte, antwortete Paris mit Haftbefehlen und EU-Sanktionen, ohne den Fall völkerrechtlich einzuordnen ([[Zettl-Schabath, Fischer, Strotmann — Angriffsziel Infrastruktur#Wo wird Sabotage zum Angriff?|Nachbesprechung]]).
 
+Für Angriffe auf Krankenhäuser gibt es seit 1991 sogar ein ständiges, im Vertrag verankertes Ermittlungsorgan, die Internationale Humanitäre Ermittlungskommission. 78 Staaten erkennen sie an; öffentlich bekannt ermittelt hat sie einmal, 2017 für die OSZE in der Ostukraine, und 2024 bot sie Polen nach dem Angriff auf den Konvoi von World Central Kitchen in Gaza ihre guten Dienste an ([IKRK-Blog 2026](https://blogs.icrc.org/law-and-policy/2026/11/26/fact-finding-in-the-age-of-distrust-the-continued-relevance-of-the-ihffc/)). Ohne Zustimmung der Kriegsparteien darf sie nicht ermitteln und nichts veröffentlichen ([ZP I, Art. 90](https://ihl-databases.icrc.org/en/ihl-treaties/api-1977/article-90)). Die Resolution 2286 des Sicherheitsrats von 2016 legt die Untersuchung in die Hände der Staaten selbst, „within their jurisdiction“; zehn Jahre später hat laut einer Koalition von Hilfsorganisationen noch kein Staat über die Umsetzung berichtet ([SHCC 2026](https://www.icn.ch/sites/default/files/2026-07/2025-SHCC-Annual-Report.pdf), Jahresbericht einer NGO-Koalition).
+
 **Die Stimmen**
 
 - **[[Christoph Safferling — Nuernberg und die Ohnmacht des Voelkerrechts#Fiktion oder Recht Carney und der Sicherheitsrat|Christoph Safferling]]:** Großbritannien und Frankreich sollen ihre Sitze für einen EU-Sitz räumen, und die Generalversammlung soll schon handeln, wenn ein Veto blockiert.
@@ -126,7 +128,7 @@ Im Cyberraum fehlt sogar die Schwelle, an der Durchsetzung ansetzen könnte. Das
 - **[[Mithu Sanyal und Seyda Kurt — Entgegenkommen, wenn es feindlich wird#Den Gegner verstehen|Mithu Sanyal]]:** Mehr Recht statt mehr Militär: zurück zum Völkerrecht und dasselbe Verhalten bei Verbündeten verurteilen wie bei Gegnern.
 - **[[Mithu Sanyal und Seyda Kurt — Entgegenkommen, wenn es feindlich wird#Den Gegner verstehen|Maja Göpel]]:** Wenn eine Großmacht die Institutionen bewusst zerstört, zuletzt den Strafgerichtshof, bleibt die Frage „Wie setzen wir es durch?“ — und dafür sei die eigene Stärke nicht irrelevant.
 
-<details><summary>Weitere Stimmen (7)</summary>
+<details><summary>Weitere Stimmen (8)</summary>
 
 - **[[Zettl-Schabath, Fischer, Strotmann — Angriffsziel Infrastruktur#Gibt es den Cyberkrieg?|Kerstin Zettl-Schabath]]:** Dass das Völkerrecht online gilt, war 2013 ein Durchbruch; offen bleibt, welcher Angriff den Bündnisfall auslöst, und schon das Wort Cyberkrieg hält sie für fragwürdig.
 
@@ -137,6 +139,8 @@ Im Cyberraum fehlt sogar die Schwelle, an der Durchsetzung ansetzen könnte. Das
 - **[[Gilda con Arne 20 — Humanitäre Intervention im Iran & Boris Palmer#Ist der UN-Sicherheitsrat noch etwas wert?|Kai Ambos]]:** Der Weg über die Generalversammlung existiert, ist aber durch die Polarisierung über Gaza selbst blockiert.
 - **[[MONITOR — Irankrieg und das Ende des Völkerrechts#Erosion des Völkerrechts — oder nur eine schwierige Phase?|Kai Ambos]]:** Neu ist der „komplette Disregard“, und den können sich nur die USA und China leisten.
 - **[[Helen Keller — Voelkerrecht zahnloser Tiger#Zivilgesellschaft als Hoffnungsträger und Angriffsziel|Helen Keller]]:** Ohne die Zivilgesellschaft gäbe es den Strafgerichtshof nicht.
+
+- **[[Jung und Naiv — Bombardierte Krankenhaeuser in Gaza#Ein Krankenhaus muss beweisen, dass es keine Waffe ist|Tankred Stöbe]]:** Nach Angriffen auf Krankenhäuser untersuchen die Angreifer sich selbst, eine unabhängige Prüfung habe er nie erlebt; so müsse das Krankenhaus beweisen, dass es keine Waffe ist, statt der Angreifer, dass er treffen durfte.
 
 </details>
 
@@ -188,6 +192,7 @@ Neben dem Recht steht das Wort. Es wird benutzt, bevor ein Gericht urteilt, als 
 | 24.11.2026 | [[Wolodymyr Selenskyj — Ein Praesident im Krieg#Frieden vor Gerechtigkeit?\|Wolodymyr Selenskyj — Ein Präsident im Krieg]] | Schreckt es ab: Frieden vor Gerechtigkeit? Loyle & Appel 2017, Lie u. a. 2007, Uganda und Dayton, Stand des Sondertribunals und der Butscha-Verfahren |
 | 01.12.2026 | [[Konstantin Flemig — Verschleppte Kinder der Ukraine#Die Hürde der Absicht\|Konstantin Flemig — Verschleppte Kinder der Ukraine]] | Neue Frage *Wann ist es Völkermord?*: Bosnien 2007, Kroatien 2015, Myanmar 19.11.2026 (9:6, Sondervotum), Art. II e als Rest des kulturellen Völkermords (Bilsky & Klagsbrun 2018, Moodrick-Even Khen 2024), Ukraine (Ioffe 2023, Azarov u. a. 2023, Shaw 2023) |
 | 01.12.2026 | [[Bojan Pancevski — Die wahre Geschichte der Nord-Stream-Sprengung#Ist die Sprengung ein Kriegsverbrechen?\|Bojan Pancevski — Nord-Stream-Sprengung]] | Ist es Siegerjustiz? umgekehrt: der Prozess in Hamburg (§ 11 VStGB), BGH zum Kombattantenprivileg, Schmitt & McLaughlin, Warschauer Auslieferungsurteil |
+| 02.12.2026 | [[Jung und Naiv — Bombardierte Krankenhaeuser in Gaza#Wer beweist den Schutz?\|Jung & Naiv — Bombardierte Krankenhäuser in Gaza]] | Wer setzt es durch? Wer beweist den Schutz eines Krankenhauses: GA IV Art. 19, Zweifelsregel ZP I Art. 52 und der Streit darum (IKRK Regel 10), Ermittlungskommission nach Art. 90 (2017, 2024), Res. 2286 und SHCC 2026, AOAV zu israelischen Selbstuntersuchungen, UN-Ausschuss 2015 · Stöbe als Stimme |
 
 ---
 

@@ -185,6 +185,10 @@ Die organisierte Fassung dessen, was Nusseibeh als Geduld und Zeigen als Kandida
 
 Saragustis ausdrückliche Warnung lautet, Israel gehe den Weg Ungarns; Ayalon erklärt seine Regierung mit Orwell. Beide beschreiben damit einen Fall des Musters, das jenes Panorama über Länder hinweg kartiert.
 
+### → [[Jung und Naiv — Bombardierte Krankenhaeuser in Gaza|Jung & Naiv — Bombardierte Krankenhäuser in Gaza]]
+
+Zwei ausländische Ärzte, die in Gaza operiert haben, schließen die Lücke „keine Stimme aus Gaza“ zum Teil: als Augenzeugen von innen, nicht als Menschen von dort.
+
 ---
 
 ## Weiterdenken

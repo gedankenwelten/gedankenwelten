@@ -483,6 +483,10 @@ Die Lehre aus Nürnberg trifft hier auf die andere deutsche Lehre aus dem Holoca
 
 Flemig äußert als Vermutung, was Safferling hier begründet: Das Gericht wählte den Tatbestand, der sich schnell beweisen ließ. Der Yale-Bericht von 2026 stützt sich auf dieselbe Art offener russischer Quellen und spricht darum von Kriegsverbrechen, nicht von Völkermord.
 
+### → [[Jung und Naiv — Bombardierte Krankenhaeuser in Gaza|Jung & Naiv — Bombardierte Krankenhäuser in Gaza]]
+
+Das Oxforder Panel stellt die Frage nach britischer und deutscher Mitschuld als Augenzeugnis und als Politik; Safferlings Maßstab (Beihilfe nur mit Vorsatz, Pflicht zur Verhinderung) fehlt dort und gehört daneben.
+
 ---
 
 ## Weiterdenken

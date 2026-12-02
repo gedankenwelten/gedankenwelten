@@ -223,6 +223,10 @@ Nusseibehs Schahrazad ist eine Antwort auf Mouffes Grundfrage: Wie verwandelt ma
 
 „Sie müssen die Menschlichkeit im anderen suchen. Und Sie werden überrascht sein." Was Nusseibeh aus siebzig Jahren Erfahrung sagt, beschreibt Yu als neuropolitischen Vorgang. Beide behaupten, dass Rehumanisierung machbar ist — der eine über Geduld und Alltag, die andere über die Bedingungen, unter denen Gehirne einander wieder als Menschen erkennen.
 
+### → [[Jung und Naiv — Bombardierte Krankenhaeuser in Gaza|Jung & Naiv — Bombardierte Krankenhäuser in Gaza]]
+
+Eine britische Diplomatin kommt in Oxford zu Nusseibehs Befund, dass Außenpolitik Interessen folgt und nicht Regeln, aus der Innensicht der Macht und mit anderem Schluss: Sie sucht den Hebel in Washington.
+
 ---
 
 ### → [[Panorama/Sieben Zeugen, kein Konsens|Sieben Zeugen, kein Konsens]]

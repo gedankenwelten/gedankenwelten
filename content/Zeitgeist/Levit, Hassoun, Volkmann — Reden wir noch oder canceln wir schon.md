@@ -324,6 +324,10 @@ Volkmann will den „moralischen Absolutheitsanspruch“ aufgeben; Pörksen nenn
 ### → [[Zeitgeist/Gilda con Arne 24 — BaWü-Wahl, Weimar gegen Buchhandlungen & Iran-Fluchtnarrative|Gilda con Arne 24 — Weimer gegen Buchhandlungen]]
 Der Buchhandlungspreis im März 2026, als die Klagen gerade begannen; hier ein halbes Jahr später, nach dem Beschluss des Verwaltungsgerichts.
 
+### → [[Jung und Naiv — Bombardierte Krankenhaeuser in Gaza|Jung & Naiv — Bombardierte Krankenhäuser in Gaza]]
+
+Maynard nennt den Antisemitismusvorwurf eine Waffe, mit der man ihn von Fachkonferenzen ausgeladen habe; Levits Ausladungen „in alle Richtungen“ und sein enger werdender Raum stehen dem als zweite Wahrheit gegenüber.
+
 ---
 
 ## Weiterdenken
