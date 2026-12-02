@@ -211,6 +211,9 @@ Ob ein Täter sich selbst vergeben darf, trennt die Psychologie genauer als die 
 
 ## Verbindungen
 
+### → [[Panorama/Was bewirkt Strafe#Schreckt Strafe ab?|Was bewirkt Strafe?]]
+Benneckensteins „früher reinhauen“ und Schlaffers Zelle, über die Szene hinaus gefragt: was Abschreckung leistet, was Haft aus Menschen macht und was die Strafe dem Opfer schuldet.
+
 ### → [[Panorama/Wie werden gewoehnliche Menschen zu Taetern|Wie werden gewöhnliche Menschen zu Tätern?]]
 Das Schwester-Panorama fragt, wie aus gewöhnlichen Menschen Täter werden — Gedankenlosigkeit, Gruppe, Gelegenheit. Viele der Aussteiger, die hier vom Hineingeraten erzählen, stehen dort als Zeugen dafür, wie wenig Weltbild es zum Mitmachen braucht.
 

@@ -168,6 +168,9 @@ Das Bild zu diesen Zahlen: Die Angst vor Migration ist dort am größten, wo die
 ### → [[Panorama/Rechte Medien — Das Geschaeft mit der Luege|Rechte Medien — wenn die Falschmeldung Methode hat]]
 Wie aus Einzelfällen eine Serie wird: die Medienmaschine, die von der Frage dieses Panoramas lebt und sie selten beantwortet.
 
+### → [[Panorama/Was bewirkt Strafe#Schreckt Strafe ab?|Was bewirkt Strafe? — Schreckt Strafe ab?]]
+Die Regel hinter der schwachen Ausweisungsdrohung, ausgeweitet auf alle Strafen: Abschreckend wirkt die Gewissheit, gefasst zu werden, kaum die Härte der Folge. Dort auch, was Haft bewirkt und was die Strafe dem Opfer schuldet.
+
 ### → [[Panorama/NoAfD|NoAfD]]
 Die Partei, für die „Ausländerkriminalität“ ein Gründungsthema ist; dort ihre Programmatik, hier die Daten dazu.
 

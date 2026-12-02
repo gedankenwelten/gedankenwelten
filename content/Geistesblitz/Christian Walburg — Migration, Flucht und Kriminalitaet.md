@@ -218,7 +218,7 @@ Und Walburgs „Spurwechsel“? Das Chancen-Aufenthaltsrecht lief Ende 2025 aus;
 
 Was bleibt, ist eine Synthese, die beide Lager trifft. Eine Drohung wirkt nur, wo jemand etwas zu verlieren hat. Wer auf einen Status hofft, hütet ihn; wer in der Kettenduldung ohne Aussicht sitzt, verliert durch eine Ausweisung nichts, was er hätte. Erst eine erreichbare Perspektive gibt der Drohung, sie zu verlieren, ihr Gewicht.
 
-→ Weiter im Panorama: **[[Panorama/Macht Migration kriminell#Was macht den Abstand kleiner?|Was macht den Abstand kleiner?]]**, wo Pinottis Legalisierung, die Abschiebeindustrie und die Ausbildungsduldung gegeneinander stehen.
+→ Weiter im Panorama: **[[Panorama/Macht Migration kriminell#Was macht den Abstand kleiner?|Was macht den Abstand kleiner?]]**, wo Pinottis Legalisierung, die Abschiebeindustrie und die Ausbildungsduldung gegeneinander stehen. Wie Abschreckung durch Strafe allgemein wirkt, Gewissheit gegen Härte, steht in **[[Panorama/Was bewirkt Strafe#Schreckt Strafe ab?|Was bewirkt Strafe?]]**.
 
 ### Wird verschwiegen?
 

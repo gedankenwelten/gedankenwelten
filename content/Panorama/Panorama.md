@@ -55,6 +55,7 @@ Jedes Panorama folgt diesem Aufbau:
 | Was macht Schule mit uns? *(wachsend)* | [[Was macht Schule mit uns]] | ~70 |
 | Was schützt Kinder vor dem Druck aus dem Netz? *(wachsend)* | [[Was schuetzt Kinder vor dem Druck aus dem Netz]] | ~15 |
 | Macht Migration kriminell? *(wachsend)* | [[Macht Migration kriminell]] | ~12 |
+| Was bewirkt Strafe? *(wachsend)* | [[Was bewirkt Strafe]] | ~20 |
 | Was kann das Völkerrecht? *(wachsend)* | [[Was kann das Voelkerrecht]] | ~30 |
 | Wie werden gewöhnliche Menschen zu Tätern? *(wachsend)* | [[Wie werden gewoehnliche Menschen zu Taetern]] | ~45 |
 | Wer bestimmt, wie erinnert wird? *(wachsend)* | [[Wer bestimmt wie erinnert wird]] | ~20 |
