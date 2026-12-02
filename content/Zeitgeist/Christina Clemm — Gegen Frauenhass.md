@@ -223,7 +223,7 @@ Im Bestand stehen Stimmen auf beiden Seiten. [[Wilhelm Heitmeyer — Die Durchro
 > [!question] Die Reibung
 > Die Forschung gibt Clemm bei der Härte recht und den Angehörigen bei der Gewissheit. Die Programme, auf die Clemm statt Haft setzt, wirken nach Auskunft der Frauen kaum, und Tanjas Täter kommt wohl in zwei Jahren frei. *Wenn keine Seite ein belegtes Mittel hat, das die Gefahr sicher beendet: Was schuldet der Staat einer Frau in der Zeit, bis eines gefunden ist?*
 
-→ Ein Panorama zu dieser Frage gibt es noch nicht. Dieselbe Frage stellt die Nachbesprechung von [[NDR Story — Richter und Taeter, Wiedersehen auf St. Pauli#Wirkt Strafe bei Jugendlichen?|Richter und Täter, Wiedersehen auf St. Pauli]] für junge Täter; das Register merkt sich beide.
+→ Weiter im Panorama: **[[Panorama/Was bewirkt Strafe#Was schuldet die Strafe dem Opfer?|Was schuldet die Strafe dem Opfer?]]**, mit Tanja, Boshammer, Wüstenberg, Madona und Camus; die Frage nach Härte und Gewissheit steht dort unter **[[Panorama/Was bewirkt Strafe#Schreckt Strafe ab?|Schreckt Strafe ab?]]**.
 
 ---
 

@@ -78,11 +78,11 @@ Die Gedankenwelten (luc)
 >
 > Aus Not oder aus Überzeugung, aus Kränkung oder aus Kalkül? Sechs offene Fragen dazu, warum Menschen autoritär wählen, von Weimar bis Schwerin, und die Stimmen, die sich an ihnen reiben.
 
-> **02.12.** — [[Panorama/Wie weit darf der Staat lenken|Wie weit darf der Staat lenken?]]
+> **02.12.** — [[Panorama/Was bewirkt Strafe|Was bewirkt Strafe?]]
 >
-> Jedes Regal ist schon gestaltet, fragt sich nur, von wem. Vier offene Fragen: Wo endet der Schubs, wer trägt die Verantwortung, was trägt die Mehrheit mit, und wen soll der Staat vor wem schützen?
+> Härter oder weicher? Die Forschung fragt anders: wie sicher die Folge kommt, was die Haft aus dem Bestraften macht, und was die Strafe dem schuldet, dem Unrecht geschah.
 
-> → *18 weitere in* [[Panorama]]
+> → *19 weitere in* [[Panorama]]
 
 ### Denker
 

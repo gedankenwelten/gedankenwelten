@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*407 Notes — automatisch generiert · nach Thema sortiert*
+*408 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -327,6 +327,7 @@ Jede Note folgt einer eigenen Struktur:
 ### Geopolitik & Krieg
 
 - [[Zeitgeist/Bojan Pancevski — Die wahre Geschichte der Nord-Stream-Sprengung|Bojan Pancevski — Die wahre Geschichte der Nord-Stream-Sprengung]] — Eine Segeljacht, vier Taucher, 250.000 Dollar: Bojan Pancevski erzählt, wie ukrainische Offiziere Nord Stream sprengten und ein Blitzerfoto auf Rügen half, sie zu finden. Offen bleibt, wem die Tat diente.
+- [[Zeitgeist/Jung und Naiv — Bombardierte Krankenhaeuser in Gaza|Bombardierte Krankenhäuser: Gaza, die Diplomatie und die Frage nach der Mitschuld]] — Zwei Ärzte, die in Gaza operiert haben, und eine Diplomatin, die offen sagt, dass Außenpolitik Interessen folgt. Ein Abend in Oxford über Krankenhäuser, die beweisen sollen, dass sie keine Waffe sind.
 - [[Zeitgeist/Die Neuen Zwanziger — Salon Lektueren Januar 2026|Die Neuen Zwanziger — Salon Lektüren Januar 2026]] — Für Patrick Kaczmarczyk zerfällt die Weltordnung an der Ignoranz des Westens gegenüber dem globalen Süden. Der Salon vom Januar 2026 liest dazu Dagmar Herzog über den Körper des neuen Faschismus.
 - [[Zeitgeist/Dirk Specht — Das Ende des Erdoels beginnt jetzt|Dirk Specht — Das Ende des Erdöls beginnt jetzt]] — Hormus schließt, und Asien verbietet und ermöglicht zugleich, China füllt die Tanks, Deutschland zahlt einen Tankrabatt. Ein Ökonom sieht die Wende kommen, auch gegen die eigene Regierung.
 - [[Zeitgeist/Elif Eralp — Berlin-Wahl 2026 bei Jung und Naiv|Elif Eralp — Berlin-Wahl 2026 bei Jung & Naiv]] — Siebzehn Tage vor dem Wahlsieg sagt Elif Eralp bei Tilo Jung, was sie will, und verweigert die eine Zahl, an der man sie messen könnte. Ein Protokoll des Versprechens, bevor es Macht wird.

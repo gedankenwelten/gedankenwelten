@@ -142,7 +142,7 @@ Das spricht gegen Christians Wunsch nach „Jugendarrest, zack rein“, aber nic
 
 Eine Brücke zur anderen Tagesnote: Treffen zwischen Tätern und Opfern, wie sie Südafrikas Kommission ermöglichte und wie Krieten sie im Kleinen nachholt, senkten in zehn randomisierten Studien die Rückfälle mäßig, und die Opfer waren zufriedener als nach einem gewöhnlichen Verfahren ([Strang u. a. 2013](https://doi.org/10.4073/csr.2013.12), Campbell-Übersichtsarbeit).
 
-→ Diese Frage hat noch kein eigenes Panorama. Stimmen im Bestand: [[Philip Schlaffer — Kann man sich aendern#Ein Handtuch über dem Spiegel|Philip Schlaffer]] hält die Vorstellung, Haft läutere, für „fehlerhaft“; [[Benneckenstein und Wichmann — Zwischen Hass und Ausstieg#Weckt der Rechtsstaat auf?|Felix Benneckenstein]] meint, der Rechtsstaat müsse früher eingreifen; [[Christian Walburg — Migration, Flucht und Kriminalitaet#Wirkt die Drohung — oder wirkt der Status?|Christian Walburg]] hält Abschreckung durch Härte bei Jungen für schwach.
+→ Weiter im Panorama: **[[Panorama/Was bewirkt Strafe#Macht Haft besser oder schlechter?|Macht Haft besser oder schlechter?]]**, mit Schlaffer, Madona, Krieten, Clemm und Boshammer; zur Abschreckung **[[Panorama/Was bewirkt Strafe#Schreckt Strafe ab?|Schreckt Strafe ab?]]**, mit Christian, Heitmeyer, Walburg und Benneckenstein.
 
 ### Was richtet die Schlagzeile über ein Kind an?
 
