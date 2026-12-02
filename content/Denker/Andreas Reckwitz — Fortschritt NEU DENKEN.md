@@ -312,6 +312,10 @@ Drei nennt er. [▶ 58:36](https://www.youtube.com/watch?v=bItN82KYMgo&t=3516) D
 
 ## Verbindungen
 
+### → [[Zeitgeist/ARTE Re — Europas Fluesse ohne Wasser#Wer zahlt, wer plant|ARTE Re — Europas Flüsse ohne Wasser]]
+
+Am Rhein-Niedrigwasser 2026 lässt sich Göpels Einwand prüfen: Resilienz als Rückkehr zum Vorher, bis der nächste Pegel fällt.
+
 ### → [[Zeitgeist/Alena Buyx — Gesellschaft NEU DENKEN]]
 
 Dieselbe Leerstelle, aus der Medizin gedacht. Reckwitz' Befund, die moderne Kultur habe keine Werkzeuge für Verlusterfahrung, heißt bei Buyx: Ein System, das gut darin ist, sich anzupassen, hat kein Organ für den Fall, dass die Anpassungsgrundlage selbst wegbricht. Die Reibung liegt in der Folge — bei Reckwitz ruft der Verlust nach einem Schuldigen und wird politisch, bei Buyx bleibt die Trägheit unschuldig. Wer ihre Diagnose übernimmt, gewinnt einen Ton ohne Verachtung und verliert Reckwitz' Erklärung dafür, warum der Verlust brennt.

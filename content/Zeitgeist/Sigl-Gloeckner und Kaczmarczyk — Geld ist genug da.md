@@ -306,6 +306,10 @@ Am Ende bleibt eine Asymmetrie, die der Abend selbst nicht auflöst. Die Knapphe
 
 ## Verbindungen
 
+### → [[Zeitgeist/ARTE Re — Europas Fluesse ohne Wasser#Fluss, Schiene oder Straße?|ARTE Re — Europas Flüsse ohne Wasser]]
+
+Was Kaczmarczyk über die kaputtgesparte Bahn und über De-Risking sagt, lässt sich am Rhein 2026 sehen: Die Schiene fängt den Ausfall kaum auf, und ein Konzern wünscht sich staatlich geförderte Schiffe.
+
 ### → [[Tom Krebs — Kapital und Krise]]
 
 Bei der Buchvorstellung nennt Krebs den Militär-Keynesianismus eine Kaufprämie für Verbrenner. Den niedrigen Multiplikator begründet er mit demselben Preiseffekt wie Sigl-Glöckner: kaum Wettbewerb, *„keine Industrie, die intransparenter ist“*. Beim Planen vertraut er zugleich den Ministerien, also gerade dem Staat, vor dem sie warnt.

@@ -170,6 +170,10 @@ Die Fischerei vor Südamerika, die Beautemps nannte, ist eingebrochen: Peru hat 
 
 ## Verbindungen
 
+### → [[Zeitgeist/ARTE Re — Europas Fluesse ohne Wasser#Wird Niedrigwasser die Regel?|ARTE Re — Europas Flüsse ohne Wasser]]
+
+Was das Rekordniedrigwasser für Schiffer und Mühlen bedeutete und warum auch dort die Ursache nur mit Maß zugeordnet wird, steht in der Rhein-Note.
+
 ### → [[Geistesblitz/Laborfrisch — Wie das CERN ins Zeptoversum schaut|Laborfrisch — Wie das CERN ins Zeptoversum schaut]]
 
 Dieselbe Zurückhaltung beim Allerkleinsten: Ein kleiner Kanal erklärt einen CERN-Befund, den andere Titel als Warnung an die Welt verkaufen, als das, was er ist, einen Hinweis bei 3,2 Sigma, der zur Vorhersage passt.

@@ -6477,3 +6477,11 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Notiz** | [[Zeitgeist/Christian Goeschel — Mussolini und Hitler]] |
 | **Vita** | [[DenkerVita/Christian Goeschel]] (neu) |
 | **Transkript** | `Gedankenwelten/Transkripte/Einmischen_MellerGoeschel_Transkript.txt` |
+
+## ARTE Re: — Europas Flüsse ohne Wasser (02.12.2026)
+
+| | |
+|---|---|
+| **Reportage** | [Europas Flüsse ohne Wasser \| ARTE Re:](https://www.youtube.com/watch?v=mqprp70-UJw) — ARTE, 26.11.2026, 30 Min. · [Mediathek](https://www.arte.tv/de/videos/130406-006-A/re-europas-fluesse-ohne-wasser/) |
+| **Notiz** | [[Zeitgeist/ARTE Re — Europas Fluesse ohne Wasser]] |
+| **Transkript** | `Gedankenwelten/Transkripte/ARTE_Re_Fluesse_ohne_Wasser_Transkript.txt` (Sprecher per Standbild und Grundton geprüft) |

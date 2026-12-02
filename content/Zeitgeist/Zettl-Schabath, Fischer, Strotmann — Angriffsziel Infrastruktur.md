@@ -360,6 +360,10 @@ Beim zweiten Punkt hat Fischer sachlich recht. Angreifer bleiben im weltweiten M
 
 ## Verbindungen
 
+### → [[Zeitgeist/ARTE Re — Europas Fluesse ohne Wasser#Fluss, Schiene oder Straße?|ARTE Re — Europas Flüsse ohne Wasser]]
+
+Strotmanns Ahrtal-Lehre von Leitungen am selben Fluss hat am Rhein 2026 eine Entsprechung ohne Flut: Fluss und parallele Bahnstrecke fielen gleichzeitig aus.
+
 ### → [[Hanna Notte und Sergey Lagodinsky — Globales Kraeftemessen#Publikumsfragen|Hanna Notte und Sergey Lagodinsky — Globales Kräftemessen]]
 
 Fünf Wochen früher, ebenfalls bei der Körber-Stiftung, steht Zettl-Schabaths „so what?“ schon als Dilemma. Notte trennt Abschreckung durch Vorsorge von Abschreckung durch Bestrafung; auf einen Cyberangriff auf ein polnisches Krankenhaus antworte Europa nicht mit Gleichem, und die Schließung des Russischen Hauses nennt sie Symbolpolitik. Lagodinskys 72-Stunden-Vorräte und sein Radio sind Strotmanns UKW-Radio, nur anders begründet: gegen die Angst statt gegen den Ausfall. Paris hat mit Haftbefehlen und Sanktionen einen dritten Weg gewählt, den keiner der beiden Abende durchspielt.

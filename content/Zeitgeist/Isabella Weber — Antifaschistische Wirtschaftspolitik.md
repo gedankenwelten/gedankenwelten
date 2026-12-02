@@ -476,6 +476,10 @@ Reißen kann die Kette an ihrem Anfang. Am stärksten zieht es offenbar die nach
 
 ## Verbindungen
 
+### → [[Zeitgeist/ARTE Re — Europas Fluesse ohne Wasser#Wer zahlt, wer plant|ARTE Re — Europas Flüsse ohne Wasser]]
+
+Einer der ABCD-Konzerne taucht am Rhein 2026 als Abnehmer auf: ADM, dessen Logistikchefin das Abstellen der Mühle als schlimmsten Fall beschreibt, weil weder Lkw noch Bahn den Fluss ersetzen.
+
 ### → [[Tom Krebs — Kapital und Krise]]
 
 Krebs beruft sich wie Weber auf Artikel 1 und erzählt die Gaskommission als Ideologiestück, eine Pseudopreisbremse, die bei der Industrie nie ankam. Die Frage, die hier zwischen Industrieschutz und Internationalismus aufscheint, stellt bei ihm eine Zuhörerin offen: ob „strategisch“ ein Codewort für nationales Eigeninteresse sei. Er beantwortet sie nicht.
