@@ -356,6 +356,10 @@ Toozes Liste der Blockaden, von der Schuldenbremse bis zum Kohlekompromiss, ist 
 
 Tooze verteidigt das Paket von 2021 und nennt die Inflation eingepreist; für Weber ist genau das der Preis, mit dem Trump zurückkam, weil niemand die Grundgüter schützte. Zwei Ökonomen, die dieselben Preisschocks gleich lesen und sich an einer Frage trennen: Nimmt man den Preis einer Mehrheitspolitik hin, oder deckelt man ihn?
 
+### → [[Zeitgeist/Weltspiegel — Wahl in Spanien|Weltspiegel — Wahl in Spanien]]
+
+Dieselbe PSOE, die hier mit dem Kohleausstieg von 2018 als gelungener Fall materieller Politik steht, verlor 2026 die Regierung, obwohl der Mindestlohn in Sánchez' Amtszeit um mehr als 60 Prozent gestiegen war. Zu Toozes drei Einschränkungen legt die Nachbesprechung dort zwei weitere, so unsere Lesart: die Miete, die auffrisst, was ankommt, und die Brille des Lagers, durch die Wähler eine Bilanz lesen.
+
 ---
 
 ## Weiterdenken

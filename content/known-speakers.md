@@ -1640,3 +1640,18 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Xiang Biao
 **Status:** ✓ Vollanalyse → [[DenkerVita/Xiang Biao]]
+
+## Pedro Sánchez
+**Status:** ✓ Vollanalyse → [[DenkerVita/Pedro Sánchez]]
+
+## Cristina Monge
+**Status:** ✓ Vollanalyse → [[DenkerVita/Cristina Monge]]
+
+## Raymond Torres
+**Status:** ✓ Vollanalyse → [[DenkerVita/Raymond Torres]]
+
+## Raúl Verdú
+**Status:** ✓ Vollanalyse → [[DenkerVita/Raúl Verdú]]
+
+## Gonzalo Álvarez
+**Status:** ✓ Vollanalyse → [[DenkerVita/Gonzalo Álvarez]]

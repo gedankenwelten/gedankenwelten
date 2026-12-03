@@ -104,6 +104,19 @@ def cues(path):
     return res
 
 
+CJK = re.compile(r"[\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uac00-\ud7af]")
+
+
+def wortzahl(t):
+    # Chinesisch, Japanisch und Koreanisch trennen Wörter nicht durch Leerzeichen: Dort zählt jedes Zeichen
+    # als halbes Wort (ein chinesisches Wort hat im Schnitt knapp zwei Zeichen). Sonst meldete die Prüfung
+    # bei einer vollständigen chinesischen Abschrift „kein verwertbarer Text“ (Xiang Biao/Yan Fei, 03.12.2026).
+    n = len(CJK.findall(t))
+    if n:
+        return n / 2 + len(CJK.sub(" ", t).split())
+    return len(t.split())
+
+
 def abdeckung(a):
     v = vid(a.video)
     dur = meta(v).get("duration") or 0
@@ -116,7 +129,7 @@ def abdeckung(a):
     schlecht = []
     for w0 in range(0, int(max(dur, cs[-1][0])), W):
         win = [t for t0, t in cs if w0 <= t0 < w0 + W]
-        words = sum(len(t.split()) for t in win)
+        words = sum(wortzahl(t) for t in win)
         if words < 150 or len(set(win)) < 10:
             schlecht.append(w0)
     fenster = max(1, int(dur // W) + (1 if dur % W else 0))
