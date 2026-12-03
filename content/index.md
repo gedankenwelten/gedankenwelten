@@ -138,7 +138,7 @@ Die Gedankenwelten (luc)
 >
 > Ein Milliardär nennt ein Datum und die Instrumente, an denen man ihn prüfen kann. Diese Spur nimmt ihn beim Wort — und rechnet damit, dass er sich irrt.
 
-> → *15 weitere in* [[Spuren]]
+> → *16 weitere in* [[Spuren]]
 
 ### GoodNews
 
