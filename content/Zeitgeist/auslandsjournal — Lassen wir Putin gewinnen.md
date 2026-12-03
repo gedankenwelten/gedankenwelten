@@ -369,7 +369,7 @@ Russland hat 2023 eine Probe bestanden, die viele für den Anfang vom Ende hielt
 > Quelle: [Venedig-Kommission, Gutachten Nr. 960/2019, 09.12.2019 (PDF)](https://docs-venice.coe.int/api/Document?pdffile=CDL-AD%282019%29032-e) · [BBC, 14.11.2026](https://www.bbc.com/news/articles/cwvg2l312ylqo)
 
 > [!warning] Vereinfacht — Warum Sánchez verlor
-> Theveßen fragt [▶ 60:28](https://www.youtube.com/watch?v=Q3Hquh70Rno&t=3628), wie eine Regierung abgewählt werden könne, die die Arbeitslosigkeit gesenkt und den Mindestlohn deutlich erhöht habe. Bei der vorgezogenen Wahl am 29. November kamen PP (132 Sitze) und Vox (52) zusammen auf 184 Sitze, 176 sind für die absolute Mehrheit nötig. Die PSOE erhielt 116. Die Bilanz, die Theveßen nennt, stimmt: Der Mindestlohn stieg in Sánchez' Amtszeit um mehr als 60 Prozent. Die Arbeitslosenquote sank von 15,28 Prozent im zweiten Quartal 2018, als er antrat, auf 10,18 Prozent im dritten Quartal 2026. In seiner Frage fehlt der Anlass der Wahl: Proteste gegen Mieten und Wohnungsnot, auf die die Regierung spät reagierte, dazu eine Inflation, die in vielen Haushalten die Lohnzuwächse auffraß. Ohne das wirkt die Abwahl rätselhafter, als sie war.
+> Theveßen fragt [▶ 60:28](https://www.youtube.com/watch?v=Q3Hquh70Rno&t=3628), wie eine Regierung abgewählt werden könne, die die Arbeitslosigkeit gesenkt und den Mindestlohn deutlich erhöht habe. Bei der vorgezogenen Wahl am 29. November kamen PP (132 Sitze) und Vox (52) zusammen auf 184 Sitze, mit der gemeinsamen Liste der PP in Navarra (UPN-PP, 2 Sitze) auf 186; 176 sind für die absolute Mehrheit nötig. Die PSOE erhielt 116, nach dem vorläufigen Ergebnis mit rund 347.000 Stimmen mehr als 2023 ([[Zeitgeist/Weltspiegel — Wahl in Spanien#Hat „die Linke“ verloren?|mehr dazu]]). Die Bilanz, die Theveßen nennt, stimmt: Der Mindestlohn stieg in Sánchez' Amtszeit um mehr als 60 Prozent. Die Arbeitslosenquote sank von 15,28 Prozent im zweiten Quartal 2018, als er antrat, auf 10,18 Prozent im dritten Quartal 2026. In seiner Frage fehlt der Anlass der Wahl: Proteste gegen Mieten und Wohnungsnot, auf die die Regierung spät reagierte, dazu eine Inflation, die in vielen Haushalten die Lohnzuwächse auffraß. Ohne das wirkt die Abwahl rätselhafter, als sie war.
 > Quelle: [DW, 30.11.2026](https://www.dw.com/de/konservative-und-ultrarechte-gewinnen-wahl-in-spanien/a-80094844) · [INE, Erwerbspersonenbefragung 3. Quartal 2026](https://ine.es/dyngs/Prensa/EPA3T26.htm) · [INE, 2. Quartal 2018 (PDF)](https://www.ine.es/daco/daco42/daco4211/epa0218.pdf) · [taz, 30.11.2026](https://taz.de/Unzufriedenheit-wegen-hohe-Mieten-Warum-profitieren-in-Spanien-ausgerechnet-Rechte-davon/!6234466/)
 
 ---
@@ -434,6 +434,10 @@ Unsere Nachbesprechung zu Krüger fordert, den Ukrainern beim Zählen der Stimme
 ### → [[Zeitgeist/auslandsjournal — Trumps Buddies#Selbstmord aus Angst vor dem Tod|Trumps Buddies — Was Freundschaft kostet]]
 
 Eine Woche vorher las Röller aus Merz' Stück der Berliner Mauer „wir sind Kriegspartei … notfalls selber eingreifen“, und Theveßen bat, aufs „halbvolle Glas“ zu schauen. Jetzt sagt Röller, Europa denke im Grunde, „die kämpfen für uns, damit wir das nicht tun müssen“, und Theveßen klingt am besorgtesten. Unsere Note fasste die Spannung damals so: Der eine fürchte, Europa halte sich für schwächer, als es ist, der andere, es halte sich für sicherer. Hier kehrt sie wieder, als Streit zwischen Eigendorfs „nicht schwach und wehrlos“ und Röllers „schwach und wehrlos“.
+
+### → [[Zeitgeist/Weltspiegel — Wahl in Spanien|Weltspiegel — Wahl in Spanien]]
+
+Theveßens Frage, wie eine Regierung mit sinkender Arbeitslosigkeit und höherem Mindestlohn abgewählt werden kann, ist dort die Frage der Nachbesprechung. Die Antwort fällt geteilt aus: Die PSOE gewann sogar Stimmen, eingebrochen ist das Lager links von ihr, und was der Mindestlohn gab, kam bei vielen nicht als „mehr“ an, weil die Miete es auffraß.
 
 ---
 

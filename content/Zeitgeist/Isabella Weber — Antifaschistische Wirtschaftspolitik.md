@@ -579,6 +579,10 @@ Webers Satz von den Krisen als Profitmomenten bekommt hier seinen Fall am Krafts
 
 Miriam Rehm zählt Weber zur Alltagsökonomie und erinnert daran, dass das Nachkriegsmodell, auf das sich beide berufen, frauenfeindlich und rassistisch war.
 
+### → [[Zeitgeist/Weltspiegel — Wahl in Spanien|Weltspiegel — Wahl in Spanien]]
+
+Ein Land, an dem sich Webers These prüfen lässt (unsere Brücke): Der Mindestlohn stieg kräftig, die Mieten stiegen schneller, und Vox wollte die Wohnungsnot nicht der Linken überlassen. Die Mietstudie aus „Markt und Selbstwert“ zieht auch die Spanien-Note heran, mit dem Vorbehalt, dass sie an Deutschland gemessen ist.
+
 ---
 
 ## Weiterdenken

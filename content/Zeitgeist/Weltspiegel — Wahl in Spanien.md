@@ -43,10 +43,10 @@ Quelle: [Wahl in Spanien: Sánchez vor dem Aus? | Weltspiegel extra](https://www
 
 > [!info] Wer spricht?
 > Eine Reportage der ARD-Korrespondenten in Madrid, mit einem Sprecher aus dem Off, der die Fäden zusammenhält. Zu Wort kommen:
-> - **Raúl Verdú**, Mitgründer der Raumfahrtfirma PLD Space in Elche
+> - **Raúl Verdú**, Mitgründer der Raumfahrtfirma PLD Space in Elche → [[DenkerVita/Raúl Verdú|DenkerVita]]
 > - **Elena Gomis**, wirbt für die Agentur Alia in Alicante Unternehmen an
-> - **Raymond Torres**, Ökonom bei der Denkfabrik Funcas in Madrid
-> - **Gonzalo Álvarez**, 27, im Mieterverband Sindicato de Inquilinos in Madrid aktiv
+> - **Raymond Torres**, Ökonom, leitet die Konjunkturanalyse der Denkfabrik Funcas in Madrid → [[DenkerVita/Raymond Torres|DenkerVita]]
+> - **Gonzalo Álvarez**, 27, im Mieterverband Sindicato de Inquilinas e Inquilinos de Madrid aktiv, für den er in spanischen Medien als Sprecher auftritt → [[DenkerVita/Gonzalo Álvarez|DenkerVita]]
 > - **Herminia Fernández**, Bewohnerin der Exklave Ceuta
 > - **Alberto**, an der Rezeption eines Hotels an der Playa de Palma
 > - **Irene Subils**, Architektin in Barcelona
@@ -77,14 +77,14 @@ Die Antwort gibt Raymond Torres von der Denkfabrik Funcas, und es ist der Satz, 
 
 > *„Die Bürger spüren das Wachstum nicht. Und das liegt vor allem daran, dass es an Wohnraum mangelt. Wohnen ist für die spanische Gesellschaft ein äußerst wichtiges Thema. Und es gehört zur spanischen Kultur, dass Familien im Eigentum leben. Und genau das ist zurzeit schwierig, weil die Immobilienpreise so stark gestiegen sind.“* [▶ 3:12](https://www.youtube.com/watch?v=-N_4f-PmO2U&t=192)
 
-Dazu kämen hohe Lebenshaltungskosten. Der Film schneidet auf Regen, Schirme und Pappschilder: der erste landesweite Generalstreik seit 14 Jahren, Straßen blockiert, Läden zu, Züge gestrichen, Zehntausende für bezahlbaren Wohnraum. Rund 700.000 Wohnungen fehlen, sagt der Sprecher.
+Dazu kämen hohe Lebenshaltungskosten. Dagegen wehren sich die Spanier, sagt der Sprecher, und der Film schneidet auf Regen, Schirme und Pappschilder: der erste landesweite Generalstreik seit 14 Jahren, Straßen blockiert, Läden zu, Züge gestrichen, Zehntausende auf der Straße für bezahlbaren Wohnraum. Rund 700.000 Wohnungen fehlen, sagt der Sprecher.
 
 > [!question] Weitergedacht
 > Eine Raketenfirma und ein Generalstreik im selben Land, im selben Herbst. *Wenn beides stimmt, der Boom und die Not, worüber stimmt man dann an der Urne ab: über die Zahl, die die Regierung vorzeigt, oder über die Miete, die man selbst zahlt?*
 
 ### Gonzalo und Mari Carmen
 
-Gonzalo Álvarez ist 27, lebt in Madrid und engagiert sich im Mieterverband Sindicato de Inquilinos. Jahrelang hat er in Zweck-WGs gewohnt, jetzt hat er mit viel Glück eine kleine, teure Wohnung für sich und seine Partnerin gefunden; sparen können sie nichts [▶ 4:05](https://www.youtube.com/watch?v=-N_4f-PmO2U&t=245). Zu Hause in Kantabrien, sagt er, sei es in seinem Freundeskreis völlig normal, noch bei den Eltern zu wohnen, und wäre er dort, täte er es wohl auch. So wie gut zwei Drittel seiner Altersgenossen, ergänzt der Sprecher *(die Zahl gilt für 18- bis 34-Jährige; in Gonzalos Alter sind es 44 Prozent → [[#Faktencheck|Faktencheck]])*.
+Gonzalo Álvarez ist 27, lebt in Madrid und engagiert sich im Mieterverband Sindicato de Inquilinas e Inquilinos. Jahrelang hat er in Zweck-WGs gewohnt, jetzt hat er mit viel Glück eine kleine, teure Wohnung für sich und seine Partnerin gefunden; sparen können sie nichts [▶ 4:05](https://www.youtube.com/watch?v=-N_4f-PmO2U&t=245). Zu Hause in Kantabrien, sagt er, sei es in seinem Freundeskreis völlig normal, noch bei den Eltern zu wohnen, und wäre er dort, täte er es wohl auch. So wie gut zwei Drittel seiner Altersgenossen, ergänzt der Sprecher *(die Zahl gilt für 18- bis 34-Jährige; in Gonzalos Alter sind es 44 Prozent → [[#Faktencheck|Faktencheck]])*.
 
 Am Tag vor dem Generalstreik geht er durch sein Viertel und spricht Leute an. Immer wieder trifft er welche, die Ärger mit ihren Vermietern haben. Und er erzählt von der Frau, mit der alles anfing:
 
@@ -110,7 +110,7 @@ Er hofft, sagt der Sprecher, dass der Protest eher die linken Wähler mobilisier
 
 ### Rekord und Wohnwagen
 
-Auf Mallorca ist es November, und Palma ist noch voller Touristen. Rund 100 Millionen ausländische Besucher werden es am Jahresende in ganz Spanien gewesen sein, so viele wie nie [▶ 8:56](https://www.youtube.com/watch?v=-N_4f-PmO2U&t=536). Ein Hotel an der Playa de Palma schließt nur, um zu renovieren; zu Silvester ist das Restaurant schon ausgebucht. Alberto an der Rezeption sagt, jedes Jahr gebe es einen neuen Rekord, *„ich weiß nicht, wie weit das noch führt“*. Und dann erzählt er von sich:
+Auf Mallorca ist es November, und Palma ist noch voller Touristen. Rund 100 Millionen ausländische Besucher werden es am Jahresende in ganz Spanien gewesen sein, so viele wie nie [▶ 8:56](https://www.youtube.com/watch?v=-N_4f-PmO2U&t=536). Manche Hotels schließen, aber nur kurz, um zu renovieren, wie dieses an der Playa de Palma; zu Silvester ist das Restaurant schon ausgebucht. Alberto an der Rezeption sagt, seit der Pandemie gebe es jedes Jahr einen neuen Rekord, *„ich weiß nicht, wie weit das noch führt“*. Und dann erzählt er von sich:
 
 > *„Ich hatte eine Mietwohnung. Dann wurde die Miete erhöht. Auf 1400 Euro. Das kann ich mir nicht leisten. Jetzt lebe ich wieder bei meiner Mutter. Ich sehe im Moment nicht, wann ich es mir leisten kann, wieder auszuziehen. Unabhängig zu sein.“* [▶ 9:46](https://www.youtube.com/watch?v=-N_4f-PmO2U&t=586)
 
@@ -118,7 +118,7 @@ Der Mann, der den Rekord jeden Tag am Empfang begrüßt, wohnt wegen dieses Reko
 
 Die halbe Welt hat die Balearen entdeckt, sagt der Sprecher, besonders die Luxustouristen, und unter Maklern gelte: Der Fünf-Sterne-Tourist von heute ist der Immobilienkäufer von morgen [▶ 10:32](https://www.youtube.com/watch?v=-N_4f-PmO2U&t=632). Ein Makler erzählt von Königsfamilien aus dem Nahen Osten, die seit über zwanzig Jahren hier investieren, und von denen „aus der zweiten Reihe“, die jetzt nachkommen, dazu Käufer, die früher in Dubai angelegt haben [▶ 11:17](https://www.youtube.com/watch?v=-N_4f-PmO2U&t=677). Am Stadtrand von Palma steht eine Wohnwagensiedlung für Menschen, die der Tourismus angezogen hat und die von ihm nicht mehr leben können: Handwerker und Lkw-Fahrer aus Osteuropa, Wohnwagen für 500 Euro im Monat, unter der Hand vermietet. Der Mindestlohn liegt bei rund 1.400 Euro, sagt der Sprecher, dafür bekomme man in Palma oder Madrid kaum ein Zimmer [▶ 10:32](https://www.youtube.com/watch?v=-N_4f-PmO2U&t=632).
 
-In Barcelona hat die Stadt Schiffscontainer zu kleinen Wohnungen umbauen lassen. Die Architektin Irene Subils zeigt eine von innen und sagt, wer sich nie eine Wohnung kaufen konnte, habe jetzt ein Riesenproblem, *„weil die Mieten unglaublich steigen. Spekulanten sind schuld.“* [▶ 12:07](https://www.youtube.com/watch?v=-N_4f-PmO2U&t=727) Der Sprecher erklärt den Mechanismus: Mietverträge laufen oft nur fünf Jahre, danach steigen die Mieten vielerorts beliebig, *„oft von 800 rauf auf 1.300, 1.400 Euro, Preise nahe am Mindestlohn“* [▶ 12:53](https://www.youtube.com/watch?v=-N_4f-PmO2U&t=773).
+In Barcelona hat die Stadt für einige wenige Wohnungslose Schiffscontainer zu kleinen Wohnungen umbauen lassen. Die Architektin Irene Subils zeigt eine von innen und sagt, wer sich nie eine Wohnung kaufen konnte, habe jetzt ein Riesenproblem, *„weil die Mieten unglaublich steigen. Spekulanten sind schuld.“* [▶ 12:07](https://www.youtube.com/watch?v=-N_4f-PmO2U&t=727) Der Sprecher erklärt den Mechanismus: Mietverträge laufen oft nur fünf Jahre, danach können die Mieten vielerorts beliebig steigen, *„oft von 800 rauf auf 1.300, 1.400 Euro, Preise nahe am Mindestlohn“* [▶ 12:53](https://www.youtube.com/watch?v=-N_4f-PmO2U&t=773).
 
 ### Der Lehrer und seine Schüler
 
@@ -126,9 +126,9 @@ Im Protestcamp in Palma hat Santiago López Schilder bemalt. Er unterrichtet Deu
 
 > *„Das Problem für viele junge Leute, sie haben nicht die Diktatur erfahren. Da haben sie überhaupt keine Ahnung, was Franco bedeutet. […] Sie glauben, Vox wird viele Probleme lösen.“* [▶ 13:41](https://www.youtube.com/watch?v=-N_4f-PmO2U&t=821)
 
-Zehn Tage vor der Wahl, am Stadion von Atlético in Madrid, erklärt Vox jungen Wählern, was die Partei vorhat. Den Vorsitzenden Santiago Abascal kennen hier alle aus den sozialen Netzen. Zwei junge Männer sagen, was ihnen gefällt: die Verteidigung der christlichen Werte, ein sichereres Europa mit klaren Grenzen und geregelter Einwanderung [▶ 14:27](https://www.youtube.com/watch?v=-N_4f-PmO2U&t=867). Im Publikum sind viel mehr junge Männer als Frauen. Neben der Migration geht es um die Wohnungsnot, ein Thema, das Vox nicht der Linken überlassen will. In Umfragen sind bei jungen Leuten Sozialdemokraten und Vox etwa gleich stark, sagt der Sprecher *(laut CIS lag Vox bei den Jungen vorn → [[#Faktencheck|Faktencheck]])*.
+Zehn Tage vor der Wahl, am Stadion von Atlético in Madrid, erklärt Vox jungen Wählern, was die Partei vorhat. Den Vorsitzenden Santiago Abascal kennen hier alle aus den sozialen Netzen. Zwei junge Männer sagen, was ihnen gefällt: die Verteidigung der christlichen Werte, ein sichereres Europa mit klaren Grenzen und geregelter Einwanderung [▶ 14:27](https://www.youtube.com/watch?v=-N_4f-PmO2U&t=867). Im Publikum sind viel mehr junge Männer als Frauen. Neben der Migration geht es um die Wohnungsnot, ein Thema, das Vox offenbar nicht der Linken überlassen will, sagt der Sprecher. In Umfragen sind bei jungen Leuten Sozialdemokraten und Vox etwa gleich stark, sagt der Sprecher *(laut CIS lag Vox bei den Jungen vorn → [[#Faktencheck|Faktencheck]])*.
 
-Draußen, auf den großen Kundgebungen, gibt es nur ein Thema [▶ 15:18](https://www.youtube.com/watch?v=-N_4f-PmO2U&t=918):
+Draußen, auf den großen Wahlkampfauftritten, setzt Vox voll auf die Migration [▶ 15:18](https://www.youtube.com/watch?v=-N_4f-PmO2U&t=918):
 
 > *„Wir müssen die Invasion stoppen. Jeden, der illegal einreist, müssen wir sofort auf dem gleichen Weg zurückschicken, auf dem er gekommen ist. Remigration für alle, die illegal einreisen.“*
 
@@ -143,7 +143,7 @@ Regieren kann der Herausforderer Alberto Núñez Feijóo von der konservativen P
 
 ### Toledo
 
-Zurück im Protestcamp ist Santiago López überzeugt, dass Mietwucher und Wohnungsnot die Wahl entscheiden. Aber jetzt, nach dem Zugunglück bei Toledo, hätten die Rechten kein großes Interesse mehr, das Wohnen auf den Tisch zu bringen [▶ 16:07](https://www.youtube.com/watch?v=-N_4f-PmO2U&t=967).
+Zurück im Protestcamp ist Santiago López überzeugt, dass Mietwucher und Wohnungsnot die Wahl entscheiden. Aber jetzt, nach dem Zugunglück bei Toledo, hätten die Rechten, so sein Eindruck, kein großes Interesse mehr, das Wohnen auf den Tisch zu bringen [▶ 16:07](https://www.youtube.com/watch?v=-N_4f-PmO2U&t=967).
 
 Ende Oktober gibt es auf der Strecke Madrid–Sevilla eine Systemstörung, alle Züge bleiben stehen. Dann bekommt ein Zug aus der Leitstelle die Anweisung weiterzufahren und fährt mit rund 200 Stundenkilometern in einen stehenden *(die Ermittler nennen die Freigabe nur eine mögliche Mitursache → [[#Faktencheck|Faktencheck]])*. 69 Menschen sterben [▶ 16:54](https://www.youtube.com/watch?v=-N_4f-PmO2U&t=1014). Sánchez spricht von einer Tragödie, die sich nicht wiederholen dürfe. Auch Feijóo kommt an den Unfallort, und danach ändert er seinen Wahlkampf: weniger Angriff, mehr der Mann, der das Land in Ordnung bringen will. *„Alles wird immer schlechter, der Zugverkehr, die Autobahnen. Für mich ist das wichtig, ich werde das ändern.“* Vox plakatiert „Korruption tötet“.
 
@@ -237,11 +237,11 @@ Die Bilanz, mit der Sánchez antrat, haben wir an anderer Stelle nachgerechnet: 
 > Quelle: [INE, Encuesta de Condiciones de Vida, Modul Wohnungszugang 2025 (PDF)](https://ine.es/dyngs/Prensa/en/m3ECV2025.pdf)
 
 > [!success] Bestätigt — Erster Generalstreik seit 2012
-> Die Gewerkschaften CCOO und UGT riefen für den 11. November 2026 zum Generalstreik auf, für bessere Löhne, menschenwürdiges Wohnen und Preiskontrolle; die Tagesschau nennt ihn den ersten großen Generalstreik seit 2012. Der Film zeigt ihn als Streik für bezahlbaren Wohnraum; der Aufruf stellte Löhne und Preise gleichrangig daneben.
+> Die Gewerkschaften CCOO und UGT riefen für den 11. November 2026 zum Generalstreik auf, für bessere Löhne, menschenwürdiges Wohnen und Preiskontrolle; die Tagesschau nennt ihn den ersten großen Generalstreik seit 2012. Der Film nennt als Anlass die hohen Lebenshaltungskosten und zeigt Demonstranten für bezahlbaren Wohnraum; das passt zum Aufruf, der Löhne, Wohnen und Preise gleichrangig nannte.
 > Quelle: [CCOO, Aufruf zum 11. November](https://www.ccoo.es/noticia:769574--Convocamos_huelga_general_para_el_11_de_noviembre&opc_id=8c53f4de8f8f09d2e54f19daf8d8ed95) · [tagesschau.de, 11.11.2026](https://www.tagesschau.de/ausland/europa/spanien-generalstreik-wohnungskrise-100.html)
 
 > [!warning] Vereinfacht — „Acht Jahre nichts für das Wohnen getan“
-> Das sagt Gonzalo Álvarez [▶ 4:55](https://www.youtube.com/watch?v=-N_4f-PmO2U&t=295), und es ist das Urteil eines Mieteraktivisten. Getan hat die Regierung einiges: Das Wohnrechtsgesetz von 2023 (Ley 12/2023) erlaubt Mietobergrenzen in ausgewiesenen angespannten Wohnungsmärkten, Katalonien wendet sie seit 2024 an. Ein Dekret gegen Spekulation scheiterte 2026 im Parlament [▶ 7:15](https://www.youtube.com/watch?v=-N_4f-PmO2U&t=435). Die Wirkung blieb begrenzt: Eine erste Auswertung für Katalonien findet weniger neue Mietverträge und einen weniger robusten Rückgang des Mietanstiegs, als die Befürworter erhofften ([Perez Garcia 2026](https://doi.org/10.48550/arxiv.2602.08631), Preprint, noch nicht begutachtet). Und die Lücke wuchs weiter, weil zu wenig gebaut wurde.
+> Das sagt Gonzalo Álvarez [▶ 4:55](https://www.youtube.com/watch?v=-N_4f-PmO2U&t=295), und es ist das Urteil eines Mieteraktivisten. Getan hat die Regierung einiges: Das Wohnrechtsgesetz von 2023 (Ley 12/2023) erlaubt Mietobergrenzen in ausgewiesenen angespannten Wohnungsmärkten, Katalonien wendet sie seit 2024 an. Ein Dekret gegen Spekulation scheiterte 2026 im Parlament [▶ 7:15](https://www.youtube.com/watch?v=-N_4f-PmO2U&t=435). Die Wirkung blieb begrenzt: Eine erste Auswertung für Katalonien findet weniger neue Mietverträge und einen weniger robusten Rückgang des Mietanstiegs, als die Befürworter erhofften ([Perez Garcia 2026](https://doi.org/10.48550/arxiv.2602.08631), Preprint, noch nicht begutachtet). Für die erste katalanische Regulierung ab 2020 fand eine begutachtete Studie dagegen um vier bis sechs Prozent niedrigere Mieten, ohne dass Wohnungen vom Markt verschwanden ([Jofre-Monseny, Martínez-Mazza & Segú 2023](https://doi.org/10.1016/j.regsciurbeco.2023.103916), Einzelstudie). Und die Lücke wuchs weiter, weil zu wenig gebaut wurde.
 > Quelle: [BOE, Mietgesetz Art. 17 mit Verweis auf Ley 12/2023](https://www.boe.es/buscar/act.php?id=BOE-A-1994-26003) · [Banco de España, Informe Anual 2025 (PDF)](https://www.bde.es/f/webbe/SES/Secciones/Publicaciones/PublicacionesAnuales/InformesAnuales/25/Fich/IIPP-2026-06-18-lopez-salido-es-or.pdf)
 
 > [!warning] Vereinfacht — „Knapp 80.000“ in Ceuta
@@ -311,7 +311,15 @@ Die Bilanz, mit der Sánchez antrat, haben wir an anderer Stelle nachgerechnet: 
 
 ## Verbindungen
 
-@@VERBINDUNGEN@@
+- [[Zeitgeist/auslandsjournal — Lassen wir Putin gewinnen#Faktencheck|Lassen wir Putin gewinnen?]] — Elmar Theveßen fragt dort, wie eine Regierung, die die Arbeitslosigkeit gesenkt und den Mindestlohn deutlich erhöht hat, abgewählt werden kann; das ist das Paradox dieser Nachbesprechung, und der Faktencheck dort nennt die Mietproteste, die in seiner Frage fehlen.
+- [[Zeitgeist/Adam Tooze — Krise und demokratische Gelegenheit#Lohnt sich materielle Politik an der Urne?|Adam Tooze — Krise und demokratische Gelegenheit]] — Toozes Wette, dass sichtbar materielle Politik Mehrheiten baut, steht dort mit Zeit, Sichtbarkeit und dem Boten als Einschränkungen und mit derselben PSOE als gelungenem Fall, dem Kohleausstieg von 2018; Spanien 2026 ist die Gegenprobe, bei der die Miete auffraß, was der Mindestlohn gab (so unsere Lesart).
+- [[Zeitgeist/auslandsjournal — Ausgetrumpt#An der Zapfsäule oder an den Werten?|Ausgetrumpt?! — Der Morgen nach den Midterms]] — Nach den Midterms schrieb Sánchez, so werde es „bald auch in Spanien“ geschehen; dort fragt Katrin Eigendorf, ob an der Zapfsäule oder an den Werten gewählt wurde, die amerikanische Fassung von Monges Abrechnung oder Grundsatzentscheidung, und auch dort lässt die Forschung die Antwort offen.
+- [[Zeitgeist/Isabella Weber — Antifaschistische Wirtschaftspolitik#Markt und Selbstwert|Isabella Weber — Antifaschistische Wirtschaftspolitik]] — Webers These, wer die Grundbedürfnisse dem Markt überlasse, überlasse die Wut den Rechten, hat in ihrer Nachbesprechung dieselbe deutsche Mietstudie als Beleg, die diese Note heranzieht; dort steht auch, was die Studie nicht erklärt.
+- [[Zeitgeist/Tom Krebs — Wege aus der Krise und neoliberale Maerchen#Holen niedrige Preise die Wähler zurück?|Tom Krebs — Wege aus der Krise und neoliberale Märchen]] — Krebs will die AfD mit billigeren Mieten und billigerem Strom klein machen; seine Nachbesprechung findet den Rückweg dünn belegt und nennt Portugal, wo Chega trotz iberischem Gaspreisdeckel stieg, während Wohnungsnot und Skandale mitliefen; Spanien liest sich als nächster Fall dieser Reihe (so unsere Lesart).
+- [[Zeitgeist/Martin Oetting und Riwan Driouich — Braucht die Wirtschaft die Autoritaeren#Warum Menschen nach rechts gehen|Martin Oetting und Riwan Driouich — Braucht die Wirtschaft die Autoritären?]] — Ein Gegenfall zu Driouichs Kette von der Stagnation nach rechts: Spanien wuchs, und Vox legte trotzdem zu; näher an Spanien liegt seine eigene Einschränkung, dass die gefühlte wirtschaftliche Unsicherheit stärker nach rechts treibt als die gemessene.
+- [[Zeitgeist/Gerald Knaus — Ceuta und die Erpressbarkeit Europas#Die Panik als das eigentliche Ereignis|Gerald Knaus — Ceuta und die Erpressbarkeit Europas]] — Knaus beschreibt Ceuta im Sommer 2026 als Krise, deren Bild weiter reiste als die Menschen, die fast alle binnen Tagen nach Marokko zurückkehrten; der Weltspiegel erzählt Ceuta vier Monate später noch als Station in Sánchez' Abstieg, mit aufgerundeter Zahl und ohne die Rückkehr.
+- [[Panorama/Warum waehlen Menschen Autoritaere#Materieller Kern oder Einstellung?|Warum wählen Menschen Autoritäre?]] — Das Panorama fragt, ob Not oder Haltung autoritär wählen lässt, und führt die Mietstudie schon als Beleg, dass das Materielle über den eigenen Platz wirkt; Spanien ist ein Fall, in dem die Miete und das Lager zusammenkommen (so unsere Lesart).
+- [[Panorama/Schoener Wohnen#Warum ist Wohnen so teuer geworden?|Schöner Wohnen]] — Tilo Jung sagt dort über Deutschland fast Raymond Torres' Satz, das BIP wachse und bei den meisten komme nichts an, sucht die Ursache aber beim Eigentum an Immobilien statt beim fehlenden Wohnraum; unter „Enteignen, regulieren oder bauen?“ steht Kataloniens Mietregulierung ab 2020 mit einem freundlicheren Befund als die erste Auswertung zum Gesetz von 2023, die diese Note zitiert.
 
 ---
 

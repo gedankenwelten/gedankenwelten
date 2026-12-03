@@ -412,6 +412,10 @@ Ein Kriminologe trennt die persönliche Furcht, die seit den 1990ern gesunken is
 
 Dieselbe Lehre beim Gas: Wer von Russland zu den USA wechselt, schafft nach Patrick Kaczmarczyk „neue Erpressbarkeiten“.
 
+### → [[Zeitgeist/Weltspiegel — Wahl in Spanien|Weltspiegel — Wahl in Spanien]]
+
+Vier Monate nach Ceuta erzählt der Weltspiegel die Krise als Station in Sánchez' Abstieg, mit „knapp 80.000“ Menschen und ohne die Rückkehr nach Marokko; der Faktencheck dort rückt die Zahl zurecht. Knaus' „Bilder schlagen Zahlen“ lässt sich so bis in den Wahlkampf verfolgen (unsere Brücke).
+
 ---
 
 ## Weiterdenken

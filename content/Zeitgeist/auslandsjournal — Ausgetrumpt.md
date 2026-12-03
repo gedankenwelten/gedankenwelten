@@ -642,6 +642,10 @@ Am selben Tag aufgenommen und nüchterner: Pickert nennt die Wahl eine Brandmaue
 
 Fünfzehn Tage später, Folge 82: Putin, Xi und Trump sitzen in Shenzhen an einem Tisch, für Röller „diplomatisches Gold“ für Putin. Theveßen beantwortet seinen eigenen Test: Die Zeit, in der Washington „auf unserer Seite“ stand, sei vorbei.
 
+### → [[Zeitgeist/Weltspiegel — Wahl in Spanien|Weltspiegel — Wahl in Spanien]]
+
+Sánchez' „Y ocurrirá pronto en España“ vom Morgen nach den Midterms kehrte sich 25 Tage später um: PP und Vox gewannen die Mehrheit. Die Politikwissenschaftlerin Cristina Monge beantwortet dort die spanische Fassung von Eigendorfs Frage, Abrechnung oder Grundsatzentscheidung, mit Grundsatz; eine spanische Panelstudie in der Nachbesprechung findet, dass beides wirkt.
+
 ---
 
 ## Weiterdenken

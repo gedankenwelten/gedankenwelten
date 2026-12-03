@@ -320,6 +320,10 @@ Nullsummendenken empirisch: Wer in einer wachsenden Wirtschaft aufwuchs, denkt s
 
 Acemoglus Modell fasst als Schwelle, was Driouich als Bedingung beschreibt: Ab wann ziehen Kapitaleigner das Autoritäre der Demokratie vor? Driouichs Einwand, der heutige Rechtsruck wachse aus der Schwäche der Linken, trifft auch das Modell, das von der Drohung eines Aufstands ausgeht.
 
+### → [[Zeitgeist/Weltspiegel — Wahl in Spanien|Weltspiegel — Wahl in Spanien]]
+
+Ein Gegenfall zur Kette von der Stagnation nach rechts: Spanien wuchs 2025 um 2,8 Prozent, und Vox gewann trotzdem 19 Sitze hinzu. Zu Spanien passt Driouichs eigene Einschränkung besser, dass die gefühlte Unsicherheit stärker wirkt als die gemessene: Der Film zeigt ein Wachstum, das viele wegen der Mieten nicht spüren.
+
 ---
 
 ## Weiterdenken

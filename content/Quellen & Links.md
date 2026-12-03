@@ -6490,6 +6490,17 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Vita** | [[DenkerVita/Christian Goeschel]] (neu) |
 | **Transkript** | `Gedankenwelten/Transkripte/Einmischen_MellerGoeschel_Transkript.txt` |
 
+## Weltspiegel extra — Wahl in Spanien (03.12.2026)
+
+| | |
+|---|---|
+| **Reportage** | [Wahl in Spanien: Sánchez vor dem Aus? \| Weltspiegel extra](https://www.youtube.com/watch?v=-N_4f-PmO2U) — ARD, 27.11.2026, 21 Min., ein Film von Kristina Böker und Sebastian Kisters |
+| **Notiz** | [[Zeitgeist/Weltspiegel — Wahl in Spanien]] |
+| **Viten** | [[DenkerVita/Pedro Sánchez]] · [[DenkerVita/Cristina Monge]] · [[DenkerVita/Raymond Torres]] · [[DenkerVita/Raúl Verdú]] · [[DenkerVita/Gonzalo Álvarez]] (alle neu) |
+| **Weitere Videos** | [ARTE Info](https://www.youtube.com/watch?v=f84yaJVywQ4) · [AP](https://www.youtube.com/watch?v=PoOiL5icii4) · [ZDFheute live](https://www.youtube.com/watch?v=kfNSbq9Uf6M) · [DW](https://www.youtube.com/watch?v=D11rPCy7bMY) · [BBC](https://www.youtube.com/watch?v=5ugfdeLCJsM) · [Cadena SER, Hora 25](https://www.youtube.com/watch?v=841NTf4j1Q0) |
+| **Ergebnis** | [Ministerio del Interior, Escrutinio Congreso 29N](https://resultados.29neleccionesgenerales.es/escrutinio/congreso) (vorläufig) |
+| **Transkript** | `Gedankenwelten/Transkripte/Weltspiegel_SpanienWahl_Transkript.txt` (Whisper, YouTube ohne Untertitel; Abschnitt 16:45–17:15 neu abgehört; Namen an den Bauchbinden geprüft) |
+
 ## ARTE Re: — Europas Flüsse ohne Wasser (02.12.2026)
 
 | | |

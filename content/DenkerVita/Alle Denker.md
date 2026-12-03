@@ -16,6 +16,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## A
 
+**[[DenkerVita/Gonzalo Álvarez|Gonzalo Álvarez]]** — Sprecher des Mieterverbands Sindicato de Inquilinas in Madrid; Vermieter schuldig, Regierungen verantwortlich, Wohnen kein Finanzgut, Generalstreik für Wohnraum 2026
+
 **[[DenkerVita/Daron Acemoglu|Daron Acemoglu]]** — Ökonomie (MIT, Wirtschaftsnobelpreis 2024), erklärt Wohlstand aus Institutionen und fragt, wem technischer Fortschritt und Automatisierung nützen; *Warum Nationen scheitern* (mit Robinson, 2012), *Macht und Fortschritt* (mit Johnson, 2023)
 
 **[[DenkerVita/Seyran Ateş|Seyran Ateş]]** — Juristin, Autorin und Menschenrechtsaktivistin (Berlin), Mitgründerin der Ibn-Rushd-Goethe-Moschee (2017); liberaler Islam ohne Geschlechtertrennung, offen für queere Gläubige, gegen Zwangsheirat und religiös begründete Gewalt; *Der Islam braucht eine sexuelle Revolution* (2009), *Selam, Frau Imamin* (2017)
@@ -538,6 +540,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## M
 
+**[[DenkerVita/Cristina Monge|Cristina Monge]]** — Politologin und Soziologin (Promotion in Zaragoza, lehrt an der Complutense), Präsidentin von Más Democracia; Unmut in der Demokratie, ökologischer Umbau und Demokratie bedingen einander; *Contra el descontento* (Premio Paidós 2026)
+
 **[[DenkerVita/Hans-Georg Maassen|Hans-Georg Maaßen]]** — Jurist, Präsident des Bundesamts für Verfassungsschutz 2012–2018; will dessen Auftrag zuerst auf Terror, Spionage und Sabotage begrenzen, bevor über neue Befugnisse gesprochen wird
 
 **[[DenkerVita/Luca Manns|Luca Manns]]** — Sicherheitsrechtler, Geschäftsführer der Kölner Forschungsstelle Nachrichtendienste; will einen BND, der im Ausland nicht nur sammelt, sondern entgegenwirkt
@@ -782,6 +786,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## S
 
+**[[DenkerVita/Pedro Sánchez|Pedro Sánchez]]** — spanischer Sozialdemokrat (PSOE), Ministerpräsident seit 2018; Mindestlohn, Arbeitsmarktreform und Amnestie für die einen, Korruption im Umfeld und Wohnungsnot für die anderen; verlor die Wahl am 29.11.2026 und trat als Parteichef zurück
+
 **[[DenkerVita/Rita Suessmuth|Rita Süssmuth]]** — CDU, Gesundheitsministerin (1985–88) und Bundestagspräsidentin (1988–98); AIDS-Aufklärung statt Ausgrenzung, gegen den bayerischen Maßnahmenkatalog
 
 **[[DenkerVita/Phillip Syvarth|Phillip Syvarth]]** — Y-Kollektiv-Reporter, Host des BR-Podcasts *I Will Survive* (2024) über die AIDS-Krise in München; Autor des Y-History-Films über Onkel Fred
@@ -864,6 +870,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## T
 
+**[[DenkerVita/Raymond Torres|Raymond Torres]]** — Ökonom, Konjunkturdirektor der Denkfabrik Funcas (Madrid), 2007–2016 Leiter der Forschungsabteilung der ILO; warum Spaniens Wachstum in den Haushalten nicht ankommt: Wohnungsmangel, niedrige Löhne, unterschätzte Inflation
+
 **[[DenkerVita/Bernd Tiggemann|Bernd Tiggemann]]** — evangelischer Pfarrer und Journalist, Jahrgang 1970; früherer Kriegsdienstverweigerer und EKD-Kommunikationschef, seit 2025 Militärseelsorger in Wunstorf
 
 **[[DenkerVita/Tim Stark|Tim Stark]]** — Referent (kognitive Einflussnahme) im re:publica-26-Talk „Who the f#ck is Agartha?“; wie ironische Meme-Kulturen extremistische Inhalte kognitiv anschlussfähig machen
@@ -902,6 +910,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 ## U
 
 ## V
+
+**[[DenkerVita/Raúl Verdú|Raúl Verdú]]** — Ingenieur und Unternehmer aus Elche, 2011 Mitgründer der Raketenfirma PLD Space (Miura 1, 2023; Miura 5); Spanien als unterschätztes Industrieland
 
 **[[DenkerVita/Ulrich Vosgerau|Ulrich Vosgerau]]** — Staatsrechtler und Rechtsanwalt in Berlin; nennt den Verfassungsschutz in seiner heutigen Form einen „verfassungsrechtlichen Skandal“
 
