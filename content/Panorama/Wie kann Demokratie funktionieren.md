@@ -2,7 +2,7 @@
 title: "Wie kann Demokratie funktionieren?"
 date: 2026-09-26
 erstellt: 2026-09-26
-aktualisiert: 2026-11-25
+aktualisiert: 2026-12-03
 description: "Wer entscheidet — Gewählte, Geloste oder alle? Und was hält die Mehrheit in Schranken? Sieben offene Fragen zur Bauweise der Demokratie, und die Stimmen, die sich an ihnen reiben."
 panorama-art: wachsend
 tags:
@@ -284,6 +284,8 @@ Ob der Wohlstand die Demokratie trägt, hat die Forschung zweigeteilt. Reicher z
 
 Was die Bereitschaft der Bürger untergräbt, sich einzubringen, hat eine zweite Spur, die Ungleichheit. In amerikanischen Bundesstaaten war sie der stärkste Faktor für das Vertrauen unter Fremden, und dieses Vertrauen trug vor allem das Engagement vor Ort ([Uslaner & Brown 2005](https://doi.org/10.1177/1532673x04271903)); mit Paneldaten und Instrumentvariable bleibt der Effekt auf das Vertrauen bestehen, aber nur in reichen Ländern ([Barone & Mocetti 2016](https://doi.org/10.1111/ecin.12309)). In ungleicheren Demokratien sinken politisches Interesse, Gespräch und Wahlbeteiligung bei allen außer den Wohlhabendsten ([Solt 2008](https://doi.org/10.1111/j.1540-5907.2007.00298.x)), in Europa auch die Teilnahme am Vereinsleben ([Lancee & van de Werfhorst 2012](https://doi.org/10.1016/j.ssresearch.2012.04.005)). Für die Konzentration des *Vermögens* liegt bisher eine Korrelation vor: In 29 Ländern und 741 US-Regionen sind die Hilfsbereitschaft und das Ehrenamt geringer, wo die reichsten zehn Prozent mehr besitzen ([Schechtl, Trinh, Carranza & Pfeffer 2026](https://doi.org/10.1177/15365042261442494), Kurzbeitrag, nicht kausal).
 
+Dass Mitwirken das Urteil stärkt, ist für die Teilnehmenden belegt: Wer in einem gelosten Bürgerrat sitzt, traut sich danach mehr politisches Urteil zu ([Theuwis, van Ham & Jacobs 2025](https://doi.org/10.1111/1475-6765.12722), Metaanalyse). Ein dichtes Vereinsleben allein schützt aber nicht; in deutschen Städten der Zwischenkriegszeit traten die Menschen dort schneller in die NSDAP ein, wo es mehr Vereine gab ([Satyanath, Voigtländer & Voth 2017](https://doi.org/10.1086/690949), Einzelstudie, in der Methode umstritten).
+
 **Die Stimmen**
 
 - **[[Herfried Muenkler — Die Sehnsucht nach Ordnung#Die Schule der Urteilsfähigkeit|Herfried Münkler]]:** Die Parteien waren Orte der Schulung von Urteilsfähigkeit; an ihre Stelle trat das Dauerplebiszit am Bildschirm.
@@ -294,6 +296,7 @@ Was die Bereitschaft der Bürger untergräbt, sich einzubringen, hat eine zweite
 - **[[Oschmann und Kowalczuk — Kraenkung oder Freiheitsschock#Lasst uns mal machen|Ilko-Sascha Kowalczuk]]:** Dass Wohlstand Demokraten macht, sei der Grundirrtum der Generation Kohl; Demokratie ist keine Dienstleistung, sie funktioniert nur, wenn man sich in die eigenen Angelegenheiten einmischt.
 - **[[Dietrich Bonhoeffer — Theorie der Dummheit#3. Der Weg heraus — Befreiung, nicht Bildung|Dietrich Bonhoeffer]]:** „Nicht ein Akt der Belehrung, sondern allein ein Akt der Befreiung könnte die Dummheit überwinden.“
 - **[[Aladin El-Mafaalani — Misstrauensgemeinschaften und was die AfD wirklich stoppt (taz FUTURZWEI-Talk)#Was helfen könnte|Aladin El-Mafaalani]]:** Vertrauen ist eine Vorleistung; die Bringschuld liegt beim Staat, der seine Kernaufgaben nicht schafft und dafür nervt, wo er nicht müsste.
+- **[[Denker/Xiang Biao — Das Nahe ist verschwunden#Freiheit braucht ein Nahes|Xiang Biao]]:** Wer den Kontakt zu einem konkreten Kollektiv verliert, an dem er mitwirken und gegen das er widersprechen kann, wird nach dem Anthropologen nicht freier, sondern von Kräften diszipliniert, auf die er keinen Einfluss hat.
 
 <details><summary>Weitere Stimmen (12)</summary>
 
@@ -387,6 +390,7 @@ Eine zweite Achse ist das Alter. Ein Mensch, eine Stimme heißt in einer alternd
 | 11.11.2026 | [[Geistesblitz/Hedwig Richter — Petitionen statt Barrikaden#Macht ein größeres Wahlvolk andere Politik?\|Hedwig Richter — Petitionen statt Barrikaden]] | Wer gehört zum Demos: Ändert ein größeres Wahlvolk die Politik? Frauenwahlrecht und Sozialstaat (Teele 2025, Abrams & Settle), wer draußen bleibt (Carruthers & Wanamaker, Cascio & Washington), Brasiliens Wahlcomputer (Fujiwara), Gegenbefunde (Chapman, Hoffman u. a., Mulligan u. a.), Gewicht der Generationen (Poterba, El-Mafaalani) · Ibrahim |
 | 20.11.2026 | [[Wendy Brown - Wie Neoliberalismus die Demokratie bedroht#Experten statt Volk?\|Wendy Brown — Wie Neoliberalismus die Demokratie bedroht]] | Wer soll entscheiden: der vierte Weg, technokratische Einstellungen in neun Demokratien (Bertsou & Caramani 2020) · Brown als Stimme |
 | 24.11.2026 | [[Wolodymyr Selenskyj — Ein Praesident im Krieg#Wahlen im Krieg\|Wolodymyr Selenskyj — Ein Präsident im Krieg]] | Wie schützen Institutionen die Demokratie vor Willkür: Wahlen im Krieg, Kriegsrecht und Verfassung der Ukraine, Venedig-Kommission, Brancati & Snyder 2013 |
+| 03.12.2026 | [[Denker/Xiang Biao — Das Nahe ist verschwunden#Braucht Freiheit ein konkretes Kollektiv?\|Xiang Biao — Das Nahe ist verschwunden]] | Was braucht Demokratie von ihren Bürgern: Tocqueville, Arendt, Theuwis 2025, Einsamkeitsbarometer 2024, Bertlich 2025, Satyanath 2017 (die Kehrseite des Kollektivs) |
 
 ## Verbindungen
 

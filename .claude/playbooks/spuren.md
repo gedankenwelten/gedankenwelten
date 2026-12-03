@@ -108,26 +108,43 @@ description: "<philosophischer Einzeiler, ~120–180 Zeichen>"
 ---
 ```
 
-**Body, in Reihenfolge:**
+**Body, in Reihenfolge** (seit 03.12.2026: die Neuigkeit oben, die Methode darunter; Muster: [[content/Spuren/Abgewaehlt-kehrt-die-Demokratie-zurueck|Abgewählt]]):
 
 1. **Aufmacher-Callout** `> [!abstract] Worum es geht` — welches Phänomen, welche These-in-progress.
-2. **`## Die These`** — ausdrücklich vorläufig, mit aktueller Konfidenz.
-3. **`## Falsifikation`** — *vorab registriert*: was würde sie **bestätigen**, **widerlegen**, **kalt
-   werden** lassen. Nach Eröffnung **nicht** aufweichen.
-4. **`## Verlauf`** (append-only, das Rückgrat) — neueste oben. Je Eintrag:
+2. **Stand-Zeile** direkt darunter, kursiv: *„Stand TT.MM.JJJJ · unsere Einschätzung: XX %, unverändert seit … · Was wir
+   vermuten und woran wir merken, ob wir falsch liegen, steht [[#Die These|unter dem Verlauf]].“* Bei jedem Review nachziehen.
+3. **`## Verlauf`** (append-only, das Rückgrat) — neueste oben, direkt nach der Stand-Zeile. Je Eintrag:
    ```markdown
    ### YYYY-MM-DD — <Stichwort> (Konfidenz XX% → YY%)
    **Befund:** <nacktes, datiertes, belegtes Faktum>
    **Deutung:** <was ich daraus mache>
    **Gegenbeobachtung:** <widersprechendes Datum / stärkste Gegen-Lesart — Pflicht>
    ```
-5. **`## Gleichmut-Spiegel`** — der Selbst-Audit (s.o.), bei jedem Sweep fortgeschrieben.
-6. **`## Stimmenspektrum`** (optional, nur bei Länder-/Geopolitik-Signatur) — die Presseschau-Achse
+   Aufzählungen wie *(1) Serbien* dürfen sein, aber später im Text wird genannt, was gemeint ist („in Serbien“, nicht
+   „zu (1)“). Leser sollen nicht in einer Legende nachschlagen müssen.
+4. **`## Die These`** (die Überschrift bleibt so, viele Notes verlinken auf `#Die These`) — ausdrücklich vorläufig:
+   „Was wir vermuten (unsere Einschätzung: XX %)“, dann „Was wir daraus erwarten“. Stellen und Fälle mit Namen.
+5. **`## Woran wir merken, ob wir falsch liegen`** (früher „Falsifikation“) — *vorab festgelegt*, nach Eröffnung **nicht**
+   aufweichen. In ganzen Sätzen statt Tabelle und Fachwort: „Wir lägen richtig, wenn …“ · „Wir lägen falsch, wenn …“ ·
+   „Die Frage erledigt sich, wenn … Dann setzen wir die Spur auf ‚kalt‘.“ · „Worauf wir bis dahin schauen“ (statt
+   „Zwischensignale“). Fachbegriffe beim ersten Mal in einem Satz erklären.
+
+**Sprache der Methode** (Luc, 03.12.2026): sprachlich, nicht technisch. *„Unsere Notes sind zum Nachdenken gedacht,
+aber nicht direkt als Studium.“* Lieber einen Namen wiederholen als eine Nummer einführen. *„Es sind die Bilder, die wir
+weitertragen möchten, Bilder mit faktischen Belegen“*: ein Bild trägt nur, wenn im selben Satz der Befund steht.
+
+**Bestehende Spuren umstellen**, jeweils beim nächsten anstehenden Review, nicht auf einmal: Fassung sichern, Absicht
+aufschreiben, umstellen, These und Falsifikation sprachlich neu fassen (Bedingungen, Schwellen, Fristen wortgleich im
+Inhalt), Fremden-Test, ohne Bump. Der Fremden-Test fand bei „Abgewählt“ acht stille Verschiebungen (u. a. „der nächste
+Bericht“, eine unbelegte Verallgemeinerung im Bild, ein Wortlaut, den der Gleichmut-Spiegel zitiert); er ist hier Pflicht.
+
+6. **`## Gleichmut-Spiegel`** — der Selbst-Audit (s.o.), bei jedem Sweep fortgeschrieben.
+7. **`## Stimmenspektrum`** (optional, nur bei Länder-/Geopolitik-Signatur) — die Presseschau-Achse
    (→ eigener Abschnitt unten). Wie blickt die *Welt* gleichzeitig aus verschiedenen Winkeln auf den
    letzten Befund — nicht nur die Default-Quellen. Entfällt bei Phänomenen ohne betroffenes Land.
-7. **`## Muster`** (optional) — die Meta-Ebene: welches wiederkehrende Muster sich über mehrere Fälle
+8. **`## Muster`** (optional) — die Meta-Ebene: welches wiederkehrende Muster sich über mehrere Fälle
    abzeichnet (macht aus einer Einzelfall-Spur perspektivisch eine Muster-Spur).
-8. **`## Verbindungen`** · **`## Quellen`** · **`## Weiterdenken`** (Sokrates) — wie in anderen Rubriken.
+9. **`## Verbindungen`** · **`## Quellen`** · **`## Weiterdenken`** (Sokrates) — wie in anderen Rubriken.
 
 ## Status-Lebenszyklus
 
