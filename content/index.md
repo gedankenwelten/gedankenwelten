@@ -46,6 +46,20 @@ Die Gedankenwelten (luc)
 
 > → *18 weitere in* [[Zeitgeist]]
 
+### Kultur
+
+> **03.12.** — [[Kultur/Ruanda — Land der Frauen|Ruanda — Land der Frauen]]
+>
+> Fünfzehn Jahre nach dem Völkermord tragen in Ruanda Witwen das Land: eine Kaffeeunternehmerin, eine Kooperative, die abstimmt, eine Tänzerin, die Blut sieht, wo andere einen Sonnenuntergang sehen. Was damals begann, und was der Staat daraus gemacht hat.
+
+> **03.11.** — [[Kultur/Hans Maggi — Sokotra|Hans Maggi — Sokotra]]
+>
+> Eine Radreise an den Rand des Krieges und ans Ende der bewohnten Welt — Sokotra, wo Drachenblutbäume wie Schirme stehen und ein Mann von vierundsechzig Jahren in seiner Höhle die Fülle des Wenigen lebt.
+
+> **31.10.** — [[Kultur/Hans Maggi — Aufbruch und Alpen|Hans Maggi — Aufbruch und Alpen]]
+>
+> Eine Reise um die Welt beginnt mit einer Wohnungsauflösung, Fieber und einer Abstellkammer in Reutte. Und damit, dass auf dem Weg über die Alpen jede Nacht jemand die Tür aufmacht.
+
 ### Panorama
 
 > **03.12.** — [[Panorama/Wirken Quoten|Wirken Quoten?]]
@@ -127,20 +141,6 @@ Die Gedankenwelten (luc)
 > **01.12.** — [[GoodNews/Good News - Gute Nachrichten November 2026 Teil 2|Good News — Gute Nachrichten November 2026 Teil 2]]
 >
 > Zehn gute Meldungen, einige davon Urkunden für längst Erreichtes. Was offen bleibt, steht in den Quellen des Kanals selbst: Restminen, ein verfehltes Klimaziel, Savanne unter dem Pflug.
-
-### Kultur
-
-> **03.11.** — [[Kultur/Hans Maggi — Sokotra|Hans Maggi — Sokotra]]
->
-> Eine Radreise an den Rand des Krieges und ans Ende der bewohnten Welt — Sokotra, wo Drachenblutbäume wie Schirme stehen und ein Mann von vierundsechzig Jahren in seiner Höhle die Fülle des Wenigen lebt.
-
-> **31.10.** — [[Kultur/Hans Maggi — Aufbruch und Alpen|Hans Maggi — Aufbruch und Alpen]]
->
-> Eine Reise um die Welt beginnt mit einer Wohnungsauflösung, Fieber und einer Abstellkammer in Reutte. Und damit, dass auf dem Weg über die Alpen jede Nacht jemand die Tür aufmacht.
-
-> **17.08.** — [[Kultur/Hans Maggi — Kurdistan im Nordirak|Hans Maggi — Kurdistan im Nordirak]]
->
-> Zwei Wochen mit dem Fahrrad durch eine Region, die im deutschen Kopf als Nachrichtenlage existiert und sonst als nichts — und die ihre Gäste so lange beschenkt, bis das Ablehnen unmöglich wird.
 
 ### Gedanken
 

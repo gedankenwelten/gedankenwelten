@@ -535,6 +535,8 @@ Staatliche Härte schreckt dabei selten ab. In Nordirland erzeugten britische St
 überwiegend Gegengewalt; *„we find the strongest support for backlash models“* ([LaFree et al., Criminology 2009](https://doi.org/10.1111/j.1745-9125.2009.00138.x)). In Israel standen repressive
 Maßnahmen in keinem Zusammenhang mit weniger Terror oder gingen ihm voraus, entgegenkommende Maßnahmen gingen mit
 weniger Terror einher ([Dugan & Chenoweth, American Sociological Review 2012](https://doi.org/10.1177/0003122412450573)).
+Eine Teilreplikation mit freigegebenen israelischen Sicherheitsakten aus der Ersten Intifada (1987–1992) fand für den
+mäßigenden Effekt entgegenkommender Maßnahmen allerdings keinen Beleg ([Alimi & Maney 2021](https://doi.org/10.1177/14789299211014011), Teilreplikation).
 Der Irak nach 2003 gilt vielen als Beispiel, wie die Demütigung einer ganzen Schicht den Boden für den IS bereitete
 ([Pfiffner, Intelligence and National Security 2010](https://doi.org/10.1080/02684521003588120)).
 Die Forschung ist sich dort aber nicht einig: Craig Whiteside hält die Linie von der aufgelösten Armee zum IS für

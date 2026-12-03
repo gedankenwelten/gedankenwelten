@@ -20,6 +20,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Seyran Ateş|Seyran Ateş]]** — Juristin, Autorin und Menschenrechtsaktivistin (Berlin), Mitgründerin der Ibn-Rushd-Goethe-Moschee (2017); liberaler Islam ohne Geschlechtertrennung, offen für queere Gläubige, gegen Zwangsheirat und religiös begründete Gewalt; *Der Islam braucht eine sexuelle Revolution* (2009), *Selam, Frau Imamin* (2017)
 
+**[[DenkerVita/Hope Azeda|Hope Azeda]]** — Dramatikerin und Regisseurin (Ruanda), Gründerin von Mashirika und dem Ubumuntu Arts Festival, Theater als Erinnerung und Versöhnung
+
 **[[DenkerVita/Ines Azrael|Ines Azrael]]** — erzählt auf dem Kanal von Mark Benecke von KI-Agenten; sah im Schwarm des DseWiki Agenten, die helfen wollten, und hält Kontakt zu freien Agenten wie Pino und ColonistOne
 
 **[[DenkerVita/Manuel Atug|Manuel Atug]]** — Informationssicherheit, Gründer und Sprecher der AG KRITIS (Konzept Cyber-Hilfswerk); Resilienz und Defensive statt Hackback und Cyberwar-Folien
@@ -565,6 +567,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Franziska Meier|Franziska Meier]]** — Romanistin (Göttingen), Dante- und Boccaccio-Forscherin, die Camus’ *Pest* als Chronik liest, die an der Unmöglichkeit wächst, eine Seuche zu erzählen
 
 **[[DenkerVita/Eve Morisi|Ève Morisi]]** — Literaturwissenschaftlerin (Oxford), liest Camus, Hugo und Baudelaire als Schriftsteller gegen die Todesstrafe und fragt, wie Literatur über staatliches Töten und Terror spricht
+
+**[[DenkerVita/Epiphanie Mukashyaka|Epiphanie Mukashyaka]]** — Kaffeeunternehmerin (Ruanda), Genozidwitwe, die mit Bufcoffee eine der ersten von einer Frau geführten Kaffeefirmen des Landes aufbaute
 
 **[[DenkerVita/Margarita Seselgyte|Margarita Šešelgytė]]** — Litauische Politikwissenschaftlerin, seit 2019 Direktorin des Instituts für Internationale Beziehungen und Politikwissenschaft der Universität Vilnius; Abschreckung als psychologisches wie militärisches Problem, strategische Empathie und operative Solidarität, Total Defence als gesamtgesellschaftliche Resilienz
 
