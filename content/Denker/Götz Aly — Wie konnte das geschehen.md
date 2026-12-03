@@ -383,6 +383,9 @@ Der Historiker Stefan Creuzberger erzählt, wie die Bundesrepublik genau das, wa
 
 Eine frühe Anhängerin lässt im April 1945 die Pelze der Ministergattin hängen, weil man sich am Unglück anderer nicht bereichert. Neben Alys Versteigerungslisten zeigt die Szene, wie weit dieser Anstand reichte und wo er aufhörte.
 
+### → [[hr — Wir wollen mehr, Arbeit ohne Barrieren#Sonderwelt oder einziger Ort?|hr — Wir wollen mehr. Arbeit ohne Barrieren]]
+
+Die Teilhabeforscherin Gudrun Wansing nennt die Gründung der Werkstätten vor dem Hintergrund der NS-Morde an behinderten Menschen eine Errungenschaft und fragt zugleich, wen die „Beschützenden Werkstätten“ schützen sollten: die Menschen mit Behinderung vor der Gesellschaft oder umgekehrt.
 
 ---
 

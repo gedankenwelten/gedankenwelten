@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*408 Notes — automatisch generiert · nach Thema sortiert*
+*409 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -414,6 +414,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Heiner Flassbeck — Die Wahrheit ueber Staatsschulden|Heiner Flassbeck — Die Wahrheit über Staatsschulden]] — Wohin gehen die Zinsen des Staates? Für Heiner Flassbeck zurück an die Sparer, die sie als Steuern zahlen. Gut die Hälfte der Schuld liegt allerdings im Ausland.
 - [[Zeitgeist/Heiner Flassbeck — Merz Rentenluege und globale Ungleichheit|Heiner Flassbeck — Merz' Rentenlüge und globale Ungleichheit]] — Wer für die Rente spart, braucht jemanden, der sich verschuldet. Heiner Flassbeck zerlegt Merz' Kapitaldeckung und vermisst im Ungleichheits-Antrag der Linken ein Wort: IWF.
 - [[Zeitgeist/Heiner Flassbeck — Nachfragekrise und Schuldenlogik|Heiner Flassbeck — Nachfragekrise und Schuldenlogik]] — Für Heiner Flassbeck sind die meisten Krisen Nachfragekrisen. Er liest die Gemeinschaftsdiagnose gegen ihr eigenes Fazit: Ihre Zahlen zeigen, dass nur der Staat die Lücke füllen kann.
+- [[Zeitgeist/hr — Wir wollen mehr, Arbeit ohne Barrieren|hr — Wir wollen mehr. Arbeit ohne Barrieren]] — Rund 310.000 Menschen arbeiten in Deutschland in Werkstätten für Menschen mit Behinderung, für im Schnitt 224 Euro im Monat. Eine Doku fragt, wer hier eigentlich vor wem geschützt wird.
 - [[Zeitgeist/Ingrid Brodnig — Gegenstrategien zum Frauenhass|Ingrid Brodnig — Gegenstrategien zum Frauenhass]] — Frauenhass im Netz ist kein Gefühl, sondern ein Mechanismus: Wie digitale Gewalt Frauen auf ihren Platz verweist — und was Einzelne, Öffentlichkeit und die EU dagegen tun können.
 - [[Zeitgeist/Jan-Keno Janssen — Nvidia Tokenextremismus|Jan-Keno Janssen — Nvidia Tokenextremismus]] — „Token sind Umsatz“ stimmt für den, der sie verkauft. Jan-Keno Janssen rechnet auf der Computex 2026 nach, für wen Nvidias Formel aufgeht, und warum der PC dabei teurer wird.
 - [[Zeitgeist/Nicolaus und Winistoerfer — Warum wir die Welt vermessen|Madlen Nicolaus und Martin Winistörfer — Warum wir die Welt vermessen]] — Ein Messtechnik-Konzern erklärt auf einer Digitalkonferenz, dass wir die Welt vermessen müssen, um sie zu retten. Der Satz stimmt und ist zugleich das Problem — denn was gemessen wird, hat immer jemand ausgewählt.

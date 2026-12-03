@@ -305,6 +305,10 @@ Das Kuchenbild von der anderen Seite: Driouich fragt, was ein Verteilungskampf o
 
 Die Gabelung zwischen offener und schließender Solidarität gab es schon einmal, bei AIDS. Rita Süssmuth appellierte an „Eigenverantwortung und Solidarität“, der bayerische Maßnahmenkatalog setzte auf Zwangstests bei Gruppen, die die Kriterien nicht beeinflussen konnten. Dass Prainsacks drei Bedingungen für giftigen Ausschluss dort zutreffen, ist unsere Einordnung.
 
+### → [[Zeitgeist/hr — Wir wollen mehr, Arbeit ohne Barrieren#Die, die es offen sagen|hr — Wir wollen mehr. Arbeit ohne Barrieren]]
+
+In den Werkstätten leisten Menschen echte Arbeit für die Industrie, für im Schnitt 224 Euro im Monat; Petra Loose nennt das „bald ein Taschengeld“, und 15.000 Postkarten an Hubertus Heil und Christian Lindner blieben bis zum Dreh ohne Antwort, weil keine Absender darauf standen. Liest man das mit Prainsacks Teilgabe und ihrem Gebot, nicht zu demütigen, wird daraus ein Prüfstein (unsere Lesart).
+
 ---
 
 ## Weiterdenken
