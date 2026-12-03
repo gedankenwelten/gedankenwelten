@@ -224,11 +224,6 @@
    "aufrufe": 5
   },
   {
-   "pfad": "/DenkerVita/Thomas-Eichstaedt",
-   "leser": 5,
-   "aufrufe": 5
-  },
-  {
    "pfad": "/Geistesblitz/Christian-Bauckhage-KI-Agenten-10,-Schon-wieder-Dekaden-vergangen",
    "leser": 5,
    "aufrufe": 5
@@ -300,6 +295,11 @@
   },
   {
    "pfad": "/DenkerVita/Freddy-Leppin",
+   "leser": 4,
+   "aufrufe": 4
+  },
+  {
+   "pfad": "/DenkerVita/Mae-Bengert",
    "leser": 4,
    "aufrufe": 4
   }
@@ -584,6 +584,11 @@
      "aufrufe": 1
     },
     {
+     "pfad": "/Denker/Ulrike-Herrmann-Technisch-moeglich-oekonomisch-unbezahlbar",
+     "leser": 1,
+     "aufrufe": 1
+    },
+    {
      "pfad": "/Denker/Walther-Ziegler-Habermas-in-60-Minuten",
      "leser": 1,
      "aufrufe": 1
@@ -600,11 +605,6 @@
     },
     {
      "pfad": "/DenkerVita/Annette-Kehnel",
-     "leser": 1,
-     "aufrufe": 1
-    },
-    {
-     "pfad": "/DenkerVita/Arlie-Russell-Hochschild",
      "leser": 1,
      "aufrufe": 1
     }
@@ -834,11 +834,6 @@
      "aufrufe": 5
     },
     {
-     "pfad": "/DenkerVita/Thomas-Eichstaedt",
-     "leser": 5,
-     "aufrufe": 5
-    },
-    {
      "pfad": "/Geistesblitz/Christian-Bauckhage-KI-Agenten-10,-Schon-wieder-Dekaden-vergangen",
      "leser": 5,
      "aufrufe": 5
@@ -910,6 +905,11 @@
     },
     {
      "pfad": "/DenkerVita/Freddy-Leppin",
+     "leser": 4,
+     "aufrufe": 4
+    },
+    {
+     "pfad": "/DenkerVita/Mae-Bengert",
      "leser": 4,
      "aufrufe": 4
     }
@@ -1684,11 +1684,6 @@
      "aufrufe": 5
     },
     {
-     "pfad": "/DenkerVita/Thomas-Eichstaedt",
-     "leser": 5,
-     "aufrufe": 5
-    },
-    {
      "pfad": "/Zeitgeist/Jihan-Alomar-Gefangen-vom-Islamischen-Staat",
      "leser": 4,
      "aufrufe": 4
@@ -1745,6 +1740,11 @@
     },
     {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
+     "leser": 4,
+     "aufrufe": 4
+    },
+    {
+     "pfad": "/DenkerVita/Thomas-Eichstaedt",
      "leser": 4,
      "aufrufe": 4
     },
