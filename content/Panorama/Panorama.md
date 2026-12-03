@@ -50,6 +50,7 @@ Jedes Panorama folgt diesem Aufbau:
 | Wie handelt eine Demokratie? *(wachsend, Ast aus „Wie kann Demokratie funktionieren?“)* | [[Wie handelt eine Demokratie]] | ~30 |
 | Forschung *(wachsend)* | [[Forschung]] | ~45 |
 | Warum wählen Menschen Autoritäre? *(wachsend)* | [[Warum waehlen Menschen Autoritaere]] | ~50 |
+| Lohnt sich gute Politik an der Urne? *(wachsend)* | [[Lohnt sich gute Politik an der Urne]] | ~20 |
 | Wie kommt man aus der rechten Szene wieder heraus? *(wachsend)* | [[Wie kommt man aus der rechten Szene wieder heraus]] | ~40 |
 | Wie umgehen mit Russland? *(wachsend)* | [[Wie umgehen mit Russland]] | ~50 |
 | Was macht Schule mit uns? *(wachsend)* | [[Was macht Schule mit uns]] | ~70 |

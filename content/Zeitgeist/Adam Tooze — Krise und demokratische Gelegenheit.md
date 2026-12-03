@@ -219,6 +219,8 @@ Wo materielle Politik verfing, hatte sie einen Boten. Spaniens Sozialisten hande
 
 → Weiter im Panorama: **[[Panorama/Warum waehlen Menschen Autoritaere#Was holt Wähler zurück?|Was holt Wähler zurück?]]**, mit Tom Krebs, Robin Celikates und Aladin El-Mafaalani.
 
+→ Und: **[[Panorama/Lohnt sich gute Politik an der Urne|Lohnt sich gute Politik an der Urne?]]**, das aus dieser Frage gewachsene Panorama, mit Spanien 2026 als Gegenprobe.
+
 ### Braucht Demokratie Gegner — oder Konsens?
 
 Tooze verlangt eine Mehrheit, die ihre Gegner in die Minderheit schiebt, und nennt eine Politik, die niemanden zurücklassen will, „gar keine Demokratie“ ([▶ 12:59](https://www.youtube.com/watch?v=5uxLG_MBt2Y&t=779)). Göpel hält mit Grundgesetz und Nachhaltigkeitszielen einen Konsens dagegen, Tooze nennt die Hoffnung auf einen unpolitischen Raum „Irreführung“ ([▶ 60:14](https://www.youtube.com/watch?v=5uxLG_MBt2Y&t=3614)). Was Mouffe theoretisch dazu sagt, steht oben. Die empirische Forschung zerlegt den Streit in zwei Fragen, und bei jeder bekommt ein anderer recht.

@@ -202,6 +202,8 @@ Cristina Monge hält im Film dagegen: keine Abrechnung, sondern eine Wahl entlan
 
 Sánchez selbst hat die Wahl so gestellt, als Entscheidung gegen die „ultrarechte Welle“. Am Tag danach klingt ein Minister seiner Regierung ratlos. Ángel Víctor Torres, Minister für Territorialpolitik, sagt bei Hora 25: Es sei *„ein wenig unverständlich, aber zu respektieren“*, dass Rentner, Arbeiterviertel und Menschen ohne jedes Einkommen am Ende die gewählt hätten, die gegen Mindestlohn, Grundsicherung und höhere Renten gestimmt haben ([Cadena SER, Hora 25, ▶ 20:47](https://www.youtube.com/watch?v=841NTf4j1Q0&t=1247), unsere Übersetzung). Im Original: *„es un poco incomprensible, pero respetable que cuando hemos subido el salario mínimo interprofesional, hemos puesto un ingreso mínimo vital o mejoramos las pensiones, haya pensionistas, barrios obreros y personas que no tenían ningún salario que terminen votando a quienes votan en contra de esas medidas“*. Das ist der Satz einer Regierung, die geliefert zu haben glaubt und nicht verstanden wurde. Die Forschung oben legt eine andere Lesart nahe: Was geliefert wurde, kam bei vielen nicht als „mehr“ an, weil die Miete es auffraß, und was ankam, lasen sie durch ihr Lager.
 
+→ Weiter im Panorama: **[[Panorama/Lohnt sich gute Politik an der Urne|Lohnt sich gute Politik an der Urne?]]**, wo Raymond Torres, Tilo Jung, Isabella Weber und Tom Krebs gegeneinander stehen.
+
 ---
 
 ## Was seither geschah
