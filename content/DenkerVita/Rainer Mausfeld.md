@@ -62,6 +62,7 @@ Aus dem Vortrag wird ein Buch (2018), das zum Bestseller wird, und aus dem einen
 - **Kognitive Abwehrtechniken.** Herrschaft arbeite heute nicht primär mit Zwang, sondern mit „soft power" — Techniken, die verhindern, dass empirisch zugängliche Tatsachen überhaupt ins öffentliche Bewusstsein dringen: Themen setzen, Rahmen vorgeben, Aufmerksamkeit lenken.
 - **Fragmentierung der Empörung.** Widerstand werde entschärft, indem berechtigter Unmut in tausend Einzelthemen zersplittert wird, die nie zu einer gemeinsamen Machtfrage zusammenfinden. Empörung wird erzeugt *und* zerstreut.
 - **Angst als Herrschaftsinstrument.** Diffuse Bedrohungsgefühle — vor Terror, Migration, Abstieg, Krieg — hielten Gesellschaften in einem Zustand, in dem Sicherheit wichtiger scheint als Selbstbestimmung. Wer Angst steuert, steuert die Zustimmung.
+- **Die Doppelnatur des Geistes.** Im Vortrag „Angst und Macht“ (2020) leitet er Kunst und Grausamkeit aus derselben Quelle ab: einem Geist, der sich von starren Instinkten gelöst hat und mit Humboldt „von endlichen Mitteln unendlichen Gebrauch“ macht. Weil dem Streben nach Macht die innere Bremse fehle, brauche es zivilisatorische Schutzbalken. Was die Forschung dazu sagt → [[Geistesblitz/Rainer Mausfeld — Was unterscheidet den menschlichen Geist|Was unterscheidet den menschlichen Geist?]]
 
 ---
 
@@ -96,8 +97,17 @@ Was Mausfeld analytisch als „Demokratie-Management" seziert — die Entkopplun
 
 ---
 
+### → [[DenkerVita/Carel van Schaik|Carel van Schaik]]
+
+Dieselbe Frage nach der Natur des Menschen, die entgegengesetzte Antwort. Wo Mausfeld eine Gattung ohne innere Bremse für Aggression und Macht sieht, sieht van Schaik ein von Natur aus kooperatives, gleichheitsliebendes Wesen, dessen Kriege erst mit der Sesshaftigkeit kamen. Einig sind sich beide im Schluss, dass die Macht der Wenigen klein gehalten werden muss. → [[Geistesblitz/Rainer Mausfeld — Was unterscheidet den menschlichen Geist|Was unterscheidet den menschlichen Geist?]]
+
+### → [[DenkerVita/Rutger Bregman|Rutger Bregman]]
+
+Bregmans „im Grunde gut“ ist das helle Gegenbild zu Mausfelds Doppelnatur. Beide halten das zynische Menschenbild für ein Herrschaftsmittel, aber Mausfeld besteht darauf, dass Kunst und Grausamkeit aus derselben Quelle kommen.
+
 ## Gedankenwelten-Notes
 
+- [[Geistesblitz/Rainer Mausfeld — Was unterscheidet den menschlichen Geist|Rainer Mausfeld — Was unterscheidet den menschlichen Geist?]]
 - [[Denker/Rainer Mausfeld — Warum schweigen die Lämmer|Rainer Mausfeld — Warum schweigen die Lämmer]]
 - [[Gedanken/Gefangene des Systems — Elitenerziehung und die Verrohung der Macht|Gefangene des Systems — Elitenerziehung und die Verrohung der Macht]]
 - [[Gedanken/Wer die Begriffe praegt — Sprache, Macht und die Haltung des Lernenden|Wer die Begriffe prägt — Sprache, Macht und die Haltung des Lernenden]]

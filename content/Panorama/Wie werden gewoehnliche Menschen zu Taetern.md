@@ -292,6 +292,10 @@ Eine Gegenprobe aus erster Hand: Maren wuchs mit Schlägen und völkischen Erzie
 
 Die Anwältin überträgt die Frage nach den gewöhnlichen Tätern auf Gewalt gegen Frauen („alle Männer können Täter sein“) und verlangt von den anderen, einzuschreiten.
 
+### → [[Kultur/Ruanda — Land der Frauen#Dritter Teil — Die Kirche von Ntarama|Ruanda — Land der Frauen]]
+
+Neben dem Radiofall Ruanda steht dort die andere Seite. Angélique überlebte das Massaker in der Kirche von Ntarama unter einem toten Kind. Frei kam sie, weil zwei Hutu-Frauen den Milizen sagten, die Gefangenen seien auch Hutu. Der Faktencheck der Note rechnet mit McDoom, dass etwa jeder fünfte Hutu-Mann zwischen 15 und 54 Jahren Gewalt verübte, vier von fünf nicht.
+
 ---
 
 ## Weiterdenken

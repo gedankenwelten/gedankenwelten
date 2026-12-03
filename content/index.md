@@ -46,6 +46,38 @@ Die Gedankenwelten (luc)
 
 > → *18 weitere in* [[Zeitgeist]]
 
+### Denker
+
+> **03.12.** — [[Denker/Xiang Biao — Das Nahe ist verschwunden|Xiang Biao — Das Nahe ist verschwunden]]
+>
+> Wir kennen die Kriege der Welt und unsere eigenen Sorgen, aber nicht den Mann, der das Frühstück verkauft. Xiang Biao nennt das den Verlust des Nahen und sieht darin eine Wurzel der Einsamkeit.
+
+> **01.12.** — [[Denker/Catrin Misselhorn — Grundfragen der Maschinenethik|Catrin Misselhorn — Grundfragen der Maschinenethik]]
+>
+> Maschinen können handeln, aber nicht verantworten — Misselhorns drei Grundsätze ziehen die Grenze, hinter die kein Komfort der Automatisierung zurückführen darf.
+
+> **26.11.** — [[Denker/Hanno Sauer — Klasse|Hanno Sauer — Klasse]]
+>
+> Wer zeigt, was er hat, steht in der Mitte; wer es versteckt, steht darüber. Der Philosoph Hanno Sauer liest Klasse als Spiel versteckter Signale, aus dem kaum einer aussteigen kann, und fragt, was sich trotzdem verbessern lässt.
+
+> **26.11.** — [[Denker/Michael Hampe — Konkurrenz oder Kooperation|Michael Hampe — Konkurrenz oder Kooperation]]
+>
+> Die Natur kennt Kampf und Kooperation. Wer nur den Kampf sieht, so Michael Hampe, liest Herrschaft hinein, vom Sozialdarwinismus bis zum Intelligenzdünkel der Tech Bros.
+
+### Geistesblitz
+
+> **03.12.** — [[Geistesblitz/Rainer Mausfeld — Was unterscheidet den menschlichen Geist|Rainer Mausfeld — Was unterscheidet den menschlichen Geist?]]
+>
+> Von endlichen Mitteln unendlichen Gebrauch machen: Mausfeld sieht im Geist, der sich von starren Instinkten löste, die Quelle von Kunst und Krieg. Was die Forschung darüber weiß und wo sie widerspricht.
+
+> **02.12.** — [[Geistesblitz/Harald Meller und Kai Michel — Im Herzen der Macht|Harald Meller und Kai Michel — Im Herzen der Macht]]
+>
+> Himmler suchte den ersten König der Deutschen und bekam den Schädel einer Stiftsdame. Was Gräber, Zähne und alte DNA über die Ottonen verraten, die sich nie als Deutsche sahen.
+
+> **28.11.** — [[Geistesblitz/Lucie Kluge — Goebbels Telefonistin erinnert sich|Lucie Kluge — Goebbels’ Telefonistin erinnert sich]]
+>
+> Eine frühe Anhängerin, später Telefonistin im Haus Goebbels, erzählt 1997 vom Kartoffelsuppen-Doktor, vom 20. Juli am Klappenschrank und von dem, was sie nicht hören wollte.
+
 ### Kultur
 
 > **03.12.** — [[Kultur/Ruanda — Land der Frauen|Ruanda — Land der Frauen]]
@@ -107,34 +139,6 @@ Die Gedankenwelten (luc)
 > Ein Milliardär nennt ein Datum und die Instrumente, an denen man ihn prüfen kann. Diese Spur nimmt ihn beim Wort — und rechnet damit, dass er sich irrt.
 
 > → *15 weitere in* [[Spuren]]
-
-### Geistesblitz
-
-> **02.12.** — [[Geistesblitz/Harald Meller und Kai Michel — Im Herzen der Macht|Harald Meller und Kai Michel — Im Herzen der Macht]]
->
-> Himmler suchte den ersten König der Deutschen und bekam den Schädel einer Stiftsdame. Was Gräber, Zähne und alte DNA über die Ottonen verraten, die sich nie als Deutsche sahen.
-
-> **28.11.** — [[Geistesblitz/Lucie Kluge — Goebbels Telefonistin erinnert sich|Lucie Kluge — Goebbels’ Telefonistin erinnert sich]]
->
-> Eine frühe Anhängerin, später Telefonistin im Haus Goebbels, erzählt 1997 vom Kartoffelsuppen-Doktor, vom 20. Juli am Klappenschrank und von dem, was sie nicht hören wollte.
-
-> **24.11.** — [[Geistesblitz/Jacob Beautemps — Made in Germany Awards 2026 Verleihung|Made in Germany Awards 2026 — Die Verleihung: wohin das Geld geht]]
->
-> Das Publikum wählte fünf Sieger, die Agentur für Sprunginnovationen drei Projekte für ihr Geld, und nur eines stand auf beiden Listen. Ein Abend gegen die schlechte Laune, und was er über Wagnis verrät.
-
-### Denker
-
-> **01.12.** — [[Denker/Catrin Misselhorn — Grundfragen der Maschinenethik|Catrin Misselhorn — Grundfragen der Maschinenethik]]
->
-> Maschinen können handeln, aber nicht verantworten — Misselhorns drei Grundsätze ziehen die Grenze, hinter die kein Komfort der Automatisierung zurückführen darf.
-
-> **26.11.** — [[Denker/Hanno Sauer — Klasse|Hanno Sauer — Klasse]]
->
-> Wer zeigt, was er hat, steht in der Mitte; wer es versteckt, steht darüber. Der Philosoph Hanno Sauer liest Klasse als Spiel versteckter Signale, aus dem kaum einer aussteigen kann, und fragt, was sich trotzdem verbessern lässt.
-
-> **26.11.** — [[Denker/Michael Hampe — Konkurrenz oder Kooperation|Michael Hampe — Konkurrenz oder Kooperation]]
->
-> Die Natur kennt Kampf und Kooperation. Wer nur den Kampf sieht, so Michael Hampe, liest Herrschaft hinein, vom Sozialdarwinismus bis zum Intelligenzdünkel der Tech Bros.
 
 ### GoodNews
 

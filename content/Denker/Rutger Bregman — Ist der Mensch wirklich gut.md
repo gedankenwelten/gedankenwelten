@@ -361,6 +361,10 @@ Weils „doppelte Versteinerung“ ist der literarische Vorläufer von Bregmans 
 
 Freddy Leppin zieht aus derselben niederländischen Studie zum Fernsehen den Schluss, man brauche die fehlende gute Hälfte. Bregman will einen Journalismus, der Abstand gewinnt; zwei Antworten auf dieselbe Diagnose.
 
+### → [[Geistesblitz/Rainer Mausfeld — Was unterscheidet den menschlichen Geist#Aggression ohne Bremse?|Rainer Mausfeld — Was unterscheidet den menschlichen Geist?]]
+
+Der Gegenpol zum homo puppy: Mausfeld nennt den Menschen das einzige Lebewesen, dessen Aggression nicht selbstlimitierend ist. Die Forschung in seiner Note trennt ähnlich wie Bleischs Einwand hier: wenig spontane Wut, viel geplante Gewalt in der Gruppe, und die Selbstdomestikation, auf die Bregman baut, als Hypothese ohne Konsens.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

@@ -369,6 +369,9 @@ Was Boshammer begrifflich trennt, Vergebung und Versöhnung, trennt Wüstenberg 
 
 „Ich erlaube dir, eine andere zu werden“, von einem Richter gesagt: Johann Krieten trifft einen Mann, den er als Jugendlichen ins Gefängnis brachte, als Wirt an der Reeperbahn wieder und sagt ihm, er sei stolz auf ihn. Eine Frau aus derselben Reportage erlebte das Gegenteil: „Wenn du einmal Täter warst, dann bist du der Täter.“
 
+### → [[Kultur/Ruanda — Land der Frauen#Fünfter Teil — Vergeben, weil man muss|Ruanda — Land der Frauen]]
+
+Eine Frau in Ruanda sagt, was Boshammers Begriff an eine Grenze bringt: „Wir vergeben, weil wir vergeben müssen“, weil sie so arm ist und mit den Nachbarn auskommen muss. Sie, die mit elf ihre Familie verlor, hat den Sohn eines Völkermörders geheiratet und zahlt mit ihm noch die Strafe für dessen Vater ab. Ob das Verzeihen ist oder Versöhnung aus Not, lässt sich mit Boshammers Trennung genauer fragen, so unsere Einordnung.
 
 ---
 

@@ -220,6 +220,10 @@ Bregman ist der empirische Gegenpol. Wo Fromm die Destruktivität als reale, erk
 
 Amlinger und Nachtwey führen Fromms psychoanalytische Faschismusdiagnose ins Heute: Ihr „Need for Chaos" und die „Zerstörungslust als Gefühlsstruktur" sind die soziologisch vermessene Variante von Fromms Nekrophilie — beide fragen, warum Menschen das Niederbrennen der Ordnung *begehren*, statt es nur zu erleiden.
 
+### → [[Geistesblitz/Rainer Mausfeld — Was unterscheidet den menschlichen Geist#Die Kehrseite|Rainer Mausfeld — Was unterscheidet den menschlichen Geist?]]
+
+Die Gegenthese zu Fromms „Destruktivität ist kein Trieb“: Bei Mausfeld wurden Kreativität und Aggression in derselben evolutionären Befreiung von der Instinktbindung freigesetzt. Fromm sucht die Grausamkeit im verfehlten Leben, Mausfeld in der Ausstattung der Gattung.
+
 ---
 
 ## Weiterdenken

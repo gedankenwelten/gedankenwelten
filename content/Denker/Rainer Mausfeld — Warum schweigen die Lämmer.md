@@ -408,6 +408,10 @@ Uwe Krüger beschreibt denselben Gleichklang ohne Lenker: einen Fischschwarm aus
 
 Uwe Krüger erzählt 2017 selbst, was seine Netzwerkstudie nicht beweisen kann, und wie die Öffentlichkeit sie trotzdem zum Beweis machte (Anstalt, Ulfkotte).
 
+### → [[Geistesblitz/Rainer Mausfeld — Was unterscheidet den menschlichen Geist|Rainer Mausfeld — Was unterscheidet den menschlichen Geist?]]
+
+Die Gegenprobe zum Fundament aus „Bach und die Folter“ und „Mangelwesen und Überschusswesen“: dieselbe Passage aus dem Vortrag von 2020, gehalten gegen die Forschung. Der Bruch zwischen Mensch und Tier hält. Das einzige Lebewesen ohne Bremse und die hunderttausend Jahre Krieg halten nicht. Der Pfeiltausch erscheint dort als ein Fall dessen, was Boehm eine umgekehrte Dominanzhierarchie nennt.
+
 ---
 
 ## Sokrates im Verhör

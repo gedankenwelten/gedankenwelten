@@ -439,6 +439,10 @@ Zu „Wer gehört zum Demos?“: Kinder sind die kleinste Gruppe, ihre Eltern ha
 
 Ein Modell, nach dem eine umverteilende Demokratie für Kapitaleigner mit wachsendem Kapital untragbar wird; der Befund von Przeworski und Limongi, dass reiche Demokratien nicht fallen, ist sein stärkster Gegenbeleg.
 
+### → [[Geistesblitz/Rainer Mausfeld — Was unterscheidet den menschlichen Geist#Die Schutzbalken sind älter als die Demokratie|Rainer Mausfeld — Was unterscheidet den menschlichen Geist?]]
+
+Die anthropologische Begründung der Leitplanken: Mausfeld nennt die Demokratie einen zivilisatorischen Schutzbalken gegen die Neigung der Macht zum Exzess. Die Forschung in der Note verlegt die ersten Schutzbalken weit vor jede Institution, in das Ethos egalitärer Wildbeuter.
+
 ---
 
 ## Weiterdenken

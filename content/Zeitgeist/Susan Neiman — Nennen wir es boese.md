@@ -373,6 +373,9 @@ Hampe greift zwei von Neimans drei Quellen an, den verzerrten Darwin als Soziald
 
 Dieselbe Warnung, anders gewichtet: Karim El-Gawhary sagt, wenn alles Antisemitismus heiße, werde der Begriff stumpf, und er hätte als Jude in Deutschland Angst „wegen dieser Vermischung“. Im selben Atemzug benennt er „wirklich grauenvolle Dinge“ in der Palästina-Solidarität.
 
+### → [[Geistesblitz/Rainer Mausfeld — Was unterscheidet den menschlichen Geist#Zwei Prämissen auf dem Prüfstand|Rainer Mausfeld — Was unterscheidet den menschlichen Geist?]]
+
+Ein Fall für Neimans Einwand, mit umgekehrtem Vorzeichen. Mausfeld stützt sich auf ein evolutionspsychologisches Bild (Hunger nach Macht, Steinzeit-Module, hunderttausend Jahre Krieg) und folgert daraus nicht den starken Herrscher, sondern die Einhegung jeder Macht. Die Note prüft die Prämissen und findet sie schwächer als den Schluss.
 
 ---
 
