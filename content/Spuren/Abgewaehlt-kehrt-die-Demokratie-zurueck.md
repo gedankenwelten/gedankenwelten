@@ -43,96 +43,8 @@ raetsel: "Der Schlüssel, der die Tür verschloss, passt auch, um sie zu öffnen
 > fragt, was danach kommt: ob die Gewinner den Staat zurückbauen können, ohne dabei das Werkzeug ihrer Vorgänger zu
 > benutzen, und ob die Abgewählten wiederkommen.
 
----
-
-## Die These
-
-> **Stand (Konfidenz 55 %, eröffnet 28.10.2026):** Die Abwahl gelingt öfter, als die Rede von der autoritären Welle
-> vermuten lässt. Danach kommt der schwerere Teil, und er bleibt meist an drei Stellen hängen:
->
-> 1. **an den Ämtern, die der Vorgänger hinterlassen hat** (Präsident, Verfassungsgericht, Staatsanwaltschaft,
->    Medienrat), oft mit Amtszeiten, die über die Wahl hinaus reichen;
-> 2. **am Werkzeug, mit dem man sie räumt.** Wer die Ämter per Verfassungsänderung leert, tut, was er dem Vorgänger
->    vorgeworfen hat. Wer es nicht tut, regiert gegen eine Wand;
-> 3. **an den Abgewählten selbst**, die oft fast die Hälfte der Stimmen behalten und zurückkommen können.
->
-> **Die prüfbare Erwartung:** Von den drei Fällen Ungarn, Serbien und Brasilien schafft bis zum V-Dem-Bericht im
-> Frühjahr 2029 **höchstens einer** einen Rückbau, der hält und dabei die Regeln achtet, an denen er den Vorgänger
-> gemessen hat.
-
-Ernst Gelegs hat den Unterschied vor der Ungarn-Wahl auf zwei Wörter gebracht: Regierungswechsel und Regimewechsel
-(→ [[Zeitgeist/Ernst Gelegs — Ist das Regime Orbán am Ende#Ausblick: Regimewechsel oder Lame Duck?|Gelegs]]).
-Ein Regierungswechsel ist an einem Wahlabend vorbei. Ein Regimewechsel dauert Jahre, und unterwegs kann er
-steckenbleiben oder in sein Gegenteil kippen.
-
-Die drei Fälle stehen an verschiedenen Stellen desselben Weges. **Serbien** ist drei Tage alt, dort geht es um die
-Übergabe. **Brasilien** hat das 2022 abgewählte Lager ein zweites Mal geschlagen, diesmal bei seinem Versuch
-zurückzukommen; dort geht es darum, ob die Verlierer das Ergebnis anerkennen. **Ungarn** ist ein halbes Jahr weiter und steckt mitten im Rückbau. **Polen** ist kein Fall der
-Spur, sondern ihr Vorläufer: Dort wurde die PiS 2023 abgewählt, und 2025 gewann ihr Kandidat Nawrocki die
-Präsidentschaft. Er blockiert seither die Justizreform per Veto.
-
-> [!question] Weitergedacht
-> Wenn ein Regimewechsel Jahre braucht, aber eine Legislatur nur vier, wer hat dann die längere Geduld: die Wähler,
-> die den Wechsel wollten, oder die Ämter, die ihn aufhalten?
-
-### Was die Forschung dazu sagt, und wo sie sich widerspricht
-
-Zwei Studien aus dem letzten Jahr kommen zu entgegengesetzten Ergebnissen, und die Spur prüft im Grunde, welche an
-diesen Fällen recht behält.
-
-- **Nord, Angiolillo, Lundstedt, Wiebrecht und Lindberg** (V-Dem, Göteborg) haben alle 102 Episoden seit 1900
-  ausgewertet, in denen eine Autokratisierung eng gefolgt von einer Demokratisierung war. Sie nennen das „U-Turn".
-  52 % aller Autokratisierungen münden in eine solche Wende, in den letzten dreißig Jahren 73 %. In 90 % der U-Turns
-  wird das alte Niveau wieder erreicht oder übertroffen.
-  ([Democratization 2025](https://doi.org/10.1080/13510347.2024.2448742);
-  Datenbank-Studie, also eine Messung und keine Meinung. Sie hängt allerdings an der Frage, was V-Dem als Episode zählt.)
-- **Bianchi, Cheeseman und Cyr** halten dagegen, die Rede von den U-Turns in Brasilien, Polen oder Bangladesch
-  überschätze die Widerstandskraft. Sie untersuchen Länder, die seit 1994 von der Demokratie in die Autokratie und
-  wieder zurück gingen, und finden, dass fast keines die Erholung halten konnte. Als Gründe nennen sie die lange
-  Nachwirkung der autoritären Jahre und den Anreiz für neue Regierungen, die Macht ihrer Vorgänger zu behalten, in
-  einem internationalen Umfeld, das autoritäre Herrschaft zunehmend hinnimmt.
-  ([Journal of Democracy 2025](https://doi.org/10.1353/jod.2025.a964563);
-  Essay mit eigener Datenbank, enger gefasste Fälle.)
-
-Der Widerspruch ist kleiner, als er klingt. Nord und Kollegen zählen auch Erosionen, die noch innerhalb der Demokratie
-gestoppt und umgekehrt wurden, Bianchi und Kollegen nur Länder, die schon ganz gefallen waren. Ungarn und Serbien gehören zur zweiten, härteren Gruppe: V-Dem führt beide als
-Wahlautokratie, Serbien im Bericht 2026 im zwölften Jahr in Folge
-([V-Dem Democracy Report 2026](https://www.v-dem.net/documents/75/V-Dem_Institute_Democracy_Report_2026_lowres.pdf) ·
-[N1, März 2026](https://n1info.rs/english/news/v-dem-institute-report-says-serbia-election-autocracy/)). Brasilien
-führt derselbe Bericht als Wahldemokratie, mit einem U-Turn im Jahr 2023.
-*(Beide Studien hier nach ihren Abstracts referiert. Wer sie gegen diese Spur hält, sollte die Fallauswahl im Volltext
-prüfen; beide sind frei zugänglich.)*
-
----
-
-## Falsifikation
-
-*Vorab registriert am 28.10.2026, nicht aufweichen.*
-
-**Was „Rückbau gelungen" heißt**, je Land bis zum V-Dem Democracy Report im Frühjahr 2029 (Daten für 2028):
-
-| Land | gelungen, wenn alles zutrifft |
-|---|---|
-| **Ungarn** | V-Dem führt Ungarn nicht mehr als Wahlautokratie · Venedig-Kommission und EU-Kommission beanstanden keine *neue* Kaperung (Medienrat, Staatsanwaltschaft oder Gerichte mit Tisza-Getreuen besetzt) · Fidesz kann als Opposition frei antreten |
-| **Serbien** | eine Regierung der Studentenliste ist gebildet und im Amt · weder die amtierende Präsidentin Brnabić (SNS) noch der Sieger der Präsidentenwahl blockieren sie auf Dauer · V-Dem führt Serbien nicht mehr als Wahlautokratie |
-| **Brasilien** | Lula wird am 05.01.2027 vereidigt · die Anfechtung des Ergebnisses scheitert ohne Gewalt wie am 8. Januar 2023 · V-Dem verzeichnet keine neue Autokratisierung · die Verfahren gegen die Bolsonaros bleiben gerichtlich gedeckt und werden kein Instrument gegen die Opposition |
-
-**Bestätigt**, wenn bis Frühjahr 2029 höchstens eines der drei Länder alle Bedingungen erfüllt. Stillstand zählt als
-nicht gelungen.
-**Widerlegt**, wenn zwei oder drei Länder sie erfüllen. Dann hatten Nord und Kollegen recht, und die Abwahl war mehr
-als der leichtere Teil.
-**Kalt**, wenn ein äußeres Ereignis (Krieg, Staatsstreich, Zerfall der Koalition aus Gründen, die mit dem Rückbau nichts
-zu tun haben) die Frage überholt oder V-Dem seine Einteilung so ändert, dass sie nicht mehr vergleichbar ist.
-
-**Israel als möglicher vierter Fall.** Israel kommt dazu, wenn nach dem amtlichen Ergebnis (erwartet am 04.11.2026)
-eine Regierung ohne Netanjahu gebildet wird. Gelungen heißt dort: Die neue Regierung nimmt die Justizreform zurück,
-ohne ihrerseits das Richterwahlgremium zu besetzen. Bei vier Fällen gilt die These als bestätigt, wenn höchstens zwei
-gelingen. Ob Israel überhaupt in diese Reihe gehört, ist strittig (→ Gleichmut-Spiegel).
-
-**Zwischensignale**, die die Konfidenz bewegen, aber nichts entscheiden: das Gutachten der Venedig-Kommission zur
-17. Verfassungsänderung in Ungarn · Regierungsbildung in Serbien und die Präsidentenwahl, die bis zum 27.12.2026 stattfinden muss und noch nicht ausgeschrieben ist · die Bestätigung
-des Ergebnisses durch das brasilianische Wahlgericht (TSE) im Dezember · neue Vetos in Polen · Umfragen für Fidesz,
-SNS und den Bolsonarismus.
+*Stand 03.12.2026 · unsere Einschätzung: 55 %, unverändert seit der Eröffnung am 28.10. · Was wir vermuten und
+woran wir merken, ob wir falsch liegen, steht [[#Die These|unter dem Verlauf]].*
 
 ---
 
@@ -367,6 +279,110 @@ geändert als die Technik ([Brussels Signal](https://brusselssignal.eu/2026/07/h
 ein konservatives Portal, das der Regierung Magyar kritisch gegenübersteht). **(6)** Gegen die Gegenbeobachtung:
 Fast die Hälfte der Brasilianer (48,2 %) und rund 40 % der Serben haben das abgewählte Lager gewählt. Der Bolsonarismus hat
 die erste Runde gewonnen. Abgewählt ist nicht verschwunden.
+
+---
+
+## Die These
+
+> **Was wir vermuten** (unsere Einschätzung: 55 %, seit der Eröffnung am 28.10.2026 unverändert): Autoritäre lassen
+> sich öfter abwählen, als die Rede von der autoritären Welle vermuten lässt. Danach kommt der schwerere Teil, und er
+> bleibt meist an drei Stellen hängen:
+>
+> 1. **an den Ämtern, die der Vorgänger hinterlassen hat**: Präsident, Verfassungsgericht, Staatsanwaltschaft,
+>    Medienrat, oft mit Amtszeiten, die über die Wahl hinaus reichen;
+> 2. **am Werkzeug, mit dem man diese Ämter räumt**: Wer sie per Verfassungsänderung leert, benutzt einen Schlüssel,
+>    mit dem man sie genauso gut verschließen kann, und tut, was er dem Vorgänger vorgeworfen hat. Wer es nicht tut,
+>    regiert gegen eine Wand;
+> 3. **an den Abgewählten selbst**, die oft fast die Hälfte der Stimmen behalten und zurückkommen können.
+>
+> **Was wir daraus erwarten:** Von den drei Fällen Ungarn, Serbien und Brasilien schafft bis zum Frühjahr 2029
+> **höchstens einer** einen Rückbau, der hält und dabei die Regeln achtet, an denen er den Vorgänger gemessen hat.
+> Gemessen wird am Bericht des Demokratie-Instituts V-Dem in Göteborg, der im Frühjahr 2029 erscheint.
+
+Ernst Gelegs hat den Unterschied vor der Ungarn-Wahl auf zwei Wörter gebracht: Regierungswechsel und Regimewechsel
+(→ [[Zeitgeist/Ernst Gelegs — Ist das Regime Orbán am Ende#Ausblick: Regimewechsel oder Lame Duck?|Gelegs]]).
+Ein Regierungswechsel ist an einem Wahlabend vorbei. Ein Regimewechsel dauert Jahre, und unterwegs kann er
+steckenbleiben oder in sein Gegenteil kippen.
+
+Die drei Fälle stehen an verschiedenen Stellen desselben Weges. **Serbien** ist drei Tage alt, dort geht es um die
+Übergabe. **Brasilien** hat das 2022 abgewählte Lager ein zweites Mal geschlagen, diesmal bei seinem Versuch
+zurückzukommen; dort geht es darum, ob die Verlierer das Ergebnis anerkennen. **Ungarn** ist ein halbes Jahr weiter und steckt mitten im Rückbau. **Polen** ist kein Fall der
+Spur, sondern ihr Vorläufer: Dort wurde die PiS 2023 abgewählt, und 2025 gewann ihr Kandidat Nawrocki die
+Präsidentschaft. Er blockiert seither die Justizreform per Veto.
+
+> [!question] Weitergedacht
+> Wenn ein Regimewechsel Jahre braucht, aber eine Legislatur nur vier, wer hat dann die längere Geduld: die Wähler,
+> die den Wechsel wollten, oder die Ämter, die ihn aufhalten?
+
+### Was die Forschung dazu sagt, und wo sie sich widerspricht
+
+Zwei Studien aus dem letzten Jahr kommen zu entgegengesetzten Ergebnissen, und die Spur prüft im Grunde, welche an
+diesen Fällen recht behält.
+
+- **Nord, Angiolillo, Lundstedt, Wiebrecht und Lindberg** (V-Dem, Göteborg) haben alle 102 Episoden seit 1900
+  ausgewertet, in denen eine Autokratisierung eng gefolgt von einer Demokratisierung war. Sie nennen das „U-Turn".
+  52 % aller Autokratisierungen münden in eine solche Wende, in den letzten dreißig Jahren 73 %. In 90 % der U-Turns
+  wird das alte Niveau wieder erreicht oder übertroffen.
+  ([Democratization 2025](https://doi.org/10.1080/13510347.2024.2448742);
+  Datenbank-Studie, also eine Messung und keine Meinung. Sie hängt allerdings an der Frage, was V-Dem als Episode zählt.)
+- **Bianchi, Cheeseman und Cyr** halten dagegen, die Rede von den U-Turns in Brasilien, Polen oder Bangladesch
+  überschätze die Widerstandskraft. Sie untersuchen Länder, die seit 1994 von der Demokratie in die Autokratie und
+  wieder zurück gingen, und finden, dass fast keines die Erholung halten konnte. Als Gründe nennen sie die lange
+  Nachwirkung der autoritären Jahre und den Anreiz für neue Regierungen, die Macht ihrer Vorgänger zu behalten, in
+  einem internationalen Umfeld, das autoritäre Herrschaft zunehmend hinnimmt.
+  ([Journal of Democracy 2025](https://doi.org/10.1353/jod.2025.a964563);
+  Essay mit eigener Datenbank, enger gefasste Fälle.)
+
+Der Widerspruch ist kleiner, als er klingt. Nord und Kollegen zählen auch Erosionen, die noch innerhalb der Demokratie
+gestoppt und umgekehrt wurden, Bianchi und Kollegen nur Länder, die schon ganz gefallen waren. Ungarn und Serbien gehören zur zweiten, härteren Gruppe: V-Dem führt beide als
+Wahlautokratie, Serbien im Bericht 2026 im zwölften Jahr in Folge
+([V-Dem Democracy Report 2026](https://www.v-dem.net/documents/75/V-Dem_Institute_Democracy_Report_2026_lowres.pdf) ·
+[N1, März 2026](https://n1info.rs/english/news/v-dem-institute-report-says-serbia-election-autocracy/)). Brasilien
+führt derselbe Bericht als Wahldemokratie, mit einem U-Turn im Jahr 2023.
+*(Beide Studien hier nach ihren Abstracts referiert. Wer sie gegen diese Spur hält, sollte die Fallauswahl im Volltext
+prüfen; beide sind frei zugänglich.)*
+
+---
+
+## Woran wir merken, ob wir falsch liegen
+
+*Am 28.10.2026 festgelegt, bevor wir wussten, wie es ausgeht. Diese Maßstäbe ändern wir nicht nachträglich.*
+
+Gemessen wird am Demokratie-Bericht von V-Dem im Frühjahr 2029, der die Daten für 2028 enthält. V-Dem nennt ein
+Land eine „Wahlautokratie“, wenn dort zwar mehrere Parteien zur Wahl stehen, die Wahlen aber nicht frei und fair sind
+oder Grundfreiheiten fehlen, etwa die Freiheit der Meinung, der Information und der Vereinigung.
+
+**Ungarn** hat den Rückbau geschafft, wenn alles zutrifft: V-Dem führt Ungarn nicht mehr als Wahlautokratie. Die
+Venedig-Kommission des Europarats und die EU-Kommission beanstanden keine *neue* Kaperung, also keinen Medienrat,
+keine Staatsanwaltschaft und keine Gerichte, die jetzt mit Getreuen der Regierungspartei Tisza besetzt werden. Und
+Fidesz kann als Opposition frei antreten.
+
+**Serbien** hat ihn geschafft, wenn eine Regierung der Studentenliste gebildet und im Amt ist, wenn weder die
+amtierende Präsidentin Brnabić (SNS) noch der Sieger der Präsidentenwahl sie auf Dauer blockieren und wenn V-Dem
+Serbien nicht mehr als Wahlautokratie führt.
+
+**Brasilien** hat ihn geschafft, wenn Lula am 05.01.2027 vereidigt wird, wenn die Anfechtung des Ergebnisses scheitert,
+ohne Gewalt wie am 8. Januar 2023, wenn V-Dem keine neue Autokratisierung verzeichnet und wenn die Verfahren gegen die
+Bolsonaros gerichtlich gedeckt bleiben und nicht zum Werkzeug gegen die Opposition werden.
+
+**Wir lägen richtig**, wenn bis zum Frühjahr 2029 höchstens eines der drei Länder alles erfüllt, was hier für es steht.
+Stillstand zählt als nicht gelungen.
+**Wir lägen falsch**, wenn zwei oder alle drei es schaffen. Dann hätten Nord und Kollegen recht, und die Abwahl wäre
+mehr gewesen als der leichtere Teil.
+**Die Frage erledigt sich**, wenn ein Ereignis von außen sie überholt, etwa ein Krieg, ein Staatsstreich oder ein
+Bruch der Koalition aus Gründen, die mit dem Rückbau nichts zu tun haben, oder wenn V-Dem seine Einteilung so ändert,
+dass sich nicht mehr vergleichen lässt. Dann setzen wir die Spur auf „kalt“.
+
+**Israel könnte ein vierter Fall werden.** Es kommt dazu, wenn nach dem amtlichen Ergebnis (erwartet am 04.11.2026)
+eine Regierung ohne Netanjahu gebildet wird. Geschafft hat Israel den Rückbau, wenn die neue Regierung die
+Justizreform zurücknimmt, ohne ihrerseits das Gremium zu besetzen, das die Richter wählt. Mit Israel gälte: Wir lägen
+richtig, wenn höchstens zwei der vier Länder es schaffen. Ob Israel überhaupt in diese Reihe gehört, ist strittig
+(→ Gleichmut-Spiegel).
+
+**Worauf wir bis dahin schauen**, was unsere Einschätzung bewegt, aber noch nichts entscheidet: das Gutachten der
+Venedig-Kommission zur 17. Verfassungsänderung in Ungarn · in Serbien die Regierungsbildung und die Präsidentenwahl,
+die bis zum 27.12.2026 stattfinden muss und noch nicht ausgeschrieben ist · die Bestätigung des Ergebnisses durch das
+brasilianische Wahlgericht (TSE) im Dezember · neue Vetos in Polen · die Umfragen für Fidesz, SNS und den Bolsonarismus.
 
 ---
 
