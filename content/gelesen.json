@@ -10,8 +10,8 @@
   },
   {
    "pfad": "/DenkerVita/Mark-Reicher",
-   "leser": 70,
-   "aufrufe": 76
+   "leser": 71,
+   "aufrufe": 77
   },
   {
    "pfad": "/DenkerVita/Hans-Maggi",
@@ -114,6 +114,11 @@
    "aufrufe": 11
   },
   {
+   "pfad": "/DenkerVita/Sascha-Chaimowicz",
+   "leser": 9,
+   "aufrufe": 10
+  },
+  {
    "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
    "leser": 8,
    "aufrufe": 13
@@ -125,11 +130,6 @@
   },
   {
    "pfad": "/Denker/Rainer-Mausfeld-Warum-schweigen-die-Lämmer",
-   "leser": 8,
-   "aufrufe": 9
-  },
-  {
-   "pfad": "/DenkerVita/Sascha-Chaimowicz",
    "leser": 8,
    "aufrufe": 9
   },
@@ -194,11 +194,6 @@
    "aufrufe": 7
   },
   {
-   "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
-   "leser": 5,
-   "aufrufe": 7
-  },
-  {
    "pfad": "/DenkerVita/Lilith-Roska",
    "leser": 5,
    "aufrufe": 6
@@ -255,6 +250,11 @@
   },
   {
    "pfad": "/Zeitgeist/Claudia-Wittig-und-Rainer-Rothfuss-Frieden-mit-Russland-ueber-die-Brandmauer",
+   "leser": 4,
+   "aufrufe": 6
+  },
+  {
+   "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
    "leser": 4,
    "aufrufe": 6
   },
@@ -359,19 +359,19 @@
      "aufrufe": 12
     },
     {
+     "pfad": "/DenkerVita/Sascha-Chaimowicz",
+     "leser": 8,
+     "aufrufe": 9
+    },
+    {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
      "leser": 8,
      "aufrufe": 8
     },
     {
-     "pfad": "/DenkerVita/Sascha-Chaimowicz",
-     "leser": 7,
-     "aufrufe": 8
-    },
-    {
      "pfad": "/Denker/Erich-Fromm-Psychoanalyse-des-Faschismus",
-     "leser": 7,
-     "aufrufe": 7
+     "leser": 6,
+     "aufrufe": 6
     },
     {
      "pfad": "/DenkerVita/Jan-Keno-Janssen",
@@ -549,6 +549,11 @@
      "aufrufe": 2
     },
     {
+     "pfad": "/Zeitgeist/Martin-Andree-Monopole-zerstoeren-unsere-Demokratie",
+     "leser": 1,
+     "aufrufe": 2
+    },
+    {
      "pfad": "/Zeitgeist/Tim-Meyer-und-Jan-Hegenberg-China-Energiewende",
      "leser": 1,
      "aufrufe": 2
@@ -602,11 +607,6 @@
      "pfad": "/DenkerVita/Annette-Kehnel",
      "leser": 1,
      "aufrufe": 1
-    },
-    {
-     "pfad": "/DenkerVita/Arlie-Russell-Hochschild",
-     "leser": 1,
-     "aufrufe": 1
     }
    ]
   },
@@ -620,8 +620,8 @@
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 70,
-     "aufrufe": 76
+     "leser": 71,
+     "aufrufe": 77
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
@@ -724,6 +724,11 @@
      "aufrufe": 11
     },
     {
+     "pfad": "/DenkerVita/Sascha-Chaimowicz",
+     "leser": 9,
+     "aufrufe": 10
+    },
+    {
      "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
      "leser": 8,
      "aufrufe": 13
@@ -735,11 +740,6 @@
     },
     {
      "pfad": "/Denker/Rainer-Mausfeld-Warum-schweigen-die-Lämmer",
-     "leser": 8,
-     "aufrufe": 9
-    },
-    {
-     "pfad": "/DenkerVita/Sascha-Chaimowicz",
      "leser": 8,
      "aufrufe": 9
     },
@@ -804,11 +804,6 @@
      "aufrufe": 7
     },
     {
-     "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
-     "leser": 5,
-     "aufrufe": 7
-    },
-    {
      "pfad": "/DenkerVita/Lilith-Roska",
      "leser": 5,
      "aufrufe": 6
@@ -865,6 +860,11 @@
     },
     {
      "pfad": "/Zeitgeist/Claudia-Wittig-und-Rainer-Rothfuss-Frieden-mit-Russland-ueber-die-Brandmauer",
+     "leser": 4,
+     "aufrufe": 6
+    },
+    {
+     "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
      "leser": 4,
      "aufrufe": 6
     },
@@ -930,8 +930,8 @@
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 169,
-     "aufrufe": 181
+     "leser": 170,
+     "aufrufe": 182
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
@@ -1214,7 +1214,7 @@
      "aufrufe": 11
     },
     {
-     "pfad": "/Zeitgeist/Jihan-Alomar-Gefangen-vom-Islamischen-Staat",
+     "pfad": "/DenkerVita/Sascha-Chaimowicz",
      "leser": 9,
      "aufrufe": 10
     }
@@ -1235,8 +1235,8 @@
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 169,
-     "aufrufe": 181
+     "leser": 170,
+     "aufrufe": 182
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
@@ -1519,7 +1519,7 @@
      "aufrufe": 11
     },
     {
-     "pfad": "/Zeitgeist/Jihan-Alomar-Gefangen-vom-Islamischen-Staat",
+     "pfad": "/DenkerVita/Sascha-Chaimowicz",
      "leser": 9,
      "aufrufe": 10
     }
@@ -1530,8 +1530,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 61,
-     "aufrufe": 61
+     "leser": 62,
+     "aufrufe": 62
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
@@ -1674,6 +1674,11 @@
      "aufrufe": 5
     },
     {
+     "pfad": "/DenkerVita/Sascha-Chaimowicz",
+     "leser": 5,
+     "aufrufe": 5
+    },
+    {
      "pfad": "/DenkerVita/Hannah-Arendt",
      "leser": 5,
      "aufrufe": 5
@@ -1730,11 +1735,6 @@
     },
     {
      "pfad": "/Zeitgeist/Maja-Goepel-Mut-zur-Zukunft",
-     "leser": 4,
-     "aufrufe": 4
-    },
-    {
-     "pfad": "/DenkerVita/Sascha-Chaimowicz",
      "leser": 4,
      "aufrufe": 4
     },
