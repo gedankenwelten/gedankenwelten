@@ -28,6 +28,10 @@ Die Gedankenwelten (luc)
 >
 > Rund 310.000 Menschen arbeiten in Deutschland in Werkstätten für Menschen mit Behinderung, für im Schnitt 224 Euro im Monat. Eine Doku fragt, wer hier eigentlich vor wem geschützt wird.
 
+> **03.12.** — [[Zeitgeist/Weltspiegel — Wahl in Spanien|Weltspiegel — Wahl in Spanien: Wachstum ohne Wohnung]]
+>
+> Spanien wuchs, die Mieten wuchsen schneller. Ein Film vor der Wahl über Raketen, Wohnwagen und eine geräumte Rentnerin, und die Frage, ob man eine Bilanz wählt oder ein Lager.
+
 > **02.12.** — [[Zeitgeist/ARTE Re — Europas Fluesse ohne Wasser|ARTE Re — Europas Flüsse ohne Wasser]]
 >
 > Ein Rheinschiff fährt mit einem Drittel seiner Ladung, die Fracht kostet viermal so viel, und unter dem Kiel bleibt ein Schullineal Wasser. Eine Reportage über Schiffer, Mühlen und Kosten, die auf keinem Preisschild stehen.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Ein Physiker nennt die Kernenergie Hochrisiko, gerade weil er sie kennt: Keine Versicherung deckt einen Supergau. Auftakt von Mario Buchingers sechsteiliger Reihe.
 
-> **02.12.** — [[Zeitgeist/Mario Buchinger — Lügen der Kernenergie (2▸6) Kernenergie und Erneuerbare|Mario Buchinger — Lügen der Kernenergie (2/6): Kernenergie und Erneuerbare]]
->
-> Ein Kraftwerk, das sich nur rechnet, wenn es durchläuft, passt schlecht zu Wind und Sonne. Mario Buchinger stützt sich dafür auf den RWE-Chef und überzieht beim Blackout in Spanien.
-
-> → *18 weitere in* [[Zeitgeist]]
+> → *19 weitere in* [[Zeitgeist]]
 
 ### Denker
 
@@ -94,6 +94,10 @@ Die Gedankenwelten (luc)
 
 ### Panorama
 
+> **03.12.** — [[Panorama/Was fordert die Gen Z|Was fordert die Gen Z?]]
+>
+> Sechs Sätze auf einer Website, getragen von 120.000 Menschen und dann von einer Krawallnacht überdeckt. Was die Gen Z fordert, wie es um jede Forderung steht und was die Politik schon getan, gekürzt oder abgelehnt hat.
+
 > **03.12.** — [[Panorama/Wirken Quoten|Wirken Quoten?]]
 >
 > Ein Platz am Tisch, reserviert: Was ändert eine Quote unterhalb der Quote, wen hebt sie und wen nicht, kostet sie die, die sie heben soll, ihr Ansehen, und ändert sie, was entschieden wird? Vier offene Fragen und die Stimmen, die an ihnen reiben.
@@ -110,11 +114,7 @@ Die Gedankenwelten (luc)
 >
 > Vom Willen zur Tat: Woran bleibt eine Demokratie hängen, wer berät und wer entscheidet, muss sie langsam sein, was kostet ein gebrochenes Versprechen, wer bewacht die Handelnden, und mit wem fängt sie nach einer Diktatur neu an? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
 
-> **02.12.** — [[Panorama/Warum waehlen Menschen Autoritaere|Warum wählen Menschen Autoritäre?]]
->
-> Aus Not oder aus Überzeugung, aus Kränkung oder aus Kalkül? Sechs offene Fragen dazu, warum Menschen autoritär wählen, von Weimar bis Schwerin, und die Stimmen, die sich an ihnen reiben.
-
-> → *11 weitere in* [[Panorama]]
+> → *12 weitere in* [[Panorama]]
 
 ### Spuren
 

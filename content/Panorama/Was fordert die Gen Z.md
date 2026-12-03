@@ -2,7 +2,7 @@
 title: "Was fordert die Gen Z?"
 date: 2026-11-02
 erstellt: 2026-11-02
-aktualisiert: 2026-11-25
+aktualisiert: 2026-12-03
 panorama-art: wachsend
 description: "Sechs Sätze auf einer Website, getragen von 120.000 Menschen und dann von einer Krawallnacht überdeckt. Was die Gen Z fordert, wie es um jede Forderung steht und was die Politik schon getan, gekürzt oder abgelehnt hat."
 raetsel: "Sechs Sätze auf Pappe. Jeder Satz hat ein Ministerium."
@@ -37,8 +37,8 @@ tags:
 > Über ihre Forderungen wurde danach kaum noch gesprochen, nur noch über die Nacht. Dieses Panorama tut das
 > Gegenteil. Es nimmt die sechs Forderungen der Initiative „Gen Z regelt“ beim Wort, so wie sie auf ihrer
 > Website stehen, und schaut bei jeder nach: Was ist gemeint, wie steht es darum, und was hat die Politik
-> bis heute getan, versprochen, gekürzt oder abgelehnt? Stand ist der 2. November 2026. Das Panorama wächst
-> mit, wenn sich etwas bewegt.
+> bis heute getan, versprochen, gekürzt oder abgelehnt? Stand ist der 2. November 2026, nachgemessen am
+> 3. Dezember, nachdem der Bundestag den Haushalt 2027 beschlossen hat. Das Panorama wächst mit, wenn sich etwas bewegt.
 
 **Woher die Forderungen stammen.** Die [Website](https://genz-regelt.de/) der Initiative nennt sechs Sätze.
 Das zweiseitige [Positionspapier](https://genz-regelt.de/assets/dokumente/positionspapier-gen-z-regelt.pdf)
@@ -84,11 +84,11 @@ Deutschland übertragen lässt, ist offen; die Richtung der Befunde ist eindeuti
 
 | Maßnahme | Stand | Quelle |
 |---|---|---|
-| **Startchancen-Programm**: 20 Mrd. € über zehn Jahre für gut 4.000 Schulen in schwieriger Lage | läuft seit 2024, Bundesanteil 1 Mrd. € jährlich auch im Entwurf 2027 | [BMBFSFJ](https://www.bmbfsfj.bund.de/bmbfsfj/themen/bildung/schule/fragen-und-antworten-zum-startchancen-programm-278580), [BT-Drs. 21/8682](https://dserver.bundestag.de/btd/21/086/2108682.pdf) |
+| **Startchancen-Programm**: 20 Mrd. € über zehn Jahre für gut 4.000 Schulen in schwieriger Lage | läuft seit 2024, Bundesanteil 1 Mrd. € jährlich, im Haushalt 2027 unverändert beschlossen (27.11.2026) | [BMBFSFJ](https://www.bmbfsfj.bund.de/bmbfsfj/themen/bildung/schule/fragen-und-antworten-zum-startchancen-programm-278580), [BT-Drs. 21/8682](https://dserver.bundestag.de/btd/21/086/2108682.pdf) |
 | **Digitalpakt 2.0**: 5 Mrd. €, je zur Hälfte Bund und Länder | unterzeichnet, gestartet am 1. September | [KMK](https://www.kmk.org/en/aktuelles/pressearchiv/mitteilung/digitalpakt-20-unterzeichnet-gemeinsam-digitale-bildung-weiterentwickeln.html) |
 | **Sondervermögen Infrastruktur**: rund 60 Mrd. € über die Länder an die Kommunen, kein fester Anteil für Schulen | Geld kommt laut Correctiv in Schulen bisher kaum an | [Correctiv](https://correctiv.org/aktuelles/bildung/2026/03/04/sondervermoegen-kommt-in-schulen-noch-nicht-an/) |
-| **Hessen** streicht rund 300 von etwa 650 Lehrerstellen für Schulen mit schwieriger Sozialstruktur | gekürzt | [hessenschau](https://www.hessenschau.de/gesellschaft/hessen-spart-bei-sozialindex-stellen-widerstand-gegen-schul-kuerzungen-waechst-v4,protest-bildung-100.html) |
-| **Nationaler Bildungsgipfel**, gefordert von der SPD-Fraktion am 31.10. | gefordert, keine Antwort der Ministerin gefunden | [dpa-AFX](https://www.finanznachrichten.de/nachrichten-2026-10/69996792-anlaesslich-jugend-demos-fordert-spd-bildungsgipfel-016.htm) |
+| **Hessen** streicht rund 300 von etwa 650 Lehrerstellen für Schulen mit schwieriger Sozialstruktur | gekürzt; laut Grünen-Fraktion nimmt die Landesregierung zum kommenden Schuljahr 100 davon zurück ([24.11.2026](https://www.gruene-hessen.de/landtag/pressemitteilungen/gruene-gegenvorschlaege-zum-haushaltsentwurf-2027/)), eine Bestätigung der Landesregierung haben wir nicht gefunden | [hessenschau](https://www.hessenschau.de/gesellschaft/hessen-spart-bei-sozialindex-stellen-widerstand-gegen-schul-kuerzungen-waechst-v4,protest-bildung-100.html) |
+| **Nationaler Bildungsgipfel**, gefordert von der SPD-Fraktion am 31.10. | gefordert; im Bundestag nach den Protesten gefragt, verwies Prien am 11.11. auf Sondervermögen und Startchancen ([Regierungsbefragung](https://www.bundestag.de/dokumente/textarchiv/2026/kw46-de-regierungsbefragung-1154808)), ein Termin ist nicht bekannt | [dpa-AFX](https://www.finanznachrichten.de/nachrichten-2026-10/69996792-anlaesslich-jugend-demos-fordert-spd-bildungsgipfel-016.htm) |
 
 **Die Einwände.** Schule ist Sache der Länder, Schulgebäude sind Sache der Kommunen; der Bund darf nur
 helfen, und auch ein Gipfel ändert daran nichts. Lehrkräfte, die es nicht gibt, lassen sich auch mit Geld
@@ -136,9 +136,9 @@ u. a. 2021](https://doi.org/10.1016/j.cpr.2021.102079)). Für die Wartezeit gibt
 | Maßnahme | Stand | Quelle |
 |---|---|---|
 | Psychotherapie für Kinder und Jugendliche **ohne Budgetgrenze** vergütet | vom Bundestag am 15.10.2026 nachgebessert; für Erwachsene bleibt die Budgetierung | [BPtK](https://www.bptk.de/pressemitteilungen/bundestag-korrigiert-teilweise-einschnitte-in-die-psychotherapie/) |
-| **Mental Health Coaches** an über 100 Schulen | zum 31.12.2025 gestrichen | [Programmseite](https://www.mental-health-coaches.de/) |
+| **Mental Health Coaches** an über 100 Schulen | zum 31.12.2025 gestrichen, keine Neuauflage (Stand 03.12.2026) | [Programmseite](https://www.mental-health-coaches.de/) |
 | Honorare der Psychotherapeuten um 4,5 % gesenkt | seit April 2026 gekürzt, vom Landessozialgericht im Eilverfahren vorerst ausgesetzt | [BPtK](https://www.bptk.de/pressemitteilungen/absenkung-der-psychotherapeutischen-honorare-inakzeptabel/) |
-| Eigene **Bedarfsplanung** für Kinder und Jugendliche | im Koalitionsvertrag, Vorschlag „zeitnah“ angekündigt, kein Gesetzentwurf | [hib 656/2026](https://www.bundestag.de/presse/hib/kurzmeldungen-1205530) |
+| Eigene **Bedarfsplanung** für Kinder und Jugendliche | im Referentenentwurf des Gesundheitsministeriums vom 03.11.2026 (Hilfsmittelmodernisierungs- und Bürokratierückbaugesetz) enthalten, von der Kammer begrüßt; noch kein Kabinettsbeschluss | [hib 656/2026](https://www.bundestag.de/presse/hib/kurzmeldungen-1205530), [BPtK, 06.11.2026](https://www.bptk.de/pressemitteilungen/hilfsmittelmodernisierungs-und-buerokratierueckbaugesetz-hi-b/) |
 | Bezahlte **Weiterbildung** junger Psychotherapeuten | teilweise gelöst (Ambulanzen seit 2026), für Praxen und Kliniken offen | [Psychotherapeutenjournal](https://www.psychotherapeutenjournal.de/2026/1/Laender_Bundespsychotherapeutenkammer) |
 | **Strategie „Mentale Gesundheit für junge Menschen“** | angekündigt, nicht vorgelegt | [BPtK](https://www.bptk.de/pressemitteilungen/strategie-mentale-gesundheit-fuer-junge-menschen-jetzt/) |
 
@@ -167,7 +167,7 @@ Finanzierung der Beratungsstellen, etwa über die Krankenkassen, wie die DHS sie
 Evaluation der Cannabis-Teillegalisierung zeigt, dass weniger Jugendliche in Frühintervention kommen, weil
 Polizei und Justiz sie nicht mehr dorthin schicken
 ([BMG](https://www.bundesgesundheitsministerium.de/ministerium/meldungen/zweite-evaluation-zur-cannabis-teillegalisierung-01-04-26));
-ein Gesetz, das das ändert, ist nicht in Sicht.
+ein Gesetz, das das ändert, ist nicht in Sicht. Am 12.11. legte die DHS nach einer Wiederholungsbefragung ein Forderungspapier vor: *„Die Finanzierungskrise der ambulanten Suchtberatung besteht fort“* ([DHS](https://www.dhs.de/service/aktuelles/meldung/dhs-forderungspapier-suchtberatung-sichern-und-gemeinsam-loesungen-fuer-ihre-finanzierung-entwickeln/)). Eine Entscheidung darüber gibt es nicht (Stand 03.12.2026).
 
 **Die Einwände.** Suchtberatung ist kommunale Daseinsvorsorge, und die Kommunen sind klamm. Schulische
 Prävention wirkt nur bescheiden ([Faggiano u. a., Cochrane 2014](https://doi.org/10.1002/14651858.cd003020.pub3)).
@@ -212,11 +212,11 @@ der Mindestlohn steigt 2027 auf 14,60 Euro.
 | Maßnahme | Stand | Quelle |
 |---|---|---|
 | **Mietpreisbremse** bis Ende 2029 verlängert | beschlossen (Juni 2025) | [ZDF](https://www.zdfheute.de/politik/deutschland/mietpreisbremse-verlaengerung-bundestag-100.html) |
-| **Sozialer Wohnungsbau**: 5 Mrd. € für 2027, davon 1 Mrd. für „Junges Wohnen“ (Studierende, Azubis) | im Haushaltsentwurf, bestätigt im Bundestag | [Bundestag](https://www.bundestag.de/dokumente/textarchiv/2026/kw37-de-wohnen-1194770) |
-| **Wohngeld**: Bundesanteil sinkt von 2,4 auf 1,8 Mrd. € | geplant (Entwurf 2027); die Bauministerin: *„Das schmerzt auch mich persönlich“* | [Bundestag](https://www.bundestag.de/dokumente/textarchiv/2026/kw37-de-wohnen-1194770) |
-| **BAföG-Novelle**: Wohnpauschale 440 € ab Sommersemester 2027, höhere Bedarfssätze ab Herbst 2027 | Gesetzentwurf in Beratung; der Bundesrat kritisiert, dass alles ein Semester später kommt als versprochen | [hib 800/2026](https://www.bundestag.de/presse/hib/kurzmeldungen-1223398) |
+| **Sozialer Wohnungsbau**: 5 Mrd. € für 2027, davon 1 Mrd. für „Junges Wohnen“ (Studierende, Azubis) | im Haushalt 2027 beschlossen (27.11.2026) | [Bundestag](https://www.bundestag.de/dokumente/textarchiv/2026/kw48-de-wohnen-1232498) |
+| **Wohngeld**: Bundesanteil sinkt von 2,4 auf 1,8 Mrd. € | im Entwurf geplant (die Bauministerin im September: *„Das schmerzt auch mich persönlich“*); die Kürzung wurde in den Haushaltsberatungen weitgehend zurückgenommen, die Ministerin am 26.11.: *„Kein Haushalt, der heute Anspruch auf das Wohngeld hat, wird im kommenden Jahr weniger bekommen.“* Das Wohngeld bleibt 2027 aber eingefroren, Grüne und Linke nennen das eine schleichende Kürzung. Über das Wohngeldgesetz stimmt der Bundestag am 11.12. ab | [Bundestag, Sept.](https://www.bundestag.de/dokumente/textarchiv/2026/kw37-de-wohnen-1194770), [Bundestag, 26.11.](https://www.bundestag.de/dokumente/textarchiv/2026/kw48-de-wohnen-1232498), [Bundestag, 11.12.](https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-wohngeldgesetz-1238714) |
+| **BAföG-Novelle**: Wohnpauschale 440 € ab Sommersemester 2027, höhere Bedarfssätze ab Herbst 2027 | Gesetzentwurf in Beratung, bis 03.12. nicht beschlossen; der Bundesrat kritisiert, dass alles ein Semester später kommt als versprochen | [hib 800/2026](https://www.bundestag.de/presse/hib/kurzmeldungen-1223398) |
 | **Deutschlandticket** 66,80 € ab 2027 (heute 63 €) | beschlossen | [nwb](https://www.nwb-experten-blog.de/update-deutschlandticket-wird-ab-1-1-2027-teurer/) |
-| **Energie**: Gasspeicherumlage abgeschafft, Zuschuss zu den Netzentgelten; Stromsteuer gesenkt nur für Industrie und Landwirtschaft | beschlossen; für Haushalte frühestens 2027, umstritten | [Bundesregierung](https://www.bundesregierung.de/breg-de/aktuelles/senkung-energiepreise-2358526), [nwb](https://www.nwb-experten-blog.de/?p=24669) |
+| **Energie**: Gasspeicherumlage abgeschafft, Zuschuss zu den Netzentgelten; Stromsteuer gesenkt erst nur für Industrie und Landwirtschaft | beschlossen. **Neu:** Mit dem Haushaltsbegleitgesetz sinkt die Stromsteuer für 2027 auch für Haushalte auf das EU-Minimum von 1 € je Megawattstunde, laut Vorlage rund 2,3 Cent je Kilowattstunde mit Umsatzsteuer; die Versorger müssen das weitergeben (Bundestag 27.11., Bundesrat am 18.12.) | [Bundesregierung](https://www.bundesregierung.de/breg-de/aktuelles/senkung-energiepreise-2358526), [Bundestag](https://www.bundestag.de/dokumente/textarchiv/2026/kw48-de-haushaltsgesetz-2027-zweite-lesung-1232354), [Bundesrat](https://www.bundesrat.de/SharedDocs/TO/1071/to-node.html) |
 
 **Die Einwände.** Gegen Wohnungsmangel hilft am Ende nur Bauen; ob die Mietpreisbremse das Bauen bremst, ist
 für Deutschland nicht belegt, international finden Studien eher negative Effekte aufs Angebot (Henger,
@@ -224,8 +224,8 @@ Kholodilin & Voigtländer 2026, [Henger u. a. 2026](https://doi.org/10.2478/wd-2
 allem Sozialbeiträge, und die steigen wegen Rente, Pflege und Gesundheit. Da ist die Forderung unscharf.
 
 > [!question] Die Reibung
-> Die Regierung gibt 1 Milliarde Euro für „Junges Wohnen“ und kürzt das Wohngeld um 600 Millionen. Das BAföG
-> steigt, aber ein Semester später. *Ist das ein Sparhaushalt, der die Jungen trotzdem bedenkt, oder ein Haushalt,
+> Die Regierung gibt 1 Milliarde Euro für „Junges Wohnen“ und senkt die Stromsteuer für alle, das Wohngeld aber friert sie ein
+> (die geplante Kürzung um 600 Millionen nahm sie weitgehend zurück). Das BAföG steigt, aber ein Semester später. *Ist das ein Sparhaushalt, der die Jungen trotzdem bedenkt, oder ein Haushalt,
 > der ihnen mit der einen Hand gibt, was er mit der anderen nimmt?*
 
 ---
@@ -264,13 +264,13 @@ nach denen, die sie wählen, sagt die Politikwissenschaftlerin Pia Jaeger
 | Maßnahme | Stand | Quelle |
 |---|---|---|
 | **Rentenpaket 2025**: Haltelinie 48 % bis 2031 | beschlossen | [Bundesregierung](https://www.bundesregierung.de/breg-de/aktuelles/faq-rentenreform-2444534) |
-| **Alterssicherungskommission**: Rentenalter an die Lebenserwartung koppeln, Haltelinie nach 2031 auslaufen lassen, Lasten auch für Ältere | Empfehlungen (Juni 2026), Umsetzung angekündigt, kein Gesetz | [Bundesregierung](https://www.bundesregierung.de/breg-de/aktuelles/faq-rentenreform-2444534) |
+| **Alterssicherungskommission**: Rentenalter an die Lebenserwartung koppeln, Haltelinie nach 2031 auslaufen lassen, Lasten auch für Ältere | Empfehlungen (Juni 2026), Umsetzung angekündigt; bis 03.12. kein Regierungsentwurf. Im Haushaltsbegleitgesetz sinkt der zusätzliche Bundeszuschuss an die Rentenversicherung 2027 um 4,2 Mrd. € ([Beschlussempfehlung 21/9408](https://dserver.bundestag.de/btd/21/094/2109408.pdf)) | [Bundesregierung](https://www.bundesregierung.de/breg-de/aktuelles/faq-rentenreform-2444534) |
 | **Frühstart-Rente**: 10 € im Monat vom Staat, für Kinder ab Jahrgang 2020 (die Gen Z selbst geht leer aus) | im Bundestag beschlossen | [Bundestag](https://www.bundestag.de/dokumente/textarchiv/2026/kw42-de-fruehstartrente-1223624) |
-| **Kindersofortzuschlag** (25 € für arme Kinder) | Streichung im Haushaltsbegleitgesetz 2027 geplant | [Schwäbische](https://www.schwaebische.de/politik/regierung-will-25-euro-zuschlag-fuer-arme-kinder-streichen-4699837) |
-| **Elterngeld**: Kürzung von 14 auf 12 Monate | zurückgenommen (28.10.2026) | [epd](https://www.evangelisch.de/inhalte/260470/28-10-2026/bundesregierung-rueckt-von-kuerzungsplaenen-fuer-elterngeld-ab) |
-| **„Demokratie leben!“** | von 204,5 auf 170,1 Mio. € gekürzt (Entwurf 2027) | [Bundestag](https://www.bundestag.de/dokumente/textarchiv/2026/kw37-de-bildung-1194740) |
-| **Freiwilligendienste** | unverändert | [Bundestag](https://www.bundestag.de/dokumente/textarchiv/2026/kw37-de-bildung-1194740) |
-| **Erbschaftsteuer** | offen, Urteil des BVerfG erwartet | [PwC](https://blogs.pwc.de/de/steuern-und-recht/article/257300/erbschaftsteuer-2026-erste-eindruecke-aus-der-muendlichen-verhandlung-vor-dem-bundesverfassungsgericht/) |
+| **Kindersofortzuschlag** (25 € für arme Kinder) | bleibt: Die geplante Streichung fiel in den Haushaltsberatungen weg (27.11.); gestrichen wird nur der Sofortzuschlag für Kinder im Asylbewerberleistungsgesetz | [Schwäbische](https://www.schwaebische.de/politik/regierung-will-25-euro-zuschlag-fuer-arme-kinder-streichen-4699837), [Bundestag](https://www.bundestag.de/dokumente/textarchiv/2026/kw48-de-haushaltsgesetz-2027-zweite-lesung-1232354) |
+| **Elterngeld**: Kürzung von 14 auf 12 Monate | zurückgenommen (28.10.2026). Der Regierungsentwurf vom November behält 14 Monate, ersetzt aber in den ersten vier Monaten 80 % und danach 50 % des Einkommens (bisher in der Regel 65 %), streicht den Partnerschaftsbonus und entlastet den Bund ab 2030 um 1,36 Mrd. € im Jahr; geplant ab 01.11.2027, Bundesrat am 18.12. | [epd](https://www.evangelisch.de/inhalte/260470/28-10-2026/bundesregierung-rueckt-von-kuerzungsplaenen-fuer-elterngeld-ab), [BR-Drs. 675/26](https://dserver.bundestag.de/brd/2026/0675-26.pdf) |
+| **„Demokratie leben!“** | Demokratiebildung und Extremismusprävention von 204,5 auf 170,1 Mio. € gekürzt, davon 167,4 Mio. für das Programm; so beschlossen (27.11.), der Antrag der Linken auf 300 Mio. scheiterte | [Bundestag](https://www.bundestag.de/dokumente/textarchiv/2026/kw48-de-bildung-1232300), [Bericht 21/9063](https://dserver.bundestag.de/btd/21/090/2109063.pdf) |
+| **Freiwilligendienste** | aufgestockt: Jugendfreiwilligendienste +20 Mio. auf rund 173 Mio. €, Bundesfreiwilligendienst +10 Mio. € (beschlossen 27.11.) | [Bundestag](https://www.bundestag.de/dokumente/textarchiv/2026/kw48-de-bildung-1232300) |
+| **Erbschaftsteuer** | offen, Urteil des BVerfG erwartet; bis 03.12. weder Urteil noch Verkündungstermin | [PwC](https://blogs.pwc.de/de/steuern-und-recht/article/257300/erbschaftsteuer-2026-erste-eindruecke-aus-der-muendlichen-verhandlung-vor-dem-bundesverfassungsgericht/) |
 
 **Wollen die Reichen zahlen?** Einige ja, und sie sagen es öffentlich: Der Idealo-Mitgründer Albrecht von Sonntag
 nennt Steuern den *„notwendigen Treibstoff für unsere Demokratie“*, der Trivago-Gründer Rolf Schrömgens will die
@@ -318,6 +318,15 @@ Der Dienst selbst bleibt freiwillig. Eine Pflicht kann nur ein neues Gesetz einf
 festgeschriebenen Wachstumsziele verfehlt; im Spannungs- und Verteidigungsfall gilt sie ohnehin. Ende August lag
 die Truppe mit 186.400 Soldatinnen und Soldaten im Zielkorridor, das Ziel für 2035 sind 255.000 bis 270.000.
 
+*Nachgemessen am 03.12.2026:* Ende Oktober dienten rund 190.600 Soldatinnen und Soldaten, damit lag die Bundeswehr
+schon über dem Korridor, den das Gesetz für 2026 vorgibt (186.000 bis 190.000). Von den Männern, die den Fragebogen
+bekamen, antworteten rund 97 Prozent, etwa 21 Prozent zeigten Interesse am Dienst. Verteidigungsminister Pistorius:
+*„Wenn wir diesen Trend so fortsetzen können, brauchen wir absehbar keine zusätzlich verpflichtenden Elemente und keine
+Wehrpflicht.“* Mitte Dezember öffnet in Schwerin das erste Musterungszentrum
+([BMVg, 17.11.2026](https://www.bmvg.de/de/presse/personalentwicklung-oktober-erfolgreichster-einstellungsmonat-6173302)).
+Den ersten Bericht über den Aufwuchs schuldet das Ministerium dem Bundestag ab 2027 halbjährlich
+([§ 91a Soldatengesetz](https://www.gesetze-im-internet.de/sg/__91a.html)).
+
 Die Jungen sehen das anders als die Älteren. Im DeZIM-Panel vom Dezember 2025 waren 58 Prozent aller Befragten
 für eine Wehrpflicht, bei den 18- bis 28-Jährigen 30 Prozent, bei den über 69-Jährigen 77 Prozent
 ([DeZIM](https://www.dezim-institut.de/fileadmin/user_upload/fis/publikation_pdf/FA-6463.pdf)). Wie man fragt,
@@ -328,7 +337,8 @@ Die Anträge auf Kriegsdienstverweigerung haben sich vervielfacht: beim Bundesam
 August 2026 schon 12.102 ([Berliner Zeitung](https://www.berliner-zeitung.de/article/10463996)), bis Ende September
 14.977 ([evangelisch.de/epd](https://www.evangelisch.de/inhalte/260134/17-10-2026/zeitung-weiterhin-deutlich-mehr-kriegsdienstverweigerungen)).
 Die Bundeswehr zählt den Eingang bei sich und kommt auf andere Werte (2024: 2.998, 2025: 7.691,
-[Drucksache 21/6251](https://dserver.bundestag.de/btd/21/062/2106251.pdf)). Geprüft wird nicht das Gewissen selbst,
+[Drucksache 21/6251](https://dserver.bundestag.de/btd/21/062/2106251.pdf); 2026 bis Ende September 12.984,
+[Drucksache 21/8937](https://dserver.bundestag.de/btd/21/089/2108937.pdf)). Geprüft wird nicht das Gewissen selbst,
 sondern ob die Begründung ein *„stimmiges Gesamtbild“* ergibt; Musterschreiben und KI-Texte weist das Bundesamt
 zurück ([BAFzA](https://www.bafza.de/rat-und-hilfe/kriegsdienstverweigerung-kdv)). Die inhaltliche Hürde ist niedrig:
 2025 wurden drei Anträge aus inhaltlichen Gründen abgelehnt, 816 als unzulässig, 2.075 anerkannt. Wie es sich
@@ -369,9 +379,11 @@ Auf der Website steht die Aufrüstung nicht als eigene Forderung, im Positionspa
 Ungerechtigkeit (*„Milliarden in Aufrüstung“*), und im Gespräch mit dem Freitag fordert eine Sprecherin
 *„einen Stopp der Aufrüstung“*. Gemeint ist vor allem der Vergleich: hier die Milliarden, dort die Kürzungen.
 
-**Wie es steht.** Für Verteidigung sind 2027 rund 139,6 Milliarden Euro vorgesehen, Einzelplan und
+**Wie es steht.** Für Verteidigung waren 2027 im Entwurf rund 139,6 Milliarden Euro vorgesehen, Einzelplan und
 Sondervermögen zusammen, der höchste Stand seit dem Ende des Kalten Krieges; 2026 waren es 108,2 Milliarden
-([Bundestag](https://www.bundestag.de/dokumente/textarchiv/2026/kw37-de-a-1194766)). Seit der
+([Bundestag](https://www.bundestag.de/dokumente/textarchiv/2026/kw37-de-a-1194766)). Beschlossen hat der Bundestag am
+27.11. 139,4 Milliarden: 109,7 im Einzelplan, 29,6 aus dem Sondervermögen, das der Haushaltsausschuss um 305 Millionen
+kürzte ([Bundestag](https://www.bundestag.de/dokumente/textarchiv/2026/kw48-de-verteidigung-1232490)). Seit der
 Grundgesetzänderung vom März 2025 sind Verteidigungsausgaben über 1 Prozent der Wirtschaftsleistung von der
 Schuldenbremse ausgenommen. Die NATO-Staaten haben sich 2025 auf 3,5 Prozent für Kernverteidigung und bis zu
 1,5 Prozent für verteidigungsnahe Ausgaben bis 2035 verpflichtet
@@ -464,7 +476,7 @@ und hält das Klimaschutzprogramm 2026 für ungeeignet
 | **CO₂-Preis** 2027 eingefroren (55–65 €/t), weil der EU-Emissionshandel für Gebäude und Verkehr auf 2028 verschoben ist | beschlossen | [Bundestag](https://www.bundestag.de/dokumente/textarchiv/2026/kw42-de-brennstoffemissionshandelsgesetz-1223608) |
 | **Klimageld** | abgelehnt (März 2026) | [Bundestag](https://www.bundestag.de/dokumente/textarchiv/2026/kw12-de-klimageld-1151818) |
 | **Klima- und Transformationsfonds** 2027: 38,9 Mrd. €, ein großer Teil für Strompreishilfen der Industrie | Entwurf | [hib 646/2026](https://www.bundestag.de/presse/hib/kurzmeldungen-1205230) |
-| **Verbrenner-Aus** der EU wird gelockert (minus 90 bis 95 % statt 100 % bis 2035) | im Parlament auf dem Weg, Entscheidung voraussichtlich im Dezember | [autohaus.de](https://www.autohaus.de/nachrichten/autohersteller/verbrenner-aus-erste-abstimmungen-im-parlament-3924941) |
+| **Verbrenner-Aus** der EU wird gelockert (minus 90 bis 95 % statt 100 % bis 2035) | Der Umweltausschuss des EU-Parlaments stimmte Anfang November für minus 87,5 %, mit Gutschriften für kohlenstoffarmen Stahl aus der EU bis minus 95 % (48 zu 30 Stimmen). Im Dezember stimmt das Plenum über das Verhandlungsmandat ab, danach verhandeln Parlament und Mitgliedstaaten | [autohaus.de](https://www.autohaus.de/nachrichten/autohersteller/verbrenner-aus-erste-abstimmungen-im-parlament-3924941), [EU-Parlament](https://www.europarl.europa.eu/news/en/press-room/20261103IPR48613/co2-emissions-adjusted-targets-more-incentives-for-clean-vehicles) |
 
 **Die Einwände.** Hier reibt sich die Forderung an einer anderen. Energie ist ohnehin 12 Prozent teurer als vor
 einem Jahr, und ein steigender CO₂-Preis träfe ohne Ausgleich gerade die jungen und ärmeren Haushalte, die
@@ -509,7 +521,18 @@ leise gewirkt, über mehr Stimmen für die Grünen dort, wo die Bewegung stark w
 
 **Was die Politik getan hat.** Die Bildungsministerin hat vor den Demos zum Dialog eingeladen und danach gesagt,
 sie wolle *„ins Gespräch kommen“*. Die Bundesregierung lässt ausrichten: *„Sie werden von der Politik gehört.“*
-Ein Format, ein Termin, ein Gremium dafür ist bis heute nicht bekannt.
+Ein Format, ein Termin, ein Gremium dafür war am 2. November nicht bekannt.
+
+*Nachgemessen am 03.12.2026:* Am 3. Dezember eröffnete Prien in Bonn den ersten Nationalen Kinder- und Jugendgipfel,
+mit rund 500 Teilnehmenden zwischen 6 und 27 Jahren. *„Nicht zuletzt die Proteste der vergangenen Wochen haben genau
+gezeigt, wie wichtig ein Dialog auf Augenhöhe ist“*, sagte sie; die Ergebnisse würden dokumentiert, und der Gipfel sei
+*„ausdrücklich nicht als einmalige Veranstaltung angelegt“* ([BMBFSFJ](https://www.bmbfsfj.bund.de/bmbfsfj/aktuelles/pressemitteilungen/bundesjugendministerin-karin-prien-eroeffnet-nationalen-kinder-und-jugendgipfel-301546)).
+Im Programm steht auch ein Gespräch des Verteidigungsministeriums über den neuen Wehrdienst. Mitentscheiden ist nicht
+vorgesehen: Die Jugendlichen beraten *„im Sinne einer konsultativen Kinder- und Jugendbeteiligung“*
+([Jugendstrategie](https://jugendstrategie.de/kinder-jugendgipfel/)). „Gen Z regelt“ und die Bundesschüler\*innenkonferenz
+werden weder im Programm noch in der Pressemitteilung genannt. Nach Arnsteins Leiter wäre das die Stufe der Anhörung.
+Wie es mit den Protesten weitergeht, verfolgt die
+[[Spuren/Gen-Z-regelt-und-was-danach-geregelt-wird|Spur]].
 
 Die Bundesschüler\*innenkonferenz, die sich vom Aufruf der Initiative ferngehalten hatte, ruft für den 20. November
 selbst zu einem Bildungsprotest in Berlin auf, mit zehn Forderungen und gemeinsam mit Fridays for Future Berlin, dem
@@ -542,20 +565,20 @@ Wie sie wirkt, ist kaum untersucht.
 
 ## Auf einen Blick
 
-*Stand 02.11.2026. Wird fortgeschrieben, wenn sich etwas bewegt.*
+*Stand 02.11.2026, nachgemessen am 03.12.2026 (Haushalt 2027 am 27.11. im Bundestag beschlossen, Bundesrat am 18.12.). Wird fortgeschrieben, wenn sich etwas bewegt.*
 
 | Forderung | Geliefert | Gekürzt, gestrichen, abgelehnt | Offen |
 |---|---|---|---|
-| Schulen | Startchancen, Digitalpakt 2.0 | Hessen: Sozialindex-Stellen | Bildungsgipfel, Geld aus dem Sondervermögen |
-| Psychotherapie | Kinder und Jugendliche ohne Budgetgrenze | Mental Health Coaches, Honorare | Bedarfsplanung, Weiterbildung, Strategie |
+| Schulen | Startchancen, Digitalpakt 2.0 (im Haushalt 2027) | Hessen: Sozialindex-Stellen (100 von 300 zurück, laut Opposition) | Bildungsgipfel, Geld aus dem Sondervermögen |
+| Psychotherapie | Kinder und Jugendliche ohne Budgetgrenze | Mental Health Coaches, Honorare | Bedarfsplanung (Referentenentwurf 03.11.), Weiterbildung, Strategie |
 | Suchthilfe | Bundesmittel für Prävention stabil | kommunale Beratungsstellen | feste Finanzierung |
-| Bezahlbares Leben | Mietpreisbremse, Junges Wohnen, Mindestlohn | Wohngeld (geplant) | BAföG (später als versprochen), Stromsteuer für Haushalte |
-| Lasten gerecht | Elterngeld bleibt, Freiwilligendienste bleiben | Kindersofortzuschlag (geplant), Demokratie leben! | Rentenreform, Erbschaftsteuer (BVerfG) |
-| Keine Wehrpflicht | Dienst bleibt freiwillig | Fragebogen und Musterung Pflicht | Bedarfswehrpflicht, falls Ziele verfehlt |
-| Stopp der Aufrüstung | — | Verteidigungsetat steigt auf Höchststand | — |
-| Grundrechte | — | — | IP-Speicherung, Gesichtsabgleich, Analyseplattformen, Chatkontrolle (Dauerregel), Altersgrenze für soziale Medien |
-| Klimaschutz | Klimaschutzprogramm (als ungenügend bewertet) | Klimageld abgelehnt, Heizungsgesetz zurückgebaut, CO₂-Preis eingefroren | Verbrenner-Aus, Nachsteuern nach dem Klimaschutzgesetz |
-| Mitbestimmen | Dialogangebot | — | jedes Format |
+| Bezahlbares Leben | Mietpreisbremse, Junges Wohnen, Mindestlohn, Stromsteuer für Haushalte 2027 | Wohngeld eingefroren (Kürzung weitgehend zurückgenommen) | BAföG (später als versprochen), Wohngeldgesetz (11.12.) |
+| Lasten gerecht | Kindersofortzuschlag bleibt, Elterngeld 14 Monate, Freiwilligendienste aufgestockt | Demokratie leben!, Rentenzuschuss 2027 gemindert | Rentenreform, Erbschaftsteuer (BVerfG), Elterngeld-Reform (Entwurf) |
+| Keine Wehrpflicht | Dienst bleibt freiwillig | Fragebogen und Musterung Pflicht | Bedarfswehrpflicht, falls Ziele verfehlt (Ziel 2026 im Oktober übertroffen) |
+| Stopp der Aufrüstung | — | Verteidigungsetat auf Höchststand (139,4 Mrd. €, beschlossen) | — |
+| Grundrechte | — | — | IP-Speicherung, Gesichtsabgleich, Analyseplattformen, Chatkontrolle (Dauerregel), Altersgrenze für soziale Medien (alle ohne Beschluss seit 02.11.) |
+| Klimaschutz | Klimaschutzprogramm (als ungenügend bewertet) | Klimageld abgelehnt, Heizungsgesetz zurückgebaut, CO₂-Preis eingefroren | Verbrenner-Aus (Ausschuss: minus 87,5 %, Plenum im Dezember), Nachsteuern nach dem Klimaschutzgesetz |
+| Mitbestimmen | Dialogangebot, Kinder- und Jugendgipfel (beratend, 03.–05.12.) | — | Mitentscheiden, Beteiligung der Protestinitiativen |
 
 ---
 
@@ -563,6 +586,7 @@ Wie sie wirkt, ist kaum untersucht.
 
 | Datum | Note | vertieft |
 |---|---|---|
+| 03.12.2026 | Nachmessen im Turnus (30 Tage), kein Note-Anlass | alle Forderungen nach dem Haushaltsbeschluss: Stromsteuer für Haushalte, Kindersofortzuschlag bleibt, Wohngeld eingefroren statt gekürzt, Elterngeld-Entwurf, Freiwilligendienste, Verteidigung 139,4 Mrd., Wehrdienst-Zahlen, Bedarfsplanung im Referentenentwurf, Verbrenner im Ausschuss, Kinder- und Jugendgipfel; ohne Bewegung: Grundrechte, Bildungsgipfel, Erbschaftsteuer, BAföG |
 | 25.11.2026 | [[Zeitgeist/auslandsjournal — Trumps Buddies#Nachbesprechung\|auslandsjournal — Trumps Buddies]] | Nein zur Wehrpflicht → Wer würde Europa verteidigen? ZMSBw 2026 (50 % der Männer, 16 % der Frauen zwischen 20 und 40), Forsa 2025, Gallup International 2023, Berlin Pulse 2026/27 (Militärhilfe bei 18–29 von 68 auf 49 %), Inglehart u. a. 2015, McNerney u. a. 2018 (RAND), Art. 115a GG · Röller und Eigendorf als Eltern |
 | 20.11.2026 | [[Aladin El-Mafaalani — Kinder als diskriminierte Minderheit (taz lab 2025)#Nachbesprechung\|Aladin El-Mafaalani — Kinder als diskriminierte Minderheit]] | Lasten gerecht verteilen → Sparen alternde Gesellschaften an den Kindern? (Vlandas u. a. 2021, Busemeyer u. a. 2009, Grob & Wolter 2007, Cattaneo & Wolter 2009, Harris u. a. 2001, Grant u. a. 2025), Ausgaben je Schüler 2010–2024 · El-Mafaalani als Stimme |
 | 11.11.2026 | [[Zeitgeist/Martin Oetting — Die Gen-Z kaempft fuer uns alle#Nachbesprechung\|Martin Oetting — Die Gen-Z kämpft für uns alle]] | Lasten gerecht verteilen → Steuerstolz: was von Sonntag und Ahlers 2017 sagten, Schrömgens, taxmenow, Davos-Brief; Reiche als Minderheit (Page u. a. 2013), Steuermoral und Vertrauen (Horodnic 2018), Ausweichen bei Vermögensteuern (Brülhart u. a. 2022, Scheuer & Slemrod 2021), Norwegen (Bjørneby u. a. 2022) · erste Stimmenliste |
