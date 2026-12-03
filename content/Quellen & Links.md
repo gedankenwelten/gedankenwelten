@@ -6516,17 +6516,6 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Viten** | [[DenkerVita/Epiphanie Mukashyaka]] · [[DenkerVita/Hope Azeda]] |
 | **Transkript** | `Gedankenwelten/Transkripte/GEO360_Ruanda_Frauen_Transkript.txt` |
 
-## Xiang Biao — Das Nahe ist verschwunden (03.12.2026)
-
-| | |
-|---|---|
-| **Gespräch** | [Biao Xiang on Lonely Deaths, Involution and the Disappearance of the Nearby](https://www.youtube.com/watch?v=dmUj0hDk4NM) — Berlin Review (*Airlift*), mit Lauren Oyler, 10.06.2026, 75 Min., englisch |
-| **Gespräch** | [严飞对话项飙：重构丢失的附近](https://www.youtube.com/watch?v=q3FyT9BHYzQ) — mit Yan Fei zu dessen Buch *悬浮*, Reupload (Kanal 远方的星光, 20.02.2025), 113 Min., chinesisch |
-| **Essay** | [Dying Alone](https://blnreview.de/en/ausgaben/2026-05/dying-alone-lonely-deaths-germany-japan) — Toyota, Karamali, Meyer, Xiang, Berlin Review, Mai 2026 |
-| **Notiz** | [[Denker/Xiang Biao — Das Nahe ist verschwunden]] |
-| **Vita** | [[DenkerVita/Xiang Biao]] (neu) |
-| **Transkript** | `Gedankenwelten/Transkripte/XiangBiao_BerlinReview_Transkript.txt` · `Gedankenwelten/Transkripte/XiangBiao_YanFei_Transkript.txt` (beide eigene Whisper-Abschrift; Sprecher Berlin per Stimmlage geprüft) |
-
 ## Return Hub Ruanda — Spur (03.12.2026)
 
 | | |

@@ -1637,6 +1637,3 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Hope Azeda
 **Status:** ✓ Vollanalyse → [[DenkerVita/Hope Azeda]]
-
-## Xiang Biao
-**Status:** ✓ Vollanalyse → [[DenkerVita/Xiang Biao]]
