@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*409 Notes — automatisch generiert · nach Thema sortiert*
+*410 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -242,6 +242,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Volker Quaschning — Sprit-Abzocke und Ölabhängigkeit|Volker Quaschning — Sprit-Abzocke und Ölabhängigkeit]] — Nur sechs Prozent unseres Öls kommen aus Nahost, und doch explodieren die Preise. Volker Quaschning prüft die schnellen Rezepte gegen teuren Sprit und nennt die Abhängigkeit das Problem.
 - [[Zeitgeist/WDR Europaforum — Out of order Voelkerrecht|WDR Europaforum — Out of order? Wenn das Völkerrecht den Bach runtergeht]] — Drei Stimmen über die angebliche neue Weltunordnung: Für wen die Welt nie in Ordnung war, warum das Völkerrecht trotzdem täglich lebt — und wieso das Schweigen der Bundesregierung gefährlicher ist als jeder Rechtsbruch.
 - [[Zeitgeist/Moellers und Poschardt — Welche Freiheit wollen wir|Welche Freiheit wollen wir? — Möllers trifft Poschardt]] — Wer hat den Freiheitsbegriff gekapert? Ulf Poschardt sieht ein Milieu, das in die Staatsnähe floh; Christoph Möllers hält dagegen, dass der Staat selbst aus Freiheit entsteht.
+- [[Zeitgeist/Weltspiegel — Wahl in Spanien|Weltspiegel — Wahl in Spanien: Wachstum ohne Wohnung]] — Spanien wuchs, die Mieten wuchsen schneller. Ein Film vor der Wahl über Raketen, Wohnwagen und eine geräumte Rentnerin, und die Frage, ob man eine Bilanz wählt oder ein Lager.
 - [[Zeitgeist/Wendy Brown - Wie Neoliberalismus die Demokratie bedroht|Wendy Brown — Wie Neoliberalismus die Demokratie bedroht]] — Wendy Brown über eine Revolution auf leisen Sohlen: Wer die Demokratie zum Markt macht, verliert ihre Gleichheit und das Volk, das sich selbst regiert.
 - [[Zeitgeist/Leonie Heims und Tim Stark — Who the fck is Agartha|Who the f#ck is Agartha? — Vom Vril-Roman zur rechtsextremen Meme-Welt]] — Ein Verschwörungsmythos reist 150 Jahre — vom viktorianischen Roman über Himmlers Pseudoforschung bis in den TikTok-Feed, wo der Witz die Tarnung der Ideologie ist.
 - [[Zeitgeist/taz Bundestalk — Wie viel Macht bleibt Trump nach den Midterms|Wie viel Macht bleibt Trump nach den Midterms?]] — Abgewählt ist nicht entmachtet: Am Tag nach dem demokratischen Erdrutsch fragt die taz-Runde, was ein Präsident noch kann, dem die Lust fehlt, aber nicht der Apparat.
