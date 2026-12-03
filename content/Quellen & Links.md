@@ -3686,6 +3686,9 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Notiz** | [[Denker/Rainer Mausfeld — Warum schweigen die Lämmer]] |
 | **Transkript 1** | `Gedankenwelten/Transkripte/Mausfeld_Warum_schweigen_die_Laemmer_Transkript.txt` |
 | **Transkript 2** | `Gedankenwelten/Transkripte/Mausfeld_Demokratie_Menschenbild_Transkript.txt` |
+| **Vortrag 3** | [Angst und Macht / Macht MUSS eingehegt werden — Ev. Akademie Frankfurt 2020 (Westend, mit Folien)](https://www.youtube.com/watch?v=_ByKMZ1NAe0) |
+| **Notiz 2** | [[Geistesblitz/Rainer Mausfeld — Was unterscheidet den menschlichen Geist]] |
+| **Transkript 3** | `Gedankenwelten/Transkripte/Mausfeld_AngstMacht_Transkript.txt` |
 
 ---
 
@@ -6503,3 +6506,23 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Notiz** | [[Zeitgeist/Jung und Naiv — Bombardierte Krankenhaeuser in Gaza]] |
 | **Viten** | [[DenkerVita/Catherine Royle]] · [[DenkerVita/Tankred Stoebe]] · [[DenkerVita/Nick Maynard]] (alle neu) |
 | **Transkript** | `Gedankenwelten/Transkripte/Oxford_Gaza_Kliniken_Transkript.txt` (Sprecher per Standbild und Stimmabdruck: `Oxford_Gaza_Kliniken_Sprecher.txt`) |
+
+## GEO 360° — Ruanda, Land der Frauen (Dirk Laabs, 2009)
+
+| | |
+|---|---|
+| **Video** | [Ruanda – Land der Frauen (360° – GEO Reportage)](https://www.youtube.com/watch?v=cgNXNRjbB8E) |
+| **Notiz** | [[Kultur/Ruanda — Land der Frauen]] |
+| **Viten** | [[DenkerVita/Epiphanie Mukashyaka]] · [[DenkerVita/Hope Azeda]] |
+| **Transkript** | `Gedankenwelten/Transkripte/GEO360_Ruanda_Frauen_Transkript.txt` |
+
+## Xiang Biao — Das Nahe ist verschwunden (03.12.2026)
+
+| | |
+|---|---|
+| **Gespräch** | [Biao Xiang on Lonely Deaths, Involution and the Disappearance of the Nearby](https://www.youtube.com/watch?v=dmUj0hDk4NM) — Berlin Review (*Airlift*), mit Lauren Oyler, 10.06.2026, 75 Min., englisch |
+| **Gespräch** | [严飞对话项飙：重构丢失的附近](https://www.youtube.com/watch?v=q3FyT9BHYzQ) — mit Yan Fei zu dessen Buch *悬浮*, Reupload (Kanal 远方的星光, 20.02.2025), 113 Min., chinesisch |
+| **Essay** | [Dying Alone](https://blnreview.de/en/ausgaben/2026-05/dying-alone-lonely-deaths-germany-japan) — Toyota, Karamali, Meyer, Xiang, Berlin Review, Mai 2026 |
+| **Notiz** | [[Denker/Xiang Biao — Das Nahe ist verschwunden]] |
+| **Vita** | [[DenkerVita/Xiang Biao]] (neu) |
+| **Transkript** | `Gedankenwelten/Transkripte/XiangBiao_BerlinReview_Transkript.txt` · `Gedankenwelten/Transkripte/XiangBiao_YanFei_Transkript.txt` (beide eigene Whisper-Abschrift; Sprecher Berlin per Stimmlage geprüft) |

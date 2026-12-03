@@ -337,6 +337,10 @@ Serbiens Studentenaufstand ist gebaut wie die Bewegungen, aus denen eher Demokra
 
 Eine Anwältin, deren Forderungen gegen Gewalt an Frauen seit Jahren unbeantwortet bleiben, setzt auf Störung und stellt damit Richters bedächtigen Weg auf die Probe.
 
+### → [[Kultur/Ruanda — Land der Frauen#Was seither geschah|Ruanda — Land der Frauen]]
+
+Ein Fall quer zu Richters Weg: In Ruanda kamen Erbrecht und Parlamentssitze für Frauen nicht über Petitionen. Sie kamen nach einem Völkermord, aus der Lücke, die tote, inhaftierte und geflohene Männer ließen, und per Verfassung von oben. Die Rebellenarmee, die den Völkermord beendete, regiert seither mit 99 Prozent. Dort treffen sich Bloms Trümmer und der Befund der Nachbesprechung zur bewaffneten Machtübernahme, so unsere Einordnung.
+
 ---
 
 ## Weiterdenken

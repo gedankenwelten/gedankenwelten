@@ -181,3 +181,7 @@ Ein Wert, der aus der Beziehung kommt, gegen einen, den nur der Markt vergibt. D
 ### → [[Ralf K. Wuestenberg — Versoehnung und Amnestie#Eine Kommission, die kein Gericht war|Ralf K. Wüstenberg — Wahrheit gegen Straffreiheit]]
 
 Wo Tutu das Wort einsetzte, erzählt Wüstenberg aus eigener Anschauung: Anhörungen, in denen sich der Saal erhob, wenn die Opfer kamen, und Täter, die für ihre Straffreiheit öffentlich die Wahrheit sagen mussten. Im Nachwort der Übergangsverfassung, das die Amnestie anordnet, steht auch Ubuntu.
+
+### → [[Kultur/Ruanda — Land der Frauen#Zwischen den Zeilen|Ruanda — Land der Frauen]]
+
+Liest man Ruanda mit diesem Gedanken, so unsere Einordnung, klingt „alle sind nun Ruander“ nach Harmonie, während derselbe Staat Kritiker einsperrt. Die Gegenprobe steht in derselben Note: Eine Frauenkooperative in Bugesera stimmt über ihren Beitrag ab und lässt einen Vorschlag durchfallen, damit keine Frau geht.

@@ -262,6 +262,10 @@ Hampe zeigt den Sozialdarwinismus ebenfalls als schlechte Biologie und hält ihm
 
 Michel trägt die Diagnose vom Ausnahmezustand ins 10. Jahrhundert. Mit dem Archäologen Harald Meller erzählt er die Ottonen als Welt der Warlords, in der neunzig bis fünfundneunzig Prozent unfrei lebten und das Christentum vor allem den einen Herrscher legitimierte, und schließt mit demselben Gedanken wie hier: Die Welt, die uns normal erscheint, sei alles andere als normal.
 
+### → [[Geistesblitz/Rainer Mausfeld — Was unterscheidet den menschlichen Geist#Aggression ohne Bremse?|Rainer Mausfeld — Was unterscheidet den menschlichen Geist?]]
+
+Derselbe Rahmen, ein Mensch, geformt für kleine Gruppen, und das entgegengesetzte Bild: Bei Mausfeld ist er aggressiv ohne innere Bremse, hier kooperativ und gleichheitsliebend. Die Forschung, die die Mausfeld-Note dagegenhält (archäologisch junger Krieg, Boehm, Wrangham), steht weitgehend auf der Seite der ersten Natur.
+
 ---
 
 ## Weiterdenken

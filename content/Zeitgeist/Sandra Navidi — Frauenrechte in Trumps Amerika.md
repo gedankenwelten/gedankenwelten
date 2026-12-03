@@ -423,6 +423,10 @@ Die taz-Runde am Tag nach den Midterms ist der nüchterne Nachtrag zu Navidis Sa
 
 Eine Berliner Anwältin erlebt den Backlash im Gerichtssaal; ihre Mandantinnen kommen aus Flüchtlingsunterkünften wie aus der Stadtvilla.
 
+### → [[Kultur/Ruanda — Land der Frauen#Was seither geschah|Ruanda — Land der Frauen]]
+
+Das Gegenstück aus Ruanda: Witwen bekamen dort 1999 das Erbrecht, seit 2008 sitzen mehr Frauen als Männer im Parlament, seit 2024 sind es 63,8 Prozent. Nur geschah dieser Aufbau in einem Staat, dessen Präsident mit 99 Prozent gewählt wird und in dem mehrere Oppositionelle nicht antreten durften. Rückbau in einer Demokratie, Aufbau in einer Autokratie, so unsere Gegenüberstellung.
+
 ---
 
 ## Weiterdenken

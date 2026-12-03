@@ -6,7 +6,7 @@
   {
    "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
    "leser": 81,
-   "aufrufe": 94
+   "aufrufe": 95
   },
   {
    "pfad": "/DenkerVita/Mark-Reicher",
@@ -20,8 +20,8 @@
   },
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
-   "leser": 53,
-   "aufrufe": 57
+   "leser": 54,
+   "aufrufe": 58
   },
   {
    "pfad": "/DenkerVita/Manuel-Koschi-Politik",
@@ -199,6 +199,11 @@
    "aufrufe": 6
   },
   {
+   "pfad": "/Zeitgeist/Patrick-Legun-Die-Ziegelsklaven-von-Lahore",
+   "leser": 5,
+   "aufrufe": 6
+  },
+  {
    "pfad": "/Denker/Edgar-Morin-Das-komplexe-Denken",
    "leser": 5,
    "aufrufe": 5
@@ -284,11 +289,6 @@
    "aufrufe": 5
   },
   {
-   "pfad": "/Zeitgeist/Patrick-Legun-Die-Ziegelsklaven-von-Lahore",
-   "leser": 4,
-   "aufrufe": 5
-  },
-  {
    "pfad": "/Denker/Silvia-Rivera-Cusicanqui-Dekolonisierung-und-lo-Chixi",
    "leser": 4,
    "aufrufe": 4
@@ -310,8 +310,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 53,
-     "aufrufe": 57
+     "leser": 54,
+     "aufrufe": 58
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -330,7 +330,7 @@
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 18,
+     "leser": 17,
      "aufrufe": 18
     },
     {
@@ -616,7 +616,7 @@
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
      "leser": 81,
-     "aufrufe": 94
+     "aufrufe": 95
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -630,8 +630,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 53,
-     "aufrufe": 57
+     "leser": 54,
+     "aufrufe": 58
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
@@ -809,6 +809,11 @@
      "aufrufe": 6
     },
     {
+     "pfad": "/Zeitgeist/Patrick-Legun-Die-Ziegelsklaven-von-Lahore",
+     "leser": 5,
+     "aufrufe": 6
+    },
+    {
      "pfad": "/Denker/Edgar-Morin-Das-komplexe-Denken",
      "leser": 5,
      "aufrufe": 5
@@ -894,11 +899,6 @@
      "aufrufe": 5
     },
     {
-     "pfad": "/Zeitgeist/Patrick-Legun-Die-Ziegelsklaven-von-Lahore",
-     "leser": 4,
-     "aufrufe": 5
-    },
-    {
      "pfad": "/Denker/Silvia-Rivera-Cusicanqui-Dekolonisierung-und-lo-Chixi",
      "leser": 4,
      "aufrufe": 4
@@ -921,7 +921,7 @@
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
      "leser": 1049,
-     "aufrufe": 1260
+     "aufrufe": 1261
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -960,8 +960,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 53,
-     "aufrufe": 57
+     "leser": 54,
+     "aufrufe": 58
     },
     {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
@@ -1226,7 +1226,7 @@
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
      "leser": 1049,
-     "aufrufe": 1260
+     "aufrufe": 1261
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1265,8 +1265,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 53,
-     "aufrufe": 57
+     "leser": 54,
+     "aufrufe": 58
     },
     {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
@@ -1540,8 +1540,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 45,
-     "aufrufe": 45
+     "leser": 46,
+     "aufrufe": 46
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",

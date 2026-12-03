@@ -474,6 +474,10 @@ Mit Dewey sagt Hampe, eine Gesellschaft erneuere sich nur über Schulen und Hoch
 
 Fünf Tage zuvor bei Scobel: der Loopingeffekt des psychologischen Vokabulars, KI als Spiegel unserer Selbstbeschreibung und die Freiheit als Macht, das Gewollte zu verwirklichen, ausführlicher als hier.
 
+### → [[Geistesblitz/Rainer Mausfeld — Was unterscheidet den menschlichen Geist#Die Schutzbalken sind älter als die Demokratie|Rainer Mausfeld — Was unterscheidet den menschlichen Geist?]]
+
+Die Doppelnatur aus Kampf und Kooperation, auf die Macht gewendet: Die Fähigkeit, sich zusammenzutun und zu planen, hält bei Boehms Wildbeutern die Starken klein und macht nach Wrangham zugleich die geplante Gewalt möglich. Die Note fragt wie Hampe, ob eine politische Forderung die Biologie überhaupt braucht.
+
 ---
 
 ## Weiterdenken

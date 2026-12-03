@@ -235,6 +235,10 @@ Viele AIDS-Tote der Achtziger und Neunziger wurden still beerdigt, ohne die Mens
 
 Was eine Regierung am Geschichtsbild ändern will, hat eine Vorgeschichte im Boden. Harald Meller, Landesarchäologe von Sachsen-Anhalt, und Kai Michel erzählen, wie Himmler in Quedlinburg seinen „ersten deutschen König“ ausgraben ließ und den Schädel einer Stiftsdame bekam. Den Anspruch, eine deutsche Linie bis zu den Ottonen zu ziehen, nennt Meller einen Missbrauch von Geschichte im Dienst „einer aktuellen Ideologie“. Zur Landespolitik sagt er im Gespräch nichts.
 
+### → [[Kultur/Ruanda — Land der Frauen#Zwischen den Zeilen|Ruanda — Land der Frauen]]
+
+Der Fall, in dem ein Staat am weitesten geht, so unsere Einordnung. Ruanda verbietet laut der Reportage die Worte Hutu und Tutsi, verordnet das hundert Tage lange Gedenken und erinnert mit einer Opferzahl, die unabhängige Schätzungen für die getöteten Tutsi etwa halbieren. Die Reportage von 2009 nimmt das als Versöhnung; die Note stellt daneben, was derselbe Staat mit seinen Kritikern tut.
+
 ---
 
 ## Weiterdenken

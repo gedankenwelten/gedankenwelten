@@ -432,6 +432,10 @@ Die Frage, wer die Handelnden bewacht, als Gesetzgebung: Der Bundestag hat für 
 
 Bringt Bürgerkonferenzen zur Biomedizin in diese Frage: In München wechselte eine Konferenz zur Xenotransplantation zu einem „Ja, aber“, in Dresden entschied der Gesetzgeber später anders als die Gelosten.
 
+### → [[Kultur/Ruanda — Land der Frauen#Fünfter Teil — Vergeben, weil man muss|Ruanda — Land der Frauen]]
+
+Die Rechnung, die dieses Panorama für Ruanda aufmacht, „Das Dorf gewinnt, was der Einzelne bezahlt“, zeigt sich hier an einem Haushalt in Bugesera. Eine Überlebende zahlt mit ihrem Hutu-Mann die Strafe für seinen Vater ab, der in Haft starb (nach dem Faktencheck dort eine Wiedergutmachung der Gacaca für Eigentum). Sie sagt dazu: Wir vergeben, weil wir müssen.
+
 ---
 
 ## Weiterdenken

@@ -99,7 +99,9 @@ Die ersten drei Fragen handeln davon, wer an den Tisch kommt. Diese fragt, ob si
 
 In den USA ist der Befund dünner. Bürgermeisterinnen, die knapp gewannen, führen keine anderen Haushalte ([Ferreira & Gyourko 2014](https://doi.org/10.1016/j.jpubeco.2014.01.006), Regressions-Diskontinuität), und im Kongress entscheidet die Partei mehr als das Geschlecht ([Swers 2023](https://doi.org/10.1515/for-2023-2016), Fallanalyse). Frauen wählen dort seit 1980 jedes Mal demokratischer als Männer, ein Viertel des Abstands erklärt aber schon die Zusammensetzung der Wählerschaft ([England u. a. 2023](https://doi.org/10.1073/pnas.2221910120), Einzelstudie). Ab 2027 sitzen mindestens 160 Frauen im Kongress, ein Rekord, der fast ganz aus Demokratinnen besteht ([CAWP](https://cawp.rutgers.edu/blog/results-women-congressional-and-statewide-executive-candidates-election-2026)).
 
-Was fehlt: eine Antwort für Parlamente, in denen schon ein Drittel Frauen sitzt. Die starken Befunde stammen aus Gemeinderäten und aus Ländern, in denen der Staat wenig liefert.
+Ein Land ist weit darüber hinaus: Ruanda hat seit 2008 mehr Frauen als Männer im Parlament, seit 2024 sind es 63,8 Prozent ([IPU](https://data.ipu.org/women-ranking/?date_month=10&date_year=2026)). Frauenthemen kommen dort leichter auf die Tagesordnung, die Gesetze selbst ändern sich wenig ([Devlin & Elgie 2008](https://doi.org/10.1093/pa/gsn007), Interviewstudie). Die größte Wirkung fand die Ethnologin Jennie Burnet abseits der Gesetze, im Respekt für Frauen in Familie und Gemeinde, mit mehr Streit in Ehen als Preis ([Burnet 2011](https://doi.org/10.1017/s1743923x11000250), Ethnografie). Und sie beschreibt ein Paradox: Je mehr Frauen beteiligt sind, desto weniger können sie bewegen, weil der Staat zugleich enger wird ([Burnet 2008](https://doi.org/10.1093/afraf/adn024), Ethnografie); Präsident Kagame gewann 2024 mit 99 Prozent.
+
+Was fehlt: eine Antwort für frei gewählte Parlamente, in denen schon ein Drittel Frauen sitzt. Die starken Befunde stammen aus Gemeinderäten und aus Ländern, in denen der Staat wenig liefert.
 
 **Die Stimmen**
 
@@ -107,6 +109,7 @@ Was fehlt: eine Antwort für Parlamente, in denen schon ein Drittel Frauen sitzt
 - **[[Malala Yousafzai — Ein optimistischer Blick auf die Zukunft der Maedchenbildung#Vorbilder und der Tisch, an dem entschieden wird|Malala Yousafzai]]:** Mädchen brauchen Vorbilder an dem Tisch, an dem über sie entschieden wird.
 - **[[Oschmann und Kowalczuk — Kraenkung oder Freiheitsschock#Eine Ost-Quote?|Juli Zeh]]:** Eine Quote allein ändert wenig, solange zu Hause jemand fehlt, der Familie und Haushalt übernimmt.
 - **[[Zeitgeist/Sandra Navidi — Frauenrechte in Trumps Amerika#Wählen Frauen anders?|Sandra Navidi]]:** Frauen seien eher sozial eingestellt und wählten eher Demokraten, und genau darum wolle die Rechte sie aus der Wahl drängen.
+- **[[Kultur/Ruanda — Land der Frauen#Zweiter Teil — Die Erdnüsse von Bugesera|Immaculée, Bugesera (Ruanda, 2009)]]:** Ihre Frauenkooperative entscheidet per Handzeichen, und die Präsidentin bremst den eigenen Eifer, damit keine Frau geht; verändert hat sich zuerst, wer im Dorf das Wort hat.
 - **[[Denker/Silvia Rivera Cusicanqui — Dekolonisierung und lo Chixi#Der Mehrwert kennt kein Lager|Silvia Rivera Cusicanqui]]:** Eine indigene Frau im Ministeramt kann auch ein symbolischer Mehrwert sein, den andere abschöpfen; ihr Beispiel ist die Kulturministerin, die die rechte Übergangspräsidentin Áñez 2019 ernannte.
 
 > [!question] Die Reibung
@@ -124,6 +127,7 @@ Was fehlt: eine Antwort für Parlamente, in denen schon ein Drittel Frauen sitzt
 | 11.11.2026 | [[Zeitgeist/Sandra Navidi — Frauenrechte in Trumps Amerika#Nachbesprechung\|Sandra Navidi — Frauenrechte in Trumps Amerika]] | Ändert sie, was entschieden wird? USA: Gender-Gap seit 1980 (Roper, Pew 2024), kein Wesenszug (Inglehart & Norris 2000), Zusammensetzung (England u. a. 2023), weiße Frauen (Junn & Masuoka 2020), Bürgermeisterinnen (Ferreira & Gyourko 2014), Partei vor Geschlecht (Swers 2023), Rekordkongress 2027 (CAWP) · Stimme Navidi |
 | 15.11.2026 | [[Denker/Silvia Rivera Cusicanqui — Dekolonisierung und lo Chixi#Der Mehrwert kennt kein Lager\|Silvia Rivera Cusicanqui — Dekolonisierung und lo Ch'ixi]] | Ändert sie, was entschieden wird? Bolivien: symbolischer Mehrwert quer durch die Lager (Áñez/Yujra 2019), Indigenität im Staatsspektakel ([Postero 2017](https://doi.org/10.1525/luminos.31)), Gegenrechnung Bartolinas ([Farthing & Grisaffi 2024](https://doi.org/10.1017/lar.2024.14)) |
 | 03.12.2026 | [[Zeitgeist/hr — Wir wollen mehr, Arbeit ohne Barrieren#Wirken Quoten?\|hr — Wir wollen mehr. Arbeit ohne Barrieren]] | Was ändert eine Quote unterhalb der Quote? Schwelle bei 40 (Hiesinger 2022), Ungarn (Krekó & Telegdy 2025), Anrechnung von Werkstattaufträgen (§ 223 SGB IX, Kaltenborn 2025) |
+| 03.12.2026 | [[Kultur/Ruanda — Land der Frauen#Was seither geschah\|Ruanda — Land der Frauen]] | Ändert sie, was entschieden wird? Ruanda: Frauenmehrheit seit 2008, 63,8 % (IPU 2026), Agenda statt Gesetze (Devlin & Elgie 2008), Respekt im Alltag (Burnet 2011), Paradox im autoritären Staat (Burnet 2008) · Stimme Immaculée |
 
 ---
 
