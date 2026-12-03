@@ -318,6 +318,9 @@ Die Mahnung zu Ledumi: In Laurence Devillers' Versuch ließen sich Schulkinder v
 
 Zweifach verbunden. Weigel-Jech erklärt deutsche Präzisionstechnik mit Menschen, „die auch mit Händen denken“, und mit Wissen, das an Familien und Orten haftet; SKI²LL-AI versucht genau dieses Wissen im Betrieb zu halten, wenn der Mensch geht. Und im Format: Im bezahlten SmarAct-Gespräch formulierte der Gast das große Aber selbst, hier stellt es die Jury, dreimal an der Stelle, an der es wehtut.
 
+### → [[Denker/Xiang Biao — Das Nahe ist verschwunden#Taub für den Schmerz: KI und Einsamkeit|Xiang Biao — Das Nahe ist verschwunden]]
+Was die Jury bei halloHelga fürchtet, hat der Anthropologe Xiang Biao in ein Bild gefasst: Einsamkeit sei ein Schmerz und damit ein Alarm, und eine KI, die das emotionale Bedürfnis sofort stillt, mache taub für ihn; gemessen hat er das nicht, aber es ist die Frage, die eine Studie zu Helga stellen müsste.
+
 ---
 
 ## Weiterdenken

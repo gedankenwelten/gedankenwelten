@@ -237,6 +237,9 @@ Ein Astrophysiker nennt den Glauben fast in Rosas Worten den Umgang „mit dem u
 
 Giulia Enders sieht von innen, was Rosa als Parametrisierung beschreibt: Menschen mitten in der Gesundheitsblase, die alles abmessen und sich nicht mehr fühlen. Ihr Schlaf als Machtübergabe und ihre Langsamkeit, die sie noch lernen will, sind Unverfügbarkeit im eigenen Körper.
 
+### → [[Denker/Xiang Biao — Das Nahe ist verschwunden#Der Kolibri: Leben im Schweben|Xiang Biao — Das Nahe ist verschwunden]]
+Rosas Rolltreppe nach unten hat bei Xiang Biao die Gestalt eines Kolibris, der rasend mit den Flügeln schlägt, um still in der Luft zu stehen, und sein Nachbar, den man nicht wegziehen kann, der lästig ist, aber existiert, ist ein Gegenüber mit Eigenleben, wie Rosa es für die Resonanz verlangt (so unsere Verbindung, Xiang nennt Rosa nicht).
+
 ---
 
 ### → [[Spuren/Loosh-und-Solar-Flash-was-aus-einer-datierten-Prophezeiung-wird|Loosh & Solar-Flash]]

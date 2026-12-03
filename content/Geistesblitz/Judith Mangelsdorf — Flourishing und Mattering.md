@@ -388,6 +388,9 @@ An Harrys Bude in Stuttgart wird Mattering zum Kreislauf: Wer erst Essen holt, f
 
 Ob eine Antwort einen Unterschied macht, unterscheidet zwei KI-Erfindungen für Alte und Kinder: halloHelga hält die Gespräche von der Familie fern, Ledumi meldet die Entscheidungen der Kinder an die Eltern zurück.
 
+### → [[Denker/Xiang Biao — Das Nahe ist verschwunden#Drei Wurzeln der Einsamkeit|Xiang Biao — Das Nahe ist verschwunden]]
+Mattering von der anderen Seite: Der Anthropologe Xiang Biao beschreibt Arbeiter, die der Welt nicht mehr sagen können, was sie sind, bis zum Gefühl „the world does not need me“, und eine Jugend, die in ein Tal ruft, das nicht einmal ein Echo gibt; Mangelsdorf misst das Gefühl im Einzelnen, Xiang liest es als Spur einer Verschiebung in Arbeit, Menschenbild und Geräten.
+
 ---
 
 ## Weiterdenken

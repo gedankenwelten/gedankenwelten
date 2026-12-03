@@ -418,6 +418,9 @@ Der Ilias-Essay, Passage für Passage kommentiert von der Gewaltforscherin Hanna
 
 Eine mögliche Antwort auf die Frage, was die Berufe schulden, deren Kern das Zuhören ist: Der Arzt Hans Jäger bot den ersten AIDS-Kranken Münchens zuerst Verständnis und eine Untersuchung ohne Angst, als es kein Medikament gab. Es ist dieselbe Geste wie Dianas Händedruck von 1987, an den die Publikumsrunde erinnert.
 
+### → [[Denker/Xiang Biao — Das Nahe ist verschwunden#Freiheit braucht ein Nahes|Xiang Biao — Das Nahe ist verschwunden]]
+Weils Einwurzelung in kleinen, vielstimmigen Gruppen hat bei dem Anthropologen Xiang Biao eine nüchterne Entsprechung: Wer den Kontakt zu einem konkreten Kollektiv verliert, das er mitgestalten kann, wird nach ihm nicht freier, sondern von Kräften gelenkt, auf die er keinen Einfluss hat; Weil nennt er nicht, die Verbindung ist unsere.
+
 ---
 
 ## Weiterdenken

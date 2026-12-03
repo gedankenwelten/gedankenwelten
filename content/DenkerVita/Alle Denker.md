@@ -971,6 +971,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Xi Jinping|Xi Jinping]]** — Generalsekretär der KP Chinas seit 2012; Kaderkind, Kulturrevolution, Liangjiahe; der Partei treu, die den Vater verstieß; Machtkonzentration ohne Amtszeitgrenze
 
+**[[DenkerVita/Xiang Biao|Xiang Biao]]** — Sozialanthropologe aus Wenzhou, Direktor am MPI für ethnologische Forschung in Halle; seine Begriffe für das Schweben, die Involution und das verschwundene Nahe sind unter jungen Chinesen Alltagswörter geworden
+
 ## Y
 
 **[[DenkerVita/Omar M. Yaghi|Omar M. Yaghi]]** — Chemiker, Nobelpreis 2025 für die metallorganischen Gerüstverbindungen (MOFs), Sohn palästinensischer Flüchtlinge aus Amman, seit 2026 in Peking; Grundlagenforschung als zweckfreie Neugier, Wasser aus Wüstenluft, „Selektionswissenschaft“ im Zeitalter der KI

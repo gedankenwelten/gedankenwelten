@@ -329,6 +329,9 @@ Hampe sieht in Gewalt und Desorientierung die Mischung, die Kooperation zerstör
 
 Arendts Vergleich als Werkzeug: Die Historikerin hält ihn für selbstverständlich, nennt das gemeinsame Morden an Polens Eliten „absolut vergleichbar“ und zieht die Grenze beim Holocaust.
 
+### → [[Denker/Xiang Biao — Das Nahe ist verschwunden#Niemanden zu sehen: Arendt am Fenster|Xiang Biao — Das Nahe ist verschwunden]]
+Der Anthropologe Xiang Biao liest Arendts Einsamkeit vom Aufzug her, in dem Nachbarn schweigend aufs Telefon schauen: Wer niemanden mehr vermisst, dem verdunstet mit der Welt auch das Selbst, und am Ende drohe der *common sense* verloren zu gehen, den Geulen hier vom bloßen Einverständnis unterscheidet.
+
 ---
 
 ## Weiterdenken
