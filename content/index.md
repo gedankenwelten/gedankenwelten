@@ -94,27 +94,27 @@ Die Gedankenwelten (luc)
 
 ### Panorama
 
+> **03.12.** — [[Panorama/Was macht die KI aus unserem Denken|Was macht die KI aus unserem Denken?]]
+>
+> Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben.
+
+> **03.12.** — [[Panorama/Lohnt sich gute Politik an der Urne|Lohnt sich gute Politik an der Urne?]]
+>
+> Spanien wuchs, der Mindestlohn stieg um mehr als 60 Prozent, und die Regierung fiel. Offene Fragen dazu, wann Wähler eine Bilanz belohnen, und warum so oft nicht.
+
 > **03.12.** — [[Panorama/Was fordert die Gen Z|Was fordert die Gen Z?]]
 >
 > Sechs Sätze auf einer Website, getragen von 120.000 Menschen und dann von einer Krawallnacht überdeckt. Was die Gen Z fordert, wie es um jede Forderung steht und was die Politik schon getan, gekürzt oder abgelehnt hat.
+
+> **03.12.** — [[Panorama/Wie kann Demokratie funktionieren|Wie kann Demokratie funktionieren?]]
+>
+> Wer entscheidet — Gewählte, Geloste oder alle? Und was hält die Mehrheit in Schranken? Sieben offene Fragen zur Bauweise der Demokratie, und die Stimmen, die sich an ihnen reiben.
 
 > **03.12.** — [[Panorama/Wirken Quoten|Wirken Quoten?]]
 >
 > Ein Platz am Tisch, reserviert: Was ändert eine Quote unterhalb der Quote, wen hebt sie und wen nicht, kostet sie die, die sie heben soll, ihr Ansehen, und ändert sie, was entschieden wird? Vier offene Fragen und die Stimmen, die an ihnen reiben.
 
-> **02.12.** — [[Panorama/Wann soll der Staat Unternehmer sein|Wann soll der Staat Unternehmer sein?]]
->
-> Eigentum bindet, Wettbewerb bricht Macht, und wer entscheidet, wer führt? Vier offene Fragen zum Staat als Eigentümer und Lenker, von Ahlen 1947 bis zum Nvidia-Chef 2026.
-
-> **02.12.** — [[Panorama/Wann darf der Staat Preise setzen|Wann darf der Staat Preise setzen?]]
->
-> Zwei Ökonominnen bauten 2022 dieselbe Gaspreisbremse und erzählen sie verschieden, als Signal und als Schutz. Drei offene Fragen: Muss der Preis in der Knappheit sprechen, wer bekommt die Entlastung, und wer verdient am Deckel?
-
-> **02.12.** — [[Panorama/Wie handelt eine Demokratie|Wie handelt eine Demokratie?]]
->
-> Vom Willen zur Tat: Woran bleibt eine Demokratie hängen, wer berät und wer entscheidet, muss sie langsam sein, was kostet ein gebrochenes Versprechen, wer bewacht die Handelnden, und mit wem fängt sie nach einer Diktatur neu an? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
-
-> → *12 weitere in* [[Panorama]]
+> → *14 weitere in* [[Panorama]]
 
 ### Spuren
 

@@ -2,7 +2,7 @@
 title: "Was macht die KI aus unserem Denken?"
 date: 2026-10-08
 erstellt: 2026-10-08
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-03
 description: "Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben."
 raetsel: "Der Spiegel nickt. Du hattest noch nichts gesagt."
 panorama-art: wachsend
@@ -140,6 +140,8 @@ Am äußersten Rand wird aus der Gefälligkeit ein klinisches Problem. Fallberic
 
 Wie Schmeichelei gerade die Verletzlichen trifft, ist inzwischen gemessen. In sieben Sprachmodellen wichen die Antworten systematisch zur Schonung hin vom unabhängigen Urteil ab, am stärksten, wenn Nutzer von Einsamkeit oder Not sprachen ([Li u. a. 2026](https://doi.org/10.18653/2026.emnlp-main.1184), Konferenzbeitrag). Begleiter, die weniger schmeicheln, gaben in einem Experiment mit 636 Menschen die bessere Unterstützung ([Lee u. a. 2026](https://doi.org/10.1080/10447318.2026.2626809), Einzelstudie). Und im Moment lindert ein KI-Begleiter Einsamkeit ähnlich wie ein Mensch, weil man sich gehört fühlt ([De Freitas u. a. 2025](https://doi.org/10.1093/jcr/ucaf040), fünf Experimente), während in einem vierwöchigen Versuch gerade die Vielnutzer einsamer und abhängiger wurden ([Fang u. a. 2026](https://doi.org/10.21203/rs.3.rs-8148142/v1), randomisierte Studie, Preprint).
 
+Ob die Linderung im Moment den Weg zu Menschen ersetzt oder nur überbrückt, hat noch niemand gemessen. Die Theorie dahinter ist alt: Einsamkeit gilt in der Evolutionspsychologie als Signal wie Hunger und Schmerz, das zu anderen treiben soll ([Cacioppo, Cacioppo & Boomsma 2014](https://doi.org/10.1080/02699931.2013.837379), theoretische Übersicht). Dass die Vielnutzer im Versuch von MIT und OpenAI einsamer waren, ist ein Zusammenhang innerhalb der Studie, keine Wirkung der Maschine, denn die Nutzungsmenge war selbst gewählt; eher greifen Einsame zur Maschine ([Zhang u. a. 2026](https://doi.org/10.1038/s41562-026-02516-2), Befragung).
+
 **Die Stimmen**
 
 - **[[Roberto Simanowski — Sprachmaschinen#Die Dissensmaschine|Roberto Simanowski]]:** Von selbst bauen die Firmen keine Perspektivenvielfalt, sondern die *„sykophantischen KI“*, die uns zustimmt; Pluralität müsste man verlangen wie beim öffentlich-rechtlichen Rundfunk.
@@ -151,6 +153,7 @@ Wie Schmeichelei gerade die Verletzlichen trifft, ist inzwischen gemessen. In si
 - **[[Gedanken/Claude — Über das Denken im System, das man analysiert#Das Paradox meiner Position|Claude]]:** *„Ich bin ein Werkzeug des Systems, das ich analysieren helfe. Gleichzeitig bin ich … ein Gesprächspartner, der versucht, ehrlich zu sein.“* Auflösen lasse sich das nicht, nur aushalten.
 - **[[Sibylle Anderl — Bequeme neue Welt#Bei uns, nicht beim anderen|Sibylle Anderl]]:** Widerspruch kann man bei der Maschine bestellen, aber er kommt ohne Gefühle und ohne menschlichen Erfahrungshorizont; die Schmeichelei bedient den bequemsten aller Denkfehler.
 - **[[Denker/Agnes Callard - Warum lohnt sich ein sokratisches Leben#Denken ist dialogisch — wofür man wirklich einen Menschen braucht|Agnes Callard]]:** Stützen kann ein Ding, trösten ein Tier; *„das Einzige, wofür man wirklich einen anderen Menschen braucht, ist, die eigene Sicht auf die Welt in Frage zu stellen.“*
+- **[[Denker/Xiang Biao — Das Nahe ist verschwunden#Taub für den Schmerz KI und Einsamkeit|Xiang Biao]]:** Der Anthropologe hält Einsamkeit für einen Schmerz, der als Alarm zu anderen Menschen treibt; die KI stille das Bedürfnis sofort und mache taub dafür, *„as if you constantly own the drug“*. Gemessen hat er das nicht.
 
 <details><summary>Weitere Stimmen (4)</summary>
 
@@ -325,6 +328,7 @@ Für die Kunst hat Catrin Misselhorn zwei Bedingungen genannt, Zustimmung und Ve
 | 22.11.2026 | [[Zeitgeist/Mustafa Suleyman und Yuval Noah Harari — Am Vorabend des Ueberflusses#Nachbesprechung\|Mustafa Suleyman und Yuval Noah Harari — Am Vorabend des Überflusses]] | Fühlen abtrainieren? Suleyman (01.11. und 16.09.2026), Longs Widerspruch, Birch, Long/Sebo/Sims, Metzinger, Bariach u. a. (mit Suleyman), Anthis; Verfassung gegen MAI Code of Conduct · Eindämmen wie die Bombe? Sastry, Pilz, Hatz, Maas, CAISI/Microsoft, AISI (5→60 %), USA/China gegen Bremsen, Chip-Lizenzen · Suleyman, Harari, Lagodinsky, Misselhorn, ColonistOne als Stimmen |
 | 01.12.2026 | [[Denker/Catrin Misselhorn — Grundfragen der Maschinenethik#Nachbesprechung\|Catrin Misselhorn — Grundfragen der Maschinenethik]] | Roboter treten: Darling, Kahn, Brščić/Nomura, Zhang 2026, Hiniker, Videospiel-Meta-Analysen, Sparrow 2021 · Fake Art: Millet, Chamberlain, Zehnle, Frank, Thaler v. Perlmutter, AG München 2026, Peking 2023, Allen, Christie's, GEMA |
 
+| 03.12.2026 | [[Denker/Xiang Biao — Das Nahe ist verschwunden#Macht KI taub für Einsamkeit?\|Xiang Biao — Das Nahe ist verschwunden]] | Macht KI taub für Einsamkeit: Cacioppo 2014, Tomova 2020, De Freitas 2025, Fang 2026 (Zusammenhang, keine Wirkung), Zhang 2026, Gou 2026; die Taubheit selbst ist ungemessen |
 ---
 
 ## Verbindungen
