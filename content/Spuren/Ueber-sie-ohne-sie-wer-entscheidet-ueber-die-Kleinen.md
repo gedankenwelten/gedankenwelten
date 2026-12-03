@@ -16,7 +16,7 @@ status: offen
 konfidenz: 45%
 review-takt: 21-tage
 eroeffnet: 2026-10-28
-aktualisiert: 2026-11-20
+aktualisiert: 2026-12-03
 description: "1938 hieß es in Prag „über uns ohne uns“. Diese Spur prüft an den Verhandlungen über die Ukraine, Venezuela und Taiwan, ob die Großen wieder den Rahmen ziehen, bevor die Betroffenen am Tisch sitzen."
 raetsel: "Alle Stühle waren besetzt. Das Land wartete im Flur und hörte durch die Tür."
 ---
@@ -64,6 +64,41 @@ Drei Prüffälle, Stichtag **30.09.2027**.
 Neue Fälle (Sudan, Armenien, Gaza …) werden im Verlauf beobachtet, zählen aber nicht für die Auflösung — sonst wächst die Spur, bis sie nichts mehr prüft.
 
 ## Verlauf
+
+### 2026-12-03 — „Erst mit dem russischen Team, dann vielleicht multilateral“ (Konfidenz 45 % → 45 %)
+
+**Befund:** *Ukraine.* Nach einem Briefing im Kongress sagte der US-Gesandte Jared Kushner am 01.12.: *„The
+conversations we're having with the Russian team on the substantive things needed to end the war have been very, very
+detailed, and again we'll see if we get to the multilateral format if we can come up with the right construct“*
+([TASS, 02.12.](https://tass.com/world/2227947)). Am Vortag hatte er über die Gespräche mit der Ukraine geschrieben,
+man nähere sich *„a shared vision of a stable postwar security environment“* ([TASS, 01.12.](https://tass.com/world/2227213)).
+Kremlsprecher Peskow sagte am 01.12., Europa habe Moskau noch niemanden als Unterhändler benannt; ob vor Putins
+Jahrespressekonferenz eine neue Dreierrunde in Abu Dhabi stattfinde, könne man nicht sagen
+([TASS, 01.12.](https://tass.com/politics/2227819)). Der ukrainische Unterhändler Arachamija kündigte im Sender TSN
+eine Videokonferenz mit Moskau auf Beraterebene an, mit den Europäern im E5-Format (Frankreich, Deutschland,
+Großbritannien, Italien, Polen) und Vertretern der EU; erst danach werde der Termin in Abu Dhabi festgelegt. Bestätigt
+haben das bisher weder Europäer noch Amerikaner noch Russen ([la Repubblica, 01.12.](https://www.repubblica.it/esteri/2026/12/01/news/ucraina_ue_videoconferenza_mosca_allargare_negoziato_vertice_abu_dhabi-425764243/)).
+
+*Venezuela.* Parlamentschef Jorge Rodríguez kündigte an, das Gesetz aufzuheben, das Oppositionelle von Ämtern
+ausschließt. Vereinbart wurde das nach Al Jazeera in Übergangsgesprächen mit *„parts of the opposition selected by
+Washington“*; María Corina Machado ist davon ausgeschlossen, einen Wahltermin gibt es weiter nicht
+([Al Jazeera, 27.11.](https://www.aljazeera.com/news/2026/11/27/venezuela-to-repeal-law-that-bans-opposition-figures-from-office)).
+
+*Taiwan.* Eine amerikanische Klarstellung zur Xinhua-Meldung vom 19.11. haben wir nicht gefunden.
+
+**Deutung:** Kushners Satz hat die Reihenfolge der linken Spalte bei der Ukraine: Die Substanz wird zuerst mit Moskau
+verhandelt, ein Format mit mehreren Parteien ist eine Möglichkeit danach. Es ist eine Absicht und kein Papier, und mit
+Kyjiw wird parallel gesprochen; die Bedingung verlangt ein gemeinsames Dokument, und das gibt es nicht. In Venezuela
+setzt Caracas eine Regel selbst, das zeigt nach rechts. Am Tisch saß aber eine Opposition, die nach Al Jazeera
+Washington ausgewählt hat, und für die Spalten zählt, wer bestimmt, wer antreten darf. Die Konfidenz bleibt bei 45 %.
+
+**Gegenbeobachtung (Pflicht):** **(1)** „Detailliert mit Russland“ und „gemeinsame Sicht mit der Ukraine“ stehen am
+selben Tag nebeneinander. Das ist auch das gewöhnliche Pendeln eines Vermittlers, das die These ausdrücklich nicht
+zählt. **(2)** Fände die E5-Videokonferenz statt, käme das der rechten Spalte näher. **(3)** „Selected by Washington“
+ist die Formulierung von Al Jazeera, keine amtliche Angabe.
+
+**Nächste Station:** ob die E5-Videokonferenz stattfindet; eine Dreierrunde in Abu Dhabi vor Weihnachten; Putins
+Jahrespressekonferenz.
 
 ### 2026-11-20 — Shenzhen: eine Erklärung ohne die Ukraine, ein Abend mit zwei Lesarten (Konfidenz 45 % → 45 %)
 
@@ -208,6 +243,11 @@ den Kyjiw ein Referendum abhalten will. Umgekehrt bei Venezuela: Dass Washington
 die These, und die Opposition, die ihn begrüßt, passt nicht ins Bild vom übergangenen Land. Beides steht darum im
 Eintrag, nicht nur das Passende. Zur eigenen Lücke: Auch dieser Sweep hat wieder fast nur nach Washington geschaut.
 
+*03.12.2026:* Kushners „if“ ist der Satz, den die These hören will: erst Moskau, dann vielleicht die anderen. Er ist eine
+Absicht und kein Papier, und genau das unterscheidet die Bedingung. Die Gegenrichtung liegt in Venezuela: Dass Caracas
+ein Gesetz selbst aufhebt, passt schlecht ins Bild, und die Versuchung ist, es über die Herkunft der Gesprächspartner
+kleinzurechnen. Beides steht darum im Eintrag. Und wieder hat dieser Sweep fast nur nach Washington geschaut.
+
 ## Stimmenspektrum
 
 *Erster Stand, noch dünn — beim ersten Tiefen-Sweep um Stimmen aus Kyjiw, Caracas und Taipeh erweitern. Am 15.11.
@@ -226,6 +266,15 @@ um Caracas, Taipeh und Moskau ergänzt (unten).*
 | Region | Valtonen (Finnland), 21.02.2025 | keine Verhandlungen über die Ukraine ohne die Ukraine, über Europa nicht ohne Europa |
 | Region | Frederiksen (Dänemark), 22.09.2026 | das Grönland-Abkommen „acknowledges and respects the sovereignty and territorial integrity“ |
 | Globaler Süden | Jaishankar (Indien), 03.06.2022 | Europa müsse aufhören zu glauben, seine Probleme seien die der Welt, die der Welt aber nicht seine — ein Spiegel für jeden, der „über uns ohne uns“ ruft |
+
+*Tiefen-Sweep 03.12.2026:*
+
+| Ring | Stimme | Blick |
+|---|---|---|
+| Betroffen | Arachamija, ukrainischer Unterhändler, 01.12.2026 (la Repubblica nach TSN) | erst eine Videokonferenz mit Moskau im E5-Format, dann der Termin in Abu Dhabi |
+| Große Macht mit Einsatz | Kushner (USA), 01.12.2026, über TASS | detailliert mit dem russischen Team, multilateral „if we can come up with the right construct“ |
+| Große Macht mit Einsatz | Peskow (Kreml), 01.12.2026 | Europa hat noch keinen Unterhändler benannt |
+| Globaler Süden | Al Jazeera (Katar) zu Venezuela, 27.11.2026 | Übergangsgespräche mit einer von Washington ausgewählten Opposition |
 
 ## Muster
 

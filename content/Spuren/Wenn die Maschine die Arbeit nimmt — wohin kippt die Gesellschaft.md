@@ -13,7 +13,7 @@ status: offen
 konfidenz: "Seil umkämpft (kein Einzelwert — sechs Signale)"
 review-takt: 90-tage
 eroeffnet: 2026-06-29
-aktualisiert: 2026-10-11
+aktualisiert: 2026-12-03
 description: "Nicht ob die Maschine die Arbeit nimmt entscheidet die Zukunft, sondern was die Gesellschaft daraus macht — ein Tauziehen zwischen geteilter Fülle und goldenen Türmen, gemessen an dem, was Menschen fühlen."
 aliases:
   - Mensch und Maschine Tauziehen
@@ -77,6 +77,53 @@ Diese Spur erwartet keinen einzelnen Befund, der sie entscheidet, sondern das **
 ---
 
 ## Verlauf
+
+### 2026-12-03 — Die Tür bleibt zu, die Lohnquote sinkt, und KI kehrt in die Entlassungsgründe zurück (Seil umkämpft → Seil umkämpft)
+
+**Befund:** (1) **Insgesamt bleibt der US-Arbeitsmarkt stabil.** Im Oktober entstanden 165.000 Stellen, die
+Arbeitslosigkeit liegt seit März zwischen 4,1 und 4,3 % ([BLS, Oktober](https://www.bls.gov/news.release/empsit.nr0.htm)).
+Das Yale Budget Lab findet auch im Update vom 01.12. keinen Zusammenhang zwischen KI-Nutzung und Beschäftigung
+([Yale Budget Lab](https://budgetlab.yale.edu/research/tracking-impact-ai-labor-market)); Ökonomen der Fed nennen die
+Effekte auf den Arbeitsmarkt *„small and somewhat mixed“* ([Carollo u. a. 2026](https://doi.org/10.17016/FEDS.2026.074),
+Arbeitspapier der Fed).
+
+(2) **KI kehrt in die Entlassungsgründe zurück.** Im Oktober nannten Firmen KI nur für 1.265 Stellen, den niedrigsten
+Wert des Jahres ([Challenger, 05.11.](https://www.challengergray.com/wp-content/uploads/2026/11/Challenger-Report-October-2026.pdf)).
+Im November sind es 20.992, 28 % aller angekündigten Entlassungen und der höchste Wert seit Mai; seit Jahresbeginn
+142.393, rund 21 %. Neu ist, wer KI nennt: Konsumgüterhersteller und Versicherer, darunter Procter & Gamble und Allstate,
+nicht nur Technikfirmen ([Challenger, 03.12.](https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf);
+Provenienz: Outplacement-Firma, gezählt werden Ankündigungen).
+
+(3) **Die Tür für Einsteiger.** In Deutschland stellen 29 % der Personaler derzeit keine Berufseinsteiger ein. Von ihnen
+nennen nur 4 % KI und Automatisierung als Grund, am häufigsten fehlenden Personalbedarf (38 %); 46 % der Einsteiger
+fürchten, durch KI oder Automatisierung überflüssig zu werden ([ifo und Stepstone, Tagesschau, 01.12.](https://www.tagesschau.de/wirtschaft/arbeitsmarkt/berufseinsteiger-jobs-einstellungen-100.html)).
+Bei Anthropic selbst sank der Anteil der Junioren in technischen Abteilungen seit Anfang 2025 von 21 auf 14 %, bei den
+Neueinstellungen von 27 auf 9 % ([Anthropic, 16.10.](https://www.anthropic.com/research/employment-at-anthropic)). In
+Gesprächen mit 58 Kundenfirmen fand Anthropic kaum Entlassungen durch KI, nur zwei Fälle, in denen eine Stelle ganz
+wegfiel. In zwei Dritteln der Firmen wurde wegen KI weniger eingestellt, neun kürzten Auftragnehmer. Einer sagte:
+*„We may not be firing, but we're not hiring“* ([Anthropic, 23.11.](https://www.anthropic.com/research/working-with-ai)).
+
+(4) **SAP.** Laut Bloomberg könnten bis zu 10.000 Stellen wegfallen, ein Insider spricht im Handelsblatt von bis zu
+15.000. Entschieden ist nach SAP nichts; in Deutschland gilt eine Beschäftigungssicherung bis Ende 2028, verkündet
+werden soll um die Veröffentlichung der Jahreszahlen Ende Januar 2027 ([Tagesschau, 27.11.](https://www.tagesschau.de/wirtschaft/unternehmen/sap-stellenabbau-geplant-100.html)).
+
+(5) **Wo der Gewinn landet.** Die US-Arbeitsproduktivität stieg im dritten Quartal um 3,6 % (aufs Jahr gerechnet), die
+realen Stundenentgelte in vier Quartalen um 1,0 %. Der Anteil der Arbeit am Output liegt mit 53,0 % so tief wie nie seit
+Beginn der Reihe 1947 ([BLS, 05.11.](https://www.bls.gov/news.release/prod2.nr0.htm)).
+
+**Deutung:** **Würde** bestätigt die Form vom Oktober aus mehreren Richtungen: Gekündigt wird kaum, aber es wird nicht
+mehr eingestellt. **Gewinn** zieht deutlich nach links: mehr Output pro Stunde, aber der Anteil der Arbeit daran so
+klein wie nie gemessen. Neu ist, dass KI als Entlassungsgrund aus der Technikbranche in alte Branchen wandert. Die
+übrigen vier Signale haben im Fenster keinen tragfähigen neuen Befund. Keine Auflösung: Zwei Signale bewegen sich, über
+Wochen, nicht über Jahre.
+
+**Gegenbeobachtung (Pflicht):** Die Lohnquote hat viele mögliche Ursachen, vom Investitionsboom bei Rechenzentren bis zu
+Revisionen der Volkswirtschaftlichen Gesamtrechnung; eine Zuordnung zur KI fehlt, auch bei BLS und Fed. Die deutschen
+Personaler selbst nennen KI fast nie, die Flaute am Einstieg passt ebenso zu einer schwachen Konjunktur. Zwei der drei
+stärksten Belege für die geschlossene Tür stammen von Anthropic, über die eigene Belegschaft und die eigenen Kunden. Und
+Challenger misst Ankündigungen, keine vollzogenen Entlassungen; auch der Tiefstand im Oktober war eine Momentaufnahme.
+
+---
 
 ### 2026-10-11 — Die Statistik gibt Entwarnung, die Labore melden Beschleunigung (Seil umkämpft → Seil umkämpft)
 
@@ -184,6 +231,13 @@ gegen Rechenzentren kann schlichtes „nicht vor meiner Haustür“ sein statt M
 > („schließt sich die Lücke, prüfen, ob der Halt bleibt“) ist nicht ausgelöst. Es gibt keine Spur einer geschlossenen
 > Lücke, eher eine verschobene Front: Einstieg statt Entlassung. Formvorschlag: Je Sweep eine kleine Tabelle der sechs
 > Signale, sonst bleibt „Seil umkämpft“ unprüfbar.
+
+> [!question] Sweep 03.12.2026 — die Zahl, die zu gut passt
+> Die Spur sucht Menschen, nicht Statistik, und doch ist die Lohnquote der stärkste Befund dieses Sweeps. Sie passt so
+> gut zum Bild der goldenen Türme, dass sie sich wie ein KI-Befund liest, obwohl niemand sie der KI zuordnet. Darum steht
+> sie unter „Gewinn“ und nicht als Beweis. Unbequem zur Herkunft, wie schon im Oktober: Die stärksten Belege für die
+> geschlossene Tür trägt das eigene Haus. Diese Spur wurde mit Claude geschrieben, einem Modell derselben Firma, die hier
+> über ihre Belegschaft und ihre Kunden berichtet.
 
 
 ## Verbindungen

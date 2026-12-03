@@ -17,7 +17,7 @@ status: offen
 konfidenz: 77%
 review-takt: 30-tage
 eroeffnet: 2026-06-25
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-03
 description: Eine datierte Apokalypse verstreicht — und die Frist springt nicht auf ein neues Datum, sie verdampft. Über geschlossene Kreise und die Tür, die ein Irrtum braucht.
 aliases:
   - Loosh
@@ -101,6 +101,24 @@ und die These hat den Kern überschätzt).
 ---
 
 ## Verlauf
+
+### 2026-12-03 — Das fünfte Buch, ohne Flash im Titel (Konfidenz 77 % → 77 %)
+
+**Befund:** Am 02.12. stellt der Kanal (17.900 Abonnenten) das nächste Buch vor: *„Mein neues Buch: Lazarus-Physik –
+Jenseits der Kuppel: Der Weg aus der Matrix-Simulation“*, 6:05 Minuten; am 03.12. 6.230 Views, 425 Likes,
+22 Kommentare (yt-dlp). Kein Datum in Titel, Beschreibung oder Untertiteln, das Wort „Solar-Flash“ fällt nicht. Der
+Sprecher: Die gewohnte Welt verliere ihren festen Boden, *„nicht durch ein Beben von außen, sondern durch ein leises,
+unaufhaltsames Erwachen von innen“* ([▶ 0:45](https://www.youtube.com/watch?v=-Ig9TFMkw6Q&t=45)). In der Beschreibung
+heißt es, es gehe *„nicht darum, im Außen nach einer erhofften äußeren Rettung zu suchen“*.
+
+**Deutung:** Das Muster vom 01.12. setzt sich fort: Der Flash verschwindet aus der Verpackung, die Lazarus-Physik
+übernimmt, die Wendung nach innen ist Programm. Die Energie geht weiter in Bücher, das fünfte in sieben Wochen. Kein
+Anlass, die Konfidenz zu bewegen.
+
+**Gegenbeobachtung (Pflicht):** Es ist ein einziges kurzes Werbevideo, und die automatischen Untertitel sind lückenhaft
+(Musik); ein Datum im nicht erkannten Teil ist unwahrscheinlich, aber nicht ausgeschlossen. Die Likes liegen unter dem
+Sockel von 500, kurze Buchvideos lagen aber schon vorher darunter. Kein Datum zu setzen bleibt auch Verkaufslogik
+(→ Gegenbeobachtung 01.12., b).
 
 ### 2026-12-01 — Der innere Solarflash, und vier Bücher (Konfidenz 75 % → 77 %)
 
@@ -818,6 +836,11 @@ Zugehörigkeit anbietet.
 ---
 
 ## Gleichmut-Spiegel
+
+> [!question] Sweep 03.12.
+> - **Jedes Buch ein Beleg?** Die Spur könnte jedes neue Buch als Bestätigung lesen. Die Bedingung misst aber nur Datum
+>   und Likes. Das Thema Bücher darf nicht unmerklich zur Bedingung werden; es steht in der Deutung, nicht in der
+>   Konfidenz.
 
 > [!question] Sweep 01.12. — Entwurf, von dir zu prüfen
 > - **Jetzt liegt die Bestätigung auf dem Tisch, und ich will sie.** „Der innere Solarflash“ ist fast wörtlich, was ich

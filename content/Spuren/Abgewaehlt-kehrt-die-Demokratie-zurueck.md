@@ -17,7 +17,7 @@ status: offen
 konfidenz: 55%
 review-takt: 21-tage
 eroeffnet: 2026-10-28
-aktualisiert: 2026-11-15
+aktualisiert: 2026-12-03
 description: "Ungarn und Serbien haben ihre Autoritären abgewählt, Brasilien hat ihre Rückkehr knapp verhindert. Der leichtere Teil ist geschafft. Gelingt der Rückbau, ohne das Werkzeug des Vorgängers?"
 raetsel: "Der Schlüssel, der die Tür verschloss, passt auch, um sie zu öffnen. Wer ihn dreht, hält ihn danach in der Hand."
 ---
@@ -137,6 +137,52 @@ SNS und den Bolsonarismus.
 ---
 
 ## Verlauf
+
+### 2026-12-03 — Die Reform wackelt vor der Regierung, Brnabić geht vor der Wahl (Konfidenz unverändert 55 %)
+
+**Befund:** *(1) Serbien.* Am 19.11. wurde Aleksandar Čupić von der Studentenliste mit 140 von 239 Stimmen zum
+Parlamentspräsidenten gewählt. Damit übernahm er von Ana Brnabić auch das Amt des Interims-Staatspräsidenten bis zur
+Präsidentenwahl ([tagesschau, 19.11.](https://www.tagesschau.de/ausland/europa/cupic-parlamentspraesident-serbien-100.html)).
+Die Wahl ist auf den 27.12. angesetzt; die Studentenliste nominiert den Chemieprofessor Radomir Saičić. Vučić darf nicht
+antreten und hat einen Boykott erwogen ([tagesschau, 27.11.](https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-professor-100.html)).
+Eine Regierung ist noch nicht gebildet, die Fraktion sieht sich nach der FAZ *„kurz vor einer Lösung“*
+([FAZ, 23.11.](https://www.faz.net/aktuell/politik/ausland/jovo-baki-und-aleksandra-stimac-serbiens-studentenliste-bekommt-gesichter-accg-201705185.html)).
+Festgenommen wurde Dragan Vučićević, Chef des Boulevardblatts *Informer*. Die Staatsanwaltschaft wirft ihm vor, über
+längere Zeit Panik und Unruhe verbreitet und die Justiz behindert zu haben; Vučić sagt, er sei für seine journalistische
+Arbeit verhaftet worden ([FAZ, 26.11.](https://www.faz.net/aktuell/politik/ausland/informer-chef-in-serbien-verhaftet-das-ende-von-vuis-verbuendetem-201718912.html)).
+
+*(2) Polen.* Präsident Nawrocki legte am 30.11. sein 53. und 54. Veto ein, gegen zwei Gesetze zur teilweisen
+Entkriminalisierung der Abtreibung, und verhinderte eine Steuersenkung; die FAZ zählt damit 55 Vetos und mehr abgelehnte
+Gesetze als bei jedem Präsidenten vor ihm ([FAZ, 01.12.](https://www.faz.net/aktuell/politik/ausland/zum-55-mal-warum-polens-praesident-nawrocki-dauernd-vetos-einlegt-201733801.html)).
+
+*(3) Ungarn.* Nichts Institutionelles seit dem 15.11. Die Venedig-Kommission tagt am 11./12.12. Ob das Gutachten zur
+17. Verfassungsänderung dort beraten wird, konnten wir auf den Seiten des Europarats nicht nachlesen.
+
+*(4) Israel, noch kein Fall der Spur.* Am 30.11. nahm die Knesset in erster Lesung mit 60 zu 43 Stimmen einen Entwurf an,
+der die Änderung aufhebt, mit der die Ernennung der Richter politisiert wurde; zweite und dritte Lesung stehen aus. In
+derselben Nacht sollte nach Le Monde auch das Gesetz fallen, das die Befugnisse der Generalstaatsanwältin beschneidet
+([Le Monde, 01.12.](https://www.lemonde.fr/international/article/2026/12/01/en-israel-le-parlement-vote-l-abrogation-d-une-mesure-cle-de-la-reforme-judiciaire-controversee-de-benyamin-netanyahou_6816715_3210.html));
+ob das gelang, haben wir nicht nachgelesen. Naftali Bennett lehnte am 02.12. jede Regierung Eisenkots ab, die von außen
+auf die Gemeinsame Liste angewiesen wäre. Daraufhin verließen ihn am 03.12. alle sechs Abgeordneten seiner Fraktion und
+verhandeln „unabhängig“ mit Eisenkot weiter. Eisenkots Block hat 48 Sitze, Netanjahus Lager 46, die arabisch geführten
+Parteien 19, das Vereinigte Thora-Judentum 7; die erste Frist läuft am 6. Dezember ab
+([Al Jazeera, 03.12.](https://www.aljazeera.com/news/2026/12/3/six-israeli-mps-defect-from-bennetts-party-enter-talks-with-eisenkot)).
+Sie lässt sich um zwei Wochen verlängern ([la Repubblica, 01.12.](https://www.repubblica.it/esteri/2026/12/01/news/eisenkot_governo_accordo-425764199/)).
+
+**Deutung:** Israel bleibt außerhalb der Reihe. Die Aufnahme-Bedingung verlangt eine Regierung ohne Netanjahu, und die
+gibt es nicht. Auffällig ist die Reihenfolge: Die Rücknahme der Reform beginnt im Parlament, bevor eine Regierung steht,
+und mit genau den Stimmen, auf die eine Minderheitsregierung angewiesen wäre. In Serbien fällt eine der beiden
+Blockaden weg, die die Bedingung nennt, weil Brnabić nicht mehr amtiert; über die zweite entscheidet der 27.12.
+
+**Gegenbeobachtung (Pflicht):** **(1)** Eine erste Lesung ist kein Gesetz. **(2)** Ob das Richterwahlgremium zurückgebaut
+wird, *ohne* dass die neue Mehrheit es ihrerseits besetzt, prüft die Bedingung erst nach einer Regierungsbildung. **(3)**
+Bennetts Fraktion ist zerfallen, die Mehrheit von 48 zu 46 hängt aber weiter an Enthaltungen, und Netanjahu ruft zu
+Protesten auf. **(4)** In Serbien trifft die Festnahme einen Verleger, der Vučić nahesteht. Die Vorwürfe sind
+strafrechtlich, aber es ist genau die Frage nach dem Werkzeug, die diese Spur seit dem 15.11. stellt.
+
+**Zwischensignale bis zum nächsten Review:** Israel 06.12., verlängert etwa bis 20.12. · Venedig-Kommission 11./12.12. ·
+Serbiens Präsidentenwahl 27.12. · die Bestätigung des Ergebnisses durch das brasilianische Wahlgericht im Dezember
+(in diesem Sweep nicht geprüft).
 
 ### 2026-11-15 — Die Abrechnung beginnt, und mit ihr die Frage nach dem Werkzeug (Konfidenz unverändert 55 %)
 
@@ -347,6 +393,11 @@ die erste Runde gewonnen. Abgewählt ist nicht verschwunden.
 >   größte Oppositionspartei eine „organisierte kriminelle Vereinigung“ genannt, stünde das in dieser Spur als Warnsignal.
 >   Bei Magyar steht es genauso da. Der Bargeldfund im Wald macht den Satz verständlich, aber nicht harmlos: Ein Fund
 >   belegt einen Fall, keine Partei.
+> - **03.12.2026:** Die Knesset-Abstimmung liest sich wie ein „gelungen“ für Israel. Gezählt wird aber erst, was eine
+>   Regierung tut, und Israel steht noch nicht in der Reihe. Ob eine neue Mehrheit das Gremium dann selbst besetzt, ist
+>   die eigentliche Prüffrage. Und die Probe aus „Abneigung“ gilt auch für Serbien: Hätte Vučić den Chef einer
+>   oppositionsnahen Zeitung festnehmen lassen, stünde das hier als Warnsignal. Bei der neuen Mehrheit steht es genauso da,
+>   mit dem Vermerk, dass die Vorwürfe strafrechtlich sind und ein Gericht darüber entscheidet.
 
 ---
 
@@ -361,6 +412,15 @@ die erste Runde gewonnen. Abgewählt ist nicht verschwunden.
 | **Region / Nachbarn** | noch nicht erhoben | — | — |
 | **Globale Mächte** | Russland (Putin hatte Vučić unterstützt), EU (kritisierte den Rückbau unter Vučić) | Moskau verliert einen Partner, Brüssel gewinnt einen Kandidaten mit offener Russlandfrage | jeweils mit eigenem Einsatz; eine Kreml-Reaktion nach der Wahl ist bisher nicht auffindbar |
 | **Globaler Süden** | noch nicht erhoben | — | der Ring, der am meisten fehlt |
+
+**Tiefen-Sweep 03.12.2026 — Israel, vor der Aufnahme-Bedingung**
+
+| Ring | Stimme | Lesart | Provenienz |
+|---|---|---|---|
+| **Israel — Regierungslager** | Netanjahu: *„We must put an end to this madness“*, fordert eine „Zionist unity government“ ([Al Jazeera, 02.12.](https://www.aljazeera.com/news/2026/12/2/whats-behind-netanyahus-call-for-protests-against-eisenkots-coalition)) | eine Regierung ohne ihn als Gefahr | geschäftsführender Premier, Partei im Streit |
+| **Israel — arabische Minderheit** | Ofer Cassif (Gemeinsame Liste): Netanjahus Rhetorik sei „dangerous“ und erinnere an die Zeit vor dem Mord an Rabin (ebd.) | Warnung vor Gewalt | häufiges Ziel rechter Angriffe; seine Liste ist die, auf deren Enthaltung eine Mehrheit angewiesen wäre |
+| **Region** | Nour Odeh, Al-Jazeera-Korrespondentin in Ramallah: Bennetts *„manoeuvres have now backfired“* ([Al Jazeera, 03.12.](https://www.aljazeera.com/news/2026/12/3/six-israeli-mps-defect-from-bennetts-party-enter-talks-with-eisenkot)) | Bennett wollte eine Einheitsregierung mit Netanjahu erzwingen | Al Jazeera, katarisch |
+| **Globaler Süden** | noch nicht erhoben | — | der Ring fehlt weiter |
 
 ---
 

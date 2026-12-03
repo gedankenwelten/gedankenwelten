@@ -15,7 +15,7 @@ status: offen
 konfidenz: 35%
 review-takt: 21-tage
 eroeffnet: 2026-07-05
-aktualisiert: 2026-11-15
+aktualisiert: 2026-12-03
 description: "Am selben Tag, dieselbe Straße — und drei Länder erzählen sich einen anderen 4. Juli. Wird die AfD im amerikanischen Spiegel vom Rechtsextremen zum Konservativen, der Protest vom Bürger zum Randalierer?"
 ---
 
@@ -103,6 +103,36 @@ Verbesserung von der Bewegung verhindert *und* der Schaden danach dem Gegner zug
 bleiben und *ohne* Schuldverschiebung — dann ist es normale Opposition, kein Muster.
 
 ## Verlauf
+
+### 2026-12-03 — Vor der Wahl (Konfidenz 35 % → 35 %)
+
+**Befund:** Die Ministerpräsidentenwahl in Sachsen-Anhalt ist auf den **08.12.** angesetzt, nicht auf Mitte Dezember, wie
+die beiden letzten Einträge schrieben ([tagesschau, 01.12.](https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-regierungschef-100.html)).
+Das am 09.10. registrierte Fenster *„vor oder binnen einer Woche nach der Wahl“* läuft damit bis etwa 15.12. Seit dem
+15.11. haben wir weder in der Datenbank noch per Websuche einen neuen Fox- oder Breitbart-Text zur AfD oder zu Ulrich
+Siegmund gefunden, und auch keine Äußerung von Vance, Musk, Grenell oder Rubio zur Wahl. Am 22.11. meldete der
+Deutschlandfunk, Chrupalla habe in einem Podcast der *Bild* neben Ausreisepflichtigen und Straftätern auch Syrer,
+Afghanen und Ukrainer zur Rückkehr aufgefordert, sobald ihre Schutzgründe entfallen: *„Und da reden wir von 2,6
+Millionen“* ([Deutschlandfunk, 22.11.](https://www.deutschlandfunk.de/afd-chef-chrupalla-fordert-rueckfuehrung-von-bis-zu-2-6-millionen-auslaendern-100.html)).
+
+**Korrektur zum Eintrag vom 06.11.:** Dort steht in der Gegenbeobachtung, ein Empfang in Washington im Dezember werde
+angekündigt. Einen Beleg aus 2026 hatten wir dafür nicht verlinkt, und wir finden auch jetzt keinen. Was sich findet,
+handelt vom Dezember **2025**: eine AfD-Delegation, eingeladen aus Trump-nahen Kreisen
+([Weltwoche, 15.11.2025](https://weltwoche.de/daily/einladung-aus-trump-nahen-kreisen-afd-delegation-reist-im-dezember-nach-washington/)),
+und die Gala des New York Young Republican Club am 13.12.2025 ([joyn, 09.12.2025](https://newstime.joyn.de/themen/politik/zu-gast-bei-trumps-maga-bewegung-darum-reisen-afd-abgeordnete-nach-washington-41555)).
+Die Angabe war vermutlich eine Verwechslung mit dem Vorjahr. Sie gilt als zurückgenommen, bis ein Beleg für 2026
+auftaucht.
+
+**Deutung:** In der Sache still. Die Probe steht noch aus, und vor der Wahl hat sich keine Seite bewegt, weder ein
+Band von Washington nach Deutschland noch eines in die Gegenrichtung.
+
+**Gegenbeobachtung (Pflicht):** **(1)** Chrupallas Distanz vom 15.11. galt Trump, dem Krieg und dem Vorgehen von ICE.
+In der Migrationsfrage selbst geht er nicht auf Abstand: Seine 2,6 Millionen stehen der Rhetorik von Weidel und der
+Parteijugend näher als seinem eigenen ICE-Satz. Amerika berührt das nicht, die Lesart, er rücke in der Sache ab, aber
+schon. **(2)** Fox-Sitemaps für November und Dezember sind nicht abgefragt, JF, NIUS, Tichy und Apollo nicht
+systematisch durchsucht; das Schweigen ist also nur teilweise gemessen.
+
+*Konfidenz 35 % → 35 %.* Nächste Station: 08.12., das registrierte Fenster bis etwa 15.12.
 
 ### 2026-11-15 — Der Ko-Chef geht auf Abstand, die Partei nicht (Konfidenz 35 % → 35 %)
 
@@ -464,6 +494,11 @@ nicht restlos friedlich; die deutsche Mainstream-Meldung glättet die Ränder wo
 > - **09.10.2026:** Der Sweep, in dem die eigene Registrierung ihren Preis bekam. *Erstens:* Die Vorhersage vom 17.09. ist in allen vier Punkten nicht eingetreten, und die Konfidenz geht unter die Hälfte, wie es dort stand. Die Versuchung lag in den Ausreden, und es gab gute: UN-Woche, Xi-Besuch, keine Machtoption in Schwerin. Sie stehen in der Gegenbeobachtung, aber sie ändern die Rechnung nicht, denn wer erst nach dem Ergebnis entscheidet, welche Umstände zählen, hätte die Vorhersage nicht registrieren müssen. *Zweitens:* Zwei Fehler gehen auf das eigene Konto, und beide stammen aus dem Sweep vom 17.09., in dem es „einrastete". Bovino wurde als Amtsträger gezählt, weil er in die Erzählung passte, und der Verfassungsschutz-Befund für MV wurde vorausgesetzt, weil er für Sachsen-Anhalt und Thüringen stimmt. Der Moment, in dem ein lange gesuchter Beleg auftaucht, ist der Moment, in dem nicht mehr nachgeschlagen wird. *Drittens, die neue Versuchung:* Die Richtungsumkehr ist eine elegante Pointe — der Spiegel wird in Deutschland geschliffen —, und sie ist so verführerisch wie die Konvergenz-Lesart vom 30.08., aus demselben Grund: Sie macht den Beobachter klüger als seine Ausgangsthese. Drei Stücke tragen sie, eins davon mit gemeinsamer Quelle. Darum steht sie als Prüfstein im Verlauf und nicht in der These. *Viertens:* Diesmal kam der russische Absender selbst im MAGA-Kostüm, mit einem Ursprungskonto voller patriotischer Trump-Bilder. Hätte die Spur nur auf den Anstrich geschaut, wäre das ihr bester Beleg gewesen. Er ist keiner.
 > - **06.11.2026:** Der Sweep nach einer Nacht, die man mögen konnte. *Erstens:* Am selben Tag entstand in den Gedankenwelten eine Note über die Midterms, und die Stimmung darin ist, dass Trump schwach ist. Wer das gern liest, liest auch gern, dass seine deutschen Verbündeten sich abwenden. Darum steht die Distanzierung hier als halbe, wie sie ist: Die AfD-Spitze verlässt den Mann, nicht das Projekt, und beruft sich dabei auf Vance. *Zweitens, die neue elegante Pointe:* Der Riss in der AfD folgt dem Riss in der MAGA-Bewegung. Das ist wieder eine Beobachtung, die den Beobachter klug aussehen lässt, und sie beruht auf einem Fenster und einem Zeitungsstück. Sie steht in der Deutung, nicht in der These. *Drittens, ein eigener Fehler beim Schreiben:* Im Entwurf dieses Eintrags stand für den Kritiker im Lagerstreit zunächst ein geratener Name; der richtige, Torben Braga, stand im Bericht und im Artikel. Er wurde vor dem Commit korrigiert, auch der Vorname von Frohnmaier ist nachgeschlagen. Es ist dieselbe Stelle wie am 17.09.: der Moment, in dem man den Befund schon kennt und nicht mehr nachsieht. *Viertens:* Die Konfidenz setzt die Hauptinstanz nach den registrierten Bedingungen, das letzte Wort hat Andreas.
 > - **15.11.2026:** Der Sweep, in dem die These kaum vorkam. Was es diesmal gab, handelt davon, wie die AfD auf Amerika blickt, nicht davon, wie die US-Rechte die AfD rahmt. Die Versuchung lag darin, Chrupallas ICE-Satz als zweite Hälfte der Distanzierung zu zählen, die am 06.11. zur Hälfte eingetreten war. Er bleibt eine Stimme, gegen die Parteichefin, ihren Vize und die Jugend. Und Fox und Breitbart wurden in diesem Fenster nicht durchsucht; ihr Schweigen ist diesmal nicht gemessen, nur nicht widerlegt.
+> - **03.12.2026:** Der Sweep, in dem ein eigener Satz zurückgenommen werden musste. Der Empfang in Washington „im
+>   Dezember“ stand am 06.11. in der Gegenbeobachtung, als Gewicht gegen die halbe Distanzierung, mit dem Vermerk
+>   „ungeprüft“, und so blieb er stehen. Er stammte, so weit wir sehen, aus dem Vorjahr. Ein Satz, der nur abwägen
+>   soll, braucht denselben Beleg wie ein Befund. Und das Fenster vor der Wahl war leer; die Versuchung ist, die Leere schon als Ergebnis der Probe zu lesen.
+>   Die Probe läuft bis etwa 15.12.
 
 ## Stimmenspektrum
 

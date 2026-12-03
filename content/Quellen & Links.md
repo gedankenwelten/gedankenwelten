@@ -7,6 +7,15 @@ tags:
 ---
 
 
+## Hessischer Rundfunk — Wir wollen mehr. Arbeit ohne Barrieren
+
+| | |
+|---|---|
+| **Vortrag / Video** | [WIR WOLLEN MEHR – Arbeit ohne Barrieren \| Doku](https://www.youtube.com/watch?v=k1VLQmHexsc) (hr, YouTube 09.04.2025) · [ARD Mediathek](https://www.ardmediathek.de/video/wir-wollen-mehr-arbeit-ohne-barrieren/wir-wollen-mehr-arbeit-ohne-barrieren/hr/NjU0Nzg3N2QtZTU0Zi00ZDM4LTlhOGYtN2FmMTExNjA3M2Zj) · [mit Gebärdensprache oder Audiodeskription](https://1.ard.de/wir_wollen_mehr_gebaerdensprache?yt=hrd) |
+| **Zum Anlass** | [UN DESA, Resolution 47/3](https://social.desa.un.org/issues/disability/international-day-of-persons-with-disabilities-3-december) · [UN, CRPD at 20](https://www.un.org/en/observances/day-of-persons-with-disabilities) |
+| **Notiz** | [[hr — Wir wollen mehr, Arbeit ohne Barrieren]] |
+| **Transkript** | `Gedankenwelten/Transkripte/hr_WirWollenMehr_Transkript.txt` (Whisper, Zeitmarken richtig) · `hr_WirWollenMehr_hr-Untertitel_versetzt.txt` (hr-Untertitel, ~27 s versetzt) |
+
 ## Bojan Pancevski — Die wahre Geschichte der Nord-Stream-Sprengung
 
 | | |

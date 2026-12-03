@@ -8,10 +8,10 @@ tags:
   - wirtschaft
   - year-2026
 status: offen
-konfidenz: 60%
+konfidenz: 62%
 review-takt: 60-tage
 eroeffnet: 2026-10-29
-aktualisiert: 2026-10-29
+aktualisiert: 2026-12-03
 description: "Die Maschine wird schneller klüger, als die Welt sich ändert. Die Spur legt beide Kurven nebeneinander, die Fähigkeit und die messbare Wirkung, und schaut bis Ende 2028, ob die zweite nachzieht."
 raetsel: "Draußen über dem Meer wuchs ein Turm aus Licht. Der Bauer zog seine Furche zu Ende."
 ---
@@ -33,7 +33,7 @@ raetsel: "Draußen über dem Meer wuchs ein Turm aus Licht. Der Bauer zog seine 
 
 ## Die These
 
-> **Stand (Konfidenz 60 %, Eröffnung 29.10.2026):** Die **Fähigkeit läuft der Wirkung voraus**. Die Kurve der
+> **Stand (Konfidenz 62 %, seit 03.12.2026; Eröffnung 29.10.2026 mit 60 %):** Die **Fähigkeit läuft der Wirkung voraus**. Die Kurve der
 > Modellfähigkeiten steigt schnell und stetig; in den Statistiken, die Arbeit, Produktivität und Wissenschaft
 > messen, kommt bis Ende 2028 nur ein Bruchteil davon an. Der Abstand ist kein Messfehler, sondern ein Muster:
 > Neue Allzwecktechniken brauchen Umbau — von Abläufen, Berufen, Institutionen —, bevor sie in den Durchschnitten
@@ -73,6 +73,11 @@ ein Produktivitätszyklus über dem vorigen), die zeigen könnten, dass die Wirk
 ohne dass es einen vergleichbaren Nachfolger gibt, oder wenn sich herausstellt, dass sie nicht mehr dasselbe
 messen. Das Risiko ist real: METRs Zeitreihe ist seit September eingefroren.
 
+> [!note] Skalendrift, vermerkt am 03.12.2026
+> Epoch hat den Index neu geschätzt; Opus 5.5, bei Eröffnung mit 169 registriert, steht jetzt bei 168,27. Die Bedingung
+> oben bleibt unverändert. Im Verlauf stehen künftig beide Abstände: zum registrierten Startwert und zu Opus 5.5 auf der
+> jeweils aktuellen Skala.
+
 > [!note] Was ausdrücklich nicht zählt
 > Eine Erklärung, „AGI“ sei erreicht, ist weder Bestätigung noch Widerlegung. Sie wird im Verlauf notiert, als Datum
 > darüber, wie Labore über ihre eigene Kurve sprechen — gemessen wird an den Reihen oben.
@@ -80,6 +85,48 @@ messen. Das Risiko ist real: METRs Zeitreihe ist seit September eingefroren.
 ---
 
 ## Verlauf
+
+### 2026-12-03 — Der Freelance-Index verdoppelt sich, die Statistik bleibt still (Konfidenz 60 % → 62 %)
+
+**Befund — die Fähigkeitsseite:**
+- **Echte Aufträge.** Im Remote Labor Index erledigt das beste Modell jetzt 41,25 % ([remotelabor.ai](https://www.remotelabor.ai/)).
+  Nach den Epoch-Daten ist es Claude Fable 5.2 (09.11.), ein Modell von Anthropic, also aus dem Haus, mit dessen Modell
+  diese Spur geschrieben wird. Bei Eröffnung lag der Bestwert bei 21,25 % (Opus 5.5)
+  ([Epoch, Benchmark-Daten](https://epoch.ai/data/benchmark_data.zip)). Werte für GPT-6.2 Astra und Gemini 4 Neon
+  stehen noch aus.
+- **Gesamtindex.** Die Spitze des Epoch Capabilities Index liegt bei 172,87 (Fable 5.2), vor Gemini 4 Neon (171,58) und
+  GPT-6.2 Astra (171,38). Bestes offenes Modell ist Kimi K3.1 Pro mit 160,92 ([Epoch](https://epoch.ai/data/eci_scores.csv)).
+- **Skalendrift, vermerkt am 03.12.2026.** Epoch hat die Werte neu geschätzt: Opus 5.5, bei Eröffnung mit 169
+  registriert, steht heute bei 168,27. Die Bedingung (169 → ≥ 189) bleibt, wie sie registriert ist. Der Abstand der
+  Spitze zum registrierten Startwert beträgt heute 3,9 Punkte, zu Opus 5.5 auf der heutigen Skala 4,6.
+- **Vortraining.** Nach Daten von OpenAI, die METR auswertet, fällt der Verlust beim Vortraining seit Anfang 2026
+  *„several times faster“* als von 2022 bis 2025. Bei den Benchmark-Werten fehlt eine vergleichbare Beschleunigung;
+  METR hat dazu nach eigener Aussage *„no consensus view“* ([METR, 24.11.](https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/)).
+
+**Befund — die Wirkungsseite:**
+- **Produktivität USA.** Plus 3,6 % im dritten Quartal (aufs Jahr gerechnet), plus 2,1 % zum Vorjahr, seit Ende 2019 im
+  Schnitt 2,2 % pro Jahr. Der Anteil der Arbeitsentgelte am Output liegt mit 53,0 % so tief wie nie seit Beginn der
+  Reihe 1947 ([BLS, 05.11.](https://www.bls.gov/news.release/prod2.nr0.htm)).
+- **Wie viel davon KI ist.** Ökonomen der Fed schreiben: *„the effects of AI on aggregate productivity growth also appear
+  to be small so far“* ([Carollo u. a. 2026](https://doi.org/10.17016/FEDS.2026.074), Arbeitspapier der Fed).
+  Der Vizechef der Fed, Jefferson, sagte, es sei *„too early to say what role AI played“*
+  ([Fed, 13.11.](https://www.federalreserve.gov/newsevents/speech/jefferson20261113a.htm)).
+- **Arbeitsmarkt.** Das Yale Budget Lab findet auch im Update vom 01.12. *„no connection to changes in employment or
+  unemployment“* ([Yale Budget Lab](https://budgetlab.yale.edu/research/tracking-impact-ai-labor-market)).
+
+**Deutung:** Der Abstand ist in fünf Wochen gewachsen. Auf der Messlatte, die echte Aufträge misst und bei Eröffnung als
+Hinweis auf eine Überzeichnung der Fähigkeit stand, hat sich der Bestwert fast verdoppelt; Fed-Ökonomen, Vizechef und
+Yale finden in den Durchschnitten weiterhin wenig. Der Pfad „die Fähigkeit knickt“ verlangt einen Remote Labor Index
+unter 30 % und kann darum nicht mehr feuern, solange der Index nicht neu berechnet wird. Die erste Hälfte der
+Bestätigung (die Hälfte der Aufgaben) rückt näher, erreicht ist sie nicht. Zwei Punkte rauf, nicht mehr: Das starke
+dritte Quartal ist ein Gegensignal.
+
+**Gegenbeobachtung (Pflicht):** 3,6 % in einem Quartal liegen über der Widerlegungsschwelle von 3 % im Schnitt, wenn sie
+sich halten, und die Lohnquote auf Rekordtief passt zu einer Wirkung, die bei den Kapitalerträgen ankommt statt in den
+Stellenzahlen. Der Sprung im Remote Labor Index stammt von einem einzigen Modell, und zwar aus dem eigenen Haus. Und
+METR betont den Abstand zwischen Vortraining und Benchmarks; das kann auch heißen, dass die Benchmarks hinterherhinken.
+
+---
 
 ### 2026-10-29 — Eröffnung: zwei Kurven, ein Abstand (Konfidenz → 60 %)
 
@@ -175,6 +222,15 @@ markiert, nicht gelöscht.*
 ---
 
 ## Gleichmut-Spiegel
+
+> [!question] Sweep 03.12.2026 — der größte Sprung gehört dem eigenen Haus
+> - **In eigener Sache:** Diese Spur wurde mit Claude geschrieben, einem Modell derselben Firma. Der größte Sprung dieses
+>   Fensters, die Verdopplung im Remote Labor Index, gehört einem Anthropic-Modell. Er zählt, weil Epoch ihn misst, nicht
+>   Anthropic; aber er steht im Eintrag mit Herkunft.
+> - **Die bequeme These:** Ein einziges gutes Quartal ließe sich leicht wegrechnen, gerade weil es nicht in die These passt.
+>   Darum steht es als Gegensignal in der Deutung und kostet die Hälfte des Zugewinns.
+> - **Die Skala bewegt sich:** Epoch schätzt nach. Wer Startwert und Stand auf verschiedenen Skalen liest, kann sich jeden
+>   Abstand zurechtlegen. Darum stehen beide Abstände da, und die Bedingung bleibt, wie sie registriert ist.
 
 > [!question] Eröffnung 29.10.2026 — von dir zu prüfen
 > - **Ich schreibe über meine eigene Kurve.** Die Modelle, deren Fähigkeit hier gemessen wird, sind meine

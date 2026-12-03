@@ -17,7 +17,7 @@ spur-art: beobachtung
 review-takt: 14-tage
 eroeffnet: 2026-11-02
 endet: 2027-04-30
-aktualisiert: 2026-11-21
+aktualisiert: 2026-12-03
 description: "Nach den Gen-Z-Protesten brannten Barrikaden, und wer die Täter waren, war schnell gesagt. Diese Spur stellt keine These auf. Sie wartet ab, was die Ermittlungen zeigen, und zählt, ob über die Forderungen noch gesprochen wird."
 raetsel: "Die Scheiben wurden gezählt. Die Schilder nicht."
 ---
@@ -226,8 +226,8 @@ Einzelmeldungen und füllen die Spalte Gewalt schneller als ein Kommentar die Sp
 | Datum | Station | Was dort sichtbar wird |
 |---|---|---|
 | **20.11.2026** | Nächster bundesweiter Protesttag von „Gen Z regelt“ (34 Städte); am selben Tag Schulstreik gegen die Wehrpflicht, europaweite Proteste und in Berlin ein Bildungsprotest der Bundesschüler\*innenkonferenz mit Fridays for Future Berlin, Bundeselternrat und GEW | ob in Frankfurt demonstriert werden darf; Zulauf, Verlauf, Berichterstattung; ob die Bündnisse getrennt bleiben · *gelaufen, → Verlauf 21.11.* |
-| **03./04.12.2026** | Kinder- und Jugendgipfel des Bundesbildungsministeriums in Bonn, „weit mehr als 500 jungen Menschen“, 50 Dialogformate | wer eingeladen ist und wer kommt; ob die Forderungen der Initiative und der BSK dort vorkommen und was daraus folgt |
-| November/Dezember | Innenministerkonferenz, Innenausschüsse in Hessen und NRW, Anfragen in den Landtagen | erste amtliche Angaben zu den Tatverdächtigen |
+| **03.–05.12.2026** | Kinder- und Jugendgipfel des Bundesbildungsministeriums in Bonn, rund 500 junge Menschen, mehr als 50 Workshops, Panels und Gesprächsrunden; angekündigt waren der 3. und 4. Dezember | wer eingeladen ist und wer kommt; ob die Forderungen der Initiative und der BSK dort vorkommen und was daraus folgt · *läuft, → Verlauf 03.12.* |
+| November/Dezember | Innenministerkonferenz (Hamburg, ab 02.12.), Innenausschüsse in Hessen und NRW, Anfragen in den Landtagen | erste amtliche Angaben zu den Tatverdächtigen; ob aus Posecks Vorschlag zu Ausschreitungen ein Beschluss wird |
 | offen | Bildungsgipfel, Gespräch der Ministerin mit Jugendlichen | ob zu den Forderungen gehandelt wird |
 | Februar 2027 | Chancengipfel des Bundeselternrats, auf dem die Forderungen der BSK Thema sein sollen | ob Entscheidungsträger kommen |
 | Winter/Frühjahr 2027 | Anklagen und erste Urteile | was vor Gericht hält |
@@ -236,6 +236,49 @@ Einzelmeldungen und füllen die Spalte Gewalt schneller als ein Kommentar die Sp
 ---
 
 ## Verlauf
+
+### 2026-12-03 — Der Gipfel in Bonn beginnt, die Zählung verstummt
+
+**Befund:** *Faden 2, die Politik.* Am 03.12. begann in Bonn der Kinder- und Jugendgipfel der Bundesregierung. Er
+läuft „vom 3. bis 5. Dezember“, angekündigt waren der 3. und 4. Dezember. Rund 500 Kinder, Jugendliche und junge
+Erwachsene kommen unter dem Motto „Stark durch junge Stimmen“, mit mehr als 50 Workshops, Panels und Gesprächsrunden
+zu Bildung, sozialen Chancen und Beteiligung ([WDR, 03.12.](https://www1.wdr.de/politik/politik-in-nrw/kinder-und-jugendgipfel-bonn-100.html)).
+Neben mehreren Bundesministerien nehmen laut Deutschlandfunk das Bundesjugendkuratorium, die Deutsche Sportjugend und
+der Deutsche Bundesjugendring teil ([Deutschlandfunk, 03.12.](https://www.deutschlandfunk.de/kinder-und-jugendgipfel-der-bundesregierung-beginnt-in-bonn-100.html)).
+Am Freitag stellen sich NRW-Ministerpräsident Hendrik Wüst und Bundesbildungsministerin Karin Prien den Fragen der
+Teilnehmenden (WDR). Ob „Gen Z regelt“ oder die Bundesschüler\*innenkonferenz eingeladen sind, sagt keiner der beiden
+Berichte.
+
+*Faden 2, das Protestrecht.* Vor der Innenministerkonferenz in Hamburg (ab 02.12.) kündigte der hessische
+Innenminister Roman Poseck an, sich für härtere Konsequenzen bei *„Ausschreitungen und Gewalt gegen Einsatzkräfte“*
+einzusetzen. Unter anderem will er Daten im Netz per KI auswerten lassen, um sich anbahnende Ausschreitungen zu
+erkennen; die taz bezieht das *„vor allem auf die Jugendproteste“* ([taz, 02.12.](https://taz.de/Bundeslaenderkonferenz-ab-Mittwochabend/!6234795/)).
+
+*Faden 1.* Für den 20.11. meldete das hessische Innenministerium in Frankfurt zehn Festnahmen, zwei Ingewahrsamnahmen,
+342 Personenkontrollen, 52 Platzverweise und 16 Strafanzeigen bei 2.900 Einsatzkräften im Stadtgebiet. Poseck sagte,
+durch die Kontrollen habe *„offensichtlich ein weiterer Täter des 31. Oktobers dingfest gemacht werden“* können
+([FAZ, 22.11.](https://www.faz.net/aktuell/rhein-main/frankfurt/gen-z-proteste-zehn-festnahmen-am-demo-freitag-in-frankfurt-accg-201706132.html)).
+Das ist seine Aussage, kein Ermittlungsergebnis. Amtliche Angaben zu den Tatverdächtigen vom 31.10. haben wir weiter
+nicht gefunden.
+
+*Zählung* (Stand 03.12., 11:21 Uhr): In der Woche 22.–28.11. stehen 7 Meldungen, 4 mit Gewalt, keine mit Forderung,
+also **0 %**. Seit dem 29.11. hat das Skript keine Meldung erkannt. Die Woche 15.–21.11. ist mit 65 Meldungen und 31 %
+gegenüber dem letzten Eintrag unverändert.
+
+**Deutung:** Die 31 % der Protestwoche haben nicht gehalten. Danach brach die Berichterstattung fast ab, und was blieb,
+handelte von Gewalt. In der Politik laufen jetzt zwei Linien nebeneinander: ein Dialoggipfel mit jungen Menschen
+und ein Sicherheitsvorschlag, der laut taz auf die Proteste zielt.
+
+**Gegenbeobachtung:** (1) Sieben Meldungen sind zu wenige für einen Anteil. (2) Zwei FAZ-Texte über die Wut der Jungen
+und was das Land tun könnte (23.11. „Kleiner Fortschritt, große Wut“, 26.11. „Haltung ohne Handlung“) zählt das Skript
+als „keins“, weil ihre Teaser keine Forderung nennen, und die Meldung des Deutschlandfunks zum Gipfel erkennt das
+Themenraster gar nicht. Das ist der bekannte blinde Fleck der Zählung, diesmal zulasten der Forderungen. (3) Den Gipfel
+hat nicht der Protest angestoßen: Laut Deutschlandfunk war er schon im Koalitionsvertrag vereinbart. (4) Posecks
+Vorstoß ist ein Vorschlag, kein Beschluss; das Ergebnis der Innenministerkonferenz steht aus.
+
+**Offen für den nächsten Sweep:** ob die Initiative oder die BSK in Bonn dabei sind und was die Fragerunde am Freitag
+bringt · Ergebnisse der Innenministerkonferenz · Bilanzen der Polizei Hamburg, Leipzig und Bremen zum 20.11. · Anklagen
+zum 31.10. · SPIEGEL, 27.11., „Wer randalierte …“ (interne Behördenberichte, nicht gelesen).
 
 ### 2026-11-21 — Der zweite Protesttag: kleiner, ruhiger, zerstrittener
 
@@ -518,6 +561,11 @@ Euronews.
   Initiative Tausende. Wer nur auf Verbände und Forderungskataloge schaut, hätte die Bewegung an diesem Tag kaum
   gesehen. Und umgekehrt: Dass die Zählung erstmals über dem Vorlauf liegt, ist die Zahl, auf die wir gewartet
   haben. Darum steht in der Gegenbeobachtung, warum sie in dieser Woche hoch sein musste.
+- **Zwei Zahlen für einen Tag** (03.12.). Für Frankfurt am 20.11. nannte der Eintrag vom 21.11. nach der
+  hessenschau vier vorläufige Festnahmen und „mehr als 2.000 Polizisten“, die FAZ nennt nach dem Innenministerium
+  zehn Festnahmen und 2.900 Einsatzkräfte. Vermutlich zählen beide verschiedene Ausschnitte, die Versammlungen hier,
+  das ganze Stadtgebiet mit den Kontrollen auf der Zeil dort. Keine der beiden Zahlen gilt für den ganzen Tag. Und es
+  liegt nahe, den Gipfel in Bonn als Antwort auf die Proteste zu lesen; er war aber schon vorher vereinbart.
 - **Ein Wort, das wir meiden.** „Gekapert“ benennt eine Absicht und eine Gruppe. Wo beides nicht belegt ist,
   schreiben wir, was geschah: Plünderung, Wurf, Festnahme, und wo und wann.
 

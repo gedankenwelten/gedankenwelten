@@ -12,7 +12,7 @@ status: offen
 konfidenz: 78%
 review-takt: 21-tage
 eroeffnet: 2026-06-14
-aktualisiert: 2026-11-28
+aktualisiert: 2026-12-03
 description: "Der Vollzug eskaliert, während die Kameras weiterziehen — richterliche Bremsen dämpfen das Tempo, aber nicht die Richtung. Unsichtbarkeit als Bedingung, nicht als Begleiterscheinung."
 ---
 
@@ -56,6 +56,44 @@ description: "Der Vollzug eskaliert, während die Kameras weiterziehen — richt
 **Kalt, wenn:** Politikwechsel beendet das Thema ohne neue Daten.
 
 ## Verlauf
+
+### 2026-12-03 — Der eigene Generalinspekteur: Ausbildung um 45 % gekürzt (Konfidenz 78 % → 78 %)
+
+**Befund:** *(1) Die Ausbildung.* Der Generalinspekteur des Heimatschutzministeriums, die interne Aufsicht, veröffentlichte
+am **02.12.** den Bericht OIG-27-04. Mehr als 2.200 Abschiebebeamte, eingestellt von August 2025 bis Juli 2026, erhielten
+*„up to 45 percent less in-person basic training“*: Die Grundausbildung schrumpfte von 72 auf 42 Tage, die Präsenzstunden
+von 543 auf 297,5, gekürzt auch bei Schusswaffen und rechtlichen Befugnissen. Bis Juli 2026 hatten 2.253 dieser Beamten
+abgeschlossen, 23 % der Abschiebebeamten im Dienst. Rekruten mit Polizeierfahrung durchliefen statt eines 29-tägigen
+Präsenzkurses ein virtuelles Programm mit beliebig vielen Prüfungsversuchen; einer bestand nach 32, andere waren in unter
+zwei Stunden durch. *„We found no evidence that ICE conducted analysis prior to reducing training
+requirements.“* ICE stimmte allen vier Empfehlungen zu ([OIG-27-04](https://www.oig.dhs.gov/sites/default/files/assets/2026-12/OIG-27-04-Dec26.pdf)).
+
+*(2) Ein Fall.* Am 24.11. nahm ICE Boston Ariel Velasquez-Morales fest, wenige Tage nach einem Lottogewinn von 1 Mio.
+Dollar; ICE schreibt selbst, das Los habe *„ultimately led to his arrest“*. Gegen ihn besteht seit 2014 eine
+Abschiebungsanordnung ([ICE](https://www.ice.gov/news/releases/illegal-alien-lottery-winners-luck-runs-out-ice-boston-arrest)).
+Sein Anwalt spricht von einem wahrscheinlich gebrochenen Schlüsselbein bei der Festnahme; ein Richter hat Abschiebung und
+Verlegung vorläufig untersagt, die Regierung muss bis 14.12. antworten ([Guardian, 02.12.](https://www.theguardian.com/us-news/2026/dec/02/massachusetts-lottery-winner-ice-arrest)).
+
+*(3) Die Zahlen.* Die Haftstatistik von ICE ist weiter die Datei vom 20.07.2026 ([ICE](https://www.ice.gov/detain/detention-management)),
+TRAC steht weiter bei 65.765 Inhaftierten am 11.07. Die Bedingung „Haftzahlen steigen oder sinken“ bleibt damit
+ungeprüft.
+
+**Deutung:** Der Bericht belegt von innen, was die These Eskalation nennt: Das Tempo der Ausweitung ging vor die
+Sorgfalt, ohne dokumentierte Abwägung. Dass ICE zustimmt, ist Aufsicht, die greift; ob sich daraus etwas ändert, zeigt
+erst die Umsetzung.
+
+**Gegenbeobachtung (Pflicht):** **(1)** Der Generalinspekteur gehört zur selben Regierung, er arbeitet und wird gehört;
+das passt nicht zum Bild einer Aufsicht, die nur verlangsamt. **(2)** Derselbe Generalinspekteur bemängelte am 05.11.
+das Gegenteil: *„ICE's Poor Tracking of Dismissed Alien Removal Cases May Have Allowed Thousands to Remain in the United
+States Illegally“* (OIG-27-02, [Übersicht](https://www.oig.dhs.gov/reports/audits-inspections-and-evaluations)). Er
+kritisiert also auch zu wenig Vollzug. **(3)** Laut demselben Bericht kündigte Heimatschutzminister Mullin schon im Juni
+2026 die Rückkehr zu den Ausbildungsstandards von vor August 2025 an; die Kürzung ist also zurückgenommen, die
+ausgebildeten Jahrgänge sind im Dienst. **(4)** Gegen Velasquez-Morales bestand eine rechtskräftige
+Abschiebungsanordnung; das spricht gegen eine Festnahme ohne Grund, auch wenn ihr Anlass irritiert.
+
+**Für den nächsten Sweep:** Am 09.12. verhandelt der Supreme Court *DHS v. D.V.D.* (Abschiebungen in Drittstaaten,
+[Docket](https://www.supremecourt.gov/docket/docketfiles/html/public/26-426.html)); am 14.12. antwortet die Regierung
+im Fall Velasquez-Morales; und ob ICE die Haftstatistik wieder veröffentlicht.
 
 ### 2026-11-28 — Zwei Drittel an der Grenze, und die Zahlen gehen aus (Konfidenz 82 % → 78 %)
 
@@ -1212,6 +1250,10 @@ sich wieder schließt.
 >   kleinzureden: Der Trend steigt doch. Aber registriert war die Frage nach dem Niveau, und das Niveau im Landesinneren
 >   ist das von 2008. Darum −4, nicht null. Die zweite Versuchung lief umgekehrt: Fehlende Daten lassen sich leicht als
 >   Absicht lesen. Belegt ist nur, *dass* sie fehlen, nicht, warum.
+> - **03.12.2026:** Ein Bericht der eigenen Aufsicht überzeugt, weil er von innen kommt. Dieselbe Aufsicht wirft ICE aber
+>   einen Monat vorher vor, Fälle aus den Augen zu verlieren und zu wenig abzuschieben. Wer nur den einen Bericht zitiert,
+>   wählt aus; darum stehen beide im Eintrag. Die Konfidenz bleibt, weil eine Ausbildungslücke die Eskalation belegt,
+>   aber keine der registrierten Bedingungen misst.
 
 ## Verbindungen
 

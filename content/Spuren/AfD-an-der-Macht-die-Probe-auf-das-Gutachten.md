@@ -14,7 +14,7 @@ status: offen
 konfidenz: 63%
 review-takt: 30-tage
 eroeffnet: 2026-07-06
-aktualisiert: 2026-11-15
+aktualisiert: 2026-12-03
 description: "Das GFF-Gutachten weist der AfD verfassungswidrige Ziele nach. Diese Spur beobachtet über Jahre, ob ihre Praxis das Urteil einlöst — dort, wo sie wirklich Macht hat."
 ---
 
@@ -200,6 +200,33 @@ nimmt (Gesetz, Antrag, Verwaltungsakt, Haushaltstitel) — Reden und Codes bleib
 nicht als Bestätigung gewertet. Dieselbe Strenge, die das Gutachten glaubwürdig macht, gilt auch hier.
 
 ## Verlauf
+
+### 2026-12-03 — Fünf Tage vor der Wahl (Konfidenz 63 % → 63 %)
+
+**Befund (Ebene 2, vor der Regierungsbildung):** Ulrich Siegmund will sich am **08.12.** im Landtag zum
+Ministerpräsidenten wählen lassen, nicht erst Mitte Dezember, wie der letzte Eintrag nach dem Freitag schrieb. In den
+ersten beiden Wahlgängen braucht er 42 Stimmen. Die AfD hat 39 Sitze, CDU, SPD, Linke und Grüne zusammen ebenfalls 39.
+Das BSW hat fünf und will sich bisher im dritten Wahlgang enthalten, in dem die einfache Mehrheit reicht; entscheiden
+will die Fraktion erst am Morgen der Wahl. Linke, SPD, Grüne und CDU suchen einen überparteilichen Gegenkandidaten,
+bisher vergeblich ([tagesschau, 01.12.](https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-regierungschef-100.html)).
+Nach einem unbestätigten Bericht des Magazins *Politico* soll der frühere Berliner Finanzsenator Peter Kurth, 2023 aus
+der CDU ausgetreten, Finanzminister werden; ein weiterer Vorgesehener sei laut dem Bericht von 1999 bis 2004 Mitglied der
+Neonazi-Organisation „Heimattreue Deutsche Jugend“ gewesen ([Deutschlandfunk, 02.12.](https://www.deutschlandfunk.de/medienbericht-ueber-personalplaene-einer-afd-gefuehrten-landesregierung-in-sachsen-anhalt-100.html)).
+
+**Nachgeschlagen zur Gegenbeobachtung (2) vom 15.11.:** Sachsen-Anhalt hat schon einmal einen Medien-Staatsvertrag
+blockiert, unter einer CDU-geführten Regierung. Das Bundesverfassungsgericht entschied 2021, dass das Land *„durch das
+Unterlassen seiner Zustimmung zum Ersten Medienänderungsstaatsvertrag die Rundfunkfreiheit … verletzt hat“*; die
+Beitragserhöhung galt danach vorläufig ab dem 20.07.2021 ([BVerfG, Pressemitteilung 69/2021](https://www.bundesverfassungsgericht.de/SharedDocs/Pressemitteilungen/DE/2021/bvg21-069.html)).
+
+**Deutung:** In Dimension A–C ist keine neue Maßnahme hinzugekommen. Die Personalpläne gehörten zur Verwaltung, sind
+aber unbestätigt und keine Handlung. Die Probe beginnt frühestens am 08.12. Das Nein vom 13.11. verliert an Gewicht als
+Signatur der AfD: Eine Blockade desselben Typs gab es 2020 ohne AfD-Mehrheit, und ein Gericht hat sie korrigiert. Das
+ist die registrierte Schwächung *„auch von anderen Parteien praktiziert“*, für dieses eine Werkzeug.
+
+**Gegenbeobachtung (Pflicht):** 2020 ging es um den Rundfunkbeitrag, 2026 um EU-Vorgaben zu Medienfreiheit und Aufsicht.
+Und die AfD will die Rundfunkstaatsverträge erklärtermaßen kündigen, das ist ein Programm und kein einzelner
+Streitpunkt. Der Vergleich trägt darum für das Werkzeug „Zustimmung verweigern“, nicht für das Ziel. Darum bleibt die
+Konfidenz, wo sie ist.
 
 ### 2026-11-15 — Die erste Mehrheit: gegen einen Medien-Staatsvertrag (Konfidenz 63 % → 63 %)
 
@@ -519,6 +546,11 @@ Sie nutzt den Rechtsweg, den sie laut These aushöhlen will — solange er ihr d
 > schaut, und darum der Moment, in dem man ihn zu groß liest. Er blockiert einen Vertrag, er baut keine Anstalt um, und
 > das BSW hat mit eigener Begründung genauso gestimmt. Der eigene Fehler diesmal: Die Plenarprotokolle des Landtags sind
 > nicht gelesen, nur der Bericht darüber. Beim nächsten Sweep gehören sie, wie das Amtsblatt, an den Anfang.
+
+> [!question] Sweep 03.12.2026 — die Versuchung hieß Erwartung
+> Vor der Wahl ist die Lage laut. Warnungen häufen sich, unbestätigte Personallisten kursieren. Das alles sind Aussagen
+> über eine Praxis, die es noch nicht gibt, und keine davon ist ein Befund dieser Spur. Die Gefahr ist, dass Erwartung schon als Bestätigung zählt. Unbequem war diesmal der Blick zurück: Das Nein
+> vom 13.11., das wir als erste Mehrheit gelesen haben, hat einen Vorgänger ohne AfD. Er steht jetzt im Verlauf.
 
 
 ## Muster — der Vergleich mit dem autoritären Playbook
