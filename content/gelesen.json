@@ -10,8 +10,8 @@
   },
   {
    "pfad": "/DenkerVita/Mark-Reicher",
-   "leser": 69,
-   "aufrufe": 75
+   "leser": 70,
+   "aufrufe": 76
   },
   {
    "pfad": "/DenkerVita/Hans-Maggi",
@@ -294,12 +294,12 @@
    "aufrufe": 4
   },
   {
-   "pfad": "/DenkerVita/Felix-Goldbach",
+   "pfad": "/DenkerVita/Freddy-Leppin",
    "leser": 4,
    "aufrufe": 4
   },
   {
-   "pfad": "/DenkerVita/Freddy-Leppin",
+   "pfad": "/DenkerVita/Mae-Bengert",
    "leser": 4,
    "aufrufe": 4
   }
@@ -314,14 +314,14 @@
      "aufrufe": 53
     },
     {
+     "pfad": "/DenkerVita/Mark-Reicher",
+     "leser": 30,
+     "aufrufe": 33
+    },
+    {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
      "leser": 29,
      "aufrufe": 35
-    },
-    {
-     "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 29,
-     "aufrufe": 32
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
@@ -574,11 +574,6 @@
      "aufrufe": 1
     },
     {
-     "pfad": "/Denker/Markus-Gabriel-Soziale-Netzwerke-Neue-Theorie",
-     "leser": 1,
-     "aufrufe": 1
-    },
-    {
      "pfad": "/Denker/Michael-Hampe-Warum-Debatten-ueber-KI-und-Willen-truegen",
      "leser": 1,
      "aufrufe": 1
@@ -607,6 +602,11 @@
      "pfad": "/DenkerVita/Annette-Kehnel",
      "leser": 1,
      "aufrufe": 1
+    },
+    {
+     "pfad": "/DenkerVita/Arlie-Russell-Hochschild",
+     "leser": 1,
+     "aufrufe": 1
     }
    ]
   },
@@ -620,8 +620,8 @@
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 69,
-     "aufrufe": 75
+     "leser": 70,
+     "aufrufe": 76
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
@@ -904,12 +904,12 @@
      "aufrufe": 4
     },
     {
-     "pfad": "/DenkerVita/Felix-Goldbach",
+     "pfad": "/DenkerVita/Freddy-Leppin",
      "leser": 4,
      "aufrufe": 4
     },
     {
-     "pfad": "/DenkerVita/Freddy-Leppin",
+     "pfad": "/DenkerVita/Mae-Bengert",
      "leser": 4,
      "aufrufe": 4
     }
@@ -930,8 +930,8 @@
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 168,
-     "aufrufe": 180
+     "leser": 169,
+     "aufrufe": 181
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
@@ -1235,8 +1235,8 @@
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 168,
-     "aufrufe": 180
+     "leser": 169,
+     "aufrufe": 181
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
@@ -1530,8 +1530,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 60,
-     "aufrufe": 60
+     "leser": 61,
+     "aufrufe": 61
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
@@ -1744,11 +1744,6 @@
      "aufrufe": 4
     },
     {
-     "pfad": "/DenkerVita/Felix-Goldbach",
-     "leser": 4,
-     "aufrufe": 4
-    },
-    {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
      "leser": 4,
      "aufrufe": 4
@@ -1825,6 +1820,11 @@
     },
     {
      "pfad": "/DenkerVita/Martin-Oetting",
+     "leser": 3,
+     "aufrufe": 3
+    },
+    {
+     "pfad": "/Spuren/Zurueck-in-die-EU-wer-kehrt-zurueck",
      "leser": 3,
      "aufrufe": 3
     }

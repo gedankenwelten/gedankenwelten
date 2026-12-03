@@ -365,6 +365,9 @@ Eine App übersetzt für blinde Menschen den freien Weg in Töne, weil die Infra
 
 Im Gespräch mit Krauthausen träumt Kellermann vom trans Menschen, der in den Tagesthemen über das Tempolimit spricht: die einarmige Busfahrerin, übertragen auf eine andere Gruppe. Dort widerspricht Krauthausen, wenn ihre Geschichte zu sehr nach „jeder kann es schaffen“ klingt.
 
+### → [[hr — Wir wollen mehr, Arbeit ohne Barrieren#Sonderwelt oder einziger Ort?|hr — Wir wollen mehr. Arbeit ohne Barrieren]]
+
+Eine hr-Doku begleitet Menschen, die in Werkstätten Industriearbeit für im Schnitt 224 Euro im Monat leisten. Dort nennt Anne Gersdorff von den Sozialhelden die Werkstätten „eine bequeme Lösung für uns als Gesellschaft“, und Alma, die weiß, dass sie nicht Erzieherin sein kann, und trotzdem in der Kita arbeiten will, zeigt, was Krauthausen meint, wenn es um die Träume der Person geht.
 
 ---
 

@@ -357,6 +357,10 @@ Was die Altersgrenze 14 im Ernstfall bedeutet, zeigt Maren: Ihr Bruder durfte mi
 
 Mit Dewey sieht Hampe Schule und Hochschule als Antistruktur, über die eine Gesellschaft sich erneuert, und hält das Konkurrenzdenken in ihnen für „fatal“, weil es diese Erneuerung blockiert.
 
+### → [[Zeitgeist/hr — Wir wollen mehr, Arbeit ohne Barrieren#Ein Film, den niemand haben wollte|hr — Wir wollen mehr. Arbeit ohne Barrieren]]
+
+Was nach der Schule kommt: Alma ist inklusiv zur Schule gegangen, und ihre Inklusion endet am Übergang in den Beruf. Sarah Baum hörte mit zehn in der Sonderschule, Lesen und Schreiben lerne sie nicht mehr, und lernte es doch; die jungen Leute bei abBi hatten nach der Schule alle eine Empfehlung für die Werkstatt.
+
 ---
 
 ## Weiterdenken

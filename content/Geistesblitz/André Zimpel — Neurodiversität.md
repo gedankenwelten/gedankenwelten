@@ -326,3 +326,6 @@ Zimpels Kritik der Normalverteilung hat dort ihren Schulfall: Nölte nennt es fa
 
 Krauthausen will Inklusion ohne die Lüge, alle könnten alles — und mit dem Recht auf Niederlagen.
 
+### → [[hr — Wir wollen mehr, Arbeit ohne Barrieren#Jeder kann was|hr — Wir wollen mehr. Arbeit ohne Barrieren]]
+
+In Sams Unterlagen stand, was er nicht kann; sein Arbeitgeber Theo Bloem fragt stattdessen: „Aber es geht darum, was können die?“ So unsere Einordnung: Das ist Zimpels Blick vom Defizit zur Fähigkeit, angekommen in einem Betrieb statt im Hörsaal.
