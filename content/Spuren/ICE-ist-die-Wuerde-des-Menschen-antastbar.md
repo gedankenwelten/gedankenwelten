@@ -15,7 +15,7 @@ status: offen
 konfidenz: 70%
 review-takt: 30-tage
 eroeffnet: 2026-10-11
-aktualisiert: 2026-11-28
+aktualisiert: 2026-12-03
 description: "Ein Kind als Köder an der Haustür, ein Mann im Käfig, Menschen in Länder geflogen, die nicht ihre sind. Wer Menschen zum Mittel macht, erntet, was er sät, und nennt es dann Beweis."
 ---
 
@@ -327,7 +327,7 @@ Rechtsmedizinisch als Tötung festgestellt ist bisher **ein** Fall.*
 <details><summary>Die 64 Namen, 2025 und 2026</summary>
 
 **2026**
-- 29.10. · Fran Gregory Portillo Zapata, 53, Venezuela · Karnes, TX, gestorben im Krankenhaus in San Antonio · Herzstillstand; die Tabelle von ICE nennt den 30.08., laut ICE-eigenem [Bericht](https://www.ice.gov/doclib/foia/reports/ddrFranPortilloZapata.pdf) der Tag seiner Festnahme; die Familie bestreitet, dass er chronisch krank war ([El Nacional](https://www.elnacional.com/2026/11/ice-confirma-muerte-de-venezolano-bajo-su-custodia-en-un-hospital-de-texas/))
+- 29.10. · Fran Gregory Portillo Zapata, 53, Venezuela · Karnes, TX, gestorben im Krankenhaus in San Antonio · Herzstillstand; die Tabelle von ICE nannte bis Ende November den 30.08. (seit 02.12. berichtigt auf den 29.10.), laut ICE-eigenem [Bericht](https://www.ice.gov/doclib/foia/reports/ddrFranPortilloZapata.pdf) der Tag seiner Festnahme; die Familie bestreitet, dass er chronisch krank war ([El Nacional](https://www.elnacional.com/2026/11/ice-confirma-muerte-de-venezolano-bajo-su-custodia-en-un-hospital-de-texas/))
 - 24.10. · Guillermo Pascual Verganza, 43, Guatemala · Otay Mesa, San Diego · leblos in einer Sicherungszelle; ICE meldete ihn unter einem anderen Namen, die Rechtsmedizin stellte ihn richtig ([KPBS](https://www.kpbs.org/news/border-immigration/2026/10/29/medical-examiner-corrects-id-of-man-who-died-in-ice-custody-at-otay-mesa-detention-center))
 - 23.10. · Luis Sandoval, 48, El Salvador · Folkston, GA · mit einer Schlinge um den Hals gefunden, Ursache wird untersucht ([ICE](https://www.ice.gov/news/releases/criminal-alien-el-salvador-dies-ice-custody-georgia))
 - 17.10. · Emiliano Andrade-Covarrubias, 56, Mexiko · Laredo, TX · leblos im Bett, Ursache unbekannt ([ICE](https://www.ice.gov/news/releases/criminal-alien-mexico-passes-away-ice-custody-texas))
@@ -692,6 +692,41 @@ Das vollständige Dossier mit Wortlaut, Rechtsprechung und Stimmen liegt bei den
 
 ## Verlauf
 
+### 2026-12-03 — ICEs eigene Prüfer: 23 von 29, und eine Deutung, die wir zurücknehmen (Konfidenz 70 % → 70 %)
+
+**Befund:** *(1) Die eigenen Prüfberichte* (erschienen am 06.11., im letzten Sweep übersehen). Der San Francisco
+Chronicle erhielt über das Auskunftsrecht 29 interne Prüfberichte von ICE zu Todesfällen in Haft zwischen Januar 2025
+und Januar 2026. In **23** Fällen stellten ICEs eigene Prüfer fest, dass die medizinische Versorgung *„deviated from
+safe limits of practice“*. Mindestens achtmal wurde die Wiederbelebung falsch oder gar nicht ausgeführt. Nur in drei der
+23 Fälle trug die Abweichung nach dem Urteil der Prüfer nicht direkt zum Tod bei. Das Ministerium antwortete, es gebe
+*„NO spike in deaths“* ([SF Chronicle, 06.11.](https://www.sfchronicle.com/us-world/article/ice-detainee-medical-care-investigations-22495407.php)).
+
+*(2) Die Tabelle ist berichtigt.* Die Todesliste von ICE (Stand 02.12.) führt Fran Portillo Zapata jetzt unter dem
+**29.10.2026**, im Haushaltsjahr 2027 ([ICE](https://www.ice.gov/detain/detainee-death-reporting)). Dort stehen für
+dieses Haushaltsjahr drei Namen: Zapata, Sandoval und „Jimenez-Gutierrez, Pasqual“, den die Rechtsmedizin als Guillermo
+Pascual Verganza richtiggestellt hatte. Emiliano Andrade-Covarrubias (gestorben am 17.10.) fehlt noch; die gesetzliche
+Frist für den Bericht beträgt 90 Tage.
+
+*(3) Luis Sandoval.* Nach dem Todesbericht von ICE hatte er eine Woche vor seinem Tod Suizidabsichten geäußert; eine
+Prüfung ergab „stable mood“, er kam nicht unter Suizidbeobachtung. Am Tag vor seinem Tod bekam er gegen Bauchschmerzen ein
+Antazidum ([The Current GA, 30.11.](https://thecurrentga.org/2026/11/30/immigrant-dies-at-georgias-largest-ice-detention-center-after-louisiana-transfer/),
+mit Verweis auf den [ICE-Bericht](https://www.ice.gov/doclib/foia/reports/ddrLuisSandoval.pdf)).
+
+*(4) Die Ausbildung.* Nach einem Bericht des Generalinspekteurs vom 02.12. erhielten 23 % der Abschiebebeamten im Dienst
+eine um bis zu 45 % gekürzte Präsenzausbildung, auch bei Festnahmetechniken, Schusswaffen und rechtlichen Befugnissen
+(Einzelheiten in der [[Spuren/USA-ICE-Einwanderungsvollzug-im-Schatten-der-Aufmerksamkeit|ICE-Spur]]).
+
+**Deutung:** Mit den Prüfberichten liegt zum ersten Mal ICEs eigene Bewertung vor, und sie trägt die Bedingung
+„Sterberate hoch“ von innen. **Zurückgenommen:** Am 28.11. stand hier, die falsch datierte Zeile habe „eine Richtung“,
+sie schiebe einen Toten in ein abgeschlossenes Jahr und halte das neue leer. ICE hat die Liste berichtigt; für eine
+Absicht gibt es keinen Beleg, und der Satz gilt nicht mehr. Die Konfidenz bleibt: Die Spur prüft die Folgen über die
+Zeit, und dazu kommt in diesem Fenster nichts Neues.
+
+**Gegenbeobachtung (Pflicht):** ICE hat seine Tabelle selbst berichtigt; der Fehler war offenbar ein Versehen. In 6 der
+29 Fälle fanden die Prüfer die Versorgung im sicheren Rahmen, in 3 weiteren keinen direkten Zusammenhang mit dem Tod.
+Dass ICE solche Berichte schreibt und über das Auskunftsrecht herausgibt, ist Aufsicht, die funktioniert. Neue Todesfälle
+im November haben wir in keiner lesbaren Quelle gefunden; das heißt nicht, dass es keine gab.
+
 ### 2026-11-28 — Sweep: vier Tote im Oktober, die erste Forschung zur Sicherheit (Konfidenz 70 % → 70 %)
 
 **Befund:** *(1) Sterben in Haft.* Im Oktober starben vier Menschen in ICE-Haft, die Namen stehen im Register. Einer
@@ -871,6 +906,11 @@ Gewaltunterbrecher wissenschaftlich schwach belegt.
 > - **28.11.2026:** Die Thanksgiving-Geschichte passte so gut zur These, dass sie zuerst geprüft werden musste. Sie
 >   hielt nicht, die weniger bekannte Weihnachtsszene schon. Snopes war schneller als wir. Wer eine Geschichte
 >   erzählt bekommt, die zur eigenen These passt, liest zuerst die Akte.
+> - **03.12.2026:** Am 28.11. stand eine Deutung mit Absicht („hat eine Richtung“) auf einem Fehler in einer Tabelle. ICE
+>   hat ihn berichtigt, und das gehört so sichtbar in die Spur wie die Deutung damals; darum ist sie im Verlauf
+>   ausdrücklich zurückgenommen. Wer Absicht aus Versehen liest, merkt es nur, wenn er nachsieht. Die zweite Lehre: Die
+>   Prüfberichte erschienen am 06.11. und fehlten im Sweep vom 28.11. Gesucht hatten wir nach neuen Toten, nicht nach
+>   Akten über die alten.
 > - **Wachpunkt:** Wenn Kriminalität und Gewalt dort, wo der Vollzug am härtesten ist, messbar sinken, gehört das hier
 >   hin, so prominent wie die Toten. Wenn sich die Kinder erholen, ebenso.
 

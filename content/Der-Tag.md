@@ -31,6 +31,14 @@ Drei, vier Sätze: was, woher, wozu.
 Die erste Note ist die große. Die Bestands-Notes werden über die Karte nach vorn geholt, nicht über ein
 hochgesetztes `aktualisiert:`.
 
+## 2026-12-03 · Internationaler Tag der Menschen mit Behinderungen
+
+1992 rief die Generalversammlung der Vereinten Nationen diesen Tag aus, damit die Würde und die Rechte behinderter Menschen nicht nur einmal im Jahr zur Sprache kommen. 2026 trägt er ein Jubiläum: Vor zwanzig Jahren, am 13. Dezember 2006, wurde die Behindertenrechtskonvention angenommen, in Deutschland gilt sie seit 2009. Sie verspricht unter anderem das Recht, den Lebensunterhalt durch frei gewählte Arbeit zu verdienen. Die Notes fragen, was aus diesem Versprechen geworden ist: in einer Werkstatt in Bethel, in einem Hörsaal in Lüneburg, in den Köpfen, die anders denken.
+
+- [[hr — Wir wollen mehr, Arbeit ohne Barrieren]]
+- [[Raul Krauthausen — Teilgabe statt Teilhabe]] — der Aktivist, der im Rollstuhl sitzt, fragt, wie eine Gesellschaft aussähe, in der Behinderte selbst etwas geben können
+- [[André Zimpel — Neurodiversität]] — der Hamburger Pädagoge zeigt, dass Autismus, ADHS und Down-Syndrom eigene Denkweisen sind
+
 ## 2026-12-02 · Internationaler Tag für die Abschaffung der Sklaverei
 
 Am 2. Dezember 1949 nahm die UN-Generalversammlung die Konvention gegen den Menschenhandel an; daran erinnert dieser Tag. In diesem Jahr ist es hundert Jahre her, dass in Genf das Sklavereiabkommen des Völkerbunds unterzeichnet wurde. Abgeschafft ist die Sklaverei trotzdem nicht: Für 2021 schätzt die Internationale Arbeitsorganisation rund 50 Millionen Menschen in Zwangsarbeit oder Zwangsehe, zehn Millionen mehr als fünf Jahre zuvor, und mehr als die Hälfte der Zwangsarbeit findet in Ländern mittleren und hohen Einkommens statt. Die Notes folgen einem Faden, der heute meist Schulden heißt: ein Kredit an einem Ziegelofen bei Lahore, eine Vermittlungsgebühr für einen Platz am Fließband in Deutschland.

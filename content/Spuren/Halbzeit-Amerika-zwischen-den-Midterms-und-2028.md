@@ -14,7 +14,7 @@ status: offen
 spur-art: beobachtung
 review-takt: 14-tage
 eroeffnet: 2026-10-29
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-03
 description: "Am 3. November hat Amerika seinen Kongress neu gewählt, und die Regierung hat verloren. Diese Spur stellt keine These auf. Sie schaut zu, ob die Wahl bis zur Übergabe hält und was ein Parlament tut, das wieder hinsehen darf."
 raetsel: "Das Passwort klebte am Schloss. Geöffnet hat trotzdem niemand."
 ---
@@ -144,7 +144,8 @@ Keine These, aber feste Stellen, an denen hingesehen wird. Jede gilt für **beid
 | **03.11.2026** | **Wahltag** | Repräsentantenhaus (435), Senat (35), Gouverneure, Volksabstimmungen (u. a. Prop 40) |
 | November | Auszählung, Nachzählungen | knappe Rennen, Gerichtsverfahren; Endstand Senat 56 zu 44 (17.11.) |
 | November/Dezember | Zertifizierung in den Staaten, Fristen je nach Landesrecht | Alaska zertifiziert am 23.11., Berufung des Justizministeriums am 19.11. fallen gelassen; Mississippi (8.031 Stimmen Abstand, Frist 03.12.); Minnesota 1 (Nachzählung, Zertifizierung 08.12.); Louisiana 5 und 6 (Stichwahl 12.12.) |
-| **11.12.2026** | **Haushaltsfrist** | Überbrückung oder Stillstand; Auflagen zum Iran-Krieg |
+| Dezember | Epstein-Gesetz beim Präsidenten | Unterschrift oder Veto (Überstimmung mit zwei Dritteln möglich) |
+| **11.12.2026** | **Haushaltsfrist** | Überbrückung oder Stillstand, im Gespräch bis Februar oder März 2027; Auflagen zum Iran-Krieg |
 | 14./15.12.2026 | G20-Gipfel in Doral | ob Putin kommt (offen, Kreml 26.11.) |
 | **03.01.2027, 12 Uhr** | **Neuer Kongress** | alte Mandate enden; Wahl des Speakers, Vereidigung |
 | 2027 | erste Vorladungen, Anhörungen, Haushalt | ob und wie der Kongress aufsieht |
@@ -312,6 +313,33 @@ den *„Bazillus“*, der *„in diesem Kulturkampf auch die Demokraten erfasst�
 ---
 
 ## Verlauf
+
+### 2026-12-03 — Schumer bleibt, ein Gesetz geht durch, der Haushalt hängt
+
+**Befund:** *Bis zur Übergabe.* Der scheidende Kongress beschloss den *Epstein Files Transparency Act II*, am 01.12.
+mit 419 zu 4 im Repräsentantenhaus, am 02.12. einstimmig im Senat, gegen den Einwand des Justizministeriums
+([NPR/Ideastream, 02.12.](https://www.ideastream.org/npr-news/2026-12-02/second-epstein-transparency-bill-heads-to-trump-after-a-unanimous-senate-vote);
+Einzelheiten in der Spur [[Spuren/Epstein-und-der-Schutz-von-Eliten|Epstein]]). Ob Trump unterschreibt,
+ist offen. Am 02.12. begnadigte er posthum den Boxer Joe Louis wegen dessen Steuerschulden
+([Guardian, 02.12.](https://www.theguardian.com/sport/2026/dec/02/trump-pardons-joe-louis)). Über den Haushalt, der am
+**11.12.** ausläuft, gibt es keine Einigung und noch keinen Abstimmungstermin; erwogen wird eine Verlängerung bis
+Februar oder März 2027. Strittig sind das Geld für das Militär und Auflagen für den Iran-Krieg. Die Republikanerin Susan
+Collins, Vorsitzende des Haushaltsausschusses im Senat, zeigte sich *„open to reasonable restrictions on the use of money
+from the supplemental for offensive operations in Iran“* ([USA Today, 02.12.](https://www.usatoday.com/story/news/2026/12/02/government-shutdown-update-2026-continuing-resolution-2027-when-will-congress-vote-status-chances-of/93051766007/),
+das Roll Call zitiert).
+
+*Danach, schon vorher.* Die Demokraten im Senat wählten am 01.12. Chuck Schumer mit **38 zu 12** gegen Chris Van
+Hollen erneut zu ihrem Fraktionsführer. Van Hollen hatten unter anderen Bernie Sanders, Elissa Slotkin und Jeff Merkley
+unterstützt, dazu mehrere neu gewählte Senatoren ([Guardian, 01.12.](https://www.theguardian.com/us-news/2026/dec/01/chuck-schumer-democrats-young-voters)).
+
+**Deutung:** Die Phase bis zur Übergabe verläuft bisher ohne Bruch, und der alte Kongress beschließt sogar mit großer
+Mehrheit gegen den Wunsch des Ministeriums. Die Begnadigung betrifft einen Fall von historischer Symbolik; von den am
+09.11. angekündigten *„tremendous numbers of pardons“* ist im Fenster noch nichts zu sehen.
+
+**Gegenbeobachtung:** Ein Gesetz wirkt erst mit der Unterschrift; ein Veto oder Schweigen des Weißen Hauses ist hier
+der eigentliche Test. Und die Wahl Schumers mit 38 zu 12 zeigt, dass die neue Mehrheit nicht geschlossen ist; das kann
+die Aufsicht ab Januar bremsen. Offen geblieben ist in diesem Sweep, ob Mississippi das Ergebnis zum 03.12. förmlich
+erklärt hat und ob in Alaska bis zu diesem Tag eine Anfechtung einging: Wir haben dazu nichts gefunden.
 
 ### 2026-11-29 — Alaska zertifiziert, die Klage fallen gelassen, die Akten im Blick
 
@@ -668,6 +696,9 @@ allen voran Koschi und das ZDF.
   haben wir nur aus zweiter Hand, über Al Jazeera. Die zweite Versuchung dieses Sweeps: Dass alles gehalten hat,
   liest sich gut, und darum liegt es nahe, die laufende Strafermittlung als Nachspiel zu behandeln. Sie ist eine
   offene Stelle.
+- **Der stille Übergang (03.12.).** Ein Übergang ohne Bruch hat keine Schlagzeile, darum wiegt er beim Lesen leichter,
+  als er ist. Dass die Zertifizierung gehalten hat, ist der eigentliche Befund der letzten vier Wochen. Umgekehrt liegt
+  es nahe, das einstimmige Epstein-Gesetz schon als Aufsicht zu verbuchen, die greift; unterschrieben ist es nicht.
 - **Ein Wort, das wir meiden.** „Manipulation“ benennt eine Absicht. Wo die Absicht nicht belegt ist, schreiben
   wir, was geschah: Klage, Liste, Durchsuchung, Werbespot.
 

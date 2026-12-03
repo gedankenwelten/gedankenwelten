@@ -10,10 +10,10 @@ tags:
   - geopolitik
   - year-2026
 status: offen
-konfidenz: 37%
+konfidenz: 35%
 review-takt: 90-tage
 eroeffnet: 2026-08-08
-aktualisiert: 2026-09-12
+aktualisiert: 2026-12-03
 presseschau_aktualisiert: 2026-09-12
 description: "Ein Milliardär nennt ein Datum und die Instrumente, an denen man ihn prüfen kann. Diese Spur nimmt ihn beim Wort — und rechnet damit, dass er sich irrt."
 ---
@@ -37,7 +37,7 @@ description: "Ein Milliardär nennt ein Datum und die Instrumente, an denen man 
 
 ## Die These
 
-> **Stand (Konfidenz 37 %):** Zwischen dem 3. November 2026 und dem 7. November 2028 wird die von Dalio benannte Abfolge in den von ihm selbst genannten Größen messbar sichtbar — lange Zinsen steigen gegenüber kurzen, der Dollar gibt nach, Gold zieht an, danach gerät der Aktienmarkt unter Druck — und/oder die Vereinigten Staaten greifen zu erkennbaren Maßnahmen finanzieller Repression.
+> **Stand (Konfidenz 35 %, seit 03.12.2026):** Zwischen dem 3. November 2026 und dem 7. November 2028 wird die von Dalio benannte Abfolge in den von ihm selbst genannten Größen messbar sichtbar — lange Zinsen steigen gegenüber kurzen, der Dollar gibt nach, Gold zieht an, danach gerät der Aktienmarkt unter Druck — und/oder die Vereinigten Staaten greifen zu erkennbaren Maßnahmen finanzieller Repression.
 
 Die These ist bewusst an **öffentlich abrufbaren Zeitreihen** falsifizierbar, nicht an Stimmungen. Jeder Befund dieser Spur muss von jedem selbst nachgerechnet werden können — FRED, das US-Finanzministerium, ein Goldkurs. Nichts hier darf auf mein Wort hin geglaubt werden müssen.
 
@@ -99,6 +99,52 @@ Diese Bedingungen werden nach Eröffnung **nicht aufgeweicht**. Wenn sie sich sp
 
 ## Verlauf
 
+### 2026-12-03 — Das Fenster ist offen, und die Kurve läuft weiter gegen Dalio (Konfidenz 37 % → 35 %)
+
+**Befund (nachgerechnet am 03.12.2026, alle Werte öffentlich abrufbar):**
+
+| Größe | Start 06.08. | 03.11. (Fenster auf) | Stand | Schwelle |
+|---|---|---|---|---|
+| Rendite 10J ([DGS10](https://fred.stlouisfed.org/series/DGS10)) | 4,69 % | 4,95 % | **5,06 %** (01.12.); Höchstwert seit 12.09.: 5,31 % am 05.10. | ≥ 5,69 % |
+| Rendite 2J ([DGS2](https://fred.stlouisfed.org/series/DGS2)) | 4,25 % | 4,61 % | **4,84 %** (01.12.) | — |
+| Zinsstruktur 10J−2J ([T10Y2Y](https://fred.stlouisfed.org/series/T10Y2Y)) | +0,46 pp | +0,34 pp | **+0,21 pp** (02.12.); Tief +0,19 am 30.11. | ≥ +1,46 pp |
+| Dollar breit ([DTWEXBGS](https://fred.stlouisfed.org/series/DTWEXBGS)) | 119,70 | 121,81 | **123,99** (27.11.), +3,6 % | ≤ 107,70 |
+| Gold je Unze | 4.399,70 USD | — | **~3.715 USD** (03.12., [Kitco](https://www.kitco.com/charts/gold)), −15,6 % | ≥ 5.500 USD |
+| Staatsschuld ([Debt to the Penny](https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/debt-to-the-penny)) | 39,89 Bio. | 40,55 Bio. | **40,85 Bio.** (01.12.) | — |
+
+Die übrigen Bedingungen: Die niedrigsten Bid-to-Cover-Werte (Verhältnis der Gebote zum angebotenen Volumen) im
+Fenster lagen bei **2,36** für die 30-jährige Anleihe am 12.11. und **2,46** für die 10-jährige am 10.11.
+([TreasuryDirect](https://www.treasurydirect.gov/TA_WS/securities/auctioned?format=json&type=Bond&days=120)); keiner
+lag unter 2,0. Einen Beschluss zu finanzieller Repression haben wir nicht gefunden. Die Fed hob am **16.09.** den
+Leitzins auf 3,75 bis 4 % an ([FOMC](https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm));
+am 28.10. hielt sie ihn, zwei Mitglieder wollten erhöhen ([FOMC](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm)).
+Für die Sitzung am 08./09.12. wird laut Guardian weitgehend eine zweite Erhöhung erwartet; der PCE-Preisindex stieg im
+Oktober auf 3,8 %, *„amid soaring energy prices“* ([Guardian, 25.11.](https://www.theguardian.com/business/2026/nov/25/consumer-prices-september-october-energy-inflation)).
+Das Haushaltsjahr 2026 schloss mit einem Defizit von **1,99 Bio. Dollar** (Monthly Treasury Statement), nach der CBO
+**6,2 % des BIP**, gelesen in der Wiedergabe des American Action Forum
+([AAF](https://www.americanactionforum.org/insight/cbo-fy-2026-budget-deficit-totaled-2-trillion/); cbo.gov selbst war
+für uns gesperrt). Die Zinsen auf die Staatsschuld stiegen brutto auf **1,36 Bio. Dollar**, nach 1,22 Bio. im Vorjahr
+(+11,9 %, Monthly Treasury Statement, Tabelle 5).
+
+**Deutung:** Seit dem 03.11. zählen die Daten. Dalios Abfolge beginnt damit, dass die langen Zinsen gegenüber den kurzen
+steigen, *„while trying to keep short rates down“*. Eingetreten ist das Gegenteil: Die Fed erhöht, die kurzen Zinsen
+steigen schneller als die langen, und die Zinsstruktur ist so eng wie nie seit Beginn der Spur. Der Dollar ist
+gestiegen statt gefallen, Gold liegt 15 % unter dem Startwert. Drei der vier Marktsignale in Dalios Reihenfolge laufen
+gegen ihn. Die Arithmetik läuft in seine Richtung: Defizit über 6 %, Zinslast +12 %, Schuld über 40 Billionen. Zwei
+Punkte runter, nicht mehr, weil ein Teil der Bewegung am Krieg hängt.
+
+**Offene Frage zur Kalt-Bedingung:** Diese Spur hat den Iran-Krieg bisher nicht erwähnt. Die Kalt-Bedingung greift,
+wenn ein Schock von der Größe eines großen Krieges das Bild so dominiert, dass sich der Schuldenmechanismus nicht mehr
+isolieren lässt. Energiepreise, Zinserhöhungen und der starke Dollar hängen zum Teil an diesem Krieg. Nach unserem
+Stand dominiert er das Bild noch nicht so weit; die Frage wird beim Review am 11.12. neu entschieden, und bis dahin
+steht sie hier offen.
+
+**Gegenbeobachtung (Pflicht):** (1) Wer die Zeitreihe gegen Dalio liest, liest zum Teil den Krieg mit: Die
+Energieinflation erklärt einen Teil der Zinserhöhungen und des starken Dollars. (2) Eine flache Kurve bei hohem Niveau
+kann sich steil aufstellen, sobald die Fed umschwenkt; Dalio beschreibt ausdrücklich eine stagflationäre Lage, die sie
+schwer steuern kann. (3) Auch die Widerlegung rückt weiter weg: Sie verlangt am Ende ein Defizit von höchstens 5,9 % und
+eine 10-jährige Rendite von höchstens 5,19 %. Das Defizit liegt bei 6,2 %, die Rendite stand im Oktober bei 5,31 %.
+
 ### 2026-09-12 — Presseschau: die Kurve läuft in die falsche Richtung (Konfidenz 40 % → 37 %)
 
 **Befund (nachgerechnet am 12.09.2026, alle Werte öffentlich abrufbar):**
@@ -130,6 +176,22 @@ Anlass des Nachrechnens war eine dichte Berichtswoche: El País meldet am 12.09.
 ## Gleichmut-Spiegel
 
 *Selbst-Audit bei jedem Sweep. Anattā auf die eigene Überzeugung angewandt.*
+
+### 2026-12-03 — als das Fenster aufging
+
+**Was habe ich kleiner gemacht, als es ist?** Den Goldkurs vor der Eröffnung. Gold erreichte am 28.01.2026 mit
+5.589,38 Dollar je Unze seinen bisherigen Höchststand ([Kitco](https://www.kitco.com/charts/gold)). Bei Eröffnung lag
+es also schon rund 21 % darunter und hatte die Bestätigungsschwelle von 5.500 Dollar vor dem Fenster einmal
+überschritten. Der Satz vom 08.08., einer seiner Indikatoren habe sich bereits erheblich bewegt, war richtig, aber
+unvollständig: Die Bewegung lief zum Zeitpunkt der Eröffnung schon zurück. Das hätte bei Eröffnung dastehen müssen.
+
+**Welche Zahl hat sich unter mir verschoben?** Das Defizit 2025 führt die CBO inzwischen mit 5,8 % statt 5,9 % des
+BIP, so die Wiedergabe des American Action Forum, vermutlich nach einer Revision des BIP. Die registrierte Schwelle der
+Widerlegung bleibt bei 5,9 %. Sie wird nicht nachgezogen, auch nicht in die Richtung, die sie leichter erreichbar
+machte.
+
+**Wo trage ich etwas nicht mit?** Den Krieg. Er kam in dieser Spur bis heute nicht vor. Wer die Zeitreihe ohne ihn
+liest, gibt Dalio wie seinen Gegnern zu viel Gewicht. Darum steht er jetzt als offene Frage im Verlauf.
 
 ### 2026-09-12 — nach dem ersten Nachrechnen
 

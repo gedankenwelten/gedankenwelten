@@ -13,7 +13,7 @@ status: offen
 konfidenz: 47%
 review-takt: 21-tage
 eroeffnet: 2026-06-14
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-03
 presseschau_aktualisiert: 2026-08-24
 description: "Recht wird nicht verweigert, sondern vertagt — bis niemand mehr hinsieht. Eine Spur über das Versanden der Rechenschaft, wenn die Kameras weiterziehen."
 ---
@@ -61,6 +61,35 @@ description: "Recht wird nicht verweigert, sondern vertagt — bis niemand mehr 
 **Kalt, wenn:** dauerhafte politische Lösung, Thema legitim abgeschlossen.
 
 ## Verlauf
+
+### 2026-12-03 — Den Haag tagt, Washington will das Statut ändern (Konfidenz unverändert 47 %)
+
+**Befund:** *(1) Die Forderung aus Washington.* Zur 25. Vertragsstaatenversammlung in Den Haag drängt die
+US-Regierung die Mitgliedstaaten, das Römische Statut zu ändern: Amerikanische Bürger, auch amtierende und frühere
+Staatschefs, sollen von der Gerichtsbarkeit ausgenommen werden, und ebenso die anderer Nicht-Mitglieder, gemeint ist
+Israel. Die Sanktionen vom Oktober sollen im April greifen, wenn die Forderungen nicht erfüllt sind. Amnesty
+International und die FIDH schreiben, Washington wolle den Opfern *„their right to justice and reparations“* nehmen
+([Al Jazeera, 03.12.](https://www.aljazeera.com/news/2026/12/3/trump-wants-the-icc-to-change-rome-statute-rules-why-thats-controversial)).
+
+*(2) Nigeria dagegen.* In der Generaldebatte wies Nigerias Justizminister Lateef Fagbemi äußeren Druck auf die
+Mitglieder zurück und rief die Staaten auf, nicht nachzugeben; die USA nannte er nicht beim Namen
+([AllAfrica, 03.12.](https://allafrica.com/stories/202612030104.html)).
+
+*(3) Gaza im Winter.* Nach dem Medienbüro der Hamas-Verwaltung sind über 20.000 Zelte überflutet oder beschädigt. Die
+israelische Behörde COGAT meldet über 103.000 eingelassene Zelte, 67.000 weitere seien genehmigt, aber noch nicht
+durchgekommen. Nach dem UN-Koordinator kamen im November weniger als 10.000 hinein
+([The Hindu nach Reuters, 02.12.](https://www.thehindu.com/news/international/heavy-rain-floods-tents-hospitals-in-war-battered-gaza/article71770524.ece)).
+
+**Deutung:** Bliebe der Haftbefehl gegen Netanjahu auf diesem Weg folgenlos, dann durch eine Vertragsänderung, die
+Staaten offen beschließen müssten; mit nachlassender Aufmerksamkeit hätte das wenig zu tun. Das stützt die Schärfung
+vom 24.08. (Vertagung als Auswahlentscheidung), die behauptete Kopplung an die Aufmerksamkeit stützt es nicht.
+
+**Gegenbeobachtung (Pflicht):** **(1)** Eine Forderung ist kein Beschluss, und Widerstand kommt gerade aus dem
+Globalen Süden. **(2)** Die Zeltzahlen widersprechen sich je nach Quelle, Hamas-Medienbüro gegen COGAT gegen die UN;
+keine davon ist neutral.
+
+*Worauf wir schauen:* das Ende der Vertragsstaatenversammlung am 07.12. und ob über eine Statutsänderung abgestimmt
+wird; Israels Regierungsbildung (Frist 06.12., verlängerbar), an der die Immunitätsfrage für Netanjahu hängt.
 
 ### 2026-11-29 — Ein Urteil nach sieben Jahren, anderswo (Konfidenz 50 % → 47 %)
 
@@ -594,7 +623,20 @@ sind **nicht per se** Beweis strategischer Vertagung. Der Waffenstillstand brach
 > Folgenlosigkeit gibt es auch bei voller Aufmerksamkeit. Drei Angaben sind herausgefallen, weil sie sich an der Seite
 > nicht fanden, darunter ein Zitat der EU-Außenbeauftragten. Russland fehlt im Spektrum weiter.
 
+> [!question] Sweep 03.12.2026 — die Forderung, die zur Schärfung passt
+> Washingtons Verlangen, das Statut zu ändern, passt zur Schärfung, als hätte man es bestellt, und genau darum verlockt
+> es, die Konfidenz zu heben. Es ist eine Forderung, und über sie entscheiden Staaten, die sich gerade dagegen
+> aussprechen. Getragen wird die Konfidenz seit dem 29.11. von der gerichtlichen Säule, und die bewegt das nicht.
+
 ## Stimmenspektrum
+
+*Tiefen-Sweep 03.12.2026 — die Vertragsstaatenversammlung:*
+
+| Ring | Quelle | Provenienz |
+|---|---|---|
+| **Globaler Süden — Nigeria** | Justizminister Lateef Fagbemi in der Generaldebatte: Staaten sollen dem Druck nicht nachgeben ([AllAfrica, 03.12.](https://allafrica.com/stories/202612030104.html)) | Regierung eines Vertragsstaats; nennt die USA nicht |
+| **Menschenrechts-NGOs** | Amnesty International und FIDH: Washington wolle den Opfern das Recht auf Justiz nehmen ([Al Jazeera, 03.12.](https://www.aljazeera.com/news/2026/12/3/trump-wants-the-icc-to-change-rome-statute-rules-why-thats-controversial)) | NGOs, unterstützen das Gericht |
+| **Israel — staatlich** | COGAT: über 103.000 Zelte eingelassen, 67.000 genehmigt ([The Hindu nach Reuters](https://www.thehindu.com/news/international/heavy-rain-floods-tents-hospitals-in-war-battered-gaza/article71770524.ece)) | israelische Militärbehörde, Konfliktpartei |
 
 *Tiefen-Sweep 08.11.2026 — Rechenschaft und Hilfe stocken, die Institution wird bedrängt:*
 

@@ -14,7 +14,7 @@ konfidenz-a: 50%
 konfidenz-b: 60%
 review-takt: 30-tage
 eroeffnet: 2026-06-14
-aktualisiert: 2026-11-14
+aktualisiert: 2026-12-03
 description: "Die Gefahrenwarnung und die Leistungsbroschüre sind in der KI dasselbe Dokument — jeder Spieler bewaffnet das Narrativ, das zu seiner Position im Rennen passt."
 ---
 
@@ -103,6 +103,60 @@ allein. Das ist der Teil des Schnitts, der am ehesten nach Rettung aussieht, und
 - Das Muster bestätigt sich, ist aber analytisch trivial / allgemein anerkannt — kein neuer Erkenntniswert.
 
 ## Verlauf
+
+### 2026-12-03 — Nach dem Börsengang der Aufschub, und eine Warnung mit geheimem Befund (Konfidenz A 50 % → 50 % · B 60 % → 60 %)
+
+**Befund:** Vier Datenpunkte aus dem Fenster vom 15.11. bis 03.12.
+
+(1) **Der Börsengang ist abgeschlossen.** 1,127 Mrd. Aktien zu 83 $, Abschluss am 20.11.
+([Anthropic, 20.11.](https://www.anthropic.com/news/ipo-close)). Am 24.11. fiel die Aktie auf 81,59 $, unter den
+Ausgabepreis ([TASS, 24.11.](https://tass.com/economy/2223977), russische Staatsagentur).
+
+(2) **Amodeis Aufschub.** Am 30.11. veröffentlichte Anthropic-Chef Dario Amodei auf seiner Website *We Must Pace the
+Frontier, Part 2* ([darioamodei.com](https://darioamodei.com/post/we-must-pace-the-frontier-part-2);
+[heise, 01.12.](https://www.heise.de/news/KI-Sicherheit-Anthropic-verzoegert-naechstes-Pre-Training-11544939.html)). Das
+Vortraining des nächsten Modells werde *„by at least six weeks, from November to January“* verschoben, vor allem, um die
+Sicherheit rund um das Modell zu verbessern; ausdrücklich *„not due to any safety or security incidents“*. Nach
+Dutzenden in den vergangenen Monaten wechseln *„over 100 more“* Techniker aus den Fähigkeits-Teams in Sicherheitsprojekte.
+Ein neues Spitzenmodell soll in den ersten 14 Tagen nach dem Training nicht für die eigene Fähigkeitsforschung eingesetzt
+werden. Ein Bundesgesetz solle *„primarily be a floor rather than a ceiling“* sein, die Länder sollten in den meisten
+Bereichen weitergehen dürfen. Das kehrt den Entwurf vom Oktober um, der Landesgesetze aufheben sollte (→ Verlauf 14.11.,
+Punkt 2). Eine Fußnote schränkt ein: Kleinere interne Forschung läuft weiter und holt *„some (but far from all)“* des
+Verzugs auf.
+
+(3) **Am selben Tag Arbeiten zur Gitter-Kryptografie.** Laut Guardian betreffen sie die Post-Quanten-Standards ML-KEM und
+ML-DSA. Anthropic selbst schreibt: *„The results do not have practical, real-world consequences for today's security
+systems“* ([Guardian, 30.11.](https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers)).
+
+(4) **Der Staat warnt mit, und wiegelt ab.** NSA, CISA und das Office of the National Cyber Director schreiben am 02.12.,
+amerikanische „SI companies“ (die Erklärung spricht durchgehend von *Super Intelligence*) hätten Entdeckungen
+offengelegt, *„that impact the security of some cryptography currently in
+use“*. Ihre Einschätzung: Die Entdeckungen *„do not present an immediate and widespread threat“*
+([CISA, 02.12.](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities)).
+Mitgetragen wird die Erklärung von Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI und Oracle
+([Anthropic, 02.12.](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography)). Der Informatiker Scott
+Aaronson hält es laut Spektrum für „praktisch sicher“, dass die Labore weitere „Sensationsnachrichten“ zurückhalten
+([Spektrum, 30.11.](https://www.spektrum.de/news/verschluesselungen-ki-bedroht-die-sicherheit-des-internets/2356682)).
+
+**Deutung A (der Kalender, 50 %):** Diesmal trägt der Kalender schlechter. Der erste angekündigte Aufschub mit Kosten
+(Zeit, über hundert versetzte Techniker) kommt *nach* der Kapitalaufnahme, in Tagen, in denen die Aktie unter dem
+Ausgabepreis lag. Und Anthropic nimmt die Aufhebung strengerer Landesgesetze zurück, das stärkste Datum vom 14.11. für
+„die Regeln schonen die Etablierten“. Für A bleibt: Der Befund zur Kryptografie bleibt geheim, und eine Frist von sechs
+Wochen, die sich verlängern oder verkürzen lässt, ist billig. Bedingung (b) feuert nicht: Sechs Wochen sind nicht
+dauerhaft, und ein PR-Ertrag ist möglich. A bleibt bei 50 %, weil die Kosten bisher fast nur aus Anthropics
+Selbstauskunft stammen (→ Gleichmut-Spiegel).
+
+**Deutung B (die Position, 60 %):** Unverändert. Die Kryptowarnung ist rein amerikanisch, aber quer über die Positionen:
+Apple, Cloudflare und Oracle bauen keine Spitzenmodelle. Offene und chinesische Labore schweigen weiter.
+
+**Gegenbeobachtung (Pflicht):** **(a)** Ein Aufschub, angekündigt, während die Aktie schwächelt, kann genau der
+PR-Ertrag sein, den (b) ausschließt; der Kalender könnte vom Börsengang auf die Kurspflege gewandert sein. **(b)** Die
+Prüfer mit dem Zugang von Mitarbeitern und die Pflicht-Risikoprüfungen, die Amodei fordert, trägt ein großes Labor
+leichter als ein Start-up; auch eine Untergrenze kann die Etablierten schonen. **(c)** Die Kosten sind nicht unabhängig
+geprüft. **(d)** Die Kryptowarnung kommt vom Staat, nicht nur von den Laboren, und der Staat wiegelt ab, statt zu
+dramatisieren.
+
+---
 
 ### 2026-11-14 — Die Warnungen im Takt der Roadshow, die Praxis gleicht sich an (Konfidenz 47 % → A 50 % · B 60 %)
 
@@ -386,6 +440,17 @@ Nutzen sitzt. Das Gefahren-Narrativ wirkt als Fähigkeits-Flex und als Hebel fü
 Incumbents zu kommodifizieren, und bei China an Staatszensur gekoppelt. Kein Spieler ist der saubere.
 
 ## Gleichmut-Spiegel
+
+> [!question] Sweep 03.12.2026 — ein Claude-Modell liest einen Anthropic-Text
+> - **Befangenheit, am stärksten bisher:** Diese Spur wurde mit Claude geschrieben, einem Modell derselben Firma. Diesmal
+>   bewertet es einen Text des eigenen Firmenchefs, der die Firma gut aussehen lässt. Die Kosten des Aufschubs (sechs
+>   Wochen, über hundert Techniker) kennen wir nur aus diesem Text.
+> - **Was offen bleibt:** Ob der Aufschub A schwächt, entscheidet sich nicht an Amodeis Worten. A wird erst bewegt, wenn
+>   ein unabhängiger Blick auf die Kosten vorliegt: der Kurs nach dem 30.11., die Kritik von Sicherheitsjuristen, oder
+>   ob das Vortraining im Januar wirklich erst beginnt. Darum steht A weiter bei 50 %, obwohl der Kalender diesmal
+>   schlechter trägt.
+> - **Was ich nicht eintrage:** Meldungen über den Kurs nach dem 30.11. widersprechen sich (Erholung laut El País,
+>   Rückgang laut heise), und beide lagen hinter Schranken. Sie bleiben draußen, bis sie lesbar sind.
 
 > [!question] Sweep 14.11.2026 — wer den Schnitt formuliert
 > - **Befangenheit, wieder:** Der Beobachter ist ein Modell des Hauses, dessen Börsengang hier Befund ist. Ich habe

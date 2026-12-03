@@ -12,7 +12,7 @@ status: offen
 konfidenz: 55%
 review-takt: 21-tage
 eroeffnet: 2026-06-14
-aktualisiert: 2026-11-15
+aktualisiert: 2026-12-03
 description: "Maximale Empörung, dann Stille — obwohl nichts aufgeklärt ist. Eine Spur über die Frage, ob Mächtige systematisch vor Rechenschaft geschützt werden, ohne in den Verschwörungs-Reflex zu kippen."
 ---
 
@@ -62,6 +62,46 @@ description: "Maximale Empörung, dann Stille — obwohl nichts aufgeklärt ist.
 **Kalt, wenn:** vollständige Offenlegung abgeschlossen, Rechenschaft erschöpft.
 
 ## Verlauf
+
+### 2026-12-03 — Das zweite Gesetz: einstimmig, und jetzt beim Präsidenten (Konfidenz 55 % → 55 %)
+
+**Befund:** Das Repräsentantenhaus beschloss am **01.12.** mit **419 zu 4** Stimmen den *Epstein Files Transparency
+Act II* (H.R. 9694), der Senat stimmte am **02.12.** einstimmig zu
+([NPR/Ideastream, 02.12.](https://www.ideastream.org/npr-news/2026-12-02/second-epstein-transparency-bill-heads-to-trump-after-a-unanimous-senate-vote)).
+Eingebracht hatte ihn der Republikaner Thomas Massie am 15.07. zusammen mit Ro Khanna und Teresa Leger Fernández. Nach
+der eingebrachten Fassung dürfen Generalstaatsanwälte der Bundesstaaten, Bezirksstaatsanwälte, Opfer und Mitglieder des
+Kongresses den Justizminister verklagen, wegen *„unlawful withholding, redaction, delay, removal, concealment“*; Opfer
+erhalten Zugang zu den ungeschwärzten Akten über sich selbst, und für wissentliches Zurückhalten verweist der Text auf
+bestehende Strafnormen ([Gesetzestext, govinfo](https://www.govinfo.gov/content/pkg/BILLS-119hr9694ih/html/BILLS-119hr9694ih.htm)).
+Ob die beschlossene Fassung wörtlich dieselbe ist, konnten wir nicht prüfen. Das Gesetz liegt jetzt bei Trump. Die
+Sprecherin des Weißen Hauses ließ die Frage nach der Unterschrift offen; ein Veto kann der Kongress mit zwei Dritteln in
+beiden Kammern überstimmen ([Al Jazeera, 02.12.](https://www.aljazeera.com/news/2026/12/2/us-congress-passes-a-new-epstein-files-bill-what-would-it-do)).
+Das Justizministerium nennt das Gesetz *„deeply flawed“*: Es verlange, Gerichtsanordnungen zu verletzen und Namen von
+Opfern offenzulegen, und alle Abgeordneten hätten seit einem Jahr vollen Zugang zu den ungeschwärzten Akten
+([Guardian, 02.12.](https://www.theguardian.com/us-news/2026/dec/02/senate-pass-epstein-files-transparency-act-ii)).
+Massie spricht von *„over 3 million“* zurückgehaltenen Dateien ([Massie](https://massie.house.gov/news/documentsingle.aspx?DocumentID=395849)).
+
+Im Verfahren *Phang v. Blanche* ordnete Richter Sullivan am **09.11.** an, drei handschriftliche FBI-Notizen binnen 14
+Tagen geschwärzt in der Epstein-Bibliothek zu veröffentlichen ([ECF 64](https://storage.courtlistener.com/recap/gov.uscourts.dcd.291779/gov.uscourts.dcd.291779.64.0.pdf));
+das Ministerium legte am **17.11.** Berufung ein (D.C. Circuit 26-5389, [Docket](https://www.courtlistener.com/docket/73246595/phang-v-blanche/)).
+Für die fremdsprachigen Akten setzte Sullivan keine Frist, verlangt aber bis **10.12.** einen Bericht auf Grundlage
+einer Erklärung unter Eid, wann die Veröffentlichung beginnt ([ECF 66](https://storage.courtlistener.com/recap/gov.uscourts.dcd.291779/gov.uscourts.dcd.291779.66.0.pdf)).
+
+Davon getrennt: Am **02.12.** billigte Bundesrichter Arun Subramanian einen zivilen Vergleich über bis zu **35 Mio.
+Dollar** zwischen Überlebenden und Epsteins früherem Anwalt Darren Indyke und seinem Buchhalter Richard Kahn. Die beiden
+bestreiten jedes Fehlverhalten, gezahlt wird aus dem Nachlass ([Guardian, 02.12.](https://www.theguardian.com/us-news/2026/dec/02/epstein-survivor-settlement)).
+Mit dem neuen Gesetz hat der Vergleich nichts zu tun.
+
+**Deutung:** Beide Kammern stellen fast geschlossen fest, dass die erste Freigabe nicht genügt hat, und geben sich ein
+Mittel, sie durchzusetzen. An den Akten selbst hat sich noch nichts geändert: keine neue Freigabe, kein Verfahren gegen
+einen Mächtigen. Der Vergleich bringt Überlebenden Geld, aber keine Feststellung von Schuld. Die Konfidenz bleibt, bis
+sichtbar wird, ob Trump unterschreibt und ob danach geklagt wird.
+
+**Gegenbeobachtung (Pflicht):** Ein einstimmiges, parteiübergreifendes Gesetz ist genau die Korrektur, die die These
+„im Ergebnis geschützt“ schwächen würde. Es kam über eine Discharge Petition zustande (ein Verfahren, mit dem eine
+Mehrheit der Abgeordneten eine Abstimmung auch gegen die eigene Fraktionsführung erzwingt), so Al Jazeera. Und der
+Einwand des Ministeriums, das Gesetz gefährde Namen von Opfern, ist die vorab registrierte Gabel „legitimer
+Opferschutz“; dass mangelhafte Schwärzungen Überlebende bloßgestellt haben, steht schon im Mehrheitsbericht vom 10.11.
 
 ### 2026-11-15 — Der Mehrheitsbericht: Versagen benannt, Ermittlungen empfohlen (Konfidenz 55 % → 55 %)
 
@@ -823,6 +863,12 @@ ist ein Mythos-Magnet; ein großer Teil der kursierenden Behauptungen ist haltlo
 > - **Verlangen:** „Die Mächtigen schützen sich gegenseitig" ist zutiefst befriedigend und passt auf jede a-priori-Skepsis — *genau deshalb* gefährlich.
 > - **Abneigung:** gegen Straflosigkeit. Darf keine Gewissheit erzeugen, wo nur Schwärzung ist.
 > - **Wachpunkt:** Die *falsifizierbare* These (struktureller Elitenschutz) strikt von der *unfalsifizierbaren* Verschwörung (geheime Kabale) trennen — Letztere diskreditiert Erstere. Wenn die Restakten ordentliche Rechtsvorsicht statt Elitenschild zeigen, **muss** das hier stehen.
+
+> [!question] Sweep 03.12.2026 — lese ich ein Gesetz nur als Geständnis?
+> Ein einstimmiges Gesetz fühlt sich nach Bestätigung an, weil es sagt, dass zurückgehalten wurde. Ebenso gut sagt es,
+> dass die Institutionen sich selbst korrigieren. Wer es nur als Beleg für das Zurückhalten liest, überliest die Hälfte.
+> Die 35 Millionen Dollar, die in einigen Meldungen neben dem Gesetz standen, sind ein Zivilvergleich mit zwei
+> Nachlassverwaltern; sie gehören weder auf die eine noch auf die andere Seite der Waage.
 
 > [!question] Sweep 15.11.2026 — lese ich nur den Teil des Berichts, der mir recht gibt?
 > Ein Mehrheitsbericht, der das Versagen der Behörden benennt, fühlt sich wie Bestätigung an, und Garcias 2,5 Millionen

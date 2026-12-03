@@ -15,7 +15,7 @@ status: offen
 konfidenz: 60%
 review-takt: 30-tage
 eroeffnet: 2026-09-27
-aktualisiert: 2026-11-15
+aktualisiert: 2026-12-03
 description: "Die Linke ist keine antisemitische Partei. Offen ist, ob sie duldet, was in ihrem Namen gesagt wird, und diese Frage entscheidet sich in Berlin."
 ---
 
@@ -38,7 +38,7 @@ description: "Die Linke ist keine antisemitische Partei. Offen ist, ob sie dulde
 
 ## Die These
 
-> **Stand (Konfidenz 60 %, eröffnet 27.09.2026, zuletzt geprüft 15.11.2026):** Die Linke **duldet in Berlin Antisemitismus in ihren Reihen.** Sie ist nach dem vorregistrierten Maßstab keine antisemitische Partei (Stufe A nicht erfüllt), aber ihr **Berliner Landesverband** steht auf **Stufe B**: Er ist im Sinne der britischen Gleichstellungsbehörde *verantwortlich* für Antisemitismus in seinen Reihen, weil er Positionen seiner Gliederungen und Mandatsträger duldet, ohne daraus Konsequenzen zu ziehen. Die Bundespartei lag bei der Anlage näher an Stufe C: Sie hat ein Problem, und sie handelte, wenn auch zögerlich. Nach dem Sweep vom 4. Oktober steht sie zwischen B und C.
+> **Stand (Konfidenz 60 %, eröffnet 27.09.2026, zuletzt geprüft 03.12.2026):** Die Linke **duldet in Berlin Antisemitismus in ihren Reihen.** Sie ist nach dem vorregistrierten Maßstab keine antisemitische Partei (Stufe A nicht erfüllt), aber ihr **Berliner Landesverband** steht auf **Stufe B**: Er ist im Sinne der britischen Gleichstellungsbehörde *verantwortlich* für Antisemitismus in seinen Reihen, weil er Positionen seiner Gliederungen und Mandatsträger duldet, ohne daraus Konsequenzen zu ziehen. Die Bundespartei lag bei der Anlage näher an Stufe C: Sie hat ein Problem, und sie handelte, wenn auch zögerlich. Nach dem Sweep vom 4. Oktober steht sie zwischen B und C.
 
 Die These ist an der **Praxis** falsifizierbar. Ob einzelne Mitglieder antisemitisch denken, ist nicht die Frage; das gibt es in jeder Partei. Die Frage ist, was die Partei mit denen macht, die in ihrem Namen sprechen. Wer sie wählt, kann keine Partei steuern; wem sie eine Bühne, ein Mandat oder Rückhalt gibt, schon.
 
@@ -97,6 +97,51 @@ davon unberührt und würde nach den vier Schritten geprüft.
 **Sonderregel zur Querachse:** Die Messung der Berichterstattung (unten) darf die Stufe weder heben noch senken. Eine laute Kampagne macht einen Vorwurf weder wahr noch falsch.
 
 ## Verlauf
+
+### 2026-12-03 — Der Ausschluss ist vollzogen, die vier Schritte stehen still (Konfidenz 60 % → 60 %)
+
+*Fenster 15.11.–03.12. Gezählt nach der Zählregel vom 20.10.: Der Fraktionsausschluss ist ein Befund unter Kriterium 5,
+kein Schritt.*
+
+**Befund:**
+
+**Konsequenz (Kriterium 5).** Am 24.11. schloss die Linksfraktion im Abgeordnetenhaus Vanessa Emde aus, mit 33 von 43
+anwesenden Stimmen bei 6 Gegenstimmen und 4 Enthaltungen; nötig waren 30. Der Fraktionsvorsitzende Tobias Schulze sagte,
+der Ausschluss beziehe sich auf das fehlende Vertrauensverhältnis, *„explizit nicht darauf, dass jemand von außen diesen
+Ausschluss gefordert hätte“*. Die Landesvorsitzende Kerstin Wolter betonte, er ändere nichts an der Position der
+Fraktion zu Palästina ([taz, 24.11.](https://taz.de/Berliner-Linke-hat-entschieden/!6232905/)). SPD-Landeschef Steffen
+Krach sagte drei Tage später, bei weiteren als antisemitisch empfundenen Äußerungen *„wird es wieder Ausschlüsse geben,
+das ist klar vereinbart“* ([taz, 27.11.](https://taz.de/Nach-Rauswurf-von-Vanessa-Emde/!6233339/)).
+
+**Amtsträger und Gliederungen (Kriterium 3).** Der Bezirksverband Neukölln schrieb in einer Pressemitteilung,
+der Ausschluss sei *„ein schwerer politischer Fehler“*, er folge *„auf eine wochenlange Kampagne, in der falsche
+Antisemitismusvorwürfe instrumentalisiert wurden“*. Emde, die als Fraktionslose im Parlament bleibt, rief solidarische
+Mitglieder auf, die Partei nicht zu verlassen: *„wir werden uns organisieren“* (taz, 24.11.).
+
+**Die Koalition.** Ein Koalitionsvertrag liegt nicht vor. Seit dem 01.12. führt eine 24-köpfige Dachgruppe die
+Ergebnisse von 14 Facharbeitsgruppen zusammen. Eralp könnte frühestens am 28.01. gewählt werden; das SPD-Mitgliedervotum
+endet Mitte Januar, die Grünen entscheiden am 16.01., der Mitgliederentscheid der Linken ist für denselben Zeitraum
+angepeilt (taz, 27.11.).
+
+**Deutung:** Nach der Aufforderung zur Mandatsrückgabe ist das die zweite Konsequenz gegen eine Berliner
+Mandatsträgerin. Begründet wird sie mit Vertrauen und Vereinbarung, nicht mit einem Inhalt im gemeinsamen Kern, also
+Kriterium 5 und keine Bewegung auf den vier Schritten. Bei Bruns, der VPNK-Nähe in Neukölln, der Ombudsstelle, Koçak
+und der datierten Aufarbeitung gibt es nichts Neues. Das Ausschlussverfahren gegen Hannah Bruns läuft seit September,
+beantragt haben es aber namentlich nicht bekannte Mitglieder und nicht der Landesvorstand
+([taz, 23.09.](https://taz.de/Berliner-Linkspartei/!6215575/)); das zählt nicht als Schritt 1. Die Einstufung B für
+Berlin hält.
+
+**Gegenbeobachtung (Pflicht):** **(a)** Die Abstimmung zeigt eine klare Mehrheit, drei Stimmen über dem Nötigen; die
+Fraktion handelt gegen eine sichtbare Minderheit, und die Sorge vom 15.11., die Zweidrittelmehrheit könne scheitern,
+ist erledigt. **(b)** Ein Bezirksverband erklärt die Vorwürfe öffentlich zur Kampagne. Bei der Führung wäre das
+Kriterium 2; bei einer Gliederung ist es ein Befund unter Kriterium 3 und Grauzone. **(c)** Krachs „klar vereinbart“
+klingt nach einer Regel für künftige Fälle. Ob es eine benannte Instanz, Sanktionen und die Anwendung auf einen offenen
+Fall gibt, wie es die Präzisierung vom 04.10. verlangt, ist nicht belegt.
+
+**Wachpunkte:** der Koalitionsvertrag aus der Dachgruppe und ob er eine Antisemitismus-Klausel mit Instanz und Sanktion
+enthält · Mitgliederentscheide Mitte Januar · der Ausgang der Anträge A3, A8, A5 und A16 · Benennung der drei Fachleute
+der Vereinbarung · Zwischenbilanz 31.03.2027. Der Bundeskongress der Linksjugend (06.–08.11.) ist weiter nicht
+ausgewertet.
 
 ### 2026-11-15 — Die Partei will das Mandat zurück, die Fraktion den Ausschluss (Konfidenz 60 % → 60 %)
 
@@ -417,6 +462,13 @@ Für das Urteil über die Partei spielt diese Messung nach der eigenen Regel kei
 > - **Wachpunkt Definition:** Das Urteil hängt daran, dass nur der gemeinsame Kern zählt. Wer die IHRA allein anlegt, kommt für Niedersachsen und den Jugendverband zu Stufe A. Wer die JDA allein anlegt, sieht fast nur Grauzone. Die Spur hält beide Rechnungen offen, damit niemand sich die Definition nach dem gewünschten Ergebnis aussucht, auch sie selbst nicht.
 > - **Verlangen, erste Woche (04.10.):** Die Bewegung nach vorn, Satzung und Vorgespräche, fühlt sich an wie Einsicht, und genau das ist die Falle. Ohne die vorab festgelegte Regel hätte dieser Sweep die Satzung womöglich schon als Schritt 4 gezählt. Die Präzisierung steht deshalb vor dem 6. Oktober in der Falsifikation, nicht danach.
 > - **Wachpunkt Hauptschauplatz:** Neukölln ist, wo die Kameras stehen. Künftige Sweeps suchen auch daneben: andere Landesverbände, Kommunalparlamente, die Arbeit der BAG Shalom, und die Fälle, in denen die Partei gehandelt hat und niemand darüber berichtet.
+
+> [!question] Sweep 03.12.2026 — der Ausschluss, der sich wie ein Schritt anfühlt
+> Der Ausschluss ist das sichtbarste Ereignis seit der Anlage, und er lädt dazu ein, die Stufe gefühlt zu senken. Am
+> 15.11. stand hier, dass er sich so anfühlen würde; jetzt tut er es. Die Zählregel vom 20.10. verbietet es, und sie
+> wurde geschrieben, bevor das Ergebnis feststand. Die Gegenrichtung gibt es auch: Ein Bezirksverband, der von
+> „falschen Antisemitismusvorwürfen“ spricht, fühlt sich an wie ein Beleg für Duldung. Er ist ein Befund über eine
+> Gliederung, kein Beschluss der Führung.
 
 > [!question] Sweep 15.11.2026 — die Lücke, die man füllen möchte
 > Wie der Parteitag über A3 und A8 entschieden hat, ließ sich nicht finden. Die Versuchung war, die Lücke zu füllen:

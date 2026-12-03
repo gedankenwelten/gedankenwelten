@@ -16,7 +16,7 @@ status: offen
 konfidenz: 60%
 review-takt: 21-tage
 eroeffnet: 2026-06-19
-aktualisiert: 2026-11-15
+aktualisiert: 2026-12-03
 presseschau_aktualisiert: 2026-09-12
 description: "Man wollte eine atomar strebende Terror-Macht zerschlagen, nicht den Menschen helfen — die Spur prüft, ob der Krieg sein Ziel verfehlte und das Regime als Nebenwirkung sogar festigte."
 ---
@@ -130,6 +130,53 @@ Der zweite Befund ist ein **Yin-Yang-Muster** (→ [[Gedanken/Yin und Yang — A
 **Kalt, wenn:** eingefrorenes Patt ohne klare Bewegung, das Thema versandet ohne Auflösung.
 
 ## Verlauf
+
+### 2026-12-03 — Drei Millionen Rial, kein Zutritt, ein Jahrestag (Konfidenz 60 % → 60 %)
+
+**Befund:** *(1) Wirtschaft.* Der Rial fiel am 28.11. über drei Millionen je Dollar. Das iranische Statistikamt meldet
+für Oktober 88,7 % Inflation im Jahresvergleich, bei Lebensmitteln über 113 %
+([Al Jazeera, 29.11.](https://www.aljazeera.com/economy/2026/11/29/irans-currency-hits-new-grim-milestone-of-3-million-rials-to-the-dollar)).
+
+*(2) Atomprogramm.* Der Chef der iranischen Atomenergiebehörde, Mohammad Eslami, sagte laut Staatsfernsehen, solange die
+IAEO die Angriffe nicht verurteile, könne sie keine Inspektionen der angegriffenen Anlagen verlangen
+([TASS, 29.11.](https://tass.com/world/2226625), staatsnah). Die Gespräche hängen nach einem Bericht von Al Arabiya an
+der Anreicherung: Washington verlange schriftliche Garantien, dass Iran seinen Bestand an angereichertem Uran beseitigt
+([The Hindu nach ANI, 21.11.](https://www.thehindu.com/news/international/iran-us-negotiations-stalled-over-uranium-enrichment-dispute-mediators-warn-of-renewed-conflict-says-reports/article71727934.ece)).
+
+*(3) Verhandlungen.* Trump sagte am 01.12., er suche kein Abkommen (*„not looking“*) und auch keinen Führungswechsel,
+es wäre aber „fine“, wenn einer käme. Parlamentspräsident Ghalibaf drohte, die Ölexporte aus dem Golf zu stoppen, falls
+die Blockade bleibt: *„If we are not going to export oil in the Persian Gulf, nobody else can export oil either“*. Katar
+setzt die Vermittlung fort ([Al Jazeera, 02.12.](https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal)).
+
+*(4) Innen.* Nach dem Guardian rechnet die Führung mit Protesten zum Jahrestag des Aufstands vom Januar; die offizielle
+Zahl von gut 3.000 Toten gilt dort als *„the barest minimum“*. Der inhaftierte Reformpolitiker Mostafa Tajzadeh ließ über
+seine Frau ausrichten: *„The wounds of January are still open … do not play with fire.“* Die Organisation Iran Human
+Rights in Oslo zählt 745 Hinrichtungen in diesem Jahr. Mohsen Rezaei sagte CNN, Trump wolle den wirtschaftlichen Druck
+in Volksproteste verwandeln ([Guardian, 02.12.](https://www.theguardian.com/world/2026/dec/02/iran-leaders-us-naval-blockade-hormuz-anniversary-protests)).
+
+*(5) Forschung.* Ein erster quantitativer Befund stützt den Mechanismus der These. Nach den Angriffen änderte sich in den
+zuerst getroffenen Landkreisen vor allem die Richtung des Protests, weg vom Protest gegen die Regierung, hin zu
+Kundgebungen für sie ([Mehmood u. a. 2026](https://doi.org/10.3386/w35734), Arbeitspapier, nicht begutachtet). Die
+Autoren vermerken selbst, dass der Protest gegen die Regierung schon vor den Angriffen unter Repression stark
+zurückgegangen war. Ob die Verschiebung Zustimmung ist, misst das Papier nicht. Unter Repression kann öffentliche
+Gefolgschaft auch Anpassung sein ([Hale 2022](https://doi.org/10.1017/s0003055421001052), Panel mit Listenexperiment).
+Nach Sanktionen fand sich in Russland kein messbarer Sammlungseffekt ([Frye 2019](https://doi.org/10.1177/0010414018806530), Umfrageexperimente).
+
+**Deutung:** Ausgelöst ist keine der registrierten Bedingungen. Die Weigerung, Inspektionen zuzulassen, ist jetzt
+ausgesprochen und begründet; *„ohne IAEO-Kontrolle“* ist damit erklärte Politik und kein Schwebezustand mehr. Einen
+Wiederaufbau belegt das nicht. Auf der anderen Seite wächst der Druck aus der Wirtschaft, an dem die Spur fallen würde
+(*„die Konsolidierung erweist sich als kurzlebige Kriegs-Rally, die mit zurückkehrender Wirtschaftsnot zerbricht“*), und
+die Führung selbst erwartet Unruhe. Das Arbeitspapier misst das Kriegsfenster vom Frühjahr, nicht den heutigen Zustand,
+und Mobilisierung, nicht Zustimmung; es bewegt die Konfidenz nicht.
+
+**Gegenbeobachtung (Pflicht):** **(1)** Dass Proteste erwartet werden, heißt nicht, dass es welche gibt; der Guardian
+beruft sich auf Experten. **(2)** Eslamis Satz kann eine Verhandlungsposition sein und keine endgültige Weigerung.
+**(3)** Trumps „not looking“ steht neben Katars Vermittlung, die weiterläuft. **(4)** Die Inflationszahlen kommen vom
+iranischen Statistikamt und sind eher zu niedrig als zu hoch; die Rial-Marke stammt aus der Presse, einen Kurs der
+Zentralbank haben wir nicht geprüft.
+
+**Nächste Station:** der Jahrestag des Januar-Aufstands (Proteste ab 28.12., Höhepunkt 8./9.01.) · die Antwort der IAEO ·
+Review 06.12.
 
 ### 2026-11-15 — Bahrain, Hormus, sieben Bedingungen (Konfidenz 60 % → 60 %)
 
@@ -427,6 +474,13 @@ Berichten saudisch mitfinanziert) · Gulf News (Dubai).
 > von den Garden. Gelesen wurden diesmal Al Jazeera, TASS, die New York Times und das Wall Street Journal, die beiden
 > amerikanischen nur im frei lesbaren Anfang. Stimmen aus Bahrain, den Golfstaaten und dem Globalen Süden fehlen weiter.
 
+> [!question] Sweep 03.12.2026 — das Papier, das die These zu tragen scheint
+> Das Arbeitspapier aus dem NBER ist reizvoll, weil es die Rally-Lesart mit Daten zu tragen scheint, und es ist das erste
+> seiner Art in dieser Spur. Gemessen hat es aber, wer auf die Straße geht, nicht, was die Menschen denken, und das unter
+> Repression. Genau dagegen steht Hale, und darum stehen beide im selben Absatz. Die zweite Versuchung liegt in der
+> Gegenrichtung: Drei Millionen Rial und 88,7 % Inflation lesen sich wie der Anfang vom Zerbrechen. Belegt ist die Not,
+> nicht das Zerbrechen.
+
 
 ## Stimmenspektrum
 
@@ -456,6 +510,15 @@ Berichten saudisch mitfinanziert) · Gulf News (Dubai).
 | **Mächte — USA** | Vance: *„The reason we lost is the war“*; Trump: *„I did the right thing“* ([Al Jazeera](https://www.aljazeera.com/news/2026/11/5/congress-defeat-how-trumps-allies-are-distancing-themselves-from-iran-war)) | Streit in der Regierungspartei | Kriegspartei |
 | **Mächte — Russland / China** | im Sicherheitsrat am 27.10.: Russland *„no procedural grounds“*, China nennt die US-Angriffe die *„direct cause“* ([UN](https://press.un.org/en/blog/sc16491)) | Schutzschild für Teheran im Rat | Vetomächte mit eigenem Interesse an Öl und gegen die USA |
 | **Globaler Süden** | Indien erhält eine Ausnahme für die Durchfahrt gegen Medikamente ([Al Jazeera](https://www.aljazeera.com/news/2026/11/6/why-is-iran-exempting-india-china-qatar-iraq-from-hormuz-restrictions)) | Interessen statt Lager | **Lücke:** keine eigene Stimme aus Afrika oder Lateinamerika im Fenster gefunden |
+
+**Tiefen-Sweep 03.12.2026** — zu Inspektionen, Verhandlungen und dem Jahrestag:
+
+| Ring | Stimme | Lesart | Provenienz |
+|---|---|---|---|
+| **Iran — staatsnah** | Mohammad Eslami, Atomenergiebehörde: keine Inspektionen ohne Verurteilung der Angriffe ([TASS](https://tass.com/world/2226625)) | Kontrolle gegen Anerkennung | TASS, staatsnah russisch, nach iranischem Staatsfernsehen |
+| **Iran — unabhängig** | Mostafa Tajzadeh aus der Haft: *„do not play with fire“* ([Guardian](https://www.theguardian.com/world/2026/dec/02/iran-leaders-us-naval-blockade-hormuz-anniversary-protests)) | die Wunden vom Januar sind offen | inhaftierter Reformer, Wiedergabe über seine Frau |
+| **Region — Katar** | setzt die Vermittlung trotz Trumps Satz fort ([Al Jazeera](https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal)) | Gespräche statt Bruch | Al Jazeera, katarisch; Katar ist selbst Vermittler |
+| **Globaler Süden** | The Hindu nach ANI und Al Arabiya: die Gespräche hängen an der Anreicherung ([The Hindu](https://www.thehindu.com/news/international/iran-us-negotiations-stalled-over-uranium-enrichment-dispute-mediators-warn-of-renewed-conflict-says-reports/article71727934.ece)) | Stillstand an der ersten Säule | indische Agentur, die eine saudische Quelle wiedergibt |
 
 ## Verbindungen
 
