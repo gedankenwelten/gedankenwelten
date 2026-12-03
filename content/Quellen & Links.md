@@ -6526,3 +6526,12 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Notiz** | [[Denker/Xiang Biao — Das Nahe ist verschwunden]] |
 | **Vita** | [[DenkerVita/Xiang Biao]] (neu) |
 | **Transkript** | `Gedankenwelten/Transkripte/XiangBiao_BerlinReview_Transkript.txt` · `Gedankenwelten/Transkripte/XiangBiao_YanFei_Transkript.txt` (beide eigene Whisper-Abschrift; Sprecher Berlin per Stimmlage geprüft) |
+
+## Return Hub Ruanda — Spur (03.12.2026)
+
+| | |
+|---|---|
+| **Podcast / Video** | [Abschiebezentren in Ruanda: Die nächste Stufe der EU-Asylpolitik](https://www.youtube.com/watch?v=G99skq4Ak0c) — 11KM, der tagesschau-Podcast, 25.11.2026, mit Kathrin Schmid (ARD Brüssel), Host Elena Kuch, 26 Min. |
+| **Amtlich** | [Bundeskanzleramt Wien, 16.11.2026](https://www.bundeskanzleramt.gv.at/bundeskanzleramt/nachrichten-der-bundesregierung/2026/11/bundeskanzler-stocker-oesterreich-und-gruppe-der-umsetzer-uebernehmen-vorreiterrolle-bei-rueckkehrzentren.html) · [Regierungspressekonferenz 18.11.2026](https://www.bundesregierung.de/breg-de/aktuelles/regierungspressekonferenz-vom-18-november-2026-2461742) · [Verordnung (EU) 2026/2280](https://eur-lex.europa.eu/eli/reg/2026/2280/oj/eng) · [WD-Gutachten EU 6 – 0007-0032](https://www.bundestag.de/resource/blob/1231190/EU-6-0007-0032_return_hubs.pdf) |
+| **Notiz** | [[Spuren/Return-Hub-Ruanda-wird-aus-dem-Paradigmenwechsel-eine-Praxis]] |
+| **Transkript** | `Gedankenwelten/Transkripte/11KM_Return_Hub_Ruanda_Transkript.txt` (automatische Untertitel; Name des Gastes nach der Videobeschreibung korrigiert) |
