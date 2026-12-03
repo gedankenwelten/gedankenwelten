@@ -5,13 +5,13 @@
  "pfade": [
   {
    "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-   "leser": 81,
-   "aufrufe": 94
+   "leser": 80,
+   "aufrufe": 93
   },
   {
    "pfad": "/DenkerVita/Mark-Reicher",
-   "leser": 73,
-   "aufrufe": 79
+   "leser": 74,
+   "aufrufe": 80
   },
   {
    "pfad": "/DenkerVita/Hans-Maggi",
@@ -20,8 +20,8 @@
   },
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
-   "leser": 54,
-   "aufrufe": 58
+   "leser": 55,
+   "aufrufe": 59
   },
   {
    "pfad": "/DenkerVita/Manuel-Koschi-Politik",
@@ -259,11 +259,6 @@
    "aufrufe": 6
   },
   {
-   "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
-   "leser": 4,
-   "aufrufe": 6
-  },
-  {
    "pfad": "/Denker/Jonathan-Haidt-Die-moralischen-Wurzeln-von-Liberalen-und-Konservativen",
    "leser": 4,
    "aufrufe": 5
@@ -302,6 +297,11 @@
    "pfad": "/DenkerVita/Mae-Bengert",
    "leser": 4,
    "aufrufe": 4
+  },
+  {
+   "pfad": "/DenkerVita/Pascal-Kaufmann",
+   "leser": 4,
+   "aufrufe": 4
   }
  ],
  "zeitraeume": {
@@ -310,8 +310,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 54,
-     "aufrufe": 58
+     "leser": 55,
+     "aufrufe": 59
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -320,8 +320,8 @@
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 30,
-     "aufrufe": 32
+     "leser": 31,
+     "aufrufe": 33
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
@@ -356,12 +356,12 @@
     {
      "pfad": "/Denker/Simone-Weil-Aufmerksamkeit,-die-seltenste-Grosszuegigkeit",
      "leser": 8,
-     "aufrufe": 12
+     "aufrufe": 8
     },
     {
      "pfad": "/DenkerVita/Sascha-Chaimowicz",
-     "leser": 8,
-     "aufrufe": 8
+     "leser": 7,
+     "aufrufe": 7
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
@@ -615,13 +615,13 @@
    "pfade": [
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 81,
-     "aufrufe": 94
+     "leser": 80,
+     "aufrufe": 93
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 73,
-     "aufrufe": 79
+     "leser": 74,
+     "aufrufe": 80
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
@@ -630,8 +630,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 54,
-     "aufrufe": 58
+     "leser": 55,
+     "aufrufe": 59
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
@@ -869,11 +869,6 @@
      "aufrufe": 6
     },
     {
-     "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
-     "leser": 4,
-     "aufrufe": 6
-    },
-    {
      "pfad": "/Denker/Jonathan-Haidt-Die-moralischen-Wurzeln-von-Liberalen-und-Konservativen",
      "leser": 4,
      "aufrufe": 5
@@ -912,6 +907,11 @@
      "pfad": "/DenkerVita/Mae-Bengert",
      "leser": 4,
      "aufrufe": 4
+    },
+    {
+     "pfad": "/DenkerVita/Pascal-Kaufmann",
+     "leser": 4,
+     "aufrufe": 4
     }
    ]
   },
@@ -930,8 +930,8 @@
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 172,
-     "aufrufe": 184
+     "leser": 173,
+     "aufrufe": 185
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
@@ -960,8 +960,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 54,
-     "aufrufe": 58
+     "leser": 55,
+     "aufrufe": 59
     },
     {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
@@ -1235,8 +1235,8 @@
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 172,
-     "aufrufe": 184
+     "leser": 173,
+     "aufrufe": 185
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
@@ -1265,8 +1265,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 54,
-     "aufrufe": 58
+     "leser": 55,
+     "aufrufe": 59
     },
     {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
@@ -1540,8 +1540,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 46,
-     "aufrufe": 46
+     "leser": 47,
+     "aufrufe": 47
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
