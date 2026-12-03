@@ -1631,3 +1631,9 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Nick Maynard
 **Status:** ✓ Vollanalyse → [[DenkerVita/Nick Maynard]]
+
+## Epiphanie Mukashyaka
+**Status:** ✓ Vollanalyse → [[DenkerVita/Epiphanie Mukashyaka]]
+
+## Hope Azeda
+**Status:** ✓ Vollanalyse → [[DenkerVita/Hope Azeda]]
