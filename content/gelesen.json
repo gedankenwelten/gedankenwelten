@@ -10,8 +10,8 @@
   },
   {
    "pfad": "/DenkerVita/Mark-Reicher",
-   "leser": 75,
-   "aufrufe": 81
+   "leser": 76,
+   "aufrufe": 83
   },
   {
    "pfad": "/DenkerVita/Hans-Maggi",
@@ -20,13 +20,18 @@
   },
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
-   "leser": 59,
-   "aufrufe": 64
+   "leser": 63,
+   "aufrufe": 68
+  },
+  {
+   "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
+   "leser": 43,
+   "aufrufe": 49
   },
   {
    "pfad": "/DenkerVita/Manuel-Koschi-Politik",
-   "leser": 44,
-   "aufrufe": 48
+   "leser": 42,
+   "aufrufe": 46
   },
   {
    "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
@@ -34,14 +39,9 @@
    "aufrufe": 43
   },
   {
-   "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-   "leser": 38,
-   "aufrufe": 44
-  },
-  {
    "pfad": "/DenkerVita/Stephan-Bartunek",
-   "leser": 35,
-   "aufrufe": 37
+   "leser": 37,
+   "aufrufe": 39
   },
   {
    "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
@@ -50,13 +50,13 @@
   },
   {
    "pfad": "/DenkerVita/Der-Dara",
-   "leser": 21,
-   "aufrufe": 22
+   "leser": 23,
+   "aufrufe": 24
   },
   {
    "pfad": "/DenkerVita/Hartmut-Rosa",
-   "leser": 19,
-   "aufrufe": 21
+   "leser": 20,
+   "aufrufe": 23
   },
   {
    "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
@@ -74,6 +74,11 @@
    "aufrufe": 16
   },
   {
+   "pfad": "/Denker/Erich-Fromm-Psychoanalyse-des-Faschismus",
+   "leser": 14,
+   "aufrufe": 16
+  },
+  {
    "pfad": "/Denker/Simone-Weil-Aufmerksamkeit,-die-seltenste-Grosszuegigkeit",
    "leser": 13,
    "aufrufe": 17
@@ -82,11 +87,6 @@
    "pfad": "/DenkerVita/Byung-Chul-Han",
    "leser": 13,
    "aufrufe": 16
-  },
-  {
-   "pfad": "/Denker/Erich-Fromm-Psychoanalyse-des-Faschismus",
-   "leser": 13,
-   "aufrufe": 15
   },
   {
    "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
@@ -114,9 +114,9 @@
    "aufrufe": 12
   },
   {
-   "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
-   "leser": 9,
-   "aufrufe": 14
+   "pfad": "/Geistesblitz/Christian-Bauckhage-Schon-wieder-Dekaden-vergangen",
+   "leser": 10,
+   "aufrufe": 15
   },
   {
    "pfad": "/DenkerVita/Sascha-Chaimowicz",
@@ -124,12 +124,12 @@
    "aufrufe": 10
   },
   {
-   "pfad": "/DenkerVita/Marcant",
+   "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
    "leser": 8,
-   "aufrufe": 10
+   "aufrufe": 13
   },
   {
-   "pfad": "/Geistesblitz/Christian-Bauckhage-Schon-wieder-Dekaden-vergangen",
+   "pfad": "/DenkerVita/Marcant",
    "leser": 8,
    "aufrufe": 10
   },
@@ -150,6 +150,11 @@
   },
   {
    "pfad": "/Zeitgeist/Energiesubventionen-Deutschland-Atomkraft-vs.-Erneuerbare-Energien",
+   "leser": 7,
+   "aufrufe": 7
+  },
+  {
+   "pfad": "/Zeitgeist/Konstantin-Flemig-Reaktion-auf-Precht,-Russland-und-die-Grenzen-der-Expertise",
    "leser": 7,
    "aufrufe": 7
   },
@@ -175,11 +180,6 @@
   },
   {
    "pfad": "/Zeitgeist/Ardalan-Ibrahim-Die-Partei-fuer-Losdemokratie",
-   "leser": 6,
-   "aufrufe": 6
-  },
-  {
-   "pfad": "/Zeitgeist/Konstantin-Flemig-Reaktion-auf-Precht,-Russland-und-die-Grenzen-der-Expertise",
    "leser": 6,
    "aufrufe": 6
   },
@@ -224,12 +224,12 @@
    "aufrufe": 5
   },
   {
-   "pfad": "/Geistesblitz/Christian-Bauckhage-KI-Agenten-10,-Schon-wieder-Dekaden-vergangen",
+   "pfad": "/DenkerVita/Pascal-Kaufmann",
    "leser": 5,
    "aufrufe": 5
   },
   {
-   "pfad": "/Geistesblitz/Manfred-Spitzer-KI,-Gehirn-und-Lernen",
+   "pfad": "/Geistesblitz/Christian-Bauckhage-KI-Agenten-10,-Schon-wieder-Dekaden-vergangen",
    "leser": 5,
    "aufrufe": 5
   },
@@ -279,6 +279,11 @@
    "aufrufe": 5
   },
   {
+   "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
+   "leser": 4,
+   "aufrufe": 4
+  },
+  {
    "pfad": "/Denker/Silvia-Rivera-Cusicanqui-Dekolonisierung-und-lo-Chixi",
    "leser": 4,
    "aufrufe": 4
@@ -297,11 +302,6 @@
    "pfad": "/DenkerVita/Mae-Bengert",
    "leser": 4,
    "aufrufe": 4
-  },
-  {
-   "pfad": "/DenkerVita/Pascal-Kaufmann",
-   "leser": 4,
-   "aufrufe": 4
   }
  ],
  "zeitraeume": {
@@ -310,18 +310,18 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 59,
-     "aufrufe": 64
+     "leser": 63,
+     "aufrufe": 68
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 38,
-     "aufrufe": 44
+     "leser": 43,
+     "aufrufe": 49
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 30,
-     "aufrufe": 30
+     "leser": 33,
+     "aufrufe": 34
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
@@ -335,8 +335,8 @@
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
-     "leser": 14,
-     "aufrufe": 14
+     "leser": 16,
+     "aufrufe": 16
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
@@ -350,8 +350,18 @@
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
-     "leser": 9,
+     "leser": 10,
+     "aufrufe": 11
+    },
+    {
+     "pfad": "/Geistesblitz/Christian-Bauckhage-Schon-wieder-Dekaden-vergangen",
+     "leser": 7,
      "aufrufe": 10
+    },
+    {
+     "pfad": "/Denker/Erich-Fromm-Psychoanalyse-des-Faschismus",
+     "leser": 7,
+     "aufrufe": 7
     },
     {
      "pfad": "/DenkerVita/Sascha-Chaimowicz",
@@ -364,16 +374,6 @@
      "aufrufe": 7
     },
     {
-     "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-     "leser": 6,
-     "aufrufe": 6
-    },
-    {
-     "pfad": "/Denker/Erich-Fromm-Psychoanalyse-des-Faschismus",
-     "leser": 6,
-     "aufrufe": 6
-    },
-    {
      "pfad": "/Denker/Simone-Weil-Aufmerksamkeit,-die-seltenste-Grosszuegigkeit",
      "leser": 6,
      "aufrufe": 6
@@ -384,12 +384,12 @@
      "aufrufe": 6
     },
     {
-     "pfad": "/DenkerVita/Martin-Sorg",
+     "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
      "leser": 5,
      "aufrufe": 5
     },
     {
-     "pfad": "/Geistesblitz/Christian-Bauckhage-Schon-wieder-Dekaden-vergangen",
+     "pfad": "/DenkerVita/Martin-Sorg",
      "leser": 5,
      "aufrufe": 5
     },
@@ -419,7 +419,17 @@
      "aufrufe": 5
     },
     {
+     "pfad": "/Zeitgeist/Konstantin-Flemig-Reaktion-auf-Precht,-Russland-und-die-Grenzen-der-Expertise",
+     "leser": 3,
+     "aufrufe": 3
+    },
+    {
      "pfad": "/DenkerVita/Dietmar-Dath",
+     "leser": 2,
+     "aufrufe": 3
+    },
+    {
+     "pfad": "/DenkerVita/Hartmut-Rosa",
      "leser": 2,
      "aufrufe": 3
     },
@@ -459,6 +469,11 @@
      "aufrufe": 2
     },
     {
+     "pfad": "/DenkerVita/Martina-Mescher",
+     "leser": 2,
+     "aufrufe": 2
+    },
+    {
      "pfad": "/DenkerVita/Ralf-Stockmann",
      "leser": 2,
      "aufrufe": 2
@@ -485,11 +500,6 @@
     },
     {
      "pfad": "/GoodNews/Good-News-Gute-Nachrichten-November-2026",
-     "leser": 2,
-     "aufrufe": 2
-    },
-    {
-     "pfad": "/Zeitgeist/Konstantin-Flemig-Reaktion-auf-Precht,-Russland-und-die-Grenzen-der-Expertise",
      "leser": 2,
      "aufrufe": 2
     },
@@ -597,16 +607,6 @@
      "pfad": "/Denker/Michael-Hampe-Warum-Debatten-ueber-KI-und-Willen-truegen",
      "leser": 1,
      "aufrufe": 1
-    },
-    {
-     "pfad": "/Denker/Paul-Klee-Schoepferische-Konfession",
-     "leser": 1,
-     "aufrufe": 1
-    },
-    {
-     "pfad": "/Denker/Sven-Beckert-Kapitalismus-als-Weltrevolution",
-     "leser": 1,
-     "aufrufe": 1
     }
    ]
   },
@@ -620,8 +620,8 @@
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 75,
-     "aufrufe": 81
+     "leser": 76,
+     "aufrufe": 83
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
@@ -630,13 +630,18 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 59,
-     "aufrufe": 64
+     "leser": 63,
+     "aufrufe": 68
+    },
+    {
+     "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
+     "leser": 43,
+     "aufrufe": 49
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
-     "leser": 44,
-     "aufrufe": 48
+     "leser": 42,
+     "aufrufe": 46
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
@@ -644,14 +649,9 @@
      "aufrufe": 43
     },
     {
-     "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 38,
-     "aufrufe": 44
-    },
-    {
      "pfad": "/DenkerVita/Stephan-Bartunek",
-     "leser": 35,
-     "aufrufe": 37
+     "leser": 37,
+     "aufrufe": 39
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
@@ -660,13 +660,13 @@
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
-     "leser": 21,
-     "aufrufe": 22
+     "leser": 23,
+     "aufrufe": 24
     },
     {
      "pfad": "/DenkerVita/Hartmut-Rosa",
-     "leser": 19,
-     "aufrufe": 21
+     "leser": 20,
+     "aufrufe": 23
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
@@ -684,6 +684,11 @@
      "aufrufe": 16
     },
     {
+     "pfad": "/Denker/Erich-Fromm-Psychoanalyse-des-Faschismus",
+     "leser": 14,
+     "aufrufe": 16
+    },
+    {
      "pfad": "/Denker/Simone-Weil-Aufmerksamkeit,-die-seltenste-Grosszuegigkeit",
      "leser": 13,
      "aufrufe": 17
@@ -692,11 +697,6 @@
      "pfad": "/DenkerVita/Byung-Chul-Han",
      "leser": 13,
      "aufrufe": 16
-    },
-    {
-     "pfad": "/Denker/Erich-Fromm-Psychoanalyse-des-Faschismus",
-     "leser": 13,
-     "aufrufe": 15
     },
     {
      "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
@@ -724,9 +724,9 @@
      "aufrufe": 12
     },
     {
-     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
-     "leser": 9,
-     "aufrufe": 14
+     "pfad": "/Geistesblitz/Christian-Bauckhage-Schon-wieder-Dekaden-vergangen",
+     "leser": 10,
+     "aufrufe": 15
     },
     {
      "pfad": "/DenkerVita/Sascha-Chaimowicz",
@@ -734,12 +734,12 @@
      "aufrufe": 10
     },
     {
-     "pfad": "/DenkerVita/Marcant",
+     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
      "leser": 8,
-     "aufrufe": 10
+     "aufrufe": 13
     },
     {
-     "pfad": "/Geistesblitz/Christian-Bauckhage-Schon-wieder-Dekaden-vergangen",
+     "pfad": "/DenkerVita/Marcant",
      "leser": 8,
      "aufrufe": 10
     },
@@ -760,6 +760,11 @@
     },
     {
      "pfad": "/Zeitgeist/Energiesubventionen-Deutschland-Atomkraft-vs.-Erneuerbare-Energien",
+     "leser": 7,
+     "aufrufe": 7
+    },
+    {
+     "pfad": "/Zeitgeist/Konstantin-Flemig-Reaktion-auf-Precht,-Russland-und-die-Grenzen-der-Expertise",
      "leser": 7,
      "aufrufe": 7
     },
@@ -785,11 +790,6 @@
     },
     {
      "pfad": "/Zeitgeist/Ardalan-Ibrahim-Die-Partei-fuer-Losdemokratie",
-     "leser": 6,
-     "aufrufe": 6
-    },
-    {
-     "pfad": "/Zeitgeist/Konstantin-Flemig-Reaktion-auf-Precht,-Russland-und-die-Grenzen-der-Expertise",
      "leser": 6,
      "aufrufe": 6
     },
@@ -834,12 +834,12 @@
      "aufrufe": 5
     },
     {
-     "pfad": "/Geistesblitz/Christian-Bauckhage-KI-Agenten-10,-Schon-wieder-Dekaden-vergangen",
+     "pfad": "/DenkerVita/Pascal-Kaufmann",
      "leser": 5,
      "aufrufe": 5
     },
     {
-     "pfad": "/Geistesblitz/Manfred-Spitzer-KI,-Gehirn-und-Lernen",
+     "pfad": "/Geistesblitz/Christian-Bauckhage-KI-Agenten-10,-Schon-wieder-Dekaden-vergangen",
      "leser": 5,
      "aufrufe": 5
     },
@@ -889,6 +889,11 @@
      "aufrufe": 5
     },
     {
+     "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
+     "leser": 4,
+     "aufrufe": 4
+    },
+    {
      "pfad": "/Denker/Silvia-Rivera-Cusicanqui-Dekolonisierung-und-lo-Chixi",
      "leser": 4,
      "aufrufe": 4
@@ -905,11 +910,6 @@
     },
     {
      "pfad": "/DenkerVita/Mae-Bengert",
-     "leser": 4,
-     "aufrufe": 4
-    },
-    {
-     "pfad": "/DenkerVita/Pascal-Kaufmann",
      "leser": 4,
      "aufrufe": 4
     }
@@ -930,8 +930,8 @@
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 175,
-     "aufrufe": 187
+     "leser": 178,
+     "aufrufe": 191
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
@@ -960,8 +960,13 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 59,
-     "aufrufe": 64
+     "leser": 63,
+     "aufrufe": 68
+    },
+    {
+     "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
+     "leser": 43,
+     "aufrufe": 49
     },
     {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
@@ -969,9 +974,14 @@
      "aufrufe": 57
     },
     {
-     "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 38,
-     "aufrufe": 44
+     "pfad": "/DenkerVita/Der-Dara",
+     "leser": 37,
+     "aufrufe": 41
+    },
+    {
+     "pfad": "/DenkerVita/Stephan-Bartunek",
+     "leser": 37,
+     "aufrufe": 39
     },
     {
      "pfad": "/DenkerVita/Kalayo",
@@ -984,24 +994,14 @@
      "aufrufe": 44
     },
     {
-     "pfad": "/DenkerVita/Der-Dara",
-     "leser": 35,
-     "aufrufe": 39
-    },
-    {
-     "pfad": "/DenkerVita/Stephan-Bartunek",
-     "leser": 35,
-     "aufrufe": 37
-    },
-    {
      "pfad": "/Denker/Rainer-Mausfeld-Warum-schweigen-die-Lämmer",
      "leser": 32,
      "aufrufe": 36
     },
     {
      "pfad": "/DenkerVita/Hartmut-Rosa",
-     "leser": 28,
-     "aufrufe": 30
+     "leser": 29,
+     "aufrufe": 32
     },
     {
      "pfad": "/DenkerVita/Marc-Felix-Serrao",
@@ -1019,14 +1019,14 @@
      "aufrufe": 25
     },
     {
-     "pfad": "/Denker/Platon-Das-Höhlengleichnis",
-     "leser": 23,
+     "pfad": "/Zeitgeist/Konstantin-Flemig-Reaktion-auf-Precht,-Russland-und-die-Grenzen-der-Expertise",
+     "leser": 24,
      "aufrufe": 24
     },
     {
-     "pfad": "/Zeitgeist/Konstantin-Flemig-Reaktion-auf-Precht,-Russland-und-die-Grenzen-der-Expertise",
+     "pfad": "/Denker/Platon-Das-Höhlengleichnis",
      "leser": 23,
-     "aufrufe": 23
+     "aufrufe": 24
     },
     {
      "pfad": "/DenkerVita/Byung-Chul-Han",
@@ -1069,6 +1069,11 @@
      "aufrufe": 18
     },
     {
+     "pfad": "/Denker/Erich-Fromm-Psychoanalyse-des-Faschismus",
+     "leser": 16,
+     "aufrufe": 18
+    },
+    {
      "pfad": "/DenkerVita/Ralf-Stockmann",
      "leser": 16,
      "aufrufe": 17
@@ -1077,11 +1082,6 @@
      "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
      "leser": 15,
      "aufrufe": 20
-    },
-    {
-     "pfad": "/Denker/Erich-Fromm-Psychoanalyse-des-Faschismus",
-     "leser": 15,
-     "aufrufe": 17
     },
     {
      "pfad": "/DenkerVita/Valentina-Chiofalo",
@@ -1169,6 +1169,11 @@
      "aufrufe": 11
     },
     {
+     "pfad": "/Geistesblitz/Christian-Bauckhage-Schon-wieder-Dekaden-vergangen",
+     "leser": 10,
+     "aufrufe": 15
+    },
+    {
      "pfad": "/DenkerVita/Eva-von-Redecker",
      "leser": 10,
      "aufrufe": 13
@@ -1210,11 +1215,6 @@
     },
     {
      "pfad": "/DenkerVita/Kerstin-Paschke",
-     "leser": 9,
-     "aufrufe": 11
-    },
-    {
-     "pfad": "/DenkerVita/Martin-Oetting",
      "leser": 9,
      "aufrufe": 11
     }
@@ -1235,8 +1235,8 @@
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 175,
-     "aufrufe": 187
+     "leser": 178,
+     "aufrufe": 191
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
@@ -1265,8 +1265,13 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 59,
-     "aufrufe": 64
+     "leser": 63,
+     "aufrufe": 68
+    },
+    {
+     "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
+     "leser": 43,
+     "aufrufe": 49
     },
     {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
@@ -1274,9 +1279,14 @@
      "aufrufe": 57
     },
     {
-     "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 38,
-     "aufrufe": 44
+     "pfad": "/DenkerVita/Der-Dara",
+     "leser": 37,
+     "aufrufe": 41
+    },
+    {
+     "pfad": "/DenkerVita/Stephan-Bartunek",
+     "leser": 37,
+     "aufrufe": 39
     },
     {
      "pfad": "/DenkerVita/Kalayo",
@@ -1289,24 +1299,14 @@
      "aufrufe": 44
     },
     {
-     "pfad": "/DenkerVita/Der-Dara",
-     "leser": 35,
-     "aufrufe": 39
-    },
-    {
-     "pfad": "/DenkerVita/Stephan-Bartunek",
-     "leser": 35,
-     "aufrufe": 37
-    },
-    {
      "pfad": "/Denker/Rainer-Mausfeld-Warum-schweigen-die-Lämmer",
      "leser": 32,
      "aufrufe": 36
     },
     {
      "pfad": "/DenkerVita/Hartmut-Rosa",
-     "leser": 28,
-     "aufrufe": 30
+     "leser": 29,
+     "aufrufe": 32
     },
     {
      "pfad": "/DenkerVita/Marc-Felix-Serrao",
@@ -1324,14 +1324,14 @@
      "aufrufe": 25
     },
     {
-     "pfad": "/Denker/Platon-Das-Höhlengleichnis",
-     "leser": 23,
+     "pfad": "/Zeitgeist/Konstantin-Flemig-Reaktion-auf-Precht,-Russland-und-die-Grenzen-der-Expertise",
+     "leser": 24,
      "aufrufe": 24
     },
     {
-     "pfad": "/Zeitgeist/Konstantin-Flemig-Reaktion-auf-Precht,-Russland-und-die-Grenzen-der-Expertise",
+     "pfad": "/Denker/Platon-Das-Höhlengleichnis",
      "leser": 23,
-     "aufrufe": 23
+     "aufrufe": 24
     },
     {
      "pfad": "/DenkerVita/Byung-Chul-Han",
@@ -1374,6 +1374,11 @@
      "aufrufe": 18
     },
     {
+     "pfad": "/Denker/Erich-Fromm-Psychoanalyse-des-Faschismus",
+     "leser": 16,
+     "aufrufe": 18
+    },
+    {
      "pfad": "/DenkerVita/Ralf-Stockmann",
      "leser": 16,
      "aufrufe": 17
@@ -1382,11 +1387,6 @@
      "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
      "leser": 15,
      "aufrufe": 20
-    },
-    {
-     "pfad": "/Denker/Erich-Fromm-Psychoanalyse-des-Faschismus",
-     "leser": 15,
-     "aufrufe": 17
     },
     {
      "pfad": "/DenkerVita/Valentina-Chiofalo",
@@ -1474,6 +1474,11 @@
      "aufrufe": 11
     },
     {
+     "pfad": "/Geistesblitz/Christian-Bauckhage-Schon-wieder-Dekaden-vergangen",
+     "leser": 10,
+     "aufrufe": 15
+    },
+    {
      "pfad": "/DenkerVita/Eva-von-Redecker",
      "leser": 10,
      "aufrufe": 13
@@ -1517,11 +1522,6 @@
      "pfad": "/DenkerVita/Kerstin-Paschke",
      "leser": 9,
      "aufrufe": 11
-    },
-    {
-     "pfad": "/DenkerVita/Martin-Oetting",
-     "leser": 9,
-     "aufrufe": 11
     }
    ]
   },
@@ -1540,13 +1540,18 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 51,
-     "aufrufe": 51
+     "leser": 54,
+     "aufrufe": 54
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
-     "leser": 36,
-     "aufrufe": 36
+     "leser": 34,
+     "aufrufe": 34
+    },
+    {
+     "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
+     "leser": 28,
+     "aufrufe": 28
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
@@ -1554,14 +1559,9 @@
      "aufrufe": 28
     },
     {
-     "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 25,
-     "aufrufe": 25
-    },
-    {
      "pfad": "/DenkerVita/Stephan-Bartunek",
-     "leser": 24,
-     "aufrufe": 24
+     "leser": 26,
+     "aufrufe": 26
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
@@ -1575,13 +1575,13 @@
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
-     "leser": 16,
-     "aufrufe": 16
+     "leser": 18,
+     "aufrufe": 18
     },
     {
      "pfad": "/DenkerVita/Hartmut-Rosa",
-     "leser": 15,
-     "aufrufe": 15
+     "leser": 16,
+     "aufrufe": 16
     },
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
@@ -1599,12 +1599,12 @@
      "aufrufe": 13
     },
     {
-     "pfad": "/DenkerVita/Christian-Bauckhage",
-     "leser": 11,
-     "aufrufe": 11
+     "pfad": "/Denker/Erich-Fromm-Psychoanalyse-des-Faschismus",
+     "leser": 12,
+     "aufrufe": 12
     },
     {
-     "pfad": "/Denker/Erich-Fromm-Psychoanalyse-des-Faschismus",
+     "pfad": "/DenkerVita/Christian-Bauckhage",
      "leser": 11,
      "aufrufe": 11
     },
@@ -1624,11 +1624,6 @@
      "aufrufe": 9
     },
     {
-     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
-     "leser": 8,
-     "aufrufe": 8
-    },
-    {
      "pfad": "/Zeitgeist/Energiesubventionen-Deutschland-Atomkraft-vs.-Erneuerbare-Energien",
      "leser": 7,
      "aufrufe": 7
@@ -1639,7 +1634,17 @@
      "aufrufe": 7
     },
     {
+     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
+     "leser": 7,
+     "aufrufe": 7
+    },
+    {
      "pfad": "/Zeitgeist/Jan-Keno-Janssen-Nvidia-Tokenextremismus",
+     "leser": 6,
+     "aufrufe": 6
+    },
+    {
+     "pfad": "/Zeitgeist/Konstantin-Flemig-Reaktion-auf-Precht,-Russland-und-die-Grenzen-der-Expertise",
      "leser": 6,
      "aufrufe": 6
     },
@@ -1659,17 +1664,12 @@
      "aufrufe": 6
     },
     {
-     "pfad": "/Geistesblitz/Manfred-Spitzer-KI,-Gehirn-und-Lernen",
-     "leser": 5,
-     "aufrufe": 5
-    },
-    {
-     "pfad": "/Zeitgeist/Konstantin-Flemig-Reaktion-auf-Precht,-Russland-und-die-Grenzen-der-Expertise",
-     "leser": 5,
-     "aufrufe": 5
-    },
-    {
      "pfad": "/DenkerVita/Arlie-Russell-Hochschild",
+     "leser": 5,
+     "aufrufe": 5
+    },
+    {
+     "pfad": "/DenkerVita/Pascal-Kaufmann",
      "leser": 5,
      "aufrufe": 5
     },
@@ -1704,17 +1704,17 @@
      "aufrufe": 4
     },
     {
+     "pfad": "/Geistesblitz/Manfred-Spitzer-KI,-Gehirn-und-Lernen",
+     "leser": 4,
+     "aufrufe": 4
+    },
+    {
      "pfad": "/DenkerVita/Marina-Klimchuk",
      "leser": 4,
      "aufrufe": 4
     },
     {
      "pfad": "/DenkerVita/Gert-Scobel",
-     "leser": 4,
-     "aufrufe": 4
-    },
-    {
-     "pfad": "/DenkerVita/Pascal-Kaufmann",
      "leser": 4,
      "aufrufe": 4
     },
@@ -1779,6 +1779,11 @@
      "aufrufe": 3
     },
     {
+     "pfad": "/DenkerVita/Alle-Denker",
+     "leser": 3,
+     "aufrufe": 3
+    },
+    {
      "pfad": "/Zeitgeist/Koshi-Politik-MAGA-2.0:-Die-Geburt-der-desillusionisierten-Basis",
      "leser": 3,
      "aufrufe": 3
@@ -1790,6 +1795,11 @@
     },
     {
      "pfad": "/DenkerVita/Petra-Gehring",
+     "leser": 3,
+     "aufrufe": 3
+    },
+    {
+     "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
      "leser": 3,
      "aufrufe": 3
     },
@@ -1815,16 +1825,6 @@
     },
     {
      "pfad": "/DenkerVita/Nicole-Bendsen",
-     "leser": 3,
-     "aufrufe": 3
-    },
-    {
-     "pfad": "/DenkerVita/Martin-Oetting",
-     "leser": 3,
-     "aufrufe": 3
-    },
-    {
-     "pfad": "/Spuren/Zurueck-in-die-EU-wer-kehrt-zurueck",
      "leser": 3,
      "aufrufe": 3
     }
