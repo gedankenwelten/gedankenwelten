@@ -6564,3 +6564,22 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Studien** | [James u. a. 2026 (Preprint)](https://doi.org/10.64898/2026.02.12.705387) · [Pardo u. a. 2024](https://doi.org/10.1038/s41559-024-02420-w) · [Sharma u. a. 2024](https://doi.org/10.1038/s41467-024-47221-8) · [Taub u. a. 2026](https://doi.org/10.1016/j.cub.2026.06.064) · [Briefer u. a. 2022](https://doi.org/10.1038/s41598-022-07174-8) · [Elie u. a. 2025](https://doi.org/10.1126/science.ads8482) |
 | **Notiz** | [[Geistesblitz/Emir — Koennen wir mit Tieren sprechen]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Observator_Tiersprache_Transkript.txt` (englische Auto-Untertitel, Abdeckung 100 %; Erzählstimme allein) |
+
+## NDR — Gemeinsam für unser Dorf (04.12.2026)
+
+| | |
+|---|---|
+| **Video** | [Anpacken mit Herz und Hand in der Dorfgemeinschaft – die nordstory](https://www.youtube.com/watch?v=TKKXQOjcaXI) — NDR, 26.11.2024, 59 Min.; ein Film von Johann Ahrends (video:arthouse), im Film *Gemeinsam für unser Dorf* |
+| **Dörfer** | [Otersen, Hybrid-Dorfladen](https://www.otersen.de/erster-buergerschaftlich-organisierter-hybrid-dorfladen-niedersachsens/) · [Uslarer Badeland, Genossenschaft](https://www.uslarer-badeland.de/genossenschaft) · [Unser Harmstorf](https://www.unser-harmstorf.de/) · [Zukunft Bergstadt Bad Grund](https://www.zukunftsbergstadt.de/veraenderung/ansprechpartner/) |
+| **Zahlen** | [Freiwilligensurvey 2024](https://www.publikationen-bundesregierung.de/pp-de/publikationssuche/freiwilligensurvey-2024-2451606) · [UN, International Volunteer Day](https://www.un.org/en/observances/volunteer-day) |
+| **Notiz** | [[Zeitgeist/NDR — Gemeinsam fuer unser Dorf]] |
+| **Transkript** | `Gedankenwelten/Transkripte/NDR_Dorfgemeinschaft_TKKXQOjcaXI_Transkript.txt` (mlx-whisper, Abdeckung 100 %; Namen aus dem Abspann und den Seiten der Genossenschaften) |
+
+## Gernot Bodner und Josch Zauner — Was einen Boden fruchtbar macht (04.12.2026)
+
+| | |
+|---|---|
+| **Video** | [Bodenfruchtbarkeit: Theorie UND Praxis – mit Gernot Bodner und Josch Zauner (Podcast #22)](https://www.youtube.com/watch?v=SduExWkjwM0) — FARM2FARM, 05.03.2026, 72 Min., aufgenommen an der BOKU in Tulln; Gastgeber Christoph Gutscher ([Impressum](https://www.farm2farm.eu/impressum): Getreide Gutscher GmbH & Co KG) |
+| **Weltbodentag** | [FAO, World Soil Day](https://www.fao.org/world-soil-day/en) · [Kernbotschaften 2026](https://www.fao.org/world-soil-day/key-messages-2026/en) |
+| **Notiz** | [[Geistesblitz/Gernot Bodner und Josch Zauner — Was einen Boden fruchtbar macht]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Bodner_Zauner_Bodenfruchtbarkeit_SduExWkjwM0_whisper_Transkript.txt` (mlx-whisper, Abdeckung 100 %); Sprecherzuordnung per Stimmabdruck in `…_Sprecher.txt` |

@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*410 Notes — automatisch generiert · nach Thema sortiert*
+*411 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -184,6 +184,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Morpheus - Whistleblower mundtot machen|Morpheus — Whistleblower mundtot machen (powered by AI)]] — Wer droht, muss nicht gewinnen: Die Klage selbst ist die Strafe. Morpheus testet Objection.ai, ein KI-Tribunal aus Peter Thiels Umfeld, und fragt, wem es Macht über den Diskurs gibt.
 - [[Zeitgeist/NANO Talk — Arbeiten wir zu wenig oder voellig falsch|NANO Talk — Arbeiten wir zu wenig oder völlig falsch?]] — KI macht Arbeit schneller, nicht leichter, und Sorgearbeit zählt keine Statistik. Eine Runde über Arbeitszeit, die halbe Demokratie im Betrieb und Faschismus als Kapitulation vor der Sorge.
 - [[Zeitgeist/NANO Talk - Eliten Machtmissbrauch und Verantwortung|NANO Talk — Eliten: Zwischen Machtmissbrauch und Verantwortung]] — Ist Elite Verdienst oder Macht? Der Elitenforscher Michael Hartmann sagt: immer Macht. Eine Runde über Epstein, Cum-Ex und Tech-Oligarchen, und ob Förderung gegen Machtmissbrauch schützt.
+- [[Zeitgeist/NDR — Gemeinsam fuer unser Dorf|NDR — Gemeinsam für unser Dorf]] — Vier Dörfer in Niedersachsen retten ihr Hallenbad, ihre Kneipe, ihren Laden und ein leeres Haus selbst. Eine Reportage über das Ehrenamt, wenn es trägt, und über den Moment, in dem die Begeisterung nicht mehr reicht.
 - [[Zeitgeist/Nicholas Potter — Die neue autoritäre Linke (taz Talk)|Nicholas Potter — Die neue autoritäre Linke (taz Talk)]] — Ein Fahndungsplakat mit seinem Gesicht und roten Dreiecken vor der eigenen Haustür. Nicholas Potter beschreibt eine kleine, vernetzte, autoritäre Linke, die der 7. Oktober radikalisiert hat.
 - [[Zeitgeist/Nico Semsrott — Bruessel sehen und sterben|Nico Semsrott — Brüssel sehen und sterben]] — Regeln, die niemand kontrolliert, wirken nicht, und im EU-Parlament kontrollieren sich die Kontrollierten selbst. Nico Semsrotts satirisches Abschlussreferat nach fünf Jahren in Brüssel.
 - [[Zeitgeist/Oschmann und Kowalczuk — Kraenkung oder Freiheitsschock|Oschmann und Kowalczuk — Kränkung oder Freiheitsschock]] — Zwei Ostdeutsche, beide Jahrgang 1967, lesen dieselben dreißig Jahre gegensätzlich: Der eine sieht einen Osten, den der Westen erfunden hat, der andere einen, der in der Freiheit nie ankam.

@@ -412,6 +412,10 @@ Semsrott liest die Umfragen als versteckte Mehrheiten und als Potenzial für ein
 
 Engels hat in Bielefeld Luhmann erlebt ([[#Bielefeld und die Bescheidenheit einer Theorie]]), und Scobels Lektüre zeigt, was davon in ihrer Methode steckt. Komplexität muss erfasst und reduziert werden, damit man handlungsfähig bleibt. Engels wendet das gegen die eigene Zunft: Viele Sozialwissenschaftler erklärten „wunderbar, warum das alles festhängt“, und das hält sie für eine verengte Sicht. Darum dreht sie jeden Grund des Stillstands in einen Ansatzpunkt um.
 
+### → [[Zeitgeist/NDR — Gemeinsam fuer unser Dorf#Ein Haus voller Kisten|NDR — Gemeinsam für unser Dorf]]
+
+Eine Bürgergenossenschaft im Harz macht Engels' Erfahrung: In Bad Grund kauft sie 2022 ein leeres Haus, dann explodieren die Preise, die Baugenehmigung dauert ein Jahr, und das geplante Café wird aufgegeben. Der Film zeigt auch die andere Hälfte, Bürger in drei weiteren Orten, deren Projekte tragen, und dass jedes davon an öffentlichem Geld hängt, an Regeln also, die sie nicht selbst machen.
+
 ---
 
 ## Weiterdenken
