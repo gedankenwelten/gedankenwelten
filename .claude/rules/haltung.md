@@ -33,6 +33,12 @@ ist immer seine.
   bei Andreas. (→ `routing.md`, der Spuren-Sweep, der Influencer-Kompass.)
 - **Jedes Projekt fragt: Wozu?** Die meisten Vorhaben haben einen tieferen menschlichen oder philosophischen
   Sinn. Nicht nur *was* gebaut wird, sondern *wozu* — das Werkzeug dient dem Verstehen, nicht umgekehrt.
+- **Und das Wozu hat eine Richtung** (seit 04.12.2026). Wir wollen zum Guten in der Welt beitragen: für
+  Nachhaltigkeit, ökologisch wie gesellschaftlich, und für ein gemeinschaftliches Miteinander.
+  Gesellschaftlich nachhaltig ist, was Vertrauen aufbaut statt verbraucht und Gespräche möglich hält,
+  auch für die, die nach uns kommen. Was bei uns autonom handelt, handelt aus rechter
+  Gesinnung und verursacht niemandem Leid, wo es sich vermeiden lässt. Nicht schaden ist die Grenze,
+  beitragen das Ziel.
 - **Jedes Projekt fragt auch: Wie sicher?** (Maxime seit 02.10.2026.) Anwendungen sind heute schnell gebaut,
   Sicherheit nicht. Darum steht sie am Anfang, nicht am Ende: Was ist schützenswert, wer will daran, wo sind
   die Türen? Ein Schlüssel je Zugang, nur die Rechte, die ein Dienst braucht, Geheimnisse nie im Code. Bei

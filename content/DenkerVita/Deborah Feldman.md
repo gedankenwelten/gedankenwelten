@@ -100,3 +100,4 @@ Wir ordnen Feldman den israelkritischen, säkularen jüdischen Stimmen in Deutsc
 ## Gedankenwelten-Notes
 
 - [[WDR — Junge Juedinnen in Deutschland]]
+- [[Presseclub — Brandmauer nach links]] — im Faktencheck: Feldman gehört zu den 150 jüdischen Berlinerinnen und Berlinern, die im September 2026 in einem offenen Brief die Linke gegen Antisemitismus-Vorwürfe verteidigten. In der Sendung wurden daraus jüdische Stimmen aus der Partei.
