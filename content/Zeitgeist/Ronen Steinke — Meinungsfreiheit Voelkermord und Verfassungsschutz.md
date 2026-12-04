@@ -522,6 +522,10 @@ Im Oktober 2026 zitiert Hans-Georg Maaßen Steinkes „Plädoyer für die Abscha
 
 Dasselbe Wort aus derselben Vorsicht: Die Historikerin spricht beim Hunger von 1932/33 von „genozidaler Politik“, weil sich die Absicht nur aus den Maßnahmen lesen lässt; bei Putins Krieg urteilt sie deutlicher.
 
+### → [[Ai Weiwei — Freiheit heisst Kampf]]
+
+Bei demselben Gastgeber kommt Ai zur entgegengesetzten Diagnose. Ai Weiwei sagt Tilo Jung, im Westen zensiere sich jeder selbst, und man dürfe alles sagen, weil niemand zuhöre; Steinke hält genau diese Klage für Weinerlichkeit und sieht die Gefahr bei Polizei, Justiz und Verfassungsschutz. Das Wort „Völkermord“ bringt Jung auch bei Ai ein; Ai nimmt es weder auf noch weist er es zurück.
+
 ---
 
 ## Weiterdenken

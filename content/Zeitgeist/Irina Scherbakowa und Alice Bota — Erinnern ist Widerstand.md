@@ -496,6 +496,10 @@ Das Nicht-wissen-Wollen aus der Nähe: Eine Telefonistin an der Leitung des Prop
 
 Das Yale-Lab zählt die verschleppten Kinder für ein Verfahren, für das es bisher kein zuständiges Gericht gibt, und hängt an privaten Spenden. Es ist dieselbe Arbeit wie die Memorials, mit derselben offenen Frage, ob sie einmal jemand verhandelt.
 
+### → [[Ai Weiwei — Freiheit heisst Kampf]]
+
+Die Gegenerfahrung zu Kalesnikava. Ai Weiwei, 2011 81 Tage lang unter ständiger Bewachung festgehalten, versuchte in der Zelle, den Gedanken an Hilfe von draußen klein zu halten, und sagt, er habe sie nicht gespürt, auch wenn er sich darin geirrt habe. Zugleich sagt er, ohne Kommunikation sei man nicht einmal ein Mensch.
+
 ---
 
 ## Weiterdenken

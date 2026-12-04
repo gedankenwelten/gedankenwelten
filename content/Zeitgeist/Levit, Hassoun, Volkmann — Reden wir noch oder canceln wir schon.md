@@ -332,6 +332,10 @@ Maynard nennt den Antisemitismusvorwurf eine Waffe, mit der man ihn von Fachkonf
 
 Ein Beleg für Levits Einwand aus dem Jahr 2021: Die orthodoxe Lehrerin Rina geht in Berlin durch eine Sicherheitsschleuse, wenn sie ihren Sohn aus der Kita holt. Angekommen wäre sie für sich, wenn dort keine Polizei mehr stünde. Wie Levit kam sie als Kind nach Deutschland, aus der Ukraine.
 
+### → [[Ai Weiwei — Freiheit heisst Kampf]]
+
+Ai Weiwei erklärt abgesagte Ausstellungen ähnlich wie Levit die Ausladungen nach dem 7. Oktober: Die Häuser hätten nicht seine Stimme gefürchtet, sondern ihr Geschäft. Dazu passt sein Wort von den Menschen, die „feige, ängstlich“ ein persönliches Interesse schützten.
+
 ---
 
 ## Weiterdenken

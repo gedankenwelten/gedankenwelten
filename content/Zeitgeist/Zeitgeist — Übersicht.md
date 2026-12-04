@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*411 Notes — automatisch generiert · nach Thema sortiert*
+*412 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -397,6 +397,7 @@ Jede Note folgt einer eigenen Struktur:
 
 ### Wirtschaft
 
+- [[Zeitgeist/Ai Weiwei — Freiheit heisst Kampf|Ai Weiwei — Freiheit heißt Kampf]] — Freiheit ist für Ai Weiwei kein Zustand, den man erreicht, sondern Arbeit, die nie aufhört. Er gibt jedem Land eine Zensur, dem Westen ein Aquarium und sich selbst nur eine Pflicht: ehrlich zu sein.
 - [[Zeitgeist/Demirovic und Lorey — Foucaults Gouvernementalitaet|Alex Demirović und Isabell Lorey — Foucaults Gouvernementalität]] — Für Foucault hat der Staat kein Wesen, er ist der Effekt einer Regierungskunst. Alex Demirović und Isabell Lorey lesen mit ihm den Neoliberalismus: eine Macht, die über die Freiheit regiert.
 - [[Zeitgeist/Andreas Loeschel — Strom NEU DENKEN|Andreas Löschel — Strom NEU DENKEN]] — Negative Strompreise sind kein Marktversagen, sondern ein Designproblem — und die Standortdebatte müsste auf Energiestückkosten schauen, nicht auf die Kilowattstunde.
 - [[Zeitgeist/Andrew Fraser — Dhakas giftiger Alltag|Andrew Fraser — Dhakas giftiger Alltag]] — In Dhaka macht krank, was man zum Leben braucht: das Wasser, das Essen, die Luft. Eine Reportage folgt dem Gift vom Fluss bis in die Lunge, und die Ziegel, aus denen die Stadt wächst, gehören dazu.

@@ -6583,3 +6583,13 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Weltbodentag** | [FAO, World Soil Day](https://www.fao.org/world-soil-day/en) · [Kernbotschaften 2026](https://www.fao.org/world-soil-day/key-messages-2026/en) |
 | **Notiz** | [[Geistesblitz/Gernot Bodner und Josch Zauner — Was einen Boden fruchtbar macht]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Bodner_Zauner_Bodenfruchtbarkeit_SduExWkjwM0_whisper_Transkript.txt` (mlx-whisper, Abdeckung 100 %); Sprecherzuordnung per Stimmabdruck in `…_Sprecher.txt` |
+
+## Ai Weiwei — Freiheit heißt Kampf (04.12.2026)
+
+| | |
+|---|---|
+| **Video** | [Ai Weiwei on freedom, thinking, money & censorship — Jung & Naiv: Episode 844](https://www.youtube.com/watch?v=WGItghwalyE) — Jung & Naiv, 12.08.2026, 67 Min., englisch, Fragen Tilo Jung |
+| **Interview** | [Guardian, 09.02.2026](https://www.theguardian.com/artanddesign/2026/feb/09/china-ai-weiwei-western-censorship-home-surveillance) (Lisson 2023, Weidel, *On Censorship*) |
+| **Forschung (Nachbesprechung)** | [Gibson & Sutherland 2023](https://doi.org/10.1093/psquar/qqad037) · [Matthes u. a. 2018](https://doi.org/10.1177/0093650217745429) · [Robinson & Tannenberg 2019](https://doi.org/10.1177/2053168019856449) · [King, Pan & Roberts 2013](https://doi.org/10.1017/s0003055413000014) · [Allensbach 2021](https://www.ifd-allensbach.de/fileadmin/kurzberichte_dokumentationen/FAZ_Juni2021_Meinungsfreiheit.pdf) · [SEP, Republicanism](https://plato.stanford.edu/entries/republicanism/) |
+| **Notiz** | [[Zeitgeist/Ai Weiwei — Freiheit heisst Kampf]] · Vita [[DenkerVita/Ai Weiwei]] |
+| **Transkript** | `Gedankenwelten/Transkripte/AiWeiwei_JungNaiv_WGItghwalyE_Transkript.txt` (manuelle englische Untertitel, Abdeckung bis zum Ende; Sprecher am Standbild und per Stimmabdruck getrennt) |

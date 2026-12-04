@@ -381,6 +381,10 @@ Ein Fall für Neimans Einwand, mit umgekehrtem Vorzeichen. Mausfeld stützt sich
 
 Die orthodoxe Rina zählt 2021 auf, was Nichtjuden mit dem Wort verbinden, „Juden gleich Holocaust … Juden gleich Israel“, und setzt Normalität dagegen. Neimans Satz, wer keine Juden kenne, höre, Israel stehe für alle Juden, beschreibt dieselbe Verkürzung von außen.
 
+### → [[Ai Weiwei — Freiheit heisst Kampf]]
+
+Ai Weiwei hält dem Westen vor, Regierungen hätten „große Absichten für sich selbst“ und die Menschen schützten aus Feigheit ein persönliches Interesse. Das liegt nah an der Ideologie, die Neiman beschreibt (unsere Lesart), während er für sich selbst nur Ehrlichkeit beansprucht und Geld das Unwichtigste nennt. Beim deutschen Schweigen über Israel treffen sich beide: Für Ai ist es „wirklich ein Problem mit den Deutschen“, eine Wunde, die nie verheilt sei.
+
 ---
 
 ## Weiterdenken

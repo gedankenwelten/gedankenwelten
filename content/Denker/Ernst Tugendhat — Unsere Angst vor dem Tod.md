@@ -239,6 +239,10 @@ Morins Satz aus der Résistance, der Krieg habe ihm erlaubt, das Risiko zu sterb
 
 Zeigt Tugendhats „nächstes Lebensstück“ an einem 85-jährigen Dirigenten und an einer Forschung, die genau dieses Stück verlängern will.
 
+### → [[Zeitgeist/Ai Weiwei — Freiheit heisst Kampf|Ai Weiwei — Freiheit heißt Kampf]]
+
+Ai Weiwei nennt den Tod das Ende eines Satzes, den man nicht halb gesprochen zurücklassen will, und einen plötzlichen Tod gut wie eine plötzliche Geburt. Tugendhat verortet die Angst gerade im „Bald“, das ein plötzlicher Tod erspart, und sieht in der knappen Zeit den Lehrmeister des Ernstes.
+
 ---
 
 ## Weiterdenken

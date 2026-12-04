@@ -14,19 +14,19 @@
    "aufrufe": 86
   },
   {
+   "pfad": "/DenkerVita/Lucie-Kluge",
+   "leser": 68,
+   "aufrufe": 73
+  },
+  {
    "pfad": "/DenkerVita/Hans-Maggi",
    "leser": 67,
    "aufrufe": 72
   },
   {
-   "pfad": "/DenkerVita/Lucie-Kluge",
-   "leser": 67,
-   "aufrufe": 72
-  },
-  {
    "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-   "leser": 43,
-   "aufrufe": 49
+   "leser": 45,
+   "aufrufe": 51
   },
   {
    "pfad": "/DenkerVita/Manuel-Koschi-Politik",
@@ -310,13 +310,13 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 67,
-     "aufrufe": 72
+     "leser": 68,
+     "aufrufe": 73
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 43,
-     "aufrufe": 49
+     "leser": 45,
+     "aufrufe": 51
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -364,11 +364,6 @@
      "aufrufe": 7
     },
     {
-     "pfad": "/DenkerVita/Jan-Keno-Janssen",
-     "leser": 6,
-     "aufrufe": 7
-    },
-    {
      "pfad": "/Denker/Erich-Fromm-Psychoanalyse-des-Faschismus",
      "leser": 6,
      "aufrufe": 6
@@ -379,7 +374,7 @@
      "aufrufe": 6
     },
     {
-     "pfad": "/Denker/Platon-Das-Höhlengleichnis",
+     "pfad": "/DenkerVita/Jan-Keno-Janssen",
      "leser": 5,
      "aufrufe": 6
     },
@@ -392,6 +387,11 @@
      "pfad": "/DenkerVita/Martin-Sorg",
      "leser": 5,
      "aufrufe": 5
+    },
+    {
+     "pfad": "/Denker/Platon-Das-Höhlengleichnis",
+     "leser": 4,
+     "aufrufe": 4
     },
     {
      "pfad": "/Denker/Silvia-Rivera-Cusicanqui-Dekolonisierung-und-lo-Chixi",
@@ -624,19 +624,19 @@
      "aufrufe": 86
     },
     {
+     "pfad": "/DenkerVita/Lucie-Kluge",
+     "leser": 68,
+     "aufrufe": 73
+    },
+    {
      "pfad": "/DenkerVita/Hans-Maggi",
      "leser": 67,
      "aufrufe": 72
     },
     {
-     "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 67,
-     "aufrufe": 72
-    },
-    {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 43,
-     "aufrufe": 49
+     "leser": 45,
+     "aufrufe": 51
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
@@ -960,13 +960,13 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 67,
-     "aufrufe": 72
+     "leser": 68,
+     "aufrufe": 73
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 43,
-     "aufrufe": 49
+     "leser": 45,
+     "aufrufe": 51
     },
     {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
@@ -1265,13 +1265,13 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 67,
-     "aufrufe": 72
+     "leser": 68,
+     "aufrufe": 73
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 43,
-     "aufrufe": 49
+     "leser": 45,
+     "aufrufe": 51
     },
     {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
@@ -1535,8 +1535,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 58,
-     "aufrufe": 58
+     "leser": 59,
+     "aufrufe": 59
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
@@ -1550,8 +1550,8 @@
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 28,
-     "aufrufe": 28
+     "leser": 29,
+     "aufrufe": 29
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",

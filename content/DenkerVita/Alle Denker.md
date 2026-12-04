@@ -16,6 +16,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## A
 
+**[[DenkerVita/Ai Weiwei|Ai Weiwei]]** — Kunst und Aktivismus (China, seit 2015 im Ausland), Sohn des verbannten Dichters Ai Qing; Freiheit als Kampf, Zensur in Ost und West; *Sunflower Seeds* (2010), *Human Flow* (2017), *Über Zensur* (2026)
+
 **[[DenkerVita/Gonzalo Álvarez|Gonzalo Álvarez]]** — Sprecher des Mieterverbands Sindicato de Inquilinas in Madrid; Vermieter schuldig, Regierungen verantwortlich, Wohnen kein Finanzgut, Generalstreik für Wohnraum 2026
 
 **[[DenkerVita/Daron Acemoglu|Daron Acemoglu]]** — Ökonomie (MIT, Wirtschaftsnobelpreis 2024), erklärt Wohlstand aus Institutionen und fragt, wem technischer Fortschritt und Automatisierung nützen; *Warum Nationen scheitern* (mit Robinson, 2012), *Macht und Fortschritt* (mit Johnson, 2023)
