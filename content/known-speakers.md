@@ -3,6 +3,9 @@ title: Known Speakers — DenkerVita Index
 tags: [meta]
 ---
 
+## Ai Weiwei
+**Status:** ✓ Vollanalyse → [[DenkerVita/Ai Weiwei]]
+
 ## Bojan Pancevski
 **Status:** ✓ Vollanalyse — [[DenkerVita/Bojan Pancevski]]
 

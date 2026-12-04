@@ -281,6 +281,10 @@ Bei Wilholt reicht die Übereinstimmung mit den Tatsachen nicht für Wissen, bei
 
 Ein evangelischer Theologe, der wie Huber über Bonhoeffer kam, hat die Anhörungen der Kommission in Kapstadt selbst besucht. Er erzählt, wie der Tausch Wahrheit gegen Straffreiheit funktionierte, und schließt mit einem Satz Weizsäckers über Wahrheit und Versöhnung.
 
+### → [[Zeitgeist/Ai Weiwei — Freiheit heisst Kampf|Ai Weiwei — Freiheit heißt Kampf]]
+
+Ai Weiwei bestimmt Ehrlichkeit als Übereinstimmung von Denken und Sagen, also mit genau der Formel, die Bonhoeffer zu kurz findet. Seine Grenze aber gleicht Bonhoeffers „Ruf zur Einheit mit mir selbst“: Man darf nicht zu jemandem werden, den man nicht wiedererkennt. Ehrlich sein heißt für ihn nicht, recht zu haben, und man erkenne es am Preis, den man zahlt.
+
 ---
 
 ## Weiterdenken

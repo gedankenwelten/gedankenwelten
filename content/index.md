@@ -24,6 +24,10 @@ Die Gedankenwelten (luc)
 
 ### Zeitgeist
 
+> **04.12.** — [[Zeitgeist/Ai Weiwei — Freiheit heisst Kampf|Ai Weiwei — Freiheit heißt Kampf]]
+>
+> Freiheit ist für Ai Weiwei kein Zustand, den man erreicht, sondern Arbeit, die nie aufhört. Er gibt jedem Land eine Zensur, dem Westen ein Aquarium und sich selbst nur eine Pflicht: ehrlich zu sein.
+
 > **04.12.** — [[Zeitgeist/NDR — Gemeinsam fuer unser Dorf|NDR — Gemeinsam für unser Dorf]]
 >
 > Vier Dörfer in Niedersachsen retten ihr Hallenbad, ihre Kneipe, ihren Laden und ein leeres Haus selbst. Eine Reportage über das Ehrenamt, wenn es trägt, und über den Moment, in dem die Begeisterung nicht mehr reicht.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Ein Rheinschiff fährt mit einem Drittel seiner Ladung, die Fracht kostet viermal so viel, und unter dem Kiel bleibt ein Schullineal Wasser. Eine Reportage über Schiffer, Mühlen und Kosten, die auf keinem Preisschild stehen.
 
-> **02.12.** — [[Zeitgeist/Mario Buchinger — Es gibt keine Renaissance der Kernenergie|Mario Buchinger — Es gibt keine Renaissance der Kernenergie]]
->
-> Bezahlbar, zuverlässig, emissionsarm: so nannte von der Leyen die Kernenergie. Der Physiker Mario Buchinger hält alles drei für falsch. Vieles trägt, einiges übertreibt er.
-
-> → *20 weitere in* [[Zeitgeist]]
+> → *21 weitere in* [[Zeitgeist]]
 
 ### Geistesblitz
 

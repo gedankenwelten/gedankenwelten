@@ -371,6 +371,10 @@ Kaczmarczyk erinnert an die Pufferlager, die der Globale Süden einst forderte; 
 
 Wenn die 60 Prozent ein Zufall sind, bleibt die Frage, woran man eine tragbare Schuld erkennt. Flassbeck sucht die Antwort im Kreislauf der Zinsen, die Nachbesprechung dort in der Frage, ob die Zinslast schneller wächst als die Wirtschaft (Blanchard), und bei der Hälfte der Gläubiger, die im Ausland sitzt.
 
+### → [[Ai Weiwei — Freiheit heisst Kampf]]
+
+Ai Weiwei bezweifelt bei Tilo Jung den Freiheitsbegriff, auf dem Sigl-Glöckners Buch ruht: Auch die Idee der Herrschaftsfreiheit könne das Denken beherrschen, Freiheit heiße Kampf. Darin, dass Geld bloßes Mittel ist, steht er nah bei ihr. Nur nennt er die Lehre, mehr Geld bringe mehr Sicherheit, eine Krankheit.
+
 ---
 
 ## Weiterdenken
