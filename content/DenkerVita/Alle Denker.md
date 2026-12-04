@@ -144,6 +144,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Stephan Bartunek|Stephan Bartunek]]** — österreichischer YouTuber und Streamer („Oida, Bartunek!“), Schauspieler; Aussteiger aus der Verschwörungsszene um Ken Jebsen, heute polemischer Kommentator zu FPÖ, AfD und rechten Influencern
 
+**[[DenkerVita/Gernot Bodner|Gernot Bodner]]** — Pflanzenbauer, leitet das Institut für Pflanzenbau der BOKU Wien in Tulln; Zwischenfrüchte, Wurzeln und Bodenleben, Praxisvergleiche ganzer Höfe mit den Bodenpionieren — „nichts gibt es gratis“
+
 ## C
 
 **[[DenkerVita/Burak Caniperk|Burak Caniperk]]** — Sozialarbeiter und Streetworker (Outreach gGmbH, Berlin-Schöneberg), Autor von *Auf Augenhöhe* (2024); Armut statt Herkunft als Ursache der Wut, Beziehungsarbeit und Prävention
@@ -1006,6 +1008,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Zhao Tingyang|Zhao Tingyang]]** — Politischer Philosoph (CASS Peking); Tianxia-System als Weltordnung, Ontologie der Koexistenz, Verbdenken, Smart Democracy, Neo-Universalismus jenseits westfälischem Staatensystem
 
 **[[DenkerVita/Juli Zeh|Juli Zeh]]** — Schriftstellerin und Brandenburger Verfassungsrichterin, erzählt das Dorf zwischen Stadt und Land und verteidigt Demokratie als Verfahren, nicht als Gesinnung
+
+**[[DenkerVita/Josch Zauner|Josch Zauner]]** — Landwirt im Nebenerwerb in Umbach im Dunkelsteinerwald (Niederösterreich), Direktsaat, daneben Berater bei der Landwirtschaftskammer Niederösterreich; Bodenaufbau in der Praxis, „It's not always the plow, it's the how“
 
 ---
 

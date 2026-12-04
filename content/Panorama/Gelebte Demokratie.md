@@ -163,6 +163,10 @@ Der Berliner Volksentscheid von 2021 taucht dort als Pointe auf: Der Investor au
 
 Derselbe Typus wie die hier versammelten Initiativen, aber mit dem anderen Ausgang: Eine Anwohnerin in Georgia bringt einen Rechenzentrums-Campus zu Fall — einstimmig, und zwar *durch* die Repräsentation statt gegen sie. Das ergänzt dieses Panorama an seiner schwächsten Stelle: Praxis und Vertretung fallen zusammen, wenn die Entscheidungsebene klein genug ist, dass die Entscheider mit den Betroffenen im selben Supermarkt einkaufen.
 
+### → [[Zeitgeist/NDR — Gemeinsam fuer unser Dorf|NDR — Gemeinsam für unser Dorf]]
+
+Demokratische Räume von unten, auf dem Land: Vier Orte in Niedersachsen retten Hallenbad, Gasthaus, Dorfladen und ein leeres Haus selbst. Das Gasthaus in Harmstorf ist kein Ort ohne Konsumzwang, aber der einzige, an dem sich das Dorf versammeln kann, und es gehört jetzt einer Genossenschaft aus dem Dorf. Quents Vorbehalt, Engagement allein sei noch kein demokratisches Zeichen, findet dort in der Nachbesprechung Stoff: Wer in einen Verein eintritt, wird danach kaum politischer.
+
 ---
 
 ## Weiterdenken

@@ -370,6 +370,10 @@ Spitzer warnt vor dem, was bei jungen Menschen geschieht, „die 10 Stunden am T
 
 Bevor Bäume aus Luft wachsen konnten, musste die Luft selbst zu Molekülen werden: Der Chemiker Oliver Trapp zeigt, wie Eisenstaub aus Meteoriten auf der jungen Erde Kohlendioxid in erste Bausteine verwandelte, und sucht in lichtempfindlichen Schwefelringen einen Vorläufer der Fotosynthese. Den Zufall, mit dem Thoma das erste Chlorophyll erklärt, hält er allein für zu wenig.
 
+### → [[Geistesblitz/Gernot Bodner und Josch Zauner — Was einen Boden fruchtbar macht|Gernot Bodner und Josch Zauner — Was einen Boden fruchtbar macht]]
+
+Thomas Wurzel als Handelsplatz, auf dem Zucker gegen Nährstoffe getauscht wird, hat auf dem Acker ein nüchternes Gegenstück: Alles Leben im Boden hängt am Futter grüner Pflanzen, darum „immer grün“, und ohne Futter schlafen die meisten Mikroben. Auch das Horten hat dort seinen Ort, als Zielkonflikt: Das Klima möchte den Kohlenstoff im Boden halten, die Fruchtbarkeit möchte ihn umsetzen.
+
 ---
 
 ## Weiterführend

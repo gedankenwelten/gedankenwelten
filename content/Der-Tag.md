@@ -31,6 +31,17 @@ Drei, vier Sätze: was, woher, wozu.
 Die erste Note ist die große. Die Bestands-Notes werden über die Karte nach vorn geholt, nicht über ein
 hochgesetztes `aktualisiert:`.
 
+## 2026-12-05 · Tag des Ehrenamts und Weltbodentag
+
+Heute treffen sich zwei Tage der Vereinten Nationen. Den Tag des Ehrenamts riefen die Vereinten Nationen 1985 aus, in diesem Jahr fällt er in das Internationale Jahr der Freiwilligen; in Deutschland engagierte sich 2024 mehr als jeder dritte Mensch ab 14 freiwillig. Der Weltbodentag ist seit 2014 offiziell und fragt in diesem Jahr nach der Verdichtung: Ein Drittel der Böden weltweit gilt als geschädigt, und für zwei, drei Zentimeter neuen Boden braucht die Natur bis zu tausend Jahre. Beide Tage handeln von etwas, das man selten sieht und das trägt: Menschen, die ihr Dorf selbst am Leben halten, und ein Boden, dessen Leben zum größten Teil schläft, bis eine Wurzel es weckt.
+
+- [[NDR — Gemeinsam fuer unser Dorf]]
+- [[Gernot Bodner und Josch Zauner — Was einen Boden fruchtbar macht]]
+- [[Die Frage — Was passiert, wenn ich bei der TelefonSeelsorge anrufe]] — am anderen Ende hören Ehrenamtliche zu, die niemand kennt
+- [[Harry Pfau — Harry macht satt]] — dreizehn Jahre auf der Straße, heute verteilt er mit rund fünfzig Freiwilligen gerettete Lebensmittel
+- [[Harald Welzer und Barbara Bleisch — Grosszuegigkeit und Gegenwaertigkeit]] — Barbara Bleisch fragt nach der Großzügigkeit im Alltag, und das Gespräch landet beim Ehrenamt
+- [[Teja Tscharntke — Das grosse Artensterben]] — der Göttinger Agrarökologe über Äcker, auf denen kleine Felder mehr Arten retten als das Biosiegel
+
 ## 2026-12-04 · Chanukka beginnt
 
 Heute Abend, bei Sonnenuntergang, beginnt Chanukka, das jüdische Lichterfest. Es erinnert an die Wiedereinweihung des Tempels in Jerusalem im Jahr 164 v. Chr., nach dem Aufstand der Makkabäer; der Talmud erzählt von einem Krug Öl, der nur für einen Tag reichte und acht Tage brannte. Darum kommt acht Abende lang jeden Abend ein Licht dazu, und der Leuchter steht im Fenster zur Straße: Das Wunder soll man von draußen sehen. Die Notes lassen jüdisches Leben selbst sprechen: drei junge Frauen, die es ganz verschieden leben, zwei Philosophen über die Begegnung und eine Psychologin, die Fragen beantwortet, die man sonst nicht stellt.

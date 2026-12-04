@@ -1664,3 +1664,9 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Deborah Feldman
 **Status:** ✓ Vollanalyse → [[DenkerVita/Deborah Feldman]]
+
+## Gernot Bodner
+**Status:** ✓ Vollanalyse → [[DenkerVita/Gernot Bodner]]
+
+## Josch Zauner
+**Status:** ✓ Vollanalyse → [[DenkerVita/Josch Zauner]]

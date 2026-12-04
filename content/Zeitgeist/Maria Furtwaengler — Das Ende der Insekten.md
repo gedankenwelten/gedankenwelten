@@ -289,6 +289,10 @@ Glyphosat auf den Kakaofeldern der Elfenbeinküste, wo der Film es im Flusswasse
 
 Wie Südkorea fast alle Speisereste verwertet und warum die Tonne mit Waage nur misst, was schon weggeworfen ist; auch dort hilft die Trennung von Verlust und Verschwendung, die Leppins Zahl braucht.
 
+### → [[Geistesblitz/Gernot Bodner und Josch Zauner — Was einen Boden fruchtbar macht#Nichts gibt es gratis|Gernot Bodner und Josch Zauner — Was einen Boden fruchtbar macht]]
+
+Die Gegenstimme zu Martin von Mackensens belebtem Boden ohne Dünger- und Schädlingsproblem. Der Pflanzenbauer Gernot Bodner hält humusreiche Böden für gesünder, ökologisch sei das schlüssig; in einjährigen Kulturen werde das System aber nicht jedes Jahr von selbst gesund, man brauche ein Backup.
+
 ---
 
 ## Weiterdenken

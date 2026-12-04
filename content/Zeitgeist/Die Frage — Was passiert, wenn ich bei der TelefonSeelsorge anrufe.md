@@ -260,6 +260,10 @@ Was Carla und Dagmar Simonsen aus der Praxis kennen, hat Tania Singer im Labor g
 ### → [[Harry Pfau — Harry macht satt]]
 Harry Pfau hat als Rettungsschwimmer erlebt, was Simonsens Bild meint, und daraus einen zweiten Satz gelernt: Man kann nicht jeden retten.
 
+### → [[Zeitgeist/NDR — Gemeinsam fuer unser Dorf|NDR — Gemeinsam für unser Dorf]]
+
+Das sichtbare Ende des Ehrenamts: In vier Dörfern tragen Menschenketten Kisten und Rentner bauen Treppen, und das ganze Dorf sieht zu. Am Telefon bleibt das Ehrenamt unsichtbar. Was beide über Jahre hält, ist auch die Gemeinschaft untereinander, so unsere Lesart.
+
 ---
 
 ## Weiterdenken

@@ -389,6 +389,10 @@ Zeigt die Technik für den Naturschutz an ihrem letzten Punkt: Wenn nur noch zwe
 
 Der Deepfake trifft auch das Tier selbst: Wer Rufe täuschend echt erzeugt, kann Tiere locken und täuschen, und Forschende haben dafür schon Grundsätze aufgeschrieben.
 
+### → [[Geistesblitz/Gernot Bodner und Josch Zauner — Was einen Boden fruchtbar macht#Der Pflug ist nicht das ganze Problem|Gernot Bodner und Josch Zauner — Was einen Boden fruchtbar macht]]
+
+Der Eimer Sand auf dem Acker: Bodenbearbeitung könne einen Boden nur schonen, sagt der Pflanzenbauer Gernot Bodner, aufbauen könnten ihn nur die Pflanzen. Beim Wert der Vielfalt setzt er anders an als Fischer: Die Vielfalt der Bodenmikroben nennt er „ein bisschen gehypt“, für den Ertrag zähle eher, dass sie aktiv sind.
+
 ---
 
 ## Weiterdenken

@@ -263,6 +263,10 @@ Zöckler nennt zwei Grenzen der Bürgerenergie: das Ehrenamt als Flaschenhals un
 
 Die Monatsausgabe desselben Monats erzählt dasselbe Maß in elf Meldungen: das Gute als lange Kurve, und die Frage, ob man Erfolg an dem misst, was getan wurde, oder an dem, was geblieben ist.
 
+### → [[Zeitgeist/NDR — Gemeinsam fuer unser Dorf|NDR — Gemeinsam für unser Dorf]]
+
+Die Genossenschaft als Rettung, hier für das, was ein Ort zum Zusammenleben braucht: Bürger in Niedersachsen tragen über Genossenschaften ihr Hallenbad, ihr Gasthaus und ein leeres Haus am Marktplatz. Auch dort entscheidet öffentliches Geld mit, ob es reicht, und auch dort liegt die Last bei wenigen, am deutlichsten in Bad Grund, wo viele Geld geben und wenige ihre Hände.
+
 ---
 
 ## Weiterdenken

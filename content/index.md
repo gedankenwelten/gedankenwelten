@@ -22,11 +22,39 @@ Die Gedankenwelten (luc)
 
 *Alles fließt — auch eine Gedankenwelt. Hier sammelt sich, was zuletzt entstanden ist.*
 
+### Zeitgeist
+
+> **04.12.** — [[Zeitgeist/NDR — Gemeinsam fuer unser Dorf|NDR — Gemeinsam für unser Dorf]]
+>
+> Vier Dörfer in Niedersachsen retten ihr Hallenbad, ihre Kneipe, ihren Laden und ein leeres Haus selbst. Eine Reportage über das Ehrenamt, wenn es trägt, und über den Moment, in dem die Begeisterung nicht mehr reicht.
+
+> **03.12.** — [[Zeitgeist/hr — Wir wollen mehr, Arbeit ohne Barrieren|hr — Wir wollen mehr. Arbeit ohne Barrieren]]
+>
+> Rund 310.000 Menschen arbeiten in Deutschland in Werkstätten für Menschen mit Behinderung, für im Schnitt 224 Euro im Monat. Eine Doku fragt, wer hier eigentlich vor wem geschützt wird.
+
+> **03.12.** — [[Zeitgeist/Weltspiegel — Wahl in Spanien|Weltspiegel — Wahl in Spanien: Wachstum ohne Wohnung]]
+>
+> Spanien wuchs, die Mieten wuchsen schneller. Ein Film vor der Wahl über Raketen, Wohnwagen und eine geräumte Rentnerin, und die Frage, ob man eine Bilanz wählt oder ein Lager.
+
+> **02.12.** — [[Zeitgeist/ARTE Re — Europas Fluesse ohne Wasser|ARTE Re — Europas Flüsse ohne Wasser]]
+>
+> Ein Rheinschiff fährt mit einem Drittel seiner Ladung, die Fracht kostet viermal so viel, und unter dem Kiel bleibt ein Schullineal Wasser. Eine Reportage über Schiffer, Mühlen und Kosten, die auf keinem Preisschild stehen.
+
+> **02.12.** — [[Zeitgeist/Mario Buchinger — Es gibt keine Renaissance der Kernenergie|Mario Buchinger — Es gibt keine Renaissance der Kernenergie]]
+>
+> Bezahlbar, zuverlässig, emissionsarm: so nannte von der Leyen die Kernenergie. Der Physiker Mario Buchinger hält alles drei für falsch. Vieles trägt, einiges übertreibt er.
+
+> → *20 weitere in* [[Zeitgeist]]
+
 ### Geistesblitz
 
 > **04.12.** — [[Geistesblitz/Emir — Koennen wir mit Tieren sprechen|Emir — Können wir mit Tieren sprechen?]]
 >
 > Die Maschine trifft den Takt der Zebrafinken, ihren Sinn noch nicht. Ein Erklärvideo über KI und die Sprache der Tiere, gegen die Studien gelesen: was trägt und wo die Erzählung glättet.
+
+> **04.12.** — [[Geistesblitz/Gernot Bodner und Josch Zauner — Was einen Boden fruchtbar macht|Gernot Bodner und Josch Zauner — Was einen Boden fruchtbar macht]]
+>
+> Ein Bodenkundler, der den Klima-Hype um den Humus zunehmend kritisch sieht, und ein Landwirt, der den Pflug stehen lässt: ein Gespräch darüber, was einen Boden fruchtbar macht und was man davon wirklich messen kann.
 
 > **03.12.** — [[Geistesblitz/Rainer Mausfeld — Was unterscheidet den menschlichen Geist|Rainer Mausfeld — Was unterscheidet den menschlichen Geist?]]
 >
@@ -54,45 +82,11 @@ Die Gedankenwelten (luc)
 >
 > Eine Radreise an den Rand des Krieges und ans Ende der bewohnten Welt — Sokotra, wo Drachenblutbäume wie Schirme stehen und ein Mann von vierundsechzig Jahren in seiner Höhle die Fülle des Wenigen lebt.
 
-### Zeitgeist
-
-> **03.12.** — [[Zeitgeist/hr — Wir wollen mehr, Arbeit ohne Barrieren|hr — Wir wollen mehr. Arbeit ohne Barrieren]]
->
-> Rund 310.000 Menschen arbeiten in Deutschland in Werkstätten für Menschen mit Behinderung, für im Schnitt 224 Euro im Monat. Eine Doku fragt, wer hier eigentlich vor wem geschützt wird.
-
-> **03.12.** — [[Zeitgeist/Weltspiegel — Wahl in Spanien|Weltspiegel — Wahl in Spanien: Wachstum ohne Wohnung]]
->
-> Spanien wuchs, die Mieten wuchsen schneller. Ein Film vor der Wahl über Raketen, Wohnwagen und eine geräumte Rentnerin, und die Frage, ob man eine Bilanz wählt oder ein Lager.
-
-> **02.12.** — [[Zeitgeist/ARTE Re — Europas Fluesse ohne Wasser|ARTE Re — Europas Flüsse ohne Wasser]]
->
-> Ein Rheinschiff fährt mit einem Drittel seiner Ladung, die Fracht kostet viermal so viel, und unter dem Kiel bleibt ein Schullineal Wasser. Eine Reportage über Schiffer, Mühlen und Kosten, die auf keinem Preisschild stehen.
-
-> **02.12.** — [[Zeitgeist/Mario Buchinger — Es gibt keine Renaissance der Kernenergie|Mario Buchinger — Es gibt keine Renaissance der Kernenergie]]
->
-> Bezahlbar, zuverlässig, emissionsarm: so nannte von der Leyen die Kernenergie. Der Physiker Mario Buchinger hält alles drei für falsch. Vieles trägt, einiges übertreibt er.
-
-> **02.12.** — [[Zeitgeist/Mario Buchinger — Lügen der Kernenergie (1▸6) Kernenergie ist sicher|Mario Buchinger — Lügen der Kernenergie (1/6): Kernenergie ist sicher]]
->
-> Ein Physiker nennt die Kernenergie Hochrisiko, gerade weil er sie kennt: Keine Versicherung deckt einen Supergau. Auftakt von Mario Buchingers sechsteiliger Reihe.
-
-> → *19 weitere in* [[Zeitgeist]]
-
-### Denker
-
-> **03.12.** — [[Denker/Xiang Biao — Das Nahe ist verschwunden|Xiang Biao — Das Nahe ist verschwunden]]
->
-> Wir kennen die Kriege der Welt und unsere eigenen Sorgen, aber nicht den Mann, der das Frühstück verkauft. Xiang Biao nennt das den Verlust des Nahen und sieht darin eine Wurzel der Einsamkeit.
-
-> **01.12.** — [[Denker/Catrin Misselhorn — Grundfragen der Maschinenethik|Catrin Misselhorn — Grundfragen der Maschinenethik]]
->
-> Maschinen können handeln, aber nicht verantworten — Misselhorns drei Grundsätze ziehen die Grenze, hinter die kein Komfort der Automatisierung zurückführen darf.
-
-> **26.11.** — [[Denker/Hanno Sauer — Klasse|Hanno Sauer — Klasse]]
->
-> Wer zeigt, was er hat, steht in der Mitte; wer es versteckt, steht darüber. Der Philosoph Hanno Sauer liest Klasse als Spiel versteckter Signale, aus dem kaum einer aussteigen kann, und fragt, was sich trotzdem verbessern lässt.
-
 ### Panorama
+
+> **04.12.** — [[Panorama/Warum waehlen Menschen Autoritaere|Warum wählen Menschen Autoritäre?]]
+>
+> Aus Not oder aus Überzeugung, aus Kränkung oder aus Kalkül? Sechs offene Fragen dazu, warum Menschen autoritär wählen, von Weimar bis Schwerin, und die Stimmen, die sich an ihnen reiben.
 
 > **03.12.** — [[Panorama/Was macht die KI aus unserem Denken|Was macht die KI aus unserem Denken?]]
 >
@@ -110,11 +104,21 @@ Die Gedankenwelten (luc)
 >
 > Wer entscheidet — Gewählte, Geloste oder alle? Und was hält die Mehrheit in Schranken? Sieben offene Fragen zur Bauweise der Demokratie, und die Stimmen, die sich an ihnen reiben.
 
-> **03.12.** — [[Panorama/Wirken Quoten|Wirken Quoten?]]
->
-> Ein Platz am Tisch, reserviert: Was ändert eine Quote unterhalb der Quote, wen hebt sie und wen nicht, kostet sie die, die sie heben soll, ihr Ansehen, und ändert sie, was entschieden wird? Vier offene Fragen und die Stimmen, die an ihnen reiben.
-
 > → *11 weitere in* [[Panorama]]
+
+### Denker
+
+> **03.12.** — [[Denker/Xiang Biao — Das Nahe ist verschwunden|Xiang Biao — Das Nahe ist verschwunden]]
+>
+> Wir kennen die Kriege der Welt und unsere eigenen Sorgen, aber nicht den Mann, der das Frühstück verkauft. Xiang Biao nennt das den Verlust des Nahen und sieht darin eine Wurzel der Einsamkeit.
+
+> **01.12.** — [[Denker/Catrin Misselhorn — Grundfragen der Maschinenethik|Catrin Misselhorn — Grundfragen der Maschinenethik]]
+>
+> Maschinen können handeln, aber nicht verantworten — Misselhorns drei Grundsätze ziehen die Grenze, hinter die kein Komfort der Automatisierung zurückführen darf.
+
+> **26.11.** — [[Denker/Hanno Sauer — Klasse|Hanno Sauer — Klasse]]
+>
+> Wer zeigt, was er hat, steht in der Mitte; wer es versteckt, steht darüber. Der Philosoph Hanno Sauer liest Klasse als Spiel versteckter Signale, aus dem kaum einer aussteigen kann, und fragt, was sich trotzdem verbessern lässt.
 
 ### Spuren
 

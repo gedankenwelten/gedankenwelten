@@ -459,6 +459,10 @@ Der Botaniker zeigt am nordamerikanischen Bocksbart, dass neue Arten doch in his
 
 Den Landnutzungswandel, den Tscharntke als Haupttreiber nennt, zeigt die zweite November-Ausgabe von Good News von seiner freundlichen Seite: Weil Savanne zu Acker wird, brennt weniger, und es sterben weniger Säuglinge. Zugleich verliert das Grasland Raum.
 
+### → [[Geistesblitz/Gernot Bodner und Josch Zauner — Was einen Boden fruchtbar macht|Gernot Bodner und Josch Zauner — Was einen Boden fruchtbar macht]]
+
+Was unter dem Acker geschieht, den Tscharntke von der Landschaft her denkt: ein Pflanzenbauer der BOKU und ein Landwirt über Zwischenfrüchte, Bodenleben und Direktsaat. Zu Tscharntkes Satz aus der Fragerunde, bei der Direktsaat bleibe der Kohlenstoff im Boden, gibt die Nachbesprechung dort das Maß der Forschung: Ein Teil ist nur in der Tiefe anders verteilt, und wer zwischendurch pflügt, verliert den Vorteil wieder.
+
 ---
 
 ## Weiterdenken

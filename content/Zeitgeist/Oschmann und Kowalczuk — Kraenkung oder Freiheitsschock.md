@@ -547,6 +547,10 @@ Was hinter der Gardine sitzt: In Serbien die Angst vor Entlassung in kleinen Ort
 
 Bei Marcant erzählt Maren von einem Abendbrottisch, an dem ihr neonazistischer Stiefvater Tischsprüche vorlas; die Familie zog aus Niedersachsen nach Sachsen, ein Abendbrottisch, der in den Osten kam, statt aus ihm zu stammen.
 
+### → [[Zeitgeist/NDR — Gemeinsam fuer unser Dorf#Der einzige Ort, an dem man sich versammeln kann|NDR — Gemeinsam für unser Dorf]]
+
+Zehs Vorschlag, Räume für Treffen „kohlenstofflich“, im Dorf selbst umgesetzt: In Harmstorf kaufen über zweihundert Menschen ihr Gasthaus zurück, „den einzigen Platz im ganzen Ort, wo man sich versammeln kann“. Das Dorf liegt in Niedersachsen, nicht im Osten, und ob ein geretteter Raum politisch etwas zurückholt, hat niemand gemessen.
+
 ---
 
 ## Weiterdenken

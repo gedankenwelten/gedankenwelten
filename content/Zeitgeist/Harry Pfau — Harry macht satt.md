@@ -269,6 +269,10 @@ Der Freiheitsfonds kauft genau die Menschen aus der Ersatzfreiheitsstrafe frei, 
 ### → [[Hans Maggi — Kurdistan im Nordirak#Das Geschenk, das man nicht ablehnen kann|Hans Maggi — Kurdistan im Nordirak]]
 Ein Junge, den die Reisenden für einen Bettler hielten, bezahlt ihr Essen, und Hans kann nicht ablehnen. Harry steht vor demselben Geschenk und entscheidet sich bewusst gegen das Nein, weil es den Gebenden kränken würde.
 
+### → [[NDR — Gemeinsam fuer unser Dorf|NDR — Gemeinsam für unser Dorf]]
+
+Ehrenamt auf dem Land: Vier Dörfer in Niedersachsen halten Bad, Gasthaus, Laden und ein leeres Haus selbst am Leben. Im Dorfladen von Otersen räumt eine Mutter mit ihrem sechsjährigen Sohn Regale ein und sagt, mit bezahlten Menschen allein funktioniere das nicht; wie bei Harry wird dort aus dem Kunden einer, der mitmacht.
+
 ---
 
 ## Weiterdenken
