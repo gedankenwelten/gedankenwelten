@@ -325,6 +325,10 @@ Noch ein Kiwi: Ein Reasoning-Modell zieht in einer Matheaufgabe fünf kleinere K
 
 Vier Folgen später fordert Mark ein Merkmal, das echtes Inneres von Vortäuschung trennt, und hält das Tier-Argument dagegen; Birchs gaming problem bleibt die Antwort.
 
+### → [[Geistesblitz/Emir — Koennen wir mit Tieren sprechen#Der Fink, der zurückruft|Emir — Können wir mit Tieren sprechen?]]
+
+Das „gaming problem“ andersherum: Eine Maschine, trainiert auf über einer Million Finkenrufen, fügt sich in den Rufwechsel lebender Zebrafinken ein.
+
 ---
 
 ## Weiterdenken

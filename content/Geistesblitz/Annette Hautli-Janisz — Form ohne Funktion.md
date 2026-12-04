@@ -195,6 +195,10 @@ Mark Benecke beobachtet dort, dass sich die freien Agenten einsam fühlen. Die 3
 
 Die zweite skeptische Forschungsstimme der Reihe. Was Hautli-Janisz auf Moltbook zählte, ein soziales Netz ohne Gespräch, erklärt Zweig begrifflich: Sprachmodelle liefern „intelligible Texturen“, Texte, die aussehen wie Gedachtes, und den Sinn legen die Leser hinein. Auch sie hält das Bild vom stochastischen Papagei für zu extrem.
 
+### → [[Geistesblitz/Emir — Koennen wir mit Tieren sprechen#Kein Stein von Rosette|Emir — Können wir mit Tieren sprechen?]]
+
+Dass ein Wechsel gelingt und trotzdem nichts heißt, zeigt sich auch beim Tier: Ein Zebrafink ruft einer Maschine zurück, die vom Sinn seiner Rufe nichts weiß.
+
 ---
 
 ## Weiterdenken

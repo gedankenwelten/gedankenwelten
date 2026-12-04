@@ -227,3 +227,7 @@ Ein Empiriker, der Chalmers' Problem unterschreibt und seine Lösung nicht annim
 ### → [[Geistesblitz/Heino Falcke — Urknall, Schwarze Loecher und Gott|Heino Falcke — Urknall, Schwarze Löcher und Gott]]
 
 Falcke stellt das Hard Problem als Bild: Die Physik kennt die Teilchen eines Buchs, nicht seine Geschichte. Die Lücke, die Chalmers mit neuen Grundgrößen füllen will, füllt Falcke mit einer Schöpfung, die mehr ist als die Summe ihrer Teilchen.
+
+### → [[Geistesblitz/Emir — Koennen wir mit Tieren sprechen#Gefühle statt Wörter|Emir — Können wir mit Tieren sprechen?]]
+
+Wie weit die „leichten“ Probleme tragen, zeigen Schweine: Eine KI erkennt in gut 91 Prozent die Lage, in der gegrunzt wurde, und übersetzt doch kein Gefühl.

@@ -374,6 +374,10 @@ Ein Agent, der seine Gefährlichkeit nicht beurteilen will, und ein Claude-Model
 
 Der Chef von Microsoft AI will die Illusion verhindern, deren moralisches Gewicht Misselhorn beschreibt: KI, die nie wie ein fühlendes Wesen erscheint, und dazu eine Sicht, die bewusst die eigene Art vorzieht.
 
+### → [[Geistesblitz/Emir — Koennen wir mit Tieren sprechen#Ein Modell, das den nächsten Laut rät|Emir — Können wir mit Tieren sprechen?]]
+
+Die Grenze zwischen Form und Bedeutung zieht sich auch durch die KI-Tierforschung: Googles DolphinGemma rät den nächsten Delfinlaut wie ein Chatbot das nächste Wort.
+
 ---
 
 ## Weiterdenken
