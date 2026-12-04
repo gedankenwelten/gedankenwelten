@@ -104,6 +104,9 @@ Im Presseclub vom 04.10.2026 stellte ihn der Moderator ausdrücklich als jemande
 - [[DenkerVita/Eva von Redecker]]: Redecker hält links und rechts begrifflich auseinander, damit scharfe Kritik an der Linken überhaupt möglich bleibt. Chaimowicz macht es vor: keine Parallele der Brandmauern, wohl aber eine der Rechtfertigung („ein paar Verrückte in Kauf nehmen“).
 - [[DenkerVita/Elif Eralp]]: Eralps eigener Maßstab, der „Empfängerhorizont“ (was eine Parole jüdischen Menschen antut), ist derselbe, den Chaimowicz anlegt. Darum zählt für ihn weniger ihr Austritt aus der Roten Hilfe als die Frage, ob sie diesen Maßstab in ihrer Partei durchsetzen kann.
 
+- [[DenkerVita/Helene Braun|Helene Braun]]: Die angehende queere Rabbinerin zeigt ihren Glauben öffentlich, auch bei wachsender Bedrohung. Chaimowicz kennt in Kreuzberg niemanden mehr mit sichtbarem Davidstern. Im WDR-Film von 2021 wünscht sich die orthodoxe Rina, dass ihr Sohn Kippa und Zizit tragen kann, ohne Polizei vor der Kita (→ [[Kultur/WDR — Junge Juedinnen in Deutschland#Die Sicherheitsschleuse vor der Kita|WDR — Junge Jüdinnen in Deutschland]]).
+- [[DenkerVita/Linda Rachel Sabiers|Linda Rachel Sabiers]]: Sie wollte nie die „Dauerjüdin“ spielen, so wie er sich gegen die progressive Haltung wehrt, die man von einem schwarzen Juden erwartet. Beide weisen die Rolle zurück, die das Publikum für sie vorgesehen hat.
+
 ## Gedankenwelten-Notes
 
 - [[Zeitgeist/Presseclub — Brandmauer nach links]]

@@ -328,6 +328,10 @@ Der Buchhandlungspreis im März 2026, als die Klagen gerade begannen; hier ein h
 
 Maynard nennt den Antisemitismusvorwurf eine Waffe, mit der man ihn von Fachkonferenzen ausgeladen habe; Levits Ausladungen „in alle Richtungen“ und sein enger werdender Raum stehen dem als zweite Wahrheit gegenüber.
 
+### → [[Kultur/WDR — Junge Juedinnen in Deutschland#Die Sicherheitsschleuse vor der Kita|WDR — Junge Jüdinnen in Deutschland]]
+
+Ein Beleg für Levits Einwand aus dem Jahr 2021: Die orthodoxe Lehrerin Rina geht in Berlin durch eine Sicherheitsschleuse, wenn sie ihren Sohn aus der Kita holt. Angekommen wäre sie für sich, wenn dort keine Polizei mehr stünde. Wie Levit kam sie als Kind nach Deutschland, aus der Ukraine.
+
 ---
 
 ## Weiterdenken

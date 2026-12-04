@@ -90,6 +90,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## B
 
+**[[DenkerVita/Helene Braun|Helene Braun]]** — Jüdische Theologin, angehende liberale Rabbinerin aus Hannover, Mitgründerin von Keshet Deutschland, seit 2026 Theologische Referentin am House of One
+
 **[[DenkerVita/Sabrina Bernd|Sabrina Bernd]]** — Zeitzeugin der queeren Szene Münchens seit 1973, engagiert im Forum Queeres Archiv; erzählt von der Freiheit vor AIDS und den Toten danach
 
 **[[DenkerVita/Thomas Biebricher|Thomas Biebricher]]** — Politikwissenschaftler (Politische Theorie, Goethe-Universität Frankfurt), erforscht den Neoliberalismus und die Krise des Konservatismus zwischen Mitte und rechts außen
@@ -265,6 +267,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 ## F
 
 **[[DenkerVita/Andrew Fraser|Andrew Fraser]]** — Reise- und Reportage-YouTuber, filmt seit 2023 Lebensweisen und Umweltschäden in Süd- und Südostasien, zuvor Co-Host der Best Ever Food Review Show
+
+**[[DenkerVita/Deborah Feldman|Deborah Feldman]]** — Schriftstellerin, Autorin von *Unorthodox* und *Judenfetisch*, streitbare Stimme zu Israel, jüdischer Identität und deutscher Erinnerungskultur
 
 **[[DenkerVita/Gerlinde Feiel-Schmidt|Gerlinde Feiel-Schmidt]]** — Vortragende der Neuen Akropolis Wien (Treffpunkt Philosophie), Physiotherapeutin und Osteopathin; Menschenbild, Aristoteles, Glück als Übung
 
@@ -785,6 +789,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Catherine Royle|Catherine Royle]]** — Diplomatie und Sicherheitspolitik, frühere britische Diplomatin und NATO-Beraterin, heute Principal des Somerville College in Oxford, die Außenpolitik als Abwägen von Interessen beschreibt.
 
 ## S
+
+**[[DenkerVita/Linda Rachel Sabiers|Linda Rachel Sabiers]]** — Autorin und Kolumnistin, schreibt über das gewöhnliche jüdische Leben in Berlin (SZ-Magazin-Kolumne 2019, *Kleine Momente in der großen Stadt*)
 
 **[[DenkerVita/Pedro Sánchez|Pedro Sánchez]]** — spanischer Sozialdemokrat (PSOE), Ministerpräsident seit 2018; Mindestlohn, Arbeitsmarktreform und Amnestie für die einen, Korruption im Umfeld und Wohnungsnot für die anderen; verlor die Wahl am 29.11.2026 und trat als Parteichef zurück
 

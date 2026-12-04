@@ -108,6 +108,9 @@ Marinić moderierte das Gespräch mit Maja Göpel. Aus der Moderation kam die sc
 ### → [[DenkerVita/Mithu Sanyal|Mithu Sanyal]]
 Der Gegenpol in der Kriegsfrage. Weisband, deren Familie in der Ukraine lebt, verlangt Waffen für die Verteidigung; Sanyal hält die Aufrüstung für den falschen Weg und will Deserteure aufnehmen. Beide berufen sich auf Solidarität und meinen damit Verschiedenes.
 
+### → [[DenkerVita/Linda Rachel Sabiers|Linda Rachel Sabiers]]
+Was *Frag uns doch!* in Antworten auf Fragen tut, tat Sabiers in ihrer SZ-Kolumne mit dem Alltäglichen und Langweiligen am jüdischen Leben. So unsere Einordnung: Beide schreiben gegen ein Bild, das vor allem aus Geschichte besteht. Im WDR-Film erzählen zwei junge Frauen aus der Ukraine und der früheren Sowjetunion von Freunden, die verbargen, dass sie jüdisch sind, eine Vorsicht, die Weisbands Familiengeschichte erklären hilft (→ [[Kultur/WDR — Junge Juedinnen in Deutschland#Die Sicherheitsschleuse vor der Kita|WDR — Junge Jüdinnen in Deutschland]]).
+
 ---
 
 ## Gedankenwelten-Notes

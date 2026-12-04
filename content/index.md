@@ -22,6 +22,20 @@ Die Gedankenwelten (luc)
 
 *Alles fließt — auch eine Gedankenwelt. Hier sammelt sich, was zuletzt entstanden ist.*
 
+### Kultur
+
+> **04.12.** — [[Kultur/WDR — Junge Juedinnen in Deutschland|WDR — Junge Jüdinnen in Deutschland]]
+>
+> Eine wird Rabbinerin, eine will alle 613 Gebote halten, eine glaubt nicht an Gott und spricht doch den Segen über die Schabbatkerzen. Drei junge Jüdinnen in Deutschland und die Frage, was man zeigen muss, um zu sein, wer man ist.
+
+> **03.12.** — [[Kultur/Ruanda — Land der Frauen|Ruanda — Land der Frauen]]
+>
+> Fünfzehn Jahre nach dem Völkermord tragen in Ruanda Witwen das Land: eine Kaffeeunternehmerin, eine Kooperative, die abstimmt, eine Tänzerin, die Blut sieht, wo andere einen Sonnenuntergang sehen. Was damals begann, und was der Staat daraus gemacht hat.
+
+> **03.11.** — [[Kultur/Hans Maggi — Sokotra|Hans Maggi — Sokotra]]
+>
+> Eine Radreise an den Rand des Krieges und ans Ende der bewohnten Welt — Sokotra, wo Drachenblutbäume wie Schirme stehen und ein Mann von vierundsechzig Jahren in seiner Höhle die Fülle des Wenigen lebt.
+
 ### Zeitgeist
 
 > **03.12.** — [[Zeitgeist/hr — Wir wollen mehr, Arbeit ohne Barrieren|hr — Wir wollen mehr. Arbeit ohne Barrieren]]
@@ -73,20 +87,6 @@ Die Gedankenwelten (luc)
 > **28.11.** — [[Geistesblitz/Lucie Kluge — Goebbels Telefonistin erinnert sich|Lucie Kluge — Goebbels’ Telefonistin erinnert sich]]
 >
 > Eine frühe Anhängerin, später Telefonistin im Haus Goebbels, erzählt 1997 vom Kartoffelsuppen-Doktor, vom 20. Juli am Klappenschrank und von dem, was sie nicht hören wollte.
-
-### Kultur
-
-> **03.12.** — [[Kultur/Ruanda — Land der Frauen|Ruanda — Land der Frauen]]
->
-> Fünfzehn Jahre nach dem Völkermord tragen in Ruanda Witwen das Land: eine Kaffeeunternehmerin, eine Kooperative, die abstimmt, eine Tänzerin, die Blut sieht, wo andere einen Sonnenuntergang sehen. Was damals begann, und was der Staat daraus gemacht hat.
-
-> **03.11.** — [[Kultur/Hans Maggi — Sokotra|Hans Maggi — Sokotra]]
->
-> Eine Radreise an den Rand des Krieges und ans Ende der bewohnten Welt — Sokotra, wo Drachenblutbäume wie Schirme stehen und ein Mann von vierundsechzig Jahren in seiner Höhle die Fülle des Wenigen lebt.
-
-> **31.10.** — [[Kultur/Hans Maggi — Aufbruch und Alpen|Hans Maggi — Aufbruch und Alpen]]
->
-> Eine Reise um die Welt beginnt mit einer Wohnungsauflösung, Fieber und einer Abstellkammer in Reutte. Und damit, dass auf dem Weg über die Alpen jede Nacht jemand die Tür aufmacht.
 
 ### Panorama
 

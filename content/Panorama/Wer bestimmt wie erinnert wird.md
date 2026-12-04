@@ -239,6 +239,10 @@ Was eine Regierung am Geschichtsbild ändern will, hat eine Vorgeschichte im Bod
 
 Der Fall, in dem ein Staat am weitesten geht, so unsere Einordnung. Ruanda verbietet laut der Reportage die Worte Hutu und Tutsi, verordnet das hundert Tage lange Gedenken und erinnert mit einer Opferzahl, die unabhängige Schätzungen für die getöteten Tutsi etwa halbieren. Die Reportage von 2009 nimmt das als Versöhnung; die Note stellt daneben, was derselbe Staat mit seinen Kritikern tut.
 
+### → [[Kultur/WDR — Junge Juedinnen in Deutschland#Helene — eine Rolle aufmachen|WDR — Junge Jüdinnen in Deutschland]]
+
+Die angehende Rabbinerin Helene Braun will, dass Jüdinnen und Juden als lebendig gesehen werden und nicht als „faktisch die Toten“. Eine Stimme von 2021 zur Frage, was das Gedenken mit denen macht, an deren Familien erinnert wird.
+
 ---
 
 ## Weiterdenken

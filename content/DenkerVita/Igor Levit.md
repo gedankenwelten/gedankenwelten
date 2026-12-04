@@ -100,6 +100,9 @@ Levit beschreibt sich auf seiner Website als „Citizen. European. Pianist.“ (
 - [[DenkerVita/Michel Friedman|Michel Friedman]] — Er sieht den Antisemitismus wie Levit quer durch die Spektren: die strukturelle Hauptgefahr von rechts, der islamistische als reale Bedrohung dazu.
 - [[DenkerVita/Susan Neiman|Susan Neiman]] — Die Gegenstimme einer anderen Jüdin in Berlin: Sie sieht seit dem 7. Oktober einen verordneten Philosemitismus, der andere Minderheiten im Namen des Schutzes ausgrenzt; Levit benennt dagegen Islamismus und frühere Weggefährten als Grund, warum sein Leben schlechter wurde.
 
+- [[DenkerVita/Helene Braun|Helene Braun]] — Auch ihr wurde das Jüdischsein am Blick der anderen bewusst, so unsere Lesart: Levit durch den Hass, Braun durch das Bild der Juden als „faktisch die Toten“, dem sie eine gelebte Tradition entgegensetzt.
+- [[DenkerVita/Deborah Feldman|Deborah Feldman]] — Eine andere jüdische Stimme nach dem 7. Oktober. Sie legt das Gewicht auf eine deutsche Politik, die Israel und Juden gleichsetzt, wo Levit die Richtung von Islamismus und früheren Weggefährten benennt. Davor, Antisemitismus zum reinen Migrationsproblem zu machen, warnen beide.
+
 ## Gedankenwelten-Notes
 
 - [[Levit, Hassoun, Volkmann — Reden wir noch oder canceln wir schon]]
