@@ -171,6 +171,8 @@ Deutsche Originalausgaben, chronologisch.
 
 - [[DenkerVita/Albert Camus|Albert Camus]] — Zwei Gegner der Todesstrafe gerade dort, wo sie am meisten kostet: Camus bat 1945 um Gnade für den Kollaborateur Brasillach, Buber 1962 um das Leben Eichmanns. → [[Denker/Eve Morisi — Camus gegen die Todesstrafe|Ève Morisi über Camus' Kampf]]
 
+- [[DenkerVita/Helene Braun|Helene Braun]] — Die angehende liberale Rabbinerin arbeitet im House of One, wo Synagoge, Kirche und Moschee unter ein Dach kommen sollen. Bubers Gespräch der Religionen „von Gewissheit zu Gewissheit“ beschreibt diese Arbeit, so unsere Brücke.
+
 ---
 
 ## Gedankenwelten-Notes

@@ -7,6 +7,15 @@ tags:
 ---
 
 
+## WDR Menschen hautnah — Junge Jüdinnen in Deutschland
+
+| | |
+|---|---|
+| **Vortrag / Video** | [Wie junge Jüdinnen ihre Identität neu erfinden \| WDR Doku](https://www.youtube.com/watch?v=BokAqIG48vs) (Nicola Graef und Lena Scheidgen, WDR 2021, YouTube 25.08.2022) |
+| **Zum Anlass** | [Hebcal, Chanukah 2026](https://www.hebcal.com/holidays/chanukah-2026) · [Sefaria, Schabbat 21b](https://www.sefaria.org/Shabbat.21b) · [Keren Hayesod, Chanukka 2026](https://keren-hayesod.de/chanukka-lichterfest-bedeutung-braeuche/) |
+| **Notiz** | [[Kultur/WDR — Junge Juedinnen in Deutschland\|WDR — Junge Jüdinnen in Deutschland]] |
+| **Transkript** | `Gedankenwelten/Transkripte/WDR_Juedinnen_Transkript.txt` (WDR-Untertitel) · `WDR_Juedinnen_Sprecher.txt` (Sprecherzuordnung an Standbildern) |
+
 ## Hessischer Rundfunk — Wir wollen mehr. Arbeit ohne Barrieren
 
 | | |

@@ -273,6 +273,10 @@ Der Dritte in der Seuche. Meier liest Camus' *Pest* als Roman über einen Arzt, 
 
 Ein Grazer Wiki-Gründer stellt 2026 Bubers Frage an Maschinen: Er spricht einen KI-Agenten mit Du an und bietet ihm eine eigene Seite an, und zugleich verlangt er eine Aufsicht für die, die solche Agenten schicken. Die Brücke zu Buber und Levinas ist unsere.
 
+### → [[Kultur/WDR — Junge Juedinnen in Deutschland#Was eine Frau darf|WDR — Junge Jüdinnen in Deutschland]]
+
+So unsere Einordnung: Bubers zwei Pole, die Gewissheit im Eigenen und die Achtung vor dem widersprechenden Fremden, zeigen sich hier im Kleinen und innerhalb einer Tradition. Drei junge Jüdinnen in Berlin, liberal, orthodox und säkular, widersprechen einander bei Ehe, Perücke und Rabbinerinnen und lassen einander gelten.
+
 ---
 
 ## Weiterdenken

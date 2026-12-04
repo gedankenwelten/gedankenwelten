@@ -33,8 +33,9 @@ hochgesetztes `aktualisiert:`.
 
 ## 2026-12-04 · Chanukka beginnt
 
-Heute Abend, bei Sonnenuntergang, beginnt Chanukka, das jüdische Lichterfest. Es erinnert an die Wiedereinweihung des Tempels in Jerusalem im Jahr 164 v. Chr., nach dem Aufstand der Makkabäer; der Talmud erzählt von einem Krug Öl, der nur für einen Tag reichte und acht Tage brannte. Darum kommt acht Abende lang jeden Abend ein Licht dazu, und der Leuchter steht im Fenster zur Straße: Das Wunder soll man von draußen sehen. Die Notes lassen jüdisches Leben selbst sprechen, im Gespräch über die Begegnung und in den Antworten einer Psychologin auf Fragen, die man sonst nicht stellt.
+Heute Abend, bei Sonnenuntergang, beginnt Chanukka, das jüdische Lichterfest. Es erinnert an die Wiedereinweihung des Tempels in Jerusalem im Jahr 164 v. Chr., nach dem Aufstand der Makkabäer; der Talmud erzählt von einem Krug Öl, der nur für einen Tag reichte und acht Tage brannte. Darum kommt acht Abende lang jeden Abend ein Licht dazu, und der Leuchter steht im Fenster zur Straße: Das Wunder soll man von draußen sehen. Die Notes lassen jüdisches Leben selbst sprechen: drei junge Frauen, die es ganz verschieden leben, zwei Philosophen über die Begegnung und eine Psychologin, die Fragen beantwortet, die man sonst nicht stellt.
 
+- [[Kultur/WDR — Junge Juedinnen in Deutschland|WDR — Junge Jüdinnen in Deutschland]]
 - [[Martin Buber und Emmanuel Levinas — Ich, Du und der Andere]]
 - [[DenkerVita/Marina Weisband|Marina Weisband]] — kam 1994 als Kind einer jüdischen Familie aus Kiew nach Wuppertal und beantwortet mit Eliyah Havemann in „Frag uns doch!“ Fragen zum jüdischen Leben in Deutschland
 

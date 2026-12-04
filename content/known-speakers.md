@@ -1655,3 +1655,12 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Gonzalo Álvarez
 **Status:** ✓ Vollanalyse → [[DenkerVita/Gonzalo Álvarez]]
+
+## Helene Braun
+**Status:** ✓ Vollanalyse → [[DenkerVita/Helene Braun]]
+
+## Linda Rachel Sabiers
+**Status:** ✓ Vollanalyse → [[DenkerVita/Linda Rachel Sabiers]]
+
+## Deborah Feldman
+**Status:** ✓ Vollanalyse → [[DenkerVita/Deborah Feldman]]

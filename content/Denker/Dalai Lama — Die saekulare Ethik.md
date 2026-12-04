@@ -233,6 +233,11 @@ Der Kriterienkatalog des Dalai Lama für gerechtfertigte Gewalt deckt sich fast 
 ### → [[Geistesblitz/Tania Singer — Das Training des sozialen Gehirns#Aus dem Labor in die Schulen|Tania Singer — Das Training des sozialen Gehirns]]
 
 Tania Singer fand ihre Mitgefühls-Experten über das Mind and Life Institute, den Dialog von Mönchen und Forschenden, den der Dalai Lama angestoßen hat, und trägt mit Edu:Social eine Herzensbildung in die Schulen. An ihr zeigt sich auch die Lücke, die Spitz benennt: Sie erklärt das Burnout mit Institutionen und antwortet mit einem Training für den Einzelnen.
+
+### → [[DenkerVita/Linda Rachel Sabiers|Linda Rachel Sabiers]]
+
+Eine Gegenprobe zum Gleichnis vom Wasser und Tee, so unsere Lesart: Die Berliner Autorin glaubt nicht an Gott und behält trotzdem den Schabbat, die Kerzen und den Segen, weil dieselben Rituale überall auf der Welt sie erden. Sie lässt den Glauben weg und behält das Ritual.
+
 ---
 
 ## Weiterdenken

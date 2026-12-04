@@ -98,6 +98,8 @@ Auch *Links ≠ woke* fand neben viel Zustimmung (Fintan O'Toole) scharfe Kritik
 - [[DenkerVita/Elif Eralp]] — die Spitzenkandidatin der Berliner Linken, die Neiman 2026 gewählt hat
 - [[DenkerVita/Ulrike Winkelmann]] — Gesprächspartnerin und Widerpart im taz Talk 2026
 
+- [[DenkerVita/Deborah Feldman|Deborah Feldman]] — Eine zweite jüdische Autorin in Berlin mit ähnlicher Diagnose: Sie nennt es *Judenfetisch*, Neiman „verordneten Philosemitismus“. Beide stoßen in jüdischen Organisationen auf heftigen Widerspruch.
+
 ## Gedankenwelten-Notes
 
 - [[Susan Neiman — Nennen wir es boese]]

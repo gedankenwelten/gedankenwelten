@@ -377,6 +377,10 @@ Dieselbe Warnung, anders gewichtet: Karim El-Gawhary sagt, wenn alles Antisemiti
 
 Ein Fall für Neimans Einwand, mit umgekehrtem Vorzeichen. Mausfeld stützt sich auf ein evolutionspsychologisches Bild (Hunger nach Macht, Steinzeit-Module, hunderttausend Jahre Krieg) und folgert daraus nicht den starken Herrscher, sondern die Einhegung jeder Macht. Die Note prüft die Prämissen und findet sie schwächer als den Schluss.
 
+### → [[Kultur/WDR — Junge Juedinnen in Deutschland#Drei Frauen, ein Satz|WDR — Junge Jüdinnen in Deutschland]]
+
+Die orthodoxe Rina zählt 2021 auf, was Nichtjuden mit dem Wort verbinden, „Juden gleich Holocaust … Juden gleich Israel“, und setzt Normalität dagegen. Neimans Satz, wer keine Juden kenne, höre, Israel stehe für alle Juden, beschreibt dieselbe Verkürzung von außen.
+
 ---
 
 ## Weiterdenken

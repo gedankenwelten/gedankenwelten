@@ -325,6 +325,9 @@ Mirsela will „als Mensch“ gesehen werden, nicht als „Frau mit Kopftuch“.
 
 Was Dehbi als Grund des Schweigens beschreibt, geschieht auf dem re:publica-Panel der Schwester-Tagesnote offen: Die Erfahrungen von Igor Levit und Johannes Volkmann mit Antisemitismus werden binnen Minuten zu Belegen im Streit über Migration, und Levit sagt, es werde gerade abstrakt über ihn gesprochen. Die palästinensische Aktivistin Jouanna Hassoun hält dagegen, Antisemitismus werde „auf dem Rücken der Migranten“ ausgetragen.
 
+### → [[Kultur/WDR — Junge Juedinnen in Deutschland#Was eine Frau darf|WDR — Junge Jüdinnen in Deutschland]]
+
+Der Schwesterfilm aus Deutschland, mit jungen Jüdinnen statt Musliminnen. Rina lebt modern-orthodox, verzichtet gern auf Hosen und fühlt sich „wie eine Lady“. Die säkulare Linda fragt sich, ob Frauen in diesem Modell nichts anderes kennen, und will es doch nicht bewerten. Es ist Maneas Frage, in einer anderen Religion gestellt.
 
 ---
 
