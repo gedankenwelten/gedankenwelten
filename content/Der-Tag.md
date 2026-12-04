@@ -31,6 +31,13 @@ Drei, vier Sätze: was, woher, wozu.
 Die erste Note ist die große. Die Bestands-Notes werden über die Karte nach vorn geholt, nicht über ein
 hochgesetztes `aktualisiert:`.
 
+## 2026-12-04 · Chanukka beginnt
+
+Heute Abend, bei Sonnenuntergang, beginnt Chanukka, das jüdische Lichterfest. Es erinnert an die Wiedereinweihung des Tempels in Jerusalem im Jahr 164 v. Chr., nach dem Aufstand der Makkabäer; der Talmud erzählt von einem Krug Öl, der nur für einen Tag reichte und acht Tage brannte. Darum kommt acht Abende lang jeden Abend ein Licht dazu, und der Leuchter steht im Fenster zur Straße: Das Wunder soll man von draußen sehen. Die Notes lassen jüdisches Leben selbst sprechen, im Gespräch über die Begegnung und in den Antworten einer Psychologin auf Fragen, die man sonst nicht stellt.
+
+- [[Martin Buber und Emmanuel Levinas — Ich, Du und der Andere]]
+- [[DenkerVita/Marina Weisband|Marina Weisband]] — kam 1994 als Kind einer jüdischen Familie aus Kiew nach Wuppertal und beantwortet mit Eliyah Havemann in „Frag uns doch!“ Fragen zum jüdischen Leben in Deutschland
+
 ## 2026-12-03 · Internationaler Tag der Menschen mit Behinderungen
 
 1992 rief die Generalversammlung der Vereinten Nationen diesen Tag aus, damit die Würde und die Rechte behinderter Menschen nicht nur einmal im Jahr zur Sprache kommen. 2026 trägt er ein Jubiläum: Vor zwanzig Jahren, am 13. Dezember 2006, wurde die Behindertenrechtskonvention angenommen, in Deutschland gilt sie seit 2009. Sie verspricht unter anderem das Recht, den Lebensunterhalt durch frei gewählte Arbeit zu verdienen. Die Notes fragen, was aus diesem Versprechen geworden ist: in einer Werkstatt in Bethel, in einem Hörsaal in Lüneburg, in den Köpfen, die anders denken.

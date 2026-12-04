@@ -29,14 +29,14 @@
    "aufrufe": 48
   },
   {
+   "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
+   "leser": 38,
+   "aufrufe": 44
+  },
+  {
    "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
    "leser": 38,
    "aufrufe": 42
-  },
-  {
-   "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-   "leser": 37,
-   "aufrufe": 43
   },
   {
    "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -110,8 +110,8 @@
   },
   {
    "pfad": "/DenkerVita/Jan-Keno-Janssen",
-   "leser": 10,
-   "aufrufe": 11
+   "leser": 11,
+   "aufrufe": 12
   },
   {
    "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
@@ -139,6 +139,11 @@
    "aufrufe": 9
   },
   {
+   "pfad": "/Geistesblitz/Christian-Bauckhage-Schon-wieder-Dekaden-vergangen",
+   "leser": 7,
+   "aufrufe": 9
+  },
+  {
    "pfad": "/DenkerVita/Kolja-Moeller",
    "leser": 7,
    "aufrufe": 7
@@ -147,11 +152,6 @@
    "pfad": "/Zeitgeist/Energiesubventionen-Deutschland-Atomkraft-vs.-Erneuerbare-Energien",
    "leser": 7,
    "aufrufe": 7
-  },
-  {
-   "pfad": "/Geistesblitz/Christian-Bauckhage-Schon-wieder-Dekaden-vergangen",
-   "leser": 6,
-   "aufrufe": 8
   },
   {
    "pfad": "/Zeitgeist/Jan-Keno-Janssen-Nvidia-Tokenextremismus",
@@ -315,8 +315,8 @@
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 37,
-     "aufrufe": 43
+     "leser": 38,
+     "aufrufe": 44
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -325,8 +325,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 18,
-     "aufrufe": 19
+     "leser": 17,
+     "aufrufe": 18
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
@@ -359,6 +359,11 @@
      "aufrufe": 7
     },
     {
+     "pfad": "/DenkerVita/Jan-Keno-Janssen",
+     "leser": 6,
+     "aufrufe": 7
+    },
+    {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
      "leser": 6,
      "aufrufe": 6
@@ -375,11 +380,6 @@
     },
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
-     "leser": 5,
-     "aufrufe": 6
-    },
-    {
-     "pfad": "/DenkerVita/Jan-Keno-Janssen",
      "leser": 5,
      "aufrufe": 6
     },
@@ -404,6 +404,11 @@
      "aufrufe": 4
     },
     {
+     "pfad": "/Geistesblitz/Christian-Bauckhage-Schon-wieder-Dekaden-vergangen",
+     "leser": 4,
+     "aufrufe": 4
+    },
+    {
      "pfad": "/DenkerVita/Giulia-Enders",
      "leser": 3,
      "aufrufe": 5
@@ -412,11 +417,6 @@
      "pfad": "/DenkerVita/Marina-Klimchuk",
      "leser": 3,
      "aufrufe": 5
-    },
-    {
-     "pfad": "/Geistesblitz/Christian-Bauckhage-Schon-wieder-Dekaden-vergangen",
-     "leser": 3,
-     "aufrufe": 3
     },
     {
      "pfad": "/DenkerVita/Dietmar-Dath",
@@ -639,14 +639,14 @@
      "aufrufe": 48
     },
     {
+     "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
+     "leser": 38,
+     "aufrufe": 44
+    },
+    {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
      "leser": 38,
      "aufrufe": 42
-    },
-    {
-     "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 37,
-     "aufrufe": 43
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -720,8 +720,8 @@
     },
     {
      "pfad": "/DenkerVita/Jan-Keno-Janssen",
-     "leser": 10,
-     "aufrufe": 11
+     "leser": 11,
+     "aufrufe": 12
     },
     {
      "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
@@ -749,6 +749,11 @@
      "aufrufe": 9
     },
     {
+     "pfad": "/Geistesblitz/Christian-Bauckhage-Schon-wieder-Dekaden-vergangen",
+     "leser": 7,
+     "aufrufe": 9
+    },
+    {
      "pfad": "/DenkerVita/Kolja-Moeller",
      "leser": 7,
      "aufrufe": 7
@@ -757,11 +762,6 @@
      "pfad": "/Zeitgeist/Energiesubventionen-Deutschland-Atomkraft-vs.-Erneuerbare-Energien",
      "leser": 7,
      "aufrufe": 7
-    },
-    {
-     "pfad": "/Geistesblitz/Christian-Bauckhage-Schon-wieder-Dekaden-vergangen",
-     "leser": 6,
-     "aufrufe": 8
     },
     {
      "pfad": "/Zeitgeist/Jan-Keno-Janssen-Nvidia-Tokenextremismus",
@@ -970,8 +970,8 @@
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 37,
-     "aufrufe": 43
+     "leser": 38,
+     "aufrufe": 44
     },
     {
      "pfad": "/DenkerVita/Kalayo",
@@ -1134,6 +1134,11 @@
      "aufrufe": 14
     },
     {
+     "pfad": "/DenkerVita/Jan-Keno-Janssen",
+     "leser": 12,
+     "aufrufe": 14
+    },
+    {
      "pfad": "/Zeitgeist/Alles-wird-Strom-Warum-Millionen-Energiewende-Mythen-glauben",
      "leser": 12,
      "aufrufe": 12
@@ -1142,11 +1147,6 @@
      "pfad": "/Zeitgeist/Koschi-Politik-Hochmut-vor-dem-Fall:-Iran-trifft-Trump",
      "leser": 12,
      "aufrufe": 12
-    },
-    {
-     "pfad": "/DenkerVita/Jan-Keno-Janssen",
-     "leser": 11,
-     "aufrufe": 13
     },
     {
      "pfad": "/Gedanken/Wer-die-Begriffe-praegt-Sprache,-Macht-und-die-Haltung-des-Lernenden",
@@ -1275,8 +1275,8 @@
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 37,
-     "aufrufe": 43
+     "leser": 38,
+     "aufrufe": 44
     },
     {
      "pfad": "/DenkerVita/Kalayo",
@@ -1439,6 +1439,11 @@
      "aufrufe": 14
     },
     {
+     "pfad": "/DenkerVita/Jan-Keno-Janssen",
+     "leser": 12,
+     "aufrufe": 14
+    },
+    {
      "pfad": "/Zeitgeist/Alles-wird-Strom-Warum-Millionen-Energiewende-Mythen-glauben",
      "leser": 12,
      "aufrufe": 12
@@ -1447,11 +1452,6 @@
      "pfad": "/Zeitgeist/Koschi-Politik-Hochmut-vor-dem-Fall:-Iran-trifft-Trump",
      "leser": 12,
      "aufrufe": 12
-    },
-    {
-     "pfad": "/DenkerVita/Jan-Keno-Janssen",
-     "leser": 11,
-     "aufrufe": 13
     },
     {
      "pfad": "/Gedanken/Wer-die-Begriffe-praegt-Sprache,-Macht-und-die-Haltung-des-Lernenden",
@@ -1619,12 +1619,12 @@
      "aufrufe": 11
     },
     {
-     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
-     "leser": 8,
-     "aufrufe": 8
+     "pfad": "/DenkerVita/Jan-Keno-Janssen",
+     "leser": 9,
+     "aufrufe": 9
     },
     {
-     "pfad": "/DenkerVita/Jan-Keno-Janssen",
+     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
      "leser": 8,
      "aufrufe": 8
     },
