@@ -60,10 +60,6 @@ Die Gedankenwelten (luc)
 >
 > Wer zeigt, was er hat, steht in der Mitte; wer es versteckt, steht darüber. Der Philosoph Hanno Sauer liest Klasse als Spiel versteckter Signale, aus dem kaum einer aussteigen kann, und fragt, was sich trotzdem verbessern lässt.
 
-> **26.11.** — [[Denker/Michael Hampe — Konkurrenz oder Kooperation|Michael Hampe — Konkurrenz oder Kooperation]]
->
-> Die Natur kennt Kampf und Kooperation. Wer nur den Kampf sieht, so Michael Hampe, liest Herrschaft hinein, vom Sozialdarwinismus bis zum Intelligenzdünkel der Tech Bros.
-
 ### Geistesblitz
 
 > **03.12.** — [[Geistesblitz/Rainer Mausfeld — Was unterscheidet den menschlichen Geist|Rainer Mausfeld — Was unterscheidet den menschlichen Geist?]]
@@ -114,7 +110,7 @@ Die Gedankenwelten (luc)
 >
 > Ein Platz am Tisch, reserviert: Was ändert eine Quote unterhalb der Quote, wen hebt sie und wen nicht, kostet sie die, die sie heben soll, ihr Ansehen, und ändert sie, was entschieden wird? Vier offene Fragen und die Stimmen, die an ihnen reiben.
 
-> → *14 weitere in* [[Panorama]]
+> → *11 weitere in* [[Panorama]]
 
 ### Spuren
 
