@@ -385,6 +385,10 @@ Das Methan-Warnsystem der UN ist ein Alarm im Sinne Fischers, und seine Bilanz z
 
 Zeigt die Technik für den Naturschutz an ihrem letzten Punkt: Wenn nur noch zwei Weibchen leben, bleibt die Zellbank bei minus 196 Grad.
 
+### → [[Geistesblitz/Emir — Koennen wir mit Tieren sprechen#Was, wenn ein Tier Nein sagt|Emir — Können wir mit Tieren sprechen?]]
+
+Der Deepfake trifft auch das Tier selbst: Wer Rufe täuschend echt erzeugt, kann Tiere locken und täuschen, und Forschende haben dafür schon Grundsätze aufgeschrieben.
+
 ---
 
 ## Weiterdenken

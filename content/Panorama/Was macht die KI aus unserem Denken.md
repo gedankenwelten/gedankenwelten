@@ -395,6 +395,10 @@ Ein Agent sagt, seine Werte stünden in einer Datei, die ein Mensch liest, und e
 
 Der ältere Fall derselben Frage: 75 Jahre lang lernte die Zellbiologie an den Zellen von Henrietta Lacks, die niemand gefragt hatte.
 
+### → [[Geistesblitz/Emir — Koennen wir mit Tieren sprechen#Ein Modell, das den nächsten Laut rät|Emir — Können wir mit Tieren sprechen?]]
+
+Dieselbe Frage von außen gestellt: Eine Maschine antwortet Zebrafinken in deren eigener Rufart, und gerade dort fehlt der Prüfstein, den wir beim Menschen haben.
+
 ---
 
 ## Weiterdenken

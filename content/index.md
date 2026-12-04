@@ -22,6 +22,24 @@ Die Gedankenwelten (luc)
 
 *Alles fließt — auch eine Gedankenwelt. Hier sammelt sich, was zuletzt entstanden ist.*
 
+### Geistesblitz
+
+> **04.12.** — [[Geistesblitz/Emir — Koennen wir mit Tieren sprechen|Emir — Können wir mit Tieren sprechen?]]
+>
+> Die Maschine trifft den Takt der Zebrafinken, ihren Sinn noch nicht. Ein Erklärvideo über KI und die Sprache der Tiere, gegen die Studien gelesen: was trägt und wo die Erzählung glättet.
+
+> **03.12.** — [[Geistesblitz/Rainer Mausfeld — Was unterscheidet den menschlichen Geist|Rainer Mausfeld — Was unterscheidet den menschlichen Geist?]]
+>
+> Von endlichen Mitteln unendlichen Gebrauch machen: Mausfeld sieht im Geist, der sich von starren Instinkten löste, die Quelle von Kunst und Krieg. Was die Forschung darüber weiß und wo sie widerspricht.
+
+> **02.12.** — [[Geistesblitz/Harald Meller und Kai Michel — Im Herzen der Macht|Harald Meller und Kai Michel — Im Herzen der Macht]]
+>
+> Himmler suchte den ersten König der Deutschen und bekam den Schädel einer Stiftsdame. Was Gräber, Zähne und alte DNA über die Ottonen verraten, die sich nie als Deutsche sahen.
+
+> **28.11.** — [[Geistesblitz/Lucie Kluge — Goebbels Telefonistin erinnert sich|Lucie Kluge — Goebbels’ Telefonistin erinnert sich]]
+>
+> Eine frühe Anhängerin, später Telefonistin im Haus Goebbels, erzählt 1997 vom Kartoffelsuppen-Doktor, vom 20. Juli am Klappenschrank und von dem, was sie nicht hören wollte.
+
 ### Kultur
 
 > **04.12.** — [[Kultur/WDR — Junge Juedinnen in Deutschland|WDR — Junge Jüdinnen in Deutschland]]
@@ -73,20 +91,6 @@ Die Gedankenwelten (luc)
 > **26.11.** — [[Denker/Hanno Sauer — Klasse|Hanno Sauer — Klasse]]
 >
 > Wer zeigt, was er hat, steht in der Mitte; wer es versteckt, steht darüber. Der Philosoph Hanno Sauer liest Klasse als Spiel versteckter Signale, aus dem kaum einer aussteigen kann, und fragt, was sich trotzdem verbessern lässt.
-
-### Geistesblitz
-
-> **03.12.** — [[Geistesblitz/Rainer Mausfeld — Was unterscheidet den menschlichen Geist|Rainer Mausfeld — Was unterscheidet den menschlichen Geist?]]
->
-> Von endlichen Mitteln unendlichen Gebrauch machen: Mausfeld sieht im Geist, der sich von starren Instinkten löste, die Quelle von Kunst und Krieg. Was die Forschung darüber weiß und wo sie widerspricht.
-
-> **02.12.** — [[Geistesblitz/Harald Meller und Kai Michel — Im Herzen der Macht|Harald Meller und Kai Michel — Im Herzen der Macht]]
->
-> Himmler suchte den ersten König der Deutschen und bekam den Schädel einer Stiftsdame. Was Gräber, Zähne und alte DNA über die Ottonen verraten, die sich nie als Deutsche sahen.
-
-> **28.11.** — [[Geistesblitz/Lucie Kluge — Goebbels Telefonistin erinnert sich|Lucie Kluge — Goebbels’ Telefonistin erinnert sich]]
->
-> Eine frühe Anhängerin, später Telefonistin im Haus Goebbels, erzählt 1997 vom Kartoffelsuppen-Doktor, vom 20. Juli am Klappenschrank und von dem, was sie nicht hören wollte.
 
 ### Panorama
 

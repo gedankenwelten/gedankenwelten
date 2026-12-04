@@ -258,6 +258,10 @@ Das Panorama fragt, wie Leitplanken halten; Mausfeld fragt, warum es sie braucht
 
 Yu liest Hobbes so: Liberale Politik ist etwas Künstliches, „we need to overcome something in us“. Das ist der Bauplan von Mausfelds zivilisatorischem Schutzbalken. Wenn Boehm und Wrangham recht haben, hat die Bremse unsere Natur aber mitgeformt, und die liberale Ordnung müsste weniger überwinden, als Yu und Mausfeld annehmen.
 
+### → [[Geistesblitz/Emir — Koennen wir mit Tieren sprechen#Ein Modell, das den nächsten Laut rät|Emir — Können wir mit Tieren sprechen?]]
+
+Ob die Grenze bei der Kombinationsfähigkeit liegt, wird gerade an Pottwalen geprüft: Ihre Codas haben frei kombinierbare Merkmale, was sie bedeuten, ist offen.
+
 ---
 
 ## Weiterdenken

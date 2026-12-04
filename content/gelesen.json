@@ -20,8 +20,8 @@
   },
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
-   "leser": 63,
-   "aufrufe": 68
+   "leser": 64,
+   "aufrufe": 69
   },
   {
    "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -119,6 +119,11 @@
    "aufrufe": 15
   },
   {
+   "pfad": "/DenkerVita/Marcant",
+   "leser": 9,
+   "aufrufe": 11
+  },
+  {
    "pfad": "/DenkerVita/Sascha-Chaimowicz",
    "leser": 9,
    "aufrufe": 10
@@ -127,11 +132,6 @@
    "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
    "leser": 8,
    "aufrufe": 13
-  },
-  {
-   "pfad": "/DenkerVita/Marcant",
-   "leser": 8,
-   "aufrufe": 10
   },
   {
    "pfad": "/Denker/Rainer-Mausfeld-Warum-schweigen-die-Lämmer",
@@ -209,6 +209,11 @@
    "aufrufe": 5
   },
   {
+   "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
+   "leser": 5,
+   "aufrufe": 5
+  },
+  {
    "pfad": "/DenkerVita/Arlie-Russell-Hochschild",
    "leser": 5,
    "aufrufe": 5
@@ -279,11 +284,6 @@
    "aufrufe": 5
   },
   {
-   "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
-   "leser": 4,
-   "aufrufe": 4
-  },
-  {
    "pfad": "/Denker/Silvia-Rivera-Cusicanqui-Dekolonisierung-und-lo-Chixi",
    "leser": 4,
    "aufrufe": 4
@@ -310,8 +310,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 63,
-     "aufrufe": 68
+     "leser": 64,
+     "aufrufe": 69
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -359,11 +359,6 @@
      "aufrufe": 10
     },
     {
-     "pfad": "/Denker/Erich-Fromm-Psychoanalyse-des-Faschismus",
-     "leser": 7,
-     "aufrufe": 7
-    },
-    {
      "pfad": "/DenkerVita/Sascha-Chaimowicz",
      "leser": 7,
      "aufrufe": 7
@@ -372,6 +367,11 @@
      "pfad": "/DenkerVita/Jan-Keno-Janssen",
      "leser": 6,
      "aufrufe": 7
+    },
+    {
+     "pfad": "/Denker/Erich-Fromm-Psychoanalyse-des-Faschismus",
+     "leser": 6,
+     "aufrufe": 6
     },
     {
      "pfad": "/Denker/Simone-Weil-Aufmerksamkeit,-die-seltenste-Grosszuegigkeit",
@@ -444,6 +444,11 @@
      "aufrufe": 2
     },
     {
+     "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
+     "leser": 2,
+     "aufrufe": 2
+    },
+    {
      "pfad": "/DenkerVita/Annette-Dittert",
      "leser": 2,
      "aufrufe": 2
@@ -465,6 +470,11 @@
     },
     {
      "pfad": "/DenkerVita/Marc-Felix-Serrao",
+     "leser": 2,
+     "aufrufe": 2
+    },
+    {
+     "pfad": "/DenkerVita/Marcant",
      "leser": 2,
      "aufrufe": 2
     },
@@ -597,16 +607,6 @@
      "pfad": "/Denker/Leonhard-Horowski-Adel,-Klassen-und-Gesellschaft",
      "leser": 1,
      "aufrufe": 1
-    },
-    {
-     "pfad": "/Denker/Lukas-Baerfuss-Die-Fesseln-der-eigenen-Herkunft",
-     "leser": 1,
-     "aufrufe": 1
-    },
-    {
-     "pfad": "/Denker/Michael-Hampe-Warum-Debatten-ueber-KI-und-Willen-truegen",
-     "leser": 1,
-     "aufrufe": 1
     }
    ]
   },
@@ -630,8 +630,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 63,
-     "aufrufe": 68
+     "leser": 64,
+     "aufrufe": 69
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -729,6 +729,11 @@
      "aufrufe": 15
     },
     {
+     "pfad": "/DenkerVita/Marcant",
+     "leser": 9,
+     "aufrufe": 11
+    },
+    {
      "pfad": "/DenkerVita/Sascha-Chaimowicz",
      "leser": 9,
      "aufrufe": 10
@@ -737,11 +742,6 @@
      "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
      "leser": 8,
      "aufrufe": 13
-    },
-    {
-     "pfad": "/DenkerVita/Marcant",
-     "leser": 8,
-     "aufrufe": 10
     },
     {
      "pfad": "/Denker/Rainer-Mausfeld-Warum-schweigen-die-Lämmer",
@@ -819,6 +819,11 @@
      "aufrufe": 5
     },
     {
+     "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
+     "leser": 5,
+     "aufrufe": 5
+    },
+    {
      "pfad": "/DenkerVita/Arlie-Russell-Hochschild",
      "leser": 5,
      "aufrufe": 5
@@ -889,11 +894,6 @@
      "aufrufe": 5
     },
     {
-     "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
-     "leser": 4,
-     "aufrufe": 4
-    },
-    {
      "pfad": "/Denker/Silvia-Rivera-Cusicanqui-Dekolonisierung-und-lo-Chixi",
      "leser": 4,
      "aufrufe": 4
@@ -960,8 +960,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 63,
-     "aufrufe": 68
+     "leser": 64,
+     "aufrufe": 69
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -1049,14 +1049,14 @@
      "aufrufe": 19
     },
     {
+     "pfad": "/DenkerVita/Marcant",
+     "leser": 17,
+     "aufrufe": 24
+    },
+    {
      "pfad": "/Zeitgeist/Koshi-Politik-MAGA-2.0:-Die-Geburt-der-desillusionisierten-Basis",
      "leser": 17,
      "aufrufe": 19
-    },
-    {
-     "pfad": "/DenkerVita/Marcant",
-     "leser": 16,
-     "aufrufe": 23
     },
     {
      "pfad": "/DenkerVita/Giulia-Enders",
@@ -1199,6 +1199,11 @@
      "aufrufe": 10
     },
     {
+     "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
+     "leser": 10,
+     "aufrufe": 10
+    },
+    {
      "pfad": "/Zeitgeist/Studio-Bonn-Extremer-Reichtum",
      "leser": 9,
      "aufrufe": 13
@@ -1212,11 +1217,6 @@
      "pfad": "/DenkerVita/Judith-Mangelsdorf",
      "leser": 9,
      "aufrufe": 12
-    },
-    {
-     "pfad": "/DenkerVita/Kerstin-Paschke",
-     "leser": 9,
-     "aufrufe": 11
     }
    ]
   },
@@ -1265,8 +1265,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 63,
-     "aufrufe": 68
+     "leser": 64,
+     "aufrufe": 69
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -1354,14 +1354,14 @@
      "aufrufe": 19
     },
     {
+     "pfad": "/DenkerVita/Marcant",
+     "leser": 17,
+     "aufrufe": 24
+    },
+    {
      "pfad": "/Zeitgeist/Koshi-Politik-MAGA-2.0:-Die-Geburt-der-desillusionisierten-Basis",
      "leser": 17,
      "aufrufe": 19
-    },
-    {
-     "pfad": "/DenkerVita/Marcant",
-     "leser": 16,
-     "aufrufe": 23
     },
     {
      "pfad": "/DenkerVita/Giulia-Enders",
@@ -1504,6 +1504,11 @@
      "aufrufe": 10
     },
     {
+     "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
+     "leser": 10,
+     "aufrufe": 10
+    },
+    {
      "pfad": "/Zeitgeist/Studio-Bonn-Extremer-Reichtum",
      "leser": 9,
      "aufrufe": 13
@@ -1517,11 +1522,6 @@
      "pfad": "/DenkerVita/Judith-Mangelsdorf",
      "leser": 9,
      "aufrufe": 12
-    },
-    {
-     "pfad": "/DenkerVita/Kerstin-Paschke",
-     "leser": 9,
-     "aufrufe": 11
     }
    ]
   },
@@ -1534,12 +1534,12 @@
      "aufrufe": 65
     },
     {
-     "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 54,
-     "aufrufe": 54
+     "pfad": "/DenkerVita/Lucie-Kluge",
+     "leser": 55,
+     "aufrufe": 55
     },
     {
-     "pfad": "/DenkerVita/Lucie-Kluge",
+     "pfad": "/DenkerVita/Hans-Maggi",
      "leser": 54,
      "aufrufe": 54
     },

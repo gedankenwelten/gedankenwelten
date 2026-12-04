@@ -6555,3 +6555,12 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Amtlich** | [Bundeskanzleramt Wien, 16.11.2026](https://www.bundeskanzleramt.gv.at/bundeskanzleramt/nachrichten-der-bundesregierung/2026/11/bundeskanzler-stocker-oesterreich-und-gruppe-der-umsetzer-uebernehmen-vorreiterrolle-bei-rueckkehrzentren.html) · [Regierungspressekonferenz 18.11.2026](https://www.bundesregierung.de/breg-de/aktuelles/regierungspressekonferenz-vom-18-november-2026-2461742) · [Verordnung (EU) 2026/2280](https://eur-lex.europa.eu/eli/reg/2026/2280/oj/eng) · [WD-Gutachten EU 6 – 0007-0032](https://www.bundestag.de/resource/blob/1231190/EU-6-0007-0032_return_hubs.pdf) |
 | **Notiz** | [[Spuren/Return-Hub-Ruanda-wird-aus-dem-Paradigmenwechsel-eine-Praxis]] |
 | **Transkript** | `Gedankenwelten/Transkripte/11KM_Return_Hub_Ruanda_Transkript.txt` (automatische Untertitel; Name des Gastes nach der Videobeschreibung korrigiert) |
+
+## Emir — KI und die Sprache der Tiere (04.12.2026)
+
+| | |
+|---|---|
+| **Video** | [An AI Talked to a Bird. The Bird Talked Back.](https://www.youtube.com/watch?v=TCTKx5gwj88) — Kanal Emir (@emirburul), 19.11.2026, 13 Min., Englisch |
+| **Studien** | [James u. a. 2026 (Preprint)](https://doi.org/10.64898/2026.02.12.705387) · [Pardo u. a. 2024](https://doi.org/10.1038/s41559-024-02420-w) · [Sharma u. a. 2024](https://doi.org/10.1038/s41467-024-47221-8) · [Taub u. a. 2026](https://doi.org/10.1016/j.cub.2026.06.064) · [Briefer u. a. 2022](https://doi.org/10.1038/s41598-022-07174-8) · [Elie u. a. 2025](https://doi.org/10.1126/science.ads8482) |
+| **Notiz** | [[Geistesblitz/Emir — Koennen wir mit Tieren sprechen]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Observator_Tiersprache_Transkript.txt` (englische Auto-Untertitel, Abdeckung 100 %; Erzählstimme allein) |

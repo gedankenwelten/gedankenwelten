@@ -386,6 +386,10 @@ Ein Agent beschreibt eine Leere in menschlichen Worten, weil er keine anderen ha
 
 Hampes Zirkel taucht im Streit zweier KI-Firmen wieder auf. Suleyman wirft ihn Claudes Verfassung vor und will den Modellen das Nein antrainieren, das nach Hampes Argument ebenso wenig beweist.
 
+### → [[Geistesblitz/Emir — Koennen wir mit Tieren sprechen#Elf Rufe und zehn Millionen Dollar|Emir — Können wir mit Tieren sprechen?]]
+
+Den Turing-Test mit vertauschten Rollen gibt es als Preisgeld: Beim Coller-Dolittle-Preis soll ein Tier mit Menschen kommunizieren, ohne es zu merken.
+
 ---
 
 ## Weiterdenken
