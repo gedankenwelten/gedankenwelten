@@ -470,7 +470,7 @@ Die Gegenthese zu Bloms Suffragetten. Die Historikerin Hedwig Richter hält sie 
 
 Hampe sieht bei den Tech-Unternehmern ein voraufklärerisches Religionsverständnis „wieder durchbrechen“ und hält die Aufklärung für uneindeutig; Blom würde sagen, die Theologie war nie fort.
 
-### → [[Zeitgeist/Ai Weiwei — Freiheit heisst Kampf|Ai Weiwei — Freiheit heißt Kampf]]
+### → [[Denker/Ai Weiwei — Freiheit heisst Kampf|Ai Weiwei — Freiheit heißt Kampf]]
 
 Auch Ai Weiwei liest das Verhältnis der Deutschen zu ihrer Geschichte als Verletzung, aber mit umgekehrtem Schluss. Für ihn ist die Wunde der 1930er- und 40er-Jahre nie verheilt und lässt die Deutschen heute über Israel und Palästina schweigen. Blom dagegen sieht Vermeidungshaltungen, die nach zwei bis drei Generationen auslaufen.
 

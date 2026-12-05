@@ -22,6 +22,20 @@ Die Gedankenwelten (luc)
 
 *Alles fließt — auch eine Gedankenwelt. Hier sammelt sich, was zuletzt entstanden ist.*
 
+### Denker
+
+> **05.12.** — [[Denker/Ai Weiwei — Freiheit heisst Kampf|Ai Weiwei — Freiheit heißt Kampf]]
+>
+> Freiheit ist für Ai Weiwei kein Zustand, den man erreicht, sondern Arbeit, die nie aufhört. Er gibt jedem Land eine Zensur, dem Westen ein Aquarium und sich selbst nur eine Pflicht: ehrlich zu sein.
+
+> **03.12.** — [[Denker/Xiang Biao — Das Nahe ist verschwunden|Xiang Biao — Das Nahe ist verschwunden]]
+>
+> Wir kennen die Kriege der Welt und unsere eigenen Sorgen, aber nicht den Mann, der das Frühstück verkauft. Xiang Biao nennt das den Verlust des Nahen und sieht darin eine Wurzel der Einsamkeit.
+
+> **01.12.** — [[Denker/Catrin Misselhorn — Grundfragen der Maschinenethik|Catrin Misselhorn — Grundfragen der Maschinenethik]]
+>
+> Maschinen können handeln, aber nicht verantworten — Misselhorns drei Grundsätze ziehen die Grenze, hinter die kein Komfort der Automatisierung zurückführen darf.
+
 ### Panorama
 
 > **05.12.** — [[Panorama/Wie teilt man eine endliche Welt|Wie teilt man eine endliche Welt?]]
@@ -48,10 +62,6 @@ Die Gedankenwelten (luc)
 
 ### Zeitgeist
 
-> **04.12.** — [[Zeitgeist/Ai Weiwei — Freiheit heisst Kampf|Ai Weiwei — Freiheit heißt Kampf]]
->
-> Freiheit ist für Ai Weiwei kein Zustand, den man erreicht, sondern Arbeit, die nie aufhört. Er gibt jedem Land eine Zensur, dem Westen ein Aquarium und sich selbst nur eine Pflicht: ehrlich zu sein.
-
 > **04.12.** — [[Zeitgeist/NDR — Gemeinsam fuer unser Dorf|NDR — Gemeinsam für unser Dorf]]
 >
 > Vier Dörfer in Niedersachsen retten ihr Hallenbad, ihre Kneipe, ihren Laden und ein leeres Haus selbst. Eine Reportage über das Ehrenamt, wenn es trägt, und über den Moment, in dem die Begeisterung nicht mehr reicht.
@@ -68,7 +78,11 @@ Die Gedankenwelten (luc)
 >
 > Ein Rheinschiff fährt mit einem Drittel seiner Ladung, die Fracht kostet viermal so viel, und unter dem Kiel bleibt ein Schullineal Wasser. Eine Reportage über Schiffer, Mühlen und Kosten, die auf keinem Preisschild stehen.
 
-> → *21 weitere in* [[Zeitgeist]]
+> **02.12.** — [[Zeitgeist/Mario Buchinger — Es gibt keine Renaissance der Kernenergie|Mario Buchinger — Es gibt keine Renaissance der Kernenergie]]
+>
+> Bezahlbar, zuverlässig, emissionsarm: so nannte von der Leyen die Kernenergie. Der Physiker Mario Buchinger hält alles drei für falsch. Vieles trägt, einiges übertreibt er.
+
+> → *20 weitere in* [[Zeitgeist]]
 
 ### Geistesblitz
 
@@ -105,20 +119,6 @@ Die Gedankenwelten (luc)
 > **03.11.** — [[Kultur/Hans Maggi — Sokotra|Hans Maggi — Sokotra]]
 >
 > Eine Radreise an den Rand des Krieges und ans Ende der bewohnten Welt — Sokotra, wo Drachenblutbäume wie Schirme stehen und ein Mann von vierundsechzig Jahren in seiner Höhle die Fülle des Wenigen lebt.
-
-### Denker
-
-> **03.12.** — [[Denker/Xiang Biao — Das Nahe ist verschwunden|Xiang Biao — Das Nahe ist verschwunden]]
->
-> Wir kennen die Kriege der Welt und unsere eigenen Sorgen, aber nicht den Mann, der das Frühstück verkauft. Xiang Biao nennt das den Verlust des Nahen und sieht darin eine Wurzel der Einsamkeit.
-
-> **01.12.** — [[Denker/Catrin Misselhorn — Grundfragen der Maschinenethik|Catrin Misselhorn — Grundfragen der Maschinenethik]]
->
-> Maschinen können handeln, aber nicht verantworten — Misselhorns drei Grundsätze ziehen die Grenze, hinter die kein Komfort der Automatisierung zurückführen darf.
-
-> **26.11.** — [[Denker/Hanno Sauer — Klasse|Hanno Sauer — Klasse]]
->
-> Wer zeigt, was er hat, steht in der Mitte; wer es versteckt, steht darüber. Der Philosoph Hanno Sauer liest Klasse als Spiel versteckter Signale, aus dem kaum einer aussteigen kann, und fragt, was sich trotzdem verbessern lässt.
 
 ### Spuren
 
