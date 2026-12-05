@@ -433,6 +433,10 @@ Anita Engels teilt den Befund, dass das Wachstum nicht trägt, und setzt dort, w
 
 Die Gegenrechnung aus derselben Thermodynamik: Liebreich findet dort, wo Strom das Verbrennen ersetzt, Gewinn an Effizienz und Platz für drei Prozent Wachstum, Herrmann dort, wo das nicht geht, Schrumpfen. Ihrem Computer mit achtzig Jahren steht sein Pferd gegenüber, dessen Bestand nach der Ankunft des Autos noch Jahrzehnte wuchs.
 
+### → [[Panorama/Wie teilt man eine endliche Welt#Ist die Welt zu klein, oder glauben wir es nur?|Wie teilt man eine endliche Welt? — Ist die Welt zu klein, oder glauben wir es nur?]]
+
+Herrmanns These, die Knappheit sei eine Energiebilanz und kein Glaube, steht dort gegen Orain, Milanović und Bleisch in der Frage, ob die Welt zu klein ist oder wir es nur glauben.
+
 ---
 
 ## Weiterdenken

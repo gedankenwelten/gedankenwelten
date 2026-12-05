@@ -309,6 +309,10 @@ Die Gabelung zwischen offener und schließender Solidarität gab es schon einmal
 
 In den Werkstätten leisten Menschen echte Arbeit für die Industrie, für im Schnitt 224 Euro im Monat; Petra Loose nennt das „bald ein Taschengeld“, und 15.000 Postkarten an Hubertus Heil und Christian Lindner blieben bis zum Dreh ohne Antwort, weil keine Absender darauf standen. Liest man das mit Prainsacks Teilgabe und ihrem Gebot, nicht zu demütigen, wird daraus ein Prüfstein (unsere Lesart).
 
+### → [[Panorama/Wie teilt man eine endliche Welt#Ist die Welt zu klein, oder glauben wir es nur?|Wie teilt man eine endliche Welt? — Ist die Welt zu klein, oder glauben wir es nur?]]
+
+Prainsacks Nullsummendenken steht dort in der Frage, ob die Welt zu klein ist oder wir es nur glauben, neben der Studie, nach der dieser Glaube dem Wachstum folgt, das eine Generation in ihrer Jugend erlebt hat.
+
 ---
 
 ## Weiterdenken

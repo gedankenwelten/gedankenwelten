@@ -338,6 +338,10 @@ Orain sieht die Welt in eine Epoche der Nullsumme kippen, in der Monopole und Z�
 
 Ein Faktencheck-Blog verlangt am Kraftstoffmarkt die Entflechtung als „kapitalistische Antwort“, also den Wettbewerb, den Orain in der Phase der Endlichkeit politisch abgeschafft sieht.
 
+### → [[Panorama/Wie teilt man eine endliche Welt|Panorama — Wie teilt man eine endliche Welt?]]
+
+Orains offene Frage, ob knappe Güter je geteilt wurden, ohne dass eine Übermacht die Teilung erzwang, ist die Leitfrage dieses Panoramas. Dort steht sie neben Ostroms Bedingungen, dem Bodensee, der Ozonschicht und der Debatte, ob internationale Ordnung einen Hegemon braucht.
+
 ---
 
 ## Weiterdenken

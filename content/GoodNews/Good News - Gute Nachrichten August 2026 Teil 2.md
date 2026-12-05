@@ -328,6 +328,10 @@ Der Folgemonat erzählt die England-Zahl zur HPV-Impfung ein zweites Mal. Neben 
 
 Was hier das Pilznetz war, ist dort ein Riff vor Benin: sechzig Jahre für tot gehalten, weil niemand mehr hinuntertauchte. Der Befund dieser Ausgabe, dass die Fehler des Kanals in eine Richtung zeigen, bestätigt sich dort über die Zeit, weil eine widerlegte Zahl in der Folge darauf wiederkehrt.
 
+### → [[Panorama/Wie teilt man eine endliche Welt#Trägt das Teilen vom Dorf bis zur Welt?|Wie teilt man eine endliche Welt? — Trägt das Teilen vom Dorf bis zur Welt?]]
+
+Das Fischereiabkommen für die zentrale Arktis eröffnet dort die Frage, ob das Teilen vom Dorf bis zur Welt trägt, neben der Ozonschicht, die sich erholt, und dem Klima, bei dem die Zusagen bisher nicht reichen.
+
 ---
 
 ## Weiterdenken

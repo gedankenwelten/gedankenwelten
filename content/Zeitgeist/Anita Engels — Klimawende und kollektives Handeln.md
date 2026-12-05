@@ -416,6 +416,10 @@ Engels hat in Bielefeld Luhmann erlebt ([[#Bielefeld und die Bescheidenheit eine
 
 Eine Bürgergenossenschaft im Harz macht Engels' Erfahrung: In Bad Grund kauft sie 2022 ein leeres Haus, dann explodieren die Preise, die Baugenehmigung dauert ein Jahr, und das geplante Café wird aufgegeben. Der Film zeigt auch die andere Hälfte, Bürger in drei weiteren Orten, deren Projekte tragen, und dass jedes davon an öffentlichem Geld hängt, an Regeln also, die sie nicht selbst machen.
 
+### → [[Panorama/Wie teilt man eine endliche Welt#Können Menschen Knappes teilen, ohne dass einer herrscht?|Wie teilt man eine endliche Welt? — Können Menschen Knappes teilen, ohne dass einer herrscht?]]
+
+Das Nahwärmenetz, das 40 von 60 Haushalten wollten und dreimal geänderte Förderregeln verhinderten, ist dort das Gegenbild zum Bodensee: ein Teilen, das am Rahmen scheiterte, den der Staat setzte.
+
 ---
 
 ## Weiterdenken
