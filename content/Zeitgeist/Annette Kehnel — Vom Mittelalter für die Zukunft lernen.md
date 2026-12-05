@@ -384,6 +384,10 @@ Fred von Allmen nennt das Geben, das auf den Lohn im Jenseits zielt, „vergifte
 
 Die Gegenprobe aus dem früheren Mittelalter. Der Archäologe Harald Meller und der Historiker Kai Michel erzählen die Ottonen des 10. Jahrhunderts als „deutsches Game of Thrones“: Väter gegen Söhne, über dreißig Schlachten, Hiebspuren an Ottos Schädel, von denen keine Chronik berichtet. Wo Kehnel konsensuale Herrschaft sieht, sehen sie Gewaltstaaten. Beim Blick auf die Frauen kommen sie ihr nahe: Otto habe den Ottoninnen in Quedlinburg mit Absicht eine Machtbasis gebaut.
 
+### → [[Panorama/Wie teilt man eine endliche Welt#Können Menschen Knappes teilen, ohne dass einer herrscht?|Wie teilt man eine endliche Welt? — Können Menschen Knappes teilen, ohne dass einer herrscht?]]
+
+Kehnels Bodensee und Ostroms Bedingungen sind dort die Keimzelle der Frage, ob Menschen Knappes teilen können, ohne dass einer herrscht. Erzählt wird der See mit seinen Obrigkeiten und der Schließung von 2024, daneben die Fischereistudie, die in starker Führung den wichtigsten Erfolgsfaktor fand.
+
 ---
 
 ## Weiterdenken

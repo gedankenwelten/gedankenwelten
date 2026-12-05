@@ -217,6 +217,10 @@ Beide diagnostizieren, dass Demokratie von innen ausgehöhlt wird — nicht durc
 ### → [[Panorama/Autoritaerer Internationalismus|Panorama — Autoritärer Internationalismus]]
 Zhaos These, dass das westfälische Nationalstaatensystem keine negativen Externalitäten internalisieren kann, ist die philosophische Grundlage für das empirische Phänomen dieses Panoramas: Autoritarismus breitet sich grenzüberschreitend aus, weil das bestehende System keine globalen Gegenantworten kennt. Sein Tianxia-Entwurf ist die radikale institutionelle Antwort auf genau jene koordinierte rechts-autoritäre Internationale, die das Panorama kartiert — und die Frage, ob ein solches Gegenmodell realistisch ist, steht in beiden Texten offen.
 
+### → [[Panorama/Wie teilt man eine endliche Welt#Trägt das Teilen vom Dorf bis zur Welt?|Wie teilt man eine endliche Welt? — Trägt das Teilen vom Dorf bis zur Welt?]]
+
+Zhaos Welt ohne Außen und Forsts Einwand stehen dort in der Frage, ob das Teilen vom Dorf bis zur Welt trägt, neben Karatanis Hegel-Kant-Streit, Keohanes Kooperation ohne Hegemon und Thiels Absage an jeden Weltstaat.
+
 ---
 
 ### → [[Herfried Münkler — Europas Platz in der neuen Weltordnung]]

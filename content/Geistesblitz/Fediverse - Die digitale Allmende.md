@@ -272,6 +272,10 @@ DiResta erklärt, warum Stockmanns Karawane von Plattform zu Plattform weiterzie
 
 Wähners Vorschlag, Vereine und NGOs zu Trägern der Infrastruktur zu machen, wird in Neukölln geplant: ein Digital Hub auf dem Dach eines NGO-Zentrums, das den NGOs selbst gehören soll (Baubeginn 2027). Im selben Panel zeigt das Global Innovation Gathering, wie eine Organisation intern auf Matrix, Nextcloud und Discourse läuft. Die Praktikerinnen dort bestätigen zugleich die unbequeme Seite dieser Note: Alternativen existieren, werden aber weniger benutzt, weil ihnen die Intuitivität fehlt oder schlicht das Geld für Bekanntheit — und weil Fördermittel Werkzeuge finanzieren, nie den gemeinsamen Betrieb.
 
+### → [[Panorama/Wie teilt man eine endliche Welt#Können Menschen Knappes teilen, ohne dass einer herrscht?|Wie teilt man eine endliche Welt? — Können Menschen Knappes teilen, ohne dass einer herrscht?]]
+
+Wähners Befund, dass sich die Nutzer auch im dezentralen Netz auf wenigen Servern sammeln, steht dort neben Ostroms Bedingungen und einer Fischereistudie, die in starker Führung aus der Gemeinschaft den wichtigsten Erfolgsfaktor fand.
+
 ---
 
 ## Weiterdenken
