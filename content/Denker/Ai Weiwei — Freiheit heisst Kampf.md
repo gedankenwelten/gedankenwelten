@@ -5,7 +5,7 @@ aktualisiert: 2026-12-04
 raetsel: "Im Glas ist das Wasser warm. Sagen darfst du alles. Gehört wird nichts."
 description: "Freiheit ist für Ai Weiwei kein Zustand, den man erreicht, sondern Arbeit, die nie aufhört. Er gibt jedem Land eine Zensur, dem Westen ein Aquarium und sich selbst nur eine Pflicht: ehrlich zu sein."
 tags:
-  - zeitgeist
+  - denker
   - meinungsfreiheit
   - freiheit
   - china
@@ -21,6 +21,7 @@ aliases:
   - Ai Weiwei bei Jung & Naiv
   - Ai Weiwei Jung und Naiv 844
   - Freiheit heißt Kampf
+  - "Zeitgeist/Ai Weiwei — Freiheit heisst Kampf"
 stimme:
   - wer: "Ryszard Kapuściński"
     art: register
