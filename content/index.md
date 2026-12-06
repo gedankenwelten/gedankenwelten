@@ -22,20 +22,6 @@ Die Gedankenwelten (luc)
 
 *Alles fließt — auch eine Gedankenwelt. Hier sammelt sich, was zuletzt entstanden ist.*
 
-### Denker
-
-> **05.12.** — [[Denker/Ai Weiwei — Freiheit heisst Kampf|Ai Weiwei — Freiheit heißt Kampf]]
->
-> Freiheit ist für Ai Weiwei kein Zustand, den man erreicht, sondern Arbeit, die nie aufhört. Er gibt jedem Land eine Zensur, dem Westen ein Aquarium und sich selbst nur eine Pflicht: ehrlich zu sein.
-
-> **03.12.** — [[Denker/Xiang Biao — Das Nahe ist verschwunden|Xiang Biao — Das Nahe ist verschwunden]]
->
-> Wir kennen die Kriege der Welt und unsere eigenen Sorgen, aber nicht den Mann, der das Frühstück verkauft. Xiang Biao nennt das den Verlust des Nahen und sieht darin eine Wurzel der Einsamkeit.
-
-> **01.12.** — [[Denker/Catrin Misselhorn — Grundfragen der Maschinenethik|Catrin Misselhorn — Grundfragen der Maschinenethik]]
->
-> Maschinen können handeln, aber nicht verantworten — Misselhorns drei Grundsätze ziehen die Grenze, hinter die kein Komfort der Automatisierung zurückführen darf.
-
 ### Panorama
 
 > **05.12.** — [[Panorama/Wie teilt man eine endliche Welt|Wie teilt man eine endliche Welt?]]
@@ -58,7 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Sechs Sätze auf einer Website, getragen von 120.000 Menschen und dann von einer Krawallnacht überdeckt. Was die Gen Z fordert, wie es um jede Forderung steht und was die Politik schon getan, gekürzt oder abgelehnt hat.
 
-> → *12 weitere in* [[Panorama]]
+> → *11 weitere in* [[Panorama]]
 
 ### Zeitgeist
 
@@ -82,7 +68,21 @@ Die Gedankenwelten (luc)
 >
 > Bezahlbar, zuverlässig, emissionsarm: so nannte von der Leyen die Kernenergie. Der Physiker Mario Buchinger hält alles drei für falsch. Vieles trägt, einiges übertreibt er.
 
-> → *20 weitere in* [[Zeitgeist]]
+> → *17 weitere in* [[Zeitgeist]]
+
+### Denker
+
+> **04.12.** — [[Denker/Ai Weiwei — Freiheit heisst Kampf|Ai Weiwei — Freiheit heißt Kampf]]
+>
+> Freiheit ist für Ai Weiwei kein Zustand, den man erreicht, sondern Arbeit, die nie aufhört. Er gibt jedem Land eine Zensur, dem Westen ein Aquarium und sich selbst nur eine Pflicht: ehrlich zu sein.
+
+> **03.12.** — [[Denker/Xiang Biao — Das Nahe ist verschwunden|Xiang Biao — Das Nahe ist verschwunden]]
+>
+> Wir kennen die Kriege der Welt und unsere eigenen Sorgen, aber nicht den Mann, der das Frühstück verkauft. Xiang Biao nennt das den Verlust des Nahen und sieht darin eine Wurzel der Einsamkeit.
+
+> **01.12.** — [[Denker/Catrin Misselhorn — Grundfragen der Maschinenethik|Catrin Misselhorn — Grundfragen der Maschinenethik]]
+>
+> Maschinen können handeln, aber nicht verantworten — Misselhorns drei Grundsätze ziehen die Grenze, hinter die kein Komfort der Automatisierung zurückführen darf.
 
 ### Geistesblitz
 
@@ -101,10 +101,6 @@ Die Gedankenwelten (luc)
 > **02.12.** — [[Geistesblitz/Harald Meller und Kai Michel — Im Herzen der Macht|Harald Meller und Kai Michel — Im Herzen der Macht]]
 >
 > Himmler suchte den ersten König der Deutschen und bekam den Schädel einer Stiftsdame. Was Gräber, Zähne und alte DNA über die Ottonen verraten, die sich nie als Deutsche sahen.
-
-> **28.11.** — [[Geistesblitz/Lucie Kluge — Goebbels Telefonistin erinnert sich|Lucie Kluge — Goebbels’ Telefonistin erinnert sich]]
->
-> Eine frühe Anhängerin, später Telefonistin im Haus Goebbels, erzählt 1997 vom Kartoffelsuppen-Doktor, vom 20. Juli am Klappenschrank und von dem, was sie nicht hören wollte.
 
 ### Kultur
 
