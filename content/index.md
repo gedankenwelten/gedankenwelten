@@ -22,6 +22,30 @@ Die Gedankenwelten (luc)
 
 *Alles fließt — auch eine Gedankenwelt. Hier sammelt sich, was zuletzt entstanden ist.*
 
+### Zeitgeist
+
+> **06.12.** — [[Zeitgeist/Claudia Kemfert — Ist die Abhängigkeit vom Öl unser Untergang? (Der Standard)|Claudia Kemfert — Ist die Abhängigkeit vom Öl unser Untergang? (Der Standard)]]
+>
+> Für Claudia Kemfert ist fossile Energie eine Droge, und wer den Sprit verbilligt, hält die Sucht am Laufen. Mitten im Ölschock des Iran-Kriegs rät sie zum Entzug statt zum Tankrabatt.
+
+> **04.12.** — [[Zeitgeist/NDR — Gemeinsam fuer unser Dorf|NDR — Gemeinsam für unser Dorf]]
+>
+> Vier Dörfer in Niedersachsen retten ihr Hallenbad, ihre Kneipe, ihren Laden und ein leeres Haus selbst. Eine Reportage über das Ehrenamt, wenn es trägt, und über den Moment, in dem die Begeisterung nicht mehr reicht.
+
+> **03.12.** — [[Zeitgeist/hr — Wir wollen mehr, Arbeit ohne Barrieren|hr — Wir wollen mehr. Arbeit ohne Barrieren]]
+>
+> Rund 310.000 Menschen arbeiten in Deutschland in Werkstätten für Menschen mit Behinderung, für im Schnitt 224 Euro im Monat. Eine Doku fragt, wer hier eigentlich vor wem geschützt wird.
+
+> **03.12.** — [[Zeitgeist/Weltspiegel — Wahl in Spanien|Weltspiegel — Wahl in Spanien: Wachstum ohne Wohnung]]
+>
+> Spanien wuchs, die Mieten wuchsen schneller. Ein Film vor der Wahl über Raketen, Wohnwagen und eine geräumte Rentnerin, und die Frage, ob man eine Bilanz wählt oder ein Lager.
+
+> **02.12.** — [[Zeitgeist/ARTE Re — Europas Fluesse ohne Wasser|ARTE Re — Europas Flüsse ohne Wasser]]
+>
+> Ein Rheinschiff fährt mit einem Drittel seiner Ladung, die Fracht kostet viermal so viel, und unter dem Kiel bleibt ein Schullineal Wasser. Eine Reportage über Schiffer, Mühlen und Kosten, die auf keinem Preisschild stehen.
+
+> → *18 weitere in* [[Zeitgeist]]
+
 ### Panorama
 
 > **05.12.** — [[Panorama/Wie teilt man eine endliche Welt|Wie teilt man eine endliche Welt?]]
@@ -45,30 +69,6 @@ Die Gedankenwelten (luc)
 > Sechs Sätze auf einer Website, getragen von 120.000 Menschen und dann von einer Krawallnacht überdeckt. Was die Gen Z fordert, wie es um jede Forderung steht und was die Politik schon getan, gekürzt oder abgelehnt hat.
 
 > → *11 weitere in* [[Panorama]]
-
-### Zeitgeist
-
-> **04.12.** — [[Zeitgeist/NDR — Gemeinsam fuer unser Dorf|NDR — Gemeinsam für unser Dorf]]
->
-> Vier Dörfer in Niedersachsen retten ihr Hallenbad, ihre Kneipe, ihren Laden und ein leeres Haus selbst. Eine Reportage über das Ehrenamt, wenn es trägt, und über den Moment, in dem die Begeisterung nicht mehr reicht.
-
-> **03.12.** — [[Zeitgeist/hr — Wir wollen mehr, Arbeit ohne Barrieren|hr — Wir wollen mehr. Arbeit ohne Barrieren]]
->
-> Rund 310.000 Menschen arbeiten in Deutschland in Werkstätten für Menschen mit Behinderung, für im Schnitt 224 Euro im Monat. Eine Doku fragt, wer hier eigentlich vor wem geschützt wird.
-
-> **03.12.** — [[Zeitgeist/Weltspiegel — Wahl in Spanien|Weltspiegel — Wahl in Spanien: Wachstum ohne Wohnung]]
->
-> Spanien wuchs, die Mieten wuchsen schneller. Ein Film vor der Wahl über Raketen, Wohnwagen und eine geräumte Rentnerin, und die Frage, ob man eine Bilanz wählt oder ein Lager.
-
-> **02.12.** — [[Zeitgeist/ARTE Re — Europas Fluesse ohne Wasser|ARTE Re — Europas Flüsse ohne Wasser]]
->
-> Ein Rheinschiff fährt mit einem Drittel seiner Ladung, die Fracht kostet viermal so viel, und unter dem Kiel bleibt ein Schullineal Wasser. Eine Reportage über Schiffer, Mühlen und Kosten, die auf keinem Preisschild stehen.
-
-> **02.12.** — [[Zeitgeist/Mario Buchinger — Es gibt keine Renaissance der Kernenergie|Mario Buchinger — Es gibt keine Renaissance der Kernenergie]]
->
-> Bezahlbar, zuverlässig, emissionsarm: so nannte von der Leyen die Kernenergie. Der Physiker Mario Buchinger hält alles drei für falsch. Vieles trägt, einiges übertreibt er.
-
-> → *17 weitere in* [[Zeitgeist]]
 
 ### Denker
 
