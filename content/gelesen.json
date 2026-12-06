@@ -84,11 +84,6 @@
    "aufrufe": 17
   },
   {
-   "pfad": "/Denker/Erich-Fromm-Psychoanalyse-des-Faschismus",
-   "leser": 14,
-   "aufrufe": 16
-  },
-  {
    "pfad": "/DenkerVita/Byung-Chul-Han",
    "leser": 14,
    "aufrufe": 16
@@ -100,6 +95,11 @@
   },
   {
    "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
+   "leser": 13,
+   "aufrufe": 14
+  },
+  {
+   "pfad": "/Denker/Erich-Fromm-Psychoanalyse-des-Faschismus",
    "leser": 13,
    "aufrufe": 14
   },
@@ -694,11 +694,6 @@
      "aufrufe": 17
     },
     {
-     "pfad": "/Denker/Erich-Fromm-Psychoanalyse-des-Faschismus",
-     "leser": 14,
-     "aufrufe": 16
-    },
-    {
      "pfad": "/DenkerVita/Byung-Chul-Han",
      "leser": 14,
      "aufrufe": 16
@@ -710,6 +705,11 @@
     },
     {
      "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
+     "leser": 13,
+     "aufrufe": 14
+    },
+    {
+     "pfad": "/Denker/Erich-Fromm-Psychoanalyse-des-Faschismus",
      "leser": 13,
      "aufrufe": 14
     },
@@ -1604,14 +1604,14 @@
      "aufrufe": 12
     },
     {
-     "pfad": "/Denker/Erich-Fromm-Psychoanalyse-des-Faschismus",
+     "pfad": "/DenkerVita/Giulia-Enders",
      "leser": 12,
      "aufrufe": 12
     },
     {
-     "pfad": "/DenkerVita/Giulia-Enders",
-     "leser": 12,
-     "aufrufe": 12
+     "pfad": "/Denker/Erich-Fromm-Psychoanalyse-des-Faschismus",
+     "leser": 11,
+     "aufrufe": 11
     },
     {
      "pfad": "/DenkerVita/Kalayo",
