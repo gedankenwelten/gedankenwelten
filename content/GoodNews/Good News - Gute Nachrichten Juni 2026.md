@@ -1,6 +1,6 @@
 ---
 title: "Good News — Gute Nachrichten Juni 2026"
-description: "Neun Erfolgsmeldungen aus einem Monat — von 250 Millionen Bäumen über kippende Energiebilanzen bis zu einem kirschroten Medikament, das Säuglinge vor Malaria retten soll."
+description: "Neun Erfolgsmeldungen aus einem Monat — von 250 Millionen Bäumen über kippende Energiebilanzen bis zu einem Malaria-Mittel mit Kirschgeschmack, das die Kleinsten retten soll."
 aktualisiert: 2026-06-30
 date: 30.06.2026
 tags:
@@ -29,7 +29,7 @@ aliases:
 </details>
 
 > [!abstract] Worum es geht
-> Ein Monat, neun gute Nachrichten — und ein roter Faden, der sich durch fast alle zieht: Die Lösung war oft einfacher als das Problem. Eine Seilbrücke gegen Inzucht. Eine Suchmaschine gegen Entwaldung. Ein kirschroter Sirup gegen Kindersterblichkeit. Diese Note bündelt die Juni-Ausgabe des Kanals *Good News* — nicht als Weltflucht, sondern als Korrektiv gegen den Negativitätssog der Newsfeeds. Worauf man sich einlässt: einen geerdeten Blick auf das, was leise funktioniert, während die Schlagzeilen das Brennende zeigen.
+> Ein Monat, neun gute Nachrichten — und ein roter Faden, der sich durch fast alle zieht: Die Lösung war oft einfacher als das Problem. Eine Seilbrücke gegen Inzucht. Eine Suchmaschine gegen Entwaldung. Eine Tablette mit Kirschgeschmack gegen Malaria bei Neugeborenen. Diese Note bündelt die Juni-Ausgabe des Kanals *Good News* — nicht als Weltflucht, sondern als Korrektiv gegen den Negativitätssog der Newsfeeds. Worauf man sich einlässt: einen geerdeten Blick auf das, was leise funktioniert, während die Schlagzeilen das Brennende zeigen.
 
 Quelle: [Your Monthly Dose of Good News | June](https://www.youtube.com/watch?v=cJMT7jmOq3I)
 
@@ -57,7 +57,7 @@ Was die Meldung von grünem Marketing unterscheidet, ist die Vorsicht im Detail.
 
 ## Erneuerbare drängen die Fossilen zurück — zum ersten Mal ohne Krise
 
-[▶ 2:33](https://www.youtube.com/watch?v=cJMT7jmOq3I&t=153) — Laut dem aktuellen Ember-Report (Global Electricity Review 2026, Daten für 2025) deckten erneuerbare Energien das gesamte Wachstum der globalen Stromnachfrage. Das ist der entscheidende Unterschied zu früher: Die fossile Stromerzeugung war zwar schon zweimal eingebrochen — 2009 in der Finanzkrise, 2020 in der Pandemie — aber das waren Katastrophen-Effekte. Diesmal fiel sie, *obwohl* die Nachfrage stieg; Erneuerbare überholten erstmals sogar die Kohle.
+[▶ 2:33](https://www.youtube.com/watch?v=cJMT7jmOq3I&t=153) — Laut dem aktuellen Ember-Report (Global Electricity Review 2026, Daten für 2025) deckten erneuerbare Energien das gesamte Wachstum der globalen Stromnachfrage. Das ist der entscheidende Unterschied zu früher: Die fossile Stromerzeugung ist auch früher schon gefallen, am deutlichsten 2009 in der Finanzkrise und 2020 in der Pandemie — aber das waren Krisen-Effekte. Diesmal fiel sie, *obwohl* die Nachfrage stieg, weil saubere Energie den Zuwachs übernahm; Erneuerbare überholten erstmals sogar die Kohle.
 
 > *„Renewables aren't just growing anymore, but they are beginning to push out fossil fuels."*
 
@@ -87,18 +87,18 @@ Der Grund, warum eine einzelne Überquerung zählt: Die Straße darunter wurde v
 
 Das Sydney Institute of Marine Science setzt auf zwei Strategien. Die erste: trächtige *Männchen* aus dem Hafen ins Labor holen — denn bei dieser Art bringt das Männchen die Jungen zur Welt. Unter kontrollierten Bedingungen steigt deren Überlebensrate von 1 % auf 20 %. Die zweite: Habitat-Wiederherstellung durch „Seepferdchen-Hotels" — Metallstrukturen, an denen Seegras wächst — und neu gepflanzte Seegraswiesen.
 
-[▶ 6:52](https://www.youtube.com/watch?v=cJMT7jmOq3I&t=412) — Hier kommt Planet Wild ins Spiel, der Partner des Kanals: Die Community sammelte fast 100.000, finanzierte die Auswilderung von 300 bis 500 Seepferdchen-Babys, drei neue Hotels und über 500 m² neu bepflanztes Seegras.
+[▶ 6:52](https://www.youtube.com/watch?v=cJMT7jmOq3I&t=412) — Hier kommt Planet Wild ins Spiel, der Sponsor des Kanals; dieser Teil des Videos ist bezahlte Werbung mit Rabattcode, am Ende dankt Leppin dem Sponsor. Die Planet-Wild-Community sammelte nach seinen Worten fast 100.000 (eine Währung nennt er nicht) und finanzierte die Auswilderung von 300 bis 500 Seepferdchen-Babys, drei neue Hotels und über 500 m² neu bepflanztes Seegras.
 
 > [!note] Eigene Einschätzung
 > Dass ausgerechnet das gebärende Männchen ins Labor wandert, gibt der Meldung ihre stille Pointe — die Natur hält sich nicht an unsere Rollenbilder. Faktisch ist es Crowdfunding für ein einzelnes Tier in einem einzelnen Hafenbecken; an der großen Bilanz der Meere ändert es nichts. Aber die 1-auf-20-Prozent-Verbesserung ist real, und sie zeigt, dass konkrete, kleine Eingriffe messbar wirken, wo abstrakte Appelle versanden.
 
 ---
 
-## Deutschlands Kohlegruben werden zu Europas größtem Seengebiet
+## Deutschlands Kohlegruben werden zu Europas größtem künstlichen Seengebiet
 
-[▶ 7:42](https://www.youtube.com/watch?v=cJMT7jmOq3I&t=462) — In der Lausitz, einst voller Kohlegruben, sind bis 1992 alle Tagebaue stillgelegt worden. Zurück blieben bis zu 60 Meter tiefe Krater — eine verwüstete Landschaft. Statt sie aufzugeben, flutete Deutschland die Gruben mit Wasser aus nahen Flüssen.
+[▶ 7:42](https://www.youtube.com/watch?v=cJMT7jmOq3I&t=462) — In der Lausitz, einst voller Kohlegruben, wurden nach der Wende viele Tagebaue stillgelegt; bis 1992 alle, sagt das Video *(nicht alle: Welzow-Süd, Nochten und Reichwalde fördern bis heute → [[#Faktencheck|Faktencheck]])*. Zurück blieben bis zu 60 Meter tiefe Krater — eine verwüstete Landschaft. Statt sie aufzugeben, flutete Deutschland die Gruben mit Wasser aus nahen Flüssen.
 
-[▶ 8:22](https://www.youtube.com/watch?v=cJMT7jmOq3I&t=502) — Das brauchte Geduld: Nicht alle Seen wurden auf einmal geflutet, der Prozess zog sich über 25 Jahre, damit die Flusspegel nie zu stark sanken. Ende April dieses Jahres öffnete der 23. und letzte See für Schwimmer und Boote. Kosten bisher, so das Video: rund 15 Milliarden Dollar *(für die Lausitz waren es bisher rund sieben Milliarden Euro; die 15 Milliarden passen eher zur gesamten Bergbausanierung samt mitteldeutscher Reviere → [[#Faktencheck|Faktencheck]])*.
+[▶ 8:22](https://www.youtube.com/watch?v=cJMT7jmOq3I&t=502) — Das brauchte Geduld: Nicht alle Seen wurden auf einmal geflutet, der Prozess zog sich über 25 Jahre, damit die Flusspegel nie zu stark sanken. Ende April dieses Jahres öffnete der 23. und letzte See für Schwimmer und Boote, der Sedlitzer See, zunächst in Teilen. Kosten bisher, so das Video: rund 15 Milliarden Dollar *(für die Lausitz waren es bisher rund sieben Milliarden Euro; die 15 Milliarden passen eher zur gesamten Bergbausanierung samt mitteldeutscher Reviere → [[#Faktencheck|Faktencheck]])*.
 
 Warum so viel Geld? Drei Gründe: Umweltsanierung, Tourismus (allein letztes Jahr rund 800.000 Besucher) und Klimaresilienz — die Seen dienen als gigantisches Wasserreservoir für die immer trockeneren, heißeren Sommer.
 
@@ -109,13 +109,13 @@ Warum so viel Geld? Drei Gründe: Umweltsanierung, Tourismus (allein letztes Jah
 
 ## Universelles Blutplasma — günstig, einfach, fast schon banal
 
-[▶ 9:37](https://www.youtube.com/watch?v=cJMT7jmOq3I&t=577) — Bei starkem Blutverlust müssen Ärzte die Blutgruppe kennen, denn die falsche kann tödlich sein. In Notfällen ohne bekannte Blutgruppe greift man auf Typ AB zurück — universell verträglich, weil ohne die Antikörper, die fremdes Blut als Eindringling angreifen würden. Das Problem: AB ist selten (nur 0,6 % der US-Amerikaner) und entsprechend teuer.
+[▶ 9:37](https://www.youtube.com/watch?v=cJMT7jmOq3I&t=577) — Bei starkem Blutverlust müssen Ärzte die Blutgruppe kennen, denn die falsche kann tödlich sein. In Notfällen ohne bekannte Blutgruppe greift man beim Plasma auf Typ AB zurück — universell verträglich, weil ohne die Antikörper, die fremdes Blut als Eindringling angreifen würden. Das Problem: AB ist selten (nur 0,6 % der US-Amerikaner, sagt das Video *(AB haben laut Amerikanischem Roten Kreuz rund 4 %, unter 1 % sind es nur bei AB-negativ → [[#Faktencheck|Faktencheck]])*) und entsprechend teuer.
 
 Forschende der Universitätsmedizin Greifswald, darunter PD Dr. Konstanze Aurich, entwickelten ein Verfahren, um universelles Plasma aus *allen* Blutgruppen herzustellen.
 
 > *„We thought, okay, how can we eliminate these antibodies that are causing the problems in the plasma?"*
 
-[▶ 11:24](https://www.youtube.com/watch?v=cJMT7jmOq3I&t=684) — Die Methode ist verblüffend simpel: eine kleine Menge roter Blutkörperchen einer anderen Gruppe zugeben, die Antikörper binden daran, dann per Zentrifuge abtrennen. Übrig bleibt antikörperfreies, universelles Plasma — herstellbar in jeder Blutbank mit Standardausrüstung. Das Paul-Ehrlich-Institut hat das Verfahren bereits zugelassen ([Unimedizin Greifswald, 9. April 2026](https://www.unimedizin-greifswald.de/fileadmin/user_extern_upload/Wissenschaftskommunikation/2026/PM_Universelles_Blutplasma.pdf)); bis Jahresende soll es bei ersten Patienten ankommen.
+[▶ 11:24](https://www.youtube.com/watch?v=cJMT7jmOq3I&t=684) — Die Methode ist verblüffend simpel: eine kleine Menge roter Blutkörperchen einer anderen Gruppe zugeben, die Antikörper binden daran, dann per Zentrifuge abtrennen. Übrig bleibt antikörperfreies, universelles Plasma — herstellbar in jeder Blutbank mit Standardausrüstung. Das Paul-Ehrlich-Institut hat das so gewonnene Plasma am 20. Februar 2026 als Arzneimittel zugelassen ([PEI](https://www.pei.de/SharedDocs/arzneimittel/am-aus-blut/plasmen-alle/PEI-H-12197-01-1.html)), die Unimedizin meldete es am 9. April ([Pressemitteilung](https://www.unimedizin-greifswald.de/fileadmin/user_extern_upload/Wissenschaftskommunikation/2026/PM_Universelles_Blutplasma.pdf)). Bis Jahresende will Greifswald es der eigenen Klinik und den umliegenden Häusern anbieten ([NDR, 09.05.2026](https://www.ndr.de/nachrichten/info/greifswald-forscher-entwickeln-universell-einsetzbares-blutplasma,blutplasma-162.html)).
 
 [▶ 12:09](https://www.youtube.com/watch?v=cJMT7jmOq3I&t=729) — Eingebettet ist ein Appell, der über die Meldung hinausweist: Blut spenden — denn mit dem demografischen Wandel sinkt die Zahl der Spender, während der Bedarf steigt.
 
@@ -124,29 +124,29 @@ Forschende der Universitätsmedizin Greifswald, darunter PD Dr. Konstanze Aurich
 
 ---
 
-## Erstes Malaria-Medikament für Säuglinge — kirschroter Geschmack, Millionen Leben
+## Erstes Malaria-Medikament für Säuglinge — mit Kirschgeschmack und einem großen Versprechen
 
 [▶ 12:33](https://www.youtube.com/watch?v=cJMT7jmOq3I&t=753) — Die WHO hat im April 2026 erstmals eine Malaria-Behandlung präqualifiziert, die speziell für Neugeborene und Säuglinge zwischen 2 und 5 Kilogramm entwickelt wurde. Bisher war das ein blinder Fleck: Geimpft werden kann erst ab etwa fünf Monaten — erkrankt ein Baby vorher, brauchte es ein Medikament, das nie für so kleine Körper konzipiert war. Ärzte mussten improvisieren, Dosen schätzen: zu hoch hieß schwere Nebenwirkungen, zu niedrig hieß Rückfall.
 
 > *„This cherry-flavored pill is literally going to save millions of babies."*
 
-Das neue Mittel — Novartis' „Coartem Baby", entwickelt mit Medicines for Malaria Venture — nutzt denselben Wirkstoff, aber in kleinerer, kindgerechter Dosis mit Zusätzen gegen die Nebenwirkungen. Der Hersteller sitzt in der Schweiz; nach der Schweizer Zulassung im Juli 2025 wurde Ghana im Oktober das erste afrikanische Land, inzwischen sind es acht. Die WHO-Präqualifikation bestätigt internationale Sicherheits- und Qualitätsstandards — erst dadurch können UNICEF und der Globale Fonds das Medikament beschaffen. Zusätzlich wurden drei neue, schnellere Malaria-Tests zugelassen.
+Das neue Mittel — Novartis' „Coartem Baby", entwickelt mit Medicines for Malaria Venture — nutzt dieselben Wirkstoffe (Artemether und Lumefantrin), aber in neuem Verhältnis und neuer Dosis, angepasst an den Stoffwechsel von Babys unter fünf Kilo *(von „Zusätzen gegen die Nebenwirkungen", wie im Video, spricht Novartis nicht → [[#Faktencheck|Faktencheck]])*. Der Hersteller sitzt in der Schweiz; nach der Schweizer Zulassung im Juli 2025 wurde Ghana im Oktober das erste afrikanische Land, inzwischen seien es acht, sagt das Video. Die WHO-Präqualifikation bestätigt internationale Sicherheits- und Qualitätsstandards — erst dadurch können UNICEF und der Globale Fonds das Medikament beschaffen. Zusätzlich präqualifizierte die WHO drei neue, schnellere Malaria-Tests.
 
 > [!note] Eigene Einschätzung
 > Dass dieses Medikament erst 2026 existiert, ist die eigentliche Nachricht hinter der guten Nachricht: Jahrzehntelang wurden die Kleinsten und Verwundbarsten schlicht übersehen, weil sich der Markt für sie nicht lohnte. Der Fortschritt ist echt und groß — aber er füllt eine Lücke, die nie hätte offen sein dürfen. „Kirschgeschmack" ist hier kein Detail, sondern Design: Ein Medikament wirkt nur, wenn das Kind es nimmt.
 
 ---
 
-## Malaria-Impfstoffe wirken — Burkina Faso halbiert die Kindersterblichkeit
+## Malaria-Impfstoffe wirken — in Burkina Faso sinken die Malaria-Todesfälle deutlich
 
-[▶ 14:24](https://www.youtube.com/watch?v=cJMT7jmOq3I&t=864) — Die seit 2024 in 25 afrikanischen Ländern ausgerollten Malaria-Impfstoffe der ersten Generation zeigen Wirkung. Über 50 Millionen Dosen wurden verabreicht. Kenia, Malawi, Kamerun und Ghana melden starke Rückgänge schwerer Infektionen und Krankenhauseinweisungen; im ersten Jahr sind die Impfstoffe zu über 70 % wirksam.
+[▶ 14:24](https://www.youtube.com/watch?v=cJMT7jmOq3I&t=864) — Die seit 2024 in 25 afrikanischen Ländern ausgerollten Malaria-Impfstoffe der ersten Generation zeigen Wirkung. Über 50 Millionen Dosen wurden verabreicht. Kenia, Malawi, Kamerun und Ghana melden starke Rückgänge schwerer Infektionen und Krankenhauseinweisungen; im ersten Jahr sind die Impfstoffe zu über 70 % wirksam, wenn vor der Regenzeit geimpft wird.
 
 > *„In just one year, malaria deaths among young children were cut in half."*
 
-Am eindrücklichsten ist Burkina Faso: Dort fielen die Malaria-Todesfälle bei Kindern unter fünf Jahren binnen eines Jahres um 50 %. Das Ziel: bis 2030 weitere 50 Millionen Kinder vollständig impfen.
+Am eindrücklichsten ist Burkina Faso: Dort fielen die Malaria-Todesfälle bei Kindern unter fünf Jahren binnen eines Jahres um 50 %, sagt Leppin *(laut Gavis Landesbericht um mehr als 40 %, landesweit gezählt und nicht allein durch die Impfung → [[#Faktencheck|Faktencheck]])*. Das Ziel: bis 2030 weitere 50 Millionen Kinder vollständig impfen.
 
 > [!note] Eigene Einschätzung
-> Zusammen mit dem Säuglingsmedikament ergibt sich hier ein Zangengriff gegen die tödlichste Lücke: Das Medikament schützt die Allerkleinsten *bis* zur Impfung, der Impfstoff *danach*. Eine Halbierung der Kindersterblichkeit in einem Jahr ist keine Statistik, die man kühl liest — es sind Zehntausende Kinder, die leben. Die Wachsamkeit gilt der Nachhaltigkeit: Frühe Daten sind ermutigend, aber Impfprogramme stehen und fallen mit Finanzierung, die in unsicheren Zeiten zuerst gekürzt wird.
+> Zusammen mit dem Säuglingsmedikament ergibt sich hier ein Zangengriff gegen die tödlichste Lücke: Das Medikament schützt die Allerkleinsten *bis* zur Impfung, der Impfstoff *danach*. Wenn in einem Land die Malaria-Toten unter den Kleinsten binnen eines Jahres um mehr als vierzig Prozent sinken, liest man das nicht kühl, auch wenn der Impfstoff es nicht allein war. Die Wachsamkeit gilt der Nachhaltigkeit: Frühe Daten sind ermutigend, aber Impfprogramme stehen und fallen mit Finanzierung, die in unsicheren Zeiten zuerst gekürzt wird.
 
 ---
 
@@ -165,31 +165,66 @@ Am eindrücklichsten ist Burkina Faso: Dort fielen die Malaria-Todesfälle bei K
 
 ---
 
+## Was seither geschah
+
+*Stand: 06.12.2026*
+
+Gute Nachrichten sind Momentaufnahmen. Sechs Monate später sieht es bei diesen so aus:
+
+**Ecosia** zeigt auf der Startseite gut 259 Millionen Bäume, rund neun Millionen mehr als zum Earth Day ([ecosia.org](https://www.ecosia.org/), abgerufen am 06.12.2026). Der Zähler ist eine Hochrechnung mit fester Geschwindigkeit, die laut Ecosia nie mehr anzeigen soll, als tatsächlich im Boden steht, und er zählt nur Bäume, die drei Jahre überlebt haben ([Ecosia-Blog](https://blog.ecosia.org/a-note-on-our-tree-counter/)). Bis zur Milliarde ist es weit.
+
+**Beim Strom** setzt sich der Trend fort: Im ersten Halbjahr 2026 lieferte Solar erstmals gut 10 % des Weltstroms, ein Jahr zuvor waren es 8,9 % ([Ember](https://ember-energy.org/latest-insights/batteries-have-unlocked-the-era-of-anytime-solar/); [pv magazine, 27.08.2026](https://www.pv-magazine.com/2026/08/27/battery-boom-brings-round-the-clock-solar-closer-ember-says/)). Eine Halbjahresbilanz für den fossilen Strom haben wir nicht gefunden.
+
+**Die Orang-Utan-Brücke** hat Nachahmer in Planung: Das indonesische Forstministerium bereitet eine zehnjährige Schutzstrategie für Orang-Utans vor ([The Star/Jakarta Post, 30.08.2026](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/08/30/as-forests-fragment-arboreal-bridges-offer-indonesia039s-orangutans-a-lifeline)), und die Stiftung YEL prüft Baumkronenbrücken im Batang-Toru-Gebiet, der Heimat des Tapanuli-Orang-Utans ([Mongabay Indonesia, 12.09.2026](https://www.mongabay.co.id/2026/09/12/harapan-baru-penyelamatan-orangutan-tapanuli-lewat-jembatan-arboreal/)). Eine weitere Orang-Utan-Überquerung ist uns seit Juni nicht bekannt geworden.
+
+**Zu den Seepferdchen** in Sydney gibt es nichts Neues; die Projektseite des Instituts nennt als jüngste Auswilderung weiterhin die vom Juli 2023 ([SIMS](https://sims.org.au/research/sydney-seahorse-project)).
+
+**Das Lausitzer Seenland** wuchs weiter zusammen: Seit Ende Juni sind fünf Seen, darunter der Sedlitzer, durch schiffbare Kanäle verbunden ([rbb, 29.06.2026](https://www.rbb24.de/panorama/beitrag/2026/06/lausitzer-seenland-verbund-fuenf-seen.html)). Was die Sanierung weiter kostet und warum der Sedlitzer See gekalkt werden muss, steht in der [[GoodNews/Good News - Gute Nachrichten November 2026|November-Ausgabe]].
+
+**Das Greifswalder Plasma** sollte bis Jahresende in der Universitätsmedizin und den umliegenden Kliniken ankommen, später vielleicht in ganz Norddeutschland ([NDR, 09.05.2026](https://www.ndr.de/nachrichten/info/greifswald-forscher-entwickeln-universell-einsetzbares-blutplasma,blutplasma-162.html)). Ob das geschehen ist, ließ sich bis heute nicht belegen.
+
+**Coartem Baby** steht seit September in den Malaria-Leitlinien der WHO. Bis Juni war es in elf Ländern registriert, und die Präqualifikation erlaubt den Einkauf über die internationalen Geldgeber ([MMV, 15.09.2026](https://www.mmv.org/news-resources-search/who-guidelines-malaria-now-include-coartemr-baby-newborns-and-young-infants)). Wie viel davon schon gekauft wurde, haben wir nicht gefunden.
+
+**Bei den Malaria-Impfstoffen** zeigte sich, was die Note im Juni befürchtete: Geldnot hatte Gavi gezwungen, die Unterstützung auf 70 % der berechtigten Kinder zu senken. Mit bis zu 214 Millionen Dollar von GiveWell soll sie wieder auf 85 % steigen, wenn der Gavi-Vorstand im Dezember zustimmt ([Gavi, 27.11.2026](https://www.gavi.org/news/media-room/major-new-funding-announced-gavis-malaria-vaccine-programme)). Zugleich handelten Gavi und UNICEF für den Impfstoff RTS,S einen Preis von 5,50 Euro je Dosis aus, rund 40 % weniger, gültig ab bestimmten Fertigungszielen ([UNICEF, 22.10.2026](https://www.unicef.org/press-releases/gavi-and-unicef-secure-lower-malaria-vaccine-price-saving-us50-million-childhood)). Der neue Welt-Malariabericht der WHO erscheint am 9. Dezember ([WHO](https://www.who.int/teams/global-malaria-programme/reports/world-malaria-report-2026)).
+
+**Bei der Geothermie** liegen Erfolg und Rückschlag nebeneinander, und beide betreffen genau die zwei Systeme aus dem Video. Fervo in Utah, das Gestein künstlich aufbricht, speist seit dem 24. September aus dem ersten von drei Blöcken der ersten Ausbaustufe seines Kraftwerks Cape Station 33 Megawatt ins Netz, seit Ende September im kommerziellen Betrieb ([Fervo, 30.09.2026](https://fervoenergy.com/fervo-energy-declares-commercial-operation-at-cape-station-ahead-of-schedule-leading-the-race-for-next-generation-geothermal-energy/)). Eavor dagegen, das im bayerischen Geretsried geschlossene Rohrschleifen baute wie beim ersten System aus dem Video, erreichte dort nur 0,5 bis 2 Megawatt und lieferte praktisch keinen Strom ins Netz; im Oktober zog die Firma die Bohrtürme ab ([Geothermal Canada, 21.10.2026](https://www.geothermalcanada.org/news/2026/10/21/current-status-of-geretsried-geothermal-project)). Einen eigenen Geothermie-Aktionsplan, wie ihn der Branchenverband EGEC und die EU-Energieminister für das erste Quartal 2026 gefordert hatten ([EGEC](https://www.egec.org/media-publications/geothermal-strategy-and-action-plan/)), haben wir bei der Kommission nicht gefunden; die EU trat auf der Klimakonferenz im November der Initiative Global Geothermal Ambition 2050 bei ([EU-Kommission](https://energy.ec.europa.eu/topics/renewable-energy/geothermal-energy_en)). Das „könnte“ aus der Note steht also noch.
+
+---
+
 ## Faktencheck
 
 > [!success] Bestätigt — Ecosia: 250 Millionen Bäume
 > Ecosia hat zum Earth Day 2026 die Marke von 250 Mio. Bäumen erreicht, über 1.600 heimische Baumarten gepflanzt (davon 144 bedrohte) und nennt 1 Milliarde als Fernziel. Gezählt werden nur Bäume, die älter als drei Jahre sind — die Zahl ist also eher konservativ als geschönt. Quelle: [Ecosia-Blog](https://blog.ecosia.org/250-million-trees/) · [Good News Network](https://www.goodnewsnetwork.org/250-millionth-tree-planted-by-this-tree-planting-search-engine-just-ahead-of-earth-day/)
 
 > [!success] Bestätigt — Saubere Energie deckt das gesamte Nachfragewachstum
-> Laut Ember stieg die globale Stromnachfrage 2025 um 849 TWh, die kohlenstoffarme Erzeugung legte um 887 TWh zu — die fossile Erzeugung fiel um 0,2 %. Solar wuchs um 30 % (Rekord +636 TWh), Wind+Solar deckten 99 % des Nachfragezuwachses, Erneuerbare überholten erstmals die Kohle (33,8 % vs. 33,0 %). Präzisierung: Die Zahlen sind das Kalenderjahr 2025 (Bericht „2026"), nicht 2024. Die Einzelangabe „Wind +165 GW / 200 Mio. Haushalte" ließ sich nicht 1:1 verifizieren — Ember weist Wind-*Erzeugung* +205 TWh aus. Quelle: [Ember Global Electricity Review 2026](https://ember-energy.org/latest-insights/global-electricity-review-2026/) · [Carbon Brief](https://www.carbonbrief.org/clean-energy-pushes-fossil-fuel-power-into-reverse-for-first-time-ever/)
+> Laut Ember stieg die globale Stromnachfrage 2025 um 849 TWh, die kohlenstoffarme Erzeugung legte um 887 TWh zu — die fossile Erzeugung fiel um 0,2 %. Solar wuchs um 30 % (Rekord +636 TWh), Wind+Solar deckten 99 % des Nachfragezuwachses, Erneuerbare überholten erstmals die Kohle (33,8 % vs. 33,0 %). Präzisierung: Die Zahlen sind das Kalenderjahr 2025 (Bericht „2026"), nicht 2024. Gefallen war die fossile Erzeugung schon öfter, laut Ember erst zum fünften Mal in diesem Jahrhundert, aber erstmals wegen des Umbaus zu sauberer Energie statt durch eine Krise (so Ember bei Carbon Brief). Die 165 GW neue Windleistung 2025 bestätigt der Branchenverband GWEC als Rekord, 40 % mehr als im Vorjahr ([GWEC, 20.04.2026](https://gwec.net/news/global-wind-installations-rise-record-40-as-industry-charts-way-out-of-energy-crisis)); die „200 Mio. Haushalte" rechnet das Video selbst, ohne Quelle. *Ergänzt am 06.12.2026: Hier stand bisher, die 165 GW ließen sich nicht verifizieren.* Quelle: [Ember Global Electricity Review 2026](https://ember-energy.org/latest-insights/global-electricity-review-2026/) · [Carbon Brief](https://www.carbonbrief.org/clean-energy-pushes-fossil-fuel-power-into-reverse-for-first-time-ever/)
 
 > [!success] Bestätigt — Orang-Utan nutzt Seilbrücke
-> Erstmals gefilmt, wie ein Sumatra-Orang-Utan eine künstliche Kronendach-Seilbrücke über die Lagan–Pagindar-Straße (Pakpak Bharat) nutzt — eine von fünf Brücken, rund zwei Jahre per Kamerafalle überwacht. Die Straße zerschneidet den Lebensraum von ~350 Orang-Utans. Quelle: [CBS News](https://www.cbsnews.com/news/sumatra-orangutan-canopy-bridge-cross-road-indonesia-world-first/) · [Smithsonian Magazine](https://www.smithsonianmag.com/smart-news/watch-the-first-known-video-of-a-sumatran-orangutan-crossing-a-human-made-wildlife-bridge-in-the-treetops-180988637/)
+> Erstmals gefilmt, wie ein Sumatra-Orang-Utan eine künstliche Kronendach-Seilbrücke über die Lagan–Pagindar-Straße (Pakpak Bharat) nutzt — eine von fünf Brücken, rund zwei Jahre per Kamerafalle überwacht. Die Straße zerschneidet den Lebensraum von ~350 Orang-Utans. Präzisierung: Gefilmt wurde die Überquerung schon am 14.12.2025, veröffentlicht im April 2026. Im Dezember 2025 nutzten zwei Orang-Utans die Brücken, unabhängig voneinander; insgesamt zählte die Naturschutzorganisation TaHuKah von März 2025 bis März 2026 auf den fünf Brücken 374 Querungen von 14 Arten ([The Star/Jakarta Post, 30.08.2026](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/08/30/as-forests-fragment-arboreal-bridges-offer-indonesia039s-orangutans-a-lifeline)). Quelle: [CBS News](https://www.cbsnews.com/news/sumatra-orangutan-canopy-bridge-cross-road-indonesia-world-first/) · [Smithsonian Magazine](https://www.smithsonianmag.com/smart-news/watch-the-first-known-video-of-a-sumatran-orangutan-crossing-a-human-made-wildlife-bridge-in-the-treetops-180988637/)
 
 > [!success] Bestätigt — Weißes Seepferdchen, Sydney Harbour
 > White's Seahorse (*Hippocampus whitei*) ist als „endangered" gelistet, mit lokalen Rückgängen bis ~90 %. Die Aufzucht im Labor hebt die Überlebensrate der Jungtiere von ~1 % auf ~20 %. Beim Seepferdchen trägt und gebiert das Männchen. „Seahorse hotels" und die Planet-Wild-Mission (bis zu 500 freigesetzte Jungtiere, 3 neue Hotels, 500 m² wiederhergestelltes Seegras) sind belegt. Quelle: [Planet Wild Mission 25](https://planetwild.com/missions/25-saving-seahorses) · [Sydney Institute of Marine Science](https://sims.org.au/research/sydney-seahorse-project)
 
 > [!success] Bestätigt — Lausitzer Tagebaue → Europas größte Seenlandschaft
-> Das Lausitzer Seenland ist Europas größte künstliche Wasserlandschaft: 23 Bergbau-Folgeseen, der letzte (Sedlitzer See) öffnet Ende April 2026 zum Baden. Endgröße ~144 km². Die „~800.000 Besucher" stammen aus den Kanal-Quellen und ließen sich nicht zusätzlich gegenprüfen. Die „~15 Mrd. $ Kosten" halten für die Lausitz nicht: Dort hat die Bergbausanierung laut LMBV bisher rund 7 Mrd. € gekostet; die 13,8 Mrd. € für die LMBV insgesamt schließen die mitteldeutschen Reviere ein, und für die kommenden 25 Jahre rechnet sie mit weiteren 4,8 Mrd. € ([Euronews, 14.04.2026](https://de.euronews.com/2026/04/14/comer-see-europa-groesste-seenlandschaft-lausitz)). *Korrigiert am 22.11.2026: Hier stand bisher, die 15 Mrd. $ seien plausibel.* Quelle: [Euronews](https://www.euronews.com/2026/04/14/almost-like-lake-como-germany-transforms-former-coal-mines-into-europes-largest-lake-lands) · [Lusatian Lake District (Wikipedia)](https://en.wikipedia.org/wiki/Lusatian_Lake_District)
+> Das Lausitzer Seenland ist Europas größte künstliche Wasserlandschaft: 23 Bergbau-Folgeseen nach Euronews (der rbb zählt allein in Brandenburg 25), der letzte große, der Sedlitzer See, wurde am 24.04.2026 freigegeben, laut Sanierungsgesellschaft LMBV „in Teilen“ ([rbb, 24.04.2026](https://www.rbb24.de/panorama/beitrag/2026/04/brandenburg-lausitz-seenland-sedlitzer-see-freigegeben.html)). Endgröße ~144 km². Die „~800.000 Besucher" stammen aus den Kanal-Quellen und ließen sich nicht zusätzlich gegenprüfen. Die „~15 Mrd. $ Kosten" halten für die Lausitz nicht: Dort hat die Bergbausanierung laut LMBV bisher rund 7 Mrd. € gekostet; die 13,8 Mrd. € für die LMBV insgesamt schließen die mitteldeutschen Reviere ein, und für die kommenden 25 Jahre rechnet sie mit weiteren 4,8 Mrd. € ([Euronews, 14.04.2026](https://de.euronews.com/2026/04/14/comer-see-europa-groesste-seenlandschaft-lausitz)). *Korrigiert am 22.11.2026: Hier stand bisher, die 15 Mrd. $ seien plausibel.* Quelle: [Euronews](https://www.euronews.com/2026/04/14/almost-like-lake-como-germany-transforms-former-coal-mines-into-europes-largest-lake-lands) · [Lusatian Lake District (Wikipedia)](https://en.wikipedia.org/wiki/Lusatian_Lake_District)
+
+> [!danger] Falsch — „bis 1992 waren alle Tagebaue stillgelegt“
+> Viele Tagebaue der DDR in der Lausitz schlossen Anfang der Neunzigerjahre; die LMBV übernahm damals 19 Tagebaugebiete zur Sanierung (Euronews). Abgebaut wird aber bis heute: Welzow-Süd, Nochten und Reichwalde fördern weiter, in Jänschwalde endete die Förderung erst vor rund zwei Jahren ([Neue Lausitz, 10.02.2026](https://neuelausitz.de/2026/02/10/jaenschwalde-nochten-welzow-was-wird-aus-den-tagebauen/)). Der Betreiber LEAG will in Welzow-Süd noch bis 2030 Kohle fördern ([rbb, 22.01.2026](https://www.rbb24.de/wirtschaft/beitrag/2026/01/leag-ende-tagebau-welzow-sued-cottbus-2030.html)). Der Satz im Video macht aus der Seenlandschaft einen abgeschlossenen Ausstieg, der noch nicht stattgefunden hat. *Ergänzt am 06.12.2026.*
 
 > [!success] Bestätigt — Universelles Blutplasma (mit Ortskorrektur)
-> Der Befund stimmt, der gesprochene Ort nicht: Das Verfahren stammt nicht aus Graz, sondern von der Universitätsmedizin Greifswald — womit das „German scientists" des Videos korrekt ist und „University Hospital of Graz" der Versprecher. Forschungsleiterin ist PD Dr. Konstanze Aurich. Antikörper werden an wenige Erythrozyten gebunden und mit diesen aus dem Plasma entfernt; zugelassen vom Paul-Ehrlich-Institut. Nuance: ~0,6 % betrifft AB-*negativ* (AB insgesamt ~4 %). Quelle: [bionity.com](https://www.bionity.com/en/news/1188476/)
+> Der Befund stimmt, der gesprochene Ort nicht: Das Verfahren stammt nicht aus Graz, sondern von der Universitätsmedizin Greifswald — womit das „German scientists" des Videos korrekt ist und „University Hospital of Graz" der Versprecher. Forschungsleiterin ist PD Dr. Konstanze Aurich. Antikörper werden an wenige Erythrozyten gebunden und mit diesen aus dem Plasma entfernt. Zugelassen hat das Paul-Ehrlich-Institut nicht bloß ein Verfahren, sondern das Plasma als Arzneimittel: „Gefrorenes Isoagglutinin-abgereichertes Frischplasma“, Inhaber Universitätsmedizin Greifswald, Zulassung vom 20.02.2026 ([PEI-Datenbank](https://www.pei.de/SharedDocs/arzneimittel/am-aus-blut/plasmen-alle/PEI-H-12197-01-1.html)). Nuance: Die 0,6 % im Video passen nur zu AB-*negativ* (laut Amerikanischem Roten Kreuz unter 1 %); Blutgruppe AB insgesamt haben rund 4 % der US-Amerikaner, und AB-Spender können allen Blutgruppen Plasma geben ([American Red Cross](https://www.redcrossblood.org/donate-blood/blood-types/ab-blood-type.html)). Quelle: [bionity.com](https://www.bionity.com/en/news/1188476/)
 
 > [!success] Bestätigt — WHO-Präqualifikation Malaria-Mittel für Säuglinge
-> Die WHO präqualifizierte am 24.04.2026 erstmals ein Malaria-Mittel speziell für Neugeborene/Säuglinge von 2–5 kg (Novartis „Coartem Baby", mit Medicines for Malaria Venture; Hersteller Schweiz) und ergänzte neue Schnelltests. Datums-Korrektur: Swissmedic-Zulassung Juli 2025 (nicht 2024), Ghana-Start Oktober 2025 — die Jahre im Video sind um eins zu früh, ohne strategischen Wert. Quelle: [WHO 24.04.2026](https://www.who.int/news/item/24-04-2026-who-prequalifies-first-ever-malaria-treatment-for-newborns-and-infants-adds-new-diagnostic-tests) · [Novartis](https://www.novartis.com/news/media-releases/novartis-receives-approval-first-malaria-medicine-newborn-babies-and-young-infants)
+> Die WHO präqualifizierte am 24.04.2026 erstmals ein Malaria-Mittel speziell für Neugeborene/Säuglinge von 2–5 kg (Novartis „Coartem Baby", mit Medicines for Malaria Venture; Hersteller Schweiz) und hatte am 14.04.2026 drei neue Schnelltests präqualifiziert. Datums-Korrektur: Swissmedic-Zulassung Juli 2025 (nicht 2024), Ghana-Start Oktober 2025 — die Jahre im Video sind um eins zu früh, ohne strategischen Wert. Quelle: [WHO 24.04.2026](https://www.who.int/news/item/24-04-2026-who-prequalifies-first-ever-malaria-treatment-for-newborns-and-infants-adds-new-diagnostic-tests) · [Novartis](https://www.novartis.com/news/media-releases/novartis-receives-approval-first-malaria-medicine-newborn-babies-and-young-infants)
+
+> [!warning] Vereinfacht — „rettet Millionen Babys“
+> Mit diesem Satz beginnt das Video. WHO und Novartis sprechen von einer Behandlungslücke, die sich schließt, für „rund 30 Millionen Babys“, die jedes Jahr in Malariagebieten Afrikas geboren werden; eine Zahl geretteter Leben nennen beide nicht ([WHO, 24.04.2026](https://www.who.int/news/item/24-04-2026-who-prequalifies-first-ever-malaria-treatment-for-newborns-and-infants-adds-new-diagnostic-tests)). Die 30 Millionen sind die Kinder, die gefährdet sind, nicht die, die erkranken: In einer großen Erhebung in Westafrika waren 3,4 bis 18,4 % der Säuglinge unter sechs Monaten infiziert, und die Daten zu so kleinen Babys sind nach Novartis äußerst begrenzt. Malaria tötete 2023 nach WHO-Daten insgesamt 597.000 Menschen, etwa drei von vier Toten in Afrika waren unter fünf Jahre alt ([Novartis, 08.07.2025](https://www.novartis.com/news/media-releases/novartis-receives-approval-first-malaria-medicine-newborn-babies-and-young-infants)). Das neue Mittel ist für die Kleinsten unter fünf Kilo gedacht, also für einen Teil davon. Die Lücke ist echt, „Millionen“ ist Leppins Versprechen. Auch die „Zusätze gegen Nebenwirkungen“ finden sich bei Novartis nicht: Dort ist von einem neuen Verhältnis und einer neuen Dosis von Artemether und Lumefantrin die Rede. *Ergänzt am 06.12.2026.*
 
 > [!success] Bestätigt — Malaria-Impfstoffe wirken
-> Gavi belegt: 25 afrikanische Länder haben Malaria-Impfstoffe (RTS,S/R21) seit 2024 eingeführt, über 50 Mio. Dosen verteilt. Kenia, Malawi, Ghana und Kamerun melden deutliche Rückgänge schwerer Fälle; >70 % Schutz im ersten Jahr bei saisonaler Gabe. In Burkina Faso fielen Malaria-Tote bei unter-5-Jährigen um ~50 % binnen eines Jahres. Quelle: [Gavi](https://www.gavi.org/vaccineswork/malaria-vaccines-are-working-we-cannot-afford-lose-momentum)
+> Gavi belegt: 25 afrikanische Länder haben Malaria-Impfstoffe (RTS,S/R21) seit 2024 eingeführt, über 50 Mio. Dosen verteilt. Kenia, Malawi, Ghana und Kamerun melden deutliche Rückgänge schwerer Fälle. Die „über 70 % Wirksamkeit im ersten Jahr“ gelten, wenn vor der Regenzeit geimpft wird. Das Ziel: in den nächsten fünf Jahren 50 Mio. weitere Kinder vollständig impfen. Quelle: [Gavi](https://www.gavi.org/vaccineswork/malaria-vaccines-are-working-we-cannot-afford-lose-momentum) (Meinungsbeitrag der Gavi-Chefin Sania Nishtar)
+
+> [!warning] Vereinfacht — Burkina Faso: „Malaria-Tote bei Kleinkindern halbiert“
+> Leppins Quelle, der Beitrag von Gavi-Chefin Nishtar, schreibt unscharf: Bei unter Fünfjährigen seien die Rückgänge besonders stark gewesen, „insgesamt“ seien die Malaria-Todesfälle um rund 50 % gefallen. Gavis eigener Landesbericht nennt nach Zahlen des Gesundheitsministers: Malaria-Tote insgesamt von 3.523 (2024) auf 1.979 (2025), minus 44 %; bei unter Fünfjährigen Fälle minus 39 %, Todesfälle minus mehr als 40 %. Es sind landesweit erfasste Zahlen, und der Rückgang geht nicht auf die Impfung allein zurück, sondern auf sie zusammen mit den übrigen Maßnahmen gegen Malaria ([Gavi, 24.04.2026](https://www.gavi.org/vaccineswork/two-years-after-introduction-malaria-vaccine-burkina-faso-celebrates-its-impact)). Der Befund bleibt stark, die Halbierung ist aufgerundet. *Korrigiert am 06.12.2026: Hier stand bisher, die −50 % bei Kleinkindern seien bestätigt.*
 
 > [!warning] Vereinfacht — Geothermie könnte 42 % ersetzen
 > Die Kernzahl stimmt, ist aber modelliertes Potenzial, nicht gebaute Kapazität — bei einem konstruktiven Format die typische Über-Optimismus-Stelle. Ember rechnet: ~43 GW Enhanced Geothermal unter 100 €/MWh könnten ~301 TWh/Jahr liefern = ~42 % der *EU*-Kohle-/Gas-Erzeugung 2025 (nicht „Europas" gesamt). Es ist eine Was-wäre-wenn-Analyse bei langen Genehmigungszeiten, kein Ausbaupfad. Quelle: [Ember — Hot stuff: Geothermal energy in Europe](https://ember-energy.org/latest-insights/hot-stuff-geothermal-energy-in-europe/) · [Euronews](https://www.euronews.com/2026/02/19/geothermal-energy-could-replace-42-of-eus-fossil-electricity-which-nation-has-the-most-pot)
@@ -262,7 +297,7 @@ Direkte Fortsetzung der Monatsserie. Der Energiewende-Strang zieht sich durch: W
 
 ### → [[Good News - Gute Nachrichten Mai 2026 Teil 2]]
 
-Gesundheits-Parallele: Mai meldete Chiles Lepra-Elimination und −60 % Kindersterblichkeit seit 1990, Juni das Malaria-Doppel (Säuglingsmedikament + wirkende Impfstoffe, Burkina Faso −50 %). Beide Ausgaben zeigen denselben Befund — die globale Kindersterblichkeit fällt durch unspektakuläre, skalierbare Interventionen.
+Gesundheits-Parallele: Mai meldete Chiles Lepra-Elimination und −60 % Kindersterblichkeit seit 1990, Juni das Malaria-Doppel (Säuglingsmedikament + wirkende Impfstoffe, in Burkina Faso über 40 % weniger Malaria-Tote bei Kleinkindern). Beide Ausgaben zeigen denselben Befund — die globale Kindersterblichkeit fällt durch unspektakuläre, skalierbare Interventionen.
 
 ### → [[Maren Urner — Radikal hoffnungsvoll]]
 
@@ -270,7 +305,7 @@ Urner liefert das neurokognitive Fundament des ganzen GoodNews-Formats: Negativi
 
 ### → [[ARTE — Woher bekommen wir saubere Energie? (Gute Nachrichten vom Planeten)]]
 
-Schwesterformat aus derselben „Gute Nachrichten"-Tradition — ebenfalls erneuerbare Energie als Erfolgsgeschichte erzählt. Beide bündeln konkrete Lösungen (Solar, Wind, Geothermie) statt Klimaresignation und teilen die Haltung: die Energiewende läuft bereits, man muss nur hinsehen.
+Schwesterformat aus derselben „Gute Nachrichten"-Tradition — ebenfalls erneuerbare Energie als Erfolgsgeschichte erzählt. Beide bündeln konkrete Lösungen statt Klimaresignation, ARTE von unten: Biogas, ein Energiedorf, Solar, Wind und teilen die Haltung: die Energiewende läuft bereits, man muss nur hinsehen.
 
 ### → [[Tim Meyer und Jan Hegenberg — China Energiewende]]
 
@@ -278,11 +313,11 @@ Direkte Vertiefung von Erfolgsmeldung 2: Erneuerbare decken erstmals das gesamte
 
 ### → [[erneuerbare tv — Sommerwaerme im Erdreich]]
 
-Konkretisiert Erfolgsmeldung 9 (Geothermie der nächsten Generation): MEFA in Kupferzell zeigt Erdwärme-Speicherung als reale, gasfreie Grundlast zu 2,5 ct/kWh — der Praxisbeleg dafür, dass Geothermie nicht Zukunftsmusik, sondern bereits Betriebsrealität ist.
+Die kleine, schon gebaute Verwandte von Erfolgsmeldung 9, so unsere Brücke: MEFA in Kupferzell lagert Sommerwärme im oberflächennahen Erdreich ein und heizt damit ohne Gasanschluss, nach eigenen Angaben zu 2,5 ct/kWh Wärme. Das ist keine Tiefengeothermie und kein Strom, aber es zeigt, dass Wärme aus dem Boden schon Betriebsrealität ist, während die tiefen Systeme noch gebaut werden.
 
 ### → [[Breaking Lab — CO2-Geothermie und Factor 2 Energy]]
 
-Zweite Säule zu Erfolgsmeldung 9: Beautemps stellt Next-Gen-Geothermie vor, die zugleich Strom erzeugt und CO₂ speichert. Ergänzt Leppins „könnte 42 % von Europas Kohle/Gas ersetzen" um die technologische Funktionsweise grundlastfähiger Geothermie.
+Zweite Säule zu Erfolgsmeldung 9: Jacob Beautemps stellt eine Geothermie der nächsten Generation vor, die laut der Firma Factor 2 Energy zugleich Strom erzeugen und CO₂ im Gestein speichern soll; ein Demonstrationskraftwerk ist erst in Planung. Ergänzt Leppins „könnte 42 % von Europas Kohle/Gas ersetzen" um die technologische Funktionsweise grundlastfähiger Geothermie.
 
 ### → [[Mark Benecke — Umwelt-Messungen Sommer 2026]]
 
@@ -294,11 +329,11 @@ Philosophischer Unterbau für die Naturschutz-Meldungen (Orang-Utan-Seilbrücke,
 
 ### → [[Good News - Gute Nachrichten August 2026]]
 
-Fortsetzung der Monatsserie. Die hier gemeldete 10-%-Ozean-Marke bekommt im August ihr nächstes Puzzlestück (PNG-Reservat in UK-Größe), und der Energiewende-Faden läuft weiter: Auf die gekippte globale Bilanz folgt der US-Solarboom, der politischen Gegenwind übersteht.
+Fortsetzung der Monatsserie. Der Naturschutz-Faden wird größer: Auf Seilbrücke und Seepferdchen-Hotels folgt ein Meeresschutzgebiet in Papua-Neuguinea fast von der Größe Großbritanniens, mit dem erstmals mehr als zehn Prozent des Weltozeans geschützt sind. Und der Energiewende-Faden läuft weiter: Auf die gekippte globale Bilanz folgt der US-Solarboom, der politischen Gegenwind übersteht.
 
 ### → [[GoodNews/Good News - Gute Nachrichten August 2026 Teil 2|Good News — Gute Nachrichten August 2026 Teil 2]]
 
-Das Brücken-Leitmotiv dieser Ausgabe, ins Große gezogen: Eine Grünbrücke in Idaho senkt Wildunfälle um über achtzig Prozent, und die erste globale Karte der Mykorrhiza-Pilze zeigt ein Verbindungsnetz, das immer schon da war und nur zerrissen wurde. Dieselbe Figur, andere Größenordnung.
+Das Brücken-Leitmotiv dieser Ausgabe, ins Große gezogen: Eine Grünbrücke in Idaho soll Wildunfälle um achtzig Prozent senken (eine Prognose, gemessen ist es noch nicht, wie die Note zeigt), und die erste globale Karte der Mykorrhiza-Pilze zeigt ein Verbindungsnetz, das immer schon da war und nur zerrissen wurde. Dieselbe Figur, andere Größenordnung.
 
 ### → [[GoodNews/Good News - Gute Nachrichten September 2026|Good News — Gute Nachrichten September 2026]]
 

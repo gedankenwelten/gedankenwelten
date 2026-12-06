@@ -310,7 +310,7 @@ Die Naturschutzorganisation RSPB räumte die Plantagen ab, ließ die Heide zurü
 
 ### → [[Good News - Gute Nachrichten Juni 2026]]
 
-Direkte Fortsetzung der Monatsserie — mit einem seltenen Fall von Serien-Gedächtnis: Die Juni-Ausgabe meldete die 10-%-Ozean-Marke und das 30x30-Ziel, der August zeigt das nächste Puzzlestück (PNG-Reservat in UK-Größe). Auch der Energiewende-Längsschnitt läuft weiter: Juni die global gekippte Bilanz, August der US-Solarboom, der politischen Gegenwind übersteht.
+Direkte Fortsetzung der Monatsserie. Der Naturschutz-Faden wird größer: Im Juni waren es eine Seilbrücke für Orang-Utans und Seepferdchen-Hotels in Sydney, im August ist es ein Reservat fast von der Größe Großbritanniens, mit dem die 10-%-Ozean-Marke fällt. Auch der Energiewende-Längsschnitt läuft weiter: Juni die global gekippte Bilanz, August der US-Solarboom, der politischen Gegenwind übersteht.
 
 ### → [[Good News - Gute Nachrichten April 2026]]
 
