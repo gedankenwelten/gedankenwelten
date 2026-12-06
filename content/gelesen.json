@@ -9,14 +9,14 @@
    "aufrufe": 94
   },
   {
+   "pfad": "/DenkerVita/Mark-Reicher",
+   "leser": 79,
+   "aufrufe": 88
+  },
+  {
    "pfad": "/DenkerVita/Lucie-Kluge",
    "leser": 79,
    "aufrufe": 85
-  },
-  {
-   "pfad": "/DenkerVita/Mark-Reicher",
-   "leser": 78,
-   "aufrufe": 87
   },
   {
    "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -44,14 +44,14 @@
    "aufrufe": 42
   },
   {
+   "pfad": "/DenkerVita/Der-Dara",
+   "leser": 27,
+   "aufrufe": 29
+  },
+  {
    "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
    "leser": 26,
    "aufrufe": 26
-  },
-  {
-   "pfad": "/DenkerVita/Der-Dara",
-   "leser": 25,
-   "aufrufe": 27
   },
   {
    "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
@@ -119,11 +119,6 @@
    "aufrufe": 14
   },
   {
-   "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
-   "leser": 9,
-   "aufrufe": 14
-  },
-  {
    "pfad": "/DenkerVita/Marcant",
    "leser": 9,
    "aufrufe": 11
@@ -132,6 +127,11 @@
    "pfad": "/DenkerVita/Sascha-Chaimowicz",
    "leser": 9,
    "aufrufe": 10
+  },
+  {
+   "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
+   "leser": 8,
+   "aufrufe": 13
   },
   {
    "pfad": "/Denker/Rainer-Mausfeld-Warum-schweigen-die-Lämmer",
@@ -320,8 +320,8 @@
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 26,
-     "aufrufe": 29
+     "leser": 27,
+     "aufrufe": 30
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
@@ -329,13 +329,13 @@
      "aufrufe": 20
     },
     {
-     "pfad": "/DenkerVita/Stephan-Bartunek",
+     "pfad": "/DenkerVita/Der-Dara",
      "leser": 14,
-     "aufrufe": 14
+     "aufrufe": 16
     },
     {
-     "pfad": "/DenkerVita/Der-Dara",
-     "leser": 12,
+     "pfad": "/DenkerVita/Stephan-Bartunek",
+     "leser": 14,
      "aufrufe": 14
     },
     {
@@ -619,14 +619,14 @@
      "aufrufe": 94
     },
     {
+     "pfad": "/DenkerVita/Mark-Reicher",
+     "leser": 79,
+     "aufrufe": 88
+    },
+    {
      "pfad": "/DenkerVita/Lucie-Kluge",
      "leser": 79,
      "aufrufe": 85
-    },
-    {
-     "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 78,
-     "aufrufe": 87
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -654,14 +654,14 @@
      "aufrufe": 42
     },
     {
+     "pfad": "/DenkerVita/Der-Dara",
+     "leser": 27,
+     "aufrufe": 29
+    },
+    {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
      "leser": 26,
      "aufrufe": 26
-    },
-    {
-     "pfad": "/DenkerVita/Der-Dara",
-     "leser": 25,
-     "aufrufe": 27
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
@@ -729,11 +729,6 @@
      "aufrufe": 14
     },
     {
-     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
-     "leser": 9,
-     "aufrufe": 14
-    },
-    {
      "pfad": "/DenkerVita/Marcant",
      "leser": 9,
      "aufrufe": 11
@@ -742,6 +737,11 @@
      "pfad": "/DenkerVita/Sascha-Chaimowicz",
      "leser": 9,
      "aufrufe": 10
+    },
+    {
+     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
+     "leser": 8,
+     "aufrufe": 13
     },
     {
      "pfad": "/Denker/Rainer-Mausfeld-Warum-schweigen-die-Lämmer",
@@ -930,8 +930,8 @@
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 183,
-     "aufrufe": 198
+     "leser": 184,
+     "aufrufe": 199
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
@@ -970,8 +970,8 @@
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
-     "leser": 41,
-     "aufrufe": 46
+     "leser": 43,
+     "aufrufe": 48
     },
     {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
@@ -1235,8 +1235,8 @@
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 183,
-     "aufrufe": 198
+     "leser": 184,
+     "aufrufe": 199
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
@@ -1275,8 +1275,8 @@
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
-     "leser": 41,
-     "aufrufe": 46
+     "leser": 43,
+     "aufrufe": 48
     },
     {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
@@ -1530,8 +1530,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 69,
-     "aufrufe": 69
+     "leser": 70,
+     "aufrufe": 70
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -1565,8 +1565,8 @@
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
-     "leser": 21,
-     "aufrufe": 21
+     "leser": 23,
+     "aufrufe": 23
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
@@ -1624,11 +1624,6 @@
      "aufrufe": 10
     },
     {
-     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
-     "leser": 8,
-     "aufrufe": 8
-    },
-    {
      "pfad": "/Zeitgeist/Energiesubventionen-Deutschland-Atomkraft-vs.-Erneuerbare-Energien",
      "leser": 7,
      "aufrufe": 7
@@ -1640,6 +1635,11 @@
     },
     {
      "pfad": "/DenkerVita/Ralf-Stockmann",
+     "leser": 7,
+     "aufrufe": 7
+    },
+    {
+     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
      "leser": 7,
      "aufrufe": 7
     },
