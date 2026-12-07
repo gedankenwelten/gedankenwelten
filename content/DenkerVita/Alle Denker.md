@@ -868,6 +868,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Robin Schmid|Robin Schmid]]** — Berliner YouTuber und Moderator (*Robin TV*, *Robin PV*), früher Radiomoderator und Sänger; erklärt Elektromobilität und Balkonkraftwerke als Infotainment („Spaß und Überzeugung“ statt Verzicht), Co-Host von *Alles wird Strom* — eng mit Branchenpartnern verbunden
 
+**[[DenkerVita/Henry Shukman|Henry Shukman]]** — Zen-Lehrer (Sanbō Zen) und Dichter, ersetzt in „Ursprüngliche Liebe“ die Erbsünde durch eine Liebe, die schon da ist, und ordnet die Meditation in vier Herbergen
 **[[DenkerVita/Tania Singer|Tania Singer]]** — Psychologin und Neurowissenschaftlerin (*1969), leitet das Social Neuroscience Lab der MPG in Berlin; unterscheidet Empathie von Mitgefühl und erforscht, wie sich das soziale Gehirn trainieren lässt (ReSource, CovSocial, Edu:Social)
 
 **[[DenkerVita/Andrew Ross Sorkin|Andrew Ross Sorkin]]** — Wirtschaftsjournalist, Kolumnist der New York Times, Gründer von DealBook und Moderator bei CNBC, der die Mächtigen der Wirtschaft befragt und dafür als Zugangsjournalist kritisiert wird.

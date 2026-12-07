@@ -6593,3 +6593,11 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Forschung (Nachbesprechung)** | [Gibson & Sutherland 2023](https://doi.org/10.1093/psquar/qqad037) · [Matthes u. a. 2018](https://doi.org/10.1177/0093650217745429) · [Robinson & Tannenberg 2019](https://doi.org/10.1177/2053168019856449) · [King, Pan & Roberts 2013](https://doi.org/10.1017/s0003055413000014) · [Allensbach 2021](https://www.ifd-allensbach.de/fileadmin/kurzberichte_dokumentationen/FAZ_Juni2021_Meinungsfreiheit.pdf) · [SEP, Republicanism](https://plato.stanford.edu/entries/republicanism/) |
 | **Notiz** | [[Denker/Ai Weiwei — Freiheit heisst Kampf]] · Vita [[DenkerVita/Ai Weiwei]] |
 | **Transkript** | `Gedankenwelten/Transkripte/AiWeiwei_JungNaiv_WGItghwalyE_Transkript.txt` (manuelle englische Untertitel, Abdeckung bis zum Ende; Sprecher am Standbild und per Stimmabdruck getrennt) |
+
+## Henry Shukman — Ursprüngliche Liebe (07.12.2026)
+
+| | |
+|---|---|
+| **Video** | [Ursprüngliche Liebe: Die 4 Wege zum Erwachen – scobel im Gespräch: Mit Henry Shukman](https://www.youtube.com/watch?v=8kVNTYpbwdc) — scobel, 06.08.2026, 66 Min., deutsche Einleitung, Gespräch englisch |
+| **Notiz** | [[Denker/Henry Shukman — Urspruengliche Liebe]] · Vita [[DenkerVita/Henry Shukman]] · Kairos 08.12. (Bodhi-Tag) |
+| **Transkript** | `Gedankenwelten/Transkripte/Shukman_Urspruengliche_Liebe_EN_Transkript.txt` (englische Autountertitel, Abdeckung bis zum Ende; Einleitung 0:00–3:07 aus `…_DE_Transkript.txt`) |

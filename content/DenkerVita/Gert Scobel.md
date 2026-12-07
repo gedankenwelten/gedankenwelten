@@ -133,5 +133,6 @@ Parteipolitisch tritt Scobel in den Notes nicht auf. Er hat aber über Politik g
 - [[Denker/Michael Hampe — Warum Debatten ueber KI und Willen truegen]] — Hackings Loopingeffekt, die KI als Spiegel unseres Vokabulars, Freiheit als Macht
 - [[Denker/Wolfram Eilenberger — Die größte Lüge der Philosophie]]
 - [[Geistesblitz/Rebecca Boehme — So trickst du dein Gehirn aus]]
+- [[Denker/Henry Shukman — Urspruengliche Liebe|Henry Shukman — Ursprüngliche Liebe]] — Gespräch mit seinem Zen-Lehrer über die vier Herbergen, die App und die Psychedelika
 
 **Im Panorama:** [[Panorama/Was bewirkt Meditation|Was bewirkt Meditation, und woran messen wir das?]]

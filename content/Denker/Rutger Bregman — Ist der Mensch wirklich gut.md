@@ -365,6 +365,10 @@ Freddy Leppin zieht aus derselben niederländischen Studie zum Fernsehen den Sch
 
 Der Gegenpol zum homo puppy: Mausfeld nennt den Menschen das einzige Lebewesen, dessen Aggression nicht selbstlimitierend ist. Die Forschung in seiner Note trennt ähnlich wie Bleischs Einwand hier: wenig spontane Wut, viel geplante Gewalt in der Gruppe, und die Selbstdomestikation, auf die Bregman baut, als Hypothese ohne Konsens.
 
+### → [[Denker/Henry Shukman — Urspruengliche Liebe|Henry Shukman — Ursprüngliche Liebe]]
+
+Gegen Bregmans „nützlichen christlichen Rest“ setzt der Zen-Lehrer Henry Shukman den Titel *Original Love*: Am Anfang stehe keine Schuld, sondern etwas wirklich Gutes. Den Gegensatz zwischen Ost und West nennt Shukman selbst „sehr schematisch“.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

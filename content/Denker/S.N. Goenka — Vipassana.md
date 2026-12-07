@@ -506,6 +506,10 @@ Fromm fordert die Konzentration „des ganzen Menschen" als Bedingung des Schöp
 
 Der Gegenpol aus dem eigenen Haus des Buddha: Ambedkars Navayana-Buddha „geht mit offenen Augen" und wirft den Meditierenden vor, es sich in der Kontemplation bequem zu machen, während die Kastenordnung steht. Die produktivste Reibung zu Goenkas „hundert Prozent" (→ [[#Hundert Prozent|Hundert Prozent]]): Erreicht der geschlossene Blick die Wurzel der Gewalt, oder braucht Befreiung den gehenden, predigenden Buddha?
 
+### → [[Denker/Henry Shukman — Urspruengliche Liebe|Henry Shukman — Ursprüngliche Liebe]]
+
+Goenkas „Raststätte auf halbem Wege“ hat im Zen eine Verwandte: Der Zen-Lehrer Henry Shukman nennt die Versenkung eine Herberge, die die Mühe hundertfach wert ist, aber nicht das Erwachen. Das Erwachen legt er auf eine zweite Spur, die sich nicht entwickeln lässt, weil sie immer schon da war; einen solchen zweiten Weg kennt Goenkas Technik nicht.
+
 ---
 
 ## Weiterdenken

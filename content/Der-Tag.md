@@ -33,8 +33,9 @@ hochgesetztes `aktualisiert:`.
 
 ## 2026-12-08 · Bodhi-Tag
 
-Heute gedenken viele buddhistische Schulen in Ostasien der Nacht, in der Siddhartha Gautama unter einer Pappelfeige erwachte. Er hatte Jahre harter Askese hinter sich gelassen und sich vorgenommen, sitzen zu bleiben, bis er die Wurzel des Leidens gefunden hätte. Im japanischen Zen heißt der Tag Rōhatsu, „achter Tag des zwölften Monats“: Mönche, Nonnen und Laien sitzen die Nacht davor in Meditation, und seit der Meiji-Zeit liegt er auf dem 8. Dezember. Andere Traditionen, auch die, aus der unsere Vipassana-Notes kommen, gedenken des Erwachens an Vesakh im Frühjahr. Die Notes erzählen, was in jener Nacht gesehen worden sein soll und wie man es heute übt.
+Heute gedenken das japanische Zen und viele Zen-Gruppen im Westen der Nacht, in der Siddhartha Gautama unter einer Pappelfeige erwachte; in China, Korea und Vietnam fällt der Tag auf den achten Tag des zwölften Mondmonats. Er hatte Jahre harter Askese hinter sich gelassen und sich vorgenommen, sitzen zu bleiben, bis er die Wurzel des Leidens gefunden hätte. Im japanischen Zen heißt der Tag Rōhatsu, „achter Tag des zwölften Monats“: Mönche, Nonnen und Laien sitzen die Nacht davor in Meditation, und seit der Meiji-Zeit liegt er auf dem 8. Dezember. Andere Traditionen, auch die, aus der unsere Vipassana-Notes kommen, gedenken des Erwachens an Vesakh im Frühjahr. Ein Zen-Lehrer erzählt, warum das, was unter dem Baum gefunden wurde, vorher schon da war; die anderen Notes, was in jener Nacht gesehen worden sein soll und wie man es heute übt.
 
+- [[Henry Shukman — Urspruengliche Liebe]]
 - [[Walther Ziegler — Buddha in 60 Minuten]]
 - [[S.N. Goenka — Vipassana]] — Goenka erzählt nach, was der Buddha in dieser Nacht gesehen habe: die Kette, an der aus einer Empfindung Verlangen wird, und die Lücke dazwischen
 - [[Matthieu Ricard — Glück, Mitgefühl und die Transformation des Geistes]] — der Molekularbiologe und Mönch erklärt Bodhi als Erwachtsein, nicht als Heiligkeit
