@@ -583,6 +583,11 @@ In Tania Singers Vortrag ist Ricard der Mönch im Hirnscanner, der nach bloßem 
 ### → [[Denker/Fred von Allmen — Dana, der innere Reichtum der Grosszuegigkeit#Der vergessene erste Pfeiler|Fred von Allmen — Dana, der innere Reichtum der Großzügigkeit]]
 
 Fred von Allmen erzählt Ricards Warnung aus der Mitte der westlichen Meditationsbewegung: Seine Generation habe mit Drogen und Meditation begonnen und erst spät entdeckt, dass in Asien Geben und Ethik vorangehen.
+
+### → [[Denker/Henry Shukman — Urspruengliche Liebe|Henry Shukman — Ursprüngliche Liebe]]
+
+Ricards blauer Himmel hinter den Wolken heißt bei dem Zen-Lehrer Henry Shukman „ursprüngliche Liebe“: etwas, das schon da ist und entdeckt werden will. Scobels Einwand, Achtsamkeit diene oft der Leistung, nennt Shukman berechtigt; seine eigene App hält er trotzdem für einen Gewinn.
+
 ---
 
 ## Weiterdenken

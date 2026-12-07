@@ -9,14 +9,14 @@
    "aufrufe": 101
   },
   {
+   "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
+   "leser": 82,
+   "aufrufe": 100
+  },
+  {
    "pfad": "/DenkerVita/Mark-Reicher",
    "leser": 82,
    "aufrufe": 91
-  },
-  {
-   "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-   "leser": 80,
-   "aufrufe": 97
   },
   {
    "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
@@ -239,6 +239,11 @@
    "aufrufe": 5
   },
   {
+   "pfad": "/Geistesblitz/Daniel-Jung-KI-hilft,-KI-hindert",
+   "leser": 5,
+   "aufrufe": 5
+  },
+  {
    "pfad": "/Zeitgeist/Ardalan-Ibrahim-Die-Partei-fuer-Losdemokratie",
    "leser": 5,
    "aufrufe": 5
@@ -297,11 +302,6 @@
    "pfad": "/Zeitgeist/Norio-GICON-Hoehenwindturm-revolutioniert-Windkraft",
    "leser": 4,
    "aufrufe": 5
-  },
-  {
-   "pfad": "/Denker/Edgar-Morin-Das-komplexe-Denken",
-   "leser": 4,
-   "aufrufe": 4
   }
  ],
  "zeitraeume": {
@@ -315,8 +315,8 @@
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 80,
-     "aufrufe": 97
+     "leser": 82,
+     "aufrufe": 100
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -429,6 +429,11 @@
      "aufrufe": 3
     },
     {
+     "pfad": "/Geistesblitz/Daniel-Jung-KI-hilft,-KI-hindert",
+     "leser": 3,
+     "aufrufe": 3
+    },
+    {
      "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
      "leser": 3,
      "aufrufe": 3
@@ -495,11 +500,6 @@
     },
     {
      "pfad": "/DenkerVita/Sabrina-Bernd",
-     "leser": 2,
-     "aufrufe": 2
-    },
-    {
-     "pfad": "/Geistesblitz/Daniel-Jung-KI-hilft,-KI-hindert",
      "leser": 2,
      "aufrufe": 2
     },
@@ -619,14 +619,14 @@
      "aufrufe": 101
     },
     {
+     "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
+     "leser": 82,
+     "aufrufe": 100
+    },
+    {
      "pfad": "/DenkerVita/Mark-Reicher",
      "leser": 82,
      "aufrufe": 91
-    },
-    {
-     "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 80,
-     "aufrufe": 97
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
@@ -849,6 +849,11 @@
      "aufrufe": 5
     },
     {
+     "pfad": "/Geistesblitz/Daniel-Jung-KI-hilft,-KI-hindert",
+     "leser": 5,
+     "aufrufe": 5
+    },
+    {
      "pfad": "/Zeitgeist/Ardalan-Ibrahim-Die-Partei-fuer-Losdemokratie",
      "leser": 5,
      "aufrufe": 5
@@ -907,11 +912,6 @@
      "pfad": "/Zeitgeist/Norio-GICON-Hoehenwindturm-revolutioniert-Windkraft",
      "leser": 4,
      "aufrufe": 5
-    },
-    {
-     "pfad": "/Denker/Edgar-Morin-Das-komplexe-Denken",
-     "leser": 4,
-     "aufrufe": 4
     }
    ]
   },
@@ -960,8 +960,8 @@
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 80,
-     "aufrufe": 97
+     "leser": 82,
+     "aufrufe": 100
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
@@ -1265,8 +1265,8 @@
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 80,
-     "aufrufe": 97
+     "leser": 82,
+     "aufrufe": 100
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
@@ -1540,8 +1540,8 @@
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 60,
-     "aufrufe": 60
+     "leser": 62,
+     "aufrufe": 62
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",

@@ -22,6 +22,24 @@ Die Gedankenwelten (luc)
 
 *Alles fließt — auch eine Gedankenwelt. Hier sammelt sich, was zuletzt entstanden ist.*
 
+### Denker
+
+> **07.12.** — [[Denker/Henry Shukman — Urspruengliche Liebe|Henry Shukman — Ursprüngliche Liebe]]
+>
+> Am Anfang steht Liebe, nicht Schuld, sagt der Zen-Lehrer Henry Shukman. Vier Herbergen führen auf den Weg, und die letzte war die ganze Zeit schon da.
+
+> **04.12.** — [[Denker/Ai Weiwei — Freiheit heisst Kampf|Ai Weiwei — Freiheit heißt Kampf]]
+>
+> Freiheit ist für Ai Weiwei kein Zustand, den man erreicht, sondern Arbeit, die nie aufhört. Er gibt jedem Land eine Zensur, dem Westen ein Aquarium und sich selbst nur eine Pflicht: ehrlich zu sein.
+
+> **03.12.** — [[Denker/Xiang Biao — Das Nahe ist verschwunden|Xiang Biao — Das Nahe ist verschwunden]]
+>
+> Wir kennen die Kriege der Welt und unsere eigenen Sorgen, aber nicht den Mann, der das Frühstück verkauft. Xiang Biao nennt das den Verlust des Nahen und sieht darin eine Wurzel der Einsamkeit.
+
+> **01.12.** — [[Denker/Catrin Misselhorn — Grundfragen der Maschinenethik|Catrin Misselhorn — Grundfragen der Maschinenethik]]
+>
+> Maschinen können handeln, aber nicht verantworten — Misselhorns drei Grundsätze ziehen die Grenze, hinter die kein Komfort der Automatisierung zurückführen darf.
+
 ### Zeitgeist
 
 > **06.12.** — [[Zeitgeist/Claudia Kemfert — Ist die Abhängigkeit vom Öl unser Untergang? (Der Standard)|Claudia Kemfert — Ist die Abhängigkeit vom Öl unser Untergang? (Der Standard)]]
@@ -69,20 +87,6 @@ Die Gedankenwelten (luc)
 > Sechs Sätze auf einer Website, getragen von 120.000 Menschen und dann von einer Krawallnacht überdeckt. Was die Gen Z fordert, wie es um jede Forderung steht und was die Politik schon getan, gekürzt oder abgelehnt hat.
 
 > → *11 weitere in* [[Panorama]]
-
-### Denker
-
-> **04.12.** — [[Denker/Ai Weiwei — Freiheit heisst Kampf|Ai Weiwei — Freiheit heißt Kampf]]
->
-> Freiheit ist für Ai Weiwei kein Zustand, den man erreicht, sondern Arbeit, die nie aufhört. Er gibt jedem Land eine Zensur, dem Westen ein Aquarium und sich selbst nur eine Pflicht: ehrlich zu sein.
-
-> **03.12.** — [[Denker/Xiang Biao — Das Nahe ist verschwunden|Xiang Biao — Das Nahe ist verschwunden]]
->
-> Wir kennen die Kriege der Welt und unsere eigenen Sorgen, aber nicht den Mann, der das Frühstück verkauft. Xiang Biao nennt das den Verlust des Nahen und sieht darin eine Wurzel der Einsamkeit.
-
-> **01.12.** — [[Denker/Catrin Misselhorn — Grundfragen der Maschinenethik|Catrin Misselhorn — Grundfragen der Maschinenethik]]
->
-> Maschinen können handeln, aber nicht verantworten — Misselhorns drei Grundsätze ziehen die Grenze, hinter die kein Komfort der Automatisierung zurückführen darf.
 
 ### Geistesblitz
 

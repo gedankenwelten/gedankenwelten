@@ -257,6 +257,10 @@ Brähler teilt Scobels Vorsicht: Selbstmitgefühl ist für sie eine *„kraftvol
 
 Das Panorama ordnet Scobels drei Themen in den Forschungsstand ein: was das Gehirn zeigt, was sich im Leben ändert, wem Meditation schaden kann. Dort steht auch, woher die „58 %“ kommen.
 
+### → [[Denker/Henry Shukman — Urspruengliche Liebe|Henry Shukman — Ursprüngliche Liebe]]
+
+Was Scobel hier als Nebenwirkung beschreibt, erzählt sein Lehrer Henry Shukman im Gespräch mit ihm von innen: eine Öffnung mit neunzehn, danach Jahre der Verzweiflung, weil nichts da war, was ihn hielt. Seine Antwort sind drei „Herbergen“ vor dem Erwachen, Achtsamkeit, Verbundenheit und Versenkung.
+
 ---
 
 ## Weiterdenken

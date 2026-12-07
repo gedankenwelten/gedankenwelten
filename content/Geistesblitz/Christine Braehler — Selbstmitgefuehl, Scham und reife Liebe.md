@@ -286,6 +286,11 @@ Die Nachbesprechung der Singer-Note stützt Brähler von der Forschungsseite: We
 ### → [[Denker/Fred von Allmen — Dana, der innere Reichtum der Grosszuegigkeit#Wenn die Absicht kippt|Fred von Allmen — Dana, der innere Reichtum der Großzügigkeit]]
 
 Fred von Allmen nennt eine andere Verunreinigung des Gebens, die Erwartung eines Lohns, und lässt gemischte Motive gelten, wo Hilfe dringend nötig ist. Neben Brähler gelesen hat das selbstlose Geben zwei Schatten: die Rechnung auf später und die Angst, selbst nicht zu genügen.
+
+### → [[Denker/Henry Shukman — Urspruengliche Liebe|Henry Shukman — Ursprüngliche Liebe]]
+
+Was Brählers Satz „Liebe offenbart alles, was nicht Liebe ist“ ohne Begleitung bedeuten kann, erzählt der Zen-Lehrer Henry Shukman: Nach einer Erfahrung grenzenloser Zugehörigkeit mit neunzehn spürte er das Trauma seiner Kindheit zum ersten Mal in voller Wucht und hatte niemanden, der ihn hielt. So unsere Lesart; Shukman bezieht sich nicht auf Brähler.
+
 ---
 
 ## Weiterdenken

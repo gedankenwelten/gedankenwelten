@@ -3,6 +3,9 @@ title: Known Speakers — DenkerVita Index
 tags: [meta]
 ---
 
+## Henry Shukman
+**Status:** ✓ Vollanalyse → [[DenkerVita/Henry Shukman]]
+
 ## Ai Weiwei
 **Status:** ✓ Vollanalyse → [[DenkerVita/Ai Weiwei]]
 

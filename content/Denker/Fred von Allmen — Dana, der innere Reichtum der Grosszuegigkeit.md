@@ -205,6 +205,10 @@ Die stärkste Gegenstimme. Von Allmen hält das Geben um des Paradieses willen f
 ### → [[Harry Pfau — Harry macht satt]]
 Dāna von ganz unten: Ein Mann, der auf der Straße lebt, spendet Harrys Bude zehn Euro, und Harry nimmt sie an, weil ein Nein ihn kränken würde.
 
+### → [[Denker/Henry Shukman — Urspruengliche Liebe|Henry Shukman — Ursprüngliche Liebe]]
+
+Der Zen-Lehrer Henry Shukman sagt über Psychedelika, was von Allmen von seiner Generation erzählt: Sie öffnen viel, aber ohne einen Weg danach verändern sie ein Leben seltener. Von Allmens Ethik als Pfeiler hat in Shukmans vier „Herbergen“ allerdings keinen eigenen Platz, so unsere Einordnung.
+
 ---
 
 ## Weiterdenken
