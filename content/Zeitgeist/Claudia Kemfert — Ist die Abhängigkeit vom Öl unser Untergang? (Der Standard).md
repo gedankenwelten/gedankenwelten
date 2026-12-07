@@ -24,6 +24,16 @@ aliases:
 
 # Claudia Kemfert — Ist die Abhängigkeit vom Öl unser Untergang? (Der Standard)
 
+![[assets/Claudia-Kemfert-Ist-die-Abhaengigkeit-vom-Oel-unser-Untergang-Der-Standard-banner.jpg|Gezeichnete Szene an einer roten Zapfsäule am Meer: Eine Mutter mit Kind, ein Arbeiter, eine alte und eine junge Frau, eine Krankenschwester reichen einander Ölkanister weiter. Links malt ein Mann auf der Leiter einen niedrigeren Preis aufs Schild, rechts raucht ein Tanker.|1200]]
+
+<details><summary>🎨</summary>
+
+**Ben Shahn** — drahtige Tuschlinie über flacher Tempera, Ocker, Rost, Schiefergrau; ein Kreis ganz verschiedener Menschen um eine Zapfsäule, die einander Kanister weiterreichen, während auf der Leiter der Preis gesenkt wird. Shahn malte das Amerika der kleinen Leute mitfühlend, nie höhnisch, und das passt zu Kemferts Satz „wir alle sind Dealer“: Hier zeigt niemand mit dem Finger auf andere. Jede Hand gibt und nimmt zugleich.
+
+*Prompt:* Wide banner painting in the style of Ben Shahn, 1940s American social realism: wiry nervous ink line drawn over flat egg tempera, muted ochre, rust, slate grey and dusty blue, matte surface. At the center an old red gas pump on a bare cracked concrete forecourt. Around it a closed ring of very different everyday people: a young mother with a child, a worker in overalls, an old woman with a shopping bag, a commuter in a coat, a teenager, a farmer, a nurse. Each one passes a dented oil can into the outstretched hands of the next, so the cans travel in a circle; every hand both gives and receives. Large expressive drawn hands. On the left a man on a ladder repaints the price sign with a smaller number, a downward arrow below. On the far right horizon a thin black plume of smoke rising from a tanker on a pale sea. Simplified faces without detail, no photorealism, no text other than numbers on the price sign.
+
+</details>
+
 > [!abstract] Worum es geht
 > Für die Energieökonomin Claudia Kemfert ist fossile Energie eine Droge, und wer den Sprit verbilligt, hält die Sucht am Laufen. Vier Wochen nach dem Angriff der USA und Israels auf den Iran spricht sie im Podcast des Wiener *Standard* über ihr Buch *Kurzschluss*: warum ein Tankrabatt das falsche Mittel ist, was die deutsche Autoindustrie verschlafen hat und warum sie neue Atomkraftwerke für einen Umweg hält. Ihre Antwort auf die Krise heißt Entzug, mit Hilfe für die, denen er schwerfällt. Was seit dem Gespräch geschah, steht am Ende: Deutschland beschloss zweimal einen Tankrabatt.
 
