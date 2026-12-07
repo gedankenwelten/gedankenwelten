@@ -6601,3 +6601,14 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Video** | [Ursprüngliche Liebe: Die 4 Wege zum Erwachen – scobel im Gespräch: Mit Henry Shukman](https://www.youtube.com/watch?v=8kVNTYpbwdc) — scobel, 06.08.2026, 66 Min., deutsche Einleitung, Gespräch englisch |
 | **Notiz** | [[Denker/Henry Shukman — Urspruengliche Liebe]] · Vita [[DenkerVita/Henry Shukman]] · Kairos 08.12. (Bodhi-Tag) |
 | **Transkript** | `Gedankenwelten/Transkripte/Shukman_Urspruengliche_Liebe_EN_Transkript.txt` (englische Autountertitel, Abdeckung bis zum Ende; Einleitung 0:00–3:07 aus `…_DE_Transkript.txt`) |
+
+## Adorno und Becker — Erziehung zur Mündigkeit (07.12.2026)
+
+| | |
+|---|---|
+| **Gespräch** | [Adorno, Becker \| Erziehung zur Mündigkeit](https://www.youtube.com/watch?v=YJoLSaZZTlo) — Hessischer Rundfunk, geführt am 16.07.1969, 46 Min., nur Ton |
+| **Gegenstimme** | [Susan Neiman: „Erwachsen werden“](https://www.youtube.com/watch?v=1lRbP_Zhw-M) — Symposion „Philosophie und Politik“, München, 28.11.2014 |
+| **Anstoß** | [morfsplained: Erwachsene existieren nicht!](https://www.youtube.com/watch?v=GOiuPmmt2Ks) — 05.12.2026, im Text erwähnt |
+| **Zu Hellmut Becker** | [Singer & Frevert 2014](https://www.mpib-berlin.mpg.de/611610/100jahre-hellmut-becker.pdf) · [Behm 2023](https://doi.org/10.17617/2.3495748) |
+| **Notiz** | [[Denker/Adorno und Becker — Erziehung zur Muendigkeit]] · Vita [[DenkerVita/Hellmut Becker]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Adorno_Becker_Erziehung_zur_Muendigkeit_Transkript.txt` (Whisper, Sprecher per Stimmabdruck in `…_Sprecher.txt`) · `Gedankenwelten/Transkripte/Neiman_Erwachsen_werden_Symposion_2014_Transkript.txt` |

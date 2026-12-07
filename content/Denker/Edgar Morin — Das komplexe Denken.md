@@ -240,6 +240,10 @@ Philipp Blom beendet sein Gespräch über die strauchelnde Welt mit Morins Satz 
 
 Morins Schubladen in der Botanik: Eine Pflanzenform, die auf mehreren Bergen unabhängig entstand, „sprengt jedes Artkonzept“, sagt Peter Schönswetter. Er arbeitet trotzdem mit dem Begriff weiter, pragmatisch, und weiß dabei, dass die Evolution sich nicht an ihn hält.
 
+### → [[Adorno und Becker — Erziehung zur Muendigkeit#Die Kunst des Madigmachens|Adorno und Becker — Erziehung zur Mündigkeit]]
+
+Wie Adorno sich den Umgang mit Massenkultur in der Schule vorstellte, steht in seinem letzten Gespräch mit Hellmut Becker: gemeinsam ins Kino, den Schlager zerlegen, das Schlechte „madig machen“. Das kommt der Haltung nahe, die Morin den Intellektuellen vorhält.
+
 ---
 
 ## Weiterdenken

@@ -3,6 +3,9 @@ title: Known Speakers — DenkerVita Index
 tags: [meta]
 ---
 
+## Hellmut Becker
+**Status:** ✓ Vollanalyse → [[DenkerVita/Hellmut Becker]]
+
 ## Henry Shukman
 **Status:** ✓ Vollanalyse → [[DenkerVita/Henry Shukman]]
 

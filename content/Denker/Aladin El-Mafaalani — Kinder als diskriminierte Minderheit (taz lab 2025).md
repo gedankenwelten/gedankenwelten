@@ -366,6 +366,10 @@ Der Extremfall der hier beschriebenen Struktur. Wenn Kinder keine Artikulationsm
 
 Krauthausen nennt die Kindheit die Zeit, in der wir alle behindert waren — Adultismus von der anderen Seite gesehen.
 
+### → [[Adorno und Becker — Erziehung zur Muendigkeit#Erst glauben, dann sich lösen|Adorno und Becker — Erziehung zur Mündigkeit]]
+
+Adorno hielt 1969 die Ablösung von einer Vaterfigur für den Weg zur Mündigkeit. El-Mafaalanis Frage nach den netten Eltern prüft, was davon bleibt, wenn es kaum noch etwas gibt, wogegen man sich stellen müsste.
+
 ---
 
 ## Weiterdenken

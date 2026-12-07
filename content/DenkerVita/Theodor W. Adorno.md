@@ -59,6 +59,7 @@ Am **6. August 1969** stirbt Theodor W. Adorno an einem Herzinfarkt während ein
 
 - [Adorno in 60 Minuten — Walther Ziegler](https://www.youtube.com/watch?v=2sNlmGneXmM) — Zugängliche Einführung in Adornos Gesamtwerk mit konkreten Beispielen
 - [Adorno — Erziehung nach Auschwitz (Originalton)](https://www.youtube.com/watch?v=M1IyLQmaTE0) — Der berühmte Radiovortrag von 1966
+- [Adorno, Becker | Erziehung zur Mündigkeit (Hessischer Rundfunk, 1969)](https://www.youtube.com/watch?v=YJoLSaZZTlo) — Das letzte Gespräch mit Hellmut Becker, drei Wochen vor Adornos Tod, nur Ton
 - [Adorno — Fernsehgespräch mit Arnold Gehlen (1965)](https://www.youtube.com/watch?v=RkLtaZmoKhM) — Legendäres Streitgespräch über die Rolle der Institutionen
 
 ## Kernthesen
@@ -84,8 +85,10 @@ Adorno war Marxist in dem Sinne, dass er den Kapitalismus als strukturelles Grun
 - [[DenkerVita/Arthur Schopenhauer]] — Beide sind Kulturpessimisten, beide sehen im Leiden die Grundwahrheit der Existenz. Aber Schopenhauer sucht den Ausweg in der individuellen Askese, Adorno in der gesellschaftlichen Kritik
 - [[DenkerVita/Michel Foucault]] — Beide analysieren Herrschaft als in Institutionen und Sprache eingebettet, nicht nur als offene Gewalt. Foucaults „Diskurs" und Adornos „Verblendungszusammenhang" sind Geschwister
 - [[DenkerVita/Niklas Luhmann]] — Luhmann beobachtet Gesellschaft als System von außen, ohne normativen Anspruch — das exakte Gegenteil von Adornos kritischer Theorie, die immer urteilt
+- [[DenkerVita/Hellmut Becker|Hellmut Becker]] — Bildungspolitiker und Gesprächspartner im Hessischen Rundfunk bis wenige Wochen vor Adornos Tod. Becker will die Schule umbauen, Adorno bleibt das „etwas zu sehr im institutionellen Rahmen“.
 
 ## Gedankenwelten-Notes
 
+- [[Adorno und Becker — Erziehung zur Muendigkeit|Adorno und Becker — Erziehung zur Mündigkeit]] — Das letzte Rundfunkgespräch vom Juli 1969: warum so viele den Erwachsenen nur spielen, und wie Schule zum Widerspruch erziehen könnte
 - [[Walther Ziegler — Adorno in 60 Minuten]] — Zugängliche Einführung in Adornos Gesamtwerk
 - [[Gedanken/Gefangene des Systems — Elitenerziehung und die Verrohung der Macht|Gefangene des Systems]] — *Erziehung nach Auschwitz* als Wurzel einer Hypothese über Macht: Wer hart ist gegen sich, erkauft sich das Recht, hart gegen andere zu sein (Luc)

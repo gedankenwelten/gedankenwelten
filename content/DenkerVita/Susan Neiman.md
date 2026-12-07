@@ -63,6 +63,7 @@ Ende Juni 2026 verabschiedet das Einstein Forum sie nach 26 Jahren; seit dem 1. 
 - [Philosophin Susan Neiman über Universalismus, Woke, Trump & Israel (Jung & Naiv, Folge 710, 2024)](https://www.youtube.com/watch?v=EhBmPwy0CQk) — Fast vier Stunden mit Tilo Jung, das ausführlichste Gespräch auf Deutsch
 - [Warum ist »woke sein« nicht links, Susan Neiman? (DER SPIEGEL, 2023)](https://www.youtube.com/watch?v=s326CUt0biI) — Kompakt zu *Links ≠ woke*
 - [Susan Neiman – Von den Deutschen lernen (d.a.i. Tübingen, 2022)](https://www.youtube.com/watch?v=fhkfX1Gkd-g) — Vortrag und Gespräch über deutsche und amerikanische Erinnerung
+- [Susan Neiman: „Erwachsen werden“ (Symposion „Philosophie und Politik“, München, 2014)](https://www.youtube.com/watch?v=1lRbP_Zhw-M) — Vortrag über Kant und die Frage, warum niemand mehr erwachsen werden will
 
 ## Kernthesen
 
@@ -103,3 +104,4 @@ Auch *Links ≠ woke* fand neben viel Zustimmung (Fintan O'Toole) scharfe Kritik
 ## Gedankenwelten-Notes
 
 - [[Susan Neiman — Nennen wir es boese]]
+- [[Adorno und Becker — Erziehung zur Muendigkeit#Die Gegenstimme Susan Neiman|Adorno und Becker — Erziehung zur Mündigkeit]] — Neiman als Gegenstimme: Erwachsen werden heißt, mit dem Riss zwischen Sein und Sollen zu leben

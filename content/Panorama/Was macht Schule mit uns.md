@@ -2,7 +2,7 @@
 title: "Was macht Schule mit uns?"
 date: 2026-10-04
 erstellt: 2026-10-04
-aktualisiert: 2026-11-21
+aktualisiert: 2026-12-07
 description: "Ein Schemel in der Ecke, eine Empfehlung nach der vierten Klasse, eine Ziffer unter der Klassenarbeit, ein Handy in der Tasche: Fünf offene Fragen dazu, was Schule aus Kindern macht, und die Stimmen, die sich an ihnen reiben."
 panorama-art: wachsend
 raetsel: "Die Ecke ist leer. Der Schemel darin steht noch."
@@ -112,6 +112,7 @@ Am Smartphone wird die Frage gerade neu verhandelt: Unter den Jugendlichen ab 14
 - **[[republica26 — Social-Media-Verbot fuer Kinder#Die Jugend-Perspektive Nicht über uns, sondern mit uns|Sanya Lehmann]]:** Jugendliche sind mehrheitlich gegen ein Verbot; man solle sie auf Augenhöhe einbinden, statt sie von oben zu verwalten.
 - **[[republica26 — Social-Media-Verbot fuer Kinder#Das Containerschiff-Bild Regulierung auf Zeit|Kerstin Paschke]]:** Bis die Regulierung aufholt, nimmt man das kleine Boot aus dem Fahrwasser, Kinder also befristet von den Plattformen.
 - **[[Zeitgeist/SRF — Junge Muslimas und ihr Kopftuch#Shazna dazwischen|Shazna]]:** Als ihre Tochter mit acht das Kopftuch wollte, gab sie ihr zwei Jahre, sich umzuhören, und ließ den Rückweg offen; mit zehn wollte die Tochter es noch, und die Mutter sieht seither die Blicke, die das Kind nicht sieht.
+- **[[Adorno und Becker — Erziehung zur Muendigkeit#Erst glauben, dann sich lösen|Hellmut Becker]]:** Der Lehrer soll „sich überflüssig“ machen, und Schüler sollen ihren Lehrplan mitbestimmen. Als ihm 1970 ein Schüler der Odenwaldschule von einem Übergriff erzählte, [[Adorno und Becker — Erziehung zur Muendigkeit#Was man heute mithört|förderte er den Lehrer weiter]].
 
 <details><summary>Weitere Stimmen (13)</summary>
 
@@ -169,7 +170,7 @@ Ein Teil der Sortierung läuft über die Schulwahl. Seit zehn Jahren gehen 9 Pro
 - **[[Andreas Kemper — Faschismen im 21. Jahrhundert#Hilft gemeinsames Lernen?|Andreas Kemper]]:** Alle Kinder bis zur neunten Klasse gemeinsam, damit arme und reiche, eingewanderte und alteingesessene einander kennen — gegen Klassismus und gegen rechts.
 - **[[Aladin El-Mafaalani — Kinder als diskriminierte Minderheit (taz lab 2025)#Gute direkte Beziehungen, schlechtes gesellschaftliches Generationenverhältnis|Aladin El-Mafaalani]]:** Dass Kita und Ganztag Familie und Bindung schwächen, nennt er einen Mythos; Eltern widmeten sich ihren Kindern aktiver als je gemessen.
 
-<details><summary>Weitere Stimmen (14)</summary>
+<details><summary>Weitere Stimmen (15)</summary>
 
 - **[[NANO Talk - Eliten Machtmissbrauch und Verantwortung#Die Studienstiftung|Michael Hartmann (NANO Talk)]]:** Die Reform der Studienstiftung senkte den Anteil der Akademikerkinder von 75 auf 70 Prozent, „aktuell liegen sie wieder bei gut 73 %“; für die Machteliten spiele sie ohnehin „eine völlig untergeordnete Rolle“.
 - **[[Geistesblitz/Bjoern Noelte und Heinz-Peter Meidinger — Besser lernen ohne Noten#Der Vergleich und der Bücherschrank|Björn Nölte]]:** Der Notenvergleich bevorzugt, wer den „heimischen Bücherschrank“ hat, und ist darum „wahnsinnig ungerecht“.
@@ -185,6 +186,7 @@ Ein Teil der Sortierung läuft über die Schulwahl. Seit zehn Jahren gehen 9 Pro
 - **[[Duezen Tekkal — Deutschland ist bedroht#Was Deutschland versäumt hat|Düzen Tekkal]]:** „Kannst du arbeiten, nicht: kannst du Deutsch“ — der Bildungsnotstand der Gastarbeiterkinder ist bis heute nicht eingeholt.
 - **[[GfbV — Jesidische Familien in der Diaspora#Was in der Schule passiert|Hes Sedik und Sahar]]:** Bildung ist der Türöffner zur Anerkennung, doch Sahars Name wurde vor der Klasse an der Tafel „korrigiert“.
 - **[[Goepel, Bleisch, El-Mafaalani, Schmitt — Verhaerten ueberall, und nun#Wo die Gerechtigkeit aufhört|Barbara Bleisch]]:** Schülerinnen und Schüler brauchen womöglich mehr, als ihnen gerechterweise zusteht.
+- **[[Adorno und Becker — Erziehung zur Muendigkeit#Begabt wird man|Hellmut Becker]]:** Wer Kinder früh nach Begabung sortiert, legt Unmündigkeit an, denn man könne jemanden „begaben“. Dass frühes Aufteilen die Ungleichheit vergrößert, ist belegt; dass es unmündig macht, bleibt seine Deutung, und die Gutachter, auf die er sich beruft, geben auch der Anlage Gewicht.
 
 </details>
 
@@ -250,6 +252,7 @@ Was Schule darüber hinaus leistet, ist schwer zu messen. Ob politische Bildung 
 - **[[MONITOR — Sparhammer gegen Jugendliche#Wido Geis-Thöne — keine Kosten, sondern Investitionen|Wido Geis-Thöne]]:** Kinder sind Investitionen in künftige Steuerzahler — die Arbeitsmarkt-Logik, hier als Schutzargument.
 - **[[Zeitgeist/Die Neuen Zwanziger — Salon Lektueren Dezember 2025#Bildung, die nichts verwerten muss|Wolfgang M. Schmitt]]:** Die Meritokratie bringt eine „ungebildete Elite“ hervor; die Gegenkraft ist zweckfreie Bildung.
 - **[[Raul Krauthausen — Teilgabe statt Teilhabe#Schicksalsgemeinschaft und das Recht auf Niederlagen|Raúl Krauthausen]]:** Schule und Kita sind Schicksalsgemeinschaften, einer der wenigen Orte, an denen man mit Kindern zusammengewürfelt wird, die anders sind, und Vorurteile verlernt, bevor sie sich festsetzen. Kleinere Klassen nützten vor allem den Nichtbehinderten, „das ist einfach Mathematik“ (Faktencheck: vereinfacht, die Effekte sind klein).
+- **[[Adorno und Becker — Erziehung zur Muendigkeit#Die Kunst des Madigmachens|Theodor W. Adorno]]:** Schule soll zum Widerspruch und zum Widerstand erziehen, ganz handfest: mit der Klasse einen Film ansehen oder eine Illustrierte lesen und zeigen, wie sie gemacht sind. Lehren lässt sich das, am deutlichsten wächst das Wissen; das Verhalten ändert sich weniger ([Cho u. a. 2025](https://doi.org/10.1093/hcr/hqaf004), Meta-Analyse).
 
 <details><summary>Weitere Stimmen (19)</summary>
 

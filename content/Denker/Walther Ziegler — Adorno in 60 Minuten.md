@@ -215,3 +215,4 @@ Erstens: *„Man sollte so leben, wie man in einer befreiten Welt glaubt leben z
 
 - [[Philipp Blom — Die Unterwerfung]] — Blom erzählt die Dialektik der Aufklärung als Kontinuität: Die Aufklärer übernahmen die Herrschaftsformel „Macht euch die Erde untertan“ und etikettierten sie um, die Seele wurde zur Vernunft, die Machtstruktur blieb dieselbe. Anders als Adorno hält er einen Ausweg für denkbar: *Wir sind Natur*.
 
+- [[Adorno und Becker — Erziehung zur Muendigkeit#Die Kunst des Madigmachens|Adorno und Becker — Erziehung zur Mündigkeit]] — Ein halbes Jahr nach der Räumung des Instituts spricht Adorno im Radio von einer „Erziehung zum Widerspruch, zum Widerstand“ und davon, dass mündig werden mehr ist als das „Aufmucken gegen jede Art von Autorität“.
