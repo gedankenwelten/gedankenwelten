@@ -5,18 +5,18 @@
  "pfade": [
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
-   "leser": 93,
-   "aufrufe": 101
+   "leser": 94,
+   "aufrufe": 102
+  },
+  {
+   "pfad": "/DenkerVita/Mark-Reicher",
+   "leser": 83,
+   "aufrufe": 92
   },
   {
    "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
    "leser": 82,
    "aufrufe": 100
-  },
-  {
-   "pfad": "/DenkerVita/Mark-Reicher",
-   "leser": 82,
-   "aufrufe": 91
   },
   {
    "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
@@ -45,8 +45,8 @@
   },
   {
    "pfad": "/DenkerVita/Der-Dara",
-   "leser": 27,
-   "aufrufe": 29
+   "leser": 28,
+   "aufrufe": 30
   },
   {
    "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
@@ -310,8 +310,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 92,
-     "aufrufe": 99
+     "leser": 93,
+     "aufrufe": 100
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -320,8 +320,8 @@
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 26,
-     "aufrufe": 29
+     "leser": 27,
+     "aufrufe": 30
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
@@ -329,14 +329,14 @@
      "aufrufe": 20
     },
     {
+     "pfad": "/DenkerVita/Der-Dara",
+     "leser": 14,
+     "aufrufe": 16
+    },
+    {
      "pfad": "/DenkerVita/Stephan-Bartunek",
      "leser": 14,
      "aufrufe": 14
-    },
-    {
-     "pfad": "/DenkerVita/Der-Dara",
-     "leser": 13,
-     "aufrufe": 15
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
@@ -559,11 +559,6 @@
      "aufrufe": 2
     },
     {
-     "pfad": "/Denker/Byung-Chul-Han-Das-Glueck-kommt-durch-die-Haende",
-     "leser": 1,
-     "aufrufe": 1
-    },
-    {
      "pfad": "/Denker/Chantal-Mouffe-Das-Politische-und-die-Politik",
      "leser": 1,
      "aufrufe": 1
@@ -607,6 +602,11 @@
      "pfad": "/Denker/Philipp-Blom-Die-Unterwerfung",
      "leser": 1,
      "aufrufe": 1
+    },
+    {
+     "pfad": "/Denker/Thich-Nhat-Hanh-Die-Vier-Edlen-Wahrheiten",
+     "leser": 1,
+     "aufrufe": 1
     }
    ]
   },
@@ -615,18 +615,18 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 93,
-     "aufrufe": 101
+     "leser": 94,
+     "aufrufe": 102
+    },
+    {
+     "pfad": "/DenkerVita/Mark-Reicher",
+     "leser": 83,
+     "aufrufe": 92
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
      "leser": 82,
      "aufrufe": 100
-    },
-    {
-     "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 82,
-     "aufrufe": 91
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
@@ -655,8 +655,8 @@
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
-     "leser": 27,
-     "aufrufe": 29
+     "leser": 28,
+     "aufrufe": 30
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
@@ -930,8 +930,8 @@
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 190,
-     "aufrufe": 205
+     "leser": 191,
+     "aufrufe": 206
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
@@ -950,8 +950,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 93,
-     "aufrufe": 101
+     "leser": 94,
+     "aufrufe": 102
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
@@ -970,8 +970,8 @@
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
-     "leser": 43,
-     "aufrufe": 48
+     "leser": 44,
+     "aufrufe": 49
     },
     {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
@@ -1235,8 +1235,8 @@
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 190,
-     "aufrufe": 205
+     "leser": 191,
+     "aufrufe": 206
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
@@ -1255,8 +1255,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 93,
-     "aufrufe": 101
+     "leser": 94,
+     "aufrufe": 102
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
@@ -1275,8 +1275,8 @@
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
-     "leser": 43,
-     "aufrufe": 48
+     "leser": 44,
+     "aufrufe": 49
     },
     {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
@@ -1530,13 +1530,13 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 82,
-     "aufrufe": 82
+     "leser": 83,
+     "aufrufe": 83
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 73,
-     "aufrufe": 73
+     "leser": 74,
+     "aufrufe": 74
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -1559,14 +1559,14 @@
      "aufrufe": 29
     },
     {
-     "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
+     "pfad": "/DenkerVita/Der-Dara",
      "leser": 24,
      "aufrufe": 24
     },
     {
-     "pfad": "/DenkerVita/Der-Dara",
-     "leser": 23,
-     "aufrufe": 23
+     "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
+     "leser": 24,
+     "aufrufe": 24
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",

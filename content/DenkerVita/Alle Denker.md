@@ -92,6 +92,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## B
 
+**[[DenkerVita/Hellmut Becker|Hellmut Becker]]** — Jurist und Bildungspolitiker (1913–1993), Gründungsdirektor des Max-Planck-Instituts für Bildungsforschung, Gesprächspartner Adornos in *Erziehung zur Mündigkeit*; kritisierte die „verwaltete Schule“ und die Dreigliederung, verschwieg öffentlich seine NSDAP-Mitgliedschaft und förderte Gerold Becker weiter, nachdem er von einem Übergriff wusste
+
 **[[DenkerVita/Helene Braun|Helene Braun]]** — Jüdische Theologin, angehende liberale Rabbinerin aus Hannover, Mitgründerin von Keshet Deutschland, seit 2026 Theologische Referentin am House of One
 
 **[[DenkerVita/Sabrina Bernd|Sabrina Bernd]]** — Zeitzeugin der queeren Szene Münchens seit 1973, engagiert im Forum Queeres Archiv; erzählt von der Freiheit vor AIDS und den Toten danach

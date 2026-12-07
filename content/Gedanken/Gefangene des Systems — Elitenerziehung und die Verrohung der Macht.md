@@ -554,6 +554,10 @@ Die frühe Antwort aus dem April, die nach den Schutzfaktoren fragte. Diese Fass
 
 Die Abschottung von der anderen Seite der Hecke: Sauers vergrabene Signale halten Menschen draußen, die nicht einmal merken, dass sie draußen stehen, wie im alten Eton-Witz von der Frage nach „der Schule“. Wer drinnen aufwächst, sieht die anderen nicht; wer draußen steht, sieht die Tür nicht.
 
+### → [[Adorno und Becker — Erziehung zur Muendigkeit#Die Kunst des Madigmachens|Adorno und Becker — Erziehung zur Mündigkeit]]
+
+Was Adorno 1966 Autonomie nennt, wird 1969 im Gespräch mit Hellmut Becker handfest: Filme, Illustrierte und Schlager im Unterricht auseinandernehmen, und am Ende der Zweifel, ob das reicht.
+
 ---
 
 ## Weiterdenken

@@ -330,6 +330,10 @@ Fromm gab 1975 den Stand seiner Zeit wieder, den er selbst schon 1941 vertreten 
 
 Robert Misik stellt sich in diese Linie, mit Adorno, Löwenthal und Freud als Kronzeugen, und ergänzt den Opportunismus: mitzumachen, um nicht selbst zum Opfer zu werden.
 
+### → [[Adorno und Becker — Erziehung zur Muendigkeit#Erst glauben, dann sich lösen|Adorno und Becker — Erziehung zur Mündigkeit]]
+
+Was Fromm rationale Autorität nennt, beschreibt der Bildungspolitiker Hellmut Becker 1969 als Aufgabe des Lehrers: „sich überflüssig zu machen“. Adorno ergänzt mit Freud, dass die Ablösung „nie ohne Narben“ gelingt. Die Nähe ist unsere Beobachtung, aufeinander beziehen sie sich dort nicht.
+
 ---
 
 ## Weiterdenken
