@@ -31,6 +31,14 @@ Drei, vier Sätze: was, woher, wozu.
 Die erste Note ist die große. Die Bestands-Notes werden über die Karte nach vorn geholt, nicht über ein
 hochgesetztes `aktualisiert:`.
 
+## 2026-12-08 · Bodhi-Tag
+
+Heute gedenken viele buddhistische Schulen in Ostasien der Nacht, in der Siddhartha Gautama unter einer Pappelfeige erwachte. Er hatte Jahre harter Askese hinter sich gelassen und sich vorgenommen, sitzen zu bleiben, bis er die Wurzel des Leidens gefunden hätte. Im japanischen Zen heißt der Tag Rōhatsu, „achter Tag des zwölften Monats“: Mönche, Nonnen und Laien sitzen die Nacht davor in Meditation, und seit der Meiji-Zeit liegt er auf dem 8. Dezember. Andere Traditionen, auch die, aus der unsere Vipassana-Notes kommen, gedenken des Erwachens an Vesakh im Frühjahr. Die Notes erzählen, was in jener Nacht gesehen worden sein soll und wie man es heute übt.
+
+- [[Walther Ziegler — Buddha in 60 Minuten]]
+- [[S.N. Goenka — Vipassana]] — Goenka erzählt nach, was der Buddha in dieser Nacht gesehen habe: die Kette, an der aus einer Empfindung Verlangen wird, und die Lücke dazwischen
+- [[Matthieu Ricard — Glück, Mitgefühl und die Transformation des Geistes]] — der Molekularbiologe und Mönch erklärt Bodhi als Erwachtsein, nicht als Heiligkeit
+
 ## 2026-12-05 · Tag des Ehrenamts und Weltbodentag
 
 Heute treffen sich zwei Tage der Vereinten Nationen. Den Tag des Ehrenamts riefen die Vereinten Nationen 1985 aus, in diesem Jahr fällt er in das Internationale Jahr der Freiwilligen; in Deutschland engagierte sich 2024 mehr als jeder dritte Mensch ab 14 freiwillig. Der Weltbodentag ist seit 2014 offiziell und fragt in diesem Jahr nach der Verdichtung: Ein Drittel der Böden weltweit gilt als geschädigt, und für zwei, drei Zentimeter neuen Boden braucht die Natur bis zu tausend Jahre. Beide Tage handeln von etwas, das man selten sieht und das trägt: Menschen, die ihr Dorf selbst am Leben halten, und ein Boden, dessen Leben zum größten Teil schläft, bis eine Wurzel es weckt.
