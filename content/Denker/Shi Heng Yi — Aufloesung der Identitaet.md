@@ -3,7 +3,7 @@ title: "Shi Heng Yi — Die Auflösung der Identität"
 date: 2026-06-09
 description: "Ein Shaolin-Meister legt die eigene Identität ab, Rolle um Rolle, bis zu dem Lehrer, den er Vater nannte und gegen den heute wegen Missbrauchs ermittelt wird."
 raetsel: "Er trug die Robe weiter. Nur wohnte er nicht mehr darin."
-aktualisiert: 2026-10-22
+aktualisiert: 2026-12-08
 tags:
   - denker
   - buddhismus
@@ -41,7 +41,7 @@ aliases:
 > Österreich: [147](tel:147) Rat auf Draht · Schweiz: [147](tel:147) Pro Juventute
 
 > [!abstract] Worum es geht
-> Drei lange Gespräche, ein Mann im Umbruch. Shi Heng Yi, Headmaster des Shaolin Tempel Europe, demontiert seine eigene Identität — nicht weil er etwas dazugewinnt, sondern weil etwas von ihm *abfällt*: Rollen, Titel, das Bild des Meisters. Diese Note bündelt sein Denken aus drei Quellen: dem Grenzgänger-Gespräch „Die Enthüllung" (in dem er öffentlich mit seinem festgenommenen früheren Abt bricht), dem Hotel-Matze-Retreat „Rückbesinnung" (über „nie genug", Loslassen und das Durchbrechen von Generationszyklen) und dem SRF-Gespräch zur Selbstbeherrschung (Freiheit durch Struktur, der mittlere Weg). Es ist die Selbstauskunft eines Disziplin-Lehrers, der entdeckt, dass die tiefste Stärke das Fühlen ist — und dass die Person dem Weg im Weg steht.
+> Drei lange Gespräche, ein Mann im Umbruch. Shi Heng Yi, Headmaster des Shaolin Tempel Europe, demontiert seine eigene Identität — nicht weil er etwas dazugewinnt, sondern weil etwas von ihm *abfällt*: Rollen, Titel, das Bild des Meisters. Diese Note bündelt sein Denken aus drei Quellen: dem Grenzgänger-Gespräch „Die Enthüllung" (in dem er öffentlich mit seinem früheren Abt bricht, gegen den wegen Missbrauchs ermittelt wird), dem Hotel-Matze-Retreat „Rückbesinnung" (über „nie genug", Loslassen und das Durchbrechen von Generationszyklen) und dem SRF-Gespräch zur Selbstbeherrschung (Freiheit durch Struktur, der mittlere Weg). Es ist die Selbstauskunft eines Disziplin-Lehrers, der entdeckt, dass die tiefste Stärke das Fühlen ist — und dass die Person dem Weg im Weg steht.
 
 Quellen:
 - [Grenzgänger Studios — „Darf ich nachfragen, Shi Heng Yi? Die Fortsetzung. Die Enthüllung."](https://www.youtube.com/watch?v=GgDNc6tBsXc) (Tahir Chaudhry)
@@ -197,15 +197,24 @@ Bleibt sein Rat an den Sohn, „lernen zu fühlen“, weil das der Unterschied z
 
 ## Was seither geschah
 
-*Stand: 22.10.2026*
+*Stand: 08.12.2026*
 
-Das Grenzgänger-Gespräch erschien am 8. Juni 2026, sechs Tage nach der Festnahme. Seither:
+Der frühere Abt ist wieder frei. Am 2. Dezember 2026, sechs Monate nach der Festnahme, wurde er aus der Untersuchungshaft entlassen. Das Verfahren läuft weiter; über die Vorwürfe ist damit nichts entschieden, in keine Richtung.
+
+- **Der Grund:** Der Haftbefehl sei aus „Gründen der Verhältnismäßigkeit" aufgehoben worden, sagt die Staatsanwaltschaft Kaiserslautern ([SWR, 04.12.2026](https://www.swr.de/swraktuell/rheinland-pfalz/kaiserslautern/frueheres-fuehrendes-mitglied-des-buddhistischen-klosters-otterberg-festgenommen-100.html)). Der Tempel verweist auf die Sechs-Monats-Grenze der Strafprozessordnung ([Stellungnahme, 04.12.2026, PDF](https://www.shaolintemple.eu/uploads/Interne%20News/Official%20Statement,%2004.12.2026%202.pdf)). Länger darf Untersuchungshaft ohne Urteil nur dauern, wenn ein wichtiger Grund das rechtfertigt und das Oberlandesgericht es anordnet ([§ 121 StPO](https://www.gesetze-im-internet.de/stpo/__121.html)). Ob das Gericht hier befasst war, ist nicht bekannt.
+- **Auflagen:** Nach Angabe des Tempels, der sich auf seine Anwälte beruft, musste er Reisepass und Personalausweis abgeben, muss sich regelmäßig melden und darf die Betroffenen weder kontaktieren noch sich ihnen nähern. Der SWR erwähnt keine Auflagen.
+- **Shi Heng Yi** meldet sich am 3. Dezember mit einem kurzen Video: „Ich respektiere die Unschuldsvermutung. Ich respektiere aber umso mehr meine Wahrheit." Es beunruhige ihn, „dass dies bereits der vierte Anlauf war", und es sei „einfach sehr enttäuschend" ([Instagram, 03.12.2026](https://www.instagram.com/reel/DgfmbXyIeKu/)). Was er mit den Anläufen meint, führt er nicht aus, vermutlich die früheren Anzeigen, die eingestellt wurden. Im Text darunter schreibt er von der Angst der Betroffenen um ihre Sicherheit.
+- **Die Frage an die Tempelleitung:** Ende November berichtet die Rheinpfalz über eine Familie, die der Leitung vorwirft, schon früher von Missbrauchsvorwürfen gewusst zu haben; ein Brief werfe die Frage auf, seit wann ([Rheinpfalz, 27.11.2026](https://www.rheinpfalz.de/rheinland-pfalz_artikel,-missbrauch-im-shaolin-tempel-familie-erhebt-vorw%C3%BCrfe-gegen-f%C3%BChrung-_arid,5952947.html)). Was in dem Brief steht und was der Tempel dazu sagt, liegt hinter der Bezahlschranke, wir haben es nicht gelesen. Im September hatte der Tempel zurückgewiesen, dass Shi Heng Yi von den Taten wusste. Ermittlungen gegen ihn oder andere Mitglieder sind weiterhin nicht bekannt.
+
+Eine Anklage gibt es nach Angabe des Tempels bisher nicht, auch wegen der Komplexität und der langen Zeitspanne; ein Prozesstermin ist nicht bekannt. Die Staatsanwaltschaft will laut SWR „in Kürze" entscheiden, ob sie Klage erhebt; der Satz steht dort bei den Vorwürfen der Unterschlagung und Steuerhinterziehung, ob er auch die Missbrauchsvorwürfe meint, bleibt offen. Für den früheren Abt gilt bis zu einem rechtskräftigen Urteil die Unschuldsvermutung.
+
+**Juni bis September 2026** *(Stand: 22.10.2026)*
+
+Das Grenzgänger-Gespräch erschien am 8. Juni 2026, sechs Tage nach der Festnahme. Danach:
 
 - **Juni 2026:** Die Rheinpfalz berichtet, gegen den Mann werde nicht zum ersten Mal ermittelt; dass es jetzt wieder geschieht, verdanke sich einem Zufall ([Rheinpfalz, 11.06.2026](https://www.rheinpfalz.de/lokal/kreis-kaiserslautern_artikel,-mutma%C3%9Flicher-missbrauch-durch-shaolin-m%C3%B6nch-jahrelanges-system-_arid,5899040.html), Bezahlschranke). Welcher Zufall, bleibt offen; die Darstellung des Tempels, die Aufarbeitung sei von Shi Heng Yi ausgegangen, reibt sich damit, ohne ihr zu widersprechen.
 - **August 2026:** Die Staatsanwaltschaft ermittelt zusätzlich wegen Diebstahls, Unterschlagung und Steuerhinterziehung: Beim Auszug soll er Schwerter, Statuen und Schmuck des Tempels mitgenommen haben, bei der Festnahme wurden Bargeld und Gegenstände sichergestellt. Er schweigt weiter ([SWR, 18.08.2026](https://www.swr.de/swraktuell/rheinland-pfalz/kaiserslautern/nach-missbrauch-vorwuerfen-neue-ermittlungen-ex-mitglied-shaolin-tempel-otterberg-kreis-kaiserslautern-100.html)).
 - **September 2026:** Der Tempel nimmt öffentlich Stellung ([Stellungnahme, 16.09.2026, PDF](https://www.shaolintemple.eu/uploads/Interne%20News/Statement%20C_de:eng.pdf)). Anfang 2024, während einer schweren Erkrankung des Abts, seien Unregelmäßigkeiten in Verwaltung und Finanzen aufgefallen; die Aufarbeitung habe Hinweise auf Missbrauch ergeben, die Beweise lägen bei den Behörden. Ausgezogen sei der Abt erst im Dezember 2025, nach einer Räumungsklage. Die „über 100" seien Fälle, bekannt seien acht Betroffene; sie alle, Shi Heng Yi eingeschlossen, seien Nebenkläger. Den Vorwurf, er habe von den Taten gewusst, weist der Tempel zurück. Das ist die Sicht einer Partei; Ermittlungen gegen Shi Heng Yi oder andere Mitglieder sind nicht bekannt.
-
-Eine Anklage ist bis heute nicht bekannt, ein Prozesstermin auch nicht. Spätestens Anfang Dezember 2026 muss das Oberlandesgericht über die Fortdauer der Untersuchungshaft entscheiden (§ 121 StPO). Für den früheren Abt gilt bis zu einem rechtskräftigen Urteil die Unschuldsvermutung.
 
 Mit diesem Stand liest sich eine Stelle des Gesprächs genauer. Die behördlichen Vorwürfe des Kindesmissbrauchs betreffen 2010 bis Sommer 2012, also genau die Jahre, in denen Shi Heng Yi zurückkam und den Tempel neu aufstellte, und in denen das Jugendamt nachsah (es fand 2010 keine Gefährdung des Kindeswohls) und die Süddeutsche berichtete. Daraus folgt nicht, dass er davon wusste, und keine Behörde wirft es ihm vor. Es erklärt aber, warum die Frage im Netz kreist, und warum sein „Folge ich einem Gerücht ohne Beweise?" sich heute schwerer liest als damals.
 
@@ -214,7 +223,7 @@ Mit diesem Stand liest sich eine Stelle des Gesprächs genauer. Die behördliche
 ## Faktencheck
 
 > [!success] Bestätigt — Festnahme in einem Hotel in Kaiserslautern, Haftbefehl, Fluchtgefahr
-> Der frühere Abt des Klosters in Otterberg (öffentlich „Monroe C.", Ordensname Shi Heng Zong), 59, wurde am **Dienstag, 2. Juni 2026**, in einem Kaiserslauterer Hotel festgenommen, wo er sich versteckt hielt; er war schon länger aller Funktionen entbunden und hatte kein Wohnrecht mehr. Der Ermittlungsrichter am Amtsgericht Kaiserslautern erließ am selben Tag Haftbefehl wegen Fluchtgefahr; er schweigt. Die Pressemitteilung von Staatsanwaltschaft und Polizei folgte am 5. Juni. Vorgeworfen werden mehr als 100 Fälle: sexueller Missbrauch von Kindern (2010 bis Sommer 2012) und Vergewaltigung Erwachsener (2020/21). Quelle: [Presseportal / Polizeipräsidium Westpfalz (05.06.2026)](https://www.presseportal.de/blaulicht/pm/117683/6288468) · [SWR (03.06.2026)](https://www.swr.de/swraktuell/rheinland-pfalz/kaiserslautern/frueheres-fuehrendes-mitglied-des-buddhistischen-klosters-otterberg-festgenommen-100.html) · [Die Rheinpfalz](https://www.rheinpfalz.de/pfalz_artikel,-ex-m%C3%B6nch-festgenommen-ermittlungen-wegen-kindesmissbrauch-in-%C3%BCber-100-f%C3%A4llen-_arid,5897156.html)
+> Der frühere Abt des Klosters in Otterberg (öffentlich „Monroe C.", Ordensname Shi Heng Zong), 59, wurde am **Dienstag, 2. Juni 2026**, in einem Kaiserslauterer Hotel festgenommen, wo er sich versteckt hielt; er war schon länger aller Funktionen entbunden und hatte kein Wohnrecht mehr. Der Ermittlungsrichter am Amtsgericht Kaiserslautern erließ am selben Tag Haftbefehl wegen Fluchtgefahr; er schweigt. Anfang Dezember wurde der Haftbefehl aufgehoben (→ [[#Was seither geschah]]). Die Pressemitteilung von Staatsanwaltschaft und Polizei folgte am 5. Juni. Vorgeworfen werden mehr als 100 Fälle: sexueller Missbrauch von Kindern (2010 bis Sommer 2012) und Vergewaltigung Erwachsener (2020/21). Quelle: [Presseportal / Polizeipräsidium Westpfalz (05.06.2026)](https://www.presseportal.de/blaulicht/pm/117683/6288468) · [SWR (03.06.2026, seit 04.12. mit der Entlassung fortgeschrieben)](https://www.swr.de/swraktuell/rheinland-pfalz/kaiserslautern/frueheres-fuehrendes-mitglied-des-buddhistischen-klosters-otterberg-festgenommen-100.html) · [Die Rheinpfalz](https://www.rheinpfalz.de/pfalz_artikel,-ex-m%C3%B6nch-festgenommen-ermittlungen-wegen-kindesmissbrauch-in-%C3%BCber-100-f%C3%A4llen-_arid,5897156.html)
 
 > [!warning] Vereinfacht — „mindestens acht" Betroffene vs. „über 100 Fälle"
 > Im Grenzgänger-Gespräch nennt Shi Heng Yi „mindestens acht" ihm bekannte Betroffene; die Staatsanwaltschaft spricht von „mehr als 100 Fällen". Das ist kein Widerspruch, sondern eine Verwechslung von Ebenen: „über 100" meint Tatvorwürfe, nicht Personen. Die Stellungnahme des Tempels vom 16.09.2026 sagt dasselbe (100 Fälle, acht bekannte Betroffene), ist aber die Angabe einer Partei; die Behörden nennen keine Opferzahl. Die im Gespräch geäußerte Vermutung, es reiche „bis in die 1990er" zurück, wiederholt nur der Tempel; behördlich bestätigt ist sie nicht. Quelle: [Presseportal](https://www.presseportal.de/blaulicht/pm/117683/6288468) · [Tempel-Stellungnahme (PDF)](https://www.shaolintemple.eu/uploads/Interne%20News/Statement%20C_de:eng.pdf)
@@ -235,7 +244,7 @@ Mit diesem Stand liest sich eine Stelle des Gesprächs genauer. Die behördliche
 > Der Auftritt fand statt: Am 6. Mai 2009 sprach der Dalai Lama in Albany, eingeladen von einer Stiftung um Keith Raniere und die Bronfman-Schwestern, und legte Raniere auf der Bühne eine Khata um. Einen für April geplanten Besuch hatte er nach kritischer Presse zunächst abgesagt. „Sexkult" ist allerdings die Rückschau: 2009 galt NXIVM als umstrittene Selbsthilfefirma, der Sklavenring DOS wurde erst 2017 bekannt, Raniere 2019 verurteilt. Quelle: [Wikipedia: NXIVM](https://en.wikipedia.org/wiki/NXIVM) · [News-Times (06.04.2009)](http://www.newstimes.com/news/article/Dalai-Lama-cancels-his-visit-to-Albany-118447.php)
 
 > [!warning] Unschuldsvermutung — der frühere Abt
-> Gegen den früheren Abt gilt bis zu einem rechtskräftigen Urteil die Unschuldsvermutung. Die Vorwürfe sind Gegenstand laufender Ermittlungen der Staatsanwaltschaft Kaiserslautern; eine Anklage ist zum Stand dieser Note (22.10.2026) nicht bekannt.
+> Gegen den früheren Abt gilt bis zu einem rechtskräftigen Urteil die Unschuldsvermutung. Die Vorwürfe sind Gegenstand laufender Ermittlungen der Staatsanwaltschaft Kaiserslautern; eine Anklage ist zum Stand dieser Note (08.12.2026) nicht bekannt. Dass der Haftbefehl aufgehoben wurde, ist weder ein Freispruch noch eine Einstellung.
 
 ---
 
@@ -253,6 +262,8 @@ Mit diesem Stand liest sich eine Stelle des Gesprächs genauer. Die behördliche
 *Zum Skandal (Sherlock-Recherche):*
 - [Grenzgänger Studios — „Darf ich nachfragen, Shi Heng Yi?" (23.01.2023)](https://www.youtube.com/watch?v=9BMUpD6Eo-Y) — das erste Gespräch: Verteidigung des Abts, Kritik an der SZ
 - [Shaolin Temple Europe — Stellungnahme (16.09.2026, PDF)](https://www.shaolintemple.eu/uploads/Interne%20News/Statement%20C_de:eng.pdf) — die ausführlichste Darstellung der Aufarbeitung, aus Sicht des Tempels
+- [Shaolin Temple Europe — Stellungnahme (04.12.2026, PDF)](https://www.shaolintemple.eu/uploads/Interne%20News/Official%20Statement,%2004.12.2026%202.pdf) — zur Entlassung aus der Untersuchungshaft, aus Sicht des Tempels
+- [Die Rheinpfalz — Beschuldigter aus U-Haft entlassen (08.12.2026)](https://www.rheinpfalz.de/rheinland-pfalz_artikel,-missbrauch-im-shaolin-tempel-beschuldigter-aus-u-haft-entlassen-_arid,5956354.html) — die Staatsanwaltschaft bestätigt die Entlassung (Bezahlschranke)
 - [Wikipedia — Shaolin Temple Europe](https://de.wikipedia.org/wiki/Shaolin_Temple_Europe) — Chronik 1997/2011, Jugendamt 2010, SZ 2011
 - [Die Rheinpfalz — Ex-Mönch festgenommen (5.6.2026)](https://www.rheinpfalz.de/pfalz_artikel,-ex-m%C3%B6nch-festgenommen-ermittlungen-wegen-kindesmissbrauch-in-%C3%BCber-100-f%C3%A4llen-_arid,5897156.html) — Primärquelle zur Festnahme
 - [Presseportal / Polizeipräsidium Westpfalz (5.6.2026)](https://www.presseportal.de/blaulicht/pm/117683/6288468) — offizielle Polizeipressemitteilung
@@ -268,7 +279,7 @@ Beide stehen für eine nicht-hierarchische Praxis des Nicht-Selbst (Anattā) —
 
 ### → [[Geistesblitz/Gert Scobel — Meditation kann gefaehrlich sein]]
 
-Scobel spricht über die Nebenwirkungen der Übung selbst: Bei Trauma, schwerer Depression oder Borderline-Störung können schon einfache Bodyscans Symptome verschlimmern. Shi Heng Yi zeigt eine zweite Gefahr, über die Scobel nicht spricht, die Struktur um die Praxis herum, in der „Gehorsam, Hierarchie, Loyalität, Geheimhaltung" zu Werkzeugen des Missbrauchs wurden.
+Scobel spricht über die Nebenwirkungen der Übung selbst: Bei Trauma, schwerer Depression oder Borderline-Störung können schon einfache Bodyscans Symptome verschlimmern. Das Gespräch mit Shi Heng Yi zeigt eine zweite Gefahr, über die Scobel nicht spricht, die Struktur um die Praxis herum, in der nach der Schilderung dort „Gehorsam, Hierarchie, Loyalität, Geheimhaltung" zu Werkzeugen des Missbrauchs wurden.
 
 ### → [[Geistesblitz/Dr. Pablo Hagemeyer — Narzissmus, innere Leere und das Selbst]]
 

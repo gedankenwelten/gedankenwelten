@@ -46,6 +46,30 @@ Die Gedankenwelten (luc)
 
 > → *17 weitere in* [[Zeitgeist]]
 
+### Denker
+
+> **08.12.** — [[Denker/Shi Heng Yi — Aufloesung der Identitaet|Shi Heng Yi — Die Auflösung der Identität]]
+>
+> Ein Shaolin-Meister legt die eigene Identität ab, Rolle um Rolle, bis zu dem Lehrer, den er Vater nannte und gegen den heute wegen Missbrauchs ermittelt wird.
+
+> **07.12.** — [[Denker/Adorno und Becker — Erziehung zur Muendigkeit|Adorno und Becker — Erziehung zur Mündigkeit]]
+>
+> Ungezählte Erwachsene spielen nur den Erwachsenen, der sie nie ganz geworden sind. Adornos letztes Rundfunkgespräch fragt, wie einer mündig wird in einer Welt, die es nicht ist.
+
+> **07.12.** — [[Denker/Henry Shukman — Urspruengliche Liebe|Henry Shukman — Ursprüngliche Liebe]]
+>
+> Am Anfang steht Liebe, nicht Schuld, sagt der Zen-Lehrer Henry Shukman. Vier Herbergen führen auf den Weg, und die letzte war die ganze Zeit schon da.
+
+> **04.12.** — [[Denker/Ai Weiwei — Freiheit heisst Kampf|Ai Weiwei — Freiheit heißt Kampf]]
+>
+> Freiheit ist für Ai Weiwei kein Zustand, den man erreicht, sondern Arbeit, die nie aufhört. Er gibt jedem Land eine Zensur, dem Westen ein Aquarium und sich selbst nur eine Pflicht: ehrlich zu sein.
+
+> **03.12.** — [[Denker/Xiang Biao — Das Nahe ist verschwunden|Xiang Biao — Das Nahe ist verschwunden]]
+>
+> Wir kennen die Kriege der Welt und unsere eigenen Sorgen, aber nicht den Mann, der das Frühstück verkauft. Xiang Biao nennt das den Verlust des Nahen und sieht darin eine Wurzel der Einsamkeit.
+
+> → *1 weitere in* [[Denker]]
+
 ### Panorama
 
 > **08.12.** — [[Panorama/Geopolitik|Geopolitik]]
@@ -93,28 +117,6 @@ Die Gedankenwelten (luc)
 > Ein Kind als Köder an der Haustür, ein Mann im Käfig, Menschen in Länder geflogen, die nicht ihre sind. Wer Menschen zum Mittel macht, erntet, was er sät, und nennt es dann Beweis.
 
 > → *16 weitere in* [[Spuren]]
-
-### Denker
-
-> **07.12.** — [[Denker/Adorno und Becker — Erziehung zur Muendigkeit|Adorno und Becker — Erziehung zur Mündigkeit]]
->
-> Ungezählte Erwachsene spielen nur den Erwachsenen, der sie nie ganz geworden sind. Adornos letztes Rundfunkgespräch fragt, wie einer mündig wird in einer Welt, die es nicht ist.
-
-> **07.12.** — [[Denker/Henry Shukman — Urspruengliche Liebe|Henry Shukman — Ursprüngliche Liebe]]
->
-> Am Anfang steht Liebe, nicht Schuld, sagt der Zen-Lehrer Henry Shukman. Vier Herbergen führen auf den Weg, und die letzte war die ganze Zeit schon da.
-
-> **04.12.** — [[Denker/Ai Weiwei — Freiheit heisst Kampf|Ai Weiwei — Freiheit heißt Kampf]]
->
-> Freiheit ist für Ai Weiwei kein Zustand, den man erreicht, sondern Arbeit, die nie aufhört. Er gibt jedem Land eine Zensur, dem Westen ein Aquarium und sich selbst nur eine Pflicht: ehrlich zu sein.
-
-> **03.12.** — [[Denker/Xiang Biao — Das Nahe ist verschwunden|Xiang Biao — Das Nahe ist verschwunden]]
->
-> Wir kennen die Kriege der Welt und unsere eigenen Sorgen, aber nicht den Mann, der das Frühstück verkauft. Xiang Biao nennt das den Verlust des Nahen und sieht darin eine Wurzel der Einsamkeit.
-
-> **01.12.** — [[Denker/Catrin Misselhorn — Grundfragen der Maschinenethik|Catrin Misselhorn — Grundfragen der Maschinenethik]]
->
-> Maschinen können handeln, aber nicht verantworten — Misselhorns drei Grundsätze ziehen die Grenze, hinter die kein Komfort der Automatisierung zurückführen darf.
 
 ### Geistesblitz
 
