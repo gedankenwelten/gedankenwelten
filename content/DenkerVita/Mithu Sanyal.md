@@ -115,6 +115,9 @@ Der Gegenpol in der deutschen Debatte. Münkler denkt Ordnung von der Macht her 
 ### → [[DenkerVita/Wolfgang M. Schmitt|Wolfgang M. Schmitt]]
 Mit ihm sprach sie 2026 im Brecht-Haus über Emily Brontës *Sturmhöhe*. In Lüneburg zitierte Kurt Schmitts Frage vom Vorabend, die auch Sanyals Frage ist: Wer ist eigentlich das „Wir“, das sich verteidigen soll?
 
+### → [[DenkerVita/Shida Bazyar|Shida Bazyar]]
+Wie Sanyal von Anfang an beim PEN Berlin. Sanyal will verstehen, ohne zu teilen. Bazyar lässt bei ihren Nazi-Figuren weg, was sie entlasten würde, weil sie fürchtet, dass das Verstehen ins Verharmlosen rutscht. Die Gegenüberstellung ist unsere.
+
 ---
 
 ## Gedankenwelten-Notes

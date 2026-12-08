@@ -149,6 +149,9 @@ Aly rekonstruiert aus den Akten, was Bonhoeffer 1942 von innen beobachtet hat, u
 ### → [[DenkerVita/Irina Scherbakowa|Irina Scherbakowa]]
 Zieht den Vergleich mit dem NS-Wegsehen selbst, sieht in Russland aber Gewöhnung statt Zustimmung aus Nutzen.
 
+### → [[DenkerVita/Shida Bazyar|Shida Bazyar]]
+Aly schreibt gegen das Schweigen der Familien über die eigenen Verwandten. Die Schriftstellerin Bazyar erzählt das Schweigen ihres Geburtsorts mit erfundenen Familien und hat in den wirklichen bewusst nicht geforscht. Den Vorteil, aus dem Aly die Zustimmung erklärt, lässt sie bei ihren Figuren als Grund weg.
+
 ---
 
 ## Gedankenwelten-Notes

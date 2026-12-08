@@ -500,6 +500,10 @@ Das Yale-Lab zählt die verschleppten Kinder für ein Verfahren, für das es bis
 
 Die Gegenerfahrung zu Kalesnikava. Ai Weiwei, 2011 81 Tage lang unter ständiger Bewachung festgehalten, versuchte in der Zelle, den Gedanken an Hilfe von draußen klein zu halten, und sagt, er habe sie nicht gespürt, auch wenn er sich darin geirrt habe. Zugleich sagt er, ohne Kommunikation sei man nicht einmal ein Mensch.
 
+### → [[Denker/Shida Bazyar — Die Luecken#Wie aus Mitläufern Helfer werden|Shida Bazyar — Die Lücken]]
+
+Das Gegenbild zum Geschichtswettbewerb, in einem deutschen Roman: Der junge Tobias fragt seinen Großvater nach der NS-Zeit, lässt sich einlullen und macht sein Projekt über etwas anderes. Die Jugendlichen, von denen Bota erzählt, gingen in die Archive.
+
 ---
 
 ## Weiterdenken

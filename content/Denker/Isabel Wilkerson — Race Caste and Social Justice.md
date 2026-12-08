@@ -255,6 +255,10 @@ Wilkerson beschreibt die Architektur, Darity führt die Buchhaltung dazu. Ihr Bi
 
 Zeigt die Kaste im Krankenhaus: Henrietta Lacks lag 1951 auf einer nach Hautfarbe getrennten Station, und es galt dort als üblich, was man ihr nahm.
 
+### → [[Denker/Shida Bazyar — Die Luecken#Der langweilige Ort|Shida Bazyar — Die Lücken]]
+
+Was das Mahnmal ohne Beschilderung voraussetzt, fehlte in Hermeskeil. Die Schriftstellerin Shida Bazyar wurde dort geboren und erfuhr erst 2018 aus einem Buch, dass der Ort ein Musterdorf der Nationalsozialisten war. Die Brücke ist unsere.
+
 ---
 ## Weiterdenken
 
