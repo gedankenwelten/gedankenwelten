@@ -194,7 +194,7 @@ Heinisch analysiert die brüchige MAGA-Koalition; Koschi dokumentiert ihren öff
 Heinisch analysiert Trumps innenpolitischen Verlust durch den Iran-Krieg; Lange die außenpolitische Kontrollschwäche. Beide Perspektiven ergänzen sich: Trump verliert innen wie außen die Kontrolle über das, was er begonnen hat.
 
 ### → [[Sternstunde Philosophie — Der Iran-Krieg und die Geopolitik der Gegenwart]]
-Sirus Schyek (Historiker, Genf) und Kamran Safiarian (ZDF-Journalist) — beide mit iranischen Wurzeln — analysieren denselben Konflikt aus persönlicher und historischer Perspektive: das ethisch-moralische Dilemma (böses Regime vs. Völkerrechtsbruch), die Sicherheitsdilemma-Spirale seit 2003, humanitäre Lage und Szenarien.
+Cyrus Schayegh (Historiker, Genf) und Kamran Safiarian (ZDF-Journalist) — beide mit iranischen Wurzeln — analysieren denselben Konflikt aus persönlicher und historischer Perspektive: die Streitfrage, ob ein grausames Regime und ein Völkerrechtsbruch ein Dilemma ergeben (Safiarian: ja, Schayegh: nein), die Sicherheitsdilemma-Spirale seit 2003, humanitäre Lage und Szenarien.
 
 - [[Diba Mirzaei — Irankrieg & Geschichte (Jung & Naiv 815)]] — Iran-Forscherin mit historischer Tiefe; Perspektive auf Revolutionsgeschichte, IRGC, Golfstaaten-Dilemma und westliche Doppelstandards
 

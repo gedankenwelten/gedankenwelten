@@ -139,8 +139,8 @@ f="<pfad>"; for k in "assets/.*banner" "^description:" "^raetsel:" "\[!abstract\
 - Kommt Substanz dazu (Was seither geschah, neue Abschnitte), wird `aktualisiert:` gebumpt;
   bei reiner Korrektur und bloßen Standard-Bausteinen (Banner, Wandspruch, description) nicht.
 
-Bei vielen Behauptungen gegen externe Quellen: **ein** Sherlock-Agent mit gebündeltem Auftrag
-(Opus, Haushalt: höchstens 4 Agenten, `rules/routing.md`). Bei einer Vita **ein** Humboldt-Agent zum
+Bei vielen Behauptungen gegen externe Quellen: ein Sherlock-Agent mit gebündeltem Auftrag, bei langen Notes
+mehrere nach Themen geteilt (Opus, Haushalt → `rules/routing.md`). Bei einer Vita **ein** Humboldt-Agent zum
 Prüfen an Primärquellen. Zitate gegen das Transkript liest die Hauptinstanz selbst.
 
 ### 4. Korrigieren — erst mit Andreas' Ja

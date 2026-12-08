@@ -256,6 +256,10 @@ Merkels Satz, in Europa gälten kleine Länder so viel wie große, ist dort die 
 
 Thumann misst Merkels Formel an ihren eigenen Jahren: Die Seite der Abschreckung sei ab 2010 einseitig abgebaut worden, während Russland aufrüstete.
 
+### → [[Sternstunde Philosophie — Der Iran-Krieg und die Geopolitik der Gegenwart#Reden oder nicht mehr reden|Sternstunde Philosophie — Der Iran-Krieg und die Geopolitik der Gegenwart]]
+
+Für Merkel gehört Diplomatie immer dazu, sie spricht von Russland. Der Journalist Kamran Safiarian nennt Verhandlungen mit dem iranischen Regime nach dem Massaker vom Januar 2026 „einfach ein No-Go“.
+
 ---
 
 ## Weiterdenken

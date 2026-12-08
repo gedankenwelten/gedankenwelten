@@ -78,6 +78,7 @@ Wir ordnen ihn als sicherheitspolitischen Realisten aus der linken Mitte Israels
 - **[[DenkerVita/Anat Saragusti|Anat Saragusti]]** — dieselbe Diagnose institutioneller Aushöhlung, aus Presse statt Sicherheitsapparat
 - **[[DenkerVita/Dror Etkes|Dror Etkes]]** — liefert die Kartografie zu Ayalons Apartheid-Befund
 - **[[DenkerVita/Yisrael Medad|Yisrael Medad]]** — der direkte Widerspruch: „Ami Ayalon weiß nicht, wovon er redet"
+- **[[DenkerVita/Cyrus Schayegh|Cyrus Schayegh]]** — der Genfer Historiker kritisiert, dass Israel ein politisches Problem mit Gewalt zu managen versuche; bei Gaza sagt er „genozidär“, wo Ayalon von Kriegsverbrechen spricht
 
 ## Gedankenwelten-Notes
 

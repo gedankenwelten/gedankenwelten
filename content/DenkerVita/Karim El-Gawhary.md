@@ -80,6 +80,8 @@ El-Gawhary sagt von sich, er wolle über den Nahen Osten so berichten, „wie er
 
 ## Verbindungen zu anderen Denkern
 
+- [[DenkerVita/Kamran Safiarian|Kamran Safiarian]] — Der deutsch-iranische ZDF-Reporter warnt, eine Demokratie lasse sich im Iran nicht herbeibomben, es fehlten Parteien und Gewerkschaften. El-Gawhary hat nach Umstürzen in der arabischen Welt gesehen, wie die alte Herrschaft zurückkehren kann und wie froh viele trotzdem sind, dass der Herrscher weg ist. Die Brücke ist unsere.
+
 ## Gedankenwelten-Notes
 
 - [[Zeitgeist/Bundestalk — Iran USA und die Strasse von Hormus|Bundestalk — Iran, USA und die Straße von Hormus]] — zugeschaltet aus Kairo, mit Bernd Pickert, Lisa Schneider und Ulrike Herrmann

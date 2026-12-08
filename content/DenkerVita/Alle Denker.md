@@ -796,6 +796,10 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## S
 
+**[[DenkerVita/Kamran Safiarian|Kamran Safiarian]]** — Journalist und Politikwissenschaftler (*1969), deutsch-iranischer Reporter im ZDF-*heute journal*, Autor von *Pulverfass Iran* (2011); trennt das Regime von den Menschen und hält eine herbeigebombte Demokratie für unmöglich
+
+**[[DenkerVita/Cyrus Schayegh|Cyrus Schayegh]]** — Historiker (*1972), Professor für internationale Geschichte und Politik am Geneva Graduate Institute, vorher Beirut und Princeton; Irans Regime ist illegitim und der Krieg gegen Iran völkerrechtswidrig, „zwei Probleme, nicht eines“; *The Middle East and the Making of the Modern World* (2017), *Modern Transimperial History* (2026)
+
 **[[DenkerVita/Linda Rachel Sabiers|Linda Rachel Sabiers]]** — Autorin und Kolumnistin, schreibt über das gewöhnliche jüdische Leben in Berlin (SZ-Magazin-Kolumne 2019, *Kleine Momente in der großen Stadt*)
 
 **[[DenkerVita/Pedro Sánchez|Pedro Sánchez]]** — spanischer Sozialdemokrat (PSOE), Ministerpräsident seit 2018; Mindestlohn, Arbeitsmarktreform und Amnestie für die einen, Korruption im Umfeld und Wohnungsnot für die anderen; verlor die Wahl am 29.11.2026 und trat als Parteichef zurück

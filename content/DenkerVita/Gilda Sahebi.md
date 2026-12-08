@@ -88,6 +88,7 @@ Kurze SPD-Mitgliedschaft (2009–2014), heute parteilos. Ihre Arbeit ist explizi
 - [[DenkerVita/Abdolkarim Soroush]] — Der Reformer neben der Revolte. Soroush, 1979 revolutionär gesinnt und bald Kritiker der Theokratie, setzt auf eine Reform des Glaubens von innen: Religiöses Wissen sei menschlich und revidierbar, Frauenrechte gehörten in die Rechtsfindung. Die Bewegung, die Sahebi beschreibt, wartet auf keine theologische Reform mehr; „Frau, Leben, Freiheit“ ist für sie ein eigener Gesellschaftsentwurf.
 - [[DenkerVita/Arne Semsrott]] — Ihr Partner im Podcast *Gilda con Arne*. Semsrott setzt gegen den Rechtsextremismus auf Vorbereitung statt Empörung, auf Informationsfreiheit und strategische Klagen, Sahebi auf das Verbinden über konstruierte Spaltungslinien hinweg. Er arbeitet an den Regeln und Institutionen, sie an den Erzählungen, die Menschen gegeneinander stellen.
 - [[DenkerVita/Alice Bota|Alice Bota]] — erzählt den belarussischen Protest von 2020 mit seinem weiblichen Gesicht, wie Sahebi den iranischen von 2022.
+- [[DenkerVita/Kamran Safiarian|Kamran Safiarian]] — Der in Teheran geborene ZDF-Reporter nennt den Krieg von 2026 ein „riesengroßes Dilemma“. Sahebi fand ihn völkerrechtlich sehr klar und hielt es trotzdem für möglich, dass er das Land befreit. Safiarian glaubt nicht, dass sich eine Demokratie herbeibomben lässt.
 
 ## Gedankenwelten-Notes
 
