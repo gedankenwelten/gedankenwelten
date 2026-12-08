@@ -4702,7 +4702,7 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 |---|---|
 | **Vortrag / Video** | [Adorno in 60 Minuten](https://www.youtube.com/watch?v=2sNlmGneXmM) |
 | **Notiz** | [[Walther Ziegler — Adorno in 60 Minuten]] |
-| **Transkript** | `Gedankenwelten/Transkripte/Adorno_60_Minuten_Transkript.txt` |
+| **Transkript** | `Gedankenwelten/Transkripte/Adorno_60_Minuten_whisper.txt` (neu abgeschrieben 08.12.2026, maßgeblich) · `Gedankenwelten/Transkripte/Adorno_60_Minuten_Transkript.txt` (YouTube-Untertitel, Zitate oft verstümmelt) |
 
 | | |
 |---|---|

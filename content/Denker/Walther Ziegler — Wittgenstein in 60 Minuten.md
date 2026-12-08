@@ -285,7 +285,7 @@ Wittgenstein nennt Hegels Weltgeist explizit einen „unsinnigen Satz." Das ist 
 
 ### → [[Walther Ziegler — Adorno in 60 Minuten]]
 
-Adorno und die Frankfurter Schule übernahmen Wittgensteins Sprachkritik — und radikalisierten sie. Wo Wittgenstein noch sagte, Philosophie dürfe Sprachspiele nur beschreiben, forderte Adorno Ideologiekritik: Sprache trägt Herrschaft in sich, und genau das muss aufgedeckt werden. Das ist der Konflikt, den Marcuse gegen Wittgenstein formuliert.
+Wittgenstein sagte, Philosophie dürfe den Gebrauch der Sprache nur beschreiben. Ziegler nennt dazu den Widerspruch Herbert Marcuses. Auch Adorno widersprach: Philosophie müsse „gegen Wittgenstein“ sagen, „was nicht sich sagen läßt“ (*Negative Dialektik*). Im Adorno-Vortrag geht es um die Herrschaft, die in den Wörtern steckt.
 
 ### → [[Walther Ziegler — Sartre in 60 Minuten]]
 
