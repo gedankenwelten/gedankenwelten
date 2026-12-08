@@ -243,7 +243,7 @@ Für andere Kriege wird bei uns über dieselbe Frage gestritten. Der Militärök
 > [!question] Weitergedacht
 > Im Memorandum von 2026 kommen die Gefangenen nicht vor. *Wer müsste mit am Tisch sitzen, damit ein Ende der Bomben nicht auf ihre Kosten geht?*
 
-→ Weiter im Panorama, am Beispiel Russland: **[[Panorama/Wie umgehen mit Russland#Isolieren oder reden?|Isolieren oder reden?]]** Was aus den Tätern wird, wenn das Reden gelingt: [[Ralf K. Wuestenberg — Versoehnung und Amnestie#Was wurde aus dem Tausch Wahrheit gegen Straffreiheit?|Was wurde aus dem Tausch Wahrheit gegen Straffreiheit?]]
+→ Weiter im Panorama: **[[Panorama/Geopolitik#Wer sitzt am Tisch, und wer zahlt?|Wer sitzt am Tisch, und wer zahlt?]]** und, am Beispiel Russland, **[[Panorama/Wie umgehen mit Russland#Isolieren oder reden?|Isolieren oder reden?]]** Was aus den Tätern wird, wenn das Reden gelingt: [[Ralf K. Wuestenberg — Versoehnung und Amnestie#Was wurde aus dem Tausch Wahrheit gegen Straffreiheit?|Was wurde aus dem Tausch Wahrheit gegen Straffreiheit?]]
 
 ---
 
