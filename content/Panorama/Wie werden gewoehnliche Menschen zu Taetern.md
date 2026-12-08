@@ -2,7 +2,7 @@
 title: "Wie werden gewöhnliche Menschen zu Tätern?"
 date: 2026-10-10
 erstellt: 2026-10-10
-aktualisiert: 2026-11-28
+aktualisiert: 2026-12-08
 description: "Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren."
 raetsel: "Einer reicht das Blatt weiter. Einer behält die Hände leer."
 panorama-art: wachsend
@@ -55,6 +55,7 @@ Für Täter der Gegenwart, die allein handeln, wird die Frage oft mit „krank�
 - **[[Robert Musil — Die Verwirrungen des Zoeglings Toerless#Beineberg oder die Ideologie der Entmenschlichung|Robert Musil]]:** Zwei Täter im Keim: Reiting, dem jede Begründung gleich ist, und Beineberg, der ohne Weltanschauung nicht quälen kann, wobei die Weltanschauung beliebig und geliehen ist.
 - **[[Jihan Alomar — Gefangen vom Islamischen Staat#Was die Männer sagten|Jihan Alomar]]:** Die Männer des IS lachten beim Schlagen und kündigten die Auslöschung als Programm an — ein Völkermord, der sich selbst erklärt und nichts Gedankenloses hat.
 - **[[Götz Aly — Wie konnte das geschehen#Von hinten anfangen|Götz Aly]]:** Die Mehrheit der Deutschen glaubte Hitler weder die Weltanschauung noch den Fanatismus; sie wurde durch Interessen und gezielte Einbeziehung gewonnen.
+- **[[Denker/Shida Bazyar — Die Luecken#Weil sie es sein wollen|Shida Bazyar]]:** Die Schriftstellerin erzählt bei den Nationalsozialisten in ihrem Roman Not und Vorteil bewusst nicht als Gründe mit. Sie sollen es sein, „weil sie das sein wollen“, sagt sie im Gespräch über ihre Figuren, als mündige Erwachsene; befriedigt hat die Antwort sie selbst nicht.
 - **[[Marcant und Eichi — Ausstieg aus der Neonazi-Szene#Bomberjacke statt Weltbild|Eichi]]:** Die politische Richtung habe ihn gar nicht interessiert, nur die Jungs nicht zu enttäuschen — und doch besteht er darauf, selbst gewählt zu haben.
 
 <details><summary>Weitere Stimmen (7)</summary>
@@ -239,6 +240,7 @@ Dass Menschen eine Auskunft meiden, die sie in die Pflicht nähme, lässt sich a
 | 10.11.2026 | [[Simone Weil — Die Ilias oder das Poem der Gewalt#Nachbesprechung|Simone Weil — Die Ilias oder das Poem der Gewalt]] | Gehorsam, Gruppe oder Gelegenheit: Ruanda als zweiter Radiofall (Yanagizawa-Drott 2014, Straus 2007), Entmenschlichung folgt der Gewalt auch (Kteily 2015), Täter erkennen ihre Opfer (Mariot 2020, Bloom), Frühwarnung in der Praxis (UN-Raster 2014, Buerger & Benesch 2024) · Pfeifer als Stimme |
 | 13.11.2026 | [[Erich Fromm — Psychoanalyse des Faschismus#Nachbesprechung|Erich Fromm — Psychoanalyse des Faschismus]] | Wird man zum Täter gemacht, von der Gegenwart her: Bedrohung weckt Autoritarismus (Onraet 2013 über 91 Länder, Onraet 2014 Längsschnitt), Autoritarismus und Dominanzorientierung als zwei Haltungen statt einer Struktur, Erblichkeit (Osborne u. a. 2023, McCourt 1999) · Fromm-Stimme geschärft |
 | 28.11.2026 | [[Lucie Kluge — Goebbels Telefonistin erinnert sich#Nachbesprechung|Lucie Kluge — Goebbels’ Telefonistin erinnert sich]] | Neue Frage „Was weiß, wer nur dabei ist?“: Johnson & Reuband 2005, Wildt 2008 (wissen können, wissen wollen; Dürkefelden), Rundfunkverordnung 1939 („Anstandspflicht“), Bajohr & Pohl 2006 (Vergeltungsangst statt Scham), Longerich 2006 (Mitwisser), Vu u. a. 2023 (Meta-Analyse), Grossman & van der Weele 2016, Hertwig & Engel 2016 · Aly, Kluge, Fromm, Arendt, Fleming, Wagner, Niess, Davies als Stimmen |
+| 08.12.2026 | [[Denker/Shida Bazyar — Die Luecken#Genügt es, dass sie es wollten?\|Shida Bazyar — Die Lücken]] | Gedankenlos oder überzeugt, vom Roman her: die Entscheidung ohne Begründung, neben Mann 2000, Browning 2025 und Alys Vorteilen · neu Bazyar |
 
 ---
 

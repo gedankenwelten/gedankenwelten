@@ -409,6 +409,10 @@ Was Kurt Militarisierung nach innen nennt, verhandelt der Innenausschuss im Wort
 
 Thumann erklärt die russische Begründung, um ihr zu widersprechen, also Verstehen ohne Teilen im Sinne Sanyals, und gerät dabei an einer Stelle in den Spott, vor dem sie warnt.
 
+### → [[Denker/Shida Bazyar — Die Luecken#Eine Tote muss erzählen|Shida Bazyar — Die Lücken]]
+
+Die Gegenstimme zu „verstehen, ohne zu teilen“, aus der Literatur: Shida Bazyar rückt in ihrem Roman nah an Nationalsozialisten heran und stellt eine Erzählerin dazwischen, damit man am Ende nicht denkt, dann sei es ja nicht so schlimm. Sanyal spricht über Putin, Bazyar über die Nachbarn von 1938; die Gegenüberstellung ist unsere.
+
 ---
 
 ## Weiterdenken

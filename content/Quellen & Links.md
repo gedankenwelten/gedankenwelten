@@ -7,6 +7,16 @@ tags:
 ---
 
 
+## Shida Bazyar — Die Lücken
+
+| | |
+|---|---|
+| **Lesung und Gespräch** | [Shida Bazyar: Die Lücken](https://www.youtube.com/watch?v=QGRPEyBeRxQ) (Literaturforum im Brecht-Haus, mit Maha El Hissy, Oktober 2026) |
+| **Ergänzend** | [Das Blaue Sofa mit Shida Bazyar](https://www.youtube.com/watch?v=1JUV8nBI4Pw) (mit Cécile Schortmann, 06.10.2026) · [Interview der Universität Hildesheim](https://www.uni-hildesheim.de/fb3/institute/idsl/aktuelles/detailansicht/was-gibt-ihnen-hoffnung-shida-bazyar/) (30.11.2026) |
+| **Zur Ortsgeschichte** | [Rundgang der Projektgruppe Gaumusterdorf](https://www.gaumusterdorf-hermeskeil.de/karte) · [Alemannia Judaica, Hermeskeil](https://www.alemannia-judaica.de/hermeskeil_synagoge.htm) · [Dittmar Lauer, NSDAP-Kreisleitung Hermeskeil](https://www.dittmar-lauer.de/pdf_Dateien/Kreisleitung_Jahrbuch2017.pdf) · [Klaus Neumann, Inside Story](https://insidestory.org.au/a-stumbling-council-a-prize-winning-novelist-and-the-search-for-an-unsullied-heimat/) |
+| **Notiz** | [[Denker/Shida Bazyar — Die Luecken\|Shida Bazyar — Die Lücken]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Bazyar_Luecken_Brechthaus_Transkript.txt` · `Bazyar_Luecken_Brechthaus_Sprecher.txt` (Sprecher nach Stimmabdruck) · `Bazyar_Luecken_BlauesSofa_Transkript.txt` |
+
 ## WDR Menschen hautnah — Junge Jüdinnen in Deutschland
 
 | | |

@@ -92,6 +92,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## B
 
+**[[DenkerVita/Shida Bazyar|Shida Bazyar]]** — Schriftstellerin (*1988 in Hermeskeil), Deutscher Buchpreis 2026 für *Die Lücken*; erzählt die NS-Täter ihres Geburtsorts als gewöhnliche Menschen, die es so wollten, und das Schweigen, in das später auch Geflüchtete hineinziehen
+
 **[[DenkerVita/Hellmut Becker|Hellmut Becker]]** — Jurist und Bildungspolitiker (1913–1993), Gründungsdirektor des Max-Planck-Instituts für Bildungsforschung, Gesprächspartner Adornos in *Erziehung zur Mündigkeit*; kritisierte die „verwaltete Schule“ und die Dreigliederung, verschwieg öffentlich seine NSDAP-Mitgliedschaft und förderte Gerold Becker weiter, nachdem er von einem Übergriff wusste
 
 **[[DenkerVita/Helene Braun|Helene Braun]]** — Jüdische Theologin, angehende liberale Rabbinerin aus Hannover, Mitgründerin von Keshet Deutschland, seit 2026 Theologische Referentin am House of One

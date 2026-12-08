@@ -387,6 +387,10 @@ Eine frühe Anhängerin lässt im April 1945 die Pelze der Ministergattin hänge
 
 Die Teilhabeforscherin Gudrun Wansing nennt die Gründung der Werkstätten vor dem Hintergrund der NS-Morde an behinderten Menschen eine Errungenschaft und fragt zugleich, wen die „Beschützenden Werkstätten“ schützen sollten: die Menschen mit Behinderung vor der Gesellschaft oder umgekehrt.
 
+### → [[Denker/Shida Bazyar — Die Luecken#Die gemähte Wiese|Shida Bazyar — Die Lücken]]
+
+Alys Käufer wollen nicht, dass die Leute zurückkommen. In Shida Bazyars Roman kommt einer zurück: Emil Ackermann besucht seinen Geburtsort und findet den jüdischen Friedhof zugewachsen. Beides zusammen zu lesen ist unsere Idee. Bazyar lässt den Vorteil als Grund ihrer Nazi-Figuren bewusst weg.
+
 ---
 
 ## Weiterdenken

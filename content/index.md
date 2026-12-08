@@ -48,6 +48,10 @@ Die Gedankenwelten (luc)
 
 ### Denker
 
+> **08.12.** — [[Denker/Shida Bazyar — Die Luecken|Shida Bazyar — Die Lücken]]
+>
+> Ein Parkplatz, der zu groß ist für das Dorf, und niemand fragt, warum. Shida Bazyar erzählt, wer in einem Ort fehlt und wie das Schweigen auch die erreicht, die später kommen.
+
 > **08.12.** — [[Denker/Shi Heng Yi — Aufloesung der Identitaet|Shi Heng Yi — Die Auflösung der Identität]]
 >
 > Ein Shaolin-Meister legt die eigene Identität ab, Rolle um Rolle, bis zu dem Lehrer, den er Vater nannte und gegen den heute wegen Missbrauchs ermittelt wird.
@@ -64,13 +68,17 @@ Die Gedankenwelten (luc)
 >
 > Freiheit ist für Ai Weiwei kein Zustand, den man erreicht, sondern Arbeit, die nie aufhört. Er gibt jedem Land eine Zensur, dem Westen ein Aquarium und sich selbst nur eine Pflicht: ehrlich zu sein.
 
-> **03.12.** — [[Denker/Xiang Biao — Das Nahe ist verschwunden|Xiang Biao — Das Nahe ist verschwunden]]
->
-> Wir kennen die Kriege der Welt und unsere eigenen Sorgen, aber nicht den Mann, der das Frühstück verkauft. Xiang Biao nennt das den Verlust des Nahen und sieht darin eine Wurzel der Einsamkeit.
-
-> → *1 weitere in* [[Denker]]
+> → *2 weitere in* [[Denker]]
 
 ### Panorama
+
+> **08.12.** — [[Panorama/Wie werden gewoehnliche Menschen zu Taetern|Wie werden gewöhnliche Menschen zu Tätern?]]
+>
+> Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
+
+> **08.12.** — [[Panorama/Wer bestimmt wie erinnert wird|Wer bestimmt, wie erinnert wird?]]
+>
+> Eine Gemeinde, ein Amt, eine Regierung, ein geteiltes Land: Fünf offene Fragen danach, wem ein Gedenken gehört, was Macht an der Erinnerung ändern kann, ob Erinnerung schützt, wessen Tote erinnert werden und ob die Wahrheit versöhnt.
 
 > **08.12.** — [[Panorama/Geopolitik|Geopolitik]]
 >
@@ -84,15 +92,7 @@ Die Gedankenwelten (luc)
 >
 > Wer glaubt, es reiche nicht für alle, greift zu. Am Bodensee einigten sich Fischer jedes Jahr neu, beim Ozon die ganze Welt. Offene Fragen dazu, wie man teilt, was nicht mehr wächst.
 
-> **04.12.** — [[Panorama/Warum waehlen Menschen Autoritaere|Warum wählen Menschen Autoritäre?]]
->
-> Aus Not oder aus Überzeugung, aus Kränkung oder aus Kalkül? Sechs offene Fragen dazu, warum Menschen autoritär wählen, von Weimar bis Schwerin, und die Stimmen, die sich an ihnen reiben.
-
-> **03.12.** — [[Panorama/Was macht die KI aus unserem Denken|Was macht die KI aus unserem Denken?]]
->
-> Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben.
-
-> → *12 weitere in* [[Panorama]]
+> → *14 weitere in* [[Panorama]]
 
 ### Spuren
 

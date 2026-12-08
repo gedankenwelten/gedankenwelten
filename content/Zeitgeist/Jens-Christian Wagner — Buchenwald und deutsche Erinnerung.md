@@ -316,3 +316,7 @@ Dieselbe Diagnose für beide deutsche Staaten, aber eine andere Erklärung für 
 ### → [[Geistesblitz/Harald Meller und Kai Michel — Im Herzen der Macht#Keine deutschen Kaiser|Harald Meller und Kai Michel — Im Herzen der Macht]]
 
 Die ältere Schicht der Umdeutung. Der Archäologe Harald Meller und der Historiker Kai Michel zeigen, wie die Nationalsozialisten das Mittelalter für sich zurechtgruben, von Himmlers Heinrich-Kult in Quedlinburg bis zur Schamanin, die zum Mann erklärt wurde. Ottos Familie nennt Michel eine „slawisch-fränkisch-byzantinische Koproduktion“. Wagner und die beiden beziehen sich nicht aufeinander; gemeinsam ist ihnen der Befund, dass Geschichte als Beleg für eine fertige Weltanschauung benutzt wird.
+
+### → [[Denker/Shida Bazyar — Die Luecken#Wie aus Mitläufern Helfer werden|Shida Bazyar — Die Lücken]]
+
+Ein Einwand aus der Kleinstadt. Wagner setzt auf die Gedenkorte in der Nachbarschaft. Die Schriftstellerin Shida Bazyar hat in Hermeskeil den Eindruck gewonnen, dass die Arbeit zum nahen Lager auch bequem sein kann, weil man dann nicht in die eigene Stadt hineinschaut.

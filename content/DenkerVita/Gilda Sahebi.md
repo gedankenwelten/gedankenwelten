@@ -89,6 +89,7 @@ Kurze SPD-Mitgliedschaft (2009–2014), heute parteilos. Ihre Arbeit ist explizi
 - [[DenkerVita/Arne Semsrott]] — Ihr Partner im Podcast *Gilda con Arne*. Semsrott setzt gegen den Rechtsextremismus auf Vorbereitung statt Empörung, auf Informationsfreiheit und strategische Klagen, Sahebi auf das Verbinden über konstruierte Spaltungslinien hinweg. Er arbeitet an den Regeln und Institutionen, sie an den Erzählungen, die Menschen gegeneinander stellen.
 - [[DenkerVita/Alice Bota|Alice Bota]] — erzählt den belarussischen Protest von 2020 mit seinem weiblichen Gesicht, wie Sahebi den iranischen von 2022.
 - [[DenkerVita/Kamran Safiarian|Kamran Safiarian]] — Der in Teheran geborene ZDF-Reporter nennt den Krieg von 2026 ein „riesengroßes Dilemma“. Sahebi fand ihn völkerrechtlich sehr klar und hielt es trotzdem für möglich, dass er das Land befreit. Safiarian glaubt nicht, dass sich eine Demokratie herbeibomben lässt.
+- [[DenkerVita/Shida Bazyar|Shida Bazyar]] — Auch ihre Eltern flohen als Gegner des Regimes aus dem Iran, sie selbst kam im Hunsrück zur Welt. Sahebi beschreibt, wie Mächtige Spaltung betreiben; die Schriftstellerin Bazyar sagt über den Vorwurf, wer Rassismus anspreche, spalte: „Die Spaltungen sind schon vorhanden.“
 
 ## Gedankenwelten-Notes
 

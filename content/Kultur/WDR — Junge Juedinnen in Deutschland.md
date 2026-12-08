@@ -252,6 +252,10 @@ Rina und Sana erzählen von Freunden aus derselben Einwanderung, denen es am lie
 
 Helene will nicht als „die Toten“ gesehen werden, und das Panorama fragt, wem das Gedenken an die Toten gehört. Am 9. Oktober 2026 gaben jüdische Studierende in Halle ihre eigene Antwort. Sie hakten sich vor der Synagoge unter, um den AfD-Landtagsvizepräsidenten nicht durchzulassen: „Wir lassen unser Gedenken nicht kapern.“ So unsere Einordnung: Wer als lebendig gesehen werden will, will auch beim eigenen Gedenken mitreden.
 
+### → [[Denker/Shida Bazyar — Die Luecken#Wer fehlt|Shida Bazyar — Die Lücken]]
+
+Der Roman des Jahres 2026 fragt, wer in einem Ort fehlt: Die Lücken sind für Shida Bazyar „die Menschen, die es nicht mehr gibt“. Rina will, dass man bei Juden an mehr denkt als an Holocaust und Geschichte. So unsere Einordnung: Das eine nimmt dem anderen nichts weg, aber wer nur den Roman liest, hat die Lebenden noch nicht kennengelernt.
+
 ---
 
 ## Weiterdenken

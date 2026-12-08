@@ -1685,3 +1685,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Josch Zauner
 **Status:** ✓ Vollanalyse → [[DenkerVita/Josch Zauner]]
+
+## Shida Bazyar
+**Status:** ✓ Vollanalyse → [[DenkerVita/Shida Bazyar]]
