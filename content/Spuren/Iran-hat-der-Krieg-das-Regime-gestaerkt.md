@@ -16,9 +16,10 @@ status: offen
 konfidenz: 60%
 review-takt: 21-tage
 eroeffnet: 2026-06-19
-aktualisiert: 2026-12-03
+aktualisiert: 2026-12-08
 presseschau_aktualisiert: 2026-09-12
 description: "Man wollte eine atomar strebende Terror-Macht zerschlagen, nicht den Menschen helfen — die Spur prüft, ob der Krieg sein Ziel verfehlte und das Regime als Nebenwirkung sogar festigte."
+raetsel: "Einer schlug auf den Riss im Krug. Hält er seitdem, oder klingt er nur härter?"
 ---
 
 # Iran — hat der Krieg das Regime gestärkt, das er zerschlagen wollte?
@@ -42,94 +43,105 @@ description: "Man wollte eine atomar strebende Terror-Macht zerschlagen, nicht d
 > sondern eine **These über die Wirkung**: Hat der Krieg sein *eigenes* Ziel verfehlt — und als Nebenwirkung
 > das innerlich wankende Regime **gefestigt** statt zerschlagen? Ein Schlag, der schweißt statt zu brechen.
 
+*Stand 08.12.2026 · unsere Einschätzung: 60 %, unverändert seit dem 08.11. · Was wir vermuten und woran wir merken, ob
+wir falsch liegen, steht [[#Die These|unter dem Verlauf]].*
+
 ---
 
-## Die These
-
-> **Stand (Konfidenz 60 %, seit 08.11.2026):** Das reale Ziel des Krieges war, eine **atomar strebende, terror-stützende
-> Macht zu zerschlagen** — auf zwei Säulen: (1) **die Bombe / Urananreicherung** stoppen und (2) den **Staat
-> brechen, der Hisbollah, Hamas und Huthis stützt** (die „Achse"). *Nicht* ein Regimewechsel an sich, *nicht*
-> ein humanitäres Anliegen. **Belegt:** weder USA noch Israel handelten im Interesse der iranischen *Menschen*;
-> die „Befreiung des Volkes" war Rhetorik, nie Motiv. Israels Antrieb ist die — durchaus berechtigte — Furcht
-> vor einem existenziellen Schlag (Bombe *und* Proxy-Angriffe gegen die eigene Gesellschaft). Trumps Motive
-> bleiben opak, vermutlich eine **Mischung**: Machtausübung, das sich schließende Fenster (gegen ein atomar
-> bewaffnetes Iran wäre genau diese Macht nicht mehr ausübbar), ein Öl-Konkurrent, Innenpolitik — und
-> womöglich, ganz banal, die Zerstörung von **Obamas** Erbe (→ Gemengelage unten).
->
-> **Die These:** Gemessen an seinem *realen* Ziel ist der Krieg wahrscheinlich ein **Fehlschlag**. Das
-> Atomprogramm ist zurückgeworfen, aber der IAEO-Kontrolle entzogen und damit unüberprüfbar, womöglich mit dem
-> **gegenteiligen Anreiz** (nur die Bombe hätte solche Angriffe abgeschreckt). Und statt zerschlagen zu werden,
-> hat der Schlag das innerlich wankende Regime **konsolidiert** — *rally around the flag*, Härtung unter
-> Mojtaba Khamenei. Am Ende: Scherben, eine unsicherere Lage *und* ein festeres Regime.
-
-> [!note] Was Intention wäre — und was sie war
-> Den Menschen zu helfen, sich von einem gewaltbereiten Regime zu befreien, *wäre* für die Gedankenwelten eine
-> **wünschbare** Intention. In der Realität war sie es **nie**. Diese Spur misst den Krieg deshalb an dem, was
-> er *wirklich* wollte (zerschlagen: Bombe + Terror-Macht), nicht an dem, was man ihm zugutehalten möchte — die
-> beiden nicht zu verwechseln, ist hier der eigentliche Sampajañña.
-
-> [!warning] Fairness: die Ziele waren nicht fiktiv
-> Iran *ist* gewaltbereit (Rekord-Hinrichtungen, Protest-Niederschlagung), strebte nach Anreicherung und stützt
-> bewaffnete Proxys — die Bedrohung, gegen die sich der Krieg richtete, ist **real**, nicht erfunden. Yin-Yang
-> heißt nicht, das Regime weißzuwaschen. Die Frage ist allein: Hat *militärisches Zerschlagen von außen* diese
-> Macht gebrochen — oder gefestigt? „Achse des Bösen" ist zugleich ein **Kampfbegriff** (Bush 2002); die Sache
-> dahinter (Proxy-Sponsoring) ist belegt, der Rahmen ist Rhetorik. Beides auseinanderhalten.
-
-Der zweite Befund ist ein **Yin-Yang-Muster** (→ [[Gedanken/Yin und Yang — Alles trägt sein Gegenteil in sich|Yin und Yang]]): Der Schlag, der das Regime *zerschlagen* sollte, trägt sein Gegenteil in sich und festigt, was er brechen wollte — der *rally-around-the-flag*-Effekt. Wandel kommt selten von außen erzwungen; die belastbarste Veränderung wäre **von innen** gewachsen (→ [[Denker/Abdolkarim Soroush — Reformation des Glaubens von innen|Soroush: Reformation von innen]]) — und genau dieses innere Fenster hat der Krieg womöglich zugeschlagen.
-
-## Die Gemengelage der Interessen
-
-> [!warning] Warum dieser Abschnitt — damit der Kern nicht missverstanden wird
-> Eine Spur mit falschem Kern ist wertlos. Diese Spur behauptet **nicht**, der Krieg sei reine Bosheit gegen
-> ein unschuldiges Land, und **nicht**, er habe ein humanitäres Ziel verraten (das es nie gab). Sie behauptet:
-> *Militärisches Zerschlagen von außen* hat eine **reale** Bedrohung nicht gebrochen, sondern die Falken auf
-> beiden Seiten gestärkt. Die Antriebe dahinter sind vielschichtig — hier offengelegt, **Belegtes von Deutung
-> getrennt** (Pressekodex: ein Interesse darf man *vermuten*, nicht als bewiesene Absicht setzen).
-
-**Die realen Ziele — zwei Säulen, beide mit Haken:**
-- **Säule 1 — die Bombe / Anreicherung stoppen.** Israels existenzielle Linie; Auslöser war der IAEO-Befund über ~408 kg auf 60 % angereichertes Uran. *Haken:* US-eigene Geheimdienste sind über den Schaden uneins — [DIA: 3–6 Monate, Pentagon: 1–2 Jahre](https://www.armscontrol.org/issue-briefs/2025-07/irans-nuclear-program-after-strikes-whats-left-and-whats-next), nur **eine** der drei Anlagen schwer zerstört, der HEU-Bestand vorab verlagert. [BELEGT]
-- **Säule 2 — die terror-stützende Macht zerschlagen** (Hisbollah, Hamas, Huthis). *Haken:* Dieses Netzwerk war **bereits 2024** gebrochen ([Nasrallah & Sinwar tot, Assad gestürzt](https://www.brookings.edu/articles/hezbollah-and-the-axis-of-resistance-in-2024)) — nicht erst durch diesen Krieg. Die zweite Säule war zu großen Teilen schon eingelöst, *bevor* der Krieg begann. [BELEGT]
-- **Regimewechsel** war 2025 *kein* operatives Ziel, erst 2026 explizit. [BELEGT 2026]
-- **Humanitär war es nie.** Zielwahl (Nuklear-/Raketen-/Energie-Infrastruktur) und die *verschärfte* Repression sprechen dagegen. (Inferenz aus Zielwahl + Folgen — als *Deutung* markiert, kein Absichtsbeweis.)
-
-**Wer was will:**
-
-| Akteur | Interesse |
-|---|---|
-| **Israel** | Bombe verhindern (existenziell, Bombe *und* Proxy-Angriffe); ab 2026 auch Regimekollaps |
-| **USA / Trump** | Counterproliferation + Machtprojektion; das sich schließende Fenster (gegen ein nukleares Iran nicht mehr ausübbar); Innenpolitik; Golfstaaten zum Mitziehen gedrängt — *und* (Deutung) Obamas Erbe zerstören |
-| **Golfstaaten** | baten *nicht* um den Krieg, wollen ihn nun aber nicht zu früh beendet sehen — zugleich verwundbar durch die Hormuz-Schließung |
-| **China** | Energiesicherheit, Einfluss bei beiden Seiten, keine direkte Beteiligung |
-| **Russland** | pro Teheran in Worten, durch die Ukraine gebunden in Taten |
-| **EU** | erst Deeskalation, dann gespalten (Israels Selbstverteidigungsrecht anerkennend) |
-
-**Die Wurzel (deckt unsere [[Zeitgeist/Sternstunde Philosophie — Der Iran-Krieg und die Geopolitik der Gegenwart|Sternstunde-Note]]):** Trumps **einseitige JCPOA-Kündigung 2018** löste die Eskalation aus. Unter dem Deal hatte Iran [98 % seines Bestands abgebaut, die Anreicherung auf 3,7 % gedeckelt und blieb vier Jahre vertragstreu](https://theconversation.com/trumps-first-term-lies-at-the-heart-of-escalation-between-iran-and-israel-259199) — danach explodierte der Bestand auf 60 %. *Der Krieg bekämpft eine Gefahr, die seine eigene Vorgeschichte schuf.* [BELEGT]
-
-> [!note] Die banalste Erklärung — und warum sie zählt (Vermutung, kein Beweis)
-> Es braucht vielleicht keine große Strategie. Der JCPOA war **Obamas** außenpolitisches Prestigeprojekt — und
-> Obamas Erbe zu zerstören ist bei Trump ein **breit belegtes Muster**, nicht ein Einzelfall: Pariser
-> Klimaabkommen, [Obamacare (Individual Mandate), DACA, Kuba-Politik, JCPOA](https://www.newsweek.com/trump-undoing-obamas-legacy-and-iran-nuclear-deal-latest-casualty-916150) — Pence versprach, „*jede* Obama-Verfügung"
-> rückgängig zu machen, vom Plumpen (die Fahrrad-Sharing-Station vorm Weißen Haus) bis zum Tiefgreifenden.
-> Analysten nennen es [viszeral und persönlich, verwurzelt im Birther-Movement](https://www.bostonglobe.com/news/nation/2017/12/16/trump-greatest-mission-erasing-obama-legacy/OA9M4qwS2hHlOj3MGLxGxK/story.html): „man muss ihm nur erklären,
-> dass etwas das Gegenteil von dem ist, was Obama tat." In dieses Muster fügt sich die JCPOA-Kündigung
-> lückenlos — und der Krieg als ihre „Vollendung" wäre dann weniger Geopolitik als **persönlicher Groll**.
-> Den *strategischen Überbau* liefern vermutlich die Berater, die wenigstens eine Erzählung um den Impuls
-> bauen, damit das Plumpe nicht nackt sichtbar wird. Hannah Arendts **Banalität** (→ [[Denker/Hannah Arendt — Denken ohne Geländer|Arendt]]):
-> das Verheerende ist oft nicht das Dämonische, sondern das Gedankenlose, Kleinliche.
-> **Pressekodex-Vorbehalt:** Das Obama-Erasure-*Muster* ist belegt; die *Motiv-Zuschreibung* für genau diesen
-> Krieg bleibt Deutung — als ein Faden in der Gemengelage ehrlich benannt, nicht als bewiesene Absicht gesetzt.
-
-## Falsifikation
-
-*Vorab registriert am 19.06.2026 — nicht aufweichen.* (Sehr frischer Fall: Der Krieg endete erst am 17.06.2026. Die These ist eine Frühlesart und entsprechend revidierbar.)
-
-**Gestärkt, wenn:** Mojtabas Regime festigt seine Macht weiter · die Repression läuft *ohne* organische Reform · das Atomprogramm wird ohne IAEO-Kontrolle wieder aufgebaut (ggf. mit beschleunigter Weaponisierung als „Lehre aus dem Krieg") · die nationalistische Einung hält an · Iran rekonstituiert seine regionalen Allianzen.
-
-**Geschwächt / widerlegt, wenn:** das Regime **fällt** oder in einen echten Übergang kippt · die Iraner*innen befreien sich *und schreiben das dem äußeren Druck zu* · das Atomprogramm ist nachweislich dauerhaft demontiert (der Krieg hätte dann einen realen Sicherheitsgewinn erbracht, unabhängig vom Regime-Bestand) · die „Konsolidierung" erweist sich als kurzlebige Kriegs-Rally, die mit zurückkehrender Wirtschaftsnot zerbricht (innerer Kollaps nur *aufgeschoben*, nicht verhindert) · Iran geht langfristig **schwächer und stärker eingehegt** hervor.
-
-**Kalt, wenn:** eingefrorenes Patt ohne klare Bewegung, das Thema versandet ohne Auflösung.
-
 ## Verlauf
+
+### 2026-12-08 — Ein religiöser Rang, ein Streik, ein Bericht aus Genf (Konfidenz 60 % → 60 %)
+
+**Befund:** *(1) Führung.* Nach der halbamtlichen Agentur Mehr erkennen 41 Geistliche Mojtaba Khamenei als *Marja* an, als
+religiöse Instanz, der Gläubige folgen können ([Mehr,
+06.12.](https://en.mehrnews.com/news/249945/41-senior-clerics-endorse-Ayatollah-Khamenei-as-Marja)). Einer der Genannten,
+Hassan Javaheri, nennt seine Unterstützung *„an outright lie“* ([Iran International,
+04.12.](https://www.iranintl.com/en/202612049637)). Am 30.11. billigte das Parlament im Grundsatz, die Abteilung für innere
+Sicherheit aus dem Geheimdienstministerium zu lösen; ihren Leiter soll der Vertreter des Obersten Führers ernennen.
+Hamidreza Azizi liest das als Versuch Mojtabas, seine Macht zu festigen. Kamran Bokhari sieht die Revolutionsgarden als
+Gewinner und den Führer als weitgehend zeremonielle Figur ([Iran International,
+03.12.](https://www.iranintl.com/en/202612030956)).
+
+*(2) Atomprogramm.* Atomchef Eslami sagte am 07.12., Mojtaba Khamenei habe nicht genehmigt, das Atomprogramm in
+Verhandlungen einzubeziehen. Außenminister Araghchi sagte in einem Interview, seit der Tötung Ali Khameneis gebe es keine
+Fatwa gegen Atomwaffen mehr ([Al Jazeera,
+08.12.](https://www.aljazeera.com/news/2026/12/8/iran-reaffirms-nuclear-red-lines-amid-calls-for-diplomacy)). Ein Austritt
+aus dem Atomwaffensperrvertrag werde nicht erwogen ([Al Jazeera,
+05.12.](https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution)).
+Vor Ort prüft die IAEO seit Februar nur das Kraftwerk Bushehr ([britische Erklärung im UN-Sicherheitsrat,
+07.12.](https://www.gov.uk/government/speeches/the-united-kingdom-remains-committed-to-a-lasting-diplomatic-solution-that-ensures-iran-never-develops-or-acquires-a-nuclear-weapon-uk-statement-at-th)).
+
+*(3) Verhandlungen.* Nach dem Guardian halten die Vermittler das Memorandum vom Juni für tot und suchen neue Grundsätze
+für ein Zwischenabkommen. CIA-Direktor Ratcliffe sagte voraus, Ende Dezember habe Iran keine Öleinnahmen mehr
+([Guardian, 06.12.](https://www.theguardian.com/world/2026/dec/06/gulf-mediators-us-democrats-iran-pressure)).
+
+*(4) Wirtschaft und Protest.* Die amtliche Inflation stieg auf 91 % im Jahresvergleich, bei Lebensmitteln, Getränken und Tabak auf
+114,1 % ([IranWire, 03.12.](https://iranwire.com/en/news/161089-irans-inflation-reaches-91-as-food-prices-more-than-double/)).
+Seit dem 22.11. streiken Lkw-Fahrer, am achten Tag nach Angaben ihrer Gewerkschaft in mindestens 30 Städten
+([Iran International, 03.12.](https://www.iranintl.com/en/202612030820)). Für den 09.12. ordnete die Regierung eine
+landesweite Schließung an, um Brennstoff zu sparen und wegen der Grippe
+([Iran International, 08.12.](https://www.iranintl.com/en/202612082654)). Am Studententag, dem 07.12., gab es an mehreren
+Universitäten Rufe gegen die Regierung und Gedenken an die Getöteten, auch den Ruf *„We want neither war nor killing“*
+([Iran International, 08.12.](https://www.iranintl.com/en/202612080344)).
+
+*(5) Repression.* Iran Human Rights verifiziert für November mindestens 50 Hinrichtungen und 747 in elf Monaten, mit
+Nachmeldungen zu den früher genannten 691 bis Oktober ([IHR, 04.12.](https://iranhr.net/en/articles/9235/)). Zum nahenden
+Jahrestag des Aufstands sagte Araghchi: *„We confronted it, and we will do it again if needed“* ([Iran International,
+06.12.](https://www.iranintl.com/en/202612065876)).
+
+*(6) Die Verbündeten.* Die Huthis trafen am 06.12. ein Hochhaus in Riad und ein Kraftwerk auf der Insel Farasan, nach
+eigenen Angaben als Vergeltung für einen saudischen Angriff auf Sanaa ([Guardian,
+07.12.](https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia)).
+Im Irak geht Ministerpräsident al-Zaidi gegen die Iran-nahe Miliz Kataib Hisbollah vor ([Reuters bei
+Al-Monitor](https://www.al-monitor.com/originals/2026/12/reformist-iraqi-leader-calls-disarmament-gains-backing-key-cleric)).
+Im Libanon wurden bei Protesten von Hisbollah-Anhängern nach Regierungsangaben mindestens 115 Sicherheitskräfte verletzt
+([Al-Monitor](https://www.al-monitor.com/originals/2026/12/lebanon-hezbollah-standoff-escalates-115-security-personnel-injured)).
+
+*(7) Nachgetragen.* Zwei Ereignisse fehlten in dieser Spur. In der Nacht vom 21. auf den 22.06. sprachen Iran und die USA
+auf dem Schweizer Bürgenstock miteinander, vermittelt von Pakistan und Katar
+([EDA](https://www.eda.admin.ch/en/memorandum-of-understanding-between-the-usa-and-iran)). Und im September legte die
+Ermittlungsmission der Vereinten Nationen ihren Bericht vor. Sie wertet viele Taten der iranischen Sicherheitskräfte im
+Januar als Verbrechen gegen die Menschlichkeit und sieht bei zwei amerikanischen Luftangriffen hinreichende Gründe, von
+Kriegsverbrechen auszugehen ([UN-Menschenrechtsbüro,
+17.09.](https://www.globalsecurity.org/wmd/library/news/iran/2026/09/iran-260917-ohchr01.htm), Nachdruck). Die Regierung
+habe die Kämpfe als Vorwand und Beschleuniger der Repression benutzt ([Menschenrechtsrat,
+21.09.](https://www.unognewsroom.org/teleprompter/en/3270/hrc-63-human-rights-in-iran-21-september-2026/9704), automatische
+Mitschrift). Iran und die USA weisen den Bericht zurück ([Gulf
+News](https://gulfnews.com/world/mena/un-backed-experts-cite-possible-us-war-crimes-in-iran-strikes-1.500679158)).
+
+*(8) Korrekturen dieser Spur.* Der Eintrag vom 15.11. sagt, Neues von der IAEO gebe es nicht. Es gab einen Bericht vom
+13.11., auf den sich die UN am 07.12. berief ([Al Jazeera,
+07.12.](https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft));
+den Bericht selbst haben wir nicht gelesen. Der Eintrag vom 03.12. nennt die Weigerung, Inspektionen zuzulassen, „jetzt
+ausgesprochen“. Vizeaußenminister Gharibabadi hatte sie schon Mitte November ausgesprochen
+([WION](https://www.wionews.com/world/iran-refuses-iaea-inspections-war-damaged-nuclear-sites-1794823825896)). Und „ohne
+IAEO-Kontrolle“ ist zu pauschal: In Bushehr wird geprüft, an allen anderen Orten nicht. Die Aussage zum Atomabkommen von
+2018 in der Gemengelage ist seit heute als Deutung gekennzeichnet; der Eintrag vom 19.06. nennt sie noch als Tatsache.
+
+**Deutung:** Eingetreten ist keine der festgelegten Bedingungen. Für *„Mojtabas Regime festigt seine Macht“* kommen nach den
+Ernennungen vom Herbst ein religiöser Rang und ein Gesetzentwurf hinzu. Ob das Mojtaba stärkt oder die Garden, ist unter
+Fachleuten strittig. Dass die Regierung die Kämpfe nach Einschätzung der UN-Mission als Vorwand benutzte, passt zur Deutung
+vom 19.06., der Angriff habe dem Regime eine Rechtfertigung für die Härte geliefert. Beim Atomprogramm fällt mit der Fatwa
+ein erklärtes Hindernis weg, und das Thema ist von Gesprächen ausgenommen; das berührt die Bedingung vom schnelleren Weg zur
+Waffe, erfüllt sie aber nicht, denn ein Wiederaufbau ist nicht belegt. Auf der Gegenseite steht die Bedingung, dass die
+Sammlung hinter der Führung an der Wirtschaftsnot zerbricht. Einzelne Streiks und Proteste gab es schon im Oktober; der
+Ausstand der Fahrer ist größer und dauert länger. Die Rufe an den Universitäten galten den Toten und der Regierung, nicht
+den Preisen. Fast alles davon ist bisher nur bei Iran International belegt. Bei den Verbündeten laufen die Huthis und die
+Milizen im Irak in verschiedene Richtungen. Weil sich beide Seiten bewegen, bleibt die Einschätzung, wo sie war.
+
+**Gegenbeobachtung (Pflicht):** **(1)** Ein Geistlicher bestreitet seine Nennung, und Mojtaba ist weiter nicht zu sehen; das
+Amt kann Stärke zeigen oder sie ersetzen. **(2)** Die Fahrer streiken wegen Diesel und Kosten, nicht für einen Sturz, und
+die Zahl der Städte stammt von ihrer Gewerkschaft. **(3)** Nicht alle Studierenden richten sich gegen die Regierung: *„We
+are still paying the price of US expansionism“*, sagt eine Studentin ([Al Jazeera,
+07.12.](https://www.aljazeera.com/news/2026/12/7/students-day-reminds-iranians-of-the-cost-of-us-sanctions-on-education)).
+**(4)** Den Satz zur Fatwa hält der Politikwissenschaftler Mehran Kamrava für eine Fortsetzung der alten Linie, *„not a new
+demand, nor is it a retreat“* (Al Jazeera, 08.12.). **(5)** Ratcliffe spricht für eine Kriegspartei, Iran International ist
+regimefeindlich und nach Berichten saudisch mitfinanziert; mehrere Befunde hängen an diesem einen Medium. **(6)** Dass die
+Regierung den Krieg für Repression nutzte, heißt nicht, dass es ohne ihn weniger gewesen wäre. Die Niederschlagung vom
+Januar lag vor dem Krieg.
+
+**Nächste Station:** der Jahrestag des Aufstands (28.12. bis 8./9.01.) · Ratcliffes Vorhersage zu den Öleinnahmen Ende Dezember ·
+Review 29.12.
 
 ### 2026-12-03 — Drei Millionen Rial, kein Zutritt, ein Jahrestag (Konfidenz 60 % → 60 %)
 
@@ -163,7 +175,7 @@ Gefolgschaft auch Anpassung sein ([Hale 2022](https://doi.org/10.1017/s000305542
 Nach Sanktionen fand sich in Russland kein messbarer Sammlungseffekt ([Frye 2019](https://doi.org/10.1177/0010414018806530), Umfrageexperimente).
 
 **Deutung:** Ausgelöst ist keine der registrierten Bedingungen. Die Weigerung, Inspektionen zuzulassen, ist jetzt
-ausgesprochen und begründet; *„ohne IAEO-Kontrolle“* ist damit erklärte Politik und kein Schwebezustand mehr. Einen
+ausgesprochen und begründet; *(zuerst schon Mitte November, korrigiert 08.12.2026)* *„ohne IAEO-Kontrolle“* ist damit erklärte Politik und kein Schwebezustand mehr. Einen
 Wiederaufbau belegt das nicht. Auf der anderen Seite wächst der Druck aus der Wirtschaft, an dem die Spur fallen würde
 (*„die Konsolidierung erweist sich als kurzlebige Kriegs-Rally, die mit zurückkehrender Wirtschaftsnot zerbricht“*), und
 die Führung selbst erwartet Unruhe. Das Arbeitspapier misst das Kriegsfenster vom Frühjahr, nicht den heutigen Zustand,
@@ -217,7 +229,7 @@ gelesen ist der frei zugängliche Anfang). Iran ist Thema beim Dreiertreffen Tru
 **Deutung:** Ausgelöst ist keine der registrierten Bedingungen. Die Garden beanspruchen begrenzte Angriffe, halten
 die Durchfahrt durch Hormus eingeschränkt und verhandeln mit Bedingungen, in denen das Atomprogramm nicht vorkommt; nach Baghaei steht es noch
 gar nicht auf dem Tisch. Die Bedingung *„das Atomprogramm wird ohne IAEO-Kontrolle wieder aufgebaut“* bleibt darum, wo
-sie am 08.11. stand: ohne Kontrolle, ohne belegten Aufbau. Neues von der IAEO gibt es nicht. Die Schätzung des WSJ
+sie am 08.11. stand: ohne Kontrolle, ohne belegten Aufbau. Neues von der IAEO gibt es nicht. *(Korrigiert 08.12.2026: Es gab einen Bericht vom 13.11.)* Die Schätzung des WSJ
 berührt die Bedingung *„Iran geht schwächer und stärker eingehegt hervor“*: Ein Arsenal von bis zu 2.500 Raketen
 spräche gegen „schwächer“, eine Einschätzung mit geringer Sicherheit trägt aber keinen Befund.
 
@@ -436,6 +448,120 @@ Berichten saudisch mitfinanziert) · Gulf News (Dubai).
 
 **Gegenbeobachtung (Pflicht, mehrfach):** (1) „Konsolidiert" kann **brüchig** sein — eine Kriegs-Rally verblasst; die zerstörte Wirtschaft (−300 Mrd. bis −1 Bio.) könnte den inneren Druck zurückbringen, dann wäre der Kollaps nur *aufgeschoben*. (2) Der Krieg könnte ein **reales** Atom-Risiko abgewendet haben — wenn das Programm dauerhaft demontiert ist, ist das ein Sicherheitsgewinn unabhängig vom Regime. (3) „Härter als der Vater" ist bislang **Zuschreibung**, kein Regierungs-Track-Record; Mojtaba war wochenlang abgetaucht. (4) Quellen sind nicht neutral: iranische Staatsmedien (Siegeserzählung) ebenso wenig wie das saudisch finanzierte Iran International (Sturz-Erzählung). (5) Es ist **zwei Tage her** — jede Aussage über „langfristig" ist Spekulation.
 
+---
+
+## Die These
+
+> **Woran wir den Krieg messen:** Er sollte eine **atomar strebende Macht zerschlagen, die bewaffnete Gruppen stützt**. Er
+> hatte damit zwei Ziele: **die Bombe verhindern**, also die Urananreicherung stoppen, und **den Staat brechen, der
+> Hisbollah, Hamas und Huthis stützt**. Ein Regimewechsel an sich war nicht das Ziel, ein humanitäres Anliegen auch nicht.
+> **Belegt:** weder USA noch Israel handelten im Interesse der iranischen *Menschen*; die „Befreiung des Volkes“ war
+> Rhetorik, nie Motiv. Israels Antrieb ist die — durchaus berechtigte — Furcht vor einem existenziellen Schlag, durch die
+> Bombe *und* durch Angriffe der Verbündeten Irans auf die eigene Gesellschaft. Trumps Motive bleiben undurchsichtig,
+> vermutlich eine **Mischung**: Machtausübung, das sich schließende Fenster (gegen ein atomar bewaffnetes Iran wäre genau
+> diese Macht nicht mehr ausübbar), ein Öl-Konkurrent, Innenpolitik und womöglich, ganz banal, die Zerstörung von
+> **Obamas** Erbe (→ Gemengelage unten).
+>
+> **Was wir vermuten** (unsere Einschätzung: 60 %, seit dem 08.11.2026): An diesen beiden Zielen gemessen ist der Krieg
+> wahrscheinlich ein **Fehlschlag**. Das Atomprogramm ist zurückgeworfen, aber der Kontrolle der Internationalen
+> Atomenergiebehörde (IAEO) entzogen und damit nicht überprüfbar, womöglich mit dem **gegenteiligen Anreiz**: Nur die
+> Bombe hätte solche Angriffe abgeschreckt. Und statt es zu zerschlagen, hat der Schlag das innerlich wankende Regime
+> **gefestigt**: durch die Sammlung hinter der eigenen Führung, die ein Angriff von außen auslösen kann (*rally around the
+> flag*), und durch die Härtung unter Mojtaba Khamenei. Am Ende: Scherben, eine unsicherere Lage *und* ein festeres
+> Regime.
+
+> [!note] Was Intention wäre — und was sie war
+> Den Menschen zu helfen, sich von einem gewaltbereiten Regime zu befreien, *wäre* für die Gedankenwelten eine
+> **wünschbare** Intention. In der Realität war sie es **nie**. Diese Spur misst den Krieg deshalb an dem, was
+> er *wirklich* wollte (zerschlagen: Bombe + Terror-Macht), nicht an dem, was man ihm zugutehalten möchte — die
+> beiden nicht zu verwechseln, ist hier der eigentliche Sampajañña.
+
+> [!warning] Fairness: die Ziele waren nicht fiktiv
+> Iran *ist* gewaltbereit (Rekord-Hinrichtungen, Protest-Niederschlagung), strebte nach Anreicherung und stützt
+> bewaffnete Proxys — die Bedrohung, gegen die sich der Krieg richtete, ist **real**, nicht erfunden. Yin-Yang
+> heißt nicht, das Regime weißzuwaschen. Die Frage ist allein: Hat *militärisches Zerschlagen von außen* diese
+> Macht gebrochen — oder gefestigt? „Achse des Bösen" ist zugleich ein **Kampfbegriff** (Bush 2002); die Sache
+> dahinter (Proxy-Sponsoring) ist belegt, der Rahmen ist Rhetorik. Beides auseinanderhalten.
+
+Der zweite Befund ist ein **Yin-Yang-Muster** (→ [[Gedanken/Yin und Yang — Alles trägt sein Gegenteil in sich|Yin und Yang]]): Der Schlag, der das Regime *zerschlagen* sollte, trägt sein Gegenteil in sich und festigt, was er brechen wollte — der *rally-around-the-flag*-Effekt. Wandel kommt selten von außen erzwungen; die belastbarste Veränderung wäre **von innen** gewachsen (→ [[Denker/Abdolkarim Soroush — Reformation des Glaubens von innen|Soroush: Reformation von innen]]) — und genau dieses innere Fenster hat der Krieg womöglich zugeschlagen.
+
+## Die Gemengelage der Interessen
+
+> [!warning] Warum dieser Abschnitt — damit der Kern nicht missverstanden wird
+> Eine Spur mit falschem Kern ist wertlos. Diese Spur behauptet **nicht**, der Krieg sei reine Bosheit gegen
+> ein unschuldiges Land, und **nicht**, er habe ein humanitäres Ziel verraten (das es nie gab). Sie behauptet:
+> *Militärisches Zerschlagen von außen* hat eine **reale** Bedrohung nicht gebrochen, sondern die Falken auf
+> beiden Seiten gestärkt. Die Antriebe dahinter sind vielschichtig — hier offengelegt, **Belegtes von Deutung
+> getrennt** (Pressekodex: ein Interesse darf man *vermuten*, nicht als bewiesene Absicht setzen).
+
+**Die realen Ziele — zwei Säulen, beide mit Haken:**
+- **Säule 1 — die Bombe / Anreicherung stoppen.** Israels existenzielle Linie; Auslöser war der IAEO-Befund über ~408 kg auf 60 % angereichertes Uran. *Haken:* US-eigene Geheimdienste sind über den Schaden uneins — [DIA: 3–6 Monate, Pentagon: 1–2 Jahre](https://www.armscontrol.org/issue-briefs/2025-07/irans-nuclear-program-after-strikes-whats-left-and-whats-next), nur **eine** der drei Anlagen schwer zerstört, der HEU-Bestand vorab verlagert. [BELEGT]
+- **Säule 2 — die terror-stützende Macht zerschlagen** (Hisbollah, Hamas, Huthis). *Haken:* Dieses Netzwerk war **bereits 2024** gebrochen ([Nasrallah & Sinwar tot, Assad gestürzt](https://www.brookings.edu/articles/hezbollah-and-the-axis-of-resistance-in-2024)) — nicht erst durch diesen Krieg. Die zweite Säule war zu großen Teilen schon eingelöst, *bevor* der Krieg begann. [BELEGT]
+- **Regimewechsel** war 2025 *kein* operatives Ziel, erst 2026 explizit. [BELEGT 2026]
+- **Humanitär war es nie.** Zielwahl (Nuklear-/Raketen-/Energie-Infrastruktur) und die *verschärfte* Repression sprechen dagegen. (Inferenz aus Zielwahl + Folgen — als *Deutung* markiert, kein Absichtsbeweis.)
+
+**Wer was will:**
+
+| Akteur | Interesse |
+|---|---|
+| **Israel** | Bombe verhindern (existenziell, Bombe *und* Proxy-Angriffe); ab 2026 auch Regimekollaps |
+| **USA / Trump** | Counterproliferation + Machtprojektion; das sich schließende Fenster (gegen ein nukleares Iran nicht mehr ausübbar); Innenpolitik; Golfstaaten zum Mitziehen gedrängt — *und* (Deutung) Obamas Erbe zerstören |
+| **Golfstaaten** | baten *nicht* um den Krieg, wollen ihn nun aber nicht zu früh beendet sehen — zugleich verwundbar durch die Hormuz-Schließung |
+| **China** | Energiesicherheit, Einfluss bei beiden Seiten, keine direkte Beteiligung |
+| **Russland** | pro Teheran in Worten, durch die Ukraine gebunden in Taten |
+| **EU** | erst Deeskalation, dann gespalten (Israels Selbstverteidigungsrecht anerkennend) |
+
+**Die Vorgeschichte:** 2018 kündigte Trump das Atomabkommen (JCPOA) einseitig. Bis dahin hatte Iran [98 % seines Bestands abgebaut, die Anreicherung auf 3,7 % gedeckelt](https://theconversation.com/trumps-first-term-lies-at-the-heart-of-escalation-between-iran-and-israel-259199) und hielt die Anreicherungsgrenze ein; erst ab Juli 2019 überschritt es sie, später stieg die Anreicherung auf 60 %. Dass der Ausstieg das Programm beschleunigte, sagen viele Fachleute. Ob es ohne ihn keinen Krieg gäbe, lässt sich nicht belegen (→ [[Zeitgeist/Sternstunde Philosophie — Der Iran-Krieg und die Geopolitik der Gegenwart#Faktencheck|Faktencheck der Sternstunde-Note]]). *(Korrigiert am 08.12.2026: Hier stand als belegt, die Kündigung habe die Eskalation ausgelöst und der Krieg bekämpfe eine Gefahr, die seine eigene Vorgeschichte schuf. Das ist eine Deutung.)*
+
+> [!note] Die banalste Erklärung — und warum sie zählt (Vermutung, kein Beweis)
+> Es braucht vielleicht keine große Strategie. Der JCPOA war **Obamas** außenpolitisches Prestigeprojekt — und
+> Obamas Erbe zu zerstören ist bei Trump ein **breit belegtes Muster**, nicht ein Einzelfall: Pariser
+> Klimaabkommen, [Obamacare (Individual Mandate), DACA, Kuba-Politik, JCPOA](https://www.newsweek.com/trump-undoing-obamas-legacy-and-iran-nuclear-deal-latest-casualty-916150) — Pence versprach, „*jede* Obama-Verfügung"
+> rückgängig zu machen, vom Plumpen (die Fahrrad-Sharing-Station vorm Weißen Haus) bis zum Tiefgreifenden.
+> Analysten nennen es [viszeral und persönlich, verwurzelt im Birther-Movement](https://www.bostonglobe.com/news/nation/2017/12/16/trump-greatest-mission-erasing-obama-legacy/OA9M4qwS2hHlOj3MGLxGxK/story.html): „man muss ihm nur erklären,
+> dass etwas das Gegenteil von dem ist, was Obama tat." In dieses Muster fügt sich die JCPOA-Kündigung
+> lückenlos — und der Krieg als ihre „Vollendung" wäre dann weniger Geopolitik als **persönlicher Groll**.
+> Den *strategischen Überbau* liefern vermutlich die Berater, die wenigstens eine Erzählung um den Impuls
+> bauen, damit das Plumpe nicht nackt sichtbar wird. Hannah Arendts **Banalität** (→ [[Denker/Hannah Arendt — Denken ohne Geländer|Arendt]]):
+> das Verheerende ist oft nicht das Dämonische, sondern das Gedankenlose, Kleinliche.
+> **Pressekodex-Vorbehalt:** Das Obama-Erasure-*Muster* ist belegt; die *Motiv-Zuschreibung* für genau diesen
+> Krieg bleibt Deutung — als ein Faden in der Gemengelage ehrlich benannt, nicht als bewiesene Absicht gesetzt.
+
+## Woran wir merken, ob wir falsch liegen
+
+*Am 19.06.2026 festgelegt, zwei Tage nach dem Memorandum, das damals als Kriegsende galt (es hielt drei Wochen). Diese
+Maßstäbe weichen wir nicht auf. Die These war eine frühe Lesart und ist entsprechend revidierbar. Am 08.12.2026 haben wir
+sie in ganze Sätze gebracht; im Zweifel gilt der ursprüngliche Wortlaut, er steht darunter.*
+
+**Für unsere Vermutung spricht**, wenn Mojtabas Regime seine Macht weiter festigt, wenn die Repression weiterläuft, *ohne*
+organische Reform, wenn das Atomprogramm ohne Kontrolle der IAEO wieder aufgebaut wird
+(gegebenenfalls mit einem schnelleren Weg zur Waffe als „Lehre aus dem Krieg“), wenn die nationalistische Einung anhält
+oder wenn Iran seine regionalen Allianzen rekonstituiert.
+
+**Geschwächt oder widerlegt** ist sie, wenn eines davon geschieht:
+
+- Das Regime **fällt** oder kippt in einen echten Übergang.
+- Die Iranerinnen und Iraner befreien sich *und schreiben das dem äußeren Druck zu*.
+- Das Atomprogramm ist nachweislich dauerhaft demontiert. Dann hätte der Krieg einen realen Sicherheitsgewinn gebracht,
+  unabhängig davon, ob das Regime besteht.
+- Die Festigung erweist sich als kurzlebige Sammlung im Krieg, die mit zurückkehrender Wirtschaftsnot zerbricht. Der
+  innere Kollaps wäre dann nur *aufgeschoben* gewesen, nicht verhindert.
+- Iran geht langfristig **schwächer und stärker eingehegt** hervor.
+
+**Kalt** setzen wir die Spur bei einem eingefrorenen Patt ohne klare Bewegung, wenn das Thema ohne Auflösung versandet.
+
+<details><summary>Der Wortlaut vom 19.06.2026</summary>
+
+*Vorab registriert am 19.06.2026 — nicht aufweichen.* (Sehr frischer Fall: Der Krieg endete erst am 17.06.2026. Die These ist eine Frühlesart und entsprechend revidierbar.)
+
+**Gestärkt, wenn:** Mojtabas Regime festigt seine Macht weiter · die Repression läuft *ohne* organische Reform · das Atomprogramm wird ohne IAEO-Kontrolle wieder aufgebaut (ggf. mit beschleunigter Weaponisierung als „Lehre aus dem Krieg") · die nationalistische Einung hält an · Iran rekonstituiert seine regionalen Allianzen.
+
+**Geschwächt / widerlegt, wenn:** das Regime **fällt** oder in einen echten Übergang kippt · die Iraner*innen befreien sich *und schreiben das dem äußeren Druck zu* · das Atomprogramm ist nachweislich dauerhaft demontiert (der Krieg hätte dann einen realen Sicherheitsgewinn erbracht, unabhängig vom Regime-Bestand) · die „Konsolidierung" erweist sich als kurzlebige Kriegs-Rally, die mit zurückkehrender Wirtschaftsnot zerbricht (innerer Kollaps nur *aufgeschoben*, nicht verhindert) · Iran geht langfristig **schwächer und stärker eingehegt** hervor.
+
+**Kalt, wenn:** eingefrorenes Patt ohne klare Bewegung, das Thema versandet ohne Auflösung.
+
+</details>
+
 ## Gleichmut-Spiegel
 
 > [!question] Wo krallt der Beobachter?
@@ -481,6 +607,14 @@ Berichten saudisch mitfinanziert) · Gulf News (Dubai).
 > Gegenrichtung: Drei Millionen Rial und 88,7 % Inflation lesen sich wie der Anfang vom Zerbrechen. Belegt ist die Not,
 > nicht das Zerbrechen.
 
+> [!question] Sweep 08.12.2026 — was drei Monate lang fehlte
+> Der UN-Bericht vom September stand in keinem der vier Einträge seither. Er belastet beide Seiten; dass er gestört hätte,
+> erklärt die Lücke nicht. Gesucht wurde nach Führung, Uran und Hormus, nach den Menschen weniger. Die Versuchung dieser
+> Runde ist der Streik: Nach Monaten, in denen nur die Not belegt war, gibt es einen längeren Ausstand, und er liest sich
+> wie ein Anfang. Belegt ist ein Streik um Diesel und Kosten, mit Zahlen der Gewerkschaft. Und eine Aussage dieser Spur
+> war seit der Eröffnung als belegt markiert, obwohl sie eine Deutung ist: dass die Kündigung des Atomabkommens die
+> Eskalation auslöste. Sie passte zur Vermutung, darum fiel sie nicht auf. Aus Afrika und Lateinamerika fehlt weiter jede
+> Stimme.
 
 ## Stimmenspektrum
 
