@@ -5,8 +5,8 @@
  "pfade": [
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
-   "leser": 105,
-   "aufrufe": 117
+   "leser": 106,
+   "aufrufe": 118
   },
   {
    "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -20,7 +20,7 @@
   },
   {
    "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-   "leser": 78,
+   "leser": 77,
    "aufrufe": 92
   },
   {
@@ -40,8 +40,8 @@
   },
   {
    "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-   "leser": 35,
-   "aufrufe": 38
+   "leser": 34,
+   "aufrufe": 37
   },
   {
    "pfad": "/DenkerVita/Der-Dara",
@@ -104,14 +104,14 @@
    "aufrufe": 17
   },
   {
+   "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
+   "leser": 12,
+   "aufrufe": 17
+  },
+  {
    "pfad": "/DenkerVita/Kalayo",
    "leser": 12,
    "aufrufe": 13
-  },
-  {
-   "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
-   "leser": 11,
-   "aufrufe": 16
   },
   {
    "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
@@ -130,8 +130,8 @@
   },
   {
    "pfad": "/DenkerVita/Marcant",
-   "leser": 8,
-   "aufrufe": 10
+   "leser": 7,
+   "aufrufe": 8
   },
   {
    "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
@@ -310,8 +310,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 100,
-     "aufrufe": 111
+     "leser": 97,
+     "aufrufe": 108
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -336,7 +336,7 @@
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
      "leser": 14,
-     "aufrufe": 19
+     "aufrufe": 20
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
@@ -345,8 +345,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 11,
-     "aufrufe": 11
+     "leser": 10,
+     "aufrufe": 10
     },
     {
      "pfad": "/DenkerVita/Jan-Keno-Janssen",
@@ -360,8 +360,8 @@
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-     "leser": 8,
-     "aufrufe": 8
+     "leser": 7,
+     "aufrufe": 7
     },
     {
      "pfad": "/Geistesblitz/Christian-Bauckhage-Schon-wieder-Dekaden-vergangen",
@@ -379,12 +379,12 @@
      "aufrufe": 7
     },
     {
-     "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
-     "leser": 5,
-     "aufrufe": 5
+     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
+     "leser": 6,
+     "aufrufe": 6
     },
     {
-     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
+     "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
      "leser": 5,
      "aufrufe": 5
     },
@@ -451,6 +451,11 @@
     {
      "pfad": "/Zeitgeist/Claudia-Kemfert-Ist-die-Abhängigkeit-vom-Öl-unser-Untergang-(Der-Standard)",
      "leser": 3,
+     "aufrufe": 3
+    },
+    {
+     "pfad": "/Denker/Paul-Ricoeur-Die-zweite-Naivitaet",
+     "leser": 2,
      "aufrufe": 3
     },
     {
@@ -549,13 +554,13 @@
      "aufrufe": 2
     },
     {
-     "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
+     "pfad": "/Zeitgeist/Tom-Krebs-Kapital-und-Krise",
      "leser": 2,
      "aufrufe": 2
     },
     {
-     "pfad": "/Denker/Paul-Ricoeur-Die-zweite-Naivitaet",
-     "leser": 1,
+     "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
+     "leser": 2,
      "aufrufe": 2
     },
     {
@@ -602,11 +607,6 @@
      "pfad": "/Denker/Erich-Fromm-Haben-oder-Sein",
      "leser": 1,
      "aufrufe": 1
-    },
-    {
-     "pfad": "/Denker/Harald-Welzer-Toetungsarbeit",
-     "leser": 1,
-     "aufrufe": 1
     }
    ]
   },
@@ -615,8 +615,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 105,
-     "aufrufe": 117
+     "leser": 106,
+     "aufrufe": 118
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -630,7 +630,7 @@
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 78,
+     "leser": 77,
      "aufrufe": 92
     },
     {
@@ -650,8 +650,8 @@
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-     "leser": 35,
-     "aufrufe": 38
+     "leser": 34,
+     "aufrufe": 37
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
@@ -714,14 +714,14 @@
      "aufrufe": 17
     },
     {
+     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
+     "leser": 12,
+     "aufrufe": 17
+    },
+    {
      "pfad": "/DenkerVita/Kalayo",
      "leser": 12,
      "aufrufe": 13
-    },
-    {
-     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
-     "leser": 11,
-     "aufrufe": 16
     },
     {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
@@ -740,8 +740,8 @@
     },
     {
      "pfad": "/DenkerVita/Marcant",
-     "leser": 8,
-     "aufrufe": 10
+     "leser": 7,
+     "aufrufe": 8
     },
     {
      "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
@@ -921,7 +921,7 @@
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
      "leser": 1060,
-     "aufrufe": 1276
+     "aufrufe": 1277
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -950,8 +950,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 105,
-     "aufrufe": 117
+     "leser": 106,
+     "aufrufe": 118
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
@@ -1035,8 +1035,8 @@
     },
     {
      "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
-     "leser": 19,
-     "aufrufe": 24
+     "leser": 20,
+     "aufrufe": 25
     },
     {
      "pfad": "/DenkerVita/Jan-Keno-Janssen",
@@ -1226,7 +1226,7 @@
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
      "leser": 1060,
-     "aufrufe": 1276
+     "aufrufe": 1277
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1255,8 +1255,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 105,
-     "aufrufe": 117
+     "leser": 106,
+     "aufrufe": 118
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
@@ -1340,8 +1340,8 @@
     },
     {
      "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
-     "leser": 19,
-     "aufrufe": 24
+     "leser": 20,
+     "aufrufe": 25
     },
     {
      "pfad": "/DenkerVita/Jan-Keno-Janssen",
@@ -1530,8 +1530,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 92,
-     "aufrufe": 92
+     "leser": 93,
+     "aufrufe": 93
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -1580,8 +1580,8 @@
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 17,
-     "aufrufe": 17
+     "leser": 16,
+     "aufrufe": 16
     },
     {
      "pfad": "/DenkerVita/Jan-Keno-Janssen",
@@ -1759,6 +1759,11 @@
      "aufrufe": 3
     },
     {
+     "pfad": "/Denker/Paul-Ricoeur-Die-zweite-Naivitaet",
+     "leser": 3,
+     "aufrufe": 3
+    },
+    {
      "pfad": "/DenkerVita/Martin-Sorg",
      "leser": 3,
      "aufrufe": 3
@@ -1820,11 +1825,6 @@
     },
     {
      "pfad": "/DenkerVita/Ulf-Poschardt",
-     "leser": 3,
-     "aufrufe": 3
-    },
-    {
-     "pfad": "/DenkerVita/Dietmar-Dath",
      "leser": 3,
      "aufrufe": 3
     }

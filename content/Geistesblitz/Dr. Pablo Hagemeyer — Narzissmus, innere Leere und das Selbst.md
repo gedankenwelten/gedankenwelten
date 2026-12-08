@@ -425,7 +425,7 @@ Haidts Moral Foundations Theory erklärt, warum narzisstische Führungspersönli
 
 ### → [[Denker/Shi Heng Yi — Aufloesung der Identitaet]]
 
-Ein Fallbeispiel für Hagemeyers klinisches Modell aus dem spirituellen Milieu: Der frühere Abt des Shaolin Tempel Europe sprach gezielt Menschen in labilen Krisenphasen an, etablierte sich als Vaterfigur, isolierte sie von Familie und Freunden und nutzte Scham, Gehorsam und Geheimhaltung, um die Wahrheit zu überschreiben — exakt die narzisstische Machtdynamik, die Hagemeyer beschreibt, nur unter dem Deckmantel von Spiritualität.
+Ein möglicher Fall aus dem spirituellen Milieu: Im Grenzgänger-Gespräch schildert der Interviewer Tahir Chaudhry, wie der frühere Abt des Shaolin Temple Europe Menschen in Krisenphasen angesprochen, sich als Vaterfigur etabliert und sie von Familie und Freunden isoliert haben soll. Das Muster erinnert an die Machtdynamik, die Hagemeyer beschreibt; das ist unsere Einordnung, keine Diagnose. Gegen den früheren Abt wird ermittelt, es gilt die Unschuldsvermutung.
 
 ---
 

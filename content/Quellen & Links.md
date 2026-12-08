@@ -1963,7 +1963,8 @@ tags:
 | **Video 2 (Hotel Matze)** | [Über Rückbesinnung, genug sein und gute Lebensführung](https://www.youtube.com/watch?v=5Vt6xygiiEI) |
 | **Video 3 (SRF Sternstunde Religion)** | [Wie lerne ich Selbstbeherrschung?](https://www.youtube.com/watch?v=B-DXt1oCKuU) |
 | **Video 4 (Grenzgänger 2023, Gegenlesung)** | [Darf ich nachfragen, Shi Heng Yi? (23.01.2023)](https://www.youtube.com/watch?v=9BMUpD6Eo-Y) — das erste Gespräch, Verteidigung des Abts |
-| **Stellungnahme** | [Shaolin Temple Europe, 16.09.2026 (PDF)](https://www.shaolintemple.eu/uploads/Interne%20News/Statement%20C_de:eng.pdf) |
+| **Stellungnahme** | [Shaolin Temple Europe, 16.09.2026 (PDF)](https://www.shaolintemple.eu/uploads/Interne%20News/Statement%20C_de:eng.pdf) · [04.12.2026 (PDF)](https://www.shaolintemple.eu/uploads/Interne%20News/Official%20Statement,%2004.12.2026%202.pdf) |
+| **Entlassung aus der U-Haft** | [SWR, 04.12.2026](https://www.swr.de/swraktuell/rheinland-pfalz/kaiserslautern/frueheres-fuehrendes-mitglied-des-buddhistischen-klosters-otterberg-festgenommen-100.html) · [Rheinpfalz, 08.12.2026](https://www.rheinpfalz.de/rheinland-pfalz_artikel,-missbrauch-im-shaolin-tempel-beschuldigter-aus-u-haft-entlassen-_arid,5956354.html) · [Shi Heng Yi, Instagram, 03.12.2026](https://www.instagram.com/reel/DgfmbXyIeKu/) |
 | **Notiz** | [[Denker/Shi Heng Yi — Aufloesung der Identitaet]] |
 | **DenkerVita** | [[DenkerVita/Shi Heng Yi]] |
 | **Transkripte** | `ShiHengYi_Grenzgaenger_Fortsetzung_Transkript.txt` · `ShiHengYi_Rueckbesinnung_Transkript.txt` · `ShiHengYi_SRF_Selbstbeherrschung_Transkript.txt` · `ShiHengYi_Grenzgaenger_2023_Transkript.txt` |
