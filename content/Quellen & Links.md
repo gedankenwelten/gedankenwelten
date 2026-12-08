@@ -4358,7 +4358,10 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 |---|---|
 | **Vortrag / Video** | [Der Iran-Krieg und die Geopolitik der Gegenwart](https://www.youtube.com/watch?v=RypSj1hEdvE) |
 | **Notiz** | [[Zeitgeist/Sternstunde Philosophie — Der Iran-Krieg und die Geopolitik der Gegenwart]] |
+| **Gäste** | [[DenkerVita/Cyrus Schayegh\|Cyrus Schayegh]] · [[DenkerVita/Kamran Safiarian\|Kamran Safiarian]] |
+| **UN-Bericht** | [A/HRC/63/61, Ermittlungsmission zu Iran, September 2026](https://www.ecoi.net/en/file/local/2145088/a-hrc-63-61-auv-ffmi.pdf) |
 | **Transkript** | `Gedankenwelten/Transkripte/SRF_IranKrieg_Geopolitik_Transkript.txt` |
+| **Sprecher** | `Gedankenwelten/Transkripte/SRF_IranKrieg_Geopolitik_Sprecher.txt` |
 
 ### Vom Mittelalter für die Zukunft lernen
 

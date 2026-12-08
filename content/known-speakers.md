@@ -87,6 +87,12 @@ tags: [meta]
 ## Roberto Simanowski
 **Status:** ✓ Vollanalyse → [[DenkerVita/Roberto Simanowski]]
 
+## Cyrus Schayegh
+**Status:** ✓ Vollanalyse — [[DenkerVita/Cyrus Schayegh]]
+
+## Kamran Safiarian
+**Status:** ✓ Vollanalyse — [[DenkerVita/Kamran Safiarian]]
+
 ## Dietmar Dath
 **Status:** ✓ Vollanalyse → [[DenkerVita/Dietmar Dath]]
 

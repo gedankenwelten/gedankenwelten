@@ -268,7 +268,7 @@ Manow erklärt strukturell, warum Menschen AfD wählen. Gilda und Arne beschreib
 GCA 23 erzählt den Krieg aus der Sicht der Menschen im Iran; Lange schaut drei Wochen später militärisch darauf: Area Denial, Kish-Insel-Plan, Folgen für die Ukraine.
 
 ### → [[Zeitgeist/Sternstunde Philosophie — Der Iran-Krieg und die Geopolitik der Gegenwart|Sternstunde Philosophie — Der Iran-Krieg und die Geopolitik der Gegenwart]]
-Cyrus Schayegh (Historiker, Genf) und Kamran Safiarian (ZDF-Journalist) — beide mit iranischen Wurzeln — analysieren denselben Konflikt aus persönlicher und historischer Perspektive: das ethisch-moralische Dilemma (böses Regime vs. Völkerrechtsbruch), die Sicherheitsdilemma-Spirale seit 2003, humanitäre Lage und Szenarien.
+Cyrus Schayegh (Historiker, Genf) und Kamran Safiarian (ZDF-Journalist) — beide mit iranischen Wurzeln — analysieren denselben Konflikt aus persönlicher und historischer Perspektive: die Streitfrage, ob ein grausames Regime und ein Völkerrechtsbruch ein Dilemma ergeben (Safiarian: ja, Schayegh: nein), die Sicherheitsdilemma-Spirale seit 2003, humanitäre Lage und Szenarien.
 
 - [[Diba Mirzaei — Irankrieg & Geschichte (Jung & Naiv 815)]] — Iran-Forscherin mit historischer Tiefe; Perspektive auf Revolutionsgeschichte, IRGC, Golfstaaten-Dilemma und westliche Doppelstandards
 - [[Staiy — News Machtmissbrauch CDU CSU (25.03.2026)]] — drei Wochen später (25.03.2026): 82. Luftlandedivision, iranischer Spott, Pläne für Bodentruppen, von denen Trump hier schon sprach

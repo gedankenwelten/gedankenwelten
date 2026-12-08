@@ -263,7 +263,7 @@ Ambos beschreibt, wie das Völkerrecht im Zentrum der Macht erodiert; die Chlorb
 - **Edwin Black**: *IBM and the Holocaust* — Technologie und staatliche Gewalt (Analogie)
 
 ### → [[Sternstunde Philosophie — Der Iran-Krieg und die Geopolitik der Gegenwart]]
-Sirus Schyek (Historiker, Genf) und Kamran Safiarian (ZDF-Journalist) — beide mit iranischen Wurzeln — analysieren denselben Konflikt aus persönlicher und historischer Perspektive: das ethisch-moralische Dilemma (böses Regime vs. Völkerrechtsbruch), die Sicherheitsdilemma-Spirale seit 2003, humanitäre Lage und Szenarien.
+Cyrus Schayegh (Historiker, Genf) und Kamran Safiarian (ZDF-Journalist) — beide mit iranischen Wurzeln — analysieren denselben Konflikt aus persönlicher und historischer Perspektive: die Streitfrage, ob ein grausames Regime und ein Völkerrechtsbruch ein Dilemma ergeben (Safiarian: ja, Schayegh: nein), die Sicherheitsdilemma-Spirale seit 2003, humanitäre Lage und Szenarien.
 
 ### → [[KoshiPolitik — Das perfide Spiel: Schuldzuweisungen in Trumps Amerika]]
 Koschi liefert die innenpolitische Nahaufnahme: Insider Trading-Vorwürfe, Hegseth als Sündenbock, DHS-Shutdown-Chaos und erste konservative Stimmen für den 25. Verfassungszusatz. Ergänzt MONITORs völkerrechtliche Analyse um die chaotische US-Innendimension.

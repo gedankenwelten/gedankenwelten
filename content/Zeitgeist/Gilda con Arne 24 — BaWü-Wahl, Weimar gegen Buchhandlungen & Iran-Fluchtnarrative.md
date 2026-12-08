@@ -226,7 +226,7 @@ GCA 24 behandelt Iran-Fluchtnarrative als europäische Reaktion; Lange liefert d
 GCA #24 behandelt Iran-Fluchtnarrative und Zivilgesellschaft unter Druck; #28 zeigt vier Wochen später den konkreten staatlichen Angriff auf genau diese Zivilgesellschaft (Demokratie leben!-Förderstopp) — und die wirtschaftlichen Konsequenzen des Krieges für den Globalen Süden.
 
 ### → [[Sternstunde Philosophie — Der Iran-Krieg und die Geopolitik der Gegenwart]]
-Sirus Schyek (Historiker, Genf) und Kamran Safiarian (ZDF-Journalist) — beide mit iranischen Wurzeln — analysieren denselben Konflikt aus persönlicher und historischer Perspektive: das ethisch-moralische Dilemma (böses Regime vs. Völkerrechtsbruch), die Sicherheitsdilemma-Spirale seit 2003, humanitäre Lage und Szenarien.
+Cyrus Schayegh (Historiker, Genf) und Kamran Safiarian (ZDF-Journalist) — beide mit iranischen Wurzeln — analysieren denselben Konflikt aus persönlicher und historischer Perspektive: die Streitfrage, ob ein grausames Regime und ein Völkerrechtsbruch ein Dilemma ergeben (Safiarian: ja, Schayegh: nein), die Sicherheitsdilemma-Spirale seit 2003, humanitäre Lage und Szenarien.
 
 - [[Diba Mirzaei — Irankrieg & Geschichte (Jung & Naiv 815)]] — Iran-Forscherin mit historischer Tiefe; Perspektive auf Revolutionsgeschichte, IRGC, Golfstaaten-Dilemma und westliche Doppelstandards
 - [[Gilda con Arne 27 — Die alte Tante SPD will zurück zu Opa Schröder]] — direkte Nachfolgefolge; BaWü-Wahl-Analyse aus #24 mündet in #27 in die bundespolitische SPD-Krise und Schröder-Nostalgie

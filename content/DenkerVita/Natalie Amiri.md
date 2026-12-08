@@ -99,7 +99,8 @@ Vorworte: Ali Fathollah-Nejad, [*Iran – Wie der Westen seine Werte und Interes
 
 ## Verbindungen zu anderen Denkern
 
-- [[DenkerVita/Gilda Sahebi]] — die zweite große deutsch-iranische Stimme zum Aufstand seit 2022; beide sehen den Übergang zur Militärdiktatur und ein Regime, das sich auf Gewalt stützt.
+- [[DenkerVita/Gilda Sahebi]] — die zweite große deutsch-iranische Stimme zum Aufstand seit 2022; Amiri sieht das Regime vor allem auf die Gewalt der Revolutionsgarden gestützt, Sahebi betont die Erzählungen, mit denen es herrscht.
+- [[DenkerVita/Kamran Safiarian|Kamran Safiarian]] — Der ZDF-Reporter, in Teheran geboren, war zuletzt 2016 im Iran und sprach schon 2011 von einer drohenden Militärdiktatur der Revolutionsgarden. Er nimmt Europa in die Pflicht, sie erwartet bei Verhandlungen von Deutschland nichts.
 - [[DenkerVita/Duezen Tekkal|Düzen Tekkal]] — gemeinsam Herausgeberinnen von *Die mutigen Frauen Irans* und Mitautorinnen von *Unsere Väter*.
 - [[DenkerVita/Hasnain Kazim|Hasnain Kazim]] — Korrespondent mit doppelter Herkunft, der 2016 die Türkei verlassen musste, weil ihm die Presseakkreditierung verweigert wurde; beide wissen, was es heißt, aus einem Land nicht mehr berichten zu können.
 

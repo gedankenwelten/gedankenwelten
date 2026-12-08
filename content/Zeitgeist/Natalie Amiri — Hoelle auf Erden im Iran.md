@@ -252,6 +252,10 @@ Kemferts Warnung vor Energieabhängigkeit, von der anderen Seite gesehen: Wer vo
 
 Gilda con Arne sprechen über Fluchtgeschichten aus dem Iran. Amiri ist nicht geflohen, sie lebt in ihrer Geburtsstadt München, aber sie kennt das Land, über das dort gesprochen wird, von innen.
 
+### → [[Sternstunde Philosophie — Der Iran-Krieg und die Geopolitik der Gegenwart#Wer käme danach?|Sternstunde Philosophie — Der Iran-Krieg und die Geopolitik der Gegenwart]]
+
+Einen Monat vor Amiri nennt der Historiker Cyrus Schayegh die Militärdiktatur „absolut eine Möglichkeit“. Der Journalist Kamran Safiarian vermisst die Strukturen, an die ein Übergang anknüpfen könnte.
+
 ---
 
 ## Weiterdenken

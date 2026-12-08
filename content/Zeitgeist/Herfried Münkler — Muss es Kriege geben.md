@@ -232,7 +232,7 @@ Flemigs Befund einer Armee jenseits ihrer Rekrutierungskapazität trifft Münkle
 **Strategische Sackgasse:** [[Zeitgeist/Nico Lange — Hat Trump die Kontrolle über den Iran-Krieg verloren]] — Lange zeigt, wie der Ordnungshüter USA (Trump) selbst zum Unkalkulierbaren wird — und andere Akteure (Russland, Iran) das gezielt ausnutzen. Münklers Strukturanalyse findet hier ihren konkreten Ausdruck.
 
 ### → [[Sternstunde Philosophie — Der Iran-Krieg und die Geopolitik der Gegenwart]]
-Sirus Schyek (Historiker, Genf) und Kamran Safiarian (ZDF-Journalist) — beide mit iranischen Wurzeln — analysieren denselben Konflikt aus persönlicher und historischer Perspektive: das ethisch-moralische Dilemma (böses Regime vs. Völkerrechtsbruch), die Sicherheitsdilemma-Spirale seit 2003, humanitäre Lage und Szenarien.
+Cyrus Schayegh (Historiker, Genf) und Kamran Safiarian (ZDF-Journalist) — beide mit iranischen Wurzeln — analysieren denselben Konflikt aus persönlicher und historischer Perspektive: die Streitfrage, ob ein grausames Regime und ein Völkerrechtsbruch ein Dilemma ergeben (Safiarian: ja, Schayegh: nein), die Sicherheitsdilemma-Spirale seit 2003, humanitäre Lage und Szenarien.
 
 - [[Diba Mirzaei — Irankrieg & Geschichte (Jung & Naiv 815)]] — Iran-Forscherin mit historischer Tiefe; Perspektive auf Revolutionsgeschichte, IRGC, Golfstaaten-Dilemma und westliche Doppelstandards
 - [[Konstantin Flemig — Ukraine Gebietsgewinne 2026]] — Flemig zeigt Münklers Strukturanalyse in Echtzeit: Putin führt den Krieg weiter, um innenpolitischer Realität auszuweichen — Krieg als Mittel zur Machtsicherung, nicht zur territorialen Logik

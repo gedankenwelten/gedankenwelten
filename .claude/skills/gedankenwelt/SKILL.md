@@ -22,6 +22,8 @@ Zusätzlich: RAG ist jetzt produktiv und wird in dieser Pipeline aktiv genutzt.
 > Agenten-Haushalt**). Geblieben ist die Rollenteilung: Die Note schreibt **immer die Hauptinstanz
 > selbst**, im Gespräch mit Andreas, und sie liest jeden Agenten-Bericht mit Urteil — delegiert wird
 > Recherche, nie die Hand. Fächer-Stand im Git-Verlauf (`e3f0abd4`).
+>
+> **Gelockert am 08.12.2026:** Unabhängige Agenten dürfen vorerst wieder gleichzeitig laufen (→ Schritt 4b).
 
 ---
 
@@ -445,14 +447,16 @@ python3 .claude/scripts/sprecher_check.py stimmlage "URL" --transkript "DATEI.vt
 
 ## Schritt 4b — Agenten-Haushalt (seit 11.10.2026)
 
-Die Agenten laufen **nacheinander, im Vordergrund**, jeder an seiner Stelle der Pipeline — nie mehrere
-gleichzeitig, nie im Hintergrund:
+Seit 08.12.2026 vorerst ohne feste Obergrenze (→ `rules/routing.md`): Was nicht aufeinander wartet, darf
+gleichzeitig und im Hintergrund laufen, zum Beispiel Humboldt, während die Note entsteht, oder je
+Nachbesprechungs-Thema ein eigener Recherche-Agent. Die Reihenfolge bleibt, wo einer den anderen braucht:
+Sherlock nach dem Entwurf, Montaigne gegen die fertige Note.
 
 | Agent | Wann | Modell | Liefert |
 |---|---|---|---|
 | **Humboldt** | Schritt 0, nur wenn keine DenkerVita existiert | Opus (öffentlicher Text) | Vita-Datei + Index-Zeilen |
 | **Sherlock** | Schritt 5b, am Transkript und am Notenentwurf | Opus | `## Faktencheck`-Block + „Still korrigieren“-Liste |
-| **Nachbesprechungs-Recherche** | Schritt 5d.2 — **ein** Agent für alle gewählten Themen zusammen | Opus | je Thema Forschung (DOI), Fälle, Stimmen mit Abschnitt-Anker |
+| **Nachbesprechungs-Recherche** | Schritt 5d.2 — einer für alle gewählten Themen oder je Thema einer | Opus | je Thema Forschung (DOI), Fälle, Stimmen mit Abschnitt-Anker |
 | **Montaigne** | Schritt 6, gegen die fertige Note | Opus | Verbindungs-Kandidaten mit Begründung |
 
 **Das Banner (Schritt 10c) macht die Hauptinstanz selbst** — es ist im Kern ein Skript-Aufruf

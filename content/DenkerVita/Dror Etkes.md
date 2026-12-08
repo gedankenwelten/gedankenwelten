@@ -82,6 +82,7 @@ Wir ordnen ihn der israelischen radikalen Linken zu, verwurzelt in der Menschenr
 - **[[DenkerVita/Ami Ayalon|Ami Ayalon]]** — zieht die Apartheid-Grenze an derselben Stelle, hofft aber auf internationale Gesten
 - **[[DenkerVita/Xavier Abu Eid|Xavier Abu Eid]]** — richtet aus entgegengesetzter Biografie denselben Auftrag an dasselbe deutsche Publikum
 - **[[DenkerVita/Sari Nusseibeh|Sari Nusseibeh]]** — der schärfste innere Widerspruch: Nusseibeh hält äußeren Druck für nachrangig, Etkes für die einzige Hoffnung
+- **[[DenkerVita/Cyrus Schayegh|Cyrus Schayegh]]** — der Genfer Historiker will, dass Europa sein wirtschaftliches Gewicht gegenüber Israel einsetzt, und setzt zugleich auf die linke Zivilgesellschaft dort, von der allein Etkes keine Lösung mehr erwartet
 
 ## Gedankenwelten-Notes
 

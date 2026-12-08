@@ -412,6 +412,10 @@ Röller nennt Putins Kalkül eine Wette aufs Durchhalten. Am Ende fragen drei ZD
 
 Röller stellt Leonhards Frage nach dem faulen Frieden an die Gegenwart: Wäre ein Gebietsverzicht im europäischen Interesse Nachgeben oder Vernunft? Die Nachbesprechung dort legt die Forschung zum Kriegsende daneben (Fearon, Slantchev, Werner).
 
+### → [[Sternstunde Philosophie — Der Iran-Krieg und die Geopolitik der Gegenwart#Hatte die Diplomatie eine Chance?|Sternstunde Philosophie — Der Iran-Krieg und die Geopolitik der Gegenwart]]
+
+Drei Runden in wenigen Wochen, dann der Angriff: Der Historiker Cyrus Schayegh und der Journalist Kamran Safiarian streiten, ob das ernsthafte Diplomatie war. Leonhard beschreibt, dass Verhandlungsbereitschaft oft nur angedeutet wird; die Brücke ist unsere.
+
 ---
 
 ## Weiterdenken

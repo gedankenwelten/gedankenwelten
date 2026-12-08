@@ -73,7 +73,7 @@ eine Rubrik. Jede Note bekommt einen Modus-A-Durchlauf.
 
 > [!important] Agenten-Haushalt (seit 11.10.2026)
 > Der Sweep vom 11.10. lief in 8 parallelen Opus-Tranchen und kostete ~25 M gewichtete Tokens. Seitdem:
-> **höchstens 4 Prüf-Agenten**, auf Opus (seit 18.10.2026, vorher Sonnet), in Runden nacheinander. Die Prüfer
+> Prüf-Agenten auf Opus, in Runden. Die feste Grenze von 4 ist seit 08.12.2026 vorerst aufgehoben. Die Prüfer
 > sammeln Kandidaten; ob ein Widerspruch echt ist, urteilt die Hauptinstanz (Opus). → `rules/routing.md`, „Agenten-Haushalt“.
 
 ---

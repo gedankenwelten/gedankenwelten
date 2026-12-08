@@ -255,6 +255,10 @@ Die Gewaltforscherin Hanna Pfeifer trennt die Legitimation von Gewalt von ihrer 
 
 Ayalons zweite Schin-Bet-Lektion, gesagt von einem Korrespondenten, der 35 Jahre aus Kairo berichtete: „Es wird keine Sicherheit für Israelis geben, wenn es keine Rechte für Palästinenser gibt.“ Wo Ayalon das Wort Genozid juristisch ablehnt, lässt El-Gawhary es liegen und redet über die Struktur der Besatzung.
 
+### → [[Sternstunde Philosophie — Der Iran-Krieg und die Geopolitik der Gegenwart#Den Rasen mähen|Sternstunde Philosophie — Der Iran-Krieg und die Geopolitik der Gegenwart]]
+
+Der Historiker Cyrus Schayegh, der Verwandte in Israel hat, beschreibt das „Rasenmähen“: ein politisches Problem immer wieder mit Gewalt managen. Wie Ayalon will er Europas Beziehungen zu Israel an Bedingungen knüpfen und trennt dabei Regierung und Volk.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte
