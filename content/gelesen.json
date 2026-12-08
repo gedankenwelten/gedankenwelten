@@ -31,7 +31,7 @@
   {
    "pfad": "/DenkerVita/Stephan-Bartunek",
    "leser": 45,
-   "aufrufe": 48
+   "aufrufe": 47
   },
   {
    "pfad": "/DenkerVita/Manuel-Koschi-Politik",
@@ -134,11 +134,6 @@
    "aufrufe": 10
   },
   {
-   "pfad": "/Denker/Rainer-Mausfeld-Warum-schweigen-die-Lämmer",
-   "leser": 7,
-   "aufrufe": 8
-  },
-  {
    "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
    "leser": 7,
    "aufrufe": 7
@@ -161,6 +156,11 @@
   {
    "pfad": "/Zeitgeist/Marcant-und-Maren-Kindheit-in-der-Neonazi-Szene",
    "leser": 7,
+   "aufrufe": 7
+  },
+  {
+   "pfad": "/Denker/Rainer-Mausfeld-Warum-schweigen-die-Lämmer",
+   "leser": 6,
    "aufrufe": 7
   },
   {
@@ -310,8 +310,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 101,
-     "aufrufe": 112
+     "leser": 100,
+     "aufrufe": 111
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -326,7 +326,7 @@
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
      "leser": 18,
-     "aufrufe": 19
+     "aufrufe": 18
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
@@ -641,7 +641,7 @@
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
      "leser": 45,
-     "aufrufe": 48
+     "aufrufe": 47
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
@@ -744,11 +744,6 @@
      "aufrufe": 10
     },
     {
-     "pfad": "/Denker/Rainer-Mausfeld-Warum-schweigen-die-Lämmer",
-     "leser": 7,
-     "aufrufe": 8
-    },
-    {
      "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
      "leser": 7,
      "aufrufe": 7
@@ -771,6 +766,11 @@
     {
      "pfad": "/Zeitgeist/Marcant-und-Maren-Kindheit-in-der-Neonazi-Szene",
      "leser": 7,
+     "aufrufe": 7
+    },
+    {
+     "pfad": "/Denker/Rainer-Mausfeld-Warum-schweigen-die-Lämmer",
+     "leser": 6,
      "aufrufe": 7
     },
     {
@@ -976,7 +976,7 @@
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
      "leser": 45,
-     "aufrufe": 48
+     "aufrufe": 47
     },
     {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
@@ -1281,7 +1281,7 @@
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
      "leser": 45,
-     "aufrufe": 48
+     "aufrufe": 47
     },
     {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
@@ -1664,11 +1664,6 @@
      "aufrufe": 5
     },
     {
-     "pfad": "/Denker/Rainer-Mausfeld-Warum-schweigen-die-Lämmer",
-     "leser": 5,
-     "aufrufe": 5
-    },
-    {
      "pfad": "/DenkerVita/Pascal-Kaufmann",
      "leser": 5,
      "aufrufe": 5
@@ -1700,6 +1695,11 @@
     },
     {
      "pfad": "/Geistesblitz/Manfred-Spitzer-KI,-Gehirn-und-Lernen",
+     "leser": 4,
+     "aufrufe": 4
+    },
+    {
+     "pfad": "/Denker/Rainer-Mausfeld-Warum-schweigen-die-Lämmer",
      "leser": 4,
      "aufrufe": 4
     },
