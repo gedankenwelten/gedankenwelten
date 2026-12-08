@@ -2,7 +2,7 @@
 title: "Geopolitik"
 date: 2026-10-28
 erstellt: 2026-10-28
-aktualisiert: 2026-12-02
+aktualisiert: 2026-12-08
 description: "„Die Starken tun, was sie können, die Schwachen erleiden, was sie müssen“ — ein Satz von 416 v. Chr., der bis heute wie ein Naturgesetz klingt. Fünf offene Fragen dazu, ob er eins ist."
 raetsel: "Auf der Karte war die Insel klein. Auf der Insel war sie alles."
 panorama-art: wachsend
@@ -99,6 +99,8 @@ Und die Gegenwart: Am 18. Februar 2025 sprachen Rubio und Lawrow in Riad über d
 
 Wer zahlt, steht seltener in den Protokollen. Am 19. November 2026 saßen in Shenzhen Xi, Putin und Trump zum ersten Mal zu dritt am Tisch, ohne die Ukraine und ohne die Europäer, die inzwischen mehr als 60 Prozent der ausländischen Budgethilfe für die Ukraine tragen; die USA geben keine neue mehr ([Kiel Institut, November 2026](https://www.ifw-kiel.de/publications/ukraines-aid-squeeze-the-european-union-as-the-last-big-donor-20490/)). Dass es für die Dauer eines Friedens zählt, wer am Tisch sitzt, zeigt die Forschung vor allem an Bürgerkriegen: Abkommen mit Zivilgesellschaft und Parteien halten eher ([Nilsson 2012](https://doi.org/10.1080/03050629.2012.659139), Datensatzstudie), und wer ausgeschlossen ist und Waffen hat, kann als „Spoiler“ ein Abkommen zu Fall bringen ([Stedman 1997](https://doi.org/10.1162/isec.22.2.5), Grundlagenaufsatz). Im Sudan führen seit 2023 zwei Armeen Krieg, und beide haben Paten von außen; die Vereinigten Arabischen Emirate bestreiten, die RSF zu beliefern. Eine belastbare Zahl dafür, wie viele Kriege der Gegenwart solche Stellvertreterkriege sind, fehlt dem Bestand noch.
 
+Nicht nur Staaten fehlen am Tisch, auch Menschen. Das Memorandum zwischen den USA und Iran vom Juni 2026 hat 14 Punkte. Politische Gefangene und Menschenrechte kommen darin nicht vor, wohl aber die Zusage, sich nicht in die inneren Angelegenheiten des anderen einzumischen ([Wortlaut](https://www.presidency.ucsb.edu/documents/islamabad-memorandum-understanding-between-the-united-states-america-and-the-islamic), dort als Entwurf geführt). Wie oft das mit Teheran schon so war und was Betroffene dazu sagen: [[Zeitgeist/Sternstunde Philosophie — Der Iran-Krieg und die Geopolitik der Gegenwart#Nachbesprechung|Darf man mit einem Regime verhandeln, das gerade gemordet hat?]]
+
 **Die Stimmen**
 
 - **[[Herfried Münkler — Europas Platz in der neuen Weltordnung#Die Sandwichposition|Herfried Münkler]]:** Für Europas Lage zitiert er den Satz *„Wer nicht am Tisch der Mächtigen sitzt, steht wohl auf der Speisekarte“* und nennt sie eine „Sandwichposition“ zwischen Putin und Trump.
@@ -109,6 +111,8 @@ Wer zahlt, steht seltener in den Protokollen. Am 19. November 2026 saßen in She
 - **[[Hanna Notte und Sergey Lagodinsky — Globales Kraeftemessen#Ein Fenster, solange Trump regiert|Hanna Notte]]:** Russlands engste Partner, Syrien, Venezuela, Iran, bekamen keine Hilfe aus Moskau, als es für sie eng wurde.
 - **[[Zeitgeist/auslandsjournal — Trump im Autokraten-Zirkus#Kein Jalta|Ulf Röller]]:** Nach Shenzhen warnt er die Europäer: Wer weiter darüber streite, wie viele am Verhandlungstisch sitzen, an dem sitze bald gar keiner mehr.
 - **[[Zeitgeist/Marcus Keupp — Shenzhen, viel Symbolik wenig Substanz#Warum die Europäer nicht dabei waren|Marcus Keupp]]:** Er wäre als europäischer Staatschef nicht nach Shenzhen gefahren, weil man auf dem Foto als Vasall dastünde; das bessere Modell sei ein Gegengipfel.
+- **[[Zeitgeist/Sternstunde Philosophie — Der Iran-Krieg und die Geopolitik der Gegenwart#Darf man mit einem Regime verhandeln, das gerade gemordet hat?|Siamak Namazi]]** (saß acht Jahre in iranischer Haft): Jeder Krieg ende mit Diplomatie, aber ein Abkommen, das die Gefangenen nicht erwähnt, sei ein diplomatisches Versagen.
+- **[[Zeitgeist/Sternstunde Philosophie — Der Iran-Krieg und die Geopolitik der Gegenwart#Reden oder nicht mehr reden|Kamran Safiarian]]** (Journalist): Verhandlungen mit diesem Regime seien *„einfach ein No-Go“*; er vermisst konkrete Forderungen wie die Freilassung aller politischen Gefangenen.
 
 > [!question] Die Reibung
 > „Nichts über die Ukraine ohne die Ukraine“ ist ein europäischer Satz. *Hat Europa ihn je für die gelten lassen, über die es selbst verhandelt hat, und darf man ihn nur einfordern, wenn man ihn auch anderen geschuldet hätte?*
@@ -211,6 +215,7 @@ Und manchmal setzen sich die Kleinen wieder an den Tisch. Grönland und Dänemar
 | 26.11.2026 | [[Denker/Michael Hampe — Konkurrenz oder Kooperation#Kooperation statt Kampf?\|Michael Hampe — Konkurrenz oder Kooperation]] | Ist das Recht des Stärkeren ein Naturgesetz? Kooperation in der Evolution: Nowak 2006, Tomasello u. a. 2012, Choi & Bowles 2007 (eingeschränkt von von Pein u. a. 2026), Mykorrhiza und die Kritik am Wood Wide Web (Karst u. a. 2023), Gould 1988 über Kropotkin |
 | 02.12.2026 | [[Zeitgeist/Christian Goeschel — Mussolini und Hitler#Shenzhen die Bühne von 2026\|Christian Goeschel — Mussolini und Hitler]] | Ist das Recht des Stärkeren ein Naturgesetz? → Shenzhen mit Goeschels Augen: Putins „Was war denn schlecht an Jalta?“, Erklärung vom 19.11. (Immunität, Atomformel), Show als Substanz gegen „Bildtermin“ (Keupp, Steimer) · Goeschel als Stimme |
 | 02.12.2026 | [[Jung und Naiv — Bombardierte Krankenhaeuser in Gaza#Folgt Außenpolitik nur Interessen?\|Jung & Naiv — Bombardierte Krankenhäuser in Gaza]] | Ist das Recht des Stärkeren ein Naturgesetz? Folgt Außenpolitik nur Interessen: Robin Cook 1997 und Osttimor, Rüstungsexporte und Menschenrechte (Perkins & Neumayer 2010, Platte & Leuffen 2016, Blanton 2005, Erickson 2015), EU-Kriterium 2 und Hoge Raad 2025, Landminen (Price 1998) und die Austritte 2025/26 · Royle und Neiman als Stimmen |
+| 08.12.2026 | [[Zeitgeist/Sternstunde Philosophie — Der Iran-Krieg und die Geopolitik der Gegenwart#Nachbesprechung\|Sternstunde Philosophie — Der Iran-Krieg]] | Wer sitzt am Tisch: Menschen, über die verhandelt wird (Memorandum USA–Iran 2026); Stimmen Namazi und Safiarian |
 
 ---
 
