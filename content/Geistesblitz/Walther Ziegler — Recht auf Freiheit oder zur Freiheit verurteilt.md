@@ -226,7 +226,7 @@ Perikles' Athen als Geburtsort der Demokratie bildet den historischen Ausgangspu
 
 ### → [[Walther Ziegler — Adorno in 60 Minuten]]
 
-Adorno wird im Q&A direkt zitiert: *„Umso schlimmer für die Tatsachen"* — seine Dialektik der Aufklärung fragt, ob Fortschritt Freiheit bringt oder neue Unfreiheit
+In der Fragerunde ([▶ 58:37](https://www.youtube.com/watch?v=PmkwJdIt9DU&t=3517)) beruft sich Ziegler auf Adorno: „umso schlimmer für die Tatsachen, wenn sie der Theorie nicht entsprechen“. Bei Adorno haben wir den Satz nicht gefunden, er wird auch Hegel zugeschrieben. Gemeint ist: Dass Jeffersons Glücksversprechen für die Ureinwohner Amerikas nicht galt, widerlegt es nicht; man muss das Soll dem Ist entgegenhalten.
 
 ### → [[Hannah Arendt — Denken ohne Geländer]]
 

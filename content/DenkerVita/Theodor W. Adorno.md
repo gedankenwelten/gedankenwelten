@@ -23,7 +23,7 @@ tags: [denker-vita, philosophie, kapitalismus, kulturkritik, dialektik]
 >
 > Sohn eines jüdischen Weinhändlers und einer italienisch-katholischen Sängerin, promovierte er mit 21 über Husserl, studierte Komposition bei Alban Berg in Wien und emigrierte 1934 vor den Nazis — erst nach Oxford, dann über New York nach Los Angeles.
 >
-> Sein Schlüsselmoment: Im amerikanischen Exil schreibt er zusammen mit Max Horkheimer die *Dialektik der Aufklärung* — ein Buch, das die Vernunft selbst als Instrument der Herrschaft entlarvt und nach dem Krieg wie eine Bombe einschlägt. Zurück in Frankfurt wird Adorno zur intellektuellen Legende: Seine Vorlesungen sind überfüllt, seine Rundfunkauftritte legendär. Doch als 1968 die Studenten ernst machen mit seiner Kritik, weigert er sich mitzugehen — und stirbt ein Jahr später, zerrieben zwischen Theorie und Praxis.
+> Sein Schlüsselmoment: Im amerikanischen Exil schreibt er zusammen mit Max Horkheimer die *Dialektik der Aufklärung* — ein Buch, das die Vernunft selbst als Instrument der Herrschaft entlarvt und nach dem Krieg wie eine Bombe einschlägt. Zurück in Frankfurt wird Adorno zur intellektuellen Legende: Seine Vorlesungen sind überfüllt, seine Rundfunkauftritte legendär. Doch als 1968 die Studenten ernst machen mit seiner Kritik, weigert er sich mitzugehen. Im April 1969 [sprengen sie seine Vorlesung](https://studentenbewegung-frankfurt.de/22-04-1969-das-busenattentat/), dreieinhalb Monate später stirbt er an einem [Herzinfarkt](https://sinn-und-form.de/?kat_id=18&tabelle=leseprobe&titel_id=7215).
 >
 > Wichtigste Werke: *Dialektik der Aufklärung* (1944, mit Horkheimer), *Minima Moralia* (1951), *Negative Dialektik* (1966), *Ästhetische Theorie* (1970, posthum)
 > Kernkonzepte: Negative Dialektik, Kulturindustrie, Verblendungszusammenhang, Verdinglichung, Bestimmte Negation
@@ -68,7 +68,7 @@ Am **6. August 1969** stirbt Theodor W. Adorno an einem Herzinfarkt während ein
 
 2. **„Es gibt kein richtiges Leben im Falschen"**: Die kapitalistische Lebensform hat alle Bereiche des Daseins durchdrungen — Konsum, Arbeit, Sprache, Liebe, Kunst. Die Ideologie ist keine ablösbare Schicht über der Gesellschaft, sondern wohnt ihr inne. Es gibt keinen Standort außerhalb des Verblendungszusammenhangs.
 
-3. **Negative Dialektik**: Philosophie darf nicht in der Identität von Sein und Denken terminieren. Es gibt nichts Schlimmeres, als wenn sich Dialektik beruhigt — „ein Reich, ein Volk, ein Führer" ist beruhigte Dialektik. Kritik muss permanent sein, ohne in Positionen überzugehen.
+3. **Negative Dialektik**: Philosophie darf nicht in der Identität von Sein und Denken terminieren. Es liegt in der Bestimmung negativer Dialektik, „daß sie sich nicht bei sich beruhigt, als wäre sie total; das ist ihre Gestalt von Hoffnung“ (*Negative Dialektik*). Kritik muss permanent sein, ohne in Positionen überzugehen.
 
 4. **Kulturindustrie**: Die Massen- und Konsumkultur hält die Menschen im Verblendungszusammenhang. Fun ist ein Stahlbad. Lachen wird zum Instrument des Betrugs am Glück. Die Menschen bestehen unbeirrbar auf der Ideologie, durch die man sie versklavt — weil eine richtige Welt für den beschädigten Bürger unerträglich wäre.
 
