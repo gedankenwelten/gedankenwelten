@@ -79,7 +79,7 @@ So jedenfalls sah ihn Arendt: kein Ideologe, kein fanatischer Judenhasser, sonde
 
 Eichmann verwendete ständig Klischees und Amtssprache (*"Befehlsnotstand"*, *"Pflichterfüllung"*). Er war unfähig, sich in die Lage seiner Opfer zu versetzen. Er dachte nicht nach — er funktionierte.
 
-> [!important] Kernthese
+> [!important] Arendts Kernthese, in unseren Worten
 > Das Böse braucht keinen bösen Willen. Es genügt die Weigerung — oder Unfähigkeit —, **vom Standpunkt eines anderen aus zu denken**.
 
 Das ist die Banalität: nicht Dummheit, nicht Bosheit, sondern **die Abwesenheit von Denken als moralischem Akt**.
