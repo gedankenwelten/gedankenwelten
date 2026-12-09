@@ -698,6 +698,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Anna-Verena Nosthoff|Anna-Verena Nosthoff]]** — Philosophin, Juniorprofessorin für Ethik der Digitalisierung an der Universität Oldenburg, Ko-Direktorin des Critical Data Lab; *Kybernetik und Kritik* (Suhrkamp 2026) — legt die kybernetische Steuerungslogik unter Plattformmacht, prädiktiver Analytik und den Weltbildern der Tech-Eliten frei
 
+**[[DenkerVita/Friedrich Nietzsche|Friedrich Nietzsche]]** — Philologe und Philosoph (1844–1900); Tod Gottes, Wille zur Macht, Übermensch, ewige Wiederkehr; verachtete Antisemiten wie Demokraten; *Der Wille zur Macht* ist keine Schrift von ihm, sondern eine Zusammenstellung des Archivs seiner Schwester
+
 ## O
 
 **[[DenkerVita/Frederik Obermaier|Frederik Obermaier]]** — investigativer Journalist (Panama Papers, Pulitzer 2017, paper trail media, ICIJ); Datenlecks, Steueroasen und digitale Beweise für Völkerstrafverfahren
