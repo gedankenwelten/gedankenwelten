@@ -1028,6 +1028,13 @@ korrigiert; was nicht trägt, verworfen. Beides kommt in die Abschluss-Summary, 
 (`--was "[review: Fable] …"`). Neue eigene Einschätzungen, die dabei entstehen, sind keine Korrekturen und gehen wie
 stille Verschiebungen an Andreas.
 
+**Strittiges besprechen, nicht still verwerfen** (Andreas, 09.12.2026: „kannst du ja auch gerne mit ihm diskutieren“).
+Hältst du einen Fund für falsch, oder ist er dir unklar, frag den Fable-Agenten per `SendMessage` (Name oder agentId aus
+dem Start; er behält seinen Kontext, die Rückfrage ist darum billig): Woran macht er es fest, welche Stelle, und was sagt er
+zu deinem Gegenbeleg? Eine, höchstens zwei Runden je Fund. Was danach trägt, wird korrigiert; bleibt ihr uneins, entscheidet
+die Quelle, und wo sie nicht entscheidet, steht die Frage in der Abschluss-Summary für Andreas. Umgekehrt gilt dasselbe: Wo
+du eine Stelle selbst unsicher findest und Fable sie nicht erwähnt, darfst du ihn gezielt danach fragen.
+
 **Versuch bis 18.12.2026:** Was ein Fable-Lauf vom Kontingent nimmt, wissen wir noch nicht. Darum je Lauf
 `bash .claude/scripts/kontingent.sh` vorher und nachher, Dauer und Zahl der getragenen Funde in den Cortex-Log-Eintrag
 der Note (eine Zeile: „Zweite Kontrolle (Fable): n Funde, davon m getragen, Woche x→y %“). Ausgewertet wird mit dem
