@@ -385,6 +385,10 @@ Die orthodoxe Rina zählt 2021 auf, was Nichtjuden mit dem Wort verbinden, „Ju
 
 Ai Weiwei hält dem Westen vor, Regierungen hätten „große Absichten für sich selbst“ und die Menschen schützten aus Feigheit ein persönliches Interesse. Das liegt nah an der Ideologie, die Neiman beschreibt (unsere Lesart), während er für sich selbst nur Ehrlichkeit beansprucht und Geld das Unwichtigste nennt. Beim deutschen Schweigen über Israel treffen sich beide: Für Ai ist es „wirklich ein Problem mit den Deutschen“, eine Wunde, die nie verheilt sei.
 
+### → [[Yin und Yang — Alles trägt sein Gegenteil in sich]]
+
+Der Grundsatz, dass nichts nur hell oder nur dunkel ist, braucht eine Grenze, und Neimans Eingrenzung liefert sie: böse sagt sie zu Taten und Ideen, nicht zu Menschen. So lassen sich beide Seiten sehen, ohne das Urteil aufzugeben.
+
 ---
 
 ## Weiterdenken

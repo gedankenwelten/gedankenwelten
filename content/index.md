@@ -94,6 +94,20 @@ Die Gedankenwelten (luc)
 
 > → *12 weitere in* [[Panorama]]
 
+### Gedanken
+
+> **09.12.** — [[Gedanken/Yin und Yang — Alles trägt sein Gegenteil in sich|Yin und Yang — Alles trägt sein Gegenteil in sich]]
+>
+> Kein Mensch, keine Gruppe, keine Tugend ist nur hell oder nur dunkel. Beides sehen, ohne beides gleich schwer zu nehmen, und trotzdem handeln.
+
+> **25.10.** — [[Gedanken/Wer die Begriffe praegt — Sprache, Macht und die Haltung des Lernenden|Wer die Begriffe prägt — Sprache, Macht und die Haltung des Lernenden]]
+>
+> Wer die Begriffe prägt, prägt das Denken, sagt die Formel. Ein Wort allein bewegt wenig. Was trägt, ist eine Haltung: das Fragen als Verb, nie als Etikett.
+
+> **22.10.** — [[Gedanken/Gefangene des Systems — Elitenerziehung und die Verrohung der Macht|Gefangene des Systems — Elitenerziehung und die Verrohung der Macht]]
+>
+> Verstehen ist nicht entschuldigen. Wo Macht verroht, greifen drei Kräfte ineinander: eine Kindheit, die Härte lehrt, Systeme, die sie belohnen, und Macht, die sie verstärkt.
+
 ### Spuren
 
 > **08.12.** — [[Spuren/Iran-hat-der-Krieg-das-Regime-gestaerkt|Iran — hat der Krieg das Regime gestärkt, das er zerschlagen wollte?]]
@@ -155,20 +169,6 @@ Die Gedankenwelten (luc)
 > **01.12.** — [[GoodNews/Good News - Gute Nachrichten November 2026 Teil 2|Good News — Gute Nachrichten November 2026 Teil 2]]
 >
 > Zehn gute Meldungen, einige davon Urkunden für längst Erreichtes. Was offen bleibt, steht in den Quellen des Kanals selbst: Restminen, ein verfehltes Klimaziel, Savanne unter dem Pflug.
-
-### Gedanken
-
-> **25.10.** — [[Gedanken/Wer die Begriffe praegt — Sprache, Macht und die Haltung des Lernenden|Wer die Begriffe prägt — Sprache, Macht und die Haltung des Lernenden]]
->
-> Wer die Begriffe prägt, prägt das Denken, sagt die Formel. Ein Wort allein bewegt wenig. Was trägt, ist eine Haltung: das Fragen als Verb, nie als Etikett.
-
-> **22.10.** — [[Gedanken/Gefangene des Systems — Elitenerziehung und die Verrohung der Macht|Gefangene des Systems — Elitenerziehung und die Verrohung der Macht]]
->
-> Verstehen ist nicht entschuldigen. Wo Macht verroht, greifen drei Kräfte ineinander: eine Kindheit, die Härte lehrt, Systeme, die sie belohnen, und Macht, die sie verstärkt.
-
-> **17.10.** — [[Gedanken/Wir sind keine Propheten — nicht einmal fuer uns selbst|Wir sind keine Propheten — nicht einmal für uns selbst]]
->
-> Wenn wir über die Zukunft sprechen, beschreiben wir oft uns selbst. Eine Prophezeiung ist ein Selbstporträt, in die Zukunft gehängt — und wer sich über seine Haltung definiert, verteidigt mit ihr sich selbst.
 
 <!-- JOURNAL:END -->
 

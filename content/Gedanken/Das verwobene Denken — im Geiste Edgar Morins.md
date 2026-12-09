@@ -111,6 +111,10 @@ Dieselbe Diagnose der Zersplitterung, die entgegengesetzte Antwort: Lyotard feie
 
 Bärfuss führt die *dialogique* am eigenen Leib vor: durch die Herkunft determiniert (der Habitus bis in die Zahnstellung) und trotzdem frei, beides gleichzeitig, ohne Auflösung. Er nennt es einen produktiven Widerspruch und liefert dazu die Formel, die diesem Gedanken fehlte — man muss sich zuerst zuwenden, um sich entfernen zu können.
 
+### → [[Yin und Yang — Alles trägt sein Gegenteil in sich]]
+
+Der ältere, schlichtere Bruder dieses Gedankens: Keine Gruppe, kein Mensch, keine Tugend ist nur hell oder nur dunkel. Was hier *unterscheiden, ohne zu trennen* heißt, ist dort der helle Punkt im dunklen Feld. Und dort wie hier gilt: Wer alles bedenkt, muss trotzdem handeln.
+
 ## Weiterdenken
 
 > [!question] Was bleibt zu bedenken

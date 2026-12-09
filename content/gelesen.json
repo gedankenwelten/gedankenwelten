@@ -20,8 +20,8 @@
   },
   {
    "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-   "leser": 76,
-   "aufrufe": 90
+   "leser": 74,
+   "aufrufe": 88
   },
   {
    "pfad": "/DenkerVita/Hans-Maggi",
@@ -50,18 +50,18 @@
   },
   {
    "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
-   "leser": 27,
-   "aufrufe": 27
+   "leser": 28,
+   "aufrufe": 28
+  },
+  {
+   "pfad": "/Denker/Platon-Das-Höhlengleichnis",
+   "leser": 21,
+   "aufrufe": 25
   },
   {
    "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
    "leser": 21,
    "aufrufe": 21
-  },
-  {
-   "pfad": "/Denker/Platon-Das-Höhlengleichnis",
-   "leser": 20,
-   "aufrufe": 23
   },
   {
    "pfad": "/DenkerVita/Jan-Keno-Janssen",
@@ -189,11 +189,6 @@
    "aufrufe": 7
   },
   {
-   "pfad": "/DenkerVita/Hannah-Arendt",
-   "leser": 5,
-   "aufrufe": 6
-  },
-  {
    "pfad": "/DenkerVita/Lilith-Roska",
    "leser": 5,
    "aufrufe": 6
@@ -302,6 +297,11 @@
    "pfad": "/Denker/Jonathan-Haidt-Die-moralischen-Wurzeln-von-Liberalen-und-Konservativen",
    "leser": 4,
    "aufrufe": 4
+  },
+  {
+   "pfad": "/Denker/Silvia-Rivera-Cusicanqui-Dekolonisierung-und-lo-Chixi",
+   "leser": 4,
+   "aufrufe": 4
   }
  ],
  "zeitraeume": {
@@ -315,8 +315,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 79,
-     "aufrufe": 88
+     "leser": 78,
+     "aufrufe": 87
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -344,17 +344,22 @@
      "aufrufe": 12
     },
     {
-     "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 9,
-     "aufrufe": 9
-    },
-    {
      "pfad": "/DenkerVita/Jan-Keno-Janssen",
      "leser": 9,
      "aufrufe": 9
     },
     {
+     "pfad": "/Denker/Platon-Das-Höhlengleichnis",
+     "leser": 8,
+     "aufrufe": 11
+    },
+    {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
+     "leser": 8,
+     "aufrufe": 8
+    },
+    {
+     "pfad": "/DenkerVita/Hans-Maggi",
      "leser": 8,
      "aufrufe": 8
     },
@@ -364,22 +369,17 @@
      "aufrufe": 10
     },
     {
-     "pfad": "/Denker/Platon-Das-Höhlengleichnis",
-     "leser": 7,
-     "aufrufe": 9
-    },
-    {
-     "pfad": "/Denker/Simone-Weil-Aufmerksamkeit,-die-seltenste-Grosszuegigkeit",
-     "leser": 7,
-     "aufrufe": 8
-    },
-    {
      "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
      "leser": 7,
      "aufrufe": 7
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
+     "leser": 6,
+     "aufrufe": 7
+    },
+    {
+     "pfad": "/Denker/Simone-Weil-Aufmerksamkeit,-die-seltenste-Grosszuegigkeit",
      "leser": 6,
      "aufrufe": 7
     },
@@ -405,6 +405,11 @@
     },
     {
      "pfad": "/DenkerVita/Christian-Bauckhage",
+     "leser": 4,
+     "aufrufe": 4
+    },
+    {
+     "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
      "leser": 4,
      "aufrufe": 4
     },
@@ -450,11 +455,6 @@
     },
     {
      "pfad": "/Zeitgeist/Claudia-Kemfert-Ist-die-Abhängigkeit-vom-Öl-unser-Untergang-(Der-Standard)",
-     "leser": 3,
-     "aufrufe": 3
-    },
-    {
-     "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
      "leser": 3,
      "aufrufe": 3
     },
@@ -539,11 +539,6 @@
      "aufrufe": 2
     },
     {
-     "pfad": "/Zeitgeist/Konstantin-Flemig-Verschleppte-Kinder-der-Ukraine",
-     "leser": 2,
-     "aufrufe": 2
-    },
-    {
      "pfad": "/Zeitgeist/Koschi-Politik-Trump-von-FOX-und-Netanyahu-in-die-Ecke-gedraengt",
      "leser": 2,
      "aufrufe": 2
@@ -607,6 +602,11 @@
      "pfad": "/Denker/Agnes-Callard-Warum-lohnt-sich-ein-sokratisches-Leben",
      "leser": 1,
      "aufrufe": 1
+    },
+    {
+     "pfad": "/Denker/Chantal-Mouffe-Das-Politische-und-die-Politik",
+     "leser": 1,
+     "aufrufe": 1
     }
    ]
   },
@@ -630,8 +630,8 @@
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 76,
-     "aufrufe": 90
+     "leser": 74,
+     "aufrufe": 88
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
@@ -660,18 +660,18 @@
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
-     "leser": 27,
-     "aufrufe": 27
+     "leser": 28,
+     "aufrufe": 28
+    },
+    {
+     "pfad": "/Denker/Platon-Das-Höhlengleichnis",
+     "leser": 21,
+     "aufrufe": 25
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
      "leser": 21,
      "aufrufe": 21
-    },
-    {
-     "pfad": "/Denker/Platon-Das-Höhlengleichnis",
-     "leser": 20,
-     "aufrufe": 23
     },
     {
      "pfad": "/DenkerVita/Jan-Keno-Janssen",
@@ -799,11 +799,6 @@
      "aufrufe": 7
     },
     {
-     "pfad": "/DenkerVita/Hannah-Arendt",
-     "leser": 5,
-     "aufrufe": 6
-    },
-    {
      "pfad": "/DenkerVita/Lilith-Roska",
      "leser": 5,
      "aufrufe": 6
@@ -912,6 +907,11 @@
      "pfad": "/Denker/Jonathan-Haidt-Die-moralischen-Wurzeln-von-Liberalen-und-Konservativen",
      "leser": 4,
      "aufrufe": 4
+    },
+    {
+     "pfad": "/Denker/Silvia-Rivera-Cusicanqui-Dekolonisierung-und-lo-Chixi",
+     "leser": 4,
+     "aufrufe": 4
     }
    ]
   },
@@ -940,8 +940,8 @@
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
-     "leser": 134,
-     "aufrufe": 157
+     "leser": 135,
+     "aufrufe": 158
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
@@ -1005,8 +1005,8 @@
     },
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
-     "leser": 27,
-     "aufrufe": 30
+     "leser": 28,
+     "aufrufe": 32
     },
     {
      "pfad": "/DenkerVita/Marc-Felix-Serrao",
@@ -1245,8 +1245,8 @@
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
-     "leser": 134,
-     "aufrufe": 157
+     "leser": 135,
+     "aufrufe": 158
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
@@ -1310,8 +1310,8 @@
     },
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
-     "leser": 27,
-     "aufrufe": 30
+     "leser": 28,
+     "aufrufe": 32
     },
     {
      "pfad": "/DenkerVita/Marc-Felix-Serrao",
@@ -1575,8 +1575,8 @@
     },
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
-     "leser": 19,
-     "aufrufe": 19
+     "leser": 20,
+     "aufrufe": 20
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
