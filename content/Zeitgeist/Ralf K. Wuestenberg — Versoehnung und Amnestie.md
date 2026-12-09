@@ -331,6 +331,10 @@ Das Nachwort der Übergangsverfassung, aus dem Wüstenberg „Amnesty shall be g
 
 Die zweite Tagesnote zum Buß- und Bettag stellt dieselbe Frage im Kleinen und dreht sie um: Hier prüft nicht der Täter seine Tat, sondern der Richter sein Urteil, vor denen, die es getragen haben. Wüstenbergs Unterscheidung zwischen dem Menschen, der mehr ist als sein Tun, und dem Tun, das trotzdem Folgen haben muss, ist Krietens Lage als Jugendrichter. Wie die Opfer in Kapstadt, die Benzien selbst befragen durften, bekommt Madona das direkte Gespräch, das sie sich vor Gericht gewünscht hätte, nur dreizehn Jahre später.
 
+### → [[ARD History — Tot in Stasi-Haft, Matthias Domaschk]]
+
+Der deutsche Weg an einem einzelnen Fall: Ermittlungen und ein Prozess waren möglich, verhandeln ließ sich aber nur die überschrittene Frist für den Gewahrsam, und die beteiligten Offiziere schweigen. Renate Ellmenreichs Satz, helfen könne nur, dass sie reden, steht genau dort, wo Wüstenberg die Aussprache vermisst.
+
 ---
 
 ## Weiterdenken

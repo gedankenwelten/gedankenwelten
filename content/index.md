@@ -70,6 +70,28 @@ Die Gedankenwelten (luc)
 
 > → *4 weitere in* [[Denker]]
 
+### Geistesblitz
+
+> **09.12.** — [[Geistesblitz/ARD History — Tot in Stasi-Haft, Matthias Domaschk|ARD History — Tot in Stasi-Haft. Was geschah mit Matthias Domaschk?]]
+>
+> Ein junger Mann aus Jena steigt 1981 in den Zug zu einer Geburtstagsfeier und kommt nicht an. Zwei Tage später ist er tot, in der Untersuchungshaft der Stasi. Ob er sich das Leben nahm oder getötet wurde, ist bis heute offen.
+
+> **04.12.** — [[Geistesblitz/Emir — Koennen wir mit Tieren sprechen|Emir — Können wir mit Tieren sprechen?]]
+>
+> Die Maschine trifft den Takt der Zebrafinken, ihren Sinn noch nicht. Ein Erklärvideo über KI und die Sprache der Tiere, gegen die Studien gelesen: was trägt und wo die Erzählung glättet.
+
+> **04.12.** — [[Geistesblitz/Gernot Bodner und Josch Zauner — Was einen Boden fruchtbar macht|Gernot Bodner und Josch Zauner — Was einen Boden fruchtbar macht]]
+>
+> Ein Bodenkundler, der den Klima-Hype um den Humus zunehmend kritisch sieht, und ein Landwirt, der den Pflug stehen lässt: ein Gespräch darüber, was einen Boden fruchtbar macht und was man davon wirklich messen kann.
+
+> **03.12.** — [[Geistesblitz/Rainer Mausfeld — Was unterscheidet den menschlichen Geist|Rainer Mausfeld — Was unterscheidet den menschlichen Geist?]]
+>
+> Von endlichen Mitteln unendlichen Gebrauch machen: Mausfeld sieht im Geist, der sich von starren Instinkten löste, die Quelle von Kunst und Krieg. Was die Forschung darüber weiß und wo sie widerspricht.
+
+> **02.12.** — [[Geistesblitz/Harald Meller und Kai Michel — Im Herzen der Macht|Harald Meller und Kai Michel — Im Herzen der Macht]]
+>
+> Himmler suchte den ersten König der Deutschen und bekam den Schädel einer Stiftsdame. Was Gräber, Zähne und alte DNA über die Ottonen verraten, die sich nie als Deutsche sahen.
+
 ### Panorama
 
 > **09.12.** — [[Panorama/Was kann das Voelkerrecht|Was kann das Völkerrecht?]]
@@ -131,24 +153,6 @@ Die Gedankenwelten (luc)
 > Ein Kind als Köder an der Haustür, ein Mann im Käfig, Menschen in Länder geflogen, die nicht ihre sind. Wer Menschen zum Mittel macht, erntet, was er sät, und nennt es dann Beweis.
 
 > → *13 weitere in* [[Spuren]]
-
-### Geistesblitz
-
-> **04.12.** — [[Geistesblitz/Emir — Koennen wir mit Tieren sprechen|Emir — Können wir mit Tieren sprechen?]]
->
-> Die Maschine trifft den Takt der Zebrafinken, ihren Sinn noch nicht. Ein Erklärvideo über KI und die Sprache der Tiere, gegen die Studien gelesen: was trägt und wo die Erzählung glättet.
-
-> **04.12.** — [[Geistesblitz/Gernot Bodner und Josch Zauner — Was einen Boden fruchtbar macht|Gernot Bodner und Josch Zauner — Was einen Boden fruchtbar macht]]
->
-> Ein Bodenkundler, der den Klima-Hype um den Humus zunehmend kritisch sieht, und ein Landwirt, der den Pflug stehen lässt: ein Gespräch darüber, was einen Boden fruchtbar macht und was man davon wirklich messen kann.
-
-> **03.12.** — [[Geistesblitz/Rainer Mausfeld — Was unterscheidet den menschlichen Geist|Rainer Mausfeld — Was unterscheidet den menschlichen Geist?]]
->
-> Von endlichen Mitteln unendlichen Gebrauch machen: Mausfeld sieht im Geist, der sich von starren Instinkten löste, die Quelle von Kunst und Krieg. Was die Forschung darüber weiß und wo sie widerspricht.
-
-> **02.12.** — [[Geistesblitz/Harald Meller und Kai Michel — Im Herzen der Macht|Harald Meller und Kai Michel — Im Herzen der Macht]]
->
-> Himmler suchte den ersten König der Deutschen und bekam den Schädel einer Stiftsdame. Was Gräber, Zähne und alte DNA über die Ottonen verraten, die sich nie als Deutsche sahen.
 
 ### Kultur
 

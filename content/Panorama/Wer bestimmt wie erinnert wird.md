@@ -249,6 +249,10 @@ Der Fall, in dem ein Staat am weitesten geht, so unsere Einordnung. Ruanda verbi
 
 Die angehende Rabbinerin Helene Braun will, dass Jüdinnen und Juden als lebendig gesehen werden und nicht als „faktisch die Toten“. Eine Stimme von 2021 zur Frage, was das Gedenken mit denen macht, an deren Familien erinnert wird.
 
+### → [[ARD History — Tot in Stasi-Haft, Matthias Domaschk]]
+
+Gedenken unter einem Staat, der es kleinhalten wollte: Beerdigung früh um acht, ein Freund den Tag über verhört, und eine Traueranzeige in der SED-Zeitung wurde zum Widerstand. 1999 wurde das Gefängnis in Gera abgerissen, nur das besetzte Torhaus blieb.
+
 ---
 
 ## Weiterdenken

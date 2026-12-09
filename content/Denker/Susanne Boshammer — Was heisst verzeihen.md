@@ -373,6 +373,10 @@ Was Boshammer begrifflich trennt, Vergebung und Versöhnung, trennt Wüstenberg 
 
 Eine Frau in Ruanda sagt, was Boshammers Begriff an eine Grenze bringt: „Wir vergeben, weil wir vergeben müssen“, weil sie so arm ist und mit den Nachbarn auskommen muss. Sie, die mit elf ihre Familie verlor, hat den Sohn eines Völkermörders geheiratet und zahlt mit ihm noch die Strafe für dessen Vater ab. Ob das Verzeihen ist oder Versöhnung aus Not, lässt sich mit Boshammers Trennung genauer fragen, so unsere Einordnung.
 
+### → [[ARD History — Tot in Stasi-Haft, Matthias Domaschk]]
+
+Ein Fall ohne Bekenntnis: Von den Beteiligten sagt keiner „Das habe ich getan“. Der einzige frühere Offizier, der redet, bittet um Entschuldigung, und die Tochter sucht „Verantwortlichkeit“, keine Schuld.
+
 ---
 
 ## Weiterdenken

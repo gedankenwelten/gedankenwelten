@@ -551,6 +551,10 @@ Bei Marcant erzählt Maren von einem Abendbrottisch, an dem ihr neonazistischer 
 
 Zehs Vorschlag, Räume für Treffen „kohlenstofflich“, im Dorf selbst umgesetzt: In Harmstorf kaufen über zweihundert Menschen ihr Gasthaus zurück, „den einzigen Platz im ganzen Ort, wo man sich versammeln kann“. Das Dorf liegt in Niedersachsen, nicht im Osten, und ob ein geretteter Raum politisch etwas zurückholt, hat niemand gemessen.
 
+### → [[ARD History — Tot in Stasi-Haft, Matthias Domaschk]]
+
+Ein Gesicht zu den fünf Prozent: Die Jenaer Junge Gemeinde protestierte schon 1976, ihr Weg zog sich nach Roland Jahn bis 1989, und hinter der Gardine stand auch die eigene, angepasste Familie.
+
 ---
 
 ## Weiterdenken

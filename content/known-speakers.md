@@ -1697,3 +1697,12 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Friedrich Nietzsche
 **Status:** ✓ Vollanalyse → [[DenkerVita/Friedrich Nietzsche]]
+
+## Matthias Domaschk
+**Status:** ✓ Vollanalyse → [[DenkerVita/Matthias Domaschk]]
+
+## Renate Ellmenreich
+**Status:** ✓ Vollanalyse → [[DenkerVita/Renate Ellmenreich]]
+
+## Roland Jahn
+**Status:** ✓ Vollanalyse → [[DenkerVita/Roland Jahn]]

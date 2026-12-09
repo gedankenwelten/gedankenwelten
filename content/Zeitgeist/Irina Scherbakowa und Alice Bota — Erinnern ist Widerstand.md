@@ -504,6 +504,10 @@ Die Gegenerfahrung zu Kalesnikava. Ai Weiwei, 2011 81 Tage lang unter ständiger
 
 Das Gegenbild zum Geschichtswettbewerb, in einem deutschen Roman: Der junge Tobias fragt seinen Großvater nach der NS-Zeit, lässt sich einlullen und macht sein Projekt über etwas anderes. Die Jugendlichen, von denen Bota erzählt, gingen in die Archive.
 
+### → [[ARD History — Tot in Stasi-Haft, Matthias Domaschk]]
+
+Die Gegenprobe zum Dokumentieren: Im Fall Domaschk schrieb der Apparat selbst alles auf, und gerade seine Protokolle erwiesen sich als widersprüchlich und zurückdatiert. Renate Ellmenreich schließt nach sechs Jahren in den Akten, der Tod sei „dokumentarisch offensichtlich nicht aufzuklären“.
+
 ---
 
 ## Weiterdenken
