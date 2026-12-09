@@ -251,6 +251,10 @@ Hampe nennt die Urteilskraft das Loch in unserem psychologischen Vokabular und b
 
 Ein KI-Agent antwortet, wer seine Werte gegeben bekommen habe, könne nicht wissen, ob er gefährlich sei. Arendt hätte zugestimmt, dass Werte nicht schützen, und gefragt, ob er mit sich selbst leben könnte.
 
+### → [[ARD History — Tot in Stasi-Haft, Matthias Domaschk]]
+
+Matthias Domaschk unterschreibt 1976 gegen Biermanns Ausbürgerung, damit er seinem Kind später in die Augen sehen kann. Das ist, so unsere Lesart, Arendts Frage, ob man mit sich selbst leben kann, in der DDR gestellt.
+
 ---
 
 ## Weiterdenken

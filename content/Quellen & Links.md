@@ -6638,3 +6638,13 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Bericht** | [Bundestag, Textarchiv 2019, kw03](https://www.bundestag.de/dokumente/textarchiv/2019/kw03-pa-zivile-krisenpraevention/585776) |
 | **Notiz** | [[Zeitgeist/Adama Dieng und Jens Stappenbeck — Wie ein Voelkermord verhindert werden kann]] · Viten [[DenkerVita/Adama Dieng]], [[DenkerVita/Jens Stappenbeck]] · Kairos 09.12. (Gedenktag für die Opfer von Völkermord) |
 | **Transkript** | `Gedankenwelten/Transkripte/Voelkermord_Praevention_Transkript.txt` (Whisper, vier Teile, Abdeckung bis zum Ende) |
+
+## ARD History — Tot in Stasi-Haft, Matthias Domaschk (09.12.2026)
+
+| | |
+|---|---|
+| **Video** | [Tot in Stasi-Haft: Was geschah mit Matthias Domaschk?](https://www.youtube.com/watch?v=Nbj7RHMEKko) — ARD History, 88 Min., auf YouTube seit 25.11.2026; Buch und Regie Sabine Michel, Co-Regie Sonia Otto, Idee und Recherche Peter Wensierski, Produktion Thurnfilm; Szenen mit drei Offizieren KI-erzeugt |
+| **Buch** | Peter Wensierski: *Jena Paradies. Die letzte Reise des Matthias Domaschk* (im Abspann genannt) |
+| **Belege** | [Bundesarchiv, Tod in Stasi-U-Haft](https://www.bundesarchiv.de/themen-entdecken/online-entdecken/themenbeitraege/tod-in-stasi-u-haft/) · [Pietzsch, bpb Deutschland Archiv](https://www.bpb.de/themen/deutschlandarchiv/330728/matthias-domaschk-das-abrupte-ende-eines-ungelebten-lebens/) · [jugendopposition.de](https://www.jugendopposition.de/jugendopposition/lexikon/personen/567842/peter-roesch/) · [n-tv/dpa 2019](https://www.n-tv.de/regionales/thueringen/Tod-von-Matthias-Domaschk-kann-nicht-geklaert-werden-article21202753.html) |
+| **Notiz** | [[Geistesblitz/ARD History — Tot in Stasi-Haft, Matthias Domaschk]] · Viten [[DenkerVita/Matthias Domaschk]], [[DenkerVita/Renate Ellmenreich]], [[DenkerVita/Roland Jahn]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Domaschk_StasiHaft_Transkript.txt` (Untertitel der Redaktion, Abdeckung bis zum Ende) · Sprecher: `Domaschk_StasiHaft_Sprecher.txt` |

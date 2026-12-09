@@ -244,6 +244,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Adama Dieng|Adama Dieng]]** — Jurist aus Senegal, UN-Sonderberater für die Verhütung von Völkermord 2012–2020, zuvor Kanzler des Ruanda-Tribunals, seit 2024 Sondergesandter der Afrikanischen Union; Völkermord hat einen Vorlauf, Souveränität bedeutet Schutzverantwortung, aus „early warning“ muss „early action“ werden
 
+**[[DenkerVita/Matthias Domaschk|Matthias Domaschk]]** — Jenaer aus der Jungen Gemeinde (1957–1981), Biermann-Protest, verlor das Abitur; starb mit 23 in Stasi-Untersuchungshaft in Gera, die Todesumstände sind bis heute ungeklärt
+
 ## E
 
 **[[DenkerVita/Elon Musk|Elon Musk]]** — Unternehmer (SpaceX, Tesla, X, xAI), DOGE 2025; verändert oder enthüllt? Die Härte ist seit den Neunzigern belegt, neu sind Richtung, Bühne und Reichweite
@@ -273,6 +275,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Karim El-Gawhary|Karim El-Gawhary]]** — Journalist, Nahost-Korrespondent in Kairo seit 1991 (taz, ARD-Hörfunk, 22 Jahre ORF), der Menschen zu Subjekten ihrer eigenen Geschichte machen will
 
 **[[DenkerVita/Giulia Enders|Giulia Enders]]** — Ärztin, Gastroenterologin und Wissenschaftskommunikatorin (*1990, Mannheim); Science-Slam-Siegerin 2012; *Darm mit Charme* (2014, über 40 Sprachen) machte den Darm salonfähig; *Organisch* (2025)
+
+**[[DenkerVita/Renate Ellmenreich|Renate Ellmenreich]]** — Pfarrerin, in den 1970ern Leiterin der Jungen Gemeinde Jena, Mutter von Domaschks Tochter Julia; sucht seit Ende 1989 die Wahrheit über seinen Tod, Strafanzeige, sechs Jahre in den Akten, Arbeitsgruppe 2015
 
 ## F
 
@@ -451,6 +455,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Juergen Habermas|Jürgen Habermas]]** — Philosoph, Frankfurt School; Kommunikatives Handeln, Diskursethik, herrschaftsfreier Diskurs, Kolonialisierung der Lebenswelt, Historikerstreit
 
 **[[DenkerVita/Juergen Kornmeier|Jürgen Kornmeier]]** — Neurobiologe & Mathematiker, seit 2022 Direktor des Instituts für Grenzgebiete der Psychologie und Psychohygiene (IGPP) Freiburg, Privatdozent Uni Freiburg; Necker-Würfel und bistabile Wahrnehmung im EEG, Wahrnehmung als Konstruktion, mehrdeutige Reize als Labormodell für außergewöhnliche Erfahrungen, Geist-Materie-Problem
+
+**[[DenkerVita/Roland Jahn|Roland Jahn]]** — Journalist, Jenaer Oppositioneller, 1983 aus der DDR ausgebürgert, 2011–2021 Bundesbeauftragter für die Stasi-Unterlagen; *Wir Angepassten*, Aufklärung statt Abrechnung
 
 ## K
 
