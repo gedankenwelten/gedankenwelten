@@ -48,6 +48,10 @@ Die Gedankenwelten (luc)
 
 ### Denker
 
+> **09.12.** — [[Denker/Walther Ziegler — Nietzsche in 60 Minuten|Walther Ziegler — Nietzsche in 60 Minuten]]
+>
+> Gott ist tot, und an seine Stelle treten neue Götzen. Walther Ziegler erklärt Nietzsche: Leib und Gewissen, Wille zur Macht, Übermensch und die Verwandlung des Geistes zum spielenden Kind.
+
 > **09.12.** — [[Denker/Walther Ziegler — Kant in 60 Minuten|Walther Ziegler — Kant in 60 Minuten]]
 >
 > Wir sehen die Welt nur durch Raum, Zeit und zwölf Kategorien, nie das Ding an sich. Walther Ziegler erklärt Kant – vom Denkapparat bis zum kategorischen Imperativ, der die Bequemlichkeit stört.
@@ -64,11 +68,7 @@ Die Gedankenwelten (luc)
 >
 > Ein Shaolin-Meister legt die eigene Identität ab, Rolle um Rolle, bis zu dem Lehrer, den er Vater nannte und gegen den heute wegen Missbrauchs ermittelt wird.
 
-> **07.12.** — [[Denker/Adorno und Becker — Erziehung zur Muendigkeit|Adorno und Becker — Erziehung zur Mündigkeit]]
->
-> Ungezählte Erwachsene spielen nur den Erwachsenen, der sie nie ganz geworden sind. Adornos letztes Rundfunkgespräch fragt, wie einer mündig wird in einer Welt, die es nicht ist.
-
-> → *3 weitere in* [[Denker]]
+> → *4 weitere in* [[Denker]]
 
 ### Panorama
 

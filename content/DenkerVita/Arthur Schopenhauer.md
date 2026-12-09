@@ -113,6 +113,7 @@ Philosophisch steht er zwischen den Stühlen: antihegelianisch (gegen Fortschrit
 - [[DenkerVita/Erich Fromm]] — Fromms Kritik am „Haben-Modus" ist Schopenhauers Bedürfniskritik in soziologischer Sprache: Wer sich über Besitz definiert, bleibt Sklave des Wollens
 - [[DenkerVita/Michel Foucault]] — Beide Denker teilen eine tiefe Skepsis gegenüber der Idee, dass die Vernunft den Menschen befreit — Foucault analysiert die Machtstrukturen, Schopenhauer den blinden Willen dahinter
 - [[DenkerVita/Niklas Luhmann]] — Luhmanns systemtheoretische Abkühlung des Aufklärungspathos hat Berührungspunkte mit Schopenhauers Pessimismus: Beide lehnen Heilsversprechen ab, beide sehen die Welt als selbstreferenzielles System ohne externen Sinn
+- [[DenkerVita/Friedrich Nietzsche|Friedrich Nietzsche]] — Er las Schopenhauer als Student in Leipzig und wurde vom Leser zum Kritiker: Wo Schopenhauer den Willen durch Askese überwinden will, setzt Nietzsche auf die Bejahung, bis zur ewigen Wiederkunft.
 
 ---
 

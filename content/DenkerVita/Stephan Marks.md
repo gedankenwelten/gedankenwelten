@@ -119,6 +119,10 @@ Mangelsdorfs Mattering, das Gefühl, dass die Welt ohne mich eine andere wäre, 
 
 Der Aussteiger, der in der Zelle den Spiegel verhängte, ist der Fall zu Marks' Satz, Scham sei eine Überlebensangst. Die Forschung zu Schlaffer unterscheidet Schuld, die vor Rückfall schützt, von Scham, die in Schuldzuweisung kippt. Marks' „Scham zumuten, ohne zu beschämen“ ist ein Versuch, die eine zu ermöglichen, ohne die andere zu füttern.
 
+### → [[DenkerVita/Friedrich Nietzsche|Friedrich Nietzsche]]
+
+In Lüneburg zitiert Marks Nietzsches Frage nach dem Menschlichsten und die Antwort „Jemandem Scham ersparen“ (*Die fröhliche Wissenschaft* 274) und widerspricht: Wer jede Scham erspart, lässt den anderen mit seinem Fehler allein. Er will sie zumuten, ohne zu beschämen.
+
 ---
 
 ## Gedankenwelten-Notes

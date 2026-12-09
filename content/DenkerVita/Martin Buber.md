@@ -173,6 +173,8 @@ Deutsche Originalausgaben, chronologisch.
 
 - [[DenkerVita/Helene Braun|Helene Braun]] — Die angehende liberale Rabbinerin arbeitet im House of One, wo Synagoge, Kirche und Moschee unter ein Dach kommen sollen. Bubers Gespräch der Religionen „von Gewissheit zu Gewissheit“ beschreibt diese Arbeit, so unsere Brücke.
 
+- [[DenkerVita/Friedrich Nietzsche|Friedrich Nietzsche]] — Den *Zarathustra* las Buber als Halbwüchsiger und musste sich erst langsam wieder gegen ihn freischreiben. Seine *Gottesfinsternis* („Gott ist nicht tot“) neben den tollen Menschen zu legen, ist unsere Brücke; Buber nennt Nietzsche dort nicht.
+
 ---
 
 ## Gedankenwelten-Notes

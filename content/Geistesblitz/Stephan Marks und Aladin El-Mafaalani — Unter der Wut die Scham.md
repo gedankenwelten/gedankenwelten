@@ -358,6 +358,11 @@ Eine Anhängerin, 1997 befragt, zieht die Hand vor Hitler zurück und bleibt Goe
 Ein junger Mann wünscht sich 2013 bei seiner Diagnose lieber Krebs als HIV, weil er das Urteil der anderen fürchtet. Das ist ein Beispiel für Marks' Unterscheidung von Scham und Schande, so unsere Einordnung. Und ein Münchner Arzt schuf in den Achtzigern so etwas wie einen Raum der Würde, bevor es Medikamente gab.
 
 
+
+### → [[Walther Ziegler — Nietzsche in 60 Minuten]]
+
+Zieglers Nietzsche ist der laute, der Götzen stürzt und den Willen zur Macht lehrt. Der Satz, den Marks zitiert und dem er widerspricht, gehört zu einem leiseren Nietzsche: „Wen nennst du schlecht? — Den, der immer beschämen will.“
+
 ---
 
 ## Weiterdenken

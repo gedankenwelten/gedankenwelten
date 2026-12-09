@@ -307,6 +307,7 @@ Der Satz stammt aus einem Rundfunkvortrag vom Februar 1969, gesendet neun Tage n
 ## Verbindungen
 
 - [[Adorno und Becker — Erziehung zur Muendigkeit#Die Kunst des Madigmachens|Adorno und Becker — Erziehung zur Mündigkeit]] — Ein halbes Jahr nach der Räumung des Instituts spricht Adorno im Radio von einer „Erziehung zum Widerspruch, zum Widerstand“ und davon, dass mündig werden mehr ist als das „Aufmucken gegen jede Art von Autorität“.
+- [[Walther Ziegler — Nietzsche in 60 Minuten]] — Ziegler stellt Adorno selbst in die Tradition Nietzsches: Wo Gott tot ist, entsteht eine Leere, und neue Götzen füllen sie. Bei Nietzsche sind es Nation, Partei und Markt, bei Adorno die Kulturindustrie.
 - [[Walther Ziegler — Hegel in 60 Minuten]] — Adorno antwortet direkt auf Hegel: „Das Ganze ist das Unwahre“ kehrt Hegels „Das Wahre ist das Ganze“ um. Wo Hegel Versöhnung sieht, sieht Adorno den Verblendungszusammenhang.
 - [[Walther Ziegler — Marx in 60 Minuten]] — Von Marx übernimmt Adorno die Frage, wie die Wirtschaftsweise das Bewusstsein formt. Mit der Kulturindustrie stellt er sie an Film, Radio und Schlager.
 - [[Immanuel Kant — Was ist Aufklärung?]] — Kant ruft dazu auf, den eigenen Verstand zu gebrauchen. Horkheimer und Adorno fragen anderthalb Jahrhunderte später, wie aus diesem Programm auch Herrschaft werden konnte, und halten trotzdem an ihm fest.
