@@ -3309,8 +3309,9 @@ tags:
 | | |
 |---|---|
 | **Vortrag / Video** | [Nietzsche in 60 Minuten](https://www.youtube.com/watch?v=gDERe48hvgs) |
-| **Notiz** | [[Walther Ziegler — Nietzsche in 60 Minuten]] |
-| **Transkript** | `Gedankenwelten/Transkripte/Nietzsche_60min_Transkript.txt` |
+| **Notiz** | [[Walther Ziegler — Nietzsche in 60 Minuten]] · [[DenkerVita/Friedrich Nietzsche|DenkerVita Friedrich Nietzsche]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Nietzsche_60min_whisper.txt` (mlx-whisper, 09.12.2026) · alt: `Gedankenwelten/Transkripte/Nietzsche_60min_Transkript.txt` |
+| **Werktexte** | [Digitale Kritische Gesamtausgabe (eKGWB)](http://www.nietzschesource.org/#eKGWB) |
 
 ---
 

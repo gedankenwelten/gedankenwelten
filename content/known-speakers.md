@@ -1694,3 +1694,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Jens Stappenbeck
 **Status:** ✓ Vollanalyse → [[DenkerVita/Jens Stappenbeck]]
+
+## Friedrich Nietzsche
+**Status:** ✓ Vollanalyse → [[DenkerVita/Friedrich Nietzsche]]

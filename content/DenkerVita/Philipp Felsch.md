@@ -105,6 +105,7 @@ Felsch ist Historiker der Theorie, kein Parteigänger einer ihrer Schulen. Er sc
 - **[[DenkerVita/Hannah Arendt|Hannah Arendt]]** — Im Dresdner Gespräch drängt Felsch auf die Zumutungen: Ist der Wunsch nach Ruhm nicht narzisstisch, ist Arendt nicht eine politische Romantikerin? (→ [[Philipp Felsch und Eva Geulen — Arendt und die Ursprünge totaler Herrschaft]])
 - **[[DenkerVita/Juergen Habermas|Jürgen Habermas]]** — Gegenstand seines jüngsten Buchs *Der Philosoph. Habermas und wir* (2024); Felsch erzählt ihn als Denker der Bundesrepublik, der die Öffentlichkeit zur Wahrheitsinstanz machte.
 - **[[DenkerVita/Martin Heidegger|Martin Heidegger]]** — Im Arendt-Gespräch stellt Felsch Heideggers Hammer gegen Arendts Tisch: Welt vom Einzelnen her oder Welt, die nur gemeinsam entsteht.
+- **[[DenkerVita/Friedrich Nietzsche|Friedrich Nietzsche]]** — Gegenstand von *Wie Nietzsche aus der Kälte kam* (2022): wie Giorgio Colli und Mazzino Montinari Nietzsche aus den Weimarer Handschriften neu herausgaben und ihn so aus der Vereinnahmung durch den Nationalsozialismus lösten.
 
 ---
 

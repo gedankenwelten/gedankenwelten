@@ -5,8 +5,8 @@
  "pfade": [
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
-   "leser": 110,
-   "aufrufe": 122
+   "leser": 111,
+   "aufrufe": 123
   },
   {
    "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -45,8 +45,8 @@
   },
   {
    "pfad": "/DenkerVita/Der-Dara",
-   "leser": 31,
-   "aufrufe": 33
+   "leser": 30,
+   "aufrufe": 32
   },
   {
    "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
@@ -184,14 +184,14 @@
    "aufrufe": 6
   },
   {
-   "pfad": "/DenkerVita/Hannah-Arendt",
+   "pfad": "/Geistesblitz/Daniel-Jung-KI-hilft,-KI-hindert",
    "leser": 5,
    "aufrufe": 7
   },
   {
-   "pfad": "/Geistesblitz/Daniel-Jung-KI-hilft,-KI-hindert",
+   "pfad": "/DenkerVita/Hannah-Arendt",
    "leser": 5,
-   "aufrufe": 7
+   "aufrufe": 6
   },
   {
    "pfad": "/DenkerVita/Lilith-Roska",
@@ -310,13 +310,13 @@
    "pfade": [
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 84,
-     "aufrufe": 100
+     "leser": 83,
+     "aufrufe": 99
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 80,
-     "aufrufe": 89
+     "leser": 79,
+     "aufrufe": 88
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -615,8 +615,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 110,
-     "aufrufe": 122
+     "leser": 111,
+     "aufrufe": 123
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -655,8 +655,8 @@
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
-     "leser": 31,
-     "aufrufe": 33
+     "leser": 30,
+     "aufrufe": 32
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
@@ -794,14 +794,14 @@
      "aufrufe": 6
     },
     {
-     "pfad": "/DenkerVita/Hannah-Arendt",
+     "pfad": "/Geistesblitz/Daniel-Jung-KI-hilft,-KI-hindert",
      "leser": 5,
      "aufrufe": 7
     },
     {
-     "pfad": "/Geistesblitz/Daniel-Jung-KI-hilft,-KI-hindert",
+     "pfad": "/DenkerVita/Hannah-Arendt",
      "leser": 5,
-     "aufrufe": 7
+     "aufrufe": 6
     },
     {
      "pfad": "/DenkerVita/Lilith-Roska",
@@ -950,8 +950,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 110,
-     "aufrufe": 122
+     "leser": 111,
+     "aufrufe": 123
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -1255,8 +1255,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 110,
-     "aufrufe": 122
+     "leser": 111,
+     "aufrufe": 123
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -1530,8 +1530,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 97,
-     "aufrufe": 97
+     "leser": 98,
+     "aufrufe": 98
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -1559,14 +1559,14 @@
      "aufrufe": 35
     },
     {
-     "pfad": "/DenkerVita/Der-Dara",
+     "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
      "leser": 27,
      "aufrufe": 27
     },
     {
-     "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-     "leser": 27,
-     "aufrufe": 27
+     "pfad": "/DenkerVita/Der-Dara",
+     "leser": 26,
+     "aufrufe": 26
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
@@ -1674,11 +1674,6 @@
      "aufrufe": 5
     },
     {
-     "pfad": "/DenkerVita/Hannah-Arendt",
-     "leser": 5,
-     "aufrufe": 5
-    },
-    {
      "pfad": "/DenkerVita/Freddy-Leppin",
      "leser": 4,
      "aufrufe": 4
@@ -1725,6 +1720,11 @@
     },
     {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
+     "leser": 4,
+     "aufrufe": 4
+    },
+    {
+     "pfad": "/DenkerVita/Hannah-Arendt",
      "leser": 4,
      "aufrufe": 4
     },
