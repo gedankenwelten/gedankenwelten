@@ -35,6 +35,7 @@ hochgesetztes `aktualisiert:`.
 
 Am 9. Dezember 1948 nahm die Generalversammlung der Vereinten Nationen in Paris einstimmig die Konvention über die Verhütung und Bestrafung des Völkermordes an, ihren ersten Menschenrechtsvertrag. Das Wort war damals vier Jahre alt: Der polnisch-jüdische Jurist Raphael Lemkin hatte es 1944 geprägt, für die deutschen Verbrechen im besetzten Europa. Der Tag erinnert an die Opfer und an das Wort im Titel, das am schwersten einzulösen ist: verhüten.
 
+- [[Adama Dieng und Jens Stappenbeck — Wie ein Voelkermord verhindert werden kann]] — Völkermord hat einen Vorlauf: ein UN-Sonderberater und ein Friedensforscher 2019 im Bundestag darüber, warum die Welt Warnungen oft hört und trotzdem nicht handelt
 - [[Was kann das Voelkerrecht]] — wann es Völkermord ist, warum die Hürde so hoch liegt und was Lemkin anders wollte als die Konvention
 - [[Wie werden gewoehnliche Menschen zu Taetern]] — wie Nachbarn und Beamte zu Mittätern werden
 - [[Michael Fleming — Was die Alliierten wussten]] — Wissen ohne Antwort: Die Nachrichten kamen an, verhütet haben sie nichts

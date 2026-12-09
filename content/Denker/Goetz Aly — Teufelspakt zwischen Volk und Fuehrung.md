@@ -267,3 +267,6 @@ Alys „Mit Wasser kochen“ ist dort Anker der Frage „Was lehrt Weimar?“, n
 
 Alys „milder“ Antisemitismus aus der Nähe: Eine Parteigenossin der Kampfzeit nennt ihre Familie „keine Antisemiten“ und kann das Isidor-Lied 1997 noch singen.
 
+### → [[Adama Dieng und Jens Stappenbeck — Wie ein Voelkermord verhindert werden kann#Massenverbrechen sind keine Bürgerkriege|Dieng und Stappenbeck — Massenverbrechen sind keine Bürgerkriege]]
+
+Jens Stappenbeck sagt im Bundestag, den Holocaust hätte keine Konfliktprävention verhindert; die Abgeordnete Kathrin Vogler hält dagegen, der Massenmord sei erst mit dem Krieg gekommen. Alys These vom Krieg als Voraussetzung steht auf ihrer Seite, so unsere Einordnung.

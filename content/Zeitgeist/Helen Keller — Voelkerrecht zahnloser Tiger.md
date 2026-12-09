@@ -273,3 +273,7 @@ Ein Prüffall für Kellers Zuversicht: Sudans Armee baute 2024 Chlorbomben und p
 ### → [[Christoph Safferling — Nuernberg und die Ohnmacht des Voelkerrechts]]
 
 Auch Safferling hält die Norm für klar und nur die Durchsetzung für schwach; er gibt dem mit Nürnberg die historische Tiefe und mit EU-Sitz und ausgeweitetem „Uniting for Peace“ zwei Reformhebel.
+
+### → [[Adama Dieng und Jens Stappenbeck — Wie ein Voelkermord verhindert werden kann#Wenn der Staat selbst Täter ist die Schutzverantwortung nach Libyen|Dieng und Stappenbeck — Die Schutzverantwortung nach Libyen]]
+
+Gegen Kellers Urteil, die Schutzverantwortung habe sich nie etabliert, verteidigt der frühere UN-Sonderberater Adama Dieng sie nach Libyen: „Denn bei der Schutzverantwortung geht es nicht um Intervention, sondern um Prävention“ (laut Verdolmetschung).

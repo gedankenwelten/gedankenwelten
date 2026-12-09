@@ -22,6 +22,30 @@ Die Gedankenwelten (luc)
 
 *Alles fließt — auch eine Gedankenwelt. Hier sammelt sich, was zuletzt entstanden ist.*
 
+### Zeitgeist
+
+> **09.12.** — [[Zeitgeist/Adama Dieng und Jens Stappenbeck — Wie ein Voelkermord verhindert werden kann|Adama Dieng und Jens Stappenbeck — Wie ein Völkermord verhindert werden kann]]
+>
+> Völkermord braucht Vorbereitung, und wer vorbereitet, hinterlässt Spuren. Ein Fachgespräch im Bundestag 2019 darüber, warum die Welt Warnungen oft hört und trotzdem nicht handelt.
+
+> **08.12.** — [[Zeitgeist/Sternstunde Philosophie — Der Iran-Krieg und die Geopolitik der Gegenwart|Sternstunde Philosophie — Der Iran-Krieg und die Geopolitik der Gegenwart]]
+>
+> Ein grausames Regime und ein Angriff, der das Völkerrecht bricht: Für Cyrus Schayegh und Kamran Safiarian ist beides wahr. Offen bleibt, ob man mit diesem Regime noch reden darf.
+
+> **06.12.** — [[Zeitgeist/Claudia Kemfert — Ist die Abhängigkeit vom Öl unser Untergang? (Der Standard)|Claudia Kemfert — Ist die Abhängigkeit vom Öl unser Untergang? (Der Standard)]]
+>
+> Für Claudia Kemfert ist fossile Energie eine Droge, und wer den Sprit verbilligt, hält die Sucht am Laufen. Mitten im Ölschock des Iran-Kriegs rät sie zum Entzug statt zum Tankrabatt.
+
+> **04.12.** — [[Zeitgeist/NDR — Gemeinsam fuer unser Dorf|NDR — Gemeinsam für unser Dorf]]
+>
+> Vier Dörfer in Niedersachsen retten ihr Hallenbad, ihre Kneipe, ihren Laden und ein leeres Haus selbst. Eine Reportage über das Ehrenamt, wenn es trägt, und über den Moment, in dem die Begeisterung nicht mehr reicht.
+
+> **03.12.** — [[Zeitgeist/hr — Wir wollen mehr, Arbeit ohne Barrieren|hr — Wir wollen mehr. Arbeit ohne Barrieren]]
+>
+> Rund 310.000 Menschen arbeiten in Deutschland in Werkstätten für Menschen mit Behinderung, für im Schnitt 224 Euro im Monat. Eine Doku fragt, wer hier eigentlich vor wem geschützt wird.
+
+> → *14 weitere in* [[Zeitgeist]]
+
 ### Denker
 
 > **09.12.** — [[Denker/Walther Ziegler — Kant in 60 Minuten|Walther Ziegler — Kant in 60 Minuten]]
@@ -46,31 +70,11 @@ Die Gedankenwelten (luc)
 
 > → *3 weitere in* [[Denker]]
 
-### Zeitgeist
-
-> **08.12.** — [[Zeitgeist/Sternstunde Philosophie — Der Iran-Krieg und die Geopolitik der Gegenwart|Sternstunde Philosophie — Der Iran-Krieg und die Geopolitik der Gegenwart]]
->
-> Ein grausames Regime und ein Angriff, der das Völkerrecht bricht: Für Cyrus Schayegh und Kamran Safiarian ist beides wahr. Offen bleibt, ob man mit diesem Regime noch reden darf.
-
-> **06.12.** — [[Zeitgeist/Claudia Kemfert — Ist die Abhängigkeit vom Öl unser Untergang? (Der Standard)|Claudia Kemfert — Ist die Abhängigkeit vom Öl unser Untergang? (Der Standard)]]
->
-> Für Claudia Kemfert ist fossile Energie eine Droge, und wer den Sprit verbilligt, hält die Sucht am Laufen. Mitten im Ölschock des Iran-Kriegs rät sie zum Entzug statt zum Tankrabatt.
-
-> **04.12.** — [[Zeitgeist/NDR — Gemeinsam fuer unser Dorf|NDR — Gemeinsam für unser Dorf]]
->
-> Vier Dörfer in Niedersachsen retten ihr Hallenbad, ihre Kneipe, ihren Laden und ein leeres Haus selbst. Eine Reportage über das Ehrenamt, wenn es trägt, und über den Moment, in dem die Begeisterung nicht mehr reicht.
-
-> **03.12.** — [[Zeitgeist/hr — Wir wollen mehr, Arbeit ohne Barrieren|hr — Wir wollen mehr. Arbeit ohne Barrieren]]
->
-> Rund 310.000 Menschen arbeiten in Deutschland in Werkstätten für Menschen mit Behinderung, für im Schnitt 224 Euro im Monat. Eine Doku fragt, wer hier eigentlich vor wem geschützt wird.
-
-> **03.12.** — [[Zeitgeist/Weltspiegel — Wahl in Spanien|Weltspiegel — Wahl in Spanien: Wachstum ohne Wohnung]]
->
-> Spanien wuchs, die Mieten wuchsen schneller. Ein Film vor der Wahl über Raketen, Wohnwagen und eine geräumte Rentnerin, und die Frage, ob man eine Bilanz wählt oder ein Lager.
-
-> → *13 weitere in* [[Zeitgeist]]
-
 ### Panorama
+
+> **09.12.** — [[Panorama/Was kann das Voelkerrecht|Was kann das Völkerrecht?]]
+>
+> Klare Normen, kaum Vollstreckung, ein Gericht, das seine eigenen Richter nicht schützen kann. Fünf offene Fragen: Schreckt das Völkerrecht ab, ist es Siegerjustiz, wer setzt es durch, wann ist es Völkermord, und lässt er sich verhüten?
 
 > **08.12.** — [[Panorama/Wie werden gewoehnliche Menschen zu Taetern|Wie werden gewöhnliche Menschen zu Tätern?]]
 >
@@ -87,10 +91,6 @@ Die Gedankenwelten (luc)
 > **07.12.** — [[Panorama/Was macht Schule mit uns|Was macht Schule mit uns?]]
 >
 > Ein Schemel in der Ecke, eine Empfehlung nach der vierten Klasse, eine Ziffer unter der Klassenarbeit, ein Handy in der Tasche: Fünf offene Fragen dazu, was Schule aus Kindern macht, und die Stimmen, die sich an ihnen reiben.
-
-> **05.12.** — [[Panorama/Wie teilt man eine endliche Welt|Wie teilt man eine endliche Welt?]]
->
-> Wer glaubt, es reiche nicht für alle, greift zu. Am Bodensee einigten sich Fischer jedes Jahr neu, beim Ozon die ganze Welt. Offene Fragen dazu, wie man teilt, was nicht mehr wächst.
 
 > → *12 weitere in* [[Panorama]]
 

@@ -242,6 +242,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Riwan Driouich|Riwan Driouich]]** — Politische Ökonomie / Postwachstum, erklärt den Aufstieg der extremen Rechten aus der Wachstumsabhängigkeit eines stagnierenden Kapitalismus
 
+**[[DenkerVita/Adama Dieng|Adama Dieng]]** — Jurist aus Senegal, UN-Sonderberater für die Verhütung von Völkermord 2012–2020, zuvor Kanzler des Ruanda-Tribunals, seit 2024 Sondergesandter der Afrikanischen Union; Völkermord hat einen Vorlauf, Souveränität bedeutet Schutzverantwortung, aus „early warning“ muss „early action“ werden
+
 ## E
 
 **[[DenkerVita/Elon Musk|Elon Musk]]** — Unternehmer (SpaceX, Tesla, X, xAI), DOGE 2025; verändert oder enthüllt? Die Härte ist seit den Neunzigern belegt, neu sind Richtung, Bühne und Reichweite
@@ -886,6 +888,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Wolodymyr Selenskyj|Wolodymyr Selenskyj]]** — Präsident der Ukraine seit 2019, vorher Komiker und Produzent bei Kwartal 95; führt das Land seit dem russischen Großangriff 2022 und sagt, ein Waffenstillstand an der jetzigen Linie sei schon der große Kompromiss
 
 **[[DenkerVita/Tankred Stoebe|Tankred Stöbe]]** — Notfallmedizin und humanitäre Hilfe, früherer Präsident von Ärzte ohne Grenzen Deutschland, der den Schutz von Krankenhäusern in jedem Krieg einfordert.
+
+**[[DenkerVita/Jens Stappenbeck|Jens Stappenbeck]]** — Politikwissenschaftler und Friedensforscher, 2018–2022 Geschäftsführer von Genocide Alert; Frühwarnung vor Massenverbrechen, Völkermord als eigener Typ politischer Gewalt (kein Bürgerkrieg), fordert eine Strategie der Bundesregierung und prüft auch die Treffsicherheit der Warner
 
 ## T
 

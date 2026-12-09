@@ -6628,3 +6628,12 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Zu Hellmut Becker** | [Singer & Frevert 2014](https://www.mpib-berlin.mpg.de/611610/100jahre-hellmut-becker.pdf) · [Behm 2023](https://doi.org/10.17617/2.3495748) |
 | **Notiz** | [[Denker/Adorno und Becker — Erziehung zur Muendigkeit]] · Vita [[DenkerVita/Hellmut Becker]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Adorno_Becker_Erziehung_zur_Muendigkeit_Transkript.txt` (Whisper, Sprecher per Stimmabdruck in `…_Sprecher.txt`) · `Gedankenwelten/Transkripte/Neiman_Erwachsen_werden_Symposion_2014_Transkript.txt` |
+
+## Dieng und Stappenbeck — Wie ein Völkermord verhindert werden kann (09.12.2026)
+
+| | |
+|---|---|
+| **Video** | [Wie ein Völkermord wirksam verhindert werden kann](https://www.youtube.com/watch?v=gXyCryC7VSI) — Deutscher Bundestag, öffentliches Fachgespräch des Unterausschusses „Zivile Krisenprävention, Konfliktbearbeitung und vernetztes Handeln“, 14.01.2019, 86 Min.; Dieng englisch, im Video deutsch verdolmetscht |
+| **Bericht** | [Bundestag, Textarchiv 2019, kw03](https://www.bundestag.de/dokumente/textarchiv/2019/kw03-pa-zivile-krisenpraevention/585776) |
+| **Notiz** | [[Zeitgeist/Adama Dieng und Jens Stappenbeck — Wie ein Voelkermord verhindert werden kann]] · Viten [[DenkerVita/Adama Dieng]], [[DenkerVita/Jens Stappenbeck]] · Kairos 09.12. (Gedenktag für die Opfer von Völkermord) |
+| **Transkript** | `Gedankenwelten/Transkripte/Voelkermord_Praevention_Transkript.txt` (Whisper, vier Teile, Abdeckung bis zum Ende) |

@@ -364,6 +364,9 @@ Eine Antwort aus der Praxis auf die letzte Frage dieser Note, ob Weils Versteine
 
 Pfeifers Antwort auf Weils Gnade ist die harte Arbeit des Friedensschließens; der Historiker Jörn Leonhard zeigt an zwei Jahrhunderten, dass Frieden ein Prozess ist und kein Datum, und dass Kriege enden, ohne dass jemand gewinnt. Für die Frage, wann Weils seltene Momente der Gnade zu einer Ordnung werden, ist er der Gewährsmann.
 
+### → [[Adama Dieng und Jens Stappenbeck — Wie ein Voelkermord verhindert werden kann#Massenverbrechen sind keine Bürgerkriege|Dieng und Stappenbeck — Massenverbrechen sind keine Bürgerkriege]]
+
+Jens Stappenbeck zieht aus derselben Unterscheidung, die Pfeifer hier trifft (einseitige gegen beidseitige Gewalt), eine Kritik an der Frühwarnung: Wer nur nach Bürgerkriegen sucht, übersieht Massenverbrechen ohne Konfliktparteien.
 
 ---
 
