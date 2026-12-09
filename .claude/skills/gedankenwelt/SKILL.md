@@ -458,6 +458,7 @@ Sherlock nach dem Entwurf, Montaigne gegen die fertige Note.
 | **Sherlock** | Schritt 5b, am Transkript und am Notenentwurf | Opus | `## Faktencheck`-Block + „Still korrigieren“-Liste |
 | **Nachbesprechungs-Recherche** | Schritt 5d.2 — einer für alle gewählten Themen oder je Thema einer | Opus | je Thema Forschung (DOI), Fälle, Stimmen mit Abschnitt-Anker |
 | **Montaigne** | Schritt 6, gegen die fertige Note | Opus | Verbindungs-Kandidaten mit Begründung |
+| **Zweite Kontrolle** | Schritt 6a, gegen die fertige Note samt neuer Vita | **Fable** (Andreas, 09.12.2026) | Befundliste, ändert nichts |
 
 **Das Banner (Schritt 10c) macht die Hauptinstanz selbst** — es ist im Kern ein Skript-Aufruf
 (`gen_banner.py`); ein eigener Agent kostete dafür jedes Mal den ganzen Cortex-Kontext.
@@ -951,7 +952,9 @@ python3 .claude/scripts/fremdblick.py --note "Gedankenwelten/<Rubrik>/<Note>.md"
   --quelle "content/Transkripte/<…>_Transkript.txt"
 ```
 
-- **Wann:** wenn der Text steht (nach Sherlock und Stimme, vor Montaigne), bei jeder Note mit Quelle.
+- **Wann:** wenn der Text steht (nach Sherlock und Stimme, vor Montaigne), **Pflicht bei jeder neuen Note mit Quelle**
+  (Andreas, 09.12.2026: „fremdblick immer bei der ersten erstellung mit den fremden modellen“). Danach folgt die zweite
+  Kontrolle mit Fable (Schritt 6a).
   Ohne Transkript (Artikel) die Quelle als Text übergeben. Gedanken ohne Quelle entfallen.
 - **Fragen:** Wo wertet oder gewichtet die Note anders, als die Quelle trägt? Wo fehlt eine Einschränkung?
   Bei Tag `ki` zusätzlich: Wird die KI günstiger dargestellt als die Menschen?
@@ -966,7 +969,7 @@ python3 .claude/scripts/fremdblick.py --note "Gedankenwelten/<Rubrik>/<Note>.md"
 
 ## Schritt 6 — Montaigne: Cross-Linking (RAG-gestützt)
 
-Montaigne nutzt jetzt RAG direkt — der separate Step 6a entfällt. Montaigne hat einen eingebauten RAG-Query als ersten Schritt und findet relevante Notes semantisch statt über Glob.
+Montaigne nutzt jetzt RAG direkt — der frühere Schritt 6a (eigene RAG-Abfrage) entfällt; 6a ist seit 09.12.2026 die zweite Kontrolle. Montaigne hat einen eingebauten RAG-Query als ersten Schritt und findet relevante Notes semantisch statt über Glob.
 
 **Montaigne aufrufen:**
 ```
@@ -989,6 +992,49 @@ Montaigne wird selbstständig:
    - Für jeden Link: bestehende Note mit Edit öffnen, `[[neue Note]]` im Verbindungs-Abschnitt ergänzen
    - Wenn kein Verbindungs-Abschnitt vorhanden: am Ende der Note anlegen
    - Nicht existierende Dateinamen aus Montaignes Liste stillschweigend ignorieren
+
+## Schritt 6a — Zweite Kontrolle mit Fable (Pflicht bei neuen Notes, seit 09.12.2026)
+
+Doppelt hält besser. Die schreibende Session prüft ihre eigene Note mit denselben Gewohnheiten, mit denen sie sie
+geschrieben hat; ein Zitat, das vor der Wendung aufhört, oder ein Satz, der sicherer klingt als die Quelle, fällt ihr
+darum am schwersten auf. Andreas, 09.12.2026: Die Token, die wir haben, lieber „in direkte reviews stecken, wenn wir
+eine note neu erstellen“, und zwar mit einem anderen, stärkeren Modell: „review dann mit fable“. Anlass waren die
+Ziegler-Modernisierungen vom 08./09.12.: In der alten Nietzsche-Note wichen 11 von 16 Zitaten vom Werk ab, drei Sätze
+waren erfunden; bei Kant stand ein erfundenes Nietzsche-Zitat in den Verbindungen. Keiner dieser Fehler war beim
+Schreiben aufgefallen.
+
+**Wann:** wenn die Note inhaltlich fertig ist, nach Fremdblick (5f) und Montaigne (6), vor dem Ingest und vor dem
+Deploy. Bei jeder neuen Note, auch Gedanken und Panoramen, sobald Zitate, Namen, Zahlen oder Verbindungen darin
+stehen. Eine im selben Lauf neu angelegte Vita prüft derselbe Agent mit. Gilt nicht für Modernisierungen (dort gibt es
+Fremden-Test und Fremdblick) und nicht für reine Korrekturen.
+
+**Wie:** ein frischer Agent mit `model: "fable"` (Agent-Tool, `subagent_type: general-purpose`), kein Fork. Er bekommt
+nur, was ein Fremder bekäme: die fertige Note, das Transkript (VTT und TXT, bei Namen die VTT), die Sprecher-Datei,
+falls es eine gibt, und eine neue Vita. **Keine Absicht, keine Arbeitsnotizen, keine Befunde aus Sherlock oder Fremdblick
+über das hinaus, was in der Note steht.** Sonst übernimmt er die Sicht der Schreibenden. Auftrag, sinngemäß:
+
+> Prüfe diese Gedankenwelten-Note auf Fehler, nach `.claude/skills/aristarch/SKILL.md` (Schritte 2 und 3), sonst nichts:
+> jedes Zitat am Transkript, mit Zeitmarke, und ob es vor einer Wendung aufhört; wer spricht (Sprecher oder
+> Interviewer); Namen, Rollen, Ämter, Werktitel, Jahreszahlen an einer Quelle, nicht aus dem Gedächtnis; Zahlen und
+> Studien (DOI, Autoren); unsere eigenen Sätze: Klingt einer sicherer als die Quelle, wandert eine Zuschreibung, fehlt
+> eine Einschränkung aus dem Faktencheck? Jede Verbindung gegen die verlinkte Note oder Vita lesen: Steht der Begriff,
+> die Position dort wirklich? Aussagen über lebende Personen besonders genau. Web-Recherche nach
+> `.claude/rules/web-recherche.md` (Suchzusammenfassung ist kein Beleg, Jina starten statt ausweichen). Ändere keine
+> Datei. Liefere eine Befundliste: Stelle (Abschnitt und Satz), was dort steht, was die Quelle sagt (Zeitmarke oder
+> URL), Gewicht (Fehler / Einschränkung fehlt / Stil). Keine Funde ist ein zulässiges Ergebnis.
+
+**Danach:** Jeden Fund selbst am Transkript oder an der Quelle nachprüfen, wie beim Fremdblick. Was trägt, wird
+korrigiert; was nicht trägt, verworfen. Beides kommt in die Abschluss-Summary, getragene Funde ins Fehler-Register
+(`--was "[review: Fable] …"`). Neue eigene Einschätzungen, die dabei entstehen, sind keine Korrekturen und gehen wie
+stille Verschiebungen an Andreas.
+
+**Versuch bis 18.12.2026:** Was ein Fable-Lauf vom Kontingent nimmt, wissen wir noch nicht. Darum je Lauf
+`bash .claude/scripts/kontingent.sh` vorher und nachher, Dauer und Zahl der getragenen Funde in den Cortex-Log-Eintrag
+der Note (eine Zeile: „Zweite Kontrolle (Fable): n Funde, davon m getragen, Woche x→y %“). Ausgewertet wird mit dem
+Todo-Posten „Verbrauch mit mehreren Workern beobachten“. Ist Fable nicht verfügbar, prüft ein frisches Opus nach
+demselben Auftrag; das im Log vermerken.
+
+---
 
 ## Schritt 6b — Neue Note sofort in RAG ingestieren (Pflicht)
 
