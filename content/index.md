@@ -44,7 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Spanien wuchs, die Mieten wuchsen schneller. Ein Film vor der Wahl über Raketen, Wohnwagen und eine geräumte Rentnerin, und die Frage, ob man eine Bilanz wählt oder ein Lager.
 
-> → *17 weitere in* [[Zeitgeist]]
+> → *13 weitere in* [[Zeitgeist]]
 
 ### Denker
 
@@ -68,7 +68,7 @@ Die Gedankenwelten (luc)
 >
 > Am Anfang steht Liebe, nicht Schuld, sagt der Zen-Lehrer Henry Shukman. Vier Herbergen führen auf den Weg, und die letzte war die ganze Zeit schon da.
 
-> → *3 weitere in* [[Denker]]
+> → *2 weitere in* [[Denker]]
 
 ### Panorama
 
@@ -92,7 +92,7 @@ Die Gedankenwelten (luc)
 >
 > Wer glaubt, es reiche nicht für alle, greift zu. Am Bodensee einigten sich Fischer jedes Jahr neu, beim Ozon die ganze Welt. Offene Fragen dazu, wie man teilt, was nicht mehr wächst.
 
-> → *14 weitere in* [[Panorama]]
+> → *12 weitere in* [[Panorama]]
 
 ### Spuren
 
@@ -116,7 +116,7 @@ Die Gedankenwelten (luc)
 >
 > Ein Kind als Köder an der Haustür, ein Mann im Käfig, Menschen in Länder geflogen, die nicht ihre sind. Wer Menschen zum Mittel macht, erntet, was er sät, und nennt es dann Beweis.
 
-> → *16 weitere in* [[Spuren]]
+> → *13 weitere in* [[Spuren]]
 
 ### Geistesblitz
 

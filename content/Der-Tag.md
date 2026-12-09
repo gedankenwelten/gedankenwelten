@@ -31,6 +31,14 @@ Drei, vier Sätze: was, woher, wozu.
 Die erste Note ist die große. Die Bestands-Notes werden über die Karte nach vorn geholt, nicht über ein
 hochgesetztes `aktualisiert:`.
 
+## 2026-12-09 · Gedenktag für die Opfer von Völkermord
+
+Am 9. Dezember 1948 nahm die Generalversammlung der Vereinten Nationen in Paris einstimmig die Konvention über die Verhütung und Bestrafung des Völkermordes an, ihren ersten Menschenrechtsvertrag. Das Wort war damals vier Jahre alt: Der polnisch-jüdische Jurist Raphael Lemkin hatte es 1944 geprägt, für die deutschen Verbrechen im besetzten Europa. Der Tag erinnert an die Opfer und an das Wort im Titel, das am schwersten einzulösen ist: verhüten.
+
+- [[Was kann das Voelkerrecht]] — wann es Völkermord ist, warum die Hürde so hoch liegt und was Lemkin anders wollte als die Konvention
+- [[Wie werden gewoehnliche Menschen zu Taetern]] — wie Nachbarn und Beamte zu Mittätern werden
+- [[Michael Fleming — Was die Alliierten wussten]] — Wissen ohne Antwort: Die Nachrichten kamen an, verhütet haben sie nichts
+
 ## 2026-12-08 · Bodhi-Tag
 
 Heute gedenken das japanische Zen und viele Zen-Gruppen im Westen der Nacht, in der Siddhartha Gautama unter einer Pappelfeige erwachte; in China, Korea und Vietnam fällt der Tag auf den achten Tag des zwölften Mondmonats. Er hatte Jahre harter Askese hinter sich gelassen und sich vorgenommen, sitzen zu bleiben, bis er die Wurzel des Leidens gefunden hätte. Im japanischen Zen heißt der Tag Rōhatsu, „achter Tag des zwölften Monats“: Mönche, Nonnen und Laien sitzen die Nacht davor in Meditation, und seit der Meiji-Zeit liegt er auf dem 8. Dezember. Andere Traditionen, auch die, aus der unsere Vipassana-Notes kommen, gedenken des Erwachens an Vesakh im Frühjahr. Ein Zen-Lehrer erzählt, warum das, was unter dem Baum gefunden wurde, vorher schon da war; die anderen Notes, was in jener Nacht gesehen worden sein soll und wie man es heute übt.
