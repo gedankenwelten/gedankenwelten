@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*411 Notes — automatisch generiert · nach Thema sortiert*
+*412 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -328,6 +328,7 @@ Jede Note folgt einer eigenen Struktur:
 
 ### Geopolitik & Krieg
 
+- [[Zeitgeist/Adama Dieng und Jens Stappenbeck — Wie ein Voelkermord verhindert werden kann|Adama Dieng und Jens Stappenbeck — Wie ein Völkermord verhindert werden kann]] — Völkermord braucht Vorbereitung, und wer vorbereitet, hinterlässt Spuren. Ein Fachgespräch im Bundestag 2019 darüber, warum die Welt Warnungen oft hört und trotzdem nicht handelt.
 - [[Zeitgeist/Bojan Pancevski — Die wahre Geschichte der Nord-Stream-Sprengung|Bojan Pancevski — Die wahre Geschichte der Nord-Stream-Sprengung]] — Eine Segeljacht, vier Taucher, 250.000 Dollar: Bojan Pancevski erzählt, wie ukrainische Offiziere Nord Stream sprengten und ein Blitzerfoto auf Rügen half, sie zu finden. Offen bleibt, wem die Tat diente.
 - [[Zeitgeist/Jung und Naiv — Bombardierte Krankenhaeuser in Gaza|Bombardierte Krankenhäuser: Gaza, die Diplomatie und die Frage nach der Mitschuld]] — Zwei Ärzte, die in Gaza operiert haben, und eine Diplomatin, die offen sagt, dass Außenpolitik Interessen folgt. Ein Abend in Oxford über Krankenhäuser, die beweisen sollen, dass sie keine Waffe sind.
 - [[Zeitgeist/Die Neuen Zwanziger — Salon Lektueren Januar 2026|Die Neuen Zwanziger — Salon Lektüren Januar 2026]] — Für Patrick Kaczmarczyk zerfällt die Weltordnung an der Ignoranz des Westens gegenüber dem globalen Süden. Der Salon vom Januar 2026 liest dazu Dagmar Herzog über den Körper des neuen Faschismus.

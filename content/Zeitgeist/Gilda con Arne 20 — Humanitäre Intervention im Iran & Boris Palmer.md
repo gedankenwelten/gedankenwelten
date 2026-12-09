@@ -221,6 +221,10 @@ Iran-Forscherin mit historischer Tiefe: Revolutionsgeschichte, Revolutionsgarden
 ### → [[Christof Johnen — Sudan Humanitaere Lage und DRK-Einsatz]]
 Johnen bewegt sich auf der Grenze, die diese Folge für den Iran diskutiert: politischen Druck fordern, aber keine militärische Intervention. Sudan als Parallele — humanitäre Hilfe ohne Interventionsanspruch, und trotzdem kein Frieden in Sicht.
 
+### → [[Adama Dieng und Jens Stappenbeck — Wie ein Voelkermord verhindert werden kann#Wenn der Staat selbst Täter ist die Schutzverantwortung nach Libyen|Dieng und Stappenbeck — Die Schutzverantwortung nach Libyen]]
+
+Adama Dieng sagt, in Libyen sei für die Zeit nach dem Militärschlag nichts vorgesehen gewesen, und Jens Stappenbeck fragt, wer überwacht, wie ein Mandat ausgeführt wird: der Fall, an dem Ambos' Bedingung einer Strategie für danach zerbrach, so unsere Einordnung.
+
 ---
 
 ## Weiterdenken

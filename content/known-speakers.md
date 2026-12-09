@@ -1688,3 +1688,9 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Shida Bazyar
 **Status:** ✓ Vollanalyse → [[DenkerVita/Shida Bazyar]]
+
+## Adama Dieng
+**Status:** ✓ Vollanalyse → [[DenkerVita/Adama Dieng]]
+
+## Jens Stappenbeck
+**Status:** ✓ Vollanalyse → [[DenkerVita/Jens Stappenbeck]]

@@ -169,3 +169,7 @@ Johnen zeigt die humanitäre Gegenseite zu Flemigs Ursachenanalyse: Was DRK und 
 ### → [[Konstantin Flemig — Sudan Chlorbomben im vergessenen Krieg]]
 
 Die Fortsetzung von der anderen Seite der Front: Während die RSF in El Fashir mordete, baute die Armee, die gegen sie kämpft, 2024 Chlorbomben. Wer im Sudan eine Seite zur guten erklären will, findet in diesen beiden Notes keinen Halt.
+
+### → [[Adama Dieng und Jens Stappenbeck — Wie ein Voelkermord verhindert werden kann#Ein Samstag, eine E-Mail wie Sprache schwach wird|Dieng und Stappenbeck — Ein Samstag, eine E-Mail]]
+
+Adama Dieng erzählt, wie eine Erklärung des Sicherheitsrats zum Jemen weich blieb, auch weil „man Verträge hat für Waffenlieferungen“; eine Bremse, wie sie Flemig bei den Emiraten und El Fashir beschreibt.

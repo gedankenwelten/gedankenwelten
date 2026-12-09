@@ -5,8 +5,8 @@
  "pfade": [
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
-   "leser": 109,
-   "aufrufe": 121
+   "leser": 110,
+   "aufrufe": 122
   },
   {
    "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -315,8 +315,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 79,
-     "aufrufe": 88
+     "leser": 80,
+     "aufrufe": 89
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -439,11 +439,6 @@
      "aufrufe": 3
     },
     {
-     "pfad": "/DenkerVita/Martin-Sorg",
-     "leser": 3,
-     "aufrufe": 3
-    },
-    {
      "pfad": "/DenkerVita/Torsten-Heinrich",
      "leser": 3,
      "aufrufe": 3
@@ -500,6 +495,11 @@
     },
     {
      "pfad": "/DenkerVita/Marcant",
+     "leser": 2,
+     "aufrufe": 2
+    },
+    {
+     "pfad": "/DenkerVita/Martin-Sorg",
      "leser": 2,
      "aufrufe": 2
     },
@@ -615,8 +615,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 109,
-     "aufrufe": 121
+     "leser": 110,
+     "aufrufe": 122
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -950,8 +950,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 109,
-     "aufrufe": 121
+     "leser": 110,
+     "aufrufe": 122
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -1255,8 +1255,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 109,
-     "aufrufe": 121
+     "leser": 110,
+     "aufrufe": 122
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -1530,8 +1530,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 96,
-     "aufrufe": 96
+     "leser": 97,
+     "aufrufe": 97
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
