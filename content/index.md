@@ -22,6 +22,30 @@ Die Gedankenwelten (luc)
 
 *Alles fließt — auch eine Gedankenwelt. Hier sammelt sich, was zuletzt entstanden ist.*
 
+### Denker
+
+> **09.12.** — [[Denker/Walther Ziegler — Kant in 60 Minuten|Walther Ziegler — Kant in 60 Minuten]]
+>
+> Wir sehen die Welt nur durch Raum, Zeit und zwölf Kategorien, nie das Ding an sich. Walther Ziegler erklärt Kant – vom Denkapparat bis zum kategorischen Imperativ, der die Bequemlichkeit stört.
+
+> **08.12.** — [[Denker/Shida Bazyar — Die Luecken|Shida Bazyar — Die Lücken]]
+>
+> Ein Parkplatz, der zu groß ist für das Dorf, und niemand fragt, warum. Shida Bazyar erzählt, wer in einem Ort fehlt und wie das Schweigen auch die erreicht, die später kommen.
+
+> **08.12.** — [[Denker/Walther Ziegler — Adorno in 60 Minuten|Walther Ziegler — Adorno in 60 Minuten]]
+>
+> Es gibt kein richtiges Leben im falschen – und doch steckt die Utopie in der Kritik. Walther Ziegler erklärt Adorno: wie Aufklärung in Herrschaft umschlägt und Kulturindustrie das Glück betrügt.
+
+> **08.12.** — [[Denker/Shi Heng Yi — Aufloesung der Identitaet|Shi Heng Yi — Die Auflösung der Identität]]
+>
+> Ein Shaolin-Meister legt die eigene Identität ab, Rolle um Rolle, bis zu dem Lehrer, den er Vater nannte und gegen den heute wegen Missbrauchs ermittelt wird.
+
+> **07.12.** — [[Denker/Adorno und Becker — Erziehung zur Muendigkeit|Adorno und Becker — Erziehung zur Mündigkeit]]
+>
+> Ungezählte Erwachsene spielen nur den Erwachsenen, der sie nie ganz geworden sind. Adornos letztes Rundfunkgespräch fragt, wie einer mündig wird in einer Welt, die es nicht ist.
+
+> → *3 weitere in* [[Denker]]
+
 ### Zeitgeist
 
 > **08.12.** — [[Zeitgeist/Sternstunde Philosophie — Der Iran-Krieg und die Geopolitik der Gegenwart|Sternstunde Philosophie — Der Iran-Krieg und die Geopolitik der Gegenwart]]
@@ -45,30 +69,6 @@ Die Gedankenwelten (luc)
 > Spanien wuchs, die Mieten wuchsen schneller. Ein Film vor der Wahl über Raketen, Wohnwagen und eine geräumte Rentnerin, und die Frage, ob man eine Bilanz wählt oder ein Lager.
 
 > → *13 weitere in* [[Zeitgeist]]
-
-### Denker
-
-> **08.12.** — [[Denker/Shida Bazyar — Die Luecken|Shida Bazyar — Die Lücken]]
->
-> Ein Parkplatz, der zu groß ist für das Dorf, und niemand fragt, warum. Shida Bazyar erzählt, wer in einem Ort fehlt und wie das Schweigen auch die erreicht, die später kommen.
-
-> **08.12.** — [[Denker/Walther Ziegler — Adorno in 60 Minuten|Walther Ziegler — Adorno in 60 Minuten]]
->
-> Es gibt kein richtiges Leben im falschen – und doch steckt die Utopie in der Kritik. Walther Ziegler erklärt Adorno: wie Aufklärung in Herrschaft umschlägt und Kulturindustrie das Glück betrügt.
-
-> **08.12.** — [[Denker/Shi Heng Yi — Aufloesung der Identitaet|Shi Heng Yi — Die Auflösung der Identität]]
->
-> Ein Shaolin-Meister legt die eigene Identität ab, Rolle um Rolle, bis zu dem Lehrer, den er Vater nannte und gegen den heute wegen Missbrauchs ermittelt wird.
-
-> **07.12.** — [[Denker/Adorno und Becker — Erziehung zur Muendigkeit|Adorno und Becker — Erziehung zur Mündigkeit]]
->
-> Ungezählte Erwachsene spielen nur den Erwachsenen, der sie nie ganz geworden sind. Adornos letztes Rundfunkgespräch fragt, wie einer mündig wird in einer Welt, die es nicht ist.
-
-> **07.12.** — [[Denker/Henry Shukman — Urspruengliche Liebe|Henry Shukman — Ursprüngliche Liebe]]
->
-> Am Anfang steht Liebe, nicht Schuld, sagt der Zen-Lehrer Henry Shukman. Vier Herbergen führen auf den Weg, und die letzte war die ganze Zeit schon da.
-
-> → *2 weitere in* [[Denker]]
 
 ### Panorama
 

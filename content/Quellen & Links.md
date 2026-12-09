@@ -4729,6 +4729,8 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Vortrag / Video** | [Kant in 60 Minuten](https://www.youtube.com/watch?v=q2Wky9MKw50) |
 | **Notiz** | [[Walther Ziegler — Kant in 60 Minuten]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Kant_60_Minuten_Transkript.txt` |
+| **Abschrift (Whisper)** | `Gedankenwelten/Transkripte/Kant_60_Minuten_whisper.txt` (09.12.2026, maßgeblich für Zitate) |
+| **Primärtexte** | [Kant, Akademie-Ausgabe (korpora.org)](https://korpora.org/kant/) · [KrV 1781, Faksimile (Wikisource)](https://de.wikisource.org/wiki/Critik_der_reinen_Vernunft_(1781)) |
 
 ---
 
