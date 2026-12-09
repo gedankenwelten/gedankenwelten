@@ -806,6 +806,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Catherine Royle|Catherine Royle]]** — Diplomatie und Sicherheitspolitik, frühere britische Diplomatin und NATO-Beraterin, heute Principal des Somerville College in Oxford, die Außenpolitik als Abwägen von Interessen beschreibt.
 
+**[[DenkerVita/Peter Rösch|Peter Rösch]]** — Feinmechaniker aus Jena, Junge Gemeinde und Offene Arbeit (1953–2017); 1981 mit Matthias Domaschk festgenommen und Zeuge der Nacht in Gera, 1982 nach West-Berlin, Restaurator im Technikmuseum, Horch und Guck, Arbeitsgruppe zum Tod Domaschks
+
 ## S
 
 **[[DenkerVita/Kamran Safiarian|Kamran Safiarian]]** — Journalist und Politikwissenschaftler (*1969), deutsch-iranischer Reporter im ZDF-*heute journal*, Autor von *Pulverfass Iran* (2011); trennt das Regime von den Menschen und hält eine herbeigebombte Demokratie für unmöglich

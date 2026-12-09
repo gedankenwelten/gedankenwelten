@@ -1706,3 +1706,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Roland Jahn
 **Status:** ✓ Vollanalyse → [[DenkerVita/Roland Jahn]]
+
+## Peter Rösch
+**Status:** ✓ Vollanalyse → [[DenkerVita/Peter Rösch]]
