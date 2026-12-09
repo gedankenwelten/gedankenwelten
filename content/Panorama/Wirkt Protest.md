@@ -182,6 +182,7 @@ Was die Nacht vom 31. Oktober in Deutschland bewirkt, verfolgt eine eigene Spur
 - **[[Denker/Robin Celikates — Faschisierung, Hoffnung und die Krise des Systems#Was King damals war|Robin Celikates]]:** Disruptive, konfrontative, manchmal auch gewaltsame Proteste hätten gesellschaftliche Lernprozesse erzwungen.
 - **[[Zeitgeist/Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft#Gewalt als Anerkennung|Wilhelm Heitmeyer]]:** Wo Anerkennung fehlt, wird Gewalt zu einer Quelle davon, von den Tätern aus gesehen.
 - **[[Zeitgeist/ARD Mitreden — Woher kommt die Wut der Gen Z#Lautstärke|Kilian Hampel]]:** Man habe die Nacht „ein klein wenig heraufbeschworen“, wenn eine Woche lang geredet wurde, am Samstag werde es krachen.
+- **[[Denker/Walther Ziegler — Kant in 60 Minuten#Darf man sich gegen schlechte Gesetze stellen?|Immanuel Kant]]:** Aufstand gegen die Staatsgewalt sei „das höchste und strafbarste Verbrechen“, das Verbot gelte „unbedingt“, auch gegen Tyrannei, es bleibe die „Freiheit der Feder“; an der Französischen Revolution sah er bei den Zuschauern trotzdem eine Anteilnahme, „die nahe an Enthusiasm grenzt“, als Zeichen einer moralischen Anlage.
 
 > [!question] Die Reibung
 > Los Angeles stimmte nach dem Aufstand liberaler ab, die USA wählten nach 1968 Nixon. *Hängt die Wirkung an der
@@ -202,6 +203,7 @@ Was die Nacht vom 31. Oktober in Deutschland bewirkt, verfolgt eine eigene Spur
 | 07.10.2026 | [[Denker/Robin Celikates — Faschisierung, Hoffnung und die Krise des Systems#Wirkt disruptiver Protest?\|Robin Celikates — Faschisierung, Hoffnung und die Krise des Systems]] | Wirkt disruptiver Protest? → Übersicht Vandeweerdt, Letzte Generation, radikale Flanke (Simpson u. a., Köhler u. a., Fuller u. a.), Wasow, Chenoweth 2020 und Replikation, Los Angeles 1992 · King in Umfragen |
 | 21.11.2026 | [[Aladin El-Mafaalani — Misstrauensgemeinschaften und was die AfD wirklich stoppt (taz FUTURZWEI-Talk)#Lässt sich die AfD entzaubern?\|Aladin El-Mafaalani — Misstrauensgemeinschaften]] | Was erreicht die Straße gegen die extreme Rechte? Griechenland (Ellinas & Lamprianou 2023), Frankreich 2002 (Lagios u. a. 2025), Sardinen 2020 (Colombo u. a. 2024), AfD nach Januar 2024 (Infratest) |
 | 25.11.2026 | [[Zeitgeist/Anita Engels — Klimawende und kollektives Handeln#Woran man eine Bewegung misst\|Anita Engels — Klimawende und kollektives Handeln]] | Was erreicht die Straße? Sorge nach Protesten, 25 Städte, Aktivisten in Institutionen |
+| 09.12.2026 | [[Denker/Walther Ziegler — Kant in 60 Minuten#Darf man sich gegen schlechte Gesetze stellen?\|Walther Ziegler — Kant in 60 Minuten]] | Und wenn es brennt? Kants Widerstandsverbot und der Enthusiasmus der Zuschauer 1789 |
 
 ---
 
