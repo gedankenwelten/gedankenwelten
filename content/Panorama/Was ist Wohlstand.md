@@ -2,7 +2,7 @@
 title: "Was ist Wohlstand?"
 date: 2026-10-15
 erstellt: 2026-10-15
-aktualisiert: 2026-11-25
+aktualisiert: 2026-12-10
 description: "Costa Rica ist ärmer als die USA und lebt länger; seit 1991 ist Deutschlands BIP doppelt so stark gewachsen wie sein Wohlfahrtsindex. Drei Fragen dazu, was Wohlstand ist: Geld, Zufriedenheit oder ein Maß, auf das man sich erst einigen muss."
 raetsel: "Drei liegen satt unter dem Baum und schauen weg. Drüben teilen zwei ein Brot."
 panorama-art: wachsend
@@ -44,6 +44,8 @@ Anders sieht es aus, wenn man nicht das Geld zählt, sondern den Verbrauch. Der 
 
 Über lange Zeiträume und ganze Gesellschaften gerechnet, sieht der Zusammenhang schwächer aus als zwischen Einzelnen. Easterlin fand über Jahrzehnte keinen Zusammenhang zwischen Wachstum und Glück, auch in Entwicklungs- und Transformationsländern ([Easterlin u. a. 2010](https://doi.org/10.1073/pnas.1015962107), *PNAS*), eine neue Übersicht bestätigt das ([O'Connor 2026](https://doi.org/10.1177/29782244261480019), Übersichtsarbeit), Hagerty und Veenhoven halten dagegen ([Hagerty & Veenhoven 2003](https://doi.org/10.1023/a:1024790530822)). In 19 indigenen und lokalen Gemeinschaften mit sehr wenig Geldeinkommen liegt die Lebenszufriedenheit nahe an der reicher Länder ([Galbraith u. a. 2024](https://doi.org/10.1073/pnas.2311703121), *PNAS*). Die Muße der Jäger und Sammler war allerdings ungleich verteilt: Frauen arbeiten in kleinen Gesellschaften wie in Industrieländern rund 55 Stunden die Woche ([Bhui, Chudek & Henrich 2019](https://doi.org/10.1073/pnas.1906196116), *PNAS*). Unstrittig ist der Rückgang der Not: 1820 lebte die Mehrheit in extremer Armut, heute sind es rund acht Prozent ([Our World in Data](https://ourworldindata.org/extreme-poverty-in-brief)).
 
+Über den längsten Zeitraum gerechnet, den Übergang vom Sammeln zum Ackerbau, brachte mehr Ertrag zunächst kein besseres Leben. Die Menschen wurden kleiner und kränker ([Larsen 1995](https://doi.org/10.1146/annurev.an.24.100195.001153), Übersichtsarbeit; zur Körpergröße [Mummert u. a. 2011](https://doi.org/10.1016/j.ehb.2011.03.004), Übersichtsarbeit), und bei den Agta auf den Philippinen haben Gruppen mit mehr Feldarbeit deutlich weniger Muße ([Dyble u. a. 2019](https://doi.org/10.1038/s41562-019-0614-6), Einzelstudie). In der Levante war das Bild gemischter, mehr Infektionen, aber weniger Schädelverletzungen ([Eshed u. a. 2010](https://doi.org/10.1002/ajpa.21301), Einzelstudie). Durchgesetzt hat sich der Ackerbau offenbar über die Zahl: Er brachte mehr Kinder ([Bocquet-Appel 2011](https://doi.org/10.1086/659243), vergleichende Studie).
+
 **Die Stimmen**
 
 - **[[Florian Homm - Ich war eine Leistungsmaschine#Die Leere an der Spitze — Der Ausstieg|Florian Homm]]:** *„Zwei Jets, Schlösser, eine kleine Luxusjacht, 7000 Quadratmeter Wohnfläche … Ich bin unglücklich, ich bin einsam.“*
@@ -68,7 +70,7 @@ Anders sieht es aus, wenn man nicht das Geld zählt, sondern den Verbrauch. Der 
 
 - **[[Zeitgeist/Mustafa Suleyman und Yuval Noah Harari — Am Vorabend des Ueberflusses#Das Paradox des Überflusses|Yuval Noah Harari]]:** Menschen können Macht anhäufen, aber schlecht in Glück verwandeln; Überfluss löst alte Probleme und erfindet neue, die vorher niemand kannte.
 - **[[Zeitgeist/Mustafa Suleyman und Yuval Noah Harari — Am Vorabend des Ueberflusses#Das Paradox des Überflusses|Mustafa Suleyman]]:** Befreit vom Mangel fragt man nach dem Sinn; unterm Strich, über ein Jahrhundert, mehr Glück, weniger Mangel, mehr Frieden.
-- **[[Carel van Schaik und Kai Michel — Die drei Naturen des Menschen#Der Sündenfall der Sesshaftigkeit|Carel van Schaik und Kai Michel]]:** Mit dem Vorrat, den einzelne anhäufen können, beginnt der Weg aus der Gleichheit in die Herrschaft; jeder Schritt ergab Sinn, das Ganze nicht.
+- **[[Carel van Schaik und Kai Michel — Die drei Naturen des Menschen#War das Paradies eines?|Carel van Schaik und Kai Michel]]** (Evolutionsbiologe und Historiker): Für sie erzählt die Vertreibung aus Eden vom Übergang zum Ackerbau, und dass das neue Leben ein Fluch war, zeigten die Skelette: Die Menschen wurden kleiner, hungerten und starben früher.
 - **[[Annette Kehnel — Vom Mittelalter für die Zukunft lernen#Arbeitszeit und Erholung|Annette Kehnel]]:** Der große Anstieg der Arbeitszeit kam mit der Industrialisierung; früher hatten die Menschen mehr freie Tage.
 
 </details>
@@ -169,6 +171,7 @@ Offen ist auch, ob eine Demokratie ohne Wachstum hält. Lange und Schmelzer halt
 | 22.11.2026 | [[Zeitgeist/Mustafa Suleyman und Yuval Noah Harari — Am Vorabend des Ueberflusses#Das Paradox des Überflusses\|Mustafa Suleyman und Yuval Noah Harari — Am Vorabend des Überflusses]] | Macht mehr Geld zufriedener, über Gesellschaften und Jahrhunderte: Easterlin 2010, O'Connor 2026 gegen Hagerty & Veenhoven, Galbraith 2024, Agta (Dyble 2019), Bhui/Chudek/Henrich, Gurven & Kaplan, Armut (OWID), Kriege 2025 (PRIO), Cirillo & Taleb · Harari, Suleyman, van Schaik und Michel, Kehnel als Stimmen |
 | 25.11.2026 | [[Michael Liebreich — Warum saubere Energie nicht aufzuhalten ist#Wie empfindlich ist das Modell\|Michael Liebreich — Warum saubere Energie nicht aufzuhalten ist]] | Geht Wohlstand ohne Wachstum? Liebreichs Vier-Zeilen-Modell als Entkopplungsmodell, nachgerechnet gegen das CO₂-Budget (Forster u. a. 2026), Tempo der Wenden (Way 2022, Cherp 2021, Vinichenko 2021), 59 entkoppelte Länder (GCB 2026) |
 
+| 10.12.2026 | [[Denker/Carel van Schaik und Kai Michel — Die drei Naturen des Menschen#War das Paradies eines?\|Carel van Schaik und Kai Michel — Die drei Naturen des Menschen]] | Macht mehr Ertrag ein besseres Leben, über den Übergang zum Ackerbau: Gesundheit und Körpergröße (Larsen 1995, Mummert u. a. 2011, Eshed u. a. 2010), Muße der Agta (Dyble u. a. 2019), Kritik an der „ursprünglichen Wohlstandsgesellschaft“ (Kaplan 2000), Fruchtbarkeit (Bocquet-Appel 2011), Eigentum (Bowles & Choi 2013); Eden, Apfel und *malum* (WiBiLex) |
 ---
 
 ## Verbindungen

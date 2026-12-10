@@ -2,7 +2,7 @@
 title: "Wie teilt man eine endliche Welt?"
 date: 2026-12-05
 erstellt: 2026-12-05
-aktualisiert: 2026-12-05
+aktualisiert: 2026-12-10
 description: "Wer glaubt, es reiche nicht für alle, greift zu. Am Bodensee einigten sich Fischer jedes Jahr neu, beim Ozon die ganze Welt. Offene Fragen dazu, wie man teilt, was nicht mehr wächst."
 raetsel: "Ein Brot, rund wie die Welt. Einer kommt mit dem Schwert, die anderen mit einem Seil."
 panorama-art: wachsend
@@ -90,6 +90,8 @@ Zwei Befunde machen das Bild ehrlicher. Selbstverwaltung ist nicht führerlos: U
 
 Und sie hat Feinde. Extreme Ungleichheit in einer Gruppe verhindert Kooperation ([Hauser u. a. 2019](https://doi.org/10.1038/s41586-019-1488-5), Modell und Experiment), und gewachsene Einrichtungen, die Ressourcen über Jahrhunderte erhielten, versagen oft, wenn sich die Lage schnell ändert ([Dietz, Ostrom & Stern 2003](https://doi.org/10.1126/science.1091015), Übersichtsartikel). Was am stärksten hilft, ist das Einfachste: miteinander reden, am besten von Angesicht zu Angesicht ([Balliet 2010](https://doi.org/10.1177/0022002709352443), Meta-Analyse über Laborexperimente).
 
+Wie alt diese Kunst ist, zeigen die Jäger und Sammler. Gleichheit war bei ihnen keine Gabe, sondern Arbeit: Eine Vergleichsstudie über vier afrikanische Wildbeutergruppen zählt sechs Mechanismen, von der Mobilität über breites Teilen bis zur Entscheidung im Konsens, und beschreibt „moralisch geeinte Koalitionen“, die Machtstreben gemeinsam unterdrücken ([Thomson u. a. 2025](https://doi.org/10.1177/10693971251338210), vergleichende Studie). Wo sich eine Ressource besitzen und verteidigen ließ, kippte es auch ohne Acker: An der Pazifikküste Nordamerikas gingen geballte Fischgründe, vor allem Lachs, mit Rangordnung und Sklaverei einher ([Smith & Codding 2021](https://doi.org/10.1073/pnas.2016134118), Vergleich von 89 Gesellschaften).
+
 Teilen ohne Herrscher gibt es also, aber selten ohne Führung, Regeln und Strafen, und fast nie ohne einen größeren Rahmen, der es zulässt.
 
 **Die Stimmen**
@@ -163,6 +165,7 @@ Unter allem liegt die Frage nach dem Hegemon. Orain beschreibt die liberalen Pha
 | 31.03.2026 | [[Zeitgeist/Annette Kehnel — Vom Mittelalter für die Zukunft lernen#Wann hält eine Allmende?\|Annette Kehnel — Vom Mittelalter für die Zukunft lernen]] | Keimzelle der zweiten Frage: Ostroms Bedingungen, der Bodensee zwischen Fischern, Obrigkeiten und Staatsvertrag, das Montrealer Protokoll |
 | 07.08.2026 | [[Denker/Arnaud Orain — Kapitalismus der Endlichkeit#Die Falle in der eigenen These\|Arnaud Orain — Kapitalismus der Endlichkeit]] | Keimzelle der ersten Frage und die Leitfrage des Panoramas |
 
+| 10.12.2026 | [[Denker/Carel van Schaik und Kai Michel — Die drei Naturen des Menschen#Die Starken klein halten\|Carel van Schaik und Kai Michel — Die drei Naturen des Menschen]] | Können Menschen Knappes teilen: umgekehrte Dominanzhierarchie (Boehm 1993), sechs Mechanismen und Koalitionen gegen Machtstreben (Thomson u. a. 2025), Ungleichheit bei Wildbeutern mit verteidigbaren Ressourcen (Smith u. a. 2010, Smith & Codding 2021), Graeber/Wengrow gegen Scheidel, frühe Demokratie und die offene Tür (Stasavage 2020) |
 ---
 
 ## Verbindungen

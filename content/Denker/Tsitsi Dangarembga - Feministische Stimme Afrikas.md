@@ -264,7 +264,7 @@ Die materialistische Grundierung unter Dangarembgas Feminismus: Ihr „Eigentums
 
 ### → [[Carel van Schaik und Kai Michel — Die drei Naturen des Menschen]]
 
-Beide arbeiten mit einer vorstaatlichen Ordnung als Kontrastfolie: van Schaik/Michel mit dem egalitären Jäger-und-Sammler-Erbe, Dangarembga mit der vorkolonialen Gesellschaft, die kein Eigentum an Menschen kannte. Beide riskieren dabei die Gegen-Idylle — und Dangarembga benennt die Falle selbst: Ein Patriarchat mit Ahnenschutz bleibt ein Patriarchat.
+Beide stellen der Gegenwart eine ältere Ordnung gegenüber: van Schaik und Michel das Erbe der Jäger und Sammler, Dangarembga die vorkoloniale Gesellschaft, die kein Eigentum an Menschen kannte. Beide riskieren dabei die Gegen-Idylle. Dangarembga nennt auch die alte Ordnung ein Patriarchat; dass ein Patriarchat mit Ahnenschutz eines bleibt, ist unser Einwand (→ Eigene Einschätzung oben).
 
 ### → [[Agnes Callard - Warum lohnt sich ein sokratisches Leben]]
 
