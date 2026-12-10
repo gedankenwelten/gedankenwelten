@@ -184,7 +184,7 @@ Die Schwester-Note vom selben Kairos-Tag: Was das Panel als Grundsatzfrage verha
 
 ### → [[MONITOR — Irankrieg und das Ende des Völkerrechts]]
 
-Die direkteste Schwester im Bestand: MONITOR arbeitet exakt Kalecks und Ambos' Kernthese heraus — nicht der Rechtsbruch ist neu, das *folgenlose Schweigen* danach ist es. Wo MONITOR das Ende diagnostiziert, kontert dieses Panel mit dem „kicking and alive" — dieselbe Faktenlage, entgegengesetzte Prognose.
+Die direkteste Schwester im Bestand, mit derselben Stimme: Schon bei MONITOR sagt Ambos, neu sei nicht der Bruch, sondern die Gleichgültigkeit danach, und die These vom Ende des Völkerrechts sei „einfach falsch“. Das „kicking and alive“ dieses Panels ist also keine Gegenprognose, sondern dieselbe Haltung; hier steht im Mittelpunkt, was dort am Rand bleibt, das Schweigen der Bundesregierung.
 
 ### → [[Helen Keller — Voelkerrecht zahnloser Tiger]]
 

@@ -676,6 +676,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Nick Maynard|Nick Maynard]]** — Chirurgie, Oxforder Chirurg und Vorsitzender von Medical Aid for Palestinians, der als Augenzeuge über die Angriffe auf Gazas Gesundheitswesen spricht.
 
+**[[DenkerVita/Diba Mirzaei|Diba Mirzaei]]** — Iran-Forscherin am GIGA Hamburg, Politikwissenschaftlerin, in Iran geboren, in Dresden und Hamburg aufgewachsen; promovierte über die Außenpolitik des Schahs gegenüber Saudi-Arabien und sagt im Irankrieg 2026 auch, wo ihr Wissen endet
+
 ## N
 
 **[[DenkerVita/Paul Ninus Naujoks|Paul Ninus Naujoks]]** — Autor, Speaker und trans Aktivist aus Hamburg (*1995), erzählt in Kurzgeschichten vom Weg eines trans Mannes in die Männlichkeit

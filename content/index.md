@@ -24,6 +24,10 @@ Die Gedankenwelten (luc)
 
 ### Zeitgeist
 
+> **10.12.** — [[Zeitgeist/MONITOR — Irankrieg und das Ende des Völkerrechts|MONITOR — Irankrieg und das Ende des Völkerrechts?]]
+>
+> Der Bruch ist nicht neu, neu ist die Gleichgültigkeit danach. Am Ende ist das Völkerrecht trotzdem nicht, sagt Kai Ambos: Missachten können es sich nur die Großen leisten.
+
 > **09.12.** — [[Zeitgeist/Adama Dieng und Jens Stappenbeck — Wie ein Voelkermord verhindert werden kann|Adama Dieng und Jens Stappenbeck — Wie ein Völkermord verhindert werden kann]]
 >
 > Völkermord braucht Vorbereitung, und wer vorbereitet, hinterlässt Spuren. Ein Fachgespräch im Bundestag 2019 darüber, warum die Welt Warnungen oft hört und trotzdem nicht handelt.
@@ -40,11 +44,31 @@ Die Gedankenwelten (luc)
 >
 > Vier Dörfer in Niedersachsen retten ihr Hallenbad, ihre Kneipe, ihren Laden und ein leeres Haus selbst. Eine Reportage über das Ehrenamt, wenn es trägt, und über den Moment, in dem die Begeisterung nicht mehr reicht.
 
-> **03.12.** — [[Zeitgeist/hr — Wir wollen mehr, Arbeit ohne Barrieren|hr — Wir wollen mehr. Arbeit ohne Barrieren]]
->
-> Rund 310.000 Menschen arbeiten in Deutschland in Werkstätten für Menschen mit Behinderung, für im Schnitt 224 Euro im Monat. Eine Doku fragt, wer hier eigentlich vor wem geschützt wird.
+> → *2 weitere in* [[Zeitgeist]]
 
-> → *1 weitere in* [[Zeitgeist]]
+### Panorama
+
+> **10.12.** — [[Panorama/Was kann das Voelkerrecht|Was kann das Völkerrecht?]]
+>
+> Klare Normen, kaum Vollstreckung, ein Gericht, das seine eigenen Richter nicht schützen kann. Sieben offene Fragen: Schreckt das Völkerrecht ab, ist es Siegerjustiz, wer setzt es durch, wann ist es Völkermord, lässt er sich verhüten, hilft es, den Bruch zu benennen, und wann darf ein Staat zuerst schlagen?
+
+> **08.12.** — [[Panorama/Wie werden gewoehnliche Menschen zu Taetern|Wie werden gewöhnliche Menschen zu Tätern?]]
+>
+> Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
+
+> **08.12.** — [[Panorama/Wer bestimmt wie erinnert wird|Wer bestimmt, wie erinnert wird?]]
+>
+> Eine Gemeinde, ein Amt, eine Regierung, ein geteiltes Land: Fünf offene Fragen danach, wem ein Gedenken gehört, was Macht an der Erinnerung ändern kann, ob Erinnerung schützt, wessen Tote erinnert werden und ob die Wahrheit versöhnt.
+
+> **08.12.** — [[Panorama/Geopolitik|Geopolitik]]
+>
+> „Die Starken tun, was sie können, die Schwachen erleiden, was sie müssen“ — ein Satz von 416 v. Chr., der bis heute wie ein Naturgesetz klingt. Fünf offene Fragen dazu, ob er eins ist.
+
+> **07.12.** — [[Panorama/Was macht Schule mit uns|Was macht Schule mit uns?]]
+>
+> Ein Schemel in der Ecke, eine Empfehlung nach der vierten Klasse, eine Ziffer unter der Klassenarbeit, ein Handy in der Tasche: Fünf offene Fragen dazu, was Schule aus Kindern macht, und die Stimmen, die sich an ihnen reiben.
+
+> → *7 weitere in* [[Panorama]]
 
 ### Denker
 
@@ -87,30 +111,6 @@ Die Gedankenwelten (luc)
 > **03.12.** — [[Geistesblitz/Rainer Mausfeld — Was unterscheidet den menschlichen Geist|Rainer Mausfeld — Was unterscheidet den menschlichen Geist?]]
 >
 > Von endlichen Mitteln unendlichen Gebrauch machen: Mausfeld sieht im Geist, der sich von starren Instinkten löste, die Quelle von Kunst und Krieg. Was die Forschung darüber weiß und wo sie widerspricht.
-
-### Panorama
-
-> **09.12.** — [[Panorama/Was kann das Voelkerrecht|Was kann das Völkerrecht?]]
->
-> Klare Normen, kaum Vollstreckung, ein Gericht, das seine eigenen Richter nicht schützen kann. Fünf offene Fragen: Schreckt das Völkerrecht ab, ist es Siegerjustiz, wer setzt es durch, wann ist es Völkermord, und lässt er sich verhüten?
-
-> **08.12.** — [[Panorama/Wie werden gewoehnliche Menschen zu Taetern|Wie werden gewöhnliche Menschen zu Tätern?]]
->
-> Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
-
-> **08.12.** — [[Panorama/Wer bestimmt wie erinnert wird|Wer bestimmt, wie erinnert wird?]]
->
-> Eine Gemeinde, ein Amt, eine Regierung, ein geteiltes Land: Fünf offene Fragen danach, wem ein Gedenken gehört, was Macht an der Erinnerung ändern kann, ob Erinnerung schützt, wessen Tote erinnert werden und ob die Wahrheit versöhnt.
-
-> **08.12.** — [[Panorama/Geopolitik|Geopolitik]]
->
-> „Die Starken tun, was sie können, die Schwachen erleiden, was sie müssen“ — ein Satz von 416 v. Chr., der bis heute wie ein Naturgesetz klingt. Fünf offene Fragen dazu, ob er eins ist.
-
-> **07.12.** — [[Panorama/Was macht Schule mit uns|Was macht Schule mit uns?]]
->
-> Ein Schemel in der Ecke, eine Empfehlung nach der vierten Klasse, eine Ziffer unter der Klassenarbeit, ein Handy in der Tasche: Fünf offene Fragen dazu, was Schule aus Kindern macht, und die Stimmen, die sich an ihnen reiben.
-
-> → *7 weitere in* [[Panorama]]
 
 ### Gedanken
 

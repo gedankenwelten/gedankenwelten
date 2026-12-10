@@ -310,8 +310,8 @@
    "pfade": [
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 74,
-     "aufrufe": 86
+     "leser": 73,
+     "aufrufe": 85
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -379,11 +379,6 @@
      "aufrufe": 6
     },
     {
-     "pfad": "/Denker/Simone-Weil-Aufmerksamkeit,-die-seltenste-Grosszuegigkeit",
-     "leser": 5,
-     "aufrufe": 6
-    },
-    {
      "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
      "leser": 5,
      "aufrufe": 5
@@ -397,6 +392,11 @@
      "pfad": "/DenkerVita/Kalayo",
      "leser": 4,
      "aufrufe": 10
+    },
+    {
+     "pfad": "/Denker/Simone-Weil-Aufmerksamkeit,-die-seltenste-Grosszuegigkeit",
+     "leser": 4,
+     "aufrufe": 5
     },
     {
      "pfad": "/Denker/Liya-Yu-Neuropolitik-und-die-Grenzen-der-Moral",
@@ -471,6 +471,11 @@
     {
      "pfad": "/Zeitgeist/Annette-Dittert-Dear-Britain",
      "leser": 3,
+     "aufrufe": 3
+    },
+    {
+     "pfad": "/DenkerVita/Felix-Benneckenstein",
+     "leser": 2,
      "aufrufe": 3
     },
     {
@@ -590,11 +595,6 @@
     },
     {
      "pfad": "/DenkerVita/Dietmar-Dath",
-     "leser": 1,
-     "aufrufe": 2
-    },
-    {
-     "pfad": "/DenkerVita/Felix-Benneckenstein",
      "leser": 1,
      "aufrufe": 2
     },

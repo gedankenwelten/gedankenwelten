@@ -2,8 +2,8 @@
 title: "Was kann das Völkerrecht?"
 date: 2026-10-05
 erstellt: 2026-10-05
-aktualisiert: 2026-12-09
-description: "Klare Normen, kaum Vollstreckung, ein Gericht, das seine eigenen Richter nicht schützen kann. Fünf offene Fragen: Schreckt das Völkerrecht ab, ist es Siegerjustiz, wer setzt es durch, wann ist es Völkermord, und lässt er sich verhüten?"
+aktualisiert: 2026-12-10
+description: "Klare Normen, kaum Vollstreckung, ein Gericht, das seine eigenen Richter nicht schützen kann. Sieben offene Fragen: Schreckt das Völkerrecht ab, ist es Siegerjustiz, wer setzt es durch, wann ist es Völkermord, lässt er sich verhüten, hilft es, den Bruch zu benennen, und wann darf ein Staat zuerst schlagen?"
 raetsel: "Der Platz ist leer. Die Waage steht. Nur die Schatten bewegen sich."
 panorama-art: wachsend
 tags:
@@ -30,7 +30,7 @@ tags:
 </details>
 
 > [!abstract] Worum es geht
-> Klare Normen, kaum Vollstreckung, ein Gericht, das seine eigenen Richter nicht vor Sanktionen schützen kann. Seit Russland die Ukraine überfiel, die USA und Israel den Iran bombardieren und in Den Haag über Gaza verhandelt wird, heißt es oft, das Völkerrecht sei am Ende. Die einen halten es für ein Werkzeug der Starken, die anderen für das Einzige, was zwischen uns und dem Recht des Stärkeren steht. Dieses Panorama stellt fünf Fragen, an denen sich die Stimmen der Gedankenwelten reiben: ob das Völkerrecht überhaupt etwas bewirkt, ob es nur die Verlierer trifft, wer es durchsetzen soll, wenn die Mächtigsten es nicht wollen, wann ein Verbrechen Völkermord heißen darf und ob es sich verhüten lässt, bevor es geschieht. Zu jeder Frage der Stand der Forschung, wo es einen gibt.
+> Klare Normen, kaum Vollstreckung, ein Gericht, das seine eigenen Richter nicht vor Sanktionen schützen kann. Seit Russland die Ukraine überfiel, die USA und Israel den Iran bombardieren und in Den Haag über Gaza verhandelt wird, heißt es oft, das Völkerrecht sei am Ende. Die einen halten es für ein Werkzeug der Starken, die anderen für das Einzige, was zwischen uns und dem Recht des Stärkeren steht. Dieses Panorama stellt sieben Fragen, an denen sich die Stimmen der Gedankenwelten reiben: ob das Völkerrecht überhaupt etwas bewirkt, ob es nur die Verlierer trifft, wer es durchsetzen soll, wenn die Mächtigsten es nicht wollen, wann ein Verbrechen Völkermord heißen darf, ob es sich verhüten lässt, bevor es geschieht, ob es hilft, einen Bruch beim Namen zu nennen, und wann ein Staat zuerst schlagen darf. Zu jeder Frage der Stand der Forschung, wo es einen gibt.
 
 > [!info] Ein wachsendes Panorama
 > Die meisten Panoramen sind Momentaufnahmen. Dieses wächst: Wenn eine Note in ihrer *Nachbesprechung* eine dieser Fragen vertieft, kommt ihre Stimme hierher, und was sie an Forschung mitbringt, auch. Die erste war [[Christoph Safferling — Nuernberg und die Ohnmacht des Voelkerrechts|Christoph Safferling bei Jung & Naiv]] im Oktober 2026. Unten steht, welche Notes seither dazukamen.
@@ -92,7 +92,7 @@ Seit Oktober 2026 stellt ein Prozess in Hamburg die Frage von der anderen Seite.
 <details><summary>Weitere Stimmen (4)</summary>
 
 - **[[Christoph Safferling — Nuernberg und die Ohnmacht des Voelkerrechts#Was man 1945 weglassen musste|Christoph Safferling]]:** Schon die Gründer sparten die eigenen Verbrechen aus, von Jim Crow bis zu den politischen Gruppen der Genozidkonvention.
-- **[[MONITOR — Irankrieg und das Ende des Völkerrechts#Erosion des Völkerrechts — oder nur eine schwierige Phase?|Diba Mirzaei]]:** „Bei Russland sagen wir klar ‚Völkerrechtsbruch‘. Beim Iran heißt es plötzlich ‚kompliziert‘. Das spüren die Menschen.“
+- **[[MONITOR — Irankrieg und das Ende des Völkerrechts#Ist das Völkerrecht am Ende?|Diba Mirzaei]]:** Sie habe das Gefühl, die Menschen durchschauten es: „dass wir im Russland-Kontext … zu Recht sagen, das ist ein Völkerrechtsbruch. Und wenn jetzt der Iran quasi völkerrechtswidrig angegriffen wird, dann sagen wir, das ist kompliziert.“
 - **[[Konstantin Flemig — Sudan Massaker el Fashir und die VAE#Das Versagen der Weltgemeinschaft|Konstantin Flemig]]:** Selektivität durch Schweigen: Die Emirate rüsten die RSF auf, und kaum jemand nennt sie beim Namen.
 
 - **[[Torsten Heinrich — Was die Tagesschau verschweigt#Ukraine-Krieg Geopolitik und Völkerrecht|Torsten Heinrich]]:** Recht zum Krieg und Recht im Krieg strikt trennen: Auch im illegitimen Krieg gibt es legitime Kriegshandlungen, und umgekehrt kann der Verteidiger im Krieg Unrecht tun.
@@ -143,7 +143,7 @@ Für den Schutz von Menschen vor ihrem eigenen Staat gibt es seit 2005 die Schut
 - **[[Elmar Thevessen - Die neue Weltunordnung#Die Chance der Mittelmächte|Elmar Theveßen]]:** Renovieren statt zerstören, mit Europa und den Mittelmächten von Südafrika bis Indien.
 
 - **[[Gilda con Arne 20 — Humanitäre Intervention im Iran & Boris Palmer#Ist der UN-Sicherheitsrat noch etwas wert?|Kai Ambos]]:** Der Weg über die Generalversammlung existiert, ist aber durch die Polarisierung über Gaza selbst blockiert.
-- **[[MONITOR — Irankrieg und das Ende des Völkerrechts#Erosion des Völkerrechts — oder nur eine schwierige Phase?|Kai Ambos]]:** Neu ist der „komplette Disregard“, und den können sich nur die USA und China leisten.
+- **[[MONITOR — Irankrieg und das Ende des Völkerrechts#Ist das Völkerrecht am Ende?|Kai Ambos]]:** Neu sei eine Regierung, die sich gar nicht mehr rechtfertigen will; diese Art von Missachtung können sich nur die USA und China leisten, und am Ende sei das Völkerrecht darum nicht.
 - **[[Helen Keller — Voelkerrecht zahnloser Tiger#Zivilgesellschaft als Hoffnungsträger und Angriffsziel|Helen Keller]]:** Ohne die Zivilgesellschaft gäbe es den Strafgerichtshof nicht.
 
 - **[[Jung und Naiv — Bombardierte Krankenhaeuser in Gaza#Ein Krankenhaus muss beweisen, dass es keine Waffe ist|Tankred Stöbe]]:** Nach Angriffen auf Krankenhäuser untersuchen die Angreifer sich selbst, eine unabhängige Prüfung habe er nie erlebt; so müsse das Krankenhaus beweisen, dass es keine Waffe ist, statt der Angreifer, dass er treffen durfte.
@@ -221,6 +221,56 @@ Ob Prävention wirkt, ist schwer zu messen, weil Erfolg unsichtbar bleibt. Was s
 
 ---
 
+## Hilft es, den Bruch zu benennen?
+
+Das Völkerrecht hat keine Polizei, aber es hat eine Sprache. Ob ein Angriff ein Bruch heißt, entscheiden am Ende die Staaten, die ihn so nennen oder dazu schweigen. Nach dem Angriff der USA und Israels auf den Iran am 28. Februar 2026 taten sie Verschiedenes. Pedro Sánchez sprach am selben Tag von einem Bruch der internationalen Legalität ([RTVE](https://www.rtve.es/noticias/20260228/sanchez-ve-ataque-eeuu-israel-a-iran-atropello-a-legalidad-internacional-llama-a-desescalada/16959378.shtml)), Emmanuel Macron drei Tage später von Operationen „außerhalb des Völkerrechts“, für die er dem Iran aber die Hauptverantwortung gab ([Élysée](https://www.elysee.fr/front/pdf/elysee-module-26073-fr.pdf)); Keir Starmer vermied ein Urteil. Friedrich Merz sagte am 1. März, völkerrechtliche Einordnungen würden „relativ wenig bewirken“, und: „Deshalb belehren wir unsere Partner nicht hinsichtlich ihrer militärischen Schläge gegen Iran“ ([Bundesregierung](https://www.bundesregierung.de/breg-de/aktuelles/kanzler-statement-naher-osten-2409172)). Annalena Baerbock, als Präsidentin der Generalversammlung zur Überparteilichkeit verpflichtet, verurteilte die Eskalation und zitierte das Gewaltverbot ([UN](https://www.un.org/pga/80/2026/02/28/statement-of-the-president-of-the-united-nations-general-assembly-h-e-ms-annalena-baerbock-on-iran/)). Der Sicherheitsrat verurteilte am 11. März nur die iranischen Gegenangriffe auf die Golfstaaten ([Res. 2817](https://unscr.com/en/resolutions/2817/)). In Deutschland sahen 71 Prozent der Befragten im Angriff einen Verstoß gegen das Völkerrecht ([GIGA Focus 2/2026](https://www.giga-hamburg.de/de/publikationen/giga-focus/skepsis-distanz-und-sorge-wahrnehmungen-des-iran-kriegs-in-deutschland), Umfrage).
+
+Was öffentliches Anprangern bewirkt, ist ernüchternd untersucht. Angeprangerte Regierungen setzen manche Verletzungen fort oder verschärfen sie sogar, während sie andere verringern ([Hafner-Burton 2008](https://doi.org/10.1017/s0020818308080247), Ländervergleich über 145 Länder), und es zählt, wer spricht ([Zhou, Kiyani & Crabtree 2022](https://doi.org/10.1080/14754835.2022.2122785), Textanalyse). Der Befund, der der deutschen Lage am nächsten kommt, stammt aus den Menschenrechtsprüfungen der UN: Staaten schonen ihre strategischen Partner, aber wenn sie sie kritisieren, wird die Kritik häufiger angenommen ([Terman & Voeten 2017](https://doi.org/10.1007/s11558-016-9264-x), quantitative Studie). Kritik vom Freund ist seltener und wirkt mehr; untersucht sind Menschenrechtsempfehlungen, nicht Gewalt.
+
+Ob Schweigen eine Norm schwächt, ist offen. Wird nur über die Anwendung einer Norm gestritten, kann sie das stärken; wird ihre Geltung bestritten, verliert sie an Robustheit ([Deitelhoff & Zimmermann 2018](https://doi.org/10.1093/isr/viy080), Fallstudien). Normen degenerieren, wenn Herausforderer auftreten und niemand bereit ist, Brüche zu ahnden ([Panke & Petersohn 2011](https://doi.org/10.1177/1354066111407690), Fallstudien). Dagegen steht, dass Normen selten sterben und viel Nichtbefolgung überstehen ([Percy & Sandholtz 2022](https://doi.org/10.1177/13540661221126018), vier Fälle). Als die USA nach 2001 folterten, kippte der weltweite Trend nicht, aber Staaten, die mithalfen, vor allem solche ohne starke eigene Rechtsordnung, änderten ihr Verhalten ([Schmidt & Sikkink 2019](https://doi.org/10.1093/jogss/ogy036), Fallstudie). Und wer zuhört, misst mit: In einer Umfrage für die Münchner Sicherheitskonferenz in neun Ländern des Südens sprachen sich absolute Mehrheiten dafür aus, dass eine gute Führung auch Verbündete kritisiert, wenn sie von den Regeln abweichen ([Eisentraut 2024](https://doi.org/10.47342/ldpb2956), Umfrage, nicht begutachtet). Der Vorwurf der Heuchelei, von außen wie von innen, beendet die liberale Ordnung wohl nicht, hält sie aber in einem Streit, der sich nicht auflösen lässt ([Lawson & Zarakol 2023](https://doi.org/10.1093/ia/iiac258), Fachaufsatz).
+
+**Die Stimmen**
+
+- **[[MONITOR — Irankrieg und das Ende des Völkerrechts#Warum sagt Berlin es nicht?|Kai Ambos]]:** „Warum können wir das einfach mal nicht sagen?“ Seine These, ausdrücklich als These: Berlin habe Angst vor Trump, und Maßstäbe dürfe man nicht ungleich anwenden.
+- **[[StreitClub — Europa allein zu Haus#Völkerrecht — Anspruch ohne Durchsetzung|Nicole Deitelhoff]]:** Gefährlich sei, dass selbst Mittelmächte offene Brüche nicht mehr benennen; dann wisse irgendwann niemand mehr, dass da ein Recht war.
+- **[[MONITOR — Irankrieg und das Ende des Völkerrechts#Gibt es Hoffnung auf Demokratie im Iran?|Diba Mirzaei]]:** Sie versteht die Exil-Iraner, die nichts vom Völkerrecht hören wollen, und wünscht sich trotzdem, dass jeder Bruch verurteilt wird, egal von wem.
+- **[[Diba Mirzaei — Irankrieg & Geschichte (Jung & Naiv 815)#Der aktuelle Iran-Krieg (2026) Parallelen und Unterschiede|Diba Mirzaei]]:** Die Gegenrichtung: Iranische Staatsmedien würden einem deutschen Urteil „völkerrechtswidrig“ nicht viel Gewicht geben, aber sie könne sich vorstellen, dass das Regime es für sich nutzt.
+- **[[Ronen Steinke — Meinungsfreiheit Voelkermord und Verfassungsschutz#Iran, Venezuela und die Doppelmoral|Ronen Steinke]]:** Bei Russland urteilte Berlin binnen eines Tages, beim Iran prüft es noch; juristisch sei es ein Angriffskrieg, die Doppelmoral sieht er auf allen Seiten.
+- **[[Helen Keller — Voelkerrecht zahnloser Tiger#Die Rhetorik des Endes ist selbst das Problem|Helen Keller]]:** Wer den Tod des Völkerrechts ausruft, liefert den nächsten Satz mit: Dann müsse man sich auch nicht mehr daran halten.
+- **[[Torsten Heinrich — Die NATO-Luege und wie aus Funken Rechtfertigung wird#Whataboutism, die alte sowjetische Taktik|Torsten Heinrich]]:** Der Doppelmoral-Vorwurf als Technik, dem Gegenüber das Recht zur Kritik zu nehmen; seriös sei: Bei uns läuft einiges falsch, und es ändert nichts an der anderen Seite.
+
+<details><summary>Weitere Stimmen (2)</summary>
+
+- **[[Mithu Sanyal und Seyda Kurt — Entgegenkommen, wenn es feindlich wird#Den Gegner verstehen|Mithu Sanyal]]:** Mehr Recht statt mehr Militär, und dasselbe Verhalten bei Verbündeten verurteilen wie bei Gegnern.
+- **[[WDR Europaforum — Out of order Voelkerrecht#Der Testfall das Schweigen der Bundesregierung zum Irankrieg|Kai Ambos]]:** Auf die Bewertung der Trump-Regierung zu warten, sei inakzeptabel: „Wir sind doch keine Bananenrepublik.“
+
+</details>
+
+> [!question] Die Reibung
+> Deitelhoff sagt, wer schweigt, lässt das Recht vergessen. Merz sagt, Einordnungen bewirken wenig, und schweigt gegenüber dem Partner. Mirzaei hält es für möglich, dass das deutsche Urteil dem Regime nützt, und will es trotzdem. Eine Studie zu den Menschenrechtsprüfungen der UN fand, dass Kritik vom Partner seltener kommt und häufiger angenommen wird. *Wem schuldet ein Verbündeter das offene Wort: dem Partner, den Opfern oder dem Recht selbst?*
+
+---
+
+## Wann darf ein Staat zuerst schlagen?
+
+Das Gewaltverbot der UN-Charta kennt eine Ausnahme, die Selbstverteidigung gegen einen bewaffneten Angriff (Art. 51). Ob sie auch vor dem Angriff gilt, ist eine der ältesten Streitfragen des Völkerrechts. Die klassische Formel stammt von einem Schiff: Nachdem britische Truppen 1837 den amerikanischen Dampfer *Caroline* am Niagara angegriffen hatten, verlangte der US-Außenminister Daniel Webster für Selbstverteidigung eine Notwendigkeit, „instant, overwhelming, leaving no choice of means, and no moment for deliberation“ ([Avalon Project](https://avalon.law.yale.edu/19th_century/br-1842d.asp)). Das ist der Präemptivschlag gegen einen Angriff, der unmittelbar bevorsteht. Den Präventivkrieg gegen eine Gefahr, die erst entstehen könnte, verurteilte der Sicherheitsrat 1981, als Israel den irakischen Reaktor Osirak bombardierte, als „clear violation of the Charter“, mit der Stimme der USA ([Res. 487](https://documents.un.org/api/symbol/access?s=S/RES/487(1981)&l=en&t=pdf)). Eine Studie mit irakischen Quellen fand später, dass erst der Angriff ein geheimes Waffenprogramm auslöste, das dafür einen schwierigeren und langwierigeren technischen Weg nehmen musste ([Braut-Hegghammer 2011](https://doi.org/10.1162/isec_a_00046), Fallstudie).
+
+2002 wollte die Bush-Regierung die unmittelbare Bedrohung „an die Fähigkeiten und Ziele heutiger Gegner anpassen“ ([National Security Strategy 2002](https://georgewbush-whitehouse.archives.gov/nsc/nss/2002/nss5.html)). Die herrschende Ansicht hält dagegen. Britische Völkerrechtler formulierten 2005 für Chatham House, die Unmittelbarkeit schließe jeden Anspruch aus, Gewalt gegen eine erst entstehende Bedrohung einzusetzen; eine Doktrin der Prävention lasse sich im Nachhinein nie auf ihre Rechtmäßigkeit prüfen ([Wilmshurst 2006](https://doi.org/10.1093/iclq/lei137), Expertenprinzipien). Eine Minderheit sieht mehr Spielraum; Matthias Herdegen hielt es laut einer Wiedergabe seines Zeit-Interviews für „schlicht unzumutbar“, zu warten, bis die Raketen des Gegners bereitstehen ([Weltwoche](https://weltwoche.de/daily/kollektive-selbstverteidigung-voelkerrechtler-matthias-herdegen-haelt-angriffe-auf-iran-fuer-begruendbar/)). Im Bestand hat diese Gegenposition bisher keine eigene Stimme.
+
+Im Fall Iran 2026 beriefen sich die USA am Ende nicht auf die Unmittelbarkeit. Ihr Brief nach Art. 51 vom 10. März spricht von der jüngsten Phase eines seit Juni 2025 andauernden Konflikts ([S/2026/161](https://www.justsecurity.org/wp-content/uploads/2026/03/US-Article-51-letter-Iran-11-March-2026.pdf)), ein Memo des State Department vom April sagt ausdrücklich, man stütze sich „nicht auf eine Theorie der Unmittelbarkeit“ ([State Department](https://www.state.gov/releases/office-of-the-legal-adviser/2026/04/operation-epic-fury-and-international-law/)). Kritiker halten dem entgegen, Trump selbst habe den Zwölftagekrieg im Juni 2025 für beendet erklärt ([Just Security](https://www.justsecurity.org/137097/state-department-epic-fury-international-law/)).
+
+**Die Stimmen**
+
+- **[[MONITOR — Irankrieg und das Ende des Völkerrechts#Ist der Angriff völkerrechtswidrig?|Kai Ambos]]:** Wer Gewalt anwendet, muss die Beweise liefern; für einen bevorstehenden Atomangriff gebe es keinen. Das Argument vom andauernden Konflikt sei das einzig halbwegs konstruierbare, und es trage nicht.
+- **[[Gilda con Arne 20 — Humanitäre Intervention im Iran & Boris Palmer#Was erlaubt das Völkerrecht?|Kai Ambos]]:** Anerkannt sind nur Selbstverteidigung gegen einen bewaffneten Angriff und ein Mandat des Sicherheitsrats; die humanitäre Intervention deckt die Staatenpraxis nicht.
+- **[[Herfried Münkler — Muss es Kriege geben#Frieden als Ursache des Krieges|Herfried Münkler]]:** Verschieben sich die Gewichte zwischen Mächten, entsteht die Logik des Präventivkriegs: jetzt handeln, sonst ist die Auseinandersetzung verloren; aber Kriege sind Entscheidungen, Gorbatschow wählte ihn nicht.
+- **[[Sternstunde Philosophie — Der Iran-Krieg und die Geopolitik der Gegenwart#Zwei Zwillingsbrüder|Cyrus Schayegh]]:** Seit 2003 eine Spirale: Was Teheran nach seiner Lesart im Prinzip defensiv meinte, kam in Israel als Bedrohung an; den Einstieg markiert der Faktencheck der Note als vereinfacht.
+
+> [!question] Die Reibung
+> Merz und das State Department sagen, es könne einen Zeitpunkt geben, an dem es zu spät ist. Chatham House sagt, genau deshalb lasse sich ein Präventivschlag nie im Nachhinein prüfen, und Osirak zeigt, dass der Schlag den Willen zur Bombe erst wecken kann. Münkler erinnert daran, dass die Logik des „jetzt oder nie“ eine Entscheidung bleibt. *Wer entscheidet, wann „zu spät“ ist, und woran erkennt man hinterher eine Gefahr, die durch den Schlag nie eintreten konnte?*
+
+---
+
 ## Nachbesprechungen, die hierher führen
 
 | Datum | Note | vertieft |
@@ -234,7 +284,7 @@ Ob Prävention wirkt, ist schwer zu messen, weil Erfolg unsichtbar bleibt. Was s
 | 01.12.2026 | [[Bojan Pancevski — Die wahre Geschichte der Nord-Stream-Sprengung#Ist die Sprengung ein Kriegsverbrechen?\|Bojan Pancevski — Nord-Stream-Sprengung]] | Ist es Siegerjustiz? umgekehrt: der Prozess in Hamburg (§ 11 VStGB), BGH zum Kombattantenprivileg, Schmitt & McLaughlin, Warschauer Auslieferungsurteil |
 | 02.12.2026 | [[Jung und Naiv — Bombardierte Krankenhaeuser in Gaza#Wer beweist den Schutz?\|Jung & Naiv — Bombardierte Krankenhäuser in Gaza]] | Wer setzt es durch? Wer beweist den Schutz eines Krankenhauses: GA IV Art. 19, Zweifelsregel ZP I Art. 52 und der Streit darum (IKRK Regel 10), Ermittlungskommission nach Art. 90 (2017, 2024), Res. 2286 und SHCC 2026, AOAV zu israelischen Selbstuntersuchungen, UN-Ausschuss 2015 · Stöbe als Stimme |
 | 09.12.2026 | [[Adama Dieng und Jens Stappenbeck — Wie ein Voelkermord verhindert werden kann#Nachbesprechung\|Adama Dieng und Jens Stappenbeck — Wie ein Völkermord verhindert werden kann]] | Neue Frage *Lässt sich Völkermord verhüten?*: Early Warning Project (26 von 38, zwanzig Fehlalarme je Treffer), Meyer & Otto 2016, Harff 2003, Krain 1997/2012, Levinger 2016, Straus 2015, Hultman u. a. 2013, Fjelde u. a. 2018, Crossley 2013, Bosnien 2007 und Myanmar 2026 · Wer setzt es durch: Libyen und die Schutzverantwortung (Kuperman 2013, S/PV.6627, Gifkins 2015, Responsibility while Protecting). Tagesnote Gedenktag für die Opfer von Völkermord |
-
+| 10.12.2026 | [[MONITOR — Irankrieg und das Ende des Völkerrechts#Nachbesprechung\|MONITOR — Irankrieg und das Ende des Völkerrechts]] | Zwei neue Fragen. *Hilft es, den Bruch zu benennen?*: Merz' Wortlaut, Baerbock, Sánchez/Macron/Starmer, Res. 2817, GIGA-Umfrage; Hafner-Burton 2008, Zhou u. a. 2022, Terman & Voeten 2017, Deitelhoff & Zimmermann 2018, Panke & Petersohn 2011, Percy & Sandholtz 2022, Schmidt & Sikkink 2019, Eisentraut 2024, Lawson & Zarakol 2023. *Wann darf ein Staat zuerst schlagen?*: Caroline, Osirak/Res. 487, NSS 2002, Chatham House (Wilmshurst 2006), Braut-Hegghammer 2011, US-Brief und State-Department-Memo 2026, Herdegen |
 ---
 
 ## Verbindungen
