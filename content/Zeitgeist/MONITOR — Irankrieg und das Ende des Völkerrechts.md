@@ -31,7 +31,7 @@ description: "Nicht die Verletzung ist neu — die gab es immer. Neu ist das Sch
 </details>
 
 > [!abstract] Worum es geht
-> Am 28. Februar 2026 bombardierten die USA und Israel den Iran — 900 Luftangriffe in 12 Stunden, Khamenei getötet, rund 1.300 zivile Opfer. Dass das ein Völkerrechtsbruch ist, steht für Völkerrechtler Kai Ambos außer Frage. Was ihn und die gesamte Völkerrechtscommunity erschüttert, ist etwas anderes: Die Trump-Regierung braucht keine Rechtfertigung mehr. Kein Sicherheitsrat, keine Vollversammlung, kein Versuch einer juristischen Begründung — nur der Satz: *„Es ist mir schlicht egal."* Frankreich, Spanien und Großbritannien nennen das beim Namen. Deutschland spricht von einem „völkerrechtlichen Dilemma".
+> Am 28. Februar 2026 bombardierten die USA und Israel den Iran — 900 Luftangriffe in 12 Stunden, Khamenei getötet, rund 1.300 zivile Opfer. Dass das ein Völkerrechtsbruch ist, steht für Völkerrechtler Kai Ambos außer Frage. Was ihn und die gesamte Völkerrechtscommunity erschüttert, ist etwas anderes: Die Trump-Regierung braucht keine Rechtfertigung mehr. Kein Sicherheitsrat, keine Vollversammlung, kein Versuch einer juristischen Begründung. Ambos fasst ihre Haltung in ein Wort, das er nicht ganz ausspricht: *„Sch… egal.“* Frankreich, Spanien und Großbritannien nennen das beim Namen. Deutschland spricht von einem „völkerrechtlichen Dilemma".
 
 Quelle: [MONITOR studioM — WDR/ARD](https://www.youtube.com/watch?v=UW9QwrPSuP0), aufgezeichnet 10.03.2026
 
@@ -43,7 +43,7 @@ Quelle: [MONITOR studioM — WDR/ARD](https://www.youtube.com/watch?v=UW9QwrPSuP
 > Das Format: öffentlich-rechtlicher Qualitätsjournalismus — liberal, kritisch gegenüber Regierungshandeln, nicht staatsnah. Spektrum: linksliberal/progressiv.
 
 > [!quote] Kernthese
-> *„Das Entsetzen der Völkerrechtscommunity ist nicht so sehr die eigentliche Verletzung — die hat es schon immer gegeben — sondern dieser Disregard vor International Law. Es ist mir schlicht egal."* — Kai Ambos über die Trump-Regierung
+> *„Das Entsetzen der Völkerrechtscommunity ist ja gar nicht so sehr die eigentliche Verletzung, die hat es schon immer gegeben, auch im Bush-Krieg, aber ist dieser absolute Disregard von International Law. Also es ist mir, ich kann das Wort gar nicht, Sch… egal. Also es ist eine völlige Nichtbeachtung, und es geht nur um reine Machtpolitik.“* — Kai Ambos über die Haltung der Trump-Regierung, die er hier in ihrer Rolle spricht
 
 ---
 
@@ -213,7 +213,7 @@ Mausfeld: Eliten setzen Meinungskorridore. Hier konkret sichtbar: Merz kann nich
 Arendt dachte nach dem Holocaust darüber nach, wie juristische Ordnung überhaupt funktionieren kann, wenn Staaten sie brechen. Ambos sitzt 2026 genau in dieser Frage: Ein Völkerrecht, das von der mächtigsten Demokratie der Welt einfach ignoriert wird — was bedeutet das noch?
 
 ### → [[Denker/Götz Aly — Wie konnte das geschehen]]
-Aly analysiert Bedingungen, unter denen Rechtsbruch normalisiert wird. Ambos beobachtet genau das: Der Irak-Krieg wurde noch verhandelt. Heute gibt es nicht mal mehr den Versuch einer Rechtfertigung — nur noch „SCH-egal."
+Aly analysiert Bedingungen, unter denen Rechtsbruch normalisiert wird. Ambos beobachtet genau das: Der Irak-Krieg wurde noch verhandelt. Heute gibt es nicht mal mehr den Versuch einer Rechtfertigung — nur noch ein „Sch… egal“, wie Ambos die Haltung zusammenfasst.
 
 ### → [[Zeitgeist/Andreas Kemper — Technofaschismus und die AfD]]
 Kemper und Ambos beschreiben verwandte Phänomene: Kemper die Erosion demokratischer Normen durch Tech-Kapital und Rechtspopulismus im Innern; Ambos die Erosion völkerrechtlicher Normen durch dieselben Akteure (Trump, Musk) nach außen. Zwei Seiten derselben Entwicklung.
@@ -312,3 +312,8 @@ Netanyahu aktiviert die Bodentruppen-Logik öffentlich auf 60 Minutes — die po
 ### → [[Dahlmann und Kuhle — Senkt KI die Hemmschwelle zum Krieg]]
 
 Derselbe Befund aus der Regulierungsperspektive: Das humanitäre Völkerrecht gilt, aber niemand erzwingt es. Die re:publica-Debatte vermisst die politische Ächtung schon geschehener KI-Einsätze — Dahlmann nennt den Iran-Krieg als Wendepunkt ihrer eigenen Antwort.
+
+---
+
+> [!note] Korrekturnotiz, 10.12.2026
+> Im Aufmacher stand, die Trump-Regierung habe nur noch „den Satz: ‚Es ist mir schlicht egal‘“. Das war falsch zugeschrieben und falsch zitiert. Den Satz sagt Kai Ambos, er spricht ihn in der Rolle der Regierung und bricht beim Wort ab: „Sch… egal“, gemeint ist scheißegal. Das „schlicht“ hatten wir hinzugefügt. Aufmacher und Zitat folgen jetzt dem Ton (bei 36:05, neu abgeschrieben). Die erste Fassung ist inzwischen auch anderswo zitiert worden.

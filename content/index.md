@@ -44,7 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Rund 310.000 Menschen arbeiten in Deutschland in Werkstätten für Menschen mit Behinderung, für im Schnitt 224 Euro im Monat. Eine Doku fragt, wer hier eigentlich vor wem geschützt wird.
 
-> → *14 weitere in* [[Zeitgeist]]
+> → *1 weitere in* [[Zeitgeist]]
 
 ### Denker
 
@@ -88,10 +88,6 @@ Die Gedankenwelten (luc)
 >
 > Von endlichen Mitteln unendlichen Gebrauch machen: Mausfeld sieht im Geist, der sich von starren Instinkten löste, die Quelle von Kunst und Krieg. Was die Forschung darüber weiß und wo sie widerspricht.
 
-> **02.12.** — [[Geistesblitz/Harald Meller und Kai Michel — Im Herzen der Macht|Harald Meller und Kai Michel — Im Herzen der Macht]]
->
-> Himmler suchte den ersten König der Deutschen und bekam den Schädel einer Stiftsdame. Was Gräber, Zähne und alte DNA über die Ottonen verraten, die sich nie als Deutsche sahen.
-
 ### Panorama
 
 > **09.12.** — [[Panorama/Was kann das Voelkerrecht|Was kann das Völkerrecht?]]
@@ -114,7 +110,7 @@ Die Gedankenwelten (luc)
 >
 > Ein Schemel in der Ecke, eine Empfehlung nach der vierten Klasse, eine Ziffer unter der Klassenarbeit, ein Handy in der Tasche: Fünf offene Fragen dazu, was Schule aus Kindern macht, und die Stimmen, die sich an ihnen reiben.
 
-> → *12 weitere in* [[Panorama]]
+> → *7 weitere in* [[Panorama]]
 
 ### Gedanken
 
