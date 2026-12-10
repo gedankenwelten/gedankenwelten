@@ -1008,6 +1008,15 @@ Deploy. Bei jeder neuen Note, auch Gedanken und Panoramen, sobald Zitate, Namen,
 stehen. Eine im selben Lauf neu angelegte Vita prüft derselbe Agent mit. Gilt nicht für Modernisierungen (dort gibt es
 Fremden-Test und Fremdblick) und nicht für reine Korrekturen.
 
+**Erst das Tor (seit 10.12.2026, Andreas):** `bash .claude/scripts/fable_tor.sh`. Fable ist teuer. Die Woche hat
+sieben Tage, also stehen pro Tag rund 14 % des Wochenkontingents zur Verfügung; Reset ist freitags um 01:00. Liegt der
+Wochenverbrauch über der Linie, die bis jetzt erlaubt wäre, antwortet das Tor `nein`: Dann fällt Fable weg, damit für
+den Rest der Woche genug bleibt, und **Sonnet** prüft nach demselben Auftrag (`model: "sonnet"`): ein anderes Modell
+als das schreibende Opus, mit anderen blinden Flecken, und günstiger (Andreas, 10.12.2026). Das gilt für jede Arbeit an einer
+Note, auch wenn Andreas Fable für eine Modernisierung ausdrücklich wünscht; dann sagen, dass das Tor zu ist, und Sonnet
+nehmen. Im Log vermerken: „Zweite Kontrolle (Sonnet, Fable-Tor zu: Woche x % über y %): n Funde, davon m getragen“.
+So sammeln wir bis 18.12. auch, was Sonnet findet, und können beide Modelle vergleichen.
+
 **Wie:** ein frischer Agent mit `model: "fable"` (Agent-Tool, `subagent_type: general-purpose`), kein Fork. Er bekommt
 nur, was ein Fremder bekäme: die fertige Note, das Transkript (VTT und TXT, bei Namen die VTT), die Sprecher-Datei,
 falls es eine gibt, und eine neue Vita. **Keine Absicht, keine Arbeitsnotizen, keine Befunde aus Sherlock oder Fremdblick

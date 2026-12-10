@@ -199,7 +199,7 @@ Ambedkars Status-vor-Ökonomie-Argument (der arme Brahmane bleibt oben) beschrei
 
 ### → [[Denker/Carel van Schaik und Kai Michel — Die drei Naturen des Menschen|Carel van Schaik & Kai Michel — Die drei Naturen des Menschen]]
 
-„Kaste ist ein Geisteszustand, kein Stacheldraht — der Feind ist das Skript, nicht der Schauspieler" trifft van Schaiks Befund, dass Herrschaftshierarchie dem Menschen nicht eingeschrieben, sondern kulturell übergestülpt ist. Beide zeigen dieselbe Umkehr an der Religion: Aus einer Befreiungsbotschaft wird die hierarchischste Institution — dort die Kirche, hier der Brahmanismus.
+„Kaste ist ein Geisteszustand, kein Stacheldraht“, und der Feind ist, so unsere Zuspitzung, das Skript, nicht der Schauspieler. Das trifft van Schaiks und Michels Befund, dass Herrschaftshierarchie dem Menschen nicht eingeschrieben, sondern kulturell übergestülpt ist. Bei der Religion gehen die Wege auseinander: Van Schaik und Michel erzählen, wie aus der Befreiungsbotschaft Jesu eine Herrschaftskirche wurde; Ambedkar verlässt eine Herrschaftsordnung und sucht im Buddhismus die Befreiung.
 
 ### → [[Denker/Eva von Redecker — Dieser Drang nach Härte|Eva von Redecker — Dieser Drang nach Härte]]
 
