@@ -33,7 +33,7 @@ Quelle: [Iran-Forscherin Diba Mirzaei zum Irankrieg & zur Geschichte — Jung & 
 > *Jung & Naiv* ist spendenfinanziert und werbefrei — einer der wichtigsten deutschsprachigen Interview-Podcasts. Unterstützenswert: [jungundnaiv.de](https://www.jungundnaiv.de/)
 
 > [!info] Wer spricht?
-> **Diba Mirzaei** ist Politikwissenschaftlerin und Iran-Forscherin am GIGA-Institut Hamburg (German Institute for Global and Area Studies) sowie Doktorandin an der Universität Hamburg. Ihre Dissertation analysiert Irans Außenpolitik gegenüber Saudi-Arabien unter dem Schah (1968–1979) — Frage: Wie autonom war der Schah gegenüber den USA? Zuvor arbeitete sie im Deutschen Auswärtigen Amt (Humanitäre Hilfe, 2018–2020) und war Zahedi Family Fellow an der Stanford University (Herbst 2025). Iranische Wurzeln, in Hamburg aufgewachsen. Bezeichnet sich selbst lieber als „Forscherin" denn als „Expertin" — weil Forschen fundiertere Selbstdaten bedeutet als bloße Sprechfähigkeit.
+> **Diba Mirzaei** ist Politikwissenschaftlerin und Iran-Forscherin am GIGA-Institut Hamburg (German Institute for Global and Area Studies) sowie Doktorandin an der Universität Hamburg. Ihre Dissertation analysiert Irans Außenpolitik gegenüber Saudi-Arabien unter dem Schah (1968–1979) — Frage: Wie autonom war der Schah gegenüber den USA? Zuvor arbeitete sie im Deutschen Auswärtigen Amt (Humanitäre Hilfe, 2018–2020) und war Zahedi Family Fellow an der Stanford University (Herbst 2025). In Iran geboren, aufgewachsen in Dresden und Hamburg. Bezeichnet sich selbst lieber als „Forscherin" denn als „Expertin" — weil Forschen fundiertere Selbstdaten bedeutet als bloße Sprechfähigkeit.
 
 ---
 
@@ -86,7 +86,7 @@ Mirzaei: Das Narrativ war nicht erfunden — die westliche Unterstützung für d
 
 **Golfstaaten in einer Zwickmühle:** Seit dem 7. Oktober 2023 sehen viele Golfstaaten Israel als größere Bedrohung als den Iran — Stichwort „Großisrael". Wenn sie ihre Basen oder ihren Luftraum für Angriffe auf Iran zur Verfügung stellen, riskieren sie, israelische Hegemonie zu stärken, die letztlich auch sie bedroht.
 
-**Steinmeier:** Nannte den Iran-Krieg öffentlich völkerrechtswidrig — eine klare Ohrfeige gegen die Bundesregierung. Mirzaei: Iranische Staatsmedien werden berichten, aber dem wenig Gewicht geben. Eher instrumentell nutzbar: *„Selbst die Deutschen sagen, es ist völkerrechtswidrig"* — Legitimationsgenerator für das Regime.
+**Steinmeier:** Nannte den Iran-Krieg öffentlich völkerrechtswidrig — eine klare Ohrfeige gegen die Bundesregierung. Mirzaei: Iranische Staatsmedien werden berichten, aber dem wenig Gewicht geben. Sie könne sich aber vorstellen, dass das Regime es für sich nutzt: *„Guck mal, jetzt sogar die Deutschen sprechen davon, dass es völkerrechtswidrig ist."*
 
 ---
 

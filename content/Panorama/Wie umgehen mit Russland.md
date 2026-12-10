@@ -214,7 +214,7 @@ Die Bevölkerungen sind kühler als ihre Regierungen. In 38 afrikanischen Lände
 - **[[Vijay Prashad — Marxismus als Methode#Der Globale Süden als Subtraktion|Vijay Prashad]]:** Den Süden eint die Einsicht, dass das vom Norden gebaute Weltsystem für ihn nicht funktioniert; Russland hält er für zu schwach, um ein Pol zu sein — und argumentiert an dessen Krieg elegant vorbei.
 - **[[Torsten Heinrich — Die NATO-Luege und wie aus Funken Rechtfertigung wird#Whataboutism, die alte sowjetische Taktik|Torsten Heinrich]]:** Das Doppelmoral-Argument ist eine alte sowjetische Technik, dem Gegenüber das Recht zur Kritik zu nehmen: „Bei uns läuft einiges falsch. Es ändert aber nichts dran, was auf der anderen Seite ist.“
 - **[[Felwine Sarr - Gehoert Afrika die Zukunft#China und die Verträge — Beziehung statt Rettung|Felwine Sarr]]:** Afrika als Subjekt, weder antiwestlich noch prochinesisch: Verhandlungsmacht aufbauen und faire Verträge schließen — „China wie Westeuropa“ gegenüber, Russland eingeschlossen.
-- **[[MONITOR — Irankrieg und das Ende des Völkerrechts#Erosion des Völkerrechts — oder nur eine schwierige Phase|Diba Mirzaei]]:** „Bei Russland sagen wir klar ‚Völkerrechtsbruch‘. Beim Iran heißt es plötzlich ‚kompliziert‘. Das spüren die Menschen.“
+- **[[MONITOR — Irankrieg und das Ende des Völkerrechts#Ist das Völkerrecht am Ende?|Diba Mirzaei]]:** Sie habe das Gefühl, die Menschen durchschauten es: „dass wir im Russland-Kontext … zu Recht sagen, das ist ein Völkerrechtsbruch. Und wenn jetzt der Iran quasi völkerrechtswidrig angegriffen wird, dann sagen wir, das ist kompliziert.“
 
 <details><summary>Weitere Stimmen (8)</summary>
 

@@ -1709,3 +1709,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Peter Rösch
 **Status:** ✓ Vollanalyse → [[DenkerVita/Peter Rösch]]
+
+## Diba Mirzaei
+**Status:** ✓ Vollanalyse → [[DenkerVita/Diba Mirzaei]]
