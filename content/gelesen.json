@@ -10,13 +10,13 @@
   },
   {
    "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-   "leser": 110,
-   "aufrufe": 128
+   "leser": 111,
+   "aufrufe": 129
   },
   {
    "pfad": "/DenkerVita/Mark-Reicher",
-   "leser": 80,
-   "aufrufe": 87
+   "leser": 81,
+   "aufrufe": 88
   },
   {
    "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
@@ -56,7 +56,7 @@
   {
    "pfad": "/Denker/Platon-Das-Höhlengleichnis",
    "leser": 23,
-   "aufrufe": 30
+   "aufrufe": 31
   },
   {
    "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
@@ -219,11 +219,6 @@
    "aufrufe": 5
   },
   {
-   "pfad": "/DenkerVita/Albert-Camus",
-   "leser": 5,
-   "aufrufe": 5
-  },
-  {
    "pfad": "/DenkerVita/Andreas-Schmitz",
    "leser": 5,
    "aufrufe": 5
@@ -255,6 +250,11 @@
   },
   {
    "pfad": "/Geistesblitz/Christian-Bauckhage-KI-Agenten-10,-Schon-wieder-Dekaden-vergangen",
+   "leser": 5,
+   "aufrufe": 5
+  },
+  {
+   "pfad": "/Geistesblitz/Christian-Bauckhage-KI-Wir-haben-noch-gar-nichts-gesehen",
    "leser": 5,
    "aufrufe": 5
   },
@@ -340,23 +340,13 @@
     },
     {
      "pfad": "/DenkerVita/Jan-Keno-Janssen",
-     "leser": 9,
-     "aufrufe": 9
+     "leser": 8,
+     "aufrufe": 8
     },
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
-     "leser": 8,
+     "leser": 7,
      "aufrufe": 14
-    },
-    {
-     "pfad": "/Geistesblitz/Christian-Bauckhage-Schon-wieder-Dekaden-vergangen",
-     "leser": 7,
-     "aufrufe": 10
-    },
-    {
-     "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-     "leser": 7,
-     "aufrufe": 8
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
@@ -371,6 +361,16 @@
     {
      "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
      "leser": 7,
+     "aufrufe": 7
+    },
+    {
+     "pfad": "/Geistesblitz/Christian-Bauckhage-Schon-wieder-Dekaden-vergangen",
+     "leser": 6,
+     "aufrufe": 9
+    },
+    {
+     "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
+     "leser": 6,
      "aufrufe": 7
     },
     {
@@ -549,6 +549,11 @@
      "aufrufe": 2
     },
     {
+     "pfad": "/Geistesblitz/Tobias-Ruether-Wie-Sucht-im-Gehirn-entsteht",
+     "leser": 2,
+     "aufrufe": 2
+    },
+    {
      "pfad": "/Panorama/Das-Glueck-des-Schmieds",
      "leser": 2,
      "aufrufe": 2
@@ -570,6 +575,11 @@
     },
     {
      "pfad": "/Zeitgeist/Constanze-Kurz-Stochastischer-Papagei,-Chatkontrolle-und-Palantir",
+     "leser": 2,
+     "aufrufe": 2
+    },
+    {
+     "pfad": "/Zeitgeist/Heiner-Flassbeck-Die-Wahrheit-ueber-Staatsschulden",
      "leser": 2,
      "aufrufe": 2
     },
@@ -597,16 +607,6 @@
      "pfad": "/Zeitgeist/Tom-Krebs-Kapital-und-Krise",
      "leser": 2,
      "aufrufe": 2
-    },
-    {
-     "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
-     "leser": 2,
-     "aufrufe": 2
-    },
-    {
-     "pfad": "/Zeitgeist/Grenzgaenger-Studios-Wie-Peter-Thiel-den-Westen-umbauen-will",
-     "leser": 1,
-     "aufrufe": 3
     }
    ]
   },
@@ -620,13 +620,13 @@
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 110,
-     "aufrufe": 128
+     "leser": 111,
+     "aufrufe": 129
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 80,
-     "aufrufe": 87
+     "leser": 81,
+     "aufrufe": 88
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
@@ -666,7 +666,7 @@
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
      "leser": 23,
-     "aufrufe": 30
+     "aufrufe": 31
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
@@ -829,11 +829,6 @@
      "aufrufe": 5
     },
     {
-     "pfad": "/DenkerVita/Albert-Camus",
-     "leser": 5,
-     "aufrufe": 5
-    },
-    {
      "pfad": "/DenkerVita/Andreas-Schmitz",
      "leser": 5,
      "aufrufe": 5
@@ -865,6 +860,11 @@
     },
     {
      "pfad": "/Geistesblitz/Christian-Bauckhage-KI-Agenten-10,-Schon-wieder-Dekaden-vergangen",
+     "leser": 5,
+     "aufrufe": 5
+    },
+    {
+     "pfad": "/Geistesblitz/Christian-Bauckhage-KI-Wir-haben-noch-gar-nichts-gesehen",
      "leser": 5,
      "aufrufe": 5
     },
@@ -930,8 +930,8 @@
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 193,
-     "aufrufe": 208
+     "leser": 194,
+     "aufrufe": 209
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
@@ -955,8 +955,8 @@
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 110,
-     "aufrufe": 128
+     "leser": 111,
+     "aufrufe": 129
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
@@ -1001,7 +1001,7 @@
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
      "leser": 30,
-     "aufrufe": 37
+     "aufrufe": 38
     },
     {
      "pfad": "/DenkerVita/Hartmut-Rosa",
@@ -1214,9 +1214,9 @@
      "aufrufe": 12
     },
     {
-     "pfad": "/DenkerVita/Dirk-Specht",
+     "pfad": "/DenkerVita/Kerstin-Paschke",
      "leser": 10,
-     "aufrufe": 10
+     "aufrufe": 12
     }
    ]
   },
@@ -1235,8 +1235,8 @@
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 193,
-     "aufrufe": 208
+     "leser": 194,
+     "aufrufe": 209
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
@@ -1260,8 +1260,8 @@
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 110,
-     "aufrufe": 128
+     "leser": 111,
+     "aufrufe": 129
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
@@ -1306,7 +1306,7 @@
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
      "leser": 30,
-     "aufrufe": 37
+     "aufrufe": 38
     },
     {
      "pfad": "/DenkerVita/Hartmut-Rosa",
@@ -1519,9 +1519,9 @@
      "aufrufe": 12
     },
     {
-     "pfad": "/DenkerVita/Dirk-Specht",
+     "pfad": "/DenkerVita/Kerstin-Paschke",
      "leser": 10,
-     "aufrufe": 10
+     "aufrufe": 12
     }
    ]
   },
@@ -1535,13 +1535,13 @@
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 84,
-     "aufrufe": 84
+     "leser": 85,
+     "aufrufe": 85
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 72,
-     "aufrufe": 72
+     "leser": 73,
+     "aufrufe": 73
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
@@ -1754,6 +1754,11 @@
      "aufrufe": 3
     },
     {
+     "pfad": "/Geistesblitz/Christian-Bauckhage-KI-Wir-haben-noch-gar-nichts-gesehen",
+     "leser": 3,
+     "aufrufe": 3
+    },
+    {
      "pfad": "/Zeitgeist/Jan-Keno-Janssen-Nvidia-Tokenextremismus",
      "leser": 3,
      "aufrufe": 3
@@ -1809,22 +1814,17 @@
      "aufrufe": 3
     },
     {
+     "pfad": "/Zeitgeist/Heiner-Flassbeck-Die-Wahrheit-ueber-Staatsschulden",
+     "leser": 3,
+     "aufrufe": 3
+    },
+    {
      "pfad": "/Zeitgeist/Martin-Andree-Monopole-zerstoeren-unsere-Demokratie",
      "leser": 3,
      "aufrufe": 3
     },
     {
      "pfad": "/DenkerVita/Ulf-Poschardt",
-     "leser": 3,
-     "aufrufe": 3
-    },
-    {
-     "pfad": "/DenkerVita/Dietmar-Dath",
-     "leser": 3,
-     "aufrufe": 3
-    },
-    {
-     "pfad": "/Spuren/Zurueck-in-die-EU-wer-kehrt-zurueck",
      "leser": 3,
      "aufrufe": 3
     }

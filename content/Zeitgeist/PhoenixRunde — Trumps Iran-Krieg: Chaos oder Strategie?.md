@@ -19,6 +19,16 @@ aliases:
 
 # PhoenixRunde — Trumps Iran-Krieg: Chaos oder Strategie?
 
+![[assets/PhoenixRunde-Trumps-Iran-Krieg-Chaos-oder-Strategie-banner.jpg|Lithografie in Grau und Sepia: Am Bug eines großen Kriegsschiffs hält ein Kapitän eine Karte, hinter ihm zeigen Matrosen in alle Richtungen. Davor spannt ein Mann in einem kleinen Ruderboot eine Kette quer über die Meerenge, dahinter warten Tanker, auf dem Felsen schaut einer durchs Fernrohr.|1200]]
+
+<details><summary>🎨</summary>
+
+**Honoré Daumier** — Lithografie, Kreide auf Stein, schwere schwarze Schatten, die politische Satire des 19. Jahrhunderts, die ernst bleibt. Daumier, weil die Runde fragt, ob hinter dem Lärm ein Plan steht: Das große Schiff hat alle Macht und keinen Kurs, der kleine Mann im Boot hält mit einer Kette die ganze Meerenge, und auf dem Felsen wartet einer, der Zeit hat.
+
+*Prompt:* Wide banner in the style of Honoré Daumier, 19th-century lithograph: crayon on stone, heavy black tonal shading, grainy paper texture, satirical but serious. Left: the bow of a huge grey warship; on its deck a stout captain in a long coat, seen in profile, holds a sea chart upside down and grips the ship's wheel; a few sailors stand behind him seen only from behind, dark coats and caps, each arm pointing in a different direction. Right: a narrow rocky strait between two cliffs; a lean old ferryman in a tiny rowing boat calmly holds a thin chain stretched across the water from cliff to cliff, closing the passage. Behind the chain a long line of oil tankers waits motionless. On the two cliff tops, two small distant figures with telescopes watch, patient. Muted sepia, grey and black, one pale ochre wash on the sky. No text, no signature, no monogram, faces not visible.
+
+</details>
+
 Quelle: [phoenixRunde — Trumps Iran-Krieg - Chaos oder Strategie? (25. März 2026)](https://www.youtube.com/watch?v=qWZxskne9J8)
 
 > [!info] Wer spricht?
