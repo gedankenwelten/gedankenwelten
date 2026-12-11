@@ -28,6 +28,10 @@ Die Gedankenwelten (luc)
 >
 > Trump fliegt zu Xi, nicht umgekehrt, und schon das ist die Botschaft. Am Vorabend des Gipfels streitet eine Runde, wer wen braucht, was Taiwan wert ist und wer die Regeln schreibt.
 
+> **11.12.** — [[Zeitgeist/PhoenixRunde — Trumps Iran-Krieg: Chaos oder Strategie?|PhoenixRunde — Trumps Iran-Krieg: Chaos oder Strategie?]]
+>
+> Vier Wochen Krieg, und Iran hält mit Hormus einen stärkeren Hebel als zuvor. Weiß Washington, was es mit diesem Krieg will? Und was hat Europa selbst versäumt?
+
 > **10.12.** — [[Zeitgeist/MONITOR — Irankrieg und das Ende des Völkerrechts|MONITOR — Irankrieg und das Ende des Völkerrechts?]]
 >
 > Der Bruch ist nicht neu, neu ist die Gleichgültigkeit danach. Am Ende ist das Völkerrecht trotzdem nicht, sagt Kai Ambos: Missachten können es sich nur die Großen leisten.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Ein grausames Regime und ein Angriff, der das Völkerrecht bricht: Für Cyrus Schayegh und Kamran Safiarian ist beides wahr. Offen bleibt, ob man mit diesem Regime noch reden darf.
 
-> **06.12.** — [[Zeitgeist/Claudia Kemfert — Ist die Abhängigkeit vom Öl unser Untergang? (Der Standard)|Claudia Kemfert — Ist die Abhängigkeit vom Öl unser Untergang? (Der Standard)]]
->
-> Für Claudia Kemfert ist fossile Energie eine Droge, und wer den Sprit verbilligt, hält die Sucht am Laufen. Mitten im Ölschock des Iran-Kriegs rät sie zum Entzug statt zum Tankrabatt.
-
-> → *1 weitere in* [[Zeitgeist]]
+> → *2 weitere in* [[Zeitgeist]]
 
 ### Panorama
 

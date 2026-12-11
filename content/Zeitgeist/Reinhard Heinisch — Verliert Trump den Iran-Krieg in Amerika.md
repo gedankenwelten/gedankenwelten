@@ -205,7 +205,7 @@ Koschi bestätigt Heinischs These in Echtzeit: Hegseth als gezielter Sündenbock
 Trumps Privatvideo ist die stärkste empirische Bestätigung von Heinischs These: Trump gibt offen zu, dass Krieg Sozialabbau bedeutet — Childcare, Medicaid, Medicare. Die 180°-Kehrtwende gegenüber den Wahlkampfversprechen ist nun dokumentiert.
 
 ### → [[PhoenixRunde — Trumps Iran-Krieg: Chaos oder Strategie?]]
-Komplementär zu Heinisch: Während Heinisch Trumps innenpolitischen Vertrauensverlust analysiert, zeigt die PhoenixRunde (Jäger, Reinicke) die strategische Ahnungslosigkeit von außen. Kernbefund deckungsgleich: MAGA-Basis bröckelt durch Benzinpreise und Versprechen-Bruch. Fathollah-Nejad: „Netanjahu träumt seit 40 Jahren davon. Iran bereitet sich seit 45 Jahren vor. Nur Trump hat keine Strategie."
+Heinisch beschreibt Trumps Vertrauensverlust von innen, die phoenix-Runde eine Woche später den Krieg von außen. Marina Kormbaki nennt dort die gebrochenen Versprechen an der Zapfsäule und ist, wie Heinisch, nicht sicher, ob die Basis schon abrückt. Andreas Reinicke fasst die Lage so: Netanjahu träume seit 40 Jahren von diesem Angriff, der Iran bereite sich seit 45 Jahren darauf vor, „nur Trump hat keine Strategie“.
 
 ### → [[Staiy — News Machtmissbrauch CDU CSU (25.03.2026)]]
 STAIY teilt Heinischs Einschätzung: Bodentruppen im Iran wären Trumps politisches Ende — *sofern* es noch faire Wahlen gibt. Aktuelles Lagebild (25.03.2026) bestätigt Heinischs These vom innenpolitischen Kontrollverlust.
