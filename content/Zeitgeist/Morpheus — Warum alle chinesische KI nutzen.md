@@ -261,7 +261,7 @@ Tooze zeigt, wie das Pentagon Anthropic zur bedingungslosen Kooperation zwang. M
 
 ### → [[PhoenixRunde — Machtpoker in Peking, Trump trifft Xi]]
 
-Die PhoenixRunde nennt KI-Regulierung als eine der ungelösten Fragen des Gipfels. Morpheus liefert das technische Substrat: "Deliberate Industrial Scale Campaigns" zum Abgreifen westlicher KI-Systeme ist exakt das, was Xi Trump als Verhandlungsmasse nicht auf den Tisch legt.
+Am Vorabend von Trumps Peking-Besuch zählt Marina Kormbaki die Regulierung künstlicher Intelligenz zu den heiklen Fragen, für die der Gipfel nicht vorbereitet sei. Diese Note zeigt einen Teil des Streits, der dahinter liegt.
 
 ### → [[Markus Gabriel — KI als Resonanzfeld und Mu (scobel)]]
 

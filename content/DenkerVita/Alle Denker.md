@@ -92,6 +92,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## B
 
+**[[DenkerVita/Klaus Brinkbäumer|Klaus Brinkbäumer]]** — Autor und Moderator, 2015–2018 Chefredakteur des SPIEGEL, mit Rieke Havertz im ZEIT-Podcast *OK, America?*; *Der amerikanische Albtraum. Faschismus made in USA* (2026); das Pendel der amerikanischen Demokratie schwingt vielleicht nicht mehr zurück
+
 **[[DenkerVita/Shida Bazyar|Shida Bazyar]]** — Schriftstellerin (*1988 in Hermeskeil), Deutscher Buchpreis 2026 für *Die Lücken*; erzählt die NS-Täter ihres Geburtsorts als gewöhnliche Menschen, die es so wollten, und das Schweigen, in das später auch Geflüchtete hineinziehen
 
 **[[DenkerVita/Hellmut Becker|Hellmut Becker]]** — Jurist und Bildungspolitiker (1913–1993), Gründungsdirektor des Max-Planck-Instituts für Bildungsforschung, Gesprächspartner Adornos in *Erziehung zur Mündigkeit*; kritisierte die „verwaltete Schule“ und die Dreigliederung, verschwieg öffentlich seine NSDAP-Mitgliedschaft und förderte Gerold Becker weiter, nachdem er von einem Übergriff wusste
@@ -451,6 +453,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Julie Pagis|Julie Pagis]]** — Soziologin CNRS/IRIS-EHESS; Mai 68 und charismatische Herrschaft; Herrschaft vs. Beherrschen, biographische Sackgasse
 
 **[[DenkerVita/Julia Friedrichs|Julia Friedrichs]]** — Preisgekrönte Journalistin und Dokumentarfilmerin (ARD, ZDF, Die Zeit); Gründerin Tell Me Why; Autorin *Crazy Rich*; Kategorienfehler Einkommen vs. Vermögen, Steuervermeidungsindustrie, Parallelgesellschaft der Überreichen
+
+**[[DenkerVita/Thomas Jäger|Thomas Jäger]]** — Politikwissenschaftler, Lehrstuhl für Internationale Politik und Außenpolitik an der Universität zu Köln; *Das Ende des amerikanischen Zeitalters* (2019); Globalisierung war für den Westen Zweck, für Peking und Moskau Mittel; Europas Demokratien bestehen nur im Bündnis mit den USA fort
 
 **[[DenkerVita/Juergen Habermas|Jürgen Habermas]]** — Philosoph, Frankfurt School; Kommunikatives Handeln, Diskursethik, herrschaftsfreier Diskurs, Kolonialisierung der Lebenswelt, Historikerstreit
 
@@ -1048,7 +1052,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 - [[DenkerVita/Arne Semsrott|Arne Semsrott]] — Journalist, Aktivist, Projektleiter FragDenStaat; Pressefreiheit, Informationsfreiheit, Anti-Rechtsextremismus
 - [[DenkerVita/Arthur Schopenhauer|Arthur Schopenhauer]] — Philosoph; Blinder Wille zum Leben, sechsfaches Leiden, Mitleid als Moralbasis
 - [[DenkerVita/Christian Jakob|Christian Jakob]] — Journalist taz; EU-Grenzen in Afrika, Geflüchtete als Akteure, Untergangsangst, Kulturkampf in Ministerien
-- [[DenkerVita/Frank Sieren|Frank Sieren]] — Journalist, China-Experte; 32 Jahre Peking, liberale Globalisierung als Mittel (nicht Zweck), Chinas strategische Klarheit
+- [[DenkerVita/Frank Sieren|Frank Sieren]] — Publizist, China-Experte, lebt seit 1994 in Peking; China innoviert, Pragmatismus statt Ideologie, Chinas Ruf nach mehr Mitbestimmung im Team mit dem globalen Süden
 - [[DenkerVita/Franz Kafka|Franz Kafka]] — Schriftsteller; Existenzielle Angewiesenheit, Totsagen als sozialer Tod, Seinszuspruch
 - [[DenkerVita/Maja Goepel|Maja Göpel]] — Politische Ökonomin; Systemwandel, planetare Grenzen, Narrative des Wandels, Scientists for Future
 - [[DenkerVita/Marie-Agnes Strack-Zimmermann|Marie-Agnes Strack-Zimmermann]] — FDP-Politikerin, MdEP; Europäische Verteidigungsautonomie, panneuropäische Allianzbildung

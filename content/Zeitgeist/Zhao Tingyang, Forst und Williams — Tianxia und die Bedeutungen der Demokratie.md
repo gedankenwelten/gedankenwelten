@@ -247,7 +247,7 @@ Dieser Vortrag zeigt Zhao in einem anderen Modus: nicht als Weltordnungstheoreti
 
 ### → [[Zeitgeist/PhoenixRunde — Machtpoker in Peking, Trump trifft Xi]]
 
-Xis Schweigen und Geduld im Gipfel ist Tianxia in Aktion: keine kurzfristigen Konzessionen, nur das große Bild. Was die PhoenixRunde als Chinas „strategische Überlegenheit" beschreibt, ist in Zhaos Kategorien die Logik eines Systems, das Koexistenz als Grundzustand und Konfrontation als Ausnahme versteht.
+Die Runde vor Trumps Peking-Besuch streitet darüber, was China in der Welt will. Frank Sieren hört den Ruf nach mehr Mitbestimmung, den viele Länder des Südens teilen, Thomas Jäger hält dagegen, China wolle die dominante Macht sein. Zhaos Tianxia, eine Ordnung, die bei der Koexistenz beginnt und Hegemonie ausschließt, ist ein Entwurf; ob Peking so denkt, sagt keine der beiden Notes.
 
 ### → [[Zeitgeist/Holy Koolaid — Amerikanische Propaganda 7 Formen]]
 

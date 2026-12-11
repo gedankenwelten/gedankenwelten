@@ -217,7 +217,7 @@ Redeckers Phantombesitz-Konzept (Machtansprüche, die sich durch vermeintliche E
 
 ### → [[Zeitgeist/PhoenixRunde — Machtpoker in Peking, Trump trifft Xi]]
 
-Konvergierende Diagnose: Die PhoenixRunde zeigt, wie Chinas Kalkül genau auf Trumps Schwäche durch den Irankrieg setzt — dasselbe, was Varoufakis als „Trump has lost everything" analysiert. Xi wartet gelassen ab, während die MAGA-Basis erodiert.
+Sieben Wochen später sitzt eine Runde bei phoenix und sieht Trump verunsichert und vom Iran-Krieg geschwächt zu Xi reisen. Ob China darauf setzt, ist dort umstritten: Kormbaki sieht in dem Krieg eine Gelegenheit für Peking aufzuholen, Sieren erinnert daran, dass die Blockade von Hormus auch China schadet.
 
 ### → [[Zeitgeist/Nachtsitzung — TheTrumpWeek Oelkrise, KI-Staatsfonds, Thiel|TheTrumpWeek — Ölkrise, KI-Staatsfonds, Thiels Abgang]]
 
