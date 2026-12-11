@@ -311,7 +311,7 @@ Cyrus Schayegh (Historiker, Genf) und Kamran Safiarian (ZDF-Journalist) — beid
 - [[Diba Mirzaei — Irankrieg & Geschichte (Jung & Naiv 815)]] — Iran-Forscherin mit historischer Tiefe; Perspektive auf Revolutionsgeschichte, IRGC, Golfstaaten-Dilemma und westliche Doppelstandards
 
 ### → [[PhoenixRunde — Trumps Iran-Krieg: Chaos oder Strategie?]]
-Vier Experten (Fathollah-Nejad, Reinicke, Jäger, Kormbaki) bestätigen Langes These: USA wissen was sie *im* Krieg wollen, nicht was sie *mit* dem Krieg wollen. Zusatz: Asymmetrischer Krieg Irans via Hormuz-Blockade, Bodentruppen-Szenarien, Ghalibaf als möglicher Verhandlungspartner. Iran sieht sich als strategischer Sieger.
+Wenige Tage später stellt die phoenix-Runde dieselbe Diagnose auf eigene Weise: Thomas Jäger sagt, die USA wüssten, was sie *im* Krieg erreichen wollen, aber nicht, was *mit* ihm; die Formel ist seine, nicht Langes. Zusatz: Asymmetrischer Krieg Irans via Hormuz-Blockade, Bodentruppen-Szenarien, Ghalibaf als möglicher Verhandlungspartner. Iran sieht sich als strategischer Sieger.
 
 ### → [[KoshiPolitik — Das perfide Spiel: Schuldzuweisungen in Trumps Amerika]]
 Koschi dokumentiert live, was Lange strategisch analysiert: Hegseth als Sündenbock, konservative Stimmen für den 25. Zusatzartikel, MAGA-Influencer die Trump "korruptesten Präsidenten aller Zeiten" nennen — Langes These vom Kontrollverlust in konkreten Ereignissen.

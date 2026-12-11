@@ -187,7 +187,7 @@ Münklers „postheroische Gesellschaft" erklärt, warum westliche Militärmacht
 
 ### → [[PhoenixRunde — Trumps Iran-Krieg: Chaos oder Strategie?]]
 
-„USA wissen, WAS sie im Krieg wollen, nicht WAS sie MIT dem Krieg wollen." Bundestalk bestätigt: Waffenstillstand ohne Verhandlungsziel = strategische Leere
+Thomas Jäger sagte im März, die USA wüssten, was sie *im* Krieg wollen, aber nicht, was *mit* ihm. Vier Wochen später ist die taz-Runde darüber uneins: Ulrike Herrmann sieht Ratlosigkeit, Karim El-Gawhary ein rationales Pokern um einen gesichtswahrenden Ausweg.
 
 ### → [[Ines Schwerdtner — Energiepreiskrise und das Versagen der Bundesregierung]]
 

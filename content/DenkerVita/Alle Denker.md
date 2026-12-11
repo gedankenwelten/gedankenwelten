@@ -314,6 +314,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Philipp Felsch|Philipp Felsch]]** — Kultur- und Wissenschaftshistoriker (HU Berlin); erzählt die Geschichte der Theorie, vom Merve-Verlag über Nietzsches Rettung bis Habermas
 
+**[[DenkerVita/Ali Fathollah-Nejad|Ali Fathollah-Nejad]]** — Deutsch-iranischer Politikwissenschaftler, Gründer des Center for Middle East and Global Order, Hertie School; *Iran – Wie der Westen seine Werte und Interessen verrät* (2025); am Verhandlungstisch fehlt die iranische Gesellschaft.
+
 ## G
 
 **[[DenkerVita/Franziska Goerlitz|Franziska Görlitz]]** — Juristin der Gesellschaft für Freiheitsrechte; Verfassungsbeschwerden gegen Palantir-Datenanalyse bei der Polizei, warnt vor Diensten mit operativen Befugnissen ohne wirksame Kontrolle
@@ -814,6 +816,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Peter Rösch|Peter Rösch]]** — Feinmechaniker aus Jena, Junge Gemeinde und Offene Arbeit (1953–2017); 1981 mit Matthias Domaschk festgenommen und Zeuge der Nacht in Gera, 1982 nach West-Berlin, Restaurator im Technikmuseum, Horch und Guck, Arbeitsgruppe zum Tod Domaschks
 
+**[[DenkerVita/Andreas Reinicke|Andreas Reinicke]]** — Diplomat, Botschafter a. D. in Damaskus und Tunis, EU-Sonderbeauftragter für den Nahost-Friedensprozess, seit 2021 Direktor des Deutschen Orient-Instituts; mit dem verhandeln, der entscheidet.
+
 ## S
 
 **[[DenkerVita/Kamran Safiarian|Kamran Safiarian]]** — Journalist und Politikwissenschaftler (*1969), deutsch-iranischer Reporter im ZDF-*heute journal*, Autor von *Pulverfass Iran* (2011); trennt das Regime von den Menschen und hält eine herbeigebombte Demokratie für unmöglich
@@ -1052,7 +1056,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 - [[DenkerVita/Arne Semsrott|Arne Semsrott]] — Journalist, Aktivist, Projektleiter FragDenStaat; Pressefreiheit, Informationsfreiheit, Anti-Rechtsextremismus
 - [[DenkerVita/Arthur Schopenhauer|Arthur Schopenhauer]] — Philosoph; Blinder Wille zum Leben, sechsfaches Leiden, Mitleid als Moralbasis
 - [[DenkerVita/Christian Jakob|Christian Jakob]] — Journalist taz; EU-Grenzen in Afrika, Geflüchtete als Akteure, Untergangsangst, Kulturkampf in Ministerien
-- [[DenkerVita/Frank Sieren|Frank Sieren]] — Publizist, China-Experte, lebt seit 1994 in Peking; China innoviert, Pragmatismus statt Ideologie, Chinas Ruf nach mehr Mitbestimmung im Team mit dem globalen Süden
+- [[DenkerVita/Frank Sieren|Frank Sieren]] — Publizist, China-Experte, lebt seit 1994 in Peking; der Westen hat Chinas Erfindungskraft verschlafen; China will Stabilität und mehr Mitbestimmung in der Weltordnung, nicht Demokratie in der Welt; Kritiker nennen ihn einen Apologeten
 - [[DenkerVita/Franz Kafka|Franz Kafka]] — Schriftsteller; Existenzielle Angewiesenheit, Totsagen als sozialer Tod, Seinszuspruch
 - [[DenkerVita/Maja Goepel|Maja Göpel]] — Politische Ökonomin; Systemwandel, planetare Grenzen, Narrative des Wandels, Scientists for Future
 - [[DenkerVita/Marie-Agnes Strack-Zimmermann|Marie-Agnes Strack-Zimmermann]] — FDP-Politikerin, MdEP; Europäische Verteidigungsautonomie, panneuropäische Allianzbildung

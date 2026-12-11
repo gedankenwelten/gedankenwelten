@@ -198,7 +198,7 @@ Beide Notes behandeln den Iran-Krieg als Bruch mit internationalem Recht; MONITO
 
 ### → [[PhoenixRunde — Trumps Iran-Krieg: Chaos oder Strategie?]]
 
-Die PhoenixRunde fragt nach Chaos vs. Strategie — Blumenthal/Hedges liefern eine klare (einseitige) Antwort: keine Trumpsche Strategie, sondern israelische Agenda. Direkte Gegenthese zum Chaos-Narrativ.
+Die phoenix-Runde fragt nach Chaos oder Strategie, und Andreas Reinicke antwortet dort selbst: Netanjahu und der Iran hätten eine Strategie, nur Trump nicht. Blumenthal und Hedges erzählen, wie diese israelische Strategie an Trump herangetragen worden sei; Belegtes und Vermutetes trennt der Faktencheck dieser Note.
 
 ### → [[Diba Mirzaei — Irankrieg & Geschichte (Jung & Naiv 815)]]
 

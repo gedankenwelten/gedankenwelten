@@ -1718,3 +1718,9 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Klaus Brinkbäumer
 **Status:** ✓ Vollanalyse → [[DenkerVita/Klaus Brinkbäumer]]
+
+## Ali Fathollah-Nejad
+**Status:** ✓ Vollanalyse → [[DenkerVita/Ali Fathollah-Nejad]]
+
+## Andreas Reinicke
+**Status:** ✓ Vollanalyse → [[DenkerVita/Andreas Reinicke]]

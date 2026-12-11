@@ -324,7 +324,7 @@ Quaschning zeigt, warum die Straße von Hormus ein so mächtiges Druckmittel ist
 
 ### → [[PhoenixRunde — Trumps Iran-Krieg: Chaos oder Strategie?]]
 
-Fathollah-Nejad (CMEG) bestätigt Mirzaeis Einschätzung: Iran als strategischer Sieger, Regime geschwächt aber nicht gebrochen, 80% Ablehnung in der Bevölkerung. Jäger/Reinicke ergänzen mit Bodentruppen-Szenarien und Golfstaaten-Analyse.
+Ali Fathollah-Nejad sieht das Regime in der phoenix-Runde als selbsternannten strategischen Sieger, geschwächt, aber nicht gebrochen, und sagt, über 80 Prozent der Bevölkerung lehnten es ab. Das schließt an Mirzaeis Befund an, dass der Apparat Enthauptungsschläge übersteht, so unsere Einordnung. Bodentruppen besprechen dort Jäger und Fathollah-Nejad, die Golfstaaten Reinicke und Fathollah-Nejad.
 
 ### → [[Zeitgeist/Max Blumenthal & Chris Hedges — Wie Israel Trump in den Krieg trieb]]
 

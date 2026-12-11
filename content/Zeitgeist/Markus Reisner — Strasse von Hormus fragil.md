@@ -136,7 +136,7 @@ Direkte Zwillingsnote: Der Bundestalk diskutiert Hormus als geopolitisches Risik
 
 ### → [[PhoenixRunde — Trumps Iran-Krieg: Chaos oder Strategie?]]
 
-Die Phoenix-Runde fragt „Chaos oder Strategie?" — Reisners Afghanistan-Vergleich beantwortet implizit: Es ist strukturelles Chaos, kein Plan.
+Die phoenix-Runde fragte im März „Chaos oder Strategie?“, und Thomas Jäger zog dort schon den Afghanistan-Vergleich. Reisners Satz, militärisch überlegen heiße nicht strategisch gewonnen, liest sich wie eine Antwort darauf, so unsere Einordnung.
 
 ### → [[Claudia Kemfert — Ist die Abhängigkeit vom Öl unser Untergang? (Der Standard)]]
 
