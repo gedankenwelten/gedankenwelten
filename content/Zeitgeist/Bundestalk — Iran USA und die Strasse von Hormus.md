@@ -219,7 +219,7 @@ Operation Freedom als innenpolitische Farce: Trump unterminiert am selben Tag se
 
 ### → [[Zeitgeist/PhoenixRunde — Machtpoker in Peking, Trump trifft Xi]]
 
-Der Bundestalk analysiert die Hormuz-Blockade als geopolitische Zäsur — die PhoenixRunde zeigt, wie genau diese Blockade Chinas Machtinstrument (Seltene Erden, Eisenbahnroute) und Trumps Schwäche im Xi-Gipfel bedingt. Mikro-Ökonomie und Makro-Geopolitik desselben Konflikts.
+Sieben Wochen später, am Vorabend von Trumps Peking-Besuch, ist die Meerenge noch immer zu. Marina Kormbaki nennt ihre Öffnung das größte Interesse deutscher Unternehmen, und Frank Sieren erklärt, warum die Blockade auch China trifft: Die Bahnverbindung über Zentralasien sei „kein wirklicher Ersatz“.
 
 ### → [[Ray Dalio — Der grosse Zyklus und die Rechnung Amerikas|Ray Dalio — Der große Zyklus und die Rechnung Amerikas]]
 

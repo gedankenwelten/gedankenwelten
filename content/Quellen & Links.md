@@ -2405,6 +2405,8 @@ tags:
 | **Sendung** | [phoenixRunde — Machtpoker in Peking: Trump trifft Xi](https://www.youtube.com/live/phyiRABRDmM) |
 | **Notiz** | [[Zeitgeist/PhoenixRunde — Machtpoker in Peking, Trump trifft Xi]] |
 | **Transkript** | `Gedankenwelten/Transkripte/PhoenixRunde_Trump_Xi_Transkript.txt` |
+| **Viten** | [[DenkerVita/Thomas Jäger]] · [[DenkerVita/Klaus Brinkbäumer]] (neu, 11.12.2026) |
+| **Sprecher** | am 11.12.2026 per Stimmabdruck zugeordnet (`sprecher_check.py stimmabdruck`) |
 
 ## B.R. Ambedkar — Kaste als Ontologie
 

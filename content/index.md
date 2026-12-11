@@ -24,6 +24,10 @@ Die Gedankenwelten (luc)
 
 ### Zeitgeist
 
+> **11.12.** — [[Zeitgeist/PhoenixRunde — Machtpoker in Peking, Trump trifft Xi|PhoenixRunde — Machtpoker in Peking: Trump trifft Xi]]
+>
+> Trump fliegt zu Xi, nicht umgekehrt, und schon das ist die Botschaft. Am Vorabend des Gipfels streitet eine Runde, wer wen braucht, was Taiwan wert ist und wer die Regeln schreibt.
+
 > **10.12.** — [[Zeitgeist/MONITOR — Irankrieg und das Ende des Völkerrechts|MONITOR — Irankrieg und das Ende des Völkerrechts?]]
 >
 > Der Bruch ist nicht neu, neu ist die Gleichgültigkeit danach. Am Ende ist das Völkerrecht trotzdem nicht, sagt Kai Ambos: Missachten können es sich nur die Großen leisten.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Für Claudia Kemfert ist fossile Energie eine Droge, und wer den Sprit verbilligt, hält die Sucht am Laufen. Mitten im Ölschock des Iran-Kriegs rät sie zum Entzug statt zum Tankrabatt.
 
-> **04.12.** — [[Zeitgeist/NDR — Gemeinsam fuer unser Dorf|NDR — Gemeinsam für unser Dorf]]
->
-> Vier Dörfer in Niedersachsen retten ihr Hallenbad, ihre Kneipe, ihren Laden und ein leeres Haus selbst. Eine Reportage über das Ehrenamt, wenn es trägt, und über den Moment, in dem die Begeisterung nicht mehr reicht.
-
-> → *2 weitere in* [[Zeitgeist]]
+> → *1 weitere in* [[Zeitgeist]]
 
 ### Denker
 
@@ -68,7 +68,7 @@ Die Gedankenwelten (luc)
 >
 > Es gibt kein richtiges Leben im falschen – und doch steckt die Utopie in der Kritik. Walther Ziegler erklärt Adorno: wie Aufklärung in Herrschaft umschlägt und Kulturindustrie das Glück betrügt.
 
-> → *5 weitere in* [[Denker]]
+> → *4 weitere in* [[Denker]]
 
 ### Panorama
 
@@ -92,7 +92,7 @@ Die Gedankenwelten (luc)
 >
 > Eine Gemeinde, ein Amt, eine Regierung, ein geteiltes Land: Fünf offene Fragen danach, wem ein Gedenken gehört, was Macht an der Erinnerung ändern kann, ob Erinnerung schützt, wessen Tote erinnert werden und ob die Wahrheit versöhnt.
 
-> → *8 weitere in* [[Panorama]]
+> → *3 weitere in* [[Panorama]]
 
 ### Geistesblitz
 
@@ -107,10 +107,6 @@ Die Gedankenwelten (luc)
 > **04.12.** — [[Geistesblitz/Gernot Bodner und Josch Zauner — Was einen Boden fruchtbar macht|Gernot Bodner und Josch Zauner — Was einen Boden fruchtbar macht]]
 >
 > Ein Bodenkundler, der den Klima-Hype um den Humus zunehmend kritisch sieht, und ein Landwirt, der den Pflug stehen lässt: ein Gespräch darüber, was einen Boden fruchtbar macht und was man davon wirklich messen kann.
-
-> **03.12.** — [[Geistesblitz/Rainer Mausfeld — Was unterscheidet den menschlichen Geist|Rainer Mausfeld — Was unterscheidet den menschlichen Geist?]]
->
-> Von endlichen Mitteln unendlichen Gebrauch machen: Mausfeld sieht im Geist, der sich von starren Instinkten löste, die Quelle von Kunst und Krieg. Was die Forschung darüber weiß und wo sie widerspricht.
 
 ### Gedanken
 
@@ -131,24 +127,6 @@ Die Gedankenwelten (luc)
 > **08.12.** — [[Spuren/Iran-hat-der-Krieg-das-Regime-gestaerkt|Iran — hat der Krieg das Regime gestärkt, das er zerschlagen wollte?]]
 >
 > Man wollte eine atomar strebende Terror-Macht zerschlagen, nicht den Menschen helfen — die Spur prüft, ob der Krieg sein Ziel verfehlte und das Regime als Nebenwirkung sogar festigte.
-
-> **03.12.** — [[Spuren/Gefahr-als-Marketing-KI-Wettlauf|Gefahr als Marketing — der globale Wettlauf um KI-Vorherrschaft]]
->
-> Die Gefahrenwarnung und die Leistungsbroschüre sind in der KI dasselbe Dokument — jeder Spieler bewaffnet das Narrativ, das zu seiner Position im Rennen passt.
-
-> **03.12.** — [[Spuren/Gen-Z-regelt-und-was-danach-geregelt-wird|Gen Z regelt — und was danach geregelt wird]]
->
-> Nach den Gen-Z-Protesten brannten Barrikaden, und wer die Täter waren, war schnell gesagt. Diese Spur stellt keine These auf. Sie wartet ab, was die Ermittlungen zeigen, und zählt, ob über die Forderungen noch gesprochen wird.
-
-> **03.12.** — [[Spuren/AfD-an-der-Macht-die-Probe-auf-das-Gutachten|AfD an der Macht — die Probe auf das Gutachten]]
->
-> Das GFF-Gutachten weist der AfD verfassungswidrige Ziele nach. Diese Spur beobachtet über Jahre, ob ihre Praxis das Urteil einlöst — dort, wo sie wirklich Macht hat.
-
-> **03.12.** — [[Spuren/ICE-ist-die-Wuerde-des-Menschen-antastbar|ICE — ist die Würde des Menschen antastbar?]]
->
-> Ein Kind als Köder an der Haustür, ein Mann im Käfig, Menschen in Länder geflogen, die nicht ihre sind. Wer Menschen zum Mittel macht, erntet, was er sät, und nennt es dann Beweis.
-
-> → *13 weitere in* [[Spuren]]
 
 ### Kultur
 

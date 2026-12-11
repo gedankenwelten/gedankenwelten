@@ -330,7 +330,7 @@ Im Juni sah sie die Welt von Peking aus, drei Monate später schaut sie auf den 
 
 ### → [[PhoenixRunde — Machtpoker in Peking, Trump trifft Xi]]
 
-Die Runde wertete im Mai die Seltenen Erden als Chinas stärkste Waffe und die Abhängigkeit als „systemisch" (Kormbaki: kein U-Boot ohne chinesische Magneten). Weigelin-Schwiedrzik gibt dem Hebel eine Dosierung: Peking liefert gerade so viel, dass der Gegner nicht mit aller Kraft aufholt. Und sie erzählt die Abhängigkeit als westliche Wahl. Beim Mai-Gipfel war Taiwan Verhandlungsmaterial, im September wird daraus eine ausgesetzte Waffenlieferung, die Peking als Friedenssignal liest.
+Die Runde sah im Mai in den Seltenen Erden „die große Macht Chinas“ (Kormbaki) (Sieren: ohne chinesische Magneten kein U-Boot für Indien). Weigelin-Schwiedrzik gibt dem Hebel eine Dosierung: Peking liefert gerade so viel, dass der Gegner nicht mit aller Kraft aufholt. Und sie erzählt die Abhängigkeit als westliche Wahl. Beim Mai-Gipfel war Taiwan Verhandlungsmaterial, im September wird daraus eine ausgesetzte Waffenlieferung, die Peking als Friedenssignal liest.
 
 ### → [[Arnaud Orain — Kapitalismus der Endlichkeit]]
 

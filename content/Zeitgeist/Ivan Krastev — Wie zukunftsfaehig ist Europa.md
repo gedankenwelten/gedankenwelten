@@ -353,7 +353,7 @@ Röller zieht nach den US-Midterms 2026 dieselbe Lehre für Le Pen und Weidel, d
 
 ### → [[Zeitgeist/PhoenixRunde — Machtpoker in Peking, Trump trifft Xi]]
 
-Die PhoenixRunde zeigt den Zeithorizontkonflikt live: Trump als kurzfristiger Dealmaker gegen Xi, der in Dekaden denkt. Krastevs Analyse — wer in Wahlzyklen denkt, verliert gegen Systeme die in Generationen planen — bekommt im Trump-Xi-Gipfel sein konkretes Bild.
+Der Zeithorizont, von dem Krastev spricht, kehrt in der Runde vor Trumps Peking-Besuch wieder: Xi schaue „ganz weit in die Zukunft“, sagt Frank Sieren, und Klaus Brinkbäumer gesteht China „strategische Klarheit“ zu, während im Westen jede Regierung korrigiere, was die vorige getan hat.
 
 ### → [[Zeitgeist/Gehring und Giessmann — Digitale Unabhaengigkeit und monetaere Souveraenitaet|Gehring & Gießmann — Digitale Unabhängigkeit und monetäre Souveränität]]
 

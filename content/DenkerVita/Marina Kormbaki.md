@@ -59,7 +59,7 @@ Im Jahr 2026 sitzt sie oft in Fernsehrunden: in der *phoenix Runde* zum Iran-Kri
 - [DER ENTSCHEIDENDE PUNKT: Nach den Landtagswahlen](https://www.youtube.com/watch?v=IrJkGoR-6Y8) — *Jung & Naiv*, 21.09.2026, 2:09 Std. Mit Jana Hensel (ZEIT), Hans Jessen und Tilo Jung. Sie berichtet von AfD-Kundgebungen in Merseburg und Schwerin, spricht über Aufrüstung und Sozialstaat und über Merz aus der Nähe.
 - [Drohnen, Sprengstoff, Sabotage: Wie reagieren auf Russlands Angriffe?](https://www.youtube.com/watch?v=GXeZAGRYRM8) — *ARD-Presseclub*, 06.09.2026. Sie hält „hybride Kriegsführung“ für ein zu schwammiges Wort und spricht vom „staatlich geförderten Terroranschlag“; außerdem geht es um die Lücken im KRITIS-Dachgesetz.
 - [Der Außenkanzler in der Krise. Mit Marina Kormbaki](https://www.youtube.com/watch?v=4BEe3d5fRtE) — *POLITICO Europe*, 06.06.2026, 25 Min. Gespräch über Merz als Kanzler, der sich vor allem über die Außenpolitik definiert.
-- [phoenix Runde — Machtpoker in Peking: Trump trifft Xi](https://www.youtube.com/live/phyiRABRDmM) — Mai 2026. Europas Abhängigkeit von Chips aus Taiwan und Magneten aus China beschreibt sie als industriepolitisches Problem, nicht als moralisches.
+- [phoenix Runde — Machtpoker in Peking: Trump trifft Xi](https://www.youtube.com/live/phyiRABRDmM) — Mai 2026. Sie beschreibt Europas Abhängigkeit von Chips aus Taiwan und fürchtet einen Handel über die Köpfe hinweg: Trump rückt von Taiwan ab, Peking garantiert ihm dafür Chips und Seltene Erden. Und sie nennt das Tabu, das Trump bricht, wenn er mit Xi über Waffen für Taiwan reden will.
 - [phoenix Runde — Trumps Iran-Krieg: Chaos oder Strategie?](https://www.youtube.com/watch?v=qWZxskne9J8) — 25.03.2026. Vier Stimmen zur Frage, ob Washington weiß, was es mit diesem Krieg erreichen will.
 
 ---
@@ -106,5 +106,5 @@ Merz „gefällt sich in der Pose des Klartextsprechers“ und hört sich gern r
 
 - [[Der Entscheidende Punkt — Nach den Landtagswahlen]]
 - [[Zeitgeist/Presseclub — Drohnen, Sprengstoff, Sabotage|Presseclub — Drohnen, Sprengstoff, Sabotage]] — sie nimmt den Begriff „hybride Kriegsführung“ auseinander und zeigt die Lücken im KRITIS-Dachgesetz
-- [[Zeitgeist/PhoenixRunde — Machtpoker in Peking, Trump trifft Xi|PhoenixRunde — Machtpoker in Peking: Trump trifft Xi]] — Europas Abhängigkeit von China als industriepolitisches Problem
+- [[Zeitgeist/PhoenixRunde — Machtpoker in Peking, Trump trifft Xi|PhoenixRunde — Machtpoker in Peking: Trump trifft Xi]] — Taiwan, die Chips und das gebrochene Tabu
 - [[Zeitgeist/PhoenixRunde — Trumps Iran-Krieg: Chaos oder Strategie?|PhoenixRunde — Trumps Iran-Krieg: Chaos oder Strategie?]]

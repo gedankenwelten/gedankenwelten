@@ -1712,3 +1712,9 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Diba Mirzaei
 **Status:** ✓ Vollanalyse → [[DenkerVita/Diba Mirzaei]]
+
+## Thomas Jäger
+**Status:** ✓ Vollanalyse → [[DenkerVita/Thomas Jäger]]
+
+## Klaus Brinkbäumer
+**Status:** ✓ Vollanalyse → [[DenkerVita/Klaus Brinkbäumer]]

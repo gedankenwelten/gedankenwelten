@@ -211,7 +211,7 @@ Die Gegenseite zu Beneckes Daten: 19 Städte senken Luftverschmutzung um 20 %+, 
 
 ### → [[Zeitgeist/PhoenixRunde — Machtpoker in Peking, Trump trifft Xi]]
 
-Die PhoenixRunde benennt Seltene Erden als Chinas stärkste Waffe — diese Note erklärt den industriepolitischen Unterbau: Jahrzehnte Fünfjahresplan-Strategie in grüner Technologie. Instrument und Entstehungsgeschichte zusammen.
+Am Vorabend von Trumps Peking-Besuch fragt die Moderatorin der Runde, ob China mit seiner Wette auf erneuerbare Energie die Wirtschaftsordnung verschiebt, und Brinkbäumer sagt, China halte durch, was es vor Jahrzehnten geplant hat. Diese Note zeigt, wie solche Planung in der Energiewende aussieht, so unsere Brücke; die Runde selbst spricht über Fünfjahrespläne nicht.
 
 ### → [[Morpheus — Warum alle chinesische KI nutzen]]
 
