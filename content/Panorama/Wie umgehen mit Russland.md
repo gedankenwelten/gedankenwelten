@@ -358,6 +358,10 @@ Die technische Seite der Frage, wie man sich vor dem hybriden Krieg schützt: Ba
 
 Am Abend des Dreiergipfels von Shenzhen hält der Militärökonom schon das Reden über Verhandlungstische für ein Narrativ des Kreml. Frieden gebe es erst, wenn Putin militärisch und wirtschaftlich nicht mehr vorankommt.
 
+### → [[UBS Center — Die Schweiz zwischen den Grossmaechten]]
+
+Die Frage nach dem hybriden Krieg in einem neutralen Land: Strack-Zimmermann fürchtet in Zürich, die Gesellschaft fliege eher auseinander, als dass eine Rakete einschlage, Maja Riniker erzählt von den finnischen Resilienzkursen, und Georg Häsler nennt die Schweiz mit ihren Stromnetzknoten und Rechenzentren eine ungeschützte „Herzkammer“ Europas.
+
 ---
 
 ## Weiterdenken

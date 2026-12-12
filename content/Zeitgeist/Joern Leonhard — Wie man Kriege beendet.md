@@ -416,6 +416,10 @@ Röller stellt Leonhards Frage nach dem faulen Frieden an die Gegenwart: Wäre e
 
 Drei Runden in wenigen Wochen, dann der Angriff: Der Historiker Cyrus Schayegh und der Journalist Kamran Safiarian streiten, ob das ernsthafte Diplomatie war. Leonhard beschreibt, dass Verhandlungsbereitschaft oft nur angedeutet wird; die Brücke ist unsere.
 
+### → [[Marco Jorio — Wie die Schweiz neutral wurde]]
+
+Der Wiener Kongress aus der Sicht eines kleinen Landes: Die Schweizer Frage war nach Jorio eine der vier großen Fragen, und die Neutralität wurde als „im Interesse Europas“ in das Gleichgewicht eingeschrieben, das die Aristokraten in Wien wollten; den Text der Anerkennung entwarf 1815 der Genfer Pictet de Rochemont.
+
 ---
 
 ## Weiterdenken

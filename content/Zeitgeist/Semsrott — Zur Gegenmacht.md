@@ -310,6 +310,10 @@ Auf einem Panel derselben re:publica beklagt der Pianist Igor Levit, dass gemein
 
 Anita Engels traut den Umfragemehrheiten weniger („eine billige Antwort“) und kommt doch zum selben Rat: sich dort organisieren, wo man steht, im Betrieb, in der Gemeinde, in der Genossenschaft, und Konflikte als etwas Produktives nehmen.
 
+### → [[ARTE — Das Krankenhaus im Zug]]
+
+Die Frage aus dem Abschnitt über Sanktionsfrei und den Freiheitsfonds, wann praktische Solidarität in die Stabilisierung des Problems kippt, stellt sich auch beim Gesundheitszug in Südafrika: Ursprünglich als Ergänzung der Gesundheitsdienste gedacht, ersetzt er sie laut der Reportage immer öfter auch. Anders als Sanktionsfrei oder den Freiheitsfonds trägt ihn keine zivilgesellschaftliche Initiative, sondern die staatliche Eisenbahn (unsere Einordnung).
+
 ---
 
 ## Weiterdenken

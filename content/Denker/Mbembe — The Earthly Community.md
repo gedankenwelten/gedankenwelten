@@ -267,6 +267,9 @@ Das wachsende Panorama zur KI führt diese Note als Stimme unter „Wessen Werte
 
 Dass der Kolonialismus nach Europa zurückkehrt, sah schon Arendt 1951, und mit ihr ein Afrika-Bild, gegen das Mbembe anschreibt.
 
+### → [[ARTE — Das Krankenhaus im Zug]]
+
+Was Mbembe die überlebende Apartheid nennt, ein ungleicher Zugang zu Ressourcen, der geblieben ist, hat in der Nordkap-Provinz die Gestalt eines Bahnsteigs, auf dem Menschen eine Nacht lang auf den Augenarzt warten. Der Gesundheitszug, den Desmond Tutu den Zug der Hoffnung nannte, ist zugleich ein Gelingen; Mbembes Befund und dieses Gelingen stehen dort nebeneinander (unsere Einordnung).
 
 ## Weiterdenken
 

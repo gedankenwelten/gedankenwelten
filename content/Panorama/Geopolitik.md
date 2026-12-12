@@ -252,6 +252,14 @@ Ein Ausschnitt der dritten Frage im Zeitverlauf: wie die AfD im amerikanischen S
 
 Das Kurzgutachten der Ministeriumsberater beruft sich für die Weltlage auf Brzezinskis Warnung vor einer Verdichtung eurasischer Macht, und hofft nach einem Wandel im Iran auf Aufträge.
 
+### → [[Marco Jorio — Wie die Schweiz neutral wurde]]
+
+Ein dritter Weg der Kleinen, an seinem Anfang: Die Schweiz war 1815 als Puffer gegen Frankreich gedacht, erbat sich die dauernde Neutralität zwei Jahre lang und bekam sie, als sie auch den Großmächten nützte; den Text der Anerkennung schrieb ein Genfer.
+
+### → [[UBS Center — Die Schweiz zwischen den Grossmaechten]]
+
+Derselbe dritte Weg zwei Jahrhunderte später, unter Druck: Auf einem Zürcher Podium im Mai 2026 setzt eine Diplomatin für den Kleinstaat auf Glaubwürdigkeit, der NZZ-Journalist Georg Häsler schlägt eine Kooperation der Alpenländer nach nordischem Vorbild vor, „nicht in einem Bündnis“, und die Runde ist sich einig, dass eine Neutralität ohne Verteidigung nicht trägt, aber nicht, wohin die Schweiz gehört.
+
 ---
 
 ## Weiterdenken

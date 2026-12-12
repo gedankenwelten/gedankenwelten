@@ -277,3 +277,11 @@ Auch Safferling hält die Norm für klar und nur die Durchsetzung für schwach; 
 ### → [[Adama Dieng und Jens Stappenbeck — Wie ein Voelkermord verhindert werden kann#Wenn der Staat selbst Täter ist die Schutzverantwortung nach Libyen|Dieng und Stappenbeck — Die Schutzverantwortung nach Libyen]]
 
 Gegen Kellers Urteil, die Schutzverantwortung habe sich nie etabliert, verteidigt der frühere UN-Sonderberater Adama Dieng sie nach Libyen: „Denn bei der Schutzverantwortung geht es nicht um Intervention, sondern um Prävention“ (laut Verdolmetschung).
+
+### → [[Marco Jorio — Wie die Schweiz neutral wurde]]
+
+Das Eigeninteresse an einem frühen Fall: 1813 erkannte Napoleon die Schweizer Neutralität aus eigenem Interesse sofort an, und die Alliierten brachen sie aus demselben Grund; anerkannt wurde sie 1815, als sie auch den Großmächten nützte (unsere Einordnung).
+
+### → [[UBS Center — Die Schweiz zwischen den Grossmaechten]]
+
+Der Refrain, gegen den Keller spricht: Ein Zürcher Podium im Mai 2026 beginnt mit Carneys Satz vom Ende der regelbasierten Ordnung und kehrt immer wieder zu „Nostalgie ist keine Strategie“ zurück; Verteidigungsminister Martin Pfister sieht mit dem Völkerrecht den Schutz der Kleinen und die Akzeptanz der Neutralität erodieren und hält an der Neutralitätspolitik von 1993 fest, nach der die Schweiz Sanktionen bei Verstößen gegen die UN-Charta mitträgt.

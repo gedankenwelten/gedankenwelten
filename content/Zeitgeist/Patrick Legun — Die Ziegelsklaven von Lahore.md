@@ -317,6 +317,10 @@ Dieselbe unbequeme Frage an die Befreiung. Hier ein Freikauf von Menschen, deren
 
 Dieselbe Erzählform: selbst hinfahren, filmen, zurückbringen. Maggi findet in Kurdistan Gastfreundschaft, Legun in Lahore Schuldknechtschaft, und auch er wird dort mit dem Wenigen bewirtet, das die Familien haben. Augenzeugenschaft garantiert kein Ergebnis, nur Nähe.
 
+### → [[ARTE — Das Krankenhaus im Zug]]
+
+Dieselbe Spannung an einem anderen Ort: Der Gesundheitszug Phelophepa sollte die Gesundheitsdienste in Südafrika ergänzen und ersetzt sie, so die Reportage, immer öfter auch. Wie der Freikauf ist er eine Rettung für die, die er erreicht, und keine Lösung; anders als humanvoll ist er allerdings ein Projekt der staatlichen Eisenbahn, also des Staates, dessen Lücke er füllt (unsere Einordnung).
+
 ---
 
 ## Weiterdenken

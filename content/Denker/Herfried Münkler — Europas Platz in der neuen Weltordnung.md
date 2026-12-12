@@ -384,6 +384,10 @@ Die Gegenprobe zur Speisekarte: Der Militärökonom Marcus Keupp wäre als europ
 
 Thumann datiert Putins Nationalismus auf die Proteste von 2011/12 und sieht darin Gelegenheit statt Überzeugung, eine Gegenlesart zur langen Linie vom Katechon.
 
+### → [[UBS Center — Die Schweiz zwischen den Grossmaechten]]
+
+Der Blick von einem Land, das nicht am Tisch sitzt: In Zürich sagt Strack-Zimmermann, in Brüssel spiele die Schweiz „eigentlich keine Rolle“, und die SP-Ständerätin Eva Herzog verteidigt das EU-Paket damit, dass man ohne Mitgliedschaft nicht mitbestimmen, aber mitreden könne; in einem Europa mit Münklers Führungsgruppe würde schon das Mitreden schwerer (unsere Einordnung).
+
 ---
 
 ## Weiterführende Quellen

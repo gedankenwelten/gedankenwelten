@@ -378,6 +378,10 @@ Auch die Historikerin sieht Russland aus sich selbst heraus handeln, datiert den
 
 Röller nennt den Atom-Satz von Shenzhen „nichts wert“, weil kein politischer Wille dahinterstehe, das Gegenurteil zu Thumanns „übersehenem Zugeständnis“. Eigendorf zeigt dazu Solowjows Drohung mit radioaktivem Staub.
 
+### → [[UBS Center — Die Schweiz zwischen den Grossmaechten]]
+
+Thumanns Schere aus Schweizer Sicht: Der frühere Armeechef Thomas Süssli erzählt in Zürich, Russland habe aufgerüstet, während Europa abrüstete, und Maja Riniker, damals Nationalrätin, stellt die finnische Küstenwache, „sie beschützen Europa“, neben die Hellebarden der Morgarten-Gedenkfeier.
+
 ---
 
 ## Weiterdenken

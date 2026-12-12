@@ -260,6 +260,10 @@ Thumann misst Merkels Formel an ihren eigenen Jahren: Die Seite der Abschreckung
 
 Für Merkel gehört Diplomatie immer dazu, sie spricht von Russland. Der Journalist Kamran Safiarian nennt Verhandlungen mit dem iranischen Regime nach dem Massaker vom Januar 2026 „einfach ein No-Go“.
 
+### → [[UBS Center — Die Schweiz zwischen den Grossmaechten]]
+
+Merkels Frage aus der Sicht eines Landes außerhalb der EU: Auf einem Zürcher Podium setzt der Unternehmer Marco Sieber darauf, dass die EU nach einem Nein „zwei Jahre sauer“ sei und dann wieder verhandle, Monika Rühl von economiesuisse traut der Erklärung mit den USA nicht zu, die Schweiz vor der „Willkür“ des Präsidenten zu schützen, und Eva Herzog stellt sich das Verhandeln mit jedem Land einzeln „viel komplizierter“ vor.
+
 ---
 
 ## Weiterdenken

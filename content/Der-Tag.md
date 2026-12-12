@@ -31,6 +31,15 @@ Drei, vier Sätze: was, woher, wozu.
 Die erste Note ist die große. Die Bestands-Notes werden über die Karte nach vorn geholt, nicht über ein
 hochgesetztes `aktualisiert:`.
 
+## 2026-12-12 · Tag der Neutralität und Tag der allgemeinen Gesundheitsversorgung
+
+Zwei Tage der Vereinten Nationen fallen auf den 12. Dezember. Den Tag der Neutralität beschloss die Generalversammlung 2017 auf Antrag Turkmenistans, das an einem 12. Dezember, 1995, als neutral anerkannt worden war; die erste völkerrechtliche Anerkennung einer dauernden Neutralität aber bekam 1815 die Schweiz, und der Historiker Marco Jorio erzählt, wie sie zwei Jahre darum bat und feilschte, bevor die Großmächte sie gewährten. Am selben Datum forderte die Generalversammlung 2012, dass jeder Mensch Zugang zu guter, bezahlbarer Behandlung bekommt; seit 2017 ist es der Tag der allgemeinen Gesundheitsversorgung, Motto 2026: bezahlbare Versorgung, hier und jetzt. Wie weit der Weg dahin sein kann, zeigt ein Zug, der seit 1994 durch Südafrika dorthin fährt, wo der Arzt fehlt oder zu teuer ist.
+
+- [[Marco Jorio — Wie die Schweiz neutral wurde]]
+- [[UBS Center — Die Schweiz zwischen den Grossmaechten]] — dieselbe Neutralität zwei Jahrhunderte später, an einem Zürcher Nachmittag unter Druck
+- [[ARTE — Das Krankenhaus im Zug]]
+- [[Barbara Prainsack — Solidaritaet NEU DENKEN]] — was Institutionen tragen müssen, damit Hilfe nicht demütigt
+
 ## 2026-12-09 · Gedenktag für die Opfer von Völkermord
 
 Am 9. Dezember 1948 nahm die Generalversammlung der Vereinten Nationen in Paris einstimmig die Konvention über die Verhütung und Bestrafung des Völkermordes an, ihren ersten Menschenrechtsvertrag. Das Wort war damals vier Jahre alt: Der polnisch-jüdische Jurist Raphael Lemkin hatte es 1944 geprägt, für die deutschen Verbrechen im besetzten Europa. Der Tag erinnert an die Opfer und an das Wort im Titel, das am schwersten einzulösen ist: verhüten.

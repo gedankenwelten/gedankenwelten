@@ -90,6 +90,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Fred von Allmen|Fred von Allmen]]** — Buddhistischer Meditationslehrer aus Bern (*1943), Schüler von Geshe Rabten, Vipassana bei Goenka und Munindra, lehrt seit 1984 zwischen Theravada und tibetischen Wegen; Mitbegründer des Meditationszentrums Beatenberg
 
+**[[DenkerVita/Alexandra Janssen|Alexandra Janssen]]** — Ökonomin, CEO ECOFIN Portfolio Solutions AG, Dozentin für Financial Economics an der Universität Zürich; liberale Kritikerin der Zentralbanken und des EU-Pakets, Wohlstand aus Institutionen, Wachstum in die Breite statt pro Kopf, Handel ist Sache der Unternehmen
+
 ## B
 
 **[[DenkerVita/Klaus Brinkbäumer|Klaus Brinkbäumer]]** — Autor und Moderator, 2015–2018 Chefredakteur des SPIEGEL, mit Rieke Havertz im ZEIT-Podcast *OK, America?*; *Der amerikanische Albtraum. Faschismus made in USA* (2026); das Pendel der amerikanischen Demokratie schwingt vielleicht nicht mehr zurück
@@ -153,6 +155,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Stephan Bartunek|Stephan Bartunek]]** — österreichischer YouTuber und Streamer („Oida, Bartunek!“), Schauspieler; Aussteiger aus der Verschwörungsszene um Ken Jebsen, heute polemischer Kommentator zu FPÖ, AfD und rechten Influencern
 
 **[[DenkerVita/Gernot Bodner|Gernot Bodner]]** — Pflanzenbauer, leitet das Institut für Pflanzenbau der BOKU Wien in Tulln; Zwischenfrüchte, Wurzeln und Bodenleben, Praxisvergleiche ganzer Höfe mit den Bodenpionieren — „nichts gibt es gratis“
+
+**[[DenkerVita/Alexandra Baumann|Alexandra Baumann]]** — Schweizer Diplomatin, 2022–2026 Leiterin der Abteilung Wohlstand und Nachhaltigkeit im EDA, seit Ende 2025 ernannte Botschafterin in Singapur und Brunei; Glaubwürdigkeit als Kapital kleiner Staaten in einer transaktionalen Welt
 
 ## C
 
@@ -404,6 +408,10 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Justus Haucap|Justus Haucap]]** — Wettbewerbsökonom (*1969), Gründungsdirektor des DICE Düsseldorf, 2008–2012 Vorsitzender der Monopolkommission, seit 2025 im Beraterkreis von Ministerin Reiche; sucht Marktmacht bei Raffinerien statt Tankstellen, setzt auf Kartellrecht statt Tankrabatt und hält die Gaspreisbremse für einen Misserfolg
 
+**[[DenkerVita/Eva Herzog|Eva Herzog]]** — Historikerin und SP-Politikerin, Ständerätin Basel-Stadt seit 2019, 2005–2020 Basler Finanzdirektorin, Ständeratspräsidentin (gewählt Dezember 2023); wirbt für die Bilateralen III: Marktzugang mit Spielregeln, geregelter Streit statt Willkür, die Schweiz hat ihren Wohlstand nie allein geschaffen
+
+**[[DenkerVita/Georg Häsler|Georg Häsler]]** — Journalist, NZZ-Redaktor für Sicherheitspolitik und Oberst der Schweizer Armee; *Alpenallianz statt Sonderfall* (2026); Kooperation der Alpenländer statt einer Neutralität als Sonderweg
+
 ## I
 
 **[[DenkerVita/Julia Inthorn|Julia Inthorn]]** — Professorin für Angewandte Ethik an der Hochschule für Philosophie München, Medizinethikerin, Mathematik und Statistik studiert; nimmt die vermenschlichende Alltagsrede über Chatbots ernst, bevor sie urteilt
@@ -463,6 +471,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Juergen Kornmeier|Jürgen Kornmeier]]** — Neurobiologe & Mathematiker, seit 2022 Direktor des Instituts für Grenzgebiete der Psychologie und Psychohygiene (IGPP) Freiburg, Privatdozent Uni Freiburg; Necker-Würfel und bistabile Wahrnehmung im EEG, Wahrnehmung als Konstruktion, mehrdeutige Reize als Labormodell für außergewöhnliche Erfahrungen, Geist-Materie-Problem
 
 **[[DenkerVita/Roland Jahn|Roland Jahn]]** — Journalist, Jenaer Oppositioneller, 1983 aus der DDR ausgebürgert, 2011–2021 Bundesbeauftragter für die Stasi-Unterlagen; *Wir Angepassten*, Aufklärung statt Abrechnung
+
+**[[DenkerVita/Marco Jorio|Marco Jorio]]** — Schweizer Historiker, 1988–2014 Chefredaktor des Historischen Lexikons der Schweiz; Gesamtdarstellung der Neutralitätsgeschichte (2023): 1815 von der Schweiz selbst erkämpft, heute an der UNO-Charta neu auszurichten
 
 ## K
 
@@ -756,6 +766,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Richard David Precht|Richard David Precht]]** — Philosoph und Publizist (*1964, Solingen), Bestsellerautor, ZDF-Sendung *Precht* und Podcast *Lanz + Precht*; trägt die Philosophie ins breite Publikum und widerspricht dem Konsens — Pflichtjahre, Grundeinkommen, Medienkritik (*Die vierte Gewalt*), Skepsis gegen Waffenlieferungen
 
+**[[DenkerVita/Martin Pfister|Martin Pfister]]** — Politiker (Die Mitte), seit 2025 Bundesrat und Vorsteher des VBS, Historiker, vorher Zuger Regierungsrat; Sicherheit ist auch eine Systemfrage, die Armee ist eine Ausbildungsarmee geworden, finanzieren soll es eine befristete Mehrwertsteuer
+
 ## Q
 
 **[[DenkerVita/Volker Quaschning|Volker Quaschning]]** — Ingenieur und Professor für Regenerative Energiesysteme (HTW Berlin, seit 2004); Autor des Standardwerks *Regenerative Energiesysteme*, Mitinitiator von Scientists for Future, Podcast *Das ist eine gute Frage* — bewusst aktivistischer Wissenschaftskommunikator der Energiewende
@@ -817,6 +829,10 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Peter Rösch|Peter Rösch]]** — Feinmechaniker aus Jena, Junge Gemeinde und Offene Arbeit (1953–2017); 1981 mit Matthias Domaschk festgenommen und Zeuge der Nacht in Gera, 1982 nach West-Berlin, Restaurator im Technikmuseum, Horch und Guck, Arbeitsgruppe zum Tod Domaschks
 
 **[[DenkerVita/Andreas Reinicke|Andreas Reinicke]]** — Diplomat, Botschafter a. D. in Damaskus und Tunis, EU-Sonderbeauftragter für den Nahost-Friedensprozess, seit 2021 Direktor des Deutschen Orient-Instituts; mit dem verhandeln, der entscheidet.
+
+**[[DenkerVita/Monika Ruehl|Monika Rühl]]** — Romanistin und frühere Handelsdiplomatin des Bundes (Delegierte für Handelsverträge 2008), seit 2014 Vorsitzende der Geschäftsleitung von economiesuisse; die Schweiz als Wirtschaft ohne Macht in einer Welt der Willkür, Marktzugang auf drei Schienen (EU, Freihandel, USA), Regulierung ist oft hausgemacht
+
+**[[DenkerVita/Maja Riniker|Maja Riniker]]** — FDP-Politikerin (AG), 2019–2026 Nationalrätin in der Sicherheitspolitischen Kommission, Nationalratspräsidentin 2024/25, im Oktober 2026 in den Aargauer Regierungsrat gewählt; wer neutral sein will, muss sich verteidigen können
 
 ## S
 
@@ -910,6 +926,10 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Tankred Stoebe|Tankred Stöbe]]** — Notfallmedizin und humanitäre Hilfe, früherer Präsident von Ärzte ohne Grenzen Deutschland, der den Schutz von Krankenhäusern in jedem Krieg einfordert.
 
 **[[DenkerVita/Jens Stappenbeck|Jens Stappenbeck]]** — Politikwissenschaftler und Friedensforscher, 2018–2022 Geschäftsführer von Genocide Alert; Frühwarnung vor Massenverbrechen, Völkermord als eigener Typ politischer Gewalt (kein Bürgerkrieg), fordert eine Strategie der Bundesregierung und prüft auch die Treffsicherheit der Warner
+
+**[[DenkerVita/Marco Sieber|Marco Sieber]]** — Unternehmer, Mitinhaber der SIGA Holding AG in Ruswil, Kompass Europa; der heutige EU-Marktzugang reiche, die Übernahme von EU-Recht koste die direkte Demokratie
+
+**[[DenkerVita/Thomas Süssli|Thomas Süssli]]** — Chef der Schweizer Armee 2020–2025, Korpskommandant, vorher Banker und Wirtschaftsinformatiker; reich und schwach ist eine schlechte Voraussetzung, die Schweiz darf kein Loch in Europas Sicherheitsarchitektur sein
 
 ## T
 

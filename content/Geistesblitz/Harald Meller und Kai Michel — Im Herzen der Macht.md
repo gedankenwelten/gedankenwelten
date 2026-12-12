@@ -310,6 +310,10 @@ Wagner beschreibt, wie die extreme Rechte heute die NS-Zeit umdeutet; Meller und
 
 Das Panorama dokumentiert das AfD-Regierungsprogramm für Sachsen-Anhalt mit „mehr 1813 und 1871“ in den Lehrplänen. Meller ist Landesarchäologe genau dieses Landes, und sein Einwand, eine lineare deutsche Geschichte folge dem Nationalismus des 19. Jahrhunderts, liest sich wie eine fachliche Antwort darauf. Zur Landespolitik äußert er sich im Gespräch nicht; die Verbindung ist unsere.
 
+### → [[Marco Jorio — Wie die Schweiz neutral wurde]]
+
+Dieselbe Arbeit an einem anderen Mythos: Der Historiker Marco Jorio zeigt, dass der Spruch des Niklaus von Flüe in seinem bekannten Wortlaut nicht von ihm stammt und Marignano erst spät zum Gründungsmythos der Schweizer Neutralität wurde.
+
 ---
 
 ## Weiterdenken

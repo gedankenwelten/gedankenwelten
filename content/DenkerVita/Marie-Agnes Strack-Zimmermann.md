@@ -77,3 +77,4 @@ Wirtschaftsliberal (FDP), aber in der Sicherheitspolitik eher transatlantisch-re
 
 - [[StreitClub — Europa allein zu Haus]] — Paneldebatte über europäische Verteidigungsautonomie (April 2026)
 - [[Ruben Mawick — Als Sanitaeter an der Ukraine-Front]] — Sie zahlt den Preis entschiedener Ukraine-Unterstützung im Politischen, Mawick im Körperlichen; beide stoßen auf dieselbe Allianz aus AfD-Milieu und russischer Einflussnahme
+- [[UBS Center — Die Schweiz zwischen den Grossmaechten]] — als Außenstimme auf einem Zürcher Podium (Mai 2026): Die Schweiz spiele in Brüssel „eigentlich keine Rolle“, Neutralität sei keine weiße Flagge

@@ -6650,3 +6650,32 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Belege** | [Bundesarchiv, Tod in Stasi-U-Haft](https://www.bundesarchiv.de/themen-entdecken/online-entdecken/themenbeitraege/tod-in-stasi-u-haft/) · [Pietzsch, bpb Deutschland Archiv](https://www.bpb.de/themen/deutschlandarchiv/330728/matthias-domaschk-das-abrupte-ende-eines-ungelebten-lebens/) · [jugendopposition.de](https://www.jugendopposition.de/jugendopposition/lexikon/personen/567842/peter-roesch/) · [n-tv/dpa 2019](https://www.n-tv.de/regionales/thueringen/Tod-von-Matthias-Domaschk-kann-nicht-geklaert-werden-article21202753.html) |
 | **Notiz** | [[Geistesblitz/ARD History — Tot in Stasi-Haft, Matthias Domaschk]] · Viten [[DenkerVita/Matthias Domaschk]], [[DenkerVita/Renate Ellmenreich]], [[DenkerVita/Roland Jahn]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Domaschk_StasiHaft_Transkript.txt` (Untertitel der Redaktion, Abdeckung bis zum Ende) · Sprecher: `Domaschk_StasiHaft_Sprecher.txt` |
+
+## Marco Jorio — Wie die Schweiz 1815 zur Neutralität kam (12.12.2026)
+
+| | |
+|---|---|
+| **Vortrag** | [Wie die Schweiz 1815 zur Neutralität kam](https://www.youtube.com/watch?v=DSyDltjCCDE) — Marco Jorio an der Mitgliederversammlung 2026 des Vereins Schweizer Armeemuseum, veröffentlicht 01.05.2026, 50 Min. |
+| **Buch** | Marco Jorio: *Die Schweiz und ihre Neutralität. Eine 400-jährige Geschichte*, Hier und Jetzt, 2023 |
+| **Belege** | [HLS, „Neutralität“](https://hls-dhs-dss.ch/de/articles/016572/) · [HLS, „Wiener Kongress“](https://hls-dhs-dss.ch/de/articles/008922/) · [Erklärung vom 20.03.1815](https://www.verfassungen.ch/wienerkongresserklaerung1815.htm) · [Akte vom 20.11.1815](https://clio-texte.clionautes.org/la-garantie-de-la-neutralite-de-la-suisse-20-novembre-1815.html) · [Maissen, Marignan comme lieu de mémoire](https://15162016.hypotheses.org/13) |
+| **Notiz** | [[Geistesblitz/Marco Jorio — Wie die Schweiz neutral wurde]] · Vita [[DenkerVita/Marco Jorio]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Jorio_Neutralitaet_1815_Transkript.txt` (YouTube-Untertitel, Abdeckung bis zum Ende) |
+
+## UBS Center — Die Schweiz im Spannungsfeld der Großmächte (12.12.2026)
+
+| | |
+|---|---|
+| **Video** | [Die Schweiz im Spannungsfeld der Grossmächte](https://www.youtube.com/watch?v=rKWwVr7kAQ8) — Wirtschaftspodium des UBS Center for Economics in Society, Universität Zürich, Mai 2026, 3 h 12 Min. |
+| **Veranstaltung** | [Veranstaltungsseite UBS Center](https://www.ubscenter.uzh.ch/de/news_events/events/2026-05-05_wirtschaftspodium-schweiz-spannungsfeld-grossmaechte.html) |
+| **Im Podium erwähnt** | [Häsler/Shaw, Die Alpen sind die Strasse von Hormuz Europas (NZZ)](https://www.nzz.ch/pro/die-alpen-sind-die-strasse-von-hormuz-europas-ihr-schutz-ist-eine-gemeinschaftsaufgabe-ld.10003439) · Georg Häsler: *Alpenallianz statt Sonderfall* (Stämpfli 2026) |
+| **Notiz** | [[Zeitgeist/UBS Center — Die Schweiz zwischen den Grossmaechten]] · Viten [[DenkerVita/Martin Pfister]], [[DenkerVita/Alexandra Baumann]], [[DenkerVita/Thomas Süssli]], [[DenkerVita/Eva Herzog]], [[DenkerVita/Monika Ruehl]], [[DenkerVita/Alexandra Janssen]], [[DenkerVita/Marco Sieber]], [[DenkerVita/Maja Riniker]], [[DenkerVita/Georg Häsler]] |
+| **Transkript** | `Gedankenwelten/Transkripte/UBSCenter_Schweiz_Grossmaechte_Transkript.txt` (YouTube-Untertitel; Lücken nur in Kaffeepause und Apéro; Sprecher nach Anrede, Standbild und Stimmabdruck) |
+
+## ARTE Reportage — Südafrika: Das Krankenhaus im Zug (12.12.2026)
+
+| | |
+|---|---|
+| **Video** | [Südafrika: Das Krankenhaus im Zug](https://www.youtube.com/watch?v=bvfoo1AAQyc) — ARTE Reportage, 26.09.2023, 25 Min. |
+| **Belege** | [Transnet: Phelophepa](https://www.transnet.net/RenderPage.aspx?id=4332477) · [NPR 2022](https://www.npr.org/sections/goatsandsoda/2022/07/09/1103380792/photos-south-africas-train-of-hope-is-a-godsend-for-millions-but-new-threats-loo) · [Railway Technology](https://www.railway-technology.com/features/the-train-of-hope-south-africas-phelophepa/) · [UN, Tag der allgemeinen Gesundheitsversorgung](https://www.un.org/en/observances/universal-health-coverage-day) |
+| **Notiz** | [[Zeitgeist/ARTE — Das Krankenhaus im Zug]] |
+| **Transkript** | `Gedankenwelten/Transkripte/ARTE_Phelophepa_Krankenhauszug_Transkript.txt` (Untertitel, Abdeckung bis zum Ende) |
