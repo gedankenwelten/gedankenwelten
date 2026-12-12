@@ -85,7 +85,7 @@ Sie erzählt von ihrem letzten Europäischen Rat 2021, als sie vorschlug, die Eu
 
 > *„Das macht man nicht … das hilft einem auch nicht, weil morgen ist man selber dran."*
 
-Das ist mehr als Reue. Es ist eine Theorie der Solidarität unter Verbündeten: Wer sich auf Kosten der anderen beim Mächtigen anbiedert, untergräbt das System, das ihn morgen schützen müsste. In einer „transaktionalen" Welt, in der „der Deal irgendwie kommen muss", verteidigt Merkel die unglamouröse Idee, dass man zusammenhält, gerade wenn es sich kurzfristig nicht lohnt.
+Wir lesen darin mehr als Reue, eine Theorie der Solidarität unter Verbündeten: Wer sich auf Kosten der anderen beim Mächtigen absetzt, wie sie es 2003 in Washington tat, untergräbt das System, das ihn morgen schützen müsste. In einer „transaktionalen" Welt, in der „der Deal irgendwie kommen muss", verteidigt Merkel die unglamouröse Idee, dass man zusammenhält, gerade wenn es sich kurzfristig nicht lohnt.
 
 ## Wer das Volk ist
 

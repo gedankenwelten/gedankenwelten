@@ -4,7 +4,7 @@ description: "Wer neutral sein will, muss sich verteidigen können, sagt Maja Ri
 date: 2026-12-12
 aktualisiert: 2026-12-12
 raetsel: "Am Festplatz glänzen die Hellebarden. Im Zeughaus fehlt, was man heute bräuchte."
-tags: [denker-vita, schweiz, sicherheitspolitik, militär, neutralität, liberalismus, europa, geopolitik]
+tags: [denker-vita, fdp-schweiz, schweiz, sicherheitspolitik, militär, neutralität, liberalismus, europa, geopolitik]
 ---
 
 # Maja Riniker — DenkerVita

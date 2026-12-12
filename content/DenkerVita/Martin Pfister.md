@@ -4,7 +4,7 @@ description: "Martin Pfister, Historiker und seit 2025 Verteidigungsminister der
 date: 2026-12-12
 aktualisiert: 2026-12-12
 raetsel: "Wer auf die Verspätung setzt, kommt eines Tages zu spät."
-tags: [denker-vita, schweiz, sicherheitspolitik, militär, neutralität, geopolitik, europa, demokratie]
+tags: [denker-vita, die-mitte, schweiz, sicherheitspolitik, militär, neutralität, geopolitik, europa, demokratie]
 ---
 
 # Martin Pfister — DenkerVita

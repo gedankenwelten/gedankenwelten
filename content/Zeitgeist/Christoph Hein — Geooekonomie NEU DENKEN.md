@@ -177,7 +177,7 @@ Hein gibt zu: In Singapur arbeiten Taxifahrer zwei Jobs, damit ihre Kinder in Ox
 
 Die Berichtspflichten hingegen — CSRD, Finanztaxonomie, Klimatransitionsberichte — sind gerade erst dabei, zu wirken. Frontrunner-Unternehmen haben die mühsamen ersten Prozesse hinter sich und könnten jetzt davon profitieren. Genau in diesem Moment alles abzuräumen ist, wie eine Software-Migration abzubrechen, nachdem man die schmerzhafteste Phase überstanden hat.
 
-[▶ 73:51](https://www.youtube.com/watch?v=fTgbkpywf8c&t=4431) Hein bestätigt aus Industrieperspektive: Unternehmen und Mittelstand sagen nicht „Hört auf mit Regeln" — sie sagen „Gebt uns klar vor, wo es hingeht." Der Zickzackkurs ist schlimmer als strenge Regeln.
+[▶ 73:05](https://www.youtube.com/watch?v=fTgbkpywf8c&t=4385) Im Gespräch fällt der Hinweis auf Umfragen direkt vor dem Summit: Viele Unternehmen fänden den Zickzackkurs irritierender als verbindliche Regeln. Hein stimmt zu, „absolut“, und bestätigt es aus Industrieperspektive [▶ 73:51](https://www.youtube.com/watch?v=fTgbkpywf8c&t=4431): Industrie und Mittelstand sagten, „gebt uns mal klar vor, wo es hingeht“, dann könnten sie rechnen; nicht umgehen könnten sie damit, nicht zu wissen, was in den nächsten Jahren passiert.
 
 ---
 
