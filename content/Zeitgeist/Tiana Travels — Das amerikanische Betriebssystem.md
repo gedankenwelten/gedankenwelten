@@ -262,6 +262,10 @@ Dieselbe Denkfigur vom anderen Ende der Kolonialgeschichte: ein ideologisches Be
 
 Die Gegenbuchung zum Betriebssystem-Befund: In Connecticut kauft eine Charity mit 6,5 Mio. $ Programmmitteln rund 315 Mio. $ Krankenhausschulden frei — bewundernswerte Reparatur an genau der Stelle, die Tianas Analyse als Konstruktionsfehler ausweist.
 
+### → [[ARTE — Das Krankenhaus im Zug]]
+
+Das Gegenstück zu James' Rechnung in einem Land mit wenig Geld: Isaac in Upington, nach 25 Jahren Arbeit ohne Einkommen, sagt, vom Geld für den Arzt müsste man eigentlich den Strom zahlen, und geht zum Gesundheitszug, der für ein Rezept fünf Rand nimmt. Wie der Schuldenfreikauf in Connecticut ist der Zug eine Reparatur, die den Konstruktionsfehler sichtbar macht; die Reportage sagt selbst, er ersetze die Gesundheitsdienste, die er ergänzen sollte, immer öfter auch.
+
 ---
 
 ## Weiterdenken

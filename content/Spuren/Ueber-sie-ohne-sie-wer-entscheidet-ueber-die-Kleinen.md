@@ -298,6 +298,10 @@ Die Schwester-Spur zum selben Washington, an einem anderen Ort: wie die AfD im a
 
 Ein Fall fürs Stimmenspektrum: Bei BSW und AfD handeln an einem ganzen Abend über Frieden mit Russland nur Washington, Brüssel, Berlin und Moskau, Kiew kommt nur als Objekt vor.
 
+### → [[Marco Jorio — Wie die Schweiz neutral wurde]]
+
+Ein früher Fall in beide Richtungen: Am Wiener Kongress entschieden die Großmächte über die Schweiz und gewährten ihre Neutralität, als sie auch ihnen nützte; den Text der Anerkennung vom November 1815 aber entwarf ein Genfer.
+
 ---
 
 ## Weiterdenken

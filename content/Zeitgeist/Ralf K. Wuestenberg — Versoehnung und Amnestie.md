@@ -335,6 +335,10 @@ Die zweite Tagesnote zum Buß- und Bettag stellt dieselbe Frage im Kleinen und d
 
 Der deutsche Weg an einem einzelnen Fall: Ermittlungen und ein Prozess waren möglich, verhandeln ließ sich aber nur die überschrittene Frist für den Gewahrsam, und die beteiligten Offiziere schweigen. Renate Ellmenreichs Satz, helfen könne nur, dass sie reden, steht genau dort, wo Wüstenberg die Aussprache vermisst.
 
+### → [[ARTE — Das Krankenhaus im Zug]]
+
+Was das Versöhnungsbarometer als häufigstes Hindernis nennt, Armut und Ungleichheit, zeigt eine ARTE-Reportage aus der Nordkap-Provinz im Alltag: Seit Januar 1994, wenige Monate vor den ersten freien Wahlen, fährt der Gesundheitszug Phelophepa dorthin, wo ein Arzt fehlt oder zu teuer ist, und gehört nach fast dreißig Jahren „mehr denn je“ zum Leben vieler Südafrikaner. Neben der Wahrheit, die gehört wurde, steht er für die Hälfte des Übergangs, die noch aussteht (unsere Einordnung).
+
 ---
 
 ## Weiterdenken

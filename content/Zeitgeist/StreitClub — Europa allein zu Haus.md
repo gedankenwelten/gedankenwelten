@@ -268,3 +268,7 @@ Die Fortsetzung der Reihe mit demselben Moderationsduo, zwei Jahre später und m
 ### → [[Zeitgeist/Bartunek — Tillschneider vor der Synagoge in Halle|Bartunek — Tillschneider vor der Synagoge in Halle]]
 
 Friedmans These hat einen Ort: die Synagoge von Halle an Jom Kippur 2019 — und eine Partei, die die Tat bis heute „Amoklauf“ nennt, zuletzt in einer amtlichen Pressemitteilung des Landtags.
+
+### → [[UBS Center — Die Schweiz zwischen den Grossmaechten]]
+
+Strack-Zimmermann ein zweites Mal, diesmal als Außenstimme in Zürich: Die Schweiz spiele in Brüssel „eigentlich keine Rolle“, Neutralität sei keine weiße Flagge, und ihre größte Sorge sei, dass die Gesellschaft auseinanderfliegt, nicht eine Rakete; der frühere Armeechef Thomas Süssli fasst Serraos Befund dort in drei Wörter, „reich und schwach“ (unsere Einordnung).

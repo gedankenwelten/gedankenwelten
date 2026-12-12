@@ -313,6 +313,10 @@ In den Werkstätten leisten Menschen echte Arbeit für die Industrie, für im Sc
 
 Prainsacks Nullsummendenken steht dort in der Frage, ob die Welt zu klein ist oder wir es nur glauben, neben der Studie, nach der dieser Glaube dem Wachstum folgt, das eine Generation in ihrer Jugend erlebt hat.
 
+### → [[ARTE — Das Krankenhaus im Zug]]
+
+Prainsacks Prüfsteine an einem Ort, an dem der Zugang zur Gesundheit fehlt: In der Nordkap-Provinz Südafrikas schlafen Menschen eine Nacht auf dem Bahnsteig, um im Gesundheitszug Phelophepa für fünf Rand ein Rezept zu bekommen, und suchen sich dort ein Brillengestell aus, was der Film „eine Frage der Würde“ nennt. Liest man das mit Prainsack, ist der Zug Hilfe ohne Demütigung, aber keine Institution, auf die man sich verlassen kann, wenn man sie braucht: An denselben Ort kommt er selten öfter als alle zwei Jahre (unsere Lesart).
+
 ---
 
 ## Weiterdenken

@@ -1724,3 +1724,33 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Andreas Reinicke
 **Status:** ✓ Vollanalyse → [[DenkerVita/Andreas Reinicke]]
+
+## Marco Jorio
+**Status:** ✓ Vollanalyse → [[DenkerVita/Marco Jorio]]
+
+## Martin Pfister
+**Status:** ✓ Vollanalyse → [[DenkerVita/Martin Pfister]]
+
+## Alexandra Baumann
+**Status:** ✓ Vollanalyse → [[DenkerVita/Alexandra Baumann]]
+
+## Thomas Süssli
+**Status:** ✓ Vollanalyse → [[DenkerVita/Thomas Süssli]]
+
+## Eva Herzog
+**Status:** ✓ Vollanalyse → [[DenkerVita/Eva Herzog]]
+
+## Monika Rühl
+**Status:** ✓ Vollanalyse → [[DenkerVita/Monika Ruehl]]
+
+## Alexandra Janssen
+**Status:** ✓ Vollanalyse → [[DenkerVita/Alexandra Janssen]]
+
+## Marco Sieber
+**Status:** ✓ Vollanalyse → [[DenkerVita/Marco Sieber]]
+
+## Maja Riniker
+**Status:** ✓ Vollanalyse → [[DenkerVita/Maja Riniker]]
+
+## Georg Häsler
+**Status:** ✓ Vollanalyse → [[DenkerVita/Georg Häsler]]

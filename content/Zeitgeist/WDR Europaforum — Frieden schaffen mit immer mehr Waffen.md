@@ -362,6 +362,10 @@ Korea, hier der Rahmen des Abends, ist bei Leonhard das Musterbeispiel für Krie
 
 Was Šešelgytė hier erzählt, fehlt auf einem Podium von BSW und AfD über „Frieden mit Russland“ ganz: Dort kommt keine baltische, polnische oder ukrainische Stimme vor.
 
+### → [[UBS Center — Die Schweiz zwischen den Grossmaechten]]
+
+Eine Runde ohne van Akens Stimme: Auf dem Zürcher Podium im Mai 2026 fragt niemand auf der Bühne, ob mehr Rüstung mehr Sicherheit schafft, obwohl Verteidigungsminister Pfister selbst sagt, die Aufrüstung mache die Welt unsicherer; eine verwandte Frage stellt dort nur ein Zuhörer, nach denen, die vom Wohlstand wenig abbekommen.
+
 ---
 
 ## Weiterdenken

@@ -24,6 +24,14 @@ Die Gedankenwelten (luc)
 
 ### Zeitgeist
 
+> **12.12.** — [[Zeitgeist/ARTE — Das Krankenhaus im Zug|ARTE — Das Krankenhaus im Zug]]
+>
+> Wo der Arzt fehlt oder zu teuer ist, kommt ein Zug. Eine ARTE-Reportage begleitet den Phelophepa durch die Nordkap-Provinz Südafrikas: ein Gelingen seit 1994 und ein stiller Befund über ein Land, das ihn noch immer braucht.
+
+> **12.12.** — [[Zeitgeist/UBS Center — Die Schweiz zwischen den Grossmaechten|UBS Center — Die Schweiz zwischen den Großmächten]]
+>
+> Reich und schwach zu sein, sei eine ganz schlechte Voraussetzung, sagt der frühere Armeechef. Ein Zürcher Podium im Mai 2026 fragt, was die Neutralität noch trägt, wenn die Regeln brechen, und stellt fest, wie wenig die Schweiz sich darüber einig ist.
+
 > **11.12.** — [[Zeitgeist/PhoenixRunde — Machtpoker in Peking, Trump trifft Xi|PhoenixRunde — Machtpoker in Peking: Trump trifft Xi]]
 >
 > Trump fliegt zu Xi, nicht umgekehrt, und schon das ist die Botschaft. Am Vorabend des Gipfels streitet eine Runde, wer wen braucht, was Taiwan wert ist und wer die Regeln schreibt.
@@ -36,15 +44,21 @@ Die Gedankenwelten (luc)
 >
 > Der Bruch ist nicht neu, neu ist die Gleichgültigkeit danach. Am Ende ist das Völkerrecht trotzdem nicht, sagt Kai Ambos: Missachtung können sich nur die Großen leisten.
 
-> **09.12.** — [[Zeitgeist/Adama Dieng und Jens Stappenbeck — Wie ein Voelkermord verhindert werden kann|Adama Dieng und Jens Stappenbeck — Wie ein Völkermord verhindert werden kann]]
->
-> Völkermord braucht Vorbereitung, und wer vorbereitet, hinterlässt Spuren. Ein Fachgespräch im Bundestag 2019 darüber, warum die Welt Warnungen oft hört und trotzdem nicht handelt.
+> → *3 weitere in* [[Zeitgeist]]
 
-> **08.12.** — [[Zeitgeist/Sternstunde Philosophie — Der Iran-Krieg und die Geopolitik der Gegenwart|Sternstunde Philosophie — Der Iran-Krieg und die Geopolitik der Gegenwart]]
->
-> Ein grausames Regime und ein Angriff, der das Völkerrecht bricht: Für Cyrus Schayegh und Kamran Safiarian ist beides wahr. Offen bleibt, ob man mit diesem Regime noch reden darf.
+### Geistesblitz
 
-> → *1 weitere in* [[Zeitgeist]]
+> **12.12.** — [[Geistesblitz/Marco Jorio — Wie die Schweiz neutral wurde|Marco Jorio — Wie die Schweiz neutral wurde]]
+>
+> Die Schweizer Neutralität wurde 1815 nicht verordnet. Der Historiker Marco Jorio erzählt, wie ein zerstrittenes Land zwei Jahre um sie bat und feilschte und dafür zuerst in den Krieg ziehen musste.
+
+> **09.12.** — [[Geistesblitz/ARD History — Tot in Stasi-Haft, Matthias Domaschk|ARD History — Tot in Stasi-Haft. Was geschah mit Matthias Domaschk?]]
+>
+> Ein junger Mann aus Jena steigt 1981 in den Zug zu einer Geburtstagsfeier und kommt nicht an. Zwei Tage später ist er tot, in der Untersuchungshaft der Stasi. Ob er sich das Leben nahm oder getötet wurde, ist bis heute offen.
+
+> **04.12.** — [[Geistesblitz/Emir — Koennen wir mit Tieren sprechen|Emir — Können wir mit Tieren sprechen?]]
+>
+> Die Maschine trifft den Takt der Zebrafinken, ihren Sinn noch nicht. Ein Erklärvideo über KI und die Sprache der Tiere, gegen die Studien gelesen: was trägt und wo die Erzählung glättet.
 
 ### Panorama
 
@@ -93,20 +107,6 @@ Die Gedankenwelten (luc)
 > Es gibt kein richtiges Leben im falschen – und doch steckt die Utopie in der Kritik. Walther Ziegler erklärt Adorno: wie Aufklärung in Herrschaft umschlägt und Kulturindustrie das Glück betrügt.
 
 > → *3 weitere in* [[Denker]]
-
-### Geistesblitz
-
-> **09.12.** — [[Geistesblitz/ARD History — Tot in Stasi-Haft, Matthias Domaschk|ARD History — Tot in Stasi-Haft. Was geschah mit Matthias Domaschk?]]
->
-> Ein junger Mann aus Jena steigt 1981 in den Zug zu einer Geburtstagsfeier und kommt nicht an. Zwei Tage später ist er tot, in der Untersuchungshaft der Stasi. Ob er sich das Leben nahm oder getötet wurde, ist bis heute offen.
-
-> **04.12.** — [[Geistesblitz/Emir — Koennen wir mit Tieren sprechen|Emir — Können wir mit Tieren sprechen?]]
->
-> Die Maschine trifft den Takt der Zebrafinken, ihren Sinn noch nicht. Ein Erklärvideo über KI und die Sprache der Tiere, gegen die Studien gelesen: was trägt und wo die Erzählung glättet.
-
-> **04.12.** — [[Geistesblitz/Gernot Bodner und Josch Zauner — Was einen Boden fruchtbar macht|Gernot Bodner und Josch Zauner — Was einen Boden fruchtbar macht]]
->
-> Ein Bodenkundler, der den Klima-Hype um den Humus zunehmend kritisch sieht, und ein Landwirt, der den Pflug stehen lässt: ein Gespräch darüber, was einen Boden fruchtbar macht und was man davon wirklich messen kann.
 
 ### Gedanken
 
