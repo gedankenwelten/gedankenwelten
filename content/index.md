@@ -62,7 +62,7 @@ Die Gedankenwelten (luc)
 
 ### Panorama
 
-> **11.12.** — [[Panorama/Geopolitik|Geopolitik]]
+> **12.12.** — [[Panorama/Geopolitik|Geopolitik]]
 >
 > „Die Starken tun, was sie können, die Schwachen erleiden, was sie müssen“ — ein Satz von 416 v. Chr., der bis heute wie ein Naturgesetz klingt. Fünf offene Fragen dazu, ob er eins ist.
 
