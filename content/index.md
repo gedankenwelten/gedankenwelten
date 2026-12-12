@@ -34,7 +34,7 @@ Die Gedankenwelten (luc)
 
 > **10.12.** — [[Zeitgeist/MONITOR — Irankrieg und das Ende des Völkerrechts|MONITOR — Irankrieg und das Ende des Völkerrechts?]]
 >
-> Der Bruch ist nicht neu, neu ist die Gleichgültigkeit danach. Am Ende ist das Völkerrecht trotzdem nicht, sagt Kai Ambos: Missachten können es sich nur die Großen leisten.
+> Der Bruch ist nicht neu, neu ist die Gleichgültigkeit danach. Am Ende ist das Völkerrecht trotzdem nicht, sagt Kai Ambos: Missachtung können sich nur die Großen leisten.
 
 > **09.12.** — [[Zeitgeist/Adama Dieng und Jens Stappenbeck — Wie ein Voelkermord verhindert werden kann|Adama Dieng und Jens Stappenbeck — Wie ein Völkermord verhindert werden kann]]
 >
@@ -44,7 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Ein grausames Regime und ein Angriff, der das Völkerrecht bricht: Für Cyrus Schayegh und Kamran Safiarian ist beides wahr. Offen bleibt, ob man mit diesem Regime noch reden darf.
 
-> → *2 weitere in* [[Zeitgeist]]
+> → *1 weitere in* [[Zeitgeist]]
 
 ### Panorama
 
@@ -68,7 +68,7 @@ Die Gedankenwelten (luc)
 >
 > Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
 
-> → *3 weitere in* [[Panorama]]
+> → *2 weitere in* [[Panorama]]
 
 ### Denker
 
@@ -92,7 +92,7 @@ Die Gedankenwelten (luc)
 >
 > Es gibt kein richtiges Leben im falschen – und doch steckt die Utopie in der Kritik. Walther Ziegler erklärt Adorno: wie Aufklärung in Herrschaft umschlägt und Kulturindustrie das Glück betrügt.
 
-> → *4 weitere in* [[Denker]]
+> → *3 weitere in* [[Denker]]
 
 ### Geistesblitz
 

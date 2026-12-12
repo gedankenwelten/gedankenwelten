@@ -18,7 +18,7 @@ tags:
 aliases:
   - Irankrieg Monitor
   - Völkerrecht Iran
-description: "Der Bruch ist nicht neu, neu ist die Gleichgültigkeit danach. Am Ende ist das Völkerrecht trotzdem nicht, sagt Kai Ambos: Missachten können es sich nur die Großen leisten."
+description: "Der Bruch ist nicht neu, neu ist die Gleichgültigkeit danach. Am Ende ist das Völkerrecht trotzdem nicht, sagt Kai Ambos: Missachtung können sich nur die Großen leisten."
 raetsel: "Das Buch brennt nicht. Es wartet, dass einer laut vorliest."
 ---
 
@@ -35,7 +35,7 @@ raetsel: "Das Buch brennt nicht. Es wartet, dass einer laut vorliest."
 </details>
 
 > [!abstract] Worum es geht
-> Der Bruch ist nicht neu, neu ist die Gleichgültigkeit danach. Am 28. Februar 2026 griffen die USA und Israel den Iran an, Ali Khamenei wurde getötet. Zehn Tage später sitzen bei MONITOR der Völkerrechtler Kai Ambos und die Iran-Forscherin Diba Mirzaei. Dass der Angriff das Völkerrecht bricht, steht für Ambos außer Frage. Was ihn erschüttert, ist etwas anderes: kein Sicherheitsrat, keine Generalversammlung, nicht einmal eine Koalition der Willigen. Die Haltung der Regierung fasst er in ein Wort, das er nicht ganz ausspricht: *„Sch… egal.“* Am Ende ist das Völkerrecht für ihn trotzdem nicht, die These vom Ende nennt er „einfach falsch“: Missachten können es sich nur die USA und China leisten, alle anderen brauchen es. Warum Berlin den Bruch nicht benennt, erklärt er mit einer These, die er selbst so nennt: Angst vor Trump. Mirzaei hält einen demokratischen Wandel im Iran derzeit für „schwierig bis hin zu sehr unwahrscheinlich“ und hört in der Region, das Recht gelte nur, wo es dem Westen passe.
+> Der Bruch ist nicht neu, neu ist die Gleichgültigkeit danach. Am 28. Februar 2026 griffen die USA und Israel den Iran an, Ali Khamenei wurde getötet. Zehn Tage später sitzen bei MONITOR der Völkerrechtler Kai Ambos und die Iran-Forscherin Diba Mirzaei. Dass der Angriff das Völkerrecht bricht, steht für Ambos außer Frage. Was ihn erschüttert, ist etwas anderes: kein Sicherheitsrat, keine Generalversammlung, nicht einmal eine Koalition der Willigen. Die Haltung der Regierung fasst er in ein Wort, das er nicht ganz ausspricht: *„Sch… egal.“* Am Ende ist das Völkerrecht für ihn trotzdem nicht, die These vom Ende nennt er „einfach falsch“: Missachtung können sich nur die USA und China leisten, alle anderen brauchen es. Warum Berlin den Bruch nicht benennt, erklärt er mit einer These, die er selbst so nennt: Angst vor Trump. Mirzaei hält einen demokratischen Wandel im Iran derzeit für „schwierig bis hin zu sehr unwahrscheinlich“ und hört in der Region, das Recht gelte nur, wo es dem Westen passe.
 
 Quelle: [MONITOR studioM: „Trumps Weltordnung: Schluss mit Völkerrecht?“ — WDR/ARD](https://www.youtube.com/watch?v=UW9QwrPSuP0), aufgezeichnet 10.03.2026
 
