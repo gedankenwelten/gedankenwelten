@@ -420,7 +420,7 @@ Dort kam der Druck als Erpressung zwischen Staaten, hier droht der Finanzmarkt d
 
 ### → [[Zeitgeist/Stremlau und Goepel — Investieren NEU DENKEN|Stremlau und Göpel — Investieren NEU DENKEN]]
 
-Silke Stremlaus „Geld ist niemals neutral“ ist die Anlageseite von Göpels „Geld ist eine Beziehung“. Dort warnen sie vor ausländischen Infrastrukturinvestoren mit Renditeerwartungen von neun bis zwölf Prozent, die am Ende höhere Nutzungsentgelte bedeuten; hier kehrt das als Autobahn-Anleihe wieder. Bei Stremlau ist die Finanzwirtschaft noch „eine der wirkungsvollsten Stellschrauben“, die man richtig drehen muss. Im *Standard* will Göpel das Ziel des Systems selbst umschreiben, eine Stufe höher auf Meadows' Liste (so unsere Einordnung).
+Silke Stremlaus „Geld ist niemals neutral“ ist die Anlageseite von Göpels „Geld ist eine Beziehung“. Dort warnen sie vor ausländischen Infrastrukturinvestoren mit Renditeerwartungen von neun bis zwölf Prozent, die am Ende höhere Nutzungsentgelte bedeuten; hier kehrt das als Autobahn-Anleihe wieder. Mit Stremlau geht es noch darum, die Kapitalflüsse in die richtige Richtung zu lenken. Im *Standard* will Göpel das Ziel des Systems selbst umschreiben, eine Stufe höher auf Meadows' Liste (so unsere Einordnung).
 
 ### → [[Zeitgeist/Maja Goepel und Achim Truger — Wachstum NEU DENKEN|Maja Göpel und Achim Truger — Wachstum NEU DENKEN]]
 

@@ -184,7 +184,7 @@ Die Schwester-Note zum selben Anlass (Plastiktütenfreier Tag): Yoran zeigt von 
 
 ### → [[Zeitgeist/Stremlau und Goepel — Investieren NEU DENKEN]]
 
-Bendsens engste Verbündete: Stremlaus „Geld ist niemals neutral" ist die Finanzmarkt-Fassung von Bendsens Kostenwahrheit, und beide beschreiben denselben Reifungspfad — von der ethischen Nische zur harten Risikorechnung (Zirkularität als „klassischer Risikofaktor", nicht als grünes Extra).
+Stremlau erzählt, wie Nachhaltigkeit im Finanzmarkt von der ethischen Nische zum Risikomanagement wurde. Bendsens Satz, Zirkularität sei für Banken ein „klassischer Risikofaktor" und kein grünes Extra, steht an derselben Stelle dieses Weges.
 
 ### → [[Zeitgeist/Maja Goepel und Achim Truger — Wachstum NEU DENKEN]]
 

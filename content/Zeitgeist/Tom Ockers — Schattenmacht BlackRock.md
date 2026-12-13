@@ -335,7 +335,7 @@ Davidoff Solomon sagt im Film, große Fonds müssten nichts erzwingen. Bülow be
 
 Das Panorama hält Kapitaldeckung für keine Lösung. Diese Note zeigt, wer den Kanal stellt, durch den sie fließen soll: Altersvorsorgedepot seit März 2026, Frühstart-Rente in Beratung, BlackRock mit dreizehn Vorhaben im Lobbyregister. Und sie bringt die Gegenseite, die dort fehlt: Index-ETFs kosteten 2025 im Schnitt 0,14 % im Jahr.
 
-### → [[Zeitgeist/Stremlau und Goepel — Investieren NEU DENKEN#"Geld ist niemals neutral" — die Grundthese|Stremlau und Göpel — Investieren NEU DENKEN]]
+### → [[Zeitgeist/Stremlau und Goepel — Investieren NEU DENKEN#Geld ist niemals neutral|Stremlau und Göpel — Investieren NEU DENKEN]]
 
 BlackRocks Papier von 2018 sagt, Vermögensverwalter dürften keine eigenen Ansichten fördern; Stremlaus Satz, Geld sei niemals neutral, ist die Gegenthese. Der Weg vom Klimabrief 2020 zum Austritt aus der Net Zero Asset Managers Initiative 2025 unter texanischem Druck ist der Backlash, den sie beschreibt.
 

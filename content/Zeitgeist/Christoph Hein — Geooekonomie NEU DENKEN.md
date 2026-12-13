@@ -366,6 +366,10 @@ Heins Blick auf Wirtschaft als Machtinstrument fragt, was in Gießmanns Geschich
 
 Wie die Abhängigkeit von den USA beim Gas aussieht, rechnet Patrick Kaczmarczyk vor: vom russischen Gas ins amerikanische Flüssiggas, und mit einer Warnung vor neuen Abhängigkeiten in Nordafrika.
 
+### → [[Zeitgeist/Stremlau und Goepel — Investieren NEU DENKEN|Stremlau und Göpel — Investieren NEU DENKEN]]
+
+Was Göpel hier über die Berichtspflichten als Kampfbegriff sagt, erzählt Silke Stremlau im selben Podcast von innen: Unter dem Stichwort Bürokratieabbau habe sich der Rückschlag gegen die Nachhaltigkeitsregeln gesammelt, und Abgeordnete kannten oft nur die Geschichten von tausend Datenpunkten. Zugleich nennt sie die Berichte, die Banken heute liefern, „Zahlenfriedhöfe“.
+
 ---
 
 ## Weiterdenken

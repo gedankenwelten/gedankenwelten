@@ -253,7 +253,7 @@ Kemper analysiert Faschismus als strukturelles Phänomen moderner Gesellschaften
 
 ### → [[Zeitgeist/Stremlau und Goepel — Investieren NEU DENKEN]]
 
-Stremlau beschreibt den ESG-Backlash als konzertierte Lobby-Strategie von Unternehmen, die den Strukturwandel verhindern wollen. Dörre erklärt den soziologischen Grund dafür: Transformationswiderstand ist kein Versehen, sondern Klasseninteresse — Kapital handelt unter dem Druck kurzfristiger Eigenkapitalrenditen, nicht langfristiger gesellschaftlicher Notwendigkeit. Stremlaus empirischer Befund bekommt durch Dörre eine strukturanalytische Erklärung.
+Stremlau beschreibt den Rückschlag gegen ESG als Werk von Unternehmen, die am Fossilen hängen, verstärkt durch Populismus aus den USA. Dörre erklärt den soziologischen Grund dafür: Transformationswiderstand ist kein Versehen, sondern Klasseninteresse — Kapital handelt unter dem Druck kurzfristiger Eigenkapitalrenditen, nicht langfristiger gesellschaftlicher Notwendigkeit. Stremlaus Beobachtung aus der Praxis bekommt durch Dörre eine strukturanalytische Deutung (so unsere Einordnung).
 
 ### → [[Denker/Chantal Mouffe — Das Politische und die Politik]]
 Mouffe argumentiert für einen agonistischen Demokratiebegriff, der Konflikt als konstitutiv begreift. Dörres Konzept der Konfliktpartnerschaft — Konflikte als Produktivkraft statt zu unterdrücken — ist das Pendant auf Betriebsebene. Beide stellen sich gegen post-politische Konsensvorstellungen.
