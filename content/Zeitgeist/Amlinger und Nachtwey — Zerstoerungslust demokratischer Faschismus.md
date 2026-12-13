@@ -304,6 +304,10 @@ Bogner nimmt den libertären Zweifler aus *Gekränkte Freiheit* auf („So wird 
 
 Robert Misik setzt eine Stufe später an: Was macht die Agitation aus dem blockierten Leben? Seine „Lehrjahre der Unbarmherzigkeit“ beschreiben, wie aus Zerstörungslust Grausamkeit gegen konkrete Andere wird; die Reporterin Antonie Rietzschel hält dagegen, dass viele dieser Menschen nicht hasserfüllt sind.
 
+### → [[Paul Ricoeur — Die zweite Naivitaet|Paul Ricœur — Die zweite Naivität]]
+Ricœurs kleine Ethik hat drei Glieder: das gute Leben, mit und für die anderen, in gerechten Institutionen. In unserer Lesart verweigert der libertäre Autoritarismus das dritte, die Institution als den Ort, an dem die Sorge auch dem gilt, dem man nie begegnet.
+
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

@@ -255,6 +255,10 @@ Ein KI-Agent antwortet, wer seine Werte gegeben bekommen habe, könne nicht wiss
 
 Matthias Domaschk unterschreibt 1976 gegen Biermanns Ausbürgerung, damit er seinem Kind später in die Augen sehen kann. Das ist, so unsere Lesart, Arendts Frage, ob man mit sich selbst leben kann, in der DDR gestellt.
 
+### → [[Paul Ricoeur — Die zweite Naivitaet|Paul Ricœur — Die zweite Naivität]]
+Ricœur wählt 1993 ausdrücklich Arendts Natalität gegen Heideggers Sein zum Tode: Ich bin nicht der Ursprung, ich komme immer nach ihm, und man hat mit mir gesprochen, bevor ich sprach.
+
+
 ---
 
 ## Weiterdenken

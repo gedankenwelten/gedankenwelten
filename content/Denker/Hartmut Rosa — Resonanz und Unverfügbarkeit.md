@@ -283,6 +283,8 @@ Bleischs Sprechstunde — die Stunde kann ich verlangen, das Zuhören nicht — 
 ### → [[Harald Welzer und Barbara Bleisch — Grosszuegigkeit und Gegenwaertigkeit|Harald Welzer und Barbara Bleisch — Großzügigkeit und Gegenwärtigkeit]]
 
 Bleisch hält Welzer Rosas *Situation und Konstellation* vor; er antwortet mit dem ironischen Zugbegleiter — Spielraum gibt es noch.
+- [[Paul Ricoeur — Die zweite Naivitaet|Paul Ricœur — Die zweite Naivität]] — Ricœurs zweite Naivität ist die Haltung, die nach der Kritik wieder zulässt, dass die Welt antwortet: hinhören, obwohl man weiß, wie es gemacht ist; Rosa nennt Ricœur dabei nicht, die Brücke ist unsere.
+
 
 ## Weiterdenken
 

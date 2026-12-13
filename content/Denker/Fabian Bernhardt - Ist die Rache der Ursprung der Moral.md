@@ -261,6 +261,10 @@ Das wachsende Panorama zur Großzügigkeit führt diese Note als Stimme unter �
 
 Der Dritte mit dem Schwert im Ruhestand: Ein Hamburger Jugendrichter sucht die auf, die er als Jugendliche verurteilt hat, und holt das Gespräch nach, das ihm im Amt verwehrt war. Eine von ihnen sagt ihm, sie hätte damals lieber mit ihm allein gesprochen als über einen Anwalt.
 
+### → [[Paul Ricoeur — Die zweite Naivitaet|Paul Ricœur — Die zweite Naivität]]
+Der Gedanke hinter dem Satz, den Bernhardt zitiert, steht auch in einer Vorlesung von 1994: Ricœur nennt dort die Empörung über das offen Ungerechte den ersten Zugang zur Gerechtigkeit. Und in einem Radiogespräch von 1993 sagt er, es sei immer der andere, der schuldig ist, nah an Bernhardts „Rache, das machen nur die anderen“.
+
+
 ---
 
 ## Weiterdenken
