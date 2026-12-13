@@ -22,6 +22,30 @@ Die Gedankenwelten (luc)
 
 *Alles fließt — auch eine Gedankenwelt. Hier sammelt sich, was zuletzt entstanden ist.*
 
+### Zeitgeist
+
+> **13.12.** — [[Zeitgeist/Helen Keller — Voelkerrecht zahnloser Tiger|Helen Keller — Völkerrecht: Ein zahnloser Tiger?]]
+>
+> Wer den Tod des Völkerrechts ausruft, hilft denen, die es brechen. Für die Völkerrechtlerin Helen Keller gehört das Fehlen einer Weltpolizei zum Wesen dieser Ordnung, und sie wirkt trotzdem.
+
+> **12.12.** — [[Zeitgeist/ARTE — Das Krankenhaus im Zug|ARTE — Das Krankenhaus im Zug]]
+>
+> Wo der Arzt fehlt oder zu teuer ist, kommt ein Zug. Eine ARTE-Reportage begleitet den Phelophepa durch die Nordkap-Provinz Südafrikas: ein Gelingen seit 1994 und ein stiller Befund über ein Land, das ihn noch immer braucht.
+
+> **12.12.** — [[Zeitgeist/UBS Center — Die Schweiz zwischen den Grossmaechten|UBS Center — Die Schweiz zwischen den Großmächten]]
+>
+> Reich und schwach zu sein, sei eine ganz schlechte Voraussetzung, sagt der frühere Armeechef. Ein Zürcher Podium im Mai 2026 fragt, was die Neutralität noch trägt, wenn die Regeln brechen, und stellt fest, wie wenig die Schweiz sich darüber einig ist.
+
+> **11.12.** — [[Zeitgeist/PhoenixRunde — Machtpoker in Peking, Trump trifft Xi|PhoenixRunde — Machtpoker in Peking: Trump trifft Xi]]
+>
+> Trump fliegt zu Xi, nicht umgekehrt, und schon das ist die Botschaft. Am Vorabend des Gipfels streitet eine Runde, wer wen braucht, was Taiwan wert ist und wer die Regeln schreibt.
+
+> **11.12.** — [[Zeitgeist/PhoenixRunde — Trumps Iran-Krieg: Chaos oder Strategie?|PhoenixRunde — Trumps Iran-Krieg: Chaos oder Strategie?]]
+>
+> Vier Wochen Krieg, und Iran hält mit Hormus einen stärkeren Hebel als zuvor. Weiß Washington, was es mit diesem Krieg will? Und was hat Europa selbst versäumt?
+
+> → *4 weitere in* [[Zeitgeist]]
+
 ### Denker
 
 > **13.12.** — [[Denker/Paul Ricoeur — Die zweite Naivitaet|Paul Ricœur — Die zweite Naivität]]
@@ -69,30 +93,6 @@ Die Gedankenwelten (luc)
 > Klare Normen, kaum Vollstreckung, ein Gericht, das seine eigenen Richter nicht schützen kann. Sieben offene Fragen: Schreckt das Völkerrecht ab, ist es Siegerjustiz, wer setzt es durch, wann ist es Völkermord, lässt er sich verhüten, hilft es, den Bruch zu benennen, und wann darf ein Staat zuerst schlagen?
 
 > → *3 weitere in* [[Panorama]]
-
-### Zeitgeist
-
-> **12.12.** — [[Zeitgeist/ARTE — Das Krankenhaus im Zug|ARTE — Das Krankenhaus im Zug]]
->
-> Wo der Arzt fehlt oder zu teuer ist, kommt ein Zug. Eine ARTE-Reportage begleitet den Phelophepa durch die Nordkap-Provinz Südafrikas: ein Gelingen seit 1994 und ein stiller Befund über ein Land, das ihn noch immer braucht.
-
-> **12.12.** — [[Zeitgeist/UBS Center — Die Schweiz zwischen den Grossmaechten|UBS Center — Die Schweiz zwischen den Großmächten]]
->
-> Reich und schwach zu sein, sei eine ganz schlechte Voraussetzung, sagt der frühere Armeechef. Ein Zürcher Podium im Mai 2026 fragt, was die Neutralität noch trägt, wenn die Regeln brechen, und stellt fest, wie wenig die Schweiz sich darüber einig ist.
-
-> **11.12.** — [[Zeitgeist/PhoenixRunde — Machtpoker in Peking, Trump trifft Xi|PhoenixRunde — Machtpoker in Peking: Trump trifft Xi]]
->
-> Trump fliegt zu Xi, nicht umgekehrt, und schon das ist die Botschaft. Am Vorabend des Gipfels streitet eine Runde, wer wen braucht, was Taiwan wert ist und wer die Regeln schreibt.
-
-> **11.12.** — [[Zeitgeist/PhoenixRunde — Trumps Iran-Krieg: Chaos oder Strategie?|PhoenixRunde — Trumps Iran-Krieg: Chaos oder Strategie?]]
->
-> Vier Wochen Krieg, und Iran hält mit Hormus einen stärkeren Hebel als zuvor. Weiß Washington, was es mit diesem Krieg will? Und was hat Europa selbst versäumt?
-
-> **10.12.** — [[Zeitgeist/MONITOR — Irankrieg und das Ende des Völkerrechts|MONITOR — Irankrieg und das Ende des Völkerrechts?]]
->
-> Der Bruch ist nicht neu, neu ist die Gleichgültigkeit danach. Am Ende ist das Völkerrecht trotzdem nicht, sagt Kai Ambos: Missachtung können sich nur die Großen leisten.
-
-> → *3 weitere in* [[Zeitgeist]]
 
 ### Geistesblitz
 

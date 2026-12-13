@@ -292,7 +292,7 @@ Semsrotts „Abschlussreferat" über seine 5 Jahre als MEP ist das Gegenstück z
 
 ### → [[Helen Keller — Voelkerrecht zahnloser Tiger]]
 
-Sonneborn fordert implizit Souveränität und demokratische Kontrolle über Kriegsausgaben — Keller analysiert genau die Ordnung, die Souveränität schützen soll, und warum sie versagt. Kellers Diagnose des Völkerrechts als „zahnloser Tiger" ohne Durchsetzungsmechanismus ist die juristische Seite von Sonneborns politischer Klage: Wenn es keine funktionierende internationale Ordnung gibt, füllen Machtlogik und Kapitalinteressen das Vakuum.
+Sonneborn liest den Krieg als Geschäft des Kapitals, in dem Machtlogik und Kapitalinteressen das Feld bestimmen. Keller hält dagegen, dass das Völkerrecht auch ohne zentrale Durchsetzung wirkt: Die meisten Staaten halten es meist aus eigenem Interesse ein, und wer es für zahnlos erklärt, hilft denen, die es brechen.
 
 ### → [[Clara Mattei — Geschichte der Austeritaetspolitik]]
 

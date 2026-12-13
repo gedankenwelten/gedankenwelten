@@ -114,7 +114,7 @@ Göpel will Entscheidungen danach gewichten, ob sie unumkehrbare Folgen haben. V
 
 ### → [[DenkerVita/Helen Keller|Helen Keller]]
 
-Die Zürcher Völkerrechtlerin verteidigt das Klimaseniorinnen-Urteil des Straßburger Gerichtshofs, von Scheliha hat mit dem „französischen Klimabeschluss“ des Conseil constitutionnel den Vergleichsfall bearbeitet. Beide sehen Gerichte als Hüter der Zukunft, die durchsetzen, was die Politik aufschiebt. Von Scheliha zieht daraus aber die vorsichtigere Lehre: Die Gerichte setzen nur die Grenzen, die eigentliche Arbeit muss im Parlament geschehen.
+Die Zürcher Völkerrechtlerin verteidigt das Klimaseniorinnen-Urteil des Straßburger Gerichtshofs: Gerichte suchten sich ihre Fälle nicht aus, und wer eine Klimaklage nicht beantworte, verweigere das Recht. Von Scheliha hat mit dem „französischen Klimabeschluss“ des Conseil constitutionnel den Vergleichsfall bearbeitet und zieht die vorsichtigere Lehre: Die Gerichte setzen nur Mindeststandards, die Abwägung gehört dem Parlament (unsere Gegenüberstellung).
 
 ### → [[DenkerVita/Barbara Bleisch|Barbara Bleisch]]
 

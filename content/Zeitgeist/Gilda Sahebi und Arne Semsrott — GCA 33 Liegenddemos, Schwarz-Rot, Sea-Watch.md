@@ -229,7 +229,7 @@ Manow erklärt strukturell, warum das Paradox dieser Note (AfD steigt trotz nied
 
 ### → [[Zeitgeist/Helen Keller — Voelkerrecht zahnloser Tiger]]
 
-Sea-Watch beschossen, 35.000 Tote, EU-finanzierte libysche Milizen: Das ist Kellers These der normativen Erosion durch Duldung — das Völkerrecht versagt nicht wegen fehlender Regeln, sondern weil Staaten aktiv Verstöße finanzieren.
+Sea-Watch beschossen, 35.000 Tote, eine EU, die mit libyschen Milizen zusammenarbeitet: Für Keller liegt das Problem in solchen Fällen nicht beim Völkerrecht, sondern bei den Machthabern, so unsere Einordnung; über das Mittelmeer spricht sie in ihrer Sendung nicht.
 
 ### → [[Zeitgeist/Heinz Bude — Gesellschaft der Angst]]
 
