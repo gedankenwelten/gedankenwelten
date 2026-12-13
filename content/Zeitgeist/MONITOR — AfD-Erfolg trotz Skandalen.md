@@ -239,7 +239,7 @@ Die materielle Kehrseite des AfD-Erfolgs: Evers' *Fun Facts Utopia* zitiert den 
 
 ### → [[Spuren/AfD-an-der-Macht-die-Probe-auf-das-Gutachten|Spur: AfD an der Macht — die Probe auf das Gutachten]]
 
-MONITORs Befund, dass Empörung als Messgröße verbraucht ist, wurde zum Konstruktionsprinzip der AfD-Spur: Sie zählt keine Skandale, sondern nur Maßnahmen — Eingriffe in Gegner, Würde, Institutionen, geprüft am GFF-Maßstab.
+MONITOR dokumentiert, dass Skandale der AfD kaum schaden. Unsere Folgerung daraus, Empörung sei als Messgröße verbraucht, wurde zum Konstruktionsprinzip der AfD-Spur: Sie zählt keine Skandale, sondern nur Maßnahmen — Eingriffe in Gegner, Würde, Institutionen, geprüft am GFF-Maßstab.
 
 ### → [[Zeitgeist/Alexander Thiele — Rechtspopulismus und der demokratische Verfassungsstaat|Alexander Thiele — Rechtspopulismus und der demokratische Verfassungsstaat]]
 

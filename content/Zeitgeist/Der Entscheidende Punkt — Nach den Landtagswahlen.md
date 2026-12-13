@@ -357,6 +357,10 @@ Hensels lange Abschiedsbewegung lässt sich zweimal erzählen: als Antwort auf e
 
 Antonie Rietzschel, die Siegmund im Wahlkampf begleitete, beschreibt die Hoffnung seiner Anhänger als „missionarische Mission“; Robert Misik deutet sie mit Löwenthal als den Punkt, an dem Negativismus in Euphorie umschlägt.
 
+### → [[Zeitgeist/Der Entscheidende Punkt — Siegmund wird Ministerpraesident|Der Entscheidende Punkt — Siegmund wird Ministerpräsident]]
+
+Die Folge danach, am Tag der Wahl des ersten AfD-Ministerpräsidenten in Sachsen-Anhalt. Aus der „Hoffnungspartei“ wird bei Hans Jessen eine Hoffnung auf ein Gestern, das es nie gab, und Albrecht von Lucke hofft auf einen heilsamen Schock, den Anna Lehmann nicht sieht.
+
 ---
 
 ## Weiterdenken

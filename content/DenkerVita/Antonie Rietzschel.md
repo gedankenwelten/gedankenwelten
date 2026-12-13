@@ -85,6 +85,8 @@ Rietzschel spricht als Reporterin, nicht als Partei: Eine politische Zuordnung l
 - [[DenkerVita/Stephan Marks|Stephan Marks]] — die Psychologie hinter ihrem Einwand: Beschämung treibt Menschen tiefer hinein, Interesse ist die einzige Chance.
 - [[DenkerVita/Robert Misik|Robert Misik]] — ihr Gegenüber am taz-Abend; sie widerspricht seiner Pathologisierung und bestätigt zugleich seine These von der Euphorie der Anhänger.
 - [[DenkerVita/Marina Kormbaki|Marina Kormbaki]] — nennt die AfD eine „Hoffnungspartei“, so wie Rietzschel bei Siegmunds Anhängern eine positive Vision erlebt.
+- [[DenkerVita/Ulrich Siegmund|Ulrich Siegmund]] — Der Mann, den sie im Wahlkampf begleitete, ist seit dem 8. Dezember 2026 Ministerpräsident von Sachsen-Anhalt.
+- [[DenkerVita/Anna Lehmann|Anna Lehmann]] — Lehmann war am Tag der Wahl in Magdeburg und sieht wie Rietzschel die Stärke der AfD in der Schwäche der CDU.
 
 ---
 

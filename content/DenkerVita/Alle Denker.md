@@ -574,6 +574,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Ludwig Wittgenstein|Ludwig Wittgenstein]]** — Philosoph, Begründer Sprachphilosophie; Linguistic Turn, "Wovon man nicht sprechen kann, darüber muss man schweigen", Sprachspiele als Lebensformen
 
+**[[DenkerVita/Anna Lehmann|Anna Lehmann]]** — Journalismus, Leiterin des taz-Parlamentsbüros, die nach Magdeburg fordert, Demokratie im Alltag einzuüben und über Kompromisse anders zu berichten.
+
 ## M
 
 **[[DenkerVita/Cristina Monge|Cristina Monge]]** — Politologin und Soziologin (Promotion in Zaragoza, lehrt an der Complutense), Präsidentin von Más Democracia; Unmut in der Demokratie, ökologischer Umbau und Demokratie bedingen einander; *Contra el descontento* (Premio Paidós 2026)
@@ -930,6 +932,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Marco Sieber|Marco Sieber]]** — Unternehmer, Mitinhaber der SIGA Holding AG in Ruswil, Kompass Europa; der heutige EU-Marktzugang reiche, die Übernahme von EU-Recht koste die direkte Demokratie
 
 **[[DenkerVita/Thomas Süssli|Thomas Süssli]]** — Chef der Schweizer Armee 2020–2025, Korpskommandant, vorher Banker und Wirtschaftsinformatiker; reich und schwach ist eine schlechte Voraussetzung, die Schweiz darf kein Loch in Europas Sicherheitsarchitektur sein
+
+**[[DenkerVita/Ulrich Siegmund|Ulrich Siegmund]]** — AfD-Politiker (*1990, Havelberg), seit 8. Dezember 2026 Ministerpräsident von Sachsen-Anhalt und erster der AfD in einem Land; freundlicher Kümmerer-Ton auf TikTok, im Programm eine „Remigrationsoffensive“, Kündigung von Vereinsförderung und Regieren per Erlass.
 
 ## T
 

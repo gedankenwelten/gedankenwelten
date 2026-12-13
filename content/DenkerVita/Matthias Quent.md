@@ -84,6 +84,8 @@ Wir lesen Quent als engagierten Wissenschaftler: Er forscht empirisch und argume
 
 - [[DenkerVita/Valentina Chiofalo]] — Quent analysiert soziologisch, warum die AfD Ohnmacht instrumentalisiert; Chiofalo prüft juristisch, ob die AfD verfassungswidrig handelt. Beide arbeiten an wehrhafter Demokratie, mit völlig unterschiedlichen Werkzeugen — Quent erklärt das Warum, Chiofalo arbeitet am juristischen Ob.
 - [[DenkerVita/Bijan Moini]] — Beide zivilgesellschaftliche Akteure gegen die AfD: Moini rechtlich-strategisch (GFF), Quent soziologisch-präventiv (IDZ, Rechtsextremismusforschung). Unterschiedliche Fronten desselben Projekts: Demokratieschutz.
+- [[DenkerVita/Anna Lehmann|Anna Lehmann]] — Sie beschreibt die AfD-Stimme als Erfahrung von Selbstwirksamkeit für die, die sich ungesehen fühlen; Quent misst, dass Selbstwirksamkeit in einer ungleichen Gesellschaft ein Privileg ist. Die Brücke ist unsere.
+- [[DenkerVita/Ulrich Siegmund|Ulrich Siegmund]] — Was Quent im September für eine AfD-Landesregierung beschrieb, Fördermittel, Daten, Stellen, kündigte Siegmund als Regierungsprogramm an, über Erlasse und Förderbescheide; seit dem 8. Dezember 2026 ist er Ministerpräsident.
 
 ## Gedankenwelten-Notes
 

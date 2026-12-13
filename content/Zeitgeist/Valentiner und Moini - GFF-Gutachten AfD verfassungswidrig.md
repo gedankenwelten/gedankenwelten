@@ -262,6 +262,10 @@ Matthias Quent formuliert dort die Position, für die dieses Gutachten die Vorwe
 
 Das Gutachten zählt das Kopftuchverbot zu den Maßnahmen, die erst im Konzept der Bürgerklassen tragen. Die Nachbesprechung der Schweizer Reportage zeigt, was solche Verbote messbar bewirken (Frankreich 2004: seltenere Abschlüsse, mehr erlebte Diskriminierung) und dass Österreichs Verfassungsgericht ein Verbot 2020 kippte, weil es nur eine Gruppe traf. Eine Verbindung der Schweizer Vorstöße zur AfD-Analyse ist damit nicht behauptet.
 
+### → [[Zeitgeist/Der Entscheidende Punkt — Siegmund wird Ministerpraesident#Ein Tag, an dem der Parlamentarismus verloren hat|Der Entscheidende Punkt — Siegmund wird Ministerpräsident]]
+
+Am 8. Dezember 2026 stellte der AfD-Fraktionschef in Sachsen-Anhalt Parlamentarismus und Demokratie gegeneinander, und Albrecht von Lucke sieht darin die Verfassungswidrigkeit der Partei. Das Gutachten hat genau diesen Punkt als „nicht nachweisbar“ liegen lassen; ob er trägt, wird sich an der Praxis zeigen, die die Spur verfolgt.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

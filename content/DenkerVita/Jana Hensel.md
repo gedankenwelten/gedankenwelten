@@ -103,6 +103,7 @@ Hensel ist keine Parteipolitikerin und keine Aktivistin. Sie schreibt aus der li
 - [[DenkerVita/Herfried Münkler|Herfried Münkler]] — Gegenposition. Münkler liest „Wir sind das Volk“ als gepanzertes Syndrom, Hensel nimmt die ostdeutsche Erfahrung als eigene ernst. Der Vorwurf ihrer Kritiker, bei ihr fehle die Prägung durch die Diktatur, ist Münklers These.
 - [[DenkerVita/Aladin El-Mafaalani|Aladin El-Mafaalani]] — Dieselbe Beobachtung, zwei Deutungen: Hensels „lange Abschiedsbewegung“ der Nichtwähler, die in der AfD einen Ort finden, ist bei El-Mafaalani die Vergemeinschaftung vorher isolierter Misstrauender. Wo sie einen materiellen Kern sieht, sieht er stabile Einstellungen.
 - [[DenkerVita/Klaus Doerre|Klaus Dörre]] — Beide finden die Basis der AfD im ostdeutschen Arbeitermilieu. Dörre ergänzt Hensels materiellen Kern um eine emotionale Ökonomie, den „Outlaw-Stolz“, den die Linke nicht mehr besetzt — eine mögliche Antwort darauf, wie die soziale Frage nach rechts wanderte.
+- [[DenkerVita/Anna Lehmann|Anna Lehmann]] — Drei Monate nach Hensels Folge von „Der Entscheidende Punkt“ nimmt Lehmann den Verteilungskampf nach rechts auf und führt die Kette weiter, ohne Hensels Zuversicht.
 
 ---
 

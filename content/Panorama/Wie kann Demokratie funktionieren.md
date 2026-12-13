@@ -447,6 +447,10 @@ Ein Modell, nach dem eine umverteilende Demokratie für Kapitaleigner mit wachse
 
 Die anthropologische Begründung der Leitplanken: Mausfeld nennt die Demokratie einen zivilisatorischen Schutzbalken gegen die Neigung der Macht zum Exzess. Die Forschung in der Note verlegt die ersten Schutzbalken weit vor jede Institution, in das Ethos egalitärer Wildbeuter.
 
+### → [[Zeitgeist/Der Entscheidende Punkt — Siegmund wird Ministerpraesident#Gehört werden|Der Entscheidende Punkt — Siegmund wird Ministerpräsident]]
+
+Am Abend der Siegmund-Wahl will Anna Lehmann Demokratie als Lebensform im Alltag einüben, vom Klassenrat an; Volksentscheide nennt sie ein wunderbares Mittel, sagt aber auch „ich sage jetzt nicht Volksentscheide oder Bürgerräte“, es brauche mehr Elemente, in denen Menschen Teil eines Projekts sind.
+
 ---
 
 ## Weiterdenken

@@ -88,6 +88,7 @@ Esken ist seit 1990 in der SPD und stand von 2019 bis 2025 an ihrer Spitze. Wir 
 - [[DenkerVita/Wilhelm Heitmeyer|Wilhelm Heitmeyer]] — sein Konzept der gruppenbezogenen Menschenfeindlichkeit trägt die Mitte-Studie, auf die sich Esken beruft.
 - [[DenkerVita/Ronen Steinke|Ronen Steinke]] — ebenfalls für ein AfD-Verbotsverfahren, aus der Sicht eines Juristen, der das Strafrecht abrüsten will.
 - [[DenkerVita/Robert Misik|Robert Misik]] — teilt am taz-Abend ihre Haltung zum Verbot trotz liberaler Bedenken: Wenn das Grundgesetz es für eine Partei vorsieht, „dann genau für diese“.
+- [[DenkerVita/Ulrich Siegmund|Ulrich Siegmund]] — Bei ihm sah sie keine positive Idee einer Gesellschaft. Am Abend seiner Wahl nennt Hans Jessen seine Vision regressiv, ein Zurück in ein Gestern, das es nie gab; das liegt zwischen ihrer Lesart und der Rietzschels.
 
 ---
 

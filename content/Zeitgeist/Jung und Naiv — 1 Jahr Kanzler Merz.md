@@ -319,6 +319,10 @@ Direkte thematische Fortsetzung: Jung analysiert im Gespräch mit Tim Gabel dies
 
 Kühnert beschreibt von innen, wie die Politik seit den Neunzigern „verlernt hat, in diesen Kategorien zu denken“: Löhne, Steuern, Verteilung, öffentliche Infrastruktur, Wohnen ([[Zeitgeist/Kevin Kuehnert — Lobbyist fuer die Zivilgesellschaft#Die verschobene Frage: vom Sozialen ins Kulturelle|MARCANT]]). Von Lucke zieht in dieser Sendung den härteren Schluss für die SPD: Sie schmiede die Nägel zu ihrem eigenen Sarg.
 
+### → [[Zeitgeist/Der Entscheidende Punkt — Siegmund wird Ministerpraesident#Die letzten Punkte|Der Entscheidende Punkt — Siegmund wird Ministerpräsident]]
+
+Am Abend der Siegmund-Wahl erinnert Jung an diesen Streit. Lucke, der hier seinen Irrtum einräumte, nennt Merz nun einen „Lehrling im Kanzleramt“, und Anna Lehmann erzählt von Kreisvorsitzenden, die sich vom Kanzler alleingelassen fühlen.
+
 ---
 
 ## Weiterdenken
