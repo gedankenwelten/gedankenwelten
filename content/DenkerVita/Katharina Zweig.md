@@ -65,6 +65,7 @@ raetsel: "Vor jedes Denken eine kleine Welle, dann stimmt der Satz."
 ## Verbindungen zu anderen Denkern
 
 - [[DenkerVita/Annette Hautli-Janisz|Annette Hautli-Janisz]] — die andere skeptische Forschungsstimme der Reihe *KI-Agenten*: Wo Zweig erklärt, warum Sprachmodelle Texte nur assoziieren, misst Hautli-Janisz auf Moltbook ein soziales Netz ohne Gespräch.
+- [[DenkerVita/Sven Körner|Sven Körner]] — Ein Informatiker aus der Praxis, der wie Zweig davor warnt, die Systeme zu vermenschlichen, „obwohl diese rein stochastisch arbeiten“. Dass Statistik fehlerfreie Syntax erzeugen kann, hielt er bis GPT-2 für ausgeschlossen; ob daraus Intelligenz wird, lässt er offen, wo Zweig für heutige Methoden nein sagt.
 
 Auf dem Podium im Deutschen Museum: [[DenkerVita/Anna Henschel|Anna Henschel]] · [[DenkerVita/Julia Inthorn|Julia Inthorn]] · [[DenkerVita/Henning Lobin|Henning Lobin]] · [[DenkerVita/Benjamin Rathgeber|Benjamin Rathgeber]]
 

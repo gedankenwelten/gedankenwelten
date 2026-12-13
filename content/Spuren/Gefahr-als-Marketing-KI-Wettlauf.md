@@ -544,6 +544,10 @@ Ein Fachmann, bei dem die Warnungen als Alarm ankommen: Beim Lesen der Arbeiten 
 
 Ein Branchenchef erwartet eine Einigung aus Furcht, sobald gefährliche Fähigkeiten offen gezeigt werden, und greift die Verfassung eines Wettbewerbers an. Ein Datenpunkt für Frage B, mit dem Gegengewicht, dass er Eindämmung schon vor seiner Zeit bei Microsoft forderte.
 
+### → [[Geistesblitz/Sven Koerner — Die naechsten 1000 Tage#Den Hammer anders halten|Sven Körner — Die nächsten 1000 Tage]]
+
+Eine europäische Stimme zu These B, die Zuordnung ist unsere: Sven Körner, Vice President bei Aleph Alpha, warnt bei Daniel Jung kaum vor der Technik, er entzaubert sie („kein Voodoo, nur viel Mathe“) und wirbt für souveräne KI für Industrie und Mittelstand, das Angebot seines Hauses. Aleph Alpha steht nicht in der Typologie.
+
 ## Quellen
 
 - [the-decoder — From GPT-2 to Claude Mythos: 'too dangerous to release'](https://the-decoder.com/from-gpt-2-to-claude-mythos-the-return-of-ai-models-deemed-too-dangerous-to-release/)

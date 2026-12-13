@@ -318,6 +318,10 @@ Gegensätzliche Gesten derselben Absage an KI-Subjekthaftigkeit: Gabriels „Mu"
 
 In einer späteren Folge begründet Scobel, der Maschine fehle Geist, weil „nie etwas wie Geist an diesem Ort war“. Gabriels Satz, KI sei nicht im Gerät, ist der Einwand, der Ryle treu bleibt.
 
+### → [[Geistesblitz/Sven Koerner — Die naechsten 1000 Tage#Der Fehler, der klingt|Sven Körner — Die nächsten 1000 Tage]]
+
+Die Gegenstimme zu „KI ist Kreativität“: Der KI-Unternehmer Sven Körner vermutet, ausdrücklich streitbar, dass die heutige KI im schlimmsten Fall verstärkt, was man ihr gibt, dann passiere „potenziell nichts Neues“. Sein Bild sind die Bienen: Ein kleiner Teil fliegt „wirres Zeug“ und findet die neue Wiese, und dieses Erkunden könnten „nach wie vor Menschen signifikant besser“.
+
 ---
 
 ## Weiterdenken

@@ -70,7 +70,25 @@ Die Gedankenwelten (luc)
 
 > → *4 weitere in* [[Denker]]
 
+### Geistesblitz
+
+> **13.12.** — [[Geistesblitz/Sven Koerner — Die naechsten 1000 Tage|Sven Körner — Die nächsten 1000 Tage]]
+>
+> Kein Voodoo, nur viel Mathe: Ein KI-Unternehmer aus Karlsruhe über Graphen und Statistik, den Hammer, den Europa anders halten soll, und die Bienen, die woanders hinfliegen.
+
+> **12.12.** — [[Geistesblitz/Marco Jorio — Wie die Schweiz neutral wurde|Marco Jorio — Wie die Schweiz neutral wurde]]
+>
+> Die Schweizer Neutralität wurde 1815 nicht verordnet. Der Historiker Marco Jorio erzählt, wie ein zerstrittenes Land zwei Jahre um sie bat und feilschte und dafür zuerst in den Krieg ziehen musste.
+
+> **09.12.** — [[Geistesblitz/ARD History — Tot in Stasi-Haft, Matthias Domaschk|ARD History — Tot in Stasi-Haft. Was geschah mit Matthias Domaschk?]]
+>
+> Ein junger Mann aus Jena steigt 1981 in den Zug zu einer Geburtstagsfeier und kommt nicht an. Zwei Tage später ist er tot, in der Untersuchungshaft der Stasi. Ob er sich das Leben nahm oder getötet wurde, ist bis heute offen.
+
 ### Panorama
+
+> **13.12.** — [[Panorama/Was macht die KI aus unserem Denken|Was macht die KI aus unserem Denken?]]
+>
+> Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben.
 
 > **13.12.** — [[Panorama/Wer macht die Meinung|Wer macht die Meinung?]]
 >
@@ -88,11 +106,7 @@ Die Gedankenwelten (luc)
 >
 > „Die Starken tun, was sie können, die Schwachen erleiden, was sie müssen“ — ein Satz von 416 v. Chr., der bis heute wie ein Naturgesetz klingt. Fünf offene Fragen dazu, ob er eins ist.
 
-> **10.12.** — [[Panorama/Wie teilt man eine endliche Welt|Wie teilt man eine endliche Welt?]]
->
-> Wer glaubt, es reiche nicht für alle, greift zu. Am Bodensee einigten sich Fischer jedes Jahr neu, beim Ozon die ganze Welt. Offene Fragen dazu, wie man teilt, was nicht mehr wächst.
-
-> → *5 weitere in* [[Panorama]]
+> → *6 weitere in* [[Panorama]]
 
 ### Spuren
 
@@ -103,20 +117,6 @@ Die Gedankenwelten (luc)
 > **08.12.** — [[Spuren/Iran-hat-der-Krieg-das-Regime-gestaerkt|Iran — hat der Krieg das Regime gestärkt, das er zerschlagen wollte?]]
 >
 > Man wollte eine atomar strebende Terror-Macht zerschlagen, nicht den Menschen helfen — die Spur prüft, ob der Krieg sein Ziel verfehlte und das Regime als Nebenwirkung sogar festigte.
-
-### Geistesblitz
-
-> **12.12.** — [[Geistesblitz/Marco Jorio — Wie die Schweiz neutral wurde|Marco Jorio — Wie die Schweiz neutral wurde]]
->
-> Die Schweizer Neutralität wurde 1815 nicht verordnet. Der Historiker Marco Jorio erzählt, wie ein zerstrittenes Land zwei Jahre um sie bat und feilschte und dafür zuerst in den Krieg ziehen musste.
-
-> **09.12.** — [[Geistesblitz/ARD History — Tot in Stasi-Haft, Matthias Domaschk|ARD History — Tot in Stasi-Haft. Was geschah mit Matthias Domaschk?]]
->
-> Ein junger Mann aus Jena steigt 1981 in den Zug zu einer Geburtstagsfeier und kommt nicht an. Zwei Tage später ist er tot, in der Untersuchungshaft der Stasi. Ob er sich das Leben nahm oder getötet wurde, ist bis heute offen.
-
-> **04.12.** — [[Geistesblitz/Emir — Koennen wir mit Tieren sprechen|Emir — Können wir mit Tieren sprechen?]]
->
-> Die Maschine trifft den Takt der Zebrafinken, ihren Sinn noch nicht. Ein Erklärvideo über KI und die Sprache der Tiere, gegen die Studien gelesen: was trägt und wo die Erzählung glättet.
 
 ### Gedanken
 

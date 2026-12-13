@@ -375,6 +375,10 @@ Krastev unterscheidet eine Störung, nach der die Normalität zurückkehrt, von 
 
 Katrin Hünemörders Bild für späte Beteiligung, man dürfe über die Farbe des Stoffs entscheiden, nicht über die Form des Stuhls, trifft den „beispielhaft partizipationsarmen Prozess“ beim digitalen Euro. Und Geraldine de Bastions Satz, Europa predige digitale Souveränität und sei schlecht darin, Alternativen bereitzustellen, findet hier ein Beispiel: eine Bank-App mit dem Slogan „Heimweh nach Europa“, die Gießmann vor allem schleppend findet.
 
+### → [[Geistesblitz/Sven Koerner — Die naechsten 1000 Tage#Den Hammer anders halten|Sven Körner — Die nächsten 1000 Tage]]
+
+Ein Fall, der an die Eurocard erinnert, so unsere Lesart: Aleph Alpha, für dessen souveräne KI Sven Körner wirbt, war im April 2026 zur Übernahme durch das kanadische Cohere angekündigt, mit 90 Prozent für Cohere. Körner nennt Souveränität ein „Unwort“ und fasst sie als Wahlfreiheit für übermorgen.
+
 ---
 
 ## Weiterdenken

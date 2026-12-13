@@ -351,6 +351,10 @@ Beide gehen vom selben Gehirn aus, das den bequemsten Weg sucht. Jung folgert, m
 
 Jungs „Lernen muss wehtun“ ist ihr „Lernen braucht Widerstand“. Ihr Einwand trifft eine andere Stelle: Am CO₂-Fußabdruck zeigt sie, wie Firmen der Regulierung auswichen und die Verantwortung den Einzelnen zuschoben. Jungs Antworten, der Kurs für jeden Azubi, der Elternführerschein, der frisch trainierte Kanal, legen fast alles auf den Einzelnen, gegen ein Geschäftsmodell, das mit Milliarden gebaut ist.
 
+### → [[Geistesblitz/Sven Koerner — Die naechsten 1000 Tage#37 Sekunden Daniel Jung|Sven Körner — Die nächsten 1000 Tage]]
+
+Jungs Gespräch mit dem Informatiker, mit dem er den Prototyp baute, der aus einem Video die passenden „37 Sekunden“ findet. Körner sieht dort eine Minderheit, die mit der KI besser lernt, und eine Mehrheit, die nicht mehr lernen muss, und schlägt mündliche Prüfungen vor. Bei Kindern und Handys hält Jung ihm entgegen, dass ein Kind ohne Handy in der dritten Klasse allein dasteht.
+
 ---
 
 ## Weiterdenken
