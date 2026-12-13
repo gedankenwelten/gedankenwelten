@@ -85,7 +85,7 @@ Meinungsforscherin Mütze misst die Folge des Heizungshammers: eine „Null-eins
 Der Gegenpol zum Heizungshammer: statt einen Kampfbegriff zu prägen, das Vokabular (Heimat, Freiheit) zurückerobern — dasselbe Heizungsgesetz vom anderen Ende des Kulturkampfs.
 
 ### → [[Stremlau und Goepel — Investieren NEU DENKEN]]
-Der konkrete Preis: Stadtwerke pausieren ihre Wärmeleitplanung, weil das zerfetzte GEG jede Planungssicherheit zerstört hat.
+Was nachwirkt: Im Frühjahr 2026 halten Stadtwerke ihre Wärmeplanung an, weil mit dem neuen Heizungsgesetz, das Gasheizungen wieder erlaubt, die Richtung wieder offen ist. Der Streit von 2023 ist dort die Vorgeschichte, nicht die einzige Ursache.
 
 ### → [[Martin Oetting — Faschismus stoppen mit der Wahrheit]]
 Oettings These — die Lüge wirkt wie eine Droge, weil sie besser *kommuniziert* — ist die politische Zwillingsformel zum Studienbefund.

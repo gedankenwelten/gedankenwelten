@@ -40,11 +40,11 @@ Die Gedankenwelten (luc)
 >
 > Wer den Tod des Völkerrechts ausruft, hilft denen, die es brechen. Für die Völkerrechtlerin Helen Keller gehört das Fehlen einer Weltpolizei zum Wesen dieser Ordnung, und sie wirkt trotzdem.
 
-> **12.12.** — [[Zeitgeist/ARTE — Das Krankenhaus im Zug|ARTE — Das Krankenhaus im Zug]]
+> **13.12.** — [[Zeitgeist/Stremlau und Goepel — Investieren NEU DENKEN|Silke Stremlau & Maja Göpel — Investieren NEU DENKEN]]
 >
-> Wo der Arzt fehlt oder zu teuer ist, kommt ein Zug. Eine ARTE-Reportage begleitet den Phelophepa durch die Nordkap-Provinz Südafrikas: ein Gelingen seit 1994 und ein stiller Befund über ein Land, das ihn noch immer braucht.
+> Geld ist niemals neutral, es wirkt, je nachdem, wofür man es einsetzt. Silke Stremlau und Maja Göpel fragen, warum Geld für den Umbau da wäre und trotzdem nicht dorthin fließt.
 
-> → *7 weitere in* [[Zeitgeist]]
+> → *8 weitere in* [[Zeitgeist]]
 
 ### Denker
 

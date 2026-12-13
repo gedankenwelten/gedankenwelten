@@ -139,7 +139,7 @@ Der zweite ist **Verlustausgleich** über Vulnerabilität: Verluste sind ungleic
 
 ⚠️ **umstritten.** Alternative Kennzahlen liegen bereit: Happy Planet Index, Donut-Ökonomie, die Suffizienz-Frage nach dem *gut genug*. Göpel bringt Katherine Trebecks *The Economics of Arrival* ein: Wann ist eine Wirtschaft eigentlich gut versorgt? Ihr eigener Befund im Gespräch ist der schärfste Einwand gegen den Reflex, Geld mache eben glücklich: Was glücklich macht, ist der Zugang, den Geld garantiert — zu Bildung, Wohnraum, Gesundheit. Zugang ließe sich anders organisieren. Genau das war das Versprechen der sozialen Marktwirtschaft.
 
-Warum es dennoch nur ⚠️ bekommt: Kennzahlen ändern keine Praktiken. Suffizienz wird im Diskurs zuverlässig als „zurück in die Höhlen" konnotiert, und niemand hat bisher gezeigt, wie man eine Kreditwirtschaft auf ein Genug umstellt, deren Statik auf Wachstum ruht. An dieser Nahtstelle arbeiten [[Markus Gabriel — Ethischer Kapitalismus|Markus Gabriel]] und [[Stremlau und Goepel — Investieren NEU DENKEN|Stremlau und Göpel]].
+Warum es dennoch nur ⚠️ bekommt: Kennzahlen ändern keine Praktiken. Suffizienz wird im Diskurs zuverlässig als „zurück in die Höhlen" konnotiert, und niemand hat bisher gezeigt, wie man eine Kreditwirtschaft auf ein Genug umstellt, deren Statik auf Wachstum ruht. An dieser Nahtstelle arbeitet [[Markus Gabriel — Ethischer Kapitalismus|Markus Gabriel]]; [[Stremlau und Goepel — Investieren NEU DENKEN|Stremlau und Göpel]] fragen eine Stufe darunter, wohin das vorhandene Kapital fließt.
 
 ### Technik als Gestaltungsaufgabe behandeln
 

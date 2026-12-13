@@ -394,7 +394,7 @@ Engels vermisst in [[#Eine Regierung, die abblockt]] eine konservative Position,
 
 ### → [[Zeitgeist/Stremlau und Goepel — Investieren NEU DENKEN|Silke Stremlau und Maja Göpel — Investieren NEU DENKEN]]
 
-Was Engels in [[#Das Nahwärmenetz, das nicht kam]] an einem Dorf erzählt, kommt im Gespräch von Stremlau und Göpel für ganze Stadtwerke vor: Sie unterbrechen ihre Wärmeplanung, weil die Politik unberechenbar geworden ist, nicht aus Geldmangel. Beim Divestment treffen sich beide Notes ebenfalls. Engels meint die großen institutionellen Anleger, bei Stremlau sind es Pensionskassen und Versorgungswerke, denen die Projekte fehlen.
+Was Engels in [[#Das Nahwärmenetz, das nicht kam]] an einem Dorf erzählt, kommt im Gespräch von Stremlau und Göpel für ganze Stadtwerke vor: Sie unterbrechen ihre Wärmeplanung, weil die Politik unberechenbar geworden ist, nicht aus Geldmangel. Und beide schauen auf die großen institutionellen Anleger, bei Stremlau sind es Pensionskassen und Versorgungswerke, die in Jahrzehnten rechnen.
 
 ### → [[Geistesblitz/Alexander Bogner — Zweifeln an der Wissenschaft|Alexander Bogner — Zweifeln an der Wissenschaft]]
 

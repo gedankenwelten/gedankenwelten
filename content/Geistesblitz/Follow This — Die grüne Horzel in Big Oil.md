@@ -198,7 +198,7 @@ Drehtür-Lobbyismus als Gegengewicht zu Follow This: Während Aktionäre von au�
 
 ### → [[Zeitgeist/Stremlau und Goepel — Investieren NEU DENKEN]]
 
-Stremlau und Follow This verfolgen denselben Grundgedanken — Kapital ist niemals neutral — aber mit entgegengesetzten Hebeln: Follow This erzwingt Verantwortung von innen durch Aktionärsrechte, Stremlau gestaltet den Rahmen von außen durch EU-Taxonomie und Beiratsarbeit. Van Baals "Divestment gibt Einfluss ab" ist das Spiegelbild von Stremlaus "Wer drin ist, kann gestalten".
+Stremlau und Follow This verfolgen denselben Grundgedanken — Kapital ist niemals neutral — aber mit entgegengesetzten Hebeln: Follow This erzwingt Verantwortung von innen durch Aktionärsrechte, Stremlau arbeitet von außen, über Regeln und die Beratung der Ministerien (die EU-Taxonomie hält sie für zu kompliziert). Van Baals „Divestment gibt Einfluss ab“ trifft sich mit Stremlaus frühem Befund, dass Aktionäre als Eigentümer Macht haben, nicht nur einmal im Jahr auf der Hauptversammlung.
 
 Van Baals Divestment-Kritik ist Fromm in Reinform: Wer sich zurückzieht (verkauft), gibt Handlungsmacht ab. Wer bleibt und kämpft, lebt den Sein-Modus — Verantwortung statt Komfort.
 

@@ -379,6 +379,10 @@ Ai Weiwei bezweifelt bei Tilo Jung den Freiheitsbegriff, auf dem Sigl-Glöckners
 
 Was Sigl-Glöckner die Umkehrung nennt, das Geld, das die Ziele diktiert, erinnert Göpel im Wiener *Standard* als Merkels „finanzmarktpassende Demokratie“ und führt es bis zu Autobahn-Anleihen und Netzbetreibern, die an der Knappheit verdienen ([[Zeitgeist/Maja Goepel — Wieso nur die Reichen reicher werden#Knappheit als Geschäftsmodell|Knappheit als Geschäftsmodell]]).
 
+### → [[Zeitgeist/Stremlau und Goepel — Investieren NEU DENKEN|Stremlau und Göpel — Investieren NEU DENKEN]]
+
+Kaczmarczyks *De-Risking* hat bei Silke Stremlau Gesichter: ausländische Infrastrukturinvestoren, die mit 9 bis 12 Prozent Renditeerwartung ins Kanzleramt fahren, während deutsche Pensionskassen mit 4 bis 6 Prozent rechnen. Das höhere Angebot, sagt sie, könne ein Stadtwerk nur über höhere Preise für Wärme und Strom bezahlen.
+
 ---
 
 ## Weiterdenken

@@ -394,7 +394,7 @@ Göpels These — BIP misst nicht Wohlstand — ist die ökonomische Begründung
 
 ### → [[Zeitgeist/Stremlau und Goepel — Investieren NEU DENKEN]]
 
-Stremlau schließt direkt an die Transformationslücke an, die Truger fiskalpolitisch beschreibt: Wo Truger das Scheitern staatlicher Investitionspolitik (Schuldenbremse) analysiert, benennt Stremlau das Scheitern privater Kapitalkoordination — Pensionskassenmilliarden finden keine bankfähigen Transformationsprojekte. Beide Seiten derselben Investitionslücke, zwei komplementäre Diagnosen.
+Was hier „Sofortismus“ heißt, verteidigt Stremlau dort am Sondervermögen: Die frühe Kritik, das Geld sei nicht zusätzlich, komme zu früh, weil es nur in Projekte fließen kann, die schon durchgeplant sind. Dazu fragt sie, wie das Geld von Pensionskassen und Sparern in die Infrastruktur kommt, ohne dass die Nutzer am Ende über die Entgelte zweistellige Renditen bezahlen.
 
 
 ### → [[Felwine Sarr - Gehoert Afrika die Zukunft|Felwine Sarr — Gehört Afrika die Zukunft?]]
