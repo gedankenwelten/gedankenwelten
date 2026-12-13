@@ -48,7 +48,7 @@ Keine Nachahmung, nur eine Anlehnung — die Gedanken sind die von Ulrike Herrma
 > [!abstract] Worum es geht
 > Ulrike Herrmann rechnet in diesem Gespräch vor, warum das grüne Wachstum eine Illusion ist — und zwar mit einem Argument, das man selten hört: Die Schranke ist der Preis, den die Physik für jede Umwandlung verlangt. Synthetischer Treibstoff sei bis zu einundvierzigmal so teuer wie fossiler, und sinkende Effizienz heiße volkswirtschaftlich schlicht: Schrumpfen. Um diesen Kern legt sie einen Rundblick auf drei Weltmächte, die alle in Fallen sitzen, aus denen sie nicht mehr herauskommen. Am Ende steht ihr eigener Widerspruch, den sie offen ausspricht: intellektuell pessimistisch, emotional optimistisch.
 
-**Quelle:** [Expertin warnt: USA vor Bürgerkrieg, China am Abgrund, Russland zerfällt](https://www.youtube.com/watch?v=IAIRwBmvJ_0) — DER STANDARD, „Thema des Tages", Interview: Schorsch Wilhelm, 13.07.2026, 90:29
+**Quelle:** [Expertin warnt: USA vor Bürgerkrieg, China am Abgrund, Russland zerfällt](https://www.youtube.com/watch?v=IAIRwBmvJ_0) — DER STANDARD, „Thema des Tages", Interview: Zsolt Wilhelm, 13.07.2026, 90:29
 
 > [!info] Wer spricht?
 > **Ulrike Herrmann** (*13. Januar 1964, Hamburg*) — Wirtschaftsjournalistin, die den Kapitalismus verteidigt und ihn deshalb für beendet erklärt.
