@@ -2,7 +2,7 @@
 title: "Was fordert die Gen Z?"
 date: 2026-11-02
 erstellt: 2026-11-02
-aktualisiert: 2026-12-03
+aktualisiert: 2026-12-13
 panorama-art: wachsend
 description: "Sechs Sätze auf einer Website, getragen von 120.000 Menschen und dann von einer Krawallnacht überdeckt. Was die Gen Z fordert, wie es um jede Forderung steht und was die Politik schon getan, gekürzt oder abgelehnt hat."
 raetsel: "Sechs Sätze auf Pappe. Jeder Satz hat ein Ministerium."
@@ -144,7 +144,13 @@ u. a. 2021](https://doi.org/10.1016/j.cpr.2021.102079)). Für die Wartezeit gibt
 
 **Die Einwände.** Die Krankenkassen stehen unter Defizitdruck; mehr Leistungen heißen höhere Beiträge, und
 die zahlen auch die Jungen. Mehr Kassensitze allein verkürzen die Wartezeit nicht, wenn die Therapeuten in den
-Städten sitzen und der Nachwuchs fehlt. Und Schulpsychologie ist wieder Ländersache.
+Städten sitzen und der Nachwuchs fehlt. Und Schulpsychologie ist wieder Ländersache. Eine dritte Sorge kommt aus der
+Klinik: Die Psychiaterin Swantje Matthies fürchtet für die ADHS-Diagnostik bei Erwachsenen, dass Diagnosen am milden
+Ende den Schwerbetroffenen die Plätze nehmen
+([[Geistesblitz/ARTE — ADHS Ein Leben voller Huerden#Zu oft oder zu selten erkannt?|ARTE — ADHS]]).
+Gemessen hat diese Verdrängung niemand; ein Bericht für das englische Gesundheitsministerium empfiehlt, Wartelisten nach
+Bedarf, Beeinträchtigung und Risiko zu ordnen ([DHSC 2026](https://www.gov.uk/government/publications/independent-review-into-mental-health-conditions-adhd-and-autism-final-report/independent-review-into-mental-health-conditions-adhd-and-autism-executive-summary)).
+Das liegt nah am Steuerungsargument der Kassen, gilt aber für Erwachsene und für eine einzelne Diagnose.
 
 ### Suchthilfe
 
@@ -586,6 +592,7 @@ Wie sie wirkt, ist kaum untersucht.
 
 | Datum | Note | vertieft |
 |---|---|---|
+| 13.12.2026 | [[Geistesblitz/ARTE — ADHS Ein Leben voller Huerden#Nachbesprechung\|ARTE Psycho — ADHS: Ein Leben voller Hürden]] | Psychotherapie → Nehmen leichte Diagnosen den Schweren die Plätze? Matthies als Stimme; Verdrängung nicht gemessen, DHSC 2026 (Ordnen nach Bedarf), Bruchmüller u. a. 2012, relativer Alterseffekt (Frisira u. a. 2025, Schwandt & Wuppermann 2016) |
 | 03.12.2026 | Nachmessen im Turnus (30 Tage), kein Note-Anlass | alle Forderungen nach dem Haushaltsbeschluss: Stromsteuer für Haushalte, Kindersofortzuschlag bleibt, Wohngeld eingefroren statt gekürzt, Elterngeld-Entwurf, Freiwilligendienste, Verteidigung 139,4 Mrd., Wehrdienst-Zahlen, Bedarfsplanung im Referentenentwurf, Verbrenner im Ausschuss, Kinder- und Jugendgipfel; ohne Bewegung: Grundrechte, Bildungsgipfel, Erbschaftsteuer, BAföG |
 | 25.11.2026 | [[Zeitgeist/auslandsjournal — Trumps Buddies#Nachbesprechung\|auslandsjournal — Trumps Buddies]] | Nein zur Wehrpflicht → Wer würde Europa verteidigen? ZMSBw 2026 (50 % der Männer, 16 % der Frauen zwischen 20 und 40), Forsa 2025, Gallup International 2023, Berlin Pulse 2026/27 (Militärhilfe bei 18–29 von 68 auf 49 %), Inglehart u. a. 2015, McNerney u. a. 2018 (RAND), Art. 115a GG · Röller und Eigendorf als Eltern |
 | 20.11.2026 | [[Aladin El-Mafaalani — Kinder als diskriminierte Minderheit (taz lab 2025)#Nachbesprechung\|Aladin El-Mafaalani — Kinder als diskriminierte Minderheit]] | Lasten gerecht verteilen → Sparen alternde Gesellschaften an den Kindern? (Vlandas u. a. 2021, Busemeyer u. a. 2009, Grob & Wolter 2007, Cattaneo & Wolter 2009, Harris u. a. 2001, Grant u. a. 2025), Ausgaben je Schüler 2010–2024 · El-Mafaalani als Stimme |

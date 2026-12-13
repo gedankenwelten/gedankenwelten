@@ -27,6 +27,17 @@ Beispiele:
 import argparse, json, os, re, socket, sys
 from pathlib import Path
 
+# Eigenes venv: Die Google-Bibliotheken liegen in ~/.config/cortex-youtube/venv, nicht im
+# Homebrew-python3. Wer `python3 yt_playlist.py …` aufruft, wird dorthin umgeleitet
+# (seit 13.12.2026; an einem Tag scheiterten drei Sessions am fehlenden googleapiclient).
+_VENV_PY = Path.home() / ".config" / "cortex-youtube" / "venv" / "bin" / "python"
+try:
+    import googleapiclient  # noqa: F401
+except ImportError:
+    if _VENV_PY.exists() and not os.environ.get("YT_PLAYLIST_REEXEC"):
+        os.environ["YT_PLAYLIST_REEXEC"] = "1"
+        os.execv(str(_VENV_PY), [str(_VENV_PY), *sys.argv])
+
 # IPv4 bevorzugen: In manchen Netzen (Multipass/Fritzbox-Kollision, kaputte v6-Route)
 # hängt httplib2 minutenlang am IPv6-Weg zu googleapis. IPv4-Adressen nach vorne
 # sortieren — IPv6 bleibt als Fallback erhalten, wenn v4 fehlt.
@@ -165,6 +176,9 @@ def cmd_list(args, env):
 def cmd_add(args, env):
     svc = get_service(args.account)
     pid = resolve_playlist(args.playlist, env)
+    if find_item_id(svc, pid, args.video):
+        print(f"… {args.video} ist schon in Playlist {pid}, übersprungen")
+        return
     svc.playlistItems().insert(
         part="snippet",
         body={"snippet": {"playlistId": pid,
@@ -357,16 +371,19 @@ def cmd_move(args, env):
     svc = get_service(args.account)
     src = resolve_playlist(args.src, env)
     dst = resolve_playlist(args.dst, env)
-    # 1) ins Ziel hinzufügen (idempotent: doppelte ignorieren)
-    try:
-        svc.playlistItems().insert(
-            part="snippet",
-            body={"snippet": {"playlistId": dst,
-                              "resourceId": {"kind": "youtube#video", "videoId": args.video}}},
-        ).execute()
-        print(f"✓ {args.video} → Ziel {dst} hinzugefügt")
-    except Exception as e:
-        print(f"… add übersprungen ({e})")
+    # 1) ins Ziel hinzufügen (idempotent: steht es schon drin, nicht noch einmal)
+    if find_item_id(svc, dst, args.video):
+        print(f"… {args.video} ist schon im Ziel {dst}, übersprungen")
+    else:
+        try:
+            svc.playlistItems().insert(
+                part="snippet",
+                body={"snippet": {"playlistId": dst,
+                                  "resourceId": {"kind": "youtube#video", "videoId": args.video}}},
+            ).execute()
+            print(f"✓ {args.video} → Ziel {dst} hinzugefügt")
+        except Exception as e:
+            print(f"… add übersprungen ({e})")
     # 2) aus Quelle entfernen
     iid = find_item_id(svc, src, args.video)
     if not iid:

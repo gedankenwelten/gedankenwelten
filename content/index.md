@@ -110,7 +110,7 @@ Die Gedankenwelten (luc)
 >
 > Was will die AfD, wenn sie vor vielen leise spricht? Fünf offene Fragen, gemessen an Wortlaut, Programm und Praxis, mit dem Mann, der in Sachsen-Anhalt ihr erster Ministerpräsident werden will.
 
-> → *7 weitere in* [[Panorama]]
+> → *8 weitere in* [[Panorama]]
 
 ### Spuren
 

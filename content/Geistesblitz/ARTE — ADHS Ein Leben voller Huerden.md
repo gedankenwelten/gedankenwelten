@@ -164,6 +164,36 @@ Das ist kein Widerspruch, den man auflösen müsste. Wer unter einer Sache leide
 
 So schließt der Film den Kreis zu seinem ersten Satz. Die Superkraft und der Pauschalverdacht, alles sei nur Mode, sind zwei Abkürzungen, die beide den Menschen verfehlen: die eine, weil sie das Leiden wegredet, die andere, weil sie es verdächtigt. Matthies' Warnung gehört zu keiner von beiden, sie nimmt das Leiden ernst und fragt gerade deshalb, wer die knappen Plätze bekommt. Dazwischen liegen zwanzigtausend kleine Sätze, ein Zeugnis der 5a und ein Handy, das irgendwo zwischen Geschirrspüler und Wäscheberg liegt.
 
+## Nachbesprechung
+
+*Zwei Fragen, die Swantje Matthies in wenigen Sätzen anreißt, und was man darüber hinaus weiß.*
+
+### Zu oft oder zu selten erkannt?
+
+Matthies hält im Film beides zugleich fest: Ein Teil der Welle seien nachgeholte Diagnosen, und zugleich drohe das Konzept zu verwässern. Die Forschung gibt ihr in beiden Richtungen recht, und das ist weniger widersprüchlich, als es klingt.
+
+Für das Verwässern gibt es ein deutsches Experiment. Forschende der Universitäten Basel und Bochum schickten Fallgeschichten an 1.000 Kinder- und Jugendpsychotherapeuten, Psychiater und Sozialarbeiter; 473 antworteten. Nur eine von vier Fassungen erfüllte die Kriterien, die übrigen schlossen ADHS ausdrücklich aus. Trotzdem stellten 16,7 Prozent bei diesen Fällen die Diagnose ADHS, beim Jungen etwa doppelt so oft wie beim selben Fall als Mädchen ([Bruchmüller, Margraf & Schneider 2012](https://doi.org/10.1037/a0026582), experimentelle Studie). Wer einem Bild vom typischen ADHS-Kind ähnelt, bekommt die Diagnose leichter, und dieses Bild ist ein Junge.
+
+Ein zweiter Hinweis liegt im Geburtsmonat. Die Jüngsten eines Schuljahrgangs bekommen häufiger eine ADHS-Diagnose als die Ältesten, über 31 Studien im Mittel um gut ein Drittel, und der Effekt zeigt sich im Urteil der Lehrkräfte, nicht in dem der Eltern ([Frisira, Holland & Sayal 2025](https://doi.org/10.1007/s00787-024-02459-x), Meta-Analyse). In Deutschland liegt die Rate bei den 9- bis 13-Jährigen, die knapp vor dem Einschulungsstichtag geboren sind, um rund einen Prozentpunkt höher als bei denen knapp danach, gut ein Fünftel mehr; bei Heuschnupfen und Diabetes gibt es keinen solchen Sprung. Die Autoren deuten das als Überdiagnose der Jüngeren, nicht als übersehene ADHS der Älteren ([Schwandt & Wuppermann 2016](https://doi.org/10.1016/j.labeco.2016.05.018), Abrechnungsdaten von über sieben Millionen Kindern). Ganz aufgeräumt ist das nicht: In einer Auswertung von 41 Langzeitstudien blieb die ADHS bei den Jüngsten später genauso oft bestehen wie bei den Älteren ([SIMBA-Gruppe 2023](https://doi.org/10.1016/s2215-0366(23)00272-9), Meta-Analyse mit Einzeldaten).
+
+Auf der anderen Seite stehen die Erwachsenen, die nie erkannt wurden (→ [[#Faktencheck|Faktencheck]]: 0,4 Prozent mit Diagnose gegen geschätzte 2,6 Prozent). Einen nüchternen Satz für diesen Streit hat ein Bericht für das englische Gesundheitsministerium vom Oktober 2026: Unter-, Fehl- und Überdiagnose seien verschiedene Probleme, und alle drei könnten „within the same system at the same time“ auftreten. Eine Überdiagnose im großen Stil sei nicht belegt, das Gewicht verschiebe sich aber zu ihr hin; und wer heute komme, sei nicht weniger beeinträchtigt als die, die früher kamen ([DHSC 2026](https://www.gov.uk/government/publications/independent-review-into-mental-health-conditions-adhd-and-autism-final-report/independent-review-into-mental-health-conditions-adhd-and-autism-executive-summary), unabhängiger Bericht). In England waren Ende 2025 über 560.000 Überweisungen zur ADHS-Abklärung offen, mehr als das Siebzehnfache von 2019.
+
+Ob die vielen Diagnosen den Schwerbetroffenen tatsächlich die Plätze nehmen, hat niemand gemessen; wir fanden dazu weder eine Studie noch Daten. Dass die Plätze knapp sind, steht auf der Seite von Matthies' eigener Sprechstunde in Freiburg: „Aktuell sind leider alle Termine für die AD(H)S-Sprechstunde vergeben. Es ist derzeit ein außerordentlicher Diagnostikbedarf zu verzeichnen“ ([Uniklinik Freiburg](https://www.uniklinik-freiburg.de/psych/ambulanzen-uebersicht/ambulanzen/adhs-im-erwachsenenalter.html), gelesen am 13.12.2026). Der englische Bericht beschreibt zu wenig Kapazität „for people with the most severe, enduring and complex needs“ und empfiehlt, nach Bedarf, Beeinträchtigung und Risiko zu ordnen, und Hilfe nicht zurückzuhalten, solange jemand auf die Diagnose wartet. So gelesen ist Matthies' Sorge eine Frage der Reihenfolge, nicht nur der Zahl; das ist unsere Einordnung.
+
+→ Weiter im Panorama: **[[Panorama/Was fordert die Gen Z#Psychotherapie|Geld für Psychotherapie?]]**, mit den Wartezeiten für Kinder und Jugendliche und dem Streit zwischen Kammer und Kassen, ob Plätze fehlen oder die Steuerung.
+
+### Was verbirgt das Maskieren?
+
+Matthies erklärt die späte Diagnose bei Frauen mit Anpassungsdruck, Marie zeigt, was er kostet. Eine Konsenserklärung britischer Fachleute nennt dieselbe Hürde: Strategien, mit denen Mädchen und Frauen ausgleichen, könnten die Symptome „mask or overshadow“. Und Übergänge im Leben könnten eine unerkannte ADHS zum Vorschein bringen, wenn die alten Strategien nicht mehr reichen. Wie oft die Diagnose bei Frauen übersehen oder durch eine falsche ersetzt wird, sei „unknown“ ([Young u. a. 2020](https://doi.org/10.1186/s12888-020-02707-9), Expertenkonsens). Maries Satz, seit den Kindern funktionierten ihre alten Strukturen nicht mehr, ist genau so ein Übergang. Mütter mit möglicher ADHS hatten in einer kanadischen Studie mit 2.544 Elternpaaren in den zwei Jahren nach der Geburt ein höheres Risiko für Depression und Angst, die ADHS war dort allerdings nur selbst angegeben ([Johnson u. a. 2025](https://doi.org/10.1016/j.jad.2025.02.113), prospektive Studie).
+
+Wie schwer das bei Marie auseinanderzuhalten war, zeigt wieder die Freiburger Sprechstunde. Eine depressive Symptomatik solle zum Testzeitpunkt „im Idealfall abgeklungen sein“, weil eine Klärung sonst „nicht einfach/nicht möglich“ sei. Die Erschöpfung, die das Maskieren hinterlässt, verdeckt also auch noch das, was sie verursacht hat.
+
+Die Forschung zum Maskieren ist jünger als das Wort, das man inzwischen überall hört. Bei ADHS sei es „widely discussed but poorly defined“, schreiben drei Forschende Ende 2026 und nennen acht Grundfragen, die geklärt sein müssten, bevor die Klinik sich darauf stützt ([Butura Santos, Pavlopoulou & Sonuga-Barke 2026](https://doi.org/10.1192/bjp.2026.10869), Editorial). Eine britische Studie mit 119 Mädchen zwischen 11 und 14 fand, dass Mädchen mit Autismus, ADHS oder Koordinationsstörung ähnlich viel maskieren und ausgleichen wie andere Mädchen; anders war vor allem das Gefühl, sich verstellen zu müssen, um dazuzugehören. In beiden Gruppen hing das Tarnen eng mit Angst und Depression zusammen ([McKinney u. a. 2024](https://doi.org/10.1002/jcv2.12294), Einzelstudie). Eine Studie, die bei ADHS Frauen und Männer direkt vergleicht, fanden wir nicht. Matthies' Erklärung bleibt plausibel und unbewiesen; im Interview mit web.de räumt sie das selbst ein.
+
+Dass die stillen Mädchen weniger gefährdet wären, folgt daraus nur zum Teil. In einer kalifornischen Langzeitstudie mit 140 Mädchen mit ADHS waren die Beeinträchtigungen zehn Jahre später bei beiden Typen ähnlich, beim unaufmerksamen wie beim impulsiven. Selbstverletzung und Suizidversuche aber ballten sich bei den impulsiven ([Hinshaw u. a. 2012](https://doi.org/10.1037/a0029451), Längsschnittstudie). Wer nicht auffällt, trägt also oft weniger Lebensgefahr, aber nicht weniger Last.
+
+*Für diese Frage gibt es noch kein Panorama.* Im Bestand berührt sie [[Geistesblitz/ARTE — Neurodivers Anders denken besser arbeiten#Leonie Land — Leben mit Tourette|Leonie Land]], die ihr Tourette monatelang verbarg; das Unterdrücken der Tics koste „enorme Kraft“. Das ist Maskieren in einer Nachbarstörung, keine Aussage über ADHS.
+
 ---
 
 ## Faktencheck
@@ -283,7 +313,7 @@ Die Literaturwissenschaftlerin Mae Bengert spricht dort von einer Zeit des „ko
 
 ### → [[Zeitgeist/MDR exactly — Kinder im Burnout#Warum wartet ein Kind ein halbes Jahr?|MDR exactly — Kinder im Burnout]]
 
-Matthies fürchtet, dass schwer Betroffene „keine Hilfe mehr finden, weil alle Therapieplätze belegt sind“. Die Nachbesprechung der MDR-Note zeigt einen Teil des Hintergrunds: Die Zahl der Kassensitze für Psychotherapie wurde nie aus dem Bedarf errechnet, die Krankenkassen sehen „unzureichende Steuerung“ statt Mangel. Das gilt dort für Kinder und Jugendliche; wie es um Erwachsene mit ADHS steht, untersucht die Note nicht.
+Matthies fürchtet, dass schwer Betroffene „keine Hilfe mehr finden, weil alle Therapieplätze belegt sind“. Die Nachbesprechung der MDR-Note zeigt einen Teil des Hintergrunds: Die Zahl der Kassensitze für Psychotherapie wurde nie aus dem Bedarf errechnet, die Krankenkassen sehen „unzureichende Steuerung“ statt Mangel. Das gilt dort für Kinder und Jugendliche; was man über die ADHS-Diagnostik bei Erwachsenen weiß, steht in unserer [[#Zu oft oder zu selten erkannt?|Nachbesprechung]].
 
 ---
 
