@@ -364,6 +364,10 @@ Mit Dewey sieht Hampe Schule und Hochschule als Antistruktur, über die eine Ges
 
 Was nach der Schule kommt: Alma ist inklusiv zur Schule gegangen, und ihre Inklusion endet am Übergang in den Beruf. Sarah Baum hörte mit zehn in der Sonderschule, Lesen und Schreiben lerne sie nicht mehr, und lernte es doch; die jungen Leute bei abBi hatten nach der Schule alle eine Empfehlung für die Werkstatt.
 
+### → [[Geistesblitz/ARTE — ADHS Ein Leben voller Huerden#Scham und die Matroschka|ARTE Psycho — ADHS: Ein Leben voller Hürden]]
+
+Ein Zeugnis der 5a schreibt als Benehmen auf, was eine Mutter Jahrzehnte später in ADHS-Fragebögen wiedererkennt, eine Lehrerin schickt einen verträumten Jungen zum Ohrenarzt. Max nennt Scham das Grundgefühl, das ihn begleitet, weil man hundertmal gehörte Sätze irgendwann auf sich bezieht.
+
 ---
 
 ## Weiterdenken

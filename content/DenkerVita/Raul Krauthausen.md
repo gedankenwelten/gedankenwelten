@@ -104,6 +104,9 @@ Beide greifen das deutsche Sonderschulsystem an. Zimpel zeigt aus der Förderpä
 
 Im Podcast *Gilda con Arne* war Krauthausen 2026 zu Gast, als ein geleaktes Kürzungspapier aus dem Kanzleramt Eingliederungshilfe und Leistungen für behinderte Menschen traf. Sahebi liest Polarisierung als Herrschaftsinstrument; Krauthausen ruft zum Widerstand gegen die Kürzungen auf. Dass sie ausgerechnet behinderte Menschen treffen, passt zu dem, was er in Lüneburg über den Diversitätsdiskurs sagt: Behinderung sei die Dimension, „die als letzte genannt oder als erste vergessen wird“.
 
+### → [[DenkerVita/Hugo Prunier|Hugo Prunier]]
+Der Lyoner Psychiater behandelt ADHS als Störung und fordert im ARTE-Film *ADHS: Ein Leben voller Hürden* zugleich eine inklusivere Gesellschaft, von der alle profitieren würden.
+
 ---
 
 ## Gedankenwelten-Notes

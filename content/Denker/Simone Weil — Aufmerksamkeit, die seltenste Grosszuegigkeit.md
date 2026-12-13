@@ -421,6 +421,10 @@ Eine mögliche Antwort auf die Frage, was die Berufe schulden, deren Kern das Zu
 ### → [[Denker/Xiang Biao — Das Nahe ist verschwunden#Freiheit braucht ein Nahes|Xiang Biao — Das Nahe ist verschwunden]]
 Weils Einwurzelung in kleinen, vielstimmigen Gruppen hat bei dem Anthropologen Xiang Biao eine nüchterne Entsprechung: Wer den Kontakt zu einem konkreten Kollektiv verliert, das er mitgestalten kann, wird nach ihm nicht freier, sondern von Kräften gelenkt, auf die er keinen Einfluss hat; Weil nennt er nicht, die Verbindung ist unsere.
 
+### → [[Geistesblitz/ARTE — ADHS Ein Leben voller Huerden#Was im Gehirn anders läuft|ARTE Psycho — ADHS: Ein Leben voller Hürden]]
+
+Neben Bengerts „kollektivem ADS“ steht dort die klinische Fassung: Eine Freiburger Psychiaterin nennt ADHS eher ein Fokussierungsproblem, eine Aufmerksamkeit, die nicht auf Befehl kommt, und warnt davor, das Konzept zu verwässern.
+
 ---
 
 ## Weiterdenken

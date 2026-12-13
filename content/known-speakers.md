@@ -1763,3 +1763,9 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Sven Körner
 **Status:** ✓ Vollanalyse → [[DenkerVita/Sven Körner]]
+
+## Swantje Matthies
+**Status:** ✓ Vollanalyse → [[DenkerVita/Swantje Matthies]]
+
+## Hugo Prunier
+**Status:** ✓ Vollanalyse → [[DenkerVita/Hugo Prunier]]

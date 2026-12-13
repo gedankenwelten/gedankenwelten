@@ -76,6 +76,10 @@ Die Gedankenwelten (luc)
 >
 > Kein Voodoo, nur viel Mathe: Ein KI-Unternehmer aus Karlsruhe über Graphen und Statistik, den Hammer, den Europa anders halten soll, und die Bienen, die woanders hinfliegen.
 
+> **13.12.** — [[Geistesblitz/ARTE — ADHS Ein Leben voller Huerden|ARTE Psycho — ADHS: Ein Leben voller Hürden]]
+>
+> Zwanzigtausendmal gehört, du bist falsch: Drei Menschen mit ADHS erzählen, wie spät ein Name für ihr Anderssein kam, und zwei Fachleute ordnen ein, was er erklärt und was nicht.
+
 > **12.12.** — [[Geistesblitz/Marco Jorio — Wie die Schweiz neutral wurde|Marco Jorio — Wie die Schweiz neutral wurde]]
 >
 > Die Schweizer Neutralität wurde 1815 nicht verordnet. Der Historiker Marco Jorio erzählt, wie ein zerstrittenes Land zwei Jahre um sie bat und feilschte und dafür zuerst in den Krieg ziehen musste.

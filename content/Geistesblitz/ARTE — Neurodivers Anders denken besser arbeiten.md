@@ -184,3 +184,7 @@ Maas' Unterscheidung kognitiver Stile ergänzt Zimpels Bilddenken-Befund von der
 ### → [[Geistesblitz/Giulia Enders — Koerper als Verbuendeter|Giulia Enders — Körper als Verbündeter]]
 
 Giulia Enders erzählt die Hypothese, Menschen mit ADHS seien in gemeinsam schlafenden Gruppen die Wachsamen gewesen, und wünscht sich eine Arbeitswelt nach dem Körper: „nicht so mind over matter, sondern mind with matter“.
+
+### → [[Geistesblitz/ARTE — ADHS Ein Leben voller Huerden|ARTE Psycho — ADHS: Ein Leben voller Hürden]]
+
+Leonie nennt Behinderung eine Barriere im Außen. In der ADHS-Folge der ARTE-Reihe *Psycho* sagt Lucile, sie empfinde ihre ADHS selbst als Behinderung, und Marie verbittet sich das Wort „Superpower“. Dort steht die Kehrseite der Frage, wann Anderssein zur Stärke wird.

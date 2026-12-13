@@ -104,6 +104,9 @@ Im selben Film: Roessner erklärt den Wandel mit der Welt um die Kinder und mute
 ### → [[DenkerVita/Byung-Chul Han|Byung-Chul Han]]
 Beide vermissen den Widerstand: Roessner das Negative, an dem Kinder wachsen, Han die „Negativität des Anderen“. Wettbewerb wäre für Han allerdings kein Gegenmittel, sondern Selbstausbeutung.
 
+### → [[DenkerVita/Swantje Matthies|Swantje Matthies]]
+Die Freiburger Psychiaterin denkt ADHS wie er von den Überschneidungen her, bei Erwachsenen mit Borderline statt bei Kindern mit Tics. Im ARTE-Film *ADHS: Ein Leben voller Hürden* warnt sie, ein Mega-Trend in den sozialen Medien könne das Konzept verwässern.
+
 ---
 
 ## Gedankenwelten-Notes

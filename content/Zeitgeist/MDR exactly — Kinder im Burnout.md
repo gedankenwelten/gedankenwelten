@@ -501,6 +501,10 @@ Hier steht ein Stück der Politik, die dem MDR-Film fehlt: Im Juni 2026 berichte
 ### → [[DenkerVita/Jonathan Haidt|Jonathan Haidt — DenkerVita]]
 Haidt hat die beiden Thesen des Films als Bücher geschrieben: *The Coddling of the American Mind* über eine Kultur der Sicherheit, die junge Menschen zerbrechlicher mache, Roessners „zu geschützt“, und *The Anxious Generation* über die Smartphone-Kindheit als Ursache der Angst, Kollecks „führen zu“. Die Vita hält den Streit um den Kausalschluss fest, den der Faktencheck hier an Kollecks Satz führt.
 
+### → [[Geistesblitz/ARTE — ADHS Ein Leben voller Huerden#Mega-Trend, Modediagnose|ARTE Psycho — ADHS: Ein Leben voller Hürden]]
+
+Die Wartezeit hat eine zweite Front: Eine Freiburger Psychiaterin fürchtet, dass mehr ADHS-Diagnosen den schwer Betroffenen die Therapieplätze nehmen.
+
 ---
 
 ## Weiterdenken

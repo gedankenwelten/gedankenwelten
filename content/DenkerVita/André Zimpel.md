@@ -124,6 +124,7 @@ Zimpel ist kein parteipolitischer Akteur, aber ein dezidiert bildungspolitischer
 - **Barbara Schmitz / Giovanni Maio** — Schmitz' Capability-Approach und das „Behinderungsparadox" liefern das philosophisch-ethische Fundament für Zimpels pädagogische Praxis. Beide kritisieren das Autonomie- und Normierungsideal. → siehe [[Barbara Schmitz und Giovanni Maio — Verletzlichkeit als Stärke]]
 - **Judy Singer** — Soziologin (Australien), prägte den Begriff *Neurodiversität* in ihrer Bachelorarbeit (Ende 1990er). Singer als Begriffsgeberin, Zimpel als neuropsychologischer Unterbau.
 - **Henry & Kamila Markram** — *Intense World Theory*: Autismus nicht als Empathiemangel, sondern als Reizüberflutung. Zimpel teilt diesen Paradigmenwechsel und stützt ihn mit seinen Aufmerksamkeitsstudien.
+- [[DenkerVita/Swantje Matthies|Swantje Matthies]] — Auch die Freiburger Psychiaterin hält „Aufmerksamkeitsdefizit“ für das ungenaue Wort und spricht von einem Fokussierungsproblem; die Diagnose bindet sie aber an die vollen Kriterien und an den Leidensdruck.
 
 ---
 
