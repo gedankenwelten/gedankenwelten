@@ -356,6 +356,10 @@ Die Psychologie unter dem Markt, den BlackRock verwaltet; auch dort steht der Fl
 
 Eine dritte Spielart der Macht ohne Absprache: Am Kraftstoffmarkt braucht es weder gemeinsamen Besitz noch Kartell, Echtzeitpreise und eine feste Mittagsstunde genügen, und auch dort ist der Mechanismus plausibler als gemessen.
 
+### → [[Zeitgeist/Maja Goepel — Wieso nur die Reichen reicher werden|Maja Göpel — Wieso nur die Reichen reicher werden]]
+
+Wer auf dem Dach sitzt und seinen Anteil holt, fragt Maja Göpel im *Standard*. Unsere Note dazu hält fest, dass dort längst auch die Sparer und Pensionsfonds sitzen, deren Geld Häuser wie BlackRock verwalten ([[Zeitgeist/Maja Goepel — Wieso nur die Reichen reicher werden#Wer auf dem Dach sitzt|Wer auf dem Dach sitzt]]).
+
 ---
 
 ## Weiterdenken

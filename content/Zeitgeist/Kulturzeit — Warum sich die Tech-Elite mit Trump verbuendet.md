@@ -248,6 +248,10 @@ Die Fortsetzung der Herrschaft, die sich nicht mehr legitimieren muss — diesma
 
 Dieselbe Haltung im Kleinen: Ein Coaching-Vortrag lehrt Unternehmer, wer „zu menschlich“ sei, solle es lassen. Galt's Gulch und Próspera als das Anderswo, unter dem man der eigenen Flugbahn zu entkommen hofft.
 
+### → [[Zeitgeist/Maja Goepel — Wieso nur die Reichen reicher werden|Maja Göpel — Wieso nur die Reichen reicher werden]]
+
+Maja Göpel liest Yarvins CEO-Staat im *Standard* als autoritäre Ideologie und nennt das Geld ihr Werkzeug: Wer durchregieren will, braucht viel davon und darf nicht besteuert werden ([[Zeitgeist/Maja Goepel — Wieso nur die Reichen reicher werden#Das souveräne Individuum|Das souveräne Individuum]]). Die Doku erinnert an die Grenze dieser Lesart: Gier wäre verhandelbar, eine Herrschaftstheologie nicht.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

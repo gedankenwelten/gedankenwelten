@@ -288,6 +288,10 @@ Der ESG-Backlash hat einen Fall mit Namen: BlackRock, das 2020 schrieb, Klimaris
 
 Anita Engels erzählt den Fall von unten: Ein Dorf gründet für ein Nahwärmenetz eine Genossenschaft, die Förderbedingungen ändern sich dreimal, und am Ende heizt wieder jeder Haushalt für sich.
 
+### → [[Zeitgeist/Maja Goepel — Wieso nur die Reichen reicher werden|Maja Göpel — Wieso nur die Reichen reicher werden]]
+
+Im *Standard*-Gespräch geht Göpel einen Schritt weiter als hier: Nicht nur die Richtung der Kapitalflüsse, das Ziel des Finanzsystems selbst soll sich ändern, von der Rendite zur Versorgung. Die Renditeerwartungen privater Infrastrukturinvestoren kehren dort als Autobahn-Anleihe wieder ([[Zeitgeist/Maja Goepel — Wieso nur die Reichen reicher werden#Knappheit als Geschäftsmodell|Knappheit als Geschäftsmodell]]).
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

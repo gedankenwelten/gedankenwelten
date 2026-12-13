@@ -2,7 +2,7 @@
 title: Maja Göpel — DenkerVita
 description: "„Wachstum hat nicht nur eine Höhe, sondern eine Richtung“: Maja Göpel fragt, wer festlegt, was in der Wirtschaft zählt, und wozu ihre Zahlen eigentlich da sind."
 date: 2026-04-21
-aktualisiert: 2026-11-03
+aktualisiert: 2026-12-13
 raetsel: "Die Zahl wuchs und wuchs. Niemand fragte, was dabei kleiner wurde."
 tags: [denker-vita, wirtschaft, kapitalismus, demokratie, philosophie, deutschland]
 ---
@@ -80,6 +80,7 @@ Sie ist Mitglied im Club of Rome, im World Future Council und in der Balaton Gro
 - [Macht NEU DENKEN mit Gesine Schwan](https://www.youtube.com/watch?v=2poY38obxBA) — Macht gegen andere oder Macht mit ihnen
 - [Fortschritt NEU DENKEN mit Andreas Reckwitz](https://www.youtube.com/watch?v=bItN82KYMgo) (2026) — Fortschritt und Verlust, mit zwei harten Widersprüchen von ihr
 - [Gesellschaft NEU DENKEN mit Alena Buyx](https://www.youtube.com/watch?v=CCEMuEfUdSU) — Zusammenhalt und die Bruchstellen der westlichen Zivilisation
+- [Wieso nur die Reichen reicher werden](https://www.youtube.com/watch?v=58lkRWMq2Zo) (mit Zsolt Wilhelm, DER STANDARD *Thema des Tages*, Dezember 2026) — Geld als Beziehung, Finanzialisierung, gekaufte Demokratie und ein „Jain“ zur Reichensteuer
 - [Verhärten. Überall. Und nun?](https://www.youtube.com/watch?v=SA2L0tiWyig) (mit Barbara Bleisch, Aladin El-Mafaalani und Wolfgang M. Schmitt, Leuphana 2026) — Großzügigkeit, Backlash und Irreversibilität
 
 ---
@@ -92,6 +93,7 @@ Sie ist Mitglied im Club of Rome, im World Future Council und in der Balaton Gro
 4. **Rüstung bleibt ein Regrettable.** Ausgaben für Aufrüstung können notwendig sein, sie sind darum noch kein Wachstumsmotor und kein nachhaltiges Investment: „Nein, es bleiben Regrettables, bedauerliche Ausgaben, die vielleicht heute kurzfristig notwendig sind“ ([[Zeitgeist/Adam Tooze und Maja Goepel — Die Polykrise#Regrettables — bedauerliche Ausgaben|Note]], ▶ 24:16).
 5. **Agency gegen Ohnmacht.** Mit einem Auto, das bidirektional lädt, einem eigenen Speicher oder einer kommunalen Versorgung werden Menschen zu Hause Teil einer vernetzten Energie-Infrastruktur; das „könnte sowas wie Agency freisetzen in einem Moment, wo sich viele Menschen sehr ohnmächtig fühlen“ ([[Zeitgeist/Maja Goepel — Mut zur Zukunft#Agency gegen Ohnmacht|Note]], ▶ 20:41). Mut bindet sie nicht an die Zuversicht, dass es gut ausgeht, sondern mit Havel und Solnit daran, das Richtige zu tun; mutig sei heute, „stumpf ehrlich hinzugucken“ ([[Zeitgeist/Maja Goepel — Mut zur Zukunft#Mut, ehrlich hinzusehen|Note]], ▶ 32:33).
 6. **Was sich nicht zurückdrehen lässt, verdient Verbindlichkeit.** Auf die Frage, ob man es aushielte, wenn die Gegenseite gewinnt, antwortet sie mit Risikohierarchien: Finanzsysteme hatten wir viele, eine stabile Atmosphäre nur eine ([[Zeitgeist/Goepel, Bleisch, El-Mafaalani, Schmitt — Verhaerten ueberall, und nun#Halten wir das aus, wenn die Gegenseite gewinnt?|Note]], ▶ 28:12). Degrowth-Forschung heißt für sie nicht, den Kuchen schrumpfen zu lassen, sondern von den planetaren Grenzen her zu rechnen; Lebensqualität könne dabei wachsen ([[Zeitgeist/Goepel, Bleisch, El-Mafaalani, Schmitt — Verhaerten ueberall, und nun#Der Tisch, der Kuchen und wer davon redet|Note]]).
+7. **Geld ist eine Beziehung.** Das Finanzsystem ist für sie „eine soziale Technologie“, die Menschen erfunden haben und die auf Vertrauen und Vertrag beruht; *„Geld ist kein Ding, sondern Geld ist eine Beziehung“* ([[Zeitgeist/Maja Goepel — Wieso nur die Reichen reicher werden#Geld ist eine Beziehung|Note]], ▶ 12:56). Darum findet sie es eine „Arroganz“, dass Finanzmärkte, die ohne staatliche Garantien nicht bestünden, den Staaten sagen, was sie dürfen. Eine Reichensteuer würde die Dynamik nach ihren Worten nur abfedern; die Wurzel liege im Ziel des Finanzsystems und darin, dass Finanzgewinne günstiger besteuert werden als Arbeit ([[Zeitgeist/Maja Goepel — Wieso nur die Reichen reicher werden#Hebelpunkte Warum die Reichensteuer nur abfedert|Note]], ▶ 56:55).
 
 ---
 
@@ -115,6 +117,10 @@ Parteipolitisch tritt sie in den Notes nicht auf. Wir ordnen sie der sozial-öko
 
 - [[Zeitgeist/Maja Goepel — Mut zur Zukunft|Maja Göpel — Mut zur Zukunft]] — Keynote über Agency gegen Ohnmacht, BIP-Kritik und die Verteidigung des Green Deal
 - [[Zeitgeist/Adam Tooze und Maja Goepel — Die Polykrise|Adam Tooze und Maja Göpel — Die Polykrise]] — Keynote beim Surplus-Talk: Definitionsmacht über ökonomische Sprache, der digital-finanziell-militärische Komplex, Regrettables und „Tech for Earth“
+
+**Im Gespräch bei anderen:**
+
+- [[Zeitgeist/Maja Goepel — Wieso nur die Reichen reicher werden|Maja Göpel — Wieso nur die Reichen reicher werden]] — bei Zsolt Wilhelm im *Standard*: Geld als Beziehung, Finanzialisierung und Asset Inflation, Superreiche und gekaufte Demokratie, Meadows' Hebelpunkte und ein „Jain“ zur Reichensteuer
 
 **Als Gastgeberin von NEU DENKEN:**
 

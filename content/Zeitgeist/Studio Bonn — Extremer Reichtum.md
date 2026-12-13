@@ -566,6 +566,10 @@ Wo Friedrichs den Einwand der Reichen ausspricht, um ihn zu prüfen, erklärt Oe
 ### → [[Zeitgeist/Martin Oetting — Erbschaftsteuer, Reiche und das ZDF|Martin Oetting — Erbschaftsteuer, Reiche und das ZDF]]
 Fünf Tage nach dem Nachtrag hier rechnet Oetting den Karlsruher Fall des Neffen ausführlich durch, mit denselben Destatis-Zahlen zur Verschonungsbedarfsprüfung.
 
+### → [[Zeitgeist/Maja Goepel — Wieso nur die Reichen reicher werden|Maja Göpel — Wieso nur die Reichen reicher werden]]
+
+Pfeffers Ernüchterung über die zwei Prozent teilt Maja Göpel mit einem „Jain“ zur Reichensteuer: Sie federe ab, die Wurzel liege tiefer. Ihr Beispiel für einen tieferen Hebel ist das Verantwortungseigentum, das niemandem etwas nehmen wollte und trotzdem bekämpft wurde ([[Zeitgeist/Maja Goepel — Wieso nur die Reichen reicher werden#Andere Eigentümer, andere Bilanzen|Andere Eigentümer, andere Bilanzen]]).
+
 ---
 
 ## Weiterdenken

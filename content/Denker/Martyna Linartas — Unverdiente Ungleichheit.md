@@ -356,6 +356,10 @@ Tilo Jung nennt es bei Grimm „Geldvorteilsgesellschaft“, früher habe man da
 
 Die Gegenposition zum Deckel: Der Philosoph Hanno Sauer will „von unten deckeln“, mit Bildung, Gesundheit, Verkehr und öffentlichen Gütern, und hält eine Erbschaftsteuer, die große Vermögen bricht, für bedenkenswert, aber wenig aussichtsreich. Seine Nachbesprechung zeigt, warum der Streit enger ist, als er klingt: Ein Boden braucht Geld von irgendwo.
 
+### → [[Zeitgeist/Maja Goepel — Wieso nur die Reichen reicher werden|Maja Göpel — Wieso nur die Reichen reicher werden]]
+
+Wo Linartas Erbschaft- und Vermögensteuer stärken will, antwortet Maja Göpel auf die Reichensteuer mit „Jain“: Sie federe ab, die Wurzel liege in Regeln, die Kapital- und Arbeitseinkommen verschieden behandeln ([[Zeitgeist/Maja Goepel — Wieso nur die Reichen reicher werden#Hebelpunkte Warum die Reichensteuer nur abfedert|Hebelpunkte]]).
+
 ---
 
 ## Weiterdenken

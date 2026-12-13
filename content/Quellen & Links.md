@@ -6699,3 +6699,12 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Notiz** | [[Geistesblitz/Sven Koerner — Die naechsten 1000 Tage]] |
 | **DenkerVita** | [[DenkerVita/Sven Körner]] · [[DenkerVita/Daniel Jung]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Koerner_KI_naechste_1000_Tage_Transkript.txt` (YouTube-Automatikuntertitel, deutsch, Abdeckung bis zum Ende) · Sprecher: `Koerner_KI_naechste_1000_Tage_Sprecher.txt` (Stimmabdruck, Standbilder an den strittigen Stellen) |
+
+## Maja Göpel — Wieso nur die Reichen reicher werden (DER STANDARD, Thema des Tages, 10.12.2026)
+
+| | |
+|---|---|
+| **Video** | [Wieso nur die Reichen reicher werden \| Maja Göpel](https://www.youtube.com/watch?v=58lkRWMq2Zo) — DER STANDARD, *Thema des Tages*, mit Zsolt Wilhelm, 1:34 h |
+| **Notiz** | [[Zeitgeist/Maja Goepel — Wieso nur die Reichen reicher werden]] |
+| **DenkerVita** | [[DenkerVita/Maja Goepel]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Goepel_Reichtum_Standard_Transkript.txt` (YouTube-Automatikuntertitel, deutsch, Abdeckung bis zum Ende) · Sprecher per Stimmlage (Wilhelm ~137 Hz, Göpel ~168 Hz) |
