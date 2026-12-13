@@ -246,6 +246,10 @@ Die Souveränitätsfrage im schärfsten Anwendungsfall: Rüstungs-KI. Kuhle best
 
 Das wachsende Panorama zur KI führt diese Note als Stimme unter „Wessen Werte trägt die Maschine?“.
 
+### → [[Geistesblitz/Sven Koerner — Die naechsten 1000 Tage#Den Hammer anders halten|Sven Körner — Die nächsten 1000 Tage]]
+
+Sven Körner, Vice President bei Aleph Alpha, fasst Souveränität wie Büttner als Wahl: „so entscheiden, dass wir übermorgen noch selber entscheiden können“. Wie Kaufmann nennt er die KI einen Hammer, den Europa für Engineering statt für Werbung halten soll. Dass sein Arbeitgeber zur Zeit des Gesprächs zur Übernahme durch das kanadische Cohere angekündigt war, kommt darin nicht vor.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

@@ -264,6 +264,10 @@ Das wachsende Panorama zur KI führt diese Note als Stimme unter „Verlernen wi
 
 Der erzählende Zwilling in der Reihe *KI-Agenten*: Ines Azrael und Mark Benecke erzählen, wie ein OpenAI-Schwarm ein offenes Wiki als Schwarzes Brett benutzte; hier steht der Mechanismus darunter, die Agenten, die immer längere Aufgaben allein lösen.
 
+### → [[Geistesblitz/Sven Koerner — Die naechsten 1000 Tage#Die Melange Graph und Statistik|Sven Körner — Die nächsten 1000 Tage]]
+
+Im August sitzt der Karlsruher Informatiker Sven Körner bei Daniel Jung und vertritt einen ähnlichen Weg: eine Mischung aus Graph und Statistik und viele Fachmodelle für den Mittelstand. Die Halluzinationen hält er „nach wie vor“ nicht im Griff, nur mit „Zusatzlösungen und Krücken“ eingedämmt; Bauckhage zählt solche Einwände hier zu den „Ja, aber“, die sich erledigt haben. Bauckhages Revision vom Herbst kam nach Körners Aufnahme.
+
 ---
 
 ## Weiterdenken

@@ -292,6 +292,10 @@ Hampe erklärt, warum wir einem Sprachmodell eher Bewusstsein zusprechen als ein
 
 Wie aus *Reasoning* im Benchmark *Thinking* in der Werbung wurde, ist ein Lehrstück für Hype als Werkzeug. Zweig verlangt, dass Informatik und Geisteswissenschaft diese Wortwanderung gemeinsam aufhalten; ein Jahr später schreibt eine Regierung „Super Intelligence“ vor.
 
+### → [[Geistesblitz/Sven Koerner — Die naechsten 1000 Tage#Die Melange Graph und Statistik|Sven Körner — Die nächsten 1000 Tage]]
+
+Der Informatiker Sven Körner gibt bei Daniel Jung zu, er habe seit 2006 nicht geglaubt, dass sich Syntax statistisch erzeugen lässt; GPT-2 habe ihn widerlegt, perfekte Kommas, inhaltlich oft Blödsinn. Ob daraus Intelligenz wird, lässt er offen, wo Zweig nein sagt. Den Blödsinn sieht bei ihm „nur jemand, der sich auskennt“.
+
 ---
 
 ## Weiterdenken

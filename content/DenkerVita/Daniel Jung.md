@@ -66,9 +66,11 @@ tags: [denker-vita, bildung, mathematik, ki, lernen, social-media, deutschland]
 - [[DenkerVita/Sibylle Anderl]] — „Lernen braucht Widerstand“ und „ohne Reibung kein Lernen“ sind derselbe Gedanke aus zwei Richtungen: von der Astrophysikerin, der die Welt Widerstand gibt, und vom Erklärer, der weiß, dass einem das Verstehen niemand abnimmt. Für Jung ist der Chatbot „Mathematik, nicht dein Freund“, für Anderl eine bequeme Beziehung, die gefährlich wird, wenn man ihre Erwartungen auf Menschen überträgt.
 - [[DenkerVita/Manfred Spitzer]] — Spitzers Satz, das Gehirn mache keine Downloads, und Jungs Lerntechniken vom Abrufen bis zum Erklären gehen von derselben Annahme aus: Gelernt wird nur, was man selbst tut. Bei den Bildschirmen trennen sie sich: Spitzer will sie aus Kinderhänden haben, Jung baut einen KI-Tutor mit.
 - [[DenkerVita/Ken Ono]] — Zwei Vermittler der Mathematik antworten auf die Frage nach der wichtigsten Fähigkeit im KI-Zeitalter verschieden: Jung mit „lernen, wie man lernt“, Ono mit der guten Frage und dem Staunen, das die Schule austreibt. Offen bleibt zwischen beiden die Prüfung: Ono nennt das Jagen nach Noten das Gefährlichste, was man Kindern antut, und Jungs Lernhefte bereiten auch auf Prüfungen vor.
+- [[DenkerVita/Sven Körner]] — Partner im Projekt AIEDN und Gast im Gespräch „Die nächsten 1000 Tage“. Körner nimmt der KI den Zauber wie Jung („nur viel Mathe“) und teilt die Nutzer in eine Minderheit, die mit ihr besser wird, und eine Mehrheit, die nicht mehr lernen muss. Bei Kindern und Plattformen setzt er auf Eigenverantwortung, wo Jung einwendet, dass ein Kind ohne Handy in der dritten Klasse allein dasteht.
 
 ## Gedankenwelten-Notes
 
 - [[Geistesblitz/Christian Bauckhage - KI Wir haben noch gar nichts gesehen|Christian Bauckhage — KI: Wir haben noch gar nichts gesehen]] (Gastgeber, Juli 2026)
 - [[Geistesblitz/Christian Bauckhage — Schon wieder Dekaden vergangen|Christian Bauckhage — Schon wieder Dekaden vergangen]] (Gastgeber, November 2026)
 - [[Geistesblitz/Daniel Jung — KI hilft, KI hindert|Daniel Jung — KI hilft, KI hindert]] (eigene Keynote vor Ausbildern, mit Fragerunde, November 2026)
+- [[Geistesblitz/Sven Koerner — Die naechsten 1000 Tage|Sven Körner — Die nächsten 1000 Tage]] (Gastgeber, aufgezeichnet August 2026, veröffentlicht Dezember 2026)

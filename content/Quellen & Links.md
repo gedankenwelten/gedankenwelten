@@ -6689,3 +6689,13 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Notiz** | [[Zeitgeist/Der Entscheidende Punkt — Siegmund wird Ministerpraesident]] |
 | **DenkerVita** | [[DenkerVita/Anna Lehmann]] · [[DenkerVita/Albrecht von Lucke]] · [[DenkerVita/Hans Jessen]] · [[DenkerVita/Tilo Jung]] · [[DenkerVita/Ulrich Siegmund]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Siegmund_MP_Wahl_Transkript.txt` (YouTube-Automatikuntertitel, deutsch, Abdeckung bis zum Ende) · Sprecher: `Siegmund_MP_Wahl_Sprecher.txt` (Stimmabdruck) |
+
+## Sven Körner — Die nächsten 1000 Tage (Mathe by Daniel Jung)
+
+| | |
+|---|---|
+| **Video** | [Dr. Sven Körner (AlephAlpha): KI - Die nächsten 1000 Tage](https://www.youtube.com/watch?v=VouawG1l1dM) — Mathe by Daniel Jung, 03.12.2026 (2:01 h), aufgezeichnet August 2026 |
+| **Belege** | [tagesschau, 24.04.2026 (Aleph Alpha und Cohere)](https://www.tagesschau.de/wirtschaft/unternehmen/uebernahme-aleph-alpha-100.html) · [AIEDN-Forschungsbericht, HdM Stuttgart (PDF)](https://ai.hdm-stuttgart.de/downloads/research/Forschungsbericht_AIEDN_AI-Education_2023.pdf) · [Emad Mostaque, *The Last Economy*](https://ii.inc/the-last-economy/introduction) |
+| **Notiz** | [[Geistesblitz/Sven Koerner — Die naechsten 1000 Tage]] |
+| **DenkerVita** | [[DenkerVita/Sven Körner]] · [[DenkerVita/Daniel Jung]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Koerner_KI_naechste_1000_Tage_Transkript.txt` (YouTube-Automatikuntertitel, deutsch, Abdeckung bis zum Ende) · Sprecher: `Koerner_KI_naechste_1000_Tage_Sprecher.txt` (Stimmabdruck, Standbilder an den strittigen Stellen) |

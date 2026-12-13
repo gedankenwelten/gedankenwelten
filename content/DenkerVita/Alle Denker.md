@@ -6,6 +6,7 @@ aktualisiert: 2026-09-22
 tags: [meta, denker-vita]
 ---
 
+**[[DenkerVita/Sven Körner|Sven Körner]]** — Informatiker und KI-Unternehmer (KIT, thingsTHINKING/semantha, Aleph Alpha), nimmt der KI den Zauber („nur viel Mathe“) und wirbt für europäische KI im Engineering statt im Chat
 # Alle Denker
 
 Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Profil, Werken und Verbindungen zu anderen Denkern.

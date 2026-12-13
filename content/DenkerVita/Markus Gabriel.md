@@ -122,6 +122,7 @@ In der Verteilungsfrage nennt er den „Klassenkampf“ beim Namen, „nicht, we
 - [[DenkerVita/Steffen Mau]] — Direkte Kritik an Maus Spaltungs-Diagnose: Die sozialwissenschaftlichen Methoden hätten den digitalen Polarisierungstreiber übersehen
 - [[DenkerVita/Theodor W. Adorno]] — Gegenpol beim Fortschritt: Wo Adornos negative Dialektik dem Fortschritt misstraut, hält Gabriel moralischen Fortschritt für möglich
 - [[DenkerVita/Michel Foucault]] — Über den späten Foucault, Freiheit und Wahrheit hat Gabriel 2012 geschrieben; wo Foucault Wahrheit an Macht bindet, will Gabriel moralische Tatsachen erkennen
+- [[DenkerVita/Sven Körner]] — Gegenstimme zu „KI ist Kreativität“: Der KI-Unternehmer sieht die heutige KI stark im Ausschöpfen des Bekannten und das Erkunden beim Menschen, mit dem Bild der Bienen, von denen ein kleiner Teil „wirres Zeug“ fliegt und die neue Wiese findet.
 
 ---
 

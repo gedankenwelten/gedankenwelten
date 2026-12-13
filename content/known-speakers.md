@@ -1760,3 +1760,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Ulrich Siegmund
 **Status:** ✓ Vollanalyse → [[DenkerVita/Ulrich Siegmund]]
+
+## Sven Körner
+**Status:** ✓ Vollanalyse → [[DenkerVita/Sven Körner]]

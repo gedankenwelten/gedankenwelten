@@ -312,6 +312,10 @@ Bauckhage hört die Meldungen über Agentenschwärme, die die nächste Modellgen
 
 Wo es wirklich darauf ankomme, könne in Europa keiner etwas machen, sagt Bauckhage; Europa sei ein „Spielball“. Die Spur zeigt das an Fable, dem Modell seiner Werkstatt-Geschichte. Im Juni ließ eine Anordnung aus Washington es für Nicht-US-Bürger sperren, faktisch für alle; am 1. Juli kam es unter neuen Auflagen zurück. Begründet wurde das mit genau der Fähigkeit, nach der Bauckhage „naiv“ fragt: einen Codebestand lesen und Schwachstellen finden.
 
+### → [[Geistesblitz/Sven Koerner — Die naechsten 1000 Tage#Wer mit der Maschine besser wird|Sven Körner — Die nächsten 1000 Tage]]
+
+Sven Körner teilt bei Daniel Jung die Nutzer ähnlich wie Bauckhages Schere: eine „klare Minorität“, die mit der KI besser versteht, und einen „Großteil“, der sie nimmt, „um nicht mehr lernen zu müssen“. Unsere Nachbesprechung dort findet wie die hier die Trennlinie in der Art der Nutzung.
+
 ---
 
 ## Weiterdenken
