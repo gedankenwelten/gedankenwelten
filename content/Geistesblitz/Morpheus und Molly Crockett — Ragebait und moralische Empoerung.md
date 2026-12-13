@@ -345,6 +345,10 @@ Das umgekehrte Rezept, „wir müssen in Lösungen sprechen“, empfiehlt ein Fi
 
 Freddy Leppin stützt sich auf dieselbe Befragung in 125 Ländern und verrutscht an anderer Stelle als Mössner. Eine Zahl über die Wahrnehmung der anderen verliert auf dem Weg durch ein Video leicht ihre Form.
 
+### → [[Geistesblitz/Susan Benesch und Cathy Buerger — Wie aus Worten Gewalt wird#Die erste Stimme im Kommentarstrang|Susan Benesch und Cathy Buerger — Wie aus Worten Gewalt wird]]
+
+Wie man der Lautstärke im Feed etwas entgegensetzt, zeigt die Anthropologin Cathy Buerger am schwedischen Kollektiv #jagärhär: Seine Mitglieder liken einander, damit die Gegenrede oben steht.
+
 ---
 
 ## Weiterdenken

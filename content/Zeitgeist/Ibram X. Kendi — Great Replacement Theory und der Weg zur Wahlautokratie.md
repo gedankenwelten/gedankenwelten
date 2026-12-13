@@ -289,3 +289,6 @@ An diesem Fall lässt sich Kendis Schema prüfen: Bannon nennt die Banker als Sc
 
 Der Mann, der die Sprache der Invasion in Verwaltung übersetzt hat. Was die Note an Kendi prüft: Die Toten von Minneapolis waren weiße Bürger, die halfen oder filmten.
 
+### → [[Geistesblitz/Susan Benesch und Cathy Buerger — Wie aus Worten Gewalt wird#Milwaukee, Dezember 2026|Susan Benesch und Cathy Buerger — Wie aus Worten Gewalt wird]]
+
+Wie die Formel vom Beschützer zu Gewalt wird, beschreibt die Juristin Susan Benesch als Benzin, das sich über Jahre sammelt. Die Nachbesprechung zum Anschlag auf eine Moschee in Milwaukee (Dezember 2026) zeigt den „Großen Austausch“ an einem neuen Fall.

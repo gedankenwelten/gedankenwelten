@@ -72,6 +72,10 @@ Die Gedankenwelten (luc)
 
 ### Geistesblitz
 
+> **13.12.** — [[Geistesblitz/Susan Benesch und Cathy Buerger — Wie aus Worten Gewalt wird|Susan Benesch und Cathy Buerger — Wie aus Worten Gewalt wird]]
+>
+> Hetze wirkt wie Benzin, das Tropfen für Tropfen verteilt wird, bis ein Funke reicht. Zwei Forscherinnen über das, was Worte mit Gewalt zu tun haben, und was Gegenrede vermag.
+
 > **13.12.** — [[Geistesblitz/Sven Koerner — Die naechsten 1000 Tage|Sven Körner — Die nächsten 1000 Tage]]
 >
 > Kein Voodoo, nur viel Mathe: Ein KI-Unternehmer aus Karlsruhe über Graphen und Statistik, den Hammer, den Europa anders halten soll, und die Bienen, die woanders hinfliegen.
@@ -90,6 +94,10 @@ Die Gedankenwelten (luc)
 
 ### Panorama
 
+> **13.12.** — [[Panorama/Wie werden gewoehnliche Menschen zu Taetern|Wie werden gewöhnliche Menschen zu Tätern?]]
+>
+> Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
+
 > **13.12.** — [[Panorama/Was macht die KI aus unserem Denken|Was macht die KI aus unserem Denken?]]
 >
 > Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben.
@@ -106,11 +114,7 @@ Die Gedankenwelten (luc)
 >
 > Aus Not oder aus Überzeugung, aus Kränkung oder aus Kalkül? Sechs offene Fragen dazu, warum Menschen autoritär wählen, von Weimar bis Schwerin, und die Stimmen, die sich an ihnen reiben.
 
-> **13.12.** — [[Panorama/NoAfD|NoAfD]]
->
-> Was will die AfD, wenn sie vor vielen leise spricht? Fünf offene Fragen, gemessen an Wortlaut, Programm und Praxis, mit dem Mann, der in Sachsen-Anhalt ihr erster Ministerpräsident werden will.
-
-> → *8 weitere in* [[Panorama]]
+> → *9 weitere in* [[Panorama]]
 
 ### Spuren
 

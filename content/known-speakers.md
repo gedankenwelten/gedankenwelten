@@ -1769,3 +1769,9 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Hugo Prunier
 **Status:** ✓ Vollanalyse → [[DenkerVita/Hugo Prunier]]
+
+## Susan Benesch
+**Status:** ✓ Vollanalyse → [[DenkerVita/Susan Benesch]]
+
+## Cathy Buerger
+**Status:** ✓ Vollanalyse → [[DenkerVita/Cathy Buerger]]

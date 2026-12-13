@@ -282,6 +282,10 @@ Ein Ausstieg aus der anderen Szene: Tugay Sarac, schwul, ging in den Islamismus 
 
 Was Wichmann von Eltern verlangt, die Tür offen zu halten, übernahmen bei Maren, die in eine Neonazi-Familie hineingeboren wurde, Großmutter, Tante und eine Lehrerin; heute tut sie es selbst für ihre jüngeren Geschwister.
 
+### → [[Geistesblitz/Susan Benesch und Cathy Buerger — Wie aus Worten Gewalt wird#Wen Gegenrede erreicht|Susan Benesch und Cathy Buerger — Wie aus Worten Gewalt wird]]
+
+Was Wichmann über Argumente sagt, fand die Anthropologin Cathy Buerger bei Gegenrednern im Netz: Sie schreiben für die Mitlesenden, nicht für den Neonazi. Was Benneckenstein über Notwehr erzählt, beschreibt die Juristin Susan Benesch als typisches Muster gefährlicher Rede.
+
 ---
 
 ## Weiterdenken

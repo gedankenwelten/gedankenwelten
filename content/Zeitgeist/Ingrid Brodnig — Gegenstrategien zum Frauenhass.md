@@ -223,6 +223,10 @@ Die Kriminologin Eva Groß beschreibt queerfeindliche Gewalt mit Brodnigs Schrit
 
 Die Anwältin beschreibt Frauenhass als eingeübte Gewohnheit, die das patriarchale System stabilisiert, und verfolgt ihn vom Femizid bis zum Schimpfwort.
 
+### → [[Geistesblitz/Susan Benesch und Cathy Buerger — Wie aus Worten Gewalt wird#Benzin und Funke|Susan Benesch und Cathy Buerger — Wie aus Worten Gewalt wird]]
+
+Die Juristin Susan Benesch zieht die Grenze anders: Sie fragt, welche Rede ein Publikum zur Gewalt gegen eine Gruppe bereit macht, und sagt, Rede „katalysiere“ Gewalt. Die Anthropologin Cathy Buerger findet wie Brodnig, dass Gegenrede vor allem für die Mitlesenden und die Angegriffenen geschrieben wird.
+
 ---
 
 ## Weiterdenken

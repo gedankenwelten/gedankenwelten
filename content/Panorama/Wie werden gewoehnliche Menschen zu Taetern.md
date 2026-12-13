@@ -2,7 +2,7 @@
 title: "Wie werden gewöhnliche Menschen zu Tätern?"
 date: 2026-10-10
 erstellt: 2026-10-10
-aktualisiert: 2026-12-08
+aktualisiert: 2026-12-13
 description: "Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren."
 raetsel: "Einer reicht das Blatt weiter. Einer behält die Hände leer."
 panorama-art: wachsend
@@ -99,8 +99,9 @@ Ruanda ist der zweite Fall, an dem sich die Wirkung eines Hetzsenders messen lä
 - **[[Dietrich Bonhoeffer — Theorie der Dummheit#2. Dummheit als soziales Phänomen — das eigentliche Zentrum|Dietrich Bonhoeffer]]:** „Die Macht der einen braucht die Dummheit der anderen“ — Urteilsverzicht ist ein Zustand, in den Macht die Menschen versetzt.
 - **[[Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft#Der Begriff Durchrohung vs. Verrohung|Wilhelm Heitmeyer]]:** Wer alles psychologisiert, schützt die Strukturen, die Brutalität möglich machen oder verlangen — ohne dass die Täter darum aufhören, verantwortlich zu sein.
 
-<details><summary>Weitere Stimmen (13)</summary>
+<details><summary>Weitere Stimmen (14)</summary>
 
+- **[[Geistesblitz/Susan Benesch und Cathy Buerger — Wie aus Worten Gewalt wird#Der Mensch dazwischen|Susan Benesch]]:** Rede verursacht keine Gewalt, sie entfacht sie: Hetze wirkt wie Benzin, das sich über Jahre sammelt, bis ein Funke reicht, und der Täter bleibt trotzdem ein moralisch Handelnder.
 - **[[Al Jazeera — Stephen Millers Krieg#Dreitausend am Tag|David Klion]]:** Wer eine Lage zur Krise erklärt und mit einem Krieg vergleicht, schafft die Lizenz, sich wie eine Militärdiktatur zu verhalten statt wie eine Gesellschaft unter Gesetzen.
 - **[[Koshi Politik — ICE Whistleblower packt aus#Stephen Millers Ziel 3.000 Festnahmen pro Tag|Koschi Politik]]:** Für Millers Quote kamen ICE-Kadetten nach gekürzter Ausbildung, ohne Deeskalation, so schnell wie möglich auf die Straße; das habe die Toten in Minnesota mitverursacht.
 - **[[Joerg Baberowski — Putin Herrschaft und liberale Demokratie#Die Gewalt hat ihre eigene Logik|Jörg Baberowski]]:** Mit Browning: Menschen töten lieber, als aus der Gruppe zu fallen, und das gilt unabhängig von Kultur und Ideologie.
@@ -241,6 +242,7 @@ Dass Menschen eine Auskunft meiden, die sie in die Pflicht nähme, lässt sich a
 | 13.11.2026 | [[Erich Fromm — Psychoanalyse des Faschismus#Nachbesprechung|Erich Fromm — Psychoanalyse des Faschismus]] | Wird man zum Täter gemacht, von der Gegenwart her: Bedrohung weckt Autoritarismus (Onraet 2013 über 91 Länder, Onraet 2014 Längsschnitt), Autoritarismus und Dominanzorientierung als zwei Haltungen statt einer Struktur, Erblichkeit (Osborne u. a. 2023, McCourt 1999) · Fromm-Stimme geschärft |
 | 28.11.2026 | [[Lucie Kluge — Goebbels Telefonistin erinnert sich#Nachbesprechung|Lucie Kluge — Goebbels’ Telefonistin erinnert sich]] | Neue Frage „Was weiß, wer nur dabei ist?“: Johnson & Reuband 2005, Wildt 2008 (wissen können, wissen wollen; Dürkefelden), Rundfunkverordnung 1939 („Anstandspflicht“), Bajohr & Pohl 2006 (Vergeltungsangst statt Scham), Longerich 2006 (Mitwisser), Vu u. a. 2023 (Meta-Analyse), Grossman & van der Weele 2016, Hertwig & Engel 2016 · Aly, Kluge, Fromm, Arendt, Fleming, Wagner, Niess, Davies als Stimmen |
 | 08.12.2026 | [[Denker/Shida Bazyar — Die Luecken#Genügt es, dass sie es wollten?\|Shida Bazyar — Die Lücken]] | Gedankenlos oder überzeugt, vom Roman her: die Entscheidung ohne Begründung, neben Mann 2000, Browning 2025 und Alys Vorteilen · neu Bazyar |
+| 13.12.2026 | [[Geistesblitz/Susan Benesch und Cathy Buerger — Wie aus Worten Gewalt wird#Milwaukee, Dezember 2026|Susan Benesch und Cathy Buerger — Wie aus Worten Gewalt wird]] | Gehorsam, Gruppe oder Gelegenheit: der Anschlag auf die Moschee in Milwaukee am Raster des Dangerous Speech Project (Reinheit, Angriff auf Frauen, Spiegelvorwurf), Benzin, Geysir, Gegenrede; Bandura 1975 (Entmenschlichung und geteilte Verantwortung) |
 
 ---
 
