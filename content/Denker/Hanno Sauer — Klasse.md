@@ -375,6 +375,10 @@ Sauers Angst der Reichen, gebaut: Er spricht von sehr hohen Hecken und der Angst
 
 Hier steht Sauer als Stimme neben Robeyns, Blom, Engelhorn und Linartas, die den Deckel wollen, und unter „Wem gehört was?“ neben Mondragón und Sitek. Die Nachbesprechung oben hat beide Fragen fortgeschrieben.
 
+### → [[Geistesblitz/ARTE — ADHS Ein Leben voller Huerden#Mega-Trend, Modediagnose|ARTE Psycho — ADHS: Ein Leben voller Hürden]]
+
+Das *stigma bragging* trifft einen Teil der ADHS-Welle, die die Freiburger Psychiaterin Swantje Matthies in den sozialen Medien sieht. Der Film zeigt die anderen, für die das Wort lange nur Scham war.
+
 ---
 
 ## Weiterdenken

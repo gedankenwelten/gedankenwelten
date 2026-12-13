@@ -6,7 +6,6 @@ aktualisiert: 2026-09-22
 tags: [meta, denker-vita]
 ---
 
-**[[DenkerVita/Sven Körner|Sven Körner]]** — Informatiker und KI-Unternehmer (KIT, thingsTHINKING/semantha, Aleph Alpha), nimmt der KI den Zauber („nur viel Mathe“) und wirbt für europäische KI im Engineering statt im Chat
 # Alle Denker
 
 Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Profil, Werken und Verbindungen zu anderen Denkern.
@@ -545,6 +544,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Lucie Kluge|Lucie Kluge]]** — Zeitzeugin aus dem Umfeld von Goebbels, nach eigener Darstellung frühe Berliner NSDAP-Anhängerin und ab 1943 Telefonistin in seinem Haushalt, am 20. Juli 1944 am Apparat
 
+**[[DenkerVita/Sven Körner|Sven Körner]]** — Informatiker und KI-Unternehmer (KIT, thingsTHINKING/semantha, Aleph Alpha), nimmt der KI den Zauber („nur viel Mathe“) und wirbt für europäische KI im Engineering statt im Chat
+
 ## L
 
 **[[DenkerVita/Henrietta Lacks|Henrietta Lacks]]** — Patientin und Mutter aus Baltimore (1920–1951), aus deren Krebszellen ohne ihr Wissen die HeLa-Zelllinie wuchs; ihre Geschichte steht für Einwilligung, Rassismus in der Medizin und die Frage, wem der Körper gehört
@@ -697,6 +698,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Diba Mirzaei|Diba Mirzaei]]** — Iran-Forscherin am GIGA Hamburg, Politikwissenschaftlerin, in Iran geboren, in Dresden und Hamburg aufgewachsen; promovierte über die Außenpolitik des Schahs gegenüber Saudi-Arabien und sagt im Irankrieg 2026 auch, wo ihr Wissen endet
 
+**[[DenkerVita/Swantje Matthies|Swantje Matthies]]** — Psychiatrie und Verhaltenstherapie, Oberärztin an der Uniklinik Freiburg, leitet die Spezialsprechstunde für ADHS bei Erwachsenen und forscht zu ADHS und Borderline
+
 ## N
 
 **[[DenkerVita/Paul Ninus Naujoks|Paul Ninus Naujoks]]** — Autor, Speaker und trans Aktivist aus Hamburg (*1995), erzählt in Kurzgeschichten vom Weg eines trans Mannes in die Männlichkeit
@@ -750,6 +753,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Witold Pilecki|Witold Pilecki]]** — Widerstandskämpfer, ließ sich 1940 nach Auschwitz verhaften, um zu berichten; 1948 vom kommunistischen Regime hingerichtet, heute Staatsheld und umkämpftes Symbol
 
 **[[DenkerVita/Barbara Prainsack|Barbara Prainsack]]** — Politikwissenschaft (Universität Wien), versteht Solidarität als Praxis und Gestaltungsprinzip für Institutionen, von der Medizin über Daten bis zum Klima.
+
+**[[DenkerVita/Hugo Prunier|Hugo Prunier]]** — Psychiatrie (ADHS bei Erwachsenen), Klinikpsychiater am Vinatier in Lyon, der die Behandlung mit der Erklärung der Diagnose beginnen lässt
 
 **[[DenkerVita/Patrick Legun|Patrick Legun]]** — Aktivist, Filmemacher und Lehramtsstudent aus Aachen, Gründer der Hilfsorganisation humanvoll; von „Random Acts of Kindness“ auf Social Media zur Reportage aus den pakistanischen Ziegeleien — Freikauf aus der Schuldknechtschaft, Hilfe mit Mitbestimmung statt Spendenapparat
 

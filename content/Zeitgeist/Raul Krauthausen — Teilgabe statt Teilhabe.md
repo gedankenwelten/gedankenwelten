@@ -369,6 +369,10 @@ Im Gespräch mit Krauthausen träumt Kellermann vom trans Menschen, der in den T
 
 Eine hr-Doku begleitet Menschen, die in Werkstätten Industriearbeit für im Schnitt 224 Euro im Monat leisten. Dort nennt Anne Gersdorff von den Sozialhelden die Werkstätten „eine bequeme Lösung für uns als Gesellschaft“, und Alma, die weiß, dass sie nicht Erzieherin sein kann, und trotzdem in der Kita arbeiten will, zeigt, was Krauthausen meint, wenn es um die Träume der Person geht.
 
+### → [[Geistesblitz/ARTE — ADHS Ein Leben voller Huerden#Störung, Behinderung, Eigenart|ARTE Psycho — ADHS: Ein Leben voller Hürden]]
+
+„Es stimmt beides“ gilt auch für eine unsichtbare Behinderung: Drei Erwachsene mit ADHS nennen dieselbe Sache Störung, Behinderung und Eigenart, und Marie lehnt das Wort „Superpower“ ab, wie Krauthausen den Superkrüppel.
+
 ---
 
 ## Weiterdenken

@@ -291,6 +291,10 @@ Fred von Allmen nennt eine andere Verunreinigung des Gebens, die Erwartung eines
 
 Was Brählers Satz „Liebe offenbart alles, was nicht Liebe ist“ ohne Begleitung bedeuten kann, erzählt der Zen-Lehrer Henry Shukman: Nach einer Erfahrung grenzenloser Zugehörigkeit mit neunzehn spürte er das Trauma seiner Kindheit zum ersten Mal in voller Wucht und hatte niemanden, der ihn hielt. So unsere Lesart; Shukman bezieht sich nicht auf Brähler.
 
+### → [[Geistesblitz/ARTE — ADHS Ein Leben voller Huerden#Ein Name für das Ding|ARTE Psycho — ADHS: Ein Leben voller Hürden]]
+
+Eine Mutter liest ihren ADHS-Befund und erträgt ihn kaum, weil sie plötzlich Mitgefühl mit sich hat. Was Brähler „Bindungsarchäologie“ nennt, löst hier ein sachlicher Arztbrief aus, so unsere Einordnung.
+
 ---
 
 ## Weiterdenken

@@ -6690,6 +6690,15 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **DenkerVita** | [[DenkerVita/Anna Lehmann]] · [[DenkerVita/Albrecht von Lucke]] · [[DenkerVita/Hans Jessen]] · [[DenkerVita/Tilo Jung]] · [[DenkerVita/Ulrich Siegmund]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Siegmund_MP_Wahl_Transkript.txt` (YouTube-Automatikuntertitel, deutsch, Abdeckung bis zum Ende) · Sprecher: `Siegmund_MP_Wahl_Sprecher.txt` (Stimmabdruck) |
 
+## ARTE Psycho — ADHS: Ein Leben voller Hürden (13.12.2026)
+
+| | |
+|---|---|
+| **Video** | [ADHS: Ein Leben voller Hürden \| Psycho \| ARTE](https://www.youtube.com/watch?v=vohNPx-bUgw) — ARTE, Reihe *Psycho*, rbb/ARTE 2026, 27 Min., auf YouTube seit 07.12.2026 · [ARTE Mediathek](https://www.arte.tv/de/videos/128784-010-A/psycho/) |
+| **Notiz** | [[Geistesblitz/ARTE — ADHS Ein Leben voller Huerden]] |
+| **DenkerVita** | [[DenkerVita/Swantje Matthies]] · [[DenkerVita/Hugo Prunier]] |
+| **Transkript** | `Gedankenwelten/Transkripte/ARTE_ADHS_Huerden_Transkript.txt` (YouTube-Untertitel der deutschen Fassung, Abdeckung bis zum Ende) · Sprecher: `ARTE_ADHS_Huerden_Sprecher.txt` (Standbild und Grundton) |
+
 ## Sven Körner — Die nächsten 1000 Tage (Mathe by Daniel Jung)
 
 | | |
