@@ -389,7 +389,7 @@ Friedmans vierte Idee in staatsrechtlicher Sprache. Thiele dreht den Blick genau
 
 ### → [[Spuren/AfD-an-der-Macht-die-Probe-auf-das-Gutachten|AfD an der Macht — die Probe auf das Gutachten]]
 
-Die Spur wurde am 6. Juli 2026 ausdrücklich **vor** dieser Wahl eröffnet, als Vorregistrierung: Realisiert die AfD dort, wo sie Macht ausübt, die Ziele, die das GFF-Gutachten ihr nachweist? Dieser Abend ist die Stunde, in der die vierte Macht-Ebene erreichbar wird — Deitelhoff und Quent zählen konkret auf, was eine Landesregierung greifen kann: Zugriff auf Daten der Sicherheitsbehörden, Austrocknung von Fächern über Fördermittel, Besetzung frei werdender Richterstellen. Die Note liefert damit die Ausgangsmessung für einen Verlauf, der erst noch geschrieben wird.
+Die Spur wurde am 6. Juli 2026 ausdrücklich **vor** dieser Wahl eröffnet, als Vorregistrierung: Realisiert die AfD dort, wo sie Macht ausübt, die Ziele, die das GFF-Gutachten ihr nachweist? Dieser Abend ist die Stunde, in der die vierte Macht-Ebene erreichbar wird — Quent zählt konkret auf, was eine Landesregierung greifen kann: Zugriff auf Daten der Sicherheitsbehörden, Austrocknung von Fächern über Fördermittel, Besetzung frei werdender Richterstellen. Die Note liefert damit die Ausgangsmessung für einen Verlauf, der erst noch geschrieben wird.
 
 ### → [[StreitClub — Europa allein zu Haus]]
 
@@ -422,6 +422,10 @@ Im selben Jahr, in dem Sachsen-Anhalt sich die Antifaschismus-Klausel gab, erkl�
 
 ### → [[Panorama/Kann die Mitte auf TikTok mithalten|Kann die Mitte auf TikTok mithalten?]]
 Die Schülerfrage dieses Abends, die zweimal gestellt und nicht beantwortet wurde: was die Mitte auf TikTok tun kann. Folge 2 der Reihe „Die Frage, die liegen blieb“, mit Forschung zu Klicks, Stimmen und Algorithmen.
+
+### → [[Zeitgeist/Der Entscheidende Punkt — Siegmund wird Ministerpraesident#Was jetzt in ihrer Hand liegt|Der Entscheidende Punkt — Siegmund wird Ministerpräsident]]
+
+Was Quent im September für eine AfD-Landesregierung beschrieb, beginnt am 8. Dezember 2026. Am Wahlabend liest Jung das Sofortprogramm vor, und Anna Lehmann sorgt sich um die beiden Orte, die die Regierung gezielt angehe: die Schulen und die Medien.
 
 ---
 

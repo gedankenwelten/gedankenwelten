@@ -395,6 +395,10 @@ Die BSW-Politikerin Claudia Wittig nennt die Kontaktschuld „ein fürchterliche
 
 Die Monstranz, die Thiele beschreibt, steht in der Anhörung zur Geheimdienstreform im Saal: Ulrich Vosgerau sagt, der Verfassungsschutz werde zur Unterdrückung der Opposition benutzt, Hans-Georg Maaßen will ihm die Beobachtung von Parteien verbieten. Ein Teil von Thieles Sorge kommt dort auch von Sachverständigen, die mit der AfD nichts verbindet: Bäcker kritisiert, dass das Amt Vereine, Banken und soziale Netzwerke über Menschen informieren darf, die sich legal verhalten.
 
+### → [[Zeitgeist/Der Entscheidende Punkt — Siegmund wird Ministerpraesident#Was jetzt in ihrer Hand liegt|Der Entscheidende Punkt — Siegmund wird Ministerpräsident]]
+
+Seit dem 8. Dezember 2026 läuft die Probe, die Thiele für einen Irrtum hält. Am Wahlabend vertritt Anna Lehmann sein Argument von den fünf Jahren und dem Schaden auf dem Weg in eigenen Worten, ohne ihn zu nennen.
+
 ---
 
 ## Weiterdenken

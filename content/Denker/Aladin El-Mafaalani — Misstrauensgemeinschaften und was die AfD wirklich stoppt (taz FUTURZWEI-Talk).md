@@ -625,6 +625,10 @@ Bogners Schnittstellenskepsis ist das Misstrauen gegen die Rolle im System, das 
 
 El-Mafaalanis „Kontrolle ist viel billiger geworden“ bekommt hier ein Modell: Acemoglu, Gitmez und Shadmehr rechnen durch, wann ein Staat der Kapitaleigner Repression der Umverteilung vorzieht. Xus Befund aus China zeigt denselben Tausch, ausgelöst durch Information statt Automatisierung.
 
+### → [[Zeitgeist/Der Entscheidende Punkt — Siegmund wird Ministerpraesident#Heilsamer Schock oder neue Bühne|Der Entscheidende Punkt — Siegmund wird Ministerpräsident]]
+
+Am Abend der Siegmund-Wahl hält Hans Jessen El-Mafaalanis Misstrauens-These gegen Albrecht von Luckes Hoffnung, das Regieren werde die AfD entzaubern. Sachsen-Anhalt ist das erste Land, in dem sich die These an einer AfD-Regierung prüfen lässt.
+
 ---
 
 ## Weiterdenken

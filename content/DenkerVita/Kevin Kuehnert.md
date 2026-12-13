@@ -124,6 +124,7 @@ Gegen die radikale Rechte zieht er eine klare Linie. Für den übrigen Streit sa
 - [[DenkerVita/Anton Jaeger|Anton Jäger]] — Jägers Außendiagnose, Kühnerts Innenansicht: Die Parlamentsrede, die zuerst dem Clip dient, ist die gelebte Trennung von Politics und Policy, und die ins Kulturelle verschobene soziale Frage ist Jägers Flucht ins Symbolische, bestätigt von einem, der drinnen war.
 - [[DenkerVita/Heiner Flassbeck]] — Flassbecks Makromechanik, Kapitalerträge, die schneller wachsen als die Wirtschaft, erklärt, warum Kühnerts Beobachtung trägt, dass große Vermögen fast von selbst um „6, 7, 8 %“ im Jahr wachsen. Zugleich setzt er einen strengeren Maßstab: Seine Warnung vor naiven Ungleichheitsforderungen galt einem Antrag der Linken, nicht Kühnert, lässt sich aber auch an dessen eher moralisch vorgetragene Reichtumsthese anlegen.
 - [[DenkerVita/Dana-Sophia Valentiner]] — Reibung beim AfD-Verbot. Kühnert hält den Versuch für richtig, wenn das Verfahren realistische Aussicht auf Erfolg hat, und fragt, ob ein Scheitern der AfD „einen heiligen Schein“ verschaffen würde. Das GFF-Gutachten, das Valentiner mitverfasst hat, entkräftet das Scheiter-Argument juristisch; die politischen Risiken, Märtyrererzählung und Nachfolgepartei, bleiben sein Thema, und zu ihnen schweigt das Gutachten bewusst.
+- [[DenkerVita/Anna Lehmann|Anna Lehmann]] — Sie interviewte ihn im Februar 2026 für die taz. Am Abend der Siegmund-Wahl verteidigt sie den Kompromiss, bei dem alle gewinnen, die Gegenrede zu seiner Warnung, das Abschleifen könne zum Selbstbetrug werden.
 
 ---
 

@@ -143,6 +143,7 @@ Die DW hat ihn vor der Kamera gefilmt, wo er sich zum Rechtsstaat bekennt, und d
 - [[DenkerVita/Ilko-Sascha Kowalczuk]] — Kowalczuk erzählt vom jahrelangen Streit in Bayreuth, ob man Tillschneider die Lehrbefugnis entziehen könne, und deutet den Ausgang als Aussitzen einer Universität, die keine Unruhe wollte. Ministerium und Universitätspräsident sahen 2021 dafür keine Rechtsgrundlage. Der Fall gehört in Kowalczuks größere Frage, was eine wehrhafte Demokratie gegen eine Massenbewegung rechtlich noch vermag.
 - [[DenkerVita/Ulf Roeller|Ulf Röller]] — Im auslandsjournal erzählt Elmar Theveßen von der Tasse der russischen Armee in Tillschneiders Regal, Röller zieht die Linie ins Politische. Ein Mann, der sich neutral und nur für Deutschland erklärt, war auf einer Feier in der russischen Botschaft; problematisch werde diese Nähe, wenn sie Leuten gelte, die hier Anschläge und Sabotage vorantreiben.
 - [[DenkerVita/Stephan Bartunek]] — Bartunek legte am Tag nach dem verwehrten Zutritt die Landtagsrede von 2020 neben die Bilder vor der Synagoge und zeigte, dass das Wort „Amoklauf“ sechs Jahre und ein neues Amt überdauert hat. Er dokumentierte auch die Drohung eines AfD-Lokalpolitikers mit gestrichenen Fördergeldern und einer „geänderten Gedenkkultur“.
+- [[DenkerVita/Ulrich Siegmund|Ulrich Siegmund]] — Der Verkäufer neben dem Ideologen, so unsere Einordnung. Das Kabinett des Ministerpräsidenten, für dessen Wahlprogramm Tillschneider maßgeblich verantwortlich war, nennt Anna Lehmann am Wahlabend genau das, was Tillschneider gewollt habe.
 
 ---
 

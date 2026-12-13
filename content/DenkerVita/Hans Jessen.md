@@ -77,6 +77,7 @@ Jessen hat einen sozialdemokratischen Hintergrund: Jusos und AStA-Vorsitz als St
 
 ## Gedankenwelten-Notes
 
+- [[Zeitgeist/Der Entscheidende Punkt — Siegmund wird Ministerpraesident|Der Entscheidende Punkt — Siegmund wird Ministerpräsident]] *(Siegmunds Wahl: „Tag der deutschen Spaltung“, exkludierende Solidarität)*
 - [[Der Entscheidende Punkt — Nach den Landtagswahlen]]
 - [[Jung und Naiv — 1 Jahr Kanzler Merz|Jung & Naiv — 1 Jahr Kanzler Merz]]
 - [[Jung und Naiv — 1 Jahr Kanzler Merz]]

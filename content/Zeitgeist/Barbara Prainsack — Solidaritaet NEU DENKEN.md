@@ -317,6 +317,10 @@ Prainsacks Nullsummendenken steht dort in der Frage, ob die Welt zu klein ist od
 
 Prainsacks Prüfsteine an einem Ort, an dem der Zugang zur Gesundheit fehlt: In der Nordkap-Provinz Südafrikas schlafen Menschen eine Nacht auf dem Bahnsteig, um im Gesundheitszug Phelophepa für fünf Rand ein Rezept zu bekommen, und suchen sich dort ein Brillengestell aus, was der Film „eine Frage der Würde“ nennt. Liest man das mit Prainsack, ist der Zug Hilfe ohne Demütigung, aber keine Institution, auf die man sich verlassen kann, wenn man sie braucht: An denselben Ort kommt er selten öfter als alle zwei Jahre (unsere Lesart).
 
+### → [[Zeitgeist/Der Entscheidende Punkt — Siegmund wird Ministerpraesident#Die Gemeinschaft, die ausschließt|Der Entscheidende Punkt — Siegmund wird Ministerpräsident]]
+
+Am Abend der Siegmund-Wahl erklärt Hans Jessen den Erfolg der AfD mit einer Solidarität, die auf Ausschluss beruht, und dem Bild eines Rettungsboots mit zwanzig Plätzen für dreißig. Prainsacks drei Kriterien sagen, wann eine solche Schließung giftig wird.
+
 ---
 
 ## Weiterdenken

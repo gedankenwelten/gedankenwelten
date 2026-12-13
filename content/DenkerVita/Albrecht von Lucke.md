@@ -78,8 +78,11 @@ Lucke vertritt eine **kritisch-linke Perspektive** im Sinne der Blätter-Traditi
 
 **[[Philip Manow — Autoritäre Zeiten: Die Macht der Wähler|Philip Manow]]** — Der Strukturtheoretiker, der von Luckes revidierten Optimismus erklärt. Wenn Wahlen kaum noch Unterschied machen, wählen Menschen die AfD nicht trotz, sondern wegen des Kontrollverlusts. Dann lernen Parteien auch nicht, wenn die Lage es verlangt.
 
+**[[DenkerVita/Anna Lehmann|Anna Lehmann]]** — Am 8. Dezember 2026 widerspricht sie ihm zweimal: beim heilsamen Schock, den sie nicht sieht, und bei der kommunalen Ebene, wo sie das unklare Verhältnis zur AfD für einen Grund dieser Wahl hält.
+
 ## Gedankenwelten-Notes
 
+- [[Zeitgeist/Der Entscheidende Punkt — Siegmund wird Ministerpraesident|Der Entscheidende Punkt — Siegmund wird Ministerpräsident]] *(Siegmunds Wahl als „Prüffall“, Kirchner als „reinster Carl Schmitt“)*
 - [[Zeitgeist/Jung und Naiv — 1 Jahr Kanzler Merz|Jung & Naiv — 1 Jahr Kanzler Merz]]
 - [[Zeitgeist/Jung und Naiv — 1 Jahr Kanzler Merz]] — zweite Note zur selben Sendung
 

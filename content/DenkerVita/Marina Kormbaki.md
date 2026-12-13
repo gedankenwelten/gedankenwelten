@@ -99,6 +99,7 @@ Merz „gefällt sich in der Pose des Klartextsprechers“ und hört sich gern r
 - [[DenkerVita/Martin Sonneborn|Martin Sonneborn]] — Gegenpol in der Sicherheitspolitik: Sonneborn sieht Krieg als Geschäftsmodell und die Leitmedien als Zustimmungsmaschinen, Kormbaki verteidigt die Aufrüstung aus dem Hauptstadtbüro.
 - [[DenkerVita/Ulrike Herrmann|Ulrike Herrmann]] — Zwei Blicke auf Merz aus der Nähe: Herrmann sieht einen Kanzler, der keine Mehrheiten organisiert, Kormbaki einen, der sich in der Pose des Klartextsprechers gefällt. Ökonomisch stehen sie gegeneinander: Wachstum als Bedingung der Demokratiefestigkeit hier, grünes Schrumpfen dort.
 - [[DenkerVita/Herfried Münkler|Herfried Münkler]] — Münklers postheroische Gesellschaft erklärt, warum Pistorius' „Kriegstüchtigkeit“ in Schwerin als Wahlmotiv auftaucht. Kormbaki teilt seine sicherheitspolitische Konsequenz und nimmt zugleich die Wähler ernst, die sie ablehnen.
+- [[DenkerVita/Ulrich Siegmund|Ulrich Siegmund]] — Der Redner von Merseburg, der von einer „Wende 2.0“ sprach, ist seit dem 8. Dezember 2026 Ministerpräsident von Sachsen-Anhalt.
 
 ---
 

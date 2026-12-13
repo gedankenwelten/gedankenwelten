@@ -6679,3 +6679,13 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Belege** | [Transnet: Phelophepa](https://www.transnet.net/RenderPage.aspx?id=4332477) · [NPR 2022](https://www.npr.org/sections/goatsandsoda/2022/07/09/1103380792/photos-south-africas-train-of-hope-is-a-godsend-for-millions-but-new-threats-loo) · [Railway Technology](https://www.railway-technology.com/features/the-train-of-hope-south-africas-phelophepa/) · [UN, Tag der allgemeinen Gesundheitsversorgung](https://www.un.org/en/observances/universal-health-coverage-day) |
 | **Notiz** | [[Zeitgeist/ARTE — Das Krankenhaus im Zug]] |
 | **Transkript** | `Gedankenwelten/Transkripte/ARTE_Phelophepa_Krankenhauszug_Transkript.txt` (Untertitel, Abdeckung bis zum Ende) |
+
+## Der Entscheidende Punkt — Siegmund wird Ministerpräsident (Jung & Naiv)
+
+| | |
+|---|---|
+| **Video** | [DER ENTSCHEIDENDE PUNKT: Siegmund (AfD) neuer Ministerpräsident in Sachsen-Anhalt \| 8. Dezember 2026](https://www.youtube.com/watch?v=5QFJNQZbRvw) — Jung & Naiv, Livestream 08.12.2026 (2:18 h) |
+| **Belege** | [Landtag Sachsen-Anhalt, Wahl und Vereidigung](https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident) · [AfD Sachsen-Anhalt, 100-Tage-Sofortprogramm (PDF)](https://afd-lsa.de/wp-content/uploads/2026/07/100-Tage-Sofortprogramm.pdf) · [Carl Schmitt, *Die geistesgeschichtliche Lage des heutigen Parlamentarismus* (Leseprobe)](https://www.duncker-humblot.de/_files_media/leseproben/9783428550302.pdf) |
+| **Notiz** | [[Zeitgeist/Der Entscheidende Punkt — Siegmund wird Ministerpraesident]] |
+| **DenkerVita** | [[DenkerVita/Anna Lehmann]] · [[DenkerVita/Albrecht von Lucke]] · [[DenkerVita/Hans Jessen]] · [[DenkerVita/Tilo Jung]] · [[DenkerVita/Ulrich Siegmund]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Siegmund_MP_Wahl_Transkript.txt` (YouTube-Automatikuntertitel, deutsch, Abdeckung bis zum Ende) · Sprecher: `Siegmund_MP_Wahl_Sprecher.txt` (Stimmabdruck) |

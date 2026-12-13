@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*414 Notes — automatisch generiert · nach Thema sortiert*
+*415 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -98,6 +98,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Daniel - Lena Kotré plant private Abschiebeindustrie|Daniel - Lena Kotré plant private Abschiebeindustrie]] — Eine Abschiebung als Vergabeverfahren zu denken, verlangt keinen Hass — nur ein Formular. Was passiert, wenn das Ungeheure sich in Zuständigkeiten zerlegen lässt.
 - [[Zeitgeist/Daniel - Weidel beim Schwurblertreff AWEF|Daniel - Weidel beim Schwurblertreff AWEF]] — Unter Gleichgesinnten spricht Alice Weidel offener als im Fernsehen. Daniel legt ihre Thesen vom Prager Gegenforum zu Davos neben die Zahlen: Insolvenzen, EU-Recht, CO2-Preise.
 - [[Zeitgeist/Der Entscheidende Punkt — Nach den Landtagswahlen|Der Entscheidende Punkt — Nach den Landtagswahlen]] — Am Tag nach der Wahl findet eine Runde von Journalisten für AfD und Linke dasselbe Wort: Hoffnung. Was wird aus Menschen, die sich lange nicht gehört fühlten, wenn sie gehört werden wollen?
+- [[Zeitgeist/Der Entscheidende Punkt — Siegmund wird Ministerpraesident|Der Entscheidende Punkt — Siegmund wird Ministerpräsident]] — Am Abend, an dem der erste AfD-Ministerpräsident gewählt ist, streitet eine Runde darüber, ob Regieren eine Partei entzaubert oder ihr nur eine neue Bühne für die Opferrolle gibt.
 - [[Zeitgeist/Carlotta Voss und Moritz Rudolph — Die Geister hinter MAGA|Die Geister hinter MAGA — Ideengeschichtliche Linien neoreaktionären Denkens]] — Sechs Texte, ein Abend, eine Frage: Woher kommen die Ideen, die im Weißen Haus regieren — und was tut man, wenn das Lesen selbst zur Ablenkung wird?
 - [[Zeitgeist/Die Neuen Zwanziger — Rechtes Denken, Herr Hegemon, Let Them Theory|Die Neuen Zwanziger — Rechtes Denken, Herr Hegemon, Let Them Theory]] — Wer sich im Raum rechtfertigen muss, bestimmt der „Herr Hegemon“. Der Salon liest die Neue Rechte von Mohler bis Kubitschek und findet in der „Let Them Theory“ Entsolidarisierung als Lebensrat.
 - [[Zeitgeist/Die Neuen Zwanziger — Salon Lektueren 06.03.2026|Die Neuen Zwanziger — Salon Lektüren 06.03.2026]] — Wir wissen, was los ist, und handeln, als wüssten wir nichts: Der Lektüre-Salon vom März 2026 mit Zupančič' Verleugnung, einem verrissenen Influencerinnen-Geschichtsbuch und dem Irankrieg.

@@ -206,6 +206,10 @@ Nach den Landtagswahlen 2026 sagt Marina Kormbaki, AfD und Linke gewännen, weil
 
 Tooze übernimmt in Lüneburg 2024 Mouffes Kritik am Konsens und ihren Hegemonie-Begriff, sagt aber „Feinde“, wo sie „Gegner“ sagt — und benennt die Gefahr dieses Worts selbst.
 
+### → [[Zeitgeist/Der Entscheidende Punkt — Siegmund wird Ministerpraesident#Die letzten Punkte|Der Entscheidende Punkt — Siegmund wird Ministerpräsident]]
+
+Bei der Wahl des ersten AfD-Ministerpräsidenten stellt ein AfD-Fraktionschef Demokratie gegen Parlamentarismus. Anna Lehmann antwortet mit einer Verteidigung des Kompromisses, bei dem alle gewinnen. Liest man sie mit Mouffe, gehört dieser Kompromiss zur Konsens-Mitte, die Mouffe kritisiert; das ist unsere Lesart.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

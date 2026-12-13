@@ -1754,3 +1754,9 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Georg Häsler
 **Status:** ✓ Vollanalyse → [[DenkerVita/Georg Häsler]]
+
+## Anna Lehmann
+**Status:** ✓ Vollanalyse → [[DenkerVita/Anna Lehmann]]
+
+## Ulrich Siegmund
+**Status:** ✓ Vollanalyse → [[DenkerVita/Ulrich Siegmund]]

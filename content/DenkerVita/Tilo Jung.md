@@ -115,6 +115,7 @@ Seine Stärke liegt nach unserer Einschätzung im Format selbst. Drei Stunden oh
 **Er moderiert *Der entscheidende Punkt*:**
 - [[Jung und Naiv — 1 Jahr Kanzler Merz|Jung & Naiv — 1 Jahr Kanzler Merz]] — mit Albrecht von Lucke und Ulrike Herrmann (Mai 2026)
 - [[Der Entscheidende Punkt — Nach den Landtagswahlen]] — mit Jana Hensel, Marina Kormbaki und Hans Jessen (September 2026)
+- [[Zeitgeist/Der Entscheidende Punkt — Siegmund wird Ministerpraesident|Der Entscheidende Punkt — Siegmund wird Ministerpräsident]] — mit Anna Lehmann, Albrecht von Lucke und Hans Jessen, am Abend der Wahl des ersten AfD-Ministerpräsidenten (Dezember 2026)
 
 **Seine Gespräche bei *Jung & Naiv*:**
 - Folge 612 · [[Veronika Grimm — Der Preis als Signal (Jung & Naiv 612)]]

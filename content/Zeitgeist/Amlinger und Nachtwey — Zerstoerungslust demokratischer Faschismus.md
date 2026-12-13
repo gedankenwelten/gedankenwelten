@@ -307,6 +307,9 @@ Robert Misik setzt eine Stufe später an: Was macht die Agitation aus dem blocki
 ### → [[Paul Ricoeur — Die zweite Naivitaet|Paul Ricœur — Die zweite Naivität]]
 Ricœurs kleine Ethik hat drei Glieder: das gute Leben, mit und für die anderen, in gerechten Institutionen. In unserer Lesart verweigert der libertäre Autoritarismus das dritte, die Institution als den Ort, an dem die Sorge auch dem gilt, dem man nie begegnet.
 
+### → [[Zeitgeist/Der Entscheidende Punkt — Siegmund wird Ministerpraesident#Ein Tag, an dem der Parlamentarismus verloren hat|Der Entscheidende Punkt — Siegmund wird Ministerpräsident]]
+
+Den Satz, mit dem der AfD-Fraktionschef in Magdeburg den ersten AfD-Ministerpräsidenten feierte, der Parlamentarismus habe verloren, die Demokratie gewonnen, ordnet Albrecht von Lucke Carl Schmitt zu. Er lässt sich als Beispiel für das lesen, was die beiden demokratischen Faschismus nennen; so ordnen wir es ein.
 
 ## Weiterdenken
 

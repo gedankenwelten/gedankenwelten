@@ -450,6 +450,10 @@ Die Wahlnachlese zu Sachsen-Anhalt und Mecklenburg-Vorpommern findet das Wort, d
 
 Rietzschel hält das Verbotsverfahren für weniger dringend als die Frage, was geschieht, wenn Siegmund im Dezember Ministerpräsident wird. Die Spur beobachtet genau das: ob die AfD dort, wo sie Macht hat, einlöst, was das GFF-Gutachten ihr nachweist. Eskens Hoffnung auf die disziplinierende Wirkung eines Verfahrens lässt sich dort ebenfalls messen.
 
+### → [[Zeitgeist/Der Entscheidende Punkt — Siegmund wird Ministerpraesident#Gehört werden|Der Entscheidende Punkt — Siegmund wird Ministerpräsident]]
+
+Am 8. Dezember 2026 wird der Mann, den Rietzschel im Wahlkampf begleitete, Ministerpräsident. Bei Jung & Naiv nennt Hans Jessen seine Vision ein Zurück in ein Gestern, das es nie gab, und Anna Lehmann sagt, er habe Emotionen geweckt, die die Parteien nicht mehr wecken.
+
 ---
 
 ## Weiterdenken
