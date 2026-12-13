@@ -20,8 +20,8 @@
   },
   {
    "pfad": "/DenkerVita/Hans-Maggi",
-   "leser": 75,
-   "aufrufe": 81
+   "leser": 76,
+   "aufrufe": 82
   },
   {
    "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
@@ -320,8 +320,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 22,
-     "aufrufe": 24
+     "leser": 23,
+     "aufrufe": 25
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
@@ -630,8 +630,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 75,
-     "aufrufe": 81
+     "leser": 76,
+     "aufrufe": 82
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
@@ -935,8 +935,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 163,
-     "aufrufe": 177
+     "leser": 164,
+     "aufrufe": 178
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
@@ -1114,6 +1114,11 @@
      "aufrufe": 18
     },
     {
+     "pfad": "/DenkerVita/Udo-Marquardt",
+     "leser": 14,
+     "aufrufe": 18
+    },
+    {
      "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
      "leser": 14,
      "aufrufe": 14
@@ -1125,11 +1130,6 @@
     },
     {
      "pfad": "/Denker/Edgar-Morin-Das-komplexe-Denken",
-     "leser": 13,
-     "aufrufe": 17
-    },
-    {
-     "pfad": "/DenkerVita/Udo-Marquardt",
      "leser": 13,
      "aufrufe": 17
     },
@@ -1240,8 +1240,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 163,
-     "aufrufe": 177
+     "leser": 164,
+     "aufrufe": 178
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
@@ -1419,6 +1419,11 @@
      "aufrufe": 18
     },
     {
+     "pfad": "/DenkerVita/Udo-Marquardt",
+     "leser": 14,
+     "aufrufe": 18
+    },
+    {
      "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
      "leser": 14,
      "aufrufe": 14
@@ -1430,11 +1435,6 @@
     },
     {
      "pfad": "/Denker/Edgar-Morin-Das-komplexe-Denken",
-     "leser": 13,
-     "aufrufe": 17
-    },
-    {
-     "pfad": "/DenkerVita/Udo-Marquardt",
      "leser": 13,
      "aufrufe": 17
     },
@@ -1545,8 +1545,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 64,
-     "aufrufe": 64
+     "leser": 65,
+     "aufrufe": 65
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
