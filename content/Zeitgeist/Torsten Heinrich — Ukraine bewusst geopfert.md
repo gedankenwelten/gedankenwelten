@@ -181,7 +181,7 @@ Die Kehrseite von Heinrichs Analyse: Wenn Europa militärisch nicht mehr liefern
 
 ### → [[Helen Keller — Voelkerrecht zahnloser Tiger]]
 
-Heinrichs Analyse operiert im Raum zwischen Völkerrecht und Realpolitik. Das Einsatzverbot für ATACMS/Storm Shadow gegen russische Flugplätze war keine völkerrechtliche Beschränkung — Selbstverteidigung erlaubt Angriffe auf Startpunkte von Angriffen. Es war eine *politische* Beschränkung durch die Lieferanten. Kellers Diagnose des Völkerrechts als zahnloser Tiger zeigt den breiteren Kontext: Wenn selbst das Recht auf Selbstverteidigung an den politischen Willen der Waffenlieferanten gebunden ist, existiert Souveränität nur auf dem Papier.
+Heinrichs Analyse operiert im Raum zwischen Völkerrecht und Realpolitik. Das Einsatzverbot für ATACMS/Storm Shadow gegen russische Flugplätze war keine völkerrechtliche Beschränkung, das Selbstverteidigungsrecht hätte solche Ziele gedeckt (so unsere Einordnung). Es war eine *politische* Beschränkung durch die Lieferanten. Keller bestreitet, dass das Völkerrecht ein zahnloser Tiger sei; wo es nicht greift, liegt das Problem für sie bei den Machthabern, nicht beim Recht. Heinrichs Fall passt dazu: Die Grenze zog die Politik der Lieferanten, nicht das Völkerrecht.
 
 ### → [[Konstantin Flemig — Reaktion auf Precht, Russland und die Grenzen der Expertise]]
 

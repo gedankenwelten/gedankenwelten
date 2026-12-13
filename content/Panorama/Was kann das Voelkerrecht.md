@@ -52,7 +52,7 @@ Ob Gerechtigkeit einen Frieden stützt oder stört, hängt nach der Forschung we
 **Die Stimmen**
 
 - **[[Christoph Safferling — Nuernberg und die Ohnmacht des Voelkerrechts#Publikumsfragen|Christoph Safferling]]:** Ein Haftbefehl, den alle Staaten vollstrecken würden, engt den Bewegungsraum eines Staatschefs so ein, dass er im Inneren nicht mehr repräsentieren kann.
-- **[[Helen Keller — Voelkerrecht zahnloser Tiger#Haftbefehle ohne Vollstreckung Mehr als Symbolik|Helen Keller]]:** Auch der unvollstreckte Haftbefehl ist ein Erfolg, als Legitimationsressource für die Opfer und als Reisebeschränkung für die Täter.
+- **[[Helen Keller — Voelkerrecht zahnloser Tiger#Haftbefehle ohne Vollstreckung Mehr als Symbolik|Helen Keller]]:** Auch der unvollstreckte Haftbefehl ist ein Erfolg: Er erkennt das Unrecht an, was den Opfern hilft, mit dem Trauma umzugehen, und er schränkt Putins Reisen ein.
 - **[[Gilda con Arne 20 — Humanitäre Intervention im Iran & Boris Palmer#Völkerrecht als Durchsetzungsproblem, nicht als Normenproblem|Kai Ambos]]:** Durchsetzungsprobleme kennt jedes nationale Recht; wird der Putin-Haftbefehl nicht vollstreckt, liegt die Schuld bei den Staaten, nicht beim Gericht.
 - **[[Schwarz und Obermaier — Vom Smartphone ins Gericht#Das Netz als Archiv folgenloser Taten|Alexander Schwarz]]:** Die Beweise liegen im Netz; was fehlt, ist ihre Nutzung, und ohne Ermittlung lautet die Botschaft an die Täter: Straflosigkeit.
 - **[[Israel-Gaza-Voelkerrecht-im-Schatten-der-Aufmerksamkeit#2026-09-17 — Die Uhr, die wir für eine Strategie hielten (Konfidenz 63 % → 50 %)|Spur Israel-Gaza]]:** Haftbefehle seit November 2024, keine einzige Festnahme; neu ist, dass schon das Anrufen eines Gerichts mit staatlichen Mitteln bestraft wird.
@@ -139,12 +139,12 @@ Für den Schutz von Menschen vor ihrem eigenen Staat gibt es seit 2005 die Schut
 - **[[Zettl-Schabath, Fischer, Strotmann — Angriffsziel Infrastruktur#Gibt es den Cyberkrieg?|Kerstin Zettl-Schabath]]:** Dass das Völkerrecht online gilt, war 2013 ein Durchbruch; offen bleibt, welcher Angriff den Bündnisfall auslöst, und schon das Wort Cyberkrieg hält sie für fragwürdig.
 
 - **[[Joern Leonhard — Wie man Kriege beendet#Publikumsfragen|Jörn Leonhard]]:** Ein Frieden hält eher, wenn ein Vermittler ein robustes Mandat hat und lange bleibt, wie die USA nach 1945 in Westeuropa; für die Ukraine sieht er niemanden, der es übernehmen könnte.
-- **[[Helen Keller — Voelkerrecht zahnloser Tiger#Der UN-Sicherheitsrat Machtarchitektur von 1945|Helen Keller]]:** Die Vetomächte blockieren jede Reform; dass der Globale Süden nicht vertreten ist, senkt dort die Bereitschaft, sich an das Recht zu halten.
+- **[[Helen Keller — Voelkerrecht zahnloser Tiger#Der UN-Sicherheitsrat Machtarchitektur von 1945|Helen Keller]]:** Die Vetomächte blockieren jede Reform; die afrikanischen Staaten gehören an den Tisch, das große Problem sind aber nicht sie, sondern die Vetomächte.
 - **[[Elmar Thevessen - Die neue Weltunordnung#Die Chance der Mittelmächte|Elmar Theveßen]]:** Renovieren statt zerstören, mit Europa und den Mittelmächten von Südafrika bis Indien.
 
 - **[[Gilda con Arne 20 — Humanitäre Intervention im Iran & Boris Palmer#Ist der UN-Sicherheitsrat noch etwas wert?|Kai Ambos]]:** Der Weg über die Generalversammlung existiert, ist aber durch die Polarisierung über Gaza selbst blockiert.
 - **[[MONITOR — Irankrieg und das Ende des Völkerrechts#Ist das Völkerrecht am Ende?|Kai Ambos]]:** Neu sei eine Regierung, die sich gar nicht mehr rechtfertigen will; diese Art von Missachtung können sich nur die USA und China leisten, und am Ende sei das Völkerrecht darum nicht.
-- **[[Helen Keller — Voelkerrecht zahnloser Tiger#Zivilgesellschaft als Hoffnungsträger und Angriffsziel|Helen Keller]]:** Ohne die Zivilgesellschaft gäbe es den Strafgerichtshof nicht.
+- **[[Helen Keller — Voelkerrecht zahnloser Tiger#Zivilgesellschaft als Hoffnungsträger und Angriffsziel|Helen Keller]]:** Teilt die Hoffnung des Strafrechtlers Christoph Safferling, ohne die Forderungen vieler NGOs wäre der Strafgerichtshof wohl nicht möglich gewesen: Die Zivilgesellschaft sei seit dem Zweiten Weltkrieg enorm gewachsen.
 
 - **[[Jung und Naiv — Bombardierte Krankenhaeuser in Gaza#Ein Krankenhaus muss beweisen, dass es keine Waffe ist|Tankred Stöbe]]:** Nach Angriffen auf Krankenhäuser untersuchen die Angreifer sich selbst, eine unabhängige Prüfung habe er nie erlebt; so müsse das Krankenhaus beweisen, dass es keine Waffe ist, statt der Angreifer, dass er treffen durfte.
 
@@ -171,7 +171,7 @@ Neben dem Recht steht das Wort. Es wird benutzt, bevor ein Gericht urteilt, als 
 - **[[Christoph Safferling — Nuernberg und die Ohnmacht des Voelkerrechts#Gaza, die Verhinderungspflicht und Deutschland|Christoph Safferling]]:** Dass Israel als Staat Völkermord betreibe, kann er schwer glauben; Vernichtungsabsicht einzelner Soldaten oder Generäle hält er für sicher und verlegt die Frage auf die Pflicht zur Verhinderung.
 - **[[Ami Ayalon — Wir haben den Krieg gewonnen#Das Wort, das er nicht sagt|Ami Ayalon]]:** „Genozid ist ein Rechtsbegriff“; Gaza nennt der frühere Geheimdienstchef ein Kriegsverbrechen, keinen Genozid.
 - **[[Sari Nusseibeh — Die Geduld des Philosophen#„Vergesst die Rechtsbegriffe"|Sari Nusseibeh]]:** Der Philosoph weist die juristische Frage zurück, das Etikett sei ihm gleich; zählen sollen die Tatsachen und der Plan, Gaza zu leeren.
-- **[[Helen Keller — Voelkerrecht zahnloser Tiger#Trump, Iran und die Grenze zum Genozid|Helen Keller]]:** Trumps „Eine ganze Zivilisation wird heute sterben“ sei völkerrechtlich die Ankündigung eines Genozids; ob Rhetorik ohne Handlungsabsicht dafür reicht, ist umstritten.
+- **[[Helen Keller — Voelkerrecht zahnloser Tiger#Trump, Iran und die Grenze zum Genozid|Helen Keller]]:** Trumps „Eine ganze Zivilisation wird heute sterben“ sei völkerrechtlich die Ankündigung eines Genozids. Die Völkermordkonvention selbst stellt nicht die Ankündigung unter Strafe, sondern unter anderem die unmittelbare und öffentliche Aufreizung.
 
 <details><summary>Weitere Stimmen (4)</summary>
 

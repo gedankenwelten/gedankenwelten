@@ -230,7 +230,7 @@ Münkler liefert die Theorie hinter Merkels „zweiter Seite der Medaille": Absc
 
 ### → [[Helen Keller — Voelkerrecht zahnloser Tiger]]
 
-Kellers Diagnose — Völkerrecht ohne Durchsetzungsmacht im Zeitalter Trumps — ist die juristische Kehrseite von Merkels Bekenntnis zum Vorrang des europäischen Rechts gegen das „Recht des Stärkeren". Beide ringen mit der Frage, was Recht ohne Macht noch wert ist.
+Keller verteidigt ein Völkerrecht, das ohne zentrale Durchsetzungsmacht trägt, weil Staaten es aus eigenem Interesse einhalten; Merkels Bekenntnis zum Vorrang des europäischen Rechts gegen das „Recht des Stärkeren" ist die politische Seite davon. Beide fragen, was Recht ohne eigene Macht noch wert ist, und Keller antwortet: mehr, als die Schlagzeilen zeigen.
 
 ### → [[Aladin El-Mafaalani — Misstrauensgemeinschaften und was die AfD wirklich stoppt (taz FUTURZWEI-Talk)]]
 

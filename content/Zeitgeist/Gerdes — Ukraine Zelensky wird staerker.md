@@ -186,7 +186,7 @@ In beiden Notes operiert Russland als *Hintergrund-Akteur*. Gerdes ergänzt: Tru
 
 ### → [[Helen Keller — Voelkerrecht zahnloser Tiger]]
 
-Russlands Narrativ, Sanktionen seien „rechtswidrig", ist der *Praxistest* für Kellers These zur strukturellen Schwäche des Völkerrechts.
+Russlands Narrativ, Sanktionen seien „rechtswidrig", ist ein Prüffall für Kellers These, dass Staaten das Völkerrecht meist aus eigenem Interesse einhalten: Selbst wer es bricht, beruft sich auf es (so unsere Einordnung).
 
 ### → [[Herfried Münkler — Muss es Kriege geben]]
 
