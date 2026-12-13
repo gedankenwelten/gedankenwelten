@@ -94,6 +94,10 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## B
 
+**[[DenkerVita/Susan Benesch|Susan Benesch]]** — Menschenrechtsjuristin und Gründerin des Dangerous Speech Project, erforscht, welche Rede Gewalt zwischen Gruppen anstiftet und wie man ihr ohne Zensur begegnet
+
+**[[DenkerVita/Cathy Buerger|Cathy Buerger]]** — Anthropologin, erforscht Gegenrede im Netz und wen sie erreicht; früher Forschungsdirektorin des Dangerous Speech Project, heute am Center for the Study of Organized Hate
+
 **[[DenkerVita/Klaus Brinkbäumer|Klaus Brinkbäumer]]** — Autor und Moderator, 2015–2018 Chefredakteur des SPIEGEL, mit Rieke Havertz im ZEIT-Podcast *OK, America?*; *Der amerikanische Albtraum. Faschismus made in USA* (2026); das Pendel der amerikanischen Demokratie schwingt vielleicht nicht mehr zurück
 
 **[[DenkerVita/Shida Bazyar|Shida Bazyar]]** — Schriftstellerin (*1988 in Hermeskeil), Deutscher Buchpreis 2026 für *Die Lücken*; erzählt die NS-Täter ihres Geburtsorts als gewöhnliche Menschen, die es so wollten, und das Schweigen, in das später auch Geflüchtete hineinziehen

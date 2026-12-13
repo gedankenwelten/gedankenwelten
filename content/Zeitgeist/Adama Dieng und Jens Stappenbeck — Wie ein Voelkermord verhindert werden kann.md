@@ -326,6 +326,10 @@ Die Völkerrechtlerin Helen Keller beschreibt den Sicherheitsrat als Architektur
 
 Der Kriegsreporter Konstantin Flemig sagt, die Weltgemeinschaft lasse „wieder mal Völkermorde“ zu, weil wichtige Akteure eigene Interessen hätten; die USA nennen die Emirate als Waffenlieferanten der RSF nicht beim Namen. Eine ähnliche Bremse nennt Dieng 2019 beim Jemen: Verträge über Waffenlieferungen. El Fashir lag mitten in einem Bürgerkrieg, und nach Stappenbeck macht der Bürgerkrieg ein Massaker nicht unvermeidlich, weil Massenverbrechen auch im Krieg eine Entscheidung sind.
 
+### → [[Geistesblitz/Susan Benesch und Cathy Buerger — Wie aus Worten Gewalt wird#Benzin und Funke|Susan Benesch und Cathy Buerger — Wie aus Worten Gewalt wird]]
+
+Den Vorlauf beschreibt die Juristin Susan Benesch als Benzin, das Tropfen für Tropfen verteilt wird, bis ein Funke reicht. Das Bild stammt aus dem Medienprozess vor dem Ruanda-Tribunal, an dem Dieng Kanzler war.
+
 ---
 
 ## Weiterdenken

@@ -2,7 +2,7 @@
 title: "Wie kommt man aus der rechten Szene wieder heraus?"
 date: 2026-10-03
 erstellt: 2026-10-03
-aktualisiert: 2026-11-23
+aktualisiert: 2026-12-13
 description: "Hinein für die Jungs, heraus für ein Kind — und dazwischen oft zehn Jahre. Vier offene Fragen zum Ausstieg aus der rechten Szene, und die Stimmen, die sich an ihnen reiben."
 panorama-art: wachsend
 tags:
@@ -126,7 +126,7 @@ Bei Kindern ist es noch deutlicher: Als Schutz nennt die erste systematische Üb
 
 Kaum eine sozialpsychologische These ist so oft geprüft wie die Kontakthypothese: Über 515 Studien senkt Kontakt zwischen Gruppen im Mittel Vorurteile ([Pettigrew & Tropp 2006](https://doi.org/10.1037/0022-3514.90.5.751), Meta-Analyse). Nimmt man nur die randomisierten Experimente, wird der Effekt deutlich kleiner ([Paluck, Green & Green 2019](https://doi.org/10.1017/bpp.2018.25)); über 418 Experimente zur Vorurteilsreduktion hinweg sind die großen Leitstudien oft ernüchternd ([Paluck et al. 2021](https://doi.org/10.1146/annurev-psych-071620-030619), Review). Was Kontakt mit Geflüchteten im eigenen Ort bewirkt, ist im Panorama [[Warum waehlen Menschen Autoritaere#Warum im Osten doppelt so viel?|Warum wählen Menschen Autoritäre?]] und in Bloms Nachbesprechung aufgearbeitet: Die Familie, die bleibt, hilft eher, der Durchzug schadet.
 
-Für die gemeinsame Sache — Team, Stube, Kurs — sind die Befunde enger und genauer. Christliche Fußballer im Nordirak wurden gegenüber muslimischen Mitspielern offener, kaum gegenüber Muslimen insgesamt ([Mousa 2020](https://doi.org/10.1126/science.abb3153)); beim Cricket in Indien verband das gemeinsame Team, das Spiel gegeneinander nicht ([Lowe 2021](https://doi.org/10.1257/aer.20191780)); norwegische Rekruten auf gemischten Stuben vertrauten danach auch fremden Einwanderern mehr ([Finseraas et al. 2019](https://doi.org/10.1016/j.jpubeco.2019.02.002)). Der Zugang selbst ist nicht frei: Deutsche Amateurfußballvereine antworteten auf Probetrainings-Anfragen mit ausländischen Namen deutlich seltener ([Nobis et al. 2021](https://doi.org/10.1177/10126902211061303)). Was fehlt: Belastbare Forschung darüber, ob das Gespräch mit Radikalisierten — auf Demos, in Kommentarspalten, vor der Kamera — Ausstiege anstößt. Hier gibt es bisher nur Fälle.
+Für die gemeinsame Sache — Team, Stube, Kurs — sind die Befunde enger und genauer. Christliche Fußballer im Nordirak wurden gegenüber muslimischen Mitspielern offener, kaum gegenüber Muslimen insgesamt ([Mousa 2020](https://doi.org/10.1126/science.abb3153)); beim Cricket in Indien verband das gemeinsame Team, das Spiel gegeneinander nicht ([Lowe 2021](https://doi.org/10.1257/aer.20191780)); norwegische Rekruten auf gemischten Stuben vertrauten danach auch fremden Einwanderern mehr ([Finseraas et al. 2019](https://doi.org/10.1016/j.jpubeco.2019.02.002)). Der Zugang selbst ist nicht frei: Deutsche Amateurfußballvereine antworteten auf Probetrainings-Anfragen mit ausländischen Namen deutlich seltener ([Nobis et al. 2021](https://doi.org/10.1177/10126902211061303)). Was fehlt: Belastbare Forschung darüber, ob das Gespräch mit Radikalisierten — auf Demos, in Kommentarspalten, vor der Kamera — Ausstiege anstößt. Hier gibt es bisher nur Fälle. Für die Kommentarspalte gibt es inzwischen Feldexperimente; sie messen aber Löschen und Posten, nicht den Ausstieg. Eine einzige empathische Antwort brachte Verfasser rassistischer Tweets etwas häufiger zum Löschen ([Hangartner u. a. 2021](https://doi.org/10.1073/pnas.2116310118), Feldexperiment). Auf X wirkte Empathie im Sommer 2024 nicht mehr, nur die Warnung vor Folgen ([Bär, Maarouf & Feuerriegel 2024](https://doi.org/10.48550/arXiv.2411.14986), Preprint).
 
 **Die Stimmen**
 
@@ -139,8 +139,9 @@ Für die gemeinsame Sache — Team, Stube, Kurs — sind die Befunde enger und g
 - **[[Jonathan Haidt — Kann ein gespaltenes Amerika heilen#Abscheu ist nicht Wut|Jonathan Haidt]]:** Wut ist umkehrbar, Abscheu ist „unauslöschliche Tinte“; heilen kann nur die konkrete Person, die man mag.
 - **[[Benneckenstein und Wichmann — Zwischen Hass und Ausstieg#Argumente wie Teflon — und ein Abend im Jugendclub|Fabian Wichmann und Dennis Chiponda]]:** Wichmann: Argumente perlen ab wie Teflon. Chiponda: Sein Schulfeind verbrannte nach Jahren gemeinsamer Klassenfahrten und einer Nacht im geteilten Zimmer sein Nazizeug — „so scheiße bist du gar nicht“.
 
-<details><summary>Weitere Stimmen (8)</summary>
+<details><summary>Weitere Stimmen (9)</summary>
 
+- **[[Geistesblitz/Susan Benesch und Cathy Buerger — Wie aus Worten Gewalt wird#Empathie als Gegenrede|Cathy Buerger]]:** Bei Megan Phelps-Roper wirkte nicht ein Post und nicht hundert, sondern Vertrauen zu wenigen Menschen; die meisten Gegenredner schreiben ohnehin für die Mitlesenden.
 - **[[Simone Weil — Aufmerksamkeit, die seltenste Grosszuegigkeit#Die Kraft, die Menschen zu Dingen macht|Mae Bengert]]** (über Simone Weil, übertragbar, Krieg): Gewalt macht auch den Täter „zum Ding“; heraus führt nur, im Feind den Menschen wiederzuerkennen, der leidet wie man selbst, und das gemeinsame Trauern.
 - **[[Philip Schlaffer — Kann man sich aendern#Der Flyer gehört ins Walt Disneyland|Philip Schlaffer]]:** Den Flyer „packen wir ins Walt Disneyland“ — bei gefestigten Neonazis sei Reden Zeitverschwendung, es brauche erst einen „Riss“; bei Jugendlichen dagegen nie loslassen.
 - **[[Duezen Tekkal — Deutschland ist bedroht#Die Macht der Begegnung|Düzen Tekkal]]:** „Nichts, was stärker ist als die Macht der Begegnung“ — gegen die Anonymität des Netzes.
@@ -207,6 +208,7 @@ Ob ein Täter sich selbst vergeben darf, trennt die Psychologie genauer als die 
 | 08.10.2026 | [[Susanne Boshammer — Was heisst verzeihen#Nachbesprechung|Susanne Boshammer — Was heißt verzeihen?]] | Selbstverzeihen: „unversöhnt mit der Tat“ gegen Griswold, Dillon; Selbstmitgefühl und Wiedergutmachung (Breines & Chen), Davis-Meta-Analyse, Moral Injury, Desistance (Kurlychek, Blumstein & Nakamura) |
 | 24.10.2026 | [[Marcant — Ausstieg aus der rechten Szene#Nachbesprechung|Marcant — Ausstieg aus der rechten Szene]] | Wie viel hat der Feed getan? TikTok-Audit (Boeker & Urman 2022), YouTube: Whittaker 2021 gegen Chen 2023 und Hosseinmardi 2024 · Warum wirkt Peinlichkeit? Normwandel an 56 Schulen (Paluck 2016), Prebunking-Videos (Roozenbeek 2022), Erzählform wirkt für beide Seiten (Frischlich 2019) |
 | 23.11.2026 | [[Marcant und Maren — Kindheit in der Neonazi-Szene#Nachbesprechung|Marcant und Maren — Kindheit in der Neonazi-Szene]] | Hineingeboren: völkische Siedler („Zusammenrücken“, Verfassungsschutz Brandenburg, Deppisch u. a. 2023, BVerwG zur Artgemeinschaft 2026) · Was holt ein Kind heraus? Übersicht van Wieringen u. a. 2025, Avdeenko & Siedler 2017, Miklikowska 2015/2017, § 1666 BGB, kein Präzedenzfall |
+| 13.12.2026 | [[Geistesblitz/Susan Benesch und Cathy Buerger — Wie aus Worten Gewalt wird#Empathie als Gegenrede|Susan Benesch und Cathy Buerger — Wie aus Worten Gewalt wird]] | Hilft Empathie als Gegenrede? Hangartner u. a. 2021 (Löschen ja), Gennaro u. a. 2025 (Posten nicht mehr gesichert, weniger Likes), Bär u. a. 2024 (auf X wirkt nur die Warnung), Munger 2017 (wer widerspricht, zählt), Kalla & Broockman 2020; Phelps-Roper: Freundlichkeit und Argument |
 ---
 
 ## Verbindungen

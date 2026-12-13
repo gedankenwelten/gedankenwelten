@@ -364,6 +364,10 @@ Guerreros Deutung, Miller habe sich in Santa Monica als verfolgte Minderheit erl
 
 Naureen Shah sagt, das Heimatschutzministerium habe sich immer als regelgebunden verstanden. Der Whistleblower zeigt, wo diese Bindung gelöst wurde: Die Ausbildung schrumpfte von 584 auf etwa 344 Stunden, Kadetten lernten, für Hausdurchsuchungen brauche es keinen Richter, unter dem Druck derselben 3.000 Festnahmen am Tag. Koschis Schluss, das habe die Toten von Minnesota mitverursacht, ist seine Deutung; die Ermittlungen in Hennepin County laufen.
 
+### → [[Geistesblitz/Susan Benesch und Cathy Buerger — Wie aus Worten Gewalt wird#Der Mensch dazwischen|Susan Benesch und Cathy Buerger — Wie aus Worten Gewalt wird]]
+
+Die Juristin Susan Benesch nennt Rede gefährlich, die ein Publikum bereit macht, eine andere Gruppe anzugreifen; sie schürt nach dem Leitfaden ihres Projekts ebenso Angst wie Hass. Nach dem Anschlag auf eine Moschee in Milwaukee nannte Jake Lang den Täter einen Warnschuss an „all of these invaders in our country“.
+
 ---
 
 ## Weiterdenken

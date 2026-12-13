@@ -6717,3 +6717,14 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Notiz** | [[Zeitgeist/Maja Goepel — Wieso nur die Reichen reicher werden]] |
 | **DenkerVita** | [[DenkerVita/Maja Goepel]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Goepel_Reichtum_Standard_Transkript.txt` (YouTube-Automatikuntertitel, deutsch, Abdeckung bis zum Ende) · Sprecher per Stimmlage (Wilhelm ~137 Hz, Göpel ~168 Hz) |
+
+## Susan Benesch und Cathy Buerger — Dangerous Speech Project (Bard Center for the Study of Hate, 01.02.2022)
+
+| | |
+|---|---|
+| **Video** | [Dangerous Speech Project](https://www.youtube.com/watch?v=7hg6H9VQI9k) — Webinar am Bard Center for the Study of Hate, Moderation Ken Stern, 1:07 h, englisch |
+| **Notiz** | [[Geistesblitz/Susan Benesch und Cathy Buerger — Wie aus Worten Gewalt wird]] |
+| **DenkerVita** | [[DenkerVita/Susan Benesch]] · [[DenkerVita/Cathy Buerger]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Benesch_Dangerous_Speech_Transkript.txt` (YouTube-Untertitel im Originalton, englisch, Abdeckung bis zum Ende) · Sprecherwechsel an der Übergabe (22:09, 43:34) |
+| **Leitfaden** | [Dangerous Speech: A Practical Guide](https://dangerousspeech.org/guide/) — Grundlage der Nachbesprechung zu Milwaukee |
+| **Milwaukee, Dez. 2026** | [USA Today über Yahoo](https://www.yahoo.com/news/us/article/milwaukee-islamic-center-shooting-david-alston-kaiden-fitterer-gunman-identified-152026428.html) · [AP über ABC7](https://abc7news.com/story/milwaukee-mosque-urges-members-not-give-fear-opens-doors-day-deadly-attack/20154309/) · [Newsweek über Yahoo](https://www.yahoo.com/news/us/articles/jake-lang-detained-truck-hits-015216353.html) · [Mother Jones](https://www.motherjones.com/politics/2026/12/milwaukee-islamic-dawah-center-mosque-shooting-islamophobia-trump-cruz-reitz-loomer-lang-dangerous-rhetoric/) · [Telegraph über Yahoo](https://www.yahoo.com/news/us/articles/milwaukee-gunman-cited-britain-rape-123104768.html) |

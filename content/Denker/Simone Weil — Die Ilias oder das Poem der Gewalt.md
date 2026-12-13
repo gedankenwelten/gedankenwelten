@@ -368,6 +368,10 @@ Pfeifers Antwort auf Weils Gnade ist die harte Arbeit des Friedensschließens; d
 
 Jens Stappenbeck zieht aus derselben Unterscheidung, die Pfeifer hier trifft (einseitige gegen beidseitige Gewalt), eine Kritik an der Frühwarnung: Wer nur nach Bürgerkriegen sucht, übersieht Massenverbrechen ohne Konfliktparteien.
 
+### → [[Geistesblitz/Susan Benesch und Cathy Buerger — Wie aus Worten Gewalt wird#Der Mensch dazwischen|Susan Benesch und Cathy Buerger — Wie aus Worten Gewalt wird]]
+
+Die Juristin Susan Benesch und die Anthropologin Cathy Buerger tragen zusammen, was die Forschung über Rede als Treiber von Gewalt weiß. Beneschs Satz, Rede katalysiere Gewalt und verursache sie nicht, teilt die Vorsicht dieser Nachbesprechung, und ihr Bild vom Benzin stammt aus dem Ruanda-Tribunal.
+
 ---
 
 ## Weiterdenken
