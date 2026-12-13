@@ -414,6 +414,10 @@ Tscharntkes Hoffnung ist das Rauchverbot, Jessens Einwand die Gurtpflicht, und d
 
 Wie die alte Krise der Männlichkeit heute aussieht, von Hegseths Rede vor den Generälen bis zur Tablette als Antwort auf ein gesellschaftliches Problem, erzählt die Navidi-Note.
 
+### → [[Zeitgeist/ARTE — Machtwechsel in Osteuropa#Bleiben oder gehen|ARTE — Machtwechsel in Osteuropa]]
+
+Das Gegenbild zu Bloms Zurückgebliebenen: In Tirana und Belgrad werden junge Menschen, deren Altersgenossen gehen, gerade durch das Bleiben politisch. Dass Abwanderung in Europa trotzdem eher der radikalen Rechten nützt, steht in der Nachbesprechung dort.
+
 ---
 
 ## Weiterdenken

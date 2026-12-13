@@ -7,6 +7,16 @@ tags:
 ---
 
 
+## ARTE Tracks East — Machtwechsel in Osteuropa (Albanien, Serbien, Georgien)
+
+| | |
+|---|---|
+| **Video** | [Machtwechsel in Osteuropa – mit Steinen oder Stimmzetteln? | Tracks East | ARTE](https://www.youtube.com/watch?v=TlQ-qqmrkKE) (ARTE, 10.12.2026) · [Mediathek](https://www.arte.tv/de/videos/129417-031-A/tracks-east/) |
+| **Ergänzend** | [Amnesty International, 09.12.2026](https://www.amnesty.org/en/latest/news/2026/12/albania-police-punish-protesters-with-reckless-use-of-rubber-bullets-tear-gas-and-water-cannons/) · [SafeJournalists, 07.11.2026](https://safejournalists.net/incident/use-of-pepper-spray-against-independent-journalist-alisa-braho-while-filming-a-police-intervention-tirana-07-11-2026/) · [Human Rights Watch zu Georgien, 04.12.2025](https://www.hrw.org/news/2025/12/04/georgia-repressive-laws-effectively-criminalize-peaceful-protests) · [Coda Story, 11.12.2026](https://www.codastory.com/polarization/two-years-on-georgians-are-still-holding-out-hope-for-democracy/) |
+| **Notiz** | [[Zeitgeist/ARTE — Machtwechsel in Osteuropa\|ARTE — Machtwechsel in Osteuropa]] |
+| **Viten** | [[DenkerVita/Edi Rama]] · [[DenkerVita/Alisa Braho]] |
+| **Transkript** | `Gedankenwelten/Transkripte/ARTE_TracksEast_Machtwechsel_Osteuropa_Transkript.txt` · `ARTE_TracksEast_Machtwechsel_Osteuropa_Sprecher.txt` (Sprecher nach Bauchbinde, Standbild und Stimmlage) |
+
 ## Shida Bazyar — Die Lücken
 
 | | |
@@ -6728,3 +6738,4 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Transkript** | `Gedankenwelten/Transkripte/Benesch_Dangerous_Speech_Transkript.txt` (YouTube-Untertitel im Originalton, englisch, Abdeckung bis zum Ende) · Sprecherwechsel an der Übergabe (22:09, 43:34) |
 | **Leitfaden** | [Dangerous Speech: A Practical Guide](https://dangerousspeech.org/guide/) — Grundlage der Nachbesprechung zu Milwaukee |
 | **Milwaukee, Dez. 2026** | [USA Today über Yahoo](https://www.yahoo.com/news/us/article/milwaukee-islamic-center-shooting-david-alston-kaiden-fitterer-gunman-identified-152026428.html) · [AP über ABC7](https://abc7news.com/story/milwaukee-mosque-urges-members-not-give-fear-opens-doors-day-deadly-attack/20154309/) · [Newsweek über Yahoo](https://www.yahoo.com/news/us/articles/jake-lang-detained-truck-hits-015216353.html) · [Mother Jones](https://www.motherjones.com/politics/2026/12/milwaukee-islamic-dawah-center-mosque-shooting-islamophobia-trump-cruz-reitz-loomer-lang-dangerous-rhetoric/) · [Telegraph über Yahoo](https://www.yahoo.com/news/us/articles/milwaukee-gunman-cited-britain-rape-123104768.html) |
+

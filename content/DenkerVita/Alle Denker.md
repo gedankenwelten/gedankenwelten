@@ -104,6 +104,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Hellmut Becker|Hellmut Becker]]** — Jurist und Bildungspolitiker (1913–1993), Gründungsdirektor des Max-Planck-Instituts für Bildungsforschung, Gesprächspartner Adornos in *Erziehung zur Mündigkeit*; kritisierte die „verwaltete Schule“ und die Dreigliederung, verschwieg öffentlich seine NSDAP-Mitgliedschaft und förderte Gerold Becker weiter, nachdem er von einem Übergriff wusste
 
+**[[DenkerVita/Alisa Braho|Alisa Braho]]** — Aktivistin in der albanischen Protestbewegung 2026, früher Journalistin; über das Bleiben als Freiheit der Kinder ausgewanderter Eltern, Korruption und Polizeigewalt
+
 **[[DenkerVita/Helene Braun|Helene Braun]]** — Jüdische Theologin, angehende liberale Rabbinerin aus Hannover, Mitgründerin von Keshet Deutschland, seit 2026 Theologische Referentin am House of One
 
 **[[DenkerVita/Sabrina Bernd|Sabrina Bernd]]** — Zeitzeugin der queeren Szene Münchens seit 1973, engagiert im Forum Queeres Archiv; erzählt von der Freiheit vor AIDS und den Toten danach
@@ -785,6 +787,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Volker Quaschning|Volker Quaschning]]** — Ingenieur und Professor für Regenerative Energiesysteme (HTW Berlin, seit 2004); Autor des Standardwerks *Regenerative Energiesysteme*, Mitinitiator von Scientists for Future, Podcast *Das ist eine gute Frage* — bewusst aktivistischer Wissenschaftskommunikator der Energiewende
 
 ## R
+
+**[[DenkerVita/Edi Rama|Edi Rama]]** — Maler und albanischer Politiker, Bürgermeister von Tirana (2000–2011), seit 2013 Ministerpräsident; strich die Plattenbauten der Hauptstadt bunt an, will Albanien ohne Plan B in die EU führen und steht seit 2026 einer Protestbewegung gegenüber, die seinen Rücktritt fordert
 
 **[[DenkerVita/Benjamin Rathgeber|Benjamin Rathgeber]]** — Technikphilosoph mit Schwerpunkt KI an der Hochschule für Philosophie München, Leiter des Instituts für naturwissenschaftliche Grenzfragen; Autonomie heißt sich selbst bestimmen, Automatisierung von selbst ablaufen
 

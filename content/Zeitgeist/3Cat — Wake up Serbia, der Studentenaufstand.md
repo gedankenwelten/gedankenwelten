@@ -357,6 +357,10 @@ Gegen eine Wahlautokratie in ihren Grenzen hat die EU nach Gelegs vor allem das 
 
 Varoufakis ist „konstitutionell gegen Gewalt“, sieht aber eine Schwelle, an der sich Würde ohne Gewalt nicht mehr bewahren lässt. Die Studentin am Flussufer setzt ihre Schwelle an ein Datum, eine gestohlene Wahl wie im Jahr 2000; Kavčić begründet die Gewaltfreiheit mit einer Rechnung. Varoufakis' Erinnerung an die Panzer gegen Studenten 1973 ist der Athener Polytechnio-Aufstand, niedergeschlagen am Morgen eines 17. November.
 
+### → [[Zeitgeist/ARTE — Machtwechsel in Osteuropa#Das Plenum und die Zigarettenpause|ARTE — Machtwechsel in Osteuropa]]
+
+Ein Jahr nach dem Ende dieses Films besucht ARTE Tracks East die Bewegung nach dem Wahlsieg. Golub erzählt von 380 oder 400 Tagen an der Fakultät, vier bis sechs Stunden Plenum an jedem Arbeitstag und der Pflicht-Zigarettenpause, ohne die man sich „an die Gurgel gegangen“ wäre. Daneben stehen Albanien, das nach Belgrad schaut, und Georgien, das die Studentin hier als Beispiel für Gewalt ohne Wirkung nennt.
+
 ---
 
 ## Weiterdenken

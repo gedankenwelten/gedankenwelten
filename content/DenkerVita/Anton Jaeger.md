@@ -71,6 +71,7 @@ Jäger schreibt aus dem Umfeld der demokratischen, marxistisch informierten Link
 - **[[DenkerVita/Kevin Kuehnert|Kevin Kühnert]]** — Die Innenansicht zur Außendiagnose: Kühnerts „Snippet-Politik“ ist die gelebte Trennung von Politics und Policy, und seine ins Kulturelle verschobene soziale Frage bestätigt Jägers Flucht ins Symbolische, von einem, der drinnen war.
 - **[[DenkerVita/Martin Oetting|Martin Oetting]]** — Oetting verschreibt die Reinstitutionalisierung, die Jäger als fehlend diagnostiziert, eine neue Organisation für kollektiven Druck. Die Reibung liegt im Ton: Oetting appelliert, Jäger bleibt illusionslos gegenüber jeder Hoffnung, Mobilisierung ersetze den mühsamen Aufbau.
 - **[[DenkerVita/Michel Friedman|Michel Friedman]]** — Die Gegenstimme in der Schuldfrage: Für Friedman sind die Gleichgültigen das Schlimmste für die Demokratie, es braucht Bürger, die das Misstrauen gegen die Macht wach halten. Jäger hält die Bürger für überpolitisiert statt gleichgültig und sieht die Bringschuld beim System, das keinen Ort mehr bietet, an dem Engagement einrastet.
+- [[DenkerVita/Alisa Braho|Alisa Braho]] — Die albanische Aktivistin erwartet aus einem Protest ohne klare Organisationsstruktur bald eine Partei, mit Serbiens Studentenliste als Vorbild. Jägers Frage am lebenden Fall: ob aus Politisierung Organisation wird.
 
 ## Gedankenwelten-Notes
 

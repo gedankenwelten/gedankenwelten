@@ -1775,3 +1775,9 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Cathy Buerger
 **Status:** ✓ Vollanalyse → [[DenkerVita/Cathy Buerger]]
+
+## Edi Rama
+**Status:** ✓ Vollanalyse → [[DenkerVita/Edi Rama]]
+
+## Alisa Braho
+**Status:** ✓ Vollanalyse → [[DenkerVita/Alisa Braho]]

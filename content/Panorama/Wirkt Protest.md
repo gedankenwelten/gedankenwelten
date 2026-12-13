@@ -2,7 +2,7 @@
 title: "Wirkt Protest?"
 date: 2026-11-06
 erstellt: 2026-11-06
-aktualisiert: 2026-11-25
+aktualisiert: 2026-12-13
 panorama-art: wachsend
 description: "Wer laut wird, wird gehört, aber nicht unbedingt verstanden. Drei offene Fragen dazu, was Protest bewirkt: die Straße, die Störung und die Gewalt, mit dem Stand der Forschung und den Stimmen, die sich daran reiben."
 raetsel: "Das Denkmal ist höflicher, als der Mann es war."
@@ -72,6 +72,10 @@ Gegen die extreme Rechte ist die Straße genauer untersucht, und die Befunde fal
 
 Gegen ein Regime, das schießt, entscheidet oft die Loyalität der Sicherheitskräfte: Ein neuer Weltdatensatz findet Illoyalität in 45 Prozent der Kampagnen, mit Erfolg verbunden erst bei großer Beteiligung ([Dahl u. a. 2026](https://doi.org/10.1093/jopres/xjaf020), Datensatz 1970–2013), und wo Truppen überliefen, folgten danach häufiger Putsche ([Ashley 2026](https://doi.org/10.1093/jopres/xjaf014), Weltdaten). Für den Iran 2026 fehlten nach einer Analyse fast alle Kräfte, die 1979 die Revolution trugen, Überläufer, Risse in der Elite, ein freier Informationsraum ([Askari 2026](https://doi.org/10.1111/mepo.70101), Analyse).
 
+Wer geht, steht nicht mehr auf der Straße. Weltweit senkt mehr Auswanderung politische Gewalt und auch gewaltfreien Protest und Streiks; gehen die Auswanderer aber in Demokratien, steigt in Autokratien der gewaltfreie Protest ([Peters & Miller 2021](https://doi.org/10.1093/isq/sqab088), weltweite Daten mit Instrumentvariablen). In der DDR trieben Flucht und Demonstration einander an, bis zu einem Punkt: Mäßige Abwanderung entfachte Protest, starke nicht mehr ([Pfaff & Kim 2003](https://doi.org/10.1086/378342), Vergleich der Kreise). Für Albanien, wo nach einer Erhebung von INSTAT und Weltbank mehr als ein Drittel der Bevölkerung im Ausland lebt, fehlt eine solche Studie (→ [[Zeitgeist/ARTE — Machtwechsel in Osteuropa#Bleiben oder gehen|ARTE — Machtwechsel in Osteuropa]]).
+
+Ob Repression eine Bewegung lähmt oder antreibt, hängt an Bedingungen. Gewalt gegen unbewaffnete Proteste geht eher nach hinten los, wo es schon eine Organisation und eigene Medien gibt ([Sutton u. a. 2014](https://doi.org/10.1177/0022343314531004), weltweite Daten 1989–2011). Angst senkt den Widerspruch, in einem Feldexperiment in Simbabwe schon eine leicht geweckte ([Young 2018](https://doi.org/10.1017/s000305541800076x), Experiment); Empörung über Polizeigewalt treibt dagegen Menschen auf die Straße ([Aytaç u. a. 2017](https://doi.org/10.1177/0022002716686828), Türkei). Gegen langfristige Bedrohungen wählen Staaten eher Verwaltung als Gewalt, weil Gewalt Legitimität kostet ([Chaudhry 2022](https://doi.org/10.1017/s0020818321000473), weltweite Daten zu NGOs), und wo vorbeugende Repression wirkt, wird sie in den Daten unsichtbar ([Ritter & Conrad 2016](https://doi.org/10.1017/s0003055415000623)). Georgien zeigt diese leise Form: zehnfache Geldstrafen, längere Haft, wiederholtes Blockieren einer Straße als Straftat ([Human Rights Watch, 04.12.2025](https://www.hrw.org/news/2025/12/04/georgia-repressive-laws-effectively-criminalize-peaceful-protests)). Der tägliche Protest in Tiflis ist danach kleiner geworden, verschwunden ist er nicht.
+
 **Die Stimmen**
 
 - **[[Denker/Rutger Bregman — Ist der Mensch wirklich gut#Held vs. Radikaler — moralische Ambition|Rutger Bregman]]:** Bewusstsein wecken reiche nicht; wer die Welt ändern wolle, müsse irgendwann ein Gesetz durchs Parlament bringen.
@@ -85,7 +89,10 @@ Gegen ein Regime, das schießt, entscheidet oft die Loyalität der Sicherheitskr
 - **[[Al Jazeera — Stephen Millers Krieg#Der Mann hinter dem Gesicht|Naureen Shah]]:** Rechenschaft erreicht den Mann ohne Wahlamt nicht; es fallen die Figuren auf dem Brett, das Gesicht vor dem Publikum wechselt, er bleibt.
 - **[[Zeitgeist/3Cat — Wake up Serbia, der Studentenaufstand#Eine Bewegung ohne Anführer|Serbiens Studierende]]:** Ohne Anführer kann niemand sie kaufen, aber auch niemand für sie entscheiden: viereinhalb Stunden Plenum ohne Ergebnis, „wir sind zwanzig“, und gewonnen hat eine Liste, auf der kein Studierender stand.
 
-<details><summary>Weitere Stimmen (5)</summary>
+<details><summary>Weitere Stimmen (7)</summary>
+
+- **[[Zeitgeist/ARTE — Machtwechsel in Osteuropa#Die Generation der Gebliebenen|Alisa Braho]]:** Die Eltern verließen Albanien, um frei zu sein; die Freiheit ihrer Generation sei, zu bleiben und den Premier zum Gehen zu bringen.
+- **[[Zeitgeist/ARTE — Machtwechsel in Osteuropa#Georgien Wenn der Staat zurückschlägt|Ketevan Barnovi]]:** Wer nie erlebt, dass sich etwas ändert, verliert die Hoffnung; die Demos in Georgien seien inzwischen eher ein Trost.
 
 - **[[Zeitgeist/Ece Temelkuran — So beginnt Faschismus in Amerika#Was die Türkei lehrt Erschöpfung|Ece Temelkuran]]:** Nach Jahren autoritärer Herrschaft komme die existenzielle Erschöpfung, darum müsse man jetzt handeln; viele verwechselten aber Wut mit Handeln, wichtiger sei der Blick auf das, was hinter der Bühne an den Institutionen geschieht.
 
@@ -194,6 +201,7 @@ Was die Nacht vom 31. Oktober in Deutschland bewirkt, verfolgt eine eigene Spur
 
 | Datum | Note | vertieft |
 |---|---|---|
+| 13.12.2026 | [[Zeitgeist/ARTE — Machtwechsel in Osteuropa#Nachbesprechung\|ARTE — Machtwechsel in Osteuropa]] | Was erreicht die Straße? Abwanderung als Ventil und als Antrieb (Peters & Miller 2021, Pfaff & Kim 2003), Repression lähmt oder treibt an (Sutton u. a. 2014, Young 2018, Aytaç u. a. 2017), leise Repression (Chaudhry 2022, Ritter & Conrad 2016), Georgien nach HRW · Braho, Barnovi |
 | 23.11.2026 | [[Zeitgeist/Ece Temelkuran — So beginnt Faschismus in Amerika#Ist Wut schon Handeln?\|Ece Temelkuran — So beginnt Faschismus in Amerika]] | Was erreicht die Straße? Wut mobilisiert (Valentino u. a. 2011, van Zomeren u. a. 2008), politisches Hobby statt Arbeit (Hersh 2019), Hoffnung als Bedingung (Cohen-Chen & van Zomeren 2018), 3,5 % als Tendenz (Chenoweth 2020, Arbeitspapier), Türkei nach Gezi (Zihnioğlu 2021, Demirel-Pegg & Rasler 2020), Ablenkung (Lewandowsky u. a. 2020) · Celikates, Crockett, Bannon |
 | 20.11.2026 | [[Natalie Amiri — Hoelle auf Erden im Iran#Wann gelingt ein Aufstand?\|Natalie Amiri — Hölle auf Erden im Iran]] | Wann gelingt ein Aufstand? Sicherheitskräfte, Kuran, Repression, Iran 1979 gegen 2026 |
 | 16.11.2026 | [[Zeitgeist/3Cat — Wake up Serbia, der Studentenaufstand#Nachbesprechung\|3Cat — Wake up, Serbia! Der Studentenaufstand]] | Und wenn es brennt? Gewaltfreiheit mit Bedingung: Disziplin dezentral (Pinckney 2016) oder zentral (Belgioioso u. a. 2019), innere Bremsen ohne Anführer (Yuen 2026), Eskalation, wenn nichts vorangeht (Ryckman 2019), Gegenmobilisierung (Hellmeier & Weidmann 2019), Schläger zur Miete (Ong 2018), der 5. Oktober 2000 als „überwiegend gewaltfrei“ mit bewaffneter Reserve · Was erreicht die Straße? Bewegungen ohne Anführer (Freeman, Tufekci, Polletta, Lai & Sing 2020), Plenen in Serbien (Pudar Draško u. a. 2026, Birešev u. a. 2026), 15-M → Podemos (Flesher Fominaya 2020), Chile (Rodríguez u. a. 2024), die Siegesfalle (Ong & Cayton 2026) · Kavčić, Nusseibeh, Kalesnikava, Ibrahim, El-Mafaalani |
