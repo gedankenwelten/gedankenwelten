@@ -2,7 +2,7 @@
 title: "Wer macht die Meinung?"
 date: 2026-10-15
 erstellt: 2026-10-15
-aktualisiert: 2026-11-25
+aktualisiert: 2026-12-13
 description: "Lenkt jemand die öffentliche Meinung, oder lenkt die Routine? Sechs offene Fragen zu Redaktionen, Besitzern, Plattformen, Staaten und Unterhaltung, und dazu, wann Misstrauen gegen Medien wach hält und wann es blind macht."
 raetsel: "Das Band läuft aus der Presse in tausend Hände. Wo fängt der Satz an?"
 panorama-art: wachsend
@@ -180,6 +180,8 @@ Medienkritik ist nötig, und sie kann kippen. Ende 2024 vertrauten 47 Prozent de
 
 Dass sich jemand von den Medien benachteiligt fühlt, beweist allein noch nichts. Über 34 Studien hinweg halten Anhänger beider Seiten dieselben Berichte für gegen sich gerichtet, und das umso mehr, je stärker sie beteiligt sind ([Hansen & Kim 2011](https://doi.org/10.1080/08824096.2011.565280)). In Österreich hing das Gefühl, das ganze Mediensystem sei verzerrt, stark mit rechtsextremer Haltung zusammen, mit linksextremer kaum ([Eberl 2019](https://doi.org/10.1515/commun-2018-0002)). Was Vertrauen begründet, ist weniger klar. Wer erfährt, wie eine Geschichte entstand, hält das Medium für glaubwürdiger, unabhängig von der eigenen Richtung ([Curry & Stroud 2021](https://doi.org/10.1177/1464884919850387)); in Schweden bewegte Transparenz die Leser kaum, Korrekturen und Quellenlinks schätzten sie aber ([Karlsson & Clerwall 2019](https://doi.org/10.1080/1461670x.2018.1492882)). Eine Richtigstellung macht die Leser genauer informiert und kostet das Medium nur wenig Vertrauen ([Freitag, Gochee & Ransden 2023](https://doi.org/10.1017/xps.2023.4)). Vielleicht liegt hier die brauchbarste Probe, für Medien wie für ihre Kritiker: wer sich korrigiert.
 
+Wo der Zweifel zur Gewohnheit wird, trifft er auch das Wahre. Eine Meta-Analyse über fast 200.000 Menschen in 40 Ländern findet, dass Menschen wahre und falsche Nachrichten recht gut unterscheiden und eher zu viel zweifeln als zu wenig ([Pfänder & Altay 2025](https://doi.org/10.1038/s41562-024-02086-1), Meta-Analyse). Allgemeine Warnungen vor Irreführung senken auch den Glauben an wahre Schlagzeilen ([Clayton u. a. 2020](https://doi.org/10.1007/s11109-019-09533-0), vorregistriertes Experiment). Wer zugleich lernt, woran man Verlässliches erkennt, unterscheidet ebenso gut und vertraut den traditionellen Medien wieder mehr ([Altay, De Angelis & Hoes 2024](https://doi.org/10.1038/s44271-024-00121-5), vorregistriertes Experiment). Ganz einheitlich ist das Bild nicht: Eine andere Meta-Analyse findet, dass die „Impfung“ gegen Manipulation echte Information sogar etwas glaubwürdiger macht ([Lu u. a. 2023](https://doi.org/10.2196/49255), Meta-Analyse).
+
 Wie aus einem Befund eine Waffe wird, lässt sich an Krügers Dissertation verfolgen. Sie sprach vorsichtig von „Kontaktpotenzialen“, ihr Titel von *Meinungsmacht*; die Satire machte daraus eine Tafel voller Linien, deren Kernbotschaft der Bundesgerichtshof für wahr hielt, obwohl nicht jede Linie belegt war, und Ulfkottes *Gekaufte Journalisten* berief sich auf sie, als habe sie Käuflichkeit belegt ([[Uwe Krueger — Netzwerke der Meinungsmacht#Wie aus einer Studie ein Beweis wird|Nachbesprechung Krüger]]). Dass die Zuspitzung oft an der Quelle beginnt, kennt man aus der Wissenschaftskommunikation: Übertreibungen in Gesundheitsnachrichten standen häufig schon in der Pressemitteilung der Universität ([Sumner et al. 2014](https://doi.org/10.1136/bmj.g7015)).
 
 **Die Stimmen**
@@ -193,8 +195,9 @@ Wie aus einem Befund eine Waffe wird, lässt sich an Krügers Dissertation verfo
 - **[[Topfvollgold — BILD und NIUS: Wie erfundene Geschichten Hass schüren#Keine Korrektur — und politische Konsequenzen|Topfvollgold zu BILD und NIUS]]:** BILD korrigiert nach über einer Woche, und die Korrektur geht nicht viral; bei NIUS fand Schönauer bis zum Video keine.
 - **[[Poerksen und Goepel — Debatte neu denken#Medienbildung und öffentlich-rechtlicher Rundfunk|Bernhard Pörksen]]:** Engagierte Objektivität statt Beliebigkeit, und Medienbildung nach finnischem Vorbild.
 
-<details><summary>Weitere Stimmen (4)</summary>
+<details><summary>Weitere Stimmen (5)</summary>
 
+- **[[Paul Ricoeur — Die zweite Naivitaet#4. Die zweite Naivität — Verdacht und Vertrauen|Paul Ricœur]]:** Die Meister des Verdachts, Marx, Nietzsche und Freud, sind unumgänglich, aber nicht genug; nach ihnen kommt eine zweite Naivität, ein Zuhören, das weiß, was es weiß, und sich trotzdem ansprechen lässt.
 - **[[Uwe Krueger — Mainstream und kritische Journalistik#Sachverhalt oder Deutung was die Kritik von 2014 über 2022 sagt|Uwe Krüger, neun Jahre später]]:** Seine Kritik an den Deutungen von 2014 hat Rückhalt bekommen, seine Sätze über Odessa und die Maidan-Schützen haben die Gerichte nur zum Teil bestätigt; wer daraus 2022 an den Tatsachen zweifelt, hat die Ebene gewechselt.
 - **[[Dobusch und Zaboura — Ganz normale Medien und Faschismus#Der strukturelle Teufelskreis|Leonhard Dobusch und Nadia Zaboura]]:** Rechtsextreme Medien nennen Qualitätsjournalisten „Aktivisten“, und die Angst davor führt zu noch mehr Bewertungsverweigerung.
 - **[[Lars Wienand — Russentrolle und russische Desinformation#Bleibt das Original hängen?|Lars Wienand]]:** Pauschale Warnungen vor Desinformation senken auch das Vertrauen in echte Nachrichten.
@@ -241,6 +244,7 @@ Politisch aber formt Unterhaltung. In italienischen Gemeinden, die Berlusconis M
 | 14.11.2026 | [[Breaking Lab — SmarAct und die Welt des Allerkleinsten#Nachbesprechung\|Breaking Lab — SmarAct und die Welt des Allerkleinsten]] | Lenkt die Routine: Negativität als Nachrichtenfaktor ohne Absicht (Soroka u. a. 2019, Robertson u. a. 2023), konstruktiver Journalismus und seine Richtung (McIntyre & Lough 2023, Krüger u. a. 2022); Stimme Weigel-Jech |
 | 25.11.2026 | [[Zeitgeist/auslandsjournal — Trumps Buddies#Nachbesprechung\|auslandsjournal — Trumps Buddies]] | Was richtet staatliche Propaganda aus? Deutschland als Ziel (Doppelgänger, Storm-1516 laut BND, CeMAS: Wirkung „beschränkt“), der indirekte Weg über das Vertrauen (Ognyanova u. a. 2020), Allensbach/bpb 2025 als Korrelation · Stimme Eigendorf |
 | 25.11.2026 | [[Good News - Wenn du glaubst die Welt geht unter#Nachbesprechung\|Good News — Wenn du glaubst, die Welt geht unter]] | Neue Frage „Was macht die Schlagseite mit dem Leser?“: Hopwood & Schutte 2017, Holman u. a. 2014, de Hoog & Verboon 2020, McLaughlin u. a. 2024, Reuters DNR 2025/2026, Skovsgaard & Andersen 2020, Hornsey & Fielding 2016; McIntyre & Lough und Weigel-Jech aus dem Routine-Abschnitt hierher · Stimme Leppin auch in *Lenkt jemand, oder lenkt die Routine?* |
+| 13.12.2026 | [[Paul Ricoeur — Die zweite Naivitaet#Nachbesprechung|Paul Ricœur — Die zweite Naivität]] | Wann wird der Verdacht blind? (Sedgwick 2003, Latour 2004, Felski 2015, Pfänder & Altay 2025, Clayton u. a. 2020, Hoes u. a. 2024, Lyons u. a. 2024, Guess u. a. 2020, Lu u. a. 2023, Altay u. a. 2024) → *Wann wird Misstrauen blind?* |
 
 ---
 

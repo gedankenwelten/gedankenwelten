@@ -208,6 +208,10 @@ Hampe macht mit dem freien Willen, was Kagame mit dem Cogito tat: Er schickt ein
 ### → [[Alice Kaplan — Wie Der Fremde ein Klassiker wurde|Alice Kaplan — Wie Der Fremde ein Klassiker wurde]]
 Das Gegenbild zu Diagnes Übersetzung als Bewegung zwischen den Sprachen. Stuart Gilberts englischer *Fremder* von 1946 zähmte das Fremde: aus indirekter Rede wurde direkte, aus kargen Sätzen gefällige, aus Gleichgültigkeit Unentschlossenheit. Kaplan erzählt es aus den Verlagsarchiven, und am Ende steht Kamel Daoud, der dieselbe Geschichte vom anderen Ende des Strandes erzählt.
 
+### → [[Paul Ricoeur — Die zweite Naivitaet|Paul Ricœur — Die zweite Naivität]]
+Diagne nennt sich Schüler Ricœurs und übernimmt von ihm die Übersetzung als Trauerarbeit. Ricœurs zweite Naivität, das Hinhören nach der Kritik, ist in unserer Lesart dieselbe Geste: wissen, dass es nicht vollkommen geht, und es trotzdem tun.
+
+
 ---
 
 ## Weiterdenken
