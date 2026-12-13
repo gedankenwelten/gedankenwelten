@@ -32,6 +32,10 @@ Die Gedankenwelten (luc)
 >
 > Geld ist eine Beziehung, die wir selbst gestiftet haben. Maja Göpel fragt, wie aus der Erfindung, die der Wirtschaft dienen sollte, ein Herr wurde, der den Staaten sagt, was sie dürfen.
 
+> **13.12.** — [[Zeitgeist/ARTE — Machtwechsel in Osteuropa|ARTE — Machtwechsel in Osteuropa, mit Steinen oder Stimmzetteln?]]
+>
+> Drei Länder, drei junge Protestbewegungen: In Albanien fliegen Steine, in Serbien hat eine Studierendenliste die Wahl gewonnen, in Georgien ist der Protest nach zwei Jahren Repression kleiner geworden.
+
 > **13.12.** — [[Zeitgeist/Helen Keller — Voelkerrecht zahnloser Tiger|Helen Keller — Völkerrecht: Ein zahnloser Tiger?]]
 >
 > Wer den Tod des Völkerrechts ausruft, hilft denen, die es brechen. Für die Völkerrechtlerin Helen Keller gehört das Fehlen einer Weltpolizei zum Wesen dieser Ordnung, und sie wirkt trotzdem.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Wo der Arzt fehlt oder zu teuer ist, kommt ein Zug. Eine ARTE-Reportage begleitet den Phelophepa durch die Nordkap-Provinz Südafrikas: ein Gelingen seit 1994 und ein stiller Befund über ein Land, das ihn noch immer braucht.
 
-> **12.12.** — [[Zeitgeist/UBS Center — Die Schweiz zwischen den Grossmaechten|UBS Center — Die Schweiz zwischen den Großmächten]]
->
-> Reich und schwach zu sein, sei eine ganz schlechte Voraussetzung, sagt der frühere Armeechef. Ein Zürcher Podium im Mai 2026 fragt, was die Neutralität noch trägt, wenn die Regeln brechen, und stellt fest, wie wenig die Schweiz sich darüber einig ist.
-
-> → *6 weitere in* [[Zeitgeist]]
+> → *7 weitere in* [[Zeitgeist]]
 
 ### Denker
 
@@ -94,6 +94,10 @@ Die Gedankenwelten (luc)
 
 ### Panorama
 
+> **13.12.** — [[Panorama/Wirkt Protest|Wirkt Protest?]]
+>
+> Wer laut wird, wird gehört, aber nicht unbedingt verstanden. Drei offene Fragen dazu, was Protest bewirkt: die Straße, die Störung und die Gewalt, mit dem Stand der Forschung und den Stimmen, die sich daran reiben.
+
 > **13.12.** — [[Panorama/Wie werden gewoehnliche Menschen zu Taetern|Wie werden gewöhnliche Menschen zu Tätern?]]
 >
 > Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
@@ -102,19 +106,15 @@ Die Gedankenwelten (luc)
 >
 > Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben.
 
+> **13.12.** — [[Panorama/Wie handelt eine Demokratie|Wie handelt eine Demokratie?]]
+>
+> Vom Willen zur Tat: Woran bleibt eine Demokratie hängen, wer berät und wer entscheidet, muss sie langsam sein, was kostet ein gebrochenes Versprechen, wer bewacht die Handelnden, und mit wem fängt sie nach einer Diktatur neu an? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
+
 > **13.12.** — [[Panorama/Wie viel Reichtum vertraegt eine Demokratie|Wie viel Reichtum verträgt eine Demokratie?]]
 >
 > Was bewirkt eine Vermögensteuer, was darf man erben, braucht Reichtum eine Grenze, wem gehört was, wem gehören die Emissionen, und ist Neid ein Argument? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
 
-> **13.12.** — [[Panorama/Wer macht die Meinung|Wer macht die Meinung?]]
->
-> Lenkt jemand die öffentliche Meinung, oder lenkt die Routine? Sechs offene Fragen zu Redaktionen, Besitzern, Plattformen, Staaten und Unterhaltung, und dazu, wann Misstrauen gegen Medien wach hält und wann es blind macht.
-
-> **13.12.** — [[Panorama/Warum waehlen Menschen Autoritaere|Warum wählen Menschen Autoritäre?]]
->
-> Aus Not oder aus Überzeugung, aus Kränkung oder aus Kalkül? Sechs offene Fragen dazu, warum Menschen autoritär wählen, von Weimar bis Schwerin, und die Stimmen, die sich an ihnen reiben.
-
-> → *9 weitere in* [[Panorama]]
+> → *11 weitere in* [[Panorama]]
 
 ### Spuren
 

@@ -84,6 +84,7 @@ Liberal-zentristisch, europhil, aber **kritisch** gegenüber dem westlichen Libe
 - [[DenkerVita/Florence Gaub]] — Demokratie funktioniert für Krastev nur, solange Bürger die Zukunft für gestaltbar halten. Die Zukunftsforscherin Gaub setzt genau dort an: Jede Entscheidung folgt einem Bild der Zukunft, und gerade die positiven Bilder fehlen, in Talkshows wie in ihrer eigenen Branche. Krastevs Havel'sche Hoffnung, die handelt, ohne das Gelingen zu kennen, und Gaubs Szenarien sind zwei Werkzeuge gegen dieselbe Lähmung.
 - [[DenkerVita/Jana Puglierin]] — Er ist Gründungsmitglied des ECFR, sie leitet dessen Berliner Büro. Ihre Mehrländer-Umfragen geben seinem Satz von den europäischen Träumen und den nationalen Albträumen eine Datengrundlage: Europas Bürger justieren ihr Weltbild langsamer als ihre Regierungen und lassen sich spalten, wenn sie nicht zusammenarbeiten.
 - [[DenkerVita/Maria Kalesnikava|Maria Kalesnikava]] — Trägerin des Václav-Havel-Menschenrechtspreises 2021, verliehen in der Haft. Der Havel-Satz von der Hoffnung, die tut, was sie für richtig hält, ohne den Ausgang zu kennen, hat bei ihr eine Geste: den Pass, den sie 2020 an der Grenze zerriss, um zu bleiben.
+- [[DenkerVita/Edi Rama|Edi Rama]] — Der albanische Premier nennt sein Land „Fanatiker des EU-Glaubens“ und passt damit schlecht zu Krastevs Groll der Nachahmer; ungeduldig ist er mit dem Verfahren, dem der „Helmut-Kohl-Baustein“ fehle. Unsere Brücke, Krastev spricht nicht über Albanien.
 
 ---
 

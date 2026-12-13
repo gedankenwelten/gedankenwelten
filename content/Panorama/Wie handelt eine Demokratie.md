@@ -2,7 +2,7 @@
 title: "Wie handelt eine Demokratie?"
 date: 2026-09-27
 erstellt: 2026-09-27
-aktualisiert: 2026-12-02
+aktualisiert: 2026-12-13
 description: "Vom Willen zur Tat: Woran bleibt eine Demokratie hängen, wer berät und wer entscheidet, muss sie langsam sein, was kostet ein gebrochenes Versprechen, wer bewacht die Handelnden, und mit wem fängt sie nach einer Diktatur neu an? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben."
 panorama-art: wachsend
 tags:
@@ -322,6 +322,8 @@ Wo Täter und Opfer Nachbarn bleiben, zahlen den Neuanfang oft die Einzelnen. We
 
 Vor dem Personal steht die Frage, wer die neue Ordnung schreibt. Hegel hielt es für unmöglich, einem Volk eine Verfassung „a priori“ zu geben. Das Grundgesetz entstand auf Auftrag der Militärgouverneure und unter ihrem Genehmigungsvorbehalt, die Ministerpräsidenten wollten nur ein Provisorium, daher der Name ([Bundeszentrale für politische Bildung](https://www.bpb.de/themen/nachkriegszeit/grundgesetz-und-parlamentarischer-rat/38975/von-den-londoner-empfehlungen-zum-grundgesetz/)). Japans Verfassung schrieb 1946 die amerikanische Besatzung; sie wurde nie geändert ([National Diet Library](https://www.ndl.go.jp/constitution/e/outline/03outline.html)). Im Irak lehnten 2005 zwei sunnitische Provinzen die neue Verfassung mit Zweidrittelmehrheit ab ([Al Jazeera 2005](https://www.aljazeera.com/news/2005/10/25/constitution-approved-says-iraq-panel)). Erzwungener Regimewechsel bringt Demokratie nur dort, wo Wohlstand, Zusammenhalt und frühere Erfahrung mit gewählten Regierungen schon da sind ([Downes & Monten 2013](https://doi.org/10.1162/isec_a_00117), statistischer Vergleich), und jede Verfassunggebung ist ohnehin „zum Teil Verhandlung, zum Teil Dialektik, zum Teil Zwang“ ([Law 2018](https://doi.org/10.4324/9781351038980-3), Buchkapitel). Die Hälfte aller Verfassungen hält keine neun Jahre ([Elkins, Ginsburg & Melton 2009](https://doi.org/10.1017/cbo9780511817595), Monografie).
 
+Die umgekehrte Lage kennt Serbien seit Oktober 2026: Die Neuen bringen gar kein Handwerk mit. Die Studentenliste gewann 140 von 250 Sitzen, die meisten Abgeordneten ohne Regierungserfahrung; sechs Wochen nach der Wahl hatte sie noch keinen Kandidaten für das Amt des Ministerpräsidenten offiziell benannt, weil Abgeordnete und Plenen sich einigen müssen. Der Politikwissenschaftler Florian Bieber spricht von zwei Quellen der Legitimität und *„keiner Erfahrung“*; bis zum 15. Februar muss eine Regierung stehen ([RFE/RL, 11.12.2026](https://www.rferl.org/a/student-list-serbia-prime-minister/33917831.html)). Neue Parteien, die mit Neuheit und Kampf gegen Korruption antreten, leben in Mitteleuropa meist kurz ([Haughton & Deegan-Krause 2020](https://doi.org/10.1093/oso/9780198812920.003.0006), Buchkapitel); länger halten „verwurzelte Neulinge“ aus schon organisierten Gruppen als Gründungen Einzelner ([Bolleyer & Bytzek 2013](https://doi.org/10.1111/1475-6765.12013), 17 Demokratien). Bulgariens Reformregierung stürzte 2022 nach sechs Monaten ([Guardian, 22.06.2022](https://www.theguardian.com/world/2022/jun/22/bulgaria-government-collapses-kiril-petkov)); Albin Kurtis Partei im Kosovo verlor 2020 ihre erste Regierung durch ein Misstrauensvotum und gewann im Dezember 2025 die Hälfte der Stimmen ([Euronews, 29.12.2025](https://www.euronews.com/2025/12/29/pm-kurtis-ruling-party-wins-kosovo-snap-election-with-50-of-votes)) (→ [[Zeitgeist/ARTE — Machtwechsel in Osteuropa#Von der Straße in die Regierung|ARTE — Machtwechsel in Osteuropa]]).
+
 **Die Stimmen**
 
 - **[[Christoph Safferling — Nuernberg und die Ohnmacht des Voelkerrechts#„Man hat sich wechselseitig unglaublich viel verziehen“|Christoph Safferling]]:** Die Spruchkammern machten fast alle zu Mitläufern, und man verzieh sich gegenseitig; die kalte Verjährung von 1968 war die Folge.
@@ -334,7 +336,9 @@ Vor dem Personal steht die Frage, wer die neue Ordnung schreibt. Hegel hielt es 
 - **[[Susanne Boshammer — Was heisst verzeihen#Strafe, Mediation und die moralische Verjährung|Susanne Boshammer]]:** Weil Menschen sich ändern, darf man sagen *„ich erlaube dir, eine andere zu werden“*; verjähren kann der Vorwurf gegen die Person, das Gedächtnis der Tat nie, und die [[Susanne Boshammer — Was heisst verzeihen#Bekennen, nicht rechtfertigen|Wahrheitskommission]] verlangte Bekenntnis, keine Reue.
 
 - **[[Walther Ziegler — Hegel in 60 Minuten#Kann man einem Volk eine Verfassung geben?|Hegel, mit Walther Ziegler]]:** Eine Verfassung lässt sich nicht von außen geben, jedes Volk hat die, die ihm angemessen ist; wer in einer Diktatur lebt, muss sich die nächste erkämpfen.
-<details><summary>Weitere Stimmen (9)</summary>
+<details><summary>Weitere Stimmen (10)</summary>
+
+- **[[Zeitgeist/ARTE — Machtwechsel in Osteuropa#Nach dem Sieg die schwierigste Phase|Golub]]** (Belgrader Student, Studentenliste): *„Wir müssen nicht die erfolgreichste, effizienteste oder fortschrittlichste Regierung in der Geschichte dieses Landes sein“*; 250 Kandidaten, die meisten nie an der Macht, *„wir ja auch nicht“*.
 
 - **[[Harald Welzer — Toetungsarbeit#Opa war kein Nazi — die Erfindung der Großeltern|Harald Welzer]]:** Das Beschweigen der Gründergeneration füllten die Enkel mit Helden; in zwei Dritteln der befragten Familien wurde Opa im Weitererzählen besser, und die Urenkel wissen heute oft gar nichts mehr.
 - **[[Oschmann und Kowalczuk — Kraenkung oder Freiheitsschock#Eine Nacht statt fünfundzwanzig Jahre|Ilko-Sascha Kowalczuk]]:** War 1990 selbst für den radikalen personellen Neuanfang und unterschätzte, dass die neuen Eliten als „Kapitäne von Booten und von Netzwerken“ kamen, in die man nicht hineinkommt.
@@ -361,6 +365,7 @@ Vor dem Personal steht die Frage, wer die neue Ordnung schreibt. Hegel hielt es 
 
 | Datum | Note | Vertieft |
 |---|---|---|
+| 13.12.2026 | [[Zeitgeist/ARTE — Machtwechsel in Osteuropa#Von der Straße in die Regierung\|ARTE — Machtwechsel in Osteuropa]] | Mit wem fängt eine Demokratie neu an? Neulinge ohne Handwerk: Serbiens Studentenliste (RFE/RL), kurzlebige neue Parteien (Haughton & Deegan-Krause 2020), verwurzelte Neulinge (Bolleyer & Bytzek 2013), Bulgarien 2022, Kosovo · Golub |
 | 20.11.2026 | [[NANO Talk - Eliten Machtmissbrauch und Verantwortung#Macht Macht korrupt?\|NANO Talk — Eliten]] | Macht Macht korrupt? Enthemmung (Meta-Analyse), Deutung als Verantwortung, Macht ohne Rechenschaft |
 | 27.09.2026 | [[Ardalan Ibrahim — Die Partei fuer Losdemokratie#Nachbesprechung|Ardalan Ibrahim — Die Partei für Losdemokratie]] | Gründungsnote: Beraten oder entscheiden (bindende Losgremien, Michigan, Paris, Guter Rat) · Vor der Kamera oder dahinter (Elster, Zentralbank-Protokolle, Begründung statt Prozess) |
 | 04.10.2026 | [[Henrike von Scheliha und Aladin El-Mafaalani — Minderheitenschutz fuer Kinder#Nachbesprechung|Henrike von Scheliha und Aladin El-Mafaalani — Minderheitenschutz für Kinder?]] | Beraten oder entscheiden: Institutionen für künftige Generationen — Finnland (Koskimaa & Raunio), Wales (Senedd 2026), Israel und Ungarn abgeschafft bzw. herabgestuft (Smith 2020), Parlamentarischer Beirat (Kinski & Whiteside 2022); von Schelihas Begründungspflicht, El-Mafaalanis Personalrat |

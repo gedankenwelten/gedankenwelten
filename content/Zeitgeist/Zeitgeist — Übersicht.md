@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*416 Notes — automatisch generiert · nach Thema sortiert*
+*417 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -76,6 +76,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Arnd Henze — Bonhoeffer und die Neue Rechte|Arnd Henze — Bonhoeffer und die Neue Rechte]] — Die Neue Rechte beruft sich auf Bonhoeffer. Für Arnd Henze ging dem eine Entkernung durch die eigenen Leute voraus; Bonhoeffers Erbe sei seine Methode: der klare Blick auf die Wirklichkeit.
 - [[Zeitgeist/Semsrott — Zur Gegenmacht|Arne Semsrott — Zur Gegenmacht]] — Die Regierung hat nur 27 Prozent der Menschen im Land hinter sich, rechnet Arne Semsrott vor. Er sucht die versteckten Mehrheiten – und eine Gegenmacht, die längst da ist.
 - [[Zeitgeist/Arolsen Archives — Wie Rechtsextreme Geschichte umdeuten|Arolsen Archives — Wie Rechtsextreme Geschichte umdeuten]] — Drei Ziffern und ein Buchstabe genügen, um den Holocaust zu relativieren: Das Social-Media-Team der Arolsen Archives entschlüsselt rechte Codes — und zeigt, wie man sie entwaffnet.
+- [[Zeitgeist/ARTE — Machtwechsel in Osteuropa|ARTE — Machtwechsel in Osteuropa, mit Steinen oder Stimmzetteln?]] — Drei Länder, drei junge Protestbewegungen: In Albanien fliegen Steine, in Serbien hat eine Studierendenliste die Wahl gewonnen, in Georgien ist der Protest nach zwei Jahren Repression kleiner geworden.
 - [[Zeitgeist/aspekte — Warum niemand die Nazis aufhielt|aspekte — Warum niemand die Nazis aufhielt]] — Wie eine Splitterpartei legal eine Republik zerlegte — und warum Skandale sie nicht aufhielten. Eine Reise zu den steinernen Zeugen, am Gedenktag des 20. Juli.
 - [[Zeitgeist/auslandsjournal — Ausgetrumpt|Ausgetrumpt?! — Der Morgen nach den Midterms]] — Ein Ausrufezeichen und ein Fragezeichen: Am Morgen nach dem demokratischen Erdrutsch fragen drei ZDF-Korrespondenten, was eine Abwahl ist, solange keiner weiß, wer sie erntet.
 - [[Zeitgeist/Barbara Prainsack — Solidaritaet NEU DENKEN|Barbara Prainsack — Solidarität NEU DENKEN]] — Solidarität lässt sich nicht einfordern, nur üben. Barbara Prainsack zeigt, wann sie giftig wird, warum Nullsummendenken sie aushöhlt und wie Institutionen gebaut sein müssten, die niemanden demütigen.

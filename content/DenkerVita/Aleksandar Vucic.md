@@ -110,6 +110,7 @@ Ein eigenes Buch von ihm haben wir nicht gefunden. Seine öffentliche Arbeit sin
 - [[DenkerVita/Alek Kavcic|Alek Kavčić]] — Der Ingenieur, dessen Stiftung Lehrkräften ohne Lohn half, vergleicht Vučićs Weg vom Informationsminister zum Präsidenten mit dem eines Propagandaministers, der nach dem Sturz seines Herrn an die Macht kommt.
 - [[DenkerVita/Ulf Roeller|Ulf Röller]] — Der ZDF-Korrespondent berichtete vom Wahlabend, an dem Vučić die Niederlage einräumte, und dämpfte zugleich die Freude über die Sieger.
 - [[DenkerVita/Wladimir Putin|Wladimir Putin]] — Moskau unterstützte Vučić; dessen Linie war der EU-Weg ohne Russland-Sanktionen und ohne Bruch mit dem Kreml.
+- [[DenkerVita/Edi Rama|Edi Rama]] — Im März 2026 schlugen beide in einem gemeinsamen Gastbeitrag eine Teilmitgliedschaft in der EU als Zwischenschritt vor. Beide standen jungen Protestbewegungen gegenüber und sahen Kräfte von außen am Werk; Vučić verlor danach die Wahl, Rama hatte seine 2025 gewonnen.
 
 ---
 
@@ -118,3 +119,4 @@ Ein eigenes Buch von ihm haben wir nicht gefunden. Seine öffentliche Arbeit sin
 - [[3Cat — Wake up Serbia, der Studentenaufstand]] — die Gegenseite des Films: Vučić in eigenen Auftritten, das Ćaci-T-Shirt, die Abolition für 13 Studierende, Kavčićs Goebbels-Vergleich und der Faktencheck zum Informationsminister
 - [[Spuren/Abgewaehlt-kehrt-die-Demokratie-zurueck|Abgewählt — kehrt die Demokratie zurück, wenn die Autoritären gehen?]] — sein Rücktritt, die Niederlage am 25.10.2026, sein Eingeständnis und die Schuldzuweisung; was nach ihm kommt
 - [[auslandsjournal — Siegen um jeden Preis]] — Serbien als Gegenbeispiel: einer, der verliert und es annimmt
+- [[ARTE — Machtwechsel in Osteuropa]] — der Wahlabend aus Sicht der Studierenden, die gegen ihn gewonnen haben, und die Frage, wie aus einer Bewegung ohne Anführer eine Regierung wird

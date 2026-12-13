@@ -505,6 +505,10 @@ Die Vorgeschichte des serbischen Falls: der Studentenaufstand nach Novi Sad, gef
 
 Der Historiker Christian Goeschel nennt Orbáns Abwahl als Beleg, dass auch fest im Sattel Sitzende in freien Wahlen scheitern, und hofft, dass Wähler Rechtspopulisten abwählen, die „einfach nicht liefern“. Die Gastgeberin Jenny Günther hält dagegen, dass gewählte Autoritäre die Institutionen umbauen. Beide streiten über den ersten Schritt dieser Spur; was nach der Abwahl kommt, lassen sie offen.
 
+### → [[Zeitgeist/ARTE — Machtwechsel in Osteuropa#Von der Straße in die Regierung|ARTE — Machtwechsel in Osteuropa]]
+
+Die Studierenden selbst nach dem Sieg: Golub senkt die Erwartungen, Bogdan gibt der ersten Regierung sieben, acht Monate. Die Nachbesprechung trägt den Stand vom 11.12. nach (noch kein offiziell benannter Ministerpräsident, Frist bis 15. Februar) und stellt die Forschung zu kurzlebigen neuen Parteien daneben.
+
 ---
 
 ## Quellen

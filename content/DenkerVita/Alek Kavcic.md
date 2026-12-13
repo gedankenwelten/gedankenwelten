@@ -92,6 +92,7 @@ Kavčić stellt sich öffentlich hinter die Forderungen der Studierenden und der
 - [[DenkerVita/Maria Kalesnikava|Maria Kalesnikava]] — Gewaltfreiheit mit zwei Ausgängen: Kavčić hält sie für klüger, weil eine radikale Option die radikale Reaktion rechtfertige; Kalesnikava, deren friedliche Proteste 2020 in Belarus zerschlagen wurden, legt die Verantwortung für die Gewalt auf die, die sie befehlen.
 - [[DenkerVita/Uwe Krüger|Uwe Krüger]] — Kavčić liest das Schweigen westlicher Medien als Zeichen von Unterstützung von außen; Krügers Indexing-These wäre die nüchternere Erklärung: Leitmedien folgen der Meinungsspanne der eigenen Eliten.
 - [[DenkerVita/Sari Nusseibeh|Sari Nusseibeh]] — Zwei Begründungen für denselben Verzicht: Kavčić rechnet, dass Gewalt dem Regime die Rechtfertigung liefert, Nusseibeh erzählt, dass das Messer nur den nächsten, ebenso schlimmen König bringt.
+- [[DenkerVita/Alisa Braho|Alisa Braho]] — Sie schaut aus Tirana auf den serbischen Weg, den Kavčić verteidigt, friedlich und in legalen Formen bis zur Wahlliste, und fragt, ob er auch für Albanien taugt, wo nach fast 140 friedlichen Tagen Steine flogen.
 
 ---
 

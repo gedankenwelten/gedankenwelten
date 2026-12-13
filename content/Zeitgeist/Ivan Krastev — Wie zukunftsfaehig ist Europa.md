@@ -312,6 +312,10 @@ Der Havel-Satz als Geste: 2020 zerriss sie an der belarussischen Grenze ihren Pa
 
 Antwort aus dem Inneren der Braindrain-Wunde: Eine Generation, die erklärt, sie gehe in kein anderes Land.
 
+### → [[Zeitgeist/ARTE — Machtwechsel in Osteuropa#Bleiben oder gehen|ARTE — Machtwechsel in Osteuropa]]
+
+Krastevs Braindrain aus der Sicht der nächsten Generation: Alisa Braho, Kind ausgewanderter Eltern, nennt das Bleiben die Freiheit ihrer Generation. Die Nachbesprechung dort zählt nach (mehr als ein Drittel der Albanerinnen und Albaner lebt im Ausland) und fragt mit der Forschung, wann Abwanderung den Protest antreibt und wann sie die Straße leert.
+
 ---
 
 ### → [[Angela Merkel — Trotz allem Hoffnung Europa]]
