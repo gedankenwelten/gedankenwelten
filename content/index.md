@@ -28,6 +28,10 @@ Die Gedankenwelten (luc)
 >
 > Am Abend, an dem der erste AfD-Ministerpräsident gewählt ist, streitet eine Runde darüber, ob Regieren eine Partei entzaubert oder ihr nur eine neue Bühne für die Opferrolle gibt.
 
+> **13.12.** — [[Zeitgeist/Maja Goepel — Wieso nur die Reichen reicher werden|Maja Göpel — Wieso nur die Reichen reicher werden]]
+>
+> Geld ist eine Beziehung, die wir selbst gestiftet haben. Maja Göpel fragt, wie aus der Erfindung, die der Wirtschaft dienen sollte, ein Herr wurde, der den Staaten sagt, was sie dürfen.
+
 > **13.12.** — [[Zeitgeist/Helen Keller — Voelkerrecht zahnloser Tiger|Helen Keller — Völkerrecht: Ein zahnloser Tiger?]]
 >
 > Wer den Tod des Völkerrechts ausruft, hilft denen, die es brechen. Für die Völkerrechtlerin Helen Keller gehört das Fehlen einer Weltpolizei zum Wesen dieser Ordnung, und sie wirkt trotzdem.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Reich und schwach zu sein, sei eine ganz schlechte Voraussetzung, sagt der frühere Armeechef. Ein Zürcher Podium im Mai 2026 fragt, was die Neutralität noch trägt, wenn die Regeln brechen, und stellt fest, wie wenig die Schweiz sich darüber einig ist.
 
-> **11.12.** — [[Zeitgeist/PhoenixRunde — Machtpoker in Peking, Trump trifft Xi|PhoenixRunde — Machtpoker in Peking: Trump trifft Xi]]
->
-> Trump fliegt zu Xi, nicht umgekehrt, und schon das ist die Botschaft. Am Vorabend des Gipfels streitet eine Runde, wer wen braucht, was Taiwan wert ist und wer die Regeln schreibt.
-
-> → *5 weitere in* [[Zeitgeist]]
+> → *6 weitere in* [[Zeitgeist]]
 
 ### Denker
 
@@ -90,6 +90,10 @@ Die Gedankenwelten (luc)
 >
 > Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben.
 
+> **13.12.** — [[Panorama/Wie viel Reichtum vertraegt eine Demokratie|Wie viel Reichtum verträgt eine Demokratie?]]
+>
+> Was bewirkt eine Vermögensteuer, was darf man erben, braucht Reichtum eine Grenze, wem gehört was, wem gehören die Emissionen, und ist Neid ein Argument? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
+
 > **13.12.** — [[Panorama/Wer macht die Meinung|Wer macht die Meinung?]]
 >
 > Lenkt jemand die öffentliche Meinung, oder lenkt die Routine? Sechs offene Fragen zu Redaktionen, Besitzern, Plattformen, Staaten und Unterhaltung, und dazu, wann Misstrauen gegen Medien wach hält und wann es blind macht.
@@ -102,11 +106,7 @@ Die Gedankenwelten (luc)
 >
 > Was will die AfD, wenn sie vor vielen leise spricht? Fünf offene Fragen, gemessen an Wortlaut, Programm und Praxis, mit dem Mann, der in Sachsen-Anhalt ihr erster Ministerpräsident werden will.
 
-> **12.12.** — [[Panorama/Geopolitik|Geopolitik]]
->
-> „Die Starken tun, was sie können, die Schwachen erleiden, was sie müssen“ — ein Satz von 416 v. Chr., der bis heute wie ein Naturgesetz klingt. Fünf offene Fragen dazu, ob er eins ist.
-
-> → *6 weitere in* [[Panorama]]
+> → *7 weitere in* [[Panorama]]
 
 ### Spuren
 

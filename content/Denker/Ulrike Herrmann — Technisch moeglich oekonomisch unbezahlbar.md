@@ -437,6 +437,10 @@ Die Gegenrechnung aus derselben Thermodynamik: Liebreich findet dort, wo Strom d
 
 Herrmanns These, die Knappheit sei eine Energiebilanz und kein Glaube, steht dort gegen Orain, Milanović und Bleisch in der Frage, ob die Welt zu klein ist oder wir es nur glauben.
 
+### → [[Zeitgeist/Maja Goepel — Wieso nur die Reichen reicher werden|Maja Göpel — Wieso nur die Reichen reicher werden]]
+
+Fünf Monate später nennt Maja Göpel bei Wilhelm Herrmanns Rechnung „Mathe“, keine Höhlenromantik; das Wort Verzicht will sie trotzdem nicht ([[Zeitgeist/Maja Goepel — Wieso nur die Reichen reicher werden#Mathe statt Verzicht|Mathe statt Verzicht]]). Liest man beide zusammen, beschreibt Göpels Wall-Street-Kürzel „I'll be gone“ Leute, die gar nicht vorhaben zu bleiben, gegen Herrmanns letzte Hoffnung, die Reichen dächten an ihre Enkel (so unsere Gegenüberstellung).
+
 ---
 
 ## Weiterdenken

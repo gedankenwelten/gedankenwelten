@@ -417,6 +417,10 @@ Zwei Weise, ein Gremium: Truger beschreibt, wie eines der vier gesetzlichen Ziel
 
 Trugers Institutskollegin Miriam Rehm führt seine Liste der blinden Flecken des BIP bis in die Haushaltsdaten fort und begründet die Vermögensteuer aus der Verteilung, wo er die Erbschaftsteuer aus der Finanzierung begründet.
 
+### → [[Zeitgeist/Maja Goepel — Wieso nur die Reichen reicher werden|Maja Göpel — Wieso nur die Reichen reicher werden]]
+
+Den Gedanken, dass ein wachsender Kuchen den Verteilungsstreit erspart, erzählt Göpel im *Standard* als Haus, dessen Keller man immer größer macht. Dort verteidigt sie auch die Degrowth-Forschung als „Mathe“, deren Streit Truger hier für fruchtlos hält ([[Zeitgeist/Maja Goepel — Wieso nur die Reichen reicher werden#Mathe statt Verzicht|Mathe statt Verzicht]]).
+
 ---
 
 ## Weiterdenken

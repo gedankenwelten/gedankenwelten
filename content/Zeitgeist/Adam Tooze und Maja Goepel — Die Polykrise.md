@@ -413,6 +413,10 @@ Die politische Vorgeschichte von 2024: Dasselbe Paar streitet auf der Utopie-Kon
 
 Göpels Satz, man sehe, höre und rieche Klimagase nicht, hat in Bangladesch eine Entsprechung im Arsen, das man nicht sieht, nicht schmeckt und nicht riecht; dort wurde es durch rote und grüne Farbe an den Pumpen sichtbar gemacht. Ihre These vom „Designversagen“ statt Zielkonflikt bekommt an Dhakas Ziegelöfen eine harte Probe, denn die saubere Technik kostet dort Millionen und drei von vier Arbeitsplätzen. Die Übertragung ist unsere.
 
+### → [[Zeitgeist/Maja Goepel — Wieso nur die Reichen reicher werden|Maja Göpel — Wieso nur die Reichen reicher werden]]
+
+Den Riss zwischen Design und Macht hält Göpel im Dezember 2026 beim *Standard* offener aus: Größere Sprünge kämen wohl erst mit „dem einen oder anderen Scheppern“; statt am Steuersatz will sie mit Donella Meadows am Ziel des Finanzsystems ansetzen ([[Zeitgeist/Maja Goepel — Wieso nur die Reichen reicher werden#Ohne Clash?|Ohne Clash?]]).
+
 ---
 
 ## Weiterdenken

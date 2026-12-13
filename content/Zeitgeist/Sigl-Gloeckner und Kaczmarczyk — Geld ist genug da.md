@@ -375,6 +375,10 @@ Wenn die 60 Prozent ein Zufall sind, bleibt die Frage, woran man eine tragbare S
 
 Ai Weiwei bezweifelt bei Tilo Jung den Freiheitsbegriff, auf dem Sigl-Glöckners Buch ruht: Auch die Idee der Herrschaftsfreiheit könne das Denken beherrschen, Freiheit heiße Kampf. Darin, dass Geld bloßes Mittel ist, steht er nah bei ihr. Nur nennt er die Lehre, mehr Geld bringe mehr Sicherheit, eine Krankheit.
 
+### → [[Zeitgeist/Maja Goepel — Wieso nur die Reichen reicher werden|Maja Göpel — Wieso nur die Reichen reicher werden]]
+
+Was Sigl-Glöckner die Umkehrung nennt, das Geld, das die Ziele diktiert, erinnert Göpel im Wiener *Standard* als Merkels „finanzmarktpassende Demokratie“ und führt es bis zu Autobahn-Anleihen und Netzbetreibern, die an der Knappheit verdienen ([[Zeitgeist/Maja Goepel — Wieso nur die Reichen reicher werden#Knappheit als Geschäftsmodell|Knappheit als Geschäftsmodell]]).
+
 ---
 
 ## Weiterdenken
