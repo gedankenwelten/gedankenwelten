@@ -2,7 +2,7 @@
 title: "Warum wählen Menschen Autoritäre?"
 date: 2026-09-27
 erstellt: 2026-09-27
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 description: "Aus Not oder aus Überzeugung, aus Kränkung oder aus Kalkül? Sechs offene Fragen dazu, warum Menschen autoritär wählen, von Weimar bis Schwerin, und die Stimmen, die sich an ihnen reiben."
 panorama-art: wachsend
 tags:
@@ -57,6 +57,8 @@ Ein Weg vom Versagen zur Wahl ist belegt: Nach Finanzkrisen werden Wähler extre
 
 Die Bildung trennt die Wählerschaft heute schärfer als das Einkommen. In 21 Demokratien wanderten die Hochgebildeten seit den Sechzigern nach links, die Gutverdienenden blieben rechts ([Gethin, Martínez-Toledano & Piketty 2022](https://doi.org/10.1093/qje/qjab036), Langzeitdaten); bei der Bundestagswahl 2025 wählten 29 Prozent der Menschen mit einfacher und 13 Prozent mit hoher Bildung die AfD ([infratest dimap](https://www.tagesschau.de/wahl/archiv/2025-02-23-BT-DE/charts/umfrage-werwas/chart_1874851.shtml)). Dass Herabsetzung mitwirkt, zeigt ein Experiment: Trat ein Politiker gehoben auf, hießen Geringgebildete Aggression gegen die Regierung eher gut ([Noordzij u. a. 2024](https://doi.org/10.1111/1468-4446.13099), vorregistriertes Experiment). Dass gerade das Reden von Leistung die Kränkung erzeugt, wie Daniel Markovits und Michael Sandel meinen, ist dagegen kaum geprüft ([Bukodi & Goldthorpe 2021](https://doi.org/10.31235/osf.io/qgrkf), Preprint).
 
+Eine Einstellung, die in der deutschen Debatte kaum vorkommt, ist in den USA gut vermessen: der christliche Nationalismus. Wer ihm anhängt, wählte 2016 Trump auch dann, wenn man wirtschaftliche Unzufriedenheit, Vorurteile, Religiosität und Parteibindung herausrechnet ([Whitehead, Perry & Baker 2018](https://doi.org/10.1093/socrel/srx070), Einzelstudie); ob die gängigen Umfragefragen ihn gut messen, ist umstritten ([Smith & Yancey 2025](https://doi.org/10.1177/0034673x251336460), Methodenkritik). Weiße Evangelikale wählten Trump 2024 zu 81 Prozent, aber schon Romney 2012 zu 78 ([Pew 2018](https://www.pewresearch.org/politics/2018/08/09/an-examination-of-the-2016-electorate-based-on-validated-voters/), [Pew 2025](https://www.pewresearch.org/politics/2025/06/26/voting-patterns-in-the-2024-election/)); in Trumps erster Amtszeit nannten sich mehr seiner weißen Anhänger evangelikal als zuvor ([Pew 2021](https://www.pewresearch.org/short-reads/2021/09/15/more-white-americans-adopted-than-shed-evangelical-label-during-trump-presidency-especially-his-supporters/)). Das Etikett folgt hier auch der politischen Neigung, nicht nur umgekehrt, so unsere Lesart.
+
 **Die Stimmen**
 
 - **[[Der Entscheidende Punkt — Nach den Landtagswahlen#Der materielle Kern|Jana Hensel]]:** Der Rechtsruck im Osten hat einen materiellen Kern, den die Öffentlichkeit über dem Reden von Einstellungen vernachlässigt hat; die soziale Frage wird inzwischen rechts beantwortet.
@@ -69,7 +71,7 @@ Die Bildung trennt die Wählerschaft heute schärfer als das Einkommen. In 21 De
 - **[[Zeitgeist/Die Neuen Zwanziger — Salon Lektueren Dezember 2025#Populismus als Antwort|Daniel Markovits]]** (gelesen im Salon der Neuen Zwanziger): Populismus sei „eine natürliche und sogar angemessene Reaktion auf extreme meritokratische Ungleichheit“; Trump siegte dort, wo die Diplome fehlen.
 - **[[DW Reporter — AfD und rechte Influencer in Sachsen-Anhalt#Was fehlt, ist nicht das Brot|Querfurt]]:** Die Clique hat Arbeit, die Arbeitslosigkeit hat sich mehr als halbiert; was fehlt, sind Jugendclub, Arzt und Anerkennung.
 
-<details><summary>Weitere Stimmen (18)</summary>
+<details><summary>Weitere Stimmen (20)</summary>
 
 - **[[NANO Talk - Eliten Machtmissbrauch und Verantwortung#Elitenversagen und Populismus|Kolja Möller]]:** Seit der Finanzkrise ein „sehr großes Elitenversagen“ ohne Neuorientierung; der Populismus, der Appell an das Volk gegen die Eliten, „ist Ausdruck dieser Konstellation“.
 - **[[Tom Krebs — Kapital und Krise#Zwei Bedingungen für den Rechtsruck|Tom Krebs]]** (Surplus): Verunsicherung allein reicht nicht, in der Corona-Krise stieg die AfD nicht; es braucht dazu das Gefühl, dass die Politik nicht angemessen reagiert. Das erkläre den Anstieg von zehn auf zwanzig Prozent, *„nicht, warum wir die AfD haben“*.
@@ -91,6 +93,9 @@ Die Bildung trennt die Wählerschaft heute schärfer als das Einkommen. In 21 De
 - **[[Colin Crouch — Postdemokratie nach den Krisen#5. Xenophober Populismus — das "Left Behind"-Gefühl|Colin Crouch]]:** Die Verlustgefühle sind real und vielfältig und nicht auf Ökonomie reduzierbar.
 - **[[Jonathan Haidt — Kann ein gespaltenes Amerika heilen#Claim 2 Karen Stenner — Autoritäre Prädisposition|Jonathan Haidt]]** (mit Karen Stenner): Eine autoritäre Neigung schläft, bis eine Bedrohung der Ordnung sie weckt.
 - **[[Martin Oetting — Faschismus stoppen mit der Wahrheit#Der Taschenspielertrick aus Angst wird Wut|Martin Oetting]]:** Die AfD nimmt die hilflose Angst vor den Übermächtigen und verwandelt sie in zupackende Wut auf die Schwachen, ein „Taschenspielertrick erster Güteklasse“.
+
+- **[[Benjamin Zachariah und Lutz Raphael — Das postkoloniale Volk#Fundamentalismus oder Volk?|Lutz Raphael]]:** Religionen seien in zwanzig Jahren politisiert worden, bis zu den Evangelikalen und ihrem Pakt mit einer für Fromme „etwas schwierigen Person“; der genauere Begriff sei religiöser Fundamentalismus. Die Bindung der Evangelikalen an die Republikaner ist allerdings älter als Trump.
+- **[[Arnd Henze — Bonhoeffer und die Neue Rechte#Der „Bonhoeffer-Moment": Widerstand als Wahlkampfmittel|Arnd Henze]]:** Er zeichnet nach, wie Eric Metaxas Bonhoeffer 2016 zum Wahlkampfmittel machte: Für die Evangelikalen wurde die Wahl Trumps mit einer Bonhoeffer-Analogie zur Gewissenspflicht, die Bedenken gegen seinen Charakter sollten zurückstehen.
 
 </details>
 
@@ -406,7 +411,7 @@ Auf der großen Bühne sieht der Gegenschlag so aus. Der Anteil der Menschen, di
 | 21.11.2026 | [[Aladin El-Mafaalani — Misstrauensgemeinschaften und was die AfD wirklich stoppt (taz FUTURZWEI-Talk)#Lässt sich die AfD entzaubern?\|Aladin El-Mafaalani — Misstrauensgemeinschaften]] | Entzauberung durch Regieren: Akkerman & de Lange 2012, van Spanje 2011, FPÖ 1999/2002/2024 (Heinisch 2003), Muis u. a. 2021; Brandmauer aus Wählersicht (Jacobs & Pilet 2024, Gross u. a. 2026, Schweden-Schwelle 18,5 %); Abwahlen Trump 2020, Bolsonaro 2022, Orbán 2026, Rückkehr Trump 2024 |
 | 23.11.2026 | [[Robert Misik, Antonie Rietzschel, Saskia Esken — Erziehung zur Grausamkeit#Nachbesprechung\|Misik, Rietzschel, Esken — Erziehung zur Grausamkeit]] | Protest oder Überzeugung? Das Gefühl der Anhänger: Unglück vor der Wahl (Nowakowski 2021, Adena & Huck 2024), Gewinn nach dem Sieg (Powdthavee 2019), Zugehörigkeit in geächteten Gruppen schwächer (Postmes 2019). Was holt Wähler zurück? Stigma auf der Partei wirkt (van Spanje & Azrout 2019, De Juan u. a. 2025), auf den Wählern kaum (Bichay 2026); Deutschland spricht (Fang u. a. 2025), Voelkel u. a. 2024 |
 | 13.12.2026 | [[Zeitgeist/Der Entscheidende Punkt — Siegmund wird Ministerpraesident#Wenn der Bus nicht mehr fährt\|Der Entscheidende Punkt — Siegmund wird Ministerpräsident]] | Was holt Wähler zurück? Infrastruktur und Rechtsruck: Fernandes & Tavares 2026, Koenig 2026 (Preprint), Diermeier 2020, Voigtländer & Voth 2026; Lucke als Stimme |
-
+| 14.12.2026 | [[Benjamin Zachariah und Lutz Raphael — Das postkoloniale Volk#Fundamentalismus oder Volk?\|Zachariah und Raphael — Das postkoloniale Volk]] | Materieller Kern oder Einstellung? Christlicher Nationalismus (Whitehead, Perry & Baker 2018; Smith & Yancey 2025), Pew-Wahlzahlen weißer Evangelikaler 2012–2024 und das wandernde Etikett (Pew 2021) |
 ---
 
 ## Verbindungen

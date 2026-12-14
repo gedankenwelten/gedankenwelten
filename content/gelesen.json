@@ -45,8 +45,8 @@
   },
   {
    "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-   "leser": 33,
-   "aufrufe": 37
+   "leser": 34,
+   "aufrufe": 38
   },
   {
    "pfad": "/Denker/Platon-Das-Höhlengleichnis",
@@ -114,6 +114,11 @@
    "aufrufe": 13
   },
   {
+   "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
+   "leser": 10,
+   "aufrufe": 10
+  },
+  {
    "pfad": "/DenkerVita/Giulia-Enders",
    "leser": 9,
    "aufrufe": 12
@@ -129,14 +134,14 @@
    "aufrufe": 9
   },
   {
-   "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
-   "leser": 9,
-   "aufrufe": 9
-  },
-  {
    "pfad": "/DenkerVita/Marina-Kormbaki",
    "leser": 8,
    "aufrufe": 9
+  },
+  {
+   "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
+   "leser": 8,
+   "aufrufe": 8
   },
   {
    "pfad": "/DenkerVita/Marcant",
@@ -147,11 +152,6 @@
    "pfad": "/Zeitgeist/Ardalan-Ibrahim-Die-Partei-fuer-Losdemokratie",
    "leser": 7,
    "aufrufe": 8
-  },
-  {
-   "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
-   "leser": 7,
-   "aufrufe": 7
   },
   {
    "pfad": "/Zeitgeist/Marcant-und-Maren-Kindheit-in-der-Neonazi-Szene",
@@ -334,9 +334,9 @@
      "aufrufe": 14
     },
     {
-     "pfad": "/DenkerVita/Stephan-Bartunek",
+     "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
      "leser": 12,
-     "aufrufe": 12
+     "aufrufe": 15
     },
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
@@ -344,9 +344,9 @@
      "aufrufe": 21
     },
     {
-     "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
+     "pfad": "/DenkerVita/Stephan-Bartunek",
      "leser": 11,
-     "aufrufe": 14
+     "aufrufe": 11
     },
     {
      "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
@@ -369,12 +369,12 @@
      "aufrufe": 8
     },
     {
-     "pfad": "/DenkerVita/Valentina-Chiofalo",
-     "leser": 6,
-     "aufrufe": 6
+     "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
+     "leser": 7,
+     "aufrufe": 7
     },
     {
-     "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
+     "pfad": "/DenkerVita/Valentina-Chiofalo",
      "leser": 6,
      "aufrufe": 6
     },
@@ -399,6 +399,11 @@
      "aufrufe": 5
     },
     {
+     "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
+     "leser": 4,
+     "aufrufe": 4
+    },
+    {
      "pfad": "/DenkerVita/Andreas-Schmitz",
      "leser": 4,
      "aufrufe": 4
@@ -410,11 +415,6 @@
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Zur-Person",
-     "leser": 3,
-     "aufrufe": 3
-    },
-    {
-     "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
      "leser": 3,
      "aufrufe": 3
     },
@@ -655,8 +655,8 @@
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-     "leser": 33,
-     "aufrufe": 37
+     "leser": 34,
+     "aufrufe": 38
     },
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
@@ -724,6 +724,11 @@
      "aufrufe": 13
     },
     {
+     "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
+     "leser": 10,
+     "aufrufe": 10
+    },
+    {
      "pfad": "/DenkerVita/Giulia-Enders",
      "leser": 9,
      "aufrufe": 12
@@ -739,14 +744,14 @@
      "aufrufe": 9
     },
     {
-     "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
-     "leser": 9,
-     "aufrufe": 9
-    },
-    {
      "pfad": "/DenkerVita/Marina-Kormbaki",
      "leser": 8,
      "aufrufe": 9
+    },
+    {
+     "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
+     "leser": 8,
+     "aufrufe": 8
     },
     {
      "pfad": "/DenkerVita/Marcant",
@@ -757,11 +762,6 @@
      "pfad": "/Zeitgeist/Ardalan-Ibrahim-Die-Partei-fuer-Losdemokratie",
      "leser": 7,
      "aufrufe": 8
-    },
-    {
-     "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
-     "leser": 7,
-     "aufrufe": 7
     },
     {
      "pfad": "/Zeitgeist/Marcant-und-Maren-Kindheit-in-der-Neonazi-Szene",
@@ -960,8 +960,8 @@
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-     "leser": 103,
-     "aufrufe": 118
+     "leser": 104,
+     "aufrufe": 119
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
@@ -1114,14 +1114,14 @@
      "aufrufe": 18
     },
     {
+     "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
+     "leser": 15,
+     "aufrufe": 15
+    },
+    {
      "pfad": "/DenkerVita/Udo-Marquardt",
      "leser": 14,
      "aufrufe": 18
-    },
-    {
-     "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
-     "leser": 14,
-     "aufrufe": 14
     },
     {
      "pfad": "/Geistesblitz/Christian-Bauckhage-Schon-wieder-Dekaden-vergangen",
@@ -1174,6 +1174,11 @@
      "aufrufe": 12
     },
     {
+     "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
+     "leser": 12,
+     "aufrufe": 12
+    },
+    {
      "pfad": "/DenkerVita/Eva-von-Redecker",
      "leser": 11,
      "aufrufe": 14
@@ -1200,11 +1205,6 @@
     },
     {
      "pfad": "/Zeitgeist/DW-Reporter-AfD-und-rechte-Influencer-in-Sachsen-Anhalt",
-     "leser": 11,
-     "aufrufe": 11
-    },
-    {
-     "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
      "leser": 11,
      "aufrufe": 11
     },
@@ -1265,8 +1265,8 @@
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-     "leser": 103,
-     "aufrufe": 118
+     "leser": 104,
+     "aufrufe": 119
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
@@ -1419,14 +1419,14 @@
      "aufrufe": 18
     },
     {
+     "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
+     "leser": 15,
+     "aufrufe": 15
+    },
+    {
      "pfad": "/DenkerVita/Udo-Marquardt",
      "leser": 14,
      "aufrufe": 18
-    },
-    {
-     "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
-     "leser": 14,
-     "aufrufe": 14
     },
     {
      "pfad": "/Geistesblitz/Christian-Bauckhage-Schon-wieder-Dekaden-vergangen",
@@ -1479,6 +1479,11 @@
      "aufrufe": 12
     },
     {
+     "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
+     "leser": 12,
+     "aufrufe": 12
+    },
+    {
      "pfad": "/DenkerVita/Eva-von-Redecker",
      "leser": 11,
      "aufrufe": 14
@@ -1505,11 +1510,6 @@
     },
     {
      "pfad": "/Zeitgeist/DW-Reporter-AfD-und-rechte-Influencer-in-Sachsen-Anhalt",
-     "leser": 11,
-     "aufrufe": 11
-    },
-    {
-     "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
      "leser": 11,
      "aufrufe": 11
     },

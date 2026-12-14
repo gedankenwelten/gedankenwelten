@@ -166,6 +166,44 @@ Was sich ändern müsste, deutet sie an, teils als Forderung, teils als Idee. N�
 
 ---
 
+## Nachbesprechung
+
+*Drei Fragen aus dem Vortrag, weitergedacht: was man über das hinaus weiß, was Graneß sagt. Stand 14.12.2026.*
+
+### Versöhnt die Wahrheit?
+
+Als Beispiele, dass Konflikte anders gelöst werden können, als man es in Europa gewohnt ist, werden gern die Wahrheitskommission in Südafrika und die Gacaca-Gerichte in Ruanda angeführt, sagt Graneß, und fügt hinzu, beide, gerade die Wahrheitskommission, stünden stark in der Kontroverse ([▶ 39:11](https://www.youtube.com/watch?v=2Pvh0VBMzwM&t=2351)). Die Forschung zeigt, warum.
+
+Gemessen hat man in Ruanda neben dem Befinden der Einzelnen auch das, was ihr relationaler Blick erwarten lässt: die Beziehung zwischen den Gruppen. Wer an Gacaca teilnahm, Überlebende wie Gefangene, erlebte negative Gefühle wie Resignation wieder stärker; zugleich sahen beide Seiten die andere weniger als gleichförmige Masse und schrieben ihr mehr gute Eigenschaften zu ([Rimé u. a. 2011](https://doi.org/10.1002/ejsp.822), Feldstudie mit Kontrollgruppen). Der Preis lag bei den Zeugen. In Gesprächen mit 16 Frauen, die ausgesagt hatten, berichteten diese, vorher, währenddessen und danach bedroht worden zu sein ([Brounéus 2008](https://doi.org/10.1177/0967010607086823), Interviewstudie), und Überlebende, die teilnahmen, waren danach eher weniger bereit zu vergeben ([Kanyangara u. a. 2014](https://doi.org/10.5964/jspp.v2i1.299), Feldexperiment).
+
+Wie afrikanisch der Weg war, ist selbst eine offene Frage. Bert Ingelaere, der zwanzig Monate in ruandischen Dörfern forschte, nennt Gacaca trotz ihres traditionellen Gewands eine ausgesprochen moderne, staatlich verordnete Einrichtung ([Ingelaere 2009](https://doi.org/10.1017/s0022278x0999005x), Feldforschung). Auch die Definition, auf die sich die Kommission stützen konnte, ist jünger, als sie klingt: Das Wort Ubuntu ist schriftlich seit 1846 belegt, als Definition dient das Sprichwort *umuntu ngumuntu ngabantu* in den schriftlichen Quellen aber erst seit 1993 bis 1995 ([Gade 2011](https://doi.org/10.4314/sajpem.v30i3.69578), Quellenstudie). Dass das genau in die Jahre des Übergangs in Südafrika fällt, ist unsere Beobachtung. Im Ländervergleich wirken Wahrheitskommissionen allein eher ungünstig auf die Menschenrechtslage, zusammen mit Prozessen und Amnestien günstig ([Olsen u. a. 2010](https://doi.org/10.1093/ijtj/ijq021), Länderstatistik). Für die Menschenrechtslage trägt die Wahrheit allein also schlechter als im Verbund mit Prozessen und Amnestien, so unsere Lesart; über Versöhnung sagt dieser Vergleich nichts.
+
+Was davon im Alltag bleibt, sagt Immaculée in Ruanda, deren Mann der Sohn eines Mörders ist: „Wir müssen miteinander auskommen, weil wir so arm sind. Wir vergeben, weil wir vergeben müssen“ ([[Kultur/Ruanda — Land der Frauen#Fünfter Teil — Vergeben, weil man muss|Ruanda — Land der Frauen]]).
+
+→ Weiter im Panorama: **[[Panorama/Wer bestimmt wie erinnert wird#Versöhnt die Wahrheit?|Versöhnt die Wahrheit?]]**, mit Gibsons Umfragen in Südafrika und Wüstenbergs Bericht aus den Anhörungen.
+
+### Ist der Westen die Ausnahme?
+
+Graneß' Kernfrage lautet, ob die europäische Substanzontologie „nicht eher die Sonderposition ist“ ([▶ 32:21](https://www.youtube.com/watch?v=2Pvh0VBMzwM&t=1941)). Die Psychologie scheint ihr zuerst recht zu geben. Westliche, gebildete Versuchspersonen, an denen die Fachzeitschriften ihre Befunde gewinnen, liegen bei Selbstbild, Fairness und Denkstil oft am Rand der Menschheit ([Henrich, Heine & Norenzayan 2010](https://doi.org/10.1017/S0140525X0999152X), Übersichtsarbeit mit Kommentaren). Eine Länderstudie schlägt für einen Teil davon eine historische Erklärung vor: Die westliche Kirche habe Europas Sippenstrukturen aufgelöst ([Schulz u. a. 2019](https://doi.org/10.1126/science.aau5141), Ländervergleich).
+
+Wer genauer hinsieht, findet aber keine einfache Teilung in den Westen und den Rest. In einer Studie mit über 7.000 Erwachsenen aus 55 Kulturgruppen, darunter sieben afrikanischen, waren die westlichen Gruppen in sieben Dimensionen des Selbstbilds keine Ausreißer, Lateinamerika war mindestens so unabhängig, und die afrikanischen Gruppen verbanden die Betonung von Abhängigkeit mit einem deutlichen Blick auf das Eigeninteresse, am stärksten in den ärmsten Ländern ([Vignoles u. a. 2016](https://doi.org/10.1037/xge0000175), Mehrländerstudie). Die Autoren warnen ausdrücklich davor, daraus neue Stereotype zu machen. In Kenia beschrieben sich Studierende in Nairobi kaum anders als in den USA, Maasai und Samburu dagegen ganz überwiegend über soziale Rollen und Zugehörigkeiten ([Ma & Schoeneman 1997](https://doi.org/10.1207/s15324834basp1902_7), Vergleichsstudie); die Autoren verbinden das mit Stadt, Bildung und Verwestlichung.
+
+So unsere Einordnung: Die Linie verläuft eher zwischen Stadt und Land als zwischen Kontinenten, und das trifft Graneß nur halb. Sie spricht über Denktraditionen, die Psychologie über das, wie Menschen sich heute beschreiben. Dass Descartes' Substanz philosophisch eine Sonderform ist, widerlegt keine Umfrage; die Forschung prüft nur das Etikett „der Westen gegen den Rest“, und das hält schlecht. Auch im Bestand ist relationales Denken keine Sache eines Kontinents: [[Martin Buber und Emmanuel Levinas — Ich, Du und der Andere#Zwei Grundworte|Martin Buber]] schrieb 1923 in Europa „Der Mensch wird am Du zum Ich“, und für den chinesischen Philosophen [[Zhao Tingyang — Verbales Denken und Neo-Aufklaerung#Das Problem: Unser Denken ist in der Substantivform eingefroren|Zhao Tingyang]] ist das Denken in Dingen eine Neigung jeder menschlichen Sprache, nicht nur der europäischen.
+
+→ Für diese Frage gibt es noch kein Panorama. Den ersten Schritt dorthin macht die Nachbesprechung zu [[Susan Neiman — Nennen wir es boese#Ist der Mensch ein Homo oeconomicus?|Susan Neiman]], mit derselben Studie über den westlichen Rand der Menschheit.
+
+### Das Buch, das zurückfragt
+
+Graneß stellt Shawn Wilson und Davi Kopenawa neben Platons *Phaidros*, in dem Sokrates die Schrift tadelt. Dort heißt es, ein geschriebener Text gleiche einem Gemälde: Fragt man ihn etwas, schweigt er, und er braucht immer seinen Vater, der ihm hilft (*Phaidros* 275d–e). Der Literaturwissenschaftler Walter Ong bemerkte 1982, dass man im Grunde dieselben Einwände, die Platon gegen die Schrift erhob, heute gegen Computer erhebe, und dass Platon sie, um sie wirksam zu machen, aufschreiben musste (*Orality and Literacy*, unsere Übersetzung). Das ist dieselbe Pointe, mit der Graneß Wilson und Kopenawa liest ([▶ 52:12](https://www.youtube.com/watch?v=2Pvh0VBMzwM&t=3132)).
+
+Heute gibt es Texte, die antworten. Was Sokrates vermisste, ist damit nur halb erfüllt. In drei großen Experimenten mit fast 77.000 Menschen und 19 Sprachmodellen überzeugten die Modelle am meisten, wenn sie dafür nachtrainiert oder angewiesen wurden, und genau dann wurden ihre Aussagen systematisch ungenauer ([Hackenburg u. a. 2025](https://doi.org/10.1126/science.aea3884), Experimente). Nutzer halten längere Erklärungen eines Sprachmodells für verlässlicher, auch wenn sie nicht richtiger sind ([Steyvers u. a. 2025](https://doi.org/10.1038/s42256-024-00976-7), Experimente). Der antwortende Text kann sich nach seinem Leser richten, wie Sokrates es vom guten Redner verlangt; den Vater, der für ihn einsteht, hat er noch immer nicht, so unsere Lesart.
+
+So unsere Einordnung: Wilsons Einwand ist in Graneß' Wiedergabe nicht nur, dass das Buch stumm ist, sondern dass das Schreiben an einen anonymen Leser der Verantwortung in einer Beziehung nicht genügt ([▶ 47:35](https://www.youtube.com/watch?v=2Pvh0VBMzwM&t=2855)). Diese Lücke schließt kein Modell, das antwortet. Platon kennt allerdings auch den Gegeneinwand: Sokrates hält Phaidros vor, den Alten habe es genügt, dass eine Eiche oder ein Fels die Wahrheit sagte, gleich wer da sprach (*Phaidros* 275b–c).
+
+→ Weiter im Panorama: **[[Panorama/Was macht die KI aus unserem Denken#Soll die Maschine widersprechen oder schmeicheln?|Soll die Maschine widersprechen oder schmeicheln?]]**, neben Simanowskis Dissensmaschine und Agnes Callards Frage, wofür man im Denken wirklich einen Menschen braucht.
+
+---
+
 ## Faktencheck
 
 > [!success] Bestätigt — Ubuntu, Utu, whakapapa, Sumak Kawsay

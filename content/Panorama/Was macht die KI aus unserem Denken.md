@@ -2,7 +2,7 @@
 title: "Was macht die KI aus unserem Denken?"
 date: 2026-10-08
 erstellt: 2026-10-08
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 description: "Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben."
 raetsel: "Der Spiegel nickt. Du hattest noch nichts gesagt."
 panorama-art: wachsend
@@ -146,6 +146,8 @@ Wie Schmeichelei gerade die Verletzlichen trifft, ist inzwischen gemessen. In si
 
 Ob die Linderung im Moment den Weg zu Menschen ersetzt oder nur überbrückt, hat noch niemand gemessen. Die Theorie dahinter ist alt: Einsamkeit gilt in der Evolutionspsychologie als Signal wie Hunger und Schmerz, das zu anderen treiben soll ([Cacioppo, Cacioppo & Boomsma 2014](https://doi.org/10.1080/02699931.2013.837379), theoretische Übersicht). Dass die Vielnutzer im Versuch von MIT und OpenAI einsamer waren, ist ein Zusammenhang innerhalb der Studie, keine Wirkung der Maschine, denn die Nutzungsmenge war selbst gewählt; eher greifen Einsame zur Maschine ([Zhang u. a. 2026](https://doi.org/10.1038/s41562-026-02516-2), Befragung).
 
+Überzeugender heißt bei Sprachmodellen nicht wahrer. In drei großen Experimenten mit fast 77.000 Menschen und 19 Sprachmodellen überzeugten die Modelle am meisten, wenn sie dafür nachtrainiert oder angewiesen wurden, und genau dann wurden ihre Aussagen systematisch ungenauer ([Hackenburg u. a. 2025](https://doi.org/10.1126/science.aea3884), Experimente). Platon kannte die Unterscheidung: Im *Phaidros* soll der gute Redner jeder Seele die passende Rede geben, aber erst, nachdem er die Wahrheit über die Sache kennt (277b–c).
+
 **Die Stimmen**
 
 - **[[Roberto Simanowski — Sprachmaschinen#Die Dissensmaschine|Roberto Simanowski]]:** Von selbst bauen die Firmen keine Perspektivenvielfalt, sondern die *„sykophantischen KI“*, die uns zustimmt; Pluralität müsste man verlangen wie beim öffentlich-rechtlichen Rundfunk.
@@ -158,6 +160,8 @@ Ob die Linderung im Moment den Weg zu Menschen ersetzt oder nur überbrückt, ha
 - **[[Sibylle Anderl — Bequeme neue Welt#Bei uns, nicht beim anderen|Sibylle Anderl]]:** Widerspruch kann man bei der Maschine bestellen, aber er kommt ohne Gefühle und ohne menschlichen Erfahrungshorizont; die Schmeichelei bedient den bequemsten aller Denkfehler.
 - **[[Denker/Agnes Callard - Warum lohnt sich ein sokratisches Leben#Denken ist dialogisch — wofür man wirklich einen Menschen braucht|Agnes Callard]]:** Stützen kann ein Ding, trösten ein Tier; *„das Einzige, wofür man wirklich einen anderen Menschen braucht, ist, die eigene Sicht auf die Welt in Frage zu stellen.“*
 - **[[Denker/Xiang Biao — Das Nahe ist verschwunden#Taub für den Schmerz KI und Einsamkeit|Xiang Biao]]:** Der Anthropologe hält Einsamkeit für einen Schmerz, der als Alarm zu anderen Menschen treibt; die KI stille das Bedürfnis sofort und mache taub dafür, *„as if you constantly own the drug“*. Gemessen hat er das nicht.
+
+- **[[Geistesblitz/Anke Graness — Denken in Beziehungen#Das Buch, das nicht zurückfragen kann|Anke Graneß]]** (mit Shawn Wilson): Das Schreiben an einen anonymen Leser genügt der Verantwortung in einer Beziehung nicht; im Gespräch werden Ideen gemeinsam geprüft und weiterentwickelt.
 
 <details><summary>Weitere Stimmen (4)</summary>
 
@@ -337,7 +341,7 @@ Für die Kunst hat Catrin Misselhorn zwei Bedingungen genannt, Zustimmung und Ve
 | 01.12.2026 | [[Denker/Catrin Misselhorn — Grundfragen der Maschinenethik#Nachbesprechung\|Catrin Misselhorn — Grundfragen der Maschinenethik]] | Roboter treten: Darling, Kahn, Brščić/Nomura, Zhang 2026, Hiniker, Videospiel-Meta-Analysen, Sparrow 2021 · Fake Art: Millet, Chamberlain, Zehnle, Frank, Thaler v. Perlmutter, AG München 2026, Peking 2023, Allen, Christie's, GEMA |
 | 03.12.2026 | [[Denker/Xiang Biao — Das Nahe ist verschwunden#Macht KI taub für Einsamkeit?\|Xiang Biao — Das Nahe ist verschwunden]] | Macht KI taub für Einsamkeit: Cacioppo 2014, Tomova 2020, De Freitas 2025, Fang 2026 (Zusammenhang, keine Wirkung), Zhang 2026, Gou 2026; die Taubheit selbst ist ungemessen |
 | 13.12.2026 | [[Geistesblitz/Sven Koerner — Die naechsten 1000 Tage#Nachbesprechung\|Sven Körner — Die nächsten 1000 Tage]] | Braucht Intelligenz Sprache: Fedorenko & Varley, Varley 2005, Fedorenko/Piantadosi/Gibson, Baldo, Pyers & Senghas, Mahowald, Li (Othello), Vafa · Wer mit der Maschine besser wird: Lehmann/Cornelius/Sting, Brynjolfsson/Li/Raymond, Otis, von Garrel & Mayer · Körner als Stimme bei beiden Fragen |
-
+| 14.12.2026 | [[Geistesblitz/Anke Graness — Denken in Beziehungen#Das Buch, das zurückfragt\|Anke Graneß — Denken in Beziehungen]] | Soll die Maschine widersprechen oder schmeicheln? Phaidros 275d–e und 277b–c, Ong 1982 (Platons Einwände gegen die Schrift als Einwände gegen den Computer), Überzeugen gegen Genauigkeit (Hackenburg u. a. 2025), Länge schafft Vertrauen (Steyvers u. a. 2025) |
 ---
 
 ## Verbindungen
