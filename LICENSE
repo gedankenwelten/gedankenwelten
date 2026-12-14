@@ -70,4 +70,4 @@ AI-generated; their prompts are published with each note.
 
 This project uses [Quartz](https://github.com/jackyzha0/quartz) as its static
 site generator. Quartz is copyright © Jacky Zhao and contributors, licensed
-under the MIT License.
+under the MIT License (full text: `LICENSES/quartz-MIT.txt`).
