@@ -389,6 +389,10 @@ Ai Weiwei hält dem Westen vor, Regierungen hätten „große Absichten für sic
 
 Der Grundsatz, dass nichts nur hell oder nur dunkel ist, braucht eine Grenze, und Neimans Eingrenzung liefert sie: böse sagt sie zu Taten und Ideen, nicht zu Menschen. So lassen sich beide Seiten sehen, ohne das Urteil aufzugeben.
 
+### → [[Benjamin Zachariah und Lutz Raphael — Das postkoloniale Volk]]
+
+Vier Monate vor der Buchmesse, am Einstein Forum: Neiman moderiert die Vorstellung von Benjamin Zachariahs Streitschrift, die Lutz Raphael neben *Links ≠ woke* stellt. Sie widerspricht Zachariahs Pessimismus und vertritt schon dort die These, der Antisemitismus wachse mit der Gewalt in Israel.
+
 ---
 
 ## Weiterdenken

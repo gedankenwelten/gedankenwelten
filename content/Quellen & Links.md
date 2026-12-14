@@ -6752,3 +6752,14 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Anlass** | [UN-Seite zum Internationalen Tag gegen Kolonialismus](https://www.un.org/en/observances/anti-colonialism-day) · [Resolution 1514 (XV)](https://docs.un.org/en/a/res/1514(xv)) |
 
 
+## Benjamin Zachariah und Lutz Raphael — Das postkoloniale Volk (Einstein Forum, 15.06.2026)
+
+| | |
+|---|---|
+| **Video** | [Lutz Raphael, Benjamin Zachariah: Das postkoloniale Volk](https://www.youtube.com/watch?v=outfpXOdVdM) — Kanal Einstein Forum, 1:51 h |
+| **Ankündigung** | [Einstein Forum, Reihe „Druckfrisch“](https://www.einsteinforum.de/veranstaltungen/13944/) |
+| **Buch** | [Benjamin Zachariah: *The Postcolonial Volk*, Polity 2026](https://www.politybooks.com/bookdetail?book_slug=the-postcolonial-volk--9781509562633) · dt. [*Das postkoloniale Volk*, Edition Tiamat 2027](https://edition-tiamat.de/books/das-postkoloniale-volk) |
+| **Notiz** | [[Zeitgeist/Benjamin Zachariah und Lutz Raphael — Das postkoloniale Volk]] |
+| **DenkerVita** | [[DenkerVita/Benjamin Zachariah]] · [[DenkerVita/Lutz Raphael]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Zachariah_Postkoloniales_Volk_Transkript.txt` (YouTube-Untertitel, deutsch, Abdeckung bis zum Ende) · Sprecher-Zuordnung `Zachariah_Postkoloniales_Volk_Sprecher.txt` |
+| **Anlass** | [UN-Seite zum Internationalen Tag gegen Kolonialismus](https://www.un.org/en/observances/anti-colonialism-day) · [Resolution 1514 (XV)](https://docs.un.org/en/a/res/1514(xv)) |

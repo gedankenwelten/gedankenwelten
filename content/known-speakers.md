@@ -1796,3 +1796,9 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Mĩcere Gĩthae Mũgo
 **Status:** ✓ Vollanalyse → [[DenkerVita/Micere Mugo]]
+
+## Benjamin Zachariah
+**Status:** ✓ Vollanalyse → [[DenkerVita/Benjamin Zachariah]]
+
+## Lutz Raphael
+**Status:** ✓ Vollanalyse → [[DenkerVita/Lutz Raphael]]

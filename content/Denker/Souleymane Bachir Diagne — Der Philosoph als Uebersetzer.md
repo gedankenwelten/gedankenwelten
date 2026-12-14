@@ -211,6 +211,9 @@ Das Gegenbild zu Diagnes Übersetzung als Bewegung zwischen den Sprachen. Stuart
 ### → [[Paul Ricoeur — Die zweite Naivitaet|Paul Ricœur — Die zweite Naivität]]
 Diagne nennt sich Schüler Ricœurs und übernimmt von ihm die Übersetzung als Trauerarbeit. Ricœurs zweite Naivität, das Hinhören nach der Kritik, ist in unserer Lesart dieselbe Geste: wissen, dass es nicht vollkommen geht, und es trotzdem tun.
 
+### → [[Benjamin Zachariah und Lutz Raphael — Das postkoloniale Volk]]
+
+Was Diagne den strategischen Essentialismus nennt, der zum „Ferment aller Fundamentalismen“ wurde, macht der Historiker Benjamin Zachariah zur These seines Buches: Das postkoloniale Denken kehre zur alten Figur des Volkes zurück. Diagne antwortet mit einem lateralen Universalen, Zachariah mit dem abstrakten Menschen.
 
 ---
 

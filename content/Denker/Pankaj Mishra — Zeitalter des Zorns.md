@@ -252,6 +252,10 @@ Girard, gelesen von den Gewinnern. Peter Thiel bezeichnet sich als Girard-Schül
 
 Philipp Blom zieht dieselbe Linie von der Vorkriegszeit in die Gegenwart und findet im Schuster neben der Schuhfabrik die Kleinbürgerfassung des Ressentiments gegen die Moderne. Sein Buch über 2001 bis 2014 versucht, Europa aus der Mitte zu rücken, und beginnt im Kongo.
 
+### → [[Benjamin Zachariah und Lutz Raphael — Das postkoloniale Volk]]
+
+Zachariah findet die Wurzel des antikolonialen Nationalismus wie Mishra in der deutschen Romantik, bei Herder und Fichte, liest die Aufklärung aber als das, was die Linke verteidigen muss, nicht als Besitz einer Minderheit.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte
