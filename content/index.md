@@ -44,7 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Geld ist niemals neutral, es wirkt, je nachdem, wofür man es einsetzt. Silke Stremlau und Maja Göpel fragen, warum Geld für den Umbau da wäre und trotzdem nicht dorthin fließt.
 
-> → *8 weitere in* [[Zeitgeist]]
+> → *7 weitere in* [[Zeitgeist]]
 
 ### Denker
 
