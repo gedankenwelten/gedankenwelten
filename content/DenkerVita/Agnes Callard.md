@@ -67,6 +67,8 @@ Callard ist keine politische Denkerin im Parteisinn — sie versteht sich als *p
 - **[[Denker/Matthieu Ricard — Glück, Mitgefühl und die Transformation des Geistes|Matthieu Ricard]]** — prüfte seine Lehrer an ihrem Leben, nicht an ihren Worten; offener Streitpunkt bleibt, ob das Meister-Schüler-Verhältnis das prüfende Gegenüber ist, das Callard fordert.
 - **Platon & Sokrates** ([[Denker/Walther Ziegler — Platon in 60 Minuten|Walther Ziegler — Platon in 60 Minuten]]) — die Werkquelle: Anamnesis, Hebammenkunst, Symposion.
 
+- [[DenkerVita/Shawn Wilson|Shawn Wilson]] — Auch der Cree-Forscher setzt auf das Gespräch: In mündlicher Überlieferung löst die direkte Beziehung das Problem des anonymen Lesers, und wer erkennt, schuldet allen Beziehungen Rechenschaft, aus denen Wissen entsteht. Callard begründet das gemeinsame Prüfen anders, aus dem sokratischen Gespräch, das kein Wettstreit ist (unsere Gegenüberstellung).
+
 ## Gedankenwelten-Notes
 
 - [[Agnes Callard - Warum lohnt sich ein sokratisches Leben]]

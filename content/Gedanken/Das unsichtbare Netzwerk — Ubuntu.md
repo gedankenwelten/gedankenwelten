@@ -185,3 +185,7 @@ Wo Tutu das Wort einsetzte, erzählt Wüstenberg aus eigener Anschauung: Anhöru
 ### → [[Kultur/Ruanda — Land der Frauen#Zwischen den Zeilen|Ruanda — Land der Frauen]]
 
 Liest man Ruanda mit diesem Gedanken, so unsere Einordnung, klingt „alle sind nun Ruander“ nach Harmonie, während derselbe Staat Kritiker einsperrt. Die Gegenprobe steht in derselben Note: Eine Frauenkooperative in Bugesera stimmt über ihren Beitrag ab und lässt einen Vorschlag durchfallen, damit keine Frau geht.
+
+### → [[Geistesblitz/Anke Graness — Denken in Beziehungen|Anke Graneß — Denken in Beziehungen]]
+
+Die Philosophin Anke Graneß nennt dieselben Namen, Tutu und Ramose, nimmt den Einwand der Harmonisierung auf und hält ihm entgegen, dass eine Gemeinschaft von der Fähigkeit lebt, ihre Konflikte zu lösen.

@@ -103,6 +103,8 @@ Wir ordnen ihn der demokratischen Linken zu, mit ihm selbst als Beleg: Als Jugen
 - [[DenkerVita/Vandana Shiva]] — Der Kampfplatz zur Theorie: Saatgut als Gemeingut gegen die Patentierung des Lebendigen. Was beim Land *terra nullius* hieß, kehrt bei Shiva als Biopiraterie wieder.
 - [[DenkerVita/Frauke Fischer]] — Die Gegenstimme am selben Problem. Fischer will die Natur nicht ins Recht setzen, sondern in die Bilanz, und sucht Stellen, an denen ihr Schutz mit einem wirtschaftlichen Interesse zusammenfällt: Der Walhai wird geschützt, weil die Reederei am Schiffsschaden spart. Am nächsten kommen sich beide dort, wo für einen gemessenen Zustand der Natur gezahlt wird statt für ein Versprechen.
 
+- [[DenkerVita/Davi Kopenawa|Davi Kopenawa]] — „Der Wald lebt“, sagt der Yanomami-Schamane, und wenn er stirbt, stürzt der Himmel; Wesches Wald, der sich selbst gehört, übersetzt diese Kosmologie in die Sprache des Rechts (unsere Einordnung).
+
 ---
 
 ## Gedankenwelten-Notes

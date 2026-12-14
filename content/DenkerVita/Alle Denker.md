@@ -328,6 +328,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## G
 
+**[[DenkerVita/Anke Graness|Anke Graneß]]** — Philosophin in Hildesheim (Afrika, interkulturelle Philosophie, Philosophiegeschichte), schreibt die Geschichte der Philosophie von Afrika aus neu und denkt über relationale Ontologien nach; *Philosophie in Afrika* (2023)
+
 **[[DenkerVita/Franziska Goerlitz|Franziska Görlitz]]** — Juristin der Gesellschaft für Freiheitsrechte; Verfassungsbeschwerden gegen Palantir-Datenanalyse bei der Polizei, warnt vor Diensten mit operativen Befugnissen ohne wirksame Kontrolle
 
 **[[DenkerVita/Eren Güvercin|Eren Güvercin]]** — Publizist (Köln/Berlin), Mitgründer und stellvertretender Vorsitzender der Alhambra-Gesellschaft, Mitgründer des PEN Berlin; innermuslimische Kritik an Islamismus, Queerfeindlichkeit und den Moscheeverbänden; *Neo-Moslems* (2012)
@@ -482,6 +484,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## K
 
+**[[DenkerVita/Davi Kopenawa|Davi Kopenawa]]** — Yanomami-Schamane und Sprecher (Brasilien), Mitgründer und Präsident der Hutukara Associação Yanomami, Right Livelihood Award 2019; Worte leben im Gedächtnis, nicht auf Papierhäuten, und wenn der Wald stirbt, stürzt der Himmel; *Der Sturz des Himmels* (mit Bruce Albert, 2010, dt. 2024)
+
 **[[DenkerVita/Marcus Keupp|Marcus Keupp]]** — Militärökonom, Dozent an der Militärakademie an der ETH Zürich (seit 2013); Abnutzung und Nachschub entscheiden Kriege, Verhandeln erst aus Stärke; *Spurwechsel* (2025); bekannt auch durch die Prognose, Russland verliere den Krieg bis Oktober 2023
 
 **[[DenkerVita/Lucas Krzikalla|Lucas Krzikalla]]** — Handballer, rund 14 Jahre beim SC DHfK Leipzig, seit 2026 bei den Münchner Panthern; machte 2022 öffentlich, dass er schwul ist
@@ -585,6 +589,10 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Anna Lehmann|Anna Lehmann]]** — Journalismus, Leiterin des taz-Parlamentsbüros, die nach Magdeburg fordert, Demokratie im Alltag einzuüben und über Kompromisse anders zu berichten.
 
 ## M
+
+**[[DenkerVita/Carl Mika|Carl Mika]]** — Māori-Philosoph (University of Canterbury), denkt von der Verbundenheit aller Dinge her und sieht in der Zerstückelung der Welt den Kern der Kolonisierung
+
+**[[DenkerVita/Micere Mugo|Mĩcere Gĩthae Mũgo]]** — kenianische Dichterin und Dramatikerin im Exil (1942–2023), Literatur, Oratur und Panafrikanismus; forderte eine in Utu/Ubuntu verwurzelte, befreiende Wissenschaft
 
 **[[DenkerVita/Cristina Monge|Cristina Monge]]** — Politologin und Soziologin (Promotion in Zaragoza, lehrt an der Complutense), Präsidentin von Más Democracia; Unmut in der Demokratie, ökologischer Umbau und Demokratie bedingen einander; *Contra el descontento* (Premio Paidós 2026)
 
@@ -1015,6 +1023,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Carlotta Voss|Carlotta Voß]]** — Politikwissenschaftlerin & Ideenhistorikerin (FIPH Hannover), Publizistin; erforscht den Postliberalismus als eigenständige Ideologie — J. D. Vance, politische Theologie und die Katechontik hinter MAGA, und setzt eine „personale Demokratie" (Plessner, Ricœur, Cornel West) dagegen
 
 ## W
+
+**[[DenkerVita/Shawn Wilson|Shawn Wilson]]** — indigene Forschungsmethoden, Opaskwayak Cree, Professor an der UBC Okanagan; *Research Is Ceremony* (2008): Forschung als Rechenschaft gegenüber Beziehungen
 
 **[[DenkerVita/Jens-Christian Wagner|Jens-Christian Wagner]]** — Historiker, Direktor der Stiftung Gedenkstätten Buchenwald und Mittelbau-Dora; streitbarer Verteidiger der NS-Erinnerungskultur gegen rechten Geschichtsrevisionismus und die AfD
 

@@ -92,6 +92,9 @@ Descartes selbst war kein politischer Denker — aber sein Werk hat enorme polit
 - [[DenkerVita/Georg Wilhelm Friedrich Hegel]] — Hegel überwindet Descartes' Dualismus dialektisch: Geist und Natur sind Momente desselben Prozesses
 - [[DenkerVita/Arthur Schopenhauer]] — Schopenhauer ersetzt Descartes' Primat des Denkens durch den blinden Willen als Weltprinzip
 
+- [[DenkerVita/Carl Mika|Carl Mika]] — Der Māori-Philosoph nennt die Zerstückelung, die Trennung aller Dinge voneinander, die Grundform der Kolonisierung, ein Gegenpol zu Descartes' Regel, jede Frage in möglichst viele Teile zu zerlegen (unsere Einordnung).
+- [[DenkerVita/Anke Graness|Anke Graneß]] — Die Hildesheimer Philosophin fragt, ob Descartes' Substanz, die zu ihrer Existenz keines anderen Dinges bedarf, eher eine europäische Sonderposition ist als ein universeller Standard ([[Geistesblitz/Anke Graness — Denken in Beziehungen|Denken in Beziehungen]]).
+
 ---
 
 ## Gedankenwelten-Notes

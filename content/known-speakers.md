@@ -1781,3 +1781,18 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Alisa Braho
 **Status:** ✓ Vollanalyse → [[DenkerVita/Alisa Braho]]
+
+## Anke Graneß
+**Status:** ✓ Vollanalyse → [[DenkerVita/Anke Graness]]
+
+## Carl Mika
+**Status:** ✓ Vollanalyse → [[DenkerVita/Carl Mika]]
+
+## Shawn Wilson
+**Status:** ✓ Vollanalyse → [[DenkerVita/Shawn Wilson]]
+
+## Davi Kopenawa
+**Status:** ✓ Vollanalyse → [[DenkerVita/Davi Kopenawa]]
+
+## Mĩcere Gĩthae Mũgo
+**Status:** ✓ Vollanalyse → [[DenkerVita/Micere Mugo]]

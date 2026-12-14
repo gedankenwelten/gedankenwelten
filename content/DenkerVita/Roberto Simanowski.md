@@ -103,6 +103,10 @@ Beide setzen bei der Sprache an. Harari warnt, dass mit der KI erstmals etwas Ni
 ### → [[DenkerVita/Francesca Bria|Francesca Bria]]
 Simanowskis geopolitischer Souveränitätsverlust ist Brias Ausgangspunkt. Er beschreibt die Abhängigkeit Europas von US-Konzernen als Risiko, sie arbeitet mit EuroStack an einer eigenen europäischen Infrastruktur.
 
+### → [[DenkerVita/Shawn Wilson|Shawn Wilson]]
+
+Wilson misstraut dem Schreiben an einen anonymen Leser, weil es der Verantwortung gegenüber den Beziehungen nicht genügt, aus denen Wissen entsteht; Simanowskis Lesart des *Phaidros*, dass erst das Aufgeschriebene Abstand und kritisches Denken schafft, ist die Gegenrede.
+
 ---
 
 ## Gedankenwelten-Notes

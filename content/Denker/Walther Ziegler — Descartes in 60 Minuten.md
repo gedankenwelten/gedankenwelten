@@ -193,3 +193,7 @@ Shiva rechnet die ökologische Rechnung des cartesianischen *res extensa* auf: d
 ### → [[Torsten Wilholt — Wahrheit und Wissen]]
 
 Wilholt stellt klar, dass Descartes den Traum und den bösen Dämon als Prüfsteine einsetzte und kein Skeptiker war. Und er zeigt, wo der kartesische Maßstab in die Irre führt: Wer Wissen mit Gewissheit gleichsetzt, verliert fast alles, was wir wissen.
+
+### → [[Geistesblitz/Anke Graness — Denken in Beziehungen|Anke Graneß — Denken in Beziehungen]]
+
+Anke Graneß fragt, ob Descartes' Substanz, die keines anderen Dinges bedarf, eine europäische Sonderposition ist, und stellt seinem Satz aus dem *Discours* über die schwer zu entdeckenden Wahrheiten ein Erkennen gegenüber, das in Gemeinschaft geprüft wird.

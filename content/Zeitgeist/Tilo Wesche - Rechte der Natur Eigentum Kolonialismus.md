@@ -471,6 +471,10 @@ Barbara Prainsack kommt von der Solidarität her zum selben Schluss: Elemente de
 
 Anita Engels kommt bei Tilo Jung ans selbe Eigentum, aber über das Grundgesetz: „Eigentum verpflichtet“, Schäden auszulagern müsse gesetzlich enden. Den Rebound-Effekt nimmt sie als unvermeidliche Nebenwirkung hin, wo Wesche der Natur Rechte geben will.
 
+### → [[Geistesblitz/Anke Graness — Denken in Beziehungen|Anke Graneß — Denken in Beziehungen]]
+
+Anke Graneß zeigt am Māori-Prinzip whakapapa, wie Wissen aus Verbindungen von Menschen, Land, Ahnen und Natur entsteht, und weiß, dass sie solches Denken beim Aufschreiben in einen europäischen Rahmen zwingen kann, dieselbe Übersetzung, die beim Whanganui das Recht vollzieht (unsere Einordnung).
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

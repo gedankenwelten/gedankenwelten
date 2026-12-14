@@ -106,6 +106,8 @@ Die philosophische Wirkung ist davon nicht abtrennbar, aber auch nicht darauf re
 - [[DenkerVita/Dietrich Bonhoeffer|Dietrich Bonhoeffer]] — der Theologe, der ihn früh las und dann den entgegengesetzten Weg ging. In *Akt und Sein* (1930) arbeitet Bonhoeffer sich an *Sein und Zeit* ab und hält dem Dasein vor, es bleibe in sich verschlossen und könne sich nicht von innen aufbrechen — dafür brauche es ein Wort von außen. Drei Jahre später steht Bonhoeffer am 1. Februar im Rundfunk und sagt, aus dem Führer werde der Verführer, während Heidegger im Mai in die NSDAP eintritt und als Freiburger Rektor die Rede vom Dienst des Wissens am Volk hält. Heideggers *Man* ist die philosophische Fassung dessen, was Bonhoeffer 1942 Dummheit nennen wird — und dass ihr Erfinder ihr selbst erlag, ist Bonhoeffers schärfstes Beispiel dafür, dass Intelligenz nicht schützt
 - [[DenkerVita/Albert Camus|Albert Camus]] — Das Sein zum Tode und das Absurde beschreiben einen verwandten Befund: Der Mensch steht vor seiner Endlichkeit, und keine Ordnung der Welt nimmt sie ihm ab. Heideggers Angst führt in die Eigentlichkeit, Camus' Absurdes in die Revolte. Im *Mythos des Sisyphos* nennt Camus Heidegger unter den Denkern, die das Absurde gesehen haben.
 
+- [[DenkerVita/Carl Mika|Carl Mika]] — Der Māori-Philosoph nennt Heidegger als Hintergrund seines Denkens und schrieb 2014 über Heideggers Geviert und whakapapa; seine Kritik einer zerstückelten Welt liegt nahe an Heideggers Gestell (unsere Einordnung).
+
 ---
 
 ## Gedankenwelten-Notes

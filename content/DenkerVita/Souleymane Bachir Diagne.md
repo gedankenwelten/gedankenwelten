@@ -127,6 +127,9 @@ Kunst, um Dekolonisierung des Wissens und um die Rolle des Islam in der Moderne 
 - [[DenkerVita/Markus Gabriel|Markus Gabriel]] — moralischer Universalismus „von unten" als ethische Parallele und produktiver Widerspruch (Realismus vs. Übersetzungs-Prozess).
 - [[DenkerVita/Michael Hampe|Michael Hampe]] — prüft den freien Willen am klassischen Chinesisch, wie Kagame das Cogito am Kinyarwanda; skeptischer gegenüber dem Universalen, das aus der Übersetzung entsteht.
 
+- [[DenkerVita/Anke Graness|Anke Graneß]] — Sie nennt ihr Programm ein polylogisches Philosophieren, ein offenes, gewaltloses Gespräch vieler Traditionen, und fragt, ob Europas Substanzontologie die Sonderposition ist; Diagnes laterales Universales gibt dieser Suche einen Namen, die Übersetzung (unsere Einordnung).
+- [[DenkerVita/Carl Mika|Carl Mika]] — Der Māori-Philosoph zeigt an seiner Sprache, die kein Verb „sein“ hat, dass sie ein Ding anders festlegt als das englische „is“, eine ähnliche Probe wie die, die Diagne mit Kagame und dem Cogito im Kinyarwanda macht (unsere Einordnung).
+
 ## Gedankenwelten-Notes
 
 - [[Souleymane Bachir Diagne — Der Philosoph als Uebersetzer]]
