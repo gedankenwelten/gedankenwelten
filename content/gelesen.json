@@ -154,11 +154,6 @@
    "aufrufe": 7
   },
   {
-   "pfad": "/DenkerVita/Ralf-Stockmann",
-   "leser": 7,
-   "aufrufe": 7
-  },
-  {
    "pfad": "/Zeitgeist/Marcant-und-Maren-Kindheit-in-der-Neonazi-Szene",
    "leser": 7,
    "aufrufe": 7
@@ -172,6 +167,11 @@
    "pfad": "/DenkerVita/Joerg-Baberowski",
    "leser": 6,
    "aufrufe": 7
+  },
+  {
+   "pfad": "/DenkerVita/Ralf-Stockmann",
+   "leser": 6,
+   "aufrufe": 6
   },
   {
    "pfad": "/DenkerVita/Torsten-Heinrich",
@@ -315,8 +315,8 @@
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 50,
-     "aufrufe": 53
+     "leser": 49,
+     "aufrufe": 52
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
@@ -449,6 +449,11 @@
      "aufrufe": 4
     },
     {
+     "pfad": "/Zeitgeist/Jens-Christian-Wagner-Buchenwald-und-deutsche-Erinnerung",
+     "leser": 2,
+     "aufrufe": 4
+    },
+    {
      "pfad": "/Denker/Walther-Ziegler-Kant-in-60-Minuten",
      "leser": 2,
      "aufrufe": 3
@@ -470,11 +475,6 @@
     },
     {
      "pfad": "/Zeitgeist/Dietmar-Dath-und-Wolfgang-M.-Schmitt-Verschwendung-als-Moeglichkeit",
-     "leser": 2,
-     "aufrufe": 3
-    },
-    {
-     "pfad": "/Zeitgeist/Jens-Christian-Wagner-Buchenwald-und-deutsche-Erinnerung",
      "leser": 2,
      "aufrufe": 3
     },
@@ -764,11 +764,6 @@
      "aufrufe": 7
     },
     {
-     "pfad": "/DenkerVita/Ralf-Stockmann",
-     "leser": 7,
-     "aufrufe": 7
-    },
-    {
      "pfad": "/Zeitgeist/Marcant-und-Maren-Kindheit-in-der-Neonazi-Szene",
      "leser": 7,
      "aufrufe": 7
@@ -782,6 +777,11 @@
      "pfad": "/DenkerVita/Joerg-Baberowski",
      "leser": 6,
      "aufrufe": 7
+    },
+    {
+     "pfad": "/DenkerVita/Ralf-Stockmann",
+     "leser": 6,
+     "aufrufe": 6
     },
     {
      "pfad": "/DenkerVita/Torsten-Heinrich",
@@ -1629,11 +1629,6 @@
      "aufrufe": 7
     },
     {
-     "pfad": "/DenkerVita/Ralf-Stockmann",
-     "leser": 7,
-     "aufrufe": 7
-    },
-    {
      "pfad": "/DenkerVita/Marina-Kormbaki",
      "leser": 7,
      "aufrufe": 7
@@ -1647,6 +1642,11 @@
      "pfad": "/Denker/Erich-Fromm-Psychoanalyse-des-Faschismus",
      "leser": 7,
      "aufrufe": 7
+    },
+    {
+     "pfad": "/DenkerVita/Ralf-Stockmann",
+     "leser": 6,
+     "aufrufe": 6
     },
     {
      "pfad": "/DenkerVita/Ronnie-Vuine",
