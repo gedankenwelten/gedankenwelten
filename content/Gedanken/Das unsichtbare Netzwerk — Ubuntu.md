@@ -189,3 +189,15 @@ Liest man Ruanda mit diesem Gedanken, so unsere Einordnung, klingt „alle sind 
 ### → [[Geistesblitz/Anke Graness — Denken in Beziehungen|Anke Graneß — Denken in Beziehungen]]
 
 Die Philosophin Anke Graneß nennt dieselben Namen, Tutu und Ramose, nimmt den Einwand der Harmonisierung auf und hält ihm entgegen, dass eine Gemeinschaft von der Fähigkeit lebt, ihre Konflikte zu lösen.
+
+### → [[Gedanken/Vertrauen und das aufgeloeste Opfer|Vertrauen und das aufgelöste Opfer]]
+
+Der Vorschuss an Vertrauen ist das Bewohnen des Netzes in seiner kleinsten Form: etwas geben, bevor man weiß, ob es zurückkommt. Wo diese Note die Haftung in beide Richtungen betont, fragt der Gedanke, was das Geben im Gebenden selbst verändert.
+
+### → [[Panorama/Wer bestimmt wie erinnert wird#Versöhnt die Wahrheit?|Wer bestimmt, wie erinnert wird? — Versöhnt die Wahrheit?]]
+
+Dort steht diese Note als eine der Stimmen zur Wahrheitskommission, neben Gibsons Umfragen und Mbembes Urteil, das Experiment sei vorerst gescheitert. Was Tutu mit Ubuntu begründete, wird dort an dem gemessen, was davon geblieben ist.
+
+### → [[Denker/Roberto Simanowski — Sprachmaschinen#Wertexport|Roberto Simanowski — Sprachmaschinen]]
+
+Simanowski nennt Ubuntu als Beispiel aus einem Decolonial-AI-Manifest: Neben westlichen Werten sollten andere in die Sprachmaschinen eingehen. Ob das Wort dort trägt oder zum Etikett wird, ist die Frage aus „Wenn das schöne Wort zur Waffe wird“, so unsere Brücke.

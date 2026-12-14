@@ -221,6 +221,21 @@ grep -n -o -E ".{0,40}(genaueste|einzige|als Einzige|vollständig|lückenlos|aus
 - Wiederholungen in anderen Worten
 - Nebenstränge die der Sprecher selbst abbricht
 - Zu vage formulierte Passagen ohne Substanz
+- **Der Rahmen des Abends** (seit 14.12.2026): Anlass, Format und Ablauf des Videos (Antrittsvorlesung, Begrüßung,
+  Dankesrunde, wie oft jemand schon an diesem Pult stand, Ankündigungen). Höchstens ein Satz, und nur, wenn er
+  das Thema trägt. Details, die nicht zum Thema gehören, auch wenn sie stimmen und belegt sind, kommen nicht
+  in den Inhalt, und damit auch nicht in den Faktencheck.
+
+> [!important] Die Geschichte zuerst (seit 14.12.2026, Andreas)
+> *„Die Leute wollen ja, wenn sie die Gedankenwelten besuchen, einen Impuls bekommen und nicht wissen, ob da
+> ein Detail vom Video vorkommt, was nicht direkt zum Thema steht.“* Der erste Inhaltsabschnitt führt in die
+> Sache, nicht in die Veranstaltung. Wer liest, will den Gedanken, nicht das Protokoll. Was am Rahmen trägt
+> (ein Dank, der die These vorwegnimmt, ein Werkstattproblem, aus dem die Frage kommt), wird knapp zur Sache
+> erzählt. Wo das Video beginnt, steht in der `Quelle:`-Zeile.
+> **Anlass:** Die Graneß-Note begann mit „Eine zweite Antrittsvorlesung“ (Kritik am Format, erste Professorin
+> 1923, Antrittsvorlesungen bis in die Sechziger) und einer langen Dankesliste. Das Thema, relationale
+> Ontologien, kam erst im dritten Abschnitt. Zwei Faktencheck-Kästen prüften Nebensätze, die mit dem Thema
+> nichts zu tun hatten.
 
 ---
 
