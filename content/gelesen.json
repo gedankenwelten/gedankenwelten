@@ -15,8 +15,8 @@
   },
   {
    "pfad": "/DenkerVita/Hans-Maggi",
-   "leser": 95,
-   "aufrufe": 103
+   "leser": 96,
+   "aufrufe": 104
   },
   {
    "pfad": "/DenkerVita/Mark-Reicher",
@@ -25,8 +25,8 @@
   },
   {
    "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-   "leser": 65,
-   "aufrufe": 75
+   "leser": 64,
+   "aufrufe": 72
   },
   {
    "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -34,14 +34,14 @@
    "aufrufe": 52
   },
   {
+   "pfad": "/DenkerVita/Der-Dara",
+   "leser": 39,
+   "aufrufe": 41
+  },
+  {
    "pfad": "/DenkerVita/Manuel-Koschi-Politik",
    "leser": 38,
    "aufrufe": 42
-  },
-  {
-   "pfad": "/DenkerVita/Der-Dara",
-   "leser": 38,
-   "aufrufe": 40
   },
   {
    "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
@@ -85,8 +85,8 @@
   },
   {
    "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
-   "leser": 15,
-   "aufrufe": 16
+   "leser": 16,
+   "aufrufe": 17
   },
   {
    "pfad": "/DenkerVita/Kalayo",
@@ -111,7 +111,7 @@
   {
    "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
    "leser": 11,
-   "aufrufe": 15
+   "aufrufe": 14
   },
   {
    "pfad": "/DenkerVita/Giulia-Enders",
@@ -310,18 +310,18 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 53,
-     "aufrufe": 58
+     "leser": 51,
+     "aufrufe": 56
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 49,
-     "aufrufe": 52
+     "leser": 46,
+     "aufrufe": 49
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 42,
-     "aufrufe": 46
+     "leser": 43,
+     "aufrufe": 47
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
@@ -330,8 +330,8 @@
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
-     "leser": 13,
-     "aufrufe": 13
+     "leser": 14,
+     "aufrufe": 14
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -355,8 +355,8 @@
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 9,
-     "aufrufe": 9
+     "leser": 8,
+     "aufrufe": 8
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
@@ -402,6 +402,11 @@
      "pfad": "/DenkerVita/Andreas-Schmitz",
      "leser": 4,
      "aufrufe": 4
+    },
+    {
+     "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
+     "leser": 3,
+     "aufrufe": 3
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Zur-Person",
@@ -479,11 +484,6 @@
      "aufrufe": 3
     },
     {
-     "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
-     "leser": 2,
-     "aufrufe": 2
-    },
-    {
      "pfad": "/Denker/Liya-Yu-Der-neuropolitische-Gesellschaftsvertrag",
      "leser": 2,
      "aufrufe": 2
@@ -549,6 +549,11 @@
      "aufrufe": 2
     },
     {
+     "pfad": "/Zeitgeist/Maja-Goepel-Wieso-nur-die-Reichen-reicher-werden",
+     "leser": 2,
+     "aufrufe": 2
+    },
+    {
      "pfad": "/Zeitgeist/Martin-Andree-Monopole-zerstoeren-unsere-Demokratie",
      "leser": 2,
      "aufrufe": 2
@@ -602,11 +607,6 @@
      "pfad": "/Denker/Walther-Ziegler-Nietzsche-in-60-Minuten",
      "leser": 1,
      "aufrufe": 2
-    },
-    {
-     "pfad": "/DenkerVita/Dietmar-Dath",
-     "leser": 1,
-     "aufrufe": 2
     }
    ]
   },
@@ -625,8 +625,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 95,
-     "aufrufe": 103
+     "leser": 96,
+     "aufrufe": 104
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -635,8 +635,8 @@
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 65,
-     "aufrufe": 75
+     "leser": 64,
+     "aufrufe": 72
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -644,14 +644,14 @@
      "aufrufe": 52
     },
     {
+     "pfad": "/DenkerVita/Der-Dara",
+     "leser": 39,
+     "aufrufe": 41
+    },
+    {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
      "leser": 38,
      "aufrufe": 42
-    },
-    {
-     "pfad": "/DenkerVita/Der-Dara",
-     "leser": 38,
-     "aufrufe": 40
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
@@ -695,8 +695,8 @@
     },
     {
      "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
-     "leser": 15,
-     "aufrufe": 16
+     "leser": 16,
+     "aufrufe": 17
     },
     {
      "pfad": "/DenkerVita/Kalayo",
@@ -721,7 +721,7 @@
     {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
      "leser": 11,
-     "aufrufe": 15
+     "aufrufe": 14
     },
     {
      "pfad": "/DenkerVita/Giulia-Enders",
@@ -935,8 +935,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 183,
-     "aufrufe": 199
+     "leser": 184,
+     "aufrufe": 200
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -970,8 +970,8 @@
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
-     "leser": 56,
-     "aufrufe": 61
+     "leser": 57,
+     "aufrufe": 62
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -1054,6 +1054,11 @@
      "aufrufe": 25
     },
     {
+     "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
+     "leser": 19,
+     "aufrufe": 21
+    },
+    {
      "pfad": "/DenkerVita/Albert-Camus",
      "leser": 19,
      "aufrufe": 20
@@ -1077,11 +1082,6 @@
      "pfad": "/Denker/Simone-Weil-Aufmerksamkeit,-die-seltenste-Grosszuegigkeit",
      "leser": 18,
      "aufrufe": 23
-    },
-    {
-     "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
-     "leser": 18,
-     "aufrufe": 20
     },
     {
      "pfad": "/Zeitgeist/Koshi-Politik-MAGA-2.0:-Die-Geburt-der-desillusionisierten-Basis",
@@ -1240,8 +1240,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 183,
-     "aufrufe": 199
+     "leser": 184,
+     "aufrufe": 200
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -1275,8 +1275,8 @@
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
-     "leser": 56,
-     "aufrufe": 61
+     "leser": 57,
+     "aufrufe": 62
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -1359,6 +1359,11 @@
      "aufrufe": 25
     },
     {
+     "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
+     "leser": 19,
+     "aufrufe": 21
+    },
+    {
      "pfad": "/DenkerVita/Albert-Camus",
      "leser": 19,
      "aufrufe": 20
@@ -1382,11 +1387,6 @@
      "pfad": "/Denker/Simone-Weil-Aufmerksamkeit,-die-seltenste-Grosszuegigkeit",
      "leser": 18,
      "aufrufe": 23
-    },
-    {
-     "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
-     "leser": 18,
-     "aufrufe": 20
     },
     {
      "pfad": "/Zeitgeist/Koshi-Politik-MAGA-2.0:-Die-Geburt-der-desillusionisierten-Basis",
@@ -1540,8 +1540,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 81,
-     "aufrufe": 81
+     "leser": 82,
+     "aufrufe": 82
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -1560,8 +1560,8 @@
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
-     "leser": 30,
-     "aufrufe": 30
+     "leser": 31,
+     "aufrufe": 31
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
