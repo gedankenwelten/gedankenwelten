@@ -347,6 +347,10 @@ Suleyman greift Claudes Verfassung an und legt ein eigenes Trainingshandbuch vor
 
 Bei Anke Graneß steht der *Phaidros* neben Shawn Wilson und Davi Kopenawa, die sie als Skeptiker des Buchs liest und die ihre Skepsis doch in Büchern niedergelegt haben; Simanowskis Satz, dass erst das Aufgeschriebene Abstand und kritisches Denken möglich macht, ist das Gegengewicht.
 
+### → [[Gedanken/Das unsichtbare Netzwerk — Ubuntu|Das unsichtbare Netzwerk — Ubuntu]]
+
+Das Wort, das Simanowski im Abschnitt über den Wertexport nennt, ausgeschrieben: Ubuntu als Haftung in beide Richtungen, gelebt im Nächstliegenden, und die Warnung, dass dasselbe Wort als Einheits-Rhetorik auch zum Maulkorb werden kann. Wer Ubuntu in Trainingsdaten schreiben will, bekommt beides mit.
+
 ---
 
 ## Weiterdenken
