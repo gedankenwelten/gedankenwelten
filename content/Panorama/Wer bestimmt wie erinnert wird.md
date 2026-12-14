@@ -2,7 +2,7 @@
 title: "Wer bestimmt, wie erinnert wird?"
 date: 2026-10-10
 erstellt: 2026-10-10
-aktualisiert: 2026-12-08
+aktualisiert: 2026-12-14
 description: "Eine Gemeinde, ein Amt, eine Regierung, ein geteiltes Land: Fünf offene Fragen danach, wem ein Gedenken gehört, was Macht an der Erinnerung ändern kann, ob Erinnerung schützt, wessen Tote erinnert werden und ob die Wahrheit versöhnt."
 raetsel: "Ein Kranz kostet wenig. Teuer ist, wer ihn niederlegen darf."
 panorama-art: wachsend
@@ -140,6 +140,8 @@ In Polen gibt es seit 2011 per Gesetz den 1. März als Gedenktag der „verfemte
 
 Für Deutschland selbst ist die Frage weniger eine nach Bürgerkriegslagern als nach einer Leerstelle. Gefragt, welche Gruppen das NS-Regime verfolgt und ermordet hat, nannten 2020/21 von sich aus 0,8 Prozent Kriegsgefangene ([MEMO IV 2021](https://www.stiftung-evz.de/assets/1_Was_wir_f%C3%B6rdern/Bilden/Bilden_fuer_lebendiges_Erinnern/MEMO_Studie/MEMO_4_2021/EVZ_Studie_MEMO_2021_dt.pdf), Telefonumfrage); von gut 5,7 Millionen sowjetischen Kriegsgefangenen starben bis zu 3,3 Millionen ([Kay 2024](https://doi.org/10.1080/13518046.2024.2340839), Synthese). Ihre Gräber schützt das Gräbergesetz auf Dauer, 4.185 Orte mit sowjetischen Kriegsgräbern sind verzeichnet ([sowjetische-memoriale.de](https://www.sowjetische-memoriale.de/index.cfm?inhalt=startseite&lang=de)), doch um eine Gedenkstätte von nationalem Rang für das Stalag 326 bei Stukenbrock, wo bis zu 65.000 Gefangene starben, stritt der Kreistag Gütersloh bis Oktober 2025 ([Kreis Gütersloh](https://www.kreis-guetersloh.de/aktuelles/presse-und-oeffentlichkeitsarbeit/archiv-pressemitteilungen/pressemitteilungen-2025/28-10-2025-kt-sondersitzung-stalag/)). Für die polnischen Opfer entsteht in Berlin ein Denkmal, für die Opfer in der Sowjetunion gibt es bisher nur das beschlossene Dokumentationszentrum zur Besatzungsherrschaft ([DHM](https://www.dhm.de/museum/ueber-uns/dokumentationszentrum-zweiter-weltkrieg-und-deutsche-besatzung-in-europa/)). Wer die Lücke schließen will, steht vor der Frage nach dem Vergleich: Wetteifern Gruppen darum, wer mehr gelitten hat, versöhnen sie sich schwerer ([Noor u. a. 2012](https://doi.org/10.1177/1088868312440048), Übersichtsarbeit), wer im fremden Leid Ähnlichkeit sieht, begegnet anderen offener ([Vollhardt & Bilali 2014](https://doi.org/10.1111/pops.12174), drei Befragungen).
 
+Eine Leerstelle anderer Art betrifft die Toten der Kolonialzeit. Den Völkermord an den Herero und Nama 1904 bis 1908 hat der Bundestag nie ausdrücklich anerkannt ([Frankfurter Rundschau](https://www.fr.de/politik/voelkermord-nachfahren-im-bundestag-deutschland-wehrt-reparationen-ab-94545146.html)); die Gemeinsame Erklärung mit Namibia von 2021, seither nachverhandelt, ist bis Dezember 2026 nicht unterzeichnet, und die Entschuldigung des Bundespräsidenten soll erst nach der Zustimmung des namibischen Parlaments folgen ([Namibian Sun, 03.12.2026](https://www.namibiansun.com/local-news/genocide-deal-enters-final-stretch-nmh022754-1-28013)). In Namibia ist der 28. Mai seit 2025 ein Feiertag. Die Gedenkstättenkonzeption des Bundes von 2025 gilt NS und SED ([Bundesregierung](https://www.bundesregierung.de/breg-de/aktuelles/bundeskabinett-beschliesst-neue-gedenkstaettenkonzeption-staatsminister-weimer-gedenkstaetten-und-erinnerungsorte-sind-zentrale-pfeiler-unseres-demokratischen-selbstverstaendnisses--2393362)); in der Anhörung wollte der Zentralrat der Juden den Kolonialismus in ein eigenes Konzept, der Historiker Michael Wildt nannte seine Auslassung ein „fatales Signal“ ([Bundestag, 17.12.2025](https://www.bundestag.de/dokumente/textarchiv/2025/kw51-pa-kultur-1129518)). Dass Erinnerungen einander anstoßen, statt sich zu verdrängen, wie Michael Rothberg es beschreibt, fanden Forschende in 124 Interviews mit Menschen aus der Erinnerungsarbeit selten; häufiger war Konkurrenz ([Arnold & Bischoff 2023](https://doi.org/10.1177/17506980231155562), qualitative Studie).
+
 **Die Stimmen**
 
 - **[[Geistesblitz/Iason Chandrinos — Griechenland unter deutscher Besatzung#Warum der Anfang gefeiert wird und nicht das Ende|Iason Chandrinos]]:** Gefeiert wird der letzte Tag der Einigkeit, und es sei „ziemlich problematisch“, die Erinnerung eines ganzen Jahrzehnts an einem Tag zusammenzufassen.
@@ -153,7 +155,7 @@ Für Deutschland selbst ist die Frage weniger eine nach Bürgerkriegslagern als 
 - **[[Stefan Creuzberger — Geschichtspolitik Deutschland und Russland#Was noch nicht angekommen ist|Stefan Creuzberger]]:** Das Bewusstsein für 27 Millionen sowjetische Tote soll auf Dauer dem für die sechs Millionen ermordeten Juden „vergleichbar“ werden; der Krieg gegen die Ukraine entbinde davon nicht.
 - **[[Georgine Kellermann — Der lange Weg zu mir selbst|Gwendolyn Ann Smith]]** (zitiert): Ein Gedenktag kann aus dem Vergessen entstehen. Drei Jahre nach dem Mord an Chanelle Pickett erinnerte sich kaum noch jemand an sie, „in so kurzer Zeit schon vergessen“; seit 1999 werden jeden 20. November die Namen der getöteten trans Menschen gelesen.
 
-<details><summary>Weitere Stimmen (3)</summary>
+<details><summary>Weitere Stimmen (6)</summary>
 
 - **[[Jens-Christian Wagner — Buchenwald und deutsche Erinnerung#Geschichtsrevisionismus Die Mechanik der Umdeutung|Sascha Schlösser]]** (zitiert): Am Tag der Befreiung Buchenwalds solle man lieber der „blutjungen“ Gefallenen von Gispersleben gedenken, die zum größten Teil der Waffen-SS angehörten.
 - **[[Jens-Christian Wagner — Buchenwald und deutsche Erinnerung#Die Entlastungserzählungen — Ost, West und der Mythos vom Befehlsnotstand|Jens-Christian Wagner]]:** Die Bundesrepublik erzählte von der „kleinen Clique“ und vom Befehlsnotstand und pflegte daneben ihren eigenen Opferdiskurs: Luftkrieg, Flucht, Vertreibung, Teilung.
@@ -162,6 +164,8 @@ Für Deutschland selbst ist die Frage weniger eine nach Bürgerkriegslagern als 
 
 - **[[Götz Aly — Wie konnte das geschehen#Zu viel auf dem Kerbholz|Götz Aly]]:** Er zählt das erste halbe Jahr im Osten zusammen, ermordete Juden, verhungerte Kriegsgefangene, erschossene Zivilisten, „pro Tag 12.000 Nichtkombattanten“, nebeneinander statt gegeneinander.
 - **[[Irina Scherbakowa — Der lange Schatten des Stalinismus#Kruste und Schaum: die Geschichtspolitik|Irina Scherbakowa]]:** Auch Russland hat seine Lücke: Nach dem Preis des Sieges, nach Kriegsgefangenen, Zwangsarbeitern und deportierten Völkern wurde nicht gefragt.
+
+- **[[Benjamin Zachariah und Lutz Raphael — Das postkoloniale Volk#Wessen Tote werden erinnert?|Lutz Raphael]]** (über Benjamin Zachariahs Buch): Wo Zugehörigkeit am richtigen Passwort hängt, gibt es ein Opfervolk und ein Tätervolk; die Deutschen kennten das Wort. Ein Bekenntnis entscheidet, wer mitreden darf, auch im deutschen Erinnerungsstreit, so unsere Nachbesprechung.
 
 </details>
 
@@ -178,6 +182,8 @@ Bei den Opfern selbst sank die Zustimmung zur bedingten Amnestie zwischen 2002/0
 
 Ein Vierteljahrhundert später misst das Reconciliation Barometer: Die Bereitschaft zu vergeben stieg von 55 Prozent (2003) auf 70 Prozent, die Zustimmung zu „vergessen und nach vorn sehen“ fiel von 76 auf 64 Prozent; 82 Prozent halten die Apartheid für ein Verbrechen gegen die Menschlichkeit, unter Weißen 65 Prozent, und 59 Prozent wollen die Täter noch heute angeklagt sehen. Als größtes Hindernis gilt Armut und Ungleichheit, nicht die Vergangenheit ([SA Reconciliation Barometer 2025](https://www.ijr.org.za/home/wp-content/uploads/2025/12/SA-Reconciliation-Barometer-Report-2025.pdf), Umfrage). Vergeben ja, vergessen nein. Was fehlt, ist der Vergleich: Ob Länder mit Wahrheitskommission sich besser versöhnen als solche ohne, lässt sich kaum trennen von dem, was sie sonst unterscheidet.
 
+Für Ruanda hat man die Gacaca-Gerichte auch an der Beziehung zwischen den Gruppen gemessen. Wer teilnahm, erlebte negative Gefühle wie Resignation wieder stärker; zugleich sahen Überlebende und Gefangene die andere Gruppe weniger als gleichförmige Masse ([Rimé u. a. 2011](https://doi.org/10.1002/ejsp.822), Feldstudie mit Kontrollgruppen). 16 befragte Zeuginnen berichteten, vor und nach ihrer Aussage bedroht worden zu sein ([Brounéus 2008](https://doi.org/10.1177/0967010607086823), Interviewstudie), und Überlebende, die teilnahmen, waren danach eher weniger bereit zu vergeben ([Kanyangara u. a. 2014](https://doi.org/10.5964/jspp.v2i1.299), Feldexperiment). Als Definition von Ubuntu dient das Sprichwort *umuntu ngumuntu ngabantu* in den schriftlichen Quellen erst seit 1993 bis 1995, also in den Jahren des Übergangs (so unsere Beobachtung, [Gade 2011](https://doi.org/10.4314/sajpem.v30i3.69578), Quellenstudie). Im Ländervergleich wirken Wahrheitskommissionen allein eher ungünstig auf die Menschenrechtslage (nicht gemessen: Versöhnung), zusammen mit Prozessen und Amnestien günstig ([Olsen u. a. 2010](https://doi.org/10.1093/ijtj/ijq021), Länderstatistik).
+
 **Die Stimmen**
 
 - **[[Ralf K. Wuestenberg — Versoehnung und Amnestie#Was blieb|Ralf K. Wüstenberg]]:** Die Formel „keine Versöhnung ohne Wahrheit“ scheine aufgegangen, die Apartheid habe durch die Täter ein Gesicht bekommen; aber Reparationen und Strafen für die Schweigenden blieben aus.
@@ -186,6 +192,9 @@ Ein Vierteljahrhundert später misst das Reconciliation Barometer: Die Bereitsch
 - **[[Wolfgang Huber — Bonhoeffer und die Wahrheit#Privat, öffentlich und das Erinnern|Wolfgang Huber]]:** In Südafrika gehörten Wahrheit und Versöhnung zusammen, und von dort führt der Weg zurück zu Auschwitz und Buchenwald.
 - **[[Felwine Sarr - Gehoert Afrika die Zukunft#Ubuntu — Mandela und die Rehabilitierung der Utopie|Felwine Sarr]]:** Mandelas Amnestie im Geist von Ubuntu ging weiter als das Völkerrecht ihrer Zeit.
 - **[[Das unsichtbare Netzwerk — Ubuntu#Ein Wort, das uns fehlt|Luc]]:** Tutu trug Ubuntu in die Kommission: Wer den Täter entmenschlicht, entmenschlicht sich selbst.
+
+- **[[Geistesblitz/Anke Graness — Denken in Beziehungen#Wenn es mir nur gut geht, wenn es dir gut geht|Anke Graneß]]:** Eine Gemeinschaft lebt nicht von der Abwesenheit von Konflikten, sondern von der Fähigkeit, sie zu lösen; als Beispiele würden gern Wahrheitskommission und Gacaca angeführt, beide stünden aber, gerade die Wahrheitskommission, stark in der Kontroverse.
+- **[[Kultur/Ruanda — Land der Frauen#Fünfter Teil — Vergeben, weil man muss|Immaculée]]** (Ruanda): „Wir müssen miteinander auskommen, weil wir so arm sind. Wir vergeben, weil wir vergeben müssen.“
 
 > [!question] Die Reibung
 > Die Gesellschaft vergibt mehr als früher und will zugleich weniger vergessen; die Opfer, denen die Kommission eine Stimme gab, wurden mit den Jahren skeptischer. *Versöhnt die Wahrheit ein Land, auch wenn sie den Einzelnen, der sie erzählt, nicht heilt, und reicht das?*
@@ -208,6 +217,8 @@ Ein Vierteljahrhundert später misst das Reconciliation Barometer: Die Bereitsch
 | 17.11.2026 | [[Ralf K. Wuestenberg — Versoehnung und Amnestie#Hat die Wahrheit versöhnt?\|Wüstenberg — Wahrheit gegen Straffreiheit]] | Eröffnet die fünfte Frage: Gibson 2004 (truth acceptance), Backer 2010 (Opfer-Panel), Stein u. a. 2008, Reconciliation Barometer 2025 (vergeben 55→70 %, vergessen 76→64 %). Tagesnote Buß- und Bettag |
 | 20.11.2026 | [[Georgine Kellermann — Der lange Weg zu mir selbst\|Georgine Kellermann — Der lange Weg zu mir selbst]] | Stimme ohne Nachbesprechung: Gwendolyn Ann Smith und der Transgender Day of Remembrance, Gedenken gegen das Vergessen (Tagesnote 20.11.) |
 | 08.12.2026 | [[Denker/Shida Bazyar — Die Luecken#Das Lager im Wald und der Stein vor der Tür\|Shida Bazyar — Die Lücken]] | Schützt Erinnerung vor der eigenen Haustür? Stolpersteine und Wahlverhalten (Turkoglu u. a. 2023), Stolpersteine im Experiment (Ruipérez Núñez & Sauter 2025), Familienbilder genauer (MEMO II 2019, Rees u. a. 2021) · neu Bazyar |
+| 14.12.2026 | [[Benjamin Zachariah und Lutz Raphael — Das postkoloniale Volk#Wessen Tote werden erinnert?\|Zachariah und Raphael — Das postkoloniale Volk]] | Wessen Tote werden erinnert? Herero und Nama: Gemeinsame Erklärung 2021 nicht unterzeichnet (Witbooi 12/2026), Bundestag 14.10.2026, Klage seit 2023, Feiertag 28. Mai; Gedenkstättenkonzeption 2025 und Anhörung (Botmann, Wildt); Moses 2021, Miller 2024, Arnold & Bischoff 2023 (Tagesnote Tag gegen Kolonialismus) |
+| 14.12.2026 | [[Geistesblitz/Anke Graness — Denken in Beziehungen#Versöhnt die Wahrheit?\|Anke Graneß — Denken in Beziehungen]] | Versöhnt die Wahrheit? Ruanda: Gacaca und die Beziehung zwischen den Gruppen (Rimé u. a. 2011), Zeuginnen (Brounéus 2008), Vergebung (Kanyangara u. a. 2014); Ubuntu als Definition erst ab 1993 (Gade 2011); Kommission allein vs. mit Prozessen (Olsen u. a. 2010) |
 
 ---
 
