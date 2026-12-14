@@ -31,6 +31,14 @@ Drei, vier Sätze: was, woher, wozu.
 Die erste Note ist die große. Die Bestands-Notes werden über die Karte nach vorn geholt, nicht über ein
 hochgesetztes `aktualisiert:`.
 
+## 2026-12-14 · Internationaler Tag gegen Kolonialismus
+
+Am 14. Dezember 1960 beschloss die Generalversammlung der Vereinten Nationen, dass jedes Volk ein Recht auf Unabhängigkeit hat: 89 Staaten stimmten dafür, keiner dagegen, neun enthielten sich, darunter Frankreich, Großbritannien, Belgien und die USA. 1945 hatte fast ein Drittel der Menschheit in abhängigen Gebieten gelebt, heute sind es weniger als zwei Millionen Menschen. Seit 2025 ist der Jahrestag ein Gedenktag der Vereinten Nationen, heute wird er zum zweiten Mal begangen. Er fragt, was bleibt, wenn die Fahnen gewechselt haben: in der Sprache, im Denken, im eigenen Kopf.
+
+- [[Ngugi wa Thiongo — Decolonizing the American University]]
+- [[Silvia Rivera Cusicanqui — Dekolonisierung und lo Chixi]]
+- [[Felwine Sarr - Gehoert Afrika die Zukunft]]
+
 ## 2026-12-12 · Tag der Neutralität und Tag der allgemeinen Gesundheitsversorgung
 
 Zwei Tage der Vereinten Nationen fallen auf den 12. Dezember. Den Tag der Neutralität beschloss die Generalversammlung 2017 auf Antrag Turkmenistans, das an einem 12. Dezember, 1995, als neutral anerkannt worden war; die erste völkerrechtliche Anerkennung einer dauernden Neutralität aber bekam 1815 die Schweiz, und der Historiker Marco Jorio erzählt, wie sie zwei Jahre darum bat und feilschte, bevor die Großmächte sie gewährten. Am selben Datum forderte die Generalversammlung 2012, dass jeder Mensch Zugang zu guter, bezahlbarer Behandlung bekommt; seit 2017 ist es der Tag der allgemeinen Gesundheitsversorgung, Motto 2026: bezahlbare Versorgung, hier und jetzt. Wie weit der Weg dahin sein kann, zeigt ein Zug, der seit 1994 durch Südafrika dorthin fährt, wo der Arzt fehlt oder zu teuer ist.
