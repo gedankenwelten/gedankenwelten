@@ -343,6 +343,10 @@ Dieselben Belege, andere Frage: Anderl fragt, was die Bequemlichkeit der Maschin
 
 Suleyman greift Claudes Verfassung an und legt ein eigenes Trainingshandbuch vor („a tool, not a person“). Simanowskis Einwand vom Wertexport gilt für beide Dokumente.
 
+### → [[Geistesblitz/Anke Graness — Denken in Beziehungen|Anke Graneß — Denken in Beziehungen]]
+
+Bei Anke Graneß steht der *Phaidros* neben Shawn Wilson und Davi Kopenawa, die sie als Skeptiker des Buchs liest und die ihre Skepsis doch in Büchern niedergelegt haben; Simanowskis Satz, dass erst das Aufgeschriebene Abstand und kritisches Denken möglich macht, ist das Gegengewicht.
+
 ---
 
 ## Weiterdenken

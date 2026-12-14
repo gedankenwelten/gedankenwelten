@@ -22,6 +22,30 @@ Die Gedankenwelten (luc)
 
 *Alles fließt — auch eine Gedankenwelt. Hier sammelt sich, was zuletzt entstanden ist.*
 
+### Geistesblitz
+
+> **14.12.** — [[Geistesblitz/Anke Graness — Denken in Beziehungen|Anke Graneß — Denken in Beziehungen]]
+>
+> Ein Mensch ist ein Mensch durch andere Menschen: Anke Graneß fragt, was aus der Philosophie wird, wenn zuerst die Beziehung da ist und dann erst das Ding.
+
+> **13.12.** — [[Geistesblitz/Susan Benesch und Cathy Buerger — Wie aus Worten Gewalt wird|Susan Benesch und Cathy Buerger — Wie aus Worten Gewalt wird]]
+>
+> Hetze wirkt wie Benzin, das Tropfen für Tropfen verteilt wird, bis ein Funke reicht. Zwei Forscherinnen über das, was Worte mit Gewalt zu tun haben, und was Gegenrede vermag.
+
+> **13.12.** — [[Geistesblitz/Sven Koerner — Die naechsten 1000 Tage|Sven Körner — Die nächsten 1000 Tage]]
+>
+> Kein Voodoo, nur viel Mathe: Ein KI-Unternehmer aus Karlsruhe über Graphen und Statistik, den Hammer, den Europa anders halten soll, und die Bienen, die woanders hinfliegen.
+
+> **13.12.** — [[Geistesblitz/ARTE — ADHS Ein Leben voller Huerden|ARTE Psycho — ADHS: Ein Leben voller Hürden]]
+>
+> Zwanzigtausendmal gehört, du bist falsch: Drei Menschen mit ADHS erzählen, wie spät ein Name für ihr Anderssein kam, und zwei Fachleute ordnen ein, was er erklärt und was nicht.
+
+> **12.12.** — [[Geistesblitz/Marco Jorio — Wie die Schweiz neutral wurde|Marco Jorio — Wie die Schweiz neutral wurde]]
+>
+> Die Schweizer Neutralität wurde 1815 nicht verordnet. Der Historiker Marco Jorio erzählt, wie ein zerstrittenes Land zwei Jahre um sie bat und feilschte und dafür zuerst in den Krieg ziehen musste.
+
+> → *1 weitere in* [[Geistesblitz]]
+
 ### Zeitgeist
 
 > **13.12.** — [[Zeitgeist/Der Entscheidende Punkt — Siegmund wird Ministerpraesident|Der Entscheidende Punkt — Siegmund wird Ministerpräsident]]
@@ -69,28 +93,6 @@ Die Gedankenwelten (luc)
 > Ein Parkplatz, der zu groß ist für das Dorf, und niemand fragt, warum. Shida Bazyar erzählt, wer in einem Ort fehlt und wie das Schweigen auch die erreicht, die später kommen.
 
 > → *4 weitere in* [[Denker]]
-
-### Geistesblitz
-
-> **13.12.** — [[Geistesblitz/Susan Benesch und Cathy Buerger — Wie aus Worten Gewalt wird|Susan Benesch und Cathy Buerger — Wie aus Worten Gewalt wird]]
->
-> Hetze wirkt wie Benzin, das Tropfen für Tropfen verteilt wird, bis ein Funke reicht. Zwei Forscherinnen über das, was Worte mit Gewalt zu tun haben, und was Gegenrede vermag.
-
-> **13.12.** — [[Geistesblitz/Sven Koerner — Die naechsten 1000 Tage|Sven Körner — Die nächsten 1000 Tage]]
->
-> Kein Voodoo, nur viel Mathe: Ein KI-Unternehmer aus Karlsruhe über Graphen und Statistik, den Hammer, den Europa anders halten soll, und die Bienen, die woanders hinfliegen.
-
-> **13.12.** — [[Geistesblitz/ARTE — ADHS Ein Leben voller Huerden|ARTE Psycho — ADHS: Ein Leben voller Hürden]]
->
-> Zwanzigtausendmal gehört, du bist falsch: Drei Menschen mit ADHS erzählen, wie spät ein Name für ihr Anderssein kam, und zwei Fachleute ordnen ein, was er erklärt und was nicht.
-
-> **12.12.** — [[Geistesblitz/Marco Jorio — Wie die Schweiz neutral wurde|Marco Jorio — Wie die Schweiz neutral wurde]]
->
-> Die Schweizer Neutralität wurde 1815 nicht verordnet. Der Historiker Marco Jorio erzählt, wie ein zerstrittenes Land zwei Jahre um sie bat und feilschte und dafür zuerst in den Krieg ziehen musste.
-
-> **09.12.** — [[Geistesblitz/ARD History — Tot in Stasi-Haft, Matthias Domaschk|ARD History — Tot in Stasi-Haft. Was geschah mit Matthias Domaschk?]]
->
-> Ein junger Mann aus Jena steigt 1981 in den Zug zu einer Geburtstagsfeier und kommt nicht an. Zwei Tage später ist er tot, in der Untersuchungshaft der Stasi. Ob er sich das Leben nahm oder getötet wurde, ist bis heute offen.
 
 ### Panorama
 

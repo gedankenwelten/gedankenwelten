@@ -301,6 +301,10 @@ Shivas kapitalistisches Patriarchat und die Zerstörung weiblicher Subsistenz tr
 
 Der Härtetest ihrer These, dass die koloniale Wunde in den Köpfen weiterlebt — und ein Beispiel für die feinere Form des Ausschlusses: Frauen war der Pan Yard nicht verboten, das *Instrument* schon. Sie durften bewirten, beschützen, Fahnen schwingen. Und in Toronto halten Eltern ihre Töchter noch heute fern, gemessen an einem Trinidad, das es nicht mehr gibt.
 
+### → [[Geistesblitz/Anke Graness — Denken in Beziehungen|Anke Graneß — Denken in Beziehungen]]
+
+Graneß zeigt die ethische Seite von Ubuntu und Utu an einem Begrüßungsritual der Shona aus einem Text Mĩcere Gĩthae Mũgos („Mir geht es nur gut, wenn es dir auch gut geht“); Dangarembga nennt sie nicht, die Nähe zu deren Wohlsein statt Harmonie ist unsere Einordnung.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

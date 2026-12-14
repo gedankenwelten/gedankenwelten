@@ -5,8 +5,8 @@
  "pfade": [
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
-   "leser": 141,
-   "aufrufe": 154
+   "leser": 142,
+   "aufrufe": 155
   },
   {
    "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -60,8 +60,8 @@
   },
   {
    "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-   "leser": 20,
-   "aufrufe": 21
+   "leser": 21,
+   "aufrufe": 22
   },
   {
    "pfad": "/DenkerVita/Jan-Keno-Janssen",
@@ -111,7 +111,7 @@
   {
    "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
    "leser": 11,
-   "aufrufe": 14
+   "aufrufe": 13
   },
   {
    "pfad": "/DenkerVita/Giulia-Enders",
@@ -310,8 +310,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 51,
-     "aufrufe": 56
+     "leser": 52,
+     "aufrufe": 57
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -354,13 +354,13 @@
      "aufrufe": 10
     },
     {
-     "pfad": "/DenkerVita/Mark-Reicher",
+     "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
      "leser": 8,
-     "aufrufe": 8
+     "aufrufe": 9
     },
     {
-     "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-     "leser": 7,
+     "pfad": "/DenkerVita/Mark-Reicher",
+     "leser": 8,
      "aufrufe": 8
     },
     {
@@ -615,8 +615,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 141,
-     "aufrufe": 154
+     "leser": 142,
+     "aufrufe": 155
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -670,8 +670,8 @@
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-     "leser": 20,
-     "aufrufe": 21
+     "leser": 21,
+     "aufrufe": 22
     },
     {
      "pfad": "/DenkerVita/Jan-Keno-Janssen",
@@ -721,7 +721,7 @@
     {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
      "leser": 11,
-     "aufrufe": 14
+     "aufrufe": 13
     },
     {
      "pfad": "/DenkerVita/Giulia-Enders",
@@ -940,8 +940,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 141,
-     "aufrufe": 154
+     "leser": 142,
+     "aufrufe": 155
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
@@ -965,8 +965,8 @@
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-     "leser": 82,
-     "aufrufe": 90
+     "leser": 83,
+     "aufrufe": 91
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
@@ -1245,8 +1245,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 141,
-     "aufrufe": 154
+     "leser": 142,
+     "aufrufe": 155
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
@@ -1270,8 +1270,8 @@
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-     "leser": 82,
-     "aufrufe": 90
+     "leser": 83,
+     "aufrufe": 91
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
@@ -1530,8 +1530,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 126,
-     "aufrufe": 126
+     "leser": 127,
+     "aufrufe": 127
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -1584,12 +1584,12 @@
      "aufrufe": 17
     },
     {
-     "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
-     "leser": 15,
-     "aufrufe": 15
+     "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
+     "leser": 16,
+     "aufrufe": 16
     },
     {
-     "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
+     "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
      "leser": 15,
      "aufrufe": 15
     },

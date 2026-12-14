@@ -125,6 +125,9 @@ viele Zentren gleichberechtigt nebeneinander bestehen.
 - [[DenkerVita/Suraj Yengde|Suraj Yengde]] — Dalit-Black-Brücke; verbindet Kaste und Rasse und erfüllt Ngũgĩs Auftrag, afroamerikanische Geschichte als „unsere" zu lesen.
 - [[DenkerVita/Maria Kalesnikava|Maria Kalesnikava]] — Er schrieb im Gefängnis auf Toilettenpapier, sie sang in der Zelle die Habanera, als sie nicht Flöte spielen durfte: zwei, die erfahren haben, dass ein Regime die Kunst fürchtet, weil sie im Gedächtnis weiterlebt.
 
+- [[DenkerVita/Davi Kopenawa|Davi Kopenawa]] — Auch er trägt einen christlichen Namen, Davi, von Missionaren gegeben, und daneben den, den ihm nach seiner Erzählung die Geister der kopena-Wespen gaben; wo Ngũgĩ die Sprache die Gedächtnisbank eines Volkes nennt, verankert Kopenawa die Worte der Vorfahren im Gedächtnis und ließ sie doch aufschreiben, um gehört zu werden.
+- [[DenkerVita/Micere Mugo|Mĩcere Gĩthae Mũgo]] — Mit ihr schrieb er das Stück *The Trial of Dedan Kimathi* (1976); auch sie musste Kenia verlassen, nach dem Putschversuch von 1982, und lehrte in Simbabwe und den USA mündliche Dichtung als eigenen Ort des Wissens.
+
 ## Gedankenwelten-Notes
 
 - [[Ngugi wa Thiongo — Decolonizing the American University]]

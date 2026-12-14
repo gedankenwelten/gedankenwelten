@@ -271,6 +271,10 @@ Dass der Kolonialismus nach Europa zurückkehrt, sah schon Arendt 1951, und mit 
 
 Was Mbembe die überlebende Apartheid nennt, ein ungleicher Zugang zu Ressourcen, der geblieben ist, hat in der Nordkap-Provinz die Gestalt eines Bahnsteigs, auf dem Menschen eine Nacht lang auf den Augenarzt warten. Der Gesundheitszug, den Desmond Tutu den Zug der Hoffnung nannte, ist zugleich ein Gelingen; Mbembes Befund und dieses Gelingen stehen dort nebeneinander (unsere Einordnung).
 
+### → [[Geistesblitz/Anke Graness — Denken in Beziehungen|Anke Graneß — Denken in Beziehungen]]
+
+Was Mbembe aus Kamerun erzählt, dass das Sein mit anderen dem Sein für sich vorausging, nennt Anke Graneß relationale Ontologie und findet es in Afrika, den Amerikas und bei den Māori, als Denken, das bis heute weiterentwickelt wird und nicht als Vorgeschichte gilt.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

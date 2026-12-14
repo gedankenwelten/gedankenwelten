@@ -6739,3 +6739,16 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Leitfaden** | [Dangerous Speech: A Practical Guide](https://dangerousspeech.org/guide/) — Grundlage der Nachbesprechung zu Milwaukee |
 | **Milwaukee, Dez. 2026** | [USA Today über Yahoo](https://www.yahoo.com/news/us/article/milwaukee-islamic-center-shooting-david-alston-kaiden-fitterer-gunman-identified-152026428.html) · [AP über ABC7](https://abc7news.com/story/milwaukee-mosque-urges-members-not-give-fear-opens-doors-day-deadly-attack/20154309/) · [Newsweek über Yahoo](https://www.yahoo.com/news/us/articles/jake-lang-detained-truck-hits-015216353.html) · [Mother Jones](https://www.motherjones.com/politics/2026/12/milwaukee-islamic-dawah-center-mosque-shooting-islamophobia-trump-cruz-reitz-loomer-lang-dangerous-rhetoric/) · [Telegraph über Yahoo](https://www.yahoo.com/news/us/articles/milwaukee-gunman-cited-britain-rape-123104768.html) |
 
+## Anke Graneß — Denken in Beziehungen (Antrittsvorlesung, Universität Hildesheim, 17.12.2025)
+
+| | |
+|---|---|
+| **Video** | [Denken in Beziehungen: Relationale Ontologien und Epistemologien aus Afrika, den Amerikas und der Māori-Philosophie](https://www.youtube.com/watch?v=2Pvh0VBMzwM) — Kanal GloPhi, 1:01 h |
+| **Ankündigung** | [Universität Hildesheim, GloPhi](https://www.uni-hildesheim.de/glophi/2025/11/18/denken-in-beziehungen/) |
+| **Notiz** | [[Geistesblitz/Anke Graness — Denken in Beziehungen]] |
+| **DenkerVita** | [[DenkerVita/Anke Graness]] · [[DenkerVita/Carl Mika]] · [[DenkerVita/Shawn Wilson]] · [[DenkerVita/Davi Kopenawa]] · [[DenkerVita/Micere Mugo]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Granes_Relationale_Ontologien_Transkript.txt` (YouTube-Untertitel, deutsch, Abdeckung bis zum Ende) · Begrüßung durch Dekan und Vizepräsidentin bis 10:47 |
+| **Mika** | [Mika 2019, „When ‚water‘ meets its limits“](https://dutkansearvi.fi/wp-content/uploads/2020/02/Dutkansearvi-Vol3Issue2-Carl-Mika.pdf) — Quelle von „Any idea is not my own“ |
+| **Anlass** | [UN-Seite zum Internationalen Tag gegen Kolonialismus](https://www.un.org/en/observances/anti-colonialism-day) · [Resolution 1514 (XV)](https://docs.un.org/en/a/res/1514(xv)) |
+
+

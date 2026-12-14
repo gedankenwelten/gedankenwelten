@@ -323,6 +323,10 @@ Prashads Satz, unfrei mache „nicht der eigene Geist, sondern die Strukturen da
 
 *Plusvalía simbólica* in der Karibik: Die Steelpan kam über Öl-Sponsoring, eine hellere Mittelschicht und Wahlkampfgelder in die Mitte der Gesellschaft — Amoco übernahm die Renegades 1970 als Antwort auf Black Power. Zugleich ist das Instrument selbst ein Ch'ixi-Fall: Widerstandsartefakt und Nationalsymbol, gefleckt, ohne Synthese.
 
+### → [[Geistesblitz/Anke Graness — Denken in Beziehungen|Anke Graneß — Denken in Beziehungen]]
+
+Anke Graneß sucht die Form, in der eine Philosophiegeschichte mündliche, autorlose Traditionen aufnehmen kann, und nimmt selbst den Vorwurf vorweg, sie in einen europäischen Rahmen zu zwingen; mit Rivera Cusicanquis symbolischem Mehrwert gelesen, wird dieser Vorwurf schärfer (unsere Einordnung).
+
 ---
 
 ## Weiterdenken
