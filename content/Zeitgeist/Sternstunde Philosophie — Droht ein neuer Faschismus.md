@@ -282,3 +282,7 @@ Skenderovics Faschisierungsbegriff, ausgebaut von einem Kritischen Theoretiker: 
 ### → [[Zeitgeist/Christian Goeschel — Mussolini und Hitler#Vergleichen heißt nicht gleichsetzen|Christian Goeschel — Mussolini und Hitler]]
 
 Der Historiker Christian Goeschel steht auf der anderen Seite der Analogie-Frage: „Vergleichen ist nicht dasselbe wie Gleichsetzung.“ Man könne die AfD mit den italienischen Faschisten und den Nationalsozialisten vergleichen, ohne sie gleichzusetzen; Ernst Nolte habe diese Grenze im Historikerstreit verwischt. Über Meloni urteilt er milder als seine Gastgeberin, und den größten Unterschied zur Zwischenkriegszeit sieht er darin, dass heutige Rechtspopulisten gewählt werden.
+
+### → [[Benjamin Zachariah und Lutz Raphael — Das postkoloniale Volk]]
+
+Benjamin Zachariah sieht zwischen Postlinker und neuer Rechter Familienähnlichkeiten. Redeckers „Es gibt keinen linken Faschismus“ ist der Einwand dagegen, mit demselben Maßstab: den universalistischen Werten der Linken.

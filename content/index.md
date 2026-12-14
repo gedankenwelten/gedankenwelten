@@ -22,6 +22,30 @@ Die Gedankenwelten (luc)
 
 *Alles fließt — auch eine Gedankenwelt. Hier sammelt sich, was zuletzt entstanden ist.*
 
+### Zeitgeist
+
+> **14.12.** — [[Zeitgeist/Benjamin Zachariah und Lutz Raphael — Das postkoloniale Volk|Benjamin Zachariah und Lutz Raphael — Das postkoloniale Volk]]
+>
+> Postkoloniales Denken, sagt Benjamin Zachariah, kehrt zu einer alten Figur zurück: dem Volk, zusammengehalten durch vererbtes Leid. Seine Streitschrift, vorgestellt von Lutz Raphael, und der Widerspruch aus dem Saal.
+
+> **13.12.** — [[Zeitgeist/Der Entscheidende Punkt — Siegmund wird Ministerpraesident|Der Entscheidende Punkt — Siegmund wird Ministerpräsident]]
+>
+> Am Abend, an dem der erste AfD-Ministerpräsident gewählt ist, streitet eine Runde darüber, ob Regieren eine Partei entzaubert oder ihr nur eine neue Bühne für die Opferrolle gibt.
+
+> **13.12.** — [[Zeitgeist/Maja Goepel — Wieso nur die Reichen reicher werden|Maja Göpel — Wieso nur die Reichen reicher werden]]
+>
+> Geld ist eine Beziehung, die wir selbst gestiftet haben. Maja Göpel fragt, wie aus der Erfindung, die der Wirtschaft dienen sollte, ein Herr wurde, der den Staaten sagt, was sie dürfen.
+
+> **13.12.** — [[Zeitgeist/ARTE — Machtwechsel in Osteuropa|ARTE — Machtwechsel in Osteuropa, mit Steinen oder Stimmzetteln?]]
+>
+> Drei Länder, drei junge Protestbewegungen: In Albanien fliegen Steine, in Serbien hat eine Studierendenliste die Wahl gewonnen, in Georgien ist der Protest nach zwei Jahren Repression kleiner geworden.
+
+> **13.12.** — [[Zeitgeist/Helen Keller — Voelkerrecht zahnloser Tiger|Helen Keller — Völkerrecht: Ein zahnloser Tiger?]]
+>
+> Wer den Tod des Völkerrechts ausruft, hilft denen, die es brechen. Für die Völkerrechtlerin Helen Keller gehört das Fehlen einer Weltpolizei zum Wesen dieser Ordnung, und sie wirkt trotzdem.
+
+> → *8 weitere in* [[Zeitgeist]]
+
 ### Geistesblitz
 
 > **14.12.** — [[Geistesblitz/Anke Graness — Denken in Beziehungen|Anke Graneß — Denken in Beziehungen]]
@@ -45,30 +69,6 @@ Die Gedankenwelten (luc)
 > Die Schweizer Neutralität wurde 1815 nicht verordnet. Der Historiker Marco Jorio erzählt, wie ein zerstrittenes Land zwei Jahre um sie bat und feilschte und dafür zuerst in den Krieg ziehen musste.
 
 > → *1 weitere in* [[Geistesblitz]]
-
-### Zeitgeist
-
-> **13.12.** — [[Zeitgeist/Der Entscheidende Punkt — Siegmund wird Ministerpraesident|Der Entscheidende Punkt — Siegmund wird Ministerpräsident]]
->
-> Am Abend, an dem der erste AfD-Ministerpräsident gewählt ist, streitet eine Runde darüber, ob Regieren eine Partei entzaubert oder ihr nur eine neue Bühne für die Opferrolle gibt.
-
-> **13.12.** — [[Zeitgeist/Maja Goepel — Wieso nur die Reichen reicher werden|Maja Göpel — Wieso nur die Reichen reicher werden]]
->
-> Geld ist eine Beziehung, die wir selbst gestiftet haben. Maja Göpel fragt, wie aus der Erfindung, die der Wirtschaft dienen sollte, ein Herr wurde, der den Staaten sagt, was sie dürfen.
-
-> **13.12.** — [[Zeitgeist/ARTE — Machtwechsel in Osteuropa|ARTE — Machtwechsel in Osteuropa, mit Steinen oder Stimmzetteln?]]
->
-> Drei Länder, drei junge Protestbewegungen: In Albanien fliegen Steine, in Serbien hat eine Studierendenliste die Wahl gewonnen, in Georgien ist der Protest nach zwei Jahren Repression kleiner geworden.
-
-> **13.12.** — [[Zeitgeist/Helen Keller — Voelkerrecht zahnloser Tiger|Helen Keller — Völkerrecht: Ein zahnloser Tiger?]]
->
-> Wer den Tod des Völkerrechts ausruft, hilft denen, die es brechen. Für die Völkerrechtlerin Helen Keller gehört das Fehlen einer Weltpolizei zum Wesen dieser Ordnung, und sie wirkt trotzdem.
-
-> **13.12.** — [[Zeitgeist/Stremlau und Goepel — Investieren NEU DENKEN|Silke Stremlau & Maja Göpel — Investieren NEU DENKEN]]
->
-> Geld ist niemals neutral, es wirkt, je nachdem, wofür man es einsetzt. Silke Stremlau und Maja Göpel fragen, warum Geld für den Umbau da wäre und trotzdem nicht dorthin fließt.
-
-> → *7 weitere in* [[Zeitgeist]]
 
 ### Denker
 

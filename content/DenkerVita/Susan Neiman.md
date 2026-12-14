@@ -105,3 +105,4 @@ Auch *Links ≠ woke* fand neben viel Zustimmung (Fintan O'Toole) scharfe Kritik
 
 - [[Susan Neiman — Nennen wir es boese]]
 - [[Adorno und Becker — Erziehung zur Muendigkeit#Die Gegenstimme Susan Neiman|Adorno und Becker — Erziehung zur Mündigkeit]] — Neiman als Gegenstimme: Erwachsen werden heißt, mit dem Riss zwischen Sein und Sollen zu leben
+- [[Benjamin Zachariah und Lutz Raphael — Das postkoloniale Volk]] — moderiert am Einstein Forum (15.06.2026) die Vorstellung von Zachariahs *The Postcolonial Volk* und meldet sich selbst zu Wort: zum Antisemitismus, der nach soziologischen Studien steige, wenn die Gewalt in Israel steigt, und zu den religiösen Fundamentalisten, die in Israel mitregieren

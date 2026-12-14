@@ -798,6 +798,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Edi Rama|Edi Rama]]** — Maler und albanischer Politiker, Bürgermeister von Tirana (2000–2011), seit 2013 Ministerpräsident; strich die Plattenbauten der Hauptstadt bunt an, will Albanien ohne Plan B in die EU führen und steht seit 2026 einer Protestbewegung gegenüber, die seinen Rücktritt fordert
 
+**[[DenkerVita/Lutz Raphael|Lutz Raphael]]** — Historiker (Trier), Leibniz-Preisträger 2013, erzählt die Deindustrialisierung Westeuropas als Gesellschaftsgeschichte und schrieb über die Annales-Schule und Europa 1914–1945
+
 **[[DenkerVita/Benjamin Rathgeber|Benjamin Rathgeber]]** — Technikphilosoph mit Schwerpunkt KI an der Hochschule für Philosophie München, Leiter des Instituts für naturwissenschaftliche Grenzfragen; Autonomie heißt sich selbst bestimmen, Automatisierung von selbst ablaufen
 
 **[[DenkerVita/Hedwig Richter|Hedwig Richter]]** — Historikerin, Professorin für Neuere und Neueste Geschichte an der Universität der Bundeswehr München (seit 2020, vorher Hamburger Institut für Sozialforschung); *Moderne Wahlen* (2017), *Demokratie. Eine deutsche Affäre* (2020, in der Zunft heftig umstritten), *Demokratie und Revolution* (2024, mit Bernd Ulrich); erzählt Demokratiegeschichte über Wahllokal, Körper und Reformen statt über Barrikaden
@@ -1083,6 +1085,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Yonatan Zeigen|Yonatan Zeigen]]** — israelischer Friedensaktivist, Sozialarbeiter & Mediator; Sohn der am 7.10.2023 ermordeten Vivian Silver; kandidiert für die jüdisch-arabische Partei *Makom Lekulanu*; „der 7. Oktober war kein Anfang, sondern ein Ergebnis“ — Trauer ohne Rache
 
 ## Z
+
+**[[DenkerVita/Benjamin Zachariah|Benjamin Zachariah]]** — Historiker (Südasien, Nationalismus, globaler Faschismus), kritisiert in *The Postcolonial Volk* das postkoloniale Denken von links als Rückkehr völkischer Zugehörigkeit
 
 **[[DenkerVita/Katharina Zweig|Katharina Zweig]]** — Informatikerin (Algorithm Accountability Lab, RPTU Kaiserslautern-Landau), Gestalterin des Studiengangs Sozioinformatik, Enquete-Kommission KI; Sprachmodelle erzeugen „intelligible Texturen“, Texte, die nach Nachdenken aussehen; aus Reasoning im Benchmark wurde Thinking im Marketing
 

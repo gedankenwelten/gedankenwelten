@@ -362,6 +362,10 @@ Am Abend des Dreiergipfels von Shenzhen hält der Militärökonom schon das Rede
 
 Die Frage nach dem hybriden Krieg in einem neutralen Land: Strack-Zimmermann fürchtet in Zürich, die Gesellschaft fliege eher auseinander, als dass eine Rakete einschlage, Maja Riniker erzählt von den finnischen Resilienzkursen, und Georg Häsler nennt die Schweiz mit ihren Stromnetzknoten und Rechenzentren eine ungeschützte „Herzkammer“ Europas.
 
+### → [[Benjamin Zachariah und Lutz Raphael — Das postkoloniale Volk]]
+
+Zur Frage „Warum hört der Globale Süden zu?“: Benjamin Zachariahs Buch beschreibt, so Lutz Raphaels Vorstellung am Einstein Forum, die Bühne, auf der Regierungen von Russland bis Indien die Sprache der Dekolonisierung gegen westliche Kritik und gegen eigene Kritiker wenden. Putin nennt Lutz Raphael ihren „rüdesten Vertreter“.
+
 ---
 
 ## Weiterdenken

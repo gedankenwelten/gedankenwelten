@@ -294,3 +294,6 @@ Dasselbe Format, die Gegenstimme. Neiman will, dass die Linke wieder „böse“
 
 Auf dem re:publica-Panel sagt der Pianist Igor Levit, sein Leben als Jude in Deutschland sei in den letzten zweieinhalb Jahren schlechter geworden, „Punkt“: Zum Antisemitismus von rechts seien der radikale Islamismus und groteske Koalitionen früherer Weggefährten unter Mullah-Flaggen gekommen. Das ist die Erfahrung zu dem Milieu, das Potter recherchiert hat.
 
+### → [[Benjamin Zachariah und Lutz Raphael — Das postkoloniale Volk]]
+
+Was Potter an Gruppen und Campussen beobachtet, leitet der Historiker Benjamin Zachariah aus der Ideengeschichte her, bis zur Sowjetunion, die sich mit jeder nationalistischen Befreiungsbewegung verbündete. Ob der Gebrauch aus der Theorie folgt, bleibt bei beiden offen.

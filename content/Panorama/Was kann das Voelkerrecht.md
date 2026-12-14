@@ -313,6 +313,10 @@ Bota und Scherbakowa halten die Abschreckungsthese aus der Praxis dagegen: Memor
 
 Der UN-Sonderberater Adama Dieng warnte vor einem Völkermord an den Rohingya und hörte im Sicherheitsrat, er übertreibe; im Bundestag erzählt im Januar 2019, sieben Jahre vor dem Urteil, das hier unter „Wann ist es Völkermord?“ steht.
 
+### → [[Benjamin Zachariah und Lutz Raphael — Das postkoloniale Volk]]
+
+Zur Frage „Ist es Siegerjustiz?“: Benjamin Zachariahs Buch, wie Lutz Raphael es am Einstein Forum vorstellt, sieht in Radhabinod Pal, dem Richter, der in Tokio als Einziger für Freispruch stimmte, einen Bezugspunkt postkolonialer Völkerrechtstheorie, die den Vorwurf als Werkzeug gegen die liberale Ordnung wendet.
+
 ---
 
 ## Weiterdenken

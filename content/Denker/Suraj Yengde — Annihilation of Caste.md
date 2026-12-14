@@ -234,6 +234,10 @@ Ein produktiver Widerspruch. Yengde und Ambedkar bestehen darauf, dass die Zerst
 
 Dieselbe Kränkung, anderes System: Was bei Yengde als Sünde gilt — dass ein Unberührbarer denkt —, formuliert Akala als „das Recht, intelligent zu sein", das man Jugendlichen aus bestimmten Vierteln nirgends ausdrücklich abspricht und darum auch nirgends bestreiten kann. Sein Wu-Tang-Beispiel ist zugleich der Ursprung jenes „Harlem-Moments", den Yengde für die Dalits reklamiert.
 
+### → [[Benjamin Zachariah und Lutz Raphael — Das postkoloniale Volk]]
+
+Benjamin Zachariah beklagt, dass unter dem Wort Kultur die Kritik an Glaubenspraxis und Vorurteil verloren geht, und nennt den Hindunationalismus faschistisch. Ambedkars Dynamit gegen die Shastras ist diese Kritik, aus eigenen, nicht aus europäischen Quellen, so unsere Brücke.
+
 ---
 
 ## Weiterdenken
