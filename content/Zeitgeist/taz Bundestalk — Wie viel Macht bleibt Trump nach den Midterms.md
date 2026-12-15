@@ -619,6 +619,10 @@ Zwei Tage nach dieser Runde macht Trump den Mann, den Pickert nennt, zum Stabsch
 
 Was die Abstimmungen in Missouri, Nevada und Virginia vor dem Hintergrund von Dobbs bedeuten und wie sie zu einer Warnung vom Juli passen, erzählt die Navidi-Note.
 
+### → [[Zeitgeist/ARTE Mit offenen Karten — Trumps Wirtschaftspolitik|ARTE Mit offenen Karten — Trumps Wirtschaftspolitik]]
+
+Pickerts Beobachtung, dass gute Daten bei den Leuten nicht ankommen, lässt sich dort nachrechnen: Das Prognosemodell des Ökonomen Ray Fair sah aus Wachstum und Inflation ein Patt voraus, die Demokraten bekamen rund 57 Prozent.
+
 ---
 
 ## Weiterdenken

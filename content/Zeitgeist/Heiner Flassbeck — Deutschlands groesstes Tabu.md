@@ -249,6 +249,10 @@ Höfgen führt Flassbecks antizyklisches Kernargument am konkreten Streitfall vo
 
 Höfgen zieht dieselbe Saldenmechanik, mit der Flassbeck hier arbeitet, gegen einen ungewohnten Gegner: nicht gegen einen Sparpolitiker, sondern gegen Marcel Fratzscher, der die Schuldenbremse ebenfalls kritisiert. Der Streit dreht sich um die Begründung — wer „gute Schulden" sagt, akzeptiert, dass es schlechte gibt. Flassbecks Tabu-Analyse liefert dazu die längere Linie: Bei ihm ist die Agenda 2010, die Fratzscher als überwundene Krise erzählt, die Ursache der Binnenschwäche.
 
+### → [[Zeitgeist/ARTE Mit offenen Karten — Trumps Wirtschaftspolitik|ARTE Mit offenen Karten — Trumps Wirtschaftspolitik]]
+
+Was aus Trumps Antwort auf die alte Klage wurde: Die Zölle zahlten vor allem amerikanische Käufer, und das Defizit zog von China nach Vietnam, Mexiko und Taiwan um.
+
 ---
 
 ## Weiterdenken

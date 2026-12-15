@@ -368,6 +368,10 @@ Die Kosten der Sanktionen für die Bevölkerung führt der AfD-Abgeordnete Raine
 
 Wie es sich auf der Zulieferseite anfühlt, wenn Chips zum Hebel werden, sagt der Chef eines Oldenburger Herstellers von Positioniersystemen für Chipmaschinen in einem Halbsatz: „wer darf eigentlich was wohin liefern“.
 
+### → [[Zeitgeist/ARTE Mit offenen Karten — Trumps Wirtschaftspolitik|ARTE Mit offenen Karten — Trumps Wirtschaftspolitik]]
+
+Ihre Beobachtung, dass vor allem die Armen die Zölle zahlen, bekommt dort Preisdaten: Billige Ware verteuerte sich stärker als teure. Während das Defizit mit China schrumpfte, wuchs das mit Vietnam.
+
 ---
 
 ## Weiterdenken

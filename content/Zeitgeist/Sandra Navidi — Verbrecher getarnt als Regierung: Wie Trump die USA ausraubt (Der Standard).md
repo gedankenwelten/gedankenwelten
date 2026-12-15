@@ -214,7 +214,7 @@ Aber: Navidi traut den Midterms nicht. Die Republikaner drehen an allen Stellsch
 > Das Flugzeug-Angebot Qatars ist berichtet und öffentlich diskutiert. Navidi schildert die Version, dass Trump es nach dem Amt behalten kann — das ist plausibel, aber noch nicht formal bestätigt (Stand April 2026).
 
 > [!warning] Vereinfacht — Handelsbilanzdefizit auf Rekordhoch
-> Navidi behauptet, das Handelsbilanzdefizit sei trotz Trumps Zöllen auf ein neues Rekordhoch gestiegen. Das ist im Trend korrekt (das Defizit wuchs 2025), aber die Zölle sind auch noch nicht vollständig in Kraft — die langfristige Wirkung ist offen.
+> Navidi behauptet, das Handelsbilanzdefizit sei trotz Trumps Zöllen auf ein neues Rekordhoch gestiegen. Für den Warenhandel stimmt das: 2025 erreichte das Defizit dort mit 1.241 Milliarden Dollar einen Rekord. Waren und Dienstleistungen zusammen blieben fast gleich, 901,5 nach 903,5 Milliarden ([BEA](https://www.bea.gov/news/2026/us-international-trade-goods-and-services-december-and-annual-2025)). *Präzisiert am 15.12.2026.* Mehr dazu: [[Zeitgeist/ARTE Mit offenen Karten — Trumps Wirtschaftspolitik#Wer zahlt die Zölle?|Wer zahlt die Zölle?]]
 
 ---
 

@@ -368,6 +368,10 @@ Naureen Shah sagt, das Heimatschutzministerium habe sich immer als regelgebunden
 
 Die Juristin Susan Benesch nennt Rede gefährlich, die ein Publikum bereit macht, eine andere Gruppe anzugreifen; sie schürt nach dem Leitfaden ihres Projekts ebenso Angst wie Hass. Nach dem Anschlag auf eine Moschee in Milwaukee nannte Jake Lang den Täter einen Warnschuss an „all of these invaders in our country“.
 
+### → [[Zeitgeist/ARTE Mit offenen Karten — Trumps Wirtschaftspolitik|ARTE Mit offenen Karten — Trumps Wirtschaftspolitik]]
+
+Wie der Einsatz in den Läden ankam: In einem Taco-Lokal an der Lake Street ließen Angestellte die Gäste einzeln ein, die Hintertür war mit Mülltonnen verstellt.
+
 ---
 
 ## Weiterdenken

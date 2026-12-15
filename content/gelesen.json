@@ -15,8 +15,8 @@
   },
   {
    "pfad": "/DenkerVita/Hans-Maggi",
-   "leser": 101,
-   "aufrufe": 109
+   "leser": 102,
+   "aufrufe": 110
   },
   {
    "pfad": "/DenkerVita/Mark-Reicher",
@@ -35,8 +35,8 @@
   },
   {
    "pfad": "/DenkerVita/Der-Dara",
-   "leser": 42,
-   "aufrufe": 44
+   "leser": 41,
+   "aufrufe": 43
   },
   {
    "pfad": "/DenkerVita/Manuel-Koschi-Politik",
@@ -94,11 +94,6 @@
    "aufrufe": 17
   },
   {
-   "pfad": "/DenkerVita/Kalayo",
-   "leser": 13,
-   "aufrufe": 19
-  },
-  {
    "pfad": "/Geistesblitz/Christian-Bauckhage-Schon-wieder-Dekaden-vergangen",
    "leser": 13,
    "aufrufe": 18
@@ -107,6 +102,11 @@
    "pfad": "/DenkerVita/Hartmut-Rosa",
    "leser": 13,
    "aufrufe": 15
+  },
+  {
+   "pfad": "/DenkerVita/Kalayo",
+   "leser": 12,
+   "aufrufe": 18
   },
   {
    "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
@@ -310,18 +310,18 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 45,
-     "aufrufe": 49
+     "leser": 46,
+     "aufrufe": 50
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 40,
-     "aufrufe": 42
+     "leser": 39,
+     "aufrufe": 41
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 37,
-     "aufrufe": 39
+     "leser": 36,
+     "aufrufe": 38
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
@@ -341,12 +341,7 @@
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
      "leser": 10,
-     "aufrufe": 20
-    },
-    {
-     "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-     "leser": 8,
-     "aufrufe": 9
+     "aufrufe": 19
     },
     {
      "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
@@ -361,6 +356,11 @@
     {
      "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
      "leser": 7,
+     "aufrufe": 7
+    },
+    {
+     "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
+     "leser": 6,
      "aufrufe": 7
     },
     {
@@ -429,7 +429,7 @@
      "aufrufe": 3
     },
     {
-     "pfad": "/DenkerVita/Jan-Keno-Janssen",
+     "pfad": "/Zeitgeist/Der-Entscheidende-Punkt-Siegmund-wird-Ministerpraesident",
      "leser": 3,
      "aufrufe": 3
     },
@@ -464,6 +464,11 @@
      "aufrufe": 3
     },
     {
+     "pfad": "/Denker/Agnes-Callard-Warum-lohnt-sich-ein-sokratisches-Leben",
+     "leser": 2,
+     "aufrufe": 2
+    },
+    {
      "pfad": "/Denker/Liya-Yu-Der-neuropolitische-Gesellschaftsvertrag",
      "leser": 2,
      "aufrufe": 2
@@ -475,6 +480,11 @@
     },
     {
      "pfad": "/DenkerVita/Giulia-Enders",
+     "leser": 2,
+     "aufrufe": 2
+    },
+    {
+     "pfad": "/DenkerVita/Jan-Keno-Janssen",
      "leser": 2,
      "aufrufe": 2
     },
@@ -520,11 +530,6 @@
     },
     {
      "pfad": "/Zeitgeist/ARTE-Machtwechsel-in-Osteuropa",
-     "leser": 2,
-     "aufrufe": 2
-    },
-    {
-     "pfad": "/Zeitgeist/Der-Entscheidende-Punkt-Siegmund-wird-Ministerpraesident",
      "leser": 2,
      "aufrufe": 2
     },
@@ -602,11 +607,6 @@
      "pfad": "/Spuren/AfD-an-der-Macht-die-Probe-auf-das-Gutachten",
      "leser": 1,
      "aufrufe": 2
-    },
-    {
-     "pfad": "/Zeitgeist/Energiesubventionen-Deutschland-Atomkraft-vs.-Erneuerbare-Energien",
-     "leser": 1,
-     "aufrufe": 2
     }
    ]
   },
@@ -625,8 +625,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 101,
-     "aufrufe": 109
+     "leser": 102,
+     "aufrufe": 110
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -645,8 +645,8 @@
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
-     "leser": 42,
-     "aufrufe": 44
+     "leser": 41,
+     "aufrufe": 43
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
@@ -704,11 +704,6 @@
      "aufrufe": 17
     },
     {
-     "pfad": "/DenkerVita/Kalayo",
-     "leser": 13,
-     "aufrufe": 19
-    },
-    {
      "pfad": "/Geistesblitz/Christian-Bauckhage-Schon-wieder-Dekaden-vergangen",
      "leser": 13,
      "aufrufe": 18
@@ -717,6 +712,11 @@
      "pfad": "/DenkerVita/Hartmut-Rosa",
      "leser": 13,
      "aufrufe": 15
+    },
+    {
+     "pfad": "/DenkerVita/Kalayo",
+     "leser": 12,
+     "aufrufe": 18
     },
     {
      "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
@@ -935,8 +935,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 189,
-     "aufrufe": 205
+     "leser": 190,
+     "aufrufe": 206
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -1240,8 +1240,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 189,
-     "aufrufe": 205
+     "leser": 190,
+     "aufrufe": 206
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -1540,8 +1540,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 85,
-     "aufrufe": 85
+     "leser": 86,
+     "aufrufe": 86
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -1814,17 +1814,17 @@
      "aufrufe": 3
     },
     {
+     "pfad": "/Denker/Agnes-Callard-Warum-lohnt-sich-ein-sokratisches-Leben",
+     "leser": 3,
+     "aufrufe": 3
+    },
+    {
      "pfad": "/Zeitgeist/Marcant-und-Maren-Kindheit-in-der-Neonazi-Szene",
      "leser": 3,
      "aufrufe": 3
     },
     {
      "pfad": "/DenkerVita/Matthias-Quent",
-     "leser": 3,
-     "aufrufe": 3
-    },
-    {
-     "pfad": "/DenkerVita/Immanuel-Kant",
      "leser": 3,
      "aufrufe": 3
     }

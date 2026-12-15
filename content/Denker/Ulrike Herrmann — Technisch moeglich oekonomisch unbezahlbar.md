@@ -441,6 +441,10 @@ Herrmanns These, die Knappheit sei eine Energiebilanz und kein Glaube, steht dor
 
 Fünf Monate später nennt Maja Göpel bei Wilhelm Herrmanns Rechnung „Mathe“, keine Höhlenromantik; das Wort Verzicht will sie trotzdem nicht ([[Zeitgeist/Maja Goepel — Wieso nur die Reichen reicher werden#Mathe statt Verzicht|Mathe statt Verzicht]]). Liest man beide zusammen, beschreibt Göpels Wall-Street-Kürzel „I'll be gone“ Leute, die gar nicht vorhaben zu bleiben, gegen Herrmanns letzte Hoffnung, die Reichen dächten an ihre Enkel (so unsere Gegenüberstellung).
 
+### → [[Zeitgeist/ARTE Mit offenen Karten — Trumps Wirtschaftspolitik|ARTE Mit offenen Karten — Trumps Wirtschaftspolitik]]
+
+Der Stand zu ihrer Crash-Erwartung: Nach dem Hoch vom 6. Oktober 2026 stürzten die KI-Werte zweimal ab. Ob das schon ihr Crash ist, bleibt offen.
+
 ---
 
 ## Weiterdenken

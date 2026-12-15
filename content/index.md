@@ -28,6 +28,10 @@ Die Gedankenwelten (luc)
 >
 > Milliarden sollte die neue Grundsicherung sparen und härter durchgreifen. Die ersten Zahlen sagen weniger, als beide Seiten gern hätten. Bei einer Mutter angekommen ist der Ton.
 
+> **15.12.** — [[Zeitgeist/ARTE Mit offenen Karten — Trumps Wirtschaftspolitik|ARTE Mit offenen Karten — Trumps Wirtschaftspolitik]]
+>
+> Ein goldenes Zeitalter war angekündigt. ARTE legt Karten daneben: Wachstum fast ohne neue Stellen, ein Börsenrekord, teures Rindfleisch. Dann kam der Krieg, und die Wahl.
+
 > **14.12.** — [[Zeitgeist/Benjamin Zachariah und Lutz Raphael — Das postkoloniale Volk|Benjamin Zachariah und Lutz Raphael — Das postkoloniale Volk]]
 >
 > Postkoloniales Denken, sagt Benjamin Zachariah, kehrt zu einer alten Figur zurück: dem Volk, zusammengehalten durch vererbtes Leid. Seine Streitschrift, vorgestellt von Lutz Raphael, und der Widerspruch aus dem Saal.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Geld ist eine Beziehung, die wir selbst gestiftet haben. Maja Göpel fragt, wie aus der Erfindung, die der Wirtschaft dienen sollte, ein Herr wurde, der den Staaten sagt, was sie dürfen.
 
-> **13.12.** — [[Zeitgeist/ARTE — Machtwechsel in Osteuropa|ARTE — Machtwechsel in Osteuropa, mit Steinen oder Stimmzetteln?]]
->
-> Drei Länder, drei junge Protestbewegungen: In Albanien fliegen Steine, in Serbien hat eine Studierendenliste die Wahl gewonnen, in Georgien ist der Protest nach zwei Jahren Repression kleiner geworden.
-
-> → *9 weitere in* [[Zeitgeist]]
+> → *10 weitere in* [[Zeitgeist]]
 
 ### Denker
 
@@ -76,6 +76,10 @@ Die Gedankenwelten (luc)
 >
 > Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
 
+> **15.12.** — [[Panorama/Lohnt sich gute Politik an der Urne|Lohnt sich gute Politik an der Urne?]]
+>
+> Spanien wuchs, der Mindestlohn stieg um mehr als 60 Prozent, und die Regierung fiel. Offene Fragen dazu, wann Wähler eine Bilanz belohnen, und warum so oft nicht.
+
 > **15.12.** — [[Panorama/Was bewirkt Meditation|Was bewirkt Meditation, und woran messen wir das?]]
 >
 > Der Scanner fand weniger, als versprochen wurde, das Verhalten mehr, als man dachte, und die Nebenwirkungen kamen spät zur Sprache. Drei offene Fragen zur Meditation und zu dem, was sich an ihr messen lässt.
@@ -84,15 +88,11 @@ Die Gedankenwelten (luc)
 >
 > Ein Platz am Tisch, reserviert: Was ändert eine Quote unterhalb der Quote, wen hebt sie und wen nicht, kostet sie die, die sie heben soll, ihr Ansehen, und ändert sie, was entschieden wird? Vier offene Fragen und die Stimmen, die an ihnen reiben.
 
-> **15.12.** — [[Panorama/Das Glueck des Schmieds|Das Glück des Schmieds]]
+> **15.12.** — [[Panorama/Wer zahlt fuer den Exportueberschuss|Wer zahlt für den Exportüberschuss?]]
 >
-> Jeder ist seines Glückes Schmied, sagt das Sprichwort. Aber wer hat den Hammer, wer den Amboss, wer die Kohle? Vier Fragen zu Fleiß, Wohlstand, Sicherheit und Herkunft.
+> Der Überschuss des einen ist das Defizit des anderen, das bestreitet niemand. Wer die Rechnung trägt, ist offen: die Nachbarn, die eigenen Beschäftigten oder die Sparer, deren Geld im Ausland schlecht angelegt wurde?
 
-> **14.12.** — [[Panorama/Was macht die KI aus unserem Denken|Was macht die KI aus unserem Denken?]]
->
-> Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben.
-
-> → *13 weitere in* [[Panorama]]
+> → *15 weitere in* [[Panorama]]
 
 ### Geistesblitz
 
