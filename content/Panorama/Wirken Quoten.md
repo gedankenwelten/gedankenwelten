@@ -2,7 +2,7 @@
 title: "Wirken Quoten?"
 date: 2026-10-10
 erstellt: 2026-10-10
-aktualisiert: 2026-12-03
+aktualisiert: 2026-12-15
 description: "Ein Platz am Tisch, reserviert: Was ändert eine Quote unterhalb der Quote, wen hebt sie und wen nicht, kostet sie die, die sie heben soll, ihr Ansehen, und ändert sie, was entschieden wird? Vier offene Fragen und die Stimmen, die an ihnen reiben."
 raetsel: "Der Stuhl war frei gehalten. Gesessen hat, wer die Treppe kannte."
 panorama-art: wachsend
@@ -61,12 +61,15 @@ Jede Quote braucht ein Merkmal, und das Merkmal entscheidet, wer profitiert. Mic
 
 Beim Osten zeigt sich die Schwierigkeit doppelt. Der Elitenmonitor zählt 2024 12,1 Prozent Ostdeutsche in rund 3.000 Spitzenpositionen bei knapp einem Fünftel der Bevölkerung, in der Wirtschaft 4, in der Generalität praktisch null ([L-IZ, 08/2026](https://www.l-iz.de/bildung/forschung/2026/08/neuer-elitenmonitor-aus-leipzig-ein-paar-ostdeutsche-mehr-in-spitzenpositionen-668202)); die Forscher selbst lehnen eine Quote ab und empfehlen Abordnungen, Stipendienwerbung und Bundesbehörden im Osten. Im Bundestag bekommen Ostdeutsche seltener Führungsämter, wegen eines kleinen Pools und eines messbaren Bias ([Kintz 2022](https://doi.org/10.1080/09644008.2022.2038569)). Und wer gilt als ostdeutsch? Die Bundesregierung zählt den Geburtsort, ganz Berlin eingerechnet; das Grundgesetz kennt in Artikel 36 eine Länderproportionalität für Bundesbeamte, aber nur bei gleicher Eignung, und verbietet in Artikel 3 jede Bevorzugung wegen der Heimat ([Wissenschaftliche Dienste, WD 3 – 3000 – 350/18](https://www.bundestag.de/resource/blob/585710/741f5fc53e8696a3a61e3c2f862b966b/WD-3-350-18-pdf-data.pdf)).
 
+In den USA lässt sich die Frage an der Hautfarbe verfolgen. Unter schwarzen Bürgermeistern ändern sich Haushalt und Personalpolitik kaum, nur werden mehr schwarze Polizisten eingestellt ([Hopkins & McCabe 2012](https://doi.org/10.1177/1532673x11432469), 108 Bürgermeister); Beschäftigung und Einkommen der Schwarzen steigen dennoch, vor allem über Stellen der Stadt ([Nye, Rainer & Stratmann 2015](https://doi.org/10.1093/jleo/ewu008)). Das Gesicht im Amt hebt also zuerst die, an die es selbst Stellen vergibt. Bei den Hochschulen widerlegt ein Verbot die Vermutung, Förderung nach Hautfarbe nütze nur einer Elite: Nach dem kalifornischen Verbot von 1996 schlossen Studierende aus unterrepräsentierten Gruppen seltener ab und verdienten weniger, am stärksten die weniger gut Vorbereiteten ([Bleemer 2022](https://doi.org/10.1093/qje/qjab027)). Den größten Klassenvorteil verschaffen dort Kanäle, die keiner Quote ähneln: Kinder aus dem obersten Prozent kommen bei gleichen Testwerten mehr als doppelt so oft an die Spitzenuniversitäten, über Ehemaligen-Bonus, Sport und weiche Kriterien ([Chetty, Deming & Friedman 2025](https://doi.org/10.1093/qje/qjaf050)). Seit dem Urteil des Supreme Court vom Juni 2023 fiel der Anteil schwarzer Erstsemester in Harvard von 18 auf 9,3 Prozent ([Harvard Crimson, 27.10.2026](https://www.thecrimson.com/article/2026/10/27/harvard-admissions-data-2026/)).
+
 **Die Stimmen**
 
 - **[[Michael Hartmann — Herkunft schlaegt Parteibuch#Was man tun könnte — und was der Gastgeber nicht hören wollte|Michael Hartmann]]:** Die Frauenquote hat bürgerlichen Akademikerinnen geholfen; das Kriterium muss die soziale Position sein, nicht Geschlecht oder Herkunft.
 - **[[Michael Hartmann — Herkunft schlaegt Parteibuch#Das Prinzip der Ähnlichkeit|Michael Hartmann]]** (zum Mechanismus): Ostdeutsche, Migrantenkinder und Menschen vom Land scheitern an der Ähnlichkeit, und die wirkt umso stärker, je kleiner der Kreis der Auswählenden ist.
 - **[[Oschmann und Kowalczuk — Kraenkung oder Freiheitsschock#Eine Ost-Quote?|Dirk Oschmann]]:** Vor dem Buch hielt er nichts von einer Quote, jetzt ist er dafür, gestaffelt und befristet; wie man ostdeutsch definiert, sollen Juristen lösen.
 - **[[Oschmann und Kowalczuk — Kraenkung oder Freiheitsschock#Eine Nacht statt fünfundzwanzig Jahre|Ilko-Sascha Kowalczuk]]:** Die Eliten, die nach 1990 kamen, waren „Kapitäne von Booten und von Netzwerken“; das Problem sei inzwischen weniger zentral.
+- **[[Denker/Demirovic und Sarbo — bell hooks und die Bedeutung von Klasse#Der Antirassismus der Mittelklasse|Bafta Sarbo]]:** Die Obama-Jahre hätten „Black faces in high places“ versprochen, mehr schwarze Eliten oben, denen es dann allen besser gehe; seither gälten die schwarzen Armen eher als selbst schuld an ihrer Lage.
 - **[[Suraj Yengde — Annihilation of Caste#Der Harlem-Moment der Dalits|Suraj Yengde]]:** Auf die Frage nach den reservierten Plätzen für Dalits hofft er, dass die Kaste von denen abgeschafft wird, die von ihr profitieren, von Menschen, die ihre ererbten Privilegien im Inneren des Systems sprengen.
 
 > [!question] Die Reibung
@@ -128,6 +131,7 @@ Was fehlt: eine Antwort für frei gewählte Parlamente, in denen schon ein Dritt
 | 15.11.2026 | [[Denker/Silvia Rivera Cusicanqui — Dekolonisierung und lo Chixi#Der Mehrwert kennt kein Lager\|Silvia Rivera Cusicanqui — Dekolonisierung und lo Ch'ixi]] | Ändert sie, was entschieden wird? Bolivien: symbolischer Mehrwert quer durch die Lager (Áñez/Yujra 2019), Indigenität im Staatsspektakel ([Postero 2017](https://doi.org/10.1525/luminos.31)), Gegenrechnung Bartolinas ([Farthing & Grisaffi 2024](https://doi.org/10.1017/lar.2024.14)) |
 | 03.12.2026 | [[Zeitgeist/hr — Wir wollen mehr, Arbeit ohne Barrieren#Wirken Quoten?\|hr — Wir wollen mehr. Arbeit ohne Barrieren]] | Was ändert eine Quote unterhalb der Quote? Schwelle bei 40 (Hiesinger 2022), Ungarn (Krekó & Telegdy 2025), Anrechnung von Werkstattaufträgen (§ 223 SGB IX, Kaltenborn 2025) |
 | 03.12.2026 | [[Kultur/Ruanda — Land der Frauen#Was seither geschah\|Ruanda — Land der Frauen]] | Ändert sie, was entschieden wird? Ruanda: Frauenmehrheit seit 2008, 63,8 % (IPU 2026), Agenda statt Gesetze (Devlin & Elgie 2008), Respekt im Alltag (Burnet 2011), Paradox im autoritären Staat (Burnet 2008) · Stimme Immaculée |
+| 15.12.2026 | [[Denker/Demirovic und Sarbo — bell hooks und die Bedeutung von Klasse#Wen hebt die Repräsentation?\|Demirović und Sarbo — bell hooks und die Bedeutung von Klasse]] | Wen hebt sie? Schwarze Bürgermeister (Hopkins & McCabe 2012, Nye u. a. 2015), Prop 209 (Bleemer 2022), Klassenkanäle an der Spitze (Chetty, Deming & Friedman 2025), Harvard nach SFFA (18 → 9,3 %) · Stimme Sarbo |
 
 ---
 
