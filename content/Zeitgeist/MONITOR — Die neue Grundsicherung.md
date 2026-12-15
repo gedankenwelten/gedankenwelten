@@ -46,7 +46,7 @@ Keine Nachahmung, nur eine Anlehnung — die Gedanken sind die von MONITOR, die 
 </details>
 
 > [!abstract] Worum es geht
-> Milliarden sollte die neue Grundsicherung sparen, und sie sollte härter durchgreifen. MONITOR hat nachgesehen, was ein knappes halbes Jahr nach der Reform davon zu sehen ist: im August weniger neue Sanktionen als im Vorjahr, wenige Fälle von verweigerter Arbeit und Ausgaben fast auf der alten Höhe. Daneben erzählt der Film von einer Mutter in Grundsicherung, die im Supermarkt weint, und davon, wie der Staat ausrechnet, was sie zum Leben braucht. Die Zahlen sind früh, und bei den Sanktionen fehlt im Film eine Regel, die viel erklärt. Wir tragen sie nach.
+> Milliarden sollte die neue Grundsicherung sparen, und sie sollte härter durchgreifen. MONITOR hat nachgesehen, was ein knappes halbes Jahr nach der Reform davon zu sehen ist: im August weniger neue Sanktionen als im Vorjahr, wenige Fälle von verweigerter Arbeit und Ausgaben fast auf der alten Höhe. Daneben erzählt der Film von einer Mutter in Grundsicherung, die im Supermarkt weint, und davon, wie der Staat ausrechnet, was sie zum Leben braucht. Die Zahlen sind früh, und bei den Sanktionen fehlt im Film eine Regel, die den Rückgang zum Teil erklären dürfte. Wir tragen sie nach.
 
 Quelle: [Grundsicherung statt Bürgergeld: Weniger Sanktionen, null Einsparungen? MONITOR](https://www.youtube.com/watch?v=nWnZhchL39Q) (WDR/ARD, veröffentlicht am 14.12.2026, Stand der Recherche 11.12.2026)
 
