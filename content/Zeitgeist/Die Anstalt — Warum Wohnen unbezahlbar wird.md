@@ -310,6 +310,10 @@ Der positive Pol dieser Note — Wiener Gemeindebau und gemeinnützige Bauverein
 
 Die Anstalt-Nummer zu Uwe Krügers *Meinungsmacht* (2014) ging bis zum Bundesgerichtshof, der die Kernbotschaft für wahr hielt, auch wenn nicht jede Linie stimmte: dieselbe Handschrift der Zuspitzung, hier mit Urteil.
 
+### → [[MONITOR — Die neue Grundsicherung]]
+
+Aus dem Bürgergeld ist seit Juli 2026 wieder die Grundsicherung geworden. [[MONITOR — Die neue Grundsicherung#Die Milliarden|MONITOR]] hat nachgesehen, was die Reform bisher spart, und die Mietkosten sollen als Nächstes an die Reihe kommen.
+
 ---
 
 ## Weiterdenken

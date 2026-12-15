@@ -380,6 +380,10 @@ Zehn Jahre später erzählt Bude in Lüneburg, er habe 2020 „die Angst der Leu
 
 Ein Unternehmer aus genau dieser Generation, Jahrgang 1978, beschreibt bei Breaking Lab seine Prägung als „nie genug“ und sieht darin die deutsche Neigung, in Problemen zu sprechen.
 
+### → [[MONITOR — Die neue Grundsicherung]]
+
+Zwölf Jahre später heißt Hartz IV wieder Grundsicherung, und die Politik verspricht den Arbeitenden Härte gegen die anderen. Was davon bei einer Mutter in Grundsicherung ankommt, erzählt [[MONITOR — Die neue Grundsicherung#Was der Ton anrichtet|MONITOR]].
+
 ---
 
 ## Weiterdenken

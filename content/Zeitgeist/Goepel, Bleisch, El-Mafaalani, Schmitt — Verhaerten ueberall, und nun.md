@@ -371,6 +371,10 @@ Das wachsende Panorama zur Großzügigkeit führt diese Note als Stimme unter �
 
 Zwei junge Musliminnen, eine frisch diplomierte Pflegefachfrau und eine Hortnerin, sitzen mit Kopftuch längst am Tisch, und gerade dort, in Schule, Arbeit und Bus, wird um das Tuch gestritten. Ihre Frage, wie weit Integration gehen soll, ob man „jetzt Schweizerin“ sein und „schwingen gehen“ müsse, ist El-Mafaalanis Frage, wer die Regeln am Tisch mitverhandeln darf.
 
+### → [[MONITOR — Die neue Grundsicherung]]
+
+Wie der Staat das „Notwendige“ ausrechnet, das Schmitt hier für getan hält, und was er dabei streicht, steht in [[MONITOR — Die neue Grundsicherung#Wer entscheidet, was ein Mensch braucht?|MONITOR — Die neue Grundsicherung]].
+
 
 ---
 

@@ -15,8 +15,8 @@
   },
   {
    "pfad": "/DenkerVita/Hans-Maggi",
-   "leser": 100,
-   "aufrufe": 108
+   "leser": 101,
+   "aufrufe": 109
   },
   {
    "pfad": "/DenkerVita/Mark-Reicher",
@@ -50,8 +50,8 @@
   },
   {
    "pfad": "/Denker/Platon-Das-Höhlengleichnis",
-   "leser": 27,
-   "aufrufe": 39
+   "leser": 26,
+   "aufrufe": 38
   },
   {
    "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
@@ -65,8 +65,8 @@
   },
   {
    "pfad": "/DenkerVita/Byung-Chul-Han",
-   "leser": 19,
-   "aufrufe": 21
+   "leser": 20,
+   "aufrufe": 22
   },
   {
    "pfad": "/DenkerVita/Jan-Keno-Janssen",
@@ -109,14 +109,14 @@
    "aufrufe": 15
   },
   {
+   "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
+   "leser": 11,
+   "aufrufe": 11
+  },
+  {
    "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
    "leser": 10,
    "aufrufe": 12
-  },
-  {
-   "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
-   "leser": 10,
-   "aufrufe": 10
   },
   {
    "pfad": "/DenkerVita/Giulia-Enders",
@@ -134,14 +134,14 @@
    "aufrufe": 9
   },
   {
-   "pfad": "/DenkerVita/Marina-Kormbaki",
-   "leser": 8,
+   "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
+   "leser": 9,
    "aufrufe": 9
   },
   {
-   "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
+   "pfad": "/DenkerVita/Marina-Kormbaki",
    "leser": 8,
-   "aufrufe": 8
+   "aufrufe": 9
   },
   {
    "pfad": "/DenkerVita/Marcant",
@@ -161,7 +161,7 @@
   {
    "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
    "leser": 6,
-   "aufrufe": 9
+   "aufrufe": 8
   },
   {
    "pfad": "/Denker/Rainer-Mausfeld-Warum-schweigen-die-Lämmer",
@@ -310,18 +310,18 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 44,
-     "aufrufe": 48
+     "leser": 45,
+     "aufrufe": 49
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 43,
-     "aufrufe": 47
+     "leser": 41,
+     "aufrufe": 43
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 39,
-     "aufrufe": 41
+     "leser": 37,
+     "aufrufe": 39
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
@@ -330,18 +330,18 @@
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 13,
-     "aufrufe": 13
+     "leser": 12,
+     "aufrufe": 12
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-     "leser": 12,
-     "aufrufe": 14
+     "leser": 11,
+     "aufrufe": 13
     },
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
-     "leser": 11,
-     "aufrufe": 21
+     "leser": 10,
+     "aufrufe": 20
     },
     {
      "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
@@ -354,6 +354,11 @@
      "aufrufe": 9
     },
     {
+     "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
+     "leser": 8,
+     "aufrufe": 8
+    },
+    {
      "pfad": "/DenkerVita/Marina-Kormbaki",
      "leser": 7,
      "aufrufe": 8
@@ -364,9 +369,9 @@
      "aufrufe": 7
     },
     {
-     "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
-     "leser": 7,
-     "aufrufe": 7
+     "pfad": "/DenkerVita/Byung-Chul-Han",
+     "leser": 6,
+     "aufrufe": 6
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -382,11 +387,6 @@
      "pfad": "/DenkerVita/Kalayo",
      "leser": 5,
      "aufrufe": 11
-    },
-    {
-     "pfad": "/DenkerVita/Byung-Chul-Han",
-     "leser": 5,
-     "aufrufe": 5
     },
     {
      "pfad": "/DenkerVita/Hans-Jessen",
@@ -420,6 +420,11 @@
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Zur-Person",
+     "leser": 3,
+     "aufrufe": 3
+    },
+    {
+     "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
      "leser": 3,
      "aufrufe": 3
     },
@@ -460,11 +465,6 @@
     },
     {
      "pfad": "/Denker/Liya-Yu-Der-neuropolitische-Gesellschaftsvertrag",
-     "leser": 2,
-     "aufrufe": 2
-    },
-    {
-     "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
      "leser": 2,
      "aufrufe": 2
     },
@@ -524,11 +524,6 @@
      "aufrufe": 2
     },
     {
-     "pfad": "/Zeitgeist/Claudia-Kemfert-Ist-die-Abhängigkeit-vom-Öl-unser-Untergang-(Der-Standard)",
-     "leser": 2,
-     "aufrufe": 2
-    },
-    {
      "pfad": "/Zeitgeist/Der-Entscheidende-Punkt-Siegmund-wird-Ministerpraesident",
      "leser": 2,
      "aufrufe": 2
@@ -569,11 +564,6 @@
      "aufrufe": 2
     },
     {
-     "pfad": "/Zeitgeist/Sternstunde-Philosophie-Der-Iran-Krieg-und-die-Geopolitik-der-Gegenwart",
-     "leser": 2,
-     "aufrufe": 2
-    },
-    {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
      "leser": 2,
      "aufrufe": 2
@@ -607,6 +597,16 @@
      "pfad": "/Denker/Walther-Ziegler-Nietzsche-in-60-Minuten",
      "leser": 1,
      "aufrufe": 2
+    },
+    {
+     "pfad": "/DenkerVita/Mae-Bengert",
+     "leser": 1,
+     "aufrufe": 2
+    },
+    {
+     "pfad": "/Geistesblitz/Christian-Bauckhage-Die-Hypothese-von-der-Weltherrschaft",
+     "leser": 1,
+     "aufrufe": 2
     }
    ]
   },
@@ -625,8 +625,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 100,
-     "aufrufe": 108
+     "leser": 101,
+     "aufrufe": 109
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -660,8 +660,8 @@
     },
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
-     "leser": 27,
-     "aufrufe": 39
+     "leser": 26,
+     "aufrufe": 38
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
@@ -675,8 +675,8 @@
     },
     {
      "pfad": "/DenkerVita/Byung-Chul-Han",
-     "leser": 19,
-     "aufrufe": 21
+     "leser": 20,
+     "aufrufe": 22
     },
     {
      "pfad": "/DenkerVita/Jan-Keno-Janssen",
@@ -719,14 +719,14 @@
      "aufrufe": 15
     },
     {
+     "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
+     "leser": 11,
+     "aufrufe": 11
+    },
+    {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
      "leser": 10,
      "aufrufe": 12
-    },
-    {
-     "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
-     "leser": 10,
-     "aufrufe": 10
     },
     {
      "pfad": "/DenkerVita/Giulia-Enders",
@@ -744,14 +744,14 @@
      "aufrufe": 9
     },
     {
-     "pfad": "/DenkerVita/Marina-Kormbaki",
-     "leser": 8,
+     "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
+     "leser": 9,
      "aufrufe": 9
     },
     {
-     "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
+     "pfad": "/DenkerVita/Marina-Kormbaki",
      "leser": 8,
-     "aufrufe": 8
+     "aufrufe": 9
     },
     {
      "pfad": "/DenkerVita/Marcant",
@@ -771,7 +771,7 @@
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
      "leser": 6,
-     "aufrufe": 9
+     "aufrufe": 8
     },
     {
      "pfad": "/Denker/Rainer-Mausfeld-Warum-schweigen-die-Lämmer",
@@ -935,8 +935,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 188,
-     "aufrufe": 204
+     "leser": 189,
+     "aufrufe": 205
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -1004,14 +1004,14 @@
      "aufrufe": 37
     },
     {
-     "pfad": "/DenkerVita/Hartmut-Rosa",
+     "pfad": "/DenkerVita/Byung-Chul-Han",
      "leser": 30,
      "aufrufe": 33
     },
     {
-     "pfad": "/DenkerVita/Byung-Chul-Han",
-     "leser": 29,
-     "aufrufe": 32
+     "pfad": "/DenkerVita/Hartmut-Rosa",
+     "leser": 30,
+     "aufrufe": 33
     },
     {
      "pfad": "/DenkerVita/Carlo-Cipolla",
@@ -1109,14 +1109,14 @@
      "aufrufe": 18
     },
     {
+     "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
+     "leser": 16,
+     "aufrufe": 16
+    },
+    {
      "pfad": "/DenkerVita/Christian-Bauckhage",
      "leser": 15,
      "aufrufe": 18
-    },
-    {
-     "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
-     "leser": 15,
-     "aufrufe": 15
     },
     {
      "pfad": "/DenkerVita/Udo-Marquardt",
@@ -1154,6 +1154,11 @@
      "aufrufe": 13
     },
     {
+     "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
+     "leser": 13,
+     "aufrufe": 13
+    },
+    {
      "pfad": "/Denker/Hannah-Arendt-Denken-ohne-Geländer",
      "leser": 12,
      "aufrufe": 14
@@ -1170,11 +1175,6 @@
     },
     {
      "pfad": "/Zeitgeist/Koschi-Politik-Hochmut-vor-dem-Fall:-Iran-trifft-Trump",
-     "leser": 12,
-     "aufrufe": 12
-    },
-    {
-     "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
      "leser": 12,
      "aufrufe": 12
     },
@@ -1240,8 +1240,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 188,
-     "aufrufe": 204
+     "leser": 189,
+     "aufrufe": 205
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -1309,14 +1309,14 @@
      "aufrufe": 37
     },
     {
-     "pfad": "/DenkerVita/Hartmut-Rosa",
+     "pfad": "/DenkerVita/Byung-Chul-Han",
      "leser": 30,
      "aufrufe": 33
     },
     {
-     "pfad": "/DenkerVita/Byung-Chul-Han",
-     "leser": 29,
-     "aufrufe": 32
+     "pfad": "/DenkerVita/Hartmut-Rosa",
+     "leser": 30,
+     "aufrufe": 33
     },
     {
      "pfad": "/DenkerVita/Carlo-Cipolla",
@@ -1414,14 +1414,14 @@
      "aufrufe": 18
     },
     {
+     "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
+     "leser": 16,
+     "aufrufe": 16
+    },
+    {
      "pfad": "/DenkerVita/Christian-Bauckhage",
      "leser": 15,
      "aufrufe": 18
-    },
-    {
-     "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
-     "leser": 15,
-     "aufrufe": 15
     },
     {
      "pfad": "/DenkerVita/Udo-Marquardt",
@@ -1459,6 +1459,11 @@
      "aufrufe": 13
     },
     {
+     "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
+     "leser": 13,
+     "aufrufe": 13
+    },
+    {
      "pfad": "/Denker/Hannah-Arendt-Denken-ohne-Geländer",
      "leser": 12,
      "aufrufe": 14
@@ -1475,11 +1480,6 @@
     },
     {
      "pfad": "/Zeitgeist/Koschi-Politik-Hochmut-vor-dem-Fall:-Iran-trifft-Trump",
-     "leser": 12,
-     "aufrufe": 12
-    },
-    {
-     "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
      "leser": 12,
      "aufrufe": 12
     },
@@ -1540,8 +1540,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 84,
-     "aufrufe": 84
+     "leser": 85,
+     "aufrufe": 85
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -1570,13 +1570,13 @@
     },
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
-     "leser": 26,
-     "aufrufe": 26
+     "leser": 25,
+     "aufrufe": 25
     },
     {
      "pfad": "/DenkerVita/Byung-Chul-Han",
-     "leser": 19,
-     "aufrufe": 19
+     "leser": 20,
+     "aufrufe": 20
     },
     {
      "pfad": "/DenkerVita/Jan-Keno-Janssen",
@@ -1704,17 +1704,17 @@
      "aufrufe": 4
     },
     {
-     "pfad": "/Geistesblitz/Manfred-Spitzer-KI,-Gehirn-und-Lernen",
-     "leser": 4,
-     "aufrufe": 4
-    },
-    {
      "pfad": "/Denker/Paul-Ricoeur-Die-zweite-Naivitaet",
      "leser": 4,
      "aufrufe": 4
     },
     {
      "pfad": "/DenkerVita/Torsten-Heinrich",
+     "leser": 4,
+     "aufrufe": 4
+    },
+    {
+     "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
      "leser": 4,
      "aufrufe": 4
     },
@@ -1779,11 +1779,6 @@
      "aufrufe": 3
     },
     {
-     "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
-     "leser": 3,
-     "aufrufe": 3
-    },
-    {
      "pfad": "/DenkerVita/Martin-Sorg",
      "leser": 3,
      "aufrufe": 3
@@ -1825,6 +1820,11 @@
     },
     {
      "pfad": "/DenkerVita/Matthias-Quent",
+     "leser": 3,
+     "aufrufe": 3
+    },
+    {
+     "pfad": "/DenkerVita/Immanuel-Kant",
      "leser": 3,
      "aufrufe": 3
     }

@@ -201,6 +201,10 @@ Die philosophische Grundierung des Streits, wer eigentlich „fair" definiert. R
 ### → [[Studio Bonn — Extremer Reichtum]]
 Hebt die Verteilungsfrage Lohn gegen Kapital aus dem Rentensystem heraus: Die Last des längeren Lebens trifft nur, wer von Arbeitseinkommen lebt — Vermögen altert beitragsfrei. Wo die phoenix-Runde die Beitragszahler gegeneinander stellt (jung/alt, früh/spät), erinnert Studio Bonn an die Achse, die im Rentendiskurs meist unsichtbar bleibt.
 
+### → [[MONITOR — Die neue Grundsicherung]]
+
+Von der Scham, die Vollath hier anspricht, erzählt in [[MONITOR — Die neue Grundsicherung#Was der Ton anrichtet|MONITOR — Die neue Grundsicherung]] eine Mutter aus dem Supermarkt. Sie bezieht die Leistung für Erwerbsfähige, hier geht es um die im Alter.
+
 ---
 
 ## Weiterdenken
