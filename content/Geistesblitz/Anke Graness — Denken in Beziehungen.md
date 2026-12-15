@@ -317,6 +317,10 @@ Wesche erzählt, wie der Whanganui in Neuseeland 2017 Rechtspersönlichkeit beka
 
 Am selben Gedenktag, aus der anderen Richtung: Der Historiker Benjamin Zachariah warnt, postkoloniales Denken kehre zu einer alten Figur zurück, dem Volk, zusammengehalten durch vererbtes Leid. Graneß' relationale Ontologien denken Zugehörigkeit als Beziehung, die immer wieder hergestellt wird und Differenz und Widerstand einschließt; so gelesen sind sie eine Gegenstimme zu jener geschlossenen Figur (unsere Einordnung, Zachariah nennt Graneß nicht). Die Stelle, an der beide sich berühren, liegt in Graneß' eigenem Vortrag: Wo eine Idee pauschal „der Gemeinschaft“ zugeschrieben wird, wie in der Ethnophilosophie, ist der Weg zum geschlossenen Kollektiv kürzer, als die Rede von Beziehungen vermuten lässt.
 
+### → [[Denker/Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich|Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich]]
+
+Aus Japan kommt ein verwandter Gedanke, Deguchis Selbst als Wir, samt der Erfahrung, was ein Staat daraus machen kann.
+
 ---
 
 ## Weiterdenken

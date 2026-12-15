@@ -2,7 +2,7 @@
 title: "Was bewirkt Meditation, und woran messen wir das?"
 date: 2026-11-03
 erstellt: 2026-11-03
-aktualisiert: 2026-11-10
+aktualisiert: 2026-12-15
 description: "Der Scanner fand weniger, als versprochen wurde, das Verhalten mehr, als man dachte, und die Nebenwirkungen kamen spät zur Sprache. Drei offene Fragen zur Meditation und zu dem, was sich an ihr messen lässt."
 raetsel: "Der Scanner fand nichts. Die Nachbarn sagen, er sei freundlicher geworden."
 panorama-art: wachsend
@@ -83,6 +83,8 @@ Eine zweite Meta-Analyse über 26 randomisierte Studien findet die Wirkung auf M
 
 Ein letzter Befund betrifft das Messen selbst. Wer viel mit dem Body-Scan übt, schätzt die Empfindlichkeit seiner Haut treffender ein ([Fox u. a. 2012](https://doi.org/10.1371/journal.pone.0045370)), den eigenen Herzschlag aber spüren Meditierende nicht genauer als andere, obwohl sie sich dafür halten ([Khalsa u. a. 2008](https://doi.org/10.1111/j.1469-8986.2008.00666.x)). Wenn die Selbsteinschätzung der Wahrnehmung vorausläuft, trägt jeder Fragebogen, in dem Meditierende ihre eigene Achtsamkeit bewerten, ein Fragezeichen mit sich. Und wo die Achtsamkeit für alle kommt, als Schulstunde, verschwindet die Wirkung: Bei 8.376 englischen Jugendlichen war nach einem Jahr kein Unterschied zu sehen ([Kuyken u. a. 2022](https://doi.org/10.1136/ebmental-2021-300396), randomisiert).
 
+Und das Ich, das leiser werden soll? Hier widerspricht die Messung einer Erwartung. In zwei Experimenten mit Yogaübenden und Meditierenden war die Neigung, sich selbst in besonders gutem Licht zu sehen, nach der Übung höher als ohne ([Gebauer u. a. 2018](https://doi.org/10.1177/0956797618764621)), und eine präregistrierte Wiederholung in Kanada bestätigte das; die Erklärung, dass man stolz auf das wird, was man übt, zeigte sich erst in der gemeinsamen Auswertung beider Studien ([Vaughan-Johnston u. a. 2021](https://doi.org/10.1177/0956797621997366)). Über 26 Stichproben hinweg hängt Achtsamkeit dagegen schwach mit weniger Narzissmus zusammen, wobei selbst die Richtung unsicher bleibt ([Ganster u. a. 2025](https://doi.org/10.1016/j.paid.2025.113299), Meta-Analyse).
+
 **Die Stimmen**
 
 - **[[S.N. Goenka — Vipassana#Aufmerksam und gleichmütig — warum es beides braucht|S.N. Goenka]]:** Bemerken allein befreit niemanden; erst das Nicht-Reagieren auf die Empfindung macht die Technik aus.
@@ -93,6 +95,7 @@ Ein letzter Befund betrifft das Messen selbst. Wer viel mit dem Body-Scan übt, 
 - **[[Simone Weil — Aufmerksamkeit, die seltenste Grosszuegigkeit#Lässt sich Aufmerksamkeit in der Schule schulen?|Mae Bengert]]** (bei Simone Weil): Aufmerksamkeit ist das Wichtigste, was Kinder lernen können; Bleisch erinnert an Metzinger, der Achtsamkeit in den Schulen verankern will. Die Schulstudien finden bisher keinen Nutzen.
 - **[[Tania Singer — Das Training des sozialen Gehirns#Was hält vom Trainingsbefund?|Tania Singer]]:** Gegeben wird aus dem Fürsorgesystem, nicht aus der Einsicht: Nur das Affektmodul machte großzügiger, und erst die Übung zu zweit senkte das Kortisol, weil man die Angst vor dem Urteil des anderen verlernt.
 - **[[Rebecca Boehme — So trickst du dein Gehirn aus#Zwischen Reiz und Reaktion — Freiheit als trainierbare Fähigkeit|Rebecca Böhme]]:** Der Achtsamkeitsboom ist teils zur Konsumwelle verkommen, schnelle Häppchen statt Veränderung über Jahre.
+- **[[Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich#Heraus aus dem Einzelnen, mit dem Körper|Yasuo Deguchi]]:** Nicht-Selbst und wahres Ich sagen für ihn letztlich das Gleiche, nämlich dass uns das einzelne Ich nicht festhalten darf. Im Zazen könne man das erfahren.
 
 > [!question] Die Reibung
 > Gegen Angst wirkt der Kurs so gut wie die Tablette, und das ist gut gemessen. Beim Mitgefühl, um das es Ricard und dem Dalai Lama eigentlich geht, zeigt sich die Wirkung vor allem dort, wo der Lehrer mitschreibt und die Vergleichsgruppe nichts tut. *Wirkt Meditation dort am sichersten, wo sie am wenigsten von dem will, wofür die Traditionen sie erfunden haben?*
@@ -137,6 +140,7 @@ Und es gibt einen zweiten Schaden, den keine Studie misst: den an der Absicht. W
 | 21.10.2026 | [[S.N. Goenka — Vipassana#Nachbesprechung|S.N. Goenka — Vipassana]] | Was sich ändert: Beobachten und Annehmen (Lindsay & Creswell 2017, Lindsay 2017), Gleichmut als Maß (Desbordes 2014), Haut und Herzschlag (Fox 2012, Khalsa 2008/2019) · Was das Gehirn zeigt: Schmerz ohne Bewertung (Grant 2010), das erzählte Selbst (Farb 2007) · Wem es schadet: Zehn-Tage-Kurse (Szekeres 2014, Bowen 2006), Nebenwirkungen (Farias 2020) |
 | 03.11.2026 | [[Matthieu Ricard — Glück, Mitgefühl und die Transformation des Geistes#Was misst die Hirnforschung an Meditierenden wirklich?|Matthieu Ricard — Glück, Mitgefühl und die Transformation des Geistes]] | Was das Gehirn zeigt: Gamma (Lutz 2004), Amygdala (Hölzel 2010 gegen Kral 2022, Lutz 2008), die Warnung des Feldes (Van Dam 2018, Davidson & Kaszniak 2015) · Was sich ändert: Mitgefühl im Geldspiel (Weng 2013), Entzündung (Pace 2009) |
 | 10.11.2026 | [[Tania Singer — Das Training des sozialen Gehirns#Nachbesprechung|Tania Singer — Das Training des sozialen Gehirns]] | Was sich ändert: Mitgefühl und Helfen gegen aktive Kontrollen (Luberto 2018), Placebo-Kontrolle beim Spenden (Ashar 2016), Achtsamkeit hilft, gibt aber nicht (Berry 2020), Dyade offen und unverblindet (Kok & Singer 2017); Gehirn: nur die vordere Insel beständig (Pernet 2021) |
+| 15.12.2026 | [[Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich#Kein Ich oder ein größeres?\|Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich]] | Was sich ändert: das Ich (Gebauer 2018, Wiederholung Vaughan-Johnston 2021, Ganster 2025) |
 
 Beim Anlegen am 03.11.2026 kamen hinzu: Fox 2014, Valk 2017, Goyal 2014, Galante 2021, Hoge 2022, Kuyken 2016, Kreplin 2018, Goldberg 2021, Britton 2021, Schlosser 2019, Lindahl 2017.
 

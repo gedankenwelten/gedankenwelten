@@ -212,6 +212,8 @@ Zhaos Gegenargument: Tianxia ist eine **philosophische Utopie der Koexistenz**, 
 
 - [[Edgar Morin — Das komplexe Denken]] — Terre-Patrie und Tianxia: zwei Entwürfe einer planetaren Schicksalsgemeinschaft ohne Außen. Zhaos Ordnung entsteht durch Anziehung und Zentrum, Morins Gemeinschaft dagegen nicht durch einen gemeinsamen Feind, sondern durch geteilte fundamentale Probleme auf einem geschrumpften Planeten.
 
+- [[DenkerVita/Yasuo Deguchi|Yasuo Deguchi]] — Auch Deguchi setzt beim Handeln an: Niemand handelt allein, darum ist das Selbst ein Wir.
+
 ## Gedankenwelten-Notes
 
 - [[Zeitgeist/Zhao Tingyang, Forst und Williams — Tianxia und die Bedeutungen der Demokratie]]
@@ -227,4 +229,3 @@ Zhaos Gegenargument: Tianxia ist eine **philosophische Utopie der Koexistenz**, 
 > - Sie kritisieren nominales Denken als europäisch und problematisch — aber sind Sie sich bewusst, dass auch Ihr „Verbdenken" eine Nominalisierung ist (Verben als stabile Kategorien)? Wo ist die Grenze zwischen notwendiger Konzeptualisierung und der Falle, die Sie diagnostizieren?
 > - Das Zwei-Stimmen-System soll Polarisierung reduzieren — doch könnte es nicht auch dazu führen, dass Menschen mit starker Überzeugung systematisch benachteiligt werden, während sich „Mitte"-Positionen durchsetzen, die weniger Ablehnung, aber auch weniger Engagement mit echten Alternativen bedeuten?
 > - Ihr Tianxia-System basiert auf „relationale Rationalität" statt Eigennutz-Maximierung — doch wer bestimmt, was die „Relation" ist und welche Rationalität sie verlangt? Ist die Gefahr von Manipulation oder neuer Formen unsichtbarer Dominanz hier wirklich gebannt?
-

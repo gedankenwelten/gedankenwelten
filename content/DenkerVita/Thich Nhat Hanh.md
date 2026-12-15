@@ -99,10 +99,12 @@ Jeder Atemzug, jeder Schritt kann in Richtung Wohlbefinden oder in Richtung Leid
 ## Verbindungen zu anderen Denkern
 
 - [[Adriaan van Wagensveld — Ksitigarbha die Wunden als Schatz]] — Van Wagensveld ist direkter Schüler in der Plum Village-Linie; was Thay "deep looking into ill-being" nennt, ist bei van Wagensveld die Praxis, die Wunde als Schatz zu begreifen
-- [[S.N. Goenka — Vipassana]] — Goenka und Thay sind Zeitgenossen aus der Theravada-Wurzel; Goenka analysiert Dukkha über Körperempfindungen (Vedanā), Thay über die Interbeing-Natur der Gegensätze
+- [[S.N. Goenka — Vipassana]] — Goenka und Thay sind Zeitgenossen aus verschiedenen Zweigen des Buddhismus, Goenka aus der Theravada-, Thay aus der vietnamesischen Zen-Tradition; Goenka analysiert Dukkha über Körperempfindungen (Vedanā), Thay über die Interbeing-Natur der Gegensätze
 - [[Vipassana — Dukkha]] — Die Erste Edle Wahrheit als gemeinsamer Ausgangspunkt beider Traditionen
 - [[Erich Fromm — Die Welt lieben, SRF 1979]] — Fromms Biophilie und Thays Engaged Buddhism beschreiben denselben Grundimpuls: Welt lieben als Praxis, nicht als Gefühl
 - [[Hartmut Rosa — Resonanz und Unverfügbarkeit]] — Rosas "stumme Welt" entspricht Thays unedlem Weg; Resonanz ist die soziologische Beschreibung dessen, was Thay als Frucht des Edlen Weges beschreibt
+
+- [[DenkerVita/Yasuo Deguchi|Yasuo Deguchi]] — Deguchi argumentiert, wo Thich Nhat Hanh zum Hinsehen einlädt: Nichts und niemand handelt für sich allein (unsere Einordnung).
 
 ---
 

@@ -166,7 +166,9 @@ Die Europawahl-Erklärung sei simpel: Die Menschen haben zu wenig Geld. Moralisi
 > *Korrigiert am 25.10.2026: Hier stand bisher „Juni 2024, SPIEF“.*
 
 > [!warning] Vereinfacht — Asien hat den Repräsentationsirrtum vermieden
-> Die These, asiatische Philosophie habe die Subjekt-Objekt-Spaltung nie vollzogen, ist eine produktive Vereinfachung. Insbesondere im indischen Nyāya und der buddhistischen Erkenntnistheorie (Dignāga, Dharmakīrti) gibt es durchaus elaborierte Repräsentationstheorien. Nishidas Basho-Logik selbst entstand im Dialog mit Hegel und Heidegger. Keine unabhängige Quelle gefunden.
+> Die These, asiatische Philosophie habe die Subjekt-Objekt-Spaltung nie vollzogen, ist eine produktive Vereinfachung. Insbesondere im indischen Nyāya und der buddhistischen Erkenntnistheorie (Dignāga, Dharmakīrti) gibt es durchaus elaborierte Repräsentationstheorien. Und Nishida dachte nicht abseits des Westens: Er studierte in Tokio Kant, Hegel und Schopenhauer und entwickelte seinen Gedanken des Ortes (*basho*) um 1926 gegen die Erkenntnistheorie der Neukantianer ([Stanford Encyclopedia: Nishida Kitarō](https://plato.stanford.edu/entries/nishida-kitaro/)).
+>
+> *Korrigiert am 15.12.2026: Hier stand bisher „im Dialog mit Hegel und Heidegger“. Heideggers Hauptwerk erschien erst 1927.*
 
 ---
 
@@ -241,6 +243,10 @@ Gabriel zitiert Haidts Social-Media-Forschung (*Anxious Generation*) und diagnos
 ### → [[Juergen Kornmeier — Grenzgebiete der Psychologie|Jürgen Kornmeier — Grenzgebiete der Psychologie]]
 
 Die empirische Sonde in Gabriels Streit mit dem Konstruktivismus. Kornmeier misst die Konstruktion im Labor — beim ersten Schritt des Sehens geht eine ganze Dimension verloren und wird rekonstruiert — und liefert mit der Mona-Lisa-Studie einen Befund, der Gabriels These von den objektiv realen Perspektiven herausfordert: Das Wahrnehmungssystem misst nicht, es vergleicht; die Skala entsteht aus dem Extremsten im Raum. Anders als Gabriel baut Kornmeier daraus keine Ontologie, sondern eine Zurückhaltung — Wissenschaft liefert gut funktionierende Modelle, nicht die Welt.
+
+### → [[Denker/Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich#Wer vergleicht, verändert|Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich]]
+
+Deguchi beschreibt, wie Vergleiche zwischen West und Ost ihren Gegenstand verändern. Das ist eine Rückfrage an die Gleichsetzung von *basho* und Sinnfeld.
 
 ---
 
