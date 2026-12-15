@@ -6763,3 +6763,12 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **DenkerVita** | [[DenkerVita/Benjamin Zachariah]] · [[DenkerVita/Lutz Raphael]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Zachariah_Postkoloniales_Volk_Transkript.txt` (YouTube-Untertitel, deutsch, Abdeckung bis zum Ende) · Sprecher-Zuordnung `Zachariah_Postkoloniales_Volk_Sprecher.txt` |
 | **Anlass** | [UN-Seite zum Internationalen Tag gegen Kolonialismus](https://www.un.org/en/observances/anti-colonialism-day) · [Resolution 1514 (XV)](https://docs.un.org/en/a/res/1514(xv)) |
+
+## Alex Demirović & Bafta Sarbo — bell hooks, Die Bedeutung von Klasse
+
+| | |
+|---|---|
+| **Vortrag / Video** | [tl;dr #19: bell hooks: «Die Bedeutung von Klasse»](https://www.youtube.com/watch?v=9QHoHpqMEMM) |
+| **Buch** | bell hooks: *Die Bedeutung von Klasse*, Unrast 2020 ([DNB](https://d-nb.info/1188060732)) |
+| **Notiz** | [[Demirovic und Sarbo — bell hooks und die Bedeutung von Klasse]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Hooks_Klasse_tldr_Transkript.txt` |

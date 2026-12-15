@@ -150,3 +150,7 @@ Der Dalai Lama übersetzt dieselbe Haltung ins Säkulare: Gegen Unrecht kämpfen
 ### → [[Geistesblitz/Gert Scobel - Die gefaehrlichste Frage unseres Lebens]]
 
 Matsumotos „inneres Mönchtum“ (bei Scobel) ist engagierter Buddhismus in Alltagsform: in der Welt, aber nicht von der Welt — die Rolle tragen wie ein Schauspieler. Dieselbe Absage an die Weltflucht, die Thich Nhat Hanhs ganzes Werk trägt.
+
+### → [[Denker/Demirovic und Sarbo — bell hooks und die Bedeutung von Klasse#Wo das Buch aufhört|Demirović und Sarbo — bell hooks und die Bedeutung von Klasse]]
+
+bell hooks nannte Thích Nhất Hạnh einen ihrer Lehrer. Alex Demirović vermutet, ihr Buddhismus lasse sie politische Konsequenzen meiden; der engagierte Buddhismus spricht eher dagegen.

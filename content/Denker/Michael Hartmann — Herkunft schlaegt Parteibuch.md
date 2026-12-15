@@ -390,6 +390,10 @@ Dieselbe Frage von der anderen Seite: nicht wer aufsteigt, sondern was ein Verm�
 
 Sauer beobachtet, dass über Menschen, die „irgendwie unterschichtlich“ wirken, noch offen gelacht wird, über rassistische Vorurteile nicht mehr, und nennt das Klassenkampf von oben. Hartmanns Vorschlag, die Quote an der sozialen Position festzumachen, ist eine mögliche Antwort auf diese Lücke.
 
+### → [[Denker/Demirovic und Sarbo — bell hooks und die Bedeutung von Klasse#Wie beweglich Rassismus und Klasse als Erklärung sind|Demirović und Sarbo — bell hooks und die Bedeutung von Klasse]]
+
+bell hooks kritisierte schon 2000 einen Feminismus, der bürgerliche Frauen in mächtige Positionen brachte und den Zusammenhang mit Klasse vergaß; Hartmann findet das an der Frauenquote wieder.
+
 ---
 
 ## Weiterdenken

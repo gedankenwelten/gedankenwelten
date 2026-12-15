@@ -238,6 +238,10 @@ Die Gegenprobe in der Gegenwart. Darity beschreibt, was nach der Befreiung gesch
 
 Miriam Rehm findet für Einwanderer in Österreich eine Vermögenslücke, die sich über die Generationen schließt, ein Gegenbild zu Daritys Befund, und warnt wie er davor, eine erklärte Lücke für verschwunden zu halten.
 
+### → [[Denker/Demirovic und Sarbo — bell hooks und die Bedeutung von Klasse#Der Antirassismus der Mittelklasse|Demirović und Sarbo — bell hooks und die Bedeutung von Klasse]]
+
+bell hooks will arme Weiße und arme Schwarze in einem gemeinsamen Kampf zusammenbringen; Daritys Befund über die relative Position zeigt, wogegen dieser Vorschlag anläuft.
+
 ---
 
 ## Weiterdenken

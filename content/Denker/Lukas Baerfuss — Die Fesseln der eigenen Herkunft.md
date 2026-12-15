@@ -352,6 +352,10 @@ Eine verwandte Konstellation aus der Sicht eines Mädchens: Marens Mutter folgte
 
 Sauer liest aus der Angst der Reichen, arm zu sterben, ein stilles Eingeständnis, dass Glück und Zufall beim Aufstieg mitspielten; Bärfuss sagt dasselbe offen über sich. Und Sauers versteckte Signale sind genau das, wofür Bärfuss beim Ehrendoktor die Übung fehlt.
 
+### → [[Denker/Demirovic und Sarbo — bell hooks und die Bedeutung von Klasse#Zwei Wege aus der Arbeiterfamilie|Demirović und Sarbo — bell hooks und die Bedeutung von Klasse]]
+
+Eribon floh aus seiner Herkunft, bell hooks wollte ihr treu bleiben; Bärfuss' Zuwendung, um sich entfernen zu können, liegt zwischen beiden, so unsere Lesart.
+
 ---
 
 ## Weiterdenken
