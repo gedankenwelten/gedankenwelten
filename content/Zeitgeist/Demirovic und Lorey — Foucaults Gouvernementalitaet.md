@@ -232,3 +232,6 @@ Biebricher kam über Foucaults Vorlesungen und den Freiburger Ordoliberalismus z
 
 Ein Fall für Foucaults drei Stufen der Macht, gelesen von uns und nicht von den beiden: Bayern antwortete 1987 auf AIDS mit Recht und Disziplin (Zwangstest, Polizei), Rita Süssmuth mit Aufklärung und „Eigenverantwortung“, also eher mit Selbstführung. Foucault selbst starb 1984 an AIDS.
 
+### → [[Denker/Demirovic und Sarbo — bell hooks und die Bedeutung von Klasse#Stanford und die schwarze Elite|Demirović und Sarbo — bell hooks und die Bedeutung von Klasse]]
+
+Im selben Podcast stellte Demirović 2022 bell hooks vor, die ihrer Herkunft die Treue halten will und ihre Politik aus der gegenseitigen Hilfe ihrer Gemeinschaft baut, quer zur Befreiung von der Bindung an sich selbst.

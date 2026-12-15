@@ -249,6 +249,10 @@ Ein deutsches Lehrstück für Reform und Rückbau: Kurz nach dem Beschluss des S
 
 Eingewanderte Frauen werden bei Partnertötungen weit überdurchschnittlich oft Opfer und stehen damit, wo Crenshaws Klägerinnen standen: zwischen zwei Debatten, die je nur eine ihrer Lagen sehen.
 
+### → [[Denker/Demirovic und Sarbo — bell hooks und die Bedeutung von Klasse#Wie beweglich Rassismus und Klasse als Erklärung sind|Demirović und Sarbo — bell hooks und die Bedeutung von Klasse]]
+
+Auch bell hooks fängt bei der eigenen Erfahrung an, beim Haushaltsgeld und bei Maklern, die Klasse sagen und Hautfarbe meinen. Bafta Sarbo kritisiert sie dafür von links: Ihr fehle der Begriff der Ausbeutung.
+
 ---
 
 ## Weiterdenken

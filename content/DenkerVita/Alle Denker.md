@@ -364,6 +364,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## H
 
+**[[DenkerVita/bell hooks|bell hooks]]** — Kulturkritikerin, Feministin und Hochschullehrerin aus Kentucky (1952–2021); *Ain't I a Woman*, *Teaching to Transgress*, *All About Love*, *Where We Stand: Class Matters* — Rassismus, Sexismus und Klasse als ein Gefüge, Bildung als Praxis der Freiheit, Liebe als Handlung
+
 **[[DenkerVita/Dijana Hrka|Dijana Hrka]]** — Mutter eines der 16 Toten des Vordach-Einsturzes von Novi Sad; 16 Tage Hungerstreik vor dem Parlament (November 2025) für Wahrheit und Verantwortung
 
 **[[DenkerVita/Jouanna Hassoun|Jouanna Hassoun]]** — Menschenrechtsaktivistin, Mitgründerin von Transaidency, führt mit Shai Hoffmann Trialoge über Israel und Palästina in Schulen
@@ -861,6 +863,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Maja Riniker|Maja Riniker]]** — FDP-Politikerin (AG), 2019–2026 Nationalrätin in der Sicherheitspolitischen Kommission, Nationalratspräsidentin 2024/25, im Oktober 2026 in den Aargauer Regierungsrat gewählt; wer neutral sein will, muss sich verteidigen können
 
 ## S
+
+**[[DenkerVita/Bafta Sarbo|Bafta Sarbo]]** — Sozialwissenschaftlerin, Redakteurin bei Jacobin; kritisiert mit marxistischem Rassismusbegriff einen Antirassismus der Mittelklasse (Hrsg. „Die Diversität der Ausbeutung“, 2022)
 
 **[[DenkerVita/Kamran Safiarian|Kamran Safiarian]]** — Journalist und Politikwissenschaftler (*1969), deutsch-iranischer Reporter im ZDF-*heute journal*, Autor von *Pulverfass Iran* (2011); trennt das Regime von den Menschen und hält eine herbeigebombte Demokratie für unmöglich
 

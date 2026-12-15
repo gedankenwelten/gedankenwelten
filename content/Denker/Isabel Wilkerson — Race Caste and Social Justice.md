@@ -259,6 +259,10 @@ Zeigt die Kaste im Krankenhaus: Henrietta Lacks lag 1951 auf einer nach Hautfarb
 
 Was das Mahnmal ohne Beschilderung voraussetzt, fehlte in Hermeskeil. Die Schriftstellerin Shida Bazyar wurde dort geboren und erfuhr erst 2018 aus einem Buch, dass der Ort ein Musterdorf der Nationalsozialisten war. Die Brücke ist unsere.
 
+### → [[Denker/Demirovic und Sarbo — bell hooks und die Bedeutung von Klasse#Der Antirassismus der Mittelklasse|Demirović und Sarbo — bell hooks und die Bedeutung von Klasse]]
+
+bell hooks wird im teuren Geschäft für eine Angestellte gehalten, wie der Chefredakteur am Lastenaufzug. Bafta Sarbo hält dagegen, man müsse fragen, aus welcher Klassenposition man vom Rassismus betroffen ist.
+
 ---
 ## Weiterdenken
 

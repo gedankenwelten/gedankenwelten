@@ -22,6 +22,30 @@ Die Gedankenwelten (luc)
 
 *Alles fließt — auch eine Gedankenwelt. Hier sammelt sich, was zuletzt entstanden ist.*
 
+### Denker
+
+> **15.12.** — [[Denker/Demirovic und Sarbo — bell hooks und die Bedeutung von Klasse|Demirović und Sarbo — bell hooks und die Bedeutung von Klasse]]
+>
+> Niemand spricht von Klasse, schrieb bell hooks, und erzählte darum von ihrer eigenen: vom Haushaltsgeld eines Hausmeisters bis zum Makler, der Rassismus Klasse nennt. Zwei Leser zeigen, wie weit das Buch trägt und wo es aufhört.
+
+> **13.12.** — [[Denker/Paul Ricoeur — Die zweite Naivitaet|Paul Ricœur — Die zweite Naivität]]
+>
+> Wer die Kritik durchlaufen hat, kann nicht zurück zum Kind — aber wieder hinhören. Ricœurs Leben und Denken als langer Umweg vom Verdacht zur zweiten Naivität.
+
+> **10.12.** — [[Denker/Carel van Schaik und Kai Michel — Die drei Naturen des Menschen|Carel van Schaik & Kai Michel — Die drei Naturen des Menschen]]
+>
+> Wir sind nicht kaputt, wir sind fehl am Platz — der Primatologe und der Historiker über das Jäger-und-Sammler-Erbe in uns und die 5000 Jahre, die alles verschoben haben.
+
+> **09.12.** — [[Denker/Walther Ziegler — Nietzsche in 60 Minuten|Walther Ziegler — Nietzsche in 60 Minuten]]
+>
+> Gott ist tot, und an seine Stelle treten neue Götzen. Walther Ziegler erklärt Nietzsche: Leib und Gewissen, Wille zur Macht, Übermensch und die Verwandlung des Geistes zum spielenden Kind.
+
+> **09.12.** — [[Denker/Walther Ziegler — Kant in 60 Minuten|Walther Ziegler — Kant in 60 Minuten]]
+>
+> Wir sehen die Welt nur durch Raum, Zeit und zwölf Kategorien, nie das Ding an sich. Walther Ziegler erklärt Kant – vom Denkapparat bis zum kategorischen Imperativ, der die Bequemlichkeit stört.
+
+> → *3 weitere in* [[Denker]]
+
 ### Zeitgeist
 
 > **14.12.** — [[Zeitgeist/Benjamin Zachariah und Lutz Raphael — Das postkoloniale Volk|Benjamin Zachariah und Lutz Raphael — Das postkoloniale Volk]]
@@ -92,31 +116,7 @@ Die Gedankenwelten (luc)
 >
 > Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
 
-> → *11 weitere in* [[Panorama]]
-
-### Denker
-
-> **13.12.** — [[Denker/Paul Ricoeur — Die zweite Naivitaet|Paul Ricœur — Die zweite Naivität]]
->
-> Wer die Kritik durchlaufen hat, kann nicht zurück zum Kind — aber wieder hinhören. Ricœurs Leben und Denken als langer Umweg vom Verdacht zur zweiten Naivität.
-
-> **10.12.** — [[Denker/Carel van Schaik und Kai Michel — Die drei Naturen des Menschen|Carel van Schaik & Kai Michel — Die drei Naturen des Menschen]]
->
-> Wir sind nicht kaputt, wir sind fehl am Platz — der Primatologe und der Historiker über das Jäger-und-Sammler-Erbe in uns und die 5000 Jahre, die alles verschoben haben.
-
-> **09.12.** — [[Denker/Walther Ziegler — Nietzsche in 60 Minuten|Walther Ziegler — Nietzsche in 60 Minuten]]
->
-> Gott ist tot, und an seine Stelle treten neue Götzen. Walther Ziegler erklärt Nietzsche: Leib und Gewissen, Wille zur Macht, Übermensch und die Verwandlung des Geistes zum spielenden Kind.
-
-> **09.12.** — [[Denker/Walther Ziegler — Kant in 60 Minuten|Walther Ziegler — Kant in 60 Minuten]]
->
-> Wir sehen die Welt nur durch Raum, Zeit und zwölf Kategorien, nie das Ding an sich. Walther Ziegler erklärt Kant – vom Denkapparat bis zum kategorischen Imperativ, der die Bequemlichkeit stört.
-
-> **08.12.** — [[Denker/Shida Bazyar — Die Luecken|Shida Bazyar — Die Lücken]]
->
-> Ein Parkplatz, der zu groß ist für das Dorf, und niemand fragt, warum. Shida Bazyar erzählt, wer in einem Ort fehlt und wie das Schweigen auch die erreicht, die später kommen.
-
-> → *4 weitere in* [[Denker]]
+> → *10 weitere in* [[Panorama]]
 
 ### Spuren
 

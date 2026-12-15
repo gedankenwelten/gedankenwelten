@@ -3,6 +3,12 @@ title: Known Speakers — DenkerVita Index
 tags: [meta]
 ---
 
+## bell hooks
+**Status:** ✓ Vollanalyse — [[DenkerVita/bell hooks]]
+
+## Bafta Sarbo
+**Status:** ✓ Vollanalyse — [[DenkerVita/Bafta Sarbo]]
+
 ## Hellmut Becker
 **Status:** ✓ Vollanalyse → [[DenkerVita/Hellmut Becker]]
 

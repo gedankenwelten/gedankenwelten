@@ -356,6 +356,10 @@ Rosa's Mediopassiv (*„es hat mich berührt"*) = Fromms Sein-Modus. Man kann Re
 - [[Geistesblitz/Marquardt - Zeit als Schluessel zum guten Leben]] — Marquardt wendet Fromms Haben/Sein-Unterscheidung auf Zeit an: Der moderne Zeitfetisch (Zeit sparen, managen, optimieren) ist Fromms Haben-Modus in Reinform. Marquardts Gegenthese — *Zeit bin ich selbst, keine Ressource außerhalb meiner* — ist der Sein-Modus auf das Phänomen Zeit angewandt.
 - **Bis es keine Anstrengung mehr braucht — Übung, Freundlichkeit und die erfahrene Vergänglichkeit** *(zurückgehalten, derzeit nicht öffentlich)* — eine persönliche Reflexion, die Fromms Unterscheidung erlebt: das flüchtige Glück als ein *Haben*, das nie satt macht, gegen die bleibende Zufriedenheit als ein *Sein*, das im Erkennen der Vergänglichkeit ruht.
 
+### → [[Denker/Demirovic und Sarbo — bell hooks und die Bedeutung von Klasse#Wo das Buch aufhört|Demirović und Sarbo — bell hooks und die Bedeutung von Klasse]]
+
+bell hooks, die Fromm als Teenager las, kritisiert Konsum als falsches Aufstiegsversprechen. Sie trifft ein ähnlicher Einwand wie Fromm bei Marcuse: Sie wolle den Einzelnen ändern und meide die Konsequenzen für die Strukturen.
+
 ---
 
 ## Weiterdenken

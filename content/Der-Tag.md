@@ -31,6 +31,15 @@ Drei, vier Sätze: was, woher, wozu.
 Die erste Note ist die große. Die Bestands-Notes werden über die Karte nach vorn geholt, nicht über ein
 hochgesetztes `aktualisiert:`.
 
+## 2026-12-15 · Fünfter Todestag von bell hooks
+
+Heute vor fünf Jahren starb in Kentucky Gloria Jean Watkins, die als bell hooks rund 40 Bücher schrieb. Den Namen nahm sie von ihrer Urgroßmutter und schrieb ihn klein, damit man auf die Bücher schaut und nicht auf sie. Sie kam aus einer schwarzen Arbeiterfamilie im getrennten Süden und dachte Rassismus, Geschlecht und Klasse zusammen, als ein Gefüge, das man nur gemeinsam verstehen kann. In *Die Bedeutung von Klasse* sucht sie das Wort, über das in ihrer Familie nie gesprochen wurde, und zwei Leser zeigen, wie weit das trägt. Daneben drei Notes, die dieselbe Frage von anderen Seiten stellen: was Herkunft aus uns macht und wie man über Klasse redet, ohne sie zu verschweigen.
+
+- [[Demirovic und Sarbo — bell hooks und die Bedeutung von Klasse]]
+- [[Kimberle Crenshaw — Intersektionalitaet und Critical Race Theory]] — dieselbe Denkrichtung, mit dem Streit darum, wer sie lehren darf
+- [[Hanno Sauer — Klasse]] — Klasse als Spiel versteckter Statussignale, ein ganz anderer Zugang
+- [[Lukas Baerfuss — Die Fesseln der eigenen Herkunft]] — Herkunft von innen erzählt
+
 ## 2026-12-14 · Internationaler Tag gegen Kolonialismus
 
 Am 14. Dezember 1960 beschloss die Generalversammlung der Vereinten Nationen, dass jedes Volk ein Recht auf Unabhängigkeit hat: 89 Staaten stimmten dafür, keiner dagegen, neun enthielten sich, darunter Frankreich, Großbritannien, Belgien und die USA. 1945 hatte fast ein Drittel der Menschheit in abhängigen Gebieten gelebt, heute sind es weniger als zwei Millionen Menschen. Seit 2025 ist der Jahrestag ein Gedenktag der Vereinten Nationen, heute wird er zum zweiten Mal begangen. Er fragt, was bleibt, wenn die Fahnen gewechselt haben: in der Sprache, im Denken, im eigenen Kopf. Zwei Antworten darauf liegen heute nebeneinander: Der Historiker Benjamin Zachariah warnt, das postkoloniale Denken kehre zu einem Volk zurück, das sich über vererbtes Leid bestimmt. Die Philosophin Anke Graneß sucht in Traditionen jenseits Europas ein Denken, das bei der Beziehung beginnt.

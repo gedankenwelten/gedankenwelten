@@ -379,6 +379,10 @@ Hier steht Sauer als Stimme neben Robeyns, Blom, Engelhorn und Linartas, die den
 
 Das *stigma bragging* trifft einen Teil der ADHS-Welle, die die Freiburger Psychiaterin Swantje Matthies in den sozialen Medien sieht. Der Film zeigt die anderen, für die das Wort lange nur Scham war.
 
+### → [[Denker/Demirovic und Sarbo — bell hooks und die Bedeutung von Klasse#Verachtung, die freundlich klingt|Demirović und Sarbo — bell hooks und die Bedeutung von Klasse]]
+
+Bafta Sarbo erzählt, wie Kommilitonen ihren Slang nachäfften, als Witz unter Bekannten und darum kaum anzusprechen: Klassenkampf von oben, mit Lachen, im Seminar.
+
 ---
 
 ## Weiterdenken
