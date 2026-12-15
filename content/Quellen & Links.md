@@ -7,6 +7,16 @@ tags:
 ---
 
 
+## MONITOR — Die neue Grundsicherung
+
+| | |
+|---|---|
+| **Video** | [Grundsicherung statt Bürgergeld: Weniger Sanktionen, null Einsparungen? MONITOR](https://www.youtube.com/watch?v=nWnZhchL39Q) (WDR/ARD, 14.12.2026, Andreas Maus und Véronique Gantenberg) |
+| **Zahlen der Grafik** | [Bundesagentur für Arbeit, Zeitreihe Leistungsminderungen](https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia7/zr-leistungsminderungen/zr-leistungsminderungen-dwol-0-xlsm.xlsm?__blob=publicationFile&v=1) (Dezember 2026) |
+| **Ergänzend** | [Referentenentwurf Regelbedarfsermittlungsgesetz 2027](https://www.portal-sozialpolitik.de/uploads/sopo/pdf/2026/2026-12-14_Regelbedarfsermittlungsgesetz_2027_RefE.pdf) (14.12.2026) · [Becker & Held 2021](https://www.diakonie.de/diakonie_de/user_upload/diakonie.de/PDFs/Presse/DK_Regelbedarfe_210823_Web.pdf) · [IAB-Kurzbericht 26/2026](https://doku.iab.de/kurzber/2026/kb2026-26.pdf) |
+| **Notiz** | [[Zeitgeist/MONITOR — Die neue Grundsicherung\|MONITOR — Die neue Grundsicherung]] |
+| **Transkript** | `Gedankenwelten/Transkripte/MONITOR_Grundsicherung_Sanktionen_Einsparungen_Transkript.txt` · `…_Sprecher.txt` (Einspieler nach Bauchbinde und Standbild) |
+
 ## ARTE Tracks East — Machtwechsel in Osteuropa (Albanien, Serbien, Georgien)
 
 | | |

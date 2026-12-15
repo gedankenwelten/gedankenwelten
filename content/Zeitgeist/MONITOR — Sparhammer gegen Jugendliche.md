@@ -216,6 +216,10 @@ Fünf Monate später nennt ein Jugendforscher im Radio die Jugendhilfe „krass 
 
 Priens Satz über das fehlende Wachstum ist die Kette, die Martin Oetting im November den Gen-Z-Protesten unterlegt.
 
+### → [[MONITOR — Die neue Grundsicherung]]
+
+Im Dezember prüft MONITOR die Sparversprechen bei der Grundsicherung: Angekündigt waren Milliarden, [[MONITOR — Die neue Grundsicherung#Die Milliarden|gespart wurde bisher wenig]]. Auch dort fehlt neben einer richtigen Zahl ein Satz, diesmal bei den Sanktionen.
+
 ---
 
 ## Weiterdenken

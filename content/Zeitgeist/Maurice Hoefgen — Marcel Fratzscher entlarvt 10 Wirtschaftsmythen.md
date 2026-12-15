@@ -396,6 +396,10 @@ Der dritte Fall im selben Format, und der klarste Beleg, dass Höfgen die Framin
 ### → [[Veronika Grimm — Der Preis als Signal (Jung & Naiv 612)]]
 Höfgens Rechnung, es gebe schlicht zu wenig Stellen, hat er Grimm schon 2022 bei Jung & Naiv vorgelegt; sie antwortete mit Lohnabstand und Matching.
 
+### → [[MONITOR — Die neue Grundsicherung]]
+
+Ein halbes Jahr nach der Reform liegen erste Zahlen zu den Arbeitsunwilligen vor, um die sich die Debatte dreht. [[MONITOR — Die neue Grundsicherung#Die Verweigerer, nachgezählt|MONITOR]] hat sie nachgezählt, mit den Lücken, die die Statistik noch hat.
+
 ---
 
 ## Weiterdenken

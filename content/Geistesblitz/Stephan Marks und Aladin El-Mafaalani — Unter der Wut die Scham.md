@@ -363,6 +363,10 @@ Ein junger Mann wünscht sich 2013 bei seiner Diagnose lieber Krebs als HIV, wei
 
 Zieglers Nietzsche ist der laute, der Götzen stürzt und den Willen zur Macht lehrt. Der Satz, den Marks zitiert und dem er widerspricht, gehört zu einem leiseren Nietzsche: „Wen nennst du schlecht? — Den, der immer beschämen will.“
 
+### → [[MONITOR — Die neue Grundsicherung]]
+
+Eine Zuhörerin hört in der Sprache der Regierung Beschämung, Marks stimmt knapp zu. Wie eine Mutter in Grundsicherung die Reden über Leute wie sie erlebt, steht in [[MONITOR — Die neue Grundsicherung#Was der Ton anrichtet|MONITOR — Die neue Grundsicherung]].
+
 ---
 
 ## Weiterdenken

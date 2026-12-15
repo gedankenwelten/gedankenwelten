@@ -251,6 +251,10 @@ Beide Notes beschreiben dieselbe Grundbewegung aus zwei Richtungen: Die sozialde
 
 Deutsches Gegenstück zum Labour-Muster: Bundesregierung plant Rentenniveau auf 46%, Rentenalter auf 70 — die phoenixRunde dokumentiert die Argumente und Widerstände in Echtzeit, die GCA #35 als strukturellen Selbstzerstörungsmechanismus analysiert.
 
+### → [[MONITOR — Die neue Grundsicherung]]
+
+Wie viele es von denen gibt, über die so geredet wird, zählt [[MONITOR — Die neue Grundsicherung#Die Verweigerer, nachgezählt|MONITOR — Die neue Grundsicherung]] nach: 2.594 Sanktionen wegen abgelehnter Arbeit, Ausbildung oder Maßnahme im August 2026. Die Note sagt dazu, was diese Statistik nicht sieht.
+
 ---
 
 ## Weiterdenken

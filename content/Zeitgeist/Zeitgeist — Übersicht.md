@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*418 Notes — automatisch generiert · nach Thema sortiert*
+*419 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -437,6 +437,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Michael Sterner — Energiewende-Studie und Reiche-Blockade|Michael Sterner — Energiewende-Studie und Reiche-Blockade]] — Erneuerbare könnten die Wertschöpfung auf dem Land verdoppeln, sagt eine Studie, die das Ministerium verschwieg. Michael Sterner zeigt, wie vier Gesetze Katharina Reiches die Wende bremsen.
 - [[Zeitgeist/Michael Sterner — Reiche gegen Marktwirtschaft|Michael Sterner — Reiche gegen Marktwirtschaft]] — Wer Technologieoffenheit sagt, kann Batterien trotzdem aussperren. Michael Sterner zeigt, wie Reiches Kapazitätsgesetz mit einer Zehn-Stunden-Hürde Speicher benachteiligt und Gas bevorzugt.
 - [[Zeitgeist/Michael Sterner — Soeders Energie-Irrtum Faktencheck|Michael Sterner — Söders Energie-Irrtum: Faktencheck]] — Söder nennt hundert Prozent Erneuerbare einen „Traum“. Der bayerische Energieforscher Michael Sterner prüft nach und fragt, wessen Plan wirklich unrealistisch ist.
+- [[Zeitgeist/MONITOR — Die neue Grundsicherung|MONITOR — Die neue Grundsicherung: eine erste Bilanz]] — Milliarden sollte die neue Grundsicherung sparen und härter durchgreifen. Die ersten Zahlen sagen weniger, als beide Seiten gern hätten. Bei einer Mutter angekommen ist der Ton.
 - [[Zeitgeist/MONITOR — Minijobs als Armutsfalle|MONITOR — Minijobs als Armutsfalle]] — Gedacht als Brücke in reguläre Arbeit, wirken Minijobs oft als Klebefalle. MONITOR zeigt Menschen mit drei Jobs und ohne Absicherung – und eine Union, die darüber streitet.
 - [[Zeitgeist/MONITOR — Sparhammer gegen Jugendliche|MONITOR — Sparhammer gegen Jugendliche]] — Was Sparlogik mit Menschen macht, die noch keine eigene Stimme haben: 2,7 Milliarden Euro Kürzungen bei der Jugendhilfe — und eine geheime Kanzleramt-Liste, die noch tiefer einschneidet.
 - [[Zeitgeist/Mustafa Suleyman und Yuval Noah Harari — Am Vorabend des Ueberflusses|Mustafa Suleyman und Yuval Noah Harari — Am Vorabend des Überflusses]] — Der Chef von Microsoft AI will eine KI, die dem Menschen dient und nie wie ein fühlendes Wesen erscheint. Der Historiker fragt, ob man Götter erschaffen und als Sklaven halten kann.
