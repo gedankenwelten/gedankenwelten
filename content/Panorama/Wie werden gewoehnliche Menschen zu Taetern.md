@@ -2,7 +2,7 @@
 title: "Wie werden gewöhnliche Menschen zu Tätern?"
 date: 2026-10-10
 erstellt: 2026-10-10
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-15
 description: "Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren."
 raetsel: "Einer reicht das Blatt weiter. Einer behält die Hände leer."
 panorama-art: wachsend
@@ -46,6 +46,8 @@ Was Arendt „Gedankenlosigkeit“ nennt, die Unfähigkeit, vom Standpunkt eines
 
 Für Täter der Gegenwart, die allein handeln, wird die Frage oft mit „krank“ beantwortet. Lone Actors sind tatsächlich häufiger psychisch krank als Gruppentäter, 31,9 gegen 3,4 Prozent ([Corner & Gill 2015](https://doi.org/10.1037/lhb0000102)). Über alle Terroristen hinweg liegt die Rate aber nicht über der der Bevölkerung ([Sarma, Carthy & Cox 2022, Meta-Analyse](https://doi.org/10.1002/cl2.1268)), und Krankheit und Überzeugung schließen sich nicht aus. Fast immer hatten diese Täter Kontakt zu einem Milieu, offline oder online ([Schuurman u. a. 2017](https://doi.org/10.1080/1057610X.2017.1419554)). Seit Christchurch, Poway, El Paso und Halle zitieren sie einander in Manifesten und Livestreams wie in einem eigenen Genre ([Kupper u. a. 2022](https://curis.ku.dk/ws/portalfiles/portal/336131815/kupper_et_al.pdf)). Wer einen solchen Täter „geistig verwirrt“ nennt, beantwortet die Frage dieses Abschnitts darum nicht nur — er entscheidet damit auch, ob eine Ideologie mitverhandelt wird.
 
+Eine dritte Möglichkeit kommt aus Japan. Dort stützten viele Buddhisten den Krieg in Asien, und Redner deuteten den Opfertod des Soldaten als gelebtes Nicht-Selbst. Der Zen-Priester Ichikawa Hakugen fragte nach 1945, ob die Übung selbst dazu beitrug: Wer lerne, mit den Dingen eins zu werden, dem fehle der Boden für Kritik. Der Religionswissenschaftler Christopher Ives hält das für die halbe Erklärung. Es mache vielleicht verständlich, warum kaum jemand widerstand, aber nicht den Eifer; den sucht er eher in der alten Bindung der Klöster an die Macht ([Ives 2001](https://otani.repo.nii.ac.jp/record/8537/files/EBN_Vol.33%20No.2_OCR_05.pdf), Aufsatz).
+
 **Die Stimmen**
 
 - **[[Hannah Arendt — Die Banalität des Bösen#Die Banalität des Bösen — das Kernkonzept|Hannah Arendt]]:** Das Böse braucht keinen bösen Willen; es genügt, nicht mehr vom Standpunkt eines anderen aus zu denken, und dann wird ein pflichtbewusster Beamter zum Verwaltungsmassenmörder.
@@ -57,6 +59,7 @@ Für Täter der Gegenwart, die allein handeln, wird die Frage oft mit „krank�
 - **[[Götz Aly — Wie konnte das geschehen#Von hinten anfangen|Götz Aly]]:** Die Mehrheit der Deutschen glaubte Hitler weder die Weltanschauung noch den Fanatismus; sie wurde durch Interessen und gezielte Einbeziehung gewonnen.
 - **[[Denker/Shida Bazyar — Die Luecken#Weil sie es sein wollen|Shida Bazyar]]:** Die Schriftstellerin erzählt bei den Nationalsozialisten in ihrem Roman Not und Vorteil bewusst nicht als Gründe mit. Sie sollen es sein, „weil sie das sein wollen“, sagt sie im Gespräch über ihre Figuren, als mündige Erwachsene; befriedigt hat die Antwort sie selbst nicht.
 - **[[Marcant und Eichi — Ausstieg aus der Neonazi-Szene#Bomberjacke statt Weltbild|Eichi]]:** Die politische Richtung habe ihn gar nicht interessiert, nur die Jungs nicht zu enttäuschen — und doch besteht er darauf, selbst gewählt zu haben.
+- **[[Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich#Heraus aus dem Ich, hinein in was?|Ichikawa Hakugen]]** (in der Nachbesprechung zu Yasuo Deguchi): Wer geübt hat, mit den Dingen eins zu werden und die Umstände anzunehmen, dem fehle der Boden, von dem aus er widersprechen könnte. Das erklärt das Stillhalten, weniger das Mittun.
 
 <details><summary>Weitere Stimmen (7)</summary>
 
@@ -243,6 +246,7 @@ Dass Menschen eine Auskunft meiden, die sie in die Pflicht nähme, lässt sich a
 | 28.11.2026 | [[Lucie Kluge — Goebbels Telefonistin erinnert sich#Nachbesprechung|Lucie Kluge — Goebbels’ Telefonistin erinnert sich]] | Neue Frage „Was weiß, wer nur dabei ist?“: Johnson & Reuband 2005, Wildt 2008 (wissen können, wissen wollen; Dürkefelden), Rundfunkverordnung 1939 („Anstandspflicht“), Bajohr & Pohl 2006 (Vergeltungsangst statt Scham), Longerich 2006 (Mitwisser), Vu u. a. 2023 (Meta-Analyse), Grossman & van der Weele 2016, Hertwig & Engel 2016 · Aly, Kluge, Fromm, Arendt, Fleming, Wagner, Niess, Davies als Stimmen |
 | 08.12.2026 | [[Denker/Shida Bazyar — Die Luecken#Genügt es, dass sie es wollten?\|Shida Bazyar — Die Lücken]] | Gedankenlos oder überzeugt, vom Roman her: die Entscheidung ohne Begründung, neben Mann 2000, Browning 2025 und Alys Vorteilen · neu Bazyar |
 | 13.12.2026 | [[Geistesblitz/Susan Benesch und Cathy Buerger — Wie aus Worten Gewalt wird#Milwaukee, Dezember 2026|Susan Benesch und Cathy Buerger — Wie aus Worten Gewalt wird]] | Gehorsam, Gruppe oder Gelegenheit: der Anschlag auf die Moschee in Milwaukee am Raster des Dangerous Speech Project (Reinheit, Angriff auf Frauen, Spiegelvorwurf), Benzin, Geysir, Gegenrede; Bandura 1975 (Entmenschlichung und geteilte Verantwortung) |
+| 15.12.2026 | [[Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich#Heraus aus dem Ich, hinein in was?\|Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich]] | Gedankenlos oder überzeugt, am japanischen Zen im Krieg: Ichikawa, Ives 2001 |
 
 ---
 

@@ -165,6 +165,10 @@ Anattā wächst aus [[Vipassana — Anicca|Anicca]] und führt zu [[Vipassana �
 - [[Walther Ziegler — Buddha in 60 Minuten]] — das bedingte Entstehen als philosophische Herleitung dessen, was Goenka als Praxis lehrt
 - [[Geistesblitz/Barbara Tversky — Denken beginnt nicht im Kopf]] — Bewegung und Geste fördern das Denken, sagt Tversky, auf noch rätselhafte Weise; bei Goenka ist auch der Körper selbst in Bewegung
 
+### → [[Denker/Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich#Kein Ich oder ein größeres?|Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich]]
+
+In der Kyoto-Schule führt der Weg aus dem einzelnen Ich zu einem größeren, wahren. Goenka lässt die Stelle leer. Die Nachbesprechung dort fragt, ob beides dasselbe ist.
+
 ---
 
 ## Weiterdenken

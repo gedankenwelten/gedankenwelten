@@ -270,6 +270,10 @@ Von Allmen erzählt, seine Generation habe mit bewusstseinserweiternden Drogen b
 
 Das Panorama fragt, wem Meditation schaden kann, und nennt auch die Achtsamkeit, die der Leistung dient, und den Lehrer, der zu mächtig wird. Shukman berührt beides. Seine Antwort sind Begleitung durch einen Menschen und eine Entwicklung in allen vier Herbergen; gemessen hat das niemand.
 
+### → [[Denker/Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich|Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich]]
+
+Deguchi erzählt Scobel, woher die Rede vom wahren Ich in Japans Philosophie kommt. Die Nachbesprechung fragt, was im Krieg aus ihr wurde.
+
 ---
 
 ## Weiterdenken

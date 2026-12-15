@@ -124,6 +124,8 @@ In der Verteilungsfrage nennt er den „Klassenkampf“ beim Namen, „nicht, we
 - [[DenkerVita/Michel Foucault]] — Über den späten Foucault, Freiheit und Wahrheit hat Gabriel 2012 geschrieben; wo Foucault Wahrheit an Macht bindet, will Gabriel moralische Tatsachen erkennen
 - [[DenkerVita/Sven Körner]] — Gegenstimme zu „KI ist Kreativität“: Der KI-Unternehmer sieht die heutige KI stark im Ausschöpfen des Bekannten und das Erkunden beim Menschen, mit dem Bild der Bienen, von denen ein kleiner Teil „wirres Zeug“ fliegt und die neue Wiese findet.
 
+- [[DenkerVita/Yasuo Deguchi|Yasuo Deguchi]] — Mit ihm schrieb Gabriel 2025 ein Buch über neuen moralischen Realismus und den WE-turn; Gabriel berät sein Institut in Kyoto.
+
 ---
 
 ## Gedankenwelten-Notes

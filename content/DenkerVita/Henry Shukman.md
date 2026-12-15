@@ -77,7 +77,8 @@ tags: [denker-vita, buddhismus, zen, meditation, achtsamkeit, liebe, lyrik]
 
 ## Verbindungen zu anderen Denkern
 
-*(wird von Montaigne befüllt)*
+- [[DenkerVita/Gert Scobel|Gert Scobel]] — sein Schüler seit 2012, im Gespräch über *Ursprüngliche Liebe* zugleich sein Befrager.
+- [[DenkerVita/Yasuo Deguchi|Yasuo Deguchi]] — Beide sprechen von einem Selbst, das größer ist als das einzelne: Shukman aus der Übung, Deguchi aus der Philosophiegeschichte (unsere Einordnung).
 
 ## Gedankenwelten-Notes
 

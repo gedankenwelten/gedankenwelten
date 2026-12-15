@@ -338,6 +338,10 @@ Fleming hält dagegen, die Nachrichten über Auschwitz seien seit 1942 da gewese
 
 Ein Präsident, der einen Kriegsherrn „My friend“ nennt und erklärt, er könne nicht für Amerika sprechen, bringt das Persönliche an den Verhandlungstisch, auf eine Weise, die Arendt ein Verhängnis nannte. Am Ende der Folge fragen drei ZDF-Korrespondenten, welchen Preis sie für Europas Freiheit zu zahlen bereit wären.
 
+### → [[Denker/Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich#Heraus aus dem Ich, hinein in was?|Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich]]
+
+Auch in Kyoto fiel Philosophen zum Krieg etwas ein. Die Nachbesprechung zeigt, wie zwiespältig das Bild ist.
+
 ---
 
 ## Weiterdenken

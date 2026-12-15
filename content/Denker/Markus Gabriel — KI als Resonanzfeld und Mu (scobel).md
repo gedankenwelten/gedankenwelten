@@ -322,6 +322,10 @@ In einer späteren Folge begründet Scobel, der Maschine fehle Geist, weil „ni
 
 Die Gegenstimme zu „KI ist Kreativität“: Der KI-Unternehmer Sven Körner vermutet, ausdrücklich streitbar, dass die heutige KI im schlimmsten Fall verstärkt, was man ihr gibt, dann passiere „potenziell nichts Neues“. Sein Bild sind die Bienen: Ein kleiner Teil fliegt „wirres Zeug“ und findet die neue Wiese, und dieses Erkunden könnten „nach wie vor Menschen signifikant besser“.
 
+### → [[Denker/Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich|Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich]]
+
+Deguchi, hier Gabriels Mitdenker in der Nondualität, erzählt dort selbst, wie die Kyoto-Schule entstand. Die Nachbesprechung zeigt auch das Wir der Kriegsjahre.
+
 ---
 
 ## Weiterdenken

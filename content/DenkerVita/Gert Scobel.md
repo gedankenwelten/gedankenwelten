@@ -124,6 +124,7 @@ Parteipolitisch tritt Scobel in den Notes nicht auf. Er hat aber über Politik g
 
 **Aus seinen Formaten (Denker-Porträts und Gespräche):**
 
+- [[Denker/Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich]] — wie in Japan Zen und westliche Philosophie zusammenliefen
 - [[Denker/scobel — Foucault Aufklaerung als Haltung]]
 - [[Denker/scobel — Luhmann Abklaerung der Aufklaerung]]
 - [[Denker/scobel — Lyotard das Ende der Wahrheit]]

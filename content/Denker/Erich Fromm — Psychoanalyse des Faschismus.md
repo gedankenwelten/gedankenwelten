@@ -334,6 +334,10 @@ Robert Misik stellt sich in diese Linie, mit Adorno, Löwenthal und Freud als Kr
 
 Was Fromm rationale Autorität nennt, beschreibt der Bildungspolitiker Hellmut Becker 1969 als Aufgabe des Lehrers: „sich überflüssig zu machen“. Adorno ergänzt mit Freud, dass die Ablösung „nie ohne Narben“ gelingt. Die Nähe ist unsere Beobachtung, aufeinander beziehen sie sich dort nicht.
 
+### → [[Denker/Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich#Heraus aus dem Ich, hinein in was?|Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich]]
+
+Die Kyoto-Schule sucht das wahre Ich jenseits des einzelnen. Mit Fromm lässt sich fragen, wann daraus Unterwerfung wird.
+
 ---
 
 ## Weiterdenken

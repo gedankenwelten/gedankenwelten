@@ -12,6 +12,9 @@ tags: [meta]
 ## Hellmut Becker
 **Status:** ✓ Vollanalyse → [[DenkerVita/Hellmut Becker]]
 
+## Yasuo Deguchi
+**Status:** ✓ Vollanalyse → [[DenkerVita/Yasuo Deguchi]]
+
 ## Henry Shukman
 **Status:** ✓ Vollanalyse → [[DenkerVita/Henry Shukman]]
 

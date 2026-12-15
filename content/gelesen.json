@@ -159,17 +159,17 @@
    "aufrufe": 7
   },
   {
-   "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
-   "leser": 6,
-   "aufrufe": 8
-  },
-  {
    "pfad": "/Denker/Rainer-Mausfeld-Warum-schweigen-die-Lämmer",
    "leser": 6,
    "aufrufe": 7
   },
   {
    "pfad": "/DenkerVita/Joerg-Baberowski",
+   "leser": 6,
+   "aufrufe": 7
+  },
+  {
+   "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
    "leser": 6,
    "aufrufe": 7
   },
@@ -185,6 +185,11 @@
   },
   {
    "pfad": "/DenkerVita/Valentina-Chiofalo",
+   "leser": 6,
+   "aufrufe": 6
+  },
+  {
+   "pfad": "/Geistesblitz/Christian-Bauckhage-KI-Wir-haben-noch-gar-nichts-gesehen",
    "leser": 6,
    "aufrufe": 6
   },
@@ -274,11 +279,6 @@
    "aufrufe": 5
   },
   {
-   "pfad": "/Geistesblitz/Christian-Bauckhage-KI-Wir-haben-noch-gar-nichts-gesehen",
-   "leser": 5,
-   "aufrufe": 5
-  },
-  {
    "pfad": "/Denker/Paul-Ricoeur-Die-zweite-Naivitaet",
    "leser": 4,
    "aufrufe": 8
@@ -315,8 +315,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 41,
-     "aufrufe": 43
+     "leser": 40,
+     "aufrufe": 42
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -344,11 +344,6 @@
      "aufrufe": 20
     },
     {
-     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
-     "leser": 9,
-     "aufrufe": 9
-    },
-    {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
      "leser": 8,
      "aufrufe": 9
@@ -364,7 +359,7 @@
      "aufrufe": 8
     },
     {
-     "pfad": "/DenkerVita/Stephan-Bartunek",
+     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
      "leser": 7,
      "aufrufe": 7
     },
@@ -375,6 +370,11 @@
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
+     "leser": 6,
+     "aufrufe": 6
+    },
+    {
+     "pfad": "/DenkerVita/Stephan-Bartunek",
      "leser": 6,
      "aufrufe": 6
     },
@@ -469,11 +469,6 @@
      "aufrufe": 2
     },
     {
-     "pfad": "/DenkerVita/Christine-Braehler",
-     "leser": 2,
-     "aufrufe": 2
-    },
-    {
      "pfad": "/DenkerVita/Christof-Spitz",
      "leser": 2,
      "aufrufe": 2
@@ -500,6 +495,11 @@
     },
     {
      "pfad": "/DenkerVita/Tom-Krebs",
+     "leser": 2,
+     "aufrufe": 2
+    },
+    {
+     "pfad": "/Geistesblitz/Christian-Bauckhage-KI-Wir-haben-noch-gar-nichts-gesehen",
      "leser": 2,
      "aufrufe": 2
     },
@@ -554,11 +554,6 @@
      "aufrufe": 2
     },
     {
-     "pfad": "/Zeitgeist/Raul-Krauthausen-Teilgabe-statt-Teilhabe",
-     "leser": 2,
-     "aufrufe": 2
-    },
-    {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
      "leser": 2,
      "aufrufe": 2
@@ -589,11 +584,6 @@
      "aufrufe": 2
     },
     {
-     "pfad": "/Denker/Walther-Ziegler-Adorno-in-60-Minuten",
-     "leser": 1,
-     "aufrufe": 2
-    },
-    {
      "pfad": "/Denker/Walther-Ziegler-Nietzsche-in-60-Minuten",
      "leser": 1,
      "aufrufe": 2
@@ -605,6 +595,16 @@
     },
     {
      "pfad": "/Geistesblitz/Christian-Bauckhage-Die-Hypothese-von-der-Weltherrschaft",
+     "leser": 1,
+     "aufrufe": 2
+    },
+    {
+     "pfad": "/Spuren/AfD-an-der-Macht-die-Probe-auf-das-Gutachten",
+     "leser": 1,
+     "aufrufe": 2
+    },
+    {
+     "pfad": "/Zeitgeist/Energiesubventionen-Deutschland-Atomkraft-vs.-Erneuerbare-Energien",
      "leser": 1,
      "aufrufe": 2
     }
@@ -769,17 +769,17 @@
      "aufrufe": 7
     },
     {
-     "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
-     "leser": 6,
-     "aufrufe": 8
-    },
-    {
      "pfad": "/Denker/Rainer-Mausfeld-Warum-schweigen-die-Lämmer",
      "leser": 6,
      "aufrufe": 7
     },
     {
      "pfad": "/DenkerVita/Joerg-Baberowski",
+     "leser": 6,
+     "aufrufe": 7
+    },
+    {
+     "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
      "leser": 6,
      "aufrufe": 7
     },
@@ -795,6 +795,11 @@
     },
     {
      "pfad": "/DenkerVita/Valentina-Chiofalo",
+     "leser": 6,
+     "aufrufe": 6
+    },
+    {
+     "pfad": "/Geistesblitz/Christian-Bauckhage-KI-Wir-haben-noch-gar-nichts-gesehen",
      "leser": 6,
      "aufrufe": 6
     },
@@ -880,11 +885,6 @@
     },
     {
      "pfad": "/Geistesblitz/Christian-Bauckhage-KI-Agenten-10,-Schon-wieder-Dekaden-vergangen",
-     "leser": 5,
-     "aufrufe": 5
-    },
-    {
-     "pfad": "/Geistesblitz/Christian-Bauckhage-KI-Wir-haben-noch-gar-nichts-gesehen",
      "leser": 5,
      "aufrufe": 5
     },
@@ -1694,6 +1694,11 @@
      "aufrufe": 5
     },
     {
+     "pfad": "/Geistesblitz/Christian-Bauckhage-KI-Wir-haben-noch-gar-nichts-gesehen",
+     "leser": 4,
+     "aufrufe": 4
+    },
+    {
      "pfad": "/DenkerVita/Mae-Bengert",
      "leser": 4,
      "aufrufe": 4
@@ -1745,11 +1750,6 @@
     },
     {
      "pfad": "/Zeitgeist/Susan-Neiman-Nennen-wir-es-boese",
-     "leser": 3,
-     "aufrufe": 3
-    },
-    {
-     "pfad": "/Geistesblitz/Christian-Bauckhage-KI-Wir-haben-noch-gar-nichts-gesehen",
      "leser": 3,
      "aufrufe": 3
     },

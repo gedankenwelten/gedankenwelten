@@ -142,6 +142,8 @@ Karatani ist **kein konventioneller Marxist**, obgleich Marx zentral für sein D
 - [[DenkerVita/Ardalan Ibrahim]] — Beide lesen Platon als Beginn des antidemokratischen Rückschlags. In *Transcritique* sieht Karatani das Herz der attischen Demokratie im Los, weil es Kontingenz in das Machtzentrum bringt; alle Ämter zu losen hält er aber für unrealistisch und schlägt nur vor, das wichtigste Amt unter drei Gewählten auszulosen ([Auszug](https://equalitybylot.com/2011/06/30/karatani-on-sortition/)). Ibrahim geht den ganzen Weg.
 - [[DenkerVita/Silvia Rivera Cusicanqui]] — Ihre Gemeinschaften aus Aymara-Gegenseitigkeit und ihr Misstrauen gegen jeden Staat, auch einen indigenen, sind ein gelebter Versuch dessen, was Karatani Assoziation nennt. Offen bleibt, ob das über die Größe einer Versammlung hinaus trägt.
 
+- [[DenkerVita/Yasuo Deguchi|Yasuo Deguchi]] — Deguchi sucht das Selbst im Wir; mit Karatani lässt sich fragen, wem ein Wir dient (unsere Einordnung).
+
 ## Empfehlenswerte Videos & Vorträge
 
 - [Kojin Karatani, Lecture 1.1 — Beyond the Trinity](https://www.youtube.com/watch?v=OqPCs416b7E) — Vortrag an der Stanford University (Oktober 2007); Einführung in die Triade aus Kapital, Nation und Staat

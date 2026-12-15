@@ -175,6 +175,8 @@ Deutsche Originalausgaben, chronologisch.
 
 - [[DenkerVita/Friedrich Nietzsche|Friedrich Nietzsche]] — Den *Zarathustra* las Buber als Halbwüchsiger und musste sich erst langsam wieder gegen ihn freischreiben. Seine *Gottesfinsternis* („Gott ist nicht tot“) neben den tollen Menschen zu legen, ist unsere Brücke; Buber nennt Nietzsche dort nicht.
 
+- [[DenkerVita/Yasuo Deguchi|Yasuo Deguchi]] — Wo Buber vom Du ausgeht, geht Deguchi vom Wir aus (unsere Einordnung).
+
 ---
 
 ## Gedankenwelten-Notes

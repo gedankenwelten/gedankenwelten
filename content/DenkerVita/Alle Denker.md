@@ -220,6 +220,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## D
 
+**[[DenkerVita/Yasuo Deguchi|Yasuo Deguchi]]** — Philosoph (*1962, Universität Kyoto), Ko-Vorsitzender des Kyoto Institute of Philosophy; „Self-as-We“: Niemand handelt allein, darum ist das Selbst ein Wir, zu dem das Ich gehört
+
 **[[DenkerVita/Asmaa Dehbi|Asmaa Dehbi]]** — Erziehungswissenschaftlerin am SZIG (Universität Freiburg); antimuslimischer Rassismus und Soziale Arbeit, warum Betroffene von Zwang lieber schweigen, als zum „Beweis“ zu werden
 
 **[[DenkerVita/Anja Dahlmann|Anja Dahlmann]]** — Rüstungskontrollexpertin (IFSH); autonome Waffensysteme und militärische KI, menschliche Kontrolle über Waffengewalt, feministische Rüstungskontrolle
