@@ -957,6 +957,10 @@ Mechanismus, nicht nach dem Ausmaß. Nichts hier ist mit dem verglichen, wovon A
 
 Der Gedanke, der aus dieser Spur wuchs. Er sucht Ricards Stein nicht beim Staat, sondern in den kleinen Händen: beim Lehrgeld, beim weggeworfenen Becher, beim Antibiotikum gegen die Erkältung. Der Stein fällt spät, auf Umwegen und verwandelt zurück, und keiner erkennt ihn als seinen.
 
+### → [[Zeitgeist/ARTE Mit offenen Karten — Trumps Wirtschaftspolitik|ARTE Mit offenen Karten — Trumps Wirtschaftspolitik]]
+
+ARTE rechnet vor, was der Einsatz in Minneapolis die Wirtschaft kostete, die Stadt schätzt fast 700 Millionen Dollar. Die Note fragt, was vom Einwand bliebe, wenn die Abschiebungen sich rechneten.
+
 ## Quellen
 
 **Maßstab**

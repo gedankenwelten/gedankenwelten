@@ -365,6 +365,10 @@ Diese Note friert ein, was Dalio denkt. Die Spur prüft, ob er recht behält. Si
 
 Der Gegenentwurf zur Zyklusform. Dalios vier Wege aus der Schuldenfalle setzen voraus, dass am Ende wieder eine Wachstumsphase steht; Herrmanns Rechnung sagt, dass die Energie für diese Phase fehlt und sinkende Effizienz volkswirtschaftlich Schrumpfen heißt. Bemerkenswert ist die Überschneidung im Werkzeugkasten: Was Dalio finanzielle Repression nennt und als Vorboten des Verfalls führt, heißt bei ihr Rationierung und ist der geordnete Ausweg. Der Streit geht um die Frage, ob dieselben Maßnahmen eine Diagnose sind oder ein Programm.
 
+### → [[Zeitgeist/ARTE Mit offenen Karten — Trumps Wirtschaftspolitik|ARTE Mit offenen Karten — Trumps Wirtschaftspolitik]]
+
+Wie es der amerikanischen Wirtschaft ein gutes halbes Jahr nach Dalios Auftritt geht: 3,7 Prozent Inflation im November 2026, eine Zinserhöhung am 9. Dezember, und die KI-Werte stürzten im Herbst zweimal ab.
+
 ---
 
 ## Weiterdenken

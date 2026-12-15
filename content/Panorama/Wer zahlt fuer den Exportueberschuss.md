@@ -2,7 +2,7 @@
 title: "Wer zahlt für den Exportüberschuss?"
 date: 2026-10-31
 erstellt: 2026-10-31
-aktualisiert: 2026-10-31
+aktualisiert: 2026-12-15
 description: "Der Überschuss des einen ist das Defizit des anderen, das bestreitet niemand. Wer die Rechnung trägt, ist offen: die Nachbarn, die eigenen Beschäftigten oder die Sparer, deren Geld im Ausland schlecht angelegt wurde?"
 raetsel: "Wir bauten die Autos. Das Geld, sie zu kaufen, liehen wir ihnen."
 panorama-art: wachsend
@@ -77,6 +77,8 @@ Ein Teil der Rechnung liegt im eigenen Land. Wer einen Überschuss hat, baut For
 
 Die beste Verteidigung des Überschusses ist das Alter. Eine Gesellschaft, die rasch altert, spart vernünftigerweise für später, auch im Ausland. Ein Modell von Matthias Schön und Nikolai Stähler kann damit Überschüsse von bis zu 15 Prozent erzeugen, aber nur, solange die anderen Länder nicht ebenfalls altern. Mit den tatsächlichen, weitgehend parallelen Bevölkerungstrends erklärt die Alterung im Schnitt der Jahre 2000 bis 2018 rund 2,8 Prozent des BIP, mit China gerechnet 1,2 Prozent; um 2035 würde ihr Beitrag negativ ([Schön & Stähler 2020](https://doi.org/10.1016/j.econmod.2019.10.034), Modellstudie). Das rechtfertigt einen Teil des Überschusses, den größeren nicht.
 
+**Und wenn sich der Schuldner wehrt?** Die USA sind das größte Defizitland, und Trump versuchte es mit Zöllen. Gezahlt haben sie vor allem Amerikaner: 2025 kamen rund 92 Prozent des Zolls im amerikanischen Einfuhrpreis an ([Gopinath & Neiman 2026](https://doi.org/10.1257/jep.20251486), Übersichtsarbeit). Das Defizit blieb. 2025 lag es bei 901,5 Milliarden Dollar nach 903,5 im Jahr davor, und im Vergleich von 151 Ländern haben Zölle auf die Handelsbilanz „only small effects“ ([Furceri u. a. 2018](https://doi.org/10.3386/w25402), Arbeitspapier). Der Ökonom Michael Pettis hält trotzdem dagegen: In einem Land, das zu viel verbraucht, besteuere der Zoll den Konsum und setze damit an der richtigen Stelle an, wenn auch als *„blunt instrument“* ([Foreign Affairs 2024](https://www.foreignaffairs.com/united-states/how-tariffs-can-help-america) · [Carnegie 2024](https://assets.carnegieendowment.org/static/files/Pettis_Hogan_Trade%20Intervention%20for%20Freer%20Trade_final.pdf)). Wie das Defizit von Land zu Land wandert, zeigt die Grafik in der [[Zeitgeist/ARTE Mit offenen Karten — Trumps Wirtschaftspolitik#Wer zahlt die Zölle?|ARTE-Note]].
+
 **Die Stimmen**
 
 - **[[Heiner Flassbeck — Die Wahrheit ueber Staatsschulden#Die Auslandsillusion — Verlierer als Rentengaranten|Heiner Flassbeck]]** — Die Verlierer im Wettbewerb sollen Kredite aufnehmen, *„um unsere Autos zu bezahlen“*, und mit den Zinsen die deutsche Rente sichern: *„Erst machen wir sie kaputt und dann sollen sie unsere Rente bezahlen.“*
@@ -85,6 +87,9 @@ Die beste Verteidigung des Überschusses ist das Alter. Eine Gesellschaft, die r
 - **[[Varoufakis — 2008 Crash, Populismus und Europa#Griechenland: Bankenbailout durch die Hintertür|Yanis Varoufakis]]** — Ein Banker der Deutschen Bank habe ihm 1998 gesagt: *„You Greeks are our wet dream“*; die Banken schwammen im Geld aus den Überschüssen, und der Euro nahm ihnen das Wechselkursrisiko.
 - **[[Walther Ziegler — Smith in 60 Minuten#Freihandel gegen Merkantilismus|Adam Smith]]** — Wie viel Silber im Keller des Königs liegt, davon hat das Volk nichts.
 - **[[Heiner Flassbeck — Krise und Rechtsruck#3. Die Unternehmen sparen — und das Ausland wird Schuldner|Heiner Flassbeck]]** (zum Ton) — *„Wir brauchen sie als Schuldner, beschimpfen sie dafür, dass sie Schulden machen – das ist doch genial.“*
+
+- **[[Heiner Flassbeck — Deutschlands groesstes Tabu#Trump und die Leistungsbilanzen — eine 25 Jahre alte Klage|Heiner Flassbeck]]** (zu Trump) — *„Ja, du hast im Prinzip recht“*, hätte man ihm sagen sollen; Zölle seien trotzdem keine Lösung, die Überschussländer müssten mehr einführen.
+- **[[Zeitgeist/Susanne Weigelin-Schwiedrzik — China in den Krieg treiben#Warum Sanktionen an China abprallen|Susanne Weigelin-Schwiedrzik]]** — Die amerikanischen Zölle bezahlen nach ihrer Beobachtung vor allem die Armen, deren billige Ware aus China kam.
 
 <details><summary>Weitere Stimmen (1)</summary>
 
@@ -132,6 +137,7 @@ Was das politisch kostet, verhandelt ein anderes Panorama: Regionale Kürzungen 
 
 | Datum | Note | vertieft |
 |---|---|---|
+| 15.12.2026 | [[Zeitgeist/ARTE Mit offenen Karten — Trumps Wirtschaftspolitik#Wer zahlt die Zölle?\|ARTE Mit offenen Karten — Trumps Wirtschaftspolitik]] | Der Blick vom Defizitland aus: Wer Trumps Zölle zahlt (Gopinath & Neiman 2026, Cavallo u. a.), ob sie ein Defizit senken (Furceri u. a. 2018), die Gegenposition von Pettis |
 | 31.10.2026 | [[Heiner Flassbeck — Krise und Rechtsruck#War die deutsche Lohnzurückhaltung der Motor der Euro-Ungleichgewichte?\|Heiner Flassbeck — Krise und Rechtsruck]] | Gründungsnote: Lohn- und Kapitalkanal der Euro-Ungleichgewichte, Sparen in der Krise (Albu 2022, Chen 2013, Hale & Obstfeld 2016, Blanchard & Leigh 2013, Jordà & Taylor 2016, Alesina 2015, Guajardo 2014); dazu bei Anlage Verteilung und Firmenersparnis (Belabed 2016, Chen, Karabarbounis & Neiman 2017), Renditen (Hünnekes 2025) und Alterung (Schön & Stähler 2020) |
 
 ---

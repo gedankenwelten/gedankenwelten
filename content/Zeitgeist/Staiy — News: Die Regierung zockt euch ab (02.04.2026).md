@@ -49,7 +49,7 @@ Tilly ist für seine bissig-satirischen Mottowagen im Düsseldorfer Rosenmontags
 - Zölle auf chinesische Importe stiegen bis auf 145%, wurden dann nach Handelsdeal auf 30% gesenkt.
 - Der US Supreme Court kassierte im Februar einen Großteil der Trumpzölle. Über 1.800 Firmen klagen auf Rückerstattung, darunter FedEx und Costco.
 
-[▶ 10:02](https://www.youtube.com/watch?v=Vh5Cf4DgNRY&t=602) — Das Institut für Weltwirtschaft (IfW Kiel) errechnete: **96% der Zölle wurden an US-Verbraucher weitergegeben** — sie wirken wie eine Konsumsteuer. Der Kongress-Wirtschaftsausschuss beziffert die Mehrbelastung einer durchschnittlichen amerikanischen Familie auf mehrere hundert Dollar im Jahr. Ökonomin Samina Sultan (IW): *„Die Zollpolitik ist nicht wirklich aufgegangen. Es klafft eine Lücke zwischen den Ankündigungen des Präsidenten und der Wirklichkeit."*
+[▶ 10:02](https://www.youtube.com/watch?v=Vh5Cf4DgNRY&t=602) — Das Institut für Weltwirtschaft (IfW Kiel) errechnete: **96 % der Zollkosten blieben in den USA hängen**, bei Importeuren, Händlern und Kunden; nur 4 % trugen die ausländischen Exporteure. Die Zölle wirken damit wie eine Steuer auf den eigenen Verbrauch. Der Kongress-Wirtschaftsausschuss beziffert die Mehrbelastung einer durchschnittlichen amerikanischen Familie auf mehrere hundert Dollar im Jahr. Ökonomin Samina Sultan (IW): *„Die Zollpolitik ist nicht wirklich aufgegangen. Es klafft eine Lücke zwischen den Ankündigungen des Präsidenten und der Wirklichkeit."*
 
 [▶ 10:48](https://www.youtube.com/watch?v=Vh5Cf4DgNRY&t=648) — Unerwartetes Ergebnis: Durch die US-Abschottung sind andere Länder **enger zusammengerückt**. Die EU hat Freihandelsabkommen mit Australien, Indien und den Mercosur-Staaten ausgehandelt. Washington setzt auf Isolation — der Rest der Welt diversifiziert.
 
@@ -87,7 +87,10 @@ Haushalte unter 1.300 € Nettoeinkommen geben laut Statistischem Bundesamt bere
 > Quelle: [meinungsmache.de — Moskauer Gericht entscheidet über Urteil](https://meinungsmache.de/article/moskauer-gericht-entscheidet-ueber-urteil-gegen-deutschen-karnevalisten)
 
 > [!success] Bestätigt — Trumps Handelsbilanzdefizit kaum verbessert
-> US-Handelsbilanzdefizit 2025: 901 Mrd. Dollar laut Bureau of Economic Analysis. IfW-Berechnung: 96% der Zölle an US-Verbraucher weitergegeben.
+> US-Handelsbilanzdefizit 2025: 901 Mrd. Dollar laut Bureau of Economic Analysis. IfW-Berechnung: 96 % der Zolllast tragen US-Käufer, gemessen an der Grenze, also zuerst die Importeure. Wie viel davon bei den Verbrauchern ankommt, hat das Institut nicht gemessen ([Kiel Policy Brief 201](https://www.kielinstitut.de/fileadmin/Dateiverwaltung/IfW-Publications/fis-import/92fb3f30-07b8-4dcf-b2bc-fbefb831f1a1-KPB201_EN.pdf)).
+>
+> *Korrigiert am 15.12.2026: Hier stand „an US-Verbraucher weitergegeben“.* Mehr dazu: [[Zeitgeist/ARTE Mit offenen Karten — Trumps Wirtschaftspolitik#Wer zahlt die Zölle?|Wer zahlt die Zölle?]]
+>
 > Quelle: [meinungsmache.de — Trumps Zollkrieg entlarvt sich als Eigentor](https://meinungsmache.de/article/trumps-zollkrieg-entlarvt-sich-als-eigentor)
 
 > [!success] Bestätigt — Luftverkehrssteuer-Senkung beschlossen

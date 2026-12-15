@@ -439,6 +439,10 @@ Arendt liebt „nur meine Freunde“ und hält es für ein „sehr großes Verh�
 
 Eine Woche später kehrt Theveßens „Selbstmord aus Angst vor dem eigenen Tod“ wieder, diesmal gegen eine Kapitulation aus Verhandlungsschwäche, und Röller spielt den Anwalt der Gegenseite.
 
+### → [[Zeitgeist/ARTE Mit offenen Karten — Trumps Wirtschaftspolitik|ARTE Mit offenen Karten — Trumps Wirtschaftspolitik]]
+
+Röllers Satz, entscheidend sei, was hinten rauskommt, steht dort neben dem Gegenbefund: Für den Datenanalysten G. Elliott Morris zählte die Einwanderungspolitik mindestens so viel wie die Preise.
+
 ---
 
 ## Weiterdenken

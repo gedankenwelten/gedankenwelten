@@ -770,6 +770,9 @@ Die taz-Runde vom 04.11. hält die lahme Ente für die falsche Erwartung: Ein Ap
 
 Im Oktober vermutet Steven Bartlett im Gespräch mit Selenskyj, Trump fürchte vor den Zwischenwahlen die Energiepreise mehr als alles, was in der Ukraine geschieht; die Wahlnacht hat diese Vermutung geprüft.
 
+### → [[Zeitgeist/ARTE Mit offenen Karten — Trumps Wirtschaftspolitik|ARTE Mit offenen Karten — Trumps Wirtschaftspolitik]]
+
+Die Wirtschaft hinter der Wahl: was die Sendung im Frühjahr 2026 sah, was seither geschah, und warum eine Formel aus Wachstum und Inflation das Ergebnis weit verfehlte.
 
 ## Quellen
 

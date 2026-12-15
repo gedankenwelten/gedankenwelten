@@ -255,6 +255,10 @@ Van Tulleken folgt der Bohne bis ins Regal: Soja, Mais, Weizen und Reis werden z
 
 Dass Futtersoja Wald frisst, ist das Gegenstück zu dem Einwand, der in der Furtwängler-Doku gegen eine pestizidfreie Landwirtschaft fällt („dann zerstören wir den Regenwald“); dort rechnet der Biobauer von Mackensen mit Futter und Verschwendung dagegen.
 
+### → [[Zeitgeist/ARTE Mit offenen Karten — Trumps Wirtschaftspolitik|ARTE Mit offenen Karten — Trumps Wirtschaftspolitik]]
+
+Eine spätere Folge derselben Reihe zieht die Bilanz der Zölle im eigenen Land: Das amerikanische Defizit blieb 2025 fast gleich, und den größten Teil der Last trugen amerikanische Firmen und Kunden.
+
 ---
 
 ## Weiterdenken

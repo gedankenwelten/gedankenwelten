@@ -310,6 +310,10 @@ Bauckhage nennt den Transformer „das Dümmste" und legt die Energierechnung da
 
 Zwei Tage nach den Wahlen, in denen dieser Widerstand eine Wahlkampffrage war, las die Börse ihn als Risiko: Der Nasdaq fiel am 5. November 2026 um 5,5 %. Der ARTE-Film über Gefühle am Finanzmarkt zeigt, wie schnell aus einer solchen Nachricht Angst wird.
 
+### → [[Zeitgeist/ARTE Mit offenen Karten — Trumps Wirtschaftspolitik|ARTE Mit offenen Karten — Trumps Wirtschaftspolitik]]
+
+Die ARTE-Sendung zeigt das Rechenzentrum von oben, als Punkt auf der Karte und als Wette der Börse, und nennt den Posten, der bei vielen ankommt: Strom wurde 2025 in den USA im Schnitt 6,7 Prozent teurer, zum Teil wegen der Rechenzentren.
+
 ---
 
 ## Weiterdenken

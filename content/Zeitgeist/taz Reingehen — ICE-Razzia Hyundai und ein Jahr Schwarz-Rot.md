@@ -233,3 +233,7 @@ Was aus dem Apparat wurde, als die Bilder aufhörten. Die Hyundai-Razzia war die
 seit dem Frühjahr 2026 verteilt sich dieselbe Menge Festnahmen auf Verkehrsstopps in fast allen
 Bundesstaaten — mit Rekordwerten und ohne Weltnachricht. Der DHS-Minister hatte genau das angekündigt:
 leiser und effektiver.
+
+### → [[Zeitgeist/ARTE Mit offenen Karten — Trumps Wirtschaftspolitik|ARTE Mit offenen Karten — Trumps Wirtschaftspolitik]]
+
+Was die Razzien die Wirtschaft kosten, zeigt ARTE an Minneapolis und Los Angeles: Lokale schlossen, Arbeiter fehlten, Bauprojekte verzögerten sich.

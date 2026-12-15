@@ -7,6 +7,16 @@ tags:
 ---
 
 
+## ARTE Mit offenen Karten — Trumps Wirtschaftspolitik
+
+| | |
+|---|---|
+| **Video** | [USA: Trumps Wirtschaftspolitik \| Mit offenen Karten \| ARTE](https://www.youtube.com/watch?v=S8KKpIP6RsQ) (deutsch 12.12.2026, 12 Min.) · [französisches Original](https://www.youtube.com/watch?v=tUC1YZcHzEs) (04.04.2026) |
+| **Zahlen der Grafik** | [Census/BEA, U.S. International Trade in Goods and Services, October 2026](https://www.bea.gov/sites/default/files/2026-12/trad1026.pdf) (Exhibit 14) |
+| **Ergänzend** | [Gopinath & Neiman 2026](https://doi.org/10.1257/jep.20251486) · [Kiel Policy Brief 201](https://www.kielinstitut.de/fileadmin/Dateiverwaltung/IfW-Publications/fis-import/92fb3f30-07b8-4dcf-b2bc-fbefb831f1a1-KPB201_EN.pdf) · [Ray Fair, Nachbetrachtung zur Wahl 2026](https://fairmodel.econ.yale.edu/vote2020/indeane1.htm) · [Voter Poll 2026](https://www.ms.now/elections/2026-general/us/exit-polls-midterms-ufcj) |
+| **Notiz** | [[Zeitgeist/ARTE Mit offenen Karten — Trumps Wirtschaftspolitik\|ARTE Mit offenen Karten — Trumps Wirtschaftspolitik]] |
+| **Transkript** | `Gedankenwelten/Transkripte/MitOffenenKarten_Trumps_Wirtschaftspolitik_Transkript.txt` · `…_FR_Transkript.txt` (Original) |
+
 ## Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich
 
 | | |
