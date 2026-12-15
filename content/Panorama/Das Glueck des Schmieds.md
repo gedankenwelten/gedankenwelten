@@ -2,7 +2,7 @@
 title: "Das Glück des Schmieds"
 date: 2026-09-26
 erstellt: 2026-09-26
-aktualisiert: 2026-11-21
+aktualisiert: 2026-12-15
 description: "Jeder ist seines Glückes Schmied, sagt das Sprichwort. Aber wer hat den Hammer, wer den Amboss, wer die Kohle? Vier Fragen zu Fleiß, Wohlstand, Sicherheit und Herkunft."
 panorama-art: wachsend
 tags:
@@ -130,6 +130,8 @@ Und wer glaubt daran, dass man es schmiedet? Mit 25 Jahren Umfragedaten fand Jon
 
 Für Europa bestätigt das der Soziologe David Bartram: Stieg die Ungleichheit 2008 bis 2016, lehnten mehr Menschen ab, dass große Unterschiede nötig seien, um Talent und Fleiß zu belohnen ([Bartram 2023](https://doi.org/10.1111/1468-4446.13042), 17 Länder). In Deutschland stimmte 2021 die Hälfte voll zu, dass mehr bekommen soll, wer mehr leistet, und nur etwa ein Fünftel hielt die Einkommensverteilung für gerecht ([bpb, Sozialbericht 2024](https://www.bpb.de/kurz-knapp/zahlen-und-fakten/sozialbericht-2024/553269/gerechtigkeitsbewertung-der-einkommensverteilung/)).
 
+Wo zur Herkunft die Hautfarbe kommt, hält auch der Aufstieg nicht. In den USA kommen von den Kindern aus dem untersten Einkommensfünftel 2,5 Prozent der schwarzen ins oberste, 10,6 Prozent der weißen; schwarze Kinder aus dem obersten Fünftel fallen fast so oft ganz nach unten, wie sie oben bleiben, und die Lücke betrifft fast nur die Jungen ([Chetty, Hendren, Jones & Porter 2020](https://doi.org/10.1093/qje/qjz042), Verwaltungsdaten). Und wer es schafft, zahlt mit dem Körper: Schwarze Jugendliche, die unter schweren Bedingungen als besonders tüchtig galten, waren mit neunzehn seelisch gesund und körperlich stärker verschlissen, die Forscher nennen das *skin-deep resilience* ([Brody u. a. 2013](https://doi.org/10.1177/0956797612471954), Längsschnitt; Übersicht bei [Chen, Brody & Miller 2022](https://doi.org/10.1146/annurev-psych-033020-122814)). Fast alles stammt aus einer Forschergruppe und einer Kohorte in Georgia.
+
 **Die Stimmen**
 
 - **Luc**, im Gespräch: Handlungsmacht ist kein Ort, sondern eine Abfolge. Zuerst kommt der eigene Entschluss, zu wissen, was man will; für die Umsetzung zählen dann Netzwerk, Geld, Staat und Zufall. *„Zufall wird Wahrscheinlichkeit mit Ziel und Handlung.“*
@@ -139,12 +141,13 @@ Für Europa bestätigt das der Soziologe David Bartram: Stieg die Ungleichheit 2
 - **[[Michael Hartmann — Herkunft schlaegt Parteibuch#Was man tun könnte — und was der Gastgeber nicht hören wollte|Michael Hartmann]]:** Nicht Geschlecht oder Migrationshintergrund sollten über Quoten entscheiden, sondern die soziale Herkunft; wer mit Migrationsgeschichte oben ankommt, ist fast immer Akademikerkind.
 - **[[Dietmar Dath und Wolfgang M. Schmitt — Verschwendung als Moeglichkeit#Womit soll ich dich überraschen?|Dietmar Dath]]:** *„Wir steigen in dieses Monopoly nicht bei Runde 1 ein, sondern bei Runde 70“*, und gemessen wird, wie viele ein Medikament bezahlen können, nicht wie viele es brauchen.
 - **[[Zeitgeist/Die Neuen Zwanziger — Salon Lektueren Dezember 2025#Die Falle, aus der niemand hinauskommt|Wolfgang M. Schmitt]]:** Selbst wenn alle gleich begabt wären, gäbe es nur wenige Chefärzte; das Leistungsprinzip produziere Verlierer, „ein Dilemma, das nicht zu lösen ist, außer mit einer anderen Wirtschaftsordnung“.
-- **[[Goetz Aly — Teufelspakt zwischen Volk und Fuehrung#Die junge Generation — Aufstieg ohne Zukunft|Götz Aly]]:** Weimar verdreifachte die Zahl der Abiturienten, dann brach die Wirtschaft zusammen; aus der enttäuschten Aufsteigergeneration kamen die Funktionäre der NSDAP.
+- **[[Denker/Demirovic und Sarbo — bell hooks und die Bedeutung von Klasse#Zwei Wege aus der Arbeiterfamilie|bell hooks]]** (nach Alex Demirović): Wer davon spricht, nach oben zu kommen, sagt schon, dass es eine Klassengesellschaft ist. Sie will aufsteigen, ohne die zu verachten, aus denen sie kommt, und den Werten ihrer Herkunft „die Treue erweisen“.
 
 - **[[Steffen Mau — Spaltung der Gesellschaft#Meritokratie und ideologische Verwirrung|Steffen Mau]]:** Am festesten glauben heute die mit kleinem Einkommen an Leistungsgerechtigkeit, in den Siebzigern waren es die oberen Schichten. Als möglichen Grund nennt der Soziologe Kämpfe, die nicht mehr nach oben gehen, sondern zur Seite: gegen das Bürgergeld, gegen Leute, die angeblich „leistungslos“ kommen.
 
-<details><summary>Weitere Stimmen (5)</summary>
+<details><summary>Weitere Stimmen (6)</summary>
 
+- **[[Goetz Aly — Teufelspakt zwischen Volk und Fuehrung#Die junge Generation — Aufstieg ohne Zukunft|Götz Aly]]:** Weimar verdreifachte die Zahl der Abiturienten, dann brach die Wirtschaft zusammen; aus der enttäuschten Aufsteigergeneration kamen die Funktionäre der NSDAP.
 - **[[Tiana Travels — Das amerikanische Betriebssystem#Temporarily Embarrassed Millionaires|Tiana Travels]]:** Wer sich als vorübergehend zurückgefallen sieht, als *temporarily embarrassed millionaire*, schützt die Reichen vorsorglich.
 - **[[Studio Bonn — Extremer Reichtum#Woher es kommt Erbe und Dynastie|Fabian Pfeffer]]:** Selbstgemachte Milliardäre gibt es nicht, jedes große Vermögen ruht auf Schulen, Gerichten und ausgebildeten Menschen; *„ich kenne keinen Millionär“*, der mit der Alleinerziehenden mit zwei Jobs tauschen will.
 - **[[Amlinger und Nachtwey — Zerstoerungslust demokratischer Faschismus#Das blockierte Leben|Carolin Amlinger]]:** Eine Karriere, die für das Aufstiegsversprechen steht, und doch das Gefühl, *„im Leben fundamental blockiert zu sein“*.
@@ -164,6 +167,7 @@ Für Europa bestätigt das der Soziologe David Bartram: Stieg die Ungleichheit 2
 |---|---|---|
 | 21.11.2026 | [[Zeitgeist/Die Neuen Zwanziger — Salon Lektueren Dezember 2025#Arbeiten die Gutverdienenden am meisten?\|Die Neuen Zwanziger — Salon Lektüren Dezember 2025]] | Arbeiten wir zu wenig: Umkehr des Freizeitgefälles (Aguiar & Hurst, Kuhn & Lozano), Aufschlag für lange Stunden (Bell & Freeman, Goldin), Gesundheit ab 55 Stunden (Kivimäki, WHO/ILO), Stand Arbeitszeitgesetz 2026 · Schmitt als Stimme |
 | 21.11.2026 | [[Zeitgeist/Die Neuen Zwanziger — Salon Lektueren Dezember 2025#Macht der Glaube an Leistung ungleicher?\|Die Neuen Zwanziger — Salon Lektüren Dezember 2025]] | Wessen Glück: Rechtfertigung durch Gewöhnung (Trump 2018), Schulmeritokratie (Batruch u. a. 2022), Europa über die Zeit (Bartram 2023), Glück statt Leistung trennt USA und Norwegen (Almås u. a. 2020), Unfairness statt Ungleichheit (Starmans u. a. 2017), Deutschland: SOEP/ISSP (bpb) · Schmitt als Stimme |
+| 15.12.2026 | [[Denker/Demirovic und Sarbo — bell hooks und die Bedeutung von Klasse#Was der Aufstieg kostet\|Demirović und Sarbo — bell hooks und die Bedeutung von Klasse]] | Wessen Glück: Aufstieg und Abstieg nach Hautfarbe (Chetty u. a. 2020), *skin-deep resilience* (Brody u. a. 2013, Miller u. a. 2015, Chen u. a. 2022), kulturelle Passung (Stephens u. a. 2012), gespaltener Habitus (Friedman 2016) und Miethes Einwand (2023) · Stimme hooks |
 | 26.09.2026 | [[Herfried Muenkler — Die Sehnsucht nach Ordnung#Der Aufzug und der Schmied|Herfried Münkler — Die Sehnsucht nach Ordnung]] | Der Aufzug, das Sprichwort und Merz' Appell · Anstoß zu diesem Panorama |
 | 26.09.2026 | Gespräch (Luc) | Handlungsmacht als Abfolge: erst der Entschluss, dann die Werkzeuge |
 | 28.09.2026 | [[Omar Yaghi — Die Welt retten mit Chemie#Trauben und Käse am Zoll|Omar Yaghi — Die Welt retten mit Chemie?]] | Der amerikanische Traum aus Gewinnersicht, als Gegenstimme zu Bärfuss |
