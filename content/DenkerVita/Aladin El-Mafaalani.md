@@ -108,6 +108,9 @@ Heitmeyer liest steigende Kurven als Durchrohung; El-Mafaalani hält dagegen, da
 ### → [[DenkerVita/Alexander Bogner|Alexander Bogner]]
 Bogners Schnittstellenskepsis ist El-Mafaalanis Misstrauen gegen die Rolle statt gegen die Person; wo El-Mafaalani den Rückweg vom Misstrauen zum Vertrauen „unfassbar schwer“ nennt (taz FUTURZWEI, ▶ 22:40), lädt Bogner die Wütenden in die Akademie ein, ohne Bekehrung, aber mit Gesprächsebene.
 
+### → [[DenkerVita/Heike Kluever|Heike Klüver]]
+Was er aus der Theorie ableitet, zählt sie aus: Regieren entzaubert diese Parteien im Schnitt nicht. Anders als er findet sie Gegenstrategien, die ein wenig wirken.
+
 ## Gedankenwelten-Notes
 
 **Wo er spricht**

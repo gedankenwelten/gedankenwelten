@@ -7,6 +7,16 @@ tags:
 ---
 
 
+## Heike Klüver — Brandmauer NEU DENKEN
+
+| | |
+|---|---|
+| **Video** | [Brandmauer NEU DENKEN mit Heike Klüver](https://www.youtube.com/watch?v=Efec3D1fG5E) (NEU DENKEN mit Maja Göpel, 08.12.2026, 73 Min.) |
+| **Studien** | [Hermes & Klüver 2025](https://doi.org/10.31235/osf.io/3mtxs_v1) (Preprint) · [Klüver u. a. 2026](https://doi.org/10.31219/osf.io/h5prv_v2) (Preprint) · [Wappenhans u. a. 2026](https://doi.org/10.31219/osf.io/hnp8k) (Preprint) · [Pedersen u. a. 2026](https://doi.org/10.1073/pnas.2618942123) · [Kao & Weigand 2026](https://andrew-kao.github.io/files/party_bans_20261102.pdf) (Arbeitspapier) |
+| **Gegenbefunde** | [Riera & Pastor Mayo 2021](https://doi.org/10.1177/13540688211026526) · [Heyna, Hilbig, Haas & Wappenhans](https://philippheyna.com/) (unveröffentlicht) |
+| **Notiz** | [[Zeitgeist/Heike Kluever — Brandmauer neu denken\|Heike Klüver — Brandmauer NEU DENKEN]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Kluever_Brandmauer_NEU_DENKEN_Transkript.txt` · `…_Sprecher.txt` |
+
 ## ARTE Mit offenen Karten — Trumps Wirtschaftspolitik
 
 | | |

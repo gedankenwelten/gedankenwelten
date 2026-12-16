@@ -286,3 +286,8 @@ Der Historiker Christian Goeschel steht auf der anderen Seite der Analogie-Frage
 ### → [[Benjamin Zachariah und Lutz Raphael — Das postkoloniale Volk]]
 
 Benjamin Zachariah sieht zwischen Postlinker und neuer Rechter Familienähnlichkeiten. Redeckers „Es gibt keinen linken Faschismus“ ist der Einwand dagegen, mit demselben Maßstab: den universalistischen Werten der Linken.
+
+### → [[Zeitgeist/Heike Kluever — Brandmauer neu denken#Das Schmuddelige ist weg|Heike Klüver — Brandmauer neu denken]]
+
+Klüver baut auf der These auf, die Skenderovic hier angreift: Die rechten Ansichten seien schon da gewesen, nur verschwiegen. Damit erklärt sie, warum eine Regierungsbeteiligung die radikale Rechte wählbarer macht.
+
