@@ -191,3 +191,31 @@ verglichen gesehen; mitgeteilt wurden ihm nur der Zwischenstand und die zwei Ric
   geklärt. Alle Anteile der Hinnahme sind darum Untergrenzen. Ein Überschlag mit derselben Quote (2 von 18) hebt das
   jetzige Fenster auf etwa 4 %, unter der Schwelle; das ist eine Rechnung, keine Messung.
 - **Linke-Achse.** Die Linie ist für die AfD-Achse gezogen. Ob sie gespiegelt für die Linke gilt, ist offen.
+
+## Nachtrag 6 — 16.12.2026, vor der nächsten Messung (Erlaubnis-Ereignis, Zeitrechnung, Veröffentlichung)
+
+Seit dem 17.10.2026 ist kein Absatz neu gezogen, gelesen oder kodiert worden.
+
+- **Das Erlaubnis-Ereignis ist eingetreten.** Am 08.12.2026 wählte der Landtag von Sachsen-Anhalt Ulrich Siegmund (AfD)
+  im zweiten Wahlgang mit 44 Stimmen zum Ministerpräsidenten. Die AfD-Fraktion hat 39 Sitze, die Wahl war geheim. Das
+  ist der in Nachtrag 4 beschriebene Fall.
+- **Die Schwellen der Spur, hier erstmals öffentlich.** Sie stehen seit dem 17.10.2026 im Entwurf der Spur (privates
+  Archiv) und sind seither unverändert. *Bestätigt:* In einem Halbjahr mit mindestens 30 Haltungsabsätzen erreicht die
+  Hinnahme (L1+L2) 10 % oder mehr, und mindestens zwei Drittel der neu hinzukommenden Blätter haben vorher Kritik (K)
+  gezeigt. *Widerlegt:* Nach dem Erlaubnis-Ereignis bleibt die Hinnahme in den beiden folgenden Quartalen bei 5 % oder
+  darunter, obwohl die Kritik bei 20 % oder mehr liegt. *Kalt:* bis Ende 2027 kein Erlaubnis-Ereignis, oder die
+  Presseschau ändert ihr Format.
+- **Welche Quartale zählen.** Die beiden folgenden Quartale sind 2027-Q1 und 2027-Q2. Widerlegt werden kann die
+  Vermutung also frühestens nach dem 30.06.2027. Die Wochen vom 08. bis 31.12.2026 gehören zu 2026-H2 und werden für
+  sich ausgewiesen. Die Messung ab dem 15.01.2027 ist ein Zwischenstand; bestätigen könnte sie, widerlegen nicht.
+- **Wie die beiden Quartale gerechnet werden.** Zusammen, über alle Haltungsabsätze beider Quartale. Der Entwurf ließ das
+  offen. Ein einzelnes Quartal hat oft nur ein Dutzend Haltungsabsätze, dort läge ein einziger Absatz der Hinnahme schon
+  über 5 % und würde die Vermutung vor der Widerlegung retten. Die Quartale stehen einzeln daneben, immer mit der Zahl
+  der Absätze.
+- **„Neu hinzukommend“** ist ein Blatt, das in dem geprüften Halbjahr etwas hinnimmt (L1 oder L2) und in keinem früheren.
+  Das stand bisher nirgends ausdrücklich.
+- **Berichtigung, Zahl der Blätter.** Der interne Bericht nannte 115 Blätter. In `codes.csv` stehen 111 Namen, darunter
+  acht doppelte Schreibweisen, es sind also 103. Nur ein Haltungsabsatz ist betroffen (Kölner Stadt-Anzeiger, 2023, H),
+  kein Ergebnis ändert sich.
+- **Veröffentlichung.** Die Spur lief vom 17.10. bis zum 16.12.2026 intern (Entscheidung vom 08.11.2026) und wird am
+  16.12.2026 veröffentlicht. Anlass sind eine Note zum Thema und das eingetretene Ereignis, kein neuer Messwert.

@@ -798,6 +798,10 @@ Die Wahlnachlese vom 21.09.2026 hält das Magdeburger Patt fest: Siegmund brauch
 
 Am 09.10.2026 drohte ein AfD-Lokalpolitiker mit gestrichenen Fördergeldern und einer „geänderten Gedenkkultur“, nachdem jüdische Studierende dem Landtagsvizepräsidenten Tillschneider den Zutritt zum Halle-Gedenken verwehrt hatten; am selben Tag ging die Opfer-Erzählung als amtliche Landtags-Pressemitteilung hinaus. Eine Ankündigung und ein Amtsgebrauch, noch keine Maßnahme.
 
+### → [[Spuren/Faellt-die-Brandmauer-in-den-Kommentarspalten|Spur: Fällt die Brandmauer in den Kommentarspalten?]]
+
+Hier geht es um die Praxis der AfD, dort um den Ton der Zeitungen. Siegmunds Wahl am 8. Dezember 2026 ist für jene Spur der Stichtag: Nehmen die Kommentare eine Zusammenarbeit danach eher hin, oder bleibt es bei der Kritik an der Brandmauer?
+
 ### → [[Spuren/Gewalt-aus-Ueberzeugung|Spur: Gewalt aus Überzeugung]]
 Die Beobachtungsspur zur politisch und religiös motivierten Gewalt läuft bis zur Bundestagswahl 2029 und beobachtet alle Bereiche im selben Takt.
 

@@ -1,6 +1,6 @@
 # Brandmauer in den Kommentarspalten — Daten und Methode
 
-Offene Daten zur Spur [„Fällt die Brandmauer in den Kommentarspalten?“](https://gedankenwelten.org) auf
+Offene Daten zur Spur [„Fällt die Brandmauer in den Kommentarspalten?“](https://gedankenwelten.org/Spuren/Faellt-die-Brandmauer-in-den-Kommentarspalten) auf
 gedankenwelten.org. Jeder Befund der Spur soll sich nachprüfen lassen, ohne dem Schreiber glauben zu müssen.
 
 ## Was hier liegt
@@ -43,7 +43,8 @@ Code. Die genauen Grenzen stehen in `vorregistrierung.md` und `auslegungsregeln.
   Die Abweichungen um die Hinnahme wurden danach gemeinsam geklärt, nicht mehr verblindet (Nachtrag 5,
   `zweitkodierung.csv`).
 - **Ein öffentlicher Zeitstempel der Vorregistrierung.** Sie wurde am 17.10.2026 in einem privaten Repository
-  eingecheckt. Öffentlich nachvollziehbar ist sie ab ihrer ersten Veröffentlichung hier.
+  eingecheckt. Öffentlich nachvollziehbar ist sie seit dem 19.10.2026, dem Tag ihrer ersten Veröffentlichung hier. Die
+  Schwellen, an denen die Spur ihre Vermutung prüft, stehen erst seit dem 16.12.2026 öffentlich (Nachtrag 6).
 
 ## Grenzen der Messung
 
