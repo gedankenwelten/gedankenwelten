@@ -14,7 +14,7 @@ status: offen
 spur-art: beobachtung
 review-takt: 14-tage
 eroeffnet: 2026-10-29
-aktualisiert: 2026-12-03
+aktualisiert: 2026-12-16
 description: "Am 3. November hat Amerika seinen Kongress neu gewählt, und die Regierung hat verloren. Diese Spur stellt keine These auf. Sie schaut zu, ob die Wahl bis zur Übergabe hält und was ein Parlament tut, das wieder hinsehen darf."
 raetsel: "Das Passwort klebte am Schloss. Geöffnet hat trotzdem niemand."
 ---
@@ -32,45 +32,35 @@ raetsel: "Das Passwort klebte am Schloss. Geöffnet hat trotzdem niemand."
 </details>
 
 > [!abstract] Worum es geht
-> Am 3. November 2026 wählen die Vereinigten Staaten das ganze Repräsentantenhaus und 35 der 100 Senatssitze neu.
-> Trump bleibt bis Januar 2029 im Amt, aber die Hälfte seiner Zeit ist dann vorbei, und der Kongress kann die
-> zweite Hälfte anders aussehen lassen. Diese Spur ist eine **Beobachtung ohne These.** Sie hält fest, was
-> erwartet wurde, bevor gezählt ist, und schaut dann zu: wie sich Trump und die Republikaner vor der Wahl
-> verhalten, am Wahltag, beim Zählen und danach. Verlieren sie eine Kammer, wird sichtbar, was ein Parlament
-> tut, das wieder Akten anfordern und unter Eid befragen darf. Gewinnen sie, wird sichtbar, wie sie das
-> Mandat nutzen. Beides ist offen.
->
-> **Seit der Wahlnacht:** Die Republikaner haben beide Kammern verloren, deutlicher, als fast alle erwartet
-> hatten. Jetzt zählt der Weg bis zum 3. Januar und was danach kommt.
+> Am 3. November 2026 haben die Vereinigten Staaten das ganze Repräsentantenhaus und 35 der 100 Senatssitze neu
+> gewählt. Die Republikaner haben beide Kammern verloren, deutlicher, als fast alle erwartet hatten. Trump bleibt bis
+> Januar 2029 im Amt, aber ab dem 3. Januar 2027 steht ihm ein Kongress gegenüber, der wieder Akten anfordern und unter
+> Eid befragen darf. Diese Spur ist eine **Beobachtung ohne These.** Sie hat vor der Wahl festgehalten, was erwartet
+> wurde, und schaut seither zu: ob die Wahl bis zur Übergabe hält, was der alte Kongress noch beschließt und was der
+> neue aus seiner Macht macht.
 
 ---
 
 ## Lagebild
 
-*Stand 29.11.2026. Wird bei jedem Sweep neu geschrieben, das Alte steht im Verlauf (die Zahlen vom Morgen nach
-der Wahl im Eintrag vom 04.11., der Zwischenstand vom 15.11. dort).*
+*Stand 16.12.2026. Wird bei jedem Sweep neu geschrieben, das Alte steht im Verlauf.*
 
-Die Demokraten haben beide Kammern gewonnen, und inzwischen steht auch fest, wie hoch. Im Senat halten sie ab
-Januar 56 von 100 Sitzen, ihre größte Mehrheit seit 2011; neun Sitze haben die Seite gewechselt. Im
-Repräsentantenhaus kommen sie auf mindestens 259 Sitze, so viele wie seit 1992 nicht mehr. Drei Rennen sind noch offen,
-zwei in Louisiana (Stichwahl am 12.12.) und eins in Minnesota, wo nachgezählt wird
-([Yahoo News, Stand 24.11.](https://www.yahoo.com/news/politics/article/final-2026-midterm-election-results-democrats-reach-258-house-seats-their-most-since-1992-as-foxx-concedes-in-north-carolina-what-they-can-and-cant-do-next-182515399.html)).
-Alaska, das letzte offene Senatsrennen, ist amtlich: Mary Peltola gewann mit 50,1 zu 45,8 %, ohne dass die
-Präferenzstimmen ausgezählt werden mussten. Die Wahlbehörde zertifizierte am 23.11., zwei Tage vor ihrem Termin
-([ADN, 23.11.](https://www.adn.com/politics/2026/11/23/division-of-elections-certifies-alaska-election-results/)).
+Die Wahl ist ausgezählt. Im Repräsentantenhaus haben die Demokraten ab Januar **260 von 435 Sitzen**, die größte Mehrheit
+einer Partei seit der Wahl von 1990; mit den beiden Stichwahlen in Louisiana am 12. Dezember, die an die Republikaner gingen,
+waren die letzten Rennen entschieden ([Roll Call, 12.12.](https://rollcall.com/2026/12/12/louisiana-republicans-runoff-elections-miguez-firment)).
+Im Senat halten sie 56 von 100 Sitzen, die beiden Unabhängigen mitgezählt, die mit ihnen stimmen. Dass ein Staat oder County
+die Zertifizierung am Ende verweigert hätte, haben wir nicht gefunden. In sechs Counties in Colorado haben einzelne
+Republikaner im Zählausschuss ihre Unterschrift verweigert, ohne Folgen.
 
-Am Wahlabend erkannte Trump das Ergebnis an, am 9. November rückte er davon ab und fragte ohne Belege, ob jemand die
-Wahl für ehrlich halte ([Al Jazeera, 09.11.](https://www.aljazeera.com/news/2026/11/9/trump-reverses-stance-alleges-fraud-in-recent-us-midterm-elections)).
-Eine Handlung folgte darauf bisher nicht, eher das Gegenteil: Das Justizministerium hat seine Berufung im Fall
-Alaska am 19.11. fallen gelassen, und Dan Sullivan hat am 24.11. eingeräumt. Weiter laufen die Strafermittlungen zum
-zweiten „Dan Sullivan“ auf dem Stimmzettel.
+Trump nennt die Niederlage inzwischen in eigenen Grafiken, mit 48 verlorenen Sitzen im Haus. Zugleich schreibt er, er hätte die
+Wahl gewonnen, wenn er selbst auf dem Stimmzettel gestanden hätte.
 
-Bis zum 3. Januar regieren die alten Mehrheiten. Am 11. Dezember läuft das Geld für die Regierung aus, und der
-Iran-Krieg ist zur Haushaltsfrage geworden. Die künftige Mehrheit bereitet sich vor: Hakeem Jeffries ist als
-Speaker nominiert, Jamie Raskin hat die Ministerien aufgefordert, Akten zu sichern, und das Weiße Haus hat schon
-geantwortet, es sei dazu nicht verpflichtet. Als Nächstes schauen wir auf den 1. Dezember (Wahl der
-demokratischen Senatsführung, Ausschussabstimmung über Gary Lawkowski), den 11. Dezember (Haushalt) und den
-G20-Gipfel in Doral am 14. und 15. Dezember.
+Bis zum 3. Januar regieren die alten Mehrheiten. Das Geld für die Regierung reicht jetzt bis zum **19. März**, ohne Auflagen
+für den Iran-Krieg und ohne das zusätzliche Geld, das die Regierung für das Pentagon wollte. Das Verteidigungsgesetz steckt
+fest. Über das zweite Epstein-Gesetz muss Trump bis zum Ende des heutigen Tages entscheiden; tut er nichts, gilt es
+voraussichtlich ab morgen. Die künftige Mehrheit hat ihre Themen benannt: Begnadigungen, Korruption, Epstein. Eine Amtsenthebung
+treibt ihre Führung vorerst nicht voran. Als Nächstes schauen wir auf die letzten Abstimmungen im Senat vor Weihnachten, auf die
+Waffenruhe in der Ukraine vom 24. bis 26. Dezember und auf den **3. Januar**.
 
 ---
 
@@ -134,7 +124,7 @@ Keine These, aber feste Stellen, an denen hingesehen wird. Jede gilt für **beid
 | **Bis zur Übergabe** | Was beschließen die alten Mehrheiten noch? | Gesetze, Haushalt und Bestätigungen im Senat vor dem 3. Januar; Begnadigungen, Entlassungen, Verfügungen |
 | **Bei der Übergabe** | Tritt der Kongress am 3. Januar 2027 in der gewählten Zusammensetzung zusammen? | Vereidigung im Haus durch den neu gewählten Speaker, im Senat durch Vizepräsident Vance |
 | **Danach** | Was tut der neue Kongress, und wie antwortet die Regierung? | Vorladungen, Anhörungen unter Eid, Haushaltskonflikte, Personal-Bestätigungen im Senat; auf der anderen Seite Verweigerung von Akten, Exekutivprivileg, Begnadigungen, Entlassungen |
-| **Quer dazu: nach außen** | Sucht ein Präsident, der im Inneren gebremst wird, seine Siege in der Außenpolitik? (Theveßens These vom Morgen nach der Wahl, → [[Zeitgeist/auslandsjournal — Ausgetrumpt#Ohnmacht im East Room\|Ausgetrumpt]]) | Eskalation oder Verhandlung im Iran-Krieg, neue Militärschläge, Kurs gegenüber Ukraine und Russland; der G20-Gipfel im Dezember im Trump National Doral, zu dem Putin eingeladen ist (Zusage offen, [Guardian](https://www.theguardian.com/us-news/2026/sep/23/trump-putin-g20-summit-miami)). Auf der anderen Seite: War-Powers-Resolutionen und Haushaltsauflagen des neuen Kongresses. Gegenprobe: Bleibt die Außenpolitik in den ersten Monaten ruhig, trägt die These nicht |
+| **Quer dazu: nach außen** | Sucht ein Präsident, der im Inneren gebremst wird, seine Siege in der Außenpolitik? (Theveßens These vom Morgen nach der Wahl, → [[Zeitgeist/auslandsjournal — Ausgetrumpt#Ohnmacht im East Room\|Ausgetrumpt]]) | Eskalation oder Verhandlung im Iran-Krieg, neue Militärschläge, Kurs gegenüber Ukraine und Russland; der G20-Gipfel im Dezember im Trump National Doral, zu dem Putin eingeladen war (er sprach per Video, [Guardian](https://www.theguardian.com/us-news/2026/sep/23/trump-putin-g20-summit-miami)). Auf der anderen Seite: War-Powers-Resolutionen und Haushaltsauflagen des neuen Kongresses. Gegenprobe: Bleibt die Außenpolitik in den ersten Monaten ruhig, trägt die These nicht |
 
 ## Stationen
 
@@ -143,12 +133,14 @@ Keine These, aber feste Stellen, an denen hingesehen wird. Jede gilt für **beid
 | bis 03.11.2026 | Frühwahl und Briefwahl | Beteiligung; Klagen um Wählerlisten |
 | **03.11.2026** | **Wahltag** | Repräsentantenhaus (435), Senat (35), Gouverneure, Volksabstimmungen (u. a. Prop 40) |
 | November | Auszählung, Nachzählungen | knappe Rennen, Gerichtsverfahren; Endstand Senat 56 zu 44 (17.11.) |
-| November/Dezember | Zertifizierung in den Staaten, Fristen je nach Landesrecht | Alaska zertifiziert am 23.11., Berufung des Justizministeriums am 19.11. fallen gelassen; Mississippi (8.031 Stimmen Abstand, Frist 03.12.); Minnesota 1 (Nachzählung, Zertifizierung 08.12.); Louisiana 5 und 6 (Stichwahl 12.12.) |
-| Dezember | Epstein-Gesetz beim Präsidenten | Unterschrift oder Veto (Überstimmung mit zwei Dritteln möglich) |
-| **11.12.2026** | **Haushaltsfrist** | Überbrückung oder Stillstand, im Gespräch bis Februar oder März 2027; Auflagen zum Iran-Krieg |
-| 14./15.12.2026 | G20-Gipfel in Doral | ob Putin kommt (offen, Kreml 26.11.) |
+| November/Dezember | Zertifizierung in den Staaten, Fristen je nach Landesrecht | Alaska zertifiziert am 23.11., Berufung des Justizministeriums am 19.11. fallen gelassen; Mississippi (8.031 Stimmen Abstand, Frist 03.12.); Minnesota 1 (Nachzählung, Johnson (D) mit 317 Stimmen vorn, 08.12.); Louisiana 5 und 6 (Stichwahl 12.12., beide R). Endstand Haus 260 zu 175 |
+| bis 16.12.2026 | Epstein-Gesetz beim Präsidenten | Unterschrift oder Veto; ohne beides Gesetz ab 17.12. |
+| **11.12.2026** | **Haushaltsfrist** | Überbrückung bis 19.03.2027, unterschrieben am 12.12.; keine Auflagen zum Iran-Krieg |
+| 14./15.12.2026 | G20-Gipfel in Doral | Putin kam nicht, er sprach per Video; Abschlusserklärung ohne Ukraine- und Iran-Krieg |
 | **03.01.2027, 12 Uhr** | **Neuer Kongress** | alte Mandate enden; Wahl des Speakers, Vereidigung |
-| 2027 | erste Vorladungen, Anhörungen, Haushalt | ob und wie der Kongress aufsieht |
+| 2027 | erste Vorladungen, Anhörungen | ob und wie der Kongress aufsieht |
+| **19.03.2027** | **nächste Haushaltsfrist** | die erste, bei der die neue Mehrheit Bedingungen stellen kann |
+| erste Hälfte 2027 | Schuldengrenze von 41,1 Bio. Dollar | ob sie zum Druckmittel wird (→ [[Spuren/Dalios Fenster — Amerikas Schuldenlast bis November 2028\|Dalios Fenster]]) |
 | **07.11.2028** | **Präsidentschaftswahl** | Ende der Beobachtung |
 
 ---
@@ -314,6 +306,98 @@ den *„Bazillus“*, der *„in diesem Kulturkampf auch die Demokraten erfasst�
 
 ## Verlauf
 
+### 2026-12-16 — Ausgezählt, und der alte Kongress räumt nur halb auf
+
+**Befund:** *Beim Zählen und bei der Zertifizierung.* In Minnesota schrumpfte der Vorsprung des Demokraten Jake Johnson in der
+Handzählung von 324 auf 317 Stimmen. Der unterlegene Republikaner Brad Finstad zog seine Einsprüche zurück und sprach von der
+*„largest Democrat wave in 50 years“* ([FOX 9, 08.12.](https://www.fox9.com/news/minnesotas-1st-congressional-district-finstad-concedes-paving-way-johnson-victory-dec-8-2026)).
+In Louisiana führten am 12.12. beide Republikaner klar, Gabe Firment mit 58 zu 42 und Blake Miguez mit 56 zu 44 Prozent
+([Roll Call](https://rollcall.com/2026/12/12/louisiana-republicans-runoff-elections-miguez-firment)). Glatt lief nicht alles:
+
+- **Colorado:** In sechs Counties unterschrieben Republikaner im Zählausschuss das Ergebnis nicht. Es galt trotzdem, weil überall
+  die Mehrheit unterschrieb. 2023 waren es drei Verweigerungen, 2024 sieben. Einer der sechs schrieb ausdrücklich, er behaupte
+  keine Unregelmäßigkeit ([Colorado Newsline/The Journal](https://www.the-journal.com/articles/regional-news/canvass-board-members-in-6-colorado-counties-decline-to-certify-midterm-election/)).
+- **Ohio:** In Lucas County waren 2.567 gültige Stimmen nach einem Neuaufbau der Datenbank nicht wieder eingelesen worden. Das schon
+  zertifizierte Ergebnis für einen Sitz im Staatsparlament drehte sich bei der Nachzählung zugunsten des Demokraten; der Ausschuss
+  bestätigte es am 04.12. einstimmig ([AP](https://www.sfgate.com/news/politics/article/recount-nearing-completion-in-ohio-county-where-22564751.php)).
+- **Indiana:** In Clark County hielt eine einstweilige Verfügung im Streit um einen Sitz im Staatssenat die Zertifizierung gut zwei
+  Wochen auf ([Indiana Public Radio, 02.12.](https://indianapublicradio.org/news/2026/12/clark-county-clerk-certifies-election-results-after-delay-caused-by-lawsuit-over-race-challenges/)).
+
+*Bei der Anerkennung.* Trump schrieb Anfang Dezember, die Wahl 2024 sei *„TOO BIG TO RIG“* gewesen, *„and I would have won the
+recent Midterms, also, but wasn’t on the Ballot!“* ([Archiv](https://www.trumpstruth.org/statuses/43868)). Er teilte einen fremden
+Beitrag, der fragt, ob die blaue Welle *„actually a purge operation“* gewesen sei ([Archiv](https://www.trumpstruth.org/statuses/43858)),
+und kurz darauf Balkendiagramme, in denen er 48 verlorene Sitze im Haus und 8 im Senat neben die Verluste von Obama und Clinton
+stellt ([Haus](https://www.trumpstruth.org/statuses/43910) · [Senat](https://www.trumpstruth.org/statuses/43911); wir zählen neun
+im Senat). Einen neuen eigenen Betrugsvorwurf haben wir nicht gefunden. In Mississippi, wo die Republikaner einen sicher geglaubten
+Senatssitz verloren, beschlossen sie in Sondersitzungen neue Wahlkreise für das Staatsparlament und für das oberste Gericht.
+Gouverneur Tate Reeves nennt das wegen laufender Klagen *„TOTALLY NECESSARY“*
+([Democracy Docket, 15.12.](https://www.democracydocket.com/news-alerts/after-stunning-senate-upset-mississippi-gop-learns-all-the-wrong-lessons/),
+eine den Demokraten nahe Seite).
+
+*Bis zur Übergabe.* Den **Haushalt** verlängerte der Kongress bis zum 19.03.2027, mit 344 zu 74 Stimmen im Haus und 82 zu 14 im
+Senat; Trump unterschrieb am 12.12. Auflagen für den Iran-Krieg enthält das Gesetz nicht, zusätzliches Geld für das Pentagon auch
+nicht ([Roll Call](https://www.rollcall.com/2026/12/11/funding-extension-clears-senate-avoiding-risk-of-shutdown)). Die Demokratin
+Tammy Duckworth wollte weitere Angriffe an die Zustimmung des Kongresses binden, der Republikaner John Barrasso verhinderte die
+Abstimmung ([Courthouse News](https://www.courthousenews.com/senate-passes-stopgap-funding-narrowly-staving-off-latest-government-shutdown)).
+Am 10.12. verlangte das Repräsentantenhaus mit 213 zu 208 zum vierten Mal ein Ende des **Iran-Kriegs**, mit vier Republikanern
+([The Hill](https://thehill.com/homenews/house/6273476-house-passes-fourth-iran-war-powers-resolution/)). Das
+**Verteidigungsgesetz** scheiterte zweimal schon an der Verfahrensregel, zuletzt am 15.12. mit 212 zu 216
+([Breaking Defense](https://breakingdefense.com/2026/12/house-scuttles-rule-to-advance-1-1t-defense-policy-bill/)).
+
+Trump drängt den Senat, seine **Richter** noch zu bestätigen: *„this is our last chance!“*
+([Daily Caller, 08.12.](https://dailycaller.com/2026/12/08/senates-chances-of-confirming-all-of-trumps-judicial-nominees-remains-up-in-air-as-last-minute-picks-have-yet-to-advance/)).
+Zwei scheidende Republikaner halten vier seiner Botschafterkandidaten auf. Bei Kari Lake und Doug Mastriano nennt Thom Tillis als
+Grund den 6. Januar ([Fox News, 12.12.](https://www.foxnews.com/politics/outgoing-gop-senators-jeopardize-key-trump-diplomatic-picks-dem-majority-looms)).
+Am 03.12., dem Tag unseres letzten Eintrags, gewährte Trump **63 Begnadigungen und Strafmilderungen**; eine vollständige Liste gab
+das Weiße Haus zunächst nicht heraus ([ABC](https://abcnews.com/Politics/trump-grants-pardons-commutations-63-individuals/story?id=138646331)).
+Am 11.12. lehnte eine Grand Jury eine Anklage gegen den früheren FBI-Chef James Comey ab. Das Justizministerium teilte das dem
+Gericht erst Tage später mit ([AP/PBS, 15.12.](https://www.pbs.org/newshour/politics/grand-jury-refused-to-indict-comey-in-classified-leak-case-prosecutor-says)).
+Das **Epstein-Gesetz** lag am 15.12. noch ohne Unterschrift bei Trump, seine Frist endet heute
+([Newsweek/Yahoo](https://www.yahoo.com/news/politics/articles/trump-faces-epstein-bill-signature-231140413.html)).
+
+*Danach, schon vorher.* Jamie Raskin, der im Januar den Justizausschuss übernehmen soll, kündigte am 15.12. Untersuchungen zu
+Begnadigungen, zu *„pay-to-play“* und zur Bereicherung der Familie Trump an. Wer nicht mitwirkt, dessen Amt soll Geld verlieren
+([Reuters](https://www.yahoo.com/news/politics/articles/democrats-gear-confrontation-trump-over-225418960.html)). Einen Antrag auf
+**Amtsenthebung** wegen des Iran-Kriegs stoppte das Haus am 09.12. mit 232 zu 149. Die demokratische Führung stimmte mit
+„anwesend“, weil die gründliche Untersuchung dafür noch fehle ([CBS](https://www.cbsnews.com/news/house-trump-impeachment-al-green/)).
+
+*Quer dazu: nach außen.* Zum G20-Gipfel in Doral kam Putin nicht, er sprach am 14.12. per Video. Die Abschlusserklärung erwähnt weder
+den Ukraine-Krieg noch den Iran-Krieg, Zölle oder Klima; Brasilien unterschrieb nicht, Südafrika war nicht eingeladen
+([Al Jazeera, 15.12.](https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions)).
+Russland erklärte eine **Waffenruhe** in der Ukraine vom 24. bis 26.12., an Neujahr und vom 6. bis 8.1.; Trump hatte sie in der Woche
+davor angekündigt, Selenskyj sagte zu ([CBS, 14.12.](https://www.cbsnews.com/news/russia-ukraine-war-ceasefire-christmas-new-year-holidays/)).
+Am Tag darauf sagte Trump, Putin wolle eine Einigung, Selenskyj nicht, fügte aber hinzu: *„Now I may be wrong“*
+([ABC, 15.12.](https://abcnews.com/Politics/trump-xi-bilateral-dinner-planned-2nd-day-g20/story?id=138940363)). Ein Verteidigungsgesetz
+mit Iran-Auflagen würde er mit einem Veto stoppen, *„because we may go offensive and just finish it all up“*
+([Al Bawaba, 14.12.](https://www.albawaba.com/news/trump-us-may-resume-strikes-iran-just-1643378)). Die Verhandlungen mit Iran stocken,
+die Blockade läuft weiter ([ABC](https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700)).
+
+*Vier Stimmen.* Die konservative National Review stellt fest, der nach der Wahl erwartete kurze, heftige Feldzug gegen Iran sei
+ausgeblieben, und meint, Trump hätte vor dem Krieg den Kongress fragen müssen
+([Morning Jolt](https://www.nationalreview.com/the-morning-jolt/is-the-war-against-iran-quietly-ending)). Das American Enterprise
+Institute rät dem alten Kongress, die Schuldengrenze noch selbst anzuheben, sonst gebe er den Demokraten *„enormous leverage“*
+([AEI](https://www.aei.org/commentary/republicans-should-lift-the-debt-ceiling-while-they-still-can/)). In der MAGA-nahen Zeitschrift
+American Greatness liest der frühere Abgeordnete Thaddeus McCotter das Ergebnis als Botschaft der eigenen Wähler: *„stop the Iran War
+and fix the economy“* ([12.12.](https://amgreatness.com/2026/12/12/the-2026-midterm-debacle-in-the-cold-light-of-day/)). The Bulwark,
+Trump-kritisch, warnt die Demokraten vor einem Alleingang bei der Amtsenthebung: Sie könnten Trump nicht allein absetzen, *„and as a
+moral matter, they should not bear the responsibility alone“*
+([The Bulwark](https://www.thebulwark.com/p/democrats-should-impeach-trump-only-if-republicans-ask-them-to)).
+
+**Deutung:** Die Wahl hat bis hierher gehalten, und zwar im Ergebnis überall, wo wir hingesehen haben. Bei den Begnadigungen haben wir uns
+vertan: Am 03.12. stand hier, von den angekündigten vielen sei noch nichts zu sehen, am selben Tag kamen 63. Der alte Kongress
+räumt nur halb auf. Er verlängert das Geld, vertagt aber jede Entscheidung über den Krieg auf die neue Mehrheit, und das
+Verteidigungsgesetz bekommt er nicht zustande. Zu Theveßens These vom Präsidenten, der seine Siege draußen sucht, gibt es viel
+Bühne und eine offene Drohung, aber keinen neuen großen Angriff auf Iran. Das entscheidet sie weder in die eine noch in die andere
+Richtung.
+
+**Gegenbeobachtung:** (1) „Gehalten“ ist nicht „fehlerfrei“: In Ohio war ein zertifiziertes Ergebnis falsch, und entdeckt hat es die
+Nachzählung, nicht die Unterschrift. (2) Verweigerte Unterschriften in Colorado sind folgenlos geblieben, weil sie in der Minderheit
+waren. Ein Brauch, der jedes Mal folgenlos bleibt, ist trotzdem einer. (3) Dass die Auflagen zum Iran-Krieg fehlen, liegt nicht nur
+an den Republikanern: Die Überbrückung ohne sie ging mit 82 zu 14 durch, also mit den Stimmen vieler Demokraten. (4) G20-Gipfel und
+Iran-Krieg standen vor der Wahl fest. Wer sie als Flucht nach draußen liest, muss zeigen, was sich seit der Niederlage geändert hat.
+(5) Nicht gefunden haben wir die förmliche Erklärung in Mississippi, eine Anfechtung in Alaska, Neues zu Fulton County und zum
+zweiten „Dan Sullivan“ sowie eine Antwort der Behörden auf Raskins Frist vom 03.12.
+
 ### 2026-12-03 — Schumer bleibt, ein Gesetz geht durch, der Haushalt hängt
 
 **Befund:** *Bis zur Übergabe.* Der scheidende Kongress beschloss den *Epstein Files Transparency Act II*, am 01.12.
@@ -357,7 +441,8 @@ hat am 11.11. eingeräumt; die förmliche Erklärung hat bis zum 03.12. Zeit
 ([Clarion Ledger, 17.11.](https://www.clarionledger.com/story/news/politics/elections/2026/11/17/how-many-votes-did-winner-scott-colom-get-in-ms-us-senate-election/92757373007/)).
 Arizona hat am 23.11. zertifiziert, ohne dass ein County Betrug behauptet hätte
 ([KJZZ, 23.11.](https://www.kjzz.org/elections/2026-11-23/arizonas-leaders-certify-midterm-results-counties-dont-claim-fraud)).
-Eine verweigerte Zertifizierung haben wir nirgends gefunden. In Fulton County geht es weiter um 2020: Am 24.11.
+Eine verweigerte Zertifizierung haben wir nirgends gefunden *(ergänzt am 16.12.2026: In sechs Counties
+in Colorado verweigerten einzelne Ausschussmitglieder die Unterschrift, siehe dort)*. In Fulton County geht es weiter um 2020: Am 24.11.
 ordnete eine Richterin an, dem Wahlausschuss des Staates eine Kopie der vom FBI beschlagnahmten Stimmzettel zu
 übergeben, am 25.11. setzte sie die Anordnung aus, weil das County Berufung einlegte
 ([PBS/AP](https://www.pbs.org/newshour/politics/georgias-fulton-county-ordered-to-give-copy-of-2020-election-records-seized-by-fbi-to-state-board) ·
@@ -699,6 +784,11 @@ allen voran Koschi und das ZDF.
 - **Der stille Übergang (03.12.).** Ein Übergang ohne Bruch hat keine Schlagzeile, darum wiegt er beim Lesen leichter,
   als er ist. Dass die Zertifizierung gehalten hat, ist der eigentliche Befund der letzten vier Wochen. Umgekehrt liegt
   es nahe, das einstimmige Epstein-Gesetz schon als Aufsicht zu verbuchen, die greift; unterschrieben ist es nicht.
+- **Kein einziger Verteidiger (16.12.).** Vier Stimmen im Verlauf, drei davon konservativ, und jede hat an Trump oder den
+  Republikanern etwas auszusetzen. Das sieht ausgewogen aus und ist es nicht. Nach einer Stimme, die seine Politik nach der Wahl
+  verteidigt, haben wir gesucht, aber nur kurz, und im Dezember keine gefunden. Daraus folgt nicht, dass es keine gibt. Dazu ein
+  Fehler aus Eile: Am 03.12. haben wir „noch nichts zu sehen“ geschrieben, und am selben Tag kamen 63 Gnadenakte. Wer einen Tag
+  beschreibt, der noch läuft, schreibt besser dazu, bis wann er geschaut hat.
 - **Ein Wort, das wir meiden.** „Manipulation“ benennt eine Absicht. Wo die Absicht nicht belegt ist, schreiben
   wir, was geschah: Klage, Liste, Durchsuchung, Werbespot.
 

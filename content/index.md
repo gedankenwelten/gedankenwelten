@@ -22,6 +22,20 @@ Die Gedankenwelten (luc)
 
 *Alles fließt — auch eine Gedankenwelt. Hier sammelt sich, was zuletzt entstanden ist.*
 
+### Spuren
+
+> **16.12.** — [[Spuren/Dalios Fenster — Amerikas Schuldenlast bis November 2028|Dalios Fenster — Amerikas Schuldenlast bis November 2028]]
+>
+> Ein Milliardär nennt ein Datum und die Instrumente, an denen man ihn prüfen kann. Diese Spur nimmt ihn beim Wort — und rechnet damit, dass er sich irrt.
+
+> **16.12.** — [[Spuren/Halbzeit-Amerika-zwischen-den-Midterms-und-2028|Halbzeit — Amerika zwischen den Midterms und 2028]]
+>
+> Am 3. November hat Amerika seinen Kongress neu gewählt, und die Regierung hat verloren. Diese Spur stellt keine These auf. Sie schaut zu, ob die Wahl bis zur Übergabe hält und was ein Parlament tut, das wieder hinsehen darf.
+
+> **13.12.** — [[Spuren/AfD-an-der-Macht-die-Probe-auf-das-Gutachten|AfD an der Macht — die Probe auf das Gutachten]]
+>
+> Das GFF-Gutachten weist der AfD verfassungswidrige Ziele nach. Diese Spur beobachtet über Jahre, ob ihre Praxis das Urteil einlöst — dort, wo sie wirklich Macht hat.
+
 ### Zeitgeist
 
 > **15.12.** — [[Zeitgeist/MONITOR — Die neue Grundsicherung|MONITOR — Die neue Grundsicherung: eine erste Bilanz]]
@@ -44,7 +58,7 @@ Die Gedankenwelten (luc)
 >
 > Geld ist eine Beziehung, die wir selbst gestiftet haben. Maja Göpel fragt, wie aus der Erfindung, die der Wirtschaft dienen sollte, ein Herr wurde, der den Staaten sagt, was sie dürfen.
 
-> → *10 weitere in* [[Zeitgeist]]
+> → *9 weitere in* [[Zeitgeist]]
 
 ### Denker
 
@@ -68,7 +82,7 @@ Die Gedankenwelten (luc)
 >
 > Gott ist tot, und an seine Stelle treten neue Götzen. Walther Ziegler erklärt Nietzsche: Leib und Gewissen, Wille zur Macht, Übermensch und die Verwandlung des Geistes zum spielenden Kind.
 
-> → *4 weitere in* [[Denker]]
+> → *1 weitere in* [[Denker]]
 
 ### Panorama
 
@@ -117,16 +131,6 @@ Die Gedankenwelten (luc)
 > Die Schweizer Neutralität wurde 1815 nicht verordnet. Der Historiker Marco Jorio erzählt, wie ein zerstrittenes Land zwei Jahre um sie bat und feilschte und dafür zuerst in den Krieg ziehen musste.
 
 > → *1 weitere in* [[Geistesblitz]]
-
-### Spuren
-
-> **13.12.** — [[Spuren/AfD-an-der-Macht-die-Probe-auf-das-Gutachten|AfD an der Macht — die Probe auf das Gutachten]]
->
-> Das GFF-Gutachten weist der AfD verfassungswidrige Ziele nach. Diese Spur beobachtet über Jahre, ob ihre Praxis das Urteil einlöst — dort, wo sie wirklich Macht hat.
-
-> **08.12.** — [[Spuren/Iran-hat-der-Krieg-das-Regime-gestaerkt|Iran — hat der Krieg das Regime gestärkt, das er zerschlagen wollte?]]
->
-> Man wollte eine atomar strebende Terror-Macht zerschlagen, nicht den Menschen helfen — die Spur prüft, ob der Krieg sein Ziel verfehlte und das Regime als Nebenwirkung sogar festigte.
 
 ### Gedanken
 
