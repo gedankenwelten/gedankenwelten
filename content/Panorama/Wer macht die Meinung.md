@@ -254,6 +254,10 @@ Politisch aber formt Unterhaltung. In italienischen Gemeinden, die Berlusconis M
 
 Nennos Talkshow-Studie gehört auch hierher: In fast zwölf Prozent der Folgen fiel eine schon geprüfte Falschbehauptung, und in der Hälfte der Fälle widersprach niemand. Wer einlädt, entscheidet mit, was unwidersprochen bleibt.
 
+### → [[Spuren/Faellt-die-Brandmauer-in-den-Kommentarspalten|Spur: Fällt die Brandmauer in den Kommentarspalten?]]
+
+Ein Thema, über elf Jahre ausgezählt. Nicht alle Zeitungen gehen denselben Weg: *taz*, *Frankfurter Rundschau* und *Süddeutsche* verteidigen die Brandmauer in jeder Stellungnahme der Presseschau, die *FAZ* seit 2025 in jeder dritten.
+
 ### → [[Panorama/Wie kann Demokratie funktionieren|Wie kann Demokratie funktionieren?]]
 
 [[Wie kann Demokratie funktionieren#Wiegt jede Stimme gleich?|Wiegt jede Stimme gleich?]] trägt die Studien zu Sinclair, zum X-Algorithmus und zu Großspenden. Hier geht es um die Öffentlichkeit selbst, dort um das Gewicht der Stimmen.

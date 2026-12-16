@@ -26,7 +26,7 @@ Die Gedankenwelten (luc)
 
 > **16.12.** — [[Zeitgeist/Heike Kluever — Brandmauer neu denken|Heike Klüver — Brandmauer NEU DENKEN]]
 >
-> Wer die radikale Rechte regieren lässt, damit sie sich blamiert, macht sie meist nicht kleiner. Was Heike Klüvers Daten über die Brandmauer sagen, und wo sie leiser werden, als die Debatte es gern hätte.
+> Wer die radikale Rechte regieren lässt, damit sie sich blamiert, macht sie im Schnitt nicht kleiner. Was Heike Klüvers Daten über die Brandmauer sagen, und wo sie leiser werden, als die Debatte es gern hätte.
 
 > **15.12.** — [[Zeitgeist/MONITOR — Die neue Grundsicherung|MONITOR — Die neue Grundsicherung: eine erste Bilanz]]
 >
@@ -46,6 +46,30 @@ Die Gedankenwelten (luc)
 
 > → *10 weitere in* [[Zeitgeist]]
 
+### Panorama
+
+> **16.12.** — [[Panorama/NoAfD|NoAfD]]
+>
+> Was will die AfD, wenn sie vor vielen leise spricht? Fünf offene Fragen, gemessen an Wortlaut, Programm und Praxis, mit dem Mann, der in Sachsen-Anhalt ihr erster Ministerpräsident werden will.
+
+> **16.12.** — [[Panorama/Wie kann Demokratie funktionieren|Wie kann Demokratie funktionieren?]]
+>
+> Wer entscheidet — Gewählte, Geloste oder alle? Und was hält die Mehrheit in Schranken? Sieben offene Fragen zur Bauweise der Demokratie, und die Stimmen, die sich an ihnen reiben.
+
+> **15.12.** — [[Panorama/Wie werden gewoehnliche Menschen zu Taetern|Wie werden gewöhnliche Menschen zu Tätern?]]
+>
+> Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
+
+> **15.12.** — [[Panorama/Lohnt sich gute Politik an der Urne|Lohnt sich gute Politik an der Urne?]]
+>
+> Spanien wuchs, der Mindestlohn stieg um mehr als 60 Prozent, und die Regierung fiel. Offene Fragen dazu, wann Wähler eine Bilanz belohnen, und warum so oft nicht.
+
+> **15.12.** — [[Panorama/Was bewirkt Meditation|Was bewirkt Meditation, und woran messen wir das?]]
+>
+> Der Scanner fand weniger, als versprochen wurde, das Verhalten mehr, als man dachte, und die Nebenwirkungen kamen spät zur Sprache. Drei offene Fragen zur Meditation und zu dem, was sich an ihr messen lässt.
+
+> → *16 weitere in* [[Panorama]]
+
 ### Spuren
 
 > **16.12.** — [[Spuren/Dalios Fenster — Amerikas Schuldenlast bis November 2028|Dalios Fenster — Amerikas Schuldenlast bis November 2028]]
@@ -55,6 +79,10 @@ Die Gedankenwelten (luc)
 > **16.12.** — [[Spuren/Halbzeit-Amerika-zwischen-den-Midterms-und-2028|Halbzeit — Amerika zwischen den Midterms und 2028]]
 >
 > Am 3. November hat Amerika seinen Kongress neu gewählt, und die Regierung hat verloren. Diese Spur stellt keine These auf. Sie schaut zu, ob die Wahl bis zur Übergabe hält und was ein Parlament tut, das wieder hinsehen darf.
+
+> **16.12.** — [[Spuren/Faellt-die-Brandmauer-in-den-Kommentarspalten|Fällt die Brandmauer in den Kommentarspalten?]]
+>
+> Zeitungskommentare fordern fast nie, mit der AfD zusammenzuarbeiten, aber sie verteidigen die Brandmauer seltener. Ist die Kritik ein Standpunkt, oder der erste Schritt zum nächsten?
 
 > **16.12.** — [[Spuren/Amerikas-Zerrspiegel-wird-die-AfD-zu-Trumps-Konservatismus-umgedeutet|Amerikas Zerrspiegel — wird die AfD zu Trumps Konservatismus umgedeutet?]]
 >
@@ -87,30 +115,6 @@ Die Gedankenwelten (luc)
 > Gott ist tot, und an seine Stelle treten neue Götzen. Walther Ziegler erklärt Nietzsche: Leib und Gewissen, Wille zur Macht, Übermensch und die Verwandlung des Geistes zum spielenden Kind.
 
 > → *1 weitere in* [[Denker]]
-
-### Panorama
-
-> **15.12.** — [[Panorama/Wie werden gewoehnliche Menschen zu Taetern|Wie werden gewöhnliche Menschen zu Tätern?]]
->
-> Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
-
-> **15.12.** — [[Panorama/Lohnt sich gute Politik an der Urne|Lohnt sich gute Politik an der Urne?]]
->
-> Spanien wuchs, der Mindestlohn stieg um mehr als 60 Prozent, und die Regierung fiel. Offene Fragen dazu, wann Wähler eine Bilanz belohnen, und warum so oft nicht.
-
-> **15.12.** — [[Panorama/Was bewirkt Meditation|Was bewirkt Meditation, und woran messen wir das?]]
->
-> Der Scanner fand weniger, als versprochen wurde, das Verhalten mehr, als man dachte, und die Nebenwirkungen kamen spät zur Sprache. Drei offene Fragen zur Meditation und zu dem, was sich an ihr messen lässt.
-
-> **15.12.** — [[Panorama/Wirken Quoten|Wirken Quoten?]]
->
-> Ein Platz am Tisch, reserviert: Was ändert eine Quote unterhalb der Quote, wen hebt sie und wen nicht, kostet sie die, die sie heben soll, ihr Ansehen, und ändert sie, was entschieden wird? Vier offene Fragen und die Stimmen, die an ihnen reiben.
-
-> **15.12.** — [[Panorama/Wer zahlt fuer den Exportueberschuss|Wer zahlt für den Exportüberschuss?]]
->
-> Der Überschuss des einen ist das Defizit des anderen, das bestreitet niemand. Wer die Rechnung trägt, ist offen: die Nachbarn, die eigenen Beschäftigten oder die Sparer, deren Geld im Ausland schlecht angelegt wurde?
-
-> → *15 weitere in* [[Panorama]]
 
 ### Geistesblitz
 

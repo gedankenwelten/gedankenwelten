@@ -502,6 +502,10 @@ Die britische Labour Party hat dieselbe Debatte fünf Jahre früher geführt, mi
 
 Das Gegenstück in derselben Bauweise. Beide Spuren messen eine Partei an dem Vorwurf, der ihr gemacht wird, mit einem Maßstab, den andere vor uns festgelegt haben: die AfD am GFF-Gutachten, die Linke an der EHRC-Untersuchung. Beide unterscheiden zwischen dem, was geredet wird, und dem, was geschieht. Die Frage nach der Duldung lässt sich auch der AfD stellen, und das Muster ist verwandt: Matthias Helferich, der sich das „freundliche Gesicht des NS“ nannte, darf nach dem Bundesschiedsgericht in der Partei bleiben, der Ausschluss Wolfgang Gedeons dauerte vier Jahre. Der Unterschied liegt auf der Skala. Bei der Linken sitzt das Antisemitismus-Problem am Rand, bei der AfD reicht der Rechtsextremismus nach Verfassungsschutz und GFF-Gutachten in Programm und Führung. Seit dem 11.10.2026 sind die sechs Kriterien dieser Spur in der AfD-Spur (Dimension D) auf die AfD und den Antisemitismus angelegt, damit beide Parteien an *einem* Vorwurf mit *einem* Maßstab gemessen sind.
 
+### → [[Spuren/Faellt-die-Brandmauer-in-den-Kommentarspalten|Spur: Fällt die Brandmauer in den Kommentarspalten?]]
+
+Dort ist auch die Mauer nach links ausgezählt, allgemein und nicht auf den Antisemitismus bezogen. In den Zeitungskommentaren der Presseschau stieg der Anteil derer, die Abstand zur Linken verlangen, von 36 auf 45 Prozent, bei kleinen Fallzahlen.
+
 ### → [[Elif Eralp — Berlin-Wahl 2026 bei Jung und Naiv]]
 
 Das Interview, aus dem diese Spur entstand. Eralp distanziert sich dort vom Neuköllner Auftritt über den Empfängerhorizont und sagt, eine Antisemitismus-Definition gehöre in keinen Koalitionsvertrag. Die Nachbesprechung der Note stellte zum ersten Mal die Frage, die im Studio niemand stellte.
