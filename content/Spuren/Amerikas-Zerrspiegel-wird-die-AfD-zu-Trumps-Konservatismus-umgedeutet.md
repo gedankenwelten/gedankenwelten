@@ -12,10 +12,10 @@ tags:
   - rechtsextremismus
   - year-2026
 status: offen
-konfidenz: 35%
+konfidenz: 30%
 review-takt: 21-tage
 eroeffnet: 2026-07-05
-aktualisiert: 2026-12-03
+aktualisiert: 2026-12-16
 description: "Am selben Tag, dieselbe Straße — und drei Länder erzählen sich einen anderen 4. Juli. Wird die AfD im amerikanischen Spiegel vom Rechtsextremen zum Konservativen, der Protest vom Bürger zum Randalierer?"
 ---
 
@@ -41,68 +41,95 @@ description: "Am selben Tag, dieselbe Straße — und drei Länder erzählen sic
 > Widerstand zum linken Mob delegitimiert? Und — der eigentliche Prüfstein — kehrt dieser Rahmen nach
 > Deutschland *zurück*? Langzeit-Fokus auf eine transatlantische Erzählmaschine.
 
+*Stand 16.12.2026 · unsere Einschätzung: 30 %, vorher 35 % · Was wir vermuten und woran wir merken, ob wir falsch
+liegen, steht [[#Die These|unter dem Verlauf]].*
+
 ---
 
-## Die These
-
-> **Stand (Konfidenz 35 %, Sweep 15.11.2026 — die These ist unverändert, ihre Prüfung siehe Verlauf):** Die US-Rechte — Medien (Fox, Breitbart) *und* Amtsträger (Vance, Musk, die
-> Trump-Administration) — rahmt die AfD nicht neutral, sondern **als Verbündete**. Zwei Bewegungen greifen
-> ineinander: die **Adelung** der AfD zur legitimen „konservativen Bewegung" im Trump-Universum (mit dem
-> Verfassungsschutz-Befund getilgt) und die **Delegitimierung** ihrer Gegner zum „far-left mob". Der
-> Fox-Bericht ist damit kein *Bericht über* die Trump-AfD-Achse — er **ist ein Glied davon**. Die These in
-> progress: Das ist ein wachsendes, teils koordiniertes Transmissionsband, dessen Rahmen zunehmend nach
-> Deutschland **zurückgespielt** wird — nicht bloß paralleler Zeitgeist, den Fox nach Hausmacher-Art
-> aufbläst.
-
-Der Kern ist eine einfache, überprüfbare Beobachtung: **Ein Tag, eine Straße, drei Erzählungen.** Wo sie
-auseinanderlaufen, wird sichtbar, dass hier nicht berichtet, sondern *positioniert* wird.
-
-> [!question] Weitergedacht
-> Wenn dasselbe Ereignis je nach politischer Heimat des Mediums zum „legitimen Protest" oder zum „Riot"
-> wird — *woran erkenne ich dann noch, was war?* Und wenn ich es an der Polizeimeldung messe: Warum traue
-> ich dieser Quelle hier — und würde ich ihr auch trauen, wenn sie meiner Lesart widerspräche?
-
-### Beobachtungsfokus: die verhinderte Lösung (Block + Blame)
-
-Das eigentlich Bittere am Ringen um die Wahrnehmung ist nicht die Krise selbst, sondern die **verhinderte
-Heilung**: Wo Verbesserungen möglich wären, werden sie blockiert — und der daraus folgende Schaden dann
-dem Gegner zugeschrieben. Diese Spur verfolgt darum, Sweep für Sweep, ein **prüfbares Muster ohne
-Gedankenlesen** — den Dreischritt **Block + Blame**:
-
-1. **Lösung auf dem Tisch?** Lag eine konkrete, machbare Verbesserung vor — ein Gesetz, eine Reform, eine
-   Deeskalation, ein Faktum, das eine Panik entschärft hätte?
-2. **Aktiv verhindert?** Wurde sie von der Bewegung / ihren Verbündeten blockiert, abgelehnt, ausgehungert,
-   zurückgezogen?
-3. **Schuld verschoben?** Wurde der resultierende Missstand anschließend *dem Gegner in die Schuhe
-   geschoben*?
-
-Nur dieser beobachtbare Dreischritt zählt — **die Absicht bleibt außen vor** (Anreiz, nicht Gedankenlesen;
-→ Gleichmut-Spiegel). „Sie *wollten* das Scheitern" ist unprüfbar und wäre selbst schon der Popanz;
-„sie stimmten dagegen und gaben dann dem Gegner die Schuld" steht im Protokoll. Und der eingebaute Gegner
-gilt auch hier: Nicht jede Blockade ist Sabotage — eine sachlich begründete Ablehnung *ohne*
-Schuldverschiebung ist ein legitimer politischer Akt, kein Befund.
-
-## Falsifikation
-
-*Vorab registriert am 05.07.2026 — nicht aufweichen.*
-
-**Gestärkt, wenn:** der Rahmen bei weiteren deutschen Ereignissen **wiederkehrt** (US-Rechtsmedien nennen
-die AfD reflexhaft „conservative", Gegenproteste „far-left riots") · dokumentierte **Kopplung** wächst
-(geteilte Symbole wie *Make Germany Great Again*, Cross-Verstärkung Fox ↔ NIUS/BILD/Junge Freiheit,
-Musk/X pusht AfD-Inhalte, Trump-Amtsträger verteidigen die AfD offiziell, Atlas/Heritage-Geldflüsse
-verdichten sich) · die **AfD selbst** zitiert die US-Berichterstattung zustimmend („sogar Fox sagt …").
-**Geschwächt / widerlegt, wenn:** die US-Rahmung isolierter Fox-Hausstil bleibt **ohne deutsche
-Aufnahme** · die AfD sich von Trump/MAGA **distanziert** · der Rahmen beim nächsten deutschen Anlass
-*nicht* wiederkehrt · ODER die genaue Prüfung zeigt: **parallele Evolution** (geteilter populistischer
-Zeitgeist) statt eines realen Transmissionsbands — kein Nachweis von Koordination, nur „Fox ist eben Fox".
-**Kalt, wenn:** Trump verlässt die Bühne / die AfD zerfällt / das Thema läuft ohne Auflösung aus.
-
-**Block-und-Blame-Fokus — gestärkt, wenn:** sich dokumentierte Fälle häufen, in denen eine machbare
-Verbesserung von der Bewegung verhindert *und* der Schaden danach dem Gegner zugeschrieben wird.
-**Geschwächt, wenn:** die Bewegung machbare Verbesserungen mitträgt, oder Blockaden sachlich begründet
-bleiben und *ohne* Schuldverschiebung — dann ist es normale Opposition, kein Muster.
-
 ## Verlauf
+
+### 2026-12-16 — Amerika gratuliert, und die deutsche Rechtspresse schaut woanders hin (Konfidenz 35 % → 30 %)
+
+**Befund:** Am 08.12. wählte der Landtag von Sachsen-Anhalt Ulrich Siegmund zum ersten Ministerpräsidenten der AfD
+(→ [[Spuren/AfD-an-der-Macht-die-Probe-auf-das-Gutachten|AfD an der Macht]]). Für diesen Anlass war seit
+dem 09.10. eine Probe in zwei Richtungen registriert, ihr Fenster ist am 15.12. abgelaufen. Geprüft haben wir die
+Sitemaps von acht US-Häusern und dem britischen *Spiked* seit dem 06.11., darunter Fox (5.006 Adressen) und Breitbart
+(2.854), und die Volltexte vom 08. bis 15.12. bei NIUS (168) und Apollo News (276), bei Tichys Einblick nur 76 von 223.
+
+| Registriert am 09.10., hier verkürzt (Wortlaut im Eintrag dort) | Ergebnis |
+|---|---|
+| **Von Deutschland nach Amerika:** Texte von Autoren aus JF, Tichy, Apollo oder von eugyppius erscheinen vor oder binnen einer Woche nach der Wahl in US-Rechtsmedien, bevor sich ein US-Amtsträger äußert, und ihre Formulierungen tauchen in amerikanischen Berichten auf | **nicht eingetreten**, mit einer Spur davon: Einen Text dieser Autoren fanden wir nicht. Hot Air stützte sich aber am Tag vor der Wahl auf eine NIUS-Meldung und auf eugyppius ([Hot Air, 07.12.](https://hotair.com/tree-hugging-sister/2026/12/07/nerves-fraying-as-tomorrows-election-for-saxony-anhalt-premier-ticks-closer-n3821678)) |
+| **Von Amerika nach Deutschland:** Tichy, NIUS, JF oder Apollo zitieren binnen einer Woche einen US-Amtsträger oder ein US-Rechtsmedium namentlich zur Wahl | **nicht gefunden**, soweit wir lesen konnten: Apollo nennt zweimal Musks Glückwunsch, aber Musk hat kein Amt. Die Junge Freiheit war für uns nicht lesbar |
+
+**Was aus Amerika kam:** Fox schreibt wieder über die AfD und setzt ein Wort in die Überschrift, das im Herbst
+verschwunden war: *„Anti-immigration **conservative** party wins German state governor race in rebuke to chancellor“*.
+Im Text darunter heißt sie „far-right“, und die Einstufung des Landesverbands als „right-wing extremist“ steht auch da
+([Fox, 08.12.](https://www.foxnews.com/world/anti-immigration-conservative-party-wins-german-state-governor-race-rebuke-chancellor)).
+Breitbart brachte seit dem 24.11. fünf Texte zur AfD und greift das Etikett selbst an: Wer „far-right“ schreibe, wolle
+Siegmund kaum verhüllt mit Hitlers Partei gleichsetzen ([Breitbart, 08.12.](https://www.breitbart.com/europe/2026/12/08/historic-breakthrough-ulrich-siegmund-becomes-first-afd-member-elected-as-state-leader-in-germany/)).
+Dasselbe Argument benutzt Richard Grenell gegen die BBC: *„If you insist on calling them far right then you should label
+your media outlet far left“* ([X, 08.12.](https://x.com/RichardGrenell/status/2130306940568035682)). Elon Musk schrieb
+unter einen Beitrag von Alice Weidel *„Congratulations!“*, Gregory Bovino sprach von einem historischen Sieg, und die
+republikanische Abgeordnete Anna Paulina Luna freut sich darauf, Siegmund zu treffen ([Bild](https://www.bild.de/politik/ausland-und-internationales/reaktionen-in-den-usa-so-feiert-amerika-den-sieg-von-siegmund-6b183a0bb5206dfde861629d)).
+
+**Was nicht kam:** ein Wort aus der Regierung. Grenell ist seit Februar 2026 nicht mehr Sondergesandter
+([Daily Beast, 19.10.](https://www.thedailybeast.com/scandal-hit-trump-goon-ric-grenell-admits-secret-truth-about-his-job)), Bovino ist im Ruhestand, Musk hat das Weiße Haus 2025 verlassen.
+Luna sitzt im Kongress. Trump hatte sich laut *Bild* zunächst nicht ausdrücklich geäußert; sein vielzitierter „großer
+Abend“ galt der Landtagswahl im September ([taz, 08.12.](https://taz.de/Sachsen-Anhalt/!6237012/)). Von Vance und Rubio
+fanden wir nichts. Beim G20-Gipfel in Miami lobte Trump die Rede von Bundeskanzler Merz
+([tagesschau](https://www.tagesschau.de/ausland/g20-gipfel-170.html)).
+
+**Was die deutsche Rechtspresse daraus machte:** Drei der vier Häuser brachten eine internationale Presseschau, und in
+keiner kommen Fox, Breitbart oder ein anderes der von uns geprüften US-Häuser vor. NIUS zitiert Sky News, *Financial Times*, *La Stampa*, *El Mundo*, *Le Monde*,
+*Spectator* und *La Repubblica* ([08.12.](https://nius.de/politik/siegmund-wahl-ausland-reaktionen)), Apollo unter anderem
+*Guardian*, BBC, *New York Times* und *Wall Street Journal*
+([08.12.](https://apollo-news.net/zum-ersten-mal-seit-1945-das-sind-die-internationalen-reaktionen-auf-die-siegmund-wahl/)),
+Tichy ANSA, *Le Figaro*, Reuters und *Guardian*
+([15.12.](https://www.tichyseinblick.de/kolumnen/aus-aller-welt/siegmund-remigration-internationale-presseschau/)).
+
+**Block und Blame, Storm-1516:** nicht systematisch gesucht. Auf eine russische Fälschung zur Wahl stießen wir nicht.
+
+**Deutung:** Am 09.10. stand hier als Einwand, ein amerikanisches Echo könne zurückkehren, sobald es um Regierungsmacht
+geht. Es ist zurückgekehrt. Die eine Hälfte unserer Vermutung, die Adelung, hat damit ihren besten Beleg seit Juli: Der
+Streit ums Etikett steht jetzt in einer Fox-Überschrift aus dem Nachrichtenteil und nicht mehr nur bei Laura Ingraham.
+Die andere Hälfte, der Rückweg nach Deutschland, hatte mit dem ersten AfD-Ministerpräsidenten den denkbar stärksten
+Anlass und blieb in allem, was wir lesen konnten, leer. NIUS lässt sich von London, Rom und Madrid bestätigen, dass
+draußen keine Panik herrscht, Tichy, dass man dort aufmerksam hinsieht. Fox hätte beiden die passende Überschrift
+geliefert; sie haben sie nicht geholt.
+
+Registriert war für diesen Fall: *„bleibt nur die Adelung auf der Meinungsseite, und die Spur prüft beim übernächsten
+Sweep, ob sie `kalt` wird“*. Das tun wir um den 27.01.2027. In einem Punkt kam es anders als dort vorgesehen: Die
+Adelung blieb nicht auf der Meinungsseite.
+
+Die Probe galt ausdrücklich der neuen Beobachtung, dem Band in beide Richtungen, und nicht der alten These. Ihre zweite
+Zeile fragt aber genau nach dem Rückweg, von dem die These lebt. Nur diese Zeile rechnen wir der These an. Dass auch das
+Band von Deutschland nach Amerika kaum zu sehen war, schwächt die Beobachtung vom 09.10., nicht die These vom Juli.
+
+**Gegenbeobachtung (Pflicht):** **(1)** Das Schweigen ist nur zum Teil gemessen. Junge Freiheit und der größere Teil von
+Tichy sperrten unseren Abruf; von der JF kennen wir nur die Adressen und ein paar Suchauszüge. Ein einziges
+Grenell-Zitat dort würde die zweite Zeile der Tabelle zwar nicht umdrehen, denn er hat kein Amt, wohl aber das Bild.
+Fox-Sendungen, Daily Caller, Daily Wire und X haben wir nicht durchsucht. **(2)** Amerika kann als Vorbild wirken, ohne zitiert zu
+werden. Julian Reichelt schreibt bei NIUS: *„Trumps aufmerksamster Student und Übersetzer war Ulrich Siegmund“*
+([NIUS, 15.12.](https://nius.de/kommentar/auf-n-sack-in-der-politik-veraendert-die-afd-gerade-alles)). Er meint Stil und
+Nähe zum Publikum. Unsere Probe sucht Zitate und sieht so etwas nicht. **(3)** Die Kopplung läuft womöglich über Geld
+statt über Worte: Siegmund wirbt um Tesla und SpaceX und sagt, dafür nutze er *„natürlich auch die politische Nähe“* zu
+Musk ([FAZ](https://www.faz.net/aktuell/wirtschaft/unternehmen/kommt-elon-musk-nach-magdeburg-wie-ulrich-siegmund-um-ihn-als-investor-wirbt-201771646.html)).
+**(4)** Auch die Adelung ist nicht einheitlich. *The American Conservative* nennt die AfD „hard-right“, der *Washington
+Examiner* „right-wing“. Die These sagt, der Befund des Verfassungsschutzes werde getilgt; Fox nennt ihn, wie schon im
+September. Und die erste der im Juli festgelegten Stärkungen verlangt, dass „conservative“ *reflexhaft* kommt. Eine
+Überschrift ist noch kein Reflex.
+
+**Korrekturen zu früheren Einträgen:** **(a)** Am 17.09. führten wir Richard Grenell als amtierenden Sondergesandten. Sein
+Amt endete nach eigener Aussage im Februar 2026, öffentlich wurde das erst im Oktober. Mit Bovino, den wir am 09.10. korrigiert haben,
+ist damit von den „zwei amtierenden US-Amtsträgern“ jenes Eintrags keiner übrig. **(b)** Am 03.12. schrieben wir, seit dem
+15.11. keinen neuen Breitbart-Text zur AfD gefunden zu haben. Es gab zwei, vom
+[24.11.](https://www.breitbart.com/europe/2026/11/24/afd-leader-calls-for-2-6-million-deportations-from-germany/) und vom
+[02.12.](https://www.breitbart.com/politics/2026/12/02/banning-afd-would-mean-end-of-liberal-democracy-in-germany-warns-former-intelligence-chief/).
+Wir hatten die Sitemap nicht abgefragt. Der zweite lässt Hans-Georg Maaßen, den früheren Präsidenten des
+Verfassungsschutzes, vor einem AfD-Verbot warnen: wieder eine deutsche Stimme, die Amerika die AfD erklärt.
+
+*Konfidenz 35 % → 30 %.* Der Rückweg nach Deutschland blieb beim stärksten Anlass, den es bisher gab, ohne Beleg, und eine
+Stütze vom September fällt nachträglich weg. Nicht tiefer, weil die Adelung zurück ist und die Junge Freiheit ungelesen bleibt.
 
 ### 2026-12-03 — Vor der Wahl (Konfidenz 35 % → 35 %)
 
@@ -244,7 +271,7 @@ konstruktiven Zusammenarbeit"*, Deutschland wäre dann wieder ein Ort, *„der s
 **Trump** postete am Wahlabend wortlos die deutsche Hochrechnungsgrafik, zwei Tage später mit Kommentar und
 *„MGGA"* — sein eigenes Wort ist dabei **„populistisch"**, nicht „conservative"
 ([ZEIT, 08.09.](https://www.zeit.de/politik/ausland/2026-09/donald-trump-afd-sachsen-anhalt-wahlerfolg-einwanderungspolitik)).
-Dazu zwei amtierende US-Amtsträger: Sondergesandter **Richard Grenell** und — neu und der bislang klarste
+Dazu zwei amtierende US-Amtsträger: Sondergesandter **Richard Grenell** *(korrigiert im Sweep vom 16.12.: sein Amt hatte schon im Februar geendet)* und — neu und der bislang klarste
 Fall dieser Spur — **Gregory Bovino**, Kommandeur der US Border Patrol *(korrigiert im Sweep vom 09.10.: Bovino war zu diesem Zeitpunkt schon im Ruhestand, also kein Amtsträger mehr)*, der Siegmund schon *vor* der Wahl
 die Daumen drückte (*„Mitstreiter hier in den USA drücken Ihnen die Daumen"*) und danach erklärte, die
 **„Remigration"** rücke für Deutschland und Europa näher. Siegmund dankte ihm auf X für den „Support"
@@ -457,6 +484,75 @@ eigene Verantwortung ab. „Conservative" vs. „far-left" ist reflexhaftes US-K
 Und: Die Randgewalt (Farbbeutel, Böller, Angriffe auf Beamte) war *real* — der Protest war überwiegend,
 nicht restlos friedlich; die deutsche Mainstream-Meldung glättet die Ränder womöglich ihrerseits leicht.
 
+---
+
+## Die These
+
+> **Was wir vermuten** (unsere Einschätzung: 30 %, seit dem 16.12.2026, vorher 35 %; am 16.12. sprachlich neu gefasst,
+> in der Sache unverändert): Die amerikanische Rechte rahmt die AfD nicht neutral, sie rahmt sie **als Verbündete**. Das
+> gilt für Medien (Fox, Breitbart) und für die Politik (Vance, Musk, die Trump-Administration). Zwei Bewegungen greifen
+> ineinander: Die AfD wird zur legitimen „konservativen Bewegung“ im Trump-Universum **geadelt**, der Befund des
+> Verfassungsschutzes wird dabei getilgt. Ihre Gegner werden zum „far-left mob“ **delegitimiert**. Der Fox-Bericht vom
+> 4. Juli ist damit kein Bericht *über* die Achse zwischen Trump und der AfD, er ist ein Glied davon. Das ist ein
+> wachsendes, teils koordiniertes Transmissionsband, dessen Rahmen zunehmend nach Deutschland **zurückgespielt** wird,
+> und mehr als paralleler Zeitgeist, den Fox nach Hausmacher-Art aufbläst.
+
+Der Kern ist eine einfache, überprüfbare Beobachtung: **Ein Tag, eine Straße, drei Erzählungen.** Wo sie
+auseinanderlaufen, wird sichtbar, dass hier nicht berichtet, sondern *positioniert* wird.
+
+> [!question] Weitergedacht
+> Wenn dasselbe Ereignis je nach politischer Heimat des Mediums zum „legitimen Protest" oder zum „Riot"
+> wird — *woran erkenne ich dann noch, was war?* Und wenn ich es an der Polizeimeldung messe: Warum traue
+> ich dieser Quelle hier — und würde ich ihr auch trauen, wenn sie meiner Lesart widerspräche?
+
+### Beobachtungsfokus: die verhinderte Lösung (Block + Blame)
+
+Das eigentlich Bittere am Ringen um die Wahrnehmung ist nicht die Krise selbst, sondern die **verhinderte
+Heilung**: Wo Verbesserungen möglich wären, werden sie blockiert — und der daraus folgende Schaden dann
+dem Gegner zugeschrieben. Diese Spur verfolgt darum, Sweep für Sweep, ein **prüfbares Muster ohne
+Gedankenlesen** — den Dreischritt **Block + Blame**:
+
+1. **Lösung auf dem Tisch?** Lag eine konkrete, machbare Verbesserung vor — ein Gesetz, eine Reform, eine
+   Deeskalation, ein Faktum, das eine Panik entschärft hätte?
+2. **Aktiv verhindert?** Wurde sie von der Bewegung / ihren Verbündeten blockiert, abgelehnt, ausgehungert,
+   zurückgezogen?
+3. **Schuld verschoben?** Wurde der resultierende Missstand anschließend *dem Gegner in die Schuhe
+   geschoben*?
+
+Nur dieser beobachtbare Dreischritt zählt — **die Absicht bleibt außen vor** (Anreiz, nicht Gedankenlesen;
+→ Gleichmut-Spiegel). „Sie *wollten* das Scheitern" ist unprüfbar und wäre selbst schon der Popanz;
+„sie stimmten dagegen und gaben dann dem Gegner die Schuld" steht im Protokoll. Und der eingebaute Gegner
+gilt auch hier: Nicht jede Blockade ist Sabotage — eine sachlich begründete Ablehnung *ohne*
+Schuldverschiebung ist ein legitimer politischer Akt, kein Befund.
+
+---
+
+## Woran wir merken, ob wir falsch liegen
+
+*Am 05.07.2026 festgelegt, bevor wir wussten, wie es ausgeht. Diese Maßstäbe ändern wir nicht nachträglich.*
+
+**Es spräche für unsere Vermutung**, wenn der Rahmen bei weiteren deutschen Ereignissen wiederkehrt, wenn also
+US-Rechtsmedien die AfD reflexhaft „conservative“ nennen und Gegenproteste „far-left riots“. Für sich genommen spräche auch dafür, wenn die belegte
+Kopplung wächst: geteilte Symbole wie *Make Germany Great Again*, gegenseitige Verstärkung zwischen Fox und NIUS, BILD
+oder Junger Freiheit, Musk und X, die AfD-Inhalte verbreiten, Trump-Amtsträger, die die AfD offiziell verteidigen,
+Geldflüsse von Atlas oder Heritage, die sich verdichten. Oder wenn die AfD selbst die US-Berichterstattung zustimmend
+zitiert („sogar Fox sagt …“).
+
+**Es spräche gegen sie oder widerlegte sie**, wenn die US-Rahmung ein isolierter Fox-Hausstil bleibt, den in Deutschland
+niemand aufnimmt. Wenn die AfD sich von Trump und MAGA distanziert. Wenn der Rahmen beim nächsten deutschen Anlass
+*nicht* wiederkehrt. Oder wenn die genaue Prüfung statt eines echten Transmissionsbands nur eine parallele Evolution
+zeigt, geteilten populistischen Zeitgeist ohne Nachweis von Koordination. Dann wäre Fox eben Fox.
+
+**Die Frage erledigt sich**, wenn Trump die Bühne verlässt, die AfD zerfällt oder das Thema ohne Auflösung ausläuft. Dann
+setzen wir die Spur auf „kalt“.
+
+**Für den Fokus Block und Blame** gilt: Er wird stärker, wenn sich belegte Fälle häufen, in denen die Bewegung eine
+machbare Verbesserung verhindert *und* der Schaden danach dem Gegner zugeschrieben wird. Er wird schwächer, wenn die
+Bewegung machbare Verbesserungen mitträgt oder Blockaden sachlich begründet bleiben und *ohne* Schuldverschiebung. Dann
+ist es normale Opposition, kein Muster.
+
+---
+
 ## Gleichmut-Spiegel
 
 > [!question] Wo krallt der Beobachter?
@@ -499,6 +595,14 @@ nicht restlos friedlich; die deutsche Mainstream-Meldung glättet die Ränder wo
 >   „ungeprüft“, und so blieb er stehen. Er stammte, so weit wir sehen, aus dem Vorjahr. Ein Satz, der nur abwägen
 >   soll, braucht denselben Beleg wie ein Befund. Und das Fenster vor der Wahl war leer; die Versuchung ist, die Leere schon als Ergebnis der Probe zu lesen.
 >   Die Probe läuft bis etwa 15.12.
+> - **16.12.2026:** Der Sweep, in dem beide Hälften der These auseinanderliefen. *Erstens:* Die Fox-Überschrift mit
+>   „conservative“ war der Fund, bei dem es wieder „einrastete“. Sie ist der beste Beleg seit Juli, und sie ist *eine*
+>   Überschrift über einem Text, der die AfD „far-right“ nennt. Beides steht jetzt nebeneinander. *Zweitens:* Grenell
+>   wäre beinahe wieder als Amtsträger in die Tabelle gekommen. Diesmal wurde nachgeschlagen, sein Amt endete im Februar;
+>   am 17.09. stand er falsch darin, und erst ein fremder Blick auf beide Fassungen hat das bemerkt. *Drittens, die Versuchung in der Gegenrichtung:* „Sie haben Fox nicht zitiert“ klingt nach
+>   einem runden Ergebnis, und runde Ergebnisse prüft man ungern nach. Die Junge Freiheit fehlt darin, und sie hatte im Herbst
+>   Vance und Rubio zitiert. *Viertens:* Die Konfidenz setzt die Hauptinstanz nach den registrierten
+>   Bedingungen, das letzte Wort hat Andreas.
 
 ## Stimmenspektrum
 
@@ -517,6 +621,8 @@ berichtet, sondern positioniert.
 | **US — Meinungsseite** (16.09.) | **Fox, Ingraham Angle** | „labeled far right … regardless of their undeniable and growing popularity"; Remigration „ethnic cleansing? … Orwellian capture" | Adelung, wo der 17.09. sie vermutet hatte: Meinung, nicht Nachrichtendesk |
 | **DE → US** (22.09.) | **Dieter Stein** (JF) in *The American Conservative* | Verfassungsschutz als „repression and intimidation", AfD „a legitimate political force" | deutscher Rechtsautor erklärt Amerika die AfD — die Richtung, die die Spur nicht vorgesehen hatte |
 | **Russland im US-Kostüm** (17.–22.09.) | Storm-1516-Netzwerk („Sprinter", Lipp) | gefälschte Stimmzettel-Videos aus Berlin und MV, Ursprungskonto mit patriotischen Trump-Bildern | fremde Operation mit amerikanischem Anstrich; keine Übernahme durch AfD oder deutsche Rechtsmedien belegt |
+| **US — Rechte, Siegmund-Wahl** (08.12.) | **Fox News**, Nachrichtenteil | Überschrift „anti-immigration conservative party“, im Text „far-right“ samt Einstufung des Landesverbands | bei Fox, soweit geprüft, erstmals seit Juli das Wort „conservative“, diesmal über einem nüchternen Text mit Agenturmaterial |
+| **DE — Rechte, Presseschauen** (08.–15.12.) | **NIUS**, **Apollo News**, **Tichy** | Das Ausland bleibe nüchtern, oder es beschwöre 1945; zitiert werden London, Rom, Paris, Madrid, New York | weder Fox noch Breitbart darunter; Junge Freiheit nicht lesbar |
 | **Global / blockfrei** | Al Jazeera, Euronews | „far-right AfD party", Tausende protestieren | außer-transatlantischer Blick; katarisch finanziert (AJ) |
 
 Der Kasten ist seit dem 30.08. nicht mehr leer, und er sagt etwas anderes, als beim Anlegen erwartet
@@ -592,6 +698,16 @@ Der dritte Absender von innen: wie Storm-1516 Medienmarken klont, Wegwerf-Zeitun
 Der größere Rahmen dieser Spur: Die US-Sicherheitsstrategie vom Dezember 2025 will „resistance to Europe's current trajectory within European nations“ kultivieren. Das Panorama hält sie neben Moskaus Außenpolitisches Konzept, das ebenfalls die Einzelstaaten anspricht, nicht die Union.
 
 ## Quellen
+
+*Sweep 16.12.2026 — die Probe zur Ministerpräsidentenwahl:*
+
+- [Fox News: Anti-immigration conservative party wins German state governor race (08.12.2026)](https://www.foxnews.com/world/anti-immigration-conservative-party-wins-german-state-governor-race-rebuke-chancellor)
+- [Breitbart: Historic Breakthrough (08.12.2026)](https://www.breitbart.com/europe/2026/12/08/historic-breakthrough-ulrich-siegmund-becomes-first-afd-member-elected-as-state-leader-in-germany/) · [The American Conservative: Right-Wing AfD to Govern Saxony-Anhalt (08.12.2026)](https://www.theamericanconservative.com/right-wing-afd-to-govern-saxony-anhalt-in-germany/) · [Washington Examiner (08.12.2026)](https://www.washingtonexaminer.com/news/world/4826204/right-wing-afd-wins-german-state-election/)
+- [Hot Air: Nerves Fraying (07.12.2026)](https://hotair.com/tree-hugging-sister/2026/12/07/nerves-fraying-as-tomorrows-election-for-saxony-anhalt-premier-ticks-closer-n3821678) — NIUS und eugyppius als Quellen
+- [Bild: So feiert Amerika den Sieg von Siegmund](https://www.bild.de/politik/ausland-und-internationales/reaktionen-in-den-usa-so-feiert-amerika-den-sieg-von-siegmund-6b183a0bb5206dfde861629d) · [Exxpress: Musk gratuliert (09.12.2026)](https://exxpress.at/politik/elon-musk-gratuliert-erster-afd-ministerpraesident/)
+- [NIUS: Keine Panik in den Auslandsmedien (08.12.2026)](https://nius.de/politik/siegmund-wahl-ausland-reaktionen) · [Apollo News: Die internationalen Reaktionen (08.12.2026)](https://apollo-news.net/zum-ersten-mal-seit-1945-das-sind-die-internationalen-reaktionen-auf-die-siegmund-wahl/) · [Tichys Einblick: Von Rom über Paris bis London (15.12.2026)](https://www.tichyseinblick.de/kolumnen/aus-aller-welt/siegmund-remigration-internationale-presseschau/)
+
+*Frühere Sweeps:*
 
 - [t-online — Weidel: Ausmaß der Niederlage bemerkenswert (04.11.2026)](https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101512174/afd-chefin-weidel-ausmass-der-niederlage-bemerkenswert-midterms-usa.html)
 - [t-online — AfD nach Trumps Niederlage: Eine große Streitfrage flammt wieder auf (05.11.2026)](https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101514572/afd-nach-trumps-niederlage-eine-grosse-streitfrage-flammt-wieder-auf.html)

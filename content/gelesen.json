@@ -10,13 +10,13 @@
   },
   {
    "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-   "leser": 132,
-   "aufrufe": 153
+   "leser": 133,
+   "aufrufe": 154
   },
   {
    "pfad": "/DenkerVita/Hans-Maggi",
-   "leser": 106,
-   "aufrufe": 115
+   "leser": 107,
+   "aufrufe": 117
   },
   {
    "pfad": "/DenkerVita/Mark-Reicher",
@@ -110,13 +110,13 @@
   },
   {
    "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
-   "leser": 11,
-   "aufrufe": 11
+   "leser": 12,
+   "aufrufe": 12
   },
   {
    "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
-   "leser": 10,
-   "aufrufe": 12
+   "leser": 11,
+   "aufrufe": 13
   },
   {
    "pfad": "/Denker/Erich-Fromm-Psychoanalyse-des-Faschismus",
@@ -259,11 +259,6 @@
    "aufrufe": 5
   },
   {
-   "pfad": "/DenkerVita/Kolja-Moeller",
-   "leser": 5,
-   "aufrufe": 5
-  },
-  {
    "pfad": "/DenkerVita/Martin-Sorg",
    "leser": 5,
    "aufrufe": 5
@@ -302,6 +297,11 @@
    "pfad": "/Panorama/Warum-waehlen-Menschen-Autoritaere",
    "leser": 4,
    "aufrufe": 5
+  },
+  {
+   "pfad": "/Denker/Agnes-Callard-Warum-lohnt-sich-ein-sokratisches-Leben",
+   "leser": 4,
+   "aufrufe": 4
   }
  ],
  "zeitraeume": {
@@ -310,18 +310,18 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 53,
-     "aufrufe": 58
-    },
-    {
-     "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 38,
-     "aufrufe": 40
+     "leser": 54,
+     "aufrufe": 60
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
      "leser": 36,
      "aufrufe": 39
+    },
+    {
+     "pfad": "/DenkerVita/Lucie-Kluge",
+     "leser": 36,
+     "aufrufe": 38
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
@@ -335,8 +335,8 @@
     },
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
-     "leser": 11,
-     "aufrufe": 20
+     "leser": 10,
+     "aufrufe": 19
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
@@ -344,14 +344,14 @@
      "aufrufe": 11
     },
     {
-     "pfad": "/DenkerVita/Marina-Kormbaki",
-     "leser": 8,
+     "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
+     "leser": 9,
      "aufrufe": 9
     },
     {
-     "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
+     "pfad": "/DenkerVita/Marina-Kormbaki",
      "leser": 8,
-     "aufrufe": 8
+     "aufrufe": 9
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -439,12 +439,22 @@
      "aufrufe": 3
     },
     {
+     "pfad": "/Kultur/Hans-Maggi-Sokotra",
+     "leser": 3,
+     "aufrufe": 3
+    },
+    {
      "pfad": "/Zeitgeist/Der-Entscheidende-Punkt-Siegmund-wird-Ministerpraesident",
      "leser": 3,
      "aufrufe": 3
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
+     "leser": 3,
+     "aufrufe": 3
+    },
+    {
+     "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
      "leser": 3,
      "aufrufe": 3
     },
@@ -469,12 +479,12 @@
      "aufrufe": 3
     },
     {
-     "pfad": "/Denker/Agnes-Callard-Warum-lohnt-sich-ein-sokratisches-Leben",
+     "pfad": "/DenkerVita/Christof-Spitz",
      "leser": 2,
      "aufrufe": 2
     },
     {
-     "pfad": "/DenkerVita/Christof-Spitz",
+     "pfad": "/DenkerVita/Felix-Benneckenstein",
      "leser": 2,
      "aufrufe": 2
     },
@@ -504,11 +514,6 @@
      "aufrufe": 2
     },
     {
-     "pfad": "/Kultur/Hans-Maggi-Sokotra",
-     "leser": 2,
-     "aufrufe": 2
-    },
-    {
      "pfad": "/Panorama/Das-Glueck-des-Schmieds",
      "leser": 2,
      "aufrufe": 2
@@ -520,11 +525,6 @@
     },
     {
      "pfad": "/Zeitgeist/Benjamin-Zachariah-und-Lutz-Raphael-Das-postkoloniale-Volk",
-     "leser": 2,
-     "aufrufe": 2
-    },
-    {
-     "pfad": "/Zeitgeist/Heiner-Flassbeck-Die-Wahrheit-ueber-Staatsschulden",
      "leser": 2,
      "aufrufe": 2
     },
@@ -550,11 +550,6 @@
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
-     "leser": 2,
-     "aufrufe": 2
-    },
-    {
-     "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
      "leser": 2,
      "aufrufe": 2
     },
@@ -607,6 +602,11 @@
      "pfad": "/Panorama/NoAfD",
      "leser": 1,
      "aufrufe": 2
+    },
+    {
+     "pfad": "/Zeitgeist/Energiesubventionen-Deutschland-Atomkraft-vs.-Erneuerbare-Energien",
+     "leser": 1,
+     "aufrufe": 2
     }
    ]
   },
@@ -620,13 +620,13 @@
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 132,
-     "aufrufe": 153
+     "leser": 133,
+     "aufrufe": 154
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 106,
-     "aufrufe": 115
+     "leser": 107,
+     "aufrufe": 117
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -720,13 +720,13 @@
     },
     {
      "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
-     "leser": 11,
-     "aufrufe": 11
+     "leser": 12,
+     "aufrufe": 12
     },
     {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
-     "leser": 10,
-     "aufrufe": 12
+     "leser": 11,
+     "aufrufe": 13
     },
     {
      "pfad": "/Denker/Erich-Fromm-Psychoanalyse-des-Faschismus",
@@ -869,11 +869,6 @@
      "aufrufe": 5
     },
     {
-     "pfad": "/DenkerVita/Kolja-Moeller",
-     "leser": 5,
-     "aufrufe": 5
-    },
-    {
      "pfad": "/DenkerVita/Martin-Sorg",
      "leser": 5,
      "aufrufe": 5
@@ -912,6 +907,11 @@
      "pfad": "/Panorama/Warum-waehlen-Menschen-Autoritaere",
      "leser": 4,
      "aufrufe": 5
+    },
+    {
+     "pfad": "/Denker/Agnes-Callard-Warum-lohnt-sich-ein-sokratisches-Leben",
+     "leser": 4,
+     "aufrufe": 4
     }
    ]
   },
@@ -929,14 +929,14 @@
      "aufrufe": 326
     },
     {
+     "pfad": "/DenkerVita/Hans-Maggi",
+     "leser": 198,
+     "aufrufe": 216
+    },
+    {
      "pfad": "/DenkerVita/Mark-Reicher",
      "leser": 198,
      "aufrufe": 213
-    },
-    {
-     "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 197,
-     "aufrufe": 214
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -950,8 +950,8 @@
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 132,
-     "aufrufe": 153
+     "leser": 133,
+     "aufrufe": 154
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
@@ -980,8 +980,8 @@
     },
     {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
-     "leser": 43,
-     "aufrufe": 61
+     "leser": 44,
+     "aufrufe": 62
     },
     {
      "pfad": "/DenkerVita/Kalayo",
@@ -1119,6 +1119,11 @@
      "aufrufe": 16
     },
     {
+     "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
+     "leser": 15,
+     "aufrufe": 15
+    },
+    {
      "pfad": "/Geistesblitz/Christian-Bauckhage-Schon-wieder-Dekaden-vergangen",
      "leser": 14,
      "aufrufe": 20
@@ -1127,11 +1132,6 @@
      "pfad": "/DenkerVita/Udo-Marquardt",
      "leser": 14,
      "aufrufe": 18
-    },
-    {
-     "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
-     "leser": 14,
-     "aufrufe": 14
     },
     {
      "pfad": "/Denker/Edgar-Morin-Das-komplexe-Denken",
@@ -1234,14 +1234,14 @@
      "aufrufe": 326
     },
     {
+     "pfad": "/DenkerVita/Hans-Maggi",
+     "leser": 198,
+     "aufrufe": 216
+    },
+    {
      "pfad": "/DenkerVita/Mark-Reicher",
      "leser": 198,
      "aufrufe": 213
-    },
-    {
-     "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 197,
-     "aufrufe": 214
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -1255,8 +1255,8 @@
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 132,
-     "aufrufe": 153
+     "leser": 133,
+     "aufrufe": 154
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
@@ -1285,8 +1285,8 @@
     },
     {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
-     "leser": 43,
-     "aufrufe": 61
+     "leser": 44,
+     "aufrufe": 62
     },
     {
      "pfad": "/DenkerVita/Kalayo",
@@ -1424,6 +1424,11 @@
      "aufrufe": 16
     },
     {
+     "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
+     "leser": 15,
+     "aufrufe": 15
+    },
+    {
      "pfad": "/Geistesblitz/Christian-Bauckhage-Schon-wieder-Dekaden-vergangen",
      "leser": 14,
      "aufrufe": 20
@@ -1432,11 +1437,6 @@
      "pfad": "/DenkerVita/Udo-Marquardt",
      "leser": 14,
      "aufrufe": 18
-    },
-    {
-     "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
-     "leser": 14,
-     "aufrufe": 14
     },
     {
      "pfad": "/Denker/Edgar-Morin-Das-komplexe-Denken",
@@ -1535,13 +1535,13 @@
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 101,
-     "aufrufe": 101
+     "leser": 102,
+     "aufrufe": 102
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 89,
-     "aufrufe": 89
+     "leser": 90,
+     "aufrufe": 90
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -1659,11 +1659,6 @@
      "aufrufe": 5
     },
     {
-     "pfad": "/DenkerVita/Kolja-Moeller",
-     "leser": 5,
-     "aufrufe": 5
-    },
-    {
      "pfad": "/DenkerVita/Christine-Braehler",
      "leser": 5,
      "aufrufe": 5
@@ -1724,6 +1719,11 @@
      "aufrufe": 4
     },
     {
+     "pfad": "/DenkerVita/Kolja-Moeller",
+     "leser": 4,
+     "aufrufe": 4
+    },
+    {
      "pfad": "/DenkerVita/Torsten-Heinrich",
      "leser": 4,
      "aufrufe": 4
@@ -1750,6 +1750,11 @@
     },
     {
      "pfad": "/Zeitgeist/Susan-Neiman-Nennen-wir-es-boese",
+     "leser": 3,
+     "aufrufe": 3
+    },
+    {
+     "pfad": "/DenkerVita/Felix-Benneckenstein",
      "leser": 3,
      "aufrufe": 3
     },
@@ -1820,11 +1825,6 @@
     },
     {
      "pfad": "/DenkerVita/Immanuel-Kant",
-     "leser": 3,
-     "aufrufe": 3
-    },
-    {
-     "pfad": "/Zeitgeist/Heiner-Flassbeck-Die-Wahrheit-ueber-Staatsschulden",
      "leser": 3,
      "aufrufe": 3
     }
