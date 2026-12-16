@@ -138,6 +138,7 @@ Parteipolitisch tritt sie in den Notes nicht auf. Wir ordnen sie der sozial-öko
 - [[Zeitgeist/Andreas Puettmann — Werte NEU DENKEN|Andreas Püttmann — Werte NEU DENKEN]] — mit einem katholischen Konservativen über Werte und Christdemokratie; sie bringt Bourdieus Kapitalformen ein und fragt, wieso Nachhaltigkeit als links gilt
 - [[Zeitgeist/Alena Buyx — Gesellschaft NEU DENKEN|Alena Buyx — Gesellschaft NEU DENKEN]] — Zusammenhalt; Göpel legt fünf Bruchstellen der westlichen Zivilisation hin, Buyx ergänzt die Leiblichkeit
 - [[Zeitgeist/Barbara Prainsack — Solidaritaet NEU DENKEN|Barbara Prainsack — Solidarität NEU DENKEN]] — Solidarität als Praxis, Nullsummendenken, die Rente als Würde
+- [[Zeitgeist/Heike Kluever — Brandmauer neu denken|Heike Klüver — Brandmauer NEU DENKEN]] — was die Daten zur Einbindung der radikalen Rechten sagen; Göpel will das Prüfverfahren, Klüver nicht
 
 **Als Gastgeberin der Utopie-Konferenz (Leuphana):**
 

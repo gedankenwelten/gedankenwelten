@@ -165,7 +165,7 @@ Eine Zahl spricht gegen die bequemste Erklärung, die DDR-Prägung. In Sachsen-A
 - **[[Oschmann und Kowalczuk — Kraenkung oder Freiheitsschock#Abendbrottisch und Baseballschläger|Ilko-Sascha Kowalczuk]]:** Ohne gesellschaftliche Aufarbeitung, mit schwacher Zivilgesellschaft und Männerüberschuss geben die Baseballschläger der Neunziger, heute selbst Eltern, ihre Erzählungen am Abendbrottisch weiter, der stärksten Sozialisationsinstanz.
 - **[[Roger de Weck — Was ist konservativ#Der gefährlichste Kulturkampf|Roger de Weck]]:** Mit James Hawes sieht er den Osten seit Limes und Preußen nach Osten gewandt und hält die deutsch-deutsche Verständigung für die große kulturelle Aufgabe; seine Stütze, die NSDAP-Geografie von 1932, hält dem Faktencheck nicht stand, und Hawes' These ist unter Historikern umstritten.
 
-<details><summary>Weitere Stimmen (13)</summary>
+<details><summary>Weitere Stimmen (14)</summary>
 
 - **[[rp26 — Stresstest fuer die Demokratie Ostdeutschland#Das Ingo-Problem Westdeutsche Vorurteile als Brandbeschleuniger|Melanie Stein]]:** Westdeutsche Herablassung wirkt wie kollektives Gaslighting; Ostdeutsche stellen ein Fünftel der Bevölkerung und drei Prozent der Justiz.
 - **[[Philipp Blom — Die strauchelnde Welt#Hilft die syrische Familie im Ort?|Philipp Blom]]:** Wo die syrische Familie im Ort lebt, geht es meist gut; die Feindbilder kommen aus dem Fernsehen und entstehen dort, wo das Unbehagen ein Gesicht findet, nicht dort, wo die Ursache liegt.
@@ -181,6 +181,7 @@ Eine Zahl spricht gegen die bequemste Erklärung, die DDR-Prägung. In Sachsen-A
 - **[[DW Reporter — AfD und rechte Influencer in Sachsen-Anhalt#Bürger zweiter Klasse, mit Job|Querfurt]]:** Die Zweitklassigkeit wird vererbt; der 2008 geborene Cedrick trägt sie als Familiengedächtnis.
 - **[[Philip Manow — Autoritäre Zeiten: Die Macht der Wähler#Westdeutsche Demophobie vs. ostdeutsche Demokratieerfahrung|Philip Manow]]:** Die ostdeutsche Erfahrung „Wir sind das Volk“ trifft auf westdeutsche Demophobie.
 - **[[Doerre - Klassen Kapitalismus und Demokratie#Outlaw-Stolz — Die emotionale Ökonomie des Rechtsrucks|Klaus Dörre]]:** Im deindustrialisierten Südwestsachsen sucht sich der Stolz eine Heimat, weil er keinen Betrieb mehr hat.
+- **[[Zeitgeist/Heike Kluever — Brandmauer neu denken#Unglücklicher, als man ist|Heike Klüver]]:** Die Mehrheit im Osten hält die anderen für Menschen, die sich als Bürger zweiter Klasse fühlen; von sich selbst sagt es ein Drittel. Die überzogenen Bilder würden gezielt gestreut.
 
 </details>
 

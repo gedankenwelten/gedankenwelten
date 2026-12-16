@@ -359,6 +359,9 @@ Was Cedrick erbt, ist der Streitpunkt beider Bücher: für Oschmann eine Kränku
 
 Zwei Zungen gibt es auch im Umgang mit Toten. Derselbe Tillschneider nennt den Anschlag von Halle seit dem Tattag einen „Amoklauf“; als er 2026 als Landtagsvize zum Gedenken will und abgewiesen wird, macht eine Pressemitteilung mit Landeswappen ihn zum Opfer.
 
+### → [[Zeitgeist/Heike Kluever — Brandmauer neu denken#Unglücklicher, als man ist|Heike Klüver — Brandmauer neu denken]]
+
+59 Prozent der Ostdeutschen glauben, die anderen fühlten sich als Bürger zweiter Klasse, von sich selbst sagen es 32 Prozent. Klüver hat geprüft, was es bewirkt, wenn man den Leuten diese Lücke zeigt. Die jungen Leute aus dem Stadtbad gehören wohl zu denen, die es auch von sich selbst sagen, obwohl alle Arbeit haben.
 
 ## Weiterdenken
 

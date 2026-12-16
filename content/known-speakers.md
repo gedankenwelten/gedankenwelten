@@ -1623,6 +1623,9 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 ## Lucie Kluge
 **Status:** ✓ Vollanalyse → [[DenkerVita/Lucie Kluge]]
 
+## Heike Klüver
+**Status:** ✓ Vollanalyse → [[DenkerVita/Heike Kluever]]
+
 ## Phillip Syvarth
 **Status:** ✓ Vollanalyse → [[DenkerVita/Phillip Syvarth]]
 

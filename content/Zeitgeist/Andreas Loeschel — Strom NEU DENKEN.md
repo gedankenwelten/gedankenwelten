@@ -289,6 +289,10 @@ Dieselbe Sorge um Erwartungen, aus einem Regierungsgutachten: Der Beraterkreis d
 
 Löschels „Muster gewiss, Tempo offen“ als Vortrag: Liebreich zeigt, wie das Saubere die Fossilen verdrängt, und ist sicher, dass man „zu gegebener Zeit“ ankommt. Über die Erwartungen, die laut Löschel das Tempo bestimmen, spricht er nicht; ein CO₂-Preis kommt in seinem Vortrag nicht vor.
 
+### → [[Zeitgeist/Heike Kluever — Brandmauer neu denken#Unglücklicher, als man ist|Heike Klüver — Brandmauer neu denken]]
+
+Auch dort täuschen sich Menschen über die anderen, diesmal über deren Befinden. Klüver hat ausprobiert, was geschieht, wenn man sie aufklärt: Das Vertrauen in die Politik steigt; die Neigung zur AfD sinkt so schwach, dass es statistisch nicht gesichert ist.
+
 ---
 
 ## Weiterdenken

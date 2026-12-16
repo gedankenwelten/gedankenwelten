@@ -5,28 +5,28 @@
  "pfade": [
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
-   "leser": 147,
-   "aufrufe": 161
+   "leser": 152,
+   "aufrufe": 166
   },
   {
    "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-   "leser": 133,
-   "aufrufe": 154
+   "leser": 136,
+   "aufrufe": 157
   },
   {
    "pfad": "/DenkerVita/Hans-Maggi",
-   "leser": 107,
-   "aufrufe": 117
+   "leser": 110,
+   "aufrufe": 120
   },
   {
    "pfad": "/DenkerVita/Mark-Reicher",
-   "leser": 77,
-   "aufrufe": 84
+   "leser": 78,
+   "aufrufe": 85
   },
   {
    "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-   "leser": 66,
-   "aufrufe": 74
+   "leser": 65,
+   "aufrufe": 73
   },
   {
    "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -35,8 +35,8 @@
   },
   {
    "pfad": "/DenkerVita/Der-Dara",
-   "leser": 41,
-   "aufrufe": 43
+   "leser": 42,
+   "aufrufe": 44
   },
   {
    "pfad": "/DenkerVita/Manuel-Koschi-Politik",
@@ -55,8 +55,8 @@
   },
   {
    "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
-   "leser": 24,
-   "aufrufe": 24
+   "leser": 23,
+   "aufrufe": 23
   },
   {
    "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
@@ -95,18 +95,13 @@
   },
   {
    "pfad": "/DenkerVita/Christian-Bauckhage",
-   "leser": 14,
-   "aufrufe": 16
+   "leser": 13,
+   "aufrufe": 15
   },
   {
    "pfad": "/DenkerVita/Kalayo",
    "leser": 12,
    "aufrufe": 18
-  },
-  {
-   "pfad": "/DenkerVita/Hartmut-Rosa",
-   "leser": 12,
-   "aufrufe": 13
   },
   {
    "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
@@ -119,14 +114,19 @@
    "aufrufe": 13
   },
   {
-   "pfad": "/Denker/Erich-Fromm-Psychoanalyse-des-Faschismus",
-   "leser": 10,
-   "aufrufe": 10
+   "pfad": "/DenkerVita/Hartmut-Rosa",
+   "leser": 11,
+   "aufrufe": 12
   },
   {
    "pfad": "/DenkerVita/Giulia-Enders",
-   "leser": 9,
-   "aufrufe": 12
+   "leser": 10,
+   "aufrufe": 14
+  },
+  {
+   "pfad": "/Denker/Erich-Fromm-Psychoanalyse-des-Faschismus",
+   "leser": 10,
+   "aufrufe": 10
   },
   {
    "pfad": "/DenkerVita/Marina-Kormbaki",
@@ -144,17 +144,12 @@
    "aufrufe": 9
   },
   {
-   "pfad": "/Denker/Rainer-Mausfeld-Warum-schweigen-die-Lämmer",
-   "leser": 8,
-   "aufrufe": 9
-  },
-  {
    "pfad": "/Zeitgeist/Ardalan-Ibrahim-Die-Partei-fuer-Losdemokratie",
    "leser": 7,
    "aufrufe": 8
   },
   {
-   "pfad": "/Zeitgeist/Koschi-Politik-Trump-von-FOX-und-Netanyahu-in-die-Ecke-gedraengt",
+   "pfad": "/Geistesblitz/Christian-Bauckhage-KI-Wir-haben-noch-gar-nichts-gesehen",
    "leser": 7,
    "aufrufe": 7
   },
@@ -189,12 +184,12 @@
    "aufrufe": 6
   },
   {
-   "pfad": "/Geistesblitz/Christian-Bauckhage-KI-Wir-haben-noch-gar-nichts-gesehen",
+   "pfad": "/Zeitgeist/Konstantin-Flemig-Reaktion-auf-Precht,-Russland-und-die-Grenzen-der-Expertise",
    "leser": 6,
    "aufrufe": 6
   },
   {
-   "pfad": "/Zeitgeist/Konstantin-Flemig-Reaktion-auf-Precht,-Russland-und-die-Grenzen-der-Expertise",
+   "pfad": "/Zeitgeist/Koschi-Politik-Trump-von-FOX-und-Netanyahu-in-die-Ecke-gedraengt",
    "leser": 6,
    "aufrufe": 6
   },
@@ -239,6 +234,11 @@
    "aufrufe": 5
   },
   {
+   "pfad": "/Denker/Rainer-Mausfeld-Warum-schweigen-die-Lämmer",
+   "leser": 5,
+   "aufrufe": 5
+  },
+  {
    "pfad": "/DenkerVita/Andreas-Schmitz",
    "leser": 5,
    "aufrufe": 5
@@ -265,11 +265,6 @@
   },
   {
    "pfad": "/DenkerVita/Ronnie-Vuine",
-   "leser": 5,
-   "aufrufe": 5
-  },
-  {
-   "pfad": "/Geistesblitz/Christian-Bauckhage-KI-Agenten-10,-Schon-wieder-Dekaden-vergangen",
    "leser": 5,
    "aufrufe": 5
   },
@@ -302,6 +297,11 @@
    "pfad": "/Denker/Agnes-Callard-Warum-lohnt-sich-ein-sokratisches-Leben",
    "leser": 4,
    "aufrufe": 4
+  },
+  {
+   "pfad": "/Denker/Silvia-Rivera-Cusicanqui-Dekolonisierung-und-lo-Chixi",
+   "leser": 4,
+   "aufrufe": 4
   }
  ],
  "zeitraeume": {
@@ -310,43 +310,43 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 54,
-     "aufrufe": 60
+     "leser": 58,
+     "aufrufe": 64
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 36,
-     "aufrufe": 39
+     "leser": 38,
+     "aufrufe": 41
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 36,
-     "aufrufe": 38
+     "leser": 38,
+     "aufrufe": 40
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 13,
-     "aufrufe": 13
+     "leser": 12,
+     "aufrufe": 12
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
-     "leser": 13,
-     "aufrufe": 13
-    },
-    {
-     "pfad": "/Denker/Platon-Das-Höhlengleichnis",
-     "leser": 10,
-     "aufrufe": 19
-    },
-    {
-     "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-     "leser": 9,
-     "aufrufe": 11
+     "leser": 12,
+     "aufrufe": 12
     },
     {
      "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
      "leser": 9,
      "aufrufe": 9
+    },
+    {
+     "pfad": "/Denker/Platon-Das-Höhlengleichnis",
+     "leser": 8,
+     "aufrufe": 14
+    },
+    {
+     "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
+     "leser": 8,
+     "aufrufe": 10
     },
     {
      "pfad": "/DenkerVita/Marina-Kormbaki",
@@ -355,8 +355,8 @@
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 7,
-     "aufrufe": 7
+     "leser": 8,
+     "aufrufe": 8
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
@@ -364,17 +364,17 @@
      "aufrufe": 7
     },
     {
-     "pfad": "/DenkerVita/Byung-Chul-Han",
-     "leser": 6,
-     "aufrufe": 6
-    },
-    {
      "pfad": "/DenkerVita/Valentina-Chiofalo",
      "leser": 6,
      "aufrufe": 6
     },
     {
-     "pfad": "/DenkerVita/Hans-Jessen",
+     "pfad": "/DenkerVita/Byung-Chul-Han",
+     "leser": 5,
+     "aufrufe": 5
+    },
+    {
+     "pfad": "/DenkerVita/Stephan-Bartunek",
      "leser": 5,
      "aufrufe": 5
     },
@@ -387,21 +387,6 @@
      "pfad": "/Zeitgeist/PhoenixRunde-Machtpoker-in-Peking,-Trump-trifft-Xi",
      "leser": 4,
      "aufrufe": 6
-    },
-    {
-     "pfad": "/Zeitgeist/Ardalan-Ibrahim-Die-Partei-fuer-Losdemokratie",
-     "leser": 4,
-     "aufrufe": 5
-    },
-    {
-     "pfad": "/DenkerVita/Stephan-Bartunek",
-     "leser": 4,
-     "aufrufe": 4
-    },
-    {
-     "pfad": "/DenkerVita/Kalayo",
-     "leser": 3,
-     "aufrufe": 9
     },
     {
      "pfad": "/Zeitgeist/Jens-Christian-Wagner-Buchenwald-und-deutsche-Erinnerung",
@@ -439,17 +424,27 @@
      "aufrufe": 3
     },
     {
+     "pfad": "/DenkerVita/Martin-Oetting",
+     "leser": 3,
+     "aufrufe": 3
+    },
+    {
+     "pfad": "/Geistesblitz/Christian-Bauckhage-KI-Wir-haben-noch-gar-nichts-gesehen",
+     "leser": 3,
+     "aufrufe": 3
+    },
+    {
      "pfad": "/Kultur/Hans-Maggi-Sokotra",
      "leser": 3,
      "aufrufe": 3
     },
     {
-     "pfad": "/Zeitgeist/Der-Entscheidende-Punkt-Siegmund-wird-Ministerpraesident",
+     "pfad": "/Zeitgeist/Ardalan-Ibrahim-Die-Partei-fuer-Losdemokratie",
      "leser": 3,
      "aufrufe": 3
     },
     {
-     "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
+     "pfad": "/Zeitgeist/Der-Entscheidende-Punkt-Siegmund-wird-Ministerpraesident",
      "leser": 3,
      "aufrufe": 3
     },
@@ -469,7 +464,7 @@
      "aufrufe": 4
     },
     {
-     "pfad": "/Denker/Walther-Ziegler-Kant-in-60-Minuten",
+     "pfad": "/DenkerVita/Giulia-Enders",
      "leser": 2,
      "aufrufe": 3
     },
@@ -489,12 +484,17 @@
      "aufrufe": 2
     },
     {
-     "pfad": "/DenkerVita/Kerstin-Paschke",
+     "pfad": "/DenkerVita/Hans-Jessen",
      "leser": 2,
      "aufrufe": 2
     },
     {
-     "pfad": "/DenkerVita/Martin-Oetting",
+     "pfad": "/DenkerVita/Kalayo",
+     "leser": 2,
+     "aufrufe": 2
+    },
+    {
+     "pfad": "/DenkerVita/Kerstin-Paschke",
      "leser": 2,
      "aufrufe": 2
     },
@@ -509,17 +509,17 @@
      "aufrufe": 2
     },
     {
-     "pfad": "/Geistesblitz/Christian-Bauckhage-KI-Wir-haben-noch-gar-nichts-gesehen",
-     "leser": 2,
-     "aufrufe": 2
-    },
-    {
      "pfad": "/Panorama/Das-Glueck-des-Schmieds",
      "leser": 2,
      "aufrufe": 2
     },
     {
      "pfad": "/Zeitgeist/ARTE-Machtwechsel-in-Osteuropa",
+     "leser": 2,
+     "aufrufe": 2
+    },
+    {
+     "pfad": "/Zeitgeist/Annette-Kehnel-Vom-Mittelalter-für-die-Zukunft-lernen",
      "leser": 2,
      "aufrufe": 2
     },
@@ -554,6 +554,11 @@
      "aufrufe": 2
     },
     {
+     "pfad": "/Zeitgeist/Wendy-Brown-Wie-Neoliberalismus-die-Demokratie-bedroht",
+     "leser": 2,
+     "aufrufe": 2
+    },
+    {
      "pfad": "/Denker/Walther-Ziegler-Wittgenstein-in-60-Minuten",
      "leser": 1,
      "aufrufe": 5
@@ -561,7 +566,7 @@
     {
      "pfad": "/Denker/Paul-Ricoeur-Die-zweite-Naivitaet",
      "leser": 1,
-     "aufrufe": 4
+     "aufrufe": 3
     },
     {
      "pfad": "/Zeitgeist/MONITOR-Irankrieg-und-das-Ende-des-Völkerrechts",
@@ -602,11 +607,6 @@
      "pfad": "/Panorama/NoAfD",
      "leser": 1,
      "aufrufe": 2
-    },
-    {
-     "pfad": "/Zeitgeist/Energiesubventionen-Deutschland-Atomkraft-vs.-Erneuerbare-Energien",
-     "leser": 1,
-     "aufrufe": 2
     }
    ]
   },
@@ -615,28 +615,28 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 147,
-     "aufrufe": 161
+     "leser": 152,
+     "aufrufe": 166
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 133,
-     "aufrufe": 154
+     "leser": 136,
+     "aufrufe": 157
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 107,
-     "aufrufe": 117
+     "leser": 110,
+     "aufrufe": 120
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 77,
-     "aufrufe": 84
+     "leser": 78,
+     "aufrufe": 85
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 66,
-     "aufrufe": 74
+     "leser": 65,
+     "aufrufe": 73
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -645,8 +645,8 @@
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
-     "leser": 41,
-     "aufrufe": 43
+     "leser": 42,
+     "aufrufe": 44
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
@@ -665,8 +665,8 @@
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
-     "leser": 24,
-     "aufrufe": 24
+     "leser": 23,
+     "aufrufe": 23
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
@@ -705,18 +705,13 @@
     },
     {
      "pfad": "/DenkerVita/Christian-Bauckhage",
-     "leser": 14,
-     "aufrufe": 16
+     "leser": 13,
+     "aufrufe": 15
     },
     {
      "pfad": "/DenkerVita/Kalayo",
      "leser": 12,
      "aufrufe": 18
-    },
-    {
-     "pfad": "/DenkerVita/Hartmut-Rosa",
-     "leser": 12,
-     "aufrufe": 13
     },
     {
      "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
@@ -729,14 +724,19 @@
      "aufrufe": 13
     },
     {
-     "pfad": "/Denker/Erich-Fromm-Psychoanalyse-des-Faschismus",
-     "leser": 10,
-     "aufrufe": 10
+     "pfad": "/DenkerVita/Hartmut-Rosa",
+     "leser": 11,
+     "aufrufe": 12
     },
     {
      "pfad": "/DenkerVita/Giulia-Enders",
-     "leser": 9,
-     "aufrufe": 12
+     "leser": 10,
+     "aufrufe": 14
+    },
+    {
+     "pfad": "/Denker/Erich-Fromm-Psychoanalyse-des-Faschismus",
+     "leser": 10,
+     "aufrufe": 10
     },
     {
      "pfad": "/DenkerVita/Marina-Kormbaki",
@@ -754,17 +754,12 @@
      "aufrufe": 9
     },
     {
-     "pfad": "/Denker/Rainer-Mausfeld-Warum-schweigen-die-Lämmer",
-     "leser": 8,
-     "aufrufe": 9
-    },
-    {
      "pfad": "/Zeitgeist/Ardalan-Ibrahim-Die-Partei-fuer-Losdemokratie",
      "leser": 7,
      "aufrufe": 8
     },
     {
-     "pfad": "/Zeitgeist/Koschi-Politik-Trump-von-FOX-und-Netanyahu-in-die-Ecke-gedraengt",
+     "pfad": "/Geistesblitz/Christian-Bauckhage-KI-Wir-haben-noch-gar-nichts-gesehen",
      "leser": 7,
      "aufrufe": 7
     },
@@ -799,12 +794,12 @@
      "aufrufe": 6
     },
     {
-     "pfad": "/Geistesblitz/Christian-Bauckhage-KI-Wir-haben-noch-gar-nichts-gesehen",
+     "pfad": "/Zeitgeist/Konstantin-Flemig-Reaktion-auf-Precht,-Russland-und-die-Grenzen-der-Expertise",
      "leser": 6,
      "aufrufe": 6
     },
     {
-     "pfad": "/Zeitgeist/Konstantin-Flemig-Reaktion-auf-Precht,-Russland-und-die-Grenzen-der-Expertise",
+     "pfad": "/Zeitgeist/Koschi-Politik-Trump-von-FOX-und-Netanyahu-in-die-Ecke-gedraengt",
      "leser": 6,
      "aufrufe": 6
     },
@@ -849,6 +844,11 @@
      "aufrufe": 5
     },
     {
+     "pfad": "/Denker/Rainer-Mausfeld-Warum-schweigen-die-Lämmer",
+     "leser": 5,
+     "aufrufe": 5
+    },
+    {
      "pfad": "/DenkerVita/Andreas-Schmitz",
      "leser": 5,
      "aufrufe": 5
@@ -875,11 +875,6 @@
     },
     {
      "pfad": "/DenkerVita/Ronnie-Vuine",
-     "leser": 5,
-     "aufrufe": 5
-    },
-    {
-     "pfad": "/Geistesblitz/Christian-Bauckhage-KI-Agenten-10,-Schon-wieder-Dekaden-vergangen",
      "leser": 5,
      "aufrufe": 5
     },
@@ -912,6 +907,11 @@
      "pfad": "/Denker/Agnes-Callard-Warum-lohnt-sich-ein-sokratisches-Leben",
      "leser": 4,
      "aufrufe": 4
+    },
+    {
+     "pfad": "/Denker/Silvia-Rivera-Cusicanqui-Dekolonisierung-und-lo-Chixi",
+     "leser": 4,
+     "aufrufe": 4
     }
    ]
   },
@@ -920,8 +920,8 @@
    "pfade": [
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 1073,
-     "aufrufe": 1289
+     "leser": 1074,
+     "aufrufe": 1290
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -930,18 +930,18 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 198,
-     "aufrufe": 216
+     "leser": 202,
+     "aufrufe": 220
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 198,
-     "aufrufe": 213
+     "leser": 199,
+     "aufrufe": 214
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 147,
-     "aufrufe": 161
+     "leser": 152,
+     "aufrufe": 166
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
@@ -950,8 +950,8 @@
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 133,
-     "aufrufe": 154
+     "leser": 136,
+     "aufrufe": 157
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
@@ -970,13 +970,13 @@
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
-     "leser": 60,
-     "aufrufe": 65
+     "leser": 61,
+     "aufrufe": 66
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
-     "leser": 51,
-     "aufrufe": 53
+     "leser": 52,
+     "aufrufe": 54
     },
     {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
@@ -1044,14 +1044,14 @@
      "aufrufe": 24
     },
     {
+     "pfad": "/DenkerVita/Giulia-Enders",
+     "leser": 21,
+     "aufrufe": 27
+    },
+    {
      "pfad": "/DenkerVita/Valentina-Chiofalo",
      "leser": 21,
      "aufrufe": 21
-    },
-    {
-     "pfad": "/DenkerVita/Giulia-Enders",
-     "leser": 20,
-     "aufrufe": 25
     },
     {
      "pfad": "/Zeitgeist/Koschi-Politik-Trump-von-FOX-und-Netanyahu-in-die-Ecke-gedraengt",
@@ -1164,6 +1164,11 @@
      "aufrufe": 14
     },
     {
+     "pfad": "/DenkerVita/Martin-Oetting",
+     "leser": 12,
+     "aufrufe": 14
+    },
+    {
      "pfad": "/DenkerVita/Hans-Jürgen-Völz",
      "leser": 12,
      "aufrufe": 12
@@ -1190,11 +1195,6 @@
     },
     {
      "pfad": "/DenkerVita/Kerstin-Paschke",
-     "leser": 11,
-     "aufrufe": 13
-    },
-    {
-     "pfad": "/DenkerVita/Martin-Oetting",
      "leser": 11,
      "aufrufe": 13
     },
@@ -1225,8 +1225,8 @@
    "pfade": [
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 1073,
-     "aufrufe": 1289
+     "leser": 1074,
+     "aufrufe": 1290
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1235,18 +1235,18 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 198,
-     "aufrufe": 216
+     "leser": 202,
+     "aufrufe": 220
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 198,
-     "aufrufe": 213
+     "leser": 199,
+     "aufrufe": 214
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 147,
-     "aufrufe": 161
+     "leser": 152,
+     "aufrufe": 166
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
@@ -1255,8 +1255,8 @@
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 133,
-     "aufrufe": 154
+     "leser": 136,
+     "aufrufe": 157
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
@@ -1275,13 +1275,13 @@
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
-     "leser": 60,
-     "aufrufe": 65
+     "leser": 61,
+     "aufrufe": 66
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
-     "leser": 51,
-     "aufrufe": 53
+     "leser": 52,
+     "aufrufe": 54
     },
     {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
@@ -1349,14 +1349,14 @@
      "aufrufe": 24
     },
     {
+     "pfad": "/DenkerVita/Giulia-Enders",
+     "leser": 21,
+     "aufrufe": 27
+    },
+    {
      "pfad": "/DenkerVita/Valentina-Chiofalo",
      "leser": 21,
      "aufrufe": 21
-    },
-    {
-     "pfad": "/DenkerVita/Giulia-Enders",
-     "leser": 20,
-     "aufrufe": 25
     },
     {
      "pfad": "/Zeitgeist/Koschi-Politik-Trump-von-FOX-und-Netanyahu-in-die-Ecke-gedraengt",
@@ -1469,6 +1469,11 @@
      "aufrufe": 14
     },
     {
+     "pfad": "/DenkerVita/Martin-Oetting",
+     "leser": 12,
+     "aufrufe": 14
+    },
+    {
      "pfad": "/DenkerVita/Hans-Jürgen-Völz",
      "leser": 12,
      "aufrufe": 12
@@ -1499,11 +1504,6 @@
      "aufrufe": 13
     },
     {
-     "pfad": "/DenkerVita/Martin-Oetting",
-     "leser": 11,
-     "aufrufe": 13
-    },
-    {
      "pfad": "/Gedanken/Wer-die-Begriffe-praegt-Sprache,-Macht-und-die-Haltung-des-Lernenden",
      "leser": 11,
      "aufrufe": 13
@@ -1530,23 +1530,23 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 130,
-     "aufrufe": 130
+     "leser": 135,
+     "aufrufe": 135
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 102,
-     "aufrufe": 102
+     "leser": 105,
+     "aufrufe": 105
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 90,
-     "aufrufe": 90
+     "leser": 93,
+     "aufrufe": 93
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 69,
-     "aufrufe": 69
+     "leser": 70,
+     "aufrufe": 70
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -1555,8 +1555,8 @@
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
-     "leser": 34,
-     "aufrufe": 34
+     "leser": 35,
+     "aufrufe": 35
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
@@ -1590,8 +1590,8 @@
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
-     "leser": 15,
-     "aufrufe": 15
+     "leser": 14,
+     "aufrufe": 14
     },
     {
      "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
@@ -1600,13 +1600,13 @@
     },
     {
      "pfad": "/DenkerVita/Christian-Bauckhage",
-     "leser": 12,
-     "aufrufe": 12
+     "leser": 11,
+     "aufrufe": 11
     },
     {
      "pfad": "/DenkerVita/Hartmut-Rosa",
-     "leser": 11,
-     "aufrufe": 11
+     "leser": 10,
+     "aufrufe": 10
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
@@ -1620,8 +1620,8 @@
     },
     {
      "pfad": "/DenkerVita/Giulia-Enders",
-     "leser": 8,
-     "aufrufe": 8
+     "leser": 9,
+     "aufrufe": 9
     },
     {
      "pfad": "/DenkerVita/Marina-Kormbaki",
@@ -1647,6 +1647,11 @@
      "pfad": "/DenkerVita/Ralf-Stockmann",
      "leser": 6,
      "aufrufe": 6
+    },
+    {
+     "pfad": "/Geistesblitz/Christian-Bauckhage-KI-Wir-haben-noch-gar-nichts-gesehen",
+     "leser": 5,
+     "aufrufe": 5
     },
     {
      "pfad": "/DenkerVita/Ronnie-Vuine",
@@ -1684,19 +1689,9 @@
      "aufrufe": 5
     },
     {
-     "pfad": "/Zeitgeist/Koschi-Politik-Trump-von-FOX-und-Netanyahu-in-die-Ecke-gedraengt",
-     "leser": 5,
-     "aufrufe": 5
-    },
-    {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
      "leser": 5,
      "aufrufe": 5
-    },
-    {
-     "pfad": "/Geistesblitz/Christian-Bauckhage-KI-Wir-haben-noch-gar-nichts-gesehen",
-     "leser": 4,
-     "aufrufe": 4
     },
     {
      "pfad": "/DenkerVita/Mae-Bengert",
@@ -1710,11 +1705,6 @@
     },
     {
      "pfad": "/Denker/Paul-Ricoeur-Die-zweite-Naivitaet",
-     "leser": 4,
-     "aufrufe": 4
-    },
-    {
-     "pfad": "/Denker/Rainer-Mausfeld-Warum-schweigen-die-Lämmer",
      "leser": 4,
      "aufrufe": 4
     },
@@ -1735,6 +1725,11 @@
     },
     {
      "pfad": "/DenkerVita/Valentina-Chiofalo",
+     "leser": 4,
+     "aufrufe": 4
+    },
+    {
+     "pfad": "/Zeitgeist/Koschi-Politik-Trump-von-FOX-und-Netanyahu-in-die-Ecke-gedraengt",
      "leser": 4,
      "aufrufe": 4
     },
@@ -1825,6 +1820,11 @@
     },
     {
      "pfad": "/DenkerVita/Immanuel-Kant",
+     "leser": 3,
+     "aufrufe": 3
+    },
+    {
+     "pfad": "/Zeitgeist/Heiner-Flassbeck-Die-Wahrheit-ueber-Staatsschulden",
      "leser": 3,
      "aufrufe": 3
     }

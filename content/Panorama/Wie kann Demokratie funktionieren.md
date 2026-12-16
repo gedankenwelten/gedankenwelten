@@ -183,7 +183,7 @@ Bleibt Manows Einwand, dass niemand einen gelosten Rat abwählen kann. Die Forsc
 - **[[DenkerVita/Marlene Engelhorn#Biografie|Marlene Engelhorn]]:** Ließ 50 zufällig ausgewählte Menschen über 25 Millionen Euro ihres Erbes entscheiden und behielt sich kein Veto vor; das Geld ging an 77 Organisationen. Das einzige Losgremium im Bestand, das wirklich entschied.
 - **[[Andreas Loeschel — Strom NEU DENKEN#Co-Benefits und die laute Minderheit — Akzeptanz neu gedacht|Andreas Löschel]]:** Bei örtlicher Beteiligung bestimmt eine laute Minderheit, was wahrgenommen wird — ein Befund, der Manows Sorge vor den Eloquenten stützt.
 
-<details><summary>Weitere Stimmen (6)</summary>
+<details><summary>Weitere Stimmen (7)</summary>
 
 - **[[Philipp Blom — Die Unterwerfung#Das Los Was aus den guten Entscheidungen wird|Philipp Blom]]:** Geloste Bürgerversammlungen, die wie Geschworene tagelang beraten, als Ergänzung des Parlaments; wer ausgelost ist, macht keine Karriere daraus und muss mit den Folgen leben. Sein Gespräch bei Jung & Naiv (2023) nennt Ibrahim als Anstoß zur Losdemokratie.
 - **[[Ardalan Ibrahim — Die Partei fuer Losdemokratie#Die Pyramide im Kreis|Ardalan Ibrahim]]:** Der Gründer der Losdemokratie will geloste Gremien, die entscheiden statt zu beraten, geheim tagen und gewählte Minister alle paar Monate bestätigen oder entlassen; das Eigentum lässt er dabei außen vor.
@@ -191,6 +191,7 @@ Bleibt Manows Einwand, dass niemand einen gelosten Rat abwählen kann. Die Forsc
 - **[[Presseclub — Reiches Energiewende#Presseclub nachgefragt Bürgerrat, Flächennutzung, Verstaatlichung|Presseclub]]:** Ein Anrufer will einen gelosten Bürgerrat zur Energiewende, Claudia Reiser mehr Einbindung vor Ort, Christian Geinitz verweist auf den gewählten Bundestag.
 - **[[Clara Mattei — Geschichte der Austeritaetspolitik#FREE und partizipatives Budgetieren|Clara Mattei]]:** Ein Bürgerhaushalt in Tulsa nach dem Vorbild Porto Alegres, 400 Teilnehmende, die meisten nicht links.
 - **[[Walther Ziegler — Recht auf Freiheit oder zur Freiheit verurteilt#Drei Meilensteine der Freiheit|Walther Ziegler]]:** Perikles' Richter per Losmaschine, gegen Bestechung, und Diäten, damit auch Arme ein Amt tragen konnten (nach Aristoteles begann die Bestechung der Geschworenen gerade danach, → [[Walther Ziegler — Recht auf Freiheit oder zur Freiheit verurteilt#Faktencheck|Faktencheck]]).
+- **[[Zeitgeist/Heike Kluever — Brandmauer neu denken#Ein Tag mit der Abgeordneten|Heike Klüver]]:** Ein Tag geloster Bürger mit den eigenen Abgeordneten, ganz ohne Beschluss, ging mit mehr Vertrauen in die Politik einher, gemessen direkt danach. Ob der Rat etwas entscheiden darf, spiele für die Lust hinzugehen kaum eine Rolle.
 
 </details>
 

@@ -558,6 +558,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Lucie Kluge|Lucie Kluge]]** — Zeitzeugin aus dem Umfeld von Goebbels, nach eigener Darstellung frühe Berliner NSDAP-Anhängerin und ab 1943 Telefonistin in seinem Haushalt, am 20. Juli 1944 am Apparat
 
+**[[DenkerVita/Heike Kluever|Heike Klüver]]** — Politikwissenschaftlerin an der Humboldt-Universität zu Berlin, Gründerin des Humboldt Governance Lab; prüft Strategien gegen Rechtspopulisten in Experimenten und Ländervergleichen: Regierungsbeteiligung entzaubert im Schnitt nicht, Bürgerräte stärken Vertrauen
+
 **[[DenkerVita/Sven Körner|Sven Körner]]** — Informatiker und KI-Unternehmer (KIT, thingsTHINKING/semantha, Aleph Alpha), nimmt der KI den Zauber („nur viel Mathe“) und wirbt für europäische KI im Engineering statt im Chat
 
 ## L

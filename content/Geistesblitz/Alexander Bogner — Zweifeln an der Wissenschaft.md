@@ -297,6 +297,10 @@ Bogners Grenze zwischen Wissen und Werten, an einer Alpenpflanze: Ob eine selten
 
 Die Klimasoziologin Anita Engels zieht dieselbe Grenze aus der Politikberatung: Die Naturwissenschaft sage, dass es ein Problem gibt, alles danach sei Aushandlung. Die Forderung jüngerer Kollegen nach mehr Aktivismus beantwortet sie mit einem Buch, das ableitet, statt zu fordern.
 
+### → [[Zeitgeist/Heike Kluever — Brandmauer neu denken#Was sich messen lässt|Heike Klüver — Brandmauer neu denken]]
+
+Ein Anwendungsfall, so unsere Lesart: Heike Klüver will den Streit um die Brandmauer mit Daten entscheiden. Was sich messen lässt, ist die nächste Wahl. Ob man mit einer solchen Partei regieren darf, bleibt eine Frage der Werte, die keine Studie beantwortet.
+
 ---
 
 ## Weiterdenken
