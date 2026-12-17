@@ -464,11 +464,6 @@
      "aufrufe": 4
     },
     {
-     "pfad": "/DenkerVita/Giulia-Enders",
-     "leser": 2,
-     "aufrufe": 3
-    },
-    {
      "pfad": "/DenkerVita/Hans-Jessen",
      "leser": 2,
      "aufrufe": 3
@@ -580,6 +575,11 @@
     },
     {
      "pfad": "/Denker/Paul-Ricoeur-Die-zweite-Naivitaet",
+     "leser": 1,
+     "aufrufe": 2
+    },
+    {
+     "pfad": "/DenkerVita/Giulia-Enders",
      "leser": 1,
      "aufrufe": 2
     },

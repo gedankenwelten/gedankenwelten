@@ -92,6 +92,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Alexandra Janssen|Alexandra Janssen]]** — Ökonomin, CEO ECOFIN Portfolio Solutions AG, Dozentin für Financial Economics an der Universität Zürich; liberale Kritikerin der Zentralbanken und des EU-Pakets, Wohlstand aus Institutionen, Wachstum in die Breite statt pro Kopf, Handel ist Sache der Unternehmen
 
+**[[DenkerVita/Anthony Albanese|Anthony Albanese]]** — Australiens Premier seit 2022 (Labor), aufgewachsen bei einer alleinerziehenden Mutter in einer Sozialwohnung in Sydney; will, dass Technik den Menschen dient
+
 ## B
 
 **[[DenkerVita/Susan Benesch|Susan Benesch]]** — Menschenrechtsjuristin und Gründerin des Dangerous Speech Project, erforscht, welche Rede Gewalt zwischen Gruppen anstiftet und wie man ihr ohne Zensur begegnet
@@ -166,6 +168,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Alexandra Baumann|Alexandra Baumann]]** — Schweizer Diplomatin, 2022–2026 Leiterin der Abteilung Wohlstand und Nachhaltigkeit im EDA, seit Ende 2025 ernannte Botschafterin in Singapur und Brunei; Glaubwürdigkeit als Kapital kleiner Staaten in einer transaktionalen Welt
 
+**[[DenkerVita/Andy Burnham|Andy Burnham]]** — Britischer Premierminister seit Juli 2026 (Labour), vorher Bürgermeister von Greater Manchester; holte die Busse in öffentliche Hand und will „trickle down“ durch „power up“ ersetzen
+
 ## C
 
 **[[DenkerVita/Burak Caniperk|Burak Caniperk]]** — Sozialarbeiter und Streetworker (Outreach gGmbH, Berlin-Schöneberg), Autor von *Auf Augenhöhe* (2024); Armut statt Herkunft als Ursache der Wut, Beziehungsarbeit und Prävention
@@ -219,6 +223,10 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Claus-Christian Carbon|Claus-Christian Carbon]]** — Wahrnehmungspsychologe (Universität Bamberg, „CCC“); erforscht, wie das Gehirn Wirklichkeit *herstellt* — Gesichtererkennung, Design, kognitive Landkarten; empirische Ästhetik, Forschungsgruppe EPÆG, über 240 Fachartikel
 
 **[[DenkerVita/Carsten Brosda|Carsten Brosda]]** — Wo Demokraten keine eigenen Bilder haben, kehren die alten Mythen zurück: Carsten Brosda, Hamburgs Kultursenator, denkt Demokratie als kulturelle Aufgabe.
+
+**[[DenkerVita/Antonio Costa|António Costa]]** — Präsident des Europäischen Rats seit 2024, vorher Premier Portugals (Sozialist); sein Amt ist das Zusammenhalten, seine Formel: Regeln oder Chaos
+
+**[[DenkerVita/Mark Carney|Mark Carney]]** — Kanadas Premier seit 2025, vorher Chef zweier Notenbanken; sprach in Davos vom „Bruch, nicht Übergang“ und ruft die Mittelmächte zusammen
 
 ## D
 
@@ -596,6 +604,10 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Anna Lehmann|Anna Lehmann]]** — Journalismus, Leiterin des taz-Parlamentsbüros, die nach Magdeburg fordert, Demokratie im Alltag einzuüben und über Kompromisse anders zu berichten.
 
+**[[DenkerVita/Ursula von der Leyen|Ursula von der Leyen]]** — Präsidentin der EU-Kommission seit 2019, Ärztin, vorher Bundesministerin (CDU); fragte in Doral Putin: Warum nicht heute?
+
+**[[DenkerVita/Sergej Lawrow|Sergej Lawrow]]** — Russlands Außenminister seit 2004; stellt das Völkerrecht gegen die „Regeln“ des Westens und vertrat Putin im Saal von Doral
+
 ## M
 
 **[[DenkerVita/Carl Mika|Carl Mika]]** — Māori-Philosoph (University of Canterbury), denkt von der Verbundenheit aller Dinge her und sieht in der Zerstückelung der Welt den Kern der Kolonisierung
@@ -722,6 +734,14 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Swantje Matthies|Swantje Matthies]]** — Psychiatrie und Verhaltenstherapie, Oberärztin an der Uniklinik Freiburg, leitet die Spezialsprechstunde für ADHS bei Erwachsenen und forscht zu ADHS und Borderline
 
+**[[DenkerVita/Friedrich Merz|Friedrich Merz]]** — Bundeskanzler seit 2025 (CDU), Jurist aus dem Sauerland, kam nach zwölf Jahren außerhalb zurück in den Bundestag; wirtschaftsliberal, hart in der Migration, fragte in Doral Lawrow, wie viele Soldaten Russland noch opfern wolle
+
+**[[DenkerVita/Emmanuel Macron|Emmanuel Macron]]** — Präsident Frankreichs seit 2017, gründete seine eigene Bewegung; sagt Europa, es sei sterblich, und regiert seit der Auflösung von 2024 ohne eigene Mehrheit
+
+**[[DenkerVita/Giorgia Meloni|Giorgia Meloni]]** — Italiens Ministerpräsidentin seit 2022 und Gründerin der Fratelli d'Italia; verurteilt Russlands Invasion, harte Linie in der Migration, will der KI Pausen verordnen
+
+**[[DenkerVita/Micheal Martin|Micheál Martin]]** — Irlands Taoiseach (Fianna Fáil); führte seine Partei aus der schwersten Niederlage zurück an die Macht und will die Einheit der Insel vorbereiten, ohne sie als Sieg zu feiern
+
 ## N
 
 **[[DenkerVita/Paul Ninus Naujoks|Paul Ninus Naujoks]]** — Autor, Speaker und trans Aktivist aus Hamburg (*1995), erzählt in Kurzgeschichten vom Weg eines trans Mannes in die Männlichkeit
@@ -751,6 +771,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Anna-Verena Nosthoff|Anna-Verena Nosthoff]]** — Philosophin, Juniorprofessorin für Ethik der Digitalisierung an der Universität Oldenburg, Ko-Direktorin des Critical Data Lab; *Kybernetik und Kritik* (Suhrkamp 2026) — legt die kybernetische Steuerungslogik unter Plattformmacht, prädiktiver Analytik und den Weltbildern der Tech-Eliten frei
 
 **[[DenkerVita/Friedrich Nietzsche|Friedrich Nietzsche]]** — Philologe und Philosoph (1844–1900); Tod Gottes, Wille zur Macht, Übermensch, ewige Wiederkehr; verachtete Antisemiten wie Demokraten; *Der Wille zur Macht* ist keine Schrift von ihm, sondern eine Zusammenstellung des Archivs seiner Schwester
+
+**[[DenkerVita/Karol Nawrocki|Karol Nawrocki]]** — Präsident Polens seit 2025, Historiker aus Danzig und früher Chef des Instituts für Nationales Gedenken; will ein souveränes Polen in der EU und legt gegen die Regierung Tusk Veto um Veto ein
 
 ## O
 
@@ -969,6 +991,10 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Ulrich Siegmund|Ulrich Siegmund]]** — AfD-Politiker (*1990, Havelberg), seit 8. Dezember 2026 Ministerpräsident von Sachsen-Anhalt und erster der AfD in einem Land; freundlicher Kümmerer-Ton auf TikTok, im Programm eine „Remigrationsoffensive“, Kündigung von Vereinsförderung und Regieren per Erlass.
 
+**[[DenkerVita/Jonas Gahr Store|Jonas Gahr Støre]]** — Norwegens Premier (Arbeiterpartei), Diplomat aus der Schule Gro Harlem Brundtlands; fürchtet nach eigenem Wort die alte Technik mehr als die neue und fördert weiter Öl
+
+**[[DenkerVita/Alexander Stubb|Alexander Stubb]]** — Präsident Finnlands seit 2024; nennt seine Haltung wertebasierten Realismus und warnte in Doral vor einer KI-Katastrophe
+
 ## T
 
 **[[DenkerVita/Raymond Torres|Raymond Torres]]** — Ökonom, Konjunkturdirektor der Denkfabrik Funcas (Madrid), 2007–2016 Leiter der Forschungsabteilung der ILO; warum Spaniens Wachstum in den Haushalten nicht ankommt: Wohnungsmangel, niedrige Löhne, unterschätzte Inflation
@@ -1034,6 +1060,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Carlotta Voss|Carlotta Voß]]** — Politikwissenschaftlerin & Ideenhistorikerin (FIPH Hannover), Publizistin; erforscht den Postliberalismus als eigenständige Ideologie — J. D. Vance, politische Theologie und die Katechontik hinter MAGA, und setzt eine „personale Demokratie" (Plessner, Ricœur, Cornel West) dagegen
 
+**[[DenkerVita/JD Vance|JD Vance]]** — US-Vizepräsident seit 2025, schrieb über die Arbeiterstädte, die der Freihandel zurückließ; erklärte am Vorabend von Doral die Ära des Globalismus für beendet
+
 ## W
 
 **[[DenkerVita/Shawn Wilson|Shawn Wilson]]** — indigene Forschungsmethoden, Opaskwayak Cree, Professor an der UBC Okanagan; *Research Is Ceremony* (2008): Forschung als Rechenschaft gegenüber Beziehungen
@@ -1079,6 +1107,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Claudia Wittig|Claudia Wittig]]** — Geschichte (Mittelalter), BSW-Landtagsabgeordnete in Sachsen-Anhalt, die für Frieden mit Russland Mehrheiten auch mit der AfD sucht
 
 **[[DenkerVita/Volker Wieland|Volker Wieland]]** — Geldökonom am IMFS Frankfurt, früher bei der US-Notenbank, 2013–2022 Wirtschaftsweiser, seit 2025 im Beraterkreis von Ministerin Reiche; drängte die EZB 2022 zu höheren Zinsen, gegen Energiekrisen mehr Angebot (Kernkraft, Fracking) statt Transfers
+
+**[[DenkerVita/Chris Wright|Chris Wright]]** — US-Energieminister seit 2025, kommt aus der Fracking-Industrie; hält den Klimawandel für real, aber für keine Krise, und Energiearmut für die größere Gefahr
 
 ## X
 
