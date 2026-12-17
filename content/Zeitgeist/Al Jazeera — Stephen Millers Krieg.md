@@ -372,6 +372,10 @@ Die Juristin Susan Benesch nennt Rede gefährlich, die ein Publikum bereit macht
 
 Wie der Einsatz in den Läden ankam: In einem Taco-Lokal an der Lake Street ließen Angestellte die Gäste einzeln ein, die Hintertür war mit Mülltonnen verstellt.
 
+### → [[Koschi Politik — Anklage im Fall Alex Pretti]]
+
+Millers Satz an die Beamten, *„You have federal immunity“*, kommt hier vor Gericht: Minnesota klagt den Border-Patrol-Agenten Jesus Ochoa wegen Mordes an Alex Pretti an, und ob er Immunität bekommt, prüft ein Bundesrichter im Einzelfall. Ellisons Satz, Ochoa habe individuell entschieden, aber Trump *„lit the fuse“*, trennt wie die Nachbesprechung hier den Einzelnen vom Hebel oben (so unsere Lesart).
+
 ---
 
 ## Weiterdenken

@@ -15,8 +15,8 @@
   },
   {
    "pfad": "/DenkerVita/Hans-Maggi",
-   "leser": 113,
-   "aufrufe": 124
+   "leser": 114,
+   "aufrufe": 125
   },
   {
    "pfad": "/DenkerVita/Mark-Reicher",
@@ -25,8 +25,8 @@
   },
   {
    "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-   "leser": 64,
-   "aufrufe": 72
+   "leser": 65,
+   "aufrufe": 73
   },
   {
    "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -79,14 +79,14 @@
    "aufrufe": 22
   },
   {
+   "pfad": "/DenkerVita/Kalayo",
+   "leser": 16,
+   "aufrufe": 22
+  },
+  {
    "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
    "leser": 16,
    "aufrufe": 17
-  },
-  {
-   "pfad": "/DenkerVita/Kalayo",
-   "leser": 15,
-   "aufrufe": 21
   },
   {
    "pfad": "/Denker/Simone-Weil-Aufmerksamkeit,-die-seltenste-Grosszuegigkeit",
@@ -310,13 +310,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 63,
-     "aufrufe": 70
-    },
-    {
-     "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 35,
-     "aufrufe": 37
+     "leser": 64,
+     "aufrufe": 71
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -324,9 +319,14 @@
      "aufrufe": 36
     },
     {
+     "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
+     "leser": 34,
+     "aufrufe": 36
+    },
+    {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 13,
-     "aufrufe": 13
+     "leser": 14,
+     "aufrufe": 14
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
@@ -359,9 +359,9 @@
      "aufrufe": 7
     },
     {
-     "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
+     "pfad": "/DenkerVita/Kalayo",
      "leser": 6,
-     "aufrufe": 7
+     "aufrufe": 6
     },
     {
      "pfad": "/DenkerVita/Valentina-Chiofalo",
@@ -369,12 +369,12 @@
      "aufrufe": 6
     },
     {
-     "pfad": "/DenkerVita/Byung-Chul-Han",
+     "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
      "leser": 5,
-     "aufrufe": 5
+     "aufrufe": 6
     },
     {
-     "pfad": "/DenkerVita/Kalayo",
+     "pfad": "/DenkerVita/Byung-Chul-Han",
      "leser": 5,
      "aufrufe": 5
     },
@@ -584,11 +584,6 @@
      "aufrufe": 2
     },
     {
-     "pfad": "/DenkerVita/Wendy-Brown",
-     "leser": 1,
-     "aufrufe": 2
-    },
-    {
      "pfad": "/Geistesblitz/Christian-Bauckhage-Die-Hypothese-von-der-Weltherrschaft",
      "leser": 1,
      "aufrufe": 2
@@ -607,6 +602,11 @@
      "pfad": "/Zeitgeist/Markus-Gabriel-Ethischer-Kapitalismus",
      "leser": 1,
      "aufrufe": 2
+    },
+    {
+     "pfad": "/Denker/Agnes-Callard-Warum-lohnt-sich-ein-sokratisches-Leben",
+     "leser": 1,
+     "aufrufe": 1
     }
    ]
   },
@@ -625,8 +625,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 113,
-     "aufrufe": 124
+     "leser": 114,
+     "aufrufe": 125
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -635,8 +635,8 @@
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 64,
-     "aufrufe": 72
+     "leser": 65,
+     "aufrufe": 73
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -689,14 +689,14 @@
      "aufrufe": 22
     },
     {
+     "pfad": "/DenkerVita/Kalayo",
+     "leser": 16,
+     "aufrufe": 22
+    },
+    {
      "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
      "leser": 16,
      "aufrufe": 17
-    },
-    {
-     "pfad": "/DenkerVita/Kalayo",
-     "leser": 15,
-     "aufrufe": 21
     },
     {
      "pfad": "/Denker/Simone-Weil-Aufmerksamkeit,-die-seltenste-Grosszuegigkeit",
@@ -920,8 +920,8 @@
    "pfade": [
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 1076,
-     "aufrufe": 1292
+     "leser": 1077,
+     "aufrufe": 1293
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -930,8 +930,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 207,
-     "aufrufe": 226
+     "leser": 208,
+     "aufrufe": 227
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -979,14 +979,14 @@
      "aufrufe": 54
     },
     {
+     "pfad": "/DenkerVita/Kalayo",
+     "leser": 45,
+     "aufrufe": 54
+    },
+    {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
      "leser": 44,
      "aufrufe": 62
-    },
-    {
-     "pfad": "/DenkerVita/Kalayo",
-     "leser": 44,
-     "aufrufe": 53
     },
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
@@ -1225,8 +1225,8 @@
    "pfade": [
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 1076,
-     "aufrufe": 1292
+     "leser": 1077,
+     "aufrufe": 1293
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1235,8 +1235,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 207,
-     "aufrufe": 226
+     "leser": 208,
+     "aufrufe": 227
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -1284,14 +1284,14 @@
      "aufrufe": 54
     },
     {
+     "pfad": "/DenkerVita/Kalayo",
+     "leser": 45,
+     "aufrufe": 54
+    },
+    {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
      "leser": 44,
      "aufrufe": 62
-    },
-    {
-     "pfad": "/DenkerVita/Kalayo",
-     "leser": 44,
-     "aufrufe": 53
     },
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
@@ -1540,8 +1540,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 95,
-     "aufrufe": 95
+     "leser": 96,
+     "aufrufe": 96
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -1594,14 +1594,14 @@
      "aufrufe": 13
     },
     {
-     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
+     "pfad": "/DenkerVita/Kalayo",
      "leser": 13,
      "aufrufe": 13
     },
     {
-     "pfad": "/DenkerVita/Kalayo",
-     "leser": 12,
-     "aufrufe": 12
+     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
+     "leser": 13,
+     "aufrufe": 13
     },
     {
      "pfad": "/DenkerVita/Christian-Bauckhage",

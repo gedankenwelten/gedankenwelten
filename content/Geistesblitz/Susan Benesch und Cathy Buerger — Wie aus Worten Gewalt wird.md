@@ -372,6 +372,10 @@ Die Gegenstimme zu Beneschs Grenze. Für Brodnig können „bloße Worte“ Gewa
 ### → [[Zeitgeist/Adama Dieng und Jens Stappenbeck — Wie ein Voelkermord verhindert werden kann#Völkermord ist ein Prozess|Adama Dieng und Jens Stappenbeck — Wie ein Völkermord verhindert werden kann]]
 Für Dieng ist Völkermord ein Prozess mit Vorlauf: erst die Isolierung nach Identität, dann das „Sie gegen uns“. Beneschs Benzin ist derselbe Vorlauf, von der Rede her gesehen, und das Bild stammt aus dem Medienprozess des Ruanda-Tribunals, an dem Dieng Kanzler war. Stappenbeck nennt Massenverbrechen „eine aktive Entscheidung“, das passt zu Beneschs Antwort, gefährliche Rede sei oft ein Werkzeug der Macht. Die Nachbesprechung der Dieng-Note bremst die Hoffnung auf Frühwarnung: Auf einen echten Ausbruch kommen rund zwanzig Fehlalarme.
 
+### → [[Koschi Politik — Anklage im Fall Alex Pretti]]
+
+Ein Fall, an dem sich Beneschs Bild von Benzin und Funke prüfen lässt: Trump nannte die Demonstrierenden in Minneapolis *„paid agitators and insurrectionists“*, und ein Beamter, der wegen Mordes an Alex Pretti angeklagt ist, benutzte im Verhör dieselben Wörter. Vor Gericht steht nur der Funke; ob die Wörter die Tat mit entfachten, kann, wie Benesch über die Ruanda-Studie selbst sagt, eine solche Messung nicht zeigen (unsere Übertragung).
+
 ---
 
 ## Weiterdenken

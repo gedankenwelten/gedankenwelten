@@ -248,6 +248,10 @@ Der Urheber von „flood the zone“ aus der Nähe: Auf der CPAC 2017 kündigte 
 
 Was der Erfolg der religiösen Rechten am Supreme Court für Frauen konkret bedeutet, zeigt die Navidi-Note: die Folgen von Dobbs, der Text des Project 2025 mit Seitenzahlen und die Frage, wie weit die Idee einer Stimme je Haushalt über Randstimmen hinausreicht.
 
+### → [[Koschi Politik — Anklage im Fall Alex Pretti]]
+
+Die Gegenkräfte sind föderal, so steht es oben: Im Dezember klagt ein Bundesstaat einen Bundesbeamten wegen Mordes an Alex Pretti an, und zugleich zeigt der Fall, wo eine solche Gegenkraft hängen bleiben kann, bei der Auslieferung, vor dem Bundesgericht, beim Justizministerium (so unsere Lesart).
+
 ---
 
 ## Weiterdenken

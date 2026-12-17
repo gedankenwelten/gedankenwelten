@@ -28,6 +28,10 @@ Die Gedankenwelten (luc)
 >
 > Ob ein Gesetz 20 oder 3 Milliarden kostet, hängt an einer Wette auf den Strompreis und daran, ob man den Nutzen mitzählt. Michael Sterner rechnet nach, und das Parlament setzt sich gegen die Ministerin durch.
 
+> **17.12.** — [[Zeitgeist/Koschi Politik — Anklage im Fall Alex Pretti|Mordanklage im Fall Alex Pretti — elf Monate bis zur Akte]]
+>
+> Elf Monate nach den Schüssen auf Alex Pretti klagt Minnesota einen Grenzschutzbeamten wegen Mordes an. Koschi geht die Anklage durch — und was zwischen Akte und Gericht noch steht.
+
 > **17.12.** — [[Zeitgeist/auslandsjournal — Handicap Trump|Handicap Trump — Ein Gipfel im Golfclub]]
 >
 > Ein Gastgeber, der die Gästeliste schreibt und am Zimmerpreis verdient, ein Gast, der nur auf dem Bildschirm kommt und vor der Antwort auflegt: Drei ZDF-Korrespondenten erzählen den ersten Tag von Doral und streiten, was er wert ist.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Ein Gastgeber, der die Gästeliste schreibt, ein Präsident, der nur auf dem Bildschirm kam, und eine Erklärung ohne die Ukraine und ohne das Klima: Der Gipfel von Doral in den Worten aller, die dort sprachen.
 
-> **17.12.** — [[Zeitgeist/G20 Miami — Die Reden im Wortlaut|G20 Miami — Die Reden im Wortlaut]]
->
-> Einundvierzig Stimmen eines Gipfels, jede mit eigenem Satz und eigener Zeitmarke: die Reden von Doral in Auszügen, englisch wie gesprochen oder verdolmetscht, und auf Deutsch.
-
-> → *14 weitere in* [[Zeitgeist]]
+> → *15 weitere in* [[Zeitgeist]]
 
 ### Kultur
 
@@ -86,6 +86,10 @@ Die Gedankenwelten (luc)
 
 ### Spuren
 
+> **17.12.** — [[Spuren/USA-ICE-Einwanderungsvollzug-im-Schatten-der-Aufmerksamkeit|USA und ICE — Einwanderungsvollzug im Schatten der Aufmerksamkeit]]
+>
+> Der Vollzug eskaliert, während die Kameras weiterziehen — richterliche Bremsen dämpfen das Tempo, aber nicht die Richtung. Unsichtbarkeit als Bedingung, nicht als Begleiterscheinung.
+
 > **16.12.** — [[Spuren/Dalios Fenster — Amerikas Schuldenlast bis November 2028|Dalios Fenster — Amerikas Schuldenlast bis November 2028]]
 >
 > Ein Milliardär nennt ein Datum und die Instrumente, an denen man ihn prüfen kann. Diese Spur nimmt ihn beim Wort — und rechnet damit, dass er sich irrt.
@@ -102,9 +106,7 @@ Die Gedankenwelten (luc)
 >
 > Am selben Tag, dieselbe Straße — und drei Länder erzählen sich einen anderen 4. Juli. Wird die AfD im amerikanischen Spiegel vom Rechtsextremen zum Konservativen, der Protest vom Bürger zum Randalierer?
 
-> **13.12.** — [[Spuren/AfD-an-der-Macht-die-Probe-auf-das-Gutachten|AfD an der Macht — die Probe auf das Gutachten]]
->
-> Das GFF-Gutachten weist der AfD verfassungswidrige Ziele nach. Diese Spur beobachtet über Jahre, ob ihre Praxis das Urteil einlöst — dort, wo sie wirklich Macht hat.
+> → *1 weitere in* [[Spuren]]
 
 ### Denker
 
