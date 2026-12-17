@@ -155,7 +155,7 @@ Saubere Luft ist der Fall, in dem ein Schutz alle meint und doch nicht alle glei
 - **[[Zeitgeist/Moellers und Poschardt — Welche Freiheit wollen wir#Corona Freiheit und die Herrschaft der Alten|Ulf Poschardt]]:** Die Lockdowns, ein Schutz von oben, trafen die Schwächsten am härtesten.
 - **[[Denker/Barbara Schmitz und Giovanni Maio — Verletzlichkeit als Stärke#6. Corona als Fehldiagnose|Giovanni Maio]]:** Über alte Menschen zu verfügen, statt sie zu fragen, war paternalistisch und ein falsches Verständnis von Verletzlichkeit.
 - **[[Zeitgeist/republica26 — Social-Media-Verbot fuer Kinder#Das Containerschiff-Bild Regulierung auf Zeit|Kerstin Paschke]]:** Das Kind auf Zeit aus dem Fahrwasser nehmen, bis die Regulierung aufgeholt hat.
-- **[[Zeitgeist/republica26 — Social-Media-Verbot fuer Kinder#Die Jugend-Perspektive Nicht über uns, sondern mit uns|Sanya Lehmann]]:** Nicht über uns, sondern mit uns; die bestehenden Regeln durchsetzen statt neue Verbote.
+- **[[Zeitgeist/republica26 — Social-Media-Verbot fuer Kinder#Die Jugend-Perspektive Auf Augenhöhe einbinden|Sanya Lehmann]]:** Jugendliche auf Augenhöhe einbinden, nicht von oben herab; die bestehenden Regeln durchsetzen statt neue Verbote.
 - **[[Zeitgeist/Martin Andree - Monopole zerstoeren unsere Demokratie#Vom Daten-Narrativ zum Freiheits-Narrativ|Martin Andree]]:** *„Wenn das Produkt dich nichts kostet, wirst du für immer deine Freiheit verlieren“*: Freiheit als Argument für die Regel.
 - **[[Zeitgeist/SRF — Junge Muslimas und ihr Kopftuch#Elham Manea Wie frei ist frei?|Elham Manea]]:** Allen Rechnung tragen, der Frau, die das Tuch tragen will, und der, die es nicht will; Lehrkräfte sollen Zwang erkennen und melden können, statt jede Trägerin zu verdächtigen.
 

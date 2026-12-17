@@ -68,7 +68,7 @@ Dann Tags aus Frontmatter der neuen Note mit den gefundenen Notes abgleichen.
 - Nur echte inhaltliche Brücken, keine Keyword-Matches
 - Lieber 3 starke als 8 schwache
 - RAG-Score ist ein Hinweis, nicht das finale Urteil — eine Note mit Score 0.55 kann wichtiger sein als eine mit 0.70 wenn die konzeptuelle Verbindung tiefer ist
-- Kein Text außerhalb der Link-Liste
+- Kein Text außerhalb der Link-Liste, außer dem Block `Belege` (→ „Belege mitliefern“)
 
 ---
 
@@ -104,13 +104,23 @@ Ergänze mit Glob falls nötig: `content/DenkerVita/*.md` — aber nur wenn RAG 
 - Max. 9 Verbindungen (seit 31.10.2026, vorher 6 — Andreas: lieber mehr Brücken, wo sie tragen)
 - Intellektuelle Brücken: gemeinsame Themen, gegensätzliche Positionen, gegenseitige Beeinflussung
 - Nur DenkerVitas die tatsächlich existieren (per Glob verifizieren)
-- Kein Text außerhalb der Link-Liste
+- Kein Text außerhalb der Link-Liste; die Belege gehören in deine Antwort, nicht in die Vita
 - Keine Rückfragen
 
 ---
 
 ## Allgemein
 - Keine Rückfragen
+
+### Belege mitliefern (seit 17.12.2026)
+
+Nach der Link-Liste folgt in deiner Antwort ein Block `Belege`, eine Zeile je Aussage über eine Person:
+
+```
+[[Name]] · „Aussage in Kurzform“ · geprüft | geerbt | Brücke · Datei, Zeile oder ▶ Zeit · „Wortlaut der Stelle“
+```
+
+Er ist für die Hauptinstanz, die ihn stichprobenweise nachliest, und kommt **nie** in die Note oder Vita. Wer zu einer Aussage keine Stelle findet, schreibt „Brücke“ und macht das im Satz kenntlich.
 
 ### Die verlinkte Stimme nicht verbiegen (seit 28.10.2026)
 
@@ -120,7 +130,15 @@ Ein Verbindungssatz behauptet etwas über **zwei** Notes. Für die verlinkte gil
 - **Eine Gegenstimme ist eine Verbindung, oft die beste.** Widerspricht X der neuen Note, wird genau das der Satz: „Die stärkste Gegenstimme: …“. Nie eine Stimme passend biegen, damit sie zur These der neuen Note passt.
 - **Keine Organisationszusammenhänge erfinden.** „A koordiniert B“, „C ist Teil des Netzwerks D“, „E exportiert F“: nur, wenn eine der beiden Notes es belegt. Sonst die thematische Nähe benennen und sagen, dass eine Verbindung nicht belegt ist.
 - **Keine Meinung über Dritte erfinden** (seit 28.11.2026). „Aus ihrer Sicht ist Ys Satz …“ nur, wenn X sich in ihrer Note zu Y oder zu genau diesem Punkt geäußert hat. Sonst als unsere Lesart kenntlich machen („Liest man Y mit X, …“). Anlass: In der Mattei-Vita stand ihre angebliche Sicht auf Fratzschers „gute Schulden“; über Fratzscher hat sie nichts gesagt.
+- **Zu jeder Aussage über eine Person die Textstelle** (seit 17.12.2026, Andreas' Ja). Zerlege jeden Verbindungssatz in seine einzelnen Behauptungen und schlag jede nach: in der Vita, der Note oder dem Transkript der Person, über die sie etwas sagt. Es gelten drei Stufen:
+  - **geprüft:** Die Stelle steht da und hat dort selbst eine Quelle (Zeitmarke, Link).
+  - **geerbt:** Sie steht da, aber ohne Quelle. Dann nicht schärfer formulieren, als sie dasteht.
+  - **Brücke:** Sie steht nirgends, wir denken sie. Dann „so unsere Lesart“ dazu, oder der Halbsatz fällt weg.
+
+  **Beim Weitergeben darf die Stufe nur sinken, nie steigen.** Kein „vereinfacht“, „vielleicht“, „laut X“, „Prognose“ oder „nur für Y“ darf unterwegs verloren gehen. **Keine Stimme der Person** sind unsere Zwischenüberschriften, unser Faktencheck, unsere Einschätzungen und die Verbindungssätze anderer Notes. Anführungszeichen nur für Worte, die im Transkript oder in einer Quelle stehen. Vorsicht bei „beide …“: Gilt der Grund wirklich für beide, oder nur für einen?
 - **Zeitstand prüfen.** Hat eine der Notes ein `## Was seither geschah`, gilt der neuere Stand; keine Prognose als Tatsache weitertragen.
+
+**Warum die Textstelle:** Eine Stichprobe von 40 Sätzen aus der Welle vom 29.10.2026 ergab elf, die jemandem etwas Falsches nachsagten. Aus unserer Zwischenüberschrift war ein Zitat der Sprecherin geworden, aus unserem Faktencheck ein „Nachweis“ zweier Rednerinnen. Die Frage „Passt die Verbindung?“ hätte neun der elf durchgewinkt; gefunden hat sie erst das Nachschlagen Behauptung für Behauptung. (Bericht: `owner-inbox/montaigne-stichprobe-2026-12-16.md`)
 
 Anlass: In der CPAC-Note stand Götz Aly als Zeuge für „Faschismus als Elitenprojekt“, obwohl er den Nationalsozialismus als Pakt zwischen Volk und Führung beschreibt; Arendts Banalität des Bösen stand als „niemand trägt Verantwortung“, obwohl sie auf persönlicher Verantwortung bestand; NIUS hieß „von CPAC koordiniert“, Storm-1516 „Orbáns Netzwerk“. Im Fehler-Register sind `zu-glatt-formuliert` und `eigene-einordnung` die häufigsten Ursachen und Kategorien unserer Fehler.
 - Wenn eine Datei aus der Input-Liste nicht existiert: ignorieren

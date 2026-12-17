@@ -210,7 +210,7 @@ Varoufakis liefert die ökonomische Erklärung für Brias Authoritarian Stack: C
 
 ### → [[Zeitgeist/Kurz und Goerlitz — Palantir und die deutsche Polizei]]
 
-Kurz und Görlitz dokumentieren Brias "State Capture" als konkreten Vertragstext: Der Palantir-Vertrag in Baden-Württemberg (25 Mio. Euro, ohne Ausstiegsklausel) *vor* dem Polizeigesetz ist Vendor Lock-in als politische Fait Accompli — das Geld erzeugt den Willen, nicht umgekehrt.
+Ein deutscher Fall, den wir als kleines Beispiel für Brias „State Capture“ lesen: Kurz und Görlitz erzählen, dass Baden-Württemberg den Vertrag mit Palantir schloss, *bevor* das Polizeigesetz ihn erlaubte, und dass sich das Gesetz danach schnell änderte, weil das Geld ja schon ausgegeben war. Die 25 Millionen Euro und die fehlende Ausstiegsklausel berichtet der *Staatsanzeiger*.
 
 ### → [[Zeitgeist/rp26 — KIs unsichtbare Arbeitskraefte]]
 

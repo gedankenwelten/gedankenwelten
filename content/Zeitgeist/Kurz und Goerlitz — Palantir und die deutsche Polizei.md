@@ -192,7 +192,7 @@ Mühlhoffs Konzept der "Desouveränisierung des Staates" ist der theoretische Ra
 
 ### → [[Denker/Francesca Bria — The Authoritarian Stack]]
 
-Bria kartiert Palantir explizit als eine der fünf Domänen privatisierter Souveränität. Der Vendor Lock-in ohne Ausstiegsklausel, den Kurz und Görlitz in Baden-Württemberg nachweisen, ist Brias Begriff "State Capture" als konkreter Vertragstext.
+Bria kartiert Palantir explizit als eine der fünf Domänen privatisierter Souveränität. Den Vertrag in Baden-Württemberg, geschlossen vor dem Polizeigesetz und laut *Staatsanzeiger* ohne Ausstiegsklausel, lesen wir als kleines Beispiel für ihren Begriff „State Capture“.
 
 ### → [[Zeitgeist/Grenzgaenger Studios — Wie Peter Thiel den Westen umbauen will]]
 

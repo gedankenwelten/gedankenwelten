@@ -986,6 +986,10 @@ Montaigne wird selbstständig:
 
 **Nach Montaignes Ausgabe:**
 
+0. **Den Block `Belege` lesen** (seit 17.12.2026): Zu jeder Aussage über eine Person nennt Montaigne die Textstelle und ihre
+   Stufe (geprüft, geerbt, Brücke). Alles, was jemandem etwas zuschreibt, an der Stelle nachlesen; eine Brücke muss im Satz als
+   unsere kenntlich sein. Der Block kommt nicht in die Note. Fehlt er, nachfordern. Anlass: In einer Stichprobe sagten 11 von 40
+   Verbindungssätzen jemandem etwas Falsches nach.
 1. Links in die neue Note einfügen (Abschnitt `## Verbindungen`)
 
 2. Bestehende Notes bidirektional verlinken:

@@ -387,7 +387,7 @@ beides, Medienkompetenz und Körperbild; die Übersicht dazu kommt aus Jena
 ([Kurz u. a. 2021](https://doi.org/10.1007/s10935-021-00660-1), Meta-Analyse).
 
 Im Bestand stehen dazu schon mehrere Stimmen gegeneinander:
-[[Zeitgeist/republica26 — Social-Media-Verbot fuer Kinder#Die Jugend-Perspektive Nicht über uns, sondern mit uns|Sanya Lehmann]]
+[[Zeitgeist/republica26 — Social-Media-Verbot fuer Kinder#Die Jugend-Perspektive Auf Augenhöhe einbinden|Sanya Lehmann]]
 für die Jugendlichen gegen ein Verbot,
 [[Zeitgeist/republica26 — Social-Media-Verbot fuer Kinder#Das Containerschiff-Bild Regulierung auf Zeit|Kerstin Paschke]]
 für eine Pause, bis die Regulierung aufholt, und

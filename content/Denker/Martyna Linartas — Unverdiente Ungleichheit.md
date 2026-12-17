@@ -331,7 +331,7 @@ Dalios Satz „Vermögen ist nicht Geld“ meint dieselbe Unterscheidung wie Lin
 
 Linartas zitiert Hartmann bereits (80 % der Milliardenvermögen nicht selbst erarbeitet) — die Verbindung trägt aber weiter. Sie zeigt, was materiell weitergegeben wird; Hartmanns Befragung der tausend mächtigsten Positionen zeigt, dass die Prägung das Geld überlebt: Arbeiterkinder auf Spitzengehältern stimmten mit drei zu zwei für höhere Vermögenssteuern, gegen ihr eigenes Interesse.
 
-Daraus folgt die unbequeme Pointe für das Grunderbe: Es müsste von genau den Leuten beschlossen werden, unter denen Hartmann in der Wirtschaftselite neun zu zwei dagegen gemessen hat — und unter den Spitzenpolitikern kein einziges Bürgerkind dafür, quer durch die Parteien.
+Daraus ziehen wir eine unbequeme Folgerung für das Grunderbe, nach dem Hartmann nicht gefragt hat: Großbürgerkinder in der Wirtschaftselite stimmten neun zu zwei gegen höhere Steuern, und in seiner kleinen politischen Stichprobe war kein SPD-Politiker bürgerlicher Herkunft dafür. Wer das Grunderbe über Steuern finanzieren will, trifft oben auf diese Prägung.
 
 ### → [[Maurice Hoefgen — Marcel Fratzscher entlarvt 10 Wirtschaftsmythen|Zehn Wirtschaftsmythen, zwei Widerlegungen]]
 
