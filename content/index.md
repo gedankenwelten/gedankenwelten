@@ -22,21 +22,11 @@ Die Gedankenwelten (luc)
 
 *Alles fließt — auch eine Gedankenwelt. Hier sammelt sich, was zuletzt entstanden ist.*
 
-### Kultur
-
-> **17.12.** — [[Kultur/SRF — Eine syrische Familie kommt an|SRF — Eine syrische Familie kommt an]]
->
-> Acht Jahre lang hat eine Reporterin eine syrische Familie in der Schweiz besucht. Zweimal fällt fast derselbe Satz: Wollen Sie die Wahrheit hören? Zwischen den beiden Antworten liegt, was Ankommen heißt.
-
-> **04.12.** — [[Kultur/WDR — Junge Juedinnen in Deutschland|WDR — Junge Jüdinnen in Deutschland]]
->
-> Eine wird Rabbinerin, eine will alle 613 Gebote halten, eine glaubt nicht an Gott und spricht doch den Segen über die Schabbatkerzen. Drei junge Jüdinnen in Deutschland und die Frage, was man zeigen muss, um zu sein, wer man ist.
-
-> **03.12.** — [[Kultur/Ruanda — Land der Frauen|Ruanda — Land der Frauen]]
->
-> Fünfzehn Jahre nach dem Völkermord tragen in Ruanda Witwen das Land: eine Kaffeeunternehmerin, eine Kooperative, die abstimmt, eine Tänzerin, die Blut sieht, wo andere einen Sonnenuntergang sehen. Was damals begann, und was der Staat daraus gemacht hat.
-
 ### Zeitgeist
+
+> **17.12.** — [[Zeitgeist/Michael Sterner — Wie aus 20 Milliarden drei wurden|Michael Sterner — Wie aus 20 Milliarden drei wurden]]
+>
+> Ob ein Gesetz 20 oder 3 Milliarden kostet, hängt an einer Wette auf den Strompreis und daran, ob man den Nutzen mitzählt. Michael Sterner rechnet nach, und das Parlament setzt sich gegen die Ministerin durch.
 
 > **16.12.** — [[Zeitgeist/Heike Kluever — Brandmauer neu denken|Heike Klüver — Brandmauer NEU DENKEN]]
 >
@@ -54,13 +44,31 @@ Die Gedankenwelten (luc)
 >
 > Postkoloniales Denken, sagt Benjamin Zachariah, kehrt zu einer alten Figur zurück: dem Volk, zusammengehalten durch vererbtes Leid. Seine Streitschrift, vorgestellt von Lutz Raphael, und der Widerspruch aus dem Saal.
 
-> **13.12.** — [[Zeitgeist/Der Entscheidende Punkt — Siegmund wird Ministerpraesident|Der Entscheidende Punkt — Siegmund wird Ministerpräsident]]
->
-> Am Abend, an dem der erste AfD-Ministerpräsident gewählt ist, streitet eine Runde darüber, ob Regieren eine Partei entzaubert oder ihr nur eine neue Bühne für die Opferrolle gibt.
+> → *10 weitere in* [[Zeitgeist]]
 
-> → *9 weitere in* [[Zeitgeist]]
+### Kultur
+
+> **17.12.** — [[Kultur/SRF — Eine syrische Familie kommt an|SRF — Eine syrische Familie kommt an]]
+>
+> Acht Jahre lang hat eine Reporterin eine syrische Familie in der Schweiz besucht. Zweimal fällt fast derselbe Satz: Wollen Sie die Wahrheit hören? Zwischen den beiden Antworten liegt, was Ankommen heißt.
+
+> **04.12.** — [[Kultur/WDR — Junge Juedinnen in Deutschland|WDR — Junge Jüdinnen in Deutschland]]
+>
+> Eine wird Rabbinerin, eine will alle 613 Gebote halten, eine glaubt nicht an Gott und spricht doch den Segen über die Schabbatkerzen. Drei junge Jüdinnen in Deutschland und die Frage, was man zeigen muss, um zu sein, wer man ist.
+
+> **03.12.** — [[Kultur/Ruanda — Land der Frauen|Ruanda — Land der Frauen]]
+>
+> Fünfzehn Jahre nach dem Völkermord tragen in Ruanda Witwen das Land: eine Kaffeeunternehmerin, eine Kooperative, die abstimmt, eine Tänzerin, die Blut sieht, wo andere einen Sonnenuntergang sehen. Was damals begann, und was der Staat daraus gemacht hat.
 
 ### Panorama
+
+> **17.12.** — [[Panorama/Wie handelt eine Demokratie|Wie handelt eine Demokratie?]]
+>
+> Vom Willen zur Tat: Woran bleibt eine Demokratie hängen, wer berät und wer entscheidet, muss sie langsam sein, was kostet ein gebrochenes Versprechen, wer bewacht die Handelnden, und mit wem fängt sie nach einer Diktatur neu an? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
+
+> **17.12.** — [[Panorama/Forschung|Forschung]]
+>
+> Wofür ist das Labor verantwortlich, wer bezahlt es, wie weit darf man ihm glauben, und was ändert die Maschine daran? Fünf offene Fragen an die Forschung und die Stimmen, die sich an ihnen reiben.
 
 > **16.12.** — [[Panorama/NoAfD|NoAfD]]
 >
@@ -74,15 +82,7 @@ Die Gedankenwelten (luc)
 >
 > Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
 
-> **15.12.** — [[Panorama/Lohnt sich gute Politik an der Urne|Lohnt sich gute Politik an der Urne?]]
->
-> Spanien wuchs, der Mindestlohn stieg um mehr als 60 Prozent, und die Regierung fiel. Offene Fragen dazu, wann Wähler eine Bilanz belohnen, und warum so oft nicht.
-
-> **15.12.** — [[Panorama/Was bewirkt Meditation|Was bewirkt Meditation, und woran messen wir das?]]
->
-> Der Scanner fand weniger, als versprochen wurde, das Verhalten mehr, als man dachte, und die Nebenwirkungen kamen spät zur Sprache. Drei offene Fragen zur Meditation und zu dem, was sich an ihr messen lässt.
-
-> → *16 weitere in* [[Panorama]]
+> → *17 weitere in* [[Panorama]]
 
 ### Spuren
 

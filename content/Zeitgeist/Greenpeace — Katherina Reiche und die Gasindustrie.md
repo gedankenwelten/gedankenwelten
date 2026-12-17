@@ -345,6 +345,10 @@ Die Netzrenditen nennt Patrick Kaczmarczyk in der Gaskrise 2026 als einen der Gr
 
 Dieselbe Regierung stellt bei den Vereinten Nationen einen Fahrplan aus den fossilen Energien vor, während Umweltverbände auf neue Gaskraftwerke und die Biotreppe verweisen. Die amerikanischen Speicher dort wachsen gerade über längere Laufzeiten, im Schnitt 3,5 Stunden.
 
+### → [[Zeitgeist/Michael Sterner — Wie aus 20 Milliarden drei wurden|Michael Sterner — Wie aus 20 Milliarden drei wurden]]
+
+Wie eine Kostenzahl zum EEG entsteht und was auf dem Weg in die Schlagzeile verloren geht (Zeitraum, Strompreis, Nutzen), zeigt der EEG-Kompromiss 2027.
+
 ---
 
 ## Weiterdenken

@@ -293,6 +293,10 @@ Löschels „Muster gewiss, Tempo offen“ als Vortrag: Liebreich zeigt, wie das
 
 Auch dort täuschen sich Menschen über die anderen, diesmal über deren Befinden. Klüver hat ausprobiert, was geschieht, wenn man sie aufklärt: Das Vertrauen in die Politik steigt; die Neigung zur AfD sinkt so schwach, dass es statistisch nicht gesichert ist.
 
+### → [[Zeitgeist/Michael Sterner — Wie aus 20 Milliarden drei wurden|Michael Sterner — Wie aus 20 Milliarden drei wurden]]
+
+Wie schwer sich festgelegte Förderung bewerten lässt, zeigt der EEG-Kompromiss 2027: Ob er 20 oder 3 Milliarden kostet, hängt an einer Wette auf den Strompreis über die ganze Förderdauer.
+
 ---
 
 ## Weiterdenken

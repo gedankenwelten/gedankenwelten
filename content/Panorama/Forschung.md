@@ -2,7 +2,7 @@
 title: "Forschung"
 date: 2026-09-28
 erstellt: 2026-09-28
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-17
 description: "Wofür ist das Labor verantwortlich, wer bezahlt es, wie weit darf man ihm glauben, und was ändert die Maschine daran? Fünf offene Fragen an die Forschung und die Stimmen, die sich an ihnen reiben."
 panorama-art: wachsend
 tags:
@@ -133,6 +133,8 @@ Was das Vertrauen von außen angreift, ist ebenfalls vermessen. Die Tabak-, die 
 
 Am Rand der Wissenschaft liegt die politische Prognose, und dort ist der Befund ernüchternd. Philip Tetlock ließ 284 Fachleute über zwanzig Jahre 82.361 Vorhersagen abgeben; sie lagen kaum über dem Zufall, die vielseitig und selbstkritisch Denkenden schnitten besser ab, und die in den Medien meistgefragten schlechter als ihre unbekannteren Kollegen ([*Expert Political Judgment*, 2005](https://doi.org/10.1515/9781400830312)). Lernbar ist es trotzdem: Training und Teamarbeit verbessern geopolitische Vorhersagen messbar ([Mellers u. a. 2014](https://doi.org/10.1177/0956797614524255)). Wer außerhalb seines Fachs urteilt, sollte seine Zuversicht senken ([Ballantyne 2019](https://doi.org/10.1093/oso/9780190847289.003.0008)) und es kennzeichnen ([Gerken 2018](https://doi.org/10.1007/s10838-018-9416-1)). Mehr in der Nachbesprechung [[Konstantin Flemig — Reaktion auf Precht, Russland und die Grenzen der Expertise#Wer darf über Krieg reden?|Wer darf über Krieg reden?]].
 
+Für Kostenprognosen der Energiepolitik sieht es ähnlich aus. Bei Öl treffen die Preise der Terminbörse die Zukunft im Mittel schlechter als die Annahme, der Preis bleibe, wie er ist ([Alquist & Kilian 2010](https://doi.org/10.1002/jae.1159), empirische Studie), und die Kosten neuer Techniken haben fast alle Methoden, auch Fachleute, unterschätzt ([Meng u. a. 2021](https://doi.org/10.1073/pnas.1917165118), Vergleichsstudie). Wie stark eine Zahl an wenigen Annahmen hängt, dem Strompreis und dem abgezogenen Nutzen, zeigt der Streit um das EEG 2027: Das Wirtschaftsministerium bezifferte die Mehrkosten auf 19,8 Milliarden Euro, der Energieforscher Michael Sterner kam mit dem Börsenpreis von 2026 und abgezogenem Nutzen auf 3,0, mit einer Spanne von 1,8 bis 4,8. In seiner Tabelle nannte das Ministerium weder seine Strompreis-Annahme noch eine Spanne.
+
 Wo das Misstrauen sitzt, ist genauer vermessen als seine Höhe. Der Verdacht, Forschende seien „zu abhängig von ihren Geldgebern“, fiel in Deutschland in der Pandemie von 64 Prozent (2019) auf 49 (2020) und stieg 2024 wieder auf 62; erstmals mit einem Bildungsgraben, 71 bis 72 Prozent bei niedriger und mittlerer Bildung, 49 bei hoher ([Wissenschaft im Dialog 2024](https://wissenschaft-im-dialog.de/documents/332/2024_Wissenschaftsbarometer_Broschuere_web.pdf), S. 17–18). In Österreich unterscheidet die Aufarbeitung der Akademie drei Haltungen, 27 Prozent wissenschaftsaffin, 58 Prozent distanziert, 14 Prozent stark skeptisch; die Skepsis ist dort vor allem der Zweifel an der Unabhängigkeit, kaum die Ablehnung der Methode ([Bogner Hg. 2023](https://doi.org/10.1553/978OEAW95696), ÖAW-Bericht). Wer Befunde nach der eigenen politischen Seite bewertet, tut das links wie rechts ungefähr gleich stark ([Ditto u. a. 2018](https://doi.org/10.1177/1745691617746796), Meta-Analyse).
 
 **Die Stimmen**
@@ -147,6 +149,7 @@ Wo das Misstrauen sitzt, ist genauer vermessen als seine Höhe. Der Verdacht, Fo
 - **[[Mark Benecke — Umwelt-Messungen Sommer 2026#1975 — Die Vorhersage, die niemand hören wollte|Mark Benecke]]:** Die Klimaprognose von 1975 stimmte fast genau; am Wissen lag es nie, die Gesellschaft hat weggeschaut.
 - **[[Geistesblitz/Gert Scobel — Zuckersteuer, Nudging und die Frage der Schuld#Die Nudge-Forscher ziehen Bilanz|Nick Chater und George Loewenstein]]** (bei Scobel): Zwei, die der Nudge-Bewegung lange anhingen, nennen den Blick auf den Einzelnen heute *„a mistake“*; der Nudge sei nicht wertlos, er dürfe nur die Regel nicht ersetzen.
 - **[[Alexander Bogner — Zweifeln an der Wissenschaft#Kern und Schnittstelle|Alexander Bogner]]:** Nur etwa jeder Zehnte verwirft die Wissenschaft selbst; weit mehr trauen ihr nicht, wo sie Politik und Wirtschaft berührt, und mit ihnen kann man reden. Der Zweifel wächst mit der Macht des Wissens.
+- **[[Zeitgeist/Michael Sterner — Wie aus 20 Milliarden drei wurden#Was er weiß und was er gehört hat|Michael Sterner]]:** Nennt seine Gegenrechnung „neutral berechnet“ und lädt im selben Atemzug zum Nachrechnen ein: *„Einer alleine irrt, zwei schon weniger, drei noch weniger.“*
 
 <details><summary>Weitere Stimmen (14)</summary>
 
@@ -242,6 +245,7 @@ Dass das Genie ein Team ist, wusste schon die Wissenschaftssoziologie der 1960er
 
 | Datum | Note | Vertieft |
 |---|---|---|
+| 17.12.2026 | [[Zeitgeist/Michael Sterner — Wie aus 20 Milliarden drei wurden#Wie weit trägt eine Prognose über zwanzig Jahre?\|Michael Sterner — Wie aus 20 Milliarden drei wurden]] | Wie viel darf man der Wissenschaft glauben? Kostenprognosen: Terminpreise gegen „bleibt, wie er ist“ (Alquist & Kilian 2010), Technikkosten unterschätzt (Meng u. a. 2021), EEG 2027: 19,8 gegen 3,0 Milliarden, Spanne 1,8–4,8 |
 | 28.09.2026 | [[Omar Yaghi — Die Welt retten mit Chemie#Nicht mein Bereich — was man über die Verantwortung der Forschung weiß|Omar Yaghi — Die Welt retten mit Chemie?]] | Die Linie zwischen Labor und Gesellschaft, Weber und die Doppelrolle als Forscher und Gründer · Anstoß zu diesem Panorama |
 | 28.09.2026 | [[Omar Yaghi — Die Welt retten mit Chemie#Wasser aus der Luft — was es an Zahlen gibt|Omar Yaghi — Die Welt retten mit Chemie?]] | Was vom Wasserversprechen greifbar ist: Kapazitäten ohne Messung, Preis im Vergleich, Jordaniens Entsalzung |
 | 08.10.2026 | [[Maja Goepel und Jagoda Marinic — Vertrauen, utopisch#Darf ein Staat in der Krise Angst machen?|Göpel und Marinić — Vertrauen, utopisch?]] | Vertrauen in die Wissenschaft vor, in und nach der Pandemie; was offen benannte Unsicherheit kostet (van der Bles 2020, Petersen 2021) · die Angst-Frage selbst bleibt ohne Panorama |

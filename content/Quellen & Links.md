@@ -6822,3 +6822,13 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Buch** | bell hooks: *Die Bedeutung von Klasse*, Unrast 2020 ([DNB](https://d-nb.info/1188060732)) |
 | **Notiz** | [[Demirovic und Sarbo — bell hooks und die Bedeutung von Klasse]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Hooks_Klasse_tldr_Transkript.txt` |
+
+## Michael Sterner — EEG 2027: Wie aus 20 Mrd. Mehrkosten 3 wurden (YouTube, 10.12.2026)
+
+| | |
+|---|---|
+| **Vortrag / Video** | [EEG 2027: Wie aus 20 Mrd. Mehrkosten 3 wurden](https://www.youtube.com/watch?v=7IVUaioxtwM) |
+| **Gutachten** | [Sterner 2026, Kurzgutachten zur Kostenschätzung des BMWE](https://fenes.oth-regensburg.de/ueber-uns/newsdetail/was-der-eeg-kompromiss-2027-tatsaechlich-kostet-gegenrechnung-zur-kostenschaetzung-des-bmwe) |
+| **Notiz** | [[Zeitgeist/Michael Sterner — Wie aus 20 Milliarden drei wurden]] |
+| **DenkerVita** | [[DenkerVita/Michael Sterner]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Sterner_EEG_2027_Transkript.txt` (Whisper: `Sterner_EEG_2027_whisper.vtt`) |
