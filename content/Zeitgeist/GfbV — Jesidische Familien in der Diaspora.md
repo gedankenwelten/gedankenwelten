@@ -346,6 +346,9 @@ Johnens Kern ist, dass Hilfe nur über Strukturen ankommt, die vor Ort schon tra
 
 Zwei Sterbeweisen desselben Staatsversprechens: Dort werden Aufnahmezusagen an gefährdete Afghaninnen widerrufen, nach einer Vermutung im Video aus Angst vor der nächsten Schlagzeile. Hier scheitert die versprochene Nachholung der Ehemänner an Ressortstreit und einem zurückgezogenen Fraktionsvotum. Die eine Zusage stirbt an Öffentlichkeit, die andere an Zuständigkeit; beide treffen Menschen, deren Schutzbedürftigkeit der Staat selbst amtlich festgestellt hat.
 
+### → [[Kultur/SRF — Eine syrische Familie kommt an#Raoaa „Wollen Sie die Wahrheit hören?“|SRF — Eine syrische Familie kommt an]]
+Der Jugendliche, von dem Sedik erzählt, meidet die Gespräche, in denen es nur um Trauriges geht. In Köniz bei Bern läuft auf dem Handy der Mutter der Krieg in Syrien, und der elfjährige Kusai hält sich die Ohren zu. Sie versteht ihn, und vergessen will sie trotzdem nicht.
+
 ---
 
 ## Weiterdenken

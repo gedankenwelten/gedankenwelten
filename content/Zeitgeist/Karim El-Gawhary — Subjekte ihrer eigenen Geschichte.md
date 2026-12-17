@@ -339,6 +339,9 @@ Die Spur misst, was aus El-Gawharys Kompass wird, wenn die Aufmerksamkeit sinkt:
 
 Eine Reportage, an der sich El-Gawharys Leitfaden in einem ganz anderen Feld prüfen lässt. Der Titel spricht von Millionen, die vergiftet werden, im Film reden der Mann am Ufer, die Begleiter und eine Frau, die lange nicht wusste, dass das Brunnenwasser sie krank machte. Seine Themen wählt Fraser nach eigenen Worten danach, ob es ein Vorschaubild und einen Aufhänger gibt. Die Gegenüberstellung ist unsere.
 
+### → [[Kultur/SRF — Eine syrische Familie kommt an#„Willst du die Wahrheit hören?“|SRF — Eine syrische Familie kommt an]]
+Acht Jahre lang lässt Andrea Pfalzgraf eine syrische Familie in der Schweiz selbst erzählen, nah an El-Gawharys Leitfaden, so unsere Lesart. Die Tochter Judi macht dabei auf etwas aufmerksam: Als Flüchtling fühlt sie sich nur, wenn man mit ihr darüber spricht.
+
 ---
 
 ## Weiterdenken

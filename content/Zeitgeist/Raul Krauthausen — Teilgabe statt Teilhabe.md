@@ -373,6 +373,9 @@ Eine hr-Doku begleitet Menschen, die in Werkstätten Industriearbeit für im Sch
 
 „Es stimmt beides“ gilt auch für eine unsichtbare Behinderung: Drei Erwachsene mit ADHS nennen dieselbe Sache Störung, Behinderung und Eigenart, und Marie lehnt das Wort „Superpower“ ab, wie Krauthausen den Superkrüppel.
 
+### → [[Kultur/SRF — Eine syrische Familie kommt an#Raoaa eine Mütze als Zwischenlösung|SRF — Eine syrische Familie kommt an]]
+Eine Lehrerin aus Syrien konnte nicht akzeptieren, in der Schweiz eine Bittstellerin zu sein, „obwohl ich viel weiß und kann“. Krauthausen spricht von Behinderung, sie von Flucht. Sein Wort Teilgabe passt, so unsere Lesart, auch auf das, was ihr fehlte.
+
 ---
 
 ## Weiterdenken

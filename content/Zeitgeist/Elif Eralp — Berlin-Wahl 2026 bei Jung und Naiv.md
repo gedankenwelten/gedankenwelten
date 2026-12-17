@@ -461,6 +461,9 @@ Zwei Wochen nach dem Wahlsieg: Im ARD-Presseclub geht es um das, was hier noch V
 
 Weber leitet Artikel 15 aus dem antifaschistischen Gründungskonsens her und stützt sich auf die IMK-Studie mit 13,5 Milliarden; auf demselben Podium räumt Audretsch ein, was Eralp selbst sagt: Es wird lange dauern und bis nach Karlsruhe gehen. Der Abend liefert den Plan B dazu, einen Mietendeckel für die Landeseigenen und harte Auflagen für Konzerne über ein Wohnungswirtschaftsgesetz.
 
+### → [[Kultur/SRF — Eine syrische Familie kommt an#Raoaa eine Mütze als Zwischenlösung|SRF — Eine syrische Familie kommt an]]
+Eralps Mutter wartete fünfzehn Jahre, bis ihr Abschluss anerkannt wurde. Die Syrerin Raoaa, auch sie Lehrerin, hat in der Schweiz in ihrem Beruf keine Chance und nimmt eine feste Stelle in der Betreuung an, drei Stunden Arbeitsweg am Tag.
+
 ---
 
 ## Weiterdenken

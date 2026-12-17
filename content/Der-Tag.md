@@ -31,6 +31,15 @@ Drei, vier Sätze: was, woher, wozu.
 Die erste Note ist die große. Die Bestands-Notes werden über die Karte nach vorn geholt, nicht über ein
 hochgesetztes `aktualisiert:`.
 
+## 2026-12-18 · Internationaler Tag der Migrantinnen und Migranten
+
+Am 18. Dezember 1990 beschlossen die Vereinten Nationen einen Vertrag, der Wanderarbeiter und ihre Familien schützen soll, zehn Jahre später machten sie das Datum zum Tag der Migrantinnen und Migranten. Beigetreten sind dem Vertrag vor allem Länder, aus denen Menschen weggehen; Deutschland und die Schweiz haben ihn nicht unterschrieben. Das Motto heißt in diesem Jahr „Beyond the Journey“, jenseits der Reise: Migration ist Teil einer Geschichte, aber nicht die ganze. Eine syrische Familie erzählt, was nach der Ankunft kommt, acht Jahre lang.
+
+- [[SRF — Eine syrische Familie kommt an]]
+- [[Christian Walburg — Migration, Flucht und Kriminalitaet]] — was die Zahlen zu Flucht und Kriminalität hergeben, und was nicht
+- [[MONITOR — Abschiebungen vs. Fachkräfte]] — wenn Arbeit und Ausbildung nicht vor der Abschiebung schützen
+- [[MONITOR — Fleischindustrie Menschen als Ware]] — Wanderarbeiter in Deutschland, um die es in dem Vertrag geht
+
 ## 2026-12-15 · Fünfter Todestag von bell hooks
 
 Heute vor fünf Jahren starb in Kentucky Gloria Jean Watkins, die als bell hooks rund 40 Bücher schrieb. Den Namen nahm sie von ihrer Urgroßmutter und schrieb ihn klein, damit man auf die Bücher schaut und nicht auf sie. Sie kam aus einer schwarzen Arbeiterfamilie im getrennten Süden und dachte Rassismus, Geschlecht und Klasse zusammen, als ein Gefüge, das man nur gemeinsam verstehen kann. In *Die Bedeutung von Klasse* sucht sie das Wort, über das in ihrer Familie nie gesprochen wurde, und zwei Leser zeigen, wie weit das trägt. Daneben drei Notes, die dieselbe Frage von anderen Seiten stellen: was Herkunft aus uns macht und wie man über Klasse redet, ohne sie zu verschweigen.
