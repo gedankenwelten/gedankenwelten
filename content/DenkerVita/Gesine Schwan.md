@@ -79,6 +79,8 @@ Schwan ist Sozialdemokratin, seit 1972 in der SPD — aber intellektuell weit ü
 
 - **[[DenkerVita/Susan Neiman|Susan Neiman]]** — Moralphilosophin in Schwans Grundwertekommission. Sie sagte ihr 2026, sie wähle diesmal die Linke, und Schwan wollte sie trotzdem behalten: „Ich will dich trotzdem drin haben.“
 
+- **[[DenkerVita/Nicole Deitelhoff|Nicole Deitelhoff]]** — Schwans Beiräte fanden zehnmal zu einstimmigen Empfehlungen; Deitelhoff hält den Konsens als Ziel der Demokratie für die falsche Idee und das Recht, dagegen zu sein, für ihren Kern (unsere Gegenüberstellung).
+
 ## Gedankenwelten-Notes
 
 - [[Zeitgeist/Gesine Schwan — Macht NEU DENKEN]] — Gespräch mit Maja Göpel über Gestaltungsmacht, Narzissmus der Autokraten und demokratische Kultur

@@ -736,7 +736,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Nicole Buettner|Nicole Büttner]]** — Tech-Unternehmerin, KI-Wirtschaftsexpertin (geb. 1985); Gründerin & CEO Merantix Momentum (KI-Beratung); Generalsekretärin FDP Mai 2025–Mai 2026; Co-Gründerin AI Campus Berlin; Investorin in Early-Stage KI-Startups; WEF Digital Leader of Europe; liberal-marktwirtschaftliche Agenda für europäische KI-Souveränität durch Unternehmertum, nicht Isolation
 
-**[[DenkerVita/Nicole Deitelhoff|Nicole Deitelhoff]]** — Politikwissenschaftlerin, Professorin für Internationale Beziehungen, Goethe-Universität Frankfurt; Geschäftsführende Direktorin PRIF/HSFK, Co-Moderatorin StreitClub
+**[[DenkerVita/Nicole Deitelhoff|Nicole Deitelhoff]]** — Politikwissenschaftlerin, Goethe-Universität Frankfurt; leitet das PRIF (Leibniz-Institut für Friedens- und Konfliktforschung), moderiert den StreitClub; forscht, wann Regeln zwischen Staaten halten und wann sie zerfallen
 
 **[[DenkerVita/Niklas Luhmann|Niklas Luhmann]]** — Soziologe, Systemtheoretiker; Komplexitätsreduktion als Aufgabe der Aufklärung, Kontingenz, Systemdifferenzierung, Zettelkasten-Pionier
 

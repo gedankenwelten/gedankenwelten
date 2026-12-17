@@ -458,7 +458,7 @@ Sherlock nach dem Entwurf, Montaigne gegen die fertige Note.
 | **Sherlock** | Schritt 5b, am Transkript und am Notenentwurf | Opus | `## Faktencheck`-Block + „Still korrigieren“-Liste |
 | **Nachbesprechungs-Recherche** | Schritt 5d.2 — einer für alle gewählten Themen oder je Thema einer | Opus | je Thema Forschung (DOI), Fälle, Stimmen mit Abschnitt-Anker |
 | **Montaigne** | Schritt 6, gegen die fertige Note | Opus | Verbindungs-Kandidaten mit Begründung |
-| **Zweite Kontrolle** | Schritt 6a, gegen die fertige Note samt neuer Vita | **Fable** (Andreas, 09.12.2026) | Befundliste, ändert nichts |
+| **Zweite Kontrolle** | Schritt 6a, gegen die fertige Note samt neuer Vita | **Sonnet** (Andreas, 17.12.2026) | Befundliste, ändert nichts |
 
 **Das Banner (Schritt 10c) macht die Hauptinstanz selbst** — es ist im Kern ein Skript-Aufruf
 (`gen_banner.py`); ein eigener Agent kostete dafür jedes Mal den ganzen Cortex-Kontext.
@@ -954,7 +954,7 @@ python3 .claude/scripts/fremdblick.py --note "Gedankenwelten/<Rubrik>/<Note>.md"
 
 - **Wann:** wenn der Text steht (nach Sherlock und Stimme, vor Montaigne), **Pflicht bei jeder neuen Note mit Quelle**
   (Andreas, 09.12.2026: „fremdblick immer bei der ersten erstellung mit den fremden modellen“). Danach folgt die zweite
-  Kontrolle mit Fable (Schritt 6a).
+  Kontrolle mit Sonnet (Schritt 6a).
   Ohne Transkript (Artikel) die Quelle als Text übergeben. Gedanken ohne Quelle entfallen.
 - **Fragen:** Wo wertet oder gewichtet die Note anders, als die Quelle trägt? Wo fehlt eine Einschränkung?
   Bei Tag `ki` zusätzlich: Wird die KI günstiger dargestellt als die Menschen?
@@ -997,12 +997,12 @@ Montaigne wird selbstständig:
    - Wenn kein Verbindungs-Abschnitt vorhanden: am Ende der Note anlegen
    - Nicht existierende Dateinamen aus Montaignes Liste stillschweigend ignorieren
 
-## Schritt 6a — Zweite Kontrolle mit Fable (Pflicht bei neuen Notes, seit 09.12.2026)
+## Schritt 6a — Zweite Kontrolle mit Sonnet (Pflicht bei neuen Notes, seit 09.12.2026)
 
 Doppelt hält besser. Die schreibende Session prüft ihre eigene Note mit denselben Gewohnheiten, mit denen sie sie
 geschrieben hat; ein Zitat, das vor der Wendung aufhört, oder ein Satz, der sicherer klingt als die Quelle, fällt ihr
 darum am schwersten auf. Andreas, 09.12.2026: Die Token, die wir haben, lieber „in direkte reviews stecken, wenn wir
-eine note neu erstellen“, und zwar mit einem anderen, stärkeren Modell: „review dann mit fable“. Anlass waren die
+eine note neu erstellen“, und zwar mit einem anderen Modell als dem, das schreibt. Anlass waren die
 Ziegler-Modernisierungen vom 08./09.12.: In der alten Nietzsche-Note wichen 11 von 16 Zitaten vom Werk ab, drei Sätze
 waren erfunden; bei Kant stand ein erfundenes Nietzsche-Zitat in den Verbindungen. Keiner dieser Fehler war beim
 Schreiben aufgefallen.
@@ -1012,16 +1012,12 @@ Deploy. Bei jeder neuen Note, auch Gedanken und Panoramen, sobald Zitate, Namen,
 stehen. Eine im selben Lauf neu angelegte Vita prüft derselbe Agent mit. Gilt nicht für Modernisierungen (dort gibt es
 Fremden-Test und Fremdblick) und nicht für reine Korrekturen.
 
-**Erst das Tor (seit 10.12.2026, Andreas):** `bash .claude/scripts/fable_tor.sh`. Fable ist teuer. Die Woche hat
-sieben Tage, also stehen pro Tag rund 14 % des Wochenkontingents zur Verfügung; Reset ist freitags um 01:00. Liegt der
-Wochenverbrauch über der Linie, die bis jetzt erlaubt wäre, antwortet das Tor `nein`: Dann fällt Fable weg, damit für
-den Rest der Woche genug bleibt, und **Sonnet** prüft nach demselben Auftrag (`model: "sonnet"`): ein anderes Modell
-als das schreibende Opus, mit anderen blinden Flecken, und günstiger (Andreas, 10.12.2026). Das gilt für jede Arbeit an einer
-Note, auch wenn Andreas Fable für eine Modernisierung ausdrücklich wünscht; dann sagen, dass das Tor zu ist, und Sonnet
-nehmen. Im Log vermerken: „Zweite Kontrolle (Sonnet, Fable-Tor zu: Woche x % über y %): n Funde, davon m getragen“.
-So sammeln wir bis 18.12. auch, was Sonnet findet, und können beide Modelle vergleichen.
+**Modell: Sonnet (seit 17.12.2026, Andreas, vorerst).** Vom 09. bis 16.12. lief die Kontrolle mit Fable, solange das
+Wochenbudget es zuließ. Das verbrauchte zu viele Token, die Woche war zu früh am Anschlag. Sonnet fand an anderen
+Notes ähnlich viel (meist 10 bis 29 Funde, der größte Teil getragen). Es bleibt ein anderes Modell als das schreibende
+Opus, mit anderen blinden Flecken. Fable nur, wenn Andreas es für eine Note ausdrücklich sagt.
 
-**Wie:** ein frischer Agent mit `model: "fable"` (Agent-Tool, `subagent_type: general-purpose`), kein Fork. Er bekommt
+**Wie:** ein frischer Agent mit `model: "sonnet"` (Agent-Tool, `subagent_type: general-purpose`), kein Fork. Er bekommt
 nur, was ein Fremder bekäme: die fertige Note, das Transkript (VTT und TXT, bei Namen die VTT), die Sprecher-Datei,
 falls es eine gibt, und eine neue Vita. **Keine Absicht, keine Arbeitsnotizen, keine Befunde aus Sherlock oder Fremdblick
 über das hinaus, was in der Note steht.** Sonst übernimmt er die Sicht der Schreibenden. Auftrag, sinngemäß:
@@ -1038,20 +1034,18 @@ falls es eine gibt, und eine neue Vita. **Keine Absicht, keine Arbeitsnotizen, k
 
 **Danach:** Jeden Fund selbst am Transkript oder an der Quelle nachprüfen, wie beim Fremdblick. Was trägt, wird
 korrigiert; was nicht trägt, verworfen. Beides kommt in die Abschluss-Summary, getragene Funde ins Fehler-Register
-(`--was "[review: Fable] …"`). Neue eigene Einschätzungen, die dabei entstehen, sind keine Korrekturen und gehen wie
+(`--was "[review: Sonnet] …"`). Neue eigene Einschätzungen, die dabei entstehen, sind keine Korrekturen und gehen wie
 stille Verschiebungen an Andreas.
 
 **Strittiges besprechen, nicht still verwerfen** (Andreas, 09.12.2026: „kannst du ja auch gerne mit ihm diskutieren“).
-Hältst du einen Fund für falsch, oder ist er dir unklar, frag den Fable-Agenten per `SendMessage` (Name oder agentId aus
+Hältst du einen Fund für falsch, oder ist er dir unklar, frag den Prüf-Agenten per `SendMessage` (Name oder agentId aus
 dem Start; er behält seinen Kontext, die Rückfrage ist darum billig): Woran macht er es fest, welche Stelle, und was sagt er
 zu deinem Gegenbeleg? Eine, höchstens zwei Runden je Fund. Was danach trägt, wird korrigiert; bleibt ihr uneins, entscheidet
 die Quelle, und wo sie nicht entscheidet, steht die Frage in der Abschluss-Summary für Andreas. Umgekehrt gilt dasselbe: Wo
-du eine Stelle selbst unsicher findest und Fable sie nicht erwähnt, darfst du ihn gezielt danach fragen.
+du eine Stelle selbst unsicher findest und er sie nicht erwähnt, darfst du ihn gezielt danach fragen.
 
-**Versuch bis 18.12.2026:** Was ein Fable-Lauf vom Kontingent nimmt, wissen wir noch nicht. Darum je Lauf
-`bash .claude/scripts/kontingent.sh` vorher und nachher, Dauer und Zahl der getragenen Funde in den Cortex-Log-Eintrag
-der Note (eine Zeile: „Zweite Kontrolle (Fable): n Funde, davon m getragen, Woche x→y %“). Ausgewertet wird mit dem
-Todo-Posten „Verbrauch mit mehreren Workern beobachten“. Ist Fable nicht verfügbar, prüft ein frisches Opus nach
+**Im Log der Note** eine Zeile: „Zweite Kontrolle (Sonnet): n Funde, davon m getragen, Woche x→y %“
+(`bash .claude/scripts/kontingent.sh` vorher und nachher). Ist Sonnet nicht verfügbar, prüft ein frisches Opus nach
 demselben Auftrag; das im Log vermerken.
 
 ---
