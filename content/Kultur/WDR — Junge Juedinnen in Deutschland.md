@@ -256,6 +256,9 @@ Helene will nicht als „die Toten“ gesehen werden, und das Panorama fragt, we
 
 Der Roman des Jahres 2026 fragt, wer in einem Ort fehlt: Die Lücken sind für Shida Bazyar „die Menschen, die es nicht mehr gibt“. Rina will, dass man bei Juden an mehr denkt als an Holocaust und Geschichte. So unsere Einordnung: Das eine nimmt dem anderen nichts weg, aber wer nur den Roman liest, hat die Lebenden noch nicht kennengelernt.
 
+### → [[Kultur/SRF — Eine syrische Familie kommt an#Kusai ein Schüler wie alle andern|SRF — Eine syrische Familie kommt an]]
+Rina wünscht sich Normalität und rechnet auf Jahrzehnte nicht damit. Kusai, als Kind aus Syrien in die Schweiz gekommen, sagt in der neunten Klasse: „Ich bin ein Schüler wie alle andern.“ Bei ihm war es die gut gemeinte Schonung der Freunde, die erst aufhören musste.
+
 ---
 
 ## Weiterdenken

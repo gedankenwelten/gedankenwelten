@@ -7,6 +7,16 @@ tags:
 ---
 
 
+## Andrea Pfalzgraf / SRF Dok — Eine syrische Familie (Tag der Migrantinnen und Migranten)
+
+| | |
+|---|---|
+| **Vortrag / Video** | [Das Schicksal einer syrischen Familie in der Schweiz – Eine Langzeitdokumentation](https://www.youtube.com/watch?v=BXrCSP-9zKM) (SRF Dok, Erstausstrahlung 31.03.2022, 52 Min.) |
+| **Dieselbe Familie, früher** | [Den Bomben entkommen](https://www.srf.ch/sendungen/school/gesellschaft-ethik-religion/den-bomben-entkommen) (SRF Reporter, 2014) · [Das Grauen hinter sich lassen](https://www.srf.ch/sendungen/dok/srf-dok-das-grauen-hinter-sich-lassen) (2017) |
+| **Anlass** | [IOM: International Migrants Day 2026](https://www.iom.int/international-migrants-day-2026) · [DIMR: Wanderarbeiter-Konvention](https://www.institut-fuer-menschenrechte.de/menschenrechtsschutz/deutschland-im-menschenrechtsschutzsystem/vereinte-nationen/vereinte-nationen-menschenrechtsabkommen/wanderarbeiter-konvention-icmw) |
+| **Notiz** | [[SRF — Eine syrische Familie kommt an]] |
+| **Transkript** | `Gedankenwelten/Transkripte/SRF_Syrische_Familie_Transkript.txt` · `…_Sprecher.txt` |
+
 ## Heike Klüver — Brandmauer NEU DENKEN
 
 | | |

@@ -22,6 +22,20 @@ Die Gedankenwelten (luc)
 
 *Alles fließt — auch eine Gedankenwelt. Hier sammelt sich, was zuletzt entstanden ist.*
 
+### Kultur
+
+> **17.12.** — [[Kultur/SRF — Eine syrische Familie kommt an|SRF — Eine syrische Familie kommt an]]
+>
+> Acht Jahre lang hat eine Reporterin eine syrische Familie in der Schweiz besucht. Zweimal fällt fast derselbe Satz: Wollen Sie die Wahrheit hören? Zwischen den beiden Antworten liegt, was Ankommen heißt.
+
+> **04.12.** — [[Kultur/WDR — Junge Juedinnen in Deutschland|WDR — Junge Jüdinnen in Deutschland]]
+>
+> Eine wird Rabbinerin, eine will alle 613 Gebote halten, eine glaubt nicht an Gott und spricht doch den Segen über die Schabbatkerzen. Drei junge Jüdinnen in Deutschland und die Frage, was man zeigen muss, um zu sein, wer man ist.
+
+> **03.12.** — [[Kultur/Ruanda — Land der Frauen|Ruanda — Land der Frauen]]
+>
+> Fünfzehn Jahre nach dem Völkermord tragen in Ruanda Witwen das Land: eine Kaffeeunternehmerin, eine Kooperative, die abstimmt, eine Tänzerin, die Blut sieht, wo andere einen Sonnenuntergang sehen. Was damals begann, und was der Staat daraus gemacht hat.
+
 ### Zeitgeist
 
 > **16.12.** — [[Zeitgeist/Heike Kluever — Brandmauer neu denken|Heike Klüver — Brandmauer NEU DENKEN]]
@@ -145,20 +159,6 @@ Die Gedankenwelten (luc)
 > **22.10.** — [[Gedanken/Gefangene des Systems — Elitenerziehung und die Verrohung der Macht|Gefangene des Systems — Elitenerziehung und die Verrohung der Macht]]
 >
 > Verstehen ist nicht entschuldigen. Wo Macht verroht, greifen drei Kräfte ineinander: eine Kindheit, die Härte lehrt, Systeme, die sie belohnen, und Macht, die sie verstärkt.
-
-### Kultur
-
-> **04.12.** — [[Kultur/WDR — Junge Juedinnen in Deutschland|WDR — Junge Jüdinnen in Deutschland]]
->
-> Eine wird Rabbinerin, eine will alle 613 Gebote halten, eine glaubt nicht an Gott und spricht doch den Segen über die Schabbatkerzen. Drei junge Jüdinnen in Deutschland und die Frage, was man zeigen muss, um zu sein, wer man ist.
-
-> **03.12.** — [[Kultur/Ruanda — Land der Frauen|Ruanda — Land der Frauen]]
->
-> Fünfzehn Jahre nach dem Völkermord tragen in Ruanda Witwen das Land: eine Kaffeeunternehmerin, eine Kooperative, die abstimmt, eine Tänzerin, die Blut sieht, wo andere einen Sonnenuntergang sehen. Was damals begann, und was der Staat daraus gemacht hat.
-
-> **03.11.** — [[Kultur/Hans Maggi — Sokotra|Hans Maggi — Sokotra]]
->
-> Eine Radreise an den Rand des Krieges und ans Ende der bewohnten Welt — Sokotra, wo Drachenblutbäume wie Schirme stehen und ein Mann von vierundsechzig Jahren in seiner Höhle die Fülle des Wenigen lebt.
 
 ### GoodNews
 
