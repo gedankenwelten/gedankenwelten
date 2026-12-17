@@ -227,6 +227,10 @@ Die Anwältin beschreibt Frauenhass als eingeübte Gewohnheit, die das patriarch
 
 Die Juristin Susan Benesch zieht die Grenze anders: Sie fragt, welche Rede ein Publikum zur Gewalt gegen eine Gruppe bereit macht, und sagt, Rede „katalysiere“ Gewalt. Die Anthropologin Cathy Buerger findet wie Brodnig, dass Gegenrede vor allem für die Mitlesenden und die Angegriffenen geschrieben wird.
 
+### → [[Frauke Brosius-Gersdorf und Michel Friedman — Respekt|Brosius-Gersdorf und Friedman — Respekt]]
+
+Frauke Brosius-Gersdorf nennt den Rückzug der Angegriffenen aus der öffentlichen Kommunikation brandgefährlich und setzt beim Rechtsstaat an.
+
 ---
 
 ## Weiterdenken

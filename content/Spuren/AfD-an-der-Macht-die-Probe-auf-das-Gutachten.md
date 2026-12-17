@@ -816,6 +816,10 @@ entzaubert oder ihr eine neue Bühne für die Opferrolle gibt, und rechnen nach,
 gekommen sein könnten. Tilo Jung liest dort das 100-Tage-Programm vor; die Note hält es als Liste von Ankündigungen fest,
 die vor dem ersten Arbeitstag feststand. An derselben Liste misst diese Spur, was daraus geworden ist.
 
+### → [[Frauke Brosius-Gersdorf und Michel Friedman — Respekt|Brosius-Gersdorf und Friedman — Respekt]]
+
+Frauke Brosius-Gersdorf verteidigt den Ausschluss eines Landes aus dem Informationsverbund bei tatsächlichen Anhaltspunkten, Michel Friedman nennt das politisch gedacht; die Nachbesprechung dort ordnet die Gesetzesänderung ein.
+
 ## Quellen
 
 - [GFF — Pressemitteilung zum Gutachten, 25.06.2026](https://freiheitsrechte.org/ueber-die-gff/presse/pressemitteilungen-der-gesellschaft-fur-freiheitsrechte/afd-ist-nachweislich-verfassungswidrig-gesellschaft-fuer-freiheitsrechte-stellt-nach-einem-jahr-arbeit-umfassendes-wissenschaftliches-gutachten-vor) · [afd-gutachten.de (Volltext)](https://afd-gutachten.de/)

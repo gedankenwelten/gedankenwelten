@@ -346,6 +346,10 @@ Wo die „Verewigung eines Schuldkomplexes“ und der „Amoklauf von Halle“ a
 
 Wehrhafte Demokratie, Parteiverbot und die Bauweise der Institutionen, die eine Partei an der Macht einhegen sollen.
 
+### → [[Frauke Brosius-Gersdorf und Michel Friedman — Respekt|Brosius-Gersdorf und Friedman — Respekt]]
+
+Frauke Brosius-Gersdorf und Michel Friedman eine Woche nach der Wahl Siegmunds: Verbotsantrag, Opferrolle, Person und Amt.
+
 ---
 
 ## Weiterdenken

@@ -418,6 +418,10 @@ Drei Tage vor diesem Abend sagte Sepp Müller in Zerbst „Ein Parlament hält s
 
 Eine Woche später im Jüdischen Museum: Friedman, der beim Wahlgang auf der Tribüne saß, und Frauke Brosius-Gersdorf streiten über die leise Störung, den Handschlag und die Gleichbehandlung des Landes.
 
+### → [[Frauke Brosius-Gersdorf und Michel Friedman — Respekt|Brosius-Gersdorf und Friedman — Respekt]]
+
+Eine Woche später im Jüdischen Museum: Friedman, der beim Wahlgang auf der Tribüne saß, und Frauke Brosius-Gersdorf streiten über die leise Störung, den Handschlag und die Gleichbehandlung des Landes.
+
 ---
 
 ## Weiterdenken

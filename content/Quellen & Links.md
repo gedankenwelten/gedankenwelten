@@ -6832,3 +6832,12 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Notiz** | [[Zeitgeist/Michael Sterner — Wie aus 20 Milliarden drei wurden]] |
 | **DenkerVita** | [[DenkerVita/Michael Sterner]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Sterner_EEG_2027_Transkript.txt` (Whisper: `Sterner_EEG_2027_whisper.vtt`) |
+
+## Frauke Brosius-Gersdorf & Michel Friedman — Respekt (Denken ohne Geländer, Jüdisches Museum Frankfurt, 15.12.2026)
+
+| | |
+|---|---|
+| **Vortrag / Video** | [DENKEN OHNE GELÄNDER – „Respekt“ mit Prof. Frauke Brosius-Gersdorf & Prof. Dr. Dr. Michel Friedman](https://www.youtube.com/watch?v=NCJlk7SAOdE) (Livestream, Jüdisches Museum Frankfurt) |
+| **Notiz** | [[Zeitgeist/Frauke Brosius-Gersdorf und Michel Friedman — Respekt]] |
+| **DenkerVita** | [[DenkerVita/Frauke Brosius-Gersdorf]] · [[DenkerVita/Michel Friedman]] |
+| **Transkript** | `Gedankenwelten/Transkripte/BrosiusGersdorf_Friedman_Respekt_Whisper_Transkript.txt` (mlx-whisper large-v3-turbo, Abdeckung bis zum Ende) · YouTube-Untertitel `BrosiusGersdorf_Friedman_Respekt_Transkript.txt` · Sprecher-Zuordnung `BrosiusGersdorf_Friedman_Respekt_Sprecher.txt` |

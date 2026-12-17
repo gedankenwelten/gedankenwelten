@@ -108,6 +108,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Helene Braun|Helene Braun]]** — Jüdische Theologin, angehende liberale Rabbinerin aus Hannover, Mitgründerin von Keshet Deutschland, seit 2026 Theologische Referentin am House of One
 
+**[[DenkerVita/Frauke Brosius-Gersdorf|Frauke Brosius-Gersdorf]]** — Verfassungs- und Sozialrecht, Potsdamer Staatsrechtlerin, deren Wahl ans Bundesverfassungsgericht 2025 scheiterte; schreibt über Menschenwürde, Parteienprivileg und Generationengerechtigkeit.
+
 **[[DenkerVita/Sabrina Bernd|Sabrina Bernd]]** — Zeitzeugin der queeren Szene Münchens seit 1973, engagiert im Forum Queeres Archiv; erzählt von der Freiheit vor AIDS und den Toten danach
 
 **[[DenkerVita/Thomas Biebricher|Thomas Biebricher]]** — Politikwissenschaftler (Politische Theorie, Goethe-Universität Frankfurt), erforscht den Neoliberalismus und die Krise des Konservatismus zwischen Mitte und rechts außen

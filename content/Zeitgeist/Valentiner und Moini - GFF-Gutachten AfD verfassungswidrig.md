@@ -252,6 +252,10 @@ Die Langzeit-Spur, die dieses Gutachten als vorregistrierte Messlatte übernimmt
 
 Dieselbe Rechtsfrage, entgegengesetzte Folgerung. Thiele gehörte 2024 zu den Rechtswissenschaftlern, die die Voraussetzungen für ein Verbotsverfahren öffentlich bejahten — das Gutachten hat diesen Nachweis zwei Jahre später mit über 2.500 Belegen geführt. Er bestreitet das Ergebnis nicht, er verschiebt die Frage von *ginge es?* zu *hilft es?* und landet beim Nein: Das Schlimmste wäre ein Verbot, nach dem sich alle zurücklehnen, während keines der Defizite behoben ist, die die Partei groß gemacht haben. Die GFF beantwortet die juristische Vorfrage und lässt die politische offen; Thiele füllt genau diese Lücke.
 
+### → [[Frauke Brosius-Gersdorf und Michel Friedman — Respekt|Brosius-Gersdorf und Friedman — Respekt]]
+
+Frauke Brosius-Gersdorf legt denselben Maßstab an, ob die Verstöße das Gesamtbild der Partei prägen, ist aber zurückhaltender und fürchtet, ein gescheiterter Antrag dränge die AfD noch mehr in die Opferrolle.
+
 ---
 
 ### → [[Zeitgeist/StreitClub — Extremismus und der Schutz der Demokratie|StreitClub #19 — Extremismus und der Schutz der Demokratie]]
