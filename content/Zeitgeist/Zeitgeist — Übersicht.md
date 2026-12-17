@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*426 Notes — automatisch generiert · nach Thema sortiert*
+*427 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -317,6 +317,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Max Blumenthal & Chris Hedges — Wie Israel Trump in den Krieg trieb|Max Blumenthal & Chris Hedges — Wie Israel Trump in den Krieg trieb]] — Für Max Blumenthal hat Israel Trump über Jahre in den Iran-Krieg gedrängt, mit Spendern, Beratern und Angst. Belegtes und Spekulatives liegen dicht beieinander; der Faktencheck trennt sie.
 - [[Zeitgeist/Michael Moss — Salz Zucker Fett|Michael Moss — Salz, Zucker, Fett]] — Ein Kriegsreporter geht in die Labore der Lebensmittelkonzerne und findet keine Verschwörung — nur Menschen, die Glückspunkte berechnen, und Aktionäre, die keinen Bissen weniger dulden.
 - [[Zeitgeist/MONITOR — Trumps Milliarden mit der Praesidentschaft|MONITOR — Wie die Trumps Milliarden mit der Präsidentschaft verdienen]] — 950 Millionen Dollar auf fallendes Öl, Minuten bevor Trump die Waffenruhe verkündet. MONITOR zeigt die Präsidentschaft als Geschäftsmodell, von Krypto bis Drohnen-Investments.
+- [[Zeitgeist/Koschi Politik — Anklage im Fall Alex Pretti|Mordanklage im Fall Alex Pretti — elf Monate bis zur Akte]] — Elf Monate nach den Schüssen auf Alex Pretti klagt Minnesota einen Grenzschutzbeamten wegen Mordes an. Koschi geht die Anklage durch — und was zwischen Akte und Gericht noch steht.
 - [[Zeitgeist/Natalie Amiri — Hoelle auf Erden im Iran|Natalie Amiri — Hölle auf Erden im Iran]] — Ein Land hinter dem Internet-Blackout, ein Gottesstaat auf dem Weg zur Militärdiktatur. Natalie Amiri, die nicht mehr einreisen kann, beschreibt den Iran im Krieg.
 - [[Zeitgeist/Nico Lange — Hat Trump die Kontrolle über den Iran-Krieg verloren|Nico Lange — Hat Trump die Kontrolle über den Iran-Krieg verloren?]] — Eine Flotte vor einer Meerenge voller Drohnen: Nico Lange fragt, ob Trump den Iran-Krieg noch steuert, warum es keinen einfachen Ausweg gibt und was die Ukraine dafür zahlen könnte.
 - [[Zeitgeist/Patrick Kaczmarczyk — Droht die naechste Gaspreiskrise|Patrick Kaczmarczyk — Droht die nächste Gaspreiskrise?]] — Wer sich von einem Lieferanten löst, kann sich an den nächsten binden. Patrick Kaczmarczyk über halbvolle Speicher, Flüssiggas aus Amerika und die Frage, wer die Rechnung im Winter bezahlt.

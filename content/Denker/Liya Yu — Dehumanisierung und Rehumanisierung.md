@@ -263,9 +263,9 @@ Beide Pole dieser These in einem Fall. Die Dehumanisierung wurde 2014 vollständ
 
 ### → [[Koschi Politik — ICE setzt neue Rekorde]]
 
-Ein Lehrstück im Konkreten. Sieben Monate nach dem Tod ihres Sohnes bittet die Familie des
-erschossenen US-Bürgers Alex Pretti nicht in erster Linie um Strafe, sondern um die Löschung von
-Regierungsposts, die ihn *assassin* und *domestic terrorist* nennen. Die Sprache hat die
+Ein Lehrstück im Konkreten. Sieben Monate nach dem Tod ihres Sohnes verlangt die Familie des
+erschossenen US-Bürgers Alex Pretti Rechenschaft der Schützen und eine Entschuldigung für die Worte
+der Regierung, die ihn *assassin* und *domestic terrorist* nannte; zurückgenommen wurde keiner der Posts. Die Sprache hat die
 Mentalisierung abgeschaltet, bevor ein Verfahren beginnen konnte — genau die Operation, die Yu
 beschreibt, nur diesmal vom Staat selbst ausgeführt und öffentlich archiviert.
 
@@ -291,6 +291,10 @@ Weils Satz, vor einem Menschen in der Gewalt anderer verhalte man sich wie vor e
 ### → [[Zeitgeist/SRF — Junge Muslimas und ihr Kopftuch#Mirsela der Tag mit dem weißen Kopftuch|SRF — Junge Muslimas und ihr Kopftuch]]
 
 „Sie sollen mich als Mensch sehen und nicht als Frau mit Kopftuch“, sagt eine junge Pflegefachfrau an ihrem Diplomtag. Die Reportage tut, was Yu als erste Strategie nennt: Sie zeigt die Frauen in vielen Kategorien zugleich, Pflegerin, Hortnerin, Mutter, Sammlerin von zweihundert Tüchern.
+
+### → [[Koschi Politik — Anklage im Fall Alex Pretti]]
+
+Die Anklage im Fall Pretti gibt einem Mann, den die Regierung auf ein Etikett geschrumpft hatte, die anderen Kategorien zurück: Intensivpfleger, einer, der filmte und eine gestoßene Frau auffing, Handy in der einen Hand, Brille in der anderen. Die Nähe zu Yus Rehumanisierung durch mehrere Kategorien ist unsere Lesart.
 
 ## Weiterdenken
 

@@ -516,6 +516,10 @@ eine kippende Mehrheitsmeinung zur Einwanderung. Seine Hoffnung in dieser Note (
 Untersuchungen, keine Verjährung bei Mord) ist ohne jene Note nur ein Stoßseufzer; mit ihr ist sie
 eine Rechnung.
 
+### → [[Koschi Politik — Anklage im Fall Alex Pretti]]
+
+Vier Monate nach dem Interview der Familie Pretti kam die Rechenschaft, die sie verlangte, wenigstens für einen der beiden Schützen: Am 15.12.2026 klagte Hennepin County den Border-Patrol-Agenten Jesus Ochoa wegen Mordes an, nach Staatsrecht, das keine Begnadigung durch den Präsidenten erreicht.
+
 ---
 
 ## Weiterdenken

@@ -12,7 +12,7 @@ status: offen
 konfidenz: 78%
 review-takt: 21-tage
 eroeffnet: 2026-06-14
-aktualisiert: 2026-12-03
+aktualisiert: 2026-12-17
 description: "Der Vollzug eskaliert, während die Kameras weiterziehen — richterliche Bremsen dämpfen das Tempo, aber nicht die Richtung. Unsichtbarkeit als Bedingung, nicht als Begleiterscheinung."
 ---
 
@@ -56,6 +56,47 @@ description: "Der Vollzug eskaliert, während die Kameras weiterziehen — richt
 **Kalt, wenn:** Politikwechsel beendet das Thema ohne neue Daten.
 
 ## Verlauf
+
+### 2026-12-17 — Die erste Mordanklage: Alex Pretti (Konfidenz 78 % → 78 %)
+
+**Befund:** Am **15.12.** erhob die Staatsanwaltschaft von Hennepin County Anklage gegen den Border-Patrol-Agenten
+**Jesus Ochoa** (44, Texas) wegen der Tötung von Alex Pretti am 24.01.: zweimal Mord zweiten Grades, mit Vorsatz und ohne
+Vorsatz bei einer Körperverletzung mit der Schusswaffe, jeweils bis zu 40 Jahre Haft; ein landesweiter Haftbefehl ist
+erlassen ([Anklageschrift](https://kstp.com/wp-content/uploads/2026/12/MCRO_27-CR-26-32816_Complaint-Warrant_2026-12-15_20261215133043.pdf)).
+Die Anklage legt Bodycams und Passantenvideos sekundengenau übereinander: Ochoa schoss aus nächster Nähe in Prettis Rücken,
+als ein anderer Beamter ihm die Waffe schon abgenommen hatte und Pretti kniete, Handy und Brille in den Händen. Zehn Schüsse
+in etwa fünf Sekunden, acht von Ochoa. Jeder beteiligte Beamte trug eine Bodycam, nur Ochoa nicht. Ochoa selbst nannte die
+Menschen vor Ort im Verhör *„agitators“*, wenn nicht *„insurrectionists“*, und begründete die Schüsse mit einer Bewegung
+Prettis zum Hosenbund. Zwei der fünf zitierten Beamten sahen in Pretti keine Bedrohung. Nach MPR ist es die erste
+Mordanklage gegen einen Beamten für eine Tötung im Dienst während der verschärften Einsätze dieses Jahres und die dritte
+Anklage gegen einen Bundesbeamten aus Operation Metro Surge
+([MPR, 15.12.](https://www.mprnews.org/story/2026/12/15/border-patrol-agent-charged-with-murder-in-alex-pretti-killing-during-minnesota-ice-surge)).
+Der zweite Schütze, Raymundo Gutierrez, ist nicht angeklagt; der Bund gab Ochoas Aussage heraus, die von Gutierrez nicht.
+Das Heimatschutzministerium nennt die Anklage *„politically motivated retaliation“*, das Justizministerium sieht die
+Zuständigkeit beim Bund und führt eine eigene Bürgerrechtsermittlung. Hürden sind die Auslieferung aus Texas (Gouverneur
+Abbott verweigerte sie im Fall Castro; seine Nachfolgerin tritt am 19.01. an) und die Verlegung vor ein Bundesgericht, wo
+Ochoa Immunität geltend machen kann ([AP, 16.12.](https://apnews.com/article/immigration-minnesota-alex-pretti-shooting-ochoa-2a70a338427a301266a969fabf0edb7a)).
+Begnadigen kann der Präsident nicht, weil nach Staatsrecht angeklagt ist. Ausführlich:
+[[Koschi Politik — Anklage im Fall Alex Pretti]].
+
+*Korrektur:* In der Falltabelle unter „Muster“ stand bei Pretti „Bodycam: nein“. Laut Anklage trugen alle Beamten eine außer
+dem Schützen; die Zeile ist berichtigt.
+
+**Deutung:** Der Befund „bisher null strafrechtliche Konsequenz“ hat seinen ersten Gegenfall bei einem Toten, elf Monate
+danach. Die Konsequenz kommt von einem Bundesstaat, nicht aus Washington, und sie stützt sich
+neben Passantenvideos auf die Kameras der eigenen Kollegen, die der Bund erst nach einer Klage Minnesotas herausgab. Das ist eine Bremse, die greift, und sie greift genau an der Stelle, die die These offen ließ: Sie
+trifft einen Einzelnen, nicht die Richtung des Vollzugs. An den Bedingungen der Spur (Haftzahlen, Profiling vor Gericht,
+due process) ändert die Anklage nichts; die Konfidenz bleibt darum.
+
+**Gegenbeobachtung (Pflicht):** **(1)** Die These sagt, die Bremsen verlangsamten nur. Hält eine Mordanklage gegen einen
+Bundesbeamten vor einem Bundesgericht, ist sie eine Grenze für jeden, der künftig im Dienst schießt, und damit eine Bremse,
+die mehr trifft als das Tempo. **(2)** Die Beweise
+lieferte zu einem Teil der Bund selbst, im Juli, nach der Klage Minnesotas; die Behörde hat also nicht alles zurückgehalten.
+**(3)** Die Unschuldsvermutung gilt; Ochoa hat eine eigene Darstellung, und über Immunität entscheidet ein Richter. Wer die
+Anklage schon als Bestätigung liest, nimmt ein Urteil vorweg.
+
+**Für den nächsten Sweep:** ob Ochoa sich stellt oder festgenommen wird, Abbotts Entscheidung über eine Auslieferung, das
+erste Urteil über die Verlegung im Fall Gregory Morgan, ob Gutierrez angeklagt wird.
 
 ### 2026-12-03 — Der eigene Generalinspekteur: Ausbildung um 45 % gekürzt (Konfidenz 78 % → 78 %)
 
@@ -1071,7 +1112,7 @@ Trägt er irgendwann eine eigene These mit eigener Falsifikation, wird er zur ei
 | 15.03.2025 | South Padre Island, TX | Ruben Ray Martinez | **US-Bürger** | — (Polizei-Assist) | **ja — widerlegt Version** | „wollte Agenten überfahren" / Notwehr |
 | 12.09.2025 | Franklin Park, IL | Silverio Villegas González | Koch, Vater | Verkehrsstopp | **ja — widerlegt Version** | „Agent mitgeschleift" / Notwehr |
 | 07.01.2026 | Minneapolis | Renée Good | US-Bürgerin | — | nein | „Fahrzeug als Waffe" / Notwehr |
-| 24.01.2026 | Minneapolis | Alex Pretti | US-Bürger | — | nein | „domestic terrorist“ / bewaffnet — Pretti war zu Fuß, die Regierung berief sich auf seine Pistole (mit Waffenschein); Videos zeigen sie nicht gezogen *(korrigiert 16.11.2026: hier stand „Fahrzeug als Waffe“ → [[Spuren/ICE-ist-die-Wuerde-des-Menschen-antastbar|ICE-Spur]])* |
+| 24.01.2026 | Minneapolis | Alex Pretti | US-Bürger | — | ja, alle Beamten außer dem Schützen *(korrigiert 17.12.2026 nach der Anklageschrift; vorher „nein“)* | „domestic terrorist“ / bewaffnet — Pretti war zu Fuß, die Regierung berief sich auf seine Pistole (mit Waffenschein); Videos zeigen sie nicht gezogen *(korrigiert 16.11.2026: hier stand „Fahrzeug als Waffe“ → [[Spuren/ICE-ist-die-Wuerde-des-Menschen-antastbar|ICE-Spur]])* |
 | 07.07.2026 | Houston | Lorenzo Salgado | 35 J. im Land, U-Visa-Verfahren | **nein** (Van-Verwechslung) | nein | „Fahrzeug als Waffe" / Notwehr |
 | 13.07.2026 | Biddeford, Maine | Johan Sebastián Durán Guerrero | arbeitsberechtigt, SSN | **nein** (DHS räumt es ein) | nein | **„öffentliche Sicherheit"** |
 | 20.09.2026 | Austin, TX | Wilber Rafael Garces Perez *(überlebt, Kugel nahe der Wirbelsäule)* | CBP One 2024, Asylbewerber mit Arbeitserlaubnis, Abschiebebescheid in Abwesenheit | ja | ungeklärt (ICE schweigt) | **keine Begründung** — nur „unter Biden illegal eingereist" |
@@ -1104,6 +1145,10 @@ Trägt er irgendwann eine eigene These mit eigener Falsifikation, wird er zur ei
    Beamten — und zugleich wandert die Aufklärung nach innen: Den Schuss von Austin untersucht HSI, eine
    Abteilung von ICE, das FBI assistiert nur. Wer die Behördenversion prüft, ist damit an die Behörde
    zurückgegeben.)*
+   *(Fortgeschrieben 17.12.2026: Am 15.12. erhob Hennepin County Mordanklage gegen den Border-Patrol-Agenten Jesus Ochoa
+   im Fall Pretti, die erste für eine Tötung im Dienst. Sie stützt sich auf Passantenvideos und die Bodycams der übrigen
+   Beamten, die der Bund im Juli herausgab; über den zweiten Schützen will Moriarty erst entscheiden, wenn sie seine Aussage
+   prüfen kann, die der Bund zurückhält.)*
 6. **Die Gegen-Erzählung über das Opfer** *(ergänzt 19.07.2026)*. Wenn die Notwehr-Version zerfällt
    (Houston: das „Rammen" ist aus der offiziellen Darstellung verschwunden), wird das Opfer
    nachträglich umgedeutet — Drogen-Frame vor jedem Laborergebnis. Die Rechtfertigung wandert von

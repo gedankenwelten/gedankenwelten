@@ -236,6 +236,10 @@ diesen Wegen: Wahl, Los, Räte.
 
 Die Monate vor dem Wahlsieg von innen: Plenen mit Handzeichen, Märsche, der 15. März, der Hunger am Morgen danach, und Ordner, die ihre Westen ausziehen, bevor die Gewalt kommt.
 
+### → [[Koschi Politik — Anklage im Fall Alex Pretti]]
+
+Eine Folge der Schüsse in Minneapolis, die weder von der Straße noch aus dem Kongress kam: elf Monate danach die Mordanklage einer Staatsanwaltschaft gegen einen der Schützen (unsere Einordnung). Und in seiner Aussage unterscheidet der Angeklagte zwischen dem friedlichen Protestierenden auf dem Gehweg und den *„agitators“* mit Schutzbrille.
+
 ---
 
 ## Weiterdenken

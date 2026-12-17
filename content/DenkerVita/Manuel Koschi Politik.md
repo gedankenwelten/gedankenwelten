@@ -129,6 +129,7 @@ Darum dienen seine Folgen in den Gedankenwelten oft als erster Hinweis. Die [[Sp
 - [[Koschi Politik — ICE erschiesst Lorenzo Salgado|ICE erschießt Lorenzo Salgado]] (10.07.2026)
 - [[Koschi Politik — ICE erschiesst Joan Sebastian Guerrero|ICE erschießt Joan Sebastián Guerrero]] (15.07.2026)
 - [[Koschi Politik — ICE setzt neue Rekorde|ICE setzt neue Rekorde]] (28.08.2026)
+- [[Koschi Politik — Anklage im Fall Alex Pretti|Mordanklage im Fall Alex Pretti]] (17.12.2026)
 - [[Koshi Politik — ICE, Palantir und der Überwachungsstaat|ICE, Palantir und der Überwachungsstaat]]
 - [[Koshi Politik — ICE-Anhörung im Kongress|ICE-Anhörung im Kongress]]
 - [[Koshi Politik — ICE Whistleblower packt aus|ICE-Whistleblower packt aus]]

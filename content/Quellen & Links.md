@@ -6861,3 +6861,12 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Notiz** | [[Zeitgeist/auslandsjournal — Handicap Trump]] |
 | **Transkript** | `Gedankenwelten/Transkripte/G20Miami_TrumpEffekt86_Transkript.txt` (Sprecherzuordnung: `G20Miami_TrumpEffekt86_Sprecher.txt`) |
 | **Kanal** | [ZDFheute Nachrichten (YouTube)](https://www.youtube.com/@ZDFheute) · [zdfheute.de](https://www.zdfheute.de/) |
+
+## Koschi Politik / Anklage im Fall Alex Pretti
+
+| | |
+|---|---|
+| **Vortrag / Video** | [ENDLICH! ICE Mörder für den Mord an Alex Pretti angeklagt!](https://www.youtube.com/watch?v=Uh5oePn7CWo) (Koschi Politik, 16.12.2026) |
+| **Primärquelle** | [Anklageschrift *State of Minnesota v. Jesus Ochoa*, 15.12.2026 (PDF bei KSTP)](https://kstp.com/wp-content/uploads/2026/12/MCRO_27-CR-26-32816_Complaint-Warrant_2026-12-15_20261215133043.pdf) · [Pressekonferenz Hennepin County (MPR)](https://www.youtube.com/watch?v=Mp28X8UqQaM) |
+| **Notiz** | [[Koschi Politik — Anklage im Fall Alex Pretti]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Koschi_Pretti_Anklage_Transkript.txt` |

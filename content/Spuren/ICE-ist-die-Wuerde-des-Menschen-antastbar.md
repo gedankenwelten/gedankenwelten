@@ -268,8 +268,9 @@ wo Zeugen etwas anderes sagen.*
 Ein staatliches Register gibt es nicht. The Trace zählt bis September 2026 **32 Schussabgaben** durch
 Einwanderungsbeamte im Inland, **9 Getötete und 15 Verletzte** ([Datensatz](https://datahub.thetrace.org/dataset/federal-immigration-agent-shootings/)).
 Von 27 Inlandsfällen ist die Behördenversion in **neun** durch Video, Anklagebehörde oder Gericht widerlegt oder nicht
-haltbar. Die Formel ist fast immer dieselbe: „weaponized vehicle“, „rammed“. **In keinem Todesfall ist bis heute ein
-Beamter angeklagt.**
+haltbar. Die Formel ist fast immer dieselbe: „weaponized vehicle“, „rammed“. **In keinem Todesfall war bis Mitte Dezember
+ein Beamter angeklagt.** *(Fortgeschrieben 17.12.2026: Am 15.12. erhob Hennepin County Mordanklage gegen den
+Border-Patrol-Agenten Jesus Ochoa im Fall Alex Pretti, die erste in einem Todesfall → [[Koschi Politik — Anklage im Fall Alex Pretti]].)*
 
 | Datum | Ort | Mensch | Behörde sagte | Was sich zeigte | Status |
 |---|---|---|---|---|---|
@@ -282,8 +283,8 @@ Beamter angeklagt.**
 | 30.10.2025 | Ontario, CA | **Carlos Jimenez**, US-Bürger, warnte vor Kindern an der Bushaltestelle | wollte Beamte treffen | Anwälte: Wendemanöver ([ABC7](https://abc7.com/post/attorney-ontario-man-shot-ice-agent-disputes-claim-client-tried-assault-officers/18144328/)) | offen |
 | 31.12.2025 | Los Angeles, Northridge | **Keith Porter Jr.**, 43 † | dienstfreier ICE-Beamter; „active shooter“ | Familie bestreitet; Antrag auf unabhängige Untersuchung ([Reuters](https://www.reuters.com/legal/litigation/independent-probe-sought-fatal-shooting-los-angeles-man-by-off-duty-ice-agent-2026-02-04/)) | offen |
 | 07.01.2026 | Minneapolis | **Renée Good**, 37, US-Bürgerin † | „act of domestic terrorism“ | Video zweideutig; Bundesstaatsanwälte hielten den Schuss mehrheitlich für ungerechtfertigt, die Bürgerrechtsabteilung verweigerte die Ermittlung ([CNN](https://www.cnn.com/2026/07/22/politics/jake-tapper-minnesota-immigration-shootings)) | umstritten, keine Anklage |
-| 14.01.2026 | Minneapolis | **Julio César Sosa-Celis**, Schuss ins Bein | „ambushed“ mit Schaufel und Besen | Einschussloch in der Haustür; Anklagen gegen die Männer fallengelassen; Schütze **Christian Castro** angeklagt, der einzige Fall ([ProPublica](https://www.propublica.org/article/doj-blocks-charges-ice-agent-minneapolis-julio-cesar-sosa-celis)) | widerlegt |
-| 24.01.2026 | Minneapolis | **Alex Pretti**, 37, Intensivpfleger, US-Bürger † | „domestic terrorist“, „assassin“ | Videos: Handy in der Hand, Waffe schon abgenommen, Schüsse nach Reglosigkeit ([NYT](https://www.nytimes.com/2026/01/24/us/minneapolis-shooting-federal-agents-video.html)) | widerlegt, keine Anklage |
+| 14.01.2026 | Minneapolis | **Julio César Sosa-Celis**, Schuss ins Bein | „ambushed“ mit Schaufel und Besen | Einschussloch in der Haustür; Anklagen gegen die Männer fallengelassen; Schütze **Christian Castro** angeklagt, bis zur Anklage gegen Jesus Ochoa am 15.12.2026 der einzige angeklagte Schütze ([ProPublica](https://www.propublica.org/article/doj-blocks-charges-ice-agent-minneapolis-julio-cesar-sosa-celis)) | widerlegt |
+| 24.01.2026 | Minneapolis | **Alex Pretti**, 37, Intensivpfleger, US-Bürger † | „domestic terrorist“, „assassin“ | Videos: Handy in der Hand, Waffe schon abgenommen, Schüsse nach Reglosigkeit ([NYT](https://www.nytimes.com/2026/01/24/us/minneapolis-shooting-federal-agents-video.html)) | widerlegt; Mordanklage gegen den Schützen Jesus Ochoa am 15.12.2026 ([Anklageschrift](https://kstp.com/wp-content/uploads/2026/12/MCRO_27-CR-26-32816_Complaint-Warrant_2026-12-15_20261215133043.pdf)), der zweite Schütze nicht angeklagt |
 | 01.07.2026 | Harrisburg, PA | Fahrer, unverletzt | Rammversuch | Video zeigt Umfahren, kein Rammen ([PennLive](https://www.pennlive.com/crime/2026/07/watch-video-contradicts-ice-account-of-why-agent-opened-fire-in-harrisburg-neighborhood.html)) | widerlegt |
 | 07.07.2026 | Houston | **Lorenzo Salgado Araujo**, 35 J. im Land † | Rammen, dann Drogen-Frame | drei Zeugen widersprechen; nicht die Zielperson | umstritten |
 | 13.07.2026 | Biddeford, ME | **Johan Sebastián Durán Guerrero**, 26 † | „öffentliche Sicherheit“ | nicht die Zielperson (DHS räumt ein); Schütze mit Gewaltvorgeschichte | offen |
