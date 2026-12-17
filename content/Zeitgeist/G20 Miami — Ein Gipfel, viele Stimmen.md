@@ -164,7 +164,7 @@ Der Gipfel, dessen Tagesordnung die Ukraine nicht vorsah, hatte kaum ein anderes
 
 ### Luiz Inácio Lula da Silva
 
-*Brasilien* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Luiz Inácio Lula da Silva|Im Wortlaut]]
+*Brasilien* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Luiz Inácio Lula da Silva|Im Wortlaut]] · [[DenkerVita/Luiz Inacio Lula da Silva|Vita]]
 
 > „Die neoliberale Globalisierung ist gescheitert, aber der Unilateralismus ist nicht die Alternative.“ [▶ 48:31](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=2911)
 >
@@ -172,7 +172,7 @@ Der Gipfel, dessen Tagesordnung die Ukraine nicht vorsah, hatte kaum ein anderes
 
 ### Claudia Sheinbaum
 
-*Mexiko* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Claudia Sheinbaum|Im Wortlaut]]
+*Mexiko* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Claudia Sheinbaum|Im Wortlaut]] · [[DenkerVita/Claudia Sheinbaum|Vita]]
 
 > „Souveränität bedeutet, dass jedes Volk das Recht hat, selbst über sein Schicksal zu entscheiden, und dass es seinen eigenen Weg gehen darf.“ [▶ 50:04](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=3004)
 >
@@ -204,7 +204,7 @@ Der Gipfel, dessen Tagesordnung die Ukraine nicht vorsah, hatte kaum ein anderes
 
 ### Carlos Cuerpo
 
-*Spanien, Erster Vizepremier* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Carlos Cuerpo|Im Wortlaut]]
+*Spanien, Erster Vizepremier* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Carlos Cuerpo|Im Wortlaut]] · [[DenkerVita/Carlos Cuerpo|Vita]]
 
 > „Wohlstand ist eigentlich das, was entsteht, wenn Wachstum gerecht verteilt wird.“ [▶ 1:06:07](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=3967)
 >
@@ -212,7 +212,7 @@ Der Gipfel, dessen Tagesordnung die Ukraine nicht vorsah, hatte kaum ein anderes
 
 ### Rob Jetten
 
-*Niederlande* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Rob Jetten|Im Wortlaut]]
+*Niederlande* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Rob Jetten|Im Wortlaut]] · [[DenkerVita/Rob Jetten|Vita]]
 
 > „Und Russland könnte diesen Krieg heute beenden, und wir fordern Russland auf, ernsthafte Verhandlungen aufzunehmen, um die Zerstörung und das Töten zu beenden.“ [▶ 1:11:26](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=4286)
 >
@@ -380,7 +380,7 @@ Der Gipfel, dessen Tagesordnung die Ukraine nicht vorsah, hatte kaum ein anderes
 
 ### Javier Milei
 
-*Argentinien* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Javier Milei|Im Wortlaut]]
+*Argentinien* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Javier Milei|Im Wortlaut]] · [[DenkerVita/Javier Milei|Vita]]
 
 > „Wir können uns um die Kerzenmacher kümmern, oder wir können das Licht anschalten.“ [▶ 27:24](https://www.youtube.com/watch?v=9iAaT7uyQ-g&t=1644)
 >
@@ -744,13 +744,13 @@ Putin und Lawrow beriefen sich in Doral auf die Erklärung, die Xi, Putin und Tr
 | [[#Andy Burnham\|Andy Burnham]] | Vereinigtes Königreich | [[DenkerVita/Andy Burnham\|Vita]] |
 | [[#Sanae Takaichi\|Sanae Takaichi]] | Japan | *(folgt)* |
 | [[#Wladimir Putin\|Wladimir Putin]] | Russland, per Video | [[DenkerVita/Wladimir Putin\|Vita]] |
-| [[#Luiz Inácio Lula da Silva\|Luiz Inácio Lula da Silva]] | Brasilien | *(folgt)* |
-| [[#Claudia Sheinbaum\|Claudia Sheinbaum]] | Mexiko | *(folgt)* |
+| [[#Luiz Inácio Lula da Silva\|Luiz Inácio Lula da Silva]] | Brasilien | [[DenkerVita/Luiz Inacio Lula da Silva\|Vita]] |
+| [[#Claudia Sheinbaum\|Claudia Sheinbaum]] | Mexiko | [[DenkerVita/Claudia Sheinbaum\|Vita]] |
 | [[#Lee Jae-myung\|Lee Jae-myung]] | Südkorea | *(folgt)* |
 | [[#Tô Lâm\|Tô Lâm]] | Vietnam | *(folgt)* |
 | [[#Ilham Alijew\|Ilham Alijew]] | Aserbaidschan | *(folgt)* |
-| [[#Carlos Cuerpo\|Carlos Cuerpo]] | Spanien, Erster Vizepremier | *(folgt)* |
-| [[#Rob Jetten\|Rob Jetten]] | Niederlande | *(folgt)* |
+| [[#Carlos Cuerpo\|Carlos Cuerpo]] | Spanien, Erster Vizepremier | [[DenkerVita/Carlos Cuerpo\|Vita]] |
+| [[#Rob Jetten\|Rob Jetten]] | Niederlande | [[DenkerVita/Rob Jetten\|Vita]] |
 | [[#Lawrence Wong\|Lawrence Wong]] | Singapur | *(folgt)* |
 | [[#Alexander Stubb\|Alexander Stubb]] | Finnland | [[DenkerVita/Alexander Stubb\|Vita]] |
 | [[#William Ruto\|William Ruto]] | Kenia | *(folgt)* |
@@ -771,7 +771,7 @@ Putin und Lawrow beriefen sich in Doral auf die Erklärung, die Xi, Putin und Tr
 | [[#Nikol Paschinjan\|Nikol Paschinjan]] | Armenien | *(folgt)* |
 | [[#Mohammed bin Abdulrahman Al Thani\|Mohammed bin Abdulrahman Al Thani]] | Katar | *(folgt)* |
 | [[#Prabowo Subianto\|Prabowo Subianto]] | Indonesien | *(folgt)* |
-| [[#Javier Milei\|Javier Milei]] | Argentinien | *(folgt)* |
+| [[#Javier Milei\|Javier Milei]] | Argentinien | [[DenkerVita/Javier Milei\|Vita]] |
 | [[#Karol Nawrocki\|Karol Nawrocki]] | Polen | [[DenkerVita/Karol Nawrocki\|Vita]] |
 | [[#Emmanuel Macron\|Emmanuel Macron]] | Frankreich | [[DenkerVita/Emmanuel Macron\|Vita]] |
 | [[#Friedrich Merz\|Friedrich Merz]] | Deutschland | [[DenkerVita/Friedrich Merz\|Vita]] |

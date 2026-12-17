@@ -1862,3 +1862,18 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Karol Nawrocki
 **Status:** ✓ Vollanalyse → [[DenkerVita/Karol Nawrocki]]
+
+## Luiz Inácio Lula da Silva
+**Status:** ✓ Vollanalyse → [[DenkerVita/Luiz Inacio Lula da Silva]]
+
+## Claudia Sheinbaum
+**Status:** ✓ Vollanalyse → [[DenkerVita/Claudia Sheinbaum]]
+
+## Javier Milei
+**Status:** ✓ Vollanalyse → [[DenkerVita/Javier Milei]]
+
+## Rob Jetten
+**Status:** ✓ Vollanalyse → [[DenkerVita/Rob Jetten]]
+
+## Carlos Cuerpo
+**Status:** ✓ Vollanalyse → [[DenkerVita/Carlos Cuerpo]]
