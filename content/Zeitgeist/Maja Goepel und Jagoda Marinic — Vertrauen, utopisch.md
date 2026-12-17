@@ -492,6 +492,10 @@ Uwe Krüger und Juliane Schreiber streiten 2017 über dieselbe Frage: Kann man e
 
 Bogner saß auf dem Grazer Podium vom Januar 2024, auf dem Bude von der Expertenrunde erzählte; seine Epistemisierungs-These ist die Analyse dazu: Wer Wertfragen als Wissensfragen verkündet, verbraucht das Vertrauen, das er braucht.
 
+### → [[Frauke Brosius-Gersdorf und Michel Friedman — Respekt|Brosius-Gersdorf und Friedman — Respekt]]
+
+Friedman erneuert im Jüdischen Museum seine Forderung, Bildung dürfe kein Zufall sein; Frauke Brosius-Gersdorf will dafür einen Förderauftrag ins Grundgesetz schreiben.
+
 ---
 
 ## Weiterdenken

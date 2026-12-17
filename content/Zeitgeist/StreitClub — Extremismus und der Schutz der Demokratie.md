@@ -431,6 +431,10 @@ Was Quent im September für eine AfD-Landesregierung beschrieb, beginnt am 8. De
 
 Die Forscherin hinter Deitelhoffs sechs Punkten erklärt ihre Studie hier selbst. Beim Prüfverfahren widerspricht sie Quent: Wer den Institutionen misstraut, den überzeuge auch deren Urteil nicht.
 
+### → [[Frauke Brosius-Gersdorf und Michel Friedman — Respekt|Brosius-Gersdorf und Friedman — Respekt]]
+
+Eine Woche nach der Wahl Siegmunds vertritt Friedman im Jüdischen Museum dieselbe Linie zum Parteiverbot gegen eine Verfassungsrechtlerin, die zuerst die Hürden prüft und ein Scheitern fürchtet.
+
 ---
 
 ## Weiterdenken

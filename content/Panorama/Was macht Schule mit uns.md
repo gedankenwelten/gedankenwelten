@@ -368,6 +368,10 @@ Was nach der Schule kommt: Alma ist inklusiv zur Schule gegangen, und ihre Inklu
 
 Ein Zeugnis der 5a schreibt als Benehmen auf, was eine Mutter Jahrzehnte später in ADHS-Fragebögen wiedererkennt, eine Lehrerin schickt einen verträumten Jungen zum Ohrenarzt. Max nennt Scham das Grundgefühl, das ihn begleitet, weil man hundertmal gehörte Sätze irgendwann auf sich bezieht.
 
+### → [[Frauke Brosius-Gersdorf und Michel Friedman — Respekt|Brosius-Gersdorf und Friedman — Respekt]]
+
+Frauke Brosius-Gersdorf nennt die Abhängigkeit der Bildung von der Herkunft eine himmelschreiende Ungerechtigkeit und verteidigt die Schulpflicht als Ort der Begegnung.
+
 ---
 
 ## Weiterdenken

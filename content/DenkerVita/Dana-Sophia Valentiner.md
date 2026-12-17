@@ -59,6 +59,7 @@ Valentiner steht für eine grundrechtssensible, gleichstellungsorientierte Recht
 - [[DenkerVita/Joerg Baberowski|Jörg Baberowski]] — Im Panorama über die Demokratie stehen beide an derselben Frage, wer zum Demos gehört. Baberowski betont, Selbstregierung brauche ein definiertes Staatsvolk und Grenzen. Das Gutachten zeigt die andere Seite desselben Begriffs: Das Staatsvolk des Grundgesetzes sortiert nicht nach Herkunft, und genau das schützt Eingebürgerte vor dem ethnischen Volksbegriff der AfD.
 
 - [[DenkerVita/Georgine Kellermann|Georgine Kellermann]] — Auf der re:publica 2024 dankt Kellermann dem Juristinnenbund, dessen Vizepräsidentin Valentiner bis 2023 war. Das Selbstbestimmungsgesetz, das Valentiner kommentiert, nennt sie wichtig, tragen soll sie aber eine Gesellschaft, kein Gesetz allein.
+- [[DenkerVita/Frauke Brosius-Gersdorf|Frauke Brosius-Gersdorf]] — Die zurückhaltendere Juristin in der Verbotsfrage: Ob die Verstöße das Gesamtbild der Partei prägen, hält sie für den schwierigen Kern.
 
 ## Gedankenwelten-Notes
 - [[Zeitgeist/Valentiner und Moini - GFF-Gutachten AfD verfassungswidrig]]

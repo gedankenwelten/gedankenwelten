@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*422 Notes — automatisch generiert · nach Thema sortiert*
+*423 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -120,6 +120,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Robert Misik, Antonie Rietzschel, Saskia Esken — Erziehung zur Grausamkeit|Erziehung zur Grausamkeit]] — Was wird aus einem Menschen, der zehn Jahre lang mit Wut gefüttert wird? Robert Misik beschreibt Lehrjahre der Unbarmherzigkeit, Antonie Rietzschel hält ihr Dorf dagegen.
 - [[Zeitgeist/Eva von Redecker — Über den neuen Faschismus (Jung & Naiv 811)|Eva von Redecker — Über den neuen Faschismus (Jung & Naiv 811)]] — Für Eva von Redecker verteidigt der Faschismus einen Phantombesitz gegen einen erfundenen Plünderer. Mit Tilo Jung prüft sie die Definition an Yarvin, dem Großen Austausch und dem Iran-Krieg.
 - [[Zeitgeist/Evan Osnos — Megayachten und die Seele der Ultrareichen|Evan Osnos — Megayachten und die Seele der Ultrareichen]] — Mark Zuckerberg lebt seit seinem 18. Lebensjahr in einer Welt, die er selbst gebaut hat. Evan Osnos über Ultrareiche ohne Reibung, die wissen, wohin Ungleichheit führt, und Bunker bauen.
+- [[Zeitgeist/Frauke Brosius-Gersdorf und Michel Friedman — Respekt|Frauke Brosius-Gersdorf und Michel Friedman — Respekt]] — Eine Woche nach der Wahl des ersten AfD-Ministerpräsidenten streiten eine Verfassungsrechtlerin und ein Publizist darüber, was Respekt verlangt: vor der Würde, vor dem Amt, vor dem Gegner.
 - [[Zeitgeist/FRONTLINE — Bannons War|FRONTLINE — Bannon’s War]] — Ein Arbeitersohn, der den Glauben an die Institutionen verlor und beschloss, sie einzureißen. FRONTLINE zeigt Bannons Weg, der Guardian, wie weit sein Netz in Europa trug.
 - [[Zeitgeist/Gehring und Giessmann — Digitale Unabhaengigkeit und monetaere Souveraenitaet|Gehring & Gießmann — Digitale Unabhängigkeit und monetäre Souveränität]] — Vor einem Jahr ging es darum, was Bürger von digitalem Bargeld erwarten, heute geht es darum, wem die Schienen unter dem Geld gehören. Petra Gehring und Sebastian Gießmann über Wero, die Eurocard und den digitalen Euro.
 - [[Zeitgeist/Gesine Schwan — Macht NEU DENKEN|Gesine Schwan — Macht NEU DENKEN]] — Macht kann sich gegen andere durchsetzen oder mit ihnen gestalten. Gesine Schwan setzt gegen die Narzissten an der Spitze auf eine demokratische Kultur, die man im eigenen Ort erleben kann.

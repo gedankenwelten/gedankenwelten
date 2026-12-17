@@ -2,7 +2,7 @@
 title: "Wer macht die Meinung?"
 date: 2026-10-15
 erstellt: 2026-10-15
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-17
 description: "Lenkt jemand die öffentliche Meinung, oder lenkt die Routine? Sechs offene Fragen zu Redaktionen, Besitzern, Plattformen, Staaten und Unterhaltung, und dazu, wann Misstrauen gegen Medien wach hält und wann es blind macht."
 raetsel: "Das Band läuft aus der Presse in tausend Hände. Wo fängt der Satz an?"
 panorama-art: wachsend
@@ -114,8 +114,11 @@ In Deutschland misst der Medienvielfaltsmonitor der Landesmedienanstalten, wer w
 
 Auch eine Öffentlichkeit ohne Besitzer konzentriert sich. Von gut 136.000 Twitter-Nutzern, die 2022 zu Mastodon wechselten, landeten 96 Prozent auf dem größten Viertel der Instanzen ([He u. a. 2023](https://doi.org/10.1145/3618257.3624819), begutachtetes Konferenzpaper). Wo Ehrenamtliche die Server betreiben, fallen sie oft aus; jede neunte Instanz war in einer frühen Messung mehr als die Hälfte der Zeit nicht erreichbar ([Raman u. a. 2019](https://doi.org/10.1145/3355369.3355572), Messstudie). Wer die Alternative tragen soll, ist auch rechtlich offen: Dem Betreiber von Mastodon entzog das Finanzamt 2024 die Gemeinnützigkeit ([Mastodon-Blog, April 2024](https://blog.joinmastodon.org/2024/04/mastodon-forms-new-u.s.-non-profit/)).
 
+Ob mehr Gegenmeinung im Feed hilft, ist fraglich. Republikaner, die einen Monat lang einem Bot mit liberalen Botschaften folgten, wurden deutlich konservativer ([Bail u. a. 2018](https://doi.org/10.1073/pnas.1804840115), Feldexperiment). Gewirkt hat dagegen das Ranking: Als Forscher auf X im Wahlkampf 2024 Beiträge mit Feindseligkeit gegen die andere Partei herab- oder heraufstuften, verschob sich die Abneigung um gut zwei Punkte auf einer Skala bis hundert ([Piccardi u. a. 2025](https://doi.org/10.1126/science.adu5584), präregistriertes Feldexperiment).
+
 **Die Stimmen**
 
+- **[[Frauke Brosius-Gersdorf und Michel Friedman — Respekt#Gerücht gegen Vernunft|Frauke Brosius-Gersdorf]]:** Gegen Falschbehauptungen ist der Einzelne machtlos, der Staat muss die Plattformen stärker regulieren; ob er „für Vielfalt im Feed“ sorgen soll, hält sie für heikel und ist noch unentschieden.
 - **[[Martin Andree - Monopole zerstoeren unsere Demokratie#Die Neutralitätslüge — Plattformen verstärken die Ränder und dimmen die Mitte|Martin Andree]]:** Plattformen filtern, verstärken und dimmen, nennen sich aber neutrale Vermittler; ihre Monopole beruhen auf Rechtsprivilegien, die man abschaffen kann.
 - **[[Thomas Laschyk — Vermoegenssteuer gegen Fake News#Wem die Zeitung gehört|Thomas Laschyk]]:** Am Anfang fast jeder Medienmacht steht ein großes Vermögen mit Agenda: „Man kann sie auch einfach geschenkt bekommen.“
 - **[[Gilda con Arne — Rechte Milliardaere kaufen Medien#USA Ellison, Bezos und das schrumpfende kritische Mediensystem|Gilda Sahebi und Arne Semsrott]]:** Milliardäre kaufen Medien als Verlustgeschäft; das Produkt ist die Politik.
@@ -245,6 +248,7 @@ Politisch aber formt Unterhaltung. In italienischen Gemeinden, die Berlusconis M
 | 25.11.2026 | [[Zeitgeist/auslandsjournal — Trumps Buddies#Nachbesprechung\|auslandsjournal — Trumps Buddies]] | Was richtet staatliche Propaganda aus? Deutschland als Ziel (Doppelgänger, Storm-1516 laut BND, CeMAS: Wirkung „beschränkt“), der indirekte Weg über das Vertrauen (Ognyanova u. a. 2020), Allensbach/bpb 2025 als Korrelation · Stimme Eigendorf |
 | 25.11.2026 | [[Good News - Wenn du glaubst die Welt geht unter#Nachbesprechung\|Good News — Wenn du glaubst, die Welt geht unter]] | Neue Frage „Was macht die Schlagseite mit dem Leser?“: Hopwood & Schutte 2017, Holman u. a. 2014, de Hoog & Verboon 2020, McLaughlin u. a. 2024, Reuters DNR 2025/2026, Skovsgaard & Andersen 2020, Hornsey & Fielding 2016; McIntyre & Lough und Weigel-Jech aus dem Routine-Abschnitt hierher · Stimme Leppin auch in *Lenkt jemand, oder lenkt die Routine?* |
 | 13.12.2026 | [[Paul Ricoeur — Die zweite Naivitaet#Nachbesprechung|Paul Ricœur — Die zweite Naivität]] | Wann wird der Verdacht blind? (Sedgwick 2003, Latour 2004, Felski 2015, Pfänder & Altay 2025, Clayton u. a. 2020, Hoes u. a. 2024, Lyons u. a. 2024, Guess u. a. 2020, Lu u. a. 2023, Altay u. a. 2024) → *Wann wird Misstrauen blind?* |
+| 17.12.2026 | [[Frauke Brosius-Gersdorf und Michel Friedman — Respekt#Nachbesprechung\|Brosius-Gersdorf und Friedman — Respekt]] | Wer schützt die, die im Netz angegriffen werden? Vielfalt im Feed oder weniger Feindseligkeit (Bail u. a. 2018, Piccardi u. a. 2025) → *Wem gehört die Öffentlichkeit?* · RIAS 2026, Drucksache 21/9650, NetzDG-Forschung in der Note |
 
 ---
 

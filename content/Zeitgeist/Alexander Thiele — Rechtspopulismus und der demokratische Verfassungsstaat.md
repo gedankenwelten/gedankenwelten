@@ -365,6 +365,10 @@ Dieselbe Diagnose, ein anderer Schwerpunkt. Püttmann und Thiele sind sich einig
 
 Uwe Krüger zeigt die mediale Seite desselben Teilhabedefizits: Nach Bennetts Indexing bildeten die Leitmedien im Herbst 2015 den Konsens des Parlaments ab, bis der „Fischschwarm“ nach Köln in die Gegenrichtung kippte.
 
+### → [[Frauke Brosius-Gersdorf und Michel Friedman — Respekt|Brosius-Gersdorf und Friedman — Respekt]]
+
+Frauke Brosius-Gersdorf sagt seinen Satz in anderen Worten: Ein Verbot beseitige nicht die Probleme des Landes; eine nicht verbotene Partei sei gleich zu behandeln.
+
 ---
 
 ### → [[Zeitgeist/StreitClub — Extremismus und der Schutz der Demokratie|StreitClub #19 — Extremismus und der Schutz der Demokratie]]

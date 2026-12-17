@@ -526,6 +526,10 @@ Dasselbe Wort aus derselben Vorsicht: Die Historikerin spricht beim Hunger von 1
 
 Bei demselben Gastgeber kommt Ai zur entgegengesetzten Diagnose. Ai Weiwei sagt Tilo Jung, im Westen zensiere sich jeder selbst, und man dürfe alles sagen, weil niemand zuhöre; Steinke hält genau diese Klage für Weinerlichkeit und sieht die Gefahr bei Polizei, Justiz und Verfassungsschutz. Das Wort „Völkermord“ bringt Jung auch bei Ai ein; Ai nimmt es weder auf noch weist er es zurück.
 
+### → [[Frauke Brosius-Gersdorf und Michel Friedman — Respekt|Brosius-Gersdorf und Friedman — Respekt]]
+
+Die „kühle Liberale“, von der Steinke spricht, im Gespräch mit Michel Friedman: Hass ist Meinung, solange er die Würde nicht verletzt, aber auf dem Zivilweg lasse der Rechtsstaat den Einzelnen im Stich.
+
 ---
 
 ## Weiterdenken

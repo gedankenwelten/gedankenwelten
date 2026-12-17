@@ -28,6 +28,10 @@ Die Gedankenwelten (luc)
 >
 > Ob ein Gesetz 20 oder 3 Milliarden kostet, hängt an einer Wette auf den Strompreis und daran, ob man den Nutzen mitzählt. Michael Sterner rechnet nach, und das Parlament setzt sich gegen die Ministerin durch.
 
+> **17.12.** — [[Zeitgeist/Frauke Brosius-Gersdorf und Michel Friedman — Respekt|Frauke Brosius-Gersdorf und Michel Friedman — Respekt]]
+>
+> Eine Woche nach der Wahl des ersten AfD-Ministerpräsidenten streiten eine Verfassungsrechtlerin und ein Publizist darüber, was Respekt verlangt: vor der Würde, vor dem Amt, vor dem Gegner.
+
 > **16.12.** — [[Zeitgeist/Heike Kluever — Brandmauer neu denken|Heike Klüver — Brandmauer NEU DENKEN]]
 >
 > Wer die radikale Rechte regieren lässt, damit sie sich blamiert, macht sie im Schnitt nicht kleiner. Was Heike Klüvers Daten über die Brandmauer sagen, und wo sie leiser werden, als die Debatte es gern hätte.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Ein goldenes Zeitalter war angekündigt. ARTE legt Karten daneben: Wachstum fast ohne neue Stellen, ein Börsenrekord, teures Rindfleisch. Dann kam der Krieg, und die Wahl.
 
-> **14.12.** — [[Zeitgeist/Benjamin Zachariah und Lutz Raphael — Das postkoloniale Volk|Benjamin Zachariah und Lutz Raphael — Das postkoloniale Volk]]
->
-> Postkoloniales Denken, sagt Benjamin Zachariah, kehrt zu einer alten Figur zurück: dem Volk, zusammengehalten durch vererbtes Leid. Seine Streitschrift, vorgestellt von Lutz Raphael, und der Widerspruch aus dem Saal.
-
-> → *10 weitere in* [[Zeitgeist]]
+> → *11 weitere in* [[Zeitgeist]]
 
 ### Kultur
 
@@ -66,6 +66,14 @@ Die Gedankenwelten (luc)
 >
 > Vom Willen zur Tat: Woran bleibt eine Demokratie hängen, wer berät und wer entscheidet, muss sie langsam sein, was kostet ein gebrochenes Versprechen, wer bewacht die Handelnden, und mit wem fängt sie nach einer Diktatur neu an? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
 
+> **17.12.** — [[Panorama/Wer macht die Meinung|Wer macht die Meinung?]]
+>
+> Lenkt jemand die öffentliche Meinung, oder lenkt die Routine? Sechs offene Fragen zu Redaktionen, Besitzern, Plattformen, Staaten und Unterhaltung, und dazu, wann Misstrauen gegen Medien wach hält und wann es blind macht.
+
+> **17.12.** — [[Panorama/Wie kann Demokratie funktionieren|Wie kann Demokratie funktionieren?]]
+>
+> Wer entscheidet — Gewählte, Geloste oder alle? Und was hält die Mehrheit in Schranken? Sieben offene Fragen zur Bauweise der Demokratie, und die Stimmen, die sich an ihnen reiben.
+
 > **17.12.** — [[Panorama/Forschung|Forschung]]
 >
 > Wofür ist das Labor verantwortlich, wer bezahlt es, wie weit darf man ihm glauben, und was ändert die Maschine daran? Fünf offene Fragen an die Forschung und die Stimmen, die sich an ihnen reiben.
@@ -73,14 +81,6 @@ Die Gedankenwelten (luc)
 > **16.12.** — [[Panorama/NoAfD|NoAfD]]
 >
 > Was will die AfD, wenn sie vor vielen leise spricht? Fünf offene Fragen, gemessen an Wortlaut, Programm und Praxis, mit dem Mann, der in Sachsen-Anhalt ihr erster Ministerpräsident werden will.
-
-> **16.12.** — [[Panorama/Wie kann Demokratie funktionieren|Wie kann Demokratie funktionieren?]]
->
-> Wer entscheidet — Gewählte, Geloste oder alle? Und was hält die Mehrheit in Schranken? Sieben offene Fragen zur Bauweise der Demokratie, und die Stimmen, die sich an ihnen reiben.
-
-> **15.12.** — [[Panorama/Wie werden gewoehnliche Menschen zu Taetern|Wie werden gewöhnliche Menschen zu Tätern?]]
->
-> Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
 
 > → *17 weitere in* [[Panorama]]
 

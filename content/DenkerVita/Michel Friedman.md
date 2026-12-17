@@ -73,10 +73,12 @@ Schwer einzuordnen: Biographisch CDU, aber in der öffentlichen Debatte position
 
 - [[DenkerVita/Nicole Deitelhoff|Nicole Deitelhoff]] — Sie moderieren den StreitClub gemeinsam und sind sich nicht immer einig. Beim Parteiverbot verweist sie darauf, dass Polen und Ungarn ihre Regierungen abgewählt haben, er auf die Minderheiten, die bis dahin darunter litten.
 - [[DenkerVita/Gesine Schwan]] — Beide verbindet die Frage nach demokratischer Substanz jenseits institutioneller Formen
+- [[DenkerVita/Frauke Brosius-Gersdorf|Frauke Brosius-Gersdorf]] — Im Jüdischen Museum (15.12.2026) die Juristin, die seine Verbotsforderung an den Hürden misst und eine Opferrolle fürchtet, wo er sagt, nur in einer Diktatur kenne man den Ausgang vorher. Über die leise Störung im Landtag sind sie uneins, und sie schlägt vor, trotzdem hinterher ein Bier zu trinken; bei der Bildung, die die Verfassung armen Kindern verspricht, ist sie ganz bei ihm.
 
 ---
 
 ## Gedankenwelten-Notes
 
+- [[Frauke Brosius-Gersdorf und Michel Friedman — Respekt]] — Denken ohne Geländer, Jüdisches Museum Frankfurt, 15.12.2026: eine Woche nach seinem stillen Protest im Landtag von Magdeburg über Verbotsantrag, Handschlag, Hass im Netz und das Versprechen der Verfassung; „Wir haben bewusst nicht gestört und waren dabei die größte Störung“
 - [[Maja Goepel und Jagoda Marinic — Vertrauen, utopisch|Maja Göpel und Jagoda Marinić — Vertrauen, utopisch?]] — Leuphana 2024: „Vertrauen im Misstrauen“, Vertrauen ist nicht Zutrauen, und die Lehrerin, ohne die er nicht dort säße: „Es darf kein Zufall sein“
 - [[StreitClub — Europa allein zu Haus]] — Co-Moderation mit scharfen Interventionen zu Antisemitismus und EU-Demokratiedefizit (April 2026)

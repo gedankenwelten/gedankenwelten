@@ -1814,3 +1814,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Lutz Raphael
 **Status:** ✓ Vollanalyse → [[DenkerVita/Lutz Raphael]]
+
+## Frauke Brosius-Gersdorf
+**Status:** ✓ Vollanalyse → [[DenkerVita/Frauke Brosius-Gersdorf]]
