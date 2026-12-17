@@ -14,7 +14,7 @@ status: offen
 spur-art: beobachtung
 review-takt: 14-tage
 eroeffnet: 2026-10-29
-aktualisiert: 2026-12-16
+aktualisiert: 2026-12-17
 description: "Am 3. November hat Amerika seinen Kongress neu gewählt, und die Regierung hat verloren. Diese Spur stellt keine These auf. Sie schaut zu, ob die Wahl bis zur Übergabe hält und was ein Parlament tut, das wieder hinsehen darf."
 raetsel: "Das Passwort klebte am Schloss. Geöffnet hat trotzdem niemand."
 ---
@@ -43,7 +43,7 @@ raetsel: "Das Passwort klebte am Schloss. Geöffnet hat trotzdem niemand."
 
 ## Lagebild
 
-*Stand 16.12.2026. Wird bei jedem Sweep neu geschrieben, das Alte steht im Verlauf.*
+*Stand 17.12.2026. Wird bei jedem Sweep neu geschrieben, das Alte steht im Verlauf.*
 
 Die Wahl ist ausgezählt. Im Repräsentantenhaus haben die Demokraten ab Januar **260 von 435 Sitzen**, die größte Mehrheit
 einer Partei seit der Wahl von 1990; mit den beiden Stichwahlen in Louisiana am 12. Dezember, die an die Republikaner gingen,
@@ -57,8 +57,8 @@ Wahl gewonnen, wenn er selbst auf dem Stimmzettel gestanden hätte.
 
 Bis zum 3. Januar regieren die alten Mehrheiten. Das Geld für die Regierung reicht jetzt bis zum **19. März**, ohne Auflagen
 für den Iran-Krieg und ohne das zusätzliche Geld, das die Regierung für das Pentagon wollte. Das Verteidigungsgesetz steckt
-fest. Über das zweite Epstein-Gesetz muss Trump bis zum Ende des heutigen Tages entscheiden; tut er nichts, gilt es
-voraussichtlich ab morgen. Die künftige Mehrheit hat ihre Themen benannt: Begnadigungen, Korruption, Epstein. Eine Amtsenthebung
+fest. Gegen das zweite Epstein-Gesetz legte Trump am 16.12. sein Veto ein; das Repräsentantenhaus überstimmte es am 17.12. mit
+415 zu 5 Stimmen, der Senat am selben Tag mit 98 zu 1. Damit ist es Gesetz; Justizminister Blanche will es vor Gericht anfechten. Die künftige Mehrheit hat ihre Themen benannt: Begnadigungen, Korruption, Epstein. Eine Amtsenthebung
 treibt ihre Führung vorerst nicht voran. Als Nächstes schauen wir auf die letzten Abstimmungen im Senat vor Weihnachten, auf die
 Waffenruhe in der Ukraine vom 24. bis 26. Dezember und auf den **3. Januar**.
 
@@ -134,7 +134,7 @@ Keine These, aber feste Stellen, an denen hingesehen wird. Jede gilt für **beid
 | **03.11.2026** | **Wahltag** | Repräsentantenhaus (435), Senat (35), Gouverneure, Volksabstimmungen (u. a. Prop 40) |
 | November | Auszählung, Nachzählungen | knappe Rennen, Gerichtsverfahren; Endstand Senat 56 zu 44 (17.11.) |
 | November/Dezember | Zertifizierung in den Staaten, Fristen je nach Landesrecht | Alaska zertifiziert am 23.11., Berufung des Justizministeriums am 19.11. fallen gelassen; Mississippi (8.031 Stimmen Abstand, Frist 03.12.); Minnesota 1 (Nachzählung, Johnson (D) mit 317 Stimmen vorn, 08.12.); Louisiana 5 und 6 (Stichwahl 12.12., beide R). Endstand Haus 260 zu 175 |
-| bis 16.12.2026 | Epstein-Gesetz beim Präsidenten | Unterschrift oder Veto; ohne beides Gesetz ab 17.12. |
+| 16./17.12.2026 | Epstein-Gesetz: Veto und Überstimmung | Trumps Veto am 16.12. kurz vor Mitternacht; das Haus überstimmt es am 17.12. mit 415 zu 5, der Senat mit 98 zu 1; das Gesetz gilt |
 | **11.12.2026** | **Haushaltsfrist** | Überbrückung bis 19.03.2027, unterschrieben am 12.12.; keine Auflagen zum Iran-Krieg |
 | 14./15.12.2026 | G20-Gipfel in Doral | Putin kam nicht, er sprach per Video; Abschlusserklärung ohne Ukraine- und Iran-Krieg |
 | **03.01.2027, 12 Uhr** | **Neuer Kongress** | alte Mandate enden; Wahl des Speakers, Vereidigung |
@@ -305,6 +305,25 @@ den *„Bazillus“*, der *„in diesem Kulturkampf auch die Demokraten erfasst�
 ---
 
 ## Verlauf
+
+### 2026-12-17 — Das Veto, und die eigene Partei folgt nicht
+
+**Befund:** *Bis zur Übergabe.* Trump legte am 16.12. kurz vor Mitternacht sein Veto gegen das zweite Epstein-Gesetz ein, sein
+drittes der Amtszeit. Die beiden ersten hielten ([USA Today, 17.12.](https://www.usatoday.com/story/news/politics/2026/12/17/trump-epstein-files-bill-veto-explained/93275858007/)).
+Am Morgen danach überstimmte das Repräsentantenhaus es mit 415 zu 5. Nur fünf Republikaner stimmten mit ihm. Speaker Mike Johnson
+sagte, er habe von dem Veto nichts gewusst ([CNN, 17.12.](https://www.cnn.com/2026/12/17/politics/veto-override-trump-epstein-bill)).
+Es ist nach CNN erst das zweite Mal in Trumps Amtszeiten, dass das Haus ein Veto von ihm überstimmt. Wenige Stunden später folgte
+der Senat mit 98 zu 1, nur Tommy Tuberville stimmte dagegen ([New York Times, 17.12.](https://www.nytimes.com/live/2026/12/17/us/trump-epstein-files-bill-veto)). Das Gesetz gilt damit;
+Justizminister Todd Blanche kündigte an, es vor Gericht anzufechten.
+Einzelheiten zum Gesetz und zur Begründung des Vetos stehen in der [[Spuren/Epstein-und-der-Schutz-von-Eliten|Epstein-Spur]].
+
+**Deutung:** Beim Iran-Krieg und bei den Zöllen haben die Republikaner Trump nach CNN immer wieder verteidigt, beim
+Epstein-Gesetz nicht. Gegen ihn stellt sich also nicht erst die neue Mehrheit ab Januar, sondern schon die alte, in einer
+Frage, die nach CNN aus Sicht vieler Republikaner den Eindruck von Korruption in der Regierung genährt hat.
+
+**Gegenbeobachtung:** Ein Thema, bei dem fast alle gegen den Präsidenten stimmen, sagt wenig über die anderen. Das
+Verteidigungsgesetz und die Auflagen zum Iran-Krieg kommen im alten Kongress weiter nicht voran. Und dass Republikaner nach
+einer verlorenen Wahl auf Abstand gehen, kostet sie bei diesem Thema wenig.
 
 ### 2026-12-16 — Ausgezählt, und der alte Kongress räumt nur halb auf
 

@@ -12,7 +12,7 @@ status: offen
 konfidenz: 55%
 review-takt: 21-tage
 eroeffnet: 2026-06-14
-aktualisiert: 2026-12-03
+aktualisiert: 2026-12-17
 description: "Maximale Empörung, dann Stille — obwohl nichts aufgeklärt ist. Eine Spur über die Frage, ob Mächtige systematisch vor Rechenschaft geschützt werden, ohne in den Verschwörungs-Reflex zu kippen."
 ---
 
@@ -62,6 +62,54 @@ description: "Maximale Empörung, dann Stille — obwohl nichts aufgeklärt ist.
 **Kalt, wenn:** vollständige Offenlegung abgeschlossen, Rechenschaft erschöpft.
 
 ## Verlauf
+
+### 2026-12-17 — Das Veto, und der Kongress überstimmt es (Konfidenz 55 % → 55 %)
+
+**Befund:** Trump legte am **16.12.** kurz vor Mitternacht sein Veto gegen den *Epstein Files Transparency Act II* ein,
+weniger als eine Stunde vor Ablauf seiner Frist; ohne Entscheidung wäre das Gesetz in Kraft getreten. Es ist sein drittes
+Veto der zweiten Amtszeit ([NPR, 17.12.](https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein)).
+Das erste Epstein-Gesetz hatte er im November 2025 noch am selben Tag unterschrieben. In seiner Begründung an das
+Repräsentantenhaus schreibt er, das Ministerium habe über 3,5 Millionen Seiten veröffentlicht, und *„according to the
+Department's professionals, we have already released every permissible Epstein document without violating the privacy
+rights of victims“*. Das Gesetz sei *„patently UNCONSTITUTIONAL“*: Der Kongress dürfe dem Präsidenten nicht die Hoheit
+über vertrauliche Informationen der Regierung nehmen, Generalstaatsanwälte und Bezirksstaatsanwälte hätten kein
+Klagerecht vor Bundesgerichten, und Beamte, die Opfer schützten, würden mit Strafe bedroht. Außerdem schade es Opfern
+und Zeugen, weil deren Daten an fünfzig Staaten und Tausende Staatsanwälte gingen. Er nennt den Fall *„old, yesterday's
+news“*, sich selbst *„fully exonerated“* (in den Akten erwähnt wird er nach NPR wegen seiner früheren Freundschaft mit
+Epstein), verlangt *„special attention“* für Reid Hoffman, Bill und Hillary Clinton und
+Larry Summers und schreibt, die Abgeordneten hätten die *„Epstein Yips“*
+([Veto-Botschaft, Weißes Haus](https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/)).
+Die Botschaft nennt das Gesetz H.R. 185, NPR und der Gesetzestext H.R. 9694; woher die Abweichung kommt, konnten wir
+nicht klären. Ein Gesetz, das nur die Haftung der Beamten weglässt, werde er *„gladly“* unterschreiben, schreibt er.
+
+Am **17.12.** überstimmte das Repräsentantenhaus das Veto mit **415 zu 5**. Nötig sind zwei Drittel. Die fünf
+Gegenstimmen kamen von Republikanern: Andy Ogles, Tom McClintock, John Rutherford, Clay Higgins und Chuck Edwards
+([CNN, 17.12.](https://www.cnn.com/2026/12/17/politics/veto-override-trump-epstein-bill)). Der Vorsitzende des
+Kontrollausschusses, der Republikaner James Comer, nannte das Veto vorher *„a mistake“*. Mehrheitsführer John Thune sagte,
+der Senat *„will override it“* ([Politico, 17.12.](https://www.politico.com/news/2026/12/17/house-veto-override-trump-epstein-01217916)).
+Wenige Stunden später überstimmte der Senat mit **98 zu 1**. Die einzige Gegenstimme kam von Tommy Tuberville, Republikaner
+aus Alabama, der in das Amt des Gouverneurs wechselt. Es war das erste Mal, dass Senatoren zu den Epstein-Akten namentlich
+Stellung nehmen mussten; die beiden Gesetze davor gingen ohne Widerspruch durch. Damit ist das Gesetz in Kraft.
+Justizminister Todd Blanche kündigte an, es vor Gericht anzufechten ([New York Times, 17.12.](https://www.nytimes.com/live/2026/12/17/us/trump-epstein-files-bill-veto)).
+
+Im Verfahren *Phang v. Blanche* lieferte das Ministerium am **10.12.** den Bericht, den Richter Sullivan verlangt hatte: Für
+die fremdsprachigen Akten habe es *„not yet an anticipated timing for commencing publication“*, die Frage liege ohnehin
+beim Berufungsgericht. Den nächsten Bericht will es am **11.01.2027** vorlegen
+([ECF 73](https://storage.courtlistener.com/recap/gov.uscourts.dcd.291779/gov.uscourts.dcd.291779.73.0.pdf)).
+
+**Deutung:** Zum ersten Mal stellt sich der Präsident selbst gegen eine weitere Offenlegung, nicht mehr nur sein
+Ministerium mit Fristen und Anträgen. Und zum ersten Mal folgt ihm seine Partei dabei fast nicht: fünf Stimmen im Haus, eine im Senat. Für die These heißt
+das zweierlei: Der Widerstand gegen die Offenlegung sitzt jetzt sichtbar an der Spitze, und die Gegenkraft ist stärker
+als je in dieser Spur. Am Bestand der Akten ändert beides noch nichts. Ob die fremdsprachigen Akten erscheinen, ist nach
+dem Bericht vom 10.12. offener als zuvor. Das Gesetz gilt jetzt. Die Konfidenz bleibt, bis sich zeigt, ob jemand klagt, wie die angekündigte Anfechtung
+des Ministeriums ausgeht und was ein Gericht daraus macht.
+
+**Gegenbeobachtung (Pflicht):** Trumps Einwände sind zum Teil genau die vorab festgelegte Gabel „legitimer Opferschutz“, und
+das Ministerium hatte sie schon am 02.12. erhoben. Der Einwand zum Klagerecht ist eine echte Rechtsfrage. Wenn ein Gericht
+ihn bestätigt, scheitert das Gesetz an der Verfassung und nicht an einem Elitenschild. Dass ein Präsident ein Gesetz
+blockiert, das ihn selbst betrifft, ist für sich noch kein Beleg für Schutz von Eliten: Er beruft sich auf die Rechte seines
+Amts, und so hätte auch ein anderer Präsident argumentieren können. Und die Abstimmung zeigt das Gegenteil des Musters, das
+die Spur beschreibt: Die Aufmerksamkeit verebbt nicht, sie zwingt fast den ganzen Kongress gegen den eigenen Präsidenten.
 
 ### 2026-12-03 — Das zweite Gesetz: einstimmig, und jetzt beim Präsidenten (Konfidenz 55 % → 55 %)
 
@@ -863,6 +911,13 @@ ist ein Mythos-Magnet; ein großer Teil der kursierenden Behauptungen ist haltlo
 > - **Verlangen:** „Die Mächtigen schützen sich gegenseitig" ist zutiefst befriedigend und passt auf jede a-priori-Skepsis — *genau deshalb* gefährlich.
 > - **Abneigung:** gegen Straflosigkeit. Darf keine Gewissheit erzeugen, wo nur Schwärzung ist.
 > - **Wachpunkt:** Die *falsifizierbare* These (struktureller Elitenschutz) strikt von der *unfalsifizierbaren* Verschwörung (geheime Kabale) trennen — Letztere diskreditiert Erstere. Wenn die Restakten ordentliche Rechtsvorsicht statt Elitenschild zeigen, **muss** das hier stehen.
+
+> [!question] Sweep 17.12.2026 — lese ich das Veto als Beweis, weil es von ihm kommt?
+> Ein Präsident, der in den Akten vorkommt und ein Gesetz über diese Akten stoppt: Das Bild schließt sich zu schnell. Er
+> beruft sich auf die Rechte seines Amts und auf das Klagerecht, und darüber entscheidet ein Gericht, nicht diese Spur.
+> Die Namen, die er in der Veto-Botschaft nennt, stehen hier, weil er sie nennt; ein Vorwurf gegen diese vier ist damit nicht
+> belegt. Und das Ergebnis des Tages spricht eher gegen die These als für sie: Die Aufmerksamkeit ist nicht verebbt, sie hat
+> fast den ganzen Kongress gegen ihn gestellt.
 
 > [!question] Sweep 03.12.2026 — lese ich ein Gesetz nur als Geständnis?
 > Ein einstimmiges Gesetz fühlt sich nach Bestätigung an, weil es sagt, dass zurückgehalten wurde. Ebenso gut sagt es,
