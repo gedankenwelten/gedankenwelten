@@ -44,7 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Am Abend, an dem der erste AfD-Ministerpräsident gewählt ist, streitet eine Runde darüber, ob Regieren eine Partei entzaubert oder ihr nur eine neue Bühne für die Opferrolle gibt.
 
-> → *10 weitere in* [[Zeitgeist]]
+> → *9 weitere in* [[Zeitgeist]]
 
 ### Panorama
 
@@ -110,12 +110,6 @@ Die Gedankenwelten (luc)
 >
 > Wir sind nicht kaputt, wir sind fehl am Platz — der Primatologe und der Historiker über das Jäger-und-Sammler-Erbe in uns und die 5000 Jahre, die alles verschoben haben.
 
-> **09.12.** — [[Denker/Walther Ziegler — Nietzsche in 60 Minuten|Walther Ziegler — Nietzsche in 60 Minuten]]
->
-> Gott ist tot, und an seine Stelle treten neue Götzen. Walther Ziegler erklärt Nietzsche: Leib und Gewissen, Wille zur Macht, Übermensch und die Verwandlung des Geistes zum spielenden Kind.
-
-> → *1 weitere in* [[Denker]]
-
 ### Geistesblitz
 
 > **14.12.** — [[Geistesblitz/Anke Graness — Denken in Beziehungen|Anke Graneß — Denken in Beziehungen]]
@@ -137,8 +131,6 @@ Die Gedankenwelten (luc)
 > **12.12.** — [[Geistesblitz/Marco Jorio — Wie die Schweiz neutral wurde|Marco Jorio — Wie die Schweiz neutral wurde]]
 >
 > Die Schweizer Neutralität wurde 1815 nicht verordnet. Der Historiker Marco Jorio erzählt, wie ein zerstrittenes Land zwei Jahre um sie bat und feilschte und dafür zuerst in den Krieg ziehen musste.
-
-> → *1 weitere in* [[Geistesblitz]]
 
 ### Gedanken
 

@@ -116,7 +116,7 @@ Etwa **einer von vier 10- bis 17-Jährigen** in Deutschland zeigt Symptome sucht
 
 ---
 
-## Die Jugend-Perspektive: Nicht über uns, sondern mit uns
+## Die Jugend-Perspektive: Auf Augenhöhe einbinden
 
 [▶ 10:40](https://www.youtube.com/watch?v=CBON-RRXx9Y&t=640)
 
@@ -126,7 +126,7 @@ Sanya Lehmann, 19 Jahre, Mitglied des MABB Jugendrats, bringt eine Perspektive e
 
 Ihr Argument: Die bestehenden Plattform-Regeln (Mindestalter 13) werden schon jetzt nicht durchgesetzt. Bevor man neue Regeln einführt, sollten die bestehenden gelten. Und der Hinweis auf Australien ist konkret: Dort sind trotz Verbot noch 70% der Jugendlichen auf Social Media — das Verbot wird umgangen.
 
-Was Sanya fordert, ist subtiler als ein Pro oder Contra: **Jugendliche auf Augenhöhe einbinden**, nicht von oben verwalten. Sie berichtet, dass der Jugendrat in die Expertenkommission des Bundesbildungsministeriums eingeladen wurde — das ist gut. Aber die Grundhaltung sollte sein:
+Was Sanya fordert, ist subtiler als ein Pro oder Contra: **Jugendliche auf Augenhöhe einbinden**, nicht von oben verwalten. Sie berichtet, dass der Jugendrat in die Expertenkommission des Bundesbildungsministeriums eingeladen und angehört wurde; das passiere „auch schon manchmal“. Worauf es ihr ankommt:
 
 > *„Wirklich Jugendlichen Möglichkeit geben, Argumente vorzubringen, ihre Sichtweisen vorzubringen — und zu zeigen, okay, das ist Jugendlichen an sozialen Medien auch wichtig, weil es gibt ja Gründe, warum wir soziale Medien nutzen."*
 

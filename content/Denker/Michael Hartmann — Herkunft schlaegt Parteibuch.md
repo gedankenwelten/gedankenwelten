@@ -308,7 +308,7 @@ Der Streit liegt in der Zeitachse. Crouch datiert die Entleerung auf den Neolibe
 
 Linartas zitiert Hartmann bereits, aber die Verbindung trägt weiter als das Zitat. Sie erklärt, was materiell weitergegeben wird — nach Piketty-Lesart über die Hälfte aller Vermögen, nach den Bundesbank-Daten eher ein Drittel, in jedem Fall höchst ungleich verteilt. Hartmanns Befragung zeigt, dass die Prägung das Geld überlebt: Arbeiterkinder auf Spitzengehältern stimmten mit drei zu zwei für höhere Vermögenssteuern, gegen ihr eigenes Interesse.
 
-Die eigentliche Reibung ist politisch. Linartas' Grunderbe müsste von genau den Leuten beschlossen werden, unter denen Hartmann in der Wirtschaftselite ein Verhältnis von neun zu zwei dagegen gemessen hat — und unter den Spitzenpolitikern kein einziges Bürgerkind dafür. Er liefert damit die Erklärung, warum ihr Vorschlag empirisch überzeugt und parlamentarisch nicht ankommt.
+Die eigentliche Reibung ist politisch. Linartas will höhere Erbschaftsteuern und ein Grunderbe. In der Wirtschaftselite fand Hartmann Großbürgerkinder neun zu zwei gegen höhere Steuern auf hohe Einkommen, Vermögen und Erbschaften, und in seiner kleinen politischen Stichprobe stimmte kein SPD-Politiker bürgerlicher Herkunft dafür. Nach dem Grunderbe hat er nicht gefragt. Dass ihr Vorschlag oben auf Menschen trifft, die solche Steuern schon von Haus aus ablehnen, ist unsere Folgerung; Linartas selbst erklärt das Scheitern mit Lobbyarbeit und Koalitionsverhandlungen.
 
 ### → [[Denker/Steffen Mau — Spaltung der Gesellschaft|Steffen Mau — Spaltung der Gesellschaft]]
 

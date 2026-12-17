@@ -232,7 +232,7 @@ Fromms „hedonische Tretmühle" (Konsum macht kurzfristig glücklich, eskaliert
 
 ### → [[Tobias Ruether — Wie Sucht im Gehirn entsteht]]
 
-Die klinische Schwester-Note. Was Schultz als Reward Prediction Error misst, behandelt Rüther am Krankenbett: Seine „Faktor 2 vs. Faktor 1000"-Bilanz und die Toleranzspirale sind Schultz' Eskalationslogik in gelebter Form — der Suchtmediziner zeigt, was passiert, wenn die unphysiologische Dopaminflut die Referenzachse dauerhaft verschiebt und das Gewöhnliche bedeutungslos wird.
+Die klinische Schwester-Note. Was Schultz als Reward Prediction Error misst, behandelt Rüther am Krankenbett: Seine Bilanz (ein Lob Faktor 2, Crystal Meth „tausendfach“, im Tierversuch eher das Zwölffache) und die Toleranzspirale sind Schultz' Eskalationslogik in gelebter Form — der Suchtmediziner zeigt, was passiert, wenn die unphysiologische Dopaminflut die Referenzachse dauerhaft verschiebt und das Gewöhnliche bedeutungslos wird.
 
 ### → [[Die Neurobiologie der Liebe]]
 

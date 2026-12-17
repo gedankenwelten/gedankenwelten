@@ -92,7 +92,7 @@ Ihre Gesprächspartnerin in Lüneburg, und in den 2000er Jahren eine Kollegin am
 Bernhardt zitiert sie in seiner Sternstunde über die Rache und widerspricht an einer Stelle: Für ihn ist Verzeihen auch ein Verzicht auf Strafe, für Boshammer nicht. Sie trennt das moralische Verzeihen von der staatlichen Strafe und sucht im Strafrecht eher nach Mediation als nach Folgenlosigkeit.
 
 ### → [[DenkerVita/Paul Ricoeur|Paul Ricœur]]
-Ricœur führte das Verzeihen als „schwierige“ Kategorie ein, die sich vom Vergessen abhebt. Boshammers Satz, wer verziehen habe, könne sich sogar besser erinnern, steht in dieser Linie. Sie stellt ihn in Lüneburg gegen Vladimir Jankélévitch, der Verzeihen mit Vergessen gleichsetzte und es darum mit Blick auf die Millionen Toten des Holocaust verweigerte.
+Ricœur führte das Verzeihen als „schwierige“ Kategorie ein und stellte es in eine Reihe mit Erinnern und Vergessen. Boshammers Satz, wer verziehen habe, könne sich vielleicht sogar besser erinnern, passt, so unsere Lesart, dazu. Sie stellt ihn in Lüneburg gegen Vladimir Jankélévitch, der Verzeihen mit Vergessen gleichsetzte und es darum mit Blick auf die Millionen Toten des Holocaust verweigerte.
 
 ### → [[DenkerVita/Hannah Arendt|Hannah Arendt]]
 Boshammer saß im Kuratorium der Hannah-Arendt-Tage in Hannover und nennt Arendts öffentliches Denken vorbildlich. Arendt sah im Verzeihen die einzige Antwort auf die Unwiderruflichkeit des Handelns. Boshammer präzisiert, was dabei rückgängig gemacht wird: nicht die Schuld, sondern ihre Folgen.

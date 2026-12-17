@@ -96,7 +96,7 @@ Die Studien im Einzelnen stehen im [[Zeitgeist/MDR exactly — Kinder im Burnout
 - **[[republica26 — Social-Media-Verbot fuer Kinder#Die Psycho-Gesundheitskrise der Jugend|Kerstin Paschke]]:** Die Krise der Jugend hat viele Ursachen; die sozialen Medien sind ihr Katalysator.
 - **[[Zeitgeist/MDR exactly — Kinder im Burnout#Arnstadt Was Kinder sich wünschen, und was eine Schule tun kann|Ullrich Noske]]:** Die Schüler sind enthemmter und impulsiver geworden; er vermutet „eine gewisse Korrelation“ mit ihrer Mediennutzung.
 - **[[Manfred Spitzer — Hirnforscher Feldbach#11. Smombi — die Diagnose der Jugendlichen selbst|Manfred Spitzer]]:** Das Smartphone unterbricht jeden Willensakt. Wer dreihundertmal am Tag draufschaut, bringt nichts zu Ende.
-- **[[republica26 — Social-Media-Verbot fuer Kinder#Die Jugend-Perspektive Nicht über uns, sondern mit uns|Sanya Lehmann]]:** Soziale Medien sind für Jugendliche auch Informationsraum, Ort der Identitätsfindung und der Freundschaft, und es gibt Gründe, warum sie sie nutzen.
+- **[[republica26 — Social-Media-Verbot fuer Kinder#Die Jugend-Perspektive Auf Augenhöhe einbinden|Sanya Lehmann]]:** Soziale Medien sind für Jugendliche auch Informationsraum, Ort der Identitätsfindung und der Freundschaft, und es gibt Gründe, warum sie sie nutzen.
 
 <details><summary>Weitere Stimmen (1)</summary>
 
@@ -193,7 +193,7 @@ erhebt.
 
 - **[[republica26 — Social-Media-Verbot fuer Kinder#Das Containerschiff-Bild Regulierung auf Zeit|Kerstin Paschke]]:** Das Kind sitzt im Ruderboot vor einem Containerschiff, das nicht rechtzeitig ausweichen kann. Also nimmt man das Boot aus dem Fahrwasser, auf Zeit, bis die Regulierung aufgeholt hat.
 - **[[republica26 — Social-Media-Verbot fuer Kinder#Smarte Lösungen statt Verbots-Debatte|Kristian Kunow]]:** Kein Verbot, aber ein viel höheres Schutzniveau, etwa nachts keine Push-Nachrichten an Minderjährige. Das Ziel sind altersgerechte Fassungen der Plattformen.
-- **[[republica26 — Social-Media-Verbot fuer Kinder#Die Jugend-Perspektive Nicht über uns, sondern mit uns|Sanya Lehmann]]:** Die meisten Jugendlichen sind gegen ein Verbot. Das Mindestalter von 13 setzt heute schon niemand durch, und in Australien seien trotz Verbot noch siebzig Prozent auf den Plattformen.
+- **[[republica26 — Social-Media-Verbot fuer Kinder#Die Jugend-Perspektive Auf Augenhöhe einbinden|Sanya Lehmann]]:** Die meisten Jugendlichen sind gegen ein Verbot. Das Mindestalter von 13 setzt heute schon niemand durch, und in Australien seien trotz Verbot noch siebzig Prozent auf den Plattformen.
 - **[[Hartwin Maas — Bildung NEU DENKEN#Social Media-Falle Algorithmus, Mainstream & Empathieverlust|Hartwin Maas]]:** Siebzig bis achtzig Prozent der Befragten unter 18 wollen ein Verbot für Minderjährige. *„Helft uns doch, Schutzräume zu gestalten“*, sei kein Unwissen, sondern Einsicht in die eigene Überforderung.
 - **[[DenkerVita/Jonathan Haidt#Biografie|Jonathan Haidt]]:** Keine sozialen Medien vor 16 ([Anxious Generation](https://www.anxiousgeneration.com/resources/four-norms)).
 - **[[Manfred Spitzer — Hirnforscher Feldbach#13. Verantwortung — wer gestaltet die Lernumwelt?|Manfred Spitzer]]:** Der Staat schafft die Lernumwelt, nicht die Kinder. Man dürfe nicht zulassen, dass die reichsten amerikanischen Firmen die Köpfe der Jugendlichen vermüllen.
@@ -275,7 +275,7 @@ Bildung beginnt dabei nicht in der Schule. Wie Eltern selbst mit dem Gerät umge
 - **[[Hartwin Maas — Bildung NEU DENKEN#Epistemische Resilienz & Philosophie mit Kindern|Hartwin Maas]]** (zweiter Befund): Gegen den Hydranten an Information hilft Philosophie mit Kindern, ab der Kita, für Urteilskraft und das Aushalten von Mehrdeutigkeit.
 - **[[Zeitgeist/MDR exactly — Kinder im Burnout#Arnstadt Was Kinder sich wünschen, und was eine Schule tun kann|Björn Nießen]]:** Medienbildung als Fach, und die Konflikte aus dem Netz gehören in die Schule.
 - **[[republica26 — Social-Media-Verbot fuer Kinder#Das neurobiologische Argument Porsche mit VW-Käfer-Bremsen|Kerstin Paschke]]:** Jugendliche sind ein Porsche mit den Bremsen eines VW Käfer. Das Belohnungssystem läuft voll, die Kontrolle reift erst noch.
-- **[[republica26 — Social-Media-Verbot fuer Kinder#Die Jugend-Perspektive Nicht über uns, sondern mit uns|Sanya Lehmann]]:** Statt eines Verbots die einzelnen Probleme angehen, mit den Jugendlichen auf Augenhöhe.
+- **[[republica26 — Social-Media-Verbot fuer Kinder#Die Jugend-Perspektive Auf Augenhöhe einbinden|Sanya Lehmann]]:** Statt eines Verbots die einzelnen Probleme angehen, mit den Jugendlichen auf Augenhöhe.
 - **[[Jacob Beautemps — Made in Germany Awards 2026 Gesellschaft#Ledumi die Figur mit dem Rucksack|Scarlett Smolenski-Schubert]]:** Geschichten seien ein Übungsraum, in dem Kinder einem Gefühl erst auf Abstand begegnen; ihre Audiofigur kommt ohne Bildschirm, Mikrofon und Kamera aus und meldet die Entscheidungen des Kindes an die Eltern zurück.
 - **[[Geistesblitz/Daniel Jung — KI hilft, KI hindert#Publikumsfragen|Daniel Jung]]:** Auf einen Ausbilder, den der Dreijährige mit Tablet im Restaurant wütend macht, antwortet er mit einem „Elternführerschein“: Jedes Elternteil solle dieselbe Aufklärung bekommen wie die Kinder.
 
