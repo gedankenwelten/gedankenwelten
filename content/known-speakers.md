@@ -1877,3 +1877,18 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Carlos Cuerpo
 **Status:** ✓ Vollanalyse → [[DenkerVita/Carlos Cuerpo]]
+
+## Narendra Modi
+**Status:** ✓ Vollanalyse → [[DenkerVita/Narendra Modi]]
+
+## Sanae Takaichi
+**Status:** ✓ Vollanalyse → [[DenkerVita/Sanae Takaichi]]
+
+## Lee Jae-myung
+**Status:** ✓ Vollanalyse → [[DenkerVita/Lee Jae-myung]]
+
+## Tô Lâm
+**Status:** ✓ Vollanalyse → [[DenkerVita/To Lam]]
+
+## Lawrence Wong
+**Status:** ✓ Vollanalyse → [[DenkerVita/Lawrence Wong]]
