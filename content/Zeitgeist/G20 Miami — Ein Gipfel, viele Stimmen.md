@@ -148,7 +148,7 @@ Der Gipfel, dessen Tagesordnung die Ukraine nicht vorsah, hatte kaum ein anderes
 
 ### Sanae Takaichi
 
-*Japan* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Sanae Takaichi|Im Wortlaut]]
+*Japan* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Sanae Takaichi|Im Wortlaut]] · [[DenkerVita/Sanae Takaichi|Vita]]
 
 > „Darüber hinaus dürfen einseitige Versuche, den Status quo durch Gewalt oder Zwang zu ändern, nirgendwo auf der Welt jemals geduldet werden.“ [▶ 33:05](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=1985)
 >
@@ -180,7 +180,7 @@ Der Gipfel, dessen Tagesordnung die Ukraine nicht vorsah, hatte kaum ein anderes
 
 ### Lee Jae-myung
 
-*Südkorea* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Lee Jae-myung|Im Wortlaut]]
+*Südkorea* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Lee Jae-myung|Im Wortlaut]] · [[DenkerVita/Lee Jae-myung|Vita]]
 
 > „Als G20-Präsidentschaft 2028 wird Korea mit Ihnen einen Kreislauf schaffen, in dem Innovation Wachstum antreibt und Wachstum weitere Innovation befeuert, und vorangehen, die G20 wieder groß zu machen.“ [▶ 58:30](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=3510)
 >
@@ -188,7 +188,7 @@ Der Gipfel, dessen Tagesordnung die Ukraine nicht vorsah, hatte kaum ein anderes
 
 ### Tô Lâm
 
-*Vietnam* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Tô Lâm|Im Wortlaut]]
+*Vietnam* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Tô Lâm|Im Wortlaut]] · [[DenkerVita/To Lam|Vita]]
 
 > „Die Weltwirtschaft verfügt über enorme Ressourcen, doch ihr Wachstum verlangsamt sich und könnte den niedrigsten Stand seit mehr als 60 Jahren erreichen.“ [▶ 59:16](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=3556)
 >
@@ -220,7 +220,7 @@ Der Gipfel, dessen Tagesordnung die Ukraine nicht vorsah, hatte kaum ein anderes
 
 ### Lawrence Wong
 
-*Singapur* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Lawrence Wong|Im Wortlaut]]
+*Singapur* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Lawrence Wong|Im Wortlaut]] · [[DenkerVita/Lawrence Wong|Vita]]
 
 > „Letztlich werden wir stärkeres Wachstum nicht dadurch erreichen, dass wir um ein größeres Stück vom vorhandenen Kuchen konkurrieren, sondern dadurch, dass wir gemeinsam den Kuchen vergrößern.“ [▶ 1:16:03](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=4563)
 >
@@ -284,7 +284,7 @@ Der Gipfel, dessen Tagesordnung die Ukraine nicht vorsah, hatte kaum ein anderes
 
 ### Narendra Modi
 
-*Indien* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Narendra Modi|Im Wortlaut]]
+*Indien* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Narendra Modi|Im Wortlaut]] · [[DenkerVita/Narendra Modi|Vita]]
 
 > „Doch nun, da wir einen neuen Zyklus beginnen, können uns dieselben drei Buchstaben GDP auf einen neuen Weg führen, und der heißt: Wachstum, das den Menschen dient (‚growth that delivers for people‘).“ [▶ 1:56:53](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=7013)
 >
@@ -742,16 +742,16 @@ Putin und Lawrow beriefen sich in Doral auf die Erklärung, die Xi, Putin und Tr
 | [[#Xi Jinping\|Xi Jinping]] | China | [[DenkerVita/Xi Jinping\|Vita]] |
 | [[#Mohammed bin Salman\|Mohammed bin Salman]] | Saudi-Arabien, per Video | *(folgt)* |
 | [[#Andy Burnham\|Andy Burnham]] | Vereinigtes Königreich | [[DenkerVita/Andy Burnham\|Vita]] |
-| [[#Sanae Takaichi\|Sanae Takaichi]] | Japan | *(folgt)* |
+| [[#Sanae Takaichi\|Sanae Takaichi]] | Japan | [[DenkerVita/Sanae Takaichi\|Vita]] |
 | [[#Wladimir Putin\|Wladimir Putin]] | Russland, per Video | [[DenkerVita/Wladimir Putin\|Vita]] |
 | [[#Luiz Inácio Lula da Silva\|Luiz Inácio Lula da Silva]] | Brasilien | [[DenkerVita/Luiz Inacio Lula da Silva\|Vita]] |
 | [[#Claudia Sheinbaum\|Claudia Sheinbaum]] | Mexiko | [[DenkerVita/Claudia Sheinbaum\|Vita]] |
-| [[#Lee Jae-myung\|Lee Jae-myung]] | Südkorea | *(folgt)* |
-| [[#Tô Lâm\|Tô Lâm]] | Vietnam | *(folgt)* |
+| [[#Lee Jae-myung\|Lee Jae-myung]] | Südkorea | [[DenkerVita/Lee Jae-myung\|Vita]] |
+| [[#Tô Lâm\|Tô Lâm]] | Vietnam | [[DenkerVita/To Lam\|Vita]] |
 | [[#Ilham Alijew\|Ilham Alijew]] | Aserbaidschan | *(folgt)* |
 | [[#Carlos Cuerpo\|Carlos Cuerpo]] | Spanien, Erster Vizepremier | [[DenkerVita/Carlos Cuerpo\|Vita]] |
 | [[#Rob Jetten\|Rob Jetten]] | Niederlande | [[DenkerVita/Rob Jetten\|Vita]] |
-| [[#Lawrence Wong\|Lawrence Wong]] | Singapur | *(folgt)* |
+| [[#Lawrence Wong\|Lawrence Wong]] | Singapur | [[DenkerVita/Lawrence Wong\|Vita]] |
 | [[#Alexander Stubb\|Alexander Stubb]] | Finnland | [[DenkerVita/Alexander Stubb\|Vita]] |
 | [[#William Ruto\|William Ruto]] | Kenia | *(folgt)* |
 | [[#Schawkat Mirsijojew\|Schawkat Mirsijojew]] | Usbekistan | *(folgt)* |
@@ -759,7 +759,7 @@ Putin und Lawrow beriefen sich in Doral auf die Erklärung, die Xi, Putin und Tr
 | [[#Giorgia Meloni\|Giorgia Meloni]] | Italien | [[DenkerVita/Giorgia Meloni\|Vita]] |
 | [[#Mark Carney\|Mark Carney]] | Kanada | [[DenkerVita/Mark Carney\|Vita]] |
 | [[#Anthony Albanese\|Anthony Albanese]] | Australien | [[DenkerVita/Anthony Albanese\|Vita]] |
-| [[#Narendra Modi\|Narendra Modi]] | Indien | *(folgt)* |
+| [[#Narendra Modi\|Narendra Modi]] | Indien | [[DenkerVita/Narendra Modi\|Vita]] |
 | [[#Ursula von der Leyen\|Ursula von der Leyen]] | EU-Kommission | [[DenkerVita/Ursula von der Leyen\|Vita]] |
 | [[#Faisal bin Farhan\|Faisal bin Farhan]] | Saudi-Arabien, Außenminister | *(folgt)* |
 | [[#Abdel Fattah al-Sisi\|Abdel Fattah al-Sisi]] | Ägypten | *(folgt)* |

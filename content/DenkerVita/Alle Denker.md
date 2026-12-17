@@ -614,6 +614,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Luiz Inacio Lula da Silva|Luiz Inácio Lula da Silva]]** — Präsident Brasiliens, früher Dreher und Gewerkschaftsführer; setzte in Doral gegen die Deregulierung den Multilateralismus und unterschrieb die Erklärung als Einziger nicht
 
+**[[DenkerVita/Lee Jae-myung|Lee Jae-myung]]** — Südkoreas Präsident seit 2025, früher Kinderarbeiter, dann Menschenrechtsanwalt; setzt auf Gespräche mit dem Norden
+
 ## M
 
 **[[DenkerVita/Carl Mika|Carl Mika]]** — Māori-Philosoph (University of Canterbury), denkt von der Verbundenheit aller Dinge her und sieht in der Zerstückelung der Welt den Kern der Kolonisierung
@@ -749,6 +751,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Micheal Martin|Micheál Martin]]** — Irlands Taoiseach (Fianna Fáil); führte seine Partei aus der schwersten Niederlage zurück an die Macht und will die Einheit der Insel vorbereiten, ohne sie als Sieg zu feiern
 
 **[[DenkerVita/Javier Milei|Javier Milei]]** — Ökonom und Präsident Argentiniens seit 2023, Anarchokapitalist mit der Kettensäge; für ihn verurteilt Regulierung zur Armut, die KI will er nicht vorbeugend regeln
+
+**[[DenkerVita/Narendra Modi|Narendra Modi]]** — Indiens Premier seit 2014, Hindu-Nationalist und Reformer; Stimme des Globalen Südens, die sich an keinen Block binden will
 
 ## N
 
@@ -1044,6 +1048,10 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Teja Tscharntke|Teja Tscharntke]]** — Agrarökologe (Göttingen), meistzitierter Ökologe im deutschsprachigen Raum; sucht die Artenvielfalt in der Landschaft um den Acker und hält kleine Felder für wirksamer als das Biosiegel
 
+**[[DenkerVita/Sanae Takaichi|Sanae Takaichi]]** — Japans erste Premierministerin, Nationalkonservative aus der Schule Shinzō Abes mit harter Linie gegenüber China
+
+**[[DenkerVita/To Lam|Tô Lâm]]** — Vietnams Parteichef und Präsident, früher Minister für öffentliche Sicherheit; Reformen im Tempo, Repression nach Human Rights Watch
+
 ## U
 
 ## V
@@ -1119,6 +1127,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Volker Wieland|Volker Wieland]]** — Geldökonom am IMFS Frankfurt, früher bei der US-Notenbank, 2013–2022 Wirtschaftsweiser, seit 2025 im Beraterkreis von Ministerin Reiche; drängte die EZB 2022 zu höheren Zinsen, gegen Energiekrisen mehr Angebot (Kernkraft, Fracking) statt Transfers
 
 **[[DenkerVita/Chris Wright|Chris Wright]]** — US-Energieminister seit 2025, kommt aus der Fracking-Industrie; hält den Klimawandel für real, aber für keine Krise, und Energiearmut für die größere Gefahr
+
+**[[DenkerVita/Lawrence Wong|Lawrence Wong]]** — Singapurs Premier und Finanzminister seit 2024, Ökonom; Stimme der kleinen Staaten nach dem Ende des Freihandels
 
 ## X
 
