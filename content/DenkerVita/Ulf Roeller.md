@@ -97,3 +97,5 @@ Zu seinem Handwerk gehört, dass er Vermutungen als Vermutungen kennzeichnet. Se
 - [[Zeitgeist/auslandsjournal — Trump im Autokraten-Zirkus|Trump im Autokraten-Zirkus — Was die Bilder aus Shenzhen sagen]]
 - [[Zeitgeist/auslandsjournal — Trumps Buddies|Trumps Buddies — Was Freundschaft kostet]] — Der Trump Effekt #83: Huangs Rückkehr als Industriepolitik oder Bereicherung, „Länder haben keine Freunde“, die Mauer-Geste als Kriegspartei-Debatte, „als Vater von zwei Söhnen … ich weiß das nicht“
 - [[Zeitgeist/auslandsjournal — Lassen wir Putin gewinnen|Lassen wir Putin gewinnen? — Ein Streit über Stärke]] — Der Trump Effekt #84: moderiert und spielt zweimal die Gegenthese („mit dem Putin verhandeln, der da ist“, „Verlautbarungspolitik“), Artikel 5 als „Stück Papier“, Diktaturen als Posing-Wettbewerb
+- [[Zeitgeist/auslandsjournal — Handicap Trump|Handicap Trump — Ein Gipfel im Golfclub]] — Der Trump Effekt #86 aus Miami: Europas Widerspruch als starker Moment, Gipfel als Seismographen
+- [[Zeitgeist/G20 Miami — Ein Gipfel, viele Stimmen|G20 Miami — Ein Gipfel, viele Stimmen]] — seine Einordnung des Gipfels am Abend, zitiert in der Stimmen-Note

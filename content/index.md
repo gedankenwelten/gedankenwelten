@@ -28,23 +28,23 @@ Die Gedankenwelten (luc)
 >
 > Ob ein Gesetz 20 oder 3 Milliarden kostet, hängt an einer Wette auf den Strompreis und daran, ob man den Nutzen mitzählt. Michael Sterner rechnet nach, und das Parlament setzt sich gegen die Ministerin durch.
 
+> **17.12.** — [[Zeitgeist/auslandsjournal — Handicap Trump|Handicap Trump — Ein Gipfel im Golfclub]]
+>
+> Ein Gastgeber, der die Gästeliste schreibt und am Zimmerpreis verdient, ein Gast, der nur auf dem Bildschirm kommt und vor der Antwort auflegt: Drei ZDF-Korrespondenten erzählen den ersten Tag von Doral und streiten, was er wert ist.
+
 > **17.12.** — [[Zeitgeist/Frauke Brosius-Gersdorf und Michel Friedman — Respekt|Frauke Brosius-Gersdorf und Michel Friedman — Respekt]]
 >
 > Eine Woche nach der Wahl des ersten AfD-Ministerpräsidenten streiten eine Verfassungsrechtlerin und ein Publizist darüber, was Respekt verlangt: vor der Würde, vor dem Amt, vor dem Gegner.
 
-> **16.12.** — [[Zeitgeist/Heike Kluever — Brandmauer neu denken|Heike Klüver — Brandmauer NEU DENKEN]]
+> **17.12.** — [[Zeitgeist/G20 Miami — Ein Gipfel, viele Stimmen|G20 Miami — Ein Gipfel, viele Stimmen]]
 >
-> Wer die radikale Rechte regieren lässt, damit sie sich blamiert, macht sie im Schnitt nicht kleiner. Was Heike Klüvers Daten über die Brandmauer sagen, und wo sie leiser werden, als die Debatte es gern hätte.
+> Ein Gastgeber, der die Gästeliste schreibt, ein Präsident, der nur auf dem Bildschirm kam, und eine Erklärung ohne die Ukraine und ohne das Klima: Der Gipfel von Doral in den Worten aller, die dort sprachen.
 
-> **15.12.** — [[Zeitgeist/MONITOR — Die neue Grundsicherung|MONITOR — Die neue Grundsicherung: eine erste Bilanz]]
+> **17.12.** — [[Zeitgeist/G20 Miami — Die Reden im Wortlaut|G20 Miami — Die Reden im Wortlaut]]
 >
-> Milliarden sollte die neue Grundsicherung sparen und härter durchgreifen. Die ersten Zahlen sagen weniger, als beide Seiten gern hätten. Bei einer Mutter angekommen ist der Ton.
+> Einundvierzig Stimmen eines Gipfels, jede mit eigenem Satz und eigener Zeitmarke: die Reden von Doral in Auszügen, englisch wie gesprochen oder verdolmetscht, und auf Deutsch.
 
-> **15.12.** — [[Zeitgeist/ARTE Mit offenen Karten — Trumps Wirtschaftspolitik|ARTE Mit offenen Karten — Trumps Wirtschaftspolitik]]
->
-> Ein goldenes Zeitalter war angekündigt. ARTE legt Karten daneben: Wachstum fast ohne neue Stellen, ein Börsenrekord, teures Rindfleisch. Dann kam der Krieg, und die Wahl.
-
-> → *11 weitere in* [[Zeitgeist]]
+> → *14 weitere in* [[Zeitgeist]]
 
 ### Kultur
 

@@ -250,3 +250,5 @@ In seinen eigenen Worten:
 - [[Spuren/Epstein-und-der-Schutz-von-Eliten|Spur: Epstein und der Schutz von Eliten]] — maximale Empörung, dann Stille, obwohl nichts aufgeklärt ist
 - [[Spuren/Trumps-Wille-geschehe|Spur: Trumps Wille geschehe]] — Satire auf die These, seine Politik sei nur das Übermalen seiner Rivalen (widerlegt)
 - [[Panorama/Autoritaerer Internationalismus|Autoritärer Internationalismus — Die globale Rechte]] — Trump im Netzwerk von Orbán bis Bukele
+- [[Zeitgeist/G20 Miami — Ein Gipfel, viele Stimmen|G20 Miami — Ein Gipfel, viele Stimmen]] — Gastgeber des Gipfels in seinem Golfresort Doral (Dezember 2026): Gästeliste, Eröffnung, Moderation mit „Danke, der nächste“
+- [[Zeitgeist/auslandsjournal — Handicap Trump|Handicap Trump — Ein Gipfel im Golfclub]] — Der Trump Effekt #86 am Abend des ersten Gipfeltags

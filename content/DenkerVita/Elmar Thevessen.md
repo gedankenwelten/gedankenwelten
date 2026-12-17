@@ -79,3 +79,5 @@ Theveßen steht im liberal-demokratischen Spektrum des öffentlich-rechtlichen J
 - [[Zeitgeist/auslandsjournal — Trump im Autokraten-Zirkus|Trump im Autokraten-Zirkus — Was die Bilder aus Shenzhen sagen]]
 - [[Zeitgeist/auslandsjournal — Trumps Buddies|Trumps Buddies — Was Freundschaft kostet]]
 - [[Zeitgeist/auslandsjournal — Lassen wir Putin gewinnen|Lassen wir Putin gewinnen? — Ein Streit über Stärke]] — Der Trump Effekt #84: Polen und das Baltikum, Estland auf der Karte, „für 80 Jahre wussten wir es“, Nico Langes Antwort ohne Eskalation
+- [[Zeitgeist/auslandsjournal — Handicap Trump|Handicap Trump — Ein Gipfel im Golfclub]] — Der Trump Effekt #86 aus Miami: eine Schwalbe, die noch keinen Sommer macht
+- [[Zeitgeist/G20 Miami — Ein Gipfel, viele Stimmen|G20 Miami — Ein Gipfel, viele Stimmen]] — der Gipfel von Doral, verbunden mit seiner Hoffnung auf die Mittelmächte
