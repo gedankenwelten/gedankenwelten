@@ -114,6 +114,7 @@ Klüver argumentiert als Wissenschaftlerin: „Letztlich gucke ich in die Daten�
 - [[DenkerVita/Aladin El-Mafaalani|Aladin El-Mafaalani]] — Er leitet aus der Theorie ab, was sie auszählt: Misstrauensgemeinschaften entzaubern sich nicht, auch nicht beim Regieren. Dass eine der üblichen Gegenstrategien wirkt, hält er für unwahrscheinlich. Klüver findet in ihren Experimenten immerhin kleine Wirkungen.
 - [[DenkerVita/Alexander Thiele|Alexander Thiele]] — Beide halten ein Parteiverbot nicht für die Lösung, aber verschieden streng. Der Staatsrechtler, der es 2024 noch befürwortet hatte, sagt heute, es saniere keine Brücke. Die Politikwissenschaftlerin warnt, die Wähler seien danach nicht weg, und fürchtet einen Gegenschlag. Beide wollen die Brandmauer halten.
 - [[DenkerVita/Steffen Mau|Steffen Mau]] — Überzeichnete Missstände würden gezielt gestreut, sagt Klüver. Mau hat für solche Akteure das Wort Polarisierungsunternehmer. Dass beide ein Land beschreiben, das sich schlechter vorkommt, als die Einzelnen es erleben, ist unsere Lesart.
+- [[DenkerVita/Nicole Deitelhoff|Nicole Deitelhoff]] — Die Friedensforscherin brachte die sechs Prozentpunkte im September 2026 in den StreitClub, ohne Klüvers Namen zu nennen, als Einwand gegen die Hoffnung auf Entzauberung.
 
 ---
 

@@ -37,7 +37,7 @@ Quelle: [StreitClub #17 "Europa allein zu Haus" mit Marie-Agnes Strack-Zimmerman
 >
 > **Marc Felix Serrao** (*1978, Hannover*) — Journalist, zuvor bei *Süddeutscher Zeitung* und FAS, von 2021 bis 2025 Chefredakteur der NZZ Deutschland, seit 2026 im Global Reporters Network von Axel Springer mit der *Welt* als Stammredaktion. Wir ordnen ihn konservativ-liberal ein; Amerika ist für ihn kein Einbrecher, sondern ein schwieriger Nachbar.
 >
-> **Moderation:** **Nicole Deitelhoff** — Politikwissenschaftlerin, Professorin für Internationale Beziehungen (Goethe-Universität Frankfurt), Leiterin des Leibniz-Instituts Hessische Stiftung Friedens- und Konfliktforschung (PRIF/HSFK). **Michel Friedman** — Jurist, Publizist, Fernsehmoderator. Ehemaliger stellvertretender Vorsitzender des Zentralrats der Juden in Deutschland. Bekannt für konfrontative Interviewtechnik.
+> **Moderation:** **Nicole Deitelhoff** — Politikwissenschaftlerin, Professorin für Internationale Beziehungen (Goethe-Universität Frankfurt), Leiterin des PRIF, des Leibniz-Instituts für Friedens- und Konfliktforschung. **Michel Friedman** — Jurist, Publizist, Fernsehmoderator. Ehemaliger stellvertretender Vorsitzender des Zentralrats der Juden in Deutschland. Bekannt für konfrontative Interviewtechnik.
 >
 > **Co-Moderation:** Schüler:innen der Toni-Sender-Oberstufe (Frankfurt).
 >

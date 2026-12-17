@@ -116,6 +116,7 @@ Sie verteidigt die regelbasierte Ordnung und will ihre Institutionen reformieren
 - [[DenkerVita/Alexandra Baumann|Alexandra Baumann]] — Zwei Schweizer Blicke auf eine Ordnung von 1945, die nicht mehr recht trägt, Baumann an der blockierten Streitbeilegung der WTO, Keller am Sicherheitsrat. Beide setzen trotzdem auf das Recht (so unsere Verbindung).
 - [[DenkerVita/Marco Jorio|Marco Jorio]] — Im Mai 2023 war Keller angekündigt, das Neutralitätsbuch des Historikers mit ihm und André Holenstein im Landesmuseum Zürich vorzustellen. Das Diktum vom Eigeninteresse liest sich mit seiner Geschichte doppelt: Aus Eigeninteresse wurde die Schweizer Neutralität 1813 gebrochen und 1815 anerkannt (unsere Lesart).
 - [[DenkerVita/Gerald Knaus|Gerald Knaus]] — Knaus fragt bei jedem Recht zuerst, wer es durchsetzt; Keller kennt aus neun Jahren Straßburg die Lücke zwischen Norm und Vollzug, bis zu Beschwerden aus der besetzten Krim, wo die Post nicht mehr ging (so unsere Verbindung).
+- [[DenkerVita/Nicole Deitelhoff|Nicole Deitelhoff]] — Beide verlangen, dass Staaten Rechtsbrüche klar verurteilen. Keller fürchtet das Gerede vom Tod des Völkerrechts, die Frankfurter Friedensforscherin das Schweigen über seinen Bruch (so unsere Gegenüberstellung).
 
 ## Gedankenwelten-Notes
 

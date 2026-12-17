@@ -71,7 +71,7 @@ Schwer einzuordnen: Biographisch CDU, aber in der öffentlichen Debatte position
 
 ## Verbindungen zu anderen Denkern
 
-- [[DenkerVita/Nicole Deitelhoff]] — Co-Moderator im StreitClub, gemeinsames Projekt zur demokratischen Streitkultur
+- [[DenkerVita/Nicole Deitelhoff|Nicole Deitelhoff]] — Sie moderieren den StreitClub gemeinsam und sind sich nicht immer einig. Beim Parteiverbot verweist sie darauf, dass Polen und Ungarn ihre Regierungen abgewählt haben, er auf die Minderheiten, die bis dahin darunter litten.
 - [[DenkerVita/Gesine Schwan]] — Beide verbindet die Frage nach demokratischer Substanz jenseits institutioneller Formen
 
 ---

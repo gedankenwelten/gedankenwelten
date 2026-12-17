@@ -45,8 +45,8 @@
   },
   {
    "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-   "leser": 32,
-   "aufrufe": 36
+   "leser": 33,
+   "aufrufe": 37
   },
   {
    "pfad": "/Denker/Platon-Das-Höhlengleichnis",
@@ -334,6 +334,11 @@
      "aufrufe": 11
     },
     {
+     "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
+     "leser": 9,
+     "aufrufe": 11
+    },
+    {
      "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
      "leser": 9,
      "aufrufe": 9
@@ -342,11 +347,6 @@
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
      "leser": 8,
      "aufrufe": 14
-    },
-    {
-     "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-     "leser": 8,
-     "aufrufe": 10
     },
     {
      "pfad": "/DenkerVita/Marina-Kormbaki",
@@ -589,12 +589,12 @@
      "aufrufe": 4
     },
     {
-     "pfad": "/Denker/Paul-Ricoeur-Die-zweite-Naivitaet",
+     "pfad": "/Denker/Aladin-El-Mafaalani-Misstrauensgemeinschaften-und-was-die-AfD-wirklich-stoppt-(taz-FUTURZWEI-Talk)",
      "leser": 1,
-     "aufrufe": 3
+     "aufrufe": 2
     },
     {
-     "pfad": "/Denker/Aladin-El-Mafaalani-Misstrauensgemeinschaften-und-was-die-AfD-wirklich-stoppt-(taz-FUTURZWEI-Talk)",
+     "pfad": "/Denker/Paul-Ricoeur-Die-zweite-Naivitaet",
      "leser": 1,
      "aufrufe": 2
     },
@@ -655,8 +655,8 @@
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-     "leser": 32,
-     "aufrufe": 36
+     "leser": 33,
+     "aufrufe": 37
     },
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
@@ -960,8 +960,8 @@
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-     "leser": 104,
-     "aufrufe": 119
+     "leser": 105,
+     "aufrufe": 120
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
@@ -1265,8 +1265,8 @@
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-     "leser": 104,
-     "aufrufe": 119
+     "leser": 105,
+     "aufrufe": 120
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
@@ -1565,8 +1565,8 @@
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-     "leser": 27,
-     "aufrufe": 27
+     "leser": 28,
+     "aufrufe": 28
     },
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
