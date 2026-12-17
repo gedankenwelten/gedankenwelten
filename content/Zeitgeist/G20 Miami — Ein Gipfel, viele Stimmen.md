@@ -108,7 +108,7 @@ Der Gipfel, dessen Tagesordnung die Ukraine nicht vorsah, hatte kaum ein anderes
 
 ### JD Vance
 
-*USA, Vizepräsident, am Vorabend vor dem Business Roundtable (12.12.)* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#JD Vance|Im Wortlaut]]
+*USA, Vizepräsident, am Vorabend vor dem Business Roundtable (12.12.)* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#JD Vance|Im Wortlaut]] · [[DenkerVita/JD Vance|Vita]]
 
 > „Die Ära des Globalismus ist vorbei. Wir sind in einer neuen wirtschaftlichen Ära, einem neuen wirtschaftlichen Paradigma.“ [▶ 15:17](https://www.youtube.com/watch?v=CxT4AePfLvo&t=917)
 >
@@ -140,7 +140,7 @@ Der Gipfel, dessen Tagesordnung die Ukraine nicht vorsah, hatte kaum ein anderes
 
 ### Andy Burnham
 
-*Vereinigtes Königreich* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Andy Burnham|Im Wortlaut]]
+*Vereinigtes Königreich* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Andy Burnham|Im Wortlaut]] · [[DenkerVita/Andy Burnham|Vita]]
 
 > „Es gibt einen Menschen, der das Töten jetzt beenden und eine dauerhafte Waffenruhe herbeiführen könnte, und das ist Präsident Putin.“ [▶ 27:39](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=1659)
 >
@@ -228,7 +228,7 @@ Der Gipfel, dessen Tagesordnung die Ukraine nicht vorsah, hatte kaum ein anderes
 
 ### Alexander Stubb
 
-*Finnland* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Alexander Stubb|Im Wortlaut]]
+*Finnland* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Alexander Stubb|Im Wortlaut]] · [[DenkerVita/Alexander Stubb|Vita]]
 
 > „Ich sage voraus, dass wir innerhalb der nächsten sechs Monate eine KI-Katastrophe in der einen oder anderen Form erleben werden.“ [▶ 1:19:09](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=4749)
 >
@@ -260,7 +260,7 @@ Der Gipfel, dessen Tagesordnung die Ukraine nicht vorsah, hatte kaum ein anderes
 
 ### Giorgia Meloni
 
-*Italien* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Giorgia Meloni|Im Wortlaut]]
+*Italien* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Giorgia Meloni|Im Wortlaut]] · [[DenkerVita/Giorgia Meloni|Vita]]
 
 > „Aber den härtesten Schlag für globales Wachstum und Frieden in den letzten Jahren hat gerade Russlands Entscheidung versetzt, die Ukraine zu Unrecht zu überfallen. Denn das war eine Invasion.“ [▶ 1:40:49](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=6049)
 >
@@ -268,7 +268,7 @@ Der Gipfel, dessen Tagesordnung die Ukraine nicht vorsah, hatte kaum ein anderes
 
 ### Mark Carney
 
-*Kanada* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Mark Carney|Im Wortlaut]]
+*Kanada* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Mark Carney|Im Wortlaut]] · [[DenkerVita/Mark Carney|Vita]]
 
 > „Wenn Sie schon die UN-Charta zitieren, dann schauen wir auf Artikel 2.“ [▶ 1:46:11](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=6371)
 >
@@ -276,7 +276,7 @@ Der Gipfel, dessen Tagesordnung die Ukraine nicht vorsah, hatte kaum ein anderes
 
 ### Anthony Albanese
 
-*Australien* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Anthony Albanese|Im Wortlaut]]
+*Australien* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Anthony Albanese|Im Wortlaut]] · [[DenkerVita/Anthony Albanese|Vita]]
 
 > „Letzten Monat in China habe ich Präsident Putin sehr direkt angesprochen und ihm gesagt, Australiens Position sei, dass er seinen Krieg beenden solle, den er morgen beenden könnte, indem er einfach das Völkerrecht befolgt.“ [▶ 1:51:36](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=6696)
 >
@@ -292,7 +292,7 @@ Der Gipfel, dessen Tagesordnung die Ukraine nicht vorsah, hatte kaum ein anderes
 
 ### Ursula von der Leyen
 
-*EU-Kommission* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Ursula von der Leyen|Im Wortlaut]]
+*EU-Kommission* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Ursula von der Leyen|Im Wortlaut]] · [[DenkerVita/Ursula von der Leyen|Vita]]
 
 > „Und, Präsident Putin, Sie haben sich entschieden, diesen Krieg zu beginnen. Wir haben zugehört, und Sie haben erklärt, warum Sie diesen Krieg begonnen haben. Also können Sie ihn an jedem Tag beenden. Warum nicht heute?“ [▶ 2:03:51](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=7431)
 >
@@ -332,7 +332,7 @@ Der Gipfel, dessen Tagesordnung die Ukraine nicht vorsah, hatte kaum ein anderes
 
 ### Jonas Gahr Støre
 
-*Norwegen* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Jonas Gahr Støre|Im Wortlaut]]
+*Norwegen* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Jonas Gahr Støre|Im Wortlaut]] · [[DenkerVita/Jonas Gahr Store|Vita]]
 
 > „Es wird oft gefragt, und wir in den nordischen Ländern antworten so: Fürchtet ihr neue Technologie? Und die Antwort lautet: Nein, wir fürchten alte Technologie.“ [▶ 2:25:30](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=8730)
 >
@@ -340,7 +340,7 @@ Der Gipfel, dessen Tagesordnung die Ukraine nicht vorsah, hatte kaum ein anderes
 
 ### Micheál Martin
 
-*Irland* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Micheál Martin|Im Wortlaut]]
+*Irland* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Micheál Martin|Im Wortlaut]] · [[DenkerVita/Micheal Martin|Vita]]
 
 > „Erst letzte Woche wurde ein Bus voller unschuldiger Zivilisten in Stücke gebombt. Dieser Krieg muss enden. Er kann enden.“ [▶ 2:28:33](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=8913)
 >
@@ -388,7 +388,7 @@ Der Gipfel, dessen Tagesordnung die Ukraine nicht vorsah, hatte kaum ein anderes
 
 ### Karol Nawrocki
 
-*Polen* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Karol Nawrocki|Im Wortlaut]]
+*Polen* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Karol Nawrocki|Im Wortlaut]] · [[DenkerVita/Karol Nawrocki|Vita]]
 
 > „Sanktionen bleiben ein wichtiges Druckmittel und müssen aufrechterhalten und, wo nötig, sogar verschärft werden, bis Russland seine aggressive Politik beendet, nicht nur gegen die Ukraine, sondern im hybriden Krieg auch gegen Europa.“ [▶ 2:56:13](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=10573)
 >
@@ -396,7 +396,7 @@ Der Gipfel, dessen Tagesordnung die Ukraine nicht vorsah, hatte kaum ein anderes
 
 ### Emmanuel Macron
 
-*Frankreich* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Emmanuel Macron|Im Wortlaut]]
+*Frankreich* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Emmanuel Macron|Im Wortlaut]] · [[DenkerVita/Emmanuel Macron|Vita]]
 
 > „Nun, es ist ganz einfach, diese Sanktionen aufzuheben. Sie müssen nur den Krieg beenden, den Sie begonnen haben.“ [▶ 3:00:45](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=10845)
 >
@@ -404,7 +404,7 @@ Der Gipfel, dessen Tagesordnung die Ukraine nicht vorsah, hatte kaum ein anderes
 
 ### Friedrich Merz
 
-*Deutschland* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Friedrich Merz|Im Wortlaut]]
+*Deutschland* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Friedrich Merz|Im Wortlaut]] · [[DenkerVita/Friedrich Merz|Vita]]
 
 > „Und mit Verlaub, es sind auch keine Nazis, die Sie da bekämpfen in der Ukraine. Und wir sind es auch nicht.“ [▶ 51:47 (ZDFheute, Originalton)](https://www.youtube.com/watch?v=xMo_7HCvRCA&t=3107)
 >
@@ -420,7 +420,7 @@ Der Gipfel, dessen Tagesordnung die Ukraine nicht vorsah, hatte kaum ein anderes
 
 ### Chris Wright
 
-*US-Energieminister* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Chris Wright|Im Wortlaut]]
+*US-Energieminister* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Chris Wright|Im Wortlaut]] · [[DenkerVita/Chris Wright|Vita]]
 
 > „Dollars in Groschen oder Pfennige zu verwandeln, ist schlicht Verarmung von Menschen, egal wie man es etikettiert.“ [▶ 6:13](https://www.youtube.com/watch?v=RlL2907AGDU&t=373)
 >
@@ -428,7 +428,7 @@ Der Gipfel, dessen Tagesordnung die Ukraine nicht vorsah, hatte kaum ein anderes
 
 ### António Costa
 
-*Präsident des Europäischen Rates* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#António Costa|Im Wortlaut]]
+*Präsident des Europäischen Rates* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#António Costa|Im Wortlaut]] · [[DenkerVita/Antonio Costa|Vita]]
 
 > „Und Russland setzt Energie weiter als Waffe ein, indem es die Stromnetze der Ukraine angreift und Familien in Kälte und Dunkelheit zurücklässt.“ [▶ 54:35](https://www.youtube.com/watch?v=RlL2907AGDU&t=3275)
 >
@@ -436,7 +436,7 @@ Der Gipfel, dessen Tagesordnung die Ukraine nicht vorsah, hatte kaum ein anderes
 
 ### Sergej Lawrow
 
-*Russland, Außenminister* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Sergej Lawrow|Im Wortlaut]]
+*Russland, Außenminister* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Sergej Lawrow|Im Wortlaut]] · [[DenkerVita/Sergej Lawrow|Vita]]
 
 > „Ich werde dafür sorgen, Ihnen eine Zusammenstellung von Videomaterial, Fotos und anderem Material zu schicken, aus der Sie erfahren können, was in der Ukraine tatsächlich geschieht und wie Selenskyjs Naziregime aussieht.“ [▶ 1:01:34](https://www.youtube.com/watch?v=RlL2907AGDU&t=3694)
 >
@@ -456,7 +456,7 @@ Drei Dinge fallen auf. Der Gastgeber wollte über Wachstum, Deregulierung, Energ
 
 Gemessen haben wir an den Zeitmarken des Mitschnitts vom ersten Tag, vom Aufruf bis zum nächsten Aufruf, Dank und Verdolmetschung eingerechnet; Trumps Eröffnung und Schlusswort sind zusammengezählt. Die Minuten sind darum ungefähr. Wer in einer anderen Sprache sprach, braucht mit Übersetzung länger, das trifft Prabowo und Tokajew stärker als Burnham. Saudi-Arabiens Außenminister ist nicht mitgezählt, er sagte einen Satz: Der Kronprinz habe schon alles gesagt.
 
-Was die Grafiken nicht zeigen: wer fehlte. Kein Vertreter Südafrikas, keiner der Ukraine, niemand von den Vereinten Nationen. Der Präsident, über dessen Krieg am meisten gesprochen wurde, war auf einem Bildschirm und beendete, so Merz, nach seiner Rede die Schalte. Und Alexander Stubb, der als möglicher Unterhändler der Europäer gilt, sprach über Superintelligenz und Golf. Den Krieg streifte er nur, indem er sich Burnham und anderen anschloss („the cost of conflict especially in Ukraine“, [▶ 1:17:37](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=4657)); Russland nannte er nicht. Die Politologin Cathryn Clüver Ashbrook ([[DenkerVita/Cathryn Cluever Ashbrook|Vita]]) las das im ZDF als Absicht: Wer zwischen Europa und Trump vermitteln soll, verbrennt sich nicht im Plenum ([ZDFheute live, ▶ 33:29](https://www.youtube.com/watch?v=xMo_7HCvRCA&t=2009)).
+Was die Grafiken nicht zeigen: wer fehlte. Kein Vertreter Südafrikas, keiner der Ukraine, niemand von den Vereinten Nationen. Der Präsident, über dessen Krieg am meisten gesprochen wurde, war auf einem Bildschirm und beendete, so Merz, nach seiner Rede die Schalte. Und Alexander Stubb, der als möglicher Unterhändler der Europäer gilt, sprach über KI und Golf. Den Krieg streifte er nur, indem er sich Burnham und anderen anschloss („the cost of conflict especially in Ukraine“, [▶ 1:17:37](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=4657)); Russland nannte er nicht. Die Politologin Cathryn Clüver Ashbrook ([[DenkerVita/Cathryn Cluever Ashbrook|Vita]]) las das im ZDF als Absicht: Wer zwischen Europa und Trump vermitteln soll, verbrennt sich nicht im Plenum ([ZDFheute live, ▶ 33:29](https://www.youtube.com/watch?v=xMo_7HCvRCA&t=2009)).
 
 > [!question] Weitergedacht
 > Elf Redner sprachen über den Klimawandel, in der Erklärung steht er nicht. *Was ist eine gemeinsame Erklärung wert, wenn das, was am häufigsten gesagt wurde, und das, was unterschrieben wurde, so weit auseinanderliegen?*
@@ -737,11 +737,11 @@ Putin und Lawrow beriefen sich in Doral auf die Erklärung, die Xi, Putin und Tr
 
 | Name | Land, Rolle | Vita |
 |---|---|---|
-| [[#JD Vance\|JD Vance]] | USA, Vizepräsident (Vorabend) | *(folgt)* |
+| [[#JD Vance\|JD Vance]] | USA, Vizepräsident (Vorabend) | [[DenkerVita/JD Vance\|Vita]] |
 | [[#Donald Trump\|Donald Trump]] | USA, Gastgeber | [[DenkerVita/Donald Trump\|Vita]] |
 | [[#Xi Jinping\|Xi Jinping]] | China | [[DenkerVita/Xi Jinping\|Vita]] |
 | [[#Mohammed bin Salman\|Mohammed bin Salman]] | Saudi-Arabien, per Video | *(folgt)* |
-| [[#Andy Burnham\|Andy Burnham]] | Vereinigtes Königreich | *(folgt)* |
+| [[#Andy Burnham\|Andy Burnham]] | Vereinigtes Königreich | [[DenkerVita/Andy Burnham\|Vita]] |
 | [[#Sanae Takaichi\|Sanae Takaichi]] | Japan | *(folgt)* |
 | [[#Wladimir Putin\|Wladimir Putin]] | Russland, per Video | [[DenkerVita/Wladimir Putin\|Vita]] |
 | [[#Luiz Inácio Lula da Silva\|Luiz Inácio Lula da Silva]] | Brasilien | *(folgt)* |
@@ -752,31 +752,31 @@ Putin und Lawrow beriefen sich in Doral auf die Erklärung, die Xi, Putin und Tr
 | [[#Carlos Cuerpo\|Carlos Cuerpo]] | Spanien, Erster Vizepremier | *(folgt)* |
 | [[#Rob Jetten\|Rob Jetten]] | Niederlande | *(folgt)* |
 | [[#Lawrence Wong\|Lawrence Wong]] | Singapur | *(folgt)* |
-| [[#Alexander Stubb\|Alexander Stubb]] | Finnland | *(folgt)* |
+| [[#Alexander Stubb\|Alexander Stubb]] | Finnland | [[DenkerVita/Alexander Stubb\|Vita]] |
 | [[#William Ruto\|William Ruto]] | Kenia | *(folgt)* |
 | [[#Schawkat Mirsijojew\|Schawkat Mirsijojew]] | Usbekistan | *(folgt)* |
 | [[#Évariste Ndayishimiye\|Évariste Ndayishimiye]] | Burundi, Vorsitz der Afrikanischen Union | *(folgt)* |
-| [[#Giorgia Meloni\|Giorgia Meloni]] | Italien | *(folgt)* |
-| [[#Mark Carney\|Mark Carney]] | Kanada | *(folgt)* |
-| [[#Anthony Albanese\|Anthony Albanese]] | Australien | *(folgt)* |
+| [[#Giorgia Meloni\|Giorgia Meloni]] | Italien | [[DenkerVita/Giorgia Meloni\|Vita]] |
+| [[#Mark Carney\|Mark Carney]] | Kanada | [[DenkerVita/Mark Carney\|Vita]] |
+| [[#Anthony Albanese\|Anthony Albanese]] | Australien | [[DenkerVita/Anthony Albanese\|Vita]] |
 | [[#Narendra Modi\|Narendra Modi]] | Indien | *(folgt)* |
-| [[#Ursula von der Leyen\|Ursula von der Leyen]] | EU-Kommission | *(folgt)* |
+| [[#Ursula von der Leyen\|Ursula von der Leyen]] | EU-Kommission | [[DenkerVita/Ursula von der Leyen\|Vita]] |
 | [[#Faisal bin Farhan\|Faisal bin Farhan]] | Saudi-Arabien, Außenminister | *(folgt)* |
 | [[#Abdel Fattah al-Sisi\|Abdel Fattah al-Sisi]] | Ägypten | *(folgt)* |
 | [[#Kassym-Jomart Tokajew\|Kassym-Jomart Tokajew]] | Kasachstan | *(folgt)* |
 | [[#Bola Tinubu\|Bola Tinubu]] | Nigeria | *(folgt)* |
-| [[#Jonas Gahr Støre\|Jonas Gahr Støre]] | Norwegen | *(folgt)* |
-| [[#Micheál Martin\|Micheál Martin]] | Irland | *(folgt)* |
+| [[#Jonas Gahr Støre\|Jonas Gahr Støre]] | Norwegen | [[DenkerVita/Jonas Gahr Store\|Vita]] |
+| [[#Micheál Martin\|Micheál Martin]] | Irland | [[DenkerVita/Micheal Martin\|Vita]] |
 | [[#Khaled bin Mohamed bin Zayed\|Khaled bin Mohamed bin Zayed]] | Vereinigte Arabische Emirate | *(folgt)* |
 | [[#Nikol Paschinjan\|Nikol Paschinjan]] | Armenien | *(folgt)* |
 | [[#Mohammed bin Abdulrahman Al Thani\|Mohammed bin Abdulrahman Al Thani]] | Katar | *(folgt)* |
 | [[#Prabowo Subianto\|Prabowo Subianto]] | Indonesien | *(folgt)* |
 | [[#Javier Milei\|Javier Milei]] | Argentinien | *(folgt)* |
-| [[#Karol Nawrocki\|Karol Nawrocki]] | Polen | *(folgt)* |
-| [[#Emmanuel Macron\|Emmanuel Macron]] | Frankreich | *(folgt)* |
-| [[#Friedrich Merz\|Friedrich Merz]] | Deutschland | *(folgt)* |
+| [[#Karol Nawrocki\|Karol Nawrocki]] | Polen | [[DenkerVita/Karol Nawrocki\|Vita]] |
+| [[#Emmanuel Macron\|Emmanuel Macron]] | Frankreich | [[DenkerVita/Emmanuel Macron\|Vita]] |
+| [[#Friedrich Merz\|Friedrich Merz]] | Deutschland | [[DenkerVita/Friedrich Merz\|Vita]] |
 | [[#Recep Tayyip Erdoğan\|Recep Tayyip Erdoğan]] | Türkei | *(folgt)* |
-| [[#Chris Wright\|Chris Wright]] | US-Energieminister | *(folgt)* |
-| [[#António Costa\|António Costa]] | Präsident des Europäischen Rates | *(folgt)* |
-| [[#Sergej Lawrow\|Sergej Lawrow]] | Russland, Außenminister | *(folgt)* |
+| [[#Chris Wright\|Chris Wright]] | US-Energieminister | [[DenkerVita/Chris Wright\|Vita]] |
+| [[#António Costa\|António Costa]] | Präsident des Europäischen Rates | [[DenkerVita/Antonio Costa\|Vita]] |
+| [[#Sergej Lawrow\|Sergej Lawrow]] | Russland, Außenminister | [[DenkerVita/Sergej Lawrow\|Vita]] |
 

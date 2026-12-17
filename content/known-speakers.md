@@ -1815,5 +1815,50 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 ## Lutz Raphael
 **Status:** ✓ Vollanalyse → [[DenkerVita/Lutz Raphael]]
 
+## Friedrich Merz
+**Status:** ✓ Vollanalyse → [[DenkerVita/Friedrich Merz]]
+
+## Emmanuel Macron
+**Status:** ✓ Vollanalyse → [[DenkerVita/Emmanuel Macron]]
+
+## Giorgia Meloni
+**Status:** ✓ Vollanalyse → [[DenkerVita/Giorgia Meloni]]
+
+## Ursula von der Leyen
+**Status:** ✓ Vollanalyse → [[DenkerVita/Ursula von der Leyen]]
+
+## António Costa
+**Status:** ✓ Vollanalyse → [[DenkerVita/Antonio Costa]]
+
+## Andy Burnham
+**Status:** ✓ Vollanalyse → [[DenkerVita/Andy Burnham]]
+
+## Mark Carney
+**Status:** ✓ Vollanalyse → [[DenkerVita/Mark Carney]]
+
+## Anthony Albanese
+**Status:** ✓ Vollanalyse → [[DenkerVita/Anthony Albanese]]
+
+## Jonas Gahr Støre
+**Status:** ✓ Vollanalyse → [[DenkerVita/Jonas Gahr Store]]
+
+## Micheál Martin
+**Status:** ✓ Vollanalyse → [[DenkerVita/Micheal Martin]]
+
 ## Frauke Brosius-Gersdorf
 **Status:** ✓ Vollanalyse → [[DenkerVita/Frauke Brosius-Gersdorf]]
+
+## JD Vance
+**Status:** ✓ Vollanalyse → [[DenkerVita/JD Vance]]
+
+## Chris Wright
+**Status:** ✓ Vollanalyse → [[DenkerVita/Chris Wright]]
+
+## Sergej Lawrow
+**Status:** ✓ Vollanalyse → [[DenkerVita/Sergej Lawrow]]
+
+## Alexander Stubb
+**Status:** ✓ Vollanalyse → [[DenkerVita/Alexander Stubb]]
+
+## Karol Nawrocki
+**Status:** ✓ Vollanalyse → [[DenkerVita/Karol Nawrocki]]
