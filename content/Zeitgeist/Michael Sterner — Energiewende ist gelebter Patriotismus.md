@@ -36,7 +36,7 @@ aliases:
 Quelle: [Energiewende ist gelebter Patriotismus — Klartext zur Energiepolitik](https://www.youtube.com/watch?v=vJclquxvZ8g) (Impuls zur Podiumsdiskussion des Vereins Energiewende Erlangen, Juli 2026)
 
 > [!info] Wer spricht?
-> **Michael Sterner** (*1974*) — Professor für Energiespeicher und Energiesysteme an der OTH Regensburg, Mitentwickler des Power-to-Gas-Konzepts, Mitglied des Bayerischen Energiebeirats. Autor zweier Springer-Standardwerke zu Energiespeichern; kommuniziert auf YouTube parteiunabhängig und wissenschaftsbasiert über Energiepolitik — und geriet dabei schon persönlich mit Wirtschaftsministerin Katharina Reiche aneinander.
+> **Michael Sterner** (*1974*) — Professor für Energiespeicher und Energiesysteme an der OTH Regensburg, Mitentwickler des Power-to-Gas-Konzepts, [nach eigenen Worten](https://www.youtube.com/watch?v=fSC6jE34If0&t=1103) Mitglied des Bayerischen Energiebeirats. Autor zweier Springer-Standardwerke zu Energiespeichern; kommuniziert auf YouTube parteiunabhängig und wissenschaftsbasiert über Energiepolitik — und geriet dabei schon persönlich mit Wirtschaftsministerin Katharina Reiche aneinander.
 >
 > → [[DenkerVita/Michael Sterner|DenkerVita]]
 

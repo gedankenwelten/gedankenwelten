@@ -24,7 +24,7 @@ tags:
 ## Biographischer Snapshot
 
 > [!info] Wer spricht?
-> **Michael Sterner** (*1974*) — Professor für Energiespeicher und Energiesysteme an der OTH Regensburg. Mitentwickler des Power-to-Gas-Konzepts, Mitglied des Bayerischen Energiebeirats. Autor zweier Standardwerke zu Energiespeichern bei Springer. Ist persönlich mit Katharina Reiche aneinandergeraten, als sie Texte von ihm strich — erst die Androhung von Öffentlichkeit und Klage stellte seine wissenschaftliche Freiheit wieder her.
+> **Michael Sterner** (*1974*) — Professor für Energiespeicher und Energiesysteme an der OTH Regensburg. Mitentwickler des Power-to-Gas-Konzepts, [nach eigenen Worten](https://www.youtube.com/watch?v=fSC6jE34If0&t=1103) Mitglied des Bayerischen Energiebeirats. Autor zweier Standardwerke zu Energiespeichern bei Springer. Ist persönlich mit Katharina Reiche aneinandergeraten, als sie Texte von ihm strich — erst die Androhung von Öffentlichkeit und Klage stellte seine wissenschaftliche Freiheit wieder her.
 
 ---
 
@@ -32,7 +32,7 @@ tags:
 
 Michael Sterner ist einer der profiliertesten deutschen Energiewende-Wissenschaftler. An der OTH Regensburg (Ostbayerische Technische Hochschule) leitet er die Forschungsstelle für Energienetze und Energiespeicher (FENES). Seine Karriere ist geprägt von einem Wendepunkt: Die Entwicklung des Power-to-Gas-Konzepts — die Idee, überschüssigen Strom aus Wind und Solar in Wasserstoff oder synthetisches Methan umzuwandeln und im Gasnetz zu speichern. Was 2009 als Doktorarbeit begann, wurde zum technologischen Referenzkonzept der deutschen Energiespeicher-Debatte.
 
-Sterner bewegt sich bewusst an der Schnittstelle von Wissenschaft und Politik: Als Mitglied des Bayerischen Energiebeirats berät er die Landesregierung, gleichzeitig kommuniziert er via YouTube, LinkedIn und Bluesky direkt an ein breites Publikum. Diese Doppelrolle brachte ihm Konflikte ein — unter anderem mit Katharina Reiche, die als Staatssekretärin und später als Wirtschaftsministerin versuchte, seine Veröffentlichungen zu zensieren.
+Sterner bewegt sich bewusst an der Schnittstelle von Wissenschaft und Politik: Dem Bayerischen Energiebeirat gehört er [nach eigenen Worten](https://www.youtube.com/watch?v=fSC6jE34If0&t=1103) an, gleichzeitig kommuniziert er via YouTube, LinkedIn und Bluesky direkt an ein breites Publikum. Diese Doppelrolle brachte ihm Konflikte ein — unter anderem mit Katharina Reiche, die als Staatssekretärin und später als Wirtschaftsministerin versuchte, seine Veröffentlichungen zu zensieren. Von 2023 bis Mitte 2026 gehörte er dem Nationalen Wasserstoffrat der Bundesregierung an ([OTH Regensburg 2023](https://www.oth-regensburg.de/news/detailansicht/prof-sterner-im-nationalen-wasserstoffrat)); im neu berufenen Rat ist er nicht mehr vertreten ([h2-news, 10.07.2026](https://h2-news.de/politik/nationaler-wasserstoffrat-bundesregierung-beruft-17-neue-mitglieder/)).
 
 Sein YouTube-Kanal ist mittlerweile eine der wenigen Stimmen, die Energiepolitik mit Fachkompetenz und ohne Parteibindung analysieren — ein seltener Vermittler zwischen akademischer Tiefe und öffentlicher Verständlichkeit.
 
