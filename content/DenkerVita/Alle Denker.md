@@ -228,6 +228,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Mark Carney|Mark Carney]]** — Kanadas Premier seit 2025, vorher Chef zweier Notenbanken; sprach in Davos vom „Bruch, nicht Übergang“ und ruft die Mittelmächte zusammen
 
+**[[DenkerVita/Carlos Cuerpo|Carlos Cuerpo]]** — Ökonom aus der Finanzverwaltung, seit März 2026 Spaniens Erster Vizepremier; Wachstum wird für ihn erst Wohlstand, wenn es gerecht verteilt ist
+
 ## D
 
 **[[DenkerVita/Yasuo Deguchi|Yasuo Deguchi]]** — Philosoph (*1962, Universität Kyoto), Ko-Vorsitzender des Kyoto Institute of Philosophy; „Self-as-We“: Niemand handelt allein, darum ist das Selbst ein Wir, zu dem das Ich gehört
@@ -496,6 +498,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Marco Jorio|Marco Jorio]]** — Schweizer Historiker, 1988–2014 Chefredaktor des Historischen Lexikons der Schweiz; Gesamtdarstellung der Neutralitätsgeschichte (2023): 1815 von der Schweiz selbst erkämpft, heute an der UNO-Charta neu auszurichten
 
+**[[DenkerVita/Rob Jetten|Rob Jetten]]** — D66-Vorsitzender und seit Februar 2026 Ministerpräsident der Niederlande an der Spitze eines Minderheitskabinetts; früher Klimaminister, will Politik mit „optimisme en realisme“
+
 ## K
 
 **[[DenkerVita/Davi Kopenawa|Davi Kopenawa]]** — Yanomami-Schamane und Sprecher (Brasilien), Mitgründer und Präsident der Hutukara Associação Yanomami, Right Livelihood Award 2019; Worte leben im Gedächtnis, nicht auf Papierhäuten, und wenn der Wald stirbt, stürzt der Himmel; *Der Sturz des Himmels* (mit Bruce Albert, 2010, dt. 2024)
@@ -607,6 +611,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Ursula von der Leyen|Ursula von der Leyen]]** — Präsidentin der EU-Kommission seit 2019, Ärztin, vorher Bundesministerin (CDU); fragte in Doral Putin: Warum nicht heute?
 
 **[[DenkerVita/Sergej Lawrow|Sergej Lawrow]]** — Russlands Außenminister seit 2004; stellt das Völkerrecht gegen die „Regeln“ des Westens und vertrat Putin im Saal von Doral
+
+**[[DenkerVita/Luiz Inacio Lula da Silva|Luiz Inácio Lula da Silva]]** — Präsident Brasiliens, früher Dreher und Gewerkschaftsführer; setzte in Doral gegen die Deregulierung den Multilateralismus und unterschrieb die Erklärung als Einziger nicht
 
 ## M
 
@@ -741,6 +747,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Giorgia Meloni|Giorgia Meloni]]** — Italiens Ministerpräsidentin seit 2022 und Gründerin der Fratelli d'Italia; verurteilt Russlands Invasion, harte Linie in der Migration, will der KI Pausen verordnen
 
 **[[DenkerVita/Micheal Martin|Micheál Martin]]** — Irlands Taoiseach (Fianna Fáil); führte seine Partei aus der schwersten Niederlage zurück an die Macht und will die Einheit der Insel vorbereiten, ohne sie als Sieg zu feiern
+
+**[[DenkerVita/Javier Milei|Javier Milei]]** — Ökonom und Präsident Argentiniens seit 2023, Anarchokapitalist mit der Kettensäge; für ihn verurteilt Regulierung zur Armut, die KI will er nicht vorbeugend regeln
 
 ## N
 
@@ -994,6 +1002,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Jonas Gahr Store|Jonas Gahr Støre]]** — Norwegens Premier (Arbeiterpartei), Diplomat aus der Schule Gro Harlem Brundtlands; fürchtet nach eigenem Wort die alte Technik mehr als die neue und fördert weiter Öl
 
 **[[DenkerVita/Alexander Stubb|Alexander Stubb]]** — Präsident Finnlands seit 2024; nennt seine Haltung wertebasierten Realismus und warnte in Doral vor einer KI-Katastrophe
+
+**[[DenkerVita/Claudia Sheinbaum|Claudia Sheinbaum]]** — Physikerin und Energieforscherin, seit Oktober 2024 erste Präsidentin Mexikos; misst Größe am Glück eines Volkes und ließ 2025 die Richter wählen
 
 ## T
 
