@@ -158,3 +158,4 @@ Beides gehört zusammen. Wer die Vorgeschichte verschweigt, versteht den Krieg n
 - [[Zeitgeist/Konstantin Flemig — Reaktion auf Precht, Russland und die Grenzen der Expertise|Konstantin Flemig — Reaktion auf Precht]] — der Kriegsreporter gegen den Philosophen: Rohstoffe oder Größe
 - [[Zeitgeist/Ivan Krastev — Wie zukunftsfaehig ist Europa#Zeithorizonte der Mächtigen — Trump, Putin, Xi|Ivan Krastev — Wie zukunftsfähig ist Europa?]] — die Zeithorizonte der Mächtigen
 - [[Zeitgeist/Martin Sonneborn — Endloser Krieg|Martin Sonneborn — Endloser Krieg]] — der Krieg als Geschäft, eine Rechnung, in der der fehlt, der angefangen hat
+- [[Zeitgeist/G20 Miami — Ein Gipfel, viele Stimmen|G20 Miami — Ein Gipfel, viele Stimmen]] — seine Rede per Video in Doral (14.12.2026) im Kreml-Wortlaut und der Widerspruch der Europäer danach

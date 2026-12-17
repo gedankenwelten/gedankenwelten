@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*423 Notes — automatisch generiert · nach Thema sortiert*
+*426 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -272,7 +272,9 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Diba Mirzaei — Irankrieg & Geschichte (Jung & Naiv 815)|Diba Mirzaei — Irankrieg & Geschichte (Jung & Naiv 815)]] — Wer den Krieg gegen Iran verstehen will, muss bis 1971 zurückblicken. Die Iran-Forscherin Diba Mirzaei erzählt von der Revolution, dem Krieg mit dem Irak und den blinden Flecken des Westens.
 - [[Zeitgeist/Wolodymyr Selenskyj — Ein Praesident im Krieg|Ein Präsident im Krieg]] — Er schläft nicht, er telefoniert nachts mit der Flugabwehr, und nach Butscha wollte er zum ersten Mal einen Menschen töten: Wolodymyr Selenskyj über den Preis, ein Land durch den Krieg zu führen.
 - [[Zeitgeist/Florian Homm - Ich war eine Leistungsmaschine|Florian Homm — Ich war eine Leistungsmaschine]] — Zwei Jets, Schlösser, eine Jacht, und mit 47 einsam: Ex-Hedgefonds-Manager Florian Homm über die Leere an der Spitze und eine Machtordnung, die er hinter den Märkten zu erkennen glaubt.
+- [[Zeitgeist/G20 Miami — Ein Gipfel, viele Stimmen|G20 Miami — Ein Gipfel, viele Stimmen]] — Ein Gastgeber, der die Gästeliste schreibt, ein Präsident, der nur auf dem Bildschirm kam, und eine Erklärung ohne die Ukraine und ohne das Klima: Der Gipfel von Doral in den Worten aller, die dort sprachen.
 - [[Zeitgeist/Gerdes — Ukraine Zelensky wird staerker|Gerdes — Ukraine: Zelensky wird stärker]] — Ein EU-Kredit über 90 Milliarden Euro sichert die Ukraine bis 2027. Gerdes sammelt die Zeichen, dass Selenskyj an Spielraum gewinnt, und die Gegenerzählungen, mit denen Moskau antwortet.
+- [[Zeitgeist/auslandsjournal — Handicap Trump|Handicap Trump — Ein Gipfel im Golfclub]] — Ein Gastgeber, der die Gästeliste schreibt und am Zimmerpreis verdient, ein Gast, der nur auf dem Bildschirm kommt und vor der Antwort auflegt: Drei ZDF-Korrespondenten erzählen den ersten Tag von Doral und streiten, was er wert ist.
 - [[Zeitgeist/Hanna Notte und Sergey Lagodinsky — Globales Kraeftemessen|Hanna Notte und Sergey Lagodinsky — Globales Kräftemessen]] — Russland war nie isoliert, nur aus Europa betrachtet: Hanna Notte und Sergey Lagodinsky über Dankbarkeit, die Moskau geerbt hat, und einen Westen, der seine eigenen Regeln zerbröseln ließ.
 - [[Zeitgeist/Koschi Politik — ICE erschiesst Joan Sebastian Guerrero|ICE erschießt Joan Sebastián Guerrero — der zweite Tote in einer Woche]] — Arbeitserlaubnis, Social Security Number, die dreijährige Tochter auf der Rückbank — und wieder war es der Falsche. Diesmal begründet DHS den Schuss nicht mit Notwehr, sondern mit „öffentlicher Sicherheit“.
 - [[Zeitgeist/Koschi Politik — ICE erschiesst Lorenzo Salgado|ICE erschießt Lorenzo Salgado — ein Tod auf dem Weg zur Arbeit]] — 35 Jahre in Houston, drei Söhne durchs College, ein laufendes Visa-Verfahren — dann ein unmarkierter SUV, Schüsse, und ein Sohn, der den Vater in einem Facebook-Video sterben hört.
@@ -347,6 +349,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Franziska Davies — Der Holodomor|Franziska Davies — Der Holodomor]] — Der Hunger von 1932/33 war nicht gegen die Ukraine geplant, aber er wurde gegen sie benutzt. Die Historikerin Franziska Davies erzählt, wie Stalin einer Nation das Rückgrat brechen wollte und warum so lange kaum jemand davon sprach.
 - [[Zeitgeist/Franziska Davies — Die Ukraine als Nation|Franziska Davies — Die Ukraine als Nation]] — Eine Sprache, die es angeblich nicht gab, wurde trotzdem verboten. Die Historikerin Franziska Davies erzählt, wie die Ukraine zwischen zwei Imperien zur Nation wurde, und warum ihre Geschichte ohne die jüdische nicht zu verstehen ist.
 - [[Zeitgeist/WDR Europaforum — Frieden schaffen mit immer mehr Waffen|Frieden schaffen mit immer mehr Waffen?]] — Drei Menschen streiten über Aufrüstung — und der Streit dreht sich nicht um Zahlen, sondern darum, wie weit man in die Zukunft rechnen darf, wenn heute Morgen die Sirenen gingen.
+- [[Zeitgeist/G20 Miami — Die Reden im Wortlaut|G20 Miami — Die Reden im Wortlaut]] — Einundvierzig Stimmen eines Gipfels, jede mit eigenem Satz und eigener Zeitmarke: die Reden von Doral in Auszügen, englisch wie gesprochen oder verdolmetscht, und auf Deutsch.
 - [[Zeitgeist/GfbV — Jesidische Familien in der Diaspora|GfbV — Jesidische Familien in der Diaspora]] — Ein Vortrag, der um Anerkennung bittet — zehn Monate bevor sie kam. Alles andere, worum er bittet, ist bis heute offen.
 - [[Zeitgeist/Gilda con Arne 20 — Humanitäre Intervention im Iran & Boris Palmer|Gilda con Arne #20 — Humanitäre Intervention im Iran & Boris Palmer]] — Darf man ein Volk mit Bomben vor seinem Regime retten? Der Völkerrechtler Kai Ambos sagt: nach dem Recht nicht, und das Recht ist nicht schuld, sondern die Staaten, die es nicht durchsetzen.
 - [[Zeitgeist/Herfried Münkler — Muss es Kriege geben|Herfried Münkler — Muss es Kriege geben?]] — Mit der Sesshaftigkeit entstand der Unterschied zwischen Krieg und Frieden. Herfried Münkler fragt, ob es Kriege geben muss, und kommt zu einer unbequemen These: Auch Friedenszeiten erzeugen Krieg.

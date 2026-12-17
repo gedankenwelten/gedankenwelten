@@ -6841,3 +6841,23 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Notiz** | [[Zeitgeist/Frauke Brosius-Gersdorf und Michel Friedman — Respekt]] |
 | **DenkerVita** | [[DenkerVita/Frauke Brosius-Gersdorf]] · [[DenkerVita/Michel Friedman]] |
 | **Transkript** | `Gedankenwelten/Transkripte/BrosiusGersdorf_Friedman_Respekt_Whisper_Transkript.txt` (mlx-whisper large-v3-turbo, Abdeckung bis zum Ende) · YouTube-Untertitel `BrosiusGersdorf_Friedman_Respekt_Transkript.txt` · Sprecher-Zuordnung `BrosiusGersdorf_Friedman_Respekt_Sprecher.txt` |
+
+## G20-Gipfel Miami (Doral), 14./15.12.2026 — die Reden
+
+| | |
+|---|---|
+| **Mitschnitte (Weißes Haus, gemeinfrei)** | [Erste Plenarsitzung, 14.12.](https://www.youtube.com/watch?v=BBqtdu4nmqI) (3:22 Std.) · [Zweite Plenarsitzung, 15.12.](https://www.youtube.com/watch?v=RlL2907AGDU) (1:33 Std.) · [Sitzung mit Arbeitsessen, 15.12.](https://www.youtube.com/watch?v=9iAaT7uyQ-g) (1:21 Std.) · [Vance am Vorabend, 12.12.](https://www.youtube.com/watch?v=CxT4AePfLvo) |
+| **Wortlaut** | [Putins Rede (Kreml, CC BY 4.0)](http://en.kremlin.ru/events/president/transcripts/81528) · [Doral-Erklärung](http://en.kremlin.ru/supplement/6634) · [Modis Redetext](https://www.narendramodi.in/prime-minister-narendra-modi-s-remarks-during-g20-session-on-growth-and-deregulation-in-miami-usa-14th-december-twenty-twenty-six-611129) |
+| **Deutscher Originalton Merz** | [ZDFheute-Übertragung](https://www.youtube.com/watch?v=xMo_7HCvRCA) · [Pressestatement bei phoenix](https://www.youtube.com/watch?v=u6jYe9_dJUk) |
+| **Notiz** | [[Zeitgeist/G20 Miami — Ein Gipfel, viele Stimmen]] · Begleitseite [[Zeitgeist/G20 Miami — Die Reden im Wortlaut]] |
+| **Transkripte** | `Gedankenwelten/Transkripte/G20Miami_WH_Plenum1412_Transkript.txt` · `…_Plenum1512_…` · `…_Lunch_…` · `…_Vance_…` · `…_ZDFheute_…` · `…_phoenix_Merz_…` · `…_Uebergabe_UK_…` |
+
+## auslandsjournal — Handicap Trump (15.12.2026)
+
+| | |
+|---|---|
+| **Podcast / Video** | [Handicap Trump – G20-Gipfel im Golfclub \| Der Trump Effekt #86](https://www.youtube.com/watch?v=ym_k_JOF6EI) — Kanal *ZDFheute Nachrichten*, aufgezeichnet 14.12.2026, veröffentlicht 15.12.2026, 49 Min. |
+| **Sprechende** | Katrin Eigendorf (Moderation) · Ulf Röller · Elmar Theveßen |
+| **Notiz** | [[Zeitgeist/auslandsjournal — Handicap Trump]] |
+| **Transkript** | `Gedankenwelten/Transkripte/G20Miami_TrumpEffekt86_Transkript.txt` (Sprecherzuordnung: `G20Miami_TrumpEffekt86_Sprecher.txt`) |
+| **Kanal** | [ZDFheute Nachrichten (YouTube)](https://www.youtube.com/@ZDFheute) · [zdfheute.de](https://www.zdfheute.de/) |

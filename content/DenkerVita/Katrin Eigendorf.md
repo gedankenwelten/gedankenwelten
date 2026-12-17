@@ -104,3 +104,4 @@ Die zweiten Moskauer Jahre (2015–2018) und die frühe Arbeit über die russisc
 - [[Zeitgeist/auslandsjournal — Trump allein zu Haus|Trump allein zu Haus — Das One-and-Done-Syndrom]]
 - [[Zeitgeist/auslandsjournal — Trumps Buddies|Trumps Buddies — Was Freundschaft kostet]]
 - [[Zeitgeist/auslandsjournal — Lassen wir Putin gewinnen|Lassen wir Putin gewinnen? — Ein Streit über Stärke]] — Der Trump Effekt #84: Täter-Opfer-Umkehr bei Kushner, Solowjows Propaganda, Russlands „feige Manöver“, Korruption und Pressefreiheit in der Ukraine: „Es ist beides“
+- [[Zeitgeist/auslandsjournal — Handicap Trump|Handicap Trump — Ein Gipfel im Golfclub]] — Der Trump Effekt #86 zum G20-Gipfel von Doral, sie moderiert aus Frankfurt

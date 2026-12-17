@@ -165,3 +165,4 @@ Dass manche im Westen bei den Uiguren wegsehen, weil China ihnen als Gegengewich
 - [[Zeitgeist/Ivan Krastev — Wie zukunftsfaehig ist Europa#Zeithorizonte der Mächtigen — Trump, Putin, Xi|Ivan Krastev — Wie zukunftsfähig ist Europa?]] — drei Mächtige, drei unvereinbare Zeithorizonte
 - [[Panorama/Wie viel Ueberwachung vertraegt die Freiheit|Wie viel Überwachung verträgt die Freiheit?]] — Xinjiang als der härteste dokumentierte Fall, wo Schutz in Herrschaft kippt
 - [[Zeitgeist/Nicholas Potter — Die neue autoritäre Linke (taz Talk)|Nicholas Potter — Die neue autoritäre Linke]] — warum ein Teil der Linken bei den Uiguren wegsieht
+- [[Zeitgeist/G20 Miami — Ein Gipfel, viele Stimmen|G20 Miami — Ein Gipfel, viele Stimmen]] — seine Rede in Doral: China als Hüter des offenen Handels, zum Krieg kein Wort

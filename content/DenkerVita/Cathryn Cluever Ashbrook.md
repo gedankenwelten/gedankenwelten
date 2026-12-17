@@ -70,3 +70,4 @@ Clüver Ashbrook ist eine liberale, transatlantisch orientierte Politikwissensch
 
 - [[Zeitgeist/Cathryn Cluever Ashbrook - Der amerikanische Weckruf|Cathryn Clüver Ashbrook — Der amerikanische Weckruf]]
 - [[Zeitgeist/MONITOR — Trumps Milliarden mit der Praesidentschaft|MONITOR — Trumps Milliarden mit der Praesidentschaft]]
+- [[Zeitgeist/G20 Miami — Ein Gipfel, viele Stimmen|G20 Miami — Ein Gipfel, viele Stimmen]] — ihre Deutung von Vances Rede bei ZDFheute live, als Lesart gekennzeichnet
