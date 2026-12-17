@@ -350,6 +350,10 @@ Uwe Krüger fand dasselbe Muster bei Leitjournalisten in Atlantik-Brücke, Bilde
 
 Wie Bülows Befund im Finanzsektor aussieht, zeigt eine Note über BlackRock: Im Lobbyregister nennt die deutsche Tochter für 2025 dreizehn Gesetzesvorhaben, ihre Stellungnahme zur Frühstart-Rente ging an Kanzleramt, Finanz- und Wirtschaftsministerium. Ob sie an den Gesetzen etwas änderte, lässt sich nicht belegen, weil es keinen exekutiven Fußabdruck gibt.
 
+### → [[Zeitgeist/Michael Sterner — Wie aus 20 Milliarden drei wurden#Das Parlament hält sich eine Regierung|Michael Sterner — Wie aus 20 Milliarden drei wurden]]
+
+Ein Gegenbeispiel zum Abnickparlament: Im Dezember 2026 setzten die Koalitionsfraktionen das EEG gegen den Entwurf der eigenen Ministerin durch, wieder beim Erneuerbare-Energien-Gesetz.
+
 ---
 
 ## Weiterdenken

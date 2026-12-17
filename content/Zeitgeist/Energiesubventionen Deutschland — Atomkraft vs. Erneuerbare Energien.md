@@ -298,6 +298,10 @@ Die Doppelbelastung beim bidirektionalen Laden ist eine heutige Variante desselb
 
 Hamm-Uentrop zeigt, wie Folgekosten beim Staat landen. Den sicheren Einschluss des Hochtemperaturreaktors THTR-300 teilten sich lange Bund, Land NRW und die Gesellschafter der Betreiberfirma HKG zu je einem Drittel, den Rückbau regelte der Vertrag von 1989 nicht ([Bundestag, hib 2013](https://www.bundestag.de/webarchiv/presse/hib/2013_09/03-257338)). Die HKG klagte auf volle Kostenübernahme und verlor ([Landgericht Düsseldorf 2024](https://www.lg-duesseldorf.nrw.de/behoerde/presse/pressemitteilungen_2024/09_2024-Urteil-Rueckbau-THTR-300.pdf)), 2025 beantragte sie Insolvenz. Im Oktober 2026 einigten sich Bund, Land und Gesellschafter laut Lokalpresse darauf, dass die HKG in die bundeseigene EWN übergeht; die Kosten nennt die *WA* „mehrere hundert Millionen Euro. Mindestens“.
 
+### → [[Zeitgeist/Michael Sterner — Wie aus 20 Milliarden drei wurden|Michael Sterner — Wie aus 20 Milliarden drei wurden]]
+
+Wie viel ein Förderjahrgang kostet, ist eine Wette auf den Börsenpreis. Beim EEG-Kompromiss 2027 lagen die Rechnungen von Ministerium und Michael Sterner darum um Milliarden auseinander.
+
 ---
 
 ## Weiterdenken

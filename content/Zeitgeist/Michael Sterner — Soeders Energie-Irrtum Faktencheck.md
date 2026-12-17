@@ -252,6 +252,10 @@ MONITOR zeigt Söders SMR-Vorstoß („Blaupause made in Bavaria") im O-Ton, den
 
 Söders zweiter Atom-Vorstoß, die Transmutation, fällt beim Akkudoktor an denselben Stellen durch. Sterners Russland-Argument kehrt dort verschärft wieder: Mehr als die Hälfte der SMR-Konzepte braucht höher angereicherten Brennstoff, den es kommerziell nur aus Russland gibt.
 
+### → [[Zeitgeist/Michael Sterner — Wie aus 20 Milliarden drei wurden#Zwei Arten von Geld|Michael Sterner — Wie aus 20 Milliarden drei wurden]]
+
+Was der „Max“ kostet und was er spart, rechnet Sterner beim EEG-Kompromiss 2027 vor: Für flexibel gefahrene Biogasanlagen setzt er 4,9 Milliarden Nutzen an.
+
 ---
 
 ## Weiterdenken

@@ -410,6 +410,14 @@ Lehmann nennt Volksentscheide ein wunderbares Mittel und weiß, dass sie *„auc
 
 Jung erinnert an Anhalt 1932, Lucke hält den Weimar-Vergleich für schwach, weil damals ein großer Teil der Republik nicht demokratisch gesonnen war. Der Abschnitt gibt ihm eine Zahl (im Juli 1932 knapp 58 Prozent für Parteien, die die Republik abschaffen wollten) und lenkt zugleich den Blick auf die konservativen Eliten: Nach Daniel Ziblatt hing das Schicksal der Demokratien daran, wie konservative Parteien mit ihrer radikalen Rechten umgingen. Nach unserer Einordnung ist das die Frage hinter den fünf Stimmen über dem Durst.
 
+### → [[Zeitgeist/Michael Sterner — Wie aus 20 Milliarden drei wurden#Das Parlament hält sich eine Regierung|Michael Sterner — Wie aus 20 Milliarden drei wurden]]
+
+Drei Tage vor diesem Abend sagte Sepp Müller in Zerbst „Ein Parlament hält sich eine Regierung“. Im EEG-Streit setzte die Unionsfraktion damit ihren Entwurf gegen die eigene Ministerin durch.
+
+### → [[Frauke Brosius-Gersdorf und Michel Friedman — Respekt|Brosius-Gersdorf und Friedman — Respekt]]
+
+Eine Woche später im Jüdischen Museum: Friedman, der beim Wahlgang auf der Tribüne saß, und Frauke Brosius-Gersdorf streiten über die leise Störung, den Handschlag und die Gleichbehandlung des Landes.
+
 ---
 
 ## Weiterdenken

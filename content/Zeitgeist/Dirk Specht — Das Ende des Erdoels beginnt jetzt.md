@@ -281,6 +281,10 @@ Laschyk baut Spechts Satz vom gesetzlich verordneten Gleichschritt zu einer ganz
 
 Liebreich erzählt die Wende als Verdrängung ohne Verbot, vom Pferd zum Auto. Spechts asiatische Krisenrezepte aus Einschränkung und Angebot und seine Frage, ob billiges Öl den Verbrauch verlängert, sind die Gegenprobe zu dieser Erzählung.
 
+### → [[Zeitgeist/Michael Sterner — Wie aus 20 Milliarden drei wurden#Zwei Arten von Geld|Michael Sterner — Wie aus 20 Milliarden drei wurden]]
+
+Was als Kosten zählt, entschied auch den Streit um den EEG-Kompromiss 2027: eine Förderrechnung des Ministeriums gegen Sterners Saldo, der den Nutzen fürs Netz abzieht.
+
 ---
 
 ## Weiterdenken

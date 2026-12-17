@@ -204,3 +204,7 @@ Das US-Gegenstück zur Reiche-Blockade: Solar und Speicher stellen 91 % der neue
 
 Was Sterner als verschwiegene Studie beschreibt, findet Greenpeace per Umweltinformationsgesetz eine Stufe weiter: Ein Gutachten wird zwischen Entwurf und Veröffentlichung in Richtung Gas nachgeschärft, und dem Parlament heißt es, es sei „unverändert“ erschienen.
 
+### → [[Zeitgeist/Michael Sterner — Wie aus 20 Milliarden drei wurden|Wie aus 20 Milliarden drei wurden]]
+
+Wie das EEG im Dezember 2026 ausging und was die Koalitionsfraktionen gegen den Entwurf der Ministerin durchsetzten, erzählt Sterner dort.
+
