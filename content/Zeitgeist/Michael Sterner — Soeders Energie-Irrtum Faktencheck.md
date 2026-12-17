@@ -20,7 +20,7 @@ aliases:
 Quelle: [Söders Energie-Irrtum? Der fundierte Faktencheck](https://www.youtube.com/watch?v=G530Iz7dHOg)
 
 > [!info] Wer spricht?
-> **Michael Sterner** (*1974*) — Professor für Energiespeicher und Energiesysteme an der OTH Regensburg. Mitentwickler des Power-to-Gas-Konzepts, Mitglied des Bayerischen Energiebeirats. Autor zweier Standardwerke zu Energiespeichern bei Springer. Ist persönlich mit Katharina Reiche aneinandergeraten, als sie Texte von ihm strich — erst die Androhung von Öffentlichkeit und Klage stellte seine wissenschaftliche Freiheit wieder her.
+> **Michael Sterner** (*1974*) — Professor für Energiespeicher und Energiesysteme an der OTH Regensburg. Mitentwickler des Power-to-Gas-Konzepts, [nach eigenen Worten](https://www.youtube.com/watch?v=fSC6jE34If0&t=1103) Mitglied des Bayerischen Energiebeirats. Autor zweier Standardwerke zu Energiespeichern bei Springer. Ist persönlich mit Katharina Reiche aneinandergeraten, als sie Texte von ihm strich — erst die Androhung von Öffentlichkeit und Klage stellte seine wissenschaftliche Freiheit wieder her.
 >
 > → [[DenkerVita/Michael Sterner|DenkerVita]]
 
