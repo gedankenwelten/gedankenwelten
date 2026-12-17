@@ -111,7 +111,7 @@ Dazu, wenige Sätze vorher [▶ 11:35](https://www.youtube.com/watch?v=BBqtdu4nm
 
 - [▶ 6:59](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=419) „Dr. Way“ = TSMC-Chef C. C. Wei [unsicher].
 - [▶ 24:34](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=1474) Trump ruft den britischen Premier mit „Rishi“ auf (Untertitel); danach „Thank you very much, Andy“ [▶ 31:32](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=1892). Ob er sich versprach oder die Untertitel falsch hören, ist aus dem Text nicht zu entscheiden [unsicher].
-- [▶ 1:29:57](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=5397) „President Museveni, my friend“ — gemeint ist Mirsijojew (Usbekistan); ob Versprecher oder Hörfehler [unsicher].
+- [▶ 1:29:57](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=5397) „President Museveni, my friend“ — gemeint ist Mirsijojew (Usbekistan), dessen Auftritt im ersten Plenum das usbekische Präsidialamt bestätigt ([president.uz](https://president.uz/en/lists/view/9956)); ob Versprecher oder Hörfehler [unsicher].
 - [▶ 8:31](https://www.youtube.com/watch?v=RlL2907AGDU&t=511) „right, Ludia?“ = Claudia (Sheinbaum) [unsicher].
 - [▶ 12:19](https://www.youtube.com/watch?v=RlL2907AGDU&t=739) „Lee Zeldon“ = Lee Zeldin (EPA).
 - [▶ 17:40](https://www.youtube.com/watch?v=RlL2907AGDU&t=1060) „we were selling a $185“ = 1,85 $ (Gallone); „tfold“ = tenfold.
@@ -618,6 +618,8 @@ Auftritte: Tag 1 ([▶ 1:29:57](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=53
 > „Distinguished colleagues, both international security and the well-being of people in countries outside the G20 depend to a great extent on coordinated action among the major powers. Central Asia is experiencing this first hand. In this regard, constructive dialogue among the United States, China, and Russia is of particular importance. […] In this context, I propose establishing a platform for partnership between the G20 and emerging middle powers. The platform would bring together the efforts of governments, the business community, and development banks. We believe this work should begin with the implementation of joint projects involving the countries of Central Asia and [the] South Caucasus. The peace achieved between Azerbaijan and Armenia through the efforts of the President of [the] United States is opening the way to link flagship initiatives such as [the] Trans-Caspian and Middle Corridor. This will shape a new architecture of connectivity across Eurasia.“
 >
 > „Verehrte Kollegen, sowohl die internationale Sicherheit als auch das Wohlergehen der Menschen in Ländern außerhalb der G20 hängen in hohem Maß vom abgestimmten Handeln der Großmächte ab. Zentralasien erlebt das aus erster Hand. Deshalb ist ein konstruktiver Dialog zwischen den Vereinigten Staaten, China und Russland von besonderer Bedeutung. […] In diesem Zusammenhang schlage ich vor, eine Partnerschaftsplattform zwischen der G20 und aufstrebenden Mittelmächten einzurichten. Die Plattform würde die Anstrengungen von Regierungen, Wirtschaft und Entwicklungsbanken bündeln. Wir meinen, diese Arbeit sollte mit gemeinsamen Projekten beginnen, an denen die Länder Zentralasiens und des Südkaukasus beteiligt sind. Der durch die Bemühungen des Präsidenten der Vereinigten Staaten erreichte Frieden zwischen Aserbaidschan und Armenien öffnet den Weg, Leitprojekte wie die Transkaspische Route und den Mittleren Korridor zu verbinden. Das wird eine neue Architektur der Konnektivität in Eurasien formen.“
+>
+> *Die Verdolmetschung sagt „Trans-Caspian“; das usbekische Präsidialamt gibt die Stelle als „the Trump Route and the Middle Corridor“ wieder ([president.uz](https://president.uz/en/lists/view/9956)).*
 
 
 *Sprache: verdolmetscht (vermutlich Usbekisch oder Russisch) [unsicher].*
@@ -914,7 +916,7 @@ Dazu [▶ 2:17:00](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=8220): „I'm s
 <details><summary>Was die Abschrift unsicher lässt</summary>
 
 - Der Großvater-Satz ist rechnerisch eine Zuspitzung (drei Generationen à ~80 Jahre); so gesagt, kein Hörfehler.
-- [▶ 2:14:40](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=8080) „Trans route“ / „Trans road“ — vermutlich die TRIPP-Route (Trump Route) oder Transkaspische Route [unsicher].
+- [▶ 2:14:40](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=8080) „Trans route“ / „Trans road“ = die Trump-Route (TRIPP); der offizielle Wortlaut sagt „the Trump Route“ ([Akorda](https://www.akorda.kz/en/president-kassym-jomart-tokayev-takes-part-in-the-first-session-of-the-g20-leaders-summit-15114030)).
 - [▶ 2:17:46](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=8266) „You're doing a great job. I hear a lot about it.“ — Sprecherwechsel zu Trump wahrscheinlich [unsicher].
 
 </details>

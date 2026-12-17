@@ -94,6 +94,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Anthony Albanese|Anthony Albanese]]** — Australiens Premier seit 2022 (Labor), aufgewachsen bei einer alleinerziehenden Mutter in einer Sozialwohnung in Sydney; will, dass Technik den Menschen dient
 
+**[[DenkerVita/Ilham Alijew|Ilham Alijew]]** — Aserbaidschans Präsident seit 2003, Nachfolger seines Vaters; nennt Öl ein Geschenk Gottes und unterschrieb mit Armenien die Washingtoner Friedenserklärung
+
 ## B
 
 **[[DenkerVita/Susan Benesch|Susan Benesch]]** — Menschenrechtsjuristin und Gründerin des Dangerous Speech Project, erforscht, welche Rede Gewalt zwischen Gruppen anstiftet und wie man ihr ohne Zensur begegnet
@@ -304,6 +306,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Renate Ellmenreich|Renate Ellmenreich]]** — Pfarrerin, in den 1970ern Leiterin der Jungen Gemeinde Jena, Mutter von Domaschks Tochter Julia; sucht seit Ende 1989 die Wahrheit über seinen Tod, Strafanzeige, sechs Jahre in den Akten, Arbeitsgruppe 2015
 
+**[[DenkerVita/Recep Tayyip Erdogan|Recep Tayyip Erdoğan]]** — Präsident der Türkei, regiert seit 2003, Gründer der AKP; für Anhänger der Modernisierer, für Menschenrechtler der Weg in den Autoritarismus
+
 ## F
 
 **[[DenkerVita/Andrew Fraser|Andrew Fraser]]** — Reise- und Reportage-YouTuber, filmt seit 2023 Lebensweisen und Umweltschäden in Süd- und Südostasien, zuvor Co-Host der Best Ever Food Review Show
@@ -339,6 +343,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Philipp Felsch|Philipp Felsch]]** — Kultur- und Wissenschaftshistoriker (HU Berlin); erzählt die Geschichte der Theorie, vom Merve-Verlag über Nietzsches Rettung bis Habermas
 
 **[[DenkerVita/Ali Fathollah-Nejad|Ali Fathollah-Nejad]]** — Deutsch-iranischer Politikwissenschaftler, Gründer des Center for Middle East and Global Order, Hertie School; *Iran – Wie der Westen seine Werte und Interessen verrät* (2025); am Verhandlungstisch fehlt die iranische Gesellschaft.
+
+**[[DenkerVita/Faisal bin Farhan|Faisal bin Farhan]]** — Saudi-Arabiens Außenminister, in Frankfurt geboren; misst Energiesicherheit daran, ob die Energie bei den Bedürftigsten ankommt
 
 ## G
 
@@ -576,6 +582,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Sven Körner|Sven Körner]]** — Informatiker und KI-Unternehmer (KIT, thingsTHINKING/semantha, Aleph Alpha), nimmt der KI den Zauber („nur viel Mathe“) und wirbt für europäische KI im Engineering statt im Chat
 
+**[[DenkerVita/Khaled bin Mohamed bin Zayed|Khaled bin Mohamed bin Zayed]]** — Kronprinz von Abu Dhabi, früher stellvertretender Nationaler Sicherheitsberater; spricht für die Emirate von Vertrauen und Offenheit, während um ihre Rolle im Sudan gestritten wird
+
 ## L
 
 **[[DenkerVita/Henrietta Lacks|Henrietta Lacks]]** — Patientin und Mutter aus Baltimore (1920–1951), aus deren Krebszellen ohne ihr Wissen die HeLa-Zelllinie wuchs; ihre Geschichte steht für Einwilligung, Rassismus in der Medizin und die Frage, wem der Körper gehört
@@ -754,6 +762,12 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Narendra Modi|Narendra Modi]]** — Indiens Premier seit 2014, Hindu-Nationalist und Reformer; Stimme des Globalen Südens, die sich an keinen Block binden will
 
+**[[DenkerVita/Mohammed bin Salman|Mohammed bin Salman]]** — Kronprinz und Premier Saudi-Arabiens, Vision 2030 und die Öffnung im Alltag; nach US-Geheimdiensten billigte er die Operation gegen Khashoggi, was er bestreitet
+
+**[[DenkerVita/Mohammed bin Abdulrahman Al Thani|Mohammed bin Abdulrahman Al Thani]]** — Katars Premier und Außenminister, Vermittler mit allen Seiten, auch mit der Hamas; den israelischen Vorwurf der Hamas-Nähe weist er zurück
+
+**[[DenkerVita/Schawkat Mirsijojew|Schawkat Mirsijojew]]** — Usbekistans Präsident seit 2016, Reformer eines „Neuen Usbekistan“, schlägt der G20 eine Plattform für aufstrebende Mittelmächte vor; Kritik am Präsidenten bleibt strafbar
+
 ## N
 
 **[[DenkerVita/Paul Ninus Naujoks|Paul Ninus Naujoks]]** — Autor, Speaker und trans Aktivist aus Hamburg (*1995), erzählt in Kurzgeschichten vom Weg eines trans Mannes in die Männlichkeit
@@ -831,6 +845,10 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Richard David Precht|Richard David Precht]]** — Philosoph und Publizist (*1964, Solingen), Bestsellerautor, ZDF-Sendung *Precht* und Podcast *Lanz + Precht*; trägt die Philosophie ins breite Publikum und widerspricht dem Konsens — Pflichtjahre, Grundeinkommen, Medienkritik (*Die vierte Gewalt*), Skepsis gegen Waffenlieferungen
 
 **[[DenkerVita/Martin Pfister|Martin Pfister]]** — Politiker (Die Mitte), seit 2025 Bundesrat und Vorsteher des VBS, Historiker, vorher Zuger Regierungsrat; Sicherheit ist auch eine Systemfrage, die Armee ist eine Ausbildungsarmee geworden, finanzieren soll es eine befristete Mehrwertsteuer
+
+**[[DenkerVita/Prabowo Subianto|Prabowo Subianto]]** — Indonesiens Präsident seit 2024, früherer General, verspricht Wachstum mit Gerechtigkeit und schließt Staatsunternehmen
+
+**[[DenkerVita/Nikol Paschinjan|Nikol Paschinjan]]** — Armeniens Premier seit der Samtenen Revolution 2018, früher Journalist; sucht nach der Niederlage um Bergkarabach den Frieden mit Aserbaidschan und den Weg nach Europa
 
 ## Q
 
@@ -1009,6 +1027,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Claudia Sheinbaum|Claudia Sheinbaum]]** — Physikerin und Energieforscherin, seit Oktober 2024 erste Präsidentin Mexikos; misst Größe am Glück eines Volkes und ließ 2025 die Richter wählen
 
+**[[DenkerVita/Abdel Fattah al-Sisi|Abdel Fattah al-Sisi]]** — General, der 2013 Mursi stürzte, seit 2014 Präsident Ägyptens; er bestreitet, dass es politische Gefangene gibt, Human Rights Watch dokumentiert Rabaa und Tausende Inhaftierte
+
 ## T
 
 **[[DenkerVita/Raymond Torres|Raymond Torres]]** — Ökonom, Konjunkturdirektor der Denkfabrik Funcas (Madrid), 2007–2016 Leiter der Forschungsabteilung der ILO; warum Spaniens Wachstum in den Haushalten nicht ankommt: Wohnungsmangel, niedrige Löhne, unterschätzte Inflation
@@ -1051,6 +1071,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Sanae Takaichi|Sanae Takaichi]]** — Japans erste Premierministerin, Nationalkonservative aus der Schule Shinzō Abes mit harter Linie gegenüber China
 
 **[[DenkerVita/To Lam|Tô Lâm]]** — Vietnams Parteichef und Präsident, früher Minister für öffentliche Sicherheit; Reformen im Tempo, Repression nach Human Rights Watch
+
+**[[DenkerVita/Kassym-Jomart Tokajew|Kassym-Jomart Tokajew]]** — Kasachstans Präsident seit 2019, Diplomat und früherer UN-Spitzenbeamter; baut den Staat per neuer Verfassung um, 2022 gab er den Schießbefehl
 
 ## U
 

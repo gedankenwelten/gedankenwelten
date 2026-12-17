@@ -1892,3 +1892,36 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Lawrence Wong
 **Status:** ✓ Vollanalyse → [[DenkerVita/Lawrence Wong]]
+
+## Mohammed bin Salman
+**Status:** ✓ Vollanalyse → [[DenkerVita/Mohammed bin Salman]]
+
+## Faisal bin Farhan
+**Status:** ✓ Vollanalyse → [[DenkerVita/Faisal bin Farhan]]
+
+## Mohammed bin Abdulrahman Al Thani
+**Status:** ✓ Vollanalyse → [[DenkerVita/Mohammed bin Abdulrahman Al Thani]]
+
+## Khaled bin Mohamed bin Zayed
+**Status:** ✓ Vollanalyse → [[DenkerVita/Khaled bin Mohamed bin Zayed]]
+
+## Abdel Fattah al-Sisi
+**Status:** ✓ Vollanalyse → [[DenkerVita/Abdel Fattah al-Sisi]]
+
+## Prabowo Subianto
+**Status:** ✓ Vollanalyse → [[DenkerVita/Prabowo Subianto]]
+
+## Recep Tayyip Erdoğan
+**Status:** ✓ Vollanalyse → [[DenkerVita/Recep Tayyip Erdogan]]
+
+## Nikol Paschinjan
+**Status:** ✓ Vollanalyse → [[DenkerVita/Nikol Paschinjan]]
+
+## Ilham Alijew
+**Status:** ✓ Vollanalyse → [[DenkerVita/Ilham Alijew]]
+
+## Kassym-Jomart Tokajew
+**Status:** ✓ Vollanalyse → [[DenkerVita/Kassym-Jomart Tokajew]]
+
+## Schawkat Mirsijojew
+**Status:** ✓ Vollanalyse → [[DenkerVita/Schawkat Mirsijojew]]

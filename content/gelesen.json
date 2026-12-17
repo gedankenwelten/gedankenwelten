@@ -15,8 +15,8 @@
   },
   {
    "pfad": "/DenkerVita/Hans-Maggi",
-   "leser": 111,
-   "aufrufe": 123
+   "leser": 109,
+   "aufrufe": 121
   },
   {
    "pfad": "/DenkerVita/Mark-Reicher",
@@ -35,8 +35,8 @@
   },
   {
    "pfad": "/DenkerVita/Der-Dara",
-   "leser": 42,
-   "aufrufe": 44
+   "leser": 41,
+   "aufrufe": 43
   },
   {
    "pfad": "/DenkerVita/Manuel-Koschi-Politik",
@@ -55,8 +55,8 @@
   },
   {
    "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-   "leser": 23,
-   "aufrufe": 24
+   "leser": 24,
+   "aufrufe": 26
   },
   {
    "pfad": "/DenkerVita/Jan-Keno-Janssen",
@@ -64,14 +64,14 @@
    "aufrufe": 22
   },
   {
-   "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
-   "leser": 21,
-   "aufrufe": 21
-  },
-  {
    "pfad": "/DenkerVita/Byung-Chul-Han",
    "leser": 20,
    "aufrufe": 22
+  },
+  {
+   "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
+   "leser": 20,
+   "aufrufe": 20
   },
   {
    "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
@@ -109,11 +109,6 @@
    "aufrufe": 12
   },
   {
-   "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
-   "leser": 11,
-   "aufrufe": 13
-  },
-  {
    "pfad": "/DenkerVita/Hartmut-Rosa",
    "leser": 11,
    "aufrufe": 12
@@ -122,6 +117,11 @@
    "pfad": "/DenkerVita/Giulia-Enders",
    "leser": 10,
    "aufrufe": 14
+  },
+  {
+   "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
+   "leser": 10,
+   "aufrufe": 12
   },
   {
    "pfad": "/DenkerVita/Marina-Kormbaki",
@@ -155,11 +155,6 @@
   },
   {
    "pfad": "/DenkerVita/Hans-Jessen",
-   "leser": 6,
-   "aufrufe": 7
-  },
-  {
-   "pfad": "/DenkerVita/Joerg-Baberowski",
    "leser": 6,
    "aufrufe": 7
   },
@@ -200,6 +195,11 @@
   },
   {
    "pfad": "/Denker/Edgar-Morin-Das-komplexe-Denken",
+   "leser": 5,
+   "aufrufe": 6
+  },
+  {
+   "pfad": "/DenkerVita/Joerg-Baberowski",
    "leser": 5,
    "aufrufe": 6
   },
@@ -349,6 +349,11 @@
      "aufrufe": 8
     },
     {
+     "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
+     "leser": 7,
+     "aufrufe": 9
+    },
+    {
      "pfad": "/DenkerVita/Marina-Kormbaki",
      "leser": 7,
      "aufrufe": 8
@@ -356,11 +361,6 @@
     {
      "pfad": "/DenkerVita/Mark-Reicher",
      "leser": 7,
-     "aufrufe": 7
-    },
-    {
-     "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-     "leser": 6,
      "aufrufe": 7
     },
     {
@@ -414,6 +414,11 @@
      "aufrufe": 6
     },
     {
+     "pfad": "/Zeitgeist/Martin-Sonneborn-Endloser-Krieg",
+     "leser": 3,
+     "aufrufe": 4
+    },
+    {
      "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
      "leser": 3,
      "aufrufe": 3
@@ -445,11 +450,6 @@
     },
     {
      "pfad": "/Zeitgeist/Der-Entscheidende-Punkt-Siegmund-wird-Ministerpraesident",
-     "leser": 3,
-     "aufrufe": 3
-    },
-    {
-     "pfad": "/Zeitgeist/Martin-Sonneborn-Endloser-Krieg",
      "leser": 3,
      "aufrufe": 3
     },
@@ -625,8 +625,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 111,
-     "aufrufe": 123
+     "leser": 109,
+     "aufrufe": 121
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -645,8 +645,8 @@
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
-     "leser": 42,
-     "aufrufe": 44
+     "leser": 41,
+     "aufrufe": 43
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
@@ -665,8 +665,8 @@
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-     "leser": 23,
-     "aufrufe": 24
+     "leser": 24,
+     "aufrufe": 26
     },
     {
      "pfad": "/DenkerVita/Jan-Keno-Janssen",
@@ -674,14 +674,14 @@
      "aufrufe": 22
     },
     {
-     "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
-     "leser": 21,
-     "aufrufe": 21
-    },
-    {
      "pfad": "/DenkerVita/Byung-Chul-Han",
      "leser": 20,
      "aufrufe": 22
+    },
+    {
+     "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
+     "leser": 20,
+     "aufrufe": 20
     },
     {
      "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
@@ -719,11 +719,6 @@
      "aufrufe": 12
     },
     {
-     "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
-     "leser": 11,
-     "aufrufe": 13
-    },
-    {
      "pfad": "/DenkerVita/Hartmut-Rosa",
      "leser": 11,
      "aufrufe": 12
@@ -732,6 +727,11 @@
      "pfad": "/DenkerVita/Giulia-Enders",
      "leser": 10,
      "aufrufe": 14
+    },
+    {
+     "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
+     "leser": 10,
+     "aufrufe": 12
     },
     {
      "pfad": "/DenkerVita/Marina-Kormbaki",
@@ -765,11 +765,6 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Jessen",
-     "leser": 6,
-     "aufrufe": 7
-    },
-    {
-     "pfad": "/DenkerVita/Joerg-Baberowski",
      "leser": 6,
      "aufrufe": 7
     },
@@ -810,6 +805,11 @@
     },
     {
      "pfad": "/Denker/Edgar-Morin-Das-komplexe-Denken",
+     "leser": 5,
+     "aufrufe": 6
+    },
+    {
+     "pfad": "/DenkerVita/Joerg-Baberowski",
      "leser": 5,
      "aufrufe": 6
     },
@@ -965,8 +965,8 @@
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-     "leser": 85,
-     "aufrufe": 93
+     "leser": 86,
+     "aufrufe": 95
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
@@ -1270,8 +1270,8 @@
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-     "leser": 85,
-     "aufrufe": 93
+     "leser": 86,
+     "aufrufe": 95
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
@@ -1540,8 +1540,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 94,
-     "aufrufe": 94
+     "leser": 92,
+     "aufrufe": 92
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -1555,8 +1555,8 @@
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
-     "leser": 35,
-     "aufrufe": 35
+     "leser": 34,
+     "aufrufe": 34
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
@@ -1664,11 +1664,6 @@
      "aufrufe": 5
     },
     {
-     "pfad": "/DenkerVita/Joerg-Baberowski",
-     "leser": 5,
-     "aufrufe": 5
-    },
-    {
      "pfad": "/DenkerVita/Christine-Braehler",
      "leser": 5,
      "aufrufe": 5
@@ -1697,6 +1692,11 @@
      "pfad": "/DenkerVita/Hans-Jessen",
      "leser": 5,
      "aufrufe": 5
+    },
+    {
+     "pfad": "/DenkerVita/Joerg-Baberowski",
+     "leser": 4,
+     "aufrufe": 4
     },
     {
      "pfad": "/DenkerVita/Freddy-Leppin",

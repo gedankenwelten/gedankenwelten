@@ -82,7 +82,7 @@ Die Antworten kamen trotzdem, einer nach dem anderen, und sie waren verabredet. 
 
 Bundeskanzler Friedrich Merz sprach erst spät und hätte lange warten müssen. Er verließ die Sitzung, ließ sich einige hundert Meter über das Gelände fahren und gab deutschen Journalisten ein Statement: Putin „hört nicht zu, er redet und er findet immer wieder neue Gründe zur Fortsetzung dieses Krieges“ ([phoenix](https://www.youtube.com/watch?v=u6jYe9_dJUk)). Als Vorletzter kam er im Saal an die Reihe, und weil Putin fort war, sprach er dessen Außenminister an: „Da Sie hier sind, Herr Lawrow, will ich Ihnen einfach die Frage stellen: Wie viele Soldatinnen und Soldaten aus Russland wollen Sie denn noch opfern für diesen Krieg? Für diesen sinnlosen Krieg.“ Und: „Es sind auch keine Nazis, die Sie da bekämpfen in der Ukraine. Und wir sind es auch nicht.“ Sergej Lawrow, bis dahin unbewegt, grinste und lachte auf ([t-online, 14.12.2026](https://www.t-online.de/nachrichten/deutschland/aussenpolitik/id_101576180/g20-gipfel-in-miami-merz-verbittet-sich-vergleich-lawrow-lacht.html)).
 
-Nicht alle sprachen vom Krieg. Brasiliens Präsident Luiz Inácio Lula da Silva sagte, nur mit einer Rückkehr zum Multilateralismus finde man „the keys that we lost“, und die G20 müsse „shed light on the right places“. Er sprach vom fehlenden Gründungsmitglied: „A balanced G20 cannot accept the absence of a founding country like South Africa“, und: „Neoliberal globalization has failed, but unilateralism is not the alternative“ ([▶ 43:55](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=2635)). Finnlands Präsident Alexander Stubb sagte für die nächsten sechs Monate eine „AI catastrophe“ voraus ([▶ 1:19:09](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=4749)), Argentiniens Präsident Javier Milei nannte Regulierung eine Verurteilung der Gesellschaft zur Armut. Der kenianische Präsident William Ruto wollte „more trade … less aid“, der nigerianische Präsident Bola Tinubu Kapital, das nach Leistung bepreist wird, „not by postcode“. Russlands Krieg verteidigte an diesem Tag außer Putin niemand. Viele schwiegen dazu: Xi, Modi, die Golfstaaten, die Gäste aus Zentralasien und dem Kaukasus, Milei, Erdoğan. Einige lobten den Gastgeber auffällig, Aserbaidschans Präsident Ilham Alijew sagte über den Krieg mit Armenien, ohne „President Trump's vision and personal involvement“ hätte er wohl noch länger gedauert ([▶ 1:03:50](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=3830)).
+Nicht alle sprachen vom Krieg. Brasiliens Präsident Luiz Inácio Lula da Silva sagte, nur mit einer Rückkehr zum Multilateralismus finde man „the keys that we lost“, und die G20 müsse „shed light on the right places“. Er sprach vom fehlenden Gründungsmitglied: „A balanced G20 cannot accept the absence of a founding country like South Africa“, und: „Neoliberal globalization has failed, but unilateralism is not the alternative“ ([▶ 43:55](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=2635)). Finnlands Präsident Alexander Stubb sagte für die nächsten sechs Monate eine „AI catastrophe“ voraus ([▶ 1:19:09](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=4749)), Argentiniens Präsident Javier Milei nannte Regulierung eine Verurteilung der Gesellschaft zur Armut. Der kenianische Präsident William Ruto wollte „more trade … less aid“, der nigerianische Präsident Bola Tinubu Kapital, das nach Leistung bepreist wird, „not by postcode“. Russlands Krieg verteidigte an diesem Tag außer Putin niemand. Viele schwiegen dazu: Xi, Modi, Saudi-Arabien und die Emirate, die Gäste aus Zentralasien und dem Kaukasus, Milei, Erdoğan. Katars Premier gratulierte Trump zur Feiertagswaffenruhe zwischen Russland und der Ukraine und hoffte auf ein Ende des Krieges, ohne ein Wort zur Schuld ([▶ 2:39:19](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=9559)). Einige lobten den Gastgeber auffällig, Aserbaidschans Präsident Ilham Alijew sagte über den Krieg mit Armenien, ohne „President Trump's vision and personal involvement“ hätte er wohl noch länger gedauert ([▶ 1:03:50](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=3830)).
 
 Trump moderierte jeden Beitrag mit einem Dank ab, griff nicht ein und sagte am Ende: „Some of you spoke a little bit too long. You know who you are“ ([▶ 3:20:02](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=12002)). Dann zeigte er die Ledermappe mit eingraviertem Namen, die jeder Gast bekam, „the finest leather made anywhere in the world“.
 
@@ -132,7 +132,7 @@ Der Gipfel, dessen Tagesordnung die Ukraine nicht vorsah, hatte kaum ein anderes
 
 ### Mohammed bin Salman
 
-*Saudi-Arabien, per Video* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Mohammed bin Salman|Im Wortlaut]]
+*Saudi-Arabien, per Video* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Mohammed bin Salman|Im Wortlaut]] · [[DenkerVita/Mohammed bin Salman|Vita]]
 
 > „Und wir müssen auch die Schifffahrt sichern, die Freiheit der Schifffahrt in der Straße von Hormus, als grundlegenden Pfeiler der internationalen und der Weltwirtschaft.“ [▶ 23:47](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=1427)
 >
@@ -196,7 +196,7 @@ Der Gipfel, dessen Tagesordnung die Ukraine nicht vorsah, hatte kaum ein anderes
 
 ### Ilham Alijew
 
-*Aserbaidschan* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Ilham Alijew|Im Wortlaut]]
+*Aserbaidschan* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Ilham Alijew|Im Wortlaut]] · [[DenkerVita/Ilham Alijew|Vita]]
 
 > „Aserbaidschans Wirtschaft ist weit von den 20 führenden Volkswirtschaften der Welt entfernt, aber Präsident Trumps Vision für die Welt, für Stabilität, für Sicherheit, für Partnerschaft geht über alle Zahlen hinaus.“ [▶ 1:03:04](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=3784)
 >
@@ -244,7 +244,7 @@ Der Gipfel, dessen Tagesordnung die Ukraine nicht vorsah, hatte kaum ein anderes
 
 ### Schawkat Mirsijojew
 
-*Usbekistan* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Schawkat Mirsijojew|Im Wortlaut]]
+*Usbekistan* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Schawkat Mirsijojew|Im Wortlaut]] · [[DenkerVita/Schawkat Mirsijojew|Vita]]
 
 > „In diesem Zusammenhang schlage ich vor, eine Partnerschaftsplattform zwischen der G20 und aufstrebenden Mittelmächten einzurichten.“ [▶ 1:32:17](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=5537)
 >
@@ -300,7 +300,7 @@ Der Gipfel, dessen Tagesordnung die Ukraine nicht vorsah, hatte kaum ein anderes
 
 ### Faisal bin Farhan
 
-*Saudi-Arabien, Außenminister* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Faisal bin Farhan|Im Wortlaut]]
+*Saudi-Arabien, Außenminister* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Faisal bin Farhan|Im Wortlaut]] · [[DenkerVita/Faisal bin Farhan|Vita]]
 
 > „Unser Erfolg bei der Energiesicherheit sollte nicht nur an der Fördermenge gemessen werden, sondern an der Fähigkeit, Energie zu denen zu bringen, die sie am dringendsten brauchen.“ [▶ 1:03:50](https://www.youtube.com/watch?v=RlL2907AGDU&t=3830)
 >
@@ -308,7 +308,7 @@ Der Gipfel, dessen Tagesordnung die Ukraine nicht vorsah, hatte kaum ein anderes
 
 ### Abdel Fattah al-Sisi
 
-*Ägypten* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Abdel Fattah al-Sisi|Im Wortlaut]]
+*Ägypten* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Abdel Fattah al-Sisi|Im Wortlaut]] · [[DenkerVita/Abdel Fattah al-Sisi|Vita]]
 
 > „Abschließend bekräftigt Ägypten, dass Regulierungsreformen nicht an der Zahl der abgeschafften Vorschriften gemessen werden, sondern am Produktivitätsniveau und an der Fähigkeit, nachhaltiges globales Wachstum zu erreichen.“ [▶ 2:09:58](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=7798)
 >
@@ -316,7 +316,7 @@ Der Gipfel, dessen Tagesordnung die Ukraine nicht vorsah, hatte kaum ein anderes
 
 ### Kassym-Jomart Tokajew
 
-*Kasachstan* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Kassym-Jomart Tokajew|Im Wortlaut]]
+*Kasachstan* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Kassym-Jomart Tokajew|Im Wortlaut]] · [[DenkerVita/Kassym-Jomart Tokajew|Vita]]
 
 > „250 Jahre sind nur drei Generationen, das heißt, Ihr Großvater, Ihr Vater und Sie haben dieses Land zu einer großen Führungsmacht der ganzen Welt gemacht.“ [▶ 2:10:45](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=7845)
 >
@@ -348,7 +348,7 @@ Der Gipfel, dessen Tagesordnung die Ukraine nicht vorsah, hatte kaum ein anderes
 
 ### Khaled bin Mohamed bin Zayed
 
-*Vereinigte Arabische Emirate* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Khaled bin Mohamed bin Zayed|Im Wortlaut]]
+*Vereinigte Arabische Emirate* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Khaled bin Mohamed bin Zayed|Im Wortlaut]] · [[DenkerVita/Khaled bin Mohamed bin Zayed|Vita]]
 
 > „Meine Damen und Herren, die VAE sind überzeugt, dass Wirtschaftswachstum auf Vertrauen, Offenheit und Partnerschaft beruht.“ [▶ 2:33:10](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=9190)
 >
@@ -356,7 +356,7 @@ Der Gipfel, dessen Tagesordnung die Ukraine nicht vorsah, hatte kaum ein anderes
 
 ### Nikol Paschinjan
 
-*Armenien* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Nikol Paschinjan|Im Wortlaut]]
+*Armenien* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Nikol Paschinjan|Im Wortlaut]] · [[DenkerVita/Nikol Paschinjan|Vita]]
 
 > „Es ist für unsere Völker ein völlig unbekanntes Gefühl und eine völlig unbekannte Lage, denn seit dem Beginn unserer Unabhängigkeit hatten wir kein einziges friedliches Jahr.“ [▶ 2:36:59](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=9419)
 >
@@ -364,7 +364,7 @@ Der Gipfel, dessen Tagesordnung die Ukraine nicht vorsah, hatte kaum ein anderes
 
 ### Mohammed bin Abdulrahman Al Thani
 
-*Katar* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Mohammed bin Abdulrahman Al Thani|Im Wortlaut]]
+*Katar* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Mohammed bin Abdulrahman Al Thani|Im Wortlaut]] · [[DenkerVita/Mohammed bin Abdulrahman Al Thani|Vita]]
 
 > „Letztlich bemisst sich die Stärke einer Volkswirtschaft nicht nur daran, wie stark sie wächst, sondern daran, wie gut sie sich anpasst, Widrigkeiten standhält und Wohlstand in ein besseres Leben für ihre Menschen übersetzt.“ [▶ 2:41:37](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=9697)
 >
@@ -372,7 +372,7 @@ Der Gipfel, dessen Tagesordnung die Ukraine nicht vorsah, hatte kaum ein anderes
 
 ### Prabowo Subianto
 
-*Indonesien* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Prabowo Subianto|Im Wortlaut]]
+*Indonesien* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Prabowo Subianto|Im Wortlaut]] · [[DenkerVita/Prabowo Subianto|Vita]]
 
 > „Wachstum ohne Gerechtigkeit lässt viele Menschen zurück. Gerechtigkeit ohne Wachstum aber bedeutet, dass es nichts zu verteilen gibt.“ [▶ 2:44:41](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=9881)
 >
@@ -412,7 +412,7 @@ Der Gipfel, dessen Tagesordnung die Ukraine nicht vorsah, hatte kaum ein anderes
 
 ### Recep Tayyip Erdoğan
 
-*Türkei* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Recep Tayyip Erdoğan|Im Wortlaut]]
+*Türkei* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Recep Tayyip Erdoğan|Im Wortlaut]] · [[DenkerVita/Recep Tayyip Erdogan|Vita]]
 
 > „Protektionistische Ansätze mögen uns bestimmte innenpolitische Ziele erreichen lassen. Mittel- und langfristig aber führen sie zu globalen Ungleichgewichten.“ [▶ 3:15:20](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=11720)
 >
@@ -454,7 +454,7 @@ Drei Dinge fallen auf. Der Gastgeber wollte über Wachstum, Deregulierung, Energ
 
 ![[assets/G20-Miami-Stimmen-Redezeit.png|Balkengrafik „Wer wie lange sprach, erster Gipfeltag“, Redezeit in Minuten, ungefähr, mit Verdolmetschung: Donald Trump als Gastgeber 15,2, Emmanuel Macron 8,4, Wladimir Putin per Video 7,7, Prabowo Subianto 7,7, William Ruto 7,7, Friedrich Merz 7,6, Narendra Modi 7,0, Kassym-Jomart Tokajew 7,0, Alexander Stubb 6,2, Andy Burnham 6,2; die fünf kürzesten: Nikol Paschinjan 3,1, Tô Lâm 3,0, Mohammed bin Salman per Video 2,3, Ilham Alijew 2,3, Abdel Fattah al-Sisi 2,3. Lula sprach 6,2 Minuten.|700]]
 
-Gemessen haben wir an den Zeitmarken des Mitschnitts vom ersten Tag, vom Aufruf bis zum nächsten Aufruf, Dank und Verdolmetschung eingerechnet; Trumps Eröffnung und Schlusswort sind zusammengezählt. Die Minuten sind darum ungefähr. Wer in einer anderen Sprache sprach, braucht mit Übersetzung länger, das trifft Prabowo und Tokajew stärker als Burnham. Saudi-Arabiens Außenminister ist nicht mitgezählt, er sagte einen Satz: Der Kronprinz habe schon alles gesagt.
+Gemessen haben wir an den Zeitmarken des Mitschnitts vom ersten Tag, vom Aufruf bis zum nächsten Aufruf, Dank und Verdolmetschung eingerechnet; Trumps Eröffnung und Schlusswort sind zusammengezählt. Die Minuten sind darum ungefähr. Wer in einer anderen Sprache sprach, braucht mit Übersetzung länger, das trifft Macron, Putin, Merz und Modi stärker als Prabowo, Ruto oder Burnham, die Englisch sprachen. Saudi-Arabiens Außenminister ist nicht mitgezählt, er sagte einen Satz: Der Kronprinz habe schon alles gesagt.
 
 Was die Grafiken nicht zeigen: wer fehlte. Kein Vertreter Südafrikas, keiner der Ukraine, niemand von den Vereinten Nationen. Der Präsident, über dessen Krieg am meisten gesprochen wurde, war auf einem Bildschirm und beendete, so Merz, nach seiner Rede die Schalte. Und Alexander Stubb, der als möglicher Unterhändler der Europäer gilt, sprach über KI und Golf. Den Krieg streifte er nur, indem er sich Burnham und anderen anschloss („the cost of conflict especially in Ukraine“, [▶ 1:17:37](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=4657)); Russland nannte er nicht. Die Politologin Cathryn Clüver Ashbrook ([[DenkerVita/Cathryn Cluever Ashbrook|Vita]]) las das im ZDF als Absicht: Wer zwischen Europa und Trump vermitteln soll, verbrennt sich nicht im Plenum ([ZDFheute live, ▶ 33:29](https://www.youtube.com/watch?v=xMo_7HCvRCA&t=2009)).
 
@@ -508,7 +508,7 @@ Diese Note hängt an keinem einzelnen Video. Sie versucht, alle Stimmen eines Gi
 
 **Die Verdolmetschung.** Wer nicht Englisch sprach, ist in den Mitschnitten in der englischen Simultanübersetzung zu hören. Unsere deutschen Fassungen sind dann Übersetzungen einer Übersetzung; wir kennzeichnen das an den Stellen („nach der englischen Verdolmetschung“). Wo es das Original gibt, nehmen wir es: bei Putin den Kreml-Text, bei Merz' Worten an Lawrow den deutschen Wortlaut aus ZDF und t-online. Zitate halten wir kurz; die ganzen Reden sind verlinkt, mit Zeitmarke zum Sprung an den Anfang.
 
-**Was die Abschrift falsch hörte, und die Dolmetscher.** Die Untertitel nennen den britischen Premierminister „Rishi“ ([▶ 24:34](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=1474)); Trump sagte „Andy“. Den usbekischen Präsidenten Schawkat Mirsijojew kündigen sie als „President Museveni“ an ([▶ 1:29:57](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=5397)), wir haben ihn an seiner Rede erkannt. In Merz' Rede sagt die Verdolmetschung, man unterzeichne übermorgen ein Handelsabkommen „with China“ ([▶ 3:08:25](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=11305)); in seinem deutschen Pressestatement spricht Merz vom indischen Ministerpräsidenten und einem Treffen in Brüssel. Am zweiten Tag verlegt die Verdolmetschung die Mondlandung in den „July of 1996“ ([Tag 2, ▶ 26:05](https://www.youtube.com/watch?v=RlL2907AGDU&t=1565)). Und aus Merz' „keinen einzigen Quadratkilometer“ wird im Englischen „one square meter“. Wir übernehmen solche Fehler nicht und sagen hier, wo sie stehen.
+**Was die Abschrift falsch hörte, und die Dolmetscher.** Die Untertitel nennen den britischen Premierminister „Rishi“ ([▶ 24:34](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=1474)); Trump sagte „Andy“. Den usbekischen Präsidenten Schawkat Mirsijojew kündigen sie als „President Museveni“ an ([▶ 1:29:57](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=5397)), wir haben ihn an seiner Rede erkannt, und das usbekische Präsidialamt bestätigt seinen Auftritt im ersten Plenum ([president.uz](https://president.uz/en/lists/view/9956)). In Merz' Rede sagt die Verdolmetschung, man unterzeichne übermorgen ein Handelsabkommen „with China“ ([▶ 3:08:25](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=11305)); in seinem deutschen Pressestatement spricht Merz vom indischen Ministerpräsidenten und einem Treffen in Brüssel. Am zweiten Tag verlegt die Verdolmetschung die Mondlandung in den „July of 1996“ ([Tag 2, ▶ 26:05](https://www.youtube.com/watch?v=RlL2907AGDU&t=1565)). Und aus Merz' „keinen einzigen Quadratkilometer“ wird im Englischen „one square meter“. Wir übernehmen solche Fehler nicht und sagen hier, wo sie stehen.
 
 **Was in Berichten stand und in der Quelle nicht.** In deutschen Sendungen hieß es, Vance habe gesagt, es gehe nur noch um die Bedürfnisse der Großmächte; so fasste es die Politologin Cathryn Clüver Ashbrook bei ZDFheute live zusammen ([▶ 32:43](https://www.youtube.com/watch?v=xMo_7HCvRCA&t=1963)). In Vances Rede kommt weder „great powers“ noch ein ähnliches Wort vor. Er sagt, die Ära des Globalismus sei vorbei, und meint damit Fabriken, Löhne und Arbeiter im eigenen Land. Ashbrooks Lesart ist eine mögliche Deutung der Politik dahinter, ein Zitat ist sie nicht. Dasselbe gilt für ihre Zusammenfassung, Putin habe angeboten, Energie für alle Rechenzentren der Welt zu liefern: Im Kreml-Text sagt er, die Rechenzentren bräuchten Strom, und an anderer Stelle, Russland habe sich nie geweigert, jemanden zu beliefern. Das Angebot liest sie aus der Verbindung beider Sätze.
 
@@ -740,7 +740,7 @@ Putin und Lawrow beriefen sich in Doral auf die Erklärung, die Xi, Putin und Tr
 | [[#JD Vance\|JD Vance]] | USA, Vizepräsident (Vorabend) | [[DenkerVita/JD Vance\|Vita]] |
 | [[#Donald Trump\|Donald Trump]] | USA, Gastgeber | [[DenkerVita/Donald Trump\|Vita]] |
 | [[#Xi Jinping\|Xi Jinping]] | China | [[DenkerVita/Xi Jinping\|Vita]] |
-| [[#Mohammed bin Salman\|Mohammed bin Salman]] | Saudi-Arabien, per Video | *(folgt)* |
+| [[#Mohammed bin Salman\|Mohammed bin Salman]] | Saudi-Arabien, per Video | [[DenkerVita/Mohammed bin Salman\|Vita]] |
 | [[#Andy Burnham\|Andy Burnham]] | Vereinigtes Königreich | [[DenkerVita/Andy Burnham\|Vita]] |
 | [[#Sanae Takaichi\|Sanae Takaichi]] | Japan | [[DenkerVita/Sanae Takaichi\|Vita]] |
 | [[#Wladimir Putin\|Wladimir Putin]] | Russland, per Video | [[DenkerVita/Wladimir Putin\|Vita]] |
@@ -748,34 +748,34 @@ Putin und Lawrow beriefen sich in Doral auf die Erklärung, die Xi, Putin und Tr
 | [[#Claudia Sheinbaum\|Claudia Sheinbaum]] | Mexiko | [[DenkerVita/Claudia Sheinbaum\|Vita]] |
 | [[#Lee Jae-myung\|Lee Jae-myung]] | Südkorea | [[DenkerVita/Lee Jae-myung\|Vita]] |
 | [[#Tô Lâm\|Tô Lâm]] | Vietnam | [[DenkerVita/To Lam\|Vita]] |
-| [[#Ilham Alijew\|Ilham Alijew]] | Aserbaidschan | *(folgt)* |
+| [[#Ilham Alijew\|Ilham Alijew]] | Aserbaidschan | [[DenkerVita/Ilham Alijew\|Vita]] |
 | [[#Carlos Cuerpo\|Carlos Cuerpo]] | Spanien, Erster Vizepremier | [[DenkerVita/Carlos Cuerpo\|Vita]] |
 | [[#Rob Jetten\|Rob Jetten]] | Niederlande | [[DenkerVita/Rob Jetten\|Vita]] |
 | [[#Lawrence Wong\|Lawrence Wong]] | Singapur | [[DenkerVita/Lawrence Wong\|Vita]] |
 | [[#Alexander Stubb\|Alexander Stubb]] | Finnland | [[DenkerVita/Alexander Stubb\|Vita]] |
 | [[#William Ruto\|William Ruto]] | Kenia | *(folgt)* |
-| [[#Schawkat Mirsijojew\|Schawkat Mirsijojew]] | Usbekistan | *(folgt)* |
+| [[#Schawkat Mirsijojew\|Schawkat Mirsijojew]] | Usbekistan | [[DenkerVita/Schawkat Mirsijojew\|Vita]] |
 | [[#Évariste Ndayishimiye\|Évariste Ndayishimiye]] | Burundi, Vorsitz der Afrikanischen Union | *(folgt)* |
 | [[#Giorgia Meloni\|Giorgia Meloni]] | Italien | [[DenkerVita/Giorgia Meloni\|Vita]] |
 | [[#Mark Carney\|Mark Carney]] | Kanada | [[DenkerVita/Mark Carney\|Vita]] |
 | [[#Anthony Albanese\|Anthony Albanese]] | Australien | [[DenkerVita/Anthony Albanese\|Vita]] |
 | [[#Narendra Modi\|Narendra Modi]] | Indien | [[DenkerVita/Narendra Modi\|Vita]] |
 | [[#Ursula von der Leyen\|Ursula von der Leyen]] | EU-Kommission | [[DenkerVita/Ursula von der Leyen\|Vita]] |
-| [[#Faisal bin Farhan\|Faisal bin Farhan]] | Saudi-Arabien, Außenminister | *(folgt)* |
-| [[#Abdel Fattah al-Sisi\|Abdel Fattah al-Sisi]] | Ägypten | *(folgt)* |
-| [[#Kassym-Jomart Tokajew\|Kassym-Jomart Tokajew]] | Kasachstan | *(folgt)* |
+| [[#Faisal bin Farhan\|Faisal bin Farhan]] | Saudi-Arabien, Außenminister | [[DenkerVita/Faisal bin Farhan\|Vita]] |
+| [[#Abdel Fattah al-Sisi\|Abdel Fattah al-Sisi]] | Ägypten | [[DenkerVita/Abdel Fattah al-Sisi\|Vita]] |
+| [[#Kassym-Jomart Tokajew\|Kassym-Jomart Tokajew]] | Kasachstan | [[DenkerVita/Kassym-Jomart Tokajew\|Vita]] |
 | [[#Bola Tinubu\|Bola Tinubu]] | Nigeria | *(folgt)* |
 | [[#Jonas Gahr Støre\|Jonas Gahr Støre]] | Norwegen | [[DenkerVita/Jonas Gahr Store\|Vita]] |
 | [[#Micheál Martin\|Micheál Martin]] | Irland | [[DenkerVita/Micheal Martin\|Vita]] |
-| [[#Khaled bin Mohamed bin Zayed\|Khaled bin Mohamed bin Zayed]] | Vereinigte Arabische Emirate | *(folgt)* |
-| [[#Nikol Paschinjan\|Nikol Paschinjan]] | Armenien | *(folgt)* |
-| [[#Mohammed bin Abdulrahman Al Thani\|Mohammed bin Abdulrahman Al Thani]] | Katar | *(folgt)* |
-| [[#Prabowo Subianto\|Prabowo Subianto]] | Indonesien | *(folgt)* |
+| [[#Khaled bin Mohamed bin Zayed\|Khaled bin Mohamed bin Zayed]] | Vereinigte Arabische Emirate | [[DenkerVita/Khaled bin Mohamed bin Zayed\|Vita]] |
+| [[#Nikol Paschinjan\|Nikol Paschinjan]] | Armenien | [[DenkerVita/Nikol Paschinjan\|Vita]] |
+| [[#Mohammed bin Abdulrahman Al Thani\|Mohammed bin Abdulrahman Al Thani]] | Katar | [[DenkerVita/Mohammed bin Abdulrahman Al Thani\|Vita]] |
+| [[#Prabowo Subianto\|Prabowo Subianto]] | Indonesien | [[DenkerVita/Prabowo Subianto\|Vita]] |
 | [[#Javier Milei\|Javier Milei]] | Argentinien | [[DenkerVita/Javier Milei\|Vita]] |
 | [[#Karol Nawrocki\|Karol Nawrocki]] | Polen | [[DenkerVita/Karol Nawrocki\|Vita]] |
 | [[#Emmanuel Macron\|Emmanuel Macron]] | Frankreich | [[DenkerVita/Emmanuel Macron\|Vita]] |
 | [[#Friedrich Merz\|Friedrich Merz]] | Deutschland | [[DenkerVita/Friedrich Merz\|Vita]] |
-| [[#Recep Tayyip Erdoğan\|Recep Tayyip Erdoğan]] | Türkei | *(folgt)* |
+| [[#Recep Tayyip Erdoğan\|Recep Tayyip Erdoğan]] | Türkei | [[DenkerVita/Recep Tayyip Erdogan\|Vita]] |
 | [[#Chris Wright\|Chris Wright]] | US-Energieminister | [[DenkerVita/Chris Wright\|Vita]] |
 | [[#António Costa\|António Costa]] | Präsident des Europäischen Rates | [[DenkerVita/Antonio Costa\|Vita]] |
 | [[#Sergej Lawrow\|Sergej Lawrow]] | Russland, Außenminister | [[DenkerVita/Sergej Lawrow\|Vita]] |
