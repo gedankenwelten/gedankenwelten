@@ -44,7 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Ein Gastgeber, der die Gästeliste schreibt, ein Präsident, der nur auf dem Bildschirm kam, und eine Erklärung ohne die Ukraine und ohne das Klima: Der Gipfel von Doral in den Worten aller, die dort sprachen.
 
-> → *15 weitere in* [[Zeitgeist]]
+> → *14 weitere in* [[Zeitgeist]]
 
 ### Kultur
 
@@ -82,7 +82,7 @@ Die Gedankenwelten (luc)
 >
 > Was will die AfD, wenn sie vor vielen leise spricht? Fünf offene Fragen, gemessen an Wortlaut, Programm und Praxis, mit dem Mann, der in Sachsen-Anhalt ihr erster Ministerpräsident werden will.
 
-> → *17 weitere in* [[Panorama]]
+> → *14 weitere in* [[Panorama]]
 
 ### Spuren
 
@@ -121,10 +121,6 @@ Die Gedankenwelten (luc)
 > **13.12.** — [[Denker/Paul Ricoeur — Die zweite Naivitaet|Paul Ricœur — Die zweite Naivität]]
 >
 > Wer die Kritik durchlaufen hat, kann nicht zurück zum Kind — aber wieder hinhören. Ricœurs Leben und Denken als langer Umweg vom Verdacht zur zweiten Naivität.
-
-> **10.12.** — [[Denker/Carel van Schaik und Kai Michel — Die drei Naturen des Menschen|Carel van Schaik & Kai Michel — Die drei Naturen des Menschen]]
->
-> Wir sind nicht kaputt, wir sind fehl am Platz — der Primatologe und der Historiker über das Jäger-und-Sammler-Erbe in uns und die 5000 Jahre, die alles verschoben haben.
 
 ### Geistesblitz
 
