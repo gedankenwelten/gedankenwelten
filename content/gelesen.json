@@ -94,14 +94,14 @@
    "aufrufe": 20
   },
   {
+   "pfad": "/DenkerVita/Christian-Bauckhage",
+   "leser": 15,
+   "aufrufe": 17
+  },
+  {
    "pfad": "/Geistesblitz/Christian-Bauckhage-Schon-wieder-Dekaden-vergangen",
    "leser": 14,
    "aufrufe": 20
-  },
-  {
-   "pfad": "/DenkerVita/Christian-Bauckhage",
-   "leser": 13,
-   "aufrufe": 15
   },
   {
    "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
@@ -144,11 +144,6 @@
    "aufrufe": 8
   },
   {
-   "pfad": "/DenkerVita/Marcant",
-   "leser": 7,
-   "aufrufe": 8
-  },
-  {
    "pfad": "/Zeitgeist/Ardalan-Ibrahim-Die-Partei-fuer-Losdemokratie",
    "leser": 7,
    "aufrufe": 8
@@ -160,6 +155,11 @@
   },
   {
    "pfad": "/DenkerVita/Hans-Jessen",
+   "leser": 6,
+   "aufrufe": 7
+  },
+  {
+   "pfad": "/DenkerVita/Marcant",
    "leser": 6,
    "aufrufe": 7
   },
@@ -429,6 +429,11 @@
      "aufrufe": 3
     },
     {
+     "pfad": "/DenkerVita/Christian-Bauckhage",
+     "leser": 3,
+     "aufrufe": 3
+    },
+    {
      "pfad": "/DenkerVita/Jan-Keno-Janssen",
      "leser": 3,
      "aufrufe": 3
@@ -602,11 +607,6 @@
      "pfad": "/Denker/Erich-Fromm-Psychoanalyse-des-Faschismus",
      "leser": 1,
      "aufrufe": 1
-    },
-    {
-     "pfad": "/Denker/Ernst-Tugendhat-Unsere-Angst-vor-dem-Tod",
-     "leser": 1,
-     "aufrufe": 1
     }
    ]
   },
@@ -704,14 +704,14 @@
      "aufrufe": 20
     },
     {
+     "pfad": "/DenkerVita/Christian-Bauckhage",
+     "leser": 15,
+     "aufrufe": 17
+    },
+    {
      "pfad": "/Geistesblitz/Christian-Bauckhage-Schon-wieder-Dekaden-vergangen",
      "leser": 14,
      "aufrufe": 20
-    },
-    {
-     "pfad": "/DenkerVita/Christian-Bauckhage",
-     "leser": 13,
-     "aufrufe": 15
     },
     {
      "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
@@ -754,11 +754,6 @@
      "aufrufe": 8
     },
     {
-     "pfad": "/DenkerVita/Marcant",
-     "leser": 7,
-     "aufrufe": 8
-    },
-    {
      "pfad": "/Zeitgeist/Ardalan-Ibrahim-Die-Partei-fuer-Losdemokratie",
      "leser": 7,
      "aufrufe": 8
@@ -770,6 +765,11 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Jessen",
+     "leser": 6,
+     "aufrufe": 7
+    },
+    {
+     "pfad": "/DenkerVita/Marcant",
      "leser": 6,
      "aufrufe": 7
     },
@@ -1094,6 +1094,11 @@
      "aufrufe": 23
     },
     {
+     "pfad": "/DenkerVita/Christian-Bauckhage",
+     "leser": 18,
+     "aufrufe": 21
+    },
+    {
      "pfad": "/Denker/Erich-Fromm-Psychoanalyse-des-Faschismus",
      "leser": 17,
      "aufrufe": 19
@@ -1107,11 +1112,6 @@
      "pfad": "/Zeitgeist/Ardalan-Ibrahim-Die-Partei-fuer-Losdemokratie",
      "leser": 16,
      "aufrufe": 20
-    },
-    {
-     "pfad": "/DenkerVita/Christian-Bauckhage",
-     "leser": 16,
-     "aufrufe": 19
     },
     {
      "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
@@ -1399,6 +1399,11 @@
      "aufrufe": 23
     },
     {
+     "pfad": "/DenkerVita/Christian-Bauckhage",
+     "leser": 18,
+     "aufrufe": 21
+    },
+    {
      "pfad": "/Denker/Erich-Fromm-Psychoanalyse-des-Faschismus",
      "leser": 17,
      "aufrufe": 19
@@ -1412,11 +1417,6 @@
      "pfad": "/Zeitgeist/Ardalan-Ibrahim-Die-Partei-fuer-Losdemokratie",
      "leser": 16,
      "aufrufe": 20
-    },
-    {
-     "pfad": "/DenkerVita/Christian-Bauckhage",
-     "leser": 16,
-     "aufrufe": 19
     },
     {
      "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
@@ -1589,6 +1589,11 @@
      "aufrufe": 19
     },
     {
+     "pfad": "/DenkerVita/Christian-Bauckhage",
+     "leser": 13,
+     "aufrufe": 13
+    },
+    {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
      "leser": 13,
      "aufrufe": 13
@@ -1602,11 +1607,6 @@
      "pfad": "/DenkerVita/Kalayo",
      "leser": 12,
      "aufrufe": 12
-    },
-    {
-     "pfad": "/DenkerVita/Christian-Bauckhage",
-     "leser": 11,
-     "aufrufe": 11
     },
     {
      "pfad": "/DenkerVita/Hartmut-Rosa",

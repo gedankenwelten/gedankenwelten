@@ -300,7 +300,7 @@ Flassbeck erklärt den Zinskreislauf makroökonomisch — und warum Sparpolitik 
 
 ### → [[taz Reingehen — ICE-Razzia Hyundai und ein Jahr Schwarz-Rot]]
 
-Schwarz-Rot-Koalition als Kontext: Die stille Rückabwicklung sozialer und ökologischer Fortschritte (Ernährungspolitik, Klimakonsens), die Jakob in den Ministerien dokumentiert, ist ein Beispiel für Butterwegges These — konservative Dominanz macht Umverteilung unsichtbar.
+Ein Jahr Schwarz-Rot, von innen gesehen: Christian Jakob sagt dort, die SPD finde in der Koalition kein sozialpolitisches Profil, und seine anonymen Quellen in den Ministerien sprechen von Stillstand und Rückabwicklung. Ob das zu Butterwegges Weichenstellungen gehört, ist unsere Frage; er spricht hier nicht über die heutige Koalition.
 
 ### → [[MONITOR — Fleischindustrie Menschen als Ware]]
 

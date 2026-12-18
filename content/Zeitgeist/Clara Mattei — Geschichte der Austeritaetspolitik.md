@@ -365,7 +365,7 @@ Smith als intellektueller Urahn des Freimarkt-Dogmas, dessen Wohlstandsversprech
 
 ### → [[taz Reingehen — ICE-Razzia Hyundai und ein Jahr Schwarz-Rot]]
 
-Schwarz-Rot-Koalition als Austeritätsfall: Kürzung des Ernährungsetats um 25%, Abwicklung der Proteinstrategie, Unterordnung des Klimaschutzes unter Wachstumsideologie — Matteis Muster des politisch gewählten Rückbaus lebt in der Gegenwart.
+Eine anonyme Quelle aus dem Landwirtschaftsministerium berichtet dort von einem gekürzten Ernährungsetat und einer liegengelassenen Proteinstrategie, hält die Kürzung aber selbst nicht für das eigentliche Problem; der Haushalt zeigt ein Minus von rund 17 Prozent. Ob das in Matteis Begriff der Austerität passt, ist unsere Frage.
 
 ### → [[Steffen Mau — Spaltung der Gesellschaft]]
 

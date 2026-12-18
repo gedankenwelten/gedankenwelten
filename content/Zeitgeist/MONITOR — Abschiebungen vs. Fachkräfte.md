@@ -218,9 +218,9 @@ Butterwegge beschreibt den bewusst geschaffenen Niedriglohnsektor als Triebkraft
 
 Im Salon stellt Wolfgang M. Schmitt einen Tagesspiegel-Bericht von Nina Scholz vor: Indische Studierende einer privaten Berliner Hochschule werden nach hohen Ausgaben für ihr Studium zur Ausreise aufgefordert, während die Berliner Politik um Fachkräfte wirbt.
 
-### → [[taz Reingehen — ICE-Razzia Hyundai und ein Jahr Schwarz-Rot#Diplomatische Erschütterung — und pragmatische Kapitulation|taz Reingehen — ICE-Razzia Hyundai und ein Jahr Schwarz-Rot]]
+### → [[taz Reingehen — ICE-Razzia Hyundai und ein Jahr Schwarz-Rot#Diplomatische Erschütterung|taz Reingehen — ICE-Razzia Hyundai und ein Jahr Schwarz-Rot]]
 
-Das amerikanische Gegenstück: Bei der ICE-Razzia im Hyundai-Werk in Georgia wurden 475 Menschen festgenommen, 316 aus Südkorea, die meisten Ingenieure und Fachkräfte, die das Batteriewerk hochfahren sollten. Ihr Anwalt hält ihre Visa für gültig, ICE widerspricht.
+Das amerikanische Gegenstück: Bei der ICE-Razzia im Hyundai-Werk in Georgia wurden 475 Menschen festgenommen, 316 aus Südkorea, die meisten Ingenieure und Fachkräfte, die das Batteriewerk hochfahren sollten. Gekommen waren sie mit Besuchervisum oder ESTA; ihr Anwalt hält das für ausreichend, ICE widerspricht, angeklagt wurde niemand.
 
 ### → [[MONITOR — Fleischindustrie Menschen als Ware#Fachkraft auf dem Papier|MONITOR — Fleischindustrie Menschen als Ware]]
 

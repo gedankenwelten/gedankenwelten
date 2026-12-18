@@ -395,7 +395,7 @@ Knaus kommt vom Balkan und fragt bei jedem Recht zuerst, wer es durchsetzt. Kell
 
 ### → [[taz Reingehen — ICE-Razzia Hyundai und ein Jahr Schwarz-Rot]]
 
-Was Knaus als Alternative der Rechtspopulisten skizziert — man macht es wie Trump, schafft das Asylrecht ab, stellt Soldaten hin —, zeigt diese taz-Folge mit der Razzia in Georgia als laufenden Betrieb. Christian Jakob, der in derselben Folge über die Ministerien spricht, hat mit Simone Schlindwein in *Diktatoren als Türsteher Europas* beschrieben, was Abkommen mit Drittstaaten, auf die Knaus setzt, in Afrika anrichten können.
+Was Knaus als Alternative der Rechtspopulisten skizziert — man macht es wie Trump, schafft das Asylrecht ab, stellt Soldaten hin —, betrifft die Grenze. Die Razzia in Georgia aus dieser taz-Folge zeigt eine andere Seite derselben Politik, den Vollzug im Landesinneren. Christian Jakob, der in derselben Folge über die Ministerien spricht, hat mit Simone Schlindwein in *Diktatoren als Türsteher Europas* beschrieben, was geschieht, wenn die EU ihre Grenzkontrolle an afrikanische Regierungen auslagert; Knaus hält sein Modell mit dem UNHCR für etwas anderes.
 
 ### → [[Moellers und Poschardt — Welche Freiheit wollen wir]]
 

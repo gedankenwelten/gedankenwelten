@@ -178,7 +178,7 @@ ICE als verlängerter Arm des Trump-Netzwerks — im Ungaro-Fall für einen priv
 
 ### → [[taz Reingehen — ICE-Razzia Hyundai und ein Jahr Schwarz-Rot]]
 
-Konkretestes Fallbeispiel zu ICE-Terror: Marina Klimchuk berichtet vom vor Ort Erlebten nach der größten ICE-Razzia an einem Einzelstandort (Hyundai Ellabell, 475 Verhaftungen, 316 Südkoreaner). Lokale Reaktion: Desinteresse und Normalisierung statt Empörung.
+Ein halbes Jahr nach der Razzia im Hyundai-Werk in Ellabell (475 Festnahmen, 317 Südkoreaner) berichtet Marina Klimchuk von vor Ort: kaum Wissen, kaum Empörung, mit ihrer eigenen Einschränkung, dass sie mit fünfzehn Menschen sprach.
 
 ### → [[Koschi Politik — ICE erschiesst Joan Sebastian Guerrero]]
 

@@ -173,7 +173,7 @@ Beide Notes fragen hinter den Einzelvorfall: nicht „was ist passiert", sondern
 
 ### → [[taz Reingehen — ICE-Razzia Hyundai und ein Jahr Schwarz-Rot]]
 
-Der Maßstabswechsel und die Außenperspektive: Wo Guerrero ein Toter ist, zeigt die Hyundai-Razzia die Massendimension desselben Apparats — und ein deutsches journalistisches Register statt Manuels Innensicht prüft denselben Befund gegen.
+Der andere Maßstab: Wo Guerrero ein Toter ist, zeigt die Hyundai-Razzia einen Massenzugriff mit 475 Festnahmen, nach dem niemand angeklagt wurde, erzählt von einer deutschen Reporterin, die ein halbes Jahr später vor Ort war.
 
 ### → [[Amlinger und Nachtwey — Zerstoerungslust demokratischer Faschismus]]
 
