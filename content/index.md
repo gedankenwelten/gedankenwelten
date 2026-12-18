@@ -24,6 +24,10 @@ Die Gedankenwelten (luc)
 
 ### Zeitgeist
 
+> **18.12.** — [[Zeitgeist/MONITOR — Abschiebungen vs. Fachkräfte|MONITOR — Abschiebungen vs. Fachkräfte]]
+>
+> Zehn Jahre Bäcker, dann abgeschoben: Die Theorieprüfung fehlte, dazu alte Bagatellstrafen. MONITOR zeigt Betriebe, die Leute verlieren, die sie suchen, und einen Spurwechsel, den es kaum gibt.
+
 > **17.12.** — [[Zeitgeist/Michael Sterner — Wie aus 20 Milliarden drei wurden|Michael Sterner — Wie aus 20 Milliarden drei wurden]]
 >
 > Ob ein Gesetz 20 oder 3 Milliarden kostet, hängt an einer Wette auf den Strompreis und daran, ob man den Nutzen mitzählt. Michael Sterner rechnet nach, und das Parlament setzt sich gegen die Ministerin durch.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Eine Woche nach der Wahl des ersten AfD-Ministerpräsidenten streiten eine Verfassungsrechtlerin und ein Publizist darüber, was Respekt verlangt: vor der Würde, vor dem Amt, vor dem Gegner.
 
-> **17.12.** — [[Zeitgeist/G20 Miami — Ein Gipfel, viele Stimmen|G20 Miami — Ein Gipfel, viele Stimmen]]
->
-> Ein Gastgeber, der die Gästeliste schreibt, ein Präsident, der nur auf dem Bildschirm kam, und eine Erklärung ohne die Ukraine und ohne das Klima: Der Gipfel von Doral in den Worten aller, die dort sprachen.
-
-> → *14 weitere in* [[Zeitgeist]]
+> → *15 weitere in* [[Zeitgeist]]
 
 ### Kultur
 
