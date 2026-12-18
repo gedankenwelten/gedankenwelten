@@ -252,6 +252,10 @@ Dass Menschen eine Auskunft meiden, die sie in die Pflicht nähme, lässt sich a
 
 ## Verbindungen
 
+### → [[Panorama/ICE und die Menschen|ICE und die Menschen]]
+
+Ein Fall aus der Gegenwart: Dort steht unter „Was macht der Vollzug aus denen, die ihn ausführen, und aus der Gesellschaft?“, was eine Behörde mit Einstellungsquote, verkürzter Ausbildung und einer Sprache der Gefahr aus ihren Beamten macht, und was die Forschung dazu sagt.
+
 ### → [[Panorama/Wer bestimmt wie erinnert wird|Wer bestimmt, wie erinnert wird?]]
 Hier die Frage, wie Menschen zu Tätern werden, dort, wie ein Land sich an Täter und Opfer erinnert — und wer darüber bestimmt. Welzers Familiengedächtnis steht in beiden.
 

@@ -1,7 +1,7 @@
 ---
 title: "Mordanklage im Fall Alex Pretti — elf Monate bis zur Akte"
 date: 17.12.2026
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 description: "Elf Monate nach den Schüssen auf Alex Pretti klagt Minnesota einen Grenzschutzbeamten wegen Mordes an. Koschi geht die Anklage durch — und was zwischen Akte und Gericht noch steht."
 raetsel: "Eine Hand hielt das Telefon, die andere die Brille. Für den Rest blieb keine."
 tags:
@@ -127,6 +127,22 @@ Begnadigen kann der Präsident nur bei Straftaten nach Bundesrecht. Koschi sagt,
 Ganz die erste ist sie nicht. Nach Fox und MPR ist Ochoa der dritte Bundesbeamte, den Minnesota wegen seines Verhaltens während Metro Surge anklagt. Vor ihm standen ein Einwanderungsbeamter, der auf einen Menschen geschossen hatte, ohne ihn zu töten (dessen Auslieferung Abbott ablehnte), und der ICE-Beamte Gregory Morgan, der auf einer Schnellstraße eine Waffe auf ein Paar gerichtet haben soll. Über die Verlegung seines Falls vor ein Bundesgericht ist noch nicht entschieden, Moriarty wartet nach eigenen Worten auf dieses erste Urteil. Es ist auch die erste Mordanklage gegen einen Beamten für eine Tötung im Dienst während der verschärften Einsätze dieses Jahres.
 
 Ob die Immunität fällt, entscheidet also kein Video und keine Pressekonferenz, sondern zuerst ein Bundesrichter in einem anderen, kleineren Fall. Die „Mühlen der Justiz“, von denen Koschi spricht, mahlen in diesem Verfahren an drei Stellen zugleich: in Texas, in einem Bundesgericht in Minnesota und in Washington, wo das Justizministerium eine eigene Bürgerrechtsermittlung führt.
+
+---
+
+## Nachbesprechung
+
+*Was man über den Fall weiß, ohne es im Video zu hören. Stand: 18. Dezember 2026.*
+
+### Was man sonst über den Fall weiß
+
+**Wer Alex Pretti war.** Er war 37, hatte 2006 in Green Bay, Wisconsin, die Schule abgeschlossen und arbeitete als Intensivpfleger am Veteranenkrankenhaus in Minneapolis. Seine Eltern schrieben nach seinem Tod: *„Alex was a kindhearted soul who cared deeply for his family and friends and also the American veterans whom he cared for … Alex wanted to make a difference in this world.“* Ein Arzt des Krankenhauses nannte ihn einen Menschen, der lebte, um zu helfen. In Minnesota hatte er keine Vorstrafen, nur Verkehrs- und Parkverstöße ([CNN, 24.01.2026](https://www.cnn.com/2026/01/24/us/alex-pretti-minneapolis-ice-shooting-invs), [NBC, 24.01.2026](https://www.nbcnews.com/news/us-news/alex-pretti-fatally-shot-federal-officers-minneapolis-identified-paren-rcna255758)). Am Tag der Anklage erklärte die Familie, die Beweise bestätigten, was alle im Januar gesehen hätten: *„the execution of our son, whose last act was to help a fellow Minnesotan.“*
+
+**Wo es steht.** Zwei Tage nach der Anklage war Ochoa nicht in Gewahrsam, weder er noch ein Anwalt hatten sich gemeldet, und beim Gouverneur von Texas lag noch kein Auslieferungsersuchen ([CNN, 17.12.2026](https://www.cnn.com/2026/12/17/us/jesus-ochoa-authorities-custody-efforts-hnk)). Die Bürgerrechtsermittlung, die das Justizministerium Ende Januar eröffnete, läuft offiziell noch; zum Stand sagt es nichts. Im Oktober warfen die Eltern der Regierung vor, sie schütze *„Alex's killers“*, weil sie den Ermittlern des Staates nicht die ganze Akte übergab; kurz zuvor hatte das Justizministerium den Austausch von Beweisen mit Minnesota eingestellt ([CNN, 26.10.2026](https://www.cnn.com/2026/10/26/us/alex-pretti-investigation-family)).
+
+**Das Gegenstück.** Siebzehn Tage vor Pretti erschoss ein ICE-Beamter in Minneapolis Renée Good, ebenfalls US-Bürgerin, ebenfalls 37. In ihrem Fall lehnte das Justizministerium schon nach sechs Tagen eine Bürgerrechtsermittlung ab, angeklagt ist niemand, die Familie klagt vor dem Bundesgericht auf Schadensersatz. Generalstaatsanwalt Keith Ellison sagte bei der Vorstellung der Anklage gegen Ochoa: *„We haven't forgotten about the Good family, and we have not forgotten about that case“* ([MPR, 15.12.2026](https://www.mprnews.org/story/2026/12/15/border-patrol-agent-charged-with-murder-in-alex-pretti-killing-during-minnesota-ice-surge)). Neben Ochoa sind bis heute drei weitere Beamte des Einwanderungsvollzugs angeklagt, zwei in Minnesota, einer in Houston, keiner wegen einer Tötung.
+
+→ Weiter im Panorama: **[[Panorama/ICE und die Menschen#Die Menschen|ICE und die Menschen]]**, mit allen Getöteten, die wir kennen, und der Frage **[[Panorama/ICE und die Menschen#Wird jemand zur Rechenschaft gezogen?|Wird jemand zur Rechenschaft gezogen?]]**
 
 ---
 

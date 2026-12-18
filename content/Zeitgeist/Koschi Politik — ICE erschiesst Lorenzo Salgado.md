@@ -161,6 +161,10 @@ Manuel: *„Ich kann mir keine tragischere Art vorstellen, darüber zu erfahren,
 
 ## Verbindungen
 
+### → [[Panorama/ICE und die Menschen|ICE und die Menschen]]
+
+Das Panorama sammelt, was über ICE bekannt ist: Geld und Personal, die Menschen, die bei Einsätzen und in Haft starben, die wenigen Anklagen und die Stimmen dazu. Diese Note ist eine davon.
+
 ### → [[Koschi Politik — ICE erschiesst Joan Sebastian Guerrero]]
 
 Sechs Tage später der nächste Tote: Joan Sebastian Guerrero in Biddeford, Maine — wieder die falsche Zielperson, wieder keine Bodycam, aber eine neue Behörden-Formel („öffentliche Sicherheit" statt Notwehr). Zusammen dokumentieren die beiden Fälle das Fahrzeug-Muster der ICE-Spur.

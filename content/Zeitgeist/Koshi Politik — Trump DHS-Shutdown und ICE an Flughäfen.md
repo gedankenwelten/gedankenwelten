@@ -147,6 +147,10 @@ Homan erklärt, ICE könne niedrigschwellige Aufgaben übernehmen (Ausgänge bew
 
 ## Verbindungen
 
+### → [[Panorama/ICE und die Menschen|ICE und die Menschen]]
+
+Das Panorama sammelt, was über ICE bekannt ist: Geld und Personal, die Menschen, die bei Einsätzen und in Haft starben, die wenigen Anklagen und die Stimmen dazu. Diese Note ist eine davon.
+
 ### → [[Zeitgeist/Reinhard Heinisch — Verliert Trump den Iran-Krieg in Amerika]]
 Heinisch analysiert Trumps innenpolitische Schwächung durch den Iran-Krieg. Dieses Video zeigt eine Facette davon: Trump lenkt innenpolitischen Streit (DHS-Shutdown) mit aggressiver Rhetorik und ICE-Drohungen. Beide Perspektiven ergänzen sich zur Frage: Wie führt Trump seine innenpolitischen Kämpfe während des Krieges?
 

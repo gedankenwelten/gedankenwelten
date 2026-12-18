@@ -27,7 +27,7 @@ aliases:
 </details>
 
 > [!abstract] Worum es geht
-> Arbeitserlaubnis, Social Security Number, die dreijährige Tochter auf der Rückbank — und wieder war es der Falsche. Sechs Tage nach Lorenzo Salgado in Houston erschießt ein ICE-Agent in Biddeford, Maine, den 26-jährigen Joan Sebastián Guerrero: auf dem Weg zur Arbeit, gerammt, umstellt, bei stehendem Auto. Manuel (Koschi Politik) liest das DHS-Statement Wort für Wort — und findet darin eine Verschiebung, die den Fall vom Einzelfall zum Systembefund macht: Diesmal behauptet die Behörde nicht einmal mehr Notwehr, sondern beruft sich auf die „öffentliche Sicherheit". Und sie räumt selbst ein, dass Guerrero nicht die Zielperson war.
+> Arbeitserlaubnis, Social Security Number, die dreijährige Tochter auf der Rückbank — und wieder war es der Falsche. Sechs Tage nach Lorenzo Salgado in Houston erschießt ein ICE-Agent in Biddeford, Maine, den 25-jährigen Joan Sebastián Guerrero: auf dem Weg zur Arbeit, gerammt, umstellt, bei stehendem Auto. Manuel (Koschi Politik) liest das DHS-Statement Wort für Wort — und findet darin eine Verschiebung, die den Fall vom Einzelfall zum Systembefund macht: Diesmal behauptet die Behörde nicht einmal mehr Notwehr, sondern beruft sich auf die „öffentliche Sicherheit". Und sie räumt selbst ein, dass Guerrero nicht die Zielperson war.
 
 Quelle: [2 Tote in einer Woche! Schon wieder musste in den USA ein unschuldiger sterben!](https://www.youtube.com/watch?v=Yl4dJC0x65M) (Koschi Politik – USA Aktuell, 15.07.2026)
 
@@ -42,7 +42,7 @@ Quelle: [2 Tote in einer Woche! Schon wieder musste in den USA ein unschuldiger 
 
 ### Zwei Staaten, eine Woche, dieselbe Geschichte
 
-[▶ 0:00](https://www.youtube.com/watch?v=Yl4dJC0x65M&t=0) — Manuel beginnt mit der Parallele, die den Fall trägt: *„Nur eine Woche, zwei verschiedene Staaten und immer wieder dieselbe Geschichte."* Am 7. Juli erschoss ein ICE-Agent in Houston den Bauarbeiter Lorenzo Salgado Araujo — 35 Jahre im Land, Vater von drei Söhnen, nicht die Zielperson der Operation. Am 13. Juli, sechs Tage später, stirbt in Biddeford, Maine, Joan Sebastián Guerrero: 26 Jahre alt, Vater einer dreijährigen Tochter, laut der Maine Immigrant Rights Coalition legal arbeitsberechtigt, mit Social Security Number, auf dem Weg zur Arbeit. In Manuels Rekonstruktion rammt ICE sein Auto, umstellt ihn, ein Agent schießt — vier bis fünf Schüsse fallen. Guerrero stirbt, und wieder war er nicht die gesuchte Person. Das hat das DHS diesmal selbst eingeräumt. *(Faktencheck: Wer wen zuerst rammte, ist strittig — DHS stellt den Ablauf als Fluchtversuch dar; ohne Bodycam ist es Zeugenlage gegen Behördenversion.)*
+[▶ 0:00](https://www.youtube.com/watch?v=Yl4dJC0x65M&t=0) — Manuel beginnt mit der Parallele, die den Fall trägt: *„Nur eine Woche, zwei verschiedene Staaten und immer wieder dieselbe Geschichte."* Am 7. Juli erschoss ein ICE-Agent in Houston den Bauarbeiter Lorenzo Salgado Araujo — 35 Jahre im Land, Vater von drei Söhnen, nicht die Zielperson der Operation. Am 13. Juli, sechs Tage später, stirbt in Biddeford, Maine, Joan Sebastián Guerrero: 25 Jahre alt, Vater einer dreijährigen Tochter, laut der Maine Immigrant Rights Coalition legal arbeitsberechtigt, mit Social Security Number, auf dem Weg zur Arbeit. In Manuels Rekonstruktion rammt ICE sein Auto, umstellt ihn, ein Agent schießt — vier bis fünf Schüsse fallen. Guerrero stirbt, und wieder war er nicht die gesuchte Person. Das hat das DHS diesmal selbst eingeräumt. *(Faktencheck: Wer wen zuerst rammte, ist strittig — DHS stellt den Ablauf als Fluchtversuch dar; ohne Bodycam ist es Zeugenlage gegen Behördenversion.)*
 
 Die Deckungsgleichheit der beiden Fälle ist kein rhetorischer Trick, sondern der Befund: beide Male die Begründung, das Auto sei „als Waffe" eingesetzt worden; beide Male keine Bodycam; beide Male nur das Wort der Agenten gegen das Wort von Augenzeugen. Ein Zeuge aus Biddeford will gehört haben, wie Guerrero noch sagte: *„Ich habe versucht anzuhalten."*
 
@@ -89,7 +89,7 @@ Manuels eigene Handlungsempfehlung bleibt im demokratischen Register: Druck der 
 ## Faktencheck
 
 > [!success] Bestätigt — Der Fall Guerrero (Biddeford, 13.07.2026)
-> Joan Sebastián Durán Guerrero, 26, Kolumbianer, Vater einer dreijährigen Tochter, wurde am 13.07.2026 gegen 7:00–7:20 Uhr an der Kreuzung Pool/Hill Street in Biddeford, Maine, von einem ICE-Beamten erschossen — vier bis fünf Schüsse. Der Beamte wurde suspendiert. Quelle: [Bangor Daily News — Explainer](https://www.bangordailynews.com/2026/07/14/york/york-police-courts/biddeford-maine-ice-shooting-joan-sebastian-guerrero-explainer/)
+> Joan Sebastián Durán Guerrero, 25 (die Botschaft Kolumbiens meldete zuerst 26), Kolumbianer, Vater einer dreijährigen Tochter, wurde am 13.07.2026 gegen 7:00–7:20 Uhr an der Kreuzung Pool/Hill Street in Biddeford, Maine, von einem ICE-Beamten erschossen — vier bis fünf Schüsse. Der Beamte wurde suspendiert. Quelle: [Bangor Daily News — Explainer](https://www.bangordailynews.com/2026/07/14/york/york-police-courts/biddeford-maine-ice-shooting-joan-sebastian-guerrero-explainer/)
 
 > [!success] Bestätigt — Nicht die Zielperson
 > DHS-Statement wörtlich: „ICE was conducting targeted surveillance on the last known address of an illegal alien with a final order of removal." Dass Guerrero nicht das Ziel war, bestätigten auch die Senatoren Angus King und Susan Collins. Quelle: [ABC News](https://abcnews.com/US/ice-agent-involved-shooting-maine-authorities/story?id=134714502) · [NBC News](https://www.nbcnews.com/news/us-news/biddeford-maine-ice-investigation-fatal-shooting-rcna587279)
@@ -142,6 +142,10 @@ Manuels eigene Handlungsempfehlung bleibt im demokratischen Register: Druck der 
 ---
 
 ## Verbindungen
+
+### → [[Panorama/ICE und die Menschen|ICE und die Menschen]]
+
+Das Panorama sammelt, was über ICE bekannt ist: Geld und Personal, die Menschen, die bei Einsätzen und in Haft starben, die wenigen Anklagen und die Stimmen dazu. Diese Note ist eine davon.
 
 ### → [[Koschi Politik — ICE erschiesst Lorenzo Salgado]]
 

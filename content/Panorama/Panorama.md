@@ -33,6 +33,7 @@ Jedes Panorama folgt diesem Aufbau:
 
 | Thema | Datei | Notes |
 |---|---|---|
+| ICE und die Menschen *(wachsend, Hybrid: Sachstand, Register, Fragen)* | [[ICE und die Menschen]] | ~      25 |
 | Wie weit darf der Staat lenken? *(wachsend)* | [[Wie weit darf der Staat lenken]] | ~25 |
 | Wann soll der Staat Unternehmer sein? *(wachsend)* | [[Wann soll der Staat Unternehmer sein]] | ~20 |
 | Was bewirkt Meditation, und woran messen wir das? *(wachsend)* | [[Was bewirkt Meditation]] | ~15 |

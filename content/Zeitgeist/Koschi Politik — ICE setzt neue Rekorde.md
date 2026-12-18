@@ -445,6 +445,10 @@ Advocacy-Tracker. Vier Stellen brauchen eine Präzisierung, eine geht über die 
 
 ## Verbindungen
 
+### → [[Panorama/ICE und die Menschen|ICE und die Menschen]]
+
+Das Panorama sammelt, was über ICE bekannt ist: Geld und Personal, die Menschen, die bei Einsätzen und in Haft starben, die wenigen Anklagen und die Stimmen dazu. Diese Note ist eine davon.
+
 ### → [[Spuren/USA-ICE-Einwanderungsvollzug-im-Schatten-der-Aufmerksamkeit|Spur: USA und ICE — Einwanderungsvollzug im Schatten der Aufmerksamkeit]]
 
 Der wichtigste Baustein, den die Spur bisher bekommen hat. Ihre These lautet seit Juni, die

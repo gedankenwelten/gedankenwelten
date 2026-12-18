@@ -63,15 +63,15 @@ Ein Kongressmitglied hält dagegen mit dem tatsächlichen Datensatz: Dokumentier
 
 In der Anhörung wird ein Video gezeigt: Ein ICE-Agent sprüht einem bereits von drei Kollegen am Boden gehaltenen Mann aus nächster Distanz Pfefferspray ins Gesicht. Das ICE-Handbuch schreibt vor: Pfefferspray dient der **Deeskalation**. Der Einsatz bei einem bereits fixierten Menschen ist laut eigenem Handbuch nicht regelkonform.
 
-ICE-Direktor **Todd Lines** kann in der Anhörung nicht sagen, ob dieser Agent zur Rechenschaft gezogen wurde.
+ICE-Direktor **Todd Lyons** kann in der Anhörung nicht sagen, ob dieser Agent zur Rechenschaft gezogen wurde.
 
 ### Keine Konsequenzen — Zwei Tote
 
-Zwei amerikanische Staatsbürger wurden in Minneapolis von Bundesagenten erschossen: **Renée Good** und **Alex Pretti**. Koschi berichtet: Keiner der beteiligten Schützen wurde gefeuert. Auf die Frage, ob überhaupt irgendein ICE-Agent seit Beginn der Operationen für Fehlverhalten entlassen wurde, kann Lines keine Antwort geben.
+Zwei amerikanische Staatsbürger wurden in Minneapolis von Bundesagenten erschossen: **Renée Good** und **Alex Pretti**. Koschi berichtet: Keiner der beteiligten Schützen wurde gefeuert. Auf die Frage, ob überhaupt irgendein ICE-Agent seit Beginn der Operationen für Fehlverhalten entlassen wurde, kann Lyons keine Antwort geben.
 
 ### Rücktritt-Forderung
 
-Ein Kongressmitglied fordert Lines auf zurückzutreten: Er habe eine ehrenvolle Karriere, sei qualifiziert, könnte andere Jobs bekommen — aber leite jetzt eine Behörde maskierter, unqualifizierter Agents ohne Rechenschaftspflicht.
+Ein Kongressmitglied fordert Lyons auf zurückzutreten: Er habe eine ehrenvolle Karriere, sei qualifiziert, könnte andere Jobs bekommen — aber leite jetzt eine Behörde maskierter, unqualifizierter Agents ohne Rechenschaftspflicht.
 
 ---
 
@@ -87,11 +87,15 @@ Ein Kongressmitglied fordert Lines auf zurückzutreten: Er habe eine ehrenvolle 
 > **Renée Good** (37) wurde am 7. Januar 2026 von dem ICE-Agenten Jonathan Ross erschossen, **Alex Pretti** (37, Intensivpfleger der Veteranenbehörde) am 24. Januar 2026 von zwei Beamten der Grenzschutzbehörde CBP. Beide Fälle fielen in die Operation Metro Surge. *(Korrigiert am 17.10.2026: Die Namen standen hier zuvor in Transkript-Schreibweise und als „nicht verifizierbar“.)* Quellen: [Wikipedia — Killing of Renée Good](https://en.wikipedia.org/wiki/Killing_of_Ren%C3%A9e_Good) · [Wikipedia — Killing of Alex Pretti](https://en.wikipedia.org/wiki/Killing_of_Alex_Pretti)
 
 > [!warning] Vereinfacht
-> **ICE-Agents ohne Konsequenzen** — Lines behauptet in der Anhörung, Fälle seien "in Bearbeitung". Ob Entlassungen stattgefunden haben, bleibt unklar — nicht aktiv widerlegt, aber auch nicht bestätigt.
+> **ICE-Agents ohne Konsequenzen** — Lyons behauptet in der Anhörung, Fälle seien "in Bearbeitung". Ob Entlassungen stattgefunden haben, bleibt unklar — nicht aktiv widerlegt, aber auch nicht bestätigt.
 
 ---
 
 ## Verbindungen
+
+### → [[Panorama/ICE und die Menschen|ICE und die Menschen]]
+
+Das Panorama sammelt, was über ICE bekannt ist: Geld und Personal, die Menschen, die bei Einsätzen und in Haft starben, die wenigen Anklagen und die Stimmen dazu. Diese Note ist eine davon.
 
 ### → [[Zeitgeist/Koshi Politik — ICE, Palantir und der Überwachungsstaat]]
 
