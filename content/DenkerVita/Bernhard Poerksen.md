@@ -85,6 +85,8 @@ Liberal-progressiv, deliberativ-demokratisch. Kein Parteipolitiker, sondern öff
 - Friedemann Schulz von Thun — Freund und Ko-Autor, Kommunikationspsychologie
 - Niklas Luhmann — Systemtheorie als Bezugsrahmen
 
+- [[DenkerVita/Scott R. Stroud|Scott R. Stroud]] — Rhetorikforscher und Medienethiker in Austin; seine Frage, wie man mit Menschen auskommt, die einen nicht mögen, liegt nah an der respektvollen Konfrontation, so unsere Lesart (→ [[Scott Stroud — Ambedkar, Dewey und die soziale Demokratie]])
+
 ---
 
 ## Gedankenwelten-Notes

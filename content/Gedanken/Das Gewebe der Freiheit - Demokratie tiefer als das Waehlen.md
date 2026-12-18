@@ -131,6 +131,8 @@ Und dann vielleicht: *Was möchte ich weitergeben?*
 
 - [[Zeitgeist/Georgine Kellermann — Der lange Weg zu mir selbst|Georgine Kellermann — Der lange Weg zu mir selbst]] — ein Leben in genau dieser Spanne: Jahrgang 1957, seit 2019 offen als trans Frau, und die Beobachtung, dass der alte Vorwurf gegen Homosexuelle an den Rand des Kreises weiterwandert
 
+- [[Denker/Scott Stroud — Ambedkar, Dewey und die soziale Demokratie|Scott Stroud — Ambedkar, Dewey und die soziale Demokratie]] — Demokratie tiefer als das Wählen, schon 1888 bei John Dewey: eine Art, zusammenzuleben. Sein Student Ambedkar wandte den Gedanken gegen die Kaste und machte die Brüderlichkeit, auch mit denen, die man für Feinde hält, zu Ziel und Mittel.
+
 
 ---
 

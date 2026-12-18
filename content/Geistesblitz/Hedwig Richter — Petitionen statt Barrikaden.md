@@ -341,6 +341,10 @@ Eine Anwältin, deren Forderungen gegen Gewalt an Frauen seit Jahren unbeantwort
 
 Ein Fall quer zu Richters Weg: In Ruanda kamen Erbrecht und Parlamentssitze für Frauen nicht über Petitionen. Sie kamen nach einem Völkermord, aus der Lücke, die tote, inhaftierte und geflohene Männer ließen, und per Verfassung von oben. Die Rebellenarmee, die den Völkermord beendete, regiert seither mit 99 Prozent. Dort treffen sich Bloms Trümmer und der Befund der Nachbesprechung zur bewaffneten Machtübernahme, so unsere Einordnung.
 
+### → [[Scott Stroud — Ambedkar, Dewey und die soziale Demokratie]]
+
+Ambedkar hielt mit Dewey Gewalt für eine Kraft, die zu viele Ziele zerstört, und sagte 1947, eine Mehrheit gewinne man nicht mit einem blauen Auge. Die Befunde der Nachbesprechung hier, nach denen die Demokratie die Formen behält, in denen sie erkämpft wurde, lesen sich wie eine späte Probe auf diesen Gedanken, so unsere Einordnung.
+
 ---
 
 ## Weiterdenken

@@ -276,6 +276,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Matthias Domaschk|Matthias Domaschk]]** — Jenaer aus der Jungen Gemeinde (1957–1981), Biermann-Protest, verlor das Abitur; starb mit 23 in Stasi-Untersuchungshaft in Gera, die Todesumstände sind bis heute ungeklärt
 
+**[[DenkerVita/John Dewey|John Dewey]]** — Philosophie und Pädagogik, amerikanischer Pragmatist, für den Demokratie eine Lebensform war, Lehrer B.R. Ambedkars an der Columbia
+
 ## E
 
 **[[DenkerVita/Elon Musk|Elon Musk]]** — Unternehmer (SpaceX, Tesla, X, xAI), DOGE 2025; verändert oder enthüllt? Die Härte ist seit den Neunzigern belegt, neu sind Richtung, Bühne und Reichweite
@@ -1042,6 +1044,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Claudia Sheinbaum|Claudia Sheinbaum]]** — Physikerin und Energieforscherin, seit Oktober 2024 erste Präsidentin Mexikos; misst Größe am Glück eines Volkes und ließ 2025 die Richter wählen
 
 **[[DenkerVita/Abdel Fattah al-Sisi|Abdel Fattah al-Sisi]]** — General, der 2013 Mursi stürzte, seit 2014 Präsident Ägyptens; er bestreitet, dass es politische Gefangene gibt, Human Rights Watch dokumentiert Rabaa und Tausende Inhaftierte
+
+**[[DenkerVita/Scott R. Stroud|Scott R. Stroud]]** — Philosophie und Rhetorik (UT Austin), zeichnet nach, wie Ambedkar Deweys Pragmatismus zu einem eigenen, indischen Navayana-Pragmatismus umbaute
 
 ## T
 

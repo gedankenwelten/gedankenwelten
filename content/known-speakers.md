@@ -1949,3 +1949,9 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Heather Menzies
 **Status:** ✓ Vollanalyse → [[DenkerVita/Heather Menzies]]
+
+## Scott R. Stroud
+**Status:** ✓ Vollanalyse → [[DenkerVita/Scott R. Stroud]]
+
+## John Dewey
+**Status:** ✓ Vollanalyse → [[DenkerVita/John Dewey]]

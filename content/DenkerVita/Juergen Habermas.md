@@ -109,6 +109,8 @@ Im *Historikerstreit* (1986) verteidigt er die kritische Auseinandersetzung mit 
 - [[DenkerVita/Ardalan Ibrahim]] — Ibrahims erklärter Gegner, und doch näher, als ihm lieb sein kann: Seine gelosten, ständig neu gemischten Kleingruppen stellen die Gleichheit her, die der herrschaftsfreie Diskurs voraussetzt. Getrennt sind sie bei der Öffentlichkeit, die Habermas zur Bedingung legitimer Entscheidungen macht und Ibrahim durch geheime Beratung ersetzt.
 - [[DenkerVita/Carsten Brosda]] — Brosdas Dissertation steht auf der Diskurstheorie, und in Lüneburg begründet er die Demokratie mit Habermas' kontrafaktischer Unterstellung: Wir unterstellen Verständigung, obwohl sie nicht gesichert ist, weil die Alternative Faustkampf oder Schweigen hieße. Habermas liefert die Theorie, Brosda versucht sie in Medienstaatsverträge und Stadtteilzentren zu übersetzen.
 
+- [[DenkerVita/John Dewey|John Dewey]] — der amerikanische Pragmatist, für den Demokratie vor allem eine Form gemeinsam geteilter und mitgeteilter Erfahrung war; die Nähe zur Verständigung als Grund der Demokratie ist unsere Einordnung (→ [[Scott Stroud — Ambedkar, Dewey und die soziale Demokratie]])
+
 ---
 
 ## Gedankenwelten-Notes

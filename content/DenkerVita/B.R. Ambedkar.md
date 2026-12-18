@@ -81,7 +81,14 @@ Cusicanquis Kritik der inneren Kolonialität — die Fortdauer der Erniedrigung 
 ### → [[DenkerVita/Ngugi wa Thiongo|Ngũgĩ wa Thiong'o]]
 Ambedkars Konversion zum Buddhismus und Ngũgĩs Bruch mit der Kolonialsprache sind verwandte Gesten: die Weigerung, die Ordnung der Erniedriger auch noch im eigenen Geist weiterzutragen. Beide erkennen, dass Befreiung erst dort greift, wo der Unterdrückte die theologische oder sprachliche Selbstverständlichkeit seiner Herabsetzung verlässt — der Austritt als politischer Akt.
 
+### → [[DenkerVita/John Dewey|John Dewey]]
+Sein Lehrer an der Columbia University (1913–1916), dem er 1952, so zitiert ihn Stroud, sein ganzes geistiges Leben verdankte. Von Dewey übernahm er Begriffe (Gewohnheit und Reflexion, Regel und Prinzip, Kraft als Energie statt Gewalt) und richtete sie gegen die Kaste; den Inhalt seines Buddhismus hatte er nach Stroud nicht von ihm (→ [[Scott Stroud — Ambedkar, Dewey und die soziale Demokratie]]).
+
+### → [[DenkerVita/Scott R. Stroud|Scott R. Stroud]]
+Der amerikanische Philosoph und Rhetorikforscher rekonstruierte Ambedkars Columbia-Jahre aus Mitschriften und Randnotizen und liest ihn als Pragmatisten eigenen Rechts; sein Name dafür ist Navayana-Pragmatismus.
+
 ## Gedankenwelten-Notes
 
 - [[Ambedkar - Kaste als Ontologie]]
 - [[Suraj Yengde — Annihilation of Caste]]
+- [[Scott Stroud — Ambedkar, Dewey und die soziale Demokratie]] — was Ambedkar bei John Dewey lernte: Kaste als Gewohnheit, Kraft als Energie statt Gewalt, Ahimsa als Prinzip, Brüderlichkeit als Ziel und Mittel

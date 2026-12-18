@@ -478,6 +478,10 @@ Fünf Tage zuvor bei Scobel: der Loopingeffekt des psychologischen Vokabulars, K
 
 Die Doppelnatur aus Kampf und Kooperation, auf die Macht gewendet: Die Fähigkeit, sich zusammenzutun und zu planen, hält bei Boehms Wildbeutern die Starken klein und macht nach Wrangham zugleich die geplante Gewalt möglich. Die Note fragt wie Hampe, ob eine politische Forderung die Biologie überhaupt braucht.
 
+### → [[Scott Stroud — Ambedkar, Dewey und die soziale Demokratie]]
+
+Was Deweys Student Ambedkar aus dem Begriff der Gewohnheit machte: Kaste als Geisteszustand und ein prüfendes Nachdenken, das erst in einer Krise entsteht. Hampes Satz vom Leidensdruck findet dort einen Verwandten, so unsere Einordnung.
+
 ---
 
 ## Weiterdenken

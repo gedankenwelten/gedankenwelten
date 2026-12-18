@@ -2,7 +2,7 @@
 title: "Wie kann Demokratie funktionieren?"
 date: 2026-09-26
 erstellt: 2026-09-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 description: "Wer entscheidet — Gewählte, Geloste oder alle? Und was hält die Mehrheit in Schranken? Sieben offene Fragen zur Bauweise der Demokratie, und die Stimmen, die sich an ihnen reiben."
 panorama-art: wachsend
 tags:
@@ -294,6 +294,8 @@ Dass Mitwirken das Urteil stärkt, ist für die Teilnehmenden belegt: Wer in ein
 
 Lässt sich das Urteilen, das früher in den Parteien geübt wurde, gezielt üben? Für Gespräche über Lagergrenzen hinweg gibt es Befunde, sie hängen an Regeln: Folgen solche Gespräche deliberativen Regeln, bringen sie die Lager einander näher, sonst treiben sie sie eher auseinander ([Caluwaerts u. a. 2023](https://doi.org/10.3389/fpos.2023.1127372), systematische Übersicht), und über 500 Amerikaner, die ein Wochenende in moderierten Gruppen berieten, verloren deutlich an Abneigung gegen die andere Seite ([Fishkin u. a. 2021](https://doi.org/10.1017/s0003055421000642), Feldexperiment). Ein Gespräch über die Streitpunkte selbst wirkte in Paarexperimenten dagegen nicht ([Santoro & Broockman 2022](https://doi.org/10.1126/sciadv.abn5515), randomisierte Experimente), und in 16 europäischen Ländern senkte der Hinweis auf gemeinsame Werte die Polarisierung nicht ([Canalejo-Molero u. a. 2026](https://doi.org/10.1017/s1755773926100496), Experiment). Für Debattierprogramme an Schulen fehlt bisher ein kontrollierter Nachweis, dass sie Feindseligkeit mindern (→ [[Frauke Brosius-Gersdorf und Michel Friedman — Respekt#Lässt sich Streiten lernen?|Nachbesprechung Respekt]]).
 
+Dass Demokratie eine Gewohnheit ist, die man üben muss, war der Gedanke John Deweys, und B.R. Ambedkar wandte ihn gegen die Kaste. Wie zäh eine solche Gewohnheit ist, zeigt Indien: 2011/12 gaben 27 Prozent der Haushalte an, Unberührbarkeit zu praktizieren ([Thorat & Joshi 2020](https://socy.umd.edu/sites/socy.umd.edu/files/pubs/Thorat%20and%20Joshi%202019_The%20Continuning%20Practice%20of%20Untouchability%20in%20India.pdf), Selbstauskunft, eher untertrieben). Von außen lässt sie sich trotzdem anstoßen. Wo Dalits per Quote ein Dorf führten, blieben die Vorurteile der höheren Kasten, aber ihr Bild vom Üblichen und Erlaubten änderte sich, und die Absicht zu diskriminieren sank ([Chauchard 2014](https://doi.org/10.1017/s0003055414000033), natürliches Experiment). Gemischte Cricket-Mannschaften schufen Freundschaften über Kastengrenzen, Spiele gegeneinander verringerten den Umgang ([Lowe 2021](https://doi.org/10.1257/aer.20191780), Feldexperiment).
+
 **Die Stimmen**
 
 - **[[Frauke Brosius-Gersdorf und Michel Friedman — Respekt#Streiten ohne Kränkung|Frauke Brosius-Gersdorf]]:** Uns fehlen Vorbilder guter Streitkultur; man muss sie mit Spielregeln üben, vom Kindergarten bis zur Universität, und Marinesoldaten zeigen, dass es geht.
@@ -306,6 +308,7 @@ Lässt sich das Urteilen, das früher in den Parteien geübt wurde, gezielt übe
 - **[[Dietrich Bonhoeffer — Theorie der Dummheit#3. Der Weg heraus — Befreiung, nicht Bildung|Dietrich Bonhoeffer]]:** „Nicht ein Akt der Belehrung, sondern allein ein Akt der Befreiung könnte die Dummheit überwinden.“
 - **[[Aladin El-Mafaalani — Misstrauensgemeinschaften und was die AfD wirklich stoppt (taz FUTURZWEI-Talk)#Was helfen könnte|Aladin El-Mafaalani]]:** Vertrauen ist eine Vorleistung; die Bringschuld liegt beim Staat, der seine Kernaufgaben nicht schafft und dafür nervt, wo er nicht müsste.
 - **[[Denker/Xiang Biao — Das Nahe ist verschwunden#Freiheit braucht ein Nahes|Xiang Biao]]:** Wer den Kontakt zu einem konkreten Kollektiv verliert, an dem er mitwirken und gegen das er widersprechen kann, wird nach dem Anthropologen nicht freier, sondern von Kräften diszipliniert, auf die er keinen Einfluss hat.
+- **[[Denker/Scott Stroud — Ambedkar, Dewey und die soziale Demokratie#Demokratie als Gewohnheit|B.R. Ambedkar, nach Scott Stroud]]:** Demokratie ist mit Dewey eine Gewohnheit des Zusammenlebens; Kaste ist ein Geisteszustand, und ein Verbot beseitigt ihre Ursache nicht, so Stroud, erst die Änderung der Vorstellungen im Kopf. In *Annihilation of Caste* nennt Ambedkar die Brüderlichkeit „only another name for democracy“.
 
 <details><summary>Weitere Stimmen (12)</summary>
 
@@ -402,6 +405,7 @@ Eine zweite Achse ist das Alter. Ein Mensch, eine Stimme heißt in einer alternd
 | 24.11.2026 | [[Wolodymyr Selenskyj — Ein Praesident im Krieg#Wahlen im Krieg\|Wolodymyr Selenskyj — Ein Präsident im Krieg]] | Wie schützen Institutionen die Demokratie vor Willkür: Wahlen im Krieg, Kriegsrecht und Verfassung der Ukraine, Venedig-Kommission, Brancati & Snyder 2013 |
 | 03.12.2026 | [[Denker/Xiang Biao — Das Nahe ist verschwunden#Braucht Freiheit ein konkretes Kollektiv?\|Xiang Biao — Das Nahe ist verschwunden]] | Was braucht Demokratie von ihren Bürgern: Tocqueville, Arendt, Theuwis 2025, Einsamkeitsbarometer 2024, Bertlich 2025, Satyanath 2017 (die Kehrseite des Kollektivs) |
 | 16.12.2026 | [[Zeitgeist/Heike Kluever — Brandmauer neu denken#Was bleibt von einem Tag mit der Abgeordneten?\|Heike Klüver — Brandmauer NEU DENKEN]] | Das Los: ein Tag mit der Abgeordneten ohne Beschluss, wer kommt und was bleibt (Wappenhans u. a. 2026, Minozzi u. a. 2015, Grönlund u. a. 2022) |
+| 18.12.2026 | [[Denker/Scott Stroud — Ambedkar, Dewey und die soziale Demokratie#Lässt sich Demokratie als Gewohnheit lernen?\|Scott Stroud — Ambedkar, Dewey und die soziale Demokratie]] | Was braucht Demokratie von ihren Bürgern: Demokratie als Gewohnheit, gelebte Unberührbarkeit (Thorat & Joshi 2020, Pew 2021), Quoten und Normen (Chauchard 2014), Kontakt im Cricket (Lowe 2021) |
 
 ## Verbindungen
 

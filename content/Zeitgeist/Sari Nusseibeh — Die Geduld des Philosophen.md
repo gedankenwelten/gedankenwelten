@@ -237,6 +237,10 @@ Das Panorama liest alle sieben Gespräche dieser Reise nebeneinander — und zei
 
 Die Menschlichkeit im anderen suchen ist Weils Antwort auf die *force*, die Täter wie Opfer zu Dingen macht — ohne die Taten zu relativieren.
 
+### → [[Scott Stroud — Ambedkar, Dewey und die soziale Demokratie]]
+
+Schahrazads Grund kehrt bei Ambedkar wieder, so unsere Lesart: Wer seine Gegner tötet, gewinnt nach Strouds Wiedergabe unter den Lebenden keine Freunde und schafft die Feinde von morgen. Anders als Nusseibeh hielt Ambedkar mit Dewey an einer Kraft fest, die nicht zerstört.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

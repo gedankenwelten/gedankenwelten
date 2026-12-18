@@ -238,6 +238,10 @@ Tania Singer fand ihre Mitgefühls-Experten über das Mind and Life Institute, d
 
 Eine Gegenprobe zum Gleichnis vom Wasser und Tee, so unsere Lesart: Die Berliner Autorin glaubt nicht an Gott und behält trotzdem den Schabbat, die Kerzen und den Segen, weil dieselben Rituale überall auf der Welt sie erden. Sie lässt den Glauben weg und behält das Ritual.
 
+### → [[Scott Stroud — Ambedkar, Dewey und die soziale Demokratie]]
+
+Auch Ambedkar las die Ahimsa als Prinzip, das Freiheit zum Handeln lässt, nicht als absolute Regel, und auch er maß die Mittel daran, ob man danach mit dem Gegner zusammenleben kann. An Gandhi scheiden sich die beiden: Ambedkar und Dewey hielten, so Stroud, die Ablehnung jeder Kraft für einen Irrtum.
+
 ---
 
 ## Weiterdenken

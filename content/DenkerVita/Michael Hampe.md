@@ -124,6 +124,8 @@ Kein Parteidenker. Hampe steht in der Tradition einer skeptischen, pragmatischen
 - [[DenkerVita/Carel van Schaik|Carel van Schaik]] — der Primatologe stützt mit Kai Michel Hampes Gegenbild zum Sozialdarwinismus: Menschen sind auf Kooperation angelegt, und Verhalten antwortet auf Strukturen. In der Religion trennen sie sich; für van Schaik spiegeln die Götter die Hierarchie, für Hampe ist Religion mit Spinoza Herzensbildung.
 - [[DenkerVita/Garrett Hardin]] — Hardins Gedanke von 1968, wenn schon ungleich vererbt werde, sollten die biologisch Tauglicheren mehr erben, steht in der Nähe des Sozialdarwinismus, den Hampe eine Vorform des Faschismus nennt, so unsere Lesart.
 
+- [[DenkerVita/John Dewey|John Dewey]] — der Pragmatist, auf den Hampe sich beruft, wenn er die großen Theorien essentialistisch nennt und die Schule als Ort sieht, über den eine Gesellschaft sich erneuert; was Deweys Student Ambedkar aus der Gewohnheit machte, zeigt [[Scott Stroud — Ambedkar, Dewey und die soziale Demokratie]].
+
 ---
 
 ## Gedankenwelten-Notes
