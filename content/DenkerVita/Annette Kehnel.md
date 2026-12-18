@@ -130,6 +130,8 @@ Laut wurde Widerspruch aus der Geschichtsvermittlung. Der YouTube-Kanal Geschich
 - [[DenkerVita/Teresa Bücker|Teresa Bücker]] — Bücker fragt, wem unsere Zeit gehört; Kehnel erinnert an Zeiten, in denen Arbeitsruhe und Fasten für alle galten und deshalb leichter fielen.
 - [[DenkerVita/Maja Goepel|Maja Göpel]] — Göpel will die Wirtschaft innerhalb planetarer Grenzen neu denken. Kehnel bringt die historischen Beispiele, Göpel die Systemfrage der Gegenwart.
 - [[DenkerVita/Erich Fromm|Erich Fromm]] — Fromms Unterscheidung von Haben und Sein klingt in Kehnels Satz nach, ein Leben ohne Waschmaschine könne lebenswert sein, und in ihrer Lesart der Todsünden als Wissen über das Immer-mehr.
+- [[DenkerVita/Elinor Ostrom]] — Ostrom zählte in Feldstudien, was Kehnel am Bodensee erzählt: Nutzer, die sich ihre Regeln selbst geben. Ostrom selbst warnte vor Patentrezepten, auch vor dem Gemeinschaftseigentum.
+- [[DenkerVita/Garrett Hardin]] — Hardins Tragödie ist die These, gegen die Kehnel erzählt; 1998 nahm er selbst die geregelte Allmende aus ihr heraus.
 
 ---
 

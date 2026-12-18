@@ -54,6 +54,7 @@ tags: [denker-vita, technologie, soziologie, demokratie, datenschutz]
 - [[DenkerVita/Ralf Stockmann]] — Gemeinsam bilden beide die soziologisch-strategische Doppeldiagnose des Fediverse: Wähner liefert die empirische Grundlage (Gini 0,92, Tor-Konzentration, Kollektivgut-Problem), Stockmann die Praxis-Seite (UX-Defizite, Migrationsstrategie, „+1"-Kampagne). Ihre Vorträge sind als Einheit lesbar — Befund und Konsequenz.
 - [[DenkerVita/Martin Andree]] — Komplementäre Seiten derselben Machtfrage: Andree fokussiert die Plattformmonopole und ihre demokratiefeindliche Wirkung, Wähner die strukturellen Schwächen der dezentralen Alternative. Andrees Outlink-Pflicht und Wähners zivilgesellschaftliche Grundfinanzierung ergänzen sich: Der eine will die Monopole schwächen, der andere die Alternative stärken.
 - [[Francesca Bria — The Authoritarian Stack|Francesca Bria]] — Bria hat in Barcelona als CTO umgesetzt, was Wähner theoretisch fordert: öffentliche Institutionen als Träger demokratischer Digitalinfrastruktur. Beide operieren auf der Schnittfläche von Sozialwissenschaft und Technologie — Wähner empirisch-akademisch, Bria politisch-praktisch.
+- [[DenkerVita/Elinor Ostrom]] — Was Wähner fürs Fediverse beschreibt, ein Kollektivgut, das alle nutzen und wenige tragen, hat Ostrom an Weiden und Fischgründen untersucht; bei beiden liegt die Lösung in der Organisation.
 
 ## Gedankenwelten-Notes
 - [[Geistesblitz/Fediverse - Die digitale Allmende]]

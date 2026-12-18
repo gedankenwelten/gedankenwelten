@@ -298,6 +298,10 @@ Ob Reichtum großzügiger oder geiziger macht, und warum die berühmten Befunde 
 
 Wem die Unternehmen gehören, aus der Sicht des Staates: als Eigentümer, als Gegengewicht zu geballter Macht, und wo er selbst zur Macht wird.
 
+### → [[Geistesblitz/Martin Oetting — Die Tragoedie der Allmende und das Entweder-oder|Martin Oetting — Die Tragödie der Allmende und das Entweder-oder]]
+
+Woher das Entweder-oder von privat und staatlich kommt: Martin Oetting über Lloyd, Hardin und Ostrom.
+
 ---
 
 ## Weiterdenken

@@ -87,6 +87,7 @@ Wir ordnen sie einer sozialwissenschaftlichen Klimaforschung zu, die die fossile
 - [[DenkerVita/Tilo Wesche]] — Zwei Wege zum Eigentum, beide bei Tilo Jung. Wesche will der Natur Rechte geben, Engels beruft sich auf Artikel 14 und will die Freiheit beenden, mit dem eigenen Eigentum unbegrenzt Schaden anzurichten. Beide wollen das Eigentum binden, nicht abschaffen.
 - [[DenkerVita/Thomas Biebricher]] — Engels vermisst eine konservative Klimapolitik, die Verantwortung übernimmt. Biebricher nennt das Klima ein ureigenstes Thema der Konservativen und hält es für einen Fehler, dass die Union es den Grünen überließ.
 - [[DenkerVita/Alexander Bogner]] — Zwei Soziologen an der Grenze zwischen Wissenschaft und Politik. Bogner warnt vor der Epistemisierung des Politischen, in der Studien den Streit über Werte ersetzen. Engels, die bei Peter Weingart zum Klimadiskurs zwischen Wissenschaft, Politik und Medien forschte, sagt aus der Politikberatung Ähnliches: Nach der naturwissenschaftlichen Mitteilung beginne die Aushandlung.
+- [[DenkerVita/Elinor Ostrom]] — Ostrom verlangte einen Staat, der die Selbstorganisation anerkennt; Engels' Nahwärmenetz scheiterte, als sich die Förderbedingungen dreimal änderten, so unsere Einordnung.
 
 ## Gedankenwelten-Notes
 

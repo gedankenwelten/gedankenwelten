@@ -469,6 +469,10 @@ Was Mattei am Italien von 1920 zeigt, Kapital, das gegen Arbeiterunruhen die Gew
 
 Biebricher nennt unabhängige Zentralbanken den wenig umstrittenen Fall neoliberaler Entdemokratisierung, Mattei den liberalen Weg zur Austerität. Er erzählt, wie Italiens Bürgertum aus Angst vor dem Kommunismus einen Beschützer suchte.
 
+### → [[Geistesblitz/Martin Oetting — Die Tragoedie der Allmende und das Entweder-oder|Martin Oetting — Die Tragödie der Allmende und das Entweder-oder]]
+
+Martin Oetting erzählt den Anfang mit dem Holz von Trier und Hardins zwei Auswegen, Privateigentum oder Staat; mit Mattei gelesen sind sie Partner, so unsere Lesart.
+
 ---
 
 ## Weiterdenken

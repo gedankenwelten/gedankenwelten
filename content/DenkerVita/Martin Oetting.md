@@ -88,3 +88,4 @@ Oetting steht in der Tradition der **Wellbeing-Economy- / Postwachstums-Bewegung
 - [[Martin Oetting — Erbschaftsteuer, Reiche und das ZDF]]
 - [[Martin Oetting und Riwan Driouich — Braucht die Wirtschaft die Autoritaeren]]
 - [[Zeitgeist/Martin Oetting — Die Gen-Z kaempft fuer uns alle|Martin Oetting — Die Gen-Z kämpft für uns alle]]
+- [[Geistesblitz/Martin Oetting — Die Tragoedie der Allmende und das Entweder-oder|Martin Oetting — Die Tragödie der Allmende und das Entweder-oder]]

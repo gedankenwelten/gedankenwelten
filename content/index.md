@@ -46,7 +46,35 @@ Die Gedankenwelten (luc)
 
 > → *16 weitere in* [[Zeitgeist]]
 
+### Geistesblitz
+
+> **18.12.** — [[Geistesblitz/Martin Oetting — Die Tragoedie der Allmende und das Entweder-oder|Martin Oetting — Die Tragödie der Allmende und das Entweder-oder]]
+>
+> Privat oder Staat, sonst nichts: Martin Oetting verfolgt dieses Entweder-oder zurück zu zwei Gedankenexperimenten über eine Weide. Ostrom widerlegt es, aber die Tragödie gibt es trotzdem, nur woanders.
+
+> **14.12.** — [[Geistesblitz/Anke Graness — Denken in Beziehungen|Anke Graneß — Denken in Beziehungen]]
+>
+> Ein Mensch ist ein Mensch durch andere Menschen: Anke Graneß fragt, was aus der Philosophie wird, wenn zuerst die Beziehung da ist und dann erst das Ding.
+
+> **13.12.** — [[Geistesblitz/Susan Benesch und Cathy Buerger — Wie aus Worten Gewalt wird|Susan Benesch und Cathy Buerger — Wie aus Worten Gewalt wird]]
+>
+> Hetze wirkt wie Benzin, das Tropfen für Tropfen verteilt wird, bis ein Funke reicht. Zwei Forscherinnen über das, was Worte mit Gewalt zu tun haben, und was Gegenrede vermag.
+
+> **13.12.** — [[Geistesblitz/Sven Koerner — Die naechsten 1000 Tage|Sven Körner — Die nächsten 1000 Tage]]
+>
+> Kein Voodoo, nur viel Mathe: Ein KI-Unternehmer aus Karlsruhe über Graphen und Statistik, den Hammer, den Europa anders halten soll, und die Bienen, die woanders hinfliegen.
+
+> **13.12.** — [[Geistesblitz/ARTE — ADHS Ein Leben voller Huerden|ARTE Psycho — ADHS: Ein Leben voller Hürden]]
+>
+> Zwanzigtausendmal gehört, du bist falsch: Drei Menschen mit ADHS erzählen, wie spät ein Name für ihr Anderssein kam, und zwei Fachleute ordnen ein, was er erklärt und was nicht.
+
+> → *1 weitere in* [[Geistesblitz]]
+
 ### Panorama
+
+> **18.12.** — [[Panorama/Wie teilt man eine endliche Welt|Wie teilt man eine endliche Welt?]]
+>
+> Wer glaubt, es reiche nicht für alle, greift zu. Am Bodensee einigten sich Fischer jedes Jahr neu, beim Ozon die ganze Welt. Offene Fragen dazu, wie man teilt, was nicht mehr wächst.
 
 > **18.12.** — [[Panorama/ICE und die Menschen|ICE und die Menschen]]
 >
@@ -64,11 +92,7 @@ Die Gedankenwelten (luc)
 >
 > Wer entscheidet — Gewählte, Geloste oder alle? Und was hält die Mehrheit in Schranken? Sieben offene Fragen zur Bauweise der Demokratie, und die Stimmen, die sich an ihnen reiben.
 
-> **17.12.** — [[Panorama/Forschung|Forschung]]
->
-> Wofür ist das Labor verantwortlich, wer bezahlt es, wie weit darf man ihm glauben, und was ändert die Maschine daran? Fünf offene Fragen an die Forschung und die Stimmen, die sich an ihnen reiben.
-
-> → *15 weitere in* [[Panorama]]
+> → *16 weitere in* [[Panorama]]
 
 ### Kultur
 
@@ -121,28 +145,6 @@ Die Gedankenwelten (luc)
 > **13.12.** — [[Denker/Paul Ricoeur — Die zweite Naivitaet|Paul Ricœur — Die zweite Naivität]]
 >
 > Wer die Kritik durchlaufen hat, kann nicht zurück zum Kind — aber wieder hinhören. Ricœurs Leben und Denken als langer Umweg vom Verdacht zur zweiten Naivität.
-
-### Geistesblitz
-
-> **14.12.** — [[Geistesblitz/Anke Graness — Denken in Beziehungen|Anke Graneß — Denken in Beziehungen]]
->
-> Ein Mensch ist ein Mensch durch andere Menschen: Anke Graneß fragt, was aus der Philosophie wird, wenn zuerst die Beziehung da ist und dann erst das Ding.
-
-> **13.12.** — [[Geistesblitz/Susan Benesch und Cathy Buerger — Wie aus Worten Gewalt wird|Susan Benesch und Cathy Buerger — Wie aus Worten Gewalt wird]]
->
-> Hetze wirkt wie Benzin, das Tropfen für Tropfen verteilt wird, bis ein Funke reicht. Zwei Forscherinnen über das, was Worte mit Gewalt zu tun haben, und was Gegenrede vermag.
-
-> **13.12.** — [[Geistesblitz/Sven Koerner — Die naechsten 1000 Tage|Sven Körner — Die nächsten 1000 Tage]]
->
-> Kein Voodoo, nur viel Mathe: Ein KI-Unternehmer aus Karlsruhe über Graphen und Statistik, den Hammer, den Europa anders halten soll, und die Bienen, die woanders hinfliegen.
-
-> **13.12.** — [[Geistesblitz/ARTE — ADHS Ein Leben voller Huerden|ARTE Psycho — ADHS: Ein Leben voller Hürden]]
->
-> Zwanzigtausendmal gehört, du bist falsch: Drei Menschen mit ADHS erzählen, wie spät ein Name für ihr Anderssein kam, und zwei Fachleute ordnen ein, was er erklärt und was nicht.
-
-> **12.12.** — [[Geistesblitz/Marco Jorio — Wie die Schweiz neutral wurde|Marco Jorio — Wie die Schweiz neutral wurde]]
->
-> Die Schweizer Neutralität wurde 1815 nicht verordnet. Der Historiker Marco Jorio erzählt, wie ein zerstrittenes Land zwei Jahre um sie bat und feilschte und dafür zuerst in den Krieg ziehen musste.
 
 ### Gedanken
 

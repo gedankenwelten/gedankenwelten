@@ -444,6 +444,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Georg Häsler|Georg Häsler]]** — Journalist, NZZ-Redaktor für Sicherheitspolitik und Oberst der Schweizer Armee; *Alpenallianz statt Sonderfall* (2026); Kooperation der Alpenländer statt einer Neutralität als Sonderweg
 
+**[[DenkerVita/Garrett Hardin|Garrett Hardin]]** — Humanökologe in Santa Barbara (1915–2003), Autor der „Tragedy of the Commons“ (1968) und der Rettungsboot-Ethik (1974); schränkte sein Modell 1998 selbst auf die ungeregelte Allmende ein, blieb aber beim Entweder-oder von Sozialismus und Privatwirtschaft
+
 ## I
 
 **[[DenkerVita/Julia Inthorn|Julia Inthorn]]** — Professorin für Angewandte Ethik an der Hochschule für Philosophie München, Medizinethikerin, Mathematik und Statistik studiert; nimmt die vermenschlichende Alltagsrede über Chatbots ernst, bevor sie urteilt
@@ -626,6 +628,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Lee Jae-myung|Lee Jae-myung]]** — Südkoreas Präsident seit 2025, früher Kinderarbeiter, dann Menschenrechtsanwalt; setzt auf Gespräche mit dem Norden
 
+**[[DenkerVita/William Forster Lloyd|William Forster Lloyd]]** — Oxforder Geistlicher, Mathematiker und Ökonom (1794–1852), Drummond-Professor 1832–1837; sein Gleichnis von der überweideten Gemeindeweide meinte den Arbeitsmarkt und wurde bei Hardin zur Tragödie der Allmende
+
 ## M
 
 **[[DenkerVita/Carl Mika|Carl Mika]]** — Māori-Philosoph (University of Canterbury), denkt von der Verbundenheit aller Dinge her und sieht in der Zerstückelung der Welt den Kern der Kolonisierung
@@ -770,6 +774,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Schawkat Mirsijojew|Schawkat Mirsijojew]]** — Usbekistans Präsident seit 2016, Reformer eines „Neuen Usbekistan“, schlägt der G20 eine Plattform für aufstrebende Mittelmächte vor; Kritik am Präsidenten bleibt strafbar
 
+**[[DenkerVita/Heather Menzies|Heather Menzies]]** — kanadische Schriftstellerin, Order of Canada; von der feministischen Kritik an der Digitalisierung zur Allmende ihrer Highland-Vorfahren und zum „commoning“
+
 ## N
 
 **[[DenkerVita/Paul Ninus Naujoks|Paul Ninus Naujoks]]** — Autor, Speaker und trans Aktivist aus Hamburg (*1995), erzählt in Kurzgeschichten vom Weg eines trans Mannes in die Männlichkeit
@@ -815,6 +821,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Arnaud Orain|Arnaud Orain]]** — Wirtschaftshistoriker & Ökonom (EHESS Paris); der Kapitalismus pendelt zwischen liberalen Phasen und einem „Kapitalismus der Endlichkeit“ aus Monopolen, militarisierten Meeren und Landnahme — seit 2010 wieder letzterer
 
 **[[DenkerVita/Dirk Oschmann|Dirk Oschmann]]** — Literaturwissenschaftler (Leipzig), liest „den Osten“ als westdeutsche Zuschreibung und die Ost-West-Ungleichheit als materielle Frage; Gegenspieler von Kowalczuks „Freiheitsschock“
+
+**[[DenkerVita/Elinor Ostrom|Elinor Ostrom]]** — Politikwissenschaftlerin und Wirtschaftsnobelpreisträgerin 2009 (1933–2012); zeigte an Feldstudien, wie Nutzer ihre Allmenden selbst verwalten, und warnte vor jedem Patentrezept
 
 ## P
 
