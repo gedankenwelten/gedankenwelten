@@ -6,6 +6,9 @@ tags: [meta]
 ## bell hooks
 **Status:** ✓ Vollanalyse — [[DenkerVita/bell hooks]]
 
+## Herbert Brücker
+**Status:** ✓ Vollanalyse — [[DenkerVita/Herbert Brücker]]
+
 ## Bafta Sarbo
 **Status:** ✓ Vollanalyse — [[DenkerVita/Bafta Sarbo]]
 
