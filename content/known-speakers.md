@@ -1928,3 +1928,12 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Schawkat Mirsijojew
 **Status:** ✓ Vollanalyse → [[DenkerVita/Schawkat Mirsijojew]]
+
+## William Ruto
+**Status:** ✓ Vollanalyse → [[DenkerVita/William Ruto]]
+
+## Bola Tinubu
+**Status:** ✓ Vollanalyse → [[DenkerVita/Bola Tinubu]]
+
+## Évariste Ndayishimiye
+**Status:** ✓ Vollanalyse → [[DenkerVita/Evariste Ndayishimiye]]

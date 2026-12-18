@@ -802,6 +802,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Karol Nawrocki|Karol Nawrocki]]** — Präsident Polens seit 2025, Historiker aus Danzig und früher Chef des Instituts für Nationales Gedenken; will ein souveränes Polen in der EU und legt gegen die Regierung Tusk Veto um Veto ein
 
+**[[DenkerVita/Evariste Ndayishimiye|Évariste Ndayishimiye]]** — Präsident Burundis seit 2020 und 2026 Vorsitzender der Afrikanischen Union, früher Rebell und General; bedauerte in Miami Südafrikas Fehlen, Human Rights Watch beschreibt Wahlen ohne Opposition
+
 ## O
 
 **[[DenkerVita/Frederik Obermaier|Frederik Obermaier]]** — investigativer Journalist (Panama Papers, Pulitzer 2017, paper trail media, ICIJ); Datenlecks, Steueroasen und digitale Beweise für Völkerstrafverfahren
@@ -921,6 +923,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Monika Ruehl|Monika Rühl]]** — Romanistin und frühere Handelsdiplomatin des Bundes (Delegierte für Handelsverträge 2008), seit 2014 Vorsitzende der Geschäftsleitung von economiesuisse; die Schweiz als Wirtschaft ohne Macht in einer Welt der Willkür, Marktzugang auf drei Schienen (EU, Freihandel, USA), Regulierung ist oft hausgemacht
 
 **[[DenkerVita/Maja Riniker|Maja Riniker]]** — FDP-Politikerin (AG), 2019–2026 Nationalrätin in der Sicherheitspolitischen Kommission, Nationalratspräsidentin 2024/25, im Oktober 2026 in den Aargauer Regierungsrat gewählt; wer neutral sein will, muss sich verteidigen können
+
+**[[DenkerVita/William Ruto|William Ruto]]** — Präsident Kenias seit 2022, promovierter Pflanzenökologe; wirbt für mehr Handel statt Hilfe und billigeres Kapital für Afrika, in seiner Amtszeit starben Dutzende Protestierende
 
 ## S
 
@@ -1075,6 +1079,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/To Lam|Tô Lâm]]** — Vietnams Parteichef und Präsident, früher Minister für öffentliche Sicherheit; Reformen im Tempo, Repression nach Human Rights Watch
 
 **[[DenkerVita/Kassym-Jomart Tokajew|Kassym-Jomart Tokajew]]** — Kasachstans Präsident seit 2019, Diplomat und früherer UN-Spitzenbeamter; baut den Staat per neuer Verfassung um, 2022 gab er den Schießbefehl
+
+**[[DenkerVita/Bola Tinubu|Bola Tinubu]]** — Präsident Nigerias seit 2023, früher Gouverneur von Lagos; strich die Benzinsubvention, gab die Naira frei und verlangt Kapital „priced by performance, not by postcode“
 
 ## U
 
