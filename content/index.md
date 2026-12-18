@@ -46,6 +46,24 @@ Die Gedankenwelten (luc)
 
 > → *16 weitere in* [[Zeitgeist]]
 
+### Denker
+
+> **18.12.** — [[Denker/Scott Stroud — Ambedkar, Dewey und die soziale Demokratie|Scott Stroud — Ambedkar, Dewey und die soziale Demokratie]]
+>
+> Ambedkar lernte bei John Dewey, dass Demokratie eine Gewohnheit ist. Daraus machte er eine Frage, die bis heute offen ist: Wie verändert man eine Gesellschaft, ohne die Gemeinschaft mit den Gegnern zu zerstören?
+
+> **15.12.** — [[Denker/Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich|Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich]]
+>
+> Aus dem Ich heraus, aber wohin? Der Philosoph Yasuo Deguchi erzählt, wie in Japan zwei Wellen zusammenliefen und eine Schule mit einer einzigen Frage entstand.
+
+> **15.12.** — [[Denker/Demirovic und Sarbo — bell hooks und die Bedeutung von Klasse|Demirović und Sarbo — bell hooks und die Bedeutung von Klasse]]
+>
+> Niemand spricht von Klasse, schrieb bell hooks, und erzählte darum von ihrer eigenen: vom Haushaltsgeld eines Hausmeisters bis zum Makler, der Rassismus Klasse nennt. Zwei Leser zeigen, wie weit das Buch trägt und wo es aufhört.
+
+> **13.12.** — [[Denker/Paul Ricoeur — Die zweite Naivitaet|Paul Ricœur — Die zweite Naivität]]
+>
+> Wer die Kritik durchlaufen hat, kann nicht zurück zum Kind — aber wieder hinhören. Ricœurs Leben und Denken als langer Umweg vom Verdacht zur zweiten Naivität.
+
 ### Geistesblitz
 
 > **18.12.** — [[Geistesblitz/Martin Oetting — Die Tragoedie der Allmende und das Entweder-oder|Martin Oetting — Die Tragödie der Allmende und das Entweder-oder]]
@@ -72,6 +90,10 @@ Die Gedankenwelten (luc)
 
 ### Panorama
 
+> **18.12.** — [[Panorama/Wirkt Protest|Wirkt Protest?]]
+>
+> Wer laut wird, wird gehört, aber nicht unbedingt verstanden. Drei offene Fragen dazu, was Protest bewirkt: die Straße, die Störung und die Gewalt, mit dem Stand der Forschung und den Stimmen, die sich daran reiben.
+
 > **18.12.** — [[Panorama/Wie teilt man eine endliche Welt|Wie teilt man eine endliche Welt?]]
 >
 > Wer glaubt, es reiche nicht für alle, greift zu. Am Bodensee einigten sich Fischer jedes Jahr neu, beim Ozon die ganze Welt. Offene Fragen dazu, wie man teilt, was nicht mehr wächst.
@@ -80,17 +102,13 @@ Die Gedankenwelten (luc)
 >
 > Was die US-Einwanderungsbehörde tut, wen sie trifft und ob jemand dafür einsteht. Ein Überblick über Geld, Zahlen und Befugnisse, die Namen der Getöteten und drei offene Fragen.
 
+> **18.12.** — [[Panorama/Wie kann Demokratie funktionieren|Wie kann Demokratie funktionieren?]]
+>
+> Wer entscheidet — Gewählte, Geloste oder alle? Und was hält die Mehrheit in Schranken? Sieben offene Fragen zur Bauweise der Demokratie, und die Stimmen, die sich an ihnen reiben.
+
 > **17.12.** — [[Panorama/Wie handelt eine Demokratie|Wie handelt eine Demokratie?]]
 >
 > Vom Willen zur Tat: Woran bleibt eine Demokratie hängen, wer berät und wer entscheidet, muss sie langsam sein, was kostet ein gebrochenes Versprechen, wer bewacht die Handelnden, und mit wem fängt sie nach einer Diktatur neu an? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
-
-> **17.12.** — [[Panorama/Wer macht die Meinung|Wer macht die Meinung?]]
->
-> Lenkt jemand die öffentliche Meinung, oder lenkt die Routine? Sechs offene Fragen zu Redaktionen, Besitzern, Plattformen, Staaten und Unterhaltung, und dazu, wann Misstrauen gegen Medien wach hält und wann es blind macht.
-
-> **17.12.** — [[Panorama/Wie kann Demokratie funktionieren|Wie kann Demokratie funktionieren?]]
->
-> Wer entscheidet — Gewählte, Geloste oder alle? Und was hält die Mehrheit in Schranken? Sieben offene Fragen zur Bauweise der Demokratie, und die Stimmen, die sich an ihnen reiben.
 
 > → *16 weitere in* [[Panorama]]
 
@@ -131,20 +149,6 @@ Die Gedankenwelten (luc)
 > Zeitungskommentare fordern fast nie, mit der AfD zusammenzuarbeiten, aber sie verteidigen die Brandmauer seltener. Ist die Kritik ein Standpunkt, oder der erste Schritt zum nächsten?
 
 > → *2 weitere in* [[Spuren]]
-
-### Denker
-
-> **15.12.** — [[Denker/Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich|Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich]]
->
-> Aus dem Ich heraus, aber wohin? Der Philosoph Yasuo Deguchi erzählt, wie in Japan zwei Wellen zusammenliefen und eine Schule mit einer einzigen Frage entstand.
-
-> **15.12.** — [[Denker/Demirovic und Sarbo — bell hooks und die Bedeutung von Klasse|Demirović und Sarbo — bell hooks und die Bedeutung von Klasse]]
->
-> Niemand spricht von Klasse, schrieb bell hooks, und erzählte darum von ihrer eigenen: vom Haushaltsgeld eines Hausmeisters bis zum Makler, der Rassismus Klasse nennt. Zwei Leser zeigen, wie weit das Buch trägt und wo es aufhört.
-
-> **13.12.** — [[Denker/Paul Ricoeur — Die zweite Naivitaet|Paul Ricœur — Die zweite Naivität]]
->
-> Wer die Kritik durchlaufen hat, kann nicht zurück zum Kind — aber wieder hinhören. Ricœurs Leben und Denken als langer Umweg vom Verdacht zur zweiten Naivität.
 
 ### Gedanken
 

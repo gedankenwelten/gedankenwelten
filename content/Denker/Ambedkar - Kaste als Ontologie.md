@@ -191,6 +191,10 @@ Wilkerson ist Ambedkars amerikanische Antwort, 74 Jahre nach seinem Brief an Du 
 
 Prashad ist der marxistische Historiker, der Ambedkars Einwand annimmt, statt ihn zu verwalten: Sein Verlag gibt Ambedkars Text über Indien und den Kommunismus heraus, und seine Erklärung dafür, dass progressive Politik im Süden Indiens Fuß fasste, ist der frontale Angriff auf die Kastenhierarchie — „der Boden in Indien muss gepflügt werden, und er kann nicht von der Linken selbst gepflügt werden". Damit liefert er die späte Antwort der Linken auf *Kaste teilt nicht Arbeit, sondern Arbeitende* — und lässt zugleich offen, was Roy hier anmerkt: dass die Führung dieser Linken noch immer überwiegend aus privilegierten Kasten kommt.
 
+### → [[Scott Stroud — Ambedkar, Dewey und die soziale Demokratie]]
+
+Was hier in einem Halbsatz steht (an der Columbia lernte er John Dewey kennen), entfaltet Stroud aus Mitschriften und Ambedkars Unterstreichungen: Kaste als Gewohnheit, Kraft als Energie statt Gewalt, Ahimsa als Prinzip statt Regel. Der Navayana-Buddha wird dort zum Überzeuger einer sozialen Demokratie, die ihre Gegner nicht vernichten darf, weil sie mit ihnen zusammenleben will.
+
 ---
 
 ## Weiterdenken

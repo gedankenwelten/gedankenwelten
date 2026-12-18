@@ -238,6 +238,10 @@ Dieselbe Kränkung, anderes System: Was bei Yengde als Sünde gilt — dass ein 
 
 Benjamin Zachariah beklagt, dass unter dem Wort Kultur die Kritik an Glaubenspraxis und Vorurteil verloren geht, und nennt den Hindunationalismus faschistisch. Ambedkars Dynamit gegen die Shastras ist diese Kritik, aus eigenen, nicht aus europäischen Quellen, so unsere Brücke.
 
+### → [[Scott Stroud — Ambedkar, Dewey und die soziale Demokratie]]
+
+Stroud erzählt die Herkunft von Ambedkars Trias anders: Er findet einen Samen der Brüderlichkeit in einer Nebenbemerkung John Deweys von 1916, Yengde zufolge nahm Ambedkar sie von seinem Meister, dem Buddha. Beide lesen den Navayana-Buddha als einen, der handelt, Yengde als Revolutionär mit offenen Augen, Stroud als Überzeuger.
+
 ---
 
 ## Weiterdenken

@@ -6888,3 +6888,14 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Notiz** | [[Martin Oetting — Die Tragoedie der Allmende und das Entweder-oder]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Oetting_Allmende_Transkript.txt` |
 | **Primärtexte** | [Hardin 1968](https://www.garretthardinsociety.org/articles/art_tragedy_of_the_commons.html) · [Hardin 1998](https://hdl.handle.net/10535/3915) · [Lloyd 1833](https://en.wikisource.org/wiki/Two_Lectures_on_the_Checks_to_Population) · [Locher 2013](https://doi.org/10.3917/rhmc.601.0007) |
+
+## Scott R. Stroud / Ambedkar und Dewey
+
+| | |
+|---|---|
+| **Vortrag** | [Bhimrao Ambedkar, John Dewey, and the Challenges of Social Democracy](https://www.youtube.com/watch?v=XfZ-aP8ErPA) (Tetso College, DOT Talks, 14.06.2021) |
+| **Notiz** | [[Scott Stroud — Ambedkar, Dewey und die soziale Demokratie]] |
+| **DenkerVita** | [[DenkerVita/Scott R. Stroud]] · [[DenkerVita/John Dewey]] (neu) · [[DenkerVita/B.R. Ambedkar]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Stroud_Ambedkar_Dewey_Transkript.txt` |
+| **Primärtexte** | [Annihilation of Caste (Pritchett)](https://ccnmtl.columbia.edu/projects/mmt/ambedkar/web/readings/aoc_print_2004.pdf) · [Dewey, Ethics of Democracy 1888](https://americanpragmatismarchive.org/john-dewey/the-ethics-of-democracy/) · [Buddha or Karl Marx](https://archive.org/stream/Ambedkar_CompleteWorks/20.Buddha%20or%20Karl%20Marx_djvu.txt) · [Constituent Assembly 25.11.1949](https://www.constitutionofindia.net/debates/25-nov-1949/) |
+| **Weiterlesen** | [Stroud, Aeon-Essay](https://aeon.co/essays/what-ambedkar-learned-from-dewey-and-brought-to-india) · [*The Evolution of Pragmatism in India* (2023)](https://press.uchicago.edu/ucp/books/book/chicago/E/bo186009677.html) |

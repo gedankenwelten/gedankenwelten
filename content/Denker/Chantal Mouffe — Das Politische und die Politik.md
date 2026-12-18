@@ -210,6 +210,10 @@ Tooze übernimmt in Lüneburg 2024 Mouffes Kritik am Konsens und ihren Hegemonie
 
 Bei der Wahl des ersten AfD-Ministerpräsidenten stellt ein AfD-Fraktionschef Demokratie gegen Parlamentarismus. Anna Lehmann antwortet mit einer Verteidigung des Kompromisses, bei dem alle gewinnen. Liest man sie mit Mouffe, gehört dieser Kompromiss zur Konsens-Mitte, die Mouffe kritisiert; das ist unsere Lesart.
 
+### → [[Scott Stroud — Ambedkar, Dewey und die soziale Demokratie]]
+
+Ambedkar sagte 1947 vor einem Studentenparlament, eine Mehrheit gewinne man mit der Kunst der Rede und nicht mit einem blauen Auge für den Gegner, so unsere Lesart nah am Agonismus. Anders als Mouffe setzte er aber auf Überzeugen und auf Brüderlichkeit, auch als Mittel.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

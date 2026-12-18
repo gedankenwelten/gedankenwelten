@@ -5,8 +5,8 @@
  "pfade": [
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
-   "leser": 157,
-   "aufrufe": 171
+   "leser": 158,
+   "aufrufe": 172
   },
   {
    "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -30,8 +30,8 @@
   },
   {
    "pfad": "/DenkerVita/Stephan-Bartunek",
-   "leser": 46,
-   "aufrufe": 47
+   "leser": 47,
+   "aufrufe": 48
   },
   {
    "pfad": "/DenkerVita/Der-Dara",
@@ -39,19 +39,19 @@
    "aufrufe": 43
   },
   {
-   "pfad": "/DenkerVita/Manuel-Koschi-Politik",
+   "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
    "leser": 35,
-   "aufrufe": 37
+   "aufrufe": 40
   },
   {
-   "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-   "leser": 33,
-   "aufrufe": 37
+   "pfad": "/DenkerVita/Manuel-Koschi-Politik",
+   "leser": 34,
+   "aufrufe": 36
   },
   {
    "pfad": "/Denker/Platon-Das-Höhlengleichnis",
-   "leser": 29,
-   "aufrufe": 42
+   "leser": 28,
+   "aufrufe": 41
   },
   {
    "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
@@ -109,6 +109,11 @@
    "aufrufe": 13
   },
   {
+   "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
+   "leser": 11,
+   "aufrufe": 13
+  },
+  {
    "pfad": "/DenkerVita/Hartmut-Rosa",
    "leser": 11,
    "aufrufe": 12
@@ -117,11 +122,6 @@
    "pfad": "/DenkerVita/Giulia-Enders",
    "leser": 10,
    "aufrufe": 14
-  },
-  {
-   "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
-   "leser": 10,
-   "aufrufe": 12
   },
   {
    "pfad": "/DenkerVita/Marina-Kormbaki",
@@ -219,6 +219,11 @@
    "aufrufe": 5
   },
   {
+   "pfad": "/DenkerVita/Martin-Oetting",
+   "leser": 5,
+   "aufrufe": 5
+  },
+  {
    "pfad": "/DenkerVita/Martin-Sorg",
    "leser": 5,
    "aufrufe": 5
@@ -297,11 +302,6 @@
    "pfad": "/Denker/Paul-Klee-Schoepferische-Konfession",
    "leser": 4,
    "aufrufe": 4
-  },
-  {
-   "pfad": "/Denker/Rainer-Mausfeld-Warum-schweigen-die-Lämmer",
-   "leser": 4,
-   "aufrufe": 4
   }
  ],
  "zeitraeume": {
@@ -315,13 +315,13 @@
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 35,
-     "aufrufe": 40
+     "leser": 34,
+     "aufrufe": 39
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 33,
-     "aufrufe": 34
+     "leser": 34,
+     "aufrufe": 35
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
@@ -329,14 +329,14 @@
      "aufrufe": 14
     },
     {
+     "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
+     "leser": 11,
+     "aufrufe": 13
+    },
+    {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
      "leser": 9,
      "aufrufe": 12
-    },
-    {
-     "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-     "leser": 9,
-     "aufrufe": 11
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
@@ -364,17 +364,17 @@
      "aufrufe": 6
     },
     {
+     "pfad": "/DenkerVita/Stephan-Bartunek",
+     "leser": 6,
+     "aufrufe": 6
+    },
+    {
      "pfad": "/DenkerVita/Byung-Chul-Han",
      "leser": 5,
      "aufrufe": 5
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
-     "leser": 5,
-     "aufrufe": 5
-    },
-    {
-     "pfad": "/DenkerVita/Stephan-Bartunek",
      "leser": 5,
      "aufrufe": 5
     },
@@ -389,7 +389,12 @@
      "aufrufe": 4
     },
     {
-     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
+     "pfad": "/DenkerVita/Martin-Oetting",
+     "leser": 4,
+     "aufrufe": 4
+    },
+    {
+     "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
      "leser": 4,
      "aufrufe": 4
     },
@@ -439,7 +444,7 @@
      "aufrufe": 3
     },
     {
-     "pfad": "/DenkerVita/Martin-Oetting",
+     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
      "leser": 3,
      "aufrufe": 3
     },
@@ -454,9 +459,9 @@
      "aufrufe": 3
     },
     {
-     "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
-     "leser": 3,
-     "aufrufe": 3
+     "pfad": "/Denker/Rutger-Bregman-Ist-der-Mensch-wirklich-gut",
+     "leser": 2,
+     "aufrufe": 4
     },
     {
      "pfad": "/Geistesblitz/Rainer-Mausfeld-Was-unterscheidet-den-menschlichen-Geist",
@@ -464,7 +469,7 @@
      "aufrufe": 4
     },
     {
-     "pfad": "/Denker/Rutger-Bregman-Ist-der-Mensch-wirklich-gut",
+     "pfad": "/Denker/Aladin-El-Mafaalani-Misstrauensgemeinschaften-und-was-die-AfD-wirklich-stoppt-(taz-FUTURZWEI-Talk)",
      "leser": 2,
      "aufrufe": 3
     },
@@ -544,11 +549,6 @@
      "aufrufe": 2
     },
     {
-     "pfad": "/Zeitgeist/Martin-Oetting-Happy-Planet-Index-2026",
-     "leser": 2,
-     "aufrufe": 2
-    },
-    {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
      "leser": 2,
      "aufrufe": 2
@@ -562,11 +562,6 @@
      "pfad": "/Denker/Walther-Ziegler-Wittgenstein-in-60-Minuten",
      "leser": 1,
      "aufrufe": 5
-    },
-    {
-     "pfad": "/Denker/Aladin-El-Mafaalani-Misstrauensgemeinschaften-und-was-die-AfD-wirklich-stoppt-(taz-FUTURZWEI-Talk)",
-     "leser": 1,
-     "aufrufe": 2
     },
     {
      "pfad": "/Denker/Paul-Ricoeur-Die-zweite-Naivitaet",
@@ -607,6 +602,11 @@
      "pfad": "/Denker/Agnes-Callard-Warum-lohnt-sich-ein-sokratisches-Leben",
      "leser": 1,
      "aufrufe": 1
+    },
+    {
+     "pfad": "/Denker/Carel-van-Schaik-und-Kai-Michel-Die-drei-Naturen-des-Menschen",
+     "leser": 1,
+     "aufrufe": 1
     }
    ]
   },
@@ -615,8 +615,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 157,
-     "aufrufe": 171
+     "leser": 158,
+     "aufrufe": 172
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -640,8 +640,8 @@
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
-     "leser": 46,
-     "aufrufe": 47
+     "leser": 47,
+     "aufrufe": 48
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
@@ -649,19 +649,19 @@
      "aufrufe": 43
     },
     {
-     "pfad": "/DenkerVita/Manuel-Koschi-Politik",
+     "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
      "leser": 35,
-     "aufrufe": 37
+     "aufrufe": 40
     },
     {
-     "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-     "leser": 33,
-     "aufrufe": 37
+     "pfad": "/DenkerVita/Manuel-Koschi-Politik",
+     "leser": 34,
+     "aufrufe": 36
     },
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
-     "leser": 29,
-     "aufrufe": 42
+     "leser": 28,
+     "aufrufe": 41
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
@@ -719,6 +719,11 @@
      "aufrufe": 13
     },
     {
+     "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
+     "leser": 11,
+     "aufrufe": 13
+    },
+    {
      "pfad": "/DenkerVita/Hartmut-Rosa",
      "leser": 11,
      "aufrufe": 12
@@ -727,11 +732,6 @@
      "pfad": "/DenkerVita/Giulia-Enders",
      "leser": 10,
      "aufrufe": 14
-    },
-    {
-     "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
-     "leser": 10,
-     "aufrufe": 12
     },
     {
      "pfad": "/DenkerVita/Marina-Kormbaki",
@@ -829,6 +829,11 @@
      "aufrufe": 5
     },
     {
+     "pfad": "/DenkerVita/Martin-Oetting",
+     "leser": 5,
+     "aufrufe": 5
+    },
+    {
      "pfad": "/DenkerVita/Martin-Sorg",
      "leser": 5,
      "aufrufe": 5
@@ -907,11 +912,6 @@
      "pfad": "/Denker/Paul-Klee-Schoepferische-Konfession",
      "leser": 4,
      "aufrufe": 4
-    },
-    {
-     "pfad": "/Denker/Rainer-Mausfeld-Warum-schweigen-die-Lämmer",
-     "leser": 4,
-     "aufrufe": 4
     }
    ]
   },
@@ -940,8 +940,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 157,
-     "aufrufe": 171
+     "leser": 158,
+     "aufrufe": 172
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -960,8 +960,8 @@
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-     "leser": 106,
-     "aufrufe": 121
+     "leser": 108,
+     "aufrufe": 124
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
@@ -975,18 +975,18 @@
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
-     "leser": 53,
-     "aufrufe": 55
+     "leser": 54,
+     "aufrufe": 56
+    },
+    {
+     "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
+     "leser": 45,
+     "aufrufe": 63
     },
     {
      "pfad": "/DenkerVita/Kalayo",
      "leser": 45,
      "aufrufe": 54
-    },
-    {
-     "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
-     "leser": 44,
-     "aufrufe": 62
     },
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
@@ -1054,6 +1054,11 @@
      "aufrufe": 21
     },
     {
+     "pfad": "/Denker/Aladin-El-Mafaalani-Misstrauensgemeinschaften-und-was-die-AfD-wirklich-stoppt-(taz-FUTURZWEI-Talk)",
+     "leser": 20,
+     "aufrufe": 22
+    },
+    {
      "pfad": "/Zeitgeist/Koschi-Politik-Trump-von-FOX-und-Netanyahu-in-die-Ecke-gedraengt",
      "leser": 20,
      "aufrufe": 20
@@ -1065,11 +1070,6 @@
     },
     {
      "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
-     "leser": 19,
-     "aufrufe": 21
-    },
-    {
-     "pfad": "/Denker/Aladin-El-Mafaalani-Misstrauensgemeinschaften-und-was-die-AfD-wirklich-stoppt-(taz-FUTURZWEI-Talk)",
      "leser": 19,
      "aufrufe": 21
     },
@@ -1144,6 +1144,11 @@
      "aufrufe": 16
     },
     {
+     "pfad": "/DenkerVita/Martin-Oetting",
+     "leser": 13,
+     "aufrufe": 15
+    },
+    {
      "pfad": "/Zeitgeist/Jan-Keno-Janssen-Nvidia-Tokenextremismus",
      "leser": 13,
      "aufrufe": 15
@@ -1160,11 +1165,6 @@
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Denken-ohne-Geländer",
-     "leser": 12,
-     "aufrufe": 14
-    },
-    {
-     "pfad": "/DenkerVita/Martin-Oetting",
      "leser": 12,
      "aufrufe": 14
     },
@@ -1245,8 +1245,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 157,
-     "aufrufe": 171
+     "leser": 158,
+     "aufrufe": 172
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -1265,8 +1265,8 @@
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-     "leser": 106,
-     "aufrufe": 121
+     "leser": 108,
+     "aufrufe": 124
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
@@ -1280,18 +1280,18 @@
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
-     "leser": 53,
-     "aufrufe": 55
+     "leser": 54,
+     "aufrufe": 56
+    },
+    {
+     "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
+     "leser": 45,
+     "aufrufe": 63
     },
     {
      "pfad": "/DenkerVita/Kalayo",
      "leser": 45,
      "aufrufe": 54
-    },
-    {
-     "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
-     "leser": 44,
-     "aufrufe": 62
     },
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
@@ -1359,6 +1359,11 @@
      "aufrufe": 21
     },
     {
+     "pfad": "/Denker/Aladin-El-Mafaalani-Misstrauensgemeinschaften-und-was-die-AfD-wirklich-stoppt-(taz-FUTURZWEI-Talk)",
+     "leser": 20,
+     "aufrufe": 22
+    },
+    {
      "pfad": "/Zeitgeist/Koschi-Politik-Trump-von-FOX-und-Netanyahu-in-die-Ecke-gedraengt",
      "leser": 20,
      "aufrufe": 20
@@ -1370,11 +1375,6 @@
     },
     {
      "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
-     "leser": 19,
-     "aufrufe": 21
-    },
-    {
-     "pfad": "/Denker/Aladin-El-Mafaalani-Misstrauensgemeinschaften-und-was-die-AfD-wirklich-stoppt-(taz-FUTURZWEI-Talk)",
      "leser": 19,
      "aufrufe": 21
     },
@@ -1449,6 +1449,11 @@
      "aufrufe": 16
     },
     {
+     "pfad": "/DenkerVita/Martin-Oetting",
+     "leser": 13,
+     "aufrufe": 15
+    },
+    {
      "pfad": "/Zeitgeist/Jan-Keno-Janssen-Nvidia-Tokenextremismus",
      "leser": 13,
      "aufrufe": 15
@@ -1465,11 +1470,6 @@
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Denken-ohne-Geländer",
-     "leser": 12,
-     "aufrufe": 14
-    },
-    {
-     "pfad": "/DenkerVita/Martin-Oetting",
      "leser": 12,
      "aufrufe": 14
     },
@@ -1530,8 +1530,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 139,
-     "aufrufe": 139
+     "leser": 140,
+     "aufrufe": 140
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -1559,19 +1559,19 @@
      "aufrufe": 34
     },
     {
-     "pfad": "/DenkerVita/Manuel-Koschi-Politik",
+     "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
      "leser": 30,
      "aufrufe": 30
     },
     {
-     "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
+     "pfad": "/DenkerVita/Manuel-Koschi-Politik",
      "leser": 29,
      "aufrufe": 29
     },
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
-     "leser": 27,
-     "aufrufe": 27
+     "leser": 26,
+     "aufrufe": 26
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
@@ -1644,6 +1644,11 @@
      "aufrufe": 6
     },
     {
+     "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
+     "leser": 6,
+     "aufrufe": 6
+    },
+    {
      "pfad": "/Denker/Erich-Fromm-Psychoanalyse-des-Faschismus",
      "leser": 6,
      "aufrufe": 6
@@ -1670,11 +1675,6 @@
     },
     {
      "pfad": "/DenkerVita/Sascha-Chaimowicz",
-     "leser": 5,
-     "aufrufe": 5
-    },
-    {
-     "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
      "leser": 5,
      "aufrufe": 5
     },
@@ -1715,6 +1715,11 @@
     },
     {
      "pfad": "/Zeitgeist/Energiesubventionen-Deutschland-Atomkraft-vs.-Erneuerbare-Energien",
+     "leser": 4,
+     "aufrufe": 4
+    },
+    {
+     "pfad": "/DenkerVita/Martin-Oetting",
      "leser": 4,
      "aufrufe": 4
     },
@@ -1820,11 +1825,6 @@
     },
     {
      "pfad": "/Denker/Rutger-Bregman-Ist-der-Mensch-wirklich-gut",
-     "leser": 3,
-     "aufrufe": 3
-    },
-    {
-     "pfad": "/DenkerVita/Matthias-Quent",
      "leser": 3,
      "aufrufe": 3
     }

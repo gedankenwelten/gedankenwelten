@@ -2,7 +2,7 @@
 title: "Wirkt Protest?"
 date: 2026-11-06
 erstellt: 2026-11-06
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-18
 panorama-art: wachsend
 description: "Wer laut wird, wird gehört, aber nicht unbedingt verstanden. Drei offene Fragen dazu, was Protest bewirkt: die Straße, die Störung und die Gewalt, mit dem Stand der Forschung und den Stimmen, die sich daran reiben."
 raetsel: "Das Denkmal ist höflicher, als der Mann es war."
@@ -182,6 +182,8 @@ räumliche Nähe die Ausbreitung besser als die Medien (Bonnasse-Gahot u. a. 201
 Was die Nacht vom 31. Oktober in Deutschland bewirkt, verfolgt eine eigene Spur
 (→ [[Spuren/Gen-Z-regelt-und-was-danach-geregelt-wird|Gen Z regelt]]).
 
+Wo die Grenze zwischen Kraft und Gewalt verläuft, ist auch in den Daten nicht eindeutig. In 103 Nichtdemokratien hingen Krawalle ohne Waffen positiv mit politischer Öffnung zusammen; unbewaffnet zu bleiben könnte demnach wichtiger sein, als gewaltfrei zu bleiben ([Kadivar & Ketchley 2018](https://doi.org/10.1177/2378023118773614), Ereignisanalyse mit Fallstudien). Und was Protest verändert, hängt davon ab, wonach man misst: Die Black-Lives-Matter-Proteste 2020 gingen nicht mit weniger Vorurteilen einher, wohl aber mit mehr Zustimmung zu einer Polizeireform, vor allem bei Konservativen in liberalen Gegenden und dort, wo sich gewaltfreie und gewaltsame Proteste mischten ([Shuman, Hasan-Aslih & van Zomeren 2022](https://doi.org/10.1073/pnas.2118990119), Verknüpfung von Protest- und Umfragedaten).
+
 **Die Stimmen**
 
 - **[[Zeitgeist/Yanis Varoufakis — Trump Has Lost Everything#Gewalt, Widerstand und Schwellen|Yanis Varoufakis]]:** „Konstitutionell gegen Gewalt“, aber es gebe eine Schwelle, wo Würde sich ohne sie nicht mehr bewahren lasse; Westeuropa sei weit davon entfernt.
@@ -190,6 +192,7 @@ Was die Nacht vom 31. Oktober in Deutschland bewirkt, verfolgt eine eigene Spur
 - **[[Zeitgeist/Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft#Gewalt als Anerkennung|Wilhelm Heitmeyer]]:** Wo Anerkennung fehlt, wird Gewalt zu einer Quelle davon, von den Tätern aus gesehen.
 - **[[Zeitgeist/ARD Mitreden — Woher kommt die Wut der Gen Z#Lautstärke|Kilian Hampel]]:** Man habe die Nacht „ein klein wenig heraufbeschworen“, wenn eine Woche lang geredet wurde, am Samstag werde es krachen.
 - **[[Denker/Walther Ziegler — Kant in 60 Minuten#Darf man sich gegen schlechte Gesetze stellen?|Immanuel Kant]]:** Aufstand gegen die Staatsgewalt sei „das höchste und strafbarste Verbrechen“, das Verbot gelte „unbedingt“, auch gegen Tyrannei, es bleibe die „Freiheit der Feder“; an der Französischen Revolution sah er bei den Zuschauern trotzdem eine Anteilnahme, „die nahe an Enthusiasm grenzt“, als Zeichen einer moralischen Anlage.
+- **[[Denker/Scott Stroud — Ambedkar, Dewey und die soziale Demokratie#Kraft als Energie, Kraft als Gewalt|B.R. Ambedkar, nach Scott Stroud]]:** Kraft als Energie ist nötig, Kraft als Gewalt zerstört zu viele andere Ziele und schafft die Feinde von morgen; Tolstoi und Gandhi irrten ein wenig, wenn sie jede Kraft ablehnten (diese Verbindung zieht Stroud, Ambedkars Text von 1918 nennt die beiden nicht).
 
 > [!question] Die Reibung
 > Los Angeles stimmte nach dem Aufstand liberaler ab, die USA wählten nach 1968 Nixon. *Hängt die Wirkung an der
@@ -212,6 +215,7 @@ Was die Nacht vom 31. Oktober in Deutschland bewirkt, verfolgt eine eigene Spur
 | 21.11.2026 | [[Aladin El-Mafaalani — Misstrauensgemeinschaften und was die AfD wirklich stoppt (taz FUTURZWEI-Talk)#Lässt sich die AfD entzaubern?\|Aladin El-Mafaalani — Misstrauensgemeinschaften]] | Was erreicht die Straße gegen die extreme Rechte? Griechenland (Ellinas & Lamprianou 2023), Frankreich 2002 (Lagios u. a. 2025), Sardinen 2020 (Colombo u. a. 2024), AfD nach Januar 2024 (Infratest) |
 | 25.11.2026 | [[Zeitgeist/Anita Engels — Klimawende und kollektives Handeln#Woran man eine Bewegung misst\|Anita Engels — Klimawende und kollektives Handeln]] | Was erreicht die Straße? Sorge nach Protesten, 25 Städte, Aktivisten in Institutionen |
 | 09.12.2026 | [[Denker/Walther Ziegler — Kant in 60 Minuten#Darf man sich gegen schlechte Gesetze stellen?\|Walther Ziegler — Kant in 60 Minuten]] | Und wenn es brennt? Kants Widerstandsverbot und der Enthusiasmus der Zuschauer 1789 |
+| 18.12.2026 | [[Denker/Scott Stroud — Ambedkar, Dewey und die soziale Demokratie#Was trägt die Unterscheidung von Kraft und Gewalt?\|Scott Stroud — Ambedkar, Dewey und die soziale Demokratie]] | Und wenn es brennt? Kraft als Energie oder Gewalt, unbewaffnete Krawalle (Kadivar & Ketchley 2018), Politik statt Vorurteil (Shuman u. a. 2022), radikale Flügel (Chamberlain & Madsen 2025), Mahad 1927 |
 
 ---
 

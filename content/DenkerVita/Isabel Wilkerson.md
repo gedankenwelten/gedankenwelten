@@ -100,5 +100,7 @@ kämpferisch: Sie zielt auf Erkenntnis und Empathie, nicht auf Abrechnung.
 - [[DenkerVita/Martyna Linartas|Martyna Linartas]] — die Erbengesellschaft als ökonomischer Zwilling der Kaste: vererbte, unverdiente Rangordnung
 - [[DenkerVita/Henrietta Lacks|Henrietta Lacks]] — zeigt die Kaste in der Medizin: eine getrennte Station und Patientinnen, deren Körper als selbstverständliches Forschungsmaterial galten
 
+- [[DenkerVita/Scott R. Stroud|Scott R. Stroud]] — trägt Ambedkar wie sie in die amerikanische Debatte, über die Demokratie statt über die Kaste, und über Ambedkars Columbia-Jahre bei John Dewey (→ [[Scott Stroud — Ambedkar, Dewey und die soziale Demokratie]])
+
 ## Gedankenwelten-Notes
 - [[Isabel Wilkerson — Race Caste and Social Justice]]
