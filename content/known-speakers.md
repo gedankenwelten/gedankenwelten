@@ -1937,3 +1937,15 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Évariste Ndayishimiye
 **Status:** ✓ Vollanalyse → [[DenkerVita/Evariste Ndayishimiye]]
+
+## Elinor Ostrom
+**Status:** ✓ Vollanalyse → [[DenkerVita/Elinor Ostrom]]
+
+## Garrett Hardin
+**Status:** ✓ Vollanalyse → [[DenkerVita/Garrett Hardin]]
+
+## William Forster Lloyd
+**Status:** ✓ Vollanalyse → [[DenkerVita/William Forster Lloyd]]
+
+## Heather Menzies
+**Status:** ✓ Vollanalyse → [[DenkerVita/Heather Menzies]]

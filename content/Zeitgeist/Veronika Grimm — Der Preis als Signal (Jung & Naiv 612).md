@@ -392,6 +392,10 @@ Das Kurzgutachten, an dem Grimm im März 2026 mitschrieb: keine staatliche Gasre
 
 Was Grimm an der Mannesmann-Auktion als Strategie beschreibt, das Signal an den Konkurrenten statt der Absprache, findet Laschyk am Kraftstoffmarkt wieder, mit einer Mittagsregel als Taktgeber; gegen den Tankrabatt führt er dabei ausgerechnet ihr Argument vom Preissignal an.
 
+### → [[Geistesblitz/Martin Oetting — Die Tragoedie der Allmende und das Entweder-oder|Martin Oetting — Die Tragödie der Allmende und das Entweder-oder]]
+
+Die Gegenposition zu Grimms Homo oeconomicus: Oetting nennt Hardins Hirten „erstaunlich dämlich“ und setzt auf Ostroms Gemeinschaften. Handelbare Fangrechte bremsten in Fischereien den Zusammenbruch, eine Lösung nahe bei Grimms Preis.
+
 ---
 
 ## Weiterdenken

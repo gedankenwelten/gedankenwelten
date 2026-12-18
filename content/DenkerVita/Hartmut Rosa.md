@@ -125,6 +125,7 @@ Von der neurobiologischen Seite trifft Hüther auf Rosas Resonanz-Intuition: Men
 
 ### → [[DenkerVita/Udo Marquardt|Udo Marquardt]]
 Ein philosophischer Gesprächspartner für Rosas Grundfrage nach dem gelingenden Leben, die alte Frage nach der *eudaimonia*. Im Gespräch über die Zeit bezieht sich Marquardt mehrfach auf Rosa und dessen Weltverlust durch Beschleunigung; er hält die philosophische Traditionslinie offen, aus der Rosas Frage stammt.
+- [[DenkerVita/Heather Menzies]] — Menzies beschreibt die digitale Beschleunigung als Trennung von uns selbst, voneinander und von der Erde und antwortet mit dem „commoning“; die Nähe zur Resonanz ist unsere Lesart.
 
 ---
 

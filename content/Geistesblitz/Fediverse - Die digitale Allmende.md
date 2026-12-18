@@ -276,6 +276,10 @@ Wähners Vorschlag, Vereine und NGOs zu Trägern der Infrastruktur zu machen, wi
 
 Wähners Befund, dass sich die Nutzer auch im dezentralen Netz auf wenigen Servern sammeln, steht dort neben Ostroms Bedingungen und einer Fischereistudie, die in starker Führung aus der Gemeinschaft den wichtigsten Erfolgsfaktor fand.
 
+### → [[Geistesblitz/Martin Oetting — Die Tragoedie der Allmende und das Entweder-oder|Martin Oetting — Die Tragödie der Allmende und das Entweder-oder]]
+
+Woher die Tragödie der Allmende kommt: Martin Oetting verfolgt sie zu Lloyd (1832) und Hardin (1968) zurück. Hardins Weide war ausdrücklich „open to all“, also offener Zugang, die Lage, die Wähner fürs Netz beschreibt.
+
 ---
 
 ## Weiterdenken

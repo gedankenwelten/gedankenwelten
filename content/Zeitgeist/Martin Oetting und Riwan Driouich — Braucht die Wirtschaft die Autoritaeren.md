@@ -324,6 +324,10 @@ Acemoglus Modell fasst als Schwelle, was Driouich als Bedingung beschreibt: Ab w
 
 Ein Gegenfall zur Kette von der Stagnation nach rechts: Spanien wuchs 2025 um 2,8 Prozent, und Vox gewann trotzdem 19 Sitze hinzu. Zu Spanien passt Driouichs eigene Einschränkung besser, dass die gefühlte Unsicherheit stärker wirkt als die gemessene: Der Film zeigt ein Wachstum, das viele wegen der Mieten nicht spüren.
 
+### → [[Geistesblitz/Martin Oetting — Die Tragoedie der Allmende und das Entweder-oder|Martin Oetting — Die Tragödie der Allmende und das Entweder-oder]]
+
+Ein späteres Video Oettings zeigt dasselbe Muster: Aus Lloyds Weide wird bei ihm eine Absicht, aus Hardins Person ein Urteil über sein Modell.
+
 ---
 
 ## Weiterdenken

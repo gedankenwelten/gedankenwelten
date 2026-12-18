@@ -6879,3 +6879,12 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Grundlage** | eigene Recherche, alle Belege inline im Panorama (Gesetzestexte bei govinfo.gov, DHS-Mitteilungen, TRAC, Migration Policy Institute, The Trace, ICE Detainee Death Reporting, DHS OIG, Gerichtsakten, Lokalpresse in Minneapolis, Houston, Buffalo, Maine) |
 | **Forschung** | Kteily & Bruneau 2017, Rai u. a. 2017, Engel u. a. 2022 (DOI im Panorama); Pew Research Center zur Haltung gegenüber ICE |
 | **Angestoßen von** | [[Koschi Politik — Anklage im Fall Alex Pretti]] (Nachbesprechung) |
+
+## Martin Oetting / Tragödie der Allmende
+
+| | |
+|---|---|
+| **Video** | [Warum wir so polarisiert denken](https://www.youtube.com/watch?v=XtA-bYbMykk) |
+| **Notiz** | [[Martin Oetting — Die Tragoedie der Allmende und das Entweder-oder]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Oetting_Allmende_Transkript.txt` |
+| **Primärtexte** | [Hardin 1968](https://www.garretthardinsociety.org/articles/art_tragedy_of_the_commons.html) · [Hardin 1998](https://hdl.handle.net/10535/3915) · [Lloyd 1833](https://en.wikisource.org/wiki/Two_Lectures_on_the_Checks_to_Population) · [Locher 2013](https://doi.org/10.3917/rhmc.601.0007) |

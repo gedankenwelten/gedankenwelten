@@ -200,6 +200,10 @@ Energiegenossenschaften als konkrete Umsetzung. Bürgerenergie, MEFA Kupferzell,
 ### → [[Denker/Erich Fromm — Haben oder Sein]]
 Die anthropologische Tiefe: Mitgliedschaft statt Besitz. Sein statt Haben als strukturelles Prinzip der Genossenschaft.
 
+### → [[Geistesblitz/Martin Oetting — Die Tragoedie der Allmende und das Entweder-oder|Martin Oetting — Die Tragödie der Allmende und das Entweder-oder]]
+
+Martin Oetting nennt das Entweder-oder von Markt und Staat ein Erbe von Hardins Tragödie der Allmende; die Note prüft, was daran trägt.
+
 ---
 ### → [[Zeitgeist/Stremlau und Goepel — Investieren NEU DENKEN]]
 

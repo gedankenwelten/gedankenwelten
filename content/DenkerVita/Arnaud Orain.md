@@ -82,6 +82,7 @@ Hinzu kommt die Frage, die jede Zyklentheorie einholt: Wie viel erklärt ein Mus
 - **[[DenkerVita/Patrick Kaczmarczyk|Patrick Kaczmarczyk]]** — Der Einwand aus dem Süden: Orain liest die liberale Phase als Ausnahme vor der Rückkehr der Endlichkeit, für Kaczmarczyk war sie im Globalen Süden nie liberal, dort hieß sie Sparpolitik per IWF. Das schärft den Eurozentrismus-Vorwurf der Rezensenten.
 - **[[DenkerVita/Susanne Weigelin-Schwiedrzik|Susanne Weigelin-Schwiedrzik]]** — Die Endlichkeitsthese in chinesischer Buchführung: Die Seidenstraße als Versicherung gegen verknappte Seewege bestätigt Orains militarisierte Meere. Beim Ursprung widerspricht sie scharf — Chinas Innenpolitik treibt die Wende, nicht die Weltlage, und 2013 kannte selbst Peking die eigene Strategie noch nicht.
 - **[[DenkerVita/Felwine Sarr|Felwine Sarr]]** — Dasselbe Ackerland von der anderen Seite: Orain beschreibt, wie Staatsbetriebe aus den Emiraten und China in Afrika Land kaufen und die Ernte abtransportieren, Sarr einen Kontinent, der aufhören will, Objekt fremder Projekte zu sein. Seine Ökonomie der Beziehung statt der Akkumulation ist ein zweiter Kandidat für Orains fehlende Alternative.
+- [[DenkerVita/Garrett Hardin]] — Hardins Rettungsboot ist die Weltsicht des Greifens, bevor ein anderer greift, in reiner Form, so unsere Lesart.
 
 ## Gedankenwelten-Notes
 

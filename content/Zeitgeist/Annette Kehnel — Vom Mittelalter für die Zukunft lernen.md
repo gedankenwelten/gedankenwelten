@@ -388,6 +388,10 @@ Die Gegenprobe aus dem früheren Mittelalter. Der Archäologe Harald Meller und 
 
 Kehnels Bodensee und Ostroms Bedingungen sind dort die Keimzelle der Frage, ob Menschen Knappes teilen können, ohne dass einer herrscht. Erzählt wird der See mit seinen Obrigkeiten und der Schließung von 2024, daneben die Fischereistudie, die in starker Führung den wichtigsten Erfolgsfaktor fand.
 
+### → [[Geistesblitz/Martin Oetting — Die Tragoedie der Allmende und das Entweder-oder|Martin Oetting — Die Tragödie der Allmende und das Entweder-oder]]
+
+Martin Oetting verfolgt die Tragödie der Allmende zu Lloyd und Hardin zurück und stellt Ostrom dagegen, wie Kehnel. Hardin selbst nahm 1998 die geregelte Allmende aus seiner These, blieb aber beim Entweder-oder von Sozialismus und Privatwirtschaft.
+
 ---
 
 ## Weiterdenken

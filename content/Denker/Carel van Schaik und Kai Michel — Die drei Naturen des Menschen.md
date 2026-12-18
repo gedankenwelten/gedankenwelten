@@ -297,6 +297,10 @@ Michel trägt die Diagnose vom Ausnahmezustand ins 10. Jahrhundert. Mit dem Arch
 
 Derselbe Ausgangspunkt, ein Geist, „evolviert für kleine soziale Verbände“, wie es auf Mausfelds Folie heißt, und das entgegengesetzte Bild: Mausfeld sieht im Menschen ein Wesen, dessen Aggression keine innere Bremse kennt, van Schaik und Michel ein kooperatives. Die Forschung in der Mausfeld-Note trennt: wenig spontane Wut, aber eine große Fähigkeit zur geplanten Gewalt in der Gruppe. Krieg ist archäologisch jung, nach dem Gräberfeld von Jebel Sahaba aber älter als der Ackerbau, eine leise Reibung mit Michels Satz über die systematischen Kriege. Und Boehms Wildbeuter halten ihre Anführer klein. Die Doppelnatur bleibt, sie liegt nur anders, als beide Seiten sagen.
 
+### → [[Geistesblitz/Martin Oetting — Die Tragoedie der Allmende und das Entweder-oder|Martin Oetting — Die Tragödie der Allmende und das Entweder-oder]]
+
+Bauer Kunze, der eine Kuh zu viel auf die Weide stellt, ist in Oettings Gegenbild zu Hardin ein Nachfahre des Mbuti-Jägers Cephu: Die Gruppe hält ihn klein.
+
 ---
 
 ## Weiterdenken

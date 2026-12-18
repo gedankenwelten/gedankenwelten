@@ -122,6 +122,7 @@ Kein Parteidenker. Hampe steht in der Tradition einer skeptischen, pragmatischen
 - [[DenkerVita/Susan Neiman|Susan Neiman]] — beide verteidigen eine nüchterne Aufklärung gegen das Menschenbild vom Egoisten. Neiman findet seine Wurzeln in einem verkürzten Smith, einem verzerrten Darwin und in Foucault; Hampe kritisiert den Sozialdarwinismus als schlechte Biologie und den radikalen Konstruktivismus als Werkzeug der Mächtigen.
 - [[DenkerVita/Eva von Redecker|Eva von Redecker]] — beide sehen im Streben nach Härte einen Kern des neuen Faschismus und bei der Tech-Elite eine Rangordnung nach Intelligenz. Redecker leitet ihn aus dem Phantombesitz ab, Hampe aus einer Naturwissenschaft, die Hierarchien begründen soll.
 - [[DenkerVita/Carel van Schaik|Carel van Schaik]] — der Primatologe stützt mit Kai Michel Hampes Gegenbild zum Sozialdarwinismus: Menschen sind auf Kooperation angelegt, und Verhalten antwortet auf Strukturen. In der Religion trennen sie sich; für van Schaik spiegeln die Götter die Hierarchie, für Hampe ist Religion mit Spinoza Herzensbildung.
+- [[DenkerVita/Garrett Hardin]] — Hardins Gedanke von 1968, wenn schon ungleich vererbt werde, sollten die biologisch Tauglicheren mehr erben, steht in der Nähe des Sozialdarwinismus, den Hampe eine Vorform des Faschismus nennt, so unsere Lesart.
 
 ---
 
