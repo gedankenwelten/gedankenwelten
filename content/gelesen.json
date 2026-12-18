@@ -234,11 +234,6 @@
    "aufrufe": 5
   },
   {
-   "pfad": "/DenkerVita/Ronnie-Vuine",
-   "leser": 5,
-   "aufrufe": 5
-  },
-  {
    "pfad": "/DenkerVita/Torsten-Heinrich",
    "leser": 5,
    "aufrufe": 5
@@ -300,6 +295,11 @@
   },
   {
    "pfad": "/Denker/Paul-Klee-Schoepferische-Konfession",
+   "leser": 4,
+   "aufrufe": 4
+  },
+  {
+   "pfad": "/Denker/Rainer-Mausfeld-Warum-schweigen-die-Lämmer",
    "leser": 4,
    "aufrufe": 4
   }
@@ -844,11 +844,6 @@
      "aufrufe": 5
     },
     {
-     "pfad": "/DenkerVita/Ronnie-Vuine",
-     "leser": 5,
-     "aufrufe": 5
-    },
-    {
      "pfad": "/DenkerVita/Torsten-Heinrich",
      "leser": 5,
      "aufrufe": 5
@@ -910,6 +905,11 @@
     },
     {
      "pfad": "/Denker/Paul-Klee-Schoepferische-Konfession",
+     "leser": 4,
+     "aufrufe": 4
+    },
+    {
+     "pfad": "/Denker/Rainer-Mausfeld-Warum-schweigen-die-Lämmer",
      "leser": 4,
      "aufrufe": 4
     }
@@ -1654,11 +1654,6 @@
      "aufrufe": 5
     },
     {
-     "pfad": "/DenkerVita/Ronnie-Vuine",
-     "leser": 5,
-     "aufrufe": 5
-    },
-    {
      "pfad": "/DenkerVita/Christine-Braehler",
      "leser": 5,
      "aufrufe": 5
@@ -1690,6 +1685,11 @@
     },
     {
      "pfad": "/DenkerVita/Mae-Bengert",
+     "leser": 4,
+     "aufrufe": 4
+    },
+    {
+     "pfad": "/DenkerVita/Ronnie-Vuine",
      "leser": 4,
      "aufrufe": 4
     },
