@@ -15,8 +15,8 @@
   },
   {
    "pfad": "/DenkerVita/Hans-Maggi",
-   "leser": 111,
-   "aufrufe": 123
+   "leser": 112,
+   "aufrufe": 124
   },
   {
    "pfad": "/DenkerVita/Mark-Reicher",
@@ -35,8 +35,8 @@
   },
   {
    "pfad": "/DenkerVita/Der-Dara",
-   "leser": 42,
-   "aufrufe": 44
+   "leser": 41,
+   "aufrufe": 43
   },
   {
    "pfad": "/DenkerVita/Manuel-Koschi-Politik",
@@ -310,13 +310,13 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 69,
-     "aufrufe": 77
+     "leser": 70,
+     "aufrufe": 78
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 35,
-     "aufrufe": 40
+     "leser": 34,
+     "aufrufe": 39
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -331,7 +331,7 @@
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
      "leser": 10,
-     "aufrufe": 15
+     "aufrufe": 14
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
@@ -364,11 +364,6 @@
      "aufrufe": 6
     },
     {
-     "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 6,
-     "aufrufe": 6
-    },
-    {
      "pfad": "/DenkerVita/Valentina-Chiofalo",
      "leser": 6,
      "aufrufe": 6
@@ -380,6 +375,11 @@
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
+     "leser": 5,
+     "aufrufe": 5
+    },
+    {
+     "pfad": "/DenkerVita/Mark-Reicher",
      "leser": 5,
      "aufrufe": 5
     },
@@ -554,6 +554,11 @@
      "aufrufe": 2
     },
     {
+     "pfad": "/Denker/Rutger-Bregman-Ist-der-Mensch-wirklich-gut",
+     "leser": 1,
+     "aufrufe": 2
+    },
+    {
      "pfad": "/DenkerVita/Giulia-Enders",
      "leser": 1,
      "aufrufe": 2
@@ -602,11 +607,6 @@
      "pfad": "/Denker/Ernst-Tugendhat-Unsere-Angst-vor-dem-Tod",
      "leser": 1,
      "aufrufe": 1
-    },
-    {
-     "pfad": "/Denker/Liya-Yu-Der-neuropolitische-Gesellschaftsvertrag",
-     "leser": 1,
-     "aufrufe": 1
     }
    ]
   },
@@ -625,8 +625,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 111,
-     "aufrufe": 123
+     "leser": 112,
+     "aufrufe": 124
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -645,8 +645,8 @@
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
-     "leser": 42,
-     "aufrufe": 44
+     "leser": 41,
+     "aufrufe": 43
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
@@ -930,8 +930,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 213,
-     "aufrufe": 233
+     "leser": 214,
+     "aufrufe": 234
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -1235,8 +1235,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 213,
-     "aufrufe": 233
+     "leser": 214,
+     "aufrufe": 234
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -1540,8 +1540,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 93,
-     "aufrufe": 93
+     "leser": 94,
+     "aufrufe": 94
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",

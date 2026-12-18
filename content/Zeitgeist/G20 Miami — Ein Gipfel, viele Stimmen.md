@@ -236,7 +236,7 @@ Der Gipfel, dessen Tagesordnung die Ukraine nicht vorsah, hatte kaum ein anderes
 
 ### William Ruto
 
-*Kenia* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#William Ruto|Im Wortlaut]]
+*Kenia* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#William Ruto|Im Wortlaut]] · [[DenkerVita/William Ruto|Vita]]
 
 > „Kurz gesagt, Herr Präsident: Unser Angebot heißt mehr Handel, wie dieses Forum vorgeschlagen hat, und weniger Hilfe; mehr Partnerschaft und weniger Abhängigkeit; und mehr Investitionen und weniger Schulden.“ [▶ 1:26:51](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=5211)
 >
@@ -252,7 +252,7 @@ Der Gipfel, dessen Tagesordnung die Ukraine nicht vorsah, hatte kaum ein anderes
 
 ### Évariste Ndayishimiye
 
-*Burundi, Vorsitz der Afrikanischen Union* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Évariste Ndayishimiye|Im Wortlaut]]
+*Burundi, Vorsitz der Afrikanischen Union* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Évariste Ndayishimiye|Im Wortlaut]] · [[DenkerVita/Evariste Ndayishimiye|Vita]]
 
 > „Die Afrikanische Union bedauert die Abwesenheit Südafrikas in der G20 als geschätztes Mitglied dieser Organisation.“ [▶ 1:35:23](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=5723)
 >
@@ -324,7 +324,7 @@ Der Gipfel, dessen Tagesordnung die Ukraine nicht vorsah, hatte kaum ein anderes
 
 ### Bola Tinubu
 
-*Nigeria* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Bola Tinubu|Im Wortlaut]]
+*Nigeria* · [[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Bola Tinubu|Im Wortlaut]] · [[DenkerVita/Bola Tinubu|Vita]]
 
 > „Kapital sollte nach Leistung bepreist werden, nicht nach Postleitzahl.“ [▶ 2:20:53](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=8453)
 >
@@ -753,9 +753,9 @@ Putin und Lawrow beriefen sich in Doral auf die Erklärung, die Xi, Putin und Tr
 | [[#Rob Jetten\|Rob Jetten]] | Niederlande | [[DenkerVita/Rob Jetten\|Vita]] |
 | [[#Lawrence Wong\|Lawrence Wong]] | Singapur | [[DenkerVita/Lawrence Wong\|Vita]] |
 | [[#Alexander Stubb\|Alexander Stubb]] | Finnland | [[DenkerVita/Alexander Stubb\|Vita]] |
-| [[#William Ruto\|William Ruto]] | Kenia | *(folgt)* |
+| [[#William Ruto\|William Ruto]] | Kenia | [[DenkerVita/William Ruto\|Vita]] |
 | [[#Schawkat Mirsijojew\|Schawkat Mirsijojew]] | Usbekistan | [[DenkerVita/Schawkat Mirsijojew\|Vita]] |
-| [[#Évariste Ndayishimiye\|Évariste Ndayishimiye]] | Burundi, Vorsitz der Afrikanischen Union | *(folgt)* |
+| [[#Évariste Ndayishimiye\|Évariste Ndayishimiye]] | Burundi, Vorsitz der Afrikanischen Union | [[DenkerVita/Evariste Ndayishimiye\|Vita]] |
 | [[#Giorgia Meloni\|Giorgia Meloni]] | Italien | [[DenkerVita/Giorgia Meloni\|Vita]] |
 | [[#Mark Carney\|Mark Carney]] | Kanada | [[DenkerVita/Mark Carney\|Vita]] |
 | [[#Anthony Albanese\|Anthony Albanese]] | Australien | [[DenkerVita/Anthony Albanese\|Vita]] |
@@ -764,7 +764,7 @@ Putin und Lawrow beriefen sich in Doral auf die Erklärung, die Xi, Putin und Tr
 | [[#Faisal bin Farhan\|Faisal bin Farhan]] | Saudi-Arabien, Außenminister | [[DenkerVita/Faisal bin Farhan\|Vita]] |
 | [[#Abdel Fattah al-Sisi\|Abdel Fattah al-Sisi]] | Ägypten | [[DenkerVita/Abdel Fattah al-Sisi\|Vita]] |
 | [[#Kassym-Jomart Tokajew\|Kassym-Jomart Tokajew]] | Kasachstan | [[DenkerVita/Kassym-Jomart Tokajew\|Vita]] |
-| [[#Bola Tinubu\|Bola Tinubu]] | Nigeria | *(folgt)* |
+| [[#Bola Tinubu\|Bola Tinubu]] | Nigeria | [[DenkerVita/Bola Tinubu\|Vita]] |
 | [[#Jonas Gahr Støre\|Jonas Gahr Støre]] | Norwegen | [[DenkerVita/Jonas Gahr Store\|Vita]] |
 | [[#Micheál Martin\|Micheál Martin]] | Irland | [[DenkerVita/Micheal Martin\|Vita]] |
 | [[#Khaled bin Mohamed bin Zayed\|Khaled bin Mohamed bin Zayed]] | Vereinigte Arabische Emirate | [[DenkerVita/Khaled bin Mohamed bin Zayed\|Vita]] |
