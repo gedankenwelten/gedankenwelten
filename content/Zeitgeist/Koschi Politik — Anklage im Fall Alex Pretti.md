@@ -30,7 +30,7 @@ aliases:
 </details>
 
 > [!abstract] Worum es geht
-> Elf Monate nach den Schüssen auf Alex Pretti klagt Minnesota einen Grenzschutzbeamten wegen Mordes an. Am 24. Januar 2026 starb der Intensivpfleger in Minneapolis, getroffen von zehn Kugeln aus den Waffen zweier Bundesbeamter. Am 15. Dezember erhob die Staatsanwaltschaft von Hennepin County Anklage gegen den Border-Patrol-Agenten Jesus Ochoa, der acht der zehn Schüsse abgegeben haben soll. Manuel von Koschi Politik geht die Anklage am Tag danach durch: die zwei Tatbestände, Ochoas eigene Aussage, die Gegen-Erzählung im Netz und die Hürden, die jetzt kommen. Für ihn ist es ein persönlicher Fall, der Grund, warum es seinen Kanal noch gibt.
+> Elf Monate nach den Schüssen auf Alex Pretti klagt Minnesota einen Grenzschutzbeamten wegen Mordes an. Am 24. Januar 2026 starb der Intensivpfleger in Minneapolis, getroffen von zehn Kugeln aus den Waffen zweier Bundesbeamter. Am 15. Dezember erhob die Staatsanwaltschaft von Hennepin County Anklage gegen den Border-Patrol-Agenten Jesus Ochoa, der acht der zehn Schüsse abgegeben haben soll. Manuel von Koschi Politik geht die Anklage am Tag danach durch: die zwei Tatbestände, Ochoas eigene Aussage, die Gegen-Erzählung im Netz und die Hürden, die jetzt kommen.
 
 Quelle: [ENDLICH! ICE Mörder für den Mord an Alex Pretti angeklagt!](https://www.youtube.com/watch?v=Uh5oePn7CWo) (Koschi Politik – USA Aktuell, 16.12.2026, 26 Min.) — Koschis Kommentar mit eingespielten Ausschnitten aus der Pressekonferenz in Minneapolis, aus CNN und aus Fox News.
 
@@ -43,15 +43,11 @@ Quelle: [ENDLICH! ICE Mörder für den Mord an Alex Pretti angeklagt!](https://w
 
 ## Inhalt
 
-### Elf Monate und ein Kanal
+### Elf Monate
 
 [▶ 0:05](https://www.youtube.com/watch?v=Uh5oePn7CWo&t=5) — Koschi beginnt mit einer Erinnerung. Januar 2026, Operation Metro Surge: Über dreitausend Beamte des Heimatschutzministeriums waren nach Minnesota geschickt worden, um Einwanderer festzunehmen. Am 7. Januar erschoss ein Beamter Renée Good, am 24. Januar starb Alex Pretti, 37, Intensivpfleger am Veteranenkrankenhaus von Minneapolis. Danach, sagt Koschi, sei fast ein Jahr lang *„gar nichts“* passiert, die Bundesregierung habe sich sogar geweigert, die Namen der Schützen herauszugeben *(die Behörden schwiegen, die Namen machte ProPublica schon im Februar öffentlich, und Minnesota klagte im Frühjahr auf die Beweise → [[#Faktencheck|Faktencheck]])*.
 
-[▶ 0:50](https://www.youtube.com/watch?v=Uh5oePn7CWo&t=50) — Dann wird es persönlich. Der Kanal war noch jung, Koschi wusste nicht, ob er weitermachen sollte. Die Videos aus Minneapolis entschieden es für ihn:
-
-> *„Das ist zu wichtig, dass die Leute das zu sehen bekommen. Wir hören auf keinen Fall damit auf.“*
-
-Das muss man wissen, um das Video zu lesen. Koschi berichtet nicht aus der Distanz, er hat sich festgelegt, und der Titel sagt es laut: „ENDLICH!“, „Mörder“. Angeklagt ist Ochoa, verurteilt ist er nicht, und er gilt bis zum Urteil als unschuldig. Moriarty selbst sagt im eingespielten Ausschnitt, er werde *„full due process“* bekommen. Ebenso gehört zur Ehrlichkeit, dass Ochoa beim Grenzschutz arbeitet, der Border Patrol, und nicht bei ICE; in der Anklageschrift heißt er durchgehend Border Patrol Agent.
+Koschi berichtet nicht aus der Distanz, er hat sich festgelegt, und der Titel sagt es laut: „ENDLICH!“, „Mörder“. Angeklagt ist Ochoa, verurteilt ist er nicht, und er gilt bis zum Urteil als unschuldig. Moriarty selbst sagt im eingespielten Ausschnitt, er werde *„full due process“* bekommen. Ebenso gehört zur Ehrlichkeit, dass Ochoa beim Grenzschutz arbeitet, der Border Patrol, und nicht bei ICE; in der Anklageschrift heißt er durchgehend Border Patrol Agent.
 
 ### Was die Anklage erzählt
 

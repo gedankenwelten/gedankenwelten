@@ -225,6 +225,12 @@ grep -n -o -E ".{0,40}(genaueste|einzige|als Einzige|vollständig|lückenlos|aus
   Dankesrunde, wie oft jemand schon an diesem Pult stand, Ankündigungen). Höchstens ein Satz, und nur, wenn er
   das Thema trägt. Details, die nicht zum Thema gehören, auch wenn sie stimmen und belegt sind, kommen nicht
   in den Inhalt, und damit auch nicht in den Faktencheck.
+- **Die eigene Geschichte des Sprechers** (seit 18.12.2026): was er über sich selbst erzählt, etwa warum er
+  seinen Kanal weitermacht oder wie ihn ein Fall berührt. Das gehört in die Biografie seiner DenkerVita, als Satz
+  mit Zeitmarke, nicht in die Note. In der Note bleibt nur, was die Lesart der Quelle betrifft, also Parteinahme,
+  Nähe zum Fall oder Interessen, und auch das nur knapp als Einordnung. Andreas, bei der Pretti-Note von Koschi
+  Politik: *„wir wollen uns über Alex Pretti hier informieren, nicht wie koschi bei seinem kanal geblieben ist.“*
+  Die Note ist für das Thema da, die Vita für den Menschen.
 
 > [!important] Die Geschichte zuerst (seit 14.12.2026, Andreas)
 > *„Die Leute wollen ja, wenn sie die Gedankenwelten besuchen, einen Impuls bekommen und nicht wissen, ob da
