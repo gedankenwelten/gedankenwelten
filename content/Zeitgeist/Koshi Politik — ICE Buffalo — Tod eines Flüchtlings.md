@@ -64,7 +64,7 @@ Die Familie sucht das gesamte Wochenende. Vermisstenanzeige bei der Polizei — 
 DHS veröffentlicht eine Twitter-Stellungnahme:
 > *"Er zeigte keinerlei Anzeichen von Verzweiflung, eingeschränkter Mobilität oder Behinderungen, die besondere Unterstützung erforderten."*
 
-Journalist **Nikolaj Christoph** widerlegt das öffentlich mit 6 Fragen:
+Der Kolumnist **Nicholas Kristof** (New York Times) widerlegt das öffentlich mit 6 Fragen:
 1. Wie konnten Beamte feststellen, was er wollte, wenn er kein Englisch sprach?
 2. Wie sollte er 8 km durch den Schnee laufen ohne Geld und Telefon?
 3. Was sollte er tun, nachdem das Café geschlossen hatte?

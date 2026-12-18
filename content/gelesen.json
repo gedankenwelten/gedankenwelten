@@ -40,8 +40,8 @@
   },
   {
    "pfad": "/DenkerVita/Manuel-Koschi-Politik",
-   "leser": 36,
-   "aufrufe": 39
+   "leser": 35,
+   "aufrufe": 37
   },
   {
    "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
@@ -274,11 +274,6 @@
    "aufrufe": 6
   },
   {
-   "pfad": "/DenkerVita/Patrick-Legun",
-   "leser": 4,
-   "aufrufe": 5
-  },
-  {
    "pfad": "/Panorama/Warum-waehlen-Menschen-Autoritaere",
    "leser": 4,
    "aufrufe": 5
@@ -300,6 +295,11 @@
   },
   {
    "pfad": "/Denker/Liya-Yu-Neuropolitik-und-die-Grenzen-der-Moral",
+   "leser": 4,
+   "aufrufe": 4
+  },
+  {
+   "pfad": "/Denker/Paul-Klee-Schoepferische-Konfession",
    "leser": 4,
    "aufrufe": 4
   }
@@ -330,8 +330,8 @@
     },
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
-     "leser": 10,
-     "aufrufe": 14
+     "leser": 9,
+     "aufrufe": 13
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
@@ -469,6 +469,11 @@
      "aufrufe": 3
     },
     {
+     "pfad": "/Zeitgeist/ARTE-Mit-offenen-Karten-Trumps-Wirtschaftspolitik",
+     "leser": 2,
+     "aufrufe": 3
+    },
+    {
      "pfad": "/DenkerVita/Cathryn-Cluever-Ashbrook",
      "leser": 2,
      "aufrufe": 2
@@ -602,11 +607,6 @@
      "pfad": "/Denker/Erich-Fromm-Haben-oder-Sein",
      "leser": 1,
      "aufrufe": 1
-    },
-    {
-     "pfad": "/Denker/Erich-Fromm-Psychoanalyse-des-Faschismus",
-     "leser": 1,
-     "aufrufe": 1
     }
    ]
   },
@@ -650,8 +650,8 @@
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
-     "leser": 36,
-     "aufrufe": 39
+     "leser": 35,
+     "aufrufe": 37
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
@@ -884,11 +884,6 @@
      "aufrufe": 6
     },
     {
-     "pfad": "/DenkerVita/Patrick-Legun",
-     "leser": 4,
-     "aufrufe": 5
-    },
-    {
      "pfad": "/Panorama/Warum-waehlen-Menschen-Autoritaere",
      "leser": 4,
      "aufrufe": 5
@@ -910,6 +905,11 @@
     },
     {
      "pfad": "/Denker/Liya-Yu-Neuropolitik-und-die-Grenzen-der-Moral",
+     "leser": 4,
+     "aufrufe": 4
+    },
+    {
+     "pfad": "/Denker/Paul-Klee-Schoepferische-Konfession",
      "leser": 4,
      "aufrufe": 4
     }
@@ -1560,8 +1560,8 @@
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
-     "leser": 31,
-     "aufrufe": 31
+     "leser": 30,
+     "aufrufe": 30
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
