@@ -1,243 +1,239 @@
 ---
 title: "taz Reingehen — ICE-Razzia Hyundai und ein Jahr Schwarz-Rot"
-description: "475 Festnahmen in einer Fabrik in Georgia und ein Jahr Schwarz-Rot, in dem Kritiker aus den Ministerien lieber schweigen. Zwei taz-Recherchen über Rückabwicklung und Gleichgültigkeit."
-aktualisiert: 2026-05-03
-date: 02.05.2026
+description: "Eine Razzia in Georgia ging um die Welt, in der Bar nebenan redet man über Mieten. Dazu ein Jahr Schwarz-Rot, über das in den Ministerien kaum jemand offen reden will."
+aktualisiert: 2026-12-18
+date: 2026-05-02
 tags:
   - zeitgeist
   - gespräch
   - deutschland
   - bundesregierung
+  - cdu
   - usa
   - trump
   - migration
   - immigration
   - klimapolitik
   - year-2026
-  - cdu
 aliases:
   - taz Reingehen Abschiebeaktion
   - ICE Razzia Hyundai Ellabell
+raetsel: "Die Nachricht ging um die Welt. An der Bar nebenan sprach man über Mieten."
 ---
 
 # taz Reingehen — ICE-Razzia Hyundai und ein Jahr Schwarz-Rot
 
-Quelle: [Trumps größte Abschiebeaktion — Podcast Reingehen](https://www.youtube.com/watch?v=gJ6QnRdtMGs)
+![[assets/taz-Reingehen-ICE-Razzia-Hyundai-und-ein-Jahr-Schwarz-Rot-banner.jpg|Gemälde in warmem Abendlicht: In einer alten Hotelbar sitzen zwei Gäste mit Gläsern, ein Barkeeper poliert ein Glas. Hinter dem großen Fenster liegt Marschland mit moosbehangenen Eichen, dahinter eine weiße Fabrikhalle, über der zwei Hubschrauber schweben. Niemand schaut hinaus.|1200]]
+
+<details><summary>🎨</summary>
+
+**Edward Hopper** — stilles Öl, geometrisches Licht, gedämpftes Grün, Ocker und Petrol. Hopper malte Menschen, die nebeneinander sitzen und doch jeder für sich sind. Hier sitzen sie in der Bar, von der Marina Klimchuk erzählt, und hinter ihnen, unbeachtet, liegt die Fabrik mit den Hubschraubern.
+
+*Prompt:* A painting in the manner of Edward Hopper, wide banner format. Late afternoon in an old hotel bar in a Southern American town: dark wooden counter, a bartender polishing a glass, three guests holding plastic cups, turned toward each other in easy conversation, long warm slanting light. Through the tall window behind them, far away across flat marshland with live oaks hung with Spanish moss, a vast low white factory hall under a pale sky, with two small helicopters hovering above it, painted faintly. Nobody in the bar looks toward the window. Oil on canvas, quiet geometric light and shadow, muted greens, ochres, teal and cream. No text, no letters, no signature.
+
+</details>
+
+> [!abstract] Worum es geht
+> Zwei Recherchen aus der Wochentaz in einer Folge. Christian Jakob hat in Ministerien nach einem Jahr Schwarz-Rot gefragt: Seine Quellen sprechen von Stillstand und von einer Lust, Erreichtes zurückzudrehen, und die meisten zogen ihre Aussagen am Ende zurück. Marina Klimchuk war ein halbes Jahr nach einer Razzia von ICE im Hyundai-Werk in Georgia vor Ort und fand vor allem Schweigen. Die Razzia war nach Worten der Ermittler die größte an einem einzelnen Ort in der Geschichte ihrer Abteilung. Wir legen dazu, was über die Visa der Festgenommenen wirklich bekannt ist und was seither geschah: Angeklagt wurde niemand, und laut Durchsuchungsbeschluss war keiner der Koreaner Ziel der Aktion.
+
+Quelle: [Trumps größte Abschiebeaktion — Podcast Reingehen](https://www.youtube.com/watch?v=gJ6QnRdtMGs) (taz, veröffentlicht am 02.05.2026). Klimchuks Artikel: [ICE-Razzia in Hyundai-Werk](https://taz.de/ICE-Razzia-in-Hyundai-Werk/!6170797/).
 
 > [!info] Wer spricht?
-> **Sophie Fichtner** — Moderatorin des taz-Podcasts *Reingehen* (Wochentaz)
+> **Sophie Fichtner** moderiert *Reingehen*, den Podcast der Wochentaz. In dieser Folge erzählt sie auch von einem eigenen Gespräch mit einer Person aus dem Landwirtschaftsministerium.
 >
-> **Christian Jakob** (*1979, Quakenbrück*) — taz-Journalist im Ressort Reportage und Recherche. Studium der Soziologie in Bremen und Mailand, Global Studies in Berlin, Buenos Aires und Delhi. Berichtet seit 2006 über Asyl, Migration und das europäische Grenzregime. Bücher u. a.: *Die Bleibenden* (2016, wie Geflüchtete Deutschland verändert haben), *Diktatoren als Türsteher Europas* (2017, mit Simone Schlindwein), *Endzeit* (2023).
+> **Christian Jakob** ist Reporter im taz-Ressort Reportage und Recherche und schreibt seit 2006 über Asyl, Migration und das europäische Grenzregime. Bücher u. a.: *Die Bleibenden* (2016), *Diktatoren als Türsteher Europas* (2017, mit Simone Schlindwein), *Endzeit* (2023).
 > → [[DenkerVita/Christian Jakob|DenkerVita]]
 >
-> **Marina Klimchuk** — Freie Journalistin, schreibt für ZEIT, taz, Stern, WOZ, GEO. Kam in den 1990ern als jüdische Kontingentflüchtlingin nach Deutschland. Lebte zwei Jahre in den USA — zwischen Greyhound-Bussen, Depression und demokratischem Niedergang. Schwerpunkte: Migration, Erinnerungskultur, internationale Konflikte. Ausgezeichnet mit dem VDRJ-Preis 2025 für *Der Bus* (Greyhound-Querreise durch die USA) und dem Helmut-Stegmann-Preis für den Essay *Nahes fernes Heimatland*.
+> **Marina Klimchuk** ist freie Journalistin, unter anderem für ZEIT, taz, Stern, WOZ und GEO. Sie kam in den 1990er Jahren als jüdischer Kontingentflüchtling nach Deutschland und lebte zwei Jahre in den USA. Für ihre Reportage *Der Bus*, eine Greyhound-Reise quer durch die USA, bekam sie den VDRJ-Preis 2025, für den Essay *Nahes fernes Heimatland* den Helmut-Stegmann-Preis.
 > → [[DenkerVita/Marina Klimchuk|DenkerVita]]
 
 ---
 
 ## Inhalt
 
-Zwei Geschichten aus der Wochentaz in einer Episode: wie es in den Ministerien der Schwarz-Rot-Koalition nach einem Jahr wirklich aussieht — und was eine Fabrikhalle in Georgia über Trumps Abschieberegime erzählt.
+Zwei Geschichten aus der Wochentaz: wie es nach einem Jahr Schwarz-Rot in den Ministerien aussieht, und was man in Georgia über eine Razzia erzählt, die ein halbes Jahr zurückliegt.
 
 ---
 
-### Teil 1 — Ein Jahr Schwarz-Rot: Was sagen die Ministerien wirklich?
+### Teil 1 — Ein Jahr Schwarz-Rot: Was sagen die Ministerien?
 
-[▶ 0:49](https://www.youtube.com/watch?v=gJ6QnRdtMGs&t=49)
+[▶ 2:21](https://www.youtube.com/watch?v=gJ6QnRdtMGs&t=141) — Fichtner beginnt mit den Umfragen: AfD 27 Prozent, Union 22. Jakob erinnert daran, dass Merz versprochen hatte, die AfD zu halbieren. „Fakt ist, seine Union kommt heute auf 22 Prozent, das sind elf Prozent weniger als das schlechteste Ergebnis von Merkel.“ Die AfD steht auf einem Allzeithoch, und der Versuch, ihre Wähler mit einer betont konservativen Linie zu erreichen, scheitert, sagt Jakob.
 
-Friedrich Merz hatte versprochen, die AfD zu halbieren. Ein Jahr in die Legislaturperiode ist das Ergebnis niederschmetternd: Die Union liegt bei 22% — elf Punkte *unter* dem schlechtesten Merkel-Ergebnis, während die AfD mit 27% auf einem Allzeithoch steht. Die Partei, die angetreten ist, um den Rechtsruck zu stoppen, liegt fünf Punkte hinter dem Rechtsruck.
+[▶ 3:51](https://www.youtube.com/watch?v=gJ6QnRdtMGs&t=231) — Fichtner fragt dagegen: Wurde nicht jede Regierung im Amt zerrissen und hinterher verklärt? Jakob räumt einen „Amtsmalus“ ein. Über die Ampel habe man auch gesagt, schlimmer gehe es nicht. „Ich glaube, dass jetzt die Situation schon objektiv eine andere ist. Also diese Umfragewerte sind wirklich auch im historischen Vergleich extrem schlecht. Das ist nicht wegzudiskutieren. Die Rahmenbedingungen sind schwierig, die waren aber für die Ampel auch schon schwierig.“ Dazu der Druck von der rechtsextremen Konkurrenz und eine SPD, die es nicht schafft, in der Koalition „ein sozialpolitisches Profil aufzuzeigen“: insgesamt „eine sehr fatale Mischung“.
 
-Christian Jakob hat für die taz Fachleute in verschiedenen Ministerien anonym befragt. Der Tenor war eindeutig negativ — und das Faktum, dass die meisten Quellen am Ende zurückzogen, ist selbst ein Signal:
-
-> *„Die Stimmung ist gerade so, da wird geguckt, von wem das kommen könnte."*
-
-Früher war die Hemmschwelle für anonyme Kritik aus Ministerien geringer. Jetzt zieht eine Atmosphäre der Selbstzensur ein. Was bleibt, ist der Tenor: Stillstand in einigen Bereichen, mutwillige Rückabwicklung in anderen.
+[▶ 5:24](https://www.youtube.com/watch?v=gJ6QnRdtMGs&t=324) — Die Regierung feiert zum Jahrestag ihre Bilanz, Wachstum, Zusammenhalt, Bauturbo, eine Zahl von Gesetzen. Jakob wollte wissen, was Leute aus dem Apparat sagen. Die meisten, die er fragte, fanden, es laufe nicht gut, und wollten das nicht sagen, nicht einmal anonym. „Also die Stimmung ist gerade so, da wird geguckt, von wem das kommen könnte.“ Das sei ein Stimmungswechsel, früher sei die Hemmung, sich zu äußern, nicht so groß gewesen. Auch von denen, die zugesagt hatten, zogen die meisten zurück. Der Tenor derer, die blieben: teils Stillstand, teils eine mutwillige Abwicklung von Dingen, die sie für sinnvoll halten, aus Ideologie und aus dem Wunsch, gegenüber der AfD rechtes Profil zu gewinnen.
 
 ### Wirtschaftsministerium: Der Klimakonsens ist gekündigt
 
-[▶ 7:41](https://www.youtube.com/watch?v=gJ6QnRdtMGs&t=461)
+[▶ 7:41](https://www.youtube.com/watch?v=gJ6QnRdtMGs&t=461) — Jakobs Quelle im Ministerium von Katharina Reiche, nach eigenen Worten ein langjähriger Beobachter des Felds von innen, beschreibt einen Konsens seit 1990: Klimaschutz ist wichtig, die Erneuerbaren müssen kommen, die Emissionen runter. Das Tempo war von Regierung zu Regierung verschieden, die Richtung nicht. Jetzt nicht mehr: „Die Mehrheit derer, die da jetzt die Entscheidung treffen, haben diesen Konsens aufgekündigt. Die sagen nicht, dass Klimaschutz das primäre Ziel ist, sondern dass Wirtschaftswachstum da jetzt das Primat heißt und der Klimaschutz dahinter zurückzutreten hat.“
 
-Seit 1990, so ein langjähriger Beobachter aus dem Wirtschaftsministerium, gab es in der deutschen Energiepolitik parteiübergreifenden Konsens: Erneuerbare ausbauen, Emissionen senken, Klimaschutz vorantreiben. Das Tempo war verschieden, die Richtung nicht. Unter Katharina Reiche ist das Geschichte.
+Die hohen Energiepreise würden der Klimapolitik der vergangenen Jahre angelastet, berichtet Jakob, aber nach Einschätzung seiner Quelle lasse sich an keiner Stelle zeigen, dass die neue Politik die Preise senkt; eher würden sie weiter steigen. Währenddessen beschleunige sich der Ausbau der Erneuerbaren in vielen Teilen der Welt, und Deutschland bremse seinen eigenen Rückgang der Emissionen erheblich.
 
-> *„Die Mehrheit derer, die jetzt die Entscheidungen treffen, haben diesen Konsens aufgekündigt. Die sagen nicht, dass Klimaschutz das primäre Ziel ist, sondern dass Wirtschaftswachstum jetzt das Primat heißt und der Klimaschutz dahinter zurückzutreten hat."*
-
-Was Jakob „krassen Backlash" nennt, läuft auf eine schlichte Lüge hinaus: Die Behauptung, die Klimapolitik der Vergangenheit sei für hohe Energiepreise verantwortlich — und eine konservative Energiepolitik werde die Preise senken — lässt sich an keiner Stelle belegen. Die Preise werden laut Einschätzung aus dem Ministerium eher weiter steigen. Aber mit Ideologie lässt sich gut regieren, auch wenn die Rechnung nicht aufgeht. Währenddessen beschleunigt der globale Ausbau der Erneuerbaren — Deutschland bremst sich bewusst aus dem Zug heraus.
+> [!question] Weitergedacht
+> Eine Quelle, die anonym bleibt und eine Wertung trägt, ist für Leser schwer zu wiegen. *Woran erkennt man, ob ein Beamter einen Bruch beschreibt oder nur den Verlust seines eigenen Einflusses, und braucht es für diese Unterscheidung überhaupt seinen Namen?*
 
 ### Landwirtschaftsministerium: Ernährung als Privatsache
 
-[▶ 10:45](https://www.youtube.com/watch?v=gJ6QnRdtMGs&t=645)
+[▶ 9:58](https://www.youtube.com/watch?v=gJ6QnRdtMGs&t=598) — Hier erzählt Fichtner von ihrem eigenen Gespräch, mit einer Person aus dem Bundesministerium für Landwirtschaft, Ernährung und Heimat. Ernährungspolitisch herrsche „praktisch Stillstand“; nur Vorhaben mit schon bewilligtem Geld liefen weiter. Der Ernährungsetat sei klein, 25 Millionen Euro, und noch einmal um 25 Prozent gekürzt (→ [[#Faktencheck|Faktencheck]]). Daran liege es aber „gar nicht so unbedingt“, sondern daran, dass die Union in diesem Haus „eigentlich gar kein Interesse für Veränderung“ habe. Fichtner: „Und es fand ich sehr krass zu hören irgendwie, dass für die Union Ernährung eher so eine Privatsache ist, ein Frauenthema, und das gehört eben in den Haushalt, das gehört nicht in die Politik.“
 
-Im Bundesministerium für Landwirtschaft, Ernährung und Heimat — der Name selbst ist Programm — herrscht laut einer Quelle *ernährungspolitisch praktisch Stillstand*. Nur Vorhaben der Vorgängerregierung mit bereits bewilligten Mitteln laufen weiter. Der Ernährungsetat (25 Millionen Euro) wurde um 25% gekürzt. Das ist aber laut der Quelle nicht das eigentliche Problem.
+Studien würden verharmlost oder totgeschwiegen, man verlasse sich lieber auf die Lebensmittelindustrie, so die Quelle. Als Beispiel nennt sie die Proteinstrategie, mehr pflanzliches Eiweiß auf den Teller, auch für das Klima, und mehr Anbau von Kichererbsen und Nüssen im Land; sie werde liegen gelassen. [▶ 12:15](https://www.youtube.com/watch?v=gJ6QnRdtMGs&t=735) — Besonders aufgeregt habe die Person, dass Minister Alois Rainer immer wieder betone, Fleisch gehöre zu einer ausgewogenen Ernährung, ohne die Empfehlung von höchstens 300 Gramm Fleisch und Wurst pro Woche zu nennen.
 
-Das Kernproblem: *„Die Union sieht Ernährung als Privatsache, als Frauenthema — das gehört in den Haushalt, nicht in die Politik."*
+### Lust an der Disruption
 
-Konkret: Die *Proteinstrategie* — ein Programm zur Förderung pflanzlicher Proteine mit klimapolitischer Dimension — liegt auf Eis. Wissenschaftliche Studien werden verharmlost oder totgeschwiegen, stattdessen wird die Lebensmittelindustrie als Referenz bevorzugt. Minister Alois Reiner betont öffentlich, Fleisch gehöre zu einer ausgewogenen Ernährung — ohne je die geltende Empfehlung von maximal 300 Gramm Fleisch und Wurst pro Woche zu nennen.
-
-[▶ 13:01](https://www.youtube.com/watch?v=gJ6QnRdtMGs&t=781)
-
-Was Jakobs Gesprächspartner besonders aufgeregt hatte: Man war schon weiter. Über Jahre hatten soziale Bewegungen und progressive Kräfte bestimmte Positionen in die Breite des politischen Spektrums gebracht — Klimaschutz, Integration, Demokratieförderung, politische Bildung, Ernährungspolitik. Nicht überall, nicht schnell genug, aber es gab eine Richtung. Jetzt werden diese Fortschritte nicht kommentiert oder überarbeitet, sondern mit *Lust an der Disruption* zurückgedreht:
-
-> *„Es wurde oft darauf verwiesen, dass da über die Jahre in vielen Feldern über die Parteigrenzen hinweg so bestimmte Dinge sich durchgesetzt haben — und dass da jetzt schon so eine Lust an der Disruption da ist."*
-
-### Amtsmalus oder struktureller Bruch?
-
-[▶ 3:51](https://www.youtube.com/watch?v=gJ6QnRdtMGs&t=231)
-
-Sophie Fichtner stellt die naheliegende Gegenfrage: War das bei der Ampel nicht auch so? Wird jede Regierung im Amt zerrissen — und im Nachhinein verklärt?
-
-Jakob räumt den *Amtsmalus* ein — das Muster ist real. Aber er benennt, was diesmal strukturell anders ist: Ein rechtsextremistischer Konkurrent (AfD), der stärker wird, während die Union versucht, durch Rechtsorientierung dieses Klientel zu erreichen. Eine SPD, die in der großen Koalition kein sozialpolitisches Profil findet. Und Umfragewerte, die auch im historischen Vergleich extrem schlecht sind:
-
-> *„Das ist nicht weg zu diskutieren. Die Rahmenbedingungen sind schwierig, die waren aber für die Ampel auch schon schwierig."*
-
-Die Konstellation ist toxisch: Keine Flanke stark, kein Kern klar. In drei Jahren, wenn diese Regierung vorbei ist — ob regulär oder früher — wird man sehen, was diese Art von Disruption hinterlässt.
+[▶ 13:24](https://www.youtube.com/watch?v=gJ6QnRdtMGs&t=804) — Das habe er sinngemäß oft gehört, sagt Jakob: Über die Jahre hätten sich in vielen Feldern, in denen etwa soziale Bewegungen Einfluss zu nehmen versuchten, über Parteigrenzen hinweg Dinge durchgesetzt, beim Klimaschutz, bei Integration, politischer Bildung, Landwirtschaft, Demokratieförderung, „und dass da jetzt schon so eine Lust an der Disruption da ist, zu sagen, also nee, das machen wir jetzt anders“. Eine parteiübergreifende Sachorientierung komme dabei „ein Stück weit unter die Räder“. Fichtner schließt: Sie sei gespannt, wie man in drei Jahren auf diese Regierung schaue, „wenn sie nicht vorher auch platzt“.
 
 ---
 
-### Teil 2 — Die Razzia: 475 Verhaftungen in Ellabell, Georgia
+### Teil 2 — Die Razzia: 475 Festnahmen in Ellabell, Georgia
 
-[▶ 15:21](https://www.youtube.com/watch?v=gJ6QnRdtMGs&t=921)
+[▶ 15:21](https://www.youtube.com/watch?v=gJ6QnRdtMGs&t=921) — Im Hyundai-Werk in Ellabell sollten Koreaner den Arbeitern beibringen, wie man Elektroautos baut, sagt Fichtner. Am 4. September 2025 kamen Beamte von ICE, FBI und Polizei mit Hubschraubern und gepanzerten Fahrzeugen und nahmen 475 Menschen fest, viele von ihnen Beschäftigte von Subunternehmern für Hyundai und dessen Partner LG Energy Solution. Für die Ermittlungsabteilung von ICE war es nach eigenen Worten der größte Einsatz an einem einzelnen Ort in ihrer Geschichte. 317 der Festgenommenen waren Südkoreaner, 316 von ihnen flogen kurz darauf heim (→ [[#Faktencheck|Faktencheck]]).
 
-Am 4. September 2025 stürmten Beamte von ICE, FBI und lokaler Polizei mit Hubschraubern und gepanzerten Fahrzeugen das Werksgelände des Hyundai Motor Group Metaplant America in Ellabell, Bryan County, Georgia. 475 Menschen wurden verhaftet — die bis dahin größte ICE-Razzia an einem einzelnen Einsatzort in der Geschichte des Department of Homeland Security. 316 der Festgenommenen kamen aus Südkorea.
+### Diplomatische Erschütterung
 
-Die meisten südkoreanischen Verhafteten waren Ingenieure und Fachkräfte — auf B1/B2-Arbeitsvisa für temporäre Einsätze, um das Batteriewerk hochzufahren. Kein Einbrechen. Kein illegales Aufenthaltsrecht im klassischen Sinn. Trotzdem verhaftet.
+[▶ 16:52](https://www.youtube.com/watch?v=gJ6QnRdtMGs&t=1012) — Über die Rechtslage gibt es zwei Darstellungen, sagt Klimchuk. ICE sprach von einer monatelang vorbereiteten Razzia mit gesammelten Beweisen. Der Anwalt Charles Kuck aus Atlanta, der viele der Festgenommenen vertrat, sagte, die meisten hätten nie festgenommen werden dürfen, „weil ihre Visa doch gültig waren, auch zum Arbeiten“. Gekommen waren sie mit einem Besuchervisum B-1 oder ganz ohne Visum über die elektronische Einreisegenehmigung ESTA. Ob das für ihre Arbeit im Werk reichte, ist bis heute umstritten (→ [[#Faktencheck|Faktencheck]]).
 
-Marina Klimchuk war sechs Monate später vor Ort. Was sie erlebte, war eine doppelte Abwesenheit: Die Festgenommenen waren verschwunden — und das Interesse der verbliebenen Bevölkerung an dem, was geschehen war, ebenfalls.
+[▶ 17:37](https://www.youtube.com/watch?v=gJ6QnRdtMGs&t=1057) — Südkorea schickte einen Charterflug. Präsident Lee Jae-myung sprach von einem verstörenden Vorfall, der Investitionen in den USA abschrecken könne; koreanische Firmen kämen nicht umhin, sich zu fragen, ob eine Fabrik in den USA das Risiko wert sei. Wenige Tage zuvor, am 25. August, hatte er noch neben Donald Trump gestanden und für ein Abkommen geworben, mit dem Südkorea 350 Milliarden Dollar in den USA investieren will. [▶ 18:24](https://www.youtube.com/watch?v=gJ6QnRdtMGs&t=1104) — „Aber jetzt vergangenen Monat, im März, verabschiedete das Parlament Südkoreas das Abkommen doch noch.“ Beschlossen wurde ein Sondergesetz, das die Investitionen umsetzt.
 
-### Diplomatische Erschütterung — und pragmatische Kapitulation
-
-[▶ 17:37](https://www.youtube.com/watch?v=gJ6QnRdtMGs&t=1057)
-
-Die Razzia löste einen diplomatischen Eklat aus. Anwalt Charles Cook aus Atlanta, der viele der Festgenommenen vertrat, sagte: Die meisten hätten nie verhaftet werden dürfen — ihre Visa seien gültig gewesen, auch zum Arbeiten. Ein geleakter Beleg zeigte später, dass ein Festgenommener sein B1/B2-Visum korrekt nutzte und es nicht verletzt hatte. ICE-Sprecher behaupteten das Gegenteil: monatelange Vorbereitung, sorgfältig gesammelte Beweise.
-
-Südkoreas Präsident Lee Jae-myung sprach von einem *"verstörenden Vorfall"* und warnte vor abschreckenden Wirkungen auf künftige US-Investitionen. Das Timing war besonders absurd: Wenige Tage zuvor hatte er neben Donald Trump gestanden und für 350 Milliarden Dollar südkoreanischer Investitionen geworben. Ein Charterflug holte festgenommene Staatsangehörige zurück. Südkoreaner berichteten, Beamte hätten sie nicht über ihre Rechte informiert und sie mit Spott über Nordkorea und „Rocket Man" verhöhnt.
-
-[▶ 19:09](https://www.youtube.com/watch?v=gJ6QnRdtMGs&t=1149)
-
-Doch dann: Im März 2026 verabschiedete das südkoreanische Parlament das bilaterale Handelsabkommen trotzdem. Pragmatismus schlägt Empörung. Die geopolitische Logik — Wirtschaftsinteressen, Abhängigkeit vom US-Markt — ist stärker als die Würde der festgenommenen Ingenieure.
+> [!question] Weitergedacht
+> Südkorea sah seine Bürger in Ketten abgeführt und beschloss ein halbes Jahr später trotzdem die Milliarden für die USA. *Ist das Würdelosigkeit, Realismus oder die einzige Form von Würde, die ein abhängiger Partner sich leisten kann?*
 
 ### Adam und die verschwundenen Kollegen
 
-[▶ 19:56](https://www.youtube.com/watch?v=gJ6QnRdtMGs&t=1196)
+[▶ 19:09](https://www.youtube.com/watch?v=gJ6QnRdtMGs&t=1149) — Klimchuk fährt mit dem Taxi nach Ellabell, so ländlich, dass die Fahrerin das Restaurant „Rooster Barn“ selbst mit Google Maps kaum findet. Dort trifft sie Adam, der den Tag im Werk erlebt hat. [▶ 19:56](https://www.youtube.com/watch?v=gJ6QnRdtMGs&t=1196) — Er hörte die Schreie „ICE is here!“ und verstand nichts. Eine Beamtin rief, alle sollten das Gebäude verlassen, dann wurden stundenlang Ausweise kontrolliert, auch seiner. Ihm, hier geboren und aufgewachsen, würde „eigentlich“ nichts passieren, das wusste er. Zwei Südkoreaner aus seinem Team sah er an diesem Tag zum letzten Mal. „Er hatte nicht ihr Instagram, er hatte nicht ihre Telefonnummer, er weiß bis heute nicht, was mit ihnen passiert ist, und er hat nur gesehen, wie die Beamten ihnen Fußfesseln angelegt haben.“
 
-Fabrikarbeiter Adam — gebürtiger Amerikaner aus der Region — erlebte den Razzia-Tag aus nächster Nähe. Als er die Schreie *„ICE is here!"* hörte, verstand er zunächst nicht, was das bedeutete. Eine Beamtin forderte alle auf, das Gebäude sofort zu verlassen. Stundenlange Ausweiskontrollen folgten — auch Adams.
-
-Ihm wird nichts passieren. Das weiß er. Aber zwei südkoreanische Kollegen aus seinem Team hat er an diesem Tag zum letzten Mal gesehen.
-
-> *„Er hatte nicht ihr Instagram, er hatte nicht ihre Telefonnummer. Er weiß bis heute nicht, was mit ihnen passiert ist. Und er hat nur gesehen, wie die Beamten ihnen Fußfesseln angelegt haben."*
-
-Die Fabrikleitung berief danach alle zusammen: *„Es gibt ein Problem mit Südkorea. Das werde gerade gelöst. Niemand müsse sich Sorgen um seinen Arbeitsplatz machen."* Die institutionelle Normalität schließt sich schnell um das, was als Trauma gerade stattgefunden hat. Das Eigentliche — zwei Menschen mit Fußfesseln — ist schon verwaltet.
+Danach rief die Werksleitung alle zusammen: Es gebe ein Problem mit Südkorea, es werde gelöst, niemand müsse sich um seinen Arbeitsplatz sorgen. Die meisten, erzählt Adam, waren mit der eigenen Arbeit beschäftigt. Groß war die Solidarität zwischen den Gruppen ohnehin nicht, viele sprechen kein Englisch und bleiben unter sich.
 
 ### Ellabell und Savannah: Desinteresse als soziales Phänomen
 
-[▶ 21:26](https://www.youtube.com/watch?v=gJ6QnRdtMGs&t=1286)
+[▶ 21:26](https://www.youtube.com/watch?v=gJ6QnRdtMGs&t=1286) — Georgia ist ein Swing State, Bryan County, wo Ellabell liegt, wählte 2024 zu fast 70 Prozent Trump; Schwarze machen rund 15 Prozent der Einwohner aus. Wegen Hyundai sind in den letzten Jahren viele Südkoreaner in die Gegend gezogen, mit Restaurants, Kirchen und Gemeindezentren. Das nahe Savannah ist demokratisch und touristisch, rund die Hälfte schwarz, die Hälfte weiß. Man habe sich darauf verständigt, über Politik zu schweigen, sagt Klimchuk, um im Leben des anderen bleiben zu können; viele Familien redeten schon nicht mehr miteinander.
 
-Ellabell liegt in Bryan County — 2024 mit fast 70% für Trump gewählt. Sehr ländlich, demographisch weiß dominiert (Schwarze ca. 15%), und seit Hyundais Ansiedlung Heimat einer gewachsenen koreanischen Community mit eigenen Restaurants, Kirchen und Gemeindezentren. Die Region war stolz auf das Prestigeprojekt — bis die Stimmung kippte.
+[▶ 24:33](https://www.youtube.com/watch?v=gJ6QnRdtMGs&t=1473) — An der Bar eines alten Hotels verbringt sie Nachmittage und Abende. „Everyone just wants to have a good time.“ Man redet über Geld, Mieten, Steuern, kaum über Trump. [▶ 26:51](https://www.youtube.com/watch?v=gJ6QnRdtMGs&t=1611) — Nach der Razzia gefragt, hört sie: Die waren ja illegal da. Oder: Man müsse eben immer korrekte Dokumente haben, das müsse er als Amerikaner im Ausland auch. Ein Bauunternehmer sagt, man wisse das nie so genau, oft gebe es falsche Sozialversicherungsnummern, über Zeitarbeitsfirmen sei das schwer zu kontrollieren. Empörung oder Schock spürt Klimchuk bei niemandem.
 
-> *„Und dann fragte man sich: Jetzt kommen die ganzen Migranten und nehmen uns die Jobs weg."*
+[▶ 27:36](https://www.youtube.com/watch?v=gJ6QnRdtMGs&t=1656) — Der Barkeeper erzählt, wie stolz die Gegend auf das Werk war, bis die Stimmung kippte: Es kamen viele Koreaner, der Austausch mit Hyundai lief anscheinend nicht gut, und wie man sich auf die Stellen bewirbt, fühlte sich undurchsichtig an. „Und dann fragte man sich, ja, und jetzt kommen die ganzen Migranten und nehmen uns die Jobs weg.“ Man dürfe nicht so dogmatisch sein, sagt er, man solle immer einen Mittelweg finden. Klimchuk fragt, wo der Mittelweg liege, wenn Hunderte Polizisten ein Werk stürmen. Er weiß es nicht.
 
-Der Bartender im historischen Savannah-Hotel hielt sich mit Empörung zurück: *„Man darf nicht so dogmatisch sein, man sollte immer einen Mittelweg finden."* Klimchuk fragte, wie ein Mittelweg aussähe, wenn Hunderte Polizisten ein Werksgelände stürmen und Menschen verhaften. Er wusste es nicht.
+[▶ 28:21](https://www.youtube.com/watch?v=gJ6QnRdtMGs&t=1701) — Eine Frau aus Indien, selbst Migrantin, lacht, als Klimchuk sie auf die Razzia anspricht: auf die Berichte, dass Fliehende in einen Abwasserteich gesprungen waren. Sie entschuldigt sich im selben Moment. „So total schrecklich, dass Menschen dann solche Angst haben und ihr Instinkt ist zu fliehen.“ Ein halbes Jahr später wird darüber gelacht.
 
-[▶ 29:08](https://www.youtube.com/watch?v=gJ6QnRdtMGs&t=1748)
+[▶ 29:53](https://www.youtube.com/watch?v=gJ6QnRdtMGs&t=1793) — Klimchuk schränkt gleich selbst ein: Systematisch habe niemand gelacht, ihr Eindruck sei eher, dass man wenig wisse und sich wenig interessiere, weil es einen selbst nicht betrifft. Die Frau glaubt, Savannah werde alles tun, um seinen Ruf als Touristenstadt zu wahren, und die Razzia lieber totschweigen. „Also ich fand diese Lücke tatsächlich verblüffend, zwischen den News, die durch die ganze Welt gegangen sind, und dieser absoluten Ignoranz und Schweigen, das ich vor Ort erlebt habe.“ Und dann, auf die Frage, ob man die Razzia vergessen wolle: Ein Stück weit schon, aber man wisse nicht, wie repräsentativ das sei, „wenn man mit 15 Menschen redet“.
 
-Eine Frau aus Indien — selbst Migrantin — lachte, als Klimchuk sie auf die Razzia ansprach. Über Berichte, dass Fliehende in einen Abwasserteich gesprungen waren. Dann entschuldigte sie sich dafür, dass sie lache. Die Schrecken normalisieren sich schnell: *„So total schrecklich, dass Menschen solche Angst haben und ihr Instinkt ist zu fliehen — und dann in eine Abwassergrube."* Aber ein halbes Jahr später wird darüber gelacht.
+Was Klimchuk beschreibt, ist so unsere Einordnung kein Versagen einzelner Menschen, eher eine Art kollektiver Betäubung: Die Gewalt geschah um die Ecke, aber an Menschen, die eine andere Sprache sprechen und unter sich blieben, und eine Stadt, die von ihrem friedlichen Bild lebt, hat wenig Grund, sich zu erinnern.
 
-Das Muster, das Klimchuk überall antraf: Kaum Wissen, kaum Empörung — höchstens die Logik *„Die waren ja illegal da"* oder *„Man muss immer korrekte Dokumente haben."* Savannah als Tourismusstadt hat ein strukturelles Interesse daran, die Razzia zu vergessen: Sie passt nicht zum Stadtimage des friedlichen, vielfältigen Reiseziels.
+> [!question] Weitergedacht
+> „Man muss immer korrekte Dokumente haben“, sagt einer, und meint es vermutlich als Fairness. *Wann wird eine Regel, die für alle gilt, zur Begründung dafür, nicht mehr hinzusehen, und woran würden wir merken, dass es uns selbst so geht?*
 
-> *„Ich fand diese Lücke tatsächlich verblüffend — zwischen den News, die durch die ganze Welt gegangen sind, und dieser absoluten Ignoranz und diesem Schweigen, das ich vor Ort erlebt habe."*
+---
 
-Was Klimchuk beschreibt, ist kein individuelles Versagen der Menschen in Savannah. Es ist eine kollektive Anästhesie: Wenn Gewalt weit genug entfernt stattfindet (auch wenn sie „um die Ecke" war), wenn die Opfer eine andere Sprache sprechen und sich in ihre eigenen Communities zurückgezogen hatten — dann schließt sich das kollektive Gedächtnis schnell. Besonders dann, wenn das Stadtbild es verlangt.
+## Was seither geschah
+
+*Stand: 18.12.2026*
+
+- **B-1 und ESTA, nachträglich bestätigt.** In der ersten Sitzung einer gemeinsamen Arbeitsgruppe zu Geschäftsvisa bestätigten die USA am 30. September 2025, dass Koreaner mit B-1-Visum oder ESTA im Ausland gekaufte Anlagen für Investitionen in Amerika einbauen, warten und reparieren dürfen; an der US-Botschaft in Seoul sollte ein eigener Schalter für Investoren entstehen ([Korea.net](https://www.korea.net/NewsFocus/policies/view?articleId=279902)). Eine eigene Visakategorie für entsandte Techniker gibt es bis heute nicht; ein Gesetz für bis zu 15.000 Visa im Jahr lag im Oktober 2026 noch im Kongress ([Korea Times](https://www.koreatimes.co.kr/business/companies/20261019/korea-seeks-dedicated-us-visa-quota-for-shipbuilding-workers)).
+- **Ein Teil der Arbeiter ist zurück.** Im November 2025 liefen die Bauarbeiten am Batteriewerk wieder, mit neuen und zurückgekehrten Arbeitern ([CNN](https://www.cnn.com/2025/11/14/us/hyundai-georgia-raid-korean-workers-back-hnk)). Im September hatte Trump gesagt, die Arbeiter seien illegal im Land gewesen; bei seinem Besuch in Südkorea im Oktober 2025 sagte er, er sei dagegen gewesen, sie gehen zu lassen („I was opposed to getting them out“, [CNN](https://www.cnn.com/2025/11/14/us/hyundai-georgia-raid-korean-workers-back-hnk)).
+- **Angeklagt wurde niemand.** Ein Jahr nach der Razzia gab es laut Justizministerium keine Anklage, die Akte am Bundesgericht ist geschlossen ([WTOC, 04.09.2026](https://www.wtoc.com/2026/09/04/1-year-later-no-charges-filed-hyundai-megasite-immigration-raid/)). Der Durchsuchungsbeschluss nannte nur vier Zielpersonen, keinen der koreanischen Arbeiter ([CNN, 15.09.2026](https://www.cnn.com/2026/09/15/us/hyundai-plant-ice-raid-workers-file-claim-hnk-dst)).
+- **Die Arbeiter fordern Schadensersatz.** Seit September 2026 reichen sie bei neun Bundesbehörden Ansprüche ein, darunter Heimatschutzministerium, ICE und FBI, der vorgeschriebene Schritt vor einer Klage ([CNN](https://www.cnn.com/2026/09/15/us/hyundai-plant-ice-raid-workers-file-claim-hnk-dst)). Eine Klage haben wir bis heute nicht gefunden.
+- **Die Investitionen laufen.** Ende September 2026 verkündete Trump 200 Milliarden Dollar aus der Zusage von 350 Milliarden, darunter Geld für ein Flüssiggasprojekt in Alaska ([Al Jazeera](https://www.aljazeera.com/economy/2026/9/30/trump-set-to-announce-200bn-in-energy-investments-from-south-korea)).
+- Wie es nach der Razzia mit ICE weiterging, verfolgt die Spur [[Spuren/USA-ICE-Einwanderungsvollzug-im-Schatten-der-Aufmerksamkeit|USA: ICE-Einwanderungsvollzug im Schatten der Aufmerksamkeit]].
 
 ---
 
 ## Faktencheck
 
-> [!success] Bestätigt — ICE-Razzia Ellabell, 4. September 2025
-> Die Razzia fand statt. 475 Menschen verhaftet, davon 316 Südkoreaner. Größte ICE-Razzia an einem einzelnen Einsatzort in DHS-Geschichte. Quellen: [CNN](https://edition.cnn.com/2025/09/05/us/georgia-plant-ice-raid-hundreds-arrested-hnk) · [CBS News](https://www.cbsnews.com/news/hyundai-georigia-ice-raid-450-detained-electric-vehicles-batteries/) · [NZZ](https://www.nzz.ch/wirtschaft/bei-einer-grossen-razzia-in-einem-hyundai-werk-in-georgia-wurden-mehrere-hundert-arbeiter-festgenommen-suedkorea-ist-schockiert-ld.1901319)
+> [!success] Bestätigt — Die Razzia vom 4. September 2025
+> ICE meldete 475 Festnahmen ([ICE](https://www.ice.gov/news/releases/ice-leads-multi-agency-operation-targeting-illegal-employment-and-federal-crimes)), das Justizministerium „über 475“ und über 400 Beamte; beteiligt waren neben der Ermittlungsabteilung von ICE unter anderem FBI, ATF, DEA und die Polizei von Georgia ([US Attorney, Southern District of Georgia](https://www.justice.gov/usao-sdga/pr/operation-low-voltage-homeland-security-investigations-executes-federal-search-warrant)). Der Chef der Abteilung nannte es den größten Einsatz an einem einzelnen Ort in der Geschichte von Homeland Security Investigations ([CBS](https://www.cbsnews.com/news/hyundai-georigia-ice-raid-450-detained-electric-vehicles-batteries/)). Nach Angaben aus Seoul waren 317 Südkoreaner darunter, 316 flogen am 12. September mit einer Chartermaschine heim, einer blieb ([Guardian](https://www.theguardian.com/global-development/2025/sep/12/south-korean-outrage-at-us-detention-ordeal-as-300-workers-return-home)). Die Fußfesseln zeigt das Video, das ICE selbst veröffentlichte ([AP](https://apnews.com/article/immigration-raid-hyundai-plant-4dd1a6b2ad66d27567b2463c5f3c97bb)).
 
-> [!success] Bestätigt — Viele Festgenommene hatten gültige Visa
-> Die meisten südkoreanischen Verhafteten waren hochqualifizierte Ingenieure auf gültigen B1/B2-Arbeitsvisa. Ein geleaktes Dokument belegte, dass ein Festgenommener sein Visum korrekt genutzt hatte. Quelle: [taz — ICE-Razzia in Hyundai-Werk](https://taz.de/ICE-Razzia-in-Hyundai-Werk/!6170797/) · [Wikipedia — 2025 Georgia Hyundai plant immigration raid](https://en.wikipedia.org/wiki/2025_Georgia_Hyundai_plant_immigration_raid)
+> [!warning] Umstritten — Waren die Visa gültig?
+> Der Anwalt Charles Kuck sagt ja, ICE sagt, viele hätten „Besuchervisa betrügerisch genutzt“ ([ICE](https://www.ice.gov/news/releases/ice-leads-multi-agency-operation-targeting-illegal-employment-and-federal-crimes)). B-1/B-2 ist ein Besuchervisum für Geschäftsreisen und Tourismus, ESTA eine Einreisegenehmigung ohne Visum; ein Arbeitsvisum ist beides nicht. Erlaubt ist damit aber, im Ausland gekaufte Anlagen einzubauen, und das haben die USA im September 2025 ausdrücklich bestätigt ([Korea.net](https://www.korea.net/NewsFocus/policies/view?articleId=279902)). Für einen Arbeiter belegt ein geleaktes Dokument der Ermittler, dass er sein B1/B2-Visum nicht verletzt hatte und trotzdem zur „freiwilligen Ausreise“ gebracht werden sollte; das Heimatschutzministerium widersprach ([Guardian](https://www.theguardian.com/us-news/2025/sep/10/hyundai-factory-ice-raid-legal-visa)). Unter den 475 waren nach Angaben der Ermittler auch Menschen, die illegal eingereist waren oder ihr Visum überzogen hatten. Für die meisten Koreaner ist nicht entschieden, wer recht hat; angeklagt wurde niemand.
 
-> [!success] Bestätigt — 80% der Deutschen unzufrieden mit Merz
-> RTL/NTV-Umfrage April 2026: 80% der Deutschen unzufrieden mit Kanzler Merz, 18% zufrieden — historischer Tiefstwert. INSA für Bild am Sonntag: 70% unzufrieden. Quelle: [taz — Der Kanzler und die 80-Prozent-Aussage](https://taz.de/Der-Kanzler-und-die-80-Prozent-Aussage/!6164559/)
+> [!success] Bestätigt — Lee Jae-myung und die 350 Milliarden
+> Lee traf Trump am 25. August 2025 im Weißen Haus, die Zusage über 350 Milliarden Dollar ist belegt. Auf der Pressekonferenz am 11. September nannte er die Razzia befremdlich („bewildering“, so die englischen Übersetzungen) und sagte, Firmen kämen nicht umhin zu fragen, ob ein Werk in den USA das Risiko wert sei ([Guardian](https://www.theguardian.com/us-news/2025/sep/15/south-korea-to-review-possible-human-rights-violation-after-us-raid-on-workers)). „Verstörend“ ist eine kräftige Übersetzung. Was das Parlament am 12. März 2026 beschloss (226 Ja-Stimmen), war ein Sondergesetz zur Umsetzung der Investitionen, kein Handelsabkommen im engen Sinn ([Korea.net](https://www.korea.net/NewsFocus/policies/view?articleId=288845)). Ein Arbeiter berichtete der Agentur Yonhap, man habe ihm seine Rechte nicht vorgelesen und Beamte hätten mit „Nordkorea“ und „Rocket Man“ gespottet; Seoul kündigte eine Prüfung an ([Guardian](https://www.theguardian.com/us-news/2025/sep/15/south-korea-to-review-possible-human-rights-violation-after-us-raid-on-workers)).
 
-> [!warning] Vereinfacht — AfD 27%, Union 22%
-> Die Tendenz ist korrekt (AfD führt Union), die genauen Zahlen weichen ab: ZDF Politbarometer April 2026 gibt CDU/CSU 25%, AfD 26%. INSA (April 27–30, 2026): AfD 28%, Union 24%. Euronews zum Jahrestag der Kanzlerwahl (26.04.2026): CDU/CSU deutlich hinter AfD. Die im Podcast genannten Zahlen entsprechen einer früheren Momentaufnahme. Quelle: [Euronews — Umfrage 1 Jahr nach der Kanzlerwahl](https://de.euronews.com/my-europe/2026/04/26/umfrage-1-jahr-nach-der-kanzlerwahl-merz-und-cducsu-deutlich-hinter-afd) · [ZDF Politbarometer April 2026](https://presseportal.zdf.de/pressemitteilung/zdf-politbarometer-april-2026)
+> [!success] Bestätigt — Bryan County
+> Trump bekam dort 2024 67,9 Prozent ([Wahlbehörde Georgia](https://results.sos.ga.gov/results/public/bryan-county-ga/elections/2024NovGen)), der Anteil Schwarzer liegt bei 14,9 Prozent ([Census](https://www.census.gov/quickfacts/fact/table/bryancountygeorgia/PST045224)).
 
-> [!success] Bestätigt — Ernährungsempfehlung max. 300g Fleisch/Woche
-> Die Deutsche Gesellschaft für Ernährung (DGE) empfiehlt maximal 300g Fleisch- und Wurstwaren pro Woche als Teil einer ausgewogenen Ernährung. Quelle: [DGE-Empfehlungen](https://www.dge.de/wissenschaft/referenzwerte/)
+> [!success] Bestätigt — AfD 27, Union 22
+> Genau diese Werte maß Forsa am 28. April 2026 ([wahlrecht.de](https://www.wahlrecht.de/umfragen/forsa.htm)); andere Institute sahen die Union zur selben Zeit bei 24 bis 25 und die AfD bei 26 bis 28 Prozent. Merkels schlechtestes Ergebnis war 2017 mit 32,9 Prozent ([Bundeswahlleiterin](https://www.bundeswahlleiterin.de/bundestagswahlen/2017/ergebnisse/bund-99.html)); „elf Punkte weniger“ stimmt.
+
+> [!success] Bestätigt — 80 Prozent unzufrieden mit Merz
+> Die Zahl, die Fichtner zu Beginn nennt, stammt aus einer RTL/ntv-Umfrage vom April 2026 ([taz](https://taz.de/Der-Kanzler-und-die-80-Prozent-Aussage/!6164559/)).
+
+> [!warning] Nicht unabhängig belegt — Ernährungsetat und Proteinstrategie
+> Beides sagt eine anonyme Quelle. Im Bundeshaushalt standen 2025 für Ernährung und Verbraucherinformation zusammen rund 25,7 Millionen Euro, 2026 sind die Titel zusammengelegt und haben 21,3 Millionen, ein Minus von rund 17 Prozent, nicht 25 ([Haushalt 2025](https://www.bundeshaushalt.de/static/daten/2025/soll/epl10.pdf), [Haushalt 2026](https://www.bundeshaushalt.de/static/daten/2026/soll/epl10.pdf), Einzelplan 10); welche Linie die Quelle meint, ist offen. Eine beschlossene Proteinstrategie des Bundes gab es nicht; die ältere Eiweißpflanzenstrategie des Ministeriums läuft weiter ([BMLEH](https://www.bmleh.de/DE/themen/landwirtschaft/pflanzenbau/ackerbau/eiweisspflanzenstrategie.html)), der Verband ProVeg kritisiert gekürzte Mittel für alternative Proteine ([Presseportal](https://www.presseportal.de/pm/81399/6267604)). Rainers Haltung ist belegt: „Fleisch und Fisch gehören zu einer ausgewogenen Ernährung mit dazu“ ([BMLEH, Interview](https://www.bmleh.de/SharedDocs/Interviews/DE/2025/2025-05-12-straubinger-tageblatt.html)). Die Empfehlung der Deutschen Gesellschaft für Ernährung lautet: höchstens 300 Gramm Fleisch und Wurst pro Woche ([DGE](https://www.dge.de/gesunde-ernaehrung/gut-essen-und-trinken/dge-empfehlungen/)).
+
+> [!note] Korrigiert am 18.12.2026
+> Die erste Fassung schrieb, die meisten Südkoreaner hätten „gültige B1/B2-Arbeitsvisa“ gehabt, und führte das als bestätigt. Ein solches Arbeitsvisum gibt es nicht, und ob ihr Status reichte, ist umstritten. Die Erzählung aus dem Landwirtschaftsministerium stand als Jakobs Quelle da, es war Fichtners eigenes Gespräch. Wo die Quelle sagte, eine Preissenkung lasse sich nirgends zeigen, stand bei uns „eine schlichte Lüge“. Den Minister nannten wir Reiner statt Rainer, und Klimchuks eigene Einschränkungen (nicht systematisch, fünfzehn Gespräche) fehlten. Der alte Faktencheck nannte die Umfragezahlen „vereinfacht“, sie stimmen genau.
 
 ---
 
 ## Weiterführende Quellen
 
-*Aus der Video-Beschreibung:*
-- [taz Reingehen — Wochentaz-Podcast](https://taz.de/Wochentaz-Podcast/!6175285/) — Begleitseite des Podcasts auf taz.de
-
-*Im Podcast recherchierte Themen:*
-- [ICE-Razzia in Hyundai-Werk: Worüber man lieber schweigt (taz)](https://taz.de/ICE-Razzia-in-Hyundai-Werk/!6170797/) — Marina Klimchuks Hintergrundartikel
-- [2025 Georgia Hyundai plant immigration raid (Wikipedia)](https://en.wikipedia.org/wiki/2025_Georgia_Hyundai_plant_immigration_raid) — Englischer Überblicksartikel mit weiteren Quellen
-- [Alle Artikel von Christian Jakob bei taz.de](https://taz.de/Christian-Jakob/!a113/)
-- [Alle Artikel von Marina Klimchuk bei taz.de](https://taz.de/Marina-Klimchuk/!a59897/)
+- [taz Reingehen — Wochentaz-Podcast](https://taz.de/Wochentaz-Podcast/!6175285/) — Begleitseite des Podcasts
+- [ICE-Razzia in Hyundai-Werk: Worüber man lieber schweigt](https://taz.de/ICE-Razzia-in-Hyundai-Werk/!6170797/) — Marina Klimchuks Reportage
+- [Operation Low Voltage](https://www.justice.gov/usao-sdga/pr/operation-low-voltage-homeland-security-investigations-executes-federal-search-warrant) — die Mitteilung des US-Justizministeriums zum Einsatz
+- [Korea Daily: ein Jahr danach](https://en.koreadaily.com/georgia-hyundai-ice-raid-one-year-later/) — Visa, Werk und Gegend im September 2026
+- [Alle Artikel von Christian Jakob bei taz.de](https://taz.de/Christian-Jakob/!a113/) · [Alle Artikel von Marina Klimchuk](https://taz.de/Marina-Klimchuk/!a59897/)
 
 ---
 
 ## Verbindungen
 
-### → [[Panorama/ICE und die Menschen|ICE und die Menschen]]
+### → [[Panorama/ICE und die Menschen#Was macht der Vollzug aus denen, die ihn ausführen, und aus der Gesellschaft?|ICE und die Menschen]]
 
-Das Panorama sammelt, was über ICE bekannt ist: Geld und Personal, die Menschen, die bei Einsätzen und in Haft starben, die wenigen Anklagen und die Stimmen dazu. Diese Note ist eine davon.
+Das Panorama sammelt, was über ICE bekannt ist: Geld und Personal, die Menschen, die bei Einsätzen und in Haft starben, die wenigen Anklagen und die Stimmen dazu. Klimchuks Bericht über das Schweigen danach ist eine davon.
 
-### → [[Koshi Politik — ICE-Flughafenterror: Was Trump wirklich will]]
+### → [[Koshi Politik — ICE-Flughafenterror: Was Trump wirklich will#Trumps eigentliche Strategie Der Save America Act|Koshi Politik — ICE-Flughafenterror: Was Trump wirklich will]]
 
-Die Ellabell-Razzia ist kein Ausreißer, sondern Methode. Was Klimchuk in Georgia dokumentiert — ICE als Instrument der Einschüchterung weit über illegalen Aufenthalt hinaus — ist derselbe Mechanismus, den dieser Talk für Flughäfen analysiert: sichtbarer Terror als Normalzustand.
+Koschi liest den Einsatz von ICE-Beamten an Flughäfen im März 2026 als Druckmittel: Trump wolle mit dem Chaos den Save America Act durchsetzen. In San Francisco nahmen Agenten ohne Dienstausweis eine Frau fest, die sich als US-Bürgerin auswies. Ob die Razzia in Ellabell derselben Logik folgt, ist unsere Frage; ICE sprach von monatelangen Ermittlungen.
 
-### → [[Koshi Politik — Trump DHS-Shutdown und ICE an Flughäfen]]
+### → [[Koshi Politik — Trump DHS-Shutdown und ICE an Flughäfen#Trumps Truth-Social-Posts|Koshi Politik — Trump DHS-Shutdown und ICE an Flughäfen]]
 
-Strukturverwandtschaft: ICE wird nicht nur zur Abschiebung eingesetzt, sondern zur Machtdemonstration. Ellabell, Flughäfen, Behörden — die Logik ist dieselbe: Sichtbarer Einsatz, maximale Wirkung auf das kollektive Bewusstsein.
+Die Vorgeschichte zu den Flughäfen: Trump drohte während des Shutdowns, ICE-Beamte an die Flughäfen zu schicken, wenn die Demokraten nicht einlenken. Sein Grenzbeauftragter Tom Homan räumte ein, ICE sei für Sicherheitskontrollen nicht ausgebildet.
 
-### → [[Christoph Butterwegge — Armut NEU DENKEN]]
+### → [[Koshi Politik — ICE Whistleblower packt aus#Was er enthüllt|Koshi Politik — ICE Whistleblower packt aus]]
 
-Die sozialpolitische Leerstelle der SPD in der Schwarz-Rot-Koalition ist kein Zufall — sie folgt einem Muster, das Butterwegge für Jahrzehnte beschrieben hat: Wenn konservative Kräfte dominieren, verschwindet Umverteilung aus dem Diskurs. Die Koalition ist Ausdruck dessen, nicht Ausnahme.
+Ein ehemaliger Jurist von ICE sagt dort aus, Rekruten sei beigebracht worden, für das Betreten von Wohnungen brauche es keinen richterlichen Beschluss, und die Ausbildung sei gerade bei Verfassungsrecht und rechtmäßiger Festnahme gekürzt worden. Ob das erklärt, was ein südkoreanischer Arbeiter über seine Festnahme berichtet, ist unsere Frage; über Ellabell spricht er nicht.
 
-### → [[Clara Mattei — Geschichte der Austeritaetspolitik]]
+### → [[Koschi Politik — ICE erschiesst Joan Sebastian Guerrero#Das DHS-Statement, Wort für Wort|Koschi Politik — ICE erschießt Joan Sebastián Guerrero]]
 
-Die bewusste Kürzung sozial- und ernährungspolitischer Programme bei gleichzeitiger Rhetorik des „Wirtschaftswachstums" folgt Matties historischen Mustern: Austerität als politische Entscheidung, nicht ökonomische Notwendigkeit. Dass Klimaschutz dem Wachstum „weichen muss", ist dasselbe Argument in neuem Gewand.
+Vom Massenzugriff zum Einzelfall: In Biddeford, Maine, erschoss ein ICE-Beamter im Juli 2026 Joan Sebastián Guerrero, der nicht die gesuchte Person war, das hat das Ministerium eingeräumt. Bodycams trugen die Beamten nicht. Wer wen zuerst rammte, ist strittig.
 
-### → [[taz Reingehen — Wer das Öl hat, hat das Sagen]]
+### → [[Koschi Politik — ICE setzt neue Rekorde#Das Versprechen, das eingelöst wurde|Koschi Politik — ICE setzt neue Rekorde]]
 
-Gleicher Podcast, verwandte Themen: Beide Folgen von Reingehen zeigen, wie geopolitische Machtstrukturen (Öl, ICE, Handelspakte) das Schicksal Einzelner bestimmen — und wie lokale Bevölkerungen diese Strukturen normalisieren oder unsichtbar machen.
+Was aus dem Apparat wurde, als die großen Bilder aufhörten: Im Juni und Juli 2026 meldete ICE Rekorde mit über 43.000 und 49.000 Festnahmen im Monat, in fast allen Bundesstaaten, rund 14 Prozent über örtliche Polizisten, oft nach einer Verkehrskontrolle. Der neue Heimatschutzminister Markwayne Mullin hatte angekündigt, man werde härter vorgehen, „but being a little bit more quiet about it“.
 
-### → [[Koshi Politik — ICE Whistleblower packt aus]]
+### → [[Zeitgeist/ARTE Mit offenen Karten — Trumps Wirtschaftspolitik#Minneapolis|ARTE Mit offenen Karten — Trumps Wirtschaftspolitik]]
 
-Direkte Verbindung zur Ellabell-Razzia: Hier packt ein ICE-Whistleblower über systematische Verfassungsverstöße aus — dass Verhaftete nicht über ihre Rechte informiert werden, ist kein Versehen, sondern gelebte Praxis. Was Klimchuks Quellen über Südkoreaner berichten, bekommt hier eine strukturelle Erklärung.
+Was die Razzien die Wirtschaft kosten, zeigt ARTE an Minneapolis und Los Angeles: Gaststätten schlossen, Höfen fehlten Arbeiter, Bauprojekte verzögerten sich.
 
-### → [[MONITOR — Abschiebungen vs. Fachkräfte]]
+### → [[MONITOR — Abschiebungen vs. Fachkräfte#Francis Emeka — 10 Jahre Bäcker, abgeschoben|MONITOR — Abschiebungen vs. Fachkräfte]]
 
-Deutsches Pendant zur Ellabell-Logik: Hochqualifizierte Fachkräfte werden abgeschoben, während die Wirtschaft nach Arbeitskräften schreit. Südkoreanische Ingenieure in Georgia, Fachkräfte in Deutschland — in beiden Ländern wird die Abschiebungslogik gegen ökonomische Rationalität durchgesetzt.
+Ein deutscher Fall mit anderem Zuschnitt: MONITOR erzählt von einem Bäcker, der nach zehn Jahren Arbeit nach Nigeria abgeschoben wurde, und einem Dachdecker, der in Gambia auf ein Ausbildungsvisum wartet, während ihre Betriebe Leute suchen. Anders als die Südkoreaner, die für einen befristeten Einsatz kamen, lebten beide seit Jahren hier. Gemeinsam ist den Fällen, so unsere Einordnung, dass der Vollzug Arbeitskräfte trifft, die ein Betrieb braucht.
 
-### → [[Jung und Naiv — 1 Jahr Kanzler Merz|Jung & Naiv — 1 Jahr Kanzler Merz]]
+### → [[Zeitgeist/Gerald Knaus — Ceuta und die Erpressbarkeit Europas#Zwei Lager, ein Stillstand|Gerald Knaus — Ceuta und die Erpressbarkeit Europas]]
 
-Beide ziehen dieselbe Jahresbilanz Schwarz-Rot — diese Note von innen (Ministerien), der Entscheidende Punkt von außen. Katharina Reiche als Klimakonsens-Brecherin ist in beiden Notes zentrales Symptom von Merz' Führungsversagen.
+Knaus nennt die Alternative der Rechtspopulisten beim Namen: es wie Trump machen, das Asylrecht abschaffen, Soldaten an die Grenze stellen. Die Razzia in Georgia zeigt eine andere Seite derselben Politik, den Vollzug im Landesinneren. Christian Jakob hat mit Simone Schlindwein in *Diktatoren als Türsteher Europas* beschrieben, was geschieht, wenn die EU ihre Grenzkontrolle an afrikanische Regierungen auslagert; Knaus hält sein Modell mit dem UNHCR für etwas anderes.
 
-### → [[Zeitgeist/Gilda Sahebi und Arne Semsrott — GCA 33 Liegenddemos, Schwarz-Rot, Sea-Watch]]
+### → [[Jung und Naiv — 1 Jahr Kanzler Merz#Katharina Reiche Die clevere Taktikerin|Jung & Naiv — 1 Jahr Kanzler Merz]]
 
-GCA 33 zieht dieselbe Bilanz von außen, die Jakobs Ministeriums-Quellen von innen stützen: ca. 87% Unzufriedenheit, AfD auf Allzeithoch, Migrationsverschärfung als Scheinlösung. Beide Notes dokumentieren, dass Schwarz-Rot ihr zentrales Versprechen — AfD halbieren — in sein Gegenteil verkehrt hat.
+Dieselbe Jahresbilanz in der Runde des „Entscheidenden Punkts“ bei Jung & Naiv, mit Albrecht von Lucke und Ulrike Herrmann. Reiche kommt dort am Rand vor: Herrmann nimmt ihr früheres Lob zurück, von Lucke sieht in ihr das Sprachrohr der CDU-Hardliner. Hier spricht eine Quelle aus ihrem Ministerium davon, dass der Klimakonsens aufgekündigt sei.
 
-### → [[Koschi Politik — ICE erschiesst Joan Sebastian Guerrero]]
+### → [[Zeitgeist/Gilda Sahebi und Arne Semsrott — GCA 33 Liegenddemos, Schwarz-Rot, Sea-Watch#Ein Jahr Schwarz-Rot 86% Unzufriedenheit und die Frage nach dem Warum|Gilda Sahebi und Arne Semsrott — GCA 33]]
 
-Vom Massenzugriff zum Einzelschicksal: Der Fall Guerrero (Biddeford, Maine) zeigt denselben Apparat im tödlichen Einzelfall — falsche Zielperson, keine Bodycam, Opferbeschuldigung binnen Stunden.
+Dasselbe Jahr bei Gilda Sahebi und Arne Semsrott: Die Unzufriedenheit lag laut ARD-Deutschlandtrend vom Mai 2026 bei rund 87 Prozent. Semsrott zählt auf, was die Koalition geleistet hat und was fehlt, und hält Dobrindts Migrationspolitik zur Hälfte für rechtswidrig; Gerichte haben bisher einzelne Zurückweisungen beanstandet.
 
-### → [[Zeitgeist/Gerald Knaus — Ceuta und die Erpressbarkeit Europas]]
+### → [[taz Reingehen — Wer das Öl hat, hat das Sagen#Das Gesetz wird systematisch ausgehöhlt|taz Reingehen — Wer das Öl hat, hat das Sagen]]
 
-Knaus beschreibt die Alternative der Rechtspopulisten als Zukunftsszenario — Asylrecht abschaffen, Soldaten an die Grenze, das Modell Trump. Die Razzia in Georgia, von der Marina Klimchuk in dieser Folge berichtet, zeigt es als laufenden Betrieb. Und Christian Jakob hat mit Simone Schlindwein in *Diktatoren als Türsteher Europas* beschrieben, was die Abkommen mit Drittstaaten, auf die Knaus setzt, in Afrika anrichten können.
+Dieselbe Reihe, dasselbe Wirtschaftsministerium von anderer Seite: Im September 2025 wies es das BAFA an, das Lieferkettengesetz zurückhaltender durchzusetzen. Ob das zu der Rückabwicklung gehört, von der Jakobs Quellen sprechen, ist unsere Frage.
 
-### → [[Koschi Politik — ICE setzt neue Rekorde]]
+### → [[Christoph Butterwegge — Armut NEU DENKEN#Das Matthäus-Prinzip — drei Triebkräfte der Spaltung|Christoph Butterwegge — Armut NEU DENKEN]]
 
-Was aus dem Apparat wurde, als die Bilder aufhörten. Die Hyundai-Razzia war die spektakuläre Form;
-seit dem Frühjahr 2026 verteilt sich dieselbe Menge Festnahmen auf Verkehrsstopps in fast allen
-Bundesstaaten — mit Rekordwerten und ohne Weltnachricht. Der DHS-Minister hatte genau das angekündigt:
-leiser und effektiver.
+Jakob sagt, die SPD finde in der Koalition kein sozialpolitisches Profil. Butterwegge führt die Spaltung in Arm und Reich auf politische Weichenstellungen zurück, als erste auf die Agenda 2010 einer SPD-geführten Regierung; wie stark sie wirkte, ist umstritten. Über die heutige Koalition spricht er dort nicht, die Verbindung ziehen wir.
 
-### → [[Zeitgeist/ARTE Mit offenen Karten — Trumps Wirtschaftspolitik|ARTE Mit offenen Karten — Trumps Wirtschaftspolitik]]
+---
 
-Was die Razzien die Wirtschaft kosten, zeigt ARTE an Minneapolis und Los Angeles: Lokale schlossen, Arbeiter fehlten, Bauprojekte verzögerten sich.
+## Weiterdenken
+
+> [!question] Was Sokrates vielleicht gefragt hätte
+> - Die meisten Quellen aus den Ministerien zogen zurück. *Ist das Schweigen selbst schon ein Befund, oder lesen wir in eine Lücke, was wir ohnehin vermuten?*
+> - ICE sagt, die Visa wurden missbraucht, der Anwalt sagt, sie waren gültig, und angeklagt wurde niemand. *Was bleibt von einem Vorwurf, der nie vor ein Gericht kommt, für die, gegen die er erhoben wurde, und für die, die ihn erhoben haben?*
+> - Klimchuk hat mit fünfzehn Menschen gesprochen und sagt es selbst. *Wie viel darf eine Reportage über das Schweigen einer Stadt behaupten, und wäre eine Umfrage ehrlicher oder nur genauer?*
+> - In Savannah schweigt man über Politik, um im Leben des anderen zu bleiben. *Ist das Feigheit, Klugheit oder eine Form von Frieden, die wir hier verlernt haben?*
+> - Die Gegend war stolz auf das Werk, bis Fremde kamen, um es aufzubauen. *Wer gehört zu einem Ort, der für eine Fabrik gebaut wird: wer dort wohnt, wer dort arbeitet, oder wer sie besitzt?*

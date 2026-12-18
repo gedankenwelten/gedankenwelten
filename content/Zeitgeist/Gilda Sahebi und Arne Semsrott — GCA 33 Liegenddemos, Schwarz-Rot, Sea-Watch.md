@@ -217,7 +217,7 @@ Beide Notes ziehen dieselbe Schwarz-Rot-Jahresbilanz (AfD auf 27%, Merz verfehlt
 
 ### → [[Zeitgeist/taz Reingehen — ICE-Razzia Hyundai und ein Jahr Schwarz-Rot]]
 
-Jakobs Ministeriums-Insider-Perspektive auf Schwarz-Rot bestätigt von innen, was Sahebi/Semsrott von außen benennen: Migrationsverschärfung als Reaktionspolitik, die die AfD nicht bremst, sondern ihr den Rahmen setzt.
+Dasselbe Jahr Schwarz-Rot von innen: Christian Jakobs anonyme Quellen aus Wirtschafts- und Landwirtschaftsministerium sprechen von Stillstand und einer „Lust an der Disruption“, die meisten zogen ihre Aussagen zurück. Um Migrationspolitik geht es dort nicht.
 
 ### → [[Zeitgeist/Thomas Fricke — Wie die Wirtschaftskrise den Rechten nützt (Surplus)]]
 

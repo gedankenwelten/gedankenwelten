@@ -509,8 +509,9 @@ bekommt, entscheidet nicht die Gefährlichkeit, wer sie erfüllt, sondern die Gr
 
 Der Maßstab dazwischen. Die Hyundai-Razzia war die spektakuläre Form desselben Apparats — eine
 Fabrikhalle, hunderte Festnahmen, Weltnachricht. Diese Note zeigt, was der Apparat wurde, nachdem
-solche Bilder aufhörten: dieselbe Menge Menschen, verteilt auf Verkehrsstopps in fünfzig
-Bundesstaaten. Der Unterschied ist nicht die Zahl. Der Unterschied ist die Fotografierbarkeit.
+solche Bilder aufhörten: Zehntausende Festnahmen im Monat in fast allen Bundesstaaten, ein Teil
+davon über örtliche Polizisten nach Verkehrskontrollen. Die Razzia war ein Bild, das um die Welt ging;
+das hier ist der Alltag ohne Bild.
 
 ### → [[Koschi Politik — Gute Nachrichten: Bondi raus, Supreme Court & Meinungswandel Immigration]]
 

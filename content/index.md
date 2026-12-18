@@ -32,6 +32,10 @@ Die Gedankenwelten (luc)
 >
 > Zehn Jahre Bäcker, dann abgeschoben: Die Theorieprüfung fehlte, dazu alte Bagatellstrafen. MONITOR zeigt Betriebe, die Leute verlieren, die sie suchen, und einen Spurwechsel, den es kaum gibt.
 
+> **18.12.** — [[Zeitgeist/taz Reingehen — ICE-Razzia Hyundai und ein Jahr Schwarz-Rot|taz Reingehen — ICE-Razzia Hyundai und ein Jahr Schwarz-Rot]]
+>
+> Eine Razzia in Georgia ging um die Welt, in der Bar nebenan redet man über Mieten. Dazu ein Jahr Schwarz-Rot, über das in den Ministerien kaum jemand offen reden will.
+
 > **17.12.** — [[Zeitgeist/Michael Sterner — Wie aus 20 Milliarden drei wurden|Michael Sterner — Wie aus 20 Milliarden drei wurden]]
 >
 > Ob ein Gesetz 20 oder 3 Milliarden kostet, hängt an einer Wette auf den Strompreis und daran, ob man den Nutzen mitzählt. Michael Sterner rechnet nach, und das Parlament setzt sich gegen die Ministerin durch.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Ein Gastgeber, der die Gästeliste schreibt und am Zimmerpreis verdient, ein Gast, der nur auf dem Bildschirm kommt und vor der Antwort auflegt: Drei ZDF-Korrespondenten erzählen den ersten Tag von Doral und streiten, was er wert ist.
 
-> **17.12.** — [[Zeitgeist/Frauke Brosius-Gersdorf und Michel Friedman — Respekt|Frauke Brosius-Gersdorf und Michel Friedman — Respekt]]
->
-> Eine Woche nach der Wahl des ersten AfD-Ministerpräsidenten streiten eine Verfassungsrechtlerin und ein Publizist darüber, was Respekt verlangt: vor der Würde, vor dem Amt, vor dem Gegner.
-
-> → *15 weitere in* [[Zeitgeist]]
+> → *16 weitere in* [[Zeitgeist]]
 
 ### Panorama
 

@@ -291,7 +291,7 @@ Die Sinologin sagt aus eigener Beobachtung in den USA, die Zölle zahlten vor al
 
 Dieselbe Sendereihe, der Zoll von der anderen Seite. Auf Trumps Zölle antwortete Peking mit Zöllen auf Soja, und im September 2025 kam keine Tonne aus den USA mehr in China an. Das traf Farmer im Mittleren Westen, von denen viele Trump gewählt hatten.
 
-### → [[Zeitgeist/taz Reingehen — ICE-Razzia Hyundai und ein Jahr Schwarz-Rot#Diplomatische Erschütterung — und pragmatische Kapitulation|taz Reingehen — ICE-Razzia Hyundai und ein Jahr Schwarz-Rot]]
+### → [[Zeitgeist/taz Reingehen — ICE-Razzia Hyundai und ein Jahr Schwarz-Rot#Diplomatische Erschütterung|taz Reingehen — ICE-Razzia Hyundai und ein Jahr Schwarz-Rot]]
 
 ARTE erzählt Georgia als Staat, der seine Industrie verlor. In Ellabell entstand gerade neue, ein Werk von Hyundai, und im September 2025 nahmen Bundesbeamte dort 475 Menschen fest, die meisten aus Südkorea. Zwei Versprechen Trumps, die Fabriken zurückzuholen und hart abzuschieben, trafen sich auf demselben Gelände. Diesen Schluss ziehen wir, der Podcast spricht ihn so nicht aus.
 

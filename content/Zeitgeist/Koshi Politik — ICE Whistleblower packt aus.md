@@ -132,7 +132,7 @@ Spiegelstruktur: Während ICE Whistleblower intern durch institutionelle Machtlo
 
 ### → [[taz Reingehen — ICE-Razzia Hyundai und ein Jahr Schwarz-Rot]]
 
-taz-Recherche vor Ort in Ellabell, Georgia: Die größte ICE-Razzia an einem Einzelstandort (475 Verhaftungen). Zeigt, wie Verhaftungen weit über die legale Grundlage hinausgehen — und wie lokale Communities das verschweigen.
+taz-Recherche vor Ort in Ellabell, Georgia, nach der Razzia mit 475 Festnahmen. Ob die Visa der Südkoreaner reichten, ist umstritten; angeklagt wurde niemand, und laut Durchsuchungsbeschluss war keiner von ihnen Ziel der Aktion. Vor Ort fand Marina Klimchuk vor allem Desinteresse.
 
 ### → [[Koschi Politik — ICE erschiesst Joan Sebastian Guerrero]]
 

@@ -287,7 +287,7 @@ Follow This stellt die Gegenfrage: Was passiert mit der Ölmacht, wenn die Nachf
 
 ### → [[taz Reingehen — ICE-Razzia Hyundai und ein Jahr Schwarz-Rot]]
 
-Gleicher Podcast, andere Perspektive: Beide Reingehen-Episoden zeigen wie globale Machtstrukturen auf das Leben Einzelner durchschlagen — Öl als geopolitisches Instrument, ICE als innenpolitisches. Und wie lokale Bevölkerungen das schweigend normalisieren.
+Dieselbe Reihe, dasselbe Wirtschaftsministerium von anderer Seite: Dort berichtet eine Quelle aus dem Haus von Katharina Reiche, der Klimakonsens seit 1990 sei aufgekündigt. Ob die Anweisung an das BAFA zum Lieferkettengesetz zu dieser Rückabwicklung gehört, ist unsere Frage.
 
 ### → [[Zeitgeist/Dirk Specht — Das Ende des Erdoels beginnt jetzt|Dirk Specht — Das Ende des Erdöls beginnt jetzt]]
 
