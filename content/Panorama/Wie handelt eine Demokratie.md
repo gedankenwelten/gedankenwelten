@@ -400,6 +400,10 @@ Die umgekehrte Lage kennt Serbien seit Oktober 2026: Die Neuen bringen gar kein 
 
 ## Verbindungen
 
+### → [[Panorama/ICE und die Menschen|ICE und die Menschen]]
+
+Ein Fall zur Frage, wer die Handelnden bewacht: Dort steht, wie schwer es ist, Beamte einer Bundesbehörde zur Rechenschaft zu ziehen, und wer es trotzdem versucht.
+
 ### → [[Panorama/Wer bestimmt wie erinnert wird|Wer bestimmt, wie erinnert wird?]]
 „Mit wem fängt eine Demokratie neu an?“ fragt nach dem Beschweigen nach 1945; das Schwester-Panorama fragt, was eine gewählte Mehrheit heute an der Erinnerung ändern darf.
 

@@ -95,6 +95,10 @@ Journalist **Nikolaj Christoph** widerlegt das öffentlich mit 6 Fragen:
 
 ## Verbindungen
 
+### → [[Panorama/ICE und die Menschen|ICE und die Menschen]]
+
+Das Panorama sammelt, was über ICE bekannt ist: Geld und Personal, die Menschen, die bei Einsätzen und in Haft starben, die wenigen Anklagen und die Stimmen dazu. Diese Note ist eine davon.
+
 ### → [[Koschi Politik — ICE erschiesst Lorenzo Salgado]]
 
 Der nächste Tote, diesmal nicht in Gewahrsam, sondern auf offener Straße: Lorenzo Salgado, erschossen bei einem Fahrzeugstopp in Houston — dieselbe Behörde, dieselbe Rechenschaftslücke.

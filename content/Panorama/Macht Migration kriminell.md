@@ -162,6 +162,10 @@ Der Hass, der aus solchen Verkürzungen wächst, trifft fast immer die Falschen:
 
 ## Verbindungen
 
+### → [[Panorama/ICE und die Menschen|ICE und die Menschen]]
+
+Die Begründung des Vollzugs ist Sicherheit. Dort steht, wen er tatsächlich trifft: In Haft saßen im Juli 2026 zu 70,6 Prozent Menschen ohne strafrechtliche Verurteilung.
+
 ### → [[Panorama/Warum waehlen Menschen Autoritaere|Warum wählen Menschen Autoritäre?]]
 Das Bild zu diesen Zahlen: Die Angst vor Migration ist dort am größten, wo die wenigsten Migranten leben, und eine Lokalzeitung, die die Herkunft *aller* Tatverdächtigen nennt, senkt sie. Dieses Panorama fragt nach der Tat, das Nachbar-Panorama nach ihrem Echo in der Wahlkabine.
 

@@ -109,7 +109,7 @@ Marina Klimchuk war sechs Monate später vor Ort. Was sie erlebte, war eine dopp
 
 Die Razzia löste einen diplomatischen Eklat aus. Anwalt Charles Cook aus Atlanta, der viele der Festgenommenen vertrat, sagte: Die meisten hätten nie verhaftet werden dürfen — ihre Visa seien gültig gewesen, auch zum Arbeiten. Ein geleakter Beleg zeigte später, dass ein Festgenommener sein B1/B2-Visum korrekt nutzte und es nicht verletzt hatte. ICE-Sprecher behaupteten das Gegenteil: monatelange Vorbereitung, sorgfältig gesammelte Beweise.
 
-Südkoreas Präsident Lee Jam sprach von einem *"verstörenden Vorfall"* und warnte vor abschreckenden Wirkungen auf künftige US-Investitionen. Das Timing war besonders absurd: Wenige Tage zuvor hatte er neben Donald Trump gestanden und für 350 Milliarden Dollar südkoreanischer Investitionen geworben. Ein Charterflug holte festgenommene Staatsangehörige zurück. Südkoreaner berichteten, Beamte hätten sie nicht über ihre Rechte informiert und sie mit Spott über Nordkorea und „Rocket Man" verhöhnt.
+Südkoreas Präsident Lee Jae-myung sprach von einem *"verstörenden Vorfall"* und warnte vor abschreckenden Wirkungen auf künftige US-Investitionen. Das Timing war besonders absurd: Wenige Tage zuvor hatte er neben Donald Trump gestanden und für 350 Milliarden Dollar südkoreanischer Investitionen geworben. Ein Charterflug holte festgenommene Staatsangehörige zurück. Südkoreaner berichteten, Beamte hätten sie nicht über ihre Rechte informiert und sie mit Spott über Nordkorea und „Rocket Man" verhöhnt.
 
 [▶ 19:09](https://www.youtube.com/watch?v=gJ6QnRdtMGs&t=1149)
 
@@ -182,6 +182,10 @@ Was Klimchuk beschreibt, ist kein individuelles Versagen der Menschen in Savanna
 ---
 
 ## Verbindungen
+
+### → [[Panorama/ICE und die Menschen|ICE und die Menschen]]
+
+Das Panorama sammelt, was über ICE bekannt ist: Geld und Personal, die Menschen, die bei Einsätzen und in Haft starben, die wenigen Anklagen und die Stimmen dazu. Diese Note ist eine davon.
 
 ### → [[Koshi Politik — ICE-Flughafenterror: Was Trump wirklich will]]
 

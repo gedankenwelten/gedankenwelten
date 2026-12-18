@@ -106,6 +106,10 @@ Koschi: Klassische Trump-Wähler auf dem Land — die jetzt zwei Stunden zum nä
 
 ## Verbindungen
 
+### → [[Panorama/ICE und die Menschen|ICE und die Menschen]]
+
+Das Panorama sammelt, was über ICE bekannt ist: Geld und Personal, die Menschen, die bei Einsätzen und in Haft starben, die wenigen Anklagen und die Stimmen dazu. Diese Note ist eine davon.
+
 ### → [[Zeitgeist/Koshi Politik — ICE Buffalo — Tod eines Flüchtlings]]
 
 zwei Tage später: konkreter Fall, der zeigt, wohin fehlende Ausbildung führt

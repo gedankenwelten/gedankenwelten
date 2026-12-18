@@ -173,6 +173,10 @@ Utopie ist für Yu nichts Naturgegebenes, sondern etwas, das noch nicht existier
 
 ## Verbindungen
 
+### → [[Panorama/ICE und die Menschen|ICE und die Menschen]]
+
+Das Panorama erzählt die Toten zuerst als Menschen, dann den Vorwurf. Darin steckt Yus Gedanke, dass mehrere Kategorien für denselben Menschen die eine Schublade aufbrechen, so unsere Lesart.
+
 ### → [[Mats Appreciated — Fluchtgeschichten am Mauerweg]]
 
 Der Rehumanisierungs-Fall zur Theorie: Westberliner eilen ans Spreeufer und ziehen wildfremde DDR-Flüchtlinge heraus — der Fremde als Mensch gerahmt, das Gegenbild zur NS-Propaganda vom „gefährlichen Verbrecher" in der Wagner-Note.

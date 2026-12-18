@@ -24,6 +24,10 @@ Die Gedankenwelten (luc)
 
 ### Zeitgeist
 
+> **18.12.** — [[Zeitgeist/Koschi Politik — Anklage im Fall Alex Pretti|Mordanklage im Fall Alex Pretti — elf Monate bis zur Akte]]
+>
+> Elf Monate nach den Schüssen auf Alex Pretti klagt Minnesota einen Grenzschutzbeamten wegen Mordes an. Koschi geht die Anklage durch — und was zwischen Akte und Gericht noch steht.
+
 > **18.12.** — [[Zeitgeist/MONITOR — Abschiebungen vs. Fachkräfte|MONITOR — Abschiebungen vs. Fachkräfte]]
 >
 > Zehn Jahre Bäcker, dann abgeschoben: Die Theorieprüfung fehlte, dazu alte Bagatellstrafen. MONITOR zeigt Betriebe, die Leute verlieren, die sie suchen, und einen Spurwechsel, den es kaum gibt.
@@ -31,10 +35,6 @@ Die Gedankenwelten (luc)
 > **17.12.** — [[Zeitgeist/Michael Sterner — Wie aus 20 Milliarden drei wurden|Michael Sterner — Wie aus 20 Milliarden drei wurden]]
 >
 > Ob ein Gesetz 20 oder 3 Milliarden kostet, hängt an einer Wette auf den Strompreis und daran, ob man den Nutzen mitzählt. Michael Sterner rechnet nach, und das Parlament setzt sich gegen die Ministerin durch.
-
-> **17.12.** — [[Zeitgeist/Koschi Politik — Anklage im Fall Alex Pretti|Mordanklage im Fall Alex Pretti — elf Monate bis zur Akte]]
->
-> Elf Monate nach den Schüssen auf Alex Pretti klagt Minnesota einen Grenzschutzbeamten wegen Mordes an. Koschi geht die Anklage durch — und was zwischen Akte und Gericht noch steht.
 
 > **17.12.** — [[Zeitgeist/auslandsjournal — Handicap Trump|Handicap Trump — Ein Gipfel im Golfclub]]
 >
@@ -46,21 +46,11 @@ Die Gedankenwelten (luc)
 
 > → *15 weitere in* [[Zeitgeist]]
 
-### Kultur
-
-> **17.12.** — [[Kultur/SRF — Eine syrische Familie kommt an|SRF — Eine syrische Familie kommt an]]
->
-> Acht Jahre lang hat eine Reporterin eine syrische Familie in der Schweiz besucht. Zweimal fällt fast derselbe Satz: Wollen Sie die Wahrheit hören? Zwischen den beiden Antworten liegt, was Ankommen heißt.
-
-> **04.12.** — [[Kultur/WDR — Junge Juedinnen in Deutschland|WDR — Junge Jüdinnen in Deutschland]]
->
-> Eine wird Rabbinerin, eine will alle 613 Gebote halten, eine glaubt nicht an Gott und spricht doch den Segen über die Schabbatkerzen. Drei junge Jüdinnen in Deutschland und die Frage, was man zeigen muss, um zu sein, wer man ist.
-
-> **03.12.** — [[Kultur/Ruanda — Land der Frauen|Ruanda — Land der Frauen]]
->
-> Fünfzehn Jahre nach dem Völkermord tragen in Ruanda Witwen das Land: eine Kaffeeunternehmerin, eine Kooperative, die abstimmt, eine Tänzerin, die Blut sieht, wo andere einen Sonnenuntergang sehen. Was damals begann, und was der Staat daraus gemacht hat.
-
 ### Panorama
+
+> **18.12.** — [[Panorama/ICE und die Menschen|ICE und die Menschen]]
+>
+> Was die US-Einwanderungsbehörde tut, wen sie trifft und ob jemand dafür einsteht. Ein Überblick über Geld, Zahlen und Befugnisse, die Namen der Getöteten und drei offene Fragen.
 
 > **17.12.** — [[Panorama/Wie handelt eine Demokratie|Wie handelt eine Demokratie?]]
 >
@@ -78,11 +68,21 @@ Die Gedankenwelten (luc)
 >
 > Wofür ist das Labor verantwortlich, wer bezahlt es, wie weit darf man ihm glauben, und was ändert die Maschine daran? Fünf offene Fragen an die Forschung und die Stimmen, die sich an ihnen reiben.
 
-> **16.12.** — [[Panorama/NoAfD|NoAfD]]
->
-> Was will die AfD, wenn sie vor vielen leise spricht? Fünf offene Fragen, gemessen an Wortlaut, Programm und Praxis, mit dem Mann, der in Sachsen-Anhalt ihr erster Ministerpräsident werden will.
+> → *15 weitere in* [[Panorama]]
 
-> → *14 weitere in* [[Panorama]]
+### Kultur
+
+> **17.12.** — [[Kultur/SRF — Eine syrische Familie kommt an|SRF — Eine syrische Familie kommt an]]
+>
+> Acht Jahre lang hat eine Reporterin eine syrische Familie in der Schweiz besucht. Zweimal fällt fast derselbe Satz: Wollen Sie die Wahrheit hören? Zwischen den beiden Antworten liegt, was Ankommen heißt.
+
+> **04.12.** — [[Kultur/WDR — Junge Juedinnen in Deutschland|WDR — Junge Jüdinnen in Deutschland]]
+>
+> Eine wird Rabbinerin, eine will alle 613 Gebote halten, eine glaubt nicht an Gott und spricht doch den Segen über die Schabbatkerzen. Drei junge Jüdinnen in Deutschland und die Frage, was man zeigen muss, um zu sein, wer man ist.
+
+> **03.12.** — [[Kultur/Ruanda — Land der Frauen|Ruanda — Land der Frauen]]
+>
+> Fünfzehn Jahre nach dem Völkermord tragen in Ruanda Witwen das Land: eine Kaffeeunternehmerin, eine Kooperative, die abstimmt, eine Tänzerin, die Blut sieht, wo andere einen Sonnenuntergang sehen. Was damals begann, und was der Staat daraus gemacht hat.
 
 ### Spuren
 

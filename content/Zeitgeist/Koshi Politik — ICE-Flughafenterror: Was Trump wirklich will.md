@@ -141,6 +141,10 @@ Bemerkenswert ist, wie offen das passiert: Trump lehnt öffentlich einen Komprom
 
 ## Verbindungen
 
+### → [[Panorama/ICE und die Menschen|ICE und die Menschen]]
+
+Das Panorama sammelt, was über ICE bekannt ist: Geld und Personal, die Menschen, die bei Einsätzen und in Haft starben, die wenigen Anklagen und die Stimmen dazu. Diese Note ist eine davon.
+
 ### → [[Koschi Politik — ICE erschiesst Lorenzo Salgado]]
 
 Was die Zahlen-Logik im Extremfall kostet: Ein Bauarbeiter stirbt bei einem riskanten Fahrzeugstopp, weil sein Van dem falschen Van ähnelte — Zugriffszahlen als Währung, Menschenleben als Restrisiko.

@@ -332,6 +332,10 @@ Und dann die Beförderung. Parteien in westlichen Demokratien verschieben ihre P
 
 ## Verbindungen
 
+### → [[Panorama/ICE und die Menschen|ICE und die Menschen]]
+
+Das Panorama sammelt, was über ICE bekannt ist: Geld und Personal, die Menschen, die bei Einsätzen und in Haft starben, die wenigen Anklagen und die Stimmen dazu. Diese Note ist eine davon.
+
 ### → [[FRONTLINE — Bannons War]]
 
 Bannon fand Miller 2013 als Senatsmitarbeiter. Die Nachbesprechung dort fragt, wie man die Macht eines Netzwerkers misst, und kommt auf „weniger, als er behauptet“. Miller ist der umgekehrte Fall: keine Sendung, kein Interview, keine Anhörung, dafür eine Verwaltung, die seine Vorgaben ausführt. Beide Notes misstrauen der Erzählung vom Strippenzieher, und FRONTLINEs offene Frage, ob die Ideen den Mann überleben, beantwortet diese Note mit einer Beförderung.

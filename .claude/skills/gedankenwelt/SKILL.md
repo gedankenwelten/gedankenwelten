@@ -846,6 +846,18 @@ fällt, das eine eigene Frage wert ist (Münkler: Bürgerräte, Plebiszit — be
 Abends). **Nicht** bei Kultur-Reisen, Vipassana-/Kontemplationsvorträgen, kurzen Notes mit einem Thema.
 Nach Faktencheck und Stimme, **vor** Cross-Linking — so kann Montaigne die Panorama-Verbindung gleich mitnehmen.
 
+> [!important] Bei Ereignis-Notes: zuerst „Was man sonst über den Fall weiß“ (seit 18.12.2026, Andreas)
+> Geht es in der Note um ein Ereignis (ein Fall, eine Tat, eine Entscheidung, eine Abstimmung), beginnt die
+> Nachbesprechung mit einem festen ersten Teil `### Was man sonst über den Fall weiß`. Ein Video zeigt einen
+> Ausschnitt, und die Leser kommen wegen der Sache, nicht wegen des Kanals. Der Teil bringt in wenigen Absätzen,
+> was bekannt ist und im Video fehlt: wer die Menschen sind, um die es geht, der Stand der Verfahren am Tag der
+> Note, das Gegenstück (ein ähnlicher Fall, der anders ausging). Jeder Satz ist an einer gelesenen Quelle belegt, weil es unsere eigene
+> Recherche ist. Was der Faktencheck schon prüft, wird nicht wiederholt. **Kurz bleiben:** Gibt es eine Spur oder
+> ein Panorama zum Thema (bei ICE: [[Panorama/ICE und die Menschen]]), steht hier nur der Stand am
+> Tag der Note, dann der Verweis. Den Verlauf führt die Spur, den Überblick und die Menschen das Panorama, sonst
+> veralten zwei Texte nebeneinander. Bei Ereignis-Notes wird dieser Teil nicht angeboten, er gehört dazu.
+> Andreas: *„was bei solchen beiträgen auch interessant wäre … was sonst noch bekannt ist.“*
+
 **Ablauf — vorschlagen, nicht still ausführen:**
 1. **Themen vorschlagen** (max. 3, meist 2): *„Hier sehe ich zwei Themen für eine Nachbesprechung: …
    Das eine führt nach [Panorama X], das andere wäre eine neue Frage."* Andreas entscheidet. Das

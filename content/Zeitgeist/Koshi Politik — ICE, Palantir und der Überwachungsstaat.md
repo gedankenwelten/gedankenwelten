@@ -103,6 +103,10 @@ Die Trump-Administration plant laut Koschi eine **nationale Datenbank aller Amer
 
 ## Verbindungen
 
+### → [[Panorama/ICE und die Menschen|ICE und die Menschen]]
+
+Das Panorama sammelt, was über ICE bekannt ist: Geld und Personal, die Menschen, die bei Einsätzen und in Haft starben, die wenigen Anklagen und die Stimmen dazu. Diese Note ist eine davon.
+
 ### → [[Zeitgeist/Andreas Kemper — Technofaschismus und die AfD]]
 
 Kemper beschreibt die Verbindung von Thiel/Musk/Tech-Kapital mit faschistischen Bewegungen. Hier sieht man den konkreten Infrastruktur-Arm: Palantir als technologische Rüstung eines autoritären Staats.

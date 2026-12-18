@@ -40,7 +40,7 @@ Das DHS-Budget läuft heute aus. Eine 2-Wochen-Verlängerung endet — ohne dass
 
 **Sen. Chris Murphy (D-CT):** Die Demokraten haben den Republikanern zwei Wochen gegeben, um einen Reform-Vorschlag für ICE vorzulegen. Der erste schriftliche Vorschlag kam erst am Vorabend — zu spät für echte Verhandlungen. Murphy zählt auf, was ICE in dieser Zeit getan hat: Kinder von Eltern getrennt, amerikanische Staatsbürger getötet, Schüler über Weihnachten in Haft gehalten, Verfassungsrechte ignoriert.
 
-**Rep. Katie Britt (R-AL):** ICE und CBP werden ohnehin wieder finanziert — die Demokraten "posturieren politisch". Klagt um TSA-Mitarbeiter, die ohne Gehalt arbeiten.
+**Sen. Katie Britt (R-AL):** ICE und CBP werden ohnehin wieder finanziert — die Demokraten "posturieren politisch". Klagt um TSA-Mitarbeiter, die ohne Gehalt arbeiten.
 
 **Koschis Einordnung:** TSA-Mitarbeiter, die im Auto schlafen oder Plasma verkaufen, um Rechnungen zu bezahlen, tun das nicht wegen der Demokraten — sondern weil die Republikaner eine Behörde (ICE) decken, die Amok läuft und keine Reformen akzeptiert.
 
@@ -84,6 +84,10 @@ Neue ICE-Agents bekommen einen **\$50.000 Signing Bonus** — aber im Kleingedru
 ---
 
 ## Verbindungen
+
+### → [[Panorama/ICE und die Menschen|ICE und die Menschen]]
+
+Das Panorama sammelt, was über ICE bekannt ist: Geld und Personal, die Menschen, die bei Einsätzen und in Haft starben, die wenigen Anklagen und die Stimmen dazu. Diese Note ist eine davon.
 
 ### → [[Zeitgeist/Koshi Politik — ICE-Anhörung im Kongress]]
 

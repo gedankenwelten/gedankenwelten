@@ -265,12 +265,14 @@ wo Zeugen etwas anderes sagen.*
 
 ### Erschossen und angeschossen
 
-Ein staatliches Register gibt es nicht. The Trace zählt bis September 2026 **32 Schussabgaben** durch
-Einwanderungsbeamte im Inland, **9 Getötete und 15 Verletzte** ([Datensatz](https://datahub.thetrace.org/dataset/federal-immigration-agent-shootings/)).
+Ein staatliches Register gibt es nicht. The Trace zählt am 18.12.2026 **35 Schussabgaben** durch
+Einwanderungs- und Grenzbeamte, **11 Getötete und 24 Verletzte**, Inland, Grenze und Fälle außer Dienst zusammen ([Datensatz](https://datahub.thetrace.org/dataset/federal-immigration-agent-shootings/)).
 Von 27 Inlandsfällen ist die Behördenversion in **neun** durch Video, Anklagebehörde oder Gericht widerlegt oder nicht
 haltbar. Die Formel ist fast immer dieselbe: „weaponized vehicle“, „rammed“. **In keinem Todesfall war bis Mitte Dezember
 ein Beamter angeklagt.** *(Fortgeschrieben 17.12.2026: Am 15.12. erhob Hennepin County Mordanklage gegen den
 Border-Patrol-Agenten Jesus Ochoa im Fall Alex Pretti, die erste in einem Todesfall → [[Koschi Politik — Anklage im Fall Alex Pretti]].)*
+
+*Korrektur (18.12.2026), beim Abgleich für das [[Panorama/ICE und die Menschen|Panorama]]:* Durán Guerrero war 25, nicht 26 (die Botschaft Kolumbiens hatte zuerst 26 gemeldet). Drei Tote fehlten in der Tabelle, Sanchez Barbosa, Quintana und Quinn, sie sind nachgetragen. Die Trace-Zahlen sind auf den Stand vom 18.12. gebracht. Shah Alam steht jetzt mit dem Befund der Rechtsmedizin da, Alanís García mit seinem Todestag (12.07., gestürzt am 10.07.), Porter mit der Darstellung der Polizei, Neal mit der Autopsie.
 
 | Datum | Ort | Mensch | Behörde sagte | Was sich zeigte | Status |
 |---|---|---|---|---|---|
@@ -281,20 +283,23 @@ Border-Patrol-Agenten Jesus Ochoa im Fall Alex Pretti, die erste in einem Todesf
 | 17.10.2025 | Washington, D.C. | **Phillip Brown**, unbewaffnet, US-Bürger | fast Beamte angefahren | Polizeibericht erwähnt den Schuss nicht; Richter: *„for reasons that are completely unclear to me“* ([AP/KSAT](https://www.ksat.com/news/national/2025/10/28/police-report-omits-a-federal-agents-shooting-at-a-dc-driver-the-mans-lawyers-suspect-a-cover-up/)) | nicht haltbar |
 | 21.10.2025 | Los Angeles | **Carlitos Ricardo Parias**, filmte ICE | wollte Fahrzeuge rammen | Anklage fallengelassen ([NBC](https://www.nbcnews.com/news/us-news/indictment-dropped-tiktoker-shot-federal-agent-south-la-rcna251337)) | nicht haltbar |
 | 30.10.2025 | Ontario, CA | **Carlos Jimenez**, US-Bürger, warnte vor Kindern an der Bushaltestelle | wollte Beamte treffen | Anwälte: Wendemanöver ([ABC7](https://abc7.com/post/attorney-ontario-man-shot-ice-agent-disputes-claim-client-tried-assault-officers/18144328/)) | offen |
-| 31.12.2025 | Los Angeles, Northridge | **Keith Porter Jr.**, 43 † | dienstfreier ICE-Beamter; „active shooter“ | Familie bestreitet; Antrag auf unabhängige Untersuchung ([Reuters](https://www.reuters.com/legal/litigation/independent-probe-sought-fatal-shooting-los-angeles-man-by-off-duty-ice-agent-2026-02-04/)) | offen |
+| 11.12.2025 | Starr County, TX | **Isaias Sanchez Barbosa**, 31, Mexiko † | Notwehr in einem Handgemenge an der Grenze | Border Patrol; keine Kamera- oder Funkaufnahmen herausgegeben; Grand Jury lehnt Anklage im Juni 2026 ab ([Texas Tribune](https://www.texastribune.org/2026/08/06/texas-immigration-border-patrol-killed-migrant-starr-county-isaias-sanchez-barbosa/)) | eingestellt |
+| 31.12.2025 | Los Angeles, Northridge | **Keith Porter Jr.**, 43 † | dienstfreier ICE-Beamter; „active shooter“ | laut Polizei schoss Porter mit einem Gewehr in die Luft, zwei Einschläge hinter dem Beamten; Familie bestreitet eine Bedrohung; Antrag auf unabhängige Untersuchung ([Reuters](https://www.reuters.com/legal/litigation/independent-probe-sought-fatal-shooting-los-angeles-man-by-off-duty-ice-agent-2026-02-04/), [LA Times](https://www.latimes.com/california/story/2026-08-17/keith-porter-jr-family-ice-agent-shooting-grand-jury-investigation)) | offen |
 | 07.01.2026 | Minneapolis | **Renée Good**, 37, US-Bürgerin † | „act of domestic terrorism“ | Video zweideutig; Bundesstaatsanwälte hielten den Schuss mehrheitlich für ungerechtfertigt, die Bürgerrechtsabteilung verweigerte die Ermittlung ([CNN](https://www.cnn.com/2026/07/22/politics/jake-tapper-minnesota-immigration-shootings)) | umstritten, keine Anklage |
 | 14.01.2026 | Minneapolis | **Julio César Sosa-Celis**, Schuss ins Bein | „ambushed“ mit Schaufel und Besen | Einschussloch in der Haustür; Anklagen gegen die Männer fallengelassen; Schütze **Christian Castro** angeklagt, bis zur Anklage gegen Jesus Ochoa am 15.12.2026 der einzige angeklagte Schütze ([ProPublica](https://www.propublica.org/article/doj-blocks-charges-ice-agent-minneapolis-julio-cesar-sosa-celis)) | widerlegt |
 | 24.01.2026 | Minneapolis | **Alex Pretti**, 37, Intensivpfleger, US-Bürger † | „domestic terrorist“, „assassin“ | Videos: Handy in der Hand, Waffe schon abgenommen, Schüsse nach Reglosigkeit ([NYT](https://www.nytimes.com/2026/01/24/us/minneapolis-shooting-federal-agents-video.html)) | widerlegt; Mordanklage gegen den Schützen Jesus Ochoa am 15.12.2026 ([Anklageschrift](https://kstp.com/wp-content/uploads/2026/12/MCRO_27-CR-26-32816_Complaint-Warrant_2026-12-15_20261215133043.pdf)), der zweite Schütze nicht angeklagt |
 | 01.07.2026 | Harrisburg, PA | Fahrer, unverletzt | Rammversuch | Video zeigt Umfahren, kein Rammen ([PennLive](https://www.pennlive.com/crime/2026/07/watch-video-contradicts-ice-account-of-why-agent-opened-fire-in-harrisburg-neighborhood.html)) | widerlegt |
-| 07.07.2026 | Houston | **Lorenzo Salgado Araujo**, 35 J. im Land † | Rammen, dann Drogen-Frame | drei Zeugen widersprechen; nicht die Zielperson | umstritten |
-| 13.07.2026 | Biddeford, ME | **Johan Sebastián Durán Guerrero**, 26 † | „öffentliche Sicherheit“ | nicht die Zielperson (DHS räumt ein); Schütze mit Gewaltvorgeschichte | offen |
+| 07.07.2026 | Houston | **Lorenzo Salgado Araujo**, 52, 35 J. im Land † | Rammen, dann Drogen-Frame | drei Zeugen widersprechen; nicht die Zielperson; Grand Jury bis 2027 verlängert | umstritten |
+| 13.07.2026 | Biddeford, ME | **Johan Sebastián Durán Guerrero**, 25 † | „öffentliche Sicherheit“ | nicht die Zielperson (DHS räumt ein); Schütze mit Gewaltvorgeschichte | offen |
 | 20.09.2026 | Austin, TX | **Wilber Rafael Garcés Pérez**, überlebt, Kugel nahe der Wirbelsäule | keine Begründung | ermittelt HSI, also ICE selbst | offen |
 | 08.10.2026 | New York, Marble Hill | **Oscar Belgal**, Halsschuss; Sohn, 5, auf der Rückbank | „weaponized his vehicle“ | Bodycam lief, wird nicht herausgegeben | offen |
+| 02.11.2026 | Laredo, TX | **Ernesto Quintana**, 44 † | gab Gas und verletzte einen Agenten (texanische Polizei) | Border Patrol bei einer Schmuggel-Ermittlung; bisher nur die Behördenversion; Texas Rangers ermitteln ([TPR](https://www.tpr.org/border-immigration/2026-11-18/texas-department-of-public-safety-identifies-laredo-man-fatally-shot-by-border-patrol-agent)) | offen |
+| 11.12.2026 | San Francisco | **Olivia Kim Quinn**, 50, Schulbegleiterin † | habe sein Auto mit einem Gegenstand geschlagen | CBP-Beamter außer Dienst, Streit im Verkehr, kein Einsatz; nicht festgenommen, die Polizei ermittelt ([Mission Local](https://missionlocal.org/2026/12/olivia-kim-quinn-customs-border-protection-san-francisco-what-we-know/)) | offen |
 
 Weitere Fälle mit offener Lage: Black Forest, CO (31.07.2025) · Tempe, AZ (29.10.2025) · Washington, D.C. (13.11.2025) ·
 Saint Paul (21.12.2025) · Glen Burnie, MD (24.12.2025, 2 Verletzte) · Portland (08.01.2026, 2 Verletzte) ·
 Willowbrook, CA (21.01.2026) · Roxbury, NJ (10.02.2026) · Patterson, CA (07.04.2026) · Memphis, **Jonah Neal**, 25 †,
-nach einem Notruf der Mutter wegen Suizidgefahr (20.05.2026) · Stafford, NJ (15.06.2026). Einzelheiten:
+nach einem Notruf der Mutter wegen Suizidgefahr, erschossen von einem HSI-Agenten einer Taskforce gegen Kriminalität, laut Autopsie am Schuss gestorben (20.05.2026) · Stafford, NJ (15.06.2026). Einzelheiten:
 Schwester-Spur, Abschnitt „Muster“.
 
 **Der achte Fahrzeug-Fall.** Am 8. Oktober 2026 schoss ein ICE-Beamter in Marble Hill, New York, auf offener Straße
@@ -308,14 +313,14 @@ nannte ICE *„rotten to its core“* und *„an agency that must be abolished�
 [Latin Times, 10.10.](https://www.latintimes.com/ice-marble-hill-shooting-what-nypds-bodycam-shows-whats-still-missing-600043)).
 Er fordert nicht Reform, sondern Abschaffung; Tausende standen am Freitag darauf auf dem Foley Square. Den Vorwurf der Regierung, Belgal sei ein *„possible murderer“*, stützt keine Anklage.
 
-### Gestorben auf der Flucht
+### Gestorben auf der Flucht und danach
 
 | Datum | Ort | Mensch | Was geschah |
 |---|---|---|---|
-| 10.07.2025 | Camarillo, CA | **Jaime Alanís García**, Landarbeiter | Sturz vom Gewächshausdach während der Razzia ([NBC](https://www.nbcnews.com/news/us-news/california-farmworker-dies-immigration-raid-rcna218467)) |
-| 14.08.2025 | Monrovia, CA | **Roberto Carlos Montoya Valdez** | flieht vor einer Razzia auf den Freeway, von einem Auto getötet ([LA Times](https://www.latimes.com/california/story/2025-08-14/man-running-from-ice-raid-hit-killed-by-car-on-210-freeway)) |
+| 12.07.2025 | Camarillo, CA | **Jaime Alanís García**, 57, Landarbeiter | Sturz vom Gewächshausdach während der Razzia am 10.07. ([NBC](https://www.nbcnews.com/news/us-news/california-farmworker-dies-immigration-raid-rcna218467)) |
+| 14.08.2025 | Monrovia, CA | **Roberto Carlos Montoya Valdez**, 52, Guatemala | flieht vor einer Razzia auf den Freeway, von einem Auto getötet ([LA Times](https://www.latimes.com/california/story/2025-08-14/man-running-from-ice-raid-hit-killed-by-car-on-210-freeway)) |
 | 23.10.2025 | Norfolk, VA | **Josué Castro-Rivera**, 24 | auf der Flucht auf dem Interstate erfasst |
-| 25.02.2026 | Buffalo, NY | **Nurul Amin Shah Alam**, 56, fast blinder Rohingya-Flüchtling | nach der Entlassung an einem Imbiss acht Kilometer von zu Hause abgesetzt, ohne Familie oder Anwalt zu informieren; tot aufgefunden ([Guardian](https://www.theguardian.com/us-news/2026/feb/25/border-patrol-refugee-buffalo)) |
+| 25.02.2026 | Buffalo, NY | **Nurul Amin Shah Alam**, 56, fast blinder Rohingya-Flüchtling | nach der Entlassung an einem Imbiss acht Kilometer von zu Hause abgesetzt, ohne Familie oder Anwalt zu informieren; tot aufgefunden; die Rechtsmedizin stuft den Tod im April als Tötung ein (*homicide*, umfasst auch fahrlässiges Unterlassen) ([Guardian](https://www.theguardian.com/us-news/2026/feb/25/border-patrol-refugee-buffalo), [Guardian, 06.04.](https://www.theguardian.com/us-news/2026/apr/04/buffalo-rohingya-refugee-death-homicide-border-agents)) |
 | 15.07.2026 | St. Augustine, FL | unbekannt | auf der Flucht von einem Sattelzug erfasst |
 
 ### Gestorben in Haft
@@ -323,7 +328,7 @@ Er fordert nicht Reform, sondern Abschaffung; Tausende standen am Freitag darauf
 *Nach den Detainee Death Reports von ICE ([Übersicht](https://www.ice.gov/detain/detainee-death-reporting)). Die Ursache
 ist die Version der Behörde, wo nichts anderes steht. Bei den meisten liegt eine Krankheit vor, oft bei älteren und
 vorerkrankten Menschen; ob Vernachlässigung oder Schicksal, lässt sich aus den Berichten allein nicht sagen.
-Rechtsmedizinisch als Tötung festgestellt ist bisher **ein** Fall.*
+Rechtsmedizinisch als Tötung festgestellt ist bisher **ein** Fall in Haft; im Umfeld des Vollzugs kommt Nurul Amin Shah Alam hinzu (oben).*
 
 <details><summary>Die 64 Namen, 2025 und 2026</summary>
 
@@ -347,7 +352,7 @@ Rechtsmedizinisch als Tötung festgestellt ist bisher **ein** Fall.*
 - 01.04. · Tuan Van Bui, 55, Vietnam · Indiana · leblos aufgefunden
 - 25.03. · José Guadalupe Ramos-Solano, 52, Mexiko · Adelanto, CA · leblos in der Koje, Diabetes
 - 16.03. · Royer Pérez-Jiménez, 19, Mexiko · Glades County, FL · in der Zelle aufgefunden
-- 13.03. · Mohammad Nazeer Paktyawal, 41, Afghanistan · Dallas · erkrankte am Tag der Festnahme, ohne bekannte Vorerkrankung
+- 14.03. · Mohammad Nazeer Paktiawal, 41, Afghanistan · Dallas · erkrankte am Tag der Festnahme, ohne bekannte Vorerkrankung
 - 02.03. · Emmanuel Clifford Damas, 56, Haiti · Florence, AZ · Zahninfektion; der Bruder sagt, er durfte nicht zum Zahnarzt
 - 01.03. · Pejman Karshenas Najafabadi, 59, Iran · Natchez, MS · Herzstillstand
 - 27.02. · Alberto Gutiérrez-Reyes, 48, Mexiko · Victorville, CA · Diabetes; eine Stadträtin sagt, er habe keine Behandlung bekommen
@@ -375,7 +380,7 @@ Dazu **Daphy Michel**, Haiti, gestorben am 02.03.2026, drei Tage nach der Entlas
 - 11.10. · Hasan Ali Moh'd Saleh, 67, Jordanien · Krome, Miami · hohes Fieber, Herzstillstand
 - 04.10. · Leo Cruz-Silva, 34, Mexiko · Ste. Genevieve, MO · erhängt
 - 29.09. · Huabing Xie, 53, China · Calexico/San Diego
-- 29.09. · **Miguel Ángel García-Hernández**, 31, Mexiko · Dallas · vom Heckenschützen am ICE-Büro getroffen (24.09.)
+- 30.09. · **Miguel Ángel García-Hernández**, 31, Mexiko · Dallas · vom Heckenschützen am ICE-Büro getroffen (24.09.)
 - 24.09. · **Norlan Guzmán-Fuentes**, 37, El Salvador · Dallas · vom Heckenschützen am ICE-Büro getroffen
 - 22.09. · Ismael Ayala Uribe, 39, Mexiko · Adelanto · Abszess, Herzinfarkt; die Familie klagt wegen Vernachlässigung
 - 18.09. · Santos Reyes-Banegas, 42, Honduras · Nassau County, NY · Leberversagen nach weniger als 18 Stunden Haft

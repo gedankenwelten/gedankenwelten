@@ -74,13 +74,15 @@ Anklage gegen einen Bundesbeamten aus Operation Metro Surge
 Der zweite Schütze, Raymundo Gutierrez, ist nicht angeklagt; der Bund gab Ochoas Aussage heraus, die von Gutierrez nicht.
 Das Heimatschutzministerium nennt die Anklage *„politically motivated retaliation“*, das Justizministerium sieht die
 Zuständigkeit beim Bund und führt eine eigene Bürgerrechtsermittlung. Hürden sind die Auslieferung aus Texas (Gouverneur
-Abbott verweigerte sie im Fall Castro; seine Nachfolgerin tritt am 19.01. an) und die Verlegung vor ein Bundesgericht, wo
+Abbott unterschrieb sie im Fall Castro drei Monate lang nicht, nach eigener Darstellung, weil er prüfte, ob ein versetzter Beamter als Flüchtiger gelten könne; seine Nachfolgerin tritt am 19.01. an) und die Verlegung vor ein Bundesgericht, wo
 Ochoa Immunität geltend machen kann ([AP, 16.12.](https://apnews.com/article/immigration-minnesota-alex-pretti-shooting-ochoa-2a70a338427a301266a969fabf0edb7a)).
 Begnadigen kann der Präsident nicht, weil nach Staatsrecht angeklagt ist. Ausführlich:
 [[Koschi Politik — Anklage im Fall Alex Pretti]].
 
 *Korrektur:* In der Falltabelle unter „Muster“ stand bei Pretti „Bodycam: nein“. Laut Anklage trugen alle Beamten eine außer
 dem Schützen; die Zeile ist berichtigt.
+
+*Korrektur (18.12.):* Im Eintrag vom 17.09. und in der Fortschreibung vom 26.09. hieß es, Castro sei am 16.09. als erster Beamter aus Metro Surge in Haft gekommen. Das stimmt nicht: Agenten des Generalinspekteurs im Heimatschutzministerium hatten ihn schon am 29.05. in Texas festgenommen, dort saß er bis zum 27.08., und Gregory Morgan hatte sich am 21.05. im Hennepin County Jail gestellt ([MPR, 29.05.](https://www.mprnews.org/story/2026/05/29/ice-agent-charged-shooting-wounding-man-minneapolis-arrested-texas), [MPR, 17.09.](https://www.mprnews.org/story/2026/09/17/ice-agent-christian-castro-charged-shooting-operation-metro-surge-arrested-minneapolis), [FOX 9, 21.05.](https://www.fox9.com/news/ice-agent-charged-highway-62-gun-incident-surrenders-hennepin-county)). Beide Stellen sind berichtigt.
 
 **Deutung:** Der Befund „bisher null strafrechtliche Konsequenz“ hat seinen ersten Gegenfall bei einem Toten, elf Monate
 danach. Die Konsequenz kommt von einem Bundesstaat, nicht aus Washington, und sie stützt sich
@@ -697,7 +699,7 @@ Am **10.09.** kippte der vierte Bundesberufungsgerichtshof die No-Bond-Politik �
 Appellate-Niederlage der Regierung in derselben Frage; Richterin Keenan zog die Linie zur Internierung
 japanischstämmiger Amerikaner
 ([ACLU](https://www.aclu.org/press-releases/federal-appeals-court-rules-against-trump-mandatory-detention-policy)).
-Und am **16.09.** wurde erstmals ein ICE-Beamter wegen Metro Surge tatsächlich in Haft genommen: **Christian
+Und am **16.09.** nahm Minnesota einen ICE-Beamten aus Metro Surge fest, den Texas nicht ausgeliefert hatte: **Christian
 Castro**, der am 14.01.2026 durch eine Haustür auf einen 24-Jährigen schoss und dem FBI anschließend nach
 Anklageschrift *„six separate lies"* auftischte
 ([MPR News, 17.09.2026](https://www.mprnews.org/story/2026/09/17/ice-agent-christian-castro-charged-shooting-operation-metro-surge-arrested-minneapolis)).
@@ -709,7 +711,7 @@ Festnahmen im August bleiben die **Abschiebungen bei rund 1.200 pro Tag** — de
 Druck sich in den Haftanlagen staut, nicht am Flughafen.
 
 **Gegenbeobachtung (Pflicht):** **(1)** Die Castro-Festnahme ist ausdrücklich ein **Einzelfall**, kein
-Serienbeginn — MPR nennt sie den ersten Bundesfall überhaupt im Zusammenhang mit Metro Surge, NPR *„a rare
+Serienbeginn — MPR nennt die Bundesanklage gegen ihn die erste vor einem Bundesgericht im Zusammenhang mit Metro Surge, NPR *„a rare
 moment"*. Dagegen stehen 131 folgenlos festgenommene US-Bürger aus derselben Operation und der Umstand, dass
 Gouverneur Abbott die Auslieferung nach Minnesota monatelang blockieren konnte. **(2)** Die
 Vasquez-Perdomo-Verfügung erfüllt die registrierte Widerlegungsbedingung **nicht**: Sie betrifft die
@@ -1141,8 +1143,8 @@ Trägt er irgendwann eine eigene These mit eigener Falsifikation, wird er zur ei
    Verfahren (Martinez) lehnte die Grand Jury die Anklage ab, *trotz* widersprechender Bodycam. Sieben
    Monate nach Pretti sagt seine Familie, sie erfahre bis heute nichts über den Ermittlungsstand; das
    DOJ verweist auf Standardprotokoll.
-   *(Fortgeschrieben 26.09.2026: Seit dem 16.09. gibt es mit Christian Castro die erste Inhaftierung eines
-   Beamten — und zugleich wandert die Aufklärung nach innen: Den Schuss von Austin untersucht HSI, eine
+   *(Fortgeschrieben 26.09.2026: Seit dem 16.09. gibt es mit Christian Castro die erste Festnahme in Minnesota
+   nach dem Auslieferungsstreit — und zugleich wandert die Aufklärung nach innen: Den Schuss von Austin untersucht HSI, eine
    Abteilung von ICE, das FBI assistiert nur. Wer die Behördenversion prüft, ist damit an die Behörde
    zurückgegeben.)*
    *(Fortgeschrieben 17.12.2026: Am 15.12. erhob Hennepin County Mordanklage gegen den Border-Patrol-Agenten Jesus Ochoa
@@ -1301,6 +1303,10 @@ sich wieder schließt.
 >   aber keine der registrierten Bedingungen misst.
 
 ## Verbindungen
+
+### → [[Panorama/ICE und die Menschen|ICE und die Menschen]]
+
+Den Verlauf führt diese Spur. Das Panorama hält den Stand fest, erzählt die Menschen, die gestorben sind, und stellt die Stimmen des Bestands zu drei Fragen gegeneinander: Rechenschaft, was der Vollzug aus Beamten und Gesellschaft macht, und was dagegenhält.
 
 ### → [[Spuren/ICE-ist-die-Wuerde-des-Menschen-antastbar|ICE — ist die Würde des Menschen antastbar?]]
 

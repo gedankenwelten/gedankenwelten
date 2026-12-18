@@ -6870,3 +6870,12 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Primärquelle** | [Anklageschrift *State of Minnesota v. Jesus Ochoa*, 15.12.2026 (PDF bei KSTP)](https://kstp.com/wp-content/uploads/2026/12/MCRO_27-CR-26-32816_Complaint-Warrant_2026-12-15_20261215133043.pdf) · [Pressekonferenz Hennepin County (MPR)](https://www.youtube.com/watch?v=Mp28X8UqQaM) |
 | **Notiz** | [[Koschi Politik — Anklage im Fall Alex Pretti]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Koschi_Pretti_Anklage_Transkript.txt` |
+
+## Panorama / ICE und die Menschen (18.12.2026)
+
+| | |
+|---|---|
+| **Panorama** | [[Panorama/ICE und die Menschen]] |
+| **Grundlage** | eigene Recherche, alle Belege inline im Panorama (Gesetzestexte bei govinfo.gov, DHS-Mitteilungen, TRAC, Migration Policy Institute, The Trace, ICE Detainee Death Reporting, DHS OIG, Gerichtsakten, Lokalpresse in Minneapolis, Houston, Buffalo, Maine) |
+| **Forschung** | Kteily & Bruneau 2017, Rai u. a. 2017, Engel u. a. 2022 (DOI im Panorama); Pew Research Center zur Haltung gegenüber ICE |
+| **Angestoßen von** | [[Koschi Politik — Anklage im Fall Alex Pretti]] (Nachbesprechung) |

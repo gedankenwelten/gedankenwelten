@@ -217,6 +217,10 @@ Was die Nacht vom 31. Oktober in Deutschland bewirkt, verfolgt eine eigene Spur
 
 ## Verbindungen
 
+### → [[Panorama/ICE und die Menschen|ICE und die Menschen]]
+
+Minneapolis aus der Nähe: Dort steht unter „Was hält dagegen?“, was Nachbarschaft, Streik, Gerichte und Wahl gegen den Vollzug ausrichteten, und wo die Wirkung offen bleibt.
+
 ### → [[Panorama/Was fordert die Gen Z#Mitbestimmen?|Was fordert die Gen Z? — Mitbestimmen]]
 Der Fall, an dem dieses Panorama entstand. Dort die Frage, was die Jungen mit ihrem Protest wollen und wie viel davon
 Mitbestimmung ist; hier, ob Protest überhaupt der Weg dorthin ist.
