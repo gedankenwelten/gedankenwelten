@@ -14,7 +14,7 @@ status: offen
 konfidenz: 63%
 review-takt: 30-tage
 eroeffnet: 2026-07-06
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-20
 raetsel: "Was einer sagt, steht im Programm. Was er tut, steht im Amtsblatt."
 description: "Das GFF-Gutachten weist der AfD verfassungswidrige Ziele nach. Diese Spur beobachtet über Jahre, ob ihre Praxis das Urteil einlöst — dort, wo sie wirklich Macht hat."
 ---
@@ -42,13 +42,106 @@ description: "Das GFF-Gutachten weist der AfD verfassungswidrige Ziele nach. Die
 > wird für die Menschen etwas getan, für alle Menschen? Eine Langzeit-Spur, angelegt auf Jahre — solange
 > die AfD eine größere Rolle spielt.
 
-*Stand 13.12.2026 · unsere Einschätzung: 63 %, unverändert seit dem 08.09. · Seit dem 08.12. regiert in Sachsen-Anhalt
-die erste AfD-geführte Landesregierung, die Probe auf Ebene 4 hat begonnen · Was wir vermuten und woran wir merken, ob
+*Stand 20.12.2026 · unsere Einschätzung: 63 %, unverändert seit dem 08.09. · Seit dem 08.12. regiert in Sachsen-Anhalt
+die erste AfD-geführte Landesregierung, die Probe auf Ebene 4 hat begonnen · Nachgetragen am 20.12.: der Justizminister
+und sein Staatssekretär · Was wir vermuten und woran wir merken, ob
 wir falsch liegen, steht [[#Die These|unter dem Verlauf]].*
 
 ---
 
 ## Verlauf
+
+### 2026-12-20 — Nachtrag: der Justizminister und sein Staatssekretär (Konfidenz 63 % → 63 %)
+
+Dieser Eintrag ist kein Sweep. Er trägt nach, was der Eintrag vom 13.12. beim Kabinett übersehen hat (→ Gleichmut-Spiegel).
+
+**Beobachtung (Ebene 4, das Justizministerium; kein Befund im Sinn der Dimensionen, siehe Deutung):** Justizminister ist
+seit dem 08.12. Bennet Brämer, Rechtsanwalt aus Velten in Brandenburg, Jahrgang 1987, bis dahin Justiziar der AfD-Fraktion
+im Brandenburger Landtag ([LTO, 08.12.](https://www.lto.de/recht/nachrichten/n/afd-sachsen-anhalt-kabinett-siegmund-minister-bennet-braemer)).
+Vor der Ministerpräsidentenwahl am 08.12. war aus den Personalplänen nur bekannt, dass einer der Vorgesehenen früher in der HDJ war (Eintrag vom
+03.12.).
+Zwei Tage nach der Ernennung berichtete der *Spiegel*, Brämer sei noch Anfang der 2010er-Jahre im neonazistischen Milieu
+unterwegs gewesen. Nach seinen Recherchen zeigen Fotos ihn 2012 in Velten bei einem Aufmarsch, den die NPD organisiert hatte, in einer Gruppe von
+Kameradschaftern, und 2014 bei einer Anti-Asyl-Demonstration in Oranienburg. Zwischen 2009 und 2015 stehe sein Name in
+drei Bestelllisten von Versandhändlern der Szene, unter dem Nutzernamen „Troublemaker33“, dazu eine E-Mail-Adresse mit
+„benhead88“ ([n-tv nach dem Spiegel, 10.12.](https://www.n-tv.de/politik/AfD-Justizminister-Braemer-war-aktiver-Neonazi-id31632491.html)).
+Anlass des Aufmarschs in Velten war laut *Tagesspiegel* ein geplantes Fußballturnier, das platzte, weil ein Rugbyverein
+seinen Platz nach Hinweisen der Sicherheitsbehörden nicht vermietete ([Tagesspiegel, 11.12.](https://www.tagesspiegel.de/politik/nicht-nur-nothdurft-und-willerauch-sachsen-anhalts-justizminister-bramer-soll-neonazi-vergangenheit-haben-16396830.html)).
+
+Die *taz* fand Beiträge aus dem rechtsextremen Forum „Hatecore“, das im Dezember 2005 gehackt wurde, wodurch die
+Nachrichten öffentlich wurden. Im Jahr 2003 bietet dort ein Nutzer „Jason“ CDs von Neonazi-Bands wie „Landser“ und
+„Skrewdriver“ an und schickt einem Käufer die Daten eines Kontos auf den Namen Bennet Brämer; der Verkäufer war laut *taz*
+damals 17 Jahre alt. Ein Fotojournalist veröffentlichte am 10.12. Bilder, die Brämer am 01.09.2012 auf der Kundgebung der
+NPD-Jugend in Velten zeigen. Brämer ist seit 2018 in der AfD und im Kreisvorstand Oberhavel
+([taz, 12.12.](https://taz.de/AfD-Regierung-in-Sachsen-Anhalt/!6238039/)). Am 15.12. berichteten auch *Spiegel* und *Welt*
+über Brämers Beiträge in Foren der Szene; der *Spiegel* zeigt ein Foto, das Brämer 2004 auf einer rechtsextremen Demonstration in
+Neubrandenburg zeigen soll. Beide Texte stehen hinter einer Bezahlschranke, gelesen haben wir nur Vorspann und Bildzeile
+([Spiegel](https://www.spiegel.de/politik/deutschland/afd-in-sachsen-anhalt-traeumte-siegmunds-justizminister-einst-vom-nationalen-sozialismus-a-cf37190a-4ec4-44c1-8338-5a3cea6d13af);
+[Welt](https://www.welt.de/politik/deutschland/plus6b206c29f68742fe093ef594/afd-regierung-in-sachsen-anhalt-illegal-ist-mein-lieblingswort-vom-neonazi-aufmarsch-ins-justizminister-amt.html)).
+
+**Was Brämer dazu sagt.** Dem *Spiegel* ließ er über eine Kanzlei antworten. Der Aufmarsch 2012 sei eine
+*„Demonstration wegen eines abgesagten Fußballspiels“* gewesen, die Demonstration 2014 ein *„Spaziergang“*. Er distanziere
+sich *„(selbstverständlich) von extremistischen und/oder totalitären Ideologien“*. E-Mail-Adressen wie die genannte, seit
+2015 nicht mehr genutzt, würde er *„aus heutiger Sicht weder anlegen noch nutzen“*, und die Versandhändler verkauften
+nicht ausschließlich illegale Ware (n-tv, ebd.). Der *taz* antwortete sein Anwalt, Brämer sei zur Zeit der Forenbeiträge
+minderjährig oder heranwachsend gewesen. Die Beiträge könne er wegen der langen Zeit und möglicher Bearbeitungen durch die
+Hacker nicht nachvollziehen. Er nehme für sich in Anspruch, seit seiner Jugend eine persönliche und politische Entwicklung
+durchlaufen zu haben und nicht nur an seiner Jugend gemessen zu werden; vor der AfD sei er in der CDU und in einer
+Gewerkschaft gewesen. Er distanziere sich *„ausdrücklich von jedweden extremistischen und totalitären Ideologien und
+steht uneingeschränkt auf dem Boden der freiheitlichen demokratischen Grundordnung“*. Die *taz* hält dagegen, dass die
+vom *Spiegel* genannten Daten bis 2015 reichen, als Brämer in seinen Zwanzigern war (taz, ebd.).
+
+**Der Staatssekretär.** Mike Ulbricht war Richter am Landgericht Dresden und Staatsanwalt mit dem Schwerpunkt
+organisierte Kriminalität. Er war in der CDU und ist laut der *Jungen Freiheit* 2015 ausgetreten
+([SWP, 08.12.](https://www.swp.de/politik/machtwechsel-in-sachsen-anhalt-ingenieurin-cdu-politiker-diplomat-die-staatssekretaere-der-afd-79833976.html)).
+Im November 2025 hielt er in Baden-Baden auf einer Fortbildung, zu der der Anwalt Dubravko Mandic eingeladen hatte, einen
+Vortrag über „Volksverhetzung und Meinungsfreiheit“. Fotos zeigen ihn dort im kleinen Kreis mit Martin Kohlmann und
+Michael Brück von den rechtsextremen „Freien Sachsen“ und Matthias Bauerfeind von der neonazistischen Partei „III. Weg“.
+Ein Disziplinarverfahren soll gegen ihn eröffnet worden sein. Schon 2022 soll er nach Berichten von *Sächsischer Zeitung*
+und *Junger Freiheit* versucht haben, sich beurlauben zu lassen, um die AfD-Fraktion im Sächsischen Landtag juristisch zu
+beraten; das Justizministerium lehnte ab, er klagte und sprach von *„politischer Willkür“*, was ein weiteres
+Disziplinarverfahren nach sich gezogen haben soll ([taz, 10.05.](https://taz.de/Vortrag-vor-Neonazis/!6176360/), dort noch als „Mike U.“, mit vollem Namen in der
+taz vom 12.12.). Der *Sächsischen Zeitung* sagte Ulbricht, niemand der Anwesenden habe sich als Rechtsextremist zu
+erkennen gegeben, auf der Website des Einladenden habe er *„nichts Ehrenrühriges feststellen können“*. Er folge
+*„grundsätzlich jeder Einladung“*, über seine wissenschaftliche Arbeit zu sprechen, und habe als Wissenschaftler
+gesprochen, nicht als Staatsanwalt. Die *taz* schreibt, die Unterlagen der Veranstaltung hätten seinen Vortrag mit der
+Amtsbezeichnung beworben (taz, 10.05.).
+
+**Was die beiden Ämter können.** Als Minister musste Brämer keine Sicherheitsüberprüfung durchlaufen. Er beruft Richter
+und ist gegenüber den Staatsanwaltschaften weisungsbefugt (taz, 12.12.). Sachsen-Anhalt hat keinen Richterwahlausschuss;
+Neueinstellungen von Richtern liegen laut Deutschem Anwaltverein weitgehend beim Justizministerium, und die Richterräte
+haben dabei kein Vetorecht ([LTO, 11.12.](https://www.lto.de/recht/nachrichten/n/sachsen-anhalt-afd-jusitzminister-braemer-dav-brak-drb-richterbund)).
+
+**Wie andere reagieren.** Der Deutsche Anwaltverein sagt: *„Ein solcher Justizminister allein wird den Rechtsstaat nicht
+auf einen Schlag aushebeln können, aber er hat an vielen Stellen Einflussmöglichkeiten.“* Die Bundesrechtsanwaltskammer
+will einzelne Personalien nicht bewerten, aber alle Entwicklungen im Land genau verfolgen; der Richterbund fordert, die
+Weisungsbefugnis des Justizministers *„für konkrete Strafverfahren“* zu streichen *„oder zumindest eng auf eine
+Rechtsfehlerkontrolle“* zu beschränken (LTO, ebd.). Eva von Angern (Linke), Vorsitzende des Rechtsausschusses im
+Landtag, sagt, der Minister müsse sich in der Sitzung am 13. Januar zu *„schwerwiegenden Vorwürfen“* äußern
+([Volksstimme, 17.12.](https://www.volksstimme.de/sachsen-anhalt/so-reagieren-landespolitiker-auf-die-vergangenheit-des-neuen-justizministers-von-sachsen-anhalt-4375976)).
+Eine Stellungnahme Siegmunds zu Brämer haben wir nicht gefunden; Anfragen des *Tagesspiegels* an die Staatskanzlei
+blieben unbeantwortet (Tagesspiegel, ebd.). Siegmund sprach zuletzt von einem Regierungsteam aus *„vielen guten Leuten“* (taz,
+12.12.). NPD und HDJ stehen auf der Unvereinbarkeitsliste der AfD; *„dies gilt aber nur auf dem Papier“*, so die Einordnung der
+*taz* (taz, 12.12.).
+
+**Deutung:** Wir lesen Dimension C wie am 13.12.: Minister und Staatssekretäre sind politische Ämter, darum ist das eine
+Beobachtung über Menschen und kein Befund. Aber das Justizministerium ist der Ort, an dem sich Dimension C zuerst zeigen
+würde, denn hier hängen zwei Dinge an einer Unterschrift: Weisungen an Staatsanwaltschaften in einzelnen Verfahren und die
+Auswahl von Richtern, in einem Land ohne Richterwahlausschuss. Was die AfD dazu vorher gesagt hat, zieht in beide
+Richtungen. Dem Richterbund antwortete sie vor der Wahl, das Weisungsrecht solle *„zumindest zur Korrektur der in den
+letzten Jahrzehnten aufgestauten Schieflagen und Doppelstandards mittelfristig beibehalten werden“*
+([AfD Sachsen-Anhalt, Wahlprüfsteine des Richterbunds](https://www.richterbund-sachsen-anhalt.de/fileadmin/Sachsen-Anhalt/Dokumente/AFD_Wahlpruefsteine.pdf)).
+Worauf die nächsten Reviews darum schauen: ob eine Weisung in einem einzelnen Strafverfahren bekannt wird, wer in
+Gerichte und Staatsanwaltschaften eingestellt oder befördert wird und ob die Richtervertretungen dabei mitreden, und was
+Brämer am 13. Januar im Rechtsausschuss sagt. Bisher ist uns keine Weisung und keine Personalentscheidung in der Justiz
+bekannt. Die Konfidenz bleibt bei 63 %.
+
+**Gegenbeobachtung (Pflicht):** Was Brämer vorgehalten wird, liegt elf bis dreiundzwanzig Jahre zurück, die ersten
+Forenbeiträge stammen nach der *taz* aus seiner Jugend, er sagt, er könne sie nicht nachvollziehen, und er distanziert sich schriftlich von extremistischen Ideologien. Ulbricht
+sagt, in Baden-Baden habe sich niemand als Rechtsextremist zu erkennen gegeben. In derselben Antwort an den Richterbund schrieb die AfD: *„Wir stehen
+einer wirksamen Beteiligung der Richter- und Staatsanwaltsvertretungen bei Personalentscheidungen positiv gegenüber.“*
+(ebd.) Wird diese Zusage eingelöst, spricht das gegen die These. Und eine belastete Vergangenheit sagt noch nicht, wie
+jemand ein Amt führt. Das zeigt erst die Praxis, und die misst diese Spur.
 
 ### 2026-12-13 — Siegmund ist gewählt: die ersten fünf Tage (Konfidenz 63 % → 63 %)
 
@@ -700,6 +793,16 @@ was davon in ein Verfahren eintritt. Amtsblätter und Plenarprotokolle lesen wir
 > Wahlabends, korrigiert ist es mit Datum. Das Amtsblatt aus Sonneberg fehlte diesmal ganz, es ist seit September
 > keines erschienen. Was dort entschieden wurde, bleibt bis zum nächsten Sweep eine Lücke.
 
+> [!question] Nachtrag 20.12.2026 — was der Sweep vom 13.12. nicht sah
+> Brämers Vergangenheit stand seit dem 10.12. in der Presse, und der LTO-Artikel, den der Eintrag vom 13.12. für den
+> Richterbund zitiert, nennt sie schon im Vorspann. Der Eintrag nannte Nothdurft und Willer und sah den Justizminister
+> nicht. Die Suche folgte dem Personal, das vor der Wahl bekannt war; was erst nach der Ernennung herauskam, fiel durch.
+> Aufmerksam wurden wir durch ein Video von Stephan Bartunek vom 18.12., nicht durch den eigenen Sweep. Seine Angaben sind
+> hier nicht übernommen, alles im Nachtrag ist an den Zeitungen selbst gelesen. Die Versuchung diesmal: Drei Männer mit einer
+> Vergangenheit in der Szene und ein Staatssekretär, der vor Rechtsextremen vortrug, in derselben Regierung: Das fühlt
+> sich an, als addierte es sich zu einem Befund. Sie tun es nicht, solange keiner
+> von ihnen etwas gegen andere tut. Zu zählen, wer regiert, ist leichter, als zu warten, was er tut.
+
 ## Muster — der Vergleich mit dem autoritären Playbook
 
 Die Spur dokumentiert nicht im luftleeren Raum. Die Autokratisierungs-Forschung hat an Ungarn, Polen,
@@ -854,6 +957,14 @@ Frauke Brosius-Gersdorf verteidigt den Ausschluss eines Landes aus dem Informati
 - [tagesschau, 09.12.2026 — Woher kamen die Stimmen?](https://www.tagesschau.de/inland/wahl-siegmund-ministerpraesident-stimmen-100.html) · [MDR — Siegmunds Kabinett](https://www.mdr.de/nachrichten/sachsen-anhalt/landespolitik/afd-landesregierung-ministerpraesident-minister,siegmunds-kabinett-akt-100.html) · [ZDF — das Kabinett](https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-afd-regierung-kabinett-100.html) · [MDR, 11.12.2026 — Akten, Haushaltssperre, Rundfunk](https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/afd-siegmund-buettner-verfassungsschutz-haushaltssperre,pressekonferenz-regierung-akt-100.html)
 - [tagesschau/NDR/WDR — V-Leute in Sachsen-Anhalt: Operation Quellenschutz](https://www.tagesschau.de/investigativ/ndr-wdr/sachsen-anhalt-afd-verfassungsschutz-100.html)
 - [Volksstimme/dpa, 12.10.2026 — Thüringer Verfassungsrichter gesucht](https://www.volksstimme.de/panorama/verfassungsrichter-gesucht-afd-fehlt-kandidat-4337410) · [taz, 16.11.2026 — Behnel und die Förderliste](https://taz.de/Exklusiv-CDU-Staatssekretaer-Behnel-strich-persoenlich-Projekt-von-der-Foerderliste/!6230619/)
+
+**Nachtrag 20.12.2026 (Justizministerium):**
+
+- [taz, 12.12.2026 — Vom Neonazi zum Justizminister](https://taz.de/AfD-Regierung-in-Sachsen-Anhalt/!6238039/) — Hatecore-Forum, Velten 2012, Antwort des Anwalts, Ulbricht als Staatssekretär · [taz, 10.05.2026 — Staatsanwalt auf Abwegen](https://taz.de/Vortrag-vor-Neonazis/!6176360/) — der Vortrag in Baden-Baden
+- [n-tv nach dem Spiegel, 10.12.2026](https://www.n-tv.de/politik/AfD-Justizminister-Braemer-war-aktiver-Neonazi-id31632491.html) · [Tagesspiegel, 11.12.2026](https://www.tagesspiegel.de/politik/nicht-nur-nothdurft-und-willerauch-sachsen-anhalts-justizminister-bramer-soll-neonazi-vergangenheit-haben-16396830.html) — Velten 2012, Oranienburg 2014, Bestelllisten, Antwort der Kanzlei
+- [Spiegel, 15.12.2026](https://www.spiegel.de/politik/deutschland/afd-in-sachsen-anhalt-traeumte-siegmunds-justizminister-einst-vom-nationalen-sozialismus-a-cf37190a-4ec4-44c1-8338-5a3cea6d13af) · [Welt, 15.12.2026](https://www.welt.de/politik/deutschland/plus6b206c29f68742fe093ef594/afd-regierung-in-sachsen-anhalt-illegal-ist-mein-lieblingswort-vom-neonazi-aufmarsch-ins-justizminister-amt.html) — beide hinter der Bezahlschranke, nur Vorspann gelesen
+- [LTO, 08.12.2026 — das Kabinett](https://www.lto.de/recht/nachrichten/n/afd-sachsen-anhalt-kabinett-siegmund-minister-bennet-braemer) · [LTO, 11.12.2026 — Juristische Verbände in Sorge](https://www.lto.de/recht/nachrichten/n/sachsen-anhalt-afd-jusitzminister-braemer-dav-brak-drb-richterbund) · [SWP, 08.12.2026 — die Staatssekretäre](https://www.swp.de/politik/machtwechsel-in-sachsen-anhalt-ingenieurin-cdu-politiker-diplomat-die-staatssekretaere-der-afd-79833976.html)
+- [AfD Sachsen-Anhalt — Antworten auf die Wahlprüfsteine des Richterbunds](https://www.richterbund-sachsen-anhalt.de/fileadmin/Sachsen-Anhalt/Dokumente/AFD_Wahlpruefsteine.pdf) (am PDF gelesen) · [Volksstimme, 17.12.2026 — Rechtsausschuss am 13. Januar](https://www.volksstimme.de/sachsen-anhalt/so-reagieren-landespolitiker-auf-die-vergangenheit-des-neuen-justizministers-von-sachsen-anhalt-4375976)
 
 > [!note] Für den nächsten Sweep (Takt 30 Tage, also ~08.10.2026)
 > Vier Termine stehen fest im Kalender, alle vier können die Konfidenz bewegen:

@@ -65,6 +65,8 @@ Am Nachmittag stellte er sein Kabinett vor, acht Männer ([Landtag](https://www.
 | Landesentwicklung, Energie und Digitales | René Meiß |
 | Landwirtschaft und Umwelt | Michael Beleites |
 
+Nach der Ernennung berichteten *Spiegel* und *taz*, Justizminister Bennet Brämer sei bis 2015 in der Neonazi-Szene aktiv gewesen; er distanziert sich über seinen Anwalt von extremistischen Ideologien ([taz, 12.12.](https://taz.de/AfD-Regierung-in-Sachsen-Anhalt/!6238039/)). Was belegt ist, was Brämer sagt und was über seinen Staatssekretär Mike Ulbricht bekannt ist, steht im Nachtrag vom 20.12. in unserer [[Spuren/AfD-an-der-Macht-die-Probe-auf-das-Gutachten|Spur]].
+
 Zum Finanzstaatssekretär ernannte er den Thüringer CDU-Politiker Mike Mohring; der CDU-Bundesvorstand beschloss noch am Abend einstimmig ein Ausschlussverfahren ([tagesschau-Liveblog, 16:45 und 21:26 Uhr](https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html)). Bundespräsident Steinmeier verzichtete in seinem Schreiben auf eine Gratulation und erinnerte Siegmund an die Treue zur Verfassung und zum Grundgesetz; Merz gratulierte und nannte die Wahl zugleich „eine Zäsur in der Geschichte unseres Landes“ (ebd., 18:34, 20:31 und 22:23 Uhr). Als erstes großes Thema nannte Siegmund im *ARD-Brennpunkt* die Migration: Seine Regierung werde „die Ausreichung von Sozialleistungen“ neu ordnen und beenden, „dass hier Menschen alimentiert werden, die unser Rechtssystem ausnutzen, die straffällig sind“ (ebd., 20:50 Uhr).
 
 ---
