@@ -55,8 +55,8 @@
   },
   {
    "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-   "leser": 28,
-   "aufrufe": 32
+   "leser": 29,
+   "aufrufe": 33
   },
   {
    "pfad": "/DenkerVita/Kalayo",
@@ -84,11 +84,6 @@
    "aufrufe": 22
   },
   {
-   "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
-   "leser": 15,
-   "aufrufe": 16
-  },
-  {
    "pfad": "/Geistesblitz/Christian-Bauckhage-Schon-wieder-Dekaden-vergangen",
    "leser": 14,
    "aufrufe": 20
@@ -102,6 +97,11 @@
    "pfad": "/DenkerVita/Christian-Bauckhage",
    "leser": 14,
    "aufrufe": 16
+  },
+  {
+   "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
+   "leser": 14,
+   "aufrufe": 14
   },
   {
    "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
@@ -335,8 +335,8 @@
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-     "leser": 10,
-     "aufrufe": 14
+     "leser": 11,
+     "aufrufe": 15
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
@@ -349,14 +349,14 @@
      "aufrufe": 10
     },
     {
-     "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
+     "pfad": "/Denker/Platon-Das-Höhlengleichnis",
      "leser": 8,
      "aufrufe": 9
     },
     {
-     "pfad": "/Denker/Platon-Das-Höhlengleichnis",
-     "leser": 8,
-     "aufrufe": 9
+     "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
+     "leser": 7,
+     "aufrufe": 8
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
@@ -665,8 +665,8 @@
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-     "leser": 28,
-     "aufrufe": 32
+     "leser": 29,
+     "aufrufe": 33
     },
     {
      "pfad": "/DenkerVita/Kalayo",
@@ -694,11 +694,6 @@
      "aufrufe": 22
     },
     {
-     "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
-     "leser": 15,
-     "aufrufe": 16
-    },
-    {
      "pfad": "/Geistesblitz/Christian-Bauckhage-Schon-wieder-Dekaden-vergangen",
      "leser": 14,
      "aufrufe": 20
@@ -712,6 +707,11 @@
      "pfad": "/DenkerVita/Christian-Bauckhage",
      "leser": 14,
      "aufrufe": 16
+    },
+    {
+     "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
+     "leser": 14,
+     "aufrufe": 14
     },
     {
      "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
@@ -965,8 +965,8 @@
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-     "leser": 91,
-     "aufrufe": 102
+     "leser": 92,
+     "aufrufe": 103
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -1270,8 +1270,8 @@
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-     "leser": 91,
-     "aufrufe": 102
+     "leser": 92,
+     "aufrufe": 103
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -1575,8 +1575,8 @@
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-     "leser": 20,
-     "aufrufe": 20
+     "leser": 21,
+     "aufrufe": 21
     },
     {
      "pfad": "/DenkerVita/Byung-Chul-Han",

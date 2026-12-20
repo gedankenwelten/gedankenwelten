@@ -160,7 +160,7 @@ Armut als Lage, die Menschen hineinzwingt: Weltweit ist Kinderarbeit vor allem e
 Malalas hellste analytische Passage — der Rückschritt bei Mädchenbildung entsteht nicht durch einen bösen Beschluss, sondern durch die unscheinbare Umschichtung knapper Mittel, eine gestrichene Budgetzeile — teilt Butterwegges Grundgeste: Not ist kein Naturzustand, sondern hergestellt, ein politisches Produkt. Beide argumentieren mit Mechanismus statt Moral, nur auf verschiedenen Kontinenten.
 
 ### → [[phoenix-Runde — Rentenreform Wer gewinnt wer verliert]]
-Butterwegges struktureller Armutsbegriff ist der Resonanzboden für die phoenix-Runde, in der bis zu 600.000 Haushalte ihre Grundsicherung aus Scham und Komplexität nicht abrufen.
+Die Rentenrunde zeigt die Unterseite, von der Butterwegge spricht, an einer Stelle, die er selbst nicht behandelt: Sarah Vollath (Linke) nennt Schätzungen, nach denen bis zu 600.000 Haushalte ihren Anspruch auf Grundsicherung nicht wahrnehmen, und sieht den Grund in Scham und Komplexität. Ihr Satz, Deutschland definiere den Wert von Menschen über Leistung und Arbeit, trifft sich mit Butterwegges Kritik am falschen Leistungsbegriff; die Brücke schlagen wir.
 
 ### → [[Zeitgeist/NANO Talk - Eliten Machtmissbrauch und Verantwortung]]
 
