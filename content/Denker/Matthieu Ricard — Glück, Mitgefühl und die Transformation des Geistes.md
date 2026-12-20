@@ -588,6 +588,10 @@ Fred von Allmen erzählt Ricards Warnung aus der Mitte der westlichen Meditation
 
 Ricards blauer Himmel hinter den Wolken heißt bei dem Zen-Lehrer Henry Shukman „ursprüngliche Liebe“: etwas, das schon da ist und entdeckt werden will. Scobels Einwand, Achtsamkeit diene oft der Leistung, nennt Shukman berechtigt; seine eigene App hält er trotzdem für einen Gewinn.
 
+### → [[Geistesblitz/Ulrich Ott — Meditation und das Ich#Buch, Programm und Geld|Ulrich Ott — Meditation und das Ich]]
+
+Der Meditationsforscher Ulrich Ott ordnet Vipassana, Zen, Dzogchen und Mahamudra als „Mosaiksteine“ drei Stufen zu und setzt Dankbarkeit und Liebe auf die dritte. Von der rechten Gesinnung, die Ricard von Anfang an verlangt, ist im Gespräch nicht die Rede.
+
 ---
 
 ## Weiterdenken

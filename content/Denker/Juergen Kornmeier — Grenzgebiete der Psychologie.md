@@ -406,6 +406,9 @@ Wilholt begründet philosophisch, was Kornmeier mit der Dolly-Anekdote erzählt:
 
 Was Gehirnchips 2026 wirklich lesen: eine mühsam antrainierte Absicht bei einem Menschen, der mitmacht, kein Erleben. Kornmeiers „Bildzeitungsforschung“ trifft das Versprechen — Iencas Sorge um Gehirndaten trifft sie nicht, denn für Überwachung reichen Absichten.
 
+### → [[Geistesblitz/Ulrich Ott — Meditation und das Ich#Was die Wissenschaft noch nicht fasst|Ulrich Ott — Meditation und das Ich]]
+
+Ulrich Ott ist seit 2005 am IGPP angestellt und erforscht Meditation, ihre Risiken und veränderte Bewusstseinszustände. Am Ende seines Gesprächs mit Scobel spricht er über Telepathie, terminale Geistesklarheit und eigene Erlebnisse und bestimmt Wissenschaft ähnlich wie Kornmeiers „halte aber alles für möglich“. Die Bilanz, dass die Effekte nicht überzeugen, nennt er dabei nicht.
 
 ---
 

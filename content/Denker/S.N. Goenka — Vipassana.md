@@ -510,6 +510,10 @@ Der Gegenpol aus dem eigenen Haus des Buddha: Ambedkars Navayana-Buddha „geht 
 
 Goenkas „Raststätte auf halbem Wege“ hat im Zen eine Verwandte: Der Zen-Lehrer Henry Shukman nennt die Versenkung eine Herberge, die die Mühe hundertfach wert ist, aber nicht das Erwachen. Das Erwachen legt er auf eine zweite Spur, die sich nicht entwickeln lässt, weil sie immer schon da war; einen solchen zweiten Weg kennt Goenkas Technik nicht.
 
+### → [[Geistesblitz/Ulrich Ott — Meditation und das Ich#Selbsttherapie und der Keller|Ulrich Ott — Meditation und das Ich]]
+
+Der Meditationsforscher Ulrich Ott warnt davor, ohne Vorbereitung gleich in ein zehntägiges Vipassana-Retreat zu gehen, dann gehe „die Büchse der Pandora“ auf. Hier ist genau dieser Kurs der Einstieg. Was beim stillen Sitzen hochkommt, beschreiben beide ähnlich: Ott spricht von einer Selbstreinigung „wie beim Fasten“, hier steigt der Schmutz vom Grund auf.
+
 ---
 
 ## Weiterdenken

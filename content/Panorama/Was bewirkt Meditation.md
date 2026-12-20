@@ -2,7 +2,7 @@
 title: "Was bewirkt Meditation, und woran messen wir das?"
 date: 2026-11-03
 erstellt: 2026-11-03
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-20
 description: "Der Scanner fand weniger, als versprochen wurde, das Verhalten mehr, als man dachte, und die Nebenwirkungen kamen spät zur Sprache. Drei offene Fragen zur Meditation und zu dem, was sich an ihr messen lässt."
 raetsel: "Der Scanner fand nichts. Die Nachbarn sagen, er sei freundlicher geworden."
 panorama-art: wachsend
@@ -54,6 +54,8 @@ Darum zählen die Experimente mehr, und dort kippt das Bild. Eine kleine Studie 
 
 Und wo das Gehirn sich verändert, tut es nicht immer, was man erwartet. Bei erfahrenen Mitgefühlsmeditierenden reagierte das Gehirn während der Übung auf eingespielte Laute stärker als bei Anfängern, die Insula besonders auf Laute der Not, und auch die Amygdala war aktiver, nicht ruhiger ([Lutz u. a. 2008](https://doi.org/10.1371/journal.pone.0001897)). Erfahrene Zen-Meditierende verarbeiteten Hitzeschmerz eher stärker in den Regionen für die Empfindung, aber schwächer in denen für Bewertung ([Grant u. a. 2010](https://doi.org/10.1016/j.pain.2010.10.006), Querschnitt). Das passt zu dem, was die Traditionen beschreiben, und es passt schlecht zu dem Bild vom Gehirn, das durch Meditation ruhiger und unempfindlicher wird.
 
+Mit den Psychedelika kam ein zweiter Vergleich ins Spiel. Psilocybin bringt die Verbindungen im Gehirn massiv durcheinander, am stärksten im Ruhenetzwerk, das mit dem Selbst und dem Abschweifen in Vergangenheit und Zukunft in Verbindung gebracht wird, und wie stark, hängt eng am Erleben ([Siegel u. a. 2024](https://doi.org/10.1038/s41586-024-07624-5), Präzisionsbildgebung). Meditation tut nicht dasselbe in sanfter Form. Achtsamkeitstraining band über zwölf Studien hinweg den Knoten des Ruhenetzwerks im hinteren Cingulum enger an das Salienznetzwerk, mit kleinem Effekt ([Rahrig u. a. 2022](https://doi.org/10.1038/s41598-022-15195-6), Meta-Analyse). Und als man Psilocybin, LSD, Hypnose und Meditation an vier Gruppen mit derselben Messung verglich, veränderte sich kein Netzwerk in allen vier ([Moujaes u. a. 2023](https://doi.org/10.1016/j.bpsc.2023.07.003)).
+
 Forschende aus dem Feld haben aus alldem eine Warnung gemacht: unklare Begriffe, schwache Vergleichsgruppen, überdehnte Bildgebung und eine Öffentlichkeit, die aus einem Hirnscan schnell eine Wirkung macht ([Van Dam u. a. 2018](https://doi.org/10.1177/1745691617709589)). Davidson selbst schreibt, dass sich Meditation kaum verblinden lässt: Wer meditiert, weiß, dass er meditiert ([Davidson & Kaszniak 2015](https://doi.org/10.1037/a0039512)).
 
 **Die Stimmen**
@@ -65,6 +67,7 @@ Forschende aus dem Feld haben aus alldem eine Warnung gemacht: unklare Begriffe,
 - **[[Rebecca Boehme — So trickst du dein Gehirn aus#Zwischen Reiz und Reaktion — Freiheit als trainierbare Fähigkeit|Rebecca Böhme]]:** Der Präfrontalkortex ist langsamer als die automatische Reaktion; den Raum dazwischen hat man nicht einfach, man muss ihn sich über Monate und Jahre schaffen.
 - **[[Tania Singer — Das Training des sozialen Gehirns#Ein Fitnessstudio für den Geist|Tania Singer]]:** Nach neun Monaten wurde bei Erwachsenen, deren graue Substanz laut Lehrbuch nur noch schrumpft, die Hirnrinde dicker, je nach Übung an anderer Stelle, „Millimeter, aber messbar“.
 - **[[ARTE 42 — Koennen wir uns aendern#Kann man sich gezielt ändern? Neuroplastizität und die CHILL-Studie|ARTE 42]]:** Persönlichkeit lässt sich durch Übung verschieben; in einer Zürcher App-Studie sank der Neurotizismus nach sechs Wochen.
+- **[[Ulrich Ott — Meditation und das Ich#Die Wippe im Kopf|Ulrich Ott]]:** Ruhe- und Aufmerksamkeitsnetzwerk stehen wie auf einer Wippe; unter Psilocybin bricht das Ruhenetzwerk zusammen, und in der nondualen Meditation höre die Wippe auf. Die Studie, auf die er sich stützt, fand dort nur ein schwächeres Gegeneinander.
 
 > [!question] Die Reibung
 > Ricard sagt, wenige Wochen genügen, Kral findet nach acht Wochen nichts, Valk nach neun Monaten etwas. Und wo sich etwas ändert, wird die Amygdala empfindlicher, nicht ruhiger. *Wenn das Gehirn der Geübten mehr fühlt statt weniger — haben wir dann jahrelang nach dem falschen Zeichen gesucht, nach Ruhe, wo es um Offenheit ging?*
@@ -110,6 +113,8 @@ Wer genauer fragt, findet mehr. In einer repräsentativen Befragung in den USA, 
 
 Ein Befund betrifft die Vipassana-Tradition unmittelbar. Unter 1.232 regelmäßig Meditierenden berichtete ein Viertel von besonders unangenehmen Erfahrungen, und häufiger, wer ausschließlich einsichtsorientiert meditierte, etwa Vipassana, und wer schon einmal ein Retreat besucht hatte ([Schlosser u. a. 2019](https://doi.org/10.1371/journal.pone.0216643), Querschnitt). Bei gefährdeten Jugendlichen in der Schulstudie lagen die Werte nach dem Training leicht schlechter ([Montero-Marín u. a. 2022](https://doi.org/10.1136/ebmental-2022-300439)). Was eine schwierige Erfahrung bedeutet, hängt dabei stark an der Deutung: Interviews mit westlichen Buddhisten und ihren Lehrern ergaben 59 Arten solcher Erfahrungen, von Lichterscheinungen bis zum Verlust des Ich-Gefühls, und dieselbe Erfahrung war für den einen ein Fortschritt und für den anderen eine Krise ([Lindahl u. a. 2017](https://doi.org/10.1371/journal.pone.0176239)). Die Traditionen kennen solche Zustände seit langem und haben Lehrer dafür. Ein Kurs per App hat keinen.
 
+Eine größere Befragung von 1.370 regelmäßig Meditierenden fand gut ein Fünftel mit besonders unangenehmen Erfahrungen, häufiger bei einer psychischen Vorerkrankung ([Pauly u. a. 2021](https://doi.org/10.1192/bjo.2021.1066), Querschnitt) und, nach der Zusammenfassung des Meditationsforschers Ulrich Ott, nach Retreats ([Ott, Tremmel & von Hohnhorst 2024](https://igpp.de/wp-content/uploads/2026/07/Ott_Hohnhorst_Tremmel_ZBW_2_2024.pdf)). Eine präregistrierte Studie stellt das Retreat selbst auf die Probe: Zwei Wochen nach sechs Tagen Einsichtsmeditation ging es 89 Teilnehmenden besser als 46 vergleichbaren Menschen ohne Retreat, und eine deutliche Verschlechterung war unter ihnen nicht häufiger, auch nicht bei Vorbelasteten ([Hadash u. a. 2026](https://doi.org/10.1080/16506073.2026.2656720), ohne Zufallszuteilung). Dass Vorbereitung und Aufklärung Krisen verringern, empfehlen die Übersichten, geprüft hat es noch niemand ([Matko & Van Dam 2025](https://doi.org/10.1016/j.copsyc.2025.102197), Übersicht). Am deutlichsten zeigt sich die Begleitung: Eine erreichbare, psychologisch geschulte Lehrperson half, Formelantworten und Schuldzuweisung schadeten ([Canby u. a. 2025](https://doi.org/10.1080/14639947.2025.2485677), 68 Praktizierende).
+
 Und es gibt einen zweiten Schaden, den keine Studie misst: den an der Absicht. Wer Achtsamkeit nur übt, um mehr zu leisten, bekommt eine Technik ohne die Frage, wofür. Und wo ein Lehrer als Meister über allem steht, kann aus der Hingabe Missbrauch werden.
 
 **Die Stimmen**
@@ -121,6 +126,7 @@ Und es gibt einen zweiten Schaden, den keine Studie misst: den an der Absicht. W
 - **[[Simone Weil — Aufmerksamkeit, die seltenste Grosszuegigkeit#Dekreation: porös werden, nicht verschwinden|Mae Bengert]]** (bei Simone Weil): Das Ich soll porös werden, nicht verschwinden, „sonst würde man nur noch psychotisch durch die Gegend laufen“.
 - **[[Shi Heng Yi — Aufloesung der Identitaet#Die Enthüllung — der Bruch mit dem „Vater"|Shi Heng Yi]]:** Er hat erlebt, wie im eigenen Tempel „Gehorsam, Hierarchie, Loyalität, Geheimhaltung“ zu Werkzeugen des Missbrauchs wurden; seine Lehre daraus ist die Absage an den Guru.
 - **[[Matthieu Ricard — Glück, Mitgefühl und die Transformation des Geistes#Achtsamkeit ohne rechte Gesinnung ist leer — oder gefährlich|Matthieu Ricard]]:** Der achtsame Söldner ist ganz bei sich, kontrolliert seine Gefühle und urteilt nicht, und tötet alle.
+- **[[Ulrich Ott — Meditation und das Ich#Selbsttherapie und der Keller|Ulrich Ott]]:** Was hochkommt, passiert sowieso; wer ohne Vorbereitung gleich in ein zehntägiges Vipassana-Retreat geht, öffnet die Büchse der Pandora. Erst Selbstregulation lernen, dann den Keller aufräumen.
 
 <details><summary>Weitere Stimmen (1)</summary>
 
@@ -141,6 +147,7 @@ Und es gibt einen zweiten Schaden, den keine Studie misst: den an der Absicht. W
 | 03.11.2026 | [[Matthieu Ricard — Glück, Mitgefühl und die Transformation des Geistes#Was misst die Hirnforschung an Meditierenden wirklich?|Matthieu Ricard — Glück, Mitgefühl und die Transformation des Geistes]] | Was das Gehirn zeigt: Gamma (Lutz 2004), Amygdala (Hölzel 2010 gegen Kral 2022, Lutz 2008), die Warnung des Feldes (Van Dam 2018, Davidson & Kaszniak 2015) · Was sich ändert: Mitgefühl im Geldspiel (Weng 2013), Entzündung (Pace 2009) |
 | 10.11.2026 | [[Tania Singer — Das Training des sozialen Gehirns#Nachbesprechung|Tania Singer — Das Training des sozialen Gehirns]] | Was sich ändert: Mitgefühl und Helfen gegen aktive Kontrollen (Luberto 2018), Placebo-Kontrolle beim Spenden (Ashar 2016), Achtsamkeit hilft, gibt aber nicht (Berry 2020), Dyade offen und unverblindet (Kok & Singer 2017); Gehirn: nur die vordere Insel beständig (Pernet 2021) |
 | 15.12.2026 | [[Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich#Kein Ich oder ein größeres?\|Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich]] | Was sich ändert: das Ich (Gebauer 2018, Wiederholung Vaughan-Johnston 2021, Ganster 2025) |
+| 20.12.2026 | [[Ulrich Ott — Meditation und das Ich#Nachbesprechung\|Ulrich Ott — Meditation und das Ich]] | Was das Gehirn zeigt: Psilocybin und das Ruhenetzwerk (Siegel 2024), Training bindet ein statt abschalten (Rahrig 2022), Substanz und Übung getrennt (Moujaes 2023) · Wem es schadet: Retreats (Pauly 2021, Hadash 2026), Vorbereitung ungeprüft (Matko & Van Dam 2025), Begleitung (Canby 2025) |
 
 Beim Anlegen am 03.11.2026 kamen hinzu: Fox 2014, Valk 2017, Goyal 2014, Galante 2021, Hoge 2022, Kuyken 2016, Kreplin 2018, Goldberg 2021, Britton 2021, Schlosser 2019, Lindahl 2017.
 

@@ -31,6 +31,15 @@ Drei, vier Sätze: was, woher, wozu.
 Die erste Note ist die große. Die Bestands-Notes werden über die Karte nach vorn geholt, nicht über ein
 hochgesetztes `aktualisiert:`.
 
+## 2026-12-21 · Welttag der Meditation
+
+Am 6. Dezember 2024 erklärten die Vereinten Nationen den 21. Dezember zum Welttag der Meditation, im Konsens, ohne Gegenstimme. Eingebracht hatten den Beschluss Liechtenstein, Andorra, Mexiko, Nepal, Indien und Sri Lanka, mehr als 70 Staaten schlossen sich an; er beruft sich auf das Recht jedes Menschen auf körperliche und geistige Gesundheit. Der Tag fragt, was eine sehr alte Übung in einer Zeit leisten kann, die kaum noch still sitzt, und was die Forschung inzwischen darüber weiß, auch über ihre Schattenseiten. Der Meditationsforscher Ulrich Ott erklärt, warum das Stillsitzen so schwer fällt und was dabei heraufkommen kann.
+
+- [[Ulrich Ott — Meditation und das Ich]]
+- [[Was bewirkt Meditation]]
+- [[Gert Scobel — Meditation kann gefaehrlich sein]] — was wirkt, hat Nebenwirkungen
+- [[S.N. Goenka — Vipassana]] — die Übung selbst, aus der Tradition, aus der wir kommen
+
 ## 2026-12-18 · Internationaler Tag der Migrantinnen und Migranten
 
 Am 18. Dezember 1990 beschlossen die Vereinten Nationen einen Vertrag, der Wanderarbeiter und ihre Familien schützen soll, zehn Jahre später machten sie das Datum zum Tag der Migrantinnen und Migranten. Beigetreten sind dem Vertrag vor allem Länder, aus denen Menschen weggehen; Deutschland und die Schweiz haben ihn nicht unterschrieben. Das Motto heißt in diesem Jahr „Beyond the Journey“, jenseits der Reise: Migration ist Teil einer Geschichte, aber nicht die ganze. Eine syrische Familie erzählt, was nach der Ankunft kommt, acht Jahre lang.

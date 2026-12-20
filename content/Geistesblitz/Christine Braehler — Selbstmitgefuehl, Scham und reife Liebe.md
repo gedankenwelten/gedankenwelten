@@ -295,6 +295,10 @@ Was Brählers Satz „Liebe offenbart alles, was nicht Liebe ist“ ohne Begleit
 
 Eine Mutter liest ihren ADHS-Befund und erträgt ihn kaum, weil sie plötzlich Mitgefühl mit sich hat. Was Brähler „Bindungsarchäologie“ nennt, löst hier ein sachlicher Arztbrief aus, so unsere Einordnung.
 
+### → [[Geistesblitz/Ulrich Ott — Meditation und das Ich#Selbsttherapie und der Keller|Ulrich Ott — Meditation und das Ich]]
+
+Ähnliches beschreibt der Meditationsforscher Ulrich Ott für das offene Gewahrsein: Es steigt auf, was die stärkste emotionale Ladung hat, oft aus der Kindheit, und er nennt das Selbsttherapie. Er setzt auf Werkzeuge, mit denen man die Erregung senkt, und in seinem Programm auf Psychologen und sich selbst als „Notfallanker“. Brähler zieht die Grenze bei tiefen Verletzungen schärfer.
+
 ---
 
 ## Weiterdenken

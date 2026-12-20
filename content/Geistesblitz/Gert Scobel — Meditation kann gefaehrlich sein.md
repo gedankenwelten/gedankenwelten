@@ -261,6 +261,10 @@ Das Panorama ordnet Scobels drei Themen in den Forschungsstand ein: was das Gehi
 
 Was Scobel hier als Nebenwirkung beschreibt, erzählt sein Lehrer Henry Shukman im Gespräch mit ihm von innen: eine Öffnung mit neunzehn, danach Jahre der Verzweiflung, weil nichts da war, was ihn hielt. Seine Antwort sind drei „Herbergen“ vor dem Erwachen, Achtsamkeit, Verbundenheit und Versenkung.
 
+### → [[Geistesblitz/Ulrich Ott — Meditation und das Ich#Die Wippe im Kopf|Ulrich Ott — Meditation und das Ich]]
+
+Zwei Monate später fragt Scobel den Meditationsforscher Ulrich Ott nach denselben Netzwerken. Ott beschreibt Josipovics Befund stärker, als die Studie ihn trägt, und hält mystische Erfahrung und psychotische Episode für schwer unterscheidbar; hier stand, die Erfahrung eines entgrenzten Selbst sei nicht psychotisch. Gegen die Nebenwirkungen setzt er auf Stufen, nicht auf den Fragebogen.
+
 ---
 
 ## Weiterdenken

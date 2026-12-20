@@ -40,8 +40,8 @@
   },
   {
    "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-   "leser": 36,
-   "aufrufe": 41
+   "leser": 35,
+   "aufrufe": 40
   },
   {
    "pfad": "/DenkerVita/Manuel-Koschi-Politik",
@@ -84,11 +84,6 @@
    "aufrufe": 22
   },
   {
-   "pfad": "/DenkerVita/Christian-Bauckhage",
-   "leser": 15,
-   "aufrufe": 17
-  },
-  {
    "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
    "leser": 15,
    "aufrufe": 16
@@ -102,6 +97,11 @@
    "pfad": "/Denker/Simone-Weil-Aufmerksamkeit,-die-seltenste-Grosszuegigkeit",
    "leser": 14,
    "aufrufe": 19
+  },
+  {
+   "pfad": "/DenkerVita/Christian-Bauckhage",
+   "leser": 14,
+   "aufrufe": 16
   },
   {
    "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
@@ -134,11 +134,6 @@
    "aufrufe": 10
   },
   {
-   "pfad": "/DenkerVita/Hartmut-Rosa",
-   "leser": 8,
-   "aufrufe": 9
-  },
-  {
    "pfad": "/DenkerVita/Sascha-Chaimowicz",
    "leser": 8,
    "aufrufe": 9
@@ -146,6 +141,11 @@
   {
    "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
    "leser": 8,
+   "aufrufe": 8
+  },
+  {
+   "pfad": "/DenkerVita/Hartmut-Rosa",
+   "leser": 7,
    "aufrufe": 8
   },
   {
@@ -310,8 +310,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 82,
-     "aufrufe": 93
+     "leser": 81,
+     "aufrufe": 92
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -381,7 +381,7 @@
     {
      "pfad": "/DenkerVita/Marina-Kormbaki",
      "leser": 4,
-     "aufrufe": 5
+     "aufrufe": 4
     },
     {
      "pfad": "/DenkerVita/Martin-Oetting",
@@ -412,6 +412,11 @@
      "pfad": "/DenkerVita/Mae-Bengert",
      "leser": 3,
      "aufrufe": 5
+    },
+    {
+     "pfad": "/Zeitgeist/ARTE-Mit-offenen-Karten-Trumps-Wirtschaftspolitik",
+     "leser": 3,
+     "aufrufe": 4
     },
     {
      "pfad": "/Zeitgeist/Martin-Sonneborn-Endloser-Krieg",
@@ -474,11 +479,6 @@
      "aufrufe": 3
     },
     {
-     "pfad": "/Zeitgeist/ARTE-Mit-offenen-Karten-Trumps-Wirtschaftspolitik",
-     "leser": 2,
-     "aufrufe": 3
-    },
-    {
      "pfad": "/Zeitgeist/Heike-Kluever-Brandmauer-neu-denken",
      "leser": 2,
      "aufrufe": 3
@@ -490,11 +490,6 @@
     },
     {
      "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
-     "leser": 2,
-     "aufrufe": 2
-    },
-    {
-     "pfad": "/DenkerVita/Cathryn-Cluever-Ashbrook",
      "leser": 2,
      "aufrufe": 2
     },
@@ -607,6 +602,11 @@
      "pfad": "/Denker/Agnes-Callard-Warum-lohnt-sich-ein-sokratisches-Leben",
      "leser": 1,
      "aufrufe": 1
+    },
+    {
+     "pfad": "/Denker/Byung-Chul-Han-Das-Glueck-kommt-durch-die-Haende",
+     "leser": 1,
+     "aufrufe": 1
     }
    ]
   },
@@ -650,8 +650,8 @@
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-     "leser": 36,
-     "aufrufe": 41
+     "leser": 35,
+     "aufrufe": 40
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
@@ -694,11 +694,6 @@
      "aufrufe": 22
     },
     {
-     "pfad": "/DenkerVita/Christian-Bauckhage",
-     "leser": 15,
-     "aufrufe": 17
-    },
-    {
      "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
      "leser": 15,
      "aufrufe": 16
@@ -712,6 +707,11 @@
      "pfad": "/Denker/Simone-Weil-Aufmerksamkeit,-die-seltenste-Grosszuegigkeit",
      "leser": 14,
      "aufrufe": 19
+    },
+    {
+     "pfad": "/DenkerVita/Christian-Bauckhage",
+     "leser": 14,
+     "aufrufe": 16
     },
     {
      "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
@@ -744,11 +744,6 @@
      "aufrufe": 10
     },
     {
-     "pfad": "/DenkerVita/Hartmut-Rosa",
-     "leser": 8,
-     "aufrufe": 9
-    },
-    {
      "pfad": "/DenkerVita/Sascha-Chaimowicz",
      "leser": 8,
      "aufrufe": 9
@@ -756,6 +751,11 @@
     {
      "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
      "leser": 8,
+     "aufrufe": 8
+    },
+    {
+     "pfad": "/DenkerVita/Hartmut-Rosa",
+     "leser": 7,
      "aufrufe": 8
     },
     {
@@ -1560,8 +1560,8 @@
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-     "leser": 30,
-     "aufrufe": 30
+     "leser": 29,
+     "aufrufe": 29
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
@@ -1594,14 +1594,14 @@
      "aufrufe": 16
     },
     {
-     "pfad": "/DenkerVita/Christian-Bauckhage",
+     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
      "leser": 13,
      "aufrufe": 13
     },
     {
-     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
-     "leser": 13,
-     "aufrufe": 13
+     "pfad": "/DenkerVita/Christian-Bauckhage",
+     "leser": 12,
+     "aufrufe": 12
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
@@ -1619,11 +1619,6 @@
      "aufrufe": 9
     },
     {
-     "pfad": "/DenkerVita/Hartmut-Rosa",
-     "leser": 8,
-     "aufrufe": 8
-    },
-    {
      "pfad": "/DenkerVita/Valentina-Chiofalo",
      "leser": 8,
      "aufrufe": 8
@@ -1632,6 +1627,11 @@
      "pfad": "/DenkerVita/Marina-Kormbaki",
      "leser": 8,
      "aufrufe": 8
+    },
+    {
+     "pfad": "/DenkerVita/Hartmut-Rosa",
+     "leser": 7,
+     "aufrufe": 7
     },
     {
      "pfad": "/Geistesblitz/Judith-Mangelsdorf-Flourishing-und-Mattering",

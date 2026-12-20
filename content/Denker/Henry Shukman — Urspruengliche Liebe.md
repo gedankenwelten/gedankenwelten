@@ -274,6 +274,10 @@ Das Panorama fragt, wem Meditation schaden kann, und nennt auch die Achtsamkeit,
 
 Deguchi erzählt Scobel, woher die Rede vom wahren Ich in Japans Philosophie kommt. Die Nachbesprechung fragt, was im Krieg aus ihr wurde.
 
+### → [[Geistesblitz/Ulrich Ott — Meditation und das Ich#Die dritte Stufe Selbstrealisation|Ulrich Ott — Meditation und das Ich]]
+
+Auch der Meditationsforscher Ulrich Ott stellt die Entwicklung vor das Nicht-Duale, in drei Stufen statt vier Herbergen. Er warnt vor dem, was hochkommt, wenn man unvorbereitet ist, und das liest sich wie ein Kommentar zum Badezimmer in Oxford, so unsere Lesart. Psilocybin-Studien zieht er heran, um die Auflösung des Ich im Gehirn zu zeigen.
+
 ---
 
 ## Weiterdenken
