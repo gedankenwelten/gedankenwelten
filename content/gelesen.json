@@ -4,14 +4,14 @@
  "zaehlt": "leser-sitzungen",
  "pfade": [
   {
+   "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
+   "leser": 167,
+   "aufrufe": 199
+  },
+  {
    "pfad": "/DenkerVita/Lucie-Kluge",
    "leser": 167,
    "aufrufe": 182
-  },
-  {
-   "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-   "leser": 166,
-   "aufrufe": 198
   },
   {
    "pfad": "/DenkerVita/Hans-Maggi",
@@ -315,8 +315,8 @@
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 46,
-     "aufrufe": 59
+     "leser": 47,
+     "aufrufe": 60
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -614,14 +614,14 @@
    "tage": 30,
    "pfade": [
     {
+     "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
+     "leser": 167,
+     "aufrufe": 199
+    },
+    {
      "pfad": "/DenkerVita/Lucie-Kluge",
      "leser": 167,
      "aufrufe": 182
-    },
-    {
-     "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 166,
-     "aufrufe": 198
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
@@ -939,14 +939,14 @@
      "aufrufe": 217
     },
     {
+     "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
+     "leser": 167,
+     "aufrufe": 199
+    },
+    {
      "pfad": "/DenkerVita/Lucie-Kluge",
      "leser": 167,
      "aufrufe": 182
-    },
-    {
-     "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 166,
-     "aufrufe": 198
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
@@ -1244,14 +1244,14 @@
      "aufrufe": 217
     },
     {
+     "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
+     "leser": 167,
+     "aufrufe": 199
+    },
+    {
      "pfad": "/DenkerVita/Lucie-Kluge",
      "leser": 167,
      "aufrufe": 182
-    },
-    {
-     "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 166,
-     "aufrufe": 198
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
@@ -1535,8 +1535,8 @@
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 131,
-     "aufrufe": 131
+     "leser": 132,
+     "aufrufe": 132
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
