@@ -193,7 +193,7 @@ Linartas liefert die Verteilungsklinge zur Kapitalrente: Kapitalgedeckte Vorsorg
 Die empirische Unterfütterung der „Mensch-am-Rand"-Logik: Altersarmut ist kein Versehen, sondern by design — Minijobber zahlen kaum Beiträge und erwerben kaum Ansprüche. Während die Runde über das Ende der „Rente mit 63" streitet, zeigt MONITOR die andere Hälfte, die in keiner Renteneintritts-Debatte vorkommt: Wer nie regulär eingezahlt hat, für den ist das Renteneintrittsalter ohnehin eine Frage ohne Antwort.
 
 ### → [[Christoph Butterwegge — Armut NEU DENKEN]]
-Butterwegge gibt der verdeckten Altersarmut und der Scham vor der Grundsicherung ihre begriffliche Tiefe — Armut als strukturell, nicht als persönliches Versagen. Das ist der Resonanzboden für die Frage der Runde, ob eine Reform, die Gerechtigkeit nur als Systemstabilität denkt, die Beschämten überhaupt noch sieht.
+Butterwegge beschreibt Armut als Folge politischer Weichenstellungen, nicht als persönliches Versagen, und kritisiert einen Leistungsbegriff, der die Pflegekraft und die Erzieherin nicht zählt. Von verdeckter Altersarmut und Scham spricht er dort nicht, das bringt Vollath hier ein. Zusammen führen beide auf unsere Frage, ob eine Reform, die Gerechtigkeit nur als Systemstabilität denkt, die Beschämten überhaupt noch sieht.
 
 ### → [[Walther Ziegler — Rawls in 60 Minuten]]
 Die philosophische Grundierung des Streits, wer eigentlich „fair" definiert. Rawls' Differenzprinzip — Ungleichheit nur legitim, wenn sie den Schwächsten nützt — ist der Maßstab, an dem sich Vollaths „65 für alle" und Dorns nachhaltiger „Gamechanger" messen lassen müssten. Was unter dem Schleier des Nichtwissens als Rentensystem gewählt würde, ist die Frage hinter der Frage der Runde.
