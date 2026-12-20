@@ -44,7 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Ein Gastgeber, der die Gästeliste schreibt und am Zimmerpreis verdient, ein Gast, der nur auf dem Bildschirm kommt und vor der Antwort auflegt: Drei ZDF-Korrespondenten erzählen den ersten Tag von Doral und streiten, was er wert ist.
 
-> → *16 weitere in* [[Zeitgeist]]
+> → *12 weitere in* [[Zeitgeist]]
 
 ### Denker
 
@@ -86,8 +86,6 @@ Die Gedankenwelten (luc)
 >
 > Zwanzigtausendmal gehört, du bist falsch: Drei Menschen mit ADHS erzählen, wie spät ein Name für ihr Anderssein kam, und zwei Fachleute ordnen ein, was er erklärt und was nicht.
 
-> → *1 weitere in* [[Geistesblitz]]
-
 ### Panorama
 
 > **18.12.** — [[Panorama/Wirkt Protest|Wirkt Protest?]]
@@ -110,7 +108,7 @@ Die Gedankenwelten (luc)
 >
 > Vom Willen zur Tat: Woran bleibt eine Demokratie hängen, wer berät und wer entscheidet, muss sie langsam sein, was kostet ein gebrochenes Versprechen, wer bewacht die Handelnden, und mit wem fängt sie nach einer Diktatur neu an? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
 
-> → *16 weitere in* [[Panorama]]
+> → *15 weitere in* [[Panorama]]
 
 ### Kultur
 
