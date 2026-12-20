@@ -249,6 +249,11 @@
    "aufrufe": 5
   },
   {
+   "pfad": "/Zeitgeist/Maja-Goepel-Wieso-nur-die-Reichen-reicher-werden",
+   "leser": 5,
+   "aufrufe": 5
+  },
+  {
    "pfad": "/Denker/Paul-Ricoeur-Die-zweite-Naivitaet",
    "leser": 4,
    "aufrufe": 8
@@ -297,11 +302,6 @@
    "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
    "leser": 4,
    "aufrufe": 5
-  },
-  {
-   "pfad": "/Denker/Hannah-Arendt-Zur-Person",
-   "leser": 4,
-   "aufrufe": 4
   }
  ],
  "zeitraeume": {
@@ -374,6 +374,11 @@
      "aufrufe": 5
     },
     {
+     "pfad": "/Zeitgeist/Maja-Goepel-Wieso-nur-die-Reichen-reicher-werden",
+     "leser": 5,
+     "aufrufe": 5
+    },
+    {
      "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
      "leser": 5,
      "aufrufe": 5
@@ -390,11 +395,6 @@
     },
     {
      "pfad": "/Zeitgeist/G20-Miami-Die-Reden-im-Wortlaut",
-     "leser": 4,
-     "aufrufe": 4
-    },
-    {
-     "pfad": "/Zeitgeist/Maja-Goepel-Wieso-nur-die-Reichen-reicher-werden",
      "leser": 4,
      "aufrufe": 4
     },
@@ -859,6 +859,11 @@
      "aufrufe": 5
     },
     {
+     "pfad": "/Zeitgeist/Maja-Goepel-Wieso-nur-die-Reichen-reicher-werden",
+     "leser": 5,
+     "aufrufe": 5
+    },
+    {
      "pfad": "/Denker/Paul-Ricoeur-Die-zweite-Naivitaet",
      "leser": 4,
      "aufrufe": 8
@@ -907,11 +912,6 @@
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
      "leser": 4,
      "aufrufe": 5
-    },
-    {
-     "pfad": "/Denker/Hannah-Arendt-Zur-Person",
-     "leser": 4,
-     "aufrufe": 4
     }
    ]
   },
@@ -1749,11 +1749,6 @@
      "aufrufe": 4
     },
     {
-     "pfad": "/Zeitgeist/Martin-Oetting-Happy-Planet-Index-2026",
-     "leser": 4,
-     "aufrufe": 4
-    },
-    {
      "pfad": "/DenkerVita/Martina-Mescher",
      "leser": 3,
      "aufrufe": 3
@@ -1825,6 +1820,11 @@
     },
     {
      "pfad": "/DenkerVita/Ulf-Poschardt",
+     "leser": 3,
+     "aufrufe": 3
+    },
+    {
+     "pfad": "/Zeitgeist/Koschi-Politik-Trump-von-FOX-und-Netanyahu-in-die-Ecke-gedraengt",
      "leser": 3,
      "aufrufe": 3
     }

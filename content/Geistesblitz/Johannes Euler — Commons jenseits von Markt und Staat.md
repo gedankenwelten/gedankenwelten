@@ -375,6 +375,10 @@ Der Wirtschaftshistoriker Arnaud Orain will heraus aus der „Dichotomie zwische
 
 Die stärkste Gegenstimme zu Eulers Schluss. Euler hält das Gemeinsame jenseits von Markt und Staat für alltäglich und wirklich, im Gemeinschaftsgarten wie in Cochabamba; Hierarchien räumt er dabei ausdrücklich ein, „aber wir sind erstmal gleichwertig“. Der Philosoph Kojin Karatani sagt über seine vierte Tauschform, die freie, gegenseitige Assoziation ohne Herrschaft und Warentausch, sie habe nie dauerhaft bestanden, „even if it has existed momentarily“, und wirke gerade darum als regulative Idee. Karatani spricht in unserer Note nicht von Commons; die Gegenüberstellung ist unsere. Sie fragt, ob das Kleine schon das Ganze ist.
 
+### → [[Zeitgeist/BR Unkraut — Wem gehoert unser Wasser#Wasser haben oder Wasser brauchen|BR Unkraut — Wem gehört unser Wasser?]]
+
+Ein bayerisches Gegenstück zu Eulers Komitees. In Huttenwang im Ostallgäu verwalten rund 160 Menschen zwei Quellen selbst, seit sie sich laut Film Ende der Achtziger die Wasserhoheit von der Gemeinde zurückgeholt haben, und Michael Neher sagt, man würde das Wasser „mit Zähnen und Klauen verteidigen“. Bedroht wird es dort von einer Straße, die die obere Quelle gefährdet, und von trockenen Sommern, in denen die untere nachlässt. Die BR-Reportage zeigt daneben Treuchtlingen, wo eine Behörde die Entnahmen aus einem tiefen, kaum nachfließenden Speicher neu vergibt. Die Brücke ist unsere.
+
 ---
 
 ## Weiterdenken

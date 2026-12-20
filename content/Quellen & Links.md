@@ -6957,3 +6957,14 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Notiz** | [[Johannes Euler — Commons jenseits von Markt und Staat]] |
 | **DenkerVita** | [[DenkerVita/Johannes Euler]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Euler_Commons_Einfuehrung_Transkript.txt` |
+
+## BR Unkraut / Wem gehört unser Wasser?
+
+| | |
+|---|---|
+| **Dokumentation** | [Konflikte um die Verteilung von Trinkwasser: Wem gehört unser Wasser? (UNKRAUT, BR, 2026)](https://www.youtube.com/watch?v=uszFmQHgIUw) · [ARD-Mediathek](https://1.ard.de/unkraut-start) |
+| **Radiofassung** | [Bayern 2, Nah dran – Nahaufnahme: Kampf ums Wasser, Quellbauern suchen Alternativen (Manuskript, 23.09.2026)](https://www.br.de/radio/bayern2/service/manuskripte/notizbuch/kampf-ums-wasser-quellbauern-suchen-alternativen-zum-grundwasser-100~attachment.pdf?version=18fd4) |
+| **Notiz** | [[Zeitgeist/BR Unkraut — Wem gehoert unser Wasser\|BR Unkraut — Wem gehört unser Wasser?]] |
+| **DenkerVita** | [[DenkerVita/Aimée van Baalen]] · [[DenkerVita/Kristina Becker]] · [[DenkerVita/Anneliese Dischinger]] · [[DenkerVita/Utz Löffler]] · [[DenkerVita/Dorothee Bucka]] · [[DenkerVita/Thomas Keller]] · [[DenkerVita/Benedikt Scharpf]] · [[DenkerVita/Horst Tauchmann]] · [[DenkerVita/Josef Engstler]] · [[DenkerVita/Michael Neher]] |
+| **Transkript** | `Gedankenwelten/Transkripte/BR_Unkraut_Wasser_Transkript.txt` |
+

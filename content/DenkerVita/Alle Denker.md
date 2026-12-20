@@ -176,6 +176,12 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Andy Burnham|Andy Burnham]]** — Britischer Premierminister seit Juli 2026 (Labour), vorher Bürgermeister von Greater Manchester; holte die Busse in öffentliche Hand und will „trickle down“ durch „power up“ ersetzen
 
+**[[DenkerVita/Aimée van Baalen|Aimée van Baalen]]** — Klimaaktivistin, früher Sprecherin der Letzten Generation, seit 2025 mit Guter Grund im Streit ums Grundwasser (Treuchtlingen, Baruth)
+
+**[[DenkerVita/Kristina Becker|Kristina Becker]]** — Kommunalpolitikerin (CSU), Erste Bürgermeisterin von Treuchtlingen, steht im Streit um das Tiefengrundwasser zwischen Gewerbe, Bürgern und Schutz
+
+**[[DenkerVita/Dorothee Bucka|Dorothee Bucka]]** — Wasser-Aktivistin, Wassergruppe Treuchtlingen; will das Wasserrecht zurück in Bürgerhand
+
 ## C
 
 **[[DenkerVita/Burak Caniperk|Burak Caniperk]]** — Sozialarbeiter und Streetworker (Outreach gGmbH, Berlin-Schöneberg), Autor von *Auf Augenhöhe* (2024); Armut statt Herkunft als Ursache der Wut, Beziehungsarbeit und Prävention
@@ -280,6 +286,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/John Dewey|John Dewey]]** — Philosophie und Pädagogik, amerikanischer Pragmatist, für den Demokratie eine Lebensform war, Lehrer B.R. Ambedkars an der Columbia
 
+**[[DenkerVita/Anneliese Dischinger|Anneliese Dischinger]]** — Sprecherin der Wassergruppe Treuchtlingen; seit 2018 gegen die kostenlose Tiefengrundwasser-Förderung durch Altmühltaler/Aldi Nord
+
 ## E
 
 **[[DenkerVita/Elon Musk|Elon Musk]]** — Unternehmer (SpaceX, Tesla, X, xAI), DOGE 2025; verändert oder enthüllt? Die Härte ist seit den Neunzigern belegt, neu sind Richtung, Bühne und Reichweite
@@ -315,6 +323,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Renate Ellmenreich|Renate Ellmenreich]]** — Pfarrerin, in den 1970ern Leiterin der Jungen Gemeinde Jena, Mutter von Domaschks Tochter Julia; sucht seit Ende 1989 die Wahrheit über seinen Tod, Strafanzeige, sechs Jahre in den Akten, Arbeitsgruppe 2015
 
 **[[DenkerVita/Recep Tayyip Erdogan|Recep Tayyip Erdoğan]]** — Präsident der Türkei, regiert seit 2003, Gründer der AKP; für Anhänger der Modernisierer, für Menschenrechtler der Weg in den Autoritarismus
+
+**[[DenkerVita/Josef Engstler|Josef Engstler]]** — Ehrenamtlicher der Wassergemeinschaft Huttenwang (Ostallgäu); pflegt mit Michael Neher zwei Dorfquellen für rund 160 Menschen
 
 ## F
 
@@ -594,6 +604,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Khaled bin Mohamed bin Zayed|Khaled bin Mohamed bin Zayed]]** — Kronprinz von Abu Dhabi, früher stellvertretender Nationaler Sicherheitsberater; spricht für die Emirate von Vertrauen und Offenheit, während um ihre Rolle im Sudan gestritten wird
 
+**[[DenkerVita/Thomas Keller|Thomas Keller]]** — Wasserwirtschaft, Leiter des Wasserwirtschaftsamts Ansbach, drängt auf geringere Entnahmen aus dem Tiefengrundwasser im Sandsteinkeuper
+
 ## L
 
 **[[DenkerVita/Henrietta Lacks|Henrietta Lacks]]** — Patientin und Mutter aus Baltimore (1920–1951), aus deren Krebszellen ohne ihr Wissen die HeLa-Zelllinie wuchs; ihre Geschichte steht für Einwilligung, Rassismus in der Medizin und die Frage, wem der Körper gehört
@@ -635,6 +647,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Lee Jae-myung|Lee Jae-myung]]** — Südkoreas Präsident seit 2025, früher Kinderarbeiter, dann Menschenrechtsanwalt; setzt auf Gespräche mit dem Norden
 
 **[[DenkerVita/William Forster Lloyd|William Forster Lloyd]]** — Oxforder Geistlicher, Mathematiker und Ökonom (1794–1852), Drummond-Professor 1832–1837; sein Gleichnis von der überweideten Gemeindeweide meinte den Arbeitsmarkt und wurde bei Hardin zur Tragödie der Allmende
+
+**[[DenkerVita/Utz Löffler|Utz Löffler]]** — Wassergruppe Treuchtlingen; hält den bayerischen Wassercent wegen seiner Ausnahmen für wirkungslos
 
 ## M
 
@@ -815,6 +829,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Karol Nawrocki|Karol Nawrocki]]** — Präsident Polens seit 2025, Historiker aus Danzig und früher Chef des Instituts für Nationales Gedenken; will ein souveränes Polen in der EU und legt gegen die Regierung Tusk Veto um Veto ein
 
 **[[DenkerVita/Evariste Ndayishimiye|Évariste Ndayishimiye]]** — Präsident Burundis seit 2020 und 2026 Vorsitzender der Afrikanischen Union, früher Rebell und General; bedauerte in Miami Südafrikas Fehlen, Human Rights Watch beschreibt Wahlen ohne Opposition
+
+**[[DenkerVita/Michael Neher|Michael Neher]]** — Hauptverantwortlicher der Wassergemeinschaft Huttenwang (Ostallgäu); würde das Dorfwasser „mit Zähnen und Klauen“ verteidigen
 
 ## O
 
@@ -1053,6 +1069,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Scott R. Stroud|Scott R. Stroud]]** — Philosophie und Rhetorik (UT Austin), zeichnet nach, wie Ambedkar Deweys Pragmatismus zu einem eigenen, indischen Navayana-Pragmatismus umbaute
 
+**[[DenkerVita/Benedikt Scharpf|Benedikt Scharpf]]** — Quellbauer, fasst im Allgäu oberflächennahes Quellwasser und will das tiefe Grundwasser für kommende Generationen schonen
+
 ## T
 
 **[[DenkerVita/Raymond Torres|Raymond Torres]]** — Ökonom, Konjunkturdirektor der Denkfabrik Funcas (Madrid), 2007–2016 Leiter der Forschungsabteilung der ILO; warum Spaniens Wachstum in den Haushalten nicht ankommt: Wohnungsmangel, niedrige Löhne, unterschätzte Inflation
@@ -1099,6 +1117,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Kassym-Jomart Tokajew|Kassym-Jomart Tokajew]]** — Kasachstans Präsident seit 2019, Diplomat und früherer UN-Spitzenbeamter; baut den Staat per neuer Verfassung um, 2022 gab er den Schießbefehl
 
 **[[DenkerVita/Bola Tinubu|Bola Tinubu]]** — Präsident Nigerias seit 2023, früher Gouverneur von Lagos; strich die Benzinsubvention, gab die Naira frei und verlangt Kapital „priced by performance, not by postcode“
+
+**[[DenkerVita/Horst Tauchmann|Horst Tauchmann]]** — Hydrogeologe aus dem Allgäu (Diplom-Geologe, GeoUmweltTeam), Mitautor eines Fachbuchs über Quellfassungsanlagen
 
 ## U
 
