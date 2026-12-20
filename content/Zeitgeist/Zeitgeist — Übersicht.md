@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*429 Notes — automatisch generiert · nach Thema sortiert*
+*430 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -491,6 +491,7 @@ Jede Note folgt einer eigenen Struktur:
 
 ### Weitere Stimmen
 
+- [[Zeitgeist/BR Unkraut — Wem gehoert unser Wasser|BR Unkraut — Wem gehört unser Wasser?]] — Unter Treuchtlingen liegt jahrtausendealtes Wasser. Ein Discounter füllt es ab, die Bürger trinken Fernwasser. Im Allgäu fassen andere nur, was der Berg von selbst hergibt.
 - [[Zeitgeist/Christina Clemm — Gegen Frauenhass|Christina Clemm — Gegen Frauenhass]] — Frauenhass ist kein plötzliches Gefühl, sagt die Anwältin Christina Clemm, sondern eine eingeübte Haltung. Von ihr führt eine Spirale vom Schimpfwort bis zum Femizid, und härtere Strafen beenden sie nicht.
 - [[Zeitgeist/Der Dara — Merz 72-Stunden-Arbeitswoche|Der Dara — Merz plant 72-Stunden-Arbeitswoche]] — Ohne den gesetzlichen Acht-Stunden-Tag wären Arbeitswochen bis 72 Stunden möglich. Der Dara über die Pläne der Regierung Merz und die Gewerkschaften, die einst das Wochenende erkämpften.
 - [[Zeitgeist/Gilda con Arne 27 — Die alte Tante SPD will zurück zu Opa Schröder|Gilda con Arne #27 — Die alte Tante SPD will zurück zu Opa Schröder]] — Nach den Wahlschlappen sucht die SPD ihr Heil bei Schröder. Gilda Sahebi und Arne Semsrott über diese Sehnsucht, eine Honorarkürzung für Psychotherapie und eine Bundestagsrede von Merz.

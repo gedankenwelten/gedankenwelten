@@ -473,6 +473,10 @@ Biebricher nennt unabhängige Zentralbanken den wenig umstrittenen Fall neoliber
 
 Martin Oetting erzählt den Anfang mit dem Holz von Trier und Hardins zwei Auswegen, Privateigentum oder Staat; mit Mattei gelesen sind sie Partner, so unsere Lesart.
 
+### → [[Geistesblitz/Johannes Euler — Commons jenseits von Markt und Staat#Der Zaun um die Weide|Johannes Euler — Commons jenseits von Markt und Staat]]
+
+Der Ökonom Johannes Euler erzählt die Einhegung als erste von drei „Verunsichtbarungen“ der Commons, mit derselben Folge wie bei Wood: Wer seine Subsistenzmittel verliert, muss sich auf dem Arbeitsmarkt verdingen. Dagegen stellt er das Commoning, das gemeinsame Tun, aus dem Commons erst entstehen.
+
 ---
 
 ## Weiterdenken

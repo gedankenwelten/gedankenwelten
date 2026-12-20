@@ -268,6 +268,10 @@ Daths „kein Zurück zur Gabe, nur eine nächste Stufe“ ist Karatanis Tauschf
 
 Das wachsende Panorama zur Großzügigkeit führt diese Note als Stimme unter „Beginnt Großzügigkeit, wo der Anspruch endet?“.
 
+### → [[Geistesblitz/Johannes Euler — Commons jenseits von Markt und Staat#Anerkennung, Aneignung, Verteidigung|Johannes Euler — Commons jenseits von Markt und Staat]]
+
+Der Ökonom Johannes Euler hält das Gemeinsame jenseits von Markt und Staat für alltäglich und wirklich, im Gemeinschaftsgarten wie bei den Wasserkomitees in Bolivien, Hierarchien eingeräumt. Neben Karatanis vierte Tauschform gestellt (unsere Gegenüberstellung), fragt sich, ob das Kleine schon das Ganze ist.
+
 ---
 
 ## Weiterdenken

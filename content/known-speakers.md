@@ -2000,3 +2000,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Bennet Brämer
 **Status:** ✓ Vollanalyse → [[DenkerVita/Bennet Brämer]]
+
+## Johannes Euler
+**Status:** ✓ Vollanalyse → [[DenkerVita/Johannes Euler]]

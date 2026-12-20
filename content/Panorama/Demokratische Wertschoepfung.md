@@ -233,6 +233,10 @@ Die Genossenschaft in der Industrie und auf dem schwersten Weg: 56 Beschäftigte
 
 Krebs will Wertschöpfung jenseits der Rendite auf einem anderen Weg: Staatseigentum mit Arbeitnehmern im Aufsichtsrat statt Genossenschaften, die er nur im Kleinen für tragfähig hält. Chinas Industriepolitik nennt er „in großen Bereichen“ ein Vorbild.
 
+### → [[Geistesblitz/Johannes Euler — Commons jenseits von Markt und Staat#Eine Geschichte der Verunsichtbarungen|Johannes Euler — Commons jenseits von Markt und Staat]]
+
+Der Ökonom Johannes Euler erzählt drei „Verunsichtbarungen“ der Commons, von den Einhegungen bis zur Gütermatrix der Lehrbücher, und nennt es „ein weit verbreitetes Missverständnis“, dass es Commons nur in Alternativprojekten gebe; Elemente des Commoning sieht er auch in Unternehmen.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte
