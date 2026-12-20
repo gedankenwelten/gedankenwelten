@@ -475,6 +475,10 @@ Anita Engels kommt bei Tilo Jung ans selbe Eigentum, aber über das Grundgesetz:
 
 Anke Graneß zeigt am Māori-Prinzip whakapapa, wie Wissen aus Verbindungen von Menschen, Land, Ahnen und Natur entsteht, und weiß, dass sie solches Denken beim Aufschreiben in einen europäischen Rahmen zwingen kann, dieselbe Übersetzung, die beim Whanganui das Recht vollzieht (unsere Einordnung).
 
+### → [[Zeitgeist/BR Unkraut — Wem gehoert unser Wasser|BR Unkraut — Wem gehört unser Wasser?]]
+
+Wem gehört Grundwasser? Rechtlich niemandem; ein Allgäuer Quellbauer sagt, das Tiefenwasser gehöre den Generationen nach uns. Eine Nachbarfrage zu Wesches Fluss, der sich selbst gehört.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

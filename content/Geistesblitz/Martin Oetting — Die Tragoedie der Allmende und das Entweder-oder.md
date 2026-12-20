@@ -313,6 +313,10 @@ Jene Note beobachtet an einem früheren Video Oettings, was auch hier auffällt:
 
 Die stärkste Gegenstimme zu Oettings „dämlichen Hirten“. Die Ökonomin Veronika Grimm verteidigt den Homo oeconomicus als Vereinfachung, ohne die sich große Modelle nicht lösen ließen, und setzt für das Gemeinsame auf feste Regeln und den Preis, etwa einen Emissionshandel mit festgelegter Menge an Zertifikaten. Das liegt nahe bei Wegen, die schon Hardin nannte, so unsere Einordnung. Der Faktencheck dieser Note findet eine eigentumsähnliche Lösung bei den Fischereien bestätigt; wer Hardin widerlegen will, muss erklären können, warum sie dort wirkt.
 
+### → [[Geistesblitz/Johannes Euler — Commons jenseits von Markt und Staat#Was die Gütermatrix nicht sieht|Johannes Euler — Commons jenseits von Markt und Staat]]
+
+Der Ökonom Johannes Euler erzählt Hardin und Ostrom als zweite von drei „Verunsichtbarungen“ der Commons und nennt als dritte die Gütermatrix der Lehrbücher. Commons sind für ihn keine Güterart, sondern eine Praxis; Ostrom habe Hardin „in ihrer Grundsätzlichkeit“ widerlegt, sagt er, vorsichtiger als Oetting.
+
 ---
 
 ## Weiterdenken

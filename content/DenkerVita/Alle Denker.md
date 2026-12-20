@@ -296,6 +296,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Anita Engels|Anita Engels]]** — Soziologin (Globalisierung, Umwelt und Gesellschaft, Universität Hamburg, Exzellenzcluster CLICCS); erwartet die Klimawende vom gemeinsamen Organisieren statt vom Verzicht des Einzelnen, *Die Klimawende JETZT organisieren* (2026)
 
+**[[DenkerVita/Johannes Euler|Johannes Euler]]** — Ökonom und Commons-Forscher, bestimmt Commons nicht als Sorte Gut, sondern über die soziale Praxis des Commoning; Mitgründer des Commons-Instituts.
+
 **[[DenkerVita/Elmar Thevessen|Elmar Theveßen]]** — ZDF-Studioleiter Washington, zuvor stv. Chefredakteur; Chronist der US-Demokratie unter Druck (*Deadline*, 2025), Journalismus als „zweiter Satz“ in der Tradition des Thukydides
 
 **[[DenkerVita/Erich Fromm|Erich Fromm]]** — Psychoanalytiker, Sozialphilosoph; Haben/Sein-Modus, Biophilie, humanistischer Sozialismus, Prophet als Warner

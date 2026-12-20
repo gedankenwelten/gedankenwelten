@@ -280,6 +280,10 @@ Wähners Befund, dass sich die Nutzer auch im dezentralen Netz auf wenigen Serve
 
 Woher die Tragödie der Allmende kommt: Martin Oetting verfolgt sie zu Lloyd (1832) und Hardin (1968) zurück. Hardins Weide war ausdrücklich „open to all“, also offener Zugang, die Lage, die Wähner fürs Netz beschreibt.
 
+### → [[Geistesblitz/Johannes Euler — Commons jenseits von Markt und Staat#Was die Gütermatrix nicht sieht|Johannes Euler — Commons jenseits von Markt und Staat]]
+
+Der Ökonom Johannes Euler hält die Einteilung nach Ausschließbarkeit und Rivalität, auf der das Kollektivgut-Problem ruht, für sozial hergestellt. Seine Unterscheidung, ob geteilt wird, um daran zu verdienen, oder nicht, liest sich wie Wähners Vorbehalt gegen die Monetarisierung, von der anderen Seite her (so unsere Lesart); sein Beispiel ist Couchsurfing.
+
 ---
 
 ## Weiterdenken

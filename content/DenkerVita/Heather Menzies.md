@@ -75,6 +75,7 @@ Martin Oetting beruft sich auf ihr Buch für die Deutung, William Forster Lloyd 
 - [[DenkerVita/Hartmut Rosa]] — Menzies fasst mehrere ihrer Bücher so zusammen: Die digitale Beschleunigung trennt uns von uns selbst, voneinander und von der Erde. Rosa beschreibt die Beschleunigung als Signatur der Moderne. Ihre Antwort ist das „commoning“, seine die Resonanz; dass beides verwandt ist, ist unsere Lesart.
 - [[DenkerVita/Clara Mattei]] — Für Mattei beginnt der Kapitalismus mit der Einhegung der Allmende. Menzies erzählt das als Familiengeschichte: Die Familie ihrer Großmutter wurde bei den Einhegungen der 1830er Jahre vom Land vertrieben, und die eigentliche Tragödie ist für sie der Verlust der Allmende.
 - [[DenkerVita/Marco Waehner]] — Schon 2001 schrieb Menzies einen Aufsatz über digitale öffentliche Räume und „the Real Tragedy of the Commons“; ein Vierteljahrhundert später untersucht Wähner das Fediverse als Kollektivgut, das alle nutzen und wenige tragen. Den Aufsatz haben wir nicht gelesen, die Nähe ist unsere Lesart.
+- [[DenkerVita/Johannes Euler]] — Beide fassen die Allmende als Tätigkeit: Euler nennt Commons eine „hergestellte soziale Form“, Menzies erzählt vom Leben ihrer schottischen Vorfahren. Beide halten mit Ostrom fest, dass die Allmende Regeln und gegenseitige Aufsicht brauchte.
 
 ## Gedankenwelten-Notes
 

@@ -342,6 +342,10 @@ Ein Faktencheck-Blog verlangt am Kraftstoffmarkt die Entflechtung als „kapital
 
 Orains offene Frage, ob knappe Güter je geteilt wurden, ohne dass eine Übermacht die Teilung erzwang, ist die Leitfrage dieses Panoramas. Dort steht sie neben Ostroms Bedingungen, dem Bodensee, der Ozonschicht und der Debatte, ob internationale Ordnung einen Hegemon braucht.
 
+### → [[Geistesblitz/Johannes Euler — Commons jenseits von Markt und Staat#Anerkennung, Aneignung, Verteidigung|Johannes Euler — Commons jenseits von Markt und Staat]]
+
+Ein Kandidat für das fehlende dritte Wort ist das Commoning des Ökonomen Johannes Euler (so unsere Lesart). Für ortsgebundene Rohstoffe wie seltene Erden hat aber auch er nur den Satz, einen Mechanismus auf der Makroebene „müsste es irgendwie geben“, das stehe „noch sehr in Zukunft“.
+
 ---
 
 ## Weiterdenken

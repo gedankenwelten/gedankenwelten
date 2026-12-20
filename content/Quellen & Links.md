@@ -6948,3 +6948,12 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Recherchen zur Vergangenheit** | [n-tv nach dem Spiegel, 10.12.2026](https://www.n-tv.de/politik/AfD-Justizminister-Braemer-war-aktiver-Neonazi-id31632491.html) · [Tagesspiegel, 11.12.2026](https://www.tagesspiegel.de/politik/nicht-nur-nothdurft-und-willerauch-sachsen-anhalts-justizminister-bramer-soll-neonazi-vergangenheit-haben-16396830.html) · [taz, 12.12.2026](https://taz.de/AfD-Regierung-in-Sachsen-Anhalt/!6238039/) · [Spiegel, 15.12.2026](https://www.spiegel.de/politik/deutschland/afd-in-sachsen-anhalt-traeumte-siegmunds-justizminister-einst-vom-nationalen-sozialismus-a-cf37190a-4ec4-44c1-8338-5a3cea6d13af) (Bezahlschranke) |
 | **Reaktionen** | [LTO, 11.12.2026](https://www.lto.de/recht/nachrichten/n/sachsen-anhalt-afd-jusitzminister-braemer-dav-brak-drb-richterbund) · [Volksstimme, 17.12.2026](https://www.volksstimme.de/sachsen-anhalt/so-reagieren-landespolitiker-auf-die-vergangenheit-des-neuen-justizministers-von-sachsen-anhalt-4375976) |
 | **Programm** | [AfD Sachsen-Anhalt, Regierungsprogramm 2026, Kap. VII Justiz](https://afd-lsa.de/wp-content/uploads/2026/07/AfD_Sachsen-Anhalt_Regierungsprogramm_2026_230726-web.pdf) · [Antworten an den Richterbund](https://www.richterbund-sachsen-anhalt.de/fileadmin/Sachsen-Anhalt/Dokumente/AFD_Wahlpruefsteine.pdf) |
+
+## Johannes Euler / Commons jenseits von Markt und Staat
+
+| | |
+|---|---|
+| **Vortrag / Video** | [Jenseits von Markt und Staat? Commons – Eine Einführung (Rethinking Economics Kiel, 2021)](https://www.youtube.com/watch?v=v6uciQU0tuk) |
+| **Notiz** | [[Johannes Euler — Commons jenseits von Markt und Staat]] |
+| **DenkerVita** | [[DenkerVita/Johannes Euler]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Euler_Commons_Einfuehrung_Transkript.txt` |

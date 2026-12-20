@@ -2,7 +2,7 @@
 title: "Wie teilt man eine endliche Welt?"
 date: 2026-12-05
 erstellt: 2026-12-05
-aktualisiert: 2026-12-18
+aktualisiert: 2026-12-20
 description: "Wer glaubt, es reiche nicht für alle, greift zu. Am Bodensee einigten sich Fischer jedes Jahr neu, beim Ozon die ganze Welt. Offene Fragen dazu, wie man teilt, was nicht mehr wächst."
 raetsel: "Ein Brot, rund wie die Welt. Einer kommt mit dem Schwert, die anderen mit einem Seil."
 panorama-art: wachsend
@@ -94,6 +94,8 @@ Und sie hat Feinde. Extreme Ungleichheit in einer Gruppe verhindert Kooperation 
 
 Wie alt diese Kunst ist, zeigen die Jäger und Sammler. Gleichheit war bei ihnen keine Gabe, sondern Arbeit: Eine Vergleichsstudie über vier afrikanische Wildbeutergruppen zählt sechs Mechanismen, von der Mobilität über breites Teilen bis zur Entscheidung im Konsens, und beschreibt „moralisch geeinte Koalitionen“, die Machtstreben gemeinsam unterdrücken ([Thomson u. a. 2025](https://doi.org/10.1177/10693971251338210), vergleichende Studie). Wo sich eine Ressource besitzen und verteidigen ließ, kippte es auch ohne Acker: An der Pazifikküste Nordamerikas gingen geballte Fischgründe, vor allem Lachs, mit Rangordnung und Sklaverei einher ([Smith & Codding 2021](https://doi.org/10.1073/pnas.2016134118), Vergleich von 89 Gesellschaften).
 
+Dasselbe zeigt sich bei der Wasserversorgung. Eine systematische Übersicht über 174 gelungene Fälle ländlicher Gemeinschaftsversorgung in ärmeren Ländern fand, dass sie in größerem Maßstab nur hält, wenn sie ein „plus“ bekommt, langfristige Unterstützung von außen mit Geld und technischem Rat ([Hutchings u. a. 2015](https://doi.org/10.2166/wp.2015.128), Übersichtsarbeit). In Cochabamba bohrten Nachbarschaften eigene Brunnen, wo die Stadtwerke nicht hinkamen; seit 2024 dürfen erste Komitees Wasser aus dem staatlichen Stausee kaufen (→ [[Geistesblitz/Johannes Euler — Commons jenseits von Markt und Staat#Wasser, das man selbst gebohrt hat|Euler, Nachbesprechung]]).
+
 Teilen ohne Herrscher gibt es also, aber selten ohne Führung, Regeln und Strafen, und fast nie ohne einen größeren Rahmen, der es zulässt.
 
 **Die Stimmen**
@@ -107,6 +109,7 @@ Teilen ohne Herrscher gibt es also, aber selten ohne Führung, Regeln und Strafe
 - **[[Denker/Michael Hampe — Konkurrenz oder Kooperation#Zwei Anarchismen und ein Gott aus Software|Michael Hampe]]** (Philosoph): Er trennt den Anarchismus Kropotkins, *„Wir brauchen alle. Es gibt gar nicht Starke und Schwache“*, von einem rechten, der den Staat loswerden will, damit die Starken sich entfalten.
 - **[[Geistesblitz/Rainer Mausfeld — Was unterscheidet den menschlichen Geist#Die Schutzbalken sind älter als die Demokratie|Christopher Boehm]]**, über Rainer Mausfeld: Gleichberechtigte Jäger und Sammler hielten ihre Anführer durch eine „umgekehrte Dominanzhierarchie“ klein. Wer gegen den Tyrannen zusammensteht, so die Note, kann auch für ihn zusammenstehen.
 - **[[Denker/Carel van Schaik und Kai Michel — Die drei Naturen des Menschen#Der Sündenfall der Sesshaftigkeit|Carel van Schaik und Kai Michel]]** (Evolutionsbiologe und Historiker): Sobald Ernten nicht mehr geteilt, sondern besessen werden, folgen Reichtum, Macht, Herrschaft und Staat. Van Schaik warnt selbst davor, die Frühzeit zu romantisieren.
+- **[[Geistesblitz/Johannes Euler — Commons jenseits von Markt und Staat#Anerkennung, Aneignung, Verteidigung|Johannes Euler]]** (Ökonom und Commons-Forscher): Commons seien keine Sorte Gut, sondern eine Praxis, *„könnte eigentlich alles Commons sein oder werden“*, und darum immer umkämpft, es gehe um *„Anerkennung, Aneignung und Verteidigung“*. Sein eigenes Buch kennt aber auch Wasserkomitees, deren Präsident nach Auskunft eines Gesprächspartners *„ein Tyrann“* ist.
 
 <details><summary>Weitere Stimmen (4)</summary>
 
@@ -171,6 +174,7 @@ Unter allem liegt die Frage nach dem Hegemon. Orain beschreibt die liberalen Pha
 | 07.08.2026 | [[Denker/Arnaud Orain — Kapitalismus der Endlichkeit#Die Falle in der eigenen These\|Arnaud Orain — Kapitalismus der Endlichkeit]] | Keimzelle der ersten Frage und die Leitfrage des Panoramas |
 | 10.12.2026 | [[Denker/Carel van Schaik und Kai Michel — Die drei Naturen des Menschen#Die Starken klein halten\|Carel van Schaik und Kai Michel — Die drei Naturen des Menschen]] | Können Menschen Knappes teilen: umgekehrte Dominanzhierarchie (Boehm 1993), sechs Mechanismen und Koalitionen gegen Machtstreben (Thomson u. a. 2025), Ungleichheit bei Wildbeutern mit verteidigbaren Ressourcen (Smith u. a. 2010, Smith & Codding 2021), Graeber/Wengrow gegen Scheidel, frühe Demokratie und die offene Tür (Stasavage 2020) |
 | 18.12.2026 | [[Geistesblitz/Martin Oetting — Die Tragoedie der Allmende und das Entweder-oder#Wo die Tragödie wirklich eintritt\|Martin Oetting — Die Tragödie der Allmende und das Entweder-oder]] | Können Menschen Knappes teilen: Hardin 1998 („unmanaged“, aber nur Sozialismus oder Privatwirtschaft), Chiles Küstenrechte (Gelcich u. a. 2008) · Trägt das Teilen bis zur Welt: Fischbestände (FAO 2025, Hilborn u. a. 2020), Hochsee-Subventionen (Sala u. a. 2018), Hochseeabkommen, Grundwasser (Jasechko u. a. 2024), Orbit (ESA 2026, Rao u. a. 2020) |
+| 20.12.2026 | [[Geistesblitz/Johannes Euler — Commons jenseits von Markt und Staat#Wasser, das man selbst gebohrt hat\|Johannes Euler — Commons jenseits von Markt und Staat]] | Können Menschen Knappes teilen: Wasserkomitees in Cochabamba (Wutich 2009, Euler 2020), Gemeinschaftsversorgung braucht ein „plus“ von außen (Hutchings u. a. 2015), Wasserqualität in Kolumbien (Galezzo u. a. 2026), Misicuni-Lizenzen 2024, kolumbianisches Dekret 0960 von 2025 |
 ---
 
 ## Verbindungen

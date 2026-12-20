@@ -2,7 +2,7 @@
 title: "Wann darf der Staat Preise setzen?"
 date: 2026-10-10
 erstellt: 2026-10-10
-aktualisiert: 2026-12-02
+aktualisiert: 2026-12-20
 description: "Zwei Ökonominnen bauten 2022 dieselbe Gaspreisbremse und erzählen sie verschieden, als Signal und als Schutz. Drei offene Fragen: Muss der Preis in der Knappheit sprechen, wer bekommt die Entlastung, und wer verdient am Deckel?"
 raetsel: "Eine Hand liegt über der Waage. Wessen Ärmel das ist, sagt keiner."
 panorama-art: wachsend
@@ -49,6 +49,8 @@ Zwischen Deckel und freiem Preis liegt ein drittes Instrument: Der Staat setzt k
 
 Am dichtesten ist der Befund dort, wo ein Deckel auf Dauer gilt. Eine Übersicht über die empirische Literatur zur Mietregulierung findet, dass sie den Anstieg der gedeckelten Mieten bremst und eine breite Reihe von Nebenwirkungen hat ([Kholodilin 2024](https://doi.org/10.1016/j.jhe.2024.101983), Literaturübersicht). Diesen langen Deckel verhandelt [[Schoener Wohnen#Enteignen, regulieren oder bauen?|Schöner Wohnen]].
 
+Beim Wasser setzt der Staat einen Preis, von dem kaum jemand erwartet, dass er spricht. Bayern erhebt seit Juli 2026 als vierzehntes Land ein Entgelt auf Grundwasser, 10 Cent je Kubikmeter, zweckgebunden für den Wasserschutz ([Art. 79 BayWG](https://www.gesetze-bayern.de/Content/Document/BayWG-79)); die anderen Länder verlangen für die öffentliche Versorgung zwischen 5 und 31 Cent ([VKU, 22.05.2026](https://www.vku.de/themen/preise-und-gebuehren/artikel/neue-vku-grafik-wasserentnahmeentgelte-der-bundeslaender-2026-im-vergleich/)). Ob solche Entgelte die Entnahmen senken, ist kaum erforscht. Haushalte reagieren im Mittel wenig auf den Wasserpreis ([Marzano u. a. 2018](https://doi.org/10.1016/j.envsoft.2017.12.017), Meta-Regression), und die Menge regelt ohnehin die Behörde: In Treuchtlingen vergibt sie die Rechte aller Entnehmer an einem übernutzten Tiefenspeicher gemeinsam neu, das Entgelt steht daneben als Zeichen (→ [[Zeitgeist/BR Unkraut — Wem gehoert unser Wasser#Wem gehört das Grundwasser?|Wem gehört das Grundwasser?]]).
+
 **Die Stimmen**
 
 - **[[Veronika Grimm — Der Preis als Signal (Jung & Naiv 612)#Die Gaskommission|Veronika Grimm]]** — Der Gaspreis bleibt dauerhaft etwa doppelt so hoch wie früher; die Bremse soll den „Kosten-Tsunami“ abfedern und den Sparanreiz an der letzten Kilowattstunde erhalten, und wer die Last tragen kann, soll sie tragen.
@@ -62,13 +64,15 @@ Am dichtesten ist der Befund dort, wo ein Deckel auf Dauer gilt. Eine Übersicht
 - **[[Veronika Grimm — Der Preis als Signal (Jung & Naiv 612)#CO2-Preis oder CO2-Budget?|Tilo Jung]]** — Ein Preis rationiert über den Geldbeutel, und den Reichen ist er egal; ein gleiches Budget für jeden wäre fairer.
 - **[[Isabella Weber — Antifaschistische Wirtschaftspolitik#Die Nächte in der Gaskommission|Andreas Audretsch]]** — Nach Wochen des Ringens mit der FDP habe man die Preise *„einfach gedeckelt am Ende, weil es klar war, es geht nicht mehr“*.
 
-<details><summary>Weitere Stimmen (5)</summary>
+<details><summary>Weitere Stimmen (7)</summary>
 
 - **[[Dirk Specht — Das Ende des Erdoels beginnt jetzt#Tankrabatt und Abregelung|Dirk Specht]]** — Bei diesen Entlastungen wäre es vermutlich besser gewesen, gar nichts zu tun.
 - **[[Elif Eralp — Berlin-Wahl 2026 bei Jung und Naiv#Mieten sind Armutspolitik|Elif Eralp]]** — Der Mietendeckel war *„eine super Sache“* und scheiterte an der Zuständigkeit; wer deckelt, braucht einen Plan B.
 - **[[Isabella Weber — Antifaschistische Wirtschaftspolitik#Berlin und der Artikel 15|Tim Klüssendorf]]** — In Berlin helfe ein Mietendeckel jetzt mehr als eine Vergesellschaftung, deren Kosten niemand absehen kann.
 - **[[Thomas Fricke — Wie die Wirtschaftskrise den Rechten nützt (Surplus)#Die Anti-Ohnmacht Agenda|Thomas Fricke]]** — Spekulative Preisschübe früh erkennen und gegensteuern, statt sie laufen zu lassen.
 - **[[Nachtsitzung — TheTrumpWeek Oelkrise, KI-Staatsfonds, Thiel#Die Ölreserven gehen zur Neige|Benjamin Biersky]]** — Die freigegebenen Reserven gehen zu Ende, *„der Krieg dauert einfach zu lange“*, und man hatte vorher nicht genug gespeichert.
+- **[[Zeitgeist/BR Unkraut — Wem gehoert unser Wasser#Zehn Cent für tausend Liter|Thomas Keller]]** (Leiter des Wasserwirtschaftsamts Ansbach) — Beim Wassercent gehe es um Wertschätzung, *„es ist nichts wert, was nichts kostet“*.
+- **[[Zeitgeist/BR Unkraut — Wem gehoert unser Wasser#Zehn Cent für tausend Liter|Anneliese Dischinger]]** (Wassergruppe Treuchtlingen) — Zehn Cent für tausend Liter, für den Abfüller 25.000 Euro im Jahr: *„Ich denke, das bezahlen die aus der Portokasse.“*
 
 </details>
 
@@ -180,6 +184,7 @@ Wie schwer Kosten und Aufschläge zu trennen sind, zeigt das Niedrigwasser am Rh
 | 22.11.2026 | [[Isabella Weber — Antifaschistische Wirtschaftspolitik#Deckeln statt überweisen\|Isabella Weber — Vier Wochen später (Surplus)]] | Wer bekommt die Entlastung? Der Deckel als Versicherung gegen den Schock, die Überweisung als Risiko beim Einzelnen; dazu die Bauform der Bremse 2023 und die steuerpflichtige Pauschale |
 | 22.11.2026 | [[Thomas Laschyk — Wer den Spritpreis macht#Nachbesprechung\|Thomas Laschyk — Wer den Spritpreis macht]] | Knappheit oder Marktmacht am Kraftstoffmarkt: Transparenz als zweischneidiges Werkzeug (Dänemark 1993, Perth, Montag u. a. 2026, Chile, Übersicht 2026, Höchstpreis als Treffpunkt) und Entflechtung (US-Divorcement, Maryland, Hastings, § 32f, CMA 2023) |
 | 02.12.2026 | [[Zeitgeist/ARTE Re — Europas Fluesse ohne Wasser#Was kostet ein trockener Rhein?\|ARTE Re — Europas Flüsse ohne Wasser]] | Knappheit oder Marktmacht beim Niedrigwasser: regionale Kraftstoffaufschläge 2018 und 2026 (de Haas 2019, Bundesbank 2026), Kosten, die im Verbraucherpreis kaum auftauchen |
+| 20.12.2026 | [[Zeitgeist/BR Unkraut — Wem gehoert unser Wasser#Wem gehört das Grundwasser?\|BR Unkraut — Wem gehört unser Wasser?]] | Muss der Preis sprechen, beim Grundwasser: Bayerns Wassercent (10 Cent, Freibetrag je Entnehmer), Entgelte der Länder (VKU 2026), Haushalte reagieren wenig auf den Wasserpreis (Marzano u. a. 2018), die Menge regelt der Bescheid |
 
 ---
 

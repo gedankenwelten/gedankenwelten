@@ -420,6 +420,10 @@ Eine Bürgergenossenschaft im Harz macht Engels' Erfahrung: In Bad Grund kauft s
 
 Das Nahwärmenetz, das 40 von 60 Haushalten wollten und dreimal geänderte Förderregeln verhinderten, ist dort das Gegenbild zum Bodensee: ein Teilen, das am Rahmen scheiterte, den der Staat setzte.
 
+### → [[Zeitgeist/BR Unkraut — Wem gehoert unser Wasser|BR Unkraut — Wem gehört unser Wasser?]]
+
+Ein Dorf im Allgäu holte sich laut der Reportage Ende der Achtziger seine Wasserversorgung von der Gemeinde zurück und trägt sie seither selbst, mit wenigen Ehrenamtlichen. So unsere Lesart: eine vorgelebte Alternative, wie Engels sie meint.
+
 ---
 
 ## Weiterdenken

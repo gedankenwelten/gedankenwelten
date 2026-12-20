@@ -314,6 +314,10 @@ Zwei Tage nach den Wahlen, in denen dieser Widerstand eine Wahlkampffrage war, l
 
 Die ARTE-Sendung zeigt das Rechenzentrum von oben, als Punkt auf der Karte und als Wette der Börse, und nennt den Posten, der bei vielen ankommt: Strom wurde 2025 in den USA im Schnitt 6,7 Prozent teurer, zum Teil wegen der Rechenzentren.
 
+### → [[Zeitgeist/BR Unkraut — Wem gehoert unser Wasser|BR Unkraut — Wem gehört unser Wasser?]]
+
+Dieselbe Frage in einer fränkischen Kleinstadt, diesmal beim Wasser: Ein Abfüller fördert Tiefengrundwasser unter der Stadt. Die Bürgermeisterin verweist auf die Gewerbebetriebe, eine Aktivistin auf Schulen und Gehwege, die ein fairer Wasserpreis bezahlen könnte.
+
 ---
 
 ## Weiterdenken

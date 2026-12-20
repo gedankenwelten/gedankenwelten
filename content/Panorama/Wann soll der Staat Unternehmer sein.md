@@ -2,7 +2,7 @@
 title: "Wann soll der Staat Unternehmer sein?"
 date: 2026-11-25
 erstellt: 2026-11-25
-aktualisiert: 2026-12-02
+aktualisiert: 2026-12-20
 description: "Eigentum bindet, Wettbewerb bricht Macht, und wer entscheidet, wer führt? Vier offene Fragen zum Staat als Eigentümer und Lenker, von Ahlen 1947 bis zum Nvidia-Chef 2026."
 raetsel: "Zwei Hände greifen nach einem Schlüssel. Wo die Tür ist, fragt keiner."
 panorama-art: wachsend
@@ -101,6 +101,7 @@ Wie der Eigentümer verdient, bestimmt die Regulierung. Ein Netz verdient nicht 
 - **[[Tom Krebs — Wege aus der Krise und neoliberale Maerchen#Wo kein Wettbewerb ist, kostet das Kapital nur|Tom Krebs]]:** Im natürlichen Monopol bringt privates Kapital nur Kosten, keinen Wettbewerb; der Eigentümer muss aber auch wollen.
 - **[[Dirk Specht — Strom, Merit Order und Grossbatterien#Netzausbau ist nie zu teuer — er ist nur falsch berechnet|Dirk Specht]]:** Private Betreiber melken alte Netze; Netzausbau sei nie zu teuer, nur falsch gerechnet.
 - **[[Laura Zoeckler — Buergerenergie und die Demokratisierung der Energiewende#Die Genossenschaft — Demokratie als Rechtsform|Laura Zöckler]]:** Zwischen Staat und Konzern liegt die Genossenschaft als dritter Weg, Eigentum der Bürger mit einer Stimme je Mitglied.
+- **[[Geistesblitz/Johannes Euler — Commons jenseits von Markt und Staat#Wasser, das man selbst gebohrt hat|Johannes Euler]]** (Ökonom und Commons-Forscher): In Cochabamba legten Nachbarn eigene Wassernetze, wo der städtische Versorger nicht hinkam, und hielten ihm entgegen, als er sein Netz ausbauen wollte: *„Wir haben da jetzt so viel Arbeit reingesteckt, dass das unser ist.“* Ein Eigentümer neben Staat und Konzern, der vom Staat zugleich bedroht wird und auf ihn angewiesen ist.
 
 *Eine Stimme, die gegen öffentliche Netze argumentiert, fehlt im Bestand noch. Bis dahin steht ihr Einwand nur im Sachstand: die Niederlande, Helm, die Monopolkommission.*
 
@@ -137,6 +138,7 @@ Die Forschung sieht das Problem weniger im Eigentum als in der Verbindung. Wird 
 | 22.11.2026 | [[Isabella Weber — Antifaschistische Wirtschaftspolitik#Ahlen oder Erhard?\|Isabella Weber — Antifaschistische Wirtschaftspolitik]] | Wer soll wirtschaftliche Macht brechen? Ahlener Programm, Hessen 1946, Generalstreik 1948, Freiburger Kreis, Bonefeld 2017, Köhler & Nientiedt 2021, Fevre 2026, Shearmur 2006 |
 | 25.11.2026 | [[Zeitgeist/auslandsjournal — Trumps Buddies#Wenn der Präsident bestimmt, wer ein Unternehmen führt\|auslandsjournal — Trumps Buddies]] | Darf eine Regierung bestimmen, wer ein Unternehmen führt? Kennedy und US Steel 1962, GM 2009, Intel und golden share 2025, Faccio 2006, Acemoglu u. a. 2016, Fan u. a. 2007 · Anlass des Panoramas |
 | 02.12.2026 | [[Zeitgeist/Greenpeace — Katherina Reiche und die Gasindustrie#Wem dient das Netz?\|Greenpeace — Katherina Reiche und die Gasindustrie]] | Wem sollen die Netze gehören? Rendite-Regulierung (BNetzA 2024, Dunkle Werner & Jarvis 2026), Gasnetz-Spirale (Agora 2023), Bundeseinstieg TenneT 2026 · aus der Nachbesprechungs-Analyse vom 02.12. nachgetragen (Waise seit 10.10.) |
+| 20.12.2026 | [[Geistesblitz/Johannes Euler — Commons jenseits von Markt und Staat#Wasser, das man selbst gebohrt hat\|Johannes Euler — Commons jenseits von Markt und Staat]] | Wem sollen die Netze gehören? Selbst gebaute Wassernetze in Cochabamba gegen den Ausbau des städtischen Versorgers (Euler 2020), Lizenzen für Komitees am Misicuni-Stausee 2024, Gemeinschafts-Wasserversorgung in Kolumbien und Dekret 0960 von 2025 |
 ---
 
 ## Verbindungen

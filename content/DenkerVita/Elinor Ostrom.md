@@ -93,3 +93,4 @@ Ostrom lässt sich schwer einem Lager zuordnen, und beide Seiten berufen sich au
 - [[Panorama/Wie teilt man eine endliche Welt|Wie teilt man eine endliche Welt?]]
 - [[Panorama/Wie viel Reichtum vertraegt eine Demokratie|Wie viel Reichtum verträgt eine Demokratie?]]
 - [[Panorama/Demokratische Wertschoepfung|Demokratische Wertschöpfung]]
+- [[Zeitgeist/BR Unkraut — Wem gehoert unser Wasser|BR Unkraut — Wem gehört unser Wasser?]] — Grundwasser in Bayern: ein Dorf im Allgäu, das seine Quellen selbst verwaltet, und ein gemeinsamer Tiefenspeicher in Mittelfranken, dessen Nutzungsrechte die Behörde für alle Entnehmer zugleich neu vergibt.

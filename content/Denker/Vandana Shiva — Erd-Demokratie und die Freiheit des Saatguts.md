@@ -254,4 +254,8 @@ Der Film beschreibt dasselbe Muster an der KI: erst das Wissen anderer nehmen, d
 
 Anke Graneß beschreibt, wie relationale Epistemologien Wissen als lebendig, gemeinsam geprüft und kein Besitz einzelner Autorinnen verstehen, ein Gegenstück zu Shivas Kampf gegen das Patent auf altes Wissen, das bei ihr ohne die Anleihe bei der Quantenphysik auskommt.
 
+### → [[Geistesblitz/Johannes Euler — Commons jenseits von Markt und Staat#Der Zaun um die Weide|Johannes Euler — Commons jenseits von Markt und Staat]]
+
+Der Ökonom Johannes Euler nennt Patente auf Wissen mit James Boyle eine zweite Einhegung und will im Commoning die Trennung von Produktion und Sorgearbeit aufheben. Der Neem-Fall und die *production boundary* sind dort zwei Seiten derselben Grenzziehung (so unsere Lesart).
+
 ---

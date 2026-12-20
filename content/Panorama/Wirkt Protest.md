@@ -248,6 +248,10 @@ Die Monate vor dem Wahlsieg von innen: Plenen mit Handzeichen, Märsche, der 15.
 
 Eine Folge der Schüsse in Minneapolis, die weder von der Straße noch aus dem Kongress kam: elf Monate danach die Mordanklage einer Staatsanwaltschaft gegen einen der Schützen (unsere Einordnung). Und in seiner Aussage unterscheidet der Angeklagte zwischen dem friedlichen Protestierenden auf dem Gehweg und den *„agitators“* mit Schutzbrille.
 
+### → [[Zeitgeist/BR Unkraut — Wem gehoert unser Wasser|BR Unkraut — Wem gehört unser Wasser?]]
+
+Eine frühere Sprecherin der Letzten Generation geht heute an Haustüren statt auf die Straße. In Treuchtlingen begleitet Aimée van Baalen eine Wasser-Initiative, und die Reportage zeigt, wie schwer die leise Form Aufmerksamkeit findet.
+
 ---
 
 ## Weiterdenken
