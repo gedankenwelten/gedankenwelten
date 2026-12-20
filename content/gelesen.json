@@ -5,13 +5,13 @@
  "pfade": [
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
-   "leser": 166,
-   "aufrufe": 181
+   "leser": 167,
+   "aufrufe": 182
   },
   {
    "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-   "leser": 165,
-   "aufrufe": 196
+   "leser": 166,
+   "aufrufe": 198
   },
   {
    "pfad": "/DenkerVita/Hans-Maggi",
@@ -315,13 +315,13 @@
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 46,
-     "aufrufe": 58
+     "leser": 47,
+     "aufrufe": 60
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 32,
-     "aufrufe": 34
+     "leser": 33,
+     "aufrufe": 35
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -444,11 +444,6 @@
      "aufrufe": 3
     },
     {
-     "pfad": "/DenkerVita/Marina-Kormbaki",
-     "leser": 3,
-     "aufrufe": 3
-    },
-    {
      "pfad": "/Zeitgeist/Der-Entscheidende-Punkt-Siegmund-wird-Ministerpraesident",
      "leser": 3,
      "aufrufe": 3
@@ -505,6 +500,11 @@
     },
     {
      "pfad": "/DenkerVita/Marcant",
+     "leser": 2,
+     "aufrufe": 2
+    },
+    {
+     "pfad": "/DenkerVita/Marina-Kormbaki",
      "leser": 2,
      "aufrufe": 2
     },
@@ -615,13 +615,13 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 166,
-     "aufrufe": 181
+     "leser": 167,
+     "aufrufe": 182
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 165,
-     "aufrufe": 196
+     "leser": 166,
+     "aufrufe": 198
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
@@ -940,13 +940,13 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 166,
-     "aufrufe": 181
+     "leser": 167,
+     "aufrufe": 182
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 165,
-     "aufrufe": 196
+     "leser": 166,
+     "aufrufe": 198
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
@@ -1245,13 +1245,13 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 166,
-     "aufrufe": 181
+     "leser": 167,
+     "aufrufe": 182
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 165,
-     "aufrufe": 196
+     "leser": 166,
+     "aufrufe": 198
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",

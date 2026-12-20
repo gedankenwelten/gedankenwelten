@@ -40,6 +40,14 @@ Am 6. Dezember 2024 erklärten die Vereinten Nationen den 21. Dezember zum Weltt
 - [[Gert Scobel — Meditation kann gefaehrlich sein]] — was wirkt, hat Nebenwirkungen
 - [[S.N. Goenka — Vipassana]] — die Übung selbst, aus der Tradition, aus der wir kommen
 
+## 2026-12-20 · Internationaler Tag der menschlichen Solidarität
+
+Im Dezember 2005 erklärten die Vereinten Nationen den 20. Dezember zum Tag der menschlichen Solidarität. Solidarität, heißt es im Beschluss, sei ein grundlegender und universeller Wert, auf dem die Beziehungen zwischen den Völkern ruhen sollen. Wie das im Alltag aussieht, zeigt sich oft an einer Schlange vor der Essensausgabe. Wer dort Brot verteilt, lebt Solidarität, und doch steht die Schlange nur da, weil etwas anderes nicht mehr trägt. Martin Gronemeyers Dokumentation folgt den Tafeln in Deutschland, den Restos du Cœur in Frankreich und den Food Banks der USA und fragt, was aus einem Recht wird, wenn die Gabe es immer zuverlässiger ersetzt.
+
+- [[ARTE — Die Almosenfalle]]
+- [[Barbara Prainsack — Solidaritaet NEU DENKEN]] — wann Solidarität demütigt und wie Institutionen aussähen, die es nicht tun
+- [[Was ist Grosszuegigkeit]] — die offene Frage dahinter: Beginnt Großzügigkeit, wo der Anspruch endet?
+
 ## 2026-12-18 · Internationaler Tag der Migrantinnen und Migranten
 
 Am 18. Dezember 1990 beschlossen die Vereinten Nationen einen Vertrag, der Wanderarbeiter und ihre Familien schützen soll, zehn Jahre später machten sie das Datum zum Tag der Migrantinnen und Migranten. Beigetreten sind dem Vertrag vor allem Länder, aus denen Menschen weggehen; Deutschland und die Schweiz haben ihn nicht unterschrieben. Das Motto heißt in diesem Jahr „Beyond the Journey“, jenseits der Reise: Migration ist Teil einer Geschichte, aber nicht die ganze. Eine syrische Familie erzählt, was nach der Ankunft kommt, acht Jahre lang.
