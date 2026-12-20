@@ -321,6 +321,10 @@ Prainsacks Prüfsteine an einem Ort, an dem der Zugang zur Gesundheit fehlt: In 
 
 Am Abend der Siegmund-Wahl erklärt Hans Jessen den Erfolg der AfD mit einer Solidarität, die auf Ausschluss beruht, und dem Bild eines Rettungsboots mit zwanzig Plätzen für dreißig. Prainsacks drei Kriterien sagen, wann eine solche Schließung giftig wird.
 
+### → [[Zeitgeist/ARTE — Die Almosenfalle|ARTE — Die Almosenfalle]]
+
+Die Schlange vor der Tafel ist ein Fall für Prainsacks drittes Prinzip, Demütigung vermeiden, außerhalb des Staates (so unsere Lesart): Der Nahrungsgeograph Timo Sedelmeier nennt den Nachweis der Bedürftigkeit einen „finanziellen Striptease“ und setzt der Gabe das Recht „ohne Ansehen der Person“ entgegen. Die Anthropologin Bénédicte Bonzi will das Recht auf Nahrung in die Verfassung schreiben, dort, wo Prainsack fragt, ob der Boden der Grundbedürfnisse hingehört.
+
 ---
 
 ## Weiterdenken

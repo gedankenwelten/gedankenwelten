@@ -22,6 +22,30 @@ Die Gedankenwelten (luc)
 
 *Alles fließt — auch eine Gedankenwelt. Hier sammelt sich, was zuletzt entstanden ist.*
 
+### Zeitgeist
+
+> **20.12.** — [[Zeitgeist/ARTE — Die Almosenfalle|ARTE — Die Almosenfalle]]
+>
+> Was als Hilfe für einen Winter begann, ist vierzig Jahre später ein Netz mit Lagern, Verträgen und Steuervorteilen. Je besser es trägt, desto weniger fragt jemand, warum es nötig ist.
+
+> **18.12.** — [[Zeitgeist/Koschi Politik — Anklage im Fall Alex Pretti|Mordanklage im Fall Alex Pretti — elf Monate bis zur Akte]]
+>
+> Elf Monate nach den Schüssen auf Alex Pretti klagt Minnesota einen Grenzschutzbeamten wegen Mordes an. Koschi geht die Anklage durch — und was zwischen Akte und Gericht noch steht.
+
+> **18.12.** — [[Zeitgeist/MONITOR — Abschiebungen vs. Fachkräfte|MONITOR — Abschiebungen vs. Fachkräfte]]
+>
+> Zehn Jahre Bäcker, dann abgeschoben: Die Theorieprüfung fehlte, dazu alte Bagatellstrafen. MONITOR zeigt Betriebe, die Leute verlieren, die sie suchen, und einen Spurwechsel, den es kaum gibt.
+
+> **18.12.** — [[Zeitgeist/taz Reingehen — ICE-Razzia Hyundai und ein Jahr Schwarz-Rot|taz Reingehen — ICE-Razzia Hyundai und ein Jahr Schwarz-Rot]]
+>
+> Eine Razzia in Georgia ging um die Welt, in der Bar nebenan redet man über Mieten. Dazu ein Jahr Schwarz-Rot, über das in den Ministerien kaum jemand offen reden will.
+
+> **17.12.** — [[Zeitgeist/Michael Sterner — Wie aus 20 Milliarden drei wurden|Michael Sterner — Wie aus 20 Milliarden drei wurden]]
+>
+> Ob ein Gesetz 20 oder 3 Milliarden kostet, hängt an einer Wette auf den Strompreis und daran, ob man den Nutzen mitzählt. Michael Sterner rechnet nach, und das Parlament setzt sich gegen die Ministerin durch.
+
+> → *13 weitere in* [[Zeitgeist]]
+
 ### Geistesblitz
 
 > **20.12.** — [[Geistesblitz/Henning Beck — Wie lange brauchen wir Menschen noch|Henning Beck — Wie lange brauchen wir Menschen noch?]]
@@ -52,6 +76,10 @@ Die Gedankenwelten (luc)
 >
 > Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben.
 
+> **20.12.** — [[Panorama/Was ist Grosszuegigkeit|Was ist Großzügigkeit?]]
+>
+> Beginnt Großzügigkeit, wo der Anspruch endet, und wer kann sie sich leisten? Vier offene Fragen nach der Lüneburger Utopie-Konferenz 2026, und die Stimmen, die sich an ihnen reiben.
+
 > **20.12.** — [[Panorama/Was bewirkt Meditation|Was bewirkt Meditation, und woran messen wir das?]]
 >
 > Der Scanner fand weniger, als versprochen wurde, das Verhalten mehr, als man dachte, und die Nebenwirkungen kamen spät zur Sprache. Drei offene Fragen zur Meditation und zu dem, was sich an ihr messen lässt.
@@ -64,11 +92,7 @@ Die Gedankenwelten (luc)
 >
 > Wer glaubt, es reiche nicht für alle, greift zu. Am Bodensee einigten sich Fischer jedes Jahr neu, beim Ozon die ganze Welt. Offene Fragen dazu, wie man teilt, was nicht mehr wächst.
 
-> **18.12.** — [[Panorama/ICE und die Menschen|ICE und die Menschen]]
->
-> Was die US-Einwanderungsbehörde tut, wen sie trifft und ob jemand dafür einsteht. Ein Überblick über Geld, Zahlen und Befugnisse, die Namen der Getöteten und drei offene Fragen.
-
-> → *15 weitere in* [[Panorama]]
+> → *16 weitere in* [[Panorama]]
 
 ### Spuren
 
@@ -93,30 +117,6 @@ Die Gedankenwelten (luc)
 > Ein Milliardär nennt ein Datum und die Instrumente, an denen man ihn prüfen kann. Diese Spur nimmt ihn beim Wort — und rechnet damit, dass er sich irrt.
 
 > → *2 weitere in* [[Spuren]]
-
-### Zeitgeist
-
-> **18.12.** — [[Zeitgeist/Koschi Politik — Anklage im Fall Alex Pretti|Mordanklage im Fall Alex Pretti — elf Monate bis zur Akte]]
->
-> Elf Monate nach den Schüssen auf Alex Pretti klagt Minnesota einen Grenzschutzbeamten wegen Mordes an. Koschi geht die Anklage durch — und was zwischen Akte und Gericht noch steht.
-
-> **18.12.** — [[Zeitgeist/MONITOR — Abschiebungen vs. Fachkräfte|MONITOR — Abschiebungen vs. Fachkräfte]]
->
-> Zehn Jahre Bäcker, dann abgeschoben: Die Theorieprüfung fehlte, dazu alte Bagatellstrafen. MONITOR zeigt Betriebe, die Leute verlieren, die sie suchen, und einen Spurwechsel, den es kaum gibt.
-
-> **18.12.** — [[Zeitgeist/taz Reingehen — ICE-Razzia Hyundai und ein Jahr Schwarz-Rot|taz Reingehen — ICE-Razzia Hyundai und ein Jahr Schwarz-Rot]]
->
-> Eine Razzia in Georgia ging um die Welt, in der Bar nebenan redet man über Mieten. Dazu ein Jahr Schwarz-Rot, über das in den Ministerien kaum jemand offen reden will.
-
-> **17.12.** — [[Zeitgeist/Michael Sterner — Wie aus 20 Milliarden drei wurden|Michael Sterner — Wie aus 20 Milliarden drei wurden]]
->
-> Ob ein Gesetz 20 oder 3 Milliarden kostet, hängt an einer Wette auf den Strompreis und daran, ob man den Nutzen mitzählt. Michael Sterner rechnet nach, und das Parlament setzt sich gegen die Ministerin durch.
-
-> **17.12.** — [[Zeitgeist/auslandsjournal — Handicap Trump|Handicap Trump — Ein Gipfel im Golfclub]]
->
-> Ein Gastgeber, der die Gästeliste schreibt und am Zimmerpreis verdient, ein Gast, der nur auf dem Bildschirm kommt und vor der Antwort auflegt: Drei ZDF-Korrespondenten erzählen den ersten Tag von Doral und streiten, was er wert ist.
-
-> → *12 weitere in* [[Zeitgeist]]
 
 ### Denker
 

@@ -6908,6 +6908,16 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Notiz** | [[Ulrich Ott — Meditation und das Ich]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Ott_Meditation_Scobel_Transkript.txt` |
 
+## Martin Gronemeyer (ARTE) / Die Almosenfalle
+
+| | |
+|---|---|
+| **Dokumentation** | [Die Almosenfalle – Ersetzen Freiwillige den Sozialstaat? (ARTE, 2026)](https://www.youtube.com/watch?v=r69Olqs_1mA) · [ARTE-Mediathek](https://www.arte.tv/de/videos/126926-000-A/die-almosenfalle/) |
+| **Notiz** | [[Zeitgeist/ARTE — Die Almosenfalle\|ARTE — Die Almosenfalle]] |
+| **DenkerVita** (neu) | [[DenkerVita/Timo Sedelmeier]] · [[DenkerVita/Bénédicte Bonzi]] · [[DenkerVita/Sabine Werth]] · [[DenkerVita/Andreas Steppuhn]] · [[DenkerVita/Yann Auger]] · [[DenkerVita/Jean-Louis Duprez]] · [[DenkerVita/Guillaume Garot]] · [[DenkerVita/Boris Tavernier]] · [[DenkerVita/Emily Broad Leib]] · [[DenkerVita/Lisa Moon]] · [[DenkerVita/Coluche]] · [[DenkerVita/John van Hengel]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Gronemeyer_Almosenfalle_Transkript.txt` · Sprecher: `Gronemeyer_Almosenfalle_Sprecher.txt` |
+| **Weiterlesen** | [Cour des comptes 2025, Aide alimentaire](https://www.ccomptes.fr/sites/default/files/2025-07/20250717-S2025-0876-Aide-alimentaire-financee-par-Etat-et-fonds-europeens.pdf) · [Sedelmeier 2013](https://doi.org/10.18156/eug-1-2013-art-6) · [Loopstra u. a. 2018](https://doi.org/10.1017/s0047279417000915) · [Caisse alimentaire commune Montpellier, Synthese 2025](https://www.chaireunesco-adm.com/IMG/pdf/_caisse_alimentaire_commune__synthese_rapport_recherche_action__mai_2025.pdf) |
+
 ## Henning Beck / Wie lange brauchen wir Menschen noch?
 
 | | |

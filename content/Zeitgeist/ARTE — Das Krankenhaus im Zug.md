@@ -168,6 +168,7 @@ Das Gesetz über eine nationale Krankenversicherung (National Health Insurance, 
 - [[Patrick Legun — Die Ziegelsklaven von Lahore]] — Ein Gelingen, das ein Fehlen zeigt: Der Freikauf ist dort „eine Rettung für die Geretteten und keine Lösung des Problems“, so wie der Phelophepa die Gesundheitsdienste ergänzen sollte und sie, so der Film, immer öfter auch ersetzt; anders als Leguns private Initiative ist der Zug allerdings ein Projekt der staatlichen Eisenbahn (unsere Einordnung).
 - [[Semsrott — Zur Gegenmacht]] — Die Note fragt bei Sanktionsfrei und dem Freiheitsfonds, wann praktische Solidarität in die Stabilisierung des Problems kippt, und dieselbe Frage stellt sich bei einem Zug, der ergänzen sollte und, so der Film, immer öfter auch ersetzt (unsere Einordnung).
 - [[Lacina Kone — Afrikas digitale Souveraenitaet]] — Dieselbe Lücke, eine andere Antwort: Koné sieht im Ärztemangel Afrikas das größte Feld für KI-gestützte Triage im Dorf, der Phelophepa bringt Behandlung, Studierende und eine Brillenwerkstatt auf Schienen; Konés Zahl von einem Arzt auf 20.000 Menschen trifft laut Faktencheck dort nur die am schlechtesten versorgten Regionen, nicht den Kontinent.
+- [[Zeitgeist/ARTE — Die Almosenfalle|ARTE — Die Almosenfalle]] — Dieselben zwei Verben in Europa: Der Nahrungsgeograph Timo Sedelmeier sagt über die Tafeln, sie ergänzten den Wohlfahrtsstaat und bärgen die Gefahr, ihn Stück für Stück zu ersetzen (so unsere Gegenüberstellung).
 
 ---
 

@@ -263,6 +263,10 @@ Das andere Ende des Ehrenamts. In Bad Grund trägt eine Menschenkette die Kisten
 
 In Stuttgart wird eine Rentnerin, die erst als Kundin kam, Helferin, „dass ich was zurückgeben kann, was ich empfange“. Der Dorfladen in Otersen hat eine ähnliche Tür: Eine Mutter räumt mit ihrem sechsjährigen Sohn Regale ein, weil er dort lernt, allein Brötchen zu holen, und sagt, mit bezahlten Menschen allein funktioniere das nicht. Beide Orte leben davon, dass man vom Kunden zum Mitmachenden werden kann.
 
+### → [[Zeitgeist/ARTE — Die Almosenfalle|ARTE — Die Almosenfalle]]
+
+Die Kehrseite des Ehrenamts, das eine Lücke füllt: Bei den Tafeln ist aus der Hilfe eine Institution geworden, auf die Ämter verweisen. Die Gründerin der Berliner Tafel hält einen Vordruck des Sozialamts in die Kamera, auf dem die Tafel schon zum Ankreuzen steht.
+
 ---
 
 ## Weiterdenken

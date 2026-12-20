@@ -273,6 +273,10 @@ Ein Junge, den die Reisenden für einen Bettler hielten, bezahlt ihr Essen, und 
 
 Ehrenamt auf dem Land: Vier Dörfer in Niedersachsen halten Bad, Gasthaus, Laden und ein leeres Haus selbst am Leben. Im Dorfladen von Otersen räumt eine Mutter mit ihrem sechsjährigen Sohn Regale ein und sagt, mit bezahlten Menschen allein funktioniere das nicht; wie bei Harry wird dort aus dem Kunden einer, der mitmacht.
 
+### → [[Zeitgeist/ARTE — Die Almosenfalle|ARTE — Die Almosenfalle]]
+
+Die große Form dessen, was Harry im Kleinen tut: Tafeln, Restos du Cœur und Food Banks in drei Ländern, mit Nachweis, Farbsystem und Rahmenverträgen. Die Gründerin der Berliner Tafel, Sabine Werth, sagt dort so deutlich wie Pfau, die Tafel leiste, was eigentlich der Staat leisten müsste; und wie in Harrys Bude sind manche Helferinnen ihre eigenen Kundinnen.
+
 ---
 
 ## Weiterdenken

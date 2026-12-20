@@ -266,6 +266,10 @@ Die Journalistin Gilda Sahebi erzählt, wie aus einem Einzelfall ein Bild für a
 
 MONITOR zählt die Verweigerer, der Ökonom Marcel Fratzscher zählt andere: Ein Drittel der Beziehenden sind Kinder und Jugendliche, rund 800.000 arbeiten und kommen trotzdem nicht aus. Maurice Höfgen ergänzt, die Unternehmen stellten gerade weniger ein. Dazu passt die Bilanz des IAB vom 15. Dezember, nach der der Rückgang der Arbeitsaufnahmen vor allem an der schwachen Wirtschaft liegt und in geringerem Umfang an der Bürgergeld-Reform.
 
+### → [[Zeitgeist/ARTE — Die Almosenfalle|ARTE — Die Almosenfalle]]
+
+Was neben dem Regelsatz steht, wenn er nicht reicht: die Tafel. Die ARTE-Doku zeigt den Vordruck eines Sozialamts, auf dem die Tafel schon zum Ankreuzen steht, und in Magdeburg Bürgergeld-Bezieher, die unter Androhung von Kürzungen Gemüse für die Tafel anbauen. Der Satz des Erzählers, die Lebensmittelpreise stiegen schneller als die Leistungen, reibt sich mit der IW-Rechnung hier.
+
 ---
 
 ## Weiterdenken
