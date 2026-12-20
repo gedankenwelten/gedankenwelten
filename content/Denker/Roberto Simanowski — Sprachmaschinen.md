@@ -351,6 +351,10 @@ Bei Anke Graneß steht der *Phaidros* neben Shawn Wilson und Davi Kopenawa, die 
 
 Das Wort, das Simanowski im Abschnitt über den Wertexport nennt, ausgeschrieben: Ubuntu als Haftung in beide Richtungen, gelebt im Nächstliegenden, und die Warnung, dass dasselbe Wort als Einheits-Rhetorik auch zum Maulkorb werden kann. Wer Ubuntu in Trainingsdaten schreiben will, bekommt beides mit.
 
+### → [[Geistesblitz/Henning Beck — Wie lange brauchen wir Menschen noch#Ein Fitnessstudio fürs Denken|Henning Beck — Wie lange brauchen wir Menschen noch?]]
+
+Simanowski lässt offen, ob es für die Kopfarbeit je ein Fitnessstudio geben wird. Der Hirnforscher Henning Beck sagt bei Daniel Jung, ohne sich auf ihn zu beziehen, es gebe eines längst: die Schule. Auch Beck fürchtet die Maschine, die sich „einschleimt“, und nutzt sie wie Simanowski als Widersprechende.
+
 ---
 
 ## Weiterdenken

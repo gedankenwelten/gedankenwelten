@@ -6907,3 +6907,12 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Vortrag / Video** | [Warum Meditation viel mächtiger ist, als wir bisher dachten – scobel im Gespräch](https://www.youtube.com/watch?v=gUXxb8UbYmU) |
 | **Notiz** | [[Ulrich Ott — Meditation und das Ich]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Ott_Meditation_Scobel_Transkript.txt` |
+
+## Henning Beck / Wie lange brauchen wir Menschen noch?
+
+| | |
+|---|---|
+| **Gespräch** | [Wie lange brauchen wir Menschen noch? Hirnforscher Dr. Henning Beck über KI](https://www.youtube.com/watch?v=ei6gyP5271A) — Mathe by Daniel Jung, 17.12.2026, 2:37 h |
+| **Notiz** | [[Geistesblitz/Henning Beck — Wie lange brauchen wir Menschen noch]] · Vitas [[DenkerVita/Henning Beck]] (neu) · [[DenkerVita/Daniel Jung]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Beck_Menschen_KI_Transkript.txt` · Sprecher: `Beck_Menschen_KI_Sprecher.txt` (Stimmabdruck) |
+| **Nachbesprechung** | [Brynjolfsson, Li & Raymond 2025](https://doi.org/10.1093/qje/qjae044) · [Sharma u. a. 2024](https://doi.org/10.48550/arxiv.2310.13548) · Panorama [[Panorama/Was macht die KI aus unserem Denken]] |

@@ -365,6 +365,10 @@ Beide sind Hirnforscher mit pädagogischem Anspruch — und beide kritisieren Sc
 
 Die empirische Flanke zu Misselhorns begrifflichem Rechnen-vs-Denken: Spitzer argumentiert von der Gehirnseite, sie philosophisch, und so unsere Brücke: Ihr gemäßigter Naturalismus lässt Befunde die Begriffe stützen, aber nicht ersetzen.
 
+### → [[Geistesblitz/Henning Beck — Wie lange brauchen wir Menschen noch#Das Orakel|Henning Beck — Wie lange brauchen wir Menschen noch?]]
+
+Der Hirnforscher Henning Beck kommt über Turing zum selben Bild: „Wir haben keine KI, wir haben ein Orakel.“ Er folgert daraus, vor Vertrauen komme Verlässlichkeit. Anders als Spitzer mit seiner „künstlichen Intuition“ betont er den Abstand zum Gehirn: Menschen verarbeiten keine Daten.
+
 ---
 
 ## Weiterdenken

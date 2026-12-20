@@ -294,6 +294,10 @@ Dieselbe Frage einen Schritt vor dem Schädel: Ein Exoskelett lernt, wie sein Tr
 
 Der umgekehrte Fall: Was aus dem Körper von Henrietta Lacks kam, blieb ungefragt in den Laboren; Leggett wurde genommen, was sie behalten wollte.
 
+### → [[Geistesblitz/Henning Beck — Wie lange brauchen wir Menschen noch#Der Gedanke ist kein Ding|Henning Beck — Wie lange brauchen wir Menschen noch?]]
+
+Der Hirnforscher Henning Beck hält es für so sinnvoll wie ein Stromkabel im Baum, Gedanken auszulesen und in ein anderes Gehirn zu laden. Der Gedanke sei kein Ding, sondern das Zusammenspiel der Zellen, in jedem Gehirn anders verschaltet. Die Doku zeigt, was trotzdem geht: die mühsam antrainierte Übersetzung einer Absicht bei einem Menschen, der mitmacht.
+
 ---
 
 ## Weiterdenken

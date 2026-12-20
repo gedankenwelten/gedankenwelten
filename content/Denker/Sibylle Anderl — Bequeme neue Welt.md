@@ -319,6 +319,10 @@ Ihre Sorge, wer mit dem Chatbot spricht, bleibe bei sich, trifft auf ein Produkt
 
 Anderls Befund an zwei Masterarbeiten, beide mit KI: Die eine wäre vor zwei Jahren eine Doktorarbeit gewesen, bei der anderen konnte die Kandidatin nicht erklären, was sie getan hatte. Bauckhage verbietet die KI trotzdem nicht. Getrennt hat die beiden Arbeiten, ob am Ende jemand erklären kann, was er gedacht hat.
 
+### → [[Geistesblitz/Henning Beck — Wie lange brauchen wir Menschen noch#Ein Gegenüber, das recht gibt|Henning Beck — Wie lange brauchen wir Menschen noch?]]
+
+Der Hirnforscher Henning Beck beschreibt dieselbe Bewegung: Je mehr KI sich einschleime, desto weniger sei man bereit, echte, anstrengende Gespräche mit Menschen zu führen. Anders als Anderl setzt er auf den bestellten Widerspruch, ein „KI-Parlament“ aus kritischen Fassungen seiner selbst.
+
 ---
 
 ## Weiterdenken
