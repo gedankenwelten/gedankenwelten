@@ -24,6 +24,10 @@ Die Gedankenwelten (luc)
 
 ### Zeitgeist
 
+> **20.12.** — [[Zeitgeist/Michael Sterner — Wie aus 20 Milliarden drei wurden|Michael Sterner — Wie aus 20 Milliarden drei wurden]]
+>
+> Ob ein Gesetz 20 oder 3 Milliarden kostet, hängt an einer Wette auf den Strompreis und daran, ob man den Nutzen mitzählt. Michael Sterner rechnet nach, und das Parlament setzt sich gegen die Ministerin durch.
+
 > **20.12.** — [[Zeitgeist/Kai Ambos — Gaza, Sudan, Myanmar und der Genozid|Kai Ambos — Gaza, Sudan, Myanmar und der Genozid]]
 >
 > Kein Genozid heißt nicht kein Verbrechen: Der Völkerrechtler Kai Ambos über das Myanmar-Urteil, die Absicht eines Staates, den vergessenen Sudan und eine Staatsräson, die Debatten verstummen lässt.
@@ -39,10 +43,6 @@ Die Gedankenwelten (luc)
 > **18.12.** — [[Zeitgeist/MONITOR — Abschiebungen vs. Fachkräfte|MONITOR — Abschiebungen vs. Fachkräfte]]
 >
 > Zehn Jahre Bäcker, dann abgeschoben: Die Theorieprüfung fehlte, dazu alte Bagatellstrafen. MONITOR zeigt Betriebe, die Leute verlieren, die sie suchen, und einen Spurwechsel, den es kaum gibt.
-
-> **18.12.** — [[Zeitgeist/taz Reingehen — ICE-Razzia Hyundai und ein Jahr Schwarz-Rot|taz Reingehen — ICE-Razzia Hyundai und ein Jahr Schwarz-Rot]]
->
-> Eine Razzia in Georgia ging um die Welt, in der Bar nebenan redet man über Mieten. Dazu ein Jahr Schwarz-Rot, über das in den Ministerien kaum jemand offen reden will.
 
 > → *14 weitere in* [[Zeitgeist]]
 

@@ -2,7 +2,7 @@
 title: "Michael Sterner — Wie aus 20 Milliarden drei wurden"
 description: "Ob ein Gesetz 20 oder 3 Milliarden kostet, hängt an einer Wette auf den Strompreis und daran, ob man den Nutzen mitzählt. Michael Sterner rechnet nach, und das Parlament setzt sich gegen die Ministerin durch."
 date: 17.12.2026
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-20
 tags:
   - zeitgeist
   - energiepolitik
@@ -214,6 +214,20 @@ Ein Teil des Einflusses ist unsichtbar. Für Großbritannien, wo das Parlament a
 Müllers Satz hat einen Vorläufer. Norbert Lammert sagte 2005 in seiner Antrittsrede als Bundestagspräsident: *„Das Parlament ist im Übrigen nicht Vollzugsorgan der Bundesregierung, sondern umgekehrt ist Auftraggeber.“* ([Bundestag 2005](https://www.bundestag.de/parlament/praesidium/reden/2005/013-245094)) Dass ein Ministerium die Verhandlungen seiner eigenen Fraktionen nicht begleitet, wie Sterner gehört haben will, wäre in diesem Gefüge ungewöhnlich. Belegt ist es nicht, und Müllers Dank an die Mitarbeiter des Hauses spricht eher dagegen.
 
 → Weiter im Panorama: **[[Panorama/Wie handelt eine Demokratie#Beraten oder entscheiden — wer tut was?|Beraten oder entscheiden — wer tut was?]]**, mit den Stimmen von Marco Bülow über den „Waschzettel“ der Ministerien bis Michael Hartmann über die Verwaltung, die die Texte formuliert.
+
+---
+
+## Was seither geschah
+
+*Stand: 20.12.2026. Das Video erschien am 10. Dezember, am Tag des Bundestagsbeschlusses.*
+
+**Der Bundesrat ließ das Gesetz passieren (18. Dezember).** Die Länder riefen den Vermittlungsausschuss nicht an, so wie es ihre Ausschüsse empfohlen hatten ([Bundesrat, Drucksache 735/26 (Beschluss)](https://www.bundesrat.de/drs.html?id=735-26%28B%29)). Das EEG 2027 ist ein Einspruchsgesetz, damit hat es den Bundesrat hinter sich. Es kann verkündet werden und tritt zum größten Teil am 1. Januar 2027 in Kraft ([BundesratKOMPAKT, TOP 58](https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html#top-58)). Zufrieden waren die Länder trotzdem nicht. In einer Entschließung bedauern sie, dass ihre Forderung nach einer höheren und dauerhaften Südquote nicht aufgegriffen wurde, und sehen den Pachtdeckel „weiterhin kritisch“. Zugleich begrüßen sie die Verbesserungen, die die Koalitionsfraktionen gegenüber dem Entwurf durchgesetzt haben.
+
+**Wer die Mehrkosten trägt.** Unter Punkt 10 kommt die Entschließung auf das Geld zurück. Der Bundesrat kritisiert, dass mögliche Mehrkosten der Koalitionseinigung durch eine Kürzung des Bundeszuschusses zu den Netzentgelten ausgeglichen werden sollen. Er fordert die Regierung auf, davon abzusehen. Das wäre, so unsere Einordnung, dieselbe Kasse, in der Sterners Gutachten einen Teil des Nutzens verbucht: die Netzentgelte.
+
+**Brüssel steht noch aus.** Bevor die neuen Förderregeln gelten, muss die EU-Kommission sie beihilferechtlich genehmigen. Der Vorbehalt in § 104 gilt nicht einzelnen Punkten, sondern dem ganzen Teil des Gesetzes, der Zahlungsansprüche und Ausschreibungen regelt, soweit ein Anspruch nach dem 31. Dezember 2026 entsteht. Das schließt die Ausschreibungen für Biogas ein, ebenso die für Windräder an Land, in denen die Südquote steckt. Ausschreiben darf die Bundesnetzagentur schon vorher, Zuschläge erteilen erst nach der Genehmigung. So steht es in der Begründung, die sich auf das Verfahren beim EEG 2021 beruft ([Drucksache 21/9691](https://dserver.bundestag.de/btd/21/096/2109691.pdf), zu § 104). Die bisherige Genehmigung läuft zum Jahresende aus ([SFV](https://www.sfv.de/beihilferecht-eeg2027)). Eine Frist, bis wann die Kommission entscheiden muss, gibt es nicht ([pv magazine, 18.12.2026](https://www.pv-magazine.de/2026/12/18/bundesrat-laesst-eeg-2027-und-netzanschlusspaket-passieren/)). Die Länder fordern die Regierung auf, die Genehmigung „mit Nachdruck voranzutreiben“. Ist sie erteilt, macht das Wirtschaftsministerium sie im Bundesanzeiger bekannt. Bis zum 20. Dezember haben wir keine Meldung über eine Genehmigung gefunden.
+
+**Die Rechnung des Ministeriums.** Eine neue Kostenschätzung des Wirtschaftsministeriums, die ihre Annahme zum Strompreis offenlegt, haben wir bis zum 20. Dezember nicht gefunden. Eine Antwort des Hauses auf Sterners Gegenrechnung ebenso wenig. Der Bericht des federführenden Ausschusses sagt über die Änderungen der Fraktionen nur, ob sich aus ihnen weitere Haushaltsausgaben ergeben, sei „dem Änderungsantrag nicht zu entnehmen“ ([Drucksache 21/9691](https://dserver.bundestag.de/btd/21/096/2109691.pdf), S. 5). Die einzige amtliche Zahl zur beschlossenen Fassung, die wir kennen, bleibt die des Haushaltsausschusses: 3,2 Milliarden für die Jahre 2027 bis 2032 (→ [[#Wer hat das EEG gerettet?|oben]]). Eine amtliche Rechnung über die ganze Förderdauer kennen wir nicht.
 
 ---
 
