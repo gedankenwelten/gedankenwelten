@@ -6936,3 +6936,15 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **DenkerVita** | [[DenkerVita/Kai Ambos]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Ambos_Genozid_Transkript.txt` · Sprecher: `Ambos_Genozid_Sprecher.txt` |
 | **Weiterlesen** | [Ambos, Just Security](https://www.justsecurity.org/165365/genocide-after-myanmar-icj/) · [Cohen & Shany, Just Security](https://www.justsecurity.org/165595/gambia-myanmar-unsettling-law-of-genocide/) · [UN-Menschenrechtsrat, A/HRC/61/77](https://documents.un.org/api/symbol/access?s=A/HRC/61/77&l=en&t=pdf) · Ambos: *Staatsräson nach Gaza* (Campus 2026) |
+
+## Bennet Brämer / DenkerVita
+
+| | |
+|---|---|
+| **DenkerVita** | [[DenkerVita/Bennet Brämer]] |
+| **Amtlich** | [Bundesrat, Mitgliederseite](https://www.bundesrat.de/SharedDocs/personen/DE/laender/st/braemer-bennet.html) · [Landtag Sachsen-Anhalt, 08.12.2026](https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident) · [Ministerium für Justiz, PM 045/2026 (archiviert)](http://web.archive.org/web/20261218155341/https://mj.sachsen-anhalt.de/ministerium-fuer-justiz-und-verbraucherschutz/2026/12/17/neue-hausleitung-stellt-sich-den-bediensteten-des-justizministeriums-vor-703937) |
+| **Selbstdarstellung** | [Kanzlei Brämer, Person](https://rechtsanwalt-braemer.de/person/) · [Referententätigkeit und Veröffentlichungen](https://rechtsanwalt-braemer.de/referententaetigkeit/) |
+| **Dissertation** | [hbz/lobid](https://lobid.org/resources/990228028630206441) · Rezension [Loew 2020, *ZfO* 69/2](https://doi.org/10.25627/202069210756) |
+| **Recherchen zur Vergangenheit** | [n-tv nach dem Spiegel, 10.12.2026](https://www.n-tv.de/politik/AfD-Justizminister-Braemer-war-aktiver-Neonazi-id31632491.html) · [Tagesspiegel, 11.12.2026](https://www.tagesspiegel.de/politik/nicht-nur-nothdurft-und-willerauch-sachsen-anhalts-justizminister-bramer-soll-neonazi-vergangenheit-haben-16396830.html) · [taz, 12.12.2026](https://taz.de/AfD-Regierung-in-Sachsen-Anhalt/!6238039/) · [Spiegel, 15.12.2026](https://www.spiegel.de/politik/deutschland/afd-in-sachsen-anhalt-traeumte-siegmunds-justizminister-einst-vom-nationalen-sozialismus-a-cf37190a-4ec4-44c1-8338-5a3cea6d13af) (Bezahlschranke) |
+| **Reaktionen** | [LTO, 11.12.2026](https://www.lto.de/recht/nachrichten/n/sachsen-anhalt-afd-jusitzminister-braemer-dav-brak-drb-richterbund) · [Volksstimme, 17.12.2026](https://www.volksstimme.de/sachsen-anhalt/so-reagieren-landespolitiker-auf-die-vergangenheit-des-neuen-justizministers-von-sachsen-anhalt-4375976) |
+| **Programm** | [AfD Sachsen-Anhalt, Regierungsprogramm 2026, Kap. VII Justiz](https://afd-lsa.de/wp-content/uploads/2026/07/AfD_Sachsen-Anhalt_Regierungsprogramm_2026_230726-web.pdf) · [Antworten an den Richterbund](https://www.richterbund-sachsen-anhalt.de/fileadmin/Sachsen-Anhalt/Dokumente/AFD_Wahlpruefsteine.pdf) |

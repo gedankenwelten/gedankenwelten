@@ -1997,3 +1997,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Henning Beck
 **Status:** ✓ Vollanalyse → [[DenkerVita/Henning Beck]]
+
+## Bennet Brämer
+**Status:** ✓ Vollanalyse → [[DenkerVita/Bennet Brämer]]

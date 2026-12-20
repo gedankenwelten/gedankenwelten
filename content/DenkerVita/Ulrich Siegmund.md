@@ -59,7 +59,7 @@ Am Nachmittag stellte er sein Kabinett vor, acht Männer ([Landtag](https://www.
 | Bundes- und Europaangelegenheiten, Chef der Staatskanzlei | Laurens Nothdurft |
 | Inneres und Heimat | Matthias Büttner |
 | Finanzen und Wirtschaft | Peter Kurth |
-| Justiz | Bennet Brämer |
+| Justiz | [[DenkerVita/Bennet Brämer\|Bennet Brämer]] |
 | Bildung, Kultur und Wissenschaft | Martin Reichardt |
 | Familie, Soziales und Gesundheit | Gordon Köhler |
 | Landesentwicklung, Energie und Digitales | René Meiß |
