@@ -6899,3 +6899,11 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Transkript** | `Gedankenwelten/Transkripte/Stroud_Ambedkar_Dewey_Transkript.txt` |
 | **Primärtexte** | [Annihilation of Caste (Pritchett)](https://ccnmtl.columbia.edu/projects/mmt/ambedkar/web/readings/aoc_print_2004.pdf) · [Dewey, Ethics of Democracy 1888](https://americanpragmatismarchive.org/john-dewey/the-ethics-of-democracy/) · [Buddha or Karl Marx](https://archive.org/stream/Ambedkar_CompleteWorks/20.Buddha%20or%20Karl%20Marx_djvu.txt) · [Constituent Assembly 25.11.1949](https://www.constitutionofindia.net/debates/25-nov-1949/) |
 | **Weiterlesen** | [Stroud, Aeon-Essay](https://aeon.co/essays/what-ambedkar-learned-from-dewey-and-brought-to-india) · [*The Evolution of Pragmatism in India* (2023)](https://press.uchicago.edu/ucp/books/book/chicago/E/bo186009677.html) |
+
+## Ulrich Ott / Meditation und das Ich
+
+| | |
+|---|---|
+| **Vortrag / Video** | [Warum Meditation viel mächtiger ist, als wir bisher dachten – scobel im Gespräch](https://www.youtube.com/watch?v=gUXxb8UbYmU) |
+| **Notiz** | [[Ulrich Ott — Meditation und das Ich]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Ott_Meditation_Scobel_Transkript.txt` |

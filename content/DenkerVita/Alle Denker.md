@@ -826,6 +826,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Elinor Ostrom|Elinor Ostrom]]** — Politikwissenschaftlerin und Wirtschaftsnobelpreisträgerin 2009 (1933–2012); zeigte an Feldstudien, wie Nutzer ihre Allmenden selbst verwalten, und warnte vor jedem Patentrezept
 
+**[[DenkerVita/Ulrich Ott|Ulrich Ott]]** — Psychologe und Meditationsforscher (IGPP Freiburg, Bender Institute of Neuroimaging Gießen), erklärt Meditation mit dem vorhersagenden Gehirn und erforscht ihre Risiken
+
 ## P
 
 **[[DenkerVita/Bojan Pancevski|Bojan Pancevski]]** — Journalismus, Chefkorrespondent für europäische Politik beim Wall Street Journal, rekonstruierte die Nord-Stream-Sprengung durch eine ukrainische Gruppe

@@ -22,6 +22,54 @@ Die Gedankenwelten (luc)
 
 *Alles fließt — auch eine Gedankenwelt. Hier sammelt sich, was zuletzt entstanden ist.*
 
+### Geistesblitz
+
+> **20.12.** — [[Geistesblitz/Ulrich Ott — Meditation und das Ich|Ulrich Ott — Meditation und das Ich]]
+>
+> Das Gehirn sagt ständig voraus und erzählt sich dabei ein Ich. Meditation lockert dieses Modell in drei Stufen, und manchmal kommt dabei herauf, was lange im Keller lag.
+
+> **18.12.** — [[Geistesblitz/Martin Oetting — Die Tragoedie der Allmende und das Entweder-oder|Martin Oetting — Die Tragödie der Allmende und das Entweder-oder]]
+>
+> Privat oder Staat, sonst nichts: Martin Oetting verfolgt dieses Entweder-oder zurück zu zwei Gedankenexperimenten über eine Weide. Ostrom widerlegt es, aber die Tragödie gibt es trotzdem, nur woanders.
+
+> **14.12.** — [[Geistesblitz/Anke Graness — Denken in Beziehungen|Anke Graneß — Denken in Beziehungen]]
+>
+> Ein Mensch ist ein Mensch durch andere Menschen: Anke Graneß fragt, was aus der Philosophie wird, wenn zuerst die Beziehung da ist und dann erst das Ding.
+
+> **13.12.** — [[Geistesblitz/Susan Benesch und Cathy Buerger — Wie aus Worten Gewalt wird|Susan Benesch und Cathy Buerger — Wie aus Worten Gewalt wird]]
+>
+> Hetze wirkt wie Benzin, das Tropfen für Tropfen verteilt wird, bis ein Funke reicht. Zwei Forscherinnen über das, was Worte mit Gewalt zu tun haben, und was Gegenrede vermag.
+
+> **13.12.** — [[Geistesblitz/Sven Koerner — Die naechsten 1000 Tage|Sven Körner — Die nächsten 1000 Tage]]
+>
+> Kein Voodoo, nur viel Mathe: Ein KI-Unternehmer aus Karlsruhe über Graphen und Statistik, den Hammer, den Europa anders halten soll, und die Bienen, die woanders hinfliegen.
+
+> → *1 weitere in* [[Geistesblitz]]
+
+### Panorama
+
+> **20.12.** — [[Panorama/Was bewirkt Meditation|Was bewirkt Meditation, und woran messen wir das?]]
+>
+> Der Scanner fand weniger, als versprochen wurde, das Verhalten mehr, als man dachte, und die Nebenwirkungen kamen spät zur Sprache. Drei offene Fragen zur Meditation und zu dem, was sich an ihr messen lässt.
+
+> **18.12.** — [[Panorama/Wirkt Protest|Wirkt Protest?]]
+>
+> Wer laut wird, wird gehört, aber nicht unbedingt verstanden. Drei offene Fragen dazu, was Protest bewirkt: die Straße, die Störung und die Gewalt, mit dem Stand der Forschung und den Stimmen, die sich daran reiben.
+
+> **18.12.** — [[Panorama/Wie teilt man eine endliche Welt|Wie teilt man eine endliche Welt?]]
+>
+> Wer glaubt, es reiche nicht für alle, greift zu. Am Bodensee einigten sich Fischer jedes Jahr neu, beim Ozon die ganze Welt. Offene Fragen dazu, wie man teilt, was nicht mehr wächst.
+
+> **18.12.** — [[Panorama/ICE und die Menschen|ICE und die Menschen]]
+>
+> Was die US-Einwanderungsbehörde tut, wen sie trifft und ob jemand dafür einsteht. Ein Überblick über Geld, Zahlen und Befugnisse, die Namen der Getöteten und drei offene Fragen.
+
+> **18.12.** — [[Panorama/Wie kann Demokratie funktionieren|Wie kann Demokratie funktionieren?]]
+>
+> Wer entscheidet — Gewählte, Geloste oder alle? Und was hält die Mehrheit in Schranken? Sieben offene Fragen zur Bauweise der Demokratie, und die Stimmen, die sich an ihnen reiben.
+
+> → *15 weitere in* [[Panorama]]
+
 ### Spuren
 
 > **20.12.** — [[Spuren/AfD-an-der-Macht-die-Probe-auf-das-Gutachten|AfD an der Macht — die Probe auf das Gutachten]]
@@ -87,52 +135,6 @@ Die Gedankenwelten (luc)
 > **13.12.** — [[Denker/Paul Ricoeur — Die zweite Naivitaet|Paul Ricœur — Die zweite Naivität]]
 >
 > Wer die Kritik durchlaufen hat, kann nicht zurück zum Kind — aber wieder hinhören. Ricœurs Leben und Denken als langer Umweg vom Verdacht zur zweiten Naivität.
-
-### Geistesblitz
-
-> **18.12.** — [[Geistesblitz/Martin Oetting — Die Tragoedie der Allmende und das Entweder-oder|Martin Oetting — Die Tragödie der Allmende und das Entweder-oder]]
->
-> Privat oder Staat, sonst nichts: Martin Oetting verfolgt dieses Entweder-oder zurück zu zwei Gedankenexperimenten über eine Weide. Ostrom widerlegt es, aber die Tragödie gibt es trotzdem, nur woanders.
-
-> **14.12.** — [[Geistesblitz/Anke Graness — Denken in Beziehungen|Anke Graneß — Denken in Beziehungen]]
->
-> Ein Mensch ist ein Mensch durch andere Menschen: Anke Graneß fragt, was aus der Philosophie wird, wenn zuerst die Beziehung da ist und dann erst das Ding.
-
-> **13.12.** — [[Geistesblitz/Susan Benesch und Cathy Buerger — Wie aus Worten Gewalt wird|Susan Benesch und Cathy Buerger — Wie aus Worten Gewalt wird]]
->
-> Hetze wirkt wie Benzin, das Tropfen für Tropfen verteilt wird, bis ein Funke reicht. Zwei Forscherinnen über das, was Worte mit Gewalt zu tun haben, und was Gegenrede vermag.
-
-> **13.12.** — [[Geistesblitz/Sven Koerner — Die naechsten 1000 Tage|Sven Körner — Die nächsten 1000 Tage]]
->
-> Kein Voodoo, nur viel Mathe: Ein KI-Unternehmer aus Karlsruhe über Graphen und Statistik, den Hammer, den Europa anders halten soll, und die Bienen, die woanders hinfliegen.
-
-> **13.12.** — [[Geistesblitz/ARTE — ADHS Ein Leben voller Huerden|ARTE Psycho — ADHS: Ein Leben voller Hürden]]
->
-> Zwanzigtausendmal gehört, du bist falsch: Drei Menschen mit ADHS erzählen, wie spät ein Name für ihr Anderssein kam, und zwei Fachleute ordnen ein, was er erklärt und was nicht.
-
-### Panorama
-
-> **18.12.** — [[Panorama/Wirkt Protest|Wirkt Protest?]]
->
-> Wer laut wird, wird gehört, aber nicht unbedingt verstanden. Drei offene Fragen dazu, was Protest bewirkt: die Straße, die Störung und die Gewalt, mit dem Stand der Forschung und den Stimmen, die sich daran reiben.
-
-> **18.12.** — [[Panorama/Wie teilt man eine endliche Welt|Wie teilt man eine endliche Welt?]]
->
-> Wer glaubt, es reiche nicht für alle, greift zu. Am Bodensee einigten sich Fischer jedes Jahr neu, beim Ozon die ganze Welt. Offene Fragen dazu, wie man teilt, was nicht mehr wächst.
-
-> **18.12.** — [[Panorama/ICE und die Menschen|ICE und die Menschen]]
->
-> Was die US-Einwanderungsbehörde tut, wen sie trifft und ob jemand dafür einsteht. Ein Überblick über Geld, Zahlen und Befugnisse, die Namen der Getöteten und drei offene Fragen.
-
-> **18.12.** — [[Panorama/Wie kann Demokratie funktionieren|Wie kann Demokratie funktionieren?]]
->
-> Wer entscheidet — Gewählte, Geloste oder alle? Und was hält die Mehrheit in Schranken? Sieben offene Fragen zur Bauweise der Demokratie, und die Stimmen, die sich an ihnen reiben.
-
-> **17.12.** — [[Panorama/Wie handelt eine Demokratie|Wie handelt eine Demokratie?]]
->
-> Vom Willen zur Tat: Woran bleibt eine Demokratie hängen, wer berät und wer entscheidet, muss sie langsam sein, was kostet ein gebrochenes Versprechen, wer bewacht die Handelnden, und mit wem fängt sie nach einer Diktatur neu an? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
-
-> → *15 weitere in* [[Panorama]]
 
 ### Kultur
 

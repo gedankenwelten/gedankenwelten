@@ -265,3 +265,7 @@ Was Böhme an Überzeugungen zeigt, beschreibt der ARTE-Film als „paradoxes Fe
 ### → [[Geistesblitz/Giulia Enders — Koerper als Verbuendeter|Giulia Enders — Körper als Verbündeter]]
 
 Was Böhme am Milchshake zeigt, beschreibt Giulia Enders beim Belohnen: Was das bewusste Denken einem Ding an Wert zuschreibt, einer selbst gezüchteten Zwiebel, zwei Stücken dunkler Schokolade, macht das Gefühl stärker. Böhmes Frage, wo die Macht der Gedanken endet, lässt sich an Enders' Verhandlungen mit sich selbst stellen.
+
+### → [[Geistesblitz/Ulrich Ott — Meditation und das Ich#Ein Gehirn, das vorhersagt|Ulrich Ott — Meditation und das Ich]]
+
+Im selben Format erklärt der Meditationsforscher Ulrich Ott, warum sich das vorhersagende Gehirn gegen die Gegenwart sträubt, und leiht sich dafür Metzingers Ego-Tunnel. Das Bild steht der Halluzinations-These näher, von der Böhme sich abgrenzt, so unsere Einordnung. Den Raum zwischen Reiz und Reaktion sucht auch er, auf seiner zweiten Stufe aber als plötzliche Einsicht.

@@ -1955,3 +1955,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## John Dewey
 **Status:** ✓ Vollanalyse → [[DenkerVita/John Dewey]]
+
+## Ulrich Ott
+**Status:** ✓ Vollanalyse → [[DenkerVita/Ulrich Ott]]
