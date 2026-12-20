@@ -14,7 +14,7 @@ status: offen
 konfidenz: 62%
 review-takt: 14-tage
 eroeffnet: 2026-10-22
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-20
 description: "Ein Hacker lässt 421.000 Mails von einer KI zusammenfassen, und alle lesen die Zusammenfassung. Diese Spur wartet auf die Redaktionen, die das Original lesen."
 raetsel: "Wer nur die Zusammenfassung liest, liest den, der zusammengefasst hat."
 ---
@@ -34,61 +34,57 @@ raetsel: "Wer nur die Zusammenfassung liest, liest den, der zusammengefasst hat.
 > [!abstract] Worum es geht
 > Im September 2026 kopierte ein Unbekannter zehn Postfächer der AfD, rund 421.000 Mails aus dreizehn Jahren. Veröffentlicht hat er zweierlei: die Rohdaten als Torrent und, daneben, eine durchsuchbare **KI-Zusammenfassung**. Darin steht zu jeder Mail eine Inhaltsangabe und eine von vier Schweregrad-Stufen, die ein Modell vergeben hat. Fast alle, die schnell berichten, lesen die Zusammenfassung, denn die Rohdaten enthalten Ausweise und Kontoauszüge. Die Zusammenfassung stammt aber von jemandem, der anfangs erklärte, die AfD bloßstellen zu wollen; ein mutmaßlicher Urheber sagt inzwischen, es sei zunächst nicht um Politik gegangen (→ Verlauf 08.11.). Diese Spur legt vier konkrete Fälle aus der Zusammenfassung fest und wartet, was Redaktionen mit Zugang zum Original dazu finden.
 
+*Stand 20.12.2026 · unsere Einschätzung: 62 %, unverändert seit dem 08.11. · Frist 31.01.2027 · Was wir vermuten und
+woran wir merken, ob wir falsch liegen, steht [[#Die These|unter dem Verlauf]].*
+
 ---
 
-## Die These
-
-> **Stand (Konfidenz 62 %, seit 08.11.2026):** Die KI-Zusammenfassung des Hackers gibt die Originale **im Kern richtig** wieder. Wo Redaktionen mit Originalzugang einen ihrer Fälle prüfen, finden sie das Beschriebene, vielleicht zugespitzt, aber nicht erfunden.
-
-Warum über fünfzig: Die ersten Funde, die CORRECTIV selbst an Metadaten und Registern geprüft hat (Parteiausschlüsse wegen Hakenkreuz-Fahnen, die „Antifa-Liste“, Russland-Reisen), passen in Art und Ton zu dem, was die Zusammenfassung zeigt. Der Kern des Weidel-Spendenfalls ist seit 2018 öffentlich belegt.
-
-Warum nicht höher: Ein Modell hat im Auftrag einer parteiischen Quelle gelesen, gewichtet und eingestuft, und niemand außerhalb kennt den Prompt. Schon in der ersten Woche gibt es einen Hinweis auf Verzerrung: Ein Eintrag über eine „Hitler-Wallfahrt“ soll laut einem Leser bei Borns IT-Blog eine von Gauland nur **weitergeleitete** Mail beschreiben. Aus einer Weiterleitung wird so leicht eine eigene Aussage.
-
-### Was nicht Gegenstand ist
-
-- **Ob die AfD verfassungswidrig ist.** Das beobachtet [[Spuren/AfD-an-der-Macht-die-Probe-auf-das-Gutachten|AfD an der Macht — die Probe auf das Gutachten]].
-- **Ob der Leak echt ist.** Den Angriff hat die AfD bestätigt. Hier geht es um die Schicht dazwischen, die Zusammenfassung.
-- **Die Fälschungen auf Social Media.** Sie werden unten notiert, weil sie die Wahrnehmung verschieben, entscheiden die These aber nicht.
-
-## Arbeitsregeln (Hygiene)
-
-Diese Spur arbeitet mit gestohlenem Material, das Privatleute betrifft. Darum gilt, fest:
-
-1. **Kein Download**, weder der Torrent noch einzelne Dateien. Auch die Leak-Seite wird nicht vom eigenen Netz aus aufgerufen.
-2. **Die Zusammenfassung ist nie Befund.** Sie liefert nur die Prüffälle. Ein Befund ist erst, was eine Redaktion **am Original** geprüft hat und das auch sagt (Metadaten, DKIM, Abgleich, Stellungnahme der Betroffenen).
-3. **Screenshots aus sozialen Medien zählen nie**, auch wenn sie stimmen sollten. Gefälschte Screenshots ahmen den Stil der echten nach.
-4. **Keine Privatleute beim Namen.** Wer kein öffentliches Amt hat, bleibt hier Funktion („ein Funktionär des Landesverbands“).
-5. **Fremde KI-Ausgabe wird nicht ins eigene Werkzeug gespeist** (RAG, Sherlock, Notes): kein Text aus der Zusammenfassung als Zitat und keine Übernahme ihrer Stufen.
-
-## Die Prüffälle (vorab festgelegt)
-
-Vier Fälle, die IT-Mario am 21.10.2026 aus der Zusammenfassung vorgestellt hat ([Video](https://www.youtube.com/watch?v=_1rdaQH70bs)). Gewählt sind sie, weil sie **konkret** sind: Datum, Gremium und Handlung lassen sich am Original eindeutig prüfen. Die Liste wird nicht erweitert und nicht getauscht.
-
-| # | Fall laut Zusammenfassung | Zeitstempel |
-|---|---|---|
-| **P1** | Ein interner Bericht an den Bundesvorstand über den **Kreisverband Börde** (Sachsen-Anhalt): In Chatgruppen sei die „Vernichtung“ von Migranten und ihren Läden durch Bombenanschläge gefordert worden. Kreisvorsitz und Schatzmeister hätten das gedeckt, wer widersprach, sei entfernt worden. | [▶ 7:10](https://www.youtube.com/watch?v=_1rdaQH70bs&t=430) |
-| **P2** | Der **Landesverband NRW** bestellt 100.000 „Nafri go home“-Sticker (rund 6.000 €). Zwei Tage vorher wird eine Rechtseinschätzung weitergeleitet: Impressum weglassen, Bußgelder einkalkulieren. | [▶ 6:27](https://www.youtube.com/watch?v=_1rdaQH70bs&t=387) |
-| **P3** | **Alice Weidel und die Amadeu Antonio Stiftung:** Eigene Anwälte halten die Behauptung, die Stiftung finanziere linksextreme Gewalt, für unhaltbar. Weidel verweigert trotzdem aus politischen Gründen die Unterlassungserklärung. | [▶ 5:15](https://www.youtube.com/watch?v=_1rdaQH70bs&t=315) |
-| **P4** | **Weidel-Spende** (Schweiz, ~130.000 €, Kreisverband Bodensee): Ein internes Protokoll nennt sie „mit über 98-prozentiger Wahrscheinlichkeit“ illegal. Ein Funktionär schreibt, Weidel habe davon gewusst. Beschluss: „im Angriffsmodus“ antworten. *Neu ist nur das Interne, der Spendenfall selbst ist seit 2018 belegt.* | [▶ 8:20](https://www.youtube.com/watch?v=_1rdaQH70bs&t=500) |
-
-## Falsifikation — vorab registriert
-
-**Frist: 31.01.2027.** Nicht aufweichen, nicht verlängern.
-
-> [!success] Bestätigt, wenn …
-> mindestens **drei der vier Prüffälle** von einer Redaktion mit Originalzugang im Kern bestätigt sind und keine Redaktion mit Originalzugang der Zusammenfassung eine **systematische** Verzerrung nachweist.
-
-> [!danger] Widerlegt, wenn …
-> - mindestens **zwei der vier Prüffälle** am Original nachweislich fehlen oder **wesentlich anders** lauten (eine Weiterleitung als eigene Aussage gilt als wesentlich anders), **oder**
-> - eine Redaktion mit Originalzugang feststellt, dass die Zusammenfassung **systematisch** zuspitzt oder erfindet, **oder**
-> - sich zeigt, dass die Rohdaten in größerem Umfang manipuliert sind (z. B. gescheiterte DKIM-Prüfungen bei einem wesentlichen Teil).
-
-> [!note] Kalt, wenn …
-> bis zur Frist **weniger als zwei** Prüffälle überhaupt von einer Redaktion mit Originalzugang aufgegriffen wurden. Dann sagt die Spur ehrlich: zu wenig Daten. Sie urteilt nicht über die Zusammenfassung.
-
-**Was als „Redaktion mit Originalzugang“ zählt:** ein Medium, das ausdrücklich schreibt, die Originaldatei geprüft zu haben (CORRECTIV, ZDF frontal/OCCRP, Spiegel, SZ/NDR/WDR und vergleichbare). Wer nur Screenshots oder die Zusammenfassung zitiert, zählt nicht, auch nicht seriöse Medien.
-
 ## Verlauf
+
+### 2026-12-20 — Sechs Wochen vor der Frist, kein weiterer Fall (unsere Einschätzung unverändert 62 %)
+
+**Befund:** *Die Prüffälle.* Seit dem 01.12. hat keine Redaktion mit Originalzugang einen weiteren der vier Fälle
+aufgegriffen, soweit ihre Texte frei lesbar sind. Am Original geprüft bleibt einer, die Weidel-Spende, und auch der nur
+im Kern (→ 08.11.). Zwei neue Texte konnte die Spur nicht lesen: Die Süddeutsche schreibt am 16.12. hinter der
+Bezahlschranke darüber, *„wie inkonsequent die Partei auf Nazi-Parolen und Rassismus reagiert“*. Frei lesbar ist nur der
+Einstieg, ein Fall der Jungen Alternative in Niedersachsen von 2018; verschlagwortet ist der Text unter anderem mit
+Sachsen-Anhalt ([SZ, 16.12.](https://www.sueddeutsche.de/politik/afd-leak-nazi-parolen-nothdurft-hoecke-parteiausschluss-befoerderung-li.3596258)).
+Die Zeit (Ausgabe 53, „Das wird man ja wohl noch mailen dürfen“) sperrt automatische Abrufe; die Spur umgeht das nicht.
+
+*Die Zusammenfassung als Ganzes.* Ein Urteil einer Redaktion mit Originalzugang gibt es weiter nicht. Ein kleines
+englischsprachiges Medium schreibt am 25.11. beiläufig, *„the AI summaries contain errors“*, nennt aber weder ein
+Beispiel noch, wer das festgestellt hat ([Sheppard Lens Media](https://sheppardlensmedia.com/afd-email-leak-hack-timeline/)).
+Nach den Regeln dieser Spur zählt das nicht.
+
+*Die Echtheit der Rohdaten.* Keine Redaktion meldet neue Prüfungen oder Manipulation.
+
+*Der Hacker.* Dass jemand gefasst wäre, ist nirgends berichtet.
+
+*Daneben.* Der Landtag in Mecklenburg-Vorpommern hat am 17.12. auf Antrag von SPD, Linken und Grünen einen
+Untersuchungsausschuss eingesetzt. Er soll unter anderem klären, ob die AfD-Fraktion Fraktionsgeld für die Partei
+ausgegeben hat. Anlass sind laut NDR die Leaks: Mehrere Medien hatten danach über mutmaßliche Wahlkampf-Finanzierung der
+Landes-AfD aus Mitteln der Fraktion berichtet. Die AfD-Fraktion kündigte eine Klage vor dem Landesverfassungsgericht an
+([NDR via tagesschau, 17.12.](https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/koalition-in-mv-beschliesst-untersuchungs-ausschuss-gegen-die-afd,untersuchungsausschuss-126.html)).
+Der Bundesrat hat am 18.12. eine Entschließung angenommen, die eine Bund-Länder-Arbeitsgruppe zur Prüfung eines
+Verbotsverfahrens fordert; Sachsen-Anhalt und Bayern stimmten dagegen, Hessen und Sachsen enthielten sich.
+Bundesinnenminister Dobrindt schlägt laut *Bild* stattdessen ein Gremium aus sechs Richtern vor
+([DerWesten, Liveblog 18.12.](https://www.derwesten.de/politik/bundesrat-liveticker-18-dezember-2026-afd-verbot-pflegereform-id302219772.html)).
+Eingesetzt ist bisher keines von beiden; ob die Mails dort herangezogen werden, wie Justizministerin Hubig es im November
+wollte (→ 08.11.), ist offen. Neue Fälschungen angeblicher Leak-Mails sind nicht bekannt geworden.
+
+**Deutung:** Keine Bedingung ist ausgelöst, und die Einschätzung bleibt bei 62 %. Seit der Eröffnung ist ein Fall von
+vier am Original aufgegriffen. Kommt bis zum 31.01.2027 kein zweiter dazu, endet die Spur „kalt“; das ist nach dem
+Stand dieser Woche der wahrscheinlichste Ausgang. Die Berichte haben sich verschoben, von dem, was in den Mails steht, zu
+dem, was daraus folgt: ein Untersuchungsausschuss, die Verbotsprüfung. Die Redaktionen prüfen am Original die Themen,
+die sie selbst gewählt haben, nicht die Fälle, mit denen die Zusammenfassung in den ersten Tagen gelesen wurde. Über die
+Treue der Zusammenfassung sagt diese Stille nichts, in keine Richtung.
+
+**Gegenbeobachtung (Pflicht):** **(a)** Zwei Texte, die Börde berühren könnten (SZ vom 16.12., Zeit Nr. 53), sind für
+die Spur nicht lesbar. Steht dort einer der Fälle am Original geprüft, ist die Lage eine andere als hier beschrieben.
+**(b)** Der Satz über Fehler in den Zusammenfassungen ist unbelegt und kommt nicht von einer Redaktion mit
+Originalzugang. Er zeigt aber, dass sich die Lesart „die Zusammenfassung ist fehlerhaft“ ebenso ungeprüft verbreiten
+kann wie vorher die Zusammenfassung selbst. **(c)** Dass ein Untersuchungsausschuss den Leak als Anlass nennt, sagt
+etwas über die Wirkung der Mails, nichts darüber, ob die Zusammenfassung sie treu wiedergibt.
 
 ### 2026-12-01 — Kein weiterer Fall, und „kalt“ rückt näher (Konfidenz 62 % → 62 %)
 
@@ -240,6 +236,79 @@ ergänzt um die des Kölner Stadt-Anzeigers (→ Nebenbeobachtung).
 
 **Gegenbeobachtung:** Ein Leser bei [Borns IT-Blog](https://borncity.com/blog/2026/10/20/afd-leak-421-179-interne-e-mails-abgezogen/) weist darauf hin, dass der Eintrag zur „Hitler-Wallfahrt“ eine von Gauland weitergeleitete Mail beschreibt, die oft als eigene Aussage gelesen wird. Wenn sich das Muster „Weiterleitung wird zur Urheberschaft“ häuft, kippt die These. Umgekehrt: Wenn ZDF frontal schreibt, die Mails enthielten viel schon Bekanntes, spricht das eher für Echtheit als für Erfindung.
 
+---
+
+## Die These
+
+> **Was wir vermuten** (unsere Einschätzung: 62 %, seit dem 08.11.2026 unverändert): Die KI-Zusammenfassung des
+> Hackers gibt die Originale **im Kern richtig** wieder. Wo Redaktionen mit Zugang zum Original einen ihrer Fälle
+> prüfen, finden sie das Beschriebene, vielleicht zugespitzt, aber nicht erfunden.
+>
+> **Was wir daraus erwarten:** Bis zum 31.01.2027 bestätigen Redaktionen mit Zugang zum Original mindestens drei der
+> vier Fälle unten im Kern, und keine von ihnen weist der Zusammenfassung eine systematische Verzerrung nach.
+
+Warum über fünfzig: Die ersten Funde, die CORRECTIV selbst an Metadaten und Registern geprüft hat (Parteiausschlüsse wegen Hakenkreuz-Fahnen, die „Antifa-Liste“, Russland-Reisen), passen in Art und Ton zu dem, was die Zusammenfassung zeigt. Der Kern des Weidel-Spendenfalls ist seit 2018 öffentlich belegt.
+
+Warum nicht höher: Ein Modell hat im Auftrag einer parteiischen Quelle gelesen, gewichtet und eingestuft, und niemand außerhalb kennt den Prompt. Schon in der ersten Woche gibt es einen Hinweis auf Verzerrung: Ein Eintrag über eine „Hitler-Wallfahrt“ soll laut einem Leser bei Borns IT-Blog eine von Gauland nur **weitergeleitete** Mail beschreiben. Aus einer Weiterleitung wird so leicht eine eigene Aussage.
+
+### Was nicht Gegenstand ist
+
+- **Ob die AfD verfassungswidrig ist.** Das beobachtet [[Spuren/AfD-an-der-Macht-die-Probe-auf-das-Gutachten|AfD an der Macht — die Probe auf das Gutachten]].
+- **Ob der Leak echt ist.** Den Angriff hat die AfD bestätigt. Hier geht es um die Schicht dazwischen, die Zusammenfassung.
+- **Die Fälschungen auf Social Media.** Sie werden unten notiert, weil sie die Wahrnehmung verschieben, entscheiden die These aber nicht.
+
+## Die vier Prüffälle
+
+*Am 22.10.2026 festgelegt. Die Liste wird nicht erweitert und nicht getauscht.*
+
+Vier Fälle, die IT-Mario am 21.10.2026 aus der Zusammenfassung vorgestellt hat ([Video](https://www.youtube.com/watch?v=_1rdaQH70bs)). Gewählt sind sie, weil sie **konkret** sind: Datum, Gremium und Handlung lassen sich am Original eindeutig prüfen. Im Verlauf heißen sie kurz P1 bis P4.
+
+| Fall | Was die Zusammenfassung sagt | Zeitstempel |
+|---|---|---|
+| **Börde** (P1) | Ein interner Bericht an den Bundesvorstand über den **Kreisverband Börde** (Sachsen-Anhalt): In Chatgruppen sei die „Vernichtung“ von Migranten und ihren Läden durch Bombenanschläge gefordert worden. Kreisvorsitz und Schatzmeister hätten das gedeckt, wer widersprach, sei entfernt worden. | [▶ 7:10](https://www.youtube.com/watch?v=_1rdaQH70bs&t=430) |
+| **Die Sticker** (P2) | Der **Landesverband NRW** bestellt 100.000 „Nafri go home“-Sticker (rund 6.000 €). Zwei Tage vorher wird eine Rechtseinschätzung weitergeleitet: Impressum weglassen, Bußgelder einkalkulieren. | [▶ 6:27](https://www.youtube.com/watch?v=_1rdaQH70bs&t=387) |
+| **Weidel und die Stiftung** (P3) | **Alice Weidel und die Amadeu Antonio Stiftung:** Eigene Anwälte halten die Behauptung, die Stiftung finanziere linksextreme Gewalt, für unhaltbar. Weidel verweigert trotzdem aus politischen Gründen die Unterlassungserklärung. | [▶ 5:15](https://www.youtube.com/watch?v=_1rdaQH70bs&t=315) |
+| **Die Weidel-Spende** (P4) | **Weidel-Spende** (Schweiz, ~130.000 €, Kreisverband Bodensee): Ein internes Protokoll nennt sie „mit über 98-prozentiger Wahrscheinlichkeit“ illegal. Ein Funktionär schreibt, Weidel habe davon gewusst. Beschluss: „im Angriffsmodus“ antworten. *Neu ist nur das Interne, der Spendenfall selbst ist seit 2018 belegt.* | [▶ 8:20](https://www.youtube.com/watch?v=_1rdaQH70bs&t=500) |
+
+## Arbeitsregeln (Hygiene)
+
+Diese Spur arbeitet mit gestohlenem Material, das Privatleute betrifft. Darum gilt, fest:
+
+1. **Kein Download**, weder der Torrent noch einzelne Dateien. Auch die Leak-Seite wird nicht vom eigenen Netz aus aufgerufen.
+2. **Die Zusammenfassung ist nie Befund.** Sie liefert nur die Prüffälle. Ein Befund ist erst, was eine Redaktion **am Original** geprüft hat und das auch sagt (Metadaten, DKIM, Abgleich, Stellungnahme der Betroffenen).
+3. **Screenshots aus sozialen Medien zählen nie**, auch wenn sie stimmen sollten. Gefälschte Screenshots ahmen den Stil der echten nach.
+4. **Keine Privatleute beim Namen.** Wer kein öffentliches Amt hat, bleibt hier Funktion („ein Funktionär des Landesverbands“).
+5. **Fremde KI-Ausgabe wird nicht ins eigene Werkzeug gespeist** (RAG, Sherlock, Notes): kein Text aus der Zusammenfassung als Zitat und keine Übernahme ihrer Stufen.
+
+## Woran wir merken, ob wir falsch liegen
+
+*Am 22.10.2026 festgelegt, bevor wir wussten, wie es ausgeht. Diese Maßstäbe ändern wir nicht nachträglich. Die Frist
+ist der **31.01.2027**. Nicht aufweichen, nicht verlängern.*
+
+**Wir lägen richtig**, wenn mindestens drei der vier Prüffälle von einer Redaktion mit Originalzugang im Kern bestätigt
+sind und keine Redaktion mit Originalzugang der Zusammenfassung eine **systematische** Verzerrung nachweist.
+
+**Wir lägen falsch**, wenn eines davon eintritt:
+- Mindestens zwei der vier Prüffälle fehlen am Original nachweislich oder lauten **wesentlich anders**. Eine
+  Weiterleitung, die als eigene Aussage erscheint, gilt als wesentlich anders.
+- Eine Redaktion mit Originalzugang stellt fest, dass die Zusammenfassung **systematisch** zuspitzt oder erfindet.
+- Es zeigt sich, dass die Rohdaten in größerem Umfang manipuliert sind (zum Beispiel gescheiterte DKIM-Prüfungen bei
+  einem wesentlichen Teil). DKIM ist eine digitale Unterschrift, die der Mailserver des Absenders an eine Mail hängt;
+  passt der Text später nicht mehr zu ihr, schlägt die Prüfung fehl.
+
+**Die Frage erledigt sich**, wenn bis zur Frist **weniger als zwei** Prüffälle überhaupt von einer Redaktion mit
+Originalzugang aufgegriffen wurden. Dann setzen wir die Spur auf „kalt“ und sagen ehrlich: zu wenig Daten. Über die
+Zusammenfassung urteilt sie dann nicht.
+
+**Was als „Redaktion mit Originalzugang“ zählt:** ein Medium, das ausdrücklich schreibt, die Originaldatei geprüft zu
+haben (CORRECTIV, ZDF frontal/OCCRP, Spiegel, SZ/NDR/WDR und vergleichbare). Wer nur Screenshots oder die
+Zusammenfassung zitiert, zählt nicht, auch nicht seriöse Medien.
+
+**Worauf wir bis dahin schauen:** ob Redaktionen mit Originalzugang über Börde, die Sticker aus Nordrhein-Westfalen oder
+Weidels Streit mit der Amadeu Antonio Stiftung berichten; ob „98 %“ und „Angriffsmodus“ aus dem Weidel-Spendenfall
+irgendwo am Original belegt werden; ob eine Redaktion die Rohdaten neu prüft; und, soweit zugänglich, was hinter den
+Bezahlschranken steht.
+
 ## Nebenbeobachtung: die Fälschungen
 
 Kein Teil der These, aber festgehalten, weil die Fälschungen die Wahrnehmung des echten Materials verschieben.
@@ -284,11 +353,20 @@ Die AfD-Seite nutzt die Fälschungen, um das ganze Leak unglaubwürdig zu machen
   Bedingung, also steht sie im Befund, und meine Lesart der Bedingung steht offen in der Deutung, zum Widersprechen.
 - **Was ich nicht sehe:** Die Berliner Zeitung, Spiegel, SZ und Tagesspiegel hinter der Bezahlschranke, die Zeit gar nicht.
 
+### 2026-12-20 — dritter Review
+
+- **Wo ich Bestätigung verlange:** „Kalt“ ist der bequeme Ausgang, denn dann muss niemand sagen, er habe falsch gelegen.
+  Darum bewegt die Stille die Einschätzung nicht, weder nach oben noch nach unten: Dass nichts kommt, ist kein Befund
+  über die Zusammenfassung.
+- **Wo ich abwehre:** Den Satz „the AI summaries contain errors“ hätte ich gern übergangen, weil er gegen die These steht
+  und aus einer kleinen Quelle ohne Beleg kommt. Er steht im Befund, mit dem Grund, warum er nicht zählt.
+- **Was ich nicht sehe:** die Süddeutsche vom 16.12., die Zeit Nr. 53 und den Spiegel hinter Bezahlschranke oder Sperre.
+
 ## Verbindungen
 
 - [[Spuren/AfD-an-der-Macht-die-Probe-auf-das-Gutachten|AfD an der Macht — die Probe auf das Gutachten]]: die Schwester-Spur zur Sachfrage. Was hier am Original bestätigt wird, kann dort ein Befund werden.
-- [[Moini und Chiofalo — GFF AfD-Verbotsgutachten]] · [[Valentiner und Moini - GFF-Gutachten AfD verfassungswidrig]]: der Maßstab, an dem die Leak-Funde politisch gemessen werden.
-- [[Lars Wienand — Russentrolle und russische Desinformation]]: Fälschungen, die echtem Material im Stil nachgebaut sind, sind ein bekanntes Werkzeug. Hier entstehen sie aber auf der Gegenseite.
+- [[Moini und Chiofalo — GFF AfD-Verbotsgutachten]] · [[Valentiner und Moini - GFF-Gutachten AfD verfassungswidrig]]: der juristische Maßstab (Art. 21 II GG), an dem die Leak-Funde in der Verbotsdebatte gemessen werden.
+- [[Lars Wienand — Russentrolle und russische Desinformation]]: Fälschungen, die echtem Material im Stil nachgebaut sind, sind ein bekanntes Werkzeug. Hier verbreiteten sie aber zuerst Gegner der AfD; wer sie gebaut hat, ist offen. *(Präzisiert 20.12.: Vorher stand, sie „entstehen auf der Gegenseite“. Das trug keine Quelle, die Herkunft ist offen, → Nebenbeobachtung.)*
 - [[MONITOR — AfD-Erfolg trotz Skandalen]]: Warum Skandale an der AfD abperlen. Der Leak ist der nächste Testfall.
 
 ## Quellen
@@ -305,6 +383,7 @@ Die AfD-Seite nutzt die Fälschungen, um das ganze Leak unglaubwürdig zu machen
 - LTO: [Sind die AfD-Leaks in einem Verbotsverfahren verwertbar?](https://www.lto.de/recht/hintergruende/h/afd-leaks-parteiverbot-verbotsverfahren-verfassungsschutz-verwerbar)
 - Anwalt Jun (Chan-jo Jun): [AfD-Datenleak kann zum Gamechanger im Verbotsverfahren werden](https://www.youtube.com/watch?v=qPalyxeWueU) (21.10.2026)
 - Ausgangsmaterial: IT-Mario, [Das steht im AfD-Leak!](https://www.youtube.com/watch?v=_1rdaQH70bs) (21.10.2026) · DerDara, [Hacker veröffentlichen Hunderttausende AfD-Emails!](https://www.youtube.com/watch?v=3PiA5xZYPc4) (21.10.2026)
+- Zum Review vom 20.12.2026: SZ, [Wie inkonsequent die Partei auf Nazi-Parolen und Rassismus reagiert](https://www.sueddeutsche.de/politik/afd-leak-nazi-parolen-nothdurft-hoecke-parteiausschluss-befoerderung-li.3596258) (16.12., Bezahlschranke) · tagesschau/NDR, [Koalition in MV beschließt Untersuchungsausschuss gegen die AfD](https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/koalition-in-mv-beschliesst-untersuchungs-ausschuss-gegen-die-afd,untersuchungsausschuss-126.html) (17.12.) · DerWesten, [Liveblog Bundesrat](https://www.derwesten.de/politik/bundesrat-liveticker-18-dezember-2026-afd-verbot-pflegereform-id302219772.html) (18.12.) · Sheppard Lens Media, [AfD email leak: 421,000 messages and a timeline gap](https://sheppardlensmedia.com/afd-email-leak-hack-timeline/) (25.11.)
 
 ---
 
