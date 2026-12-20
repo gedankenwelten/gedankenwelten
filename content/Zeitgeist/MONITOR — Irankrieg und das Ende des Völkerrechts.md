@@ -332,6 +332,7 @@ Der Nachfolgebeitrag zeigt, wer an der Präsidentschaft verdient, auch im Krieg:
 - [[Koschi Politik — TACO Tuesday, Operation Freedom abgesagt]] — Laut Reuters schätzen US-Dienste Irans Weg zur Bombe weiter auf 9 bis 12 Monate; Koschi nennt den Krieg darum „sinnlos“. Am Atomziel gemessen, das bei MONITOR schon als Rechtfertigung nicht trug, hat er wenig verändert.
 - [[Koschi Politik — Trump von FOX und Netanyahu in die Ecke gedraengt]] — Netanjahu sagt bei „60 Minutes“, Trump wolle hinein und das Uran herausholen, und bindet ihn so öffentlich an Bodentruppen, die Trump ausgeschlossen hatte.
 - [[Die Neuen Zwanziger — Salon Lektueren Maerz 2026]] — In der Nachrichtenlage der Folge heißt es, die Bundesregierung schweige zu Trumps Kriegsrhetorik und die EU widerspreche, Spanien ausgenommen, viel zu wenig.
+- [[Kai Ambos — Gaza, Sudan, Myanmar und der Genozid]] — Ambos neun Monate später, bei Jung & Naiv: Nach dem Myanmar-Urteil hält er die Wahrscheinlichkeit eines Genozid-Befunds zu Gaza für gestiegen, und zum Berliner Schweigen nimmt er den Sudan hinzu.
 
 ---
 

@@ -530,6 +530,10 @@ Bei demselben Gastgeber kommt Ai zur entgegengesetzten Diagnose. Ai Weiwei sagt 
 
 Die „kühle Liberale“, von der Steinke spricht, im Gespräch mit Michel Friedman: Hass ist Meinung, solange er die Würde nicht verletzt, aber auf dem Zivilweg lasse der Rechtsstaat den Einzelnen im Stich.
 
+### → [[Kai Ambos — Gaza, Sudan, Myanmar und der Genozid]]
+
+Ambos, auf den Steinke sich bei der hohen Hürde beruft, hält das Myanmar-Urteil beim Beweis der Absicht für flexibler und teilt Steinkes Linie beim Existenzrecht: kein Sondergesetz für einen einzelnen Staat.
+
 ---
 
 ## Weiterdenken

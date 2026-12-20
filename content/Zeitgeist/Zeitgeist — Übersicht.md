@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*428 Notes — automatisch generiert · nach Thema sortiert*
+*429 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -280,6 +280,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Koschi Politik — ICE erschiesst Joan Sebastian Guerrero|ICE erschießt Joan Sebastián Guerrero — der zweite Tote in einer Woche]] — Arbeitserlaubnis, Social Security Number, die dreijährige Tochter auf der Rückbank — und wieder war es der Falsche. Diesmal begründet DHS den Schuss nicht mit Notwehr, sondern mit „öffentlicher Sicherheit“.
 - [[Zeitgeist/Koschi Politik — ICE erschiesst Lorenzo Salgado|ICE erschießt Lorenzo Salgado — ein Tod auf dem Weg zur Arbeit]] — 35 Jahre in Houston, drei Söhne durchs College, ein laufendes Visa-Verfahren — dann ein unmarkierter SUV, Schüsse, und ein Sohn, der den Vater in einem Facebook-Video sterben hört.
 - [[Zeitgeist/Koschi Politik — ICE setzt neue Rekorde|ICE setzt neue Rekorde — der leise Vollzug und die vier Prozent]] — Rekordfestnahmen bei gefallener Aufmerksamkeit — und unter vier Prozent der Festgenommenen haben je eine Gewalttat begangen. Der Vollzug hat gelernt, leise zu sein.
+- [[Zeitgeist/Kai Ambos — Gaza, Sudan, Myanmar und der Genozid|Kai Ambos — Gaza, Sudan, Myanmar und der Genozid]] — Kein Genozid heißt nicht kein Verbrechen: Der Völkerrechtler Kai Ambos über das Myanmar-Urteil, die Absicht eines Staates, den vergessenen Sudan und eine Staatsräson, die Debatten verstummen lässt.
 - [[Zeitgeist/KALAYO — Epstein-Zensur nachgewiesen, Blanche vor dem Senat|KALAYO — Epstein-Zensur nachgewiesen, Blanche vor dem Senat]] — Das FBI bestätigt Schulungsvideos zur Schwärzung von Trumps Namen — und lässt die Gerichtsfrist verstreichen. Zwei Journalistinnen zwingen die Vertuschung ans Licht, Paragraf für Paragraf.
 - [[Zeitgeist/Konstantin Flemig — US-Seeblockade gegen Iran|Konstantin Flemig — US-Seeblockade gegen Iran]] — Ab dem 13. April 2026 wollen die USA jedes Schiff abfangen, das iranische Häfen anlief. Konstantin Flemig über eine Blockade, die die Waffenruhe gefährdet und China herausfordert.
 - [[Zeitgeist/Koschi Politik — Amanda Ungaro: Melanias Vertraute will auspacken|Koschi Politik — Amanda Ungaro: Melanias Vertraute will auspacken]] — Amanda Ungaro flog mit 16 in Epsteins Jet und droht nun, über Melania Trump auszupacken. Koschi ordnet ein, was die Flugprotokolle belegen und warum Melanias Pressekonferenz plötzlich anders wirkt.

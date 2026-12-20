@@ -24,6 +24,10 @@ Die Gedankenwelten (luc)
 
 ### Zeitgeist
 
+> **20.12.** — [[Zeitgeist/Kai Ambos — Gaza, Sudan, Myanmar und der Genozid|Kai Ambos — Gaza, Sudan, Myanmar und der Genozid]]
+>
+> Kein Genozid heißt nicht kein Verbrechen: Der Völkerrechtler Kai Ambos über das Myanmar-Urteil, die Absicht eines Staates, den vergessenen Sudan und eine Staatsräson, die Debatten verstummen lässt.
+
 > **20.12.** — [[Zeitgeist/ARTE — Die Almosenfalle|ARTE — Die Almosenfalle]]
 >
 > Was als Hilfe für einen Winter begann, ist vierzig Jahre später ein Netz mit Lagern, Verträgen und Steuervorteilen. Je besser es trägt, desto weniger fragt jemand, warum es nötig ist.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Eine Razzia in Georgia ging um die Welt, in der Bar nebenan redet man über Mieten. Dazu ein Jahr Schwarz-Rot, über das in den Ministerien kaum jemand offen reden will.
 
-> **17.12.** — [[Zeitgeist/Michael Sterner — Wie aus 20 Milliarden drei wurden|Michael Sterner — Wie aus 20 Milliarden drei wurden]]
->
-> Ob ein Gesetz 20 oder 3 Milliarden kostet, hängt an einer Wette auf den Strompreis und daran, ob man den Nutzen mitzählt. Michael Sterner rechnet nach, und das Parlament setzt sich gegen die Ministerin durch.
-
-> → *13 weitere in* [[Zeitgeist]]
+> → *14 weitere in* [[Zeitgeist]]
 
 ### Geistesblitz
 
@@ -84,15 +84,15 @@ Die Gedankenwelten (luc)
 >
 > Der Scanner fand weniger, als versprochen wurde, das Verhalten mehr, als man dachte, und die Nebenwirkungen kamen spät zur Sprache. Drei offene Fragen zur Meditation und zu dem, was sich an ihr messen lässt.
 
+> **20.12.** — [[Panorama/Was kann das Voelkerrecht|Was kann das Völkerrecht?]]
+>
+> Klare Normen, kaum Vollstreckung, ein Gericht, das seine eigenen Richter nicht schützen kann. Sieben offene Fragen: Schreckt das Völkerrecht ab, ist es Siegerjustiz, wer setzt es durch, wann ist es Völkermord, lässt er sich verhüten, hilft es, den Bruch zu benennen, und wann darf ein Staat zuerst schlagen?
+
 > **18.12.** — [[Panorama/Wirkt Protest|Wirkt Protest?]]
 >
 > Wer laut wird, wird gehört, aber nicht unbedingt verstanden. Drei offene Fragen dazu, was Protest bewirkt: die Straße, die Störung und die Gewalt, mit dem Stand der Forschung und den Stimmen, die sich daran reiben.
 
-> **18.12.** — [[Panorama/Wie teilt man eine endliche Welt|Wie teilt man eine endliche Welt?]]
->
-> Wer glaubt, es reiche nicht für alle, greift zu. Am Bodensee einigten sich Fischer jedes Jahr neu, beim Ozon die ganze Welt. Offene Fragen dazu, wie man teilt, was nicht mehr wächst.
-
-> → *16 weitere in* [[Panorama]]
+> → *17 weitere in* [[Panorama]]
 
 ### Spuren
 
