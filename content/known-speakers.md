@@ -2003,3 +2003,33 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Johannes Euler
 **Status:** ✓ Vollanalyse → [[DenkerVita/Johannes Euler]]
+
+## Aimée van Baalen
+**Status:** ✓ Vollanalyse → [[DenkerVita/Aimée van Baalen]]
+
+## Kristina Becker
+**Status:** ✓ Vollanalyse → [[DenkerVita/Kristina Becker]]
+
+## Dorothee Bucka
+**Status:** ✓ Vollanalyse → [[DenkerVita/Dorothee Bucka]]
+
+## Anneliese Dischinger
+**Status:** ✓ Vollanalyse → [[DenkerVita/Anneliese Dischinger]]
+
+## Josef Engstler
+**Status:** ✓ Vollanalyse → [[DenkerVita/Josef Engstler]]
+
+## Thomas Keller
+**Status:** ✓ Vollanalyse → [[DenkerVita/Thomas Keller]]
+
+## Utz Löffler
+**Status:** ✓ Vollanalyse → [[DenkerVita/Utz Löffler]]
+
+## Michael Neher
+**Status:** ✓ Vollanalyse → [[DenkerVita/Michael Neher]]
+
+## Benedikt Scharpf
+**Status:** ✓ Vollanalyse → [[DenkerVita/Benedikt Scharpf]]
+
+## Horst Tauchmann
+**Status:** ✓ Vollanalyse → [[DenkerVita/Horst Tauchmann]]

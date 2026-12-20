@@ -392,6 +392,10 @@ Kehnels Bodensee und Ostroms Bedingungen sind dort die Keimzelle der Frage, ob M
 
 Martin Oetting verfolgt die Tragödie der Allmende zu Lloyd und Hardin zurück und stellt Ostrom dagegen, wie Kehnel. Hardin selbst nahm 1998 die geregelte Allmende aus seiner These, blieb aber beim Entweder-oder von Sozialismus und Privatwirtschaft.
 
+### → [[Zeitgeist/BR Unkraut — Wem gehoert unser Wasser|BR Unkraut — Wem gehört unser Wasser?]]
+
+Kehnel zählt das Grundwasser zu dem, was man nicht privatisieren kann. Die BR-Reportage zeigt, wie es in Bayern verwaltet wird: in Treuchtlingen per Bescheid für alle Entnehmer zugleich, in Huttenwang von rund 160 Menschen, die ihre Quelle selbst messen.
+
 ### → [[Geistesblitz/Johannes Euler — Commons jenseits von Markt und Staat#Sieben Wörter für eine Praxis|Johannes Euler — Commons jenseits von Markt und Staat]]
 
 Der Ökonom Johannes Euler nennt Commons eine „hergestellte soziale Form“ und das Commoning eine Versorgung, bei der Produktion und Nutzung verbunden bleiben. Kehnels Backhaus und Kühlhaus sind so ein Commoning, das verloren ging, ohne dass jemand einen Zaun baute (so unsere Lesart).
