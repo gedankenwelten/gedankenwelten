@@ -487,6 +487,10 @@ Flemig äußert als Vermutung, was Safferling hier begründet: Das Gericht wähl
 
 Das Oxforder Panel stellt die Frage nach britischer und deutscher Mitschuld als Augenzeugnis und als Politik; Safferlings Maßstab (Beihilfe nur mit Vorsatz, Pflicht zur Verhinderung) fehlt dort und gehört daneben.
 
+### → [[Kai Ambos — Gaza, Sudan, Myanmar und der Genozid]]
+
+Ambos zum Myanmar-Urteil: Die Pflicht zur Verhütung, auf die Safferling die Gaza-Frage verlegt, kann nun verletzt sein, ohne dass ein Völkermord vollendet ist.
+
 ---
 
 ## Weiterdenken

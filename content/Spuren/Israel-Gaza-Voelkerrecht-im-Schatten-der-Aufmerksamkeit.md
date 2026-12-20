@@ -722,6 +722,10 @@ Der Kompass eines Korrespondenten, „Völkerrecht, Menschenrechte, Rechtsstaatl
 
 Stöbe und die Nachbesprechung zeigen die These der Spur am einzelnen Krankenhaus: Untersuchungen kommen fast nie oder erst nach Druck von außen, und die ständige Ermittlungskommission darf ohne Zustimmung der Parteien nicht tätig werden.
 
+### → [[Kai Ambos — Gaza, Sudan, Myanmar und der Genozid]]
+
+Ambos rechnet für Gaza mit einem Urteil nach 2030 und betont, dass auch ein Nein zum Völkermord die Verbrechen gerichtlich festhalten würde.
+
 ## Quellen
 
 - [ICJ — South Africa v. Israel (Verfahrensstand, Wikipedia-Überblick mit Primärquellen)](https://en.wikipedia.org/wiki/South_Africa's_genocide_case_against_Israel)

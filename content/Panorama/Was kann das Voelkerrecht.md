@@ -2,7 +2,7 @@
 title: "Was kann das Völkerrecht?"
 date: 2026-10-05
 erstellt: 2026-10-05
-aktualisiert: 2026-12-10
+aktualisiert: 2026-12-20
 description: "Klare Normen, kaum Vollstreckung, ein Gericht, das seine eigenen Richter nicht schützen kann. Sieben offene Fragen: Schreckt das Völkerrecht ab, ist es Siegerjustiz, wer setzt es durch, wann ist es Völkermord, lässt er sich verhüten, hilft es, den Bruch zu benennen, und wann darf ein Staat zuerst schlagen?"
 raetsel: "Der Platz ist leer. Die Waage steht. Nur die Schatten bewegen sich."
 panorama-art: wachsend
@@ -167,10 +167,11 @@ Neben dem Recht steht das Wort. Es wird benutzt, bevor ein Gericht urteilt, als 
 
 - **[[Konstantin Flemig — Verschleppte Kinder der Ukraine#Bewertung ist nicht Urteil|Konstantin Flemig]]:** Die Verschleppung der Kinder gehöre laut Definition zum Völkermord; ob es einer ist, entscheide die Absicht, und die Resolution des Europarats sei eine politische Bewertung, kein Urteil.
 - **[[Franziska Davies — Der Holodomor#Und heute|Franziska Davies]]:** Beim Holodomor sagt die Historikerin „genozidal“, weil die Absicht nur indirekt nachweisbar sei; Putins Politik nennt sie genozidal wegen der verschleppten Kinder und der offen erklärten Absicht. Gerichtlich festgestellt ist das nicht.
-- **[[Ronen Steinke — Meinungsfreiheit Voelkermord und Verfassungsschutz#Völkermord der Streit mit Tilo Jung|Ronen Steinke]]:** Mit Kai Ambos hält der Jurist die Hürde für „verdammt hoch“; das Wort früh zu rufen, sei „das aktivistische Argument“, gut gemeint, aber keine Aufklärung.
+- **[[Ronen Steinke — Meinungsfreiheit Voelkermord und Verfassungsschutz#Völkermord der Streit mit Tilo Jung|Ronen Steinke]]:** Mit Kai Ambos, auf den er sich im April 2026 beruft, hält der Jurist die Hürde für „verdammt hoch“; das Wort früh zu rufen, sei „das aktivistische Argument“, gut gemeint, aber keine Aufklärung.
 - **[[Christoph Safferling — Nuernberg und die Ohnmacht des Voelkerrechts#Gaza, die Verhinderungspflicht und Deutschland|Christoph Safferling]]:** Dass Israel als Staat Völkermord betreibe, kann er schwer glauben; Vernichtungsabsicht einzelner Soldaten oder Generäle hält er für sicher und verlegt die Frage auf die Pflicht zur Verhinderung.
 - **[[Ami Ayalon — Wir haben den Krieg gewonnen#Das Wort, das er nicht sagt|Ami Ayalon]]:** „Genozid ist ein Rechtsbegriff“; Gaza nennt der frühere Geheimdienstchef ein Kriegsverbrechen, keinen Genozid.
 - **[[Sari Nusseibeh — Die Geduld des Philosophen#„Vergesst die Rechtsbegriffe"|Sari Nusseibeh]]:** Der Philosoph weist die juristische Frage zurück, das Etikett sei ihm gleich; zählen sollen die Tatsachen und der Plan, Gaza zu leeren.
+- **[[Kai Ambos — Gaza, Sudan, Myanmar und der Genozid#Die Taten sind selten strittig, die Absicht immer|Kai Ambos]]:** Am Völkermord seien die Taten fast nie strittig, nur die Absicht; wer eine Gruppe vertreiben will, will sie nicht zerstören, und ein Nein zum Genozid entlaste niemanden, weil das Urteil festhalte, was geschah.
 - **[[Helen Keller — Voelkerrecht zahnloser Tiger#Trump, Iran und die Grenze zum Genozid|Helen Keller]]:** Trumps „Eine ganze Zivilisation wird heute sterben“ sei völkerrechtlich die Ankündigung eines Genozids. Die Völkermordkonvention selbst stellt nicht die Ankündigung unter Strafe, sondern unter anderem die unmittelbare und öffentliche Aufreizung.
 
 <details><summary>Weitere Stimmen (4)</summary>
@@ -183,7 +184,7 @@ Neben dem Recht steht das Wort. Es wird benutzt, bevor ein Gericht urteilt, als 
 </details>
 
 > [!question] Die Reibung
-> Steinke, Ayalon und Safferling halten das Wort für einen Rechtsbegriff, der ein Gericht braucht; Davies und Keller urteilen vorher, weil die Absicht ausgesprochen werde; Nusseibeh will vom Wort nichts mehr wissen, weil es den Streit von den Toten auf die Begriffe lenkt. Und das Gericht selbst ist sich nicht einig, wo seine Schwelle liegt. *Wenn ein Urteil sieben Jahre dauert und neun zu sechs ausgeht: Wem gehört das Wort in der Zwischenzeit, und was verliert es, wenn man es zu früh benutzt, oder zu spät?*
+> Steinke, Ayalon und Safferling halten das Wort für einen Rechtsbegriff, der ein Gericht braucht; Davies und Keller urteilen vorher, weil die Absicht ausgesprochen werde; Nusseibeh will vom Wort nichts mehr wissen, weil es den Streit von den Toten auf die Begriffe lenkt. Und das Gericht selbst ist sich nicht einig, wo seine Schwelle liegt; Ambos, der das Wort ebenfalls dem Gericht überlässt, hält ein Ja zu Gaza seit dem Myanmar-Urteil für wahrscheinlicher. *Wenn ein Urteil sieben Jahre dauert und neun zu sechs ausgeht: Wem gehört das Wort in der Zwischenzeit, und was verliert es, wenn man es zu früh benutzt, oder zu spät?*
 
 ---
 
@@ -207,6 +208,7 @@ Ob Prävention wirkt, ist schwer zu messen, weil Erfolg unsichtbar bleibt. Was s
 - **[[Simone Weil — Die Ilias oder das Poem der Gewalt#Wenn Menschen zu Gegenständen erklärt werden|Hanna Pfeifer]]:** Vor dem Genozid stehe die systematische Entmenschlichung in der Sprache, ein Frühwarnzeichen; ein Denkrahmen an Fällen, keine geprüfte Vorhersage.
 - **[[Maja Goepel und Jagoda Marinic — Vertrauen, utopisch#Graue Nashörner|Florence Gaub]]:** „Irgendjemand hat's immer kommen gesehen“; ihre eigene Warnung vor einem neuen Krieg in Libyen 2012 prallte ab, und die Warnerin müsse sich das Vertrauen der Gewarnten erst verdienen.
 - **[[Michael Fleming — Was die Alliierten wussten#Die Erklärung vom 17. Dezember|Michael Fleming]]:** Beweise seien notwendig, aber allein nicht ausreichend; es brauche Menschen, die moralisch dafür eintreten.
+- **[[Kai Ambos — Gaza, Sudan, Myanmar und der Genozid#Publikumsfragen|Kai Ambos]]:** Nach dem Myanmar-Urteil hänge eine Verletzung der Pflicht zur Verhütung nicht mehr an einem festgestellten Völkermord; auf den Gerichtshof zu warten, sei für die Bundesregierung „eigentlich keine Ausrede mehr“, das Risiko für Gaza müsse man bejahen.
 
 <details><summary>Weitere Stimmen (3)</summary>
 
@@ -285,6 +287,7 @@ Im Fall Iran 2026 beriefen sich die USA am Ende nicht auf die Unmittelbarkeit. I
 | 02.12.2026 | [[Jung und Naiv — Bombardierte Krankenhaeuser in Gaza#Wer beweist den Schutz?\|Jung & Naiv — Bombardierte Krankenhäuser in Gaza]] | Wer setzt es durch? Wer beweist den Schutz eines Krankenhauses: GA IV Art. 19, Zweifelsregel ZP I Art. 52 und der Streit darum (IKRK Regel 10), Ermittlungskommission nach Art. 90 (2017, 2024), Res. 2286 und SHCC 2026, AOAV zu israelischen Selbstuntersuchungen, UN-Ausschuss 2015 · Stöbe als Stimme |
 | 09.12.2026 | [[Adama Dieng und Jens Stappenbeck — Wie ein Voelkermord verhindert werden kann#Nachbesprechung\|Adama Dieng und Jens Stappenbeck — Wie ein Völkermord verhindert werden kann]] | Neue Frage *Lässt sich Völkermord verhüten?*: Early Warning Project (26 von 38, zwanzig Fehlalarme je Treffer), Meyer & Otto 2016, Harff 2003, Krain 1997/2012, Levinger 2016, Straus 2015, Hultman u. a. 2013, Fjelde u. a. 2018, Crossley 2013, Bosnien 2007 und Myanmar 2026 · Wer setzt es durch: Libyen und die Schutzverantwortung (Kuperman 2013, S/PV.6627, Gifkins 2015, Responsibility while Protecting). Tagesnote Gedenktag für die Opfer von Völkermord |
 | 10.12.2026 | [[MONITOR — Irankrieg und das Ende des Völkerrechts#Nachbesprechung\|MONITOR — Irankrieg und das Ende des Völkerrechts]] | Zwei neue Fragen. *Hilft es, den Bruch zu benennen?*: Merz' Wortlaut, Baerbock, Sánchez/Macron/Starmer, Res. 2817, GIGA-Umfrage; Hafner-Burton 2008, Zhou u. a. 2022, Terman & Voeten 2017, Deitelhoff & Zimmermann 2018, Panke & Petersohn 2011, Percy & Sandholtz 2022, Schmidt & Sikkink 2019, Eisentraut 2024, Lawson & Zarakol 2023. *Wann darf ein Staat zuerst schlagen?*: Caroline, Osirak/Res. 487, NSS 2002, Chatham House (Wilmshurst 2006), Braut-Hegghammer 2011, US-Brief und State-Department-Memo 2026, Herdegen |
+| 20.12.2026 | [[Kai Ambos — Gaza, Sudan, Myanmar und der Genozid#Nachbesprechung\|Kai Ambos — Gaza, Sudan, Myanmar und der Genozid]] | *Wann ist es Völkermord?*: das Myanmar-Urteil in Ambos' eigener Besprechung (Just Security), Mehrheit und Sondervotum, Milanovic, Cohen & Shany, Heller; die deutsche Erklärung und der Verzicht auf die Intervention für Israel. *Lässt sich Völkermord verhüten?*: Sudan, El Fascher und der Bericht der UN-Mission (A/HRC/61/77), „markers of genocide“, Kushayb-Urteil ohne Völkermord |
 ---
 
 ## Verbindungen

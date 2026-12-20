@@ -330,6 +330,10 @@ Der Kriegsreporter Konstantin Flemig sagt, die Weltgemeinschaft lasse „wieder 
 
 Den Vorlauf beschreibt die Juristin Susan Benesch als Benzin, das Tropfen für Tropfen verteilt wird, bis ein Funke reicht. Das Bild stammt aus dem Medienprozess vor dem Ruanda-Tribunal, an dem Dieng Kanzler war.
 
+### → [[Kai Ambos — Gaza, Sudan, Myanmar und der Genozid]]
+
+Sieben Jahre nach der Warnung das Myanmar-Urteil, und Ambos' Schluss daraus: Die Pflicht zur Verhütung greift beim Risiko, das Warten auf den Gerichtshof ist keine Ausrede mehr.
+
 ---
 
 ## Weiterdenken

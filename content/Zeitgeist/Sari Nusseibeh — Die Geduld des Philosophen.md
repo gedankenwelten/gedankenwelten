@@ -241,6 +241,10 @@ Die Menschlichkeit im anderen suchen ist Weils Antwort auf die *force*, die Tät
 
 Schahrazads Grund kehrt bei Ambedkar wieder, so unsere Lesart: Wer seine Gegner tötet, gewinnt nach Strouds Wiedergabe unter den Lebenden keine Freunde und schafft die Feinde von morgen. Anders als Nusseibeh hielt Ambedkar mit Dewey an einer Kraft fest, die nicht zerstört.
 
+### → [[Kai Ambos — Gaza, Sudan, Myanmar und der Genozid]]
+
+Die Gegenposition des Juristen: Wer ein Volk vertreiben will, will es nicht zerstören; Vertreibung ist für Ambos ein Verbrechen gegen die Menschlichkeit und ein Kriegsverbrechen, aber kein Völkermord.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

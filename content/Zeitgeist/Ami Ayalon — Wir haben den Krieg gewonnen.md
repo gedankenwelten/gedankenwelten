@@ -259,6 +259,10 @@ Ayalons zweite Schin-Bet-Lektion, gesagt von einem Korrespondenten, der 35 Jahre
 
 Der Historiker Cyrus Schayegh, der Verwandte in Israel hat, beschreibt das „Rasenmähen“: ein politisches Problem immer wieder mit Gewalt managen. Wie Ayalon will er Europas Beziehungen zu Israel an Bedingungen knüpfen und trennt dabei Regierung und Volk.
 
+### → [[Kai Ambos — Gaza, Sudan, Myanmar und der Genozid]]
+
+Zu einem Satz wie Ayalons „Kriegsverbrechen, aber kein Genozid“ nennt Ambos die juristische Folge: Auch ein Urteil ohne Völkermord hielte die Verbrechen fest. Ayalons Nein teilt er nicht; nach dem Myanmar-Urteil hält er ein Ja für wahrscheinlicher geworden.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

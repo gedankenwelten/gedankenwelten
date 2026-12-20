@@ -6926,3 +6926,13 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Notiz** | [[Geistesblitz/Henning Beck — Wie lange brauchen wir Menschen noch]] · Vitas [[DenkerVita/Henning Beck]] (neu) · [[DenkerVita/Daniel Jung]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Beck_Menschen_KI_Transkript.txt` · Sprecher: `Beck_Menschen_KI_Sprecher.txt` (Stimmabdruck) |
 | **Nachbesprechung** | [Brynjolfsson, Li & Raymond 2025](https://doi.org/10.1093/qje/qjae044) · [Sharma u. a. 2024](https://doi.org/10.48550/arxiv.2310.13548) · Panorama [[Panorama/Was macht die KI aus unserem Denken]] |
+
+## Kai Ambos / Gaza, Sudan, Myanmar und der Genozid
+
+| | |
+|---|---|
+| **Video** | [Völkerrechtler Kai Ambos über Gaza, Sudan, Myanmar, Genozid & Staatsräson — Jung & Naiv: Folge 869](https://www.youtube.com/watch?v=38PZM6TCHHI) |
+| **Notiz** | [[Zeitgeist/Kai Ambos — Gaza, Sudan, Myanmar und der Genozid\|Kai Ambos — Gaza, Sudan, Myanmar und der Genozid]] |
+| **DenkerVita** | [[DenkerVita/Kai Ambos]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Ambos_Genozid_Transkript.txt` · Sprecher: `Ambos_Genozid_Sprecher.txt` |
+| **Weiterlesen** | [Ambos, Just Security](https://www.justsecurity.org/165365/genocide-after-myanmar-icj/) · [Cohen & Shany, Just Security](https://www.justsecurity.org/165595/gambia-myanmar-unsettling-law-of-genocide/) · [UN-Menschenrechtsrat, A/HRC/61/77](https://documents.un.org/api/symbol/access?s=A/HRC/61/77&l=en&t=pdf) · Ambos: *Staatsräson nach Gaza* (Campus 2026) |

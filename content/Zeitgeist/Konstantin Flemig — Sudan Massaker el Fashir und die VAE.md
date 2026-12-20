@@ -173,3 +173,7 @@ Die Fortsetzung von der anderen Seite der Front: Während die RSF in El Fashir m
 ### → [[Adama Dieng und Jens Stappenbeck — Wie ein Voelkermord verhindert werden kann#Ein Samstag, eine E-Mail wie Sprache schwach wird|Dieng und Stappenbeck — Ein Samstag, eine E-Mail]]
 
 Adama Dieng erzählt, wie eine Erklärung des Sicherheitsrats zum Jemen weich blieb, auch weil „man Verträge hat für Waffenlieferungen“; eine Bremse, wie sie Flemig bei den Emiraten und El Fashir beschreibt.
+
+### → [[Kai Ambos — Gaza, Sudan, Myanmar und der Genozid]]
+
+Ein Völkerrechtler hält den Sudan für „wahrscheinlich klarer genozidal“ als Gaza und Myanmar und will keine Waffen an die Emirate, solange sie dort eingesetzt werden.

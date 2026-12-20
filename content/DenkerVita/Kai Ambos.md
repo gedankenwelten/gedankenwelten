@@ -31,9 +31,12 @@ tags: [denker-vita, völkerrecht, strafrecht, deutschland]
 | [Treatise on International Criminal Law (3 Bände)](https://www.genialokal.de/Suche/?q=Ambos+Treatise+International+Criminal+Law) | 2013 ff. | Englischsprachiges Standardwerk zum Völkerstrafrecht (Foundations, Crimes, International Criminal Procedure) |
 | [Nationalsozialistisches Strafrecht: Kontinuität und Radikalisierung](https://www.genialokal.de/Suche/?q=Ambos+Nationalsozialistisches+Strafrecht) | 2019 | Analyse des NS-Strafrechts zwischen Kontinuität zur Weimarer Zeit und ideologischer Radikalisierung |
 | [Doppelmoral — Der Westen und die Ukraine](https://www.genialokal.de/Suche/?q=Ambos+Doppelmoral+Westen+Ukraine) | 2022 | Wirft westlichen Staaten vor, die Regeln, die sie Russland vorhalten, selbst gebrochen zu haben (Irak 2003, Kosovo 1999) — das Argument der selektiven Anwendung |
+| [Apartheid in Palästina? Eine historisch-völkerrechtliche Untersuchung](https://www.genialokal.de/Suche/?q=Ambos+Apartheid+in+Palaestina) | 2024 | Westend academics; prüft den Apartheid-Vorwurf gegen Israel historisch und völkerrechtlich, im Gespräch bei Jung & Naiv 869 erwähnt |
+| [Staatsräson nach Gaza. Das deutsch-israelische Verhältnis und das Völkerrecht](https://www.genialokal.de/Suche/?q=Ambos+Staatsraeson+nach+Gaza) | 2026 | Campus; als „erste umfassende Untersuchung zur Völkerrechtsmäßigkeit der israelischen Kriegsführung im Gaza-Krieg“ angekündigt, mit einem Anhang von Zitaten, in denen die Staatsräson Debatten beendet |
 | [Völkerstrafrecht (Lehrbuch)](https://www.genialokal.de/Suche/?q=Ambos+Voelkerstrafrecht+Lehrbuch) | laufend | Deutschsprachiges Standardlehrbuch; dazu zahlreiche Kommentare zum IStGH-Statut und zum Völkerstrafgesetzbuch |
 
 ## Empfehlenswerte Videos & Vorträge
+- [Völkerrechtler Kai Ambos über Gaza, Sudan, Myanmar, Genozid & Staatsräson — Jung & Naiv: Folge 869](https://www.youtube.com/watch?v=38PZM6TCHHI) — das Myanmar-Urteil, die Absicht eines Staates, der Sudan und die Staatsräson (Dezember 2026)
 - [Kai Ambos über Völkerrecht, westliche Doppelmoral & den Nahostkonflikt — Jung & Naiv: Folge 720](https://www.youtube.com/watch?v=iTtWMqnXKT8) — ausführliches Gespräch über die Grundlagen und die selektive Durchsetzung des Völkerrechts
 - [Ist das Völkerrecht am Ende? — Precht im Gespräch mit Kai Ambos](https://www.youtube.com/watch?v=NT4vGWhCBDk) — Krise und Zukunft des Völkerrechts, Israel/Iran, UN-Charta
 - [Was zählt das Völkerrecht? — taz Talk mit Carlo Masala u.a.](https://www.youtube.com/watch?v=0Ea5oh5iKqw) — Podiumsdiskussion zur Relevanz des Völkerrechts bei militärischen Interventionen
@@ -45,6 +48,7 @@ tags: [denker-vita, völkerrecht, strafrecht, deutschland]
 - **Doppelmoral des Westens.** Wer Russland an der UN-Charta misst, muss sich an Irak 2003 und Kosovo 1999 messen lassen. Die Glaubwürdigkeit des Völkerrechts steht und fällt mit der Bereitschaft der Mächtigen, sich selbst zu binden.
 - **Der Angriffskrieg als schwerstes Verbrechen.** Das Gewaltverbot der UN-Charta (ius ad bellum) kennt nur enge Ausnahmen; Präventivschläge ohne unmittelbare Bedrohung sind nicht gedeckt — der Iran-/Israel-Fall 2025 als manifester Bruch.
 - **Recht statt Wunschkonzert.** Völkerrecht ist positives, von Staaten gesetztes Recht — nicht das, was Juristen sich moralisch wünschen. Die nüchterne Analyse der Rechtslage ist von der politischen Bewertung zu trennen.
+- **Kein Genozid heißt nicht kein Verbrechen.** Beim Völkermord sind die Taten fast nie strittig, wohl aber die Absicht, eine Gruppe zu zerstören, und ein Staat hat keinen Kopf, in dem sie stünde. Wer vertreibt, begeht ein Verbrechen gegen die Menschlichkeit, keinen Völkermord. Das Myanmar-Urteil des IGH (2026) hält er für überzeugend, weil es mehrere Absichten nebeneinander zulässt, und es macht ein Völkermord-Urteil im Fall Gaza wahrscheinlicher; die Beweiserhebung des Gerichts nennt er als Strafrichter dennoch „hardly satisfactory“.
 - **Verrechtlichung als Zivilisationsgewinn.** Trotz aller Krise: Der internationale Strafgerichtshof und das Völkerstrafrecht sind Errungenschaften, die man verteidigen muss, gerade wenn sie unter Druck geraten.
 
 ## Politische / ideologische Einordnung
@@ -67,3 +71,4 @@ Ambos gilt als scharfer, überparteilicher Kritiker westlicher Doppelstandards, 
 - [[WDR Europaforum — Out of order Voelkerrecht]]
 - [[MONITOR — Irankrieg und das Ende des Völkerrechts]]
 - [[Gilda con Arne 20 — Humanitäre Intervention im Iran & Boris Palmer]]
+- [[Kai Ambos — Gaza, Sudan, Myanmar und der Genozid]]
