@@ -56,7 +56,7 @@ wir falsch liegen, steht [[#Die These|unter dem Verlauf]].*
 Dieser Eintrag ist kein Sweep. Er trägt nach, was der Eintrag vom 13.12. beim Kabinett übersehen hat (→ Gleichmut-Spiegel).
 
 **Beobachtung (Ebene 4, das Justizministerium; kein Befund im Sinn der Dimensionen, siehe Deutung):** Justizminister ist
-seit dem 08.12. Bennet Brämer, Rechtsanwalt aus Velten in Brandenburg, Jahrgang 1987, bis dahin Justiziar der AfD-Fraktion
+seit dem 08.12. [[DenkerVita/Bennet Brämer|Bennet Brämer]], Rechtsanwalt aus Velten in Brandenburg, Jahrgang 1987, bis dahin Justiziar der AfD-Fraktion
 im Brandenburger Landtag ([LTO, 08.12.](https://www.lto.de/recht/nachrichten/n/afd-sachsen-anhalt-kabinett-siegmund-minister-bennet-braemer)).
 Vor der Ministerpräsidentenwahl am 08.12. war aus den Personalplänen nur bekannt, dass einer der Vorgesehenen früher in der HDJ war (Eintrag vom
 03.12.).
