@@ -15,8 +15,8 @@
   },
   {
    "pfad": "/DenkerVita/Hans-Maggi",
-   "leser": 141,
-   "aufrufe": 159
+   "leser": 140,
+   "aufrufe": 158
   },
   {
    "pfad": "/DenkerVita/Mark-Reicher",
@@ -25,13 +25,13 @@
   },
   {
    "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-   "leser": 62,
-   "aufrufe": 69
+   "leser": 63,
+   "aufrufe": 71
   },
   {
    "pfad": "/DenkerVita/Stephan-Bartunek",
-   "leser": 54,
-   "aufrufe": 56
+   "leser": 55,
+   "aufrufe": 57
   },
   {
    "pfad": "/DenkerVita/Der-Dara",
@@ -144,6 +144,11 @@
    "aufrufe": 8
   },
   {
+   "pfad": "/Geistesblitz/Judith-Mangelsdorf-Flourishing-und-Mattering",
+   "leser": 7,
+   "aufrufe": 10
+  },
+  {
    "pfad": "/DenkerVita/Hartmut-Rosa",
    "leser": 7,
    "aufrufe": 8
@@ -152,11 +157,6 @@
    "pfad": "/Zeitgeist/Marcant-und-Maren-Kindheit-in-der-Neonazi-Szene",
    "leser": 7,
    "aufrufe": 7
-  },
-  {
-   "pfad": "/Geistesblitz/Judith-Mangelsdorf-Flourishing-und-Mattering",
-   "leser": 6,
-   "aufrufe": 9
   },
   {
    "pfad": "/DenkerVita/Hans-Jessen",
@@ -315,8 +315,8 @@
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 47,
-     "aufrufe": 60
+     "leser": 46,
+     "aufrufe": 59
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -325,13 +325,13 @@
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
-     "leser": 15,
-     "aufrufe": 16
+     "leser": 16,
+     "aufrufe": 17
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 12,
-     "aufrufe": 14
+     "leser": 13,
+     "aufrufe": 16
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
@@ -354,6 +354,11 @@
      "aufrufe": 9
     },
     {
+     "pfad": "/Geistesblitz/Judith-Mangelsdorf-Flourishing-und-Mattering",
+     "leser": 7,
+     "aufrufe": 10
+    },
+    {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
      "leser": 7,
      "aufrufe": 8
@@ -362,11 +367,6 @@
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
      "leser": 7,
      "aufrufe": 7
-    },
-    {
-     "pfad": "/Geistesblitz/Judith-Mangelsdorf-Flourishing-und-Mattering",
-     "leser": 6,
-     "aufrufe": 9
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -625,8 +625,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 141,
-     "aufrufe": 159
+     "leser": 140,
+     "aufrufe": 158
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -635,13 +635,13 @@
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 62,
-     "aufrufe": 69
+     "leser": 63,
+     "aufrufe": 71
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
-     "leser": 54,
-     "aufrufe": 56
+     "leser": 55,
+     "aufrufe": 57
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
@@ -754,6 +754,11 @@
      "aufrufe": 8
     },
     {
+     "pfad": "/Geistesblitz/Judith-Mangelsdorf-Flourishing-und-Mattering",
+     "leser": 7,
+     "aufrufe": 10
+    },
+    {
      "pfad": "/DenkerVita/Hartmut-Rosa",
      "leser": 7,
      "aufrufe": 8
@@ -762,11 +767,6 @@
      "pfad": "/Zeitgeist/Marcant-und-Maren-Kindheit-in-der-Neonazi-Szene",
      "leser": 7,
      "aufrufe": 7
-    },
-    {
-     "pfad": "/Geistesblitz/Judith-Mangelsdorf-Flourishing-und-Mattering",
-     "leser": 6,
-     "aufrufe": 9
     },
     {
      "pfad": "/DenkerVita/Hans-Jessen",
@@ -920,8 +920,8 @@
    "pfade": [
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 1081,
-     "aufrufe": 1299
+     "leser": 1082,
+     "aufrufe": 1301
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -970,8 +970,8 @@
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
-     "leser": 66,
-     "aufrufe": 69
+     "leser": 67,
+     "aufrufe": 70
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
@@ -1225,8 +1225,8 @@
    "pfade": [
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 1081,
-     "aufrufe": 1299
+     "leser": 1082,
+     "aufrufe": 1301
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1275,8 +1275,8 @@
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
-     "leser": 66,
-     "aufrufe": 69
+     "leser": 67,
+     "aufrufe": 70
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
@@ -1540,8 +1540,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 118,
-     "aufrufe": 118
+     "leser": 117,
+     "aufrufe": 117
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -1550,8 +1550,8 @@
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
-     "leser": 43,
-     "aufrufe": 43
+     "leser": 44,
+     "aufrufe": 44
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
@@ -1604,12 +1604,12 @@
      "aufrufe": 12
     },
     {
-     "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
-     "leser": 10,
-     "aufrufe": 10
+     "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
+     "leser": 11,
+     "aufrufe": 11
     },
     {
-     "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
+     "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
      "leser": 10,
      "aufrufe": 10
     },
@@ -1635,8 +1635,8 @@
     },
     {
      "pfad": "/Geistesblitz/Judith-Mangelsdorf-Flourishing-und-Mattering",
-     "leser": 6,
-     "aufrufe": 6
+     "leser": 7,
+     "aufrufe": 7
     },
     {
      "pfad": "/DenkerVita/Ralf-Stockmann",

@@ -17,7 +17,7 @@ spur-art: beobachtung
 review-takt: 14-tage
 eroeffnet: 2026-11-02
 endet: 2027-04-30
-aktualisiert: 2026-12-03
+aktualisiert: 2026-12-20
 description: "Nach den Gen-Z-Protesten brannten Barrikaden, und wer die Täter waren, war schnell gesagt. Diese Spur stellt keine These auf. Sie wartet ab, was die Ermittlungen zeigen, und zählt, ob über die Forderungen noch gesprochen wird."
 raetsel: "Die Scheiben wurden gezählt. Die Schilder nicht."
 ---
@@ -48,8 +48,9 @@ raetsel: "Die Scheiben wurden gezählt. Die Schilder nicht."
 
 ## Lagebild
 
-*Stand 21.11.2026. Wird bei jedem Sweep neu geschrieben, das Alte steht im Verlauf. Die Bilanzen der Nacht
-stehen weiter so, wie die Polizei sie am 01.11. gab; neu ist der zweite Protesttag am 20. November.*
+*Stand 20.12.2026. Wird bei jedem Sweep neu geschrieben, das Alte steht im Verlauf. Die Bilanzen der Nacht
+stehen weiter so, wie die Polizei sie am 01.11. gab; neu sind der Beschluss der Innenministerkonferenz, die erste
+Abschiebung eines Tatverdächtigen und der Protesttag am 12. Dezember.*
 
 Aufgerufen hatte die Initiative „Gen Z regelt“, wenige Wochen alt und ohne große Organisation im Rücken. Auf
 ihrer [Website](https://genz-regelt.de/) stehen sechs Forderungen: *„Geld für Schulen, Suchthilfe und Psychotherapie
@@ -100,22 +101,33 @@ Im hessischen Innenausschuss nannte Poseck am 10.11. 73 Tatverdächtige, die Zah
 haben die deutsche Staatsangehörigkeit, 17 eine doppelte, 26 eine andere. Etwa zwei Drittel sind jünger als 21,
 mehr als die Hälfte war schon polizeibekannt, und nur etwa ein Viertel lebt in Frankfurt selbst
 ([hessenschau, 10.11.](https://www.hessenschau.de/politik/nach-gen-z-krawallen-poseck-verteidigt-aussagen-zu-migrationshintergrund--v2,poseck-innenausschuss-100.html)).
-Eine amtliche Zahl zum Migrationshintergrund gibt es nicht, ebenso keine zu den Linksextremisten, und aus den
-anderen Städten noch gar keine Angaben zu den Tatverdächtigen. Bis zum 21.11. haben wir keine neueren gefunden,
-auch keine Anklagen.
+Kurz vor dem 20.11. meldete die Landesregierung 99 Tatverdächtige, acht Durchsuchungen an einem Morgen,
+Meldeauflagen gegen 36 und Aufenthaltsverbote für Teile der Innenstadt gegen 49 Personen; aufgeschlüsselt hat sie die
+neue Zahl nicht ([Hessische Landesregierung](https://hessen.de/presse/appell-zur-friedlichen-demonstration)). Am
+4. Dezember schob Hessen den ersten Tatverdächtigen ab, einen 25-jährigen Tunesier, gegen den unter anderem wegen eines
+besonders schweren Falls des Landfriedensbruchs ermittelt wird. Verurteilt ist er nicht
+([Innenministerium Hessen](https://innen.hessen.de/presse/hessen-schiebt-tatverdaechtigen-nach-krawallen-auf-der-zeil-ab),
+[hessenschau](https://www.tagesschau.de/inland/regional/hessen/hr-hessen-schiebt-tatverdaechtigen-nach-randale-auf-frankfurter-zeil-ab-100.html)).
+Eine amtliche Zahl zum Migrationshintergrund gibt es weiter nicht, ebenso keine zu den Linksextremisten, und aus den
+anderen Städten noch gar keine Angaben zu den Tatverdächtigen. Anklagen haben wir bis zum 20.12. nicht gefunden.
 
-**Was seitdem geschah.** Am 14.11. rief die Initiative zum ersten Mal wieder auf die Straße, und es kamen
-wenige (Verlauf, 15.11.). Am **20. November**, dem zweiten bundesweiten Protesttag, kamen nach Angaben der
-Initiative 87.000 bis 90.000 Menschen, deutlich weniger als am 31.10. In Berlin zählte die Polizei bis zu 4.500 beim
-Zug der Initiative und rund 80 beim Bildungsprotest der Bundesschüler\*innenkonferenz, in Köln 2.500 bis 3.000, in
-Frankfurt bei fünf Versammlungen zusammen knapp 2.000. Frankfurt blieb ruhig, bewacht von mehr als 2.000 Polizisten;
-nach dem Ende der Demonstrationen gab es in Hamburg, Leipzig und Bremen Würfe auf Polizisten, aber keine Plünderungen.
-In Köln erlaubte das Verwaltungsgericht die Demonstration in der Innenstadt, gegen die Anordnung der Polizei. In
-Frankfurt spricht die Ortsgruppe von einem Zerwürfnis mit der Bundesinitiative, über Kundgebung oder Zug (Verlauf, 21.11.). Zu den Forderungen hatte die
-SPD-Fraktion einen nationalen Bildungsgipfel verlangt; einen Termin dafür haben wir nicht gefunden. Bildungsministerin
-Prien kündigte im Bundestag einen Kinder- und Jugendgipfel am 3. und 4. Dezember in Bonn an
-([Bulletin der Bundesregierung, 06.11.](https://www.bundesregierung.de/resource/blob/975954/2460316/bc4c14edd7cad708740861faacf5bf9a/110-3-bmfsfj-bt-data.pdf?download=1)),
-und die Bundesregierung hatte den Schülern gesagt: *„Sie werden von der Politik gehört.“*
+**Was seitdem geschah.** Die Proteste wurden kleiner. Am 14.11. kamen wenige (Verlauf, 15.11.). Am **20. November**,
+dem zweiten bundesweiten Protesttag, waren es nach Angaben der Initiative 87.000 bis 90.000 Menschen, deutlich weniger
+als am 31.10.; Frankfurt blieb ruhig, in Hamburg, Leipzig und Bremen flogen nach dem Ende Böller und Flaschen, geplündert
+wurde nirgends (Verlauf, 21.11.). Am **12. Dezember** gingen nach Angaben der Initiative Menschen in 61 Städten auf die
+Straße, in Hamburg laut taz rund 2.000, in Frankfurt knapp 400, in Köln beim ersten von zwei Zügen mehrere Hundert. Am selben Tag demonstrierten
+Zehntausende gegen die neue AfD-Regierung in Sachsen-Anhalt. In Frankfurt laufen inzwischen zwei Gruppen unter dem
+Namen „Gen Z regelt“, die nicht zusammenfinden (Verlauf, 20.12.). Den nächsten bundesweiten Protesttag nennt die
+[Website](https://genz-regelt.de/) für den **16. Januar 2027**, in 70 Städten.
+
+In der Politik laufen zwei Linien nebeneinander. Der Kinder- und Jugendgipfel der Bundesregierung in Bonn (03.–05.12.)
+endete mit Kritik von Teilnehmenden; Ministerin Prien will die Ergebnisse ins Bundeskabinett bringen
+([WDR, 05.12.](https://www1.wdr.de/nrw/rheinland/bonn/jugendgipfel-bonn-kritik-100.html)). Die Innenministerkonferenz
+beschloss am 04.12. auf Antrag Hessens ein *„Konsequentes Vorgehen bei Ausschreitungen und Gewalt gegen
+Einsatzkräfte“*. Er bringt KI-gestützte Auswertungen öffentlich zugänglicher Daten ins Spiel und lässt
+aufenthaltsrechtliche Folgen prüfen ([IMK, Freie Beschlüsse, TOP 85](https://www.innenministerkonferenz.de/IMK/DE/termine/to-beschluesse/2026-12-04_DOK/Freie_Beschl%C3%BCsse.pdf?__blob=publicationFile&v=1)).
+Den Bildungsgipfel, den die SPD-Fraktion verlangt hatte, haben wir weiter nicht als Termin gefunden. Am 02.11. hatte
+die Bundesregierung den Schülern gesagt: *„Sie werden von der Politik gehört.“*
 ([Deutschlandfunk, 02.11.](https://www.deutschlandfunk.de/bundesregierung-lobt-schueler-fuer-friedliche-proteste-sie-werden-von-der-politik-gehoert-100.html))
 
 ---
@@ -226,9 +238,13 @@ Einzelmeldungen und füllen die Spalte Gewalt schneller als ein Kommentar die Sp
 | Datum | Station | Was dort sichtbar wird |
 |---|---|---|
 | **20.11.2026** | Nächster bundesweiter Protesttag von „Gen Z regelt“ (34 Städte); am selben Tag Schulstreik gegen die Wehrpflicht, europaweite Proteste und in Berlin ein Bildungsprotest der Bundesschüler\*innenkonferenz mit Fridays for Future Berlin, Bundeselternrat und GEW | ob in Frankfurt demonstriert werden darf; Zulauf, Verlauf, Berichterstattung; ob die Bündnisse getrennt bleiben · *gelaufen, → Verlauf 21.11.* |
-| **03.–05.12.2026** | Kinder- und Jugendgipfel des Bundesbildungsministeriums in Bonn, rund 500 junge Menschen, mehr als 50 Workshops, Panels und Gesprächsrunden; angekündigt waren der 3. und 4. Dezember | wer eingeladen ist und wer kommt; ob die Forderungen der Initiative und der BSK dort vorkommen und was daraus folgt · *läuft, → Verlauf 03.12.* |
-| November/Dezember | Innenministerkonferenz (Hamburg, ab 02.12.), Innenausschüsse in Hessen und NRW, Anfragen in den Landtagen | erste amtliche Angaben zu den Tatverdächtigen; ob aus Posecks Vorschlag zu Ausschreitungen ein Beschluss wird |
-| offen | Bildungsgipfel, Gespräch der Ministerin mit Jugendlichen | ob zu den Forderungen gehandelt wird |
+| **03.–05.12.2026** | Kinder- und Jugendgipfel des Bundesbildungsministeriums in Bonn, rund 500 junge Menschen, mehr als 50 Workshops, Panels und Gesprächsrunden; angekündigt waren der 3. und 4. Dezember | wer eingeladen ist und wer kommt; ob die Forderungen der Initiative und der BSK dort vorkommen und was daraus folgt · *gelaufen, → Verlauf 03.12. und 20.12.* |
+| 02.–04.12.2026 | Innenministerkonferenz in Hamburg | ob aus Posecks Vorschlag zu Ausschreitungen ein Beschluss wird · *ja, TOP 85, → Verlauf 20.12.* |
+| **12.12.2026** | Protesttag von „Gen Z regelt“, laut Initiative in 61 Städten; am selben Tag Demonstrationen gegen die AfD-Regierung in Sachsen-Anhalt | Zulauf, Verlauf; ob die Gruppen vor Ort beieinanderbleiben · *gelaufen, → Verlauf 20.12.* |
+| 31.12.2026 | „Silvester Action“, aufgerufen von örtlichen Gruppen (Köln, eine Frankfurter Gruppe), nicht von der Bundesinitiative | ob die Bundesinitiative und die Gruppen vor Ort auseinandergehen; Verlauf der Nacht |
+| **16.01.2027** | Nächster bundesweiter Protesttag, laut Website in 70 Städten | Zulauf nach zweieinhalb Monaten |
+| laufend | Innenausschüsse, Anfragen in den Landtagen, Soko 3110 in Frankfurt | weitere amtliche Angaben zu den Tatverdächtigen, auch aus Köln, Hamburg, Stuttgart und Berlin; weitere Abschiebungen |
+| offen | Bildungsgipfel, Gespräch der Ministerin mit Jugendlichen, Ergebnisse des Jugendgipfels im Bundeskabinett | ob zu den Forderungen gehandelt wird |
 | Februar 2027 | Chancengipfel des Bundeselternrats, auf dem die Forderungen der BSK Thema sein sollen | ob Entscheidungsträger kommen |
 | Winter/Frühjahr 2027 | Anklagen und erste Urteile | was vor Gericht hält |
 | **30.04.2027** | **Ende der Spur** | Abschlussbilanz: die Behauptungen neben den Befunden, der Verlauf der Zählung, was die Politik getan hat. Danach `status: abgeschlossen` |
@@ -236,6 +252,119 @@ Einzelmeldungen und füllen die Spalte Gewalt schneller als ein Kommentar die Sp
 ---
 
 ## Verlauf
+
+### 2026-12-20 — Ein Beschluss in Hamburg, eine Abschiebung, ein kleiner Protesttag
+
+**Befund:** *Faden 1, die Ermittlungen.* Kurz vor dem 20.11. meldete die hessische Landesregierung 99 Tatverdächtige
+für die Frankfurter Nacht, 26 mehr als im Innenausschuss am 10.11. Die Sonderkommission werte vor allem Videomaterial
+aus; an einem Morgen seien acht Durchsuchungsbeschlüsse vollstreckt worden, gegen 36 Tatverdächtige liefen Meldeauflagen
+und gegen 49 Personen Aufenthaltsverbote für Teile der Innenstadt
+([Hessische Landesregierung](https://hessen.de/presse/appell-zur-friedlichen-demonstration)). Nach Alter, Wohnort oder
+Staatsangehörigkeit aufgeschlüsselt hat sie die neue Zahl nicht. Am Abend des 4. Dezember schob Hessen einen
+25-jährigen Tunesier nach Tunesien ab, gegen den unter anderem wegen eines besonders schweren Falls des
+Landfriedensbruchs ermittelt wird. Laut Ministerium war er seit seiner Einreise immer wieder polizeilich in Erscheinung
+getreten; verurteilt ist er nicht. Poseck: *„Wer unsere Polizei als Ausländer ohne dauerhaftes
+Aufenthaltsrecht angreift und unsere Regeln missachtet, hat sein Aufenthaltsrecht verspielt“*; man prüfe, weitere
+Tatverdächtige ohne Bleiberecht abzuschieben
+([Innenministerium Hessen, 07.12.](https://innen.hessen.de/presse/hessen-schiebt-tatverdaechtigen-nach-krawallen-auf-der-zeil-ab)).
+Timmo Scherenberg vom Hessischen Flüchtlingsrat hält die Abschiebung für wohl rechtens und vermutet, das Land habe das
+Verfahren beschleunigt, *„um damit Schlagzeilen generieren zu können“*
+([hessenschau](https://www.tagesschau.de/inland/regional/hessen/hr-hessen-schiebt-tatverdaechtigen-nach-randale-auf-frankfurter-zeil-ab-100.html)).
+Für die Geschäfte stellt das Land im kommenden Jahr 600.000 Euro bereit; demoliert wurden nach seinen Angaben rund 40
+([hessenschau, 26.11.](https://www.tagesschau.de/inland/regional/hessen/hr-frankfurt-geschaefte-bekommen-nach-krawallen-auf-der-zeil-600-000-euro-100.html)).
+Anklagen haben wir nicht gefunden, aus den anderen Städten keine Angaben zu den Tatverdächtigen.
+
+*Faden 2, das Protestrecht.* Die Innenministerkonferenz in Hamburg nahm den hessischen Antrag am 04.12. als Beschluss an
+(TOP 85). Sie verurteilt die Ausschreitungen vom 31. Oktober, unterscheidet *„klar zwischen friedlichen
+Versammlungsteilnehmern und Personen, die Straftaten begehen“*, und betont, die bestehenden Befugnisse auszuschöpfen,
+von Vermummungsverboten bis zu Beschränkungen von Versammlungen. KI-gestützte Auswertungen öffentlich zugänglicher
+Daten *„könnten“* es der Polizei ermöglichen, Kräfte zusammenzuziehen, bevor Krawalle ausbrechen. Verfassungsschutz und
+Polizei sollen prüfen, ob die beteiligten Gruppen untereinander und *„insbesondere“* mit dem linksextremistischen
+Spektrum vernetzt sind. Aufenthaltsrechtliche Möglichkeiten gegen ausländische Straftäter sollen überprüft und die
+*„Anwendungsschwellen“* gegebenenfalls gesenkt werden; Eltern minderjähriger Intensivtäter sollen *„in die Pflicht
+genommen werden“*
+([IMK, Freie Beschlüsse der 226. Sitzung](https://www.innenministerkonferenz.de/IMK/DE/termine/to-beschluesse/2026-12-04_DOK/Freie_Beschl%C3%BCsse.pdf?__blob=publicationFile&v=1)).
+Vor dem 12.12. warnten zwei Länder vor Linksextremisten. Brandenburgs Innenminister Jan Redmann (CDU) sprach von einem
+*„ersten Ableger“* in Potsdam, den man dem linksextremistischen Spektrum zuordne, mit einem harten Kern in *„niedriger
+zweistelliger Anzahl“* ([Tagesspiegel/dpa, 06.12.](https://www.tagesspiegel.de/potsdam/brandenburg/dpa-demonstrationen-minister-warnt-vor-linksextremisten-bei-jugendprotesten-16373678.html)).
+Das hessische Landesamt für Verfassungsschutz warnte vor einem *„niedrigen dreistelligen linksextremistischen
+Personenpotenzial“*, etwa die Hälfte *„grundsätzlich gewaltorientiert“*. In Frankfurt kamen dann knapp 400 Menschen, die
+Polizei verzeichnete keine besonderen Vorkommnisse. Der Verfassungsschutz sagt, es habe sich *„nicht um eine
+Fehleinschätzung“* gehandelt, und nennt beteiligte Gruppen (Aurora Räteaufbau, Offenes Antifaschistisches Treffen, Young
+Struggle); bei der Polizei hatte es laut FAZ keine Hinweise auf größere extremistische Gruppen gegeben
+([FAZ, 15.12.](https://www.faz.net/aktuell/rhein-main/frankfurt/verfassungsschutz-warnte-vor-genz-demo-war-die-gefahreneinschaetzung-falsch-201778097.html)).
+In Hamburg hatte die Polizei vor dem 20.11. 81 Jugendliche zu Hause aufgesucht und Gefährderansprachen gehalten, auch
+bei Minderjährigen; keiner von ihnen wurde nach Auswertung der Innenbehörde bei den Protesten angetroffen. Das ergab eine
+Kleine Anfrage der Linksfraktion, die von *„Einschüchterung“* spricht
+([taz, 13.12.](https://taz.de/Gen-Z-regelt-Hamburg/!6238222/)).
+
+*Faden 2, die Bewegung.* Am 12.12. rief „Gen Z regelt“ zum nächsten Protesttag auf; die taz nennt ihn einmal den dritten,
+einmal den vierten bundesweiten Aktionstag. Nach eigenen Angaben war die Initiative in 61 Städten auf der Straße. In Hamburg kamen laut
+taz rund 2.000, zeitgleich 25.000 bis 30.000 (die taz nennt beide Zahlen) zu einer Demonstration gegen rechts und für ein AfD-Verbot. Nachdem die Veranstalter ihre Demo kurz
+vor dem Ziel aufgelöst hatten, zogen Gruppen durch Eimsbüttel; die Polizei kesselte rund 100 Menschen, darunter
+Minderjährige, für etwa zweieinhalb Stunden (taz, 13.12.). In Frankfurt zogen knapp 400 unter dem Motto *„Jugend
+organisiert gegen Krieg und Krise – Merz muss weg“* durch die Stadt, mit Reden gegen Kürzungen bei Bildung und
+Gesundheit, gegen die Kontrollen auf der Zeil, die Wehrpflicht und die Abschiebung des Tunesiers. Der Zug der
+zweiten Frankfurter Gruppe, die das Eichhörnchen-Logo der Bundesinitiative trägt, wurde abgesagt, als nur 60 kamen
+([FAZ, 12.12.](https://www.faz.net/aktuell/rhein-main/frankfurt/frankfurt-gen-z-proteste-werden-kleiner-aber-der-hass-auf-merz-waechst-201770101.html)).
+Verbunden sind die beiden nicht, sagt die Sprecherin der Eichhörnchen-Gruppe: *„Wir solidarisieren uns, eine Kooperation ist aber bisher
+gescheitert“*. Der Jugendring, der den 20.11. mitorganisiert hatte, und der Stadtschülerrat waren diesmal nicht dabei
+([FAZ, 11.12.](https://www.faz.net/aktuell/rhein-main/frankfurt/gen-z-regelt-proteste-in-frankfurt-und-weiteren-staedten-am-adventssamstag-accg-201763273.html)).
+In Köln gab es zwei Züge, beim ersten mehrere Hundert, nach dem Ende einzelne Auseinandersetzungen, nach ersten
+Angaben keine Festnahmen; vorher hatten auf der Website mehr als 4.000 Menschen angekündigt, in Köln dabei zu sein
+([Express](https://www.express.de/koeln/koeln-demos-von-gen-z-regelt-am-samstag-in-der-innenstadt-1438726)). Für
+Silvester rufen örtliche Gruppen zur „Silvester Action“ auf, die Kölner Gruppe mit dem Satz *„Wir gehen in Phase III!“*;
+die Bundesinitiative distanziert sich laut RND davon
+([Express, 20.12.](https://www.express.de/koeln/gen-z-regelt-koeln-plant-demo-an-silvester-1444608)). Ihre
+[Website](https://genz-regelt.de/) nennt als nächsten Termin den 16. Januar 2027, in 70 Städten. Die taz fragte vor dem
+12.12., ob die Energie der Bewegung *„verpufft“* sei, und beschreibt marxistisch-leninistische „rote Gruppen“, die in
+den Ortsgruppen immer wichtiger geworden seien; ein Dresdner Schüler sagt dort, die Proteste seien *„wahrscheinlich
+durch“* ([taz, 11.12.](https://taz.de/Gen-Z-regelt-unterwandert/!6234484/)).
+
+*Faden 2, die Politik.* Der Jugendgipfel in Bonn endete am 05.12. Viele Teilnehmende blieben laut WDR *„ratlos zurück, was von diesem
+Gipfel jetzt bleibt“*; in einem außerplanmäßigen Plenum am Freitagabend hätten sich nach ihrer Darstellung viele über
+den Austausch mit der Ministerin und über einzelne Workshops beschwert, ein Workshop zur Wehrpflicht habe eher einer
+Präsentation der Regierungsziele geglichen. Wüst hatte seine Teilnahme kurzfristig abgesagt (siehe Korrektur am 03.12.). Prien will die Ergebnisse laut ihrem Ministerium ins Bundeskabinett bringen
+und in einer Jugendkonferenz mit den anderen Ministerien teilen
+([WDR, 05.12.](https://www1.wdr.de/nrw/rheinland/bonn/jugendgipfel-bonn-kritik-100.html)). Ob „Gen Z regelt“ oder die
+BSK dabei waren, sagt auch dieser Bericht nicht. In Frankfurt verlangen Tara Moradi und Burkhardt Schwetje, die beiden
+Sprecher der Frankfurter Grünen, einen Runden Tisch und eine Debatte über junge Männer und Gewalt statt über Herkunft;
+Moradi sagt, *„alle Täter“* seien junge Männer gewesen. Ministerpräsident Boris Rhein (CDU) hatte laut FAZ der FAS gesagt, die Anliegen der Jungen seien *„von Linksextremen und
+auch von Gewalttätern mit Migrationshintergrund unterwandert“* worden
+([FAZ, 07.12.](https://www.faz.net/aktuell/rhein-main/frankfurt/frankfurt-gruene-fordern-debatte-ueber-junge-gewaltbereite-maenner-accg-201731159.html)).
+Eine amtliche Angabe zum Geschlecht der Tatverdächtigen haben wir nicht gefunden.
+
+*Zählung* (Stand 20.12., 16:16 Uhr): Vom 29.11. bis 05.12. erkennt das Skript eine Meldung, vom 06. bis 12.12. zehn,
+davon drei mit Gewalt und eine mit Forderung (**10 %**), vom 13. bis 19.12. zwei, beide mit Gewalt. Liste:
+`.claude/data/spuren/gen-z-regelt-2026-12-20.txt`.
+
+**Deutung:** Bei der Gewalt ist aus dem Vorschlag eines Ministers eine Linie der Länder geworden. Der Beschluss
+trennt friedliche Teilnehmer von Straftätern; zwei seiner Werkzeuge reichen über die Täter hinaus, die Auswertung der
+Netze, in denen sich junge Menschen verabreden, und die Beschränkung von Versammlungen. Bei den Forderungen ist nichts so Greifbares
+entstanden: ein Gipfel, dessen Teilnehmende selbst zweifeln, und das Versprechen, die Ergebnisse ins Kabinett zu bringen.
+Was am 12.12. aus einzelnen Städten gemeldet wurde, ist ein Bruchteil des 31. Oktober; eine Gesamtzahl haben wir
+nicht gefunden. Und die Bewegung hat sich an manchen Orten geteilt,
+in eine Initiative, die auf „friedlich, überparteilich und für alle“ setzt, und Gruppen, die lauter auftreten. Zu den
+Tätern gibt es eine größere Zahl, aber kein neues Merkmal. Ob Posecks *„überwiegend migrantische Täterklientel“* trägt,
+lässt sich nach Pass weiterhin nur teilweise und nach Herkunft gar nicht sagen. Die Berichterstattung in unseren Feeds
+ist fast verstummt.
+
+**Gegenbeobachtung:** (1) Eine Abschiebung ist ein Fall, kein Befund über die Tätergruppe. Wer sie als Bestätigung des
+„migrantischen Milieus“ liest, überträgt einen Menschen auf 99; wer sie als bloße Symbolpolitik liest, übergeht, dass
+der Flüchtlingsrat sie für wohl rechtens hält. (2) Die Warnung des Verfassungsschutzes und der friedliche Zug in Frankfurt
+widersprechen sich nicht zwingend: Eine Behörde kann richtig erkannt haben, wer kommt, und falsch, was sie tun. Ob die
+Warnung zu hoch lag, können wir nicht prüfen, die Behörde nennt keine Erkenntnisse. (3) Der Beschluss der IMK ist ein
+Prüfauftrag in weiten Teilen („prüfen“, „könnten“, „gegebenenfalls“). Was daraus Gesetz oder Praxis wird, ist offen;
+die Zählung der Spur misst es nicht. (4) Klein heißt nicht vorbei: Die Initiative nennt für den 16. Januar 70 Städte, am
+12.12. waren es nach ihren Angaben 61, und laut taz gibt es fast jede Woche an Unis und Schulen Protest gegen Wehrpflicht und Kürzungen,
+der nicht unter dem Namen „Gen Z regelt“ läuft. (5) Dass unsere Feeds fast nichts mehr melden, liegt auch an ihnen: Die
+Abschiebung, die Hilfe für die Geschäfte und das Ende des Jugendgipfels fanden wir über Regionalseiten, die die
+Zählung nicht liest, den Beschluss der IMK nur in ihrer eigenen Sammlung. Ein Anteil aus zehn Meldungen trägt nichts. (6) „Alle Täter waren junge Männer“ ist so wenig amtlich belegt wie
+das „migrantische Milieu“; beide Sätze stehen hier als Aussagen.
+
+**Offen für den nächsten Sweep:** der Verlauf an Silvester · der 16. Januar · Anklagen und weitere Abschiebungen ·
+amtliche Angaben aus Köln, Hamburg, Stuttgart und Berlin · was im Kabinett aus dem Jugendgipfel wird · SPIEGEL, 27.11.,
+„Wer randalierte …“ (interne Behördenberichte, Bezahlschranke, weiter nicht gelesen).
 
 ### 2026-12-03 — Der Gipfel in Bonn beginnt, die Zählung verstummt
 
@@ -246,7 +375,9 @@ zu Bildung, sozialen Chancen und Beteiligung ([WDR, 03.12.](https://www1.wdr.de/
 Neben mehreren Bundesministerien nehmen laut Deutschlandfunk das Bundesjugendkuratorium, die Deutsche Sportjugend und
 der Deutsche Bundesjugendring teil ([Deutschlandfunk, 03.12.](https://www.deutschlandfunk.de/kinder-und-jugendgipfel-der-bundesregierung-beginnt-in-bonn-100.html)).
 Am Freitag stellen sich NRW-Ministerpräsident Hendrik Wüst und Bundesbildungsministerin Karin Prien den Fragen der
-Teilnehmenden (WDR). Ob „Gen Z regelt“ oder die Bundesschüler\*innenkonferenz eingeladen sind, sagt keiner der beiden
+Teilnehmenden (WDR). *(Korrigiert am 20.12.: Wüst sagte noch am 03.12. kurzfristig ab. So steht es inzwischen im selben WDR-Bericht,
+Stand 18:30 Uhr; eine [Meldung vom Morgen](https://www1.wdr.de/politik/politik-in-nrw/kinder-und-jugendgipfel-bonn-100.html)
+nannte ihn noch.)* Ob „Gen Z regelt“ oder die Bundesschüler\*innenkonferenz eingeladen sind, sagt keiner der beiden
 Berichte.
 
 *Faden 2, das Protestrecht.* Vor der Innenministerkonferenz in Hamburg (ab 02.12.) kündigte der hessische
@@ -566,6 +697,13 @@ Euronews.
   zehn Festnahmen und 2.900 Einsatzkräfte. Vermutlich zählen beide verschiedene Ausschnitte, die Versammlungen hier,
   das ganze Stadtgebiet mit den Kontrollen auf der Zeil dort. Keine der beiden Zahlen gilt für den ganzen Tag. Und es
   liegt nahe, den Gipfel in Bonn als Antwort auf die Proteste zu lesen; er war aber schon vorher vereinbart.
+- **Das Ende, das man schreiben möchte** (20.12.). Nach der taz-Frage, ob die Energie verpufft sei, nach 400
+  Menschen in Frankfurt und 60 bei der anderen Gruppe liegt es nahe, die Bewegung für erledigt zu erklären, und mit ihr
+  den zweiten Faden: Es wird nicht mehr gesprochen, also ist die Frage beantwortet. Die Spur endet aber erst am
+  30. April, die Initiative plant den 16. Januar, und dass unsere Feeds verstummen, misst auch unsere Feeds. Umgekehrt
+  liegt es nahe, den friedlichen Zug neben die Warnung des Verfassungsschutzes zu legen und die Warnung für widerlegt zu
+  halten. Sie ist es nicht; die Behörde sagt, die Gruppen seien da gewesen, und wir können das weder bestätigen noch
+  widerlegen.
 - **Ein Wort, das wir meiden.** „Gekapert“ benennt eine Absicht und eine Gruppe. Wo beides nicht belegt ist,
   schreiben wir, was geschah: Plünderung, Wurf, Festnahme, und wo und wann.
 
@@ -579,6 +717,8 @@ Euronews.
 | Boris Pistorius | SPD, Verteidigungsminister | Weiß nicht, ob Dobrindts Beschreibung stimmt; stellt den Begriff „migrantische Gruppen“ in Frage und nennt die Täter Kriminelle |
 | Franziska Brantner | Grüne, Vorsitzende | *„Gewalt schadet dem berechtigten Anliegen der vielen, die friedlich protestiert haben.“* |
 | Ines Schwerdtner | Linke, Vorsitzende | *„Weder die Bezahlbarkeitskrise noch der Sozialabbau … verschwinden, weil kleine Gruppen frustrierter Menschen danach randaliert haben.“* |
+| Jan Redmann | CDU, Innenminister Brandenburg | Linksextremisten nutzten die Proteste laut dpa als Vorwand, um an Schülerinnen und Schüler heranzukommen; in Potsdam gebe es einen *„ersten Ableger“* (06.12.) |
+| Tara Moradi, Burkhardt Schwetje | Sprecher der Grünen in Frankfurt | Die Herkunftsdebatte lenke ab; zu reden sei über junge Männer und Gewalt, nötig seien ein Runder Tisch und Angebote für junge Männer (07.12.) |
 | Florian Staudt | Protestforscher | Dass kleine Gruppen gezielt Ausschreitungen suchen, sei möglich; alle Demonstrierenden unter Generalverdacht zu stellen, sei ein *„falsches Signal“* |
 | Nina Kolleck | Bildungs- und Protestforscherin, Universität Potsdam | Die Gewalt überrasche grundsätzlich nicht: Mieten, Ungleichheit, Frust; das bereite *„das Pflaster für einzelne Gruppierungen, gegen das System zu arbeiten“* |
 | taz (Kommentar) | links | Im Vorfeld seien Ängste geschürt worden, *„gerne mit rassistischen Ressentiments versehen“*; gemessen daran sei es zu sehr wenig Gewalt gekommen |
@@ -652,6 +792,10 @@ Die erste Beobachtungs-Spur ohne These. Dieselbe Form: festhalten, was vorher ge
 - Bundesschüler\*innenkonferenz, 06.11. — [Bildungsprotest in Berlin, zehn Forderungen](https://bsk-bund.de/bundesschuelerinnenkonferenz-plant-bildungsprotest-in-berlin-gemeinsam-fuer-eine-bessere-schule/)
 - Zum 20.11.: tagesschau — [Jugendliche erneut zu Tausenden bei Demos](https://www.tagesschau.de/inland/gesellschaft/jugendproteste-114.html) · [Eine zersplitterte Bewegung](https://www.tagesschau.de/inland/gesellschaft/gen-z-regelt-proteste-106.html) · hessenschau — [Teilnehmerzahlen bleiben unter Erwartungen](https://www.hessenschau.de/gesellschaft/gen-z-demos-in-hessen-teilnehmerzahlen-bleiben-unter-erwartungen-v5,genz-demos-freitag-100.html) · rbb24 — [Tausende Jugendliche protestieren in Berlin](https://www.rbb24.de/panorama/beitrag/2026/11/berlin-jugend-demonstrationen-gen-z-regelt-schulstreik-gegen-wehrpflicht.html) · WDR — [Gen-Z-Proteste in NRW](https://www1.wdr.de/nrw/gen-z-regelt-proteste-der-jugend-wie-laufen-die-demos-in-nrw-100.html) · taz/dpa — [Proteste enden friedlich, vereinzelte Krawalle am Abend](https://taz.de/GenZ-regelt/!6232145/)
 - Bulletin der Bundesregierung Nr. 110-3, 06.11. — [Rede von Karin Prien in der Aktuellen Stunde](https://www.bundesregierung.de/resource/blob/975954/2460316/bc4c14edd7cad708740861faacf5bf9a/110-3-bmfsfj-bt-data.pdf?download=1) (Kinder- und Jugendgipfel 03./04.12.)
+- Zur Ermittlung und zur Abschiebung: Hessische Landesregierung, vor dem 20.11. — [Appell zur friedlichen Demonstration (99 Tatverdächtige)](https://hessen.de/presse/appell-zur-friedlichen-demonstration) · Innenministerium Hessen, 07.12. — [Hessen schiebt Tatverdächtigen ab](https://innen.hessen.de/presse/hessen-schiebt-tatverdaechtigen-nach-krawallen-auf-der-zeil-ab) · hessenschau — [Abschiebung, Kritik des Flüchtlingsrats](https://www.tagesschau.de/inland/regional/hessen/hr-hessen-schiebt-tatverdaechtigen-nach-randale-auf-frankfurter-zeil-ab-100.html) · hessenschau, 26.11. — [600.000 Euro für die Geschäfte](https://www.tagesschau.de/inland/regional/hessen/hr-frankfurt-geschaefte-bekommen-nach-krawallen-auf-der-zeil-600-000-euro-100.html)
+- Innenministerkonferenz, 226. Sitzung, 02.–04.12. — [Freie Beschlüsse (PDF), TOP 85](https://www.innenministerkonferenz.de/IMK/DE/termine/to-beschluesse/2026-12-04_DOK/Freie_Beschl%C3%BCsse.pdf?__blob=publicationFile&v=1) · Innenministerium Hessen — [Poseck setzt Themen für die IMK](https://innen.hessen.de/presse/poseck-setzt-themen-fuer-die-innenministerkonferenz)
+- WDR, 05.12. — [Kritik am Jugendgipfel in Bonn](https://www1.wdr.de/nrw/rheinland/bonn/jugendgipfel-bonn-kritik-100.html)
+- Zum 12.12.: Tagesspiegel/dpa, 06.12. — [Redmann warnt vor Linksextremisten](https://www.tagesspiegel.de/potsdam/brandenburg/dpa-demonstrationen-minister-warnt-vor-linksextremisten-bei-jugendprotesten-16373678.html) · FAZ, 07.12. — [Frankfurter Grüne: „Alle Täter waren junge Männer“](https://www.faz.net/aktuell/rhein-main/frankfurt/frankfurt-gruene-fordern-debatte-ueber-junge-gewaltbereite-maenner-accg-201731159.html) · taz, 11.12. — [Comeback der K-Gruppen?](https://taz.de/Gen-Z-regelt-unterwandert/!6234484/) · FAZ, 11.12. — [Zwei Gruppen in Frankfurt](https://www.faz.net/aktuell/rhein-main/frankfurt/gen-z-regelt-proteste-in-frankfurt-und-weiteren-staedten-am-adventssamstag-accg-201763273.html) · FAZ, 12.12. — [Knapp 400 in Frankfurt](https://www.faz.net/aktuell/rhein-main/frankfurt/frankfurt-gen-z-proteste-werden-kleiner-aber-der-hass-auf-merz-waechst-201770101.html) · taz, 13.12. — [Jugendliche gekesselt](https://taz.de/Gen-Z-regelt-Hamburg/!6238222/) · Express — [Köln am 12.12.](https://www.express.de/koeln/koeln-demos-von-gen-z-regelt-am-samstag-in-der-innenstadt-1438726) · FAZ, 15.12. — [Wie verlässlich sind Gefahreneinschätzungen?](https://www.faz.net/aktuell/rhein-main/frankfurt/verfassungsschutz-warnte-vor-genz-demo-war-die-gefahreneinschaetzung-falsch-201778097.html) · Express, 20.12. — [Silvester-Aufruf in Köln](https://www.express.de/koeln/gen-z-regelt-koeln-plant-demo-an-silvester-1444608)
 - ORF, 01.11. — [Deutschland, Frankreich: Krawalle](https://orf.at/stories/3446722/) (zum Vergleich: Frankreich und Wien in derselben Nacht)
 
 **Zählung**
