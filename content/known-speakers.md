@@ -1958,3 +1958,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Ulrich Ott
 **Status:** ✓ Vollanalyse → [[DenkerVita/Ulrich Ott]]
+
+## Henning Beck
+**Status:** ✓ Vollanalyse → [[DenkerVita/Henning Beck]]

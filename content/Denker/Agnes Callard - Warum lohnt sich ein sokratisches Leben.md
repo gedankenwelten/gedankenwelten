@@ -283,6 +283,10 @@ Der offene Widerspruch. Dort steht Hannah Arendts sokratisches Denken als *inner
 Herbarts Satz „Jeder Skeptiker ist ein Anfänger“, den Wilholt in seiner Vorlesung zitiert, trifft dieselbe Verwechslung, die Callard auflöst: Die Einsicht, dass man sich irren kann, ist Vernunft und noch keine Skepsis.
 
 
+### → [[Geistesblitz/Henning Beck — Wie lange brauchen wir Menschen noch#Ein Gegenüber, das recht gibt|Henning Beck — Wie lange brauchen wir Menschen noch?]]
+
+Der Hirnforscher Henning Beck hält menschliche Gespräche für anstrengend, „die anderen widersprechen“, und gerade diese Nervigkeit für nötig. Kritisch heißt bei ihm, sich selbst hinterfragen zu können, nicht skeptisch abzulehnen. Ob seine selbstgebauten KI-Widersacher Callards anderen Menschen ersetzen können, ist die Frage, die sich mit ihr stellt (so unsere Lesart).
+
 ---
 
 ## Weiterdenken

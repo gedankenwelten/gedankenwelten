@@ -355,6 +355,10 @@ Jungs „Lernen muss wehtun“ ist ihr „Lernen braucht Widerstand“. Ihr Einw
 
 Jungs Gespräch mit dem Informatiker, mit dem er den Prototyp baute, der aus einem Video die passenden „37 Sekunden“ findet. Körner sieht dort eine Minderheit, die mit der KI besser lernt, und eine Mehrheit, die nicht mehr lernen muss, und schlägt mündliche Prüfungen vor. Bei Kindern und Handys hält Jung ihm entgegen, dass ein Kind ohne Handy in der dritten Klasse allein dasteht.
 
+### → [[Geistesblitz/Henning Beck — Wie lange brauchen wir Menschen noch#Ein Fitnessstudio fürs Denken|Henning Beck — Wie lange brauchen wir Menschen noch?]]
+
+Bei Jung zu Gast nennt der Hirnforscher Henning Beck die Schule ein „Fitnessstudio fürs Denken“. Er hat sich KI-Fassungen seiner selbst gebaut, die ihm widersprechen, und das sei manchmal „fast aufwendiger“, als selbst zu recherchieren. Das ist die Mentor-Zeile von Jungs Folie samt ihrem Preis (so unsere Lesart).
+
 ---
 
 ## Weiterdenken

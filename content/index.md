@@ -24,6 +24,10 @@ Die Gedankenwelten (luc)
 
 ### Geistesblitz
 
+> **20.12.** — [[Geistesblitz/Henning Beck — Wie lange brauchen wir Menschen noch|Henning Beck — Wie lange brauchen wir Menschen noch?]]
+>
+> Menschen verarbeiten keine Daten, sagt der Hirnforscher Henning Beck. Wo die Welt messbar ist, verliert der Mensch gegen die Maschine; wo sie offen ist, fängt sein Denken erst an.
+
 > **20.12.** — [[Geistesblitz/Ulrich Ott — Meditation und das Ich|Ulrich Ott — Meditation und das Ich]]
 >
 > Das Gehirn sagt ständig voraus und erzählt sich dabei ein Ich. Meditation lockert dieses Modell in drei Stufen, und manchmal kommt dabei herauf, was lange im Keller lag.
@@ -40,13 +44,13 @@ Die Gedankenwelten (luc)
 >
 > Hetze wirkt wie Benzin, das Tropfen für Tropfen verteilt wird, bis ein Funke reicht. Zwei Forscherinnen über das, was Worte mit Gewalt zu tun haben, und was Gegenrede vermag.
 
-> **13.12.** — [[Geistesblitz/Sven Koerner — Die naechsten 1000 Tage|Sven Körner — Die nächsten 1000 Tage]]
->
-> Kein Voodoo, nur viel Mathe: Ein KI-Unternehmer aus Karlsruhe über Graphen und Statistik, den Hammer, den Europa anders halten soll, und die Bienen, die woanders hinfliegen.
-
-> → *1 weitere in* [[Geistesblitz]]
+> → *2 weitere in* [[Geistesblitz]]
 
 ### Panorama
+
+> **20.12.** — [[Panorama/Was macht die KI aus unserem Denken|Was macht die KI aus unserem Denken?]]
+>
+> Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben.
 
 > **20.12.** — [[Panorama/Was bewirkt Meditation|Was bewirkt Meditation, und woran messen wir das?]]
 >
@@ -63,10 +67,6 @@ Die Gedankenwelten (luc)
 > **18.12.** — [[Panorama/ICE und die Menschen|ICE und die Menschen]]
 >
 > Was die US-Einwanderungsbehörde tut, wen sie trifft und ob jemand dafür einsteht. Ein Überblick über Geld, Zahlen und Befugnisse, die Namen der Getöteten und drei offene Fragen.
-
-> **18.12.** — [[Panorama/Wie kann Demokratie funktionieren|Wie kann Demokratie funktionieren?]]
->
-> Wer entscheidet — Gewählte, Geloste oder alle? Und was hält die Mehrheit in Schranken? Sieben offene Fragen zur Bauweise der Demokratie, und die Stimmen, die sich an ihnen reiben.
 
 > → *15 weitere in* [[Panorama]]
 

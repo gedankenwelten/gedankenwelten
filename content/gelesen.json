@@ -15,8 +15,8 @@
   },
   {
    "pfad": "/DenkerVita/Hans-Maggi",
-   "leser": 140,
-   "aufrufe": 158
+   "leser": 141,
+   "aufrufe": 159
   },
   {
    "pfad": "/DenkerVita/Mark-Reicher",
@@ -204,6 +204,11 @@
    "aufrufe": 6
   },
   {
+   "pfad": "/Denker/Agnes-Callard-Warum-lohnt-sich-ein-sokratisches-Leben",
+   "leser": 5,
+   "aufrufe": 5
+  },
+  {
    "pfad": "/DenkerVita/Albert-Camus",
    "leser": 5,
    "aufrufe": 5
@@ -294,11 +299,6 @@
    "aufrufe": 5
   },
   {
-   "pfad": "/Denker/Agnes-Callard-Warum-lohnt-sich-ein-sokratisches-Leben",
-   "leser": 4,
-   "aufrufe": 4
-  },
-  {
    "pfad": "/Denker/Hannah-Arendt-Zur-Person",
    "leser": 4,
    "aufrufe": 4
@@ -310,8 +310,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 81,
-     "aufrufe": 92
+     "leser": 82,
+     "aufrufe": 93
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -350,8 +350,8 @@
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-     "leser": 9,
-     "aufrufe": 10
+     "leser": 8,
+     "aufrufe": 9
     },
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
@@ -377,11 +377,6 @@
      "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
      "leser": 5,
      "aufrufe": 5
-    },
-    {
-     "pfad": "/DenkerVita/Marina-Kormbaki",
-     "leser": 4,
-     "aufrufe": 4
     },
     {
      "pfad": "/DenkerVita/Martin-Oetting",
@@ -449,6 +444,11 @@
      "aufrufe": 3
     },
     {
+     "pfad": "/DenkerVita/Marina-Kormbaki",
+     "leser": 3,
+     "aufrufe": 3
+    },
+    {
      "pfad": "/Zeitgeist/Der-Entscheidende-Punkt-Siegmund-wird-Ministerpraesident",
      "leser": 3,
      "aufrufe": 3
@@ -482,6 +482,11 @@
      "pfad": "/Zeitgeist/Heike-Kluever-Brandmauer-neu-denken",
      "leser": 2,
      "aufrufe": 3
+    },
+    {
+     "pfad": "/Denker/Agnes-Callard-Warum-lohnt-sich-ein-sokratisches-Leben",
+     "leser": 2,
+     "aufrufe": 2
     },
     {
      "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
@@ -599,11 +604,6 @@
      "aufrufe": 2
     },
     {
-     "pfad": "/Denker/Agnes-Callard-Warum-lohnt-sich-ein-sokratisches-Leben",
-     "leser": 1,
-     "aufrufe": 1
-    },
-    {
      "pfad": "/Denker/Byung-Chul-Han-Das-Glueck-kommt-durch-die-Haende",
      "leser": 1,
      "aufrufe": 1
@@ -625,8 +625,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 140,
-     "aufrufe": 158
+     "leser": 141,
+     "aufrufe": 159
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -814,6 +814,11 @@
      "aufrufe": 6
     },
     {
+     "pfad": "/Denker/Agnes-Callard-Warum-lohnt-sich-ein-sokratisches-Leben",
+     "leser": 5,
+     "aufrufe": 5
+    },
+    {
      "pfad": "/DenkerVita/Albert-Camus",
      "leser": 5,
      "aufrufe": 5
@@ -904,11 +909,6 @@
      "aufrufe": 5
     },
     {
-     "pfad": "/Denker/Agnes-Callard-Warum-lohnt-sich-ein-sokratisches-Leben",
-     "leser": 4,
-     "aufrufe": 4
-    },
-    {
      "pfad": "/Denker/Hannah-Arendt-Zur-Person",
      "leser": 4,
      "aufrufe": 4
@@ -930,8 +930,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 247,
-     "aufrufe": 273
+     "leser": 248,
+     "aufrufe": 274
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -1235,8 +1235,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 247,
-     "aufrufe": 273
+     "leser": 248,
+     "aufrufe": 274
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -1754,11 +1754,6 @@
      "aufrufe": 4
     },
     {
-     "pfad": "/Zeitgeist/Susan-Neiman-Nennen-wir-es-boese",
-     "leser": 3,
-     "aufrufe": 3
-    },
-    {
      "pfad": "/DenkerVita/Martina-Mescher",
      "leser": 3,
      "aufrufe": 3
@@ -1825,6 +1820,11 @@
     },
     {
      "pfad": "/Zeitgeist/Martin-Andree-Monopole-zerstoeren-unsere-Demokratie",
+     "leser": 3,
+     "aufrufe": 3
+    },
+    {
+     "pfad": "/DenkerVita/Ulf-Poschardt",
      "leser": 3,
      "aufrufe": 3
     }

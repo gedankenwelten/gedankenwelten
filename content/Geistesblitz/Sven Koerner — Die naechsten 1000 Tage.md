@@ -399,6 +399,10 @@ Sebastian Gießmann erzählt, wie die Eurocard, privat gebaut und europäisch ge
 
 Die Spur prüft, ob das Narrativ eines KI-Hauses seiner Position im Feld folgt (These B, 60 Prozent); Aleph Alpha kommt dort nicht vor. Liest man Körner mit ihr, spricht ein europäischer Anbieter für Industriekunden so, wie die These es erwarten ließe: Die Gefahr liegt bei ihm beim Nutzer, dafür gibt es Entzauberung („kein Voodoo“) und Souveränität, das Angebot des eigenen Hauses (unsere Lesart).
 
+### → [[Geistesblitz/Henning Beck — Wie lange brauchen wir Menschen noch#Die Schlauen schlauer, die Dummen dümmer|Henning Beck — Wie lange brauchen wir Menschen noch?]]
+
+Ein anderer Gast bei Daniel Jung, der Hirnforscher Henning Beck, sagt fast dasselbe wie Körner mit seiner „klaren Minorität“: KI mache die Schlauen schlauer und die Dummen dümmer. Wer übernimmt, was herauskommt, gehöre zum „Prompt-Proletariat“.
+
 ---
 
 ## Weiterdenken

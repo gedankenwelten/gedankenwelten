@@ -22,7 +22,7 @@ tags: [denker-vita, bildung, mathematik, ki, lernen, social-media, deutschland]
 > [!info] Wer spricht?
 > **Daniel Jung** (*1981, Remscheid*) erklärt seit 2011 auf seinem YouTube-Kanal *Mathe by Daniel Jung* Mathematik in kurzen Videos, nach eigenen Worten „von 1 + 1 = 2 bis komplexe Analysis“. Er ist Bildungsunternehmer in Köln, Buchautor und hält Vorträge darüber, wie Menschen lernen und was die KI daran ändert. Seine Vorträge kreisen um drei Dinge: wie Empfehlungssysteme die Aufmerksamkeit binden, welche Lerntechniken nachweislich tragen (Abrufen, Schreiben, Erklären, Pausen) und warum ein KI-Tutor fragen statt lösen soll. Einen solchen Tutor baut er selbst mit, an der INU – Innovative University; wenn er darüber spricht, spricht er also auch als Anbieter.
 >
-> In den Gedankenwelten erscheint er als Gastgeber zweier Gespräche mit dem Informatiker Christian Bauckhage.
+> In den Gedankenwelten erscheint er mit einer eigenen Keynote und als Gastgeber von Gesprächen mit dem Informatiker Christian Bauckhage, dem KI-Forscher Sven Körner und dem Hirnforscher Henning Beck.
 
 ## Biografie
 
@@ -50,7 +50,7 @@ tags: [denker-vita, bildung, mathematik, ki, lernen, social-media, deutschland]
 - [Wie KI unser Lernen für immer verändert — Keynote Frankfurter Buchmesse](https://www.youtube.com/watch?v=7lHT_dLtAcw) (veröffentlicht 13.10.2026, 37 Min.) — die kompakte Fassung derselben Keynote: Empfehlungsalgorithmen, Lerntechniken, sokratischer Tutor, NotebookLM.
 - [KI Superpower — Wie du alles lernen kannst (data:unplugged)](https://www.youtube.com/watch?v=1RiIMPN3OD4) (veröffentlicht 20.04.2026, 43 Min., englisch) — dieselben Bausteine ein halbes Jahr früher, auf dem Festival data:unplugged.
 - [KI, Lernen & die Fähigkeiten der Zukunft (Uni Mannheim, THINC)](https://www.youtube.com/watch?v=iktEE5GtFcY) (veröffentlicht 30.03.2026, 19 Min.) — kurze Fassung, laut Beschreibung mit „Lernen lernen“ als wichtigster Kompetenz.
-- Als Gastgeber: [Christian Bauckhage — KI: Wir haben noch gar nichts gesehen](https://www.youtube.com/watch?v=pb5cMmdQVJo) (Juli 2026) und [KI: Schon wieder Dekaden vergangen](https://www.youtube.com/watch?v=l7pESZavZ7w) (November 2026).
+- Als Gastgeber: [Christian Bauckhage — KI: Wir haben noch gar nichts gesehen](https://www.youtube.com/watch?v=pb5cMmdQVJo) (Juli 2026) und [KI: Schon wieder Dekaden vergangen](https://www.youtube.com/watch?v=l7pESZavZ7w) (November 2026); [Wie lange brauchen wir Menschen noch? Hirnforscher Dr. Henning Beck über KI](https://www.youtube.com/watch?v=ei6gyP5271A) (Dezember 2026, ihr drittes Gespräch nach 2020 und 2024; darin nennt er seine Idee einer KI, die zurückfragt, „sokratische KI“).
 
 ## Kernthesen
 
@@ -74,3 +74,4 @@ tags: [denker-vita, bildung, mathematik, ki, lernen, social-media, deutschland]
 - [[Geistesblitz/Christian Bauckhage — Schon wieder Dekaden vergangen|Christian Bauckhage — Schon wieder Dekaden vergangen]] (Gastgeber, November 2026)
 - [[Geistesblitz/Daniel Jung — KI hilft, KI hindert|Daniel Jung — KI hilft, KI hindert]] (eigene Keynote vor Ausbildern, mit Fragerunde, November 2026)
 - [[Geistesblitz/Sven Koerner — Die naechsten 1000 Tage|Sven Körner — Die nächsten 1000 Tage]] (Gastgeber, aufgezeichnet August 2026, veröffentlicht Dezember 2026)
+- [[Geistesblitz/Henning Beck — Wie lange brauchen wir Menschen noch|Henning Beck — Wie lange brauchen wir Menschen noch?]] (Gastgeber, Dezember 2026)

@@ -390,6 +390,10 @@ Hampes Zirkel taucht im Streit zweier KI-Firmen wieder auf. Suleyman wirft ihn C
 
 Den Turing-Test mit vertauschten Rollen gibt es als Preisgeld: Beim Coller-Dolittle-Preis soll ein Tier mit Menschen kommunizieren, ohne es zu merken.
 
+### → [[Geistesblitz/Henning Beck — Wie lange brauchen wir Menschen noch#Der Gedanke ist kein Ding|Henning Beck — Wie lange brauchen wir Menschen noch?]]
+
+Der Hirnforscher Henning Beck teilt Hampes Zweifel an der Emergenz durch Größe („Denken ist keine Skalierungsfrage“). Den Gedanken nennt er kein Ding, sondern das Zusammenspiel der Zellen, wie ein Orchester. Am Willen aber, den er in der Natur vor das Bewusstsein setzt, würde Hampes Kritik am Relais im Kopf ansetzen (so unsere Lesart).
+
 ---
 
 ## Weiterdenken
