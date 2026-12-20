@@ -1238,3 +1238,15 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 - [[DenkerVita/Maria Furtwaengler|Maria Furtwängler]] — Schauspielerin und Ärztin, Tatort-Kommissarin, Imkerin und Mitgründerin der MaLisa Stiftung, die untersucht, wie Medien Geschlechter, Klima und Artensterben zeigen
 - [[DenkerVita/Harry Pfau|Harry Pfau]] — Lebensmittelretter in Stuttgart; Heimkind, dreizehn Jahre obdachlos, seit 2020 Harrys Bude (gerettete Lebensmittel ohne Bedürftigkeitsnachweis); Verdienstorden Baden-Württemberg 2025
 - [[DenkerVita/Michael Liebreich|Michael Liebreich]] — Ingenieur und Energie-Unternehmer aus London, Gründer von New Energy Finance (heute BloombergNEF), Host von *Cleaning Up*, Vorsitzender von PragmaCharge; Hydrogen Ladder, Trugschluss der Primärenergie, „Burning stuff is stupid“: saubere Energie verdrängt die fossile, statt sie zu verbieten
+- [[DenkerVita/Timo Sedelmeier|Timo Sedelmeier]] — Nahrungsgeograph (Universität Tübingen), erforscht seit seiner Doktorarbeit (2011) die Tafeln; Tafeln sind Almosen, kein Recht
+- [[DenkerVita/Bénédicte Bonzi|Bénédicte Bonzi]] — Sozialanthropologin, forscht zur Lebensmittelhilfe in Frankreich; Hunger als strukturelle Gewalt, Recht auf Nahrung statt Spende; *La France qui a faim* (2023)
+- [[DenkerVita/Sabine Werth|Sabine Werth]] — Gründerin und ehrenamtliche Vorsitzende der Berliner Tafel (1993), der ersten Tafel Deutschlands; Tafeln unterstützen, versorgen muss der Staat
+- [[DenkerVita/Andreas Steppuhn|Andreas Steppuhn]] — Vorsitzender von Tafel Deutschland (seit 2023), früher Gewerkschafter (IG BAU) und SPD-Bundestagsabgeordneter; Tafeln dürfen nicht übernehmen, was der Staat nicht schafft
+- [[DenkerVita/Yann Auger|Yann Auger]] — Generaldirektor von Andès, dem Verband der französischen Sozialläden; warnt, dass aus der Nothilfe ein Dauerzustand geworden ist
+- [[DenkerVita/Jean-Louis Duprez|Jean-Louis Duprez]] — Präsident der französischen Lebensmittelbanken (seit 2025), früher Ingenieur und Werksleiter; sieht das Ehrenamt als Hebel für den sozialen Frieden
+- [[DenkerVita/Guillaume Garot|Guillaume Garot]] — Sozialist, Abgeordneter der Mayenne, Urheber des französischen Gesetzes gegen Lebensmittelverschwendung (2016)
+- [[DenkerVita/Boris Tavernier|Boris Tavernier]] — Abgeordneter der Écologistes (Rhône), Mitgründer von VRAC; fragt, was auf den Tellern der Bedürftigen landet
+- [[DenkerVita/Emily Broad Leib|Emily Broad Leib]] — Juristin an der Harvard Law School, Gründerin der Food Law and Policy Clinic; Lebensmittelspenden statt Deponie, durch Gesetz oder Steueranreiz
+- [[DenkerVita/Lisa Moon|Lisa Moon]] — Präsidentin des Global FoodBanking Network (seit 2015); sieht Freiwillige als Teil der Lösung, wenn Staaten das Geld ausgeht
+- [[DenkerVita/Coluche|Coluche]] — Komiker und Schauspieler (1944–1986), gründete 1985 die Restos du Cœur als Winterhilfe, die es 40 Jahre später noch gibt
+- [[DenkerVita/John van Hengel|John van Hengel]] — Begründer der Food Banks, eröffnete 1967 in Phoenix die erste und gründete 1976 Second Harvest, heute Feeding America

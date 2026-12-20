@@ -357,3 +357,7 @@ Van Tulleken gibt Butterwegges Leistungskritik einen Körper: Wer Übergewicht a
 
 ### → [[Harry Pfau — Harry macht satt]]
 Was private Güte vermag, zeigt Harrys Bude in Stuttgart, an der täglich Hunderte gerettete Lebensmittel holen. Wie groß die Lücke ist, die sie füllt, erklärt Butterwegge.
+
+### → [[Zeitgeist/ARTE — Die Almosenfalle|ARTE — Die Almosenfalle]]
+
+Die Tafeln in Deutschland wuchsen laut der ARTE-Doku besonders nach den Hartz-Reformen ab 2005, der ersten Weichenstellung, die Butterwegge nennt. Die Doku fragt, ob die Lebensmittelhilfe den Rückzug des Sozialstaats beschleunigt, und lässt die Tafel-Verantwortlichen selbst sagen, dass die Versorgung Sache des Staates ist.

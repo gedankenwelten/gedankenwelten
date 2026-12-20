@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*427 Notes — automatisch generiert · nach Thema sortiert*
+*428 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -267,6 +267,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Adam Tooze und Maja Goepel — Die Polykrise|Adam Tooze und Maja Göpel — Die Polykrise]] — Wachstum hat nicht nur eine Höhe, sondern eine Richtung — zwei Ökonomen vermessen eine Krise, in der ein digital-finanziell-militärischer Komplex die Macht übernimmt zu definieren, was Wirtschaft überhaupt heißen soll.
 - [[Zeitgeist/ARTE Mit offenen Karten — Die Sojabohne als geopolitische Waffe|ARTE Mit offenen Karten — Die Sojabohne als geopolitische Waffe]] — Eine unscheinbare Bohne füttert das Fleisch der Welt — und wer sie liefert oder kauft, hält einen Hebel, der Farmer, Wälder und Wahlen bewegt.
 - [[Zeitgeist/ARTE Mit offenen Karten — Trumps Wirtschaftspolitik|ARTE Mit offenen Karten — Trumps Wirtschaftspolitik]] — Ein goldenes Zeitalter war angekündigt. ARTE legt Karten daneben: Wachstum fast ohne neue Stellen, ein Börsenrekord, teures Rindfleisch. Dann kam der Krieg, und die Wahl.
+- [[Zeitgeist/ARTE — Die Almosenfalle|ARTE — Die Almosenfalle]] — Was als Hilfe für einen Winter begann, ist vierzig Jahre später ein Netz mit Lagern, Verträgen und Steuervorteilen. Je besser es trägt, desto weniger fragt jemand, warum es nötig ist.
 - [[Zeitgeist/Bundestalk — Iran USA und die Strasse von Hormus|Bundestalk — Iran, USA und die Straße von Hormus]] — Ein Waffenstillstand ohne Frist, eine Straße von Hormus, die von beiden Seiten blockiert bleibt: Die taz-Runde fragt im April 2026, wer im Kräftemessen zwischen Iran und USA länger durchhält.
 - [[Zeitgeist/Christoph Safferling — Nuernberg und die Ohnmacht des Voelkerrechts|Christoph Safferling — Nürnberg und die Ohnmacht des Völkerrechts (Jung & Naiv 826)]] — Nürnberg schrieb sieben Sätze, die für alle gelten sollten. Achtzig Jahre später fragt ein Völkerrechtler, wer sie noch ernst nimmt, und wo Berlin wegsieht.
 - [[Zeitgeist/Diba Mirzaei — Irankrieg & Geschichte (Jung & Naiv 815)|Diba Mirzaei — Irankrieg & Geschichte (Jung & Naiv 815)]] — Wer den Krieg gegen Iran verstehen will, muss bis 1971 zurückblicken. Die Iran-Forscherin Diba Mirzaei erzählt von der Revolution, dem Krieg mit dem Irak und den blinden Flecken des Westens.

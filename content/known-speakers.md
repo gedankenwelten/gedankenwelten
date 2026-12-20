@@ -1959,5 +1959,41 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 ## Ulrich Ott
 **Status:** ✓ Vollanalyse → [[DenkerVita/Ulrich Ott]]
 
+## Timo Sedelmeier
+**Status:** ✓ Vollanalyse → [[DenkerVita/Timo Sedelmeier]]
+
+## Bénédicte Bonzi
+**Status:** ✓ Vollanalyse → [[DenkerVita/Bénédicte Bonzi]]
+
+## Sabine Werth
+**Status:** ✓ Vollanalyse → [[DenkerVita/Sabine Werth]]
+
+## Andreas Steppuhn
+**Status:** ✓ Vollanalyse → [[DenkerVita/Andreas Steppuhn]]
+
+## Yann Auger
+**Status:** ✓ Vollanalyse → [[DenkerVita/Yann Auger]]
+
+## Jean-Louis Duprez
+**Status:** ✓ Vollanalyse → [[DenkerVita/Jean-Louis Duprez]]
+
+## Guillaume Garot
+**Status:** ✓ Vollanalyse → [[DenkerVita/Guillaume Garot]]
+
+## Boris Tavernier
+**Status:** ✓ Vollanalyse → [[DenkerVita/Boris Tavernier]]
+
+## Emily Broad Leib
+**Status:** ✓ Vollanalyse → [[DenkerVita/Emily Broad Leib]]
+
+## Lisa Moon
+**Status:** ✓ Vollanalyse → [[DenkerVita/Lisa Moon]]
+
+## Coluche
+**Status:** ✓ Vollanalyse → [[DenkerVita/Coluche]]
+
+## John van Hengel
+**Status:** ✓ Vollanalyse → [[DenkerVita/John van Hengel]]
+
 ## Henning Beck
 **Status:** ✓ Vollanalyse → [[DenkerVita/Henning Beck]]

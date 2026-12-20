@@ -109,6 +109,7 @@ Prainsack selbst bestreitet, dass Solidarität ein linker Begriff sei: Empirisch
 - [[DenkerVita/Tilo Wesche]] — Beide halten Rechte der Natur für unumgänglich und beantworten den Einwand, ein Fluss könne nicht sprechen, mit demselben Hinweis: Auch Unternehmen sind Rechtspersonen, für die jemand spricht. Wesche kommt aus der Eigentumstheorie (der Fluss als Eigentümer seiner selbst, das Bibliotheksbuch), Prainsack aus einer Solidarität, die über den Menschen hinausreicht; bei ihr heißt derselbe Gedanke: Man ist entweder Eigentümer oder Eigentum.
 - [[DenkerVita/Francesca Bria]] — Dieselbe Absage an das Bild von Daten als Öl, verschieden gewendet. Bria setzt auf Daten-Commons, in denen Bürger ihre Daten besitzen und unter demokratischer Kontrolle teilen, und auf öffentliche Infrastruktur gegen die Abhängigkeit von Big Tech. Prainsack hält Datenschutz als individuelles Abwehrrecht für zu eng und fragt nach dem öffentlichen Wert einer Nutzung, weil Daten von Gesundheitssystem, Universitäten und Infrastruktur mitgemacht werden.
 - [[DenkerVita/Henrietta Lacks|Henrietta Lacks]] — Datensolidarität am Gewebe: 75 Jahre Forschung mit ihren Zellen, ein Mitspracherecht für die Familie erst 2013
+- [[DenkerVita/Timo Sedelmeier|Timo Sedelmeier]] — Sein „finanzieller Striptease“ an der Tafel ist ein Fall von Prainsacks Demütigung außerhalb des Staates (so unsere Lesart); er setzt der Gabe das Recht „ohne Ansehen der Person“ entgegen.
 
 ## Gedankenwelten-Notes
 
