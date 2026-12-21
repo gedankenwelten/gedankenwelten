@@ -84,7 +84,7 @@ Woher das Geld kommt, ist unklar — Presseanfragen blieben unbeantwortet.
 ## Faktencheck
 
 > [!success] Bestätigt — Wahlergebnis: Magyar/Tisza gewinnt
-> Péter Magyar und die Tisza-Partei gewannen die Ungarn-Wahl am 12. April 2026 mit einer Zwei-Drittel-Mehrheit (~137–138 von 199 Sitzen). Nach 16 Jahren endet Orbáns Herrschaft. Quelle: [Reuters](https://www.reuters.com/world/hungary/hungary-election-2026-live-viktor-orbans-fidesz-faces-challenge-opposition-peter-2026-04-12/)
+> Péter Magyar und die Tisza-Partei gewannen die Ungarn-Wahl am 12. April 2026 mit einer Zwei-Drittel-Mehrheit (141 von 199 Sitzen nach dem amtlichen Endergebnis). Nach 16 Jahren endet Orbáns Herrschaft. Quelle: [Nationales Wahlbüro Ungarn](https://vtr.valasztas.hu/ogy2026) · [Reuters](https://www.reuters.com/world/hungary/hungary-election-2026-live-viktor-orbans-fidesz-faces-challenge-opposition-peter-2026-04-12/)
 
 > [!success] Bestätigt — NEM-Werbeausgaben: ~1,1 Mio Euro laut Meta Ad Library
 > Die Angabe von 440 Millionen Forint (~1,1 Mio Euro) basiert auf der öffentlich zugänglichen Meta Ad Library. Quelle: [Meta Ad Library Report](https://www.facebook.com/ads/library/report/)

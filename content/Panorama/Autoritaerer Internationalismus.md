@@ -255,7 +255,7 @@ Der Verfassungsblog hält solche Personalwechsel in einer Übergangszeit für m�
 
 ### USA: Der Kongress wechselt
 
-Bei den Zwischenwahlen am 3. November 2026 haben die Republikaner nach den Hochrechnungen der Sender beide Kammern verloren, deutlicher, als fast alle erwartet hatten; im Senat zählt NBC 55 Sitze für die Demokraten. Trump erkannte das Ergebnis am Wahlabend an und fragte sechs Tage später ohne Belege, ob jemand die Wahl wirklich für ehrlich halte ([[Spuren/Halbzeit-Amerika-zwischen-den-Midterms-und-2028|Spur: Halbzeit]]). Der neue Kongress tritt am 3. Januar 2027 zusammen; dann kann ein Parlament wieder Akten anfordern und unter Eid befragen. DOGE ist schon 2026 aufgelöst worden. Am Morgen nach der Wahl fragten drei ZDF-Korrespondenten, was eine Abwahl ist, solange keiner weiß, wer sie erntet ([[auslandsjournal — Ausgetrumpt]]).
+Bei den Zwischenwahlen am 3. November 2026 haben die Republikaner beide Kammern verloren, deutlicher, als fast alle erwartet hatten; im Senat halten die Demokraten künftig 56 von 100 Sitzen, die beiden Unabhängigen mitgezählt. Trump erkannte das Ergebnis am Wahlabend an und fragte sechs Tage später ohne Belege, ob jemand die Wahl wirklich für ehrlich halte ([[Spuren/Halbzeit-Amerika-zwischen-den-Midterms-und-2028|Spur: Halbzeit]]). Der neue Kongress tritt am 3. Januar 2027 zusammen; dann kann ein Parlament wieder Akten anfordern und unter Eid befragen. DOGE ist schon 2026 aufgelöst worden. Am Morgen nach der Wahl fragten drei ZDF-Korrespondenten, was eine Abwahl ist, solange keiner weiß, wer sie erntet ([[auslandsjournal — Ausgetrumpt]]).
 
 ### Was das für dieses Bild heißt
 

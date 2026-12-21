@@ -379,7 +379,10 @@ Der Rial fiel am 04.10. auf das Rekordtief von **2,72 Mio. je Dollar** ([Iran In
 
 *(5) Repression und Führung.* Iran Human Rights verifiziert für September **mindestens 70 Hinrichtungen**, für die
 ersten neun Monate **604**, darunter 29 Protestierende ([IHR](https://www.iranhr.net/en/articles/9082/)). Von Mojtaba
-Khamenei gibt es seit März kein Bild und kein Video. Außenminister Araghchi nannte am 27.09. Sicherheitsgründe, der
+Khamenei gibt es seit März kein Bild und kein Video. *(Genauer, 22.12.2026: keines, das nachweislich aus seiner
+Amtszeit stammt. Im August verbreiteten iranische Agenturen zwei undatierte Videos
+([WION, 25.08.](https://www.wionews.com/world/mojtaba-khamenei-s-voice-heard-for-first-time-in-video-released-by-iran-amid-health-concerns-1787639500193));
+das mit seiner Stimme stammt laut [Fars](https://farsnews.ir/Basijnews/1787561749634655680) aus der Zeit vor seinem Amt.)* Außenminister Araghchi nannte am 27.09. Sicherheitsgründe, der
 Oberste Führer sei *„in full control“* ([WION](https://www.wionews.com/world/why-has-iran-released-no-proof-of-life-of-mojtaba-khamenei-araghchi-reveals-1790532944096)).
 
 *(6) Die Achse.* Die Huthis legten Mitte September die saudische Ost-West-Pipeline zeitweise still

@@ -137,7 +137,7 @@ Serrao bleibt skeptisch: Das sei eine „sehr deutsche Debatte". Vielfalt sei ei
 > Andrius Kubilius (Litauen) wurde am 1. Dezember 2024 als erster EU-Kommissar für Verteidigung und Weltraum in der Von-der-Leyen-II-Kommission ernannt. Er setzt sich für Vertragsänderungen und stärkere europäische Verteidigungsintegration ein. Quelle: [Wikipedia — Andrius Kubilius](https://en.wikipedia.org/wiki/Andrius_Kubilius)
 
 > [!success] Bestätigt — Orbán abgewählt
-> Bei der ungarischen Parlamentswahl am 12. April 2026 verlor Orbáns Fidesz-KDNP (52 Sitze, 36,7 %) haushoch gegen Péter Magyars Tisza-Partei (141 Sitze, 55,3 %). Ein politisches Erdbeben nach 14 Jahren Orbán-Herrschaft. Quelle: [Wikipedia — 2026 Hungarian parliamentary election](https://en.wikipedia.org/wiki/2026_Hungarian_parliamentary_election)
+> Bei der ungarischen Parlamentswahl am 12. April 2026 verlor Orbáns Fidesz-KDNP (52 Sitze, 38,61 % der Listenstimmen) haushoch gegen Péter Magyars Tisza-Partei (141 Sitze, 53,18 %). Ein politisches Erdbeben nach 16 Jahren Orbán-Herrschaft. Quelle: [Nationales Wahlbüro Ungarn](https://vtr.valasztas.hu/ogy2026) · [Wikipedia — 2026 Hungarian parliamentary election](https://en.wikipedia.org/wiki/2026_Hungarian_parliamentary_election)
 
 > [!success] Bestätigt — EP hat kein Initiativrecht
 > Das Europäische Parlament besitzt formal kein Gesetzesinitiativrecht — dieses liegt bei der Europäischen Kommission. Allerdings kann das EP die Kommission auffordern, einen Gesetzesvorschlag vorzulegen (Art. 225 AEUV). Die Aussage ist im Kern korrekt. Quelle: [Wikipedia — European Parliament](https://en.wikipedia.org/wiki/European_Parliament)

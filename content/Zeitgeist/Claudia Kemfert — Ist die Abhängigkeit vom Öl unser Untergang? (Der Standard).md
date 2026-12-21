@@ -160,7 +160,7 @@ Quelle: [Ist die Abhängigkeit vom Öl unser Untergang? | Claudia Kemfert](https
 
 *Stand: 06.12.2026*
 
-Den Verlauf des Kriegs, der Waffenruhe vom Juni und der wiederholten Sperren in Hormus verfolgt die Spur [[Spuren/Iran-hat-der-Krieg-das-Regime-gestaerkt|Iran — hat der Krieg das Regime gestärkt?]]. Hier nur, was Kemferts Themen betrifft.
+Den Verlauf des Kriegs, der Waffenruhe vom April, des Memorandums vom Juni und der wiederholten Sperren in Hormus verfolgt die Spur [[Spuren/Iran-hat-der-Krieg-das-Regime-gestaerkt|Iran — hat der Krieg das Regime gestärkt?]]. Hier nur, was Kemferts Themen betrifft.
 
 **Der Ölpreis (Januar bis Oktober 2026).** Brent begann das Jahr bei 61 Dollar je Barrel und schloss das erste Quartal bei 118 Dollar, inflationsbereinigt der größte Quartalssprung seit Beginn der Daten 1988 ([EIA, 07.04.2026](https://www.eia.gov/todayinenergy/detail.php?id=67424)). Die Förderausfälle im Nahen Osten erreichten im Mai mit 10,9 Millionen Barrel am Tag ihren Höhepunkt. Im Oktober lag der Monatsschnitt bei 124 Dollar, so hoch wie seit Juli 2022 nicht, obwohl die Ausfälle auf 2,5 Millionen Barrel gesunken waren ([EIA, Short-Term Energy Outlook, 10.11.2026](https://www.eia.gov/outlooks/steo/report/global_oil.php)).
 

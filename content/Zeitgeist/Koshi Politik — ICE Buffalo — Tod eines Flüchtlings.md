@@ -32,7 +32,7 @@ Quelle: [ICE Tragödie in MEINER Wahlheimat, Buffalo NY!](https://www.youtube.co
 
 ## Was passiert? — Der Fall Nurul Alam
 
-**Nurul Alam** — burmesischer Flüchtling, fast blind, spricht kein Englisch, auf einen Gehstock angewiesen — stirbt am 22. Februar 2026 in Buffalo, New York.
+**Nurul Alam** — burmesischer Flüchtling, fast blind, spricht kein Englisch, auf einen Gehstock angewiesen — wird am 24. Februar 2026 in Buffalo, New York, tot aufgefunden, fünf Tage nachdem Grenzschutzbeamte ihn abgesetzt hatten. Mit vollem Namen hieß er Nurul Amin Shah Alam.
 
 ### Vorgeschichte
 
@@ -45,8 +45,8 @@ Nach über einem Jahr Untersuchungshaft erzielte er eine Einigung mit der Staats
 
 ### 19. Februar 2026 — Der letzte Tag
 
-- **~20 Uhr abends, -15°C:** CBP-Grenzschutzbeamte holen Nurul Alam ab — obwohl laut Einigung keine Übergabe vorgesehen war
-- Sie fahren mit ihm **quer durch Buffalo**, setzen ihn **8 km von seinem Zuhause entfernt** an einem Tim Hortons ab und fahren weg
+- **Am Nachmittag, bei -15°C:** CBP-Grenzschutzbeamte übernehmen Nurul Alam aus dem Gefängnis — obwohl laut Einigung keine Übergabe vorgesehen war
+- Sie fahren mit ihm **quer durch Buffalo**, setzen ihn **8 km von seinem Zuhause entfernt** gegen 20:18 Uhr an einem geschlossenen Tim Hortons ab und fahren weg
 - Keine Benachrichtigung der Familie
 - Nurul Alam ist fast blind, hat keinen Geldbetrag, kein Telefon, spricht kein Englisch, benötigt einen Gehstock
 
@@ -54,7 +54,7 @@ Nach über einem Jahr Untersuchungshaft erzielte er eine Einigung mit der Staats
 
 Die Familie sucht das gesamte Wochenende. Vermisstenanzeige bei der Polizei — die Polizei schließt den Fall am selben Tag, weil sie fälschlicherweise annimmt, ICE halte ihn fest.
 
-**22. Februar:** Nurul Alam wird tot aufgefunden — medizinischer Notfall auf offener Straße, wahrscheinlich Erfrieren.
+**24. Februar:** Nurul Alam wird tot aufgefunden, gut sechs Kilometer von der Stelle, an der ihn die Beamten abgesetzt hatten. Koschi vermutet, dass er erfroren ist *(die Rechtsmedizin nennt ein durchgebrochenes Zwölffingerdarmgeschwür, ausgelöst durch Unterkühlung und Austrocknung → [[#Faktencheck|Faktencheck]])*.
 
 ### DHS-Antwort auf Twitter
 
@@ -77,13 +77,16 @@ Der Kolumnist **Nicholas Kristof** (New York Times) widerlegt das öffentlich mi
 ## Faktencheck
 
 > [!success] Bestätigt
-> **Nurul Alam — burmesischer Flüchtling, tot in Buffalo aufgefunden** — Bestätigt durch lokale Berichterstattung (Buffalo News, lokale TV-Sender). Datum: 22. Februar 2026.
+> **Nurul Alam — burmesischer Flüchtling, tot in Buffalo aufgefunden** — Er wurde am 24. Februar 2026 gefunden. Quelle: [Erie County, Gesundheitsbehörde](https://www3.erie.gov/health/press/erie-county-provides-statement-regarding-medical-examiners-office-investigation-death-nurul) · [Guardian, 06.04.2026](https://www.theguardian.com/us-news/2026/apr/04/buffalo-rohingya-refugee-death-homicide-border-agents)
 
 > [!success] Bestätigt
 > **CBP setzte ihn 8 km von Zuhause ab, keine Familienbenachrichtigung** — Laut Medienberichten und DHS-eigener Stellungnahme bestätigt. DHS bestreitet nicht die Tatsache, sondern bewertet sie anders.
 
 > [!warning] Vereinfacht
-> **"Erfrieren als Todesursache"** — Koschi impliziert Erfrieren. Offizielle Todesursache laut Coroner war "medizinischer Notfall". Ob Exposition zu Kälte den Ausschlag gab, ist medizinisch wahrscheinlich, aber offiziell nicht als alleinige Ursache bestätigt.
+> **"Erfrieren als Todesursache"** — Koschi legt Erfrieren nahe. Die Rechtsmedizin von Erie County stellte am 31. März 2026 fest: Komplikationen eines durchgebrochenen Zwölffingerdarmgeschwürs, ausgelöst durch Unterkühlung und Austrocknung. Die Todesart stufte sie als *homicide* ein, als Folge des Handelns oder Unterlassens anderer; über eine Schuld im strafrechtlichen Sinn sagt das nach ihren eigenen Worten nichts. Die Generalstaatsanwältin von New York schloss ihr Strafverfahren im August, weil sie sich für Bundesbeamte nicht zuständig sieht, der Bezirksstaatsanwalt von Erie County ermittelte da weiter. Quelle: [Erie County, Gesundheitsbehörde](https://www3.erie.gov/health/press/erie-county-provides-statement-regarding-medical-examiners-office-investigation-death-nurul) · [Investigative Post, 11.08.2026](https://investigativepost.org/2026/08/11/ag-drops-criminal-probe-into-refugee-death/)
+
+> [!note] Korrigiert am 22.12.2026
+> Hier standen als Todestag der 22. Februar und als offizielle Todesursache ein „medizinischer Notfall“. Der 22. Februar ist der Tag der Vermisstenanzeige, gefunden wurde er am 24. Der Befund der Rechtsmedizin kam erst nach dieser Note.
 
 > [!warning] Vereinfacht
 > **CBP handelte entgegen der rechtlichen Einigung** — Die Einigung sah keine ICE/CBP-Übergabe vor. Ob CBP rechtlich handelte oder nicht, ist Gegenstand laufender rechtlicher Auseinandersetzungen.

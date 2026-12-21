@@ -205,7 +205,7 @@ werden **469 Haftorte**, die Website von ICE nennt 208 ([Vera](https://www.vera.
 Über **6.200 Kinder** waren in der zweiten Amtszeit in Haft; in Dilley blieben mehr als die Hälfte länger als die
 20 Tage, die der Flores-Vergleich erlaubt ([Texas Tribune](https://www.texastribune.org/2026/08/12/texas-immigration-ice-detention-children-dilley/)).
 
-**Tote in Haft:** 33 im Jahr 2025, 26 von Januar bis September 2026 nach ICE-eigenen Berichten und vier im Oktober,
+**Tote in Haft:** ICE meldete für 2025 33 Todesfälle, 31 in Haft und zwei bei Festnahmen, dann 26 von Januar bis September 2026 und vier im Oktober,
 dazu mindestens ein Mensch, den ICE im Koma „entließ“ und darum nicht zählt. Das Haushaltsjahr 2026 ist mit 38 Toten
 das tödlichste seit Beginn der Zählung (Stand 28.11.2026; die Tabelle von ICE führt 39, einer davon starb laut eigenem
 Bericht erst im Oktober). Eine begutachtete Studie im JAMA zeigt die Kurve: Die Sterberate fiel von 127,7 je 100.000
@@ -320,7 +320,7 @@ Er fordert nicht Reform, sondern Abschaffung; Tausende standen am Freitag darauf
 | 12.07.2025 | Camarillo, CA | **Jaime Alanís García**, 57, Landarbeiter | Sturz vom Gewächshausdach während der Razzia am 10.07. ([NBC](https://www.nbcnews.com/news/us-news/california-farmworker-dies-immigration-raid-rcna218467)) |
 | 14.08.2025 | Monrovia, CA | **Roberto Carlos Montoya Valdez**, 52, Guatemala | flieht vor einer Razzia auf den Freeway, von einem Auto getötet ([LA Times](https://www.latimes.com/california/story/2025-08-14/man-running-from-ice-raid-hit-killed-by-car-on-210-freeway)) |
 | 23.10.2025 | Norfolk, VA | **Josué Castro-Rivera**, 24 | auf der Flucht auf dem Interstate erfasst |
-| 25.02.2026 | Buffalo, NY | **Nurul Amin Shah Alam**, 56, fast blinder Rohingya-Flüchtling | nach der Entlassung an einem Imbiss acht Kilometer von zu Hause abgesetzt, ohne Familie oder Anwalt zu informieren; tot aufgefunden; die Rechtsmedizin stuft den Tod im April als Tötung ein (*homicide*, umfasst auch fahrlässiges Unterlassen) ([Guardian](https://www.theguardian.com/us-news/2026/feb/25/border-patrol-refugee-buffalo), [Guardian, 06.04.](https://www.theguardian.com/us-news/2026/apr/04/buffalo-rohingya-refugee-death-homicide-border-agents)) |
+| 24.02.2026 | Buffalo, NY | **Nurul Amin Shah Alam**, 56, fast blinder Rohingya-Flüchtling | nach der Entlassung an einem Imbiss acht Kilometer von zu Hause abgesetzt, ohne Familie oder Anwalt zu informieren; tot aufgefunden; die Rechtsmedizin stuft den Tod im April als Tötung ein (*homicide*, umfasst auch fahrlässiges Unterlassen) ([Guardian](https://www.theguardian.com/us-news/2026/feb/25/border-patrol-refugee-buffalo), [Guardian, 06.04.](https://www.theguardian.com/us-news/2026/apr/04/buffalo-rohingya-refugee-death-homicide-border-agents)) |
 | 15.07.2026 | St. Augustine, FL | unbekannt | auf der Flucht von einem Sattelzug erfasst |
 
 ### Gestorben in Haft
@@ -401,7 +401,7 @@ Dazu **Daphy Michel**, Haiti, gestorben am 02.03.2026, drei Tage nach der Entlas
 - 23.01. · Genry Ruiz Guillén, 29, Honduras · Krome, Miami · katatone Störung, Muskelzerfall
 
 Bei Festnahmen getötet und von ICE ebenfalls als Todesfall gemeldet: Silverio Villegas González (12.09.2025) und
-José Castro Rivera (23.10.2025).
+Josué Castro-Rivera (23.10.2025, in der Liste von ICE als „Jose“ geführt).
 </details>
 
 ### Die Lager

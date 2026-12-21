@@ -41,7 +41,7 @@ aliases:
 
 ## Die These
 
-> **Stand (Konfidenz 40 %):** Trumps gesamte Politik lässt sich auf einen einzigen Antrieb eindampfen: Er
+> **Stand bei der Eröffnung (19.06.2026, Konfidenz 40 %); seit dem 17.09.2026 widerlegt, Konfidenz 20 % (→ [[#Verlauf|Verlauf]]):** Trumps gesamte Politik lässt sich auf einen einzigen Antrieb eindampfen: Er
 > bekämpft seine größten Rivalen und tut alles, um ihre Taten durch eigene zu **ersetzen und damit obsolet zu
 > machen**. Nicht „was nützt dem Land?", sondern „was war von *dem* da — und wie übermale ich es?" Der Erzfeind
 > ist **Obama**; das Prinzip skaliert auf jeden, der je größer wirkte als er.

@@ -459,7 +459,7 @@ Gemessen haben wir an den Zeitmarken des Mitschnitts vom ersten Tag, vom Aufruf 
 Was die Grafiken nicht zeigen: wer fehlte. Kein Vertreter Südafrikas, keiner der Ukraine, niemand von den Vereinten Nationen. Der Präsident, über dessen Krieg am meisten gesprochen wurde, war auf einem Bildschirm und beendete, so Merz, nach seiner Rede die Schalte. Und Alexander Stubb, der als möglicher Unterhändler der Europäer gilt, sprach über KI und Golf. Den Krieg streifte er nur, indem er sich Burnham und anderen anschloss („the cost of conflict especially in Ukraine“, [▶ 1:17:37](https://www.youtube.com/watch?v=BBqtdu4nmqI&t=4657)); Russland nannte er nicht. Die Politologin Cathryn Clüver Ashbrook ([[DenkerVita/Cathryn Cluever Ashbrook|Vita]]) las das im ZDF als Absicht: Wer zwischen Europa und Trump vermitteln soll, verbrennt sich nicht im Plenum ([ZDFheute live, ▶ 33:29](https://www.youtube.com/watch?v=xMo_7HCvRCA&t=2009)).
 
 > [!question] Weitergedacht
-> Elf Redner sprachen über den Klimawandel, in der Erklärung steht er nicht. *Was ist eine gemeinsame Erklärung wert, wenn das, was am häufigsten gesagt wurde, und das, was unterschrieben wurde, so weit auseinanderliegen?*
+> Elf von 41 Stimmen sprachen über den Klimawandel, in der Erklärung steht er in keiner Zeile. *Was ist eine gemeinsame Erklärung wert, wenn darin fehlt, was gut jeder Vierte am Tisch angesprochen hat?*
 
 ---
 
@@ -559,8 +559,8 @@ Diese Note hängt an keinem einzelnen Video. Sie versucht, alle Stimmen eines Gi
 > Quelle: [ISW, 10.12.2026](https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-10-2026/) · [Euromaidan Press, 10.12.2026](https://euromaidanpress.com/2026/12/10/kremlin-map-hands-russia-land-its-troops-do-not-hold-ukraines-deepstate-monitors-put-gap-at-about-3150-km%C2%B2/)
 
 > [!success] Bestätigt — Trump: „It takes two to tango“
-> Trump sagte den Satz am 14.12. vor Reportern und am 15.12. in der Abschlusspressekonferenz: „I think [Putin] wants to make a deal; I think Zelenskyy less wants to make a deal.“ Er sagte „weniger“, nicht „nicht“.
-> Quelle: [France 24, 14.12.2026](https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely) · [RFE/RL, 15.12.2026](https://www.rferl.org/a/trump-putin-ukraine-deal-zelenskyy-g20-summit/33920774.html)
+> Trump sagte den Satz am 14.12. vor Reportern und am 15.12. in der Abschlusspressekonferenz: „I think [Putin] wants to make a deal; I think Zelenskyy less wants to make a deal.“ Am selben Tag sagte er es auch schärfer: „I don't believe that Zelenskyy wants to make a deal. Now I may be wrong, but I just don't believe it.“ *(Korrigiert am 22.12.2026: Hier stand, er habe „weniger“ gesagt, nicht „nicht“. Er sagte beides.)*
+> Quelle: [ABC News, 15.12.2026](https://abcnews.com/Politics/trump-xi-bilateral-dinner-planned-2nd-day-g20/story?id=138940363) · [France 24, 14.12.2026](https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely) · [RFE/RL, 15.12.2026](https://www.rferl.org/a/trump-putin-ukraine-deal-zelenskyy-g20-summit/33920774.html)
 
 ### Der Gipfel und seine Erklärung
 
