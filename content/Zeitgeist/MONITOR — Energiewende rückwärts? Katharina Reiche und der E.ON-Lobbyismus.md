@@ -134,6 +134,7 @@ Laufende Berichterstattung, die diese Note weiterträgt:
 
 > [!success] Bestätigt — 10-Jahres-Sperrfrist für neue Anlagen
 > Der Referentenentwurf sieht vor: In als „kapazitätslimitiert" eingestuften Netzgebieten (Abweichung >3 %) können neue Wind- und Solaranlagen bis zu 10 Jahre lang keine Einspeisevergütung bei Netzüberlastung bekommen. Quelle: [t-online, 10.02.2026 — Netzpaket: Reiche plant die Vollbremsung](https://www.t-online.de/heim-garten/aktuelles/id_101120730/netzpaket-reiche-plant-die-vollbremsung-fuer-wind-und-solaranlagen.html)
+> Seither (Stand 22.12.2026): Der Bundestag hat diesen Vorbehalt am 10. Dezember gestrichen. In stark überlasteten Netzgebieten wird stattdessen die Einspeisung neuer Anlagen begrenzt, bei Solar auf die Hälfte der installierten Leistung ([Drucksache 21/9679](https://dserver.bundestag.de/btd/21/096/2109679.pdf)).
 
 > [!success] Bestätigt — Merit-Order-Effekt
 > Der preissenkende Effekt erneuerbarer Energien (Merit-Order-Effekt) ist ökonomischer Konsens: Erneuerbare mit Grenzkosten nahe null verdrängen teurere fossile Kraftwerke aus der Preissetzung. Quelle: [EWI — Merit-Order-Effekt der Erneuerbaren (PDF)](https://www.ewi.uni-koeln.de/cms/wp-content/uploads/2019/03/EWI-WP-12-14-Merit-Order-Effekt-der-Erneuerbaren.pdf)
@@ -299,7 +300,7 @@ Die Bilanz-Runde nennt Reiche "Kommunikationsdesaster" und Symptom von Merz' Fü
 
 ### → [[Zeitgeist/Norio — GICON Hoehenwindturm revolutioniert Windkraft]]
 
-Großmanns GICON-Turm mit 55% Vollaststunden entzieht dem Netzengpass-Argument, das Reiche nutzt, die Grundlage: Gleichmäßigere Einspeisung reduziert Redispatch-Kosten und den Netzausbau-Bedarf, auf den der Lobbyismus setzt.
+Großmanns GICON-Turm soll 55 Prozent Auslastung erreichen; der Messbericht kommt für eine Beispielturbine auf 43,8. Auch damit schwächt er das Netzengpass-Argument, das Reiche nutzt: Gleichmäßigere Einspeisung reduziert Redispatch-Kosten und den Netzausbau-Bedarf, auf den der Lobbyismus setzt.
 
 ### → [[Zeitgeist/Kontrovers BR24 - Energiewende Solarabschaltung Mittelstand]]
 

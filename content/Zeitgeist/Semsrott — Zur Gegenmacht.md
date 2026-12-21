@@ -116,9 +116,9 @@ Hinzu kommt das Demokratieverständnis von Familienministerin Prien: *„Vielfal
 
 Semsrott stellt drei konkrete FragDenStaat-Kampagnen als Modelle vor:
 
-**Gewerbesteueroasen in Deutschland** — FragDenStaat entdeckte und visualisierte Dutzende Orte, an denen Konzerne ihren steuerlichen Sitz in Scheinbüros anmelden, um niedrige Gewerbesteuer zu zahlen. Tochterfirmen der Deutschen Bank mit 10 Milliarden Euro Eigenkapital saßen im Gerätehaus der freiwilligen Feuerwehr in Lützen (Sachsen-Anhalt). Eine IFG-Recherche mit Kosten von 40.000–50.000 Euro — Schadenpotenzial: mindestens eine Milliarde Euro. Die erste Razzia erfolgte wenige Monate nach Veröffentlichung.
+**Gewerbesteueroasen in Deutschland** — FragDenStaat entdeckte und visualisierte Dutzende Orte, an denen Konzerne ihren steuerlichen Sitz in Scheinbüros anmelden, um niedrige Gewerbesteuer zu zahlen. Tochterfirmen der Deutschen Bank mit 10 Milliarden Euro Eigenkapital saßen im Gerätehaus der freiwilligen Feuerwehr in Lützen (Sachsen-Anhalt). Eine Recherche aus Handelsregister, Datenbanken und Besuchen vor Ort, die 40.000 bis 50.000 Euro kostete. Der Schaden durch alle Oasen zusammen wird auf rund eine Milliarde Euro im Jahr geschätzt. Die erste Razzia erfolgte wenige Monate nach Veröffentlichung.
 
-*„Das Geld ist nicht weg, es ist nur anders verteilt — und da kann man 5 Jahre 'Demokratie leben' mit finanzieren."* [▶ 18:39](https://www.youtube.com/watch?v=7waHkzEHcuw&t=1119)
+*„Ja, da kann man 5 Jahre ‚Demokratie leben‘ mit finanzieren. Das Geld ist nicht weg, es ist nur anders verteilt.“* [▶ 18:39](https://www.youtube.com/watch?v=7waHkzEHcuw&t=1119)
 
 **Berliner Antisemitismus-Fördergeldaffäre** — FragDenStaat veröffentlichte interne Chats zwischen der Kultursenatorin (Sarah Wedl-Wilson, parteilos, von der CDU nominiert) und CDU-Abgeordneten, die zeigten, wie gezielt Fördermittel aus dem Antisemitismus-Bekämpfungsprogramm an CDU-nahe Projekte umgeleitet wurden — teilweise an eine Person, die in der Vergangenheit selbst mit Antisemitismus aufgefallen war. Die direkte Reaktion: SPD und CDU schränkten das Berliner Informationsfreiheitsgesetz ein, damit solche Dokumente künftig nicht mehr auf offiziellem Weg öffentlich werden könnten *(der Senat nennt die Sicherheitslage als Grund, beschlossen wurde die Änderung vor der Veröffentlichung der Chats → [[#Faktencheck|Faktencheck]])*.
 

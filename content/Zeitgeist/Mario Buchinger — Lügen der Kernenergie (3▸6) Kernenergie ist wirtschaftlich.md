@@ -171,7 +171,7 @@ Vertieft den Subventionsvergleich mit historischen Gesamtzahlen (FÖS 2020, im A
 
 ### → [[Claudia Kemfert — Ist die Abhängigkeit vom Öl unser Untergang? (Der Standard)]]
 
-Kemfert ergänzt Buchangers Kostenanalyse mit aktuellen Zahlen: 80–90 Mrd. fossile Subventionen in Deutschland; Erneuerbare sind schon heute billiger als neue Atomkraft
+Kemfert ergänzt Buchingers Kostenanalyse um die Subventionen: gut 65 Mrd. € umweltschädliche in Deutschland (Umweltbundesamt, für 2018), sie selbst schätzt heute 80–90; Erneuerbare sind schon heute billiger als neue Atomkraft
 
 ### → [[MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus]]
 

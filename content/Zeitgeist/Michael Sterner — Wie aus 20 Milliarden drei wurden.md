@@ -292,6 +292,10 @@ Müllers Satz hat einen Vorläufer. Norbert Lammert sagte 2005 in seiner Antritt
 
 Die Vorgeschichte desselben Gesetzes. Monate vorher nannte Sterner das geplante Ende der Vergütung für kleine Dachanlagen „Gift“ für Kleinanleger; in der Kostentabelle zum Kompromiss stehen kleine Solardächer jetzt mit 1,4 Milliarden. Auch ein Muster kehrt wieder: Damals warf er dem Ministerium vor, eine eigene Studie über den Nutzen der Erneuerbaren nur online gestellt und nicht bekannt gemacht zu haben. Diesmal fehlt der Nutzen in der Zahl, die in die Debatte ging, obwohl das Papier selbst auf ihn hinweist.
 
+### → [[Zeitgeist/Michael Sterner — Energiewende ist gelebter Patriotismus#EEG-Novelle: Marktwirtschaft, aber bitte ganz|Michael Sterner — Energiewende ist gelebter Patriotismus]]
+
+Sterners Kritik am Entwurf, bevor das Parlament ihn änderte. Mit dem Ende der festen Vergütung für kleine Dächer konnte er dort leben, wenn der Markt sich öffnet. Schwerer wog für ihn, dass der Strommengenpfad gestrichen werden sollte.
+
 ### → [[Zeitgeist/Michael Sterner — Soeders Energie-Irrtum Faktencheck#Die technische Lösung: Power-to-Gas als bayerischer "Max"|Michael Sterner — Söders Energie-Irrtum]]
 
 Hier steht die Idee, die jetzt einen Preis bekommt. Im Video zu Söder nennt Sterner Biogasanlagen die „Batterien der bayerischen Bauern“, die einspringen, wenn Wind und Sonne fehlen. Im Kurzgutachten wird daraus der Posten „flexibles Biogas“ mit 4,9 Milliarden Nutzen. Derselbe Faktencheck zeigt, dass Sterner beim Biogas einmal das Potenzial als Einspeisung ausgab; bei seinen Biogas-Zahlen lohnt ein zweiter Blick.

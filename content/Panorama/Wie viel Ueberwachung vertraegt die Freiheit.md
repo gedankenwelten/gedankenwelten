@@ -206,7 +206,7 @@ Ein Gegenmodell zum Archiv, das alles verknüpft: Kratenas Straßendrohnen schw�
 
 ### → [[Innenausschuss — Reform des Nachrichtendienstrechts]]
 
-Die Anhörung lässt die Sicherheitsseite zu Wort kommen, die hier bisher fehlte: drei Sicherheitsrechtler, die den Entwurf der Regierung verteidigen, und gegen sie Bürgerrechtler und Verfassungsrechtler. Neu ist eine Befugnis, die dieses Panorama noch nicht kannte: dauerhaft heimliche Eingriffe des Verfassungsschutzes, die den Betroffenen nie mitgeteilt werden.
+Die Anhörung lässt die Sicherheitsseite zu Wort kommen, die hier bisher fehlte: drei Sicherheitsrechtler, die den Entwurf der Regierung verteidigen, und gegen sie Bürgerrechtler und Verfassungsrechtler. Neu ist eine Befugnis, die dieses Panorama noch nicht kannte: dauerhaft heimliche Eingriffe des Verfassungsschutzes, die den Betroffenen nie mitgeteilt werden. Der Bundestag hat sie am 13. November 2026 beschlossen, mit mehr Vorabkontrolle, aber weiter ohne Benachrichtigung (→ [[Zeitgeist/Innenausschuss — Reform des Nachrichtendienstrechts#Was seither geschah|Was seither geschah]]).
 
 ---
 

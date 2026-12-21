@@ -93,7 +93,7 @@ Das ist kein Pilotprojekt. Es ist ein globaler Industriekonzern, der seit 70 Jah
 
 ## Energie als Pionierfeld
 
-Das deutlichste aktuelle Beispiel ist die Energiewende. [[Laura Zoeckler — Buergerenergie und die Demokratisierung der Energiewende]] zeigt: Im Jahr 2012 waren **47 % der gesamten Erneuerbaren-Kapazität in Deutschland in Bürgerhand** — Genossenschaften, Einzelpersonen, lokale Unternehmen. Die Bürgerwerke bündeln heute fast 100 Energiegenossenschaften. Eintritt: 100 €. Eine Stimme. Dividende bleibt in der Region.
+Das deutlichste aktuelle Beispiel ist die Energiewende. [[Laura Zoeckler — Buergerenergie und die Demokratisierung der Energiewende]] zeigt: Im Jahr 2012 waren **47 % der gesamten Erneuerbaren-Kapazität in Deutschland in Bürgerhand** — Genossenschaften, Einzelpersonen, lokale Unternehmen. Die Bürgerwerke bündeln heute über 150 Energiegenossenschaften ([Bürgerwerke](https://buergerwerke.de/ueber-uns)). Eintritt: 100 €. Eine Stimme. Dividende bleibt in der Region.
 
 Das Großbardorf-Modell (aus [[ARTE — Woher bekommen wir saubere Energie? (Gute Nachrichten vom Planeten)]]) erzeugt das **35-fache** des eigenen Bedarfs — als Bürgergenossenschaft, nicht als Konzernprojekt. Der Energiegarten Grensfeen kombiniert 1,5 MW mit Naturschutz und gastronomischer Nutzung. Lokale Wertschöpfung, keine Kapitalflüsse zu fernen Aktionären.
 

@@ -375,7 +375,7 @@ Der schärfste Widerspruch zu der Voraussetzung dieser Note, dass ein Streit üb
 
 ### → [[Martyna Linartas — Unverdiente Ungleichheit]]
 
-Fratzscher trennt Ungleichheit aus freien Entscheidungen von Ungleichheit aus fehlenden Chancen. Linartas zeigt, dass die größte Quelle in keine dieser beiden Schubladen passt: Über die Hälfte der Vermögen in Deutschland ist geerbt, bei Milliardenvermögen vier Fünftel. Damit wird Höfgens Beispiel — hier das Kind der Unternehmerfamilie, dort das mit dem gekürzten Unterhaltsvorschuss — zur Regel und nicht zur Anekdote. Der Befund, den sie von Jonathan Mijs übernimmt, gehört zum Motiv dieser Note: Je ungleicher eine Gesellschaft, desto fester glaubt sie an die Leistungserzählung.
+Fratzscher trennt Ungleichheit aus freien Entscheidungen von Ungleichheit aus fehlenden Chancen. Linartas zeigt, dass die größte Quelle in keine dieser beiden Schubladen passt: Über die Hälfte der Vermögen in Deutschland ist geerbt (nach der Piketty-Schule; mit Bundesbank-Daten kommt man eher auf ein Drittel), bei Milliardenvermögen vier Fünftel. Damit wird Höfgens Beispiel — hier das Kind der Unternehmerfamilie, dort das mit dem gekürzten Unterhaltsvorschuss — zur Regel und nicht zur Anekdote. Der Befund, den sie von Jonathan Mijs übernimmt, gehört zum Motiv dieser Note: Je ungleicher eine Gesellschaft, desto fester glaubt sie an die Leistungserzählung.
 
 ### → [[Christoph Butterwegge — Armut NEU DENKEN]]
 

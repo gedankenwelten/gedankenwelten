@@ -313,6 +313,14 @@ Die jungen Leute aus dem Stadtbad von Querfurt würden wohl auch auf Klüvers zw
 
 Im selben Podcast beschrieb der Energieökonom Andreas Löschel das Muster, an das Göpel hier erinnert. In den windreichsten Gemeinden Nordrhein-Westfalens sind die meisten für Windräder, halten die anderen für Gegner und schweigen. Dort täuscht man sich über die Meinung der anderen, bei Klüver über ihr Befinden. Klüver hat ausprobiert, was geschieht, wenn man es den Leuten sagt: Das Vertrauen stieg, die Wahlneigung bewegte sich kaum messbar.
 
+### → [[Zeitgeist/Frauke Brosius-Gersdorf und Michel Friedman — Respekt#Der Antrag, den keiner stellt|Brosius-Gersdorf und Friedman — Respekt]]
+
+Eine Woche nach dem Erscheinen dieses Gesprächs streiten in Berlin die Juristin Frauke Brosius-Gersdorf und der Publizist Michel Friedman über dieselbe Frage. Sie hält die Hürden für sehr hoch und fürchtet, ein Scheitern bringe die AfD noch mehr in die Opferrolle; er nennt die Ungewissheit keinen Grund, das Gericht nicht zu fragen.
+
+### → [[Zeitgeist/Thomas Biebricher — Die Krise der Konservativen#Lohnt es sich für Konservative, nach rechts zu rücken?|Thomas Biebricher — Die Krise der Konservativen]]
+
+Klüver fragt, was das Mitregieren mit der radikalen Partei macht, Biebricher, was es mit den Konservativen macht. Bei ihm ist die Zusammenarbeit für die Konservativen „fast durchgehend schlecht ausgegangen“. Seine Fälle zeigen auch, wie viel an der Frist hängt: Bei der nächsten Wahl profitierten manche Konservative, über ein Jahrzehnt verschob sich das Gewicht.
+
 ---
 
 ## Weiterdenken

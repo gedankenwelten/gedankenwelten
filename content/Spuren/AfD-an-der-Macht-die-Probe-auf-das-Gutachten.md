@@ -71,9 +71,11 @@ seinen Platz nach Hinweisen der Sicherheitsbehörden nicht vermietete ([Tagesspi
 Die *taz* fand Beiträge aus dem rechtsextremen Forum „Hatecore“, das im Dezember 2005 gehackt wurde, wodurch die
 Nachrichten öffentlich wurden. Im Jahr 2003 bietet dort ein Nutzer „Jason“ CDs von Neonazi-Bands wie „Landser“ und
 „Skrewdriver“ an und schickt einem Käufer die Daten eines Kontos auf den Namen Bennet Brämer; der Verkäufer war laut *taz*
-damals 17 Jahre alt. Ein Fotojournalist veröffentlichte am 10.12. Bilder, die Brämer am 01.09.2012 auf der Kundgebung der
-NPD-Jugend in Velten zeigen. Brämer ist seit 2018 in der AfD und im Kreisvorstand Oberhavel
-([taz, 12.12.](https://taz.de/AfD-Regierung-in-Sachsen-Anhalt/!6238039/)). Am 15.12. berichteten auch *Spiegel* und *Welt*
+damals 17 Jahre alt; nach dem Geburtsjahr 1987, das der Bundesrat für Brämer nennt, wäre dieser 2003 fünfzehn oder sechzehn
+gewesen. Ein Fotojournalist veröffentlichte am 10.12. Bilder, die Brämer am 01.09.2012 auf der Kundgebung der
+NPD-Jugend in Velten zeigen. Brämer ist seit 2018 in der AfD und seit 2026 im Kreisvorstand Oberhavel
+([taz, 12.12.](https://taz.de/AfD-Regierung-in-Sachsen-Anhalt/!6238039/);
+[Bundesrat](https://www.bundesrat.de/SharedDocs/personen/DE/laender/st/braemer-bennet.html)). Am 15.12. berichteten auch *Spiegel* und *Welt*
 über Brämers Beiträge in Foren der Szene; der *Spiegel* zeigt ein Foto, das Brämer 2004 auf einer rechtsextremen Demonstration in
 Neubrandenburg zeigen soll. Beide Texte stehen hinter einer Bezahlschranke, gelesen haben wir nur Vorspann und Bildzeile
 ([Spiegel](https://www.spiegel.de/politik/deutschland/afd-in-sachsen-anhalt-traeumte-siegmunds-justizminister-einst-vom-nationalen-sozialismus-a-cf37190a-4ec4-44c1-8338-5a3cea6d13af);

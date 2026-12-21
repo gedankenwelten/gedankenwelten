@@ -133,7 +133,7 @@ Die HEG setzt auf **Quartiersversorgung**: Solar + Speicher + E-Ladesäulen als 
 > Die Insolvenzquote eingetragener Genossenschaften liegt bei 0,1 % — die niedrigste aller Rechtsformen in Deutschland. Quelle: [DGRV — Deutscher Genossenschafts- und Raiffeisenverband](https://www.dgrv.de/news/genossenschaften-sind-die-insolvenzsicherste-rechtsform/)
 
 > [!success] Bestätigt — Bürgerwerke Größe
-> Die Bürgerwerke bündeln aktuell über 100 Energiegenossenschaften. Quelle: [buergerwerke.de](https://www.buergerwerke.de/ueber-uns)
+> Die Bürgerwerke bündeln über 150 Energiegenossenschaften (Stand Dezember 2026). Quelle: [buergerwerke.de](https://www.buergerwerke.de/ueber-uns)
 
 > [!warning] Vereinfacht — „Letztes Jahr so viel zugebaut wie in 9 Jahren zuvor"
 > Diese Aussage bezieht sich auf die HEG und ist im Podcast als persönliche Einschätzung Zöcklers formuliert. Die Größenordnung ist plausibel angesichts des Solar-Booms seit 2022, aber exakte Zahlen sind nicht öffentlich zugänglich. *(Faktencheck: nicht unabhängig verifizierbar)*

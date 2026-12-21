@@ -275,7 +275,7 @@ Im Oktober 2025, einen Monat vor dem Film, wurde aus der Frage eine Kanzlerdebat
 > Quelle: [Bundesregierung 2026, *Entwurf eines Gesetzes zur Einführung der elektronischen Aufenthaltsüberwachung und der Täterarbeit im Gewaltschutzgesetz*, BT-Drs. 21/4082](https://dserver.bundestag.de/btd/21/040/2104082.pdf)
 
 > [!success] Bestätigt — Fast jeden Tag ein Tötungsversuch
-> 2024 wurden 308 Frauen Opfer eines versuchten oder vollendeten Tötungsdelikts durch ihren (Ex-)Partner, im Schnitt fast eines am Tag. 133 dieser Taten wurden vollendet. 2023 waren es 340.
+> 2024 wurden 308 Frauen Opfer eines versuchten oder vollendeten Tötungsdelikts durch ihren (Ex-)Partner, im Schnitt fast eines am Tag. 133 dieser Taten wurden vollendet. 2023 waren es 340. Die Zahl 308 steht zufällig zweimal im Lagebild: So viele Frauen und Mädchen wurden 2024 auch insgesamt getötet, von wem auch immer (siehe oben).
 > Quelle: [BKA 2025, *Geschlechtsspezifisch gegen Frauen gerichtete Straftaten. Bundeslagebild 2024*](https://www.bka.de/SharedDocs/Downloads/DE/Publikationen/JahresberichteUndLagebilder/StraftatenGegenFrauen/StraftatengegenFrauenBLB2024.pdf?__blob=publicationFile)
 
 > [!success] Bestätigt — Lebenslang in Lübeck

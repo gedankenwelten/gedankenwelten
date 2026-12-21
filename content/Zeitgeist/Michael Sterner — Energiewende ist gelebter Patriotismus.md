@@ -135,6 +135,7 @@ Das ist mehr als Rhetorik. Sterner diagnostiziert präzise, woran die Energiewen
 
 > [!success] Bestätigt — EEG-Novelle: Aus für feste Einspeisevergütung <25 kW, Strommengenpfad gestrichen
 > Der Referentenentwurf sieht die Streichung der festen Einspeisevergütung für neue PV-Anlagen unter 25 kWp vor (geplant zum 01.01.2027); der bisher verankerte Strommengenpfad fehlt im Entwurf. Einschränkung: laufendes Verfahren, die Endfassung kann abweichen. Quelle: [energiezukunft — Geleakte EEG-Novelle: Kleine Solaranlagen ohne Förderung](https://www.energiezukunft.eu/politik/kleine-solaranlagen-zukuenftig-ohne-foerderung) · [zfk — Merz stützt Reiches PV-Förderpläne](https://www.zfk.de/politik/deutschland/merz-reiche-pv-foerderung-eeg-novelle-2026)
+> Seither (Stand 22.12.2026): Es kam anders. Das EEG 2027, am 10. Dezember beschlossen und am 18. vom Bundesrat durchgelassen, behält die feste Vergütung für neue Dachanlagen unter 20 kW, wenn sie bis 2030 ans Netz gehen ([pv magazine, 18.12.2026](https://www.pv-magazine.de/2026/12/18/bundesrat-laesst-eeg-2027-und-netzanschlusspaket-passieren/); → [[Zeitgeist/Michael Sterner — Wie aus 20 Milliarden drei wurden|Michael Sterner — Wie aus 20 Milliarden drei wurden]]).
 
 ---
 
@@ -194,6 +195,10 @@ Sterners Refrain „alle Lösungen sind da, es ist wirtschaftlich" bekommt hier 
 ### → [[Zeitgeist/MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus]]
 
 Sterner fragt am Ende: „Was genau verdient an der Verzögerung?" — MONITOR liefert die Recherche zur Antwort. Wo Sterner die Bremse als Kulturkampf-Objekt beschreibt, zeigt MONITOR das materielle Interesse dahinter. Diagnose und Motiv gehören zusammen.
+
+### → [[Zeitgeist/Michael Sterner — Wie aus 20 Milliarden drei wurden#Wer hat das EEG gerettet?|Michael Sterner — Wie aus 20 Milliarden drei wurden]]
+
+Der zweite Teil derselben Geschichte, fünf Monate später. Hier warnt Sterner vor der EEG-Novelle, dort ist sie beschlossen, an wichtigen Stellen anders als im Entwurf, und er streitet mit dem Ministerium um die Rechnung.
 
 ---
 

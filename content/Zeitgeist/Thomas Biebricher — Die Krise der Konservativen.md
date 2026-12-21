@@ -371,6 +371,10 @@ Die stärkste Gegenstimme zu einem Nebensatz Biebrichers. Unabhängige Zentralba
 
 Hier liegt Biebrichers Ausgangspunkt: Foucaults Vorlesungen über den Freiburger Ordoliberalismus. Lorey deutet die ordoliberale Gründung der Bundesrepublik als antifaschistische Selbstbegrenzung, und daneben steht Biebrichers Befund, dass die Union nach 1945 das Wort „konservativ“ mied: zwei Antworten auf dieselbe Erfahrung, über das C und über den Markt. Die doppelte Foucault-Lektüre, die Biebricher erwähnt, führen die beiden in einem Gespräch vor: Demirović nennt Foucaults Befreiungskampf anti-identitätspolitisch, Lorey sieht ihn auf der Seite derer, die heute als identitätspolitische Bewegung gebasht werden.
 
+### → [[Zeitgeist/Heike Kluever — Brandmauer neu denken#Sechs Punkte mehr|Heike Klüver — Brandmauer NEU DENKEN]]
+
+Die Gegenrechnung von der anderen Seite. Klüver und Annina Hermes haben 1.237 Kabinette ausgewertet, nicht für die Konservativen, sondern für ihre Partner vom rechten Rand: Im Schnitt gewannen diese nach dem Mitregieren rund fünf Punkte hinzu, für Westeuropa allein ist das nicht gesichert (Preprint). Biebrichers Mahnung, sich nicht auf Zusammenarbeit einzulassen, bekommt damit einen zweiten Grund.
+
 ### → [[DenkerVita/Thomas Biebricher|Thomas Biebricher — DenkerVita]]
 
 ### → [[Zeitgeist/Anita Engels — Klimawende und kollektives Handeln|Anita Engels — Klimawende und kollektives Handeln]]

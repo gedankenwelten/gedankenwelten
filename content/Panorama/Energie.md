@@ -35,7 +35,7 @@ aliases:
 
 ## Warum dieses Thema?
 
-Deutschlands Haushaltsstrom gehört zu den teuersten der EU: Im ersten Halbjahr 2026 kostete er laut Eurostat gut 36 Cent je Kilowattstunde, mehr zahlten nur Haushalte in Irland; der EU-Durchschnitt lag bei gut 28 Cent ([Eurostat](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Electricity_price_statistics)). Die Energiewende war als Doppelprojekt gedacht — Klimaschutz und industrielle Modernisierung. Stattdessen ist sie zum politischen Schlachtfeld geworden. Wirtschaftsministerin Katherina Reiche (CDU), bis 2025 Vorstandsvorsitzende der E.ON-Tochter Westenergie, wollte die Einspeisevergütung für neue kleine Dachanlagen abschaffen, will Windkraft-Entschädigungen kappen und lässt zunächst 12 Gigawatt neue Kraftwerksleistung ausschreiben, vor allem Gaskraftwerke — während ihr Ministerium laut Spiegel beim Energiekonzern EnBW Vorschläge für Ausschreibungskriterien erbat, die Batteriespeicher benachteiligt hätten.
+Deutschlands Haushaltsstrom gehört zu den teuersten der EU: Im ersten Halbjahr 2026 kostete er laut Eurostat gut 36 Cent je Kilowattstunde, mehr zahlten nur Haushalte in Irland; der EU-Durchschnitt lag bei gut 28 Cent ([Eurostat](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Electricity_price_statistics)). Die Energiewende war als Doppelprojekt gedacht — Klimaschutz und industrielle Modernisierung. Stattdessen ist sie zum politischen Schlachtfeld geworden. Wirtschaftsministerin Katherina Reiche (CDU), bis 2025 Vorstandsvorsitzende der E.ON-Tochter Westenergie, wollte die Einspeisevergütung für neue kleine Dachanlagen abschaffen und Entschädigungen für abgeregelte neue Windräder kappen, und sie lässt zunächst 12 Gigawatt neue Kraftwerksleistung ausschreiben, vor allem Gaskraftwerke — während ihr Ministerium laut Spiegel beim Energiekonzern EnBW Vorschläge für Ausschreibungskriterien erbat, die Batteriespeicher benachteiligt hätten. Im Dezember 2026 beschloss der Bundestag beides anders: Neue Dachanlagen unter 20 Kilowatt behalten die Vergütung, wenn sie bis 2030 ans Netz gehen, und statt der gekappten Entschädigung gilt in überlasteten Netzgebieten eine Grenze für die Einspeisung neuer Anlagen (Drucksachen [21/9691](https://dserver.bundestag.de/btd/21/096/2109691.pdf) und [21/9679](https://dserver.bundestag.de/btd/21/096/2109679.pdf); → [[Zeitgeist/Michael Sterner — Wie aus 20 Milliarden drei wurden|Michael Sterner — Wie aus 20 Milliarden drei wurden]]).
 
 Die Ironie: Die Lösungen existieren. Batterien sind billiger denn je, Solarstrom kostet ein Zehntel von 2010, Geothermie und Bürgerenergie zeigen Wege. Die Blockade ist nicht technisch — sie ist politisch.
 
@@ -59,7 +59,7 @@ Der Haushaltsstrompreis von durchschnittlich gut 37 Cent je Kilowattstunde beste
 
 ### Drehtür-Lobbyismus: Wer schreibt die Gesetze?
 
-[[MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus]] dokumentiert den Mechanismus: Reiche leitete bis 2025 als Vorstandsvorsitzende die E.ON-Tochter Westenergie, bevor sie Wirtschaftsministerin wurde. Ihr Ministerium schützt Netzbetreiber vor Druck, fordert 10-jährige Sperrfristen für neue Wind-/Solaranlagen in Netzengpass-Gebieten — und verschiebt das Investitionsrisiko auf die Erzeuger.
+[[MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus]] dokumentiert den Mechanismus: Reiche leitete bis 2025 als Vorstandsvorsitzende die E.ON-Tochter Westenergie, bevor sie Wirtschaftsministerin wurde. Ihr Ministerium schützt Netzbetreiber vor Druck und wollte im Entwurf vom Februar neuen Wind- und Solaranlagen in Netzengpass-Gebieten bis zu zehn Jahre lang die Entschädigung bei Abregelung streichen, was das Investitionsrisiko auf die Erzeuger verschoben hätte. Der Bundestag hat diesen Vorbehalt im Dezember verworfen und begrenzt dort stattdessen die Einspeisung ([Drucksache 21/9679](https://dserver.bundestag.de/btd/21/096/2109679.pdf)).
 
 [[Staiy — News Reiche EXPOSED, Kerosinmangel und Haushaltskuerzungen (16.04.2026)]] greift den Spiegel-Bericht vom April 2026 auf: Das Ministerium bat EnBW um Vorschläge zur 10-Stunden-Regel; EnBW bestätigte das, das Ministerium dementierte es nicht. Die Vorschläge hätten Batteriespeicher gegenüber Gaskraftwerken benachteiligt. Ein ähnliches RWE-Papier soll laut Handelsblatt ebenfalls auf Wunsch des Ministeriums entstanden sein; die Bundesregierung ließ die Frage danach in ihrer Antwort offen ([cleanthinking 2026](https://www.cleanthinking.de/kraftwerkssicherheitsgesetz-reiche-enbw-rwe/), [Antwort der Bundesregierung 21/6474](https://dserver.bundestag.de/btd/21/064/2106474.pdf)). Nach unserer Lesart holte sich das Ministerium damit Argumente gegen eine Technologie, die es eigentlich fördern sollte, bei einem Bieter der eigenen Ausschreibung.
 
@@ -73,7 +73,7 @@ Der Haushaltsstrompreis von durchschnittlich gut 37 Cent je Kilowattstunde beste
 
 [[Energiesubventionen Deutschland — Atomkraft vs. Erneuerbare Energien]] stellt die entscheidende Frage, die in der aktuellen Debatte fehlt: Atomkraft erhielt 1955–2022 real 287 Mrd. € staatliche Förderung (4,6 ct/kWh), die Erneuerbaren über das EEG 220 Mrd. € (2,0 ct/kWh). Der Unterschied: Atom-Subventionen waren unsichtbar (Forschung, Haftungsbefreiung, Endlagerkosten), EEG-Kosten standen auf jeder Stromrechnung.
 
-[[Claudia Kemfert — Ist die Abhängigkeit vom Öl unser Untergang? (Der Standard)]] beziffert die fossilen Subventionen auf 80–90 Mrd. € jährlich — Steuerbefreiungen für Kerosin, Dieselprivileg, Pendlerpauschale, Energiesteuer-Ermäßigungen für die Industrie. Wer „Subventionsabbau" fordert, sollte zuerst hier anfangen. Stattdessen trifft der Abbau selektiv die Erneuerbaren.
+[[Claudia Kemfert — Ist die Abhängigkeit vom Öl unser Untergang? (Der Standard)]] schätzt die umweltschädlichen Subventionen heute auf 80–90 Mrd. € jährlich. Die letzte Zahl des Umweltbundesamts sind gut 65 Mrd. € für 2018 ([UBA](https://www.umweltbundesamt.de/daten/umwelt-wirtschaft/umweltschaedliche-subventionen-in-deutschland)). Dazu gehören Steuerbefreiungen für Kerosin, Dieselprivileg, Pendlerpauschale, Energiesteuer-Ermäßigungen für die Industrie. Wer „Subventionsabbau" fordert, sollte zuerst hier anfangen. Stattdessen trifft der Abbau selektiv die Erneuerbaren.
 
 → [Lösungsansatz ↓](#fossile-subventionen-abbauen)
 
@@ -212,7 +212,7 @@ Verbundene Notes: [[Gutachter Kail - Stromversorgung 2038 ohne Gaskraftwerke]] �
 
 ### Fossile Subventionen abbauen
 
-✅ **Trägt bei** — 80–90 Mrd. € fossile Subventionen jährlich abzubauen würde die tatsächlichen Kosten der Energieträger sichtbar machen und den Wettbewerbsvorteil der Erneuerbaren beschleunigen. Das Dieselprivileg, die Kerosinsteuerbefreiung und die Energiesteuer-Ermäßigungen verzerren den Markt systematisch zugunsten fossiler Brennstoffe.
+✅ **Trägt bei** — Umweltschädliche Subventionen von gut 65 Mrd. € jährlich (Umweltbundesamt, für 2018; Kemfert schätzt heute 80–90) abzubauen würde die tatsächlichen Kosten der Energieträger sichtbar machen und den Wettbewerbsvorteil der Erneuerbaren beschleunigen. Das Dieselprivileg, die Kerosinsteuerbefreiung und die Energiesteuer-Ermäßigungen verzerren den Markt systematisch zugunsten fossiler Brennstoffe.
 
 Verbundene Notes: [[Claudia Kemfert — Ist die Abhängigkeit vom Öl unser Untergang? (Der Standard)]] · [[Volker Quaschning — Sprit-Abzocke und Ölabhängigkeit]]
 
@@ -232,7 +232,7 @@ Verbundene Notes: [[Staiy — News Reiche EXPOSED, Kerosinmangel und Haushaltsku
 
 Verbundene Notes: [[ARTE — Woher bekommen wir saubere Energie? (Gute Nachrichten vom Planeten)]] · [[Gesine Schwan — Macht NEU DENKEN]] · [[Laura Zoeckler — Buergerenergie und die Demokratisierung der Energiewende]] · [[erneuerbare tv — Sommerwaerme im Erdreich]]
 
-Die Bürgerwerke bündeln inzwischen über 150 lokale Energiegenossenschaften — [[Laura Zoeckler — Buergerenergie und die Demokratisierung der Energiewende]] zeigt, wie das konkret funktioniert: 100 € Eintritt, eine Person = eine Stimme, Insolvenzquote 0,1 %, und die HEG hat letztes Jahr so viel zugebaut wie in neun Jahren zuvor zusammen. 47 % der Erneuerbaren-Kapazität war 2012 in Bürgerhand. Das ist nicht idealistisches Wunschdenken — es ist die Realität, die politisch zu wenig gefördert wird.
+Die Bürgerwerke bündeln inzwischen über 150 lokale Energiegenossenschaften ([Bürgerwerke](https://buergerwerke.de/ueber-uns)) — [[Laura Zoeckler — Buergerenergie und die Demokratisierung der Energiewende]] zeigt, wie das konkret funktioniert: 100 € Eintritt, eine Person = eine Stimme, Insolvenzquote 0,1 %, und die HEG hat letztes Jahr so viel zugebaut wie in neun Jahren zuvor zusammen. 47 % der Erneuerbaren-Kapazität war 2012 in Bürgerhand. Das ist nicht idealistisches Wunschdenken — es ist die Realität, die politisch zu wenig gefördert wird.
 
 [[erneuerbare tv — Sommerwaerme im Erdreich]] liefert den industriellen Zwilling: **MEFA Kupferzell**, ein familiengeführtes Metallverarbeitungsunternehmen mit 200 Mitarbeitenden, das beim Neubau der Fabrik bewusst auf jeden Gasanschluss verzichtet hat. Erdabsorber speichern Sommerwärme im Erdreich, Betonkernaktivierung macht das Gebäude selbst zur thermischen Batterie, ein Eisspeicher liefert kostenfreie Kühlung als Nebenprodukt — gesteuert von einem KI-basierten Energiemanagementsystem. Das Ergebnis: **2,5 ct/kWh Wärme** (Gasmarktpreis: 6–8 ct), **1,6 ct/kWh Strom**, Amortisation in **3,5 Jahren**. Kein Förderprojekt — eine unternehmerische Entscheidung mit klarer Rendite. Was Zöckler für Bürger formuliert, gilt für den Mittelstand genauso: Dezentrale Energie bedeutet Unabhängigkeit vom Energiemarkt, lokale Wertschöpfung und — entscheidend — kein Kapitalabfluss mehr zu Energiekonzernen. Dass der Bauherr beim Bauamt erklären musste, warum er keinen Gasanschluss beantragt, sagt alles über die institutionellen Standardannahmen.
 
@@ -286,7 +286,7 @@ Verbundene Notes: [[erneuerbare tv — Sommerwaerme im Erdreich]] · [[Michael S
 
 **Die Bilanz: Energiewende wächst, Altindustrie schrumpft**
 
-Die Energiewende hat von 2019 bis 2024 die Stellenanzeigen mehr als verdoppelt: von 173.000 auf 372.500 — **jeder 26. Job in Deutschland ist heute ein Energiewende-Job**. Solar allein: von 41.500 auf 102.000 ausgeschriebene Stellen (+146 %). Die Infrastruktur (Netze, Speicher, Wasserstoff) sucht inzwischen rund anderthalbmal so viele Arbeitskräfte wie die Erneuerbaren-Erzeugung selbst ([Bertelsmann Stiftung 2025](https://www.bertelsmann-stiftung.de/fileadmin/files/user_upload/Studie_Energiewende_als_Jobmotor.pdf)). Auf der anderen Seite: Die Automobilindustrie hat seit 2019 bereits 100.000 Stellen abgebaut, der VDA rechnet mit weiteren 125.000 bis 2035. Maschinenbau: -17.000 im letzten Jahr. Metallerzeugung: -12.000.
+Die Energiewende hat von 2019 bis 2024 die Stellenanzeigen mehr als verdoppelt: von 173.000 auf 372.500 — **etwa jede 26. ausgeschriebene Stelle hatte 2024 mit der Energiewende zu tun** (3,8 Prozent, 2019 waren es 1,8). Solar allein: von 41.500 auf 102.000 ausgeschriebene Stellen (+146 %). Die Infrastruktur (Netze, Speicher, Wasserstoff) sucht inzwischen rund anderthalbmal so viele Arbeitskräfte wie die Erneuerbaren-Erzeugung selbst ([Bertelsmann Stiftung 2025](https://www.bertelsmann-stiftung.de/fileadmin/files/user_upload/Studie_Energiewende_als_Jobmotor.pdf)). Auf der anderen Seite: Die Automobilindustrie hat seit 2019 bereits 100.000 Stellen abgebaut, der VDA rechnet mit weiteren 125.000 bis 2035. Maschinenbau: -17.000 im letzten Jahr. Metallerzeugung: -12.000.
 
 Auf dem Papier gleicht sich das fast aus — aber die entscheidende Frage ist nicht die Zahl, sondern der Übergang.
 
@@ -349,12 +349,15 @@ Verbundene Notes: [[Follow This — Die grüne Horzel in Big Oil]] · [[Kai Sch�
 - Können CO2-Batterien und Eisen-Luft-Speicher trotz StromVKG-Hürden in Deutschland Fuß fassen — oder nur in Ländern mit echtem Technologiewettbewerb?
 - Wie wirkt sich der Iran-Krieg langfristig auf die fossile Abhängigkeit Deutschlands aus — Beschleuniger oder Bremse der Energiewende?
 - Bei Shells Hauptversammlung am 19. Mai 2026 erhielt die Resolution von Follow This 13 % Zustimmung ([Shell](https://shell.gcs-web.com/node/29266)). Was folgt daraus für die Strategie, Eigentümer zu bleiben?
-- Was passiert mit der Energiewende-Akzeptanz, wenn Dachanlagen nicht mehr gefördert werden?
+- Das EEG 2027 sichert die Vergütung für kleine Dachanlagen nur, wenn sie bis 2030 ans Netz gehen. Was passiert danach mit der Akzeptanz der Energiewende?
 - Wird die KI- und Rechenzentrums-Nachfrage zum trojanischen Pferd für Atom und Gas — oder zwingt sie die Politik endlich zu Speicher und Lastflexibilität?
 - Wenn Tech-Konzerne (Microsoft, Amazon, Google) zu den größten Atomstrom-Käufern werden: Verschiebt sich die Energie-Lobbymacht von den klassischen Versorgern zu den Hyperscalern?
 
 > [!note] Korrigiert am 25.11.2026
 > Wir hatten geschrieben, Reiches Ministerium habe bei EnBW und RWE nachweislich Lobbypapiere gegen Batteriespeicher angefordert. Belegt ist das Ersuchen bei EnBW, vom Unternehmen bestätigt; für RWE gibt es nur einen Bericht des Handelsblatts, den die Bundesregierung weder bestätigt noch dementiert hat. Gestrichen haben wir die Andeutung, Peter Altmaier sei 2026 wieder an energiepolitischen Entscheidungen beteiligt, und zwei angebliche Schlagworte aus der Presse, für die es keinen Beleg gibt. Außerdem korrigiert: Großbritannien hat nur eine Strompreiszone, die deutschen Stromimporte kommen vor allem aus Dänemark, Frankreich, den Niederlanden und Norwegen, die Ladeverluste von E-Autos lagen im Text als „Rundlaufeffizienz“, und mehrere Zahlen waren veraltet oder verrutscht (Strompreise, Netzzuschuss, Rechenzentren, Fraunhofer-Szenarien, Solar-Beschäftigte, Bürgerwerke).
+
+> [!note] Korrigiert am 22.12.2026
+> Die 80–90 Mrd. € Subventionen standen hier als feste Zahl; sie sind Claudia Kemferts Schätzung, die letzte amtliche Zahl liegt bei gut 65 Mrd. € für 2018. „Jeder 26. Job“ war falsch: Die Bertelsmann-Studie zählt ausgeschriebene Stellen, nicht Arbeitsplätze. Nachgetragen ist, was aus den Plänen für Dachanlagen und Netzengpässe im Dezember geworden ist.
 
 ---
 

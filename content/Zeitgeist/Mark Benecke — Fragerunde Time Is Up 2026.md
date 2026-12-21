@@ -158,7 +158,7 @@ Für den Forensiker Benecke ist das der ultimative Skandal: Es ist, als würde m
 > Das US-Verteidigungsministerium ist der weltweit größte institutionelle Verbraucher fossiler Brennstoffe. Quelle: [Watson Institute, Brown University — Pentagon Fuel Use, Climate Change](https://watson.brown.edu/costsofwar/costs/social/environment)
 
 > [!success] Bestätigt — Hochseeabkommen (BBNJ Treaty)
-> Das Abkommen zur Erhaltung der marinen Biodiversität in Gebieten jenseits nationaler Jurisdiktion wurde 2023 verabschiedet und trat 2025 in Kraft. Quelle: [UN BBNJ Treaty](https://www.un.org/bbnj/)
+> Das Abkommen zur Erhaltung der marinen Biodiversität in Gebieten jenseits nationaler Jurisdiktion wurde 2023 verabschiedet und trat am 17. Januar 2026 in Kraft. Quelle: [UN BBNJ Treaty](https://www.un.org/bbnj/) · [IOC-UNESCO](https://www.ioc.unesco.org/en/articles/bbnj-treaty-enters-force)
 
 > [!warning] Vereinfacht — 30 Jahre Regenwaldregeneration
 > Studien aus Ecuador zeigen signifikante Regeneration in 20–30 Jahren, aber die Wiederherstellung der vollen Artenvielfalt dauert deutlich länger (60–100+ Jahre). Der zitierte Zeitrahmen von 30 Jahren bezieht sich auf Strukturregeneration, nicht auf vollständige ökologische Wiederherstellung. Quelle: [Rozendaal et al., Science Advances, 2019](https://www.science.org/doi/10.1126/sciadv.aau3114) *(Studie zu neotropischer Sekundärwaldregeneration)*

@@ -235,7 +235,7 @@ Die Verbrenner-Lobby und der Ruf nach billigem Sprit sind ein Lehrstück der Hab
 Redeckers Konzept des *Phantombesitzes* — das Festhalten an Privilegien, die man nie wirklich hatte — trifft auf die Benzinpreisdebatte: Die Verteidigung des "billigen Sprits" ist Verteidigung einer fossilen Normalität, die strukturell längst nicht mehr tragbar ist.
 
 ### → [[Zeitgeist/Claudia Kemfert — Ist die Abhängigkeit vom Öl unser Untergang? (Der Standard)]]
-Kemfert und Quaschning analysieren dasselbe Problem aus verschiedenen Winkeln: Quaschning zur Preisentwicklung und Konzernmargen, Kemfert zu den strukturellen Fehlanreizen fossiler Subventionen (80–90 Mrd. €) und warum Preisdämpfung das falsche Instrument ist
+Kemfert und Quaschning analysieren dasselbe Problem aus verschiedenen Winkeln: Quaschning zur Preisentwicklung und Konzernmargen, Kemfert zu den strukturellen Fehlanreizen umweltschädlicher Subventionen (gut 65 Mrd. € laut Umweltbundesamt für 2018, Kemfert schätzt heute 80–90) und warum Preisdämpfung das falsche Instrument ist
 
 ### → [[Zeitgeist/Ines Schwerdtner — Energiepreiskrise und das Versagen der Bundesregierung]]
 Schwerdtner liefert die politische Handlungsdimension zur selben Krise: Übergewinnsteuer, Energiekrisengeld, Vergesellschaftung — während Quaschning die wissenschaftliche Einordnung liefert. Zusammen: vollständiges Bild von Diagnose und Lösungsansatz.

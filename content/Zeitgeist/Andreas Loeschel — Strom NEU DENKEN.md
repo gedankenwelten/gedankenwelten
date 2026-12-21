@@ -197,6 +197,7 @@ Wer erwartet, im Ernstfall „rausgeboxt" zu werden, investiert nicht um — und
 
 > [!success] Bestätigt — Aufdach-PV-Einspeisevergütung soll enden
 > Der BMWK-Arbeitsentwurf (Februar 2026) sieht vor, die feste Einspeisevergütung für Neuanlagen unter 25 kWp zum 1. Januar 2027 abzuschaffen und durch Direktvermarktung zu ersetzen; Koalitionseinigung am 22. April 2026, Gesetz noch nicht verabschiedet. Quelle: [EEG-Novelle 2027: Aktuelle Sätze, Senkung & Änderung — reduco.ai](https://reduco.ai/blog/einspeiseverguetung-aenderungen-2026-2027)
+> Seither (Stand 22.12.2026): Es kam anders. Das EEG 2027, am 10. Dezember beschlossen und am 18. vom Bundesrat durchgelassen, behält die feste Vergütung für neue Dachanlagen unter 20 kW, wenn sie bis 2030 ans Netz gehen ([pv magazine, 18.12.2026](https://www.pv-magazine.de/2026/12/18/bundesrat-laesst-eeg-2027-und-netzanschlusspaket-passieren/); → [[Zeitgeist/Michael Sterner — Wie aus 20 Milliarden drei wurden|Michael Sterner — Wie aus 20 Milliarden drei wurden]]).
 
 > [!danger] Falsch — „Ein Tempolimit bringt nichts" (die von Göpel kritisierte Aussage)
 > Göpels Zurückweisung ist korrekt: Das UBA berechnet für ein Tempolimit 120/80 km/h eine Einsparung von 6,6 Mio. t CO₂-Äq. jährlich (davon 4,9 Mio. t direkter Geschwindigkeitseffekt); selbst 130 km/h sparen 1,9 Mio. t. Das UBA bewertet das Tempolimit als eine der wirksamsten, kosteneffizientesten und am schnellsten umsetzbaren Maßnahmen im Verkehr. Quelle: [Tempolimit — Umweltbundesamt](https://www.umweltbundesamt.de/themen/verkehr/nachhaltige-mobilitaet/tempolimit)
