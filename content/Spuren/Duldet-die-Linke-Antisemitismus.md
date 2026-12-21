@@ -533,6 +533,10 @@ Zwei Wochen nach der Wahl streiten vier Berliner Journalisten im ARD-Presseclub 
 
 Auf der Buchmesse nennt Susan Neiman die Asymmetrie, die diese Spur zählt: Aiwanger blieb im Amt, Berlin wird zum Fall. Den Befund zu den Berliner Gliederungen spricht sie nicht an, und die IHRA-Definition verwirft sie ganz. Eine Stimme für den nächsten Sweep.
 
+### → [[Zeitgeist/Gregor Gysi — Wie kaputt ist die Politik#Die eine Frage und die rote Linie|Gregor Gysi — Wie kaputt ist die Politik?]]
+
+Eine Stimme aus der Partei, die Regeln verlangt: Niemand dürfe das Existenzrecht Israels anzweifeln, „schon gar kein Deutscher“, das habe er auch der Partei- und Fraktionsführung gesagt. Ein Schritt im Sinne dieser Spur ist das nicht, Gysi spricht für sich.
+
 ## Quellen
 
 - [EHRC: Investigation into antisemitism in the Labour Party (2020)](https://www.equalityhumanrights.com/sites/default/files/investigation-into-antisemitism-in-the-labour-party.pdf) — der übernommene Maßstab

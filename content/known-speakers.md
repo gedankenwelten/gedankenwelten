@@ -545,6 +545,9 @@ Humboldt aktualisiert diesen Index automatisch nach jeder Tiefenanalyse.
 ## Jochen Großmann
 **Status:** ✓ Vollanalyse → [[DenkerVita/Jochen Grossmann]]
 
+## Gregor Gysi
+**Status:** ✓ Vollanalyse → [[DenkerVita/Gregor Gysi]]
+
 ## Götz Aly
 **Status:** ✓ Vollanalyse → [[DenkerVita/Götz Aly]]
 

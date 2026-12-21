@@ -447,6 +447,10 @@ Die Altersdaten der Zuhörerin sind Oschmanns stärkstes Argument gegen die Dikt
 
 Freddy Leppin geht sieben Sorgen einzeln durch und legt Zahlen daneben, obwohl er selbst festgestellt hat, dass unter allen dasselbe Gefühl liegt. Er macht genau den Versuch, den Münklers Unterscheidung von Furcht und Angst für schwer haltbar erklärt.
 
+### → [[Zeitgeist/Gregor Gysi — Wie kaputt ist die Politik#Drei Kreuze gegen die Kungelrunde|Gregor Gysi — Wie kaputt ist die Politik?]]
+
+Gysi will, was Münkler für riskant hält: Mit jeder Bundestagswahl soll das Volk Fragen der Parteien bindend beantworten, geprüft vom Verfassungsgericht, befristet auf eine Wahlperiode und mit Kostendeckel. Den Verkauf der Berliner Wohnungen, über den Münkler schimpft, nennt er einen Fehler der eigenen Regierung.
+
 ---
 
 ## Weiterdenken

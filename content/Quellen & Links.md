@@ -7,6 +7,18 @@ tags:
 ---
 
 
+## Gregor Gysi — Wie kaputt ist die Politik?
+
+| | |
+|---|---|
+| **Video** | [Wie KAPUTT ist die Politik wirklich? Mit Gregor Gysi](https://www.youtube.com/watch?v=2gDoi5ZKP_4) (BENGALOS IM BUNDESTAG, Jan Schipmann, 13.12.2026, 50 Min.) |
+| **Umfrage zur Rausch-Wahl** | [taz, 09.10.2026](https://taz.de/CDU-luegt-ueber-Abstimmungsverhalten/!6216651/) |
+| **Vergesellschaftung** | [Expertenkommission 2023](https://www.berlin.de/kommission-vergesellschaftung/_assets/abschlussbericht_vergesellschaftung-grosser-wohnungsunternehmen-230627.pdf) |
+| **Forschung** | [Nasr & Hoes 2024](https://doi.org/10.1111/1475-6765.12650) · [Ellenbroek 2024](https://doi.org/10.1080/09644008.2024.2326457) · [Velimsky u. a. 2024](https://doi.org/10.1177/10659129241230901) |
+| **Notiz** | [[Zeitgeist/Gregor Gysi — Wie kaputt ist die Politik\|Gregor Gysi — Wie kaputt ist die Politik?]] |
+| **DenkerVita** | [[DenkerVita/Gregor Gysi\|Gregor Gysi]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Gysi_Bengalos_Politik_kaputt_Transkript.txt` · `…_Sprecher.txt` |
+
 ## Andrea Pfalzgraf / SRF Dok — Eine syrische Familie (Tag der Migrantinnen und Migranten)
 
 | | |

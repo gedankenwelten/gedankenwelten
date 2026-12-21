@@ -139,6 +139,7 @@ Welzer fragt, welche Deutungsrahmen das Töten zur Arbeit machten; Heitmeyer fra
 ---
 - **[[DenkerVita/Teja Tscharntke|Teja Tscharntke]]** — Nennt seinen Vater ohne Milderung einen NSDAP-Aktivisten, ein Gegenfall zu *Opa war kein Nazi*.
 - [[DenkerVita/Hanna Pfeifer|Hanna Pfeifer]] — Die Gewaltforscherin findet bei jedem Gewaltakteur eine Selbstrechtfertigung („nicht alles, was legitimiert ist, ist auch legitim“). Welzers Täter, die sich im Recht fühlten, sind der Fall, an dem sie Simone Weils Symmetrie von Täter und Opfer bestreitet.
+- [[DenkerVita/Gregor Gysi|Gregor Gysi]] — Sein Gastgeber 2022 in der Berliner Distel. Zu *Opa war kein Nazi* steuerte Gysi den Witz vom Opa im Sportpalast bei, der auf Goebbels’ Frage nach dem totalen Krieg „Moment mal …“ gesagt haben will.
 
 ## Gedankenwelten-Notes
 

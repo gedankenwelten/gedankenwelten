@@ -633,6 +633,10 @@ Am Abend der Siegmund-Wahl hält Hans Jessen El-Mafaalanis Misstrauens-These geg
 
 Klüvers Studie über 57 Demokratien liefert zu dieser Teamlogik eine Messung. Ob rechtsradikale Parteien gut oder schlecht regieren, hat nach ihren Worten „eigentlich keinen Effekt“ auf die Wahl ihrer Unterstützer. Die Studie ist noch nicht begutachtet.
 
+### → [[Zeitgeist/Gregor Gysi — Wie kaputt ist die Politik#Drei Tage|Gregor Gysi — Wie kaputt ist die Politik?]]
+
+Gysi erzählt den Vertrauensverlust an Merz und der Schuldenbremse und nennt den Satz, der gefehlt habe: „Inzwischen habe ich eingesehen.“ Anders als El-Mafaalani setzt er darauf, dass sich die Verlorenen Schritt für Schritt zurückgewinnen lassen.
+
 ---
 
 ## Weiterdenken

@@ -98,6 +98,7 @@ Widerspruch kommt von mehreren Seiten. Dirk Oschmann und die Kränkungsdeutung s
 - [[DenkerVita/Steffen Mau|Steffen Mau]] — Freiheitsschock und Veränderungsmüdigkeit sind Geschwister; Mau bestätigt das Beschweigen in den Familien.
 - [[DenkerVita/Isabella Weber|Isabella Weber]] — die Gegenthese: Wirtschaftspolitik als Demokratieschutz, wo Kowalczuk das Wohlstandsversprechen einen Grundirrtum nennt.
 - [[DenkerVita/Irina Scherbakowa|Irina Scherbakowa]] — Historikerin der russischen Nachdiktatur: Auch ihre Neunziger kennen den Freiheitsschock, eine Freiheit, die man nie richtig erhalten hatte.
+- [[DenkerVita/Gregor Gysi|Gregor Gysi]] — sieht den Fehler von 1990 beim Westen, der sich für das Leben in der DDR nicht interessiert habe; Kowalczuk erinnert daran, wie die Ostdeutschen am 18. März 1990 gewählt haben.
 
 ## Gedankenwelten-Notes
 

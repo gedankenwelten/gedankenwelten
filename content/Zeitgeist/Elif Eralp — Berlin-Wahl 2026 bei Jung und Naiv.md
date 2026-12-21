@@ -464,6 +464,10 @@ Weber leitet Artikel 15 aus dem antifaschistischen Gründungskonsens her und st�
 ### → [[Kultur/SRF — Eine syrische Familie kommt an#Raoaa eine Mütze als Zwischenlösung|SRF — Eine syrische Familie kommt an]]
 Eralps Mutter wartete fünfzehn Jahre, bis ihr Abschluss anerkannt wurde. Die Syrerin Raoaa, auch sie Lehrerin, hat in der Schweiz in ihrem Beruf keine Chance und nimmt eine feste Stelle in der Betreuung an, drei Stunden Arbeitsweg am Tag.
 
+### → [[Zeitgeist/Gregor Gysi — Wie kaputt ist die Politik#Der kürzere Schritt|Gregor Gysi — Wie kaputt ist die Politik?]]
+
+Gysi nennt die Vergesellschaftung die Folge eines eigenen Fehlers: Rot-Rot habe die Wohnungen verkauft, die man jetzt zurückhole. Dass Berlin dafür nicht mehr zahlen müsse als damals, ist nicht gesichert; am Preis hängt es auch bei ihm. Denen in der Partei, die lieber gar nicht regieren wollen, sagt er, sie hätten „absolut unrecht“.
+
 ---
 
 ## Weiterdenken

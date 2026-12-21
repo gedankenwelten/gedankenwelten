@@ -110,6 +110,7 @@ Das brachte ihm Respekt und Vorwürfe zugleich. Konservative Kritiker hielten ih
 
 - **[[DenkerVita/Hannah Arendt|Hannah Arendt]]** — Sein berühmtestes Gespräch: 1964 sitzt sie ihm gegenüber und widerspricht in der ersten Minute, sie sei keine Philosophin. Er fragt nach, sie denkt laut, und es entsteht ein Selbstporträt, das bis heute die Arendt-Rezeption prägt (→ [[Hannah Arendt — Zur Person]]).
 - **[[DenkerVita/Juergen Habermas|Jürgen Habermas]]** — Beide arbeiten an derselben bundesrepublikanischen Frage, wie eine Öffentlichkeit entsteht, in der Gründe zählen. Habermas schreibt die Theorie dazu, Gaus baut im Fernsehstudio einen Ort, an dem man Menschen beim Begründen zusehen kann.
+- **[[DenkerVita/Gregor Gysi|Gregor Gysi]]** — 1990, kurz vor der ersten freien Volkskammerwahl, hielt Gaus dem neuen PDS-Vorsitzenden vor, viele hätten immer wieder mitgemacht, um Schlimmeres zu verhüten. Im Prinzip sei die Frage berechtigt, antwortete Gysi, manches anders zu machen wäre vielleicht richtiger gewesen, sicher sei er sich nicht.
 
 ---
 

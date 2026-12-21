@@ -28,6 +28,10 @@ Die Gedankenwelten (luc)
 >
 > Wer Verrohung nur am Täter erklärt, schützt die Strukturen, die sie hervorbringen. Heitmeyer fragt, was Markt, Vereinzelung, Netz und Krisen aus uns machen.
 
+> **21.12.** — [[Zeitgeist/Gregor Gysi — Wie kaputt ist die Politik|Gregor Gysi — Wie kaputt ist die Politik?]]
+>
+> Ein Satz fehlt Gregor Gysi in der Politik: Ich habe es inzwischen eingesehen. Über Wahrheit und Mehrheit, einen anderen Stimmzettel und einen Osten, für dessen Leben sich, so Gysi, 1990 niemand interessierte.
+
 > **20.12.** — [[Zeitgeist/Michael Sterner — Wie aus 20 Milliarden drei wurden|Michael Sterner — Wie aus 20 Milliarden drei wurden]]
 >
 > Ob ein Gesetz 20 oder 3 Milliarden kostet, hängt an einer Wette auf den Strompreis und daran, ob man den Nutzen mitzählt. Michael Sterner rechnet nach, und das Parlament setzt sich gegen die Ministerin durch.
@@ -40,11 +44,31 @@ Die Gedankenwelten (luc)
 >
 > Unter Treuchtlingen liegt jahrtausendealtes Wasser. Ein Discounter füllt es ab, die Bürger trinken Fernwasser. Im Allgäu fassen andere nur, was der Berg von selbst hergibt.
 
-> **20.12.** — [[Zeitgeist/ARTE — Die Almosenfalle|ARTE — Die Almosenfalle]]
->
-> Was als Hilfe für einen Winter begann, ist vierzig Jahre später ein Netz mit Lagern, Verträgen und Steuervorteilen. Je besser es trägt, desto weniger fragt jemand, warum es nötig ist.
+> → *12 weitere in* [[Zeitgeist]]
 
-> → *11 weitere in* [[Zeitgeist]]
+### Panorama
+
+> **21.12.** — [[Panorama/Wie handelt eine Demokratie|Wie handelt eine Demokratie?]]
+>
+> Vom Willen zur Tat: Woran bleibt eine Demokratie hängen, wer berät und wer entscheidet, muss sie langsam sein, was kostet ein gebrochenes Versprechen, wer bewacht die Handelnden, und mit wem fängt sie nach einer Diktatur neu an? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
+
+> **21.12.** — [[Panorama/Wie kann Demokratie funktionieren|Wie kann Demokratie funktionieren?]]
+>
+> Wer entscheidet — Gewählte, Geloste oder alle? Und was hält die Mehrheit in Schranken? Sieben offene Fragen zur Bauweise der Demokratie, und die Stimmen, die sich an ihnen reiben.
+
+> **20.12.** — [[Panorama/Wie teilt man eine endliche Welt|Wie teilt man eine endliche Welt?]]
+>
+> Wer glaubt, es reiche nicht für alle, greift zu. Am Bodensee einigten sich Fischer jedes Jahr neu, beim Ozon die ganze Welt. Offene Fragen dazu, wie man teilt, was nicht mehr wächst.
+
+> **20.12.** — [[Panorama/Wann soll der Staat Unternehmer sein|Wann soll der Staat Unternehmer sein?]]
+>
+> Eigentum bindet, Wettbewerb bricht Macht, und wer entscheidet, wer führt? Vier offene Fragen zum Staat als Eigentümer und Lenker, von Ahlen 1947 bis zum Nvidia-Chef 2026.
+
+> **20.12.** — [[Panorama/Wann darf der Staat Preise setzen|Wann darf der Staat Preise setzen?]]
+>
+> Zwei Ökonominnen bauten 2022 dieselbe Gaspreisbremse und erzählen sie verschieden, als Signal und als Schutz. Drei offene Fragen: Muss der Preis in der Knappheit sprechen, wer bekommt die Entlastung, und wer verdient am Deckel?
+
+> → *16 weitere in* [[Panorama]]
 
 ### Geistesblitz
 
@@ -67,30 +91,6 @@ Die Gedankenwelten (luc)
 > **14.12.** — [[Geistesblitz/Anke Graness — Denken in Beziehungen|Anke Graneß — Denken in Beziehungen]]
 >
 > Ein Mensch ist ein Mensch durch andere Menschen: Anke Graneß fragt, was aus der Philosophie wird, wenn zuerst die Beziehung da ist und dann erst das Ding.
-
-### Panorama
-
-> **20.12.** — [[Panorama/Wie teilt man eine endliche Welt|Wie teilt man eine endliche Welt?]]
->
-> Wer glaubt, es reiche nicht für alle, greift zu. Am Bodensee einigten sich Fischer jedes Jahr neu, beim Ozon die ganze Welt. Offene Fragen dazu, wie man teilt, was nicht mehr wächst.
-
-> **20.12.** — [[Panorama/Wann soll der Staat Unternehmer sein|Wann soll der Staat Unternehmer sein?]]
->
-> Eigentum bindet, Wettbewerb bricht Macht, und wer entscheidet, wer führt? Vier offene Fragen zum Staat als Eigentümer und Lenker, von Ahlen 1947 bis zum Nvidia-Chef 2026.
-
-> **20.12.** — [[Panorama/Wann darf der Staat Preise setzen|Wann darf der Staat Preise setzen?]]
->
-> Zwei Ökonominnen bauten 2022 dieselbe Gaspreisbremse und erzählen sie verschieden, als Signal und als Schutz. Drei offene Fragen: Muss der Preis in der Knappheit sprechen, wer bekommt die Entlastung, und wer verdient am Deckel?
-
-> **20.12.** — [[Panorama/Was macht die KI aus unserem Denken|Was macht die KI aus unserem Denken?]]
->
-> Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben.
-
-> **20.12.** — [[Panorama/Was ist Grosszuegigkeit|Was ist Großzügigkeit?]]
->
-> Beginnt Großzügigkeit, wo der Anspruch endet, und wer kann sie sich leisten? Vier offene Fragen nach der Lüneburger Utopie-Konferenz 2026, und die Stimmen, die sich an ihnen reiben.
-
-> → *16 weitere in* [[Panorama]]
 
 ### Spuren
 

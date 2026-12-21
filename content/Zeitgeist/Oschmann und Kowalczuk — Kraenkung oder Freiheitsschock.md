@@ -555,6 +555,10 @@ Zehs Vorschlag, Räume für Treffen „kohlenstofflich“, im Dorf selbst umgese
 
 Ein Gesicht zu den fünf Prozent: Die Jenaer Junge Gemeinde protestierte schon 1976, ihr Weg zog sich nach Roland Jahn bis 1989, und hinter der Gardine stand auch die eigene, angepasste Familie.
 
+### → [[Zeitgeist/Gregor Gysi — Wie kaputt ist die Politik#Sandmännchen, Ampelmännchen, Abbiegepfeil|Gregor Gysi — Wie kaputt ist die Politik?]]
+
+Gysi steht Oschmann näher, so unsere Einordnung: 1990 habe sich niemand für das Leben in der DDR interessiert, übernommen worden seien Sandmännchen, Ampelmännchen und grüner Pfeil. Zugleich räumt er ein, er habe unterschätzt, wie sehr die Älteren ihre Verletzung an die Jüngeren weitergeben, und dass vom Trotz zuerst seine eigene PDS lebte.
+
 ---
 
 ## Weiterdenken

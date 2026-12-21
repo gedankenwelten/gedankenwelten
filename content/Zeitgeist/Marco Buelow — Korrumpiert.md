@@ -354,6 +354,10 @@ Wie Bülows Befund im Finanzsektor aussieht, zeigt eine Note über BlackRock: Im
 
 Ein Gegenbeispiel zum Abnickparlament: Im Dezember 2026 setzten die Koalitionsfraktionen das EEG gegen den Entwurf der eigenen Ministerin durch, wieder beim Erneuerbare-Energien-Gesetz.
 
+### → [[Zeitgeist/Gregor Gysi — Wie kaputt ist die Politik#Drei Kreuze gegen die Kungelrunde|Gregor Gysi — Wie kaputt ist die Politik?]]
+
+Bülow hielten sein Wahlkreis und die Urwahl der Basis im Bundestag. Gysi will so etwas für alle: Wähler sollen auf der Parteiliste drei Namen ankreuzen und die ausgehandelte Reihenfolge durcheinanderbringen, damit Abgeordnete „doppelt unterstellt“ sind, der Partei und den Bürgern.
+
 ---
 
 ## Weiterdenken

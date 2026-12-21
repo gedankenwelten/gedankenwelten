@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*430 Notes — automatisch generiert · nach Thema sortiert*
+*431 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -133,6 +133,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Gilda Sahebi und Arne Semsrott — GCA 33 Liegenddemos, Schwarz-Rot, Sea-Watch|Gilda Sahebi und Arne Semsrott — GCA #33: Liegenddemos, Schwarz-Rot, Sea-Watch]] — Wer an ME/CFS erkrankt ist, protestiert im Liegen. Gilda Sahebi und Arne Semsrott über eine Gesellschaft, gebaut für eine einzige Körpernorm, ein Jahr Schwarz-Rot und Sea-Watch unter Beschuss.
 - [[Zeitgeist/Gilda Sahebi und Arne Semsrott — GCA 35 Selbstzerstörung der Sozialdemokratie|Gilda Sahebi und Arne Semsrott — GCA #35: Die Selbstzerstörung der Sozialdemokratie]] — Labour verlor Sitze an Reform UK, die Wähler aber gingen eher zu Grünen und Liberalen. Gilda Sahebi und Arne Semsrott über eine Sozialdemokratie, die einem Fehlschluss folgt und nach rechts rückt.
 - [[Zeitgeist/Greenpeace — Katherina Reiche und die Gasindustrie|Greenpeace — Katherina Reiche und die Gasindustrie]] — Ein Gutachten in zwei Fassungen, ein Plan wie ein Konzernpapier, eine Ministerin aus dem Gasnetz. Greenpeace liest die Akten von Reiches erstem Jahr, und die Akten widersprechen ihr.
+- [[Zeitgeist/Gregor Gysi — Wie kaputt ist die Politik|Gregor Gysi — Wie kaputt ist die Politik?]] — Ein Satz fehlt Gregor Gysi in der Politik: Ich habe es inzwischen eingesehen. Über Wahrheit und Mehrheit, einen anderen Stimmzettel und einen Osten, für dessen Leben sich, so Gysi, 1990 niemand interessierte.
 - [[Zeitgeist/Grenzgaenger Studios — Wie Peter Thiel den Westen umbauen will|Grenzgänger Studios — Wie Peter Thiel den Westen umbauen will]] — Ist Peter Thiel ein Selfmade-Genie oder ein Geschöpf des Staates, den er überwinden will? Zwei Autoren lesen sein Leben als Programm: Monopol, Unsterblichkeit für wenige, Daten über alle.
 - [[Zeitgeist/Goepel, Bleisch, El-Mafaalani, Schmitt — Verhaerten ueberall, und nun|Göpel, Bleisch, El-Mafaalani, Schmitt — Verhärten. Überall. Und nun?]] — Beginnt Großzügigkeit dort, wo die Gerechtigkeit endet, oder ist sie nur ihr freundlicherer Name? Vier Stimmen streiten über die Gabe, den Backlash und einen Kuchen, der nicht mehr wächst.
 - [[Zeitgeist/Harald Welzer und Barbara Bleisch — Grosszuegigkeit und Gegenwaertigkeit|Harald Welzer und Barbara Bleisch — Großzügigkeit und Gegenwärtigkeit]] — Ein Transformationsforscher gesteht, seine Hoffnung sei nie so klein gewesen, und sammelt trotzdem Utopien im Alltag. Barbara Bleisch fragt ihn, wo er Großzügigkeit selbst lebt.

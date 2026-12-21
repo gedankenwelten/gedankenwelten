@@ -418,6 +418,10 @@ Drei Tage vor diesem Abend sagte Sepp Müller in Zerbst „Ein Parlament hält s
 
 Eine Woche später im Jüdischen Museum: Friedman, der beim Wahlgang auf der Tribüne saß, und Frauke Brosius-Gersdorf streiten über die leise Störung, den Handschlag und die Gleichbehandlung des Landes.
 
+### → [[Zeitgeist/Gregor Gysi — Wie kaputt ist die Politik#Fünf Stimmen und eine Garantie|Gregor Gysi — Wie kaputt ist die Politik?]]
+
+Wo Lucke „ich unterstelle“ sagt, sagt Gysi „ich garantiere Ihnen“: Fünf CDU-Abgeordnete hätten Siegmund gewählt. Er rechnet mit der angekündigten Enthaltung des BSW und erinnert an die Umfrage der taz, die allerdings zur Wahl des Landtagspräsidenten im Oktober gehört. Knapp eine Minute später hält er auch zwei Stimmen vom BSW für möglich.
+
 ---
 
 ## Weiterdenken

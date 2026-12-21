@@ -104,6 +104,7 @@ Was ihn von reinen Gesinnungspazifisten unterscheidet, ist die Herkunft seiner A
 - [[DenkerVita/Marco Buelow]] — Bülow teilt van Akens Frage, wohin das Rüstungsgeld fließt, hält die Aufrüstung aber für einen Lobbydeal mit erfundener Begründung. Van Aken redet die Bedrohung nicht weg; nebeneinander zeigen beide, dass man die Ausgaben scharf kritisieren kann, ohne vom Profit auf die Absicht zu schließen.
 - [[DenkerVita/Andreas Reckwitz]] — Reckwitz zählt die Sicherheitslage zu den Unverfügbarkeiten, an denen die Moderne Ernüchterung lernen müsse: Russland ändern wir nicht. Van Akens Argument ist die Weigerung, diesen Satz zu unterschreiben, weil die Weichen für die nächsten fünfzig Jahre heute gestellt werden. Der Widerspruch bleibt offen.
 - [[DenkerVita/Ines Schwerdtner]] — Seine Co-Vorsitzende von Oktober 2024 bis Juni 2026. Beide begrenzten ihr Einkommen auf den Durchschnittslohn und führten die Linke mit Mieten, Preisen und Haustürgesprächen 2025 zurück in den Bundestag; Schwerdtner steht seither für die Verteilungsseite jener Rechnung, deren Rüstungsseite van Aken aufmacht.
+- [[DenkerVita/Gregor Gysi|Gregor Gysi]] — Will wie van Aken abrüsten, argumentiert aber mit der Gesamtsumme und verlangt zuerst einen Stopp. Auf den Einwand mit Putin ging er im Dezember 2026 nicht ein; van Aken sagt, welche Waffen er zur Verteidigung kaufen würde und welche nicht.
 
 ---
 

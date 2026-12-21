@@ -214,6 +214,10 @@ Bei der Wahl des ersten AfD-Ministerpräsidenten stellt ein AfD-Fraktionschef De
 
 Ambedkar sagte 1947 vor einem Studentenparlament, eine Mehrheit gewinne man mit der Kunst der Rede und nicht mit einem blauen Auge für den Gegner, so unsere Lesart nah am Agonismus. Anders als Mouffe setzte er aber auf Überzeugen und auf Brüderlichkeit, auch als Mittel.
 
+### → [[Zeitgeist/Gregor Gysi — Wie kaputt ist die Politik#Drei Kreuze gegen die Kungelrunde|Gregor Gysi — Wie kaputt ist die Politik?]]
+
+Gysi will CDU, CSU, SPD, Grüne und Linke an einen Tisch holen, um verlorene Wähler zurückzugewinnen. Mit Mouffe gelesen liegt darin die Gefahr, dass der Streit zwischen ihnen unsichtbar wird; das ist unsere Lesart.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte
