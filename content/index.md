@@ -44,7 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Ob ein Gesetz 20 oder 3 Milliarden kostet, hängt an einer Wette auf den Strompreis und daran, ob man den Nutzen mitzählt. Michael Sterner rechnet nach, und das Parlament setzt sich gegen die Ministerin durch.
 
-> → *14 weitere in* [[Zeitgeist]]
+> → *13 weitere in* [[Zeitgeist]]
 
 ### Panorama
 
@@ -68,7 +68,7 @@ Die Gedankenwelten (luc)
 >
 > Wer entscheidet — Gewählte, Geloste oder alle? Und was hält die Mehrheit in Schranken? Sieben offene Fragen zur Bauweise der Demokratie, und die Stimmen, die sich an ihnen reiben.
 
-> → *17 weitere in* [[Panorama]]
+> → *15 weitere in* [[Panorama]]
 
 ### Geistesblitz
 
@@ -87,10 +87,6 @@ Die Gedankenwelten (luc)
 > **18.12.** — [[Geistesblitz/Martin Oetting — Die Tragoedie der Allmende und das Entweder-oder|Martin Oetting — Die Tragödie der Allmende und das Entweder-oder]]
 >
 > Privat oder Staat, sonst nichts: Martin Oetting verfolgt dieses Entweder-oder zurück zu zwei Gedankenexperimenten über eine Weide. Ostrom widerlegt es, aber die Tragödie gibt es trotzdem, nur woanders.
-
-> **14.12.** — [[Geistesblitz/Anke Graness — Denken in Beziehungen|Anke Graneß — Denken in Beziehungen]]
->
-> Ein Mensch ist ein Mensch durch andere Menschen: Anke Graneß fragt, was aus der Philosophie wird, wenn zuerst die Beziehung da ist und dann erst das Ding.
 
 ### Spuren
 

@@ -31,6 +31,14 @@ Drei, vier Sätze: was, woher, wozu.
 Die erste Note ist die große. Die Bestands-Notes werden über die Karte nach vorn geholt, nicht über ein
 hochgesetztes `aktualisiert:`.
 
+## 2026-12-22 · Todestag von Chico Mendes
+
+Am 22. Dezember 1988 wurde Chico Mendes auf der Schwelle seines Hauses in Xapuri erschossen, im brasilianischen Amazonasgebiet. Er hatte als Kind gelernt, Kautschukbäume anzuzapfen, und führte später die Gewerkschaft der Zapfer gegen die Rodungen der Viehzüchter und Holzhändler. Seine Idee war ein Wald, der denen anvertraut bleibt, die von ihm leben und ihn darum stehen lassen; gut ein Jahr nach seinem Tod entstand das Sammelreservat, das seinen Namen trägt. Offen ist seine Frage bis heute: Schützt man einen Wald vor den Menschen oder mit ihnen?
+
+- [[Wie teilt man eine endliche Welt]] — wann eine Gemeinschaft ihre Grundlage erhält, und wann sie sie verbraucht
+- [[Tilo Wesche - Rechte der Natur Eigentum Kolonialismus]]
+- [[Johannes Euler — Commons jenseits von Markt und Staat]]
+
 ## 2026-12-21 · Welttag der Meditation
 
 Am 6. Dezember 2024 erklärten die Vereinten Nationen den 21. Dezember zum Welttag der Meditation, im Konsens, ohne Gegenstimme. Eingebracht hatten den Beschluss Liechtenstein, Andorra, Mexiko, Nepal, Indien und Sri Lanka, mehr als 70 Staaten schlossen sich an; er beruft sich auf das Recht jedes Menschen auf körperliche und geistige Gesundheit. Der Tag fragt, was eine sehr alte Übung in einer Zeit leisten kann, die kaum noch still sitzt, und was die Forschung inzwischen darüber weiß, auch über ihre Schattenseiten. Der Meditationsforscher Ulrich Ott erklärt, warum das Stillsitzen so schwer fällt und was dabei heraufkommen kann.
