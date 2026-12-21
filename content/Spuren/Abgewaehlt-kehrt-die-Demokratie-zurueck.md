@@ -325,8 +325,9 @@ Ernst Gelegs hat den Unterschied vor der Ungarn-Wahl auf zwei Wörter gebracht: 
 Ein Regierungswechsel ist an einem Wahlabend vorbei. Ein Regimewechsel dauert Jahre, und unterwegs kann er
 steckenbleiben oder in sein Gegenteil kippen.
 
-Die drei Fälle stehen an verschiedenen Stellen desselben Weges. **Serbien** ist drei Tage alt, dort geht es um die
-Übergabe. **Brasilien** hat das 2022 abgewählte Lager ein zweites Mal geschlagen, diesmal bei seinem Versuch
+Die drei Fälle stehen an verschiedenen Stellen desselben Weges. **Serbien** war bei der Eröffnung dieser Spur drei Tage
+alt, dort geht es um die Übergabe *(Stand 22.12.: Interimspräsident ist seit dem 19.11. Aleksandar Čupić, die
+Präsidentenwahl ist für den 27.12. angesetzt)*. **Brasilien** hat das 2022 abgewählte Lager ein zweites Mal geschlagen, diesmal bei seinem Versuch
 zurückzukommen; dort geht es darum, ob die Verlierer das Ergebnis anerkennen. **Ungarn** ist ein halbes Jahr weiter und steckt mitten im Rückbau. **Polen** ist kein Fall der
 Spur, sondern ihr Vorläufer: Dort wurde die PiS 2023 abgewählt, und 2025 gewann ihr Kandidat Nawrocki die
 Präsidentschaft. Er blockiert seither die Justizreform per Veto.
