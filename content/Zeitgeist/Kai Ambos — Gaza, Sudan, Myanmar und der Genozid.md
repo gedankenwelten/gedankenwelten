@@ -389,6 +389,10 @@ Die taz-Runde stritt über denselben hessischen Entwurf, den Ambos „glatt verf
 
 Die Spur misst, ob das Recht im Fall Gaza vertagt wird, bis niemand mehr hinsieht. Ambos' „2030 plus“ für ein Urteil passt zu den Fristen bis 2029, die die Spur führt. Zugleich sagt er, auch ein Urteil ohne Völkermord werde festhalten, was in Gaza geschehen ist; das Recht käme dann spät, bliebe aber nicht stumm, und das spricht gegen die These der Spur, so unsere Einordnung. Seine Warnung, dass Recht ohne Umsetzung in Frustration kippen kann, beschreibt den Preis der Vertagung.
 
+### → [[Zeitgeist/Michael Roth — Verharmlosen Linke Islamismus#Kein Bruch, ein Brandbeschleuniger|Michael Roth — Verharmlosen Linke Islamismus?]]
+
+Der SPD-Politiker Michael Roth ärgert sich, der Begriff Genozid werde „einfach mal so rausgerotzt“. Ambos' Trennung von Tat und Absicht zeigt, was dieser Ärger trifft: so unsere Einschätzung, die Parole, nicht die Frage, die vor Gericht liegt.
+
 ---
 
 ## Weiterdenken

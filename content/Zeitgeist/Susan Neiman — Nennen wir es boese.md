@@ -393,6 +393,10 @@ Der Grundsatz, dass nichts nur hell oder nur dunkel ist, braucht eine Grenze, un
 
 Vier Monate vor der Buchmesse, am Einstein Forum: Neiman moderiert die Vorstellung von Benjamin Zachariahs Streitschrift, die Lutz Raphael neben *Links ≠ woke* stellt. Sie widerspricht Zachariahs Pessimismus und vertritt schon dort die These, der Antisemitismus wachse mit der Gewalt in Israel.
 
+### → [[Zeitgeist/Michael Roth — Verharmlosen Linke Islamismus#Kein Bruch, ein Brandbeschleuniger|Michael Roth — Verharmlosen Linke Islamismus?]]
+
+Michael Roth ist SPD-Mitglied seit 1987, Neiman sitzt in der Grundwertekommission der Partei. Beide wenden sich gegen das Denken in Gruppen, und beide ziehen daraus entgegengesetzte Schlüsse: Neiman wählte 2026 in Berlin die Linke wegen deren Haltung zu Gaza, Roth sieht in derselben Linken ein Milieu, das den Islamismus verharmlost, und ärgert sich über einen leichtfertigen Genozid-Begriff.
+
 ---
 
 ## Weiterdenken

@@ -101,6 +101,8 @@ Auch *Links ≠ woke* fand neben viel Zustimmung (Fintan O'Toole) scharfe Kritik
 
 - [[DenkerVita/Deborah Feldman|Deborah Feldman]] — Eine zweite jüdische Autorin in Berlin mit ähnlicher Diagnose: Sie nennt es *Judenfetisch*, Neiman „verordneten Philosemitismus“. Beide stoßen in jüdischen Organisationen auf heftigen Widerspruch.
 
+- [[DenkerVita/Michael Roth|Michael Roth]] — Beide stehen der SPD nahe, Roth als Mitglied seit 1987, Neiman in ihrer Grundwertekommission, und beide wenden sich gegen das Denken in Gruppen. Bei Israel trennen sie sich: Neiman wählte 2026 in Berlin die Linke wegen deren Haltung zu Gaza, Roth sieht in derselben Linken ein Milieu, das den Islamismus verharmlost. Dieselbe Wurzel, so unsere Lesart, mit entgegengesetzten Schlüssen.
+
 ## Gedankenwelten-Notes
 
 - [[Susan Neiman — Nennen wir es boese]]

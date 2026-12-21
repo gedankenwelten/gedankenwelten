@@ -126,6 +126,7 @@ Gegen die radikale Rechte zieht er eine klare Linie. Für den übrigen Streit sa
 - [[DenkerVita/Dana-Sophia Valentiner]] — Reibung beim AfD-Verbot. Kühnert hält den Versuch für richtig, wenn das Verfahren realistische Aussicht auf Erfolg hat, und fragt, ob ein Scheitern der AfD „einen heiligen Schein“ verschaffen würde. Das GFF-Gutachten, das Valentiner mitverfasst hat, entkräftet das Scheiter-Argument juristisch; die politischen Risiken, Märtyrererzählung und Nachfolgepartei, bleiben sein Thema, und zu ihnen schweigt das Gutachten bewusst.
 - [[DenkerVita/Anna Lehmann|Anna Lehmann]] — Sie interviewte ihn im Februar 2026 für die taz. Am Abend der Siegmund-Wahl verteidigt sie den Kompromiss, bei dem alle gewinnen, die Gegenrede zu seiner Warnung, das Abschleifen könne zum Selbstbetrug werden.
 - [[DenkerVita/Frauke Brosius-Gersdorf|Frauke Brosius-Gersdorf]] — Mit ihm am 14.12.2026 bei *Hart aber fair* eingeladen; beim Verbot fürchtet sie wie er, ein Scheitern stärke die AfD.
+- [[DenkerVita/Michael Roth|Michael Roth]] — Mit Kühnerts Gastbeitrag von 2020 gegen das Schweigen der Linken zum Islamismus eröffnet Jan Schipmann sein Gespräch mit Roth, und Roth nennt Kühnert einen, der nicht im Verdacht stehe, „Parteirechter“ zu sein. Beide kommen vom linken Flügel der SPD, beide verließen 2025 den Bundestag, und beide haben offen über den Preis der Politik gesprochen.
 
 ---
 

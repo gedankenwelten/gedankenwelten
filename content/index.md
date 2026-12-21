@@ -32,6 +32,10 @@ Die Gedankenwelten (luc)
 >
 > Wer Verrohung nur am Täter erklärt, schützt die Strukturen, die sie hervorbringen. Heitmeyer fragt, was Markt, Vereinzelung, Netz und Krisen aus uns machen.
 
+> **21.12.** — [[Zeitgeist/Michael Roth — Verharmlosen Linke Islamismus|Michael Roth — Verharmlosen Linke Islamismus?]]
+>
+> Ein schwuler Christ und Sozialdemokrat fragt seine eigene Familie, warum sie beim Islamismus leiser wird. Seine Antwort: ein alter Denkfehler in neuem Gewand. Was davon trägt, und wo er selbst vereinfacht.
+
 > **21.12.** — [[Zeitgeist/Gregor Gysi — Wie kaputt ist die Politik|Gregor Gysi — Wie kaputt ist die Politik?]]
 >
 > Ein Satz fehlt Gregor Gysi in der Politik: Ich habe es inzwischen eingesehen. Über Wahrheit und Mehrheit, einen anderen Stimmzettel und einen Osten, für dessen Leben sich, so Gysi, 1990 niemand interessierte.
@@ -40,13 +44,13 @@ Die Gedankenwelten (luc)
 >
 > Ob ein Gesetz 20 oder 3 Milliarden kostet, hängt an einer Wette auf den Strompreis und daran, ob man den Nutzen mitzählt. Michael Sterner rechnet nach, und das Parlament setzt sich gegen die Ministerin durch.
 
-> **20.12.** — [[Zeitgeist/Kai Ambos — Gaza, Sudan, Myanmar und der Genozid|Kai Ambos — Gaza, Sudan, Myanmar und der Genozid]]
->
-> Kein Genozid heißt nicht kein Verbrechen: Der Völkerrechtler Kai Ambos über das Myanmar-Urteil, die Absicht eines Staates, den vergessenen Sudan und eine Staatsräson, die Debatten verstummen lässt.
-
-> → *13 weitere in* [[Zeitgeist]]
+> → *14 weitere in* [[Zeitgeist]]
 
 ### Panorama
+
+> **21.12.** — [[Panorama/Wirkt Protest|Wirkt Protest?]]
+>
+> Wer laut wird, wird gehört, aber nicht unbedingt verstanden. Drei offene Fragen dazu, was Protest bewirkt: die Straße, die Störung und die Gewalt, mit dem Stand der Forschung und den Stimmen, die sich daran reiben.
 
 > **21.12.** — [[Panorama/Wer bringt das Falsche in Umlauf|Wer bringt das Falsche in Umlauf?]]
 >
@@ -63,10 +67,6 @@ Die Gedankenwelten (luc)
 > **21.12.** — [[Panorama/Wie kann Demokratie funktionieren|Wie kann Demokratie funktionieren?]]
 >
 > Wer entscheidet — Gewählte, Geloste oder alle? Und was hält die Mehrheit in Schranken? Sieben offene Fragen zur Bauweise der Demokratie, und die Stimmen, die sich an ihnen reiben.
-
-> **20.12.** — [[Panorama/Wie teilt man eine endliche Welt|Wie teilt man eine endliche Welt?]]
->
-> Wer glaubt, es reiche nicht für alle, greift zu. Am Bodensee einigten sich Fischer jedes Jahr neu, beim Ozon die ganze Welt. Offene Fragen dazu, wie man teilt, was nicht mehr wächst.
 
 > → *17 weitere in* [[Panorama]]
 

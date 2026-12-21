@@ -332,6 +332,10 @@ Der Schwesterfilm aus Deutschland, mit jungen Jüdinnen statt Musliminnen. Rina 
 ### → [[Kultur/SRF — Eine syrische Familie kommt an#Raoaa eine Mütze als Zwischenlösung|SRF — Eine syrische Familie kommt an]]
 Elma Softic kennt Frauen, die wegen des Kopftuchs bei der Jobsuche diskriminiert werden. Die Syrerin Raoaa fand mit Tuch keine Stelle und trägt seither eine Mütze, „damit ich weniger Probleme habe“. Für sie hat das Tuch eher mit Gewohnheit und Tradition zu tun, für Yasi mit religiöser Überzeugung.
 
+### → [[Zeitgeist/Michael Roth — Verharmlosen Linke Islamismus#Politisches Christentum, fundamentalistischer Islam|Michael Roth — Verharmlosen Linke Islamismus?]]
+
+Der SPD-Politiker Michael Roth nennt „antimuslimischen Rassismus“ einen Kampfbegriff und gibt zugleich zu, bei diesem Thema halte man vielleicht auch mal die Klappe, um sich einen Shitstorm im eigenen Milieu zu ersparen. Asmaa Dehbi erklärt hier ein Schweigen aus der anderen Richtung: Frauen, die Zwang erlebt haben, fürchten, dass ihre Geschichte gegen alle Musliminnen benutzt wird. „Ich will keine fünfjährigen Mädchen mit Kopftüchern sehen“, sagt Roth; ein Verbot fordert er nicht, anders als Elham Manea, die hier das österreichische Verbot verteidigt.
+
 ---
 
 ## Weiterdenken

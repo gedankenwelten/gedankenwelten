@@ -548,6 +548,9 @@ Humboldt aktualisiert diesen Index automatisch nach jeder Tiefenanalyse.
 ## Gregor Gysi
 **Status:** ✓ Vollanalyse → [[DenkerVita/Gregor Gysi]]
 
+## Michael Roth
+**Status:** ✓ Vollanalyse → [[DenkerVita/Michael Roth]]
+
 ## Götz Aly
 **Status:** ✓ Vollanalyse → [[DenkerVita/Götz Aly]]
 

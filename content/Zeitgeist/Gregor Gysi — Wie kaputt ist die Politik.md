@@ -306,6 +306,10 @@ Gysis erster Schritt ist ein Treffen von CDU, CSU, SPD, Grünen und Linken, sein
 
 Gysi zieht seine rote Linie beim Existenzrecht Israels und hat sie der Partei- und Fraktionsführung genannt. Die Spur fragt, was auf solche Linien folgt. Am 24. November schloss die Berliner Fraktion Vanessa Emde aus, begründet mit dem fehlenden Vertrauensverhältnis; von den vier Schritten, an denen die Spur den Landesverband misst, war Anfang Dezember noch keiner getan. Die Linie ist gezogen, und ob sie hält, zeigt die Zwischenbilanz am 31. März 2027.
 
+### → [[Zeitgeist/Michael Roth — Verharmlosen Linke Islamismus|Michael Roth — Verharmlosen Linke Islamismus?]]
+
+Sechs Tage vor Gysi saß der SPD-Politiker Michael Roth beim selben Fragenden und kritisierte von außen, was Gysi von innen anspricht: den Umgang der Linken mit Islamismus und Antisemitismus. Roth spricht von sehr freundlichen Menschen, die mit einer „Mission“ in Linke, SPD und Grüne eintreten, Namen nennt er nicht; Gysi warnt vor einer Unterwanderung des Berliner Landesverbands, ohne zu sagen, wen er meint. Gleichsetzen sollte man beides darum nicht.
+
 ---
 
 ## Weiterdenken

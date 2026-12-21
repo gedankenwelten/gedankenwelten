@@ -91,6 +91,7 @@ Ateş versteht sich als gläubige Muslimin, die den Islam von innen reformieren 
 - [[DenkerVita/Abdolkarim Soroush|Abdolkarim Soroush]] — Soroush trennt die vollkommene Religion vom religiösen Wissen, das menschlich und fehlbar bleibt. Das ist die Theorie zu dem, was Ateş praktisch zeigen will: Eine Auslegung ist nicht der Islam.
 - [[DenkerVita/Elham Manea|Elham Manea]] — Beide streiten gegen eine Auslegung des Islam, die sich für die einzige hält. Maneas Befund, dass der Islamismus meist ohne Gewalt wirkt, passt zu Ateş' Klage, die Queerfeindlichkeit in den Gemeinden werde „überhaupt nicht ernst genommen“.
 - [[DenkerVita/Duezen Tekkal|Düzen Tekkal]] — Beide kritisieren den Islamismus aus eigener Erfahrung und leben unter Schutz. Tekkal bindet Zugehörigkeit an die Frauenfrage, Ateş an ein religiöses Leben ohne „Geschlechterapartheid“.
+- [[DenkerVita/Michael Roth|Michael Roth]] — Der SPD-Politiker erwartet vom Islam, was das Christentum durchgemacht hat: Kritik aushalten und sich selbst befragen. Ateş arbeitet daran von innen, und ihr Satz, die Queerfeindlichkeit in den eigenen Gemeinden werde „überhaupt nicht ernst genommen“, trifft sich mit dem, was Roth der Linken vorhält.
 
 ---
 

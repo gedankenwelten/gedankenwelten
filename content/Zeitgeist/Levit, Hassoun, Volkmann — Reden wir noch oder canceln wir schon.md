@@ -336,6 +336,10 @@ Ein Beleg für Levits Einwand aus dem Jahr 2021: Die orthodoxe Lehrerin Rina geh
 
 Ai Weiwei erklärt abgesagte Ausstellungen ähnlich wie Levit die Ausladungen nach dem 7. Oktober: Die Häuser hätten nicht seine Stimme gefürchtet, sondern ihr Geschäft. Dazu passt sein Wort von den Menschen, die „feige, ängstlich“ ein persönliches Interesse schützten.
 
+### → [[Zeitgeist/Michael Roth — Verharmlosen Linke Islamismus#Kein Bruch, ein Brandbeschleuniger|Michael Roth — Verharmlosen Linke Islamismus?]]
+
+Ähnlich wie Levit sagt der SPD-Politiker Michael Roth, er habe den Antisemitismus lange nur bei Rechtsextremen und in kleinen Migrantenkreisen gesucht; nach dem 7. Oktober finde er ihn auch in seiner „eigenen linken progressiven Familie“. Zugleich nennt Roth „antimuslimischen Rassismus“ einen Kampfbegriff, und Hassouns Team arbeitet mit genau diesem Begriff gegen Antisemitismus und antimuslimischen Rassismus zugleich. Beide Seiten dieses Abends treffen also Roth.
+
 ---
 
 ## Weiterdenken

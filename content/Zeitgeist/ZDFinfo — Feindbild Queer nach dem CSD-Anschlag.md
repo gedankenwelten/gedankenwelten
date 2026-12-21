@@ -347,6 +347,10 @@ Was der Film für den Queerhass zeigt, behauptet die Anwältin mit Theweleit fü
 
 Die Vorgeschichte: AIDS traf in den Achtzigern eine Szene, die gerade erst aus dem Schatten von § 175 trat, und ein bayerischer Minister forderte, den „Rand“ „auszudünnen“. Der Film endet mit dem CSD 2025 unter Druck, ein Jahr vor dem Anschlag in Berlin.
 
+### → [[Zeitgeist/Michael Roth — Verharmlosen Linke Islamismus#Ein Schutzschirm aus Wörtern|Michael Roth — Verharmlosen Linke Islamismus?]]
+
+Der SPD-Politiker Michael Roth wirft Teilen der Linken vor, nach dem Anschlag auf den CSD das Wort Islamismus gemieden zu haben, und hält einen „Schutzkordon“ über den Islam für das Spiel von Verfassungsfeinden. Was er als Schweigen beschreibt, sprechen in dieser Dokumentation Muslime selbst aus. Die zweite Richtung, aus der queeres Leben angegriffen wird, kommt bei Roth nach unserer Einschätzung fast nur als Folge linken Schweigens vor.
+
 ---
 
 ## Weiterdenken

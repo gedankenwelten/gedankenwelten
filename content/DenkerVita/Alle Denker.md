@@ -946,6 +946,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Raul Krauthausen|Raúl Krauthausen]]** — Rampen allein machen keine Teilhabe: Raúl Krauthausen, Aktivist und Gründer der Sozialhelden, fordert Teilgabe, behinderte Menschen auf der Bühne statt nur im Publikum.
 
+**[[DenkerVita/Michael Roth|Michael Roth]]** — Politik, SPD-Außenpolitiker (MdB 1998–2025, Staatsminister für Europa 2013–2021), der als Linker und gläubiger Protestant den Umgang seiner politischen Familie mit Islamismus und Israel kritisiert und offen über seine Erschöpfung in der Politik schrieb.
+
 **[[DenkerVita/Rainer Rothfuss|Rainer Rothfuß]]** — Politische Geographie, AfD-Bundestagsabgeordneter, der Weltpolitik als Ringen um Eurasien liest und für einen Ausgleich mit Russland wirbt
 
 **[[DenkerVita/Catherine Royle|Catherine Royle]]** — Diplomatie und Sicherheitspolitik, frühere britische Diplomatin und NATO-Beraterin, heute Principal des Somerville College in Oxford, die Außenpolitik als Abwägen von Interessen beschreibt.

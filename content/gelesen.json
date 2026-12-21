@@ -10,8 +10,8 @@
   },
   {
    "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-   "leser": 173,
-   "aufrufe": 207
+   "leser": 175,
+   "aufrufe": 210
   },
   {
    "pfad": "/DenkerVita/Hans-Maggi",
@@ -45,8 +45,8 @@
   },
   {
    "pfad": "/DenkerVita/Manuel-Koschi-Politik",
-   "leser": 32,
-   "aufrufe": 34
+   "leser": 33,
+   "aufrufe": 35
   },
   {
    "pfad": "/Denker/Platon-Das-Höhlengleichnis",
@@ -60,8 +60,8 @@
   },
   {
    "pfad": "/DenkerVita/Kalayo",
-   "leser": 23,
-   "aufrufe": 29
+   "leser": 24,
+   "aufrufe": 30
   },
   {
    "pfad": "/DenkerVita/Jan-Keno-Janssen",
@@ -75,8 +75,8 @@
   },
   {
    "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
-   "leser": 17,
-   "aufrufe": 22
+   "leser": 18,
+   "aufrufe": 24
   },
   {
    "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
@@ -310,18 +310,18 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 73,
-     "aufrufe": 85
+     "leser": 72,
+     "aufrufe": 84
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 48,
-     "aufrufe": 62
+     "leser": 50,
+     "aufrufe": 65
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 36,
-     "aufrufe": 38
+     "leser": 35,
+     "aufrufe": 37
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -330,8 +330,8 @@
     },
     {
      "pfad": "/DenkerVita/Kalayo",
-     "leser": 13,
-     "aufrufe": 13
+     "leser": 14,
+     "aufrufe": 14
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
@@ -345,16 +345,16 @@
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
-     "leser": 10,
-     "aufrufe": 13
-    },
-    {
-     "pfad": "/Denker/Platon-Das-Höhlengleichnis",
-     "leser": 8,
-     "aufrufe": 9
+     "leser": 9,
+     "aufrufe": 12
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
+     "leser": 9,
+     "aufrufe": 10
+    },
+    {
+     "pfad": "/Denker/Platon-Das-Höhlengleichnis",
      "leser": 8,
      "aufrufe": 9
     },
@@ -404,11 +404,6 @@
      "aufrufe": 4
     },
     {
-     "pfad": "/Zeitgeist/Maja-Goepel-Wieso-nur-die-Reichen-reicher-werden",
-     "leser": 4,
-     "aufrufe": 4
-    },
-    {
      "pfad": "/Denker/Rutger-Bregman-Ist-der-Mensch-wirklich-gut",
      "leser": 3,
      "aufrufe": 8
@@ -434,11 +429,6 @@
      "aufrufe": 4
     },
     {
-     "pfad": "/Zeitgeist/Martin-Sonneborn-Endloser-Krieg",
-     "leser": 3,
-     "aufrufe": 4
-    },
-    {
      "pfad": "/Denker/Paul-Klee-Schoepferische-Konfession",
      "leser": 3,
      "aufrufe": 3
@@ -455,6 +445,11 @@
     },
     {
      "pfad": "/DenkerVita/Jan-Keno-Janssen",
+     "leser": 3,
+     "aufrufe": 3
+    },
+    {
+     "pfad": "/Zeitgeist/Maja-Goepel-Wieso-nur-die-Reichen-reicher-werden",
      "leser": 3,
      "aufrufe": 3
     },
@@ -480,6 +475,11 @@
     },
     {
      "pfad": "/Zeitgeist/Markus-Gabriel-Ethischer-Kapitalismus",
+     "leser": 2,
+     "aufrufe": 3
+    },
+    {
+     "pfad": "/Zeitgeist/Martin-Sonneborn-Endloser-Krieg",
      "leser": 2,
      "aufrufe": 3
     },
@@ -620,8 +620,8 @@
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 173,
-     "aufrufe": 207
+     "leser": 175,
+     "aufrufe": 210
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
@@ -655,8 +655,8 @@
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
-     "leser": 32,
-     "aufrufe": 34
+     "leser": 33,
+     "aufrufe": 35
     },
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
@@ -670,8 +670,8 @@
     },
     {
      "pfad": "/DenkerVita/Kalayo",
-     "leser": 23,
-     "aufrufe": 29
+     "leser": 24,
+     "aufrufe": 30
     },
     {
      "pfad": "/DenkerVita/Jan-Keno-Janssen",
@@ -685,8 +685,8 @@
     },
     {
      "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
-     "leser": 17,
-     "aufrufe": 22
+     "leser": 18,
+     "aufrufe": 24
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
@@ -945,8 +945,8 @@
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 173,
-     "aufrufe": 207
+     "leser": 175,
+     "aufrufe": 210
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
@@ -955,8 +955,8 @@
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
-     "leser": 124,
-     "aufrufe": 138
+     "leser": 125,
+     "aufrufe": 139
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
@@ -980,8 +980,8 @@
     },
     {
      "pfad": "/DenkerVita/Kalayo",
-     "leser": 54,
-     "aufrufe": 63
+     "leser": 55,
+     "aufrufe": 64
     },
     {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
@@ -1019,14 +1019,14 @@
      "aufrufe": 33
     },
     {
+     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
+     "leser": 27,
+     "aufrufe": 33
+    },
+    {
      "pfad": "/DenkerVita/Marc-Felix-Serrao",
      "leser": 27,
      "aufrufe": 27
-    },
-    {
-     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
-     "leser": 26,
-     "aufrufe": 31
     },
     {
      "pfad": "/DenkerVita/Valentina-Chiofalo",
@@ -1250,8 +1250,8 @@
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 173,
-     "aufrufe": 207
+     "leser": 175,
+     "aufrufe": 210
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
@@ -1260,8 +1260,8 @@
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
-     "leser": 124,
-     "aufrufe": 138
+     "leser": 125,
+     "aufrufe": 139
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
@@ -1285,8 +1285,8 @@
     },
     {
      "pfad": "/DenkerVita/Kalayo",
-     "leser": 54,
-     "aufrufe": 63
+     "leser": 55,
+     "aufrufe": 64
     },
     {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
@@ -1324,14 +1324,14 @@
      "aufrufe": 33
     },
     {
+     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
+     "leser": 27,
+     "aufrufe": 33
+    },
+    {
      "pfad": "/DenkerVita/Marc-Felix-Serrao",
      "leser": 27,
      "aufrufe": 27
-    },
-    {
-     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
-     "leser": 26,
-     "aufrufe": 31
     },
     {
      "pfad": "/DenkerVita/Valentina-Chiofalo",
@@ -1535,8 +1535,8 @@
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 137,
-     "aufrufe": 137
+     "leser": 139,
+     "aufrufe": 139
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
@@ -1560,8 +1560,8 @@
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
-     "leser": 28,
-     "aufrufe": 28
+     "leser": 29,
+     "aufrufe": 29
     },
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
@@ -1579,6 +1579,11 @@
      "aufrufe": 22
     },
     {
+     "pfad": "/DenkerVita/Kalayo",
+     "leser": 20,
+     "aufrufe": 20
+    },
+    {
      "pfad": "/DenkerVita/Jan-Keno-Janssen",
      "leser": 19,
      "aufrufe": 19
@@ -1589,14 +1594,9 @@
      "aufrufe": 19
     },
     {
-     "pfad": "/DenkerVita/Kalayo",
-     "leser": 19,
-     "aufrufe": 19
-    },
-    {
      "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
-     "leser": 13,
-     "aufrufe": 13
+     "leser": 14,
+     "aufrufe": 14
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",

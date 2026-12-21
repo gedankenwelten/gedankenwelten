@@ -71,6 +71,7 @@ Wir ordnen Dehbi der rassismuskritischen Forschung zu; sie selbst nennt die femi
 - [[DenkerVita/Liya Yu|Liya Yu]] — Dehbi sieht in Ausgrenzung einen Boden, den extremistische Gruppen für ihre Opferideologien nutzen; Yu beschreibt den Mechanismus darunter: Wer weiß, dass er entmenschlicht wird, ist eher bereit zurückzuschlagen.
 - [[DenkerVita/Kimberle Crenshaw|Kimberlé Crenshaw]] — Crenshaw zeigt, dass Diskriminierung an der Kreuzung mehrerer Achsen eine eigene Form annimmt; Dehbis Befund, dass vor allem Frauen mit Kopftuch getroffen werden, liegt an einer solchen Kreuzung von Geschlecht und Religion.
 - [[DenkerVita/Gilda Sahebi|Gilda Sahebi]] — Beide lesen Rassismus als strukturell statt als Summe von Einzelfällen, und Sahebis These, dass Erzählungen Fakten schlagen, beschreibt die Debatte, die Dehbi fürchtet: Eine einzelne Geschichte wird zum „Beweis“ für eine Erzählung über alle.
+- [[DenkerVita/Michael Roth|Michael Roth]] — Den Begriff „antimuslimischer Rassismus“, den Dehbi für genauer hält als „Islamophobie“, nennt der SPD-Politiker einen Kampfbegriff. Zugleich sagt Roth, Menschen, die ständig hörten, sie gehörten nicht hierher, blieben davon nicht unberührt; das berührt, so unsere Lesart, Dehbis Satz von Radikalisierung und Diskriminierung als zwei Seiten einer Medaille.
 
 ## Gedankenwelten-Notes
 

@@ -365,6 +365,10 @@ Raphael nennt Putin den „rüdesten Vertreter“ einer Rede, die westliche Bele
 
 Am selben Tag, aus der Gegenrichtung. Graneß stellt relationale Ontologien aus Afrika, den Amerikas und der Māori-Philosophie neben die europäische Substanzontologie: Ein Mensch ist ein Mensch durch andere Menschen. Zachariah will Menschenrechte für Menschen, „die abstrakt sind“, und fürchtet eine Gemeinschaft, zu der man gehört, ob man will oder nicht. Zugehörigkeit als Beziehung statt als Wesen ist eine mögliche Antwort auf seine Frage, so unsere Einordnung; ob sie ihm genügt, bleibt offen.
 
+### → [[Zeitgeist/Michael Roth — Verharmlosen Linke Islamismus#Der Hauptwiderspruch kehrt zurück|Michael Roth — Verharmlosen Linke Islamismus?]]
+
+Der SPD-Politiker Michael Roth nennt bei Jan Schipmann eine „vulgäre“ Ideologie aus Identitätsdenken und Postkolonialismus, die Menschen nur noch als Unterdrücker und Unterdrückte sehe. Das ist Zachariahs Passwortsystem aus der Sicht eines Parteipolitikers. Und Roth stellt ins Zentrum, was Raphael im Buch vermisst: den religiösen Fundamentalismus. Die Gegenrede dieser Note gilt nach unserer Einordnung auch ihm; er spricht über einen Gebrauch der Theorie, nicht über ihre Texte.
+
 ---
 
 ## Weiterdenken

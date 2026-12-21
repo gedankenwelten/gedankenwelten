@@ -7,6 +7,18 @@ tags:
 ---
 
 
+## Michael Roth — Verharmlosen Linke Islamismus?
+
+| | |
+|---|---|
+| **Video** | [Verharmlosen Linke Islamismus? Mit Michael Roth](https://www.youtube.com/watch?v=gurV0jAy0D4) (BENGALOS IM BUNDESTAG, Jan Schipmann, 07.12.2026, 56 Min.) |
+| **Kühnert 2020** | [Spiegel, 21.10.2020](https://www.spiegel.de/politik/deutschland/kevin-kuehnert-ueber-islamismus-die-politische-linke-sollte-ihr-schweigen-beenden-a-5133948b-bac7-490a-a56a-a42d87a62532) |
+| **Synagoge Köln** | [Generalbundesanwalt, 26.11.2026](https://www.generalbundesanwalt.de/SharedDocs/Pressemitteilungen/DE/2026/Pressemitteilung-vom-26-11-2026-2.html) |
+| **Forschung** | [Alizade, Dancygier & Homola 2026](https://doi.org/10.1017/9781009633659) · [Decker, Heinke & Brähler 2025](https://doi.org/10.1007/s41682-025-00222-w) · [Öztürk & Pickel 2024](https://doi.org/10.1007/s41682-024-00183-6) · [Koos u. a. 2026](https://doi.org/10.1177/00207152261436741) · [Muñoz & Anduiza 2019](https://doi.org/10.1177/0022343318820575) |
+| **Notiz** | [[Zeitgeist/Michael Roth — Verharmlosen Linke Islamismus\|Michael Roth — Verharmlosen Linke Islamismus?]] |
+| **DenkerVita** | [[DenkerVita/Michael Roth\|Michael Roth]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Roth_Islamismus_Linke_Bengalos_Transkript.txt` · `…_Sprecher.txt` |
+
 ## Gregor Gysi — Wie kaputt ist die Politik?
 
 | | |

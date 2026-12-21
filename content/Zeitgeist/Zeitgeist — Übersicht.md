@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*432 Notes — automatisch generiert · nach Thema sortiert*
+*433 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -500,6 +500,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Heinz Bude — Boomer-Soziologie|Heinz Bude — Brauchen wir eine Boomer-Soziologie?]] — Die Boomer wuchsen im Nachbeben des Weltkriegs auf, bei Eltern, die beschwiegen, was man voneinander wusste. Heinz Bude, selbst Boomer, über die Erfahrungen und Zäsuren seiner Generation.
 - [[Zeitgeist/Mark Benecke — Umwelt-Messungen Sommer 2026|Mark Benecke — Die neuen Umwelt-Messungen für Sommer 2026]] — Auf einem Berliner Friedhof fand Mark Benecke nur noch einen einzigen Käfer. Er zeigt, dass die Erwärmung seit 1975 vorausberechnet war – und was geschieht, wenn Messdaten unbequem werden.
 - [[Zeitgeist/Mark Benecke — Zu Besuch in der Drogenhilfe Halle|Mark Benecke — Zu Besuch in der Drogenhilfe Halle]] — Spritzentausch eins zu eins, ein Streetworker für eine ganze Großstadt: wie Schadensminderung aussieht, wenn das Geld jedes Jahr neu erkämpft werden muss.
+- [[Zeitgeist/Michael Roth — Verharmlosen Linke Islamismus|Michael Roth — Verharmlosen Linke Islamismus?]] — Ein schwuler Christ und Sozialdemokrat fragt seine eigene Familie, warum sie beim Islamismus leiser wird. Seine Antwort: ein alter Denkfehler in neuem Gewand. Was davon trägt, und wo er selbst vereinfacht.
 - [[Zeitgeist/MONITOR — Atomkraft-Comeback und die Mini-Reaktoren|MONITOR — Atomkraft-Comeback? Was hinter den neuen Mini-Reaktoren steckt]] — Die Mini-Reaktoren versprechen, was die großen schon einmal versprachen. MONITOR legt Hamm-Uentrop und Hinkley Point neben das Serienargument und fragt, wer am Ende zahlt.
 - [[Zeitgeist/NDR Story — Richter und Taeter, Wiedersehen auf St. Pauli|NDR Story — Richter und Täter, Wiedersehen auf St. Pauli]] — Ein Jugendrichter im Ruhestand sucht die auf, die er als Kinder verurteilt hat, und fragt sie, ob er ihnen Unrecht getan hat. Eine Reportage über Strafe, die helfen soll, und über einen Richter, der selbst einmal auf der anderen Seite stand.
 - [[Zeitgeist/Presseclub — Reiches Energiewende|Presseclub — Reiches Energiewende: Rolle rückwärts oder wirtschaftlich vernünftig?]] — Solarförderung kappen, Gaskraftwerke bauen, das Netz bestimmt das Tempo: Der Presseclub streitet, ob Katharina Reiches Energiepolitik eine Rolle rückwärts ist oder ökonomisch vernünftig.
