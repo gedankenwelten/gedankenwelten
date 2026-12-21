@@ -100,7 +100,7 @@ Ruanda ist der zweite Fall, an dem sich die Wirkung eines Hetzsenders messen lä
 - **[[Götz Aly — Wie konnte das geschehen#Der Kochtopf und die Goethe-Ausgabe|Götz Aly]]:** Hunderttausende Hamburger ersteigerten Hausrat „aus nichtarischem Besitz“, und wer einmal genommen hat, wünscht sich die Besitzer nicht zurück.
 - **[[Liya Yu — Dehumanisierung und Rehumanisierung#Wenn der Mensch zum Stuhl wird|Liya Yu]]:** Beim Entmenschlichen schaltet das Gehirn die Region ab, mit der es andere als Menschen versteht; die stille Folge, Vernachlässigung, hält sie für gefährlicher als offene Aggression.
 - **[[Dietrich Bonhoeffer — Theorie der Dummheit#2. Dummheit als soziales Phänomen — das eigentliche Zentrum|Dietrich Bonhoeffer]]:** „Die Macht der einen braucht die Dummheit der anderen“ — Urteilsverzicht ist ein Zustand, in den Macht die Menschen versetzt.
-- **[[Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft#Der Begriff Durchrohung vs. Verrohung|Wilhelm Heitmeyer]]:** Wer alles psychologisiert, schützt die Strukturen, die Brutalität möglich machen oder verlangen — ohne dass die Täter darum aufhören, verantwortlich zu sein.
+- **[[Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft#Der Begriff Durchrohung vs. Verrohung|Wilhelm Heitmeyer]]:** Wer alles psychologisiert, schützt die Strukturen, die Brutalität möglich machen oder sogar stimulieren — ohne dass die Täter darum aufhören, verantwortlich zu sein.
 
 <details><summary>Weitere Stimmen (14)</summary>
 

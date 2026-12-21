@@ -132,7 +132,7 @@ Die Täterforschung beginnt mit Arendts Eichmann und arbeitet sich an ihr ab. Wo
 
 ### → [[DenkerVita/Wilhelm Heitmeyer|Wilhelm Heitmeyer]]
 
-Welzer fragt, welche Deutungsrahmen das Töten zur Arbeit machten; Heitmeyer fragt mit der Durchrohung nach den Strukturen, die Rohheit heute ermöglichen oder verlangen, von Jobcentern bis zu Plattformen. Beide wenden sich gegen die Erklärung aus dem Charakter des einzelnen Täters.
+Welzer fragt, welche Deutungsrahmen das Töten zur Arbeit machten; Heitmeyer fragt mit der Durchrohung nach den Strukturen, die Rohheit heute ermöglichen oder sogar stimulieren, von Jobcentern bis zu Plattformen. Beide wenden sich gegen die Erklärung aus dem Charakter des einzelnen Täters.
 - [[DenkerVita/Alice Bota|Alice Bota]] — glaubt an den Impuls, die Familiengeschichte zu kennen, auch wenn die Großeltern Täter waren.
 - [[DenkerVita/Shida Bazyar|Shida Bazyar]] — Erzählt in *Die Lücken* an einer Mitläuferin, wie eine Familie ihre Geschichte umbaut, bis nach drei Generationen Widerstand daraus geworden ist. Wo Welzer den Referenzrahmen der Täter untersucht, besteht sie bei ihren Figuren auf der Entscheidung.
 
