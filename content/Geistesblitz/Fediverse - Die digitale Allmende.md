@@ -250,7 +250,7 @@ Beide Notes analysieren dasselbe Systemversagen auf komplementären Ebenen: Andr
 
 ### → [[Annette Kehnel — Vom Mittelalter für die Zukunft lernen]]
 
-Kehnel liefert die historische Tiefendimension dieser Note: Ihr Bodensee-Beispiel zeigt, dass Allmenden unter richtigen institutionellen Bedingungen 500 Jahre ohne Übernutzung funktionieren — und widerlegt damit Hardins „Tragödie der Allmende", die unausgesprochen hinter jedem Fediverse-Skeptizismus steckt. Wähners „originäre Instabilität" ist das Hardin-Problem digital wiederholt; Ostroms Lösung (klare Grenzen, Regeln, Sanktionen, lokale Selbstverwaltung) korrespondiert mit Wähners zivilgesellschaftlicher Trägerschaft. Bemerkenswert die Spannung: Ostroms Modell setzt *geschlossene* Grenzen voraus — das Fediverse hat per Design *offene*.
+Kehnel liefert die historische Tiefendimension dieser Note: Ihr Bodensee-Beispiel zeigt eine Allmende, die mit Regeln und Obrigkeiten über Jahrhunderte hielt. Hardins Weide war dagegen offen für alle, und das ist das Netz auch. Wähners „originäre Instabilität" ist das Hardin-Problem digital wiederholt; Ostroms Lösung (klare Grenzen, Regeln, Sanktionen, lokale Selbstverwaltung) korrespondiert mit Wähners zivilgesellschaftlicher Trägerschaft. Bemerkenswert die Spannung: Ostroms Modell setzt *geschlossene* Grenzen voraus — das Fediverse hat per Design *offene*.
 
 ### → [[Panorama/Demokratische Wertschoepfung|Panorama — Demokratische Wertschöpfung]]
 
