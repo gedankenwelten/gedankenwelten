@@ -1,7 +1,7 @@
 ---
 date: 2026-03-31
 title: "Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft"
-aktualisiert: 2026-10-28
+aktualisiert: 2026-12-21
 description: "Wer Verrohung nur am Täter erklärt, schützt die Strukturen, die sie hervorbringen. Heitmeyer fragt, was Markt, Vereinzelung, Netz und Krisen aus uns machen."
 raetsel: "Beim Braten fiel der Satz. Alle kauten weiter. Es ging ja ums Erbe."
 tags:
@@ -34,7 +34,7 @@ aliases:
 </details>
 
 > [!abstract] Worum es geht
-> Wer Verrohung nur am Täter erklärt, schützt die Strukturen, die sie hervorbringen. Heitmeyer setzt dagegen einen neuen Begriff, die *Durchrohung*: einen Prozess, der durch Familie, Betrieb, Bahnsteig, Schule und Parlament zieht, gespeist von Markt, Vereinzelung, Netz und Krisen. Er legt Zahlen aus siebzehn Bereichen vor, wehrt die beruhigende Erklärung ab, es werde heute nur mehr angezeigt, und endet bei einer Frage, die niemanden auslässt: ob wir am eigenen Tisch widersprechen, wenn dort ein Spruch fällt.
+> Wer Verrohung nur am Täter erklärt, schützt die Strukturen, die sie hervorbringen. Heitmeyer setzt dagegen einen neuen Begriff, die *Durchrohung*: einen Prozess, der durch Familie, Betrieb, Bahnsteig, Schule und Parlament zieht, gespeist von Markt, Vereinzelung, Netz und Krisen. Er hat siebzehn Bereiche nach Daten durchsucht, zeigt einige davon, wehrt die beruhigende Erklärung ab, es werde heute nur mehr angezeigt, und endet bei einer Frage, die niemanden auslässt: ob wir am eigenen Tisch widersprechen, wenn dort ein Spruch fällt.
 
 Quelle: [Die Durchrohung der Gesellschaft — Vortrag von Wilhelm Heitmeyer](https://www.youtube.com/watch?v=XGMlZmBjrlM), Stiftung Demokratie Saarland in Kooperation mit Gegen Vergessen – Für Demokratie e.V., Saarbrücken, 16. März 2026
 
@@ -59,7 +59,7 @@ Heitmeyer führt bewusst einen neuen Begriff ein:
 
 **Verrohung** beschreibt auffälliges Verhalten einzelner Personen — Demütigung, Hass, Gewalt. Der soziologische und mediale Blick richtet sich auf den Täter und seinen Charakter.
 
-**Durchrohung** meint etwas anderes: einen gesellschaftlichen **Prozess**, der durch alle Räume hindurchgeht und in dem Strukturen selbst brutalisierendes Verhalten ermöglichen, stimulieren oder sogar einfordern.
+**Durchrohung** meint etwas anderes: einen gesellschaftlichen **Prozess**, der durch alle Räume hindurchgeht und in dem Strukturen selbst brutalisierendes Verhalten ermöglichen oder sogar stimulieren.
 
 > *„Gelegentlich muss man für bestimmte Sichtweisen auch andere Begriffe einführen, damit die Aufmerksamkeit möglicherweise etwas anders gelenkt wird."* [▶ 3:50](https://www.youtube.com/watch?v=XGMlZmBjrlM&t=230)
 
@@ -114,7 +114,7 @@ Wo eine solche Erwartung enttäuscht wird, sitzt der Auslöser. Heitmeyer sagt e
 Ein Prozess lässt sich nicht an einem einzelnen Ereignis zeigen, nur an Daten über lange Zeiträume [▶ 11:38](https://www.youtube.com/watch?v=XGMlZmBjrlM&t=698). Heitmeyer mahnt selbst zur Vorsicht mit der Kriminalstatistik, die Tatverdächtige zählt und keine Verurteilten. Dann zeigt er Beispiele:
 
 - **Messerangriffe:** die Zahl der Schwerverletzten aus dem TraumaRegister der Deutschen Gesellschaft für Unfallchirurgie. Das sei „kein Wahrnehmungsproblem", sondern ein faktisches [▶ 21:41](https://www.youtube.com/watch?v=XGMlZmBjrlM&t=1301).
-- **Häusliche Gewalt:** steigende Zahlen über die Jahre.
+- **Häusliche Gewalt:** steigende Zahlen über die Jahre *(zum Teil mehr Anzeigen, zum Teil wohl mehr Taten, schätzt das BKA → [[#Was seither geschah|Was seither geschah]])*.
 - **Angriffe auf Polizisten:** gestiegen in den letzten zehn Jahren. Hier bremst er selbst: Die Polizei bestimmt ihren Gewaltbegriff selbst, und inzwischen fallen auch Widerstandshandlungen darunter, etwa wenn sich jemand an ein Geländer klammert [▶ 23:16](https://www.youtube.com/watch?v=XGMlZmBjrlM&t=1396).
 - **Rettungsdienst:** +6,8 % Angriffe *(2024 gegenüber dem Vorjahr konstant → [[#Faktencheck|Faktencheck]])*; Feuerwehr und Bahn ebenfalls steigend.
 - **Obdachlose als Opfer:** 602 (2011) → 2.194 (2024) *(Zählweise 2014 geändert → [[#Faktencheck|Faktencheck]])*, obwohl gerade sie kaum anzeigen. Sie misstrauen Polizei und Behörden und fürchten Rache [▶ 24:47](https://www.youtube.com/watch?v=XGMlZmBjrlM&t=1487).
@@ -135,7 +135,7 @@ Heitmeyer hat „große Zweifel":
 
 > *„… weil sie an vielen Stellen in einer Art von Beruhigungsformeln dann einmündet."* [▶ 13:08](https://www.youtube.com/watch?v=XGMlZmBjrlM&t=788)
 
-Er hält zwei Dinge dagegen. Die Anzeigebereitschaft ist vielerorts niedrig, bei Lehrkräften etwa, weil sie an der Verfolgung durch die Staatsanwaltschaften zweifeln. Und eine jüngst veröffentlichte **Dunkelfeldstudie** (Befragung statt Anzeigen) mit 15.000 Befragten ergab: Bis zu 80 % hatten negative Erfahrungen gemacht *(die 80 % stehen in der Studie nicht → [[#Faktencheck|Faktencheck]])*, nur 3 % brachten sie zur Anzeige [▶ 30:20](https://www.youtube.com/watch?v=XGMlZmBjrlM&t=1820). Für Heitmeyer ist die Zunahme damit nicht durch Anzeigeverhalten erzeugt *(eine Einmalbefragung, sie zeigt keinen Trend → [[#Faktencheck|Faktencheck]])*.
+Er hält zwei Dinge dagegen. Die Anzeigebereitschaft ist vielerorts niedrig, bei Lehrkräften etwa, weil sie an der Verfolgung durch die Staatsanwaltschaften zweifeln. Und eine jüngst veröffentlichte **Dunkelfeldstudie** (Befragung statt Anzeigen) mit 15.000 Befragten ergab: Bis zu 80 % hatten negative Erfahrungen gemacht *(die 80 % stehen in der Studie nicht, die 3 % gelten nur für sexuelle Übergriffe gegen Frauen → [[#Faktencheck|Faktencheck]])*, nur 3 % brachten sie zur Anzeige [▶ 30:20](https://www.youtube.com/watch?v=XGMlZmBjrlM&t=1820). Für Heitmeyer ist die Zunahme damit nicht durch Anzeigeverhalten erzeugt *(eine Einmalbefragung, sie zeigt keinen Trend → [[#Faktencheck|Faktencheck]])*.
 
 > [!question] Weitergedacht
 > Heitmeyer nennt die Sensibilisierungsthese eine Beruhigungsformel. Könnte man die Durchrohungsthese dann nicht ebenso eine Beunruhigungsformel nennen, die zu jeder steigenden Kurve passt? *Welche Kurve müsste er sehen, um seine These aufzugeben?*
@@ -152,7 +152,7 @@ Problem: Wenn sich seine Prinzipien — Nützlichkeit, Verwertbarkeit, Effizienz
 
 Die Folge sieht er an der Empathie, die zum zivilen Umgang „notwendigerweise" gehört. Eine Metaanalyse über dreißig Jahre, gemessen an US-College-Studierenden, fand: Die affektive Empathie, das Einfühlen, sank um **48 %**, die kognitive, das Verstehenwollen, um 34 %, am stärksten nach dem Jahr 2000 [▶ 38:48](https://www.youtube.com/watch?v=XGMlZmBjrlM&t=2328) *(seit 2009 steigt sie wieder → [[#Faktencheck|Faktencheck]])*.
 
-Über die Ursachen, sagt Heitmeyer, sind die Forscher nicht einig, „im Wissenschaftsbereich gehört das dazu" [▶ 39:34](https://www.youtube.com/watch?v=XGMlZmBjrlM&t=2374). Genannt werden vor allem drei: die exzessive Nutzung digitaler Netze, die Ausbreitung des Kapitalismus *(den nennt die Studie nicht → [[#Faktencheck|Faktencheck]])* und die Auflösung kohäsiver Milieus, in denen man sich noch von Angesicht zu Angesicht begegnete und die darum bremsten.
+Über die Ursachen, sagt Heitmeyer, sind die Forscher nicht einig, „im Wissenschaftsbereich gehört das dazu" [▶ 39:34](https://www.youtube.com/watch?v=XGMlZmBjrlM&t=2374). Genannt werden vor allem drei: die exzessive Nutzung digitaler Netze, die Ausbreitung des Kapitalismus *(den nennt die Studie nicht → [[#Faktencheck|Faktencheck]])* und die Auflösung kohäsiver Milieus, in denen man sich noch von Angesicht zu Angesicht begegnete und die darum möglicherweise bremsten.
 
 Dazu kommt eine Wende Ende der Neunzigerjahre: Im Zuge neoliberaler Wirtschaftspolitik entstand für Heitmeyer ein *autoritärer Kapitalismus*, der selbst entscheiden konnte, was, wo und nach welchen Standards er produziert. Die Nationalstaaten hatten „entweder keinen Willen oder schon keine Kraft mehr", gegen die steigende Ungleichheit vorzugehen [▶ 41:51](https://www.youtube.com/watch?v=XGMlZmBjrlM&t=2511). Eine britische Vergleichsstudie zeigt: **Je größer die soziale Ungleichheit, desto höher die Gewaltraten** *(der Zusammenhang ist belegt, die Ursache umstritten → [[#Faktencheck|Faktencheck]])*. Verglichen wurden nicht Einzelpersonen, sondern Gesellschaften.
 
@@ -223,7 +223,7 @@ Definition einer Krise bei Heitmeyer: Zwei Kriterien:
 1. Die politischen Routinen und Instrumente zur Bewältigung funktionieren nicht mehr — zumindest nicht schnell und nicht kostenlos
 2. Die Zustände **vor** der Krise, in denen man sich sicher fühlte, sind nicht mehr herstellbar
 
-Das Ergebnis: **Kontrollverlust** — der Verlust von Selbstwirksamkeit in der eigenen Lebensbiographie [▶ 67:02](https://www.youtube.com/watch?v=XGMlZmBjrlM&t=4022). Und als Reaktion: aggressive Durchsetzung. Hier schließt sich der Kreis zur Kernformel: Die Strukturen haben die Lage mitgeschaffen, und gegen sie werden negative Emotionen mit Machtansprüchen aktiviert, im öffentlichen wie im privaten Raum.
+Das Ergebnis: **Kontrollverlust** — der Verlust von Selbstwirksamkeit in der eigenen Lebensbiographie [▶ 67:02](https://www.youtube.com/watch?v=XGMlZmBjrlM&t=4022). So erlebten es Teile der Bevölkerung, sagt er, und viele reagierten mit aggressiver Durchsetzung. Hier schließt sich der Kreis zur Kernformel: Die Strukturen haben die Lage mitgeschaffen, und gegen sie werden negative Emotionen mit Machtansprüchen aktiviert, im öffentlichen wie im privaten Raum.
 
 ---
 
@@ -257,15 +257,15 @@ Das Klima der Verrohung „wird ja auch unten erzeugt, also bei uns" [▶ 77:32]
 
 > *„Bei Großdemonstrationen, die unbedingt wichtig sind, tragen wir in Westdeutschland bisher überhaupt keine sozialen Kosten. In Ostdeutschland ist das schon anders, aber in den nahen sozialen Bezugsgruppen … können harte soziale Kosten des Ausschlusses mitgeliefert werden."* [▶ 79:04](https://www.youtube.com/watch?v=XGMlZmBjrlM&t=4744)
 
-Die entscheidende Frage: Bin ich **konfliktfähig** genug, dort die Stimme zu erheben? Oder schweige ich in der Verwandtschaft, weil ich noch etwas erben möchte, und im Freundeskreis, weil ich gern mit ihnen koche und esse und nicht ausgeschlossen werden will?
+Die entscheidende Frage: Bin ich **konfliktfähig** genug, dort die Stimme zu erheben? Oder schweige ich in der Verwandtschaft, weil ich vielleicht noch etwas erben möchte, und im Freundeskreis, weil ich gern mit ihnen koche und esse und nicht ausgeschlossen werden will?
 
 > *„Ich habe leider die Befürchtung, und ich rede gar nicht von Ihnen oder so, ich rede von mir, dass wir einfach zu harmoniesüchtig sind."* [▶ 79:50](https://www.youtube.com/watch?v=XGMlZmBjrlM&t=4790)
 
 ### Musik, Justiz und das Lernen am Erfolg
 
-Ein ehemaliger Lehrer aus dem rheinland-pfälzischen Schuldienst, Christian Jenal, erzählt von dreißig Jahren Briefen und Strafanzeigen gegen Bands wie Cannibal Corpse, deren Texte sexualisierte Gewalt feiern und die heute in großen Hallen auftreten. Alles sei eingestellt worden. Er fragt, welche Hoffnung Heitmeyer in die Justiz setze.
+Ein ehemaliger Lehrer aus dem rheinland-pfälzischen Schuldienst, Christian Jenal, erzählt von dreißig Jahren Briefen und Strafanzeigen gegen Bands wie Cannibal Corpse, deren Texte sexualisierte Gewalt feiern und die heute in großen Hallen auftreten. Er könne Beispiele nennen, „eingestellt, eingestellt, eingestellt“. Er fragt, welche Hoffnung Heitmeyer in die Justiz setze.
 
-Heitmeyer nennt es eine „100.000-Dollar-Frage". Die Politik rufe bei solchen Ereignissen ritualisiert nach Strafverschärfung, doch die sei *„völlig nutzlos, wenn ich gleichzeitig die Anwendung der bestehenden Gesetze schon ausbleibt"* [▶ 85:24](https://www.youtube.com/watch?v=XGMlZmBjrlM&t=5124). Staatsanwaltschaften und Gerichte seien so schlecht ausgestattet, dass sie nicht hinterherkommen. Und wer weiß, dass nichts folgt, lernt daraus, „lernpsychologisch gesehen Lernen am Erfolg". Auch das ist Struktur und Verhalten. Zuversicht kann er an dieser Stelle nicht bieten [▶ 86:56](https://www.youtube.com/watch?v=XGMlZmBjrlM&t=5216).
+Heitmeyer nennt es eine „100.000-Dollar-Frage". Die Politik rufe bei solchen Ereignissen ritualisiert nach Strafverschärfung, doch die sei *„völlig nutzlos, wenn ich gleichzeitig die Anwendung der bestehenden Gesetze schon ausbleibt"* [▶ 85:24](https://www.youtube.com/watch?v=XGMlZmBjrlM&t=5124). Staatsanwaltschaften und Gerichte seien so schlecht ausgestattet, dass sie nicht hinterherkommen. Verfahren würden aus verschiedenen Gründen eingestellt, an vielen Stellen aber wegen Überlastung. Und wer weiß, dass nichts folgt, lernt daraus, „lernpsychologisch gesehen Lernen am Erfolg". Auch das ist Struktur und Verhalten. Zuversicht kann er an dieser Stelle nicht bieten [▶ 86:56](https://www.youtube.com/watch?v=XGMlZmBjrlM&t=5216).
 
 ### Was versagt hat — und warum Belehrung nicht hilft
 
@@ -273,7 +273,7 @@ Welches Regulativ hat versagt, Medien, Politik, Recht? Heitmeyer verweigert die 
 
 > *„Belehrung kommt gegen Erfahrung nicht an."* [▶ 90:00](https://www.youtube.com/watch?v=XGMlZmBjrlM&t=5400)
 
-Es komme darauf an, welche Erfahrungen Kinder in der Schule und im Netz machen. Schule sei organisiert, „Schwächen zu suchen, statt nach Stärken zu fahnden". Und Kinder wollen dazugehören. Wenn in der Clique Gewalt das Kriterium der Zugehörigkeit ist, geht etwas schief:
+Es komme darauf an, welche Erfahrungen Kinder in der Schule und im Netz machen. Er habe die Befürchtung, sagt Heitmeyer, dass Schule danach organisiert sei, „Schwächen zu suchen, statt nach Stärken zu fahnden". Und Kinder wollen dazugehören. Wenn in der Clique Gewalt das Kriterium der Zugehörigkeit ist, geht etwas schief:
 
 > *„Denn niemand kann auf Dauer ohne Anerkennung leben. Und dann ist Gewalt eine exzellente Quelle für Anerkennung. Da weiß ich nämlich dann, wer hinter mir steht."* [▶ 93:06](https://www.youtube.com/watch?v=XGMlZmBjrlM&t=5586)
 
@@ -334,13 +334,21 @@ Am Ende bleibt Heitmeyers Frage offener, als sein Satz klingt. Dass Gewalt Anerk
 
 ## Was seither geschah
 
+*Stand: 21.12.2026*
+
+**Die ersten Kritiken sind da, überwiegend mit Lob.** In der taz sieht Renate Kraft das große Verdienst des Buches in der „Gesamtschau auf die Verflechtung von Gewalt in die Strukturen von Ökonomie und Gesellschaft“. Offen bleibe, ob und wie sich Zusammenhalt „gegen die diagnostizierte Übermacht kapitalistischer Strukturen wiederherstellen ließe“; für eine „Entrohung“ schickt sie ihre Leser zu einer anderen Studie, *Einsamkeit und Ressentiment* der Hamburger Forschungsgruppe um Berthold Vogel ([taz, 18.12.2026](https://taz.de/Gewalt-in-der-Gesellschaft/!6236138/)). Das Portal Endstation Rechts schreibt, die Daten veranschaulichten das Gemeinte „in mitunter beklemmender Weise“, die „Durchkapitalisierung“ dürfte aber „all dies nicht allein erklären“ (undatierte Sammelrezension, [Neuerscheinungen 04/26](https://www.endstation-rechts.de/news/neuerscheinungen-zum-rechtsextremismus-0426)). Norbert Copray schreibt im Publik-Forum ohne Vorbehalt von einer „Glanzleistung der Forschung“ ([14.12.2026](https://www.publik-forum.de/rezensionen/machtfragen-marktchaos-und-ein-anderer-jesus?idw=7335)). Den Haupteinwand, ob mehr geschlagen oder mehr angezeigt wird, stellt keine der drei Kritiken.
+
+**Die offenen Zahlen bleiben offen.** Das Buch selbst haben wir nicht gelesen. Zu den vier Stellen, die wir im Oktober offen ließen (siehe unten), sagen auch die Kritiken nichts. Die Urteile im Faktencheck bleiben darum, wie sie waren.
+
+**Bei der häuslichen Gewalt stellt das BKA die Streitfrage selbst.** Für 2025 zählt das Bundeslagebild 280.129 Opfer, 2,8 % mehr als 2024 und ein neuer Höchststand; 292 Menschen starben, sechs mehr als im Jahr davor. Das geschah in einem Jahr, in dem die Gewaltkriminalität insgesamt zurückging ([BKA, 24.11.2026](https://www.presseportal.de/blaulicht/pm/7/6396870)). Mit den Jahren vor 2024 lassen sich die Zahlen nur eingeschränkt vergleichen, weil seither mehr Delikte mitgezählt werden. Dann fragt der Bericht, was auch dieser Note keine Ruhe lässt: „Haben Fälle der Häuslichen Gewalt zugenommen oder werden sie häufiger angezeigt?“ Die Antwort lautet, man könne davon ausgehen, „dass beide Effekte eine Rolle spielen“. Kampagnen und Hilfsangebote haben die Menschen aufmerksamer gemacht, vielleicht auch die Polizei. Zugleich sei es plausibel, dass es wirklich mehr Taten gibt, weil Arbeitslosigkeit, Geldsorgen und enger Wohnraum die Gewalt fördern können ([Bundeslagebild Häusliche Gewalt 2025, S. 18](https://www.bka.de/SharedDocs/Downloads/DE/Publikationen/JahresberichteUndLagebilder/HaeuslicheGewalt/HaeuslicheGewalt2025.pdf?__blob=publicationFile&v=3)). Das ist eine Einschätzung, gemessen hat das BKA die Anteile nicht. Dass Lebensumstände Gewalt fördern, passt zu Heitmeyers Blick auf die Strukturen, so unsere Einordnung. Die Sensibilisierung, die er für eine Beruhigungsformel hält, rechnet das BKA dagegen mit ein. Für die Körperverletzung zeigt die Dunkelfeldbefragung etwas anderes, dort erklärt das Anzeigen den Anstieg nicht (→ [[#Verrohen wir, oder zählen wir nur genauer?|Nachbesprechung]]).
+
+Das Lagebild zur Gewalt gegen Polizei und Einsatzkräfte für 2025 fehlt noch; das vorige erschien am 29. Dezember 2025 ([BKA](https://www.bka.de/DE/Presse/Listenseite_Pressemitteilungen/2025/Presse2025/251229_PM_BLB_GewaltggPVB2024.html)).
+
 *Stand: 28.10.2026*
 
 **Das Buch ist da.** Am 27. Oktober ist *Die Durchrohung der Gesellschaft* erschienen, 349 Seiten, das Vorwort ist datiert „Bielefeld, im Juli 2026“ ([Suhrkamp](https://www.suhrkamp.de/buch/wilhelm-heitmeyer-die-durchrohung-der-gesellschaft-t-9783518127933)). Es setzt anders ein als der Vortrag. Am Anfang stehen die Berufe, die die Rohheit abbekommen: Bürgermeisterinnen, Feuerwehrleute, Gerichtsvollzieher, Jobcenter-Personal, Schiedsrichter. Das Inhaltsverzeichnis der [Leseprobe](https://res.cloudinary.com/suhrkamp/images/q_auto/v1792628887/168497/die-durchrohung-der-gesellschaft_9783518127933_leseprobe.pdf) zeigt drei Teile, das Konzept, die Räume einzeln (Rettungskräfte, Wohnungslose, Lehrkräfte, Kirchen, Partnerschaften, sexualisierte Gewalt gegen junge Menschen) und ein Fazit. Ob das Buch die Stellen belegt, die im Vortrag offen blieben, die „+6,8 %“ beim Rettungsdienst, die 602 Obdachlosen von 2011, die „bis zu 80 %“ der Dunkelfeldstudie und den Autor des Satzes über die Wut als Treibsatz, sagen die zwanzig Seiten der Leseprobe nicht. Das zeigt erst das Buch selbst, in den Kapiteln ab Seite 162 und im Literaturverzeichnis. Rezensionen gab es am Tag nach dem Erscheinen noch keine ([perlentaucher](https://www.perlentaucher.de/autor/wilhelm-heitmeyer.html)).
 
 **Die Kurven haben sich weiterbewegt, nicht alle in seine Richtung.** Die Polizeiliche Kriminalstatistik 2025 meldet erstmals seit 2021 weniger Gewaltkriminalität (−2,3 %), bei Jugendlichen gingen die Tatverdächtigen um 7,4 % zurück, bei Kindern stiegen sie um 3,3 %. Die Messerangriffe blieben fast auf dem Vorjahresstand (+0,8 %, 29.243 Fälle), die Bedrohungen mit einem Messer stiegen um 9,5 %, Gewalt mit Schusswaffengebrauch erreichte den höchsten Stand seit 2016, und die erfassten Vergewaltigungen nahmen um 9,0 % zu, seit 2018 um rund 72 % ([BKA, 20.04.2026](https://www.bka.de/DE/Presse/Listenseite_Pressemitteilungen/2026/Presse2026/260420_PM_PKS_SKiD.html)). Das Bundeslagebild zu Sexualdelikten an Kindern und Jugendlichen zählt für 2025 17.126 Fälle von Kindesmissbrauch (2024: 16.354), am stärksten gestiegen ist der Missbrauch ohne Körperkontakt, online (+16,5 %) ([BKA, 21.07.2026](https://www.bka.de/DE/Presse/Listenseite_Pressemitteilungen/2026/Presse2026/260721_PM_BLB_SexualdeliktezNvKindernuJugendlichen.html)). Zu Heitmeyers „Zacken“ passt das, aber die Grenze, an der sein Argument schon im März hing, bleibt dieselbe: Eine Hellfeldzahl kann nicht unterscheiden, ob mehr getan oder mehr angezeigt wird. Beim Missbrauch ohne Körperkontakt kommt hinzu, dass das Netz neue Taten erst möglich macht. Das stützt seinen dritten Erklärungsansatz, die Plattformen, mehr als die Durchrohung im Ganzen.
-
-Die Lagebilder zur häuslichen Gewalt und zur Gewalt gegen Polizei und Einsatzkräfte für 2025 stehen noch aus. Die Ausgaben für 2024 erschienen im November und Dezember 2025 ([BKA](https://www.bka.de/DE/AktuelleInformationen/StatistikenLagebilder/Lagebilder/HaeuslicheGewalt/haeuslicheGewalt_node.html)).
 
 ---
 
@@ -373,7 +381,7 @@ Bei der Polizeistatistik warnt Heitmeyer selbst, dass eine geänderte Zählweise
 > **Sexueller Kindesmissbrauch: +20 % gegenüber fünf Jahren zuvor** — Die Zahl stimmt: 13.670 Fälle (PKS 2019), 16.354 (Bundeslagebild 2024), +19,6 %; gegenüber 2023 blieb sie fast gleich. Schon 2020 erklärte das Bundesinnenministerium einen Teil des Anstiegs damit, dass mehr Fälle aus dem Dunkelfeld ins Hellfeld gelangen. Das ist der Sensibilisierungseffekt, den Heitmeyer abwehrt; die Hellfeldzahl allein kann mehr Taten nicht von mehr Aufdeckung trennen. Quelle: [beck-aktuell zum Bundeslagebild 2024](https://www.beck-aktuell.de/heute-im-recht/rechtsgeschehen/sexuelle-gewalt-kinder-jugendliche-bundeslagebild-2024-bka-bmi-2025-08-21) · [evangelisch.de zur PKS 2019](https://www.evangelisch.de/inhalte/167639/24-03-2020/starke-zunahme-bei-kinderpornografie-und-missbrauch)
 
 > [!warning] Vereinfacht
-> **Dunkelfeldstudie: 15.000 Befragte, bis zu 80 % negative Erfahrungen, nur 3 % angezeigt, also keine Sensibilisierung** — Gemeint ist sehr wahrscheinlich **LeSuBiA** (BKA mit BMI und BMBFSFJ, 10. Februar 2026): 15.479 Befragte aus der Bevölkerung zwischen 16 und 85, zu Partnerschaftsgewalt, sexualisierter Gewalt, Stalking und digitaler Gewalt. Die Anzeigequoten liegen meist unter 10 %, in Partnerschaften unter 5 %, bei digitaler Gewalt gegen Frauen bei 2,4 %; „3 %" passt ungefähr, „bis zu 80 %" steht dort nirgends. Der Schluss trägt nicht: LeSuBiA ist eine erste Welle und kann keinen Trend zeigen. Eine niedrige Anzeigequote macht Hellfeldzahlen sogar besonders empfindlich, schon kleine Änderungen der Anzeigebereitschaft verschieben sie stark. Die Richtung stützt erst der Viktimisierungssurvey SKiD (→ [[#Verrohen wir, oder zählen wir nur genauer?|Nachbesprechung]]). Quelle: [BKA zu LeSuBiA](https://www.bka.de/DE/Presse/Listenseite_Pressemitteilungen/2026/Presse2026/260210_LeSuBiA.html) · [beck-aktuell](https://www.beck-aktuell.de/heute-im-recht/rechtsgeschehen/dunkelfeldstudie-bka-gewalterfahrungen-deutschland-2026-02-10) · [netzpolitik.org](https://netzpolitik.org/2026/deepfakes-stalking-drohungen-wie-verbreitet-digitale-gewalt-wirklich-ist/)
+> **Dunkelfeldstudie: 15.000 Befragte, bis zu 80 % negative Erfahrungen, nur 3 % angezeigt, also keine Sensibilisierung** — Gemeint ist sehr wahrscheinlich **LeSuBiA** (BKA mit BMI und BMBFSFJ, 10. Februar 2026): 15.479 Befragte aus der Bevölkerung zwischen 16 und 85, zu Partnerschaftsgewalt, sexualisierter Gewalt, Stalking und digitaler Gewalt. Die Anzeigequoten liegen meist unter 10 %, in Partnerschaften unter 5 %, bei digitaler Gewalt gegen Frauen bei 2,4 %; „3 %" nennt das BKA für sexuelle Übergriffe gegen Frauen, also für eine Gewaltform und nicht für alle Erfahrungen ([BKA, 24.11.2026](https://www.presseportal.de/blaulicht/pm/7/6396870)); „bis zu 80 %" steht in LeSuBiA nirgends. Der Schluss trägt nicht: LeSuBiA ist eine erste Welle und kann keinen Trend zeigen. Eine niedrige Anzeigequote macht Hellfeldzahlen sogar besonders empfindlich, schon kleine Änderungen der Anzeigebereitschaft verschieben sie stark. Die Richtung stützt erst der Viktimisierungssurvey SKiD (→ [[#Verrohen wir, oder zählen wir nur genauer?|Nachbesprechung]]). Quelle: [BKA zu LeSuBiA](https://www.bka.de/DE/Presse/Listenseite_Pressemitteilungen/2026/Presse2026/260210_LeSuBiA.html) · [beck-aktuell](https://www.beck-aktuell.de/heute-im-recht/rechtsgeschehen/dunkelfeldstudie-bka-gewalterfahrungen-deutschland-2026-02-10) · [netzpolitik.org](https://netzpolitik.org/2026/deepfakes-stalking-drohungen-wie-verbreitet-digitale-gewalt-wirklich-ist/)
 
 > [!warning] Veraltet
 > **Empathie um 48 % gesunken (30-Jahres-Metaanalyse, USA)** — Die Zahl stammt aus der Metaanalyse von Konrath, O'Brien und Hsing: 72 Stichproben von US-College-Studierenden 1979–2009, N = 13.737, Selbstauskunft. Empathische Anteilnahme sank um 48 %, Perspektivübernahme um 34 %, am stärksten nach 2000 ([Konrath u. a. 2010](https://doi.org/10.1177/1088868310377395), Metaanalyse). Dieselbe Erstautorin hat die Reihe 2023 bis 2018 fortgeschrieben, an drei Datensätzen, zwei davon national repräsentativ: Perspektivübernahme und Anteilnahme **steigen seit 2009 wieder** ([Konrath et al. 2023](https://doi.org/10.1177/19485506231218360)). 2026 als Gegenwartsbefund vorgetragen, trägt die alte Zahl die Erzählung, die neue widerspricht ihr. Ursachen hat die Studie von 2011 nicht getestet, nur vermutet (Narzissmus, Medien); den Kapitalismus nennt keine der beiden.
@@ -411,7 +419,7 @@ Bei der Polizeistatistik warnt Heitmeyer selbst, dass eine geänderte Zählweise
 
 ### → [[Zeitgeist/Alena Buyx — Gesellschaft NEU DENKEN]]
 
-Der Frühwarnmarker zur Strukturdiagnose. Buyx unterscheidet Zynismus vom Nihilismus und macht die Verachtung im Ton zum erkennbaren Vorzeichen — drei Schritte früher, im Alltag prüfbar. Ihr Befund, dass das Torpedieren von Umgangsformen zur Strategie gehört, um Grausamkeit zu normalisieren, ist Heitmeyers Durchrohung in einem Satz. Offen bleibt, was ein individueller Marker gegen einen Prozess ausrichtet, der laut Heitmeyer strukturell eingefordert wird.
+Der Frühwarnmarker zur Strukturdiagnose. Buyx unterscheidet Zynismus vom Nihilismus und macht die Verachtung im Ton zum erkennbaren Vorzeichen — drei Schritte früher, im Alltag prüfbar. Ihr Befund, dass das Torpedieren von Umgangsformen zur Strategie gehört, um Grausamkeit zu normalisieren, ist Heitmeyers Durchrohung in einem Satz. Offen bleibt, was ein individueller Marker gegen einen Prozess ausrichtet, den laut Heitmeyer die Strukturen ermöglichen und stimulieren.
 
 ### → [[Topfvollgold — Mordfall Stade und das Versagen von NiUS]]
 
@@ -539,6 +547,7 @@ Hampe führt die Verrohung auf die Kommunikationskultur des Internets zurück un
 ## Weiterführend
 
 - **Wilhelm Heitmeyer**: [*Die Durchrohung der Gesellschaft*](https://www.genialokal.de/Suche/?q=9783518127933) (edition suhrkamp 2793, 349 S., erschienen am 27.10.2026) — das Buch zum Vortrag; [Leseprobe mit Inhaltsverzeichnis](https://res.cloudinary.com/suhrkamp/images/q_auto/v1792628887/168497/die-durchrohung-der-gesellschaft_9783518127933_leseprobe.pdf)
+- **Gespräche zum Buch**, hinter der Bezahlschranke, wir kennen nur die Anfänge: [Süddeutsche Zeitung, 01.11.2026](https://www.sueddeutsche.de/kultur/wilhelm-heitmeyer-durchrohung-der-gesellschaft-demonstrationen-li.3566541) (Peter Laudenbach) · [Berliner Morgenpost, 21.11.2026](https://www.morgenpost.de/politik/article413710416/interview-wilhelm-heitmeyer.html) (Christian Unger) · [Die Presse, 21.12.2026](https://www.diepresse.com/41566397/ist-unsere-gesellschaft-wirklich-durchroht)
 - **Wilhelm Heitmeyer**: *Deutsche Zustände* (10 Bände, Suhrkamp, 2002–2011) — Langzeitstudie zur gruppenbezogenen Menschenfeindlichkeit
 - **Ulrich Beck**: *Risikogesellschaft* (Suhrkamp, 1986) — Individualisierungsthese
 - **Andreas Reckwitz**: *Die Gesellschaft der Singularitäten* (Suhrkamp, 2017) — Singularisierung und Wertesubjektivierung

@@ -24,6 +24,10 @@ Die Gedankenwelten (luc)
 
 ### Zeitgeist
 
+> **21.12.** — [[Zeitgeist/Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft|Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft]]
+>
+> Wer Verrohung nur am Täter erklärt, schützt die Strukturen, die sie hervorbringen. Heitmeyer fragt, was Markt, Vereinzelung, Netz und Krisen aus uns machen.
+
 > **20.12.** — [[Zeitgeist/Michael Sterner — Wie aus 20 Milliarden drei wurden|Michael Sterner — Wie aus 20 Milliarden drei wurden]]
 >
 > Ob ein Gesetz 20 oder 3 Milliarden kostet, hängt an einer Wette auf den Strompreis und daran, ob man den Nutzen mitzählt. Michael Sterner rechnet nach, und das Parlament setzt sich gegen die Ministerin durch.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Was als Hilfe für einen Winter begann, ist vierzig Jahre später ein Netz mit Lagern, Verträgen und Steuervorteilen. Je besser es trägt, desto weniger fragt jemand, warum es nötig ist.
 
-> **18.12.** — [[Zeitgeist/Koschi Politik — Anklage im Fall Alex Pretti|Mordanklage im Fall Alex Pretti — elf Monate bis zur Akte]]
->
-> Elf Monate nach den Schüssen auf Alex Pretti klagt Minnesota einen Grenzschutzbeamten wegen Mordes an. Koschi geht die Anklage durch — und was zwischen Akte und Gericht noch steht.
-
-> → *15 weitere in* [[Zeitgeist]]
+> → *11 weitere in* [[Zeitgeist]]
 
 ### Geistesblitz
 
@@ -68,8 +68,6 @@ Die Gedankenwelten (luc)
 >
 > Ein Mensch ist ein Mensch durch andere Menschen: Anke Graneß fragt, was aus der Philosophie wird, wenn zuerst die Beziehung da ist und dann erst das Ding.
 
-> → *3 weitere in* [[Geistesblitz]]
-
 ### Panorama
 
 > **20.12.** — [[Panorama/Wie teilt man eine endliche Welt|Wie teilt man eine endliche Welt?]]
@@ -92,7 +90,7 @@ Die Gedankenwelten (luc)
 >
 > Beginnt Großzügigkeit, wo der Anspruch endet, und wer kann sie sich leisten? Vier offene Fragen nach der Lüneburger Utopie-Konferenz 2026, und die Stimmen, die sich an ihnen reiben.
 
-> → *19 weitere in* [[Panorama]]
+> → *16 weitere in* [[Panorama]]
 
 ### Spuren
 
@@ -131,10 +129,6 @@ Die Gedankenwelten (luc)
 > **15.12.** — [[Denker/Demirovic und Sarbo — bell hooks und die Bedeutung von Klasse|Demirović und Sarbo — bell hooks und die Bedeutung von Klasse]]
 >
 > Niemand spricht von Klasse, schrieb bell hooks, und erzählte darum von ihrer eigenen: vom Haushaltsgeld eines Hausmeisters bis zum Makler, der Rassismus Klasse nennt. Zwei Leser zeigen, wie weit das Buch trägt und wo es aufhört.
-
-> **13.12.** — [[Denker/Paul Ricoeur — Die zweite Naivitaet|Paul Ricœur — Die zweite Naivität]]
->
-> Wer die Kritik durchlaufen hat, kann nicht zurück zum Kind — aber wieder hinhören. Ricœurs Leben und Denken als langer Umweg vom Verdacht zur zweiten Naivität.
 
 ### Kultur
 

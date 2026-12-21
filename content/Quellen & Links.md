@@ -4012,6 +4012,8 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 |---|---|
 | **Vortrag / Video** | [Die Durchrohung der Gesellschaft — Stiftung Demokratie Saarland (16. März 2026)](https://www.youtube.com/watch?v=XGMlZmBjrlM) |
 | **Notiz** | [[Zeitgeist/Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft]] |
+| **Kritiken zum Buch** | [taz](https://taz.de/Gewalt-in-der-Gesellschaft/!6236138/) · [Publik-Forum](https://www.publik-forum.de/rezensionen/machtfragen-marktchaos-und-ein-anderer-jesus?idw=7335) · [Endstation Rechts](https://www.endstation-rechts.de/news/neuerscheinungen-zum-rechtsextremismus-0426) |
+| **BKA-Lagebild** | [Häusliche Gewalt 2025](https://www.bka.de/SharedDocs/Downloads/DE/Publikationen/JahresberichteUndLagebilder/HaeuslicheGewalt/HaeuslicheGewalt2025.pdf?__blob=publicationFile&v=3) |
 | **Transkript** | `Gedankenwelten/Transkripte/Heitmeyer_Verrohung_Transkript.txt` |
 | **Spektrum** | Empirisch-demokratisch, sozialstrukturell — warnt vor Verharmlosung gesellschaftlicher Verrohung |
 
