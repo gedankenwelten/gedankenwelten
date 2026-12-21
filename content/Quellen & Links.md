@@ -7,6 +7,16 @@ tags:
 ---
 
 
+## ARTE — Die Wächter des Regenwaldes (Guatemala)
+
+| | |
+|---|---|
+| **Video** | [Guatemala: Die Wächter des Regenwaldes](https://www.youtube.com/watch?v=TAYTSSig7Qk) (ARTE Reportage, 2024, 25 Min.) |
+| **Konzessionen** | [CIFOR 2018](https://www.landscapealliance.org/publications/pdf_files/brief/7160-brief.pdf) · [Yale E360](https://e360.yale.edu/features/parks-vs-people-in-guatemala-communities-take-best-care-of-the-forest) · [Eos 2023](https://eos.org/articles/guatemala-is-reclaiming-overexploited-forests) · [Prensa Libre 2024](https://www.prensalibre.com/guatemala/comunitario/guatemala-es-ejemplo-en-la-preservacion-de-bosques-a-traves-de-concesiones-forestales/) |
+| **Forschung** | [Blackman 2015](https://doi.org/10.1016/j.ecolecon.2015.01.009) · [Fortmann u. a. 2017](https://doi.org/10.3368/le.93.3.503) · [Bocci u. a. 2018](https://doi.org/10.1016/j.worlddev.2018.02.011) · [Devine u. a. 2020](https://doi.org/10.1016/j.landusepol.2020.104578) · [Rahder 2014](https://doi.org/10.2458/v21i1.21141) · [Ureta Cifuentes u. a. 2025](https://doi.org/10.1016/j.tfp.2025.100949) |
+| **Chico Mendes** | [Schwartzman 2018](https://doi.org/10.5380/dma.v48i0.58829) · [Prestes Dürrnagel u. a. 2026](https://doi.org/10.3389/fbuil.2026.1766645) |
+| **Notiz** | [[Kultur/ARTE — Die Waechter des Regenwaldes\|ARTE — Die Wächter des Regenwaldes]] · Viten [[DenkerVita/Chico Mendes\|Chico Mendes]], [[DenkerVita/Marie Ange Ngo Bieng\|Marie Ange Ngo Bieng]] |
+
 ## Michael Roth — Verharmlosen Linke Islamismus?
 
 | | |

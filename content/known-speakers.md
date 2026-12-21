@@ -2039,3 +2039,9 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Horst Tauchmann
 **Status:** ✓ Vollanalyse → [[DenkerVita/Horst Tauchmann]]
+
+## Chico Mendes
+**Status:** ✓ Vollanalyse → [[DenkerVita/Chico Mendes]]
+
+## Marie Ange Ngo Bieng
+**Status:** ✓ Vollanalyse → [[DenkerVita/Marie Ange Ngo Bieng]]

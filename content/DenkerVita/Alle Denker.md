@@ -654,6 +654,10 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## M
 
+**[[DenkerVita/Chico Mendes|Chico Mendes]]** — Kautschukzapfer und Gewerkschafter aus Acre, Brasilien (1944–1988, ermordet); stellte sich mit den *empates* gegen die Rodung und warb für Sammelreservate, in denen Menschen vom Wald leben und ihn darum stehen lassen; *Rettet den Regenwald!* (dt. 1990)
+
+**[[DenkerVita/Marie Ange Ngo Bieng|Marie Ange Ngo Bieng]]** — Waldökologin am CIRAD (Montpellier), stammt aus Kamerun; forscht zu nachgewachsenen Wäldern und gemeinschaftlicher Waldwirtschaft in Mittelamerika, koordiniert mit den Waldgemeinden im Petén das Projekt ConForMa
+
 **[[DenkerVita/Carl Mika|Carl Mika]]** — Māori-Philosoph (University of Canterbury), denkt von der Verbundenheit aller Dinge her und sieht in der Zerstückelung der Welt den Kern der Kolonisierung
 
 **[[DenkerVita/Micere Mugo|Mĩcere Gĩthae Mũgo]]** — kenianische Dichterin und Dramatikerin im Exil (1942–2023), Literatur, Oratur und Panafrikanismus; forderte eine in Utu/Ubuntu verwurzelte, befreiende Wissenschaft

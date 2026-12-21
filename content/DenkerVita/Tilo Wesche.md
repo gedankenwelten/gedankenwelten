@@ -94,6 +94,8 @@ Wir ordnen ihn der demokratischen Linken zu, mit ihm selbst als Beleg: Als Jugen
 
 ## Verbindungen zu anderen Denkern
 
+- [[DenkerVita/Chico Mendes|Chico Mendes]] — Mendes warb für Reservate, in denen der Wald dem Staat gehört und die Zapfer ihn nutzen dürfen; bei Wesche gehört er sich selbst. Im Reservat, das Mendes' Namen trägt, ging seit 1990 etwa ein Zehntel des Waldes verloren. Die Gegenüberstellung ist unsere.
+- [[DenkerVita/Marie Ange Ngo Bieng|Marie Ange Ngo Bieng]] — Die Waldökologin begründet den Erhalt auch vom Nutzen für die Bewohner her, Wesche vom Eigentum der Natur an sich selbst. Beide lassen die Nutzung zu und binden sie an den Erhalt (unsere Einordnung).
 - [[DenkerVita/Eva von Redecker]] — Beide setzen am modernen Eigentum an. Redecker sieht im Verfügen, das sich zur Not durch Zerstörung beweist, den Kern des Phantombesitzes, den der Faschismus verteidigt. Wesche wendet die Eigentumslogik, statt sie zu verwerfen: Wem der Wald nicht gehört, der darf ihn nutzen wie ein Bibliotheksbuch, aber nicht verbrennen.
 - [[DenkerVita/Kojin Karatani]] — Karatanis Tauschweisen geben Wesches Kolonialbefund eine Struktur: Gemeinschaftliches, nicht kodifiziertes Eigentum galt als herrenlos; mit Karatani gelesen, weil eine Ordnung des Warentauschs ihren eigenen Rahmen für universal erklärte.
 - [[DenkerVita/Theodor W. Adorno]] — Wesche schrieb eine Einführung in Adorno und liest die *Dialektik der Aufklärung* als Geschichte eines Naturverhältnisses: Die Vernunft, die die Natur beherrscht, um frei zu werden, zerstört sie dabei. Adorno verweigerte jedes positive Programm; Wesche sucht den Rechtsweg und macht die Natur zur Eigentümerin.

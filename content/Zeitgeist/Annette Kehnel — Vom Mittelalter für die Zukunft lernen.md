@@ -295,6 +295,10 @@ Bei den Unternehmen, Kehnels „Quartalszahlen“, ist die Forschung gespalten. 
 
 ## Verbindungen
 
+### → [[Kultur/ARTE — Die Waechter des Regenwaldes#Vierzig Tage grün|ARTE — Die Wächter des Regenwaldes]]
+
+Die Bodenseefischer machten bei Mangel die Maschen weiter, in Uaxactún bleibt das junge Palmblatt stehen. Die Reportage zeigt eine Nutzung mit Schonregeln, die es heute gibt, und unsere Note auch, unter welchen Bedingungen sie scheiterte.
+
 ### → [[Andreas Reckwitz — Fortschritt NEU DENKEN]]
 
 Reckwitz zeigt, wie ungewöhnlich der Fortschrittsglaube historisch ist: Vormoderne Gesellschaften dachten Geschichte als Kreislauf, als Gleichbleiben oder als Niedergang. Kehnel stützt das von der anderen Seite. Das finstere Mittelalter, sagt sie, entstand im 19. und späten 18. Jahrhundert, als eine Epoche, die sich als Gipfel sah, eine dunkle Vorzeit brauchte. Der Fortschrittsglaube schuf sich seine Kontrastfolie also selbst. Wo Reckwitz diagnostiziert, nennt sie vormoderne Praktiken: gemeinsame Nutzung, konsensuale Herrschaft, kollektive Fastenrhythmen.

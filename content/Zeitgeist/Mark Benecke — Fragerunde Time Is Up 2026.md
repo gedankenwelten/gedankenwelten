@@ -170,6 +170,10 @@ Für den Forensiker Benecke ist das der ultimative Skandal: Es ist, als würde m
 
 ## Verbindungen
 
+### → [[Kultur/ARTE — Die Waechter des Regenwaldes#Wann es nicht gelang|ARTE — Die Wächter des Regenwaldes]]
+
+Zur Frage, ob Naturschutz Menschen vertreiben darf, ein Fall aus Guatemala: In den Waldgemeinden, die Holz schlagen dürfen, ging weniger Wald verloren als in den streng geschützten Kernzonen nebenan. Ein Teil des Abstands liegt an der Lage, und drei von zwölf Gemeinden scheiterten.
+
 ### → [[Mark Benecke — Umwelt-Messungen Sommer 2026]]
 
 Direkter Vorgänger: Die Fragerunde schließt unmittelbar an den Hauptvortrag an und vertieft dessen Befunde in der Diskussion. Wo der Vortrag Daten liefert, zeigt die Fragerunde die politischen und persönlichen Konsequenzen.

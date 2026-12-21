@@ -227,6 +227,10 @@ Zum Gleichmut gehört noch ein zweiter Name. **Duralex**, die Glasmanufaktur bei
 
 ## Verbindungen
 
+### → [[Kultur/ARTE — Die Waechter des Regenwaldes#Wann es nicht gelang|ARTE — Die Wächter des Regenwaldes]]
+
+In Guatemala bewirtschaften Dorfgemeinschaften den Regenwald, der dem Staat gehört. Bei neun ging es gut, bei dreien nicht, und wie bei Bergère und Sitek lag es nach unserer Lesart auch daran, was sie vorfanden: genug Wertvolles im Wald und jemanden, der ihnen half.
+
 ### → [[Panorama/Demokratische Wertschoepfung|Demokratische Wertschöpfung]]
 
 Das Panorama stellt die Genossenschaft als dritte Form neben Markt und Staat vor und stützt sich vor allem auf Energie, Wohnen und Mondragón. Bergère zeigt den schwersten Weg in diese Form: aus der Insolvenz heraus, mit 56 von 145 Beschäftigten und rund zwanzigtausend Euro pro Kopf aus Abfindung und Arbeitslosengeld. Die Reportage bringt die Kosten mit, die das Panorama nur bei Mondragón streift: eine mehr als halbierte Belegschaft, mehr Arbeit für dasselbe Geld. Mit Sitek kommt ein Fall dazu, an dem die Kapitalfrage schlicht verloren geht.

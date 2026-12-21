@@ -273,6 +273,10 @@ So unsere Einordnung: Was zwischen Markt und Staat lange hält, ist meist groß,
 
 ## Verbindungen
 
+### → [[Kultur/ARTE — Die Waechter des Regenwaldes#Vierzig Tage grün|ARTE — Die Wächter des Regenwaldes]]
+
+Ein Palmblattpflücker erzählt, wie alle massenhaft ernteten, solange der Zugang offen war, und wie sich das mit der Konzession änderte. Nach unserer Lesart ist das der Unterschied zwischen Niemandsland und Allmende, erlebt von einem einzelnen Mann.
+
 ### → [[Zeitgeist/Annette Kehnel — Vom Mittelalter für die Zukunft lernen#Wann hält eine Allmende?|Annette Kehnel — Vom Mittelalter für die Zukunft lernen]]
 
 Die Historikerin erzählt vom Bodensee, dessen Fischer sich jedes Jahr selbst ihre Regeln gaben, und sagt über Hardins Tragödie, man könne sie „vergessen“, Institutionen für Gemeingüter müsse man aber auch aktivieren. Die Nachbesprechung dort zeigt, was Oetting auslässt: Auch diese über Jahrhunderte geregelte Allmende musste 2024 ihre Felchenfischerei schließen, wegen einer Schwäche im eigenen Werkzeug, der fehlenden Bestandsschätzung, und wegen Veränderungen, die von außen und schnell kamen. Neben Oettings Weide gelegt, ist das die Tragödie an anderer Stelle, so unsere Lesart.

@@ -400,6 +400,10 @@ Das fügt der Naturrechts-These eine wichtige Dimension hinzu: Sie zielt genau a
 
 ## Verbindungen
 
+### → [[Kultur/ARTE — Die Waechter des Regenwaldes#Der Baum, der fällt|ARTE — Die Wächter des Regenwaldes]]
+
+Wesche vergleicht die Natur mit einem Bibliotheksbuch, das man benutzen, aber nicht zerstören darf. Die Holzfäller von Árbol Verde arbeiten in einem Wald, der ihnen nicht gehört, für 25 Jahre und unter Auflagen. Eigentümer bleibt dort freilich der Staat, bei Wesche wäre es der Wald selbst.
+
 ### → [[Zeitgeist/Doerre - Klassen Kapitalismus und Demokratie]]
 Dörres Begriff der „kapitalistischen Landnahme" und Wesches These, dass Eigentumsrecht historisch als Enteignungsinstrument fungierte, ergänzen sich zu einer vollständigen Kritik: Dörre erklärt die systemische Logik (Kapitalismus muss ständig neue Räume kolonisieren), Wesche benennt das juristische Vehikel. Beide verweisen auf Art. 14 Abs. 2 GG als unausgeschöpfte Ressource — Dörre für Wirtschaftsdemokratie, Wesche für Naturrechte: zwei verschiedene Lektüren desselben Satzes.
 

@@ -288,6 +288,10 @@ Zwölf der dreizehn Meldungen sind in der öffentlichen Quellenliste des Kanals 
 
 ## Verbindungen
 
+### → [[Kultur/ARTE — Die Waechter des Regenwaldes#Wann es nicht gelang|ARTE — Die Wächter des Regenwaldes]]
+
+Was wäre nötig, damit ein Wald nicht davon abhängt, wer gerade regiert? In Guatemala leben Dorfgemeinschaften mit langen Verträgen vom Regenwald, und bei neun von zwölf ging es gut. Die Note erzählt auch, warum es bei dreien scheiterte.
+
 ### → [[GoodNews/Good News - Gute Nachrichten August 2026|Good News — Gute Nachrichten August 2026]]
 
 Die erste Ausgabe desselben Monats, elf Tage vorher — und der Gegensatz im Bauprinzip. Teil 1 fand sein Muster in der Korrektur (das Schlimmste abgesagt, das Beste auch), Teil 2 findet es in der Wiederherstellung. Auch inhaltlich läuft der Faden weiter: dort Meeresreservate und die 30x30-Marke, hier ein Meer, das durch Nichtstun geschützt wird; dort Biberteiche als zurückkehrende Struktur, hier das Wildpferd und die Grünbrücke.
