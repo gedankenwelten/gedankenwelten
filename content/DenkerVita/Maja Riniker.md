@@ -46,7 +46,7 @@ Im Oktober 2026 wählte der Kanton Aargau sie in den Regierungsrat; auf den 3. D
 
 ## Empfehlenswerte Videos & Vorträge
 
-- [UBS Center — Die Schweiz im Spannungsfeld der Grossmächte](https://www.youtube.com/watch?v=rKWwVr7kAQ8&t=4728) — Wirtschaftspodium an der Universität Zürich, 05.05.2026. Panel „Sicherheit ohne Bündnis?“ ab ▶ 78:48, mit Georg Häsler, Marie-Agnes Strack-Zimmermann und dem früheren Armeechef Thomas Süssli, Moderation Urs Gredig. Riniker über Ohnmacht im Parlament, Neutralität als Versprechen und das Beispiel Finnland.
+- [UBS Center — Die Schweiz im Spannungsfeld der Grossmächte](https://www.youtube.com/watch?v=rKWwVr7kAQ8&t=4728) — Wirtschaftspodium des UBS Center, Kongresshaus Zürich, 05.05.2026. Panel „Sicherheit ohne Bündnis?“ ab ▶ 78:48, mit Georg Häsler, Marie-Agnes Strack-Zimmermann und dem früheren Armeechef Thomas Süssli, Moderation Urs Gredig. Riniker über Ohnmacht im Parlament, Neutralität als Versprechen und das Beispiel Finnland.
 - [SRF Arena — Muss sich die Schweiz an Trumps neue Welt anpassen?](https://medien.srf.ch/-/%C2%ABarena%C2%BB-muss-sich-die-schweiz-an-trumps-neue-welt-anpassen-) — 16.01.2026, Moderation Sandro Brotz (Ankündigung des Senders).
 
 ---

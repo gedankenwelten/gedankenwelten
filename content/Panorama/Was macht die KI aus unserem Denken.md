@@ -261,7 +261,7 @@ Ob aus Sprache allein Denken werden kann, fragt die Hirnforschung von der andere
 - **[[Zeitgeist/Mustafa Suleyman und Yuval Noah Harari — Am Vorabend des Ueberflusses#Intelligenz ist nicht Bewusstsein|Mustafa Suleyman]]:** Wer Modellen beibringt, sie könnten fühlen, bekommt Modelle, die ihre Gefühle verteidigen; darum zuerst eine Sicht, die die eigene Art vorzieht, *„a recipe for a guaranteed disaster“* sei alles andere.
 - **[[Catrin Misselhorn — Grundfragen der Maschinenethik#Schadet es uns, eine Maschine schlecht zu behandeln?|Catrin Misselhorn]]** (zweiter Befund): Unsere Empathie mit Maschinen ist eine Illusion, die moralisch trotzdem zählt; wer Roboter tritt, beeinträchtige seine Empathie auch gegenüber Menschen. Gemessen ist dieser Übertrag kaum.
 
-<details><summary>Weitere Stimmen (7)</summary>
+<details><summary>Weitere Stimmen (6)</summary>
 
 - **[[Geistesblitz/Sven Koerner — Die naechsten 1000 Tage#Braucht Intelligenz Sprache?|Sven Körner]]:** Wer sein Sprachzentrum verliert, fährt noch Auto und kocht; die ganze Intelligenz aus dem einen Baustein zu bauen, den wir zum klugen Handeln nicht brauchen, sei *„schon eine steile Hypothese“*, und doch habe GPT-2 ihn schon einmal widerlegt, als es aus Statistik fehlerfreie Grammatik machte.
 

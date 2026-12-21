@@ -73,7 +73,7 @@ Er stirbt 479 v. Chr. — nicht als Staatsmann, sondern als Lehrer. Sein Vermäc
 
 2. **Ren (仁) als höchstes Gut** — Mitmenschlichkeit ist keine Empfindung, sondern eine Praxis. Das Schriftzeichen selbst (Mensch + Zwei) kodiert: Menschlichkeit braucht den Anderen.
 
-3. **Die Goldene Regel** — *„Was du selbst nicht wünschst, das tue auch anderen nicht an."* Die früheste dokumentierte Fassung eines universellen ethischen Prinzips — 500 Jahre vor der Bergpredigt.
+3. **Die Goldene Regel** — *„Was du selbst nicht wünschst, das tue auch anderen nicht an."* 500 Jahre vor der Bergpredigt gesagt; ähnliche Sprüche sind aus mehreren Kulturen überliefert.
 
 4. **Dao als Selbstkultivierung** — Anders als im Daoismus (Einswerden mit der Natur) versteht Konfuzius den rechten Weg als aktive Aufgabe: Theorie und Praxis (Kopf und Fuß) müssen eins sein.
 
@@ -91,9 +91,9 @@ Der historische Missbrauch des Konfuzianismus — als Instrument kaiserlicher He
 
 ## Verbindungen zu anderen Denkern
 
-- [[DenkerVita/Immanuel Kant]] — Kant hat Konfuzius gelesen; sein kategorischer Imperativ ist die positive Wendung der Goldenen Regel. Beide: inneres Sittengesetz, Mensch als Selbstzweck, Ungehorsam gegen ungerechte Gesetze.
+- [[DenkerVita/Immanuel Kant]] — Kant kannte Konfuzius, „den chinesischen Sokrates“ ([AA IX 382](https://korpora.org/Kant/aa09/382.html)); ob er ihn gelesen hat, wissen wir nicht. Walther Ziegler sieht in der Goldenen Regel den Vorläufer des kategorischen Imperativs, Kant selbst nannte sie „trivial“ und als Prinzip untauglich ([AA IV 430](https://korpora.org/kant/aa04/430.html)). Beide legen das Sittengesetz in den Menschen selbst. Ein Recht auf Widerstand gegen ungerechte Herrscher, wie Konfuzius es kennt, lehnte Kant ab.
 - [[DenkerVita/Georg Wilhelm Friedrich Hegel]] — Hegel behandelt Konfuzius in seinen Vorlesungen zur Geschichte der Philosophie, ordnet ihn aber als „moralisch-praktisch" ein — keine spekulative Philosophie.
-- **Sokrates** — Achsenzeit-Zeitgenosse: beide schreiben nichts, beide werden von Schülern überliefert, beide sterben für ihre Überzeugungen.
+- **Sokrates** — Achsenzeit-Zeitgenosse: beide schreiben nichts, beide werden von Schülern überliefert. Für seine Überzeugung stirbt nur Sokrates.
 - **Buddha** — Dritter Achsenzeit-Denker: beide lehren Mitgefühl und Selbstkultivierung, aber Konfuzius' Weg führt in die Gesellschaft, Buddhas in die innere Befreiung.
 - **Laozi** — Legendärer Gegenpart: Konfuzius' aktive Ethik vs. daoistisches Wuwei (Nicht-Handeln). Der Disput spiegelt die ewige Spannung zwischen Engagement und Rückzug.
 
@@ -103,3 +103,6 @@ Der historische Missbrauch des Konfuzianismus — als Instrument kaiserlicher He
 
 - [[Walther Ziegler — Konfuzius in 60 Minuten]] — Tugendethik, fünf Kardinaltugenden, Ren, Dao, Goldene Regel, Achsenzeit
 - [[Denker/Abdolkarim Soroush — Reformation des Glaubens von innen|Abdolkarim Soroush — Reformation des Glaubens von innen]] — Strukturell analoges Problem: Wie bewahrt man den lebendigen Kern gegen institutionelle Erstarrung? Konfuzius trennt Li von Ren, Soroush kontingente Koraninterpretation von wesentlichem Glaubensfundament
+
+> [!note] Korrigiert am 22.12.2026
+> Hier stand, Kant habe Konfuzius gelesen, sein kategorischer Imperativ sei die positive Wendung der Goldenen Regel, und beide lehrten den Ungehorsam gegen ungerechte Gesetze. Belegt ist nur, dass Kant ihn kannte; die Goldene Regel hielt er als Prinzip für untauglich, ein Widerstandsrecht lehnte er ab. Auch stirbt Konfuzius nicht für seine Überzeugung, anders als Sokrates.

@@ -438,6 +438,10 @@ Andree nennt *The Sovereign Individual* „keine Verschwörungstheorie, sondern 
 
 Göpel streift Yarvin und DOGE nur; die Doku erzählt die Herkunft dieser Ideen. Sie setzt einen anderen Akzent: Göpel liest den CEO-Staat als Ideologie, nennt das Geld aber als ihr Werkzeug, wer durchregieren will, braucht viel davon und darf nicht besteuert werden. Die Doku betont, Gier wäre verhandelbar, eine Herrschaftstheologie ist es nicht. Wenn das stimmt, erreicht eine andere Besteuerung von Finanzgewinnen den Kern dieser Bewegung nicht (so unsere Einordnung).
 
+### → [[Zeitgeist/Thomas Laschyk — Vermoegenssteuer gegen Fake News#Der Kreislauf|Thomas Laschyk — Vermögenssteuer gegen Fake News]]
+
+Dieselbe Schenkung, eine andere Frage. Göpel erzählt an Döpfners Aktienpaket, wie man sich für die Steuer arm rechnet. Laschyk fragt, was ein Verleger mit solchem Vermögen über die Steuern schreiben lässt, die ihn selbst treffen würden.
+
 ### → [[Panorama/Wie viel Reichtum vertraegt eine Demokratie|Wie viel Reichtum verträgt eine Demokratie?]]
 
 Das wachsende Panorama, in das die [[#Nachbesprechung|Nachbesprechung]] führt: Göpels „Jain“ steht dort bei der Frage, was eine Vermögensteuer bewirkt, ihr Verantwortungseigentum bei der Frage, wem gehört, was gemeinsam erarbeitet wird.

@@ -160,7 +160,7 @@ Das letzte Konzept des Gesprächs schließt den Kreis zur Ökonomiekritik: [▶ 
 > Bahnstrecke Nairobi–Mombasa (SGR): rund 90 % durch die chinesische Exim-Bank finanziert, 10 % durch Kenia — bestätigt. Die Kostenangabe schwankt in den Quellen zwischen ~3,2 Mrd. USD (bei Eröffnung 2017) und ~3,6 Mrd. USD (spätere Gesamtzahlen); die Größenordnung stimmt. China ist seit 2009 größter Handelspartner Afrikas (überholte damals die USA) — bestätigt. Die Ernst-&-Young-Zahl (66 Mrd. USD Investitionen seit 2005, 130.000 Jobs) entspricht dem EY Africa Attractiveness Report der Zeit; Einzelzahlen nicht unabhängig prüfbar. Quellen: [Mombasa–Nairobi Standard Gauge Railway (Wikipedia)](https://en.wikipedia.org/wiki/Mombasa%E2%80%93Nairobi_Standard_Gauge_Railway), [CARI/Johns Hopkins — China-Africa trade](http://www.sais-cari.org/data-china-africa-trade)
 
 > [!success] Bestätigt — Gacaca-Justiz in Ruanda
-> Ruanda reaktivierte ab 2002 die traditionellen Gacaca-Gemeinschaftsgerichte, die bis zu ihrem Abschluss 2012 über 1,9 Mio. Fälle verhandelten — während der Internationale Strafgerichtshof für Ruanda (ICTR) in zwei Jahrzehnten nur 61 Verurteilungen (bei 14 Freisprüchen) erreichte. Sarrs Kontrast (klassische Justiz: Dutzende Fälle; Gemeinschaftsjustiz: die Masse) trifft zu. Quelle: [UN ICTR — Key Figures of Cases](https://unictr.irmct.org/en/cases/key-figures-cases), [BBC — Rwanda 'gacaca' genocide courts finish work](https://www.bbc.com/news/world-africa-18490348)
+> Ruanda reaktivierte ab 2002 die traditionellen Gacaca-Gemeinschaftsgerichte, die bis zu ihrem Abschluss 2012 über 1,9 Mio. Fälle verhandelten — während der Internationale Strafgerichtshof für Ruanda (ICTR) in zwei Jahrzehnten nur 61 Verurteilungen (bei 14 Freisprüchen) erreichte. Sarrs Kontrast (klassische Justiz: Dutzende Fälle; Gemeinschaftsjustiz: die Masse) trifft zu. Wie traditionell diese Gerichte waren, ist umstritten: Früher schlichteten sie nur örtliche Streitigkeiten, und Bert Ingelaere, der in ruandischen Dörfern forschte, nennt sie trotz des traditionellen Gewands eine moderne, staatlich verordnete Einrichtung ([Ingelaere 2009](https://doi.org/10.1017/s0022278x0999005x), Feldforschung). Quelle: [UN ICTR — Key Figures of Cases](https://unictr.irmct.org/en/cases/key-figures-cases), [BBC — Rwanda 'gacaca' genocide courts finish work](https://www.bbc.com/news/world-africa-18490348)
 
 *Interpretationen (Ubuntu-Deutung, Utopie-Begriff, Kritik des Entwicklungsparadigmas) sind philosophische Positionen und werden nicht gefaktencheckt.*
 
@@ -215,6 +215,10 @@ Die stärkste Brücke: Mbembe ist Sarrs Mitgründer der *Ateliers de la Pensée*
 ### → [[Das unsichtbare Netzwerk — Ubuntu]]
 
 Direkte Vertiefung von Sarrs Ubuntu-Abschnitt: Die Gedanken-Note holt dasselbe Prinzip („Ich bin, weil wir sind") aus der politischen Versöhnungsjustiz in den gelebten Alltag — Sarr liefert die philosophisch-historische Fassung, die Note die persönlich-erfahrene.
+
+### → [[Geistesblitz/Anke Graness — Denken in Beziehungen#Versöhnt die Wahrheit?|Anke Graneß — Denken in Beziehungen]]
+
+Graneß erklärt mit Tutu und Ramose, was Ubuntu als Denken in Beziehungen meint, und nennt Wahrheitskommission und Gacaca umstritten. Die Nachbesprechung dort zeigt die Kosten für die, die aussagten, und fragt, wie alt die Tradition ist, auf die Sarr sich beruft.
 
 ### → [[Kojin Karatani — Tauschformen und die Ueberwindung der Triade]]
 

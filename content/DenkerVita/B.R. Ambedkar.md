@@ -1,6 +1,6 @@
 ---
 title: B.R. Ambedkar — DenkerVita
-description: "Als Unberührbarer geboren, schrieb B.R. Ambedkar Indiens Verfassung und führte fast eine halbe Million Dalits in den Buddhismus. Kaste, sagte er, teilt die Arbeiter, nicht die Arbeit."
+description: "Als Unberührbarer geboren, schrieb B.R. Ambedkar Indiens Verfassung und führte Hunderttausende Dalits in den Buddhismus. Kaste, sagte er, teilt die Arbeiter, nicht die Arbeit."
 tags: [denker-vita, indien, kaste, verfassung, buddhismus]
 ---
 
@@ -20,7 +20,7 @@ tags: [denker-vita, indien, kaste, verfassung, buddhismus]
 ## Biographischer Snapshot
 
 > [!info] Wer war das?
-> **Bhimrao Ramji Ambedkar** (*14. April 1891, Mhow — †6. Dezember 1956, Delhi*) — Jurist, Ökonom, Sozialphilosoph, Architekt der indischen Verfassung und Begründer des Navayana-Buddhismus. Als Kind der Mahar-Kaste — einer der „Unberührbaren" — geboren, wurde er zum ersten Dalit mit akademischem Abschluss, erwarb zwei Doktortitel an der Columbia University und der London School of Economics und schrieb 1950 die Verfassung, die die Unberührbarkeit abschaffte. Sechs Wochen vor seinem Tod konvertierte er mit einer halben Million Anhängern zum Buddhismus. Seine Anhänger nennen ihn *Babasaheb* — verehrter Vater.
+> **Bhimrao Ramji Ambedkar** (*14. April 1891, Mhow — †6. Dezember 1956, Delhi*) — Jurist, Ökonom, Sozialphilosoph, Architekt der indischen Verfassung und Begründer des Navayana-Buddhismus. Als Kind der Mahar-Kaste — einer der „Unberührbaren" — geboren, wurde er zum ersten Dalit mit akademischem Abschluss, erwarb zwei Doktortitel an der Columbia University und der London School of Economics und leitete den Ausschuss, der Indiens Verfassung entwarf (angenommen 1949, in Kraft seit 1950); sie schaffte die Unberührbarkeit ab. Gut sieben Wochen vor seinem Tod konvertierte er mit Hunderttausenden Anhängern zum Buddhismus. Seine Anhänger nennen ihn *Babasaheb* — verehrter Vater.
 
 ## Biografie
 
@@ -30,7 +30,7 @@ Seine Begabung war zu groß, um sie zu übersehen. Ein Fürst aus Baroda finanzi
 
 Was folgte, war Überkompensation im monumentalen Maßstab: ein zweiter Master, eine zweite Promotion an der LSE, ein Anwaltstitel in London, Monate in Bonn — ausgerechnet in der Indologie, die ihm daheim verboten war. Aus dem Ausgeschlossenen wurde der bestausgebildete Inder seiner Generation.
 
-Die Verfassung Indiens von 1950 trägt seine Handschrift: Als Vorsitzender des Redaktionsausschusses schrieb er die Unberührbarkeit aus dem Gesetz. Doch er wusste, dass ein Paragraf keine Herzen ändert. Sein letzter, größter Akt war darum kein juristischer, sondern ein religiöser. Am 14. Oktober 1956 in Nagpur — ausgerechnet im Hauptquartier des hindunationalistischen RSS — vollzog er mit fast einer halben Million Dalits eine Massenkonversion ohne Vorbild in der Geschichte des Buddhismus. Er nannte diesen eigens reformierten, politischen Buddhismus *Navayana*, den „Neuen Weg". Nach Jahrzehnten fügte er hinzu: „Ich habe die Hölle verlassen." Sechs Wochen später starb er. Seine Anhänger nennen seinen Tod nicht Tod, sondern *Mahaparinirvana*.
+Die Verfassung Indiens von 1950 trägt seine Handschrift: Als Vorsitzender des Redaktionsausschusses schrieb er die Unberührbarkeit aus dem Gesetz. Doch er wusste, dass ein Paragraf keine Herzen ändert. Sein letzter, größter Akt war darum kein juristischer, sondern ein religiöser. Am 14. Oktober 1956 in Nagpur — ausgerechnet im Hauptquartier des hindunationalistischen RSS — vollzog er mit Hunderttausenden Dalits eine Massenkonversion ohne Vorbild in der Geschichte des Buddhismus. Er selbst schrieb von rund 380.000, andere Quellen nennen bis zu einer halben Million (→ [[Denker/Scott Stroud — Ambedkar, Dewey und die soziale Demokratie|Stroud]]). Er nannte diesen eigens reformierten, politischen Buddhismus *Navayana*, den „Neuen Weg". Nach Jahrzehnten fügte er hinzu: „Ich habe die Hölle verlassen." Gut sieben Wochen später starb er. Seine Anhänger nennen seinen Tod nicht Tod, sondern *Mahaparinirvana*.
 
 ## Bücher & Publikationen
 
@@ -92,3 +92,6 @@ Der amerikanische Philosoph und Rhetorikforscher rekonstruierte Ambedkars Columb
 - [[Ambedkar - Kaste als Ontologie]]
 - [[Suraj Yengde — Annihilation of Caste]]
 - [[Scott Stroud — Ambedkar, Dewey und die soziale Demokratie]] — was Ambedkar bei John Dewey lernte: Kaste als Gewohnheit, Kraft als Energie statt Gewalt, Ahimsa als Prinzip, Brüderlichkeit als Ziel und Mittel
+
+> [!note] Korrigiert am 22.12.2026
+> Hier stand, eine halbe Million Menschen seien 1956 mit Ambedkar zum Buddhismus übergetreten. Die Quellen schwanken, er selbst schrieb von rund 380.000. Gestorben ist er gut sieben Wochen danach, nicht sechs, und die Verfassung wurde 1949 angenommen und trat 1950 in Kraft.

@@ -68,7 +68,7 @@ Hartmann publizierte in zwölf Sprachen und war bis 2021 Mitglied des Wissenscha
    - Arbeiter- und Unternehmerkinder unter Eliten finden Ungleichheit 2,5× häufiger ungerecht
 
 4. **Studienstiftung des deutschen Volkes spielt für echte Machteliten kaum eine Rolle.**
-   - 73 % der Stipendiaten stammen von Akademiker-Eltern
+   - Gut 73 % der Geförderten kommen nach ihm aus Akademikerfamilien (die Stiftung zählt unter den Neuaufgenommenen 2025 rund 71 %)
    - Die echten Machteliten rekrutieren sich über Familie (Erbschaft, soziales Kapital), nicht über akademische Selektion
 
 5. **Bildungsexpansion hat Elitenzugang nicht demokratisiert.**

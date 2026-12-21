@@ -47,7 +47,7 @@ Laufend schreibt er in der NZZ, zuletzt etwa, zusammen mit Roland Shaw, [„Die 
 
 ## Empfehlenswerte Videos & Vorträge
 
-- [UBS Center — Die Schweiz im Spannungsfeld der Grossmächte](https://www.youtube.com/watch?v=rKWwVr7kAQ8&t=4728) — Wirtschaftspodium an der Universität Zürich, 05.05.2026. Panel „Sicherheit ohne Bündnis?“ ab ▶ 78:48, mit Maja Riniker, Marie-Agnes Strack-Zimmermann und Thomas Süssli, Moderation Urs Gredig. Häsler über die Schweiz als Herzkammer Europas, den fehlenden Grundkonsens und die Alpenallianz.
+- [UBS Center — Die Schweiz im Spannungsfeld der Grossmächte](https://www.youtube.com/watch?v=rKWwVr7kAQ8&t=4728) — Wirtschaftspodium des UBS Center, Kongresshaus Zürich, 05.05.2026. Panel „Sicherheit ohne Bündnis?“ ab ▶ 78:48, mit Maja Riniker, Marie-Agnes Strack-Zimmermann und Thomas Süssli, Moderation Urs Gredig. Häsler über die Schweiz als Herzkammer Europas, den fehlenden Grundkonsens und die Alpenallianz.
 - [Schweizer Armee Podcast: Georg Häsler über Sicherheit, Neutralität und die strategische Idee der Alpenallianz](https://youtu.be/KnohnbkakgU) — Februar 2026, Gespräch mit Oberst i Gst Mathias Müller ([Ankündigung der Armee](https://www.vtg.admin.ch/de/newsvtg-georg-haesler-ueber-sicherheit-neutralitaet-und-die-strategische-idee-der-alpenallianz)).
 - [„NZZ Pro“-Talk: Allein gegen Russland? Die neue Realität der Ukraine](https://www.nzz.ch/pro/nzz-pro-talk-wie-geht-es-weiter-im-ukraine-krieg-ld.10090013) — Dezember 2026, mit Peter A. Fischer und Andreas Rüesch (hinter der Bezahlschranke).
 

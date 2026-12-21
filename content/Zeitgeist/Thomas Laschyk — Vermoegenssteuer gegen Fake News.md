@@ -156,7 +156,7 @@ Der Satz ist gut gebaut, und er beschreibt einen realen Mechanismus. Einen direk
 
 [▶ 26:43](https://www.youtube.com/watch?v=nMa0L-wHpDs&t=1603) — Im letzten Drittel wechselt das Video von der Medienanalyse zur Steuerpolitik. Laut Oxfam stieg das Vermögen der deutschen Milliardäre im vergangenen Jahr inflationsbereinigt um 30 Prozent auf 840 Milliarden Dollar. Das Netzwerk Steuergerechtigkeit rechnet vor, dass der effektive Steuersatz typischer Milliardenvermögen seit 1996 drastisch gesunken ist *(Faktencheck: vereinfacht)*. Zugleich kamen die Reallöhne kaum vom Fleck: Erst 2025 erreichten sie wieder das Niveau von 2019. Laschyk stellt dem ein Plus der deutschen Milliardenvermögen von 81 Prozent gegenüber *(Faktencheck: falsch — das ist die weltweite Zahl)*.
 
-[▶ 29:47](https://www.youtube.com/watch?v=nMa0L-wHpDs&t=1787) — Stärker ist sein Material zur Erbschaftsteuer. Bei den größten Erbschaften und Schenkungen setzten die Finanzämter zunächst 2,13 Milliarden Euro fest und erließen dann 99,7 Prozent wegen „Verschonungsbedarf“ der Erben. Die Verschonungsregeln für Betriebsvermögen sind mit rund acht Milliarden Euro jährlich die größte Steuersubvention des Landes. Wer normal erbt, zahlt prozentual mehr als jemand, der 100 Millionen geschenkt bekommt. Das Bundesverfassungsgericht verhandelt die Regelung im Oktober 2026 erneut.
+[▶ 29:47](https://www.youtube.com/watch?v=nMa0L-wHpDs&t=1787) — Stärker ist sein Material zur Erbschaftsteuer. Bei den größten Erbschaften und Schenkungen setzten die Finanzämter zunächst 2,13 Milliarden Euro fest und erließen dann 99,7 Prozent wegen „Verschonungsbedarf“ der Erben. Die Verschonungsregeln für Betriebsvermögen sind mit rund acht Milliarden Euro jährlich die größte Steuersubvention des Landes. Wer normal erbt, zahlt prozentual mehr als jemand, der 100 Millionen geschenkt bekommt. Das Bundesverfassungsgericht hat die Regelung im Oktober 2026 erneut verhandelt, das Urteil steht aus (Stand Dezember 2026, mehr im Panorama unter [[Panorama/Wie viel Reichtum vertraegt eine Demokratie#Was darf man erben?|Was darf man erben?]]).
 
 Dann die Rechnungen: Gabriel Zucman schätzt für die G20, dass Milliardäre effektiv 0,3 Prozent ihres Vermögens an Steuern zahlen; eine globale Mindeststeuer von 2 Prozent brächte 200 bis 250 Milliarden Dollar. Für Deutschland nennt Laschyk 42 Milliarden Euro aus einer Vermögenssteuer von einem Prozent laut DIW *(Faktencheck: vereinfacht)*.
 
@@ -257,7 +257,7 @@ Was von der These übrig bleibt, ist eine lange, indirekte Kette. Mit dem Geld l
 > Quellen: [NBC News](https://www.nbcnews.com/media/jeff-bezos-washington-post-op-ed-david-shipley-rcna193817) · [Variety](https://variety.com/2024/digital/news/amazon-meta-donate-trump-inauguration-fund-1236248273/)
 
 > [!success] Bestätigt — Milliardenerlasse bei der Erbschaft- und Schenkungsteuer
-> 2,13 Milliarden Euro festgesetzt, 99,7 Prozent erlassen (Bezugsjahr 2023; 2025 waren es 34 Fälle mit 3,7 Milliarden Euro Erlass). Die 64 Prozent an 3.630 Personen beziehen sich auf 2009–2020. Das Bundesverfassungsgericht verhandelt die Regeln am 12./13.10.2026.
+> 2,13 Milliarden Euro festgesetzt, 99,7 Prozent erlassen (Bezugsjahr 2023; 2025 waren es 34 Fälle mit 3,7 Milliarden Euro Erlass). Die 64 Prozent an 3.630 Personen beziehen sich auf 2009–2020. Das Bundesverfassungsgericht hat die Regeln am 12. und 13.10.2026 verhandelt, das Urteil steht aus (Stand Dezember 2026).
 > Quellen: [Netzwerk Steuergerechtigkeit — Steuererlasse für Großerben](https://www.netzwerk-steuergerechtigkeit.de/erneut-steuererlasse-in-milliardenhoehe-fuer-grosserben/) · [BVerfG — Pressemitteilung 49/2026](https://www.bundesverfassungsgericht.de/SharedDocs/Pressemitteilungen/DE/2026/bvg26-049.html)
 
 > [!success] Bestätigt — Zucman: 0,3 Prozent, 200–250 Milliarden Dollar
@@ -348,6 +348,10 @@ Fricke prüft das schwächste Glied in Laschyks Kette: dass mehr Steuergeld Mens
 ### → [[Zeitgeist/Lars Wienand — Russentrolle und russische Desinformation|Lars Wienand — Привет, Russentrolle!]]
 
 Derselbe Doppelgänger von der anderen Seite: Hier wird Reichweite gekauft, bei Wienand vorgetäuscht, und sie verpufft. Der Zahlmeister ist dort die russische Präsidialverwaltung, die Kennzahl im Projektbericht dieselbe Aufmerksamkeit.
+
+### → [[Zeitgeist/Maja Goepel — Wieso nur die Reichen reicher werden#Wie sich Reiche arm rechnen|Maja Göpel — Wieso nur die Reichen reicher werden]]
+
+Göpel erklärt den Weg, auf dem die Steuer bei großen Schenkungen schrumpfen kann: die Verschonungsbedarfsprüfung. Im Faktencheck dort steht, was die Recherchen vom November 2026 über Döpfners Fall belegen und was offen ist.
 
 ### → [[Martin Oetting — Erbschaftsteuer, Reiche und das ZDF|Martin Oetting — Die Erbschaftsteuer, Katherina Reiche und das ZDF]]
 

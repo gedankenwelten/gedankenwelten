@@ -316,6 +316,10 @@ Friedrichs' Analyse der deutschen Vermögenskonzentration und Erbschaftsdynamik 
 
 Direkte thematische Fortsetzung: Jung analysiert im Gespräch mit Tim Gabel dieselbe Verteilungsfrage, die hier im Zentrum steht — aber aus einer marxistischen Perspektive auf Erbschaft und KI-Vergesellschaftung.
 
+### → [[Zeitgeist/MONITOR — Die neue Grundsicherung|MONITOR — Die neue Grundsicherung]]
+
+Die Fortsetzung. Hier gilt die Reform vor allem als Symbol; MONITOR zeigt im Dezember 2026, was aus ihr geworden ist, und die Nachbesprechung dort rechnet die Nullrunde nach: 557 Euro hätte die Formel für 2026 ergeben, 563 blieben es.
+
 ### → [[DenkerVita/Kevin Kuehnert|Kevin Kühnert — Verteilungspolitik und soziale Demokratie]]
 
 Kühnert beschreibt von innen, wie die Politik seit den Neunzigern „verlernt hat, in diesen Kategorien zu denken“: Löhne, Steuern, Verteilung, öffentliche Infrastruktur, Wohnen ([[Zeitgeist/Kevin Kuehnert — Lobbyist fuer die Zivilgesellschaft#Die verschobene Frage: vom Sozialen ins Kulturelle|MARCANT]]). Von Lucke zieht in dieser Sendung den härteren Schluss für die SPD: Sie schmiede die Nägel zu ihrem eigenen Sarg.

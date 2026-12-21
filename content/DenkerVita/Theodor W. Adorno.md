@@ -21,16 +21,16 @@ tags: [denker-vita, philosophie, kapitalismus, kulturkritik, dialektik]
 > [!info] Wer spricht?
 > **Theodor W. Adorno** (*11. September 1903, Frankfurt am Main — †6. August 1969, Visp, Schweiz*) — Philosoph, Soziologe, Musiktheoretiker, Mitbegründer der Kritischen Theorie.
 >
-> Sohn eines jüdischen Weinhändlers und einer italienisch-katholischen Sängerin, promovierte er mit 21 über Husserl, studierte Komposition bei Alban Berg in Wien und emigrierte 1934 vor den Nazis — erst nach Oxford, dann über New York nach Los Angeles.
+> Sohn eines Weingroßhändlers aus jüdischer Familie und einer katholischen Opernsängerin, der Tochter eines korsischen Offiziers ([NDB](https://www.deutsche-biographie.de/gnd118500775.html)), promovierte er mit 21 über Husserl, studierte Komposition bei Alban Berg in Wien und emigrierte 1934 vor den Nazis — erst nach Oxford, dann über New York nach Los Angeles.
 >
-> Sein Schlüsselmoment: Im amerikanischen Exil schreibt er zusammen mit Max Horkheimer die *Dialektik der Aufklärung* — ein Buch, das die Vernunft selbst als Instrument der Herrschaft entlarvt und nach dem Krieg wie eine Bombe einschlägt. Zurück in Frankfurt wird Adorno zur intellektuellen Legende: Seine Vorlesungen sind überfüllt, seine Rundfunkauftritte legendär. Doch als 1968 die Studenten ernst machen mit seiner Kritik, weigert er sich mitzugehen. Im April 1969 [sprengen sie seine Vorlesung](https://studentenbewegung-frankfurt.de/22-04-1969-das-busenattentat/), dreieinhalb Monate später stirbt er an einem [Herzinfarkt](https://sinn-und-form.de/?kat_id=18&tabelle=leseprobe&titel_id=7215).
+> Sein Schlüsselmoment: Im amerikanischen Exil schreibt er zusammen mit Max Horkheimer die *Dialektik der Aufklärung* — ein Buch, das die Vernunft selbst als Instrument der Herrschaft entlarvt. Es erscheint 1947 in Amsterdam und bleibt fast zwei Jahrzehnte ein [Geheimtipp](https://zeithistorische-forschungen.de/site/40208223/default.aspx), bis die Studenten es entdecken. Zurück in Frankfurt wird Adorno zur intellektuellen Legende: Seine Vorlesungen sind überfüllt, seine Rundfunkauftritte legendär. Doch als 1968 die Studenten ernst machen mit seiner Kritik, weigert er sich mitzugehen. Im April 1969 [sprengen sie seine Vorlesung](https://studentenbewegung-frankfurt.de/22-04-1969-das-busenattentat/), dreieinhalb Monate später stirbt er an einem [Herzinfarkt](https://sinn-und-form.de/?kat_id=18&tabelle=leseprobe&titel_id=7215).
 >
-> Wichtigste Werke: *Dialektik der Aufklärung* (1944, mit Horkheimer), *Minima Moralia* (1951), *Negative Dialektik* (1966), *Ästhetische Theorie* (1970, posthum)
+> Wichtigste Werke: *Dialektik der Aufklärung* (1944/47, mit Horkheimer), *Minima Moralia* (1951), *Negative Dialektik* (1966), *Ästhetische Theorie* (1970, posthum)
 > Kernkonzepte: Negative Dialektik, Kulturindustrie, Verblendungszusammenhang, Verdinglichung, Bestimmte Negation
 
 ## Biografie
 
-Theodor Ludwig Wiesengrund wächst in Frankfurt am Main auf — ein Einzelkind zwischen zwei Welten. Sein Vater Oscar Alexander Wiesengrund ist ein wohlhabender Weinhändler jüdischer Herkunft, zum Protestantismus konvertiert. Seine Mutter Maria Calvelli-Adorno della Piana ist eine ehemalige professionelle Sängerin italienisch-katholischer Abstammung, deren Mädchenname der Sohn später als Künstlernamen annehmen wird. Es ist die Mutter, die dem Jungen die Musik gibt — und damit die Sensibilität für das, was sich mit Begriffen nicht fassen lässt.
+Theodor Ludwig Wiesengrund wächst in Frankfurt am Main auf — ein Einzelkind zwischen zwei Welten. Sein Vater Oscar Alexander Wiesengrund ist ein wohlhabender Weinhändler jüdischer Herkunft, zum Protestantismus konvertiert. Seine Mutter Maria Calvelli-Adorno della Piana ist eine ehemalige Opernsängerin, katholisch, Tochter eines korsischen Offiziers, deren Mädchenname der Sohn später als Künstlernamen annehmen wird. Es ist die Mutter, die dem Jungen die Musik gibt — und damit die Sensibilität für das, was sich mit Begriffen nicht fassen lässt.
 
 Der erste prägende Moment: **Mit 15** liest Adorno zusammen mit seinem Schulfreund Siegfried Kracauer die *Kritik der reinen Vernunft* von Kant — Zeile für Zeile, Samstag für Samstag. Kracauer, 14 Jahre älter und bereits Journalist, wird zum intellektuellen Ziehvater. Adorno lernt: Philosophie ist keine akademische Übung, sondern Werkzeug zur Durchdringung der Wirklichkeit.
 
@@ -38,9 +38,9 @@ Der erste prägende Moment: **Mit 15** liest Adorno zusammen mit seinem Schulfre
 
 **1931**: Habilitation in Frankfurt mit einer Arbeit über Kierkegaard. Er wird Privatdozent — gerade als die Nazis an die Macht kommen. **1933** wird ihm die Lehrbefugnis entzogen. **1934** Emigration nach Oxford, wo er als fortgeschrittener Student demütigende Jahre verbringt. **1938** Übersiedlung nach New York, dann nach **Los Angeles** — wo die deutsche Exilgemeinde in Hollywood eine eigene Welt bildet: Thomas Mann, Bertolt Brecht, Arnold Schönberg, Max Horkheimer.
 
-Hier, im sonnigen Kalifornien, entsteht das dunkelste Buch der deutschen Nachkriegsphilosophie: die **Dialektik der Aufklärung** (1944, mit Horkheimer). Die These: Die Aufklärung, die angetreten war, den Menschen von Aberglauben und Naturangst zu befreien, hat ihn in neue Knechtschaft geführt. Die Vernunft ist zum Instrument der Herrschaft geworden. Im selben Geist entstehen die *Minima Moralia* (1951) — aphoristische „Reflexionen aus dem beschädigten Leben", geschrieben in der Gewissheit, dass es kein unbeschädigtes mehr gibt.
+Hier, im sonnigen Kalifornien, entsteht das dunkelste Buch der deutschen Nachkriegsphilosophie: die **Dialektik der Aufklärung** (1944/47, mit Horkheimer). Die These: Die Aufklärung, die angetreten war, den Menschen von Aberglauben und Naturangst zu befreien, hat ihn in neue Knechtschaft geführt. Die Vernunft ist zum Instrument der Herrschaft geworden. Im selben Geist entstehen die *Minima Moralia* (1951) — aphoristische „Reflexionen aus dem beschädigten Leben", geschrieben in der Gewissheit, dass es kein unbeschädigtes mehr gibt.
 
-**1949 Rückkehr nach Frankfurt**. Adorno wird rasch zum einflussreichsten Intellektuellen der jungen Bundesrepublik. Von 1959 bis 1969 gibt er die meisten Vorträge, Interviews und Rundfunkbeiträge aller deutschen Philosophen. Seine Vorlesungen sind legendär überfüllt: Menschen reisen aus der ganzen Welt an, um ihn einmal live zu hören. Der Philosoph Odo Marquard formuliert: *„Adorno muss man gehabt haben wie die Masern."*
+**1949 Rückkehr nach Frankfurt**. Adorno wird rasch zum einflussreichsten Intellektuellen der jungen Bundesrepublik. Für die fünfziger und sechziger Jahre sind fast 300 Rundfunkbeiträge und mehr als 300 öffentliche Auftritte gezählt ([Schwarz 2011](https://zeithistorische-forschungen.de/2-2011/4700)). Seine Vorlesungen sind legendär überfüllt: Menschen reisen aus der ganzen Welt an, um ihn einmal live zu hören. Der Philosoph Odo Marquard formuliert: *„Adorno muss man gehabt haben wie die Masern."*
 
 **1966** erscheint sein philosophisches Hauptwerk: die *Negative Dialektik* — eine Philosophie, die sich weigert, in der Identität von Denken und Sein zur Ruhe zu kommen. **1968** bricht die Studentenrevolte los — die Studenten, die Adorno selbst zu kritischen Denkern erzogen hat, wollen handeln. Adorno weigert sich: Er sieht in der Bewegung die Gefahr eines neuen Faschismus. Als Studenten sein Institut besetzen, lässt er die Polizei räumen. Die Enttäuschung ist beiderseitig und bitter.
 
@@ -48,7 +48,7 @@ Am **6. August 1969** stirbt Theodor W. Adorno an einem Herzinfarkt während ein
 
 ## Bücher & Publikationen
 
-- [Dialektik der Aufklärung (1944, mit Max Horkheimer)](https://www.genialokal.de/Suche/?q=adorno+horkheimer+dialektik+aufklaerung) — Vernunft als Herrschaftsinstrument; die Aufklärung schlägt in Mythologie um
+- [Dialektik der Aufklärung (1944/47, mit Max Horkheimer)](https://www.genialokal.de/Suche/?q=adorno+horkheimer+dialektik+aufklaerung) — Vernunft als Herrschaftsinstrument; die Aufklärung schlägt in Mythologie um
 - [Minima Moralia (1951)](https://www.genialokal.de/Suche/?q=adorno+minima+moralia) — „Reflexionen aus dem beschädigten Leben"; Aphorismen aus dem Exil
 - [Negative Dialektik (1966)](https://www.genialokal.de/Suche/?q=adorno+negative+dialektik) — Philosophisches Hauptwerk; Denken gegen die Identität
 - [Ästhetische Theorie (1970, posthum)](https://www.genialokal.de/Suche/?q=adorno+aesthetische+theorie) — Kunst als letzter Ort der Wahrheit; unvollendet
@@ -76,7 +76,7 @@ Am **6. August 1969** stirbt Theodor W. Adorno an einem Herzinfarkt während ein
 
 ## Politische Einordnung
 
-Adorno war Marxist in dem Sinne, dass er den Kapitalismus als strukturelles Grundübel analysierte — aber er hat sich vom orthodoxen Marxismus distanziert. Er teilte nicht die Hoffnung auf eine revolutionäre Arbeiterklasse (die längst dem Konsum verfallen war) und lehnte den real existierenden Sozialismus ab. Die Kritische Theorie ist „Negation der Negation, welche nicht in Position übergeht" — also Kritik ohne alternatives Programm. Das brachte ihm den Vorwurf des „Grand Hotel Abgrund" ein (Georg Lukács): intellektueller Pessimismus als Luxus.
+Adorno war Marxist in dem Sinne, dass er den Kapitalismus als strukturelles Grundübel analysierte — aber er hat sich vom orthodoxen Marxismus distanziert. Er teilte nicht die Hoffnung auf eine revolutionäre Arbeiterklasse (die längst dem Konsum verfallen war) und lehnte den real existierenden Sozialismus ab. Walther Ziegler fasst die Kritische Theorie als „Negation der Negation, welche nicht in Position übergeht“, also als Kritik ohne fertiges Gegenprogramm; die zweite Hälfte der Formel stammt aus der *Negativen Dialektik* (→ [[Denker/Walther Ziegler — Adorno in 60 Minuten|Ziegler — Adorno]]). Das brachte ihm den Vorwurf des „Grand Hotel Abgrund" ein (Georg Lukács): intellektueller Pessimismus als Luxus.
 
 ## Verbindungen zu anderen Denkern
 
@@ -92,3 +92,6 @@ Adorno war Marxist in dem Sinne, dass er den Kapitalismus als strukturelles Grun
 - [[Adorno und Becker — Erziehung zur Muendigkeit|Adorno und Becker — Erziehung zur Mündigkeit]] — Das letzte Rundfunkgespräch vom Juli 1969: warum so viele den Erwachsenen nur spielen, und wie Schule zum Widerspruch erziehen könnte
 - [[Walther Ziegler — Adorno in 60 Minuten]] — Zugängliche Einführung in Adornos Gesamtwerk
 - [[Gedanken/Gefangene des Systems — Elitenerziehung und die Verrohung der Macht|Gefangene des Systems]] — *Erziehung nach Auschwitz* als Wurzel einer Hypothese über Macht: Wer hart ist gegen sich, erkauft sich das Recht, hart gegen andere zu sein (Luc)
+
+> [!note] Korrigiert am 22.12.2026
+> Hier stand, Adornos Mutter sei Italienerin gewesen; sie war die Tochter eines korsischen Offiziers. Die *Dialektik der Aufklärung* schlug nach dem Krieg auch nicht „wie eine Bombe“ ein, sie blieb fast zwei Jahrzehnte ein Geheimtipp. Und dass kein deutscher Philosoph mehr im Rundfunk sprach, hat niemand ausgezählt.

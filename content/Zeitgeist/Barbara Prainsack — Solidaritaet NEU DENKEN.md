@@ -286,6 +286,10 @@ Prainsack will die Interessen künftiger Generationen in Gesetzgebung und Regier
 
 Fast dasselbe Argument, aus anderer Richtung. Beide halten einen Rechtsstatus für Fluss oder Bergkette für unumgänglich und beantworten den Einwand, die Natur könne nicht sprechen, mit dem Unternehmen, das auch Rechtsperson ist und für das jemand spricht. Wesche denkt aus der Eigentumstheorie (der Fluss als Eigentümer seiner selbst, das Bibliotheksbuch, „Eigentum verpflichtet"), Prainsack aus einer Solidarität, die über den Menschen hinausreicht; dass sie trotzdem beim Satz landet, man sei entweder Eigentümer oder Eigentum, zeigt, wie sehr auch sie innerhalb der Eigentumsordnung argumentieren muss.
 
+### → [[Denker/Hanno Sauer — Klasse#Trägt ein Boden ohne Deckel?|Hanno Sauer — Klasse]]
+
+Der Philosoph Hanno Sauer will den Armen einen sicheren Boden geben, statt den Reichen einen Deckel zu setzen. Die Nachbesprechung dort hält ihm entgegen, was auch Prainsack sagt: Viele Berechtigte beantragen ihre Leistungen nicht, aus Scham und wegen des Aufwands.
+
 ### → [[Geistesblitz/Stephan Marks und Aladin El-Mafaalani — Unter der Wut die Scham|Stephan Marks — Unter der Wut die Scham?]]
 
 Marks' Satz „In dem Moment können wir nicht großzügig sein" ist die psychologische Seite von Prainsacks These, dass Großzügigkeit erst wächst, wo man sich aufgefangen weiß. Sein Programm einer menschenwürdigen Behörde ist ihr drittes Prinzip, Demütigung vermeiden, in einer anderen Sprache. Eine Unterscheidung, die bei Prainsack nicht vorkommt, bringt er mit: Neben der alten Härte warnt er vor der neuen Schonung, Scham sei zuzumuten, ohne zu beschämen. Prainsacks Prinzip sagt, was eine Institution unterlassen soll, Marks' Formel, was sie dann noch darf.

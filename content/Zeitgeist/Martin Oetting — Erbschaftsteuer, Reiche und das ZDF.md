@@ -289,6 +289,10 @@ Was Oetting für die Firma behauptet, rechnet die Jirmann-Studie dort für Miets
 
 Laschyk liefert den Fall zu Oettings „Armrechnen“: Döpfners Springer-Anteile gingen als Schenkung über. Das passt zum Befund im Faktencheck, dass 28 der 34 Erlassfälle 2025 Schenkungen waren, bei denen sich Stichtag und Empfänger wählen lassen. Laschyk verbindet die beiden Hälften, die Oetting nur nebeneinanderstellt, Steuerprivileg und Medienmacht.
 
+### → [[Zeitgeist/Miriam Rehm — Was der Staat ueber Reiche nicht wissen will#Was entscheidet Karlsruhe?|Miriam Rehm — Was der Staat über Reiche nicht wissen will]]
+
+Bei Rehm steht der Bericht von der Verhandlung, um die es hier geht. Das Gericht wollte ausdrücklich Daten dazu, wie viel verschont wird. Rehm erklärt, warum es so wenige gibt.
+
 ### → [[Uwe Krueger — Mainstream und kritische Journalistik|Uwe Krüger — Mainstream und die Aufgaben einer kritischen Journalistik]]
 
 Krügers Indexing-Hypothese nach Bennett erklärt die ZDF-Frage besser als der Vorwurf der Inkompetenz: Medien bilden das Meinungsspektrum ab, das in Parlament und Regierung herrscht. Der Journalist bot der Ministerin genau die zwei Positionen an, die in ihrer Partei streiten, Radtkes Gerechtigkeitsstimmen und das „Gift“-Argument. Problematisch wird das nach Krüger erst, wenn der Elitendiskurs ein relevantes Argument nicht mehr enthält.

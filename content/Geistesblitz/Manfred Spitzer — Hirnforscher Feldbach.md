@@ -273,7 +273,7 @@ Dieser Vortrag und der KI-Vortrag ergänzen sich: hier die neurobiologischen Gru
 
 ### → [[Neue Akropolis — Der Mensch ist besser als sein Ruf]]
 
-Beide betonen: Einsamkeit ist genauso schädlich wie 15 Zigaretten täglich (Spitzer), und soziale Verbindung ist biologische Notwendigkeit (Neue Akropolis). Der Korrumpierungseffekt — äußere Belohnung zerstört innere Motivation — entspricht exakt Spitzers Lernturbo: der geht nur bei Überraschung an, nicht bei angekündigter Belohnung.
+Beide halten die echte Begegnung für unersetzlich. Spitzer nennt Facebook das Popcorn unter den sozialen Kontakten, „leere Kalorien und Luft“; der Vortrag der Neuen Akropolis zählt Einsamkeit zu den großen Gesundheitsrisiken. Und der Korrumpierungseffekt, nach dem eine angekündigte Belohnung die innere Motivation schwächt, erinnert an Spitzers Lernturbo, der nur bei Überraschung anspringt (so unsere Einordnung).
 
 ### → [[Hans-Peter Dürr — Die neue Physik]]
 

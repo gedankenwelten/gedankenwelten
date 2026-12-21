@@ -32,11 +32,11 @@ aliases:
 Quelle: [Über Chantal Mouffe — Das Politische und die Politik](https://www.youtube.com/watch?v=xflMX2cKqf8) — Philosophische Praxis im Netz
 
 > [!info] Wer spricht?
-> **Chantal Mouffe** (*1943, Belgien*) — Politische Theoretikerin und Philosophin. Lehrt an der University of Westminster in London, arbeitet regelmäßig an der Universität für Angewandte Kunst Wien. Verheiratet war sie mit dem argentinischen Philosophen **Ernesto Laclau** (1935–2014), mit dem sie 1985 das einflussreiche Werk *Hegemonie und sozialistische Strategie* verfasste — ein Grundlagentext des Post-Marxismus.
+> **Chantal Mouffe** (*1943, Belgien*) — Politische Theoretikerin und Philosophin. Lehrt an der University of Westminster in London, arbeitet regelmäßig an der Universität für Angewandte Kunst Wien. Verheiratet war sie mit dem argentinischen Philosophen **Ernesto Laclau** (1935–2014), mit dem sie 1985 das einflussreiche Werk *Hegemony and Socialist Strategy* verfasste (deutsch 1991 als *Hegemonie und radikale Demokratie*) — ein Grundlagentext des Post-Marxismus.
 >
 > Mouffe war eine der ersten, die den Aufstieg des Rechtspopulismus — in Österreich durch Haider, später europaweit — theoretisch antizipiert und analysiert hat, lange bevor es mainstream-politikwissenschaftlich anerkannt wurde.
 >
-> Wichtigste Werke: *Hegemonie und sozialistische Strategie* (1985, mit Laclau), *Das demokratische Paradox* (2000), *Über das Politische* (2005), *Agonistik* (2013), *Für einen linken Populismus* (2018)
+> Wichtigste Werke: *Hegemony and Socialist Strategy* (1985, mit Laclau; deutsch *Hegemonie und radikale Demokratie*, 1991), *Das demokratische Paradox* (2000), *Über das Politische* (2005), *Agonistik* (2013), *Für einen linken Populismus* (2018)
 > Kernkonzepte: Das Politische vs. die Politik, Antagonismus, Agonismus, Radikale Demokratie, Hegemonie
 
 ---

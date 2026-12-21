@@ -176,7 +176,7 @@ Wer ihn liest, liest einen Kaufmann, der seinem eigenen Stand ins Gesicht sah, u
 ## Verbindungen zu anderen Denkern
 
 - **[[DenkerVita/Yuval Noah Harari|Yuval Noah Harari]]** → Sein bekanntester Schüler. Seit seinem ersten Kurs im Jahr 2000 meditiert Harari täglich und geht jedes Jahr in ein langes Schweige-Retreat; davon erzählt das Schlusskapitel „Meditation“ in *21 Lektionen für das 21. Jahrhundert* (2018). *Homo Deus* ist Goenka gewidmet, „who lovingly taught me important things“, der ihn liebevoll wichtige Dinge lehrte.
-- **[[DenkerVita/B.R. Ambedkar|B.R. Ambedkar]]** → Beide lehnen den Buddha als Vishnu-Avatar ab und die Kaste nach Geburt; Ambedkar trat 1956 mit fast einer halben Million Dalits zum Buddhismus über, Goenka verlangte von niemandem eine Konversion.
+- **[[DenkerVita/B.R. Ambedkar|B.R. Ambedkar]]** → Beide lehnen den Buddha als Vishnu-Avatar ab und die Kaste nach Geburt; Ambedkar trat 1956 mit Hunderttausenden Dalits zum Buddhismus über, Goenka verlangte von niemandem eine Konversion.
 - **[[DenkerVita/Suraj Yengde|Suraj Yengde]]** → Yengdes Navayana-Buddha „geht mit offenen Augen“ und misstraut der Versenkung, die es sich bequem macht. Dieselbe Quelle, zwei Begriffe von Befreiung.
 - **[[DenkerVita/Thich Nhat Hanh|Thich Nhat Hanh]]** → Zeitgenossen aus zwei Zweigen des Buddhismus: Thay aus dem vietnamesischen Zen, Mönch und Dichter, Goenka aus der burmesischen Laienlinie des Theravāda, Kaufmann und Techniker der Stille. Thay trägt die Achtsamkeit in den Alltag, Goenka in die Klausur; beide wehren sich gegen das Etikett einer Sekte.
 - **[[DenkerVita/Dalai Lama|Dalai Lama]]** → Die säkulare Ethik des Dalai Lama setzt eine Schulung des Geistes voraus, die Goenka als Technik für alle anbot.

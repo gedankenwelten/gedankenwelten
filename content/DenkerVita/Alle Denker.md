@@ -74,7 +74,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Aziz Abu Sarah|Aziz Abu Sarah]]** — Palästinensischer Friedensstifter & Kulturunternehmer (Ostjerusalem), Mitgründer MEJDI Tours (Dual-Narrative-Methode), National Geographic Explorer, TED Fellow, Co-CEO InterAct International; vom Rache suchenden Jugendlichen zum Versöhner; Crossing Boundaries (2020), The Future Is Peace (2026, mit Maoz Inon)
 
-**[[DenkerVita/B.R. Ambedkar|B.R. Ambedkar]]** — Jurist, Ökonom und Architekt der indischen Verfassung (1891–1956); als „Unberührbarer“ geboren, zwei Doktortitel (Columbia, LSE); *Annihilation of Caste* (1936), Abschaffung der Unberührbarkeit in der Verfassung von 1950; konvertierte 1956 mit einer halben Million Anhängern zum Navayana-Buddhismus — *Babasaheb*
+**[[DenkerVita/B.R. Ambedkar|B.R. Ambedkar]]** — Jurist, Ökonom und Architekt der indischen Verfassung (1891–1956); als „Unberührbarer“ geboren, zwei Doktortitel (Columbia, LSE); *Annihilation of Caste* (1936), Abschaffung der Unberührbarkeit in der Verfassung von 1950; konvertierte 1956 mit Hunderttausenden Anhängern zum Navayana-Buddhismus — *Babasaheb*
 
 **[[DenkerVita/Sibylle Anderl|Sibylle Anderl]]** — Astrophysikerin, Philosophin und Wissenschaftsjournalistin (Co-Ressortleiterin Wissen der ZEIT, vorher Leiterin des Wissenschaftsressorts von FAZ/FAS); promoviert über Stoßwellen im interstellaren Medium, Wissenschaftsphilosophie der Astrophysik; *Bequeme neue Welt* (2026): Wer sich jede Mühe abnehmen lässt, verlernt Denken, Urteilskraft und den Umgang mit anderen Menschen
 

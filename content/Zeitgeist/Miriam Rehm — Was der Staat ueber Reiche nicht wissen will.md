@@ -330,7 +330,7 @@ Beim Argument der Doppelbesteuerung steht die Rechtsprechung auf Rehms Seite. Da
 > Quelle: [Krebs & Kaczmarczyk 2025, Wirtschaftliche Auswirkungen von Militärausgaben in Deutschland](https://www.vwl.uni-mannheim.de/media/Lehrstuehle/vwl/Krebs/Studie_militaer_final-1.pdf) · [Kiel Institut, Guns and Growth (Ilzetzki, 14.02.2025)](https://www.kielinstitut.de/media/news/guns-and-growth-the-economic-consequences-of-surging-defense-spending/)
 
 > [!warning] Vereinfacht — Wien: „ein Viertel genossenschaftlich und gemeinnützig“
-> Nach der Stadt Wien sind 23 Prozent der Wohnungen Gemeindebau und öffentlicher Wohnbau, 17 Prozent gehören gemeinnützigen Bauträgern, 35 Prozent sind freifinanzierte Miete, 19 Prozent Eigentum. Der gemeinwohlorientierte Teil ist mit rund 40 Prozent größer, als Rehm sagt. Ihr Argument wird dadurch eher stärker.
+> Nach der Statistik der Stadt leben 23 Prozent der Bevölkerung im Gemeindebau und öffentlichen Wohnbau, 17 Prozent bei gemeinnützigen Bauträgern, 35 Prozent in freifinanzierter Miete, 19 Prozent im Eigentum (Stand 31.10.2025). Der gemeinwohlorientierte Teil ist mit rund 40 Prozent größer, als Rehm sagt. Ihr Argument wird dadurch eher stärker.
 > Quelle: [Stadt Wien, Wien in Zahlen 2026](https://www.wien.gv.at/pdf/ma23/wien-in-zahlen-2026.pdf)
 
 > [!success] Bestätigt — Lohnlücke 16 Prozent, mit Arbeitszeit knapp 40
@@ -444,7 +444,11 @@ Darity zeigt für die USA, dass Bildung die Vermögenslücke zwischen Schwarzen 
 
 ### → [[Schoener Wohnen|Panorama: Schöner Wohnen]]
 
-Rehms Wien steht dort unter „Wem gehört der Boden?“. Unser Faktencheck kommt auf rund 40 Prozent gemeinwohlorientierte Wohnungen, mehr als sie sagt. Sie wohnt selbst genossenschaftlich, nennt das „Riesenluxus“ und erwähnt den Streit über die Vergabe, eine Antwort aus eigener Erfahrung auf die Reibung des Panoramas, wer in Wien hineindarf. Ihre Bemerkung, eine Steuer auf Boden sei selbst nach neoklassischer Theorie besonders effizient, stützt die Bodenwertsteuer, die das Panorama durchrechnet.
+Rehms Wien steht dort unter „Wem gehört der Boden?“. Nach unserem Faktencheck leben rund 40 Prozent der Bevölkerung in gemeinwohlorientierten Wohnungen, mehr, als sie sagt. Sie wohnt selbst genossenschaftlich, nennt das „Riesenluxus“ und erwähnt den Streit über die Vergabe, eine Antwort aus eigener Erfahrung auf die Reibung des Panoramas, wer in Wien hineindarf. Ihre Bemerkung, eine Steuer auf Boden sei selbst nach neoklassischer Theorie besonders effizient, stützt die Bodenwertsteuer, die das Panorama durchrechnet.
+
+### → [[Zeitgeist/Martin Oetting — Erbschaftsteuer, Reiche und das ZDF#Die Stundung, die niemand braucht|Martin Oetting — Die Erbschaftsteuer, Katherina Reiche und das ZDF]]
+
+Dasselbe Karlsruher Verfahren, von der anderen Seite. Oetting rechnet am einzelnen Erben vor, was die Verschonung ausmacht, und fragt, warum eine Stundung nicht genügt; Karlsruhe hielt sie 2014 nicht für gleich wirksam. Rehm fragt, woher das Gericht die Zahlen nehmen soll, um das heute zu prüfen.
 
 ### → [[DenkerVita/Miriam Rehm|Miriam Rehm — DenkerVita]]
 

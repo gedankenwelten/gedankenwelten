@@ -45,7 +45,7 @@ Im Oktober 2026 saß er für Kompass Europa im Studio der SRF-*Arena*, neben den
 
 ## Empfehlenswerte Videos & Vorträge
 
-- [UBS Center — Die Schweiz im Spannungsfeld der Grossmächte](https://www.youtube.com/watch?v=rKWwVr7kAQ8&t=1462) — Wirtschaftspodium an der Universität Zürich, 05.05.2026. Panel „Handelsnation Schweiz unter Druck“ ab ▶ 24:22, mit Alexandra Janssen, Monika Rühl und Eva Herzog, Moderation Urs Gredig. Sieber über den Iran-Krieg in der Lieferkette, die Integrationsmethode und warum er ein Nein für verkraftbar hält.
+- [UBS Center — Die Schweiz im Spannungsfeld der Grossmächte](https://www.youtube.com/watch?v=rKWwVr7kAQ8&t=1462) — Wirtschaftspodium des UBS Center, Kongresshaus Zürich, 05.05.2026. Panel „Handelsnation Schweiz unter Druck“ ab ▶ 24:22, mit Alexandra Janssen, Monika Rühl und Eva Herzog, Moderation Urs Gredig. Sieber über den Iran-Krieg in der Lieferkette, die Integrationsmethode und warum er ein Nein für verkraftbar hält.
 - [SRF Arena zum EU-Vertragspaket](https://www.srf.ch/news/schweiz/arena-zu-eu-paket-martullo-blocher-fdp-mitte-und-sp-verraten-das-land) — 02.10.2026, mit Magdalena Martullo-Blocher und Jon Pult unter den Gästen.
 
 ---

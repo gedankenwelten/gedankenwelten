@@ -281,5 +281,5 @@ Der Verius-Fonds als frischer Fall zu Hartmanns Satz, Elite sei immer Macht. Run
 > - Hartmann sagt: Elite ist immer Macht. *Kann man dann überhaupt eine „gute Elite“ wollen, oder nur eine kontrollierte?*
 > - Cum-Ex war nach dem Bundesgerichtshof Steuerhinterziehung, die Verfahren dauern über ein Jahrzehnt. *Was nützt ein Gesetz, wenn seine Durchsetzung langsamer ist als die Verjährung?*
 > - Ternès setzt auf Vorbilder, Hartmann auf Kontrolle. *Wer kontrolliert, wenn die, die kontrollieren sollen, aus demselben schmalen Rand kommen wie die Kontrollierten?*
-> - In zwanzig Jahren sank der Anteil der Akademikerkinder in der Studienstiftung von 75 auf 70 Prozent und stieg wieder auf gut 73. *Was hält eine Auswahl so fest, die sich ändern will?*
+> - In zwanzig Jahren, so rechnet Hartmann, sank der Anteil der Akademikerkinder in der Studienstiftung von 75 auf 70 Prozent und stieg wieder auf gut 73. *Was hält eine Auswahl so fest, die sich ändern will?*
 > - Möller schlug vorsichtig vor, „vielleicht“ müsse man aufhören, über Eliten zu sprechen, und sagte dann, so sei es „tatsächlich nicht gemeint“ gewesen. *Wann hilft ein neues Wort, und wann versteckt es nur, was man mit dem alten noch sehen konnte?*

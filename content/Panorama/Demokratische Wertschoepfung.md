@@ -223,7 +223,7 @@ Kave Bulambos Satz *„uns gehören diese Plattformen nicht"* ist die Diagnose, 
 
 ### → [[Zeitgeist/Die Anstalt — Warum Wohnen unbezahlbar wird|Die Anstalt — Warum Wohnen unbezahlbar wird]]
 
-Wohnen als Testfall des Prinzips: Wiener Gemeindebau und gemeinnützige Bauvereinigungen halten knapp eine Million Wohnungen dauerhaft in gemeinwohlgebundener Hand — die Kostenmiete läuft nicht aus, weil keine Aktionäre auf Rendite warten. Deutschland fördert stattdessen befristete Bindungen an privatem Eigentum und zahlt jährlich zwanzig Milliarden Miethilfe an dieselben Eigentümer. Derselbe Bedarf, zwei Rechtsformen, gegensätzliches Ergebnis.
+Wohnen als Testfall des Prinzips: In Österreich halten Gemeinden, allen voran Wien, und gemeinnützige Bauvereinigungen knapp eine Million Wohnungen dauerhaft in gemeinwohlgebundener Hand — die Kostenmiete läuft nicht aus, weil keine Aktionäre auf Rendite warten. Deutschland fördert stattdessen befristete Bindungen an privatem Eigentum und zahlt jährlich zwanzig Milliarden Miethilfe an dieselben Eigentümer. Derselbe Bedarf, zwei Rechtsformen, gegensätzliches Ergebnis.
 
 ### → [[GoodNews/ARTE Re — Wenn Arbeiter Chefs werden|ARTE Re — Wenn Arbeiter Chefs werden]]
 

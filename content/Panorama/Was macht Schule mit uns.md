@@ -172,7 +172,7 @@ Ein Teil der Sortierung läuft über die Schulwahl. Seit zehn Jahren gehen 9 Pro
 
 <details><summary>Weitere Stimmen (15)</summary>
 
-- **[[NANO Talk - Eliten Machtmissbrauch und Verantwortung#Die Studienstiftung|Michael Hartmann (NANO Talk)]]:** Die Reform der Studienstiftung senkte den Anteil der Akademikerkinder von 75 auf 70 Prozent, „aktuell liegen sie wieder bei gut 73 %“; für die Machteliten spiele sie ohnehin „eine völlig untergeordnete Rolle“.
+- **[[NANO Talk - Eliten Machtmissbrauch und Verantwortung#Die Studienstiftung|Michael Hartmann (NANO Talk)]]:** Nach seiner Rechnung senkte eine Reform der Studienstiftung den Anteil der Akademikerkinder von 75 auf 70 Prozent, „aktuell liegen sie wieder bei gut 73 %“ (die Stiftung selbst zählt unter den Neuaufgenommenen 2025 rund 71 Prozent); für die Machteliten spiele sie ohnehin „eine völlig untergeordnete Rolle“.
 - **[[Geistesblitz/Bjoern Noelte und Heinz-Peter Meidinger — Besser lernen ohne Noten#Der Vergleich und der Bücherschrank|Björn Nölte]]:** Der Notenvergleich bevorzugt, wer den „heimischen Bücherschrank“ hat, und ist darum „wahnsinnig ungerecht“.
 - **[[Geistesblitz/Bjoern Noelte und Heinz-Peter Meidinger — Besser lernen ohne Noten#Der Vergleich und der Bücherschrank|Heinz-Peter Meidinger]]:** Die Note spiegelt die Herkunft, aber ohne Noten verschwindet die Kopplung nicht; wie wollte eine notenfreie Schule sie lösen?
 - **[[Michael Hartmann — Herkunft schlaegt Parteibuch#Die Zahl, an der alles hängt|Michael Hartmann]]:** Herkunft schlägt sogar das Parteiprogramm; Großbürgerkinder stellen ein Viertel der Elite.

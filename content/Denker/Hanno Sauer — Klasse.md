@@ -361,7 +361,7 @@ Mau fragt, warum eine Ungleichheit, die die meisten für zu groß halten, so fol
 
 ### → [[Denker/Paul Ricoeur — Die zweite Naivitaet#4. Die zweite Naivität — Verdacht und Vertrauen|Paul Ricœur — Die zweite Naivität]]
 
-Sauer ordnet seine Methode selbst bei Ricœurs Hermeneutik des Verdachts ein: Unter der offiziellen Geschichte sucht er die eigentliche, wie Marx und Nietzsche. Ricœur kennt die Gefahr, die unsere Einschätzung bei der Aretokratie benennt: Wer nur entlarvt, hört irgendwann nichts mehr, und wer nur fragt, was eine Forderung dem Fordernden bringt, prüft die Forderung nicht mehr. Sauers Mittel gegen den Zynismus ist das ironische Mitspielen, „wir sind alle mal Sünder“. Ricœurs Mittel ist ein Hinhören nach der Kritik, das sich trotzdem ansprechen lässt, und vielleicht antwortet das auf die Frage der Note, ob eine Geste ehrlich sein und zugleich etwas über den Status sagen kann.
+Sauer ordnet seine Methode selbst bei Ricœurs Hermeneutik des Verdachts ein: Unter der offiziellen Geschichte sucht er die eigentliche, wie Marx und Nietzsche. Mit Ricœur gelesen, zeigt sich die Gefahr, die unsere Einschätzung bei der Aretokratie benennt: Wer nur entlarvt, hört irgendwann nichts mehr, und wer nur fragt, was eine Forderung dem Fordernden bringt, prüft die Forderung nicht mehr. Sauers Mittel gegen den Zynismus ist das ironische Mitspielen, „wir sind alle mal Sünder“. Ricœurs Mittel ist ein Hinhören nach der Kritik, das sich trotzdem ansprechen lässt, und vielleicht antwortet das auf die Frage der Note, ob eine Geste ehrlich sein und zugleich etwas über den Status sagen kann.
 
 ### → [[Denker/Andreas Reckwitz — Fortschritt NEU DENKEN#Warum Verlust nach einem Schuldigen ruft|Andreas Reckwitz — Fortschritt NEU DENKEN]]
 
@@ -374,6 +374,10 @@ Sauers Angst der Reichen, gebaut: Er spricht von sehr hohen Hecken und der Angst
 ### → [[Panorama/Wie viel Reichtum vertraegt eine Demokratie#Braucht Reichtum eine Grenze?|Wie viel Reichtum verträgt eine Demokratie? — Braucht Reichtum eine Grenze?]]
 
 Hier steht Sauer als Stimme neben Robeyns, Blom, Engelhorn und Linartas, die den Deckel wollen, und unter „Wem gehört was?“ neben Mondragón und Sitek. Die Nachbesprechung oben hat beide Fragen fortgeschrieben.
+
+### → [[Zeitgeist/Barbara Prainsack — Solidaritaet NEU DENKEN#Faktencheck|Barbara Prainsack — Solidarität NEU DENKEN]]
+
+Sauers Boden unter allen hat ein Loch, das auch Prainsack beschreibt: Wer sich schämt, beantragt nicht. Bei der Grundsicherung im Alter verzichten rund 60 Prozent der Berechtigten, beim Arbeitslosengeld II war es gut die Hälfte. In Österreich fiel der Anteil nach einer Reform von 53 auf 30 Prozent, der Boden lässt sich also dichter machen.
 
 ### → [[Geistesblitz/ARTE — ADHS Ein Leben voller Huerden#Mega-Trend, Modediagnose|ARTE Psycho — ADHS: Ein Leben voller Hürden]]
 

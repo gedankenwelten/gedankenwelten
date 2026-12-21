@@ -272,7 +272,7 @@ Moukheiber bringt die empirische Neurobiologie, wo Freud noch Theorie hatte: Das
 
 ### → [[Paul Ricoeur — Die zweite Naivitaet]]
 
-Ricœurs Freud-Buch von 1965 liest die Psychoanalyse nicht als Therapie, sondern als Erkenntnismodell — und prägt dabei den Begriff, den heute fast jeder benutzt, ohne den Urheber zu kennen: die *Hermeneutik des Verdachts*, mit Marx, Nietzsche und Freud als ihren drei Meistern. Er nimmt Freuds Entlarvung vollständig ernst und stellt trotzdem die Frage, die bei Freud nicht vorgesehen ist: Was kommt nach dem Verdacht, wenn man in die Naivität nicht zurückkann?
+Ricœurs Freud-Buch von 1965 liest die Psychoanalyse nicht als Therapie, sondern als Erkenntnismodell. Marx, Nietzsche und Freud stehen dort als die drei „Meister des Verdachts“ nebeneinander; daraus wurde die *Hermeneutik des Verdachts*, ein Ausdruck, der im Buch selbst nicht steht und den Ricœur erst danach gebrauchte. Er nimmt Freuds Entlarvung vollständig ernst und stellt trotzdem die Frage, die bei Freud nicht vorgesehen ist: Was kommt nach dem Verdacht, wenn man in die Naivität nicht zurückkann?
 
 ---
 
