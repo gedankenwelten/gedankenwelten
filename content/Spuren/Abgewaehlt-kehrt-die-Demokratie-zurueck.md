@@ -17,7 +17,7 @@ status: offen
 konfidenz: 55%
 review-takt: 21-tage
 eroeffnet: 2026-10-28
-aktualisiert: 2026-12-03
+aktualisiert: 2026-12-22
 description: "Ungarn und Serbien haben ihre Autoritären abgewählt, Brasilien hat ihre Rückkehr knapp verhindert. Der leichtere Teil ist geschafft. Gelingt der Rückbau, ohne das Werkzeug des Vorgängers?"
 raetsel: "Der Schlüssel, der die Tür verschloss, passt auch, um sie zu öffnen. Wer ihn dreht, hält ihn danach in der Hand."
 ---
@@ -43,12 +43,33 @@ raetsel: "Der Schlüssel, der die Tür verschloss, passt auch, um sie zu öffnen
 > fragt, was danach kommt: ob die Gewinner den Staat zurückbauen können, ohne dabei das Werkzeug ihrer Vorgänger zu
 > benutzen, und ob die Abgewählten wiederkommen.
 
-*Stand 03.12.2026 · unsere Einschätzung: 55 %, unverändert seit der Eröffnung am 28.10. · Was wir vermuten und
-woran wir merken, ob wir falsch liegen, steht [[#Die These|unter dem Verlauf]].*
+*Stand 22.12.2026 · unsere Einschätzung: 55 %, unverändert seit der Eröffnung am 28.10. · Seit heute mit Israel als
+viertem Fall · Was wir vermuten und woran wir merken, ob wir falsch liegen, steht [[#Die These|unter dem Verlauf]].*
 
 ---
 
 ## Verlauf
+
+### 2026-12-22 — Israel kommt als vierter Fall dazu (Konfidenz unverändert 55 %)
+
+**Befund:** Am 10.12. bestätigte die Knesset die Regierung von Gadi Eisenkot mit 58 zu 50 Stimmen bei elf
+Enthaltungen, Netanjahu ist abgelöst. Ra'am stimmte dafür, die Gemeinsame Liste enthielt sich; eine eigene Mehrheit hat
+die Regierung nicht ([Al Jazeera, 10.12.](https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm)).
+Kurz zuvor hatte die Knesset das Gesetz aufgehoben, das der Regierungsmehrheit mehr Einfluss auf die Richterwahl gab,
+mit 65 zu 44 ([Tafs, 09.12.](https://tafs.uz/en/2026/12/09/knesset-cancels-key-law-of-netanyahu-governments-judicial-overhaul)).
+Am 15.12. folgte mit 59 zu 40 das Gesetz, das die Generalstaatsanwältin geschwächt hatte
+([Jerusalem Post über Yahoo](https://www.yahoo.com/news/politics/articles/knesset-repeals-law-weakening-attorney-111811626.html)).
+
+**Deutung:** Die Bedingung vom 28.10. ist erfüllt. Ab jetzt gilt der damals festgelegte Maßstab für vier Länder: Wir
+lägen richtig, wenn höchstens zwei es schaffen. In Israel ist die erste Hälfte weit gekommen, die Rücknahme der
+Justizreform. Offen ist die zweite: ob die neue Mehrheit das Gremium für die Richterwahl ihrerseits besetzt.
+
+**Gegenbeobachtung (Pflicht):** **(1)** Die Regierung lebt von Stimmen und Enthaltungen anderer und kann schnell fallen.
+**(2)** Israel war nie eine Wahlautokratie; gelingt es dort, sagt das wenig über Ungarn und Serbien. **(3)** Die Aufnahme
+macht es unserer These eher leichter: Gelingt Israel, bleibt der Maßstab für die anderen drei gleich, misslingt es, wird
+er milder. Darum steigt die Konfidenz nicht.
+
+*Nur Israel geprüft. Ungarn, Polen, Brasilien und Serbien folgen nach der serbischen Wahl am 27.12.*
 
 ### 2026-12-03 — Die Reform wackelt vor der Regierung, Brnabić geht vor der Wahl (Konfidenz unverändert 55 %)
 
@@ -414,6 +435,8 @@ brasilianische Wahlgericht (TSE) im Dezember · neue Vetos in Polen · die Umfra
 >   die eigentliche Prüffrage. Und die Probe aus „Abneigung“ gilt auch für Serbien: Hätte Vučić den Chef einer
 >   oppositionsnahen Zeitung festnehmen lassen, stünde das hier als Warnsignal. Bei der neuen Mehrheit steht es genauso da,
 >   mit dem Vermerk, dass die Vorwürfe strafrechtlich sind und ein Gericht darüber entscheidet.
+> - **22.12.2026:** Israel ist jetzt dabei, weil die Regel es verlangt, und die Regel stand vor dem Ergebnis fest. Der
+>   Vorbehalt oben bleibt: Es ist der leichteste der vier Fälle. Gelingt er, soll er die Bilanz der anderen nicht schönen.
 
 ---
 
@@ -481,7 +504,7 @@ die selbst gekapert sind?
 
 ### → [[Spuren/Israel-Gaza-Voelkerrecht-im-Schatten-der-Aufmerksamkeit|Israel und Gaza — Völkerrecht im Schatten der Aufmerksamkeit]] · [[Zeitgeist/Anat Saragusti — Zensur und Pressefreiheit in Israel|Anat Saragusti]]
 
-Für den möglichen vierten Fall: die Schwester-Spur zu Israel und Saragustis Innensicht auf Pressefreiheit unter
+Für den vierten Fall: die Schwester-Spur zu Israel und Saragustis Innensicht auf Pressefreiheit unter
 Netanjahu.
 
 ### → [[Panorama/Autoritaerer Internationalismus|Autoritärer Internationalismus]]
@@ -530,7 +553,7 @@ Die Studierenden selbst nach dem Sieg: Golub senkt die Erwartungen, Bogdan gibt 
 - [Notes from Poland, 19.02.2026](https://notesfrompoland.com/2026/02/19/president-vetoes-bill-reforming-judicial-body-at-heart-of-polands-rule-of-law-crisis/)
 
 **Israel**
-- [CNN, 27.10.2026](https://www.cnn.com/2026/10/27/world/live-news/israel-elections-live-results-latest-votes-intl) · [Ynet](https://www.ynetnews.com/article/skd97fc2gl) · [JPost](https://www.jpost.com/israel-election-2026/article-913053)
+- [CNN, 27.10.2026](https://www.cnn.com/2026/10/27/world/live-news/israel-elections-live-results-latest-votes-intl) · [Ynet](https://www.ynetnews.com/article/skd97fc2gl) · [JPost](https://www.jpost.com/israel-election-2026/article-913053) · [Al Jazeera, 10.12.2026](https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm) · [Tafs, 09.12.2026](https://tafs.uz/en/2026/12/09/knesset-cancels-key-law-of-netanyahu-governments-judicial-overhaul) · [Jerusalem Post über Yahoo, 12/2026](https://www.yahoo.com/news/politics/articles/knesset-repeals-law-weakening-attorney-111811626.html)
 
 ---
 
