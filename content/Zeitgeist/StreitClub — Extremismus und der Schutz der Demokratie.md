@@ -435,6 +435,10 @@ Die Forscherin hinter Deitelhoffs sechs Punkten erklärt ihre Studie hier selbst
 
 Eine Woche nach der Wahl Siegmunds vertritt Friedman im Jüdischen Museum dieselbe Linie zum Parteiverbot gegen eine Verfassungsrechtlerin, die zuerst die Hürden prüft und ein Scheitern fürchtet.
 
+### → [[Zeitgeist/Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen#Kann eine Zeitung eine Wahl drehen|Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen?]]
+
+Dieselbe Wahl, von der Zeitung her gefragt: Mats Schönauer zeigt, wie BILD in den Tagen vor dem 6. September Migration als Kriminalität und Betrug auf die Titelseite hob. Die Nachbesprechung dort findet in den Umfragen keinen Sprung, nur ein Jahr auf demselben Niveau, und zitiert Quents Satz über die anderen vierzig.
+
 ---
 
 ## Weiterdenken

@@ -2,7 +2,7 @@
 title: "Wer macht die Meinung?"
 date: 2026-10-15
 erstellt: 2026-10-15
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-21
 description: "Lenkt jemand die öffentliche Meinung, oder lenkt die Routine? Sechs offene Fragen zu Redaktionen, Besitzern, Plattformen, Staaten und Unterhaltung, und dazu, wann Misstrauen gegen Medien wach hält und wann es blind macht."
 raetsel: "Das Band läuft aus der Presse in tausend Hände. Wo fängt der Satz an?"
 panorama-art: wachsend
@@ -92,8 +92,11 @@ Viele ziehen daraus ihre eigene Folgerung. 42 Prozent meiden Nachrichten manchma
 
 Das Gegenprogramm, lösungsorientierter Journalismus, hebt verlässlich die Stimmung und das Gefühl, selbst etwas bewirken zu können, beim Vertrauen ist das Bild uneinheitlich ([McIntyre & Lough 2023](https://doi.org/10.1177/07395329231187622), systematische Übersicht); und seine deutschen Vertreter wollen öfter als andere Journalisten Wandel anstoßen ([Krüger u. a. 2022](https://doi.org/10.17645/mac.v10i3.5300), Befragung). Auch das Gute hat eine Richtung, und sie lässt sich messen. In einem Experiment senkte eine optimistische Botschaft über den Fortschritt bei den Emissionen die Sorge und mit ihr die Bereitschaft, selbst etwas zu tun ([Hornsey & Fielding 2016](https://doi.org/10.1016/j.gloenvcha.2016.04.003), Experiment). Ob ein Ausgleich durch gute Nachrichten das Wohlbefinden auf Dauer hebt, ist kaum geprüft.
 
+Und an der Urne? Hier ist die Forschung genauer, als man denkt, und bescheidener, als Medienkritik oft klingt. Als die britische *Sun* 1997 zu Labour wechselte, folgte ihr ein messbarer Teil ihrer Leser ([Ladd & Lenz 2009](https://doi.org/10.1111/j.1540-5907.2009.00377.x), Panelstudie); wo Liverpool sie seit Hillsborough boykottiert, wurde die Haltung zur EU über Jahrzehnte freundlicher ([Foos & Bischof 2022](https://doi.org/10.1017/s000305542100085x), quasi-experimentell). Berichte über Migration wirken dabei eher, indem sie alte Vorbehalte wichtig machen, als indem sie überzeugen ([Schneider-Strawczynski & Valette 2024](https://doi.org/10.1257/app.20230300)), und die Leser suchen sich das Blatt, das zu ihnen passt; das begrenzt jede Messung ([Stier u. a. 2025](https://doi.org/10.1093/esr/jcae051), Befragung mit Web-Tracking). Für die Frage, ob BILD der AfD 2026 in Sachsen-Anhalt geholfen hat, fand die Nachbesprechung zu Topfvollgold keine Kausalstudie und stabile Umfragen über das ganze Wahljahr.
+
 **Die Stimmen**
 
+- **[[Zeitgeist/Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen#Groß gedruckt, klein gedruckt|Mats Schönauer]]:** Der Medienjournalist zeigt an BILD-Titelseiten vor der Wahl in Sachsen-Anhalt, wie Beunruhigendes groß und Beruhigendes klein gedruckt wird; wie viele Stimmen das brachte, lasse sich nicht messen.
 - **[[Good News - Wenn du glaubst die Welt geht unter#Nachbesprechung|Freddy Leppin]]:** Das Problem sei nicht, dass es schlechte Nachrichten gibt, sondern das Verhältnis; man solle fragen, ob man das ganze Bild sieht, und manchmal die andere Hälfte suchen.
 - **[[Maren Urner — Radikal hoffnungsvoll#Die Nemesis der Hoffnung Angst als Werkzeug|Maren Urner]]:** Angst hat ein Mindesthaltbarkeitsdatum; chronisch macht sie krank und lähmt, Hoffnung ist ihr Gegenmittel.
 - **[[Morpheus und Molly Crockett — Ragebait und moralische Empoerung#Die Artischocke und die Erschöpfung|Morpheus (Mössner)]]:** Der Feed reiht Dinge aneinander, die irgendwem unfassbar wichtig sind; erschöpfend ist das dauernde Mitfühlen und Umschalten.
@@ -249,6 +252,7 @@ Politisch aber formt Unterhaltung. In italienischen Gemeinden, die Berlusconis M
 | 25.11.2026 | [[Good News - Wenn du glaubst die Welt geht unter#Nachbesprechung\|Good News — Wenn du glaubst, die Welt geht unter]] | Neue Frage „Was macht die Schlagseite mit dem Leser?“: Hopwood & Schutte 2017, Holman u. a. 2014, de Hoog & Verboon 2020, McLaughlin u. a. 2024, Reuters DNR 2025/2026, Skovsgaard & Andersen 2020, Hornsey & Fielding 2016; McIntyre & Lough und Weigel-Jech aus dem Routine-Abschnitt hierher · Stimme Leppin auch in *Lenkt jemand, oder lenkt die Routine?* |
 | 13.12.2026 | [[Paul Ricoeur — Die zweite Naivitaet#Nachbesprechung|Paul Ricœur — Die zweite Naivität]] | Wann wird der Verdacht blind? (Sedgwick 2003, Latour 2004, Felski 2015, Pfänder & Altay 2025, Clayton u. a. 2020, Hoes u. a. 2024, Lyons u. a. 2024, Guess u. a. 2020, Lu u. a. 2023, Altay u. a. 2024) → *Wann wird Misstrauen blind?* |
 | 17.12.2026 | [[Frauke Brosius-Gersdorf und Michel Friedman — Respekt#Nachbesprechung\|Brosius-Gersdorf und Friedman — Respekt]] | Wer schützt die, die im Netz angegriffen werden? Vielfalt im Feed oder weniger Feindseligkeit (Bail u. a. 2018, Piccardi u. a. 2025) → *Wem gehört die Öffentlichkeit?* · RIAS 2026, Drucksache 21/9650, NetzDG-Forschung in der Note |
+| 21.12.2026 | [[Zeitgeist/Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen#Nachbesprechung\|Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen?]] | Kann eine Zeitung eine Wahl drehen? (Ladd & Lenz 2009, Foos & Bischof 2022, Couttenier u. a. 2024, Burscher u. a. 2015, Schneider-Strawczynski & Valette 2024, Stier u. a. 2023/2025, Hinz u. a. 2023; Umfragen Sachsen-Anhalt) → *Was macht die Schlagseite mit dem Leser?* |
 
 ---
 

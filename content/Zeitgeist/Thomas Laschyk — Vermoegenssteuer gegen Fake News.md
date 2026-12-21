@@ -357,6 +357,10 @@ Oetting erklärt die Verschonungsbedarfsprüfung, an der Laschyks Döpfner-Beisp
 
 Dieselbe Methode am Kraftstoffmarkt: hinter dem Rabatt die Marktmacht suchen; auch dort trägt der Mechanismus weiter als die Zuspitzungen, und die Steuer, hier das Hauptwerkzeug, fehlt im Schlussprogramm.
 
+### → [[Zeitgeist/Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen#Die These und ihre eigene Grenze|Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen?]]
+
+Was Laschyk an Döpfners FDP-Chat zeigt, fragt Mats Schönauer für die AfD 2026 und lässt es offen: Ob BILD der Partei bewusst helfen wollte, könne er nicht sagen, gelegen gekommen sein dürfte es ihr aber. Einen Beleg wie den Chat von 2021 legt er nicht vor.
+
 ---
 
 ## Weiterdenken

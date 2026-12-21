@@ -125,6 +125,7 @@ Offen bleibt, ob die Grenze, die Eralp zieht, im eigenen Landesverband trägt. I
 
 - [[Elif Eralp — Berlin-Wahl 2026 bei Jung und Naiv]]
 - [[Zeitgeist/Presseclub — Brandmauer nach links]] — vier Berliner Journalisten über die Vorsondierungen, die Rote Hilfe und die Frage, ob sie die Stadt regieren kann
+- [[Zeitgeist/Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen|Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen?]] — Mats Schönauer vergleicht, wie BILD nach den Wahlen in Berlin und Sachsen-Anhalt schrieb: über sie eine „Skandalakte“, über Siegmund ein Familienporträt
 
 ---
 

@@ -146,5 +146,6 @@ Wir ordnen ihn so ein: Siegmund ist kein Ideologe im Stil seines Parteifreunds [
 - [[Der Entscheidende Punkt — Nach den Landtagswahlen]] — Merseburg und Schwerin, das Patt im Landtag, das BSW als Zünglein
 - [[Zeitgeist/Robert Misik, Antonie Rietzschel, Saskia Esken — Erziehung zur Grausamkeit|Misik, Rietzschel, Esken — Erziehung zur Grausamkeit]] — Rietzschel begleitete ihn im Wahlkampf und beschreibt die Hoffnung seiner Anhänger
 - [[Zeitgeist/StreitClub — Extremismus und der Schutz der Demokratie|StreitClub — Extremismus und der Schutz der Demokratie]] — Matthias Quent hält seine Person für weniger entscheidend, als die Debatte annimmt
+- [[Zeitgeist/Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen|Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen?]] — wie BILD ihn vor und nach der Wahl zeigte: „Ich bin normal“, „Der Krimi um Siegmund“, das Kussfoto
 
 *Quellen: Landtag Sachsen-Anhalt (Kurzlebenslauf, Verhaltensregeln, Bericht zur Wahl vom 08.12.2026), tagesschau (08.12. und 11.09.2026, Liveblog 08./09.12.2026), Euronews (07.09.2026), t-online (07.09.2026), Correctiv (10.01.2024), Podcast {ungeskriptet} (August 2026, Transkript gelesen), DW Reporter (2026). Stand: 13.12.2026.*

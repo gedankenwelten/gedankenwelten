@@ -211,6 +211,9 @@ Drei ZDF-Korrespondenten bringen Beispiele „auf beiden Seiten wohlgemerkt“, 
 
 Was der Vortrag als Struktur beschreibt, schildert ein Korrespondent aus der Praxis: Karim El-Gawhary erzählt von einer „riesigen Gruppe in der Mitte“, die vor allem um ihre Karriere fürchtet. Er fragt, ob man in Butscha auch erst die Stellungnahme der Armee abgewartet hätte.
 
+### → [[Zeitgeist/Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen#Zwei Tonlagen|Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen?]]
+
+Die Gegenprobe an dem Medium, das Dobusch und Zaboura bewusst ausließen. Mats Schönauer zeigt ein BILD-Porträt des AfD-Spitzenkandidaten unter dem Satz „Ich bin normal“ und eine Rüge des Presserats, weil BILD Trumps falsche Behauptung ohne Einordnung druckte; mit den Begriffen dieser Note gelesen, so unsere Einordnung, sind das Sanewashing und Mikrofonständerjournalismus im Boulevard.
 
 ---
 

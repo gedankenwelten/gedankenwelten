@@ -379,6 +379,10 @@ Die Historikerin Claudia Wittig (BSW) sagt, die Erzählungen über die Jahre sei
 
 Röller fragt, ob ukrainische und europäische Interessen deckungsgleich sind, und Eigendorf erzählt, Selenskyjs Umfeld vergebe die großen Interviews an westliche statt an ukrainische Medien. Beides gehört zur Frage, wer im eigenen Krieg spricht.
 
+### → [[Zeitgeist/Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen#Groß gedruckt, klein gedruckt|Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen?]]
+
+Elf Jahre nach „Refugees Welcome“ zeigt Mats Schönauer dieselbe Zeitung im Wahljahr 2026: Migration als Aufmacher, wenn es um Kriminalität und Betrug geht, sinkende Asylzahlen klein am Rand. Der Streit liegt fast ganz auf Krügers zweiter Ebene, der Deutung und Gewichtung; ob ein Schwarm das erklärt oder eine Absicht, lässt Schönauer offen.
+
 ---
 
 ## Weiterdenken

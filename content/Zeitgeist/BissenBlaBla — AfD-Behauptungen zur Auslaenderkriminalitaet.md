@@ -365,6 +365,10 @@ Der Kriminologe, auf dessen Gutachten sich das Video stützt, im Freiburger Vort
 
 Bei Partnerinnentötungen fehlt der richtigen Zahl über die Täter meist ein Zusammenhang: 39,3 Prozent der Opfer waren selbst nichtdeutsch.
 
+### → [[Zeitgeist/Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen#Aus Verdächtigen werden Täter|Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen?]]
+
+Eine BILD-Schlagzeile machte aus Tatverdächtigen Täter und aus 40,1 Prozent „fast 43“. Mats Schönauer gibt den Zusammenhang zurück wie BissenBlaBla, und auch hier trägt die Gegenrede weniger weit, als sie klingt: Ohne die ausländerrechtlichen Verstöße lag der Anteil bei 35,5 Prozent, so hoch wie im Vorjahr.
+
 ---
 
 ## Weiterdenken

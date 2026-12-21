@@ -200,6 +200,10 @@ Hebt den Einzelfall auf die strukturelle Ebene: die ökonomische Infrastruktur, 
 
 Der begriffliche Rahmen für die Meute-Seite der Arbeitsteilung: Heitmeyers Verrohungs-Diagnose erklärt, wie aus Berichterstattung Deanonymisierung und Gewaltfantasien werden. Die Redaktion enthemmt, der Schwarm vollstreckt.
 
+### → [[Zeitgeist/Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen#Was nützt eine Rüge|Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen?]]
+
+Der Maßstab, den Schönauer hier aufstellt, eine Korrektur so sichtbar wie der Fehler, wird dort an BILD angelegt: Der Presserat rügt, und der Hinweis darauf erscheint spät und klein unter dem Artikel, beim 100.000-Artikel erst mehr als ein Jahr nach dessen Erscheinen.
+
 ---
 
 ## Weiterdenken

@@ -194,6 +194,10 @@ Beide Notes enden mit derselben Bewegung: schärfste Kritiker, die die Instituti
 
 Uwe Krüger beschreibt von außen, was die ÖRR-Insider von innen erleben: Gleichklang ohne Anweisung, aus Routine, Milieu und der Orientierung am Elitendiskurs.
 
+### → [[Zeitgeist/Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen#Was nützt eine Rüge|Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen?]]
+
+Das Maß, das die Insider an ihre eigenen Sender anlegen, den Umgang mit dem eigenen Fehler, legt Schönauer dort an BILD an: Der Presserat rügt, und der Hinweis darauf kommt spät, gebündelt und klein.
+
 ---
 
 ## Weiterdenken

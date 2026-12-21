@@ -2,7 +2,7 @@
 title: "Wer bringt das Falsche in Umlauf?"
 date: 2026-10-17
 erstellt: 2026-10-17
-aktualisiert: 2026-11-17
+aktualisiert: 2026-12-21
 description: "Alle Parteien sagen Falsches, aber nicht alle gleich oft und nicht zum selben Zweck. Fünf offene Fragen dazu, was gemessen ist, was gewollt ist, wer die Prüfer prüft und ob es hilft, das Falsche zu widerlegen."
 raetsel: "Der Lügner kennt den Weg und zeigt in die andere Richtung. Gefährlicher ist, wer nicht mehr fragt, wohin er führt."
 panorama-art: wachsend
@@ -119,8 +119,11 @@ Fast alle Zahlen oben hängen an Faktenchecks. Was nicht geprüft wird, taucht i
 
 Die Prüfer irren auch selbst. Das ZDF unterlag vor dem Landgericht Hamburg, weil es Correctivs Potsdam-Recherche „Deportation“ zuschrieb, der NDR vor dem Oberlandesgericht; Correctiv selbst hatte „Vertreibung“ und „Ausweisung“ geschrieben (→ [[Panorama/NoAfD#Was will die AfD hinter ihren Worten?|NoAfD]]). Wer Falsches zählt, muss das eigene mitzählen. Und eine Prüfung wirkt nur, wo sie ankommt: In der Hälfte der Talkshow-Fälle widersprach niemand.
 
+Und wer prüft die Presse? In Deutschland der Presserat, eine freiwillige Selbstkontrolle ohne Zwangsmittel. Ziffer 16 des Pressekodex sagt nur, es entspreche fairer Berichterstattung, Rügen zu veröffentlichen; Richtlinie 16.2 verlangt online die Verknüpfung mit dem gerügten Beitrag ([Pressekodex](https://www.presserat.de/pressekodex.html)). 2025 sprach er 102 öffentliche Rügen aus, so viele wie nie, 38 davon gegen BILD und ihre Ableger ([Spiegel](https://www.spiegel.de/kultur/presserat-ruegte-2025-erstmals-mehr-als-100-berichte-rekord-a-eb5f330e-ccb2-4fee-9c77-ce1bce98b49a)). Online vergingen 2025 über alle gerügten Medien im Schnitt rund zehn Monate zwischen dem Artikel und dem Hinweis auf die Rüge ([Übermedien, 12.11.2026](https://uebermedien.de/122498/keine-sorge-diese-ruegen-bekommt-sowieso-niemand-mit/)), und Korrekturen wirken schwächer, je länger das Falsche unwidersprochen stand ([Walter & Tukachinsky 2020](https://doi.org/10.1177/0093650219854600), Meta-Analyse). Zähne allein helfen auch nicht: Die britische Presseaufsicht IPSO dürfte Geldstrafen verhängen und hatte es nach Angaben der Anerkennungsstelle bis Mai 2026 nie getan ([Press Recognition Panel, Mai 2026](https://www.pressrecognitionpanel.org.uk/2026/05/21/prp-publishes-updated-review-of-ipsos-complaints-process/)).
+
 **Die Stimmen**
 
+- **[[Zeitgeist/Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen#Wenn die Rüge nichts kostet|Mats Schönauer]]:** Der Presserat könne BILD rügen, so oft er wolle, Konsequenzen habe es keine; den Preis zahlten die Menschen, über die falsch berichtet wird.
 - **[[Zeitgeist/Uwe Krueger — Mainstream und kritische Journalistik#Alternative Fakten und ein Fischschwarm|Uwe Krüger]]:** Die deutsche Vertrauenskrise ist meist „ein Streit um Frames“, nicht um Sachverhalte; „Lügenpresse“ hält er für falsch, „Mainstream“ für einen Begriff, mit dem man reden kann.
 - **[[Zeitgeist/Thomas Laschyk — Vermoegenssteuer gegen Fake News#Aufklärung mit dem Spendenkonto|Thomas Laschyk]]:** Gegen finanzstarke Desinformation tritt Aufklärung mit Spendenkonten an, und sie wird gezielt angegriffen; er spricht hier, wie die Note festhält, in eigener Sache.
 - **[[Zeitgeist/Heizungshammer — wie ein erfundenes Wort ein Gesetz kippte#Die Schande|Heizungshammer]]:** Der Skandal war nicht die Kampagne, sondern die Verstärkung durch jene, deren Aufgabe das Nachfragen gewesen wäre.
@@ -172,6 +175,7 @@ Vorbeugen statt Nachräumen, das Prebunking, wirkt im Labor und in einem YouTube
 |---|---|---|
 | 17.10.2026 | *Anlage aus eigener Recherche* | alle vier Fragen |
 | 17.11.2026 | [[Arolsen Archives — Wie Rechtsextreme Geschichte umdeuten#Hilft es, das Falsche zu widerlegen?\|Arolsen Archives — Wie Rechtsextreme Geschichte umdeuten]] | Eröffnet die fünfte Frage. X-Gewichte 2023, McLoughlin 2024, Tsfati 2020 · Swire-Thompson 2020, Wood & Porter 2019, Walter & Tukachinsky 2020, Chan & Albarracín 2023, Ecker 2020, Truth Sandwich (Swire-Thompson 2025, Tulin 2024) · Bode & Vraga 2018, Seo 2022, Hangartner 2021, #ichbinhier (Frieß 2020), Reconquista Internet (Garland 2022, Keller & Askanius 2020), Jia & Schumann 2025, Slaughter 2025, Chuai 2025 · Prebunking (Roozenbeek 2022, Wang 2025, Maertens 2025, Lu 2023) |
+| 21.12.2026 | [[Zeitgeist/Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen#Nachbesprechung\|Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen?]] | Was nützt eine Rüge? Presserat ohne Zwangsmittel (Ziffer 16, Rekord 2025, zehn Monate bis zum Hinweis), Walter & Tukachinsky 2020, IPSO als Vergleich → *Wer prüft die Prüfer?* |
 
 ---
 

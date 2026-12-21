@@ -125,3 +125,6 @@ Ob Empörung der Partei folgt, die regiert, fragt Patrick Kaczmarczyk im Gaswint
 
 Der Volksverpetzer nimmt sich wieder eine BILD-Schlagzeile vor, und diesmal liegt die Schlagzeile in der Sache näher an den Daten als der Konter, ein Fall für Laschyks eigenen Rat, gerade die Quellen zu prüfen, die einem gefallen.
 
+### → [[Zeitgeist/Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen#Kann eine Zeitung eine Wahl drehen|Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen?]]
+
+Dieselbe Frage eine Stufe weiter, an der Wahlurne. Mats Schönauer legt ein Jahr BILD-Titelseiten neben den AfD-Sieg in Sachsen-Anhalt und sagt selbst, die Wirkung lasse sich nicht messen; die Nachbesprechung findet keine Kausalstudie, aber stabile Umfragen und eine Schlagzeile, die in das Wahlvideo eines Abgeordneten weiterwandert.

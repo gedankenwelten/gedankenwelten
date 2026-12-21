@@ -392,6 +392,9 @@ Kurz liefert die technische Seite: Der stochastische Papagei erzeugt keine Wahrh
 
 Was Nocun als KI-Bild zeigt, nennt der Sozialpsychologe Bertolt Meyer in der Dokumentation über den CSD-Anschlag eine Bedrohungserzählung: Kindeswohl, Frühsexualisierung, Angriff auf die Kernfamilie.
 
+### → [[Zeitgeist/Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen#Zwei Tonlagen|Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen?]]
+
+Das Paar aus Bedrohung und heiler Familie, gedruckt statt generiert: Mats Schönauer zeigt BILD-Titelseiten, die vor der Wahl in Sachsen-Anhalt Migranten als Kriminelle und Sozialbetrüger zeigen und den AfD-Spitzenkandidaten mit seiner „radikal normalen Familie“. Eine Verbindung zwischen der Zeitung und den Konten belegt keine der beiden Notes.
 
 ---
 

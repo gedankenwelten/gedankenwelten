@@ -6982,3 +6982,12 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **DenkerVita** | [[DenkerVita/Aimée van Baalen]] · [[DenkerVita/Kristina Becker]] · [[DenkerVita/Anneliese Dischinger]] · [[DenkerVita/Utz Löffler]] · [[DenkerVita/Dorothee Bucka]] · [[DenkerVita/Thomas Keller]] · [[DenkerVita/Benedikt Scharpf]] · [[DenkerVita/Horst Tauchmann]] · [[DenkerVita/Josef Engstler]] · [[DenkerVita/Michael Neher]] |
 | **Transkript** | `Gedankenwelten/Transkripte/BR_Unkraut_Wasser_Transkript.txt` |
 
+## Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen?
+
+| | |
+|---|---|
+| **Video** | [Hat BILD der AfD zum Wahlsieg verholfen? (Topfvollgold, 20.12.2026)](https://www.youtube.com/watch?v=6Hp3C3yrLsQ) |
+| **Notiz** | [[Zeitgeist/Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen\|Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen?]] |
+| **DenkerVita** | [[DenkerVita/Mats Schoenauer]] |
+| **Primärquellen** | [Drucksache 21/1627](https://dserver.bundestag.de/btd/21/016/2101627.pdf) · [Presserat, Rügen-Übersicht](https://www.presserat.de/ruegen-presse-uebersicht.html) · [BKA, PKS 2025, IMK-Bericht](https://www.bka.de/SharedDocs/Downloads/DE/Publikationen/PolizeilicheKriminalstatistik/2025/FachlicheBroschueren/IMK-Bericht.pdf?__blob=publicationFile&v=9) |
+| **Transkript** | `Gedankenwelten/Transkripte/Topfvollgold_BILD_AfD_Transkript.txt` |

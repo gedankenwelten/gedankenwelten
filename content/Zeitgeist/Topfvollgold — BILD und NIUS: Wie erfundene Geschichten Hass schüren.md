@@ -261,6 +261,10 @@ Die Innenseite des Kreislaufs: Diese Note zeigt, wie falsche Geschichten Hass an
 
 Zwei Sterbeweisen desselben Staatsversprechens. Hier werden Aufnahmezusagen an gefährdete Afghaninnen widerrufen, nach der Vermutung im Video aus Angst vor der nächsten Schlagzeile; dort scheitert die versprochene Nachholung der Ehemänner jesidischer Frauen an Ressortstreit und einem zurückgezogenen Fraktionsvotum. Die eine Zusage stirbt an Öffentlichkeit, die andere an Zuständigkeit — beide treffen Menschen, deren Schutzbedürftigkeit der Staat selbst amtlich festgestellt hat.
 
+### → [[Zeitgeist/Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen|Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen?]]
+
+Ein Jahr später legt Schönauer den Shopping-Fall neben vier weitere gerügte BILD-Artikel und ein Jahr Titelseiten vor der Wahl in Sachsen-Anhalt. Unter der korrigierten Fassung steht inzwischen ein Satz zur Rüge; ein Veröffentlichungsdatum nennt die Übersicht des Presserats noch nicht.
+
 ---
 
 ## Weiterdenken
