@@ -215,7 +215,7 @@ Ganz kurzsichtig sind die Wähler allerdings nicht. Niederländische Paneldaten 
 
 Gegen Brosdas eigene Ausweichstrategie spricht das alles ([▶ 13:46](https://www.youtube.com/watch?v=HTsey6f3zJk&t=826)). Wer still arbeitet und am Ende „guck mal, geschafft“ sagt, liefert genau das Ende ohne das Ganze. Healy und Lenz legen das Gegenteil nahe: das Ziel laut sagen und die Zwischenstände mitliefern, damit die Bürger die Summe sehen, die sie ohnehin bewerten wollen. Dass Regierungen die meisten Versprechen halten und niemand es glaubt (→ oben, Thomson et al.), ist auch ein Problem der Buchführung. Die Lücke wird erträglich, wenn man sehen kann, dass sie schrumpft, und dafür braucht es ein Ziel, an dem sich Bewegung messen lässt.
 
-→ Weiter im Panorama: **[[Panorama/Wie handelt eine Demokratie#Was kostet ein Versprechen, das nicht gehalten wird?|Was kostet ein Versprechen, das nicht gehalten wird?]]**, mit Münklers „eigentlich Blödsinn“, Anke Myrrhes Angst vor der enttäuschten Stadt und Gesine Schwans Bürgern, die keine Käufer sind.
+→ Weiter im Panorama: **[[Panorama/Wie handelt eine Demokratie#Was kostet ein Versprechen, das nicht gehalten wird?|Was kostet ein Versprechen, das nicht gehalten wird?]]**, mit Münklers „eigentlich Blödsinn“, Anke Myrrhes Angst vor der enttäuschten Stadt und Gesine Schwans Bürgern, die keine Käufer sind. Ob gutes Regieren überhaupt Stimmen bringt, fragt **[[Panorama/Lohnt sich gute Politik an der Urne#Spüren Wähler das Wachstum?|Lohnt sich gute Politik an der Urne?]]**
 
 ### Eimsbüttel, Billstedt und das Los
 

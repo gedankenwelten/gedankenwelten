@@ -99,7 +99,7 @@ Dasselbe Werkzeug, in die andere Richtung gedreht. Hier erfindet ein Boulevardbl
 
 ### → [[Zeitgeist/Thomas Laschyk — Vermoegenssteuer gegen Fake News|Thomas Laschyk — Vermögenssteuer gegen Fake News]]
 
-Derselbe Autor, dessen Analyse diese Note stützt, fragt, wem die Maschine gehört, die das Wort druckte — und landet bei Döpfners weitgehend steuerfrei geschenktem Aktienpaket.
+Derselbe Autor, dessen Analyse diese Note stützt, fragt, wem die Maschine gehört, die das Wort druckte — und landet bei Döpfners geschenktem Aktienpaket, für das nach Recherchen wohl kaum Schenkungsteuer floss.
 
 ### → [[Adam Tooze — Krise und demokratische Gelegenheit]]
 

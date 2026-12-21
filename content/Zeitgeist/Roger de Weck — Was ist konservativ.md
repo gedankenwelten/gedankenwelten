@@ -217,7 +217,7 @@ Umgekehrt treibt der Verlust solcher Orte die Rechte. In britischen Bezirken, in
 
 Beim Hartz-IV-Bruch hat er die Forschung auf seiner Seite, aus einem Grund, den er selbst nennt. In 166 Wahlen seit 1980 trieb Sparpolitik die Nichtwahl und die Stimmen für Parteien am Rand nach oben, am stärksten, wenn die großen Parteien links und rechts beide für den Sparkurs standen ([Hübscher, Sattler & Wagner 2023](https://doi.org/10.1017/S0007123422000734)). Genau das war die Agenda 2010, die im Bundesrat mit den Stimmen der Union kam; wie viel sie die SPD direkt kostete, steht im Faktencheck. Und die Lösung, die de Weck an diesem Abend selbst lobt, ist eine des Lieferns: die bayerische Infrastruktur für die Randregionen ([▶ 86:34](https://www.youtube.com/watch?v=j8H1u9LmAuI&t=5194)).
 
-→ Weiter im Panorama: **[[Panorama/Warum waehlen Menschen Autoritaere#Was holt Wähler zurück?|Was holt Wähler zurück?]]**, mit El-Mafaalanis Staat, der liefert, Tom Krebs' drei Schüben der AfD und Ulrich Siegmund als Kümmerer, der einen freien Platz besetzt hat.
+→ Weiter im Panorama: **[[Panorama/Warum waehlen Menschen Autoritaere#Was holt Wähler zurück?|Was holt Wähler zurück?]]**, mit El-Mafaalanis Staat, der liefert, Tom Krebs' drei Schüben der AfD und Ulrich Siegmund als Kümmerer, der einen freien Platz besetzt hat. Ob eine Bilanz Stimmen bringt, fragt **[[Panorama/Lohnt sich gute Politik an der Urne#Abrechnung oder Grundsatzentscheidung?|Lohnt sich gute Politik an der Urne?]]**
 
 ### Macht direkte Demokratie verantwortungsbewusster?
 

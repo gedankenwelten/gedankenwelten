@@ -96,8 +96,10 @@ Wolfgang und Stefan schließen mit einem Vergleich zu Stefans eigenen Büchern: 
 > [!warning] Vereinfacht — Krieg als Ablenkungsmanöver
 > Die These, autokratische Staaten führen Kriege primär zur innenpolitischen Ablenkung, ist in der Politikwissenschaft umstritten. Die „Diversionary War"-Theorie hat empirisch schwache Evidenz, besonders für Autokratien, die keine Wahlen gewinnen müssen. Geopolitische Interessen (NATO-Osterweiterung, Taiwan-Frage) werden von den meisten Analysten als primäre Triebfedern gesehen. Keine unabhängige Quelle gefunden, die Herrmanns spezifische Ablenkungsthese für Russland/China stützt.
 
-> [!danger] Falsch — Über eine Million russische Tote und Verletzte
-> Die Zahl von „über einer Million russischer Kombatanten getötet oder verwundet" konnte weder von den Podcast-Hosts noch unabhängig verifiziert werden. Westliche Geheimdienste schätzen die russischen Verluste (Stand Anfang 2026) auf 350.000–500.000, inklusive Verwundete und Getötete. Herrmann nennt keine Quelle für ihre Zahl. Quelle: *Keine unabhängige Quelle gefunden, die die Zahl >1 Million bestätigt.*
+> [!success] Bestätigt (Schätzung) — Über eine Million russische Tote und Verletzte
+> Das Washingtoner Institut CSIS schätzte im Januar 2026 knapp 1,2 Millionen getötete, verwundete und vermisste russische Soldaten von Februar 2022 bis Dezember 2025, darunter 275.000 bis 325.000 Tote. Das britische Verteidigungsministerium nannte Mitte Januar rund 1.213.000 Getötete und Verwundete (berichtet von United24, einem Portal der ukrainischen Regierung). Beides sind Schätzungen, unabhängig nachzählen kann das niemand. Quelle: [CSIS, Januar 2026](https://www.csis.org/analysis/russias-grinding-war-ukraine) · [United24](https://united24media.com/latest-news/uk-defense-russias-daily-casualty-rate-rose-four-straight-months-late-2025-15056)
+>
+> *Korrektur vom 22.12.2026: Hier stand „Falsch“ mit einer Spanne von 350.000 bis 500.000. Für diese Spanne fand sich keine Quelle.*
 
 ---
 

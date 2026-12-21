@@ -88,7 +88,7 @@ Er belegt es mit dem **kostenlosen Ü66-Ticket in London**, eingeführt als Maß
 - **Dieselprivileg:** 7 Mrd. €
 - **Fehlende Kerosinsteuer:** 7 Mrd. €
 
-Und der Rahmen darüber: Laut **Umweltbundesamt** summieren sich allein auf Bundesebene über 40 klimaschädliche Subventionen auf **rund 65 Milliarden Euro pro Jahr** — in der Energiepreiskrise sogar bis zu 85 Mrd. Die Pointe ist nun nicht mehr komisch, sondern entwaffnend einfach:
+Und der Rahmen darüber: Laut **Umweltbundesamt** summieren sich allein auf Bundesebene über 40 klimaschädliche Subventionen auf **rund 65 Milliarden Euro pro Jahr** — in der Energiepreiskrise sogar bis zu 85 Mrd. *(diese Zahl stammt vom Forum Ökologisch-Soziale Marktwirtschaft → [[#Faktencheck|Faktencheck]])* Die Pointe ist nun nicht mehr komisch, sondern entwaffnend einfach:
 
 > *„Machen wir uns nichts vor. Es liegt echt nicht am Geld. Der wesentliche Knackpunkt ist schon der politische Wille."*
 
@@ -139,8 +139,9 @@ Das ist mehr als ein Witz über Berlin. Es ist eine präzise Diagnose einer Ment
 > Quelle: [Springer — Kostenloser ÖPNV: Akzeptanz in der Bevölkerung](https://link.springer.com/article/10.1007/s41025-020-00207-y) · [finanznachrichten.de — HUK-Mobilitätsstudie 2026 (67 %)](https://www.finanznachrichten.de/nachrichten-2026-04/68277816-huk-mobilitaetsstudie-2026-007.htm)
 
 > [!success] Bestätigt — Klimaschädliche Subventionen ~65 Mrd. € / bis 85 Mrd. €
-> Das Umweltbundesamt bezifferte die umweltschädlichen Subventionen für 2018 auf über 65 Mrd. €; in der Energiepreiskrise (2023) stiegen sie auf rund 85 Mrd. € — wegen Tankrabatt sowie Gas- und Strompreisbremse. Fast die Hälfte entfällt auf den Verkehr. Die Einzelposten (Dienstwagen, Pendlerpauschale, Diesel-/Kerosinprivileg) liegen in der genannten Größenordnung; Diesel- und Kerosinprivileg sind laut UBA mit je über 8 Mrd. € die größten Einzelblöcke (im Video etwas niedriger mit 7 Mrd. angesetzt — kein strategischer Unterschied).
-> Quelle: [Umweltbundesamt — Umweltschädliche Subventionen](https://www.umweltbundesamt.de/daten/umwelt-wirtschaft/umweltschaedliche-subventionen-in-deutschland)
+> Das Umweltbundesamt bezifferte die umweltschädlichen Subventionen für 2018 auf über 65 Mrd. €. Die 85 Mrd. stammen nicht vom Umweltbundesamt, sondern vom Forum Ökologisch-Soziale Marktwirtschaft: So hoch waren nach dessen Rechnung die fossilen Subventionen im Krisenjahr 2023. Fast die Hälfte entfällt auf den Verkehr. Die Einzelposten (Dienstwagen, Pendlerpauschale, Diesel-/Kerosinprivileg) liegen in der genannten Größenordnung; Diesel- und Kerosinprivileg sind laut UBA mit je über 8 Mrd. € die größten Einzelblöcke (im Video etwas niedriger mit 7 Mrd. angesetzt — kein strategischer Unterschied).
+> Quelle: [Umweltbundesamt — Umweltschädliche Subventionen](https://www.umweltbundesamt.de/daten/umwelt-wirtschaft/umweltschaedliche-subventionen-in-deutschland) · [Forum Ökologisch-Soziale Marktwirtschaft, Juni 2025](https://foes.de/publikationen/2025/2025-06-FOES-KOA-Vertrag-Subventionen.pdf)
+> *(Korrigiert 22.12.2026: Hier stand als Quelle für beide Zahlen nur das Umweltbundesamt.)*
 
 > [!success] Bestätigt — Öffis sparen 11 Mio. t Treibhausgase
 > Busse und Bahnen vermeiden laut VDV-Statistik durch ihre Verkehrsleistung rund 11 Mio. t Treibhausgasemissionen jährlich. Andere Erhebungen nennen leicht niedrigere Werte (9,5–10,5 Mio. t) je nach Methode und Zeitraum — die Größenordnung ist belegt.
@@ -189,7 +190,8 @@ Das ist mehr als ein Witz über Berlin. Es ist eine präzise Diagnose einer Ment
 *Unabhängige Belege (Sherlock):*
 
 - [VDV — Statistik zum Nahverkehr in Deutschland](https://www.vdv.de/daten-fakten.aspx) — Primärquelle für Fahrgeldeinnahmen, Treibhausgas-Einsparung, Fahrgastzahlen
-- [Umweltbundesamt — Umweltschädliche Subventionen](https://www.umweltbundesamt.de/daten/umwelt-wirtschaft/umweltschaedliche-subventionen-in-deutschland) — die 65/85-Mrd.-Zahlen und alle Einzelposten
+- [Umweltbundesamt — Umweltschädliche Subventionen](https://www.umweltbundesamt.de/daten/umwelt-wirtschaft/umweltschaedliche-subventionen-in-deutschland) — die 65 Mrd. für 2018 und alle Einzelposten
+- [Forum Ökologisch-Soziale Marktwirtschaft, Juni 2025 (PDF)](https://foes.de/publikationen/2025/2025-06-FOES-KOA-Vertrag-Subventionen.pdf) — die 85 Mrd. für 2023
 - [ZDFheute — TU-München/MCube-ÖPNV-Studie (Mai 2025)](https://www.zdfheute.de/wirtschaft/nahverkehr-kosten-hoher-nutzen-100.html) — der 1:3-Nutzen-Befund
 - [Greenpeace — „Das Kreuz mit den Öffentlichen" (PDF, Mai 2025)](https://www.greenpeace.de/publikationen/20250507_Das_Kreuz_mit_den_O%CC%88ffentlichen_V05_FINAL.pdf) — ÖPNV-Anbindung und AfD-Wahlverhalten
 - [Zukunft Mobilität — Luxemburgs Gratis-ÖPNV: ungewisser Ausgang](https://www.zukunft-mobilitaet.net/169203/konzepte/kostenfreier-oepnv-luxemburg-nulltarif-fahrscheinlos/) — kritische Einordnung der Wirkung
