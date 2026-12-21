@@ -124,7 +124,7 @@ Das ist der Skandal, auf den die Philosophen sofort hinwiesen: Wenn das Unbewuss
 [▶ 25:58](https://www.youtube.com/watch?v=RcCL4OathoE&t=1558) — Die Metapher ist vernichtend: Das Ich ist wie ein Reiter auf einem Pferd, der dem Pferd nicht wirklich befehlen kann — und am Ende so tut, *als würde er dahin reiten wollen, wohin das Pferd schon gegangen ist*. Das Ich rationalisiert nachträglich, was das Es bereits entschieden hat.
 
 > [!note] Eigene Einschätzung
-> Die moderne Neurowissenschaft — vor allem Benjamin Libet und seine Nachfolger — hat dieses Bild empirisch bestätigt: Körperliche Bereitschaftspotenziale laufen einer bewussten Entscheidung bis zu 500 ms voraus. Das Ich entscheidet nicht; es registriert und rechtfertigt. Freud hat das ohne Elektroden gewusst.
+> Lange schien die Hirnforschung dieses Bild zu bestätigen. Der Neurowissenschaftler Benjamin Libet maß 1983, dass sich im Gehirn etwas regt, bevor jemand den Entschluss zu einer Handbewegung bemerkt. Heute ist umstritten, ob das schon die Entscheidung ist (→ [[#Faktencheck|Faktencheck]]). Freuds Reiter bleibt ein starkes Bild. Bewiesen ist er damit nicht.
 
 ---
 
@@ -220,8 +220,9 @@ Religionen entstehen nach Freud aus der Projektion des kindlichen Schutzbedürfn
 > [!warning] Vereinfacht — Libido rein als Energie
 > Freud stellte die Libido als quantitative, prinzipiell messbare Energie vor (er schrieb selbst: *„derzeit nicht messbar"*). Wilhelm Reich versuchte tatsächlich, mit Orgon-Apparaturen Libidoenergie zu messen — ein pseudowissenschaftliches Unternehmen. Die moderne Psychologie versteht Libido als Konzept, nicht als physikalische Größe. Quelle: Keine unabhängige Quelle für eine physisch messbare Libido gefunden.
 
-> [!success] Bestätigt — Libet-Experimente / Bereitschaftspotenzial
-> Benjamin Libets Experimente (1983) zeigen, dass das Gehirn Bewegungsentscheidungen ca. 300-500 ms vor dem bewussten Entscheidungsempfinden vorbereitet. Das unterstützt Freuds Intuition, dass das Ich Entscheidungen eher post-hoc rationalisiert als autonom trifft. Quelle: [Libet et al. 1983 (Brain)](https://academic.oup.com/brain/article-abstract/106/3/623/347020)
+> [!warning] Vereinfacht — Libet-Experimente / Bereitschaftspotenzial
+> Der Bezug auf Libet stammt von uns, nicht von Ziegler. Libet fand 1983 im Mittel rund 350 Millisekunden zwischen dem Anstieg der Hirnaktivität und dem bewussten Entschluss, bei einfachen Handbewegungen. Schurger und Kollegen zeigten 2012, dass sich dieser Anstieg auch als spontane Schwankung deuten lässt. Dass das Ich nie entscheidet, folgt daraus nicht (→ [[Geistesblitz/Gert Scobel — Die Geister in der Maschine#Faktencheck|Scobel-Note]]). *(Korrigiert am 22.12.2026, vorher „Bestätigt“.)*
+> Quelle: [Libet u. a. 1983, *Brain*](https://academic.oup.com/brain/article-abstract/106/3/623/347020) (Experiment) · [Schurger, Sitt & Dehaene 2012, *PNAS*](https://doi.org/10.1073/pnas.1210467109) (Einzelstudie)
 
 ---
 

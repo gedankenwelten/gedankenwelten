@@ -1,6 +1,6 @@
 ---
 title: "Sudan: Das Massaker von El Fashir und die Rolle der VAE"
-description: "Nach dem Fall von El Fashir wurden in drei Tagen schätzungsweise 27.000 Menschen ermordet. Konstantin Flemig fragt, wer die RSF bewaffnet, und landet bei Deutschlands Partner, den Emiraten."
+description: "Als El Fashir fiel, wurden in drei Tagen mehr als 6.000 Menschen getötet, so viele hat die UN dokumentiert, und wohl weit mehr. Konstantin Flemig fragt, wer die RSF bewaffnet, und landet bei Deutschlands Partner, den Emiraten."
 aktualisiert: 2026-04-16
 date: 2026-04-15
 tags:
@@ -35,7 +35,7 @@ Quelle: [So hat Deutschlands strategischer Partner das GRÖSSTE MASSAKER des Jah
 
 ### Das Massaker
 
-[▶ 5:24](https://www.youtube.com/watch?v=JcCoy_SSRuk&t=324) — Was nach der Einnahme passierte, wird von Experten als „Schlachthaus" bezeichnet. In den ersten drei Tagen wurden schätzungsweise **27.000 Menschen ermordet**. Britische Geheimdienste brieften Abgeordnete mit der Schätzung von mindestens **60.000 Toten**. Andere Forscher rechnen anhand von Satellitenbildern bis zu **150.000 Tote** hoch — Männer, Frauen und Kinder, in wenigen Wochen.
+[▶ 5:24](https://www.youtube.com/watch?v=JcCoy_SSRuk&t=324) — Was nach der Einnahme passierte, wird von Experten als „Schlachthaus" bezeichnet. In den ersten drei Tagen wurden schätzungsweise **27.000 Menschen ermordet** *(die 27.000 stammen allein vom Gouverneur Darfurs, die UN dokumentiert mehr als 6.000 → [[#Faktencheck|Faktencheck]])*. Britische Geheimdienste brieften Abgeordnete mit der Schätzung von mindestens **60.000 Toten**. Andere Forscher rechnen anhand von Satellitenbildern bis zu **150.000 Tote** hoch — Männer, Frauen und Kinder, in wenigen Wochen.
 
 Die Geschwindigkeit erinnert an den Völkermord in Ruanda 1994.
 
