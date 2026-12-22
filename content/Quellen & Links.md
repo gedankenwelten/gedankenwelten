@@ -7,6 +7,17 @@ tags:
 ---
 
 
+## ARTE Re: — Junge Franzosen übernehmen alte Höfe
+
+| | |
+|---|---|
+| **Reportage** | [Junge Franzosen übernehmen alte Höfe](https://www.youtube.com/watch?v=Tu_kKkxQIWs) (ARTE Re:, 31 Min., Sendung 02.03.2026) · französisches Original [Paysans, passer la main ?](https://www.youtube.com/watch?v=vbwMqdTwxps) |
+| **Höfe in Zahlen** | [INSEE, Zählung 2020](https://www.insee.fr/fr/statistiques/7728861?sommaire=7728903) · [Agreste 2025](https://agreste.agriculture.gouv.fr/agreste-web/download/publication/publie/Chd2511/cd2025-11_ESEA-2023_v3.pdf) · [INSEE, Einkommen und Armut](https://www.insee.fr/fr/statistiques/8978166) |
+| **Hofübergabe** | [Latruffe u. a. 2025](https://doi.org/10.1007/s41130-025-00231-6) · [Dain u. a. 2025](https://agriculture.gouv.fr/qui-sinstalle-en-agriculture-aujourdhui-analyse-ndeg215) |
+| **Boden** | [Foncière Agricole d'Occitanie](https://www.arac-occitanie.fr/les-filiales-de-larac/la-fonciere-agricole-doccitanie/) · [Terre de Liens](https://terredeliens.org/national/) |
+| **Notiz** | [[Kultur/ARTE Re — Junge Franzosen uebernehmen alte Hoefe\|ARTE Re — Junge Franzosen übernehmen alte Höfe]] |
+| **Transkript** | `Gedankenwelten/Transkripte/ARTE_Re_Junge_Franzosen_Hoefe_Transkript.txt` (deutsch) · `…_Original_Transkript.txt` (französisch) |
+
 ## ARTE Re: — Italiens neue Landwirte
 
 | | |

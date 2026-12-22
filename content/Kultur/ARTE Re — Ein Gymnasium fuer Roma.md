@@ -304,6 +304,10 @@ Wer auf Großzügigkeit angewiesen ist, bleibt zu Dank verpflichtet, sagt der In
 
 Der Sohn einer syrischen Familie in der Schweiz ist froh, als seine Freunde aufhören, ihn zu schonen: „Ich bin ein Schüler wie alle andern.“ In Miskolc hängen King und die erhobenen Fäuste von Mexiko an der Wand, und Derdák freut sich, dass man in der Straße Gymnasiasten sieht, „auch wenn sie natürlich Roma bleiben“. Der eine möchte, dass seine Herkunft in der Klasse keine Rolle mehr spielt, die Schule will, dass man beides zugleich sein kann, so lesen wir es. Vielleicht hängt der Unterschied daran, wie die Klasse vorher war.
 
+### → [[Kultur/ARTE Re — Junge Franzosen uebernehmen alte Hoefe#Zwei Bettchen im Melkstand|ARTE Re — Junge Franzosen übernehmen alte Höfe]]
+
+Stefania nimmt ihr Baby mit in den Unterricht, eine Schafbäuerin im Aveyron ihre Zwillinge in den Melkstand. Beide wollen etwas nicht aufgeben, das ihnen wichtig ist.
+
 ---
 
 ## Weiterdenken

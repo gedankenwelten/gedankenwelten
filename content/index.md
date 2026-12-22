@@ -24,6 +24,10 @@ Die Gedankenwelten (luc)
 
 ### Kultur
 
+> **23.12.** — [[Kultur/ARTE Re — Junge Franzosen uebernehmen alte Hoefe|ARTE Re — Junge Franzosen übernehmen alte Höfe]]
+>
+> Ein Bauer hat keine Kinder, die den Hof wollen, zwei junge Leute haben keinen Hof. Im Aveyron finden sie zusammen, und dann kommt die Bank. Wem gehört das Land, von dem alle essen?
+
 > **23.12.** — [[Kultur/ARTE Re — Italiens neue Landwirte|ARTE Re — Italiens neue Landwirte]]
 >
 > Zwei Freunde aus einer Karosseriewerkstatt räumen Brombeeren aus einem Hang bei Genua, ein Anthropologe streitet in Rom um 22 Hektar. Keiner von ihnen hat einen Hof geerbt, und reich wird auch keiner.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > In Guatemala fällen Holzfäller Bäume, damit der Wald stehen bleibt. Eine Reise zu Menschen, die vom Wald leben und ihn darum hüten, und zu der Frage, wann das gelingt.
 
-> **22.12.** — [[Kultur/ARTE Re — Ein Gymnasium fuer Roma|ARTE Re — Ein Gymnasium für Roma]]
->
-> Eine junge Mutter nimmt ihr Baby mit in die Schule, weil sie Abitur machen will. In Miskolc lernen Roma-Jugendliche in einem Haus, das nach einem Inder benannt ist, und nun fehlt ihm das Geld.
-
-> → *1 weitere in* [[Kultur]]
+> → *2 weitere in* [[Kultur]]
 
 ### Zeitgeist
 

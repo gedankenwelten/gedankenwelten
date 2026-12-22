@@ -302,6 +302,10 @@ Der Ethnologe Xiang Biao sagt, den Nachbarn könne man nicht wegziehen, und gera
 
 Die Stimmen dort streiten darüber, ob jemand sich selbst zu viel wegnimmt, wenn er gibt. Irakli fügt eine Frage hinzu, die leicht vergessen wird: Manchmal bezahlt für die Großzügigkeit des einen jemand anderes.
 
+### → [[Kultur/ARTE Re — Junge Franzosen uebernehmen alte Hoefe#Auf dem Rückweg vom Notar|ARTE Re — Junge Franzosen übernehmen alte Höfe]]
+
+Auch Jérômes Kinder wollten nicht übernehmen, was seit sechs Generationen in der Familie war. Er hat den Hof zwei jungen Leuten von außen gegeben und glaubt, dass seine Vorfahren damit zufrieden wären.
+
 ---
 
 ## Weiterdenken

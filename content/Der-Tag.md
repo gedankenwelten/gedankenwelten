@@ -36,6 +36,7 @@ hochgesetztes `aktualisiert:`.
 Seit 2001 feiert Indien am 23. Dezember seine Bauern. Es ist der Geburtstag von Charan Singh, 1902 in einer Bauernfamilie geboren und 1979 für ein knappes halbes Jahr Premierminister. In Uttar Pradesh hatte er das Gesetz mitgeschrieben, das Anfang der fünfziger Jahre die Macht der Großgrundbesitzer brach und den kleinen und mittleren Bauern ihr Land sicherte. Die Frage dahinter reicht weit über Indien hinaus: Wem gehört der Boden, von dem alle essen, und wer will ihn morgen noch bestellen?
 
 - [[ARTE Re — Italiens neue Landwirte]]
+- [[ARTE Re — Junge Franzosen uebernehmen alte Hoefe]]
 - [[Vandana Shiva — Erd-Demokratie und die Freiheit des Saatguts]]
 - [[Gernot Bodner und Josch Zauner — Was einen Boden fruchtbar macht]]
 - [[Teja Tscharntke — Das grosse Artensterben]]

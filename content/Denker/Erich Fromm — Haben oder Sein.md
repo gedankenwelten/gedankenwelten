@@ -361,6 +361,10 @@ Rosa's Mediopassiv (*„es hat mich berührt"*) = Fromms Sein-Modus. Man kann Re
 
 bell hooks, die Fromm als Teenager las, kritisiert Konsum als falsches Aufstiegsversprechen. Sie trifft ein ähnlicher Einwand wie Fromm bei Marcuse: Sie wolle den Einzelnen ändern und meide die Konsequenzen für die Strukturen.
 
+### → [[Kultur/ARTE Re — Junge Franzosen uebernehmen alte Hoefe#Unermesslich reich|ARTE Re — Junge Franzosen übernehmen alte Höfe]]
+
+Eine junge Schafbäuerin verdient kaum siebenhundert Euro im Monat und nennt sich unermesslich reich, weil sie Tiere, Ausrüstung und Land hat. Ob das Haben ist oder Sein, lässt sich an ihr schön fragen, die Brücke ist unsere.
+
 ---
 
 ## Weiterdenken

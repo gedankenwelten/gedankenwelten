@@ -313,6 +313,10 @@ Der Philosoph Hanno Sauer ordnet seine Klassentheorie selbst bei der Hermeneutik
 
 Benjamin Andrae verzichtet wie Ricœur auf ein Ich, das gleich bleibt wie ein Ding. Er setzt an seine Stelle einen Stapel, in dem alle früheren Personen stecken. Ricœurs Versprechen, das einen trotz aller Veränderung bindet, fragt diesen Stapel, so meinen wir, nach der Zukunft.
 
+### → [[Kultur/ARTE Re — Junge Franzosen uebernehmen alte Hoefe#Auf dem Rückweg vom Notar|ARTE Re — Junge Franzosen übernehmen alte Höfe]]
+
+Ein Schafbauer im Aveyron gibt den Hof, der seit sechs Generationen in der Familie war, an zwei junge Leute von außen und fühlt sich seinen Vorfahren etwas schuldig. Mit Ricœur gelesen ist das Weitergeben schon die Bezahlung, so unsere Lesart.
+
 ---
 
 ## Weiterdenken

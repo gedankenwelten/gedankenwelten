@@ -383,6 +383,10 @@ Die stärkste Gegenstimme zu Eulers Schluss. Euler hält das Gemeinsame jenseits
 
 Ein bayerisches Gegenstück zu Eulers Komitees. In Huttenwang im Ostallgäu verwalten rund 160 Menschen zwei Quellen selbst, seit sie sich laut Film Ende der Achtziger die Wasserhoheit von der Gemeinde zurückgeholt haben, und Michael Neher sagt, man würde das Wasser „mit Zähnen und Klauen verteidigen“. Bedroht wird es dort von einer Straße, die die obere Quelle gefährdet, und von trockenen Sommern, in denen die untere nachlässt. Die BR-Reportage zeigt daneben Treuchtlingen, wo eine Behörde die Entnahmen aus einem tiefen, kaum nachfließenden Speicher neu vergibt. Die Brücke ist unsere.
 
+### → [[Kultur/ARTE Re — Junge Franzosen uebernehmen alte Hoefe#Wem gehört das Land, auf dem die Jungen anfangen?|ARTE Re — Junge Franzosen übernehmen alte Höfe]]
+
+In Frankreich kauft die Bürgerbewegung Terre de Liens Höfe und verpachtet sie. Die Nachbesprechung stellt das neben zwei andere Wege, an Ackerland zu kommen. Ob daraus ein Commons wird, ist mit Euler eine offene Frage.
+
 ---
 
 ## Weiterdenken
