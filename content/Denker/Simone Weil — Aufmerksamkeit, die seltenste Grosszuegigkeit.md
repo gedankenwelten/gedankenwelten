@@ -336,6 +336,10 @@ Bleibt Beauvoirs Neid. Susan Wolf hat 1982 gefragt, ob man ein moralischer Heili
 
 ## Verbindungen
 
+### → [[Hans Maggi — Das Knie und das Meer#Zwei Frauen im Supermarkt|Hans Maggi — Das Knie und das Meer]]
+
+Zwei Frauen in einem Dorfsupermarkt sehen zwei Fremden an, dass etwas nicht stimmt, und fahren sie zum See. Weil dachte an einen Dichter, der ihre Seiten las, wir denken an diesen Laden: Das Bemerken kommt vor der Hilfe, und verlangen kann man es nicht.
+
 ### → [[Geistesblitz/Daniel Jung — KI hilft, KI hindert#Lernen muss wehtun|Daniel Jung — KI hilft, KI hindert]]
 
 Daniel Jung sagt Ausbildern „Lernen muss wehtun“ und wünscht sich einen Kurs Medienkompetenz in jeder Klassenstufe. Weils vergebliche Geometrieaufgabe stützt den ersten Satz, der Befund zu den Achtsamkeitskursen mahnt beim zweiten zur Vorsicht.

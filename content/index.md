@@ -72,6 +72,10 @@ Die Gedankenwelten (luc)
 
 ### Kultur
 
+> **22.12.** — [[Kultur/Hans Maggi — Das Knie und das Meer|Hans Maggi — Das Knie und das Meer]]
+>
+> Ein Portemonnaie bleibt am See liegen, ein Knie streikt, eine Wäscheleine hilft. Von Bozen bis an die kroatische Küste, und zwei Frauen im Supermarkt sehen, dass etwas nicht stimmt.
+
 > **22.12.** — [[Kultur/ARTE — Die Waechter des Regenwaldes|ARTE — Die Wächter des Regenwaldes]]
 >
 > In Guatemala fällen Holzfäller Bäume, damit der Wald stehen bleibt. Eine Reise zu Menschen, die vom Wald leben und ihn darum hüten, und zu der Frage, wann das gelingt.
@@ -79,10 +83,6 @@ Die Gedankenwelten (luc)
 > **17.12.** — [[Kultur/SRF — Eine syrische Familie kommt an|SRF — Eine syrische Familie kommt an]]
 >
 > Acht Jahre lang hat eine Reporterin eine syrische Familie in der Schweiz besucht. Zweimal fällt fast derselbe Satz: Wollen Sie die Wahrheit hören? Zwischen den beiden Antworten liegt, was Ankommen heißt.
-
-> **04.12.** — [[Kultur/WDR — Junge Juedinnen in Deutschland|WDR — Junge Jüdinnen in Deutschland]]
->
-> Eine wird Rabbinerin, eine will alle 613 Gebote halten, eine glaubt nicht an Gott und spricht doch den Segen über die Schabbatkerzen. Drei junge Jüdinnen in Deutschland und die Frage, was man zeigen muss, um zu sein, wer man ist.
 
 ### Panorama
 

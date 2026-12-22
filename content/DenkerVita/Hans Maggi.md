@@ -19,7 +19,7 @@ tags: [denker-vita, reise, fahrrad, begegnung, gastfreundschaft, deutschland]
 
 </details>
 
-→ Gedankenwelten-Notes: [[Hans Maggi — Aufbruch und Alpen]] · [[Hans Maggi — Kurdistan im Nordirak]] · [[Hans Maggi — Sokotra]]
+→ Gedankenwelten-Notes: [[Hans Maggi — Aufbruch und Alpen]] · [[Hans Maggi — Das Knie und das Meer]] · [[Hans Maggi — Kurdistan im Nordirak]] · [[Hans Maggi — Sokotra]]
 
 ---
 
@@ -49,6 +49,8 @@ Der Name Maggi ist ein Spitzname aus der Schulzeit. Als der gemeinsame Kanal nac
 ## Die Weltreise: Rückenwind (2023–2025)
 
 Die Räder holten sie in Kiel bei my Boo ab. Die Bambusrahmen kommen aus Ghana und werden in Kiel aufgebaut, für die lange Reise mit einer zusätzlichen Strebe als Sonderanfertigung ([#1, ▶ 2:19](https://www.youtube.com/watch?v=nOyUxlEPdXg&t=139), [▶ 3:50](https://www.youtube.com/watch?v=nOyUxlEPdXg&t=230)). Losgefahren sind sie „Mitte, Ende Februar“ 2023 vor der Haustür im Allgäu. Die erste Nacht verbrachten sie in einer Abstellkammer in Reutte, weil die gebuchte Unterkunft abgesagt hatte ([▶ 12:06](https://www.youtube.com/watch?v=nOyUxlEPdXg&t=726), [▶ 14:29](https://www.youtube.com/watch?v=nOyUxlEPdXg&t=869)).
+
+Nach ein paar Wochen streikte dem früheren Leistungssportler das Knie. In Triest pausierten sie fünf Tage; er vermutete eine überreizte Patellasehne, „einfach zu viel. Der Brenner, das schwere Fahrrad, wenig Vorbereitung“ ([#4, ▶ 2:49](https://www.youtube.com/watch?v=AXAARsCmgTc&t=169)). Franzy war früher vier Jahre Kanu gefahren, mit Trainingslagern in Valstagna an der Brenta, wo die beiden auf der Reise zelteten ([#3, ▶ 10:20](https://www.youtube.com/watch?v=K93MvtwIG84&t=620)).
 
 Die Route lässt sich an den Aufnahmedaten in den Videobeschreibungen ablesen. Im Februar und März 2023 ging es im Winter über die Alpen, dann durch Italien. Es folgten der Balkan mit Slowenien, Kroatien, Bosnien-Herzegowina, Montenegro, Albanien, Kosovo, Nordmazedonien und Griechenland, im Mai die Türkei. Im Juni fuhren sie bei bis zu 44 Grad durch die kurdische Autonomieregion im Nordirak, danach ins kurdische Iran und im Juli nach Armenien. Im August reisten sie über Russland, Kasachstan, Usbekistan und Kirgistan nach Zentralasien, im September über den Pamir Highway und durchs Bartang-Tal in Tadschikistan. Im Oktober kamen Xinjiang und der Karakorum Highway, im Oktober und November Pakistan, wo sie zeitweise rund um die Uhr unter Polizeischutz standen ([#28](https://www.youtube.com/watch?v=dsnmwCJCyK4)). Im Dezember 2023 und Januar 2024 fuhren sie durch Indien, im Januar und Februar durch Nepal, mit einem Trek bis auf 5.600 Meter. Im April 2024 fuhr Franzy ihr erstes Stück allein, durch Vietnam bis zur chinesischen Grenze, wo sie Hans wiedertraf ([#32, ▶ 0:00](https://www.youtube.com/watch?v=buUx1bgI4TU&t=0)). Im Juni folgten China im Monsun und Hongkong, im Juli Südkorea, im August 2024 Japan, nach 529 Tagen ([#36](https://www.youtube.com/watch?v=ptuCIYEPSwk)).
 
@@ -155,5 +157,6 @@ Dazu gehört eine Spannung, die man beim Zuschauen mitnimmt. Die Titel arbeiten 
 ## Gedankenwelten-Notes
 
 - [[Hans Maggi — Aufbruch und Alpen]] — Etappe 1 der Weltreise (#1–2, Februar/März 2023): Räder aus Kiel, Wohnungsauflösung, Fieber, eine Abstellkammer in Reutte und über den Brenner zu Franzys Familie nach Bozen. Kein Quartier gebucht, jede Nacht öffnet jemand die Tür
+- [[Hans Maggi — Das Knie und das Meer]] — Etappe 2 (#3–4, März 2023): von Bozen durch die Valsugana nach Triest und über Slowenien an die kroatische Küste. Das Portemonnaie bleibt am See liegen, das Knie streikt, eine Wäscheleine hilft
 - [[Hans Maggi — Sokotra]] — die Sokotra-Trilogie (Aufnahmen November 2025): allein über die jemenitische Insel, von der lauten Hauptstadt Hadibu über das wasserlose Hochland bis in die Höhle des 64-jährigen Abdullah
 - [[Hans Maggi — Kurdistan im Nordirak]] — zwei Wochen mit Franzy durch die kurdische Autonomieregion (Juni 2023, Etappe #12 der Weltreise): Hitze, Checkpoints und eine Gastfreundschaft, die sich nicht ablehnen lässt

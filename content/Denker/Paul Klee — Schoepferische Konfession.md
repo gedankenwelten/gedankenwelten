@@ -195,6 +195,10 @@ Und dann wendet sich der Text, der als Grammatik der Linie begann, an den, der i
 
 ## Verbindungen
 
+### → [[Hans Maggi — Das Knie und das Meer#Drei Bilder in Treviso|Hans Maggi — Das Knie und das Meer]]
+
+Klees kleine Reise zeichnet Linien, während man geht und schaut. Der Radreisende Hans Maggi kennt auch die andere Sorte: die Fahrbahnlinie auf der großen Straße, auf die er starren muss und die ihn müde macht, weil er nichts anderes mehr sehen darf.
+
 ### → [[Edgar Morin — Das komplexe Denken]]
 
 Klees Satz „Das Böse soll nicht triumphierender Feind sein, sondern am Ganzen mitschaffende Kraft“ ist Morins *principe dialogique* ein halbes Jahrhundert vor der Formulierung: zwei gegensätzliche Kräfte, die einander nicht aufheben, sondern brauchen — Gleichgewicht statt Sieg.

@@ -132,7 +132,7 @@ Danach stehen die beiden vor dem Haus, unter ihnen das Eisacktal, und Hans zieht
 
 Das ist der erste Kulturschock der Weltreise, und er findet zwischen zwei Familien statt, die beide Deutsch sprechen. In den kommenden zwei Jahren wird Hans an Tischen sitzen, an denen er kein Wort versteht. Hier, am ersten, muss er sich nur sehr anstrengen und lacht darüber.
 
-Zwanzig Kilometer noch bis Bozen. Am Ziel ein Haus mit einem Schild, *Schlössl Mühle — Getreide und mehr*, und eine Katze, die Fritz heißt [▶ 13:42](https://www.youtube.com/watch?v=7zj8yszQDHs&t=822). Geschafft. Und dann, in den letzten Sekunden, die Stimme wird ernst: In der Tasche war kein Portemonnaie. Kreditkarten, Personalausweis, Führerschein, alles weg. „Eine riesen Katastrophe." Wie es ausgeht, erzählt die nächste Etappe.
+Zwanzig Kilometer noch bis Bozen. Am Ziel ein Haus mit einem Schild, *Schlössl Mühle — Getreide und mehr*, und eine Katze, die Fritz heißt [▶ 13:42](https://www.youtube.com/watch?v=7zj8yszQDHs&t=822). Geschafft. Und dann, in den letzten Sekunden, die Stimme wird ernst: In der Tasche war kein Portemonnaie. Kreditkarten, Personalausweis, Führerschein, alles weg. „Eine riesen Katastrophe." Es ist schon ein Bild aus der nächsten Folge: Verloren geht es erst hinter Bozen, an einem See. Wie es ausgeht, erzählt [[Hans Maggi — Das Knie und das Meer|Etappe 2, Das Knie und das Meer]].
 
 ---
 
@@ -174,6 +174,7 @@ Und dann ist da die Wand in Martinszell. Der Spruch, den sie sich aufgehängt ha
 ## Verbindungen
 
 - → [[DenkerVita/Hans Maggi|DenkerVita: Hans Maggi]] — der Reisende, für den die Begegnung vor der Landschaft kommt
+- [[Hans Maggi — Das Knie und das Meer]] — Etappe 2: von Bozen ans Meer und bis an die kroatische Küste, die erste Nacht im Zelt, ein streikendes Knie und das Portemonnaie, das am See liegen blieb
 - [[Hans Maggi — Kurdistan im Nordirak]] — Etappe #12 derselben Reise, vier Monate später: wieder Fieber am ersten Morgen, wieder Fremde, die die Tür aufmachen, nur dass dort niemand mehr Deutsch spricht
 - [[Hans Maggi — Sokotra]] — zweieinhalb Jahre später und allein. Hier fahren zwei durch die vertraute Gegend, dort sucht einer gezielt die Orte, an die nie Fremde kommen. Der Weg vom einen zum anderen ist die ganze Weltreise
 - [[Denker/Aladin El-Mafaalani — Misstrauensgemeinschaften und was die AfD wirklich stoppt (taz FUTURZWEI-Talk)#Nachtrag Lüneburg 2026 — Großzügigkeit gehört zwischen Menschen|Aladin El-Mafaalani — Misstrauensgemeinschaften]] — „Vertrauen hat eine Sogwirkung“, sagt El-Mafaalani, und sein Beispiel ist der Hausschlüssel beim fremden Nachbarn. Diese Etappe erzählt dasselbe als Reise: Wer fragt, bekommt eine Tür. Eine Anekdote, keine Messung, aber eine, die zu seinem Befund passt, dass das Vertrauen im Nahraum hält

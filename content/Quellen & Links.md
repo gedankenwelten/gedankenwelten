@@ -1979,6 +1979,16 @@ tags:
 | **Route** | [Gefahrene Strecke (Google Maps)](https://www.google.com/maps/d/u/0/viewer?mid=1JvK9M9g4CJroo4ahOONxLwOM5Zv3fX8) |
 | **Transkripte** | `Gedankenwelten/Transkripte/HansMaggi_Rueckenwind_1_Aufbruch_Transkript.txt` · `…_2_Alpen_Transkript.txt` (#2 mit handgesetzten Untertiteln) |
 
+## Hans Maggi — Das Knie und das Meer (Rückenwind, Etappe 2)
+
+| | |
+|---|---|
+| **Videos** | [Endlich am Meer! Fahrradweltreise Italien [#3]](https://www.youtube.com/watch?v=K93MvtwIG84) · [Balkan wir kommen! Fahrradweltreise Slowenien & Kroatien [#4]](https://www.youtube.com/watch?v=AXAARsCmgTc) (Aufnahmen März 2023) |
+| **Notiz** | [[Hans Maggi — Das Knie und das Meer]] |
+| **DenkerVita** | [[DenkerVita/Hans Maggi]] |
+| **Zur Einordnung** | [Visit Kraljevica: tunere](https://www.visitkraljevica.hr/en/tunere-eng/) · [Trentino Cultura: Forte di Civezzano](https://www.cultura.trentino.it/Luoghi/Tutti-i-luoghi-della-cultura/Fortificazioni/Forte-di-Civezzano) · [EU-Kommission: Binnengrenzkontrollen](https://home-affairs.ec.europa.eu/policies/schengen/schengen-area/temporary-reintroduction-border-control_en) |
+| **Transkripte** | `Gedankenwelten/Transkripte/HansMaggi_Rueckenwind_3_Italien_Transkript.txt` · `…_4_Slowenien_Kroatien_Transkript.txt` (dazu Whisper-Abschrift und Sprecher-Datei) |
+
 ## Hans Maggi — Kurdistan im Nordirak
 
 | | |
