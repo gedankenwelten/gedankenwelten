@@ -50,7 +50,7 @@ Was hier besonders bemerkenswert ist: Der Impuls kam nicht von oben, sondern von
 
 Zugvögel kennen keine Grenzen — und das war bisher ihr größtes Problem. Sie fliegen durch dutzende Länder und internationale Gewässer, in denen niemand zuständig ist. Die Küstenseeschwalbe (*Arctic Tern*) legt auf ihrer Jahresroute von Grönland in die Antarktis und zurück rund 90.000 Kilometer zurück — das entspricht zweimal um die Erde. Über ihr gesamtes Leben fliegt sie die Strecke zum Mond und zurück — dreimal.
 
-Auf dem 15. Treffen des Übereinkommens zur Erhaltung wandernder Tierarten (CMS) in Brasilien im März 2026 haben alle 133 Mitgliedsstaaten erstmals offiziell sechs globale Vogelkorridore anerkannt — sogenannte „Vogelautobahnen". Das ist ein Paradigmenwechsel: Statt nationaler Einzelmaßnahmen können nun länderübergreifende Schutzpläne koordiniert werden. Konkrete Maßnahmen folgen: Schutzgebiete in Schlüsselregionen für Greifvögel wie Schnee-Eule und Steppenadler.
+Auf dem 15. Treffen des Übereinkommens zur Erhaltung wandernder Tierarten (CMS) in Brasilien im März 2026 haben alle 133 Mitgliedsstaaten erstmals offiziell sechs Zugrouten über die Meere anerkannt — sogenannte „Vogelautobahnen". Das ist ein Paradigmenwechsel: Statt nationaler Einzelmaßnahmen können nun länderübergreifende Schutzpläne koordiniert werden. Dazu kommen Schutzpläne für einzelne Arten; einer gilt Greifvögeln wie Schnee-Eule und Steppenadler und sieht sichere Gebiete dort vor, wo sie leben.
 
 > *„Countries can now finally coordinate and protect these routes as a whole."* [▶ 3:05](https://www.youtube.com/watch?v=OZoNgNBmsjs&t=185)
 
@@ -145,7 +145,7 @@ Dazu direkt anschließend: Die DRC hat gerade einen Mpox-Ausbruch nach zwei Jahr
 > [!success] Bestätigt — Juan-Fernández-Seebär: 16.000 Tiere, 3. größtes Meeresschutzgebiet
 > Quelle: [The Guardian (23.03.2026)](https://www.theguardian.com/environment/2026/mar/23/chile-seals-colony-gain-protection-new-marine-park-juan-fernandez-archipelago-wildlife)
 
-> [!success] Bestätigt — CMS COP15: 133 Mitglieder, 6 Vogelkorridore formal anerkannt
+> [!success] Bestätigt — CMS COP15: 133 Mitglieder, sechs Zugrouten über die Meere formal anerkannt
 > Quelle: [BirdLife International (30.03.2026)](https://www.birdlife.org/news/2026/03/30/major-breakthroughs-for-migratory-birds-at-cms-cop15/)
 
 > [!success] Bestätigt — EU-Waldwachstum 2023 (Eurostat), Rumänien +40M m³
@@ -173,7 +173,7 @@ Dazu direkt anschließend: Die DRC hat gerade einen Mpox-Ausbruch nach zwei Jahr
 *Aus der Video-Beschreibung (Notion):*
 
 - [The Guardian: Chile Marine Park](https://www.theguardian.com/environment/2026/mar/23/chile-seals-colony-gain-protection-new-marine-park-juan-fernandez-archipelago-wildlife) — Hauptquelle Juan-Fernández-Schutzgebiet
-- [BirdLife International: CMS COP15](https://www.birdlife.org/news/2026/03/30/major-breakthroughs-for-migratory-birds-at-cms-cop15/) — Vogelkorridore, CMS-Einigung
+- [BirdLife International: CMS COP15](https://www.birdlife.org/news/2026/03/30/major-breakthroughs-for-migratory-birds-at-cms-cop15/) — Zugrouten über die Meere, CMS-Einigung
 - [Brussels Times: EU Waldwachstum](https://www.brusselstimes.com/2034445/forest-growth-surpasses-harvesting-levels-in-most-of-eu) — Eurostat-Daten 2023
 - [Planet Wild: Rumänische Urwälder](https://planetwild.com/missions/31-protecting-europes-ancient-forests) — Agent Green Projekt
 - [TVP World: Kroatien minenfrei](https://tvpworld.com/91899163/croatia-declares-itself-mine-free-three-decades-after-yugoslav-wars)

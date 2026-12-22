@@ -137,7 +137,7 @@ Die Verlagsbriefe, die Wald auswertet, sprechen eher f체r gut drei Monate als f�
 
 **Ein eigener Blick** kommt von Jon Vickery, damals Doktorand in Toronto, der Pieper hoch sch채tzt und trotzdem hinsieht. Von der Brosch체re spricht er ihn frei, die Absicht sei subversiv gewesen. Seine Fragen gelten dem Krieg, den Jahren als Heerespsychologe. Dem Nationalsozialismus sei Pieper nie verfallen, aber seine Abscheu vor dem Judenhass sei still geblieben, und es scheine, als habe ihn eine Zeit lang der Mut verlassen. Eingestanden habe Pieper das nie; die Offenheit, mit der er erz채hlt, liest Vickery allerdings selbst als eine Art Gest채ndnis ([Theological Studies 2005](https://theologicalstudies.net/wp-content/uploads/2022/08/66.3.6.pdf)).
 
-Uns scheint beides belegt: ein Irrtum von einigen Monaten, den er selbst beendete, und eine Ablehnung des Regimes, die sogar dessen Akten festhalten. Dass er den Text wieder schreiben w체rde, bleibt daneben stehen.
+Uns scheint beides belegt: ein Irrtum von einigen Monaten, den er selbst beendete, und eine Ablehnung des Regimes, die sogar dessen Akten festhalten. Dass er den Text wieder schreiben w체rde, bleibt daneben stehen. Offen bleibt, was Vickery vermisst: ein klares Wort zum Judenhass.
 
 ## Verbindungen zu anderen Denkern
 
