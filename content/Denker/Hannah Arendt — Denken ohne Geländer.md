@@ -91,7 +91,7 @@ Den Befehl lässt sie, soweit wir sie gelesen haben, auf keiner der drei Ebenen 
 > *„Das eigentliche Ziel der totalitären Ideologie ist nicht die Umformung der äußeren Bedingungen menschlicher Existenz und nicht die revolutionäre Neuordnung der gesellschaftlichen Ordnung, sondern die Transformation der menschlichen Natur selbst, die so wie sie ist sich dauernd dem totalitären Prozess entgegenstellt."*
 
 > [!note] Eigene Einschätzung
-> Die Entwicklung von „radikal Böse" zu „Banalität des Bösen" ist keine Abschwächung — sie ist eine Verschärfung. Das radikal Böse klingt nach Monster, nach Ausnahme, nach etwas, das man erkennt. Die Banalität des Bösen sagt: Es ist normal. Es braucht keine Monster. Es braucht Leute wie dich und mich, die einfach aufgehört haben nachzudenken. Das ist die eigentlich beunruhigende Erkenntnis — und deshalb auch die wichtigere.
+> Die Entwicklung von „radikal Böse" zu „Banalität des Bösen" ist keine Abschwächung — sie ist eine Verschärfung. Das radikal Böse klingt nach Monster, nach Ausnahme, nach etwas, das man erkennt. Die Banalität des Bösen sagt: Es ist normal. Es braucht dafür nicht immer Monster. Oft genügen Menschen, die aufgehört haben nachzudenken. Das ist die eigentlich beunruhigende Erkenntnis — und deshalb auch die wichtigere. Dass in jedem von uns ein Eichmann stecke, hielt Arendt allerdings für falsch, und für ebenso falsch das Gegenteil, er stecke in niemandem ([Arendt in Hill 1979, S. 308](https://archive.org/details/hannaharendtreco0000unse?q=%22each+one+of+us%22)).
 
 ---
 

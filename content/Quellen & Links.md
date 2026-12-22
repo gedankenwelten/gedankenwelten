@@ -3860,6 +3860,7 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | | |
 |---|---|
 | **Vortrag** | [Denken ohne Geländer — Weichmann-Stiftung Hamburg](https://www.youtube.com/watch?v=uNPOVaeawJ0) |
+| **Dazu** | „On Hannah Arendt“, Diskussion, in: Melvyn A. Hill (Hg.), *Hannah Arendt: The Recovery of the Public World* (New York: St. Martin's Press 1979), S. 308, [Vorschau im Internet Archive](https://archive.org/details/hannaharendtreco0000unse?q=%22each+one+of+us%22) |
 | **Notiz** | [[Denker/Hannah Arendt — Denken ohne Geländer]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Arendt_Denken_ohne_Gelaender_Transkript.txt` |
 
