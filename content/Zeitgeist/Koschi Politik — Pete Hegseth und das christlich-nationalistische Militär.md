@@ -146,7 +146,6 @@ Manuel: Das klingt wie ein Drehbuch-Skript — nicht wie ein Verteidigungsminist
 - [[Ece Temelkuran — So beginnt Faschismus in Amerika]] — Temelkuran: Institutionelle Unterwanderung beginnt mit Personal-Homogenisierung — Hegseth als Fallbeispiel
 - [[MONITOR — Irankrieg und das Ende des Völkerrechts]] — Völkerrechtsdimension des Iran-Kriegs; Hegseths Chaos-Kommunikation als innenpolitischer Spiegel
 - [[Hannah Arendt — Denken ohne Geländer]] — Arendts Begriff der Banalität des Bösen: Hegseth nicht als Ideologe, sondern als Apparatschik der religiösen Rechten
-- [[Dietrich Bonhoeffer — Theorie der Dummheit]] — Bonhoeffers "Dummheit als Werkzeug der Macht" — Hegseth als Beispiel, wie Inkompetenz und religiöser Fanatismus sich gegenseitig verstärken
 - [[Rainer Mausfeld — Warum schweigen die Lämmer]] — Mausfelds Analyse der demokratischen Entleerung: Hegseth als Schritt zur militärischen Gleichschaltung
 - [[Nachtsitzung — Die rechte Internationale: CPAC und sein Netzwerk bis nach Deutschland]] — Erklärt die Infrastruktur hinter Hegseths Aufstieg: Heritage Foundation, Project 2025, koordinierter christlicher Nationalismus als Agenda — nicht als spontane Überzeugung
 - [[Eva von Redecker — Dieser Drang nach Härte]] — Redeckers Begriff des *Phantombesitzes* erklärt präzise, warum Hegseth Beförderungen blockiert: Das weiße männliche Militär als Besitzanspruch, dessen Verteidigung durch Ausschluss funktioniert

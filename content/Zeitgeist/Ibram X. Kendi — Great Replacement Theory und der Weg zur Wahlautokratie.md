@@ -235,7 +235,7 @@ Flassbeck erklärt den ökonomischen Treibstoff; Kendi erklärt die Verwandlung 
 
 ### → [[Dietrich Bonhoeffer — Theorie der Dummheit]]
 
-Bonhoeffer schrieb: Dummheit ist das Aufgeben des eigenen Urteils unter sozialem Druck. Kendi beschreibt, wie GRT genau das erzeugt: Menschen stimmen ihrer eigenen Beherrschung zu, weil sie glauben, beschützt zu werden. Das ist Bonhoeffers „Dummheit" in politischer Aktion — nicht intellektuelle Schwäche, sondern Willensschwäche unter Angst.
+Bonhoeffer beschreibt, wie Menschen unter dem Eindruck der Macht ihre innere Selbständigkeit verlieren, ohne es recht zu merken. Bei Kendi stimmen Menschen ihrer eigenen Beherrschung zu, weil sie glauben, beschützt zu werden. Beide erklären das nicht mit mangelndem Verstand; Angst spielt bei Kendi die größere Rolle.
 
 ### → [[Rainer Mausfeld — Warum schweigen die Lämmer]]
 

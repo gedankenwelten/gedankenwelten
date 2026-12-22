@@ -261,7 +261,7 @@ Die Zuhörerin vertritt Bernhardts Vergeben als Gabe, die nur der Verletzte gebe
 
 ### → [[Denker/Dietrich Bonhoeffer — Theorie der Dummheit]]
 
-„Befreiung, nicht Belehrung“, und zuerst muss sich die Gruppe lösen — bei Schlaffer tat das die Zelle. Bonhoeffer liefert auch den schärfsten Einwand gegen die Selbstvergebung: „Billige Gnade ist die Gnade, die wir mit uns selbst haben.“ Die Wende kam ausgerechnet von einer Pastorin.
+Bonhoeffer setzt auf Befreiung statt Belehrung, und die äußere geht der inneren meist voran. Schlaffer hatte seinen Ausstieg schon verkündet, als die Haft ihn auch räumlich von der Gruppe trennte. Bonhoeffer liefert auch den schärfsten Einwand gegen die Selbstvergebung: „Billige Gnade ist die Gnade, die wir mit uns selbst haben.“ Geholfen hat Schlaffer neben einem Psychologen ausgerechnet eine Pastorin.
 
 ### → [[Geistesblitz/Christine Braehler — Selbstmitgefuehl, Scham und reife Liebe]]
 

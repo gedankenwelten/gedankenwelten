@@ -1022,8 +1022,9 @@ identisch.
 
 ### → [[Dietrich Bonhoeffer — Theorie der Dummheit]]
 
-Bonhoeffers „Dummheit" als sozialer Zustand (Urteilsverlust durch Gruppeneinfluss) beschreibt exakt das
-Muster von Loosh-Communities: Isolation, Gruppenidentität, Immunisierung gegen Widerspruch.
+Tatsachen, die dem eigenen Vorurteil widersprechen, „brauchen einfach nicht geglaubt zu werden“, schreibt
+Bonhoeffer. Er führt das auf den Eindruck der Macht zurück. Ob es auf eine Gemeinschaft um eine Prophezeiung
+passt, ist unsere Übertragung.
 
 ### → [[Carlo Cipolla — Die fünf Gesetze der Dummheit]]
 

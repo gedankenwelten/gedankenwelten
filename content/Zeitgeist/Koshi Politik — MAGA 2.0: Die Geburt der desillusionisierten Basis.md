@@ -135,9 +135,6 @@ Die Korruptions-Enthüllung (Qatar, Kushner, Witkoff) ist der inhaltliche Kern d
 ### → [[Koschi Politik — Trump gegen Papst Leo]]
 Nächste Eskalation: Trump posiert als Jesus auf Truth Social — und selbst diehard-MAGA reagiert irritiert. Die Desillusionierung hat eine neue Dimension erreicht: nicht mehr Kriegsmüdigkeit, sondern religiöser Ekelreflex.
 
-### → [[Denker/Dietrich Bonhoeffer — Theorie der Dummheit]]
-Bonhoeffer: Dummheit als gesellschaftliche Entmündigung — Personenkult ist ihre reinste Form. MAGA 2.0 wäre dann der Moment der Befreiung von dieser Entmündigung.
-
 ### → [[Nachtsitzung - Trumps Machtbasis bricht zusammen]]
 Biersky liefert die Strukturanalyse dazu: MAGA 2.0 ist nicht nur ein Stimmungsumschwung, sondern ein systematisches Wegbrechen auf allen Ebenen der Machtpyramide — von der Basis bis zu den Influencern.
 

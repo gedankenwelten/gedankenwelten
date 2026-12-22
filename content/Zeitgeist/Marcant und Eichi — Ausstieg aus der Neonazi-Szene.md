@@ -295,7 +295,7 @@ Quent wurde als Jugendlicher in Thüringen von Neonazis verprügelt; in denselbe
 
 ### → [[Denker/Dietrich Bonhoeffer — Theorie der Dummheit]]
 
-„Nicht ein Akt der Belehrung, sondern allein ein Akt der Befreiung“ — und zuerst muss sich die Gruppe lösen. Eichi bestätigt das gegen seinen eigenen Wunsch: Die Begegnung wirkte erst, als die Clique weg war. Eine Stelle verkompliziert Bonhoeffer: Bei Baseballschlägern und Waffen hielt Eichi eine private Grenze. Sein Urteil hatte er an die Gruppe abgegeben, aber nicht ganz — er hat es nur nie laut gesagt.
+„Nicht ein Akt der Belehrung, sondern allein ein Akt der Befreiung“ überwinde die Dummheit, und die innere Befreiung folge meist erst auf die äußere. Bei Eichi war es ähnlich, gegen seinen eigenen Wunsch: Die Begegnung wirkte erst, als die Clique weg war. Eine Stelle verkompliziert Bonhoeffer: Bei Baseballschlägern und Waffen hielt Eichi eine private Grenze. Sein Urteil hatte er an die Gruppe abgegeben, aber nicht ganz. Er hat es nur nie laut gesagt.
 
 ### → [[Zeitgeist/Philipp Blom — Die strauchelnde Welt]]
 

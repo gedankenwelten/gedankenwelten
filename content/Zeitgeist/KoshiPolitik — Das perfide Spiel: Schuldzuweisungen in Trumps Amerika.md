@@ -130,10 +130,6 @@ Geopolitischer Kontext des Konflikts
 
 Trumps Muster, Verantwortung auf andere zu schieben, ist ein klassisches narzisstisches Abwehrmuster
 
-### → [[Dietrich Bonhoeffer — Theorie der Dummheit]]
-
-Bonhoeffers "eingespannte Dummheit": Kabinettsmitglieder wie Hegseth, die trotz offensichtlicher Inkompetenz Macht behalten, weil das System sie trägt
-
 ### → [[Philip Manow — Autoritäre Zeiten: Die Macht der Wähler]]
 
 Strukturelle Bedingungen für Trumps Regierungsstil: Populismus und Erosion demokratischer Normen

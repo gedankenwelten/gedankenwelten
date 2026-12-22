@@ -124,7 +124,7 @@ Kemper: ICE als Prototyp einer technofaschistischen Durchsetzungsstruktur — hi
 
 ### → [[Denker/Dietrich Bonhoeffer — Theorie der Dummheit]]
 
-"Dummheit" als systemische Entmündigung: Kadetten werden aktiv darin geschult, nicht zu fragen, nicht zu wissen, was sie dürfen und was nicht
+Bonhoeffer beschreibt, wie eine Macht dem Menschen die innere Selbständigkeit raubt. Eine Ausbildung, die das Nachfragen abgewöhnt, wäre ein Weg dorthin. Die Brücke ist unsere, sie sagt nichts über den einzelnen Kadetten.
 
 ### → [[Zeitgeist/Morpheus - Whistleblower mundtot machen]]
 
