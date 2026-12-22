@@ -215,6 +215,10 @@ Jan van Akens Verteilungsargument (100 Milliarden fürs Militär = Sozialabbau) 
 
 Kurts Panzer-Projektsitz in Köln-Mülheim ist das lokale Gesicht dieser Expansion, von der Straße aus gesehen.
 
+### → [[Zeitgeist/Jung und Naiv — Ulrike Herrmann, Geld als Waffe#Rüsten oder kämpfen?|Jung & Naiv — Ulrike Herrmann: Geld als Waffe]]
+
+Was hier als Überkapazität auftaucht, ist bei Ulrike Herrmann in Russlands Größe ein Grund, warum ein Krieg nicht aufhört. Tilo Jung fragt sie, warum der Staat Rüstungsfabriken auslasten soll, ohne sie zu besitzen.
+
 ## Weiterdenken
 
 > [!question] Was Aristoteles vielleicht gefragt hätte

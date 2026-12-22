@@ -372,6 +372,10 @@ Wie es sich auf der Zulieferseite anfühlt, wenn Chips zum Hebel werden, sagt de
 
 Ihre Beobachtung, dass vor allem die Armen die Zölle zahlen, bekommt dort Preisdaten: Billige Ware verteuerte sich stärker als teure. Während das Defizit mit China schrumpfte, wuchs das mit Vietnam.
 
+### → [[Zeitgeist/Jung und Naiv — Ulrike Herrmann, Geld als Waffe#Gelogene fünf Prozent|Jung & Naiv — Ulrike Herrmann: Geld als Waffe]]
+
+Die Gegenthese zur Kriegsgefahr: Ulrike Herrmann sieht sie in Chinas eigener Schwäche statt in Washington und glaubt, Xi werde Taiwan nur angreifen, wenn er sich einen Blitzkrieg einbilden kann.
+
 ---
 
 ## Weiterdenken

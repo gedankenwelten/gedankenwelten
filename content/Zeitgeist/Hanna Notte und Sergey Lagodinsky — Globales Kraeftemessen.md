@@ -378,6 +378,10 @@ Nottes Rat, die Ukrainer sollten selbst erzählen, in der Praxis: Selenskyj erz�
 
 Zwei Monate später streiten drei ZDF-Korrespondenten dieselbe Frage aus: Kompromat oder Geschäft? Röller fasst Putins Kalkül in einen Satz, der wie Nottes Buchtitel klingt: „Ich halte länger durch als ihr.“
 
+### → [[Zeitgeist/Jung und Naiv — Ulrike Herrmann, Geld als Waffe#Rüsten oder kämpfen?|Jung & Naiv — Ulrike Herrmann: Geld als Waffe]]
+
+Braucht Putin den Dauerkrieg? Herrmann meint ja, unter anderem weil zu viele von dem Geld leben, das er verteilt. Tilo Jung hält ihr entgegen, er könne doch weiter rüsten, ohne zu kämpfen, und das liegt nah bei Notte.
+
 ---
 
 ## Weiterdenken

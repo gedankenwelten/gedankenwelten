@@ -445,6 +445,10 @@ Fünf Monate später nennt Maja Göpel bei Wilhelm Herrmanns Rechnung „Mathe�
 
 Der Stand zu ihrer Crash-Erwartung: Nach dem Hoch vom 6. Oktober 2026 stürzten die KI-Werte zweimal ab. Ob das schon ihr Crash ist, bleibt offen.
 
+### → [[Zeitgeist/Jung und Naiv — Ulrike Herrmann, Geld als Waffe|Jung & Naiv — Ulrike Herrmann: Geld als Waffe]]
+
+Fünf Monate später prüfen Tilo Jung und Hans Jessen fast vier Stunden lang, was an „Putin kann nicht aufhören“ hält. Der grüne Stahl muss dort hinter der Aufrüstung warten: „tragisch, aber nicht zu ändern“.
+
 ---
 
 ## Weiterdenken

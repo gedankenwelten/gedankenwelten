@@ -413,6 +413,10 @@ Thumann erklärt die russische Begründung, um ihr zu widersprechen, also Verste
 
 Die Gegenstimme zu „verstehen, ohne zu teilen“, aus der Literatur: Shida Bazyar rückt in ihrem Roman nah an Nationalsozialisten heran und stellt eine Erzählerin dazwischen, damit man am Ende nicht denkt, dann sei es ja nicht so schlimm. Sanyal spricht über Putin, Bazyar über die Nachbarn von 1938; die Gegenüberstellung ist unsere.
 
+### → [[Zeitgeist/Jung und Naiv — Ulrike Herrmann, Geld als Waffe#„Was macht mir mehr Angst?“|Jung & Naiv — Ulrike Herrmann: Geld als Waffe]]
+
+El-Mafaalanis Frage, ob irgendwann die AfD über die Aufrüstung verfügt, bekommt hier eine Antwort, die Tilo Jung nicht beruhigt: Herrmann hat vor Putin mehr Angst als vor der AfD und setzt auf eine europäische Armee.
+
 ---
 
 ## Weiterdenken

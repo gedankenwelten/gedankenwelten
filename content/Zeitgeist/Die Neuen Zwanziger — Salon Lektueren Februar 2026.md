@@ -152,3 +152,7 @@ Spiegelargument: Während Herrmann Russland/China Ablenkungskriege unterstellt, 
 ### → [[Zeitgeist/PhoenixRunde — Machtpoker in Peking, Trump trifft Xi]]
 
 Die PhoenixRunde aktualisiert das Taiwan-Kapitel: Trump als erstes macht Waffenlieferungen nach Taiwan zur Verhandlungsmasse. Was im Salon-Lektüren-Gespräch als theoretische Frage stand, ist jetzt geopolitische Realität.
+
+### → [[Zeitgeist/Jung und Naiv — Ulrike Herrmann, Geld als Waffe#Welche Kriege zählen|Jung & Naiv — Ulrike Herrmann: Geld als Waffe]]
+
+Zehn Monate nach dem Verriss sitzt die Autorin selbst vier Stunden am Tisch. Die Wirtschaft nennt sie dort einen wichtigen Grund unter vielen, und Hans Jessen gibt sie recht, dass in ihrer Einleitung das Wort Annexion fehlt, mit dem sie begründet, warum der Angriff auf den Iran nicht vorkommt.

@@ -201,7 +201,7 @@ Ein Prüfstein für beide Lesarten ist die Krim 2014. Im freigegebenen Protokoll
 </details>
 
 > [!question] Die Reibung
-> Šešelgytė sagt, Russlands Anlass zum Krieg sei immer die Schwäche des anderen gewesen. Sanyal sagt, gerade die weitreichenden Waffen machten Deutschland zum Ziel, und der Kalte Krieg sei mit Glück ausgegangen. Die Forschung gibt beiden ein Stück: Stärke vor Ort schreckt ab, Wettrüsten unter Rivalen endet öfter im Krieg, und den Unterschied macht, ob der Gegner eine Waffe als Verteidigung lesen kann. *Woran soll Moskau erkennen, ob eine Rakete der Verteidigung dient oder dem Angriff — und wer prüft das noch, seit kein Vertrag mehr nachzählt?*
+> Šešelgytė sagt, Russlands Anlass zum Krieg sei immer die Schwäche des anderen gewesen. Sanyal sagt, gerade die weitreichenden Waffen machten Deutschland zum Ziel, und der Kalte Krieg sei mit Glück ausgegangen. Die Forschung gibt beiden ein Stück: Stärke vor Ort schreckt ab, Wettrüsten unter Rivalen macht Kriege nach einer Studie eher wahrscheinlicher, und den Unterschied macht, ob der Gegner eine Waffe als Verteidigung lesen kann. *Woran soll Moskau erkennen, ob eine Rakete der Verteidigung dient oder dem Angriff — und wer prüft das noch, seit kein Vertrag mehr nachzählt?*
 
 ---
 

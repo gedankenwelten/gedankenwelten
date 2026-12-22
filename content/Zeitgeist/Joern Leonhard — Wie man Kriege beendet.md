@@ -424,6 +424,10 @@ Der Wiener Kongress aus der Sicht eines kleinen Landes: Die Schweizer Frage war 
 
 Auch Angelow hält den Umgang mit Frankreich 1815 für klüger als Versailles. Für die Ukraine leiht er sich ein Bild von Alexander Kluge, den Frieden in der „Mitte der Schmerzlinie“, und rechnet mit Gebietsverlusten. Leonhards fauler Friede ist, so unsere Lesart, die Frage, die man daran stellen muss.
 
+### → [[Zeitgeist/Jung und Naiv — Ulrike Herrmann, Geld als Waffe#Das Riesenrad|Jung & Naiv — Ulrike Herrmann: Geld als Waffe]]
+
+Zu Leonhards Opfern, die den Krieg verlängern, stellt die Wirtschaftsjournalistin Ulrike Herrmann das Geld: Sold, Entschädigungen und Rüstungslöhne drehen sich wie ein Riesenrad, und wer es anhält, enttäuscht alle, die davon leben.
+
 ---
 
 ## Weiterdenken

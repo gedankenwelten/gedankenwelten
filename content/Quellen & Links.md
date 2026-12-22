@@ -7,6 +7,16 @@ tags:
 ---
 
 
+## Jung & Naiv 870 — Ulrike Herrmann, Geld als Waffe
+
+| | |
+|---|---|
+| **Gespräch** | [Ulrike Herrmann über Putins Ukrainekrieg, Militarismus & Kriegswirtschaft](https://www.youtube.com/watch?v=TGKz873BwCg) (Jung & Naiv, Folge 870, 17.12.2026, 3:50 h, mit Fragerunde) |
+| **Buch** | [Geld als Waffe](https://www.genialokal.de/Suche/?q=9783462009613) (Kiepenheuer & Witsch 2026) |
+| **Dagegen gelesen** | [salto.bz, 20.05.2022](https://salto.bz/de/comment/108595) · [CASE zum Übergang in den Frieden](https://case-center.org/parts/transitioning-to-peace/) · [Prokopenko, Moscow Times 2025](https://www.themoscowtimes.com/2025/09/24/can-russias-militarized-economy-ever-return-to-a-civilian-model-a90612) · [ifo zur Friedensdividende 2024](https://www.ifo.de/DocDL/sd-2024-09-dorn-verteidigungsausgaben-europa-sicherheit.pdf) · [DIW 2018](https://www.diw.de/documents/publikationen/73/diw_01.c.610134.de/diw_aktuell_18.pdf) |
+| **Notiz** | [[Zeitgeist/Jung und Naiv — Ulrike Herrmann, Geld als Waffe\|Jung & Naiv — Ulrike Herrmann: Geld als Waffe]] · Vita [[DenkerVita/Ulrike Herrmann\|Ulrike Herrmann]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Herrmann_Geld_als_Waffe_Transkript.txt` |
+
 ## James C. Scott — Die Kunst, dem Staat auszuweichen
 
 | | |

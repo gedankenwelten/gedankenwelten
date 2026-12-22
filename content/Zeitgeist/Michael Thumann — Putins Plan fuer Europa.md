@@ -386,6 +386,10 @@ Thumanns Schere aus Schweizer Sicht: Der frühere Armeechef Thomas Süssli erzä
 
 Die Julikrise, die Thumann als andere Konstellation beiseitelegt, erzählt der Historiker Jürgen Angelow von den Beteiligten her. Für die Ukraine vertritt er die Gegenthese: Ohne die amerikanische Aufrüstung hätte Putin nicht angegriffen. Unser Faktencheck dort nennt das nicht entscheidbar.
 
+### → [[Zeitgeist/Jung und Naiv — Ulrike Herrmann, Geld als Waffe#Das Riesenrad|Jung & Naiv — Ulrike Herrmann: Geld als Waffe]]
+
+Herrmann rechnet zu Thumanns innerem Antrieb die Kasse: Der Frieden würde Putin gefährden, weil Soldaten und Rüstungsarbeiter dann Stellen suchten, die es noch nicht gibt. Anders als Thumann erwartet sie von Verhandlungen nichts, solange er lebt.
+
 ---
 
 ## Weiterdenken

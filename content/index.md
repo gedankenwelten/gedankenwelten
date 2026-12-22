@@ -40,11 +40,11 @@ Die Gedankenwelten (luc)
 >
 > Am Tag, an dem der Bundesrat ein AfD-Verbot prüfen lassen will, streiten zwei, die dasselbe schützen wollen: Sie setzt auf das Verfahren, er auf Menschen, die in Parteien eintreten.
 
-> **22.12.** — [[Zeitgeist/Gerhard Wiese — Anklaeger im Auschwitz-Prozess|Gerhard Wiese — Ankläger im Auschwitz-Prozess]]
+> **22.12.** — [[Zeitgeist/Jung und Naiv — Ulrike Herrmann, Geld als Waffe|Jung & Naiv — Ulrike Herrmann: Geld als Waffe]]
 >
-> Reicht es für eine Schuld, dabei gewesen zu sein? Ein Staatsanwalt, 98 Jahre alt, erzählt, wie Auschwitz 1963 in Frankfurt vor Gericht kam und woran er scheiterte.
+> Im Mai 2022 sagte Ulrike Herrmann das nahe Ende des Krieges voraus. Aus dem Irrtum wurde ein Buch: warum Putin am Geld hängt, das der Krieg verteilt, und wer hier die Verteidigung bezahlt.
 
-> → *19 weitere in* [[Zeitgeist]]
+> → *20 weitere in* [[Zeitgeist]]
 
 ### Denker
 
@@ -138,7 +138,7 @@ Die Gedankenwelten (luc)
 >
 > Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
 
-> → *22 weitere in* [[Panorama]]
+> → *23 weitere in* [[Panorama]]
 
 ### Spuren
 

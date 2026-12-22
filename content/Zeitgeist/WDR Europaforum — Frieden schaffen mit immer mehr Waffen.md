@@ -366,6 +366,10 @@ Was Šešelgytė hier erzählt, fehlt auf einem Podium von BSW und AfD über „
 
 Eine Runde ohne van Akens Stimme: Auf dem Zürcher Podium im Mai 2026 fragt niemand auf der Bühne, ob mehr Rüstung mehr Sicherheit schafft, obwohl Verteidigungsminister Pfister selbst sagt, die Aufrüstung mache die Welt unsicherer; eine verwandte Frage stellt dort nur ein Zuhörer, nach denen, die vom Wohlstand wenig abbekommen.
 
+### → [[Zeitgeist/Jung und Naiv — Ulrike Herrmann, Geld als Waffe#Eine Murmel zum Tauschen|Jung & Naiv — Ulrike Herrmann: Geld als Waffe]]
+
+Van Akens Ziel auf dem umgekehrten Weg: Auch Herrmann will gemeinsam mit Russland abrüsten, glaubt aber, dass man dafür erst Raketen haben muss, und bestreitet, dass sich Waffen zum Verteidigen von Waffen zum Angreifen trennen lassen.
+
 ---
 
 ## Weiterdenken
