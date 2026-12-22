@@ -1,12 +1,12 @@
 {
- "stand": "2026-12-22",
+ "stand": "2026-12-23",
  "tage": 30,
  "zaehlt": "leser-sitzungen",
  "pfade": [
   {
    "pfad": "/DenkerVita/Hans-Maggi",
    "leser": 188,
-   "aufrufe": 214
+   "aufrufe": 215
   },
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
@@ -86,7 +86,7 @@
   {
    "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
    "leser": 14,
-   "aufrufe": 14
+   "aufrufe": 15
   },
   {
    "pfad": "/Geistesblitz/Christian-Bauckhage-Schon-wieder-Dekaden-vergangen",
@@ -311,7 +311,7 @@
     {
      "pfad": "/DenkerVita/Hans-Maggi",
      "leser": 108,
-     "aufrufe": 124
+     "aufrufe": 125
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -394,11 +394,6 @@
      "aufrufe": 6
     },
     {
-     "pfad": "/Denker/Paul-Klee-Schoepferische-Konfession",
-     "leser": 4,
-     "aufrufe": 4
-    },
-    {
      "pfad": "/DenkerVita/Felix-Benneckenstein",
      "leser": 4,
      "aufrufe": 4
@@ -414,7 +409,12 @@
      "aufrufe": 4
     },
     {
-     "pfad": "/DenkerVita/Christian-Bauckhage",
+     "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
+     "leser": 3,
+     "aufrufe": 4
+    },
+    {
+     "pfad": "/Denker/Paul-Klee-Schoepferische-Konfession",
      "leser": 3,
      "aufrufe": 3
     },
@@ -430,11 +430,6 @@
     },
     {
      "pfad": "/Zeitgeist/Maja-Goepel-Wieso-nur-die-Reichen-reicher-werden",
-     "leser": 3,
-     "aufrufe": 3
-    },
-    {
-     "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
      "leser": 3,
      "aufrufe": 3
     },
@@ -480,6 +475,11 @@
     },
     {
      "pfad": "/Denker/Roberto-Simanowski-Sprachmaschinen",
+     "leser": 2,
+     "aufrufe": 2
+    },
+    {
+     "pfad": "/DenkerVita/Christian-Bauckhage",
      "leser": 2,
      "aufrufe": 2
     },
@@ -554,6 +554,11 @@
      "aufrufe": 2
     },
     {
+     "pfad": "/Zeitgeist/Torsten-Heinrich-Was-die-Tagesschau-verschweigt",
+     "leser": 2,
+     "aufrufe": 2
+    },
+    {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
      "leser": 2,
      "aufrufe": 2
@@ -602,11 +607,6 @@
      "pfad": "/DenkerVita/Heino-Falcke",
      "leser": 1,
      "aufrufe": 2
-    },
-    {
-     "pfad": "/DenkerVita/Judith-Mangelsdorf",
-     "leser": 1,
-     "aufrufe": 2
     }
    ]
   },
@@ -616,7 +616,7 @@
     {
      "pfad": "/DenkerVita/Hans-Maggi",
      "leser": 188,
-     "aufrufe": 214
+     "aufrufe": 215
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -696,7 +696,7 @@
     {
      "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
      "leser": 14,
-     "aufrufe": 14
+     "aufrufe": 15
     },
     {
      "pfad": "/Geistesblitz/Christian-Bauckhage-Schon-wieder-Dekaden-vergangen",
@@ -926,7 +926,7 @@
     {
      "pfad": "/DenkerVita/Hans-Maggi",
      "leser": 302,
-     "aufrufe": 336
+     "aufrufe": 337
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1116,7 +1116,7 @@
     {
      "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
      "leser": 17,
-     "aufrufe": 17
+     "aufrufe": 18
     },
     {
      "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
@@ -1231,7 +1231,7 @@
     {
      "pfad": "/DenkerVita/Hans-Maggi",
      "leser": 302,
-     "aufrufe": 336
+     "aufrufe": 337
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1421,7 +1421,7 @@
     {
      "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
      "leser": 17,
-     "aufrufe": 17
+     "aufrufe": 18
     },
     {
      "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",

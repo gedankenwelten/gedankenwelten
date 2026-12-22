@@ -1329,7 +1329,8 @@ Rückfall, wenn der Embed-Server des Mac nicht läuft: `ssh <server> "~/services
 > Die headless n8n-Auto-Pipeline ist **pausiert** (zu teuer; manuelle Verarbeitung bevorzugt — bewusste
 > Kuratierung). Der Quellen-Ingest läuft daher über diesen manuellen Mac-Pfad.
 
-**Nur auf dem Mac:** Note im Browser öffnen.
+**Nur auf dem Mac:** Note in **Firefox** öffnen, nach dem Sync, nie in Chrome (seit 22.12.2026: Ein unangemeldetes Chrome
+zählt in der Leserstatistik als Leser). Selbst prüfen in einem anderen Browser: `?nicht-zaehlen` an die Adresse hängen.
 
 **Pflicht:** Slug NIE „aus dem Kopf" bauen — immer den deterministischen One-Liner unten verwenden. Der häufigste Fehler ist, dass ` - ` (Space-Dash-Space) im Dateinamen zu `---` wird, weil die Mehrfach-Bindestrich-Kollabierung vergessen wird.
 
@@ -1346,7 +1347,7 @@ SLUG=$(printf '%s' "$FILE" \
         -e 's/-\{2,\}/-/g' \
         -e 's/^-//' -e 's/-$//')
 
-open -a Firefox "<dein-wiki>/Gedankenwelten/${SECTION}/${SLUG}"
+open -a Firefox "https://gedankenwelten.org/${SECTION}/${SLUG}"
 ```
 
 **URL-Slug-Regeln** (Quartz sluggify mit Pi-Patch `fa173cf`):
@@ -1513,6 +1514,6 @@ erste überlas; ein dritter ist Übertreibung (Glätten ist der Tod der Stimme).
 - [ ] **Banner generiert & eingebettet (Schritt 10c):** Note immer; DenkerVita zugleich, wenn sie noch keins hat (`gen_banner.py` via fal.ai; verschiedene Künstlerhände für Note und Vita)
 - [ ] **DOI-Prüfung** (`doi_pruefung.py --note`) → Exit 0 — kein Phantom-DOI, nichts Zurückgezogenes als Beleg
 - [ ] **Link-Prüfung** (`link_pruefung.py --note`) → Exit 0 — kein toter Link; „gesperrte" auf Herkunft geprüft
-- [ ] Commit, Push & Deploy — Note im Browser geöffnet
+- [ ] Commit, Push & Deploy — Note in Firefox geöffnet
 - [ ] **Floskel-Review (Schritt 12):** jede neue Note gegen `ki-tells.md` gelesen — max. **eine** negative Parallele pro Note (Zitate/Faktencheck ausgenommen), keine Häufungswort-Cluster, kein generischer Schluss; bei Änderungen re-ingestiert + neu deployed
 - [ ] Gedankenwelten GitHub-Repo synchronisiert (`cgsync` / `<vault>/.claude/scripts/sync-from-cortex.sh`)

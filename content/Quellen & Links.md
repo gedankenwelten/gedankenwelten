@@ -7,6 +7,17 @@ tags:
 ---
 
 
+## ARTE Re: — Italiens neue Landwirte
+
+| | |
+|---|---|
+| **Reportage** | [Italiens neue Landwirte](https://www.youtube.com/watch?v=NVeB18BkobE) (ARTE Re:, 30 Min., Erstsendung 10.01.2025, auf YouTube seit 08.07.2026) |
+| **Borghetto San Carlo** | [Altreconomia 2023](https://altreconomia.it/la-vertenza-della-cooperativa-coraggio-perche-lagroecologia-sia-un-pezzo-di-roma/) · [Giacomo Lepri, Urban@it 2020](https://www.urbanit.it/wp-content/uploads/2020/10/BP_Lepri.pdf) · [RomaToday 2025](https://www.romatoday.it/zone/romanord/borghetto-san-carlo-storia-coraggio.html) · [Ausschreibung der Stadt Rom, 21.09.2026](https://www.comune.roma.it/web-resources/cms/documents/QL20260093871Bando_terre_agricole_2026.Rev.finale.pdf) |
+| **Junge Betriebe in Zahlen** | [InfoCamere 2025](https://www.infocamere.it/dam/jcr:1f20dc21-0145-462d-9b66-1a2052d054a9/17022025_com_under35_10anni.pdf) · [Divulga 2026](https://www.divulgastudi.it/wp-content/uploads/2026/04/Focus-Giovani-agricoltori-2026.pdf) · [ISTAT 2026](https://www.istat.it/wp-content/uploads/2026/07/Focus-Struttura-produttiva-pratiche-gestionali-e-forza-lavoro-delle-aziende-agricole_Anno-2023.pdf) |
+| **Charan Singh** | [*Joint Farming X-Rayed*](https://charansingh.org/sites/default/files/1959.%20Joint%20Farming%20X-Rayed%2C%20The%20Problem%20and%20Its%20Solution%2C%20Charan%20Singh.pdf) (1959) |
+| **Notiz** | [[Kultur/ARTE Re — Italiens neue Landwirte\|ARTE Re — Italiens neue Landwirte]] · Viten [[DenkerVita/Giacomo Lepri\|Giacomo Lepri]], [[DenkerVita/Matteo Rizzitano\|Matteo Rizzitano]], [[DenkerVita/Davide Moro\|Davide Moro]] |
+| **Transkript** | `Gedankenwelten/Transkripte/ARTE_ItaliensNeueLandwirte_Transkript.txt`, Sprecher in `ARTE_ItaliensNeueLandwirte_Sprecher.txt` |
+
 ## Jung & Naiv 870 — Ulrike Herrmann, Geld als Waffe
 
 | | |

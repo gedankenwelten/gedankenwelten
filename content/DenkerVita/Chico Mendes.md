@@ -102,6 +102,7 @@ Umstritten ist er geblieben. 2013 wehrten sich Abgeordnete der Agrarlobby dagege
 - [[DenkerVita/Davi Kopenawa|Davi Kopenawa]] — Beide verteidigten in den 1980er-Jahren den Amazonas gegen Eindringlinge und suchten Gehör im Ausland, weil es zu Hause fehlte. Für den Schamanen der Yanomami lebt der Wald, und wenn er stirbt, stürzt der Himmel; Mendes sprach von Arbeit, Einkommen und Kultur. Die Sammelreservate sind den indigenen Gebieten nachgebildet, wie Kopenawa eines erkämpfte. Die Verbindung ist unsere Einordnung.
 - [[DenkerVita/Tilo Wesche|Tilo Wesche]] — Bei Wesche gehört der Wald sich selbst, und der Mensch darf ihn nutzen wie ein Bibliotheksbuch. Im Reservat gehört er dem Staat, und die Bewohner haben das Nutzungsrecht. Wesches Warnung passt auf beide Seiten dieser Geschichte: Auch öffentliches und gemeinschaftliches Eigentum an Natur führe in vielen Fällen zur Zerstörung (unsere Einordnung).
 - [[DenkerVita/Luiz Inacio Lula da Silva|Luiz Inácio Lula da Silva]] — Beide kamen aus der Gewerkschaft und gehörten 1980 zu den Gründern der Arbeiterpartei, der eine aus der Metallindustrie São Paulos, der andere aus dem Wald. Zur Totenwache für Mendes kam nach einem Video der [Rede TVT](https://www.youtube.com/watch?v=XpPsndqFL_0) auch Lula.
+- [[DenkerVita/Giacomo Lepri|Giacomo Lepri]] — In Rom bewirtschaftet seine Genossenschaft Land, das der Stadt gehört. Die Frage ist die von Mendes, in klein und ohne Lebensgefahr: Wer von einem Stück Erde lebt, ohne es zu besitzen, was braucht der?
 
 ## Gedankenwelten-Notes
 

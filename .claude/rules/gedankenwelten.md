@@ -224,10 +224,11 @@ git push
 ssh <server> "cd ~/services/cortex && bash scripts/pull-and-rebuild.sh"
 ```
 
-Danach die Note im Browser öffnen:
+Danach die fertige Note auf der Website öffnen, **immer in Firefox** (seit 22.12.2026: Ein unangemeldetes Chrome
+zählt in der Leserstatistik als Leser). Selbst prüfen in einem anderen Browser: `?nicht-zaehlen` an die Adresse hängen.
 
 ```bash
-open "<dein-wiki>/<Pfad-ohne-.md>"
+open -a Firefox "https://gedankenwelten.org/<Rubrik>/<Slug>"
 ```
 
 ## Pflicht-Checkliste: Neue Note abschließen
@@ -243,7 +244,7 @@ Diese Schritte sind nach jeder neuen Zeitgeist- oder Denker-Note zwingend:
 7. **index.md (Cortex-Wiki)**: Journal-Teaser auf der privaten Startseite aktualisieren (max. 3–5 neueste). *(Das öffentliche gedankenwelten.org-Journal entsteht dagegen automatisch beim Sync — kein manueller Schritt.)*
 8. **Cortex-Log**: `note-created`-Eintrag in `Cortex-Log.md` (append-only).
 9. **Wandspruch**: `raetsel:` im Frontmatter — der geheimnisvolle Satz über dem Bild im Gedankenraum (/raum), für Note und neue Vita. → `.claude/skills/gedankenpoesie/references/wandspruch.md`
-10. **Deploy**: Commit + Push + Build triggern — Note im Browser öffnen.
+10. **Deploy**: Commit + Push + Build triggern — Note in Firefox öffnen.
 
 Ohne diese Schritte gilt die Note als unvollständig.
 

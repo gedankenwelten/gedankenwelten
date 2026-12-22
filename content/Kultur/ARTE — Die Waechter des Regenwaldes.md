@@ -273,6 +273,14 @@ In Brasilien ging die Rodung zurück, nachdem eine neue Regierung stärker kontr
 
 In Lothringen übernimmt eine Belegschaft ihre Spinnerei als Genossenschaft, im Elsass will eine andere dasselbe und scheitert: Es fehlt Geld, die Banken zögern, der Hauptkunde springt ab. Im Petén fehlten den drei Gemeinden Mahagoni, Erfahrung mit dem Wald und Beratung. Nach unserer Lesart erzählen beide Notes dasselbe: Der gemeinsame Wille braucht etwas, das ihn trägt.
 
+### → [[Kultur/ARTE Re — Italiens neue Landwirte#Wem gehört das Land?|ARTE Re — Italiens neue Landwirte]]
+
+In Rom bestellt eine Genossenschaft 22 Hektar, die der Stadt gehören, wie die Dörfer im Petén einen Wald, der dem Staat gehört. Beide haben nur einen Vertrag, und beide wissen, dass er allein niemanden satt macht.
+
+### → [[Kultur/ARTE Re — Junge Franzosen uebernehmen alte Hoefe#Wem gehört das Land, auf dem die Jungen anfangen?|ARTE Re — Junge Franzosen übernehmen alte Höfe]]
+
+Auch im Süden Frankreichs hängt die Zukunft eines Landstrichs daran, wem der Boden gehört und ob man von ihm leben kann. Zwei junge Leute haben einen Hof gefunden, die Felder pachten sie vorerst.
+
 ---
 
 ## Weiterdenken

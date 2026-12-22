@@ -463,6 +463,14 @@ Den Landnutzungswandel, den Tscharntke als Haupttreiber nennt, zeigt die zweite 
 
 Was unter dem Acker geschieht, den Tscharntke von der Landschaft her denkt: ein Pflanzenbauer der BOKU und ein Landwirt über Zwischenfrüchte, Bodenleben und Direktsaat. Zu Tscharntkes Satz aus der Fragerunde, bei der Direktsaat bleibe der Kohlenstoff im Boden, gibt die Nachbesprechung dort das Maß der Forschung: Ein Teil ist nur in der Tiefe anders verteilt, und wer zwischendurch pflügt, verliert den Vorteil wieder.
 
+### → [[Kultur/ARTE Re — Italiens neue Landwirte#Zweihundert Meter zu Fuß|ARTE Re — Italiens neue Landwirte]]
+
+Tscharntkes kleine Felder, von denen aus gesehen, die sie bestellen: Zwei Freunde bei Genua räumen verwilderte Terrassen frei und leben nach vier Jahren noch nicht ganz davon.
+
+### → [[Kultur/ARTE Re — Junge Franzosen uebernehmen alte Hoefe#Wem gehört das Land, auf dem die Jungen anfangen?|ARTE Re — Junge Franzosen übernehmen alte Höfe]]
+
+Wenn in Frankreich ein Hof aufhört, nimmt das Land oft der Nachbar, und für ihn ist das vernünftig. Tscharntkes Satz, dem einzelnen Landwirt sei nichts vorzuwerfen, die Politik sei gefragt, passt auch hierher. Die Übertragung ist unsere.
+
 ---
 
 ## Weiterdenken

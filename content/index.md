@@ -22,6 +22,30 @@ Die Gedankenwelten (luc)
 
 *Alles fließt — auch eine Gedankenwelt. Hier sammelt sich, was zuletzt entstanden ist.*
 
+### Kultur
+
+> **23.12.** — [[Kultur/ARTE Re — Italiens neue Landwirte|ARTE Re — Italiens neue Landwirte]]
+>
+> Zwei Freunde aus einer Karosseriewerkstatt räumen Brombeeren aus einem Hang bei Genua, ein Anthropologe streitet in Rom um 22 Hektar. Keiner von ihnen hat einen Hof geerbt, und reich wird auch keiner.
+
+> **22.12.** — [[Kultur/ARTE Fernweh — Der alte Arzt und sein Pferd|ARTE Fernweh — Der alte Arzt und sein Pferd]]
+>
+> Ein Arzt von 81 Jahren reitet im georgischen Hochgebirge zu seinen Kranken. Seine eigene Frau liegt krank im Tal und möchte, dass er kommt. Er weiß das, und er bleibt.
+
+> **22.12.** — [[Kultur/Hans Maggi — Das Knie und das Meer|Hans Maggi — Das Knie und das Meer]]
+>
+> Ein Portemonnaie bleibt am See liegen, ein Knie streikt, eine Wäscheleine hilft. Von Bozen bis an die kroatische Küste, und zwei Frauen im Supermarkt sehen, dass etwas nicht stimmt.
+
+> **22.12.** — [[Kultur/ARTE — Die Waechter des Regenwaldes|ARTE — Die Wächter des Regenwaldes]]
+>
+> In Guatemala fällen Holzfäller Bäume, damit der Wald stehen bleibt. Eine Reise zu Menschen, die vom Wald leben und ihn darum hüten, und zu der Frage, wann das gelingt.
+
+> **22.12.** — [[Kultur/ARTE Re — Ein Gymnasium fuer Roma|ARTE Re — Ein Gymnasium für Roma]]
+>
+> Eine junge Mutter nimmt ihr Baby mit in die Schule, weil sie Abitur machen will. In Miskolc lernen Roma-Jugendliche in einem Haus, das nach einem Inder benannt ist, und nun fehlt ihm das Geld.
+
+> → *1 weitere in* [[Kultur]]
+
 ### Zeitgeist
 
 > **22.12.** — [[Zeitgeist/Yonatan Zeigen — A Place For Us All|Yonatan Zeigen — A Place For Us All]]
@@ -44,7 +68,7 @@ Die Gedankenwelten (luc)
 >
 > Am Tag, an dem der Bundesrat ein AfD-Verbot prüfen lassen will, streiten zwei, die dasselbe schützen wollen: Sie setzt auf das Verfahren, er auf Menschen, die in Parteien eintreten.
 
-> → *21 weitere in* [[Zeitgeist]]
+> → *19 weitere in* [[Zeitgeist]]
 
 ### Denker
 
@@ -68,7 +92,7 @@ Die Gedankenwelten (luc)
 >
 > Reis reift sichtbar und auf einen Schlag, Maniok wartet im Boden. James C. Scott erzählt, wie Menschen dem Staat davonliefen, was sie dafür pflanzten und woran ihre Freiheit zerbrach.
 
-> → *7 weitere in* [[Denker]]
+> → *5 weitere in* [[Denker]]
 
 ### Geistesblitz
 
@@ -94,28 +118,6 @@ Die Gedankenwelten (luc)
 
 > → *4 weitere in* [[Geistesblitz]]
 
-### Kultur
-
-> **22.12.** — [[Kultur/ARTE Fernweh — Der alte Arzt und sein Pferd|ARTE Fernweh — Der alte Arzt und sein Pferd]]
->
-> Ein Arzt von 81 Jahren reitet im georgischen Hochgebirge zu seinen Kranken. Seine eigene Frau liegt krank im Tal und möchte, dass er kommt. Er weiß das, und er bleibt.
-
-> **22.12.** — [[Kultur/Hans Maggi — Das Knie und das Meer|Hans Maggi — Das Knie und das Meer]]
->
-> Ein Portemonnaie bleibt am See liegen, ein Knie streikt, eine Wäscheleine hilft. Von Bozen bis an die kroatische Küste, und zwei Frauen im Supermarkt sehen, dass etwas nicht stimmt.
-
-> **22.12.** — [[Kultur/ARTE — Die Waechter des Regenwaldes|ARTE — Die Wächter des Regenwaldes]]
->
-> In Guatemala fällen Holzfäller Bäume, damit der Wald stehen bleibt. Eine Reise zu Menschen, die vom Wald leben und ihn darum hüten, und zu der Frage, wann das gelingt.
-
-> **22.12.** — [[Kultur/ARTE Re — Ein Gymnasium fuer Roma|ARTE Re — Ein Gymnasium für Roma]]
->
-> Eine junge Mutter nimmt ihr Baby mit in die Schule, weil sie Abitur machen will. In Miskolc lernen Roma-Jugendliche in einem Haus, das nach einem Inder benannt ist, und nun fehlt ihm das Geld.
-
-> **17.12.** — [[Kultur/SRF — Eine syrische Familie kommt an|SRF — Eine syrische Familie kommt an]]
->
-> Acht Jahre lang hat eine Reporterin eine syrische Familie in der Schweiz besucht. Zweimal fällt fast derselbe Satz: Wollen Sie die Wahrheit hören? Zwischen den beiden Antworten liegt, was Ankommen heißt.
-
 ### Panorama
 
 > **22.12.** — [[Panorama/Wirkt Protest|Wirkt Protest?]]
@@ -138,7 +140,7 @@ Die Gedankenwelten (luc)
 >
 > Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
 
-> → *23 weitere in* [[Panorama]]
+> → *20 weitere in* [[Panorama]]
 
 ### Spuren
 

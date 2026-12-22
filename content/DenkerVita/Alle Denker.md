@@ -630,6 +630,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Henrietta Lacks|Henrietta Lacks]]** — Patientin und Mutter aus Baltimore (1920–1951), aus deren Krebszellen ohne ihr Wissen die HeLa-Zelllinie wuchs; ihre Geschichte steht für Einwilligung, Rassismus in der Medizin und die Frage, wem der Körper gehört
 
+**[[DenkerVita/Giacomo Lepri|Giacomo Lepri]]** — Anthropologe und Landwirt, Präsident der römischen Genossenschaft Coraggio; stritt mit anderen dafür, dass die Stadt brachliegendes Land an Junge ohne Hof verpachtet
+
 **[[DenkerVita/Martyna Linartas|Martyna Linartas]]** — Politikwissenschaftlerin und Ungleichheitsforscherin (Postdoc FU Berlin), Projektleiterin von ungleichheit.info; *Unverdiente Ungleichheit* (2025); Deutschland als Erbengesellschaft, Erbschaftsteuer als Bagatellsteuer, Grunderbe als ein Baustein; „Team Demokratin“, „Team Postwachstum“
 
 **[[DenkerVita/Igor Levit|Igor Levit]]** — Pianist, mischt sich als Staatsbürger gegen die AfD und gegen Antisemitismus ein
@@ -671,6 +673,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Utz Löffler|Utz Löffler]]** — Wassergruppe Treuchtlingen; hält den bayerischen Wassercent wegen seiner Ausnahmen für wirkungslos
 
 ## M
+
+**[[DenkerVita/Davide Moro|Davide Moro]]** — Gemüsebauer bei Genua, Mitgründer von OrtoBee; holt mit seinem Freund verwilderte Hänge zurück und lernt aus den eigenen Fehlern
 
 **[[DenkerVita/Imola Malek|Imola Málek]]** — Ökonomin aus Budapest, leitet den Verein Tara; Roma-Frauenrechte, Bildung als Weg aus der Armut, Aufsatz über Diskriminierung von Roma-Frauen beim Arzt
 
@@ -931,6 +935,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Benjamin Rathgeber|Benjamin Rathgeber]]** — Technikphilosoph mit Schwerpunkt KI an der Hochschule für Philosophie München, Leiter des Instituts für naturwissenschaftliche Grenzfragen; Autonomie heißt sich selbst bestimmen, Automatisierung von selbst ablaufen
 
 **[[DenkerVita/Hedwig Richter|Hedwig Richter]]** — Historikerin, Professorin für Neuere und Neueste Geschichte an der Universität der Bundeswehr München (seit 2020, vorher Hamburger Institut für Sozialforschung); *Moderne Wahlen* (2017), *Demokratie. Eine deutsche Affäre* (2020, in der Zunft heftig umstritten), *Demokratie und Revolution* (2024, mit Bernd Ulrich); erzählt Demokratiegeschichte über Wahllokal, Körper und Reformen statt über Barrikaden
+
+**[[DenkerVita/Matteo Rizzitano|Matteo Rizzitano]]** — Gemüsebauer bei Genua, früher in einer Karosseriewerkstatt; Mitgründer von OrtoBee, das kleine Höfe zum gemeinsamen Verkauf verbindet
 
 **[[DenkerVita/Veit Roessner|Veit Roessner]]** — Kinder- und Jugendpsychiater, seit 2009 Direktor der Kinder- und Jugendpsychiatrie am Uniklinikum Dresden; Tic-Störungen, Tourette, ADHS, Zwänge (Erstautor der europäischen Tourette-Leitlinie zur Medikation); These: die Gene sind dieselben wie bei den Urgroßeltern, die Welt nicht, und wer Kindern alles Negative fernhält, handelt kontraproduktiv
 

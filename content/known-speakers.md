@@ -2096,3 +2096,12 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## James C. Scott
 **Status:** ✓ Vollanalyse — [[DenkerVita/James C. Scott]]
+
+## Giacomo Lepri
+**Status:** ✓ Vollanalyse — [[DenkerVita/Giacomo Lepri]]
+
+## Matteo Rizzitano
+**Status:** ✓ Vollanalyse — [[DenkerVita/Matteo Rizzitano]]
+
+## Davide Moro
+**Status:** ✓ Vollanalyse — [[DenkerVita/Davide Moro]]

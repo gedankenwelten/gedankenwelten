@@ -325,6 +325,10 @@ Zwei Fälle zu Oettings Frage nach dem Dritten neben Markt und Staat: Huttenwang
 
 Der Ökonom Johannes Euler erzählt Hardin und Ostrom als zweite von drei „Verunsichtbarungen“ der Commons und nennt als dritte die Gütermatrix der Lehrbücher. Commons sind für ihn keine Güterart, sondern eine Praxis; Ostrom habe Hardin „in ihrer Grundsätzlichkeit“ widerlegt, sagt er, vorsichtiger als Oetting.
 
+### → [[Kultur/ARTE Re — Italiens neue Landwirte#Wem gehört das Land?|ARTE Re — Italiens neue Landwirte]]
+
+Ein Stück Land zwischen Markt und Staat, an dem man die Mühe sehen kann: Der Boden gehört der Stadt Rom, die Arbeit macht eine Genossenschaft, und picknicken darf, wer will.
+
 ---
 
 ## Weiterdenken

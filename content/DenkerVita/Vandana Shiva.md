@@ -85,6 +85,7 @@ Das Muster ist erkennbar: Ihre *strukturellen* Befunde — dass Konzern-Saatgut 
 - [[DenkerVita/Henrietta Lacks|Henrietta Lacks]] — der menschliche Fall dessen, was Shiva Biopiraterie nennt: Zellen, die niemandem zu gehören schienen, bis andere sie weltweit verkauften
 
 - [[DenkerVita/Davi Kopenawa|Davi Kopenawa]] — Der Yanomami-Schamane nennt die Weißen erfinderisch, aber ohne Weisheit, Bruce Albert zufolge das „Volk der Waren“, und verteidigt wie Shiva ein Wissen, das an Wald und Vorfahren hängt, gegen eine Ordnung, die das Lebendige verwertet.
+- [[DenkerVita/Giacomo Lepri|Giacomo Lepri]] — Seine römische Genossenschaft Coraggio zeichnete Shiva 2013 nach deren Angabe als „Real Food Hero“ aus, als sie noch um Land stritt.
 
 ## Gedankenwelten-Notes
 

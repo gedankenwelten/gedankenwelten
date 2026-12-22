@@ -258,4 +258,8 @@ Anke Graneß beschreibt, wie relationale Epistemologien Wissen als lebendig, gem
 
 Der Ökonom Johannes Euler nennt Patente auf Wissen mit James Boyle eine zweite Einhegung und will im Commoning die Trennung von Produktion und Sorgearbeit aufheben. Der Neem-Fall und die *production boundary* sind dort zwei Seiten derselben Grenzziehung (so unsere Lesart).
 
+### → [[Kultur/ARTE Re — Italiens neue Landwirte#Wem gehört das Land?|ARTE Re — Italiens neue Landwirte]]
+
+Die römische Genossenschaft Coraggio, die Shiva 2013 nach deren Angabe als „Real Food Hero“ auszeichnete, als sie noch um Land stritt. Was danach kam, erzählt die Note zum indischen Tag der Bauern.
+
 ---

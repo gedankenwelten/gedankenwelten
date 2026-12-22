@@ -271,6 +271,14 @@ Die Monatsausgabe desselben Monats erzählt dasselbe Maß in elf Meldungen: das 
 
 Die Genossenschaft als Rettung, hier für das, was ein Ort zum Zusammenleben braucht: Bürger in Niedersachsen tragen über Genossenschaften ihr Hallenbad, ihr Gasthaus und ein leeres Haus am Marktplatz. Auch dort entscheidet öffentliches Geld mit, ob es reicht, und auch dort liegt die Last bei wenigen, am deutlichsten in Bad Grund, wo viele Geld geben und wenige ihre Hände.
 
+### → [[Kultur/ARTE Re — Italiens neue Landwirte#Was am Ende übrig bleibt|ARTE Re — Italiens neue Landwirte]]
+
+Auch die Bauern der römischen Genossenschaft Coraggio gehören sich selbst, und auch dort zahlt die Freiheit schlecht. Von den Gründern ist nach zehn Jahren einer übrig.
+
+### → [[Kultur/ARTE Re — Junge Franzosen uebernehmen alte Hoefe#Unermesslich reich|ARTE Re — Junge Franzosen übernehmen alte Höfe]]
+
+Im Aveyron übernehmen zwei junge Leute einen Hof mit Milchschafen. Zwei Banken sagten nein, die dritte ja, und im letzten Augenblick fehlte das Geld für die Felder. Auch hier geht ein Betrieb an die, die in ihm arbeiten.
+
 ---
 
 ## Weiterdenken
