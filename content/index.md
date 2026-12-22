@@ -56,6 +56,10 @@ Die Gedankenwelten (luc)
 >
 > Der reiche Mann sagt: mein Garten. Sein Gärtner lächelt. Josef Pieper fragt 1975, was es heißt, etwas wirklich zu haben, und findet das Glück im Sehen dessen, was man liebt.
 
+> **22.12.** — [[Denker/Dietrich Bonhoeffer — Theorie der Dummheit|Dietrich Bonhoeffer — Theorie der Dummheit]]
+>
+> Dumm wird, wer unter dem Eindruck der Macht aufhört, selbst zu urteilen. Bonhoeffer schrieb das Weihnachten 1942 drei Mitverschwörern. Dagegen helfe Befreiung, keine Belehrung.
+
 > **18.12.** — [[Denker/Scott Stroud — Ambedkar, Dewey und die soziale Demokratie|Scott Stroud — Ambedkar, Dewey und die soziale Demokratie]]
 >
 > Ambedkar lernte bei John Dewey, dass Demokratie eine Gewohnheit ist. Daraus machte er eine Frage, die bis heute offen ist: Wie verändert man eine Gesellschaft, ohne die Gemeinschaft mit den Gegnern zu zerstören?
@@ -64,9 +68,7 @@ Die Gedankenwelten (luc)
 >
 > Aus dem Ich heraus, aber wohin? Der Philosoph Yasuo Deguchi erzählt, wie in Japan zwei Wellen zusammenliefen und eine Schule mit einer einzigen Frage entstand.
 
-> **15.12.** — [[Denker/Demirovic und Sarbo — bell hooks und die Bedeutung von Klasse|Demirović und Sarbo — bell hooks und die Bedeutung von Klasse]]
->
-> Niemand spricht von Klasse, schrieb bell hooks, und erzählte darum von ihrer eigenen: vom Haushaltsgeld eines Hausmeisters bis zum Makler, der Rassismus Klasse nennt. Zwei Leser zeigen, wie weit das Buch trägt und wo es aufhört.
+> → *1 weitere in* [[Denker]]
 
 ### Geistesblitz
 
@@ -116,6 +118,10 @@ Die Gedankenwelten (luc)
 >
 > Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
 
+> **22.12.** — [[Panorama/Wer bringt das Falsche in Umlauf|Wer bringt das Falsche in Umlauf?]]
+>
+> Alle Parteien sagen Falsches, aber nicht alle gleich oft und nicht zum selben Zweck. Fünf offene Fragen dazu, was gemessen ist, was gewollt ist, wer die Prüfer prüft und ob es hilft, das Falsche zu widerlegen.
+
 > **22.12.** — [[Panorama/Was macht die KI aus unserem Denken|Was macht die KI aus unserem Denken?]]
 >
 > Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben.
@@ -123,10 +129,6 @@ Die Gedankenwelten (luc)
 > **22.12.** — [[Panorama/Wie umgehen mit Russland|Wie umgehen mit Russland?]]
 >
 > Ein Nachbar, der in fünfzig Jahren noch da ist, und ein Krieg, der jetzt geführt wird. Fünf offene Fragen zum Umgang mit Russland — und die Stimmen, die sich an ihnen reiben.
-
-> **22.12.** — [[Panorama/Lohnt sich gute Politik an der Urne|Lohnt sich gute Politik an der Urne?]]
->
-> Spanien wuchs, der Mindestlohn stieg um mehr als 60 Prozent, und die Regierung fiel. Offene Fragen dazu, wann Wähler eine Bilanz belohnen, und warum so oft nicht.
 
 > → *17 weitere in* [[Panorama]]
 

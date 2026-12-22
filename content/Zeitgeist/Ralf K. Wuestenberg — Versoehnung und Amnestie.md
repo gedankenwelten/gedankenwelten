@@ -305,7 +305,7 @@ Wüstenbergs Unterscheidung zwischen Vergebung als Abschluss und Versöhnung, na
 
 ### → [[Dietrich Bonhoeffer — Theorie der Dummheit#4. „Billige Gnade" vs. „teure Gnade" — der theologische Hintergrund|Dietrich Bonhoeffer — Billige und teure Gnade]]
 
-Bonhoeffer ist Wüstenbergs Lebensthema. Seine Frage, wann der politische Gebrauch der Versöhnung einen „unerlaubten moralischen Kompromiss“ aufzwingt, ist die billige Gnade, Vergebung ohne Buße, auf eine Gesellschaft übertragen. Die Linie reicht bis nach Südafrika: Beyers Naudé, den Wüstenberg zitiert, baute sein Christian Institute nach dem Vorbild der Bekennenden Kirche, und das Kairos-Dokument von 1985 warnte vor „cheap reconciliation“ (Faktencheck der Bonhoeffer-Note). Die Kommission verlangte Wahrheit statt Reue; Wüstenbergs Bilanz zeigt, wie billig die Versöhnung wird, wenn die Strafe für die Schweigenden ausbleibt.
+Bonhoeffer ist Wüstenbergs Lebensthema. Seine Frage, wann der politische Gebrauch der Versöhnung einen „unerlaubten moralischen Kompromiss“ aufzwingt, ist die billige Gnade, Vergebung ohne Buße, auf eine Gesellschaft übertragen. Die Linie reicht bis nach Südafrika: Beyers Naudé, den Wüstenberg zitiert, baute sein Christian Institute nach dem Vorbild der Bekennenden Kirche, und das Kairos-Dokument von 1985 erklärte, ohne Reue sei keine Versöhnung möglich (→ [[Dietrich Bonhoeffer — Theorie der Dummheit#Faktencheck|Faktencheck der Bonhoeffer-Note]]). Die Kommission verlangte Wahrheit statt Reue; Wüstenbergs Bilanz zeigt, wie billig die Versöhnung wird, wenn die Strafe für die Schweigenden ausbleibt.
 
 ### → [[Wolfgang Huber — Bonhoeffer und die Wahrheit#Privat, öffentlich und das Erinnern|Wolfgang Huber — Bonhoeffer und die Wahrheit]]
 

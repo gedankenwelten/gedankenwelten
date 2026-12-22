@@ -98,7 +98,7 @@ Wüstenberg spricht als evangelischer Theologe und Friedensethiker, nicht als Pa
 ## Verbindungen zu anderen Denkern
 
 ### → [[DenkerVita/Dietrich Bonhoeffer|Dietrich Bonhoeffer]]
-Wüstenbergs Lebensthema seit der Dissertation. Seine Warnung vor dem „unerlaubten moralischen Kompromiss“ der Versöhnung ist Bonhoeffers billige Gnade, auf eine Gesellschaft übertragen. Über Beyers Naudé und das Kairos-Dokument („cheap reconciliation“) wirkte Bonhoeffer in Südafrika selbst.
+Wüstenbergs Lebensthema seit der Dissertation. Seine Warnung vor dem „unerlaubten moralischen Kompromiss“ der Versöhnung ist Bonhoeffers billige Gnade, auf eine Gesellschaft übertragen. Über Beyers Naudé wirkte Bonhoeffer in Südafrika selbst; auch das Kairos-Dokument von 1985 beruft sich an einer Stelle auf ihn.
 
 ### → [[DenkerVita/Wolfgang Huber|Wolfgang Huber]]
 Zwei evangelische Theologen, die über Bonhoeffer nach Südafrika kommen. Huber sieht in der Wahrheitskommission Wahrheit und Versöhnung zusammengehören, Wüstenberg hat ihre Anhörungen besucht und zeigt, wo der Tausch nicht gehalten wurde.
