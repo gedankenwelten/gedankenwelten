@@ -276,6 +276,9 @@ Ein Jahr nach Piepers Vortrag erscheint Fromms Buch, und *haben* wird darin zum 
 ### → [[Geistesblitz/Axel Hacke — Ueber die Heiterkeit#Untröstlich und heiter|Axel Hacke — Über die Heiterkeit]]
 
 „Man ist untröstlich, und man ist trotzdem heiter, oder vielleicht sogar deswegen“, sagt der Schriftsteller Axel Hacke, und Pieper spricht von einem Glück, das mit dem Schmerz verschwistert ist. Hacke glaubt nach eigenen Worten nicht an Gott. Pieper vermutet, dass der Welt im Ganzen nur zustimmen kann, wer sie als Schöpfung begreift. Ob Hackes Heiterkeit schon eine solche Zustimmung ist oder etwas Kleineres, lassen wir offen.
+### → [[Denker/Benjamin Andrae — Nichts ist endgueltig vorbei#„Schluck“|Benjamin Andrae — Nichts ist endgültig vorbei]]
+
+Auch der Philosoph Benjamin Andrae muss sagen, wie man trotz des Leids Ja sagen kann. Er versucht es im Vortrag ohne Gott, mit der Annahme, dass jedes Leben in jedem Augenblick mehr Gutes als Schlechtes enthält, und nennt das selbst eine starke Annahme. Pieper stützt die Zustimmung auf die Schöpfung. Dass beide hier an derselben Stelle stehen, ist unsere Lesart.
 
 ---
 

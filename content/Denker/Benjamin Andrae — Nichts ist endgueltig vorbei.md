@@ -295,6 +295,9 @@ Dieselbe Beobachtung, zwei Stimmungen. Der Astrophysiker Heino Falcke sagt seine
 ### → [[Geistesblitz/Marquardt - Zeit als Schluessel zum guten Leben|Udo Marquardt — Zeit als Schlüssel zum guten Leben]]
 
 Die Vergangenheit sei Teil unseres Lebens, sagt der Philosoph Udo Marquardt, und wir könnten sie *„betreten“* [▶ 3:54](https://www.youtube.com/watch?v=tHLhqbmfGkg&t=234). Als im Radio *My Sweet Lord* lief, stand er plötzlich im Zimmer seiner Kindheit, *„als würde ich drin stehen“*. Er meint damit, mit Augustinus, die Räume der Erinnerung. Andrae nimmt das Bild wörtlich: Das Zimmer gibt es noch, und Erinnern ist eine Art, es wahrzunehmen.
+### → [[Denker/Josef Pieper — Glueck im Schauen#Und wenn die Welt schrecklich ist?|Josef Pieper — Glück im Schauen]]
+
+Piepers Annahme liegt, so lesen wir es, nah bei der von Andrae, und er sagt offener, worauf sie ruht. Glück sei nur möglich *„auf dem Grunde der Zustimmung zur Welt im Ganzen“* [▶ 55:06](https://www.youtube.com/watch?v=GXF61MVYt2s&t=3306), auch *„inmitten äußerster Schrecknis“* [▶ 55:57](https://www.youtube.com/watch?v=GXF61MVYt2s&t=3357), und vollziehen könne das wohl nur, wer die Welt als Geschöpf begreift. Andrae kommt im Vortrag ohne Gott aus und braucht dafür den Satz, jeder Augenblick enthalte mehr Gutes als Schlechtes [▶ 63:19](https://www.youtube.com/watch?v=pFfixywwqkQ&t=3799). An beide geht dieselbe Rückfrage: Für wen darf man so etwas sagen, außer für sich selbst?
 
 ---
 

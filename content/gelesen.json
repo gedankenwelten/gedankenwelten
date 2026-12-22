@@ -534,11 +534,6 @@
      "aufrufe": 2
     },
     {
-     "pfad": "/Kultur/Hans-Maggi-Sokotra",
-     "leser": 2,
-     "aufrufe": 2
-    },
-    {
      "pfad": "/Spuren/Zurueck-in-die-EU-wer-kehrt-zurueck",
      "leser": 2,
      "aufrufe": 2
@@ -605,6 +600,11 @@
     },
     {
      "pfad": "/Zeitgeist/Andreas-Kemper-Faschismen-im-21.-Jahrhundert",
+     "leser": 1,
+     "aufrufe": 2
+    },
+    {
+     "pfad": "/Zeitgeist/Die-Neuen-Zwanziger-Salon-Lektueren-Maerz-2026",
      "leser": 1,
      "aufrufe": 2
     }
