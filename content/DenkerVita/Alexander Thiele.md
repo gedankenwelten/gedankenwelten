@@ -112,6 +112,7 @@ Die Gegenrede formuliert die [LTO-Rezension](https://www.lto.de/recht/hintergrue
 - [[DenkerVita/Konstantin Kuhle|Konstantin Kuhle]] — Der liberale Nachbar mit demselben Grundreflex: wehrhafter Rechtsstaat statt symbolischer Härte. Kuhle warnt, wer Bürgerrechte für Sicherheit eintauscht, verliere oft beides; Thiele sagt dasselbe über das passive Wahlrecht — wer die Demokratie mit einem Eingriff in ihr Gleichheitsversprechen verteidigt, zahlt mit der Münze, die er schützen will. Der Unterschied ist die Rolle: Kuhle muss als Abgeordneter entscheiden, Thiele darf die Frage offenhalten.
 - [[DenkerVita/Heike Kluever|Heike Klüver]] — Beide wollen die Brandmauer halten und sehen im Parteiverbot keine Lösung. Er sagt, es saniere keine Brücke, sie warnt, die Wähler seien danach nicht weg, und fürchtet einen Gegenschlag.
 - [[DenkerVita/Frauke Brosius-Gersdorf|Frauke Brosius-Gersdorf]] — Die Verfassungsrechtlerin, zu deren Causa er 2025 mitschrieb; in der Verbotsfrage liegt sie nah bei ihm, ein Verbot beseitige nicht die Probleme des Landes.
+- [[DenkerVita/Jenny Guenther|Jenny Günther]] — Seine Gastgeberin bei *Einmischen!* im August 2026. Sie tritt für ein AfD-Verbot ein, er sieht darin keine Lösung; beim Umgang der Regierung mit Recht und Beamten liegen sie nah beieinander.
 
 ---
 

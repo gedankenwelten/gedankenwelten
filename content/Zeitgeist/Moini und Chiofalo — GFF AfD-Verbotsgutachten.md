@@ -238,6 +238,10 @@ Die methodische Strenge dieser Note — Grundtendenz statt Einzelfall, Maßnahme
 
 Wozu diese Methodik gut ist, zeigt sich dort im Einwand von Hasnain Kazim: Er hat den Verfassungsschutzbericht gelesen, findet vieles darin widerlich — und lehnt das Verbot trotzdem ab, weil ausgerechnet die Behörde der NPD-V-Leute und des NSU-Komplexes als Kronzeugin auftreten soll. Genau diese Abhängigkeit löst das GFF-Gutachten auf. Der Abend belegt zugleich den Preis der Untätigkeit, den Quent aus Ostdeutschland zitiert: „Sie ist nicht verboten, also können wir sie wählen."
 
+### → [[Zeitgeist/Albrecht von Lucke und Jenny Guenther — Verbieten oder eintreten#Vierundvierzig Prozent|Albrecht von Lucke und Jenny Günther — Verbieten oder eintreten?]]
+
+Am Tag des Bundesratsbeschlusses vom Dezember 2026 greift auch Albrecht von Lucke zum *„schärfsten Schwert“*: Man schalte einen Konkurrenten aus. Jenny Günther antwortet mit dem Schutz der Minderheiten, der in Moinis Maßstab unter der Menschenwürde steht; die Zuordnung ist unsere.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

@@ -320,6 +320,10 @@ Goeschel setzt seine Hoffnung auf Orbáns Niederlage und auf die Zwischenwahlen 
 
 Goeschels Satz, Mussolini und Hitler seien „nicht von der Mehrheit der Bevölkerung gewählt“ worden, bekommt hier Zahlen und eine Ergänzung: Die NSDAP hatte nie eine Mehrheit, im Juli 1932 wählten aber knapp 58 Prozent Parteien, die die Republik abschaffen wollten. Keine Mehrheit für Hitler, aber auch keine mehr für die Republik.
 
+### → [[Zeitgeist/Albrecht von Lucke und Jenny Guenther — Verbieten oder eintreten#Sollen wir warten, bis es passiert?|Albrecht von Lucke und Jenny Günther — Verbieten oder eintreten?]]
+
+Gut zwei Wochen später stellt Günther einem anderen Gast die Frage, die an Goeschels Rat anschließt: *„Sollen wir warten, bis es passiert?“* Sie meint das AfD-Verbot, Albrecht von Lucke wünscht sich Eintritte in die Parteien.
+
 ---
 
 ## Weiterdenken

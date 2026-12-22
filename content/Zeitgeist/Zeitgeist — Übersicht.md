@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*436 Notes — automatisch generiert · nach Thema sortiert*
+*437 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -57,6 +57,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Adam Tooze — Pentagon vs. Anthropic|Adam Tooze — Pentagon vs. Anthropic: Der Kampf um die KI-Kontrolle]] — Für Adam Tooze ist der Streit zwischen Pentagon und Anthropic eine Umkehrung: Der Staat bändigt das Unternehmen nicht, er bestraft es, weil es sich zwei Grenzen für seine KI setzt.
 - [[Zeitgeist/DW Reporter — AfD und rechte Influencer in Sachsen-Anhalt|AfD und rechte Influencer vor der Landtagswahl in Sachsen-Anhalt]] — Zwischen dem guten Leben und der fehlenden Perspektive liegt ein Ort — und wer ihn zuerst benennt, gewinnt die Jungen, auch mit der schwarzen Sonne im Rücken.
 - [[Zeitgeist/Al Jazeera — Stephen Millers Krieg|Al Jazeera — Stephen Millers Krieg]] — Ein Mann ohne Wahlamt lenkt Amerikas Einwanderungsvollzug, und als Menschen sterben, gehen andere. Fault Lines verfolgt Stephen Millers Weg; fünf Monate später macht Trump ihn zum Stabschef.
+- [[Zeitgeist/Albrecht von Lucke und Jenny Guenther — Verbieten oder eintreten|Albrecht von Lucke und Jenny Günther — Verbieten oder eintreten?]] — Am Tag, an dem der Bundesrat ein AfD-Verbot prüfen lassen will, streiten zwei, die dasselbe schützen wollen: Sie setzt auf das Verfahren, er auf Menschen, die in Parteien eintreten.
 - [[Zeitgeist/Alena Buyx — Gesellschaft NEU DENKEN|Alena Buyx — Gesellschaft NEU DENKEN]] — Eine Ärztin erklärt Gesellschaft über den Körper: warum wir Krisen zu spät erkennen, was der Klick ist, der Menschen umbauen lässt, und woher Zuversicht kommt, wenn die Daten sie nicht hergeben.
 - [[Zeitgeist/Ami Ayalon — Wir haben den Krieg gewonnen|Ami Ayalon — Wir haben den Krieg gewonnen]] — Israels früherer Geheimdienstchef sagt zwei Sätze, die einander tragen: Wir haben den Krieg längst gewonnen und weigern uns, es zu sehen — und wäre ich Palästinenser, ich würde kämpfen.
 - [[Zeitgeist/Amlinger und Nachtwey — Zerstoerungslust demokratischer Faschismus|Amlinger & Nachtwey — Zerstörungslust: Elemente des demokratischen Faschismus]] — Mehr als jeder siebte Amerikaner stimmt dem Satz zu, die Gesellschaft gehöre niedergebrannt. Amlinger und Nachtwey fragen, woher diese Lust kommt, und finden das Gefühl, blockiert zu sein.

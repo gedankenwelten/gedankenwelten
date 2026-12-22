@@ -104,6 +104,7 @@ Misik beschreibt seine Herkunft selbst als linksradikal und seine spätere Haltu
 - [[DenkerVita/Erich Fromm|Erich Fromm]] — dieselbe Tradition der analytischen Sozialpsychologie; Fromms Flucht vor der Verantwortung und Misiks Opportunismus, „um nicht selbst zum Opfer zu werden“, beschreiben zwei Seiten desselben Mitmachens.
 - [[DenkerVita/Carolin Amlinger|Carolin Amlinger]] und [[DenkerVita/Oliver Nachtwey|Oliver Nachtwey]] — die Zerstörungslust aus dem blockierten Leben; Misik fragt, was die Agitation danach daraus formt.
 - [[DenkerVita/Eva von Redecker|Eva von Redecker]] — der Drang nach Härte als Verteidigung eines Phantombesitzes, die andere Erklärung für den Kult der Härte, den Misik beschreibt.
+- [[DenkerVita/Jenny Guenther|Jenny Günther]] — sie war selbst in der AfD und fragt ihn bei *Einmischen!* nach der Verantwortung der Anhänger; „selber schuld“ will er so nicht sagen.
 
 ---
 

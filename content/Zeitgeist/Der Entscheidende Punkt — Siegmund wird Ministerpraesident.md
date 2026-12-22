@@ -422,6 +422,10 @@ Eine Woche später im Jüdischen Museum: Friedman, der beim Wahlgang auf der Tri
 
 Wo Lucke „ich unterstelle“ sagt, sagt Gysi „ich garantiere Ihnen“: Fünf CDU-Abgeordnete hätten Siegmund gewählt. Er rechnet mit der angekündigten Enthaltung des BSW und erinnert an die Umfrage der taz, die allerdings zur Wahl des Landtagspräsidenten im Oktober gehört. Knapp eine Minute später hält er auch zwei Stimmen vom BSW für möglich.
 
+### → [[Zeitgeist/Albrecht von Lucke und Jenny Guenther — Verbieten oder eintreten#Ab in die Parteien|Albrecht von Lucke und Jenny Günther — Verbieten oder eintreten?]]
+
+Zehn Tage später führt Lucke seinen Satz von den schwachen Demokraten zu Ende: Der *„normale Widerstandsakt“* müsste sein, in eine Partei einzutreten. Jenny Günther hält das Verbotsverfahren dagegen und sagt zu ihm: *„Albrecht, ab in die Parteien“*.
+
 ---
 
 ## Weiterdenken

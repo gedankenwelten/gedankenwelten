@@ -36,15 +36,15 @@ Die Gedankenwelten (luc)
 >
 > Ein Historiker rät davon ab, die AfD mit der NSDAP gleichzusetzen, und vergleicht dann doch, Stück für Stück. Am Ende richtet er die Frage an die Mitte.
 
+> **22.12.** — [[Zeitgeist/Albrecht von Lucke und Jenny Guenther — Verbieten oder eintreten|Albrecht von Lucke und Jenny Günther — Verbieten oder eintreten?]]
+>
+> Am Tag, an dem der Bundesrat ein AfD-Verbot prüfen lassen will, streiten zwei, die dasselbe schützen wollen: Sie setzt auf das Verfahren, er auf Menschen, die in Parteien eintreten.
+
 > **22.12.** — [[Zeitgeist/Gerhard Wiese — Anklaeger im Auschwitz-Prozess|Gerhard Wiese — Ankläger im Auschwitz-Prozess]]
 >
 > Reicht es für eine Schuld, dabei gewesen zu sein? Ein Staatsanwalt, 98 Jahre alt, erzählt, wie Auschwitz 1963 in Frankfurt vor Gericht kam und woran er scheiterte.
 
-> **22.12.** — [[Zeitgeist/Ruben Mawick — Als Sanitaeter an der Ukraine-Front|Ruben Mawick — Als Sanitäter an der Ukraine-Front]]
->
-> Ein 22-jähriger Deutscher, immer wieder freiwillig als Sanitäter in der Ukraine, überlebt einen Raketeneinschlag, der zwei Freunde tötet — und kehrt zurück. Ein Augenzeugnis über Krieg, Trauma und die Frage, wofür man sterben würde.
-
-> → *18 weitere in* [[Zeitgeist]]
+> → *19 weitere in* [[Zeitgeist]]
 
 ### Denker
 

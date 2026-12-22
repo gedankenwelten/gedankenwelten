@@ -380,6 +380,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Franziska Goerlitz|Franziska Görlitz]]** — Juristin der Gesellschaft für Freiheitsrechte; Verfassungsbeschwerden gegen Palantir-Datenanalyse bei der Polizei, warnt vor Diensten mit operativen Befugnissen ohne wirksame Kontrolle
 
+**[[DenkerVita/Jenny Guenther|Jenny Günther]]** — Podcasterin („Einmischen! Politik Podcast“, seit 2018) und Beamtin aus Brandenburg; früher CDU, dann AfD, machte 2017 ihren Austritt öffentlich; tritt für ein AfD-Verbot ein und sieht das Problem dabei
+
 **[[DenkerVita/Eren Güvercin|Eren Güvercin]]** — Publizist (Köln/Berlin), Mitgründer und stellvertretender Vorsitzender der Alhambra-Gesellschaft, Mitgründer des PEN Berlin; innermuslimische Kritik an Islamismus, Queerfeindlichkeit und den Moscheeverbänden; *Neo-Moslems* (2012)
 
 **[[DenkerVita/Raul Gallego Abellan|Raül Gallego Abellán]]** — Videojournalist und Dokumentarfilmer aus Sabadell (TV3, AP, Al Jazeera); seine 3Cat-Reihe *Point of No Return* gewann 2024 den International Emmy, darin der Film über Serbiens Studentenaufstand

@@ -2,7 +2,7 @@
 title: Albrecht von Lucke — DenkerVita
 description: "Seit 2003 Redakteur der Blätter: Albrecht von Lucke sieht eine Republik, die sich ins Private zurückzieht und das Streiten verlernt — ein neues Biedermeier ohne Horizont."
 date: 2026-05-10
-aktualisiert: 2026-05-10
+aktualisiert: 2026-12-22
 tags: [denker-vita, politikwissenschaft, deutschland, bundesregierung, demokratie]
 ---
 
@@ -53,6 +53,8 @@ Lucke hat einen Abschluss als Volljurist und Diplom-Politologe (Studium in Würz
 
 - **68er-Vermächtnis vs. neues Biedermeier:** Der Wechsel von Protest kultur zu privatem Rückzug nach 2000 markiert das Ende der 68er-Energien und den Beginn einer neuen "Behaglichkeit ohne Horizont".
 
+- **Eintreten statt auslagern:** Ein Verbot der AfD hält er für das „schärfste Schwert“ ([▶ 4:48:55](https://www.youtube.com/watch?v=hlN9wTfXmpI&t=17335)) und die Auslagerung an das Gericht für „eigentlich viel zu wenig“ ([▶ 5:04:41](https://www.youtube.com/watch?v=hlN9wTfXmpI&t=18281)). Gegen das Prüfen hat er nichts. Die Stärke der AfD sei die Schwäche der Demokraten, darum sollten Menschen in die Parteien gehen, bei allem Widerwillen. Er selbst ist im Dezember 2026 in keiner, weil er als Journalist unabhängig sein will ([▶ 2:30:31](https://www.youtube.com/watch?v=hlN9wTfXmpI&t=9031)). Dass er die Republik lange für stärker hielt als die AfD, nennt er einen Irrtum: „Ich lag falsch“ ([▶ 3:47:50](https://www.youtube.com/watch?v=hlN9wTfXmpI&t=13670)).
+
 ## Politische / ideologische Einordnung
 
 Lucke vertritt eine **kritisch-linke Perspektive** im Sinne der Blätter-Tradition. Er diagnostiziert strukturelle Defizite der deutschen Demokratie nicht als temporäre Fehlleistungen, sondern als Folge kapitalistischer Dynamiken und neoliberaler Entsolidarisierung. Seine Kritik an Merz ist nicht personalistische Beschädigung, sondern systemische Analyse: Ein von ökonomischen Zwängen geprägter Staat kann nicht zugleich als Krisen manager und strategischer Akteur auftreten.
@@ -70,21 +72,23 @@ Lucke vertritt eine **kritisch-linke Perspektive** im Sinne der Blätter-Traditi
 
 **[[DenkerVita/Hans Jessen|Hans Jessen]]** — Stammkollege im „Entscheidenden Punkt" mit einer anderen Merz-Diagnose. Von Lucke liest das Führungsvakuum als Symptom eines Staates, der Verantwortung ins Private verlagert, Jessen als Charakter: Ego, fehlende Demut, kein Bewusstsein des Dienens. Systemanalyse gegen Personenkritik, und beide treffen etwas.
 
-**[[DenkerVita/Jana Hensel|Jana Hensel]]** — Die Fortsetzung ohne ihn. Das Szenario einer von der AfD tolerierten Unionsregierung, das von Lucke im Mai aus Berliner Kreisen berichtete, weisen Hensel und Marina Kormbaki im September zurück, weil es die CDU zerlegen würde. Das Urteil über Merz rutscht bei ihr vom Handwerk in die Haltung.
+**[[DenkerVita/Jana Hensel|Jana Hensel]]** — Die Fortsetzung ohne ihn. Das Szenario einer von der AfD tolerierten Unionsregierung, das Ulrike Herrmann im Mai in seiner Runde aus Berliner Kreisen wiedergab, weisen Hensel und Marina Kormbaki im September zurück, weil es die CDU zerlegen würde. Das Urteil über Merz rutscht bei ihr vom Handwerk in die Haltung.
 
 **[[DenkerVita/Juergen Habermas|Jürgen Habermas]]** — Der Hausphilosoph der *Blätter*, zu deren Herausgeberkreis er seit Jahrzehnten gehört. Von Luckes Sorge um eine Öffentlichkeit, die sich in Nischen zurückzieht, ist Habermas' Strukturwandel der Öffentlichkeit, fortgeschrieben in die Berliner Republik, und mit ihr die Hoffnung, dass Demokratie lernt.
 
-**[[Denker/Chantal Mouffe — Das Politische und die Politik|Chantal Mouffe]]** — Teilt die Diagnose und dreht die Therapie. Auch Mouffe sieht die Konfliktfähigkeit schwinden und die Freund-Feind-Logik zurückkehren. Ursache ist für sie aber gerade die Konsens-Mitte, auf die von Lucke mit seinem Szenario eines unabhängigen Kandidaten der Mitte noch setzt. Ihre Antwort auf seine offene Frage nach der Alternative zum Freund-Feind-Denken lautet: Gegner statt Feinde, mit echtem Streit zwischen erkennbaren Lagern.
+**[[Denker/Chantal Mouffe — Das Politische und die Politik|Chantal Mouffe]]** — Teilt die Diagnose und dreht die Therapie. Auch Mouffe sieht die Konfliktfähigkeit schwinden und die Freund-Feind-Logik zurückkehren. Ursache ist für sie aber gerade die Konsens-Mitte, in der sich die Lager kaum noch unterscheiden. Ihre Antwort auf seine offene Frage nach der Alternative zum Freund-Feind-Denken lautet: Gegner statt Feinde, mit echtem Streit zwischen erkennbaren Lagern.
 
 **[[Philip Manow — Autoritäre Zeiten: Die Macht der Wähler|Philip Manow]]** — Der Strukturtheoretiker, der von Luckes revidierten Optimismus erklärt. Wenn Wahlen kaum noch Unterschied machen, wählen Menschen die AfD nicht trotz, sondern wegen des Kontrollverlusts. Dann lernen Parteien auch nicht, wenn die Lage es verlangt.
 
 **[[DenkerVita/Anna Lehmann|Anna Lehmann]]** — Am 8. Dezember 2026 widerspricht sie ihm zweimal: beim heilsamen Schock, den sie nicht sieht, und bei der kommunalen Ebene, wo sie das unklare Verhältnis zur AfD für einen Grund dieser Wahl hält.
 
+**[[DenkerVita/Jenny Guenther|Jenny Günther]]** — Am 18. Dezember 2026 streitet er bei ihr über ein Verbot der AfD: Sie fragt, ob man warten solle, bis etwas passiert, er fürchtet, dass sich nach dem Prüfauftrag alle erleichtert zurücklehnen, und wünscht sich Eintritte in die Parteien.
+
 ## Gedankenwelten-Notes
 
+- [[Zeitgeist/Albrecht von Lucke und Jenny Guenther — Verbieten oder eintreten|Albrecht von Lucke und Jenny Günther — Verbieten oder eintreten?]] *(der Streit ums AfD-Verbot am Tag des Bundesratsbeschlusses)*
 - [[Zeitgeist/Der Entscheidende Punkt — Siegmund wird Ministerpraesident|Der Entscheidende Punkt — Siegmund wird Ministerpräsident]] *(Siegmunds Wahl als „Prüffall“, Kirchner als „reinster Carl Schmitt“)*
 - [[Zeitgeist/Jung und Naiv — 1 Jahr Kanzler Merz|Jung & Naiv — 1 Jahr Kanzler Merz]]
-- [[Zeitgeist/Jung und Naiv — 1 Jahr Kanzler Merz]] — zweite Note zur selben Sendung
 
 ---
 

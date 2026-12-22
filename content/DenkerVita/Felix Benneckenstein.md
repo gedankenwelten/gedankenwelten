@@ -62,6 +62,7 @@ Heute klar gegen Rechtsextremismus, ohne Parteibindung. Seine Haltung zum Staat 
 - [[DenkerVita/Fabian Wichmann|Fabian Wichmann]] — begleitete ihn bei EXIT aus der Szene; heute sprechen beide als Kollegen über dieselbe Arbeit.
 - [[DenkerVita/Thomas Eichstaedt|Thomas „Eichi“ Eichstädt]] — der Mitläufer aus Neubrandenburg neben dem Kader aus Bayern; beide bestehen darauf, gewählt zu haben.
 - [[DenkerVita/Marcant|Marcant]] — redet auf den Demos mit denen, die Benneckenstein später begleitet.
+- [[DenkerVita/Jenny Guenther|Jenny Günther]] — war etwa ein Jahr in der AfD und machte ihren Austritt öffentlich; ein viel kürzerer Weg als seiner, doch auch sie nimmt sich die Ausrede. Das Nebeneinander ist unseres.
 
 ## Gedankenwelten-Notes
 

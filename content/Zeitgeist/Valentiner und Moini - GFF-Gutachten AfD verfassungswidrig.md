@@ -270,6 +270,10 @@ Das Gutachten zählt das Kopftuchverbot zu den Maßnahmen, die erst im Konzept d
 
 Am 8. Dezember 2026 stellte der AfD-Fraktionschef in Sachsen-Anhalt Parlamentarismus und Demokratie gegeneinander, und Albrecht von Lucke sieht darin die Verfassungswidrigkeit der Partei. Das Gutachten hat genau diesen Punkt als „nicht nachweisbar“ liegen lassen; ob er trägt, wird sich an der Praxis zeigen, die die Spur verfolgt.
 
+### → [[Zeitgeist/Albrecht von Lucke und Jenny Guenther — Verbieten oder eintreten#Kann man eine Partei verbieten, die 44 Prozent wählen?|Albrecht von Lucke und Jenny Günther — Verbieten oder eintreten?]]
+
+Ein halbes Jahr nach dem Gutachten streiten Albrecht von Lucke und Jenny Günther über die Frage, die es offen ließ: ob man den Antrag stellen soll. Lucke sorgt sich um das, was am Tag nach einem Verbot kommt, Günther um das, was ohne Verbot geschieht.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

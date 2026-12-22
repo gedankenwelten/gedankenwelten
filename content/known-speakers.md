@@ -139,6 +139,9 @@ Humboldt aktualisiert diesen Index automatisch nach jeder Tiefenanalyse.
 ## Margarita Šešelgytė
 **Status:** ✓ Vollanalyse — [[DenkerVita/Margarita Seselgyte]]
 
+## Jenny Günther
+**Status:** ✓ Vollanalyse — [[DenkerVita/Jenny Guenther]]
+
 ## Jana Puglierin
 **Status:** ✓ Vollanalyse — [[DenkerVita/Jana Puglierin]]
 

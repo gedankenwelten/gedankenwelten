@@ -221,4 +221,8 @@ Oetting leiht den Gen-Z-Protesten eine große Erzählung; an ihnen wird sich zei
 
 Ein Gegenfall zur Hyperpolitik und zugleich ihre Bestätigung: fast ein Jahr organisierter Plenen, gewonnen erst über eine Wahlliste.
 
+### → [[Zeitgeist/Albrecht von Lucke und Jenny Guenther — Verbieten oder eintreten#Ab in die Parteien|Albrecht von Lucke und Jenny Günther — Verbieten oder eintreten?]]
+
+Der Rat zur Diagnose: Albrecht von Lucke beklagt, dass nach den großen Demonstrationen zur Potsdam-Recherche keiner in die Parteien gegangen sei, und fordert zum Eintritt auf. Die Nachbesprechung zeigt, dass 2024 durchaus mehr Menschen eintraten als im Jahr davor.
+
 

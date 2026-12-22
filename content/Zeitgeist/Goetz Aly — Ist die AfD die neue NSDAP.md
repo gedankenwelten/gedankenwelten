@@ -334,6 +334,10 @@ Vier Tage vor Alys Rattenfang stellte die Verfassungsrechtlerin Frauke Brosius-G
 
 Auch der Staatsrechtler Alexander Thiele kehrt zuerst vor der Tür der anderen Parteien, durch ihr Verhalten sei die AfD gewachsen. Schärfer als Aly urteilt er über den Volksbegriff. Die Unterscheidung in Passdeutsche und Biodeutsche, in der für Aly „Potenziale der Radikalisierung“ stecken, ist für Thiele die „Ursuppe der AfD“, die sie nicht loswerden kann ([▶ 33:42](https://www.youtube.com/watch?v=Y16yv3FrxTg&t=2022)). Beim Verzicht treffen sich die beiden fast: Verluste nehme man nur hin, sagt Thiele, wenn jemand erzählt, wofür, und Aly wünscht sich Politiker, die „im Volk dafür werben“. Ein Verbot „kann man machen oder kann man lassen“, das eigentliche Problem löse es nicht.
 
+### → [[Zeitgeist/Albrecht von Lucke und Jenny Guenther — Verbieten oder eintreten#Die Erleichterung|Lucke und Günther — Verbieten oder eintreten?]]
+
+Einen Tag vor dieser Folge stritten Albrecht von Lucke und Jenny Günther bei *Einmischen!* über dieselbe Frage. Auch Lucke scheut die Jahre bis zu einem Urteil. Er fürchtet allerdings, dass sich die Gegner der AfD dann zurücklehnen. Günther hält dagegen: „Sollen wir warten, bis es passiert?“
+
 ---
 
 ## Weiterdenken

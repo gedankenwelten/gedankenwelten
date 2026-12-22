@@ -460,6 +460,10 @@ Rietzschel hält das Verbotsverfahren für weniger dringend als die Frage, was g
 
 Am 8. Dezember 2026 wird der Mann, den Rietzschel im Wahlkampf begleitete, Ministerpräsident. Bei Jung & Naiv nennt Hans Jessen seine Vision ein Zurück in ein Gestern, das es nie gab, und Anna Lehmann sagt, er habe Emotionen geweckt, die die Parteien nicht mehr wecken.
 
+### → [[Zeitgeist/Albrecht von Lucke und Jenny Guenther — Verbieten oder eintreten#Vierundvierzig Prozent|Albrecht von Lucke und Jenny Günther — Verbieten oder eintreten?]]
+
+Misiks Satz, das Parteiverbot sei, wenn überhaupt, *„genau für diese Partei“* geschaffen, bekommt im Dezember Widerspruch: Albrecht von Lucke sagt, eine Partei mit 44 Prozent hätten die Mütter und Väter des Grundgesetzes nicht im Kopf gehabt. Der Faktencheck dort hält das für zweifelhaft, denn sie hatten die NSDAP erlebt.
+
 ---
 
 ## Weiterdenken

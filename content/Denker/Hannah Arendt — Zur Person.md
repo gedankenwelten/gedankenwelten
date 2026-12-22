@@ -342,6 +342,10 @@ Ein Präsident, der einen Kriegsherrn „My friend“ nennt und erklärt, er kö
 
 Auch in Kyoto fiel Philosophen zum Krieg etwas ein. Die Nachbesprechung zeigt, wie zwiespältig das Bild ist.
 
+### → [[Zeitgeist/Albrecht von Lucke und Jenny Guenther — Verbieten oder eintreten#Sollen wir warten, bis es passiert?|Albrecht von Lucke und Jenny Günther — Verbieten oder eintreten?]]
+
+Arendt hielt es vor 1933 für hoffnungslos, in eine Partei einzutreten, und fühlte sich seit dem Reichstagsbrand verantwortlich. Im Dezember 2026 streiten Albrecht von Lucke und Jenny Günther in einer bestehenden Demokratie darüber, ob man früher handeln muss und womit; die Verbindung ziehen wir.
+
 ---
 
 ## Weiterdenken

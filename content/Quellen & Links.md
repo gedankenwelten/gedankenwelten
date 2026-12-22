@@ -7,6 +7,17 @@ tags:
 ---
 
 
+## Albrecht von Lucke und Jenny Günther — Verbieten oder eintreten?
+
+| | |
+|---|---|
+| **Gespräch** | [Politischer Jahresrückblick mit Albrecht von Lucke](https://www.youtube.com/watch?v=hlN9wTfXmpI) (Einmischen! Politik Podcast, 21.12.2026, 5:14 Std.; verarbeitet nur der Streit ums AfD-Verbot) |
+| **Stand** | [Bundesrat, Drucksache 741/26 (B)](https://www.bundesrat.de/drs.html?id=741-26%28B%29) · [ZDFheute, 22.12.2026: Merz lehnt die Arbeitsgruppe ab](https://www.zdfheute.de/politik/deutschland/bund-laender-arbeitsgruppe-afd-verbotsverfahren-merz-100.html) |
+| **Recht** | [BVerfG 2017, NPD-Urteil](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2017/01/bs20170117_2bvb000113.html) · [§ 46 BVerfGG](https://www.gesetze-im-internet.de/bverfgg/__46.html) |
+| **Parteien** | [Niedermayer, Parteimitglieder 2025](https://www.polsoz.fu-berlin.de/polwiss/forschung/systeme/empsoz/team/ehemalige/Publikationen/schriften/Arbeitshefte/Parteimitglieder-Version-2025.pdf) · [Tavits 2012](https://doi.org/10.1017/s0022381611001198) · [Pons 2018](https://doi.org/10.1257/aer.20160524) · [Kalla & Broockman 2018](https://doi.org/10.1017/s0003055417000363) · [Isaksson 2024](https://doi.org/10.1080/17457289.2024.2421566) |
+| **Notiz** | [[Zeitgeist/Albrecht von Lucke und Jenny Guenther — Verbieten oder eintreten\|Albrecht von Lucke und Jenny Günther — Verbieten oder eintreten?]] · Viten [[DenkerVita/Jenny Guenther\|Jenny Günther]], [[DenkerVita/Albrecht von Lucke\|Albrecht von Lucke]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Lucke_Guenther_Jahresrueckblick_2026_Transkript.txt`, Sprecher in `…_Sprecher.txt` |
+
 ## Götz Aly — Ist die AfD die neue NSDAP? (Ronzheimer)
 
 | | |
