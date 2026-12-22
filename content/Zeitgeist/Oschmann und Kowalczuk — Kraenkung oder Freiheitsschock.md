@@ -559,6 +559,10 @@ Ein Gesicht zu den fünf Prozent: Die Jenaer Junge Gemeinde protestierte schon 1
 
 Gysi steht Oschmann näher, so unsere Einordnung: 1990 habe sich niemand für das Leben in der DDR interessiert, übernommen worden seien Sandmännchen, Ampelmännchen und grüner Pfeil. Zugleich räumt er ein, er habe unterschätzt, wie sehr die Älteren ihre Verletzung an die Jüngeren weitergeben, und dass vom Trotz zuerst seine eigene PDS lebte.
 
+### → [[Zeitgeist/Goetz Aly — Ist die AfD die neue NSDAP|Götz Aly — Ist die AfD die neue NSDAP?]]
+
+Der NS-Historiker Götz Aly widerspricht Kowalczuk in beidem: Wer die AfD mit der NSDAP gleichsetze, müsse sich mit ihr nicht mehr beschäftigen, und den Versuch, sie zu verbieten, nennt er „relativ irrsinnig“.
+
 ---
 
 ## Weiterdenken

@@ -925,6 +925,10 @@ die vor dem ersten Arbeitstag feststand. An derselben Liste misst diese Spur, wa
 
 Frauke Brosius-Gersdorf verteidigt den Ausschluss eines Landes aus dem Informationsverbund bei tatsächlichen Anhaltspunkten, Michel Friedman nennt das politisch gedacht; die Nachbesprechung dort ordnet die Gesetzesänderung ein.
 
+### → [[Zeitgeist/Goetz Aly — Ist die AfD die neue NSDAP|Götz Aly — Ist die AfD die neue NSDAP?]]
+
+Der Historiker Götz Aly nennt das Beobachten einen der anderen Wege neben dem Verbot: Man werde sehen, was die Regierung in Sachsen-Anhalt durchsetzen kann und was Gerichte kassieren. Danach fragt diese Spur.
+
 ## Quellen
 
 - [GFF — Pressemitteilung zum Gutachten, 25.06.2026](https://freiheitsrechte.org/ueber-die-gff/presse/pressemitteilungen-der-gesellschaft-fur-freiheitsrechte/afd-ist-nachweislich-verfassungswidrig-gesellschaft-fuer-freiheitsrechte-stellt-nach-einem-jahr-arbeit-umfassendes-wissenschaftliches-gutachten-vor) · [afd-gutachten.de (Volltext)](https://afd-gutachten.de/)

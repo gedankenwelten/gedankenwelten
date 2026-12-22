@@ -393,6 +393,10 @@ Die Klausel über einzelne Landesämter, um die sich Friedman und Brosius-Gersdo
 
 Derselbe Streit eine Woche früher. Klüver warnt vor dem Rückschlag, Brosius-Gersdorf vor der Opferrolle nach einem Scheitern; Maja Göpel verlangt wie Friedman, dass man es trotzdem prüfen lässt. Klüver bringt dazu eine Studie mit: Die Wähler einer verbotenen Partei „sind nicht weg“.
 
+### → [[Zeitgeist/Goetz Aly — Ist die AfD die neue NSDAP|Götz Aly — Ist die AfD die neue NSDAP?]]
+
+„Um Wähler zu fangen?“, fragt Brosius-Gersdorf. Götz Aly vermutet das bei den Sprüchen über den Holocaust: Sie wüssten, „dass sie Blödsinn reden“, und hofften, „damit auf Rattenfang zu gehen“.
+
 ---
 
 ## Weiterdenken

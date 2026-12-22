@@ -32,6 +32,10 @@ Die Gedankenwelten (luc)
 >
 > Vor 1914 waren alle großen Bündnisse zur Verteidigung gedacht. Der Historiker Jürgen Angelow erzählt, wie daraus ein Krieg wurde, und verliert auf dem Weg zur Ukraine einen Teil seiner Vorsicht.
 
+> **22.12.** — [[Zeitgeist/Goetz Aly — Ist die AfD die neue NSDAP|Götz Aly — Ist die AfD die neue NSDAP?]]
+>
+> Ein Historiker rät davon ab, die AfD mit der NSDAP gleichzusetzen, und vergleicht dann doch, Stück für Stück. Am Ende richtet er die Frage an die Mitte.
+
 > **22.12.** — [[Zeitgeist/Gerhard Wiese — Anklaeger im Auschwitz-Prozess|Gerhard Wiese — Ankläger im Auschwitz-Prozess]]
 >
 > Reicht es für eine Schuld, dabei gewesen zu sein? Ein Staatsanwalt, 98 Jahre alt, erzählt, wie Auschwitz 1963 in Frankfurt vor Gericht kam und woran er scheiterte.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Ein 22-jähriger Deutscher, immer wieder freiwillig als Sanitäter in der Ukraine, überlebt einen Raketeneinschlag, der zwei Freunde tötet — und kehrt zurück. Ein Augenzeugnis über Krieg, Trauma und die Frage, wofür man sterben würde.
 
-> **21.12.** — [[Zeitgeist/Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen|Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen?]]
->
-> Groß gedruckt wird die Angst, klein der Rückgang: Mats Schönauer legt ein Jahr BILD-Titelseiten neben den ersten Wahlsieg der AfD in einem Land. Messen lässt sich die Wirkung nicht, die Rügen kosten nichts.
-
-> → *17 weitere in* [[Zeitgeist]]
+> → *18 weitere in* [[Zeitgeist]]
 
 ### Denker
 
@@ -138,7 +138,7 @@ Die Gedankenwelten (luc)
 >
 > Alle Parteien sagen Falsches, aber nicht alle gleich oft und nicht zum selben Zweck. Fünf offene Fragen dazu, was gemessen ist, was gewollt ist, wer die Prüfer prüft und ob es hilft, das Falsche zu widerlegen.
 
-> → *20 weitere in* [[Panorama]]
+> → *21 weitere in* [[Panorama]]
 
 ### Spuren
 

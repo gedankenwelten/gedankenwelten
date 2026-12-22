@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*435 Notes — automatisch generiert · nach Thema sortiert*
+*436 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -136,6 +136,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Gregor Gysi — Wie kaputt ist die Politik|Gregor Gysi — Wie kaputt ist die Politik?]] — Ein Satz fehlt Gregor Gysi in der Politik: Ich habe es inzwischen eingesehen. Über Wahrheit und Mehrheit, einen anderen Stimmzettel und einen Osten, für dessen Leben sich, so Gysi, 1990 niemand interessierte.
 - [[Zeitgeist/Grenzgaenger Studios — Wie Peter Thiel den Westen umbauen will|Grenzgänger Studios — Wie Peter Thiel den Westen umbauen will]] — Ist Peter Thiel ein Selfmade-Genie oder ein Geschöpf des Staates, den er überwinden will? Zwei Autoren lesen sein Leben als Programm: Monopol, Unsterblichkeit für wenige, Daten über alle.
 - [[Zeitgeist/Goepel, Bleisch, El-Mafaalani, Schmitt — Verhaerten ueberall, und nun|Göpel, Bleisch, El-Mafaalani, Schmitt — Verhärten. Überall. Und nun?]] — Beginnt Großzügigkeit dort, wo die Gerechtigkeit endet, oder ist sie nur ihr freundlicherer Name? Vier Stimmen streiten über die Gabe, den Backlash und einen Kuchen, der nicht mehr wächst.
+- [[Zeitgeist/Goetz Aly — Ist die AfD die neue NSDAP|Götz Aly — Ist die AfD die neue NSDAP?]] — Ein Historiker rät davon ab, die AfD mit der NSDAP gleichzusetzen, und vergleicht dann doch, Stück für Stück. Am Ende richtet er die Frage an die Mitte.
 - [[Zeitgeist/Harald Welzer und Barbara Bleisch — Grosszuegigkeit und Gegenwaertigkeit|Harald Welzer und Barbara Bleisch — Großzügigkeit und Gegenwärtigkeit]] — Ein Transformationsforscher gesteht, seine Hoffnung sei nie so klein gewesen, und sammelt trotzdem Utopien im Alltag. Barbara Bleisch fragt ihn, wo er Großzügigkeit selbst lebt.
 - [[Zeitgeist/Hartwin Maas — Bildung NEU DENKEN|Hartwin Maas — Bildung NEU DENKEN]] — Junge Menschen sind digital intuitiv, kompetent sind sie damit noch nicht. Hartwin Maas fragt mit Maja Göpel, wie Schule kritisches Denken stärkt, wenn KI die Hausaufgaben macht.
 - [[Zeitgeist/Heike Kluever — Brandmauer neu denken|Heike Klüver — Brandmauer NEU DENKEN]] — Wer die radikale Rechte regieren lässt, damit sie sich blamiert, macht sie im Schnitt nicht kleiner. Was Heike Klüvers Daten über die Brandmauer sagen, und wo sie leiser werden, als die Debatte es gern hätte.

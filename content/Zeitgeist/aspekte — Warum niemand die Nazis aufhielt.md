@@ -262,3 +262,6 @@ Die Doku verweigert die Handlungsanweisung und endet mit dem Ruf nach der „Feu
 
 Der Historiker Wolfgang Niess erzählt den Hitlerputsch, den die Regensburger Ausstellung streift, als Spitze eines Hochverrats der bayerischen Machtelite um Gustav von Kahr, die selbst eine Diktatur errichten wollte. Auch er nennt den Prozess in München statt Leipzig eine bewusste Wahl Bayerns und rechnet vor, dass Hitler bei korrekter Anwendung des Rechts frühestens 1928/29 freigekommen wäre.
 
+### → [[Zeitgeist/Goetz Aly — Ist die AfD die neue NSDAP|Götz Aly — Ist die AfD die neue NSDAP?]]
+
+Fünf Monate später führt Aly aus, was er hier andeutet, zieht einzelne Vergleiche und rät, Auftritte wie den mit Uwe Steimle in Dessau-Roßlau öffentlich zu skandalisieren. Ruchs Befund über die Skandale der frühen NSDAP lässt daran zweifeln.

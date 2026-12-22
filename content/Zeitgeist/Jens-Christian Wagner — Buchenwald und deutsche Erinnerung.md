@@ -324,3 +324,7 @@ Ein Einwand aus der Kleinstadt. Wagner setzt auf die Gedenkorte in der Nachbarsc
 ### → [[Gerhard Wiese — Anklaeger im Auschwitz-Prozess#Ein Wachtmeister singt|Gerhard Wiese — Ankläger im Auschwitz-Prozess]]
 
 Der forensische Blick auf den Tatort hat einen frühen Fall: 1964 reiste das Frankfurter Gericht nach Auschwitz und maß nach, was die Zeugen gesehen und gehört haben konnten.
+
+### → [[Zeitgeist/Goetz Aly — Ist die AfD die neue NSDAP|Götz Aly — Ist die AfD die neue NSDAP?]]
+
+Der NS-Historiker Götz Aly wirbt dafür, auch der 17-Jährigen zu gedenken, die 1944 in die Waffen-SS kamen, und lehnt jedes Aufrechnen gegen den Holocaust ab. Der Fall Gispersleben zeigt, wie ähnliche Worte zum Aufrechnen dienen.

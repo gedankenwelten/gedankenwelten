@@ -403,6 +403,10 @@ Die Monstranz, die Thiele beschreibt, steht in der Anhörung zur Geheimdienstref
 
 Seit dem 8. Dezember 2026 läuft die Probe, die Thiele für einen Irrtum hält. Am Wahlabend vertritt Anna Lehmann sein Argument von den fünf Jahren und dem Schaden auf dem Weg in eigenen Worten, ohne ihn zu nennen.
 
+### → [[Zeitgeist/Goetz Aly — Ist die AfD die neue NSDAP|Götz Aly — Ist die AfD die neue NSDAP?]]
+
+Der Historiker Götz Aly sucht das Versagen ebenfalls zuerst bei der Mitte, in Weimar wie heute. Beide sagen, dass man für Zumutungen werben muss; beim Volksbegriff der AfD urteilt Thiele schärfer.
+
 ---
 
 ## Weiterdenken

@@ -321,6 +321,10 @@ Eine Woche nach dem Erscheinen dieses Gesprächs streiten in Berlin die Juristin
 
 Klüver fragt, was das Mitregieren mit der radikalen Partei macht, Biebricher, was es mit den Konservativen macht. Bei ihm ist die Zusammenarbeit für die Konservativen „fast durchgehend schlecht ausgegangen“. Seine Fälle zeigen auch, wie viel an der Frist hängt: Bei der nächsten Wahl profitierten manche Konservative, über ein Jahrzehnt verschob sich das Gewicht.
 
+### → [[Zeitgeist/Goetz Aly — Ist die AfD die neue NSDAP|Götz Aly — Ist die AfD die neue NSDAP?]]
+
+Auch der Historiker Götz Aly hält wenig von einem Verbot und verweist auf das, was man jetzt an der Regierung in Magdeburg sehen könne. Ob das ihre Wähler beeindruckt, ist nach Klüvers Zahlen fraglich.
+
 ---
 
 ## Weiterdenken

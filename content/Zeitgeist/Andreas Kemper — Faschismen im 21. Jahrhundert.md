@@ -473,6 +473,10 @@ MONITOR zeigt eine Variante, die in Kempers Typologie fehlt: Kleptokratie, Macht
 ### → [[Yanis Varoufakis — Trump Has Lost Everything]]
 Varoufakis liefert die ökonomische Abfolge (Bankenkollaps, Austerität, Scheitern der Linken, Big-Business-Allianz), Kemper die ideologischen Träger.
 
+### → [[Zeitgeist/Goetz Aly — Ist die AfD die neue NSDAP|Götz Aly — Ist die AfD die neue NSDAP?]]
+
+Aly im Dezember 2026, ausführlicher als bei *aspekte*: Höcke sei „noch lange kein Reinhard Heydrich“, jede Gleichsetzung sei abzulehnen, Einzelnes lasse sich vergleichen. Er tut es mehrmals selbst.
+
 ---
 
 ## Weiterdenken

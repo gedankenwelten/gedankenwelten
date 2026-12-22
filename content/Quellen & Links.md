@@ -7,6 +7,17 @@ tags:
 ---
 
 
+## Götz Aly — Ist die AfD die neue NSDAP? (Ronzheimer)
+
+| | |
+|---|---|
+| **Podcast** | [ZEITREISE: Ist die AfD die neue NSDAP? Mit Götz Aly](https://www.youtube.com/watch?v=EtljRFw8Q1k) (*Ronzheimer*, 19.12.2026, 63 Min., Fragen Filipp Piatov) |
+| **Zum Verbot** | [Aly in der *Jüdischen Allgemeinen*, September 2026](https://www.juedische-allgemeine.de/kultur/goetz-aly-anders-als-hitler-ist-die-afd-nicht-kriegsluestern/) |
+| **Weimar** | [Heinrich August Winkler, Interview des Bundestags](https://www.bundestag.de/parlament/geschichte/100-jahre-weimar/interview-winkler-970690) · [bpb: Zerstörung der Demokratie](https://www.bpb.de/themen/erster-weltkrieg-weimar/weimarer-republik/275841/zerstoerung-der-demokratie-1930-1933/) · [Galofré-Vilà u. a. 2021](https://doi.org/10.1017/s0022050720000601) |
+| **Rattenfang** | [Brüder Grimm, *Die Kinder zu Hameln*](https://de.wikisource.org/wiki/Die_Kinder_zu_Hameln) · [Correctiv zum Reinhardswald](https://correctiv.org/faktencheck/2025/02/05/angebliche-abholzung-im-reinhardswald-nicht-der-ganze-wald-soll-weichen-sondern-ein-kleiner-teil/) |
+| **Notiz** | [[Zeitgeist/Goetz Aly — Ist die AfD die neue NSDAP\|Götz Aly — Ist die AfD die neue NSDAP?]] · Vita [[DenkerVita/Götz Aly\|Götz Aly]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Aly_Ronzheimer_AfD_NSDAP_Transkript.txt` |
+
 ## ARTE Fernweh — Der alte Arzt und sein Pferd
 
 | | |
