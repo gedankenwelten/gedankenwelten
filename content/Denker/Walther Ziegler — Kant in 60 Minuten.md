@@ -398,7 +398,7 @@ Derselbe Kant schrieb 1798 über die Französische Revolution: Sie möge gelinge
 
 ## Verbindungen
 
-- [[Immanuel Kant — Was ist Aufklärung?]] — Gert Scobel liest Kants Aufklärungsaufsatz: Habe Mut, dich deines eigenen Verstandes zu bedienen. Dass die Ethik der beiden Kritiken dazu das Fundament liefert, verbinden wir.
+- [[Immanuel Kant — Was ist Aufklärung?]] — Gert Scobel liest Kants Aufklärungsaufsatz: Habe Mut, dich deines eigenen Verstandes zu bedienen.
 - [[Walther Ziegler — Hegel in 60 Minuten]] — Bei Ziegler hat für Hegel auch die Wahrheit „Prozesscharakter“. Wo Kant feste Formen des Denkens und eine Grenze setzt, das Ding an sich, sieht Hegel Bewegung; die Gegenüberstellung ist unsere.
 - [[Walther Ziegler — Schopenhauer in 60 Minuten]] — Schopenhauer nennt Kants Unterscheidung von Erscheinung und Ding an sich dessen „größtes Verdienst“ und findet das Ding an sich im Willen. Was bei Kant eine Grenze des Erkennens bleibt, wird bei ihm der blinde Wille zum Leben.
 - [[Walther Ziegler — Nietzsche in 60 Minuten]] — Nach dem Tod Gottes müssen die Menschen sich ihre Werte selbst geben. Für ein Sittengesetz, das für alle gilt, ist da kein Platz; Nietzsche verlangte im *Antichrist*, „daß jeder sich *seine* Tugend, *seinen* kategorischen Imperativ erfinde“ (§ 11). Den Gegensatz zu Kant zieht Ziegler nicht, wir ziehen ihn.

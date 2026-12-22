@@ -196,7 +196,7 @@ Baberowski greift in seiner Antwort zu Snyder Arendts These der zerstörten Rech
 
 ### → [[Immanuel Kant — Was ist Aufklärung?]]
 
-Kants Sapere aude und Arendts Denken ohne Geländer sind dieselbe Geste — sich dem unsicheren, haltlosen Selbstdenken zu überlassen, ohne Schutz von Dogma oder Autorität. Der Unterschied: Kant hofft noch auf die Vernunft als universelle Instanz; Arendt weiß nach dem Totalitarismus, dass selbst Vernunft kein Geländer ist. Beide kommen zum selben Imperativ; Arendt kennt nur den höheren Preis.
+Wenigen, schreibt Kant, sei es gelungen, sich herauszuarbeiten und „einen sicheren Gang“ zu gehen. Arendt schreibt nach dem Zusammenbruch der Tradition und rechnet mit dieser Sicherheit nicht mehr. Verlässlich waren für sie die Zweifler, die gewohnt waren, selbst zu prüfen. Nebeneinandergestellt haben wir die beiden.
 
 ### → [[Walther Ziegler — Sartre in 60 Minuten]]
 

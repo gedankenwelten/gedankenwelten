@@ -305,6 +305,10 @@ Der Härtetest ihrer These, dass die koloniale Wunde in den Köpfen weiterlebt �
 
 Graneß zeigt die ethische Seite von Ubuntu und Utu an einem Begrüßungsritual der Shona aus einem Text Mĩcere Gĩthae Mũgos („Mir geht es nur gut, wenn es dir auch gut geht“); Dangarembga nennt sie nicht, die Nähe zu deren Wohlsein statt Harmonie ist unsere Einordnung.
 
+### → [[Immanuel Kant — Was ist Aufklärung?#Wen Kant meint, und wen nicht|Immanuel Kant — Was ist Aufklärung?]]
+
+Dangarembga findet das Rassendenken schon bei Kant. Die Note über seinen Aufklärungsaufsatz geht dem nach: was er drucken ließ, was nur in seinen Notizen steht, und worüber die Forschung streitet.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

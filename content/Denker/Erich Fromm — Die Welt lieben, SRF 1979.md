@@ -312,6 +312,7 @@ Für die deutsche Mitbestimmung im Aufsichtsrat haben Simon Jäger, Benjamin Sch
 - [[Erich Fromm — Haben oder Sein]] — Schwester-Note: Das Gespräch von 1977 geht tiefer in die Haben/Sein-Unterscheidung; dieses 1979er Interview ist persönlicher und synthetischer — Fromm als ganzer Mensch
 - [[Hannah Arendt — Denken ohne Geländer]] — Arendts Denkzerstörungs-These und Fromms Hypnose-Mechanismus beschreiben dieselbe Gefahr: die Elimination des eigenständigen Urteils als Bedingung für Massenfolgschaft
 - [[Hannah Arendt — Die Banalität des Bösen]] — Eichmann als konkretes Beispiel für Fromms Hypnose-Theorie: ein Mensch, der aufgehört hat, selbst zu denken
+- [[Immanuel Kant — Was ist Aufklärung?#Unmündigkeit — das selbstverschuldete Defizit|Immanuel Kant — Was ist Aufklärung?]] — Fromm nennt Kants *sapere aude* im Gespräch selbst. Kant gibt Faulheit und Feigheit die Schuld und den Vormündern gleich dazu, Fromm der Dressur zum Nichtdenken
 - [[Rainer Mausfeld — Warum schweigen die Lämmer]] — Mausfeld beschreibt dieselben Mechanismen der Demobilisierung und Konsensherstellung; Fromms Hypnose-Theorie ist der psychoanalytische Grundstein dafür
 - [[scobel — Foucault Aufklaerung als Haltung]] — Foucaults Aufklärung als tägliche Praxis des eigenständigen Denkens ist die direkte Antwort auf Fromms Diagnose der Dressur zum Nicht-Denken
 - [[S.N. Goenka — Vipassana]] — Goenkas Metta-Praxis (Liebe als Haltung, nicht als Emotion) und Fromms "Die Welt lieben" konvergieren: beide beschreiben Liebe als aktive Grundhaltung, nicht als Gefühl

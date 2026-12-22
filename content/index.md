@@ -60,15 +60,15 @@ Die Gedankenwelten (luc)
 >
 > Der Tisch von gestern steht noch da, nur nicht heute. Benjamin Andrae gibt der Vergangenheit ihr Sein zurück und muss dann erklären, was aus dem Leid wird, das wir vorbei wünschen.
 
+> **22.12.** — [[Denker/Immanuel Kant — Was ist Aufklärung?|Immanuel Kant — Was ist Aufklärung?]]
+>
+> Den Wahlspruch kennt jeder, den Aufsatz kaum einer. Mit Gert Scobel und Kants Wortlaut gelesen: warum das Amt „privat“ heißt, was Selbstdenken nicht verlangt und wen Kant nicht mitmeint.
+
 > **22.12.** — [[Denker/Josef Pieper — Glueck im Schauen|Josef Pieper — Glück im Schauen]]
 >
 > Der reiche Mann sagt: mein Garten. Sein Gärtner lächelt. Josef Pieper fragt 1975, was es heißt, etwas wirklich zu haben, und findet das Glück im Sehen dessen, was man liebt.
 
-> **22.12.** — [[Denker/Norbert Elias — Lessons in Sociology|Norbert Elias — Vergeht die Zeit, oder vergehen wir?]]
->
-> Vergeht die Zeit, oder vergehen wir? Norbert Elias erklärt 1975 an einer Uhr, einer Maske und einem Fußball, warum niemand für sich allein ein Mensch ist und nichts stillsteht.
-
-> → *5 weitere in* [[Denker]]
+> → *6 weitere in* [[Denker]]
 
 ### Geistesblitz
 

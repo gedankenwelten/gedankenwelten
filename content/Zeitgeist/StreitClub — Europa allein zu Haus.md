@@ -191,7 +191,7 @@ Die Kernfrage „Trump oder Putin — wer ist gefährlicher?" spiegelt Temelkura
 
 ### → [[Immanuel Kant — Was ist Aufklärung?]]
 
-Rubio instrumentalisiert das Aufklärungserbe für ein ethno-religiöses Zivilisationsnarrativ. Kants Aufklärungsbegriff als Selbstbefreiung aus Unmündigkeit widerspricht genau dieser identitären Vereinnahmung.
+Serrao zählt die Aufklärung zum europäischen Erbe, auf das Rubio sich besinne; Strack-Zimmermann hört in „Zivilisation“ ein Codewort für ein weißes, christliches Europa. Kants Aufsatz taugt schlecht als Besitzstand, so lesen wir ihn: Er beschreibt eine Aufgabe, mit der noch kein Zeitalter fertig ist.
 
 ### → [[Francesca Bria — The Authoritarian Stack]]
 

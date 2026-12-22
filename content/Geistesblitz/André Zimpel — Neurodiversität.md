@@ -296,7 +296,7 @@ Platons Höhle und Zimpels Schulsystem beschreiben denselben Mechanismus: Eine I
 
 ### → [[Immanuel Kant — Was ist Aufklärung?]]
 
-Kants Ausgang aus der Unmündigkeit beginnt mit dem Mut, den eigenen Verstand zu benutzen — nicht den zugewiesenen. Zimpels Befund, dass Selbsteinschätzung der stärkste Bildungsfaktor ist, übersetzt diesen Imperativ in die Pädagogik: Wer lernt, seinen eigenen Denkstil zu kennen (Bild, Sprache, Muster), tritt aus der fremdbestimmten Schulerziehung heraus. Aufklärung beginnt nicht mit Philosophie — sie beginnt damit zu wissen, wie man selbst denkt.
+Kant verlangt den Mut, den eigenen Verstand zu gebrauchen. Fasst einer diesen Mut, der in der Schule gelernt hat, sich für dumm zu halten? Die Frage stellen wir, Zimpels Beobachtungen haben uns darauf gebracht.
 
 ### → [[Neue Akropolis — Der Mensch ist besser als sein Ruf]]
 

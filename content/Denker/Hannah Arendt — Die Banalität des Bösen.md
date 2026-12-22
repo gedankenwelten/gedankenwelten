@@ -405,6 +405,10 @@ Weil fand den Raum für das Denken zwanzig Jahre vor Eichmann in einem kleinen A
 
 Der Frankfurter Auschwitz-Prozess stellte kurz nach dem Eichmann-Buch die Frage nach den vielen: Genügt es für eine Schuld, im Lager Dienst getan zu haben? Der Bundesgerichtshof verneinte das 1969 und kam erst 2016 ein Stück darauf zurück. Arendt schrieb 1966 selbst über diesen Prozess und fand dort andere Täter als Eichmann, Männer, die meist ohne Befehl quälten (→ [[DenkerVita/Hannah Arendt#Kernthesen|Vita]]).
 
+### → [[Immanuel Kant — Was ist Aufklärung?#Gehorchen im Amt, widersprechen als Mensch|Immanuel Kant — Was ist Aufklärung?]]
+
+Ob Arendts Satz über das Gehorchen Kant gerecht wird, prüft die Nachbesprechung dort: Bösen Befehlen darf und soll man auch bei ihm nicht gehorchen, einen Aufstand verbietet er trotzdem. Und Eichmann sagte vor Gericht selbst, seine Deportationen hätten Kants Imperativ nicht entsprochen.
+
 ### → [[Josef Pieper — Glueck im Schauen#Arbeit, Kunst und das „Was dann?“|Josef Pieper — Glück im Schauen]]
 
 Für Pieper dient alles Tun einem Schauen, das selbst kein Mittel mehr ist. Arendts Rangfolge steht dagegen: Bei ihr ist das Handeln zwischen Menschen das Höchste.

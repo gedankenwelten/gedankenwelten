@@ -188,7 +188,6 @@ Quelle: [Heidegger in 60 Minuten](https://www.youtube.com/watch?v=cG3ol6AYAWI)
 - [[Walther Ziegler — Adorno in 60 Minuten]] — Im Vortrag direkt referenziert (Jargon der Eigentlichkeit); Adornos Kulturindustrie als konkreter Mechanismus von Das Man
 - [[Walther Ziegler — Nietzsche in 60 Minuten]] — Nietzsches Umwertung aller Werte als Bruch mit Das Man; der Übermensch als Figur radikaler Eigentlichkeit — Heidegger las Nietzsche als letzten Metaphysiker
 - [[Platon — Das Höhlengleichnis]] — Die Höhle als antike Version von Das Man: Gefangene in der Uneigentlichkeit der Schatten; der Aufstieg teilt die Struktur Angst → Eigentlichkeit, aber Platon postuliert feste Wahrheit, wo Heidegger Offenheit lässt
-- [[Immanuel Kant — Was ist Aufklärung?]] — *Selbstverschuldete Unmündigkeit* ist Kants Vorbegriff für Uneigentlichkeit; *Sapere aude* als Ruf des Gewissens avant la lettre
 - [[Rainer Mausfeld — Warum schweigen die Lämmer]] — Mausfelds Analyse der Meinungsmanagement-Industrie zeigt die konkrete mediale Architektur von Das Man
 - [[Barbara Schmitz und Giovanni Maio — Verletzlichkeit als Stärke]] — Verletzlichkeit als authentische Grundbedingung des Daseins; Sorge ist nur möglich, weil wir verletzlich sind
 - [[Walther Ziegler — Kafka in 60 Minuten]] — Heideggers *Sein-zum-Tode* und das *Man* resonieren mit Kafkas Josef K.: beide beschreiben Entfremdung — Heidegger ontologisch, Kafka literarisch. Kafkas Seinszuspruch ist die existenzielle Antwort auf Heideggers Eigentlichkeitsfrage

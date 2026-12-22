@@ -237,7 +237,7 @@ Muss man das in einer Note über Mündigkeit erzählen? Wir meinen ja. Wahre Sä
 
 ### → [[Immanuel Kant — Was ist Aufklärung?#Revolution reicht nicht — Aufklärung als nie abgeschlossener Prozess|Immanuel Kant — Was ist Aufklärung?]]
 
-Eine Revolution, schreibt Kant, bringe „niemals wahre Reform der Denkungsart“ zustande. Becker erzählt 1969 ein Beispiel dazu, ohne den Satz zu zitieren: In der Sowjetunion waren die Besitzverhältnisse längst umgestürzt, und weiter herrschte ein „total autoritärer Unterrichtsstil“. In einem Punkt gehen die Texte auseinander. Unsere Kant-Note liest die Unmündigkeit vor allem als Frage des Willens, Adorno und Becker fragen nach den Verhältnissen, unter denen einer den Mut dazu gar nicht erst lernt.
+Eine Revolution, schreibt Kant, bringe „niemals wahre Reform der Denkungsart“ zustande. Becker erzählt 1969 ein Beispiel dazu, ohne den Satz zu zitieren: In der Sowjetunion waren die Besitzverhältnisse längst umgestürzt, und weiter herrschte ein „total autoritärer Unterrichtsstil“. Kant nennt Faulheit und Feigheit und gleich danach die Vormünder, die ihnen nachhelfen. Adorno und Becker setzen dort an und fragen nach den Verhältnissen, unter denen einer den Mut gar nicht erst lernt.
 
 ### → [[Erich Fromm — Psychoanalyse des Faschismus#Erziehung als Gegenkraft Rationale vs. irrationale Autorität|Erich Fromm — Psychoanalyse des Faschismus]]
 

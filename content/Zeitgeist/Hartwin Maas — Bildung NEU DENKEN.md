@@ -198,7 +198,7 @@ Fromms Unterscheidung trifft Maas' Kern: Das Haben-Modus (KI gibt mir Antworten,
 
 ### → [[Immanuel Kant — Was ist Aufklärung?]]
 
-"Sapere aude" — habe Mut, dich deines eigenen Verstandes zu bedienen. Maas beschreibt das genaue Gegenteil: Kognition wird delegiert, das eigene Urteil wird ersetzt. Kants Aufklärungsprogramm und Maas' Bildungsreform sind dieselbe Sache, 250 Jahre auseinander.
+„Habe ich ein Buch, das für mich Verstand hat, […] so brauche ich mich ja nicht selbst zu bemühen“, schrieb Kant 1784. Maas sieht heute die KI an dieser Stelle und den „sehr bequemen Weg“ dorthin. Die Verbindung ziehen wir.
 
 ### → [[Jonathan Haidt — Kann ein gespaltenes Amerika heilen]]
 

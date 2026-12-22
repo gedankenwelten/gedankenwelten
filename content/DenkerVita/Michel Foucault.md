@@ -122,7 +122,7 @@ Sein Spätwerk interessierte sich für liberale Gouvernementalität und wurde �
 
 ## Verbindungen zu anderen Denkern
 
-- [[Immanuel Kant — Was ist Aufklärung?]] — direkte Bezugsgröße: Foucaults gesamtes Spätwerk ist ein Dialog mit Kant über Aufklärung, Vernunft und Mündigkeit
+- [[Immanuel Kant — Was ist Aufklärung?]] — der Text, den Foucault 1984 in seinem Essay *Was ist Aufklärung?* neu liest: Aufklärung als Haltung gegenüber der eigenen Gegenwart
 - [[Hannah Arendt — Denken ohne Geländer]] — beide fordern unabhängiges Denken als politische Praxis; Arendt nach dem Zivilisationsbruch, Foucault gegen die innere Normalisierung
 - [[Walther Ziegler — Sartre in 60 Minuten]] — Sartre und Foucault: der bekannteste Konflikt der französischen Philosophie. Sartre wirft Foucault vor, Geschichte abzuschaffen; Foucault hält Sartres Humanismus für eine Illusion
 - [[Vipassana — Sankara]] — konzeptuelle Parallele: Sankara als konditionierte Reaktionsmuster, Foucaults Subjektivierung als Internalisierung von Normen — interne vs. externe Praxis der Befreiung

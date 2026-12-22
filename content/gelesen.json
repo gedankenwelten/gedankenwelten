@@ -25,8 +25,8 @@
   },
   {
    "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-   "leser": 63,
-   "aufrufe": 71
+   "leser": 64,
+   "aufrufe": 72
   },
   {
    "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -335,8 +335,8 @@
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 12,
-     "aufrufe": 15
+     "leser": 13,
+     "aufrufe": 16
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
@@ -430,6 +430,11 @@
     },
     {
      "pfad": "/DenkerVita/Martin-Oetting",
+     "leser": 3,
+     "aufrufe": 3
+    },
+    {
+     "pfad": "/Zeitgeist/Heiner-Flassbeck-Deutschlands-groesstes-Tabu",
      "leser": 3,
      "aufrufe": 3
     },
@@ -554,11 +559,6 @@
      "aufrufe": 2
     },
     {
-     "pfad": "/Zeitgeist/Heiner-Flassbeck-Deutschlands-groesstes-Tabu",
-     "leser": 2,
-     "aufrufe": 2
-    },
-    {
      "pfad": "/Zeitgeist/Isabella-Weber-Antifaschistische-Wirtschaftspolitik",
      "leser": 2,
      "aufrufe": 2
@@ -635,8 +635,8 @@
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 63,
-     "aufrufe": 71
+     "leser": 64,
+     "aufrufe": 72
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -920,8 +920,8 @@
    "pfade": [
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 1084,
-     "aufrufe": 1303
+     "leser": 1085,
+     "aufrufe": 1304
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1225,8 +1225,8 @@
    "pfade": [
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 1084,
-     "aufrufe": 1303
+     "leser": 1085,
+     "aufrufe": 1304
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1600,8 +1600,8 @@
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 11,
-     "aufrufe": 11
+     "leser": 12,
+     "aufrufe": 12
     },
     {
      "pfad": "/DenkerVita/Christian-Bauckhage",

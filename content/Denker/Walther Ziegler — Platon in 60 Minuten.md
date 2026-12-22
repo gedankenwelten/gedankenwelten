@@ -185,7 +185,7 @@ In der *Politeia* entwirft Platon die ideale Gesellschaft. Weder Erbmonarchie no
 - [[Walther Ziegler — Nietzsche in 60 Minuten]] — Nietzsche ist Platons schärfster Gegner: Er wirft Platon und Sokrates vor, das Dionysische aus der Philosophie verbannt zu haben
 
 - [[Platon — Das Höhlengleichnis]] — Die bestehende Note aus dem Primärtext; diese Vorlesung vertieft und erweitert sie durch Ideenlehre, Anamnesis und Politeia
-- [[Immanuel Kant — Was ist Aufklärung?]] — Kants *Sapere aude* ist die direkte Antwort auf Platons Höhle: Heraustreten aus selbstverschuldeter Unmündigkeit — dasselbe Bild, 2000 Jahre später. Kant hat die Pädagogik, Platon hat die Metaphysik geliefert
+- [[Immanuel Kant — Was ist Aufklärung?]] — Beide erzählen von einem Ausgang, der Vergleich ist unserer. Platons Gefangener wird entfesselt und hinaufgezogen. Bei Kant soll einer den Mut fassen, selbst zu gehen
 - [[Walther Ziegler — Kant in 60 Minuten]] — Platon als Kants Gegenmodell: Wo Kant Erkenntnis an die Sinne bindet („Gedanken ohne Inhalt sind leer"), verachtet Platon die Sinneswelt als Schattenwurf. Kants Synthese von Sinnlichkeit und Verstand ist die Antwort auf Platons einseitige Ideenlehre
 - [[Hannah Arendt — Die Banalität des Bösen]] — Eichmann ist der perfekte Höhlenbewohner: nie nach oben geschaut, zum Experten im Schatten-Deuten geworden. Arendts „Gedankenlosigkeit" ist Platons Weigerung, die Höhle zu verlassen
 - [[Rainer Mausfeld — Warum schweigen die Lämmer]] — Mausfeld analysiert, wie Herrschaft Zustimmung organisiert — exakt der Mechanismus der Höhle: die Gefangenen halten die Schatten für real *und* verteidigen sie gegen die Befreiten

@@ -141,6 +141,8 @@ Auch das kollektive Nein hat zwei Gesichter. Im März 1943 hielten Abgeordnete u
 
 Was heute vom Mitmachen abhält, ist auch eine Frage der Aufsicht. In Chicago senkten zwei Verschärfungen der Kontrolle, die ohne Skandal kamen, das gemeldete Fehlverhalten von Polizisten, ohne dass die Polizeiarbeit messbar litt ([Rivera & Ba 2023](https://doi.org/10.1162/rest_a_01377), quasi-experimentell). Ob Bodycams Gewalt senken, ist dagegen „substantially uncertain“ ([Lum u. a. 2020](https://doi.org/10.1002/cl2.1112), systematische Übersicht). Und wo Rechenschaft erst nach einem viralen Todesfall kommt, zieht sich die Polizei zurück, mit steigender Kriminalität als Preis ([Devi & Fryer 2020](https://doi.org/10.3386/w27324), Arbeitspapier).
 
+Das deutsche Recht macht den Widerspruch heute zur Dienstpflicht. Beamte haben Bedenken gegen eine rechtswidrige Anordnung vorzubringen; bestätigt sie auch der nächsthöhere Vorgesetzte, sind sie von der Verantwortung frei, außer sie verletzt die Menschenwürde oder ist erkennbar strafbar ([§ 36 Beamtenstatusgesetz](https://www.gesetze-im-internet.de/beamtstg/__36.html)). Wer Widerspruch als Teil seiner Aufgabe versteht, erhebt ihn auch eher: Das ergab eine Befragung von 653 Leitern der Innenrevision ([Miceli, Near & Schwenk 1991](https://doi.org/10.1177/001979399104500108), Selbstauskunft).
+
 **Die Stimmen**
 
 - **[[Hannah Arendt — Denken ohne Geländer#3. Persönliche Verantwortung in der Diktatur|Hannah Arendt]]:** Die Nichtteilnehmer hatten kein besseres Wertesystem, sie fragten, ob sie mit sich selbst leben könnten; die Grenze verlief quer durch Bildung und Klasse.
@@ -152,8 +154,9 @@ Was heute vom Mitmachen abhält, ist auch eine Frage der Aufsicht. In Chicago se
 - **[[Liya Yu — Dehumanisierung und Rehumanisierung#Rehumanisierung — die Strategien|Liya Yu]]:** Menschen in mehrere Kategorien statt in eine Schublade stecken, auch den Gegner als Denkenden sehen — Handarbeit gegen industriell erzeugte Entmenschlichung.
 - **[[Goetz Aly — Teufelspakt zwischen Volk und Fuehrung#Integration durch Mitschuld — Das Schattenspiel|Götz Aly]]:** Freundliche Nachbarn hielten Juden länger am Ort und damit in der Falle; die besten sagten: „Geht, so schnell ihr könnt.“
 
-<details><summary>Weitere Stimmen (10)</summary>
+<details><summary>Weitere Stimmen (11)</summary>
 
+- **[[Immanuel Kant — Was ist Aufklärung?#Gehorchen im Amt, widersprechen als Mensch|Immanuel Kant]]:** Gebieten Menschen etwas, das in sich böse ist, darf und soll man ihnen nicht gehorchen; einen Aufstand verbietet er trotzdem, auch gegen Tyrannen.
 - **[[Al Jazeera — Stephen Millers Krieg#Obama hat auch abgeschoben|Janet Napolitano]]:** Die Heimatschutzministerin mit den Abschieberekorden unter Obama setzte Prioritäten; erst ohne sie werde der Vollzug zur Jagd auf alle, und das Ministerium verstand sich bei allen Problemen als regelgebunden, so Naureen Shah.
 - **[[Alexander Thiele — Rechtspopulismus und der demokratische Verfassungsstaat#Wer verteidigen will, muss aufstehen|Jenny Günther]]:** Beamte halten die Grundordnung nur, solange sie sehen, dass die oben sie auch halten; sonst heißt das Signal „ihr steht allein“.
 - **[[Harald Welzer — Toetungsarbeit#Die Einwände im Saal|Harald Welzer]]:** Wenn Ideologie so wenig zählt, taugt Aufklärung über Ideologie wenig als Schutz — man müsse „anders darüber nachdenken, wie man eigentlich überhaupt solche Dinge verhindert“.
@@ -255,6 +258,7 @@ Vor Gericht wird aus dem Dabeisein eine Schuldfrage. Im Frankfurter Auschwitz-Pr
 | 22.12.2026 | [[Gerhard Wiese — Anklaeger im Auschwitz-Prozess#Was wurde aus der Einheitstheorie?\|Gerhard Wiese — Ankläger im Auschwitz-Prozess]] | Was weiß, wer nur dabei ist, als Rechtsfrage: Bauers Einheitstheorie, Widerspruch von Ormond und (bis 1966) Raabe, Zustimmung von Kaul, BGH 1969 (der Arzt als Gegenbeispiel), Demjanjuk 2011, Gröning 2016, Stutthof 2024 · neu Wiese |
 | 22.12.2026 | [[Denker/Dietrich Bonhoeffer — Theorie der Dummheit#Schützt Alleinsein vor Dummheit?\|Dietrich Bonhoeffer — Theorie der Dummheit]] | Was hält Menschen davon ab: Asch 1955 (ein Verbündeter senkt die Fehler auf ein Viertel), Bertlich 2025, Arendt 1952 über Einsamkeit und Verlassenheit |
 | 22.12.2026 | [[Denker/Norbert Elias — Lessons in Sociology#Wurde es wirklich friedlicher?\|Norbert Elias — Lessons in Sociology]] | Gehorsam, Gruppe oder Gelegenheit, von der Gesellschaft her: de Swaan 2001 (Gewalt in einem Abteil, gute Umgangsformen im anderen) |
+| 22.12.2026 | [[Denker/Immanuel Kant — Was ist Aufklärung?#Gehorchen im Amt, widersprechen als Mensch\|Immanuel Kant — Was ist Aufklärung?]] | Was hält Menschen davon ab, vom Amt her: Remonstration (§ 36 BeamtStG), Miceli u. a. 1991, Kants Grenze des Gehorsams, Eichmanns Kant (Sitzung 105) · neu Kant |
 
 ---
 

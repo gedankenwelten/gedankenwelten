@@ -173,14 +173,14 @@ Und:
 - Immanuel Kant: *Beantwortung der Frage: Was ist Aufklärung?* (1784) — Grundlagentext, auf den sich Foucault direkt bezieht
 - Michel Foucault: *Was ist Aufklärung?* (1984) — Foucaults direkter Antworttext auf Kant; im vierten Band seiner Schriften veröffentlicht
 - Michel Foucault: *Der Diskurs der Philosophie* (2024, posthum) — Foucaults Vorlesungen am Collège de France; entwickelt die Ontologie der Gegenwart weiter
-- Moses Mendelssohn: Aufklärungstext (erschienen in derselben Zeitschrift wie Kant, 1784) — Kant bezieht sich lobend darauf; einer der wenigen expliziten Berührungspunkte jüdischer Aufklärungsphilosophie mit dem öffentlichen Diskurs
+- Moses Mendelssohn: Aufklärungstext (erschienen in derselben Zeitschrift wie Kant, 1784) — Kant erwähnt ihn in einer Fußnote, gelesen hatte er ihn noch nicht; einer der wenigen expliziten Berührungspunkte jüdischer Aufklärungsphilosophie mit dem öffentlichen Diskurs
 - Platon: *Höhlengleichnis* (Politeia, ca. 375 v. Chr.) — von Foucault für die Angst-Dimension der Unfreiheit herangezogen
 
 ---
 
 ## Verbindungen
 
-- [[Immanuel Kant — Was ist Aufklärung?]] — Die direkte Quelle: Foucault liest Kant nicht als historischen Text, sondern als den Moment, in dem Philosophie sich selbst zur Gegenwart verhält. Die Foucault-Note ist eine Relektüre, die Kants "Sapere aude" von einem Imperativ zur Haltung umformt — und damit Kant radikalisiert, ohne ihn zu widerlegen.
+- [[Immanuel Kant — Was ist Aufklärung?]] — Der Text, den Foucault neu liest. Kant sprach schon von einem Zeitalter der Aufklärung, das noch kein aufgeklärtes sei. Foucault macht daraus eine Haltung, die jeden Tag neu eingenommen wird.
 - [[Hannah Arendt — Denken ohne Geländer]] — Foucaults "Angst vor dem Denken ohne Geländer" und Arendts titelgebender Begriff benennen dasselbe Phänomen aus zwei Richtungen: Arendt beschreibt die existenzielle Notwendigkeit dieses Zustands nach dem Zivilisationsbruch, Foucault diagnostiziert, warum Menschen ihn aktiv vermeiden.
 - [[Hannah Arendt — Die Banalität des Bösen]] — Das Eichmann-Paradox ist der historische Beweis für Foucaults Unmündigkeits-These: Eichmann hat Verstand, Gewissen und Urteilskraft an die Bürokratie delegiert — genau das, was Kant als selbstverschuldete Unmündigkeit beschreibt. Theorie und katastrophale Praxis.
 - [[Dietrich Bonhoeffer — Theorie der Dummheit]] — Mit Kant sucht Foucault die Unmündigkeit in Faulheit, Feigheit und Angst, Bonhoeffer im Eindruck der Macht. Foucault verlangt darum Mut, Bonhoeffer Befreiung.

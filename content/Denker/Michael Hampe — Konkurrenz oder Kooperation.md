@@ -482,6 +482,10 @@ Die Doppelnatur aus Kampf und Kooperation, auf die Macht gewendet: Die Fähigkei
 
 Was Deweys Student Ambedkar aus dem Begriff der Gewohnheit machte: Kaste als Geisteszustand und ein prüfendes Nachdenken, das erst in einer Krise entsteht. Hampes Satz vom Leidensdruck findet dort einen Verwandten, so unsere Einordnung.
 
+### → [[Immanuel Kant — Was ist Aufklärung?#Wen Kant meint, und wen nicht|Immanuel Kant — Was ist Aufklärung?]]
+
+Im Publikumsteil hält Hampe beides fest: Kants Aufforderung gelte noch, und über seine rassistischen Äußerungen sei er leider nicht hinausgewachsen. Die Note liest den Aufsatz am Wortlaut und fragt, wen Kant mitmeint.
+
 ---
 
 ## Weiterdenken

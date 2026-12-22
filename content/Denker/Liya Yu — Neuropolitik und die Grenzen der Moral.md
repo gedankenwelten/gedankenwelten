@@ -211,7 +211,7 @@ Mausfeld analysiert, wie Machtstrukturen unsere Wahrnehmung manipulieren; Yu zei
 
 ### → [[Immanuel Kant — Was ist Aufklärung?]]
 
-Yu stellt Kants rationalistisches Menschenbild direkt in Frage: Aufklärung durch Verstand allein reicht nicht, wenn die Mechanismen unter der Schädeldecke dem Verstand vorauseilen
+Yu nennt Kant neben Rousseau als Beispiel für die Hoffnung, Bildung und Selbsterkenntnis führten zu liberalen Werten. Sie zweifelt daran, weil Menschen schöne Dinge sagen und andere trotzdem entmenschlichen. Kant selbst sah allerdings den Mut fehlen, nicht den Verstand.
 
 ### → [[Denker/Mbembe — The Earthly Community]]
 

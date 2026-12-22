@@ -2,7 +2,7 @@
 title: "Wer macht die Meinung?"
 date: 2026-10-15
 erstellt: 2026-10-15
-aktualisiert: 2026-12-21
+aktualisiert: 2026-12-22
 description: "Lenkt jemand die öffentliche Meinung, oder lenkt die Routine? Sechs offene Fragen zu Redaktionen, Besitzern, Plattformen, Staaten und Unterhaltung, und dazu, wann Misstrauen gegen Medien wach hält und wann es blind macht."
 raetsel: "Das Band läuft aus der Presse in tausend Hände. Wo fängt der Satz an?"
 panorama-art: wachsend
@@ -188,6 +188,8 @@ Dass sich jemand von den Medien benachteiligt fühlt, beweist allein noch nichts
 
 Wo der Zweifel zur Gewohnheit wird, trifft er auch das Wahre. Eine Meta-Analyse über fast 200.000 Menschen in 40 Ländern findet, dass Menschen wahre und falsche Nachrichten recht gut unterscheiden und eher zu viel zweifeln als zu wenig ([Pfänder & Altay 2025](https://doi.org/10.1038/s41562-024-02086-1), Meta-Analyse). Allgemeine Warnungen vor Irreführung senken auch den Glauben an wahre Schlagzeilen ([Clayton u. a. 2020](https://doi.org/10.1007/s11109-019-09533-0), vorregistriertes Experiment). Wer zugleich lernt, woran man Verlässliches erkennt, unterscheidet ebenso gut und vertraut den traditionellen Medien wieder mehr ([Altay, De Angelis & Hoes 2024](https://doi.org/10.1038/s44271-024-00121-5), vorregistriertes Experiment). Ganz einheitlich ist das Bild nicht: Eine andere Meta-Analyse findet, dass die „Impfung“ gegen Manipulation echte Information sogar etwas glaubwürdiger macht ([Lu u. a. 2023](https://doi.org/10.2196/49255), Meta-Analyse).
 
+Der Rat, selbst nachzusehen, hilft dagegen nur bedingt. In fünf Experimenten in den USA hielten Menschen falsche Meldungen etwas häufiger für wahr, wenn sie danach gesucht hatten, vor allem, wo die Suche schlechte Seiten zeigte ([Aslett u. a. 2024](https://doi.org/10.1038/s41586-023-06883-y), Experimente, kleiner Effekt). In Deutschland machte eine kurze Anleitung zum Prüfen die Menschen ein wenig treffsicherer, nach zwei Wochen war der Vorsprung nicht mehr nachweisbar ([Oswald u. a. 2026](https://doi.org/10.1177/09567976261453813), repräsentativ, kontrolliert).
+
 Wie aus einem Befund eine Waffe wird, lässt sich an Krügers Dissertation verfolgen. Sie sprach vorsichtig von „Kontaktpotenzialen“, ihr Titel von *Meinungsmacht*; die Satire machte daraus eine Tafel voller Linien, deren Kernbotschaft der Bundesgerichtshof für wahr hielt, obwohl nicht jede Linie belegt war, und Ulfkottes *Gekaufte Journalisten* berief sich auf sie, als habe sie Käuflichkeit belegt ([[Uwe Krueger — Netzwerke der Meinungsmacht#Wie aus einer Studie ein Beweis wird|Nachbesprechung Krüger]]). Dass die Zuspitzung oft an der Quelle beginnt, kennt man aus der Wissenschaftskommunikation: Übertreibungen in Gesundheitsnachrichten standen häufig schon in der Pressemitteilung der Universität ([Sumner et al. 2014](https://doi.org/10.1136/bmj.g7015)).
 
 **Die Stimmen**
@@ -201,8 +203,9 @@ Wie aus einem Befund eine Waffe wird, lässt sich an Krügers Dissertation verfo
 - **[[Topfvollgold — BILD und NIUS: Wie erfundene Geschichten Hass schüren#Keine Korrektur — und politische Konsequenzen|Topfvollgold zu BILD und NIUS]]:** BILD korrigiert nach über einer Woche, und die Korrektur geht nicht viral; bei NIUS fand Schönauer bis zum Video keine.
 - **[[Poerksen und Goepel — Debatte neu denken#Medienbildung und öffentlich-rechtlicher Rundfunk|Bernhard Pörksen]]:** Engagierte Objektivität statt Beliebigkeit, und Medienbildung nach finnischem Vorbild.
 
-<details><summary>Weitere Stimmen (5)</summary>
+<details><summary>Weitere Stimmen (6)</summary>
 
+- **[[Immanuel Kant — Was ist Aufklärung?#Selbst denken, und sich dabei verlaufen|Immanuel Kant]]:** Selbst denken heißt, den Grund, aus dem man etwas glaubt, zur allgemeinen Regel machen zu können; dass es Rom gibt, darf auch wissen, wer nie dort war.
 - **[[Paul Ricoeur — Die zweite Naivitaet#4. Die zweite Naivität — Verdacht und Vertrauen|Paul Ricœur]]:** Die Meister des Verdachts, Marx, Nietzsche und Freud, sind unumgänglich, aber nicht genug; nach ihnen kommt eine zweite Naivität, ein Zuhören, das weiß, was es weiß, und sich trotzdem ansprechen lässt.
 - **[[Uwe Krueger — Mainstream und kritische Journalistik#Sachverhalt oder Deutung was die Kritik von 2014 über 2022 sagt|Uwe Krüger, neun Jahre später]]:** Seine Kritik an den Deutungen von 2014 hat Rückhalt bekommen, seine Sätze über Odessa und die Maidan-Schützen haben die Gerichte nur zum Teil bestätigt; wer daraus 2022 an den Tatsachen zweifelt, hat die Ebene gewechselt.
 - **[[Dobusch und Zaboura — Ganz normale Medien und Faschismus#Der strukturelle Teufelskreis|Leonhard Dobusch und Nadia Zaboura]]:** Rechtsextreme Medien nennen Qualitätsjournalisten „Aktivisten“, und die Angst davor führt zu noch mehr Bewertungsverweigerung.
@@ -253,6 +256,7 @@ Politisch aber formt Unterhaltung. In italienischen Gemeinden, die Berlusconis M
 | 13.12.2026 | [[Paul Ricoeur — Die zweite Naivitaet#Nachbesprechung|Paul Ricœur — Die zweite Naivität]] | Wann wird der Verdacht blind? (Sedgwick 2003, Latour 2004, Felski 2015, Pfänder & Altay 2025, Clayton u. a. 2020, Hoes u. a. 2024, Lyons u. a. 2024, Guess u. a. 2020, Lu u. a. 2023, Altay u. a. 2024) → *Wann wird Misstrauen blind?* |
 | 17.12.2026 | [[Frauke Brosius-Gersdorf und Michel Friedman — Respekt#Nachbesprechung\|Brosius-Gersdorf und Friedman — Respekt]] | Wer schützt die, die im Netz angegriffen werden? Vielfalt im Feed oder weniger Feindseligkeit (Bail u. a. 2018, Piccardi u. a. 2025) → *Wem gehört die Öffentlichkeit?* · RIAS 2026, Drucksache 21/9650, NetzDG-Forschung in der Note |
 | 21.12.2026 | [[Zeitgeist/Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen#Nachbesprechung\|Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen?]] | Kann eine Zeitung eine Wahl drehen? (Ladd & Lenz 2009, Foos & Bischof 2022, Couttenier u. a. 2024, Burscher u. a. 2015, Schneider-Strawczynski & Valette 2024, Stier u. a. 2023/2025, Hinz u. a. 2023; Umfragen Sachsen-Anhalt) → *Was macht die Schlagseite mit dem Leser?* |
+| 22.12.2026 | [[Denker/Immanuel Kant — Was ist Aufklärung?#Selbst denken, und sich dabei verlaufen\|Immanuel Kant — Was ist Aufklärung?]] | Wann wird Misstrauen blind: Kants Probe fürs Selbstdenken (1786), Aslett u. a. 2024 (Suchen kann den Glauben an Falsches stärken), Oswald u. a. 2026 (Prüfen lässt sich üben, verblasst aber) · neu Kant |
 
 ---
 

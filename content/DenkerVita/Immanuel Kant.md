@@ -136,7 +136,7 @@ Kant hat eine Ethik begründet, die für alle Menschen gelten soll. Im selben We
 
 - [[DenkerVita/Georg Wilhelm Friedrich Hegel]] — Baut auf Kants Erkenntnistheorie auf, radikalisiert sie aber dialektisch: Wo Kant Grenzen setzt (Ding an sich), sieht Hegel Bewegung
 - [[DenkerVita/Arthur Schopenhauer]] — Übernimmt das „Ding an sich", benennt es als blinden Willen zum Leben. Anti-Hegelianer, aber Kant-Nachfolger
-- [[DenkerVita/Theodor W. Adorno]] — Radikalisiert Kants Aufklärungsprogramm in der *Dialektik der Aufklärung*: Vernunft wird selbst zum Herrschaftsinstrument
+- [[DenkerVita/Theodor W. Adorno]] — fragt mit Horkheimer in der *Dialektik der Aufklärung*, wie aus dem Programm der Befreiung Herrschaft werden konnte; an der Aufklärung halten beide fest
 - [[DenkerVita/Michel Foucault]] — liest Kants Aufklärungsaufsatz neu: Aufklärung als Haltung
 - [[DenkerVita/Erich Fromm]] — nennt es den „kategorischen Imperativ der Industriegesellschaft“, dass man machen müsse, was technisch möglich ist: Kants Formel als dunkles Echo. Dass Fromms Haben-Modus kantisches Handeln verhindert, ist unsere Lesart
 - [[DenkerVita/Niklas Luhmann]] — befragt den Optimismus der Aufklärung auf seine Bedingungen hin, eine „Abklärung der Aufklärung“

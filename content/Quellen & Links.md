@@ -3660,6 +3660,7 @@ tags:
 | | |
 |---|---|
 | **Vortrag / Video** | [Fake News, Experten, Zweifel: Kant hatte recht – scobel](https://www.youtube.com/watch?v=8zMbaYpyZHk) |
+| **Primärtext** | [Akademie-Ausgabe VIII 35–42](https://korpora.org/kant/aa08/035.html) · [Erstdruck, *Berlinische Monatsschrift*, Dezember 1784](https://de.wikisource.org/wiki/Beantwortung_der_Frage:_Was_ist_Aufkl%C3%A4rung%3F) |
 | **Notiz** | [[Immanuel Kant — Was ist Aufklärung?]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Scobel_Kant_Aufklaerung_Transkript.txt` |
 

@@ -206,7 +206,7 @@ Dieselbe Sündenfall-Erzählung, nur anthropologisch statt ökonomisch. Van Scha
 
 ### → [[Immanuel Kant — Was ist Aufklärung?]]
 
-Karatani ist der direkteste zeitgenössische Erbe von Kants politischer Philosophie — speziell des *Ewigen Friedens*. Wo Kant die Weltrepublik als regulative Idee formuliert, macht Karatani daraus das Fundament seiner Theorie des Mode D. Beide denken gegen Hegel: Nicht die bestehende Staatlichkeit ist das Ende der Geschichte, sondern ein Horizont jenseits davon.
+Karatani stellt sich mit Kant gegen Hegel, der dessen Friedensidee verhöhnte. *Zum ewigen Frieden* liest er als regulative Idee, und seinen Modus D versteht er ebenso: ein Horizont, der wirkt, auch wenn er nie erreicht wird. Im Aufklärungsaufsatz klingt das Thema erst an, mit dem Wort von der „Weltbürgergesellschaft“ (AA VIII 37).
 
 ### → [[Erich Fromm — Haben oder Sein]]
 
