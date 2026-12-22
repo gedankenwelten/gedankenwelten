@@ -16,7 +16,7 @@ status: offen
 konfidenz: 45%
 review-takt: 21-tage
 eroeffnet: 2026-10-28
-aktualisiert: 2026-12-03
+aktualisiert: 2026-12-22
 description: "1938 hieß es in Prag „über uns ohne uns“. Diese Spur prüft an den Verhandlungen über die Ukraine, Venezuela und Taiwan, ob die Großen wieder den Rahmen ziehen, bevor die Betroffenen am Tisch sitzen."
 raetsel: "Alle Stühle waren besetzt. Das Land wartete im Flur und hörte durch die Tür."
 ---
@@ -36,34 +36,99 @@ raetsel: "Alle Stühle waren besetzt. Das Land wartete im Flur und hörte durch 
 > [!abstract] Worum es geht
 > Am 30. September 1938 wurde in München die Tschechoslowakei zerteilt, ohne dass ein Tscheche mit am Tisch saß. In Prag kam damals die Losung *„O nás bez nás“* auf, über uns ohne uns. Seit 2025 sind Treffen wieder häufiger geworden, auf denen Großmächte über ein drittes Land sprechen, das nicht eingeladen ist: Riad, Alaska, Miami. Zugleich sitzt die Ukraine seit Januar 2026 wieder mit am Tisch, und Grönland hat sein Abkommen mit den USA selbst unterschrieben. Diese **Spur** verfolgt, welche der beiden Bewegungen sich durchsetzt — mit vorab festgelegten Bedingungen, wann die These fällt. Sie ist die Zeitachse zum Panorama [[Panorama/Geopolitik|Geopolitik]].
 
+*Stand 22.12.2026 · unsere Einschätzung: 45 %, unverändert seit der Eröffnung am 28.10. · Was wir vermuten und woran wir
+merken, ob wir falsch liegen, steht [[#Die These|unter dem Verlauf]].*
+
 ---
 
-## Die These
-
-> **Stand (Konfidenz 45 %, Eröffnung 28.10.2026):** In den großen Konflikten dieser Jahre ziehen die Großmächte den Rahmen wieder untereinander. Die Betroffenen sitzen inzwischen oft am Tisch, aber sie verhandeln über ein Gerüst, das andere vorher gesetzt haben, und ihr Platz hängt davon ab, ob sie den Großen gerade nützen.
-
-Die These behauptet keine Verschwörung und keinen Plan. Sie behauptet ein Muster, das sich an Dokumenten und Daten zeigen muss: an der Frage, *wer einen Rahmen zuerst festlegt*. Ein Treffen ohne die Betroffenen allein zählt nicht. Vermittler sprechen mit jeder Seite einzeln, das ist ihr Handwerk und kein Ausschluss. Gezählt wird, wenn ein Ergebnis zwischen den Großen feststeht und dem betroffenen Land danach zur Annahme vorgelegt wird.
-
-> [!question] Weitergedacht
-> Wenn ein Land am Tisch sitzt, aber über einen Plan verhandelt, den zwei andere geschrieben haben — *sitzt es dann am Tisch, oder liegt es nur näher daran?*
-
-## Falsifikation
-
-*Vorab registriert am 28.10.2026 — nicht aufweichen.*
-
-Drei Prüffälle, Stichtag **30.09.2027**.
-
-| Prüffall | Gestärkt, wenn | Geschwächt, wenn |
-|---|---|---|
-| **Ukraine** | ein Waffenstillstands- oder Friedensrahmen zuerst zwischen Washington und Moskau feststeht (gemeinsames Papier, Gipfel Trump–Putin mit Ergebnis ohne Selenskyj), dem Kyjiw danach beitreten soll · oder die USA Waffen, Aufklärung oder Sanktionen ausdrücklich an die Annahme eines solchen Rahmens knüpfen | ein Ergebnis in dreiseitigen Runden entsteht und die Unterschrift der Ukraine trägt, ohne dass ihm ein bilaterales US-russisches Dokument vorausging |
-| **Venezuela** | Termin oder Regeln der versprochenen Wahl in Washington verkündet werden, bevor Caracas sie verkündet, oder US-Bedingungen festlegen, wer antreten darf | Venezuela legt Termin und Regeln selbst fest und wählt bis zum Stichtag, ohne dass Washington Kandidaten ausschließt |
-| **Taiwan** | eine US-chinesische Erklärung Taiwans Status berührt, ohne dass Taipeh beteiligt war, etwa wenn Washington seine Formel von „does not support“ zu „opposes“ Taiwans Unabhängigkeit verschiebt | bis zum Stichtag keine solche Erklärung, und Washington bestätigt öffentlich, über Taiwan nicht ohne Taiwan zu verhandeln |
-
-**Bestätigt**, wenn bis zum Stichtag in **zwei der drei** Prüffälle die linke Spalte eintritt. **Widerlegt**, wenn in zwei der drei die rechte Spalte eintritt. **Kalt**, wenn bis zum Stichtag in keinem Fall eine Entscheidung fällt.
-
-Neue Fälle (Sudan, Armenien, Gaza …) werden im Verlauf beobachtet, zählen aber nicht für die Auflösung — sonst wächst die Spur, bis sie nichts mehr prüft.
-
 ## Verlauf
+
+### 2026-12-22 — Eine Feiertagsruhe über zwei Telefonate, eine Frist aus Washington (Konfidenz 45 % → 45 %)
+
+**Befund:** *Was angekündigt war.* Eine Videokonferenz der fünf Europäer mit Moskau haben wir nicht gefunden, eine neue
+Dreierrunde auch nicht. Auf die Frage danach sagte Russlands Vizeaußenminister Rjabkow am 21.12.: *„Not yet“*
+([TASS, 21.12.](https://tass.com/politics/2238751)). Am 04.12. berieten Europäer, Ukrainer, EU und NATO per Video mit den
+US-Gesandten Witkoff und Kushner, ohne Russland. Die Bundesregierung führte die USA zuerst unter den Unterzeichnern der
+Erklärung und strich sie dann ([TASS, 05.12.](https://tass.com/world/2230037)). In der Erklärung steht, Gesandte der
+Ukraine, Russlands, der USA und Europas sollten so bald wie möglich miteinander sprechen
+([TASS, 04.12.](https://tass.com/world/2229989)). Kremlsprecher Peskow nannte ein solches Format *„absolut
+sinnlos“*, solange Europas Führung denke wie Macron und Burnham; er berief sich auf die angebliche Mitschrift
+eines Telefonats der beiden, deren Echtheit bestritten wird ([taz](https://taz.de/-Nachrichten-im-Ukrainekrieg-/!6236414/)).
+Putin nannte auf seiner Jahrespressekonferenz am 10.12. kein Datum für ein Kriegsende und lud Selenskyj nach Moskau ein,
+was dieser immer abgelehnt hat
+([France 24, 10.12.](https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference)).
+
+*Ukraine, die Feiertagsruhe.* Am 11.12. telefonierte Trump erst mit Putin, danach mit Selenskyj
+([Kyiv Independent](https://kyivindependent.com/ukraine-war-latest-russia-confirms-ceasefire-for-christmas-new-year-holidays/)).
+Putins Berater Uschakow sagte, Moskau habe eine Waffenruhe zu Neujahr und zum orthodoxen Weihnachtsfest vorgeschlagen,
+und Trump *„supported our proposal at once“* ([TASS](https://tass.com/politics/2233929)). Selenskyj stellte es so dar: Der
+amerikanische Präsident habe eine Waffenruhe vorgeschlagen, und die Ukraine unterstütze sie
+([tagesschau](https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html)). Er habe auch über den 24. bis
+26.12. gesprochen; das russische Verteidigungsministerium nahm den 25.12. in seinen Befehl auf
+([Ukrainska Pravda, 14.12.](https://www.pravda.com.ua/eng/news/2026/12/14/8067689/)). Dieselbe Zeitung gibt die Financial
+Times wieder: Trump habe Selenskyj in dem Gespräch gedrängt, nach Moskau zu fahren, und erklärt, mit weiteren
+Patriot-Raketen solle Kyjiw nicht rechnen. Das Original haben wir nicht gelesen.
+
+*Ukraine, die Vorschläge.* Mitte Dezember trafen sich in Belarus Vertreter Russlands, der Ukraine und der USA zu einem
+Gefangenenaustausch ([TASS](https://tass.com/politics/2236433)). Dort legten Witkoff und Kushner neue
+Vorschläge direkt dem ukrainischen Team vor ([Censor.net, 17.12.](https://censor.net/en/news/4039269/us-presented-ukraine-with-new-proposals-for-peace-with-russia-during-meeting-in-belarus-foreign)).
+Peskow sagte am 18.12., mit Russland seien sie nicht abgestimmt ([Kommersant](https://www.kommersant.ru/doc/9202713)).
+Was darin steht, ist nicht öffentlich. Zu den amerikanischen Sicherheitsgarantien sagte Kushner, Washington könne darüber
+nicht *„in a vacuum“* entscheiden, die Teile müssten *„in parallel“* entstehen
+([Politico](https://www.politico.eu/article/europe-eu-donald-trump-russia-vladimir-putin-rewrite-security-order/)). Nach
+einem Bericht des Wall Street Journal, den wir nur bei t-online gelesen haben, schlug er Putin schon am 05.09. vor, die
+europäische Sicherheitsordnung zwischen Washington und Moskau neu zu verhandeln
+([t-online](https://t-online.de/nachrichten/ausland/internationale-politik/id_101586542/ukraine-krieg-jared-kushner-verhandelt-mit-putin-ueber-europas-sicherheit.html)).
+
+*Venezuela.* US-Außenminister Rubio nannte am 09.12. eine Abfolge: erst ein neues Oberstes Gericht und ein neuer
+Wahlrat, dann werde das Präsidentenamt für vakant erklärt, *„which would trigger a six-month period for an election, on a
+date selected by the institutions in Venezuela, not imposed by an outside power“*. Das sei *„our expectation“*, und *„that’s what we’re
+pushing on“*
+([State Department](https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-remarks-to-the-press-26)).
+Venezuelas Verfassung verlangt nach einer Vakanz eine Wahl binnen 30 Tagen
+([La Nación, 17.12.](https://www.lanacion.com.ar/estados-unidos/washington/marco-rubio-sobre-las-elecciones-en-venezuela-nuestra-expectativa-es-que-delcy-declare-la-vacancia-nid17122026/)).
+Interimspräsidentin Delcy Rodríguez sagte der New York Times, zuerst müsse sich die Wirtschaft erholen
+([Diario Las Américas nach EFE](https://www.diariolasamericas.com/america-latina/delcy-rodriguez-evita-fijar-fecha-elecciones-y-prioriza-la-recuperacion-economica-venezuela-n5406399)).
+Einen Termin gibt es nicht. Offen ist auch, wer antreten darf; über die Regeln zum Ausschluss von Ämtern wird noch
+verhandelt, obwohl Caracas die Aufhebung des Gesetzes im November angekündigt hatte ([El Diario, 21.12.](https://eldiario.com/2026/12/21/oea-elecciones-en-venezuela/)).
+
+*Taiwan.* Pekings Außenministerium meldete aus einem Abendessen am 15.12., Trump unterstütze die Gedanken und das Handeln
+des taiwanischen Staatschefs nicht ([Außenministerium, chinesisch](https://www.mfa.gov.cn/zyxw/202612/t20261216_12080788.shtml)). Ein
+Beamter des State Department nannte das am 18.12. *„an inaccurate quote“*, die amerikanische Taiwanpolitik habe sich
+nicht geändert. Ein Waffenpaket über 14 Milliarden Dollar liegt nach dem Guardian auf Eis
+([Guardian, 18.12.](https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate)).
+Taipehs Festlandrat sprach von *„a distortion or an overinterpretation“*
+([Focus Taiwan, 17.12.](https://focustaiwan.tw/politics/202612170023)).
+
+**Deutung:** Keine der Bedingungen ist erfüllt. Am nächsten kommt ihr Venezuela. Die Abfolge und die sechs Monate stammen
+aus Washington, und Caracas hat dazu nichts beschlossen. Rubio nennt es eine Erwartung, auf die Washington drängt, und überlässt den Termin ausdrücklich den venezolanischen Institutionen. Ob eine geäußerte Erwartung schon eine
+verkündete Regel ist, kann man so oder so lesen. Wir entscheiden den Zweifel gegen unsere These und führen die Bedingung
+als berührt. Bei der Ukraine hätte die Feiertagsruhe, wenn Uschakows Darstellung stimmt, die Reihenfolge, die wir
+vermuten: Moskau und Washington einig, danach Kyjiw gefragt. Sie ist aber eine Feuerpause von wenigen
+Tagen und kein Friedensrahmen. Die Vorschläge von Belarus liefen, soweit bekannt, umgekehrt und gingen zuerst
+an Kyjiw. Kushners Vorstoß vom September und die Drohung mit den Patriot-Raketen kämen der Bedingung nahe. Beides kennen
+wir nur aus Berichten über Berichte, darum zählt es hier nicht. Bei Taiwan
+hat Washington der chinesischen Fassung diesmal öffentlich widersprochen, das hatte nach Shenzhen gefehlt. Für die These
+braucht es zwei von drei Fällen. Venezuela ist wahrscheinlicher geworden, ein zweiter Fall nicht. Darum bleibt die
+Konfidenz bei 45 %.
+
+**Gegenbeobachtung (Pflicht):** **(1)** Wer Rubios Satz streng liest, kann die Bedingung für erfüllt halten: Eine Frist für
+die Wahl wurde in Washington genannt, bevor Caracas eine nannte. Dass wir es anders sehen, ist ein Urteil. **(2)** Wer ihn
+milde liest, sieht einen Außenminister, der den fremden Druck selbst begrenzt. **(3)** Den Vorschlag zur Feiertagsruhe
+schreibt Moskau sich selbst zu, Selenskyj schreibt ihn Trump zu. Der 24. bis 26.12. kam im Gespräch mit Kyjiw zur Sprache,
+bevor Moskau den 25.12. aufnahm. Wer den Rahmen zuerst setzte, hängt hier daran, wem man glaubt. **(4)** Moskau hat ein Interesse daran, Vorschläge als „nicht abgestimmt“
+darzustellen. **(5)** Vieles stammt aus Staatsagenturen oder aus Berichten über Berichte und ist so gekennzeichnet.
+
+*Neben den drei Fällen, ohne Wirkung auf die Auflösung:* Die Vereinigten Arabischen Emirate verließen am 02.12. die
+Vierergruppe der Vermittler im Sudankrieg; Khartum begrüßte das und verlangt ein Ende der Einmischung
+([Al Jazeera, 03.12.](https://www.aljazeera.com/news/2026/12/3/sudan-welcomes-uaes-quad-exit-calls-for-end-to-interference-in-affairs)).
+Armeechef Burhan sagt, er sei nicht gegen Frieden oder eine humanitäre Waffenruhe: *„but we do not want any party to
+impose a truce on us that could have adverse consequences“*
+([Radio Tamazuj](https://www.radiotamazuj.org/en/news/article/sudans-burhan-rejects-truce-he-says-rsf-could-exploit)). Er
+spricht für eine Kriegspartei. „Nicht ohne uns“ kann auch die Formel sein, mit der eine Kriegspartei eine Waffenruhe ablehnt.
+
+**Nächste Station:** ob die Feiertagsruhe hält und was danach kommt; ob Caracas eine Vakanz erklärt und mit welcher Frist;
+der Inhalt der Vorschläge von Belarus.
 
 ### 2026-12-03 — „Erst mit dem russischen Team, dann vielleicht multilateral“ (Konfidenz 45 % → 45 %)
 
@@ -233,6 +298,54 @@ In **Venezuela** nahm eine US-Razzia am 03.01.2026 Präsident Maduro fest; Inter
 
 **Gegenbeobachtung (Pflicht):** **(1)** Vermittlung sieht von außen immer wie Ausschluss aus. Witkoff, der nach Oslo allein zu Putin fliegt, macht, was jeder Vermittler macht; die Ukraine hat ihn ausdrücklich darum gebeten. **(2)** Der 28-Punkte-Plan wurde nicht angenommen. Er ist ein Beleg dafür, dass über die Ukraine ohne sie geschrieben wurde, und zugleich dafür, dass das nicht gereicht hat. **(3)** Grönland ist der stärkste Gegenbefund: Die Drohung war maximal, das Ergebnis trägt drei Unterschriften und bekennt sich zur Souveränität der Insel. **(4)** Seit 1945 werden ganze Staaten kaum noch erobert ([Fazal 2004](https://doi.org/10.1017/s0020818304582048)); der lange Trend läuft gegen die These, und eine Spur von wenigen Monaten sieht ihn leicht nicht.
 
+## Die These
+
+> **Was wir vermuten** (unsere Einschätzung: 45 %, zuletzt geprüft 22.12.2026): In den großen Konflikten dieser Jahre ziehen die Großmächte den Rahmen
+> wieder untereinander. Die Betroffenen sitzen inzwischen oft am Tisch, aber sie verhandeln über ein Gerüst, das andere
+> vorher gesetzt haben, und ihr Platz hängt davon ab, ob sie den Großen gerade nützen.
+>
+> **Was wir daraus erwarten:** In mindestens zwei der drei Fälle Ukraine, Venezuela und Taiwan tritt bis zum
+> 30.09.2027 ein, was der nächste Abschnitt als Zeichen für unsere Vermutung nennt.
+
+Die These behauptet keine Verschwörung und keinen Plan. Sie behauptet ein Muster, das sich an Dokumenten und Daten zeigen muss: an der Frage, *wer einen Rahmen zuerst festlegt*. Ein Treffen ohne die Betroffenen allein zählt nicht. Vermittler sprechen mit jeder Seite einzeln, das ist ihr Handwerk und kein Ausschluss. Gezählt wird, wenn ein Ergebnis zwischen den Großen feststeht und dem betroffenen Land danach zur Annahme vorgelegt wird.
+
+> [!question] Weitergedacht
+> Wenn ein Land am Tisch sitzt, aber über einen Plan verhandelt, den zwei andere geschrieben haben — *sitzt es dann am Tisch, oder liegt es nur näher daran?*
+
+## Woran wir merken, ob wir falsch liegen
+
+*Am 28.10.2026 festgelegt, bevor wir wussten, wie es ausgeht. Diese Maßstäbe ändern wir nicht nachträglich, und wir
+weichen sie nicht auf. Stichtag ist
+der **30.09.2027**.*
+
+**Ukraine.** Für unsere Vermutung spräche, wenn ein Waffenstillstands- oder Friedensrahmen zuerst zwischen Washington und
+Moskau feststeht (ein gemeinsames Papier oder ein Gipfel von Trump und Putin mit Ergebnis ohne Selenskyj) und Kyjiw ihm
+danach beitreten soll. Ebenso, wenn die USA Waffen, Aufklärung oder Sanktionen ausdrücklich an die Annahme eines solchen
+Rahmens knüpfen. Dagegen spräche, wenn ein Ergebnis in dreiseitigen Runden entsteht und die Unterschrift der Ukraine
+trägt, ohne dass ihm ein bilaterales US-russisches Dokument vorausging.
+
+**Venezuela.** Für unsere Vermutung spräche, wenn Termin oder Regeln der versprochenen Wahl in Washington verkündet werden,
+bevor Caracas sie verkündet, oder wenn US-Bedingungen festlegen, wer antreten darf. Dagegen spräche, wenn Venezuela Termin
+und Regeln selbst festlegt und bis zum Stichtag wählt, ohne dass Washington Kandidaten ausschließt.
+
+**Taiwan.** Für unsere Vermutung spräche, wenn eine US-chinesische Erklärung Taiwans Status berührt, ohne dass Taipeh
+beteiligt war, etwa wenn Washington seine Formel von „does not support“ (unterstützt nicht) zu „opposes“ (lehnt ab)
+Taiwans Unabhängigkeit verschiebt. Dagegen spräche, wenn es bis zum Stichtag keine solche Erklärung gibt und Washington
+öffentlich bestätigt, über Taiwan nicht ohne Taiwan zu verhandeln.
+
+**Wir lägen richtig**, wenn bis zum Stichtag in zwei der drei Fälle eintritt, was für unsere Vermutung spräche.
+**Wir lägen falsch**, wenn in zwei der drei eintritt, was dagegen spräche.
+**Die Frage erledigt sich**, wenn bis zum Stichtag in keinem der drei Fälle eine Entscheidung fällt. Dann setzen wir die
+Spur auf „kalt“.
+
+Neue Fälle (Sudan, Armenien, Gaza …) werden im Verlauf beobachtet, zählen aber nicht für die Auflösung, sonst wächst die
+Spur, bis sie nichts mehr prüft. *Bis zum 22.12.2026 standen diese Maßstäbe in einer Tabelle. Ältere Einträge nennen
+darum „linke Spalte“, was für unsere Vermutung spräche, und „rechte Spalte“, was dagegen spräche.*
+
+**Worauf wir bis dahin schauen:** auf ein gemeinsames Papier von Washington und Moskau oder ein Dokument mit ukrainischer
+Unterschrift; auf Termin und Regeln der Wahl in Venezuela, wer sie zuerst verkündet und wer antreten darf; auf den Wortlaut
+amerikanisch-chinesischer Erklärungen zu Taiwan.
+
 ## Gleichmut-Spiegel
 
 *28.10.2026:* Die Spur ist aus einer Frage entstanden, die bei den Spielern anfing: Wollen die USA und Russland Europa zerschlagen? Das Interesse, die Großen im Unrecht zu sehen, sitzt also schon im Anfang. Dazu kommt die Versuchung des Panoramas, zu dem sie gehört: Seine Wurzel ist der Satz von Melos, und jede Spur möchte ihre Wurzel bestätigt sehen. Darum zählt hier nur, was in Dokumenten steht, nicht wer mit wem in einem Raum saß. Und ein dritter Bias: Diese Spur schaut fast nur auf Washington. Ein russisch-chinesisches Gespräch über Zentralasien, ein Golfstaat, der im Sudan einen Krieg finanziert, fallen durch ihr Raster. Wer das Prinzip prüfen will, muss beim nächsten Tiefen-Sweep auch dort hinsehen.
@@ -247,6 +360,12 @@ Eintrag, nicht nur das Passende. Zur eigenen Lücke: Auch dieser Sweep hat wiede
 Absicht und kein Papier, und genau das unterscheidet die Bedingung. Die Gegenrichtung liegt in Venezuela: Dass Caracas
 ein Gesetz selbst aufhebt, passt schlecht ins Bild, und die Versuchung ist, es über die Herkunft der Gesprächspartner
 kleinzurechnen. Beides steht darum im Eintrag. Und wieder hat dieser Sweep fast nur nach Washington geschaut.
+
+*22.12.2026:* Zwei Funde rasteten sofort ein, Rubios sechs Monate und die Reihenfolge der Telefonate. Bei beiden lag etwas daneben, das dagegen spricht: Rubios „not imposed by an
+outside power“ und die Weihnachtstage, über die Selenskyj mit Trump sprach. Es steht darum im Befund. Venezuela führen wir
+als „berührt“, und das kann auch Bequemlichkeit sein, weil es die Entscheidung aufschiebt. Die strenge Lesart steht deshalb an
+erster Stelle der Gegenbeobachtung. Zur eigenen Lücke: Diesmal
+haben wir in den Sudan geschaut, und dort passt „über uns ohne uns“ nicht zum schwachen Land, sondern zu einem General.
 
 ## Stimmenspektrum
 
@@ -275,6 +394,18 @@ um Caracas, Taipeh und Moskau ergänzt (unten).*
 | Große Macht mit Einsatz | Kushner (USA), 01.12.2026, über TASS | detailliert mit dem russischen Team, multilateral „if we can come up with the right construct“ |
 | Große Macht mit Einsatz | Peskow (Kreml), 01.12.2026 | Europa hat noch keinen Unterhändler benannt |
 | Globaler Süden | Al Jazeera (Katar) zu Venezuela, 27.11.2026 | Übergangsgespräche mit einer von Washington ausgewählten Opposition |
+
+*Tiefen-Sweep 22.12.2026:*
+
+| Ring | Stimme | Blick |
+|---|---|---|
+| Betroffen | Selenskyj, Dezember 2026 ([SPIEGEL](https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-wirft-donald-trump-parteinahme-fuer-russland-vor-a-54baab65-2fd1-4a4c-bf4e-ffd1163494d0)) | „Es ist einfach leichter, ein kleineres Land dafür bezahlen zu lassen, den Krieg zu beenden“ |
+| Betroffen — Opposition | María Corina Machado ([El Estímulo, 20.12.](https://elestimulo.com/venezuela/2026-12-20/maria-corina-machado-tn)) | ob und wie lange sie von Ämtern ausgeschlossen sei, kümmere sie wenig (unsere Übersetzung) |
+| Betroffen | Liang Wen-chieh, Festlandrat Taipeh, 17.12.2026 | Pekings Fassung sei „a distortion or an overinterpretation“ |
+| Große Macht mit Einsatz | Rubio (USA), 09.12.2026 | sechs Monate bis zur Wahl, der Termin „not imposed by an outside power“ |
+| Große Macht mit Einsatz | Rjabkow (Russland), 21.12.2026, über TASS | die Europäer wollten sich „in a completely brazen and blatant manner“ einmischen |
+| Region | Nerijus Aleksiejūnas, EU-Botschafter Litauens, bei Politico | wie man über die Zukunft verhandeln könne, solange noch gekämpft werde |
+| Globaler Süden | Ronald Lamola (Südafrika), nach dem Ausschluss vom G20-Gipfel in Miami ([BBC](https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o)) | die eingeladenen Gäste, „particularly from the African continent“, hätten den Ausschluss ansprechen sollen |
 
 ## Muster
 

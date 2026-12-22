@@ -13,7 +13,7 @@ status: offen
 konfidenz: 47%
 review-takt: 21-tage
 eroeffnet: 2026-06-14
-aktualisiert: 2026-12-03
+aktualisiert: 2026-12-22
 presseschau_aktualisiert: 2026-08-24
 description: "Recht wird nicht verweigert, sondern vertagt — bis niemand mehr hinsieht. Eine Spur über das Versanden der Rechenschaft, wenn die Kameras weiterziehen."
 ---
@@ -37,30 +37,131 @@ description: "Recht wird nicht verweigert, sondern vertagt — bis niemand mehr 
 > wie steht es um die humanitäre Lage „im Waffenstillstand" — und korreliert das Nachlassen der
 > Berichterstattung mit dem Versanden der Rechenschaft? Völkerrecht im Langzeit-Fokus.
 
+*Stand 22.12.2026 · unsere Einschätzung: 47 %, unverändert seit dem 29.11. · Was wir vermuten und woran wir merken, ob
+wir falsch liegen, steht [[#Die These|unter dem Verlauf]].*
+
 ---
 
-## Die These
-
-> **Stand (Konfidenz 47 %, seit 29.11.2026):** Während die Aufmerksamkeit abebbt, läuft die humanitäre Krise trotz
-> „Waffenstillstand" weiter, und die völkerrechtlichen Verfahren bewegen sich in extremer Langsamkeit.
-> **Recht wird nicht verweigert, sondern vertagt** — Fristen bis 2027/2029, Haftbefehle ohne Vollzug —
-> bis der öffentliche Druck versandet. Die nachlassende Aufmerksamkeit korreliert mit nachlassender
-> Rechenschaft, unabhängig vom Stand der Kampfhandlungen.
->
-> **Schärfung (24.08.2026):** Nicht die Institutionen sind langsam. Der Sicherheitsrat baute in sieben
-> Wochen eine Übergangsverwaltung für Gaza (Resolution 2803). Langsam ist ausschließlich die Schiene,
-> auf der Rechenschaft entstünde — die Vertagung ist eine **Auswahlentscheidung**, keine Trägheit.
-> *Die registrierten Falsifikationsbedingungen bleiben davon unberührt und unverändert.*
-
-## Falsifikation
-
-*Vorab registriert am 14.06.2026 — nicht aufweichen.* (Das polarisierteste Thema — deshalb harte, echte Widerlegungspfade.)
-
-**Gestärkt, wenn:** Verfahren ziehen sich weiter · Haftbefehle bleiben folgenlos · humanitäre Lage bleibt kritisch bei sinkender Berichterstattung.
-**Geschwächt / widerlegt, wenn:** ICJ/ICC bewegt sich *trotz* geringer Aufmerksamkeit substanziell (Festnahme, Zwischenurteil) · die humanitäre Lage verbessert sich real · die langen Fristen erweisen sich als **ICJ-Normaltempo** (Verfahren dauern üblicherweise Jahre) statt strategischer Vertagung · oder die Aufmerksamkeit war doch anhaltend.
-**Kalt, wenn:** dauerhafte politische Lösung, Thema legitim abgeschlossen.
-
 ## Verlauf
+
+### 2026-12-22 — Eine neue Regierung, dieselben Haftbefehle (Konfidenz unverändert 47 %)
+
+**Befund:** *(1) Was gehalten hat, zuerst.* Die Vertragsstaatenversammlung des Strafgerichtshofs endete am 07.12. ohne
+Änderung des Statuts. Alle sieben Resolutionen wurden im Konsens beschlossen
+([IStGH](https://www.icc-cpi.int/news/assembly-states-parties-concludes-its-twenty-fifth-session)). Eine verlangt, die
+Maßnahmen gegen das Gericht sofort aufzuheben, und nennt die angezeigten Austritte mit *„deep regret“*
+([Resolution 6](https://asp.icc-cpi.int/sites/default/files/asp_docs/Res.6.07Dec26.1300.pdf)). Eine andere richtet eine
+Kontaktgruppe für Gespräche mit Nichtmitgliedern ein, die *„shall not make decisions or commitments on behalf of the
+Assembly“* ([Resolution 7](https://asp.icc-cpi.int/sites/default/files/asp_docs/ICC-ASP-25-Res.7-ENG--.pdf)). Kenia hatte
+am 02.12. engere Grenzen für das Gericht vorgeschlagen
+([Middle East Eye](https://www.middleeasteye.net/live-blog/live-blog-update/kenya-urges-icc-seek-compromise-us-russia-and-china-reduce-courts-powers)).
+Am 17.12. forderte das Europaparlament mit 286 zu 239 Stimmen bei 46 Enthaltungen die Kommission auf, ein
+Einfuhrverbot für Waren aus den Siedlungen vorzulegen
+([Agence Europe](https://agenceurope.eu/en/bulletin/article/14006/1/european-parliament-calls-for-eu-ban-on-products-from-israeli-settlements)).
+
+*(2) Die Gerichte.* Beim IGH steht im Verfahren Südafrika gegen Israel als letzter Eintrag weiter der 22.09.
+([ICJ, Fall 192](https://www.icj-cij.org/case/192), abgerufen am 22.12.). Der Guardian erwartet die Verhandlung 2028 oder 2029, Reuters hatte
+im November geschrieben, nicht vor 2029. Das Myanmar-Urteil wirkt schon in einem anderen Verfahren: Deutschland, von Nicaragua wegen seiner Waffenlieferungen
+an Israel verklagt, nannte die neue Auslegung der Verhinderungspflicht am 07.12. *„abrupt, fundamental and a clearcut
+departure“*; ob die Klage abgewiesen wird, soll sich bis Februar entscheiden
+([Guardian, 14.12.](https://www.theguardian.com/world/2026/dec/14/myanmar-genocide-ruling-sparks-german-row-with-icj-over-arms-supplies-to-israel)).
+Beim Strafgerichtshof schreibt die Anklagebehörde, die öffentlichen Haftbefehle blieben in Kraft und die
+Beweissammlung gehe in allen Schwerpunkten voran. Zwei israelische Anträge sind anhängig, zur Zuständigkeit und zum
+Ausschluss des früheren Chefanklägers Khan
+([Jahresbericht, 02.12., S. 31 f.](https://www.icc-cpi.int/sites/default/files/2026-12/2026-12-02-icc-otp-annual-report-eng-v.2.pdf)).
+Eine Festnahme gab es nicht.
+
+*(3) Israel.* Seit dem 10.12. regiert Gadi Eisenkot
+([Al Jazeera](https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm)).
+Vor fremden nationalen Gerichten endet mit dem Amt die persönliche Immunität Netanjahus; ob er sich für Amtshandlungen
+weiter auf Immunität berufen kann, ist strittig
+([Geopolitical Monitor](https://www.geopoliticalmonitor.com/what-losing-office-means-for-netanyahus-legal-cases/)). Als
+Reiseziel bleiben ihm nach israelischen Beamten praktisch nur die USA
+([Ynet](https://www.ynetnews.com/article/sjv1mndeqg)). Am 14.12. beschloss die Regierung einstimmig eine staatliche
+Untersuchungskommission zum 7. Oktober und zum Krieg in Gaza, für die Zeit von August 2014 bis Januar 2026. Untersucht
+werden Entscheidungen und Verhalten der politischen und militärischen Führung; das Völkerrecht kommt in der Mitteilung
+nicht vor ([Regierung](https://www.gov.il/en/pages/spoke-commissioninquiry141226)). Vom Krieg sagte Eisenkot am 18.12.,
+der Einsatz werde *„a very long time“* dauern
+([Korea Times nach AFP](https://www.koreatimes.co.kr/world/20261220/israeli-forces-kill-11-as-hamas-accuses-eisenkot-of-blatant-disregard-for-gaza-ceasefire)).
+Verteidigungsminister Liberman gab der Hamas am 20.12. drei Monate, die Waffen abzugeben; Eisenkot hatte von achtzehn
+Monaten gesprochen
+([Yahoo](https://www.yahoo.com/news/politics/articles/liberman-gives-hamas-three-month-195809924.html)).
+
+*(4) Die EU.* Außenbeauftragte Kaja Kallas sprach am 15.12. in Jerusalem von einer Regierung, die *„wants change“*.
+Außenminister Lapid sagte zu den Klagen über Siedlergewalt: *„you are right“*, und wies den Vorwurf des Völkermords
+zurück ([Al Jazeera](https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change)).
+Ein europäischer Diplomat sagte am Tag davor, einen Blankoscheck werde es nicht geben, solange Israel
+seine Politik in Gaza und im Westjordanland nicht ändere
+([Le Monde](https://www.lemonde.fr/international/article/2026/12/14/a-bruxelles-les-europeens-veulent-maintenir-une-certaine-pression-sur-israel_6821613_3210.html)).
+Frankreichs Außenminister Barrot sieht *„no reason to adopt new sanctions“*, solange Israel seine Zusagen einhält
+([Middle East Eye](https://www.middleeasteye.net/news/france-talks-friendship-and-sanctions-relief-israel-continues-killing-palestinians-gaza)).
+Das Abwehrgesetz gegen die US-Sanktionen ist weiter nicht aktiviert; IStGH-Vizepräsident Rosario Aitala mahnte
+es am 15.12. im Europaparlament an: *„The time to act is now“*
+([Euronews](https://www.euronews.com/2026/12/15/time-to-act-is-now-icc-urges-eu-to-take-action-to-protect-it-against-us-sanctions)).
+
+*(5) Die Lage der Menschen.* OCHA zählt nach Angaben des Gesundheitsministeriums seit Beginn der Waffenruhe **1.783
+Getötete und 6.432 Verletzte**, Stand 14.12.; in der letzten Woche
+wurden 46 Todesfälle nachträglich in die Statistik aufgenommen
+([OCHA, 17.12.](https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026)). AFP kommt am 20.12.
+auf mindestens 1.756, gestützt auf dasselbe Ministerium; die Armee nennt sieben getötete Soldaten und einen zivilen
+Auftragnehmer (Korea Times, ebd.). Fast 1,4 Millionen Menschen, 65 %, leben in Zelten und Behelfsunterkünften. Das
+Ministerium meldete bis zum 08.12. dreizehn Tote durch das Wetter binnen eines Monats, danach starb ein elf Tage altes
+Kind an Unterkühlung. Zugleich kamen im November 3.441 kommerzielle Lastwagen, nach 1.849 im Oktober, und die Küchen geben
+rund 648.000 Mahlzeiten am Tag aus. Von den Haushalten mit Schwierigkeiten beim
+Einkauf, 72 % der befragten, nennen 59 % Grundnahrungsmittel unbezahlbar (alles OCHA, ebd.).
+UNICEF sieht seit dem Regierungswechsel keine wesentliche Änderung beim Zugang; COGAT meldet über 120.000 eingelassene Zelte
+([Al-Monitor](https://www.al-monitor.com/originals/2026/12/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government)).
+Die Auslandspresse darf weiter nicht unabhängig nach Gaza
+([Middle East Eye](https://www.middleeasteye.net/news/calls-urge-eisenkots-government-reopen-gaza-foreign-media)). Barrot
+überschritt am 21.12. mit einem Hilfskonvoi kurz die Grenze, nach eigenen Angaben als erster Außenminister seit
+Kriegsbeginn ([France 24](https://www.france24.com/en/middle-east/20261221-france-barrot-steps-into-gaza-to-deliver-aid-in-first-for-foreign-minister-since-war)).
+
+*(6) Westjordanland.* Am 11.12. kündigte die Regierung an, gewalttätige Siedler wieder in Administrativhaft zu nehmen, also
+ohne Anklage
+([Le Monde nach AFP](https://www.lemonde.fr/international/article/2026/12/11/israel-le-gouvernement-de-gadi-eisenkot-veut-retablir-la-detention-administrative-pour-les-colons-violents_6820712_3210.html)).
+Die Polizei im Westjordanland zählte bis Dezember
+2.373 Fälle jüdisch-nationalistischer Straftaten, nach 924 im selben Zeitraum 2025; die Anklagen
+stiegen von 31 auf 96 ([Ynet](https://www.ynetnews.com/article/bk1zx03gmx)). Die 867 Straftaten für 2025, die am 29.11. hier
+standen, sind eine andere Zählung, die von Armee und Inlandsgeheimdienst. Am 16.12. brachte der Planungsrat 3.028
+Wohneinheiten in Siedlungen voran, 938 davon endgültig
+([Straits Times](https://www.straitstimes.com/world/middle-east/new-israel-defence-minister-hails-approval-of-new-homes-in-west-bank-settlements)).
+
+*(7) Die Aufmerksamkeit.* Die GDELT-Abfrage wie zuvor: Dezember bis zum 21. 0,33 %, November jetzt 0,30 %, Oktober 0,36 %;
+Spitzen am 13. und 20.12.
+([GDELT, abgefragt am 22.12.](https://api.gdeltproject.org/api/v2/doc/doc?query=gaza%20sourcelang:english&mode=timelinevol)).
+Im Dezember fehlen zwei Tage.
+
+*(8) Korrektur.* Die Übergangslizenz des US-Finanzministeriums läuft am **07.04.2027** ab
+([OFAC, General License 13](https://ofac.treasury.gov/media/937186/download)). Der Eintrag vom 11.10. nannte nach Le Monde
+den 09.04.; dort ist es vermerkt.
+
+**Deutung:** Von den vier Bedingungen, unter denen wir falsch lägen, ist keine neu eingetreten. Es gab keine Festnahme und
+kein Zwischenurteil. In Gaza kommen mehr Waren an, zugleich werden weiter Menschen getötet, und zwei Drittel
+leben im Winter in Zelten; eine Besserung der Lage im Ganzen sehen wir darin nicht. Dass die langen Fristen normales Gerichtstempo sind, hatte die
+Konfidenz schon am 17.09. und am 29.11. gesenkt. Ob die Aufmerksamkeit „doch anhaltend“ war, bleibt offen: Sie liegt
+niedrig, fällt aber seit Oktober kaum noch. Die Erwartung, die Haftbefehle blieben folgenlos, trägt nur noch in
+einem engen Sinn: Niemand wurde festgenommen, aber als Reiseziel bleiben Netanjahu praktisch nur die USA. Auf dem Weg
+dorthin hatten im September allerdings mehrere Vertragsstaaten ihren Luftraum geöffnet (→ 11.10.). Für die behauptete Kopplung an die
+Aufmerksamkeit bringt dieser Sweep wieder keinen Beleg. Der Druck der
+EU-Regierungen lässt nach, und den Anlass nennen sie selbst: eine neue Regierung in Jerusalem. Auf der anderen Seite
+vertagt die Politik weiter, beim Abwehrgesetz wie bei den Sanktionen. Beides hebt sich auf, die Konfidenz bleibt bei 47 %.
+
+*Eine offene Zusage.* Am 17.09. stellten wir eine zweite Lesart zurück: dass der Gebrauch des Rechtswegs mit staatlichen
+Mitteln bestraft wird. Sie sollte erst drei Sweeps bestehen; der dritte war fällig, und wir haben ihn
+am 29.11. und 03.12. nicht ausdrücklich gezogen. Bestanden hat sie, mit den Sanktionen gegen das Gericht, dem
+Rückzug von Organisationen und der Forderung nach einem anderen Statut. In die These nehmen wir sie trotzdem nicht auf. Sie
+behauptet etwas anderes als Vertagung, und für sie steht nirgends, woran wir merken würden, dass sie falsch ist. Sie
+bleibt als Beobachtung im Verlauf.
+
+**Gegenbeobachtung (Pflicht):** **(1)** Die Regierung ist zwölf Tage alt. Ob Kommission, Administrativhaft und mehr
+Anklagen Rechenschaft bringen, lässt sich noch nicht sagen, in keine Richtung. **(2)** Eine eigene Untersuchung kann nach
+dem Grundsatz der Komplementarität auch dazu dienen, das Verfahren in Den Haag aufzuhalten; die Jerusalem Post erörtert das
+offen und hält es für ungewiss
+([Yahoo](https://www.yahoo.com/news/politics/articles/eisenkots-expanded-october-7-probe-121545770.html)). **(3)** Mehr
+Lastwagen sind eine reale Verbesserung, auch wenn vielen das Geld für die Ware fehlt. **(4)** Die gestiegenen Polizeizahlen
+können mehr Gewalt bedeuten oder mehr Verfolgung, wahrscheinlich beides. **(5)** Israel verweist auf die Hamas, die ihre
+Waffen nicht abgibt. **(6)** Die Opferzahlen stammen vom Ministerium unter der De-facto-Behörde, OCHA und AFP zählen
+verschieden.
 
 ### 2026-12-03 — Den Haag tagt, Washington will das Statut ändern (Konfidenz unverändert 47 %)
 
@@ -283,7 +384,8 @@ Internationalen Strafgerichtshof als Institution auf die Sanktionsliste. Der Ger
 *„unprecedented“*. Vorausgegangen waren Listungen gegen **dreizehn** Richterinnen, Richter und Ankläger
 ([ICC, 09.10.](https://www.icc-cpi.int/news/icc-strongly-rejects-us-sanctions-against-institution)). Rubio: *„Either the
 ICC will end its threats, or we will end the ICC“* ([JURIST](https://www.jurist.org/news/2026/10/us-imposes-full-sanctions-on-icc-over-arrest-warrants-and-jurisdiction-disputes/)).
-Die Sanktionen greifen erst ab dem **09.04.2027**, außer der Gerichtshof erfüllt bis dahin drei Forderungen: Er hebt
+Die Sanktionen greifen erst ab dem **09.04.2027** *(berichtigt am 22.12.: nach der Lizenz des Finanzministeriums ist es
+der 07.04.)*, außer der Gerichtshof erfüllt bis dahin drei Forderungen: Er hebt
 die Haftbefehle gegen Netanjahu und Gallant vom 21.11.2024 auf, stellt die Afghanistan-Ermittlungen ein, und das Statut
 wird so geändert, dass Staatsangehörige von Nichtvertragsstaaten nicht mehr verfolgt werden können
 ([Le Monde, 10.10.](https://www.lemonde.fr/en/international/article/2026/10/10/us-announces-icc-sanctions-and-issues-ultimatum-to-member-states_6758453_4.html)).
@@ -583,6 +685,48 @@ sind **nicht per se** Beweis strategischer Vertagung. Der Waffenstillstand brach
 — ebenso wenig pro-israelische Lesarten. **Die Schuldfrage ist nicht Gegenstand dieser Spur**; der ICJ hat
 *keinen* Völkermord festgestellt, nur Risiken und vorsorgliche Maßnahmen.
 
+## Die These
+
+> **Was wir vermuten** (unsere Einschätzung: 47 %, zuletzt geprüft 22.12.2026): Während die Aufmerksamkeit abebbt, läuft die humanitäre Krise trotz
+> „Waffenstillstand“ weiter, und die völkerrechtlichen Verfahren bewegen sich in extremer Langsamkeit.
+> **Recht wird nicht verweigert, sondern vertagt**, mit Fristen bis 2027 und 2029 und Haftbefehlen ohne Vollzug, bis der
+> öffentliche Druck versandet. Die nachlassende Aufmerksamkeit korreliert mit nachlassender Rechenschaft, unabhängig vom
+> Stand der Kampfhandlungen.
+>
+> **Schärfung (24.08.2026):** Nicht die Institutionen sind langsam. Der Sicherheitsrat baute in sieben
+> Wochen eine Übergangsverwaltung für Gaza (Resolution 2803). Langsam ist ausschließlich die Schiene,
+> auf der Rechenschaft entstünde — die Vertagung ist eine **Auswahlentscheidung**, keine Trägheit.
+> *Die registrierten Falsifikationsbedingungen bleiben davon unberührt und unverändert.*
+>
+> **Was wir daraus erwarten:** Die Verfahren ziehen sich weiter hin, die Haftbefehle bleiben folgenlos, und die Lage der
+> Menschen bleibt kritisch, während weniger darüber berichtet wird.
+
+*Was davon gefallen ist:* Die Fristen bis 2027 und 2029 tragen die These seit dem 17.09.2026 nicht mehr. Sie gehen auf Anträge
+der Prozessparteien zurück und liegen im üblichen Tempo des Gerichtshofs (→ Verlauf, 17.09. und 29.11.).
+
+## Woran wir merken, ob wir falsch liegen
+
+*Am 14.06.2026 festgelegt, bevor wir wussten, wie es ausgeht. Diese Maßstäbe ändern wir nicht nachträglich, und
+wir weichen sie nicht auf.* Es ist das
+polarisierteste Thema dieser Rubrik, darum sind es harte, echte Wege, auf denen die These fallen kann.
+
+**Für unsere Vermutung spräche jedes davon:** Die Verfahren ziehen sich weiter hin. Die Haftbefehle bleiben folgenlos. Die
+humanitäre Lage bleibt kritisch, während die Berichterstattung sinkt.
+
+**Wir lägen falsch**, oder die These wäre zumindest geschwächt, wenn eines davon eintritt: Der Internationale Gerichtshof
+(IGH, dort klagt Südafrika gegen Israel) oder der Internationale Strafgerichtshof (IStGH, von dort kommen die Haftbefehle)
+bewegt sich *trotz* geringer Aufmerksamkeit substanziell (Festnahme, Zwischenurteil). Die
+humanitäre Lage verbessert sich real. Die langen Fristen erweisen sich als **Normaltempo des IGH**, dessen Verfahren
+üblicherweise Jahre dauern, statt als strategische Vertagung. Oder die Aufmerksamkeit war doch anhaltend.
+
+**Die Frage erledigt sich**, wenn es eine dauerhafte politische Lösung gibt und das Thema legitim abgeschlossen ist. Dann
+setzen wir die Spur auf „kalt“.
+
+**Worauf wir bis dahin schauen:** auf die Entscheidung des IGH im Verfahren Nicaragua gegen Deutschland (erwartet bis
+Februar 2027); auf den 07.04.2027, an dem die Übergangslizenz zu den US-Sanktionen ausläuft; auf Mai 2027, wenn die Kommission
+der Bürgerinitiative antworten muss; auf Südafrikas Replik im November 2027; und in Gaza auf Unterkünfte, Zugang und
+Wiederaufbau.
+
 ## Gleichmut-Spiegel
 
 > [!question] Wo krallt der Beobachter? (hier am wichtigsten)
@@ -628,7 +772,30 @@ sind **nicht per se** Beweis strategischer Vertagung. Der Waffenstillstand brach
 > es, die Konfidenz zu heben. Es ist eine Forderung, und über sie entscheiden Staaten, die sich gerade dagegen
 > aussprechen. Getragen wird die Konfidenz seit dem 29.11. von der gerichtlichen Säule, und die bewegt das nicht.
 
+> [!question] Sweep 22.12.2026 — der Regierungswechsel in beide Richtungen
+> Ein Regierungswechsel lädt zu zwei Kurzschlüssen ein: Jetzt wird alles anders, oder: Es ändert sich nichts. Für beide
+> fanden sich binnen zwölf Tagen Belege, und beide stehen darum nebeneinander, die Administrativhaft für Siedler und die
+> 3.028 Wohneinheiten. Der verordnete Prüfschritt mit Vergleichsfällen betraf diesmal ein eigenes Wort: „folgenlos“ stimmt
+> für Netanjahu nicht ganz, denn er reiste nach einer
+> [Auszählung bei Opinio Juris](https://opiniojuris.org/2026/12/17/accountability-without-arrest-the-shrinking-worlds-of-benjamin-netanyahu-and-vladimir-putin/)
+> vom Haftbefehl bis Anfang 2026 achtmal ins Ausland, 2017 waren es neunzehn Reisen in einem Jahr. Der Krieg kann das
+> miterklären. Ein Bericht über einen weiteren Haftbefehl blieb draußen, weil nur ein Medium ihn trägt und das Gericht ihn
+> nicht bestätigt.
+
 ## Stimmenspektrum
+
+*Tiefen-Sweep 22.12.2026 — zwölf Tage nach dem Regierungswechsel, die Lücke Russland geschlossen:*
+
+| Ring | Quelle | Provenienz |
+|---|---|---|
+| **Israel — Regierung** | Botschafter Danny Danon im Sicherheitsrat, 17.12.: *„Hamas is not disarming“* ([UN](https://press.un.org/en/blog/sc16546)) | Konfliktpartei |
+| **Israel — Regierung** | Verteidigungsminister Avigdor Liberman, 16.12.: *„We are committed to strengthening the settlement enterprise“* ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/israel-green-lights-new-settlement-construction-for-first-time-under-eisenkot-government/)) | Konfliktpartei; Liberman lebt selbst in einer Siedlung |
+| **Israel — kritisch** | vierzehn Menschenrechtsorganisationen an Kaja Kallas, 14.12.: fortgesetzte Verletzungen müssten *„real diplomatic, political, economic and legal consequences“* haben ([B'Tselem](https://www.btselem.org/press_releases/20261214_israeli_human_rights_organizations_appeal_to_kaja_kallas_the_eu_must_change_the_conditions_cnabling_israels_crimes)) | israelische NGOs |
+| **Palästinensisch** | der palästinensische Vertreter im Sicherheitsrat, 17.12.: *„Not merely a change of government, but a change of course“* (UN, ebd.) | Konfliktpartei |
+| **Mächte — Russland** | Anna Evstigneeva im Sicherheitsrat, 17.12.: *„The cart is still upon the self-same spot“*; der rechtliche Rahmen werde *„frittered away“* (UN, ebd.) | Vetomacht; gegen Putin besteht selbst ein Haftbefehl des IStGH |
+| **Mächte — China** | Botschafter Fu Cong: ohne baldige Besserung verliere jeder Plan an Glaubwürdigkeit ([People's Daily, 18.12.](http://en.people.cn/n3/2026/1218/c90000-20530991.html)) | Parteizeitung, Wiedergabe |
+| **Globaler Süden — Somalia** | im Sicherheitsrat, 17.12.: *„International law cannot be applied selectively“* (UN, ebd.) | Ratsmitglied |
+| **Globaler Süden — Kenia** | Außenminister Musalia Mudavadi, 02.12.: Kompromisse mit den USA, Russland und China, engere Grenzen für das Gericht (Middle East Eye) | Vertragsstaat, gegen die Linie Nigerias |
 
 *Tiefen-Sweep 03.12.2026 — die Vertragsstaatenversammlung:*
 
@@ -671,7 +838,7 @@ sind **nicht per se** Beweis strategischer Vertagung. Der Waffenstillstand brach
 
 ### → [[Ami Ayalon — Wir haben den Krieg gewonnen]] · [[Yisrael Medad — Der Siedler und sein Recht]] · [[Xavier Abu Eid — Was vom Voelkerrecht uebrig ist]] · [[Sari Nusseibeh — Die Geduld des Philosophen]] · [[Dror Etkes — Die Landkarte der Besatzung]]
 
-Die vollständige Jung-&-Naiv-Israelreihe (Folgen 839–843), zusammen mit Saragusti (836) und Zeigen (837) alle sieben im Juli angekündigten Interviews. Für die Spur sind sie kein Beleg, sondern ein **Stimmenspektrum auf Bodenhöhe** — und sie widersprechen einander offen: Ayalon weist den Genozid-Begriff juristisch zurück, Abu Eid setzt ihn voraus, Nusseibeh hält die Begriffsfrage für eine akademische Ablenkung. Medad liefert die Gegenprobe, die dieser Spur strukturell fehlte: die Position, die das IGH-Gutachten schlicht nicht anerkennt. Und Etkes stellt die Vollstreckungsfrage — „und wer ist die Armee?" —, die zeigt, dass ein *zügiges* Urteil hier genauso folgenlos bliebe wie ein vertagtes.
+Die vollständige Jung-&-Naiv-Israelreihe (Folgen 839–843), zusammen mit Saragusti (836) und Zeigen (837) alle sieben im Juli angekündigten Interviews. Für die Spur sind sie kein Beleg, sondern ein **Stimmenspektrum auf Bodenhöhe** — und sie widersprechen einander offen: Ayalon weist den Genozid-Begriff juristisch zurück, Abu Eid setzt ihn voraus, Nusseibeh hält die Begriffsfrage für eine akademische Ablenkung. Medad liefert die Gegenprobe, die dieser Spur strukturell fehlte: die Position, die das IGH-Gutachten schlicht nicht anerkennt. Und Etkes stellt die Vollstreckungsfrage — „und wer ist die Armee?" —; wir lesen daraus, dass auch ein *zügiges* Urteil folgenlos bleiben könnte. Das ist unsere Folgerung, nicht seine.
 
 ### → [[Anat Saragusti — Zensur und Pressefreiheit in Israel]]
 
@@ -679,7 +846,7 @@ Der Medien-Mechanismus hinter dem Aufmerksamkeits-Schwund, den diese Spur misst:
 
 ### → [[Yonatan Zeigen — A Place For Us All]]
 
-Die politische Gegenbewegung von innen: Der Sohn der am 7.10. ermordeten Vivian Silver kandidiert für die jüdisch-arabische Partei Makom Lekulanu (Jung & Naiv 837) — wo die Spur den Zerfall der Rechenschaft dokumentiert, versucht Zeigen den Umbau über die Knesset-Wahl am 27.10.2026.
+Die politische Gegenbewegung von innen: Der Sohn der am 7.10. ermordeten Vivian Silver kandidierte bei der Knesset-Wahl am 27.10.2026 für die jüdisch-arabische Partei Makom Lekulanu (Jung & Naiv 837). Die Spur verfolgt die Rechenschaft vor Gerichten, Zeigen setzte auf Veränderung über das Parlament.
 
 ### → [[Spuren/USA-ICE-Einwanderungsvollzug-im-Schatten-der-Aufmerksamkeit|USA & ICE]] · [[Spuren/Epstein-und-der-Schutz-von-Eliten|Epstein und der Schutz von Eliten]]
 
@@ -688,11 +855,11 @@ während die Welt wegschaut.
 
 ### → [[Spuren/Iran-hat-der-Krieg-das-Regime-gestaerkt|Iran — hat der Krieg das Regime gestärkt?]]
 
-Dieselbe Region, andere Achse: Dort wird Recht *vertagt*, hier im Angriff selbst zur Streitfrage. Beide prüfen, was Gewalt mit der Ordnung macht, die sie zu schützen vorgibt.
+Dieselbe Region, andere Achse: Hier wird Recht *vertagt*, dort wird es im Angriff selbst zur Streitfrage. Beide prüfen, was Gewalt mit der Ordnung macht, die sie zu schützen vorgibt.
 
 ### → [[Zeitgeist/Adam Johnson - How to Sell a Genocide|Adam Johnson — How to Sell a Genocide]]
 
-Der Gegenschuss zur Spur: Wo die Spur *misst*, dass die Aufmerksamkeit abfließt und Recht vertagt wird, behauptet der Medienkritiker Johnson mit Zähl-Methodik, *wer* den Abfluss organisiert — Zeit kaufen. Sein „Ceasefire-Theater" ist die medienseitige Entsprechung der Verfahrenssimulation, die diese Spur auf der Völkerrechtsebene verfolgt.
+Der Gegenschuss zur Spur: Wo die Spur *misst*, dass die Aufmerksamkeit abfließt und Recht vertagt wird, behauptet der Medienkritiker Johnson mit Zähl-Methodik, *wer* den Abfluss organisiert — Zeit kaufen. Sein „Ceasefire-Theater" beschreibt die Medienseite; ob auf der Seite des Rechts etwas Ähnliches geschieht, ist unsere Frage, belegt hat die Spur es nicht.
 
 ### → [[Zeitgeist/Inon und Abu Sarah - The Future is Peace|Maoz Inon & Aziz Abu Sarah — The Future is Peace]]
 
@@ -700,7 +867,7 @@ Die Praxis-Antwort auf die Ohnmacht, die diese Spur misst: Wenn Rechenschaft im 
 
 ### → [[WDR Europaforum — Frieden schaffen mit immer mehr Waffen]]
 
-Diese Spur ist der laufende Beleg für das, was Panmunjom in dreiundsiebzig Jahren zeigt — ein Waffenstillstand als Zustand, nicht als Übergang. Die Note zum 73. Jahrestag zieht dieselbe doppelte Bilanz, die hier als Pflicht-Gegenbeobachtung steht: ein Erfolg, wenn man Tote zählt, ein Scheitern, wenn man Leben zählt. Nur mit einem Datum, das noch läuft.
+Ein Vergleich, so unsere Einordnung: Panmunjom zeigt seit dreiundsiebzig Jahren einen Waffenstillstand als Zustand, nicht als Übergang. Die Note zum 73. Jahrestag zieht dieselbe doppelte Bilanz, die hier als Pflicht-Gegenbeobachtung steht: ein Erfolg, wenn man Tote zählt, ein Scheitern, wenn man Leben zählt. Nur mit einem Datum, das noch läuft.
 
 ### → [[Zeitgeist/Staiy — News Strafgerichtshof, Verius-Milliarde und Kanzlerschweigen (19.08.2026)|Staiy — News Strafgerichtshof, Verius-Milliarde und Kanzlerschweigen (19.08.2026)]]
 

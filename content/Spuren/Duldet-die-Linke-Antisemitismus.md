@@ -15,7 +15,7 @@ status: offen
 konfidenz: 60%
 review-takt: 30-tage
 eroeffnet: 2026-09-27
-aktualisiert: 2026-12-03
+aktualisiert: 2026-12-22
 description: "Die Linke ist keine antisemitische Partei. Offen ist, ob sie duldet, was in ihrem Namen gesagt wird, und diese Frage entscheidet sich in Berlin."
 ---
 
@@ -38,7 +38,7 @@ description: "Die Linke ist keine antisemitische Partei. Offen ist, ob sie dulde
 
 ## Die These
 
-> **Stand (Konfidenz 60 %, eröffnet 27.09.2026, zuletzt geprüft 03.12.2026):** Die Linke **duldet in Berlin Antisemitismus in ihren Reihen.** Sie ist nach dem vorregistrierten Maßstab keine antisemitische Partei (Stufe A nicht erfüllt), aber ihr **Berliner Landesverband** steht auf **Stufe B**: Er ist im Sinne der britischen Gleichstellungsbehörde *verantwortlich* für Antisemitismus in seinen Reihen, weil er Positionen seiner Gliederungen und Mandatsträger duldet, ohne daraus Konsequenzen zu ziehen. Die Bundespartei lag bei der Anlage näher an Stufe C: Sie hat ein Problem, und sie handelte, wenn auch zögerlich. Nach dem Sweep vom 4. Oktober steht sie zwischen B und C.
+> **Stand (Konfidenz 60 %, eröffnet 27.09.2026, zuletzt geprüft 22.12.2026):** Die Linke **duldet in Berlin Antisemitismus in ihren Reihen.** Sie ist nach dem vorregistrierten Maßstab keine antisemitische Partei (Stufe A nicht erfüllt), aber ihr **Berliner Landesverband** steht auf **Stufe B**: Er ist im Sinne der britischen Gleichstellungsbehörde *verantwortlich* für Antisemitismus in seinen Reihen, weil er Positionen seiner Gliederungen und Mandatsträger duldet, ohne daraus Konsequenzen zu ziehen. Die Bundespartei lag bei der Anlage näher an Stufe C: Sie hat ein Problem, und sie handelte, wenn auch zögerlich. Nach dem Sweep vom 4. Oktober steht sie zwischen B und C.
 
 Die These ist an der **Praxis** falsifizierbar. Ob einzelne Mitglieder antisemitisch denken, ist nicht die Frage; das gibt es in jeder Partei. Die Frage ist, was die Partei mit denen macht, die in ihrem Namen sprechen. Wer sie wählt, kann keine Partei steuern; wem sie eine Bühne, ein Mandat oder Rückhalt gibt, schon.
 
@@ -82,9 +82,9 @@ Die Grauzone wird nie zu Stufe A gezählt, aber offen ausgewiesen, mit der Angab
 
 **Präzisierung, vorab registriert am 04.10.2026**, vor dem Satzungsbeschluss vom 6. Oktober und vor dem Ergebnis der Vorgespräche: Eine Satzungsklausel oder eine Vereinbarung mit SPD und Grünen zählt als Schritt 4 nur, wenn sie (a) eine benannte Instanz, (b) Sanktionen und (c) die Anwendung auf mindestens einen der offenen Fälle enthält. Sonst ist sie eine Zusage, kein Schritt. Die Präzisierung verschärft den Maßstab, sie weicht ihn nicht auf.
 
-**Zweite Grauzone: Erinnerungsabwehr, vorab registriert am 12.10.2026**, auf Andreas' Entscheidung, gleichlautend in dieser Spur und in [[AfD-an-der-Macht-die-Probe-auf-das-Gutachten|AfD an der Macht]], vor der nächsten Anwendung in beiden. Der gemeinsame Kern von IHRA und JDA ist am Streit um Israel geschnitten. Durch ihn fällt die Form, die rechts verbreitet ist: Schuldabwehr, die Relativierung der NS-Verbrechen und die Entnennung antisemitischer Taten (der „Amoklauf von Halle“). Die Leipziger Autoritarismus-Studie zählt Schuldabwehr als eigene Dimension des Antisemitismus. Sie läuft darum als zweite Grauzone neben der ersten (Boykott, Einstaatenlösung, Apartheid- und Kolonialvergleich) und nach denselben Regeln: nie zu Stufe A gezählt, in jeder Anwendung offen ausgewiesen, mit der Angabe, wie das Urteil mit ihr ausfiele. Die Leugnung des Holocaust gehört nicht hierher, sie steht in beiden Definitionen und zählt im Kern. Die Registrierung erweitert nur, was ausgewiesen wird. Stufen und Schwellen bleiben, wie sie sind.
+**Zweite Grauzone: Erinnerungsabwehr, vorab registriert am 12.10.2026**, auf Lucs Entscheidung, gleichlautend in dieser Spur und in [[AfD-an-der-Macht-die-Probe-auf-das-Gutachten|AfD an der Macht]], vor der nächsten Anwendung in beiden. Der gemeinsame Kern von IHRA und JDA ist am Streit um Israel geschnitten. Durch ihn fällt die Form, die rechts verbreitet ist: Schuldabwehr, die Relativierung der NS-Verbrechen und die Entnennung antisemitischer Taten (der „Amoklauf von Halle“). Die Leipziger Autoritarismus-Studie zählt Schuldabwehr als eigene Dimension des Antisemitismus. Sie läuft darum als zweite Grauzone neben der ersten (Boykott, Einstaatenlösung, Apartheid- und Kolonialvergleich) und nach denselben Regeln: nie zu Stufe A gezählt, in jeder Anwendung offen ausgewiesen, mit der Angabe, wie das Urteil mit ihr ausfiele. Die Leugnung des Holocaust gehört nicht hierher, sie steht in beiden Definitionen und zählt im Kern. Die Registrierung erweitert nur, was ausgewiesen wird. Stufen und Schwellen bleiben, wie sie sind.
 
-**Zählregel Fraktionsausschluss, vorab registriert am 20.10.2026**, auf Andreas' Entscheidung, während der Fraktionsvorstand über Vanessa Emde berät und bevor ein Ergebnis bekannt ist. Schließt die Linksfraktion Emde aus, zählt das **nicht als einer der vier Schritte**. Ihr Satz steht nach dem Maßstab dieser Spur in der Grauzone, und der Ausschluss würde mit Disziplin begründet: mit der Mandatsträgervereinbarung und der zurückgezogenen Unterschrift, nicht mit dem Inhalt im Kern. Er wird unter Kriterium 5 als Befund geführt, als erste Konsequenz gegen eine Berliner Mandatsträgerin, und geht in die Gegenbeobachtung ein. Die Konfidenz darf sich dadurch leicht bewegen, die Stufe nicht. Dasselbe gilt für weichere Schritte wie das Sprechverbot vom 16.10.
+**Zählregel Fraktionsausschluss, vorab registriert am 20.10.2026**, auf Lucs Entscheidung, während der Fraktionsvorstand über Vanessa Emde berät und bevor ein Ergebnis bekannt ist. Schließt die Linksfraktion Emde aus, zählt das **nicht als einer der vier Schritte**. Ihr Satz steht nach dem Maßstab dieser Spur in der Grauzone, und der Ausschluss würde mit Disziplin begründet: mit der Mandatsträgervereinbarung und der zurückgezogenen Unterschrift, nicht mit dem Inhalt im Kern. Er wird unter Kriterium 5 als Befund geführt, als erste Konsequenz gegen eine Berliner Mandatsträgerin, und geht in die Gegenbeobachtung ein. Die Konfidenz darf sich dadurch leicht bewegen, die Stufe nicht. Dasselbe gilt für weichere Schritte wie das Sprechverbot vom 16.10.
 
 **Erweiterung der Zählregel, vorab registriert am 29.10.2026**, auf Lucs Entscheidung, vor der Fraktionssitzung am
 03.11. und bevor ein Antrag gestellt ist. Was für den Fraktionsausschluss gilt, gilt auch für den Weg über die
@@ -97,6 +97,97 @@ davon unberührt und würde nach den vier Schritten geprüft.
 **Sonderregel zur Querachse:** Die Messung der Berichterstattung (unten) darf die Stufe weder heben noch senken. Eine laute Kampagne macht einen Vorwurf weder wahr noch falsch.
 
 ## Verlauf
+
+### 2026-12-22 — Zwei Landesvizes gegen das Verfahren, ein Gericht über ein Wort (Konfidenz 60 % → 60 %)
+
+*Fenster 03.12.–22.12., dazu zwei Nachträge aus September und November.*
+
+**Befund:**
+
+**Der Aufruf für Hannah Bruns (Kriterien 2 und 4).** Seit dem Wochenende des 19./20.12. läuft die Kampagne „Keine Linke
+ohne Hannah“. Sie fordert *„den Berliner Landesvorstand wie auch den Bundesvorstand“* auf, sich der *„Forderung nach
+Zurücknahme des Ausschlussantrags anzuschließen“*, spricht von *„konstruierten Antisemitismus-Vorwürfen gegen unsere
+Partei“* und sagt zugleich: *„Man muss nicht jede Position von Hannah teilen, um das Ausschlussverfahren gegen sie
+abzulehnen“* ([Wortlaut und Namen](https://keinelinkeohnehannah.de), abgerufen am 22.12.). Unterschrieben haben die
+beiden stellvertretenden Landesvorsitzenden Martha Kleedörfer und Ongoo Buyanjargal, Landesvorstandsmitglied Jorinde
+Schulz, der Bezirksvorsitzende von Mitte, Fabian Nehring, und der Bezirksverband Neukölln, dazu acht
+Bundestagsabgeordnete, unter ihnen Ferat Koçak. Buyanjargal sitzt in der Dachgruppe, die den Koalitionsvertrag verhandelt
+([Tagesspiegel, 21.12.](https://www.tagesspiegel.de/berlin/berliner-spd-politikerin-giffey-siegt-vor-gericht-umstrittene-linken-funktionarin-darf-antisemitin-genannt-werden-16441194.html) ·
+[SPIEGEL, 21.12.](https://www.spiegel.de/politik/deutschland/hannah-bruns-namhafte-linke-solidarisieren-sich-mit-radikaler-palaestina-aktivistin-a-22c2b03e-a377-4281-b5f3-7131f28bcfbd)).
+Den Antrag stellten nach Bruns' Angabe zwei Mitglieder aus Sachsen und Schleswig-Holstein (Tagesspiegel, ebd.). Eine
+Antwort des Landesvorstands auf den Aufruf haben wir nicht gefunden.
+
+**Das Landgericht Hamburg.** Am 17.12. wies es Bruns' Eilantrag gegen die SPD-Politikerin Franziska Giffey zurück (Az. 324
+O 427/26). Giffey hatte am 04.11. bei „Maischberger“ von einer *„bekennenden Antisemitin“* gesprochen, ohne einen Namen
+zu nennen. Das Gericht hält das für eine zulässige Meinungsäußerung und knüpft an Bruns' Antwort auf die Frage an, ob sie
+sich vom 7. Oktober distanziere: *„Ich werde mich von gar nichts distanzieren.“* Ihre eidesstattliche Versicherung, der Satz sei spontan gefallen und später mehrfach von ihr
+selbst kritisch eingeordnet worden, änderte für die Kammer daran nichts. Dass Bruns vortrug, sie stehe gegen jegliche
+Gewalt an Zivilisten, lasse Raum für die Deutung, der Angriff sei gegen israelische Streitkräfte legitim gewesen; das
+dürfe als antisemitische Haltung bewertet werden
+([Berliner Zeitung, 21.12.](https://www.berliner-zeitung.de/article/linken-politikerin-bruns-scheitert-vor-gericht-giffey-darf-sie-bekennende-antisemitin-nennen-10725456) ·
+[Jüdische Allgemeine, 21.12.](https://www.juedische-allgemeine.de/politik/linken-politikerin-hannah-bruns-darf-bekennende-antisemitin-genannt-werden/)).
+Bruns will Beschwerde einlegen: *„Aber es ist ja am Ende ein Kampf um Meinungsfreiheit.“* Sie trete für ein friedliches
+Zusammenleben von Israelis und Palästinensern in einem Staat ein
+([dpa in der Volksstimme, 21.12.](https://www.volksstimme.de/panorama/giffey-darf-linken-aktivistin-antisemitin-nennen-4378010)).
+
+**Neukölln (Kriterium 3).** Am 16.12. fiel Ahmed Abed bei der Wahl zum Bezirksbürgermeister durch, mit 21 zu 29 Stimmen
+bei zwei Enthaltungen; SPD und Grüne wählten ihn nicht, seine Fraktion hält an ihm fest
+([rbb24](https://www.rbb24.de/politik/berlin-wahl-2026/bvv/neukoelln-linke-buergermeister-kandidat-ahmed-abed-nicht-gewaehlt.html)).
+Bundeschef Pantisano erklärte ihm auf Instagram seine *„volle Unterstützung“*
+([dpa, 17.12.](https://www.diebrandenburger.de/politik/kritik-an-linken-chef-pantisano-wegen-unterstuetzung-fuer-abed-3213100)).
+Gregor Gysi sagte der *Welt am Sonntag* mit Blick auf denselben Bezirksverband: *„Da gibt es Gruppen, die versuchen, uns
+zu missbrauchen, und das dürfen wir nicht zulassen“* (SPIEGEL, ebd.).
+
+*Nachtrag 17.11.* Die Senatsinnenverwaltung verbot den Neuköllner Moscheeverein El-Irschad, weil er die Hisbollah im
+Libanon organisatorisch und finanziell unterstütze
+([FAZ, 17.11.](https://www.faz.net/aktuell/politik/inland/el-irschad-berlin-verbietet-verein-wegen-hisbollah-unterstuetzung-accg-201690555.html)).
+Nach dem *Tagesspiegel* hatten Linke, darunter ein Mitglied des Landesvorstands, ihn mehrfach besucht
+([17.11.](https://www.tagesspiegel.de/berlin/verbotener-moscheeverein-in-neukolln-linken-politiker-besuchten-islamisten-mit-hisbollah-nahe-16294349.html),
+frei lesbar nur der Anfang). Dokumentiert sind ein Besuch von Schulz und Abed im Sommer 2021 und ein Fastenbrechen 2025.
+Schulz sagt, man sei der Einladung 2025 gemeinsam mit Vertretern anderer Parteien gefolgt: *„Mutmaßliche Verbindungen
+zur Hisbollah waren uns selbstverständlich nicht bekannt“*. Durchsucht worden war der Verein schon im April 2020
+([Merkur](https://www.merkur.de/politik/linke-in-berlin-kritik-an-kontakten-zu-hisbollah-verein-94599139.html)).
+
+*Nachtrag September.* Die *Welt* berichtete aus Tonaufnahmen einer internen Sitzung der LAG Palästinasolidarität. Ein
+Antrag habe *„volle politische und materielle Unterstützung des palästinensischen Widerstands in all seinen Formen“*
+verlangt, ein Teilnehmer den 7. Oktober einen *„Akt des Widerstands“* genannt. Die LAG lehnte den Antrag nach demselben
+Bericht mehrheitlich ab
+([Bild, das wie die Welt zu Springer gehört](https://www.bild.de/politik/inland/berliner-linke-hamas-massaker-als-akt-des-widerstands-verteidigt-6aaaa78191d8cffaad47ba3c)).
+Der Landesverband spricht von *„offenbar illegal erstellten Tonaufnahmen und mehrfachen Falschbehauptungen“* und einem
+alten Vorgang, der sich *„ganz anders als berichtet“* darstelle; er forderte den Verlag zur Unterlassung auf
+([Pressemitteilung des Anwalts, 17.09.](https://www.prigge-recht.de/pressemitteilung/berliner-linke-geht-presserechtlich-gegen-falschberichterstattung-von-axel-springer-vor/)).
+
+| Schritt (Frist 31.03.2027) | Stand am 22.12. |
+|---|---|
+| 1 — Landesvorstand trägt ein Verfahren mit | nicht erfolgt; beide Stellvertreterinnen fordern die Rücknahme des Antrags |
+| 2 — Ergebnis der Ombudsstelle | keines gefunden |
+| 3 — Koçak, Konsequenz über das Ruhenlassen hinaus | keine gefunden |
+| 4 — Aufarbeitung mit datierten Schritten | keine gefunden; der Koalitionsvertrag soll bis zum 04.01. fertig sein ([SPD Berlin](https://spd.berlin/magazin/aktuelles/stand-der-gespraeche/)) |
+
+**Deutung:** Zwei Lesarten liegen nebeneinander. In der ersten rückt Schritt 1 weiter weg, denn zwei der Menschen, die
+den Landesverband führen, verlangen öffentlich das Gegenteil und nennen die Vorwürfe konstruiert. Das ist nach der
+Erklärung der 120 vom Oktober der zweite deutliche Grenzfall unter Kriterium 2: Der Text ist im gemeinsamen Kern nicht
+antisemitisch, er wehrt den Vorwurf aber pauschal ab. In der zweiten Lesart streitet eine Partei über das Mittel. Der
+Aufruf verteidigt ausdrücklich nicht jede Position von Bruns, er will solche Fragen auf Parteitagen klären statt vor
+Schiedskommissionen, und das Verfahren läuft weiter. Der Landesvorstand als Gremium hat sich nicht geäußert, und der
+Aufruf ist wenige Tage alt. Darum bleibt die Konfidenz bei 60 Prozent und die Einstufung bei B.
+
+Das Hamburger Gericht hat nicht festgestellt, dass Bruns Antisemitin ist. Es hat im
+Eilverfahren entschieden, dass Giffeys Äußerung als Meinung zulässig ist; Bruns kann dagegen Beschwerde einlegen. Für die Kriterien dieser Spur zählt das in keine Richtung, denn es misst die Meinungsfreiheit einer
+SPD-Politikerin und nicht das Handeln der Linken. Die Besuche bei El-Irschad führen wir unter Kriterium 3 als
+Beobachtung, nicht als Fall: Sie lagen vor dem Verbot, und dass die Besucher von einer Nähe zur Hisbollah wussten, belegt
+keine der Quellen.
+
+**Gegenbeobachtung (Pflicht):** **(a)** Die LAG, die in dieser Spur mehrfach unter Kriterium 3 steht, hat diesen
+Antrag selbst abgelehnt. Das entlastet sie in diesem Punkt, und es steht im selben Bericht, der sie belastet.
+**(b)** Gysi verlangt öffentlich einen härteren Kurs gegen diesen Teil der Partei und begrüßt den Ausschluss von
+Emde aus der Fraktion (SPIEGEL, ebd.). Kerstin Wolter und Elif Eralp haben wir in der Namensliste nicht gefunden. **(c)** Gegen die
+Entlastung bei El-Irschad: Den Sicherheitsbehörden war der Verein nach dem Merkur seit Langem bekannt, durchsucht wurde er fünf Jahre
+vor dem Besuch von 2025. Ob die Besucher das wussten, sagt die Quelle nicht.
+
+**Wachpunkte:** ob der Landesvorstand auf den Aufruf antwortet · der Koalitionsvertrag (bis 04.01.) mit oder ohne
+Antisemitismus-Klausel, Instanz und Sanktion · das Mitgliedervotum der SPD im Januar · Bruns' Beschwerde und ihr
+Schiedsverfahren · Zwischenbilanz 31.03.2027. Weiter nicht ausgewertet: der Bundeskongress der Linksjugend (06.–08.11.).
 
 ### 2026-12-03 — Der Ausschluss ist vollzogen, die vier Schritte stehen still (Konfidenz 60 % → 60 %)
 
@@ -463,6 +554,12 @@ Für das Urteil über die Partei spielt diese Messung nach der eigenen Regel kei
 > - **Verlangen, erste Woche (04.10.):** Die Bewegung nach vorn, Satzung und Vorgespräche, fühlt sich an wie Einsicht, und genau das ist die Falle. Ohne die vorab festgelegte Regel hätte dieser Sweep die Satzung womöglich schon als Schritt 4 gezählt. Die Präzisierung steht deshalb vor dem 6. Oktober in der Falsifikation, nicht danach.
 > - **Wachpunkt Hauptschauplatz:** Neukölln ist, wo die Kameras stehen. Künftige Sweeps suchen auch daneben: andere Landesverbände, Kommunalparlamente, die Arbeit der BAG Shalom, und die Fälle, in denen die Partei gehandelt hat und niemand darüber berichtet.
 
+> [!question] Sweep 22.12.2026 — ein Urteil, das nach einem Beleg aussieht
+> „Darf Antisemitin genannt werden“ liest sich beim ersten Mal wie „ist Antisemitin“. Der Beschluss sagt das Erste. Ihn als
+> Beleg zu zählen, wäre die bequeme Abkürzung; ihn wegzulassen, weil er unangenehm ist, die andere. Beim verbotenen
+> Moscheeverein ist es ähnlich: Ein Verbot färbt rückwirkend jeden früheren Besuch. Und umgekehrt lud die Ablehnung des
+> Antrags in der LAG dazu ein, den ganzen Bericht als Kampagne abzulegen. Es stehen beide Hälften da.
+
 > [!question] Sweep 03.12.2026 — der Ausschluss, der sich wie ein Schritt anfühlt
 > Der Ausschluss ist das sichtbarste Ereignis seit der Anlage, und er lädt dazu ein, die Stufe gefühlt zu senken. Am
 > 15.11. stand hier, dass er sich so anfühlen würde; jetzt tut er es. Die Zählregel vom 20.10. verbietet es, und sie
@@ -536,6 +633,10 @@ Auf der Buchmesse nennt Susan Neiman die Asymmetrie, die diese Spur zählt: Aiwa
 ### → [[Zeitgeist/Gregor Gysi — Wie kaputt ist die Politik#Die eine Frage und die rote Linie|Gregor Gysi — Wie kaputt ist die Politik?]]
 
 Eine Stimme aus der Partei, die Regeln verlangt: Niemand dürfe das Existenzrecht Israels anzweifeln, „schon gar kein Deutscher“, das habe er auch der Partei- und Fraktionsführung gesagt. Ein Schritt im Sinne dieser Spur ist das nicht, Gysi spricht für sich.
+
+### → [[Michael Roth — Verharmlosen Linke Islamismus#Faktencheck|Michael Roth — Verharmlosen Linke Islamismus?]]
+
+Der frühere SPD-Staatsminister Michael Roth erhebt den Vorwurf eine Stufe breiter, gegen die Linke insgesamt und beim Islamismus. Der Faktencheck der Note hält fest, was für die Berliner Partei belegt ist: einzelne Kontakte, fast alle in Neukölln, keine systematische Zusammenarbeit.
 
 ## Quellen
 
