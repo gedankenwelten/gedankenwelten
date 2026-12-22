@@ -155,7 +155,7 @@ Produktive Spannung über das Tempo: Heinrich fragt, ob der Westen den Krieg bew
 
 ### → [[Ruben Mawick — Als Sanitaeter an der Ukraine-Front]]
 
-Die nötige Gegenstimme im Gleichmut-Spiegel: Wo Heinrich denselben Krieg als Eskalationsmanagement liest, bei dem die Ukraine zwischen den Großmächten verheizt wird, argumentiert Mawick von der Front her für entschlossene Verteidigung. Beide ernst zu nehmen heißt, die unbequeme Lücke auszuhalten — geopolitische Skepsis des Analytikers versus moralische Klarheit des Augenzeugen.
+Zwei, die auf derselben Seite stehen und von verschiedenen Orten sprechen: Heinrich erklärt aus der Ferne, warum die Waffen aus Angst vor Eskalation zu spät und zu wenige kamen, Mawick nennt dieselben Drohungen „Märchen“ und erzählt, wie sich das vorn anfühlt.
 
 ### → [[Martin Sonneborn — Endloser Krieg]]
 

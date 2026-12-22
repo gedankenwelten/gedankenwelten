@@ -2,6 +2,7 @@
 title: Ruben Mawick — DenkerVita
 date: 2026-06-22
 description: "Seit 2023 fährt der westfälische Rettungssanitäter Ruben Mawick als Sanitäter und humanitärer Helfer in die Ukraine — auch nachdem bei Bachmut eine russische Rakete sein Hilfsfahrzeug traf."
+raetsel: "Er trägt das Metall noch im Körper. Und fährt wieder hin."
 tags: [denker-vita, ukraine, krieg, humanitäre-hilfe, deutschland]
 ---
 
@@ -20,17 +21,19 @@ tags: [denker-vita, ukraine, krieg, humanitäre-hilfe, deutschland]
 ## Biographischer Snapshot
 
 > [!info] Wer spricht?
-> **Ruben Mawick**, geboren 2003, aus Westfalen (Kreis Soest, Nordrhein-Westfalen). Ausgebildeter Rettungssanitäter, sieben Monate freiwilliger Wehrdienst bei der Bundeswehr. Seit Juni 2023 immer wieder — bis Anfang 2026 achtmal, jeweils zehn Tage bis sechs Wochen — als Sanitäter und humanitärer Helfer in der Ukraine im Einsatz, nicht als Soldat: Als Sanitäter sei er nützlicher, und ein Vertrag hätte ihn lange gebunden. Am 9. September 2023 überlebte er bei Bachmut den Einschlag einer russischen Panzerabwehrrakete in sein Hilfsfahrzeug; zwei Kameraden starben, er selbst kam mit schweren Verbrennungen davon, die linke Hand voller Splitter. Kein neutraler Beobachter, sondern ein parteiischer, engagierter Augenzeuge: einer, der hingeht, hilft und danach erzählt, was er gesehen hat.
+> **Ruben Mawick**, geboren 2003, aus Westfalen (Kreis Soest, Nordrhein-Westfalen). Ausgebildeter Rettungssanitäter, sieben Monate freiwilliger Wehrdienst bei der Bundeswehr. Seit Juni 2023 immer wieder — bis Sommer 2026 zehnmal, jeweils zehn Tage bis sechs Wochen — als Sanitäter und humanitärer Helfer in der Ukraine im Einsatz, nicht als Soldat: Als Sanitäter sei er nützlicher, und ein Vertrag hätte ihn lange gebunden. Am 9. September 2023 überlebte er bei Bachmut den Einschlag einer russischen Panzerabwehrrakete in sein Hilfsfahrzeug; zwei Kameraden starben, er selbst kam mit schweren Verbrennungen davon, die linke Hand voller Splitter. Kein neutraler Beobachter, sondern ein parteiischer, engagierter Augenzeuge: einer, der hingeht, hilft und danach erzählt, was er gesehen hat.
 
 ## Biografie
 
-*Grundlage sind das lange Gespräch im [Marcant-Podcast](https://www.youtube.com/watch?v=kNvsH_JB70Y) (2026), Porträts des [Bundeswehrverbands](https://www.dbwv.de/aktuelle-themen/blickpunkt/beitrag/sanitaeter-aus-westfalen-berichtet-ueber-erlebnisse-an-der-front-in-der-ukraine) (2025) und von [Euronews](https://www.euronews.com/2025/04/19/why-a-22-year-old-german-is-risking-his-life-for-ukraine) (2025) und der [Bericht der BBC](https://www.bbc.co.uk/news/world-europe-66768351) vom 10.09.2023. Am 19.11.2026 daran neu geprüft.*
+*Grundlage sind das lange Gespräch im [Marcant-Podcast](https://www.youtube.com/watch?v=kNvsH_JB70Y) (2026), Porträts des [Bundeswehrverbands](https://www.dbwv.de/aktuelle-themen/blickpunkt/beitrag/sanitaeter-aus-westfalen-berichtet-ueber-erlebnisse-an-der-front-in-der-ukraine) (2025) und von [Euronews](https://www.euronews.com/2025/04/19/why-a-22-year-old-german-is-risking-his-life-for-ukraine) (2025) und der [Bericht der BBC](https://www.bbc.co.uk/news/world-europe-66768351) vom 10.09.2023. Am 19.11.2026 daran neu geprüft, am 22.12.2026 um JS-Magazin und Soester Anzeiger ergänzt.*
 
 Geschichte und Krieg haben Ruben Mawick schon als Kind beschäftigt; zur Mottowoche am Ende der Schulzeit, „Kindheitshelden“, ging er als Winston Churchill. Er war in der freiwilligen Feuerwehr und half dort 2021, als die Flut kam.
 
 Den Beginn der russischen Vollinvasion erlebte er, mit 18, im Krankenhaus, wegen einer Blutvergiftung, und sah dort am Morgen die Bilder aus Kiew. Der Entschluss stand sofort fest, „ich will jetzt helfen“, nur der Zeitpunkt war schlecht. Erst kamen noch die Prüfung zum Rettungssanitäter und sieben Monate Bundeswehr; eine Woche nach Dienstende, im Juni 2023, stieg er in einen Flixbus Richtung Osten. Geplant war Dnipro, Krankenwagen fahren, weiter weg von der Front. Dann wurde der Kachowka-Staudamm gesprengt, und er fuhr stattdessen in den Süden, ins Flutgebiet bei Cherson.
 
 Dann der 9. September 2023, sein zweiter Einsatz. Bei einer Fahrt in der Nähe von Bachmut, um herauszufinden, wie viele Zivilisten noch in den Dörfern waren und wie man sie evakuieren könnte, traf eine russische Panzerabwehrrakete das Fahrzeug. Es überschlug sich und brannte. Emma Igual, die spanische Leiterin von Road to Relief, war sofort tot; der Kanadier Anthony „Tonko“ Ihnat, schwer am Bein verletzt, starb später, allein. Der Schwede Johan Mathias Thyr und Ruben wurden schwer verletzt. Mit Verbrennungen kam er aus dem Wrack, und mit dem anderen Verwundeten lief er, so erzählt er es, „mehrere Kilometer unter weiterem Artilleriebeschuss“ in Sicherheit. Das Trauma reiste mit zurück nach Deutschland — und doch kehrte er wieder um. Mehrfach. Heute pendelt er zwischen Heimat und Front: Er sammelt im Kreis Soest Infusionen, Spritzen und Verbandsmaterial, bringt sie in die Ukraine und hält in ganz Deutschland Vorträge über das, was er gesehen hat.
+
+Seine Stelle im Rettungsdienst hat er dafür auf die Hälfte reduziert ([JS-Magazin 9/2026](https://www.js-magazin.de/Heftarchiv/2026/JS-2026-09_Gesamt.pdf)). Im Oktober 2026 bekam er nach eigenen Worten den Orden des Heiligen Panteleimon, den eine ukrainische Bürgerinitiative an Menschen im Gesundheitswesen vergibt. Reden will er vor allem mit denen, die anderer Meinung sind: „Ich will halt die erreichen, die mir eher widersprechen“ ([Soester Anzeiger, 28.10.2026](https://www.soester-anzeiger.de/lokales/werl/ein-podcast-brachte-10-000-euro-23-jaehriger-werler-kaempft-mit-reichweite-fuer-die-ukraine-94561376.html)).
 
 ## Öffentliche Arbeit, Kanäle & Engagement
 
@@ -51,15 +54,16 @@ Ruben Mawick hat kein Buch geschrieben — sein Werk ist die Tat und das Erzähl
 
 ## Kernthesen
 
-1. **Das eigene Leben wiegt nicht mehr als das eines ukrainischen Kindes.** „Sorry, dass ich halt mein Leben nicht als Mehrwert ansehe als das von dem ukrainischen Kind“, sagt er, genervt vom Vorwurf, er habe ein Helfersyndrom. Von anderen verlangt er das nicht: „ist doch vollkommen in Ordnung, dass du in Deutschland bist.“
+1. **Das eigene Leben wiegt nicht mehr als das eines ukrainischen Kindes.** „Sorry, dass ich halt mein Leben nicht als mehr wert ansehe als das von dem ukrainischen Kind“, sagt er, genervt vom Vorwurf, er habe ein Helfersyndrom. Von anderen verlangt er das nicht: „ist doch vollkommen in Ordnung, dass du in Deutschland bist.“
 2. **Der Drohnenkrieg holt das Hinterland ein.** Die Arbeit hinter der Front, die er immer gemacht hat, ist in seinem Gebiet seit diesem Jahr auch gefährlich geworden, weil die Drohnen weiter reichen. Was „Front“ heißt, verschiebt sich.
 3. **Für die Wehrpflicht, aus nüchternen Gründen.** „Ich wünschte, wir bräuchten die nicht“, aber eine fähige Abwehr brauche sie; er hofft, sie nie anwenden zu müssen und die Zahlen freiwillig zu schaffen. Würde Deutschland die Ukraine „richtig gut“ unterstützen, sei das Thema „sofort wieder weg“. Wer dagegen auf die Straße geht, nutzt für ihn eine Freiheit, die es zu schützen gilt.
 4. **„Erwarte das Unerwartete.“** Die Lehre der Front: Planbarkeit ist eine Illusion; wer überleben und helfen will, muss mit dem rechnen, was sich nicht ausrechnen lässt.
-5. **Fliehen ist ein Luxus.** „Wir reden immer aus diesem Luxus heraus mit dem Fliehen“: Wer sagt, dann gehe er eben, hat eine Wahl, die die alte Frau nicht hat, die ihr Leben aus 60 oder 80 Jahren in einen Jutebeutel packen muss.
+5. **Versorgt wird nach der Wunde.** „Jeder russische Verlust ist gut“, sagt er, am besten gefangen, sonst verwundet, und erst zuletzt tot. Gleich darauf: „Ich würde mein Leben auch riskieren für einen russischen Soldaten.“ Lägen ein Russe und ein Ukrainer nebeneinander, ginge es danach, wer schlimmer verletzt ist und wen er eher retten kann.
+6. **Fliehen ist ein Luxus.** „Wir reden immer aus diesem Luxus heraus mit dem Fliehen“: Wer sagt, dann gehe er eben, hat eine Wahl, die die alte Frau nicht hat, die ihr Leben aus 60 oder 80 Jahren in einen Jutebeutel packen muss.
 
 ## Politische Einordnung
 
-Mawick steht klar und engagiert auf der Seite der Ukraine. Er befürwortet die Wehrpflicht und die Lieferung weitreichender Waffen (Taurus); sein Eintreten für Verteidigungsfähigkeit kommt aus der Nähe zur Front, aus dem, was er dort gesehen hat. Er werde „mehrheitlich als Nazi beschimpft, obwohl ich auch Videos gegen die AfD poste“, sagt er, manchmal auch als Kommunist. Ein Teil der Vorwürfe hängt an seiner Arbeit mit der 3. Sturmbrigade, die aus ehemaligen Asow-Kämpfern hervorging, „die ganz rechten“, wie er selbst sagt. Ihm deshalb Rechtssein vorzuwerfen, nennt er „Schwachsinn“; Nazi-Symbolik mancher Soldaten deutet er als Feindschaft gegen Russland, nicht als Weltanschauung. Diese Lesart ist seine.
+Mawick steht klar und engagiert auf der Seite der Ukraine. Er befürwortet die Wehrpflicht und die Lieferung weitreichender Waffen (Taurus); sein Eintreten für Verteidigungsfähigkeit kommt aus der Nähe zur Front, aus dem, was er dort gesehen hat. Er werde „mehrheitlich als Nazi beschimpft, obwohl ich auch Videos gegen die AfD poste“, sagt er, manchmal auch als Kommunist. Ein Teil der Vorwürfe hängt an seiner Arbeit mit der 3. Sturmbrigade, die aus ehemaligen Asow-Kämpfern hervorging, „die ganz rechten“, wie er selbst sagt. Ihm deshalb Rechtssein vorzuwerfen, nennt er „Schwachsinn“; Nazi-Symbolik mancher Soldaten deutet er als Feindschaft gegen Russland, nicht als Weltanschauung; dass es dort auch „waschechte Nazis“ gibt, sagt er selbst. Diese Lesart ist seine, Recherchen fanden in der Brigade [[Zeitgeist/Ruben Mawick — Als Sanitaeter an der Ukraine-Front#Faktencheck|auch offene Neonazis]].
 
 ## Verbindungen zu anderen Denkern
 
@@ -69,8 +73,7 @@ Mawick steht klar und engagiert auf der Seite der Ukraine. Er befürwortet die W
 - [[DenkerVita/Joerg Baberowski|Jörg Baberowski]] — Baberowski denkt Gewalt als eigene Logik, nicht ableitbar aus Ideologie, und stellt die Frage nach Sinn und Tod ins Zentrum; Mawick lebt genau diesen Raum der Gewalt und zieht daraus seine paradoxe Ruhe — das eigene Leben wiegt nicht mehr als das eines ukrainischen Kindes. Theorie der Gewalt und Erfahrung der Gewalt schauen einander hier in die Augen.
 - [[DenkerVita/Marcant|Marcant]] — Zwei Junge, die dorthin gehen, wo es unbequem wird — Marcant ins rechtsextreme Demonstrationsgelände, Mawick an die Front; beide lagerlos, beide angefeindet, beide auf die unbequeme Begegnung statt die bequeme Distanz setzend. Nicht zufällig führte Marcant das zentrale Langgespräch mit Mawick: zwei Spielarten desselben Mutes, sich nicht zu entziehen.
 - [[DenkerVita/Torsten Heinrich|Torsten Heinrich]] — Zwei, die auf derselben Seite stehen und von verschiedenen Orten sprechen: Heinrich fragt, ob die Ukraine bewusst geopfert werde, um Russland zu schwächen, und hält das eher für Zufall als für Kalkül; die Waffen kamen zu spät und zu wenige, aus Angst vor Eskalation. Mawick steht parteiisch für das Weiterkämpfen und nennt das Fliehen einen Luxus, den nicht jeder hat. Der eine erklärt aus der Ferne, warum die Hilfe nie reichte, der andere spricht von der Front.
-
-→ Verwandt, aber (noch) ohne eigene Vita: [[Herfried Münkler — Muss es Kriege geben]] — Münklers These der postheroischen Gesellschaft, die das Opfer nicht mehr denken kann, ist die soziologische Folie, vor der Mawicks Bereitschaft, für andere ins Feuer zu gehen, als Anachronismus *und* als Korrektiv erscheint.
+- [[DenkerVita/Herfried Münkler|Herfried Münkler]] — Münklers These der postheroischen Gesellschaft, die das Opfer nicht mehr denken kann, ist die soziologische Folie, vor der Mawicks Bereitschaft, für andere ins Feuer zu gehen, als Anachronismus *und* als Korrektiv erscheint.
 
 ## Gedankenwelten-Notes
 
@@ -78,6 +81,7 @@ Mawick steht klar und engagiert auf der Seite der Ukraine. Er befürwortet die W
 
 ## Quellen
 
+- JS-Magazin 9/2026, Max Wochinger: Reportage aus einem Einsatz im April 2026 · Soester Anzeiger, Caira Shuttleworth, 28.10.2026 — Zahl der Reisen, Teilzeit, Orden, Vorträge
 - MARCANT-PODCAST #11: [So ist es WIRKLICH an der FRONT](https://www.youtube.com/watch?v=kNvsH_JB70Y), 2026 — Kindheit, Feuerwehr, Blutvergiftung, Bundeswehr, Flixbus, 9. September, Kernthesen (Transkript `Gedankenwelten/Transkripte/Mawick_Front_Transkript.txt`)
 - Deutscher BundeswehrVerband: [Sanitäter aus Westfalen berichtet über Erlebnisse an der Front in der Ukraine](https://www.dbwv.de/aktuelle-themen/blickpunkt/beitrag/sanitaeter-aus-westfalen-berichtet-ueber-erlebnisse-an-der-front-in-der-ukraine), 2025 — Kreis Soest, sieben Monate Wehrdienst, Panzerabwehrrakete, Weg in Sicherheit, Vortragsziel
 - Euronews: [Why a 22-year-old German is risking his life for Ukraine](https://www.euronews.com/2025/04/19/why-a-22-year-old-german-is-risking-his-life-for-ukraine), 19.04.2025 — Alter, Ziel Dnipro und Umweg nach dem Dammbruch, der 9. September, Rückkehr

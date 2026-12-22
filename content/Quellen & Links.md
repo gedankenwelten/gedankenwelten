@@ -7,6 +7,17 @@ tags:
 ---
 
 
+## Ruben Mawick — Als Sanitäter an der Ukraine-Front
+
+| | |
+|---|---|
+| **Gespräch** | [So ist es WIRKLICH an der FRONT](https://www.youtube.com/watch?v=kNvsH_JB70Y) (MARCANT PODCAST #11, 06.06.2026, 194 Min.) |
+| **Seither** | [Soester Anzeiger, 28.10.2026](https://www.soester-anzeiger.de/lokales/werl/ein-podcast-brachte-10-000-euro-23-jaehriger-werler-kaempft-mit-reichweite-fuer-die-ukraine-94561376.html) · [JS-Magazin 9/2026](https://www.js-magazin.de/Heftarchiv/2026/JS-2026-09_Gesamt.pdf) · [The Diplomat in Spain zu Emma Igual](https://thediplomatinspain.com/en/2023/09/23/icc-prosecutor-confirms-to-albares-that-he-will-personally-investigate-the-death-of-emma-igual/) |
+| **Faktencheck** | [UN News zu Angriffen auf das Gesundheitswesen](https://news.un.org/en/story/2026/10/1168603) · [Human Rights Watch: Cherson](https://www.hrw.org/report/2025/06/03/hunted-from-above/russias-use-of-drones-to-attack-civilians-in-kherson-ukraine) · [Human Rights Watch: Mariupol](https://www.hrw.org/feature/russia-ukraine-war-mariupol/report) · [OHCHR zu Butscha](https://ukraine.ohchr.org/sites/default/files/2025-07/2022-12-07%20OHCHR%20Thematic%20Report%20Killings%20-%20ENG.pdf) |
+| **Notiz** | [[Zeitgeist/Ruben Mawick — Als Sanitaeter an der Ukraine-Front\|Ruben Mawick — Als Sanitäter an der Ukraine-Front]] · Vita [[DenkerVita/Ruben Mawick\|Ruben Mawick]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Mawick_Front_Transkript.txt` |
+
+
 ## Aileen Oeberst — Falsche Erinnerungen
 
 | | |

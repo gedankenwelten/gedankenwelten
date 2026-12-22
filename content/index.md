@@ -32,6 +32,10 @@ Die Gedankenwelten (luc)
 >
 > Reicht es für eine Schuld, dabei gewesen zu sein? Ein Staatsanwalt, 98 Jahre alt, erzählt, wie Auschwitz 1963 in Frankfurt vor Gericht kam und woran er scheiterte.
 
+> **22.12.** — [[Zeitgeist/Ruben Mawick — Als Sanitaeter an der Ukraine-Front|Ruben Mawick — Als Sanitäter an der Ukraine-Front]]
+>
+> Ein 22-jähriger Deutscher, immer wieder freiwillig als Sanitäter in der Ukraine, überlebt einen Raketeneinschlag, der zwei Freunde tötet — und kehrt zurück. Ein Augenzeugnis über Krieg, Trauma und die Frage, wofür man sterben würde.
+
 > **21.12.** — [[Zeitgeist/Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen|Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen?]]
 >
 > Groß gedruckt wird die Angst, klein der Rückgang: Mats Schönauer legt ein Jahr BILD-Titelseiten neben den ersten Wahlsieg der AfD in einem Land. Messen lässt sich die Wirkung nicht, die Rügen kosten nichts.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Wer Verrohung nur am Täter erklärt, schützt die Strukturen, die sie hervorbringen. Heitmeyer fragt, was Markt, Vereinzelung, Netz und Krisen aus uns machen.
 
-> **21.12.** — [[Zeitgeist/Michael Roth — Verharmlosen Linke Islamismus|Michael Roth — Verharmlosen Linke Islamismus?]]
->
-> Ein schwuler Christ und Sozialdemokrat fragt seine eigene Familie, warum sie beim Islamismus leiser wird. Seine Antwort: ein alter Denkfehler in neuem Gewand. Was davon trägt, und wo er selbst vereinfacht.
-
-> → *15 weitere in* [[Zeitgeist]]
+> → *16 weitere in* [[Zeitgeist]]
 
 ### Denker
 
