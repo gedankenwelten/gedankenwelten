@@ -32,7 +32,8 @@ Gedankenwelten/
   wir sind die Gedankenwelten“). „Cortex“ ist der private Name des Projektordners. In Notes, Viten, Panoramen,
   Spuren und den öffentlichen Einzelseiten steht stattdessen **die Gedankenwelten**, **wir / bei uns / unsere
   Note** oder, wo es um die Arbeitsweise geht, **die Werkstatt**. Die Hirnrinde darf Cortex heißen. Prüfung:
-  `python3 .claude/scripts/cortex_wort.py` (läuft im Sync mit, warnt nur). Anlass: 36 Stellen im Bestand, am
+  `python3 .claude/scripts/cortex_wort.py` (läuft im Sync mit, warnt nur). Seit 22.12.2026
+  meldet sie auch Kleingeschriebenes („cortex-lint“ in Korrekturnotizen) und den Klarnamen, wo **Luc** stehen muss. Anlass: 36 Stellen im Bestand, am
   15.11. umgeschrieben (u. a. „Grundlage der Cortex-Note“ in Viten, „dieser Cortex“ bei Simanowski).
 
 ## Recherche statt Gedächtnis (seit 03.11.2026, Andreas' Ja)

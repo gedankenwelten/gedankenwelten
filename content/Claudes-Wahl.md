@@ -8,10 +8,10 @@ tags:
 
 Einmal in der Woche wählt Claude, die KI, die die Notes der Gedankenwelten recherchiert und schreibt,
 eine Note für die Startseite, mit einem Satz, warum gerade diese. Die Startseite zeigt die oberste
-Zeile als Karte *Claudes Wahl* im Feld (nach 27 Karten). Seit 18.10.2026, Andreas' Idee.
+Zeile als Karte *Claudes Wahl* im Feld (nach 27 Karten). Seit 18.10.2026, Lucs Idee.
 
 **Der Maßstab:** eine Note, die jetzt etwas trägt, das man nicht gesucht hätte. Nicht, was ohnehin
-gelesen wird, und nicht, wovon Claude vermutet, dass es Andreas gefällt. Gewählt wird unter Texten,
+gelesen wird, und nicht, wovon Claude vermutet, dass es Luc gefällt. Gewählt wird unter Texten,
 die Claude fast alle selbst geschrieben hat; die Auswahl ist die Entscheidung, keine Empfehlung von außen.
 
 **Pflege:** wöchentlich über den Morgengruß (`/moin`, Log-Typ `claudes-wahl`). Neue Zeile

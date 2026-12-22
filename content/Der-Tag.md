@@ -8,7 +8,7 @@ tags:
 
 An einem besonderen Tag (Welttag, Gedenktag, Jahrestag) steht auf der Startseite von gedankenwelten.org
 ganz oben eine Karte über alle Spalten: ein paar Sätze zum Tag, darunter die Tagesnote und Notes aus dem
-Bestand, die dazu passen. Seit 10.11.2026, Andreas' Idee vom 30.10.
+Bestand, die dazu passen. Seit 10.11.2026, Lucs Idee vom 30.10.
 
 **Nicht jeder Tag trägt.** Ohne Eintrag gibt es keine Karte, und ein leerer Platz ist besser als ein dünner.
 

@@ -834,7 +834,7 @@ tags:
 | **Buch** | *Ultra-Processed People* (2023), dt. *Gefährlich lecker* — [genialokal](https://www.genialokal.de/Suche/?q=van+tulleken+gefaehrlich+lecker) |
 | **Notiz** | [[Geistesblitz/Chris van Tulleken — Ultra-verarbeitete Lebensmittel]] · [[DenkerVita/Chris van Tulleken]] |
 | **Transkript** | `Gedankenwelten/Transkripte/vanTulleken_UPF_RoyalInstitution_Transkript.txt` |
-| **Anlass** | Auf Andreas' Frage nach einer besseren Quelle als [LebenUSA — „USA: Das nennt ihr noch ESSEN?“](https://www.youtube.com/watch?v=i-hgfC--hX4) |
+| **Anlass** | Auf Lucs Frage nach einer besseren Quelle als [LebenUSA — „USA: Das nennt ihr noch ESSEN?“](https://www.youtube.com/watch?v=i-hgfC--hX4) |
 
 ## Michael Moss — Salz, Zucker, Fett (Cornell University, 2016 · TVO, 2013)
 

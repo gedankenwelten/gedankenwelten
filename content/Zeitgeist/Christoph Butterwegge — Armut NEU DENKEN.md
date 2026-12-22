@@ -119,7 +119,7 @@ Butterwegge ist klar: Steuern und Umsteuern alleine reichen nicht. Es braucht ei
 
 > [!warning] Nicht belegt — „über 1 Million Wohnungslose, 56.000 Obdachlose“
 > Woher Butterwegge diese Zahlen hat, sagt er im Video nicht. Die amtlichen Zahlen liegen deutlich darunter: Ende Januar 2026 waren in Deutschland 452.900 wohnungslose Menschen untergebracht ([Destatis, 2026](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/06/PD26_222_229.html)). Wer auf der Straße lebt, ist darin nicht enthalten; das waren nach dem Wohnungslosenbericht des Bundes Anfang 2024 rund 47.300 Menschen, auf der Straße oder in Behelfsunterkünften ([Bundesbauministerium, 08.01.2025](https://www.bmwsb.bund.de/SharedDocs/pressemitteilungen/DE/2025/01/Wohnungslosenbericht.html)). Das Problem ist real, die genannte Größenordnung findet sich in den amtlichen Zahlen aber nicht. → auch [[Zeitgeist/Harry Pfau — Harry macht satt|Harry Pfau — Harry macht satt]]
-> *(Ergänzt 16.11.2026, cortex-lint.)*
+> *(Ergänzt 16.11.2026.)*
 
 
 > [!success] Bestätigt — 13,3 Mio. Armutsgefährdete
