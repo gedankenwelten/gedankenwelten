@@ -185,7 +185,7 @@ Spiegelbildliches Schweigen: Saragusti beschreibt die Selbstzensur der israelisc
 
 ### → [[Yonatan Zeigen — A Place For Us All]]
 
-Aufgezeichnet auf derselben Tel-Aviv-Reise von Jung & Naiv, nur zwei Tage später — und die perfekte Gegenprobe: Saragusti zeigt, wie Israels Öffentlichkeit die eigene palästinensische Minderheit und Gaza aus dem Blick verliert; Zeigen macht genau diese Unsichtbaren zum Programm einer jüdisch-arabischen Partei. Diagnose und politische Antwort aus derselben Stadt.
+Aufgezeichnet auf derselben Tel-Aviv-Reise von Jung & Naiv, einen Tag später. Zeigen stimmt Saragusti zu: Die israelischen Medien hätten sich selbst den Stecker gezogen, der Staat habe es nicht angeordnet. Dazu kämen staatliche Vorteile für den Sender Channel 14. Er wollte 2026 mit einer jüdisch-arabischen Partei in die Knesset; sie zog sich vor der Wahl zurück.
 
 ### → [[Adam Johnson - How to Sell a Genocide]]
 

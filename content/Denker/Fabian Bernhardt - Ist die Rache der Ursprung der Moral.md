@@ -194,7 +194,7 @@ In einer Welt, die global alles andere als gerecht eingerichtet ist, simuliert d
 
 ### → [[Yonatan Zeigen — A Place For Us All]]
 
-Der Praxistest zur Theorie: Zeigen, Sohn der am 7. Oktober ermordeten Vivian Silver, hätte jeden Grund zur Vergeltung — und weist sie zurück, nicht als moralische Geste, sondern als Sicherheitskalkül: Unterdrückung erzeugt Widerstand, also gibt es Sicherheit nur durch Gleichheit.
+Zeigen ist der Sohn der am 7. Oktober ermordeten Vivian Silver. Er beschreibt, dass ihr Tod in ihm ein tiefes Gefühl der Verantwortung weckte, und sagt, er rechtfertige keine Gewalt, von keiner Seite. Sein Argument für den Frieden ist auch eines der Sicherheit: Wer unterdrückt, bekomme Widerstand.
 
 ### → [[Pankaj Mishra — Zeitalter des Zorns]]
 

@@ -270,7 +270,7 @@ Beide Notes stellen dieselbe unbequeme Frage an die Befreiung. Legun begleitet e
 
 ### → [[Yonatan Zeigen — A Place For Us All]]
 
-Dieselbe Wendung von Verlust in öffentliche Arbeit statt in Rache, mit einem entscheidenden Unterschied im Ausgangspunkt: Zeigen hörte am Telefon, wie seine Mutter starb — Gewissheit, aus der eine Kandidatur wurde. Alomar hat keine Gewissheit; ihr Vater ist seit 2014 vermisst, und ihre Arbeit hat darum ein Ziel, das Zeigens Weg nicht kennt: die Suche nach den Verschollenen.
+Beide machen aus einem Verlust öffentliche Arbeit. Zeigens Mutter galt nach dem 7. Oktober 2023 gut fünf Wochen lang als Geisel, dann kam die Bestätigung ihres Todes. Alomars Vater ist seit 2014 vermisst, und zu ihren Forderungen gehört die Suche nach den Verschollenen.
 
 ### → [[Adam Johnson - How to Sell a Genocide|Adam Johnson — How to Sell a Genocide]]
 

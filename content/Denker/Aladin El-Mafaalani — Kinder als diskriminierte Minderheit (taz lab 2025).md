@@ -339,7 +339,7 @@ Gut ein Jahr später, auf der Utopie-Konferenz der Leuphana, sitzt El-Mafaalani 
 
 ### → [[Yonatan Zeigen — A Place For Us All]]
 
-Dieselbe analytische Bewegung an anderem Gegenstand: Zeigen liest die Mordwelle in der arabischen Gesellschaft Israels als Systemversagen statt Kultur — Diskriminierung in Bildung, Wohnen, Arbeitsmarkt treibt in die organisierte Kriminalität; das „so sind die eben“ verschleiert fehlenden Ressourcenzugang.
+Auch Zeigen sucht die Ursache in den Verhältnissen: Die Morde in der arabischen Gesellschaft Israels erklärt er mit Benachteiligung in Bildung, Wohlfahrt, Arbeit und Wohnen, die Menschen in die organisierte Kriminalität treibe. Die Brücke zu den Kindern ist unsere.
 
 - [[Malala Yousafzai — Ein optimistischer Blick auf die Zukunft der Maedchenbildung]] — dieselbe Tischmetapher, angewandt auf Mädchen statt auf Kinder als demografische Minderheit: Malalas „Raum schaffen für Frauen an jenen Tischen, an denen über ihre Zukunft entschieden wird" ist El-Mafaalanis Mechanismus der Unsichtbarkeit — wer keine Stimme im Raum hat, dessen Anliegen „flutscht durch". Malala zeigt die Budget-Logik konkret (Mädchenbildung wird in der Krise stillschweigend gestrichen), El-Mafaalani die strukturelle Theorie dahinter
 - [[Aladin El-Mafaalani — Misstrauensgemeinschaften und was die AfD wirklich stoppt (taz FUTURZWEI-Talk)]] — derselbe Denker, zwei Bücher: dort Vertrauen/Misstrauen als politische Kraft, hier Demografie/Kindheit als blinder Fleck der Demokratie; beide Bücher erschienen 2025, beide diagnostizieren strukturelle Demokratieschwächen

@@ -846,7 +846,7 @@ Der Medien-Mechanismus hinter dem Aufmerksamkeits-Schwund, den diese Spur misst:
 
 ### → [[Yonatan Zeigen — A Place For Us All]]
 
-Die politische Gegenbewegung von innen: Der Sohn der am 7.10. ermordeten Vivian Silver kandidierte bei der Knesset-Wahl am 27.10.2026 für die jüdisch-arabische Partei Makom Lekulanu (Jung & Naiv 837). Die Spur verfolgt die Rechenschaft vor Gerichten, Zeigen setzte auf Veränderung über das Parlament.
+Die politische Gegenbewegung von innen: Der Sohn der am 7.10. ermordeten Vivian Silver wollte bei der Knesset-Wahl am 27.10.2026 für die jüdisch-arabische Partei Makom Lekulanu antreten (Jung & Naiv 837); die Partei zog sich am 08.09. zurück. Die Spur verfolgt die Rechenschaft vor Gerichten, Zeigen setzte auf Veränderung über das Parlament.
 
 ### → [[Spuren/USA-ICE-Einwanderungsvollzug-im-Schatten-der-Aufmerksamkeit|USA & ICE]] · [[Spuren/Epstein-und-der-Schutz-von-Eliten|Epstein und der Schutz von Eliten]]
 

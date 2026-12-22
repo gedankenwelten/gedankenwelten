@@ -163,7 +163,7 @@ Damit ist der Kreis geschlossen. Ein Recht, das ihm recht gibt (San Remo, Völke
 
 > [!danger] Falsch — „Auf arabischer Seite gibt es keine einzige Friedensorganisation. Nicht eine."
 > Medad stellt diese Behauptung zweimal und mit Nachdruck auf, und sie ist unhaltbar. **Taghyeer** („Wandel") ist die palästinensische nationale Bewegung für Gewaltfreiheit, gegründet von palästinensischen Gemeindeführern um den Aktivisten Ali Abu Awwad. **Combatants for Peace** besteht aus ehemaligen israelischen *und* palästinensischen Kämpfern, die die Waffen niederlegten. Der **Parents Circle – Families Forum** vereint über 600 israelische und palästinensische Familien, die Angehörige verloren haben. Dazu kommt ein ganzes Netzwerk unter dem Dach der *Alliance for Middle East Peace*.
-> Bemerkenswert: Ayalon sitzt in keinem davon, aber **Yonatan Zeigen** sitzt im Vorstand des Parents Circle — die Organisation, deren Existenz Medad bestreitet, kommt in derselben Interviewreihe zwei Folgen früher vor.
+> Bemerkenswert: Ayalon sitzt in keinem davon, aber **Yonatan Zeigen** sitzt im Vorstand des Parents Circle — die Organisation, deren Existenz Medad bestreitet, kommt in derselben Interviewreihe drei Folgen früher vor.
 > Quellen: [Taghyeer — Alliance for Middle East Peace](https://www.allmep.org/allmep_member/taghyeer/) · [Combatants for Peace](https://en.wikipedia.org/wiki/Sulaiman_Khatib)
 
 > [!warning] Vereinfacht — „Er ist nicht korrupt, die Richter sagten der Anklage, sie solle es fallenlassen"
@@ -201,7 +201,7 @@ Medad sagt, es gebe auf palästinensischer Seite keine einzige Friedensorganisat
 
 ### → [[Yonatan Zeigen — A Place For Us All]]
 
-Zeigen sitzt im Vorstand des Parents Circle — jener israelisch-palästinensischen Organisation Hinterbliebener, deren Existenz Medad zwei Folgen später bestreitet. Innerhalb derselben Interviewreihe widerlegt sich die Behauptung von selbst.
+Zeigen sitzt im Vorstand des Parents Circle — jener israelisch-palästinensischen Organisation Hinterbliebener, deren Existenz Medad drei Folgen später bestreitet. Innerhalb derselben Interviewreihe widerlegt sich die Behauptung von selbst.
 
 ### → [[Spuren/Israel-Gaza-Voelkerrecht-im-Schatten-der-Aufmerksamkeit|Israel und Gaza — Völkerrecht im Schatten der Aufmerksamkeit]]
 

@@ -248,7 +248,7 @@ Zwei Deutungen desselben Abgrunds. Levinas liest Auschwitz als Konsequenz eines 
 
 ### → [[Yonatan Zeigen — A Place For Us All]]
 
-Bubers politische Konsequenz aus dem Ich–Du war der Binationalismus — ein Land für zwei Völker mit gleichen Rechten. Zeigens jüdisch-arabische Parität bis in die Parteispitze ist diese Idee hundert Jahre später als Parteiarbeit. Und seine Verantwortung, die am Telefon mit der sterbenden Mutter aus der Ohnmacht kam, ist näher bei Levinas: auferlegt, nicht gewählt, vor jeder Beziehung da.
+Bubers politische Konsequenz aus dem Ich–Du war der Binationalismus — ein Land für zwei Völker mit gleichen Rechten. Zeigen hält zwei Staaten mit geteiltem Heimatland für machbarer, seine Partei besetzte ihre Spitze aber jüdisch und arabisch zu gleichen Teilen. Die Verantwortung, von der er spricht, begann mit dem Tod seiner Mutter; bei Levinas ist sie vor jeder Beziehung da.
 
 ### → [[Polarisierung als Ideologisierungsfalle]]
 

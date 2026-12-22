@@ -1,12 +1,14 @@
 ---
 title: Yonatan Zeigen — DenkerVita
-description: "Als die Hamas am 7. Oktober seine Mutter Vivian Silver ermordete, war Yonatan Zeigen mit ihr am Telefon. Er antwortet mit Politik für jüdisch-arabische Gleichheit und verweigert die Rache."
+description: "Die Hamas ermordete am 7. Oktober seine Mutter Vivian Silver. Yonatan Zeigen sagt, mehr Krieg lindere seinen Schmerz nicht, und arbeitet seither mit Palästinensern für den Frieden."
+raetsel: "Es ist noch derselbe Weg nach Hause. Nur das Haus ist keines mehr."
+aktualisiert: 22.12.2026
 tags: [denker-vita, israel, frieden, aktivismus]
 ---
 
 # Yonatan Zeigen — DenkerVita
 
-![[assets/Yonatan-Zeigen-vita-banner.jpg|Nachtszene: Eine Frau schwebt mit einer weißen Taube vor einer Mondsichel, ein Faden führt zur Kamera eines Jungen auf einer Wiese, unten ein Dorf, in dem ein Haus brennt, dazu eine zweite Taube, ein Ölzweig und ein Paar.|1200]]
+![[assets/Yonatan-Zeigen-vita-banner.jpg|Nachtszene: Eine Frau schwebt mit einer weißen Taube vor einer Mondsichel, eine gelbe Telefonschnur führt zu einem jungen Mann auf einer Wiese, der einen Apparat hält, halb Telefon, halb Kamera, unten ein Dorf, in dem ein Haus brennt, dazu eine zweite Taube, ein Ölzweig und ein Paar.|1200]]
 
 <details><summary>🎨</summary>
 
@@ -16,52 +18,63 @@ tags: [denker-vita, israel, frieden, aktivismus]
 
 </details>
 
-> [!info] Wer spricht?
-> Yonatan Zeigen ist israelischer Friedensaktivist, Sozialarbeiter und ausgebildeter Mediator aus Tel Aviv-Jaffa, aufgewachsen im Kibbuz Be'eri an der Gaza-Grenze. Seine Mutter, die israelisch-kanadische Friedensaktivistin Vivian Silver, wurde am 7. Oktober 2023 in ihrem Haus ermordet — während er mit ihr am Telefon war. Aus dieser Trauer heraus gab er seinen Beruf auf und kehrte ins Zentrum der israelischen Friedensbewegung zurück. Er kandidiert nun für die neue jüdisch-arabische Partei *Makom Lekulanu* („A Place For Us All") zur Knesset-Wahl im Oktober 2026.
+> [!info] Wer ist das?
+> Yonatan Zeigen ist israelischer Friedensaktivist und lebt in Tel Aviv. Er war Anwalt, dann Sozialarbeiter, und wuchs im Kibbuz Be'eri an der Grenze zu Gaza auf. Seine Mutter, die israelisch-kanadische Friedensaktivistin Vivian Silver, wurde dort am 7. Oktober 2023 von der Hamas ermordet. Danach gab er seinen Beruf auf. Heute arbeitet er im Parents Circle – Families Forum, in dem israelische und palästinensische Hinterbliebene zusammenkommen. 2026 gehörte er zu den Gründungskandidaten der jüdisch-arabischen Partei *Makom Lekulanu* („A Place For Us All“), die sich sieben Wochen vor der Knesset-Wahl zurückzog.
 
 ## Biografie
 
-- **Herkunft:** Aufgewachsen im Kibbuz Be'eri, wenige Kilometer von der Grenze zu Gaza — einer der am 7. Oktober 2023 am schwersten getroffenen Orte. Lebt heute in Tel Aviv-Jaffa.
-- **Beruf:** Sozialarbeiter und ausgebildeter Mediator. Bachelor in Rechtswissenschaft, Master in klinischer Sozialarbeit.
-- **Familie:** Jüngster Sohn von **Vivian Silver** (1949–2023), einer aus Winnipeg (Kanada) stammenden Friedensaktivistin, die über 30 Jahre in Be'eri lebte, Mitbegründerin von *Women Wage Peace* war und jahrelang kranke Gazaner zur Behandlung in israelische Krankenhäuser fuhr.
+- **Herkunft:** Kibbuz Be'eri, wenige Kilometer von Gaza, einer der am 7. Oktober 2023 am schwersten getroffenen Orte. Heute lebt er in Tel Aviv und hat drei Kinder.
+- **Beruf:** Jurastudium, mit dem Ziel, Menschenrechtsanwalt zu werden, einige Zeit als Anwalt, dann ein Master in Sozialarbeit.
+- **Wehrdienst:** Er verweigerte ihn und wurde dafür nach eigenen Worten eine Zeit lang in seiner Gemeinschaft gemieden, ins Gefängnis musste er nicht.
+- **Familie:** Der jüngere von zwei Söhnen Vivian Silvers (1949–2023), der ältere heißt Chen ([The Canadian Jewish News](https://thecjn.ca/news/vivian-silvers-sons-continue-her-work-and-legacy-of-building-peace-in-israel/)). Silver stammte aus Winnipeg, lebte über dreißig Jahre in Be'eri, gründete *Women Wage Peace* mit und fuhr kranke Menschen aus Gaza zur Behandlung in israelische Krankenhäuser.
 
-**Der Wendepunkt — 7. Oktober 2023.** An jenem Morgen versteckte sich die 74-jährige Vivian Silver in ihrem Schutzraum, während Hamas-Kämpfer in ihr Haus eindrangen. Yonatan war mit ihr am Telefon, bis sie verstummen musste, um nicht gefunden zu werden — der Austausch lief weiter über Textnachrichten. Ihre letzten Zeilen an ihn, um 10:54 Uhr: *„I'm with you"*, schrieb er. *„I feel you"*, antwortete sie. Dann Stille. Über einen Monat lang galt sie als Geisel in Gaza; erst im November wurde durch DNA-Analyse bestätigt, dass sie am 7. Oktober in ihrem niedergebrannten Haus gestorben war.
+**Das politische Koma.** In den Neunzigern, mit den Abkommen von Oslo, schien Frieden zum Greifen nah. Er engagierte sich im Westjordanland, dann kamen die Gaza-Kriege. 2014, als sein erstes Kind geboren wurde, zog er sich zurück und sorgte für die eigene Familie. Er nennt das sein „politisches Koma“ und sagt, er schäme sich dafür ([Jung & Naiv, ▶ 10:45](https://www.youtube.com/watch?v=UbbyQpvopw4&t=645)).
 
-**Der Weg von der Trauer in die Politik.** Zeigen beschreibt den Tod seiner Mutter als Moment, der „ihn wachgerüttelt" habe — und ein starkes Gefühl der Verantwortung auslöste, sich für Veränderung einzusetzen. Seine Überzeugung: Ihr Tod und der so vieler anderer war und ist *vermeidbar*. Er kündigte seine Stelle als Sozialarbeiter, um das Lebenswerk seiner Mutter fortzusetzen — Frieden zwischen Israelis und Palästinensern. Im Jahr nach dem Anschlag sprach er in Medien, hielt Reden, pflegte Kontakte zu Diplomaten und traf im Ausland Regierungsvertreter. 2026 machte er den Schritt von der Bewegung in die Parteipolitik: Er steht auf der Liste von *Makom Lekulanu*.
+**Der 7. Oktober 2023.** Die 74-jährige Vivian Silver versteckte sich in ihrem Schutzraum, während Bewaffnete der Hamas in ihr Haus eindrangen. Zeigen hörte am Telefon Schüsse vor ihrem Fenster, dann legten sie auf und schrieben einander ([Times of Israel](https://www.timesofisrael.com/presumed-captive-vivien-silver-member-of-women-wage-peace/)). „I'm with you“, schrieb er gegen elf Uhr. „I feel you“, antwortete sie ([CBC](https://www.cbc.ca/news/world/vivian-silver-oct-7-israel-yonatan-zeigen-1.7342837)). Danach kam nichts mehr. „Ich war in diesen letzten Augenblicken mit ihr am Telefon und erlebte aus der Ferne, wie ihr Leben erlosch“, sagte er 2024 in einer Rede ([ALLMEP](https://www.allmep.org/allmep-resources/yonatan-zeigen-peace-activist-and-son-of-the-late-vivian-silver-speaks-at-the-19th-annual-joint-memorial-ceremony/), unsere Übersetzung). Gut fünf Wochen lang hoffte die Familie, sie sei als Geisel in Gaza. Am 13. November erfuhr sie, dass ihre Überreste in dem Haus gefunden und per DNA erkannt worden waren ([JTA](https://www.jta.org/2023/11/13/israel/vivian-silver-veteran-canadian-israeli-peace-activist-declared-dead-in-hamas-massacre)).
+
+**Danach.** Ihr Tod habe in ihm „ein tiefes Gefühl der Verantwortung“ entfacht, erzählt er. Er kündigte als Sozialarbeiter, trat dem Parents Circle bei und ging in dessen Vorstand, hielt Reden, demonstrierte und stellte sich im Westjordanland schützend neben Palästinenser. Im Juni 2026 half er, eine Partei zu gründen. Im Juli sagte er, bei schlechten Aussichten werde man nicht bis zum Ende antreten; am 8. September geschah genau das. Am dritten Jahrestag stand er in Be'eri. Die Straße, die für ihn viele Jahre der Weg nach Hause gewesen sei, führe jetzt zu einem Grab, sagte er der CBC. Tröstlich sei sie trotzdem, weil dort die Menschen sind, die seine Sprache teilen ([CBC, 07.10.2026](https://www.cbc.ca/radio/asithappens/yonatan-zeigen-vivian-silver-anniversary-9.7373152)).
 
 ## Öffentliche Arbeit, Kanäle & Engagement
 
-- **[Makom Lekulanu / „A Place For Us All"](https://www.timesofisrael.com/standing-together-leaders-launch-new-arab-jewish-party-a-place-for-us-all/)** — neue jüdisch-arabische Partei aus dem Umfeld von *Standing Together*, gegründet 2026, geführt von **Rula Daood** (erste palästinensische Frau an der Spitze einer landesweiten israelischen Partei) und **Alon-Lee Green**. Tritt zur Knesset-Wahl (bis 27.10.2026) an. Zeigen kandidiert auf der Liste, neben u.a. Sally Abed, Itamar Avneri und Ghadir Hani.
-- **[Standing Together](https://www.standing-together.org/)** — 2015 gegründete jüdisch-arabische Basisbewegung, nach dem 7. Oktober zu einer der sichtbarsten Anti-Kriegs- und „Shared Society"-Bewegungen Israels gewachsen (über 7.000 zahlende Mitglieder). Zeigens politisches Zuhause; die Partei ist rechtlich und finanziell unabhängig davon.
-- **Rednerische Arbeit** — u.a. Auftritt bei der [19. gemeinsamen israelisch-palästinensischen Gedenkzeremonie](https://www.allmep.org/allmep-resources/yonatan-zeigen-peace-activist-and-son-of-the-late-vivian-silver-speaks-at-the-19th-annual-joint-memorial-ceremony/) (Alliance for Middle East Peace / Combatants for Peace).
-- **Vivian Silvers Erbe** — Zeigen trägt die Arbeit seiner Mutter und ihrer Organisationen (*Women Wage Peace*, *Arab-Jewish Center for Empowerment*) öffentlich weiter.
+- **[Parents Circle – Families Forum](https://www.theparentscircle.org/)**: israelisch-palästinensische Organisation von Menschen, die Angehörige im Konflikt verloren haben. Er sagt, sie dürfe unter der Regierung Netanjahu nicht mehr in Schulen sprechen (CBC, 07.10.2026). Im November 2026 trat er mit ihr in Nürnberg auf ([Nürnberger Nachrichten](https://www.nn.de/region/gegen-rache-und-hass-wie-hinterbliebene-aus-israel-und-palastina-in-nurnberg-mut-machen-1.15352509)).
+- **[Makom Lekulanu / „A Place For Us All“](https://www.place4all.org.il/)**: jüdisch-arabische Partei, im Juni 2026 gegründet, geführt von Rula Daood und Alon-Lee Green. Zeigen war einer von sechs Gründungskandidaten. Zur Wahl am 27. Oktober 2026 trat sie nicht an, um keine Stimmen zu verbrennen ([Zman Yisrael](https://www.zman.co.il/live/722325/), hebräisch), es gibt sie aber weiter.
+- **[Standing Together](https://www.standing-together.org/)**: jüdisch-arabische Basisbewegung, aus deren Leitung die Partei hervorging. Zeigen arbeitete bei einzelnen Aktionen mit, war aber kein aktives Mitglied ([Jung & Naiv, ▶ 28:34](https://www.youtube.com/watch?v=UbbyQpvopw4&t=1714)).
+- **Reden**: unter anderem auf der [19. gemeinsamen israelisch-palästinensischen Gedenkzeremonie](https://www.allmep.org/allmep-resources/yonatan-zeigen-peace-activist-and-son-of-the-late-vivian-silver-speaks-at-the-19th-annual-joint-memorial-ceremony/).
+- **Im Namen seiner Mutter**: Bei der Verleihung des Vivian-Silver-Preises im November 2026 an die Gründerinnen von Amal-Tikva, Meredith Rothbart und Jaidah Sabbah-Kort, war er mit seinem Bruder dabei ([Zman Yisrael](https://www.zman.co.il/740523/), hebräisch). Gegen Politiker, die mit ihrem Tod den Krieg begründen, schrieb er im Oktober 2026 in [*Haaretz*](https://www.haaretz.com/opinion/2026-10-07/ty-article-opinion/.premium/my-mother-was-a-peace-activist-killed-on-october-7-dont-use-her-to-justify-war/000001a1-1279-d88d-aba1-defb5c3f0000).
 
 ## Empfehlenswerte Videos & Vorträge
 
-- [Yonatan Zeigen — Jung & Naiv, Episode 837](https://www.youtube.com/watch?v=UbbyQpvopw4) — ausführliches Gespräch (09.07.2026) über die neue Partei, den 7. Oktober und den Weg von der Trauer in die Politik.
-- [„Oct. 7 didn't start time; it was an outcome" — CBC News](https://www.cbc.ca/news/world/vivian-silver-oct-7-israel-yonatan-zeigen-1.7342837) — Interview über das Erbe seiner Mutter und seine Sicht auf Ursache statt Nullpunkt.
-- [„Mein Schmerz wird nicht durch Krieg gelindert" — Amnesty Journal](https://www.amnesty.de/informieren/amnesty-journal/israel-krieg-aktivistin-vivian-silver-interview-sohn-yonatan-zeigen-mein-schmerz-wird-nicht-durch-krieg-gelindert) (deutsch, 04/2024) — Interview über Rache, Trauer und den Bruch mit der Logik der Vergeltung.
-- [PeaceCast #307 — „Back to Peace with Yonatan Zeigen"](https://peacenow.libsyn.com/307-back-to-peace-with-yonatan-zeigen) — Podcast-Gespräch (Americans for Peace Now).
+- [Yonatan Zeigen — Jung & Naiv, Episode 837](https://www.youtube.com/watch?v=UbbyQpvopw4) (09.07.2026, englisch): über die Partei, sein politisches Koma und den Weg nach dem 7. Oktober.
+- [As It Happens — CBC](https://www.cbc.ca/radio/asithappens/yonatan-zeigen-vivian-silver-anniversary-9.7373152) (07.10.2026, englisch): am dritten Jahrestag, über Be'eri, den Namen seiner Mutter und das, was er Hoffnung nennt.
+- [„Oct. 7 didn't start time; it was an outcome“ — CBC News](https://www.cbc.ca/news/world/vivian-silver-oct-7-israel-yonatan-zeigen-1.7342837) (2024, englisch): über ihr Erbe und seine Sicht auf die Ursachen.
+- [„Mein Schmerz wird nicht durch Krieg gelindert“ — Amnesty Journal](https://www.amnesty.de/informieren/amnesty-journal/israel-krieg-aktivistin-vivian-silver-interview-sohn-yonatan-zeigen-mein-schmerz-wird-nicht-durch-krieg-gelindert) (04/2024, deutsch).
+- [PeaceCast #307 — „Back to Peace with Yonatan Zeigen“](https://peacenow.libsyn.com/307-back-to-peace-with-yonatan-zeigen) (englisch): Podcast von Americans for Peace Now.
 
 ## Kernthesen
 
-- **„Der 7. Oktober war kein Anfang, sondern ein Ergebnis."** Der Massaker-Tag markiert keinen Nullpunkt der Geschichte, sondern das Resultat eines ungelösten Konflikts — wer ihn als Startpunkt liest, verwechselt Symptom mit Ursache.
-- **Der Tod war vermeidbar — und ist es weiter.** Aus dieser Prämisse folgt die Verantwortung zu handeln: nicht Schicksal, sondern politisches Versagen, das umkehrbar ist.
-- **Schmerz wird nicht durch Krieg gelindert.** Die Absage an Vergeltung als Trauerarbeit — die eigene Wunde rechtfertigt keine neue Gewalt, sondern verpflichtet zum Gegenteil.
-- **Jüdisch-arabische Partnerschaft beginnt in *einer* Partei.** Nicht ein arabischer Vertreter in einer jüdischen Liste (oder umgekehrt), sondern echte, gleichberechtigte Partnerschaft im selben politischen Körper (Position von *Makom Lekulanu*).
-- **Frieden als politische Praxis, nicht als Gefühl.** Die Fortsetzung von Vivian Silvers Lebenswerk übersetzt Versöhnung in konkrete Wahlpolitik: Kriegsende, Gleichheit von Juden und Arabern, soziale Gerechtigkeit.
+- **Krieg lindert den Schmerz nicht.** Er könne Wut fühlen, Trauer, Verzweiflung, „vielleicht auch Rachsucht“, sagte er 2024. „Die einzige Art, meinen Schmerz zu heilen und ihm eine Bedeutung zu geben, ist eine Situation zu schaffen, in der er sich nicht wiederholt.“ Das gehe nur durch Frieden ([Amnesty Journal](https://www.amnesty.de/informieren/amnesty-journal/israel-krieg-aktivistin-vivian-silver-interview-sohn-yonatan-zeigen-mein-schmerz-wird-nicht-durch-krieg-gelindert)).
+- **Dieser Tod war vermeidbar.** In seiner Rede von 2024 spricht er von der Sinnlosigkeit eines Todes, der hätte verhindert werden können, und fragt, wie viele Generationen von Trauernden es noch brauche.
+- **Der 7. Oktober war ein Ergebnis.** Er habe die Geschichte nicht begonnen, sei die Folge eines langen Konflikts und der Besatzung. Gewalt rechtfertige er damit nicht, von keiner Seite. Gewaltsamer Widerstand sei unter solchen Umständen aber zu erwarten.
+- **Sicherheit kommt aus Gleichheit.** Wer unterdrückt, bekomme Widerstand. Sicher werde Israel erst, wenn es Palästinenser als Gleiche behandle.
+- **Es gibt andere Seiten als Israelis und Palästinenser.** Auf der einen stehen die, die Gegenseitigkeit wollen, auf der anderen die, die Ausschließlichkeit wollen.
+- **Der Zeitgeist kann kippen.** Menschen wollten Sicherheit und ein gutes Leben. Biete eine Führung einen anderen Weg an, gingen sie ihn schnell mit.
+- **Der Weg seiner Mutter ist nie versucht worden.** Wer sage, ihr Tod beweise das Scheitern des Friedens, übersehe, dass sie nie die Macht hatte, ihn zur Politik zu machen (CBC, 07.10.2026).
+- **Hoffnung ist Arbeit.** Er sehe die Lücke zwischen dem, was ist, und dem, was sein könnte, und arbeite daran, sie zu schließen. „Das ist es, was ich Hoffnung nenne“ (CBC, 07.10.2026, unsere Übersetzung).
 
 ## Politische / ideologische Einordnung
 
-Zeigen steht in der israelischen **Friedensbewegung links der Mitte** — Anti-Kriegs-Position, Zwei-Völker-Perspektive, jüdisch-arabische Gleichheit. Über *Makom Lekulanu* ist er Teil des Anti-Netanyahu-Blocks, explizit gegen Ben Gvir und Smotrich gerichtet. *Standing Together*, sein Herkunftsmilieu, ist von beiden Rändern angefeindet worden: von Teilen der jüdischen Öffentlichkeit als „Verrat", von manchen Palästinensern als „Normalisierung des Zionismus" — ein Hinweis darauf, dass die Bewegung eine dritte Position zwischen den Lagern zu besetzen versucht. Zeigens Haltung ist dabei weniger ideologisch als biografisch grundiert: Sie speist sich aus der Weigerung, den Mord an seiner Mutter in Rache zu übersetzen.
+Zeigen gehört zur israelischen Friedenslinken. Er will ein Ende der Besatzung und hält zwei Staaten mit einem geteilten Heimatland und gemeinsamen Einrichtungen für am ehesten machbar. Früher wählte er meist Chadasch. Der Opposition, die Netanjahu im Herbst 2026 ablöste, warf er vor, das Personal auswechseln zu wollen, ohne vom Ende der Besatzung zu reden. In Israel vertritt er damit eine Minderheit, das sagt ihm im Gespräch auch Tilo Jung. Er selbst hält die Mehrheit für beweglicher, als die Umfragen zeigen.
 
 ## Verbindungen zu anderen Denkern
 
-- **[[DenkerVita/Maoz Inon|Maoz Inon]]** — das Schwesterstück des Verlusts: Inon verlor beide Eltern am 7. Oktober und wählte wie Zeigen Aufbau statt Rache; Inon baut Bewegung, Zeigen geht in die Knesset.
-- **[[DenkerVita/Aziz Abu Sarah|Aziz Abu Sarah]]** — die palästinensische Entsprechung derselben Haltung: Trauer (sein Bruder starb nach israelischer Haft), die zu gemeinsamer statt gegeneinander gerichteter Politik wird.
-- **[[DenkerVita/Anat Saragusti|Anat Saragusti]]** — dieselbe Jung-&-Naiv-Israelreise: Ihre Diagnose der verhärteten, selbstzensierten Öffentlichkeit ist die Mauer, gegen die Zeigens Wette vom „vorläufigen Zeitgeist" anläuft.
-- **[[DenkerVita/Tilo Jung|Tilo Jung]]** — der Fragende des Gesprächs; seine DDR-Erfahrung („neuer Zeitgeist in wenigen Wochen, 1989") liefert Zeigen im Interview selbst das stärkste Argument.
+- **[[DenkerVita/Maoz Inon|Maoz Inon]]**: Inon verlor am 7. Oktober beide Eltern, Zeigen seine Mutter. Beide gingen danach in die Friedensarbeit, Inon baut mit Aziz Abu Sarah eine Bewegung auf, Zeigen versuchte es 2026 auch mit einer Partei.
+- **[[DenkerVita/Aziz Abu Sarah|Aziz Abu Sarah]]**: Sein Bruder starb nach israelischer Haft, und er wollte zuerst Rache. Später war er Vorsitzender des Parents Circle, in dem Zeigen heute arbeitet.
+- **[[DenkerVita/Anat Saragusti|Anat Saragusti]]**: Die Reporterin sprach einen Tag vor ihm mit Tilo Jung über die Selbstzensur der israelischen Medien. Zeigen bestätigt sie im Gespräch.
+- **[[DenkerVita/Tilo Jung|Tilo Jung]]**: der Fragende des Gesprächs. Als Zeigen sagt, ein Zeitgeist könne schnell kippen, erinnert Jung, in der DDR geboren, an die wenigen Wochen von 1989.
 
 ## Gedankenwelten-Notes
 
 - [[Yonatan Zeigen — A Place For Us All]]
+- [[Panorama/Sieben Zeugen, kein Konsens|Sieben Zeugen, kein Konsens]]
+
+*Korrigiert am 22.12.2026: Hier hieß Standing Together sein „politisches Zuhause“. Er sagt selbst, er sei dort kein aktives Mitglied gewesen.*

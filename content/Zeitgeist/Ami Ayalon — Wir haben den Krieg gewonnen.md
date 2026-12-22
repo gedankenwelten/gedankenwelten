@@ -203,7 +203,7 @@ Dieselbe Reise von Jung & Naiv, zwei Wochen früher aufgezeichnet — und diesel
 
 ### → [[Yonatan Zeigen — A Place For Us All]]
 
-Die Wahl vom 27. Oktober aus zwei Blickwinkeln. Zeigen kandidiert und setzt auf die jüdisch-arabische Partei; Ayalon rechnet nüchtern vor, warum genau diese Rechnung an der Koalitionsarithmetik scheitern könnte — weil sich alle weigern, die arabischen Parteien einzubeziehen. Hoffnung und Wahlarithmetik im selben Land, an derselben Urne.
+Die Wahl vom 27. Oktober aus zwei Blickwinkeln. Zeigen wollte mit einer jüdisch-arabischen Partei in eine Regierung hinein. Ayalon rechnete vor, dass die Mehrheitsbildung daran scheitern könne, dass die anderen Parteien sich weigern, die arabischen einzubeziehen. Zeigens Partei zog sich am 8. September zurück und stand nicht zur Wahl.
 
 ### → [[Inon und Abu Sarah - The Future is Peace]]
 

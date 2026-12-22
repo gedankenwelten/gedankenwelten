@@ -1585,6 +1585,9 @@ tags:
 | **Notiz** | [[Yonatan Zeigen — A Place For Us All]] |
 | **DenkerVita** | [[DenkerVita/Yonatan Zeigen]] |
 | **Schlüsselquelle** | [Times of Israel: Standing Together leaders launch „A Place for Us All"](https://www.timesofisrael.com/standing-together-leaders-launch-new-arab-jewish-party-a-place-for-us-all/) |
+| **Rückzug der Partei** | [Zman Yisrael, 08.09.2026](https://www.zman.co.il/live/722325/) (hebräisch) · [The Petek](https://www.thepetek.com/party/place-for-us-all) |
+| **Zeigen danach** | [CBC, As It Happens, 07.10.2026](https://www.cbc.ca/radio/asithappens/yonatan-zeigen-vivian-silver-anniversary-9.7373152) |
+| **Arabische Wahlbeteiligung 2026** | [Israel Democracy Institute](https://en.idi.org.il/articles/66790) · [Moshe Dayan Center](https://dayan.org/content/elections-26th-knesset-among-arab-public-israel-summary-and-assessment) |
 | **Transkript** | `Gedankenwelten/Transkripte/Zeigen_Place_For_Us_All_Transkript.txt` |
 
 ## Topfvollgold — Mordfall Stade: Das Versagen von NiUS (YouTube, 2026)

@@ -328,7 +328,7 @@ Gegen die Lieblingsthese des Videos gehört eine Einschränkung dazu: Die Furcht
 
 ### → [[Yonatan Zeigen — A Place For Us All]]
 
-Zeigen führt die Kultur-These an einem Fall ganz ohne Deutschland vor: Die Mordwelle unter Israels arabischen Bürgern gibt es in Jordanien, im Westjordanland und in Gaza nicht, und als das jüdische Netanja dasselbe Problem hatte, sprach niemand von Kultur, man räumte auf. Das ist BissenBlaBlas „Postleitzahl statt Pass“ in seiner stärksten Form, mit einer Gegenprobe, die der Kanal nicht hat. Die Nachbesprechung hier zeigt die Grenze: Registerdaten lassen nach allen Kontrollen einen Rest stehen, den Zeigens Vergleich nicht erfassen kann.
+Zeigen führt die Kultur-These an einem Fall ganz ohne Deutschland vor: Die Mordwelle unter Israels arabischen Bürgern gebe es in Jordanien, im Westjordanland und in Gaza nicht, sagt er, und als das jüdische Netanja dasselbe Problem hatte, sprach niemand von Kultur, man räumte auf. Das ist BissenBlaBlas „Postleitzahl statt Pass“ in seiner stärksten Form, mit einer Gegenprobe, die der Kanal nicht hat. Die Nachbesprechung hier zeigt die Grenze: Registerdaten lassen nach allen Kontrollen einen Rest stehen, den Zeigens Vergleich nicht erfassen kann.
 
 ### → [[Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft]]
 

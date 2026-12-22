@@ -168,7 +168,7 @@ Die Titelfrage beantwortet das Video nie direkt — und genau darin liegt die An
 
 ### → [[Yonatan Zeigen — A Place For Us All]]
 
-Ein lebender Beleg für Jägers These: Zeigen begründet seine Knesset-Kandidatur exakt mit der „gläsernen Decke“ der Zivilgesellschaft — Repolitisierung ohne Reinstitutionalisierung ändert keine Gesetze. Die Parteigründung Makom Lekulanu ist der Versuch der Rückbindung an Institutionen.
+Jäger vermisst die Organisationen, die aus Aufregung dauerhaften Druck machen. Zeigen kommt aus solchen Organisationen und sagt, auch sie stießen an eine „gläserne Decke“, solange sich die Gesetze nicht ändern. Darum half er 2026, eine Partei zu gründen, Makom Lekulanu; sie zog sich vor der Wahl zurück. Die Brücke ist unsere.
 
 ### → [[Pankaj Mishra — Zeitalter des Zorns]]
 

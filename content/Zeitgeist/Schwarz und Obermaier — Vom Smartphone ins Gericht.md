@@ -204,7 +204,7 @@ Saragusti beschreibt das Schweigen der israelischen Presse — nicht durch Verbo
 
 ### → [[Yonatan Zeigen — A Place For Us All]]
 
-Beide Notes weigern sich, Zivilisten pauschal in Kombattanten aufzulösen: Schwarz juristisch (die Getöteten in ziviler Kleidung, beim Bergen von Leichen — keine „imaginäre Linie" macht ein Gebiet rechtsfrei), Zeigen politisch (Sicherheit nur durch Gleichheit, nicht durch Kollektivverdacht). Der Rechtsweg und der politische Weg sind zwei Antworten auf dieselbe Entmenschlichung.
+Schwarz besteht darauf, dass kein Gebiet pauschal zur rechtsfreien Zone erklärt werden kann. Zeigen sagt, sicher werde Israel erst, wenn es Palästinenser als Gleiche behandle. Der eine geht den Weg über die Gerichte, der andere versuchte den über das Parlament.
 
 ### → [[Irina Scherbakowa und Alice Bota — Erinnern ist Widerstand]]
 

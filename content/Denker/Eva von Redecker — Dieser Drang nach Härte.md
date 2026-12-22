@@ -278,7 +278,7 @@ Im Bestand ist die Frage umstritten. Robin Celikates setzt wie Redecker auf Konk
 
 ### → [[Yonatan Zeigen — A Place For Us All]]
 
-Der hoffnungsvolle Gegenschnitt: Gegen Redeckers Diagnose vom Sog zur Härte setzt Zeigen die Wette, Militarismus sei nur eine Sprache, die diese Regierung spricht, nicht das Wesen der Gesellschaft; der Zeitgeist sei vorläufig und kippe, sobald Führung anderes anbietet.
+Zeigen beschreibt Militarismus als die Sprache, die Israels Regierung im Sommer 2026 sprach, und als das Einzige, was der Gesellschaft angeboten werde. Er setzt darauf, dass ein Zeitgeist schnell umschlagen kann, wenn Menschen sich bewegen und eine Führung etwas anderes anbietet.
 
 ### → [[Herfried Münkler — Europas Platz in der neuen Weltordnung]]
 

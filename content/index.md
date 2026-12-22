@@ -24,6 +24,10 @@ Die Gedankenwelten (luc)
 
 ### Zeitgeist
 
+> **22.12.** — [[Zeitgeist/Yonatan Zeigen — A Place For Us All|Yonatan Zeigen — A Place For Us All]]
+>
+> Die Hamas ermordete am 7. Oktober seine Mutter. Yonatan Zeigen will danach mit einer jüdisch-arabischen Partei in die Knesset und sagt vorher, wann sie aufgeben würde. So kommt es.
+
 > **22.12.** — [[Zeitgeist/Juergen Angelow — Wie Buendnisse in den Krieg kippen|Jürgen Angelow — Wie Bündnisse in den Krieg kippen]]
 >
 > Vor 1914 waren alle großen Bündnisse zur Verteidigung gedacht. Der Historiker Jürgen Angelow erzählt, wie daraus ein Krieg wurde, und verliert auf dem Weg zur Ukraine einen Teil seiner Vorsicht.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Groß gedruckt wird die Angst, klein der Rückgang: Mats Schönauer legt ein Jahr BILD-Titelseiten neben den ersten Wahlsieg der AfD in einem Land. Messen lässt sich die Wirkung nicht, die Rügen kosten nichts.
 
-> **21.12.** — [[Zeitgeist/Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft|Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft]]
->
-> Wer Verrohung nur am Täter erklärt, schützt die Strukturen, die sie hervorbringen. Heitmeyer fragt, was Markt, Vereinzelung, Netz und Krisen aus uns machen.
-
-> → *16 weitere in* [[Zeitgeist]]
+> → *17 weitere in* [[Zeitgeist]]
 
 ### Denker
 

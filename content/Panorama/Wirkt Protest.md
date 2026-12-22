@@ -59,6 +59,8 @@ Auch hier wurde aus der Straße eine Wahl.
 
 Was eine Bewegung ohne Anführer kann, ist eine alte Streitfrage. Jo Freeman warnte 1970 aus der Frauenbewegung, Strukturlosigkeit verhindere nur die formellen Strukturen und verberge die informellen Eliten ([Freeman, The Tyranny of Structurelessness](https://www.jofreeman.com/joreen/tyranny.htm)). Zeynep Tufekci beschreibt das „taktische Einfrieren“ vernetzter Bewegungen, die weder mit dem Gegner noch untereinander verhandeln können (Tufekci, *Twitter and Tear Gas*, Yale University Press 2017). Für Serbien zeigen Interviews die Plenen als praktisches Werkzeug gegen Repression und für neues Vertrauen ([Pudar Draško u. a. 2026](https://doi.org/10.1080/00380253.2026.2646315), Interviewstudie). Den Weg in die Wahlpolitik ging in Spanien die Bewegung des 15. Mai mit Podemos ([Flesher Fominaya 2020](https://doi.org/10.1093/oso/9780190099961.003.0011), Monografie). Nach dem Sieg über einen Autokraten droht breiten Bündnissen der Zerfall an inneren Konflikten ([Ong & Cayton 2026](https://doi.org/10.1017/s1537592726105799), Fallvergleich Polen und Malaysia).
 
+Ohne den Weg ins Parlament geht es manchmal auch. In siebzig Ländern erklärte die eigenständige feministische Mobilisierung Gesetze gegen Gewalt an Frauen besser als linke Parteien oder Frauen in der Regierung ([Htun & Weldon 2012](https://doi.org/10.1017/s0003055412000226), Ländervergleich, nur die Zusammenfassung gelesen). Und wer den Weg geht, muss nicht erstarren: Podemos und der portugiesische Bloco de Esquerda wurden institutioneller, behielten aber feste Verbindungen zum Protest ([Dain & March 2026](https://doi.org/10.1057/s41295-026-00476-5), Fallvergleich, nur die Zusammenfassung gelesen). In Israel gründeten 2026 die Leiter der Bewegung Standing Together eine jüdisch-arabische Partei und zogen sie vor der Wahl zurück (→ [[Yonatan Zeigen — A Place For Us All#Hat die Zivilgesellschaft eine gläserne Decke?|Nachbesprechung zu Zeigen]]).
+
 Für Aufstände gegen Regime gibt es eine große Zählung. In über fünfhundert Kampagnen, die Erica Chenoweth
 ausgewertet hat, hatten gewaltfreie etwa doppelt so oft Erfolg wie gewaltsame ([Chenoweth 2020](https://doi.org/10.1353/jod.2020.0046)).
 Eine Replikation hält diesen Befund allerdings für empfindlich gegenüber der Auswahl der Daten (Dworschak 2023, [Replikation](https://doi.org/10.5129/001041523x16745900727169)).
@@ -89,8 +91,9 @@ Ob Repression eine Bewegung lähmt oder antreibt, hängt an Bedingungen. Gewalt 
 - **[[Al Jazeera — Stephen Millers Krieg#Der Mann hinter dem Gesicht|Naureen Shah]]:** Rechenschaft erreicht den Mann ohne Wahlamt nicht; es fallen die Figuren auf dem Brett, das Gesicht vor dem Publikum wechselt, er bleibt.
 - **[[Zeitgeist/3Cat — Wake up Serbia, der Studentenaufstand#Eine Bewegung ohne Anführer|Serbiens Studierende]]:** Ohne Anführer kann niemand sie kaufen, aber auch niemand für sie entscheiden: viereinhalb Stunden Plenum ohne Ergebnis, „wir sind zwanzig“, und gewonnen hat eine Liste, auf der kein Studierender stand.
 
-<details><summary>Weitere Stimmen (8)</summary>
+<details><summary>Weitere Stimmen (9)</summary>
 
+- **[[Yonatan Zeigen — A Place For Us All#Vom Kibbuz an der Grenze in die Knesset-Kandidatur|Yonatan Zeigen]]:** Zivilgesellschaft sei wichtig und nötig, habe aber „eine gläserne Decke“; darüber lägen die Gesetze, und darum wollte er ins Parlament.
 - **[[Zeitgeist/Michael Roth — Verharmlosen Linke Islamismus#Krawalle, Demos und wem das nützt|Michael Roth]]:** Er gehe auch auf die Demo, erreiche dort aber niemanden, der seit ein, zwei Jahren mit der AfD sympathisiert; ohne Selbstbefragung der eigenen Politik bleibe sie Selbstbespiegelung.
 
 - **[[Zeitgeist/ARTE — Machtwechsel in Osteuropa#Die Generation der Gebliebenen|Alisa Braho]]:** Die Eltern verließen Albanien, um frei zu sein; die Freiheit ihrer Generation sei, zu bleiben und den Premier zum Gehen zu bringen.
@@ -210,6 +213,7 @@ Wo die Grenze zwischen Kraft und Gewalt verläuft, ist auch in den Daten nicht e
 
 | Datum | Note | vertieft |
 |---|---|---|
+| 22.12.2026 | [[Zeitgeist/Yonatan Zeigen — A Place For Us All#Hat die Zivilgesellschaft eine gläserne Decke?\|Yonatan Zeigen — A Place For Us All]] | Was erreicht die Straße? Gesetze ohne Partei (Htun & Weldon 2012), Bewegungsparteien (Anria 2018, Dain & March 2026), Mindestlohn und Behindertenrente in Israel · Zeigen als Stimme |
 | 22.12.2026 | [[Denker/Landemore und Van Reybrouck — Das Los und die Besten#Geht es ohne Gewalt?\|Landemore und Van Reybrouck — Das Los und die Besten]] | Und wenn es brennt? Wie Bürgerräte entstanden: Gelbwesten und Klimakonvent, Island und Irland nach der Finanzkrise (Courant 2021), Ostbelgien ohne Unruhe (Niessen & Reuchamps 2020) |
 | 21.12.2026 | [[Zeitgeist/Michael Roth — Verharmlosen Linke Islamismus#Nachbesprechung\|Michael Roth — Verharmlosen Linke Islamismus?]] | Was erreicht die Straße? Erste Messung der Demos gegen rechts 2024 auf Kreisebene (Stephan & Schürmann 2025, Arbeitspapier), wer damals demonstrierte (Koos u. a. 2026) · Und wenn es brennt? Krawall und Zustimmung in Barcelona (Muñoz & Anduiza 2019), die Nacht vom 31. Oktober · Roth |
 | 13.12.2026 | [[Zeitgeist/ARTE — Machtwechsel in Osteuropa#Nachbesprechung\|ARTE — Machtwechsel in Osteuropa]] | Was erreicht die Straße? Abwanderung als Ventil und als Antrieb (Peters & Miller 2021, Pfaff & Kim 2003), Repression lähmt oder treibt an (Sutton u. a. 2014, Young 2018, Aytaç u. a. 2017), leise Repression (Chaudhry 2022, Ritter & Conrad 2016), Georgien nach HRW · Braho, Barnovi |

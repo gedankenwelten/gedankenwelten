@@ -73,7 +73,7 @@ Saragusti steht klar im linken, friedensbewegten Spektrum Israels — geprägt v
 
 ## Verbindungen zu anderen Denkern
 
-- **[[DenkerVita/Yonatan Zeigen|Yonatan Zeigen]]** — derselbe Jung-&-Naiv-Israelbesuch, zwei Tage später: Wo Saragusti diagnostiziert, wie die Öffentlichkeit die Unsichtbaren verliert, macht Zeigen sie zum Parteiprogramm.
+- **[[DenkerVita/Yonatan Zeigen|Yonatan Zeigen]]** — derselbe Jung-&-Naiv-Israelbesuch, einen Tag später: Zeigen bestätigt ihre Diagnose der Selbstzensur, Israels Medien hätten sich selbst den Stecker gezogen.
 - **[[DenkerVita/Adam Johnson|Adam Johnson]]** — dieselbe Anatomie der Gaza-Unsichtbarmachung, von der US-Seite: Johnson quantitativ von außen, Saragusti als Innenansicht der israelischen Selbstzensur.
 - **[[DenkerVita/Tilo Jung|Tilo Jung]]** — der Fragende des Gesprächs; sein Interview-Stil (naive, beharrliche Nachfragen) bringt Saragustis Unterscheidung von operativer und politischer Zensur erst zum Vorschein.
 - **[[DenkerVita/Ronen Steinke|Ronen Steinke]]** — beide vermessen, wie Staaten das Wort „Völkermord" sanktionieren: Steinke juristisch in Deutschland, Saragusti als Tabu der israelischen Presse.

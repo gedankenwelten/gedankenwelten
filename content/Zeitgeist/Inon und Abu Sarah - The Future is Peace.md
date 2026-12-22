@@ -172,7 +172,7 @@ Diese Note schließt ein Triptychon: Die [[Spuren/Israel-Gaza-Voelkerrecht-im-Sc
 
 ### → [[Yonatan Zeigen — A Place For Us All]]
 
-Dieselbe Konsequenz aus demselben Verlust: Zeigen hörte am Telefon, wie seine Mutter Vivian Silver am 7. Oktober ermordet wurde — und wählt statt Rache den parlamentarischen Weg, als Kandidat der jüdisch-arabischen Partei Makom Lekulanu. Wo Inon und Abu Sarah Bewegung bauen, versucht Zeigen den Umbau von innen.
+Zeigens Mutter Vivian Silver wurde am 7. Oktober ermordet, während er mit ihr in Verbindung stand. Wie Inon wandte er sich danach der Friedensarbeit zu. Wo Inon und Abu Sarah eine Bewegung aufbauen, versuchte Zeigen es 2026 zusätzlich mit einer Partei, der jüdisch-arabischen Makom Lekulanu; sie zog sich vor der Wahl zurück.
 
 ### → [[Jok Madut Jok — Elitenpakt ist kein Frieden]]
 Dieselbe Grundfrage — was Frieden ist — von entgegengesetzten Enden: Inon und Abu Sarah bauen Frieden von unten als gewählte Beziehung; Jok seziert den Frieden von oben, den Elitenpakt, der das Leben der Menschen nie erreicht.
