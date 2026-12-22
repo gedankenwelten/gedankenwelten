@@ -203,8 +203,9 @@ Was das Feuer löscht, ist weniger umstritten, als die Debatte vermuten lässt. 
 - **[[Zeitgeist/Gesine Schwan — Macht NEU DENKEN#Die subversive Macht der Freundlichkeit|Gesine Schwan]]:** Freundlichkeit bricht die Eskalation; Konfrontation nährt die Autokraten.
 - **[[Zeitgeist/Albrecht von Lucke und Jenny Guenther — Verbieten oder eintreten#Sollen wir warten, bis es passiert?|Jenny Günther gegen Albrecht von Lucke]]:** „Sollen wir warten, bis es passiert?“, fragt sie und will das Verfahren. Er hat nichts gegen das Prüfen, fürchtet aber die „ungeheure Erleichterung“ danach: Verlagere man alles auf das Gericht, sei das „eigentlich viel zu wenig“.
 
-<details><summary>Weitere Stimmen (7)</summary>
+<details><summary>Weitere Stimmen (8)</summary>
 
+- **[[Zeitgeist/Goetz Aly — Ist die AfD die neue NSDAP#Ein Satz im Sommer, ein Satz im Dezember|Götz Aly]]:** Den Versuch eines Verbots hält er für „relativ irrsinnig nach wie vor“. Im Juli 2026 hatte er nach einem AfD-Auftritt in Dessau-Roßlau geschwankt; ganz schließt er es weiter nicht aus.
 - **[[Zeitgeist/Heike Kluever — Brandmauer neu denken#Prüfen oder gewinnen?|Heike Klüver]]:** Ein Verbot nimmt der Partei die Wähler nicht, und wer den etablierten Institutionen misstraut, den überzeugt auch deren Prüfung nicht; lieber Vertrauen zurückgewinnen und Angebote vor Ort schaffen.
 - **[[Zeitgeist/Heike Kluever — Brandmauer neu denken#Prüfen oder gewinnen?|Maja Göpel]]:** Es geht um die Prüfung, nicht um das Verbot: Wer sagt, mit dieser Partei dürfe man nicht arbeiten, schulde den Leuten den Beweis.
 - **[[Zeitgeist/Thomas Biebricher — Die Krise der Konservativen#Publikumsfragen|Thomas Biebricher]]:** Beide Positionen sind legitim, aber scheitert das Verfahren, „dann ist der maximale Schaden angerichtet“.
@@ -258,6 +259,7 @@ Was das Feuer löscht, ist weniger umstritten, als die Debatte vermuten lässt. 
 | [[Hannah Arendt — Die Banalität des Bösen]] | Theorie · Gedankenlosigkeit |
 | [[Hannah Arendt — Denken ohne Geländer]] | Theorie · Totalitarismus |
 | [[Götz Aly — Wie konnte das geschehen]] | Geschichte · Verstrickung |
+| [[Zeitgeist/Goetz Aly — Ist die AfD die neue NSDAP\|Götz Aly — Ist die AfD die neue NSDAP?]] | Geschichte · Vergleich · Verbot |
 | [[Dietrich Bonhoeffer — Theorie der Dummheit]] | Theorie · Psychologie |
 | [[Ibram X. Kendi — Great Replacement Theory und der Weg zur Wahlautokratie]] | Empirie · GRT |
 | [[Ece Temelkuran — So beginnt Faschismus in Amerika]] | Empirie · Sieben-Stufen-Modell |
