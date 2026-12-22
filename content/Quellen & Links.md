@@ -7,6 +7,16 @@ tags:
 ---
 
 
+## ARTE Fernweh — Der alte Arzt und sein Pferd
+
+| | |
+|---|---|
+| **Film** | [Über den Wolken Georgiens](https://www.youtube.com/watch?v=tXnWEqJUd0g) (Vivien Pieper für MDR und ARTE, 2023, 43 Min.) · [Produktionsfirma](https://pieperundpartner.de/der-alte-arzt-und-sein-pferd-uber-den-wolken-georgiens/) |
+| **Reportagen** | [National Geographic 2022](https://www.nationalgeographic.com/history/article/this-doctor-braves-mountains-by-horseback-and-on-foot-to-make-house-calls) · [AFAR](https://www.afar.com/magazine/life-in-bochorna-georgia-the-highest-village-in-europe) · [Guardian 2023](https://www.theguardian.com/world/gallery/2023/jul/18/the-mountain-doctor-on-call-in-north-east-georgia-in-pictures) |
+| **Tuschetien** | [Applis u. a. zu den Bergdörfern](https://www.peripheralhistories.co.uk/post/the-changing-architecture-of-tusheti-mountain-villages-in-northern-georgia) · [Baltic Worlds 2019](https://balticworlds.com/reconstruction-of-a-village-in-tusheti/) · [UNDP 2025](https://www.undp.org/georgia/stories/tusheti) · [Ghambashidze 2017](https://doi.org/10.17265/2159-5836/2017.09.010) |
+| **Notiz** | [[Kultur/ARTE Fernweh — Der alte Arzt und sein Pferd\|ARTE Fernweh — Der alte Arzt und sein Pferd]] · Vita [[DenkerVita/Irakli Khvedaguridze\|Irakli Khvedaguridze]] |
+| **Transkript** | `Gedankenwelten/Transkripte/ARTE_Alter_Arzt_Georgien_Whisper.txt` |
+
 ## ARTE Re: — Ein Gymnasium für Roma
 
 | | |

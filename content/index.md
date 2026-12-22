@@ -96,6 +96,10 @@ Die Gedankenwelten (luc)
 
 ### Kultur
 
+> **22.12.** — [[Kultur/ARTE Fernweh — Der alte Arzt und sein Pferd|ARTE Fernweh — Der alte Arzt und sein Pferd]]
+>
+> Ein Arzt von 81 Jahren reitet im georgischen Hochgebirge zu seinen Kranken. Seine eigene Frau liegt krank im Tal und möchte, dass er kommt. Er weiß das, und er bleibt.
+
 > **22.12.** — [[Kultur/Hans Maggi — Das Knie und das Meer|Hans Maggi — Das Knie und das Meer]]
 >
 > Ein Portemonnaie bleibt am See liegen, ein Knie streikt, eine Wäscheleine hilft. Von Bozen bis an die kroatische Küste, und zwei Frauen im Supermarkt sehen, dass etwas nicht stimmt.

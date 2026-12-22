@@ -620,6 +620,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Thomas Keller|Thomas Keller]]** — Wasserwirtschaft, Leiter des Wasserwirtschaftsamts Ansbach, drängt auf geringere Entnahmen aus dem Tiefengrundwasser im Sandsteinkeuper
 
+**[[DenkerVita/Irakli Khvedaguridze|Irakli Khvedaguridze]]** — Bergarzt in Tuschetien (Georgien), lebt als Einziger das ganze Jahr in seinem Geburtsdorf und reitet zu Hirten und Dorfbewohnern
+
 ## L
 
 **[[DenkerVita/Hélène Landemore|Hélène Landemore]]** — Politische Theoretikerin (Yale); will gewählte Politik durch ausgeloste Bürgerversammlungen ergänzen oder ersetzen und arbeitete an Konventen in Frankreich und Connecticut mit
@@ -1246,7 +1248,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Gabriel Yoran|Gabriel Yoran]]** — Autor & Unternehmer (Steady/Steganos/aka-aki), in Philosophie promoviert bei Graham Harman; „Verkrempelung der Welt" — warum Alltagsdinge schlechter und komplizierter werden und dennoch als Fortschritt verkauft werden
 
-**[[DenkerVita/Yonatan Zeigen|Yonatan Zeigen]]** — israelischer Friedensaktivist, Sozialarbeiter & Mediator; Sohn der am 7.10.2023 ermordeten Vivian Silver; kandidiert für die jüdisch-arabische Partei *Makom Lekulanu*; „der 7. Oktober war kein Anfang, sondern ein Ergebnis“ — Trauer ohne Rache
+**[[DenkerVita/Yonatan Zeigen|Yonatan Zeigen]]** — israelischer Friedensaktivist, Sozialarbeiter & Mediator; Sohn der am 7.10.2023 ermordeten Vivian Silver; 2026 Kandidat der jüdisch-arabischen Partei *Makom Lekulanu*, die sich vor der Wahl zurückzog; der 7. Oktober habe die Geschichte nicht begonnen, er sei „ein Ergebnis“ gewesen
 
 ## Z
 

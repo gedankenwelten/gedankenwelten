@@ -2087,3 +2087,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## János Orsós
 **Status:** ✓ Vollanalyse — [[DenkerVita/Janos Orsos]]
+
+## Irakli Khvedaguridze
+**Status:** ✓ Vollanalyse — [[DenkerVita/Irakli Khvedaguridze]]

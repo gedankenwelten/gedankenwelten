@@ -411,6 +411,11 @@ Der Präsident erzählt, wie er nach der Befreiung durch Butscha ging, die Journ
 
 Stöbe misst Gaza und die Ukraine am selben Maßstab, und Ärzte ohne Grenzen musste dort über 80 Dörfer aufgeben, die es mit mobilen Kliniken versorgte; Mawicks getarnte Krankenwagen sind die Frontseite desselben Befunds.
 
+### → [[Kultur/ARTE Fernweh — Der alte Arzt und sein Pferd|ARTE Fernweh — Der alte Arzt und sein Pferd]]
+
+Ein alter Arzt im Kaukasus geht wie Mawick dorthin, wo er sich gebraucht weiß, und will aufhören, wenn die Kraft nicht mehr reicht. Dort hört man auch, wer zu Hause auf den Helfer wartet.
+
+
 ---
 
 ## Weiterdenken

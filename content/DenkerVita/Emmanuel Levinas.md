@@ -174,6 +174,7 @@ Die Passage, auf Englisch als *Ethics and Politics* im *Levinas Reader* (1989) b
 - [[DenkerVita/Ernst Tugendhat]] — ebenfalls Heidegger-Hörer, der sich abwandte; beide nehmen das Ich aus der Mitte, Tugendhat durch Selbstrelativierung, Levinas durch den Anspruch des Anderen.
 
 - [[DenkerVita/Franziska Meier]] — liest Camus' *Pest* als Roman über den Übergang vom Gesicht zum Dritten: ein Arzt, der in Fällen und Verordnungen verschwindet, bis das sinnlose Leiden eines Kindes ihn zurückholt.
+- [[DenkerVita/Irakli Khvedaguridze|Irakli Khvedaguridze]] — ein georgischer Bergarzt, der zwischen der kranken Frau und fremden Patienten abwägt; an ihm lässt sich Levinas’ Dritter anschauen (unsere Gegenüberstellung).
 
 ---
 

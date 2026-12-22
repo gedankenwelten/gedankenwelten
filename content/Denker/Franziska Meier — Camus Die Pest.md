@@ -270,6 +270,11 @@ Ein Widerstand, der kein Heldentum sein wollte und nach dem Tod zum Heldenmythos
 
 Ein Arzt der AIDS-Krise als Gegenbild zu Rieux' Flucht ins Abstrakte, so unsere Lesart: Hans Jäger machte in München die körperliche Untersuchung selbst zur Therapie, weil die Kranken sahen, dass er keine Angst hatte, sie anzufassen. Ein Freund der Kranken beschreibt dagegen eine Distanz, die an Rieux erinnert: Er habe irgendwann „dicht gemacht“.
 
+### → [[Kultur/ARTE Fernweh — Der alte Arzt und sein Pferd|ARTE Fernweh — Der alte Arzt und sein Pferd]]
+
+Ein Arzt, der im georgischen Hochgebirge Fremde versorgt, während seine kranke Frau im Tal auf ihn wartet. An Rieux erinnert daran uns zweierlei, die nüchterne Pflicht und die ferne Frau; nur ist hier kein Tor verschlossen.
+
+
 ---
 
 ## Weiterdenken
