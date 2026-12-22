@@ -256,7 +256,7 @@ Ergänzt die strukturelle Dimension, die im Wertewesten-Streit fehlt: Es geht ni
 
 ### → [[Torsten Heinrich — Was die Tagesschau verschweigt]]
 
-Dieselbe Stimme, ausführlich: Heinrichs Methodik der Quellenkritik, sein Neutralitäts-Begriff („Neutralität ist eine Lüge — ehrlich ist, wer seine Position offenlegt") und seine Biografie. Erklärt, warum er hier Verbote ablehnt: Wer seine Position offenlegt und belegt, muss die Gegenseite nicht fürchten. Und die Biografie (Zigarrenhändler mit Vollbart, Auswanderung nach Panama) taucht in dieser Folge in seinen Beispielen wieder auf.
+Dieselbe Stimme, ausführlich: Heinrichs Methodik der Quellenkritik, sein Blick auf die Neutralität (unehrlich findet er, sie zu behaupten; ehrlich ist für ihn, wer seine Position offenlegt) und seine Biografie. Erklärt, warum er hier Verbote ablehnt: Wer seine Position offenlegt und belegt, muss die Gegenseite nicht fürchten. Und die Biografie (Zigarrenhändler mit Vollbart, Auswanderung nach Panama) taucht in dieser Folge in seinen Beispielen wieder auf.
 
 ### → [[Andreas Puettmann — Werte NEU DENKEN]]
 

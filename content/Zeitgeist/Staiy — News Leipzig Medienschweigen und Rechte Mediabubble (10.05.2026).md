@@ -254,7 +254,7 @@ Carlson bewirbt explizit die „Great Replacement Theory" / „Großer Austausch
 Ukrainische Perspektive auf den Magyar-Sieg: Kreml verliert EU-Verbündeten, Szijjártó-Lawrow-Verbindung gekappt. Ergänzt Staiy's Feier-Ton um geopolitische Konsequenzen.
 
 ### → [[Torsten Heinrich — Was die Tagesschau verschweigt]]
-Titelthese fast identisch — beide Notes fragen, was Mainstream-Medien systematisch nicht berichten. Heinrich analysiert das Tagesschau-Schweigen zu Ukraine/Israel via Wortwahl und Quellenkritik; Staiy das Schweigen zu Leipzig via Täter-Ethnie-Logik. Zusammen: Medienschweigen ist kein monolithisches Phänomen, sondern kontextabhängig und hat viele Richtungen.
+Die Titel klingen verwandt, die Gespräche sind es kaum. Staiy fragt, worüber Medien bei Leipzig schweigen und warum. Heinrichs Titel verspricht eine Tagesschau-Kritik, im Gespräch kommt sie nicht vor; er spricht über einzelne Wörter in Schlagzeilen zu Israel und darüber, dass man seine Position offenlegen soll.
 
 ### → [[Topfvollgold — BILD und NIUS: Wie erfundene Geschichten Hass schüren]]
 Staiys US-Mediabubble-Analyse und Topfvollgolds BILD/NIUS-Analyse sind zwei Seiten derselben Logik: selektives Framing von Migrationsereignissen zur Emotionalisierung. Topfvollgold: afghaner Shopper → Aufmacher. Staiy: Aschaffenburg (Migrant) → Dauerthema, Leipzig (kein Migrant) → Schweigen. Dasselbe Muster auf verschiedenen Plattformebenen.

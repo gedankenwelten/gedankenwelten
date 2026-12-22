@@ -36,15 +36,15 @@ Die Gedankenwelten (luc)
 >
 > Ein Historiker rät davon ab, die AfD mit der NSDAP gleichzusetzen, und vergleicht dann doch, Stück für Stück. Am Ende richtet er die Frage an die Mitte.
 
+> **22.12.** — [[Zeitgeist/Torsten Heinrich — Was die Tagesschau verschweigt|Torsten Heinrich — Was dir die Tagesschau verschweigt]]
+>
+> Wer sagt, er sei neutral, führt andere schon hinters Licht, meint Torsten Heinrich. Er legt offen, wo er steht, und will trotzdem fair urteilen: über die Ukraine, über Gaza, über sich.
+
 > **22.12.** — [[Zeitgeist/Albrecht von Lucke und Jenny Guenther — Verbieten oder eintreten|Albrecht von Lucke und Jenny Günther — Verbieten oder eintreten?]]
 >
 > Am Tag, an dem der Bundesrat ein AfD-Verbot prüfen lassen will, streiten zwei, die dasselbe schützen wollen: Sie setzt auf das Verfahren, er auf Menschen, die in Parteien eintreten.
 
-> **22.12.** — [[Zeitgeist/Jung und Naiv — Ulrike Herrmann, Geld als Waffe|Jung & Naiv — Ulrike Herrmann: Geld als Waffe]]
->
-> Im Mai 2022 sagte Ulrike Herrmann das nahe Ende des Krieges voraus. Aus dem Irrtum wurde ein Buch: warum Putin am Geld hängt, das der Krieg verteilt, und wer hier die Verteidigung bezahlt.
-
-> → *20 weitere in* [[Zeitgeist]]
+> → *21 weitere in* [[Zeitgeist]]
 
 ### Denker
 
