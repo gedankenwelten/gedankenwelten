@@ -169,6 +169,10 @@ Anattā wächst aus [[Vipassana — Anicca|Anicca]] und führt zu [[Vipassana �
 
 In der Kyoto-Schule führt der Weg aus dem einzelnen Ich zu einem größeren, wahren. Goenka lässt die Stelle leer. Die Nachbesprechung dort fragt, ob beides dasselbe ist.
 
+### → [[Denker/Benjamin Andrae — Nichts ist endgueltig vorbei|Benjamin Andrae — Nichts ist endgültig vorbei]]
+
+Auch bei Benjamin Andrae bleibt niemand durch die Zeit derselbe. Er lässt aber jede neue Person alle früheren als Teile enthalten, wie Kreise im Wasser. Goenka fragt nach dem einen Bläschen, das ich wäre, und es ist schon weg.
+
 ---
 
 ## Weiterdenken

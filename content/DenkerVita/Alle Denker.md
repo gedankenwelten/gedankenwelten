@@ -16,6 +16,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## A
 
+**[[DenkerVita/Benjamin Andrae|Benjamin Andrae]]** — Philosoph und Physiker (München), Geschäftsführer der Kulturberatung METRUM; argumentiert aus dem gelebten Leben dafür, dass die Vergangenheit noch existiert
+
 **[[DenkerVita/Ai Weiwei|Ai Weiwei]]** — Kunst und Aktivismus (China, seit 2015 im Ausland), Sohn des verbannten Dichters Ai Qing; Freiheit als Kampf, Zensur in Ost und West; *Sunflower Seeds* (2010), *Human Flow* (2017), *Über Zensur* (2026)
 
 **[[DenkerVita/Gonzalo Álvarez|Gonzalo Álvarez]]** — Sprecher des Mieterverbands Sindicato de Inquilinas in Madrid; Vermieter schuldig, Regierungen verantwortlich, Wohnen kein Finanzgut, Generalstreik für Wohnraum 2026

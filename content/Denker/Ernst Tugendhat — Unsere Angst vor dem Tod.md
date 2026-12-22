@@ -243,6 +243,10 @@ Zeigt Tugendhats „nächstes Lebensstück“ an einem 85-jährigen Dirigenten u
 
 Ai Weiwei nennt den Tod das Ende eines Satzes, den man nicht halb gesprochen zurücklassen will, und einen plötzlichen Tod gut wie eine plötzliche Geburt. Tugendhat verortet die Angst gerade im „Bald“, das ein plötzlicher Tod erspart, und sieht in der knappen Zeit den Lehrmeister des Ernstes.
 
+### → [[Denker/Benjamin Andrae — Nichts ist endgueltig vorbei|Benjamin Andrae — Nichts ist endgültig vorbei]]
+
+Benjamin Andrae traut dem Gefühl mehr zu: Dass wir den Tod als Schrecken spüren, ist für ihn ein Hinweis auf die Wahrheit. Er sieht den Schrecken in den Möglichkeiten, die nicht mehr kommen. Das gelebte Leben besteht für ihn weiter, weil es die Vergangenheit noch gibt.
+
 ---
 
 ## Weiterdenken

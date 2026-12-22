@@ -97,6 +97,7 @@ Chalmers ist primär akademischer Philosoph und positioniert sich politisch selt
 - [[DenkerVita/Sibylle Anderl|Sibylle Anderl]] — Die Reibung zur *Extended Mind*: Gehören Notizbuch und Smartphone zum Geist, wäre Auslagern bloß ein Umzug. Anderl beobachtet einen Preis. Wer sich die Mühe abnehmen lässt, gibt Fähigkeiten ab, und wer mit KI schreibt, behält weniger von dem, was er geschrieben hat. Ein erweiterter Geist kann innen schrumpfen.
 - [[DenkerVita/Catrin Misselhorn|Catrin Misselhorn]] — Chalmers bindet die Ethik der KI an das Bewusstsein: Wäre ein System wie Samantha aus *Her* bewusst, stellte sich die Frage, ob man es abschalten darf. Misselhorn kommt ohne diese Antwort aus. Ihr indirektes Argument begründet Zurückhaltung gegenüber menschenähnlichen Robotern mit dem, was der Umgang mit ihnen aus uns macht, nicht mit ihrem Innenleben.
 - [[DenkerVita/S.N. Goenka|S.N. Goenka]] — Chalmers fragt, warum es überhaupt Erleben gibt. Goenka fragt nicht nach dem Warum: In Vipassana wird die Empfindung selbst beobachtet, Moment für Moment und ohne zu reagieren, bis ihre Vergänglichkeit am eigenen Leib erfahrbar wird. Das Erleben, das Chalmers nicht erklären kann, ist bei Goenka der Gegenstand der Übung.
+- [[DenkerVita/Benjamin Andrae|Benjamin Andrae]] — Bei den Carnap Lectures 2013 in Bochum fotografiert, als ein Kellner ihm ein Tablett voller Bier überkippte. 2012 veröffentlichte er einen Aufsatz über Panpsychismus und Emergenz.
 
 ---
 

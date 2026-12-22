@@ -7,6 +7,18 @@ tags:
 ---
 
 
+## Benjamin Andrae — Nichts ist endgültig vorbei
+
+| | |
+|---|---|
+| **Vortrag** | [Metaphysik der Zeit: Nichts währt ewig, aber nichts ist endgültig vorbei](https://www.youtube.com/watch?v=pFfixywwqkQ) (Hochschule für Philosophie München, 02.06.2026, 71 Min.) |
+| **Buch** | [Nothing lasts, but nothing ever ends](https://link.springer.com/book/10.1007/978-3-658-49867-2) (Springer 2026) |
+| **Einordnung** | Stanford Encyclopedia: [Presentism](https://plato.stanford.edu/entries/presentism/) · [Being and Becoming in Modern Physics](https://plato.stanford.edu/entries/spacetime-bebecome/) · [Abhidharma](https://plato.stanford.edu/entries/abhidharma/) |
+| **Primärtexte** | [Kathāvatthu 1.6](https://suttacentral.net/kv1.6/en/aung-rhysdavids) und [1.8](https://suttacentral.net/kv1.8/en/aung-rhysdavids) · [Holland: The King of Terrors](https://en.wikisource.org/wiki/The_King_of_Terrors) |
+| **Forschung** | [Lee u. a. 2020](https://doi.org/10.1111/cogs.12887) · [Latham u. a. 2025](https://doi.org/10.1080/09515089.2025.2451348) · [Prior 1959](https://doi.org/10.1017/S0031819100029685) |
+| **Notiz** | [[Denker/Benjamin Andrae — Nichts ist endgueltig vorbei\|Benjamin Andrae — Nichts ist endgültig vorbei]] · Vita [[DenkerVita/Benjamin Andrae\|Benjamin Andrae]] |
+
+
 ## Gerhard Wiese — Ankläger im Auschwitz-Prozess
 
 | | |

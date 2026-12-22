@@ -330,6 +330,10 @@ Kehnel zeigt, wie das Mittelalter anders wirtschaftete: gemeinsam, teilend, wied
 
 Ernst Tugendhat stellt dieselbe Frage vom Tod her: Erst knappe Zeit zwingt zur Frage „Wie will ich leben?", und ohne den Tod im Hintergrund, vermutet er, sähe diese Frage ganz anders aus.
 
+### → [[Denker/Benjamin Andrae — Nichts ist endgueltig vorbei|Benjamin Andrae — Nichts ist endgültig vorbei]]
+
+Was Marquardt als Palast der Erinnerung beschreibt, nimmt Benjamin Andrae wörtlich: Das Zimmer der Kindheit gibt es noch, und Erinnern ist eine Art Wahrnehmung. Bei Marquardt entsteht Zeit mit Augustinus im Menschen, bei Andrae ist die Vergangenheit da, auch wenn niemand sich erinnert.
+
 ---
 
 ## Weiterdenken

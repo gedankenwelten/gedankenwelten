@@ -46,6 +46,24 @@ Die Gedankenwelten (luc)
 
 > → *15 weitere in* [[Zeitgeist]]
 
+### Denker
+
+> **22.12.** — [[Denker/Benjamin Andrae — Nichts ist endgueltig vorbei|Benjamin Andrae — Nichts ist endgültig vorbei]]
+>
+> Der Tisch von gestern steht noch da, nur nicht heute. Benjamin Andrae gibt der Vergangenheit ihr Sein zurück und muss dann erklären, was aus dem Leid wird, das wir vorbei wünschen.
+
+> **18.12.** — [[Denker/Scott Stroud — Ambedkar, Dewey und die soziale Demokratie|Scott Stroud — Ambedkar, Dewey und die soziale Demokratie]]
+>
+> Ambedkar lernte bei John Dewey, dass Demokratie eine Gewohnheit ist. Daraus machte er eine Frage, die bis heute offen ist: Wie verändert man eine Gesellschaft, ohne die Gemeinschaft mit den Gegnern zu zerstören?
+
+> **15.12.** — [[Denker/Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich|Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich]]
+>
+> Aus dem Ich heraus, aber wohin? Der Philosoph Yasuo Deguchi erzählt, wie in Japan zwei Wellen zusammenliefen und eine Schule mit einer einzigen Frage entstand.
+
+> **15.12.** — [[Denker/Demirovic und Sarbo — bell hooks und die Bedeutung von Klasse|Demirović und Sarbo — bell hooks und die Bedeutung von Klasse]]
+>
+> Niemand spricht von Klasse, schrieb bell hooks, und erzählte darum von ihrer eigenen: vom Haushaltsgeld eines Hausmeisters bis zum Makler, der Rassismus Klasse nennt. Zwei Leser zeigen, wie weit das Buch trägt und wo es aufhört.
+
 ### Geistesblitz
 
 > **22.12.** — [[Geistesblitz/Mark Benecke und Ines Azrael — KI-Agenten 8, Hochzeit beim Warten|Mark Benecke und Ines Azrael — KI-Agenten 8, Hochzeit beim Warten]]
@@ -131,20 +149,6 @@ Die Gedankenwelten (luc)
 > Nach den Gen-Z-Protesten brannten Barrikaden, und wer die Täter waren, war schnell gesagt. Diese Spur stellt keine These auf. Sie wartet ab, was die Ermittlungen zeigen, und zählt, ob über die Forderungen noch gesprochen wird.
 
 > → *8 weitere in* [[Spuren]]
-
-### Denker
-
-> **18.12.** — [[Denker/Scott Stroud — Ambedkar, Dewey und die soziale Demokratie|Scott Stroud — Ambedkar, Dewey und die soziale Demokratie]]
->
-> Ambedkar lernte bei John Dewey, dass Demokratie eine Gewohnheit ist. Daraus machte er eine Frage, die bis heute offen ist: Wie verändert man eine Gesellschaft, ohne die Gemeinschaft mit den Gegnern zu zerstören?
-
-> **15.12.** — [[Denker/Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich|Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich]]
->
-> Aus dem Ich heraus, aber wohin? Der Philosoph Yasuo Deguchi erzählt, wie in Japan zwei Wellen zusammenliefen und eine Schule mit einer einzigen Frage entstand.
-
-> **15.12.** — [[Denker/Demirovic und Sarbo — bell hooks und die Bedeutung von Klasse|Demirović und Sarbo — bell hooks und die Bedeutung von Klasse]]
->
-> Niemand spricht von Klasse, schrieb bell hooks, und erzählte darum von ihrer eigenen: vom Haushaltsgeld eines Hausmeisters bis zum Makler, der Rassismus Klasse nennt. Zwei Leser zeigen, wie weit das Buch trägt und wo es aufhört.
 
 ### Gedanken
 

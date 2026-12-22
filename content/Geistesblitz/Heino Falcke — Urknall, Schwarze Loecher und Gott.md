@@ -400,6 +400,10 @@ Eine von Falckes Katastrophen im Maßstab eines Gebirges: Das Eis trennte die Al
 
 Ein Kapitel vor Falckes erstem Leben: Nach dem Chemiker Oliver Trapp hing der Anfang daran, dass Eisenstaub aus verglühenden Meteoriten das Kohlendioxid der Uratmosphäre in erste Bausteine verwandelte. Auch er sieht über den Zufall hinaus eine Richtung, bei ihm heißt sie eine Chemie, die „intrinsisch programmiert“ sei.
 
+### → [[Denker/Benjamin Andrae — Nichts ist endgueltig vorbei|Benjamin Andrae — Nichts ist endgültig vorbei]]
+
+Benjamin Andrae macht aus dem Licht, das Zeit braucht, ein Argument: Gäbe es nur die Gegenwart, empfinge ich von jedem Gegenüber bloß Nachrichten aus einer Vergangenheit, die es nicht mehr gibt. Weil ihm dieses Bild zu einsam ist, spricht es für ihn dafür, dass die Vergangenheit noch existiert.
+
 ---
 
 ## Weiterdenken

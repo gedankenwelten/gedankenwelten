@@ -3,6 +3,9 @@ title: Known Speakers — DenkerVita Index
 tags: [meta]
 ---
 
+## Benjamin Andrae
+**Status:** ✓ Vollanalyse — [[DenkerVita/Benjamin Andrae]]
+
 ## bell hooks
 **Status:** ✓ Vollanalyse — [[DenkerVita/bell hooks]]
 

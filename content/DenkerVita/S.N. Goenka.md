@@ -187,6 +187,7 @@ Wer ihn liest, liest einen Kaufmann, der seinem eigenen Stand ins Gesicht sah, u
 - **[[DenkerVita/Hartmut Rosa|Hartmut Rosa]]** → Resonanz lässt sich nicht erzwingen, Einsicht in der Meditation auch nicht. Rosas Unverfügbarkeit und Goenkas Beobachten ohne Reagieren beschreiben dieselbe Haltung des Geschehenlassens.
 - **[[Denker/Hans-Peter Dürr — Die neue Physik|Hans-Peter Dürr]]** → Dürr liest aus der Quantenphysik, dass es keine feste Substanz gibt, nur Prozess. Das klingt wie Anicca und Anattā; ein Beweis für die Lehre ist es nicht, eher eine Verwandtschaft der Bilder aus zwei sehr verschiedenen Arten des Erkennens.
 - **[[DenkerVita/Dietrich Bonhoeffer|Dietrich Bonhoeffer]]** → Bonhoeffer führte in Finkenwalde eine tägliche halbe Stunde Schweigen über einem einzigen Bibelvers ein und musste sie gegen Brüder verteidigen, denen das zu katholisch war. Strukturell ist das Goenkas Übung: die Pause zwischen Reiz und Reaktion, in der ein Mensch sein eigenes Verhalten zu dem findet, was ihm begegnet — genau jene „innere Selbständigkeit“, deren Verlust Bonhoeffer Dummheit nennt. An der Wurzel trennen sie sich: Goenkas Praxis löst den auf, der festhalten könnte, weil es kein festes Ich gibt; Bonhoeffers Anker ist ein Gegenüber, dem gehorcht wird — und wer das tut, fürchtet keine Menschen mehr.
+- [[DenkerVita/Benjamin Andrae|Benjamin Andrae]] — Bei beiden bleibt niemand durch die Zeit derselbe. Goenka übt, das Vergangene ziehen zu lassen, Andrae will zeigen, dass es bleibt. Den Gegensatz ziehen wir, Andrae nennt Goenka nicht.
 
 ---
 

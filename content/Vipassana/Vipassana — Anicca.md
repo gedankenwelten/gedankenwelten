@@ -169,6 +169,10 @@ Anicca ist das Herzstück. [[Vipassana — Vedana|Vedanā]], [[Vipassana — San
 
 - [[DenkerVita/S.N. Goenka|S.N. Goenka — DenkerVita]] — Leben, Lehrerlinie und Vermächtnis
 
+### → [[Denker/Benjamin Andrae — Nichts ist endgueltig vorbei|Benjamin Andrae — Nichts ist endgültig vorbei]]
+
+Der Philosoph Benjamin Andrae hält dagegen: Die Vergangenheit gibt es noch, so wirklich wie das Zimmer nebenan. Den Trost des Rings, dass alles einmal vorübergeht, kennt er in der Fassung „This too shall pass“ und nennt ihn als Einwand gegen seine eigene These. Goenka erwähnt er nicht, den Widerspruch sehen wir. Dass Buddhisten selbst darüber gestritten haben, ob Vergangenes noch existiert, steht dort in der Nachbesprechung.
+
 ---
 
 ## Weiterdenken

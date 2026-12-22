@@ -309,6 +309,10 @@ Ricœurs Beispiel für den Konflikt gleichgewichtiger Pflichten, das Kopftuch in
 
 Der Philosoph Hanno Sauer ordnet seine Klassentheorie selbst bei der Hermeneutik des Verdachts ein und kennt ihren Preis: Sie kann zynisch machen. Seine Antwort darauf ist das ironische Mitspielen, „wir sind alle mal Sünder“, nicht weit von einer zweiten Naivität, die nach dem Verdacht wieder zuhört.
 
+### → [[Denker/Benjamin Andrae — Nichts ist endgueltig vorbei|Benjamin Andrae — Nichts ist endgültig vorbei]]
+
+Benjamin Andrae verzichtet wie Ricœur auf ein Ich, das gleich bleibt wie ein Ding. Er setzt an seine Stelle einen Stapel, in dem alle früheren Personen stecken. Ricœurs Versprechen, das einen trotz aller Veränderung bindet, fragt diesen Stapel, so meinen wir, nach der Zukunft.
+
 ---
 
 ## Weiterdenken

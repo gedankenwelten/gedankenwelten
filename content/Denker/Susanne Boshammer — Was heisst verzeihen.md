@@ -381,6 +381,10 @@ Ein Fall ohne Bekenntnis: Von den Beteiligten sagt keiner „Das habe ich getan�
 
 Die rechtliche Seite des Prozesses, in dem Eva Mozes Kor öffentlich verzieh: Das Urteil gegen Oskar Gröning bestätigte der Bundesgerichtshof 2016, ein halbes Jahrhundert nachdem die Frankfurter Ankläger mit einer verwandten Idee gescheitert waren.
 
+### → [[Denker/Benjamin Andrae — Nichts ist endgueltig vorbei|Benjamin Andrae — Nichts ist endgültig vorbei]]
+
+Benjamin Andrae treibt den Gedanken, dass wir andere werden, bis zum Äußersten: In jedem Augenblick sei man eine neue Person. Die Tat aber bleibe für immer so, wie man sie getan hat. Eine Verjährung des Vorwurfs ließe sich damit denken, ein Verschwinden der Tat nicht, so unsere Lesart.
+
 ---
 
 ## Weiterdenken

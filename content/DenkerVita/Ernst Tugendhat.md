@@ -156,6 +156,7 @@ Tugendhat stand politisch links und hat seine Ethik öffentlich angewendet, oft 
 - [[DenkerVita/Arthur Schopenhauer]] — derselbe Wille zum Leben und dieselbe Entmachtung des Ego, bei Tugendhat ohne Metaphysik: ein biologischer Wille zum nächsten Lebensstück statt eines Urtriebs hinter allen Dingen.
 - [[DenkerVita/Ludwig Wittgenstein]] — Werkzeug der Sprachanalyse und Vorgänger auf demselben Weg vom Logiker zum Mystiker („Nicht wie die Welt ist, ist das Mystische, sondern dass sie ist").
 - [[DenkerVita/Albert Camus|Albert Camus]] — Beide fragen, wie man ohne Metaphysik ernsthaft leben und sterben kann. Camus bleibt beim Einzelnen, der dem Absurden ins Auge sieht; Tugendhat nimmt das Ich aus der Mitte, bis zu einer Mystik ohne Gott. Ob Camus darin eine sanftere Flucht sähe, ist die offene Frage zwischen ihnen.
+- [[DenkerVita/Benjamin Andrae|Benjamin Andrae]] — Beide gehen von der Angst aus, dass mit dem Tod alles aufhört. Andrae antwortet mit Metaphysik: Das gelebte Leben existiert weiter, weil es die Vergangenheit noch gibt. Tugendhat suchte Antworten ohne Metaphysik.
 
 ---
 

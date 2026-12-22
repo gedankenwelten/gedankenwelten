@@ -15,8 +15,8 @@
   },
   {
    "pfad": "/DenkerVita/Hans-Maggi",
-   "leser": 166,
-   "aufrufe": 188
+   "leser": 167,
+   "aufrufe": 189
   },
   {
    "pfad": "/DenkerVita/Mark-Reicher",
@@ -30,8 +30,8 @@
   },
   {
    "pfad": "/DenkerVita/Stephan-Bartunek",
-   "leser": 58,
-   "aufrufe": 61
+   "leser": 59,
+   "aufrufe": 62
   },
   {
    "pfad": "/DenkerVita/Der-Dara",
@@ -310,8 +310,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 89,
-     "aufrufe": 103
+     "leser": 90,
+     "aufrufe": 104
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -325,8 +325,8 @@
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
-     "leser": 22,
-     "aufrufe": 24
+     "leser": 23,
+     "aufrufe": 25
     },
     {
      "pfad": "/DenkerVita/Kalayo",
@@ -625,8 +625,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 166,
-     "aufrufe": 188
+     "leser": 167,
+     "aufrufe": 189
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -640,8 +640,8 @@
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
-     "leser": 58,
-     "aufrufe": 61
+     "leser": 59,
+     "aufrufe": 62
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
@@ -930,8 +930,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 277,
-     "aufrufe": 307
+     "leser": 278,
+     "aufrufe": 308
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -970,8 +970,8 @@
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
-     "leser": 73,
-     "aufrufe": 77
+     "leser": 74,
+     "aufrufe": 78
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
@@ -1124,14 +1124,14 @@
      "aufrufe": 16
     },
     {
+     "pfad": "/DenkerVita/Udo-Marquardt",
+     "leser": 15,
+     "aufrufe": 19
+    },
+    {
      "pfad": "/Geistesblitz/Christian-Bauckhage-Schon-wieder-Dekaden-vergangen",
      "leser": 14,
      "aufrufe": 20
-    },
-    {
-     "pfad": "/DenkerVita/Udo-Marquardt",
-     "leser": 14,
-     "aufrufe": 18
     },
     {
      "pfad": "/DenkerVita/Martin-Oetting",
@@ -1235,8 +1235,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 277,
-     "aufrufe": 307
+     "leser": 278,
+     "aufrufe": 308
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -1275,8 +1275,8 @@
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
-     "leser": 73,
-     "aufrufe": 77
+     "leser": 74,
+     "aufrufe": 78
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
@@ -1429,14 +1429,14 @@
      "aufrufe": 16
     },
     {
+     "pfad": "/DenkerVita/Udo-Marquardt",
+     "leser": 15,
+     "aufrufe": 19
+    },
+    {
      "pfad": "/Geistesblitz/Christian-Bauckhage-Schon-wieder-Dekaden-vergangen",
      "leser": 14,
      "aufrufe": 20
-    },
-    {
-     "pfad": "/DenkerVita/Udo-Marquardt",
-     "leser": 14,
-     "aufrufe": 18
     },
     {
      "pfad": "/DenkerVita/Martin-Oetting",
@@ -1534,12 +1534,12 @@
      "aufrufe": 155
     },
     {
-     "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 140,
-     "aufrufe": 140
+     "pfad": "/DenkerVita/Hans-Maggi",
+     "leser": 141,
+     "aufrufe": 141
     },
     {
-     "pfad": "/DenkerVita/Hans-Maggi",
+     "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
      "leser": 140,
      "aufrufe": 140
     },
@@ -1550,8 +1550,8 @@
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
-     "leser": 47,
-     "aufrufe": 47
+     "leser": 48,
+     "aufrufe": 48
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
