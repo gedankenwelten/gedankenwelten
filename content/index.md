@@ -38,6 +38,10 @@ Die Gedankenwelten (luc)
 
 ### Panorama
 
+> **22.12.** — [[Panorama/Wie teilt man eine endliche Welt|Wie teilt man eine endliche Welt?]]
+>
+> Wer glaubt, es reiche nicht für alle, greift zu. Am Bodensee einigten sich Fischer jedes Jahr neu, beim Ozon die ganze Welt. Offene Fragen dazu, wie man teilt, was nicht mehr wächst.
+
 > **22.12.** — [[Panorama/Lohnt sich gute Politik an der Urne|Lohnt sich gute Politik an der Urne?]]
 >
 > Spanien wuchs, der Mindestlohn stieg um mehr als 60 Prozent, und die Regierung fiel. Offene Fragen dazu, wann Wähler eine Bilanz belohnen, und warum so oft nicht.
@@ -53,10 +57,6 @@ Die Gedankenwelten (luc)
 > **21.12.** — [[Panorama/Wie handelt eine Demokratie|Wie handelt eine Demokratie?]]
 >
 > Vom Willen zur Tat: Woran bleibt eine Demokratie hängen, wer berät und wer entscheidet, muss sie langsam sein, was kostet ein gebrochenes Versprechen, wer bewacht die Handelnden, und mit wem fängt sie nach einer Diktatur neu an? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
-
-> **21.12.** — [[Panorama/Wer macht die Meinung|Wer macht die Meinung?]]
->
-> Lenkt jemand die öffentliche Meinung, oder lenkt die Routine? Sechs offene Fragen zu Redaktionen, Besitzern, Plattformen, Staaten und Unterhaltung, und dazu, wann Misstrauen gegen Medien wach hält und wann es blind macht.
 
 > → *15 weitere in* [[Panorama]]
 

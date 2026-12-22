@@ -105,4 +105,4 @@ Umstritten ist er geblieben. 2013 wehrten sich Abgeordnete der Agrarlobby dagege
 
 ## Gedankenwelten-Notes
 
-- [[ARTE — Die Waechter des Regenwaldes]] — Waldgemeinden in Guatemala, die nutzen, was sie schützen. Mendes kommt im Film nicht vor; die Verbindung ist unsere.
+- [[ARTE — Die Waechter des Regenwaldes]] — Waldgemeinden in Guatemala, die nutzen, was sie schützen. Mendes kommt im Film nicht vor; die Verbindung ist unsere. Was aus seiner Idee wurde, fragt dort die [[Kultur/ARTE — Die Waechter des Regenwaldes#Was wurde aus Mendes' Idee?|Nachbesprechung]].

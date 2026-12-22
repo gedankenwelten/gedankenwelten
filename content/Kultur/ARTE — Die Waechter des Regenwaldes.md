@@ -163,6 +163,45 @@ So liest sich der Satz genauer: Wer vom Wald leben *kann*, hat Grund, ihn zu sch
 
 ---
 
+## Nachbesprechung
+
+*Der Film endet mit einem Modell, das funktioniert. Zwei Fragen haben uns danach nicht losgelassen: was aus der Idee dort wurde, wo sie herkommt, und warum sie in Guatemala dreimal scheiterte.*
+
+### Was wurde aus Mendes' Idee?
+
+Das Reservat, das seinen Namen trägt, hat gehalten, wofür es gedacht war, eine Zeit lang. Es sicherte den Zapfern das Land, und zwanzig Jahre nach der Gründung waren gut acht Prozent der Fläche gerodet, weniger als die zehn, die die Regeln erlaubten, auch wenn 14 der 46 Waldgebiete schon darüber lagen ([Wallace u. a. 2018](https://doi.org/10.5380/dma.v48i0.58836), Übersicht über die Forschung im Reservat). Dann ging es schneller. 2019 und 2021 waren die schlimmsten Jahre, allein 2021 verschwanden 90 Quadratkilometer ([de Jesus 2025](https://doi.org/10.54399/rbgdr.v21i2.7880), Satellitenauswertung).
+
+Diesmal kam ein großer Teil des Drucks von innen. Ein Bewohner erzählt es so: *„Wenn ich hier lebe, will ich, dass mein Kautschuk und meine Paranüsse sich gut verkaufen. Dann fiel der Preis … Wo haben die Sammler hingeschaut? Auf das Vieh“* ([Prestes Dürrnagel u. a. 2026](https://doi.org/10.3389/fbuil.2026.1766645), 114 Interviews, unsere Übersetzung aus dem Englischen). In 24 Familien, die von 1996 bis 2006 begleitet wurden, fiel der Anteil von Kautschuk und Nüssen am Einkommen von 35 auf 9 Prozent; an ihre Stelle traten zunächst Lohnarbeit und staatliche Hilfen. Um 2010 brachte das Vieh im ganzen Reservat so viel ein wie das Sammeln (Wallace u. a. 2018). Ein Rind ist für viele ein Sparbuch. Es lässt sich verkaufen, wenn jemand krank wird, und *„es wird fett, wenn man es einen Monat allein lässt, während Latex verdirbt“*, hörte der Politikwissenschaftler Markus Kröger dort ([Kröger 2020](https://doi.org/10.1080/03066150.2019.1604510), Feldforschung). Dazu kommt Härteres: Parzellen werden verbotenerweise verkauft, und die Weiden wachsen weit über das hinaus, was eine Familie braucht.
+
+Am Preis hängt viel, das sagen die Leute selbst. Seit eine französische Schuhfirma im Reservat einkauft, bekommen Mitglieder der Genossenschaft, die bestimmte Regeln einhalten, 15 Real für das Kilo Kautschuk: 3,50 für die Ware, 11,50 für den Schutz des Waldes. Mehr als 500 Familien in Xapuri machen nach Auskunft der Genossenschaft mit, viele zapfen wieder (Prestes Dürrnagel u. a. 2026). Ein höherer Preis allein ist aber keine Garantie. Eine staatliche Beihilfe ab 1999 holte die Familien nicht zum Kautschuk zurück (Wallace u. a. 2018), und ob der Wald von dem neuen Geld etwas merkt, dazu haben wir keine Messung gefunden.
+
+Und hier widerspricht Brasilien dem Film. Im Petén schützt die gemischte Nutzung besser als das strenge Verbot, wenn auch mit kleinerem Abstand, als es zuerst aussieht. Im brasilianischen Amazonasgebiet war es bei gleichem Druck umgekehrt: Streng geschützte Gebiete vermieden durchweg mehr Rodung als Nutzungsgebiete wie die Sammelreservate. Unter hohem Druck hielten allerdings die Gebiete der Indigenen besonders gut, und auch dort leben Menschen ([Nolte u. a. 2013](https://doi.org/10.1073/pnas.1214786110), Vergleich von 292 Schutzgebieten). Zwischen 2009 und 2014 verhinderten die Nutzungsgebiete im Mittel gar keine Rodung mehr ([Jusys 2018](https://doi.org/10.1371/journal.pone.0195900), Satellitendaten). Verglichen mit großen Farmen ging in ihnen von 2000 bis 2010 trotzdem weit weniger Wald verloren, häufig ohne Nachteile für die Menschen dort; verglichen mit Kleinbauern gab es keinen Unterschied ([den Braber u. a. 2024](https://doi.org/10.1038/s41559-024-02458-w), rund 5.500 Zählbezirke).
+
+Eine glatte Antwort auf Mendes' Frage gibt das nicht her. Wir lesen es so: Mit den Menschen geht es, solange der stehende Baum sie ernährt und jemand die Regeln durchsetzt. Das Erste hatte er selbst gesagt, die Reservate sollten den Wald wirtschaftlich tragfähig machen (→ [[DenkerVita/Chico Mendes#Kernthesen|Vita]]).
+
+→ Weiter im Panorama: **[[Panorama/Wie teilt man eine endliche Welt#Können Menschen Knappes teilen, ohne dass einer herrscht?|Können Menschen Knappes teilen, ohne dass einer herrscht?]]**, mit der Historikerin Annette Kehnel, dem Commons-Forscher Johannes Euler und den Fischern vom Bodensee.
+
+### Warum gerade diese drei?
+
+San Miguel la Palotada, La Pasadita, La Colorada: So heißen die Konzessionen, die 2009 verloren gingen. Oben stehen die drei Gründe, wenig Mahagoni, neu Zugezogene, abgebrochene Beratung. Wie aus Gründen ein Scheitern wird, lässt sich in der [CIFOR-Untersuchung](https://www.landscapealliance.org/publications/pdf_files/brief/7160-brief.pdf) Schritt für Schritt nachlesen.
+
+Den Wald hatten andere schon abgeschöpft, bevor die Gemeinden ihn bekamen, vor allem das Mahagoni. Um 2006 kam kaum noch Geld herein. Die Mitglieder verloren den Glauben an die Sache und suchten sich etwas anderes. 2007 und 2008 verkauften immer mehr von ihnen Land in der Konzession, Land, das dem Staat gehörte. Erst ging das Siegel verloren, dann der Bewirtschaftungsplan, dann in zwei Fällen der Vertrag.
+
+Nach unserer Lesart sollten sich diese Leute wie Förster verhalten, ohne davon leben zu können.
+
+Danach wurde es teurer. Eine Konzession ließ der Staat räumen, Soldaten und Waldhüter hielten Menschen und Vieh fern. Der Wald erholte sich leicht, gekostet hat der Eingriff bis 2018 über elf Millionen Quetzales. In den beiden anderen blieben die Menschen, ohne den Wald noch legal nutzen zu dürfen. Sie sind ärmer als die Mitglieder der aktiven Konzessionen, und ihr Wald schrumpft weiter (CIFOR 2018).
+
+Am meisten lehrt ein Paar von Nachbarn. La Colorada und Cruce a la Colorada liegen an derselben Strecke, bekamen fast gleichzeitig ihre Konzession, und in beide drängten die Viehzüchter. Vertriebene Züchter [bedrohten Leute und zogen Gemeindevertreter auf ihre Seite](https://eos.org/articles/guatemala-is-reclaiming-overexploited-forests), damit sie ihnen Land verkauften. Die eine Gemeinde verlor über solche Verkäufe ihren Vertrag. Die andere verlor ihren Leiter und hielt. An besseren Einkommen lag es kaum: In einer Befragung von 2012 kamen ihre Familien im Schnitt auf rund 23.300 Quetzales im Jahr, die in den übrigen Waldgemeinden auf rund 37.800 ([Bocci 2019](https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=osu1562859893572782&disposition=inline), Dissertation). Was den Unterschied zwischen den Nachbarn machte, erklärt keine der Quellen, die wir gelesen haben.
+
+Rechte allein genügen nicht, zu diesem Schluss kommt auch ein Vergleich von Waldgemeinden aus den Tropen, der zehn Bedingungen nennt, die dazukommen müssen ([Kusters u. a. 2022](https://doi.org/10.1016/j.forpol.2022.102766), Synthese, gelesen als Zusammenfassung). Eine zweite Chance gibt es trotzdem: Für La Colorada bekam 2022 ein neuer Verein die Konzession, nach Jahren, in denen dort der Wald wiederhergestellt wurde.
+
+> [!question] Weitergedacht
+> Der Preis des Kautschuks in Xapuri, das Mahagoni im Petén: Beide Male entscheidet weit weg jemand mit, der nur einkauft. *Gehört, wer den Schuh oder das Dielenbrett kauft, dann auch zu denen, die den Wald hüten?*
+
+→ Weiter im Panorama: **[[Panorama/Wie teilt man eine endliche Welt#Können Menschen Knappes teilen, ohne dass einer herrscht?|Können Menschen Knappes teilen, ohne dass einer herrscht?]]**, mit Elinor Ostroms Bedingungen und der Frage, wie viel Hilfe von außen Selbstverwaltung braucht.
+
+---
+
 ## Faktencheck
 
 *Was die Menschen erleben, prüfen wir nicht. Geprüft sind die Zahlen und die Geschichte, die der Film dazu erzählt.*

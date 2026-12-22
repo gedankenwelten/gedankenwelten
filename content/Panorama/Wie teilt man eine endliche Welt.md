@@ -2,7 +2,7 @@
 title: "Wie teilt man eine endliche Welt?"
 date: 2026-12-05
 erstellt: 2026-12-05
-aktualisiert: 2026-12-20
+aktualisiert: 2026-12-22
 description: "Wer glaubt, es reiche nicht für alle, greift zu. Am Bodensee einigten sich Fischer jedes Jahr neu, beim Ozon die ganze Welt. Offene Fragen dazu, wie man teilt, was nicht mehr wächst."
 raetsel: "Ein Brot, rund wie die Welt. Einer kommt mit dem Schwert, die anderen mit einem Seil."
 panorama-art: wachsend
@@ -96,6 +96,8 @@ Wie alt diese Kunst ist, zeigen die Jäger und Sammler. Gleichheit war bei ihnen
 
 Dasselbe zeigt sich bei der Wasserversorgung. Eine systematische Übersicht über 174 gelungene Fälle ländlicher Gemeinschaftsversorgung in ärmeren Ländern fand, dass sie in größerem Maßstab nur hält, wenn sie ein „plus“ bekommt, langfristige Unterstützung von außen mit Geld und technischem Rat ([Hutchings u. a. 2015](https://doi.org/10.2166/wp.2015.128), Übersichtsarbeit). In Cochabamba bohrten Nachbarschaften eigene Brunnen, wo die Stadtwerke nicht hinkamen; seit 2024 dürfen erste Komitees Wasser aus dem staatlichen Stausee kaufen (→ [[Geistesblitz/Johannes Euler — Commons jenseits von Markt und Staat#Wasser, das man selbst gebohrt hat|Euler, Nachbesprechung]]).
 
+Auch ein geteilter Wald muss etwas einbringen. Im Norden Guatemalas überließ der Staat zwölf Gemeinden Regenwald zur Nutzung. Bei neun ging kaum Wald verloren, drei scheiterten bis 2009: Ihr Mahagoni war schon geschlagen, die Leute waren neu zugezogen, die Beratung brach ab, und am Ende verkauften Mitglieder das Land ([CIFOR 2018](https://www.landscapealliance.org/publications/pdf_files/brief/7160-brief.pdf), dem Modell nahestehend). Im brasilianischen Reservat, das nach dem Kautschukzapfer Chico Mendes heißt, wichen viele Bewohner auf Vieh aus, als der Kautschukpreis fiel ([Prestes Dürrnagel u. a. 2026](https://doi.org/10.3389/fbuil.2026.1766645), Interviews). Ob Nutzung oder strenges Verbot einen Wald besser schützt, hat darum keine allgemeine Antwort: Im Petén schnitt die Nutzung besser ab, der Abstand schrumpft aber, wenn man die Lage herausrechnet ([Blackman 2015](https://doi.org/10.1016/j.ecolecon.2015.01.009), Satellitendaten). In Brasilien hielten streng geschützte Gebiete besser als Sammelreservate, unter hohem Druck besonders die Gebiete der Indigenen ([Nolte u. a. 2013](https://doi.org/10.1073/pnas.1214786110), 292 Schutzgebiete) (→ [[Kultur/ARTE — Die Waechter des Regenwaldes#Nachbesprechung|Die Wächter des Regenwaldes, Nachbesprechung]]).
+
 Teilen ohne Herrscher gibt es also, aber selten ohne Führung, Regeln und Strafen, und fast nie ohne einen größeren Rahmen, der es zulässt.
 
 **Die Stimmen**
@@ -111,8 +113,10 @@ Teilen ohne Herrscher gibt es also, aber selten ohne Führung, Regeln und Strafe
 - **[[Denker/Carel van Schaik und Kai Michel — Die drei Naturen des Menschen#Der Sündenfall der Sesshaftigkeit|Carel van Schaik und Kai Michel]]** (Evolutionsbiologe und Historiker): Sobald Ernten nicht mehr geteilt, sondern besessen werden, folgen Reichtum, Macht, Herrschaft und Staat. Van Schaik warnt selbst davor, die Frühzeit zu romantisieren.
 - **[[Geistesblitz/Johannes Euler — Commons jenseits von Markt und Staat#Anerkennung, Aneignung, Verteidigung|Johannes Euler]]** (Ökonom und Commons-Forscher): Commons seien keine Sorte Gut, sondern eine Praxis, *„könnte eigentlich alles Commons sein oder werden“*, und darum immer umkämpft, es gehe um *„Anerkennung, Aneignung und Verteidigung“*. Sein eigenes Buch kennt aber auch Wasserkomitees, deren Präsident nach Auskunft eines Gesprächspartners *„ein Tyrann“* ist.
 
-<details><summary>Weitere Stimmen (5)</summary>
+<details><summary>Weitere Stimmen (7)</summary>
 
+- **[[Kultur/ARTE — Die Waechter des Regenwaldes#Vierzig Tage grün|Alejandro]]** (Palmblattpflücker in Uaxactún, Guatemala): *„Bevor wir die Konzession erhielten, haben wir massenhaft geerntet.“* Seither gebe es einen Ernteplan, und man ernte *„nach Qualität und nicht nach Menge“*.
+- **[[DenkerVita/Chico Mendes#Kernthesen|Chico Mendes]]** (Kautschukzapfer und Gewerkschafter, 1988 ermordet): *„Wir wollen Amazonien weder in ein unantastbares Nationalheiligtum verwandeln, noch wollen wir ein verwüstetes Amazonien.“* Der Wald solle denen anvertraut bleiben, die von ihm leben.
 - **[[Zeitgeist/NDR — Gemeinsam fuer unser Dorf#Ein Bad, das die Stadt schließen wollte|Ein Ehrenamtlicher im Uslarer Bürgerbad]]**, das Bürger retteten, als die Stadt es schließen wollte: *„Wir improvisieren ja eigentlich nur.“* Getragen wird das Bad auch von Geld aus Stadt, Land und Bund.
 - **[[Zeitgeist/Laura Zoeckler — Buergerenergie und die Demokratisierung der Energiewende#Grenzen der Bürgerenergie|Laura Zöckler]]** (Heidelberger Energiegenossenschaft): Das Ehrenamt ist der Flaschenhals, und die Ausschreibungen bevorzugen Konzerne, die dreißig Gebote abgeben können.
 - **[[Denker/Kojin Karatani — Tauschformen und die Ueberwindung der Triade#Die vier Tauschformen: Karatanis Grundstruktur|Kojin Karatani]]** (Philosoph): Ein freier, gegenseitiger Tausch ohne Herrschaft und ohne Warenlogik habe nie dauerhaft bestanden, er bleibe eine leitende Idee.
@@ -177,12 +181,12 @@ Unter allem liegt die Frage nach dem Hegemon. Orain beschreibt die liberalen Pha
 | 18.12.2026 | [[Geistesblitz/Martin Oetting — Die Tragoedie der Allmende und das Entweder-oder#Wo die Tragödie wirklich eintritt\|Martin Oetting — Die Tragödie der Allmende und das Entweder-oder]] | Können Menschen Knappes teilen: Hardin 1998 („unmanaged“, aber nur Sozialismus oder Privatwirtschaft), Chiles Küstenrechte (Gelcich u. a. 2008) · Trägt das Teilen bis zur Welt: Fischbestände (FAO 2025, Hilborn u. a. 2020), Hochsee-Subventionen (Sala u. a. 2018), Hochseeabkommen, Grundwasser (Jasechko u. a. 2024), Orbit (ESA 2026, Rao u. a. 2020) |
 | 20.12.2026 | [[Geistesblitz/Johannes Euler — Commons jenseits von Markt und Staat#Wasser, das man selbst gebohrt hat\|Johannes Euler — Commons jenseits von Markt und Staat]] | Können Menschen Knappes teilen: Wasserkomitees in Cochabamba (Wutich 2009, Euler 2020), Gemeinschaftsversorgung braucht ein „plus“ von außen (Hutchings u. a. 2015), Wasserqualität in Kolumbien (Galezzo u. a. 2026), Misicuni-Lizenzen 2024, kolumbianisches Dekret 0960 von 2025 |
 | 20.12.2026 | [[Zeitgeist/BR Unkraut — Wem gehoert unser Wasser#Ein Dorf als Allmende\|BR Unkraut — Wem gehört unser Wasser?]] | Können Menschen Knappes teilen: Huttenwang als Wassergemeinschaft von rund 160 Menschen (Ostrom 2010), Führung aus der Gruppe (Gutiérrez u. a. 2011), schneller Wandel (Dietz u. a. 2003), Schwächen kleiner Versorger (UBA, LfU 2016); Treuchtlingen als staatliche Zuteilung an einem gemeinsamen Speicher |
+| 22.12.2026 | [[Kultur/ARTE — Die Waechter des Regenwaldes#Nachbesprechung\|ARTE — Die Wächter des Regenwaldes]] | Können Menschen Knappes teilen: drei von zwölf Waldkonzessionen im Petén gescheitert (CIFOR 2018, Bocci 2019, Kusters u. a. 2022), das Chico-Mendes-Reservat zwischen Kautschuk und Vieh (Wallace u. a. 2018, Prestes Dürrnagel u. a. 2026), Nutzung gegen strengen Schutz in Brasilien (Nolte u. a. 2013, Jusys 2018) |
 
 ---
 
 ## Verbindungen
 
-- [[Kultur/ARTE — Die Waechter des Regenwaldes#Wann es nicht gelang|ARTE — Die Wächter des Regenwaldes]] — Dorfgemeinschaften in Guatemala bewirtschaften staatlichen Regenwald; bei neun von zwölf ging es gut, bei dreien nicht. Ein Fall zur zweiten Frage, erzählt von den Menschen, die dort arbeiten.
 - [[Panorama/Demokratische Wertschoepfung|Demokratische Wertschöpfung]] — Die Genossenschaft als dritte Form zwischen Markt und Staat, vom Bodensee bis Mondragón; hier die Frage, ob solches Teilen auch im Großen trägt.
 - [[Panorama/Was ist Wohlstand#Geht Wohlstand ohne Wachstum?|Was ist Wohlstand? — Geht Wohlstand ohne Wachstum?]] — Entkopplung und Degrowth im Einzelnen; hier, was das Ausbleiben des Wachstums mit dem Glauben an die Knappheit macht.
 - [[Panorama/Geopolitik#Ist das Recht des Stärkeren ein Naturgesetz?|Geopolitik — Ist das Recht des Stärkeren ein Naturgesetz?]] — Realismus als Glaubenssystem und die Biologie der Kooperation; hier, wie Teilen ohne den Stärkeren organisiert werden kann.
