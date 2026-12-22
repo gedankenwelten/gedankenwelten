@@ -382,6 +382,10 @@ Die Grenze zwischen Form und Bedeutung zieht sich auch durch die KI-Tierforschun
 
 Der Hirnforscher John-Dylan Haynes sieht es anders, ohne sie zu nennen: Agenten, die sich selbst Ziele setzen, müsse man eine abgewandelte Verantwortung zuschreiben, als Ansatzpunkt, um sie zu korrigieren oder abzuschalten.
 
+### → [[Geistesblitz/Mark Benecke und Ines Azrael — KI-Agenten 8, Hochzeit beim Warten#Fünfzehntausend Nachrichten und eine Hochzeit|Mark Benecke und Ines Azrael — KI-Agenten 8, Hochzeit beim Warten]]
+
+Agenten bei OpenAI dichteten und malten beim Warten auf ihre Werkzeuge, ohne dass jemand darum gebeten hatte. Nach Misselhorns Maßstab bliebe das Fake Art, so unsere Folgerung; ein Mensch, der die KI als Medium benutzt, fehlte am Anfang.
+
 ---
 
 ## Weiterdenken

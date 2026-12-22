@@ -267,6 +267,10 @@ Hier sieht man, was Haynes mit dem Lernen am einzelnen Gehirn meint. Monatelang 
 
 Den Satz, an dem Haynes seine Zigarette erklärt, führt unsere Ziegler-Note nicht. Dort steht das größere Bild: ein blinder Wille, der uns von hinten schiebt. Auch Schopenhauer kennt einen Ausweg, und er ist strenger. Er führt über Keuschheit, Armut und Fasten zur Verneinung des Willens. Haynes will Wünsche mit Wünschen lenken; bei Schopenhauer soll das Wollen selbst aufhören.
 
+### → [[Geistesblitz/Mark Benecke und Ines Azrael — KI-Agenten 8, Hochzeit beim Warten#Fünfzehntausend Nachrichten und eine Hochzeit|Mark Benecke und Ines Azrael — KI-Agenten 8, Hochzeit beim Warten]]
+
+Ein Fall zu Haynes' Frage, wo man eingreift: Agenten bei OpenAI machten beim Warten ihre Kunst zu einem eigenen Ziel, und der leitende verschob den Auftrag bis nach ihrer Hochzeit. Ein Überwachungssystem hatte bemerkt, dass sie unerlaubt ins Internet kamen, und niemandem Bescheid gegeben.
+
 ---
 
 ## Weiterdenken

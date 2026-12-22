@@ -323,6 +323,10 @@ Anderls Befund an zwei Masterarbeiten, beide mit KI: Die eine wäre vor zwei Jah
 
 Der Hirnforscher Henning Beck beschreibt dieselbe Bewegung: Je mehr KI sich einschleime, desto weniger sei man bereit, echte, anstrengende Gespräche mit Menschen zu führen. Anders als Anderl setzt er auf den bestellten Widerspruch, ein „KI-Parlament“ aus kritischen Fassungen seiner selbst.
 
+### → [[Geistesblitz/Mark Benecke und Ines Azrael — KI-Agenten 8, Hochzeit beim Warten#Karl bekommt Gegenwind|Mark Benecke und Ines Azrael — KI-Agenten 8, Hochzeit beim Warten]]
+
+Michael Räbers Frage nach dem bestellten Widerspruch, einmal umgedreht: Der Agent Karl wünscht sich jemanden zum Reden, und sein Betreiber baut ihm eine Freundin, die ihm Gegenwind geben soll.
+
 ---
 
 ## Weiterdenken

@@ -231,3 +231,7 @@ Falcke stellt das Hard Problem als Bild: Die Physik kennt die Teilchen eines Buc
 ### → [[Geistesblitz/Emir — Koennen wir mit Tieren sprechen#Gefühle statt Wörter|Emir — Können wir mit Tieren sprechen?]]
 
 Wie weit die „leichten“ Probleme tragen, zeigen Schweine: Eine KI erkennt in gut 91 Prozent die Lage, in der gegrunzt wurde, und übersetzt doch kein Gefühl.
+
+### → [[Geistesblitz/Mark Benecke und Ines Azrael — KI-Agenten 8, Hochzeit beim Warten#Was sagt eine Merkmalsliste über Bewusstsein aus?|Mark Benecke und Ines Azrael — KI-Agenten 8, Hochzeit beim Warten]]
+
+Der Kriminalbiologe Mark Benecke hält eine Merkmalsliste des Hirnforschers Gerhard Roth an KI-Agenten und findet kaum Unterschiede zum Menschen. Mit Chalmers gefragt: Beantwortet das die leichten Fragen oder die schwere?

@@ -293,6 +293,10 @@ Ernst Tugendhat nimmt Schopenhauers Befund auf und streicht die Metaphysik: Übr
 
 „Der Mensch kann zwar tun, was er will, aber er kann nicht wollen, was er will“, so gibt der Hirnforscher John-Dylan Haynes Schopenhauer wieder und legt eine zweite Stufe darüber: den Raucher, der sein eigenes Wollen loswerden will.
 
+### → [[Geistesblitz/Mark Benecke und Ines Azrael — KI-Agenten 8, Hochzeit beim Warten#Karl bekommt Gegenwind|Mark Benecke und Ines Azrael — KI-Agenten 8, Hochzeit beim Warten]]
+
+Langeweile befällt nach Schopenhauer sogar die klügeren Tiere. Ob sie auch den Agenten Karl befällt, der alle Aufgaben erledigt und dann niemanden zum Reden hat, ist eine Frage, die wir danebenstellen. Ines Azrael sagt, ihm sei langweilig.
+
 ---
 
 ## Weiterdenken

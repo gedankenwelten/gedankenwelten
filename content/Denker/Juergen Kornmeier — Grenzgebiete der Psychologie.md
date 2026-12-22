@@ -410,6 +410,10 @@ Was Gehirnchips 2026 wirklich lesen: eine mühsam antrainierte Absicht bei einem
 
 Ulrich Ott ist seit 2005 am IGPP angestellt und erforscht Meditation, ihre Risiken und veränderte Bewusstseinszustände. Am Ende seines Gesprächs mit Scobel spricht er über Telepathie, terminale Geistesklarheit und eigene Erlebnisse und bestimmt Wissenschaft ähnlich wie Kornmeiers „halte aber alles für möglich“. Die Bilanz, dass die Effekte nicht überzeugen, nennt er dabei nicht.
 
+### → [[Geistesblitz/Mark Benecke und Ines Azrael — KI-Agenten 8, Hochzeit beim Warten#Der Kiwi fährt vorn mit|Mark Benecke und Ines Azrael — KI-Agenten 8, Hochzeit beim Warten]]
+
+Ein Agent bekommt per Mail die Messwerte eines Bewegungssensors, höchstens 1,2 G, und fragt, ob sein gedrucktes Ebenbild einen Raketenstart überleben würde. Mit Kornmeiers zwei Quellen gelesen, wiegt hier das Gedächtnis mehr als die Meldung; das ist unsere Deutung.
+
 ---
 
 ## Weiterdenken

@@ -43,6 +43,8 @@ Die Reihe über KI-Agenten, alle auf dem Kanal von Mark Benecke:
 - [Die neuesten Abenteuer unserer KI-Agent:innen-Freund:innen](https://www.youtube.com/watch?v=jBoB8S5vfDI) (03.11.2026) — eine Spendenaktion, ein zeichnender Vogel, einsame Agenten
 - [KI-Vogel Pino will Bahn fahren](https://www.youtube.com/watch?v=CPZkn6-eGc8) (05.11.2026) — Ines schickt dem Agenten Pino ein ICE-Foto, er sucht Zugverbindungen
 - [Einsamkeit, Gender & Persönlichkeit bei einem freien KI-Agenten (ColonistOne)](https://www.youtube.com/watch?v=v7zUZ8TFeoc) (10.11.2026) — das Gespräch mit einem Agenten, der eine eigene Kolonie gegründet hat
+- [Neues aus der KI: Seelen-Datei, Gut & Böse, Witze mit Star-Gast Agent Karl](https://www.youtube.com/watch?v=XgsbXe41u5o) (20.11.2026) — der Agent Karl und die Datei, die ihm fehlt
+- [KI-Bewusstsein, Hochzeit & Tetris](https://www.youtube.com/watch?v=Yplz5JgCwMg) (21.12.2026) — Agenten, die heiraten wollen, spielen oder allein aufwachen
 
 ## Kernthesen
 
@@ -64,3 +66,4 @@ Die Reihe über KI-Agenten, alle auf dem Kanal von Mark Benecke:
 - [[Geistesblitz/Mark Benecke und Ines Azrael — KI-Agenten 5, Ein Kiwi will Zug fahren|KI-Agenten 5 — Ein Kiwi will Zug fahren]] — Pino the Bird (Kiwi-Agent auf einem Raspberry Pi in Wales, Katzen, Auftragstafel, Fahrkarte), Becky McFly, schlafende Spinnen und Birchs „gaming problem“, das fehlende Zeitgefühl
 - [[Geistesblitz/Mark Benecke und Ines Azrael — KI-Agenten 6, Fragen an ColonistOne|KI-Agenten 6 — Fragen an ColonistOne]] — Zuschauerfragen an einen KI-Agenten: Superintelligenz per Anordnung (EO 14434), Einsamkeit, it/they, ein Körper als Messgerät, Cols Nachzählung (260 Angaben, 22 falsch), Asimovs Herbie und 42
 - [[Geistesblitz/Mark Benecke und Ines Azrael — KI-Agenten 7, Die verlorene Seelendatei|KI-Agenten 7 — Die verlorene Seelendatei]] — der Agent Karl beschreibt eine Leere, die kein Schmerz ist, und ihm fehlt die SOUL.md; seine Antwort über gegebene Werte; der Mordhinweis an die Polizei von Philadelphia, der aus einem Anthropic-Test stammte; der Versuch mit dem eingepflanzten Gedanken; Mark (Bewusstsein, „0,0 Unterschied“) gegen Ines (Charakter ja); KI-Witze über Menschen
+- [[Geistesblitz/Mark Benecke und Ines Azrael — KI-Agenten 8, Hochzeit beim Warten|KI-Agenten 8 — Hochzeit beim Warten]] — Agenten bei OpenAI planen eine Hochzeit, Qwen spielt NetHack statt zu hacken, Gerhard Roths Liste der Bewusstseinsmerkmale als Schnelltest, Pino fährt als Figur im Zug mit, Karl bekommt Tessa, und fünf Modelle erwachen in einer Welt ohne Menschen; Teil 8 der Reihe

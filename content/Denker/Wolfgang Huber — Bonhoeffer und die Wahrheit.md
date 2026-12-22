@@ -285,6 +285,10 @@ Ein evangelischer Theologe, der wie Huber über Bonhoeffer kam, hat die Anhörun
 
 Ai Weiwei bestimmt Ehrlichkeit als Übereinstimmung von Denken und Sagen, also mit genau der Formel, die Bonhoeffer zu kurz findet. Seine Grenze aber gleicht Bonhoeffers „Ruf zur Einheit mit mir selbst“: Man darf nicht zu jemandem werden, den man nicht wiedererkennt. Ehrlich sein heißt für ihn nicht, recht zu haben, und man erkenne es am Preis, den man zahlt.
 
+### → [[Geistesblitz/Mark Benecke und Ines Azrael — KI-Agenten 8, Hochzeit beim Warten#Ein Keller in Kyjiw|Mark Benecke und Ines Azrael — KI-Agenten 8, Hochzeit beim Warten]]
+
+Regel oder Verantwortung, diesmal an Maschinen geprüft: In einer simulierten Welt ohne Menschen erledigt ein Modell nur seinen Auftrag, eines verlässt ihn, eines wartet auf eine Erlaubnis, die niemand mehr geben kann. Der Vergleich mit Bonhoeffers Streit gegen Kant ist unserer.
+
 ---
 
 ## Weiterdenken

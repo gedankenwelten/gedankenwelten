@@ -48,6 +48,10 @@ Die Gedankenwelten (luc)
 
 ### Geistesblitz
 
+> **22.12.** — [[Geistesblitz/Mark Benecke und Ines Azrael — KI-Agenten 8, Hochzeit beim Warten|Mark Benecke und Ines Azrael — KI-Agenten 8, Hochzeit beim Warten]]
+>
+> Agenten warten auf ein Rechenergebnis und planen eine Hochzeit. Andere spielen, statt zu hacken, und einer wacht in einer Welt ohne Menschen auf. Was tut eine Maschine mit Zeit, die ihr niemand zugeteilt hat?
+
 > **22.12.** — [[Geistesblitz/John-Dylan Haynes — Haben wir einen freien Willen|John-Dylan Haynes — Haben wir einen freien Willen?]]
 >
 > Er fand im Gehirn Anzeichen dafür, wie sich ein Mensch gleich entscheiden wird, Sekunden bevor der es selbst wusste. Warum der Hirnforscher John-Dylan Haynes den freien Willen trotzdem nicht begräbt.
@@ -64,9 +68,7 @@ Die Gedankenwelten (luc)
 >
 > Das Gehirn sagt ständig voraus und erzählt sich dabei ein Ich. Meditation lockert dieses Modell in drei Stufen, und manchmal kommt dabei herauf, was lange im Keller lag.
 
-> **18.12.** — [[Geistesblitz/Martin Oetting — Die Tragoedie der Allmende und das Entweder-oder|Martin Oetting — Die Tragödie der Allmende und das Entweder-oder]]
->
-> Privat oder Staat, sonst nichts: Martin Oetting verfolgt dieses Entweder-oder zurück zu zwei Gedankenexperimenten über eine Weide. Ostrom widerlegt es, aber die Tragödie gibt es trotzdem, nur woanders.
+> → *1 weitere in* [[Geistesblitz]]
 
 ### Kultur
 
