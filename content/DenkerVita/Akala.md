@@ -63,6 +63,7 @@ Akala steht deutlich links, in der Tradition antikolonialer und materialistische
 - [[DenkerVita/Suraj Yengde|Suraj Yengde]] — Selbstbefreiung durch Bildung aus der untersten Position: die Dalit-Black-Brücke von beiden Ufern
 - [[DenkerVita/Achille Mbembe|Achille Mbembe]] — Rasse als ökonomisch motivierte Fabrikation: Akalas Fallstudien, Mbembes Philosophie
 - [[DenkerVita/Felwine Sarr|Felwine Sarr]] — Afrikas eigene Quellen gegen die koloniale Erzählung; Restitution als materielle Seite der Geschichtsrückgabe
+- [[DenkerVita/Janos Orsos|János Orsós]] — Schulen aus den eigenen Reihen: Akala besuchte eine, Orsós gründete eine.
 
 ## Gedankenwelten-Notes
 
