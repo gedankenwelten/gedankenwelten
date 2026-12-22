@@ -306,6 +306,10 @@ Moss bringt Rüthers Satz, das Gehirn kenne die Grenze zwischen legal und illega
 ### → [[Harry Pfau — Harry macht satt]]
 Die Innenseite des Rückfalls: Harry Pfau hörte von einem Tag auf den anderen auf zu trinken und sagt sich trotzdem jeden Tag neu „du willst es nicht, du brauchst es nicht“. Seine größte Angst bleibt der Rückfall.
 
+### → [[Geistesblitz/John-Dylan Haynes — Haben wir einen freien Willen#Der Wunsch über dem Wunsch|John-Dylan Haynes — Haben wir einen freien Willen?]]
+
+Rüthers Ambivalenz, von der Willensfrage her gesehen: Beim Hirnforscher John-Dylan Haynes will ein Raucher rauchen und zugleich dieses Wollen loswerden. Darin sieht er, wie Menschen sich steuern.
+
 ---
 
 ## Weiterdenken

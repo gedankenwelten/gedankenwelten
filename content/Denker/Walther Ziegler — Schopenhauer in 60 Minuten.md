@@ -289,6 +289,10 @@ Wichtig: Selbstmord ist kein Ausweg. *„Weit entfernt Verneinung des Willens zu
 
 Ernst Tugendhat nimmt Schopenhauers Befund auf und streicht die Metaphysik: Übrig bleibt ein biologischer Wille zum nächsten Lebensstück, und die Rücknahme des Ego geschieht ohne Askese, als Umgewichtung des eigenen Ich gegenüber der Welt.
 
+### → [[Geistesblitz/John-Dylan Haynes — Haben wir einen freien Willen#Der Wunsch über dem Wunsch|John-Dylan Haynes — Haben wir einen freien Willen?]]
+
+„Der Mensch kann zwar tun, was er will, aber er kann nicht wollen, was er will“, so gibt der Hirnforscher John-Dylan Haynes Schopenhauer wieder und legt eine zweite Stufe darüber: den Raucher, der sein eigenes Wollen loswerden will.
+
 ---
 
 ## Weiterdenken

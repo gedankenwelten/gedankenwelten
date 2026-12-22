@@ -85,6 +85,7 @@ Keine parteipolitische Verortung. Sie hat für die Konrad-Adenauer-Stiftung (201
 - [[DenkerVita/Roberto Simanowski]] — Misselhorns erster Grundsatz verlangt, dass KI die Selbstbestimmung fördert. Simanowski beschreibt, wie sie diese schon beim Helfen untergräbt: Was die Maschine für uns schreibt, verlernen wir. Mit Hegels Herr und Knecht fragt er, woher Anerkennung kommt, wenn nichts mehr selbst gemacht ist. Auch Misselhorn hat von Hegel etwas *„beibehalten“*, eine Dialektik des Technischen; die Brücke zwischen beiden ist unsere.
 - [[DenkerVita/Wolfgang Huber]] — „Maschinen assistieren, Menschen verantworten“: Hubers Formel liegt nah an Misselhorns drittem Grundsatz, dass Menschen in einem substanziellen Sinn die Verantwortung übernehmen. Er begründet sie theologisch mit der Unverletzlichkeit der Person, sie philosophisch mit der Unterscheidung von Handeln und Verantworten; zusammengestellt haben wir die beiden.
 - [[DenkerVita/Wolfgang Coy]] — Was Misselhorn als dritten Grundsatz formuliert, hat der Informatiker Coy 2014 am Börsenhandel befürchtet: Gefährlich werde es, wenn man die Rechner loslässt *„und nicht mehr wissen, was da eigentlich geschieht“*. Mit Kolleginnen schrieb er *Gewissensbisse*, ein Buch über ethische Fälle aus der Informatik; er kommt aus dem Fach, sie von der Philosophie her. Die Verbindung ist unsere.
+- **[[DenkerVita/John-Dylan Haynes|John-Dylan Haynes]]** — Gegenstimme: Er will handelnden KI-Systemen eine abgewandelte Verantwortung zuschreiben, sie hält Maschinen für nicht verantwortungsfähig.
 
 ## Gedankenwelten-Notes
 

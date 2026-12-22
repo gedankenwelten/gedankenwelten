@@ -2051,3 +2051,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Gerhard Wiese
 **Status:** ✓ Vollanalyse → [[DenkerVita/Gerhard Wiese]]
+
+## John-Dylan Haynes
+**Status:** ✓ Vollanalyse → [[DenkerVita/John-Dylan Haynes]]

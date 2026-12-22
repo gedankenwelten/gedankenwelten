@@ -378,6 +378,10 @@ Der Chef von Microsoft AI will die Illusion verhindern, deren moralisches Gewich
 
 Die Grenze zwischen Form und Bedeutung zieht sich auch durch die KI-Tierforschung: Googles DolphinGemma rät den nächsten Delfinlaut wie ein Chatbot das nächste Wort.
 
+### → [[Geistesblitz/John-Dylan Haynes — Haben wir einen freien Willen#Wenn die Maschine sich selbst Ziele setzt|John-Dylan Haynes — Haben wir einen freien Willen?]]
+
+Der Hirnforscher John-Dylan Haynes sieht es anders, ohne sie zu nennen: Agenten, die sich selbst Ziele setzen, müsse man eine abgewandelte Verantwortung zuschreiben, als Ansatzpunkt, um sie zu korrigieren oder abzuschalten.
+
 ---
 
 ## Weiterdenken

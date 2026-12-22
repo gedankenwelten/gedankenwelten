@@ -466,6 +466,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Garrett Hardin|Garrett Hardin]]** — Humanökologe in Santa Barbara (1915–2003), Autor der „Tragedy of the Commons“ (1968) und der Rettungsboot-Ethik (1974); schränkte sein Modell 1998 selbst auf die ungeregelte Allmende ein, blieb aber beim Entweder-oder von Sozialismus und Privatwirtschaft
 
+**[[DenkerVita/John-Dylan Haynes|John-Dylan Haynes]]** — Psychologe und Hirnforscher (* 1971; Charité, Bernstein Center Berlin), Direktor des Berlin Center for Advanced Neuroimaging; liest Hinweise auf Entscheidungen aus der Hirnaktivität und hält den freien Willen trotzdem nicht für widerlegt
+
 ## I
 
 **[[DenkerVita/Julia Inthorn|Julia Inthorn]]** — Professorin für Angewandte Ethik an der Hochschule für Philosophie München, Medizinethikerin, Mathematik und Statistik studiert; nimmt die vermenschlichende Alltagsrede über Chatbots ernst, bevor sie urteilt

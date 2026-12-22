@@ -394,6 +394,10 @@ Den Turing-Test mit vertauschten Rollen gibt es als Preisgeld: Beim Coller-Dolit
 
 Der Hirnforscher Henning Beck teilt Hampes Zweifel an der Emergenz durch Größe („Denken ist keine Skalierungsfrage“). Den Gedanken nennt er kein Ding, sondern das Zusammenspiel der Zellen, wie ein Orchester. Am Willen aber, den er in der Natur vor das Bewusstsein setzt, würde Hampes Kritik am Relais im Kopf ansetzen (so unsere Lesart).
 
+### → [[Geistesblitz/John-Dylan Haynes — Haben wir einen freien Willen#Der Wunsch über dem Wunsch|John-Dylan Haynes — Haben wir einen freien Willen?]]
+
+Der Hirnforscher John-Dylan Haynes suchte an zwei Knöpfen nach dem, was Hampe das Relais nennt, und fand ein Vorzeichen, das nur wenig besser trifft als der Zufall. Auch er hält Freiheit und Naturgesetz für vereinbar; anders als Hampe setzt er auf Wünsche, die sich auf Wünsche richten. Die Gegenüberstellung ist unsere.
+
 ---
 
 ## Weiterdenken

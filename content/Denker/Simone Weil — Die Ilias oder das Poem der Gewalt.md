@@ -372,6 +372,10 @@ Jens Stappenbeck zieht aus derselben Unterscheidung, die Pfeifer hier trifft (ei
 
 Die Juristin Susan Benesch und die Anthropologin Cathy Buerger tragen zusammen, was die Forschung über Rede als Treiber von Gewalt weiß. Beneschs Satz, Rede katalysiere Gewalt und verursache sie nicht, teilt die Vorsicht dieser Nachbesprechung, und ihr Bild vom Benzin stammt aus dem Ruanda-Tribunal.
 
+### → [[Geistesblitz/John-Dylan Haynes — Haben wir einen freien Willen#Der Stein, den man herausnimmt|John-Dylan Haynes — Haben wir einen freien Willen?]]
+
+Weils kleiner Abstand, im Labor gemessen, so unsere Brücke: Bis etwa 200 Millisekunden vor einer Bewegung konnten Versuchspersonen sie auf ein Signal hin noch abbrechen.
+
 ---
 
 ## Weiterdenken

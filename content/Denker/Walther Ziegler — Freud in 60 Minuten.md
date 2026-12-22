@@ -275,6 +275,10 @@ Moukheiber bringt die empirische Neurobiologie, wo Freud noch Theorie hatte: Das
 
 Ricœurs Freud-Buch von 1965 liest die Psychoanalyse nicht als Therapie, sondern als Erkenntnismodell. Marx, Nietzsche und Freud stehen dort als die drei „Meister des Verdachts“ nebeneinander; daraus wurde die *Hermeneutik des Verdachts*, ein Ausdruck, der im Buch selbst nicht steht und den Ricœur erst danach gebrauchte. Er nimmt Freuds Entlarvung vollständig ernst und stellt trotzdem die Frage, die bei Freud nicht vorgesehen ist: Was kommt nach dem Verdacht, wenn man in die Naivität nicht zurückkann?
 
+### → [[Geistesblitz/John-Dylan Haynes — Haben wir einen freien Willen#Der Stein, den man herausnimmt|John-Dylan Haynes — Haben wir einen freien Willen?]]
+
+Neben Freuds Reiter, der dem Pferd folgt, stellen wir das Bild vom Türsteher, das der Hirnforscher John-Dylan Haynes aufgreift: Das Bewusstsein kommt später dazu und kann den Impuls noch abweisen. Bewiesen ist auch das nicht.
+
 ---
 
 ## Weiterdenken

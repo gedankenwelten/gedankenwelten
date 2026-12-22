@@ -298,6 +298,10 @@ Der umgekehrte Fall: Was aus dem Körper von Henrietta Lacks kam, blieb ungefrag
 
 Der Hirnforscher Henning Beck hält es für so sinnvoll wie ein Stromkabel im Baum, Gedanken auszulesen und in ein anderes Gehirn zu laden. Der Gedanke sei kein Ding, sondern das Zusammenspiel der Zellen, in jedem Gehirn anders verschaltet. Die Doku zeigt, was trotzdem geht: die mühsam antrainierte Übersetzung einer Absicht bei einem Menschen, der mitmacht.
 
+### → [[Geistesblitz/John-Dylan Haynes — Haben wir einen freien Willen#Was die Hirnforschung versprach|John-Dylan Haynes — Haben wir einen freien Willen?]]
+
+Der Hirnforscher John-Dylan Haynes erschließt seit zwanzig Jahren Gedanken aus Hirnaktivität und mag das Wort „Brainreading“ trotzdem nicht: Der Computer lerne Muster, die Sprache des Gehirns verstehe niemand.
+
 ---
 
 ## Weiterdenken

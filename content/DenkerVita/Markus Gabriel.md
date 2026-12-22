@@ -125,6 +125,7 @@ In der Verteilungsfrage nennt er den „Klassenkampf“ beim Namen, „nicht, we
 - [[DenkerVita/Sven Körner]] — Gegenstimme zu „KI ist Kreativität“: Der KI-Unternehmer sieht die heutige KI stark im Ausschöpfen des Bekannten und das Erkunden beim Menschen, mit dem Bild der Bienen, von denen ein kleiner Teil „wirres Zeug“ fliegt und die neue Wiese findet.
 
 - [[DenkerVita/Yasuo Deguchi|Yasuo Deguchi]] — Mit ihm schrieb Gabriel 2025 ein Buch über neuen moralischen Realismus und den WE-turn; Gabriel berät sein Institut in Kyoto.
+- **[[DenkerVita/John-Dylan Haynes|John-Dylan Haynes]]** — Auch er verteidigt den freien Willen, aber mit dem Satz, den Gabriels Buchtitel bestreitet: „Ich bin ja dieses Gehirn.“ Die Gegenüberstellung ist unsere.
 
 ---
 

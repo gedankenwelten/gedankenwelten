@@ -28,6 +28,18 @@ tags:
 | **Notiz** | [[Geistesblitz/Mark Benecke und Ines Azrael — KI-Agenten 8, Hochzeit beim Warten\|KI-Agenten 8, Hochzeit beim Warten]] · Viten [[DenkerVita/Ines Azrael\|Ines Azrael]], [[DenkerVita/Mark Benecke\|Mark Benecke]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Benecke_KI_Agenten_Teil10_Transkript.txt` · `…_Sprecher.txt` |
 
+## John-Dylan Haynes — Haben wir einen freien Willen?
+
+| | |
+|---|---|
+| **Video** | [Haben wir einen freien Willen, John-Dylan Haynes?](https://www.youtube.com/watch?v=tP-b6asWV9E) (ZEIT Podcast, „Nur eine Frage“, 08.07.2026, 1:13 Std.) |
+| **Versuche** | [Soon u. a. 2008](https://doi.org/10.1038/nn.2112) · [Bode u. a. 2011](https://doi.org/10.1371/journal.pone.0021612) · [Schultze-Kraft u. a. 2016](https://doi.org/10.1073/pnas.1513569112) · [Libet u. a. 1983](https://doi.org/10.1093/brain/106.3.623) |
+| **Einwände** | [Lages & Jaworska 2012](https://doi.org/10.3389/fpsyg.2012.00056) · [Maoz u. a. 2019](https://doi.org/10.7554/eLife.39787) · [Brass, Furstenberg & Mele 2019](https://doi.org/10.1016/j.neubiorev.2019.04.024) |
+| **Manifest 2004** | [„Das Manifest“, Gehirn & Geist](https://www.spektrum.de/thema/das-manifest/852357) |
+| **Notiz** | [[Geistesblitz/John-Dylan Haynes — Haben wir einen freien Willen\|John-Dylan Haynes — Haben wir einen freien Willen?]] |
+| **DenkerVita** | [[DenkerVita/John-Dylan Haynes\|John-Dylan Haynes]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Haynes_Freier_Wille_…_Transkript.txt` · `Haynes_Freier_Wille_Sprecher.txt` |
+
 ## Jürgen Angelow — Wie Bündnisse in den Krieg kippen (Jung & Naiv 867)
 
 | | |

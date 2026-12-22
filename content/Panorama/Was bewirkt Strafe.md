@@ -152,6 +152,10 @@ Die Kehrseite der Strafe: Wer als Täter behandelt wird, beginnt sich als Täter
 ### → [[Panorama/Was kann das Voelkerrecht#Schreckt es ab?|Was kann das Völkerrecht? — Schreckt es ab?]]
 Abschreckung zwischen Staaten, wo es kaum Gewissheit gibt, gefasst zu werden.
 
+### → [[Geistesblitz/John-Dylan Haynes — Haben wir einen freien Willen#Wenn die Maschine sich selbst Ziele setzt|John-Dylan Haynes — Haben wir einen freien Willen?]]
+
+Für den Hirnforscher John-Dylan Haynes ist Verantwortung der „Ansatzpunkt für die Intervention“, also Vorbeugung. Was die Strafe dem Opfer schuldet, kommt in dieser Bestimmung nicht vor.
+
 ---
 
 ## Weiterdenken

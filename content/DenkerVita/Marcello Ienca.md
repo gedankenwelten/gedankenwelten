@@ -79,6 +79,7 @@ tags: [denker-vita, ethik, philosophie, ki, technologie, neurowissenschaft, date
 - **[[DenkerVita/Elon Musk|Elon Musk]]** — Der Gegenpol: Implantate für alle, „Superkräfte“. Ienca nannte Neuralink der TUM gegenüber „ein Beispiel für eine Firma, die kein Interesse an Ethik hat“, und lehnt Implantate ab, die nicht heilen.
 - **[[DenkerVita/Juergen Kornmeier|Jürgen Kornmeier]]** — Kornmeier hält Gedankenlesen für „Bildzeitungsforschung“, weil das Erleben privat bleibt. Ienca fragt in seiner Oxford-Vorlesung „Who Is Afraid of Mind Reading?“, was Dekodierung heute kann und was nicht, und will die Daten schützen, bevor sie das Erleben erreicht.
 - **[[DenkerVita/Sibylle Anderl|Sibylle Anderl]]** — Was Ienca als Recht gegen fremden Zugriff fasst, beschreibt Anderl von innen: die Abgabe, die man selbst wählt, weil sie bequem ist, von der Smartwatch bis zum Chatbot.
+- **[[DenkerVita/John-Dylan Haynes|John-Dylan Haynes]]** — Der Hirnforscher, der solche Muster selbst entschlüsselt, will Verfahren nur im Interesse, mit dem Willen und dem Wissen der betroffenen Person erlauben; Ienca will den Schutz als Menschenrecht.
 
 ## Gedankenwelten-Notes
 

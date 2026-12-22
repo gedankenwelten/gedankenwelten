@@ -46,6 +46,28 @@ Die Gedankenwelten (luc)
 
 > → *15 weitere in* [[Zeitgeist]]
 
+### Geistesblitz
+
+> **22.12.** — [[Geistesblitz/John-Dylan Haynes — Haben wir einen freien Willen|John-Dylan Haynes — Haben wir einen freien Willen?]]
+>
+> Er fand im Gehirn Anzeichen dafür, wie sich ein Mensch gleich entscheiden wird, Sekunden bevor der es selbst wusste. Warum der Hirnforscher John-Dylan Haynes den freien Willen trotzdem nicht begräbt.
+
+> **20.12.** — [[Geistesblitz/Henning Beck — Wie lange brauchen wir Menschen noch|Henning Beck — Wie lange brauchen wir Menschen noch?]]
+>
+> Menschen verarbeiten keine Daten, sagt der Hirnforscher Henning Beck. Wo die Welt messbar ist, verliert der Mensch gegen die Maschine; wo sie offen ist, fängt sein Denken erst an.
+
+> **20.12.** — [[Geistesblitz/Johannes Euler — Commons jenseits von Markt und Staat|Johannes Euler — Commons jenseits von Markt und Staat]]
+>
+> Ob etwas allen gehört, steht nicht im Ding geschrieben. Johannes Euler erzählt die Commons als Geschichte des Unsichtbarmachens, von den Zäunen Englands bis zur Gütermatrix im Hörsaal.
+
+> **20.12.** — [[Geistesblitz/Ulrich Ott — Meditation und das Ich|Ulrich Ott — Meditation und das Ich]]
+>
+> Das Gehirn sagt ständig voraus und erzählt sich dabei ein Ich. Meditation lockert dieses Modell in drei Stufen, und manchmal kommt dabei herauf, was lange im Keller lag.
+
+> **18.12.** — [[Geistesblitz/Martin Oetting — Die Tragoedie der Allmende und das Entweder-oder|Martin Oetting — Die Tragödie der Allmende und das Entweder-oder]]
+>
+> Privat oder Staat, sonst nichts: Martin Oetting verfolgt dieses Entweder-oder zurück zu zwei Gedankenexperimenten über eine Weide. Ostrom widerlegt es, aber die Tragödie gibt es trotzdem, nur woanders.
+
 ### Kultur
 
 > **22.12.** — [[Kultur/ARTE — Die Waechter des Regenwaldes|ARTE — Die Wächter des Regenwaldes]]
@@ -70,6 +92,10 @@ Die Gedankenwelten (luc)
 >
 > Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
 
+> **22.12.** — [[Panorama/Was macht die KI aus unserem Denken|Was macht die KI aus unserem Denken?]]
+>
+> Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben.
+
 > **22.12.** — [[Panorama/Wie umgehen mit Russland|Wie umgehen mit Russland?]]
 >
 > Ein Nachbar, der in fünfzig Jahren noch da ist, und ein Krieg, der jetzt geführt wird. Fünf offene Fragen zum Umgang mit Russland — und die Stimmen, die sich an ihnen reiben.
@@ -77,10 +103,6 @@ Die Gedankenwelten (luc)
 > **22.12.** — [[Panorama/Lohnt sich gute Politik an der Urne|Lohnt sich gute Politik an der Urne?]]
 >
 > Spanien wuchs, der Mindestlohn stieg um mehr als 60 Prozent, und die Regierung fiel. Offene Fragen dazu, wann Wähler eine Bilanz belohnen, und warum so oft nicht.
-
-> **22.12.** — [[Panorama/Wer bestimmt wie erinnert wird|Wer bestimmt, wie erinnert wird?]]
->
-> Eine Gemeinde, ein Amt, eine Regierung, ein geteiltes Land: Fünf offene Fragen danach, wem ein Gedenken gehört, was Macht an der Erinnerung ändern kann, ob Erinnerung schützt, wessen Tote erinnert werden und ob die Wahrheit versöhnt.
 
 > → *17 weitere in* [[Panorama]]
 
@@ -107,24 +129,6 @@ Die Gedankenwelten (luc)
 > Nach den Gen-Z-Protesten brannten Barrikaden, und wer die Täter waren, war schnell gesagt. Diese Spur stellt keine These auf. Sie wartet ab, was die Ermittlungen zeigen, und zählt, ob über die Forderungen noch gesprochen wird.
 
 > → *8 weitere in* [[Spuren]]
-
-### Geistesblitz
-
-> **20.12.** — [[Geistesblitz/Henning Beck — Wie lange brauchen wir Menschen noch|Henning Beck — Wie lange brauchen wir Menschen noch?]]
->
-> Menschen verarbeiten keine Daten, sagt der Hirnforscher Henning Beck. Wo die Welt messbar ist, verliert der Mensch gegen die Maschine; wo sie offen ist, fängt sein Denken erst an.
-
-> **20.12.** — [[Geistesblitz/Johannes Euler — Commons jenseits von Markt und Staat|Johannes Euler — Commons jenseits von Markt und Staat]]
->
-> Ob etwas allen gehört, steht nicht im Ding geschrieben. Johannes Euler erzählt die Commons als Geschichte des Unsichtbarmachens, von den Zäunen Englands bis zur Gütermatrix im Hörsaal.
-
-> **20.12.** — [[Geistesblitz/Ulrich Ott — Meditation und das Ich|Ulrich Ott — Meditation und das Ich]]
->
-> Das Gehirn sagt ständig voraus und erzählt sich dabei ein Ich. Meditation lockert dieses Modell in drei Stufen, und manchmal kommt dabei herauf, was lange im Keller lag.
-
-> **18.12.** — [[Geistesblitz/Martin Oetting — Die Tragoedie der Allmende und das Entweder-oder|Martin Oetting — Die Tragödie der Allmende und das Entweder-oder]]
->
-> Privat oder Staat, sonst nichts: Martin Oetting verfolgt dieses Entweder-oder zurück zu zwei Gedankenexperimenten über eine Weide. Ostrom widerlegt es, aber die Tragödie gibt es trotzdem, nur woanders.
 
 ### Denker
 

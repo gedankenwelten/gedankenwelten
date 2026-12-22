@@ -73,6 +73,7 @@ tags: [denker-vita, neurowissenschaft, ki, lernen, bildung, psychologie, wissens
 - **[[DenkerVita/Roberto Simanowski|Roberto Simanowski]]** — Ob es für die Kopfarbeit je ein Fitnessstudio geben wird, lässt Simanowski offen; für Beck ist es die Schule. Beide fürchten die schmeichelnde Maschine und lassen sich von ihr widersprechen.
 - **[[DenkerVita/Agnes Callard|Agnes Callard]]** — Denken ist für sie wesentlich dialogisch; Beck verlangt nach nerviger Reibung und trennt Kritik von Skepsis. Ob sein KI-Parlament den anderen Menschen ersetzen kann, bleibt offen (so unsere Lesart).
 - **[[DenkerVita/Christian Bauckhage|Christian Bauckhage]]** — Die stärkste Gegenstimme zu „Denken ist keine Skalierungsfrage“: Seine Prognose, die Modellgröße verdopple sich, ist eingetreten, und im November 2026 setzte er auf große Modelle: „groß hilft viel“, mit dem Zusatz „wir verstehen es noch nicht“. Seine 24 Watt des Gehirns („Wir wissen, dass es prinzipiell auch günstig geht“) liegen nahe an Becks „Bernoulli-Effekt fürs Denken“ (so unsere Lesart).
+- **[[DenkerVita/John-Dylan Haynes|John-Dylan Haynes]]** — Gegenstimme zu „Es gibt nichts zum Auslesen“: Haynes erschließt Gedanken aus Aktivitätsmustern, für jeden Menschen neu. Dass die Muster verschieden sind, sagen beide.
 
 ## Gedankenwelten-Notes
 

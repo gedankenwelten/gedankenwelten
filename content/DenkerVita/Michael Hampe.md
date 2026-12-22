@@ -125,6 +125,7 @@ Kein Parteidenker. Hampe steht in der Tradition einer skeptischen, pragmatischen
 - [[DenkerVita/Garrett Hardin]] — Hardins Gedanke von 1968, wenn schon ungleich vererbt werde, sollten die biologisch Tauglicheren mehr erben, steht in der Nähe des Sozialdarwinismus, den Hampe eine Vorform des Faschismus nennt, so unsere Lesart.
 
 - [[DenkerVita/John Dewey|John Dewey]] — der Pragmatist, auf den Hampe sich beruft, wenn er die großen Theorien essentialistisch nennt und die Schule als Ort sieht, über den eine Gesellschaft sich erneuert; was Deweys Student Ambedkar aus der Gewohnheit machte, zeigt [[Scott Stroud — Ambedkar, Dewey und die soziale Demokratie]].
+- **[[DenkerVita/John-Dylan Haynes|John-Dylan Haynes]]** — Der Hirnforscher kommt vom Scanner her zu einer Freiheit, die mit dem Naturgesetz vereinbar ist; er sucht sie in Wünschen zweiter Ordnung, Hampe in der Macht, das Gewollte umzusetzen.
 
 ---
 
