@@ -31,6 +31,14 @@ Drei, vier Sätze: was, woher, wozu.
 Die erste Note ist die große. Die Bestands-Notes werden über die Karte nach vorn geholt, nicht über ein
 hochgesetztes `aktualisiert:`.
 
+## 2026-12-23 · Kisan Diwas, Indiens Tag der Bauern
+
+Seit 2001 feiert Indien am 23. Dezember seine Bauern. Es ist der Geburtstag von Charan Singh, 1902 als Sohn eines kleinen Bauern geboren und 1979 für ein knappes halbes Jahr Premierminister. In Uttar Pradesh hatte er das Gesetz mitgeschrieben, das Anfang der fünfziger Jahre die Macht der Großgrundbesitzer brach und den kleinen und mittleren Bauern ihr Land sicherte. Die Frage dahinter reicht weit über Indien hinaus: Wem gehört der Boden, von dem alle essen, und wer will ihn morgen noch bestellen?
+
+- [[Vandana Shiva — Erd-Demokratie und die Freiheit des Saatguts]]
+- [[Gernot Bodner und Josch Zauner — Was einen Boden fruchtbar macht]]
+- [[Teja Tscharntke — Das grosse Artensterben]]
+
 ## 2026-12-22 · Todestag von Chico Mendes
 
 Am 22. Dezember 1988 wurde Chico Mendes auf der Schwelle seines Hauses in Xapuri erschossen, im brasilianischen Amazonasgebiet. Er hatte als Kind gelernt, Kautschukbäume anzuzapfen, und führte später die Gewerkschaft der Zapfer gegen die Rodungen der Viehzüchter und Holzhändler. Seine Idee war ein Wald, der denen anvertraut bleibt, die von ihm leben und ihn darum stehen lassen; gut ein Jahr nach seinem Tod entstand das Sammelreservat, das seinen Namen trägt. Offen ist seine Frage bis heute: Schützt man einen Wald vor den Menschen oder mit ihnen?
