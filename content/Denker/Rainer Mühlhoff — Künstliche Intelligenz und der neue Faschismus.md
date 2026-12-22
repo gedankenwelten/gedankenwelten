@@ -530,7 +530,7 @@ Neitzel und Iltisberger beschreiben die Systemstruktur des KI-Hypes (Subsysteme,
 
 ### → [[Byung-Chul Han — Das Glueck kommt durch die Haende|Byung-Chul Han — Das Glück kommt durch die Hände]]
 
-Die philosophische Miniatur zur strukturellen Analyse: Hans „Vieh, das den Zaun nicht als Gefängnis erkennt, weil dort das Futter ist" beschreibt dieselbe Herrschaft durch Bequemlichkeit, deren politische Ökonomie Mühlhoff ausbuchstabiert.
+Beide lassen Technik als Werkzeug gelten und fürchten, was geschieht, wenn sie herrscht. Han schaut auf den Einzelnen am Bildschirm, auf das „Vieh“, das den Zaun nicht für ein Gefängnis hält, weil dort das Futter ist. Mühlhoff schaut auf den Staat, dessen Betriebssystem die KI-Industrie werden will.
 
 - [[Zeitgeist/Sternstunde Philosophie — Droht ein neuer Faschismus|Sternstunde Philosophie — Droht ein neuer Faschismus?]] — Mühlhoffs Kriterien werden in der SRF-Sendung als Referenzdefinition aufgerufen, und Redecker kritisiert das Technologie-Kriterium als „zu breit": auch linke technokratische Regime nutzen Technik als Machtmittel, ohne faschistisch zu sein.
 

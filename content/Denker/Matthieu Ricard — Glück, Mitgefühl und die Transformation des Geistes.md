@@ -569,7 +569,7 @@ Ricards Stein trägt dort einen ganzen Abschnitt: Die USA schoben 1996 Gangmitgl
 
 ### → [[Byung-Chul Han — Das Glueck kommt durch die Haende|Byung-Chul Han — Das Glück kommt durch die Hände]]
 
-Der schärfste Kontrapunkt zu Ricards trainierbarem Glück: Für Han fährt Glück von außen in den Leib — durch den Widerstand der Gartenerde, der Klaviertasten, des Anderen —, nie durch Introspektion allein. Die produktive Reibung: Ist Glücks-*Training* nicht schon die Selbstoptimierung, die Han als Selbstausbeutung entlarvt? Und entgeht Ricard mit dem Weg nach innen nicht gerade dem Gegenüber, das Han für unverzichtbar hält?
+Ricard hält Glück für übbar, es wächst bei ihm aus Mitgefühl und innerer Freiheit. Han sucht es zuerst im Körper, im Widerstand der Gartenerde und der Klaviertasten. Weit auseinander sind sie trotzdem nicht, denn auch Han nennt das lange, absichtslose Hinsehen eine Formel des Glücks. Offen bleibt, ob man Absichtslosigkeit trainieren kann, ohne dass daraus die Selbstoptimierung wird, die Han Selbstausbeutung nennt.
 
 ### → [[Gedanken/Der Stein in der Luft — was wir werfen, faellt zurueck|Der Stein in der Luft — was wir werfen, fällt zurück]]
 

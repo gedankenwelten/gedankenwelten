@@ -237,7 +237,7 @@ Der schärfste Widerspruch zu Satz 5. Arendt macht das Denken zum inneren Dialog
 
 ### → [[Denker/Byung-Chul Han — Das Glueck kommt durch die Haende|Byung-Chul Han — Das Glück kommt durch die Hände]]
 
-Die Brücke zu Simone Weil, und eine, die kracht. Han findet das Glück im *Widerstand* — die schwere Erde, die fremden Wurzeln, die Türschwelle. Weil ging an die Fräsmaschine, um zu erfahren, was Arbeit mit einem Menschen macht, und was sie dort fand, war Zerstörung. Im Grundsatz stützt sie ihn: Das Unmögliche berührt man durch die Hände und nicht durch Kontemplation. Im Ergebnis ist sie sein Gegenbeweis — derselbe Widerstand kann aufzehren, und sie hat den Unterschied mit dem Leben bezahlt.
+Die Brücke zu Simone Weil, und eine, die kracht. Han findet das Glück im *Widerstand*, in der schweren Erde, den fremden Wurzeln, der Türschwelle. Weil ging in die Fabrik, um zu erfahren, was Arbeit mit einem Menschen macht, und fand dort vor allem Demütigung. Derselbe Widerstand kann also nähren und aufzehren. Es hängt wohl daran, wer ihn wählen darf, so lesen wir die beiden nebeneinander: Han gräbt im eigenen Garten und sagt selbst, er sei kein Arbeiter.
 
 ### → [[Gedanken/Wer die Begriffe praegt — Sprache, Macht und die Haltung des Lernenden|Wer die Begriffe prägt]]
 

@@ -102,7 +102,7 @@ Roessner will, dass der Erwachsene „das Heft in der Hand behält“; Hüther s
 Im selben Film: Roessner erklärt den Wandel mit der Welt um die Kinder und mutet den Eltern etwas zu, Kolleck verweist auf Krisen und Plattformen und mutet der Politik etwas zu.
 
 ### → [[DenkerVita/Byung-Chul Han|Byung-Chul Han]]
-Beide vermissen den Widerstand: Roessner das Negative, an dem Kinder wachsen, Han die „Negativität des Anderen“. Wettbewerb wäre für Han allerdings kein Gegenmittel, sondern Selbstausbeutung.
+Beide vermissen den Widerstand: Roessner das Negative, an dem Kinder wachsen, Han die „Negativität des Anderen“. Han warnt allerdings auch vor dem Druck, den man sich selbst macht; Wettbewerb wäre mit ihm gelesen kaum ein Gegenmittel, so unsere Folgerung.
 
 ### → [[DenkerVita/Swantje Matthies|Swantje Matthies]]
 Die Freiburger Psychiaterin denkt ADHS wie er von den Überschneidungen her, bei Erwachsenen mit Borderline statt bei Kindern mit Tics. Im ARTE-Film *ADHS: Ein Leben voller Hürden* warnt sie, ein Mega-Trend in den sozialen Medien könne das Konzept verwässern.

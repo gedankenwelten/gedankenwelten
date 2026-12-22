@@ -135,7 +135,7 @@ Dann kommt die Geschichte, die von diesem Vortrag hängen bleibt. Er habe sie ir
 *„Ja, wodurch hat man einen Garten?“* Wer das bedenke, dem klinge auch der Satz des Thomas nicht mehr fremd, Erkennen sei die vornehmste Weise, etwas zu haben. Vornehm heiße hier nicht vergeistigt. Es gebe nur in der ganzen Welt keine Form von Haben, *„die so sehr Haben wäre wie Erkennen“* ([▶ 36:02](https://www.youtube.com/watch?v=GXF61MVYt2s&t=2162)). Erkennen heißt für ihn auch nicht zuerst, Begriffe herzustellen. Er sagt es auf Französisch: *la conquête de l'être*, Wirklichkeit ergreifen ([▶ 37:38](https://www.youtube.com/watch?v=GXF61MVYt2s&t=2258)).
 
 > [!note] Eigene Einschätzung
-> Warum lächelt der Gärtner? Pieper liest: weil er den Garten sieht. Aber ein Gärtner sieht seinen Garten ja nicht vom Fenster aus. Er kniet darin, er schneidet, er kennt die Erde an den Fingern. Vielleicht hat er den Garten durch beides, durch die Augen und durch die Hände, und sein Blick ist genau, weil die Hände gearbeitet haben. So gelesen, gibt Piepers schönstes Beispiel auch der anderen Seite recht. Der Philosoph Byung-Chul Han, der im Berliner Winter einen Garten angelegt hat, sagt es umgekehrt: Glück komme durch die Hände (→ [[#Verbindungen|Verbindungen]]).
+> Warum lächelt der Gärtner? Pieper liest: weil er den Garten sieht. Aber ein Gärtner sieht seinen Garten ja nicht vom Fenster aus. Er kniet darin, er schneidet, er kennt die Erde an den Fingern. Vielleicht hat er den Garten durch beides, durch die Augen und durch die Hände, und sein Blick ist genau, weil die Hände gearbeitet haben. So gelesen, gibt Piepers schönstes Beispiel auch der anderen Seite recht. Der Philosoph Byung-Chul Han, der im Berliner Winter einen Garten angelegt hat, setzt bei den Händen an: Durch sie komme das Glück (→ [[#Verbindungen|Verbindungen]]).
 
 > [!question] Weitergedacht
 > Ein Kind steht jeden Tag am Zaun und kennt jede Blume, darf aber nicht hinein. *Hat es den Garten?* Ab wann wird aus Piepers Trost eine Ausrede für den, dem er gehört?
@@ -251,7 +251,7 @@ Pieper hätte an dieser Stelle wohl eingewandt, dass Denken zum Vergnügen etwas
 
 ### → [[Byung-Chul Han — Das Glueck kommt durch die Haende#Der Garten als Protest|Byung-Chul Han — Das Glück kommt durch die Hände]]
 
-Auch bei Han geht es um einen Garten, und die Antwort ist umgekehrt. Glück fährt für ihn in den Körper, wenn die schwere Wintererde Widerstand leistet; was im Geist aufblitzt, nennt er Freude und trennt es davon. Piepers Schauen fiele bei ihm wohl unter die Freude, so unsere Lesart. Ganz auseinander sind die beiden trotzdem nicht: 2022 hat Han ein Buch mit dem Titel *Vita contemplativa* geschrieben, ein Lob der Untätigkeit.
+Auch bei Han geht es um einen Garten, und bei den Händen trennen sich die beiden. Für Han kommt das Glück in den Körper, wenn er gräbt und die schwere Wintererde Widerstand leistet. Beim Schauen treffen sie sich wieder: In derselben Vorlesung nennt Han das lange, absichtslose Verweilen bei den Dingen „die Formel des Glücks“, und 2022 hat er unter dem Titel *Vita contemplativa* ein Lob der Untätigkeit geschrieben. Verschieden ist der Weg dorthin. Bei Han hat erst die Arbeit im Garten den Blick verändert; seither, sagt er, komme die Schönheit der Blumen in den Körper.
 
 ### → [[Platon — Das Höhlengleichnis#Hinab muss jeder|Platon — Das Höhlengleichnis]]
 
@@ -288,5 +288,5 @@ Auch der Philosoph Benjamin Andrae muss sagen, wie man trotz des Leids Ja sagen 
 > - Pieper sagt, wir haben, was wir liebend ansehen. *Was habe ich dann heute gehabt, und was habe ich nur besessen?*
 > - Wenn Tun immer einem Schauen dient, *wozu dient das Schauen?* Pieper hält bei Gott an. Wer dort nicht anhält, muss sagen können, warum er gerade hier aufhört zu fragen.
 > - Der Gärtner lächelt, und der reiche Mann bezahlt ihn. *Ist es ein Trost für Besitzlose, dass Sehen das bessere Haben sei, oder eine Beruhigung für Besitzende?*
-> - [[Byung-Chul Han — Das Glueck kommt durch die Haende|Byung-Chul Han]] findet das Glück im Widerstand der Erde, Pieper im Anschauen. *Gibt es ein Sehen, das man sich nicht erst mit den Händen verdient hat?*
+> - [[Byung-Chul Han — Das Glueck kommt durch die Haende|Byung-Chul Han]] findet das Glück im Widerstand der Erde und lernt dort erst das lange Hinsehen, Pieper beginnt beim Anschauen. *Gibt es ein Sehen, das man sich nicht erst mit den Händen verdient hat?*
 > - Was wäre, wenn der Durst keinen Trank hätte? *Wäre das Leben dann ein Irrtum, oder wäre der Durst selbst schon etwas, das man anschauen kann?*

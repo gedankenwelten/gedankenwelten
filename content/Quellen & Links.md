@@ -1727,9 +1727,11 @@ tags:
 
 | | |
 |---|---|
-| **Vortrag / Video** | [On Happiness: What kind of world do we live in?](https://www.youtube.com/watch?v=yPcVikX_g50) |
+| **Vortrag / Video** | [On Happiness: What kind of world do we live in?](https://www.youtube.com/watch?v=yPcVikX_g50) (Re-Upload, englische Untertitel) · [offizielles Video der Platon Academy](https://www.youtube.com/watch?v=MZi6KaQVny4) |
 | **Notiz** | [[Byung-Chul Han — Das Glueck kommt durch die Haende]] |
-| **Transkript** | `Gedankenwelten/Transkripte/Han_On_Happiness_KoreaUniversity_Transkript.txt` |
+| **Transkript** | `Gedankenwelten/Transkripte/Han_On_Happiness_KoreaUniversity_ko_Transkript.txt` (koreanischer Ton, maßgeblich) · `…_Transkript.txt` (englische Maschinenuntertitel) |
+| **Celan** | [Brief an Hans Bender, 18.05.1960](https://literaturkritik.de/id/6174) · Han: [„Über den Händedruck“](https://www.philomag.de/artikel/ueber-den-haendedruck) (*Philosophie Magazin* 2022) |
+| **Zum Vieh** | [Kant, Was ist Aufklärung?, AA VIII 35](https://korpora.org/kant/aa08/035.html) · [Tocqueville, *De la démocratie en Amérique* IV](https://www.gutenberg.org/ebooks/30516) · [Mill, *Utilitarianism*](https://www.gutenberg.org/ebooks/11224) |
 
 ## Dalai Lama / Christof Spitz — Die säkulare Ethik (Ethik heute, 2025)
 

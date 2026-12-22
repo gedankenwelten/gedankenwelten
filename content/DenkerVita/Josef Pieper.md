@@ -145,7 +145,7 @@ Uns scheint beides belegt: ein Irrtum von einigen Monaten, den er selbst beendet
 - [[DenkerVita/Simone Weil|Simone Weil]] — Beide denken das aufmerksame Schauen vom christlichen Glauben her, sie von der Schwelle aus, ungetauft. Ihre Lehre vom Unglück stellt ihm eine schwere Frage: Wen das *malheur* trifft, der kann das Gute nach Weil nicht mehr wollen, nur noch lieben. Pieper hält die Zustimmung zur Welt auch „inmitten äußerster Schrecknis“ für möglich.
 - [[DenkerVita/Albert Camus|Albert Camus]] — Der Gegenspieler in der Glücksfrage, so unsere Gegenüberstellung. Pieper macht die Zustimmung zur Welt im Ganzen zur Bedingung und hält sie wahrscheinlich nur für den vollziehbar, der sich als Geschöpf versteht. Camus lehnt den Sprung in den Glauben ab und stellt sich Sisyphos trotzdem glücklich vor.
 - [[DenkerVita/Blaise Pascal|Blaise Pascal]] — Pascal sah das Unglück der Menschen darin, dass sie nicht ruhig in einem Zimmer bleiben können. Pieper findet eine ähnliche Leere hinter dem Nur-Praktischen und führt sie auf die Zerstörung der *vita contemplativa* zurück. Den Bezug stellen wir her, im Vortrag nennt er Pascal nicht.
-- [[DenkerVita/Byung-Chul Han|Byung-Chul Han]] — Beide verteidigen das betrachtende Leben gegen den Vorrang der Leistung. Beim Glück gehen sie auseinander: Pieper sucht es im Sehen, Han in den Händen, in Gartenerde und Klaviertasten.
+- [[DenkerVita/Byung-Chul Han|Byung-Chul Han]] — Beide verteidigen das betrachtende Leben gegen den Vorrang der Leistung, und auch Han nennt das lange, absichtslose Hinsehen eine Formel des Glücks. Auseinander gehen sie bei den Händen: Han braucht dazu Gartenerde und Klaviertasten, Pieper genügt das Sehen.
 
 ## Gedankenwelten-Notes
 

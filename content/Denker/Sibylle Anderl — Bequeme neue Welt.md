@@ -268,7 +268,7 @@ Ein eigenes Panorama trägt der Bestand noch nicht. Es fehlt die Stimme derer, u
 Der Mathematik-Erklärer Daniel Jung teilt ihr „Lernen braucht Widerstand“ und setzt gegen die Plattformen auf die Aufklärung des Einzelnen, vom Azubikurs bis zum Elternführerschein. Ihr Einwand gegen den Fußabdruck-Rechner trifft genau diese Reihenfolge.
 
 ### → [[Byung-Chul Han — Das Glueck kommt durch die Haende|Byung-Chul Han — Das Glück kommt durch die Hände]]
-Hans Satz *„Ich bin bequem, aber ich bin nicht glücklich“* fasst Anderls Paradox in einem Atemzug. Beide finden das Glück am selben Ort, am Klavier, an dem man scheitert, bis die Hand es kann. Han macht daraus eine Totaldiagnose des Glatten. Anderl gibt die nüchternere Antwort: eine Rechnung für jede einzelne Bequemlichkeit, aufgestellt von einer, die sich selbst „exzessive Handynutzerin“ nennt.
+Ein „Gefällt mir“ nach dem anderen sei zwar bequem, sagt Han sinngemäß, aber glücklich sei man nicht. Das liegt nah an Anderls Paradox. Beide spielen Klavier, und beide finden dort etwas, das Mühe kostet und sich lohnt. Han macht daraus eine Totaldiagnose des Glatten. Anderl gibt die nüchternere Antwort: eine Rechnung für jede einzelne Bequemlichkeit, aufgestellt von einer, die sich selbst „exzessive Handynutzerin“ nennt.
 
 ### → [[Immanuel Kant — Was ist Aufklärung?]]
 Kant hat den Satz 1784 hingeschrieben: *„Es ist so bequem, unmündig zu sein.“* Wer ein Buch hat, das für ihn Verstand hat, und einen Arzt, der für ihn die Diät beurteilt, braucht sich nicht selbst zu bemühen. Die Smartwatch, die Anderl ins Bett schickt, ist dieser Arzt am Handgelenk. Kant nennt als Ursache Faulheit und Feigheit; Anderl sieht eine Selbstvergessenheit im Hamsterrad, eine Unmündigkeit aus Überlastung.

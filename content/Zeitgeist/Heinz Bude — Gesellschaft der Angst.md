@@ -355,7 +355,7 @@ Krastev beschreibt dieselbe affektive Enttäuschungsstruktur im Ost-West-Verhäl
 
 ### → [[Byung-Chul Han — Das Glueck kommt durch die Haende|Byung-Chul Han — Das Glück kommt durch die Hände]]
 
-Budes „schuldig werden an sich selbst“ trifft Hans Leistungssubjekt, das sich die Peitsche selbst gibt und es Selbstverwirklichung nennt: dieselbe erschöpfte Figur, einmal soziologisch als Angst, einmal philosophisch als Depression durch Weltverlust beschrieben.
+Budes „schuldig an sich selber“ liegt nah an Hans Leistungssubjekt, das dem Herrn die Peitsche abnimmt, sich selbst schlägt und es Selbstverwirklichung nennt. Bude hört dahinter eher die Frage „Was will ich eigentlich?“, Han den Zwang zur Leistung, der im Verlust der Welt endet.
 
 ### → [[Mark Benecke — Zu Besuch in der Drogenhilfe Halle]]
 

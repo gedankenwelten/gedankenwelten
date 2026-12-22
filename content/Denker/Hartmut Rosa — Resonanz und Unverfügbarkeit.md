@@ -260,7 +260,7 @@ Hampes *Apparatus* (bei Scobel) ist die bewusstseinsphilosophische Fassung der V
 
 ### → [[Byung-Chul Han — Das Glueck kommt durch die Haende|Byung-Chul Han — Das Glück kommt durch die Hände]]
 
-Hans Korea-University-Vorlesung „On Happiness": seine *Negativität des Anderen* — der Boden, der widersteht, die schwere Tür, das Gegenüber — ist Rosas Unverfügbarkeit in anderer Sprache. Beide sehen im Glatten, Verfügbaren den Feind des gelingenden Lebens; Hans *Zeitpolitik* gegen das Instantane ist die politische Kehrseite der Beschleunigungskritik.
+Hans Vorlesung an der Korea University: Seine *Negativität des Anderen*, der Boden, der widersteht, das schwere Tor, das Gegenüber, liegt nah an Rosas Unverfügbarkeit. Beide sehen im Glatten, ganz Verfügbaren eine Gefahr für das gelingende Leben und in der Beschleunigung einen Gegner. Beim Widerstand trennen sie sich, so lesen wir es: Für Han kommt durch ihn das Glück in den Körper, für Rosa ist eine Welt, die nur noch Widerstand leistet, verstummt.
 
 ### → [[Paul Klee — Schoepferische Konfession]]
 

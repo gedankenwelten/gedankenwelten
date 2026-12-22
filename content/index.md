@@ -52,6 +52,10 @@ Die Gedankenwelten (luc)
 >
 > Wählen heißt auslesen, losen heißt probieren wie mit dem Löffel. Hélène Landemore und David Van Reybrouck über eine Demokratie, in der jeder einmal an der Reihe ist, und über das, was dem Los fehlt.
 
+> **22.12.** — [[Denker/Byung-Chul Han — Das Glueck kommt durch die Haende|Byung-Chul Han — Das Glück kommt durch die Hände]]
+>
+> Nach 40 Jahren kehrt Han an die Universität zurück, von der er einst weglief, und erzählt, woher sein Glück kommt: aus Erde, Klaviertasten und einem langen Blick ohne Absicht.
+
 > **22.12.** — [[Denker/Benjamin Andrae — Nichts ist endgueltig vorbei|Benjamin Andrae — Nichts ist endgültig vorbei]]
 >
 > Der Tisch von gestern steht noch da, nur nicht heute. Benjamin Andrae gibt der Vergangenheit ihr Sein zurück und muss dann erklären, was aus dem Leid wird, das wir vorbei wünschen.
@@ -64,11 +68,7 @@ Die Gedankenwelten (luc)
 >
 > Vergeht die Zeit, oder vergehen wir? Norbert Elias erklärt 1975 an einer Uhr, einer Maske und einem Fußball, warum niemand für sich allein ein Mensch ist und nichts stillsteht.
 
-> **22.12.** — [[Denker/Dietrich Bonhoeffer — Theorie der Dummheit|Dietrich Bonhoeffer — Theorie der Dummheit]]
->
-> Dumm wird, wer unter dem Eindruck der Macht aufhört, selbst zu urteilen. Bonhoeffer schrieb das Weihnachten 1942 drei Mitverschwörern. Dagegen helfe Befreiung, keine Belehrung.
-
-> → *4 weitere in* [[Denker]]
+> → *5 weitere in* [[Denker]]
 
 ### Geistesblitz
 
@@ -130,7 +130,7 @@ Die Gedankenwelten (luc)
 >
 > Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben.
 
-> → *18 weitere in* [[Panorama]]
+> → *19 weitere in* [[Panorama]]
 
 ### Spuren
 

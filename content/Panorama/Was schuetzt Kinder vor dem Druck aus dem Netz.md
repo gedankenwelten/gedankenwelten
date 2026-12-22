@@ -2,7 +2,7 @@
 title: "Was schützt Kinder vor dem Druck aus dem Netz?"
 date: 2026-11-03
 erstellt: 2026-11-03
-aktualisiert: 2026-11-15
+aktualisiert: 2026-12-22
 panorama-art: wachsend
 description: "Das Handy aus der Schule, soziale Netzwerke erst ab einem Alter, Kinder, die sich zu wehren wissen: Drei Antworten auf eine Sorge, deren Ursache die Forschung noch nicht sicher kennt, und die Stimmen, die sich an jeder reiben."
 raetsel: "Die Schublade im Lehrerzimmer ist voll. Der Schulhof ist leer."
@@ -82,6 +82,11 @@ Fasst man die Verzichtsstudien zusammen, schadet ein Verzicht von wenigen Tagen 
 ein wenig ([Thrul et al. 2025](https://doi.org/10.1037/ppm0000574)). Mit Kindern lässt
 sich ein solcher Versuch kaum machen.
 
+Warum so viele bleiben, denen es ohne besser ginge, hat eine Studie mit amerikanischen Studierenden untersucht. Ein
+großer Teil der aktiven Nutzer von TikTok und Instagram würde lieber in einer Welt ohne die Plattform leben. Sie bleiben,
+vor allem aus Angst, etwas zu verpassen ([Bursztyn u. a. 2025](https://doi.org/10.1257/aer.20231468), Experimente).
+Das spricht für Absprachen, die eine ganze Klasse oder Elternschaft trifft, mehr als für den Verzicht im Alleingang.
+
 Darum argumentiert die Leopoldina in ihrem Diskussionspapier vom August 2025 mit dem Vorsorgeprinzip und
 nicht mit einem Beweis: Die möglichen Gefährdungen durch intensive Nutzung seien erheblich, also solle die
 Politik handeln, und die Forschung solle prüfen, ob die Schutzmaßnahmen wirken
@@ -96,6 +101,7 @@ Die Studien im Einzelnen stehen im [[Zeitgeist/MDR exactly — Kinder im Burnout
 - **[[republica26 — Social-Media-Verbot fuer Kinder#Die Psycho-Gesundheitskrise der Jugend|Kerstin Paschke]]:** Die Krise der Jugend hat viele Ursachen; die sozialen Medien sind ihr Katalysator.
 - **[[Zeitgeist/MDR exactly — Kinder im Burnout#Arnstadt Was Kinder sich wünschen, und was eine Schule tun kann|Ullrich Noske]]:** Die Schüler sind enthemmter und impulsiver geworden; er vermutet „eine gewisse Korrelation“ mit ihrer Mediennutzung.
 - **[[Manfred Spitzer — Hirnforscher Feldbach#11. Smombi — die Diagnose der Jugendlichen selbst|Manfred Spitzer]]:** Das Smartphone unterbricht jeden Willensakt. Wer dreihundertmal am Tag draufschaut, bringt nichts zu Ende.
+- **[[Byung-Chul Han — Das Glueck kommt durch die Haende#Die Tür ohne Schwelle|Byung-Chul Han]]:** Das Digitale ist eine der Ursachen der Depression, weil es alles Widerständige wegräumt und das Ich nur noch auf sich selbst stößt. Er spricht von allen, nicht nur von Kindern, und als Philosoph, nicht mit Daten.
 - **[[republica26 — Social-Media-Verbot fuer Kinder#Die Jugend-Perspektive Auf Augenhöhe einbinden|Sanya Lehmann]]:** Soziale Medien sind für Jugendliche auch Informationsraum, Ort der Identitätsfindung und der Freundschaft, und es gibt Gründe, warum sie sie nutzen.
 
 <details><summary>Weitere Stimmen (1)</summary>
@@ -304,7 +310,7 @@ Welt*. Gegner wie Befürworter von Verboten treffen sich an dieser Stelle.
 - **[[Judith Mangelsdorf — Flourishing und Mattering#Die Jüngsten und das Handy|Judith Mangelsdorf]]:** Kulturen mit starker Zugehörigkeit fangen die Wirkung der Algorithmen ab. *Zugehörigkeit schlägt Algorithmus.*
 - **[[Zeitgeist/MDR exactly — Kinder im Burnout#Arnstadt Was Kinder sich wünschen, und was eine Schule tun kann|Björn Nießen]]:** Bewegung und gemeinsame Erlebnisse, *„zusammen verloren, zusammen gewonnen“*.
 - **[[DenkerVita/Jonathan Haidt#Biografie|Jonathan Haidt]]:** Die Kindheit am Bildschirm hat das freie Spiel, die Unabhängigkeit und die Begegnung verdrängt, die Kinder brauchen ([Anxious Generation](https://www.anxiousgeneration.com/)).
-- **[[Byung-Chul Han — Das Glueck kommt durch die Haende#Das Gespräch Berührung, Oxytocin, die Fotografie der Mutter|Byung-Chul Han]]:** Die Mutter, die aufs Smartphone statt in die Augen ihres Babys schaut, entzieht ihm den Blick, durch den es sich selbst findet.
+- **[[Byung-Chul Han — Das Glueck kommt durch die Haende#Das Gespräch Berührung, Oxytocin, die Fotografie der Mutter|Byung-Chul Han]]:** Die Mutter, die aufs Smartphone statt in die Augen ihres Babys schaut, entzieht ihm den Blick, durch den es Liebe empfängt. (Dass daraus später eine Depression wird, wie er sagt, ist nicht belegt.)
 
 > [!question] Die Reibung
 > El-Mafaalani und Seydack sagen, man soll den Kindern erst etwas geben, bevor man ihnen etwas nimmt. Han und
@@ -319,6 +325,7 @@ Welt*. Gegner wie Befürworter von Verboten treffen sich an dieser Stelle.
 |---|---|---|
 | 02.11.2026 | [[Zeitgeist/MDR exactly — Kinder im Burnout#Nachbesprechung|MDR exactly — Kinder im Burnout]] | Anlass des Panoramas: Handyverbote (Beneito & Vicente-Chirivella 2022, King 2024, Goodyear 2025), Smartphone später (Veramendi 2026), Altersgrenzen (Australien, Eckpunkte vom 14.10.2026), Medienbildung (Cho, Carpenter & Li 2025, Kurz 2021); Kausalfrage im Faktencheck |
 | 14.11.2026 | [[Jacob Beautemps — Made in Germany Awards 2026 Gesellschaft#Nachbesprechung\|Made in Germany Awards 2026 — Gesellschaft]] | Sozial-emotionales Lernen früh (Blewitt u. a. 2018, Durlak u. a. 2011), KI-Spielzeug (U.S. PIRG 2025), UNICEF-Leitlinie 2025; Stimme Smolenski-Schubert |
+| 22.12.2026 | [[Denker/Byung-Chul Han — Das Glueck kommt durch die Haende#Macht das Smartphone unglücklich?\|Byung-Chul Han — Das Glück kommt durch die Hände]] | Macht das Smartphone unglücklich: Verzichtsversuche (Allcott u. a. 2020, Castelo u. a. 2025), die Falle, in der alle bleiben (Bursztyn u. a. 2025); Stimme Han |
 | 15.11.2026 | [[Geistesblitz/Daniel Jung — KI hilft, KI hindert#Was Kinder an den Eltern sehen\|Daniel Jung — KI hilft, KI hindert]] | Was Kinder an den Eltern sehen: Radesky u. a. 2014 (Schnellrestaurants), McDaniel & Radesky 2018 (beide Richtungen), Radesky u. a. 2022 (Beruhigen mit dem Gerät); Stimme Jung (Elternführerschein) |
 
 ---

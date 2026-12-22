@@ -343,7 +343,7 @@ Mattering und Resonanz sind fast dasselbe Wort in zwei Fächern: Bei Rosa berüh
 
 ### → [[Byung-Chul Han — Das Glueck kommt durch die Haende]]
 
-Han liefert den härtesten Einwand gegen das Fach, aus dem Mangelsdorf spricht — und teilt gleichzeitig ihre Intuition. Was bei ihr der Preis des Erfolgs ist (Schlafverzicht, geopferte Bindungen, ausgedünnte Zeit), ist bei Han das Leistungssubjekt, das sich selbst ausbeutet. Sie überzieht das bis zur Behauptung, Erfolg sei ein Negativprädiktor, was die Datenlage nicht hergibt; Han braucht diese Zahl nicht, weil er die Diagnose phänomenologisch führt. Aber Han würde das Coaching, den Masterstudiengang, die Selbstakzeptanzübung als Betriebsmittel derselben Maschine lesen. Wo Mangelsdorf sagt, Glück sei das Nebenprodukt eines gelingenden Lebens, sagt Han, es komme durch die Hände. Derselbe Gedanke — aber Han traut der Wissenschaft davon nicht.
+Han liefert den härtesten Einwand gegen das Fach, aus dem Mangelsdorf spricht — und teilt gleichzeitig ihre Intuition. Was bei ihr der Preis des Erfolgs ist (Schlafverzicht, geopferte Bindungen, ausgedünnte Zeit), ist bei Han das Leistungssubjekt, das sich selbst ausbeutet. Sie überzieht das bis zur Behauptung, Erfolg sei ein Negativprädiktor, was die Datenlage nicht hergibt; Han braucht diese Zahl nicht, weil er die Diagnose phänomenologisch führt. Coaching, Masterstudiengang und Selbstakzeptanzübung sähen mit seinen Augen wohl aus wie Betriebsmittel derselben Maschine, so unsere Lesart. Für Mangelsdorf ist Glück das Nebenprodukt eines gelingenden Lebens, für Han kommt es durch die Hände und durch langes, absichtsloses Hinsehen.
 
 ### → [[Gerald Huether — Lebendigkeit und das Ende der Hierarchien]]
 

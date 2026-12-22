@@ -29,7 +29,7 @@ Wenn es gerade schwer ist, kannst du mit jemandem reden, kostenlos: [krisenchat.
 
 Viele suchen es im nächsten Ziel oder im nächsten Like. Die drei hier suchen es woanders, und sie gehen dabei von außen nach innen: von den Händen über den Geist bis zu der Frage, wer wir ohne das sind, was wir besitzen.
 
-- [[Byung-Chul Han — Das Glueck kommt durch die Haende|Byung-Chul Han: Das Glück kommt durch die Hände]] · warum Glück mit dem zu tun hat, was man mit den Händen tut, und der streichelnde Daumen auf dem Bildschirm es zerstört
+- [[Byung-Chul Han — Das Glueck kommt durch die Haende|Byung-Chul Han: Das Glück kommt durch die Hände]] · warum Glück mit dem zu tun hat, was man mit den Händen tut, und mit einem langen Blick, der nichts will
 - [[Matthieu Ricard — Glück, Mitgefühl und die Transformation des Geistes|Matthieu Ricard: Glück lässt sich üben]] · ein Molekularbiologe geht in den Himalaya, weil er dort etwas Besseres fand
 - [[Erich Fromm — Haben oder Sein|Erich Fromm: Haben oder Sein]] · bin ich, was ich habe, oder bin ich, was ich lebe?
 

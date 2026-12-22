@@ -171,7 +171,7 @@ Beide gründen auf Olds & Milners Entdeckung des Belohnungszentrums; Spitzers he
 
 ### → [[Byung-Chul Han — Das Glueck kommt durch die Haende|Byung-Chul Han — Das Glück kommt durch die Hände]]
 
-Han macht aus dem Befund eine Gesellschaftsdiagnose: Die kontaktlose (digitale, pandemisch verschärfte) Gesellschaft verliert mit der Berührung das Oxytocin — und damit ein Stück Glück und Bindung. Die Neurobiologie liefert die Präzision, Hans Vorlesung die Konsequenz.
+Han macht aus dem Oxytocin eine Gesellschaftsdiagnose: Wo niemand mehr den anderen berührt, fehle das Hormon und mit ihm das Glück. Die Studien dieser Note tragen das nicht, ihre Teilnehmer sahen Fotos und wurden nicht berührt. Dass Berührung guttut, ist an anderer Stelle gut belegt; der Weg über dieses eine Hormon ist zu einfach. Beides steht im Faktencheck der Han-Note.
 
 ---
 

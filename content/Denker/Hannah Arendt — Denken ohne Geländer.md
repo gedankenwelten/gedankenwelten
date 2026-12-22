@@ -323,4 +323,4 @@ Krastevs Hoffnungs-Begriff (via Havel) trifft Arendts *Denken ohne Geländer*: b
 
 ### → [[Byung-Chul Han — Das Glueck kommt durch die Haende|Byung-Chul Han — Das Glück kommt durch die Hände]]
 
-Han beruft sich in seiner Infokratie-Diagnose direkt auf Arendt: Wahrheit als „Boden, auf dem wir stehen, und Himmel, der sich über uns erstreckt" — gegen die Bodenlosigkeit der Information, die kein Verweilen und kein Versprechen mehr kennt. Arendts Natalität braucht genau das unverfügbare Gegenüber, dessen Verschwinden Han beklagt.
+Han beruft sich in seiner Infokratie-Diagnose direkt auf Arendt: Wahrheit als „Boden, auf dem wir stehen, und Himmel, der sich über uns erstreckt" — gegen die Bodenlosigkeit der Information, die kein Verweilen und kein Versprechen mehr kennt. Auch beim Handeln ruft er sie auf: Wer nur noch wischt und konsumiert, verlasse die Freiheit, von der sie spricht.
