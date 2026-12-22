@@ -236,12 +236,15 @@ def stimmlage(a):
     with tempfile.TemporaryDirectory() as d:
         x = _ton(a.quelle, d)
     f = _f0(x)
+    # Fenster fassen ganze 40-ms-Rahmen (0,5 s → 12 Rahmen = 0,48 s). Die Zeitmarken müssen mit der wirklichen
+    # Fensterlänge zählen, sonst laufen sie davon (bei 0.5 waren es 4 %, 2:24 min je Stunde; behoben 22.12.2026)
     per = int(round(a.schritt / 0.04))
+    schritt = per * 0.04
     nwin = len(f) // per
     hz = np.array([np.nanmedian(w) if np.isfinite(w).sum() >= 3 else np.nan
                    for w in f[:nwin * per].reshape(nwin, per)])
     t0 = sec(a.von) if a.von else 0
-    t1 = sec(a.bis) if a.bis else nwin * a.schritt
+    t1 = sec(a.bis) if a.bis else nwin * schritt
     # Referenzen: Name=von-bis → Median-Grundton
     refs = {}
     for r in a.ref or []:
@@ -274,19 +277,19 @@ def stimmlage(a):
     print(f"\n{'von':>8} {'bis':>8} {'Sprecher':<12} {'Hz':>5}  Textanfang")
     strecke = None
     def aus(s):
-        if s and s[1] - s[0] >= a.schritt * 2:
+        if s and s[1] - s[0] >= schritt * 2:
             text = " ".join(t for c0, t in tx if s[0] <= c0 < s[1])[:70]
             print(f"{hms(s[0]):>8} {hms(s[1]):>8} {s[2]:<12} {np.nanmedian(s[3]):>5.0f}  {text}")
     for i, l in enumerate(lab):
-        t = i * a.schritt
+        t = i * schritt
         if t < t0 or t >= t1 or l is None:
             continue
-        if strecke and strecke[2] == l and t - strecke[1] <= 2 * a.schritt:
-            strecke[1] = t + a.schritt; strecke[3].append(hz[i])
+        if strecke and strecke[2] == l and t - strecke[1] <= 2 * schritt:
+            strecke[1] = t + schritt; strecke[3].append(hz[i])
         else:
-            aus(strecke); strecke = [t, t + a.schritt, l, [hz[i]]]
+            aus(strecke); strecke = [t, t + schritt, l, [hz[i]]]
     aus(strecke)
-    print("\nStrecken unter zwei Sekunden sind weggelassen. An jedem Wechsel ins Standbild sehen oder hineinhören;"
+    print(f"\nStrecken unter {2 * schritt:.1f} s sind weggelassen. An jedem Wechsel ins Standbild sehen oder hineinhören;"
           " „?“ heißt: keine Referenz passt (dritte Stimme, Musik, Lachen).")
 
 

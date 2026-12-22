@@ -15,8 +15,8 @@
   },
   {
    "pfad": "/DenkerVita/Hans-Maggi",
-   "leser": 163,
-   "aufrufe": 185
+   "leser": 166,
+   "aufrufe": 188
   },
   {
    "pfad": "/DenkerVita/Mark-Reicher",
@@ -25,13 +25,13 @@
   },
   {
    "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-   "leser": 63,
-   "aufrufe": 71
+   "leser": 64,
+   "aufrufe": 72
   },
   {
    "pfad": "/DenkerVita/Stephan-Bartunek",
-   "leser": 59,
-   "aufrufe": 62
+   "leser": 58,
+   "aufrufe": 61
   },
   {
    "pfad": "/DenkerVita/Der-Dara",
@@ -70,8 +70,8 @@
   },
   {
    "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
-   "leser": 18,
-   "aufrufe": 24
+   "leser": 19,
+   "aufrufe": 25
   },
   {
    "pfad": "/DenkerVita/Byung-Chul-Han",
@@ -310,8 +310,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 87,
-     "aufrufe": 101
+     "leser": 89,
+     "aufrufe": 103
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -335,8 +335,8 @@
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 11,
-     "aufrufe": 14
+     "leser": 12,
+     "aufrufe": 15
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
@@ -469,6 +469,11 @@
      "aufrufe": 3
     },
     {
+     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
+     "leser": 2,
+     "aufrufe": 3
+    },
+    {
      "pfad": "/Zeitgeist/Heike-Kluever-Brandmauer-neu-denken",
      "leser": 2,
      "aufrufe": 3
@@ -524,6 +529,11 @@
      "aufrufe": 2
     },
     {
+     "pfad": "/Geistesblitz/Mark-Benecke-und-Ines-Azrael-KI-Agenten-4,-Religioese-und-verliebte-KIs",
+     "leser": 2,
+     "aufrufe": 2
+    },
+    {
      "pfad": "/Kultur/Hans-Maggi-Sokotra",
      "leser": 2,
      "aufrufe": 2
@@ -535,11 +545,6 @@
     },
     {
      "pfad": "/Zeitgeist/Bundestalk-Meinungsfreiheit-in-Deutschland-2026",
-     "leser": 2,
-     "aufrufe": 2
-    },
-    {
-     "pfad": "/Zeitgeist/Der-Entscheidende-Punkt-Siegmund-wird-Ministerpraesident",
      "leser": 2,
      "aufrufe": 2
     },
@@ -594,11 +599,6 @@
      "aufrufe": 2
     },
     {
-     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
-     "leser": 1,
-     "aufrufe": 2
-    },
-    {
      "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Mai-2026",
      "leser": 1,
      "aufrufe": 2
@@ -625,8 +625,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 163,
-     "aufrufe": 185
+     "leser": 166,
+     "aufrufe": 188
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -635,13 +635,13 @@
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 63,
-     "aufrufe": 71
+     "leser": 64,
+     "aufrufe": 72
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
-     "leser": 59,
-     "aufrufe": 62
+     "leser": 58,
+     "aufrufe": 61
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
@@ -680,8 +680,8 @@
     },
     {
      "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
-     "leser": 18,
-     "aufrufe": 24
+     "leser": 19,
+     "aufrufe": 25
     },
     {
      "pfad": "/DenkerVita/Byung-Chul-Han",
@@ -920,8 +920,8 @@
    "pfade": [
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 1083,
-     "aufrufe": 1302
+     "leser": 1084,
+     "aufrufe": 1303
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -930,8 +930,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 274,
-     "aufrufe": 304
+     "leser": 277,
+     "aufrufe": 307
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -1014,12 +1014,12 @@
      "aufrufe": 34
     },
     {
-     "pfad": "/DenkerVita/Carlo-Cipolla",
-     "leser": 27,
-     "aufrufe": 33
+     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
+     "leser": 28,
+     "aufrufe": 34
     },
     {
-     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
+     "pfad": "/DenkerVita/Carlo-Cipolla",
      "leser": 27,
      "aufrufe": 33
     },
@@ -1225,8 +1225,8 @@
    "pfade": [
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 1083,
-     "aufrufe": 1302
+     "leser": 1084,
+     "aufrufe": 1303
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1235,8 +1235,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 274,
-     "aufrufe": 304
+     "leser": 277,
+     "aufrufe": 307
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -1319,12 +1319,12 @@
      "aufrufe": 34
     },
     {
-     "pfad": "/DenkerVita/Carlo-Cipolla",
-     "leser": 27,
-     "aufrufe": 33
+     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
+     "leser": 28,
+     "aufrufe": 34
     },
     {
-     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
+     "pfad": "/DenkerVita/Carlo-Cipolla",
      "leser": 27,
      "aufrufe": 33
     },
@@ -1540,8 +1540,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 137,
-     "aufrufe": 137
+     "leser": 140,
+     "aufrufe": 140
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -1550,8 +1550,8 @@
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
-     "leser": 48,
-     "aufrufe": 48
+     "leser": 47,
+     "aufrufe": 47
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
@@ -1595,13 +1595,13 @@
     },
     {
      "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
-     "leser": 14,
-     "aufrufe": 14
+     "leser": 15,
+     "aufrufe": 15
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 11,
-     "aufrufe": 11
+     "leser": 12,
+     "aufrufe": 12
     },
     {
      "pfad": "/DenkerVita/Christian-Bauckhage",
@@ -1789,11 +1789,6 @@
      "aufrufe": 3
     },
     {
-     "pfad": "/DenkerVita/Ulf-Poschardt",
-     "leser": 3,
-     "aufrufe": 3
-    },
-    {
      "pfad": "/Spuren/Zurueck-in-die-EU-wer-kehrt-zurueck",
      "leser": 3,
      "aufrufe": 3
@@ -1825,6 +1820,11 @@
     },
     {
      "pfad": "/DenkerVita/Kerstin-Paschke",
+     "leser": 3,
+     "aufrufe": 3
+    },
+    {
+     "pfad": "/Zeitgeist/Martin-Oetting-Happy-Planet-Index-2026",
      "leser": 3,
      "aufrufe": 3
     }

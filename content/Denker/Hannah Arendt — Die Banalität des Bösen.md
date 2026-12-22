@@ -403,7 +403,7 @@ Weil fand den Raum für das Denken zwanzig Jahre vor Eichmann in einem kleinen A
 
 ### → [[Gerhard Wiese — Anklaeger im Auschwitz-Prozess#Was wurde aus der Einheitstheorie?|Gerhard Wiese — Ankläger im Auschwitz-Prozess]]
 
-Der Frankfurter Auschwitz-Prozess stellte kurz nach dem Eichmann-Buch die Frage nach den vielen: Genügt es für eine Schuld, im Lager Dienst getan zu haben? Der Bundesgerichtshof verneinte das 1969 und kam erst 2016 ein Stück darauf zurück.
+Der Frankfurter Auschwitz-Prozess stellte kurz nach dem Eichmann-Buch die Frage nach den vielen: Genügt es für eine Schuld, im Lager Dienst getan zu haben? Der Bundesgerichtshof verneinte das 1969 und kam erst 2016 ein Stück darauf zurück. Arendt schrieb 1966 selbst über diesen Prozess und fand dort andere Täter als Eichmann, Männer, die meist ohne Befehl quälten (→ [[DenkerVita/Hannah Arendt#Kernthesen|Vita]]).
 
 ---
 

@@ -3869,6 +3869,12 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Notiz** | [[Denker/Hannah Arendt — Die Banalität des Bösen]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Ziegler_Arendt_Banalitaet_Transkript.txt` |
 
+| | |
+|---|---|
+| **Text** | Hannah Arendt: Einleitung zu Bernd Naumann, *Auschwitz* (New York: Praeger 1966, S. xi–xxx), [Vorschau im Internet Archive](https://archive.org/details/auschwitzreporto0000naum); deutsch in *Wir Juden* (Piper 2019, S. 354 ff., [Inhaltsverzeichnis DNB](https://d-nb.info/1182929176/04)) und im Anhang von [Naumann, *Der Auschwitz-Prozess*](https://europaeischeverlagsanstalt.de/?p=694) (EVA 2013) |
+| **Dazu** | María E. Wagon: [Los juicios de Auschwitz y el mal en el pensamiento arendtiano](https://dialnet.unirioja.es/descarga/articulo/7691111.pdf) (*Revista Contextos* 47, 2020) |
+| **Notiz** | [[DenkerVita/Hannah Arendt]] |
+
 ---
 
 ## Hartmut Rosa
