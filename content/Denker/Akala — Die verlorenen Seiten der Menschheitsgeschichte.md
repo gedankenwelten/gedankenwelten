@@ -269,6 +269,10 @@ Akalas Frage nach dem Besitz des Lehrplans findet ihr US-Pendant in Crenshaws �
 
 Akala zeigt, dass Rassenwissenschaft produziert wurde, weil eine Ökonomie sie brauchte. Darity beobachtet dieselbe Bewegung in der Gegenwart: die Rückkehr der Rasse als biogenetisches Konstrukt durch die Hintertür der Genomik, über rassenspezifische Krankheiten und Medikamente. Bei beiden entlastet die Biologisierung, statt zu erklären.
 
+### → [[Kultur/ARTE Re — Ein Gymnasium fuer Roma#Schutzraum oder Segregation?|ARTE Re — Ein Gymnasium für Roma]]
+
+Akalas Samstagsschule ergänzte den gewöhnlichen Unterricht, die Dr.-Ámbédkar-Schule in Miskolc ersetzt ihn für Roma-Jugendliche, die anderswo hinausgefallen sind. Beide haben Angehörige der Minderheit gegründet, in Miskolc gemeinsam mit einem Soziologen aus der Mehrheit.
+
 ---
 ### → [[Denker/Lukas Baerfuss — Die Fesseln der eigenen Herkunft|Lukas Bärfuss — Die Fesseln der eigenen Herkunft]]
 

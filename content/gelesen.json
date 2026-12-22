@@ -64,14 +64,14 @@
    "aufrufe": 30
   },
   {
-   "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
-   "leser": 19,
-   "aufrufe": 25
-  },
-  {
    "pfad": "/DenkerVita/Jan-Keno-Janssen",
    "leser": 19,
    "aufrufe": 20
+  },
+  {
+   "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
+   "leser": 18,
+   "aufrufe": 24
   },
   {
    "pfad": "/DenkerVita/Byung-Chul-Han",
@@ -674,14 +674,14 @@
      "aufrufe": 30
     },
     {
-     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
-     "leser": 19,
-     "aufrufe": 25
-    },
-    {
      "pfad": "/DenkerVita/Jan-Keno-Janssen",
      "leser": 19,
      "aufrufe": 20
+    },
+    {
+     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
+     "leser": 18,
+     "aufrufe": 24
     },
     {
      "pfad": "/DenkerVita/Byung-Chul-Han",
@@ -1595,8 +1595,8 @@
     },
     {
      "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
-     "leser": 15,
-     "aufrufe": 15
+     "leser": 14,
+     "aufrufe": 14
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",

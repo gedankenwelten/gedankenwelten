@@ -242,6 +242,10 @@ Benjamin Zachariah beklagt, dass unter dem Wort Kultur die Kritik an Glaubenspra
 
 Stroud erzählt die Herkunft von Ambedkars Trias anders: Er findet einen Samen der Brüderlichkeit in einer Nebenbemerkung John Deweys von 1916, Yengde zufolge nahm Ambedkar sie von seinem Meister, dem Buddha. Beide lesen den Navayana-Buddha als einen, der handelt, Yengde als Revolutionär mit offenen Augen, Stroud als Überzeuger.
 
+### → [[Kultur/ARTE Re — Ein Gymnasium fuer Roma#Von Nagpur nach Miskolc|ARTE Re — Ein Gymnasium für Roma]]
+
+In Ungarn trägt eine Schule für Roma-Jugendliche Ambedkars Namen. Ihr Mitgründer János Orsós sah in Maharashtra Schulen, die Dalits selbst leiten, und versteht Buddhismus wie Yengdes gehender Buddha als Arbeit in der Welt, so unsere Lesart.
+
 ---
 
 ## Weiterdenken

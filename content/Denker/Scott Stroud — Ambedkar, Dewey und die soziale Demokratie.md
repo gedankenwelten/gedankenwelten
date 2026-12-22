@@ -229,6 +229,8 @@ Wie weit Ambedkar die Lehre umbaute, sagt er in der Einleitung zu *The Buddha an
 
 Bei uns steht diese Spannung schon an anderer Stelle: In der Note über Goenkas Vipassana halten wir den Satz, die Ursache des Leidens liege ganz in einem selbst, für gefährlich, wenn man ihn Unterdrückten sagt (→ [[S.N. Goenka — Vipassana#Hundert Prozent|S.N. Goenka — Vipassana]]). Ambedkars Buddha legt das Leiden in die Gesellschaft, Goenkas in den Geist. Die beiden Lesarten müssen einander nicht ausschließen, aber sie erzählen von verschiedenen Wunden.
 
+Bis nach Ungarn reicht dieser Buddhismus: In Miskolc führt eine Gemeinschaft, die sich nach dem Gruß der Ambedkar-Anhänger *Dzsaj Bhím* nennt, eine Schule für Roma-Jugendliche (→ [[Kultur/ARTE Re — Ein Gymnasium fuer Roma#Von Nagpur nach Miskolc|ARTE Re — Ein Gymnasium für Roma]]).
+
 ---
 
 ## Faktencheck

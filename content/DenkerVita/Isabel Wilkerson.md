@@ -101,6 +101,7 @@ kämpferisch: Sie zielt auf Erkenntnis und Empathie, nicht auf Abrechnung.
 - [[DenkerVita/Henrietta Lacks|Henrietta Lacks]] — zeigt die Kaste in der Medizin: eine getrennte Station und Patientinnen, deren Körper als selbstverständliches Forschungsmaterial galten
 
 - [[DenkerVita/Scott R. Stroud|Scott R. Stroud]] — trägt Ambedkar wie sie in die amerikanische Debatte, über die Demokratie statt über die Kaste, und über Ambedkars Columbia-Jahre bei John Dewey (→ [[Scott Stroud — Ambedkar, Dewey und die soziale Demokratie]])
+- [[DenkerVita/Imola Malek|Imola Málek]] — ihr Aufsatz über Roma-Frauen beim Arzt liest sich wie ein ungarischer Fall von Wilkersons Satz, dass man sich aus der Kaste nicht herausbenehmen kann (so unsere Lesart).
 
 ## Gedankenwelten-Notes
 - [[Isabel Wilkerson — Race Caste and Social Justice]]

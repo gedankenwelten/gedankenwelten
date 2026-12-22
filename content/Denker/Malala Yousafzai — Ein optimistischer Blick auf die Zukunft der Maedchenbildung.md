@@ -183,6 +183,10 @@ Die leiseste, aber tragfähige Brücke. Malalas hellste analytische Passage — 
 
 Zwei Notes aus demselben Land, die an einem Scharnier ineinandergreifen: dem Vertrag, den man nicht lesen kann. Die ganze Konstruktion der Schuldknechtschaft in den pakistanischen Ziegeleien hängt am Analphabetismus — und Ambar, Vater einer Familie, die dort tausend Ziegel am Tag formen muss, antwortet auf die Frage, was er täte, wenn er frei wäre, mit Malalas Anliegen: seine Kinder unterrichten, sie ausbilden. Der Bruch zählt genauso: Manche Familien reagieren im Moment ihrer Befreiung gar nicht, weil sie dafür keine Reaktion vorrätig haben.
 
+### → [[Kultur/ARTE Re — Ein Gymnasium fuer Roma#Onkel Josef|ARTE Re — Ein Gymnasium für Roma]]
+
+Malala fordert, dass Schulen junge Mütter wieder aufnehmen. In Miskolc geschieht es: Das Baby kommt mit in den Unterricht, und eine Lehrerin nimmt es auf den Arm.
+
 ---
 
 ### → [[Jihan Alomar — Gefangen vom Islamischen Staat]]

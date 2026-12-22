@@ -79,6 +79,7 @@ Zur Redlichkeit gehört auch die Ambivalenz: In Teilen Pakistans ist Malala umst
 - [[DenkerVita/Gilda Sahebi]] — Malala nennt den Ausschluss der Mädchen in Afghanistan „Geschlechter-Apartheid“, Sahebi liest den Aufstand im Iran als feministische Revolte gegen patriarchale Herrschaft. Für beide ist der Ausschluss von Frauen eine Herrschaftsordnung, die man benennen und anklagen kann. Sahebi erzählt eine Bewegung, Malalas Geschichte ist die einer Einzelnen geworden, und ihre Vita benennt selbst die Gefahr, dass die eine Ikone die Millionen Mädchen ohne Schule verdeckt.
 - [[DenkerVita/Jihan Alomar]] — Zwei Mädchen, denen ihr Geschlecht zur Gefahr wurde, hier das Schulverbot der pakistanischen Taliban, dort die Gefangenschaft beim Islamischen Staat. Beide traten jung an die Öffentlichkeit, obwohl das Sprechen sie erkennbar machte. Malala blickt mit Hoffnung nach vorn; Jihan Alomar misst ihre Arbeit an einem Ort, getan sei sie erst, wenn Shingal wieder aufgebaut wird.
 - [[DenkerVita/Maren Urner]] — Malalas Satz, man müsse gerade in der Krise hoffnungsvoll bleiben, weil sie eine Gelegenheit zur Veränderung sei, liegt nah an der *Hope Theory* nach C. R. Snyder, auf die Urner sich stützt: Hoffnung als Willenskraft und Wegkraft, erlernbar und vom Optimismus verschieden (→ [[Geistesblitz/Maren Urner — Radikal hoffnungsvoll|Radikal hoffnungsvoll]]).
+- [[DenkerVita/Imola Malek|Imola Málek]] — dieselbe Hoffnung auf Bildung, eine Stufe tiefer: Schuhe, Schulbrot, Binden.
 
 ## Gedankenwelten-Notes
 

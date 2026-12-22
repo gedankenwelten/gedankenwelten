@@ -290,6 +290,10 @@ Im selben Podcast sagt Demirović später mit Foucault, Befreiung heiße, „die
 
 hooks nannte Thích Nhất Hạnh einen ihrer Lehrer (→ ihre Vita). Sein achtsamer Konsum und ein Buddhismus, der innere Praxis und Politik nicht trennt, sprechen gegen Demirovićs Vermutung, hooks' Buddhismus lasse sie die Konsequenzen meiden. Ihr Haushaltsbuch und seine vier Nährstoffe fragen beide, was man in sich hineinlässt.
 
+### → [[Kultur/ARTE Re — Ein Gymnasium fuer Roma#„Das klingt unfair“|ARTE Re — Ein Gymnasium für Roma]]
+
+Die Ökonomin Imola Málek rät jungen Roma, sich vorbildlich zu verhalten, und sagt fast im selben Atemzug, schuld an der Ausgrenzung sei die Gesellschaft. Ein Fall, an dem sich prüfen lässt, wann Respektabilität ein Rat ist und wann eine Forderung, so unsere Einordnung.
+
 ---
 
 ## Weiterdenken

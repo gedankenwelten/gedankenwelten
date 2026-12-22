@@ -67,6 +67,7 @@ Yengde steht in der progressiven, ambedkaritischen Anti-Kaste-Linken: scharfer K
 - **W.E.B. Du Bois & Cornel West** — die Dalit-Black-Brücke ist Yengdes biografischer roter Faden (Oxford-Dissertation *Dalit-Black Worlds*; West schrieb das Vorwort-Umfeld zu *Caste Matters*).
 
 - **[[DenkerVita/Scott R. Stroud|Scott R. Stroud]]** — ein zweiter Vermittler Ambedkars mit anderem Akzent: Stroud findet einen Samen der Brüderlichkeit in Deweys Hörsaal, Yengde zufolge nahm Ambedkar die Trias vom Buddha; beide lesen den Navayana-Buddha als einen, der handelt (→ [[Scott Stroud — Ambedkar, Dewey und die soziale Demokratie]]).
+- **[[DenkerVita/Janos Orsos|János Orsós]]** — ein ungarischer Rom, der Ambedkar als Erwachsener fand; auch sein Buddhismus misst sich nicht an der Meditation.
 
 ## Gedankenwelten-Notes
 

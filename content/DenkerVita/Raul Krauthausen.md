@@ -107,6 +107,9 @@ Im Podcast *Gilda con Arne* war Krauthausen 2026 zu Gast, als ein geleaktes Kür
 ### → [[DenkerVita/Hugo Prunier|Hugo Prunier]]
 Der Lyoner Psychiater behandelt ADHS als Störung und fordert im ARTE-Film *ADHS: Ein Leben voller Hürden* zugleich eine inklusivere Gesellschaft, von der alle profitieren würden.
 
+### → [[DenkerVita/Janos Orsos|János Orsós]]
+Der Roma-Pädagoge wartet auf die Mathelehrerin, die nebenbei Romni ist, wie Krauthausen auf die einarmige Busfahrerin. Die Nähe ist unsere Beobachtung.
+
 ---
 
 ## Gedankenwelten-Notes

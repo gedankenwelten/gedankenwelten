@@ -376,6 +376,9 @@ Eine hr-Doku begleitet Menschen, die in Werkstätten Industriearbeit für im Sch
 ### → [[Kultur/SRF — Eine syrische Familie kommt an#Raoaa eine Mütze als Zwischenlösung|SRF — Eine syrische Familie kommt an]]
 Eine Lehrerin aus Syrien konnte nicht akzeptieren, in der Schweiz eine Bittstellerin zu sein, „obwohl ich viel weiß und kann“. Krauthausen spricht von Behinderung, sie von Flucht. Sein Wort Teilgabe passt, so unsere Lesart, auch auf das, was ihr fehlte.
 
+### → [[Kultur/ARTE Re — Ein Gymnasium fuer Roma#Was seither geschah|ARTE Re — Ein Gymnasium für Roma]]
+Der Roma-Pädagoge János Orsós will seine Schule nicht allein auf das Gewissen der Gesellschaft bauen. Das liegt nah an Krauthausens Einwand gegen eine Großzügigkeit, die man zurücknehmen kann, so unsere Lesart; das Wort dafür wäre in Miskolc gleiche Finanzierung.
+
 ---
 
 ## Weiterdenken

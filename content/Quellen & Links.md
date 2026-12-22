@@ -7,6 +7,18 @@ tags:
 ---
 
 
+## ARTE Re: — Ein Gymnasium für Roma
+
+| | |
+|---|---|
+| **Reportage** | [Ungarn: Ein Gymnasium für Roma](https://www.youtube.com/watch?v=Q75yr7z4pr8) (ARTE Re:, 30 Min., auf YouTube seit 19.01.2026), dazu die französische Fassung |
+| **Seither** | [Eduline, 19.12.2026: Schließung droht](https://eduline.hu/kozoktatas/20261219_januar-vegen-bezarhat-a-miskolci-dr-ambedkar-iskola) · [Eduline, 22.12.2026: Stipendium Útravaló](https://eduline.hu/kozoktatas/20261222_orsos-janos-utravalo-osztondij-keret-csokkentes) · [Népszabadság, 11.12.2026](https://nszo.hu/2026/12/11/belfold/a-kormanyvaltas-utan-is-kuzd-az-egyenlo-finanszirozasert-a-miskolci-dr-ambedkar-iskola/) |
+| **Name der Schule** | János Orsós, [*Indiai utakon, cigányúton*](https://www.dzsajbhim.hu/orsos-janos-indiai-utakon-ciganyuton/) (2009) |
+| **Forschung** | [Adamecz u. a. 2026](https://doi.org/10.1080/09645292.2026.2696816) · [Adamecz 2023](https://doi.org/10.1016/j.econedurev.2023.102487) · [Adamecz-Völgyi & Scharle 2020](https://doi.org/10.1007/s00148-020-00771-9) · [Hajdu, Kertesi & Kézdi 2018](https://doi.org/10.1515/bejeap-2017-0289) · [Bruneau u. a. 2019](https://doi.org/10.1177/1368430219845462) · [Civitillo u. a. 2022](https://doi.org/10.1037/pac0000609) |
+| **Notiz** | [[Kultur/ARTE Re — Ein Gymnasium fuer Roma\|ARTE Re — Ein Gymnasium für Roma]] · Viten [[DenkerVita/Tibor Derdak\|Tibor Derdák]], [[DenkerVita/Imola Malek\|Imola Málek]], [[DenkerVita/Janos Orsos\|János Orsós]] |
+| **Transkript** | `Gedankenwelten/Transkripte/ARTE_Roma_Gymnasium_Transkript.txt` (deutsch), `ARTE_Roma_Gymnasium_FR_Transkript.txt` (französisch) |
+
+
 ## Norbert Elias — Lessons in Sociology
 
 | | |

@@ -124,6 +124,8 @@ Auch nach ihrem Tod bleibt sie ein Streitpunkt der amerikanischen Bildungspoliti
 - **[[DenkerVita/Thich Nhat Hanh|Thích Nhất Hạnh]]** — einer der Lehrer, die sie selbst wählte; sein engagierter Buddhismus, der Praxis und Politik nicht trennt, trägt ihre Verbindung von Spiritualität und Gesellschaftskritik.
 - **[[DenkerVita/Bafta Sarbo|Bafta Sarbo]]** — liest *Die Bedeutung von Klasse* von links und vermisst darin den Begriff der Ausbeutung (→ Note unten).
 - **[[DenkerVita/Isabel Wilkerson|Isabel Wilkerson]]** — Wilkerson zeigt Kaste an Menschen, die trotz Rang und Wohlstand für Personal gehalten werden (ihr Beispiel ist der *Vogue*-Chefredakteur Edward Enninful); hooks erzählt eine verwandte Szene als Frage nach Klasse und Hautfarbe (so unsere Lesart).
+- **[[DenkerVita/Tibor Derdak|Tibor Derdák]]** — auch er beruft sich auf Paulo Freire, will dessen Marxismus aber abstreifen wie ein Gewand.
+- **[[DenkerVita/Imola Malek|Imola Málek]]** — verbindet wie hooks die Anklage der Verhältnisse mit Rat für den Einzelnen (so unsere Einordnung).
 
 ## Gedankenwelten-Notes
 

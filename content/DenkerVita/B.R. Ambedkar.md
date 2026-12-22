@@ -87,6 +87,9 @@ Sein Lehrer an der Columbia University (1913–1916), dem er 1952, so zitiert ih
 ### → [[DenkerVita/Scott R. Stroud|Scott R. Stroud]]
 Der amerikanische Philosoph und Rhetorikforscher rekonstruierte Ambedkars Columbia-Jahre aus Mitschriften und Randnotizen und liest ihn als Pragmatisten eigenen Rechts; sein Name dafür ist Navayana-Pragmatismus.
 
+### → [[DenkerVita/Janos Orsos|János Orsós]] und [[DenkerVita/Tibor Derdak|Tibor Derdák]]
+Der Roma-Pädagoge und der Soziologe benannten 2007 eine Schule in Nordungarn nach ihm. Orsós hatte in Indien gesehen, dass Dalits ihre Einrichtungen selbst leiten; Derdák übersetzte Ambedkar für die Schüler ins Ungarische.
+
 ## Gedankenwelten-Notes
 
 - [[Ambedkar - Kaste als Ontologie]]

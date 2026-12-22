@@ -248,6 +248,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## D
 
+**[[DenkerVita/Tibor Derdak|Tibor Derdák]]** — Soziologe und Lehrer (*1961), Mitgründer und Direktor der Dr.-Ámbédkar-Schule in Miskolc; Abitur für Roma-Jugendliche, „Unterdrückte“ statt „Benachteiligte“, Schule als Kastensystem
+
 **[[DenkerVita/Yasuo Deguchi|Yasuo Deguchi]]** — Philosoph (*1962, Universität Kyoto), Ko-Vorsitzender des Kyoto Institute of Philosophy; „Self-as-We“: Niemand handelt allein, darum ist das Selbst ein Wir, zu dem das Ich gehört
 
 **[[DenkerVita/Asmaa Dehbi|Asmaa Dehbi]]** — Erziehungswissenschaftlerin am SZIG (Universität Freiburg); antimuslimischer Rassismus und Soziale Arbeit, warum Betroffene von Zwang lieber schweigen, als zum „Beweis“ zu werden
@@ -666,6 +668,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## M
 
+**[[DenkerVita/Imola Malek|Imola Málek]]** — Ökonomin aus Budapest, leitet den Verein Tara; Roma-Frauenrechte, Bildung als Weg aus der Armut, Aufsatz über Diskriminierung von Roma-Frauen beim Arzt
+
 **[[DenkerVita/Chico Mendes|Chico Mendes]]** — Kautschukzapfer und Gewerkschafter aus Acre, Brasilien (1944–1988, ermordet); stellte sich mit den *empates* gegen die Rodung und warb für Sammelreservate, in denen Menschen vom Wald leben und ihn darum stehen lassen; *Rettet den Regenwald!* (dt. 1990)
 
 **[[DenkerVita/Marie Ange Ngo Bieng|Marie Ange Ngo Bieng]]** — Waldökologin am CIRAD (Montpellier), stammt aus Kamerun; forscht zu nachgewachsenen Wäldern und gemeinschaftlicher Waldwirtschaft in Mittelamerika, koordiniert mit den Waldgemeinden im Petén das Projekt ConForMa
@@ -851,6 +855,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Michael Neher|Michael Neher]]** — Hauptverantwortlicher der Wassergemeinschaft Huttenwang (Ostallgäu); würde das Dorfwasser „mit Zähnen und Klauen“ verteidigen
 
 ## O
+
+**[[DenkerVita/Janos Orsos|János Orsós]]** — Waldorfpädagoge, Mitgründer der Dr.-Ámbédkar-Schule in Miskolc; will, dass Roma ihre Einrichtungen selbst leiten
 
 **[[DenkerVita/Frederik Obermaier|Frederik Obermaier]]** — investigativer Journalist (Panama Papers, Pulitzer 2017, paper trail media, ICIJ); Datenlecks, Steueroasen und digitale Beweise für Völkerstrafverfahren
 

@@ -2078,3 +2078,12 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## David Van Reybrouck
 **Status:** ✓ Vollanalyse — [[DenkerVita/David Van Reybrouck]]
+
+## Imola Málek
+**Status:** ✓ Vollanalyse — [[DenkerVita/Imola Malek]]
+
+## Tibor Derdák
+**Status:** ✓ Vollanalyse — [[DenkerVita/Tibor Derdak]]
+
+## János Orsós
+**Status:** ✓ Vollanalyse — [[DenkerVita/Janos Orsos]]

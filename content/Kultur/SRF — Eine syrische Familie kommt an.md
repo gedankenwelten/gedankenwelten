@@ -245,6 +245,9 @@ Wo Hilfe von der Großzügigkeit anderer abhängt, sagt der Inklusionsaktivist R
 ### → [[Zeitgeist/Karim El-Gawhary — Subjekte ihrer eigenen Geschichte#Das erste Dorf nach der Front|Karim El-Gawhary — Subjekte ihrer eigenen Geschichte]]
 Der Nahost-Korrespondent Karim El-Gawhary nennt es seinen Leitfaden, Menschen „zu Subjekten ihrer eigenen Geschichte“ zu machen. In diesem Film nimmt Judi im Lockdown das Handy und befragt ihren Vater. Und am Ende zeigt sie, so lesen wir es, wo auch das Erzählenlassen an eine Grenze kommt: Ein Flüchtling ist sie erst, wenn man mit ihr darüber spricht.
 
+### → [[Kultur/ARTE Re — Ein Gymnasium fuer Roma#Ein Haus im guten Viertel|ARTE Re — Ein Gymnasium für Roma]]
+Der Sohn der Familie ist froh, ein Schüler wie alle andern zu sein. Eine Schule in Ungarn geht den anderen Weg: Dort lernen Roma-Jugendliche unter sich und sollen als Gymnasiasten gesehen werden, „auch wenn sie natürlich Roma bleiben“.
+
 ---
 
 ## Weiterdenken

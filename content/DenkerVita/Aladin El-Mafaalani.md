@@ -111,6 +111,9 @@ Bogners Schnittstellenskepsis ist El-Mafaalanis Misstrauen gegen die Rolle statt
 ### → [[DenkerVita/Heike Kluever|Heike Klüver]]
 Was er aus der Theorie ableitet, zählt sie aus: Regieren entzaubert diese Parteien im Schnitt nicht. Anders als er findet sie Gegenstrategien, die ein wenig wirken.
 
+### → [[DenkerVita/Tibor Derdak|Tibor Derdák]]
+Der ungarische Soziologe nennt die Schule ein Kastensystem, El-Mafaalani sieht im deutschen Schulsystem die Ständegesellschaft fortleben. Derdák zog daraus den Schluss, selbst eine Schule zu gründen.
+
 ## Gedankenwelten-Notes
 
 **Wo er spricht**

@@ -89,6 +89,7 @@ Der Sammelband fand Zustimmung und Widerspruch, beides auf der Verlagsseite gesa
 - **[[DenkerVita/bell hooks|bell hooks]]** — Sarbo würdigt ihre Kritik am bürgerlichen Antirassismus als „sehr pointiert“ und vermisst bei ihr den Begriff der Ausbeutung.
 - **[[DenkerVita/William Darity Jr|William Darity Jr.]]** — der Gegenbefund: Schwarze mit College-Abschluss besitzen weniger Vermögen als Weiße ohne Highschool-Abschluss, und auch im untersten Einkommensfünftel klafft die Lücke; Rassismus lässt sich darum nicht ganz in Klasse auflösen (so unsere Gegenüberstellung).
 - **[[DenkerVita/Hanno Sauer|Hanno Sauer]]** — beschreibt Klassenverachtung, über die man noch gemeinsam lacht, als „Klassenkampf von oben“; Sarbos Erfahrung mit nachgeäfftem Slang ist ein Fall davon.
+- **[[DenkerVita/Tibor Derdak|Tibor Derdák]]** — die Gegenposition zur Repräsentation: Ohne anteilige Vertretung keine Befreiung, sagt er mit Blick auf die Roma (unsere Gegenüberstellung).
 
 ---
 
