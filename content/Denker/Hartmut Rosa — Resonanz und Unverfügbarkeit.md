@@ -199,7 +199,7 @@ Der entscheidende Unterschied: Fromm ist Psychoanalytiker — er fragt nach dem 
 
 ### → [[Jonathan Haidt — Die moralischen Wurzeln von Liberalen und Konservativen]]
 
-Haidt beschreibt den Gegenpol zu Rosas Resonanz: Die Moral-Matrix macht den Anderen zur Projektionsfläche — man hört ihn nicht mehr als eigene Stimme, sondern erkennt nur das Feindbild. Stammeslogik ist strukturell Anti-Resonanz. Rosas Begriff erklärt präzise, was verloren geht, wenn Haidts Moralpsychologie vollständig die Oberhand gewinnt.
+Rosa beschreibt, wie sich eine aggressive Grundhaltung in die Politik überträgt, bis jede Seite die andere hasst. Haidts Moral-Matrix lesen wir als die Innenansicht dazu: Wer in ihr steckt, sieht nicht mehr, dass auch die anderen Gründe haben.
 
 ### → [[Hartwin Maas — Bildung NEU DENKEN]]
 

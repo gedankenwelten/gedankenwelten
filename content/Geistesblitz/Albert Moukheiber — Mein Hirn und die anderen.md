@@ -327,9 +327,9 @@ Die Konsequenz: Wer aufgeklärtes Denken will, kann das nicht als individuelles 
 
 - [[Albert Moukheiber — Mein Hirn und ich]] — Direkter Vorläufer: Teil 1 behandelt individuelle Mechanismen (Rekonstruktionsgehirn, kognitive Verzerrungen, Automatismen) — Teil 2 überträgt dieselbe Logik auf das Soziale. Moukheibers Gesamtthese: Weder allein noch in Gruppen denken wir autonom. Autonomie ist das Ziel, nicht die Ausgangslage.
 
-- [[Jonathan Haidt — Die moralischen Wurzeln von Liberalen und Konservativen]] — Haidt zeigt, wie A-priori-Annahmen politische Wahrnehmung formen; Moukheibers Konformismus und Bestätigungsfehler liefern den kognitiven Unterbau: Wir schließen uns Gruppen an — und dann folgen unsere Überzeugungen nach. Nicht umgekehrt.
+- [[Jonathan Haidt — Die moralischen Wurzeln von Liberalen und Konservativen]] — Haidt sagt, Menschen mit gleichen Werten würden zum Team, und das Team schalte das offene Denken ab. Moukheiber beschreibt mit Konformismus und Bestätigungsfehler, wie das im Einzelnen zugeht, so unsere Lesart.
 
-- [[Jonathan Haidt — Kann ein gespaltenes Amerika heilen]] — Haidts Analyse algorithmischer Polarisierung deckt sich exakt mit Merciers Analyse: Algorithmen zeigen Outgroups in ihrer extremsten Form, was Theory-of-Mind-Fähigkeiten unterminiert und Dehumanisierung fördert.
+- [[Jonathan Haidt — Kann ein gespaltenes Amerika heilen]] — Mercier beschreibt, wie Algorithmen die Gegenseite in ihrer extremsten Form zeigen. Haidt spricht 2016 nicht über Algorithmen, aber über das, was dabei wächst: Abscheu, die im Unterschied zur Wut nicht vergeht. Die Verbindung ist unsere.
 
 - [[Rainer Mausfeld — Warum schweigen die Lämmer]] — Mausfeld beschreibt, wie Konformismus und soziale Stereotype politisch instrumentalisiert werden — Moukheibers neurobiologische Mechanismen erklären *warum* das so wirksam ist. Beide zeigen: Was wie Dummheit aussieht, ist oft Systemeffekt.
 

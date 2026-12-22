@@ -192,7 +192,7 @@ Das Bundestalk-Gespräch ist die praxisbezogene Verlängerung von Möllers' phil
 
 ### → [[Denker/Jonathan Haidt — Die moralischen Wurzeln von Liberalen und Konservativen]]
 
-Haidts Moral-Foundations-Theorie ist der präziseste analytische Schlüssel zur Debatte: Was Poschardt als kulturellen Hegemonialanspruch des linksliberalen Milieus beschreibt, ist in Haidts Sprache eine Moral-Matrix, die nur zwei der sechs Foundations als legitim anerkennt und die anderen als rückständig abwertet. Möllers' Demokratietheorie verlangt genau die moralische Demut, die Haidt fordert: verstehen, dass die andere Seite in einer anderen Moral-Sprache spricht.
+Poschardt wirft einem linksliberalen Milieu vor, anderen von oben herab moralische Hinweise zu geben. Haidt sagt seinem überwiegend liberalen Publikum 2008 etwas Ähnliches: Wer die Gegenseite für verblendet hält, sitze selbst in einer Moral-Matrix. Er richtet die Mahnung an beide Seiten. Der Vergleich ist unserer.
 
 ### → [[Zeitgeist/Thomas Fricke — Wie die Wirtschaftskrise den Rechten nützt (Surplus)]]
 

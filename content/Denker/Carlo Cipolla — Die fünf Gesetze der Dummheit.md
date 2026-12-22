@@ -340,7 +340,7 @@ Gegen Cipollas Pessimismus spricht, dass sich der Denkstil verändern lässt, de
 
 - [[Dietrich Bonhoeffer — Theorie der Dummheit]] — Bonhoeffer fragt, wie Dummheit entsteht: unter dem Eindruck der Macht, wenn Menschen ihr Urteil abgeben. Cipolla fragt, was sie anrichtet: Schaden für andere, ohne eigenen Nutzen. Beide halten sie für gefährlicher als die Bosheit. Für Bonhoeffer lässt sie sich aber überwinden, für Cipolla ist sie gleich verteilt und bleibt.
 
-- [[Jonathan Haidt — Die moralischen Wurzeln von Liberalen und Konservativen]] — Haidt zeigt, dass „dummes Verhalten“ oft nicht Dummheit ist, sondern eine andere Moral-Sprache. Menschen, die nach Loyalität, Autorität oder Reinheit handeln, erscheinen dem 2-Kanal-Liberalen als irrational — füllen aber nach Cipolla möglicherweise den Intelligenten-Quadranten innerhalb ihrer Gemeinschaft. Das ist Cipollas blinder Fleck: Sein Modell ist kulturrelativ, auch wenn er das nicht explizit macht.
+- [[Jonathan Haidt — Die moralischen Wurzeln von Liberalen und Konservativen]] — Haidt warnt davor, sich die andere Hälfte des Landes mit Dummheit zu erklären: Dort gälten oft nur andere moralische Fundamente mehr. Cipolla nimmt einem denselben Trost auf seine Weise, denn nach seinem zweiten Gesetz ist der Anteil der Dummen in jeder Gruppe gleich groß, auch in der eigenen.
 
 - [[Aladin El-Mafaalani — Misstrauensgemeinschaften und was die AfD wirklich stoppt (taz FUTURZWEI-Talk)]] — El-Mafaalanis Misstrauensgemeinschaften zeigen, was Cipollas Modell offenlässt: wie Menschen sich gegenseitig in dieselben Erzählungen ziehen, ohne Plan und ohne Absicht. Cipolla zählt Einzelne; dass Dummheit in Gruppen wächst, sagt eher Bonhoeffer. El-Mafaalani liefert die Soziologie dazu.
 

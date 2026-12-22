@@ -165,7 +165,7 @@ Der Whistleblower-Bericht und der SFO-Vorfall zeigen dasselbe Muster: illegale P
 Manows These, dass Populisten institutionelle Krisen inszenieren, um Wählerblöcke zu mobilisieren, passt exakt auf Trumps Kalkül: Der Save America Act ist kein Kompromissangebot, sondern Wahlkampf mit staatlichen Mitteln.
 
 ### → [[Jonathan Haidt — Die moralischen Wurzeln von Liberalen und Konservativen]]
-Haidt erklärt, warum Voter-ID und Wählerregulierungen moralisch kohärent wirken für konservative Wähler (Fairness, Reinheit der Gruppe) — was Trumps Strategie politisch tragfähig macht, obwohl sie demokratisch destruktiv ist.
+Über Voter-ID spricht Haidt nicht. Seine Fundamente Fairness und Loyalität könnten helfen zu verstehen, warum strengere Wahlregeln vielen konservativen Wählern gerecht vorkommen, so unsere Lesart.
 
 ### → [[Rainer Mausfeld — Warum schweigen die Lämmer]]
 Mausfeld analysiert, wie Chaos und Überforderung gezielt eingesetzt werden, um kritisches Denken zu lähmen — das inszenierte Flughafen-Chaos folgt exakt dieser Logik der Demobilisierung durch Überwältigung.

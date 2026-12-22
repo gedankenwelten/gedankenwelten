@@ -3791,9 +3791,11 @@ tags:
 
 | | |
 |---|---|
-| **Vortrag / Video** | [The moral roots of liberals and conservatives](https://www.youtube.com/watch?v=8SOQduoLgRw) |
+| **Vortrag / Video** | [The moral roots of liberals and conservatives](https://www.youtube.com/watch?v=8SOQduoLgRw) · [bei TED, mit Abschrift](https://www.ted.com/talks/jonathan_haidt_the_moral_roots_of_liberals_and_conservatives) |
 | **Notiz** | [[Jonathan Haidt — Die moralischen Wurzeln von Liberalen und Konservativen]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Haidt_Moral_Roots_Transkript.txt` |
+| **Grafik** | Daten: [Kivikangas u. a. 2021, *Psychological Bulletin*](https://doi.org/10.1037/bul0000308), Tabelle 3 |
+| **Nachbesprechung** | [Graham, Nosek & Haidt 2012](https://doi.org/10.1371/journal.pone.0050092) · [Blumenau & Lauderdale 2024](https://doi.org/10.1017/s0003055424000492) · [Smith u. a. 2017](https://doi.org/10.1111/ajps.12255) · [Hatemi, Crabtree & Smith 2019](https://doi.org/10.1111/ajps.12448) · [Zakharin & Bates 2022](https://doi.org/10.1177/08902070221103957) |
 
 ---
 
@@ -4268,16 +4270,6 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 ---
 
 # Denker — TED Talks / Vorträge
-
----
-
-## Jonathan Haidt — Die moralischen Wurzeln von Liberalen und Konservativen
-
-| | |
-|---|---|
-| **Vortrag / Video** | [The moral roots of liberals and conservatives — TED 2008](https://www.youtube.com/watch?v=8SOQduoLgRw) |
-| **Notiz** | [[Denker/Jonathan Haidt — Die moralischen Wurzeln von Liberalen und Konservativen]] |
-| **Transkript** | `Gedankenwelten/Transkripte/Haidt_Moral_Roots_Transkript.txt` |
 
 ---
 

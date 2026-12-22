@@ -216,7 +216,7 @@ Praktische Operationalisierung: Shareholder-Aktivismus nutzt die kapitalistische
 
 ### → [[Jonathan Haidt — Die moralischen Wurzeln von Liberalen und Konservativen]]
 
-Epistemologischer Gegenspieler: Haidt sieht Moral als evolutionäre Intuition, Gabriel als objektive Tatsache — entscheidend für die Universalitätsfrage
+Haidt beschreibt, aus welchen angeborenen Quellen moralische Intuitionen kommen, Gabriel verteidigt moralische Tatsachen, die für alle gelten. Beides schließt sich nicht zwingend aus; die Gegenüberstellung ist unsere.
 
 ### → [[Markus Gabriel — Ethische Intelligenz (scobel)]]
 

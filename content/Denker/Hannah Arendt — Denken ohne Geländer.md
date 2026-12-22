@@ -181,7 +181,7 @@ Mühlhoff aktualisiert Arendts Banalität-des-Bösen-Konzept für das KI-Zeitalt
 
 ### → [[Jonathan Haidt — Die moralischen Wurzeln von Liberalen und Konservativen]]
 
-Arendts Pluralismus-Begriff (jeder Mensch sieht die Welt von einem anderen Standpunkt; keine Perspektive ist die ganze Wahrheit) ist die politiktheoretische Entsprechung zu Haidts Moralpsychologie. Beide sagen: Wer die andere Seite nicht wirklich versteht, versteht auch die eigene nicht. Haidt liefert die empirische Grundlage dafür, warum das so ist — Arendt die normative Konsequenz.
+Beide misstrauen der festen Überzeugung: Arendt hielt unter dem NS-Regime die Zweifler und Skeptiker für verlässlicher, Haidt rät, für einen Moment aus der eigenen Moral-Matrix zu treten. Der Abstand liegt im nächsten Schritt, so unsere Lesart. Haidt geht es darum, auch die Gründe der anderen zu sehen, Arendt darum, dass man selbst urteilt.
 
 ### → [[Rainer Mausfeld — Warum schweigen die Lämmer]]
 

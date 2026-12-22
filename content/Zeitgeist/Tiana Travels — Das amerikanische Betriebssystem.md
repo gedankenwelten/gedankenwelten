@@ -224,7 +224,7 @@ MONITOR untersucht die Macht-Ökonomie der Trump-Präsidenz von innen — Tiana 
 
 ### → [[Jonathan Haidt — Die moralischen Wurzeln von Liberalen und Konservativen]]
 
-Haidt erklärt, warum Liberale und Konservative so aneinander vorbeikommunizieren: Sie aktivieren unterschiedliche Moralgrundlagen. Tianas Analyse des Bildungsgefälles und der Sprache der Vergessenen ist die konkrete politische Praxis dieses Befunds — Trumps Sprache spricht Loyalität, Autorität und Reinheit an, die progressive Sprache spricht vor allem Fürsorge und Fairness.
+Für Haidt gewichten Liberale und Konservative moralische Fundamente verschieden; Loyalität zählt bei Konservativen mehr. Das tägliche Treuegelöbnis, von dem Tiana erzählt, lässt sich als dieses Fundament im Klassenzimmer lesen. Die Verbindung ist unsere.
 
 ### → [[Jonathan Haidt — Kann ein gespaltenes Amerika heilen]]
 

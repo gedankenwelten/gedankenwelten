@@ -60,15 +60,15 @@ Die Gedankenwelten (luc)
 >
 > Dumm wird, wer unter dem Eindruck der Macht aufhört, selbst zu urteilen. Bonhoeffer schrieb das Weihnachten 1942 drei Mitverschwörern. Dagegen helfe Befreiung, keine Belehrung.
 
+> **22.12.** — [[Denker/Jonathan Haidt — Die moralischen Wurzeln von Liberalen und Konservativen|Jonathan Haidt — Die moralischen Wurzeln von Liberalen und Konservativen]]
+>
+> Wer glaubt, die andere Hälfte wähle aus Dummheit, sitzt selbst in der Matrix. Jonathan Haidt zeigt fünf moralische Fundamente, die Liberale und Konservative verschieden gewichten.
+
 > **18.12.** — [[Denker/Scott Stroud — Ambedkar, Dewey und die soziale Demokratie|Scott Stroud — Ambedkar, Dewey und die soziale Demokratie]]
 >
 > Ambedkar lernte bei John Dewey, dass Demokratie eine Gewohnheit ist. Daraus machte er eine Frage, die bis heute offen ist: Wie verändert man eine Gesellschaft, ohne die Gemeinschaft mit den Gegnern zu zerstören?
 
-> **15.12.** — [[Denker/Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich|Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich]]
->
-> Aus dem Ich heraus, aber wohin? Der Philosoph Yasuo Deguchi erzählt, wie in Japan zwei Wellen zusammenliefen und eine Schule mit einer einzigen Frage entstand.
-
-> → *1 weitere in* [[Denker]]
+> → *2 weitere in* [[Denker]]
 
 ### Geistesblitz
 

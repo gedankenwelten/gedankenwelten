@@ -417,7 +417,7 @@ Das kosmische Erwähltheitsgefühl der „schlafenden Götter" bedient narzissti
 
 ### → [[Jonathan Haidt — Die moralischen Wurzeln von Liberalen und Konservativen]]
 
-Haidts Moral Foundations Theory erklärt, warum narzisstische Führungspersönlichkeiten ganze moralische Gemeinschaften vereinnahmen können: Loyalität, Autorität und Reinheit bilden die Kanäle, über die Stammeslogik wirkt — und ein narzisstischer Leader aktiviert genau diese Kanäle. Die moralische Matrix schützt sich selbst: Kritik von außen wird als Verrat interpretiert, genau wie Hagemeyers Narzisst Kritik als existenzielle Bedrohung erlebt. Narzissmus im Einzelnen × Stammeslogik in der Gruppe = politische Pathologie.
+Haidt spricht nicht über Narzissmus und Hagemeyer nicht über Haidt. Was sie verbindet, ist unsere Lesart: Hagemeyers Narzisst erlebt Kritik als Bedrohung, und wer in Haidts Moral-Matrix steckt, hört den Einwand von außen als Beweis, dass die anderen verblendet sind.
 
 ### → [[Denker/Shi Heng Yi — Aufloesung der Identitaet]]
 

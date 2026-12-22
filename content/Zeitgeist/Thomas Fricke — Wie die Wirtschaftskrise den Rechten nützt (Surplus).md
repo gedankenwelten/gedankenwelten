@@ -173,7 +173,7 @@ Frickes empirische Analyse der wirtschaftlichen Stagnation liefert den materiell
 
 ### → [[Jonathan Haidt — Die moralischen Wurzeln von Liberalen und Konservativen]]
 
-Haidt erklärt, welche moralischen Grundmuster Menschen zu Autoritären ziehen; Fricke liefert den ökonomischen Trigger: Kontrollverlust aktiviert genau diese autoritären Grundmuster
+Fricke sucht den Grund in der Wirtschaft, im Verlust von Kontrolle. Haidt fragt nach den moralischen Intuitionen, die Menschen mitbringen, und danach, wie das eigene Team blind macht. Beides nebeneinanderzuhalten ist unsere Idee.
 
 ### → [[Götz Aly — Wie konnte das geschehen]]
 

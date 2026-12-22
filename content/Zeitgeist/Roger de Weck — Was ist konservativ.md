@@ -358,7 +358,7 @@ Püttmann ist der Konservative, der de Weck von innen bestätigt. Auch er erinne
 
 ### → [[Jonathan Haidt — Die moralischen Wurzeln von Liberalen und Konservativen]]
 
-Haidt zitiert denselben Burke und kommt zu einem anderen Konservatismus. Für ihn sehen Konservative etwas Wahres, das Liberale strukturell unterschätzen: dass Ordnung, Loyalität und Autorität echte Koordinationsprobleme lösen und erst sichtbar werden, wenn sie fehlen. Bei de Weck ist das Konservative vor allem ein Tempo und ein Bekenntnis zur Demokratie, sein Inhalt bleibt merkwürdig leer. Haidt ist das Gegengewicht, das fragt, welche dieser Wahrheiten de Weck den Reaktionären überlässt. Sein Bauchgefühlskonservatismus wiederum ist Haidts Elefant, der den Reiter trägt.
+Haidt zitiert denselben Burke und kommt zu einem anderen Konservatismus. Für ihn sehen Konservative etwas Wahres: dass Ordnung schwer zu erreichen, kostbar und leicht zu verlieren ist und dass große Gruppen auch Loyalität und Autorität brauchen. Bei de Weck ist das Konservative vor allem ein Tempo und ein Bekenntnis zur Demokratie, sein Inhalt bleibt merkwürdig leer. Haidt ist das Gegengewicht, das fragt, welche dieser Wahrheiten de Weck den Reaktionären überlässt. Sein Bauchgefühlskonservatismus wiederum erinnert an ein späteres Bild Haidts, den Elefanten, der den Reiter trägt.
 
 ### → [[Aladin El-Mafaalani — Misstrauensgemeinschaften und was die AfD wirklich stoppt (taz FUTURZWEI-Talk)|Aladin El-Mafaalani — Misstrauensgemeinschaften und was die AfD wirklich stoppt]]
 

@@ -238,7 +238,7 @@ Böhme stützt Gabriels Sinnesrealismus neurowissenschaftlich: Unsere Sinne habe
 
 ### → [[Jonathan Haidt — Die moralischen Wurzeln von Liberalen und Konservativen]]
 
-Gabriel zitiert Haidts Social-Media-Forschung (*Anxious Generation*) und diagnostiziert Plattformen als Wirtschaftsverbrechen. Philosophisch ein produktiver Gegensatz: Haidt beschreibt moralischen Pluralismus empirisch (verschiedene Foundations), Gabriel besteht auf moralischem Universalismus (moralische Tatsachen)
+Im Gespräch fällt Haidts Name beim Thema Social Media, eingebracht vom Gesprächspartner; Gabriel antwortet mit den „Wirtschaftsverbrechen“ der Plattformen. Dieser frühere Vortrag handelt von etwas anderem: Haidt beschreibt verschieden gewichtete moralische Fundamente, Gabriel besteht auf moralischen Tatsachen, die für alle gelten. Die Gegenüberstellung ist unsere.
 
 ### → [[Juergen Kornmeier — Grenzgebiete der Psychologie|Jürgen Kornmeier — Grenzgebiete der Psychologie]]
 

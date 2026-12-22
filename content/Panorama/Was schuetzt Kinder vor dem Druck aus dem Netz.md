@@ -90,7 +90,7 @@ Die Studien im Einzelnen stehen im [[Zeitgeist/MDR exactly — Kinder im Burnout
 
 **Die Stimmen**
 
-- **[[DenkerVita/Jonathan Haidt#Biografie|Jonathan Haidt]]:** Der Wechsel von der spielbasierten zur smartphonebasierten Kindheit um 2010 bis 2015 hat eine Welle von Angst, Depression und Selbstverletzung ausgelöst, Mädchen traf sie am härtesten.
+- **[[DenkerVita/Jonathan Haidt#Biografie|Jonathan Haidt]]:** Der Wechsel von der spielbasierten zur smartphonebasierten Kindheit in den frühen 2010er-Jahren hat eine Welle von Angst, Depression und Selbstverletzung ausgelöst, Mädchen traf sie am härtesten.
 - **[[Markus Gabriel — Was ist Realitaet#Social Media als Wirtschaftsverbrechen|Markus Gabriel]]:** Die Plattformen sind Drogenkartelle, die Aufmerksamkeit verkaufen. Ihre Suchtmechanismen sind Absicht, und die Anklagen werden kommen.
 - **[[Zeitgeist/MDR exactly — Kinder im Burnout#Arnstadt Was Kinder sich wünschen, und was eine Schule tun kann|Nina Kolleck]]:** Soziale Medien führen zu mehr Depressionen, Angst- und Essstörungen, nicht nur bei Mädchen.
 - **[[republica26 — Social-Media-Verbot fuer Kinder#Die Psycho-Gesundheitskrise der Jugend|Kerstin Paschke]]:** Die Krise der Jugend hat viele Ursachen; die sozialen Medien sind ihr Katalysator.

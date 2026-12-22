@@ -30,13 +30,13 @@ aliases:
 Quelle: [Can a divided America heal?](https://www.ted.com/talks/jonathan_haidt_can_a_divided_america_heal) (TED, Gespräch mit Chris Anderson, aufgezeichnet 2016)
 
 > [!info] Wer spricht?
-> **Jonathan Haidt** (*1963, New York City*) — Sozialpsychologe, der die Frage nicht losließ: *Warum hassen sich gute Menschen über politische Gräben hinweg?*
+> **Jonathan Haidt** (*1963 in New York City*) ist Sozialpsychologe an der Stern School of Business der New York University. Seine Frage: *Warum hassen sich gute Menschen über politische Gräben hinweg?*
 >
-> Aufgewachsen in einer jüdisch-säkularen Familie in Scarsdale. Studierte Philosophie an der Yale University — weil er wissen wollte, wie Moral *wirklich* funktioniert. Wechselte dann zur Psychologie (PhD, University of Pennsylvania, 1992), als er erkannte: Philosophie beschreibt, wie man denken *sollte*; er wollte verstehen, wie man es *tatsächlich tut*.
+> Er wuchs in einer jüdischen Familie in Scarsdale auf, studierte Philosophie in Yale und wurde 1992 an der University of Pennsylvania in Psychologie promoviert.
 >
-> Der Wendepunkt: ein Forschungsaufenthalt in Bhubaneswar, Indien. Als überzeugter Liberaler erwartete er, Schaden und Fairness als universale Moralgrundlagen bestätigt zu finden. Stattdessen begegnet er einer Welt, in der Autorität, Reinheit und Loyalität ebenso selbstverständliche Moraldimensionen sind. Das erschüttert sein WEIRD-zentriertes Weltbild und wird zum Ausgangspunkt der Moral Foundations Theory.
+> Im Herbst 1993 forschte er drei Monate in Bhubaneswar, Indien, in einer hierarchischen, tief religiösen Gesellschaft. Nach Wochen voller Dissonanz, schreibt er, habe er in deren Moral der Pflicht und der Achtung vor den Älteren zum ersten Mal eine Schönheit gesehen. Die Moral Foundations Theory entstand ab 2004.
 >
-> Seit ~2009 bezeichnet er sich als politischer Zentrist — nicht aus Indifferenz, sondern weil er beide moralischen Matrizen für unvollständig hält. Dieser Vortrag entstand im November 2016, direkt nach Trumps Wahl und dem Brexit-Referendum — der Moment maximaler Erschütterung.
+> Seit er 2005 begann, Linke und Rechte wie zwei Kulturen zu untersuchen, sei er in die Mitte gerückt, sagt er. Das Gespräch wurde Anfang November 2016 aufgezeichnet, in der Woche vor der Präsidentschaftswahl ([TED-Blog](https://www.ted.com/blog/the-other-side-isnt-your-enemy-jonathan-haidt-speaks-at-tednyc/)) und nach dem Brexit-Referendum.
 >
 > Wichtigste Werke: *The Happiness Hypothesis* (2006), *The Righteous Mind* (2012), *The Coddling of the American Mind* (2018, mit Lukianoff), *The Anxious Generation* (2024)
 > Kernkonzepte: Stammespsychologie, Moral Foundations Theory, Abscheu vs. Wut, negative Parteilichkeit, moralische Demut
@@ -295,7 +295,7 @@ Haidt erklärt psychologisch Ditterts „archaische Stammeslogik": Social-Media-
 DiResta zeigt, wie Propagandisten exakt die Mechanismen ausnutzen, die Haidt beschreibt: Stammesidentität als Hebel, Abscheu als Verstärker, Gruppenlogik als epistemische Barriere. Haidts psychologisches Fundament + DiRestas Systembeschreibung = vollständiges Bild, warum dezentralisierte Desinformation so schwer zu bekämpfen ist.
 
 ### → [[Jonathan Haidt — Die moralischen Wurzeln von Liberalen und Konservativen]]
-Der direkte Vorgänger (2008): dort legt Haidt das Fundament der Moral Foundations Theory. Dieser Vortrag (2016) zeigt, wie Social Media und Abscheu-Emotionen dasselbe System in eine neue Eskalationsstufe treiben. Erst beide zusammen ergeben das vollständige Bild.
+Der Vortrag von 2008: fünf moralische Fundamente, verschieden gewichtet, und die Einladung, aus der eigenen Matrix zu treten. Acht Jahre später kehrt die Matrix im Gespräch mit Chris Anderson wieder. Neu ist die Unterscheidung von Wut, die vergeht, und Abscheu, die bleibt.
 
 ### → [[Gedanken/Stammeslogik und Cancel Culture]]
 Haidt liefert die wissenschaftliche Grundlage für das, was wir im Alltag beobachten: Witz gecancelt, WG-Ausschluss. Das ist Abscheu-Dynamik, nicht Wut-Dynamik.
