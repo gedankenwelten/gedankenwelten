@@ -338,7 +338,7 @@ Gegen Cipollas Pessimismus spricht, dass sich der Denkstil verändern lässt, de
 
 ## Verbindungen
 
-- [[Dietrich Bonhoeffer — Theorie der Dummheit]] — Bonhoeffer und Cipolla beschreiben dasselbe Phänomen aus entgegengesetzten Richtungen. Bonhoeffer fragt: *Wie entsteht Dummheit?* — durch Propaganda, Macht, Gruppeneinbindung, die geistige Blockade. Cipolla fragt: *Wie wirkt Dummheit?* — durch ihren spezifischen Schadenstypus ohne Eigennutzen. Bonhoeffer ist der Psychologe der Ursache, Cipolla der Systemanalytiker der Wirkung. Gemeinsame Kernaussage: Dummheit ist gefährlicher als Bosheit, weil sie sich der Rationalität entzieht.
+- [[Dietrich Bonhoeffer — Theorie der Dummheit]] — Bonhoeffer fragt, wie Dummheit entsteht: unter dem Eindruck der Macht, wenn Menschen ihr Urteil abgeben. Cipolla fragt, was sie anrichtet: Schaden für andere, ohne eigenen Nutzen. Beide halten sie für gefährlicher als die Bosheit. Für Bonhoeffer lässt sie sich aber überwinden, für Cipolla ist sie gleich verteilt und bleibt.
 
 - [[Jonathan Haidt — Die moralischen Wurzeln von Liberalen und Konservativen]] — Haidt zeigt, dass „dummes Verhalten“ oft nicht Dummheit ist, sondern eine andere Moral-Sprache. Menschen, die nach Loyalität, Autorität oder Reinheit handeln, erscheinen dem 2-Kanal-Liberalen als irrational — füllen aber nach Cipolla möglicherweise den Intelligenten-Quadranten innerhalb ihrer Gemeinschaft. Das ist Cipollas blinder Fleck: Sein Modell ist kulturrelativ, auch wenn er das nicht explizit macht.
 

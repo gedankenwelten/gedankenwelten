@@ -415,10 +415,6 @@ Trumps systematisches Verschieben von Verantwortung auf Demokraten, Hegseth, ode
 
 Das kosmische Erwähltheitsgefühl der „schlafenden Götter" bedient narzisstische Kompensationsbedürfnisse. Isolation und innere Leere sind die Einstiegsbedingungen — das Loosh-Narrativ bietet in einem Schritt: vollständige Welterklärung, Feindbilder, kosmische Mission und Sonderstatus als „Erwachter".
 
-### → [[Dietrich Bonhoeffer — Theorie der Dummheit]]
-
-Bonhoeffer beschreibt, wie Gruppenmacht Menschen ihres eigenen Urteils beraubt — nicht durch fehlende Intelligenz, sondern durch soziale Konformität. Das ist die institutionelle Entsprechung von Hagemeyers Ich-Erweiterung: Was der narzisstische Elternteil beim Kind bewirkt (Selbst wird Funktion des anderen), bewirkt die totalitäre Struktur beim Erwachsenen. Hagemeyer liefert die Entwicklungspsychologie, Bonhoeffer die politische Konsequenz — und beide kommen zum selben Befund: Ein Selbst, das nie als eigenständig ausgebildet wurde, kann auch nicht eigenständig urteilen.
-
 ### → [[Jonathan Haidt — Die moralischen Wurzeln von Liberalen und Konservativen]]
 
 Haidts Moral Foundations Theory erklärt, warum narzisstische Führungspersönlichkeiten ganze moralische Gemeinschaften vereinnahmen können: Loyalität, Autorität und Reinheit bilden die Kanäle, über die Stammeslogik wirkt — und ein narzisstischer Leader aktiviert genau diese Kanäle. Die moralische Matrix schützt sich selbst: Kritik von außen wird als Verrat interpretiert, genau wie Hagemeyers Narzisst Kritik als existenzielle Bedrohung erlebt. Narzissmus im Einzelnen × Stammeslogik in der Gruppe = politische Pathologie.

@@ -110,6 +110,7 @@ Die Rezeption ist geteilt. Gelobt werden die klaren, aphoristischen Zeitdiagnose
 - [[DenkerVita/Erich Fromm|Erich Fromm]] — Wir lesen Fromm als Hans Vorläufer, auch wenn Han sich nicht ausdrücklich auf ihn beruft: *Haben oder Sein* hat dieselbe Struktur wie Hans *Finger und Hand*, und Fromms *Flucht vor der Freiheit* nimmt Hans Bild vom Vieh vorweg, das den Zaun nicht mehr als Gefängnis erkennt. Kapitalismuskritik als Charakterdiagnose, von der Psychoanalyse zur Medienphänomenologie weitergereicht.
 - [[DenkerVita/Hannah Arendt|Hannah Arendt]] — Hans Kronzeugin gegen die Infokratie: In Seoul beruft er sich auf Arendts Bild der Wahrheit als Boden und Himmel. Beide verteidigen den gemeinsamen Faktenboden gegen seine Auflösung — Arendt gegen den Totalitarismus, Han gegen die Post-Truth-Plattform; und Arendts *Natalität* braucht genau das unverfügbare Gegenüber, dessen Verschwinden Han beklagt.
 - [[DenkerVita/Hugo Prunier|Hugo Prunier]] — Die klinische Gegenstimme: Der Lyoner Psychiater beschreibt ADHS als neurologische Entwicklungsstörung mit starker genetischer Komponente, nicht als Folge der Leistungsgesellschaft.
+- [[DenkerVita/Josef Pieper|Josef Pieper]] — er verteidigt wie Han das betrachtende Leben und sucht das Glück im Sehen statt in den Händen.
 
 ## Gedankenwelten-Notes
 

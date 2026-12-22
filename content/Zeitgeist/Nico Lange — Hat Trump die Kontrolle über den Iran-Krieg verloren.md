@@ -300,9 +300,6 @@ Die MAGA-Revolte gegen den Iran-Krieg ist ein Lehrstück für Haidts Stammeslogi
 ### → [[Denker/Götz Aly — Wie konnte das geschehen]]
 Alys Frage nach kollektiver Mitschuld und dem Versagen von Institutionen hallt nach, wenn man Witkoffs Inkompetenz und das Schweigen der republikanischen Partei gegenüber Trumps strategischer Sackgasse betrachtet.
 
-### → [[Denker/Dietrich Bonhoeffer — Theorie der Dummheit]]
-Bonhoeffers These, dass Dummheit unter Machteinfluss entsteht und durch Konformitätsdruck verstärkt wird, lässt sich direkt auf Steve Witkoff und Teile des republikanischen Establishments anwenden, die offensichtliche strategische Fehler nicht benennen.
-
 ### → [[Denker/Heiner Flassbeck — Krise und Rechtsruck]]
 Die Ölpreis- und Düngemittelkrise als Kriegsfolge ist genau der ökonomische Schock, den Flassbeck als Nährboden für politischen Rechtsruck beschreibt — relevant für Europa und besonders Deutschland.
 ### → [[Sternstunde Philosophie — Der Iran-Krieg und die Geopolitik der Gegenwart]]

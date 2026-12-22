@@ -225,6 +225,3 @@ Reinhardts strukturelles Argument findet seine empirische Fallstudie
 
 Heitmeyers Verrohungs-Framework verbindet den Bogen von Teheran über kriminalisierte Aktivisten bis zum normalisierten Tabubruch
 
-### → [[Dietrich Bonhoeffer — Theorie der Dummheit]]
-
-Bonhoeffers These, dass Dummheit ein sozialpsychologisches Phänomen ist, resoniert tief mit Zupančičs Verleugnen-Konzept

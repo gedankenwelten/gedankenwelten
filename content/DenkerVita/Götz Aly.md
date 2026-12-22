@@ -144,7 +144,7 @@ Als Interviewer hat Jung zwei der wichtigsten Aly-Gespräche geführt (Folge 553
 Maus Analyse der „Triggerpunkte“ in der modernen Gesellschaft ergänzt Alys Befund, dass gesellschaftliche Kipppunkte nicht ideologisch, sondern strukturell entstehen.
 
 ### → [[DenkerVita/Dietrich Bonhoeffer|Dietrich Bonhoeffer]]
-Aly rekonstruiert aus den Akten, was Bonhoeffer 1942 von innen beobachtet hat, und liefert dabei den handfesten Einwand gegen ihn. Wo Bonhoeffer einen Bann sieht, in den die Menschen geschlagen werden, zeigt Aly einen Handel: Sozialleistungen, Steuerentlastung, Waren aus geplünderten Ländern — ein Regime, das sich die Zustimmung kaufte. Das macht die Dummheit weniger unschuldig, als der Essay sie erscheinen lässt, denn wer profitiert, hat einen Grund wegzusehen, und der Grund heißt Rechnung, nicht Verblendung. Zusammen ergeben Anthropologie und Buchführung das vollständigere Bild.
+Aly rekonstruiert aus den Akten, was in den Jahren geschah, die Bonhoeffer Ende 1942 von innen beschrieb, und liefert dabei den handfesten Einwand gegen ihn. Wo Bonhoeffer einen Bann sieht, in den die Menschen geschlagen werden, zeigt Aly einen Handel: Sozialleistungen, Steuerentlastung, Waren aus geplünderten Ländern — ein Regime, das sich die Zustimmung kaufte. Das macht die Dummheit weniger unschuldig, als der Essay sie erscheinen lässt, denn wer profitiert, hat einen Grund wegzusehen, und der Grund heißt Rechnung, nicht Verblendung. Zusammen ergeben Anthropologie und Buchführung das vollständigere Bild.
 
 ### → [[DenkerVita/Irina Scherbakowa|Irina Scherbakowa]]
 Zieht den Vergleich mit dem NS-Wegsehen selbst, sieht in Russland aber Gewöhnung statt Zustimmung aus Nutzen.
@@ -175,7 +175,7 @@ Aly saß als Schüler in Bauers Vorträgen, Wiese schrieb in Bauers Verfahren di
 - [[Geistesblitz/Iason Chandrinos — Griechenland unter deutscher Besatzung|Iason Chandrinos — Griechenland unter deutscher Besatzung]] — die andere Seite von Alys Rechnung: Besatzungskosten, Zwangsanleihe, Hunger.
 - [[Geistesblitz/Michael Fleming — Was die Alliierten wussten|Michael Fleming — Was die Alliierten wussten]] — Thomas Manns BBC-Rede, die Aly zitiert, neben der Frage, was die Sender im eigenen Land klein hielten.
 - [[Zeitgeist/Irina Scherbakowa und Alice Bota — Erinnern ist Widerstand|Irina Scherbakowa und Alice Bota — Erinnern ist Widerstand]] — das Wegsehen in Russland neben Alys „Die Menschen wussten es“.
-- [[Denker/Dietrich Bonhoeffer — Theorie der Dummheit|Dietrich Bonhoeffer — Theorie der Dummheit]] — Aly als historische Rekonstruktion dessen, was Bonhoeffer von innen beschrieb.
+- [[Denker/Dietrich Bonhoeffer — Theorie der Dummheit|Dietrich Bonhoeffer — Theorie der Dummheit]] — Alys „Die Leute waren nicht dumm“ als Einwand gegen Bonhoeffers Bann.
 - [[Zeitgeist/Andreas Kemper — Faschismen im 21. Jahrhundert|Andreas Kemper — Faschismen im 21. Jahrhundert]] — Aly bremst den Alarmismus und besteht auf den Unterschieden, gegen Kempers geschärften Faschismusbegriff gelesen.
 - [[Zeitgeist/Nachtsitzung — Die rechte Internationale: CPAC und sein Netzwerk bis nach Deutschland|Nachtsitzung — Die rechte Internationale]] — Alys Pakt zwischen Volk und Führung als stärkste Gegenstimme zu der Hoffnung, die Anhänger seien bloß Verhandlungsmasse.
 - [[Zeitgeist/Philipp Blom — Die strauchelnde Welt|Philipp Blom — Die strauchelnde Welt]] — zwei Schuhmacher, zwei Erklärungen: Bloms Angst vor dem Abstieg, Alys Neid beim Aufstieg.

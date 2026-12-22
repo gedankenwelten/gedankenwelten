@@ -237,7 +237,7 @@ Alys Frage nach dem kollektiven Schweigen und Mitläufertum im Nationalsozialism
 
 ### → [[Dietrich Bonhoeffer — Theorie der Dummheit]]
 
-Bonhoeffers Einsicht, dass Dummheit weniger ein intellektuelles als ein soziales Phänomen ist (erzeugt durch Gruppenkonformität und Macht), trifft präzise auf Potters Beschreibung zu, wie postkoloniale Narrative in Echokammern zur unreflektierten Übernahme von Feindbildern führen.
+Potter beschreibt, wie Feindbilder in geschlossenen Räumen ungeprüft weitergegeben werden. Bonhoeffer kennt Menschen, aus denen nur noch Parolen sprechen. Die Brücke ist unsere, und sie gilt für jedes Lager.
 
 ### → [[Rainer Mausfeld — Warum schweigen die Lämmer]]
 

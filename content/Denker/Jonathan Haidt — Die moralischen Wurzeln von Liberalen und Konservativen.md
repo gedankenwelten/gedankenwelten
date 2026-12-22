@@ -219,7 +219,7 @@ Das ist kein Aufruf zur Passivität. Haidt verweist auf Sergio Vieira de Mello �
 
 - [[Aladin El-Mafaalani — Misstrauensgemeinschaften und was die AfD wirklich stoppt (taz FUTURZWEI-Talk)]] — El-Mafaalani beschreibt die soziologische Struktur von Misstrauensgemeinschaften; Haidt liefert den psychologischen Unterbau: Stammeslogik (Loyalität + Reinheit) macht Misstrauensgemeinschaften emotional kohärent und immun gegen rationale Argumente. Zusammen: Warum das Phänomen entsteht (El-Mafaalani) + warum es so schwer zu durchbrechen ist (Haidt).
 
-- [[Dietrich Bonhoeffer — Theorie der Dummheit]] — Bonhoeffer beschreibt, wie Gruppeneinbindung Individuen moralisch entmündigt — nicht durch fehlende Intelligenz, sondern durch soziale Konformität. Das ist der dunkle Bruder von Haidts Stammespsychologie: dieselbe Mechanik (Teams blenden die Wahrheit aus), aber aus der Perspektive des Opfers sozialer Konformität statt des neutralen Beobachters.
+- [[Dietrich Bonhoeffer — Theorie der Dummheit]] — Nach Haidt macht das eigene Team uns alle blind für die Wahrheit, von Natur aus und auf beiden Seiten. Bei Bonhoeffer braucht es dazu eine Macht, die überwältigt.
 
 - [[Matthieu Ricard — Glück, Mitgefühl und die Transformation des Geistes]] — Ricard zeigt aus buddhistischer Tradition, dass der Ausweg aus Stammeslogik nicht Gleichgültigkeit ist, sondern Mitgefühl, das über Gruppenidentität hinausgeht. Haidts moralische Demut und Ricards altruistische Gesinnung kommen aus verschiedenen Traditionen zu derselben praktischen Schlussfolgerung: Verstehen zuerst, Handeln danach.
 

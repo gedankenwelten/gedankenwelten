@@ -2058,6 +2058,9 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 ## John-Dylan Haynes
 **Status:** ✓ Vollanalyse → [[DenkerVita/John-Dylan Haynes]]
 
+## Josef Pieper
+**Status:** ✓ Vollanalyse → [[DenkerVita/Josef Pieper]]
+
 ## Axel Hacke
 **Status:** ✓ Vollanalyse → [[DenkerVita/Axel Hacke]]
 

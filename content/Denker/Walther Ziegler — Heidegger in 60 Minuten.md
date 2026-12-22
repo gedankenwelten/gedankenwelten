@@ -187,7 +187,6 @@ Quelle: [Heidegger in 60 Minuten](https://www.youtube.com/watch?v=cG3ol6AYAWI)
 - [[Hartmut Rosa — Resonanz und Unverfügbarkeit]] — Rosas Beschleunigungskritik ist Heideggers Gestell-Kritik soziologisch weitergedacht: Resonanz erfordert Unverfügbarkeit, also jene Offenheit, die Heidegger als besinnliches Denken fordert
 - [[Walther Ziegler — Adorno in 60 Minuten]] — Im Vortrag direkt referenziert (Jargon der Eigentlichkeit); Adornos Kulturindustrie als konkreter Mechanismus von Das Man
 - [[Walther Ziegler — Nietzsche in 60 Minuten]] — Nietzsches Umwertung aller Werte als Bruch mit Das Man; der Übermensch als Figur radikaler Eigentlichkeit — Heidegger las Nietzsche als letzten Metaphysiker
-- [[Dietrich Bonhoeffer — Theorie der Dummheit]] — Bonhoeffers freiwillige Aufgabe des Denkens beschreibt die politische Dimension von Uneigentlichkeit: Das Man als Zustand, in dem Menschen gedankenlos werden
 - [[Platon — Das Höhlengleichnis]] — Die Höhle als antike Version von Das Man: Gefangene in der Uneigentlichkeit der Schatten; der Aufstieg teilt die Struktur Angst → Eigentlichkeit, aber Platon postuliert feste Wahrheit, wo Heidegger Offenheit lässt
 - [[Immanuel Kant — Was ist Aufklärung?]] — *Selbstverschuldete Unmündigkeit* ist Kants Vorbegriff für Uneigentlichkeit; *Sapere aude* als Ruf des Gewissens avant la lettre
 - [[Rainer Mausfeld — Warum schweigen die Lämmer]] — Mausfelds Analyse der Meinungsmanagement-Industrie zeigt die konkrete mediale Architektur von Das Man

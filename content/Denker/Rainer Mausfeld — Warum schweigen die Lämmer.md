@@ -359,7 +359,7 @@ Und die Leser? In der Mainzer Langzeitstudie vertrauten Ende 2024 47 Prozent der
 - [[Gedanken/Der leere Turm - wie Macht herrenlos wird]] — Der produktive Widerspruch zu Mausfelds Diagnose: Wo Mausfeld die Ohnmacht als Werk gesteuerter Eliten liest, denkt der leere Turm die Herrenlosigkeit zu Ende — Macht als reiner Prozess, den am Ende nicht einmal die Mächtigen mehr besitzen. Beide teilen die Frage, unterscheiden sich in der Antwort: Drahtzieher oder Niemand.
 - [[Walther Ziegler — Smith in 60 Minuten]] — Smiths Menschenbild des rationalen Egoisten als historischer Ausgangspunkt für die Naturalisierung von Herrschaft
 - [[Walther Ziegler — Rawls in 60 Minuten]] — Rawls liefert das Ideal (Schleier des Nichtwissens); Mausfeld erklärt, warum es in der Realität scheitert
-- [[Dietrich Bonhoeffer — Theorie der Dummheit]] — Bonhoeffers „Dummheit" als soziale Entmächtigung entspricht Mausfelds Analyse: Unterwerfung als Befreiung von der Last der Entscheidung
+- [[Dietrich Bonhoeffer — Theorie der Dummheit]] — Mausfeld beschreibt, wie Herrschende Angst erzeugen, Bonhoeffer, was der Eindruck der Macht mit dem Urteil eines Menschen macht. Von einer besonderen Dummheit des Volkes will Mausfeld mit Ingeborg Maus nichts wissen.
 - [[Steffen Mau — Spaltung der Gesellschaft]] — 80% erkennen Ungleichheit, aber „folgenloses Bewusstsein" — asymmetrisches Agenda Setting verhindert politische Konsequenzen
 - [[Steffen Mau — Triggerpunkte Konsens und Konflikt]] — Polarisierungsunternehmer als die konkreten Akteure hinter Mausfelds „kognitiven Managementtechniken"
 - [[Heinz Bude — Gesellschaft der Angst]] — Budes diffuse Angst als Symptom; Mausfeld liefert die strukturelle Erklärung: kognitive Managementtechniken erzeugen die Ohnmacht

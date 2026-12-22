@@ -429,6 +429,10 @@ Weils Einwurzelung in kleinen, vielstimmigen Gruppen hat bei dem Anthropologen X
 
 Neben Bengerts „kollektivem ADS“ steht dort die klinische Fassung: Eine Freiburger Psychiaterin nennt ADHS eher ein Fokussierungsproblem, eine Aufmerksamkeit, die nicht auf Befehl kommt, und warnt davor, das Konzept zu verwässern.
 
+### → [[Josef Pieper — Glueck im Schauen#Glücklich ist, wer sieht, was er liebt|Josef Pieper — Glück im Schauen]]
+
+Pieper vermutet, dass die Liebe das Auge öffnet. Murdochs Schwiegermutter geht den Weg in der anderen Richtung: Sie schaut genauer hin, und dann ändert sich ihr Urteil.
+
 ---
 
 ## Weiterdenken

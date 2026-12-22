@@ -144,7 +144,7 @@ Mausfeld analysiert, wie Bevölkerungen dazu gebracht werden, gegen ihre eigenen
 
 ### → [[Dietrich Bonhoeffer — Theorie der Dummheit]]
 
-"Dummheit" als soziales Phänomen: wer unter dem Einfluss einer Bewegung steht, ist für Argumente unzugänglich. Der AfD-Wähler, der sagt "stört mich nicht" zu rechtsextremen Verbindungen, verkörpert genau das.
+Der Text wird oft über AfD-Wähler gelegt, wir hatten es hier auch getan. Er trägt das nicht: Bonhoeffer beschreibt, was Macht mit dem Urteil von Menschen macht, und warnt gleich danach vor der Menschenverachtung. Wer „das stört mich nicht“ sagt, kann seine Gründe haben, und die erfährt nur, wer fragt.
 
 ### → [[Hannah Arendt — Denken ohne Geländer]]
 

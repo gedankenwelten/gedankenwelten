@@ -870,6 +870,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Bernd Pickert|Bernd Pickert]]** — Journalist, seit 1994 in der taz-Auslandsredaktion (USA, Lateinamerika, Menschenrechte); hält Trump nach den Midterms für keine lahme Ente und das Ergebnis für eine Brandmauerwahl
 
+**[[DenkerVita/Josef Pieper|Josef Pieper]]** — Philosoph (Münster), dachte mit Thomas von Aquin über Muße, Tugend und Glück; umstritten ist seine Broschüre zum NS-Arbeitsrecht von 1934
+
 **[[DenkerVita/Witold Pilecki|Witold Pilecki]]** — Widerstandskämpfer, ließ sich 1940 nach Auschwitz verhaften, um zu berichten; 1948 vom kommunistischen Regime hingerichtet, heute Staatsheld und umkämpftes Symbol
 
 **[[DenkerVita/Barbara Prainsack|Barbara Prainsack]]** — Politikwissenschaft (Universität Wien), versteht Solidarität als Praxis und Gestaltungsprinzip für Institutionen, von der Medizin über Daten bis zum Klima.

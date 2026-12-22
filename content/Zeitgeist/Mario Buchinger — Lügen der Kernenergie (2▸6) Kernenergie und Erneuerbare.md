@@ -180,7 +180,7 @@ Hauptnote zur Serie. Die dort behandelten Falschaussagen zu Wirtschaftlichkeit u
 
 ### → [[Dietrich Bonhoeffer — Theorie der Dummheit]]
 
-Bonhoeffer beschreibt eine Dummheit, die nichts mit Verstand zu tun hat: Wer sich einer Sache verschrieben hat, nimmt Gegenbelege nicht mehr wahr. Der Streit um den LinkedIn-Ausschnitt zeigt, wie leicht das auf beiden Seiten geschieht, denn mit der Lastfolge lag der Kritisierte gar nicht falsch.
+Bonhoeffer beschreibt eine Dummheit, die mit dem Verstand wenig zu tun hat: Tatsachen, die dem eigenen Vorurteil widersprechen, brauchen einfach nicht geglaubt zu werden. Bei ihm steht dahinter der Eindruck der Macht, den Schritt zu einer Fachdebatte machen wir. Der Streit um den LinkedIn-Ausschnitt zeigt, wie leicht das auf beiden Seiten geschieht, denn mit der Lastfolge lag der Kritisierte gar nicht falsch.
 
 ### → [[Carlo Cipolla — Die fünf Gesetze der Dummheit]]
 

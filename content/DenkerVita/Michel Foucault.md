@@ -126,7 +126,7 @@ Sein Spätwerk interessierte sich für liberale Gouvernementalität und wurde �
 - [[Hannah Arendt — Denken ohne Geländer]] — beide fordern unabhängiges Denken als politische Praxis; Arendt nach dem Zivilisationsbruch, Foucault gegen die innere Normalisierung
 - [[Walther Ziegler — Sartre in 60 Minuten]] — Sartre und Foucault: der bekannteste Konflikt der französischen Philosophie. Sartre wirft Foucault vor, Geschichte abzuschaffen; Foucault hält Sartres Humanismus für eine Illusion
 - [[Vipassana — Sankara]] — konzeptuelle Parallele: Sankara als konditionierte Reaktionsmuster, Foucaults Subjektivierung als Internalisierung von Normen — interne vs. externe Praxis der Befreiung
-- [[Dietrich Bonhoeffer — Theorie der Dummheit]] — Bonhoeffer und Foucault diagnostizieren dasselbe: Unmündigkeit als Delegation, nicht als Inkompetenz
+- [[Dietrich Bonhoeffer — Theorie der Dummheit]] — Foucault sucht die Unmündigkeit mit Kant in Faulheit, Feigheit und Angst, Bonhoeffer im Eindruck der Macht
 
 ---
 

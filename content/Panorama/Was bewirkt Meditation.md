@@ -2,7 +2,7 @@
 title: "Was bewirkt Meditation, und woran messen wir das?"
 date: 2026-11-03
 erstellt: 2026-11-03
-aktualisiert: 2026-12-20
+aktualisiert: 2026-12-22
 description: "Der Scanner fand weniger, als versprochen wurde, das Verhalten mehr, als man dachte, und die Nebenwirkungen kamen spät zur Sprache. Drei offene Fragen zur Meditation und zu dem, was sich an ihr messen lässt."
 raetsel: "Der Scanner fand nichts. Die Nachbarn sagen, er sei freundlicher geworden."
 panorama-art: wachsend
@@ -86,6 +86,8 @@ Eine zweite Meta-Analyse über 26 randomisierte Studien findet die Wirkung auf M
 
 Ein letzter Befund betrifft das Messen selbst. Wer viel mit dem Body-Scan übt, schätzt die Empfindlichkeit seiner Haut treffender ein ([Fox u. a. 2012](https://doi.org/10.1371/journal.pone.0045370)), den eigenen Herzschlag aber spüren Meditierende nicht genauer als andere, obwohl sie sich dafür halten ([Khalsa u. a. 2008](https://doi.org/10.1111/j.1469-8986.2008.00666.x)). Wenn die Selbsteinschätzung der Wahrnehmung vorausläuft, trägt jeder Fragebogen, in dem Meditierende ihre eigene Achtsamkeit bewerten, ein Fragezeichen mit sich. Und wo die Achtsamkeit für alle kommt, als Schulstunde, verschwindet die Wirkung: Bei 8.376 englischen Jugendlichen war nach einem Jahr kein Unterschied zu sehen ([Kuyken u. a. 2022](https://doi.org/10.1136/ebmental-2021-300396), randomisiert).
 
+Bescheidener ist die Frage, ob man es überhaupt mit sich aushält, wenn nichts zu tun ist. In elf Ländern mit 2.557 Teilnehmenden hatten die, die allein etwas tun sollten, mehr Freude als die, die sich angenehmen Gedanken überlassen sollten; wer Meditationserfahrung hatte, hatte an den Gedanken mehr Freude, wer viel am Telefon war, weniger ([Buttrick u. a. 2019](https://doi.org/10.1037/pspp0000198), Zusammenhang, keine Ursache).
+
 Und das Ich, das leiser werden soll? Hier widerspricht die Messung einer Erwartung. In zwei Experimenten mit Yogaübenden und Meditierenden war die Neigung, sich selbst in besonders gutem Licht zu sehen, nach der Übung höher als ohne ([Gebauer u. a. 2018](https://doi.org/10.1177/0956797618764621)), und eine präregistrierte Wiederholung in Kanada bestätigte das; die Erklärung, dass man stolz auf das wird, was man übt, zeigte sich erst in der gemeinsamen Auswertung beider Studien ([Vaughan-Johnston u. a. 2021](https://doi.org/10.1177/0956797621997366)). Über 26 Stichproben hinweg hängt Achtsamkeit dagegen schwach mit weniger Narzissmus zusammen, wobei selbst die Richtung unsicher bleibt ([Ganster u. a. 2025](https://doi.org/10.1016/j.paid.2025.113299), Meta-Analyse).
 
 **Die Stimmen**
@@ -148,6 +150,7 @@ Und es gibt einen zweiten Schaden, den keine Studie misst: den an der Absicht. W
 | 10.11.2026 | [[Tania Singer — Das Training des sozialen Gehirns#Nachbesprechung|Tania Singer — Das Training des sozialen Gehirns]] | Was sich ändert: Mitgefühl und Helfen gegen aktive Kontrollen (Luberto 2018), Placebo-Kontrolle beim Spenden (Ashar 2016), Achtsamkeit hilft, gibt aber nicht (Berry 2020), Dyade offen und unverblindet (Kok & Singer 2017); Gehirn: nur die vordere Insel beständig (Pernet 2021) |
 | 15.12.2026 | [[Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich#Kein Ich oder ein größeres?\|Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich]] | Was sich ändert: das Ich (Gebauer 2018, Wiederholung Vaughan-Johnston 2021, Ganster 2025) |
 | 20.12.2026 | [[Ulrich Ott — Meditation und das Ich#Nachbesprechung\|Ulrich Ott — Meditation und das Ich]] | Was das Gehirn zeigt: Psilocybin und das Ruhenetzwerk (Siegel 2024), Training bindet ein statt abschalten (Rahrig 2022), Substanz und Übung getrennt (Moujaes 2023) · Wem es schadet: Retreats (Pauly 2021, Hadash 2026), Vorbereitung ungeprüft (Matko & Van Dam 2025), Begleitung (Canby 2025) |
+| 22.12.2026 | [[Denker/Josef Pieper — Glueck im Schauen#Können wir noch schauen, wenn nichts zu tun ist?\|Josef Pieper — Glück im Schauen]] | Was sich ändert: allein mit den eigenen Gedanken (Wilson 2014, Widerspruch Fox 2014), Freude daran und Meditationserfahrung in elf Ländern (Buttrick 2019) |
 
 Beim Anlegen am 03.11.2026 kamen hinzu: Fox 2014, Valk 2017, Goyal 2014, Galante 2021, Hoge 2022, Kuyken 2016, Kreplin 2018, Goldberg 2021, Britton 2021, Schlosser 2019, Lindahl 2017.
 

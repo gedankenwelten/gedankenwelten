@@ -216,7 +216,7 @@ El-Mafaalani beschreibt eine Gesellschaft, die strukturell die Natalität verwei
 
 ### → [[Dietrich Bonhoeffer — Theorie der Dummheit]]
 
-Bonhoeffer und Arendt analysieren dasselbe Phänomen von verschiedenen Seiten. Bonhoeffer fragt nach der *sozialen Ursache* von Dummheit — wie Macht die innere Selbständigkeit raubt. Arendt fragt nach der *politischen Konsequenz* — Gedankenlosigkeit als Bedingung des Bösen. Bonhoeffers „Dummheit" (Urteilsverzicht unter Machtdruck) und Arendts „Gedankenlosigkeit" (Eichmanns *sheer thoughtlessness*) beschreiben denselben Mechanismus — Bonhoeffer aus der Perspektive des Miterlebenden, Arendt aus der des rückblickenden Urteils.
+Beide suchen das Böse nicht zuerst in der Bosheit. Bonhoeffer fragt, wie Macht einem Menschen die innere Selbständigkeit raubt, und nennt das Dummheit. Arendt spricht bei Eichmann von Gedankenlosigkeit und trennt sie ausdrücklich von der Dummheit. In der Sache liegen sie trotzdem nah beieinander, denn auch Bonhoeffer meint keinen Mangel an Verstand.
 
 ### → [[Carlo Cipolla — Die fünf Gesetze der Dummheit]]
 

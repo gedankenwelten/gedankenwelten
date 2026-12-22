@@ -205,10 +205,6 @@ Beide zeigen, wie rechte Medienarbeit politische Normalisierung betreibt: Nicht 
 
 Vernetzung rechter Medienstrukturen; NIUS als Teil eines breiteren transnationalen Ökosystems
 
-### → [[Dietrich Bonhoeffer — Theorie der Dummheit]]
-
-Bonhoeffers Beobachtung, dass Dummheit nicht fehlende Intelligenz ist, sondern soziale Konditionierung durch Macht — NIUS-Zuschauer als Beispiel für manipulative Kollektivmeinungsbildung
-
 ### → [[Hannah Arendt — Die Banalität des Bösen]]
 
 Die Kommentarspalten mit Nazi-Referenzen und „Problem selbst lösen"-Fantasien erinnern an Arendts Beobachtung, dass großes Unrecht keine Monster braucht, nur Menschen, die aufhören nachzudenken.

@@ -72,7 +72,7 @@ Daraus entsteht die Lage, die den Text so dicht macht. Ein Theologe, der sein Le
 
 [▶ 12:20](https://www.youtube.com/watch?v=WIcmbOrWkvU&t=740)
 
-Bevor Huber zum Essay kommt, liest er einen Abschnitt aus *Nach zehn Jahren* vor, dem Neujahrstext an die Mitverschwörer von Silvester 1942, in dem auch die berühmten Sätze über die Dummheit stehen. Bonhoeffer prüft darin sich und die Freunde:
+Bevor Huber zum Essay kommt, liest er einen Abschnitt aus *Nach zehn Jahren* vor, der Rechenschaft an die Mitverschwörer von Weihnachten 1942, in dem auch die berühmten Sätze über die Dummheit stehen. Bonhoeffer prüft darin sich und die Freunde:
 
 > *„Wir sind stumme Zeugen böser Taten gewesen, wir sind mit vielen Wassern gewaschen, wir haben die Künste der Verstellung und der mehrdeutigen Rede gelernt, wir sind durch Erfahrung mißtrauisch gegen die Menschen geworden und mußten ihnen die Wahrheit und das freie Wort oft schuldig bleiben […] — sind wir noch brauchbar?“* [▶ 13:07](https://www.youtube.com/watch?v=WIcmbOrWkvU&t=787)
 
@@ -224,7 +224,7 @@ Huber schließt mit einer Warnung, die man jedem Bonhoeffer-Zitat im Netz anheft
 *Im Vortrag genannte Texte:*
 
 - Dietrich Bonhoeffer: [*Was heißt: die Wahrheit sagen?*](https://jochenteuffel.com/wp-content/uploads/2022/06/bonhoeffer-fragment-eines-aufsatzes-was-heisst-die-wahrheit-sagen.pdf) (Tegel 1943), DBW 16, 619–629 — Volltext mit Seitenzählung
-- Dietrich Bonhoeffer: *Nach zehn Jahren* (Silvester 1942), in: *Widerstand und Ergebung*, DBW 8
+- Dietrich Bonhoeffer: *Nach zehn Jahren* (Weihnachten 1942), in: *Widerstand und Ergebung*, DBW 8
 - Dietrich Bonhoeffer: [*Ethik* — „Über das Gewissen“](https://jochenteuffel.com/wp-content/uploads/2019/10/bonhoeffer-c39cber-das-gewissen-ethik.pdf), DBW 6, 275–283 — Kant-Stelle, Schuldübernahme, „Einheit mit mir selbst“
 - Dov Seidman: [*From the Knowledge Economy to the Human Economy*](https://hbr.org/2014/11/from-the-knowledge-economy-to-the-human-economy) (HBR 2014) — Ursprung der Formel *hands, heads, hearts*
 - [ITU — Facts and Figures 2025](https://www.itu.int/itu-d/reports/statistics/facts-figures-2025/) — Primärstatistik zur Offline-Bevölkerung

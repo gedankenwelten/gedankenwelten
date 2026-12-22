@@ -274,6 +274,7 @@ Alle Übersetzungen sind gemeinfrei.
 - [[Walther Ziegler — Heidegger in 60 Minuten]] — Heideggers Uneigentlichkeit als moderne Variante der Höhle; der Aufstieg zum Licht teilt die Struktur von Angst → Eigentlichkeit
 - [[Markus Gabriel — Was ist Realitaet]] — Gabriels drei Modelle der Wirklichkeit (Welt ohne/des/mit Zuschauer) führen die Höhlenfrage weiter: Die Gefangenen leben in der „Welt des Zuschauers" (Konstruktivismus), der Philosoph sucht die „Welt ohne Zuschauer" (metaphysischer Realismus). Gabriels Neuer Realismus bietet Platon die fehlende dritte Option: Perspektiven sind genauso real wie das, worauf sie gerichtet sind
 - [[David Chalmers — Das Hard Problem des Bewusstseins]] — Die Neurowissenschaft kartiert Schatten (Korrelate) — Chalmers will wissen, was das Feuer anzündet. Hawkings „fire into the equations" ist die moderne Version von Platons Sonnen-Gleichnis: Was *ist* die Realität hinter den Erscheinungen?
+- [[Josef Pieper — Glueck im Schauen|Josef Pieper — Glück im Schauen]] — Pieper folgt dem Aufstieg des *Symposion* und findet das Glück im Schauen. Den Rückweg in die Höhle, den Platon hier verlangt, geht er in seinem Vortrag nicht mit.
 
 ---
 

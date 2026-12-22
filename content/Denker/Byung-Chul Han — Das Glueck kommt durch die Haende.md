@@ -238,6 +238,10 @@ Simone Weil als Probe aufs Exempel. Han findet das Glück im Widerstand — die 
 ### → [[Sibylle Anderl — Bequeme neue Welt#Warum noch Klavier üben?|Sibylle Anderl — Bequeme neue Welt]]
 Eine Astrophysikerin, die wie Han Klavier spielt und das Glück hinter den „grauenvollen“ Etüden findet. Wo Han das Glatte im Ganzen verwirft, verlangt Anderl eine Rechnung für jede einzelne Bequemlichkeit und antwortet damit auf die Frage, welcher Widerstand nährt.
 
+### → [[Josef Pieper — Glueck im Schauen#Wodurch hat man einen Garten?|Josef Pieper — Glück im Schauen]]
+
+Der katholische Philosoph Josef Pieper hält 1975 dagegen: Einen Garten hat, wer ihn sieht. Sein Zeuge ist allerdings ein Gärtner, und der hat Erde an den Händen.
+
 ---
 
 ### → [[Judith Mangelsdorf — Flourishing und Mattering]]

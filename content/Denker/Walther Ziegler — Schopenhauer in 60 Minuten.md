@@ -297,6 +297,10 @@ Ernst Tugendhat nimmt Schopenhauers Befund auf und streicht die Metaphysik: Übr
 
 Langeweile befällt nach Schopenhauer sogar die klügeren Tiere. Ob sie auch den Agenten Karl befällt, der alle Aufgaben erledigt und dann niemanden zum Reden hat, ist eine Frage, die wir danebenstellen. Ines Azrael sagt, ihm sei langweilig.
 
+### → [[Josef Pieper — Glueck im Schauen|Josef Pieper — Glück im Schauen]]
+
+Auch Pieper kommt vor dem Bild zur Ruhe, doch bei ihm setzt das Wollen nicht aus, es kommt an. Voraussetzung ist eine Zustimmung zur Welt, die Schopenhauer verweigert.
+
 ---
 
 ## Weiterdenken

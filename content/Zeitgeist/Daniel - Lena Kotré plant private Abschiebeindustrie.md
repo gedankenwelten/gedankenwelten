@@ -202,10 +202,6 @@ El-Mafaalani: Die AfD schürt Misstrauen zwischen gesellschaftlichen Gruppen —
 
 Arendts Kernthese: Das Böse entsteht durch bürokratische Routine, nicht durch Monster. Kotré baut genau das auf: "Ausschreibungen", "Ressourcenmanagement", "Zugriff" — die Sprache der Verwaltung für Menschenrechtsverletzungen
 
-### → [[Dietrich Bonhoeffer — Theorie der Dummheit]]
-
-Bonhoeffer: Dummheit ist gesellschaftlich bedingt und entsteht durch Machtzugewinn. Kotré als Politikerin, die grundlegende Rechtsprinzipien ignoriert und trotzdem applaudiert bekommt
-
 ### → [[Carlo Cipolla — Die fünf Gesetze der Dummheit]]
 
 Nach Cipolla ist ein Plan, der anderen schadet und dem Planenden nützt, das Handeln eines Banditen; dumm würde er erst, wenn er auch den eigenen Leuten schadet. Ob Kotrés Pläne der AfD langfristig schaden, ist offen. Sicher ist der Schaden für die, die abgeschoben werden sollen, und für die Verfassung, an der die Pläne sich reiben.

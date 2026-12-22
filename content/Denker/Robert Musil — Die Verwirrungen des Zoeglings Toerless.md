@@ -170,7 +170,7 @@ Alys Kernbefund — Herrschaft hält, weil die vielen mitprofitieren und darum w
 
 ### → [[Denker/Dietrich Bonhoeffer — Theorie der Dummheit]]
 
-Bonhoeffers „Dummheit" — kein Intelligenzdefekt, sondern ein unter Macht erworbenes Nicht-sehen-Wollen — protokolliert Musils Lehrkörper Szene für Szene: gebildete Männer, die Uniformen und Zeugnisse prüfen und für die Sache blind sind, weil die Form stimmt. Die Kommission, die Protokoll führt und nach Basini nicht fragt, ist diese Dummheit als Institution.
+Musils Lehrkörper prüft Uniformen und Zeugnisse und ist für die Sache blind, weil die Form stimmt; die Kommission fragt nach Basini nicht. Wir lesen das als Dummheit in Bonhoeffers Sinn, nur bei denen, die selbst Macht haben.
 
 ### → [[Denker/Rutger Bregman — Ist der Mensch wirklich gut]]
 

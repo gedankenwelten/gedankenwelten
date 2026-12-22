@@ -196,7 +196,7 @@ Cipolla und Žižek (Idiot/Debiler) liefern komplementäre Dummheits-Taxonomien:
 
 ### → [[Dietrich Bonhoeffer — Theorie der Dummheit]]
 
-Bonhoeffers These, dass Dummheit ein soziologisches, kein intellektuelles Phänomen ist, stützt direkt Stefans Hegemon-Analyse: Der Debile denkt nicht schlecht, er denkt im Stegreif
+Žižeks „Debiler“ folgt unbesehen dem, was im Raum gerade gilt. Das liegt nah an Bonhoeffers Menschen, aus dem die Parolen sprechen.
 
 ### → [[Jonathan Haidt — Die moralischen Wurzeln von Liberalen und Konservativen]]
 

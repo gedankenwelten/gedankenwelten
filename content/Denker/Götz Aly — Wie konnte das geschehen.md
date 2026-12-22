@@ -307,9 +307,7 @@ Beide Notes fragen nach den Ermöglichungsbedingungen von Systemverbrechen durch
 
 ### → [[Dietrich Bonhoeffer — Theorie der Dummheit]]
 
-Bonhoeffer schrieb seine Theorie der Dummheit genau in dieser Zeit, zum Jahreswechsel 1942/43. Er sah dasselbe, was Aly historisch rekonstruiert: Normale Menschen, die ihr Urteil abgeben. Aber Bonhoeffer fragt *warum* es passiert (Propaganda, Angst, Gruppenlogik). Aly zeigt *wie* es funktionierte: durch materielle Einbeziehung, durch die Logik des gemeinsamen Kerbholzes, durch Angst vor den Konsequenzen des eigenen Handelns.
-
-Hannah Arendt ergänzt das von anderer Seite: Eichmann war kein Monster. Er hatte aufgehört zu denken. Aly zeigt: Das System war darauf angelegt, dass Menschen aufhören zu denken. Der Gerichtsvollzieher, der die Regeln ändert. Der Arzt, der 30 Namen streicht. Der Hamburger, der Möbel kauft. Keiner musste eine große Entscheidung treffen.
+Bonhoeffer schrieb seinen Abschnitt über die Dummheit in dieser Zeit, Ende 1942. Er sah Menschen, denen die Macht das eigene Urteil raubt. Aly widerspricht: „Die Leute waren nicht dumm.“ Er zeigt Vorteil, Mitwissen und Angst vor den Folgen des eigenen Handelns.
 
 ### → [[Rainer Mausfeld — Warum schweigen die Lämmer]]
 

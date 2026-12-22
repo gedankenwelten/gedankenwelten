@@ -52,6 +52,10 @@ Die Gedankenwelten (luc)
 >
 > Der Tisch von gestern steht noch da, nur nicht heute. Benjamin Andrae gibt der Vergangenheit ihr Sein zurück und muss dann erklären, was aus dem Leid wird, das wir vorbei wünschen.
 
+> **22.12.** — [[Denker/Josef Pieper — Glueck im Schauen|Josef Pieper — Glück im Schauen]]
+>
+> Der reiche Mann sagt: mein Garten. Sein Gärtner lächelt. Josef Pieper fragt 1975, was es heißt, etwas wirklich zu haben, und findet das Glück im Sehen dessen, was man liebt.
+
 > **18.12.** — [[Denker/Scott Stroud — Ambedkar, Dewey und die soziale Demokratie|Scott Stroud — Ambedkar, Dewey und die soziale Demokratie]]
 >
 > Ambedkar lernte bei John Dewey, dass Demokratie eine Gewohnheit ist. Daraus machte er eine Frage, die bis heute offen ist: Wie verändert man eine Gesellschaft, ohne die Gemeinschaft mit den Gegnern zu zerstören?

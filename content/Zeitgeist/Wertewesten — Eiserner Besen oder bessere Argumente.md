@@ -236,7 +236,7 @@ Nur der Paranoide überlebe, zitiert er den langjährigen Intel-Chef Andy Grove.
 
 ### → [[Dietrich Bonhoeffer — Theorie der Dummheit]]
 
-Der schärfste Einwand gegen Heinrichs Credo. Bonhoeffer beschreibt, dass gegen „Dummheit" — den manipulierten, ideologisch eingenommenen Verstand — Argumente machtlos sind: Fakten prallen ab, weil der Betroffene gar nicht mehr argumentativ erreichbar ist. Genau das ist die empirische Lücke in Heinrichs „die besseren Argumente setzen sich durch", und genau darauf zielt Reicher mit seinen „1000 Belegen". Wo Heinrich auf den Markt der Ideen vertraut, sagt Bonhoeffer: Bei Verführten greift kein Beleg mehr.
+Der Einwand gegen Heinrichs Zuversicht: „Gründe verfangen nicht“, schreibt Bonhoeffer über Menschen, die unter dem Eindruck einer Macht ihr Urteil abgegeben haben. Dem eisernen Besen hilft er damit auch nicht, denn mit Gewalt sei gegen die Dummheit ebenso wenig auszurichten.
 
 ### → [[Steinke und Marinic — Quo vadis Meinungsfreiheit]]
 

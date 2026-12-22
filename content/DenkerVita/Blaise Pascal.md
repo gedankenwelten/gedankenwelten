@@ -120,6 +120,10 @@ Pascals Analyse der Zerstreuung ist eine frühe Theorie der Verdrängung: Der Me
 ### → [[DenkerVita/Hartmut Rosa|Hartmut Rosa]]
 Rosas Beschleunigungs- und Resonanzkritik liest sich wie Pascals *divertissement* für die Spätmoderne: Die rastlose Steigerung ist die moderne Gestalt der Unfähigkeit, ruhig in einem Zimmer zu bleiben. Wo Pascal die Ruhelosigkeit theologisch deutet — Flucht vor Gott und Tod —, deutet Rosa sie soziologisch als Weltverlust. Die Diagnose ist erstaunlich alt, die Sehnsucht nach dem stillen Zimmer dieselbe.
 
+### → [[DenkerVita/Josef Pieper|Josef Pieper]]
+
+Was Pascal Zerstreuung nennt, beschreibt Pieper 1975 als Leere um das Nur-Praktische. Sein Gegenmittel ist das Schauen.
+
 ---
 
 ## Gedankenwelten-Notes

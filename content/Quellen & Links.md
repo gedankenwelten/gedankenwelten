@@ -3750,6 +3750,10 @@ tags:
 |---|---|
 | **Primärquelle** | *Widerstand und Ergebung — Briefe und Aufzeichnungen aus der Haft*, hrsg. von Eberhard Bethge (Chr. Kaiser Verlag, München 1951) |
 | **Abschnitt** | „Nach zehn Jahren: Rechenschaft an der Wende zum Jahr 1943" — vollständiger Text: [jochenteuffel.com/bonhoeffer-nach-zehn-jahren.pdf](https://jochenteuffel.com/wp-content/uploads/2018/06/bonhoeffer-nach-zehn-jahren.pdf) |
+| **Primärtext** | Dietrich Bonhoeffer: *Nachfolge* (1937), zur billigen Gnade — [als PDF](https://johanneskirche-hannover.de/2023/05/11/dietrich-bonhoeffer-nachfolge-zum-download-als-pdf/) |
+| **Auslegung** | Mitsuo Miyata mit Ilse Tödt zu *Nach zehn Jahren* — [Internationale Bonhoeffer-Gesellschaft (PDF)](https://www.dietrich-bonhoeffer.net/fileadmin/media/ibg/2023_08_31b_korr_Nach_zehn_Jahren_mmiyata.pdf) |
+| **Familie** | Renate Bethge: *Bonhoeffers Familie und ihre Bedeutung für seine Theologie* — [Gedenkstätte Deutscher Widerstand (PDF)](https://www.gdw-berlin.de/fileadmin/bilder/publikationen/beitraege/2003_Bethge.pdf) |
+| **Vergleich** | Robert Musil: *Über die Dummheit* (Wiener Rede, 1937) — [Projekt Gutenberg](https://projekt-gutenberg.org/authors/robert-musil/books/ueber-die-dummheit/) |
 | **Erklärvideo** | [Die Theorie der DUMMHEIT — MindMoneyFusion](https://www.youtube.com/watch?v=OrfrhK5IJRY) |
 | **Biografie-Dokumentation** | [Dietrich Bonhoeffer: A Story of Courage and Faith — The Incredible Journey](https://www.youtube.com/watch?v=bCqk-vG31wI) |
 | **Deutung: Wahrheit** | [Wolfgang Huber: Die Wahrheit sagen – Dietrich Bonhoeffer](https://www.youtube.com/watch?v=WIcmbOrWkvU) (Theologische Kurse Wien, 2024) |
@@ -3994,17 +3998,6 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Primärquelle** | *The Basic Laws of Human Stupidity* (Essay, 1976/1988) |
 | **Notiz** | [[Denker/Carlo Cipolla — Die fünf Gesetze der Dummheit]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Cipolla_Fuenf_Gesetze_der_Dummheit_Transkript.txt` |
-
----
-
-## Dietrich Bonhoeffer
-
-| | |
-|---|---|
-| **Beitrag / Video** | [Die Theorie der DUMMHEIT — Dietrich Bonhoeffer (MindMoneyFusion)](https://www.youtube.com/watch?v=OrfrhK5IJRY) |
-| **Primärquelle** | *Widerstand und Ergebung — Briefe und Aufzeichnungen aus der Haft* (1943–45) |
-| **Notiz** | [[Denker/Dietrich Bonhoeffer — Theorie der Dummheit]] |
-| **Transkript** | `Gedankenwelten/Transkripte/Bonhoeffer_Theorie_der_Dummheit_Transkript.txt` |
 
 ---
 
@@ -7107,3 +7100,12 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **DenkerVita** | [[DenkerVita/Mats Schoenauer]] |
 | **Primärquellen** | [Drucksache 21/1627](https://dserver.bundestag.de/btd/21/016/2101627.pdf) · [Presserat, Rügen-Übersicht](https://www.presserat.de/ruegen-presse-uebersicht.html) · [BKA, PKS 2025, IMK-Bericht](https://www.bka.de/SharedDocs/Downloads/DE/Publikationen/PolizeilicheKriminalstatistik/2025/FachlicheBroschueren/IMK-Bericht.pdf?__blob=publicationFile&v=9) |
 | **Transkript** | `Gedankenwelten/Transkripte/Topfvollgold_BILD_AfD_Transkript.txt` |
+
+## Josef Pieper — Glück im Schauen (Carl Friedrich von Siemens Stiftung, 1975)
+
+| | |
+|---|---|
+| **Vortrag / Video** | [Josef Pieper: „Glück im Schauen“ (Audioarchiv: 16. Juni 1975)](https://www.youtube.com/watch?v=GXF61MVYt2s) |
+| **Notiz** | [[Denker/Josef Pieper — Glueck im Schauen\|Josef Pieper — Glück im Schauen]] |
+| **DenkerVita** | [[DenkerVita/Josef Pieper]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Pieper_Glueck_im_Schauen_Transkript.txt` |

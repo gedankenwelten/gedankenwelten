@@ -311,7 +311,7 @@ Bleisch hält Bregman Arendts Banalität des Bösen entgegen, und er stimmt zu: 
 
 ### → [[Dietrich Bonhoeffer — Theorie der Dummheit]]
 
-Der theologische Spiegel zu Bregmans Konformismus-Befund: Bonhoeffers „Dummheit ist gefährlicher als Bosheit" verortet das Übel ebenfalls nicht in böser Natur, sondern in der sozialen Entmündigung des Urteils — und sein christliches Erbe trifft Bregmans Motiv vom heilsamen Selbstzweifel.
+Bregmans Welpe macht mit, weil er gemocht werden will; Bonhoeffers Mensch, weil ihn eine Macht überwältigt. Beide suchen den Grund nicht in einer bösen Natur.
 
 ### → [[Erich Fromm — Psychoanalyse des Faschismus]]
 
