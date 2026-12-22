@@ -103,6 +103,7 @@ Ein Widerspruch steckt im Potsdamer Gespräch selbst. Wo Kowalczuk Wahlverhalten
 - [[DenkerVita/Michael Hartmann|Michael Hartmann]] — Elitenrekrutierung nach dem Prinzip der Ähnlichkeit, beide mit Erfahrungen aus Berufungskommissionen.
 - [[DenkerVita/Herfried Münkler|Herfried Münkler]] — die Gegenposition: Münklers Erklärung über die DDR-Prägung ist das, was Oschmann Pathologisierung nennt.
 - [[DenkerVita/Ivan Krastev|Ivan Krastev]] — „Imitation als Demütigung“, die europäische Fassung des westlichen Blicks auf den Osten.
+- [[DenkerVita/Juergen Angelow|Jürgen Angelow]] — Der Historiker nennt den Wechsel der ostdeutschen Funktionseliten nach 1990 einen historischen Fehler; so unsere Lesart: die Vorgeschichte zu dem westdeutsch besetzten Diskurs, den Oschmann beschreibt.
 
 ## Gedankenwelten-Notes
 

@@ -7,6 +7,17 @@ tags:
 ---
 
 
+## Jürgen Angelow — Wie Bündnisse in den Krieg kippen (Jung & Naiv 867)
+
+| | |
+|---|---|
+| **Video** | [Historiker Jürgen Angelow über Ukrainekrieg, Erster Weltkrieg & Bündnisse](https://www.youtube.com/watch?v=3L-pLcPmsdc) (Jung & Naiv, 03.12.2026, 4:17 Std.) |
+| **Julikrise** | [Die deutschen Dokumente zum Kriegsausbruch, Band 2](https://archive.org/details/diedeutschendoku02germ) · [Albertini, The Origins of the War of 1914](https://archive.org/details/albertinitheoriginsofthewar1914) |
+| **Forschung** | [Mombauer 2015](https://doi.org/10.1017/s0008938915001144) · [Kenwick u. a. 2015](https://doi.org/10.1086/681958) · [Benson 2011](https://doi.org/10.1017/s0022381611000867) · [Cederman u. a. 2015](https://doi.org/10.1017/s0003055415000118) · [O'Loughlin u. a. 2024](https://doi.org/10.1080/14650045.2024.2401413) |
+| **Notiz** | [[Zeitgeist/Juergen Angelow — Wie Buendnisse in den Krieg kippen\|Jürgen Angelow — Wie Bündnisse in den Krieg kippen]] |
+| **DenkerVita** | [[DenkerVita/Juergen Angelow\|Jürgen Angelow]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Angelow_JungNaiv867_Transkript.txt` · `…_Sprecher.txt` |
+
 ## ARTE — Die Wächter des Regenwaldes (Guatemala)
 
 | | |

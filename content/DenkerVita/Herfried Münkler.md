@@ -136,6 +136,7 @@ Beide erzählten zum Jahrhundertjahr den Ersten Weltkrieg in einem großen Buch 
 
 - [[DenkerVita/Hanna Pfeifer|Hanna Pfeifer]] — Sie greift sein Wort von der postheroischen Gesellschaft auf und hört 2022 den Heroismus zurückkehren, wo er die Postheroik fortbestehen sieht.
 - [[DenkerVita/Nicole Deitelhoff|Nicole Deitelhoff]] — Im April 2022 nannte sie ihn als einen, bei dem eine vor allem auf Abschreckung zielende Politik anklinge, und hielt dagegen, dass Frieden auch Verflechtung und gemeinsame Institutionen brauche.
+- [[DenkerVita/Juergen Angelow|Jürgen Angelow]] — Hans Jessen legte ihm Münklers These vor, eine multipolare Welt sei krisenhafter; Angelow widersprach, ein Hegemon, der Ruhe schaffen könne, sei nirgends in Sicht.
 
 ---
 

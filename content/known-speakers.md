@@ -2045,3 +2045,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Marie Ange Ngo Bieng
 **Status:** ✓ Vollanalyse → [[DenkerVita/Marie Ange Ngo Bieng]]
+
+## Jürgen Angelow
+**Status:** ✓ Vollanalyse → [[DenkerVita/Juergen Angelow]]

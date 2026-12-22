@@ -282,4 +282,8 @@ Erklärung trifft Zeugnis. Die strukturelle Ableitung des Frauenraubs — Frauen
 
 Gegenstimme zur postheroischen Gesellschaft: Sobald die Opfer hoch sind, verlängern sie den Krieg, weil jeder Kompromiss die Toten zu verraten scheint (Leonhards „Paradoxie der Verlängerung“).
 
+### → [[Juergen Angelow — Wie Buendnisse in den Krieg kippen#Das halbe Frühstück|Jürgen Angelow — Wie Bündnisse in den Krieg kippen]]
+
+Münkler sucht den Juli 1914 in der Endzeitstimmung Wiens, der Historiker Jürgen Angelow bei schwachen Leuten auf wichtigen Posten. Dass der Krieg vermeidbar war, sagt Angelow ausdrücklich: „Das war ein ganz offenes Spiel.“
+
 

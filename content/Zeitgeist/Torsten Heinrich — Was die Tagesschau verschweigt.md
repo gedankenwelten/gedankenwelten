@@ -289,3 +289,7 @@ Beiderseitiges Medienschweigen-Thema: Staiy analysiert die Täter-Ethnie-Logik b
 ### → [[Xavier Abu Eid — Was vom Voelkerrecht uebrig ist]] · [[Dror Etkes — Die Landkarte der Besatzung]]
 
 Zwei Blicke von außen auf dieselbe deutsche Debatte, die Heinrich von innen seziert. Abu Eid nimmt die politische Praxis hinter dem Framing: Worte zu E1, denen zwei Tage später Ausschreibungen folgen, und ein Land, das Bio-Eier streng kennzeichnet und Siedlungsprodukte nicht. Etkes richtet den letzten Satz seines Gesprächs direkt an das deutsche Publikum.
+
+### → [[Juergen Angelow — Wie Buendnisse in den Krieg kippen#Wo die Vorsicht nachlässt|Jürgen Angelow — Wie Bündnisse in den Krieg kippen]]
+
+Auch der Historiker Jürgen Angelow fragt, was Washington täte, wenn Mexiko einem feindlichen Bündnis beiträte. Er schließt daraus auf die Grenzen der freien Bündniswahl, Heinrich hält gerade an ihr fest.

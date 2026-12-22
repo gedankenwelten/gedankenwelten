@@ -78,6 +78,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Sibylle Anderl|Sibylle Anderl]]** — Astrophysikerin, Philosophin und Wissenschaftsjournalistin (Co-Ressortleiterin Wissen der ZEIT, vorher Leiterin des Wissenschaftsressorts von FAZ/FAS); promoviert über Stoßwellen im interstellaren Medium, Wissenschaftsphilosophie der Astrophysik; *Bequeme neue Welt* (2026): Wer sich jede Mühe abnehmen lässt, verlernt Denken, Urteilskraft und den Umgang mit anderen Menschen
 
+**[[DenkerVita/Juergen Angelow|Jürgen Angelow]]** — Historiker (apl. Prof. Universität Potsdam); Deutscher Bund, Zweibund und der Weg in den Ersten Weltkrieg: wie Verteidigungsbündnisse offensiv werden; drängt im Ukrainekrieg auf Verhandlungen; *Kalkül und Prestige* (2000), *Der Weg in die Urkatastrophe* (2010)
+
 **[[DenkerVita/Hannah Arendt|Hannah Arendt]]** — Politische Denkerin (1906–1975), die sich selbst nie „Philosophin“ nennen wollte; Totalitarismus-Theorie, Banalität des Bösen, Natalität, Pluralität; *Elemente und Ursprünge totaler Herrschaft* (1951), *Vita activa* (1958), *Eichmann in Jerusalem* (1963) — Denken ohne Geländer
 
 **[[DenkerVita/Andreas Puettmann|Andreas Püttmann]]** — Politikwissenschaftler & katholischer Publizist (Bonn, ZdK), früher Allensbach und Konrad-Adenauer-Stiftung; das „C“ als Vorzeichen vor der Klammer statt als konservativer Flügel — Rechtspopulismus als Antithese zum Christentum, „Militanz der Mitte“, Verantwortungsethik vor Gesinnungsethik

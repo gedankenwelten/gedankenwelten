@@ -88,6 +88,7 @@ Jessen hat einen sozialdemokratischen Hintergrund: Jusos und AStA-Vorsitz als St
 - [[Eva von Redecker — Über den neuen Faschismus (Jung & Naiv 811)]] *(Publikumsfragen)*
 - [[Leonhard Horowski — Adel, Klassen und Gesellschaft]] *(Publikumsfragen)*
 - [[Steffen Mau — Spaltung der Gesellschaft]] *(Publikumsfragen)*
+- [[Juergen Angelow — Wie Buendnisse in den Krieg kippen|Jürgen Angelow — Wie Bündnisse in den Krieg kippen]] *(Publikumsfragen, Folge 867: Julikrise, Versailles, Ukraine; der Wortlaut von Scholz' „nicht gewinnen“)*
 
 ---
 

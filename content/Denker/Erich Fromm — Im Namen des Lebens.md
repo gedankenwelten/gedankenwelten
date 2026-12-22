@@ -224,6 +224,10 @@ Amlinger und Nachtwey führen Fromms psychoanalytische Faschismusdiagnose ins He
 
 Die Gegenthese zu Fromms „Destruktivität ist kein Trieb“: Bei Mausfeld wurden Kreativität und Aggression in derselben evolutionären Befreiung von der Instinktbindung freigesetzt. Fromm sucht die Grausamkeit im verfehlten Leben, Mausfeld in der Ausstattung der Gattung.
 
+### → [[Juergen Angelow — Wie Buendnisse in den Krieg kippen#Das halbe Frühstück|Jürgen Angelow — Wie Bündnisse in den Krieg kippen]]
+
+Fromm fragt, warum Millionen vier Jahre lang weitermachten. Angelow erzählt, wie die Wenigen, die es hätten verhindern können, aneinander vorbeiredeten. Zusammen gelesen, so unsere Brücke, ergeben sie zwei Hälften einer Frage nach 1914.
+
 ---
 
 ## Weiterdenken

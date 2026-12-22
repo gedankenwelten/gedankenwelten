@@ -367,6 +367,10 @@ Selenskyj nennt den russischen Diesel für die US-Preise bedeutungslos und die b
 
 Bartlett vermutet, Trump sorge sich vor den Zwischenwahlen mehr um die Energiepreise als um die Ukraine. Die Spur zeigt, wie die Wahl ausging: Benzin kostete am Wahltag so viel wie an keinem Wahltag zuvor, die Republikaner verloren beide Kammern, und Trump nannte selbst den Iran-Krieg und die Energiepreise als Grund.
 
+### → [[Juergen Angelow — Wie Buendnisse in den Krieg kippen#Wo die Vorsicht nachlässt|Jürgen Angelow — Wie Bündnisse in den Krieg kippen]]
+
+Selenskyj glaubte nicht an den großen Angriff, der Historiker Jürgen Angelow auch nicht: „So verrückt kann er doch gar nicht sein.“ Zur Ukraine selbst urteilt Angelow anders als er, er rechnet mit Gebietsverlusten und drängt auf Verhandlungen.
+
 ---
 
 ## Weiterdenken

@@ -22,6 +22,30 @@ Die Gedankenwelten (luc)
 
 *Alles fließt — auch eine Gedankenwelt. Hier sammelt sich, was zuletzt entstanden ist.*
 
+### Zeitgeist
+
+> **22.12.** — [[Zeitgeist/Juergen Angelow — Wie Buendnisse in den Krieg kippen|Jürgen Angelow — Wie Bündnisse in den Krieg kippen]]
+>
+> Vor 1914 waren alle großen Bündnisse zur Verteidigung gedacht. Der Historiker Jürgen Angelow erzählt, wie daraus ein Krieg wurde, und verliert auf dem Weg zur Ukraine einen Teil seiner Vorsicht.
+
+> **21.12.** — [[Zeitgeist/Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen|Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen?]]
+>
+> Groß gedruckt wird die Angst, klein der Rückgang: Mats Schönauer legt ein Jahr BILD-Titelseiten neben den ersten Wahlsieg der AfD in einem Land. Messen lässt sich die Wirkung nicht, die Rügen kosten nichts.
+
+> **21.12.** — [[Zeitgeist/Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft|Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft]]
+>
+> Wer Verrohung nur am Täter erklärt, schützt die Strukturen, die sie hervorbringen. Heitmeyer fragt, was Markt, Vereinzelung, Netz und Krisen aus uns machen.
+
+> **21.12.** — [[Zeitgeist/Michael Roth — Verharmlosen Linke Islamismus|Michael Roth — Verharmlosen Linke Islamismus?]]
+>
+> Ein schwuler Christ und Sozialdemokrat fragt seine eigene Familie, warum sie beim Islamismus leiser wird. Seine Antwort: ein alter Denkfehler in neuem Gewand. Was davon trägt, und wo er selbst vereinfacht.
+
+> **21.12.** — [[Zeitgeist/Gregor Gysi — Wie kaputt ist die Politik|Gregor Gysi — Wie kaputt ist die Politik?]]
+>
+> Ein Satz fehlt Gregor Gysi in der Politik: Ich habe es inzwischen eingesehen. Über Wahrheit und Mehrheit, einen anderen Stimmzettel und einen Osten, für dessen Leben sich, so Gysi, 1990 niemand interessierte.
+
+> → *14 weitere in* [[Zeitgeist]]
+
 ### Kultur
 
 > **22.12.** — [[Kultur/ARTE — Die Waechter des Regenwaldes|ARTE — Die Wächter des Regenwaldes]]
@@ -42,6 +66,10 @@ Die Gedankenwelten (luc)
 >
 > Wer glaubt, es reiche nicht für alle, greift zu. Am Bodensee einigten sich Fischer jedes Jahr neu, beim Ozon die ganze Welt. Offene Fragen dazu, wie man teilt, was nicht mehr wächst.
 
+> **22.12.** — [[Panorama/Wie umgehen mit Russland|Wie umgehen mit Russland?]]
+>
+> Ein Nachbar, der in fünfzig Jahren noch da ist, und ein Krieg, der jetzt geführt wird. Fünf offene Fragen zum Umgang mit Russland — und die Stimmen, die sich an ihnen reiben.
+
 > **22.12.** — [[Panorama/Lohnt sich gute Politik an der Urne|Lohnt sich gute Politik an der Urne?]]
 >
 > Spanien wuchs, der Mindestlohn stieg um mehr als 60 Prozent, und die Regierung fiel. Offene Fragen dazu, wann Wähler eine Bilanz belohnen, und warum so oft nicht.
@@ -54,11 +82,7 @@ Die Gedankenwelten (luc)
 >
 > Alle Parteien sagen Falsches, aber nicht alle gleich oft und nicht zum selben Zweck. Fünf offene Fragen dazu, was gemessen ist, was gewollt ist, wer die Prüfer prüft und ob es hilft, das Falsche zu widerlegen.
 
-> **21.12.** — [[Panorama/Wie handelt eine Demokratie|Wie handelt eine Demokratie?]]
->
-> Vom Willen zur Tat: Woran bleibt eine Demokratie hängen, wer berät und wer entscheidet, muss sie langsam sein, was kostet ein gebrochenes Versprechen, wer bewacht die Handelnden, und mit wem fängt sie nach einer Diktatur neu an? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
-
-> → *15 weitere in* [[Panorama]]
+> → *16 weitere in* [[Panorama]]
 
 ### Spuren
 
@@ -83,30 +107,6 @@ Die Gedankenwelten (luc)
 > Der Vollzug eskaliert, während die Kameras weiterziehen — richterliche Bremsen dämpfen das Tempo, aber nicht die Richtung. Unsichtbarkeit als Bedingung, nicht als Begleiterscheinung.
 
 > → *5 weitere in* [[Spuren]]
-
-### Zeitgeist
-
-> **21.12.** — [[Zeitgeist/Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen|Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen?]]
->
-> Groß gedruckt wird die Angst, klein der Rückgang: Mats Schönauer legt ein Jahr BILD-Titelseiten neben den ersten Wahlsieg der AfD in einem Land. Messen lässt sich die Wirkung nicht, die Rügen kosten nichts.
-
-> **21.12.** — [[Zeitgeist/Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft|Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft]]
->
-> Wer Verrohung nur am Täter erklärt, schützt die Strukturen, die sie hervorbringen. Heitmeyer fragt, was Markt, Vereinzelung, Netz und Krisen aus uns machen.
-
-> **21.12.** — [[Zeitgeist/Michael Roth — Verharmlosen Linke Islamismus|Michael Roth — Verharmlosen Linke Islamismus?]]
->
-> Ein schwuler Christ und Sozialdemokrat fragt seine eigene Familie, warum sie beim Islamismus leiser wird. Seine Antwort: ein alter Denkfehler in neuem Gewand. Was davon trägt, und wo er selbst vereinfacht.
-
-> **21.12.** — [[Zeitgeist/Gregor Gysi — Wie kaputt ist die Politik|Gregor Gysi — Wie kaputt ist die Politik?]]
->
-> Ein Satz fehlt Gregor Gysi in der Politik: Ich habe es inzwischen eingesehen. Über Wahrheit und Mehrheit, einen anderen Stimmzettel und einen Osten, für dessen Leben sich, so Gysi, 1990 niemand interessierte.
-
-> **20.12.** — [[Zeitgeist/Michael Sterner — Wie aus 20 Milliarden drei wurden|Michael Sterner — Wie aus 20 Milliarden drei wurden]]
->
-> Ob ein Gesetz 20 oder 3 Milliarden kostet, hängt an einer Wette auf den Strompreis und daran, ob man den Nutzen mitzählt. Michael Sterner rechnet nach, und das Parlament setzt sich gegen die Ministerin durch.
-
-> → *13 weitere in* [[Zeitgeist]]
 
 ### Geistesblitz
 

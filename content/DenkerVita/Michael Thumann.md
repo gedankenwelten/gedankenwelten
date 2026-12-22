@@ -68,6 +68,7 @@ Wir ordnen Thumann als entschiedenen Kritiker des Putin-Regimes ein, und ebenso 
 - [[DenkerVita/Irina Scherbakowa|Irina Scherbakowa]] — Thumann setzt die Wende auf 2012. Scherbakowa sieht den Konsens der Perestroika schon Mitte der Neunziger zerfallen und die Karrieren des Ukrainekriegs in Tschetschenien beginnen, von wo Thumann 1996 selbst berichtete. Ihr Bild der Chimäre passt zu seinem „Gelegenheitsnationalisten“, den Boden legt sie tiefer, in einen nie aufgearbeiteten Terror.
 - [[DenkerVita/Katrin Eigendorf|Katrin Eigendorf]] — Beide Jahrgang 1962, beide in den Neunzigern als Korrespondenten in Moskau und Tschetschenien, beide erklären Putins Außenpolitik aus seiner Innenlage. Im Ausblick gehen sie auseinander: Eigendorf nennt Russland ein „Auslaufmodell“, Thumann sieht eine Regionalmacht mit Atomraketen und Europa vor „zwei schweren Jahren“.
 - [[DenkerVita/Joerg Baberowski|Jörg Baberowski]] — Zwei Russlandkenner, die ihrer eigenen Deutung verschieden viel zutrauen. Thumann legt sich auf ein Motiv fest, Baberowski sagt seit 2022, man wisse nicht, wer den Angriff entschieden hat. Brandts Ostpolitik hält Baberowski „immer für genial“, Thumann sieht ihren Kern, Wandel durch Handel, nur gegenüber einer saturierten Sowjetunion als tragfähig.
+- [[DenkerVita/Juergen Angelow|Jürgen Angelow]] — Der Historiker sieht in der amerikanischen Aufrüstung der Ukraine den Auslöser des Angriffs, Thumann sucht ihn in Russland selbst.
 
 ## Gedankenwelten-Notes
 

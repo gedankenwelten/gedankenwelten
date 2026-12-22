@@ -603,6 +603,10 @@ liegt nah am Sicherheitsdilemma, geht aber weiter, weil er die Staaten selbst in
 
 Weil beschrieb 1939/40 an der *Ilias*, was die Forschung heute moralische Verletzung nennt: Die Gewalt versteinert auch den, der sie ausübt. Die Gewaltforscherin Hanna Pfeifer fordert dazu, das Entscheiden über Krieg enger an das Erleben auf dem Schlachtfeld zu binden.
 
+### → [[Juergen Angelow — Wie Buendnisse in den Krieg kippen#Panzer von gestern|Jürgen Angelow — Wie Bündnisse in den Krieg kippen]]
+
+Der Historiker Jürgen Angelow hält das militärische Argument für die Wehrpflicht für schwach, gebraucht würden eher Leute am Joystick. Pazifist ist er keiner, darin trifft er sich mit Nymoen; anders als dieser hält er für nötig, dass Deutschland sich verteidigen kann.
+
 ---
 
 ## Weiterdenken

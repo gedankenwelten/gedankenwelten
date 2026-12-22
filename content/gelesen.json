@@ -164,6 +164,11 @@
    "aufrufe": 9
   },
   {
+   "pfad": "/DenkerVita/Felix-Benneckenstein",
+   "leser": 6,
+   "aufrufe": 7
+  },
+  {
    "pfad": "/DenkerVita/Hans-Jessen",
    "leser": 6,
    "aufrufe": 7
@@ -215,11 +220,6 @@
   },
   {
    "pfad": "/Denker/Edgar-Morin-Das-komplexe-Denken",
-   "leser": 5,
-   "aufrufe": 6
-  },
-  {
-   "pfad": "/DenkerVita/Felix-Benneckenstein",
    "leser": 5,
    "aufrufe": 6
   },
@@ -394,6 +394,11 @@
      "aufrufe": 6
     },
     {
+     "pfad": "/DenkerVita/Felix-Benneckenstein",
+     "leser": 4,
+     "aufrufe": 4
+    },
+    {
      "pfad": "/DenkerVita/Martin-Oetting",
      "leser": 4,
      "aufrufe": 4
@@ -430,11 +435,6 @@
     },
     {
      "pfad": "/DenkerVita/Christian-Bauckhage",
-     "leser": 3,
-     "aufrufe": 3
-    },
-    {
-     "pfad": "/DenkerVita/Felix-Benneckenstein",
      "leser": 3,
      "aufrufe": 3
     },
@@ -774,6 +774,11 @@
      "aufrufe": 9
     },
     {
+     "pfad": "/DenkerVita/Felix-Benneckenstein",
+     "leser": 6,
+     "aufrufe": 7
+    },
+    {
      "pfad": "/DenkerVita/Hans-Jessen",
      "leser": 6,
      "aufrufe": 7
@@ -825,11 +830,6 @@
     },
     {
      "pfad": "/Denker/Edgar-Morin-Das-komplexe-Denken",
-     "leser": 5,
-     "aufrufe": 6
-    },
-    {
-     "pfad": "/DenkerVita/Felix-Benneckenstein",
      "leser": 5,
      "aufrufe": 6
     },

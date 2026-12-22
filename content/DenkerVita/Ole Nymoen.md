@@ -93,6 +93,7 @@ Mitzudenken ist der Einwand, den er in derselben Reportage im Hörsaalgebäude z
 - **[[DenkerVita/Ruben Mawick|Ruben Mawick]]** — Seine Beobachtung, dass nur fliehen kann, wer Geld hat, ist der härteste Einwand gegen Nymoens „ich würde zu fliehen versuchen“.
 - **[[DenkerVita/Bernd Tiggemann|Bernd Tiggemann]]** — Der Christ, der sich auf das Tötungsverbot beruft und trotzdem als Seelsorger in die Armee geht, statt mit dem Staat zu brechen.
 - **[[DenkerVita/Hagen Vockerodt|Hagen Vockerodt]]** — Der Gegenpol aus Erfahrung: Er hat getötet, trägt die Kosten, über die Nymoen spricht, und hält eine Armee trotzdem für nötig.
+- **[[DenkerVita/Juergen Angelow|Jürgen Angelow]]** — Auch der Historiker fragt, ob hinter der Wehrpflicht mehr steckt als Militärisches, hält Verteidigung aber für nötig.
 
 ---
 

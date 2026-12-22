@@ -420,6 +420,10 @@ Drei Runden in wenigen Wochen, dann der Angriff: Der Historiker Cyrus Schayegh u
 
 Der Wiener Kongress aus der Sicht eines kleinen Landes: Die Schweizer Frage war nach Jorio eine der vier großen Fragen, und die Neutralität wurde als „im Interesse Europas“ in das Gleichgewicht eingeschrieben, das die Aristokraten in Wien wollten; den Text der Anerkennung entwarf 1815 der Genfer Pictet de Rochemont.
 
+### → [[Juergen Angelow — Wie Buendnisse in den Krieg kippen#Großmacht auf Bewährung|Jürgen Angelow — Wie Bündnisse in den Krieg kippen]]
+
+Auch Angelow hält den Umgang mit Frankreich 1815 für klüger als Versailles. Für die Ukraine leiht er sich ein Bild von Alexander Kluge, den Frieden in der „Mitte der Schmerzlinie“, und rechnet mit Gebietsverlusten. Leonhards fauler Friede ist, so unsere Lesart, die Frage, die man daran stellen muss.
+
 ---
 
 ## Weiterdenken

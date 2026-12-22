@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*433 Notes — automatisch generiert · nach Thema sortiert*
+*434 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -361,6 +361,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Ines Schwerdtner — Energiepreiskrise und das Versagen der Bundesregierung|Ines Schwerdtner — Energiepreiskrise und das Versagen der Bundesregierung]] — Für Ines Schwerdtner behandelt die Regierung die Energiepreiskrise wie ein technisches Problem. Die Linken-Chefin setzt dagegen Krisengeld, Übergewinnsteuer und die Frage, wem die Energie gehört.
 - [[Zeitgeist/Jihan Alomar — Gefangen vom Islamischen Staat|Jihan Alomar — Gefangen vom Islamischen Staat]] — Sie war zehn, als der Gedenktag noch ein Sonntag war. Zehn Monate IS-Gefangenschaft, ein vermisster Vater, und die Entscheidung, in Klassenzimmer zu gehen.
 - [[Zeitgeist/Joern Leonhard — Wie man Kriege beendet|Jörn Leonhard — Wie man Kriege beendet]] — Ein Krieg hat ein Anfangsdatum, ein Ende hat er selten. Der Historiker Jörn Leonhard zeigt in zehn Thesen, warum der Frieden mit der Unterschrift erst beginnt und die Gewalt gerade dann steigt, wenn verhandelt wird.
+- [[Zeitgeist/Juergen Angelow — Wie Buendnisse in den Krieg kippen|Jürgen Angelow — Wie Bündnisse in den Krieg kippen]] — Vor 1914 waren alle großen Bündnisse zur Verteidigung gedacht. Der Historiker Jürgen Angelow erzählt, wie daraus ein Krieg wurde, und verliert auf dem Weg zur Ukraine einen Teil seiner Vorsicht.
 - [[Zeitgeist/Konstantin Flemig — Deutschland als Ruestungs-Grossmacht|Konstantin Flemig — Deutschland als Rüstungs-Großmacht]] — Deutschland kann laut Rheinmetall-Chef mehr Munition herstellen als die USA. Konstantin Flemig über den Aufstieg der Rüstung vom Schmuddelkind zur Jobmaschine und die Überkapazitäten danach.
 - [[Zeitgeist/Konstantin Flemig — Russlands Katastrophen-Monat|Konstantin Flemig — Russlands Katastrophen-Monat]] — Drohnen über Moskau und St. Petersburg, abgeschnürte Krim, rationiertes Benzin: wie der Mythos der russischen Unbesiegbarkeit in einem einzigen Monat zerfällt.
 - [[Zeitgeist/Konstantin Flemig — Ukraine Gebietsgewinne 2026|Konstantin Flemig — Ukraine Gebietsgewinne 2026]] — Im Februar 2026 gewinnt die Ukraine erstmals seit zwei Jahren netto Gelände. Konstantin Flemig erklärt, wie Drohnen Russlands Übermacht an Soldaten ausgleichen und Ölangriffe Moskau schwächen.

@@ -382,6 +382,10 @@ Röller nennt den Atom-Satz von Shenzhen „nichts wert“, weil kein politische
 
 Thumanns Schere aus Schweizer Sicht: Der frühere Armeechef Thomas Süssli erzählt in Zürich, Russland habe aufgerüstet, während Europa abrüstete, und Maja Riniker, damals Nationalrätin, stellt die finnische Küstenwache, „sie beschützen Europa“, neben die Hellebarden der Morgarten-Gedenkfeier.
 
+### → [[Juergen Angelow — Wie Buendnisse in den Krieg kippen#Wo die Vorsicht nachlässt|Jürgen Angelow — Wie Bündnisse in den Krieg kippen]]
+
+Die Julikrise, die Thumann als andere Konstellation beiseitelegt, erzählt der Historiker Jürgen Angelow von den Beteiligten her. Für die Ukraine vertritt er die Gegenthese: Ohne die amerikanische Aufrüstung hätte Putin nicht angegriffen. Unser Faktencheck dort nennt das nicht entscheidbar.
+
 ---
 
 ## Weiterdenken

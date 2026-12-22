@@ -116,6 +116,7 @@ Prägend wurde sein Jahr als Doktorand im zerfallenden Russland 1991/92: leere G
 - **[[DenkerVita/Irina Scherbakowa|Irina Scherbakowa]]** — Memorial-Historikerin, die Stalins Rückkehr als Symbol des starken Staates ebenso liest, Putins Aufstieg aber aus dem nie aufgearbeiteten Terror erklärt statt aus der Erfahrung der Schocktherapie.
 
 - [[DenkerVita/Michael Thumann|Michael Thumann]] — Wo Baberowski vor der Gewissheit über Putins Motive warnt, legt sich der Moskau-Korrespondent fest: Furcht um die Macht im eigenen Land; Wandel durch Handel habe nur mit der saturierten Sowjetunion getragen.
+- [[DenkerVita/Juergen Angelow|Jürgen Angelow]] — Auch er hat den Angriff von 2022 nicht erwartet; beim Wort Kriegstüchtigkeit, das Baberowski bedenklich findet, hört er nur Verteidigungsfähigkeit.
 
 ---
 

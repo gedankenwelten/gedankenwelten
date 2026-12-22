@@ -302,6 +302,10 @@ Ein Fall fürs Stimmenspektrum: Bei BSW und AfD handeln an einem ganzen Abend ü
 
 Ein früher Fall in beide Richtungen: Am Wiener Kongress entschieden die Großmächte über die Schweiz und gewährten ihre Neutralität, als sie auch ihnen nützte; den Text der Anerkennung vom November 1815 aber entwarf ein Genfer.
 
+### → [[Juergen Angelow — Wie Buendnisse in den Krieg kippen#Drei Tische, und niemand wusste, an welchem man saß|Jürgen Angelow — Wie Bündnisse in den Krieg kippen]]
+
+Der Historiker Jürgen Angelow erzählt den Juli 1914 als Krise, in der niemand wusste, auf welcher Ebene verhandelt wird, und in der man über Serbien sprach statt mit ihm.
+
 ---
 
 ## Weiterdenken

@@ -140,6 +140,10 @@ Der Jurist und der Historiker sehen denselben Weg vom „Mantel des Schweigens�
 
 Der Militärökonom misst Kriege an Nachschub und Abnutzung und sagte 2023 ein Datum voraus, an dem Russland militärisch verloren haben werde. Leonhards These, dass die Einsicht den Ressourcen nicht folgt, erklärt, warum die Logik weiterlebt, obwohl das Datum nicht hielt. Beim faulen Frieden stehen beide nah beieinander, beim Reden mit dem Angreifer nicht.
 
+### → [[DenkerVita/Juergen Angelow|Jürgen Angelow]]
+
+Beide erforschen den Ersten Weltkrieg. Angelow drängt für die Ukraine auf baldige Verhandlungen, Leonhard warnt vor einseitigen Zugeständnissen.
+
 ---
 
 ## Gedankenwelten-Notes
