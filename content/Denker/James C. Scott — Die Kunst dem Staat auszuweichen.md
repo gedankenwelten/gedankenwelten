@@ -131,7 +131,7 @@ Selbst der Streit hilft beim Entkommen. Wo zwei Gruppen sich nicht einigen, trä
 
 Das zweite Beispiel liegt zwischen Euphrat und Tigris, im Schilf der Marsch-Araber. Mehr als tausend Jahre lang habe dort untertauchen können, wer eines Verbrechens wegen gesucht wurde, einen Machtkampf verloren hatte oder dessen Aufstand gescheitert war ([▶ 39:53](https://www.youtube.com/watch?v=vb8qQcShWUk&t=2393)). Er zeigt die Halle eines Scheichs, ganz aus Schilf gebaut. Jedes Jahr legt man eine neue Schicht auf den Boden, weil die unterste fault. Saddam Hussein ließ die Marschen trockenlegen, und die meisten ihrer Bewohner seien heute Bettler in Bagdad und Basra ([▶ 40:59](https://www.youtube.com/watch?v=vb8qQcShWUk&t=2459)) *(seit 2003 steht ein Teil wieder unter Wasser, manche sind zurück → [[#Faktencheck|Faktencheck]])*.
 
-Ein drittes Bild streift er nur noch, die Pripjat-Sümpfe, für die es Pläne einer Besiedlung mit „Ariern“ gab ([▶ 41:05](https://www.youtube.com/watch?v=vb8qQcShWUk&t=2465)). Drei Sümpfe, und zwei davon sollten verschwinden. Was sich nicht verwalten lässt, lässt sich immer noch entwässern, das ist unser Schluss daraus.
+Ein drittes Bild streift er nur noch, die Pripjat-Sümpfe, für die es Pläne einer Besiedlung mit „Ariern“ gab ([▶ 41:05](https://www.youtube.com/watch?v=vb8qQcShWUk&t=2465)). Was sich nicht verwalten lässt, lässt sich immer noch entwässern, so lesen wir die letzten beiden Bilder.
 
 ### Schutzgeld
 
