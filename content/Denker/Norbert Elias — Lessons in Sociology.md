@@ -326,6 +326,10 @@ Die stärkste Gegenstimme zum Fernseher im Film. Wo Elias zeigt, wie der Staat d
 
 Das Problem, das Elias 1975 ungelöst nennt, stand schon 1916 bei Bertrand Russell: Gewinnen die Unterdrückten die Freiheit, werden sie so unterdrückend wie ihre früheren Herren. Der indische Jurist B. R. Ambedkar antwortete 1918, aus Sorge, seine Leser könnten daraus schließen, man tue am besten nichts. Mit John Dewey unterschied er Kraft als Energie von Kraft als Gewalt. So stehen zwei Fragen nebeneinander, und die Verbindung ist unsere: Elias fragt, wer nach dem Sieg die Monopole hält, Ambedkar, mit welchen Mitteln man siegt.
 
+### → [[Denker/James C. Scott — Die Kunst dem Staat auszuweichen#Schutzgeld|James C. Scott — Die Kunst, dem Staat auszuweichen]]
+
+Das Gewaltmonopol von der anderen Seite: Der Politikwissenschaftler James C. Scott vergleicht den frühen Staat mit einer Schutzgelderpressung und erzählt von denen, die ihm davonliefen. Dem Gedanken, solche Völker stünden auf einer früheren Stufe, widerspricht er. Elias sei wichtig für ihn gewesen, sagte er später, er habe nur nie viel daraus gemacht.
+
 ---
 
 ## Weiterdenken

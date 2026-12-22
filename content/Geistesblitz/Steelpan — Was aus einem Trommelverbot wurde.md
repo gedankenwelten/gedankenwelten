@@ -317,6 +317,10 @@ Die unbequemste Brücke, weil sie den Widerstand selbst prüft: Der Pan Yard war
 
 Sarrs *Hysterese* — ein System kehrt nicht in den Ausgangszustand zurück, wenn die verformende Kraft verschwindet — beschreibt das jamette-Stigma genau. Der Streit liegt bei der Quelle: Sarr will Schöpfung aus eigenen Beständen statt Nachahmung, doch die Pan entstand aus dem Blech des Gegners. Vom Objekt zum Subjekt wurde man hier durch Umwidmung des Fremden — eine dritte Möglichkeit, die *Afrotopia* nicht vorsieht.
 
+### → [[Denker/James C. Scott — Die Kunst dem Staat auszuweichen#Nasse Zufluchten|James C. Scott — Die Kunst, dem Staat auszuweichen]]
+
+Meeks' Bild von der Maroon-Gemeinschaft führt zu dem Politikwissenschaftler James C. Scott, der die Geschichte der Entlaufenen weltweit erzählt, von den Bergen Südostasiens bis zum Great Dismal Swamp, in dem geflohene Versklavte über Generationen lebten.
+
 ---
 
 ## Weiterdenken

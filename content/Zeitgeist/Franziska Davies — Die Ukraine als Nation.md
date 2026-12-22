@@ -231,6 +231,10 @@ Scherbakowa beschreibt, wie Putins Geschichtspolitik mit einer „russischen Wel
 
 Was im 19. Jahrhundert eine Sprache traf, trifft nach dem Yale-Bericht seit 2022 Kinder: Russifizierung, „um die ukrainische Identität zu beseitigen“. Die Linie vom Walujew-Zirkular zu den Lagern ziehen wir, nicht Davies.
 
+### → [[Denker/James C. Scott — Die Kunst dem Staat auszuweichen#Lebende Vorfahren|James C. Scott — Die Kunst, dem Staat auszuweichen]]
+
+Für den Politikwissenschaftler James C. Scott sind die Kosaken das Muster dafür, wie aus Entlaufenen mit der Zeit ein Volk wird. Er spricht pauschal von russischen Leibeigenen; Davies' Kosaken am Dnipro standen zunächst dem polnischen König gegenüber.
+
 ---
 
 ## Weiterdenken

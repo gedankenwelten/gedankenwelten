@@ -2093,3 +2093,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Irakli Khvedaguridze
 **Status:** ✓ Vollanalyse — [[DenkerVita/Irakli Khvedaguridze]]
+
+## James C. Scott
+**Status:** ✓ Vollanalyse — [[DenkerVita/James C. Scott]]

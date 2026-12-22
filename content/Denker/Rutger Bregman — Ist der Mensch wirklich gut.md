@@ -373,6 +373,10 @@ Gegen Bregmans „nützlichen christlichen Rest“ setzt der Zen-Lehrer Henry Sh
 
 Van Reybrouck erzählt, wie geloste Bürger in Straßburg Europaabgeordnete beschämten, die in ihre Machtspiele zurückfielen. Das ist Bregmans altes Mittel gegen die an der Spitze, in einem Sitzungssaal von 2021, so unsere Brücke.
 
+### → [[Denker/James C. Scott — Die Kunst dem Staat auszuweichen#Wer trägt den Laden?|James C. Scott — Die Kunst, dem Staat auszuweichen]]
+
+Der Politikwissenschaftler James C. Scott liefert, so unsere Verbindung, einen Grund für Bregmans Vertrauen in die Selbstorganisation: Arbeit gelinge nur, weil Menschen sich außerhalb der Regeln verständigen. Abschaffen wollte auch er den Staat nicht, nur zähmen.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

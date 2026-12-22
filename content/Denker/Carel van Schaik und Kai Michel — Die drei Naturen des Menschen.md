@@ -301,6 +301,10 @@ Derselbe Ausgangspunkt, ein Geist, „evolviert für kleine soziale Verbände“
 
 Bauer Kunze, der eine Kuh zu viel auf die Weide stellt, ist in Oettings Gegenbild zu Hardin ein Nachfahre des Mbuti-Jägers Cephu: Die Gruppe hält ihn klein.
 
+### → [[Denker/James C. Scott — Die Kunst dem Staat auszuweichen#Lebende Vorfahren|James C. Scott — Die Kunst, dem Staat auszuweichen]]
+
+Eine Rückfrage an die ethnografischen Belege: Der Politikwissenschaftler James C. Scott beruft sich auf Pierre Clastres, nach dem einige jagende Völker Südamerikas frühere Bauern waren, die vor Zwangsarbeit und Krankheiten auswichen. Dann zeigte ein Teil der Berichte Geflohene statt Urzeit; die Gegenüberstellung ist unsere.
+
 ---
 
 ## Weiterdenken

@@ -486,6 +486,10 @@ Was Deweys Student Ambedkar aus dem Begriff der Gewohnheit machte: Kaste als Gei
 
 Im Publikumsteil hält Hampe beides fest: Kants Aufforderung gelte noch, und über seine rassistischen Äußerungen sei er leider nicht hinausgewachsen. Die Note liest den Aufsatz am Wortlaut und fragt, wen Kant mitmeint.
 
+### → [[Denker/James C. Scott — Die Kunst dem Staat auszuweichen#Ihr eigenes Grab|James C. Scott — Die Kunst, dem Staat auszuweichen]]
+
+Hampes Frontier, der Raum ohne Staat auf Kosten der Indigenen, hat bei dem Politikwissenschaftler James C. Scott ältere Verwandte, so unsere Lesart. Auch die Freien an den Rändern der alten Reiche lebten zum Teil davon, dass sie andere verkauften.
+
 ---
 
 ## Weiterdenken

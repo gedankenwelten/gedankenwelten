@@ -331,6 +331,10 @@ Zachariah greift Regierungen an, die sich dekolonial nennen. Rivera Cusicanquis 
 
 Anke Graneß sucht die Form, in der eine Philosophiegeschichte mündliche, autorlose Traditionen aufnehmen kann, und nimmt selbst den Vorwurf vorweg, sie in einen europäischen Rahmen zu zwingen; mit Rivera Cusicanquis symbolischem Mehrwert gelesen, wird dieser Vorwurf schärfer (unsere Einordnung).
 
+### → [[Denker/James C. Scott — Die Kunst dem Staat auszuweichen#Das Feld, das davonläuft|James C. Scott — Die Kunst, dem Staat auszuweichen]]
+
+Eine andere Form der Autonomie gegenüber dem Staat: Der Politikwissenschaftler James C. Scott beschreibt Bergvölker Südostasiens, die dem Steuereintreiber mit wandernden Feldern auswichen. Bei Rivera Cusicanqui kämpfen die Gemeinschaften gegen die Abgaben; der Vergleich ist unserer.
+
 ---
 
 ## Weiterdenken

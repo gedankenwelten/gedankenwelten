@@ -272,6 +272,10 @@ Das wachsende Panorama zur Großzügigkeit führt diese Note als Stimme unter �
 
 Der Ökonom Johannes Euler hält das Gemeinsame jenseits von Markt und Staat für alltäglich und wirklich, im Gemeinschaftsgarten wie bei den Wasserkomitees in Bolivien, Hierarchien eingeräumt. Neben Karatanis vierte Tauschform gestellt (unsere Gegenüberstellung), fragt sich, ob das Kleine schon das Ganze ist.
 
+### → [[Denker/James C. Scott — Die Kunst dem Staat auszuweichen#Schutzgeld|James C. Scott — Die Kunst, dem Staat auszuweichen]]
+
+Auch der Politikwissenschaftler James C. Scott lässt den frühen Staat nahe bei der Plünderung beginnen und nennt ihn einer Schutzgelderpressung sehr ähnlich. Karatanis Umverteilung kommt bei ihm nicht vor, und so stellt sich mit ihm die Frage, ab wann aus Erpressung ein Tausch wird (unsere Gegenüberstellung).
+
 ---
 
 ## Weiterdenken

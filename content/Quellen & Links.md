@@ -7,6 +7,17 @@ tags:
 ---
 
 
+## James C. Scott — Die Kunst, dem Staat auszuweichen
+
+| | |
+|---|---|
+| **Vortrag** | [A Short Account of the Deep History of State Evasion](https://www.youtube.com/watch?v=vb8qQcShWUk) (Haus der Kulturen der Welt, Berlin, 17./18.06.2017, 61 Min., englisch) |
+| **Scott selbst** | [*The Art of Not Being Governed*](https://doi.org/10.12987/9780300156522) (2009) · [*Two Cheers for Anarchism*](https://doi.org/10.1515/9781400844623) (2012) · [Oral History, Berkeley](https://digicoll.lib.berkeley.edu/record/219393/files/scott_james_2020.pdf) (geführt 2018) |
+| **Fachkritik Zomia** | [Michaud 2010](https://doi.org/10.1017/S1740022810000057) · [Lieberman 2010](https://doi.org/10.1017/S1740022810000112) (nur Anmerkungen) · [Jonsson 2010](https://doi.org/10.1080/02757201003793705) · [Formoso 2010](https://doi.org/10.1017/S1740022810000100) (Abstract) |
+| **Getreide und Staat** | [Mayshar u. a. 2022](https://doi.org/10.1086/718372) · [Cook u. a. 2026](https://doi.org/10.1086/740225) (Kommentar, Abstract) · [Miller u. a. 2021](https://doi.org/10.1073/pnas.2113395118) (Abstract) |
+| **Notiz** | [[Denker/James C. Scott — Die Kunst dem Staat auszuweichen\|James C. Scott — Die Kunst, dem Staat auszuweichen]] · Vita [[DenkerVita/James C. Scott\|James C. Scott]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Scott_Staatsflucht_Transkript.txt` |
+
 ## Albrecht von Lucke und Jenny Günther — Verbieten oder eintreten?
 
 | | |

@@ -994,6 +994,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## S
 
+**[[DenkerVita/James C. Scott|James C. Scott]]** — Politikwissenschaftler und Anthropologe (1936–2024), Yale; unauffälliger Widerstand der Bauern, der Staat, der seine Leute lesbar macht, und die Menschen, die ihm auswichen; *Seeing Like a State* (1998), *Die Mühlen der Zivilisation* (dt. 2019)
+
 **[[DenkerVita/Bafta Sarbo|Bafta Sarbo]]** — Sozialwissenschaftlerin, Redakteurin bei Jacobin; kritisiert mit marxistischem Rassismusbegriff einen Antirassismus der Mittelklasse (Hrsg. „Die Diversität der Ausbeutung“, 2022)
 
 **[[DenkerVita/Kamran Safiarian|Kamran Safiarian]]** — Journalist und Politikwissenschaftler (*1969), deutsch-iranischer Reporter im ZDF-*heute journal*, Autor von *Pulverfass Iran* (2011); trennt das Regime von den Menschen und hält eine herbeigebombte Demokratie für unmöglich

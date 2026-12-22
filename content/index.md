@@ -64,11 +64,11 @@ Die Gedankenwelten (luc)
 >
 > Den Wahlspruch kennt jeder, den Aufsatz kaum einer. Mit Gert Scobel und Kants Wortlaut gelesen: warum das Amt „privat“ heißt, was Selbstdenken nicht verlangt und wen Kant nicht mitmeint.
 
-> **22.12.** — [[Denker/Josef Pieper — Glueck im Schauen|Josef Pieper — Glück im Schauen]]
+> **22.12.** — [[Denker/James C. Scott — Die Kunst dem Staat auszuweichen|James C. Scott — Die Kunst, dem Staat auszuweichen]]
 >
-> Der reiche Mann sagt: mein Garten. Sein Gärtner lächelt. Josef Pieper fragt 1975, was es heißt, etwas wirklich zu haben, und findet das Glück im Sehen dessen, was man liebt.
+> Reis reift sichtbar und auf einen Schlag, Maniok wartet im Boden. James C. Scott erzählt, wie Menschen dem Staat davonliefen, was sie dafür pflanzten und woran ihre Freiheit zerbrach.
 
-> → *6 weitere in* [[Denker]]
+> → *7 weitere in* [[Denker]]
 
 ### Geistesblitz
 
@@ -122,6 +122,10 @@ Die Gedankenwelten (luc)
 >
 > Wer laut wird, wird gehört, aber nicht unbedingt verstanden. Drei offene Fragen dazu, was Protest bewirkt: die Straße, die Störung und die Gewalt, mit dem Stand der Forschung und den Stimmen, die sich daran reiben.
 
+> **22.12.** — [[Panorama/Wie viel Ueberwachung vertraegt die Freiheit|Wie viel Überwachung verträgt die Freiheit?]]
+>
+> Orwells Teleschirm brauchte einen Beobachter. Die Überwachung von heute braucht nur ein Archiv, das alles verknüpft. Vier offene Fragen: ob sie wirkt, was sie mit Menschen macht, wo sie kippt, und ob ein anderer Anbieter etwas ändert.
+
 > **22.12.** — [[Panorama/Was macht Schule mit uns|Was macht Schule mit uns?]]
 >
 > Ein Schemel in der Ecke, eine Empfehlung nach der vierten Klasse, eine Ziffer unter der Klassenarbeit, ein Handy in der Tasche: Fünf offene Fragen dazu, was Schule aus Kindern macht, und die Stimmen, die sich an ihnen reiben.
@@ -134,11 +138,7 @@ Die Gedankenwelten (luc)
 >
 > Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
 
-> **22.12.** — [[Panorama/Wer bringt das Falsche in Umlauf|Wer bringt das Falsche in Umlauf?]]
->
-> Alle Parteien sagen Falsches, aber nicht alle gleich oft und nicht zum selben Zweck. Fünf offene Fragen dazu, was gemessen ist, was gewollt ist, wer die Prüfer prüft und ob es hilft, das Falsche zu widerlegen.
-
-> → *21 weitere in* [[Panorama]]
+> → *22 weitere in* [[Panorama]]
 
 ### Spuren
 

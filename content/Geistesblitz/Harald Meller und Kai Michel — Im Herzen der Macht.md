@@ -314,6 +314,10 @@ Das Panorama dokumentiert das AfD-Regierungsprogramm für Sachsen-Anhalt mit „
 
 Dieselbe Arbeit an einem anderen Mythos: Der Historiker Marco Jorio zeigt, dass der Spruch des Niklaus von Flüe in seinem bekannten Wortlaut nicht von ihm stammt und Marignano erst spät zum Gründungsmythos der Schweizer Neutralität wurde.
 
+### → [[Denker/James C. Scott — Die Kunst dem Staat auszuweichen#Ihr eigenes Grab|James C. Scott — Die Kunst, dem Staat auszuweichen]]
+
+Der Politikwissenschaftler James C. Scott beschreibt denselben Handel weltweit: Gruppen ohne Staat fingen Schwächere und verkauften sie auf die Märkte der Reiche, die davon stärker wurden. Bei Meller gehört auch der König zu den Jägern.
+
 ---
 
 ## Weiterdenken
