@@ -78,7 +78,15 @@ Arendt unterscheidet zwei Formen:
 Was in den Vernichtungslagern geschah, überstieg jeden menschlichen Rahmen. Es war kein Verbrechen, das in die Kontinuität der Geschichte einzuholen war — es war ein Bruch.
 
 **Die Banalität des Bösen** (Eichmann in Jerusalem, 1963):
-Das Erschreckende an Eichmann war nicht, dass er ein Monster war — sondern dass er keines war. Er dachte nicht. Er gehorchte. Er funktionierte. Die größten Verbrechen wurden nicht von Sadisten begangen, sondern von Menschen, die aufgehört hatten, selbst zu urteilen.
+An Eichmann erschreckte Arendt, dass sie kein Monster vor sich sah. Er funktionierte, und er dachte nicht nach. Viele halten dieses Bild von ihm heute für widerlegt (→ [[Hannah Arendt — Die Banalität des Bösen#War Eichmann wirklich gedankenlos?|War Eichmann wirklich gedankenlos?]]).
+
+Und für alle Täter steht es bei ihr nicht. Drei Ebenen der Beteiligung lassen sich unterscheiden, so ordnen wir es:
+
+- **Am Schreibtisch** sitzt Eichmann, der die Deportationen organisiert und nach ihrem Eindruck nicht bedenkt, was er tut. Von ihm handelt das Wort von der Banalität.
+- **Im Lager** stehen Männer, die mit eigener Hand quälen, meist ohne Befehl. Über die Angeklagten des Frankfurter Auschwitz-Prozesses schrieb sie 1966, im klinischen Sinn seien sie keine Sadisten, und doch sei der Sadismus der wichtigste menschliche Faktor in Auschwitz gewesen (→ [[DenkerVita/Hannah Arendt#Kernthesen|Vita, erste Kernthese]]).
+- **Ringsum** sind die vielen, die dem System „auf allen möglichen Ebenen“ dienten und „nicht einfach Monster waren“ [▶ 48:11](https://www.youtube.com/watch?v=uNPOVaeawJ0&t=2891). Um sie geht es im nächsten Abschnitt.
+
+Den Befehl lässt sie, soweit wir sie gelesen haben, auf keiner der drei Ebenen als Ausrede gelten.
 
 > *„Das eigentliche Ziel der totalitären Ideologie ist nicht die Umformung der äußeren Bedingungen menschlicher Existenz und nicht die revolutionäre Neuordnung der gesellschaftlichen Ordnung, sondern die Transformation der menschlichen Natur selbst, die so wie sie ist sich dauernd dem totalitären Prozess entgegenstellt."*
 
