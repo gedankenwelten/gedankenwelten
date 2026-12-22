@@ -219,6 +219,10 @@ Schönswetter sagt, ob die behaarten Strahlensamen den Rang einer Art bekommen, 
 
 Poppers schwarzer Schwan wächst bei Schönswetter unter einem Felsüberhang in den Südostalpen. Eine Art, die bis zu fünfmal unabhängig entstand, passt in keinen Artbegriff mit einem einzigen Ursprung. Er lässt den Begriff trotzdem nicht fallen. Er hält ihn „pragmatisch“ fest, und im Alltag entscheidet ohnehin das Anschauen, ob zwei Pflanzen zur selben Art gehören. Damit steht die Frage im Raum, ob ein Artbegriff eine Hypothese ist, die ein Gegenbeispiel stürzt, oder ein Werkzeug, das nur mehr oder weniger taugt.
 
+### → [[Geistesblitz/Wolfgang Fiedler — Geheimnisse des Vogelzugs#Ein paar Spinner|Wolfgang Fiedler — Geheimnisse des Vogelzugs]]
+
+Bei Fiedlers Mönchsgrasmücken lässt sich ebenfalls Evolution mitbeobachten, dort über früher heimkehrende Wintergäste und ohne eine feste Kreuzungsschranke.
+
 ---
 
 ## Weiterdenken

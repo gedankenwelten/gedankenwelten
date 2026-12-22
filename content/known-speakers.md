@@ -2060,3 +2060,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Axel Hacke
 **Status:** ✓ Vollanalyse → [[DenkerVita/Axel Hacke]]
+
+## Wolfgang Fiedler
+**Status:** ✓ Vollanalyse → [[DenkerVita/Wolfgang Fiedler]]

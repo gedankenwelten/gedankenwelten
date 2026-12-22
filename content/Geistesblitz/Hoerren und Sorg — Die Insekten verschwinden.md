@@ -322,6 +322,10 @@ Das wachsende Panorama der Reihe. Der Abschnitt „Wetter oder Trend?“ ist dor
 
 Teil 3 der Reihe. Tscharntke lehrt an derselben Göttinger Fakultät wie von Tiedemann und sieht die Lage umgekehrt. Seine Schwebfliegen-Zahl stammt aus Sorgs Arbeit von 2021, und den Ursachenstreit, den diese Note offen lässt, entscheidet er für die Landschaft: Feldgröße, Hecke, Fruchtfolge.
 
+### → [[Geistesblitz/Wolfgang Fiedler — Geheimnisse des Vogelzugs#Alle Probleme zwischen hier und dort|Wolfgang Fiedler — Geheimnisse des Vogelzugs]]
+
+Fiedler zählt den Nahrungsverlust insektenfressender Vögel zu den Problemen vor unserer Haustür und warnt davor, alle Verluste auf die Sahara zu schieben.
+
 ---
 
 ## Weiterdenken

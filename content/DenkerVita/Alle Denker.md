@@ -1200,6 +1200,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Wladimir Putin|Wladimir Putin]]** — russischer Präsident seit 2000, ehemaliger KGB-Offizier; die Leningrader Straße, Dresden 1989, der Angriffskrieg; Quellenlage über sein Inneres dünn
 
+**[[DenkerVita/Wolfgang Fiedler|Wolfgang Fiedler]]** — Ornithologe am Max-Planck-Institut für Verhaltensbiologie, Leiter der Zentrale für Tiermarkierungen „Vogelwarte Radolfzell“; erforscht mit Ring und Sender, wie sich der Vogelzug verändert
+
 **[[DenkerVita/Wolfgang Kaleck|Wolfgang Kaleck]]** — Menschenrechtsanwalt, Gründer und Generalsekretär des ECCHR, Anwalt Edward Snowdens; transnationale Prozessführung gegen Straflosigkeit (Abu Ghraib, Argentiniens Militärs), Menschenrechte als „konkrete Utopie“, Kritik am „zweierlei Maß“ des westlichen Völkerstrafrechts
 
 **[[DenkerVita/Wolfgang M. Schmitt|Wolfgang M. Schmitt]]** — Filmkritiker, YouTuber, Marxist; Die Filmanalyse, Wohlstand für Alle, Die Neuen Zwanziger; Ideologiekritische Filmanalyse, Kulturindustrie 2.0

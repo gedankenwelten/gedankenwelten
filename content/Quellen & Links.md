@@ -7,6 +7,15 @@ tags:
 ---
 
 
+## Wolfgang Fiedler — Geheimnisse des Vogelzugs
+
+| | |
+|---|---|
+| **Vortrag** | [Wolfgang Fiedler: Geheimnisse des Vogelzugs](https://www.youtube.com/watch?v=rXLA7maaRGY) (Katholische Akademie Freiburg, 23.10.2025, 95 Min.) |
+| **Forschung** | [Lisowski u. a. 2026](https://doi.org/10.1126/science.ady2486) · [Nordmann u. a. 2026](https://doi.org/10.1126/science.aea6425) · [Andrade u. a. 2025](https://doi.org/10.1111/1365-2656.70035) · [Muller u. a. 2026](https://doi.org/10.1111/1365-2656.70291) |
+| **Notiz** | [[Geistesblitz/Wolfgang Fiedler — Geheimnisse des Vogelzugs\|Wolfgang Fiedler — Geheimnisse des Vogelzugs]] · Vita [[DenkerVita/Wolfgang Fiedler\|Wolfgang Fiedler]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Fiedler_Vogelzug_Transkript.txt` |
+
 ## Axel Hacke — Über die Heiterkeit
 
 | | |

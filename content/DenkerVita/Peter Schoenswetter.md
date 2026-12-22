@@ -56,6 +56,7 @@ Bücher hat Schönswetter nicht geschrieben; sein Werk sind gut 150 begutachtete
 - [[DenkerVita/Edgar Morin|Edgar Morin]] — Morins Kritik an den geistigen Schubladen trifft auf einen Botaniker, der die Taxonomie ein künstliches System nennt und trotzdem pragmatisch mit ihr arbeitet.
 - [[DenkerVita/Heino Falcke|Heino Falcke]] — Falcke erzählt die Welt als Folge von Katastrophen, aus denen Neues wuchs; Schönswetters Eiszeit-Refugien sind ein Kapitel davon im Maßstab eines Gebirges.
 - [[DenkerVita/Oliver Trapp|Oliver Trapp]] — Trapp sucht die Auslese vor dem Leben, bei Molekülen ohne Erbgang; Schönswetter liest sie im Erbgut der Alpenpflanzen, wo die Vererbung jede Spur bewahrt hat.
+- [[DenkerVita/Wolfgang Fiedler|Wolfgang Fiedler]] — Fiedler beobachtet an Mönchsgrasmücken, wie sich ein erbliches Verhalten in wenigen Jahrzehnten verschiebt.
 
 ## Gedankenwelten-Notes
 

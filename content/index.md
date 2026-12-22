@@ -74,6 +74,10 @@ Die Gedankenwelten (luc)
 >
 > Er fand im Gehirn Anzeichen dafür, wie sich ein Mensch gleich entscheiden wird, Sekunden bevor der es selbst wusste. Warum der Hirnforscher John-Dylan Haynes den freien Willen trotzdem nicht begräbt.
 
+> **22.12.** — [[Geistesblitz/Wolfgang Fiedler — Geheimnisse des Vogelzugs|Wolfgang Fiedler — Geheimnisse des Vogelzugs]]
+>
+> Ein Storch kam mit einem Pfeil aus Afrika zurück, und Europa ahnte, wohin die Vögel im Winter gehen. Zweihundert Jahre später tragen sie Sender, und wie sie den Weg finden, ist noch immer offen.
+
 > **22.12.** — [[Geistesblitz/Axel Hacke — Ueber die Heiterkeit|Axel Hacke — Über die Heiterkeit]]
 >
 > Er schreibt heitere Geschichten und ist im Alltag kein heiterer Mensch. Axel Hacke sucht eine Haltung, die den Ernst des Lebens ansieht und dabei einen Schritt zurücktritt.
@@ -82,11 +86,7 @@ Die Gedankenwelten (luc)
 >
 > Menschen verarbeiten keine Daten, sagt der Hirnforscher Henning Beck. Wo die Welt messbar ist, verliert der Mensch gegen die Maschine; wo sie offen ist, fängt sein Denken erst an.
 
-> **20.12.** — [[Geistesblitz/Johannes Euler — Commons jenseits von Markt und Staat|Johannes Euler — Commons jenseits von Markt und Staat]]
->
-> Ob etwas allen gehört, steht nicht im Ding geschrieben. Johannes Euler erzählt die Commons als Geschichte des Unsichtbarmachens, von den Zäunen Englands bis zur Gütermatrix im Hörsaal.
-
-> → *2 weitere in* [[Geistesblitz]]
+> → *3 weitere in* [[Geistesblitz]]
 
 ### Kultur
 

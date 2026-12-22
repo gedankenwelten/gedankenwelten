@@ -262,6 +262,10 @@ Yu liest Hobbes so: Liberale Politik ist etwas Künstliches, „we need to overc
 
 Ob die Grenze bei der Kombinationsfähigkeit liegt, wird gerade an Pottwalen geprüft: Ihre Codas haben frei kombinierbare Merkmale, was sie bedeuten, ist offen.
 
+### → [[Geistesblitz/Wolfgang Fiedler — Geheimnisse des Vogelzugs#So ticken Vögel aber nicht|Wolfgang Fiedler — Geheimnisse des Vogelzugs]]
+
+Noch ein Beispiel gegen das starre Tier, so unsere Lesart: Zugvögel erben ungefähr eine Richtung, und junge Störche schauen sich das Segeln bei Artgenossen ab, die es besser können.
+
 ---
 
 ## Weiterdenken

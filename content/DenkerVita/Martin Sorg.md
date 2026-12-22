@@ -118,6 +118,7 @@ Vollständige Liste: [ORCID 0000-0001-6406-2778](https://orcid.org/0000-0001-640
 
 ---
 - **[[DenkerVita/Teja Tscharntke|Teja Tscharntke]]** — Der Göttinger Agrarökologe stützt sich auf die Krefelder Reihen, bis zu Sorgs Schwebfliegen; der Kritiker von Tiedemann ist sein Fakultätskollege.
+- [[DenkerVita/Wolfgang Fiedler|Wolfgang Fiedler]] — Der Ornithologe stellt an seine Sender eine verwandte Frage: Wiegt der Nutzen auf, was man dem einzelnen Vogel zumutet?
 
 ## Gedankenwelten-Notes
 

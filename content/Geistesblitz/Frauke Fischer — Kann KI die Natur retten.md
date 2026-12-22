@@ -393,6 +393,10 @@ Der Deepfake trifft auch das Tier selbst: Wer Rufe täuschend echt erzeugt, kann
 
 Der Eimer Sand auf dem Acker: Bodenbearbeitung könne einen Boden nur schonen, sagt der Pflanzenbauer Gernot Bodner, aufbauen könnten ihn nur die Pflanzen. Beim Wert der Vielfalt setzt er anders an als Fischer: Die Vielfalt der Bodenmikroben nennt er „ein bisschen gehypt“, für den Ertrag zähle eher, dass sie aktiv sind.
 
+### → [[Geistesblitz/Wolfgang Fiedler — Geheimnisse des Vogelzugs#Publikumsfragen|Wolfgang Fiedler — Geheimnisse des Vogelzugs]]
+
+Fiedler arbeitet selbst mit besenderten Vögeln und ist bei Vorhersagen vorsichtig: Nach einem Vulkanausbruch findet man in den Daten oft unruhige Tiere, im Voraus klappt es bisher nicht.
+
 ---
 
 ## Weiterdenken

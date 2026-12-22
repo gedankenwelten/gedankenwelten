@@ -216,6 +216,10 @@ Beide Notes revidieren pessimistische Annahmen über Erneuerbare nach oben: CPG-
 
 Im November meldet Leppin auch den Kosovo als minenfrei. Dort hat aber nur der HALO Trust seine Mission beendet, und 10,2 Quadratkilometer belastetes Land bleiben bei den Behörden des Landes. Den Unterschied zu Kroatien macht die Erklärung gegenüber der Ottawa-Konvention, die der Kosovo nicht abgeben kann.
 
+### → [[Geistesblitz/Wolfgang Fiedler — Geheimnisse des Vogelzugs#Alle Probleme zwischen hier und dort|Wolfgang Fiedler — Geheimnisse des Vogelzugs]]
+
+Warum ein Zugvogel Schutz auf der ganzen Strecke braucht, erzählt der Ornithologe Wolfgang Fiedler: Er sammelt alle Probleme zwischen Brutgebiet und Winterquartier ein.
+
 ---
 
 ## Weiterdenken

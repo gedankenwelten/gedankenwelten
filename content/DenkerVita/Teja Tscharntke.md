@@ -160,6 +160,7 @@ Rousseau, weil er Dschungel gemalt hat, ohne je einen gesehen zu haben, Blatt f�
 - **[[DenkerVita/Frauke Fischer|Frauke Fischer]]** — Beide rechnen den Nutzen der Natur vor, sie in Euro, er mit Vögeln im Kakao; er sagt auch, wo die Rechnung für die meisten Bienenarten endet.
 - **[[DenkerVita/Vandana Shiva|Vandana Shiva]]** — Gegenpol bei Grüner Revolution, Genschere und Saatgutpatenten, nah bei den Kleinbauern.
 - **[[DenkerVita/Harald Welzer|Harald Welzer]]** — Welzer zeigt, wie Familien ihre NS-Väter schönerzählen; Tscharntke nennt seinen Vater ohne Milderung einen NSDAP-Aktivisten.
+- [[DenkerVita/Wolfgang Fiedler|Wolfgang Fiedler]] — Auch Fiedler sucht Gründe für schwindende Vögel in unseren Lebensräumen, überlässt die Lobbyarbeit aber den Verbänden.
 
 ## Gedankenwelten-Notes
 
