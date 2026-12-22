@@ -103,6 +103,7 @@ Diese Wehrhaftigkeit hat bei ihm zwei Seiten. Er ist für ein AfD-Verbotsverfahr
 
 - [[DenkerVita/Hans-Georg Maassen|Hans-Georg Maaßen]] — Maaßen zitiert Steinkes „Plädoyer für die Abschaffung des Verfassungsschutzes“ vor dem Innenausschuss und vermerkt selbst den anderen Ausgangspunkt; Steinke will das AfD-Verbotsverfahren, Maaßen die Beobachtung von Parteien ganz verbieten.
 - [[DenkerVita/Frauke Brosius-Gersdorf|Frauke Brosius-Gersdorf]] — Er nennt sie eine „kühle Liberale“; bei der Meinungsfreiheit nah bei ihm, beim Verbot und beim Zivilweg nicht.
+- [[DenkerVita/Gerhard Wiese|Gerhard Wiese]] — Einer der Ankläger aus dem Prozess, den Bauer durchsetzte. Als die Goethe-Universität Wiese 2024 zum Ehrendoktor machte, hielt Steinke die Laudatio.
 
 ---
 

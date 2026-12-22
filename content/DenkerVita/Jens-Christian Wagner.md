@@ -67,6 +67,7 @@ Diese Haltung hat einen Preis: Hassmails, Morddrohungen, pöbelnde Anrufe, und n
 - **[[DenkerVita/Arnd Henze|Arnd Henze]]** — zwei Verteidiger des Erbes gegen die Kaperung: Henze bei den Widerstandsfiguren (Bonhoeffer), Wagner bei den Orten und Fakten (Buchenwald, „Geschichte statt Mythen").
 - **Andreas Kemper** (→ [[Andreas Kemper — Faschismen im 21. Jahrhundert]]) — Kempers Höcke-Analyse und Wagners völkische Genealogie der AfD stützen einander: der eine soziologisch, der andere historisch.
 - **[[DenkerVita/Irina Scherbakowa|Irina Scherbakowa]]** — gehört dem Kuratorium der Gedenkstätte Buchenwald an; sie verteidigt das Gedächtnis des Gulag gegen dieselbe Umdeutung, vor der Wagner hier warnt.
+- **[[DenkerVita/Gerhard Wiese|Gerhard Wiese]]** — beide wollen die Täter beim Namen. Wiese nannte Auschwitz dafür einen Tötungsapparat, Wagner misstraut dem Bild vom anonymen Apparat.
 
 ## Gedankenwelten-Notes
 

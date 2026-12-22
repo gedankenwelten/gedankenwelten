@@ -2,7 +2,7 @@
 title: "Wer bestimmt, wie erinnert wird?"
 date: 2026-10-10
 erstellt: 2026-10-10
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-22
 description: "Eine Gemeinde, ein Amt, eine Regierung, ein geteiltes Land: Fünf offene Fragen danach, wem ein Gedenken gehört, was Macht an der Erinnerung ändern kann, ob Erinnerung schützt, wessen Tote erinnert werden und ob die Wahrheit versöhnt."
 raetsel: "Ein Kranz kostet wenig. Teuer ist, wer ihn niederlegen darf."
 panorama-art: wachsend
@@ -113,6 +113,8 @@ Auch das Wissen trägt weniger, als man denkt: 40 Prozent der 18- bis 29-jährig
 
 Wo Unterricht ausdrücklich Geschichte und Gegenwart verbindet, zeigt ein Feldexperiment Wirkung ([Barr u. a. 2015](https://doi.org/10.1177/016146811511700202), Facing History, 60 US-Schulen); politische Bildung prägt die Haltung zur Demokratie bis ins Erwachsenenalter ([Neundorf u. a. 2026](https://doi.org/10.1017/s1475676526101832), Quasi-Experiment). Aber ohne solides Wissen untergräbt die moralische Lehre sich selbst ([Hale 2025](https://doi.org/10.1080/20004508.2025.2548662), Lehrkräfte in England).
 
+Und der Zeitzeuge im Klassenzimmer? In 35 neunten Klassen sprach ein Teil der Jugendlichen mit einem Zeitzeugen der Friedlichen Revolution, andere sahen ihn auf Video oder lasen sein Interview. Wer ihn vor sich hatte, glaubte am meisten gelernt zu haben, verstand direkt danach aber schlechter, dass auch eine Erinnerung geprüft werden muss; nach zwei bis drei Monaten war dieser Nachteil nicht mehr nachweisbar ([Bertram, Wagner & Trautwein 2017](https://doi.org/10.3102/0002831217694833), Feldexperiment mit Zufallszuteilung). Eine Holocaust-Tagung, auf der auch jemand sprach, der überlebt hatte, stärkte bei US-Jugendlichen die Bereitschaft, für andere einzuschreiten; bei Wissen, Empathie und Toleranz ließ sich kein Unterschied sichern ([Lee & Beck 2021](https://doi.org/10.1177/0193841x211069432), Zufallsexperiment, von uns nur in der Zusammenfassung gelesen).
+
 **Die Stimmen**
 
 - **[[Philipp Blom — Die Unterwerfung#„Nie wieder“ und seine Frist|Philipp Blom]]:** Vermeidungshaltungen halten zwei, drei Generationen; was danach trägt, entscheidet sich an Denkmal, Schule, Partei und Kampagne.
@@ -126,6 +128,7 @@ Wo Unterricht ausdrücklich Geschichte und Gegenwart verbindet, zeigt ein Feldex
 - **[[Wolfgang Huber — Bonhoeffer und die Wahrheit#Privat, öffentlich und das Erinnern|Wolfgang Huber]]:** Mit Bonhoeffer gehört das Erinnern zum Wesen der Wahrheit selbst: Vergessene Wahrheit kann nicht versöhnen — ein dritter Grund neben Wirkung und Toten.
 - **[[Geistesblitz/Wolfgang Niess — Der 9. November#Feiertag oder Gedenktag?|Wolfgang Niess]]:** Kein Feiertag, sondern ein Projekttag mit Vorbereitung und Streit: Ein Tag, der Nachdenken verlangt, „lässt sich mit einem Fest nicht erledigen“.
 - **[[Benneckenstein und Wichmann — Zwischen Hass und Ausstieg#Weckt der Rechtsstaat auf?|Wolfgang Benz]]** (zitiert): Junge Neonazis verlassen eine Gedenkstätte nach dem Pflichtbesuch „in der Regel nicht geläutert, sondern im Zorn der Selbstbestätigung“.
+- **[[Gerhard Wiese — Anklaeger im Auschwitz-Prozess#„Und keiner sollte mehr behaupten können“|Gerhard Wiese]]:** Der Ankläger im Auschwitz-Prozess setzt auf die Feststellung vor Gericht, nach der keiner mehr sagen könne, es sei nicht gewesen, und erzählt mit 98 Jahren in Schulen davon.
 
 > [!question] Die Reibung
 > Hoerner findet Sättigung, Lüssenheide Schutz, Pepinsky nichts Messbares; Blom gibt dem „Nie wieder“ eine Frist, Tekkal kennt keine. *Wenn sich nicht zeigen lässt, ob Erinnerung schützt — erinnert ein Land dann um der Wirkung willen oder um der Toten willen, und genügt das zweite als Grund für Steuergeld?*
@@ -208,7 +211,6 @@ Für Ruanda hat man die Gacaca-Gerichte auch an der Beziehung zwischen den Grupp
 | 10.10.2026 | [[Bartunek — Tillschneider vor der Synagoge in Halle#Wer bestimmt, wie erinnert wird?|Tillschneider vor der Synagoge in Halle]] | Gründungsnote. Staatsvertrag und GedenkStiftG Sachsen-Anhalt, AfD-Programm 2026, Höcke/Buchenwald 2017, Buchenwald-Komitee 2025, VG Weimar 2024, Hanau 2024–26 · MEMO 2025, Rees/Papendick/Zick 2021, KZ-Nähe-Debatte (Hoerner 2019, Homola 2020, Pepinsky 2023), Lüssenheide 2025 (Preprint) |
 | 26.10.2026 | [[Nachtsitzung — TheTrumpWeek Oelkrise, KI-Staatsfonds, Thiel#Wem gehört ein Gedenken?\|Nachtsitzung — TheTrumpWeek]] | Hegseth am D-Day 2026: Umdeutung (Yoder 2023, Couperus et al. 2022), Wirkung von Metaphern und Analogien (Brugman et al. 2019, Jimenez et al. 2021, Steen et al. 2014, Menon et al. 2025), Russlands 9. Mai |
 | 28.10.2026 | [[Geistesblitz/Iason Chandrinos — Griechenland unter deutscher Besatzung#Wessen Tote werden erinnert?\|Chandrinos — Griechenland unter deutscher Besatzung]] | Eröffnet die vierte Frage. Griechenland: Ochi-Tag, Gesetz 1285/1982, Gesetz 1863/1989 und Aktenverbrennung 1989, Meligalas, 12. Oktober seit 2015 · Spanien (Davis 2005, Gesetze 2007/2022, Konkordienrecht 2024), Finnland 1940, 8. Mai (infratest 2020) · Olsen/Payne/Reiter 2010, Dancy 2018, Aguilar, Barceló 2025, Balcells 2011, Fouka & Voth 2022 |
-
 | 07.11.2026 | [[Simplicissimus — Der Freiwillige von Auschwitz#Wem gehört ein Held?\|Simplicissimus — Der Freiwillige von Auschwitz]] | Polen: IPN-Gesetz 2018 und Rücknahme, Pilecki-Institut 2017–2025 (Ruchniewicz, Madaj), Gedenktag 1. März 2011 · Kończal 2020, Jaskułowski & Majewski 2023/2024 |
 | 09.11.2026 | [[Geistesblitz/Wolfgang Niess — Der 9. November#Wem gehört der 9. November?\|Wolfgang Niess — Der 9. November]] | Wem gehört ein Gedenken und schützt Erinnerung: AfD-Antrag 21/2043, Stäblein 2026, Weber (EVZ) gegen die Klammer der Daten, KMK 2009, MEMO 2025 („Freiwilligkeit wirkt“), Firestone u. a. 2025, Hamburger Pflichtbesuch |
 | 15.11.2026 | [[Stefan Creuzberger — Geschichtspolitik Deutschland und Russland#Wessen Tote werden erinnert?\|Creuzberger — Wie Deutschland den Krieg im Osten erinnerte]] | Die Leerstelle der sowjetischen Toten: MEMO IV 2021, Gräbergesetz, sowjetische Kriegsgräberstätten, Zeithain, Stalag 326 (Kreistag 2023/2025), Kriegsgefangenen-Datenprojekt 2000–2014, ZWBE und polnischer Gedenkort, Steinmeier in Karlshorst 2021, russische Note zu Leningrad 2024 · Noor u. a. 2012, Vollhardt & Bilali 2014, Rothberg 2009, Kay 2024 |
@@ -219,6 +221,7 @@ Für Ruanda hat man die Gacaca-Gerichte auch an der Beziehung zwischen den Grupp
 | 08.12.2026 | [[Denker/Shida Bazyar — Die Luecken#Das Lager im Wald und der Stein vor der Tür\|Shida Bazyar — Die Lücken]] | Schützt Erinnerung vor der eigenen Haustür? Stolpersteine und Wahlverhalten (Turkoglu u. a. 2023), Stolpersteine im Experiment (Ruipérez Núñez & Sauter 2025), Familienbilder genauer (MEMO II 2019, Rees u. a. 2021) · neu Bazyar |
 | 14.12.2026 | [[Benjamin Zachariah und Lutz Raphael — Das postkoloniale Volk#Wessen Tote werden erinnert?\|Zachariah und Raphael — Das postkoloniale Volk]] | Wessen Tote werden erinnert? Herero und Nama: Gemeinsame Erklärung 2021 nicht unterzeichnet (Witbooi 12/2026), Bundestag 14.10.2026, Klage seit 2023, Feiertag 28. Mai; Gedenkstättenkonzeption 2025 und Anhörung (Botmann, Wildt); Moses 2021, Miller 2024, Arnold & Bischoff 2023 (Tagesnote Tag gegen Kolonialismus) |
 | 14.12.2026 | [[Geistesblitz/Anke Graness — Denken in Beziehungen#Versöhnt die Wahrheit?\|Anke Graneß — Denken in Beziehungen]] | Versöhnt die Wahrheit? Ruanda: Gacaca und die Beziehung zwischen den Gruppen (Rimé u. a. 2011), Zeuginnen (Brounéus 2008), Vergebung (Kanyangara u. a. 2014); Ubuntu als Definition erst ab 1993 (Gade 2011); Kommission allein vs. mit Prozessen (Olsen u. a. 2010) |
+| 22.12.2026 | [[Gerhard Wiese — Anklaeger im Auschwitz-Prozess#Was bewirkt ein Zeitzeuge im Klassenzimmer?\|Gerhard Wiese — Ankläger im Auschwitz-Prozess]] | Schützt Erinnerung? Zeitzeugen im Unterricht: Bertram, Wagner & Trautwein 2017 (Feldexperiment, 35 Klassen), Lee & Beck 2021 (drei Schulen in Arkansas) · neu Wiese |
 
 ---
 

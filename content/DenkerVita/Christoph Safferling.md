@@ -103,6 +103,9 @@ Chandrinos zeigt, wie die Schonung von NS-Tätern durch Bonner Justiz und Auswä
 
 Derselbe Weg vom Vergessen von 1648 über Versailles nach Nürnberg und Den Haag; Safferling setzt auf die Strafe, Leonhard warnt, dass ein mit Gerechtigkeit überladener Frieden schwerer zu schließen ist.
 
+### → [[DenkerVita/Gerhard Wiese|Gerhard Wiese]]
+
+Safferling lud den pensionierten Staatsanwalt nach Marburg ein, von seiner Arbeit zu berichten; daraus wurde Wieses zweites Berufsleben als Erzähler.
 
 ---
 

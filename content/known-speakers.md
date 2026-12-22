@@ -2048,3 +2048,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Jürgen Angelow
 **Status:** ✓ Vollanalyse → [[DenkerVita/Juergen Angelow]]
+
+## Gerhard Wiese
+**Status:** ✓ Vollanalyse → [[DenkerVita/Gerhard Wiese]]

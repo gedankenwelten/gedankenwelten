@@ -152,6 +152,9 @@ Zieht den Vergleich mit dem NS-Wegsehen selbst, sieht in Russland aber Gewöhnun
 ### → [[DenkerVita/Shida Bazyar|Shida Bazyar]]
 Aly schreibt gegen das Schweigen der Familien über die eigenen Verwandten. Die Schriftstellerin Bazyar erzählt das Schweigen ihres Geburtsorts mit erfundenen Familien und hat in den wirklichen bewusst nicht geforscht. Den Vorteil, aus dem Aly die Zustimmung erklärt, lässt sie bei ihren Figuren als Grund weg.
 
+### → [[DenkerVita/Gerhard Wiese|Gerhard Wiese]]
+Aly saß als Schüler in Bauers Vorträgen, Wiese schrieb in Bauers Verfahren die Anklage gegen Boger und Kaduk.
+
 ---
 
 ## Gedankenwelten-Notes

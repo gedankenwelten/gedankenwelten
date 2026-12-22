@@ -320,3 +320,7 @@ Die ältere Schicht der Umdeutung. Der Archäologe Harald Meller und der Histori
 ### → [[Denker/Shida Bazyar — Die Luecken#Wie aus Mitläufern Helfer werden|Shida Bazyar — Die Lücken]]
 
 Ein Einwand aus der Kleinstadt. Wagner setzt auf die Gedenkorte in der Nachbarschaft. Die Schriftstellerin Shida Bazyar hat in Hermeskeil den Eindruck gewonnen, dass die Arbeit zum nahen Lager auch bequem sein kann, weil man dann nicht in die eigene Stadt hineinschaut.
+
+### → [[Gerhard Wiese — Anklaeger im Auschwitz-Prozess#Ein Wachtmeister singt|Gerhard Wiese — Ankläger im Auschwitz-Prozess]]
+
+Der forensische Blick auf den Tatort hat einen frühen Fall: 1964 reiste das Frankfurter Gericht nach Auschwitz und maß nach, was die Zeugen gesehen und gehört haben konnten.

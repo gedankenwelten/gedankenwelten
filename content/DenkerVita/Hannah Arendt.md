@@ -163,6 +163,7 @@ Krastevs Unterscheidung zwischen Hoffnung und Optimismus, an Václav Havel gewon
 - [[DenkerVita/Maria Kalesnikava|Maria Kalesnikava]] — die tausenden Briefe an sie in der Haft lassen sich als Macht aus dem Miteinander lesen; ihre Freiheit aber fand sie allein in der Zelle, nicht zwischen Menschen.
 
 - [[DenkerVita/John Dewey|John Dewey]] — Deweys Unterscheidung von Regeln als gewohnten Arten des Handelns und Prinzipien als Methoden des Urteilens steht, so unsere Einordnung, Arendts Lehre nahe, verlässlich seien die, die gewohnt sind, selbst zu urteilen. Ambedkar las mit dieser Unterscheidung die Ahimsa als Prinzip (→ [[Scott Stroud — Ambedkar, Dewey und die soziale Demokratie]]).
+- [[DenkerVita/Gerhard Wiese|Gerhard Wiese]] — zwei, die Auschwitz zuerst nicht glaubten: Arendt 1943 in New York, Wiese 1945 als junger Kriegsgefangener vor einer Lagerzeitung. Achtzehn Jahre später stand er als Ankläger im Frankfurter Auschwitz-Prozess.
 
 ---
 

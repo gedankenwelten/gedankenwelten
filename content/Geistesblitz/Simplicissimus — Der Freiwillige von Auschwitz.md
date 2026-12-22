@@ -313,6 +313,9 @@ Politischen Gefangenen sagt man bis heute, die Welt interessiere sich nicht für
 ### → [[Franziska Meier — Camus Die Pest#Eine illusionslose Ethik|Franziska Meier — Camus, Die Pest]]
 *Die Pest* wuchs aus der Résistance: eine kleine Gruppe, ein Arzt, der tut, was zu tun ist, und nicht von Heldentum spricht. Pilecki wurde nach seinem Tod genau das zugeschrieben, was Rieux ablehnt, und Meiers Warnung, wer aus dem Roman nur eine Ethik herauslese, mache ihn zur Gebrauchsanweisung, trifft auch eine Erinnerung, die aus Pilecki ein Vorbild ohne Kosten macht.
 
+### → [[Gerhard Wiese — Anklaeger im Auschwitz-Prozess#Was wurde aus der Einheitstheorie?|Gerhard Wiese — Ankläger im Auschwitz-Prozess]]
+Zwei Jahrzehnte später stand das Lager in Frankfurt vor Gericht. Am Arzt, der Häftlinge rettet, machte der Bundesgerichtshof 1969 fest, warum der Dienst im Lager allein für eine Schuld nicht genüge; neben Derings Geschichte liest sich das schwieriger, so unsere Einordnung.
+
 ---
 
 ## Weiterdenken

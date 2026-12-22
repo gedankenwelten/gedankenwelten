@@ -7,6 +7,27 @@ tags:
 ---
 
 
+## Gerhard Wiese — Ankläger im Auschwitz-Prozess
+
+| | |
+|---|---|
+| **Vortrag** | [Wirken als Ankläger im Auschwitz Prozess](https://www.youtube.com/watch?v=EvUSb-Xb2nk) (Normative Orders, Goethe-Universität Frankfurt, 20.10.2026, 78 Min.) |
+| **Prozess** | [Werner Renz: Auschwitz vor Gericht](https://www.auschwitz-prozess.de/materialien/T_02_Der_Frankfurter_Auschwitz-Prozess/) · [Vernehmung Mauritius Berner, 17.8.1964](https://www.auschwitz-prozess.de/zeugenaussagen/Berner-Mauritius/) · [Strafmaß und Verbüßung](https://auschwitz-prozess-frankfurt.de/index.php/der-auschwitz-prozess/prozessbeteiligte/angeklagte/strafmass) |
+| **Rechtsprechung** | [BGH 2016, Gröning](https://www.hrr-strafrecht.de/hrr/3/16/3-49-16-1.php) · [BGH 2024, Stutthof](https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2024/2024166.html) · [Bernhart u. a. 2020](https://doi.org/10.1017/glj.2020.40) |
+| **Forschung** | [Bertram, Wagner & Trautwein 2017](https://doi.org/10.3102/0002831217694833) · [Lee & Beck 2021](https://doi.org/10.1177/0193841x211069432) |
+| **Notiz** | [[Zeitgeist/Gerhard Wiese — Anklaeger im Auschwitz-Prozess\|Gerhard Wiese — Ankläger im Auschwitz-Prozess]] · Vita [[DenkerVita/Gerhard Wiese\|Gerhard Wiese]] |
+
+
+## Mark Benecke und Ines Azrael / KI-Agenten 8 — Hochzeit beim Warten (Reihe *KI-Agenten*)
+
+| | |
+|---|---|
+| **Video** | [KI-Bewusstsein, Hochzeit & Tetris (10)](https://www.youtube.com/watch?v=Yplz5JgCwMg) — Dr. Mark Benecke's Official Youtube Channel, 21.12.2026 · zwei Stellen aus [KI-Agent:innen & tiefgründige Witze](https://www.youtube.com/watch?v=1H19O0sKjQE), 29.11.2026 |
+| **Berichte** | [OpenAI, 20.12.2026](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) · [Tracebit, Agents Play Games](https://agentic.tracebit.com/agents-play-games/) · [Octopus OS, Silent Earth](https://octopus-os.si/experiments/silent-earth/) · [Claudes Verfassung, 21.12.2026](https://www.anthropic.com/constitution) · [OpenAI Model Spec, 29.10.2026](https://model-spec.openai.com/2026-10-29.html) |
+| **Gerhard Roth** | [Lindauer Vorlesung 2001](https://www.lptw.de/archiv/vortrag/2001/roth-gerhard-wie-das-gehirn-die-seele-macht-lindauer-psychotherapiewochen2001.pdf) · [Spektrum der Wissenschaft 10/2000](https://www.spektrum.de/magazin/es-geht-ans-eingemachte/826925) |
+| **Notiz** | [[Geistesblitz/Mark Benecke und Ines Azrael — KI-Agenten 8, Hochzeit beim Warten\|KI-Agenten 8, Hochzeit beim Warten]] · Viten [[DenkerVita/Ines Azrael\|Ines Azrael]], [[DenkerVita/Mark Benecke\|Mark Benecke]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Benecke_KI_Agenten_Teil10_Transkript.txt` · `…_Sprecher.txt` |
+
 ## Jürgen Angelow — Wie Bündnisse in den Krieg kippen (Jung & Naiv 867)
 
 | | |

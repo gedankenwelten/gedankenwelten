@@ -311,6 +311,9 @@ Babyn Jar mit allen Gliedern der Kette: das Sonderkommando, das schoss, die Wehr
 
 Die Stufe vor den Enkeln: Eine Zeitzeugin hellt 1997 sich selbst auf („in der Partei, aber keine Antisemiten“), und im selben Gespräch bleiben die alten Bilder stehen.
 
+### → [[Gerhard Wiese — Anklaeger im Auschwitz-Prozess#„Schlicht gesagt, sauer“|Gerhard Wiese — Ankläger im Auschwitz-Prozess]]
+
+Was die Arbeitsteilung vor Gericht bedeutete: Die Frankfurter Ankläger wollten 1965 jeden, der in Auschwitz tätig war, wenigstens wegen Beihilfe bestrafen lassen. Das Gericht verlangte die einzelne Tat.
 
 ---
 

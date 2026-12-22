@@ -377,6 +377,10 @@ Eine Frau in Ruanda sagt, was Boshammers Begriff an eine Grenze bringt: „Wir v
 
 Ein Fall ohne Bekenntnis: Von den Beteiligten sagt keiner „Das habe ich getan“. Der einzige frühere Offizier, der redet, bittet um Entschuldigung, und die Tochter sucht „Verantwortlichkeit“, keine Schuld.
 
+### → [[Gerhard Wiese — Anklaeger im Auschwitz-Prozess#Was wurde aus der Einheitstheorie?|Gerhard Wiese — Ankläger im Auschwitz-Prozess]]
+
+Die rechtliche Seite des Prozesses, in dem Eva Mozes Kor öffentlich verzieh: Das Urteil gegen Oskar Gröning bestätigte der Bundesgerichtshof 2016, ein halbes Jahrhundert nachdem die Frankfurter Ankläger mit einer verwandten Idee gescheitert waren.
+
 ---
 
 ## Weiterdenken

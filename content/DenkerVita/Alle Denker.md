@@ -1160,6 +1160,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## W
 
+**[[DenkerVita/Gerhard Wiese|Gerhard Wiese]]** — Jurist, Oberstaatsanwalt a. D.; schrieb im ersten Frankfurter Auschwitz-Prozess die Anklage gegen Boger und Kaduk und erzählt bis heute an Schulen und Universitäten davon
+
 **[[DenkerVita/Shawn Wilson|Shawn Wilson]]** — indigene Forschungsmethoden, Opaskwayak Cree, Professor an der UBC Okanagan; *Research Is Ceremony* (2008): Forschung als Rechenschaft gegenüber Beziehungen
 
 **[[DenkerVita/Jens-Christian Wagner|Jens-Christian Wagner]]** — Historiker, Direktor der Stiftung Gedenkstätten Buchenwald und Mittelbau-Dora; streitbarer Verteidiger der NS-Erinnerungskultur gegen rechten Geschichtsrevisionismus und die AfD

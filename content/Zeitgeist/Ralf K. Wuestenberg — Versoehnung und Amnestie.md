@@ -339,6 +339,10 @@ Der deutsche Weg an einem einzelnen Fall: Ermittlungen und ein Prozess waren mö
 
 Was das Versöhnungsbarometer als häufigstes Hindernis nennt, Armut und Ungleichheit, zeigt eine ARTE-Reportage aus der Nordkap-Provinz im Alltag: Seit Januar 1994, wenige Monate vor den ersten freien Wahlen, fährt der Gesundheitszug Phelophepa dorthin, wo ein Arzt fehlt oder zu teuer ist, und gehört nach fast dreißig Jahren „mehr denn je“ zum Leben vieler Südafrikaner. Neben der Wahrheit, die gehört wurde, steht er für die Hälfte des Übergangs, die noch aussteht (unsere Einordnung).
 
+### → [[Gerhard Wiese — Anklaeger im Auschwitz-Prozess#„Und keiner sollte mehr behaupten können“|Gerhard Wiese — Ankläger im Auschwitz-Prozess]]
+
+Der andere Weg: In Frankfurt sagten Überlebende im Strafprozess aus, vor den Männern, die sie gequält hatten. Der Staatsanwalt Gerhard Wiese fand die Strafen „nicht befriedigend“ und das Ziel trotzdem erreicht, weil danach keiner mehr behaupten könne, es sei nicht gewesen.
+
 ---
 
 ## Weiterdenken

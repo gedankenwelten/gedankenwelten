@@ -210,6 +210,10 @@ Beide Notes weigern sich, Zivilisten pauschal in Kombattanten aufzulösen: Schwa
 
 Das „Archiv folgenloser Taten“ hat eine Vorgeschichte: Memorial dokumentierte jahrelang in Tschetschenien, niemand aus der Armee wurde belangt. Heute sammelt Oleg Orlow mit ukrainischen Menschenrechtlern für Prozesse, die es noch nicht gibt.
 
+### → [[Gerhard Wiese — Anklaeger im Auschwitz-Prozess#„Schlicht gesagt, sauer“|Gerhard Wiese — Ankläger im Auschwitz-Prozess]]
+
+Dieselbe Lücke zwischen Tat und Person, sechzig Jahre früher: Im Frankfurter Auschwitz-Prozess wollten die Ankläger sie schließen, indem sie das ganze Lager als einen Tötungsapparat behandelten. Das Gericht folgte ihnen nicht.
+
 ---
 
 ### → [[GfbV — Jesidische Familien in der Diaspora]]

@@ -491,6 +491,10 @@ Das Oxforder Panel stellt die Frage nach britischer und deutscher Mitschuld als 
 
 Ambos zum Myanmar-Urteil: Die Pflicht zur Verhütung, auf die Safferling die Gaza-Frage verlegt, kann nun verletzt sein, ohne dass ein Völkermord vollendet ist.
 
+### → [[Gerhard Wiese — Anklaeger im Auschwitz-Prozess#„Schlicht gesagt, sauer“|Gerhard Wiese — Ankläger im Auschwitz-Prozess]]
+
+Einer der jungen Staatsanwälte erzählt selbst. Gerhard Wiese war für das Auschwitz-Verfahren zuständig, bis der Bundesgerichtshof im Februar 1969 die Beihilfe-Theorie der Ankläger verwarf, drei Monate vor der Entscheidung zur kalten Verjährung.
+
 ---
 
 ## Weiterdenken

@@ -2,7 +2,7 @@
 title: "Wie werden gewöhnliche Menschen zu Tätern?"
 date: 2026-10-10
 erstellt: 2026-10-10
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-22
 description: "Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren."
 raetsel: "Einer reicht das Blatt weiter. Einer behält die Hände leer."
 panorama-art: wachsend
@@ -203,6 +203,8 @@ Wo das Wissen ankam, weckte es selten Mitgefühl. Nach der Kriegswende 1942/43 l
 
 Dass Menschen eine Auskunft meiden, die sie in die Pflicht nähme, lässt sich auch messen. Wer nachsehen kann, was die eigene Wahl einem anderen antut, es aber lassen darf, lässt es in vier von zehn Fällen, und die Großzügigkeit sinkt dabei um 15,6 Prozentpunkte ([Vu u. a. 2023](https://doi.org/10.1037/bul0000398), Meta-Analyse). Das Nichtwissen schützt das Selbstbild, man hätte ja anständig gehandelt, wenn man es gewusst hätte ([Grossman & van der Weele 2016](https://doi.org/10.1093/jeea/jvw001), Modell mit Experimenten), und gewolltes Nichtwissen ist nach einer Übersichtsarbeit keine Ausnahme, sondern ein Werkzeug, auch zum Schutz vor dem eigenen Gefühl ([Hertwig & Engel 2016](https://doi.org/10.1177/1745691616635594), Übersichtsarbeit). Gemessen wurde das an Spielen um kleine Summen, ohne Terror und ohne Krieg. Dass es in einer Diktatur ebenso wirkt, ist ein Schluss, kein Befund.
 
+Vor Gericht wird aus dem Dabeisein eine Schuldfrage. Im Frankfurter Auschwitz-Prozess hielten die Ankläger um Fritz Bauer schon den Dienst im Lager für Beihilfe. Der Bundesgerichtshof verwarf das 1969: Dann wäre auch der Arzt schuldig, der im Lager Kranke behandelt und gerettet hat. Seit dem Fall Gröning 2016 genügt ein umgrenzter Beitrag zum organisierten Morden, auch ohne eigenhändige Tat ([BGH 3 StR 49/16](https://www.hrr-strafrecht.de/hrr/3/16/3-49-16-1.php), Beschluss), und 2024 bestätigte das Gericht die Verurteilung einer Stenotypistin des Lagers Stutthof, die vom Morden wusste und weiterarbeitete ([BGH 2024](https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2024/2024166.html), Pressemitteilung). Alles, was im Lager geschah, wird dem Einzelnen auch heute nicht zugerechnet.
+
 **Die Stimmen**
 
 - **[[Götz Aly — Wie konnte das geschehen#Sie wussten es|Götz Aly]]:** Die Deutschen wussten es, das zeigen Tagebücher und Feldpost; Thomas Mann rief ihnen zu, sie wüssten es und wollten es lieber nicht wissen, und am Tisch der Stuttgarterin Anna Haag fürchteten 1941 auch die Regimegegner die Rache mehr als Hitlers Sieg.
@@ -213,6 +215,7 @@ Dass Menschen eine Auskunft meiden, die sie in die Pflicht nähme, lässt sich a
 - **[[Jens-Christian Wagner — Buchenwald und deutsche Erinnerung#Der Zaun war die Gesellschaft|Jens-Christian Wagner]]:** Das System beruhte geradezu auf Mitwisserschaft, und das Mitmachen bis zum letzten Tag war ihre Folge.
 - **[[Geistesblitz/Wolfgang Niess — Der 9. November#1938 Die Bühne für einen bestellten Volkszorn|Wolfgang Niess]]:** Nach dem Pogrom wurde das Morden den Blicken der Bevölkerung entzogen; die eigene Nachbesprechung der Note schränkt ein, das gelte für die Gaskammern, nicht für den Raub.
 - **[[Franziska Davies — Der Holodomor#Man konnte es wissen|Franziska Davies]]:** Über den Hunger in der Ukraine 1932/33 gilt dasselbe in anderem Land: Man konnte es wissen, wenn man es wissen wollte.
+- **[[Gerhard Wiese — Anklaeger im Auschwitz-Prozess#„Schlicht gesagt, sauer“|Gerhard Wiese]]:** Der Ankläger im Auschwitz-Prozess stellte 1965 den Antrag, jeden, der dort tätig war, wenigstens wegen Beihilfe zu bestrafen; die Höhe der Strafe solle sich nach dem richten, was er tat. Das Gericht folgte ihm nicht.
 
 <details><summary>Weitere Stimmen (6)</summary>
 
@@ -247,6 +250,7 @@ Dass Menschen eine Auskunft meiden, die sie in die Pflicht nähme, lässt sich a
 | 08.12.2026 | [[Denker/Shida Bazyar — Die Luecken#Genügt es, dass sie es wollten?\|Shida Bazyar — Die Lücken]] | Gedankenlos oder überzeugt, vom Roman her: die Entscheidung ohne Begründung, neben Mann 2000, Browning 2025 und Alys Vorteilen · neu Bazyar |
 | 13.12.2026 | [[Geistesblitz/Susan Benesch und Cathy Buerger — Wie aus Worten Gewalt wird#Milwaukee, Dezember 2026|Susan Benesch und Cathy Buerger — Wie aus Worten Gewalt wird]] | Gehorsam, Gruppe oder Gelegenheit: der Anschlag auf die Moschee in Milwaukee am Raster des Dangerous Speech Project (Reinheit, Angriff auf Frauen, Spiegelvorwurf), Benzin, Geysir, Gegenrede; Bandura 1975 (Entmenschlichung und geteilte Verantwortung) |
 | 15.12.2026 | [[Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich#Heraus aus dem Ich, hinein in was?\|Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich]] | Gedankenlos oder überzeugt, am japanischen Zen im Krieg: Ichikawa, Ives 2001 |
+| 22.12.2026 | [[Gerhard Wiese — Anklaeger im Auschwitz-Prozess#Was wurde aus der Einheitstheorie?\|Gerhard Wiese — Ankläger im Auschwitz-Prozess]] | Was weiß, wer nur dabei ist, als Rechtsfrage: Bauers Einheitstheorie, Widerspruch von Ormond und (bis 1966) Raabe, Zustimmung von Kaul, BGH 1969 (der Arzt als Gegenbeispiel), Demjanjuk 2011, Gröning 2016, Stutthof 2024 · neu Wiese |
 
 ---
 
