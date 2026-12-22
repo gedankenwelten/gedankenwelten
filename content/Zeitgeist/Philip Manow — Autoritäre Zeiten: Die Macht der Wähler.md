@@ -252,7 +252,7 @@ Das ist der Gegenpunkt zur rein formal-bildungsbürgerlichen Lösung. Das Proble
 > Die Rechte ist kein spontanes Phänomen. Sie ist organisiert, finanziert und international vernetzt:
 > - **Orbán** baut seit 15 Jahren aktiv Infrastruktur auf — CPAC Europe, das Mathias Corvinus Collegium in Budapest, die European Conservatives and Reformists-Fraktion im EU-Parlament
 > - **Elon Musk** kauft Twitter/X und macht es gezielt zur Plattform für Rechtsaußen weltweit — inklusive direkter Einmischung in den deutschen Wahlkampf 2025
-> - Die **AfD** hat dokumentierte Verbindungen zu russischen Netzwerken und Voice of Europe
+> - Bei der **AfD** gibt es einen Verdacht gegen einen Einzelnen: Gegen den Europaabgeordneten Petr Bystron wird ermittelt, weil er über das prorussische Portal *Voice of Europe* Geld bekommen haben soll; er bestreitet das ([Tagesschau, Dezember 2026](https://www.tagesschau.de/ausland/europa/treffen-rechtes-netzwerk-prag-100.html))
 > - **Peter Thiel**, **JD Vance** und das Silicon-Valley-Umfeld entwickeln eine kohärente technofaschistische Ideologie — kein Protest, sondern Programm
 >
 > Das ist nicht Reaktion auf strukturelle Benachteiligung — das ist **Strategie mit Kapital und Infrastruktur dahinter**.

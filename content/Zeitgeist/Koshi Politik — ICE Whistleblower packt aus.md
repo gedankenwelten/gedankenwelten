@@ -35,7 +35,7 @@ Quelle: [Das kann Sie doch UNMÖGLICH überstehen oder? ICE Whistleblower packt 
 
 ### Der Whistleblower
 
-Der **ehemalige stellvertretende Chefjurist von ICE** kündigt seinen Job, um vor dem Kongress aussagen zu können — ohne arbeitsrechtliche Konsequenzen fürchten zu müssen. Er war beauftragt worden, die juristische Ausbildung neuer ICE-Kadetten zu überwachen.
+Der **ehemalige stellvertretende Chefjurist von ICE**, so nennt ihn Koschi (*assistant chief counsel* war sein Titel), kündigt seinen Job, um öffentlich aussagen zu können. Er heißt Ryan Schwank. Koschi spricht von einer Anhörung vor dem Kongress *(es war ein Forum der Demokraten → [[#Faktencheck|Faktencheck]])*. Er war beauftragt worden, die juristische Ausbildung neuer ICE-Kadetten zu überwachen.
 
 ### Was er enthüllt
 
@@ -87,8 +87,11 @@ Koschi: Klassische Trump-Wähler auf dem Land — die jetzt zwei Stunden zum nä
 
 ## Faktencheck
 
-> [!success] Bestätigt
-> **Ausbildungszeit um 240 Stunden gekürzt** — Direkt aus Whistleblower-Aussage vor Kongress. Der Whistleblower benennt konkrete Stunden (von 584 auf ~344). Kongressprotokolle sind öffentlich zugänglich.
+> [!warning] Vereinfacht — „vor dem Kongress“
+> Schwank sprach am 23.02.2026 vor Mitgliedern des Kongresses, aber auf einem Forum, das zwei Demokraten leiteten, Senator Richard Blumenthal und der Abgeordnete Robert Garcia. Es gehört zu einer Reihe solcher Foren, mit denen die Demokraten Missstände im Heimatschutzministerium zeigen wollen. *(Korrigiert am 22.12.2026: Wir hatten „vor dem Kongress“ ungeprüft übernommen.)* Quelle: [USA Today, 23.02.2026](https://www.usatoday.com/story/news/nation/2026/02/23/ice-is-teaching-cadets-to-violate-the-constitution-former-dhs-attorney-testifies/88834696007/)
+
+> [!warning] Aussage belegt, vom Ministerium bestritten
+> **Ausbildungszeit um 240 Stunden gekürzt** — So sagt es Schwank, von 584 Stunden ausgehend; das wären gut 40 Prozent. Das Heimatschutzministerium widerspricht: Es seien dieselben Stunden wie immer, nur auf weniger Wochen verteilt, und Verfassung und Gewaltanwendung würden weiter gelehrt. Quelle: [USA Today, 23.02.2026](https://www.usatoday.com/story/news/nation/2026/02/23/ice-is-teaching-cadets-to-violate-the-constitution-former-dhs-attorney-testifies/88834696007/)
 
 > [!success] Bestätigt
 > **Begnadigte Januar-6-Verurteilte (Proud Boys, Oath Keepers) bei ICE rekrutiert** — Mehrfach berichtet. Trump begnadigte hunderte Januar-6-Verurteilte; Berichte über Rekrutierung bei ICE sind bestätigt. Quelle: ProPublica, The Guardian

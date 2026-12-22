@@ -36,7 +36,7 @@ Quelle: [Positive Psychologie: Was wir für ein erfülltes Leben wirklich brauch
 > [!info] Wer spricht?
 > **Prof. Dr. Judith Mangelsdorf** (*1984, Berlin*) — erste volle Professorin für Positive Psychologie im deutschsprachigen Raum, seit 2021 an der Deutschen Hochschule für Gesundheit und Sport (DHGS) in Berlin, wo sie den Masterstudiengang *Positive Psychologie & Coaching* leitet.
 >
-> Ihr Weg führte über ein Doppelstudium in Mathematik und Musik zur Psychologie, dann mit einem Fulbright-Stipendium an die University of Pennsylvania — in den Master of Applied Positive Psychology bei Martin Seligman, Barbara Fredrickson und Jonathan Haidt. Sie kommt also aus dem Zentrum des Fachs, dessen Grundannahmen sie hier von innen korrigiert. Promotion 2017 an der FU Berlin, ausgezeichnet von der International Positive Psychology Association als weltweit beste Dissertation des Fachs.
+> Ihr Weg führte über ein Doppelstudium in Mathematik und Musik zur Psychologie, dann mit einem Fulbright-Stipendium an die University of Pennsylvania — in den Master of Applied Positive Psychology bei Martin Seligman. Sie kommt also aus dem Zentrum des Fachs, dessen Grundannahmen sie hier von innen korrigiert. Promotion 2017 an der FU Berlin, ausgezeichnet von der International Positive Psychology Association als weltweit beste Dissertation des Fachs.
 >
 > Ihr zentraler eigener Befund widerspricht der romantischen Idee, dass Reifung Leid voraussetzt: Auch überwältigend *schöne* Erfahrungen lassen Menschen dauerhaft wachsen — postekstatisches Wachstum wirkt langfristig ähnlich stark wie posttraumatisches ([Meta-Analyse, *Psychological Bulletin* 2019](https://doi.org/10.1037/bul0000173)).
 >
@@ -213,7 +213,7 @@ Die Positive Psychologie schleppt eine ernsthafte Kritik mit sich, und sie gehö
 
 Was dieses Gespräch dagegensetzt, kommt aus dem Fach selbst. Die Individualisierungsfalle wird hier von einer Vertreterin der Disziplin als „blanker Unsinn" bezeichnet. Erfolg gilt als Kostenfaktor des Wohlergehens statt als sein Beleg. Gerechtigkeit wird zur Bedingung erklärt, ohne die Wohlergehen nicht zu haben ist. Das ist ungefähr das Gegenteil dessen, was Ehrenreich beschreibt.
 
-Das Gewicht dieser Korrektur wächst noch, wenn man weiß, wo Mangelsdorf herkommt: Ihren Master hat sie in Pennsylvania bei Seligman, Haidt — und bei Barbara Fredrickson gemacht, deren Zahl später fiel. Eine Schülerin dieser Schule ist es, die das Fach heute von der individuellen auf die systemische Frage umstellt. Fächer korrigieren sich selten von außen; wenn es geschieht, dann meistens so.
+Das Gewicht dieser Korrektur wächst noch, wenn man weiß, wo Mangelsdorf herkommt: Ihren Master hat sie in Pennsylvania bei Martin Seligman gemacht, dem Begründer des Fachs. Eine Schülerin dieser Schule ist es, die das Fach heute von der individuellen auf die systemische Frage umstellt. Fächer korrigieren sich selten von außen; wenn es geschieht, dann meistens so.
 
 Zwei Vorbehalte bleiben trotzdem stehen.
 

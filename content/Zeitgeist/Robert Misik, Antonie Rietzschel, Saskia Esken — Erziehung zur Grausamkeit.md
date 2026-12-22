@@ -93,6 +93,8 @@ Dafür hat er einen Befund, den er für messbar hält: Wer Anhänger einer recht
 
 Auf den Vorwurf der Pathologisierung antwortet er gelassen. Man könne Effekte auf die Psyche nicht ohne das Vokabular der Psychologie beschreiben, und das betreffe jeden: Wir alle seien keine rein rationalen Apparate. Adorno sei weiter gegangen und habe in den sechziger Jahren von einer Paranoia gesprochen, die der Geisteskrankheit ähnlich sei. [So weit würde er nicht gehen](https://www.youtube.com/watch?v=zyujcCS9h2k&t=1058).
 
+**Aus einem zweiten Gespräch.** Im Podcast *Einmischen!*, online seit dem 18. Oktober 2026, fragt ihn Jenny Günther, was die Mitautorschaft für die Verantwortung des Einzelnen heißt. „Selber schuld“ will er nicht sagen. Es sei „eine Mischung aus Selbstverantwortung und nicht sehen wollen“, und trotzdem seien die Leute auch Opfer dessen, was ihnen geschieht ([▶ 44:24](https://www.youtube.com/watch?v=U1mQ_g-e-Ac&t=2664)). Dann folgt der Satz, der auf dem taz-Podium so nicht fällt: dass „das erste Opfer des Faschisten ja der Faschist selber ist“, denn er werde unglücklicher und im Unglück gehalten ([▶ 45:09](https://www.youtube.com/watch?v=U1mQ_g-e-Ac&t=2709)).
+
 > [!note] Eigene Einschätzung
 > Die Stärke dieses Ansatzes ist die Verschiebung der Frage. Die Forschung zur AfD fragt meist, *wer* sie wählt und *warum*. Misik fragt, was die Zugehörigkeit danach mit einem macht, und das ist eine Frage über Zeit, die man nur über Jahre beobachten kann. Der Satz von den „Co-Autoren“ hält dabei etwas fest, das in der Debatte oft verloren geht: Wer nur von Verführung spricht, spricht den Verführten die Verantwortung ab, und wer nur von Verantwortung spricht, übersieht, wie viel Druck auf ihnen liegt. Wie belastbar der Befund vom Unglücklicherwerden ist, prüft die [[#Erst unglücklich, dann euphorisch|Nachbesprechung]].
 
@@ -417,6 +419,10 @@ Die schönste Auflösung des Abends liefert eine Megastudie mit 32.000 Amerikane
 ---
 
 ## Verbindungen
+
+### → [[Gedanken/Gefangene des Systems — Elitenerziehung und die Verrohung der Macht#Verstehen ist nicht entschuldigen|Gefangene des Systems — Elitenerziehung und die Verrohung der Macht]]
+
+Beide Texte halten zwei Sätze zugleich fest: Jemand ist geformt worden, und er bleibt verantwortlich. Der Blick geht in verschiedene Richtungen. Dort geht es um Mächtige und um das, was ihre Kindheit aus ihnen gemacht hat, bei Misik um Anhänger und um das, was die Agitation mit Erwachsenen macht. Die Brücke ist unsere.
 
 ### → [[Amlinger und Nachtwey — Zerstoerungslust demokratischer Faschismus]]
 

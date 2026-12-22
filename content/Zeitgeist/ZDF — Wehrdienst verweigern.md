@@ -421,7 +421,7 @@ beschreibt, hat die Forschung seit gut fünfzehn Jahren einen Namen: *moral inju
 Psychiater Jonathan Shay prägte ihn an Vietnam-Veteranen und meinte den Verrat dessen, was richtig ist, durch eine
 legitime Autorität in einer Lage, in der viel auf dem Spiel steht ([Shay 2014](https://doi.org/10.1037/a0036090)). Brett Litz und
 Kollegen rückten den eigenen Anteil in die Mitte: Ereignisse, in denen man *„perpetrating, failing to prevent, or
-bearing witness to acts that transgress deeply held moral beliefs“* erlebt ([Litz et al. 2009, Review](https://doi.org/10.1016/j.cpr.2009.07.003)). PTBS ist im Kern eine Angststörung. Bei der moralischen Verletzung stehen Schuld,
+bearing witness to acts that transgress deeply held moral beliefs“* erlebt ([Litz et al. 2009, Review](https://doi.org/10.1016/j.cpr.2009.07.003)). PTBS galt lange als Angststörung; seit 2013 führt das US-Handbuch DSM-5 sie in einer eigenen Gruppe, den trauma- und belastungsbezogenen Störungen ([US-Zentrum für PTBS](https://www.ptsd.va.gov/professional/treat/essentials/dsm5_ptsd.asp)). Bei der moralischen Verletzung stehen Schuld,
 Scham und erschütterte Überzeugungen über Sinn und Glauben im Vordergrund ([Carey & Hodgson 2018](https://doi.org/10.3389/fpsyt.2018.00619)). Vockerodts Maske, sein *„Programm vom Computer“*, und seine Frage an das fünfte Gebot
 gehören eher hierher als zur Angst.
 

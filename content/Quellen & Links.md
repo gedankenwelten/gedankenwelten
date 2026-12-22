@@ -6605,6 +6605,7 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | | |
 |---|---|
 | **Video** | [Erziehung zur Grausamkeit – taz Talk mit Robert Misik in Kooperation mit der FES](https://www.youtube.com/watch?v=zyujcCS9h2k) — taz, 04.11.2026, 1:55 h, Moderation Jan Feddersen |
+| **Zweites Gespräch** | [Robert Misik - Erziehung zur Grausamkeit](https://www.youtube.com/watch?v=U1mQ_g-e-Ac) — Einmischen! Politik Podcast, Jenny Günther, 18.10.2026, 1:14 h; Transkript `Gedankenwelten/Transkripte/Misik_Einmischen_Transkript.txt` (YouTube-Autountertitel, 42:40–45:50 nachgehört) |
 | **Veranstaltung** | [taz.de/!vn6221346](https://taz.de/!vn6221346/) |
 | **Buch** | Robert Misik: *Erziehung zur Grausamkeit. Die Massenpsychologie des Neuen Faschismus* (edition suhrkamp 2026) |
 | **Notiz** | [[Zeitgeist/Robert Misik, Antonie Rietzschel, Saskia Esken — Erziehung zur Grausamkeit]] |

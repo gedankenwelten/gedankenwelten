@@ -234,7 +234,7 @@ Kempers „Technofaschismus" der Milliardäre deckt sich präzise mit Ditterts �
 Spannungsbrücke: Steinke/Marinić verhandeln, wo die Grenze der Meinungsfreiheit liegt, wenn der *Staat* sie einschränkt; Dittert zeigt die andere Bedrohung — die privaten Plattformen, die durch Bullshit den Boden der Faktizität auflösen, auf dem Meinungsfreiheit überhaupt erst Sinn ergibt.
 
 ### → [[Denker/Jonathan Haidt — Kann ein gespaltenes Amerika heilen]]
-Haidt liefert die psychologisch-evolutionäre Erklärung für Ditterts „archaische Stammeslogik": Social-Media-Architektur kapert moralische Stammesinstinkte — und zerreibt gerade die Mäßigung (die konservative Mitte) zuerst.
+Haidt nennt die Stammesnatur einen Grundzug menschlichen Zusammenlebens: Sie machte große Gesellschaften erst möglich und bringt zugleich ständigen Konflikt. Das passt zur „archaischen Stammeslogik“, von der Dittert und Marinić sprechen. Die zweite, die der Tech-Milliardäre, kommt in seinem Gespräch von 2016 nicht vor. Das Internet nennt er dort nur als eine Ursache der Spaltung unter mehreren, von Algorithmen spricht er nicht. Die Brücke ist unsere.
 
 ### → [[Panorama/NoAfD]]
 Dasselbe Drehbuch, anderer Schauplatz: Was Musk in Großbritannien vorführt (rechtsextreme Kräfte finanzieren, über X amplifizieren, Migration als Vehikel, EU als Feindbild), zieht er über seine Nähe zu Weidel auch in Deutschland durch. Großbritannien ist das Frühwarnsystem für das deutsche Schema — die AfD als lokaler Knoten eines transnationalen Netzes.

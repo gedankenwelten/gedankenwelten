@@ -68,7 +68,7 @@ Es gibt hier niemanden, den man ungeprüft zitieren kann. Das ist kein Mangel de
 | **[[Sari Nusseibeh — Die Geduld des Philosophen\|Sari Nusseibeh]]** (842) | Philosoph, Präsident der Al-Quds-Universität, gewaltfreier Widerstand seit den 70ern | Warum nahm Schahrazad kein Messer mit? Weil der Nachfolger schlimmer gewesen wäre. |
 | **[[Dror Etkes — Die Landkarte der Besatzung\|Dror Etkes]]** (843) | Kartograf der Besatzung (Kerem Navot), selbst in einer Siedlung aufgewachsen | „Es fehlen nur zwei Wörter: die einzige Demokratie *für Juden* im Nahen Osten." |
 
-Vier Israelis, drei Palästinenser. Fünf Männer, zwei Frauen — eine Schieflage, die dem Sampling der Reise gehört, nicht diesem Panorama, und die man beim Lesen mitführen sollte.
+Fünf Israelis, zwei Palästinenser. Sechs Männer, eine Frau — eine Schieflage, die dem Sampling der Reise gehört, nicht diesem Panorama, und die man beim Lesen mitführen sollte.
 
 ## Wo sie auseinandergehen
 
@@ -127,14 +127,16 @@ Es ist ein **Nicht-Sehen**. Die einzige Diagnose, die alle sieben teilen, und di
 
 Zwei kleinere Übereinstimmungen laufen mit. **Niemand verteidigt diese Regierung** — selbst Medad, der Likud wählen will und Netanjahu für nicht korrupt hält, lobt Ben-Gvir und Smotrich nur mit dem Argument, sie seien zu unerfahren, um die Bürokratie zu überrollen. Das ist keine Zustimmung, das ist eine Entwarnung. Und **die Siedlungen bleiben in jeder Erzählung**: Der Siedler sagt es aus Überzeugung, der Kartograf aus Resignation, der Geheimdienstchef aus Machtarithmetik. Wer in Berlin über Räumung spricht, sollte wissen, dass vor Ort niemand mehr damit rechnet.
 
-## Und keiner sieht es bei sich
+## Und wer sieht es bei sich?
 
-Alle sieben beschreiben das Nicht-Sehen bei den anderen. Bei der Presse, beim Publikum, in den Schulbüchern, in Berlin. Keiner beschreibt eines bei sich.
+Meist ist es das Nicht-Sehen der anderen. Der Presse, des Publikums, der Schulbücher, Berlins. Drei aber erzählen es auch von sich. Ayalon sah als Kind die Palästinenser nicht, die neben ihm lebten, „weil es ein Traum war“. Etkes sah in seiner ganzen Schulzeit keine Karte mit der Grünen Linie. Und Zeigen lebte neun Jahre in dem, was er sein politisches Koma nennt, in der Fantasie, man könne mit der Besatzung leben, weil andere den Preis zahlen: „Ich schäme mich dafür.“
 
-Das ist die unbequemste Stelle dieses Panoramas, und sie liegt nicht in Israel.
+Alle drei sprechen in der Vergangenheit. Was man gerade jetzt nicht sieht, kann keiner erzählen. Das ist die unbequemste Stelle dieses Panoramas, und sie liegt nicht in Israel.
+
+*(Korrigiert am 22.12.2026: Hier stand, keiner der sieben beschreibe ein Nicht-Sehen bei sich selbst. Auch die Zählung oben war falsch.)*
 
 > [!question] Weitergedacht
-> Wenn alle sieben dasselbe Nicht-Sehen beschreiben und keiner von ihnen ihm entkommen ist — was ist dann die Wahrscheinlichkeit, dass wir, die wir das aus dreitausend Kilometern Entfernung lesen, gerade klar sehen? Und woran würden wir es merken?
+> Wenn alle sieben dasselbe Nicht-Sehen beschreiben und die drei, die es bei sich fanden, es erst im Rückblick sahen — was ist dann die Wahrscheinlichkeit, dass wir, die wir das aus dreitausend Kilometern Entfernung lesen, gerade klar sehen? Und woran würden wir es merken?
 
 ## Was daraus für uns folgt
 
@@ -150,7 +152,7 @@ Vier Lücken, und die erste ist die größte.
 
 - **Keine Stimme aus Gaza.** Ausländische Reporter kommen nicht hinein; das ist selbst ein Befund, aber es bleibt die größte Lücke. Alles, was hier über Gaza gesagt wird, ist Aussage über einen Ort, den keiner der sieben betreten durfte.
 - **Keine religiöse Stimme, keine Hamas-nahe Stimme, keine Stimme aus der israelischen Mitte** — die schweigende Mehrheit, von der Ayalon spricht, kommt in keinem der sieben Gespräche selbst zu Wort.
-- Nur zwei der sieben sind Frauen. Abu Eid weist im Gespräch selbst darauf hin, dass die interessanten Figuren an der palästinensischen Basis stünden — dorthin ist die Kamera nicht gefahren.
+- Nur eine der sieben ist eine Frau. Abu Eid weist im Gespräch selbst darauf hin, dass die interessanten Figuren an der palästinensischen Basis stünden — dorthin ist die Kamera nicht gefahren.
 - Die Reise fand vor der **Knesset-Wahl am 27. Oktober 2026** statt. Ayalons Prognose — Netanjahu kann keine Koalition bilden, aber niemand sonst auch — ist überprüfbar. Danach ist dieses Panorama zur Hälfte historisch.
 
 ## Die Notes
@@ -196,6 +198,6 @@ Zwei ausländische Ärzte, die in Gaza operiert haben, schließen die Lücke „
 > [!question] Was Sokrates vielleicht gefragt hätte
 > - Sieben Zeugen, kein Konsens — und trotzdem erwarten wir von einer Nachrichtenlage, dass sie uns sagt, was der Fall ist. Was wäre die ehrliche Form, über einen Konflikt zu berichten, in dem die besten Kenner einander widersprechen?
 > - Jeder der sieben ist an einer Stelle belegbar im Recht und an einer anderen belegbar im Unrecht. Ändert das etwas daran, wie viel Gewicht ihre *übrigen* Aussagen verdienen — oder ist genau das der Normalfall bei jedem Menschen, den wir zitieren?
-> - Alle sieben beschreiben ein Nicht-Sehen bei den anderen. Keiner beschreibt eins bei sich. Ist das Zufall der Auswahl, oder ist die Blindheit für die eigene Blindheit die eigentliche Konstante?
+> - Alle sieben beschreiben ein Nicht-Sehen bei den anderen, drei auch bei sich, und die drei nur im Rückblick. Ist das Zufall der Auswahl, oder ist die Blindheit für die gegenwärtige Blindheit die eigentliche Konstante?
 > - Nusseibeh sagt, es könne hunderte Jahre dauern, und er meint es nicht resigniert. Was unterscheidet diese Geduld von der Bequemlichkeit derer, die nichts tun wollen — außer dem Ort, an dem der Geduldige wohnt?
 > - Wenn Europa Bio-Eier streng kennzeichnet und Siedlungsprodukte nicht, obwohl ein Gericht es verlangt: Welche Erklärung bleibt außer der politischen — und was folgt daraus für unsere Rede von der eigenen Regeltreue?

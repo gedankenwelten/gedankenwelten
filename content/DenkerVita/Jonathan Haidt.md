@@ -142,7 +142,7 @@ Wir lesen Crockett als Übersetzung von Haidts Moralpsychologie in die Plattform
 - [[Denker/Jonathan Haidt — Kann ein gespaltenes Amerika heilen]] — das Gespräch mit Chris Anderson von 2016: Stammesnatur, Abscheu und Wut, negative Parteilichkeit, die moralische Matrix
 - [[Zeitgeist/MDR exactly — Kinder im Burnout]] — beide Thesen Haidts ohne seinen Namen: zu geschützte Kindheiten (Roessner) und soziale Medien als Ursache (Kolleck); der Faktencheck prüft den Kausalsatz
 - [[Panorama/Was schuetzt Kinder vor dem Druck aus dem Netz|Was schützt Kinder vor dem Druck aus dem Netz?]] — Haidt als Stimme zu Ursache, handyfreier Schule, Altersgrenzen und freiem Spiel
-- [[Denker/Markus Gabriel — Was ist Realitaet|Markus Gabriel — Was ist Realität?]] — Gabriel nennt die Plattformen mit Blick auf Haidts Forschung Wirtschaftsverbrechen; der Faktencheck ordnet die Studienlage ein
+- [[Denker/Markus Gabriel — Was ist Realitaet|Markus Gabriel — Was ist Realität?]] — nach Haidts Forschung gefragt, nennt Gabriel das Treiben der Plattformen Wirtschaftsverbrechen; der Faktencheck ordnet die Studienlage ein
 - [[Panorama/Politik - Verstehen|Politik — Verstehen]] — Haidts Moralpsychologie als Schicht: politische Zugehörigkeit als Gefühl
 - [[Panorama/Autoritaerer Internationalismus|Autoritärer Internationalismus — Die globale Rechte]] — seine Stammeslogik und die neue Achse lokal gegen global als moralpsychologische Analyse
 

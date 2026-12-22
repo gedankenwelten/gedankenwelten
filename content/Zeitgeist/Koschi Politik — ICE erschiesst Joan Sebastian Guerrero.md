@@ -161,7 +161,7 @@ Die Rhetorik-Brücke über den Atlantik: „Wir schieben nur kriminelle Verbrech
 
 ### → [[Koshi Politik — ICE Whistleblower packt aus]]
 
-Der mechanistische Unterbau: Ein ICE-Chefjurist sagt aus, dass Kadetten *gelehrt* werden, die Verfassung zu ignorieren. Wo diese Note den Einzelschuss als Systembefund liest, liefert die Whistleblower-Note die institutionelle Ursache — die „öffentliche Sicherheit"-Blankovollmacht ist kein Ausrutscher, sondern ausgebildete Praxis.
+Der mechanistische Unterbau: Ein früherer ICE-Jurist sagt aus, dass Kadetten *gelehrt* werden, die Verfassung zu ignorieren. Wo diese Note den Einzelschuss als Systembefund liest, liefert die Whistleblower-Note die institutionelle Ursache — die „öffentliche Sicherheit"-Blankovollmacht ist kein Ausrutscher, sondern ausgebildete Praxis.
 
 ### → [[Koschi Politik — Gute Nachrichten: Bondi raus, Supreme Court & Meinungswandel Immigration]]
 

@@ -202,7 +202,7 @@ Fromms Unterscheidung trifft Maas' Kern: Das Haben-Modus (KI gibt mir Antworten,
 
 ### → [[Jonathan Haidt — Kann ein gespaltenes Amerika heilen]]
 
-Haidt und Maas analysieren dieselben Algorithmus-Effekte: Plattformen belohnen Empörung und Zugehörigkeitssignal, nicht Nuancierung. Haidt fokussiert auf politische Polarisierung; Maas auf kognitive Konsequenzen für Bildung. Zwei Seiten desselben Problems.
+Maas beschreibt, wie der Algorithmus Polarisierung belohnt und Zwischentöne bestraft. Haidt spricht 2016 nicht über Algorithmen. Er nennt das Internet eine Ursache der politischen Spaltung unter mehreren und sucht die Wurzel tiefer, in der Stammesnatur des Menschen und in seinem Hang, nachträglich zu begründen, was er schon fühlt. Zusammen gelesen, und das ist unsere Brücke, trifft die Technik bei Maas auf eine Neigung, die es vor ihr gab.
 
 ### → [[Christoph Butterwegge — Armut NEU DENKEN]]
 

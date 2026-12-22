@@ -141,7 +141,7 @@ Die Europawahl-Erklärung sei simpel: Die Menschen haben zu wenig Geld. Moralisi
 
 ### Social Media als Wirtschaftsverbrechen
 
-[▶ 80:05](https://www.youtube.com/watch?v=_foOQbcKmqI&t=4805) — Mit Blick auf Jonathan Haidts Forschung zur Depression unter Social-Media-Nutzern diagnostiziert Gabriel „handfeste Wirtschaftsverbrechen": Tech-Plattformen sind Drogenkartelle, die Aufmerksamkeitsdrogen verkaufen. Kartellbildung, monopolistische Strukturen, absichtliche Suchtmechanismen.
+[▶ 80:05](https://www.youtube.com/watch?v=_foOQbcKmqI&t=4805) — Der Gesprächspartner bringt Jonathan Haidts Forschung zur Depression unter jungen Social-Media-Nutzern ein und fragt, was Gabriel dazu sagt. Gabriel geht auf Haidt nicht ein, er antwortet mit einem Urteil über die Plattformen: Das seien „handfeste Wirtschaftsverbrechen“ ([▶ 81:38](https://www.youtube.com/watch?v=_foOQbcKmqI&t=4898)). Tech-Plattformen sind für ihn Drogenkartelle, die Aufmerksamkeitsdrogen verkaufen. Kartellbildung, monopolistische Strukturen, absichtliche Suchtmechanismen.
 
 [▶ 83:54](https://www.youtube.com/watch?v=_foOQbcKmqI&t=5034) — Gabriel prognostiziert optimistisch, dass strafrechtliche Anklagen gegen Plattformunternehmen kommen werden. Der denkwürdige Moment: Zuckerbergs Auftritt im EU-Parlament, die Frage „How do you want to be remembered?" — man sehe kurz das Zögern, dann die Entscheidung, „das Böse zu tun."
 
@@ -182,7 +182,7 @@ Die Europawahl-Erklärung sei simpel: Die Menschen haben zu wenig Geld. Moralisi
 - Immanuel Kant: *Versuch die negativen Größen in die Weltweisheit einzuführen* (1763) — Von Gabriel als „das Einzige, was Sie von Kant lesen sollten" empfohlen
 - Simone de Beauvoir: *Pour une morale de l'ambiguïté* (1947) — Gabriels engste existentialistische Referenz
 - Thomas Scanlon: *What We Owe to Each Other* (1998) — Grundlegung der Ethik als gegenseitige Verpflichtung
-- Jonathan Haidt: *The Anxious Generation* (2024) — Depression und Social Media bei Jugendlichen
+- Jonathan Haidt: *The Anxious Generation* (2024) — Depression und Social Media bei Jugendlichen (der Gesprächspartner nennt Haidt, das Buch ergänzen wir)
 - W.V.O. Quine: *Word and Object* (1960) — „Inscrutability of Reference"
 - Margaret Levi: *New Moral Political Economy* — Stanford-Forschungsprogramm zu Wirtschaft und Moral
 - Nishida Kitarō: *Logik des Ortes (basho)* — Japanische Philosophie des „Enthaltenseins"

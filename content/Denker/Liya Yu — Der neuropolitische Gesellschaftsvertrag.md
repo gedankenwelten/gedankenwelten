@@ -112,7 +112,9 @@ Yus politisches Argument: Wenn Mentalisierung über den mPFC läuft und dieser b
 
 [▶ 1:01:21](https://www.youtube.com/watch?v=-GrWo_vzC_Q&t=3689) — Emile Bruneau (†) und Kollegen zeigten global, dass Menschen tatsächlich an Zivilisationshierarchien glauben — mittels der fiktiven „Ascent of Man"-Skala. In den USA: Amerikaner und Kanadier ganz oben, Araber und Muslime ganz unten. Diese blatante Dehumanisierung aktiviert andere Hirnregionen (inferiorer parietaler und frontaler Cortex) als reines Vorurteil — sie ist neuronal *distinkt*.
 
-[▶ 1:09:23](https://www.youtube.com/watch?v=-GrWo_vzC_Q&t=4154) — Verhaltenskonsequenzen: Ungarische Lehrer, die Roma-Schüler dehumanisierten (nicht nur ablehnten), schickten sie signifikant häufiger auf niedrigere Schulformen. Eine norwegische Studie zeigte, dass ekelauslösende Medienberichterstattung über Roma-Geflüchtete die Unterstützung für inklusive Sozialpolitik senkte. Sophie Trawalter (UVA) wies nach, dass *Superhumanisierung* schwarzer Patienten zu unzureichender Schmerzmedikation führt.
+[▶ 1:05:20](https://www.youtube.com/watch?v=-GrWo_vzC_Q&t=3920) — Verhaltenskonsequenzen: Yu verweist auf eine Studie mit ungarischen Lehrern. Wer Roma-Schüler dehumanisierte und nicht nur ablehnte, schickte sie eher auf niedrigere Schulformen. Genau genommen waren es *angehende* Lehrkräfte, die in zwei kleinen Experimenten Empfehlungen abgaben ([Bruneau u. a. 2019](https://doi.org/10.1177/1368430219845462), 29 und 161 Personen). In Deutschland zeigte sich die Benachteiligung bei angehenden Lehrkräften ebenfalls, hing dort aber mit Vorurteilen zusammen, nicht mit Entmenschlichung ([Civitillo u. a. 2022](https://doi.org/10.1037/pac0000609), Wiederholung).
+
+[▶ 1:09:14](https://www.youtube.com/watch?v=-GrWo_vzC_Q&t=4154) — Eine norwegische Studie zeigte, dass ekelauslösende Medienberichterstattung über Roma-Geflüchtete die Unterstützung für inklusive Sozialpolitik senkte. Sophie Trawalter (UVA) wies nach, dass *Superhumanisierung* schwarzer Patienten zu unzureichender Schmerzmedikation führt.
 
 ### Meta-Dehumanisierung — Wenn wir spüren, dass man uns entmenschlicht
 

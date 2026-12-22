@@ -136,9 +136,9 @@ Erstarren — ursprünglich eine Reaktion auf Raubtiere — ist auch die Reaktio
 
 [▶ 18:52](https://www.youtube.com/watch?v=-WU3_5S1NYI&t=1132) — Konformismus als Automatismus: Wenn jemand auf der Straße stehenbleibt und starrt, tun andere dasselbe. Passanten glaubten in einem Experiment sogar, ein Tier gesehen zu haben — obwohl keins da war. Das ist das Prinzip des *sozialen Beweises*: Wenn es die anderen tun, muss es einen Grund geben.
 
-[▶ 19:38](https://www.youtube.com/watch?v=-WU3_5S1NYI&t=1178) — **Solomon Asch** veröffentlichte 1951 sein bahnbrechendes Konformitätsexperiment. Was weniger bekannt ist: Asch war jüdischer Pole, der dem Nationalsozialismus entkommen war. Seine Forschungsfrage war nicht akademisch — sie war existenziell: *Wie ist es möglich, dass Millionen Menschen mitmachten?*
+[▶ 19:38](https://www.youtube.com/watch?v=-WU3_5S1NYI&t=1178) — **Solomon Asch** veröffentlichte 1951 sein bahnbrechendes Konformitätsexperiment. Die Doku rechnet ihn zu den US-Forschern, die, geprägt von den Erfahrungen mit dem totalitären NS-Regime, den Konformismus ins Zentrum stellten, um den Einfluss der Gruppe zu verstehen. Geflohen war er vor den Nationalsozialisten nicht: Geboren in Warschau, kam er 1920 mit seiner Familie in die USA.
 
-35 % der Teilnehmer gaben falsche Antworten, nur um sich der Gruppe anzupassen. Im Experiment mit der Doku-Gruppe beschreibt eine Probandin die Erfahrung:
+35 % der Teilnehmer gaben laut Doku falsche Antworten, nur um sich der Gruppe anzupassen *(gemeint ist gut ein Drittel der Antworten → [[#Faktencheck|Faktencheck]])*. Im Experiment mit der Doku-Gruppe beschreibt eine Probandin die Erfahrung:
 
 > *„Ich habe erst gezögert und meine eigene Wahrnehmung in Frage gestellt. Wenn man plötzlich als einzige zu einem anderen Ergebnis kommt, fühlt man sich bloßgestellt. Verletzlich. Ich habe mich isoliert gefühlt."*
 
@@ -148,7 +148,7 @@ Moukheiber unterscheidet zwei Arten:
 - **Kriminelle Nutzung** — das Hütchenspiel zeigt, wie Betrüger soziale Mechanismen perfekt ausnutzen: Menschenansammlung (sozialer Beweis), Komplizen die gewinnen (Bestätigung), Gruppenblick (Stress), Mitreißen (Konformismus). Die Passantin setzt ihr Geld ein — nicht wegen Gier, sondern wegen sozialer Programmierung.
 
 > [!note] Eigene Einschätzung
-> Asch hat sein Experiment nicht gemacht, weil er neugierig auf Psychologie war. Er hat es gemacht, weil er verstehen wollte, wie der Holocaust möglich war. Die 35 %-Zahl ist seither so oft zitiert worden, dass wir vergessen haben, was die Frage dahinter war: Wie viel Gehorsam ist dem Normalmenschen eingebaut? Die Antwort: mehr als uns lieb ist. Und Moukheiber fügt hinzu: Konformismus ist kein Defizit schwacher Charaktere. Er ist eine evolutionäre Lösung, die das soziale Überleben in kleinen Gruppen ermöglichte. Wir haben sie geerbt. Das Neue ist der *Kontext-Mismatch* — diese Strategien begegnen jetzt Facebook-Algorithmen, Populisten und Betrügern, die wissen, wie sie sie einsetzen.
+> Die Doku stellt Aschs Experiment in den Schatten des Nationalsozialismus. Die 35 %-Zahl ist seither so oft zitiert worden, dass man die Frage dahinter leicht vergisst: Wie viel Anpassung ist dem Normalmenschen eingebaut? Die Antwort: mehr als uns lieb ist. Und Moukheiber fügt hinzu: Konformismus ist kein Defizit schwacher Charaktere. Er ist eine evolutionäre Lösung, die das soziale Überleben in kleinen Gruppen ermöglichte. Wir haben sie geerbt. Das Neue ist der *Kontext-Mismatch* — diese Strategien begegnen jetzt Facebook-Algorithmen, Populisten und Betrügern, die wissen, wie sie sie einsetzen.
 
 ---
 
@@ -286,8 +286,10 @@ Die Konsequenz: Wer aufgeklärtes Denken will, kann das nicht als individuelles 
 
 ## Faktencheck
 
-> [!success] Bestätigt — Asch-Konformitätsexperiment (1951)
-> Solomon Asch veröffentlichte 1951 das Linienvergleichs-Experiment. Die 35 %-Rate ist korrekt und vielfach repliziert. Asché jüdisch-polnischer Hintergrund und Flucht vor dem Nationalsozialismus als Forschungsmotivation: biografisch belegt. Quelle: [Asch (1951), „Effects of group pressure upon the modification and distortion of judgments"](https://psycnet.apa.org/record/1952-00803-001)
+> [!success] Im Kern bestätigt — Asch-Konformitätsexperiment (1951)
+> Solomon Asch veröffentlichte 1951 das Linienvergleichs-Experiment, und der Befund wurde wiederholt, zuletzt 2023 in Bern. Das gute Drittel bezieht sich auf die *Antworten*, nicht auf die Teilnehmenden: Bei Asch folgten 37 von hundert Urteilen der falschen Mehrheit, etwa jeder Vierte gab nie nach. Quelle: [Asch (1951)](https://psycnet.apa.org/record/1952-00803-001) · [Asch 1955](https://doi.org/10.1038/scientificamerican1155-31) · [Franzen & Mader 2023](https://doi.org/10.1371/journal.pone.0294325)
+>
+> *Korrigiert am 22.12.2026: Hier stand, Asch sei vor dem Nationalsozialismus geflohen und habe deshalb geforscht. Das sagt die Doku nicht, und es stimmt nicht. Er wanderte 1920 als Kind mit seiner Familie in die USA aus ([EBSCO](https://www.ebsco.com/research-starters/psychology/solomon-asch-psychologist)).*
 
 > [!success] Bestätigt — Stereotypenbedrohung
 > Das Phänomen wurde 1995 von Claude Steele und Joshua Aronson beschrieben und vielfach repliziert. Isabelle Régnier und Pascal Huguet (Aix-Marseille) haben maßgebliche Folgestudien beigetragen. Quelle: [Steele & Aronson (1995), Journal of Personality and Social Psychology](https://psycnet.apa.org/record/1996-00437-001)

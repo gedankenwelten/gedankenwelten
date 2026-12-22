@@ -628,7 +628,7 @@ Röller trägt aus Brüssel die Lehre weiter, dass eine Abwahl die Leute nicht a
 
 ### → [[Denker/Jonathan Haidt — Kann ein gespaltenes Amerika heilen#Negative Parteilichkeit|Jonathan Haidt — Kann ein gespaltenes Amerika heilen?]]
 
-Die Folge behandelt das Abstrafen als Besonderheit dieser Wahl. Haidt beschreibt es als Normalfall amerikanischer Politik seit den Achtzigern: Die Abneigung gegen die andere Partei wiegt schwerer als die Bindung an die eigene. Neu wäre an 2026 dann nicht der Mechanismus, sondern wer ihm folgte. Und seine Unterscheidung von Wut und Abscheu schärft Röllers Hoffnung: Wut kann zurückpendeln, Abscheu kaum.
+Die Folge behandelt das Abstrafen als Besonderheit dieser Wahl. Haidt beschreibt es schon 2016 als wachsenden Zug der amerikanischen Politik und beruft sich dabei auf den Politologen Alan Abramowitz: Man stimmt immer mehr gegen die andere Seite und immer weniger für die eigene. Neu wäre an 2026 dann nicht der Mechanismus, sondern wer ihm folgte. Und seine Unterscheidung von Wut und Abscheu schärft Röllers Hoffnung: Wut kann zurückpendeln, Abscheu kaum.
 
 ### → [[Spuren/Abgewaehlt-kehrt-die-Demokratie-zurueck#Die These|Abgewählt — kehrt die Demokratie zurück?]]
 

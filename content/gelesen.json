@@ -310,8 +310,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 92,
-     "aufrufe": 106
+     "leser": 91,
+     "aufrufe": 105
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -484,11 +484,6 @@
      "aufrufe": 3
     },
     {
-     "pfad": "/Zeitgeist/Markus-Gabriel-Ethischer-Kapitalismus",
-     "leser": 2,
-     "aufrufe": 3
-    },
-    {
      "pfad": "/Denker/Agnes-Callard-Warum-lohnt-sich-ein-sokratisches-Leben",
      "leser": 2,
      "aufrufe": 2
@@ -580,6 +575,11 @@
     },
     {
      "pfad": "/DenkerVita/Blaise-Pascal",
+     "leser": 1,
+     "aufrufe": 2
+    },
+    {
+     "pfad": "/DenkerVita/Dagmar-Simonsen",
      "leser": 1,
      "aufrufe": 2
     },

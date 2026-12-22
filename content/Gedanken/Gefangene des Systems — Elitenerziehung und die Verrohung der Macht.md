@@ -440,6 +440,9 @@ Die Forschung ist im Text mit DOI verlinkt.
 ### → [[Panorama/Wie werden gewoehnliche Menschen zu Taetern|Wie werden gewöhnliche Menschen zu Tätern?]]
 Das wachsende Panorama zur Frage, die diese Note von oben stellt: Gedankenlosigkeit, Überzeugung, Gruppe, Gelegenheit. Die drei Kräfte sind eine Antwort für die Mächtigen; das Panorama hält die Antworten für die Vielen dagegen.
 
+### → [[Zeitgeist/Robert Misik, Antonie Rietzschel, Saskia Esken — Erziehung zur Grausamkeit#Was das Buch fragt Wie verändert sich ein Mensch?|Robert Misik, Antonie Rietzschel, Saskia Esken — Erziehung zur Grausamkeit]]
+Misik nennt den Faschisten das erste Opfer des Faschisten und lässt ihm trotzdem die Mitverantwortung. Das ist, so unsere Brücke, „Verstehen ist nicht entschuldigen“ von der anderen Seite: Hier geht es um Mächtige und ihre Kindheit, bei ihm um Anhänger und darum, was die Agitation mit ihnen macht.
+
 ### → [[Panorama/Was macht Schule mit uns|Was macht Schule mit uns?]]
 Wohin der Schluss dieser Note führt: Beschämen oder schonen, Sortieren nach Herkunft, und die Frage, wozu Schule da ist, wenn sie mehr lehren soll als das Funktionieren.
 

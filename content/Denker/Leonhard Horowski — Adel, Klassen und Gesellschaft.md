@@ -51,9 +51,9 @@ Daraus folgt etwas Unerwartetes: **Frauen konnten erben.** Wenn kein Sohn da ist
 
 ---
 
-## Versailles: keine Hybris, sondern Antwort auf eine Krise
+## Versailles: nicht einfach Hybris, auch Antwort auf eine Krise
 
-Versailles wird oft als Ausdruck königlichen Größenwahns verstanden. Das ist falsch.
+Versailles wird oft als Ausdruck königlichen Größenwahns verstanden. Horowski hält das für zu einfach: Der Bau sei „nicht einfach Hybris“, sondern logisch ([▶ 145:13](https://www.youtube.com/watch?v=lr1JYQ6ULaU&t=8713)). Gleich danach sagt er aber auch, Versailles sei „gleichzeitig auch Ausdruck von Hybris“, weil der König nach dem Kompromiss mit dem Adel auf alle Mittel seines Landes zugreifen und erobern konnte, was er wollte ([▶ 145:58](https://www.youtube.com/watch?v=lr1JYQ6ULaU&t=8758)).
 
 **Die Vorgeschichte — die Fronde (1648–1653):**
 Kardinal Richelieu hatte mit brutaler Zentralisierung regiert (Wer widerspricht, wird beseitigt). Das erzeugte eine Gegenreaktion: Die Fronde. Vier Jahre Bürgerkrieg — Adel, Klerus, Parlement, alle gegen die Krone. Der junge Ludwig XIV. musste aus Paris fliehen. Dieses Trauma prägte ihn lebenslang.
