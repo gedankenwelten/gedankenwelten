@@ -404,6 +404,10 @@ Kehnel zählt das Grundwasser zu dem, was man nicht privatisieren kann. Die BR-R
 
 Der Ökonom Johannes Euler nennt Commons eine „hergestellte soziale Form“ und das Commoning eine Versorgung, bei der Produktion und Nutzung verbunden bleiben. Kehnels Backhaus und Kühlhaus sind so ein Commoning, das verloren ging, ohne dass jemand einen Zaun baute (so unsere Lesart).
 
+### → [[Geistesblitz/Axel Hacke — Ueber die Heiterkeit#Der König hinter der Wand|Axel Hacke — Über die Heiterkeit]]
+
+Kehnel schult den Möglichkeitssinn an der Geschichte, der Schriftsteller Axel Hacke am Erzählen. Das Wort hat er von Robert Musil.
+
 ---
 
 ## Weiterdenken

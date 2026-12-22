@@ -86,6 +86,7 @@ Auf Instagram: [bossart_yves](https://www.instagram.com/bossart_yves/) (verlinkt
 - [[DenkerVita/Hartmut Rosa|Hartmut Rosa]] — im Gespräch mit Udo Marquardt führt Bossart Rosas Begriff des Weltverlusts ein: Wer viel gleichzeitig erledigt, blickt abends auf eine Leere zurück.
 - [[DenkerVita/Udo Marquardt|Udo Marquardt]] — sein Gast in der *Sternstunde* vom 17.05.2026; Bossart bringt das Ferien-Paradox und die Melodie als Bild für das ausgedehnte Jetzt ein, Marquardt bestätigt es aus eigener Erfahrung.
 - [[DenkerVita/Felwine Sarr|Felwine Sarr]] und [[DenkerVita/Tsitsi Dangarembga|Tsitsi Dangarembga]] — zwei afrikanische Stimmen, mit denen er im Abstand von viereinhalb Jahren sprach. In seiner letzten Sendung spielte er Dangarembga einen Ausschnitt aus dem Gespräch mit Sarr ein und ließ sie auf dessen Utopie antworten.
+- [[DenkerVita/Axel Hacke|Axel Hacke]] — schrieb ein Jahr nach *Trotzdem lachen* über die Heiterkeit und sprach darüber mit Barbara Bleisch in der *Sternstunde*. Wo Bossart das Lachen vom Spiel her versteht, erinnert Hacke daran, dass es auch ausgrenzt, und zieht das Lächeln vor.
 
 ---
 

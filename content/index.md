@@ -74,6 +74,10 @@ Die Gedankenwelten (luc)
 >
 > Er fand im Gehirn Anzeichen dafür, wie sich ein Mensch gleich entscheiden wird, Sekunden bevor der es selbst wusste. Warum der Hirnforscher John-Dylan Haynes den freien Willen trotzdem nicht begräbt.
 
+> **22.12.** — [[Geistesblitz/Axel Hacke — Ueber die Heiterkeit|Axel Hacke — Über die Heiterkeit]]
+>
+> Er schreibt heitere Geschichten und ist im Alltag kein heiterer Mensch. Axel Hacke sucht eine Haltung, die den Ernst des Lebens ansieht und dabei einen Schritt zurücktritt.
+
 > **20.12.** — [[Geistesblitz/Henning Beck — Wie lange brauchen wir Menschen noch|Henning Beck — Wie lange brauchen wir Menschen noch?]]
 >
 > Menschen verarbeiten keine Daten, sagt der Hirnforscher Henning Beck. Wo die Welt messbar ist, verliert der Mensch gegen die Maschine; wo sie offen ist, fängt sein Denken erst an.
@@ -82,11 +86,7 @@ Die Gedankenwelten (luc)
 >
 > Ob etwas allen gehört, steht nicht im Ding geschrieben. Johannes Euler erzählt die Commons als Geschichte des Unsichtbarmachens, von den Zäunen Englands bis zur Gütermatrix im Hörsaal.
 
-> **20.12.** — [[Geistesblitz/Ulrich Ott — Meditation und das Ich|Ulrich Ott — Meditation und das Ich]]
->
-> Das Gehirn sagt ständig voraus und erzählt sich dabei ein Ich. Meditation lockert dieses Modell in drei Stufen, und manchmal kommt dabei herauf, was lange im Keller lag.
-
-> → *1 weitere in* [[Geistesblitz]]
+> → *2 weitere in* [[Geistesblitz]]
 
 ### Kultur
 

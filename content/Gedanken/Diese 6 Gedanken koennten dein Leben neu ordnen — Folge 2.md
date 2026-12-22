@@ -250,6 +250,10 @@ Hampe steht zwischen zwei der sechs Sätze. Mit Wittgensteins § 109 behandelt e
 ### → [[Denker/Franziska Meier — Camus Die Pest|Franziska Meier — Der Krankheit einen Namen geben]]
 Der Camus davor, 1947. Rieux, der Erzähler der *Pest*, sagt bis zum Schluss nicht „ich“, Clamence sagt kaum etwas anderes. Meier liest die nüchterne Chronik als Schutz eines Arztes vor zu viel Licht, und die Nacht am Bett eines sterbenden Kindes als den Moment, in dem dieser Schutz versagt.
 
+### → [[Geistesblitz/Axel Hacke — Ueber die Heiterkeit#Das Ich auf der Bergwiese|Axel Hacke — Über die Heiterkeit]]
+
+Ein Gegenbeispiel zu Satz 5: Anderthalb Stunden lang sah der Schriftsteller Axel Hacke Regenwürmern und Pfützen zu und vergaß „dieses eigene, geschundene, belastete Ich“. Ob das schon Ferien von sich selbst sind oder nur eine Pause, bleibt offen.
+
 ---
 
 ## Weiterdenken

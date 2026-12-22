@@ -126,3 +126,4 @@ Zwei Philosophinnen, die das Fach aus dem Seminar holen. Callard will das Leben 
 - [[Omar Yaghi — Die Welt retten mit Chemie]] — als Moderatorin der Sternstunde Philosophie
 - [[Sternstunde Philosophie — Droht ein neuer Faschismus]] — als Moderatorin, mit Eva von Redecker und Damir Skenderovic
 - [[Helen Keller — Voelkerrecht zahnloser Tiger]] — als Moderatorin der Sternstunde Philosophie
+- [[Axel Hacke — Ueber die Heiterkeit|Axel Hacke — Über die Heiterkeit]] — als Moderatorin der Sternstunde Philosophie (24.12.2023); fragt, ob der heitere Blick von oben nicht in Nihilismus kippt und was er denen hilft, deren Alltag keinen Platz lässt

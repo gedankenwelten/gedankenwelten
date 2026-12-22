@@ -216,3 +216,7 @@ Drei Andockpunkte: (1) Seydacks Appell für öffentliche Räume ohne Konsumzwang
 ### → [[Zeitgeist/ARD Mitreden — Woher kommt die Wut der Gen Z|ARD Mitreden — Woher kommt die Wut der Gen Z?]]
 
 Eine Schülervertreterin fordert nach den Gen-Z-Protesten im Radio genau die Orte ohne Konsumzwang, die Seydack hier verlangt.
+
+### → [[Geistesblitz/Axel Hacke — Ueber die Heiterkeit#Was sie nicht ist|Axel Hacke — Über die Heiterkeit]]
+
+Petersdorffs gute Ironie und Hackes Heiterkeit liegen nah beieinander, beide leben von einem Schritt Abstand zu sich selbst. Der Schriftsteller Hacke fragt dazu, wie man dem Ernst des Lebens entgegentritt; Seydack beschreibt einen Humor, der ihm ausweicht (so unsere Gegenüberstellung).

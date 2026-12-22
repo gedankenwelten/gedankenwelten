@@ -148,6 +148,10 @@ den aufkommenden Kollektivismus macht ihn zu einer unbequemen, unparteiischen St
 
 Der Historiker leiht sich Musils Möglichkeitssinn, um Analogie und Prognose zu trennen: München sei keine Blaupause für Putin, man müsse aber damit rechnen, dass es so kommen könnte.
 
+### → [[DenkerVita/Axel Hacke|Axel Hacke]]
+
+Der Kolumnist holt den Möglichkeitssinn in den Alltag: Wer sich vorstellen kann, dass es auch anders sein könnte, komme aus dem Niedergedrücktsein heraus. Das Erzählen hält er deshalb für wichtig.
+
 ## Gedankenwelten-Notes
 
 - [[Denker/Robert Musil — Die Verwirrungen des Zoeglings Toerless]]

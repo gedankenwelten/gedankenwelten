@@ -7,6 +7,16 @@ tags:
 ---
 
 
+## Axel Hacke — Über die Heiterkeit
+
+| | |
+|---|---|
+| **Gespräch** | [Wie behalten wir unsere gute Laune, Axel Hacke?](https://www.youtube.com/watch?v=Kdjwj3CRpK0) (Sternstunde Philosophie, SRF, 24.12.2023, mit Barbara Bleisch, 59 Min.) |
+| **Philosophie** | [Freud, *Der Humor*](https://www.textlog.de/freud/aufsaetze/der-humor) · [Adorno, *Is Art Lighthearted?*](https://static1.squarespace.com/static/56aa69733c44d876d31d54de/t/64a077accf0db01a696dd933/1688237996942/Adorno%2C+Is+Art+Lighthearted%3F.pdf) · [Pola Groß 2019](https://doi.org/10.37307/j.1868-7806.2019.04.06) · [Van Reybrouck, *Ode aan de troost*](https://decorrespondent.nl/2927/ode-aan-de-troost/1df769e6-92e0-0c67-32b2-5297d9177a9f) |
+| **Forschung** | [Guo 2022](https://doi.org/10.1080/02699931.2022.2134094) · [Murdoch u. a. 2022](https://doi.org/10.1002/smi.3199) · [Samson & Gross 2012](https://doi.org/10.1080/02699931.2011.585069) · [Nils & Rimé 2012](https://doi.org/10.1002/ejsp.1880) · [Ford u. a. 2019](https://doi.org/10.1037/pspp0000200) |
+| **Notiz** | [[Geistesblitz/Axel Hacke — Ueber die Heiterkeit\|Axel Hacke — Über die Heiterkeit]] · Vita [[DenkerVita/Axel Hacke\|Axel Hacke]] |
+
+
 ## Benjamin Andrae — Nichts ist endgültig vorbei
 
 | | |

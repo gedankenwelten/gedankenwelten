@@ -240,3 +240,6 @@ Der Roman, der hier fehlt. Meier liest Camus über *Die Pest* von 1947, und dort
 ### → [[Alice Kaplan — Wie Der Fremde ein Klassiker wurde|Alice Kaplan — Wie Der Fremde ein Klassiker wurde]]
 Woher das Etikett kommt, das diese Einführung wie fast alle trägt. Kaplan zeigt im Verlagsarchiv, wie eine Werbeanzeige in *Publishers Weekly* 1946 Camus in Amerika zum Existenzialisten machte, ein Wort, das er verabscheute, und wie eine Übersetzung aus Meursaults Gleichgültigkeit Unentschlossenheit werden ließ.
 
+### → [[Geistesblitz/Axel Hacke — Ueber die Heiterkeit#Untröstlich und heiter|Axel Hacke — Über die Heiterkeit]]
+
+Barbara Bleisch fragt den Schriftsteller Axel Hacke, ob der Blick von oben nicht ins Absurde kippt, so wie bei Ziegler auf dem Pariser Hochhaus. Hacke meint, man könne den Ernst sehen und trotzdem heiter sein, und zeigt auf den Zeichner Sempé, der seine winzigen Menschen „wirklich lieb“ habe.

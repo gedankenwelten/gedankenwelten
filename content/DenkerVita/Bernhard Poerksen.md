@@ -86,6 +86,7 @@ Liberal-progressiv, deliberativ-demokratisch. Kein Parteipolitiker, sondern öff
 - Niklas Luhmann — Systemtheorie als Bezugsrahmen
 
 - [[DenkerVita/Scott R. Stroud|Scott R. Stroud]] — Rhetorikforscher und Medienethiker in Austin; seine Frage, wie man mit Menschen auskommt, die einen nicht mögen, liegt nah an der respektvollen Konfrontation, so unsere Lesart (→ [[Scott Stroud — Ambedkar, Dewey und die soziale Demokratie]])
+- [[DenkerVita/Axel Hacke|Axel Hacke]] — Der Schriftsteller hat am Trösten gelernt, was bei Pörksen Du-Ohr heißt, so unsere Lesart: erst einmal hören, statt zu erklären.
 
 ---
 

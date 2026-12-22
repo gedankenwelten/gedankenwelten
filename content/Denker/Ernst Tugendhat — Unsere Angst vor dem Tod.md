@@ -247,6 +247,10 @@ Ai Weiwei nennt den Tod das Ende eines Satzes, den man nicht halb gesprochen zur
 
 Benjamin Andrae traut dem Gefühl mehr zu: Dass wir den Tod als Schrecken spüren, ist für ihn ein Hinweis auf die Wahrheit. Er sieht den Schrecken in den Möglichkeiten, die nicht mehr kommen. Das gelebte Leben besteht für ihn weiter, weil es die Vergangenheit noch gibt.
 
+### → [[Geistesblitz/Axel Hacke — Ueber die Heiterkeit#Das Letzte|Axel Hacke — Über die Heiterkeit]]
+
+Auch der Schriftsteller Axel Hacke findet, das Ich nehme sich zu wichtig, und auf einer Bergwiese hat er seines eine Weile vergessen. Dass der Tod niemanden auslässt, tröstet ihn. Von Tugendhats Umweg durch die Angst spricht er nicht.
+
 ---
 
 ## Weiterdenken

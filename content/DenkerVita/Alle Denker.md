@@ -408,6 +408,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## H
 
+**[[DenkerVita/Axel Hacke|Axel Hacke]]** — Schriftsteller und Kolumnist des SZ-Magazins (*Das Beste aus aller Welt*); *Der kleine König Dezember*, *Über den Anstand in schwierigen Zeiten*, *Über die Heiterkeit in schwierigen Zeiten* — Heiterkeit als Haltung, die den Ernst des Lebens nicht wegschiebt
+
 **[[DenkerVita/bell hooks|bell hooks]]** — Kulturkritikerin, Feministin und Hochschullehrerin aus Kentucky (1952–2021); *Ain't I a Woman*, *Teaching to Transgress*, *All About Love*, *Where We Stand: Class Matters* — Rassismus, Sexismus und Klasse als ein Gefüge, Bildung als Praxis der Freiheit, Liebe als Handlung
 
 **[[DenkerVita/Dijana Hrka|Dijana Hrka]]** — Mutter eines der 16 Toten des Vordach-Einsturzes von Novi Sad; 16 Tage Hungerstreik vor dem Parlament (November 2025) für Wahrheit und Verantwortung
