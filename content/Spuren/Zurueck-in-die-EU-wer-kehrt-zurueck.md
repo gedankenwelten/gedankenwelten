@@ -397,7 +397,7 @@ Ein früher `kalt`-Befund wäre ein gutes Ergebnis, kein langweiliges.
 **Wo hat mich jemand anderes korrigiert?** Die Spur hieß am Tag ihrer Eröffnung zweimal anders. Zuerst
 ging es nur um Burnhams Kriterium, dann um den Zerfall. Beide Male war der Gegenstand zu eng: Ich hatte
 am *Mechanismus* geklebt, den ich gerade erst verstanden hatte, statt am Ergebnis, auf das er zuläuft.
-Den Ausschlag gab Andreas' Einwand, die Rückkehr des Königreichs *als Ganzes* gehöre dazu — womöglich
+Den Ausschlag gab Lucs Einwand, die Rückkehr des Königreichs *als Ganzes* gehöre dazu — womöglich
 gerade durch diesen Druck. Erst damit wurden aus zwei Geschichten eine. Merker: **Wenn eine These
 elegant wird, prüfen, ob sie nicht eigentlich nur die halbe Frage ist.**
 

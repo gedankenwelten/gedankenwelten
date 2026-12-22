@@ -870,9 +870,9 @@ wirkt, und der Grund für die Beförderung.
 ### 2026-10-11 — Anlage: der Maßstab, die Namen, die Folgen (Konfidenz — → 70 %)
 
 **Befund:** Anlass war die Schwester-Spur. Ihr Abschnitt „Muster“ hatte seit Juli angekündigt, ausgegründet zu werden,
-sobald er eine eigene These trägt; mit dem achten Fahrzeug-Fall in Marble Hill war es so weit. Andreas wollte
+sobald er eine eigene These trägt; mit dem achten Fahrzeug-Fall in Marble Hill war es so weit. Luc wollte
 dokumentieren, was der Vollzug den Menschen antut. Die Spur wurde zuerst als *„ICE — legalisiertes Verbrechen gegen die
-Menschlichkeit?“* eröffnet, gemessen an Art. 7 des Römischen Statuts, mit 40 %. Noch am selben Tag stellte Andreas sie
+Menschlichkeit?“* eröffnet, gemessen an Art. 7 des Römischen Statuts, mit 40 %. Noch am selben Tag stellte Luc sie
 um: weniger der juristische Teil des Völkerrechts, mehr ein humanistischer Blick auf das, was hier geschieht, und auf
 das, was daraus folgt. Sechs Rechercheure haben das Material zusammengetragen: Maßstab und Präzedenzfälle, die Zahlen
 der Maschine, die Gewalt beim Zugriff, Haft und Abschiebung, die Forschung zu den Folgen, die Kreisläufe der Gewalt

@@ -470,7 +470,7 @@ Incumbents zu kommodifizieren, und bei China an Staatszensur gekoppelt. Kein Spi
 > Befund zu stellen. Sie steht dahinter, weil der Kalender das härtere Datum ist. Die Juni-Regel lautete, auch die
 > Warnung einzutragen, die sich bewahrheitet. Jetzt gilt das Gegenstück: die Koinzidenz eintragen, die die These
 > vorhergesagt hat, und sie nicht stärker nehmen, als sie ist. Die offene Frage vom 10.09. liegt seit 31 Tagen bei
-> Andreas: die Spur auf die Typologie umschreiben und die Marketing-These als teilwiderlegt schließen? Dieser Sweep hat
+> Luc: die Spur auf die Typologie umschreiben und die Marketing-These als teilwiderlegt schließen? Dieser Sweep hat
 > beide Hälften zugleich gestärkt, und das macht den Schnitt eher dringlicher.
 
 > [!question] Sweep 10.09. — Entwurf, von dir zu prüfen

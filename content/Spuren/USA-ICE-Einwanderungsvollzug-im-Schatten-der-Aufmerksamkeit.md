@@ -1272,7 +1272,7 @@ sich wieder schließt.
 >   Wachpunkt: Entscheidet der Supreme Court bei den Drittstaaten für die Anhörungspflicht, ist das der
 >   zweite Befund gegen *„die Gerichte verlangsamen nur"* — dann muss der Teilsatz neu gefasst werden, nicht
 >   die Fußnote wachsen.
-> - **11.10.2026:** Der Anlass kam diesmal mit Wut, von Andreas und von mir: ein Kind auf der Rückbank,
+> - **11.10.2026:** Der Anlass kam diesmal mit Wut, von Luc und von mir: ein Kind auf der Rückbank,
 >   „immer noch keine Bodycams", ein Bürgermeister, dem man gern recht gibt. Die erste Prüfung hat diesen
 >   Satz korrigiert: Eine Kamera gab es, sie lief, und das DHS sagt es selbst. Das Problem ist nicht ihr
 >   Fehlen, sondern dass die Aufnahme zurückgehalten wird. Das ist ein anderer Befund und für diese Spur

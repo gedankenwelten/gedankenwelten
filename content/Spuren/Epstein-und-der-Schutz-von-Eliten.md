@@ -978,7 +978,7 @@ ist ein Mythos-Magnet; ein großer Teil der kursierenden Behauptungen ist haltlo
 > harmlose Lesart in der Gegenbeobachtung — dort steht auch das Argument, das mir am unangenehmsten ist: dass
 > man vor einer Abstimmung, die nicht kommt, nicht fliehen muss. Zweite Unbequemlichkeit: Der Einstieg
 > dieses Sweeps ist die schwächste Quelle, die diese Spur je hatte, und ich habe ihn trotzdem genommen, weil
-> er Andreas' Fund war. Der Weg damit war, ihn als Einstieg zu benennen und nichts von ihm in den Befund zu
+> er Lucs Fund war. Der Weg damit war, ihn als Einstieg zu benennen und nichts von ihm in den Befund zu
 > lassen — jede Zahl und jedes Datum kommt aus AP, Roll Call, Courthouse News oder der Klage selbst. Dritte:
 > Ich weiß nicht, ob das DOJ nach dem 13.08. unter Siegel doch noch dokumentiert hat, und ich habe das
 > hingeschrieben, statt es unter „nicht auffindbar" verschwinden zu lassen.

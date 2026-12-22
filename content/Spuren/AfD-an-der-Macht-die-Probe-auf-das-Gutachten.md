@@ -643,7 +643,7 @@ verbreitet ist, die Abwehr der Erinnerung, fällt durch dasselbe Raster, obwohl 
 Dimension des Antisemitismus zählt.
 
 > [!note] Registriert am 12.10.2026: Erinnerungsabwehr als zweite Grauzone
-> Auf Andreas' Entscheidung, gleichlautend hier und in [[Spuren/Duldet-die-Linke-Antisemitismus|Duldet die Linke Antisemitismus?]],
+> Auf Lucs Entscheidung, gleichlautend hier und in [[Spuren/Duldet-die-Linke-Antisemitismus|Duldet die Linke Antisemitismus?]],
 > vor der nächsten Anwendung in beiden. Der gemeinsame Kern von IHRA und JDA ist am Streit um Israel geschnitten. Durch
 > ihn fällt die Form, die rechts verbreitet ist: Schuldabwehr, die Relativierung der NS-Verbrechen und die Entnennung
 > antisemitischer Taten (der „Amoklauf von Halle“). Die Leipziger Autoritarismus-Studie zählt Schuldabwehr als eigene

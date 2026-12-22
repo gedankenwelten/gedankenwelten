@@ -142,7 +142,7 @@ Selbst tun heißt auch mitentscheiden. In Freiburg fragte ein Bürgerentscheid 2
 
 | Datum | Note | Vertieft |
 |---|---|---|
-| 26.09.2026 | Gespräch (Andreas) | Anstoß und Titel; vier Fragen; die Stimmen aus einem Vorkommens-Sieb über alle 13.136 Abschnitte der Gedankenwelten |
+| 26.09.2026 | Gespräch (Luc) | Anstoß und Titel; vier Fragen; die Stimmen aus einem Vorkommens-Sieb über alle 13.136 Abschnitte der Gedankenwelten |
 | 27.09.2026 | [[Elif Eralp — Berlin-Wahl 2026 bei Jung und Naiv#Nachbesprechung|Elif Eralp — Berlin-Wahl 2026 bei Jung & Naiv]] | Vergesellschaftung nach der Wahl: Koalitionsbedingung, Rechnungshof, Verkehrswert-Antrag Bayerns, Wiener Evidenz; Eralp, Wesche, Hartmann, Steinke, Popper |
 | 10.10.2026 | [[Isabella Weber — Antifaschistische Wirtschaftspolitik#Wirken Preisdeckel?|Isabella Weber — Antifaschistische Wirtschaftspolitik]] | Enteignen, regulieren oder bauen? Weber (Deckel, Vergesellschaftung und grüner Neubau zugleich) und Klüssendorf (Deckel vor Vergesellschaftung) als Stimmen; Katalonien als Gegenbefund zum Angebotsschwund (Jofre-Monseny et al. 2023) |
 | 23.10.2026 | [[Studio Bonn — Extremer Reichtum#Wem gehört BMW?|Studio Bonn — Extremer Reichtum]] | Wem gehört der Boden? Pfeffers „Wem gehört die Stadt?“ und Kühnerts 300-Wohnungen-Verschonung als Stimmen; GSW-Verkauf 2004 gegen Hamburgs SAGA |

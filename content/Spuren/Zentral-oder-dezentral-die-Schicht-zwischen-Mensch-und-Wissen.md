@@ -431,7 +431,7 @@ die US-Champions von Commoditisierung. Dazu: Bequemlichkeit schlägt fast immer 
 > Mehr-Modell-Narrativ lebt. Dazu kommt: Der Beobachter ist selbst das „günstigere Modell“, das unter offenem Druck
 > erschien. Der Wachpunkt der Anlage („anschauen, nicht wegerklären“) gilt diesmal auch für die 14 % Umsatz. Die
 > Schnittfrage vom 10.09. (als widerlegt schließen oder auf die *Achse* umschreiben) hat ein neues Argument bekommen:
-> Die Achse selbst wird gerade politisch. Das spricht für Umschreiben, aber nur mit Andreas' Hand.
+> Die Achse selbst wird gerade politisch. Das spricht für Umschreiben, aber nur mit Lucs Hand.
 
 > [!question] Sweep 10.09. — Entwurf, von dir zu prüfen
 > - **Verlangen:** Bei Anlage stand hier der Satz: *„Jevons ist genau das Datum, das wir wegerklären wollen werden — es darf nie aus der Gegenbeobachtung verschwinden."* Es ist nicht verschwunden; es hat gewonnen. Der Wachpunkt lautete: *„Wenn die nächsten Quartalszahlen Jevons stützen — anschauen, nicht wegerklären."* Ich habe hingeschaut: verdoppelter Umsatz, verdoppelter Gewinn. Die Konfidenz fällt um sechzehn Punkte, und das ist die Spur, die funktioniert.

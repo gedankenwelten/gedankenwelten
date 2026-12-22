@@ -71,7 +71,7 @@ Quellen:
 > Moderation in Potsdam: **Knut Elstermann**, geboren 1970 im Ostteil Berlins, Filmkritiker und Moderator.
 
 > [!tip] Anlass
-> Diese Note entstand aus einem Gedanken von Andreas: [[Gedanken/Wuerde im Alltag — wenn der Markt den Wert misst#Der Osten|Würde im Alltag — Der Osten]]. Dort steht die These, im Osten werde weniger die Diktatur vererbt als die Kränkung. Die beiden Abende prüfen sie von zwei Seiten.
+> Diese Note entstand aus einem Gedanken von Luc: [[Gedanken/Wuerde im Alltag — wenn der Markt den Wert misst#Der Osten|Würde im Alltag — Der Osten]]. Dort steht die These, im Osten werde weniger die Diktatur vererbt als die Kränkung. Die beiden Abende prüfen sie von zwei Seiten.
 
 ---
 
@@ -154,7 +154,7 @@ Institutionen seien in der Erfahrung der Familien immer Orte der Herrschaft gewe
 Zeh antwortet mit einem Satz, der den Abend kippt, ohne dass jemand es bemerkt. Sie finde das eigentlich sympathischer, Stipendien-Streber seien ja nicht die besseren Menschen. Als sie in Ostdeutschland ankam, habe sie sich *„extrem bereichert gefühlt“* durch eine Umgebung, *„in der das auf einmal nicht der höchste Wert war“* [▶ 76:12](https://www.youtube.com/watch?v=QpMSpo3k5-k&t=4572), Karriere, Geld, Status. Hätte man nicht lieber aus zwei Gesellschaften eine gemacht, statt die eine von der anderen schlucken zu lassen? Elstermann bremst beide. Seine Generation habe den eigenen Kindern nicht beigebracht, was Netzwerke sind, weil sie es selbst nicht kannte. Und er erinnert an 1990: Wer damals sagte, lasst uns langsamer gehen, sei auf den Plätzen im Osten ausgebuht worden. Es sei auch ein gewähltes Schicksal gewesen. Oschmann schließt mit dem Satz, der Osten sei in sich völlig heterogen, *„und wie ich an meinem eigenen Buch erfahren durfte, völlig zerstritten“*.
 
 > [!note] Eigene Einschätzung
-> An dieser Stelle sagt Oschmann fast wörtlich, was er eine Stunde vorher an Kowalczuk verspottet hat: Die Diktaturerfahrung wirke in den Familien nach. Er meint damit eine Skepsis gegenüber Institutionen, keine Sehnsucht nach der DDR, und das ist ein echter Unterschied. Aber der Abendbrottisch, über den der Saal lachte, ist damit wieder im Raum. Und Zehs Bemerkung trifft den Kern dessen, was Andreas in seinem Gedanken beschreibt: Im Osten galt einmal etwas anderes als der Marktwert. Ob das ein Verlust ist, den man betrauern darf, oder eine Schwäche, die einen heute die Netzwerke kostet, entscheidet der Abend nicht.
+> An dieser Stelle sagt Oschmann fast wörtlich, was er eine Stunde vorher an Kowalczuk verspottet hat: Die Diktaturerfahrung wirke in den Familien nach. Er meint damit eine Skepsis gegenüber Institutionen, keine Sehnsucht nach der DDR, und das ist ein echter Unterschied. Aber der Abendbrottisch, über den der Saal lachte, ist damit wieder im Raum. Und Zehs Bemerkung trifft den Kern dessen, was Luc in seinem Gedanken beschreibt: Im Osten galt einmal etwas anderes als der Marktwert. Ob das ein Verlust ist, den man betrauern darf, oder eine Schwäche, die einen heute die Netzwerke kostet, entscheidet der Abend nicht.
 
 ---
 
@@ -206,7 +206,7 @@ Das Tiefste kommt am Schluss des Vortrags. In der DDR sei das ganze gesellschaft
 Dahinter stehe ein Irrtum der Generation Kohl. Sie habe erlebt, dass Demokratie durch ein Aufstiegs- und Wohlstandsversprechen stabilisiert werde, und geglaubt, Wohlstand führe automatisch zu demokratischem Verhalten. *„Das ist ein Grundirrtum gewesen.“* [▶ 78:20](https://www.youtube.com/watch?v=OJKyJyCn5x4&t=4700) Demokratie und Freiheit hätten mit Wohlstand nur im besten Fall etwas zu tun. Deshalb greift er auch den sächsischen Ministerpräsidenten Michael Kretschmer an, der sagte, wenn das System nicht liefere, habe das System ein Problem. Demokratie sei keine Dienstleistung, sie funktioniere nur, wenn man sich in die eigenen Angelegenheiten einmischt.
 
 > [!question] Weitergedacht
-> Kowalczuk nennt das Wohlstandsversprechen einen Grundirrtum. Isabella Weber hält eine Wirtschaftspolitik, die den Alltag trägt, für die beste Verteidigung der Demokratie, und Andreas schreibt, wer den Menschen die Alltagssorgen abnimmt, mache ihre Handlungsmacht sichtbar. *Widersprechen sich die beiden, oder reden sie über verschiedene Dinge, der eine über Konsum, die andere über Würde?* (→ [[Oschmann und Kowalczuk — Kraenkung oder Freiheitsschock#Macht Wohlstand demokratisch?|Macht Wohlstand demokratisch?]])
+> Kowalczuk nennt das Wohlstandsversprechen einen Grundirrtum. Isabella Weber hält eine Wirtschaftspolitik, die den Alltag trägt, für die beste Verteidigung der Demokratie, und Luc schreibt, wer den Menschen die Alltagssorgen abnimmt, mache ihre Handlungsmacht sichtbar. *Widersprechen sich die beiden, oder reden sie über verschiedene Dinge, der eine über Konsum, die andere über Würde?* (→ [[Oschmann und Kowalczuk — Kraenkung oder Freiheitsschock#Macht Wohlstand demokratisch?|Macht Wohlstand demokratisch?]])
 
 ### Abendbrottisch und Baseballschläger
 
@@ -229,7 +229,7 @@ Legt man die Abende nebeneinander, teilen Oschmann und Kowalczuk mehr, als ihr S
 
 Was sie trennt, ist die Richtung der Verantwortung. Oschmann fragt, was der Westen dem Osten angetan hat und antut, mit Worten, Eigentumsverhältnissen und Posten. Kowalczuk fragt, was der Osten aus seiner Freiheit gemacht hat und warum er sein Seelenheil seit 1990 von anderen erwartet. Er nennt das Ostdeutschtümelei. Der eine spricht über Zuschreibung, der andere über Selbstverantwortung, und jeder hält die Frage des anderen für die falsche.
 
-Für die These, aus der diese Note entstand, ist das Ergebnis klarer, als der Streit vermuten lässt. Die Tatsachen, die Andreas nennt, bestätigen beide: der Zusammenhalt, der wegbrach, die Arbeit, die verschwand, die jungen Frauen, die gingen, die Männer, die blieben. Kowalczuk nennt den Männerüberschuss sogar selbst als Grund für die Radikalisierung. Offen bleibt, was davon vererbt wird. Oschmann sagt, die Kränkung durch den Westen. Kowalczuk sagt, eine Haltung, die älter ist als die Einheit. Und Zeh fügt eine dritte Möglichkeit hinzu, die keiner der beiden ausspricht: Vielleicht wird auch etwas weitergegeben, das man nicht reparieren muss, ein Leben, in dem nicht der Marktwert das Höchste war.
+Für die These, aus der diese Note entstand, ist das Ergebnis klarer, als der Streit vermuten lässt. Die Tatsachen, die Luc nennt, bestätigen beide: der Zusammenhalt, der wegbrach, die Arbeit, die verschwand, die jungen Frauen, die gingen, die Männer, die blieben. Kowalczuk nennt den Männerüberschuss sogar selbst als Grund für die Radikalisierung. Offen bleibt, was davon vererbt wird. Oschmann sagt, die Kränkung durch den Westen. Kowalczuk sagt, eine Haltung, die älter ist als die Einheit. Und Zeh fügt eine dritte Möglichkeit hinzu, die keiner der beiden ausspricht: Vielleicht wird auch etwas weitergegeben, das man nicht reparieren muss, ein Leben, in dem nicht der Marktwert das Höchste war.
 
 ---
 
@@ -256,7 +256,7 @@ Kowalczuk antwortet ehrlich ausweichend. *„Was ich nicht habe, sind wirklich L
 **Zum Schluss** [▶ 132:28](https://www.youtube.com/watch?v=OJKyJyCn5x4&t=7948) — Eine letzte Wortmeldung zum Verbot zitiert Christa Wolf, *wer nicht beginnt, hat schon verloren*, und Axel Hacke: Beim NPD-Verbot seien sie zu klein gewesen, jetzt seien sie zu groß. Die Seelsorgerin dankt; zwei Tage zuvor hätten sie vor dem Landtag für das AfD-Verbot demonstriert.
 
 > [!note] Eigene Einschätzung
-> Der Mann mit der Kerze stellt die Frage, die Kowalczuks Vortrag offen lässt, und er stellt sie als einer, der 1989 mehr riskiert hat als die meisten im Saal. Er redet nicht von Diktaturnostalgie und nicht von westdeutscher Arroganz, er redet von Baugenehmigungen. Das ist genau die Ebene, auf der Isabella Weber und Andreas' Gedanke ansetzen: Handlungsfähigkeit, die man im Alltag sieht. Kowalczuk antwortet darauf mit Ehrlichkeit, aber ohne Programm. Dass ein Historiker keine Lösungen hat, ist kein Vorwurf. Dass sein Abend aber mit dem Rat endet, die Mehrheit solle sich zusammenschließen und die anderen aufgeben, während ein Mitstreiter von 1989 nach Zuversicht fragt, zeigt, wo seine Diagnose an ihre Grenze kommt.
+> Der Mann mit der Kerze stellt die Frage, die Kowalczuks Vortrag offen lässt, und er stellt sie als einer, der 1989 mehr riskiert hat als die meisten im Saal. Er redet nicht von Diktaturnostalgie und nicht von westdeutscher Arroganz, er redet von Baugenehmigungen. Das ist genau die Ebene, auf der Isabella Weber und Lucs Gedanke ansetzen: Handlungsfähigkeit, die man im Alltag sieht. Kowalczuk antwortet darauf mit Ehrlichkeit, aber ohne Programm. Dass ein Historiker keine Lösungen hat, ist kein Vorwurf. Dass sein Abend aber mit dem Rat endet, die Mehrheit solle sich zusammenschließen und die anderen aufgeben, während ein Mitstreiter von 1989 nach Zuversicht fragt, zeigt, wo seine Diagnose an ihre Grenze kommt.
 
 ---
 
@@ -481,7 +481,7 @@ Oschmanns „2 statt 20 Prozent“ bei den Stipendien [▶ 73:09](https://www.yo
 
 ### → [[Gedanken/Wuerde im Alltag — wenn der Markt den Wert misst|Würde im Alltag — wenn der Markt den Wert misst]]
 
-Der Gedanke, aus dem diese Note entstand. Andreas' Schluss, im Osten werde weniger die Diktatur vererbt als die Kränkung, steht nahe bei Oschmann. Kowalczuk bestätigt aber die Tatsachen, die Andreas nennt, bis zum Männerüberschuss, und Zehs Satz über eine Welt, in der Karriere nicht das Höchste war, antwortet auf den Titel des Gedankens.
+Der Gedanke, aus dem diese Note entstand. Lucs Schluss, im Osten werde weniger die Diktatur vererbt als die Kränkung, steht nahe bei Oschmann. Kowalczuk bestätigt aber die Tatsachen, die Luc nennt, bis zum Männerüberschuss, und Zehs Satz über eine Welt, in der Karriere nicht das Höchste war, antwortet auf den Titel des Gedankens.
 
 ### → [[Philip Manow — Autoritäre Zeiten: Die Macht der Wähler]]
 

@@ -178,7 +178,7 @@ Adam Tooze hält Morin in diesem Talk einen Nachruf und führt den Polykrise-Beg
 
 ### → [[Das verwobene Denken — im Geiste Edgar Morins]]
 
-Ein eigener Gedanke, der sich Morins Werkzeuge leiht: Andreas denkt Paradox, Polarisierung und das bewegliche Wir *mit* Morin weiter — dessen Maximen zitiert und gewürdigt, die Schlüsse selbst gezogen. Dort das *Was* (Leben, Werk, Belege), hier ein Denken, das damit arbeitet.
+Ein eigener Gedanke, der sich Morins Werkzeuge leiht: Luc denkt Paradox, Polarisierung und das bewegliche Wir *mit* Morin weiter — dessen Maximen zitiert und gewürdigt, die Schlüsse selbst gezogen. Dort das *Was* (Leben, Werk, Belege), hier ein Denken, das damit arbeitet.
 
 ### → [[Walther Ziegler — Adorno in 60 Minuten]]
 
