@@ -414,6 +414,10 @@ Ulrich Ott ist seit 2005 am IGPP angestellt und erforscht Meditation, ihre Risik
 
 Ein Agent bekommt per Mail die Messwerte eines Bewegungssensors, höchstens 1,2 G, und fragt, ob sein gedrucktes Ebenbild einen Raketenstart überleben würde. Mit Kornmeiers zwei Quellen gelesen, wiegt hier das Gedächtnis mehr als die Meldung; das ist unsere Deutung.
 
+### → [[Geistesblitz/Aileen Oeberst — Falsche Erinnerungen#Der Weg zurück|Aileen Oeberst — Falsche Erinnerungen]]
+
+Kornmeier hält es für fast unmöglich, ein Ereignis im Nachhinein durch Interviews von den Streichen des Gedächtnisses zu trennen. Aileen Oeberst hat im Labor einen Teil des Weges zurück gefunden: Sie bat die Leute, auf die Herkunft ihrer Bilder zu achten, und die falschen Erinnerungen wurden weniger.
+
 ---
 
 ## Weiterdenken

@@ -2066,3 +2066,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Wolfgang Fiedler
 **Status:** ✓ Vollanalyse → [[DenkerVita/Wolfgang Fiedler]]
+
+## Aileen Oeberst
+**Status:** ✓ Vollanalyse → [[DenkerVita/Aileen Oeberst]]

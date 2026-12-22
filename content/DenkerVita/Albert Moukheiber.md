@@ -87,6 +87,9 @@ Beide beschreiben den Menschen als primär intuitiv-vorurteilendes Wesen, dessen
 ### → [[DenkerVita/André Zimpel|André Zimpel]]
 Zimpels Neurodiversität ergänzt Moukheibers These, dass Verzerrungen Funktionsprinzip statt Defekt sind — auf die Vielfalt der Gehirne übertragen: Abweichung ist nicht Fehler, sondern Variation. Beide misstrauen der Norm-Erzählung darüber, wie ein Gehirn „richtig" zu funktionieren habe.
 
+### → [[DenkerVita/Aileen Oeberst|Aileen Oeberst]]
+Beide wollen, dass man den eigenen Überzeugungen auf die Finger schaut, so unsere Brücke. Moukheiber hält den Zweifel an sich selbst für übbar. Oeberst, Sozialpsychologin, setzt auf eine einfache Technik: gezielt nach dem fragen, was gegen die eigene Überzeugung spricht.
+
 ---
 
 ## Gedankenwelten-Notes

@@ -279,6 +279,10 @@ Ricœurs Freud-Buch von 1965 liest die Psychoanalyse nicht als Therapie, sondern
 
 Neben Freuds Reiter, der dem Pferd folgt, stellen wir das Bild vom Türsteher, das der Hirnforscher John-Dylan Haynes aufgreift: Das Bewusstsein kommt später dazu und kann den Impuls noch abweisen. Bewiesen ist auch das nicht.
 
+### → [[Geistesblitz/Aileen Oeberst — Falsche Erinnerungen#Vierundneunzig Prozent|Aileen Oeberst — Falsche Erinnerungen]]
+
+Die Psychologin Aileen Oeberst hält dagegen: Für die Verdrängung traumatischer Erinnerungen gebe es keinen überzeugenden Beleg, und wo ein Trauma gesichert ist, kämen die Bilder eher ungerufen wieder. Ausschließen will sie die Verdrängung nicht, und Traumatherapeuten sehen es anders, das sagt sie selbst.
+
 ---
 
 ## Weiterdenken

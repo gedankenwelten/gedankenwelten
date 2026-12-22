@@ -285,6 +285,10 @@ Ricard sagt, es gebe im Gehirn „kein Ich als Kommandostelle“; mit einem verw
 
 Von Metzinger leiht Ott nur ein Bild, den Ego-Tunnel. Lucs Gedanke legt aus, was dahintersteht: das transparente Selbstmodell, das wir für die Wirklichkeit halten, daneben Seths kontrollierte Halluzination und die eingeschliffenen Vorannahmen, die unter Psychedelika ihren Griff verlieren. Ott spricht selbst von der „Dekonditionierung von Verhaltenstendenzen oder Priors“. Am Ende des Gesprächs berührt er die andere Hälfte des Gedankens, wenn er sagt, das Gehirn habe in Extremsituationen offenbar „viel mehr Möglichkeiten, Bewusstsein zuzulassen“. Das klingt nach der Filter-Tradition von James und Huxley, die der Gedanke neben die Vorhersagetheorie stellt; Ott nennt sie nicht, so unsere Lesart.
 
+### → [[Geistesblitz/Aileen Oeberst — Falsche Erinnerungen#Kann man Missbrauch vergessen?|Aileen Oeberst — Falsche Erinnerungen]]
+
+Was in der Stille auftaucht, kann erlebt sein oder ein Bild. Das Gegenmittel der Psychologin Aileen Oeberst ist die Frage nach der Quelle, und in unserer Nachbesprechung steht eine Studie, in der sich überraschend zurückgekehrte Erinnerungen häufiger bestätigen ließen als solche, die in einer Therapie auftauchten.
+
 ---
 
 ## Weiterdenken

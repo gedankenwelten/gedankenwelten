@@ -315,6 +315,10 @@ Die Stufe vor den Enkeln: Eine Zeitzeugin hellt 1997 sich selbst auf („in der 
 
 Was die Arbeitsteilung vor Gericht bedeutete: Die Frankfurter Ankläger wollten 1965 jeden, der in Auschwitz tätig war, wenigstens wegen Beihilfe bestrafen lassen. Das Gericht verlangte die einzelne Tat.
 
+### → [[Geistesblitz/Aileen Oeberst — Falsche Erinnerungen#Kein Film, den man zurückspult|Aileen Oeberst — Falsche Erinnerungen]]
+
+Die Psychologin Aileen Oeberst empfiehlt *Opa war kein Nazi* in ihrem Vortrag und zeigt, was dabei im Einzelnen geschieht: Wir spulen keinen Film ab, wir überlegen, wie es gewesen sein könnte, und füllen die Lücken mit dem, was uns plausibel erscheint.
+
 ---
 
 ## Weiterdenken

@@ -7,6 +7,17 @@ tags:
 ---
 
 
+## Aileen Oeberst — Falsche Erinnerungen
+
+| | |
+|---|---|
+| **Vortrag** | [Gedächtnis und Wirklichkeit – Falsche Erinnerungen und ihre Folgen](https://www.youtube.com/watch?v=Nq-2Rvqt-A8) (Kortizes Nürnberg, 02.05.2023, 91 Min.) |
+| **Ihre Studien** | [Oeberst u. a. 2021](https://doi.org/10.1073/pnas.2026447118) · [Wachendörfer u. a. 2025](https://doi.org/10.1002/acp.70124) |
+| **Forschung** | [Brewin & Andrews 2017](https://doi.org/10.1002/acp.3220) · [Goodman u. a. 2003](https://doi.org/10.1111/1467-9280.01428) · [Geraerts u. a. 2007](https://doi.org/10.1111/j.1467-9280.2007.01940.x) · [Otgaar u. a. 2019](https://doi.org/10.1177/1745691619862306) · [Brewin 2021](https://doi.org/10.1177/1745691620927674) · [Benia u. a. 2015](https://doi.org/10.1080/10538712.2015.1006749) · [Chan u. a. 2024](https://doi.org/10.48550/arxiv.2408.04681) |
+| **Praxis** | [Praxishinweise „Psychotherapie und Glaubhaftigkeit“](https://www.bmjv.de/SharedDocs/Publikationen/DE/Fachpublikationen/Praxishinweise_Psychotherapie.pdf?__blob=publicationFile&v=4) · [Bundesbeauftragte: Was tun bei Vermutung und Verdacht?](https://beauftragte-missbrauch.de/fileadmin/Content/pdf/Zahlen_und_Fakten/Fragen_und_Antworten_Was_tun_bei_Vermutung_und_Verdacht_2025.pdf) |
+| **Notiz** | [[Geistesblitz/Aileen Oeberst — Falsche Erinnerungen\|Aileen Oeberst — Falsche Erinnerungen]] · Vita [[DenkerVita/Aileen Oeberst\|Aileen Oeberst]] |
+
+
 ## Wolfgang Fiedler — Geheimnisse des Vogelzugs
 
 | | |

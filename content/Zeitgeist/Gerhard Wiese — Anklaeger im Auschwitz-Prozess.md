@@ -275,6 +275,10 @@ Mengele winkte ab, als er Helga und Nora Berner sah. Eva Mozes Kor und ihre Zwil
 
 Der Völkerstrafrechtler Alexander Schwarz nennt die Stelle, an der bis heute die meisten Verfahren scheitern: die Verbindung zwischen der Tat und der einen Person, die sie begangen hat. Daran hingen, so lesen wir es, auch die Frankfurter Ankläger. Heute gibt es Bilder ohne Täter, damals gab es Täter, deren Zeugen nicht mehr lebten.
 
+### → [[Geistesblitz/Aileen Oeberst — Falsche Erinnerungen#Vierundneunzig Prozent|Aileen Oeberst — Falsche Erinnerungen]]
+
+Die Überlebenden hatten versucht, das Lager zu vergessen, und es ging nicht, erzählt Wiese. Die Gedächtnispsychologin Aileen Oeberst berichtet dasselbe aus der Forschung: Bei gesicherten Traumata sei das Problem, die Bilder nicht mehr loszuwerden.
+
 ---
 
 ## Weiterdenken

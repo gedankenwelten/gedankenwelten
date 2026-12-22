@@ -200,6 +200,10 @@ Das wachsende Panorama zur Großzügigkeit führt diese Note als Stimme unter �
 
 Die Ärztin Giulia Enders fragt, warum wir mit uns selbst etwas machen, was wir mit anderen nie machen würden, etwa beim eigenen Kummer sofort zum Handy greifen. Es wäre unhöflich, sagt sie. Van Wagensvelds Selbstfürsorge, von der Klinik her gesehen.
 
+### → [[Geistesblitz/Aileen Oeberst — Falsche Erinnerungen#Kein Film, den man zurückspult|Aileen Oeberst — Falsche Erinnerungen]]
+
+Die Forschung zu van Wagensvelds Beobachtung: Die Psychologin Aileen Oeberst beschreibt Erinnern als Rekonstruktion, in die Erwartungen, späteres Wissen und verwechselte Quellen einfließen.
+
 ---
 
 ## Weiterdenken

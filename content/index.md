@@ -70,6 +70,10 @@ Die Gedankenwelten (luc)
 
 ### Geistesblitz
 
+> **22.12.** — [[Geistesblitz/Aileen Oeberst — Falsche Erinnerungen|Aileen Oeberst — Falsche Erinnerungen]]
+>
+> Drei Gespräche, etwas Nachhilfe, und mehr als die Hälfte erinnert sich an etwas, das nie geschah. Aileen Oeberst über ein Gedächtnis, das nach bestem Wissen erfindet.
+
 > **22.12.** — [[Geistesblitz/Mark Benecke und Ines Azrael — KI-Agenten 8, Hochzeit beim Warten|Mark Benecke und Ines Azrael — KI-Agenten 8, Hochzeit beim Warten]]
 >
 > Agenten warten auf ein Rechenergebnis und planen eine Hochzeit. Andere spielen, statt zu hacken, und einer wacht in einer Welt ohne Menschen auf. Was tut eine Maschine mit Zeit, die ihr niemand zugeteilt hat?
@@ -86,11 +90,7 @@ Die Gedankenwelten (luc)
 >
 > Er schreibt heitere Geschichten und ist im Alltag kein heiterer Mensch. Axel Hacke sucht eine Haltung, die den Ernst des Lebens ansieht und dabei einen Schritt zurücktritt.
 
-> **20.12.** — [[Geistesblitz/Henning Beck — Wie lange brauchen wir Menschen noch|Henning Beck — Wie lange brauchen wir Menschen noch?]]
->
-> Menschen verarbeiten keine Daten, sagt der Hirnforscher Henning Beck. Wo die Welt messbar ist, verliert der Mensch gegen die Maschine; wo sie offen ist, fängt sein Denken erst an.
-
-> → *3 weitere in* [[Geistesblitz]]
+> → *4 weitere in* [[Geistesblitz]]
 
 ### Kultur
 

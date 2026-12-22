@@ -206,3 +206,7 @@ Auch Maren, aufgewachsen in einer Neonazi-Familie, die sie im Rückblick an eine
 
 Charisma durch das Gewöhnliche: Der kommende Propagandaminister isst mit den Anhängern Kartoffelsuppe, und die Bindung einer jungen Frau hält bis 1997, obwohl sie sah, dass er die Leute „geistig verbraucht“.
 
+### → [[Geistesblitz/Aileen Oeberst — Falsche Erinnerungen#Drei Gespräche|Aileen Oeberst — Falsche Erinnerungen]]
+
+Paul gestand ein Komplott, das es nicht gab, und glaubte vielleicht selbst daran. Wie wenig es dafür braucht, hat die Psychologin Aileen Oeberst an harmlosen Geschichten gemessen: Nach drei Gesprächen mit starker Suggestion hatten 56 Prozent ganz oder in Bruchstücken eine Erinnerung an etwas, das nie geschehen war.
+

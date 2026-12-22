@@ -366,6 +366,10 @@ Clemm erlebt im Gerichtssaal einen „unglaublichen Backlash“. Navidi beschrei
 
 Clemm erzählt von den Kindern in ihrem Hof, die Mädchen bei den Kaninchen, die Jungen mit Stöcken, und fordert, Kinder zu erziehen statt Jungen und Mädchen. Maren hat diese Trennung als Programm erlebt: In den Lagern der Szene übten die Jungen Kampf, die Mädchen backten Stockbrot. Herausgeholt haben sie Menschen, die blieben, eine Großmutter, eine Tante, eine Lehrerin, das solidarische Umfeld, das nach Clemms Erfahrung mehr hilft als jedes Urteil.
 
+### → [[Geistesblitz/Aileen Oeberst — Falsche Erinnerungen#Die Kinder von Worms|Aileen Oeberst — Falsche Erinnerungen]]
+
+Die Psychologin Aileen Oeberst erzählt den Fall, der neben Clemms Erfahrung am schwersten auszuhalten ist: Kinder, die nach suggestiven Befragungen an einen Missbrauch glaubten, den es nach Überzeugung eines Gutachters nie gab, und ein Heimleiter, der später einige von ihnen wirklich missbrauchte. Falsche Erinnerungen an Missbrauch seien garantiert seltener als Missbrauch, sagt sie dazu.
+
 ---
 
 ## Weiterdenken
