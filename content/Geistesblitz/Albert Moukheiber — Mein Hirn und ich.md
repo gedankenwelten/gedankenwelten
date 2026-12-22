@@ -28,6 +28,7 @@ aliases:
 
 Quelle: [Wie unser Gehirn uns austrickst — ARTE-Doku (1/2)](https://www.youtube.com/watch?v=dJpKtebSDkI)
 Teil 2: [Wie unser Gehirn uns austrickst (2/2)](https://youtu.be/-WU3_5S1NYI)
+*(Beide Folgen sind nicht mehr frei zu sehen, Stand 22.12.2026: In der ARTE-Mediathek sind sie abgelaufen, die Videos auf YouTube sind privat. Die Zeitmarken im Text führen darum ins Leere; geschrieben ist die Note nach dem Transkript.)*
 
 > [!info] Wer spricht?
 > **Albert Moukheiber** (*1982, Beit Mery, Libanon*) — Neurowissenschaftler, klinischer Psychologe und Amateurzauberer.
@@ -138,7 +139,7 @@ Automatisch reagieren: schnell, ressourcensparend, aber ohne Kontrolle. Innehalt
 
 *Aus der Video-Beschreibung:*
 - [Wie unser Gehirn uns austrickst (2/2) — ARTE](https://youtu.be/-WU3_5S1NYI) — Zweite Folge: wie *andere* unser Denken beeinflussen
-- [ARTE Mediathek — Originalfilm](https://www.arte.tv/de/videos/111664-001-A/wie-unser-gehirn-uns-austrickst-1-2/)
+- ARTE Mediathek, Originalfilm (1/2) — nicht mehr verfügbar (Stand 22.12.2026)
 
 *Im Video genannte Werke und Personen:*
 - Albert Moukheiber: *Votre cerveau vous joue des tours* (Allary Éditions, 2019) — dt. *Dein Gehirn spielt dir Tricks*, engl. *Your Brain Is Playing Tricks on You* (2022), in 12 Sprachen übersetzt

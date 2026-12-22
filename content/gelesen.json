@@ -84,14 +84,14 @@
    "aufrufe": 20
   },
   {
-   "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
-   "leser": 15,
-   "aufrufe": 15
-  },
-  {
    "pfad": "/Geistesblitz/Christian-Bauckhage-Schon-wieder-Dekaden-vergangen",
    "leser": 14,
    "aufrufe": 20
+  },
+  {
+   "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
+   "leser": 14,
+   "aufrufe": 14
   },
   {
    "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
@@ -574,6 +574,11 @@
      "aufrufe": 3
     },
     {
+     "pfad": "/DenkerVita/Bernhard-Poerksen",
+     "leser": 1,
+     "aufrufe": 2
+    },
+    {
      "pfad": "/DenkerVita/Blaise-Pascal",
      "leser": 1,
      "aufrufe": 2
@@ -594,17 +599,12 @@
      "aufrufe": 2
     },
     {
-     "pfad": "/DenkerVita/Udo-Marquardt",
+     "pfad": "/DenkerVita/Judith-Mangelsdorf",
      "leser": 1,
      "aufrufe": 2
     },
     {
-     "pfad": "/Geistesblitz/Anke-Graness-Denken-in-Beziehungen",
-     "leser": 1,
-     "aufrufe": 2
-    },
-    {
-     "pfad": "/Geistesblitz/Christian-Bauckhage-Schon-wieder-Dekaden-vergangen",
+     "pfad": "/DenkerVita/Simone-Weil",
      "leser": 1,
      "aufrufe": 2
     }
@@ -694,14 +694,14 @@
      "aufrufe": 20
     },
     {
-     "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
-     "leser": 15,
-     "aufrufe": 15
-    },
-    {
      "pfad": "/Geistesblitz/Christian-Bauckhage-Schon-wieder-Dekaden-vergangen",
      "leser": 14,
      "aufrufe": 20
+    },
+    {
+     "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
+     "leser": 14,
+     "aufrufe": 14
     },
     {
      "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
@@ -1610,8 +1610,8 @@
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
-     "leser": 10,
-     "aufrufe": 10
+     "leser": 9,
+     "aufrufe": 9
     },
     {
      "pfad": "/DenkerVita/Giulia-Enders",

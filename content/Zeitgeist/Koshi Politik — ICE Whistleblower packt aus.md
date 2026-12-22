@@ -52,7 +52,7 @@ Die Anweisungen wurden **mündlich** übermittelt. Ausbilder mussten das Memo le
 
 **3. Ausbildung um 240 Stunden gekürzt**
 
-Die Ausbildungszeit wurde von **584 auf ~344 Stunden** halbiert — gestrichen wurden genau die Bereiche:
+Die Ausbildungszeit wurde laut Schwank von **584 auf rund 344 Stunden** gekürzt, um gut 40 Prozent. Koschi spricht von „halbiert“. Das Ministerium bestreitet die Kürzung *(→ [[#Faktencheck|Faktencheck]])*. Weggefallen seien Stunden in diesen Bereichen:
 - Verfassungsrecht
 - Grenzen der Amtsbefugnisse
 - Schusswaffeneinsatz
@@ -63,16 +63,16 @@ Die Ausbildungszeit wurde von **584 auf ~344 Stunden** halbiert — gestrichen w
 
 Viele der ~12.000 neu rekrutierten Agents wurden nicht nach Qualifikation, Ausbildung oder Erfahrung ausgewählt — sondern nach **Treue zu Trump**. Darunter: Januar-6-Verurteilte (Proud Boys, Oath Keepers), die von Trump begnadigt wurden und nun bei ICE dienen.
 
-**5. Todd Lyons lügt über das Memo**
+**5. Zwei Aussagen über dasselbe Memo**
 
-ICE-Direktor **Todd Lyons** behauptet in der Anhörung, das Memo sei offiziell per Email an alle Ausbilder verteilt worden. Das widerspricht direkt der Whistleblower-Aussage. Der Whistleblower war anwesend, als ihm gesagt wurde, das Memo mündlich weiterzugeben und zurückzugeben.
+Der amtierende ICE-Direktor **Todd Lyons** sagte am 12. Februar 2026 vor dem Heimatschutzausschuss des Senats, er habe das Memo nicht geheim gehalten: „Wenn eine E-Mail an 30.000 Beschäftigte heißt, etwas geheim zu halten, dann ist es ein schlechtes Geheimnis“ ([Wortlaut bei Mediaite](https://www.mediaite.com/media/news/dem-senator-hammers-ice-chief-over-secret-memo-allowing-feds-to-enter-homes-without-a-judicial-warrant/), unsere Übersetzung). Schwank erzählt es anders: Er habe das Memo an seinem ersten Tag im Beisein seines Vorgesetzten lesen und zurückgeben müssen, und von den Anweisungen darin sollte nichts aufgeschrieben werden. Koschi folgert daraus, Lyons lüge ([▶ 8:04](https://www.youtube.com/watch?v=IuXL4daZAOo&t=484)). Ob die E-Mail so verschickt wurde, haben wir nicht belegt gefunden.
 
 ### Stephen Millers Ziel: 3.000 Festnahmen pro Tag
 
 [▶ 9:47](https://www.youtube.com/watch?v=IuXL4daZAOo&t=587)
 
 
-**Stephen Miller** — Trumps Chefberater für Immigration — hat das Ziel formuliert: **3.000 Abschiebungen pro Tag** *(Millers Vorgabe waren 3.000 Festnahmen → [[#Faktencheck|Faktencheck]])*. Um das ansatzweise zu erreichen, wurden Kadetten so schnell wie möglich auf die Straße gebracht — was die halbierten Ausbildungszeiten erklärt und laut Koschi die zwei Toten in Minnesota direkt mitverursacht hat.
+**Stephen Miller** — Trumps Chefberater für Immigration — hat das Ziel formuliert: **3.000 Abschiebungen pro Tag** *(Millers Vorgabe waren 3.000 Festnahmen → [[#Faktencheck|Faktencheck]])*. Um das ansatzweise zu erreichen, wurden Kadetten so schnell wie möglich auf die Straße gebracht — was laut Koschi die verkürzte Ausbildung erklärt und auch die zwei Toten in Minnesota.
 
 ### Finanzierung auf Kosten von was?
 
@@ -104,6 +104,8 @@ Koschi: Klassische Trump-Wähler auf dem Land — die jetzt zwei Stunden zum nä
 
 > [!success] Bestätigt
 > **Todd Lyons als ICE-Direktor** — Korrekt. Todd Lyons ist Acting ICE Director unter Trump. Quelle: ICE.gov
+>
+> *Korrigiert am 22.12.2026: In einer Überschrift stand als Tatsache, Lyons lüge über das Memo. Das ist Koschis Urteil. Lyons' Antwort im Senat steht jetzt daneben.*
 
 ---
 

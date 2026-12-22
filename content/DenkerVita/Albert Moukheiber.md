@@ -50,8 +50,8 @@ Mit **Chiasma**, dem Kollektiv, das er mitgegründet hat, verlässt er den Elfen
 
 ## Empfehlenswerte Videos & Vorträge
 
-- [Mein Hirn und ich — Wie unser Gehirn uns austrickst (1/2)](https://www.youtube.com/watch?v=dJpKtebSDkI) — ARTE-Doku: kognitive Verzerrungen, das Vorhersagegehirn, optische Täuschungen als Werkzeug.
-- [Mein Hirn und die anderen — Wie unser Gehirn uns austrickst (2/2)](https://www.youtube.com/watch?v=-WU3_5S1NYI) — ARTE-Doku: das soziale Gehirn, Einfluss der Gruppe auf Wahrnehmung und Entscheidung.
+- [Mein Hirn und ich — Wie unser Gehirn uns austrickst (1/2)](https://www.youtube.com/watch?v=dJpKtebSDkI) — ARTE-Doku: kognitive Verzerrungen, das Vorhersagegehirn, optische Täuschungen als Werkzeug. *(Seit Dezember 2026 nicht mehr frei zu sehen.)*
+- [Mein Hirn und die anderen — Wie unser Gehirn uns austrickst (2/2)](https://www.youtube.com/watch?v=-WU3_5S1NYI) — ARTE-Doku: das soziale Gehirn, Einfluss der Gruppe auf Wahrnehmung und Entscheidung. *(Seit Dezember 2026 nicht mehr frei zu sehen.)*
 - [Neuromania — le vrai du faux sur votre cerveau](https://www.youtube.com/watch?v=IylkBawg6yI) — Gespräch über sein zweites Buch und die Grenzen der Hirnforschung (französisch).
 - [Votre cerveau vous joue des tours — Conférence](https://www.youtube.com/watch?v=DgtbyX68N0c) — Vortrag über die Rolle des Zweifels in der Entscheidungsfindung (französisch).
 

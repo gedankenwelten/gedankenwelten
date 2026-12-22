@@ -29,6 +29,7 @@ aliases:
 </details>
 
 Quelle: [Wie unser Gehirn uns austrickst (2/2) — ARTE-Doku](https://www.youtube.com/watch?v=-WU3_5S1NYI)
+*(Beide Folgen sind nicht mehr frei zu sehen, Stand 22.12.2026: In der ARTE-Mediathek sind sie abgelaufen, die Videos auf YouTube sind privat. Die Zeitmarken im Text führen darum ins Leere; geschrieben ist die Note nach dem Transkript.)*
 Teil 1: [[Albert Moukheiber — Mein Hirn und ich]]
 
 > [!info] Wer spricht?
@@ -138,9 +139,11 @@ Erstarren — ursprünglich eine Reaktion auf Raubtiere — ist auch die Reaktio
 
 [▶ 19:38](https://www.youtube.com/watch?v=-WU3_5S1NYI&t=1178) — **Solomon Asch** veröffentlichte 1951 sein bahnbrechendes Konformitätsexperiment. Die Doku rechnet ihn zu den US-Forschern, die, geprägt von den Erfahrungen mit dem totalitären NS-Regime, den Konformismus ins Zentrum stellten, um den Einfluss der Gruppe zu verstehen. Geflohen war er vor den Nationalsozialisten nicht: Geboren in Warschau, kam er 1920 mit seiner Familie in die USA.
 
-35 % der Teilnehmer gaben laut Doku falsche Antworten, nur um sich der Gruppe anzupassen *(gemeint ist gut ein Drittel der Antworten → [[#Faktencheck|Faktencheck]])*. Im Experiment mit der Doku-Gruppe beschreibt eine Probandin die Erfahrung:
+35 % der Teilnehmer gaben laut Doku falsche Antworten, nur um sich der Gruppe anzupassen *(gemeint ist gut ein Drittel der Antworten → [[#Faktencheck|Faktencheck]])*. Die Doku stellt den Versuch nach. Eine Probandin zögert, bleibt dann aber bei dem, was sie sieht:
 
-> *„Ich habe erst gezögert und meine eigene Wahrnehmung in Frage gestellt. Wenn man plötzlich als einzige zu einem anderen Ergebnis kommt, fühlt man sich bloßgestellt. Verletzlich. Ich habe mich isoliert gefühlt."*
+> *„Ich habe erst gezögert und meine eigene Wahrnehmung in Frage gestellt. Ich dachte, soll ich einfach den anderen zustimmen? Am Ende habe ich meiner eigenen Wahrnehmung vertraut.“*
+
+Auch in den weiteren Durchgängen passte sich laut Doku keiner an ([▶ 21:55](https://www.youtube.com/watch?v=-WU3_5S1NYI&t=1315)). Leicht fiel es niemandem. Man fühle sich „irgendwie bloßgestellt, verletzlich“, heißt es danach in der Runde, und: „Ich habe mich isoliert gefühlt.“ Wie viele mitmachten, sagt die Doku nicht; ein Gegenbeweis zu Asch ist das kleine Nachspiel nicht.
 
 Moukheiber unterscheidet zwei Arten:
 
@@ -313,7 +316,7 @@ Die Konsequenz: Wer aufgeklärtes Denken will, kann das nicht als individuelles 
 *Im Video genannte Werke und Personen:*
 - Albert Moukheiber: *Votre cerveau vous joue des tours* (2019, Allary Éditions) — Grundlage der Doku-Reihe, in 12 Sprachen übersetzt
 - Albert Moukheiber: *Neuromania — Le vrai du faux sur votre cerveau* (Allary Éditions, 2024)
-- [ARTE Mediathek — Originalfilm (2/2)](https://www.arte.tv/de/videos/111664-002-A/wie-unser-gehirn-uns-austrickst-2-2/) — verfügbar bis 14.12.2026
+- ARTE Mediathek, Originalfilm (2/2) — war bis 14.12.2026 verfügbar
 - [Asch (1951): Konformitätsexperiment](https://psycnet.apa.org/record/1952-00803-001) — Grundlagenstudie zum sozialen Druck
 - [Steele & Aronson (1995): Stereotype Threat](https://psycnet.apa.org/record/1996-00437-001) — Begründer der Stereotypenbedrohungsforschung
 - [Galton (1907): Vox Populi — Nature](https://www.nature.com/articles/075450a0) — Ursprung des „Weisheit der Vielen"-Konzepts

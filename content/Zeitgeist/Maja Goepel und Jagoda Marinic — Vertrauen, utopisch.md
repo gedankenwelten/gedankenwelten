@@ -305,7 +305,7 @@ Ein Panorama zu dieser Frage gibt es noch nicht. Sie berührt [[Alena Buyx — G
 
 > [!success] Bestätigt — Friedmans Familiengeschichte
 > [▶ 18:41](https://www.youtube.com/watch?v=iMTJSv2D9gA&t=1121), [▶ 45:14](https://www.youtube.com/watch?v=iMTJSv2D9gA&t=2714). Geboren 1956 in Paris als Kind polnisch-jüdischer Überlebender; Eltern und Großmutter standen auf Oskar Schindlers Liste, die übrige Familie wurde ermordet. 1965 zog die Familie nach Frankfurt, Französisch war seine Muttersprache.
-> Quelle: [Hessenschau — Friedman im Landtag](https://www.hessenschau.de/politik/oskar-schindler-wuerde-sie-verachten-wie-michel-friedman-mit-der-afd-abrechnete-v3,friedman-rede-landtag-afd-100.html)
+> Quelle: [Galore, Interview mit Michel Friedman, 2018](https://www.galore.de/interviews/people/michel-friedman/2018-11-12) · [Körber-Stiftung](https://koerber-stiftung.de/mediathek/die-angst-ist-mein-lebensgefaehrte-michel-friedman-ueber-das-fremdsein/); die Muttersprache nennt er selbst im Gespräch
 
 > [!warning] Vereinfacht — BSW „sperrt die Mitgliedschaft auf 700 ab“
 > Friedman, [▶ 24:45](https://www.youtube.com/watch?v=iMTJSv2D9gA&t=1485). Die Zahl stimmt (Sommer 2024 gut 700 Mitglieder bei über 8.000 Anträgen), eine feste Obergrenze gab es nicht — die Aufnahme war handverlesen, bis 2025 waren intern rund 2.000 angepeilt. Das Motiv („Angst vor innerparteilichem Diskurs“) ist Friedmans Lesart; offiziell hieß es Schutz vor Unterwanderung. Seither: Im Dezember 2025 nannte Wagenknecht die restriktive Aufnahme einen Fehler; im September 2026 zerfiel die Thüringer BSW-Fraktion.
