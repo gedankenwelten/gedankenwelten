@@ -7,6 +7,18 @@ tags:
 ---
 
 
+## Hélène Landemore und David Van Reybrouck — Das Los und die Besten
+
+| | |
+|---|---|
+| **Gespräch** | [Why We Don't Get the Best Leaders](https://www.youtube.com/watch?v=25qnKDfYolg) (Brainwash Festival, Herbst 2021, veröffentlicht 10.12.2021, 48 Min., englisch) |
+| **Seither** | [Amsterdam: Evaluation des Bürgerrats](https://pure.hva.nl/ws/portalfiles/portal/24647225/Onderzoeksrapport_HvA_Mini_burgerberaad_Gemeente_Amsterdam_2021.pdf) · [Stadt Paris](https://www.paris.fr/pages/le-droit-de-suite-garantie-de-l-impact-de-l-assemblee-citoyenne-29054) · [Belfius zum ersten Präferendum](https://www.belfius.be/about-us/dam/corporate/press-room/press-articles/downloads/fr/2026/Rapport-Forum-de-la-Banque-16-11-2026.pdf) · [Bürgerdialog Ostbelgien](https://www.buergerdialog.be/buergerversammlung/buergerversammlung-8-zum-thema-raumordnung) |
+| **Klimakonvent** | [Elabe-Umfrage 2020](https://reseauactionclimat.org/wp-content/uploads/2020/06/elabe_rac_25062020.pdf) (Grundlage unserer Grafik) · [Averchenkova u. a. 2025](https://www.lse.ac.uk/granthaminstitute/publication/policy-impact-of-the-french-citizens-convention-for-the-climate-untangling-the-fate-of-the-citizens-recommendations/) · [Giraudet u. a. 2022](https://doi.org/10.1057/s41599-022-01212-6) |
+| **Forschung** | [Dal Bó u. a. 2017](https://doi.org/10.1093/qje/qjx016) · [Landa & Pevnick 2021](https://doi.org/10.1111/jopp.12219) · [Pow u. a. 2020](https://doi.org/10.16997/jdd.368) · [Reijula & Kuorikoski 2021](https://doi.org/10.1086/714938) · [Niessen & Reuchamps 2020](https://doi.org/10.1093/pa/gsaa056) |
+| **Notiz** | [[Denker/Landemore und Van Reybrouck — Das Los und die Besten\|Hélène Landemore und David Van Reybrouck — Das Los und die Besten]] · Viten [[DenkerVita/Hélène Landemore\|Hélène Landemore]], [[DenkerVita/David Van Reybrouck\|David Van Reybrouck]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Landemore_VanReybrouck_Best_Leaders_Transkript.txt` |
+
+
 ## Ruben Mawick — Als Sanitäter an der Ukraine-Front
 
 | | |

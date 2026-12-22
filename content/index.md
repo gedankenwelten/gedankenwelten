@@ -48,6 +48,10 @@ Die Gedankenwelten (luc)
 
 ### Denker
 
+> **22.12.** — [[Denker/Landemore und Van Reybrouck — Das Los und die Besten|Hélène Landemore und David Van Reybrouck — Das Los und die Besten]]
+>
+> Wählen heißt auslesen, losen heißt probieren wie mit dem Löffel. Hélène Landemore und David Van Reybrouck über eine Demokratie, in der jeder einmal an der Reihe ist, und über das, was dem Los fehlt.
+
 > **22.12.** — [[Denker/Benjamin Andrae — Nichts ist endgueltig vorbei|Benjamin Andrae — Nichts ist endgültig vorbei]]
 >
 > Der Tisch von gestern steht noch da, nur nicht heute. Benjamin Andrae gibt der Vergangenheit ihr Sein zurück und muss dann erklären, was aus dem Leid wird, das wir vorbei wünschen.
@@ -64,11 +68,7 @@ Die Gedankenwelten (luc)
 >
 > Wer glaubt, die andere Hälfte wähle aus Dummheit, sitzt selbst in der Matrix. Jonathan Haidt zeigt fünf moralische Fundamente, die Liberale und Konservative verschieden gewichten.
 
-> **18.12.** — [[Denker/Scott Stroud — Ambedkar, Dewey und die soziale Demokratie|Scott Stroud — Ambedkar, Dewey und die soziale Demokratie]]
->
-> Ambedkar lernte bei John Dewey, dass Demokratie eine Gewohnheit ist. Daraus machte er eine Frage, die bis heute offen ist: Wie verändert man eine Gesellschaft, ohne die Gemeinschaft mit den Gegnern zu zerstören?
-
-> → *2 weitere in* [[Denker]]
+> → *3 weitere in* [[Denker]]
 
 ### Geistesblitz
 
@@ -110,6 +110,10 @@ Die Gedankenwelten (luc)
 
 ### Panorama
 
+> **22.12.** — [[Panorama/Wirkt Protest|Wirkt Protest?]]
+>
+> Wer laut wird, wird gehört, aber nicht unbedingt verstanden. Drei offene Fragen dazu, was Protest bewirkt: die Straße, die Störung und die Gewalt, mit dem Stand der Forschung und den Stimmen, die sich daran reiben.
+
 > **22.12.** — [[Panorama/Wie teilt man eine endliche Welt|Wie teilt man eine endliche Welt?]]
 >
 > Wer glaubt, es reiche nicht für alle, greift zu. Am Bodensee einigten sich Fischer jedes Jahr neu, beim Ozon die ganze Welt. Offene Fragen dazu, wie man teilt, was nicht mehr wächst.
@@ -125,10 +129,6 @@ Die Gedankenwelten (luc)
 > **22.12.** — [[Panorama/Was macht die KI aus unserem Denken|Was macht die KI aus unserem Denken?]]
 >
 > Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben.
-
-> **22.12.** — [[Panorama/Wie umgehen mit Russland|Wie umgehen mit Russland?]]
->
-> Ein Nachbar, der in fünfzig Jahren noch da ist, und ein Krieg, der jetzt geführt wird. Fünf offene Fragen zum Umgang mit Russland — und die Stimmen, die sich an ihnen reiben.
 
 > → *17 weitere in* [[Panorama]]
 

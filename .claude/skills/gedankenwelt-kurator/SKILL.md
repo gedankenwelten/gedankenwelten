@@ -80,7 +80,7 @@ Für Notes *ohne* belastbare Quellen bzw. mit unbelegten zentralen Claims:
    passend zum Inhaltsabschnitt platzieren (Memory `feedback_faktencheck_quellen`).
 4. Geänderte Notes in die **bestehende** `gedankenwelten`-Collection re-ingestieren:
    ```bash
-   bash .claude/scripts/ingest_notes.sh "content/Zeitgeist/Geänderte Note.md"
+   python3 .claude/scripts/ingest_notes.py "content/Zeitgeist/Geänderte Note.md"
    ```
 
 > [!warning] Ehrlichkeit vor Vollständigkeit

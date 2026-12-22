@@ -198,12 +198,8 @@ python3 .claude/scripts/fehler_register.py eintragen --note "$NOTE" \
 
 ```bash
 NOTE="Gedankenwelten/<Rubrik>/<Name>.md"
-# RAG neu einlesen (Response ist ein JSON-Array)
-python3 -c "
-import json,sys
-p=sys.argv[1]; print(json.dumps({'path': p, 'content': open(p).read(), 'media_type': 'text'}))
-" "$NOTE" | curl -s --max-time 420 -X POST "<dein-rag-server>/webhook/ingest-gedankenwelten" \
-  -H "Content-Type: application/json" -d @- | head -c 200
+# RAG neu einlesen (wartet, bis die Leitung frei ist; Exit 1 = fehlt noch)
+python3 .claude/scripts/ingest_notes.py "$NOTE"
 
 git add "$NOTE" .claude/data/aristarch/fehler.jsonl && git commit -m "aristarch: <Name> — <n> Fehler korrigiert" && git push
 <vault>/.claude/scripts/sync-from-cortex.sh      # öffentlich (gwship läuft mit)

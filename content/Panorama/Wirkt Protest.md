@@ -2,7 +2,7 @@
 title: "Wirkt Protest?"
 date: 2026-11-06
 erstellt: 2026-11-06
-aktualisiert: 2026-12-21
+aktualisiert: 2026-12-22
 panorama-art: wachsend
 description: "Wer laut wird, wird gehört, aber nicht unbedingt verstanden. Drei offene Fragen dazu, was Protest bewirkt: die Straße, die Störung und die Gewalt, mit dem Stand der Forschung und den Stimmen, die sich daran reiben."
 raetsel: "Das Denkmal ist höflicher, als der Mann es war."
@@ -192,6 +192,7 @@ Wo die Grenze zwischen Kraft und Gewalt verläuft, ist auch in den Daten nicht e
 **Die Stimmen**
 
 - **[[Zeitgeist/Yanis Varoufakis — Trump Has Lost Everything#Gewalt, Widerstand und Schwellen|Yanis Varoufakis]]:** „Konstitutionell gegen Gewalt“, aber es gebe eine Schwelle, wo Würde sich ohne sie nicht mehr bewahren lasse; Westeuropa sei weit davon entfernt.
+- **[[Denker/Landemore und Van Reybrouck — Das Los und die Besten#Muss es erst brennen?|Hélène Landemore]]:** Ohne die Gewalt der Gelbwesten hätte es Frankreichs Klima-Bürgerrat nicht gegeben, denn Systeme sind träge; ermutigen will sie dazu nicht und setzt zuerst auf Reformen. Ostbelgien bekam seinen ständigen Bürgerrat, ohne dass etwas brannte.
 - **[[Denker/Dalai Lama — Die saekulare Ethik#Ist Mitgefühl naiv?|Der Dalai Lama]]:** Wer Unrecht hinnimmt, macht sich mitschuldig; kämpfen ja, aber gewaltlos, und das verlange mehr Mut, nicht weniger.
 - **[[Denker/Robin Celikates — Faschisierung, Hoffnung und die Krise des Systems#Was King damals war|Robin Celikates]]:** Disruptive, konfrontative, manchmal auch gewaltsame Proteste hätten gesellschaftliche Lernprozesse erzwungen.
 - **[[Zeitgeist/Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft#Gewalt als Anerkennung|Wilhelm Heitmeyer]]:** Wo Anerkennung fehlt, wird Gewalt zu einer Quelle davon, von den Tätern aus gesehen.
@@ -209,6 +210,7 @@ Wo die Grenze zwischen Kraft und Gewalt verläuft, ist auch in den Daten nicht e
 
 | Datum | Note | vertieft |
 |---|---|---|
+| 22.12.2026 | [[Denker/Landemore und Van Reybrouck — Das Los und die Besten#Geht es ohne Gewalt?\|Landemore und Van Reybrouck — Das Los und die Besten]] | Und wenn es brennt? Wie Bürgerräte entstanden: Gelbwesten und Klimakonvent, Island und Irland nach der Finanzkrise (Courant 2021), Ostbelgien ohne Unruhe (Niessen & Reuchamps 2020) |
 | 21.12.2026 | [[Zeitgeist/Michael Roth — Verharmlosen Linke Islamismus#Nachbesprechung\|Michael Roth — Verharmlosen Linke Islamismus?]] | Was erreicht die Straße? Erste Messung der Demos gegen rechts 2024 auf Kreisebene (Stephan & Schürmann 2025, Arbeitspapier), wer damals demonstrierte (Koos u. a. 2026) · Und wenn es brennt? Krawall und Zustimmung in Barcelona (Muñoz & Anduiza 2019), die Nacht vom 31. Oktober · Roth |
 | 13.12.2026 | [[Zeitgeist/ARTE — Machtwechsel in Osteuropa#Nachbesprechung\|ARTE — Machtwechsel in Osteuropa]] | Was erreicht die Straße? Abwanderung als Ventil und als Antrieb (Peters & Miller 2021, Pfaff & Kim 2003), Repression lähmt oder treibt an (Sutton u. a. 2014, Young 2018, Aytaç u. a. 2017), leise Repression (Chaudhry 2022, Ritter & Conrad 2016), Georgien nach HRW · Braho, Barnovi |
 | 23.11.2026 | [[Zeitgeist/Ece Temelkuran — So beginnt Faschismus in Amerika#Ist Wut schon Handeln?\|Ece Temelkuran — So beginnt Faschismus in Amerika]] | Was erreicht die Straße? Wut mobilisiert (Valentino u. a. 2011, van Zomeren u. a. 2008), politisches Hobby statt Arbeit (Hersh 2019), Hoffnung als Bedingung (Cohen-Chen & van Zomeren 2018), 3,5 % als Tendenz (Chenoweth 2020, Arbeitspapier), Türkei nach Gezi (Zihnioğlu 2021, Demirel-Pegg & Rasler 2020), Ablenkung (Lewandowsky u. a. 2020) · Celikates, Crockett, Bannon |

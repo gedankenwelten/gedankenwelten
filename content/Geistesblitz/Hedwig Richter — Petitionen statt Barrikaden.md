@@ -345,6 +345,10 @@ Ein Fall quer zu Richters Weg: In Ruanda kamen Erbrecht und Parlamentssitze für
 
 Ambedkar hielt mit Dewey Gewalt für eine Kraft, die zu viele Ziele zerstört, und sagte 1947, eine Mehrheit gewinne man nicht mit einem blauen Auge. Die Befunde der Nachbesprechung hier, nach denen die Demokratie die Formen behält, in denen sie erkämpft wurde, lesen sich wie eine späte Probe auf diesen Gedanken, so unsere Einordnung.
 
+### → [[Denker/Landemore und Van Reybrouck — Das Los und die Besten#Muss es erst brennen?|Landemore und Van Reybrouck — Das Los und die Besten]]
+
+Landemore meint, ohne die Gewalt der Gelbwesten hätte es Frankreichs Klima-Bürgerrat nicht gegeben. Vorgeschlagen hatte ihn ein Bündnis in einem offenen Brief, dem auch Gelbwesten angehörten. Richters Frage, welche Hälfte einer Geschichte man erinnert, stellt sich hier noch einmal.
+
 ---
 
 ## Weiterdenken

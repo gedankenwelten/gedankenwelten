@@ -210,6 +210,9 @@ def content_hash(t: dict) -> str:
 
 
 def cmd_ingest(args) -> None:
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from ingest_sperre import nur_einer
+    nur_einer("Nachbesprechungs-Register")
     themen = cmd_extract(None) if not args.no_extract else lade_register()
     exists = any(c["name"] == COLLECTION
                  for c in qdrant("GET", "/collections")["result"]["collections"])

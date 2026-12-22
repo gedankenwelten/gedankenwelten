@@ -418,6 +418,10 @@ Wie die alte Krise der Männlichkeit heute aussieht, von Hegseths Rede vor den G
 
 Das Gegenbild zu Bloms Zurückgebliebenen: In Tirana und Belgrad werden junge Menschen, deren Altersgenossen gehen, gerade durch das Bleiben politisch. Dass Abwanderung in Europa trotzdem eher der radikalen Rechten nützt, steht in der Nachbesprechung dort.
 
+### → [[Denker/Landemore und Van Reybrouck — Das Los und die Besten#Die erste Kaffeepause|Landemore und Van Reybrouck — Das Los und die Besten]]
+
+Van Reybrouck erklärt, warum Gewählte geloste Räte ungern neben sich dulden: Sie haben Jahre auf den Sitz hingearbeitet. Bloms Vorzug des Loses, dass niemand Karriere daraus macht, ist aus ihrer Sicht das Ärgernis, so lesen wir es.
+
 ---
 
 ## Weiterdenken

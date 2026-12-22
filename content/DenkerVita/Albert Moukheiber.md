@@ -90,6 +90,10 @@ Zimpels Neurodiversität ergänzt Moukheibers These, dass Verzerrungen Funktions
 ### → [[DenkerVita/Aileen Oeberst|Aileen Oeberst]]
 Beide wollen, dass man den eigenen Überzeugungen auf die Finger schaut, so unsere Brücke. Moukheiber hält den Zweifel an sich selbst für übbar. Oeberst, Sozialpsychologin, setzt auf eine einfache Technik: gezielt nach dem fragen, was gegen die eigene Überzeugung spricht.
 
+### → [[DenkerVita/Hélène Landemore|Hélène Landemore]]
+
+Sie macht aus der Klugheit der Gruppe ein Argument für das Los. Beim französischen Konvent zum Lebensende, den die ARTE-Dokumentation als Beispiel nennt, saß sie im Leitungsgremium.
+
 ---
 
 ## Gedankenwelten-Notes

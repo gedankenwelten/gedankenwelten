@@ -80,6 +80,8 @@ Ibrahim lässt sich nicht auf der Links-rechts-Achse verorten, und er will es au
 - [[DenkerVita/Juergen Habermas]] — Ibrahims erklärter Gegner. Seine gelosten, ständig neu gemischten Kleingruppen stellen trotzdem genau die Gleichheit her, die Habermas' herrschaftsfreier Diskurs voraussetzt; getrennt sind sie bei der Öffentlichkeit, die Ibrahim durch geheime Beratung ersetzt.
 - [[DenkerVita/Marlene Engelhorn]] — Ihr Guter Rat ist das einzige Losgremium im Bestand, das tatsächlich über Vermögen entschied, und damit die gelebte Antwort auf die Frage, die Ibrahim bei Jung & Naiv „idiotisch“ nennt.
 - [[DenkerVita/Kojin Karatani]] — Beide lesen Platon als Beginn des antidemokratischen Rückschlags; Karatanis ionische *isonomia*, Gleichheit ohne Herrschaft, klingt in Ibrahims „Wo Politik, da keine Herrschaft“ nach. Karatanis eigene Frage, ob das über Versammlungsgröße hinaus trägt, trifft Ibrahims Million Gremien im Jahr.
+- [[DenkerVita/Hélène Landemore|Hélène Landemore]] — Von ihr hat er nach eigenen Worten den Ausdruck *civic love*. Den Ersatz gewählter Kammern, den er anstrebt, hält sie 2026 zumindest auf kurze Sicht nicht für machbar.
+- [[DenkerVita/David Van Reybrouck|David Van Reybrouck]] — Von ihm stammt das Buch, das Ibrahim einen „Meilenstein“ nennt, und von ihm übernimmt er das Präferendum. Das Nebeneinander von geloster und gewählter Kammer, an dem Van Reybrouck festhält, lehnt Ibrahim ab.
 
 ## Gedankenwelten-Notes
 

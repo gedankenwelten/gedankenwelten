@@ -451,6 +451,10 @@ Freddy Leppin geht sieben Sorgen einzeln durch und legt Zahlen daneben, obwohl e
 
 Gysi will, was Münkler für riskant hält: Mit jeder Bundestagswahl soll das Volk Fragen der Parteien bindend beantworten, geprüft vom Verfassungsgericht, befristet auf eine Wahlperiode und mit Kostendeckel. Den Verkauf der Berliner Wohnungen, über den Münkler schimpft, nennt er einen Fehler der eigenen Regierung.
 
+### → [[Denker/Landemore und Van Reybrouck — Das Los und die Besten#Löffel und Gabel|Landemore und Van Reybrouck — Das Los und die Besten]]
+
+Van Reybrouck nennt das Los einen Löffel, mit dem man viel mehr von der Suppe schmeckt. Weil viele Geloste absagen, kostet er trotzdem nur einen Teil; Münklers Amtszwang wäre eine Antwort darauf, so unsere Lesart.
+
 ---
 
 ## Weiterdenken

@@ -386,6 +386,10 @@ Driouich ergänzt die Nachfrageseite um die Angebotsseite, die hier fehlt, und h
 
 Die Angebotsseite, die der Manow-Note fehlt, in Gestalt eines Mannes, und ihre Grenze: In Europa fand Bannon 2018 kaum Partner, und der Aufstieg der Parteien war hausgemacht.
 
+### → [[Denker/Landemore und Van Reybrouck — Das Los und die Besten#Warum die Wahl trotzdem gewann|Landemore und Van Reybrouck — Das Los und die Besten]]
+
+Landemore räumt einen Teil des Einwands selbst ein: Das Los kappe die Verbindung zur Zustimmung. Gegen Manows Sorge vor den Eloquenten steht ihre Erfahrung, dass die besten Ideen manchmal von Leuten kommen, die endlich einmal zu Wort kommen.
+
 ## Weiterführend
 
 - **Philip Manow**: *Unter Beobachtung. Die Bestimmung der liberalen Demokratie und ihrer Freunde* (Suhrkamp, 2023)

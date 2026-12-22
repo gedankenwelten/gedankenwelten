@@ -369,6 +369,10 @@ Der Gegenpol zum homo puppy: Mausfeld nennt den Menschen das einzige Lebewesen, 
 
 Gegen Bregmans „nützlichen christlichen Rest“ setzt der Zen-Lehrer Henry Shukman den Titel *Original Love*: Am Anfang stehe keine Schuld, sondern etwas wirklich Gutes. Den Gegensatz zwischen Ost und West nennt Shukman selbst „sehr schematisch“.
 
+### → [[Denker/Landemore und Van Reybrouck — Das Los und die Besten#Die erste Kaffeepause|Landemore und Van Reybrouck — Das Los und die Besten]]
+
+Van Reybrouck erzählt, wie geloste Bürger in Straßburg Europaabgeordnete beschämten, die in ihre Machtspiele zurückfielen. Das ist Bregmans altes Mittel gegen die an der Spitze, in einem Sitzungssaal von 2021, so unsere Brücke.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

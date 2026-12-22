@@ -73,6 +73,7 @@ Mũgo verband ihre Literatur mit der Politik. Nach dem Nachruf in *Graphic Onlin
 - [[DenkerVita/Anke Graness|Anke Graneß]] — In ihrer Hildesheimer Antrittsvorlesung (2025) folgt sie Mũgos Utu/Ubuntu-Text, um die ethische Seite relationaler Ontologien zu zeigen: am Gruß der Shona, der im Lauf der Begrüßung von der Familie zu den Tieren und Feldern weitergeht. Utu und Ubuntu sind dort eine Praxis, die immer wieder hergestellt wird.
 - [[DenkerVita/Tsitsi Dangarembga|Tsitsi Dangarembga]] — Mũgos Beispiel für Utu/Ubuntu ist ein Gruß der Shona; Dangarembga denkt Ubuntu aus ihrem Chishona als *Unhu*, als Praxis des Wohlseins, die nach dem Ergehen des anderen fragt. Mũgo lehrte ab 1984 an der University of Zimbabwe und wurde Bürgerin Simbabwes. Beide verbinden ihr Schreiben mit einem afrikanischen Feminismus.
 - [[DenkerVita/Silvia Rivera Cusicanqui|Silvia Rivera Cusicanqui]] — Beide holten die Geschichte eines Befreiungskampfs aus mündlicher Erinnerung zurück. Mũgo befragte frühere Mau-Mau-Kämpferinnen, weil die Geschichtsschreibung die Frauen ausließ; Rivera Cusicanqui rekonstruierte mit dem Taller de Historia Oral Andina die mündliche Geschichte der Aymara-Aufstände. Mündlichkeit gilt beiden als eigener Ort des Wissens, Mũgo als Oratur, Rivera Cusicanqui als Epistemologie.
+- [[DenkerVita/David Van Reybrouck|David Van Reybrouck]] — Der belgische Historiker erzählt die Unabhängigkeit Indonesiens mit den letzten Zeitzeugen, Mũgo befragte Kämpferinnen im eigenen Land. Wer fragt, entscheidet mit, was gehört wird (unsere Einordnung).
 
 ## Gedankenwelten-Notes
 

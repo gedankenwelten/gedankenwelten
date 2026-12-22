@@ -186,13 +186,7 @@ tags: [denker-vita, <thema>, <herkunft>]
 
 **RAG-Ingest der DenkerVita (Pflicht):**
 ```bash
-VITA_PATH="content/DenkerVita/<Vorname Nachname>.md"
-python3 -c "
-import json
-with open('$VITA_PATH') as f: content = f.read()
-print(json.dumps({'path': '$VITA_PATH', 'content': content, 'media_type': 'text'}))
-" | curl -s --max-time 120 -X POST "<dein-rag-server>/webhook/ingest-gedankenwelten" \
-  -H "Content-Type: application/json" -d @- | python3 -c "import sys,json; d=json.load(sys.stdin); print(f'  RAG: {d[0][\"chunks_ingested\"]} chunks')"
+python3 .claude/scripts/ingest_notes.py "content/DenkerVita/<Vorname Nachname>.md"
 ```
 
 Die Note erhält am Ende des Callouts den Link: `→ [[content/DenkerVita/<Name>|DenkerVita]]`
@@ -1067,39 +1061,25 @@ demselben Auftrag; das im Log vermerken.
 Sobald die Note inhaltlich final ist (inkl. Verbindungen), direkt in Qdrant einspeisen:
 
 ```bash
-NOTE_PATH="content/Zeitgeist/DATEINAME.md"   # oder content/Denker/...
-
-python3 -c "
-import json
-with open('$NOTE_PATH') as f: content = f.read()
-print(json.dumps({'path': '$NOTE_PATH', 'content': content, 'media_type': 'text'}))
-" | curl -s --max-time 120 -X POST "<dein-rag-server>/webhook/ingest-gedankenwelten" \
-  -H "Content-Type: application/json" -d @-
+python3 .claude/scripts/ingest_notes.py "content/Zeitgeist/DATEINAME.md"
 ```
 
-Erwartung: Response mit `status: ok` und `chunks_ingested > 0`.
+Erwartung: `✓ alle n eingelesen`. Bei Exit 1 nennt das Skript die Dateien, die fehlen.
 
-> [!warning] Embed-Server kann >60s brauchen → `--max-time 120`
-> Der single-threaded Mac-Embed-Server braucht bei großen Notes (3000+ Wörter, viele Chunks) auch mal
-> 60–70 s. Ein zu knapper `--max-time` lässt curl **stumm mit leerer Antwort** abbrechen (HTTP-Code wird
-> nie erreicht) — die Note ist dann *nicht* ingestiert, obwohl kein Fehler erscheint. Darum überall
-> `--max-time 120`. Bei leerer Antwort: mit `-w "\nHTTP:%{http_code} %{time_total}s\n"` prüfen und erneut
-> feuern (Ingest ist idempotent). Nie zwei Ingests parallel — der Embed-Server ist single-threaded.
+> [!important] Nur über `ingest_notes.py`, kein eigenes Ingest-Skript (seit 22.12.2026)
+> Das Skript wartet, bis kein anderer Ingest läuft (`ingest_sperre.py`), gibt großen Notes sieben Minuten und wiederholt
+> Fehlschläge einmal. „Ingestiert“ kommt erst ins Log, wenn „alle n eingelesen“ dasteht.
+> **Warum:** Der Embed-Server auf dem Mac verträgt nur einen Ingest zur Zeit. Vorher baute sich jede Session ihr eigenes
+> Skript und sah per `ps` nach, ob frei ist. Zwischen zwei Dateien sieht die Leitung aber frei aus. Am 22.12.2026 liefen
+> darum mehrmals zwei gleichzeitig, und zwei Dateien fehlten, als „fertig“ schon gemeldet war.
 
 ## Schritt 6c — Modifizierte Notes re-ingestieren (Pflicht)
 
 Durch bidirektionales Linking (Schritt 6) wurden bestehende Notes verändert. **Jede geänderte Note muss re-ingestiert werden**, damit die neuen Verbindungen im RAG-Graph sichtbar sind.
 
 ```bash
-# Für JEDE Note, die in Schritt 6 einen neuen Verbindungs-Link bekommen hat:
-MODIFIED_PATH="content/Denker/BESTEHENDE_NOTE.md"
-
-python3 -c "
-import json
-with open('$MODIFIED_PATH') as f: content = f.read()
-print(json.dumps({'path': '$MODIFIED_PATH', 'content': content, 'media_type': 'text'}))
-" | curl -s --max-time 120 -X POST "<dein-rag-server>/webhook/ingest-gedankenwelten" \
-  -H "Content-Type: application/json" -d @- | python3 -c "import sys,json; d=json.load(sys.stdin); print(f'  Re-Ingest: {d[0][\"title\"]}: {d[0][\"chunks_ingested\"]} chunks')"
+# alle in einem Aufruf, bei mehr als einer Handvoll im Hintergrund starten
+python3 .claude/scripts/ingest_notes.py "content/Denker/NOTE_A.md" "content/DenkerVita/NAME_B.md"
 ```
 
 > Der Ingest-Workflow ist idempotent (löscht alte Chunks vor Upsert) — Re-Ingest ist sicher.

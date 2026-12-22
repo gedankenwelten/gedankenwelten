@@ -120,6 +120,10 @@ Osnos beschreibt die Ultrareichen mit ihren Yachten und Bunkern; Markovits die a
 ### → [[DenkerVita/William Darity Jr|William Darity Jr]]
 Beide nehmen der Bildung ihr Aufstiegsversprechen, von entgegengesetzten Enden: Markovits zeigt, wie sie oben zur Weitergabe von Privilegien wurde, Darity, dass sie am unteren Ende nie Aufstieg war.
 
+### → [[DenkerVita/Hélène Landemore|Hélène Landemore]]
+
+Seine Kollegin in Yale sucht den Ursprung der Elite im Wählen selbst und will darum losen. Die Studie über die Yale-Studierenden, an der Markovits mitschrieb, passt zu ihrem Argument (unsere Verbindung).
+
 ## Gedankenwelten-Notes
 
 **Wo sein Buch besprochen wird**

@@ -391,6 +391,10 @@ Die Gegenrechnung aus dem 19. Jahrhundert. Die Historikerin Hedwig Richter erzä
 
 Die Ökonomin Miriam Rehm zitiert bei Jung & Naiv dieselbe Elsässer-Studie, markiert ihre Vereinfachung selbst und verneint die Oligarchie-Frage ausdrücklich, das Gegenstück zu Ibrahims „Aristokratie“.
 
+### → [[Denker/Landemore und Van Reybrouck — Das Los und die Besten#Vertreten und vertreten werden|Landemore und Van Reybrouck — Das Los und die Besten]]
+
+Die beiden, auf die Ibrahim sich beruft, im Gespräch. Landemore begründet den Wechsel von Vertreten und Vertretenwerden und nennt den Preis des Loses: Es kappt die Verbindung zur Zustimmung.
+
 ---
 
 ## Weiterdenken

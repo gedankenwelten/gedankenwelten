@@ -2069,3 +2069,9 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Aileen Oeberst
 **Status:** ✓ Vollanalyse → [[DenkerVita/Aileen Oeberst]]
+
+## Hélène Landemore
+**Status:** ✓ Vollanalyse — [[DenkerVita/Hélène Landemore]]
+
+## David Van Reybrouck
+**Status:** ✓ Vollanalyse — [[DenkerVita/David Van Reybrouck]]

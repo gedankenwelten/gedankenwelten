@@ -618,6 +618,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## L
 
+**[[DenkerVita/Hélène Landemore|Hélène Landemore]]** — Politische Theoretikerin (Yale); will gewählte Politik durch ausgeloste Bürgerversammlungen ergänzen oder ersetzen und arbeitete an Konventen in Frankreich und Connecticut mit
+
 **[[DenkerVita/Henrietta Lacks|Henrietta Lacks]]** — Patientin und Mutter aus Baltimore (1920–1951), aus deren Krebszellen ohne ihr Wissen die HeLa-Zelllinie wuchs; ihre Geschichte steht für Einwilligung, Rassismus in der Medizin und die Frage, wem der Körper gehört
 
 **[[DenkerVita/Martyna Linartas|Martyna Linartas]]** — Politikwissenschaftlerin und Ungleichheitsforscherin (Postdoc FU Berlin), Projektleiterin von ungleichheit.info; *Unverdiente Ungleichheit* (2025); Deutschland als Erbengesellschaft, Erbschaftsteuer als Bagatellsteuer, Grunderbe als ein Baustein; „Team Demokratin“, „Team Postwachstum“
@@ -1143,6 +1145,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 ## U
 
 ## V
+
+**[[DenkerVita/David Van Reybrouck|David Van Reybrouck]]** — belgischer Historiker, Archäologe und Schriftsteller (*Kongo*, *Revolusi*, *Gegen Wahlen*), Mitgründer des G1000; will ausgeloste Bürgerräte dauerhaft neben die gewählten Parlamente stellen
 
 **[[DenkerVita/Raúl Verdú|Raúl Verdú]]** — Ingenieur und Unternehmer aus Elche, 2011 Mitgründer der Raketenfirma PLD Space (Miura 1, 2023; Miura 5); Spanien als unterschätztes Industrieland
 

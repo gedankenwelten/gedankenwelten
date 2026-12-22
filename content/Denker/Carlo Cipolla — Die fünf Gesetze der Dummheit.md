@@ -359,6 +359,10 @@ Gegen Cipollas Pessimismus spricht, dass sich der Denkstil verändern lässt, de
 ### → [[Geistesblitz/Tania Singer — Das Training des sozialen Gehirns#Mitleiden ist nicht Mitgefühl|Tania Singer — Das Training des sozialen Gehirns]]
 
 Tania Singer erklärt das Burnout in Pflege und Schule mit zwei Ursachen, dem empathischen Stress, bei dem das Leid des anderen zum eigenen wird, und Institutionen, die nur Leistung belohnen. Die Studien hier widersprechen ihr im ersten Punkt und stützen sie im zweiten.
+
+### → [[Denker/Landemore und Van Reybrouck — Das Los und die Besten#Die falsche Frage|Landemore und Van Reybrouck — Das Los und die Besten]]
+
+Warum bekommen wir nicht die besten Anführer? Beide Gäste halten die Frage für falsch gestellt. Mit Cipollas zweitem Gesetz käme man zum selben Schluss: Unter den Ausgelesenen sind so viele Dumme wie unter allen anderen (unsere Folgerung).
 ---
 
 ## Weiterdenken

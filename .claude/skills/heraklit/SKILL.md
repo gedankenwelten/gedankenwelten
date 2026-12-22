@@ -110,13 +110,7 @@ Kimi lesen die vertiefte Note gegen das Transkript. Die Funde am Transkript nach
 
 ```bash
 # Re-Ingest der vertieften Note
-NOTE_PATH="Gedankenwelten/[Sektion]/[Dateiname].md"
-python3 -c "
-import json
-with open('$NOTE_PATH') as f: content = f.read()
-print(json.dumps({'path': '$NOTE_PATH', 'content': content, 'media_type': 'text'}))
-" | curl -s -X POST "<dein-rag-server>/webhook/ingest-gedankenwelten" \
-  -H "Content-Type: application/json" -d @-
+python3 .claude/scripts/ingest_notes.py "Gedankenwelten/[Sektion]/[Dateiname].md"
 
 # Commit + Push
 git add -A && git commit -m "heraklit: [Autor] — vertieft"

@@ -5,8 +5,8 @@
  "pfade": [
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
-   "leser": 182,
-   "aufrufe": 197
+   "leser": 183,
+   "aufrufe": 198
   },
   {
    "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -20,13 +20,13 @@
   },
   {
    "pfad": "/DenkerVita/Mark-Reicher",
-   "leser": 73,
-   "aufrufe": 80
+   "leser": 74,
+   "aufrufe": 81
   },
   {
    "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-   "leser": 64,
-   "aufrufe": 72
+   "leser": 63,
+   "aufrufe": 71
   },
   {
    "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -64,14 +64,14 @@
    "aufrufe": 30
   },
   {
-   "pfad": "/DenkerVita/Jan-Keno-Janssen",
-   "leser": 20,
-   "aufrufe": 21
-  },
-  {
    "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
    "leser": 19,
    "aufrufe": 25
+  },
+  {
+   "pfad": "/DenkerVita/Jan-Keno-Janssen",
+   "leser": 19,
+   "aufrufe": 20
   },
   {
    "pfad": "/DenkerVita/Byung-Chul-Han",
@@ -320,8 +320,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 38,
-     "aufrufe": 39
+     "leser": 39,
+     "aufrufe": 40
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -364,6 +364,11 @@
      "aufrufe": 10
     },
     {
+     "pfad": "/DenkerVita/Mark-Reicher",
+     "leser": 6,
+     "aufrufe": 6
+    },
+    {
      "pfad": "/Zeitgeist/G20-Miami-Die-Reden-im-Wortlaut",
      "leser": 6,
      "aufrufe": 6
@@ -377,11 +382,6 @@
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
      "leser": 5,
      "aufrufe": 6
-    },
-    {
-     "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 5,
-     "aufrufe": 5
     },
     {
      "pfad": "/DenkerVita/Valentina-Chiofalo",
@@ -615,8 +615,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 182,
-     "aufrufe": 197
+     "leser": 183,
+     "aufrufe": 198
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -630,13 +630,13 @@
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 73,
-     "aufrufe": 80
+     "leser": 74,
+     "aufrufe": 81
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 64,
-     "aufrufe": 72
+     "leser": 63,
+     "aufrufe": 71
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -674,14 +674,14 @@
      "aufrufe": 30
     },
     {
-     "pfad": "/DenkerVita/Jan-Keno-Janssen",
-     "leser": 20,
-     "aufrufe": 21
-    },
-    {
      "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
      "leser": 19,
      "aufrufe": 25
+    },
+    {
+     "pfad": "/DenkerVita/Jan-Keno-Janssen",
+     "leser": 19,
+     "aufrufe": 20
     },
     {
      "pfad": "/DenkerVita/Byung-Chul-Han",
@@ -935,13 +935,13 @@
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 202,
-     "aufrufe": 217
+     "leser": 203,
+     "aufrufe": 218
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 182,
-     "aufrufe": 197
+     "leser": 183,
+     "aufrufe": 198
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -1240,13 +1240,13 @@
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 202,
-     "aufrufe": 217
+     "leser": 203,
+     "aufrufe": 218
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 182,
-     "aufrufe": 197
+     "leser": 183,
+     "aufrufe": 198
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -1530,8 +1530,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 155,
-     "aufrufe": 155
+     "leser": 156,
+     "aufrufe": 156
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
@@ -1545,8 +1545,8 @@
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 66,
-     "aufrufe": 66
+     "leser": 67,
+     "aufrufe": 67
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -1585,8 +1585,8 @@
     },
     {
      "pfad": "/DenkerVita/Jan-Keno-Janssen",
-     "leser": 19,
-     "aufrufe": 19
+     "leser": 18,
+     "aufrufe": 18
     },
     {
      "pfad": "/DenkerVita/Byung-Chul-Han",
@@ -1600,8 +1600,8 @@
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 12,
-     "aufrufe": 12
+     "leser": 11,
+     "aufrufe": 11
     },
     {
      "pfad": "/DenkerVita/Christian-Bauckhage",

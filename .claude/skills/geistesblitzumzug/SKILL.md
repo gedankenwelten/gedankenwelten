@@ -151,7 +151,7 @@ im Denker-Block stehen. Pro Note:
 ### 2.5 RAG re-ingest (geänderte Rubrik-Metadaten)
 ```bash
 cd <vault>/Gedankenwelten
-bash ../.claude/scripts/ingest_notes.sh "Geistesblitz/<Datei1>.md" "Geistesblitz/<Datei2>.md" …
+python3 ../.claude/scripts/ingest_notes.py "Geistesblitz/<Datei1>.md" "Geistesblitz/<Datei2>.md" …
 ```
 Endpoint ist `…/webhook/ingest-gedankenwelten` (NIE `/ingest` = private Collection).
 
