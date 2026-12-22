@@ -367,6 +367,10 @@ Zieglers Nietzsche ist der laute, der Götzen stürzt und den Willen zur Macht l
 
 Eine Zuhörerin hört in der Sprache der Regierung Beschämung, Marks stimmt knapp zu. Wie eine Mutter in Grundsicherung die Reden über Leute wie sie erlebt, steht in [[MONITOR — Die neue Grundsicherung#Was der Ton anrichtet|MONITOR — Die neue Grundsicherung]].
 
+### → [[Denker/Norbert Elias — Lessons in Sociology#Als Tiere geboren|Norbert Elias — Vergeht die Zeit, oder vergehen wir?]]
+
+El-Mafaalani nennt ihn zum Abschied als einen der Soziologen, die mit Scham viel gearbeitet haben. Bei Elias wachsen die Selbstzwänge den Kindern „ins Fleisch“, blind und zu manchen Zeiten grausam. Das ist unsere Rückfrage an Marks: Wie viel von der Scham, die von innen kommt, war einmal Beschämung?
+
 ---
 
 ## Weiterdenken

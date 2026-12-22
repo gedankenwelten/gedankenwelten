@@ -233,3 +233,7 @@ Biebricher nennt das Räumen von Positionen eine Leistung, die nur trägt, wenn 
 ### → [[Zeitgeist/Anita Engels — Klimawende und kollektives Handeln|Anita Engels — Klimawende und kollektives Handeln]]
 
 Anita Engels beobachtet beim Klima denselben Umschlag: Zustimmung im Allgemeinen, Ablehnung, sobald eine Maßnahme den eigenen Alltag erreicht. Der strategiefähigen Rechten will sie eine Mitte entgegensetzen, die sich selbst strategisch organisiert.
+
+### → [[Denker/Norbert Elias — Lessons in Sociology#Als Tiere geboren|Norbert Elias — Vergeht die Zeit, oder vergehen wir?]]
+
+Heinz Bude bringt ihn im Gespräch ins Spiel, mit der Serviette, die gebügelt sein muss, ohne dass jemand sagen könnte, warum. Im Film von 1975 erklärt Elias, woher solche Regeln ihre Kraft haben: Sie laufen von selbst ab, und niemand weiß, wie sie hineingekommen sind.

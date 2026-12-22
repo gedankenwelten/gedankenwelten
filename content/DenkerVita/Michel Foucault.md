@@ -127,6 +127,7 @@ Sein Spätwerk interessierte sich für liberale Gouvernementalität und wurde �
 - [[Walther Ziegler — Sartre in 60 Minuten]] — Sartre und Foucault: der bekannteste Konflikt der französischen Philosophie. Sartre wirft Foucault vor, Geschichte abzuschaffen; Foucault hält Sartres Humanismus für eine Illusion
 - [[Vipassana — Sankara]] — konzeptuelle Parallele: Sankara als konditionierte Reaktionsmuster, Foucaults Subjektivierung als Internalisierung von Normen — interne vs. externe Praxis der Befreiung
 - [[Dietrich Bonhoeffer — Theorie der Dummheit]] — Foucault sucht die Unmündigkeit mit Kant in Faulheit, Feigheit und Angst, Bonhoeffer im Eindruck der Macht
+- [[DenkerVita/Norbert Elias|Norbert Elias]] — Beschreibt denselben Weg des Zwangs nach innen, über Jahrhunderte und ohne Planer. Anders als bei Foucault steht auf seiner Rechnung auch ein Gewinn, die geringere Furcht voreinander. Der Vergleich ist unserer.
 
 ---
 

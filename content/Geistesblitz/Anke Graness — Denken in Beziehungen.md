@@ -325,6 +325,10 @@ Am selben Gedenktag, aus der anderen Richtung: Der Historiker Benjamin Zachariah
 
 Aus Japan kommt ein verwandter Gedanke, Deguchis Selbst als Wir, samt der Erfahrung, was ein Staat daraus machen kann.
 
+### → [[Denker/Norbert Elias — Lessons in Sociology#Masken, außen und innen|Norbert Elias — Vergeht die Zeit, oder vergehen wir?]]
+
+Ein europäischer Verwandter mit blindem Fleck, so unsere Einordnung. Der Soziologe Norbert Elias hielt den in sich geschlossenen Einzelnen für einen Denkfehler. Als er 1975 vor westafrikanischen Masken stand, die er liebte, sah er in ihnen trotzdem eine frühe Stufe der Entwicklung, also die Ablage als Vorgeschichte, gegen die Graneß sich wendet.
+
 ---
 
 ## Weiterdenken

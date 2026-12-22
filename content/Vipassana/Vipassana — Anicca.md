@@ -173,6 +173,10 @@ Anicca ist das Herzstück. [[Vipassana — Vedana|Vedanā]], [[Vipassana — San
 
 Der Philosoph Benjamin Andrae hält dagegen: Die Vergangenheit gibt es noch, so wirklich wie das Zimmer nebenan. Den Trost des Rings, dass alles einmal vorübergeht, kennt er in der Fassung „This too shall pass“ und nennt ihn als Einwand gegen seine eigene These. Goenka erwähnt er nicht, den Widerspruch sehen wir. Dass Buddhisten selbst darüber gestritten haben, ob Vergangenes noch existiert, steht dort in der Nachbesprechung.
 
+### → [[Denker/Norbert Elias — Lessons in Sociology#Der Wunsch, dass etwas bleibt|Norbert Elias — Vergeht die Zeit, oder vergehen wir?]]
+
+„Unser ganzes Denken“, sagt der Soziologe Norbert Elias 1975, sei geprägt vom heftigen Wunsch nach dem, was sich nicht verändert. So weit geht er mit Goenka, ohne ihn zu nennen. Dann sucht er die Ordnung des Wandels in der Geschichte. Für Goenka wäre das noch Wissen im Kopf, so lesen wir ihn.
+
 ---
 
 ## Weiterdenken

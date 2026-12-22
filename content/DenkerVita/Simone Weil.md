@@ -156,6 +156,7 @@ Man kann sagen, dass sie das ganze Alte Testament ihrer eigenen Kraft-Kritik unt
 ---
 - [[DenkerVita/Mae Bengert|Mae Bengert]] — Literatur- und Religionswissenschaftlerin an der HU Berlin, Mitgründerin des Simone Weil denʞkollektiv. Sie liest Weil zuerst als Mystikerin und hält die Dekreation gegen ihre gefährlichste Lesart fest: porös werden, nicht verschwinden. Großzügigkeit wächst für sie aus Verwurzelung, nicht aus Mangel — Weils *L'Enracinement* als Antwort auf ihren Satz über die Aufmerksamkeit.
 - [[DenkerVita/Hanna Pfeifer|Hanna Pfeifer]] — Die Gewaltforscherin kommentiert 2022 den Ilias-Essay Absatz für Absatz. Sie übernimmt die Gewalt als Struktur und den kleinen Abstand zwischen Impuls und Handlung und widerspricht der doppelten Versteinerung dort, wo die Gewalt einseitig ist: Bei Sklaverei und Kolonialismus gab es Gewinner.
+- [[DenkerVita/Norbert Elias|Norbert Elias]] — Nannte es 1975 das ungelöste Problem, dass siegreiche Gegner der Unterdrücker selbst zu Unterdrückern werden. Weil hatte die Antwort 1934 im Apparat gesucht; die Nähe sehen wir, sie nennen einander nach unserer Kenntnis nicht.
 
 ## Gedankenwelten-Notes
 

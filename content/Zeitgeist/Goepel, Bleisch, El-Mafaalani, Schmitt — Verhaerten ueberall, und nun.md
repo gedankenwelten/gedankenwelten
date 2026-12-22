@@ -375,6 +375,10 @@ Zwei junge Musliminnen, eine frisch diplomierte Pflegefachfrau und eine Hortneri
 
 Wie der Staat das „Notwendige“ ausrechnet, das Schmitt hier für getan hält, und was er dabei streicht, steht in [[MONITOR — Die neue Grundsicherung#Wer entscheidet, was ein Mensch braucht?|MONITOR — Die neue Grundsicherung]].
 
+### → [[Denker/Norbert Elias — Lessons in Sociology#Gleicher heißt schwieriger|Norbert Elias — Vergeht die Zeit, oder vergehen wir?]]
+
+El-Mafaalanis These, 1975 vom anderen Ende her gesagt: Größere Gleichheit, so der Soziologe Norbert Elias, bedeute „größere Zurückhaltung auf allen Seiten“. Er zählte sich zu denen, die sie wollen. Gemessen hat das unseres Wissens niemand so, wie er es behauptet.
+
 
 ---
 

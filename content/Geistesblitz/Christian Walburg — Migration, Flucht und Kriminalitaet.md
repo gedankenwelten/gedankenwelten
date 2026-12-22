@@ -386,6 +386,9 @@ Nach der Krawallnacht streiten ein Streetworker aus Schöneberg und der Innenmin
 
 Zwei Lebensläufe aus dem Hamburger Jugendgericht neben Walburgs Befund: Einer wünscht sich eine härtere erste Strafe und begründet es mit der Glaubwürdigkeit der Folge, nicht mit ihrer Schwere. Ein anderer, auf St. Pauli aufgewachsen und ohne deutschen Pass, wurde nach der Jugendstrafe nach Serbien abgeschoben und sitzt dort heute wieder in Haft.
 
+### → [[Denker/Norbert Elias — Lessons in Sociology#Wer zuerst da war|Norbert Elias — Vergeht die Zeit, oder vergehen wir?]]
+Der Mann hinter Walburgs Schlusszitat. Die Studie über die Etablierten und die Außenseiter beruht auf einem einzigen Ort bei Leicester, und zwei Soziologen aus Elias' eigener Schule meinen, seine Theorie habe ihm den Blick auf die Daten getrübt. Was beim Lesen hängen bleibt: Die beiden Gruppen unterschieden sich vor allem darin, wie lange sie schon dort wohnten.
+
 ---
 
 ## Weiterdenken

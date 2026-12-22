@@ -358,6 +358,10 @@ Richter erzählt, wie Demokratie meistens entsteht: durch Petitionen, Vereine un
 
 Lucs Gedanke beginnt, wo Dewey 1888 ansetzte: „Lange dachte ich, Demokratie bedeutet: wählen gehen.“ Stroud nennt das die periodische Demokratie. Luc sieht dahinter die Ausweitung des Kreises derer, die als vollständig menschlich gelten, und das ist, so unsere Lesart, Ambedkars soziale Demokratie gegen eine Ordnung, die nach Geburt in rein und unrein teilt. Im Gewebe gehört auch der Schutzfaden für politische Gegner zum Tuch; bei Ambedkar ist die Brüderlichkeit, so Stroud, Ziel und Mittel zugleich, und die Aufgabe bleibt, mit denen auszukommen, die man für seine Feinde hält. Dewey und Ambedkar kommen in Lucs Text nicht vor, die Verbindung ist unsere.
 
+### → [[Denker/Norbert Elias — Lessons in Sociology#Was Marx sah und was ihm fehlte|Norbert Elias — Vergeht die Zeit, oder vergehen wir?]]
+
+Russells Einwand, knapp sechzig Jahre später und weiter offen: Wer Unterdrücker besiegt, sagt der Soziologe Norbert Elias 1975, werde selbst einer, „mit menschenfreundlicheren Ideologien“. Er sucht den Grund in den Monopolen, die der Sieger erbt, Ambedkar in den Mitteln, mit denen gesiegt wurde. Die beiden nebeneinanderzustellen ist unsere Idee.
+
 
 ---
 

@@ -264,6 +264,10 @@ Der Dritte mit dem Schwert im Ruhestand: Ein Hamburger Jugendrichter sucht die a
 ### → [[Paul Ricoeur — Die zweite Naivitaet|Paul Ricœur — Die zweite Naivität]]
 Der Gedanke hinter dem Satz, den Bernhardt zitiert, steht auch in einer Vorlesung von 1994: Ricœur nennt dort die Empörung über das offen Ungerechte den ersten Zugang zur Gerechtigkeit. Und in einem Radiogespräch von 1993 sagt er, es sei immer der andere, der schuldig ist, nah an Bernhardts „Rache, das machen nur die anderen“.
 
+### → [[Denker/Norbert Elias — Lessons in Sociology#Wurde es wirklich friedlicher?|Norbert Elias — Vergeht die Zeit, oder vergehen wir?]]
+
+Die Gegenrechnung zum Gewaltmonopol. Der Soziologe Norbert Elias erklärt mit ihm, warum Menschen einander weniger fürchten, und die Tötungsraten in Westeuropa sind tatsächlich stark gefallen. Ob der starke Staat der Grund war, ist offen. Den Vorwurf, mit solchen Theorien habe man angebliche Wilde kolonisiert, machte ihm der Ethnologe Hans Peter Duerr, nah an Bernhardts kolonialem Schatten.
+
 
 ---
 

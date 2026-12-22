@@ -299,6 +299,10 @@ Die Vergangenheit sei Teil unseres Lebens, sagt der Philosoph Udo Marquardt, und
 
 Piepers Annahme liegt, so lesen wir es, nah bei der von Andrae, und er sagt offener, worauf sie ruht. Glück sei nur möglich *„auf dem Grunde der Zustimmung zur Welt im Ganzen“* [▶ 55:06](https://www.youtube.com/watch?v=GXF61MVYt2s&t=3306), auch *„inmitten äußerster Schrecknis“* [▶ 55:57](https://www.youtube.com/watch?v=GXF61MVYt2s&t=3357), und vollziehen könne das wohl nur, wer die Welt als Geschöpf begreift. Andrae kommt im Vortrag ohne Gott aus und braucht dafür den Satz, jeder Augenblick enthalte mehr Gutes als Schlechtes [▶ 63:19](https://www.youtube.com/watch?v=pFfixywwqkQ&t=3799). An beide geht dieselbe Rückfrage: Für wen darf man so etwas sagen, außer für sich selbst?
 
+### → [[Denker/Norbert Elias — Lessons in Sociology#Vergeht die Zeit, oder vergehen wir?|Norbert Elias — Vergeht die Zeit, oder vergehen wir?]]
+
+Der Soziologe Norbert Elias fragt im Zug, ob die Zeit vergeht oder nur unser Leben. Mit Andrae gelesen, verginge keines von beiden. Elias hätte darin wohl den Wunsch nach etwas Bleibendem erkannt, den er überall am Werk sah; das ist unsere Vermutung.
+
 ---
 
 ## Weiterdenken

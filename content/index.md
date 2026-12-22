@@ -60,15 +60,15 @@ Die Gedankenwelten (luc)
 >
 > Der reiche Mann sagt: mein Garten. Sein Gärtner lächelt. Josef Pieper fragt 1975, was es heißt, etwas wirklich zu haben, und findet das Glück im Sehen dessen, was man liebt.
 
+> **22.12.** — [[Denker/Norbert Elias — Lessons in Sociology|Norbert Elias — Vergeht die Zeit, oder vergehen wir?]]
+>
+> Vergeht die Zeit, oder vergehen wir? Norbert Elias erklärt 1975 an einer Uhr, einer Maske und einem Fußball, warum niemand für sich allein ein Mensch ist und nichts stillsteht.
+
 > **22.12.** — [[Denker/Dietrich Bonhoeffer — Theorie der Dummheit|Dietrich Bonhoeffer — Theorie der Dummheit]]
 >
 > Dumm wird, wer unter dem Eindruck der Macht aufhört, selbst zu urteilen. Bonhoeffer schrieb das Weihnachten 1942 drei Mitverschwörern. Dagegen helfe Befreiung, keine Belehrung.
 
-> **22.12.** — [[Denker/Jonathan Haidt — Die moralischen Wurzeln von Liberalen und Konservativen|Jonathan Haidt — Die moralischen Wurzeln von Liberalen und Konservativen]]
->
-> Wer glaubt, die andere Hälfte wähle aus Dummheit, sitzt selbst in der Matrix. Jonathan Haidt zeigt fünf moralische Fundamente, die Liberale und Konservative verschieden gewichten.
-
-> → *3 weitere in* [[Denker]]
+> → *4 weitere in* [[Denker]]
 
 ### Geistesblitz
 
@@ -130,7 +130,7 @@ Die Gedankenwelten (luc)
 >
 > Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben.
 
-> → *17 weitere in* [[Panorama]]
+> → *18 weitere in* [[Panorama]]
 
 ### Spuren
 

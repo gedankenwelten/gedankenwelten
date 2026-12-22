@@ -7,6 +7,18 @@ tags:
 ---
 
 
+## Norbert Elias — Lessons in Sociology
+
+| | |
+|---|---|
+| **Film** | [Lessons in sociology (1975)](https://www.youtube.com/watch?v=89nb0RYbI2g) (Abram de Swaan und Paul van den Bos, niederländisches Fernsehen, 51 Min.; Norbert Elias Foundation) |
+| **Elias selbst** | [Spiegel-Gespräch 1988](https://www.spiegel.de/kultur/wir-sind-die-spaeten-barbaren-a-3fe6b770-0002-0001-0000-000013529892) · [Antwort an Duerr, DIE ZEIT 1988](https://web.archive.org/web/2016/https://www.zeit.de/1988/25/was-ich-unter-zivilisation-verstehe/komplettansicht) |
+| **Streit und Forschung** | [Duerr, DIE ZEIT 1988](https://web.archive.org/web/2016/http://www.zeit.de/1988/22/in-der-rocktasche-eines-riesen/komplettansicht) · [Eisner 2003](https://doi.org/10.1086/652229) (Grafik) · [de Swaan 2001](https://doi.org/10.1177/02632760122051733) · [Paul 2007](https://soziologie.philhist.unibas.ch/fileadmin/user_upload/soziologie/Dokumente/Paul_Online_Texte/Paul_2007_Gewalt_der_Scham.pdf) · [Mythenjagd 2023](https://doi.org/10.5771/9783748915799) |
+| **Bild** | [Hausbuch Wolfegg, Mars, Blatt 13r](https://commons.wikimedia.org/wiki/File:Hausbuch_Wolfegg_13r_Mars.jpg) (gemeinfrei) |
+| **Notiz** | [[Denker/Norbert Elias — Lessons in Sociology\|Norbert Elias — Lessons in Sociology]] · Vita [[DenkerVita/Norbert Elias\|Norbert Elias]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Elias_Lessons_in_Sociology_Transkript.txt` |
+
+
 ## Hélène Landemore und David Van Reybrouck — Das Los und die Besten
 
 | | |

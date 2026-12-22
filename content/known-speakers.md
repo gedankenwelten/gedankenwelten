@@ -2073,5 +2073,8 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 ## Hélène Landemore
 **Status:** ✓ Vollanalyse — [[DenkerVita/Hélène Landemore]]
 
+## Norbert Elias
+**Status:** ✓ Vollanalyse — [[DenkerVita/Norbert Elias]]
+
 ## David Van Reybrouck
 **Status:** ✓ Vollanalyse — [[DenkerVita/David Van Reybrouck]]

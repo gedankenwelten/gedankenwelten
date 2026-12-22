@@ -542,6 +542,10 @@ Am Annäherungsverbot, das ein Mann bis zur Tat folgenlos brach, zeigt der Film,
 
 Hampe führt die Verrohung auf die Kommunikationskultur des Internets zurück und wünscht sich Klarnamen; die Nachbesprechung prüft das an der Forschung, die das Netz eher als Schaufenster der ohnehin Feindseligen zeigt.
 
+### → [[Denker/Norbert Elias — Lessons in Sociology#Wurde es wirklich friedlicher?|Norbert Elias — Vergeht die Zeit, oder vergehen wir?]]
+
+Die lange Linie zu Heitmeyers kurzer. Der Soziologe Norbert Elias hielt seine Gegenwart 1975 für eine der am wenigsten gewalttätigen Zeiten. Für Tötungen im Alltag geben ihm die Zahlen recht, Kriege sind darin nicht enthalten, und die Werte für das Mittelalter sind umstritten. Eine Garantie sah er nicht, der Prozess könne vorwärts und rückwärts laufen.
+
 ---
 
 ## Weiterführend

@@ -196,6 +196,9 @@ Dasselbe Misstrauen gegen die erstarrte Kategorie: Zhaos „in der Substantivfor
 
 Hampe liefert Zhaos Nomen-Problem ein Beispiel aus dem Inneren: Wille, Bewusstsein und Denken werden zu Dingen, weil wir Substantive für sie haben, und der Buddhismus erscheint bei ihm als Projekt gegen diese Verdinglichung. Zhao würde einwenden, dass der Fehler älter ist als Augustinus und in jeder Sprache steckt.
 
+### → [[Denker/Norbert Elias — Lessons in Sociology#Der Wunsch, dass etwas bleibt|Norbert Elias — Vergeht die Zeit, oder vergehen wir?]]
+Ein Soziologe mit demselben Verdacht gegen die Hauptwörter: Wir sagen „der Wind weht“, schrieb Norbert Elias 1970, als gäbe es einen, der nicht weht. Zhao erklärt das aus der Altsteinzeit, Elias aus der Sehnsucht nach Dauer. Die Verbindung ist unsere.
+
 
 ---
 

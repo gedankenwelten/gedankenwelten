@@ -143,6 +143,9 @@ Welzer fragt, welche Deutungsrahmen das Töten zur Arbeit machten; Heitmeyer fra
 - [[DenkerVita/Aileen Oeberst|Aileen Oeberst]] — Empfiehlt *Opa war kein Nazi*, nachdem jemand im Publikum an die vielen Deutschen erinnert hat, die nach 1945 von nichts mehr wissen wollten. Welzer hat das umgebaute Gedächtnis an Familien untersucht, sie im Labor.
 - [[DenkerVita/Axel Hacke|Axel Hacke]] — Sein Vater, Jahrgang 1920, schwieg über den Krieg, und das Kind fragte nicht. *Opa war kein Nazi* untersucht die Familien, in denen erzählt wurde.
 
+### → [[DenkerVita/Norbert Elias|Norbert Elias]]
+Namensgeber des Flensburger Zentrums, das Welzer von 2012 bis 2022 leitete. Dass aus Fremdzwang Selbstzwang wird, war seine große These; Welzers Täter zeigen, so unsere Lesart, wozu beherrschte Menschen fähig sind.
+
 ## Gedankenwelten-Notes
 
 - [[Denker/Harald Welzer — Toetungsarbeit|Harald Welzer — Tötungsarbeit]] — Vortrag am Wiener Wiesenthal Institut 2007 mit Diskussion, dazu das Gespräch mit Gregor Gysi 2022: Töten als Arbeit, Józefów, das Leiden als Alibi, *Opa war kein Nazi*, *Soldaten* und die Shifting Baselines

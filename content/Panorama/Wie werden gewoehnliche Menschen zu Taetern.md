@@ -91,6 +91,8 @@ Beim Novemberpogrom 1938 gab es nicht einmal etwas zu gehorchen. Goebbels gab in
 
 Ruanda ist der zweite Fall, an dem sich die Wirkung eines Hetzsenders messen lässt. Der Radiosender RTLM, der 1994 zur Jagd auf die Tutsi aufrief, erklärt nach einer Auswertung von Dorfdaten rund 51.000 Täter, etwa ein Zehntel der Gewalt, und mehr als die Hälfte der Milizgewalt kam über Nachbardörfer ohne eigenen Empfang zustande ([Yanagizawa-Drott 2014](https://doi.org/10.1093/qje/qju020), Einzelstudie). Scott Straus, der Täter befragte, findet dieselbe Bedingung wie beim NS-Radio: Der Sender wirkte dort, wo die Gewalt schon lief ([Straus 2007](https://doi.org/10.1177/0032329207308181), Einzelstudie). Die Entmenschlichung, die solche Sender betreiben, folgt der Gewalt auch nach, sie stieg nach Anschlägen sprunghaft an ([Kteily u. a. 2015](https://doi.org/10.1037/pspp0000048), sieben Studien), und viele Täter erkannten das Menschsein ihrer Opfer und töteten trotzdem ([Mariot 2020](https://doi.org/10.1177/2633002420916979), Quellenstudie zu deutschen Tätern 1941–44).
 
+Wie passt das zu einer Gesellschaft, die sich für gesittet hält? Der Soziologe Abram de Swaan, der 1975 einen Film mit Norbert Elias drehte, sieht im Innersten des Zivilisationsprozesses eine Gegenströmung: Massenhafte Gewalt gegen eine bestimmte Gruppe wird möglich, während anderswo in derselben Gesellschaft die zivilen Umgangsformen weitergelten ([de Swaan 2001](https://doi.org/10.1177/02632760122051733), theoretischer Aufsatz, kein Messergebnis). Gewöhnlich bleiben die Täter demnach überall dort, wo sie gerade nicht töten (→ [[Denker/Norbert Elias — Lessons in Sociology#Wurde es wirklich friedlicher?|Nachbesprechung zu Elias]]).
+
 **Die Stimmen**
 
 - **[[Hannah Arendt — Die Banalität des Bösen#Milgram — die moderne Bestätigung|Hannah Arendt]]:** Die Verantwortung wird delegiert, an den Mann im weißen Kittel oder an Greisers „offizielle Seele“ — und genau dieses Recht, sie abzugeben, gibt es nicht.
@@ -252,6 +254,7 @@ Vor Gericht wird aus dem Dabeisein eine Schuldfrage. Im Frankfurter Auschwitz-Pr
 | 15.12.2026 | [[Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich#Heraus aus dem Ich, hinein in was?\|Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich]] | Gedankenlos oder überzeugt, am japanischen Zen im Krieg: Ichikawa, Ives 2001 |
 | 22.12.2026 | [[Gerhard Wiese — Anklaeger im Auschwitz-Prozess#Was wurde aus der Einheitstheorie?\|Gerhard Wiese — Ankläger im Auschwitz-Prozess]] | Was weiß, wer nur dabei ist, als Rechtsfrage: Bauers Einheitstheorie, Widerspruch von Ormond und (bis 1966) Raabe, Zustimmung von Kaul, BGH 1969 (der Arzt als Gegenbeispiel), Demjanjuk 2011, Gröning 2016, Stutthof 2024 · neu Wiese |
 | 22.12.2026 | [[Denker/Dietrich Bonhoeffer — Theorie der Dummheit#Schützt Alleinsein vor Dummheit?\|Dietrich Bonhoeffer — Theorie der Dummheit]] | Was hält Menschen davon ab: Asch 1955 (ein Verbündeter senkt die Fehler auf ein Viertel), Bertlich 2025, Arendt 1952 über Einsamkeit und Verlassenheit |
+| 22.12.2026 | [[Denker/Norbert Elias — Lessons in Sociology#Wurde es wirklich friedlicher?\|Norbert Elias — Lessons in Sociology]] | Gehorsam, Gruppe oder Gelegenheit, von der Gesellschaft her: de Swaan 2001 (Gewalt in einem Abteil, gute Umgangsformen im anderen) |
 
 ---
 

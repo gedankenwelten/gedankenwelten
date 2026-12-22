@@ -294,6 +294,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## E
 
+**[[DenkerVita/Norbert Elias|Norbert Elias]]** — Soziologe (1897–1990), aus Breslau, seit 1933 im Exil; Menschen in Verflechtung (Figuration), Gesellschaft als Prozess, vom Fremdzwang zum Selbstzwang; *Über den Prozeß der Zivilisation* (1939), *Etablierte und Außenseiter* (1965)
+
 **[[DenkerVita/Elon Musk|Elon Musk]]** — Unternehmer (SpaceX, Tesla, X, xAI), DOGE 2025; verändert oder enthüllt? Die Härte ist seit den Neunzigern belegt, neu sind Richtung, Bühne und Reichweite
 
 **[[DenkerVita/Saskia Esken|Saskia Esken]]** — SPD-Politikerin und Informatikerin (geb. 1961 Stuttgart), MdB seit 2013, SPD-Vorsitzende 2019–2025; treibt das AfD-Verbotsverfahren voran

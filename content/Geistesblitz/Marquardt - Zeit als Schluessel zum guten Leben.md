@@ -334,6 +334,10 @@ Ernst Tugendhat stellt dieselbe Frage vom Tod her: Erst knappe Zeit zwingt zur F
 
 Was Marquardt als Palast der Erinnerung beschreibt, nimmt Benjamin Andrae wörtlich: Das Zimmer der Kindheit gibt es noch, und Erinnern ist eine Art Wahrnehmung. Bei Marquardt entsteht Zeit mit Augustinus im Menschen, bei Andrae ist die Vergangenheit da, auch wenn niemand sich erinnert.
 
+### → [[Denker/Norbert Elias — Lessons in Sociology#Vergeht die Zeit, oder vergehen wir?|Norbert Elias — Vergeht die Zeit, oder vergehen wir?]]
+
+Fast derselbe Satz aus der Soziologie: Was vergeht, ist unser Leben, „die Zeit“ ist eine Redensart dafür. Den Druck der Uhr erklären sie verschieden. Marquardt lässt das Vergessen mit Newtons absoluter Zeit beginnen, Elias leitet ihn aus der wachsenden Abhängigkeit der Menschen voneinander her. Marquardts Frachter im Suezkanal passt zu beidem, so unsere Lesart.
+
 ---
 
 ## Weiterdenken

@@ -5,18 +5,18 @@
  "pfade": [
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
-   "leser": 183,
-   "aufrufe": 198
+   "leser": 184,
+   "aufrufe": 199
   },
   {
    "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-   "leser": 177,
-   "aufrufe": 214
+   "leser": 178,
+   "aufrufe": 215
   },
   {
    "pfad": "/DenkerVita/Hans-Maggi",
-   "leser": 168,
-   "aufrufe": 190
+   "leser": 169,
+   "aufrufe": 191
   },
   {
    "pfad": "/DenkerVita/Mark-Reicher",
@@ -310,18 +310,18 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 91,
-     "aufrufe": 105
+     "leser": 92,
+     "aufrufe": 106
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 50,
-     "aufrufe": 67
+     "leser": 51,
+     "aufrufe": 68
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 39,
-     "aufrufe": 40
+     "leser": 40,
+     "aufrufe": 41
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -594,17 +594,17 @@
      "aufrufe": 2
     },
     {
+     "pfad": "/DenkerVita/Udo-Marquardt",
+     "leser": 1,
+     "aufrufe": 2
+    },
+    {
+     "pfad": "/Geistesblitz/Anke-Graness-Denken-in-Beziehungen",
+     "leser": 1,
+     "aufrufe": 2
+    },
+    {
      "pfad": "/Geistesblitz/Christian-Bauckhage-Schon-wieder-Dekaden-vergangen",
-     "leser": 1,
-     "aufrufe": 2
-    },
-    {
-     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Mai-2026",
-     "leser": 1,
-     "aufrufe": 2
-    },
-    {
-     "pfad": "/Zeitgeist/Andreas-Kemper-Faschismen-im-21.-Jahrhundert",
      "leser": 1,
      "aufrufe": 2
     }
@@ -615,18 +615,18 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 183,
-     "aufrufe": 198
+     "leser": 184,
+     "aufrufe": 199
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 177,
-     "aufrufe": 214
+     "leser": 178,
+     "aufrufe": 215
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 168,
-     "aufrufe": 190
+     "leser": 169,
+     "aufrufe": 191
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -930,8 +930,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 279,
-     "aufrufe": 309
+     "leser": 280,
+     "aufrufe": 310
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -940,13 +940,13 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 183,
-     "aufrufe": 198
+     "leser": 184,
+     "aufrufe": 199
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 177,
-     "aufrufe": 214
+     "leser": 178,
+     "aufrufe": 215
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
@@ -1126,7 +1126,7 @@
     {
      "pfad": "/DenkerVita/Udo-Marquardt",
      "leser": 15,
-     "aufrufe": 19
+     "aufrufe": 20
     },
     {
      "pfad": "/Geistesblitz/Christian-Bauckhage-Schon-wieder-Dekaden-vergangen",
@@ -1235,8 +1235,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 279,
-     "aufrufe": 309
+     "leser": 280,
+     "aufrufe": 310
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -1245,13 +1245,13 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 183,
-     "aufrufe": 198
+     "leser": 184,
+     "aufrufe": 199
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 177,
-     "aufrufe": 214
+     "leser": 178,
+     "aufrufe": 215
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
@@ -1431,7 +1431,7 @@
     {
      "pfad": "/DenkerVita/Udo-Marquardt",
      "leser": 15,
-     "aufrufe": 19
+     "aufrufe": 20
     },
     {
      "pfad": "/Geistesblitz/Christian-Bauckhage-Schon-wieder-Dekaden-vergangen",
@@ -1530,13 +1530,13 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 156,
-     "aufrufe": 156
+     "leser": 157,
+     "aufrufe": 157
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 141,
-     "aufrufe": 141
+     "leser": 142,
+     "aufrufe": 142
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",

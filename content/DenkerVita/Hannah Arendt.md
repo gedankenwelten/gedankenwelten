@@ -171,6 +171,9 @@ Krastevs Unterscheidung zwischen Hoffnung und Optimismus, an Václav Havel gewon
 - [[DenkerVita/Gerhard Wiese|Gerhard Wiese]] — zwei, die Auschwitz zuerst nicht glaubten: Arendt 1943 in New York, Wiese 1945 als junger Kriegsgefangener vor einer Lagerzeitung. Achtzehn Jahre später stand er als Ankläger im Frankfurter Auschwitz-Prozess. Über diesen Prozess schrieb sie 1966 die Einleitung zu Bernd Naumanns Bericht. Wilhelm Boger, gegen den Wiese die Anklage verfasst hatte, ist für sie der schlimmste der Angeklagten. Fritz Bauer, dessen Leben [[DenkerVita/Ronen Steinke|Ronen Steinke]] erzählt hat, habe auf einen „im Wesentlichen sehr einfachen Fall“ gehofft; für die Männer und ihre Taten gibt sie ihm recht, für das Recht nicht. Dem fehlten feste Maßstäbe, und sie zeigt das am Lagerarzt Franz Lucas ([S. xii und xxiv–xxvi](https://archive.org/details/auschwitzreporto0000naum?q=Lucas)): Er hatte auf der Rampe selektiert, und viele Zeugen lobten seine Hilfe. Der Bundesgerichtshof hob sein Urteil 1969 auf, 1970 sprach ihn das Frankfurter Gericht frei und nannte sein Verhalten zugleich „vom allgemeinen sittlichen Standpunkt aus doch verurteilenswert“ ([Der Auschwitz-Prozess](https://auschwitz-prozess-frankfurt.de/index.php/der-auschwitz-prozess/prozessbeteiligte/angeklagte?view=article&id=104%3Afranz-lucas&catid=10%3Aangeklagte)).
 - [[DenkerVita/Josef Pieper|Josef Pieper]] — auch er geht von Augustinus aus, stellt aber das Schauen über das Handeln.
 
+### → [[DenkerVita/Norbert Elias|Norbert Elias]]
+Ging 1933 wie sie nach Paris und wurde im selben Frühjahr 1940 interniert, in England. In der Lageruniversität lehrte er Soziologie, ohne Bücher, aus dem Kopf.
+
 ---
 
 ## Gedankenwelten-Notes

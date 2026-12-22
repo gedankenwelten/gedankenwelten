@@ -283,6 +283,10 @@ Neben Freuds Reiter, der dem Pferd folgt, stellen wir das Bild vom Türsteher, d
 
 Die Psychologin Aileen Oeberst hält dagegen: Für die Verdrängung traumatischer Erinnerungen gebe es keinen überzeugenden Beleg, und wo ein Trauma gesichert ist, kämen die Bilder eher ungerufen wieder. Ausschließen will sie die Verdrängung nicht, und Traumatherapeuten sehen es anders, das sagt sie selbst.
 
+### → [[Denker/Norbert Elias — Lessons in Sociology#Als Tiere geboren|Norbert Elias — Vergeht die Zeit, oder vergehen wir?]]
+
+Der Soziologe Norbert Elias übernimmt das Über-Ich und gibt ihm, so lesen wir es, eine Geschichte: Der innere Zwang wuchs über Jahrhunderte, je enger die Menschen voneinander abhingen. Das Tierische solle man bis zu einem gewissen Grad beherrschen, unterdrücken müsse man es nicht. Wie weit seine These trägt, ist umstritten.
+
 ---
 
 ## Weiterdenken

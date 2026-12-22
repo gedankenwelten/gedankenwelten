@@ -81,6 +81,7 @@ Mau versteht sich als empirischer Soziologe, nicht als politischer Aktivist. Er 
 - [[DenkerVita/Hartmut Rosa]] — Resonanztheorie als mögliche Antwort auf Maus Veränderungsmüdigkeit: Wer resonante Beziehungen zur Welt hat, kann Wandel besser ertragen
 - [[DenkerVita/Wilhelm Heitmeyer|Wilhelm Heitmeyer]] — Mau findet eine in der Breite wenig gespaltene Gesellschaft mit einzelnen Triggerpunkten, Heitmeyer eine Abwertung, die längst in der Mitte sitzt. Einig sind sie sich über die Polarisierungsunternehmer, die bei Heitmeyer Mobilisierungsprofis heißen.
 - [[DenkerVita/Heike Kluever|Heike Klüver]] — Sie beruft sich auf seine Warnung vor Gewalt nach einem AfD-Verbot. Und was bei ihm Polarisierungsunternehmer tun, heißt bei ihr, überzogene Bilder gezielt zu streuen; die Brücke ist unsere.
+- [[DenkerVita/Norbert Elias|Norbert Elias]] — *Was ist Soziologie?* ist Maus Tipp für den Einstieg ins Fach, mit dem Hinweis, dass die Sprache manchen schwerfallen kann.
 
 ---
 

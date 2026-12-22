@@ -104,6 +104,7 @@ Marx ist der Begründer des wissenschaftlichen Sozialismus und des Kommunismus a
 - [[DenkerVita/Albert Camus|Albert Camus]] — Sein Buch *Der Mensch in der Revolte* (1951) arbeitet sich an Marx ab. Camus kam selbst aus dem Elend, von dem Marx ausgeht, aus einem Arbeiterviertel von Algier. Das Ziel am Ende der Geschichte hielt er für eine weltliche Heilslehre, die die Lebenden für die Kommenden opfert, und darüber zerbrach 1952 seine Freundschaft mit Sartre.
 - [[DenkerVita/Daron Acemoglu|Daron Acemoglu]] — zitiert Marx über den Kampf gegen die Maschine und rechnet mit neoklassischem Werkzeug durch, wie Kapitaleigner der Revolte mit Repression zuvorkommen
 - [[DenkerVita/William Forster Lloyd]] — Zehn Jahre vor Marx' Artikeln über das Holzdiebstahlsgesetz griff Lloyd mit seinem Gleichnis von der Gemeindeweide in den englischen Streit um die Einhegungen ein und empfahl Privateigentum.
+- [[DenkerVita/Norbert Elias|Norbert Elias]] — Schrieb sein Hauptwerk aus den Beständen derselben Bibliothek im British Museum. Marx' Klassenkampf nannte er grundlegend für sein Denken und ergänzte, was er dort vermisste: das Monopol auf körperliche Gewalt.
 
 ---
 
