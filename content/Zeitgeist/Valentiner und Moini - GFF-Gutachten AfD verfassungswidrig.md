@@ -250,7 +250,7 @@ Die Langzeit-Spur, die dieses Gutachten als vorregistrierte Messlatte übernimmt
 
 ### → [[Zeitgeist/Alexander Thiele — Rechtspopulismus und der demokratische Verfassungsstaat|Alexander Thiele — Rechtspopulismus und der demokratische Verfassungsstaat]]
 
-Dieselbe Rechtsfrage, entgegengesetzte Folgerung. Thiele gehörte 2024 zu den Rechtswissenschaftlern, die die Voraussetzungen für ein Verbotsverfahren öffentlich bejahten — das Gutachten hat diesen Nachweis zwei Jahre später mit über 2.500 Belegen geführt. Er bestreitet das Ergebnis nicht, er verschiebt die Frage von *ginge es?* zu *hilft es?* und landet beim Nein: Das Schlimmste wäre ein Verbot, nach dem sich alle zurücklehnen, während keines der Defizite behoben ist, die die Partei groß gemacht haben. Die GFF beantwortet die juristische Vorfrage und lässt die politische offen; Thiele füllt genau diese Lücke.
+Dieselbe Rechtsfrage, entgegengesetzte Folgerung. Thiele schrieb 2024 mit an einer Stellungnahme, die ein AfD-Verbot für aussichtsreich hielt und auch politisch befürwortete; den juristischen Nachweis hat das Gutachten zwei Jahre später mit über 2.500 Belegen geführt. Inzwischen hält er den Ausgang für unsicher ([LTO-Rezension seines Buches](https://www.lto.de/recht/hintergruende/h/rezension-thiele-rechtspopulismus-und-der-demokratische-verfassungsstaat)) und ein Verbot für keine Lösung: Das Schlimmste wäre ein Verbot, nach dem sich alle zurücklehnen, während keines der Defizite behoben ist, die die Partei groß gemacht haben. Die GFF beantwortet die juristische Vorfrage und lässt die politische offen; Thiele füllt genau diese Lücke.
 
 ### → [[Frauke Brosius-Gersdorf und Michel Friedman — Respekt|Brosius-Gersdorf und Friedman — Respekt]]
 

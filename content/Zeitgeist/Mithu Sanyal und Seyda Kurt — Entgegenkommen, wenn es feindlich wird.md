@@ -383,7 +383,7 @@ Der Vorabend, auf den sich alle berufen. Kurt erinnert die Rheinmetall-Anekdote 
 
 ### → [[Konstantin Flemig — Deutschland als Ruestungs-Grossmacht|Konstantin Flemig — Deutschland als Rüstungs-Großmacht]]
 
-Flemig beschreibt die Zeitenwende als Jobmaschine, von 70.000 auf über eine Million Beschäftigte und Werke wie Unterlüß. Kurts Panzerzentrale in Köln-Mülheim ist das lokale Gesicht dieser Expansion, von der Straße aus gesehen. Beide Notes zusammen zeigen das ganze Paradox: Dieselben Arbeiterviertel, die neben den Zielen wohnen, stellen die Arbeiter der Rüstungsindustrie.
+Flemig beschreibt die Zeitenwende als Jobmaschine: Rheinmetalls Artilleriemunition von 70.000 auf 1,1 Millionen Schuss im Jahr, dazu Werke wie Unterlüß. Kurts Panzerzentrale in Köln-Mülheim ist das lokale Gesicht dieser Expansion, von der Straße aus gesehen. Beide Notes zusammen zeigen das ganze Paradox: Dieselben Arbeiterviertel, die neben den Zielen wohnen, stellen die Arbeiter der Rüstungsindustrie.
 
 ### → [[Simone Weil — Aufmerksamkeit, die seltenste Grosszuegigkeit|Simone Weil — Aufmerksamkeit, die seltenste Großzügigkeit]]
 

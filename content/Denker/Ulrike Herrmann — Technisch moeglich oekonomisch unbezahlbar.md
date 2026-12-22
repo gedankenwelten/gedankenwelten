@@ -318,7 +318,7 @@ Es ist bemerkenswert, dass eine Frau, die neunzig Minuten lang Interessen und Me
 *Im Gespräch erwähnt:*
 
 - Yanis Varoufakis: *[Technofeudalism. What Killed Capitalism](https://www.genialokal.de/Suche/?q=varoufakis+technofeudalism)* (2023) — die These, der Herrmann ausdrücklich widerspricht → [[Yanis Varoufakis — Technofeudalism]]
-- Markus Kohl, Militärökonom — vom Interviewer als früherer Podcast-Gast zitiert, mit derselben Diagnose zum langsamen Zerfall Russlands
+- Marcus Keupp, Militärökonom — vom Interviewer als kürzlicher Podcast-Gast zitiert ([Folge vom 01.07.2026](https://www.youtube.com/watch?v=g2T5Ku5yduU)), mit einer ähnlichen Diagnose zum langsamen Zerfall Russlands → [[DenkerVita/Marcus Keupp|DenkerVita]]
 - Wuppertal Institut — Herrmanns Quelle für die Kostenrechnung zu synthetischem Kerosin aus der Sahara
 
 *Zum Nachprüfen (Faktencheck-Belege):*
