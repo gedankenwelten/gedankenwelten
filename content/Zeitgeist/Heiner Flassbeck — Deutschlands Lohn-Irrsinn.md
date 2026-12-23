@@ -19,7 +19,7 @@ aliases:
 Quelle: [Flassbeck spricht: ALLES FALSCH! Deutschlands Lohn-Irrsinn | Folge 08](https://www.youtube.com/watch?v=Z_02tf3pSpw)
 
 > [!info] Wer spricht?
-> **Heiner Flassbeck** (*1950, Birkenfeld*) — Ökonom und ehemaliger Staatssekretär im Bundesfinanzministerium unter Lafontaine. Von 2003 bis 2012 Chefökonom der UNCTAD in Genf. Seitdem unermüdlicher Kritiker der deutschen Wirtschaftspolitik — keynesianischer Einzelkämpfer im ordoliberalen Mainstream.
+> **Heiner Flassbeck** (*1950 in Birkenfeld), Ökonom. Er leitete in den Neunzigern die Konjunkturabteilung des Deutschen Instituts für Wirtschaftsforschung in Berlin und war von Oktober 1998 bis April 1999 Staatssekretär im Bundesfinanzministerium, geholt von Oskar Lafontaine, entlassen von dessen Nachfolger Hans Eichel. Von 2000 bis 2012 arbeitete er in Genf für die UNCTAD, die Handels- und Entwicklungsorganisation der Vereinten Nationen, seit 2003 als Direktor. Heute schreibt er auf seiner Seite *Relevante Ökonomik*.
 >
 > Kernkonzepte: Sparparadoxon, Lohnstückkostenregel, sektorale Finanzierungssalden
 >
