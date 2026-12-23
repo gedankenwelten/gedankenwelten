@@ -28,6 +28,8 @@ Drei, vier Sätze: was, woher, wozu.
 - [[Bestands-Note]] — optional ein Satz, warum sie hierher gehört (sonst gilt ihre description)
 ```
 
+Ein Absatz, der ganz fett steht (`**Frohe Weihnachten**`), erscheint als Gruß unter dem Text, groß wie der Titel.
+
 Die erste Note ist die große. Die Bestands-Notes werden über die Karte nach vorn geholt, nicht über ein
 hochgesetztes `aktualisiert:`.
 
@@ -41,6 +43,8 @@ Am 26. Dezember 1734 erklang in Leipzig zum ersten Mal die zweite Kantate von Ba
 ## 2026-12-24 · Heiligabend
 
 In vielen polnischen Familien steht am Heiligen Abend ein Teller zu viel auf dem Tisch. Er ist für einen Gast, mit dem niemand rechnet, oder für die, die fehlen; woher der Brauch kommt, lässt sich schwer sagen. Manche Menschen decken das ganze Jahr für jemanden mit, den sie noch nicht kennen: in Frankfurt in einem Hof, in Stuttgart vor einer Kirche, nachts am Telefon. Und in der Schweiz hängt ein Mädchen aus Syrien Sterne an einen Christbaum, den es sich gewünscht hat. Wer hat einen Platz am Tisch?
+
+**Frohe Weihnachten**
 
 - [[hr — Solidarisch kochen in der Ada-Kantine]]
 - [[ARTE Re — Ein Dorf laesst seine Alten nicht im Stich]]

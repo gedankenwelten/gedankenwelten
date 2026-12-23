@@ -259,11 +259,6 @@
    "aufrufe": 5
   },
   {
-   "pfad": "/Denker/Rutger-Bregman-Ist-der-Mensch-wirklich-gut",
-   "leser": 4,
-   "aufrufe": 9
-  },
-  {
    "pfad": "/DenkerVita/Mae-Bengert",
    "leser": 4,
    "aufrufe": 6
@@ -302,6 +297,11 @@
    "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
    "leser": 4,
    "aufrufe": 5
+  },
+  {
+   "pfad": "/Denker/Hannah-Arendt-Zur-Person",
+   "leser": 4,
+   "aufrufe": 4
   }
  ],
  "zeitraeume": {
@@ -869,11 +869,6 @@
      "aufrufe": 5
     },
     {
-     "pfad": "/Denker/Rutger-Bregman-Ist-der-Mensch-wirklich-gut",
-     "leser": 4,
-     "aufrufe": 9
-    },
-    {
      "pfad": "/DenkerVita/Mae-Bengert",
      "leser": 4,
      "aufrufe": 6
@@ -912,6 +907,11 @@
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
      "leser": 4,
      "aufrufe": 5
+    },
+    {
+     "pfad": "/Denker/Hannah-Arendt-Zur-Person",
+     "leser": 4,
+     "aufrufe": 4
     }
    ]
   },
@@ -1779,11 +1779,6 @@
      "aufrufe": 3
     },
     {
-     "pfad": "/Denker/Rutger-Bregman-Ist-der-Mensch-wirklich-gut",
-     "leser": 3,
-     "aufrufe": 3
-    },
-    {
      "pfad": "/Zeitgeist/Martin-Andree-Monopole-zerstoeren-unsere-Demokratie",
      "leser": 3,
      "aufrufe": 3
@@ -1825,6 +1820,11 @@
     },
     {
      "pfad": "/Zeitgeist/Martin-Oetting-Happy-Planet-Index-2026",
+     "leser": 3,
+     "aufrufe": 3
+    },
+    {
+     "pfad": "/Zeitgeist/Dietmar-Dath-und-Wolfgang-M.-Schmitt-Verschwendung-als-Moeglichkeit",
      "leser": 3,
      "aufrufe": 3
     }
