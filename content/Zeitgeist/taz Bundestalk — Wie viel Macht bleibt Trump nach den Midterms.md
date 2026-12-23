@@ -575,6 +575,10 @@ Redaktion Marie Frank, dazu der Hinweis auf [taz zahl ich](https://taz.de/zahlic
 
 ## Verbindungen
 
+### → [[Spuren/Was-bleibt-von-Project-2025|Was bleibt von Project 2025?]]
+
+Die Runde erwartet, dass der Apparat weiterarbeitet. Die Spur sieht an 33 festen Zielen nach, was davon Gerichten und Kongress standhält.
+
 ### → [[Zeitgeist/Project 2025 — Was davon umgesetzt ist|Project 2025 — Was davon umgesetzt ist]]
 
 Pickerts „etwa zur Hälfte“ wird dort nachgerechnet: was die 55 Prozent des Trackers messen, was in einer Stichprobe hält und warum die Zahl seit dem Sommer fast steht.

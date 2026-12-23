@@ -1099,6 +1099,10 @@ vertreten, französische Primärberichterstattung (Le Monde, Mediapart) und der 
 
 ## Verbindungen
 
+### → [[Spuren/Was-bleibt-von-Project-2025|Was bleibt von Project 2025?]]
+
+Dort dient die Überstimmung vom 17. Dezember als Gegenbild: Ein Veto lässt sich brechen, wenn die eigene Partei nicht folgt. Bei den Zielen des Plans ist das bisher nicht geschehen.
+
 ### → [[Spuren/USA-ICE-Einwanderungsvollzug-im-Schatten-der-Aufmerksamkeit|USA & ICE]] · [[Spuren/Israel-Gaza-Voelkerrecht-im-Schatten-der-Aufmerksamkeit|Israel & Gaza]]
 
 Schwester-Spuren: *Was die Flut wegspült.* Hier ist es die Rechenschaft der Mächtigen, die im

@@ -829,6 +829,10 @@ allen voran Koschi und das ZDF.
 
 ## Verbindungen
 
+### → [[Spuren/Was-bleibt-von-Project-2025|Was bleibt von Project 2025?]]
+
+Ein Strang aus dieser Spur: was der neue Kongress und die Gerichte vom Plan der Heritage Foundation zurückdrehen, gezählt an 33 festen Zielen.
+
 ### → [[Zeitgeist/Project 2025 — Was davon umgesetzt ist|Project 2025 — Was davon umgesetzt ist]]
 
 Mit dem neuen Kongress schließt sich das Fenster für die Ziele, die ein Gesetz brauchen; nach Zählung der Note sind das mindestens dreißig der 109 nicht begonnenen.

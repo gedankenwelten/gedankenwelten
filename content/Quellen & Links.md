@@ -7,6 +7,16 @@ tags:
 ---
 
 
+## Was bleibt von Project 2025? (Spur)
+
+| | |
+|---|---|
+| **Zählungen** | [Project 2025 Tracker](https://www.project2025.observer/en) · [Litigation Tracker, Just Security](https://www.justsecurity.org/107087/tracker-litigation-legal-challenges-trump-administration/) · [Litigation Tracker, Georgetown](https://litigationtracker.law.georgetown.edu/) |
+| **Supreme Court** | Akten [26-239 Asyl](https://www.supremecourt.gov/docket/docketfiles/html/public/26-239.html), [26-589 Klimafonds](https://www.supremecourt.gov/docket/docketfiles/html/public/26-589.html), [26-272 Militär](https://www.supremecourt.gov/docket/docketfiles/html/public/26-272.html), [26A841 Venezuela](https://www.supremecourt.gov/docket/docketfiles/html/public/26a841.html) · [Steve Vladeck, Bilanz der Eilanträge](https://www.stevevladeck.com/p/272-five-distinct-but-related-headlines) · [SCOTUSblog, je Streitfall](https://www.scotusblog.com/2026/10/where-the-supreme-court-favors-trump-on-the-emergency-docket-and-where-it-doesnt/) |
+| **Voice of America** | [Politico, 02.10.2026](https://www.politico.com/news/2026/10/02/trump-tried-to-dismantle-voice-of-america-now-the-government-is-paying-to-rebuild-it-01104914) |
+| **Forschung** | [Lowande & Poznansky 2024](https://doi.org/10.1017/S0143814X23000442) |
+| **Notiz** | [[Spuren/Was-bleibt-von-Project-2025]] |
+
 ## Project 2025 — Was davon umgesetzt ist
 
 | | |

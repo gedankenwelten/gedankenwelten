@@ -231,6 +231,10 @@ Mit dem Stift hat es angefangen. Er schreibt schnell. Und was er schreibt, kann 
 
 ## Verbindungen
 
+### → [[Spuren/Was-bleibt-von-Project-2025|Was bleibt von Project 2025?]]
+
+Die Fortsetzung als Spur. Diese Note prüft, was umgesetzt ist; dort halten wir 33 Ziele fest, 21 davon aus der Stichprobe hier, und sehen bis Januar 2029 regelmäßig nach, was davon Gerichten und Kongress standhält.
+
 ### → [[Zeitgeist/taz Bundestalk — Wie viel Macht bleibt Trump nach den Midterms#Wie viel Macht hat ein Präsident über die Verwaltung?|taz Bundestalk — Wie viel Macht bleibt Trump nach den Midterms]]
 
 Das Urteil vom 29. Juni 2026, hier eines von 321 Zielen, ist dort der Kern der Nachbesprechung. Sie legt die Forschung daneben: Seit Beamte 1883 vor politischer Einmischung geschützt wurden, machte die amerikanische Post weniger Fehler. Beschaffungsbeamte, die politisch nicht zum Präsidenten passen, verursachen aber messbar mehr Kostenüberschreitungen. Der taz-Redakteur Bernd Pickert schätzt in der Runde, etwa die Hälfte des Plans sei umgesetzt.

@@ -476,6 +476,10 @@ dieselbe ist.
 
 ## Verbindungen
 
+### → [[Spuren/Was-bleibt-von-Project-2025|Was bleibt von Project 2025?]]
+
+Der umgekehrte Fall: Dort ist der Präsident nicht abgewählt, nur sein Kongress. Die Spur zählt, wie viel sich zurückdrehen lässt, solange er noch Veto und Behörden hat.
+
 ### → [[Panorama/Warum waehlen Menschen Autoritaere#Was holt Wähler zurück?|Warum wählen Menschen Autoritäre?]]
 
 Das wachsende Panorama fragt, was Wähler zurückholt; Ungarn steht dort schon als Fall, der quer zu jeder Regel liegt.
