@@ -829,6 +829,10 @@ allen voran Koschi und das ZDF.
 
 ## Verbindungen
 
+### → [[Zeitgeist/Project 2025 — Was davon umgesetzt ist|Project 2025 — Was davon umgesetzt ist]]
+
+Mit dem neuen Kongress schließt sich das Fenster für die Ziele, die ein Gesetz brauchen; nach Zählung der Note sind das mindestens dreißig der 109 nicht begonnenen.
+
 ### → [[Zeitgeist/auslandsjournal — Ausgetrumpt#Ohnmacht im East Room|auslandsjournal — Ausgetrumpt (Der Trump Effekt #80)]]
 
 Am Morgen nach der Wahl stellt Theveßen eine These für die zweite Hälfte auf: Ein Präsident, der im Inneren Ohnmacht spürt, sucht seine Siege in der Außenpolitik, wo der Kongress ihn kaum bremst. Röller erwartet aus Brüssel keinen neuen Kurs gegenüber der Ukraine.

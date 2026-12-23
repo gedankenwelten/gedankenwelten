@@ -230,6 +230,7 @@ In seinen eigenen Worten:
 
 ## Gedankenwelten-Notes
 
+- [[Zeitgeist/Project 2025 — Was davon umgesetzt ist|Project 2025 — Was davon umgesetzt ist]] — was aus dem Plan wurde, von dem er im Wahlkampf nichts wissen wollte
 - [[Gedanken/Gefangene des Systems — Elitenerziehung und die Verrohung der Macht#Trump — der Junge, aus dem ein „killer“ werden sollte|Gefangene des Systems]] — Trump als erster von fünf Fällen: Formung aus Härte und Abschottung, Auslese, Macht (Luc)
 - [[Zeitgeist/Arlie Hochschild — Stolen Pride|Arlie Hochschild — Stolen Pride]] — warum Menschen in Kentucky nicht trotz, sondern wegen ihrer Scham einen „bully“ wählen
 - [[Zeitgeist/MONITOR — Trumps Milliarden mit der Praesidentschaft|MONITOR — Wie die Trumps Milliarden mit der Präsidentschaft verdienen]] — Kryptowährungen, Marken, auffällige Börsenwetten vor seinen Entscheidungen

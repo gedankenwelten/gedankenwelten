@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*438 Notes — automatisch generiert · nach Thema sortiert*
+*439 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -208,6 +208,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/phoenixRunde — Arm und Reich in Deutschland|phoenixRunde — Arm und Reich in Deutschland]] — 81 Prozent finden den Wohlstand ungerecht verteilt, quer durch alle Lager, und wählen doch Gegensätzliches. Die phoenixRunde streitet, ob Deutschland eine Erbengesellschaft geworden ist.
 - [[Zeitgeist/phoenixRunde — Streit um Reformen, wer zahlt wie viel|phoenixRunde — Streit um Reformen, wer zahlt wie viel]] — Reform oder Deform? Christoph Butterwegge sieht den Sozialstaat in vielen kleinen Schritten abgebaut und die Demografie als vorgeschobenes Argument. Eine Runde darüber, wer zahlt.
 - [[Zeitgeist/Presseclub — Brandmauer nach links|Presseclub — Wer regiert die Hauptstadt? Kommt die Brandmauer nach links?]] — Vier Berliner Journalisten fragen zwei Wochen nach dem Wahlsieg der Linken, ob man mit einer Partei regieren kann, deren Erfolg an den Leuten hängt, von denen sie sich trennen müsste.
+- [[Zeitgeist/Project 2025 — Was davon umgesetzt ist|Project 2025 — Was davon umgesetzt ist]] — Eine Gegnerin und die Verfasser zählen getrennt nach, was aus dem Plan geworden ist. Einmal trafen sie sich bei 55 Prozent. Was die Zahl misst und warum sie kaum noch steigt.
 - [[Zeitgeist/auslandsjournal — Putins Zielscheibe Europa|Putins Zielscheibe Europa — Der Tag, an dem Berlin es beim Namen nannte]] — Ein Zünder, der nicht verbunden war, und ein Satz, der eine Schwelle markiert: Wie Europa lernt, eine Feindseligkeit zu benennen, ohne sie Krieg nennen zu dürfen.
 - [[Zeitgeist/rabbit hole — Ungarn-Wahl KI-Wahlkampf|rabbit hole — Ungarn-Wahl: Wird Politik zum KI-Albtraum?]] — Ein offen gekennzeichnetes Fake-Telefonat, gepostet vom Regierungschef selbst: rabbit hole zeigt, wie Fidesz den Wahlkampf mit KI flutete – und dass es Orbán am Ende nicht rettete.
 - [[Zeitgeist/republica26 — Wie gelingt die Energiewende|re:publica 26 — Wie gelingt die Energiewende? Und was bedeutet sie für unsere Demokratie?]] — Die Meinungsforscherin und der Netzbetreiber: Was die Deutschen mit der Energiewende verbinden — und warum Versorgungssicherheit das neue Wort für Freiheit ist.

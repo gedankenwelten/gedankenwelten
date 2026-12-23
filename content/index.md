@@ -24,6 +24,10 @@ Die Gedankenwelten (luc)
 
 ### Zeitgeist
 
+> **23.12.** — [[Zeitgeist/Project 2025 — Was davon umgesetzt ist|Project 2025 — Was davon umgesetzt ist]]
+>
+> Eine Gegnerin und die Verfasser zählen getrennt nach, was aus dem Plan geworden ist. Einmal trafen sie sich bei 55 Prozent. Was die Zahl misst und warum sie kaum noch steigt.
+
 > **23.12.** — [[Zeitgeist/Yanis Varoufakis — Technofeudalism|Yanis Varoufakis — Technofeudalism]]
 >
 > Wer amazon.com betritt, verlässt den Markt, sagt Yanis Varoufakis. Profit werde zum Tribut, der Kapitalismus sei vorbei. Was an der These trägt und warum ihr gerade Linke widersprechen.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Ein Historiker rät davon ab, die AfD mit der NSDAP gleichzusetzen, und vergleicht dann doch, Stück für Stück. Am Ende richtet er die Frage an die Mitte.
 
-> **22.12.** — [[Zeitgeist/Torsten Heinrich — Was die Tagesschau verschweigt|Torsten Heinrich — Was dir die Tagesschau verschweigt]]
->
-> Wer sagt, er sei neutral, führt andere schon hinters Licht, meint Torsten Heinrich. Er legt offen, wo er steht, und will trotzdem fair urteilen: über die Ukraine, über Gaza, über sich.
-
-> → *20 weitere in* [[Zeitgeist]]
+> → *21 weitere in* [[Zeitgeist]]
 
 ### Kultur
 

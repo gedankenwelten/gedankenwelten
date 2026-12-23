@@ -248,6 +248,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## D
 
+**[[DenkerVita/Paul Dans|Paul Dans]]** — Jurist, bis Sommer 2024 Direktor des Project 2025 (Heritage Foundation) und Mitherausgeber des *Mandate for Leadership*; „Personnel is policy“: Wer das Personal bestimmt, bestimmt die Politik
+
 **[[DenkerVita/Tibor Derdak|Tibor Derdák]]** — Soziologe und Lehrer (*1961), Mitgründer und Direktor der Dr.-Ámbédkar-Schule in Miskolc; Abitur für Roma-Jugendliche, „Unterdrückte“ statt „Benachteiligte“, Schule als Kastensystem
 
 **[[DenkerVita/Yasuo Deguchi|Yasuo Deguchi]]** — Philosoph (*1962, Universität Kyoto), Ko-Vorsitzender des Kyoto Institute of Philosophy; „Self-as-We“: Niemand handelt allein, darum ist das Selbst ein Wir, zu dem das Ich gehört
@@ -930,6 +932,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## R
 
+**[[DenkerVita/Kevin Roberts|Kevin Roberts]]** — Historiker und Präsident der Heritage Foundation, Verfasser des Vorworts zu Project 2025; will Amerikas Rechte neu einen
+
 **[[DenkerVita/Edi Rama|Edi Rama]]** — Maler und albanischer Politiker, Bürgermeister von Tirana (2000–2011), seit 2013 Ministerpräsident; strich die Plattenbauten der Hauptstadt bunt an, will Albanien ohne Plan B in die EU führen und steht seit 2026 einer Protestbewegung gegenüber, die seinen Rücktritt fordert
 
 **[[DenkerVita/Lutz Raphael|Lutz Raphael]]** — Historiker (Trier), Leibniz-Preisträger 2013, erzählt die Deindustrialisierung Westeuropas als Gesellschaftsgeschichte und schrieb über die Annales-Schule und Europa 1914–1945
@@ -1167,6 +1171,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 ## U
 
 ## V
+
+**[[DenkerVita/Russell Vought|Russell Vought]]** — Trumps Haushaltsdirektor (OMB), Autor von Kapitel 2 im Handbuch von Project 2025; der Präsident müsse nicht alles ausgeben, was der Kongress bewilligt
 
 **[[DenkerVita/David Van Reybrouck|David Van Reybrouck]]** — belgischer Historiker, Archäologe und Schriftsteller (*Kongo*, *Revolusi*, *Gegen Wahlen*), Mitgründer des G1000; will ausgeloste Bürgerräte dauerhaft neben die gewählten Parlamente stellen
 

@@ -387,6 +387,10 @@ Der längere Bogen gibt Hedwig Richters Satz recht, dass ein Recht gehalten werd
 
 ## Verbindungen
 
+### → [[Zeitgeist/Project 2025 — Was davon umgesetzt ist|Project 2025 — Was davon umgesetzt ist]]
+
+Was hinter „über die Hälfte umgesetzt“ steckt, prüft diese Note am ganzen Tracker und an 24 gelosten Zielen: Ganz erledigt sind 44 Prozent, und auch davon hielt in der Stichprobe gut die Hälfte nur mit Abstrichen.
+
 ### → [[Geistesblitz/Hedwig Richter — Petitionen statt Barrikaden|Hedwig Richter — Petitionen statt Barrikaden]]
 
 Bei Richter scheitert eine amerikanische Frauenrechtlerin des 19. Jahrhunderts am Wahltisch schon an ihrem Namen. Mit jeder Angabe wird sie stiller, bis sie umkehrt, denn dass eine Frau einen eigenen Namen hat, war damals eine merkwürdige Vorstellung. Anderthalb Jahrhunderte später hakt es wieder am Namen, diesmal auf Papier: Wer seit der Geburt anders heißt, braucht für den Nachweis der Staatsbürgerschaft die Heiratsurkunde. Mit der Weimarer Kurve zeigt Richter außerdem, dass ein gewonnenes Recht wieder schrumpfen kann, bis unter den Nationalsozialisten keine Frau mehr im Reichstag saß. Navidi zeigt eine leisere Art, ein Recht auszuhöhlen.

@@ -185,6 +185,10 @@ Drei Schlüsselfiguren, die sich aktiv gegen Trump stellen:
 
 ## Verbindungen
 
+### → [[Zeitgeist/Project 2025 — Was davon umgesetzt ist|Project 2025 — Was davon umgesetzt ist]]
+
+Wie eng Heritage und Trump verbunden blieben, zeigt sich am Plan selbst: Heritage zählt mit und wirbt damit, und im Oktober 2025 schrieb Trump von „Russ Vought, he of PROJECT 2025 Fame“.
+
 ### → [[Zeitgeist/Elon Musk — Ich bin nicht MAGA|Elon Musk — Ich bin nicht MAGA]]
 
 Nach der verlorenen Wahl nennt sich Musk „nicht MAGA“ und bereut das Geld. Der Abstand, den Biersky im April erwartete, kam, aber erst nach der Niederlage und in Worten.

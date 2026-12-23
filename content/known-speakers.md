@@ -2108,3 +2108,12 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## José Vicente Granado
 **Status:** ✓ Vollanalyse — [[DenkerVita/Jose Vicente Granado]]
+
+## Kevin Roberts
+**Status:** ✓ Vollanalyse — [[DenkerVita/Kevin Roberts]]
+
+## Paul Dans
+**Status:** ✓ Vollanalyse — [[DenkerVita/Paul Dans]]
+
+## Russell Vought
+**Status:** ✓ Vollanalyse — [[DenkerVita/Russell Vought]]

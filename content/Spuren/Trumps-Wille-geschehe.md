@@ -241,6 +241,10 @@ Welche Folgen kann sowas eigentlich haben?
 
 ## Verbindungen
 
+### → [[Zeitgeist/Project 2025 — Was davon umgesetzt ist|Project 2025 — Was davon umgesetzt ist]]
+
+Eine zweite Lesart derselben Akte: Die Verkleinerung von Bears Ears war auch ein Ziel aus dem Buch der Heritage Foundation. Dass etwas auf einer Liste steht, beweist so wenig ein Motiv wie der Name des Rivalen, so unsere Lesart.
+
 ### → [[Spuren/Iran-hat-der-Krieg-das-Regime-gestaerkt|Iran — hat der Krieg das Regime gestärkt?]]
 
 Dort taucht die „banale Obama-Erasure-Lesart" als *eine* Deutung in einer komplexen Gemengelage auf. Diese Spur isoliert sie und treibt sie bis ans Ende.

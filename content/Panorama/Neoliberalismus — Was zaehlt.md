@@ -95,6 +95,7 @@ Ein Panorama, das nur anklagt, wäre selbst zu billig. Die interessantere Frage:
 
 | Note | Rubrik | Schwerpunkt |
 |---|---|---|
+| [[Project 2025 — Was davon umgesetzt ist]] | Zeitgeist | Problem (die Kennzahl an einem Regierungsplan: 55 Prozent, die nichts über Gewicht und Haltbarkeit sagen) |
 | [[Vandana Shiva — Erd-Demokratie und die Freiheit des Saatguts]] | Denker | Problem (production boundary) |
 | [[Maja Goepel und Achim Truger — Wachstum NEU DENKEN]] | Zeitgeist | Problem (BIP-Kritik) |
 | [[NANO Talk — Arbeiten wir zu wenig oder voellig falsch]] | Zeitgeist | Problem (was gilt als Arbeit) |

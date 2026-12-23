@@ -7,6 +7,18 @@ tags:
 ---
 
 
+## Project 2025 — Was davon umgesetzt ist
+
+| | |
+|---|---|
+| **Das Buch** | [Mandate for Leadership: The Conservative Promise](https://static.heritage.org/project2025/2025_MandateForLeadership_FULL.pdf) (Heritage Foundation, 2023, PDF) |
+| **Die Zählungen** | [Project 2025 Tracker](https://www.project2025.observer/en) (Stand 23.12.2026, frühere Stände im [Internet Archive](https://web.archive.org/web/2025*/project2025.observer), daraus unsere Grafik) · [Startbeitrag, Keep Track](https://keeptrack.substack.com/p/project-2025-tracker-is-now-live) · [Center for Progressive Reform](https://progressivereform.org/tracking-trump-2/project-2025-executive-action-tracker/) |
+| **Heritage selbst** | [Kevin Roberts im National Press Club](https://www.youtube.com/watch?v=Nlfs-KTdnF4) (17.12.2026, 60 Min.) · [Bloomberg Law](https://news.bloomberglaw.com/daily-labor-report/over-half-of-project-2025-now-in-place-heritage-foundation-says) · [heritagesummit.org](https://heritagesummit.org/) |
+| **Gerichte** | [Trump v. Slaughter, Urteil](https://www.supremecourt.gov/opinions/25pdf/25-332_qn12.pdf) · [Litigation Tracker, Just Security](https://www.justsecurity.org/107087/tracker-litigation-legal-challenges-trump-administration/) |
+| **Forschung** | [Thomson u. a. 2017](https://doi.org/10.1111/ajps.12313) · [Naurin, Royed & Thomson 2019](https://doi.org/10.3998/mpub.9796088) · [Lowande & Poznansky 2024](https://doi.org/10.1017/S0143814X23000442) |
+| **Notiz** | [[Zeitgeist/Project 2025 — Was davon umgesetzt ist]] · [[DenkerVita/Kevin Roberts]] · [[DenkerVita/Paul Dans]] · [[DenkerVita/Russell Vought]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Roberts_NPC_Project2025_2026-12-17.vtt` |
+
 ## ARTE Re: — Ein Dorf lässt seine Alten nicht im Stich
 
 | | |

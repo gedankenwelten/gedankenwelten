@@ -220,6 +220,7 @@ Wir ordnen Bannon der nationalistischen extremen Rechten zu: wegen seiner Arbeit
 - [[DenkerVita/Oliver Nachtwey|Oliver Nachtwey]] — seine „Zerstörungslust“ beschreibt die Erzählung vom reinigenden Feuer; eine Filmkritikerin sah in Bannons Endzeitfilmen die Einladung dazu. Nach Nachtwey verschont die rechte Destruktivität die Mächtigen; daran lässt sich Bannons Selbstbild als Gegner der Wall Street prüfen.
 - [[DenkerVita/Arlie Russell Hochschild|Arlie Russell Hochschild]] — sie erforscht, wie Verlust zu Scham und Scham zu Schuld an anderen wird. Bannons Geschichte vom Vater, der 2008 seine AT&T-Aktien verkaufte, ist eine solche Tiefengeschichte, erzählt von dem, der daraus Politik macht.
 - [[DenkerVita/Ray Dalio|Ray Dalio]] — beide lesen Geschichte in Zyklen mit einer späten Krisenphase. Dalio warnt mit Platon, dass Demokratien darin über Demagogen in Autokratien kippen; Bannon hielt laut David Kaiser einen großen Krieg für wahrscheinlich und wollte das vor der Kamera bestätigt haben.
+- [[DenkerVita/Paul Dans|Paul Dans]] — Er machte aus dem Ziel, den Verwaltungsstaat abzubauen, eine Personalfrage und leitete bis 2024 das Projekt, das dafür Leute suchte und schulte. Eine Verbindung zwischen ihm und Bannon haben wir nicht belegt.
 
 ## Gedankenwelten-Notes
 

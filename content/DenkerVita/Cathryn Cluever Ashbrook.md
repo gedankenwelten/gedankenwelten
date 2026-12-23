@@ -65,6 +65,7 @@ Clüver Ashbrook ist eine liberale, transatlantisch orientierte Politikwissensch
 ## Verbindungen zu anderen Denkern
 
 - [[DenkerVita/Elmar Thevessen|Elmar Theveßen]] — Der ZDF-Korrespondent in Washington, das Schwesterprofil zum selben 4. Juli 2026. Wo Clüver Ashbrook den *Systemumbau* der Republik von innen seziert, beschreibt Theveßen das *Handwerk*, ihn zu berichten, ohne ihn zu normalisieren — dieselbe Diagnose, einmal politologisch, einmal journalistisch.
+- [[DenkerVita/Russell Vought|Russell Vought]] — Er steht in ihrem *Weckruf* für den Abbau der Expertenbürokratie von innen. Seine eigene Begründung lautet umgekehrt: Amerika lebe längst nicht mehr unter seiner Verfassung, und er wolle sie zurückholen.
 
 ## Gedankenwelten-Notes
 

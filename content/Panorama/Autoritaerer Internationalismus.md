@@ -299,6 +299,7 @@ Abgewählt heißt aber nicht verschwunden. Orbán sprach am Wahlabend von 2,5 Mi
 
 | Note | Schwerpunkt |
 |---|---|
+| [[Project 2025 — Was davon umgesetzt ist]] | Netzwerk · Heritage-Plan am Tracker, am Buch und an Urteilen nachgezählt; zur Frage, was davon umkehrbar ist |
 | [[Anat Saragusti — Zensur und Pressefreiheit in Israel]] | Medien · Israels Facette: Gesetzeswelle gegen die Presse, SLAPP-Klagen, Einschüchterung |
 | [[Nachtsitzung — Die rechte Internationale: CPAC und sein Netzwerk bis nach Deutschland]] | Netzwerk · CPAC/Heritage/Atlas |
 | [[Francesca Bria — The Authoritarian Stack]] | Netzwerk · 250+ Akteure, \$45 Mrd. |

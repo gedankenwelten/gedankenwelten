@@ -184,6 +184,10 @@ Die belarussische Flötistin zerriss 2020 an der Grenze ihren Pass, um bei ihren
 
 Zwei Männer im Widerstand, die ein Doppelleben führen mussten und fragten, was Wahrheit dann noch heißt. Beide kennen die Gefahr, dass nackte Wahrheit zerstört; bei Camus blendet sie wie zu grelles Licht (*Der Fall*, 1956). In der Gewaltfrage liegen sie weit auseinander. Der frühere Pazifist Bonhoeffer wurde Mitwisser des Attentats und nahm die Schuld auf sich, die Camus mit seiner Grenze gegen jede Gewalt im Namen eines Zwecks verweigerte. Bonhoeffers Wahrheit gründet in Gott, Camus' Ehrlichkeit in einer Welt, die schweigt.
 
+### → [[DenkerVita/Russell Vought|Russell Vought]]
+
+Trumps Haushaltschef erzählte, er habe im letzten Studienjahr aus Bonhoeffer gelernt, dass Christen sich nicht auf Kritik vom Lehnstuhl beschränken dürfen (nach *Mother Jones*). Er schloss das Studium 1998 ab, las ihn also vor Eric Metaxas' Biografie von 2010.
+
 ---
 
 ## Gedankenwelten-Notes

@@ -575,6 +575,10 @@ Redaktion Marie Frank, dazu der Hinweis auf [taz zahl ich](https://taz.de/zahlic
 
 ## Verbindungen
 
+### → [[Zeitgeist/Project 2025 — Was davon umgesetzt ist|Project 2025 — Was davon umgesetzt ist]]
+
+Pickerts „etwa zur Hälfte“ wird dort nachgerechnet: was die 55 Prozent des Trackers messen, was in einer Stichprobe hält und warum die Zahl seit dem Sommer fast steht.
+
 ### → [[Zeitgeist/Elon Musk — Ich bin nicht MAGA|Elon Musk — Ich bin nicht MAGA]]
 
 Zwei Wochen später zieht Musk beim DealBook Summit denselben Schluss, Wahlen seien „nicht nur eine Frage des Geldes“, und nennt sich für die Summe „pretty foolish“.

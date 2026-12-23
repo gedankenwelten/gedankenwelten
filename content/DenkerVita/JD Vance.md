@@ -106,6 +106,7 @@ Vance sprach am Samstag vor dem Gipfel, dem 12. Dezember, vor dem Business Round
 - **[[DenkerVita/Cathryn Cluever Ashbrook|Cathryn Clüver Ashbrook]]** — Bei ZDFheute live fasste sie seine Miami-Rede so zusammen, es gehe nur noch um die Bedürfnisse der Großmächte. Das Wort kommt in der Rede nicht vor; Vance spricht von Fabriken und Löhnen im eigenen Land. Ihre Lesart deutet die Politik dahinter, ein Zitat ist sie nicht (so steht es in [[Zeitgeist/G20 Miami — Ein Gipfel, viele Stimmen#Wie diese Note entstand|unserer Note]]).
 - **[[DenkerVita/Ronen Steinke|Ronen Steinke]]** — Der Jurist kritisiert selbst, wie eng die Meinungsfreiheit in Deutschland gezogen wird, und sagt im Gespräch mit Jagoda Marinić trotzdem, von JD Vance wolle er sich nichts erzählen lassen ([[Zeitgeist/Steinke und Marinic — Quo vadis Meinungsfreiheit|Quo vadis Meinungsfreiheit]], ▶ 26:43). Die Münchner Rede und Steinkes Kritik treffen dieselben Gesetze aus entgegengesetzter Richtung, so unsere Einordnung.
 - **[[DenkerVita/Donald Trump|Donald Trump]]** — Erst „cultural heroin“, dann Vizepräsident. In Miami nennt Vance Trump den Mann, der den Streit um den Globalismus gewonnen habe wie Reagan den um den großen Staat.
+- **[[DenkerVita/Kevin Roberts|Kevin Roberts]]** — Vance schrieb das Vorwort zu Roberts' Buch *Dawn's Early Light* (2024): Noch nie habe jemand von solchem Gewicht auf der Rechten versucht, eine wirklich neue Zukunft für den Konservatismus zu formulieren.
 
 ---
 

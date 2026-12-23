@@ -407,6 +407,10 @@ Die umgekehrte Lage kennt Serbien seit Oktober 2026: Die Neuen bringen gar kein 
 
 ## Verbindungen
 
+### → [[Zeitgeist/Project 2025 — Was davon umgesetzt ist|Project 2025 — Was davon umgesetzt ist]]
+
+Der umgekehrte Fall zum gebrochenen Versprechen: ein Plan, den der Kandidat im Wahlkampf nicht kennen wollte und dessen Ziele nach knapp zwei Jahren zu 66 Prozent begonnen oder erledigt sind. Mit den Wahlversprechen der Studie ist das nur mit Vorsicht zu vergleichen.
+
 ### → [[Panorama/ICE und die Menschen|ICE und die Menschen]]
 
 Ein Fall zur Frage, wer die Handelnden bewacht: Dort steht, wie schwer es ist, Beamte einer Bundesbehörde zur Rechenschaft zu ziehen, und wer es trotzdem versucht.

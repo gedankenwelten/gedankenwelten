@@ -174,6 +174,9 @@ Krastevs Unterscheidung zwischen Hoffnung und Optimismus, an Václav Havel gewon
 ### → [[DenkerVita/Norbert Elias|Norbert Elias]]
 Ging 1933 wie sie nach Paris und wurde im selben Frühjahr 1940 interniert, in England. In der Lageruniversität lehrte er Soziologie, ohne Bücher, aus dem Kopf.
 
+### → [[DenkerVita/Russell Vought|Russell Vought]]
+Voughts Gegenmittel gegen die Herrschaft des Büros ist der gewählte Präsident, der über alle Behörden verfügt. Neben Arendts Gedanken von der geteilten Macht gelegt, tauscht er eine Sorge gegen die andere, so unsere Lesart.
+
 ---
 
 ## Gedankenwelten-Notes
