@@ -376,9 +376,9 @@ De Wecks Kumulierung der Kontrollverluste ist Hochschilds gestohlener Stolz im g
 
 Am selben Wochenende in Lüneburg sprachen Mae Bengert und Barbara Bleisch über Weils Aufmerksamkeit als *negative Anstrengung*, ein Aussetzen des eigenen Denkens. De Wecks Satz, Aufregung sei das Gegenteil von Aufmerksamkeit, ist die medienkritische Kehrseite davon. Wo Weil die Aufmerksamkeit eine Großzügigkeit nennt, nennt de Weck die Großzügigkeit eine Sache von Humor und Unbekümmertheit. Beide meinen eine Haltung, die man üben muss und die eine Aufregungsökonomie systematisch verhindert.
 
-### → [[Annette Dittert — Dear Britain|Annette Dittert — Dear Britain: Großbritannien als Europas Frühwarnsystem]]
+### → [[Annette Dittert — Dear Britain|Annette Dittert — Dear Britain]]
 
-Dittert hat aus London berichtet, was de Weck an Boris Johnson nur in einem Satz streift: wie die Tories Farage kopierten und sich aus der Existenz kopierten. Ihr verzweifelter Appell an die CDU und de Wecks Plädoyer laufen auf dieselbe Warnung hinaus. Dittert fügt hinzu, was bei de Weck nur Andeutung bleibt: Ohne eine demokratische konservative Mitte wird das ganze Gefüge instabil, gleich wie man zu ihr steht.
+Dittert hat aus London berichtet, was de Weck an Boris Johnson nur in einem Satz streift: wie die Tories Farages Parolen übernahmen und sich, so ihr Urteil, darüber selbst zerstörten. Ihr Appell an die CDU und de Wecks Plädoyer laufen auf dieselbe Warnung hinaus. Dittert fügt hinzu, was bei de Weck nur Andeutung bleibt: Ohne eine demokratische konservative Mitte wird das ganze Gefüge instabil, gleich wie man zu ihr steht.
 
 ### → [[Panorama/Warum waehlen Menschen Autoritaere|Warum wählen Menschen Autoritäre?]]
 

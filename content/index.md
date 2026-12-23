@@ -40,11 +40,11 @@ Die Gedankenwelten (luc)
 >
 > Eine Gegnerin und die Verfasser zählen getrennt nach, was aus dem Plan geworden ist. Einmal trafen sie sich bei 55 Prozent. Was die Zahl misst und warum sie kaum noch steigt.
 
-> **23.12.** — [[Zeitgeist/Annette Kehnel und Maja Goepel — Krise NEU DENKEN|Annette Kehnel und Maja Göpel — Krise NEU DENKEN]]
+> **23.12.** — [[Zeitgeist/Annette Dittert — Dear Britain|Annette Dittert — Dear Britain: Ein paar Jahre früher dran]]
 >
-> Annette Kehnel erzählt bei Maja Göpel von Krisen, die gut ausgingen: ein Wald, ein Fluss, ein Loch im Himmel. Offen bleibt, wer die Rettung bezahlt hat.
+> Großbritannien war „ein paar Jahre früher dran“, sagt Annette Dittert: ein Gespräch über Politik als Nebel, einen Mord, der zum Vehikel wird, und eine Mitte, die sich selbst zerstört.
 
-> → *27 weitere in* [[Zeitgeist]]
+> → *28 weitere in* [[Zeitgeist]]
 
 ### Denker
 
@@ -124,6 +124,10 @@ Die Gedankenwelten (luc)
 >
 > Eigentum bindet, Wettbewerb bricht Macht, und wer entscheidet, wer führt? Vier offene Fragen zum Staat als Eigentümer und Lenker, von Ahlen 1947 bis zum Nvidia-Chef 2026.
 
+> **23.12.** — [[Panorama/Wer bringt das Falsche in Umlauf|Wer bringt das Falsche in Umlauf?]]
+>
+> Alle Parteien sagen Falsches, aber nicht alle gleich oft und nicht zum selben Zweck. Fünf offene Fragen dazu, was gemessen ist, was gewollt ist, wer die Prüfer prüft und ob es hilft, das Falsche zu widerlegen.
+
 > **23.12.** — [[Panorama/Wie handelt eine Demokratie|Wie handelt eine Demokratie?]]
 >
 > Vom Willen zur Tat: Woran bleibt eine Demokratie hängen, wer berät und wer entscheidet, muss sie langsam sein, was kostet ein gebrochenes Versprechen, wer bewacht die Handelnden, und mit wem fängt sie nach einer Diktatur neu an? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
@@ -135,10 +139,6 @@ Die Gedankenwelten (luc)
 > **23.12.** — [[Panorama/Wer macht die Meinung|Wer macht die Meinung?]]
 >
 > Lenkt jemand die öffentliche Meinung, oder lenkt die Routine? Sechs offene Fragen zu Redaktionen, Besitzern, Plattformen, Staaten und Unterhaltung, und dazu, wann Misstrauen gegen Medien wach hält und wann es blind macht.
-
-> **23.12.** — [[Panorama/Was ist Grosszuegigkeit|Was ist Großzügigkeit?]]
->
-> Beginnt Großzügigkeit, wo der Anspruch endet, und wer kann sie sich leisten? Vier offene Fragen nach der Lüneburger Utopie-Konferenz 2026, und die Stimmen, die sich an ihnen reiben.
 
 > → *22 weitere in* [[Panorama]]
 

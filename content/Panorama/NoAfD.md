@@ -295,7 +295,7 @@ Was das Feuer löscht, ist weniger umstritten, als die Debatte vermuten lässt. 
 | [[Panorama/Wie kann Demokratie funktionieren\|Wie kann Demokratie funktionieren?]] | Institutionen · Wehrhafte Demokratie, Parteiverbot und Demophobie als Frage der Bauweise |
 | [[Zeitgeist/Moini und Chiofalo — GFF AfD-Verbotsgutachten]] | Instrument · GFF-Gutachten zur Verfassungswidrigkeit — juristische Operationalisierung des Verbotsdiskurses |
 | [[Zeitgeist/Valentiner und Moini - GFF-Gutachten AfD verfassungswidrig]] | Instrument · Das Ergebnis (25.06.2026): AfD verfassungswidrig — zwei Säulen, Verbotsantrag „wahrscheinlich erfolgreich" |
-| [[Annette Dittert — Dear Britain]] | Netzwerk · Musks transnationales Schema — UK als Frühwarnsystem |
+| [[Annette Dittert — Dear Britain]] | Netzwerk · Musk und die britische Rechte, Migration als Vehikel |
 | [[Zeitgeist/IT Mario - 40.000 Bundestagsreden analysiert]] | Empirie · KI-gestützte Quantifizierung von Populismus und Lügen in 45.000 Bundestags-Reden |
 | [[Zeitgeist/rp26 — Stresstest fuer die Demokratie Ostdeutschland]] | Praxis · Resilienz, MDR-Szenario, Verbotsverfahren, Demokratieprojekte |
 | [[Denker/Silvia Rivera Cusicanqui — Dekolonisierung und lo Chixi]] | Ursache · Scharnier-Mechanismus, Abwertung nach unten, internalisierte Herrschaft |

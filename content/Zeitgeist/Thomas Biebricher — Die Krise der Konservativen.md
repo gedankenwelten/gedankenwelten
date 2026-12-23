@@ -351,9 +351,9 @@ Püttmann erzählt von innen, was Biebricher von außen beschreibt. Er warnt jun
 
 Mau beschreibt mit Nassehis „Bezugsproblem des Konservatismus“ die Lücke, die bei Biebricher entsteht, wenn man Positionen räumt, ohne neue zu besetzen: Merkels defensive Modernisierung hat abgeräumt, eine positive konservative Vision fehlt. Maus veränderungserschöpfte Bürger bekommen bei Biebricher eine Ursache, die Konservative ungern nennen, das disruptive Wirtschaftssystem, das sie selbst verteidigen. In der Strategie sind sich beide einig: Wer den Themen der radikalen Rechten nachläuft, wird vom Original überholt.
 
-### → [[Annette Dittert — Dear Britain|Annette Dittert — Dear Britain: Großbritannien als Europas Frühwarnsystem]]
+### → [[Annette Dittert — Dear Britain|Annette Dittert — Dear Britain]]
 
-Dittert liefert das britische Lehrstück aus der Nähe: Die Tories kopierten Farage und zerstörten damit die konservative Mitte, ihr Appell gilt ausdrücklich der CDU. Biebricher bestätigt die Rechtsdrift, setzt fünf Monate später aber einen neueren Stand dagegen, das Momentum von Reform UK sei gebrochen, ausdrücklich als „Wasserstandsmeldung“. Die Nachbesprechung hier zeigt, dass „fast durchgehend schlecht“ eher für das Jahrzehnt danach gilt als für die nächste Wahl.
+Dittert liefert das britische Lehrstück aus der Nähe: Die Tories ahmten Farage nach und zerstörten damit nach ihrem Urteil die konservative Mitte, ihr Appell gilt ausdrücklich der CDU. Biebricher bestätigt die Rechtsdrift, setzt fünf Monate später aber einen neueren Stand dagegen, das Momentum von Reform UK sei gebrochen, ausdrücklich als „Wasserstandsmeldung“. Die Nachbesprechung hier zeigt, dass „fast durchgehend schlecht“ eher für das Jahrzehnt danach gilt als für die nächste Wahl.
 
 ### → [[Philip Manow — Autoritäre Zeiten: Die Macht der Wähler]]
 

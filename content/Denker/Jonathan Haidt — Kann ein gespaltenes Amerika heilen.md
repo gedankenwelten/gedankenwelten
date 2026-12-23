@@ -288,7 +288,7 @@ Und: Mit **Wertschätzung** beginnen, nicht mit Argument. „Eine Sache schätze
 Geteilte Tiefenschicht: Haidts Unterscheidung von Abscheu und Wut deckt sich mit Oettings Yin-Yang-Differenzierung der AfD-Wählerschaft — Verachtung für die rassistischen Profiteure, Verständnis für die Verängstigten. Beide gründen Politik im Aushalten der Ambivalenz statt im Lagerdenken.
 
 ### → [[Zeitgeist/Annette Dittert — Dear Britain]]
-Haidt erklärt psychologisch Ditterts „archaische Stammeslogik": Social-Media-Architektur kapert moralische Stammesinstinkte — und zerreibt die konservative Mitte zuerst.
+Dittert sagt, Stammeskriege seien „wahnsinnig einfach“ anzuzetteln, weil der Rückzug in den eigenen Stamm bequem ist. Haidt beschreibt die Stammesnatur, die das so leicht macht. Die Verbindung ist unsere.
 
 ### → [[Renee DiResta — Invisible Rulers]]
 

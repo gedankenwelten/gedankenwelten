@@ -241,7 +241,7 @@ Die eskalierte Stufe desselben Musters: Was Steinke als aktivistischen Staatszug
 
 ### → [[Zeitgeist/Annette Dittert — Dear Britain]]
 
-Spannungsbrücke: Wo Steinke und Marinić die staatliche Einschränkung der Meinungsfreiheit verhandeln, zeigt Dittert die private Bedrohung — Plattformen, die durch Bullshit den Boden der Faktizität auflösen.
+Hier ist Marinić die Gastgeberin. Steinke fragt, wann der Staat das Wort zu weit einschränkt. Dittert beschreibt eine andere Gefahr: Politiker, die Fakten so lange verwischen, bis niemand mehr weiß, was stimmt.
 
 ### → [[Wertewesten — Eiserner Besen oder bessere Argumente]]
 

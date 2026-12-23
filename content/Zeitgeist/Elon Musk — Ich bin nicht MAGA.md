@@ -256,7 +256,7 @@ Musk verteidigt seine Posts mit der Grenze: kleine Boote, ungeprüfte Menschen, 
 
 ### → [[Zeitgeist/Annette Dittert — Dear Britain#Migration als Vehikel, nicht als Thema|Annette Dittert — Dear Britain]]
 
-Beide Notes belegen Musks Auftritt bei „Unite the Kingdom“ im September 2025 mit demselben Satz. Dittert ist die Gegenstimme zu seiner DealBook-Verteidigung: Die Nettomigration nach Großbritannien liegt auf einem Tief, und der Streit gehe darum, Menschen, die im Land leben, zum Feind zu erklären. Musk antwortet auf die Frage nach seinen Posts mit Booten und Kontrollen; Ditterts Frage nach dem Zweck wäre die Nachfrage, die an diesem Abend fehlt.
+In beiden Notes steht Musks Satz vom September 2025 aus London, man müsse sich wehren oder sterben. Dittert ist die Gegenstimme zu seiner DealBook-Verteidigung: Die Nettomigration nach Großbritannien liegt auf einem Tief, und der Streit gehe darum, Menschen, die im Land leben, zum Feind zu erklären. Musk antwortet auf die Frage nach seinen Posts mit Booten und Kontrollen; Ditterts Frage nach dem Zweck wäre die Nachfrage, die an diesem Abend fehlt.
 
 ### → [[Zeitgeist/Bartunek — Tillschneider vor der Synagoge in Halle#Der Ton|Bartunek — Tillschneider vor der Synagoge in Halle]]
 

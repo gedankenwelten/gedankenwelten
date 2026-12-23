@@ -176,7 +176,7 @@ Die Steuerdiskussion — wie zieht man Facebook Steuern aus der Tasche? — häl
 ## Verbindungen
 
 ### → [[Zeitgeist/Annette Dittert — Dear Britain]]
-Ditterts Befund am britischen Fall — Spaltung ist nicht Inhalt, sondern Form des Mediums — illustriert Gabriels These, dass Plattformen strukturell Spaltung statt Verständigung produzieren.
+Dittert beschreibt am Fall Henry Nowak, wie ein Mord in den sozialen Medien binnen eines Tages zum Streit der Lager wird. Wir lesen das als Beispiel für Gabriels These, dass Plattformen der Verständigung im Weg stehen.
 
 ### → [[Markus Gabriel — Was ist Realitaet]]
 

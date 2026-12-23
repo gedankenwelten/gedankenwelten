@@ -401,7 +401,7 @@ Die empirische Feldstudie zu DiRestas Theorie: Russlands hybrider Krieg im EU-Os
 Das empirische Gegenstück zu Hararis „Ballon, den keine Faktennadel zerplatzt“: DiResta hat vermessen, wie Widerlegung an Gruppenidentität abprallt. Harari liefert die Theorie der Grenze des Faktenchecks, DiResta die Feldforschung.
 
 ### → [[Zeitgeist/Annette Dittert — Dear Britain]]
-Dittert beschreibt den konkreten Anwendungsfall von DiRestas „bespoke reality": Wie Musk & MAGA über X die UK-Unruhen befeuern und aus Wiederholung geteilte „Realität" wird.
+Dittert sagt, rechtsextreme Gruppen in Großbritannien würden „ganz gezielt“ aus den USA geschürt. DiResta zeigt, dass es für denselben Effekt keinen Lenker braucht. Die Nachbesprechung dort hält beides gegen den Polizeibericht zu den Unruhen von 2024.
 
 - [[Zeitgeist/Wertewesten — Eiserner Besen oder bessere Argumente|Wertewesten — Eiserner Besen oder bessere Argumente]] — DiResta liefert das wissenschaftliche Fundament für die „Anatomie der Manipulation", die die beiden Wertewesten-Hosts intuitiv beschreiben (Goebbels-Ratio, rhetorische Schminke). Wo Wertewesten anekdotisch erklärt, wie aus Wiederholung Realität wird, hat DiResta es über 10 Jahre systematisch vermessen
 - [[Denker/Jonathan Haidt — Kann ein gespaltenes Amerika heilen]] — Haidt erklärt das psychologische Fundament: Stammeslogik und moralische Identität machen Menschen für Widerlegungen unzugänglich — DiResta bestätigt das empirisch über 10 Jahre Forschung

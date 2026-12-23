@@ -196,12 +196,6 @@ den Räumen und nennt Namen. Auch sie beschreibt Macht, die über Netzwerke ausg
 fasst Edmund Phelps aber als Beschreibung einer „monoculture“ zusammen, die ihre eigene Zerbrechlichkeit nicht
 sieht. So lesen wir die beiden nebeneinander: Absicht und Lenkung bei ihm, Nähe und Gleichförmigkeit bei ihr.
 
-### → [[DenkerVita/Annette Dittert|Annette Dittert]]
-
-Dittert liest Großbritannien als Frühwarnsystem, Navidi die USA als eingetretenen Fall. Beide
-arbeiten als Beobachterinnen im fremden Land mit deutschem Publikum im Rücken, und beide beschreiben
-dieselbe Verschmelzung von privatem Reichtum und Staatsmacht an zwei Punkten derselben Kurve.
-
 ## Gedankenwelten-Notes
 
 - [[Sandra Navidi — Verbrecher getarnt als Regierung: Wie Trump die USA ausraubt (Der Standard)]] — April 2026: Trumps Monetarisierung des Präsidentenamtes, von Citizens United über DOGE bis zum Qatar-Jumbo.

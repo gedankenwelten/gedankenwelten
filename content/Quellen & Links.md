@@ -2331,14 +2331,15 @@ tags:
 | **Transkript** | `Gedankenwelten/Transkripte/Flemig_Precht_Reaktion_Transkript.txt` |
 | **Transkripte Original** | `Gedankenwelten/Transkripte/Precht_Spitzengespraech_Transkript.txt` · `Gedankenwelten/Transkripte/Precht_Ronzheimer_Transkript.txt` |
 
-## Annette Dittert — Dear Britain (Brexit, Musk, Frühwarnsystem)
+## Annette Dittert — Dear Britain (Brexit, Fall Nowak, Musk, Tories)
 
 | | |
 |---|---|
-| **Podcast** | [Freiheit Deluxe mit Jagoda Marinić — „Dear Britain!"](https://www.ardaudiothek.de/sendung/freiheit-deluxe-mit-jagoda-marinic/) (hr/Radio Bremen/SWR/WDR, 11.06.2026) |
-| **Notiz** | [[Annette Dittert — Dear Britain]] |
+| **Podcast** | [Freiheit Deluxe mit Jagoda Marinić — „Dear Britain!“](https://www.ardsounds.de/episode/urn:ard:episode:875929862e13dfd4/) (hr, Radio Bremen, SWR, WDR, 12.06.2026) |
+| **Notiz** | [[Annette Dittert — Dear Britain]] (modernisiert 23.12.2026) |
 | **DenkerVita** | [[DenkerVita/Annette Dittert]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Dittert_Dear_Britain_Transkript.txt` |
+| **Weitere Quellen** | [Regimechange leicht gemacht, *Blätter* 11/2025](https://www.blaetter.de/ausgabe/2025/november/regimechange-leicht-gemacht) · [Am Rande des Abgrunds, *Blätter* 6/2026](https://www.blaetter.de/ausgabe/2026/juni/am-rande-des-abgrunds-britische-demokratie-in-der-krise) · [Land in Sicht, 03.12.2026](https://www.youtube.com/watch?v=FevQ7_GN6sc) |
 
 ## Marco Wähner & Ralf Stockmann — Fediverse / Dezentrale Netzwerke
 

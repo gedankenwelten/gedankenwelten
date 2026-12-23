@@ -457,8 +457,8 @@ hätte.
 
 ## Verbindungen
 
-- [[Annette Dittert — Dear Britain]] — die direkte Nachbarnote: Großbritannien als Frühwarnsystem
-  Europas. Dittert liest die Insel als den Ort, an dem sich zuerst zeigt, was anderswo noch kommt.
+- [[Annette Dittert — Dear Britain]] — die direkte Nachbarnote. Dittert sagt, die Briten seien
+  mit dem Rechtspopulismus „nur ein bisschen weiter vorne“ gewesen, und glaubt nicht an eine rasche Rückkehr.
   Diese Spur ist die Fortschreibung genau dieses Gedankens in die Verfassungsfrage hinein.
 - [[Angela Merkel — Trotz allem Hoffnung Europa]] — der Vergleichsfall für das Muster: ein Satz, der
   eine Kanzlerschaft länger gebunden hat als jedes Programm.

@@ -2,7 +2,7 @@
 title: "Wer bringt das Falsche in Umlauf?"
 date: 2026-10-17
 erstellt: 2026-10-17
-aktualisiert: 2026-12-22
+aktualisiert: 2026-12-23
 description: "Alle Parteien sagen Falsches, aber nicht alle gleich oft und nicht zum selben Zweck. Fünf offene Fragen dazu, was gemessen ist, was gewollt ist, wer die Prüfer prüft und ob es hilft, das Falsche zu widerlegen."
 raetsel: "Der Lügner kennt den Weg und zeigt in die andere Richtung. Gefährlicher ist, wer nicht mehr fragt, wohin er führt."
 panorama-art: wachsend
@@ -73,11 +73,13 @@ Die Forschung hilft an einer anderen Stelle. Wer Falschmeldungen teilt, tut das 
 
 Manchmal lässt sich an einem Wochenende verfolgen, was von einem Satz bleibt. Am 11. Januar 2025 versprach Alice Weidel auf dem Parteitag in Riesa unter Jubel, „alle Windkraftwerke“ niederzureißen ([ZDFheute](https://www.zdfheute.de/politik/deutschland/weidel-afd-energiemarkt-windraeder-remigration-interview-100.html)). Nach der Kritik sagte sie, das sei aus dem Zusammenhang gerissen, gemeint sei der Reinhardswald in Hessen ([Frankfurter Rundschau](https://www.fr.de/politik/windraeder-in-grimms-maerchenwald-weidel-entschaerft-radikal-plan-93511812.html)). Dort geht es um 18 Anlagen auf etwa 0,15 Prozent der Waldfläche ([Correctiv](https://correctiv.org/faktencheck/2025/02/05/angebliche-abholzung-im-reinhardswald-nicht-der-ganze-wald-soll-weichen-sondern-ein-kleiner-teil/)). Ob dahinter Kalkül steckte, zeigt der Rückzug nicht.
 
+Bei Unruhen ist die Frage nach dem Plan gut untersucht. Nach dem Mord an drei Mädchen in Southport 2024 lief im Netz sofort eine Falschmeldung gegen Zugewanderte um, und in vielen britischen Städten kam es zu Gewalt. Die Polizeiinspektion fand keinen schlüssigen Beleg, dass eine Gruppe das vorbereitet und gelenkt hätte; angestachelt hätten vor allem unzufriedene Einzelne und Influencer ([HMICFRS 2025](https://hmicfrs.justiceinspectorates.gov.uk/publication-html/police-response-to-public-disorder-in-july-and-august-2024-tranche-2/)). Extremistische Netzwerke nutzten dabei die Bauweise der Plattformen, ohne sich abzusprechen ([Kingdon 2026](https://doi.org/10.1177/17488958261467386), qualitative Studie, nur Zusammenfassung gelesen). Mehr in der [[Zeitgeist/Annette Dittert — Dear Britain#Vom Verbrechen zum Vehikel|Nachbesprechung zu Annette Dittert]].
+
 Das Ziel unterscheidet die Parteien. In den Talkshows richteten AfD-Politiker ihre Falschbehauptungen vor allem gegen Institutionen, etwa gegen die Redlichkeit des Verfassungsschutzes; Unionspolitiker vor allem gegen Gegner, etwa mit unbelegten Zahlen gegen die Asylpolitik der Ampel. Und die Falschbehauptungen der AfD wurden seltener von anderen Parteien aufgegriffen als die der Union. Nenno folgert, Desinformation sei „fest in den Kommunikationsstrategien einiger Parteien verankert“, und meint damit ausdrücklich nicht nur eine.
 
 **Die Stimmen**
 
-- **[[Zeitgeist/Annette Dittert — Dear Britain#Bullshit statt Lüge — Harry Frankfurt als Schlüssel|Annette Dittert]]:** „Die Lüge ist eigentlich gar nicht das größte Problem“, weil sie sich noch auf einen Fakt bezieht; das größte Problem ist das Verwischen.
+- **[[Zeitgeist/Annette Dittert — Dear Britain#Bullshit statt Lüge — Harry Frankfurt als Schlüssel|Annette Dittert]]:** „Die Lüge ist eigentlich gar nicht das größte Problem“, weil sie sich noch auf einen Fakt bezieht; das größte Problem ist das Verwischen. Rechtsextreme Gruppen in Großbritannien würden „ganz gezielt geschürt aus den USA“; für die Unruhen von 2024 fand die Polizeiinspektion keinen Plan.
 - **[[Zeitgeist/Martin Oetting — Faschismus stoppen mit der Wahrheit#Die dreiste Lüge ist taktisch klug|Martin Oetting]]:** Die Strategie ist „strategisch fatal, aber leider auch taktisch erstaunlich klug“, weil sie die Komplexität abräumt und hilflose Angst in Wut verwandelt.
 - **[[Denker/Renee DiResta — Invisible Rulers#Propaganda, nicht Misinformation|Renée DiResta]]:** „Misinformation“ unterstellt, Menschen würden ihre Meinung ändern, wenn man sie korrigiert; nach zehn Jahren Forschung sieht sie Propaganda, die Identität als Hebel nutzt.
 - **[[Zeitgeist/Goetz Aly — Ist die AfD die neue NSDAP#Auf Rattenfang|Götz Aly]]:** Über die Sprüche aus der AfD zum Holocaust: „Sie wissen ja, dass sie Blödsinn reden“, und sie hofften, „damit auf Rattenfang zu gehen“. Er sagt dazu „ich glaube“, belegen kann er es nicht.
@@ -184,6 +186,7 @@ Vorbeugen statt Nachräumen, das Prebunking, wirkt im Labor und in einem YouTube
 | 21.12.2026 | [[Zeitgeist/Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen#Nachbesprechung\|Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen?]] | Was nützt eine Rüge? Presserat ohne Zwangsmittel (Ziffer 16, Rekord 2025, zehn Monate bis zum Hinweis), Walter & Tukachinsky 2020, IPSO als Vergleich → *Wer prüft die Prüfer?* |
 | 22.12.2026 | [[Denker/Dietrich Bonhoeffer — Theorie der Dummheit#Hilft Belehrung nie?\|Dietrich Bonhoeffer — Theorie der Dummheit]] | Hilft es, das Falsche zu widerlegen: Porter & Wood 2021, Nyhan 2021, Costello 2024 (samt Korrektur vom Oktober 2026), Chen & Yang 2019 (China) · neu Bonhoeffer |
 | 22.12.2026 | [[Zeitgeist/Goetz Aly — Ist die AfD die neue NSDAP#Wer pfeift, und wer geht mit?\|Götz Aly — Ist die AfD die neue NSDAP?]] | Ist es gewollt? Alys Vermutung gegen Frankfurts Bullshit, drei Fälle (Windräder in Riesa, Schnitzel auf dem Gillamoos, Messerzahl aus Sachsen-Anhalt), die Sage von Hameln · neu Aly |
+| 23.12.2026 | [[Zeitgeist/Annette Dittert — Dear Britain#Vom Verbrechen zum Vehikel\|Annette Dittert — Dear Britain]] | Ist es gewollt? Southport 2024 und der Fall Nowak 2026 (HMICFRS 2025, Kingdon 2026, Brey 2026, Müller & Schwarz 2021, Ivandić u. a. 2024) |
 
 ---
 

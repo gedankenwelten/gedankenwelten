@@ -5,8 +5,8 @@
  "pfade": [
   {
    "pfad": "/DenkerVita/Hans-Maggi",
-   "leser": 209,
-   "aufrufe": 238
+   "leser": 208,
+   "aufrufe": 237
   },
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
@@ -30,8 +30,8 @@
   },
   {
    "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-   "leser": 59,
-   "aufrufe": 67
+   "leser": 60,
+   "aufrufe": 68
   },
   {
    "pfad": "/DenkerVita/Der-Dara",
@@ -339,14 +339,14 @@
      "aufrufe": 15
     },
     {
-     "pfad": "/DenkerVita/Der-Dara",
+     "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
      "leser": 13,
      "aufrufe": 16
     },
     {
-     "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 12,
-     "aufrufe": 15
+     "pfad": "/DenkerVita/Der-Dara",
+     "leser": 13,
+     "aufrufe": 16
     },
     {
      "pfad": "/Zeitgeist/G20-Miami-Die-Reden-im-Wortlaut",
@@ -615,8 +615,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 209,
-     "aufrufe": 238
+     "leser": 208,
+     "aufrufe": 237
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -640,8 +640,8 @@
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 59,
-     "aufrufe": 67
+     "leser": 60,
+     "aufrufe": 68
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
@@ -920,8 +920,8 @@
    "pfade": [
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 1086,
-     "aufrufe": 1305
+     "leser": 1087,
+     "aufrufe": 1306
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
@@ -1225,8 +1225,8 @@
    "pfade": [
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 1086,
-     "aufrufe": 1305
+     "leser": 1087,
+     "aufrufe": 1306
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
@@ -1530,8 +1530,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 175,
-     "aufrufe": 175
+     "leser": 174,
+     "aufrufe": 174
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -1595,8 +1595,8 @@
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 13,
-     "aufrufe": 13
+     "leser": 14,
+     "aufrufe": 14
     },
     {
      "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",

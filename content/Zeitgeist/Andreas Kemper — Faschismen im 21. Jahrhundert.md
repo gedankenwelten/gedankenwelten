@@ -366,7 +366,7 @@ Kemper bindet seinen Faschismusbegriff an den Schwur von Buchenwald; Wagner leit
 Der Kontrapunkt: Götz Aly bremst den Alarmismus („AfD keine Nachfolgepartei der NSDAP“) und besteht auf den Unterschieden — gegen Kempers geschärften Faschismusbegriff gelesen, eine produktive Reibung.
 
 ### → [[Zeitgeist/Annette Dittert — Dear Britain]]
-Ditterts „zwei Stammeslogiken, archaisch und Tech“ decken sich mit Kempers Bild eines Bündnisses aus völkischem Affekt und kühler Plattformmacht.
+Dittert und ihre Gastgeberin Jagoda Marinić beschreiben an Großbritannien, wie Tech-Milliardäre und Rechtsextreme einander nützen. Kemper fragt, wo die Ziele der beiden auseinandergehen. Die Verbindung ist unsere.
 
 ### → [[Zeitgeist/Eva von Redecker — Über den neuen Faschismus (Jung & Naiv 811)]]
 Redecker fasst Faschismus als „Phantombesitzverteidigung“, Kemper mit Griffin als palingenetischen Ultranationalismus — zwei Zugänge zum selben Phänomen, bei Redecker liegt der Akzent auf dem Verlustgefühl.
