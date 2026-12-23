@@ -20,8 +20,8 @@
   },
   {
    "pfad": "/DenkerVita/Mark-Reicher",
-   "leser": 73,
-   "aufrufe": 80
+   "leser": 72,
+   "aufrufe": 79
   },
   {
    "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -40,8 +40,8 @@
   },
   {
    "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-   "leser": 36,
-   "aufrufe": 40
+   "leser": 37,
+   "aufrufe": 41
   },
   {
    "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
@@ -90,8 +90,8 @@
   },
   {
    "pfad": "/Geistesblitz/Christian-Bauckhage-Schon-wieder-Dekaden-vergangen",
-   "leser": 13,
-   "aufrufe": 19
+   "leser": 12,
+   "aufrufe": 18
   },
   {
    "pfad": "/DenkerVita/Christian-Bauckhage",
@@ -315,8 +315,8 @@
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 46,
-     "aufrufe": 62
+     "leser": 45,
+     "aufrufe": 61
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -330,8 +330,8 @@
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-     "leser": 15,
-     "aufrufe": 18
+     "leser": 16,
+     "aufrufe": 19
     },
     {
      "pfad": "/DenkerVita/Kalayo",
@@ -420,11 +420,6 @@
     },
     {
      "pfad": "/Denker/Rainer-Mühlhoff-Künstliche-Intelligenz-und-der-neue-Faschismus",
-     "leser": 2,
-     "aufrufe": 3
-    },
-    {
-     "pfad": "/DenkerVita/Giulia-Enders",
      "leser": 2,
      "aufrufe": 3
     },
@@ -607,6 +602,11 @@
      "pfad": "/DenkerVita/Bernhard-Poerksen",
      "leser": 1,
      "aufrufe": 2
+    },
+    {
+     "pfad": "/DenkerVita/Blaise-Pascal",
+     "leser": 1,
+     "aufrufe": 2
     }
    ]
   },
@@ -630,8 +630,8 @@
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 73,
-     "aufrufe": 80
+     "leser": 72,
+     "aufrufe": 79
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -650,8 +650,8 @@
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-     "leser": 36,
-     "aufrufe": 40
+     "leser": 37,
+     "aufrufe": 41
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
@@ -700,8 +700,8 @@
     },
     {
      "pfad": "/Geistesblitz/Christian-Bauckhage-Schon-wieder-Dekaden-vergangen",
-     "leser": 13,
-     "aufrufe": 19
+     "leser": 12,
+     "aufrufe": 18
     },
     {
      "pfad": "/DenkerVita/Christian-Bauckhage",
@@ -965,8 +965,8 @@
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-     "leser": 99,
-     "aufrufe": 110
+     "leser": 100,
+     "aufrufe": 111
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -1270,8 +1270,8 @@
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-     "leser": 99,
-     "aufrufe": 110
+     "leser": 100,
+     "aufrufe": 111
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -1545,8 +1545,8 @@
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 66,
-     "aufrufe": 66
+     "leser": 65,
+     "aufrufe": 65
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -1569,14 +1569,14 @@
      "aufrufe": 26
     },
     {
-     "pfad": "/Denker/Platon-Das-Höhlengleichnis",
+     "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
      "leser": 24,
      "aufrufe": 24
     },
     {
-     "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-     "leser": 23,
-     "aufrufe": 23
+     "pfad": "/Denker/Platon-Das-Höhlengleichnis",
+     "leser": 24,
+     "aufrufe": 24
     },
     {
      "pfad": "/DenkerVita/Jan-Keno-Janssen",

@@ -77,7 +77,7 @@ Destruktivität wirkt als klaustrophobisches Weltgefühl — aktiviertes Ressent
 
 Nachtwey betont dabei, dass Destruktivität kein rechtes Monopol ist. [▶ 7:56](https://www.youtube.com/watch?v=yM_or9mYaXM&t=476) — Es gibt auch eine *linke* Destruktivität: Ton Steine Scherben sangen in den 1970ern *„Macht kaputt, was euch kaputt macht"* — Destruktivität als Befreiungsimpuls gegen Herrschaft und Hierarchie. Diese linke Variante ist von einer anderen Qualität: Sie richtet sich *gegen* die Mächtigen. Die heutige rechte Destruktivität dagegen geschieht im Rahmen der *Identifikation* mit überkommenen kapitalistischen Hierarchien. Sie will nicht die Mächtigen zerstören, sondern die normativen Einbettungen des Kapitalismus — die Sperrklinken gegen Diskriminierung, gegen Gewalt, gegen Unterdrückung — die über Jahrzehnte eingebaut wurden.
 
-Die Destruktivität ist also keine Regression in Irrationalität — sie ist eine Rebellion gegen normative Einbettungen des Kapitalismus. Sie zielt auf einen „neuen, entfesselten, muskulären Kapitalismus" und die Restauration klarer Hierarchien. Kevin Roberts, Präsident der Heritage Foundation und Hauptarchitekt von Project 2025, veröffentlichte ein programmatisches Bekenntnisdokument mit dem Titel: *Im Morgengrauen: Washington in Brand setzen, um Amerika zu retten* — das ursprüngliche Cover zeigte ein Streichholz.
+Die Destruktivität ist also keine Regression in Irrationalität — sie ist eine Rebellion gegen normative Einbettungen des Kapitalismus. Sie zielt auf einen „neuen, entfesselten, muskulären Kapitalismus" und die Restauration klarer Hierarchien. Als Beispiel nennt Nachtwey ein „programmatisches Bekenntnis“ von [[DenkerVita/Kevin Roberts|Kevin Roberts]], dem Präsidenten der Heritage Foundation, den er den Hauptarchitekten von Project 2025 nennt *(Direktor des Projekts war bis zum Sommer 2024 Paul Dans → [[#Faktencheck|Faktencheck]])*. Den Titel übersetzt er mit *Im Morgengrauen: Washington in Brand setzen, um Amerika zu retten* ([▶ 7:25](https://www.youtube.com/watch?v=yM_or9mYaXM&t=445)). So war das Buch angekündigt, mit einem Streichholz auf dem Umschlag; erschienen ist es im November 2024 mit dem Untertitel „Taking Back Washington to Save America“, ohne das Streichholz.
 
 ---
 
@@ -218,8 +218,11 @@ Wenn man das Kernmerkmal des Faschismus auf einen Satz bringen müsste: Es ist f
 > [!warning] Vereinfacht — Trumps Iran-Krieg und Tweets (Februar/April 2026)
 > Die im Vortrag genannten Ereignisse (USA–Iran-Krieg ab 28. Februar 2026, Trump-Tweets vom 5. und 7. April 2026) beziehen sich auf aktuelle Ereignisse, die die Sprecher als gegenwärtig bekannt voraussetzen. Die zitierten Twitter/X-Posts konnten nicht unabhängig verifiziert werden — es ist unklar, ob es sich um exakte Zitate oder sinngemäße Wiedergaben handelt. *(Keine unabhängige Quelle für die exakten Formulierungen gefunden)*
 
-> [!success] Bestätigt — Kevin Roberts / Heritage Foundation / Project 2025
-> Kevin Roberts ist tatsächlich Präsident der Heritage Foundation und Hauptarchitekt von Project 2025. Sein Buch *Dawn's Early Light: Taking Back Washington to Save America* (2024) existiert und enthielt auf dem Originalcover ein Streichholz-Motiv. Quelle: [Kevin Roberts, Heritage Foundation](https://www.heritage.org/staff/kevin-d-roberts-phd)
+> [!warning] Vereinfacht — Kevin Roberts als „Hauptarchitekt“ von Project 2025, und der Titel seines Buchs
+> Roberts ist Präsident der Heritage Foundation, die das Projekt trug, und schrieb das Vorwort zu dessen Handbuch. Geleitet hat es bis zum Sommer 2024 [[DenkerVita/Paul Dans|Paul Dans]]; erst nach dessen Abgang übernahm Roberts selbst. Sein Buch *Dawn's Early Light* war im Juni 2024 mit dem Untertitel „Burning Down Washington to Save America“ angekündigt, den Nachtwey übersetzt. Erschienen ist es als „Taking Back Washington to Save America“. Dass der Umschlag geändert wurde, sagt Nachtwey selbst, den geänderten Titel erwähnt er nicht. Quelle: [CBS News](https://www.cbsnews.com/news/project-2025-paul-dans-steps-down-heritage-foundation/) · [AP](https://apnews.com/article/project-2025-harris-trump-vance-heritage-roberts-01de527325a9a0325bac35989d37ce36) · [New Republic](https://newrepublic.com/post/184182/jd-vance-trouble-heritage-foundation-project-2025-book-foreword) · [LA Review of Books](https://lareviewofbooks.org/article/the-inconvenient-scholarship-of-kevin-roberts/)
+
+> [!note] Korrigiert am 23.12.2026
+> Hier stand „Bestätigt“, und wir hatten den „Hauptarchitekten“ als eigene Aussage übernommen.
 
 > [!success] Bestätigt — Marinetti-Zitat aus dem Futuristischen Manifest (1909)
 > Das Zitat ist authentisch. Filippo Tommaso Marinetti veröffentlichte das Manifest des Futurismus 1909, es enthält tatsächlich Aufrufe zur Zerstörung von Museen, Bibliotheken und Akademien sowie Bekenntnisse zu Gewalt und Krieg. Quelle: [Manifesto del Futurismo, Le Figaro, 20.02.1909](https://www.marxists.org/subject/art/lit_crit/works/marinetti/futurism.htm)
@@ -240,7 +243,7 @@ Wenn man das Kernmerkmal des Faschismus auf einen Satz bringen müsste: Es ist f
 - Klaus Theweleit: [*Männerfantasien*](https://www.genialokal.de/Suche/?q=Theweleit+Maennerfantasien) (1977/1978)
 - Oliver Nachtwey: [*Die Abstiegsgesellschaft*](https://www.genialokal.de/Suche/?q=Nachtwey+Abstiegsgesellschaft) (2016)
 - Michael Bang Petersen et al.: [*Need for Chaos*-Forschung (APSR 2023)](https://doi.org/10.1017/s0003055422001447)
-- Kevin Roberts: *Dawn's Early Light: Taking Back Washington to Save America* (2024) — Programmdokument Project 2025
+- Kevin Roberts: *Dawn's Early Light: Taking Back Washington to Save America* (2024) — Roberts' eigenes Buch, nicht das Handbuch von Project 2025
 
 ---
 
