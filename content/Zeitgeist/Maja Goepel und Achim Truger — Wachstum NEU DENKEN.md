@@ -278,7 +278,7 @@ Flassbeck zeigt keynesianisch präzise die Unmöglichkeit, in Nachfragekrisen sp
 
 ### → [[Zeitgeist/Heiner Flassbeck — Deutschlands groesstes Tabu]]
 
-Das Tabu-Gespräch ergänzt Trugers institutionelle Schuldenbremsen-Analyse um die historische und globale Dimension: Wie das Sparparadox durch Schröders Lohnpolitik exportiert wurde, das China-Gegenmodell, und warum Maastricht kein deutsches Exportprodukt ist, sondern ein deutsch-französischer Kompromiss.
+Das Tabu-Gespräch ergänzt Trugers institutionelle Schuldenbremsen-Analyse um die historische und globale Dimension: Wie das Sparparadox durch Schröders Lohnpolitik exportiert wurde, das China-Gegenmodell, und wie die Schuldengrenzen von Maastricht entstanden, mit einer Zahl aus Paris und deutschem Druck in den Verhandlungen.
 
 
 ### → [[Denker/Heiner Flassbeck — Merz Rentenluege und globale Ungleichheit]]

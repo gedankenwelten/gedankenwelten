@@ -60,7 +60,7 @@ Truger ist keynesianisch und gewerkschaftsnah — sein Ratssitz steht ausdrückl
 ## Verbindungen zu anderen Denkern
 
 ### → [[DenkerVita/Heiner Flassbeck|Heiner Flassbeck]]
-Der nächste Verwandte im Denken — beide teilen die postkeynesianische Grundüberzeugung, dass Staatsschulden kein moralisches, sondern ein makroökonomisches Problem sind. Flassbeck geht rhetorisch schärfer und grundsätzlicher gegen die Schuldenbremse vor (sie sei „Deutschlands größtes Tabu"), während Truger die Reform von innen sucht, im Fachdiskurs und aus dem Sachverständigenrat heraus. Zwei Temperamente derselben Schule.
+Der nächste Verwandte im Denken — beide teilen die postkeynesianische Grundüberzeugung, dass Staatsschulden kein moralisches, sondern ein makroökonomisches Problem sind. Flassbeck geht rhetorisch schärfer und grundsätzlicher gegen die Schuldenbremse vor (über das Sparen dürfe man in Deutschland die Wahrheit nicht sagen), während Truger die Reform von innen sucht, im Fachdiskurs und aus dem Sachverständigenrat heraus. Zwei Temperamente derselben Schule.
 
 ### → [[DenkerVita/Maja Goepel|Maja Göpel]]
 Gemeinsamer Gesprächspartner in „Wachstum NEU DENKEN" — Truger liefert die fiskalpolitische Mechanik, Göpel die Frage nach dem Wozu des Wachstums. Wo Truger die Schuldenbremse als lenkbares Instrument fasst, erweitert Göpel den Rahmen zur Sinnfrage: Welchen Wohlstand wollen wir überhaupt finanzieren? Ergänzung von Technik und Ziel.

@@ -367,7 +367,7 @@ Der theoretische Boden unter dem ganzen Streit. Zhao Tingyangs Diagnose — Nome
 
 ### → [[Heiner Flassbeck — Deutschlands groesstes Tabu|Heiner Flassbeck — Deutschlands größtes Tabu]]
 
-Flassbeck rechnet vor, was Höfgen behauptet: Die 350 Milliarden, die private Haushalte und Unternehmen jährlich aus dem Kreislauf nehmen, muss jemand als Kredit aufnehmen — und außer dem Staat bleibt niemand. Dieselbe Saldenmechanik, aus der Höfgen die Formel vom Ersparnisberg zieht, nur ohne das Monopoly-Bild. Flassbeck liefert außerdem die Exportkritik, die Höfgen bei Fratzscher vermisst: Bei ihm ist die Agenda 2010 eine Abwertung ohne Währung, ein Marktanteilsgewinn zu Lasten der Nachbarn — und trifft damit die Stelle, an der Fratzscher dieselbe Reform als überwundene Krise erzählt.
+Flassbeck rechnet vor, was Höfgen behauptet: Die 350 Milliarden, die private Haushalte und Unternehmen jährlich aus dem Kreislauf nehmen, muss jemand als Kredit aufnehmen. Weil das Ausland ausfalle, sagt er, bleibe nur der Staat; 2025 nahm das Ausland allerdings noch mehr auf. Dieselbe Saldenmechanik, aus der Höfgen die Formel vom Ersparnisberg zieht, nur ohne das Monopoly-Bild. Flassbeck liefert außerdem die Exportkritik, die Höfgen bei Fratzscher vermisst: Bei ihm ist die Agenda 2010 eine Abwertung ohne Währung, ein Marktanteilsgewinn zu Lasten der Nachbarn — und trifft damit die Stelle, an der Fratzscher dieselbe Reform als überwundene Krise erzählt.
 
 ### → [[Clara Mattei — Geschichte der Austeritaetspolitik|Clara Mattei — Geschichte der Austeritätspolitik]]
 

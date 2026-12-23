@@ -44,7 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Constanze Kurz nennt die KI einen Papagei und nutzt sie trotzdem. Gefährlich wird es für sie, wo niemand mehr nachprüft: im Krieg, bei der Polizei, im Programmcode.
 
-> → *31 weitere in* [[Zeitgeist]]
+> → *32 weitere in* [[Zeitgeist]]
 
 ### Denker
 
@@ -140,7 +140,7 @@ Die Gedankenwelten (luc)
 >
 > Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben.
 
-> → *22 weitere in* [[Panorama]]
+> → *23 weitere in* [[Panorama]]
 
 ### Spuren
 

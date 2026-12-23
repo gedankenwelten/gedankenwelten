@@ -2956,6 +2956,7 @@ tags:
 | **Vortrag / Video** | [Heiner Flassbeck: Warum Deutschlands größtes TABU uns ruiniert](https://www.youtube.com/watch?v=HGMKulV8mNg) |
 | **Notiz** | [[Zeitgeist/Heiner Flassbeck — Deutschlands groesstes Tabu]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Flassbeck_Tabu_Transkript.txt` |
+| **Grafik** | Eigene Darstellung, Daten: [Eurostat, nasa_10_nf_tr](https://ec.europa.eu/eurostat/databrowser/view/nasa_10_nf_tr/default/table?lang=de), Finanzierungssalden 2025, Stand 16.11.2026 |
 
 ## NANO Talk — Arbeiten wir zu wenig oder voellig falsch?
 

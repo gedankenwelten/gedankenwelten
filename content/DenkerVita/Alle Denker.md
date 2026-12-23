@@ -456,7 +456,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Heinz Bude|Heinz Bude]]** — Soziologe, em. Professor Kassel, Gründungsdirektor documenta Institut; die Bundesrepublik erzählt über ihre Generationen, die Statusangst der Mitte, Stimmungen als soziale Tatsache; umstritten als Corona-Berater
 
-**[[DenkerVita/Heiner Flassbeck|Heiner Flassbeck]]** — Ökonom, ehem. Staatssekretär BMF unter Lafontaine, Chefökonom UNCTAD; Sparparadoxon, Lohnstückkostenregel, sektorale Finanzierungssalden; Keynesianischer Einzelkämpfer im ordoliberalen Deutschland
+**[[DenkerVita/Heiner Flassbeck|Heiner Flassbeck]]** — Ökonom, 1998/99 Staatssekretär im Finanzministerium unter Lafontaine, bis 2012 Direktor bei der UNCTAD; kein Sparen ohne Schulden, Lohnregel für den Euro, Kritik am Exportüberschuss
 
 **[[DenkerVita/Wilhelm Heitmeyer|Wilhelm Heitmeyer]]** — Soziologe und Gewaltforscher (Bielefeld, Gründungsdirektor IKG); prägte die gruppenbezogene Menschenfeindlichkeit (*Deutsche Zustände*), den autoritären Nationalradikalismus und die „Durchrohung“ als strukturelle Verrohung
 

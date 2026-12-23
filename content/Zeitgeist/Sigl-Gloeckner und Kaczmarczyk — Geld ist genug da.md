@@ -320,7 +320,7 @@ Dort lautet der Befund, ökonomische Grenzen seien politisch gebaut, und das eig
 
 ### → [[Heiner Flassbeck — Deutschlands groesstes Tabu]]
 
-Flassbeck nennt Maastricht eine aus Deutschland exportierte Lehre; der Faktencheck dort hielt fest, dass die 3 Prozent von Guy Abeille stammen und keine wissenschaftliche Grundlage hatten. Sigl-Glöckners Protokoll-Suche ist das Gegenstück für die 60 Prozent: keine Begründung, eine knappe Abstimmung, eine Fußnote, die sich Zufall nennt. Flassbecks Kern bleibt stehen, seine Schuldzuweisung an Deutschland wird brüchig. Flassbeck war es auch, der Kaczmarczyk über das Palästina-Projekt zum Geld brachte — der ergänzt dessen Nachfrage-Blick um das zweite Auge fürs Angebot: Netze, Monopole, Puffer.
+Flassbeck sagt, der Vertrag von Maastricht sei „von den Deutschen erfunden“. Die Nachbesprechung dort zeichnet den Weg nach: Die 3 Prozent stammen aus dem Pariser Finanzministerium, in den Vertrag drängte sie vor allem die deutsche Seite. Sigl-Glöckners Protokoll-Suche ist das Gegenstück für die 60 Prozent: keine Begründung, eine knappe Abstimmung, eine Fußnote, die sich Zufall nennt. Flassbeck war es auch, der Kaczmarczyk über das Palästina-Projekt zum Geld brachte — der ergänzt dessen Nachfrage-Blick um das zweite Auge fürs Angebot: Netze, Monopole, Puffer.
 
 ### → [[Clara Mattei — Geschichte der Austeritaetspolitik]]
 
