@@ -6,6 +6,16 @@ tags:
   - links
 ---
 
+## taz Bundestalk — 2026 in vier Thesen (23.12.2026)
+
+| | |
+|---|---|
+| **Podcast** | [2026 in vier Thesen: Der politische Jahresrückblick](https://www.youtube.com/watch?v=1ARqN6BIEuY) (Bundestalk, 23.12.2026, 110 Min.) |
+| **Mit** | Sabine am Orde (moderiert), Stefan Reinecke, Anja Krüger, Bernd Pickert |
+| **Studien** | [Leipziger Autoritarismus-Studie 2026](https://www.boell.de/de/2026/11/11/die-leipziger-autoritarismus-studie-2026-methode-ergebnisse-und-langzeitverlauf) · [Universität Witten/Herdecke zur Polarisierung](https://nachrichten.idw-online.de/2026/11/25/wie-gespalten-ist-deutschland-wirklich) · [Steffen Mau, Die vielen Krisen der Demokratie](https://www.mpg.de/26835536/steffen-mau-krisen-der-demokratie) |
+| **Notiz** | [[Zeitgeist/taz Bundestalk — 2026 in vier Thesen]] · [[DenkerVita/Sabine am Orde]] · [[DenkerVita/Stefan Reinecke]] · [[DenkerVita/Anja Krüger]] |
+| **Transkript** | `Gedankenwelten/Transkripte/taz-Bundestalk_VierThesen_Transkript.txt` |
+
 ## Panorama: Kann ein Fluss Rechte haben?
 
 | | |

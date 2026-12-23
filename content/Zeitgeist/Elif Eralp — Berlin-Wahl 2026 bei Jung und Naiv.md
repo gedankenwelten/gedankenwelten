@@ -468,6 +468,10 @@ Eralps Mutter wartete fünfzehn Jahre, bis ihr Abschluss anerkannt wurde. Die Sy
 
 Gysi nennt die Vergesellschaftung die Folge eines eigenen Fehlers: Rot-Rot habe die Wohnungen verkauft, die man jetzt zurückhole. Dass Berlin dafür nicht mehr zahlen müsse als damals, ist nicht gesichert; am Preis hängt es auch bei ihm. Denen in der Partei, die lieber gar nicht regieren wollen, sagt er, sie hätten „absolut unrecht“.
 
+### → [[Zeitgeist/taz Bundestalk — 2026 in vier Thesen#Drei Dinge zusammenbringen|taz Bundestalk — 2026 in vier Thesen]]
+
+Drei Monate nach der Wahl streitet die taz-Runde, ob Eralps Weg ein Vorbild ist. Sabine am Orde bezweifelt es und nimmt ihr übel, dass sie zum Ausschluss der Abgeordneten Emde nicht öffentlich auftrat.
+
 ---
 
 ## Weiterdenken

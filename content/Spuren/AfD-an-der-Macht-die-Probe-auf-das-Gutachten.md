@@ -933,6 +933,10 @@ Der Historiker Götz Aly nennt das Beobachten einen der anderen Wege neben dem V
 
 Der Journalist Justus Bender hat ausgemalt, wie eine AfD-Regierung über Personal, Erlasse und Weisungen umbaut. Es ist ein Szenario; diese Spur zählt nur, was tatsächlich geschieht.
 
+### → [[Zeitgeist/taz Bundestalk — 2026 in vier Thesen#Der Platz, den jemand frei macht|taz Bundestalk — 2026 in vier Thesen]]
+
+Vier aus der taz fragen am Jahresende, ob die CDU-Fraktion bei AfD-Anträgen mitstimmt. Es ist eine Erwartung, kein Befund.
+
 ## Quellen
 
 - [GFF — Pressemitteilung zum Gutachten, 25.06.2026](https://freiheitsrechte.org/ueber-die-gff/presse/pressemitteilungen-der-gesellschaft-fur-freiheitsrechte/afd-ist-nachweislich-verfassungswidrig-gesellschaft-fuer-freiheitsrechte-stellt-nach-einem-jahr-arbeit-umfassendes-wissenschaftliches-gutachten-vor) · [afd-gutachten.de (Volltext)](https://afd-gutachten.de/)

@@ -381,6 +381,10 @@ Die Gegenrechnung von der anderen Seite. Klüver und Annina Hermes haben 1.237 K
 
 Anita Engels sucht eine Folge früher genau die fehlende Position: eine konservative Klimapolitik, die aus wirtschaftsfreundlichem Denken für eine verlässliche Umstellung sorgt. Das immer wieder verschobene Verbrenner-Aus hält sie für „unverantwortlich“.
 
+### → [[Zeitgeist/taz Bundestalk — 2026 in vier Thesen#Der Platz, den jemand frei macht|taz Bundestalk — 2026 in vier Thesen]]
+
+Sabine am Orde, seit Jahren mit der CDU befasst, sagt voraus, dass die AfD den Platz einnimmt, den eine zerfallende CDU frei macht. Ihr Kollege Stefan Reinecke erwartet ein Wegbröseln. Beide reden über Magdeburg im Winter 2026.
+
 ---
 
 ## Weiterdenken

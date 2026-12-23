@@ -318,6 +318,10 @@ Haidt nennt die Stammesnatur einen Grundzug menschlichen Zusammenlebens: Sie mac
 ### → [[Panorama/NoAfD|NoAfD]]
 Musk warb auch für die AfD. Das Panorama fragt, was in Deutschland gegen dieselben Muster hilft.
 
+### → [[Zeitgeist/taz Bundestalk — 2026 in vier Thesen#Drei Dinge zusammenbringen|taz Bundestalk — 2026 in vier Thesen]]
+
+Wo Dittert vom Niedergang der Tories erzählt, sieht die taz-Runde auf Andy Burnham. Stefan Reinecke hält ihn für den Beweis, dass Linke gewinnen können, Bernd Pickert mahnt, er habe noch keine Parlamentswahl gewonnen.
+
 ### Weitere Berührungen
 - [[Denker/Markus Gabriel — Soziale Netzwerke Neue Theorie|Markus Gabriel]] — warum soziale Netzwerke der Verständigung im Weg stehen, philosophisch begründet; die Nähe zu Dittert ist unsere Lesart.
 - [[Zeitgeist/Andreas Kemper — Faschismen im 21. Jahrhundert|Andreas Kemper]] — auch er beschreibt Tech-Milliardäre und völkische Rechte, betont aber, wie schlecht deren Ziele zusammenpassen.

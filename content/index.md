@@ -24,6 +24,10 @@ Die Gedankenwelten (luc)
 
 ### Zeitgeist
 
+> **24.12.** — [[Zeitgeist/taz Bundestalk — 2026 in vier Thesen|2026 in vier Thesen: Wer erbt, wer bremst, wer kommt nicht hinterher?]]
+>
+> Vier aus der taz ziehen Thesen aus einem Glas: über eine CDU, die bröckelt, einen Rollback, der stockt, eine Demokratie, die nicht nachkommt, und eine Linke, die wieder gewinnen kann.
+
 > **24.12.** — [[Zeitgeist/Mai Thi Nguyen-Kim und Maja Goepel — Missverstehen Sie mich richtig|Mai Thi Nguyen-Kim und Maja Göpel — Missverstehen Sie mich richtig]]
 >
 > Eine Zahl ohne ihren Weg sagt nichts: Mai Thi Nguyen-Kim erzählt, wie man einer Studie zuhört, warum Fakten nötig sind und doch selten jemanden bewegen.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Niemand kann verlangen, dass jemand sein Freund wird. Aber darf man verlangen, dass es den anderen nicht gleichgültig ist, ob man dazugehört? Die Philosophin Kimberley Brownlee sagt ja.
 
-> **23.12.** — [[Zeitgeist/Project 2025 — Was davon umgesetzt ist|Project 2025 — Was davon umgesetzt ist]]
->
-> Eine Gegnerin und die Verfasser zählen getrennt nach, was aus dem Plan geworden ist. Einmal trafen sie sich bei 55 Prozent. Was die Zahl misst und warum sie kaum noch steigt.
-
-> → *34 weitere in* [[Zeitgeist]]
+> → *35 weitere in* [[Zeitgeist]]
 
 ### Denker
 
@@ -88,9 +88,9 @@ Die Gedankenwelten (luc)
 >
 > Die Zeitschrift fragt, wie man schön einrichtet. Davor steht eine andere Frage: ob man sich eine Wohnung überhaupt leisten kann — und wem die Stadt gehört, in der sie steht.
 
-> **24.12.** — [[Panorama/Forschung|Forschung]]
+> **24.12.** — [[Panorama/Wie handelt eine Demokratie|Wie handelt eine Demokratie?]]
 >
-> Wofür ist das Labor verantwortlich, wer bezahlt es, wie weit darf man ihm glauben, und was ändert die Maschine daran? Fünf offene Fragen an die Forschung und die Stimmen, die sich an ihnen reiben.
+> Vom Willen zur Tat: Woran bleibt eine Demokratie hängen, wer berät und wer entscheidet, muss sie langsam sein, was kostet ein gebrochenes Versprechen, wer bewacht die Handelnden, und mit wem fängt sie nach einer Diktatur neu an? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
 
 > → *26 weitere in* [[Panorama]]
 

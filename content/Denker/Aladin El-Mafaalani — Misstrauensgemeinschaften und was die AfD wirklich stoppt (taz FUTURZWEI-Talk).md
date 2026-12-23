@@ -637,6 +637,10 @@ Klüvers Studie über 57 Demokratien liefert zu dieser Teamlogik eine Messung. O
 
 Gysi erzählt den Vertrauensverlust an Merz und der Schuldenbremse und nennt den Satz, der gefehlt habe: „Inzwischen habe ich eingesehen.“ Anders als El-Mafaalani setzt er darauf, dass sich die Verlorenen Schritt für Schritt zurückgewinnen lassen.
 
+### → [[Zeitgeist/taz Bundestalk — 2026 in vier Thesen#Warum es keiner merkt|taz Bundestalk — 2026 in vier Thesen]]
+
+Anja Krüger erklärt die Lust am großen Bruch mit dem Satz *„der Staat tut ja gar nichts für mich“*. Das liegt nah bei El-Mafaalanis Gedanken, Vertrauen komme zurück, wenn es spürbar bergauf geht.
+
 ---
 
 ## Weiterdenken

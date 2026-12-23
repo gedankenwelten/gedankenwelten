@@ -2,7 +2,7 @@
 title: "Lohnt sich gute Politik an der Urne?"
 date: 2026-12-03
 erstellt: 2026-12-03
-aktualisiert: 2026-12-22
+aktualisiert: 2026-12-24
 description: "Spanien wuchs, der Mindestlohn stieg um mehr als 60 Prozent, und die Regierung fiel. Offene Fragen dazu, wann Wähler eine Bilanz belohnen, und warum so oft nicht."
 raetsel: "Die Waage steht auf dem Markt. Wer wiegt, schaut nur auf die Miete."
 panorama-art: wachsend
@@ -55,6 +55,8 @@ Dass gute Zeiten Regierungen im Amt halten und schlechte sie hinauswerfen, ist e
 
 **Was die Formel nicht sieht.** Der Ökonom Ray Fair sagt in Yale amerikanische Wahlen allein aus Wachstum, Inflation und Amtsbonus voraus. Für die Kongresswahl 2026 sah seine Gleichung zuletzt ein Patt, 50,6 Prozent für die Demokraten; es wurden rund 57. Er nennt das *„a large error“*: Die Leute seien pessimistischer gewesen, als die Gesamtzahlen nahelegten, und vieles außerhalb der Wirtschaft habe den Demokraten geholfen ([Fair, 09.11.2026](https://fairmodel.econ.yale.edu/vote2020/indeane1.htm)). Wie stark das Lager mitsieht, zeigt die Verbraucherstimmung der Universität Michigan: Zwischen Oktober und Dezember 2024 fiel sie bei Demokraten von 91 auf 70 Punkte und stieg bei Republikanern von 54 auf 85 ([Michigan](https://data.sca.isr.umich.edu/fetchdoc.php?docid=82649)). Dazwischen lag eine Wahl. Ganz blind macht das Lager nicht, seit Beginn des Iran-Kriegs sank auch die Stimmung der Republikaner, von 97 auf 75 (→ [[Zeitgeist/ARTE Mit offenen Karten — Trumps Wirtschaftspolitik#Spüren Wähler die Wirtschaft?|ARTE-Note]]).
 
+**Was man sieht.** Hilfe, die man nicht als Hilfe erkennt, bringt wenig Dank: Wer in den USA über Steuervorteile unterstützt wird, merkt oft nicht, dass der Staat dahintersteht ([Mettler 2011](https://doi.org/10.7208/chicago/9780226521664.001.0001), Monografie). In New Jersey gewannen die Demokraten rund anderthalb Punkte in der Nähe von Straßenbaustellen, an denen ein Schild den Geldgeber nannte ([Huet-Vaughn 2019](https://doi.org/10.1257/pol.20170151), Quasi-Experiment). Verlässlich ist das nicht. Eine Übersicht über 65 Studien findet sehr unterschiedliche Wirkungen, am ehesten auf die Beteiligung ([Larsen 2018](https://doi.org/10.1111/psj.12280), Übersichtsarbeit).
+
 **Die Stimmen**
 
 - **[[Zeitgeist/Weltspiegel — Wahl in Spanien#„Die Bürger spüren das Wachstum nicht“|Raymond Torres]]** (Funcas, Madrid): *„Die Bürger spüren das Wachstum nicht. Und das liegt vor allem daran, dass es an Wohnraum mangelt.“*
@@ -66,6 +68,7 @@ Dass gute Zeiten Regierungen im Amt halten und schlechte sie hinauswerfen, ist e
 - **[[Zeitgeist/Weltspiegel — Wahl in Spanien#Gonzalo und Mari Carmen|Gonzalo Álvarez]]** (Mieterverband Madrid): Acht Jahre lang habe die Regierung *„nichts für das Thema Wohnen getan“*; das ist sein Urteil als Aktivist, getan hat sie einiges, mit begrenzter Wirkung (→ [[Zeitgeist/Weltspiegel — Wahl in Spanien#Faktencheck|Faktencheck]]).
 - **[[Zeitgeist/taz Bundestalk — Wie viel Macht bleibt Trump nach den Midterms#Verloren, nicht gewonnen|Bernd Pickert]]** (taz, über die USA): Die makroökonomischen Daten mögen gut sein, bei den Leuten komme etwas anderes an; Trump stecke damit in der Rolle seines Vorgängers.
 - **[[Zeitgeist/Carsten Brosda — Naechste Demokratie#Die Lücke und der Liefertermin|Carsten Brosda]]** (SPD, Hamburger Kultursenator): Die Ernte fällt oft dem Nachfolger zu. Merkel habe zwei Wiederwahlen mit den Wirkungen der rot-grünen Reformen gewonnen; wie viel die Reformen zum Aufschwung beitrugen, ist umstritten (→ [[Zeitgeist/Carsten Brosda — Naechste Demokratie#Faktencheck|Faktencheck]]).
+- **[[Zeitgeist/taz Bundestalk — 2026 in vier Thesen#Warum es keiner merkt|Anja Krüger]]** (taz): Die Lust am großen Bruch komme daher, *„dass die Leute denken, der Staat tut ja gar nichts für mich“*. Ihr Kollege Stefan Reinecke rät zu Leuchttürmen: ein paar Orte reparieren und es jedem erzählen.
 
 > [!question] Die Reibung
 > Der Ökonom sagt, das Wachstum endet an der Wohnungstür. Der Minister, der es verteilt hat, findet den Undank unverständlich. Und der Mieteraktivist sieht beim Wohnen gar keine Gabe, nur acht verlorene Jahre. *Ist ein Wachstum, das man nicht spürt, ein Versagen der Politik, oder ist es ein Erfolg, für den die richtige Erzählung fehlt?*
@@ -158,6 +161,7 @@ Bei der künstlichen Intelligenz ist die Lage noch offener. In Experimenten vor 
 
 | Datum | Note | Vertieft |
 |---|---|---|
+| 24.12.2026 | [[Zeitgeist/taz Bundestalk — 2026 in vier Thesen#Was muss man spüren, damit gute Politik zählt?\|taz Bundestalk — 2026 in vier Thesen]] | Spüren Wähler das Wachstum? Schilder, Brücken und ein Buspreis |
 | 15.12.2026 | [[Zeitgeist/ARTE Mit offenen Karten — Trumps Wirtschaftspolitik#Spüren Wähler die Wirtschaft?\|ARTE Mit offenen Karten — Trumps Wirtschaftspolitik]] | Die USA 2024 und 2026: Fairs Formel und ihr Irrtum, die Not wechselt die Seite, die Brille in Zahlen (Michigan), Zölle als Geste (Autor u. a. 2024, Blanchard u. a. 2024) |
 | 03.12.2026 | [[Zeitgeist/Weltspiegel — Wahl in Spanien#Nachbesprechung\|Weltspiegel — Wahl in Spanien]] | Gründungsnote: Hat „die Linke“ verloren? (PSOE +347.223 Stimmen, Lager links 31 → 13 Sitze) · Spüren Wähler das Wachstum? (Cuadrado & Regil 2025, Abou-Chadi u. a. 2024, Dausgaard 2026) · Teuerung (Riaño & Trebbi 2026, Baccini & Weymouth 2025, Thesen u. a. 2020) · Abrechnung oder Grundsatz (Sánchez-Marañón 2026) |
 | 08.10.2026 | [[Zeitgeist/Adam Tooze — Krise und demokratische Gelegenheit#Lohnt sich materielle Politik an der Urne?\|Adam Tooze — Krise und demokratische Gelegenheit]] | Keimzelle: Transfers und Wahlen (Manacorda u. a. 2011, De La O 2013, Zucco 2013), Sichtbarkeit (Healy & Malhotra 2009, IRA-Studien), Inflation „eingepreist“ (Aytaç u. a. 2025), Bote (Bolet u. a. 2023) |

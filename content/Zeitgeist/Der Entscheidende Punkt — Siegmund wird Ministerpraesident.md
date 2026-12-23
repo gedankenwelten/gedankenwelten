@@ -434,6 +434,10 @@ Wie Jessen kennt auch der AfD-Beobachter Justus Bender die Hoffnung, es möge do
 
 Lucke sagt, interessierte Medien wie NIUS arbeiteten auf eine Zusammenarbeit von AfD und CDU hin. Hier antwortet der Chefredakteur, einige Wochen vor Siegmunds Wahl befragt: Er verfolge kein politisches Ziel, sehe NIUS aber „klar positioniert“ an der Schnittstelle der beiden Parteien.
 
+### → [[Zeitgeist/taz Bundestalk — 2026 in vier Thesen#Der Platz, den jemand frei macht|taz Bundestalk — 2026 in vier Thesen]]
+
+Zwei Wochen später fragt die taz-Runde, wer der Minderheitsregierung die nächsten Mehrheiten verschafft, diesmal in offener Abstimmung.
+
 ---
 
 ## Weiterdenken

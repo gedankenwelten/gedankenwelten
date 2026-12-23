@@ -631,6 +631,10 @@ Was die Abstimmungen in Missouri, Nevada und Virginia vor dem Hintergrund von Do
 
 Pickerts Beobachtung, dass gute Daten bei den Leuten nicht ankommen, lässt sich dort nachrechnen: Das Prognosemodell des Ökonomen Ray Fair sah aus Wachstum und Inflation ein Patt voraus, die Demokraten bekamen rund 57 Prozent.
 
+### → [[Zeitgeist/taz Bundestalk — 2026 in vier Thesen#Alles ändert sich, nur das System nicht|taz Bundestalk — 2026 in vier Thesen]]
+
+Sieben Wochen später zieht Pickert im Jahresrückblick das Fazit für den Westen insgesamt: Man habe die Demokratie erhalten wollen, wie sie ist, und das sei zu wenig.
+
 ---
 
 ## Weiterdenken

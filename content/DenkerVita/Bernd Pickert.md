@@ -73,8 +73,10 @@ Pickert schreibt aus der linken, genossenschaftlich getragenen *taz* heraus und 
 - **[[DenkerVita/Ulf Roeller|Ulf Röller]]** — Röller sagt, der Rechtspopulismus überlebe Trump, Pickert sagt es für Amerika genauer: Ohne das MAGA-Lager gewinne man keine Wahl mehr, ohne es aber auch nicht; wo Röller auf ein neues *Hope and Change* hofft, warnt Pickert, aus einer Brandmauerwahl lasse sich keine Richtung lesen.
 - **[[DenkerVita/Benjamin Biersky|Benjamin Biersky]]** — Biersky zeichnet Trumps Macht als Pyramide, die wackelt, wenn die Basis verweigert; Pickert hält nach einer Wahl, in der genau das geschah, dagegen, dass der Apparat um Stephen Miller davon kaum berührt wird.
 - **[[DenkerVita/Steve Bannon|Steve Bannon]]** — Pickert nennt Miller „früher mit Steve Bannon“ den strategischen Kopf; Bannons Vita belegt die Allianz seit 2013 und das Ziel, den Verwaltungsstaat abzubauen, das jetzt ohne Bannon im Amt weiterläuft.
+- **[[DenkerVita/Anja Krüger|Anja Krüger]]** — Im Jahresrückblick 2026 sagt Pickert, die westlichen Demokratien hätten gegen ihre Krise noch keinen Weg gefunden. Krüger fragt zurück, ob sie nicht können oder nicht wollen.
 
 ## Gedankenwelten-Notes
 
+- [[Zeitgeist/taz Bundestalk — 2026 in vier Thesen]]
 - [[Zeitgeist/taz Bundestalk — Wie viel Macht bleibt Trump nach den Midterms]]
 - [[Zeitgeist/Bundestalk — Iran USA und die Strasse von Hormus]]

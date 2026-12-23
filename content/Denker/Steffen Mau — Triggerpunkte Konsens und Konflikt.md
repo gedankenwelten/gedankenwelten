@@ -237,3 +237,8 @@ Anita Engels beobachtet beim Klima denselben Umschlag: Zustimmung im Allgemeinen
 ### → [[Denker/Norbert Elias — Lessons in Sociology#Als Tiere geboren|Norbert Elias — Vergeht die Zeit, oder vergehen wir?]]
 
 Heinz Bude bringt ihn im Gespräch ins Spiel, mit der Serviette, die gebügelt sein muss, ohne dass jemand sagen könnte, warum. Im Film von 1975 erklärt Elias, woher solche Regeln ihre Kraft haben: Sie laufen von selbst ab, und niemand weiß, wie sie hineingekommen sind.
+
+### → [[Zeitgeist/taz Bundestalk — 2026 in vier Thesen#Wie düster ist das Bild, und wie düster die Lage?|taz Bundestalk — 2026 in vier Thesen]]
+
+Bernd Pickert beginnt seine These zur Krise der Demokratie mit Mau. Stefan Reinecke hält dagegen, verdüstert habe sich vor allem das Bild der Gesellschaft von sich selbst.
+

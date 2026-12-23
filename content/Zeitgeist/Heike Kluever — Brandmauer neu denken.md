@@ -333,6 +333,10 @@ Der Journalist Justus Bender spielt durch, was Klüver zählt: eine Union, die a
 
 Göpel erzählt von derselben Umfrage auch im Gespräch mit Mai Thi Nguyen-Kim, neben dem Klimaschutz, als Beispiel dafür, wie leicht man die anderen falsch einschätzt.
 
+### → [[Zeitgeist/taz Bundestalk — 2026 in vier Thesen#Warum es keiner merkt|taz Bundestalk — 2026 in vier Thesen]]
+
+In der taz-Runde empfiehlt Stefan Reinecke, wenige sichtbare Orte zu reparieren und es jedem zu erzählen. Es ist, so unsere Lesart, das Mittel, das Klüver bei rechten Regierungsparteien vermutet, diesmal für die andere Seite.
+
 ---
 
 ## Weiterdenken

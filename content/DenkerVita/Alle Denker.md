@@ -588,6 +588,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Kai Ambos|Kai Ambos]]** — Völker- und Strafrechtler (Uni Göttingen), Richter am Kosovo-Sondertribunal in Den Haag; Standardwerke zum Völkerstrafrecht (*Treatise on International Criminal Law*); These: Nicht das Völkerrecht ist das Problem, sondern seine selektive Durchsetzung — westliche Doppelmoral (*Doppelmoral — Der Westen und die Ukraine*, 2022)
 
+**[[DenkerVita/Anja Krüger|Anja Krüger]]** — Parlamentskorrespondentin der taz für Wirtschafts- und Energiepolitik; fragt bei Energiegesetzen und Tankrabatten, wem sie helfen
+
 **[[DenkerVita/Uwe Krüger|Uwe Krüger]]** — Journalismusforscher (Uni Leipzig); untersucht, wie in freien Medien Gleichklang entsteht: Elitennähe, Indexing, Milieus der Redaktionen, Medienvertrauen in Sachsen; *Meinungsmacht* (2013), *Mainstream* (2016)
 
 **[[DenkerVita/Kai Michel|Kai Michel]]** — Historiker und Literaturwissenschaftler; mit Carel van Schaik die evolutionäre Bibel-Trilogie (*Tagebuch der Menschheit*, *Wahrheit über Eva*, *Mensch sein*); die drei Naturen des Menschen, Religion als Bewältigungs- und Normalisierungsmaschine, egalitärer Normalzustand des Homo sapiens
@@ -894,6 +896,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Ken Ono|Ken Ono]]** — Zahlentheoretiker (Ramanujan, Modulformen, Partitionen) & „Founding Mathematician" bei Axiom Math; menschliche Intelligenz und die gute Frage im KI-Zeitalter
 
+**[[DenkerVita/Sabine am Orde|Sabine am Orde]]** — Politikwissenschaftlerin, innenpolitische Korrespondentin der taz für CDU, Kanzleramt und AfD; warnt, dass den Platz einer zerfallenden CDU die AfD einnimmt
+
 **[[DenkerVita/Martin Oetting|Martin Oetting]]** — Marktforscher & politischer Essayist; Postwachstums-Ökonomie, ökonomische Sackgasse als Nährboden des Faschismus, Initiative System Delta
 
 **[[DenkerVita/Arnaud Orain|Arnaud Orain]]** — Wirtschaftshistoriker & Ökonom (EHESS Paris); der Kapitalismus pendelt zwischen liberalen Phasen und einem „Kapitalismus der Endlichkeit“ aus Monopolen, militarisierten Meeren und Landnahme — seit 2010 wieder letzterer
@@ -979,6 +983,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Tobias Rüther|Tobias Rüther]]** — Suchtmediziner, Leiter der Tabakambulanz am LMU Klinikum München; Sucht als Krankheit nicht Willensschwäche, „das Problem dahinter", Motivation statt Abschreckung, Warnung vor designten Vape-Einsteigerprodukten
 
 **[[DenkerVita/Rebecca Boehme|Rebecca Böhme]]** — Neurowissenschaftlerin, Assistenzprofessorin Universität Linköping; Gehirn als bayesianische Vorhersagemaschine, Sprache als neuronaler Schalter, Freiheit trainierbar
+
+**[[DenkerVita/Stefan Reinecke|Stefan Reinecke]]** — Journalist im Parlamentsbüro der taz für SPD und Linkspartei, Biograf von Otto Schily und Hans-Christian Ströbele; traut Linken Siege zu, wenn Zukunftsbild und Umsetzbarkeit zusammenkommen
 
 **[[DenkerVita/Julian Reichelt|Julian Reichelt]]** — Journalist an der Spitze von NIUS, bis 2021 bei BILD, früher Kriegsreporter; verortet sich selbst „klar rechts“ und nennt Macht- und Regierungskritik den Markenkern seines Portals
 
