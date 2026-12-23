@@ -437,6 +437,10 @@ Pieper vermutet, dass die Liebe das Auge öffnet. Murdochs Schwiegermutter geht 
 
 Die Gesänge der Fischerfrauen und Assisi, zwei Stationen auf Weils Weg, haben bei der Musikwissenschaftlerin Silke Leopold ein Gegenstück: Franziskus feiert 1223 Weihnachten in einer Höhle, für Leute, die selbst kaum zu essen hatten. Die Verbindung ist unsere.
 
+### → [[Zeitgeist/Kimberley Brownlee — Gibt es ein Recht auf Verbundenheit#Lässt sich Nähe einfordern?|Kimberley Brownlee — Gibt es ein Recht auf Verbundenheit?]]
+
+Bleischs Satz von der Stunde, die man verlangen kann, und dem Zuhören, das man nicht verlangen kann, hilft dort bei der Frage, was an einem Recht auf Verbundenheit einklagbar wäre.
+
 ---
 
 ## Weiterdenken

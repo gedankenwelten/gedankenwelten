@@ -2129,3 +2129,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Justus Bender
 **Status:** ✓ Vollanalyse — [[DenkerVita/Justus Bender]]
+
+## Kimberley Brownlee
+**Status:** ✓ Vollanalyse — [[DenkerVita/Kimberley Brownlee]]

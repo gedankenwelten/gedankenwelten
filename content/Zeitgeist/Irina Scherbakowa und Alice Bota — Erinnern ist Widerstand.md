@@ -508,6 +508,10 @@ Das Gegenbild zum Geschichtswettbewerb, in einem deutschen Roman: Der junge Tobi
 
 Die Gegenprobe zum Dokumentieren: Im Fall Domaschk schrieb der Apparat selbst alles auf, und gerade seine Protokolle erwiesen sich als widersprüchlich und zurückdatiert. Renate Ellmenreich schließt nach sechs Jahren in den Akten, der Tod sei „dokumentarisch offensichtlich nicht aufzuklären“.
 
+### → [[Zeitgeist/Kimberley Brownlee — Gibt es ein Recht auf Verbundenheit#Die tausendundeinte Person|Kimberley Brownlee — Gibt es ein Recht auf Verbundenheit?]]
+
+Menschen in Einzelhaft brächen langsam zusammen, sagt die Philosophin Kimberley Brownlee, und der Staat dürfe niemanden dort hineinstecken. Kalesnikavas Gewissheit, nicht vergessen zu sein, zeigt für uns, was ihr Recht auf Zugehörigkeit schützen will.
+
 ---
 
 ## Weiterdenken

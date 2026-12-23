@@ -89,6 +89,7 @@ Hier beginnt der Streit, und er ist ernst zu nehmen. Der offene Brief Berliner L
 - [[DenkerVita/Tilo Wesche]] — Mitherausgeber von *Transformations of Democracy* (2015) und ebenfalls aus der Adorno-Linie. Wesche liest den Hambacher Forst umgekehrt: Die Aktivistinnen hätten „stellvertretend die Eigentumsrechte der Natur schützen wollen“, RWE habe Eigentumsrechte verletzt. Celikates nennt solchen Protest „illegal, aber legitim“; Wesche bestreitet schon das „illegal“, im Rahmen seines Vorschlags.
 - [[DenkerVita/Theodor W. Adorno]] — Celikates zitiert Adornos *Aufarbeitung der Vergangenheit* und stellt sich zugleich gegen die spätere Abwendung der Frankfurter Schule von der Praxis. Adorno ließ 1969 das besetzte Institut räumen; Celikates hat Uni-Besetzungen in Frankfurt begleitet.
 - [[DenkerVita/Susan Neiman|Susan Neiman]] — teilt seinen Befund vom staatlichen Anti-Antisemitismus und begründet ihn als Jüdin und israelische Staatsbürgerin
+- [[DenkerVita/Kimberley Brownlee|Kimberley Brownlee]] — Sie verteidigt den zivilen Ungehorsam vom Gewissen her und setzte 2012 auf Überzeugen. Celikates versteht ihn als Praxis von Bewegungen und lässt mehr Konfrontation zu.
 
 ## Gedankenwelten-Notes
 

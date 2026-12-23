@@ -332,6 +332,10 @@ Arendts Vergleich als Werkzeug: Die Historikerin hält ihn für selbstverständl
 ### → [[Denker/Xiang Biao — Das Nahe ist verschwunden#Niemanden zu sehen: Arendt am Fenster|Xiang Biao — Das Nahe ist verschwunden]]
 Der Anthropologe Xiang Biao liest Arendts Einsamkeit vom Aufzug her, in dem Nachbarn schweigend aufs Telefon schauen: Wer niemanden mehr vermisst, dem verdunstet mit der Welt auch das Selbst, und am Ende drohe der *common sense* verloren zu gehen, den Geulen hier vom bloßen Einverständnis unterscheidet.
 
+### → [[Zeitgeist/Kimberley Brownlee — Gibt es ein Recht auf Verbundenheit#Wenn der Hunger groß ist|Kimberley Brownlee — Gibt es ein Recht auf Verbundenheit?]]
+
+In der Sternstunde wird die Philosophin Kimberley Brownlee gefragt, ob Arendts Verlassenheit auf heute passt. Sie spricht von einem Zusammenhang zwischen chronischer Einsamkeit und Radikalisierung; dass eins das andere verursacht, sagt sie nicht.
+
 ---
 
 ## Weiterdenken

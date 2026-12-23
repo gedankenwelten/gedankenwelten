@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*441 Notes — automatisch generiert · nach Thema sortiert*
+*442 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -163,6 +163,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Justus Bender — Deutschland 2033|Justus Bender — Deutschland 2033]] — Ein Journalist rechnet vor, wie die AfD Deutschland regieren könnte. Das meiste daran geschieht so leise, dass man nebenbei picknicken kann.
 - [[Zeitgeist/Katharina Nocun — Wie KI-Content das politische Vorfeld der extremen Rechten praegt|Katharina Nocun — Wie KI-Content das politische Vorfeld der extremen Rechten prägt]] — Eine Soldatin mit Millionenpublikum, die es nie gab: Katharina Nocun zeigt, wie KI-erfundene Menschen rechten Botschaften ein Gesicht geben, bis hin zur gefälschten Straßenumfrage.
 - [[Zeitgeist/Kevin Kuehnert — Lobbyist fuer die Zivilgesellschaft|Kevin Kühnert — Lobbyist für die Zivilgesellschaft]] — Ein Politiker verlässt freiwillig die Macht — und benennt von außen, was er von innen nur andeuten durfte: Geld ist Macht, und die soziale Frage wurde ins Kulturelle verschoben.
+- [[Zeitgeist/Kimberley Brownlee — Gibt es ein Recht auf Verbundenheit|Kimberley Brownlee — Gibt es ein Recht auf Verbundenheit?]] — Niemand kann verlangen, dass jemand sein Freund wird. Aber darf man verlangen, dass es den anderen nicht gleichgültig ist, ob man dazugehört? Die Philosophin Kimberley Brownlee sagt ja.
 - [[Zeitgeist/Klarsprech — Peter Thiel und ObjectionAI|Klarsprech — Peter Thiel und ObjectionAI]] — Peter Thiel finanzierte die Klage, die Gawker ruinierte. Sein Startup ObjectionAI verspricht das per KI schneller und billiger. Klarsprech zeichnet den Weg von PayPal über Palantir dorthin nach.
 - [[Zeitgeist/Doerre - Klassen Kapitalismus und Demokratie|Klaus Dörre — Klassen, Kapitalismus & Demokratie]] — Der Klimawandel trifft alle, aber nicht gleich. Klaus Dörre verbindet Klasse und Klima, erklärt den Rechtsruck mit dem Stolz der Übersehenen und fordert Demokratie auch in der Wirtschaft.
 - [[Zeitgeist/Konstantin Flemig — Was Moskau verschweigt: Nazis und Sowjets verbündet|Konstantin Flemig — Was Moskau verschweigt: Nazis und Sowjets verbündet]] — Am 9. Mai feiert Moskau den Sieg und verschweigt die Jahre davor. Konstantin Flemig erzählt von Rapallo bis Katyn, wie Hitler und Stalin zusammenarbeiteten und Polen gemeinsam zerschlugen.

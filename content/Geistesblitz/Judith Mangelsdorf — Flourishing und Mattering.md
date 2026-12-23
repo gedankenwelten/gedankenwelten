@@ -395,6 +395,10 @@ Mattering von der anderen Seite: Der Anthropologe Xiang Biao beschreibt Arbeiter
 
 Für alte Menschen gebe es keine bessere Therapie, als sich nützlich zu fühlen, sagt ein Sozialarbeiter in Spanien. Mit Mangelsdorf gelesen, fragt man nach denen, die nichts mehr beitragen können.
 
+### → [[Zeitgeist/Kimberley Brownlee — Gibt es ein Recht auf Verbundenheit#Das Bedürfnis, gebraucht zu werden|Kimberley Brownlee — Gibt es ein Recht auf Verbundenheit?]]
+
+Ist Bedeutsamkeit ein Anspruch oder eine Gabe? Die Philosophin Kimberley Brownlee nennt es ein Recht, dass es die Menschen um mich kümmert, ob ich dazugehöre, und sieht zuerst den Staat in der Pflicht.
+
 ---
 
 ## Weiterdenken

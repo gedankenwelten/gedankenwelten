@@ -329,6 +329,10 @@ Aus Japan kommt ein verwandter Gedanke, Deguchis Selbst als Wir, samt der Erfahr
 
 Ein europäischer Verwandter mit blindem Fleck, so unsere Einordnung. Der Soziologe Norbert Elias hielt den in sich geschlossenen Einzelnen für einen Denkfehler. Als er 1975 vor westafrikanischen Masken stand, die er liebte, sah er in ihnen trotzdem eine frühe Stufe der Entwicklung, also die Ablage als Vorgeschichte, gegen die Graneß sich wendet.
 
+### → [[Zeitgeist/Kimberley Brownlee — Gibt es ein Recht auf Verbundenheit#Die tausendundeinte Person|Kimberley Brownlee — Gibt es ein Recht auf Verbundenheit?]]
+
+Die Philosophin Kimberley Brownlee stützt sich auf den Gedanken „Ich bin, weil wir sind“, wenn sie beschreibt, was Einzelhaft und Übersehenwerden einem Menschen nehmen, und spricht von einem Recht auf Zugehörigkeit.
+
 ---
 
 ## Weiterdenken

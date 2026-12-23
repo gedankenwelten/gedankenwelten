@@ -283,6 +283,10 @@ Boshammer gibt der Zuhörerin begrifflich recht — verzeihen kann nur das Opfer
 
 Ein Gegenbild zu Schlaffers Satz, Haft läutere nicht: Ein Mann, heute Wirt an der Reeperbahn, sagt seinem früheren Jugendrichter, ohne das Gefängnis wäre ihm der Ernst der Lage nie bewusst geworden, und wünscht sich im Nachhinein eine härtere erste Strafe. Die Reportage lässt offen, ob da die Erfahrung spricht oder einer, bei dem es gut ging.
 
+### → [[Zeitgeist/Kimberley Brownlee — Gibt es ein Recht auf Verbundenheit#Wenn der Hunger groß ist|Kimberley Brownlee — Gibt es ein Recht auf Verbundenheit?]]
+
+Für den Einzelnen sei eine schlechte Gemeinschaft immer noch besser als nichts, sagt die Philosophin Kimberley Brownlee, er werde danach greifen. Das passt zu Schlaffers Angst, ohne die Szene gar nichts mehr zu sein (unsere Verbindung).
+
 ---
 
 ## Weiterdenken

@@ -133,6 +133,7 @@ Mangelsdorf ist keine parteipolitisch positionierte Stimme; ihre Einordnung lieg
 - [[DenkerVita/Stephan Marks]] — Mangelsdorfs Anti-Mattering ist Marks' Anerkennungsscham, die früheste seiner vier Formen. Er liefert die Stufe, die bei ihr fehlt: wie aus dem Nichtgesehenwerden eine Scham wird, die sich politisch einsammeln lässt, so wie es [[DenkerVita/Arlie Russell Hochschild|Arlie Hochschild]] in Pikeville beobachtet hat („They're desperately looking to be seen").
 - [[DenkerVita/Christoph Butterwegge]] — Mangelsdorf endet bei *no wellness without fairness* und beim Ehrenamt, Butterwegge beginnt dort und rechnet weiter, mit Armutszahlen und Umverteilung als politischer Frage. Zusammen ergibt sich eine Kette, in der schon die Verteilung des Gesehenwerdens ein politisches Produkt ist.
 - [[DenkerVita/Anton Jaeger]] — Jägers Hyperpolitik, Politisierung so hoch und Organisation so schwach wie nie, ist ihr härtester Satz auf Gesellschaftsgröße: gefragt werden, ohne dass die Antwort einen Unterschied macht. Zugleich ein Einwand gegen ihre Lösung, denn wo die Institutionen fehlen, in die Wut einrasten konnte, ist der Rat zum Schwimmverein zu klein.
+- [[DenkerVita/Kimberley Brownlee|Kimberley Brownlee]] — Was Mangelsdorf als Grundbedürfnis beschreibt, begründet die Philosophin als Recht; das Bedürfnis, gebraucht zu werden, steht bei ihr im Mittelpunkt.
 
 ---
 

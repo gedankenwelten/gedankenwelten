@@ -177,6 +177,10 @@ Ging 1933 wie sie nach Paris und wurde im selben Frühjahr 1940 interniert, in E
 ### → [[DenkerVita/Russell Vought|Russell Vought]]
 Voughts Gegenmittel gegen die Herrschaft des Büros ist der gewählte Präsident, der über alle Behörden verfügt. Neben Arendts Gedanken von der geteilten Macht gelegt, tauscht er eine Sorge gegen die andere, so unsere Lesart.
 
+### → [[DenkerVita/Kimberley Brownlee|Kimberley Brownlee]]
+
+Arendts „Recht, Rechte zu haben“ meint die politische Gemeinschaft, Brownlees Recht den menschlichen Kontakt im Alltag (der Vergleich ist unserer). In der Sternstunde greift sie Arendts Unterschied zwischen Alleinsein und Verlassenheit auf.
+
 ---
 
 ## Gedankenwelten-Notes

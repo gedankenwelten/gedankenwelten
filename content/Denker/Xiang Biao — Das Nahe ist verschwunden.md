@@ -338,7 +338,7 @@ Und das Kollektiv hat eine Kehrseite, die Xiang nicht erwähnt. In deutschen St�
 - [[Zeitgeist/Anton Jaeger — Lohnt sich politisches Engagement noch#Social Media: Die Kosten des Ausdrucks fallen — und mit ihnen die Bindung|Anton Jäger — Lohnt sich politisches Engagement noch?]] — Jägers Hyperpolitik, Politisierung ohne Organisation mit einem Kollektiv, das „ein oder zwei Wochen“ dauert, ist das politische Gegenbild zu Xiangs Freiheit, die ein konkretes Kollektiv braucht, und die Stimmung, die nach Xiang mit den Nachrichten aus der fernen Welt hochschwingt und abstürzt, ist dort zur Form der Politik geworden (unsere Verbindung).
 - [[Denker/Ai Weiwei — Freiheit heisst Kampf|Ai Weiwei — Freiheit heißt Kampf]] — Eine zweite chinesische Stimme im Ausland mit der Gegenthese: Für Ai Weiwei, einen Menschen ohne Ort, ist Freiheit Kampf und an die eigenen inneren Bedingungen gebunden; nach Xiang braucht sie ein konkretes Kollektiv (unsere Gegenüberstellung).
 - [[Kultur/ARTE Fernweh — Der alte Arzt und sein Pferd|ARTE Fernweh — Der alte Arzt und sein Pferd]] — Ein Dorf, aus dem die Nachbarn wirklich weggezogen sind: Ein Arzt bleibt allein und ist über tausend Quadratkilometer für alle da, nur für den nächsten Menschen im Tal nicht (unsere Gegenüberstellung).
-
+- [[Zeitgeist/Kimberley Brownlee — Gibt es ein Recht auf Verbundenheit#Das Bedürfnis, gebraucht zu werden|Kimberley Brownlee — Gibt es ein Recht auf Verbundenheit?]] — „Niemand braucht mich“, berichten chronisch einsame Menschen auch bei der Philosophin Kimberley Brownlee. Xiang fragt, woher das Gefühl kommt, sie fragt, was wir einander darum schulden.
 
 ---
 

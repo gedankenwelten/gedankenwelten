@@ -333,6 +333,10 @@ Die Schlange vor der Tafel ist ein Fall für Prainsacks drittes Prinzip, Demüti
 
 Prainsacks drittes Prinzip, Demütigung vermeiden, beim Mittagessen: In der Frankfurter Ada-Kantine fragt niemand nach der Bedürftigkeit, und serviert wird am Platz.
 
+### → [[Zeitgeist/Kimberley Brownlee — Gibt es ein Recht auf Verbundenheit#Ein Recht, aber worauf?|Kimberley Brownlee — Gibt es ein Recht auf Verbundenheit?]]
+
+Solidarität lasse sich nicht einfordern, sagt Prainsack. Die Philosophin Kimberley Brownlee hält ein Stück Zugehörigkeit für einforderbar: Niemand müsse mein Freund sein, aber ob ich dazugehöre, dürfe den anderen nicht gleichgültig sein (die Gegenüberstellung ist unsere).
+
 ---
 
 ## Weiterdenken

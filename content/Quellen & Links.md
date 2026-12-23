@@ -6,6 +6,18 @@ tags:
   - links
 ---
 
+## Kimberley Brownlee — Gibt es ein Recht auf Verbundenheit?
+
+| | |
+|---|---|
+| **Gespräch** | [Einsamkeit – Gibt es ein Recht auf Verbundenheit?](https://www.youtube.com/watch?v=eyLIP8zQKGQ) (Sternstunde Philosophie, SRF, 20.12.2026, 60 Min.) · [englische Originalfassung](https://www.youtube.com/watch?v=lBJV5h0kuC0) |
+| **Buch** | Kimberley Brownlee: [*Being Sure of Each Other*](https://www.genialokal.de/Suche/?q=9780198714064) (Oxford University Press 2020) |
+| **Einwände** | [Valentini 2016](https://doi.org/10.1093/arisup/akw004) · [Tomalty 2021](https://doi.org/10.1086/715281) |
+| **Forschung** | [Wolfowicz u. a. 2021](https://doi.org/10.1002/cl2.1174) · [Bertlich u. a. 2025](https://doi.org/10.1111/bjso.12865) · [Bierwiaczonek u. a. 2024](https://doi.org/10.1038/s41467-024-47113-x) · [Peterson u. a. 2025](https://doi.org/10.1016/j.socscimed.2025.117676) · [Liang u. a. 2024](https://doi.org/10.1038/s41562-024-01970-0) |
+| **Recht** | [BVerfG 2010](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2010/02/ls20100209_1bvl000109.html) · [EGMR, Calvi und C.G. gegen Italien](https://hudoc.echr.coe.int/eng?i=002-14147) · [Nelson-Mandela-Regeln](https://www.unodc.org/documents/justice-and-prison-reform/Nelson_Mandela_Rules-E-ebook.pdf) |
+| **Notiz** | [[Zeitgeist/Kimberley Brownlee — Gibt es ein Recht auf Verbundenheit]] · [[DenkerVita/Kimberley Brownlee]] |
+| **Transkripte** | `Gedankenwelten/Transkripte/Brownlee_Verbundenheit_EN_Transkript.txt` · `Gedankenwelten/Transkripte/Brownlee_Verbundenheit_DE_Transkript.txt` |
+
 ## Justus Bender — Deutschland 2033
 
 | | |

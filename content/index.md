@@ -28,6 +28,10 @@ Die Gedankenwelten (luc)
 >
 > Ein Journalist rechnet vor, wie die AfD Deutschland regieren könnte. Das meiste daran geschieht so leise, dass man nebenbei picknicken kann.
 
+> **23.12.** — [[Zeitgeist/Kimberley Brownlee — Gibt es ein Recht auf Verbundenheit|Kimberley Brownlee — Gibt es ein Recht auf Verbundenheit?]]
+>
+> Niemand kann verlangen, dass jemand sein Freund wird. Aber darf man verlangen, dass es den anderen nicht gleichgültig ist, ob man dazugehört? Die Philosophin Kimberley Brownlee sagt ja.
+
 > **23.12.** — [[Zeitgeist/Project 2025 — Was davon umgesetzt ist|Project 2025 — Was davon umgesetzt ist]]
 >
 > Eine Gegnerin und die Verfasser zählen getrennt nach, was aus dem Plan geworden ist. Einmal trafen sie sich bei 55 Prozent. Was die Zahl misst und warum sie kaum noch steigt.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Wer heute eine Anzeige kauft, kauft Menschen und keinen Ort mehr. Ein ARTE-Film folgt dem Geld und findet am anderen Ende Lügner, Datenhändler und Betrüger.
 
-> **22.12.** — [[Zeitgeist/Yonatan Zeigen — A Place For Us All|Yonatan Zeigen — A Place For Us All]]
->
-> Die Hamas ermordete am 7. Oktober seine Mutter. Yonatan Zeigen will danach mit einer jüdisch-arabischen Partei in die Knesset und sagt vorher, wann sie aufgeben würde. So kommt es.
-
-> → *23 weitere in* [[Zeitgeist]]
+> → *24 weitere in* [[Zeitgeist]]
 
 ### Geistesblitz
 
@@ -108,13 +108,13 @@ Die Gedankenwelten (luc)
 >
 > Lenkt jemand die öffentliche Meinung, oder lenkt die Routine? Sechs offene Fragen zu Redaktionen, Besitzern, Plattformen, Staaten und Unterhaltung, und dazu, wann Misstrauen gegen Medien wach hält und wann es blind macht.
 
+> **23.12.** — [[Panorama/Was ist Grosszuegigkeit|Was ist Großzügigkeit?]]
+>
+> Beginnt Großzügigkeit, wo der Anspruch endet, und wer kann sie sich leisten? Vier offene Fragen nach der Lüneburger Utopie-Konferenz 2026, und die Stimmen, die sich an ihnen reiben.
+
 > **23.12.** — [[Panorama/Warum waehlen Menschen Autoritaere|Warum wählen Menschen Autoritäre?]]
 >
 > Aus Not oder aus Überzeugung, aus Kränkung oder aus Kalkül? Sechs offene Fragen dazu, warum Menschen autoritär wählen, von Weimar bis Schwerin, und die Stimmen, die sich an ihnen reiben.
-
-> **23.12.** — [[Panorama/NoAfD|NoAfD]]
->
-> Was will die AfD, wenn sie vor vielen leise spricht? Fünf offene Fragen, gemessen an Wortlaut, Programm und Praxis, mit dem Mann, der seit Dezember 2026 in Sachsen-Anhalt ihr erster Ministerpräsident ist.
 
 > → *22 weitere in* [[Panorama]]
 

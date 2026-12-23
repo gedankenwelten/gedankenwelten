@@ -122,6 +122,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Helene Braun|Helene Braun]]** — Jüdische Theologin, angehende liberale Rabbinerin aus Hannover, Mitgründerin von Keshet Deutschland, seit 2026 Theologische Referentin am House of One
 
+**[[DenkerVita/Kimberley Brownlee|Kimberley Brownlee]]** — Philosophie (Ethik, politische Philosophie), University of British Columbia; begründet ein Menschenrecht gegen soziale Entbehrung und verteidigt den zivilen Ungehorsam
+
 **[[DenkerVita/Frauke Brosius-Gersdorf|Frauke Brosius-Gersdorf]]** — Verfassungs- und Sozialrecht, Potsdamer Staatsrechtlerin, deren Wahl ans Bundesverfassungsgericht 2025 scheiterte; schreibt über Menschenwürde, Parteienprivileg und Generationengerechtigkeit.
 
 **[[DenkerVita/Herbert Brücker|Herbert Brücker]]** — Migrations- und Arbeitsmarktökonom, leitet seit 2005 den Migrationsbereich am IAB, seit 2018 Professor an der HU Berlin; Integration Geflüchteter in Arbeit, Anerkennung von Abschlüssen, Zweifel an Pull-Effekten

@@ -2,7 +2,7 @@
 title: "Was ist Großzügigkeit?"
 date: 2026-10-08
 erstellt: 2026-10-08
-aktualisiert: 2026-12-22
+aktualisiert: 2026-12-23
 description: "Beginnt Großzügigkeit, wo der Anspruch endet, und wer kann sie sich leisten? Vier offene Fragen nach der Lüneburger Utopie-Konferenz 2026, und die Stimmen, die sich an ihnen reiben."
 panorama-art: wachsend
 raetsel: "Den Rand des Feldes mähte keiner. Verschenkt hat ihn auch keiner."
@@ -47,6 +47,8 @@ Die dunkle Seite, die Bleisch mit Marcel Mauss benennt, ist gut untersucht. Maus
 
 Zur eigentlichen Frage, ob Menschen dieselbe Leistung anders erleben, je nachdem, ob sie als Recht oder als Gabe kommt, gibt es nur dünne Forschung. Dass die Tafel beschämt, ist gut belegt ([Middleton u. a. 2018](https://doi.org/10.1016/j.appet.2017.10.029), Scoping-Review über 20 qualitative Studien). Aber auch das Recht ist nicht frei davon: In einer repräsentativen britischen Befragung empfand ein Drittel der Bezieher Stigma bei einer Leistung, die ihnen zustand ([Baumberg 2016](https://doi.org/10.1017/s0047279415000525), Befragung). Am nächsten an die Frage kommt ein Versuch in Montpellier, wo rund 370 Haushalte 2023 und 2024 monatlich 100 Einheiten einer eigenen Lebensmittelwährung bekamen und dafür einen selbst gewählten Beitrag zahlten. Wer im Bürgerkomitee die Regeln mitbestimmte, erlebte das als Recht, andere erlebten dieselben 100 Einheiten als Hilfe, manche mit Scham ([Scherer u. a. 2025](https://www.chaireunesco-adm.com/IMG/pdf/_caisse_alimentaire_commune__synthese_rapport_recherche_action__mai_2025.pdf), Aktionsforschung ohne Vergleichsgruppe). Den Unterschied machten das Mitreden und das Zurückgeben, nicht das Wort Recht allein. Einen weiteren, indirekten Hinweis gibt die Sozialstaatsforschung in der nächsten Frage: Wer seine Not beweisen muss, vertraut danach weniger.
 
+Wo die Linie bei der Nähe verläuft, zeigt das Recht. Das Bundesverfassungsgericht zählt die Möglichkeit, Beziehungen zu pflegen, zum Existenzminimum ([BVerfG 2010](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2010/02/ls20100209_1bvl000109.html), Randnummer 135), und Italien wurde verurteilt, weil ein alter Mann im Pflegeheim drei Jahre lang von der Außenwelt abgeschnitten war ([EGMR 2023](https://hudoc.echr.coe.int/eng?i=002-14147)). Geschuldet ist demnach, dass einer besucht werden darf. Dass jemand kommt, ist es nirgends, soweit wir sehen. Ausführlich in der [[Zeitgeist/Kimberley Brownlee — Gibt es ein Recht auf Verbundenheit#Lässt sich Nähe einfordern?|Brownlee-Nachbesprechung]].
+
 **Die Stimmen**
 
 - **[[Goepel, Bleisch, El-Mafaalani, Schmitt — Verhaerten ueberall, und nun#Wo die Gerechtigkeit aufhört|Barbara Bleisch]]:** Großzügigkeit keimt dort, wo wir aufhören, in der Gerechtigkeitskategorie zu denken; wer eine Schuld begleicht, etwa beim Schuldenerlass, kann sich nicht als Wohltäter feiern lassen.
@@ -54,6 +56,7 @@ Zur eigentlichen Frage, ob Menschen dieselbe Leistung anders erleben, je nachdem
 - **[[Goepel, Bleisch, El-Mafaalani, Schmitt — Verhaerten ueberall, und nun#Scham, Recht und das Nötigste|Aladin El-Mafaalani]]:** Er misst am Nötigen statt am Geschuldeten; das Nötigste ist weder großzügig noch knauserig, und wo Rechte ausgehandelt werden, muss man entscheiden, wem gegenüber man großzügig sein will.
 - **[[Goepel, Bleisch, El-Mafaalani, Schmitt — Verhaerten ueberall, und nun#Das Krankenhaus und der Superman|Wolfgang M. Schmitt]]:** Großzügig wäre die Haltung, die aufhört zu fragen, warum der Kollege mit Behinderung mehr bekommt: Ungleichheit, ertragen im Dienst der Gleichheit.
 - **[[Simone Weil — Aufmerksamkeit, die seltenste Grosszuegigkeit#Der Satz und sein Brief: Aufmerksamkeit lässt sich nicht verlangen|Simone Weil]]** (bei Mae Bengert und Barbara Bleisch): Eine Stunde Zeit kann man verlangen, das Zuhören nicht; großzügig ist, was sich nicht einklagen lässt.
+- **[[Zeitgeist/Kimberley Brownlee — Gibt es ein Recht auf Verbundenheit#Ein Recht, aber worauf?|Kimberley Brownlee]]:** Niemand hat ein Recht darauf, dass ein bestimmter Mensch sein Freund wird; aber jeder darf verlangen, dass es die Menschen um ihn kümmert, ob er dazugehört.
 - **[[Dietmar Dath und Wolfgang M. Schmitt — Verschwendung als Moeglichkeit#Schlacht unterwegs|Dietmar Dath]]:** Wer nur zu denen großzügig ist, die ihm etwas gegeben haben, ist es nicht; und weil niemand die Kette überblickt, wer wofür gearbeitet hat und gestorben ist, schulden wir jedem Grundvertrauen.
 - **[[Carsten Brosda — Naechste Demokratie#Concordia mit dem Hobel|Carsten Brosda]]:** Gerechtigkeit rechnet, die Großzügigkeit der Besitzenden ist Caritas; dazwischen steht die Solidarität, die schlicht sagt, dass manche Dinge sich gehören.
 - **[[Zeitgeist/ARTE — Die Almosenfalle#Recht oder Almosen|Timo Sedelmeier]]** (in der ARTE-Doku *Die Almosenfalle*): Auf Bürgergeld habe man ein Anrecht ohne Ansehen der Person, „dieses Recht gibt es bei Tafeln nicht. Tafeln sind Almosen“; er hat sich selbst in die Schlange gestellt.
@@ -235,6 +238,7 @@ Zu viel kann es auch für die Gruppe werden: Wo Kooperierende Trittbrettfahrer n
 | 22.12.2026 | [[Kultur/ARTE Fernweh — Der alte Arzt und sein Pferd#Nachbesprechung|ARTE Fernweh — Der alte Arzt und sein Pferd]] | Wann wird Großzügigkeit zu viel: der Fremde oder die eigene Frau, Sartres Schüler, Camus’ Arzt, Levinas’ Dritter, Urteil über Helfer (McManus 2020) |
 | 23.12.2026 | [[Kultur/hr — Solidarisch kochen in der Ada-Kantine#Warum niemand etwas beweisen muss|hr — Solidarisch kochen in der Ada-Kantine]] | Beginnt Großzügigkeit, wo der Anspruch endet: Wer sein Recht nicht einfordert (Buslei u. a. 2019, Friedrichsen u. a. 2018), und ein Tisch, an dem niemand etwas nachweisen muss |
 | 23.12.2026 | [[Kultur/ARTE Re — Ein Dorf laesst seine Alten nicht im Stich#Was der Film nicht erzählt|ARTE Re — Ein Dorf lässt seine Alten nicht im Stich]] | Kann eine Gesellschaft großzügig sein: ein Dorf versorgt seine Alten, und ein Teil davon hing an einem Zuschuss, den die neue Regionalregierung nicht mehr in den Haushalt schrieb |
+| 23.12.2026 | [[Zeitgeist/Kimberley Brownlee — Gibt es ein Recht auf Verbundenheit#Lässt sich Nähe einfordern?\|Kimberley Brownlee — Gibt es ein Recht auf Verbundenheit?]] | Beginnt Großzügigkeit, wo der Anspruch endet: Was das Recht an Nähe schon schützt (BVerfG 2010, EGMR Calvi 2023, Mandela-Regeln) und was es nicht verlangen kann · Brownlee als Stimme |
 
 ---
 

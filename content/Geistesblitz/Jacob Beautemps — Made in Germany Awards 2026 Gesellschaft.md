@@ -325,6 +325,10 @@ Was die Jury bei halloHelga fürchtet, hat der Anthropologe Xiang Biao in ein Bi
 
 In einem spanischen Dorf geht der Sozialarbeiter selbst los, wenn die alte Frau nicht auftaucht. Dort kennt allerdings auch jeder jeden.
 
+### → [[Zeitgeist/Kimberley Brownlee — Gibt es ein Recht auf Verbundenheit#Die gemietete Familie|Kimberley Brownlee — Gibt es ein Recht auf Verbundenheit?]]
+
+Die Philosophin Kimberley Brownlee traut einem Chatbot vielleicht etwas zu, das Freundschaften der Lust oder des Nutzens ähnelt. Für die dritte Art, in der zwei einander um ihrer selbst willen schätzen, fehle der Zweite.
+
 ---
 
 ## Weiterdenken
