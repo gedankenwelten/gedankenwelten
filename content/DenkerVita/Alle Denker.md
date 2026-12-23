@@ -1186,7 +1186,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Carel van Schaik|Carel van Schaik]]** — Evolutionsbiologe, Primatologe & Anthropologe (em. Univ. Zürich); die „drei Naturen des Menschen", die Bibel als Tagebuch der Menschheit und der „Ausnahmezustand“, in dem wir seit der Sesshaftwerdung leben
 
-**[[DenkerVita/Yanis Varoufakis|Yanis Varoufakis]]** — Ökonom, Politiker, ehem. griechischer Finanzminister; Technofeudalism — Kapitalismus ist tot, Cloud Capital ersetzt Märkte, Big Tech verwandelt Profit in feudale Rente
+**[[DenkerVita/Yanis Varoufakis|Yanis Varoufakis]]** — Ökonom, 2015 griechischer Finanzminister, Sekretär der Linkspartei MeRA25; seine These: Plattformen machen aus Profit eine Art Tribut, den Technofeudalismus
 
 **[[DenkerVita/Vandana Shiva|Vandana Shiva]]** — Physikerin, Ökofeministin & Umweltaktivistin (Navdanya, Alt-Nobelpreis 1993); Earth Democracy, production boundary, Biopiraterie, Saatgut als Gemeingut — das Lebendige gegen das mechanistische „kapitalistische Patriarchat"; zugleich wissenschaftlich umstritten (Bt-Baumwolle/Suizide)
 

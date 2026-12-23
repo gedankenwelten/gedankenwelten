@@ -2832,7 +2832,9 @@ tags:
 | | |
 |---|---|
 | **Vortrag / Video** | [Yanis Varoufakis welcomes us to the age of Technofeudalism \| FULL INTERVIEW](https://www.youtube.com/watch?v=X3FdIyNMaFY) |
-| **Notiz** | [[Zeitgeist/Yanis Varoufakis — Technofeudalism]] |
+| **Buch** | Yanis Varoufakis: *Technofeudalismus. Was den Kapitalismus tötete* (Kunstmann 2024) → [genialokal](https://www.genialokal.de/Suche/?q=9783956146046) · [Auszug bei Noema](https://www.noemamag.com/overthrowing-our-tech-overlords/) |
+| **Debatte** | [Varoufakis antwortet seinen Kritikern](https://diem25.org/the-marxist-case-for-the-technofeudal-hypothesis/) (2026) · [Morozov in Le Monde diplomatique](https://monde-diplomatique.de/artikel/!6092121) (2025) · [Stan 2025](https://nsereview.org/index.php/NSER/article/download/151/79) |
+| **Notiz** | [[Zeitgeist/Yanis Varoufakis — Technofeudalism]] · [[DenkerVita/Yanis Varoufakis]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Varoufakis_Technofeudalism_Transkript.txt` |
 
 ## Ivan Krastev — Wie zukunftsfähig ist Europa?

@@ -22,6 +22,30 @@ Die Gedankenwelten (luc)
 
 *Alles fließt — auch eine Gedankenwelt. Hier sammelt sich, was zuletzt entstanden ist.*
 
+### Zeitgeist
+
+> **23.12.** — [[Zeitgeist/Yanis Varoufakis — Technofeudalism|Yanis Varoufakis — Technofeudalism]]
+>
+> Wer amazon.com betritt, verlässt den Markt, sagt Yanis Varoufakis. Profit werde zum Tribut, der Kapitalismus sei vorbei. Was an der These trägt und warum ihr gerade Linke widersprechen.
+
+> **22.12.** — [[Zeitgeist/Yonatan Zeigen — A Place For Us All|Yonatan Zeigen — A Place For Us All]]
+>
+> Die Hamas ermordete am 7. Oktober seine Mutter. Yonatan Zeigen will danach mit einer jüdisch-arabischen Partei in die Knesset und sagt vorher, wann sie aufgeben würde. So kommt es.
+
+> **22.12.** — [[Zeitgeist/Juergen Angelow — Wie Buendnisse in den Krieg kippen|Jürgen Angelow — Wie Bündnisse in den Krieg kippen]]
+>
+> Vor 1914 waren alle großen Bündnisse zur Verteidigung gedacht. Der Historiker Jürgen Angelow erzählt, wie daraus ein Krieg wurde, und verliert auf dem Weg zur Ukraine einen Teil seiner Vorsicht.
+
+> **22.12.** — [[Zeitgeist/Goetz Aly — Ist die AfD die neue NSDAP|Götz Aly — Ist die AfD die neue NSDAP?]]
+>
+> Ein Historiker rät davon ab, die AfD mit der NSDAP gleichzusetzen, und vergleicht dann doch, Stück für Stück. Am Ende richtet er die Frage an die Mitte.
+
+> **22.12.** — [[Zeitgeist/Torsten Heinrich — Was die Tagesschau verschweigt|Torsten Heinrich — Was dir die Tagesschau verschweigt]]
+>
+> Wer sagt, er sei neutral, führt andere schon hinters Licht, meint Torsten Heinrich. Er legt offen, wo er steht, und will trotzdem fair urteilen: über die Ukraine, über Gaza, über sich.
+
+> → *20 weitere in* [[Zeitgeist]]
+
 ### Kultur
 
 > **23.12.** — [[Kultur/ARTE Re — Junge Franzosen uebernehmen alte Hoefe|ARTE Re — Junge Franzosen übernehmen alte Höfe]]
@@ -69,30 +93,6 @@ Die Gedankenwelten (luc)
 > Wer glaubt, es reiche nicht für alle, greift zu. Am Bodensee einigten sich Fischer jedes Jahr neu, beim Ozon die ganze Welt. Offene Fragen dazu, wie man teilt, was nicht mehr wächst.
 
 > → *21 weitere in* [[Panorama]]
-
-### Zeitgeist
-
-> **22.12.** — [[Zeitgeist/Yonatan Zeigen — A Place For Us All|Yonatan Zeigen — A Place For Us All]]
->
-> Die Hamas ermordete am 7. Oktober seine Mutter. Yonatan Zeigen will danach mit einer jüdisch-arabischen Partei in die Knesset und sagt vorher, wann sie aufgeben würde. So kommt es.
-
-> **22.12.** — [[Zeitgeist/Juergen Angelow — Wie Buendnisse in den Krieg kippen|Jürgen Angelow — Wie Bündnisse in den Krieg kippen]]
->
-> Vor 1914 waren alle großen Bündnisse zur Verteidigung gedacht. Der Historiker Jürgen Angelow erzählt, wie daraus ein Krieg wurde, und verliert auf dem Weg zur Ukraine einen Teil seiner Vorsicht.
-
-> **22.12.** — [[Zeitgeist/Goetz Aly — Ist die AfD die neue NSDAP|Götz Aly — Ist die AfD die neue NSDAP?]]
->
-> Ein Historiker rät davon ab, die AfD mit der NSDAP gleichzusetzen, und vergleicht dann doch, Stück für Stück. Am Ende richtet er die Frage an die Mitte.
-
-> **22.12.** — [[Zeitgeist/Torsten Heinrich — Was die Tagesschau verschweigt|Torsten Heinrich — Was dir die Tagesschau verschweigt]]
->
-> Wer sagt, er sei neutral, führt andere schon hinters Licht, meint Torsten Heinrich. Er legt offen, wo er steht, und will trotzdem fair urteilen: über die Ukraine, über Gaza, über sich.
-
-> **22.12.** — [[Zeitgeist/Albrecht von Lucke und Jenny Guenther — Verbieten oder eintreten|Albrecht von Lucke und Jenny Günther — Verbieten oder eintreten?]]
->
-> Am Tag, an dem der Bundesrat ein AfD-Verbot prüfen lassen will, streiten zwei, die dasselbe schützen wollen: Sie setzt auf das Verfahren, er auf Menschen, die in Parteien eintreten.
-
-> → *19 weitere in* [[Zeitgeist]]
 
 ### Denker
 

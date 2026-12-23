@@ -324,7 +324,7 @@ Butterwegge beschreibt, wie politische Entscheidungen den Niedriglohnsektor wach
 
 ### → [[Yanis Varoufakis — Technofeudalism]]
 
-Varoufakis erklärt den Mechanismus hinter Butterwegges empirischem Befund: Cloud Rent entzieht der Realwirtschaft Kaufkraft — Big Tech zahlt unter 1% als Löhne (vs. 85% bei klassischen Kapitalisten), das Geld verlässt den Wirtschaftskreislauf. Was Butterwegge als politisch konstruierte Armut analysiert, rahmt Varoufakis als systemischen Effekt des Technofeudalism.
+Varoufakis hat eine eigene Erklärung dafür, warum unten Kaufkraft fehlt: Die Plattformen zögen eine Rente aus der Wirtschaft, die nicht dorthin zurückfließe, wo die meisten leben. Seine Zahlen dazu, 85 Prozent Löhne bei alten Konzernen gegen unter ein Prozent bei Meta, halten der Prüfung nicht stand. Butterwegge sucht die Ursache in politischen Entscheidungen, Varoufakis im Eigentum an den Plattformen; nebeneinandergestellt haben wir sie.
 
 ### → [[Zeitgeist/Wendy Brown - Wie Neoliberalismus die Demokratie bedroht]]
 

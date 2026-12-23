@@ -257,6 +257,10 @@ Andrees „Regulierung ist Befreiung" am Innenleben des Feeds: Facebook setzte d
 
 Brosda erzählt die Plattformmacht in drei Schritten bis zur agentischen KI und beruft sich auf Andree.
 
+### → [[Yanis Varoufakis — Technofeudalism]]
+
+Varoufakis sieht in den Plattformen Lehnsherren und im Kapitalismus eine vergangene Ordnung. Andree braucht dafür kein neues Zeitalter: Rechtsprivilegien ließen sich abschaffen. Die Gegenüberstellung ist unsere.
+
 ### → [[Zeitgeist/Maja Goepel — Wieso nur die Reichen reicher werden|Maja Göpel — Wieso nur die Reichen reicher werden]]
 
 Eine ähnliche Grenze zwischen Verschwörungserzählung und Befund zieht Maja Göpel im *Standard*, bei der Oligarchie: Sie beruft sich auf eine beobachtbare „Häufigkeitsverdichtung“ von Zahlungen und Vorteilen, und nennt *The Sovereign Individual* das eindrucksvollste Buch zur Ideologie der Tech-Milliardäre ([[Zeitgeist/Maja Goepel — Wieso nur die Reichen reicher werden#Eine Demokratie auf der Einkaufsliste|Eine Demokratie auf der Einkaufsliste]]).

@@ -213,7 +213,7 @@ Mühlhoffs Kolonialismus-Analogie — Extraktion ohne Kompensation, Süd-Nord-We
 
 ### → [[Zeitgeist/Yanis Varoufakis — Technofeudalism]]
 
-Varoufakis' These, dass Big Tech weniger als 1 % als Löhne zahlt, trifft sich mit 20 $/Woche für Data Workers: Die Cloud-Feudalherren akkumulieren Tribut, die unsichtbare Arbeit darunter ist systemisch. Varoufakis nennt es Cloud Rent — diese Note zeigt, wie die Extraktionskette bis zum Globalen Süden reicht.
+Varoufakis sagt, Tech-Konzerne beschäftigten für ihren Umsatz nur sehr wenige Menschen (seine Zahl, unter ein Prozent für Löhne bei Meta, ist falsch). Diese Note zeigt, wer in solchen Rechnungen nicht vorkommt: Menschen, die für 20 Dollar in der Woche Daten sortieren und auf keiner Lohnliste des Konzerns stehen. Die Verbindung ist unsere, im Gespräch spricht er nicht über sie.
 
 ### → [[Denker/Mbembe — The Earthly Community]]
 
