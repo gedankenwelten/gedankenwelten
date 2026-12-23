@@ -149,7 +149,7 @@ Die Analogie trägt weiter, als sie zunächst scheint. Eine Timeline ist ein Rau
 
 Arendt stellt damit eine gängige Vorstellung auf den Kopf. Alleinsein macht nicht unsozial; es ist die Bedingung dafür, ein guter Partner, eine gute Partnerin zu sein. Wer vor sich selbst flieht — in Ablenkung, in Karriere, ins Digitale, in Sport, Drogen, Sex —, begegnet weder sich noch anderen. Die Fähigkeit zum inneren Dialog nennt sie sokratisches Denken: Jede und jeder von uns ist mindestens zwei in einem, Vielstimmigkeit in einer Person. Wir müssen mit uns streiten, mit uns verhandeln, uns aushalten. Das heißt vor allem: mit den eigenen Taten leben können. Eine gute Selbstbeziehung ist die Bedingung moralischen Handelns und der Schlüssel zu jener Pluralität, aus der die ganze Vielfalt menschlicher Angelegenheiten hervorgeht. Mit narzisstischer Selbstbespiegelung hat das nichts zu tun. Es ist Arbeit, und jeder kann sie nur für sich leisten.
 
-Den Gedanken hat Arendt bei Sokrates gefunden, genauer in Platons *Gorgias*: Es sei besser, mit der ganzen Welt uneins zu sein als mit sich selbst, denn ich bin einer, und vor mir kann ich nicht davonlaufen. Sie hat eine Unterscheidung hinzugefügt, und mit ihr wird der Satz politisch. Das Alleinsein, in dem ich mit mir spreche, ist etwas anderes als die Einsamkeit, in der auch die zweite Stimme verstummt. Wer einsam ist in diesem Sinn, hat niemanden mehr, an dem er sich prüft, sich selbst eingeschlossen. Genau dort, schreibt sie am Ende von *Elemente und Ursprünge totaler Herrschaft*, findet die totalitäre Bewegung ihre Leute. Sie bietet dem, der mit sich nicht mehr reden kann, eine Weltanschauung an und nimmt ihm das Denken ab.
+Den Gedanken hat Arendt bei Sokrates gefunden, genauer in Platons *Gorgias*: Es sei besser, mit der ganzen Welt uneins zu sein als mit sich selbst, denn ich bin einer, und vor mir kann ich nicht davonlaufen. Sie hat eine Unterscheidung hinzugefügt, und mit ihr wird der Satz politisch. Das Alleinsein, in dem ich mit mir spreche, ist etwas anderes als die Verlassenheit, in der auch die zweite Stimme verstummt. Wer in diesem Sinn verlassen ist, hat niemanden mehr, an dem er sich prüft, sich selbst eingeschlossen. Genau dort, schreibt sie am Ende von *Elemente und Ursprünge totaler Herrschaft*, findet die totalitäre Bewegung ihre Leute. Sie bietet dem, der mit sich nicht mehr reden kann, eine Weltanschauung an und nimmt ihm das Denken ab.
 
 Das ist die schärfste Konsequenz dieses Satzes, und sie führt geradewegs zu Eichmann. Der Mann, der nie den Standpunkt eines anderen einnehmen konnte, hatte auch nie mit sich selbst gesprochen. Wer die eigene Gesellschaft nicht erträgt, wird der Letzte sein, der widersteht. Widerstand heißt, mit seinem Urteil allein zu bleiben.
 
@@ -206,6 +206,8 @@ Scobel belegt in der Videobeschreibung jeden Satz mit Ausgabe und Seitenzahl. An
 
 > [!note] Hinweis zu den Rechten
 > Wittgensteins *Untersuchungen* sind seit 2022 gemeinfrei (Tod 1951 + 70 Jahre), Simone Weils Originaltexte seit 2014 (Tod 1943). Sartre (†1980), Camus (†1960) und Arendt (†1975) stehen samt Übersetzungen weiterhin unter Urheberrecht — hier nur als kurze Zitate im Rahmen des Zitatrechts, mit Fundstelle.
+
+*Korrigiert am 23.12.2026: Der Zustand, in dem auch die innere Stimme verstummt, heißt bei Arendt „Verlassenheit“. Hier stand „Einsamkeit“.*
 
 ---
 
