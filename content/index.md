@@ -44,7 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Großbritannien war „ein paar Jahre früher dran“, sagt Annette Dittert: ein Gespräch über Politik als Nebel, einen Mord, der zum Vehikel wird, und eine Mitte, die sich selbst zerstört.
 
-> → *29 weitere in* [[Zeitgeist]]
+> → *30 weitere in* [[Zeitgeist]]
 
 ### Denker
 

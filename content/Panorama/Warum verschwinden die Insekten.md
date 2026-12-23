@@ -127,7 +127,7 @@ Und ein dritter Teil ist unbequem für alle, die auf die Wähler hoffen. Wähler
 
 - **[[Philipp Blom — Die Unterwerfung#Meinungen sind wie Kleider|Philipp Blom]]:** Meinungen trägt man wie Kleider; jeder hält sich für redlich und lebt doch zerstörerisch, darum schlägt die Debatte in Kränkung um.
 - **[[Veronika Grimm — Der Preis als Signal (Jung & Naiv 612)#Eine Gesellschaft, die kein Akteur ist|Veronika Grimm]]:** Die Gesellschaft ist kein ökonomischer Akteur; öffentliche Güter erscheinen darum nur als Problem kollektiven Handelns.
-- **[[Adam Tooze und Maja Goepel — Die Polykrise#Wo die Natur in die Bilanz einbricht|Maja Göpel]]:** Die wichtigsten Akteure sind inzwischen Rückversicherer und Banken, nicht Umweltverbände; die Gefahr ist, dass Knappheit zur Anlage wird.
+- **[[Adam Tooze und Maja Goepel — Die Polykrise#Wo die Natur in die Bilanz einbricht|Maja Göpel]]:** Die wichtigsten Akteure sieht sie derzeit bei Rückversicherern, Versicherungen und Banken; die Gefahr ist, dass Knappheit zur Anlage wird.
 
 </details>
 

@@ -1431,7 +1431,7 @@ tags:
 | | |
 |---|---|
 | **Reportage / Video** | [Gefangen vom Islamischen Staat: Jihan (18) überlebt Genozid](https://www.youtube.com/watch?v=5B5yrovaZaE) (TRU DOKU / funk, 12.04.2022) · [ZDF-Mediathek](https://www.zdf.de/funk/tru-doku-12074/funk-gefangen-vom-islamischen-staat-jihan-18-ueberlebt-genozid-i-tru-doku-102.html) |
-| **Buch** | *Dankbarkeit — Die schlimmste Zeit meines Lebens* (MARBA, Tübingen; 4. Aufl. 2022, ISBN 978-3-949121-04-3) — [DNB-Nachweis](https://d-nb.info/1238260837) |
+| **Buch** | *Dankbarkeit — Die schlimmste Zeit meines Lebens* (aufgeschrieben mit Marvin Jiyan und Zînê Balletshofer, MARBA, Tübingen 2021, [ISBN 978-3-949121-04-3](https://www.genialokal.de/suche/?q=9783949121043)) |
 | **Notiz** | [[Jihan Alomar — Gefangen vom Islamischen Staat]] · [[DenkerVita/Jihan Alomar]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Jihan_IS_Genozid_Transkript.txt` (redaktionelle funk-Untertitel) |
 

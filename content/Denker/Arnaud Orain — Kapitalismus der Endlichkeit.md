@@ -316,7 +316,7 @@ Dasselbe Ackerland, von der anderen Seite gesehen. Orain beschreibt in zwei Sät
 
 ### → [[Adam Tooze und Maja Goepel — Die Polykrise|Adam Tooze und Maja Göpel — Die Polykrise]]
 
-Zwei Wirtschaftshistoriker, dieselbe Gegenwart, verschiedene Achsen. Göpels „digital-finanziell-militärischer Komplex", der die Definitionsmacht über den Begriff Wirtschaft übernimmt, ist Orains Bündnis aus Monopolkapital und Staat in anderer Sprache. Der produktive Widerspruch sitzt in der ökologischen Wurzel: Göpels Satz, Wachstum habe nicht nur eine Höhe, sondern eine Richtung, setzt darauf, dass die Einsicht in die Grenzen sich lenken lässt. Orain hält dagegen, dass „auch die zügellosesten Kapitalisten" die Knappheit längst verstanden haben — und daraus den Griff nach dem Rest ableiten statt der Suffizienz. Toozes eigene Frage, ob die grüne Modernisierung als westliche Standardantwort überhaupt noch trägt, wird damit unangenehm konkret.
+Göpel erzählt im Talk mit Adam Tooze von zwei Antworten auf knappe Ressourcen: Arthur Dix wollte zugreifen, Wilhelm Röpke kooperieren. Orain sieht heute die erste zurückkehren; „auch die zügellosesten Kapitalisten“ hätten die Knappheit längst verstanden und leiteten daraus den Griff nach dem Rest ab. Göpel hofft, dass sich Wachstum lenken lässt, wenn man über seine Richtung redet und nicht nur über seine Höhe. Tooze, wie Orain Wirtschaftshistoriker, sieht zur grünen Modernisierung keine bessere Alternative und fragt, was sie in fast dreißig Jahren verändert hat. Die Gegenüberstellung ist unsere.
 
 ### → [[PhoenixRunde — Machtpoker in Peking, Trump trifft Xi]]
 

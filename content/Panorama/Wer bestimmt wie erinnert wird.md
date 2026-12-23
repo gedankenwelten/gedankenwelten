@@ -57,7 +57,7 @@ Um den 9. November streiten Lager, die sonst selten nebeneinanderstehen. Die AfD
 - **[[Eva von Redecker — Über den neuen Faschismus (Jung & Naiv 811)#Gender/Woke als Fantasma — Kontinuität|Eva von Redecker]]:** Auch die Erinnerungskultur kann zum „Phantombesitz“ werden, und die Rechte benutzt den Kampf gegen Antisemitismus als Schild für das eigene Projekt.
 - **[[Nachtsitzung — TheTrumpWeek Oelkrise, KI-Staatsfonds, Thiel#Hegseth und die Umwidmung der Geschichte|Benjamin Biersky]]:** Wer die Toten der Normandie ehren soll und daraus *„ein Kammerstück über Migrationssachen“* macht, lädt die Deutung ein, die Alliierten seien angreifende Migranten.
 - **[[Konstantin Flemig — Was Moskau verschweigt: Nazis und Sowjets verbündet#Der 9. Mai als Staatswaffe|Konstantin Flemig]]:** In Russland ist der Gedenktag an die Toten des Krieges zur Mobilisierung geworden; der Kampf von 1945 gilt als derselbe wie der gegen die Ukraine.
-- **[[Jihan Alomar — Gefangen vom Islamischen Staat#Was sie fordert|Jihan Alomar]]:** Für die Überlebende ist der Gedenktag der Tag ihrer Verschleppung; fertig ist ihre Arbeit erst, wenn Shingal wiederaufgebaut ist.
+- **[[Jihan Alomar — Gefangen vom Islamischen Staat#Worauf sie hofft|Jihan Alomar]]:** Am 3. August 2014 wurde sie selbst verschleppt; ihre Arbeit in der Öffentlichkeit sei getan, sagt sie, wenn es heißt: „Wir bauen Shingal wieder auf.“
 - **[[Geistesblitz/Wolfgang Niess — Der 9. November#Feiertag oder Gedenktag?|Wolfgang Niess]]:** Der 9. November gehört allen seinen Daten; nicht jede Veranstaltung muss nur um 1938 kreisen, aber an der Pogromnacht darf niemand vorbeigehen.
 
 > [!question] Die Reibung

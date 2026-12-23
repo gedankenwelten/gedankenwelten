@@ -1,7 +1,8 @@
 ---
 title: "Jihan Alomar — Gefangen vom Islamischen Staat"
-description: "Sie war zehn, als der Gedenktag noch ein Sonntag war. Zehn Monate IS-Gefangenschaft, ein vermisster Vater, und die Entscheidung, in Klassenzimmer zu gehen."
-aktualisiert: 2026-08-03
+description: "Jihan Alomar war zehn, als der „Islamische Staat“ sie und ihre Familie verschleppte. Mit achtzehn erzählt sie davon, vor der Kamera und vor Schulklassen."
+raetsel: "Nichts kam mit aus dem alten Haus. Nur die, die davon erzählt."
+aktualisiert: 2026-12-23
 date: 2026-08-03
 tags:
   - zeitgeist
@@ -29,28 +30,24 @@ aliases:
 </details>
 
 > [!hilfe] Bevor du weiterliest
-> In dieser Note geht es um Verschleppung, Gewalt und Versklavung, so wie Jihan Alomar sie selbst öffentlich erzählt, und nicht darüber hinaus. Wenn dich das gerade selbst betrifft oder dir zu nah kommt, kannst du mit jemandem reden, kostenlos:
+> In dieser Note geht es um Verschleppung, Versklavung und Gewalt, auch um sexuelle Gewalt und Gewalt gegen Kinder. Wenn dich das gerade selbst betrifft oder dir zu nah kommt, kannst du mit jemandem reden, kostenlos:
 >
 > Deutschland: [116 111](tel:116111) Nummer gegen Kummer (Mo–Sa 14–20 Uhr) · [0800 111 0 111](tel:08001110111) TelefonSeelsorge, Tag und Nacht · [krisenchat.de](https://krisenchat.de) zum Schreiben, unter 25, Tag und Nacht
 >
 > Österreich: [147](tel:147) Rat auf Draht · Schweiz: [147](tel:147) Pro Juventute
 
 > [!abstract] Worum es geht
-> Jihan Alomar war zehn Jahre alt, als der „Islamische Staat" in der Nacht zum 3. August 2014 ihre Heimatstadt Shingal angriff. Sie verlor ihren Vater in einer Menschenmenge, sah ihn nie wieder und verbrachte zehn Monate in IS-Gefangenschaft. Mit siebzehn ging sie an die Öffentlichkeit, schrieb ein Buch und geht seither in Schulen, obwohl sie weiß, dass sie dort erkannt werden kann. Diese Note gibt hauptsächlich ihre Sätze weiter. Sie braucht keine Deutung.
+> Jihan Alomar war zehn Jahre alt, als der „Islamische Staat“ am 3. August 2014 ihre Heimatstadt Shingal überfiel. Sie wurde mit ihrer Familie verschleppt und war zehn Monate gefangen. Ihren Vater sah sie an diesem Tag zum letzten Mal. In einer Reportage von 2022 erzählt sie davon, mit achtzehn, ohne dass eine Erzählstimme dazwischengeht. Diese Note gibt vor allem ihre Sätze weiter und trägt nach, was seither geschah.
 
-> [!info] Anlass — Gedenktag für den Völkermord an den Jesiden (3. August)
-> In der Nacht vom 2. auf den 3. August 2014 griff der „Islamische Staat" die Sindschar-Region im Nordirak an — über 5.000 Menschen wurden ermordet, Tausende Frauen und Mädchen verschleppt und versklavt. Die UN benannte es 2016 als Völkermord, der Bundestag erkannte es am 19. Januar 2023 einstimmig an. Der 3. August ist der Jahrestag des Angriffs; getragen wird er von der Diaspora, von Kommunen und vom Zentralrat der Êzîden, nicht durch einen Parlamentsbeschluss gestiftet.
->
-> Für Jihan Alomar ist dieser Tag kein Gedenktag. Es ist der Tag, an dem sie verschleppt wurde, und der Tag, seit dem ihr Vater vermisst ist.
+> [!info] Anlass: der 3. August, Jahrestag des Völkermords an den Jesiden
+> In der Nacht zum 3. August 2014 griff der „Islamische Staat“ die Sindschar-Region im Nordirak an. Tausende Jesidinnen und Jesiden wurden ermordet, Tausende verschleppt. Eine Untersuchungskommission der Vereinten Nationen sprach 2016 von Völkermord, der Bundestag erkannte ihn am 19. Januar 2023 einstimmig an. Diese Note entstand zum Jahrestag 2026.
 
-Quelle: [Gefangen vom Islamischen Staat — Jihan (18) überlebt Genozid](https://www.youtube.com/watch?v=5B5yrovaZaE) — TRU DOKU (funk), 12.04.2022, 18 Minuten. Auch in der [ZDF-Mediathek](https://www.zdf.de/funk/tru-doku-12074/funk-gefangen-vom-islamischen-staat-jihan-18-ueberlebt-genozid-i-tru-doku-102.html).
+Quelle: [Gefangen vom Islamischen Staat: Jihan (18) überlebt Genozid](https://www.youtube.com/watch?v=5B5yrovaZaE), TRU DOKU (funk), 12.04.2022, 18 Minuten. Auch in der [ZDF-Mediathek](https://www.zdf.de/funk/tru-doku-12074/funk-gefangen-vom-islamischen-staat-jihan-18-ueberlebt-genozid-i-tru-doku-102.html).
 
 > [!info] Wer spricht?
-> **Jihan Alomar** (*2004 in Shingal/Sindschar, Nordirak*) — jesidische Überlebende des Völkermords von 2014, Zeitzeugin und Autorin, lebt in Tübingen.
+> **Jihan Alomar**, geboren 2004 in Shingal (Sindschar, Nordirak), ist Jesidin. 2015 kam sie mit einem Teil ihrer Familie frei, seit Januar 2016 lebt sie in Deutschland, in Tübingen. Mit siebzehn trat sie an die Öffentlichkeit. Ihre Erinnerungen hat sie in dem Buch *Dankbarkeit. Die schlimmste Zeit meines Lebens* (2021) erzählt, sie spricht an Schulen und Universitäten und ist Botschafterin der Menschenrechtsorganisation HÁWAR.help.
 >
-> Am 3. August 2014 wurde sie als Zehnjährige mit ihrer Mutter und ihren Geschwistern vom IS verschleppt und war zehn Monate in Gefangenschaft. 2015 gelang die Flucht, 2016 kam sie über das baden-württembergische Sonderkontingent nach Deutschland. Ihr Vater und ein Bruder gelten seit 2014 als vermisst. Ihre Schwester **Sawsan** war sechzehn, als der IS sie von der Familie trennte; sie überlebte rund fünf Jahre als Sklavin und etwa drei Jahre versteckt im syrischen Lager Al-Hol, wurde 2022 nach acht Jahren gefunden und kam 2023 nach Deutschland — die Schwestern leben heute wieder zusammen in Tübingen.
->
-> Mit siebzehn ging sie an die Öffentlichkeit. Ihr Buch *Dankbarkeit — Die schlimmste Zeit meines Lebens* schrieb sie mit Marvin Jiyan Balletshofer (†), in Zusammenarbeit mit Zinê Balletshofer und Bêrîvan Kaya; die Erlöse gehen an HÁWAR.help, sie verdient daran nichts. Sie ist Wertebotschafterin dieser Organisation, hält School Talks an Schulen und Universitäten, war mehrfach in Bundestagsausschüssen und ist Protagonistin des Dokumentarfilms *Bêmal — Heimatlos* (2024).
+> Im Film kommen kurz auch Zînê Balletshofer, die das Buch mitgeschrieben hat, und drei Jugendliche nach einem Schulbesuch zu Wort. Die Zitate aus dem Film hier sind alle von Jihan Alomar.
 >
 > → [[DenkerVita/Jihan Alomar|DenkerVita]]
 
@@ -60,181 +57,186 @@ Quelle: [Gefangen vom Islamischen Staat — Jihan (18) überlebt Genozid](https:
 
 ### Shingal, bis zum zehnten Lebensjahr
 
-[▶ 0:47](https://www.youtube.com/watch?v=5B5yrovaZaE&t=47) Der Film beginnt mit dem Gewöhnlichen, und das ist die richtige Entscheidung.
+[▶ 0:47](https://www.youtube.com/watch?v=5B5yrovaZaE&t=47) In Shingal lebte sie mit der ganzen Familie und Verwandtschaft.
 
-> *„Mein Vater hatte als Beruf Automechaniker. Er hatte seine eigene Werkstatt. War in der ganzen Stadt bekannt, wegen seiner Arbeit."*
+> „Mein Vater hatte als Beruf Automechaniker. Er hatte seine eigene Werkstatt. War in der ganzen Stadt bekannt, wegen seiner Arbeit.“
 
-Die Mutter war Hausfrau, weil sieben Kinder da waren: fünf Mädchen, zwei Jungen. Die schönste Erinnerung, sagt sie, sei das Picknicken auf dem Bauernhof der Familie gewesen.
-
-Ein Mechaniker, den die Stadt kennt. Ein Hof mit Picknick. Dieser Bestand ist wichtig, weil er das war, was vernichtet werden sollte — nicht eine Idee, nicht eine Religion im Abstrakten, sondern eine Werkstatt und ein Nachmittag.
+Die Mutter war Hausfrau, um für die Kinder da zu sein, fünf Mädchen und zwei Jungen. Die schönste Erinnerung an ihre Kindheit sind die Tage, an denen die ganze Familie auf ihrem Bauernhof picknicken war.
 
 ### Die Nacht
 
-[▶ 1:34](https://www.youtube.com/watch?v=5B5yrovaZaE&t=94) Der IS stand etwa einen Monat vorher schon in der Nähe. Um drei Uhr nachts hörten sie die Bomben näher kommen und brachen auf, nach einem Plan: die Familie sammelt sich, dann weiter mit dem Auto. Sie taten es genau so. Es war zu spät, ein IS-Wagen stand bereits da. Hätten sie es versucht, sagt sie, wären sie alle gestorben.
+[▶ 1:34](https://www.youtube.com/watch?v=5B5yrovaZaE&t=94) Vom IS hatten sie da schon seit etwa einem Monat in den Nachrichten gehört. Am 3. August wachten sie um drei Uhr nachts auf, weil die Bomben näher kamen. Es gab einen Plan: Alle treffen sich auf dem Bauernhof, dann fahren sie gemeinsam in die Berge. „Das haben wir auch so gemacht. Aber dann war es für uns zu spät“, sagt sie. Ein Auto des IS stand schon da, mit bewaffneten Männern. „Und hätten wir versucht, weiterzufahren, wären wir alle gestorben.“
 
-Der Vater versuchte zu verhandeln. Die Antwort war, dass er einen Schuss bekommen würde, wenn er das noch einmal tue.
+Am Hof hatten sie eine weiße Flagge aufgehängt. „Damit wir sagen, hey, wir wollen Frieden.“ Ihr Vater zeigte immer wieder dorthin und versuchte, mit den Männern zu reden. Sie drohten, ihm in den Kopf zu schießen, wenn er es noch einmal versuche.
 
-Dann wurden die Menschen sortiert. Zwei Geschäftsräume: Frauen und Kinder in den einen, die jungen Männer in den anderen. Immer mehr wurden hineingeschoben.
+[▶ 3:09](https://www.youtube.com/watch?v=5B5yrovaZaE&t=189) Man fuhr sie zurück in die Stadt. Dort waren zwei Geschäfte leergeräumt, eines für die Frauen und Kinder, eines für die jungen Männer, und immer mehr Menschen wurden hineingeschoben.
 
-[▶ 3:09](https://www.youtube.com/watch?v=5B5yrovaZaE&t=189)
+> „Da hab ich auch meinen Vater zum letzten Mal gesehen. Ich hab halt nur nach meinem Vater gerufen so … ‚Papa, Papa, komm zu mir.‘ […] Da hat dann mein Vater … seine letzten Worte waren: ‚Süße, geh wieder zu deiner Mutter, okay?‘“
 
-> *„Da hab ich auch meinen Vater zum letzten Mal gesehen. Ich hab halt nur nach meinem Vater gerufen so … ‚Papa, Papa, komm zu mir.' […] Da hat dann mein Vater … seine letzten Worte waren: ‚Süße, geh wieder zu deiner Mutter, okay?'"*
-
-Seit diesem Tag weiß die Familie nicht, was mit ihm geschah.
-
-In ihrem Zimmer, sagt sie später, habe sie nichts aus dem Irak — auf der Flucht war keine Gelegenheit, etwas mitzunehmen. Ein Mädchen, das in einem Land ankommt und aus dem vorigen kein einziges Ding besitzt.
+Seit diesem Tag wisse die Familie nicht, was mit ihm und seinen drei Brüdern passiert sei.
 
 ### Was die Männer sagten
 
-[▶ 5:26](https://www.youtube.com/watch?v=5B5yrovaZaE&t=326) Zehn Monate war sie mit ihrer Familie in Gefangenschaft. Was die IS-Männer sagten, gibt sie als Reihe wieder:
+[▶ 4:59](https://www.youtube.com/watch?v=5B5yrovaZaE&t=299) Zehn Monate war sie mit ihrer Familie in Gefangenschaft. Was die IS-Männer ihnen immer wieder sagten, gibt sie so wieder:
 
-> *„Wir haben eure Männer getötet. Ihr gehört jetzt uns […] Ihr werdet uns heiraten, mit uns Kinder bekommen. Ihr müsst … uns gehorchen."*
+> „Ja, wir haben eure Männer getötet. Ihr gehört jetzt uns, ihr seid unser Eigentum. Ihr werdet uns heiraten, mit uns Kinder bekommen. Ihr müsst … uns gehorchen.“
 
-Das ist Völkermord in vier Sätzen, ausgesprochen von den Tätern selbst. Es ist keine Nebenfolge des Krieges, es ist ein Programm mit einer Zukunftsform: *ihr werdet, ihr müsst.* Die Frauen sollten nicht nur unterworfen werden. Aus ihnen sollten Kinder der anderen Seite kommen, damit von der eigenen Seite nichts übrig bleibt.
+[▶ 5:33](https://www.youtube.com/watch?v=5B5yrovaZaE&t=333) Sie hatte große Angst, „weil ich selber gesehen hab, was sie mit anderen tun und was sie mit mir getan haben“. Sie wurde geschlagen, andere wurden geschlagen, und die Männer lachten dabei. Auch von ihrer ältesten Schwester erzählt sie an dieser Stelle. Wir geben das nicht wieder, die Schwester spricht im Film nicht selbst.
 
-Ihre Angst, sagt sie, kam vom Zusehen. Sie sah, was mit anderen geschah — dass geschlagen wurde, bis es nicht mehr ging, und dass die Männer dabei lachten. Ihre älteste Schwester war schwanger und verlor das Kind, nachdem sie geschlagen worden war.
+[▶ 6:18](https://www.youtube.com/watch?v=5B5yrovaZaE&t=378) Sehr oft seien die Männer einfach in die Räume gekommen und hätten Frauen mitgenommen, die ihnen gefielen, sie versklavt oder vergewaltigt und untereinander weiterverkauft. „Als wäre das sozusagen … ein Gegenstand.“
+
+Die Untersuchungskommission der Vereinten Nationen nannte zwei Jahre nach dem Angriff die Trennung von Männern und Frauen und die Versklavung als Mittel, mit denen der IS die Jesiden als Gemeinschaft auslöschen wollte *(→ [[#Faktencheck|Faktencheck]])*.
 
 ### Die Haare
 
-[▶ 7:00](https://www.youtube.com/watch?v=5B5yrovaZaE&t=420) Es sprach sich herum, dass die Männer lange Haare schön fanden und kleine Mädchen mitnahmen. Jihan hatte sehr langes Haar. Ihre Mutter bekam Angst, dass sie geholt würde, und entschied.
+[▶ 6:49](https://www.youtube.com/watch?v=5B5yrovaZaE&t=409) Auch kleine Mädchen wurden mitgenommen, und die Männer sagten, dass sie lange Haare schön fänden. Sie hatte sehr lange Haare. Ihre Mutter bekam Angst, dass man auch sie mitnehmen würde, und schnitt ihr die Haare ab.
 
-Im Film liest jemand aus ihrem Buch:
+> „Das war schon so ein schwerer Moment für mich, weil ich dann … meine Identität als kleines Mädchen verloren hab.“
 
-> *„Ich konnte nicht einmal weinen. Mein Stolz fiel mit meinen Haaren zusammen auf den verdreckten Boden. In diesem Moment wäre ich am liebsten nie als Mädchen auf die Welt gekommen."*
+[▶ 15:28](https://www.youtube.com/watch?v=5B5yrovaZaE&t=928) Später im Film steht sie mit ihrem Buch vor einer Klasse und liest die Stelle vor:
 
-Es lohnt sich, bei diesem Satz einen Moment zu bleiben, weil er etwas beschreibt, das in den Zahlen zum Genozid nicht vorkommt. Ein Kind erlebt, dass sein Geschlecht der Grund seiner Gefahr ist, und zieht daraus den einzigen Schluss, der einem Zehnjährigen offensteht: es wäre besser, ich wäre anders auf die Welt gekommen. Die Schere war der Schutz. Der Preis war die eigene Identität, und sie benennt ihn genau so — sie habe ihre Identität als kleines Mädchen verloren.
+> „Ich konnte nicht einmal weinen. Mein Stolz fiel mit meinen Haaren zusammen auf den verdreckten Boden. In diesem Moment wäre ich am liebsten nie als Mädchen auf die Welt gekommen.“
 
-Über die Mutter sagt sie einen Satz, der ohne Zusatz stehen kann:
+[▶ 7:25](https://www.youtube.com/watch?v=5B5yrovaZaE&t=445) Und über ihre Mutter:
 
-> *„Meine Mama ist mein Held in dieser ganzen Geschichte. Während die IS-Männer da waren und nach jungen Menschen suchten, hat sie mich unter ihrem Rock versteckt."*
+> „Meine Mama ist mein Held in dieser ganzen Geschichte. Während die IS-Männer da waren und nach jungen Menschen suchten, hat sie mich unter ihrem Rock versteckt oder mich als Kissen benutzt. Sie hat mich mit ihrem Leib beschützt. Und dafür bin ich echt dankbar.“
 
 ### Sechs Handys
 
-[▶ 8:32](https://www.youtube.com/watch?v=5B5yrovaZaE&t=512) Ein IS-Mann kaufte sie, ihre Mutter und ihre Geschwister und fuhr mit ihnen in die Wüste. Als er einmal weg war, durchsuchten Mutter und Tochter das Haus. Jihan fand sechs Handys.
+[▶ 8:40](https://www.youtube.com/watch?v=5B5yrovaZaE&t=520) Ein IS-Mann kaufte sie, ihre Mutter und ihre Geschwister und fuhr mit ihnen in die Wüste, in ein Haus, in dem sie nichts anfassen durften. Als er weg war, durchsuchte sie es mit ihrer Mutter. Sie sah viele Waffen, und sie fand sechs Handys.
 
-Sie erreichte ihre Familie. Mit ihrem Onkel wurde die Befreiung organisiert; er musste dafür sorgen, dass jemand sie holte. Der Mann, der sie schließlich herausbrachte, war selbst IS-Mann — er verriet seine eigenen Leute für das, was er dafür bekam.
+So erreichte sie ihre Familie. Sie telefonierte mit ihrem Onkel, der nicht in Gefangenschaft war, und er sorgte dafür, dass ein Mann sie abholte. Dieser Mann gehörte selbst zum IS. Er habe „seine eigenen Leute für das Geld, was er von uns bekommen hat, verraten“.
 
-Zwei Dinge stehen hier nebeneinander, und beide gehören in die Erzählung. Das eine: Ihre Rettung begann damit, dass ein zehn- bis elfjähriges Mädchen ein Haus durchsuchte, während der Mann, der sie besaß, nicht da war. Sie ist in ihrer eigenen Geschichte nicht nur das Kind, das gerettet wurde. Das andere: Der Fluchtweg lief über die Korruption des Systems, das sie gefangen hielt. Wo es keine Rettung durch Recht gibt, gibt es Rettung durch Bestechlichkeit — und man nimmt sie.
-
-Über den Moment danach sagt sie nichts Triumphales. Man sei froh, in Freiheit zu sein, und habe doch diesen Schmerz.
+> „Natürlich ist man in dem Moment glücklich, dass man … in Freiheit ist, aber … man hat natürlich diesen Schmerz … und diesen Teil von sich ja noch in der Gefangenschaft. Indem man die Familienmitglieder vermisst.“
 
 ### Januar 2016
 
-[▶ 10:03](https://www.youtube.com/watch?v=5B5yrovaZaE&t=603) Der Onkel brachte sie zur Großmutter. Dort erfuhren sie von einem Programm, das jesidische Frauen und Kinder nach Deutschland brachte — dem Sonderkontingent, über das die [[GfbV — Jesidische Familien in der Diaspora|Referentinnen der Gesellschaft für bedrohte Völker]] aus der Perspektive der Helferinnen berichten. Im Januar 2016 kam sie an. Über Deutschland wusste sie fast nichts, außer wie die Häuser aussehen.
+[▶ 10:11](https://www.youtube.com/watch?v=5B5yrovaZaE&t=611) Der Onkel brachte sie zur Großmutter nach Kurdistan. Dort hörten sie von einem Programm, das Frauen und Kinder nach Deutschland holte. Es war das Sonderkontingent des Landes Baden-Württemberg, von dem in unserer Note zur [[GfbV — Jesidische Familien in der Diaspora|jesidischen Diaspora]] zwei Frauen berichten, die jesidische Familien nach der Ankunft begleitet haben.
+
+Im Januar 2016 kam sie an, kurz bevor sie zwölf wurde. Sie habe nichts über Deutschland gewusst, „außer dass die Häuser hier sehr schön sind“, erzählt sie und lacht, und dass man hier viele Möglichkeiten habe. In ihrem Zimmer, in dem gedreht wird, ist nichts aus dem Irak. Auf der Flucht hatte sie „nicht die Chance“, etwas mitzunehmen ([▶ 4:21](https://www.youtube.com/watch?v=5B5yrovaZaE&t=261)).
 
 [▶ 10:50](https://www.youtube.com/watch?v=5B5yrovaZaE&t=650)
 
-> *„Was für mich in Deutschland sehr überraschend war, dass es Frieden hier gibt auf jeden Fall. Dass jeder Mensch Rechte hat. Und dann noch die Bildungschancen … sind ja sehr hoch, hier in Deutschland. Und das fand ich auch nice."*
+> „Was für mich in Deutschland sehr überraschend war, dass es Frieden hier gibt auf jeden Fall. Dass jeder Mensch Rechte hat. Und dann noch die Bildungschancen … sind ja sehr hoch, hier in Deutschland. Und das fand ich auch nice.“
 
-Dieser Absatz sollte in jeder Debatte über Migration einmal vorgelesen werden, und zwar wegen des letzten Satzes. Ein Mädchen benennt drei Dinge, die eine Verfassung verspricht — Frieden, Rechte für jeden, Bildung —, und zwar als Überraschung, weil sie aus einem Land kommt, in dem keines davon galt. Und dann sagt sie „nice", wie jede Achtzehnjährige. Beides in einem Atemzug. Sie hat es nicht ausgesprochen, um jemanden zu belehren. Es klingt nur so, wenn man weiß, was sie vergleicht.
+> [!question] Weitergedacht
+> Frieden, Rechte für jeden Menschen, Schule: *Was davon fällt mir im Alltag noch auf, und woran würde ich merken, dass es weniger wird?*
 
-### Zinê und Marvin
+### Zînê und Marvin
 
-[▶ 11:35](https://www.youtube.com/watch?v=5B5yrovaZaE&t=695) In einer Tanztherapie lernte sie Zinê kennen. Zinês Familie wurde ihre zweite; sie feierten das erste Weihnachten zusammen, und Jihan lernte dort erst, was Weihnachten ist. Zinês Vater ist Kurde, das verband.
+[▶ 11:05](https://www.youtube.com/watch?v=5B5yrovaZaE&t=665) Zînê Balletshofer machte in dem Haus, in dem die Familie wohnte, eine Art Tanztherapie. Sie unterhielten sich immer wieder und freundeten sich an. Das erste Weihnachten in Deutschland feierten beide Familien zusammen. Zînês Vater ist Kurde, auch das verband sie ein wenig.
 
-Über Zinê kam Marvin. Sie beschreibt ihn als jemanden, der unterhaltsam war und für einen da: wenn man ihn kennt, sei man direkt wie Familie. Ihm erzählte sie, dass sie über das Sprechen wolle, was passiert ist. Er machte den Vorschlag, aus dem das Buch wurde.
+Durch Zînê lernte sie deren Sohn Marvin kennen. Er habe immer gesagt, dass er nicht nur einen Bruder habe, sondern viele Geschwister, „und er hat mich und meine Geschwister damit gemeint“. Ihm erzählte sie, dass sie gern ein Buch schreiben würde über das, was passiert ist. Er schlug vor, es zusammen zu tun: „Indem ich erzähle und er neben mir schreibt.“
 
-[▶ 12:20](https://www.youtube.com/watch?v=5B5yrovaZaE&t=740) Im Sommer 2019 flog sie mit ihm in den Irak. Sie besuchten Lalish, den heiligen Ort der Jesiden.
+[▶ 12:36](https://www.youtube.com/watch?v=5B5yrovaZaE&t=756) Im Sommer 2019 flogen sie mit einem Kamerateam in den Irak und besuchten Lalisch, den heiligen Ort der Jesiden. Einfach war das nicht für sie. Dort, wo sie waren, war kein Krieg. Trotzdem hatte sie „diese Angst, dass es noch mal passiert“.
 
-> *„Für mich war's nicht einfach, wieder in den Irak zu gehen. Obwohl ich an einem Ort war, wo der Krieg nicht war […] hatt ich trotzdem diese Angst."*
+Zurück in Deutschland schrieben sie weiter, bis die Nachricht kam, dass Marvin bei einem Autounfall gestorben war.
 
-Dann, zurück in Deutschland und mitten in den Plänen, kam die Nachricht, dass Marvin bei einem Unfall gestorben war.
+> „Ich hab wieder jemanden aus meiner Familie verloren, ich hab wieder … meinen Bruder verloren. […] In dem Moment war ich kaputt. Ich wusste nicht, wie es weitergeht.“
 
-> *„In dem Moment war ich kaputt. Ich wusste nicht, wie es weitergeht."*
+Drei, vier Monate nach seinem Tod entschieden Zînê und sie, das Buch fertig zu schreiben.
 
-Drei, vier Monate lang stand alles. Dann entschied sie, für seine Mutter und für sich selbst weiterzumachen. Marvin Jiyan Balletshofer steht heute als Mitautor auf ihrem Buch.
+### Weitermachen
 
-Man kann diesen Abschnitt überlesen, weil er nach dem Kern der Geschichte kommt. Er ist der Kern. Ein Mädchen verliert ihren Vater an einen Völkermord, findet in einem fremden Land eine zweite Familie, verliert daraus einen Menschen an einen Verkehrsunfall — und der zweite Verlust ist der, der sie zum Stillstand bringt. Das Große lähmt nicht immer stärker als das Nahe.
+[▶ 7:55](https://www.youtube.com/watch?v=5B5yrovaZaE&t=475) Der Film begleitet sie auf ein Schloss. Sie mag den Ort, weil man dort seine Ruhe hat und über das Leben nachdenken kann. Wenn sie an ihren Vater denkt, an ihre Schwester oder ihren Bruder, macht sie das traurig. Dann hilft es ihr, sich einen Tag für die eigenen Gedanken freizunehmen und alles andere auszuschalten.
+
+Über den 3. August sagt sie ([▶ 3:51](https://www.youtube.com/watch?v=5B5yrovaZaE&t=231)):
+
+> „Ich kann nichts machen, was an dem Tag geschah, außer zu akzeptieren, dass es passiert ist. Und … ich versuche jetzt, das Beste aus meinem Leben zu machen.“
+
+Ihre Angehörigen sieht man im Film nicht. Jeder von ihnen gehe auf seine Weise mit dem Erlebten um, sagt sie, „und wir respektieren das gegenseitig“ ([▶ 4:41](https://www.youtube.com/watch?v=5B5yrovaZaE&t=281)).
 
 ### Warum sie in Klassenzimmer geht
 
-[▶ 14:42](https://www.youtube.com/watch?v=5B5yrovaZaE&t=882) Der Film begleitet sie zu einem School Talk. Sie liest Stellen aus ihrem Buch und beantwortet Fragen. Und dann sagt sie den Satz, der die ganze Reportage rechtfertigt:
+[▶ 14:30](https://www.youtube.com/watch?v=5B5yrovaZaE&t=870) An einem Tag kommt der Film mit in eine Schule. Sie zeigt einen kurzen Film über den 3. August 2014, liest aus dem Buch und beantwortet Fragen.
 
-> *„Obwohl es so sein kann, dass mein Leben in Gefahr ist, dass jemand vom IS mich erkennen kann und mir was tun kann, hab ich den Mut trotz dessen in die Öffentlichkeit zu gehen und darüber zu berichten. Weil ich das sehr wichtig finde."*
+> „Obwohl es so sein kann, dass mein Leben in Gefahr ist, dass jemand vom IS mich erkennen kann und mir was tun kann, hab ich den Mut trotz dessen in die Öffentlichkeit zu gehen und darüber zu berichten. Weil ich das sehr wichtig finde.“
 
-Hier steht eine Abwägung, die eine Achtzehnjährige getroffen hat und die kein Staat von ihr verlangen konnte. Auf der einen Seite ihre eigene Sicherheit. Auf der anderen die Möglichkeit, dass ein Klassenzimmer in Deutschland erfährt, was am 3. August 2014 geschah. Sie hat sich für das Klassenzimmer entschieden.
+[▶ 15:47](https://www.youtube.com/watch?v=5B5yrovaZaE&t=947) Nervös sei man am Anfang immer, aus Angst, „dass … die Menschen kein Interesse zeigen oder dass man was falsch macht“. Inzwischen könne sie es, auch weil es ihr ein Bedürfnis sei, auf das aufmerksam zu machen, was ihrem Volk passiert ist, wovon man aber hier in Deutschland „nicht so viel“ mitbekomme.
 
-Ihre erste Angst dabei war nicht der IS. Es war, dass die Menschen kein Interesse zeigen.
+Danach sprechen drei Jugendliche. Eine sagt, sie sei in dem Jahr genauso alt gewesen wie die Kinder im Film und habe davon nie wirklich etwas mitbekommen. Eine andere muss das Gehörte erst verarbeiten. Ein Schüler hat sich vorgenommen, sich mehr zu engagieren.
 
-Die Reaktionen im Film geben ihr recht und unrecht zugleich: Mitschülerinnen sagen, sie seien berührt, eine habe für sich entschieden, sich mehr zu engagieren. Ob daraus etwas wurde, sagt der Film nicht. Das ist die offene Rechnung jeder Bildungsarbeit.
+[▶ 17:05](https://www.youtube.com/watch?v=5B5yrovaZaE&t=1025) Denen, die neu nach Deutschland kommen, rät sie, an ihren Träumen festzuhalten: „Ich würd sagen, nützt die Chance aus.“ Und sie selbst:
 
-Am Ende dreht sie die Frage ins Publikum.
+> „Meine Familie gibt mir Kraft, Menschen, die hinter mir stehen und an mich glauben, geben mir auch Kraft. Und dafür bin ich dankbar.“
 
-> *„Meine Familie gibt mir Kraft, Menschen, die hinter mir stehen und an mich glauben, geben mir auch Kraft. Und dafür bin ich dankbar."*
-
-Dann: *Was gibt euch Kraft?* Das Wort *Dankbarkeit* ist auch der Titel ihres Buchs — bei jemandem, der zehn Monate versklavt war und deren Vater vermisst bleibt, ist das die härteste Vokabel, die zu finden war.
-
-### Was sie fordert
-
-Ihre Arbeit ist nicht bei der Erinnerung stehengeblieben, und das ist an einem Gedenktag der Punkt, der zählt. Sie fordert vier Dinge: die Anerkennung des Völkermords, Aufklärung, die Suche nach den Verschollenen, und Schutz für die Gemeinschaft — auch gegen Abschiebungen von Jesiden aus Deutschland. Ihr Maßstab für den Abschluss ihrer eigenen Öffentlichkeitsarbeit ist nicht ein Denkmal:
-
-> *„Ich hoffe auf den Tag, an dem man sagt: Wir bauen Shingal wieder auf. Wenn das erreicht ist, habe ich auch meine Arbeit in der Öffentlichkeit getan."*
-
-Zur Heimat sagt sie zwei Sätze, die einander nicht aufheben: Der Irak ist ihre Heimat, Shingal ist ihre Heimat. Aber sie will nicht mehr dorthin. Wer das für einen Widerspruch hält, hat nie einen Ort verloren.
-
-Und in diesem Nebeneinander steht sie neben jenem Jugendlichen aus dem GfbV-Vortrag, der auf einer Bildungsreise sagte, er wolle nicht zurück, weil es dort immer nur um Trauriges gehe. Zwei junge Menschen, dieselbe Bewegung: den Ort lieben und ihn nicht betreten können.
+Am Schluss gibt der Film die Frage an die Zuschauer weiter: Was gibt euch Kraft?
 
 > [!question] Weitergedacht
-> Sie geht in Schulen, obwohl sie dort erkannt werden kann. *Was tun wir mit dem, was sie dort erzählt — und was hätte sie davon, wenn wir nichts damit tun?*
+> Nach der Stunde geht die Klasse nach Hause. *Was müsste in einer Schule geschehen, damit mehr bleibt als die Erinnerung an einen bewegenden Vormittag?*
+
+### Worauf sie hofft
+
+Diese Sätze stammen aus einem späteren Gespräch. Im Januar 2025 lief in Tübingen der Dokumentarfilm *Bêmal — Heimatlos*, in dem sie zu sehen ist, und sie war bei der Diskussion danach zu Gast. Das Tübinger Campusmagazin kupferblau gibt in seinem Bericht Sätze von ihr wieder ([kupferblau, 22.02.2025](https://kupferblau.de/2025/02/22/aus-der-asche-des-voelkermords-an-den-jesiden-jihan-alomar-und-david-koerzdoerfer-beim-tuedok-festival-in-tuebingen/)).
+
+> „Shingal sieht immer noch so aus wie vor zehn Jahren. Ich hoffe auf den Tag, an dem man sagt: ‚Wir bauen Shingal wieder auf.‘ Wenn das erreicht ist, habe ich auch meine Arbeit in der Öffentlichkeit getan.“
+
+Zurück will sie nicht. „Irak ist meine Heimat, Shingal ist meine Heimat. Aber ich will da nicht mehr hin“, sagt sie, denn dort habe sie das Schlimmste erlebt. In Tübingen sei sie inzwischen zu Hause. Und doch: „Natürlich ist die Angst da, aus Deutschland abgeschoben zu werden.“
+
+---
+
+## Was seither geschah
+
+*Stand: 23.12.2026. Was Jihan Alomar selbst seither öffentlich tut, steht in ihrer [[DenkerVita/Jihan Alomar|Vita]].*
+
+**Ihre Familie.** 2022 sagte sie, es gebe Angehörige, die „bis heute“ in Gefangenschaft seien. Ihre Schwester Sawsan wurde noch im selben Jahr gefunden und kam 2023 nach Deutschland. In *Bêmal* erzählt sie selbst davon. Der Vater und ein Bruder galten 2024 weiter als vermisst ([HÁWAR.help](https://www.hawar.help/en/project/advocacy/documentaries/documentary-bemal-where-is-our-yazidi-home/)). Neueres haben wir nicht gefunden.
+
+**Die Vermissten.** Das Rettungsbüro der Region Kurdistan zählt 6.417 Verschleppte und 3.595 Gerettete. Im November 2026 nannte es 2.822 Menschen, deren Schicksal ungeklärt ist; die Regionalregierung sprach im August von 2.526. Die Differenz entspricht genau den 296 Toten, die per DNA identifiziert und ihren Familien übergeben wurden, erklärt hat sie amtlich niemand ([964media, 14.11.2026](https://en.964media.com/55224/)). In gut zwei Jahren kamen 14 Gerettete dazu. Viele Vermisste vermutet das Büro in Syrien. Das Lager al-Hol, in dem immer wieder Jesidinnen gefunden wurden, ist seit Februar 2026 geschlossen. Zwei Verbände der jesidischen Frauenbewegung sagen, es sei nicht bekannt, wohin die Frauen gebracht wurden, die sich dort aus Angst nicht zu erkennen gegeben hatten ([ANF, eine der PKK nahestehende Agentur](https://english.anf-news.com/women/yazidi-women-s-organizations-call-for-international-search-for-missing-persons-88254)).
+
+**Die Toten.** 68 Massengräber waren im Sommer 2025 geöffnet. Der jesidische Aktivist Khairy Ali kannte da noch 25 weitere, von denen auch die Behörden wüssten und die niemand geborgen habe ([taz, 03.08.2025](https://taz.de/Aufarbeitung-des-Genozids-an-den-Jesiden/!6104340/)).
+
+**Bleiben dürfen.** 2025 schob Deutschland 793 Menschen in den Irak ab, im Jahr davor 699. Wie viele von ihnen Jesiden waren, wird nicht erfasst. Die Abschiebestopps einzelner Bundesländer sind ausgelaufen ([PRO ASYL, August 2026](https://www.proasyl.de/pressemitteilung/zwoelf-jahre-nach-dem-genozid-deutschland-muss-jesidinnen-endlich-dauerhafte-sicherheit-geben/)). Nordrhein-Westfalen bat den Bund im Februar 2026 um Zustimmung zu einem eigenen Aufnahmeprogramm für Jesidinnen und Jesiden, die schon im Land leben und ausreisen müssten. Das Bundesinnenministerium lehnte ab: Die Innenminister hätten 2024 keinen bundesweiten Abschiebestopp beschlossen, und das Programm käme einem solchen gleich ([Landtag NRW, Drucksache 18/19355](https://www.abschiebungsreporting.de/wp-content/uploads/2026/10/Bleiberecht-jesisische-Irakerinnen.pdf)). Im Bundestag liegen ein Gesetzentwurf der Grünen und ein Antrag der Linken für ein Bleiberecht. Die Sachverständigen stimmten in der Anhörung am 23. Februar überwiegend zu. Einer widersprach: Für die Jesiden im Irak sei das Signal fatal, ihre Zukunft liege nicht in der Heimat ([Bundestag](https://www.bundestag.de/dokumente/textarchiv/2026/kw09-pa-inneres-jesiden-1146374)). Eine Abstimmung haben wir bis heute nicht gefunden.
+
+**Shingal.** Im Juni 2026 lebten noch 97.271 Vertriebene in Lagern in der Region Kurdistan ([IOM und UNHCR](https://reliefweb.int/report/iraq/update-internal-displacement-iraq-june-2026)), in den Lagern um Dohuk und Zakho sind es vor allem Jesiden. Ende Oktober meldete die irakische Regierung, die jesidische Miliz YBS sei in den Staat eingegliedert. Eine neue Verwaltung für Sindschar, der Wiederaufbau und die Rückkehr der Vertriebenen stehen aus Sicht von Jesiden weiter aus ([Middle East Eye, 29.10.2026](https://www.middleeasteye.net/news/will-iraqs-latest-move-finally-resolve-sinjar-crisis)).
+
+**Gehört werden.** Am 16. November 2026 begann in Berlin eine Wahrheitskommission zum Völkermord mit den Aussagen von Überlebenden. Den Vorsitz hat die britische Menschenrechtsanwältin Helena Kennedy, Großbritannien bezahlt die Arbeit. Die Kommission tagt in Berlin, weil Deutschland viele Jesiden aufgenommen hat und bei der juristischen Aufarbeitung eine wichtige Rolle spielt. Die Empfehlungen sollen 2027 auch dem britischen Parlament vorliegen ([Deutschlandfunk](https://www.deutschlandfunk.de/wahrheitskommission-zum-voelkermord-an-den-jesiden-nimmt-arbeit-auf-104.html)).
 
 ---
 
 ## Faktencheck
 
-Geprüft wird hier ausschließlich der **historische Rahmen**. Der Erfahrungsbericht selbst ist ein Zeugnis, kein überprüfbarer Anspruch — er wird nicht bewertet (→ `.claude/rules/pipeline.md`).
+Was Jihan Alomar erlebt hat, ist ihr Zeugnis und wird hier nicht bewertet. Geprüft sind nur die Umstände, von denen sie und diese Note sprechen.
 
-> [!success] Bestätigt — Datum und Ablauf des Angriffs
-> Der Bundestagsbeschluss formuliert es wörtlich so: „In der Nacht vom 2. auf den 3. August 2014 führte der IS einen zentral geplanten, organisierten und koordinierten militärischen Angriff auf den Umkreis des Sinjar-Gebietes durch." Die Trennung nach Geschlecht und Alter, die Jihan Alomar schildert, ist dokumentiert und war noch systematischer, als ihr Bericht zeigen kann: Männer und Jungen über zwölf wurden erschossen, jüngere Jungen in Koranschulen umerzogen oder als Kindersoldaten rekrutiert, Mädchen und Frauen im gebärfähigen Alter versklavt. Quellen: [BT-Drs. 20/5228](https://dserver.bundestag.de/btd/20/052/2005228.pdf) · [bpb](https://www.bpb.de/kurz-knapp/hintergrund-aktuell/550977/2014-voelkermord-an-jesidinnen-und-jesiden/)
+> [!success] Bestätigt — Der Angriff und die Trennung der Familien
+> Der Bundestag schreibt in seinem Beschluss: „In der Nacht vom 2. auf den 3. August 2014 führte der IS einen zentral geplanten, organisierten und koordinierten militärischen Angriff auf den Umkreis des Sinjar-Gebietes durch.“ Die Kämpfer trennten Familien und töteten vor allem Männer und Jungen über zwölf; Mädchen und Frauen wurden versklavt, Jungen zu Kämpfern ausgebildet. Quellen: [BT-Drs. 20/5228](https://dserver.bundestag.de/btd/20/052/2005228.pdf) · [bpb](https://www.bpb.de/kurz-knapp/hintergrund-aktuell/550977/2014-voelkermord-an-jesidinnen-und-jesiden/)
 
-> [!success] Bestätigt — Versklavung als erklärtes Programm
-> Die von ihr wiedergegebenen Sätze der Täter („Ihr gehört jetzt uns", Zwangsverheiratung, Kinder) entsprechen der Feststellung der UN. Die Untersuchungskommission des Menschenrechtsrats zu Syrien — sie war zuständig, weil Tausende Jesidinnen nach Syrien verschleppt worden waren — nannte ihren Bericht vom 15. Juni 2016 „They came to destroy" und zählte unter den Mitteln der Zerstörung ausdrücklich die Trennung von Männern und Frauen sowie Maßnahmen, die die Geburt jesidischer Kinder verhindern sollten. Sexualisierte Gewalt war Mittel der Absicht, nicht Begleiterscheinung. Der Bundestag folgte 2023 im Übrigen nicht dieser Kommission, sondern der rechtlichen Bewertung des UN-Sonderermittlungsteams UNITAD. Quellen: [UN-Bericht A/HRC/32/CRP.2 (PDF)](https://www.ohchr.org/sites/default/files/Documents/HRBodies/HRCouncil/CoISyria/A_HRC_32_CRP.2_en.pdf) · [OHCHR-Pressemitteilung](https://www.ohchr.org/en/press-releases/2016/06/un-commission-inquiry-syria-isis-committing-genocide-against-yazidis)
+> [!warning] Nicht genau bekannt — Wie viele getötet und verschleppt wurden
+> Meist heißt es, mehr als 5.000 Menschen seien getötet und etwa 7.000 verschleppt worden, so auch bei der bpb. Eine Haushaltsbefragung in den Lagern kam 2015 auf rund 3.100 Getötete (Spanne 2.100 bis 4.400) und 6.800 Verschleppte (4.200 bis 10.800). Fast die Hälfte der Toten wurde demnach hingerichtet, die anderen starben während der Belagerung im Sindschar-Gebirge. Am Befund des Völkermords ändert die Spanne nichts. Quelle: [Cetorelli u. a. 2017, *PLOS Medicine*](https://doi.org/10.1371/journal.pmed.1002297) (Stichprobe von 1.300 Haushalten, hochgerechnet)
 
-> [!warning] Vereinfacht — der Beschluss stiftete keinen Gedenktag
-> Der Bundestag nahm am 19. Januar 2023 den Antrag 20/5228 („Anerkennung und Gedenken an den Völkermord an den Êzîdinnen und Êzîden 2014") einstimmig an — eingebracht von SPD, CDU/CSU, Grünen und FDP, angenommen ohne Gegenstimme (Plenarprotokoll 20/79, S. 9428 ff.). Die Anerkennung als Völkermord trägt also. Einen **Gedenktag am 3. August richtet der Beschluss dagegen nicht ein**: Der Volltext enthält keine solche Festlegung. Konkret gefordert werden ein Archiv- und Dokumentationszentrum sowie Unterstützung dafür, dass die êzîdische Gemeinde „sich selbst einen Ort der Erinnerung in Deutschland erschaffen" kann. Der 3. August ist der von der Diaspora, von Kommunen und vom Zentralrat getragene Jahrestag — die Bundesregierung selbst spricht vom „Jahrestag zur Erinnerung", nicht von einem Gedenktag. Quellen: [BT-Drs. 20/5228 (PDF)](https://dserver.bundestag.de/btd/20/052/2005228.pdf) · [Bundestag, 19.01.2023](https://www.bundestag.de/dokumente/textarchiv/2023/kw03-de-jesiden-927032)
+> [!success] Bestätigt — Die Absicht hinter der Versklavung
+> Die Untersuchungskommission des UN-Menschenrechtsrats zu Syrien stellte am 16. Juni 2016 fest, der IS begehe einen Völkermord an den Jesiden. Zu den Mitteln zählte sie sexuelle Versklavung und Maßnahmen, die verhindern sollten, dass jesidische Kinder geboren werden, darunter die Trennung von Männern und Frauen. Aus seiner Absicht habe der IS kein Geheimnis gemacht, sagte Kommissionsmitglied Carla Del Ponte. Der Bundestag stützte sich 2023 auf die rechtliche Bewertung eines anderen UN-Teams, der Ermittler von UNITAD. Deren Mandat endete am 17. September 2024 auf Wunsch der irakischen Regierung. Quellen: [UN-Menschenrechtsbüro, 16.06.2016](https://www.ohchr.org/en/press-releases/2016/06/un-commission-inquiry-syria-isis-committing-genocide-against-yazidis) · [BT-Drs. 20/5228](https://dserver.bundestag.de/btd/20/052/2005228.pdf) · [UNITAD zum Mandatsende](https://iraq.un.org/en/278785-statement-acting-special-adviser-and-head-unitad-conclusion-unitad-mandate) · [taz, 03.08.2025](https://taz.de/Aufarbeitung-des-Genozids-an-den-Jesiden/!6104340/)
 
-> [!success] Bestätigt — das Sonderkontingent, über das sie kam
-> Baden-Württemberg flog von März 2015 bis Januar 2016 rund 1.100 besonders schutzbedürftige, überwiegend jesidische Frauen und Kinder per Charterflug aus Erbil aus — Rechtsgrundlage § 23 Abs. 1 AufenthG. Ihre Einreise im Januar 2016 fällt damit in die letzte Gruppe des Programms. Quellen: [Wissenschaftlicher Dienst des Bundestags, WD 3-223/18 (PDF)](https://www.bundestag.de/resource/blob/568226/f4ff4bfb8e0cb4a5848ffa1603badcec/wd-3-223-18-pdf-data.pdf) · begleitende Studie zur Kohorte: [Rometsch-Ogioun El Sount, Denkinger u. a., *Frontiers in Psychiatry* 2018](https://doi.org/10.3389/fpsyt.2018.00562)
+> [!success] Bestätigt — Das Programm, über das sie kam
+> Mit dem Sonderkontingent holte Baden-Württemberg 2015 und 2016 rund 1.100 besonders schutzbedürftige Menschen aus dem Nordirak nach Deutschland, die meisten jesidische Frauen und Kinder. Quellen: [BT-Drs. 20/5228](https://dserver.bundestag.de/btd/20/052/2005228.pdf) · [Rometsch-Ogioun El Sount u. a. 2018, *Frontiers in Psychiatry*](https://doi.org/10.3389/fpsyt.2018.00562) (Begleitstudie)
 
-> [!success] Bestätigt — anerkannt und trotzdem abgeschoben
-> Der Beschluss von 2023 forderte die Bundesregierung auf, Jesiden „weiterhin unter Berücksichtigung ihrer nach wie vor andauernden Verfolgung und Diskriminierung im Rahmen des Asylverfahrens Schutz zu gewähren" (Ziffer III.19). Der Vollzug ging in die andere Richtung: Die bereinigte Schutzquote für irakische Jesiden fiel von fast 100 Prozent (2015) auf 48,6 Prozent (2022) und 53 Prozent (2023); 1.475 Schutzstatus wurden zwischen 2015 und 2022 widerrufen, 196 weitere 2023/24, Ende Februar 2025 waren 4.781 Widerrufsverfahren anhängig. Die Abschiebungen in den Irak stiegen von 27 (2020) auf 699 (2024), darunter 37 Kinder. In der Anhörung des Innenausschusses am 23. Februar 2026 war von bundesweit 5.000 bis 10.000 von Abschiebung bedrohten Jesiden die Rede.
->
-> Zwei Einschränkungen gehören dazu: Die Religionszugehörigkeit wird bei Abschiebungen nicht erfasst — jesidische Abschiebezahlen existieren nicht, belegt sind Einzelfälle. Und das BAMF hält selbst fest, dass für irakische Jesiden die Voraussetzungen des § 73 Abs. 3 AsylG vorliegen, ein Widerruf also „grundsätzlich" nicht erfolgen soll, weil eine Rückkehr angesichts des Völkermords „nicht zumutbar" sei. Die Praxis weicht damit nicht nur vom Bundestagsbeschluss ab, sondern von der Linie der eigenen Behörde. Quellen: [BT-Drs. 21/3601 (PDF)](https://dserver.bundestag.de/btd/21/036/2103601.pdf) · [BT-Drs. 21/3780 (PDF)](https://dserver.bundestag.de/btd/21/037/2103780.pdf) · [Anhörung Innenausschuss, 23.02.2026](https://www.bundestag.de/dokumente/textarchiv/2026/kw09-pa-inneres-jesiden-1146374) · [Mediendienst Integration](https://mediendienst-integration.de/artikel/wie-ist-die-situation-von-jesiden-in-deutschland.html)
+> [!warning] Umstritten — Wie sicher Jesiden in Deutschland sind
+> Der Beschluss von 2023 verlangt, Jesiden im Asylverfahren „weiterhin unter Berücksichtigung ihrer nach wie vor andauernden Verfolgung und Diskriminierung“ Schutz zu gewähren. Trotzdem erhielten 2023 nur 53 Prozent der irakischen Jesiden einen Schutzstatus, 2015 waren es fast alle. Wer den Schutz einmal hat, behält ihn meistens: Von Januar bis November 2025 prüfte das Bundesamt 3.280 Fälle und widerrief oder nahm ihn in 165 zurück, das sind fünf Prozent. 2.944 Prüfungen waren Ende November 2025 noch offen. Nach einer früheren Antwort der Bundesregierung geht das Amt dabei davon aus, dass ein Widerruf bei Jesiden aus dem Irak „grundsätzlich“ unterbleiben soll, weil ihnen die Rückkehr nach dem Völkermord „nicht zumutbar“ sei. Wie viele Jesiden abgeschoben werden, weiß niemand genau, weil die Religion dabei nicht erfasst wird; in der Anhörung des Bundestags berichteten Sachverständige von solchen Fällen, und eine von ihnen, die Anwältin Caroline Mohrs, sprach von 5.000 bis 10.000 Jesiden, denen die Abschiebung drohe. Quellen: [BT-Drs. 21/3780](https://dserver.bundestag.de/btd/21/037/2103780.pdf) · [BT-Drs. 21/3601](https://dserver.bundestag.de/btd/21/036/2103601.pdf) · [Mediendienst Integration](https://mediendienst-integration.de/artikel/wie-ist-die-situation-von-jesiden-in-deutschland.html) · [Bundestag, 23.02.2026](https://www.bundestag.de/dokumente/textarchiv/2026/kw09-pa-inneres-jesiden-1146374)
 
-> [!warning] Uneindeutig — Dauer der Gefangenschaft
-> Sie selbst spricht im Film von zehn Monaten. Eine andere veröffentlichte Darstellung nennt acht Monate. Die Abweichung ist für den Sachverhalt ohne Bedeutung und typisch für Erinnerungen an eine Zeit ohne Kalender; hier gilt ihre eigene Angabe. *Keine unabhängige Dokumentation möglich.*
+> [!info] Zur Einordnung — Kein amtlicher Gedenktag
+> Mit der Anerkennung hat der Bundestag keinen Gedenktag eingerichtet. Der Beschluss fordert ein Archiv- und Dokumentationszentrum und will die jesidische Gemeinde dabei unterstützen, „sich selbst einen Ort der Erinnerung in Deutschland zu erschaffen“. Quelle: [BT-Drs. 20/5228](https://dserver.bundestag.de/btd/20/052/2005228.pdf)
 
-> [!warning] Offen — der Vater, die Schwester, die Vermissten
-> Ihr Vater und ein Bruder gelten seit dem 3. August 2014 als vermisst; zum Vater ist kein belastbarer Stand nach 2024 auffindbar. Ihre Schwester Sawsan wurde nach acht Jahren wiedergefunden — nach öffentlichen Darstellungen etwa fünf Jahre IS-Sklaverei und rund drei Jahre versteckt im syrischen Lager Al-Hol — und kam 2023 nach Deutschland; belegt ist das nur über HÁWAR.help und den Film *Bêmal*, nicht unabhängig.
->
-> Für die übrigen Verschollenen gibt es Suche und es gibt Ergebnisse: Von 6.417 Verschleppten wurden 3.590 gerettet, rund 2.600 gelten weiter als vermisst; 68 Massengräber sind geöffnet. Die Suche stockt aber — ein jesidischer Aktivist kennt 25 weitere Gräber, deren Lage die Behörden kennen und die nicht geborgen werden, und das UN-Ermittlungsteam UNITAD musste seine Arbeit am 17. September 2024 auf Wunsch der irakischen Regierung einstellen. Es fehlt also nicht das Suchen, sondern die Werkzeuge dafür. Quellen: [taz, 03.08.2025](https://taz.de/Aufarbeitung-des-Genozids-an-den-Jesiden/!6104340/) · [Rettungsbüro der KRG: 3.590 gerettet, 2.554 vermisst](https://channel8.com/english/news/41918) · [UNITAD, Mandatsende](https://www.unitad.un.org/news/statement-acting-special-adviser-and-head-unitad-conclusion-unitad-mandate) · [PRIF Blog — Zehn Jahre nach dem Genozid](https://blog.prif.org/2024/08/02/zehn-jahre-nach-dem-genozid-die-fortdauernde-krise-der-jesiden/)
+> [!info] Zur Einordnung — Abweichende Angaben
+> Die Dauer ihrer Gefangenschaft nennt sie mit zehn Monaten, ebenso HÁWAR.help und die Münchner Kammerspiele; bei kupferblau stehen acht. Wir folgen ihr. Im Film spricht sie von ihrem Vater und seinen drei Brüdern, HÁWAR.help von ihrem Vater und einem Bruder. Beides kann stimmen, wir haben es nicht zusammengerechnet.
 
 ---
 
 ## Weiterführende Quellen
 
-*Aus der Video-Beschreibung:*
+*Von ihr und mit ihr:*
 
-- [TRU DOKU (funk)](https://www.youtube.com/@TRUDOKU) — Dokuformat des öffentlich-rechtlichen Jugendangebots funk; das Video enthält einen eigenen Hinweis auf retraumatisierendes Material
-- Fassung in der [ZDF-Mediathek](https://www.zdf.de/funk/tru-doku-12074/funk-gefangen-vom-islamischen-staat-jihan-18-ueberlebt-genozid-i-tru-doku-102.html)
-
-*Zu ihrer Arbeit:*
-
-- Jihan Alomar und Marvin Jiyan Balletshofer, in Zusammenarbeit mit Zinê Balletshofer und Bêrîvan Kaya: *Dankbarkeit — Die schlimmste Zeit meines Lebens* (MARBA, Tübingen; 4. Auflage 2022, 159 S., ISBN 978-3-949121-04-3) — die Erlöse gehen an HÁWAR.help, sie verdient daran nichts. *Kein Buchhandelslink: die Verkaufsseite ist offline. Nachweis über die Deutsche Nationalbibliothek:* [d-nb.info/1238260837](https://d-nb.info/1238260837) *— dort ist unter dieser ISBN die 4. Auflage von 2022 geführt; die Erstausgabe 2021 erscheint nur als Neuerscheinungsmeldung.*
-- [HÁWAR.help](https://www.hawar.help/) — Menschenrechtsorganisation von [[DenkerVita/Duezen Tekkal|Düzen Tekkal]] und ihren Geschwistern, für die Alomar als Wertebotschafterin arbeitet ([Spenden](https://www.hawar.help/de/spenden/))
-- [BÊMAL — Wo ist unsere jesidische Heimat?](https://www.hawar.help/en/project/advocacy/documentaries/documentary-bemal-where-is-our-yazidi-home/) — Dokumentarfilm (2024), in dem sie und ihre Schwester Sawsan auftreten
-- [Aus der Asche des Völkermords: Jihan Alomar und David Körzdörfer beim tüDOK-Festival](https://kupferblau.de/2025/02/22/aus-der-asche-des-voelkermords-an-den-jesiden-jihan-alomar-und-david-koerzdoerfer-beim-tuedok-festival-in-tuebingen/) — Tübinger Campusmagazin, 2025
-- [„Den Blick dahin richten, wo nicht hingeschaut wird"](https://www.hawar.help/de/school-talk-guetersloh/) — HÁWAR.help über den School Talk am Städtischen Gymnasium Gütersloh, 04.05.2022 (der Termin, den die Reportage begleitet)
-- [Von der Sklaverei zur Schriftstellerin](https://s-j-a.org/blog/jihan-alomar-aus-shingal-von-der-sklaverei-zur-schriftstellerin/) — ausführliches Interview
-- [Dankbarkeit — ein Portrait von Jihan Alomar](https://www.hawar.help/de/dankbarkeit-ein-portrait-von-jihan-alomar/) — Kurzdokumentation
-- [Jihan Alomar als Referentin](https://www.cducsu.de/veranstaltungen/referenten/jihan-alomar) — Nachweis ihrer Arbeit im parlamentarischen Raum
+- *Dankbarkeit. Die schlimmste Zeit meines Lebens*, ihre Erinnerungen, aufgeschrieben mit Marvin Jiyan und Zînê Balletshofer (MARBA Verlag, Tübingen 2021, [ISBN 978-3-949121-04-3](https://www.genialokal.de/suche/?q=9783949121043)). Ein großer Teil der Einnahmen geht an HÁWAR.help.
+- [Interview der Stelle für Jesidische Angelegenheiten](https://s-j-a.org/blog/jihan-alomar-aus-shingal-von-der-sklaverei-zur-schriftstellerin/), April 2022
+- [Bericht vom tüDOK-Festival](https://kupferblau.de/2025/02/22/aus-der-asche-des-voelkermords-an-den-jesiden-jihan-alomar-und-david-koerzdoerfer-beim-tuedok-festival-in-tuebingen/), kupferblau, 22.02.2025
+- [*Bêmal — Heimatlos*](https://www.hawar.help/en/project/advocacy/documentaries/documentary-bemal-where-is-our-yazidi-home/), Dokumentarfilm von Düzen Tekkal und David Körzdörfer, 2024
+- [Bericht einer Lehrerin](https://www.hawar.help/de/school-talk-guetersloh/) über einen School Talk in Gütersloh, 04.05.2022, wenige Wochen nach der Reportage
+- [HÁWAR.help](https://www.hawar.help/de/), die Menschenrechtsorganisation von [[DenkerVita/Duezen Tekkal|Düzen Tekkal]] ([Spenden](https://www.hawar.help/de/spenden/))
 
 *Zum Hintergrund:*
 
-- [Erklärung des Beauftragten der Bundesregierung für Religions- und Weltanschauungsfreiheit zum 11. Jahrestag des Genozids](https://www.auswaertiges-amt.de/de/newsroom/erinnerung-genozid-jesiden-2729330) — Auswärtiges Amt, 03.08.2025
-- [BT-Drs. 20/5228](https://dserver.bundestag.de/btd/20/052/2005228.pdf) — der Anerkennungsbeschluss im Volltext; Ziffer III.19 ist der Schutzauftrag
-- [BT-Drs. 21/3601](https://dserver.bundestag.de/btd/21/036/2103601.pdf) · [BT-Drs. 21/3780](https://dserver.bundestag.de/btd/21/037/2103780.pdf) — Abschiebezahlen, Schutzquoten, Widerrufsverfahren und die Linie des BAMF
-- [taz — In der Erde und in den Gerichtssälen](https://taz.de/Aufarbeitung-des-Genozids-an-den-Jesiden/!6104340/) — Bestandsaufnahme zum elften Jahrestag: Massengräber, Korruptionsvorwurf, deutsche Völkerstrafprozesse
-- [Mediendienst Integration — Wie ist die Situation von Jesiden in Deutschland?](https://mediendienst-integration.de/artikel/wie-ist-die-situation-von-jesiden-in-deutschland.html) — dichteste Zahlenübersicht mit Einzelnachweisen
+- [BT-Drs. 20/5228](https://dserver.bundestag.de/btd/20/052/2005228.pdf), der Beschluss zur Anerkennung im Volltext
+- [In der Erde und in den Gerichtssälen](https://taz.de/Aufarbeitung-des-Genozids-an-den-Jesiden/!6104340/), taz, 03.08.2025, über Massengräber und die deutschen Prozesse gegen IS-Täter
+- [Zehn Jahre nach dem Genozid](https://blog.prif.org/2024/08/02/zehn-jahre-nach-dem-genozid-die-fortdauernde-krise-der-jesiden/), PRIF Blog, 02.08.2024
+- [Erklärung zum 11. Jahrestag](https://www.auswaertiges-amt.de/de/newsroom/erinnerung-genozid-jesiden-2729330), Auswärtiges Amt, 03.08.2025
 
 ---
 
@@ -242,51 +244,57 @@ Geprüft wird hier ausschließlich der **historische Rahmen**. Der Erfahrungsber
 
 ### → [[GfbV — Jesidische Familien in der Diaspora]]
 
-Das Programm, gesehen von innen. Dort berichten die Helferinnen des Sonderkontingents; hier spricht eine, die darüber kam — im Januar 2016, in der letzten Gruppe der Charterflüge. Was dort als Befund erscheint (Kinder, die Behördengänge übernehmen; Geschwister, die freigekauft werden müssen), hat hier ein Gesicht.
+Zwei Frauen, die in Baden-Württemberg und Schleswig-Holstein Familien aus den Sonderkontingenten begleitet haben, erzählen, was nach der Ankunft kam: Kinder, die für ihre Mütter zu den Behörden gingen, und Väter, die nicht nachkommen durften. Wer wissen will, wie das Programm von der anderen Seite aussah, liest dort weiter.
 
 ### → [[Duezen Tekkal — Deutschland ist bedroht]]
 
-Die direkte institutionelle Linie: Tekkal flog 2014 in das Massaker und gründete daraus HÁWAR.help — Alomar ist heute Wertebotschafterin dieser Organisation und spielt in Tekkals Film *Bêmal* mit. Eine Journalistin macht aus einer Katastrophe einen Verein, und ein Kind aus derselben Katastrophe macht daraus zehn Jahre später Bildungsarbeit.
+Düzen Tekkal, selbst Jesidin, flog im August 2014 als Journalistin in den Nordirak und gründete danach mit ihren Geschwistern HÁWAR.help. Mit dieser Organisation geht Jihan Alomar in Schulen, und in Tekkals Film *Bêmal* ist sie mit ihrer Schwester zu sehen.
 
 ### → [[Malala Yousafzai — Ein optimistischer Blick auf die Zukunft der Maedchenbildung|Malala Yousafzai — Die Zukunft der Mädchenbildung]]
 
-Die engste Brücke im Bestand: zwei Mädchen, denen ihr Geschlecht zur Ursache der Gefahr wurde — die abgeschnittenen Haare, das Schulverbot —, die als Minderjährige entschieden, öffentlich zu sprechen, obwohl das Sprechen sie erkennbar macht, und die beide das Klassenzimmer als Instrument wählten. Die Reibung ist scharf: Malalas Hoffnung blickt nach vorn, Alomars „Dankbarkeit" ist die härteste Vokabel, die für einen offenen Verlust zu finden war.
+Malala Yousafzai schrieb als Elfjährige anonym darüber, wie die Taliban Mädchen die Schule verboten. Jihan Alomar trat mit siebzehn an die Öffentlichkeit. Beide sprachen, obwohl es gefährlich sein konnte, und bei beiden führt der Weg in die Schule: Die eine kämpft darum, dass Mädchen hineindürfen, die andere erzählt dort. Nebeneinander gestellt haben wir sie.
+
+### → [[Jens-Christian Wagner — Buchenwald und deutsche Erinnerung]]
+
+Wagner leitet die Stiftung Gedenkstätten Buchenwald und Mittelbau-Dora. Seine Arbeit muss zunehmend ohne die auskommen, die dabei waren. In einer Klasse, vor der Jihan Alomar steht, kann man noch fragen.
 
 ### → [[Ece Temelkuran — So beginnt Faschismus in Amerika]]
 
-Temelkuran liefert den Begriff für Alomars zwei Sätze, die einander nicht aufheben: *unhomed* — Heimatlosigkeit als Zustand, nicht als Ortswechsel. Und die Umkehrung dazu: Temelkurans Anwalt bat sie, im Exil zu schweigen, Schweigen als Preis des Bleiberechts. Alomar zahlt den umgekehrten Preis und spricht, obwohl es sie gefährdet.
+*Unhomed* nennt Temelkuran das Gefühl, kein Zuhause mehr zu haben, und meint damit mehr als den Wechsel des Ortes. Bei Jihan Alomar passt das Wort nur zum Teil. Shingal nennt sie Heimat und will nicht zurück, in Tübingen ist sie zu Hause.
 
 ### → [[Helen Keller — Voelkerrecht zahnloser Tiger|Helen Keller — Völkerrecht, ein zahnloser Tiger?]]
 
-Kellers Kernargument doppelt geprüft. Ihr Bild vom Recht, das still im Alltag wirkt, ohne Gebiss zu zeigen, ist genau das, was Alomar als Überraschung benennt — Frieden, Rechte für jeden, Bildung —, weil sie das Fehlen kennt. Und Kellers These, Feststellungen ohne Vollstreckung seien mehr als Symbolik, hat hier ihren Härtefall: UN und Bundestag haben anerkannt, UNITAD wurde auf Wunsch Bagdads geschlossen, und die Schutzquote fiel auf gut die Hälfte.
+Die Völkerrechtlerin Helen Keller sagt, die Anerkennung eines Unrechts helfe Opfern auch dann, wenn sie nur symbolisch sei. Der Beschluss des Bundestags von 2023 ist ein Prüfstein dafür, so unsere Einordnung: Die Anerkennung steht, um den Schutz wird weiter gestritten.
 
 ### → [[Herfried Münkler — Muss es Kriege geben]]
 
-Erklärung trifft Zeugnis. Münkler leitet den Frauenraub strukturell her — Frauen als knappes Gut, Krieg als Lizenz zum Zugriff, die Linie von der Ilias bis zur Ukraine. Alomar gibt die Sätze der Täter im Futur wieder („ihr werdet, ihr müsst") und zeigt damit, was Münklers Ableitung nicht erfasst: Hier war die Gewalt das erklärte Programm einer Auslöschung, mit der nächsten Generation als Ziel — kein Kriegsbegleitumstand alter Herkunft.
+Münkler leitet den Frauenraub im Krieg aus der frühen Geschichte her, von der Ilias bis zur Gegenwart. Im Fall des IS reicht das nach unserer Lesart nicht: Die UN-Kommission sah in der Versklavung ein Mittel, eine ganze Gemeinschaft zu zerstören.
 
 ### → [[Patrick Legun — Die Ziegelsklaven von Lahore]]
 
-Beide Notes stellen dieselbe unbequeme Frage an die Befreiung. Legun begleitet einen Freikauf von Menschen, deren Schulden rechtlich längst nicht bestehen; Alomar wurde gekauft und kam über einen Täter frei, der seine eigenen Leute für Geld verriet. Zweimal läuft der Ausweg über den Markt, weil das Recht nicht existiert — und beide Male bleibt offen, was das über die Ordnung sagt, die die Rettung nicht leisten konnte.
+Auch dort kommt eine Familie durch Geld frei. Beide Male half kein Gericht, sondern jemand, der bezahlte. Der Vergleich endet da, denn die Umstände haben wenig gemein.
 
 ### → [[Yonatan Zeigen — A Place For Us All]]
 
-Beide machen aus einem Verlust öffentliche Arbeit. Zeigens Mutter galt nach dem 7. Oktober 2023 gut fünf Wochen lang als Geisel, dann kam die Bestätigung ihres Todes. Alomars Vater ist seit 2014 vermisst, und zu ihren Forderungen gehört die Suche nach den Verschollenen.
-
-### → [[Adam Johnson - How to Sell a Genocide|Adam Johnson — How to Sell a Genocide]]
-
-Johnson misst, wie Desinteresse hergestellt wird — zwei Jahre Sonntags-Talkshows ohne eine einzige palästinensische Stimme. Alomar benennt dieselbe Maschine von der anderen Seite: Ihre größte Angst war nicht der IS, sondern dass die Menschen kein Interesse zeigen. Sie hat sich eine Schulaula genommen, ohne auf ein Mikrofon zu warten.
+Zeigens Mutter wurde am 7. Oktober 2023 ermordet; gut fünf Wochen lang galt sie als Geisel, bis die Gewissheit kam. Jihan Alomars Vater ist seit 2014 vermisst, 2024 gab es noch keine Gewissheit. Beide sprechen öffentlich weiter.
 
 ### → [[Konstantin Flemig — Verschleppte Kinder der Ukraine#Bewertung ist nicht Urteil|Konstantin Flemig — Bewertung ist nicht Urteil]]
 
 Umerziehung und militärische Ausbildung belegt der Yale-Bericht auch für einen Teil der Kinder, die Russland aus der Ukraine weggebracht hat. Dort aber spricht der Täter von Rettung, und ob es Völkermord ist, hängt an einer Absicht, die erst ein Gericht feststellen müsste. Die Gegenüberstellung ist unsere.
+
+### → [[Panorama/Wer bestimmt wie erinnert wird]]
+
+Das Panorama fragt, wem ein Gedenktag gehört, und führt Jihan Alomar als eine seiner Stimmen.
 
 ---
 
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte
-> - Sie sagt, ihre größte Angst sei gewesen, dass die Menschen kein Interesse zeigen. *Woran würde sie merken, dass wir welches haben — und käme sie dann noch in Schulen gehen müssen?*
-> - Ihre Rettung lief über einen bestechlichen Täter, nicht über eine Institution. *Was heißt es für unser Vertrauen in Recht, dass in diesem Fall nur die Korruption funktionierte?*
-> - Der Irak ist ihre Heimat, und sie will nicht dorthin. *Welche Orte trage ich in mir, die ich nicht mehr betreten könnte, ohne etwas zu verlieren?*
-> - Der Bundestag hat 2023 einstimmig Schutz für Jesiden verlangt; seither sank die Schutzquote auf gut die Hälfte, und tausende Widerrufsverfahren laufen. *Was fehlt, damit ein einstimmiger Parlamentsbeschluss den Vollzug bindet — und wenn nichts ihn bindet, was war er dann?*
-> - Sie war zehn und suchte ein Haus nach Handys ab, während der Mann, der sie besaß, fort war. *Warum erzählen wir Überlebende meist als Gerettete und selten als Handelnde?*
+> - Ein Parlament erkennt einen Völkermord einstimmig an. *Was schuldet ein Staat den Überlebenden, nachdem er das Wort ausgesprochen hat, und wer darf das einfordern?*
+> - In der Anhörung hieß es, ein Bleiberecht sage den Jesiden im Irak, ihre Zukunft liege woanders. *Lässt sich beides zugleich wollen, dass Menschen hier sicher sind und dass ihre Heimat wieder bewohnbar wird? Und wer zahlt den Preis, wenn man nur eines davon tut?*
+> - Eine Wahrheitskommission hört zu und gibt Empfehlungen, ein Gericht verurteilt. *Was kann das Zuhören, was ein Urteil nicht kann? Und wo wird es zum Ersatz für etwas, das fehlt?*
+> - Wer vor Fremden vom Schlimmsten erzählt, gibt etwas her. *Was schulden wir als Zuhörer, und erlauben wir einer Zeugin auch, irgendwann damit aufzuhören?*
+
+> [!note] Korrigiert am 23.12.2026
+> Diese Note wurde am Film neu geschrieben. Mehrere Sätze standen anders da, als Jihan Alomar sie sagt: Ihre Angst kam auch aus dem, was sie selbst erlitt, nicht nur vom Zusehen. Das Buch wollte sie schreiben, Marvin schlug vor, es gemeinsam zu tun. Dass ihre erste Angst nicht dem IS gelte, hat sie nie gesagt. „Vier Forderungen“ hatten wir ihr zugeschrieben, als ihre belegt ist davon nur die Aufklärung. Aus dem Buch liest sie selbst, und der Schulbesuch im Film ist nicht der in Gütersloh. Außerdem klang es bei uns, als verlören Jesiden ihren Schutzstatus reihenweise; von Januar bis November 2025 blieb er bei Jesiden aus dem Irak in 95 Prozent der geprüften Fälle bestehen.

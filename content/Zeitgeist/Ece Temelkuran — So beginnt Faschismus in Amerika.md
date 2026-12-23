@@ -398,7 +398,7 @@ Temelkurans Warnung im Vollzug angekommen: Die Sprache, die tödliche Gewalt dec
 
 ### → [[Jihan Alomar — Gefangen vom Islamischen Staat]]
 
-Der Begriff *unhomed* findet dort seinen Fall: Jihan Alomar sagt, der Irak sei ihre Heimat und Shingal sei ihre Heimat — und sie wolle nicht mehr dorthin. Heimatlosigkeit als Zustand, nicht als Ortswechsel. Dazu die Umkehrung: Temelkurans Anwalt riet ihr im Exil, sich zurückzuhalten, Schweigen als Preis des Bleiberechts. Alomar zahlt den umgekehrten Preis und spricht, obwohl es sie gefährdet.
+Auf Jihan Alomar passt der Begriff *unhomed* nur zum Teil, so unsere Lesart. Sie nennt den Irak und Shingal ihre Heimat und will nicht mehr dorthin, in Tübingen aber sei sie inzwischen zu Hause. Dazu ein Gegenstück: Temelkurans Anwalt riet ihr im Exil, sich zurückzuhalten, Schweigen als Preis des Bleiberechts. Alomar spricht öffentlich, obwohl jemand vom IS sie erkennen könnte, wie sie selbst sagt.
 
 ### → [[KALAYO — Epstein-Zensur nachgewiesen, Blanche vor dem Senat]]
 

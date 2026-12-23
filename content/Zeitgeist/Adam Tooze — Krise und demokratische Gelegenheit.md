@@ -47,7 +47,7 @@ Quelle: [Krise und demokratische Gelegenheit | Adam Tooze, Maja Göpel und Jagod
 >
 > → [[DenkerVita/Adam Tooze|DenkerVita]]
 >
-> **Maja Göpel** (*1976*) — Politische Ökonomin und Transformationsforscherin, 2009–2020 Generalsekretärin des WBGU, Mitgründerin von Scientists for Future, Gastgeberin der Utopie-Konferenz. Sie hat die Berliner Erklärung ebenfalls unterschrieben und verteidigt sie hier gegen Tooze.
+> **Maja Göpel** (*1976*) — Politische Ökonomin und Transformationsforscherin, 2017–2020 Generalsekretärin des WBGU, Mitgründerin von Scientists for Future, Gastgeberin der Utopie-Konferenz. Sie hat die Berliner Erklärung ebenfalls unterschrieben und verteidigt sie hier gegen Tooze.
 >
 > → [[DenkerVita/Maja Goepel|DenkerVita]]
 >
@@ -328,7 +328,7 @@ Tooze spricht an diesem Morgen Mouffes Sprache: Konsenspolitik als Entpolitisier
 
 ### → [[Adam Tooze und Maja Goepel — Die Polykrise]]
 
-Dasselbe Paar, zwei Jahre später, beim Surplus-Abend 2026. Dort führt Göpel die Definitionsmacht für die Ökonomie aus, und Tooze zweifelt, ob die grüne Modernisierung als Antwort noch trägt. Lüneburg 2024 ist die politische Vorgeschichte: Schon hier warnt Tooze vor der „Sehnsucht nach Nachhaltigkeit“, und schon hier streiten die beiden, ob sich ein Ziel jenseits der Lager formulieren lässt. 2026 sind sie sich in der Diagnose näher, in der Frage nach dem Wir nicht.
+Dasselbe Paar, zwei Jahre später, beim Surplus-Abend 2026. Dort führt Göpel die Definitionsmacht für die Ökonomie aus, und Tooze fragt, warum wir seit fast dreißig Jahren dieselbe Antwort geben, die grüne Modernisierung; eine bessere sieht er nicht. Lüneburg 2024 ist die politische Vorgeschichte: Schon hier warnt Tooze vor der „Sehnsucht nach Nachhaltigkeit“, und schon hier streiten die beiden, ob sich ein Ziel jenseits der Lager formulieren lässt. 2026 sind sie sich in der Diagnose näher, in der Frage nach dem Wir nicht.
 
 ### → [[Goepel, Bleisch, El-Mafaalani, Schmitt — Verhaerten ueberall, und nun]]
 

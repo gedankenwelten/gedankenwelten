@@ -176,7 +176,7 @@ Die Lücke zwischen Investition und Erlös, die Janssen von der Käuferseite nac
 
 ### → [[Zeitgeist/Adam Tooze und Maja Goepel — Die Polykrise|Adam Tooze und Maja Göpel — Die Polykrise]]
 
-Dieselbe Zirkularität vom anderen Ende gesehen: Göpel beschreibt KI-Systeme, die „nur noch durch Schulden und sich gegenseitig stützende Kredite“ vorwärtsrasen — und stellt die Frage, die die Investitionslogik offen lässt: Wenn möglichst viele Menschen ersetzt werden, wer kauft dann noch das Produzierte?
+„Du musst so viel KI benutzen, wie du nur kannst“, sagt Göpel in ihrer Keynote über die Arbeit in den amerikanischen Tech-Konzernen, erst um sich ersetzbar zu machen, dann um die Modelle zu trainieren. Janssen erzählt hier den Fall dazu, die Rangliste der Token-Verbraucher bei Amazon. Göpels Gegenvorschlag heißt *Shallow AI*: Für viele Aufgaben reiche eine leichte KI, die weniger Ressourcen verbraucht.
 
 ### → [[Zeitgeist/rp26 — KI-Industriepolitik richtig gemacht]]
 

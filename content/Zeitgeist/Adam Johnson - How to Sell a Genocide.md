@@ -257,10 +257,6 @@ Krüger zählte 2014 die O-Töne zum Maidan in Tagesschau und heute nach derselb
 
 ---
 
-### → [[Jihan Alomar — Gefangen vom Islamischen Staat]]
-
-Dieselbe Maschine von der anderen Seite gesehen. Hier wird gemessen, wie Desinteresse hergestellt wird — zwei Jahre Sonntags-Talkshows ohne eine einzige palästinensische Stimme. Dort sagt eine Überlebende, ihre größte Angst sei nicht der IS gewesen, sondern dass die Menschen kein Interesse zeigen. Sie hat sich eine Schulaula genommen, ohne auf ein Mikrofon zu warten.
-
 ### → [[Ami Ayalon — Wir haben den Krieg gewonnen]]
 
 Ein ernsthafter Widerspruch, den auszuhalten sich lohnt: Johnson hält den Genozid für erwiesen und die Weigerung, ihn zu benennen, für die eigentliche Komplizenschaft. Ayalon — der die israelische Kriegführung Kriegsverbrechen nennt und sich für Gaza schämt — verweigert genau diese Benennung als juristisch unzulässig.

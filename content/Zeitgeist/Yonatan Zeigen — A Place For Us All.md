@@ -292,7 +292,7 @@ Martin Buber warb seit den zwanziger Jahren für einen gemeinsamen Staat zweier 
 
 ### → [[Jihan Alomar — Gefangen vom Islamischen Staat]]
 
-Beide machen aus einem Verlust öffentliche Arbeit. Zeigens Mutter galt gut fünf Wochen lang als Geisel, dann kam die Bestätigung ihres Todes. Alomars Vater ist seit dem 3. August 2014 vermisst, und zu ihren Forderungen gehört die Suche nach den Verschollenen.
+Beide machen aus einem Verlust öffentliche Arbeit. Zeigens Mutter galt gut fünf Wochen lang als Geisel, dann kam die Bestätigung ihres Todes. Jihan Alomars Vater ist seit dem 3. August 2014 vermisst.
 
 ### → [[Aladin El-Mafaalani — Kinder als diskriminierte Minderheit (taz lab 2025)]]
 

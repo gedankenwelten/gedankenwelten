@@ -326,7 +326,7 @@ Ab dort trennen sie sich, und die Trennung ist lehrreich. Fischer benennt, wer d
 
 ### → [[Adam Tooze und Maja Goepel — Die Polykrise|Adam Tooze und Maja Göpel — Die Polykrise]]
 
-Göpel liefert die Zahl, die Fischers Argument institutionell erdet: nicht Greenpeace, sondern die EZB rechnet vor, dass rund 72 Prozent der Unternehmen im Euroraum kritisch von mindestens einer Ökosystemleistung abhängen. Vor allem aber hat Göpel Fischers Schlusskapitel Jahre früher als Szenario aufgeschrieben — die dystopische Bahn der Digitalisierung war „konzentrierte Kontrolle über knappe Ressourcen durch bessere Beobachtung: wo sind die fruchtbarsten Böden, wo die dicksten Wälder?". Fischers Wilderer, der weiß, wo der Walhai in drei Tagen sein wird, ist dieselbe Bahn im Kleinen und in der Gegenwart. Göpels Einwand gegen das Einpreisen der Natur schärft Fischers Strategie von außen: Wer knapper werdende Bestände besitzt, verdient am Schrumpfen — die Frage ist nicht, *ob* man Knappheit bepreist, sondern wem der Bestand gehört.
+Göpel zitiert die Europäische Zentralbank: Rund 72 Prozent der Unternehmen im Euroraum hängen kritisch von mindestens einer Ökosystemleistung ab. Und sie beschreibt eine schlechte Bahn der Digitalisierung, in der man Ressourcen besser kontrollieren kann, weil man besser beobachtet, „wo sind denn die fruchtbarsten Böden oder die dicksten Wälder“. Fischers Wilderer, der weiß, wo der Walhai in drei Tagen sein wird, ist ein Beispiel dafür im Kleinen, so unsere Einordnung. Gegen das Einpreisen der Natur hat Göpel einen Vorbehalt: Wer knapper werdende Bestände besitzt, verdient am Schrumpfen.
 
 ### → [[Tilo Wesche - Rechte der Natur Eigentum Kolonialismus|Tilo Wesche — Rechte der Natur, Eigentum und Kolonialismus]]
 

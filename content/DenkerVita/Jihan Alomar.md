@@ -1,6 +1,7 @@
 ---
 title: Jihan Alomar — DenkerVita
 description: "Mit zehn vom IS verschleppt, mit siebzehn an die Öffentlichkeit: Jihan Alomar erzählt in Schulen, was ihrem Volk geschah, und hofft, dass man Shingal wieder aufbaut."
+raetsel: "Eine Stadt aus Worten, bis wieder eine aus Steinen steht."
 tags: [denker-vita, menschenrechte, jesiden, irak, zeitzeugnis]
 aktualisiert: 2026-11-23
 ---

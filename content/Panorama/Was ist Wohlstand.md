@@ -93,7 +93,7 @@ Wie umkämpft schon das BIP selbst ist, zeigt der Streit um das, was fehlt. Wer 
 **Die Stimmen**
 
 - **[[Maja Goepel und Achim Truger — Wachstum NEU DENKEN#Das Buch, das niemand aufschlägt|Achim Truger]]:** Die Indikatoren gibt es längst, der Sachverständigenrat hat sie gebaut und nicht benutzt, *„es bestimmt dann gar nicht das eigene Handeln“*.
-- **[[Adam Tooze und Maja Goepel — Die Polykrise#Die Richtung, nicht die Höhe|Maja Göpel]]:** *„Wachstum hat nicht nur eine Höhe, sondern eine Richtung“*; wer die Metrik besetzt, braucht das Argument nicht mehr.
+- **[[Adam Tooze und Maja Goepel — Die Polykrise#Die Richtung, nicht die Höhe|Maja Göpel]]:** *„Wachstum hat nicht nur eine Höhe, sondern eine Richtung“*; wer es wieder nur als Höhe bespricht, überlässt anderen die Macht zu bestimmen, was Wirtschaft sein soll.
 - **[[Maurice Hoefgen — Marcel Fratzscher entlarvt 10 Wirtschaftsmythen#Wachstum — und eine Warnung nach links|Maurice Höfgen]]:** *„Das Bruttoinlandsprodukt wächst, wenn ich das Auto vor die Wand setze“*; wer weniger BIP zum Ziel macht, wiederholt den Fehler mit umgekehrtem Vorzeichen.
 - **[[Nicolaus und Winistoerfer — Warum wir die Welt vermessen#Der Satz|Madlen Nicolaus und Martin Winistörfer]]:** *„Was wir nicht messen können, können wir nicht verbessern.“* Die Mangrove starb, weil man den Garnelenertrag maß und den Küstenschutz nicht.
 - **[[Judith Mangelsdorf — Flourishing und Mattering#Flourishing — sechs Säulen, in denen das Gefühl kaum vorkommt|Judith Mangelsdorf]]:** Wohlergehen ist *„kein Steckspiel, wo es darum geht, überall die maximale Punktzahl zu erreichen“*.

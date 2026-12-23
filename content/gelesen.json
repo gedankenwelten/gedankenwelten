@@ -5,8 +5,8 @@
  "pfade": [
   {
    "pfad": "/DenkerVita/Hans-Maggi",
-   "leser": 208,
-   "aufrufe": 237
+   "leser": 209,
+   "aufrufe": 238
   },
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
@@ -44,14 +44,14 @@
    "aufrufe": 42
   },
   {
-   "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-   "leser": 33,
-   "aufrufe": 38
-  },
-  {
    "pfad": "/DenkerVita/Manuel-Koschi-Politik",
    "leser": 33,
    "aufrufe": 35
+  },
+  {
+   "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
+   "leser": 32,
+   "aufrufe": 37
   },
   {
    "pfad": "/Denker/Platon-Das-Höhlengleichnis",
@@ -99,11 +99,6 @@
    "aufrufe": 13
   },
   {
-   "pfad": "/DenkerVita/Giulia-Enders",
-   "leser": 11,
-   "aufrufe": 15
-  },
-  {
    "pfad": "/Zeitgeist/G20-Miami-Die-Reden-im-Wortlaut",
    "leser": 11,
    "aufrufe": 13
@@ -117,6 +112,11 @@
    "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
    "leser": 11,
    "aufrufe": 11
+  },
+  {
+   "pfad": "/DenkerVita/Giulia-Enders",
+   "leser": 10,
+   "aufrufe": 14
   },
   {
    "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
@@ -615,8 +615,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 208,
-     "aufrufe": 237
+     "leser": 209,
+     "aufrufe": 238
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -654,14 +654,14 @@
      "aufrufe": 42
     },
     {
-     "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-     "leser": 33,
-     "aufrufe": 38
-    },
-    {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
      "leser": 33,
      "aufrufe": 35
+    },
+    {
+     "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
+     "leser": 32,
+     "aufrufe": 37
     },
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
@@ -709,11 +709,6 @@
      "aufrufe": 13
     },
     {
-     "pfad": "/DenkerVita/Giulia-Enders",
-     "leser": 11,
-     "aufrufe": 15
-    },
-    {
      "pfad": "/Zeitgeist/G20-Miami-Die-Reden-im-Wortlaut",
      "leser": 11,
      "aufrufe": 13
@@ -727,6 +722,11 @@
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
      "leser": 11,
      "aufrufe": 11
+    },
+    {
+     "pfad": "/DenkerVita/Giulia-Enders",
+     "leser": 10,
+     "aufrufe": 14
     },
     {
      "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
@@ -925,8 +925,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 323,
-     "aufrufe": 360
+     "leser": 324,
+     "aufrufe": 361
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1230,8 +1230,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 323,
-     "aufrufe": 360
+     "leser": 324,
+     "aufrufe": 361
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1530,8 +1530,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 174,
-     "aufrufe": 174
+     "leser": 175,
+     "aufrufe": 175
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -1569,12 +1569,12 @@
      "aufrufe": 25
     },
     {
-     "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-     "leser": 25,
-     "aufrufe": 25
+     "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
+     "leser": 24,
+     "aufrufe": 24
     },
     {
-     "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
+     "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
      "leser": 24,
      "aufrufe": 24
     },

@@ -191,7 +191,7 @@ Malala fordert, dass Schulen junge Mütter wieder aufnehmen. In Miskolc geschieh
 
 ### → [[Jihan Alomar — Gefangen vom Islamischen Staat]]
 
-Die engste Parallele im Bestand. Zwei Mädchen, denen ihr Geschlecht zur Ursache der Gefahr wurde — hier das Schulverbot, dort die Haare, die die Mutter abschnitt, damit die IS-Männer sie nicht mitnehmen. Beide gingen als Minderjährige an die Öffentlichkeit, obwohl das Sprechen sie erkennbar macht, und beide wählten das Klassenzimmer als Instrument. Der Unterschied liegt im Ton: Malalas Hoffnung blickt nach vorn, Jihan Alomars „Dankbarkeit" ist die härteste Vokabel, die für einen offenen Verlust zu finden war.
+Zwei, die als Mädchen in Gefahr gerieten: hier das Schulverbot, dort die langen Haare, die die Mutter abschnitt, damit die IS-Männer ihre Tochter nicht mitnehmen. Beide gingen als Minderjährige an die Öffentlichkeit, obwohl das gefährlich sein konnte, und bei beiden führt der Weg in die Schule. Malala kämpft darum, dass Mädchen hineindürfen, Jihan Alomar erzählt dort, was ihrem Volk geschah. Nebeneinander gestellt haben wir sie.
 
 ### → [[Duezen Tekkal — Deutschland ist bedroht]]
 

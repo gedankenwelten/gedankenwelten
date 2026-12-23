@@ -264,7 +264,7 @@ Dieser Vortrag ist der Satz, den das Panorama seziert, gesprochen von der Seite,
 
 ### → [[Adam Tooze und Maja Goepel — Die Polykrise|Adam Tooze und Maja Göpel — Die Polykrise]]
 
-Göpel hat im WBGU-Report genau das gefordert, was Hexagon hier verkauft: Sensorik, Monitoring in großem Maßstab, Simulation, um ökologische Sollbruchstellen bearbeitbar zu machen. Jahre später steht ein Konzern damit auf der Bühne — und die Note zeigt, was auf dem Weg dazwischen passiert ist. Göpels Diagnose (die Modelle leiten künftige Produktionskapazitäten aus Kapitalbeständen ab, in denen Natur nicht vorkommt; wer den Status quo will, muss nur verhindern, dass gerechnet wird) trifft hier auf einen Anbieter, der rechnet — nur wächst dessen Geschäft am stärksten in Rüstung und Bergbau. Die Polykrise-Note erklärt außerdem, warum der Begründungswechsel funktioniert: Wenn das Langfristige nur überlebt, indem es in die Sprache des Kurzfristigen übersetzt wird, dann ist „Naturrettung" der Rahmen und „Arbeitskräftemangel" die eigentliche Währung.
+Göpel erzählt vom WBGU-Gutachten von 2019, das in Sensoren, Monitoring und Simulation eine Chance für die Nachhaltigkeit sah, und in denselben Mitteln eine Gefahr: Wer genau beobachtet, kann knappe Ressourcen auch besser kontrollieren. Hier verkauft ein Konzern solche Technik. Göpel sagt auch, dass die gängigen Konjunkturmodelle ökologische Verwerfungen nicht anzeigen. Gemessen wird also viel, aber was in die Rechnung kommt, entscheidet nicht der Sensor. Die Verbindung ist unsere.
 
 ### → [[Kurz und Goerlitz — Palantir und die deutsche Polizei|Kurz und Görlitz — Palantir und die deutsche Polizei]]
 
