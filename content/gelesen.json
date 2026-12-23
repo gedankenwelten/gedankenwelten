@@ -469,6 +469,11 @@
      "aufrufe": 2
     },
     {
+     "pfad": "/DenkerVita/Albert-Moukheiber",
+     "leser": 2,
+     "aufrufe": 2
+    },
+    {
      "pfad": "/DenkerVita/Anat-Saragusti",
      "leser": 2,
      "aufrufe": 2
@@ -600,11 +605,6 @@
     },
     {
      "pfad": "/DenkerVita/Blaise-Pascal",
-     "leser": 1,
-     "aufrufe": 2
-    },
-    {
-     "pfad": "/DenkerVita/Dagmar-Simonsen",
      "leser": 1,
      "aufrufe": 2
     }
@@ -1779,6 +1779,11 @@
      "aufrufe": 3
     },
     {
+     "pfad": "/DenkerVita/Albert-Moukheiber",
+     "leser": 3,
+     "aufrufe": 3
+    },
+    {
      "pfad": "/Zeitgeist/Martin-Andree-Monopole-zerstoeren-unsere-Demokratie",
      "leser": 3,
      "aufrufe": 3
@@ -1820,11 +1825,6 @@
     },
     {
      "pfad": "/Zeitgeist/Martin-Oetting-Happy-Planet-Index-2026",
-     "leser": 3,
-     "aufrufe": 3
-    },
-    {
-     "pfad": "/Zeitgeist/Dietmar-Dath-und-Wolfgang-M.-Schmitt-Verschwendung-als-Moeglichkeit",
      "leser": 3,
      "aufrufe": 3
     }
