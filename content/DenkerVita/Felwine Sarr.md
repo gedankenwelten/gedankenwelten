@@ -91,6 +91,7 @@ Sarr ist **postkolonialer Denker mit konstruktivem, nicht ressentimentgeladenem 
 
 - **[[DenkerVita/Tsitsi Dangarembga|Tsitsi Dangarembga]]** — beide denken Afrika als Subjekt und Quelle; sie antwortet auf seinen Utopie-Entwurf mit einer Praxis-Ethik des Wohlseins („Ich glaube nicht an Utopien") — der produktive Dissens im Sternstunde-Gespräch.
 - **[[DenkerVita/Achille Mbembe|Achille Mbembe]]** — Weggefährte und Mitgründer der Ateliers de la Pensée in Dakar; beide arbeiten an einem afrikanischen Denken, das der Welt Zukunftsentwürfe gibt statt „Entwicklung" nachzuholen.
+- **[[DenkerVita/Carlotta Voss|Carlotta Voß]]** — die Historikerin, aufgewachsen in Deutschland und Tansania, empfiehlt *Afrotopia* als eines von drei Büchern, die den Blick für künftige Entwicklungen schärfen ([pro zukunft, Dezember 2026](https://www.pressreader.com/austria/prozukunft/20261214/281500758368747)).
 
 ---
 

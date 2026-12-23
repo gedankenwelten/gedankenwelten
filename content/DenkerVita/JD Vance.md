@@ -53,7 +53,7 @@ Im Juni 2026 erschien sein zweites Buch, *Communion*, über den verlorenen und w
 
 - [Rede vor dem Business Roundtable in Miami](https://www.youtube.com/watch?v=CxT4AePfLvo) — Weißes Haus, 12.12.2026, 37 Minuten. Zwei Tage vor dem G20-Gipfel: das Ende des Globalismus, John Henry und die Frage, wem die Maschine gehört.
 - [Vice President JD Vance Delivers Remarks at the Munich Security Conference](https://www.youtube.com/watch?v=pCOsgfINdKg) — Weißes Haus, 14.02.2025, 19 Minuten. Die Rede, in der er die größte Gefahr für Europa nicht in Russland oder China sah, sondern in Europa selbst.
-- [JD Vance verstehen](https://www.youtube.com/watch?v=WsWP40PHTPs) — Vortrag der Politikwissenschaftlerin Carlotta Voß bei der Robert-Jungk-Bibliothek, 2025. Woher sein Denken kommt, von außen gelesen.
+- [JD Vance verstehen](https://www.youtube.com/watch?v=WsWP40PHTPs) — Interview mit der Politikwissenschaftlerin Carlotta Voß bei der Robert-Jungk-Bibliothek, 2025. Woher sein Denken kommt, von außen gelesen.
 
 ---
 
@@ -83,7 +83,7 @@ Sein zweites Buch erzählt, wie er den Glauben verlor und zurückfand. Nach dem 
 
 ## Politische Einordnung
 
-Vance ist Republikaner und der zweite Mann der Regierung Trump. Die Politikwissenschaftlerin Carlotta Voß liest ihn als Träger einer kohärenten Ideologie, des Postliberalismus, und nicht als Opportunisten (→ [[DenkerVita/Carlotta Voss|Carlotta Voß]]). Wir ordnen ihn dem nationalkonservativen Flügel der amerikanischen Rechten zu: wirtschaftspolitisch gegen Freihandel und billige Einwanderung, mit einem Ton, der um Arbeiter wirbt und Konzerne in die Pflicht nimmt, gesellschaftspolitisch katholisch-konservativ.
+Vance ist Republikaner und der zweite Mann der Regierung Trump. Die Politikwissenschaftlerin Carlotta Voß liest seine Münchner Rede als Ausdruck einer eigenständigen Ordnungsvorstellung, des Postliberalismus, den man ernst nehmen müsse; als Theorie hält sie ihn für ein „eklektisches Sammelsurium“ (→ [[DenkerVita/Carlotta Voss|Carlotta Voß]]). Wir ordnen ihn dem nationalkonservativen Flügel der amerikanischen Rechten zu: wirtschaftspolitisch gegen Freihandel und billige Einwanderung, mit einem Ton, der um Arbeiter wirbt und Konzerne in die Pflicht nimmt, gesellschaftspolitisch katholisch-konservativ.
 
 Was seine Anhänger an ihm schätzen, steht in der Miami-Rede selbst: Ein Republikaner, der vor Konzernchefs über die Lohnquote spricht, Gewinnbeteiligung für Arbeiter fordert und die Starbucks-Kampagne für Gespräche über Rassismus mit dem Hinweis kontert, dieselbe Firma habe das Gesetz gebrochen, als sie gegen Baristas vorging, die sich für höhere Löhne organisieren wollten. *([▶ 16:49](https://www.youtube.com/watch?v=CxT4AePfLvo&t=1009))*
 
@@ -102,7 +102,7 @@ Vance sprach am Samstag vor dem Gipfel, dem 12. Dezember, vor dem Business Round
 ## Verbindungen zu anderen Denkern
 
 - **[[DenkerVita/Peter Thiel|Peter Thiel]]** — Der Investor lernte Vance nach einem Vortrag in Yale kennen, beschäftigte ihn bei Mithril und finanzierte seinen Weg in den Senat. Thiel schrieb 2009, er glaube nicht mehr, dass Freiheit und Demokratie vereinbar sind, und zählte zu den Gründen die wachsende Zahl der Empfänger von Sozialleistungen. Vance zieht aus derselben Sorge um eine „society of dependents“ den Schluss, mehr Arbeiter zu Eigentümern zu machen; die Nähe der beiden Gedanken ist unsere Beobachtung.
-- **[[DenkerVita/Carlotta Voss|Carlotta Voß]]** — Die Politikwissenschaftlerin nimmt Vance als Denker ernst und liest ihn als Träger der postliberalen Ideologie; sie hat auch *Communion* rezensiert. Ihre Antwort darauf heißt personale Demokratie.
+- **[[DenkerVita/Carlotta Voss|Carlotta Voß]]** — Die Politikwissenschaftlerin erklärt an Vance den Postliberalismus: ernst zu nehmen, weil er eine eigene Vorstellung von Demokratie und Freiheit vorträgt, und als Theorie doch schwach. Sie hat auch *Communion* rezensiert. Ihre Antwort darauf heißt personale Demokratie.
 - **[[DenkerVita/Cathryn Cluever Ashbrook|Cathryn Clüver Ashbrook]]** — Bei ZDFheute live fasste sie seine Miami-Rede so zusammen, es gehe nur noch um die Bedürfnisse der Großmächte. Das Wort kommt in der Rede nicht vor; Vance spricht von Fabriken und Löhnen im eigenen Land. Ihre Lesart deutet die Politik dahinter, ein Zitat ist sie nicht (so steht es in [[Zeitgeist/G20 Miami — Ein Gipfel, viele Stimmen#Wie diese Note entstand|unserer Note]]).
 - **[[DenkerVita/Ronen Steinke|Ronen Steinke]]** — Der Jurist kritisiert selbst, wie eng die Meinungsfreiheit in Deutschland gezogen wird, und sagt im Gespräch mit Jagoda Marinić trotzdem, von JD Vance wolle er sich nichts erzählen lassen ([[Zeitgeist/Steinke und Marinic — Quo vadis Meinungsfreiheit|Quo vadis Meinungsfreiheit]], ▶ 26:43). Die Münchner Rede und Steinkes Kritik treffen dieselben Gesetze aus entgegengesetzter Richtung, so unsere Einordnung.
 - **[[DenkerVita/Donald Trump|Donald Trump]]** — Erst „cultural heroin“, dann Vizepräsident. In Miami nennt Vance Trump den Mann, der den Streit um den Globalismus gewonnen habe wie Reagan den um den großen Staat.

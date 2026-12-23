@@ -90,6 +90,7 @@ Wir ordnen Eva von Redecker einer linken, feministischen und ökologischen Kriti
 - [[DenkerVita/Carolin Amlinger]] und [[DenkerVita/Oliver Nachtwey]] — Dieselbe Zerstörung, zwei Erklärungen. Amlinger und Nachtwey fragen, was in ihr genossen wird, und finden eine Gefühlsstruktur aus blockiertem Leben; Redecker fragt, was in ihr verteidigt wird, und findet einen Besitzanspruch, der sich durch Zerstörung beweist.
 - [[DenkerVita/Damir Skenderovic]] — Ihr Gegenüber in der Sternstunde und ihr Gegenpol im Begriff. Er spricht von Faschisierung als Prozess und nennt keine der europäischen Rechtsparteien, nach denen Bleisch fragt, faschistisch; sie nennt Trump einen Faschisten. Am Ende fordert der Historiker mehr staatliche Härte gegen rechts, während die Autorin des Härte-Buchs das Wort für sich ablehnt.
 - [[DenkerVita/Steffen Mau]] — Maus These von der Veränderungserschöpfung nennt sie zu pauschal: Der autogerechte Umbau der Innenstädte in den Fünfzigern war mehr Veränderung als die Energiewende, und erschöpft hat er angeblich niemanden. Ihre eigene Erklärung führt über Arendt zu dem Moment, in dem es einen Durst gibt, jemanden hassen zu dürfen, und ein Fleckchen im unübersichtlichen Ganzen, das sich anfühlt, als sei es schuld.
+- [[DenkerVita/Carlotta Voss|Carlotta Voß]] — Die Historikerin besprach *Bleibefreiheit* 2023 für das pw-portal. Sie lobt die Sprache, in der die Fülle erfahrbar werde, und vermisst das Urteilen ([Rezension](https://www.pw-portal.de/das-fach-politikwissenschaft/freiheit-im-anthropozaen)).
 
 ## Gedankenwelten-Notes
 

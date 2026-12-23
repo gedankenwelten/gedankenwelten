@@ -1279,6 +1279,7 @@ tags:
 | **Bücherschau am Schluss** | Laura K. Field — *Furious Minds* · Adrian Daub über das Silicon Valley · Quinn Slobodian u.a. über Elon Musk · Rainer Mühlhoff — *Künstliche Intelligenz und der neue Faschismus* |
 | **Notiz** | [[Zeitgeist/Carlotta Voss und Moritz Rudolph — Die Geister hinter MAGA]] |
 | **Vitas** | [[DenkerVita/Carlotta Voss]] · [[DenkerVita/Moritz Rudolph]] |
+| **Zur Vita Voß (23.12.2026)** | [JD Vance verstehen](https://www.youtube.com/watch?v=WsWP40PHTPs) (Interview, Robert-Jungk-Bibliothek, 15.09.2025; Transkript `Voss_JD_Vance_verstehen_JBZ_Transkript.txt`) · [Interview in *pro zukunft*](https://www.pressreader.com/austria/prozukunft/20261214/281500758368747) (Dez. 2026) |
 | **Transkript** | `Gedankenwelten/Transkripte/Voss_Rudolph_MAGA_Geister_Transkript.txt` |
 | **Reihe** | [Deutsches Hygiene-Museum Dresden — „Männlichkeit.Macht.USA"](https://www.dhmd.de/) |
 

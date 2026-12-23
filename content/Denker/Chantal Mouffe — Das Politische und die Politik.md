@@ -218,6 +218,10 @@ Ambedkar sagte 1947 vor einem Studentenparlament, eine Mehrheit gewinne man mit 
 
 Gysi will CDU, CSU, SPD, Grüne und Linke an einen Tisch holen, um verlorene Wähler zurückzugewinnen. Mit Mouffe gelesen liegt darin die Gefahr, dass der Streit zwischen ihnen unsichtbar wird; das ist unsere Lesart.
 
+### → [[DenkerVita/Carlotta Voss|Carlotta Voß]]
+
+Die Historikerin besprach 2023 Mouffes *Towards a Green Democratic Revolution* und fand im Hauptkapitel viel optimistische Rhetorik und „sehr wenig Theoriearbeit“ ([theorieblog](https://www.theorieblog.de/index.php/2023/02/radikaldemokratische-sprachlosigkeit-lesenotiz-zu-chantal-mouffes-towards-a-green-democratic-revolution/)). Sie selbst arbeitet mit dem streitbaren Politikbegriff des Philosophen Helmuth Plessner.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte
