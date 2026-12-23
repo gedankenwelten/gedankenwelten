@@ -329,6 +329,10 @@ Auch der Historiker Götz Aly hält wenig von einem Verbot und verweist auf das,
 
 Der Journalist Justus Bender spielt durch, was Klüver zählt: eine Union, die auf Entzauberung setzt und die AfD am Ende allein regieren lässt. Es ist ein Szenario und kein Befund, und unsere Note sucht die Stellen, an denen die Kette reißen könnte.
 
+### → [[Zeitgeist/Mai Thi Nguyen-Kim und Maja Goepel — Missverstehen Sie mich richtig#Die Mehrheit, die sich für die Minderheit hält|Mai Thi Nguyen-Kim und Maja Göpel — Missverstehen Sie mich richtig]]
+
+Göpel erzählt von derselben Umfrage auch im Gespräch mit Mai Thi Nguyen-Kim, neben dem Klimaschutz, als Beispiel dafür, wie leicht man die anderen falsch einschätzt.
+
 ---
 
 ## Weiterdenken

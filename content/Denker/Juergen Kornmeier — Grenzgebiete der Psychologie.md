@@ -418,6 +418,10 @@ Ein Agent bekommt per Mail die Messwerte eines Bewegungssensors, höchstens 1,2 
 
 Kornmeier hält es für fast unmöglich, ein Ereignis im Nachhinein durch Interviews von den Streichen des Gedächtnisses zu trennen. Aileen Oeberst hat im Labor einen Teil des Weges zurück gefunden: Sie bat die Leute, auf die Herkunft ihrer Bilder zu achten, und die falschen Erinnerungen wurden weniger.
 
+### → [[Zeitgeist/Mai Thi Nguyen-Kim und Maja Goepel — Missverstehen Sie mich richtig#Astraläffchen|Mai Thi Nguyen-Kim und Maja Göpel — Missverstehen Sie mich richtig]]
+
+Mai Thi Nguyen-Kim prüft das „Kann doch sein“ mit unsichtbaren Astraläffchen: Wer alles glaubt, was nicht endgültig widerlegt ist, muss auch an sie glauben. Über Kornmeier spricht sie nicht, die Gegenüberstellung ist unsere.
+
 ---
 
 ## Weiterdenken

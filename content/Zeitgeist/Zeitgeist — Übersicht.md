@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*446 Notes — automatisch generiert · nach Thema sortiert*
+*447 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -492,6 +492,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Heizungshammer — wie ein erfundenes Wort ein Gesetz kippte|Der Heizungshammer — wie ein erfundenes Wort ein Gesetz kippte]] — Eine Oxford-Studie zählt nach, wie die BILD mit einem erfundenen Wort ein Gesetz zerlegte — und wie tausend seriöse Medien es nachdruckten. Eine Schande für den Journalismus.
 - [[Zeitgeist/Georgine Kellermann — Der lange Weg zu mir selbst|Georgine Kellermann — Der lange Weg zu mir selbst]] — Eine Rolltreppenfahrt beendete ein Doppelleben von über sechzig Jahren. Georgine Kellermann erzählt, was ein Spiegel, eine Kollegin und ein einziges „Cool“ verändern können.
 - [[Zeitgeist/Karim El-Gawhary — Subjekte ihrer eigenen Geschichte|Karim El-Gawhary — Subjekte ihrer eigenen Geschichte]] — 35 Jahre aus Kairo, 22 davon für den ORF: Karim El-Gawhary über Menschen mit Namen statt Massen, über Redaktionen, in denen die Mitte Angst hat, und über das eine Wort, das die Struktur benennt.
+- [[Zeitgeist/Mai Thi Nguyen-Kim und Maja Goepel — Missverstehen Sie mich richtig|Mai Thi Nguyen-Kim und Maja Göpel — Missverstehen Sie mich richtig]] — Eine Zahl ohne ihren Weg sagt nichts: Mai Thi Nguyen-Kim erzählt, wie man einer Studie zuhört, warum Fakten nötig sind und doch selten jemanden bewegen.
 - [[Zeitgeist/MDR exactly — Kinder im Burnout|MDR exactly — Kinder im Burnout, zwischen Angst und Überforderung]] — Eine Zehntklässlerin, für die Schule der ganze Lebensinhalt war, bis nichts mehr ging. Was junge Menschen heute belastet, was ihnen hilft, und die Frage, ob Erwachsene sie zu sehr schützen oder zu wenig hören.
 - [[Zeitgeist/Schwarz und Obermaier — Vom Smartphone ins Gericht|Schwarz & Obermaier — Vom Smartphone ins Gericht]] — Ein Tweet, ein Prahlvideo, ein heimlich gefilmtes Geständnis: Wie digitale Beweise einen Münchner Scharfschützen belasten — und warum die Bundesanwaltschaft trotzdem nicht ermittelt.
 - [[Zeitgeist/Y-Kollektiv — Wie AIDS die 80er veraenderte|Y-Kollektiv — Wie AIDS die 80er veränderte]] — Ein Neffe sucht den Onkel, den AIDS ihm nahm, und findet eine Stadt, die zwischen Zwangstest und Aufklärung wählen musste. Eine Reportage über München, die Angst und das, was von ihr blieb.

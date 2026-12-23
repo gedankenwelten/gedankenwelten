@@ -428,6 +428,10 @@ Ein Dorf im Allgäu holte sich laut der Reportage Ende der Achtziger seine Wasse
 
 Göpel sagt, in den USA würden die Daten zerstört, an denen man den Schaden ablesen kann. Zu einem bekannten Fall, der Datenbank der teuren Katastrophen, steht hier im [[#Faktencheck|Faktencheck]], was geprüft ist: Sie wird nicht fortgeführt, gelöscht ist sie nicht.
 
+### → [[Zeitgeist/Mai Thi Nguyen-Kim und Maja Goepel — Missverstehen Sie mich richtig#Die Mehrheit, die sich für die Minderheit hält|Mai Thi Nguyen-Kim und Maja Göpel — Missverstehen Sie mich richtig]]
+
+Mai Thi Nguyen-Kim liest dieselbe Art von Umfragen hoffnungsvoller: Vielleicht sei die Klimabewegung schon gekippt, „wir kriegen es nur nicht mit“. Engels würde fragen, wie teuer die Zustimmung sein dürfte, bis sie bröckelt, so unsere Vermutung.
+
 ---
 
 ## Weiterdenken

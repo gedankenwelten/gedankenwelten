@@ -2147,3 +2147,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Anica Heinlein
 **Status:** ✓ Vollanalyse — [[DenkerVita/Anica Heinlein]]
+
+## Mai Thi Nguyen-Kim
+**Status:** ✓ Vollanalyse — [[DenkerVita/Mai Thi Nguyen-Kim]]

@@ -118,6 +118,10 @@ Parteipolitisch tritt sie in den Notes nicht auf. Wir ordnen sie der sozial-öko
 - [[Zeitgeist/Maja Goepel — Mut zur Zukunft|Maja Göpel — Mut zur Zukunft]] — Keynote über Agency gegen Ohnmacht, BIP-Kritik und die Verteidigung des Green Deal
 - [[Zeitgeist/Adam Tooze und Maja Goepel — Die Polykrise|Adam Tooze und Maja Göpel — Die Polykrise]] — Keynote beim Surplus-Talk: Definitionsmacht über ökonomische Sprache, der digital-finanziell-militärische Komplex, Regrettables und „Tech for Earth“
 
+**Als Gastgeberin auf der Bühne:**
+
+- [[Zeitgeist/Mai Thi Nguyen-Kim und Maja Goepel — Missverstehen Sie mich richtig|Mai Thi Nguyen-Kim und Maja Göpel — Missverstehen Sie mich richtig]] — live im Colosseum Berlin: wie Wissenschaft misst, was sie nicht sagen kann, und warum Göpel auf versteckte Kosten setzt, wo ihr Gast an Gefühle denkt
+
 **Im Gespräch bei anderen:**
 
 - [[Zeitgeist/Maja Goepel — Wieso nur die Reichen reicher werden|Maja Göpel — Wieso nur die Reichen reicher werden]] — bei Zsolt Wilhelm im *Standard*: Geld als Beziehung, Finanzialisierung und Asset Inflation, Superreiche und gekaufte Demokratie, Meadows' Hebelpunkte und ein „Jain“ zur Reichensteuer

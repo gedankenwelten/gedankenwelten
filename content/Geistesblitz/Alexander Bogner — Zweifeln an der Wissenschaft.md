@@ -301,6 +301,10 @@ Die Klimasoziologin Anita Engels zieht dieselbe Grenze aus der Politikberatung: 
 
 Ein Anwendungsfall, so unsere Lesart: Heike Klüver will den Streit um die Brandmauer mit Daten entscheiden. Was sich messen lässt, ist die nächste Wahl. Ob man mit einer solchen Partei regieren darf, bleibt eine Frage der Werte, die keine Studie beantwortet.
 
+### → [[Zeitgeist/Mai Thi Nguyen-Kim und Maja Goepel — Missverstehen Sie mich richtig#Ein Mittelwert ist kein Mensch|Mai Thi Nguyen-Kim und Maja Göpel — Missverstehen Sie mich richtig]]
+
+Mai Thi Nguyen-Kim wünscht sich von der Wissenschaft Handlungsanweisungen, auch für Klima und Lockdown, und sagt am selben Abend, dass sie die „sehr, sehr oft“ nicht geben kann. Genau dazwischen liegt, so unsere Lesart, Bogners Grenze.
+
 ---
 
 ## Weiterdenken

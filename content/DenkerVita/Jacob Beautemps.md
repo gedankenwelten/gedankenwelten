@@ -104,6 +104,7 @@ ein Maßstab, an dem sich auch Breaking Lab messen lassen muss.
 - [[DenkerVita/Georgina Neitzel]] und [[DenkerVita/Raphael Iltisberger]] — Ihr Hype-Modell beschreibt, wie aus Zukunftsaussagen Gewissheiten werden. Beautemps' Trennung von „läuft zu 100 Prozent“ und „kommt zu 81 Prozent“ ist die Gegenübung im Klimafeld, und an demselben Maßstab muss sich sein eigener Anspruch messen lassen, Lösungen zu zeigen.
 - [[DenkerVita/Jutta Roosen]] — Roosen sortierte 2021, was eine Zuckersteuer leisten kann und warum Simulation und Beobachtung auseinanderliegen; Beautemps trägt die Frage 2026 weiter, als Befürworter einer zweckgebundenen Abgabe. Hier zeigt sich auch die Grenze seiner Zurückhaltung: Von drei kursierenden Zahlen zum Zuckerrückgang nimmt er die kleinste, die seiner Position nützt, so wie Ministerium und Industrie die größte nehmen.
 - [[DenkerVita/Jan Hegenberg]] — Beide halten Panik für so falsch wie Verharmlosung und zeigen lieber, was schon funktioniert. Im Ton liegen sie weit auseinander: Hegenberg spottet über die Scheinargumente der „Diesel-Fans, Metzger und Ölmagnaten“, Beautemps benennt die Unsicherheit, bevor er eine These stark macht.
+- [[DenkerVita/Mai Thi Nguyen-Kim|Mai Thi Nguyen-Kim]] — Sie stellte bei der Verleihung seiner Awards 2026 in einem Einspieler Medizinerinnen vor. Beim Klima glaubt sie, dass Fakten „das Letzte“ sind, was noch fehlt; im Weg stehe das Gefühl.
 
 ## Gedankenwelten-Notes
 

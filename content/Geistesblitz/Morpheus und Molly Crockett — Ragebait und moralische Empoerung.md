@@ -353,6 +353,10 @@ Wie man der Lautstärke im Feed etwas entgegensetzt, zeigt die Anthropologin Cat
 
 Mössner sagt, Code könne man ändern. Im Film erzählt der frühere YouTube-Entwickler Guillaume Chaslot, wie er genau das vorschlug und 2013 entlassen wurde, offiziell wegen seiner Leistung, nach seiner Darstellung wegen dieser Vorschläge.
 
+### → [[Zeitgeist/Mai Thi Nguyen-Kim und Maja Goepel — Missverstehen Sie mich richtig#Wer sind eigentlich „die Leute“|Mai Thi Nguyen-Kim und Maja Göpel — Missverstehen Sie mich richtig]]
+
+Mai Thi Nguyen-Kim stellt den Kommentarspalten eine verwandte Frage: Wer schreibt dort überhaupt, und wie viele denken wirklich so?
+
 ---
 
 ## Weiterdenken

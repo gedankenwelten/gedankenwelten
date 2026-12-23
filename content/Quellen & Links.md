@@ -6,6 +6,17 @@ tags:
   - links
 ---
 
+## Mai Thi Nguyen-Kim und Maja Göpel — Missverstehen Sie mich richtig
+
+| | |
+|---|---|
+| **Gespräch** | [Dr. Mai Thi Nguyen-Kim zu Gast bei Maja Göpel](https://www.youtube.com/watch?v=LfQGw5wxA34) (Missverstehen Sie mich richtig, Colosseum Berlin, 02.12.2026, online 17.12.2026, 133 Min.) |
+| **Sendung** | [Heilpraktiker: Das musst du vorher wissen](https://www.zdf.de/video/shows/mai-think-x-die-show-102/heilpraktiker-102) (MAITHINK X, 22.11.2026) · [ZDFheute dazu](https://www.zdfheute.de/wissen/heilpraktiker-beruf-pruefung-regeln-100.html) |
+| **Forschung** | [Kirchhof u. a. 2018](https://doi.org/10.1073/pnas.1720548115) · [Fendel u. a. 2025](https://doi.org/10.1038/s41598-025-14895-z) · [Eliot u. a. 2021](https://doi.org/10.1016/j.neubiorev.2021.02.026) · [Leidecker-Sandmann u. a. 2022](https://doi.org/10.1177/09636625221095740) · [Goldberg u. a. 2019](https://doi.org/10.1073/pnas.1906589116) |
+| **Heilpraktikerrecht** | [Wissenschaftliche Dienste des Bundestags 2020](https://www.bundestag.de/resource/blob/710020/60d8de59f2d4e5f98f5ce9f25f8df1e6/WD-9-043-20-pdf-data.pdf) · [Rechtsgutachten Stock 2021](https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/5_Publikationen/Gesundheit/Abschlussberichte/Stock_Gutachten_Heilpraktikerrecht_bf.pdf) · [Empirisches Gutachten 2024](https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/5_Publikationen/Gesundheit/Abschlussberichte/Endfassung_Empirisches_Gutachten_zum_Heilpraktikerwesen_in_DE.pdf) |
+| **Notiz** | [[Zeitgeist/Mai Thi Nguyen-Kim und Maja Goepel — Missverstehen Sie mich richtig]] · [[DenkerVita/Mai Thi Nguyen-Kim]] |
+| **Transkript** | `Gedankenwelten/Transkripte/NguyenKim_Goepel_Missverstehen_Transkript.txt` |
+
 ## Karl-Otto Zentel & Anica Heinlein — Nothilfe und Gaza
 
 | | |

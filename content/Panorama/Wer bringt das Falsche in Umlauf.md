@@ -2,7 +2,7 @@
 title: "Wer bringt das Falsche in Umlauf?"
 date: 2026-10-17
 erstellt: 2026-10-17
-aktualisiert: 2026-12-23
+aktualisiert: 2026-12-24
 description: "Alle Parteien sagen Falsches, aber nicht alle gleich oft und nicht zum selben Zweck. Fünf offene Fragen dazu, was gemessen ist, was gewollt ist, wer die Prüfer prüft und ob es hilft, das Falsche zu widerlegen."
 raetsel: "Der Lügner kennt den Weg und zeigt in die andere Richtung. Gefährlicher ist, wer nicht mehr fragt, wohin er führt."
 panorama-art: wachsend
@@ -151,6 +151,8 @@ In der Kommentarspalte ist der Befund gemischt. Korrekturen anderer Nutzer wirke
 
 Vorbeugen statt Nachräumen, das Prebunking, wirkt im Labor und in einem YouTube-Feldversuch ([Roozenbeek u. a. 2022](https://doi.org/10.1126/sciadv.abo6254), sechs Experimente und Feldstudie). Im realistischen Feed verschwand der Effekt ([Wang u. a. 2025](https://doi.org/10.1093/pnasnexus/pgaf172), fünf Experimente), ohne Auffrischung hält er etwa einen Monat ([Maertens u. a. 2025](https://doi.org/10.1038/s41467-025-57205-x), Längsschnitt), und auf das Teilen von Falschem war er in einer Meta-Analyse nicht gesichert ([Lu u. a. 2023](https://doi.org/10.2196/49255), Meta-Analyse).
 
+Bleibt das Gespräch unter Vertrauten. Wer mit Freunden und Familie über das Klima sprach, schätzte sieben Monate später die Einigkeit der Forschung etwas höher ein ([Goldberg u. a. 2019](https://doi.org/10.1073/pnas.1906589116), Befragung in zwei Wellen). An Haustüren halfen Argumente allein nichts; wenn beide Seiten von sich erzählten, sank die Ablehnung gegenüber Minderheiten ein wenig und blieb mindestens vier Monate niedriger ([Kalla & Broockman 2020](https://doi.org/10.1017/s0003055419000923), drei Feldexperimente). Fakten ändern eher, was jemand für wahr hält, als was er unterstützt: Die Auskunft über den Klimakonsens berichtigte in 27 Ländern die Vorstellung davon deutlich, die Zustimmung zu Maßnahmen nicht direkt ([Većkalov u. a. 2024](https://doi.org/10.1038/s41562-024-01928-2), Experiment). Mehr in der Nachbesprechung [[Zeitgeist/Mai Thi Nguyen-Kim und Maja Goepel — Missverstehen Sie mich richtig#Hilft der Onkel?|Hilft der Onkel?]].
+
 **Die Stimmen**
 
 - **[[Arolsen Archives — Wie Rechtsextreme Geschichte umdeuten#Gegenstrategien den Hass nicht füttern|Lilith Roska und Gina Wiedemann]]:** Für die Mitlesenden entlarven, aber nicht unter dem Hasskommentar antworten, das spült ihn nach oben; gute Gegenkommentare liken, und: pick your fights.
@@ -161,6 +163,7 @@ Vorbeugen statt Nachräumen, das Prebunking, wirkt im Labor und in einem YouTube
 - **[[Denker/Renee DiResta — Invisible Rulers#Lösungsansätze Was tatsächlich helfen kann|Renée DiResta]]:** Faktenchecks lösen das Problem nicht, Identitäts- und Vertrauensfragen lassen sich nicht wegfakten; besser vorbeugen als nachräumen.
 - **[[Geistesblitz/Morpheus und Molly Crockett — Ragebait und moralische Empoerung#Wer hat recht der Code oder das Gefühl?|Molly Crockett]]:** Moralische Empörung ist auch nützlich, gemeinsam online eingesetzt kann sie viel erreichen, gerade für Gruppen, die sonst kaum gehört werden.
 - **[[Zeitgeist/Ingrid Brodnig — Gegenstrategien zum Frauenhass#Gegenstrategien Wem schenke ich meine Antwort?|Ingrid Brodnig]]:** Vor jeder Antwort fragen, welcher Zielgruppe man den Post schenkt; antworten lohnt fürs Publikum, nicht für den Angreifer.
+- **[[Zeitgeist/Mai Thi Nguyen-Kim und Maja Goepel — Missverstehen Sie mich richtig#Der Onkel|Mai Thi Nguyen-Kim]]:** Wer sie für „verbrannt“ hält, den erreicht sie nicht mehr; sie setzt auf Zuschauer, die einen guten Vergleich an ihren Onkel weitergeben. Messen könne sie das nicht, überzeugt ist sie davon.
 
 <details><summary>Weitere Stimmen (5)</summary>
 
@@ -187,6 +190,7 @@ Vorbeugen statt Nachräumen, das Prebunking, wirkt im Labor und in einem YouTube
 | 22.12.2026 | [[Denker/Dietrich Bonhoeffer — Theorie der Dummheit#Hilft Belehrung nie?\|Dietrich Bonhoeffer — Theorie der Dummheit]] | Hilft es, das Falsche zu widerlegen: Porter & Wood 2021, Nyhan 2021, Costello 2024 (samt Korrektur vom Oktober 2026), Chen & Yang 2019 (China) · neu Bonhoeffer |
 | 22.12.2026 | [[Zeitgeist/Goetz Aly — Ist die AfD die neue NSDAP#Wer pfeift, und wer geht mit?\|Götz Aly — Ist die AfD die neue NSDAP?]] | Ist es gewollt? Alys Vermutung gegen Frankfurts Bullshit, drei Fälle (Windräder in Riesa, Schnitzel auf dem Gillamoos, Messerzahl aus Sachsen-Anhalt), die Sage von Hameln · neu Aly |
 | 23.12.2026 | [[Zeitgeist/Annette Dittert — Dear Britain#Vom Verbrechen zum Vehikel\|Annette Dittert — Dear Britain]] | Ist es gewollt? Southport 2024 und der Fall Nowak 2026 (HMICFRS 2025, Kingdon 2026, Brey 2026, Müller & Schwarz 2021, Ivandić u. a. 2024) |
+| 24.12.2026 | [[Zeitgeist/Mai Thi Nguyen-Kim und Maja Goepel — Missverstehen Sie mich richtig#Hilft der Onkel?\|Mai Thi Nguyen-Kim und Maja Göpel — Missverstehen Sie mich richtig]] | Hilft es, das Falsche zu widerlegen: Gespräche unter Vertrauten (Goldberg 2019, Lawson 2019), Haustürgespräche (Kalla & Broockman 2017, 2020), Konsens und Haltung (Većkalov 2024), Gefühl und Handeln (Vlasceanu 2024), unterschätzte Mehrheit (Geiger 2025) · neu Nguyen-Kim |
 
 ---
 
@@ -238,6 +242,7 @@ Vorbeugen statt Nachräumen, das Prebunking, wirkt im Labor und in einem YouTube
 | [[Zeitgeist/Ingrid Brodnig — Gegenstrategien zum Frauenhass\|Ingrid Brodnig — Gegenstrategien zum Frauenhass]] | Widerlegen |
 | [[Zeitgeist/Alena Buyx — Gesellschaft NEU DENKEN\|Alena Buyx — Gesellschaft neu denken]] | Widerlegen |
 | [[Zeitgeist/Alles wird Strom — Warum Millionen Energiewende-Mythen glauben\|Alles wird Strom — Energiewende-Mythen]] | Widerlegen |
+| [[Zeitgeist/Mai Thi Nguyen-Kim und Maja Goepel — Missverstehen Sie mich richtig\|Mai Thi Nguyen-Kim und Maja Göpel — Missverstehen Sie mich richtig]] | Widerlegen |
 
 ---
 

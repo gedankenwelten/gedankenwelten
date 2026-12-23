@@ -110,6 +110,7 @@ Was er dabei selbst erlebte, erzählt er im Vortrag: Als Projektleiter bekam er 
 - [[DenkerVita/Aladin El-Mafaalani|Aladin El-Mafaalani]] — Beide beschreiben ein Misstrauen gegen die Rolle im System statt gegen die Person; El-Mafaalani hält den Rückweg zum Vertrauen für kaum planbar, Bogner setzt trotzdem auf das Gespräch.
 - [[DenkerVita/Omar M. Yaghi|Omar M. Yaghi]] — Yaghis „Ich stelle die Lösung bereit, die Gesellschaft entscheidet“ ist Bogners Trennung der Zuständigkeiten in Reinform, und seine Doppelrolle als Forscher und Gründer zeigt, wo die Schnittstellenskepsis ansetzt.
 - [[DenkerVita/Hélène Landemore|Hélène Landemore]] — Für Landemore ist Demokratie auch darum gut, weil viele eher richtig entscheiden als wenige. Bogners Warnung vor dem Politischen als Wissensfrage trifft diese Begründung, so unsere Lesart; dass Bürger beraten sollen, trennt beide nicht.
+- [[DenkerVita/Mai Thi Nguyen-Kim|Mai Thi Nguyen-Kim]] — Nguyen-Kim lässt los, wo Bogner das Gespräch sucht: Wer sie abgestempelt hat, den erreiche sie nicht mehr, vielleicht aber jemand, der ihm nahesteht.
 
 ---
 

@@ -269,3 +269,8 @@ Was Böhme am Milchshake zeigt, beschreibt Giulia Enders beim Belohnen: Was das 
 ### → [[Geistesblitz/Ulrich Ott — Meditation und das Ich#Ein Gehirn, das vorhersagt|Ulrich Ott — Meditation und das Ich]]
 
 Im selben Format erklärt der Meditationsforscher Ulrich Ott, warum sich das vorhersagende Gehirn gegen die Gegenwart sträubt, und leiht sich dafür Metzingers Ego-Tunnel. Das Bild steht der Halluzinations-These näher, von der Böhme sich abgrenzt, so unsere Einordnung. Den Raum zwischen Reiz und Reaktion sucht auch er, auf seiner zweiten Stufe aber als plötzliche Einsicht.
+
+### → [[Zeitgeist/Mai Thi Nguyen-Kim und Maja Goepel — Missverstehen Sie mich richtig#Die grüne Erdbeermilch|Mai Thi Nguyen-Kim und Maja Göpel — Missverstehen Sie mich richtig]]
+
+Mai Thi Nguyen-Kim erzählt das Gegenstück zum Milchshake: eine grün gefärbte Erdbeermilch, die der Körper nach einer Organtransplantation mit dem Medikament verknüpft hat.
+

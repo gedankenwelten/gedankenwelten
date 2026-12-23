@@ -81,6 +81,7 @@ Crockett hat bislang kein eigenes Buch veröffentlicht. Das Werk lebt in Fachauf
 - [[DenkerVita/Renee DiResta|Renée DiResta]] — Mikro- und Makroebene derselben Mechanik: Crockett erklärt, warum moralisch-emotionale Wörter sich verbreiten, DiResta, wie Influencer, Algorithmus und Crowd daraus ein System der Propaganda bauen.
 - [[DenkerVita/Steffen Mau|Steffen Mau]] — Crockett zeigt, dass Empörung online vor allem im eigenen Lager kreist. Mau misst, dass die Gesellschaft weit weniger gespalten ist, als sie sich fühlt. Zusammen erklären sie die Lücke zwischen der Lautstärke und der Verteilung der Meinungen.
 - [[DenkerVita/Morpheus|Cedric Mössner (Morpheus)]] — Gesprächspartner in derselben Note: Mössner sucht die Ursache im Code, der Reaktion misst, Crockett im alten Gefühl, das der Code bedient, und widerspricht dem Schluss, Empörung einfach herauszurechnen, weil gemeinsame Empörung gerade Gruppen ohne Stimme Gehör verschafft.
+- [[DenkerVita/Mai Thi Nguyen-Kim|Mai Thi Nguyen-Kim]] — Über Bilder von Frauen- und Männergehirnen sagt Nguyen-Kim, in jeder Abbildung stecke eine Vereinfachung. Das ist nah an Crocketts Warnung vor dem Hirnbild, das jeden Artikel überzeugender macht, so unsere Brücke.
 
 ## Gedankenwelten-Notes
 

@@ -846,6 +846,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## N
 
+**[[DenkerVita/Mai Thi Nguyen-Kim|Mai Thi Nguyen-Kim]]** — Chemikerin und Wissenschaftsjournalistin (geb. 1987 in Heppenheim), maiLab, seit 2021 „MAITHINK X“ bei ZDFneo; fragt bei jeder Studie zuerst, wie gemessen wurde; *Die kleinste gemeinsame Wirklichkeit* (2021)
+
 **[[DenkerVita/Paul Ninus Naujoks|Paul Ninus Naujoks]]** — Autor, Speaker und trans Aktivist aus Hamburg (*1995), erzählt in Kurzgeschichten vom Weg eines trans Mannes in die Männlichkeit
 
 **[[DenkerVita/Ole Nymoen|Ole Nymoen]]** — Journalist und Podcaster (*Wohlstand für Alle*), Jahrgang 1998; *Warum ich niemals für mein Land kämpfen würde* (2025) — Antimilitarist, der die Wehrpflicht vom Verhältnis zwischen Staat und Bürger her kritisiert

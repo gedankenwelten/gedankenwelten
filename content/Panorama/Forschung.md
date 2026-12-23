@@ -2,7 +2,7 @@
 title: "Forschung"
 date: 2026-09-28
 erstellt: 2026-09-28
-aktualisiert: 2026-12-23
+aktualisiert: 2026-12-24
 description: "Wofür ist das Labor verantwortlich, wer bezahlt es, wie weit darf man ihm glauben, und was ändert die Maschine daran? Fünf offene Fragen an die Forschung und die Stimmen, die sich an ihnen reiben."
 panorama-art: wachsend
 tags:
@@ -139,6 +139,8 @@ Für Kostenprognosen der Energiepolitik sieht es ähnlich aus. Bei Öl treffen d
 
 Wo das Misstrauen sitzt, ist genauer vermessen als seine Höhe. Der Verdacht, Forschende seien „zu abhängig von ihren Geldgebern“, fiel in Deutschland in der Pandemie von 64 Prozent (2019) auf 49 (2020) und stieg 2024 wieder auf 62; erstmals mit einem Bildungsgraben, 71 bis 72 Prozent bei niedriger und mittlerer Bildung, 49 bei hoher ([Wissenschaft im Dialog 2024](https://wissenschaft-im-dialog.de/documents/332/2024_Wissenschaftsbarometer_Broschuere_web.pdf), S. 17–18). In Österreich unterscheidet die Aufarbeitung der Akademie drei Haltungen, 27 Prozent wissenschaftsaffin, 58 Prozent distanziert, 14 Prozent stark skeptisch; die Skepsis ist dort vor allem der Zweifel an der Unabhängigkeit, kaum die Ablehnung der Methode ([Bogner Hg. 2023](https://doi.org/10.1553/978OEAW95696), ÖAW-Bericht). Wer Befunde nach der eigenen politischen Seite bewertet, tut das links wie rechts ungefähr gleich stark ([Ditto u. a. 2018](https://doi.org/10.1177/1745691617746796), Meta-Analyse).
 
+Was von der Forschung überhaupt beim Publikum ankommt, hängt auch daran, wer sich ins Studio setzt. In vier deutschen Medien machte die Wissenschaft in der ersten Hälfte des Jahres 2020 nur ein Sechstel der Nennungen aus, und viel davon entfiel auf wenige Namen ([Leidecker-Sandmann u. a. 2022](https://doi.org/10.1177/09636625221095740), Inhaltsanalyse). Wer zwei Fachleute streiten sieht, hält die Fachwelt für uneiniger, selbst wenn die genaue Auszählung danebensteht ([Koehler 2016](https://doi.org/10.1037/xap0000073), Experimente). Umgekehrt kann eine berichtigte Zahl etwas bewegen: In Tschechien ließ sich häufiger impfen, wer erfuhr, dass 90 Prozent der Ärzte den Impfstoffen vertrauten, geschätzt hatten die meisten 50 ([Bartoš u. a. 2022](https://doi.org/10.1038/s41586-022-04805-y), Experiment). Dass die Talkshows der Pandemie den Abweichlern gehörten, ist damit nicht belegt, eine Auszählung nach Positionen fehlt. Mehr in der Nachbesprechung [[Zeitgeist/Mai Thi Nguyen-Kim und Maja Goepel — Missverstehen Sie mich richtig#Wer sitzt bei Lanz?|Wer sitzt bei Lanz?]].
+
 **Die Stimmen**
 
 - **[[Torsten Wilholt — Wahrheit und Wissen#Der Skeptiker als Anfänger — Wissen ist keine Gewissheit|Torsten Wilholt]]:** Aus „ich kann mich immer irren“ folgt nicht „ich irre mich immer“; Fallibilismus ist vernünftig, Skeptizismus ein Fehlschluss.
@@ -152,6 +154,7 @@ Wo das Misstrauen sitzt, ist genauer vermessen als seine Höhe. Der Verdacht, Fo
 - **[[Geistesblitz/Gert Scobel — Zuckersteuer, Nudging und die Frage der Schuld#Die Nudge-Forscher ziehen Bilanz|Nick Chater und George Loewenstein]]** (bei Scobel): Zwei, die der Nudge-Bewegung lange anhingen, nennen den Blick auf den Einzelnen heute *„a mistake“*; der Nudge sei nicht wertlos, er dürfe nur die Regel nicht ersetzen.
 - **[[Alexander Bogner — Zweifeln an der Wissenschaft#Kern und Schnittstelle|Alexander Bogner]]:** Nur etwa jeder Zehnte verwirft die Wissenschaft selbst; weit mehr trauen ihr nicht, wo sie Politik und Wirtschaft berührt, und mit ihnen kann man reden. Der Zweifel wächst mit der Macht des Wissens.
 - **[[Zeitgeist/Michael Sterner — Wie aus 20 Milliarden drei wurden#Was er weiß und was er gehört hat|Michael Sterner]]:** Nennt seine Gegenrechnung „neutral berechnet“ und lädt im selben Atemzug zum Nachrechnen ein: *„Einer alleine irrt, zwei schon weniger, drei noch weniger.“*
+- **[[Zeitgeist/Mai Thi Nguyen-Kim und Maja Goepel — Missverstehen Sie mich richtig#Wie haben die das denn gemessen?|Mai Thi Nguyen-Kim]]:** Eine Zahl sagt nichts, solange man nicht weiß, wie sie entstanden ist. Wo die Belege stark sind, will sie danach handeln, ohne auf letzte Gewissheit zu warten; wo ein Befund nur Mittelwerte vergleicht, rät sie, ihn auszuhalten und nichts daraus zu machen.
 
 <details><summary>Weitere Stimmen (14)</summary>
 
@@ -267,6 +270,7 @@ Dass das Genie ein Team ist, wusste schon die Wissenschaftssoziologie der 1960er
 | 26.11.2026 | [[Denker/Michael Hampe — Konkurrenz oder Kooperation#Macht Konkurrenz kreativ?\|Michael Hampe — Konkurrenz oder Kooperation]] | Wer bezahlt die Forschung? Druck und Kreativität: Yerkes & Dodson 1908 (Teigen 1994), Salehi u. a. 2010, Byron u. a. 2010 und 2012, Gross 2020, Smaldino & McElreath 2016, Packalen & Bhattacharya 2020, Brogaard u. a. 2018; Befristung (Destatis 2026, BuWiK 2025), WissZeitVG-Reform 12.11.2026 |
 | 01.12.2026 | [[Zeitgeist/Andrew Fraser — Dhakas giftiger Alltag#Arsen, eine Hilfe, die vergiftete\|Andrew Fraser — Dhakas giftiger Alltag]] | Arsen in Bangladeschs Brunnen: nicht geprüft (Sutradhar v NERC 2006), was half (Chen 2007, Jamil 2019, Pfaff 2017), Rückwechsel und Keime (Buchmann 2019), Filter im Alltag (Karar & Ahsan 2026), Sterblichkeit (Wu 2025) |
 | 23.12.2026 | [[Albert Moukheiber — Mein Hirn und die anderen#Was bleibt, wenn man nachprüft?\|Albert Moukheiber — Mein Hirn und die anderen]] | Wie viel darf man der Wissenschaft glauben? Am Beispiel berühmter Versuche: Stereotypenbedrohung (Flore 2018, Stoevenbelt 2026, Lamont 2015, Mazerolle 2016), Asch (Franzen & Mader 2023, Friend 1990) |
+| 24.12.2026 | [[Zeitgeist/Mai Thi Nguyen-Kim und Maja Goepel — Missverstehen Sie mich richtig#Wer sitzt bei Lanz?\|Mai Thi Nguyen-Kim und Maja Göpel — Missverstehen Sie mich richtig]] | Wie viel darf man der Wissenschaft glauben? Wer ins Fernsehen geht: Leidecker-Sandmann 2022, Zählung von 59 Talkshows (Planet Interview 2020), falsche Ausgewogenheit (Koehler 2016, Kohl 2016), Bartoš 2022, Gegenrede Pearce 2017 · neu Nguyen-Kim |
 
 ---
 

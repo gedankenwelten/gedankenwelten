@@ -496,6 +496,10 @@ Bogner saß auf dem Grazer Podium vom Januar 2024, auf dem Bude von der Experten
 
 Friedman erneuert im Jüdischen Museum seine Forderung, Bildung dürfe kein Zufall sein; Frauke Brosius-Gersdorf will dafür einen Förderauftrag ins Grundgesetz schreiben.
 
+### → [[Zeitgeist/Mai Thi Nguyen-Kim und Maja Goepel — Missverstehen Sie mich richtig#Der Onkel|Mai Thi Nguyen-Kim und Maja Göpel — Missverstehen Sie mich richtig]]
+
+Auch Mai Thi Nguyen-Kim setzt auf den Onkel. Wer ein gutes Verhältnis zu ihm hat, könne ihm weitererzählen, was er von ihr selbst nicht mehr annimmt.
+
 ---
 
 ## Weiterdenken

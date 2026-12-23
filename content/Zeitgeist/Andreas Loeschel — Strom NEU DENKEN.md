@@ -298,6 +298,10 @@ Auch dort täuschen sich Menschen über die anderen, diesmal über deren Befinde
 
 Wie schwer sich festgelegte Förderung bewerten lässt, zeigt der EEG-Kompromiss 2027: Ob er 20 oder 3 Milliarden kostet, hängt an einer Wette auf den Strompreis über die ganze Förderdauer.
 
+### → [[Zeitgeist/Mai Thi Nguyen-Kim und Maja Goepel — Missverstehen Sie mich richtig#Viel zu verlieren, nichts zu gewinnen|Mai Thi Nguyen-Kim und Maja Göpel — Missverstehen Sie mich richtig]]
+
+Löschel wünscht sich mehr Forschende in der Öffentlichkeit. Mai Thi Nguyen-Kim erklärt bei derselben Gastgeberin, warum viele absagen, und schlägt vor, dass gute Vermittlung für die Laufbahn zählt.
+
 ---
 
 ## Weiterdenken

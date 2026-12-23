@@ -1,12 +1,12 @@
 {
- "stand": "2026-12-23",
+ "stand": "2026-12-24",
  "tage": 30,
  "zaehlt": "leser-sitzungen",
  "pfade": [
   {
    "pfad": "/DenkerVita/Hans-Maggi",
-   "leser": 217,
-   "aufrufe": 246
+   "leser": 218,
+   "aufrufe": 247
   },
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
@@ -35,8 +35,8 @@
   },
   {
    "pfad": "/DenkerVita/Der-Dara",
-   "leser": 50,
-   "aufrufe": 55
+   "leser": 51,
+   "aufrufe": 56
   },
   {
    "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
@@ -334,14 +334,14 @@
      "aufrufe": 20
     },
     {
+     "pfad": "/DenkerVita/Der-Dara",
+     "leser": 14,
+     "aufrufe": 17
+    },
+    {
      "pfad": "/DenkerVita/Kalayo",
      "leser": 14,
      "aufrufe": 14
-    },
-    {
-     "pfad": "/DenkerVita/Der-Dara",
-     "leser": 13,
-     "aufrufe": 16
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
@@ -615,8 +615,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 217,
-     "aufrufe": 246
+     "leser": 218,
+     "aufrufe": 247
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -645,8 +645,8 @@
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
-     "leser": 50,
-     "aufrufe": 55
+     "leser": 51,
+     "aufrufe": 56
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
@@ -925,8 +925,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 332,
-     "aufrufe": 369
+     "leser": 333,
+     "aufrufe": 370
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -975,8 +975,8 @@
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
-     "leser": 74,
-     "aufrufe": 82
+     "leser": 75,
+     "aufrufe": 83
     },
     {
      "pfad": "/DenkerVita/Kalayo",
@@ -1230,8 +1230,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 332,
-     "aufrufe": 369
+     "leser": 333,
+     "aufrufe": 370
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1280,8 +1280,8 @@
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
-     "leser": 74,
-     "aufrufe": 82
+     "leser": 75,
+     "aufrufe": 83
     },
     {
      "pfad": "/DenkerVita/Kalayo",
@@ -1555,8 +1555,8 @@
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
-     "leser": 42,
-     "aufrufe": 42
+     "leser": 43,
+     "aufrufe": 43
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
