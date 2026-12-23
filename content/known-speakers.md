@@ -2117,3 +2117,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Russell Vought
 **Status:** ✓ Vollanalyse — [[DenkerVita/Russell Vought]]
+
+## Silke Leopold
+**Status:** ✓ Vollanalyse — [[DenkerVita/Silke Leopold]]

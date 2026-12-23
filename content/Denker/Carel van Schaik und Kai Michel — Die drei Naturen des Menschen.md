@@ -305,6 +305,10 @@ Bauer Kunze, der eine Kuh zu viel auf die Weide stellt, ist in Oettings Gegenbil
 
 Eine Rückfrage an die ethnografischen Belege: Der Politikwissenschaftler James C. Scott beruft sich auf Pierre Clastres, nach dem einige jagende Völker Südamerikas frühere Bauern waren, die vor Zwangsarbeit und Krankheiten auswichen. Dann zeigte ein Teil der Berichte Geflohene statt Urzeit; die Gegenüberstellung ist unsere.
 
+### → [[Silke Leopold — Bachs Weihnachtsoratorium#Zuerst kommt der König|Silke Leopold — Bachs Weihnachtsoratorium]]
+
+Die beiden Akte dieser Geschichte kann man bei Bach hören, so unsere Lesart: am ersten Weihnachtstag Pauken und Trompeten für den Herrscher des Himmels, am zweiten eine Hirtenmusik für die, denen die Nachricht zuerst galt.
+
 ---
 
 ## Weiterdenken

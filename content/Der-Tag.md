@@ -31,6 +31,13 @@ Drei, vier Sätze: was, woher, wozu.
 Die erste Note ist die große. Die Bestands-Notes werden über die Karte nach vorn geholt, nicht über ein
 hochgesetztes `aktualisiert:`.
 
+## 2026-12-26 · Zweiter Weihnachtstag
+
+Am 26. Dezember 1734 erklang in Leipzig zum ersten Mal die zweite Kantate von Bachs Weihnachtsoratorium, früh in der Thomaskirche, nachmittags in der Nikolaikirche. Pauken und Trompeten schweigen darin, vier Oboen spielen eine Hirtenmusik. Sie gilt Leuten, die nachts draußen arbeiten und vor dem Licht erst einmal erschrecken. Die Musikwissenschaftlerin Silke Leopold erzählt, wie Bach sich an ihre Seite stellt. Wem gilt eine gute Nachricht zuerst?
+
+- [[Silke Leopold — Bachs Weihnachtsoratorium]]
+- [[Platon — Das Höhlengleichnis]] — auch hier tut das Licht zuerst weh
+
 ## 2026-12-24 · Heiligabend
 
 In vielen polnischen Familien steht am Heiligen Abend ein Teller zu viel auf dem Tisch. Er ist für einen Gast, mit dem niemand rechnet, oder für die, die fehlen; woher der Brauch kommt, lässt sich schwer sagen. Manche Menschen decken das ganze Jahr für jemanden mit, den sie noch nicht kennen: in Frankfurt in einem Hof, in Stuttgart vor einer Kirche, nachts am Telefon. Und in der Schweiz hängt ein Mädchen aus Syrien Sterne an einen Christbaum, den es sich gewünscht hat. Wer hat einen Platz am Tisch?

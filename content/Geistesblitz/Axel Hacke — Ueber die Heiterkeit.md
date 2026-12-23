@@ -306,6 +306,10 @@ Zur Kunst kommt Petersdorff in der Nachbesprechung zu Wort, hier geht es um die 
 
 Auch die Historikerin Annette Kehnel spricht vom Möglichkeitssinn, und bei ihr schult ihn die Geschichte. Hacke findet ihn im Erzählen. Der kleine König fragt, warum man hinter die Wand schauen soll, statt sich etwas vorzustellen; eine Historikerin muss nachsehen, das ist ihr Beruf. Heraus kommen beide an derselben Stelle, so lesen wir es: Es ginge auch anders.
 
+### → [[Silke Leopold — Bachs Weihnachtsoratorium|Silke Leopold — Bachs Weihnachtsoratorium]]
+
+Hacke feiert Weihnachten, ohne an Gott zu glauben. Wer es ihm gleichtut, findet hier etwas zum Hören: Bach erzählt die Geschichte von den Hirten aus, und die haben erst einmal Angst.
+
 ---
 
 ## Weiterdenken

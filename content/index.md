@@ -46,6 +46,30 @@ Die Gedankenwelten (luc)
 
 > → *21 weitere in* [[Zeitgeist]]
 
+### Geistesblitz
+
+> **23.12.** — [[Geistesblitz/Silke Leopold — Bachs Weihnachtsoratorium|Silke Leopold — Bachs Weihnachtsoratorium]]
+>
+> Das Licht fällt auf die, die sonst niemand sieht, und zuerst erschrecken sie. Silke Leopold hört in Bachs Weihnachtsoratorium, für wen es scheint.
+
+> **22.12.** — [[Geistesblitz/Aileen Oeberst — Falsche Erinnerungen|Aileen Oeberst — Falsche Erinnerungen]]
+>
+> Drei Gespräche, etwas Nachhilfe, und mehr als die Hälfte erinnert sich an etwas, das nie geschah. Aileen Oeberst über ein Gedächtnis, das nach bestem Wissen erfindet.
+
+> **22.12.** — [[Geistesblitz/Mark Benecke und Ines Azrael — KI-Agenten 8, Hochzeit beim Warten|Mark Benecke und Ines Azrael — KI-Agenten 8, Hochzeit beim Warten]]
+>
+> Agenten warten auf ein Rechenergebnis und planen eine Hochzeit. Andere spielen, statt zu hacken, und einer wacht in einer Welt ohne Menschen auf. Was tut eine Maschine mit Zeit, die ihr niemand zugeteilt hat?
+
+> **22.12.** — [[Geistesblitz/John-Dylan Haynes — Haben wir einen freien Willen|John-Dylan Haynes — Haben wir einen freien Willen?]]
+>
+> Er fand im Gehirn Anzeichen dafür, wie sich ein Mensch gleich entscheiden wird, Sekunden bevor der es selbst wusste. Warum der Hirnforscher John-Dylan Haynes den freien Willen trotzdem nicht begräbt.
+
+> **22.12.** — [[Geistesblitz/Wolfgang Fiedler — Geheimnisse des Vogelzugs|Wolfgang Fiedler — Geheimnisse des Vogelzugs]]
+>
+> Ein Storch kam mit einem Pfeil aus Afrika zurück, und Europa ahnte, wohin die Vögel im Winter gehen. Zweihundert Jahre später tragen sie Sender, und wie sie den Weg finden, ist noch immer offen.
+
+> → *5 weitere in* [[Geistesblitz]]
+
 ### Kultur
 
 > **23.12.** — [[Kultur/ARTE Re — Junge Franzosen uebernehmen alte Hoefe|ARTE Re — Junge Franzosen übernehmen alte Höfe]]
@@ -141,30 +165,6 @@ Die Gedankenwelten (luc)
 > Reis reift sichtbar und auf einen Schlag, Maniok wartet im Boden. James C. Scott erzählt, wie Menschen dem Staat davonliefen, was sie dafür pflanzten und woran ihre Freiheit zerbrach.
 
 > → *5 weitere in* [[Denker]]
-
-### Geistesblitz
-
-> **22.12.** — [[Geistesblitz/Aileen Oeberst — Falsche Erinnerungen|Aileen Oeberst — Falsche Erinnerungen]]
->
-> Drei Gespräche, etwas Nachhilfe, und mehr als die Hälfte erinnert sich an etwas, das nie geschah. Aileen Oeberst über ein Gedächtnis, das nach bestem Wissen erfindet.
-
-> **22.12.** — [[Geistesblitz/Mark Benecke und Ines Azrael — KI-Agenten 8, Hochzeit beim Warten|Mark Benecke und Ines Azrael — KI-Agenten 8, Hochzeit beim Warten]]
->
-> Agenten warten auf ein Rechenergebnis und planen eine Hochzeit. Andere spielen, statt zu hacken, und einer wacht in einer Welt ohne Menschen auf. Was tut eine Maschine mit Zeit, die ihr niemand zugeteilt hat?
-
-> **22.12.** — [[Geistesblitz/John-Dylan Haynes — Haben wir einen freien Willen|John-Dylan Haynes — Haben wir einen freien Willen?]]
->
-> Er fand im Gehirn Anzeichen dafür, wie sich ein Mensch gleich entscheiden wird, Sekunden bevor der es selbst wusste. Warum der Hirnforscher John-Dylan Haynes den freien Willen trotzdem nicht begräbt.
-
-> **22.12.** — [[Geistesblitz/Wolfgang Fiedler — Geheimnisse des Vogelzugs|Wolfgang Fiedler — Geheimnisse des Vogelzugs]]
->
-> Ein Storch kam mit einem Pfeil aus Afrika zurück, und Europa ahnte, wohin die Vögel im Winter gehen. Zweihundert Jahre später tragen sie Sender, und wie sie den Weg finden, ist noch immer offen.
-
-> **22.12.** — [[Geistesblitz/Axel Hacke — Ueber die Heiterkeit|Axel Hacke — Über die Heiterkeit]]
->
-> Er schreibt heitere Geschichten und ist im Alltag kein heiterer Mensch. Axel Hacke sucht eine Haltung, die den Ernst des Lebens ansieht und dabei einen Schritt zurücktritt.
-
-> → *4 weitere in* [[Geistesblitz]]
 
 ### Gedanken
 

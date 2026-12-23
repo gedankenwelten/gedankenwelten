@@ -266,6 +266,10 @@ Matthias Domaschk unterschreibt 1976 gegen Biermanns Ausbürgerung, damit er sei
 ### → [[Paul Ricoeur — Die zweite Naivitaet|Paul Ricœur — Die zweite Naivität]]
 Ricœur wählt 1993 ausdrücklich Arendts Natalität gegen Heideggers Sein zum Tode: Ich bin nicht der Ursprung, ich komme immer nach ihm, und man hat mit mir gesprochen, bevor ich sprach.
 
+### → [[Silke Leopold — Bachs Weihnachtsoratorium#Das Morgenlicht|Silke Leopold — Bachs Weihnachtsoratorium]]
+
+In *Vita activa* fand Arendt ihre Hoffnung für die Welt am schönsten in den Weihnachtsoratorien ausgedrückt: „Uns ist ein Kind geboren.“ Die Musikwissenschaftlerin Silke Leopold hört in Bachs Oratorium auf die, denen das zuerst gesagt wird.
+
 
 ---
 

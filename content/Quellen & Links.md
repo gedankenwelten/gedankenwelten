@@ -7,6 +7,17 @@ tags:
 ---
 
 
+## Silke Leopold — Bachs Weihnachtsoratorium
+
+| | |
+|---|---|
+| **Vortrag** | [Brich an, o schönes Morgenlicht](https://www.youtube.com/watch?v=1gM2Cd2ROLE) (Universität Heidelberg, 05.12.2022, 65 Min.) |
+| **Musik** | [Partitur BWV 248 II](https://bachsoboe.de/blog/2016/12/08/bwv-248-slash-2/) · [Aufnahme und Einführung, Niederländische Bachgesellschaft](https://www.bachvereniging.nl/en/bwv/bwv-248-2) |
+| **Geschichte** | [Dick Wursten, The fiction of Bach’s Christmas Oratorio](https://bach-studies.wursten.be/the-fiction-of-bachs-christmas-oratorio/) · [Thomas von Celano über Greccio](https://jochenteuffel.com/2023/12/21/uber-franz-von-assisis-erste-weihnachtsfeier-mit-krippe-ochs-und-esel-1223-in-greccio-aus-thomas-von-celanos-ersten-lebensbeschreibung-des-heiligen-franziskus-nun-wird-eine-krippe-zurechtgemacht/) · [Treccani, Flavio Lanciani](https://www.treccani.it/enciclopedia/flavio-carlo-lanciani_%28Dizionario-Biografico%29/) |
+| **Forschung** | [Palmer u. a. 2013](https://doi.org/10.1073/pnas.1212562110) · [Palmer u. a. 2016](https://doi.org/10.1163/22134808-00002486) · [Smit u. a. 2022](https://doi.org/10.1371/journal.pone.0269597) |
+| **Notiz** | [[Geistesblitz/Silke Leopold — Bachs Weihnachtsoratorium]] · [[DenkerVita/Silke Leopold]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Leopold_Weihnachtsoratorium_Transkript.txt` |
+
 ## Was bleibt von Project 2025? (Spur)
 
 | | |

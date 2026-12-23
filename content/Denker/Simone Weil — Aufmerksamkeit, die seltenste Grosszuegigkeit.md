@@ -433,6 +433,10 @@ Neben Bengerts „kollektivem ADS“ steht dort die klinische Fassung: Eine Frei
 
 Pieper vermutet, dass die Liebe das Auge öffnet. Murdochs Schwiegermutter geht den Weg in der anderen Richtung: Sie schaut genauer hin, und dann ändert sich ihr Urteil.
 
+### → [[Silke Leopold — Bachs Weihnachtsoratorium#Ein Stall, eine Höhle, ein paar Fackeln|Silke Leopold — Bachs Weihnachtsoratorium]]
+
+Die Gesänge der Fischerfrauen und Assisi, zwei Stationen auf Weils Weg, haben bei der Musikwissenschaftlerin Silke Leopold ein Gegenstück: Franziskus feiert 1223 Weihnachten in einer Höhle, für Leute, die selbst kaum zu essen hatten. Die Verbindung ist unsere.
+
 ---
 
 ## Weiterdenken

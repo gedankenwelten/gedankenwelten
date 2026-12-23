@@ -132,6 +132,7 @@ Laut wurde Widerspruch aus der Geschichtsvermittlung. Der YouTube-Kanal Geschich
 - [[DenkerVita/Erich Fromm|Erich Fromm]] — Fromms Unterscheidung von Haben und Sein klingt in Kehnels Satz nach, ein Leben ohne Waschmaschine könne lebenswert sein, und in ihrer Lesart der Todsünden als Wissen über das Immer-mehr.
 - [[DenkerVita/Elinor Ostrom]] — Ostrom zählte in Feldstudien, was Kehnel am Bodensee erzählt: Nutzer, die sich ihre Regeln selbst geben. Ostrom selbst warnte vor Patentrezepten, auch vor dem Gemeinschaftseigentum.
 - [[DenkerVita/Garrett Hardin]] — Hardins Tragödie ist die These, gegen die Kehnel erzählt; 1998 nahm er selbst die geregelte Allmende aus ihr heraus.
+- [[DenkerVita/Silke Leopold|Silke Leopold]] — Die Musikwissenschaftlerin erzählt von der Krippe des Franziskus in Greccio und davon, wie die Idee in die Paläste wanderte. Kehnel hat über die Franziskaner geforscht; die Verbindung ist unsere.
 
 ---
 

@@ -157,6 +157,7 @@ Er selbst wollte Wunsch und Analyse auseinanderhalten. Im Film sagt er, der Klas
 - [[DenkerVita/Michel Foucault|Michel Foucault]] — 1975 erscheint *Überwachen und Strafen*, im selben Jahr wird der Film mit Elias gedreht. Beide beschreiben, wie äußerer Zwang nach innen wandert. Foucault findet die Orte dafür, Gefängnis, Schule, Klinik; bei Elias geschieht es über viele Generationen, und „niemand weiß wirklich, wie man es macht“. Der Vergleich ist unserer.
 - [[DenkerVita/Harald Welzer|Harald Welzer]] — Leitete von 2012 bis 2022 das Norbert Elias Center in Flensburg. Seine Täterforschung stellt an Elias die härteste Frage, so unsere Lesart: Welzers Mörder waren unauffällige Männer, die ihr Tun für Arbeit hielten und sich moralisch im Recht sahen. Selbstbeherrschung schützt demnach nicht davor, wozu sie gebraucht wird.
 - [[DenkerVita/Steffen Mau|Steffen Mau]] — Nach einem Einstiegsbuch in die Soziologie gefragt, nennt er *Was ist Soziologie?* von Elias, das er „sehr gern gelesen“ habe. Gleich dazu die Warnung: Es habe eine „eliasartige Sprache“ und sei für manche vielleicht ein bisschen schwierig.
+- [[DenkerVita/Silke Leopold|Silke Leopold]] — Elias schrieb über Mozart im höfischen Dienst, die Musikwissenschaftlerin über dessen Vater Leopold und die Hofkapellen im Süden.
 
 ## Gedankenwelten-Notes
 

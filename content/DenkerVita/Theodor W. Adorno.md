@@ -86,6 +86,7 @@ Adorno war Marxist in dem Sinne, dass er den Kapitalismus als strukturelles Grun
 - [[DenkerVita/Michel Foucault]] — Beide analysieren Herrschaft als in Institutionen und Sprache eingebettet, nicht nur als offene Gewalt. Foucaults „Diskurs" und Adornos „Verblendungszusammenhang" sind Geschwister
 - [[DenkerVita/Niklas Luhmann]] — Luhmann beobachtet Gesellschaft als System von außen, ohne normativen Anspruch — das exakte Gegenteil von Adornos kritischer Theorie, die immer urteilt
 - [[DenkerVita/Hellmut Becker|Hellmut Becker]] — Bildungspolitiker und Gesprächspartner im Hessischen Rundfunk bis wenige Wochen vor Adornos Tod. Becker will die Schule umbauen, Adorno bleibt das „etwas zu sehr im institutionellen Rahmen“.
+- [[DenkerVita/Silke Leopold|Silke Leopold]] — Adorno verteidigte Bach 1951 gegen die Liebhaber des alten Klangs. Die Musikwissenschaftlerin sang in den siebziger Jahren selbst in einem Monteverdi-Chor und sieht heute auch den Preis der Alten Musik.
 
 ## Gedankenwelten-Notes
 

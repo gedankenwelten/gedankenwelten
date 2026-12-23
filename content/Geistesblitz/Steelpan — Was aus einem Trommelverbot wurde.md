@@ -321,6 +321,10 @@ Sarrs *Hysterese* — ein System kehrt nicht in den Ausgangszustand zurück, wen
 
 Meeks' Bild von der Maroon-Gemeinschaft führt zu dem Politikwissenschaftler James C. Scott, der die Geschichte der Entlaufenen weltweit erzählt, von den Bergen Südostasiens bis zum Great Dismal Swamp, in dem geflohene Versklavte über Generationen lebten.
 
+### → [[Silke Leopold — Bachs Weihnachtsoratorium#Der Dudelsack zieht in den Palast|Silke Leopold — Bachs Weihnachtsoratorium]]
+
+Auch der Dudelsack der Hirten aus den Abruzzen wanderte nach oben, durch Corelli in die Konzerte Europas. Die Hirten selbst blieben in den Gassen von Rom, und ihre eigene Musik kennt niemand mehr.
+
 ---
 
 ## Weiterdenken

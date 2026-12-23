@@ -634,6 +634,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Henrietta Lacks|Henrietta Lacks]]** — Patientin und Mutter aus Baltimore (1920–1951), aus deren Krebszellen ohne ihr Wissen die HeLa-Zelllinie wuchs; ihre Geschichte steht für Einwilligung, Rassismus in der Medizin und die Frage, wem der Körper gehört
 
+**[[DenkerVita/Silke Leopold|Silke Leopold]]** — Musikwissenschaftlerin (Heidelberg, bis 2014); schreibt über Monteverdi, Händel und Mozart und hört bei Bachs Weihnachtsoratorium auf die Hirten, denen das Licht Angst macht
+
 **[[DenkerVita/Giacomo Lepri|Giacomo Lepri]]** — Anthropologe und Landwirt, Präsident der römischen Genossenschaft Coraggio; stritt mit anderen dafür, dass die Stadt brachliegendes Land an Junge ohne Hof verpachtet
 
 **[[DenkerVita/Martyna Linartas|Martyna Linartas]]** — Politikwissenschaftlerin und Ungleichheitsforscherin (Postdoc FU Berlin), Projektleiterin von ungleichheit.info; *Unverdiente Ungleichheit* (2025); Deutschland als Erbengesellschaft, Erbschaftsteuer als Bagatellsteuer, Grunderbe als ein Baustein; „Team Demokratin“, „Team Postwachstum“
