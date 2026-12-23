@@ -52,6 +52,10 @@ Die Gedankenwelten (luc)
 >
 > Wie überleben wir einander? Liya Yu baut den Gesellschaftsvertrag neu, mit Hobbes und für Gehirne, die im anderen jederzeit den Menschen übersehen können.
 
+> **23.12.** — [[Denker/Paul Klee — Schoepferische Konfession|Paul Klee — Schöpferische Konfession]]
+>
+> „Kunst gibt nicht das Sichtbare wieder, sondern macht sichtbar“: Paul Klees Text von 1920, ganz gelesen. Eine Linie geht wandern, vor dem Bild steht ein Stuhl, und 1937 hängt er am Pranger.
+
 > **22.12.** — [[Denker/Landemore und Van Reybrouck — Das Los und die Besten|Hélène Landemore und David Van Reybrouck — Das Los und die Besten]]
 >
 > Wählen heißt auslesen, losen heißt probieren wie mit dem Löffel. Hélène Landemore und David Van Reybrouck über eine Demokratie, in der jeder einmal an der Reihe ist, und über das, was dem Los fehlt.
@@ -64,11 +68,7 @@ Die Gedankenwelten (luc)
 >
 > Der Tisch von gestern steht noch da, nur nicht heute. Benjamin Andrae gibt der Vergangenheit ihr Sein zurück und muss dann erklären, was aus dem Leid wird, das wir vorbei wünschen.
 
-> **22.12.** — [[Denker/Immanuel Kant — Was ist Aufklärung?|Immanuel Kant — Was ist Aufklärung?]]
->
-> Den Wahlspruch kennt jeder, den Aufsatz kaum einer. Mit Gert Scobel und Kants Wortlaut gelesen: warum das Amt „privat“ heißt, was Selbstdenken nicht verlangt und wen Kant nicht mitmeint.
-
-> → *6 weitere in* [[Denker]]
+> → *7 weitere in* [[Denker]]
 
 ### Geistesblitz
 

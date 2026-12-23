@@ -592,7 +592,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Kerstin Paschke|Kerstin Paschke]]** — Privatdozentin, Fachärztin für Kinder- und Jugendpsychiatrie; seit 2025 ärztliche Leiterin des DZSKJ am UKE Hamburg, Studienleiterin der DAK-Mediensucht-Studie; Porsche mit Käfer-Bremsen; Schutz als Fundament der Befähigung; Kinder auf Zeit aus dem Fahrwasser der Plattformen
 
-**[[DenkerVita/Paul Klee|Paul Klee]]** — Maler, Grafiker und Kunsttheoretiker der klassischen Moderne, Bauhaus-Meister (Weimar/Dessau); „Kunst gibt nicht das Sichtbare wieder, sondern macht sichtbar“, Bewegung als Grund allen Werdens, das Werk als Gleichnis der Schöpfung; 1933 von den Nazis entlassen, 1937 als „entartet“ verfemt (102 Werke beschlagnahmt), gestorben 1940 im Berner Exil ohne die verweigerte Schweizer Einbürgerung
+**[[DenkerVita/Paul Klee|Paul Klee]]** — Maler, Grafiker und Kunsttheoretiker der klassischen Moderne, Bauhaus-Meister (Weimar/Dessau); „Kunst gibt nicht das Sichtbare wieder, sondern macht sichtbar“, Bewegung als Grund allen Werdens, das Werk als Gleichnis der Schöpfung; 1933 von den Nazis entlassen, 1937 als „entartet“ verfemt (134 Werke beschlagnahmt, ältere Zählung 102), gestorben 1940 bei Locarno, sechs Tage bevor Bern über seine Einbürgerung entscheiden sollte
 
 **[[DenkerVita/Kristian Kunow|Kristian Kunow]]** — Stellvertretender Direktor der MABB; Regulierungspragmatiker für digitalen Jugendschutz; Mitglied Expertenkommission Bund 2026; smarte Lösungen statt Totalverbot; EU-weite Durchsetzung als Schlüssel
 

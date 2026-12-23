@@ -1,6 +1,8 @@
 ---
 title: Paul Klee — DenkerVita
-description: "„Kunst gibt nicht das Sichtbare wieder, sondern macht sichtbar“: Paul Klee, Bauhaus-Meister und Geiger, dachte das Bild als Werden — als einen Punkt, der spazieren geht."
+description: "Paul Klee malte in der Küche, spielte abends Geige und wurde einer der großen Maler der Moderne. In Bern wuchs er auf, dorthin floh er 1933, und Schweizer wurde er nie."
+aktualisiert: 2026-12-23
+raetsel: "Eine Linie ging spazieren. Am Abend war sie ein Engel."
 tags: [denker-vita, kunst, philosophie, bauhaus]
 ---
 
@@ -18,64 +20,83 @@ tags: [denker-vita, kunst, philosophie, bauhaus]
 
 </details>
 
-## Biographischer Snapshot
-
 > [!info] Wer spricht?
-> **Paul Klee** (1879–1940) — deutsch-schweizerischer Maler, Grafiker und Kunsttheoretiker, einer der eigenständigsten Köpfe der klassischen Moderne. Meister am **Bauhaus** in Weimar und Dessau, später Professor an der Düsseldorfer Kunstakademie. Klee war nicht nur Bildermacher, sondern Denker der Kunst: Seine Schrift „Schöpferische Konfession" (1920) und die Bauhaus-Vorlesungen begründen eine ganze Philosophie des Sehens und Werdens. 1933 von den Nationalsozialisten entlassen, ins Berner Exil vertrieben, 1937 als „entartet" verfemt — und doch bis zuletzt produktiv, mit einem Spätwerk, das aus Krankheit und Verlust eine karge, zeichenhafte Sprache destillierte.
+> Paul Klee (1879–1940) war Maler, Zeichner, Geiger und Lehrer, von 1921 an am Bauhaus, dann an der Düsseldorfer Kunstakademie. In Bern wuchs er auf, blieb aber zeitlebens Deutscher wie sein Vater. Er malte nicht nur, er dachte auch darüber nach, wie ein Bild entsteht, und schrieb es auf, am dichtesten in der *Schöpferischen Konfession* von 1920. 1933 verlor er sein Amt und floh nach Bern, 1937 hingen seine Bilder in der Ausstellung „Entartete Kunst“. Krank, wie er war, arbeitete er bis zuletzt.
 
 ## Biografie
 
-Geboren am 18. Dezember 1879 in **Münchenbuchsee bei Bern**, wächst Paul Klee in einer musikalischen Familie auf — der Vater Musiklehrer, die Mutter Sängerin. Klee spielt selbst zeitlebens hervorragend Geige, und die Musik bleibt der heimliche Taktgeber seiner Bilder: Rhythmus, Polyphonie, das Werden in der Zeit. Er studiert Malerei in München, reist nach Italien, ringt lange mit der Farbe.
+Paul Klee kommt am 18. Dezember 1879 in Münchenbuchsee bei Bern zur Welt. Der Vater ist Deutscher und Musiklehrer am Lehrerseminar Hofwil, die Mutter Schweizerin und ausgebildete Sängerin. Im Jahr darauf zieht die Familie nach Bern ([Biografie der Fondation Beyeler](https://www.fondationbeyeler.ch/fileadmin/user_upload/Ausstellungen/Vergangene_Ausstellungen/Paul_Klee/bio_klee_D.pdf), [Zuschlag 2017](https://doi.org/10.5281/zenodo.1039844)). Mit sieben bekommt er seine erste Geigenstunde, und die Geige bleibt. Nach der Schule geht er 1898 trotzdem zum Malen nach München, studiert bei Franz von Stuck, reist nach Italien.
 
-Der Durchbruch kommt 1914 auf der **Tunisreise** mit August Macke und Louis Moilliet. Vor dem Licht Nordafrikas notiert er den berühmten Satz ins Tagebuch: *„Die Farbe hat mich. Ich brauche nicht nach ihr zu haschen. Sie hat mich für immer, ich weiß das. Ich und die Farbe sind eins. Ich bin Maler."* Von hier an ist Klee ganz Kolorist.
+1906 heiratet er die Münchner Pianistin Lily Stumpf, ein Jahr später wird Felix geboren. Lily ist mit ihrem Beruf beschäftigt, also führt Paul den Haushalt, kocht mehrgängig und zieht den Sohn auf. Gemalt wird nachmittags, in der Küche. Abends spielen die Eltern Sonaten. Über den Kleinen führt der Vater Buch, notiert, wie er sprechen lernt, und während einer schweren Krankheit jeden Tag das Fieber. Die Zeichnungen des Kindes zieht er so sorgfältig auf wie die eigenen. So hat es der Sohn später erzählt ([Felix Klee 1962](https://monoskop.org/images/0/07/Klee_Felix_Paul_Klee_His_Life_and_Work_in_Documents_1962.pdf)).
 
-1921 beruft ihn Walter Gropius als Meister ans **Bauhaus in Weimar**, 1926 zieht die Schule nach **Dessau** um. Ein Jahrzehnt lang unterrichtet Klee Formlehre und Gestaltung — aus den Vorlesungsnotizen entsteht sein theoretisches Hauptwerk, das „Pädagogische Skizzenbuch" (1925) und die posthum edierten Bände „Das bildnerische Denken". 1931 wechselt er als Professor an die **Düsseldorfer Kunstakademie**.
+Klee findet nur langsam zu sich. Er ist über dreißig, als er in München Wassily Kandinsky und Franz Marc kennenlernt und mit dem Blauen Reiter ausstellt. Im April 1914 reist er mit den Malern August Macke und Louis Moilliet knapp zwei Wochen durch Tunesien. In Kairouan, so steht es in seinem Tagebuch, geschieht es:
 
-Dann der Bruch. 1933 setzen die Nationalsozialisten Klee ab — die Nazi-Presse verhöhnt ihn, sein Atelier wird durchsucht. Klee emigriert Ende 1933 zurück nach **Bern**. 1935 zeigen sich die ersten Symptome der **Sklerodermie**, einer unheilbaren Autoimmunerkrankung, die die Haut verhärtet und die Organe angreift (zu Lebzeiten nie sicher diagnostiziert). Sein Körper wird ihm langsam fremd — und sein Spätwerk verändert sich radikal: dicke, schwarze Balken, Engel, Zeichen, eine karge Bildschrift des Abschieds.
+> *„Die Farbe hat mich. Ich brauche nicht nach ihr zu haschen. Sie hat mich für immer, ich weiß das. Das ist der glücklichen Stunde Sinn: ich und die Farbe sind eins. Ich bin Maler.“*
 
-1937 beschlagnahmen die Nationalsozialisten **102 seiner Werke** aus deutschen Museen; **17 davon** hängen in der Femeschau **„Entartete Kunst"**, die am 19. Juli 1937 in München eröffnet. Klee, der Schweizer Wurzeln hat und in der Schweiz lebt, beantragt die Einbürgerung — doch die Berner Behörden zögern, seine Kunst gilt ihnen als zu revolutionär, gar selbst als „entartet". Er stirbt am **29. Juni 1940** in einer Klinik in **Locarno-Muralto** im Tessin, ohne die Schweizer Staatsbürgerschaft je erhalten zu haben. Sein Einbürgerungsgesuch wird **sechs Tage nach seinem Tod** bewilligt — eine späte, bittere Ironie: Das Land seiner Geburt nahm ihn erst an, als er ihm nichts mehr kosten konnte.
+Der Satz ist berühmt (englisch auch bei Felix Klee 1962), und man sollte wissen, dass Klee das Tagebuch nach der Reise [überarbeitet hat](https://www.smb.museum/museen-einrichtungen/nationalgalerie/ausstellungen/detail/klee-in-nordafrika). Ob er das an jenem Abend schrieb oder Jahre später so sah, lässt sich nicht mehr sagen.
 
-Heute bewahrt das **Zentrum Paul Klee** in Bern, ein Wellenbau von Renzo Piano, rund 4.000 seiner Werke — die weltweit größte Sammlung.
+Wenige Monate danach ist Krieg. Macke fällt 1914, Marc im März 1916, und eine Woche nach Marcs Tod wird Klee eingezogen. An die Front muss er nicht. Er bemalt Flugzeuge, begleitet Transporte und sitzt ab Januar 1917 als Schreiber in der Kassenverwaltung der Fliegerschule Gersthofen. Dort, im letzten Kriegsherbst, schließt er einen Text ab, den er „Graphik“ nennt. 1920 erscheint er als *Schöpferische Konfession* ([Neue Deutsche Biographie](https://www.deutsche-biographie.de/sfz41314.html)).
+
+Im selben Jahr beruft ihn Walter Gropius ans Bauhaus, 1921 beginnt er in Weimar zu unterrichten, später in Dessau. Zehn Jahre lang erklärt er Studierenden, wie aus einem Punkt eine Linie wird. 1931 wechselt er an die Düsseldorfer Kunstakademie.
+
+### 1933
+
+Am 17. März 1933 durchsucht die SA sein Haus in Dessau. Am 1. April schreibt eine nationalsozialistische Zeitung, er sei ein „typischer, galizischer Jude“, was nicht stimmt. Am 21. April wird er beurlaubt, zum Jahresende entlassen ([Zuschlag 2017](https://doi.org/10.5281/zenodo.1039844)). In diesem Jahr zeichnet er 246 Blätter über Demagogie, Aufmärsche, Gewalt und Judenhass, ohne einen Kommentar dazu. Mehr als hundert davon waren erst 2003 öffentlich zu sehen ([Schirn 2003](https://www.schirn.de/wp-content/uploads/2025/02/presse_klee_1933_engl.pdf)). Kurz vor Weihnachten reisen Lily und er nach Bern aus.
+
+Was 1937 mit seinen Bildern geschah, erzählt die Note [[Denker/Paul Klee — Schoepferische Konfession|Schöpferische Konfession]]. 134 Werke holten die Nationalsozialisten nach Zählung des Kunsthistorikers Christoph Zuschlag aus den Museen, fünfzehn hängten sie in München zum Spott auf. Häufig liest man die älteren Zahlen 102 und 17.
+
+### Bern
+
+Im Sommer 1935 wird Klee krank und erholt sich nie wieder ganz. Seine Ärzte sprechen 1938 von einer „vasomotorischen Neurose“. Die Diagnose Sklerodermie, eine Verhärtung der Haut und der inneren Organe, hat zu seinen Lebzeiten niemand gestellt ([Zwitscher-Maschine 4, 2017](https://doi.org/10.5281/zenodo.7999790)). Erst später haben Mediziner es rückblickend so gedeutet, am gründlichsten der Dermatologe Hans Suter, der die Diagnose für so gut wie sicher hält ([Suter 2014](https://doi.org/10.1159/000360963), Fallbericht aus Briefen und Erinnerungen, Krankenakten gibt es nicht mehr). 1936 schafft Klee nur 25 Werke. 1939 sind es 1.253, mehr als in jedem anderen Jahr: Engel, Zeichen, Figuren aus wenigen dicken Strichen.
+
+In dieser Zeit versucht er, Schweizer zu werden. Ein erstes Gesuch scheitert 1934, weil Deutsche dafür fünf Jahre im Land gelebt haben müssen. Im April 1939 stellt er das zweite. Ein Polizist warnt in geheimen Berichten vor dem schlechten Einfluss seiner Kunst und nennt sie das Erzeugnis eines Geisteskranken; der Bund stimmt im Dezember trotzdem zu ([Swissinfo](https://www.swissinfo.ch/ger/ein-berner-aber-kein-schweizer-kuenstler/624962)). Am 5. Juli 1940 soll die Stadt Bern entscheiden. Klee stirbt sechs Tage vorher, am 29. Juni 1940, in Muralto bei Locarno. Die Behörden hätten korrekt gehandelt, einzelne Experten aber schleppend, schreibt das [Historisches Lexikon der Schweiz](https://hls-dhs-dss.ch/de/articles/012028/2012-05-31/).
+
+Heute liegen rund 4.000 seiner Werke, etwa vierzig Prozent von allem, was er geschaffen hat, im Zentrum Paul Klee am Stadtrand von Bern, das [2005 eröffnet](https://www.swissinfo.ch/ger/sensationeller-erfolg-fuer-das-zentrum-paul-klee/5255110) wurde. Der Bau von Renzo Piano liegt in drei Wellen in der Landschaft.
+
+## Was er dachte
+
+Die Kunst bildet für Klee nicht ab, was man ohnehin sieht. Sie macht sichtbar, und zwar vor allem, *wie* etwas wird. Darum fängt er beim Punkt an. Im *Pädagogischen Skizzenbuch* steht der Satz, aus dem im Umlauf der Punkt geworden ist, der spazieren geht. Bei Klee geht die Linie:
+
+> *„Eine aktive Linie, die sich frei ergeht, ein Spaziergang um seiner selbst willen, ohne Ziel. Das agens ist ein Punkt, der sich verschiebt.“* ([Skizzenbuch 1925](https://archive.org/details/klee-1925-padagogisches-skizzenbuch))
+
+Der Künstler ahmt die Natur nicht nach, er arbeitet neben ihr, so wie sie. „Kunst verhält sich zur Schöpfung gleichnisartig“, heißt es in der *Konfession*. Ein Bild ist ein kleines Beispiel dafür, wie überhaupt etwas entsteht. Aus der Musik bringt er die Mehrstimmigkeit mit: Linien und Farbflächen, die gleichzeitig ihren eigenen Weg gehen und doch zusammenklingen.
+
+Und er nimmt Kinder ernst. „Uranfänge von Kunst“ finde man eher im ethnographischen Museum „oder daheim in der Kinderstube“, schreibt er über die erste Ausstellung des Blauen Reiters, „lache nicht, Leser“. Je hilfloser die Kinder seien, desto lehrreichere Kunst böten sie. An den Anfang seines eigenen Werkverzeichnisses stellt er 18 Zeichnungen, die er selbst als Kind gemacht hat ([Baumgartner 2011](http://www.sommerakademie.zpk.org/fileadmin/user_upload/2016/PDFs/Reader_Michael_Baumgartner/Baumgartner_Paul_Klee._Die_Entdeckung_der_Kindheit._Klee_und_Cobra_2011_S._12-17.pdf)).
 
 ## Bücher & Publikationen
 
 | Titel | Jahr | Beschreibung |
 |---|---|---|
-| [Schöpferische Konfession](https://www.genialokal.de/Suche/?q=Sch%C3%B6pferische+Konfession+Klee) | 1920 | Klees künstlerisches Manifest — Ursprung des Satzes „Kunst gibt nicht das Sichtbare wieder, sondern macht sichtbar". Der Punkt, der zur Linie wird: Bewegung als Grund allen Werdens. |
-| [Pädagogisches Skizzenbuch](https://www.genialokal.de/Suche/?q=P%C3%A4dagogisches+Skizzenbuch+Klee) | 1925 | Bauhaus-Lehrbuch (Band 2 der Bauhausbücher) — anschauliche Formlehre von Punkt, Linie, Fläche und Bewegung. |
-| [Tagebücher 1898–1918](https://www.genialokal.de/Suche/?q=Tageb%C3%BCcher+Paul+Klee) | ed. postum | Die frühen Aufzeichnungen — Werdegang, Tunisreise, das Ringen um die Farbe. Ein Schlüsseldokument der Moderne. |
-| [Das bildnerische Denken](https://www.genialokal.de/Suche/?q=Das+bildnerische+Denken+Klee) | ed. 1956 | Die gesammelten Bauhaus-Vorlesungen zur Form- und Gestaltungslehre — Klees theoretisches Hauptwerk, herausgegeben von Jürg Spiller. |
-| [Unendliche Naturgeschichte](https://www.genialokal.de/Suche/?q=Unendliche+Naturgeschichte+Klee) | ed. 1970 | Zweiter Band des bildnerischen Denkens — Natur, Wachstum und Struktur als Bildgesetze. |
+| [Schöpferische Konfession](https://de.wikisource.org/wiki/Sch%C3%B6pferische_Konfession:_Paul_Klee) | 1920 | Sieben kurze Abschnitte über Linie, Bewegung und Schöpfung, frei auf Wikisource. Hier steht der Satz vom Sichtbarmachen. |
+| [Pädagogisches Skizzenbuch](https://www.genialokal.de/Suche/?q=P%C3%A4dagogisches+Skizzenbuch+Klee) | 1925 | Kurzfassung seiner Bauhaus-Vorlesungen, Band 2 der Bauhausbücher. |
+| [Das bildnerische Denken](https://www.genialokal.de/Suche/?q=Das+bildnerische+Denken+Klee) | 1956 | Die Schriften zur Form- und Gestaltungslehre aus dem Nachlass, herausgegeben von Jürg Spiller. |
+| [Tagebücher 1898–1918](https://www.genialokal.de/Suche/?q=Tageb%C3%BCcher+Paul+Klee) | 1957 | Zuerst herausgegeben von Felix Klee; die textkritische Neuausgabe von Wolfgang Kersten erschien 1988. |
+| [Unendliche Naturgeschichte](https://www.genialokal.de/Suche/?q=Unendliche+Naturgeschichte+Klee) | 1970 | Zweiter Band der Form- und Gestaltungslehre: Natur und Wachstum als Bildgesetze. |
 
 ## Empfehlenswerte Videos & Vorträge
 
-- [Kosmos Klee. Die Sammlung](https://www.youtube.com/watch?v=e2Cam6EtDZM) — Rundgang durch die Dauerausstellung des Zentrum Paul Klee, Bern.
-- [Zentrum Paul Klee, Bern](https://www.youtube.com/watch?v=DNRcSYoiFoY) — Porträt von Museum und Sammlung im Renzo-Piano-Bau.
-- [Zentrum Paul Klee — offizieller Kanal](https://www.youtube.com/user/ZentrumPaulKlee) — Werkbeschreibungen, Podcasts und Hintergründe zu einzelnen Exponaten.
-- [Architecture of Zentrum Paul Klee](https://www.youtube.com/watch?v=F2t5D4bE-UA) — Renzo Pianos Wellenbau als gebautes Gleichnis für Klees Formdenken.
-
-## Kernthesen
-
-- **„Kunst gibt nicht das Sichtbare wieder, sondern macht sichtbar."** Der wohl berühmteste Satz der Moderne. Malerei kopiert nicht die Welt, sie bringt das Verborgene, das Werdende, das noch nicht Erschienene zur Erscheinung.
-- **Bewegung ist der Grund allen Werdens.** Für Klee beginnt das Bild mit dem Punkt, der sich in Bewegung setzt und zur Linie wird — „ein Punkt, der spazieren geht". Kunst ist kein Zustand, sondern ein Prozess, ein Wachsen wie in der Natur.
-- **Das Werk als Gleichnis der Schöpfung.** Der Künstler steht zur Natur nicht als Nachahmer, sondern als Schöpfer neben ihr — er arbeitet nach denselben bildnerischen Gesetzen, nach denen die Natur selbst gestaltet. Genesis, nicht Kopie.
-- **Das Kindliche und „Primitive" als Erkenntnisweg.** Klee sucht bewusst die Unmittelbarkeit der Kinderzeichnung, der Kritzelei, der frühen Kulturen — nicht aus Naivität, sondern weil dort die Form noch ursprünglich, ungezähmt und wahr ist.
-- **Polyphonie des Bildes.** Aus der Musik übernimmt Klee das Denken in Stimmen — Farbflächen, Linien und Rhythmen, die gleichzeitig und gegeneinander klingen wie in einer Fuge.
+- [Kosmos Klee. Die Sammlung](https://www.youtube.com/watch?v=e2Cam6EtDZM) — Rundgang durch die Dauerausstellung (Zentrum Paul Klee)
+- [Zentrum Paul Klee, Bern](https://www.youtube.com/watch?v=DNRcSYoiFoY) — kurzes Porträt des Museums (Kanal Switzerland)
+- [Architecture of Zentrum Paul Klee](https://www.youtube.com/watch?v=F2t5D4bE-UA) — über Renzo Pianos Wellenbau, englisch (Zentrum Paul Klee)
+- [Kanal des Zentrum Paul Klee](https://www.youtube.com/@ZentrumPaulKlee) — Werkbeschreibungen und Hintergründe
 
 ## Politische Einordnung
 
-Klee war **kein politischer Künstler** im engeren Sinn — kein Agitator, kein Programmatiker. Seine Kunst zielte nach innen, auf Schöpfung und Form, nicht auf Tagespolitik. Und doch machte ihn genau diese Freiheit zur Zielscheibe: Das NS-Regime sah in seiner abstrakten, kindlich-verspielten, tief individuellen Bildsprache das Gegenteil seiner Blut-und-Boden-Ästhetik. Klee wurde **Opfer**, nicht Akteur der Kulturpolitik — entlassen, verfemt, ins Exil getrieben.
+Ein politischer Agitator war Klee nie, unpolitisch war er auch nicht. Im April 1919, während der Münchner Räterepublik, schrieb er an den Maler Fritz Schaefler: „Der Aktionsausschuß revolutionärer Künstler möge ganz über meine künstlerische Kraft verfügen.“ Zehn Tage später war er aufgenommen ([Hoffmann](https://www.schaefler.de/museum/fritz/sonstiges/kataloge/Dateien/j_hoffmann.pdf)). Lange dauerte es nicht, die Räterepublik wurde Anfang Mai niedergeschlagen. 1933 antwortete er mit Zeichnungen, die er für sich behielt.
 
-Die faire Doppelseite: Die Verfolgung hat sein Werk nicht gebrochen, sondern verdichtet. Das Berner Spätwerk, entstanden unter Krankheit und politischer Ächtung, gehört zum Eindringlichsten, was Klee schuf. Zugleich sollte man die Schweiz nicht vorschnell zum sicheren Hafen verklären — auch das Land seiner Geburt begegnete seiner Kunst mit Misstrauen und verweigerte ihm bis über den Tod hinaus die Einbürgerung. Verfemung kam von rechts außen wie aus der bürgerlichen Mitte.
+Die Nationalsozialisten machten ihn zum Feind, ohne dass er sie angegriffen hätte. Seine Bilder genügten ihnen dafür. Die Schweiz nahm ihn auf, und ein Polizist in Bern hielt seine Bilder für krank. Beides gehört zu seiner Geschichte, gleich schwer wiegt es nicht.
 
 ## Verbindungen zu anderen Denkern
 
-- [[DenkerVita/Edgar Morin|Edgar Morin]] — Klees Formel vom Bösen als „mitschaffender Kraft“ nimmt Morins *principe dialogique* vorweg: zwei gegensätzliche Logiken, die einander brauchen statt sich aufzuheben.
-- [[DenkerVita/Hartmut Rosa|Hartmut Rosa]] — „Feuerbachs Stuhl“ ist Resonanz im Kleinen: die antwortende, unverfügbare Begegnung gegen die Beschleunigung — ein Kunstdenker und ein Soziologe mit demselben Widerstand gegen den flüchtigen Blick.
-- [[DenkerVita/Robert Musil|Robert Musil]] — Zeitgenossen der klassischen Moderne, beide über den Primärtext erschlossen: dasselbe Ringen um das Böse als Teil des Ganzen, einmal als Malerei-Metaphysik, einmal als Romanpsychologie.
-- [[DenkerVita/Götz Aly|Götz Aly]] — Die zwei Millionen Besucher der Schandausstellung sind Alys Thema: die aktive Zustimmung des Volks. Klees Biografie liefert das ästhetische Kapitel zum „Teufelspakt“.
-- [[DenkerVita/Michel Foucault|Michel Foucault]] — Produktiver Gegenpol: Klee feiert das Sichtbarmachen als Erkenntnis, Foucault entlarvt Sichtbarkeit als Machttechnik. Die Ausstellung von 1937 war beides zugleich.
+- [[DenkerVita/Edgar Morin|Edgar Morin]] — Klee will das Böse nicht als Feind, es soll am Ganzen mitschaffen. Morin nennt es dialogisch, wenn zwei gegensätzliche Kräfte einander brauchen. Die Verwandtschaft sehen wir, Morin nennt Klee bei uns nicht.
+- [[DenkerVita/Hartmut Rosa|Hartmut Rosa]] — Zum Verstehen eines Bildes gehöre ein Stuhl, zitiert Klee den Maler Anselm Feuerbach. Mit Rosa gelesen: Wer rennen muss, weil der Zug kommt, setzt sich nicht.
+- [[DenkerVita/Semir Zeki|Semir Zeki]] — Der Hirnforscher hält Maler für unbewusste Erforscher der Gesetze, nach denen das Gehirn sieht. Klee suchte solche Gesetze im Wachsen der Natur.
+- [[DenkerVita/Robert Musil|Robert Musil]] — Ein Jahr jünger, wie Klee vor den Nationalsozialisten in die Schweiz gegangen und dort gestorben, 1942.
+- [[DenkerVita/Michel Foucault|Michel Foucault]] — Der Gegenpol, von uns daneben gestellt: Klee macht sichtbar, um zu erkennen. Foucault zeigt, wie Sichtbarkeit zum Mittel der Macht wird. In der Ausstellung von 1937 wurden Klees Bilder gezeigt, um ihn zu treffen.
 
 ## Gedankenwelten-Notes
 
 - [[Paul Klee — Schoepferische Konfession]]
+
+> [!note] Korrekturnotiz, 23.12.2026
+> Die alte Fassung schrieb, Klees Einbürgerung sei sechs Tage nach seinem Tod bewilligt worden, so steht es auch auf der [Biografieseite des Zentrum Paul Klee](https://www.zpk.org/de/paul-klee-biografie). Das Historische Lexikon der Schweiz, die *Neue Deutsche Biographie* und Swissinfo widersprechen: Entschieden wurde nicht mehr. Berichtigt sind auch das gekürzte Tagebuchzitat, die Zahlen von 1937, der „Punkt, der spazieren geht“ und das Urteil, Klee sei kein politischer Künstler gewesen.

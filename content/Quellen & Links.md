@@ -1549,6 +1549,8 @@ tags:
 | **DenkerVita** | [[DenkerVita/Paul Klee]] |
 | **Primärtext-RAG** | Collection `gedankenwelten_primaer` — 12 Chunks, Abschnitte I–VII |
 | **Werkdatei** | `Gedankenwelten/Primaertexte/Paul Klee — Schoepferische Konfession.txt` |
+| **1937** | [Christoph Zuschlag: Paul Klee und die „Entartete Kunst“, 2017](https://doi.org/10.5281/zenodo.1039844) |
+| **Entwurf „Graphik“ (englisch), Erinnerungen** | [Felix Klee: Paul Klee. His Life and Work in Documents, 1962](https://monoskop.org/images/0/07/Klee_Felix_Paul_Klee_His_Life_and_Work_in_Documents_1962.pdf) |
 
 ## Ingrid Brodnig — Gegenstrategien zum Frauenhass (re:publica 26)
 

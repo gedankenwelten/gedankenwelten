@@ -226,7 +226,7 @@ Das komplexe Denken im Laboralltag: Kornmeiers „Ich glaube nichts, halte aber 
 
 ### → [[Paul Klee — Schoepferische Konfession]]
 
-Klees Satz „Das Böse soll nicht triumphierender Feind sein, sondern am Ganzen mitschaffende Kraft“ (1920) ist das *principe dialogique* in Bildersprache — zwei gegensätzliche Kräfte, die einander brauchen statt sich aufzuheben, Jahrzehnte vor Morins Begriff.
+Klees Satz „Das Böse soll nicht triumphierender oder beschämender Feind sein, sondern am Ganzen mitschaffende Kraft“ (1920) liest sich für uns wie ein früher Verwandter des *principe dialogique*: zwei gegensätzliche Kräfte, die einander brauchen, statt sich aufzuheben.
 
 ### → [[Paul Ricoeur — Die zweite Naivitaet]]
 

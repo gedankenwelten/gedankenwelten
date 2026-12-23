@@ -264,7 +264,7 @@ Hans Vorlesung an der Korea University: Seine *Negativität des Anderen*, der Bo
 
 ### → [[Paul Klee — Schoepferische Konfession]]
 
-Klees „Feuerbachs Stuhl“ — Sehen kostet Zeit, weil das Werk geronnene Zeit ist — ist Resonanz in der Praxis der Wahrnehmung. Wer „auf einmal fertig“ ist, hat nichts gesehen: derselbe Widerstand gegen Beschleunigung und Verfügbarmachung.
+Zum Verstehen eines Bildes gehöre ein Stuhl, zitiert Klee den Maler Feuerbach: Ein Bild entsteht nach und nach, und nach und nach will es gesehen werden. Für uns ist das ein stilles Gegenbild zu der Gesellschaft, die Rosa beschreibt und die für so etwas keine Zeit lässt.
 
 ---
 
