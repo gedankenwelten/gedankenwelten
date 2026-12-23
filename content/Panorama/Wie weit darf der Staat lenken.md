@@ -2,7 +2,7 @@
 title: "Wie weit darf der Staat lenken?"
 date: 2026-11-07
 erstellt: 2026-11-07
-aktualisiert: 2026-12-02
+aktualisiert: 2026-12-23
 description: "Jedes Regal ist schon gestaltet, fragt sich nur, von wem. Vier offene Fragen: Wo endet der Schubs, wer trägt die Verantwortung, was trägt die Mehrheit mit, und wen soll der Staat vor wem schützen?"
 raetsel: "Der Weg war frei. Nur das Gefälle hatte jemand gebaut."
 panorama-art: wachsend
@@ -81,6 +81,8 @@ Der Befund ist damit zweiteilig. Die Verdrängung tritt auf, wo der kleine Schri
 
 Einen Fall, in dem der Gesetzgeber die Verantwortung ausdrücklich beim System festgemacht hat, liefert die Fleischindustrie. Seit 2021 darf im Kern der Branche nicht mehr über Werkverträge gearbeitet werden, die Konzerne sind selbst Arbeitgeber. Die Evaluation fand übernommene Belegschaften, Lohnfortzahlung und korrekt erfasste Arbeitszeiten ([BMAS 2024](https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2024/bessere-arbeitsbedingungen-in-der-fleischindustrie.html), Auftragsevaluation), und das Bundesverfassungsgericht hielt das Verbot im Januar 2026. Die Verantwortung wanderte trotzdem weiter, an eine Stelle vor der Einreise: Die Schulden für die Anwerbung entstehen jetzt in Kerala und Vietnam (→ [[Zeitgeist/MONITOR — Fleischindustrie Menschen als Ware#Hat das Gesetz von 2021 gewirkt?|MONITOR — Fleischindustrie]]).
 
+Ähnlich erging es Taiwan mit den Betrugsanzeigen im Netz. Seit Plattformen dort jeden Werbekunden prüfen müssen, meldet das Ministerium 96 Prozent weniger Werbung für Anlagebetrug; Metas eigene Tests kamen in Ländern mit Prüfpflicht auf höchstens 29 Prozent, und ein Teil der gesperrten Anzeigen lief danach in anderen Ländern ([Reuters, bei Rappler](https://www.rappler.com/technology/features/meta-playbook-scammer-crackdown/)). Die EU hat im Dezember 2026 beschlossen, dass Plattformen den Banken in bestimmten Fällen den Schaden ersetzen, wenn sie gemeldeten Betrug stehen lassen; der falsche Anlageberater gehört nach Lesart eines Opferverbands nicht dazu, und wer selbst betrogen wurde, bekommt daraus keinen Anspruch (→ [[Zeitgeist/ARTE — Im Sog der Sucht-Maschine#Wer haftet für die betrügerische Anzeige?|ARTE — Im Sog der Sucht-Maschine]]).
+
 **Die Stimmen**
 
 - **[[Geistesblitz/Gert Scobel — Zuckersteuer, Nudging und die Frage der Schuld#Kein Schubs, ein Gesetz|Gert Scobel]]:** Die Frage ist nicht Steuer ja oder nein, sondern wer entlastet wird, der Bürger oder der Verursacher.
@@ -92,8 +94,9 @@ Einen Fall, in dem der Gesetzgeber die Verantwortung ausdrücklich beim System f
 - **[[Zeitgeist/Anita Engels — Klimawende und kollektives Handeln#Einzelner oder System|Anita Engels]]:** Der ständige Appell an den Einzelnen sei eine „Ersatzgeschichte“; gegen klimafreundliches Leben hat sie nichts, der Hebel liege dort, wo man sich mit anderen organisiert.
 - **[[Geistesblitz/Jutta Roosen — Wie wirksam sind Zuckersteuer und Co#Fazit und Fragerunde Die Umwelt nicht unterschätzen|Jutta Roosen]]:** Aufklärung setzt Zeit, Kraft und Willensstärke voraus; darum muss man die Verlockung verringern, statt nur zu informieren.
 
-<details><summary>Weitere Stimmen (2)</summary>
+<details><summary>Weitere Stimmen (3)</summary>
 
+- **[[Zeitgeist/ARTE — Im Sog der Sucht-Maschine#Die Anzeige mit dem schwedischen Star|Eric van den Berg]]:** Die Plattformen tun etwas gegen betrügerische Anzeigen, aber man dürfe sich fragen, ob sie alles tun, was sie können.
 - **[[Zeitgeist/MONITOR — Fleischindustrie Menschen als Ware#Westfleisch und die organisierte Ahnungslosigkeit|Mimi Vu]]:** Die Unternehmen tragen die Verantwortung für die Anwerbung, auch wenn eine Agentur vermittelt hat; sie können nicht sagen, sie wüssten von nichts.
 - **[[Zeitgeist/Studio Bonn — Extremer Reichtum#Das Glück abschaffen|Elizabeth Anderson]]** (dort referiert): Ein Staat, der jedes Pech ausgleichen will, muss prüfen, wer selbst schuld ist, und macht die Benachteiligten zu Fällen.
 
@@ -183,6 +186,7 @@ Saubere Luft ist der Fall, in dem ein Schutz alle meint und doch nicht alle glei
 | 01.12.2026 | [[Zeitgeist/Andrew Fraser — Dhakas giftiger Alltag#Wie Städte ihren Smog losgeworden sind\|Andrew Fraser — Dhakas giftiger Alltag]] | Wen soll der Staat schützen? Saubere Luft und wer sie bezahlt: London 1952/1956, China 2013–2017 (Zhang 2019, Wang 2020, Greenstone 2020), Delhi (CREA 2025), Zickzack-Öfen in Bangladesch (Weyant 2014, Brooks 2024) |
 | 02.12.2026 | [[Zeitgeist/MONITOR — Fleischindustrie Menschen als Ware#Hat das Gesetz von 2021 gewirkt?\|MONITOR — Fleischindustrie Menschen als Ware]] | Wer trägt die Verantwortung? Das Werkvertragsverbot von 2021 und wohin die Verantwortung wanderte (BMAS 2024, Erol & Schulten 2025, BVerfG 2026, Gottlieb 2026) |
 | 02.12.2026 | [[Zeitgeist/MONITOR — Fleischindustrie Menschen als Ware#Was kostet billiges Fleisch?\|MONITOR — Fleischindustrie Menschen als Ware]] | Wo endet der Schubs? und Was trägt die Mehrheit mit? Zahlungsbereitschaft gegen Kauf (Clark 2017, Schmidt & Bijmolt 2019), Borchert-Abgabe, Perino & Schwickert 2023, Verteilung (Roosen 2022) |
+| 23.12.2026 | [[Zeitgeist/ARTE — Im Sog der Sucht-Maschine#Wer haftet für die betrügerische Anzeige?\|ARTE — Im Sog der Sucht-Maschine]] | Wer trägt die Verantwortung? Prüfpflicht für Werbekunden in Taiwan und wohin die Anzeigen auswichen, die neue EU-Haftung der Plattformen gegenüber den Banken |
 
 ---
 

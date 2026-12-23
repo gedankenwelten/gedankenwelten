@@ -2,7 +2,7 @@
 title: "Wer macht die Meinung?"
 date: 2026-10-15
 erstellt: 2026-10-15
-aktualisiert: 2026-12-22
+aktualisiert: 2026-12-23
 description: "Lenkt jemand die öffentliche Meinung, oder lenkt die Routine? Sechs offene Fragen zu Redaktionen, Besitzern, Plattformen, Staaten und Unterhaltung, und dazu, wann Misstrauen gegen Medien wach hält und wann es blind macht."
 raetsel: "Das Band läuft aus der Presse in tausend Hände. Wo fängt der Satz an?"
 panorama-art: wachsend
@@ -115,6 +115,8 @@ Was ein Besitzerwechsel ausrichtet, steht schon im Nachbarpanorama: Nach den Üb
 
 In Deutschland misst der Medienvielfaltsmonitor der Landesmedienanstalten, wer wie viel Meinungsmacht hat. 2024 lagen vorn die ARD mit 20,3 Prozent, Bertelsmann mit 11,0, das ZDF mit 7,4, Springer mit 6,8 und KKR mit 6,4 ([Medienvielfaltsmonitor 2024](https://www.blm.de/files/pdf2/medienvielfaltsmonitor_2024.pdf)); die Plattformen erfasst er nur am Rand. Beim Geld ist die Verschiebung deutlicher: Google, Meta und Amazon nehmen 2025 knapp die Hälfte der deutschen Netto-Werbeumsätze ein, für 2026 sind 51,6 Prozent erwartet ([MEEDIA](https://meedia.de/news/beitrag/20912-google-amazon-und-meta-greifen-sich-51-6-prozent-der-gesamten-deutschen-werbeinvestitionen.html)). Das Geld, das früher Redaktionen trug, fließt an Unternehmen, die keine haben. In den USA entließ die Washington Post im Februar 2026 rund ein Drittel ihrer Belegschaft, nachdem ihr Besitzer Jeff Bezos das Meinungsressort auf „persönliche Freiheiten und freie Märkte“ verpflichtet hatte ([CNN](https://edition.cnn.com/2026/02/04/media/washington-post-layoffs)). Auf der Rangliste der Pressefreiheit fiel Deutschland 2026 auf Platz 14 ([zdfheute](https://www.zdfheute.de/politik/deutschland/pressefreiheit-rangliste-deutschland-reporter-ohne-grenzen-100.html)).
 
+Ob eine Redaktion ohne die Verfolgung ihrer Leser überleben kann, ist umstritten. In einem Feldversuch mit über 5.000 Websites sank der Werbeerlös ohne Tracking-Cookies um 29,1 Prozent ([Gu, Johnson & Kobayashi 2026](https://doi.org/10.1073/pnas.2603752123), Feldexperiment); eine frühere Auswertung bei einem Medienhaus kam auf rund vier Prozent. Der niederländische öffentliche Rundfunk verkauft seit 2020 wieder Plätze neben Inhalten statt Nutzerprofile und nahm danach zunächst deutlich mehr ein als im Vorjahr (→ [[Zeitgeist/ARTE — Im Sog der Sucht-Maschine#Geht Werbung, ohne Menschen zu verfolgen?|ARTE — Im Sog der Sucht-Maschine]]).
+
 Auch eine Öffentlichkeit ohne Besitzer konzentriert sich. Von gut 136.000 Twitter-Nutzern, die 2022 zu Mastodon wechselten, landeten 96 Prozent auf dem größten Viertel der Instanzen ([He u. a. 2023](https://doi.org/10.1145/3618257.3624819), begutachtetes Konferenzpaper). Wo Ehrenamtliche die Server betreiben, fallen sie oft aus; jede neunte Instanz war in einer frühen Messung mehr als die Hälfte der Zeit nicht erreichbar ([Raman u. a. 2019](https://doi.org/10.1145/3355369.3355572), Messstudie). Wer die Alternative tragen soll, ist auch rechtlich offen: Dem Betreiber von Mastodon entzog das Finanzamt 2024 die Gemeinnützigkeit ([Mastodon-Blog, April 2024](https://blog.joinmastodon.org/2024/04/mastodon-forms-new-u.s.-non-profit/)).
 
 Ob mehr Gegenmeinung im Feed hilft, ist fraglich. Republikaner, die einen Monat lang einem Bot mit liberalen Botschaften folgten, wurden deutlich konservativer ([Bail u. a. 2018](https://doi.org/10.1073/pnas.1804840115), Feldexperiment). Gewirkt hat dagegen das Ranking: Als Forscher auf X im Wahlkampf 2024 Beiträge mit Feindseligkeit gegen die andere Partei herab- oder heraufstuften, verschob sich die Abneigung um gut zwei Punkte auf einer Skala bis hundert ([Piccardi u. a. 2025](https://doi.org/10.1126/science.adu5584), präregistriertes Feldexperiment).
@@ -132,8 +134,9 @@ Ob mehr Gegenmeinung im Feed hilft, ist fraglich. Republikaner, die einen Monat 
 - **[[Topfvollgold — Die Wahrheit ueber die Oeffentlich-Rechtlichen#Freiheit, Sorgfalt, Schlaraffenland — was der ÖRR richtig macht|Topfvollgold]]:** Beim Privatsender hat „ein kleiner Teil in der Chefetage das letzte Wort“, im öffentlich-rechtlichen Rundfunk entscheiden Autoren und Redaktionen mit.
 - **[[Der leere Turm - wie Macht herrenlos wird#Der leere Turm|Der leere Turm]]:** „Ist Eigentum ohne Urteil noch Macht?“ Wer eine Maschine besitzt, die er nicht versteht, ist nominell Herr und faktisch Passagier.
 
-<details><summary>Weitere Stimmen (3)</summary>
+<details><summary>Weitere Stimmen (4)</summary>
 
+- **[[Zeitgeist/ARTE — Im Sog der Sucht-Maschine#„Nicht mit meinem Geld“|Richard Wilson]]:** Zeitungen und Websites können sagen, was sie wollen; Leser und Werbekunden dürfen antworten: nicht mit meinem Geld.
 - **[[Bundestalk — Meinungsfreiheit in Deutschland 2026#Algorithmen Das eigentliche Problem|Ulrich Gutmair]]:** Nicht das Strafrecht, sondern Algorithmen, „die es darauf anlegen, dass wir uns alle in die Haare kriegen“, sind das Problem.
 - **[[Steinke und Marinic — Quo vadis Meinungsfreiheit#Der Durchlauferhitzer — Algorithmus als Demokratiekiller|Jagoda Marinić]]:** Der Diskurs ist ein Durchlauferhitzer derselben Themen; was Familien beschäftigt, kommt nicht auf die Tagesordnung.
 - **[[Anat Saragusti — Zensur und Pressefreiheit in Israel#Die Einschüchterungsmaschine|Anat Saragusti]]:** Auch ohne Verbot wirken Besitz und Druck über Klagen und Kampagnen: „Selbstzensur ist eine Art, sich zu schützen.“
@@ -257,6 +260,7 @@ Politisch aber formt Unterhaltung. In italienischen Gemeinden, die Berlusconis M
 | 17.12.2026 | [[Frauke Brosius-Gersdorf und Michel Friedman — Respekt#Nachbesprechung\|Brosius-Gersdorf und Friedman — Respekt]] | Wer schützt die, die im Netz angegriffen werden? Vielfalt im Feed oder weniger Feindseligkeit (Bail u. a. 2018, Piccardi u. a. 2025) → *Wem gehört die Öffentlichkeit?* · RIAS 2026, Drucksache 21/9650, NetzDG-Forschung in der Note |
 | 21.12.2026 | [[Zeitgeist/Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen#Nachbesprechung\|Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen?]] | Kann eine Zeitung eine Wahl drehen? (Ladd & Lenz 2009, Foos & Bischof 2022, Couttenier u. a. 2024, Burscher u. a. 2015, Schneider-Strawczynski & Valette 2024, Stier u. a. 2023/2025, Hinz u. a. 2023; Umfragen Sachsen-Anhalt) → *Was macht die Schlagseite mit dem Leser?* |
 | 22.12.2026 | [[Denker/Immanuel Kant — Was ist Aufklärung?#Selbst denken, und sich dabei verlaufen\|Immanuel Kant — Was ist Aufklärung?]] | Wann wird Misstrauen blind: Kants Probe fürs Selbstdenken (1786), Aslett u. a. 2024 (Suchen kann den Glauben an Falsches stärken), Oswald u. a. 2026 (Prüfen lässt sich üben, verblasst aber) · neu Kant |
+| 23.12.2026 | [[Zeitgeist/ARTE — Im Sog der Sucht-Maschine#Geht Werbung, ohne Menschen zu verfolgen?\|ARTE — Im Sog der Sucht-Maschine]] | Wem gehört die Öffentlichkeit? Was Tracking den Verlagen einbringt (Marotta u. a. 2019, Gu u. a. 2026), der Weg des niederländischen Rundfunks NPO, die Folgen für kleine Händler |
 
 ---
 

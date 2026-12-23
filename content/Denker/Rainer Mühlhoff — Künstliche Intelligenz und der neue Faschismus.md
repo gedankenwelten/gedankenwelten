@@ -578,6 +578,10 @@ Ein ökonomisches Modell, in dem die Demokratie den Kapitaleignern mit wachsende
 
 Hampe nennt das Heilsversprechen der KI-Szene einen „technischen Aberglauben“ und spricht vorsichtiger von „faschistischen Zügen“ einer Elite, die sich mit Intelligenz statt mit Wahlen legitimieren will.
 
+### → [[Zeitgeist/ARTE — Im Sog der Sucht-Maschine|ARTE — Im Sog der Sucht-Maschine]]
+
+Der Markt zu Mühlhoffs Gedankenexperiment: Für die Duke University schrieb Joanne Kim 37 Datenhändler an, elf wollten Daten zur psychischen Gesundheit verkaufen. Ob solche Angaben erhoben oder errechnet sind, bleibt dort offen.
+
 ---
 
 ## Weiterdenken

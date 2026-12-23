@@ -6,6 +6,16 @@ tags:
   - links
 ---
 
+## ARTE — Im Sog der Sucht-Maschine (Online-Werbung)
+
+| | |
+|---|---|
+| **Film** | [Im Sog der Sucht-Maschine](https://www.youtube.com/watch?v=6t6JOTCP3UQ) (Peter Porta, E/F 2023, auf YouTube bis 21.01.2027) · [ARTE-Mediathek](https://www.arte.tv/de/videos/109029-000-A/im-sog-der-sucht-maschine/) |
+| **EU seither** | [TikTok, „addictive design“](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854) · [Meta, Betrugsanzeigen, vorläufig](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2670) · [Google Ad-Tech](https://ec.europa.eu/commission/presscorner/detail/en/ip_25_1992) · [Haftung der Plattformen, Stibbe](https://www.stibbe.com/publications-and-insights/what-changes-now-that-the-european-parliament-has-adopted-psd3-and-the) |
+| **Recherchen** | [Reuters zu Metas Betrugsanzeigen](https://tribune.com.pk/story/2583469/meta-is-earning-a-fortune-on-a-deluge-of-fraudulent-ads-documents-show) · [Reuters zu Taiwan](https://www.rappler.com/technology/features/meta-playbook-scammer-crackdown/) · [ProPublica zu Google und Desinformation](https://www.propublica.org/article/google-alphabet-ads-fund-disinformation-covid-elections) |
+| **Forschung** | [Ahmad u. a. 2024](https://doi.org/10.1038/s41586-024-07404-1) · [Bian u. a. 2023](https://doi.org/10.3386/w31692) · [Gu, Johnson & Kobayashi 2026](https://doi.org/10.1073/pnas.2603752123) |
+| **Notiz** | [[Zeitgeist/ARTE — Im Sog der Sucht-Maschine]] |
+| **Transkript** | `Gedankenwelten/Transkripte/ARTE_SuchtMaschine_Transkript.txt` |
 
 ## Silke Leopold — Bachs Weihnachtsoratorium
 

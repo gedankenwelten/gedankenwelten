@@ -99,6 +99,7 @@ Krüger arbeitet als empirischer Medienforscher, steht aber erkennbar in einer h
 - **[[DenkerVita/Yanis Varoufakis|Yanis Varoufakis]]** — der Mann, über den die deutschen Hauptnachrichten 2015 sprachen, ohne ihn sprechen zu lassen.
 - **[[DenkerVita/Hanna Notte|Hanna Notte]]** — fordert, die Ukrainer selbst erzählen zu lassen; der Punkt, an dem die Krüger-Note sein eigenes Raster kritisiert.
 - **[[DenkerVita/Bernhard Poerksen|Bernhard Pörksen]]** — teilt die Sorge um das Vertrauen in die Medien und setzt auf Medienbildung und „engagierte Objektivität“ statt auf Netzwerkkritik.
+- **[[DenkerVita/Nandini Jammi|Nandini Jammi]]** — Krüger zählt die Werbekunden zu den Filtern der Berichterstattung. Jammi benutzte deren Macht gegen Breitbart und fürchtete später, dazu beigetragen zu haben, dass Firmen ihr Geld auch aus seriösen Nachrichten zogen (unsere Brücke).
 
 ## Gedankenwelten-Notes
 

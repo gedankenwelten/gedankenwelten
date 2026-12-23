@@ -367,6 +367,10 @@ Dieselbe Methode am Kraftstoffmarkt: hinter dem Rabatt die Marktmacht suchen; au
 
 Was Laschyk an Döpfners FDP-Chat zeigt, fragt Mats Schönauer für die AfD 2026 und lässt es offen: Ob BILD der Partei bewusst helfen wollte, könne er nicht sagen, gelegen gekommen sein dürfte es ihr aber. Einen Beleg wie den Chat von 2021 legt er nicht vor.
 
+### → [[Zeitgeist/ARTE — Im Sog der Sucht-Maschine|ARTE — Im Sog der Sucht-Maschine]]
+
+Die stille Stufe auf Laschyks Treppe, das Geld ohne Absicht, ist dort ein ganzer Film. Nandini Jammi zeigt Firmen per Bildschirmfoto, wo ihre Anzeigen stehen, und die meisten bedanken sich.
+
 ---
 
 ## Weiterdenken

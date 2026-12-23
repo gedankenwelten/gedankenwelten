@@ -68,6 +68,7 @@ Die Verbindung zur Trump-Regierung und zum Cyber-Libertarianismus ist für Andre
 - [[DenkerVita/Renee DiResta|Renée DiResta]] — Beide analysieren die strukturelle Unterwanderung demokratischer Öffentlichkeit durch Plattformmechaniken; DiResta von der Propagandaforschung her, Andree von der Medienökonomie — zwei Diagnosen, eine Krankheit.
 - [[DenkerVita/Katharina Nocun|Katharina Nocun]] — Nocun teilt Andrees Forderung nach digitaler Souveränität und Datenschutz als demokratischer Grundbedingung; sie ergänzt seine Regulierungsthese um netzpolitische Praxis und Zivilgesellschaftsperspektive.
 - [[DenkerVita/Nadia Zaboura|Nadia Zaboura]] — Als Kommunikationswissenschaftlerin arbeitet Zaboura an medialer Öffentlichkeit und Desinformation; ihre Perspektive auf Medienvertrauen und demokratische Kommunikation steht in direktem Bezug zu Andrees Forumshoheit-Argument.
+- [[DenkerVita/Imran Ahmed|Imran Ahmed]] — Beide wollen die Haftungsfreistellung der Plattformen beenden. Ahmed reicht dafür das Haftungsrecht, Andree will zusätzlich entflechten.
 
 ## Gedankenwelten-Notes
 

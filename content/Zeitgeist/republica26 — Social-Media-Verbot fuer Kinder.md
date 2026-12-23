@@ -261,6 +261,9 @@ Was die Plattformen mit Aufmerksamkeit tun, hat die Lebensmittelindustrie mit S�
 
 Roosen zeigt an der Kinderwerbung für Süßes, was das Panel bei den Plattformen fürchtet: Eingeschränkte Werbung wandert in allgemeine Kanäle, zu Influencern und in Preisaktionen — eine Regulierung, die nur eine Stelle drückt, verschiebt den Druck an die nächste.
 
+### → [[Zeitgeist/ARTE — Im Sog der Sucht-Maschine|ARTE — Im Sog der Sucht-Maschine]]
+
+Paschke nennt das Binden von Aufmerksamkeit das Geschäftsmodell. Der Film folgt dem Geld dahinter, und in „Was seither geschah“ steht die EU-Strafe gegen TikTok vom Dezember 2026, begründet auch mit süchtig machender Gestaltung.
 
 ---
 

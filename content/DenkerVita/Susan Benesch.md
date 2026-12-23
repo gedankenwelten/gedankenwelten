@@ -86,6 +86,7 @@ Benesch selbst stellt sich zwischen zwei Lager: In den USA, schreibt sie, stünd
 - [[DenkerVita/Jens Stappenbeck|Jens Stappenbeck]] — Der Frühwarnforscher fragt, wie treffsicher die Warnungen selbst sind. Benesch will gefährliche Rede vorher begründet einschätzen und fordert dafür natürliche Experimente und Daten der Plattformen. Stappenbecks Satz, Massenverbrechen seien eine aktive, oft sehr bewusste Entscheidung, trifft sich mit ihrer Antwort, gefährliche Rede sei oft ein Werkzeug der Macht.
 - [[DenkerVita/Renee DiResta|Renée DiResta]] — Gemeinsam mit Benesch unter den Autoren eines Aufsatzes über „Reibung“ in sozialen Medien (2026, Erstautor Joshua Garland). DiRestas „Free Speech ≠ Free Reach“ und Beneschs Gegenmittel ohne Zensur setzen am selben Punkt an: bei der Verbreitung, nicht beim Verbot.
 - [[DenkerVita/Ingrid Brodnig|Ingrid Brodnig]] — Die Gegenstimme zur Grenzziehung. Für Brodnig können bloße Worte Gewalt sein, weil die Drohung die Getroffene schon zum Schweigen bringt. Benesch misst gefährliche Rede an der Gewalt, die ein Publikum gegen eine Gruppe begeht. Zwei Schäden, zwei Maßstäbe (so unsere Einordnung).
+- [[DenkerVita/Imran Ahmed|Imran Ahmed]] — Er sagt, Unheil im Netz verursache Unheil in der Welt; Benesch sagt, Rede entfache Gewalt, verursache sie aber nicht. Beide verlangen Zugang zu den Daten der Plattformen.
 
 ---
 

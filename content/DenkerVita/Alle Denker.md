@@ -16,6 +16,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## A
 
+**[[DenkerVita/Imran Ahmed|Imran Ahmed]]** — Gründer des CCDH (bis 2026 Center for Countering Digital Hate), früher Labour-Berater; Hass bleibt im Netz, weil er sich lohnt; von X verklagt, von der US-Regierung für ausweisbar erklärt, wegen seiner Methode umstritten
+
 **[[DenkerVita/Benjamin Andrae|Benjamin Andrae]]** — Philosoph und Physiker (München), Geschäftsführer der Kulturberatung METRUM; argumentiert aus dem gelebten Leben dafür, dass die Vergangenheit noch existiert
 
 **[[DenkerVita/Ai Weiwei|Ai Weiwei]]** — Kunst und Aktivismus (China, seit 2015 im Ausland), Sohn des verbannten Dichters Ai Qing; Freiheit als Kampf, Zensur in Ost und West; *Sunflower Seeds* (2010), *Human Flow* (2017), *Über Zensur* (2026)
@@ -499,6 +501,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Ivan Krastev|Ivan Krastev]]** — Bulgarischer Politikwissenschaftler (Wien/Sofia); Illiberale Welle als Imitations-Rebellion, Demokratie braucht Zukunftsglauben, "unsere Träume europäisch — unsere Albträume national"
 
 ## J
+
+**[[DenkerVita/Nandini Jammi|Nandini Jammi]]** — Marketingfachfrau und Aktivistin (USA), Mitgründerin von Sleeping Giants und Check My Ads (bis 2025); wer online wirbt, soll wissen, wen er damit bezahlt
 
 **[[DenkerVita/Hans Jaeger|Hans Jäger]]** — Internist und HIV-Arzt der ersten Stunde, baute ab 1984 die Immunschwäche-Ambulanz in München-Schwabing auf; Begleitung statt Angst
 

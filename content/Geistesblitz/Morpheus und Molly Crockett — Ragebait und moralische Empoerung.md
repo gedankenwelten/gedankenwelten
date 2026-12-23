@@ -349,6 +349,10 @@ Freddy Leppin stützt sich auf dieselbe Befragung in 125 Ländern und verrutscht
 
 Wie man der Lautstärke im Feed etwas entgegensetzt, zeigt die Anthropologin Cathy Buerger am schwedischen Kollektiv #jagärhär: Seine Mitglieder liken einander, damit die Gegenrede oben steht.
 
+### → [[Zeitgeist/ARTE — Im Sog der Sucht-Maschine|ARTE — Im Sog der Sucht-Maschine]]
+
+Mössner sagt, Code könne man ändern. Im Film erzählt der frühere YouTube-Entwickler Guillaume Chaslot, wie er genau das vorschlug und 2013 entlassen wurde, offiziell wegen seiner Leistung, nach seiner Darstellung wegen dieser Vorschläge.
+
 ---
 
 ## Weiterdenken

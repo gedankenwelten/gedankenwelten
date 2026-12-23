@@ -32,6 +32,10 @@ Die Gedankenwelten (luc)
 >
 > Wer amazon.com betritt, verlässt den Markt, sagt Yanis Varoufakis. Profit werde zum Tribut, der Kapitalismus sei vorbei. Was an der These trägt und warum ihr gerade Linke widersprechen.
 
+> **23.12.** — [[Zeitgeist/ARTE — Im Sog der Sucht-Maschine|ARTE — Im Sog der Sucht-Maschine]]
+>
+> Wer heute eine Anzeige kauft, kauft Menschen und keinen Ort mehr. Ein ARTE-Film folgt dem Geld und findet am anderen Ende Lügner, Datenhändler und Betrüger.
+
 > **22.12.** — [[Zeitgeist/Yonatan Zeigen — A Place For Us All|Yonatan Zeigen — A Place For Us All]]
 >
 > Die Hamas ermordete am 7. Oktober seine Mutter. Yonatan Zeigen will danach mit einer jüdisch-arabischen Partei in die Knesset und sagt vorher, wann sie aufgeben würde. So kommt es.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Vor 1914 waren alle großen Bündnisse zur Verteidigung gedacht. Der Historiker Jürgen Angelow erzählt, wie daraus ein Krieg wurde, und verliert auf dem Weg zur Ukraine einen Teil seiner Vorsicht.
 
-> **22.12.** — [[Zeitgeist/Goetz Aly — Ist die AfD die neue NSDAP|Götz Aly — Ist die AfD die neue NSDAP?]]
->
-> Ein Historiker rät davon ab, die AfD mit der NSDAP gleichzusetzen, und vergleicht dann doch, Stück für Stück. Am Ende richtet er die Frage an die Mitte.
-
-> → *21 weitere in* [[Zeitgeist]]
+> → *22 weitere in* [[Zeitgeist]]
 
 ### Geistesblitz
 
@@ -104,19 +104,19 @@ Die Gedankenwelten (luc)
 >
 > Was bewirkt eine Vermögensteuer, was darf man erben, braucht Reichtum eine Grenze, wem gehört was, wem gehören die Emissionen, und ist Neid ein Argument? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
 
+> **23.12.** — [[Panorama/Wer macht die Meinung|Wer macht die Meinung?]]
+>
+> Lenkt jemand die öffentliche Meinung, oder lenkt die Routine? Sechs offene Fragen zu Redaktionen, Besitzern, Plattformen, Staaten und Unterhaltung, und dazu, wann Misstrauen gegen Medien wach hält und wann es blind macht.
+
+> **23.12.** — [[Panorama/Wie weit darf der Staat lenken|Wie weit darf der Staat lenken?]]
+>
+> Jedes Regal ist schon gestaltet, fragt sich nur, von wem. Vier offene Fragen: Wo endet der Schubs, wer trägt die Verantwortung, was trägt die Mehrheit mit, und wen soll der Staat vor wem schützen?
+
 > **23.12.** — [[Panorama/Das Glueck des Schmieds|Das Glück des Schmieds]]
 >
 > Jeder ist seines Glückes Schmied, sagt das Sprichwort. Aber wer hat den Hammer, wer den Amboss, wer die Kohle? Vier Fragen zu Fleiß, Wohlstand, Sicherheit und Herkunft.
 
-> **22.12.** — [[Panorama/Wirkt Protest|Wirkt Protest?]]
->
-> Wer laut wird, wird gehört, aber nicht unbedingt verstanden. Drei offene Fragen dazu, was Protest bewirkt: die Straße, die Störung und die Gewalt, mit dem Stand der Forschung und den Stimmen, die sich daran reiben.
-
-> **22.12.** — [[Panorama/Wie viel Ueberwachung vertraegt die Freiheit|Wie viel Überwachung verträgt die Freiheit?]]
->
-> Orwells Teleschirm brauchte einen Beobachter. Die Überwachung von heute braucht nur ein Archiv, das alles verknüpft. Vier offene Fragen: ob sie wirkt, was sie mit Menschen macht, wo sie kippt, und ob ein anderer Anbieter etwas ändert.
-
-> → *21 weitere in* [[Panorama]]
+> → *22 weitere in* [[Panorama]]
 
 ### Spuren
 

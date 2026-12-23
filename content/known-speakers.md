@@ -3,6 +3,12 @@ title: Known Speakers — DenkerVita Index
 tags: [meta]
 ---
 
+## Imran Ahmed
+**Status:** ✓ Vollanalyse → [[DenkerVita/Imran Ahmed]]
+
+## Nandini Jammi
+**Status:** ✓ Vollanalyse → [[DenkerVita/Nandini Jammi]]
+
 ## Benjamin Andrae
 **Status:** ✓ Vollanalyse — [[DenkerVita/Benjamin Andrae]]
 

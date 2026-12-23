@@ -265,6 +265,10 @@ Varoufakis sieht in den Plattformen Lehnsherren und im Kapitalismus eine vergang
 
 Eine ähnliche Grenze zwischen Verschwörungserzählung und Befund zieht Maja Göpel im *Standard*, bei der Oligarchie: Sie beruft sich auf eine beobachtbare „Häufigkeitsverdichtung“ von Zahlungen und Vorteilen, und nennt *The Sovereign Individual* das eindrucksvollste Buch zur Ideologie der Tech-Milliardäre ([[Zeitgeist/Maja Goepel — Wieso nur die Reichen reicher werden#Eine Demokratie auf der Einkaufsliste|Eine Demokratie auf der Einkaufsliste]]).
 
+### → [[Zeitgeist/ARTE — Im Sog der Sucht-Maschine|ARTE — Im Sog der Sucht-Maschine]]
+
+Andree sagt, das Daten-Narrativ bewege niemanden, weil die Leute den Tausch annehmbar finden. Der Film zeigt Fälle, in denen er es nicht mehr ist: Werbung an Frauen, die eine Abtreibungsklinik besucht haben, und Listen von Menschen mit Depressionen zum Kauf.
+
 ---
 
 ## Weiterdenken

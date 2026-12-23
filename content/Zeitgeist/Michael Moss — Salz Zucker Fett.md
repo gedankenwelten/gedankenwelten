@@ -278,6 +278,9 @@ Moss hielt die Zuckersteuer lange für eine Last der Armen und ist umgeschwenkt;
 
 Der wissenschaftliche Zwilling: Roosen vermisst die Werkzeuge, mit denen ein Staat auf die Industrie antworten kann — Kennzeichnung, Rezeptur, Preis —, und die Zuckersteuer, zu der Moss seine Meinung geändert hat, samt ihrer Grenzen. Dazu der deutsche Stand 2026.
 
+### → [[Zeitgeist/ARTE — Im Sog der Sucht-Maschine|ARTE — Im Sog der Sucht-Maschine]]
+
+Bei Moss liegt die Pistole offen auf dem Tisch. In der Online-Werbung weiß oft nicht einmal der, der bezahlt, wo seine Anzeige erscheint, und auch dort wird um das Wort „Sucht“ gestritten.
 
 ---
 

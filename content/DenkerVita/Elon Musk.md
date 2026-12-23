@@ -251,6 +251,7 @@ Im Sinn der Note *Gefangene des Systems*: Musk ist kein Ideologe, der ein geschl
 - [[DenkerVita/Erich Fromm|Erich Fromm]] — Haben oder Sein, und die Frage, wie Charakter politisch wird.
 - [[DenkerVita/Ronnie Vuine|Ronnie Vuine]] — wendet Musks „first principles“ gegen dessen eigene Roboterpläne.
 - [[DenkerVita/Georgina Neitzel|Georgina Neitzel]] und [[DenkerVita/Raphael Iltisberger|Raphael Iltisberger]] — der Hyperloop als Lehrstück dafür, wie Tech-Versprechen als System funktionieren.
+- [[DenkerVita/Imran Ahmed|Imran Ahmed]] — Gründer des CCDH, das X 2023 verklagte. Die Klage wurde 2024 abgewiesen, über die Berufung wurde im September 2026 verhandelt, eine Entscheidung steht aus (Stand 23.12.2026).
 
 ---
 

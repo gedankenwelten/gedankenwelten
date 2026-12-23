@@ -90,6 +90,7 @@ Wer seine Texte liest, liest also beides: sorgfältig recherchierte Belege und e
 - [[DenkerVita/Renee DiResta]] — Beide halten den nüchternen Faktencheck für zu schwach. DiResta sucht die Lösung in der Architektur der Algorithmen, Laschyk in der Frage, wem die Reichweite gehört — und DiResta fragt, ob erzählende „Werbung für die Wahrheit“ nicht mit dem Werkzeug der Gegenseite arbeitet.
 - [[DenkerVita/Martin Oetting]] — Beide kommen vom Handwerk der Überzeugung: Oetting als Forscher zur Mundpropaganda, Laschyk mit einer Masterarbeit über Storytelling in Fake News. Beide sagen, die Wahrheit müsse besser erzählt werden als die Lüge; Oetting setzt auf ehrliche Politik, Laschyk auf Umverteilung.
 - [[DenkerVita/Leonhard Dobusch]] — Dobuschs Kritik an falscher Balance ist die theoretische Grundlage für Laschyks „Wir sind nicht neutral“. Laschyks Arbeit zeigt, wie weit diese Kritik trägt und wo bewusste Parteinahme selbst anfängt, Belege auszuwählen.
+- [[DenkerVita/Nandini Jammi|Nandini Jammi]] — Beide fragen, wer die Desinformation bezahlt. Jammi fand Firmen, die es nicht wussten, Laschyk sucht Vermögende, die es wissen.
 
 ---
 

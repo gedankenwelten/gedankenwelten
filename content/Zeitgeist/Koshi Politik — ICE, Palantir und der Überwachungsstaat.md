@@ -148,3 +148,7 @@ resümiert der New York Times: mehr Beamte, mehr Geld, mehr Haftplätze, mehr lo
 ### → [[Zeitgeist/Constanze Kurz — Palantir als Tueroeffner|Constanze Kurz — Palantir als Türöffner]]
 
 Dieselbe Datenzusammenführung in Europa: Kurz nennt Palantir einen Pfeiler der ICE-Politik und warnt, dass die deutschen Länder die Methode behalten wollen, auch wenn sie den Anbieter wechseln.
+
+### → [[Zeitgeist/ARTE — Im Sog der Sucht-Maschine|ARTE — Im Sog der Sucht-Maschine]]
+
+Was Koschi über gekaufte Standortdaten sagt, zeigt der Film an einem privaten Käufer: Abtreibungsgegner ließen Besucher von Kliniken über ihre Telefone erfassen und schickten ihnen Anzeigen.

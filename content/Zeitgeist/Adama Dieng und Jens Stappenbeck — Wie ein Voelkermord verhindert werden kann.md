@@ -337,6 +337,10 @@ Den Vorlauf beschreibt die Juristin Susan Benesch als Benzin, das Tropfen für T
 
 Sieben Jahre nach der Warnung das Myanmar-Urteil, und Ambos' Schluss daraus: Die Pflicht zur Verhütung greift beim Risiko, das Warten auf den Gerichtshof ist keine Ausrede mehr.
 
+### → [[Zeitgeist/ARTE — Im Sog der Sucht-Maschine|ARTE — Im Sog der Sucht-Maschine]]
+
+Der Film zeigt die Plattformseite von Myanmar: Facebook habe dort 2013 keinen Moderator gehabt, der Birmanisch sprach. Der Faktencheck der Film-Note hält fest, dass die UN hinter den Angriffen eine Planung der Armeeführung sieht.
+
 ---
 
 ## Weiterdenken
