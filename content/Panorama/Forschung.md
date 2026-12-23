@@ -208,7 +208,7 @@ Neu ist seit dem Sommer 2026 ein Beweis, den nur noch Maschinen lesen. Ein Proto
 - **[[Rainer Mühlhoff — Künstliche Intelligenz und der neue Faschismus#Was können künstliche neuronale Netze nicht lernen?|Rainer Mühlhoff]]:** Was KI wirklich kann, interessiert ihn weniger als das, wofür sie verkauft wird; das verändert, was eine Tätigkeit wie Benoten überhaupt heißt.
 - **[[Manfred Spitzer — KI, Gehirn und Lernen#5. AlphaFold — KI löst ein 50 Jahre altes Problem|Manfred Spitzer]]:** AlphaFold ohne Patent hat die Pharmaforschung entfesselt; Autor eines Fachartikels kann eine KI trotzdem nie sein.
 - **[[Albert Moukheiber — Mein Hirn und die anderen#Vertrauen wir der Maschine zu leicht?|Albert Moukheiber]]:** Es braucht ein System, das die Zuverlässigkeit der KI bewertet.
-- **[[Constanze Kurz — Stochastischer Papagei, Chatkontrolle und Palantir#KI als Marketingbegriff — und seine militärische Herkunft|Constanze Kurz]]:** Die Durchbruchsversprechen der KI kehren seit den 1960er-Jahren wieder.
+- **[[Constanze Kurz — Stochastischer Papagei, Chatkontrolle und Palantir#KI als Marketingbegriff — und seine militärische Herkunft|Constanze Kurz]]:** Die Durchbruchsversprechen der KI kehren seit Jahrzehnten wieder: „übernächstes Jahr ist es aber so weit“.
 - **[[Maren Urner — Radikal hoffnungsvoll#Das KI-Paradox: Menschen, die wie Maschinen denken|Maren Urner]]:** Gefährlich wird es, wenn Menschen anfangen, wie die Maschine zu denken.
 - **[[Zeitgeist/Ronnie Vuine — Warum Roboter keine Beine brauchen#Der teuerste Mann der Fabrik|Ronnie Vuine]]:** Automatisierung scheitert selten am Können, oft an der Wartung; fällt ein Gelenk aus, kommt der teuerste Mann mit Nachtzulage.
 

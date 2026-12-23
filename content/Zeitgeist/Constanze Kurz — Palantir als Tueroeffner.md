@@ -36,7 +36,7 @@ aliases:
 Quelle: [Constanze Kurz: Automatisierte Datenanalysen mit Palantir](https://www.youtube.com/watch?v=XbX6jtPSncY) · re:publica Vienna, 2. Oktober 2026 · CC BY-SA 4.0
 
 > [!info] Wer spricht?
-> **Constanze Kurz** (*1974, Ost-Berlin) ist promovierte Informatikerin, seit rund zwei Jahrzehnten Sprecherin des Chaos Computer Clubs und Redakteurin bei netzpolitik.org. Als technische Sachverständige hat sie vor dem Bundesverfassungsgericht zu Wahlcomputern, Vorratsdatenspeicherung, Staatstrojanern und 2022 auch zur automatisierten Datenanalyse in Hessen und Hamburg ausgesagt. Ihr Grundgedanke: Grundrechte entscheiden sich schon in der Architektur eines Systems, lange bevor jemand Regeln für seinen Gebrauch schreibt.
+> **Constanze Kurz** (*1974, Berlin) ist promovierte Informatikerin, seit rund zwei Jahrzehnten Sprecherin des Chaos Computer Clubs und Redakteurin bei netzpolitik.org. Als technische Sachverständige hat sie vor dem Bundesverfassungsgericht zu Wahlcomputern, Vorratsdatenspeicherung, Staatstrojanern und 2022 auch zur automatisierten Datenanalyse in Hessen und Hamburg ausgesagt. Ihr Grundgedanke: Entscheidend ist, ob der Staat die Daten überhaupt so zusammenführen darf, und erst danach, welche Firma es tut.
 >
 > Kurz ist Partei — sie streitet seit Jahren gegen diese Technik, und der CCC schreibt Stellungnahmen und Gutachten in den laufenden Verfahren. Die Gegenseite, Polizei und Innenministerien, kommt im Vortrag nur in Kurz' Wiedergabe vor.
 >
@@ -283,7 +283,7 @@ Die Grundlage, auf der diese Note aufbaut: In Berlin standen im Mai die Technik 
 
 ### → [[Zeitgeist/Constanze Kurz — Stochastischer Papagei, Chatkontrolle und Palantir|Constanze Kurz — Stochastischer Papagei, Chatkontrolle und Palantir]]
 
-Bei Jung & Naiv war Palantir ein Kapitel unter vielen, eingebettet in die Kritik an KI, Chatkontrolle und Vorratsdatenspeicherung. Dort steht die Zahl, die zeigt, wofür das System im Alltag gebraucht wird: rund 15.000 Zugriffe im Jahr allein in Hessen. Bemerkenswert ist, wie sich die Rolle von Anthropic zwischen beiden Auftritten verschiebt. Im Mai bremste Kurz das Lob für das Nein des Konzerns zum Pentagon, in Wien wird derselbe Konzern zum Beispiel dafür, wie kurz die Leine aus Washington ist.
+Bei Jung & Naiv war Palantir ein Kapitel unter vielen, eingebettet in die Kritik an KI, Chatkontrolle und Vorratsdatenspeicherung. Dort steht die Zahl zum Umfang: bis zu 15.000 Zugriffe im Jahr allein in Hessen. Bemerkenswert ist, wie sich die Rolle von Anthropic zwischen beiden Auftritten verschiebt. Im Mai bremste Kurz das Lob für das Nein des Konzerns zum Pentagon, in Wien wird derselbe Konzern zum Beispiel dafür, wie kurz die Leine aus Washington ist.
 
 ### → [[Denker/Francesca Bria — The Authoritarian Stack|Francesca Bria — The Authoritarian Stack]]
 

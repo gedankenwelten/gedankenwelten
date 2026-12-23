@@ -290,4 +290,4 @@ Bis zu den Zulieferern reicht der Mechanismus: Eine Oldenburger Präzisionsfirma
 
 ### → [[Zeitgeist/Constanze Kurz — Stochastischer Papagei, Chatkontrolle und Palantir]]
 
-Kurz ist das lebende Beispiel für das Contrarian-Dilemma: Eine Informatikerin mit 30 Jahren Expertise, die nüchtern erklärt, dass LLMs stochastische Papageien ohne Semantikverständnis sind — und damit exakt jene Stimme, die das Hype-Attention-System strukturell benachteiligt. Neitzel/Iltisberger beschreiben das Systemproblem; Kurz verkörpert es.
+Eine nüchterne Stimme, wie sie Neitzel und Iltisberger meinen: Kurz nennt Sprachmodelle stochastische Papageien und nutzt sie trotzdem. An ihren eigenen Themen beobachtet sie, dass das Interesse der Medien nachlässt, je länger sich etwas zieht.

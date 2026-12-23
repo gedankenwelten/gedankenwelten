@@ -40,11 +40,11 @@ Die Gedankenwelten (luc)
 >
 > Eine Gegnerin und die Verfasser zählen getrennt nach, was aus dem Plan geworden ist. Einmal trafen sie sich bei 55 Prozent. Was die Zahl misst und warum sie kaum noch steigt.
 
-> **23.12.** — [[Zeitgeist/Annette Dittert — Dear Britain|Annette Dittert — Dear Britain: Ein paar Jahre früher dran]]
+> **23.12.** — [[Zeitgeist/Constanze Kurz — Stochastischer Papagei, Chatkontrolle und Palantir|Constanze Kurz — Stochastischer Papagei, Chatkontrolle und Palantir]]
 >
-> Großbritannien war „ein paar Jahre früher dran“, sagt Annette Dittert: ein Gespräch über Politik als Nebel, einen Mord, der zum Vehikel wird, und eine Mitte, die sich selbst zerstört.
+> Constanze Kurz nennt die KI einen Papagei und nutzt sie trotzdem. Gefährlich wird es für sie, wo niemand mehr nachprüft: im Krieg, bei der Polizei, im Programmcode.
 
-> → *30 weitere in* [[Zeitgeist]]
+> → *31 weitere in* [[Zeitgeist]]
 
 ### Denker
 
@@ -136,9 +136,9 @@ Die Gedankenwelten (luc)
 >
 > Alle Parteien sagen Falsches, aber nicht alle gleich oft und nicht zum selben Zweck. Fünf offene Fragen dazu, was gemessen ist, was gewollt ist, wer die Prüfer prüft und ob es hilft, das Falsche zu widerlegen.
 
-> **23.12.** — [[Panorama/Wie handelt eine Demokratie|Wie handelt eine Demokratie?]]
+> **23.12.** — [[Panorama/Was macht die KI aus unserem Denken|Was macht die KI aus unserem Denken?]]
 >
-> Vom Willen zur Tat: Woran bleibt eine Demokratie hängen, wer berät und wer entscheidet, muss sie langsam sein, was kostet ein gebrochenes Versprechen, wer bewacht die Handelnden, und mit wem fängt sie nach einer Diktatur neu an? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
+> Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben.
 
 > → *22 weitere in* [[Panorama]]
 

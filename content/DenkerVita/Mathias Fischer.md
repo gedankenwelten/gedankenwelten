@@ -66,7 +66,7 @@ Die Profilseite der Universität listet 128 Veröffentlichungen, überwiegend Ko
 
 - [[DenkerVita/Christoph Mueller|Christoph Müller]] — Die Gegenstimme zu seinen Microgrids: Der Amprion-Chef hält die industrielle Basis dezentral für nicht darstellbar und liest die Ukraine als Lehre im Verbundnetz, wo Fischer eine in Inseln sieht.
 - [[DenkerVita/Wolfgang Coy|Wolfgang Coy]] — Zwei Informatiker über Systeme, die schneller und größer sind, als jemand überblickt: Coys Börsenalgorithmen und Fischers 40 Millionen Zeilen Windows-Code mit ihren technischen Schulden.
-- [[DenkerVita/Constanze Kurz|Constanze Kurz]] — Seine Warnung vor einer Identifizierungsinfrastruktur teilt Kurz; seine Forderung nach längeren Speicherfristen für Verteidiger berührt die Vorratsdatenspeicherung, die Kurz bei jedem Anlauf als „Zombie“ wiedererkennt. Dort verläuft die Linie zwischen beiden.
+- [[DenkerVita/Constanze Kurz|Constanze Kurz]] — Seine Warnung vor einer Identifizierungsinfrastruktur teilt Kurz; seine Forderung nach längeren Speicherfristen für Verteidiger berührt die Vorratsdatenspeicherung, gegen die Kurz seit fast zwanzig Jahren argumentiert, 2009 auch vor dem Bundesverfassungsgericht. Dort verläuft die Linie zwischen beiden.
 - [[DenkerVita/Francesca Bria|Francesca Bria]] — Gegenstimme zu „der Zug ist abgefahren“: Bria hält den europäischen Stack für eine Frage öffentlichen Kapitals und politischen Willens (EuroStack).
 
 ## Gedankenwelten-Notes

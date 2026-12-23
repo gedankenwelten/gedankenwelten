@@ -133,7 +133,7 @@ Während Koschi die ICE-Kooperation und die US-Dimension beleuchtet, zeigen Kurz
 
 ### → [[Zeitgeist/Constanze Kurz — Stochastischer Papagei, Chatkontrolle und Palantir]]
 
-Kurz ergänzt die US-Perspektive um die deutsche Innenperspektive: Während Koschi zeigt, wie ICE Palantir zur Migrantenverfolgung einsetzt, dokumentiert Kurz denselben Zweckbindungsbruch bei deutschen Polizeibehörden (15.000 Zugriffe in Hessen, Alltags-Kriminalität statt Terrorabwehr) — und analysiert, warum der Vendor Lock-in so stark ist, dass Polizisten erklären, ohne Palantir nicht mehr arbeiten zu können.
+Die deutsche Seite, in viel kleinerem Maßstab und unter strengerem Recht: Kurz kritisiert, dass auch hier Daten für andere Zwecke ausgewertet werden, als sie erhoben wurden, in Hessen bis zu 15.000 Mal im Jahr. Und sie sieht eine Abhängigkeit, wenn Polizeien sagen, sie hätten keine Alternative.
 
 ### → [[Dahlmann und Kuhle — Senkt KI die Hemmschwelle zum Krieg]]
 

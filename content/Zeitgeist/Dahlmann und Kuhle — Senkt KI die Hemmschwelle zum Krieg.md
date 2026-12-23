@@ -198,11 +198,11 @@ Mühlhoffs Kernbegriff — die Verantwortungsdiffusion durch KI, bei der niemand
 
 ### → [[Constanze Kurz — Stochastischer Papagei, Chatkontrolle und Palantir]]
 
-Kurz entmythologisiert KI und legt die Überwachungslogik von Palantir frei — dieselbe Firma, deren Maven-System die NATO nutzt. Zivile Überwachung und militärische Zielauswahl erweisen sich als zwei Enden derselben Datenlogik.
+Kurz spricht über Palantir bei der Polizei, die NATO nutzt vom selben Konzern das System Maven. Die Neigung, Maschinen zu sehr zu trauen, nennt auch sie, widerspricht aber dem Schluss, KI entmenschliche den Krieg von selbst.
 
 ### → [[Koshi Politik — ICE, Palantir und der Überwachungsstaat]]
 
-Zeigt Palantir im zivilen Repressionsapparat (ICE), diese Note zeigt es in der Kill Chain (Maven). Zusammen belegen sie, dass es dieselbe monopolartige Infrastruktur ist — was Kuhles Satz „wenn wir alle nur Palantir wollen, gibt's auch nur Palantir" seine Reichweite gibt.
+Zeigt Palantir im zivilen Repressionsapparat (ICE), diese Note zeigt es in der Kill Chain (Maven). Zusammen belegen sie, dass es dieselbe monopolartige Infrastruktur ist — was Kuhles Satz „wir wollen alle nur Palantir, dann gibt's natürlich auch nur Palantir“ seine Reichweite gibt.
 
 ### → [[Buettner und Kaufmann — KI-Souveraenitaet in Europa|Büttner und Kaufmann — KI-Souveränität in Europa]]
 

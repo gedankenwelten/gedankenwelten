@@ -241,7 +241,7 @@ Der Anthropic-Pentagon-Konflikt als Fallbeispiel für den Skynet-Effekt: KI-Krit
 
 ### → [[Zeitgeist/Constanze Kurz — Stochastischer Papagei, Chatkontrolle und Palantir]]
 
-Kurz bremst das Anthropic-Narrativ von der anderen Seite: Während Tooze Anthropics Weigerung als politisch relevante Grenzziehung analysiert, setzt Kurz die nüchterne Informatikerin-Brille auf — alle großen Anbieter sind längst Vertragspartner des Militärs, ein Nein in einer Klausel ist kein struktureller Widerstand. Beide zusammen ergeben das vollständige Bild: die politökonomische Theorie (Tooze) und die technische Skepsis gegenüber jeder PR-Geschichte (Kurz).
+Tooze liest Anthropics Weigerung als politische Grenzziehung. Kurz findet, der Fall sei „so ein bisschen hochgepusht“ worden, denn die großen Anbieter seien alle längst Vertragspartner des Militärs. Froh über die Aufmerksamkeit war sie trotzdem: Die Debatte über den militärischen Einsatz von Software werde zu selten geführt.
 
 ### → [[Zeitgeist/Nachtsitzung — TheTrumpWeek Oelkrise, KI-Staatsfonds, Thiel|TheTrumpWeek — Ölkrise, KI-Staatsfonds, Thiels Abgang]]
 
