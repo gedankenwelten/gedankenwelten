@@ -2,7 +2,7 @@
 title: "Wann soll der Staat Unternehmer sein?"
 date: 2026-11-25
 erstellt: 2026-11-25
-aktualisiert: 2026-12-20
+aktualisiert: 2026-12-23
 description: "Eigentum bindet, Wettbewerb bricht Macht, und wer entscheidet, wer führt? Vier offene Fragen zum Staat als Eigentümer und Lenker, von Ahlen 1947 bis zum Nvidia-Chef 2026."
 raetsel: "Zwei Hände greifen nach einem Schlüssel. Wo die Tür ist, fragt keiner."
 panorama-art: wachsend
@@ -49,6 +49,8 @@ Die Frage ist so alt wie die Bundesrepublik. Das Ahlener Programm der CDU in der
 
 Auch die Gegenseite antwortete auf den Faschismus: Walter Eucken und seine Freiburger Kollegen fürchteten private Macht so sehr wie staatliche, ihr Werkzeug war der Wettbewerb. Ob die Ordoliberalen zugleich „autoritäre Liberale“ waren, die den starken Staat gegen die Demokratie wollten, ist umstritten ([Bonefeld 2017](https://doi.org/10.1177/0896920516662695), These; für Eucken widersprechen [Köhler & Nientiedt 2021](https://doi.org/10.1007/s11127-021-00876-z)). Der Streit lebt in neuer Gestalt weiter. Wenn dieselben Vermögensverwalter an allen Konkurrenten einer Branche beteiligt sind, entsteht Macht ohne Absprache, Flugpreise stiegen unter solchem gemeinsamem Besitz in einer viel diskutierten Studie, die Kritiker für noch nicht bewiesen halten (→ [[Tom Ockers — Schattenmacht BlackRock#Gemeinsamer Besitz|BlackRock]]). Und in Berlin stimmten 2021 über eine Million Menschen für die Vergesellschaftung großer Wohnungskonzerne.
 
+Ob die Macht der Tech-Konzerne überhaupt noch eine kapitalistische ist, darüber wird seit einigen Jahren gestritten. Bei fünf großen von ihnen sind die Rentenanteile seit 2008 gewachsen, zugleich geben sie weit mehr für Forschung aus als eine Vergleichsgruppe; das Fazit der Untersuchung lautet, sie seien „kapitalistische Monopole“ ([Stan 2025](https://nsereview.org/index.php/NSER/article/download/151/79), Einzelstudie). Der Name entscheidet mit, wer gerufen wird: Wer Monopole sieht, ruft nach dem Kartellamt, wer Lehnsherren sieht, will das Eigentum neu verteilen (→ [[Zeitgeist/Yanis Varoufakis — Technofeudalism#Ist das noch Kapitalismus?|Ist das noch Kapitalismus?]]).
+
 **Die Stimmen**
 
 - **[[Isabella Weber — Antifaschistische Wirtschaftspolitik#Ahlen oder Erhard?|Isabella Weber]]:** Der Gründungskonsens der Bundesrepublik war antifaschistisch und wollte wirtschaftliche Macht begrenzen; Artikel 15 ist sein Erbe.
@@ -57,6 +59,7 @@ Auch die Gegenseite antwortete auf den Faschismus: Walter Eucken und seine Freib
 - **[[Demirovic und Lorey — Foucaults Gouvernementalitaet#Neoliberalismus als antifaschistische Selbstbegrenzung?|Alex Demirović und Isabell Lorey]]:** Die Ordoliberalen verstanden die Bundesrepublik selbst als antifaschistisches Projekt, durch einen Staat, der sich begrenzt.
 - **[[Clara Mattei — Geschichte der Austeritaetspolitik#Liberale und Faschisten — ökonomische Verbündete|Clara Mattei]]:** Liberale Ökonomen waren in Italien Mussolinis Verbündete, weil die Austerität die Macht des Kapitals über die Arbeit sicherte.
 - **[[Arnaud Orain — Kapitalismus der Endlichkeit#Der Wettbewerb wird abgeschafft — und Peter Thiel liefert die Theorie|Arnaud Orain]]:** Im Kapitalismus der Endlichkeit wird der Wettbewerb selbst abgeschafft: Wo 1984 AT&T zerschlagen wurde, gilt heute das Gegenteil als Tugend, und Peter Thiel liefert die Theorie, Wettbewerb und Kapitalismus seien Gegensätze.
+- **[[Zeitgeist/Yanis Varoufakis — Technofeudalism#Profit wird zu Tribut — Der feudale Mechanismus|Yanis Varoufakis]]:** Amazon sei kein Markt; wer dort verkauft, zahlt wie ein Vasall Rente für den Zugang zu den Käufern. 2026 nennt er diesen Technofeudalismus vorsichtiger „eine Mutation innerhalb des Kapitalismus“, und einige der Zahlen, mit denen er ihn 2023 begründete, halten nicht.
 
 <details><summary>Weitere Stimmen (2)</summary>
 
@@ -139,6 +142,8 @@ Die Forschung sieht das Problem weniger im Eigentum als in der Verbindung. Wird 
 | 25.11.2026 | [[Zeitgeist/auslandsjournal — Trumps Buddies#Wenn der Präsident bestimmt, wer ein Unternehmen führt\|auslandsjournal — Trumps Buddies]] | Darf eine Regierung bestimmen, wer ein Unternehmen führt? Kennedy und US Steel 1962, GM 2009, Intel und golden share 2025, Faccio 2006, Acemoglu u. a. 2016, Fan u. a. 2007 · Anlass des Panoramas |
 | 02.12.2026 | [[Zeitgeist/Greenpeace — Katherina Reiche und die Gasindustrie#Wem dient das Netz?\|Greenpeace — Katherina Reiche und die Gasindustrie]] | Wem sollen die Netze gehören? Rendite-Regulierung (BNetzA 2024, Dunkle Werner & Jarvis 2026), Gasnetz-Spirale (Agora 2023), Bundeseinstieg TenneT 2026 · aus der Nachbesprechungs-Analyse vom 02.12. nachgetragen (Waise seit 10.10.) |
 | 20.12.2026 | [[Geistesblitz/Johannes Euler — Commons jenseits von Markt und Staat#Wasser, das man selbst gebohrt hat\|Johannes Euler — Commons jenseits von Markt und Staat]] | Wem sollen die Netze gehören? Selbst gebaute Wassernetze in Cochabamba gegen den Ausbau des städtischen Versorgers (Euler 2020), Lizenzen für Komitees am Misicuni-Stausee 2024, Gemeinschafts-Wasserversorgung in Kolumbien und Dekret 0960 von 2025 |
+| 23.12.2026 | [[Zeitgeist/Yanis Varoufakis — Technofeudalism#Ist das noch Kapitalismus?\|Yanis Varoufakis — Technofeudalism]] | Wer soll wirtschaftliche Macht brechen? Lehnsherr oder Monopolist: Morozov 2025, Rikap 2023, Stan 2025, Preisaufschläge (De Loecker u. a. 2020, Kritik Basu 2019), Varoufakis' Antwort an die Kritiker 2026 · Varoufakis als Stimme |
+
 ---
 
 ## Verbindungen

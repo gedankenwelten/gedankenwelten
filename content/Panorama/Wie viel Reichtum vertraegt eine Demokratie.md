@@ -2,7 +2,7 @@
 title: "Wie viel Reichtum verträgt eine Demokratie?"
 date: 2026-10-23
 erstellt: 2026-10-23
-aktualisiert: 2026-12-22
+aktualisiert: 2026-12-23
 description: "Was bewirkt eine Vermögensteuer, was darf man erben, braucht Reichtum eine Grenze, wem gehört was, wem gehören die Emissionen, und ist Neid ein Argument? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben."
 raetsel: "Ein Münzstapel wächst auch, während sein Besitzer schläft."
 panorama-art: wachsend
@@ -190,6 +190,7 @@ Wem was gehört, weiß in Deutschland niemand genau. Eine Vermögensstatistik gi
 
 - **[[Hanno Sauer — Klasse#Im Zeltlager sind wir alle Sozialisten|Hanno Sauer]]:** Belegschaftsfirmen sind erlaubt und trotzdem selten; wer hundert Eigentümer hat, stellt ungern den hundertersten ein, und gleicher Lohn lädt zum Ausruhen ein. Wer das mit Leistungsprämien löst, sei „ganz nah an genau dem Teufel, den wir eigentlich austreiben wollten“.
 - **[[Maja Goepel — Wieso nur die Reichen reicher werden#Finanzialisierung, oder Die Party ist egal|Maja Göpel]]:** Dass ein Unternehmen den Aktionären gehören soll, nennt sie ein Fehldesign, *„du hast quasi Anrecht und Verantwortung entkoppelt“*; Verantwortungseigentum sei eine Rechtsform, die niemandem etwas wegnehmen wollte und trotzdem bekämpft wurde.
+- **[[Zeitgeist/Yanis Varoufakis — Technofeudalism#Wem soll die Cloud gehören?|Yanis Varoufakis]]:** In seinem Buch bekommt jede Beschäftigte eine Aktie und eine Stimme, unverkäuflich; im Dezember 2026 fordert er, den Techlords die Anteile zu nehmen, statt sie zu besteuern, denn eine Steuer erkenne ihr Eigentum erst an. Der Wirtschaftsjournalist Norbert Häring, der seine Diagnose teilt, hält den Buchentwurf für „sehr naiv-technikgläubig“ und traut der Genossenschaft mehr zu.
 
 <details><summary>Weitere Stimmen (11)</summary>
 
@@ -278,6 +279,7 @@ Die Philosophie trennt Neid, der haben will, was der andere hat, von Groll über
 | 25.11.2026 | [[Miriam Rehm — Was der Staat ueber Reiche nicht wissen will#Nachbesprechung\|Miriam Rehm — Was der Staat über Reiche nicht wissen will]] | Wem gehört was: wer überhaupt weiß, wem was gehört (Kontenabruf, Informationsaustausch, EU-Machbarkeitsstudie, EuGH). Neue Frage *Wem gehören die Emissionen?* (Chancel & Rehm, Feldwisch u. a., Divestment-Kritik, sieben Stimmen). Was darf man erben: die Verhandlung in Karlsruhe, Daten statt Plausibilität, 8,8 Milliarden ohne Evaluierung; Rehm zur Doppelbesteuerung |
 | 26.11.2026 | [[Hanno Sauer — Klasse#Nachbesprechung\|Hanno Sauer — Klasse]] | *Braucht Reichtum eine Grenze?*: Boden gegen Deckel (Aizer u. a. 2016, Bovell-Ammon u. a. 2022, Nichtinanspruchnahme Harnisch 2019, Scheve & Stasavage 2012, Piketty u. a. 2014, Frohlich u. a. 1987) · *Wem gehört was?*: warum so wenige Belegschaftsfirmen (Fakhfakh u. a. 2012, Olsen 2013, Dow 2018, Burdín 2016) · Sauer als Stimme in beiden |
 | 13.12.2026 | [[Maja Goepel — Wieso nur die Reichen reicher werden#Nachbesprechung\|Maja Göpel — Wieso nur die Reichen reicher werden]] | *Wem gehört was?*: Shareholder Primacy im Recht (eBay v. Newmark, § 76 AktG, Fleischer 2017), Kurzfristigkeit (Asker u. a. 2015, Graham u. a. 2005, Gilje & Taillard 2016), GmgV ohne Entwurf, BDI-Einwand · *Was bewirkt eine Vermögensteuer?*: Kapital gegen Arbeit (DIW 2017, Bach u. a. 2023, Yagan 2023), Reichensteuer 47 % und Bierbrauer · Göpel als Stimme in drei Fragen, Oetting |
+| 23.12.2026 | [[Zeitgeist/Yanis Varoufakis — Technofeudalism#Wem soll die Cloud gehören?\|Yanis Varoufakis — Technofeudalism]] | *Wem gehört was?*: eine Aktie und eine Stimme je Beschäftigter (Buchauszug, Noema), Härings Einwand 2024, „Nehmt ihre Anteile“ (Project Syndicate 2026, gelesen bis zur Bezahlschranke) · Varoufakis als Stimme |
 
 ---
 
