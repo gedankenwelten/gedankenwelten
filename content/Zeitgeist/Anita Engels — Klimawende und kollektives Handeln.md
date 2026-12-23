@@ -424,6 +424,10 @@ Das Nahwärmenetz, das 40 von 60 Haushalten wollten und dreimal geänderte Förd
 
 Ein Dorf im Allgäu holte sich laut der Reportage Ende der Achtziger seine Wasserversorgung von der Gemeinde zurück und trägt sie seither selbst, mit wenigen Ehrenamtlichen. So unsere Lesart: eine vorgelebte Alternative, wie Engels sie meint.
 
+### → [[Zeitgeist/Adam Tooze und Maja Goepel — Die Polykrise#Daten zerstören, Sprache entkernen|Adam Tooze und Maja Göpel — Die Polykrise]]
+
+Göpel sagt, in den USA würden die Daten zerstört, an denen man den Schaden ablesen kann. Zu einem bekannten Fall, der Datenbank der teuren Katastrophen, steht hier im [[#Faktencheck|Faktencheck]], was geprüft ist: Sie wird nicht fortgeführt, gelöscht ist sie nicht.
+
 ---
 
 ## Weiterdenken

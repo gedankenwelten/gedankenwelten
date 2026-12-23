@@ -318,6 +318,10 @@ Die ARTE-Sendung zeigt das Rechenzentrum von oben, als Punkt auf der Karte und a
 
 Dieselbe Frage in einer fränkischen Kleinstadt, diesmal beim Wasser: Ein Abfüller fördert Tiefengrundwasser unter der Stadt. Die Bürgermeisterin verweist auf die Gewerbebetriebe, eine Aktivistin auf Schulen und Gehwege, die ein fairer Wasserpreis bezahlen könnte.
 
+### → [[Zeitgeist/Adam Tooze und Maja Goepel — Die Polykrise#Die Jungs vom Mars|Adam Tooze und Maja Göpel — Die Polykrise]]
+
+Maja Göpel setzt auf diese Bewegung, weil sie Republikaner und Demokraten zusammenbringt. Auch das Glas mit dem braunen Wasser kommt bei ihr vor.
+
 ---
 
 ## Weiterdenken

@@ -1509,7 +1509,9 @@ tags:
 |---|---|
 | **Vortrag / Video** | [Die Polykrise \| mit Adam Tooze und Maja Göpel](https://www.youtube.com/watch?v=YZvZ8LCGy-Q) |
 | **Notiz** | [[Adam Tooze und Maja Goepel — Die Polykrise]] |
-| **Transkript** | `Gedankenwelten/Transkripte/Tooze_Goepel_Polykrise_Transkript.txt` |
+| **DenkerVita** | [[DenkerVita/Adam Tooze]] · [[DenkerVita/Maja Goepel]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Tooze_Goepel_Polykrise_Whisper.txt` (genauer) · `Gedankenwelten/Transkripte/Tooze_Goepel_Polykrise_Transkript.txt` (Untertitel, Zeitmarken) |
+| **Ausschnitt aus dem gesperrten Teil** | [Surplus auf X, 02.08.2026](https://x.com/surplusmagazin/status/2083833237940449515) (68 Sekunden, Tooze über China) |
 | **Vollversion** | [New Economy Talk (nur für Abonnenten)](https://www.surplusmagazin.de/new-economy-talk-polykrise-adamtooze-majagopel/) |
 
 ## Mats Appreciated — Fluchtgeschichten am Mauerweg

@@ -275,7 +275,7 @@ Jede Note folgt einer eigenen Struktur:
 ### USA & Trump
 
 - [[Zeitgeist/Adam Johnson - How to Sell a Genocide|Adam Johnson — How to Sell a Genocide]] — Ein Genozid braucht keine überzeugten Lügner — nur Redaktionen, die Zeit kaufen. Adam Johnson seziert die Grammatik des organisierten Wegsehens.
-- [[Zeitgeist/Adam Tooze und Maja Goepel — Die Polykrise|Adam Tooze und Maja Göpel — Die Polykrise]] — Wachstum hat nicht nur eine Höhe, sondern eine Richtung — zwei Ökonomen vermessen eine Krise, in der ein digital-finanziell-militärischer Komplex die Macht übernimmt zu definieren, was Wirtschaft überhaupt heißen soll.
+- [[Zeitgeist/Adam Tooze und Maja Goepel — Die Polykrise|Adam Tooze und Maja Göpel — Die Polykrise]] — Alle reden wieder über die Höhe des Wachstums. Maja Göpel fragt nach seiner Richtung, und Adam Tooze fragt, warum wir seit fast dreißig Jahren dieselbe Antwort geben.
 - [[Zeitgeist/ARTE Mit offenen Karten — Die Sojabohne als geopolitische Waffe|ARTE Mit offenen Karten — Die Sojabohne als geopolitische Waffe]] — Eine unscheinbare Bohne füttert das Fleisch der Welt — und wer sie liefert oder kauft, hält einen Hebel, der Farmer, Wälder und Wahlen bewegt.
 - [[Zeitgeist/ARTE Mit offenen Karten — Trumps Wirtschaftspolitik|ARTE Mit offenen Karten — Trumps Wirtschaftspolitik]] — Ein goldenes Zeitalter war angekündigt. ARTE legt Karten daneben: Wachstum fast ohne neue Stellen, ein Börsenrekord, teures Rindfleisch. Dann kam der Krieg, und die Wahl.
 - [[Zeitgeist/ARTE — Die Almosenfalle|ARTE — Die Almosenfalle]] — Was als Hilfe für einen Winter begann, ist vierzig Jahre später ein Netz mit Lagern, Verträgen und Steuervorteilen. Je besser es trägt, desto weniger fragt jemand, warum es nötig ist.

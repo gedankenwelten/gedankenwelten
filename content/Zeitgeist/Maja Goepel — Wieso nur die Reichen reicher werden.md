@@ -416,7 +416,7 @@ Linartas trennt das Theaterhaus, den Kapitalismus, vom Stück, das gerade gespie
 
 ### → [[Zeitgeist/Adam Tooze und Maja Goepel — Die Polykrise|Adam Tooze und Maja Göpel — Die Polykrise]]
 
-Dort kam der Druck als Erpressung zwischen Staaten, hier droht der Finanzmarkt den Staaten mit Liquiditätsentzug (unsere Lesart: dieselbe Figur, nach innen verlegt). Tooze fragte damals, ob die Machtverhältnisse jedes Design überleben. Hier hält Göpel diesen Riss offener aus: Größere Sprünge kämen wohl erst mit „dem einen oder anderen Scheppern“, und Stiglitz' große Lösung sage nicht, wie man in fünf Jahren dorthin kommt.
+Dort kam der Druck als Erpressung zwischen Staaten, hier droht der Finanzmarkt den Staaten mit Liquiditätsentzug (unsere Lesart: dieselbe Figur, nach innen verlegt). Göpel sagte schon damals, es brauche wohl erst genug Reibung, bevor umgesteuert wird. Hier sagt sie es noch einmal: Größere Sprünge kämen wohl erst mit „dem einen oder anderen Scheppern“, und Stiglitz' große Lösung sage nicht, wie man in fünf Jahren dorthin kommt.
 
 ### → [[Zeitgeist/Stremlau und Goepel — Investieren NEU DENKEN|Stremlau und Göpel — Investieren NEU DENKEN]]
 

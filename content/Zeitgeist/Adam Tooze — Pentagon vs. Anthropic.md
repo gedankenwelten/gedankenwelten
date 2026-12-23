@@ -144,7 +144,7 @@ Das wäre mehr als ein wirtschaftlicher Verlust. Es wäre ein Beweis dafür, das
 
 ### → [[Zeitgeist/Adam Tooze und Maja Goepel — Die Polykrise|Adam Tooze und Maja Göpel — Die Polykrise]]
 
-Die ökonomische Unterseite desselben Befunds. Wo Tooze hier den Rechtsstaat als Kampffeld der Milliarden beschreibt, liefert Göpel die Bewertungslogik: Palantirs Kurs-Gewinn-Verhältnis von rund 400 bepreist kein Produkt, sondern die Erwartung, dass das größte Militär der Welt Kunde bleibt.
+Göpel sieht dort den Staat als Kunden, der die hohe Bewertung von Palantir trägt. Tooze zeigt hier die andere Seite: Derselbe Staat bestraft eine Firma, die ihm Grenzen setzt.
 
 ### → [[Zeitgeist/Lacina Kone — Afrikas digitale Souveraenitaet|Lacina Koné — Afrikas digitale Souveränität]]
 

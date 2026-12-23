@@ -108,7 +108,7 @@ Flassbeck war Staatssekretär unter einem Sozialdemokraten. Heute lässt er an k
 - [[DenkerVita/Achim Truger|Achim Truger]] — kritisiert die Schuldenbremse aus dem Sachverständigenrat heraus, in dessen Stab Flassbeck einst anfing.
 - [[DenkerVita/Clara Mattei|Clara Mattei]] — für Flassbeck ist Sparpolitik ein Denkfehler, für Mattei ein Werkzeug, das seinen Zweck erfüllt.
 - [[DenkerVita/Tom Krebs|Tom Krebs]] — beide führen den Rechtsruck auf wirkliche Verluste zurück; Krebs fragt dabei nach dem Eigentum.
-- [[DenkerVita/Adam Tooze|Adam Tooze]] — erzählt die Eurokrise ebenfalls als Ungleichgewicht und achtet mehr darauf, wer warten konnte und wer nicht.
+- [[DenkerVita/Adam Tooze|Adam Tooze]] — achtet bei der Eurokrise darauf, wer warten konnte und wer nicht: Berlin ja, Athen und Madrid nicht.
 
 ## Gedankenwelten-Notes
 

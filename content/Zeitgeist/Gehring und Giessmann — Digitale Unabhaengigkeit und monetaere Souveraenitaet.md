@@ -341,7 +341,7 @@ Gehring hat recht, dass Laien sich in eine technische Frage hineindenken und dan
 
 ### → [[Zeitgeist/Adam Tooze und Maja Goepel — Die Polykrise|Adam Tooze und Maja Göpel — Die Polykrise]]
 
-Hier die Abhängigkeit, dort ihr Ernstfall: Göpel berichtet, die Trump-Administration entziehe Richterinnen und Aktivistinnen den Zahlungsdienstleister. Gießmann nennt in der Fragerunde die Richter am Internationalen Strafgerichtshof, die er von ihren Konten abgeschnitten sieht; belegt sind gesperrte Karten und Dienste (→ [[#Faktencheck|Faktencheck]]). Die Tooze-Note ordnet ein, dass bei HateAid bisher Einreiseverbote verhängt wurden und Finanzsanktionen bei den Richtern griffen.
+Hier die Abhängigkeit, dort ihr Ernstfall: Göpel sagt, die Trump-Regierung entziehe Richterinnen und auch den Frauen von HateAid den Zahlungsdienstleister. Gießmann nennt in der Fragerunde die Richter am Internationalen Strafgerichtshof, die er von ihren Konten abgeschnitten sieht; belegt sind gesperrte Karten und Dienste (→ [[#Faktencheck|Faktencheck]]). Unser Faktencheck dort ordnet ein, dass bei HateAid bisher Einreiseverbote verhängt wurden und Finanzsanktionen bei den Richtern griffen.
 
 ### → [[Zeitgeist/Lacina Kone — Afrikas digitale Souveraenitaet|Lacina Koné — Afrikas digitale Souveränität]]
 

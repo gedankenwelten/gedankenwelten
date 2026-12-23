@@ -1,8 +1,9 @@
 ---
 title: "Adam Tooze und Maja Göpel — Die Polykrise"
 date: 25.07.2026
-description: "Wachstum hat nicht nur eine Höhe, sondern eine Richtung — zwei Ökonomen vermessen eine Krise, in der ein digital-finanziell-militärischer Komplex die Macht übernimmt zu definieren, was Wirtschaft überhaupt heißen soll."
-aktualisiert: 25.07.2026
+description: "Alle reden wieder über die Höhe des Wachstums. Maja Göpel fragt nach seiner Richtung, und Adam Tooze fragt, warum wir seit fast dreißig Jahren dieselbe Antwort geben."
+aktualisiert: 23.12.2026
+raetsel: "Alle lasen ab, wie hoch. Keiner fragte, wohin."
 tags:
   - zeitgeist
   - year-2026
@@ -23,6 +24,7 @@ stimme:
     umfang: "ganz"
     am: 2026-07-25
     quelle: rekonstruiert
+    bis: 2026-12-23
 ---
 
 # Adam Tooze und Maja Göpel — Die Polykrise
@@ -33,26 +35,26 @@ stimme:
 
 **Künstlerhand:** Dada-Fotomontage in der Tradition von Hannah Höch und Raoul Hausmann — die Technik, die aus dem Zerschnittenen ein Bild macht, das nicht aufgeht.
 
-**Warum:** Die Polykrise *ist* eine Collage. Kein Motiv erklärt das Ganze, aber alle greifen ineinander: Zahlenkolonnen, die messen, was sich messen lässt; ein gesprungenes Barometer; Kühltürme und Serverschränke im selben Ausschnitt; ein rissiges Flussbett; der VOID-Stempel der Versicherung, die nicht mehr zeichnet; das Auge aus Leiterbahnen; das Glas braunen Wassers, das AOC in den Kongress trug. Und mittendrin ein Pfeil, der steil nach oben zeigt und dabei in die falsche Richtung geknickt ist — Wachstum hat eine Höhe und eine Richtung.
+**Warum:** Die Polykrise *ist* eine Collage. Kein Motiv erklärt das Ganze, aber alle greifen ineinander: Zahlenkolonnen, die messen, was sich messen lässt; ein gesprungenes Barometer; Kühltürme und Serverschränke im selben Ausschnitt; ein rissiges Flussbett; der VOID-Stempel der Versicherung, die nicht mehr zeichnet; das Auge aus Leiterbahnen; das Glas braunen Wassers, das Alexandria Ocasio-Cortez in den Kongress trug. Und mittendrin ein Pfeil, der steil nach oben zeigt und dabei in die falsche Richtung geknickt ist — Wachstum hat eine Höhe und eine Richtung.
 
 **Prompt:** Dada photomontage collage in the tradition of Hannah Hoech and Raoul Hausmann, wide banner. Heterogeneous cut-out fragments jammed together and visibly feeding into each other: columns of stock numbers and ledger tables, a cracked barometer, rows of server racks and cooling towers spewing steam, a dry cracked riverbed, a glass of brown water held up, a burning arrow pointing steeply upward but bent sideways into the wrong direction, an insurance stamp marked VOID, coins and a giant eye made of circuitry watching over it, torn newspaper strips with unreadable headlines. Hand-cut paper edges, halftone print texture, ochre and oxblood red and slate grey with sharp cyan accents, aggressive asymmetric composition. No photorealistic faces, no legible text.
 
 </details>
 
 > [!abstract] Worum es geht
-> In Dänemark versichern erste Regionen ihre Infrastruktur nicht mehr. Die Trump-Administration sperrt missliebigen Richterinnen die Zahlungsdienstleister. Palantir wird mit einem Kurs-Gewinn-Verhältnis von knapp 400 bewertet. Für Maja Göpel sind das keine drei Meldungen, sondern ein Zustand: eine Polykrise, in der ein digital-finanziell-militärischer Komplex die Definitionsmacht darüber übernimmt, was Wirtschaft in Zukunft heißen soll. Adam Tooze antwortet als Historiker — und stellt die unbequeme Frage, ob die westliche Standardantwort auf diese Krise, die grüne Modernisierung, überhaupt noch trägt. Ein Abend darüber, dass Wachstum nicht nur eine Höhe hat, sondern eine Richtung.
+> Alle reden wieder über die Höhe des Wachstums. Maja Göpel will über seine Richtung reden: Wer bestimmt, was als Wirtschaft der Zukunft gilt, wenn die Zahlen verschwinden, an denen man den Schaden erkennt? Die Transformationsforscherin erzählt von Druck auf Europas Regeln, von Rechenzentren und von Ausgaben, die man bedauern sollte, auch wenn sie nötig sind. Der Historiker Adam Tooze wirft sein Thema um und antwortet ihr frei. Seit fast dreißig Jahren geben wir auf die Polykrise dieselbe Antwort, die grüne Modernisierung. Eine bessere kennt er nicht. Was hat sich seither verändert? An dieser Stelle endet das freie Video.
 
-Quelle: [Die Polykrise | mit Adam Tooze und Maja Göpel](https://www.youtube.com/watch?v=YZvZ8LCGy-Q) — New Economy Talk des Surplus Magazins, 23.07.2026
+Quelle: [Die Polykrise | mit Adam Tooze und Maja Göpel](https://www.youtube.com/watch?v=YZvZ8LCGy-Q), New Economy Talk des Magazins *Surplus*, aufgezeichnet am 10. Juni 2026 im Basecamp Berlin, Moderation Carmen Giovanazzi, veröffentlicht am 23.07.2026 (42 Minuten)
 
-> [!tip] Surplus unterstützen
-> Diese Note ersetzt nicht das Original — sie macht Lust darauf. Der öffentliche Mitschnitt bricht mitten in Toozes Impuls ab; die vollständige Diskussion gibt es nur im Abo. Surplus ist eines der wenigen Wirtschaftsmagazine, das sich um die Interessen der Mehrheit dreht: [surplusmagazin.de](https://www.surplusmagazin.de/probeabo-ki/?ref=surplus_podcast_new_economy_talks)
+> [!tip] Selbst ansehen
+> Das freie Video enthält Göpels ganzen Vortrag und die ersten Minuten von Tooze. Den Rest und die Diskussion gibt es im Abo bei [Surplus](https://www.surplusmagazin.de/new-economy-talk-polykrise-adamtooze-majagopel/). Tooze gibt das Magazin mit heraus.
 
 > [!info] Wer spricht?
-> **Maja Göpel** (*1976) — Politische Ökonomin und Transformationsforscherin, 2009–2020 Generalsekretärin des Wissenschaftlichen Beirats der Bundesregierung Globale Umweltveränderungen (WBGU), Mitgründerin von Scientists for Future. Sie hält an diesem Abend die Keynote.
+> **Maja Göpel** (*1976) ist Politökonomin und Transformationsforscherin. Von 2017 bis 2020 war sie Generalsekretärin des WBGU, des wissenschaftlichen Beirats der Bundesregierung für globale Umweltveränderungen, sie hat Scientists for Future mitgegründet. Sie hält an diesem Abend den Hauptvortrag.
 >
 > → [[DenkerVita/Maja Goepel|DenkerVita]]
 >
-> **Adam Tooze** (*1967) — britischer Wirtschaftshistoriker, Professor an der Columbia University, Herausgeber von Surplus, Autor von *Crashed* und *Welt im Lockdown*, Verfasser des Newsletters *Chartbook*. Er hat den Begriff der Polykrise nicht erfunden, aber im Diskurs verankert.
+> **Adam Tooze** (*1967) ist Wirtschaftshistoriker an der Columbia University in New York, Autor von *Crashed* und *Welt im Lockdown*. Er hat das Wort Polykrise bekannt gemacht. Erfunden hat er es nicht, das sagt er auch hier.
 >
 > → [[DenkerVita/Adam Tooze|DenkerVita]]
 
@@ -62,368 +64,399 @@ Quelle: [Die Polykrise | mit Adam Tooze und Maja Göpel](https://www.youtube.com
 
 ### Die Richtung, nicht die Höhe
 
-[▶ 0:00](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=0) Der Abend beginnt mit einem Satz, der wie eine These klingt und eigentlich eine Anklage ist:
+[▶ 20:29](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1229) Göpel ärgert sich, und sie sagt es auch. In den letzten zwanzig Jahren habe man erreicht, dass man Wachstum nicht mehr „einfach per se super findet“, sondern links und rechts der Zahl auch die ökologischen und sozialen Folgen anschaut. Jetzt rutsche das alles wieder weg, auch in der Wirtschaftsberichterstattung. Der Satz, mit dem das Video wirbt, fällt hier:
 
-> *„Wachstum hat nicht nur eine Höhe, sondern eine Richtung."*
+> *„Wachstum hat nicht nur eine Höhe, sondern eine Richtung.“*
 
-Zwanzig Jahre lang, sagt Göpel später, sei mühsam erkämpft worden, dass man Wachstum nicht per se für gut hält — dass links und rechts der Zahl ökologische und soziale Folgen mitgedacht werden. Und dieser Zugewinn rutsche gerade weg. [▶ 20:29](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1229) Nicht durch Widerlegung, sondern durch Sprachverschiebung: Wer Wachstum wieder als reine Größe sprechen darf, hat die *legitimierende Sprache* zurück — „und damit natürlich auch die Macht der Definition, was die Wirtschaft der Zukunft sein sollte, bei denen lässt, denen im Grunde genommen wir Mitmenschen und auch der Planet ziemlich egal sind."
-
-Das ist der Kern ihrer Keynote, und man kann ihn leicht überhören, weil er so unspektakulär daherkommt. Es geht ihr nicht darum, wer welche Politik durchsetzt. Es geht ihr um die Ebene darunter: wer bestimmt, was überhaupt als *ökonomisch* zählt. Wer die Metrik hat, braucht das Argument nicht mehr.
+Es geht ihr um eine Ebene unter der Tagespolitik. Wer Wachstum wieder nur als Höhe bespricht, bekommt eine „legitimierende Sprache“ zurück, und mit ihr „die Macht der Definition, was die Wirtschaft der Zukunft sein sollte“. Diese Macht liege dann bei denen, „denen im Grunde genommen wir Mitmenschen und auch der Planet ziemlich egal sind“. Um diesen Gedanken kreist die ganze Keynote.
 
 ### Was der Risikobericht verrät
 
-[▶ 1:31](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=91) Bevor Göpel argumentiert, zeigt sie eine Rangliste — und benennt zugleich deren Schwäche. Sie nehme gern die Global-Risks-Rankings des World Economic Forum, sagt sie, das sei „eine rein umfragebasierte Erhebung". Kein Messwert also, sondern ein Stimmungsbild. Aber genau darin liegt ihr Wert: Es zeigt, „was eben in der sogenannten Führungsetage weltweit diskutiert wird".
+[▶ 0:46](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=46) Zwei Fragen hat sie sich vorgenommen: Was ist neu an dieser Polykrise, und welche Hebel halten den Kompass gerade? Als Einstieg nimmt sie den Global Risks Report des Weltwirtschaftsforums, „eine rein umfragebasierte Erhebung“, wie sie selbst sagt, aber eben ein Eindruck davon, was in der „sogenannten Führungsetage weltweit diskutiert wird“.
 
-Zwei Bewegungen liest sie daraus ab. Über die letzten acht bis zehn Jahre ist das grüne Thema — im Bericht praktischerweise farbcodiert — auf der Zehn-Jahres-Skala immer weiter nach oben gerutscht. Auf kurze Sicht steht dagegen inzwischen **Geoökonomie** auf Platz eins.
+[▶ 1:31](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=91) Die Umweltrisiken seien dort in den letzten acht bis zehn Jahren immer weiter nach oben gerückt, auf kurze Sicht stehe inzwischen die Geoökonomie auf Platz eins. *(auf Sicht von zwei Jahren sind die Umweltrisiken zuletzt gefallen → [[#Faktencheck|Faktencheck]])* Wir lesen das so: Was auf lange Sicht bedroht, verliert gegen das, was jetzt drängt. Göpel versucht im Lauf des Abends immer wieder, das Langfristige in die Sprache des Kurzfristigen zu übersetzen: in Sicherheit, Kredit und Bilanz.
 
-Das ist die Diagnose selbst, und sie erklärt den Rest des Abends. Dieselben Führungsetagen halten die ökologische Verwerfung langfristig für das größte Risiko — und richten ihr kurzfristiges Handeln an einem Begriff aus, der genau in die Gegenrichtung zieht. Was auf zehn Jahre bedrohlich ist, verliert gegen das, was diese Woche zählt. Göpels ganze Keynote ist der Versuch, diese Schere zu schließen, indem sie das Langfristige in die Sprache des Kurzfristigen übersetzt: Sicherheitspolitik, Kreditwürdigkeit, Bilanz.
+### Geoökonomie: ein Wort, zwei Schlüsse
 
-### Geoökonomie — ein Begriff mit zwei Vätern
+[▶ 2:16](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=136) Das Wort sei hundert Jahre alt, erzählt sie, gelernt habe sie das bei Christoph Hein, der ein ganzes Buch darüber geschrieben hat. Zwei Männer prägten es zur selben Zeit, und sie sahen dasselbe: Ressourcen sind begrenzt, die Territorien verteilt. Arthur Dix schloss daraus, dass starke Akteure imperial handeln müssen. Wilhelm Röpke schloss daraus, dass man kooperieren muss, damit möglichst viele mit dem Begrenzten tauschen und vorankommen. Röpke blieb nicht in Deutschland, Dix schon.
 
-[▶ 2:16](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=136) Göpel beginnt bei einem Wort, das derzeit durch alle Konferenzen getragen wird: Geoökonomie. Es sei nichts Neues, sondern eine erdverbundene Lesart der Ökonomie — vor rund hundert Jahren von zwei Denkern gleichzeitig geprägt, mit identischer Beobachtung und entgegengesetzter Konsequenz.
+[▶ 3:01](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=181) Nebenbei gesteht sie eine Trauer ein. Das Wort „Lebensraum“ möge sie eigentlich sehr, es beschreibe gut, worum es bei Infrastruktur geht, aber Hitler habe es „so ein Stück weit versaut“. „Ab wann dürfen wir uns Begriffe zurückholen?“, fragt sie, und gleich darauf wird sie unsicher, wenn sie sieht, wie man inzwischen wieder miteinander umgehen dürfe.
 
-Die Beobachtung: Ressourcen sind begrenzt, Territorien aufgeteilt. Die eine Schlussfolgerung, die des nationalkonservativen Publizisten **Arthur Dix**, der den Begriff 1925 setzte: also territorial denken und imperial handeln. Die andere, die von **Wilhelm Röpke**: also kooperieren, damit möglichst viele mit begrenzten Ressourcen tauschen und vorankommen können. Die erste Lesart hat sich durchgesetzt, mit den bekannten Folgen — bis hinein in die Sprache. Göpel gesteht eine kleine Trauer ein: Sie möge den Begriff *Lebensraum* eigentlich, er beschreibe genau, worum es bei Infrastruktur gehe, aber er sei versaut. Und sie fragt sich, „ab wann dürfen wir uns Begriffe zurückholen?"
-
-Diese Frage ist mehr als eine Fußnote. Sie ist dieselbe Frage wie die nach dem Wachstum — nur historisch weiter zurück. Wer ein Wort besetzt, besetzt den Denkraum.
-
-Dass die imperiale Lesart wieder Gegenwart ist, muss sie kaum belegen: annektierte Territorien, Verhandlungen mit Putin darüber, wer die Rohstoffe der Ukraine bekommt. Ihr Gegenzug ist bemerkenswert unromantisch. Planetare Grenzen, sagt sie, seien „nicht irgendein Schnickschnack und Bäume umarmen, sondern das ist Sicherheitspolitik". Der Green Deal sei im Kern ein *Angebot zur Konfliktreduktion* gewesen: Wer weniger Ressourcendruck erzeugt, muss sich weniger darum prügeln, wer sie bekommt.
+[▶ 3:47](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=227) Heute sieht sie Dix wieder am Werk: bei Trump, der ganze Territorien haben will, und in den Verhandlungen mit Putin darüber, wer die Ressourcen der Ukraine bekommt. Dagegen will sie „den Wilhelm Röpke wieder nach vorne holen“. [▶ 4:32](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=272) Planetare Grenzen seien kein Bäumeumarmen, „sondern das ist Sicherheitspolitik“. So versteht sie auch den Green Deal, dessen Name ihr nicht mehr ganz passend scheint: Kreislaufwirtschaft und Dekarbonisierung senken den Druck auf die Ressourcen und damit den Zwang, sich um sie zu streiten. Er sei „eigentlich ja ein Angebot der Konfliktreduktion“.
 
 > [!question] Weitergedacht
-> Wenn ökologische Politik als Sicherheitspolitik überzeugender ist denn als Moralpolitik — *was verliert man, wenn man sie so begründet?* Gewinnt man Verbündete, oder liefert man das Klima nur einer anderen Verwertungslogik aus?
+> Ökologie als Sicherheitspolitik überzeugt Menschen, die Moral nicht erreicht. *Was geht verloren, wenn man sie so begründet?*
 
 ### Die Erpressung
 
-[▶ 5:17](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=317) Der schärfste Moment der Keynote ist der nüchternste. Göpel beschreibt, in welcher Form der Druck auf die europäische Regulierung ankommt — Lieferkettengesetz, Nachhaltigkeitsberichterstattung, Digitalregulierung. Nicht als Argument. Als Drohung: Ihr habt uns euer LNG abgenommen, als ihr euch von Putins Gas löstet; wenn ihr an dieser Regulierung festhaltet, sind wir uns nicht sicher, ob die Lieferungen nicht woanders hinmüssten.
+[▶ 5:17](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=317) Der Druck auf Europas Regeln komme vor allem aus den USA, sagt sie, und beruft sich auf eine Recherche des Handelsblatts: gegen das Entwaldungsgesetz, gegen die Nachhaltigkeitsberichte der Unternehmen, gegen die Digitalregeln. Mit Katar zusammen sei „auch schon mal“ ein Brief geschrieben worden. Göpel gibt ihn in ihren Worten wieder: Ihr habt uns das ganze Flüssiggas abgenommen, als ihr von Putins Gas loswolltet, aber wenn ihr an diesen Regeln festhaltet, sind wir nicht sicher, ob die Lieferungen nicht woanders hingehen müssen.
 
-> *„Also es ist Erpressung."*
+> *„Also es ist Erpressung.“*
 
-Und sie rechnet dagegen, statt zu appellieren: Was dort geschehe, bringe weder Wachstum noch Produktivität noch Wettbewerbsfähigkeit — [▶ 6:03](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=363) es sei „ein Wettrennen in den Abgrund". Sie beruft sich auf die Green-Deal-Kommissarin Teresa Ribera, die sinngemäß dasselbe sagt: Ein Rennen nach unten ist für Europa nicht zu gewinnen.
+*(den Brief gibt es, er galt der Lieferkettenrichtlinie und droht nicht offen → [[#Faktencheck|Faktencheck]])*
 
-Hier liegt eine Härte, die man bei Göpel oft unterschätzt. Sie argumentiert nicht, Europa solle standhaft bleiben, weil es das Richtige sei. Sie argumentiert, ein Rennen nach unten sei nicht zu gewinnen — man kann nur aussteigen oder verlieren.
+[▶ 6:03](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=363) Dem solle Europa sich „offensiv und mit Klarheit“ entgegenstellen. Was die USA gerade tun, bringe weder Wachstum noch Produktivität noch Wettbewerbsfähigkeit, es sei ein „Wettrennen“ in den Abgrund. Sie zitiert die Kommissarin Teresa Ribera: „We cannot win a race to the bottom“, ein Rennen nach unten können wir nicht gewinnen. *(diesen Wortlaut haben wir nicht gefunden, einen sehr ähnlichen schon → [[#Faktencheck|Faktencheck]])*
 
 ### Wo die Natur in die Bilanz einbricht
 
-[▶ 6:48](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=408) Die wichtigsten Akteure für dieses Thema, sagt sie, seien inzwischen nicht die Umweltverbände, sondern die Rückversicherer und die Banken, die langfristige Kredite vergeben. In Dänemark gebe es erste Regionen, in denen Infrastruktur und Immobilien nicht mehr abgesichert werden, weil absehbar ist, dass die Hitzeentwicklung die Wasserversorgung in einen Engpass treibt.
+[▶ 6:48](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=408) Die wichtigsten Verbündeten sieht sie derzeit bei Rückversicherern, Versicherungen und Banken mit langen Krediten. Die sagten klar: Entweder nehmt ihr die Klimarisiken ernst, oder es wird irgendwann mit der Kreditvergabe schwierig. Sie sei vor ein paar Wochen in Kopenhagen gewesen, und in Dänemark gebe es erste Regionen, in denen Infrastruktur und Immobilien nicht mehr abgesichert würden, weil die Hitze dort zu einem Engpass beim Wasser führen werde. *(die dänische Versicherungsbranche verneint das für 2026 → [[#Faktencheck|Faktencheck]])* Ihr Schluss: Dass Finanzkapital sich über Rückversicherungen in Kredite bewegen kann, „hat etwas mit Natur und der Verfasstheit dieser Natur zu tun“.
 
-Das ist der Punkt, an dem die Abstraktion aufhört. Ein Haus, das man nicht mehr versichern kann, ist ein Haus, das man nicht mehr beleihen kann — und damit ein Vermögenswert, der sich in Luft auflöst, lange bevor das Wasser knapp wird. „Diese Idee des Finanzkapitals, sich durch Rückversicherung in Kredite bewegen zu können, hat etwas mit Natur und der Verfasstheit dieser Natur zu tun."
+[▶ 7:33](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=453) Dann fragt sie das Publikum, welcher Teil der Wirtschaftsleistung ziemlich direkt von Artenvielfalt und Ökosystemen abhängt. „60“, ruft jemand. Solche Zahlen kämen nicht von Greenpeace, sagt sie, sondern von der UBS oder inzwischen von der Europäischen Zentralbank: Von „den 4.200 Unternehmen in Europa“, die sie untersucht habe, seien 72 Prozent direkt betroffen. *(so viele sind es mit Lieferkette, direkt sind es 52 Prozent → [[#Faktencheck|Faktencheck]])*
 
-[▶ 7:33](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=453) Dazu ihre Lieblingsfrage ans Publikum: Wie viel Prozent der Wirtschaftsleistung hängen ziemlich direkt von Biodiversität und Ökosystemleistungen ab? Und ihr Nachsatz, der die eigentliche Pointe trägt: „Das sind eben nicht die Zahlen von Greenpeace, sondern die UBS oder zwischenzeitlich auch die EZB" — die zu dem Ergebnis kam, dass rund 72 Prozent der Unternehmen im Euroraum kritisch von mindestens einer Ökosystemleistung abhängen. *(Faktencheck: Die Zahl stimmt, die Grundgesamtheit ist größer als im Vortrag genannt — 4,2 Millionen Unternehmen, nicht 4.200.)*
-
-Sofort baut sie den Gegeneinwand selbst ein: Wenn Ökologie ökonomisch übersetzbar wird, lädt man das Finanzkapital ein, sie als *short assets* zu begreifen. Wer knapper werdende Bestände besitzt — Öl, Land, Getreide —, verdient am Schrumpfen. [▶ 9:05](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=545) Sie nennt das Muster beim Namen: Munitionshersteller, die aus Steuergeldern finanziert werden und Margen von 28 Prozent aufschlagen; der Tankrabatt, der laut Greenpeace-Rechnung mit 700 Millionen an der Zapfsäule vorbei in die Dividende lief. Die Frage sei nicht, ob man Knappheit bepreist, sondern wem der knappe Bestand gehört.
+[▶ 8:19](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=499) Den Einwand dagegen bringt sie selbst. Wer die Natur in Geld übersetzt, lädt das Finanzkapital ein, sie als knappes Gut zu kaufen. Öl, Land, Getreide, darauf sind Menschen angewiesen, und wer die Bestände besitzt, während sie schrumpfen, verdient an steigenden Preisen. Ähnlich sei es bei der Rüstung. Firmen, die aus Steuergeld bezahlt werden, müssten keine 28 Prozent Marge „auf ihre Munition draufknallen“. *(die Zahl passt zu einer ganzen Sparte bei Rheinmetall → [[#Faktencheck|Faktencheck]])* [▶ 9:05](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=545) Und der Tankrabatt sei nach einer Rechnung von Greenpeace mit 700 Millionen „an der Tankstelle vorbei in die Dividende“ gegangen. *(die Zahl misst Übergewinne, den Rabatt hat Greenpeace herausgerechnet → [[#Faktencheck|Faktencheck]])* Darum fragt sie nach Eigentum und Zugang: Wie sinkt der Verbrauch, ohne dass die einen verzichten und die anderen kassieren?
 
 ### Unökonomisches Wachstum
 
-[▶ 9:50](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=590) Von dort führt eine gerade Linie zur Ungleichheit. In der deutschen Debatte gehe es derzeit nur darum, dass man nicht mehr so viel umverteilen könne — „ohne zu fragen, warum die Verteilung überhaupt so in diese Richtung gelaufen ist". Wer sein Geld aus Investitionen in begrenzte Güter mehrt statt aus Arbeit oder Produktion, setzt sich ab: weil Finanzkapital anders besteuert wird und weil es mit anderer Wucht darauf einwirken kann, was politisch überhaupt noch durchsetzbar ist.
+[▶ 9:50](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=590) Von dort kommt sie zur Ungleichheit. In Deutschland heiße es gerade nur, man könne nicht mehr so viel umverteilen, „ohne zu fragen, warum die Verteilung überhaupt so in diese Richtung gelaufen ist“. Wer sein Geld nur noch aus Anlagen vermehrt, womöglich aus knappen Gütern, setzt sich von den anderen ab, beim obersten einen Prozent zuletzt „noch mal rasant“ *(die Beträge ja, der Anteil am Ganzen kaum → [[#Faktencheck|Faktencheck]])*, weil Kapital anders besteuert wird als Arbeit und weil es in vielen Ländern beeinflussen kann, was politisch noch durchsetzbar ist.
 
-Ihr Beispiel ist unangenehm nah: Alle sollen jetzt Rentenvorsorge mit ETFs machen. Zugleich setzen Index-Anbieter wie MSCI die Bedingungen, unter denen ein Land als Schwellenland gilt und welcher Investorenschutz gegeben sein muss, um in den Index zu kommen. „Das Steuern von Geld stellt Bedingungen" — und zwar durch Akteure, die keinerlei demokratische Legitimation haben und denen bislang keine Gegenmacht gegenübersteht.
+[▶ 10:36](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=636) Alle sollten jetzt mit ETFs fürs Alter vorsorgen, sagt sie. Dabei entscheidet der Indexanbieter MSCI mit darüber, welches Land als Schwellenland gilt und welchen Schutz es Investoren bieten muss, um in den Index zu kommen. „Das Steuern von Geld stellt Bedingungen.“ Gewählt hat diese Akteure niemand, und eine Gegenmacht gebe es bisher nicht.
 
-[▶ 11:21](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=681) Was daraus folge, sei „hoch unökonomisches Wachstum" — ein Begriff, den sie Herman Daly zuschreibt: Irgendwann kippt es, das Bruttoinlandsprodukt wächst weiter, aber die aufgelaufene Schadschöpfung ist bereits teurer als der Zugewinn. „Wir bilanzieren es nur nicht." Bei Klimagasen komme hinzu, dass man sie nicht sieht, hört, fühlt, riecht — weshalb es einen CO₂-Preis brauche, um sie überhaupt fassbar zu machen.
+[▶ 11:21](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=681) Was dabei wachse, sei „hoch unökonomisches Wachstum“, ein Begriff, den sie vor allem dem Ökonomen Herman Daly zuschreibt. Irgendwann kippt es: Das Bruttoinlandsprodukt steigt noch, aber der angerichtete Schaden ist schon größer als der Gewinn. „Wir bilanzieren es nur nicht.“ Klimagase sehe, höre, fühle und rieche man nicht, darum brauche es einen CO₂-Preis, um sie überhaupt fassbar zu machen.
 
-Und in dem Moment, wo das geschehen soll, werde plötzlich die Ungleichheit entdeckt: *Das können wir uns nicht leisten, die Geringverdiener.* Dieselben Geringverdiener, „die vorher nie so richtig auf dem Radar der Akteure waren, die sie dann plötzlich entdecken". [▶ 12:52](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=772) Göpels Antwort auf den angeblichen Zielkonflikt zwischen Sozialem und Ökologischem ist der schärfste Satz des Abends:
+[▶ 12:06](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=726) Sobald der Preis kommen soll, werde plötzlich die Ungleichheit entdeckt: Das können wir uns nicht leisten, denkt an die mit wenig Geld. Die seien vorher „nie so richtig auf dem Radar“ derer gewesen, „die sie dann plötzlich entdecken“. [▶ 12:52](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=772) Dass Soziales und Ökologisches von Natur aus gegeneinander stünden, lässt sie nicht gelten:
 
-> *„Nein, es ist ein Designversagen"* — sowohl der ökonomischen Instrumente als auch der Art, wie Infrastruktur und öffentliche Daseinsvorsorge organisiert sind.
+> *„Nein, es ist ein Designversagen.“*
+
+Versagt hätten die ökonomischen Instrumente und die Art, wie wir Infrastruktur und Daseinsvorsorge anbieten. „Das würde auch anders gehen.“
 
 > [!question] Weitergedacht
-> Ein Zielkonflikt legitimiert Nichtstun, ein Designversagen verpflichtet zum Umbauen. *Wer profitiert davon, dass wir das eine für das andere halten?*
+> Ein Zielkonflikt entschuldigt das Nichtstun, ein Designfehler verlangt einen Umbau. *Woran würde man erkennen, dass es doch ein echter Konflikt ist?*
 
-### Was neu ist: das Digitale, utopisch und dystopisch
+### Was neu ist: das Digitale
 
-[▶ 13:38](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=818) Hier kommt Göpel zu dem, was sie als eigentlich Neues an dieser Polykrise begreift — und man hört ihr an, dass sie darüber ehrlich verärgert ist. 2019, noch als WBGU-Generalsekretärin, legte sie einen Report zur Digitalisierung vor, gegen den Widerstand von beiden Seiten („was wollt ihr Ökos denn damit?"). Der Punkt war: Sensorik, Monitoring in großem Maßstab, Simulation und Extrapolation könnten helfen, Sollbruchstellen der Nachhaltigkeit endlich zu bearbeiten — Kipppunkte in Ökosystemen voraussehen, Bodenfeuchte messen, Smart Grids so kalibrieren, dass Strompreise sinken.
+[▶ 12:52](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=772) Neu an der Polykrise sei die digitale Möglichkeit, und an dieser Stelle ist sie „immer so richtig sauer“. 2019, noch als Generalsekretärin des Umweltbeirats WBGU, gab sie mit dem Beirat ein Gutachten zur Digitalisierung ab. Die Reaktion, wie sie sie erzählt: „Was wollt ihr Ökos denn damit?“ Ökos und Techies hätten endlich miteinander reden sollen. [▶ 13:38](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=818) Mit Sensoren und Simulationen ließen sich Kipppunkte erkennen, Bauern könnten messen, wie viel Wasser im Boden ist, Stromnetze Angebot und Verbrauch aufeinander abstimmen.
 
-Der Report skizzierte eine utopische und eine dystopische Bahn. Die utopische: planetare Grenzen im Fokus, ein neuer Humanismus, Zugang zu Wissen über alle Grenzen hinweg, eine Kultur der Kooperation — Couchsurfing und Mitfahrgelegenheiten, „bevor es dann Airbnb geworden ist". Die dystopische: [▶ 15:54](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=954) das Digitale als Brandbeschleuniger. Datencenter mit unfassbarem Energiehunger. Konzentrierte Kontrolle über knappe Ressourcen durch bessere Beobachtung — *wo sind die fruchtbarsten Böden, wo die dicksten Wälder?* Manipulation von Information. Und Abhängigkeit von Zahlungssystemen.
+[▶ 14:23](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=863) Das Gutachten beschrieb zwei Bahnen. Auf der guten rücken die planetaren Grenzen in den Mittelpunkt, Wissen wird für alle zugänglich, man teilt, statt zu besitzen, Mitfahrgelegenheit und Couchsurfing, „bevor es dann Airbnb geworden ist“. [▶ 15:54](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=954) Auf der schlechten wird das Digitale zum „Brandbeschleuniger“: Rechenzentren mit „unfassbar viel Energiehunger“, immer mehr Kontrolle über knappe Ressourcen, weil man genau sehen kann, „wo sind denn die fruchtbarsten Böden oder die dicksten Wälder“, manipulierte Informationen, und Menschen, die von Online-Bezahlsystemen abhängen.
 
-[▶ 16:39](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=999) Genau da schlägt die Prognose in Gegenwart um: Die Trump-Administration sanktioniere Richterinnen und Aktivistinnen — Göpel nennt HateAid — persönlich, indem ihnen der Zahlungsdienstleister entzogen wird. Nicht Verhaftung, nicht Verfahren. Kontosperrung.
-
-Dass sieben Jahre alte Szenarien so schnell zur Nachricht werden, ist das eigentliche Argument dieses Abschnitts. Die dystopische Bahn brauchte keine neue Technologie — nur die Bereitschaft, die vorhandene anders zu benutzen.
+[▶ 16:39](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=999) Beim letzten Punkt springt sie in die Gegenwart. Die Trump-Regierung sanktioniere Richterinnen und Richter und auch die „wirklich tollen Vorkämpferinnen bei HateAid“ persönlich: „Zuck, schade, dein Zahlungsdienstleister steht dir nicht mehr zur Verfügung.“ *(beim Strafgerichtshof ist das belegt, bei HateAid blieb es beim Einreiseverbot → [[#Faktencheck|Faktencheck]])*
 
 ### Die Jungs vom Mars
 
-[▶ 17:24](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1044) Wer treibt diese Agenda? Göpel zählt auf: Transhumanismus, Thiels Antichrist-Meditationen, Musks Mars, die Superintelligenz mit ihrer Cyborg-Verschmelzung. Und fasst es in einen Satz, der lacht und ernst ist zugleich:
+[▶ 17:24](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1044) Wer treibt eine solche Agenda? Göpel nennt den Transhumanismus, den Antichristen, über den Peter Thiel spricht, Elon Musks Mars und eine Superintelligenz, mit der wir „irgendwie so cyborgmäßig zusammenmorphen“. Und sie sagt:
 
-> *„Ich habe manchmal das Gefühl, gelangweilte Jungs im Wettbewerbskomplex mit viel zu viel Geld sind nicht gut im Driving Seat der Infrastrukturgestaltung der Zukunft."*
+> *„Ich habe manchmal das Gefühl, gelangweilte Jungs mit einem Wettbewerbskomplex und viel zu viel Geld sind nicht gut im Driving Seat der Infrastrukturgestaltung der Zukunft.“*
 
-Man kann das für einen Gag halten. Es ist aber eine präzise Machtbeschreibung: Die Infrastruktur, auf der die nächsten fünfzig Jahre laufen werden, wird gerade von Leuten gebaut, deren Zeithorizont der nächste Quartalsbericht und deren Fluchtplan ein anderer Planet ist. [▶ 19:43](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1183) „Ich weiß nicht, ob die Jungs vom Mars da überhaupt noch drauf warten. Ich glaube, bei denen geht's primär drum, kurzfristig das meiste Geld in ihre Tasche zu holen."
+[▶ 18:11](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1091) Nach Trumps Wahl habe man gedacht, das halte niemand mehr auf. Jetzt entstehe in den USA um die Rechenzentren herum eine Bewegung, die Republikaner und Demokraten zusammenbringt. Sie wehrt sich gegen riesige Anlagen, die meist in prekäre Gemeinden gesetzt würden, oft ohne die Genehmigungen abzuwarten, und dort Wasser, Strom und Luft belasteten. Dazu kämen Börsengänge von „1,7 Billionen“ und KI-Systeme, die „nur noch durch Schulden und sich gegenseitig stützende Kredite“ voranrasten. Sie nennt das „Ponzi-Schemes“, Schneeballsysteme. *(Kreisgeschäfte sind belegt, Betrug nicht, und 1,7 Billionen war eine Bewertung → [[#Faktencheck|Faktencheck]])*
 
-Bemerkenswert ist, dass sie an genau dieser Stelle Hoffnung findet, und zwar an unerwarteter Adresse. [▶ 18:11](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1091) Um die Datencenter herum entstehe in den USA eine parteiübergreifende Bewegung — Republikaner und Demokraten —, die sich gegen megalomanische Anlagen wehrt, die meist in prekären Communities errichtet werden: Wasserverbrauch, Energieverbrauch, Luftverschmutzung, oft ohne abgewartete Genehmigung, als vollendete Tatsache hingestellt. Dazu die Finanzarchitektur dahinter: feindliche Übernahmen, Börsengänge in Billionenhöhe, immer weitere Konzentration und „nur noch durch Schulden und sich gegenseitig stützende Kredite voranrasende KI-Systeme".
-
-Sie stellt die Frage, die in der KI-Euphorie selten gestellt wird: Wenn möglichst viele Menschen ersetzt werden — „wer soll dann das ganze Zeug kaufen, was dann so megalomanisch produktiv aus diesen Unternehmen rauskommt?"
+[▶ 18:58](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1138) Man könnte die KI auch so einsetzen, dass sie Menschen die Arbeit erleichtert, statt möglichst viele zu ersetzen. Und eine Frage sei völlig offen: „Wer soll denn das ganze Zeug kaufen“, wenn die Einkommen wegfallen? [▶ 19:43](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1183) Ob die Jungs vom Mars darauf überhaupt noch warteten, wisse sie nicht. Ihnen gehe es wohl vor allem darum, „kurzfristig das meiste Geld in ihre Tasche zu holen“.
 
 ### Daten zerstören, Sprache entkernen
 
-[▶ 21:15](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1275) Ihr wichtigstes Beispiel für die Definitionsmacht ist ein Löschvorgang. Die Trump-Administration habe nicht nur Daten abgezogen — DOGE habe dafür gesorgt, dass sie auf Privatrechnern landeten —, sondern auch Daten *zerstört*, die planetare Grenzen anzeigen könnten. Der Grund ist juristisch: Wer ökologische Gerechtigkeit vor Gericht verteidigen will, braucht Beweise, dass der Schaden stattgefunden hat. Keine Daten, kein Beweis, kein Verfahren.
+[▶ 20:29](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1229) Für den Verlust der Maßstäbe hat sie ein erstes und wichtigstes Beispiel. Die Trump-Regierung habe nicht nur Daten „geklaut“, Musks Behörde DOGE habe dafür gesorgt, dass sie nun auf seinen Privatrechnern lägen. [▶ 21:15](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1275) Sie mache auch die Daten kaputt, an denen sich planetare Grenzen ablesen ließen. *(für Musks Rechner gibt es keinen Beleg, und viele Umweltdaten wurden gerettet → [[#Faktencheck|Faktencheck]])* Und das treffe die Gerichte: Wer ökologische Gerechtigkeit einklagen will, braucht Beweise, dass der Schaden entstanden ist.
 
-Dass die Strategie nicht aufging, liegt an etwas, das man nicht löschen kann: an der unmittelbaren Erfahrung. Göpel erinnert an AOC, die im Kongress schlicht ein Glas mitbrachte und zeigte, wie braun das vermeintliche Trinkwasser in den Datencenter-Regionen inzwischen ist.
+Dann müssten „ganz empirische Erfahrungen“ die Daten ersetzen. Die Abgeordnete Alexandria Ocasio-Cortez habe es vorgemacht. Sie brachte ein Glas mit in den Kongress und zeigte, wie braun das Trinkwasser dort ist, wo Rechenzentren gebaut wurden. *(es geht um einen einzelnen Ort, und die Ursache ist umstritten → [[#Faktencheck|Faktencheck]])* Das Zerstören der Daten habe also nicht ausgereicht, sagt Göpel, es sei aber Teil der Strategie.
 
-[▶ 22:00](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1320) Dasselbe Muster erkennt sie in Europa, nur milder: Kennzahlen sollen aus der Bilanzierung raus, aus den Berichten raus, „weil wir uns das gerade nicht leisten können". Ihre Antwort wäre die selbstbewusste: Wenn ihr zurück ins Mittelalter wollt — gut, dann ist Europa eben die Hochburg des Informationszeitalters. [▶ 22:46](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1366) Sie beruft sich auf Enrico Lettas Binnenmarkt-Bericht, der den freien Verkehr von Wissen und Daten als *fünfte Freiheit* vorschlug. Das zu verteidigen sei doppelt wichtig: um ökonomische Metriken zu verbessern — und um Widerspruch überhaupt legitimierbar zu halten. Menschen, die verstehen, warum eine Innovation sinnvoll ist, erleben sie nicht als Zumutung, und kommen selbst auf bessere Lösungen.
+[▶ 22:00](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1320) Milder erkennt Göpel dasselbe in Europa, wo Kennzahlen aus Bilanzen und Berichten wieder verschwinden sollen, „weil wir uns das gerade nicht leisten können“. Ihre Antwort an die USA wäre: Geht ihr ruhig zurück ins Mittelalter, hier ist „die Hochburg des Informationszeitalters“. Der Italiener Enrico Letta hat in seinem Bericht zum Binnenmarkt den freien Verkehr von Wissen als fünfte Freiheit vorgeschlagen. Sie zu verteidigen verbessere die ökonomischen Kennzahlen, [▶ 22:46](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1366) und es halte Widerspruch möglich. Wer versteht, wozu eine Neuerung gut ist, erlebt sie nicht als Zumutung und kommt vielleicht selbst auf die bessere Lösung.
 
-Fast beiläufig kippt sie hier zwei Degradationen ineinander: die Berichte darüber, wie neuronale Netzwerke schrumpfen, je mehr schon Kinder ChatGPT als Antwortmaschine benutzen — und die Degradation der Natur. „Es gibt einfach bestimmte Logiken von lebenden Systemen, die mit Nutzung, aber auch einem Rhythmus der Nutzung zu tun haben, die sie gesund bleiben lässt." Der Boden und das Gehirn stehen plötzlich im selben Satz, und der Satz trägt.
+Die KI solle man nicht dazu nutzen, „uns alle blöder zu machen“. Göpel verweist auf Berichte, nach denen neuronale Netzwerke „zusammenschrumpfen“, je mehr schon Kinder ChatGPT als Antwortmaschine benutzen. *(ein Schrumpfen hat keine Studie gezeigt, schlechteres Lernen schon → [[#Faktencheck|Faktencheck]])* Für sie trifft sich darin die Verarmung des Menschen mit der Verarmung der Natur. [▶ 23:31](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1411) Lebende Systeme brauchten Nutzung und auch einen „Rhythmus der Nutzung“, um gesund zu bleiben.
 
 ### Regrettables — bedauerliche Ausgaben
 
-[▶ 24:16](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1456) Der nützlichste Begriff des Abends ist der leiseste. *Regrettables*: Ausgaben, die ins Bruttoinlandsprodukt einfließen, obwohl niemand sie sich wünscht. Das Aufräumen nach einer Flutkatastrophe. Ein großer Unfall. Und, ausdrücklich: eine wachsende Rüstungsindustrie.
+[▶ 23:31](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1411) Statt nur auf das Bruttoinlandsprodukt will sie auf Bestände schauen: Naturkapital, soziales Kapital, Bildung. Mit solchen Dashboards sei man „überall schon mal“ gewesen, 2011, glaubt sie, und es sei verrückt, dass man sie wieder hervorholen müsse. An diesem Satz wird Tooze später einhaken.
 
-Göpel argumentiert nicht gegen deren Notwendigkeit. Sie argumentiert gegen ihre Umdeutung — dagegen, sie „als neuen Wachstumsmotor abzufeiern" oder an den Taxonomien so lange zu schrauben, bis Rüstung als nachhaltiges Investment gilt.
+[▶ 24:16](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1456) Dazu bringt sie einen Begriff mit, der Verantwortlichen im Gegenwind helfe: *Regrettables*. Gemeint sind Ausgaben, die im Bruttoinlandsprodukt mitzählen, obwohl niemand sie sich wünscht. Das Aufräumen nach der Flut im Ahrtal, sie nennt 40 Milliarden *(das sind die geschätzten Schäden der Flut in ganz Deutschland → [[#Faktencheck|Faktencheck]])*, ein großer Unfall, und auch eine schnell wachsende Rüstungsindustrie. Man solle sie nicht als neuen Wachstumsmotor „abfeiern“ und nicht an den Taxonomien schrauben, bis sie als nachhaltige Anlage gelten.
 
-> *„Nein, es bleiben Regrettables, bedauerliche Ausgaben, die vielleicht heute kurzfristig notwendig sind und wo wir uns trotzdem alle einig bleiben sollten, dass es bestmöglich wäre, wenn sie so schnell wie möglich nicht mehr nötig wären."*
+> *„Nein, es bleiben Regrettables, bedauerliche Ausgaben, die vielleicht heute kurzfristig notwendig sind und wo wir uns trotzdem alle einig bleiben sollten, dass es bestmöglich wäre, wenn sie so schnell wie möglich nicht mehr nötig wären.“*
 
-Das ist eine bemerkenswert erwachsene Position: die Notwendigkeit anerkennen, ohne sie zur Tugend zu erklären. Sie schützt vor beidem — vor der Naivität, die Aufrüstung leugnet, und vor dem Zynismus, der aus ihr ein Geschäftsmodell macht.
-
-[▶ 25:03](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1503) Was an die Stelle träte, benennt sie konkret: Energie, Investitionen und Ressourcen ließen sich in etwas stecken, das ziviles Wohlergehen voranbringt — „anstatt in Dinge, die hoffentlich immer nur rumstehen müssen und, wenn wir sie benutzen müssen, sehr viel Schaden anrichten". Ein Panzer ist im besten Fall totes Kapital — eine buchhalterische Feststellung. Daraus zieht sie die Regel, die den Abschnitt trägt: *„Wir müssen klar bleiben in den Zahlen und in den Erzählungen, worum es wirklich geht."*
-
-Die Pointe liegt im Wörtchen *bleiben*. Ein Regrettable wird nicht dadurch zum Guten, dass es unvermeidlich ist — es bleibt eine Rechnung, die man lieber nicht hätte. Wer eine Taxonomie so lange umbaut, bis Munition als nachhaltiges Investment gilt, hat die Buchhaltung verändert, die Welt nicht. Und genau darin liegt die Brücke zurück zu Göpels Hauptthese: Wer die Kategorien verschiebt, muss den Streit über die Sache nicht mehr führen.
+[▶ 25:03](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1503) Energie, Geld und Rohstoffe könnten in etwas fließen, das dem zivilen Leben nützt, statt in Dinge, „die hoffentlich immer nur rumstehen müssen“ und sehr viel Schaden anrichten, wenn man sie benutzt. Sie bestreitet damit nicht, dass Rüstung nötig sein kann. Sie will, dass man eine traurige Rechnung weiter so nennt: „Wir müssen klar bleiben in den Zahlen und in den Erzählungen, worum es wirklich geht.“
 
 ### Tech for Earth
 
-[▶ 25:48](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1548) Auch beim Produktivitätsbegriff dreht sie die Perspektive. In den US-Tech-Konzernen gebe es Tokenization-Vorgaben: Du musst so viel KI in deinem eigenen Job verwenden wie irgend möglich — erstens, um dich ersetzbar zu machen, zweitens, um die Modelle zu trainieren, die dann deinen Job übernehmen. Was KI verbrauche, sei etwas ganz anderes als das, was IT vorher verbrauchte; für viele Anwendungen reiche *shallow AI*, eine flache, nicht besonders tiefe KI — und Europa könne Souveränität auch durch die Reduktion von Ressourcenabhängigkeit gewinnen statt allein durch Aufholen.
+[▶ 25:03](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1503) In den amerikanischen Tech-Konzernen gelte inzwischen: „Du musst so viel KI benutzen, wie du nur kannst.“ Damit mache man sich ersetzbar und trainiere zugleich die Modelle, bis der Job wegfalle. [▶ 25:48](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1548) Für viele Aufgaben würde eine „Shallow AI“ reichen, eine leichte, nicht besonders tiefe KI, und der Verbrauch wüchse nicht so. Souveränität heißt für sie auch, weniger Ressourcen zu brauchen.
 
-[▶ 27:20](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1640) Ihr Schlussbild ist die Palantir-Bewertung. Ein Kurs-Gewinn-Verhältnis von rund 400 — ein Vielfaches dessen, was Nvidia trägt. „Das kann ich nur haben, wenn alle Leute darauf vertrauen, dass das größte Militär der Welt die Zweifel raushaut oder eben Kunde bleibt." Was hier bewertet wird, ist kein Produkt, sondern eine Staatsgarantie. Deshalb ihr Begriff für das Neue an dieser Polykrise: ein **digital-finanziell-militärischer Komplex**, in den USA staatskapitalistisch gestützt.
+[▶ 26:33](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1593) Erfolgreich dürfe nicht heißen, besonders gut Steuern zu hinterziehen und sich gegenseitig die Aktienkurse hochzuziehen, neuerdings gestützt von einem amerikanischen Staatskapitalismus. Hier fällt der Begriff, der das Neue benennen soll: „etwas wie einen digitalen, finanziellen, militärischen Komplex“. Ihr Beispiel ist die Datenfirma Palantir, deren Aktie das rund 400-Fache des Jahresgewinns koste, zehn- bis zwanzigmal so viel wie bei Nvidia. *(im Sommer 2026 war es rund das 130- bis 150-Fache, gut viermal so viel wie bei Nvidia → [[#Faktencheck|Faktencheck]])*
 
-[▶ 28:05](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1685) Die europäische Antwort darauf hieße bei ihr *Tech for Earth* — mit Verweis auf den Techforscher W. Brian Arthur die Frage stellen, mit welchen Beobachtungen, welchem Wissen und welchen Phänomenen wir die Zahlen und Erzählungen prägen, auf die hin wir dann Technologien erfinden. Denn Geld, sagt sie, ist auch eine Technologie. Ihr letzter Satz ist unakademisch und sitzt:
+> *„Das kann ich nur haben, wenn alle Leute sich darauf vertrauen, dass das größte Militär der Welt die im Zweifel raushaut oder eben Kunde bleibt.“*
 
-> *„Mir bleibt es wirklich ein ganz zentrales Anliegen, dass wir uns nicht durch eine Entkernung der Sprache und auch der Zahlenwerke zunehmend verarschen lassen."*
+[▶ 27:20](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1640) Europas Antwort könnte „Tech for Earth“ heißen. Mit dem Technikforscher W. Brian Arthur fragt sie, aus welchen Beobachtungen und welchem Wissen die Zahlen und Erzählungen entstehen, auf die hin wir Technik erfinden, „und Geld ist auch eine Technologie“. [▶ 28:05](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1685) Ihr Schlusssatz:
+
+> *„Mir bleibt es wirklich ein ganz, ganz, ganz zentrales Anliegen, dass wir uns nicht durch eine Entkernung der Sprache und auch der Zahlenwerke zunehmend verarschen lassen.“*
 
 ### Wer bietet den USA die Stirn?
 
-[▶ 28:50](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1730) Nach der Keynote stellt der Moderator die Frage, die alles Vorherige auf den Boden holt: Wie stehen die Chancen, dass *Tech for Earth* von europäischen Akteuren tatsächlich standhaft vertreten wird — und wer sind diese Akteure überhaupt? Wer bietet den USA die Stirn?
+[▶ 28:50](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1730) Die Frage stellt die Moderation. Die Suche sei „voll im Laufen“. [▶ 29:35](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1775) In jeder Branche gebe es einflussreiche Unternehmen, die „voll verstanden“ hätten und nichts zurückdrehen wollten, und solche, denen es egal sei. „Das Problem ist, dass die mit dem ‚ist mir total egal‘ … lauter sind und aggressiver sind.“ [▶ 30:22](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1822) Denen helfe, dass die alten Indikatoren weiter gelten und die Konjunkturmodelle ökologische Verwerfungen nicht anzeigen.
 
-[▶ 29:35](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1775) Göpels erste Reaktion ist ein Lachen: „Diese Suche ist gerade voll im Laufen." Dann wird sie präzise. In jedem Sektor gebe es einflussreiche Unternehmen, die es „voll verstanden haben" und nicht zurückwollen — und daneben die, denen es „so ein bisschen total egal" ist, die nur auf Geldwerte schauen und darauf, was auf dem eigenen Konto liegen bleibt. Ihr Problem ist kein Mehrheitsproblem:
+Darum brauche es Bündnisse über die Branchen hinweg, zwischen Wirtschaft, Zivilgesellschaft und Politik. Staat gegen Markt, Europa gegen nationale Stärke, das sei „genau die Rhetorik“, die eine Antwort verhindern solle, die groß genug wäre, um den US-Markt zu beeindrucken. [▶ 31:07](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1867) Dann sagt sie, was sie „das Fiese“ nennt:
 
-> *„Das Problem ist, dass die mit dem ‚ist mir total egal' lauter sind und aggressiver sind."*
+> *„Wenn du weißt, dass Systemtrends eskalieren, dann braucht es irgendwann den Moment, wo die Friktion tatsächlich so groß wird, dass die Eskalation aufgehalten wird. Und das möchte keine politische Figur notwendigerweise herbeiführen. Und dann haben wir das Risiko, dass wir immer weitermachen, bis es dann eben die Märkte dann knallen oder so.“*
 
-[▶ 30:22](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1822) Und sie sind strukturell im Vorteil. Es sind immer noch die etablierten Indikatoren, die gelten; die Modelle der Konjunkturprognosen zeigen ökologische Verwerfungen schlicht nicht an — sie leiten künftige Produktionskapazitäten aus Kapitalbeständen ab, in denen Natur nicht vorkommt. Wer den Status quo will, muss also gar nichts gewinnen. Er muss nur verhindern, dass gerechnet wird.
-
-Daraus folgt für Göpel die Antwort auf die Wer-Frage: Allianzen quer durch die Sektoren und zwischen Wirtschaft, Zivilgesellschaft und Politik. Und ein Warnhinweis, welche Rhetorik man dabei nicht mitspielen darf — *Staat gegen Markt*, *Europa gegen nationale Stärke*. Beides sei „genau die Rhetorik, die im Grunde genommen verhindern soll, dass hier eine Größenordnung an Antwort kommen kann, die einen US-Markt beeindrucken würde". Die Lagerbildung ist nicht das Hindernis auf dem Weg zur Antwort; sie ist der Zweck.
-
-[▶ 31:07](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1867) Dann kommt der Satz, der den ganzen Abend unbequemer macht als jede Analyse davor — und Göpel sagt ihn sichtlich ungern:
-
-> *„Und das ist das Fiese: Wenn du weißt, dass Systemtrends eskalieren, dann braucht es irgendwann den Moment, wo die Friktion tatsächlich so groß wird, dass die Eskalation aufgehalten wird. Das möchte keine politische Figur notwendigerweise herbeiführen — und dann haben wir das Risiko, dass wir immer weitermachen, bis dann eben die Märkte knallen."*
-
-Das ist das Eingeständnis, das ihre eigene Gestaltungshoffnung untergräbt. Wenn Veränderung erst einsetzt, wenn die Reibung groß genug ist, dann arbeitet die Vernunft gegen die Zeit — und niemand mit Amt hat ein Interesse daran, den Bruch zu beschleunigen, der ihn möglich machen würde. Es ist derselbe Riss, den Tooze gleich darauf historisch aufmachen wird, nur von der anderen Seite: Er fragt, warum die richtige Antwort seit dreißig Jahren nicht durchdringt. Sie antwortet, ohne die Frage gehört zu haben — weil erst der Schaden überzeugt.
+Trotzdem glaubt sie an eine Chance, weil es in den USA gerade „anfängt zu ruckeln“. Europa solle sich nicht „zum unterjochten Vasall“ machen lassen und denen in den USA helfen, die Teil des Bündnisses bleiben wollen. „Aber es wird hochpolitisch sein.“
 
 > [!question] Weitergedacht
-> Wenn Umsteuern erst gelingt, wenn die Friktion groß genug ist — *ist es dann verantwortlich, den Bruch abzumildern?* Jede Krisenlinderung kauft Zeit und nimmt zugleich den Druck, der die Korrektur erzwingen würde.
-
-Ihr Schluss ist trotzdem kein resignierter. In den USA fange es „auf vielen dieser Ebenen gerade an zu ruckeln" — Europa könne einen Beitrag leisten, indem es sich „nicht zum unterjochten Vasall machen" lässt und jenen Akteuren in den USA hilft, die Teil dieser Allianz bleiben wollen. Ihr letztes Wort dazu ist nüchtern: „Aber es wird hochpolitisch sein."
-
-[▶ 31:53](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1913) Der Moderator fragt ins Publikum, ob noch eine kurze Frage komme. Es kommt keine. „Dann dürft ihr euch gerne noch weiter Gedanken machen."
+> Wenn Umsteuern erst gelingt, wenn die Reibung groß genug ist, *hilft oder schadet dann, wer sie mildert?*
 
 ### Toozes Einwand: Wir wiederholen uns
 
-[▶ 33:25](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=2005) Adam Tooze wirft beim Zuhören seinen vorbereiteten Beitrag über Inflation weg und improvisiert. Er beginnt mit einer Korrektur in eigener Sache: Er habe den Polykrisen-Begriff „in keiner Weise erfunden, sondern übernommen", und zwar „von einer, sagen wir mal, schmutzigen Quelle" — [▶ 34:11](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=2051) von Jean-Claude Juncker, dem der Begriff um 2015/16 zupass kam, als Eurokrise, Brexit, Krim und Fluchtbewegungen zusammenliefen.
+[▶ 33:25](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=2005) Adam Tooze wollte über Inflation reden. Beim Zuhören hat er sich umentschieden, er improvisiert und antwortet Göpel direkt. Zuerst räumt er ein, dass er den Begriff der Polykrise „in keiner Weise erfunden, sondern übernommen“ habe, und zwar von einer „schmutzigen Quelle“: [▶ 34:11](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=2051) von Jean-Claude Juncker, der 2015, 2016 als Kommissionspräsident vor der Eurokrise, dem Brexit, der Krim und der Flüchtlingskrise stand und davon verstört war.
 
-Der Begriff habe eine Leerstelle: Er sei „eine Problembezeichnung und nicht unmittelbar der Begriff, mit dem man dieses Problem entziffert". Genau so habe er ihn 2022 aufgenommen — nicht als neues systematisches Modell, sondern als Eingeständnis: „Hier haben unsere bisherigen Begriffe der Krise gewissermaßen einen Endpunkt erreicht, und jetzt müssen wir auf etwas anderes hindeuten."
+[▶ 35:22](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=2122) Der Begriff habe „eine gewisse Leere“, denn er sei „eine Problembezeichnung“ und „nicht unmittelbar der Begriff, mit dem man dieses Problem entziffert“. So habe er ihn 2022 auch gemeint. Er wollte kein neues Modell der Gegenwart anbieten, sondern sagen: „Hier haben unsere bisherigen Begriffe der Krise gewisserweise einen Endpunkt erreicht.“
 
-[▶ 36:30](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=2190) Dann unterbricht er sich für einen Nachruf. Der Begriff gehe letztlich auf **Edgar Morin** zurück, dessen Lebenslauf er in wenigen Sätzen aufblättert: französischer Jude, Résistance im Zweiten Weltkrieg, danach unterwegs mit Sartre und Merleau-Ponty, in den Sechzigern Systemtheorie in Kalifornien, in den Achtzigern und Neunzigern die Prägung dieses Begriffs. Am 29. Mai 2026 gestorben, mit 104 Jahren, und wenige Tage später in Paris mit einem *hommage national* geehrt, den Macron persönlich hielt. *(Faktencheck: Tooze sagt „vor zwei Wochen" — es waren knapp zwei Monate.)* Morins Punkt in den Neunzigern, gegen Fukuyamas Ende der Geschichte gerichtet: Was er sehe, sei eine Konvergenz aus kapitalistischer Instabilität, geopolitischem Wettlauf und ökologischer Bedrohung — etwas, das die klassische marxistische Krisentheorie nicht mehr erfasste. Der Begriff wurde geprägt, „um diese Leerstelle in unserem kognitiven Apparat abzudenken".
+[▶ 36:30](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=2190) Dann gedenkt er des Mannes, „dem wir diesen Begriff verdanken“. Edgar Morin, französischer Jude, im Widerstand gegen die Deutschen, nach dem Krieg unterwegs mit Sartre und Merleau-Ponty, in den sechziger Jahren in der Systemtheorie in Kalifornien, ist vor zwei Wochen gestorben, Frankreich hat ihn mit einem Staatsbegräbnis geehrt, sagt Tooze. Als andere das Ende der Geschichte ausriefen, sah Morin in den neunziger Jahren etwas anderes zusammenlaufen, [▶ 37:19](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=2239) kapitalistische Instabilität, geopolitischen Wettlauf und ökologische Bedrohung. Aus der marxistischen Krisentheorie kannte er das nicht. Um diese „Leerstelle in unserem kognitiven Apparat“ zu bezeichnen, sei der Begriff entstanden.
 
-[▶ 38:06](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=2286) Und dann kommt Toozes eigentlicher Einwand — leise vorgetragen, ausdrücklich nicht als Kritik an Göpel gemeint, und trotzdem der unbequemste Gedanke des Abends. Er habe, sagt er, an dem Moment festgehalten, als Göpel frustriert bemerkte: *Das hatten wir 2011 schon alles aufbereitet, ich will mein altmodisch aussehendes Dashboard nicht noch einmal sehen.*
+Dann kommt Tooze zu Göpel. Ihn habe der Moment fasziniert, in dem sie sagte, das habe man alles schon 2011 aufbereitet gehabt. Er spitzt es zu, sie wolle ihr altmodisches Dashboard nicht noch einmal sehen, und im Saal wird gelacht. [▶ 38:06](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=2286) Die grüne Modernisierung, wie er es nennt, kam in den frühen 2000er Jahren in Europa auf, angetrieben auch von Rot-Grün, 2008 griff Korea sie auf, in den 2010er Jahren „geisterte“ sie durch die Vereinten Nationen. Er versteht sie als Gegenstück zum Zweifel, der im Wort Polykrise steckt. Beide Gedanken zögen sich seit den achtziger Jahren durch „die westliche Technokratie“, „wenn man es böse meint“. [▶ 38:53](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=2333) „Ist unsere Antwort auf Polykrise gewisserweise grüne Modernisierung, jetzt richtig gemacht?“
 
-Die grüne Modernisierung — entstanden in den frühen 2000ern in Europa, mitangetrieben von Rot-Grün, 2008 von Korea aufgegriffen, in den 2020ern durch die UN-Institutionen geisternd — versteht er als *Gegenstück* zum Polykrisen-Zweifel. Zwei Gedanken, die sich seit den Achtzigern durch die westliche Technokratie ziehen. Die Frage sei: „Ist unsere Antwort auf Polykrise gewissermaßen grüne Modernisierung, jetzt richtig gemacht?"
+Dass wir uns wiederholen, wundert ihn nicht, es gehöre zum Problem. Die Lösungen würden feiner, im Grunde blieben es ähnliche Antworten auf dasselbe Knäuel. [▶ 39:38](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=2378) Man könne die Geschichte sogar früher beginnen lassen. In einer Version haben wir die Polykrise in den siebziger Jahren entdeckt, mit der Inflation, dem letzten Aufbäumen der postkolonialen Bewegung und dem Bericht an den Club of Rome.
 
-[▶ 39:38](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=2378) Seine Historisierung geht noch weiter zurück. Man könne sagen, die Polykrise sei zum ersten Mal in den Siebzigern entdeckt worden — Inflation, das letzte Aufbäumen der postkolonialen Bewegung, der Bericht des Club of Rome. „Und dann haben wir es mit Neoliberalismus zugedeckt. Und das war gewissermaßen die Funktion des Neoliberalismus, das zuzudecken." Als es in den Neunzigern wieder hervorsprudelte, war die grüne Modernisierung die postneoliberale Antwort.
+> *„Und dann haben wir es mit Neoliberalismus zugedeckt. Und das war gewisserweise die Funktion des Neoliberalismus, das zuzudecken.“*
 
-Das ist eine Deutung mit Sprengkraft: Der Neoliberalismus erscheint hier als *Verdrängungstechnik* — ein Verfahren, ein unlösbares Bündel für dreißig Jahre unsichtbar zu machen.
+Als es in den Neunzigern wieder hervorsprudelte, war die grüne Modernisierung die Antwort nach dem Neoliberalismus.
 
-Und Tooze nimmt sich selbst nicht aus. Man müsse sich, „fast biographisch sogar", als Menschen verstehen, die dieses grüne Modernisierungsprojekt ein Leben lang immer wieder aufgenommen haben — „und es gibt wirklich keine bessere Alternative, meiner Meinung nach". Kein Zynismus, keine Absage. Nur die Beobachtung, dass man seit dreißig Jahren vor derselben Antwort steht.
-
-[▶ 41:10](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=2470) Dann setzt er zur eigentlichen Frage an — *was hat sich verändert in diesem mittlerweile fast dreißigjährigen Versuch?* — nennt „drei oder vier richtig große Dinge", und genau dort bricht der öffentliche Mitschnitt ab. Der Rest liegt hinter der Bezahlschranke. Man kann das ärgerlich finden. Man kann es auch als ungewollt passende Illustration lesen: Die Diagnose ist frei zugänglich, die Antwort kostet.
+[▶ 40:24](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=2424) Eine Absage ist das nicht. Er sage es weder zynisch noch als Kritik, „und bestimmt nicht aus der Degrowth-Perspektive“. Er rechnet sich selbst zu den Menschen, die dieses Projekt ihr Leben lang immer wieder aufgenommen haben, „und es gibt wirklich keine bessere Alternative meiner Meinung nach“. Nur sei er Historiker und „fast vom Gemüt her einfach unzufrieden“. Darum fragt er, was sich in diesem fast dreißigjährigen Versuch verändert hat. [▶ 41:10](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=2470) „Ich würde sagen, es haben sich drei oder vier richtig große Dinge verändert“, sagt er noch. Dann endet das freie Video.
 
 > [!question] Weitergedacht
-> Wenn der Neoliberalismus die Funktion hatte, die Polykrise zuzudecken — *welche Funktion hat dann die grüne Modernisierung?* Ist sie die Lösung, oder ist sie die nächste, freundlichere Decke?
+> In einer Lesart, die Tooze anbietet, hat der Neoliberalismus die Polykrise zugedeckt. *Woran würden wir merken, dass auch die grüne Modernisierung etwas zudeckt?*
 
 ---
 
 ## Zwei Stimmen, ein Riss
 
-Es lohnt, die Differenz nicht zu glätten, weil beide zu höflich waren, sie auszusprechen. Dabei hatte Göpel den Riss schon eine Viertelstunde vorher selbst geöffnet, in der Antwort auf die Publikumsfrage — als sie einräumte, dass es wohl erst die Friktion braucht, bevor eine Eskalation aufhört.
+Die beiden sind sich in der Diagnose nah, und sie reden freundlich miteinander. Einen Riss sehen wir trotzdem, und so deutlich spricht ihn an diesem Abend keiner aus. Göpel denkt vom Bauen her: Falsch gebaute Instrumente kann man umbauen, falsche Zahlen ersetzen, leere Wörter wieder füllen. Tooze denkt von der Zeit her. Er teilt ihr Ziel, wundert sich nicht, dass wir uns wiederholen, und fragt, was sich in fast dreißig Jahren verändert hat.
 
-Göpel argumentiert von der Gestaltung her: Die Instrumente sind falsch designt, die Metriken messen das Falsche, die Sprache ist entkernt — also müssen wir Bilanzierung, Eigentum und Definitionsmacht umbauen. Ihre Diagnose ist präzise, ihre Kampfzone ist die Zahl.
+Göpel hat kurz vorher selbst eine mögliche Antwort gegeben, als sie von der Friktion sprach: Vielleicht reicht das bessere Design nicht, solange niemand die Reibung herbeiführen will, die es dafür brauchte. Man kann noch weiter fragen, ob es gar nicht am Design liegt, sondern an Machtverhältnissen, die jedes Design überleben. So weit geht an diesem Abend keiner von beiden, die Frage ist unsere. Wer nur sie hört, könnte unterschätzen, wie oft der Plan schon auf dem Tisch lag. Wer nur ihn hört, behält eine kluge Frage und hat noch nichts gebaut.
 
-Tooze argumentiert von der Zeit her. Er stellt nicht in Frage, dass Göpel recht hat. Er fragt, warum dieselbe richtige Antwort seit dreißig Jahren nicht durchdringt — und ob die Beharrlichkeit, mit der sie wiederholt wird, nicht selbst zum Problem gehört. Die Frage nach dem Design bekommt eine historische Rückseite: Was, wenn nicht das Design das Problem ist, sondern die Machtverhältnisse, die jedes Design überleben?
+---
 
-Beide Antworten sind wahr, und sie sind nicht dieselbe Antwort. Wer nur Göpel hört, unterschätzt, wie oft dieser Plan schon vorlag. Wer nur Tooze hört, hat am Ende eine elegante Erschöpfung und keinen Hebel. Der Abend endet, bevor die beiden diesen Riss ausmessen — nicht aus Feigheit, sondern wegen der Bezahlschranke.
+## Nachbesprechung
+
+*Zwei Fragen, die der Abend offenlässt: ob Umsteuern erst gelingt, wenn es knallt, und was sich in dreißig Jahren grüner Modernisierung tatsächlich verändert hat.*
+
+### Muss es erst knallen?
+
+Wenn Systemtrends eskalieren, sagt Göpel, „dann braucht es irgendwann den Moment, wo die Friktion tatsächlich so groß wird, dass die Eskalation aufgehalten wird“ [▶ 31:07](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1867). Herbeiführen wolle ihn „keine politische Figur notwendigerweise“. Ihre Sorge ist, dass alle weitermachen, bis es an den Märkten knallt. Aber hilft der Knall?
+
+Ökonomen vermuten das seit Langem: Erst die Krise beendet den Streit, wer die Kosten trägt ([Drazen & Grilli 1990](https://doi.org/10.3386/w3527), Modell). Gemessen ist es nur zum Teil. Auf extreme Inflation folgten bessere Jahre als auf mäßig hohe, für hohe Defizite und eine schrumpfende Wirtschaft fand sich nichts Vergleichbares ([Drazen & Easterly 2001](https://doi.org/10.1111/1468-0343.00087), empirische Studie). Und Reform heißt in dieser Forschung meist weniger Staat oder weniger Regeln. Göpel meint etwas anderes.
+
+Näher an ihrem Thema liegen Naturkatastrophen. In 85 Ländern hingen ihre Häufigkeit und Schwere nicht mit besserer Vorsorge zusammen ([Nohrstedt u. a. 2021](https://doi.org/10.1038/s41467-020-20435-2), empirische Studie). Nach der Flut von 2021 stieg der Zuspruch zu den Grünen bundesweit, für zwei Wochen ([Hilbig & Riaz 2024](https://doi.org/10.1086/726917), empirische Studie). In den überfluteten Orten änderte sich fast nichts, dort wollten die Menschen Hilfe. Eine zweite Studie sieht auch vor Ort ein kleines Plus ([Garside & Zhai 2022](https://doi.org/10.1177/20531680221141523), empirische Studie).
+
+Ein Knall kann auch in die andere Richtung treiben. Nach Finanzkrisen legte die extreme Rechte im Schnitt um rund 30 Prozent zu, gemessen an ihrem Stimmenanteil davor ([Funke, Schularick & Trebesch 2016](https://doi.org/10.1016/j.euroecorev.2016.03.006), 140 Jahre, 20 Länder).
+
+Was entscheidet dann? Einen Hinweis gibt die Energiekrise von 2022. Der Solarausbau in Europa zog kräftig an, weil Solarstrom schon billig war und der Ausbau längst lief. Beim Wind an Land, der vor Ort oft umstritten ist, bewegte die Krise wenig ([Pavlenko & Cherp 2025](https://doi.org/10.3390/en19010200), Politikanalyse). Der Knall schuf die Lösung nicht. Er half der, die bereitlag.
+
+Manchmal geht es auch leise. Am 9. November 1989 beschloss der Bundestag mit großer Mehrheit eine lange vorbereitete Rentenreform für eine alternde Gesellschaft ([bpb](https://www.bpb.de/themen/soziale-lage/rentenpolitik/290963/deutsche-einigung-und-rentenversicherung/)). Am selben Tag fiel die Mauer.
+
+Wichtiger als der Knall wäre demnach, was vorher fertig wird. Das ist unser Schluss, und er ruht vor allem auf dem einen Fall mit dem Solarstrom. Göpels Suche nach Bündnissen würde dazu passen: Sie bereitet etwas vor, bevor es knallt.
+
+→ Weiter im Panorama: **[[Panorama/Wie handelt eine Demokratie#Gründlich oder schnell?|Gründlich oder schnell?]]**, mit Philipp Blom und Annette Kehnel. Wer die Rechnung bezahlt, wenn eine Krise gut ausgeht, steht in der [[Zeitgeist/Annette Kehnel und Maja Goepel — Krise NEU DENKEN#Wer bezahlt, wenn eine Krise gut ausgeht?|Nachbesprechung mit Kehnel]].
+
+### Was hat sich in dreißig Jahren verändert?
+
+Zur grünen Modernisierung gibt es für Tooze „wirklich keine bessere Alternative“ [▶ 40:24](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=2424). Dann fragt er, was sich in fast dreißig Jahren verändert hat, kündigt „drei oder vier richtig große Dinge“ an, und das freie Video endet. Wir haben selbst nachgesehen. Ob unsere Punkte auf seiner Liste stehen, wissen wir nicht.
+
+Das Erste ist der Preis. Ein Solarmodul kostet heute rund 98 Prozent weniger als 1997, die Inflation herausgerechnet ([Our World in Data](https://ourworldindata.org/grapher/solar-pv-prices)). Wind und Sonne lieferten damals ein Tausendstel des Stroms der Welt, 2025 waren es 17 Prozent ([Our World in Data](https://ourworldindata.org/grapher/share-elec-by-source)).
+
+Das Zweite ist der Ort. Rund 85 Prozent der Fertigungskapazität in der Solarbranche stehen in China ([pv magazine zur IEA 2026](https://www.pv-magazine-australia.com/2026/03/27/chinas-clean-tech-manufacturing-dominance-a-supply-chain-risk-report/)). Dazu gibt es einen Ausschnitt vom selben Abend, den Surplus später frei veröffentlicht hat. Rot-Grün habe die Erneuerbaren mit der Einspeisevergütung in die Welt gehoben, sagt Tooze dort, und China habe uns nicht überholt, „das ist viel zu wenig, die dominieren diese Industrien“ ([Surplus auf X](https://x.com/surplusmagazin/status/2083833237940449515)). Dass Förderung in einem Land die Module überall billiger macht, stützt die Forschung ([Gerarden 2023](https://doi.org/10.1287/mnsc.2022.4662), Modellstudie).
+
+Das Dritte ist die Politik. Die USA sind seit Januar 2026 nicht mehr im Pariser Abkommen ([Harvard](https://eelp.law.harvard.edu/tracker/paris-climate-agreement/)). Die EU hat sich auf 90 Prozent weniger Treibhausgase bis 2040 verpflichtet, bis zu fünf Punkte davon darf sie über Gutschriften im Ausland erreichen ([Verordnung 2026/667](https://eur-lex.europa.eu/eli/reg/2026/667/oj/eng)).
+
+Und was blieb gleich? Kohle, Gas und Öl lieferten 1997 63 Prozent des Stroms, heute sind es 57. Der Ausstoß an fossilem CO₂ stieg seither um 60 Prozent ([Our World in Data](https://ourworldindata.org/grapher/annual-co2-emissions-per-country)). Das Neue kam lange hinzu, ohne das Alte zu verdrängen.
+
+2026 dürfte der Ausstoß leicht sinken, um 0,4 Prozent. Wahrscheinlich liegt das am Ölschock durch den Irankrieg, noch nicht an der Wende ([Le Quéré u. a. 2026](https://doi.org/10.1038/s41558-026-02821-8), empirische Studie). In China allerdings steigen die Emissionen seit März 2024 nicht mehr ([Carbon Brief](https://www.carbonbrief.org/analysis-chinas-quarterly-co2-falls-3-in-largest-drop-since-covid)). Tooze hält 2026 darum für einen möglichen Wendepunkt: „Zu spät und zu langsam. Aber endlich in die richtige Richtung“ ([Chartbook 484](https://adamtooze.substack.com/p/chartbook-484-turning-point-is-2026), unsere Übersetzung). Für 1,5 Grad dürfte es nicht mehr reichen: Das Budget ist beim heutigen Ausstoß in weniger als vier Jahren verbraucht ([Global Carbon Budget](https://globalcarbonbudget.org/fossil-co2-emissions-decrease-in-2026/)).
+
+→ Weiter im Panorama: **[[Panorama/Was ist Wohlstand#Geht Wohlstand ohne Wachstum?|Geht Wohlstand ohne Wachstum?]]**, mit Ulrike Herrmann, Veronika Grimm und Michael Liebreich.
+
+---
+
+## Was seither geschah
+
+*Stand: 23.12.2026.*
+
+**Europas Regeln.** Die Lieferkettenrichtlinie, um die es im Brief ging, war schon vor dem Abend stark verkleinert. Sie gilt nur noch für Unternehmen ab 5.000 Beschäftigten und 1,5 Milliarden Euro Umsatz, die Pflicht zum Klimaplan ist gestrichen ([Richtlinie (EU) 2026/470](https://eur-lex.europa.eu/eli/dir/2026/470/oj/eng)). Zwei Wochen nach dem Abend kam ein zweiter gemeinsamer Brief aus Washington und Doha, diesmal mit Nigeria und Algerien. Er verlangte, die Methanregeln für Gasimporte auszusetzen ([Reuters, Juni 2026](https://www.yahoo.com/news/politics/articles/us-qatar-urge-eu-change-170854570.html)). Im Dezember hat die EU sie verschoben, so eine Zusammenfassung der Verordnung (EU) 2026/2825, die wir nur aus zweiter Hand kennen ([ByteSeu](https://www.byteseu.com/2606078/)). Dass der Brief der Grund war, ist nicht belegt. Das Entwaldungsgesetz, das Göpel nannte, soll nach zwei Verschiebungen am 30. Dezember 2026 anlaufen ([BLE](https://www.ble.de/DE/Themen/Wald-Holz/Entwaldungsfreie-Produkte/Aktuelles/Aktuelles.html)).
+
+**Der Gerichtshof.** Aus Sanktionen gegen einzelne Richterinnen und Richter sind Sanktionen gegen das ganze Gericht geworden. Am 9. Oktober setzten die USA den Internationalen Strafgerichtshof als Institution auf die Liste ([Baker McKenzie](https://sanctionsnews.bakermckenzie.com/ofac-designates-the-international-criminal-court-and-issues-four-related-general-licenses/)). Seine Hausbank will nach einem Reuters-Bericht ab Februar aussteigen, er sucht eine Finanzierung in Euro ([Reuters, 22.12.2026](https://www.cp24.com/news/world/2026/12/22/states-must-act-right-now-to-protect-icc-from-us-sanctions-top-court-official-says-reuters-exclusive/)).
+
+**Die Börse.** Am 5. November brachen die KI-Kurse ein, der Nasdaq 100 verlor an einem Tag 6,3 Prozent ([Quartz](https://qz.com/how-the-ai-stock-selloff-unfolded)). Für den Kursrutsch des ganzen Monats nennt Reuters mehrere Gründe, darunter Zweifel am Ertrag der KI-Ausgaben und den Wahlsieg der Demokraten bei den Zwischenwahlen ([Reuters](http://www.kitco.com/news/off-the-wire/2026-11-30/ai-trades-wild-november-ride-batters-nasdaq)). Göpel hatte gefürchtet, dass man weitermacht, „bis es dann eben die Märkte dann knallen“. Ob das der Knall war oder nur ein Ruck, wissen wir nicht.
+
+**Die Rechenzentren.** Bei den Zwischenwahlen gab es 41 örtliche Abstimmungen über Rechenzentren. Kurz danach zeichnete sich ab, dass fast alle gegen sie ausgingen ([Al Jazeera](https://www.aljazeera.com/economy/2026/11/7/how-the-us-midterm-elections-reflected-resistance-to-data-centres)). Die Bewegung, von der Göpel sprach, ist also größer geworden.
+
+**Die fünfte Freiheit.** Am 2. Dezember legte die EU-Kommission einen Gesetzesvorschlag vor, der Lettas freien Verkehr des Wissens umsetzen soll ([EU-Kommission](https://european-research-area.ec.europa.eu/era-act)). Er zielt auf die Forschung, nicht auf die Kennzahlen der Unternehmen.
 
 ---
 
 ## Faktencheck
 
-> [!warning] Vereinfacht — Edgar Morins Tod und die staatliche Ehrung
-> Tooze sagt, Edgar Morin sei „vor zwei Wochen" gestorben und in Frankreich mit einem Staatsbegräbnis geehrt worden. Morin starb am **29. Mai 2026** im Alter von 104 Jahren — zum Zeitpunkt der Aufzeichnung also fast zwei Monate zuvor. Die Ehrung fand am **3. Juni 2026** statt: ein *hommage national*, den Macron persönlich abhielt („un destin exceptionnel dans le siècle"), mit „Aux morts", Schweigeminute und Marseillaise — eine staatliche Trauerfeier, nicht formal ein Staatsbegräbnis. Kein erkennbares Motiv, nur die Unschärfe des freien Vortrags; der Kern hält.
-> Quelle: [Hommage national à Edgar Morin — Élysée](https://www.elysee.fr/emmanuel-macron/2026/06/03/hommage-national-a-edgar-morin) · [France 24, 03.06.2026](https://www.france24.com/fr/france/20260603-hommage-national-%C3%A0-edgar-morin-un-destin-exceptionnel-du-si%C3%A8cle)
+*Der Abend war am 10. Juni 2026. Geprüft ist, was dort gesagt wurde. Manche Quelle, die es klärt, ist jünger. Was danach geschah, steht im Abschnitt darüber.*
 
-> [!success] Bestätigt — Morin als Urheber des Polykrise-Begriffs
-> „Polycrise" taucht 1993 bei **Edgar Morin und Anne Brigitte Kern** in *Terre-Patrie* (engl. *Homeland Earth*, 1999) auf — nicht als Summe einzelner Krisen, sondern als emergente Verflechtung mit sich verstärkenden Rückkopplungen. Vorbereitet hatte Morin das schon 1976 in *Pour une crisologie*.
-> Quelle: [Généalogie du concept de polycrise (SocArXiv)](https://osf.io/preprints/socarxiv/92kv6) · [Homeland Earth (polycrisis.org)](https://polycrisis.org/resource/homeland-earth-a-manifesto-for-the-new-millenium/)
+> [!warning] Nicht belegt — In Dänemark werde in ersten Regionen nicht mehr versichert
+> Göpels stärkstes Beispiel ([▶ 6:48](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=408)) hat sich nicht bestätigt. Dänische Fachquellen aus demselben Jahr verneinen es. Ein Rechtsgutachten vom März 2026 schreibt, eine eigentliche Unversicherbarkeit sei, soweit bekannt, noch nicht festgestellt, und der Verband der Versicherer sieht das Land „weit von diesem Szenario entfernt“ (beides unsere Übersetzung). Gewarnt wird dort trotzdem, und zwar vor zu viel Wasser: Starkregen, Sturmflut, steigendes Grundwasser. Einzelne Häuser haben ihren Schutz schon verloren, und eine große Hypothekenbank rechnet mit schlechterer Beleihbarkeit. Hitze und Wassermangel sind ein eigenes Thema. Was Göpel in Kopenhagen gehört hat, wissen wir nicht.
+> Quelle: [Gutachten zum geplanten Rückzug, 03/2026](https://fogp.dk/media/tt1j5if2/rapport-om-klimatilpasning-ved-planlagt-tilbagetraekning.pdf) · [Verband F&P, 02.02.2026](https://ugebrev.dk/finans/fp-efterlyser-klimasikring-udsatte-omraader-umulige-at-forsikre/) · [Realkredit Danmark, 23.02.2026](https://rd.dk/-/media/pdf/rd/rd-privat/analyser-og-nyheder/2026/20260223-faa-styr-paa-din-klimatilpasning-saa-ejendomsvaerdien-ikke-skyller-vaek.pdf) · [TV2, ein Einzelfall](https://www.tv2ostjylland.dk/skanderborg/huse-kan-blive-umulige-at-forsikre-e8be9)
 
-> [!success] Bestätigt — Juncker popularisierte den Begriff
-> Jean-Claude Juncker griff „Polykrise" als Kommissionspräsident auf und machte ihn 2016 in seiner Athener Rede vor dem griechischen Unternehmerverband politisch geläufig — mit genau der Klammer aus Euro-/Griechenlandkrise, Syrienkrieg, Fluchtbewegung und Brexit. Er selbst berief sich dabei auf Morin. Toozes Selbstauskunft, den Begriff übernommen und nicht erfunden zu haben, deckt sich mit seiner eigenen öffentlichen Darstellung.
-> Quelle: [Juncker-Rede (polycrisis.org)](https://polycrisis.org/resource/speech-by-president-jean-claude-juncker-at-the-annual-general-meeting-of-the-hellenic-federation-of-enterprises/) · [Adam Tooze zur Polykrise (WEF)](https://www.weforum.org/stories/2023/03/polycrisis-adam-tooze-historian-explains/)
+> [!warning] Vereinfacht — 72 Prozent der Unternehmen seien direkt betroffen
+> Die Zahl stammt von der Europäischen Zentralbank. Rund 72 Prozent der Unternehmen im Euroraum hängen stark von mindestens einer Leistung der Natur ab, die Lieferketten mitgerechnet. Direkt sind es 52 Prozent. Der Datensatz umfasst 4,2 Millionen Firmen, nicht 4.200. Es ist eine Modellrechnung nach Branchen, keine Umfrage, und abhängig heißt noch nicht geschädigt: Wie viel Verlust eine Firma verkraftet, wisse man noch nicht, schreiben die Autoren selbst.
+> Quelle: [Boldrini u. a. 2023, EZB](https://doi.org/10.2866/670314) (Modellrechnung) · [Ceglar u. a. 2025, *Communications Earth & Environment*](https://doi.org/10.1038/s43247-025-02543-3) (begutachtet, gleiches Team und gleiche Methode, also keine unabhängige Bestätigung)
 
-> [!success] Bestätigt — Zwei Väter der Geoökonomie: Arthur Dix und Wilhelm Röpke
-> **Arthur Dix** (1875–1935), nationalkonservativer Publizist, setzte den Begriff 1925 in *Geoökonomie. Einführung in die erdhafte Wirtschaftsbetrachtung* — mit imperialer Konsequenz (Rohstoff- und Absatzsicherung gegen die USA). **Wilhelm Röpke** (1899–1966) entwickelte die liberale, auf wechselseitige Abhängigkeit und Kooperation zielende Lesart. Göpels Zuschreibung stimmt in beide Richtungen. Der von ihr genannte Buchautor heißt allerdings nicht „Christoph Hein": Die begriffsgeschichtliche Herleitung stammt von **Christian Pfeiffer** im SWP-Band zur geoökonomischen Zeitenwende.
-> Quelle: [SWP — Mehr Macht, weniger Markt](https://www.swp-berlin.org/en/publication/mehr-macht-weniger-markt-denken-und-handeln-in-der-geooekonomischen-zeitenwende) · [Arthur Dix](https://de.wikipedia.org/wiki/Arthur_Dix)
+> [!warning] Vereinfacht — Umweltrisiken rückten „immer weiter nach oben“
+> Platz eins für die Geoökonomie auf Sicht von zwei Jahren stimmt ([▶ 1:31](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=91)). Die Umweltrisiken stehen auf Sicht von zehn Jahren weit oben, 2026 belegen sie dort die ersten drei Plätze. Auf kurze Sicht sind sie zuletzt aber gefallen, Extremwetter von Platz zwei auf vier. Das stützt Göpels Punkt eher, als dass es ihm schadet. Der Bericht misst, was Fachleute für riskant halten, nicht das Risiko selbst.
+> Quelle: [Weltwirtschaftsforum, Global Risks Report 2026](https://reports.weforum.org/docs/WEF_Global_Risks_Report_2026.pdf)
 
-> [!warning] Vereinfacht — EZB-Zahl zur Biodiversitätsabhängigkeit
-> Die 72 % stimmen exakt — aber die Grundgesamtheit ist eine andere: Die EZB untersuchte **4,2 Millionen** nichtfinanzielle Unternehmen im Euroraum, nicht 4.200. 72 % davon sind kritisch von mindestens einer Ökosystemleistung abhängig; 75 % aller Unternehmenskredite gehen an solche Firmen. Die Größenordnung im Vortrag ist damit eher unter- als übertrieben.
-> Quelle: [EZB, Economic Bulletin 6/2024](https://www.ecb.europa.eu/press/economic-bulletin/articles/2024/html/ecb.ebart202406_02~ae87ac450e.en.html) · [EZB Occasional Paper 380 „Nature at risk"](https://www.ecb.europa.eu/pub/pdf/scpops/ecb.op380.en.pdf)
+> [!success] Bestätigt — Dix, Röpke und die Geoökonomie
+> Beide gebrauchten das Wort unabhängig voneinander, Röpke schon 1922, Arthur Dix 1925 im Titel eines Buchs. Die Diagnose war ähnlich, die Folgerung entgegengesetzt. Auch die Quelle stimmt: Christoph Hein erzählt die Geschichte in seinem Gespräch mit Göpel, sein Buch heißt *Unsere Wirtschaft neu denken* (Brandstätter 2025).
+> Quelle: [Pech 2026, *Economic Diplomacy*](https://doi.org/10.2478/ecdip-2026-0005) (Begriffsgeschichte) · [Pro Zukunft zu Heins Buch](https://www.prozukunft.org/buecher/unsere-wirtschaft-neu-denken)
 
-> [!warning] Nicht verifizierbar — Dänemark: unversicherbare Regionen wegen Wasserknappheit
-> Dass in ersten dänischen Regionen Immobilien und Infrastruktur nicht mehr versichert würden, weil Hitze die Wasserversorgung gefährdet, ließ sich nicht belegen. Der allgemeine Befund — wachsende unversicherbare Zonen in Europa, Warnungen der Rückversicherer zur Versicherbarkeit von Vermögenswerten — ist gut dokumentiert, der konkrete dänische Fall mit *Wasserversorgung* als Auslöser nicht. Keine unabhängige Quelle gefunden.
-> Quelle: [How fires and floods are creating uninsurable areas across Europe (The Conversation)](https://theconversation.com/climate-change-how-fires-and-floods-are-creating-uninsurable-areas-across-europe-283181) — belegt nur den allgemeinen Trend
+> [!success] Bestätigt, mit Einschränkung — Der gemeinsame Brief aus den USA und Katar
+> Am 22. Oktober 2025 schrieben die Energieminister beider Länder an die Staats- und Regierungschefs der EU ([▶ 5:17](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=317)). Der Brief gilt allerdings der Lieferkettenrichtlinie, nicht dem Entwaldungsgesetz oder den Digitalregeln, und er droht nicht offen, er warnt vor Risiken für die Versorgung. Gedroht hatte Katars Minister Saad al-Kaabi ein Jahr zuvor allein: Müsse er fünf Prozent seines Umsatzes als Strafe fürchten, gehe er nicht nach Europa, „I'm not bluffing“. Das Wort Erpressung ist Göpels Wertung. Den Bericht des *Handelsblatts*, auf den sie sich beruft, haben wir nicht gefunden.
+> Quelle: [US-Energieministerium, mit Wortlaut](https://www.energy.gov/articles/us-energy-secretary-and-qatari-energy-minister-send-letter-eu-regarding-proposed-corporate) · [Reuters, 22.12.2024](https://www.dailysabah.com/business/energy/qatar-pledges-to-stop-eu-gas-sales-if-fined-under-diligence-law)
 
-> [!warning] Vereinfacht — Palantirs Bewertung gegenüber Nvidia
-> „Knapp 400" trifft die Größenordnung: Palantirs nachlaufendes KGV wird je nach Stichtag mit rund 280 bis 428 angegeben. Der Vergleichsfaktor stimmt aber nicht — Nvidia liegt bei etwa 46, das ist ein Verhältnis von grob 6- bis 9-fach, nicht 10- bis 20-fach. Die Pointe (absurde Bewertungsprämie) trägt, die Verstärkung war überflüssig.
-> Quelle: [Palantir Fundamentalanalyse (finanzen.net)](https://www.finanzen.net/fundamentalanalyse/palantir) · [Nvidia vs. Palantir 2026 (Motley Fool)](https://www.fool.com/investing/2026/07/06/nvidia-vs-palantir-which-ai-stock-better-buy/)
+> [!warning] Wortlaut nicht belegt — „We cannot win a race to the bottom“
+> Gefunden haben wir von Teresa Ribera einen sehr ähnlichen Satz aus der *Financial Times*, „we cannot bet on a race to the bottom“, darauf können wir nicht setzen. Der Sinn stimmt. Ihr Amt heißt Exekutiv-Vizepräsidentin für einen sauberen, gerechten und wettbewerbsfähigen Wandel.
+> Quelle: [Asia Business Daily nach der FT, 26.12.2025](https://cm.asiae.co.kr/en/article/2025122621263886633) · [EU-Kommission](https://commission.europa.eu/about/organisation/college-commissioners/teresa-ribera_en)
 
-> [!warning] Vereinfacht — Trump-Sanktionen gegen HateAid und Richterinnen
-> Das US-Außenministerium verhängte am 23.12.2025 **lebenslange Einreiseverbote** gegen die HateAid-Geschäftsführerinnen Anna-Lena von Hodenberg und Josephine Ballon (ebenso gegen Thierry Breton, Imran Ahmed, Clare Melford) — Begründung: der DSA sei „Zensur". Der Zugriff über **Zahlungsdienstleister** gehört bislang zur angedrohten, nicht zur vollzogenen Eskalationsstufe; HateAid selbst führt Kartensperren als *mögliche* Verschärfung auf und verweist auf die Praxis bei sanktionierten Richtern internationaler Gerichte, wo Finanzsanktionen tatsächlich griffen. Die Stoßrichtung stimmt, die Vermischung beider Fälle verkürzt.
-> Quelle: [HateAid — US-Sanktionen](https://hateaid.org/us-sanktionen/) · [WirtschaftsWoche](https://www.wiwo.de/politik/ausland/donald-trump-gegen-hateaid-warum-die-us-regierung-deutsche-sanktioniert/100186500.html)
+> [!warning] Vereinfacht — 28 Prozent Marge und 700 Millionen aus dem Tankrabatt
+> Die 28 Prozent passen zu Rheinmetall, das Göpel nicht nennt: 28,4 Prozent im Jahr 2024, aber für die ganze Sparte Waffe und Munition ([▶ 8:19](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=499)). Die 700 Millionen messen etwas anderes, als sie sagt ([▶ 9:05](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=545)). Greenpeace hat Übergewinne gegenüber der Zeit vor dem Irankrieg berechnet und den Rabatt ausdrücklich herausgerechnet. Weitergegeben wurde der Rabatt laut Bundeskartellamt „nicht vollständig, aber überwiegend“, bei Diesel zu 82,6 Prozent, bei Super E5 zu 77,8.
+> Quelle: [Rheinmetall, Bilanz 2024](https://www.rheinmetall.com/Rheinmetall%20Group/Presse/News/Documents/2025/03/2025-03-12-rheinmetall-bilanzvorlage-geschaeftsjahr-2024.pdf) · [Greenpeace-Report](https://www.greenpeace.de/publikationen/Greenpeace_Report_Uebergewinne_Juni_2026.pdf) · [Bundeskartellamt, 10.07.2026](https://www.bundeskartellamt.de/SharedDocs/Meldung/DE/Pressemitteilungen/2026/07_10_2026_Quartalsbericht_MTSK.html)
 
-> [!success] Bestätigt — Herman Daly und „uneconomic growth"
-> Der Begriff wird durchgängig dem Ökologieökonomen Herman Daly zugeschrieben: Wachstum, dessen Grenzkosten (Umweltschäden, Ressourcenzehrung) den Grenznutzen zusätzlicher Produktion übersteigen.
-> Quelle: [Herman Daly, „Uneconomic Growth: In Theory, in Fact, in History"](https://digitalcommons.csbsju.edu/clemens_lectures/10/) · [The Conversation zu Daly](https://theconversation.com/the-inconvenient-truth-of-herman-daly-there-is-no-economy-without-environment-193848)
+> [!warning] Vereinfacht — Der Zuwachs beim obersten Prozent
+> Göpel spricht von einem rasanten Anstieg in den letzten fünf Jahren ([▶ 9:50](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=590)). In Euro spricht viel dafür: Das Vermögen des obersten Zehntels in Deutschland wuchs seit Ende 2019 um 48 Prozent, ohne Abzug der Inflation. Der Anteil am Ganzen blieb aber fast gleich, bei knapp 60 Prozent, weil auch die anderen zulegten. Das oberste Prozent weist diese Statistik nicht aus, Schätzungen sehen auch dort kaum Bewegung. Rasant ist es bei den Milliardären.
+> Quelle: [EZB, Vermögensverteilung](https://data.ecb.europa.eu/data/datasets/DWA) (Statistik in Entwicklung, Veränderung selbst gerechnet) · [Our World in Data, oberstes Prozent](https://ourworldindata.org/grapher/wealth-share-richest-1-percent) · [World Inequality Report 2026](https://wir2026.wid.world/insight/executive-summary/)
 
-> [!success] Bestätigt — Lettas „fünfte Freiheit"
-> Enrico Letta forderte in seinem Binnenmarktbericht *Much More Than a Market* (April 2024) als Top-Priorität eine fünfte Grundfreiheit für Forschung, Innovation, Wissen und Daten — neben Waren, Personen, Dienstleistungen, Kapital.
-> Quelle: [Bruegel — A fifth freedom in the EU single market?](https://www.bruegel.org/analysis/research-innovation-and-data-fifth-freedom-eu-single-market) · [Letta-Report (ERA Portal)](https://era.gv.at/fp10/next-framework-programme/much-more-than-a-market/)
+> [!success] Bestätigt, im Kern — Die Macht des Indexanbieters
+> MSCI legt fest, welches Land als Schwellenland gilt, und der Zugang für ausländische Anleger ist eines der Kriterien ([▶ 10:36](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=636)). Geld verwaltet die Firma nicht, sie baut die Indizes, an denen andere rund 23 Billionen Dollar ausrichten. In der Forschung heißen solche Anbieter Torwächter mit faktischer Regulierungsmacht.
+> Quelle: [MSCI, Marktklassifikation](https://www.msci.com/indexes/index-resources/market-classification) · [Petry, Fichtner & Heemskerk 2021, *Review of International Political Economy*](https://doi.org/10.1080/09692290.2019.1699147) (konzeptioneller Aufsatz, nur die Zusammenfassung gelesen)
 
-> [!warning] Vereinfacht — das Ribera-Zitat
-> Die Position ist korrekt wiedergegeben: Teresa Ribera argumentiert öffentlich, Europa verliere ein Rennen nach unten und gewinne nichts, wenn es Standards eintauscht. Der exakte Wortlaut „We cannot win a race to the bottom" ließ sich als Zitat nicht belegen — in dieser Note deshalb sinngemäß statt in Anführungszeichen.
-> Quelle: [Ribera: No race to the bottom](https://www.youtube.com/watch?v=MDgyzQynAx0)
+> [!success] Bestätigt — Herman Daly und das unökonomische Wachstum
+> Der Begriff geht auf den Ökonomen Herman Daly zurück. Ob und wann ein Land die Schwelle überschreitet, ist umstritten. Eine Untersuchung von 17 Ländern sieht ein breiteres Wohlfahrtsmaß 1978 auf seinem Höhepunkt. Der Ökonom Eric Neumayer hält solche Schwellen für eine mögliche Folge der Rechenannahmen.
+> Quelle: [Daly 2005, *Scientific American*](https://doi.org/10.1038/scientificamerican0905-100) · [Kubiszewski u. a. 2013](https://doi.org/10.1016/j.ecolecon.2013.04.019) · [Neumayer 2000](https://doi.org/10.1016/S0921-8009(00)00192-0)
 
-> [!success] Bestätigt — 28 % Marge auf Munition und 700 Mio. € Tankrabatt-Übergewinne
-> Rheinmetalls Sparte *Weapon and Ammunition* erzielte 2024 bei 58,5 % Umsatzwachstum auf 2,78 Mrd. € eine operative Marge von **28,4 %** — gegenüber 15,2 % im Konzern und 9,3 % im Schnitt der 100 größten deutschen AGs. Und Greenpeace beziffert die Übergewinne der Mineralölkonzerne im ersten Monat des Tankrabatts auf rund **702 Mio. €** (Berechnung Steffen Bukold). Die Formulierung „in die Dividende" ist die Deutung, die Zahl selbst hält.
-> Quelle: [Surplus — Wie Rheinmetall sich bereichert](https://www.surplusmagazin.de/rustungsmarkt-rheinmetall-aufrustung-staat/) · [Greenpeace-Analyse](https://presseportal.greenpeace.de/266638-greenpeace-analyse-olkonzerne-machen-im-ersten-monat-des-tankrabatts-700-millionen-euro-ubergewinne/)
+> [!warning] Halb richtig — Gesperrte Karten für Richterinnen und HateAid
+> Für den Internationalen Strafgerichtshof stimmt es ([▶ 16:39](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=999)). Die Richterin Beti Hohler erzählt, alle ihre Kreditkarten seien sofort nach der Sanktion gesperrt worden, ähnlich ging es ihrem Kollegen Nicolas Guillou. Bei HateAid haben die USA den beiden Geschäftsführerinnen die Einreise verboten. Finanzsanktionen fürchteten sie, verhängt waren sie nicht. Im Juli hat ein US-Gericht die zugrunde liegende Visa-Regel vorläufig ausgesetzt; das Einreiseverbot sei dadurch nicht aufgehoben, schreibt HateAid.
+> Quelle: [JusticeInfo, 23.03.2026](https://www.justiceinfo.net/en/156847-living-with-us-sanctions-means-living-in-constant-uncertainty.html) · [heise, 21.11.2025](https://www.heise.de/en/news/How-a-French-judge-was-digitally-cut-off-by-the-USA-11087561.html) · [netzpolitik.org, 21.05.2026](https://netzpolitik.org/2026/hateaid-nach-us-einreiseverbot-wir-sollten-nicht-fuerchten-muessen-vor-den-bus-geschubst-zu-werden/) · [HateAid](https://hateaid.org/us-sanktionen/)
 
-> [!success] Bestätigt — parteiübergreifender Widerstand gegen Datencenter, AOC mit dem Glas
-> Der Widerstand ist tatsächlich bipartisan: Eine Gallup-Erhebung zeigt 71 % Ablehnung eines Datencenters in der eigenen Umgebung (75 % Demokraten, 63 % Republikaner); unter den Amtsträgern, die sich öffentlich gegen Projekte stellten, waren 55 % Republikaner. Allein im ersten Quartal 2026 wurden rund 75 Projekte im Wert von ~130 Mrd. $ blockiert oder verzögert. Und Alexandria Ocasio-Cortez hielt am 20. Mai in einer Anhörung des House-Energy-and-Commerce-Unterausschusses zwei Gläser trübbraunen Wassers aus einer Gemeinde bei Metas Datencenter in Morgan County, Georgia, hoch: „Neither one of these things are drinkable."
-> Quelle: [Grist — America's data center backlash is bipartisan](https://grist.org/politics/data-center-ai-bipartisan-backlash/) · [CBS Atlanta zur AOC-Anhörung](https://www.cbsnews.com/atlanta/news/aoc-presses-epa-over-morgan-county-drinking-water-concerns-tied-to-georgia-data-center-development/)
+> [!warning] Vereinfacht — „Ponzi-Schemes“ und Börsengänge von 1,7 Billionen
+> 1,7 Billionen Dollar war die Bewertung beim Börsengang von SpaceX, eingenommen hat die Firma rund 75 Milliarden ([▶ 18:11](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1091)). Göpel nennt keinen Namen, es passt nur dieser Fall. Dass KI-Firmen sich gegenseitig finanzieren und beliefern, bestätigt die Bank für Internationalen Zahlungsausgleich: Von den Investitionen untereinander hing fast die Hälfte des Volumens (46,4 Prozent) an einer Lieferbeziehung. Sie sieht darin ein Risiko, und auch sachliche Gründe. Einen Betrug, wie ihn das Wort Schneeballsystem nahelegt, belegt das nicht.
+> Quelle: [Morningstar zu SpaceX](https://www.morningstar.com/markets/3-factors-that-will-make-or-break-2027-ipo-market) · [BIS Bulletin 137](https://ideas.repec.org/p/bis/bisblt/137.html) (nur die Zusammenfassung gelesen) · [IWF, 12.10.2026](https://www.imf.org/en/blogs/articles/2026/10/12/global-financial-markets-face-rising-risks-from-ai-bond-yields-and-cyberattacks)
 
-> [!success] Bestätigt — Katar und die USA drohen wegen des Lieferkettengesetzes
-> Katars Energieminister Saad al-Kaabi schickte einen Brief an die belgische Regierung und erklärte öffentlich, Katar werde kein LNG mehr nach Europa liefern, sollte die EU die Lieferkettenrichtlinie CSDDD (Strafen bis 5 % des Weltumsatzes) nicht entschärfen. Katar deckte 2024 mit rund 16 Mio. Tonnen etwa 14 % der EU-LNG-Importe. Auch die US-Seite warnte die EU vor Folgen für die LNG-Versorgung — allerdings in separaten Vorstößen, nicht als gemeinsamer Brief.
-> Quelle: [Forbes — Qatar Threatens Natural Gas Embargo Against The EU](https://www.forbes.com/sites/arielcohen/2025/08/06/europe-isolated-qatar-threatens-natural-gas-embargo-against-the-eu/) · [S&P Global](https://www.spglobal.com/energy/en/news-research/latest-news/natural-gas/072925-qatar-threatens-to-cut-off-eu-lng-supply-amid-sustainability-policy-concerns-spokespersons)
+> [!success] Bestätigt — Eine Bewegung über die Lager hinweg
+> Im März 2026 lehnten 71 Prozent der Befragten in den USA ein KI-Rechenzentrum in ihrer Gegend ab, mit Mehrheiten in allen politischen Lagern ([▶ 18:11](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1091)).
+> Quelle: [Gallup](https://news.gallup.com/poll/709772/americans-oppose-data-centers-area.aspx)
+
+> [!warning] Nicht belegt — Musk habe die Daten „auf seinen Privatrechnern“
+> Belegt ist, dass Mitarbeiter von DOGE in der Sozialversicherung einen nicht genehmigten fremden Server nutzten ([▶ 20:29](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1229)). Das Justizministerium hat es eingeräumt, und die Behörde weiß nicht, was dort lag. Ein Hinweisgeber spricht von einer Kopie in der Cloud, eine anonyme Beschwerde von einem USB-Stick eines früheren Mitarbeiters. Für Musks eigene Rechner haben wir keinen Beleg gefunden. Der US-Rechnungshof konnte das Ausmaß der Zugriffe nicht klären, weil Behörden Unterlagen verweigerten.
+> Quelle: [NPR, 23.01.2026](https://www.npr.org/2026/01/23/nx-s1-5684185/doge-data-social-security-privacy) · [NPR, 11.03.2026](https://www.npr.org/2026/03/11/nx-s1-5745153/doge-social-security-data-whistleblower-investigation) · [Government Executive, 29.09.2026](https://www.govexec.com/technology/2026/09/agencies-withheld-records-needed-verify-doge-data-safeguards-gao-says/416314/)
+
+> [!warning] Vereinfacht — Zerstörte Umweltdaten
+> Die US-Regierung hat in großem Umfang Zugänge, Karten und Reihen gekappt, etwa die Karte der Umweltbelastung nach Wohngegend ([▶ 21:15](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1275)). Dass große Mengen an Rohdaten unwiederbringlich vernichtet wurden, haben wir nicht belegt gefunden. Die Liste der teuren Katastrophen wird nicht fortgeführt, ist aber archiviert, und Freiwillige haben manches nachgebaut.
+> Quelle: [Public Environmental Data Partners](https://screening-tools.com/) · [NOAA](https://www.nesdis.noaa.gov/about/documents-reports/notice-of-changes/2025-notice-of-changes/billion-dollar-weather-and-climate-disasters) · [NPR, 08.08.2025](https://www.npr.org/2025/08/08/nx-s1-5495338/climate-change-environment-websites-trump)
+
+> [!success] Bestätigt — Lettas fünfte Freiheit
+> Enrico Letta hat sie in seinem Bericht von 2024 vorgeschlagen, für Forschung, Innovation, Daten, Wissen und Bildung ([▶ 22:00](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1320)). Dass sie auch die Kennzahlen aus den Berichten der Unternehmen schützen könnte, ist Göpels Anwendung.
+> Quelle: [Letta 2024](https://european-research-area.ec.europa.eu/sites/default/files/documents/2024-05/LETTA%20Report%20-%20Much%20more%20than%20a%20market_April%202024.pdf)
+
+> [!warning] Umstritten — Das Glas mit dem braunen Wasser
+> Alexandria Ocasio-Cortez zeigte am 20. Mai 2026 in einer Anhörung zwei Gläser, nicht eines, aus Morgan County in Georgia. Es geht um einen Ort, um private Brunnen und um den Bau des Rechenzentrums, nicht um den Betrieb. Der Konzern Meta bestreitet den Zusammenhang und beruft sich auf eine Grundwasserstudie, die er selbst in Auftrag gegeben hat. Vier Familien haben geklagt. Eine unabhängige Untersuchung haben wir nicht gefunden.
+> Quelle: [CBS Atlanta](https://www.cbsnews.com/atlanta/news/aoc-presses-epa-over-morgan-county-drinking-water-concerns-tied-to-georgia-data-center-development/) · [WSB-TV, 21.10.2026](https://www.yahoo.com/news/us/articles/4-georgia-families-sue-meta-182843611.html)
+
+> [!warning] Nicht belegt — Netzwerke im Gehirn „schrumpfen“ durch ChatGPT
+> Keine Studie, die wir gefunden haben, zeigt das, weder bei Kindern noch bei Erwachsenen ([▶ 22:46](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1366)). Eine viel zitierte Untersuchung am MIT maß bei 54 Erwachsenen eine schwächere Kopplung, während sie mit ChatGPT schrieben; einen Schwund misst das nicht. Besser belegt ist, was Göpel mit der Antwortmaschine meint. In einem Feldversuch mit fast tausend Schülern übten die mit ChatGPT besser und schnitten danach ohne KI um 17 Prozent schlechter ab. Gab die KI Hinweise statt Lösungen, verschwand der Nachteil weitgehend.
+> Quelle: [Kosmyna u. a. 2025](https://doi.org/10.48550/arXiv.2506.08872) (Preprint) · [Bastani u. a. 2025, *PNAS*](https://doi.org/10.1073/pnas.2422633122) (Feldexperiment)
+
+> [!success] Bestätigt — Regrettables, mit einer Zahl daneben
+> Der Begriff kommt aus der Wohlfahrtsmessung der Ökonomen William Nordhaus und James Tobin. Rüstung war ihr Hauptbeispiel: Kein vernünftiges Land kaufe Verteidigung um ihrer selbst willen. Die 40 Milliarden ([▶ 24:23](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1463)) sind allerdings die geschätzten Schäden der Juliflut 2021 in ganz Deutschland, nicht die Kosten des Aufräumens im Ahrtal.
+> Quelle: [Nordhaus & Tobin 1972](https://doi.org/10.4324/9781315197715-3) (gelesen im [Arbeitspapier von 1971](https://cowles.yale.edu/sites/default/files/2022-08/d0319.pdf)) · [Prognos 2022](https://www.prognos.com/sites/default/files/2022-07/Prognos_KlimawandelfolgenDeutschland_Detailuntersuchung%20Flut_AP2_3b_.pdf)
+
+> [!warning] Vereinfacht — Rüstung in den Taxonomien
+> Die Taxonomie der EU enthält weiterhin keine Rüstung ([▶ 24:16](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1456)). Gelockert wurde ringsum: Die Kommission hat klargestellt, dass nachhaltige Fonds Rüstung nicht grundsätzlich ausschließen müssen. Die Richtung, die Göpel beschreibt, stimmt also.
+> Quelle: [Bekanntmachung der Kommission, Ratsdokument](https://data.consilium.europa.eu/doc/document/ST-12811-2025-INIT/de/pdf)
+
+> [!warning] Veraltet — Palantir bei 400
+> Das rund 400-Fache des Jahresgewinns kostete die Aktie um den Jahreswechsel ([▶ 26:33](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1593)). Im Sommer 2026 war es rund das 130- bis 150-Fache, gut viermal so viel wie bei Nvidia, nicht zehn- bis zwanzigmal. Hoch ist das immer noch. Gut 40 Prozent des Umsatzes kommen von der US-Regierung. Für eine Zusage, die Firma im Notfall zu retten, gibt es keinen Beleg, das ist Göpels Deutung.
+> Quelle: [24/7 Wall St., 20.07.2026](https://247wallst.com/investing/2026/07/20/predicition-palantir-defies-doubters-heres-our-new-price-target/) · [Yahoo Finance](https://au.finance.yahoo.com/quote/PLTR/key-statistics/) · [Palantir, erstes Quartal 2026](https://www.sec.gov/Archives/edgar/data/0001321655/000132165526000026/a2026q1ex991pressrelease.htm) (Anteil selbst gerechnet)
+
+> [!success] Bestätigt, im Kern — Konjunkturmodelle sehen die Natur kaum
+> Die EZB schrieb 2021, Extremwetter lasse sich in ihren Prognosen nicht vorhersehen und werde fallweise behandelt ([▶ 30:22](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=1822)). Seither kommen Ausnahmen dazu, etwa der CO₂-Preis. Artenverlust kam in keiner der Beschreibungen vor, die wir gelesen haben.
+> Quelle: [EZB Occasional Paper 271](https://www.ecb.europa.eu/pub/pdf/scpops/ecb.op271~36775d43c8.en.pdf) · [EZB 2023](https://www.ecb.europa.eu/press/economic-bulletin/focus/2023/html/ecb.ebbox202301_05~d8e33ee7ac.en.html)
+
+> [!success] Bestätigt — Woher die Polykrise kommt
+> Das Wort steht 1993 bei Edgar Morin und Anne Brigitte Kern, Jean-Claude Juncker gebrauchte es als Kommissionspräsident, Tooze machte es 2022 in der *Financial Times* bekannt. Dass Juncker sich selbst auf Morin berief, haben wir nicht belegt gefunden. Morin starb am 29. Mai 2026 mit 104 Jahren, zwölf Tage vor diesem Abend. Das „Staatsbegräbnis“, von dem Tooze spricht, war ein *hommage national*, eine staatliche Ehrung am 3. Juni im Pariser Hôtel des Invalides. In der Forschung wird der Begriff inzwischen genauer gefasst, als Verkettung von Krisen über gemeinsame Belastungen und Rückkopplungen. Kritiker sagen, er ersetze Erklärungen durch eine Fülle von Daten; ganz fern liegt das Toozes Wort von der Leere nicht.
+> Quelle: [polycrisis.org zu *Terre-Patrie*](https://polycrisis.org/resource/homeland-earth-a-manifesto-for-the-new-millenium/) · [Juncker, 21.06.2016](https://ec.europa.eu/commission/presscorner/detail/en/SPEECH_16_2293) · [France 24, 03.06.2026](https://www.france24.com/fr/france/20260603-hommage-national-%C3%A0-edgar-morin-un-destin-exceptionnel-du-si%C3%A8cle) · [Lawrence u. a. 2024, *Global Sustainability*](https://doi.org/10.1017/sus.2024.1) (theoretischer Rahmen) · [Cant 2025, *Capital & Class*](https://doi.org/10.1177/03098168251342949) (marxistische Kritik; beide nur in der Zusammenfassung gelesen)
+
+> [!success] Bestätigt — Die Geschichte der grünen Modernisierung
+> Als Programm in Europa setzt Tooze sie in den frühen 2000ern an ([▶ 38:06](https://www.youtube.com/watch?v=YZvZ8LCGy-Q&t=2286)), als Gedanken sieht er sie seit den achtziger Jahren durch die westliche Technokratie ziehen. Das passt zur Forschung, nach der die Theorie der ökologischen Modernisierung in den frühen achtziger Jahren entstand. Und Korea verkündete sein grünes Wachstum tatsächlich 2008.
+> Quelle: [Mol & Spaargaren 2000](https://doi.org/10.1080/09644010008414511) (Überblick, nur die Zusammenfassung gelesen) · [Koreas dritter Bericht an die UN](https://unfccc.int/resource/docs/natc/kornc3.pdf)
 
 ---
 
 ## Weiterführende Quellen
 
-*Aus der Video-Beschreibung:*
+*Zum Abend:*
 
-- [New Economy Talk: Polykrise — Adam Tooze & Maja Göpel](https://www.surplusmagazin.de/new-economy-talk-polykrise-adamtooze-majagopel/) — der vollständige Talk inklusive Toozes Impuls und der anschließenden Diskussion (nur für Abonnenten)
-- [Surplus Magazin — Probeabo](https://www.surplusmagazin.de/probeabo-ki/?ref=surplus_podcast_new_economy_talks) — Wirtschaftsmagazin, das ökonomische Debatten aus der Perspektive der Mehrheit führt
+- [New Economy Talk: Polykrise](https://www.surplusmagazin.de/new-economy-talk-polykrise-adamtooze-majagopel/): der ganze Abend mit Toozes vollem Vortrag und der Diskussion, nur für Abonnenten von Surplus
 
-*Im Vortrag erwähnt:*
+*Von den beiden genannt:*
 
-- **World Economic Forum — Global Risks Report** — die von Göpel zitierte umfragebasierte Rangliste globaler Risiken, in der ökologische Themen über acht bis zehn Jahre nach oben rückten
-- **WBGU-Hauptgutachten „Unsere gemeinsame digitale Zukunft" (2019)** — der Report zur Digitalisierung, den Göpel als WBGU-Generalsekretärin verantwortete; Grundlage ihrer utopisch/dystopisch-Unterscheidung
-- **Enrico Letta — Binnenmarkt-Bericht (2024)** — Vorschlag einer „fünften Freiheit" für Wissen, Forschung und Daten
-- **Club of Rome — Die Grenzen des Wachstums (1972)** — von Tooze als einer der drei Auslöser der ersten, in den Siebzigern entdeckten Polykrise genannt
-- **Edgar Morin** — französischer Soziologe und Philosoph, auf den Tooze den Begriff der Polykrise zurückführt
-- **Herman Daly** — Ökologischer Ökonom, von Göpel für den Begriff des „unökonomischen Wachstums" genannt
-- **W. Brian Arthur** — evolutionärer Technologieforscher, Bezugspunkt für Göpels „Tech for Earth"
-- **Capitals Coalition** — Initiative zur Bilanzierung von Natur-, Sozial- und Humankapital
+- [WBGU, *Unsere gemeinsame digitale Zukunft* (2019)](https://www.wbgu.de/fileadmin/user_upload/wbgu/publikationen/hauptgutachten/hg2019/pdf/wbgu_hg2019.pdf): das Gutachten, von dem Göpel erzählt, die beiden Visionen stehen ab Seite 290
+- [Enrico Letta, *Much More Than a Market* (2024)](https://european-research-area.ec.europa.eu/sites/default/files/documents/2024-05/LETTA%20Report%20-%20Much%20more%20than%20a%20market_April%202024.pdf): der Bericht zum Binnenmarkt mit der fünften Freiheit
+- Christoph Hein, *Unsere Wirtschaft neu denken* (Brandstätter 2025)
 
-*Von Sherlock recherchiert:*
+*Zum Weiterlesen:*
 
-- [Élysée — Hommage national à Edgar Morin (03.06.2026)](https://www.elysee.fr/emmanuel-macron/2026/06/03/hommage-national-a-edgar-morin) — Primärquelle zur staatlichen Ehrung, Macrons Rede
-- [De la crisologie à polycrisis — Généalogie du concept de polycrise](https://osf.io/preprints/socarxiv/92kv6) — Begriffsgeschichte von Morin 1976 über *Terre-Patrie* 1993 bis Juncker und Tooze (Preprint, noch nicht begutachtet)
-- [EZB Occasional Paper 380 — Nature at risk](https://www.ecb.europa.eu/pub/pdf/scpops/ecb.op380.en.pdf) — die Primärstudie hinter den 72 %
-- [European banks face significant vulnerability to ecosystem degradation](https://www.nature.com/articles/s43247-025-02543-3) — peer-reviewte Bestätigung der EZB-Linie (*Communications Earth & Environment*, 2025)
-- [SWP — Mehr Macht, weniger Markt](https://www.swp-berlin.org/en/publication/mehr-macht-weniger-markt-denken-und-handeln-in-der-geooekonomischen-zeitenwende) — Dix gegen Röpke, die zwei Ahnenlinien der Geoökonomie
-- [Greenpeace-Report: Übergewinne im deutschen Tankstellenmarkt](https://www.greenpeace.de/publikationen/Greenpeace_Report_Uebergewinne_Juni_2026.pdf) — die vollständige Bukold-Berechnung
-- [Data Center Watch — blockierte Projekte](https://www.datacenterwatch.org/report) — Zahlenbasis zum US-Widerstand
-- [HateAid — US-Sanktionen](https://hateaid.org/us-sanktionen/) — Selbstdarstellung der Betroffenen, inklusive angedrohter Eskalationsstufen
+- [Généalogie du concept de polycrise](https://osf.io/preprints/socarxiv/92kv6): die Geschichte des Begriffs von Morin bis Tooze (Preprint)
+- [SWP, *Mehr Macht, weniger Markt*](https://www.swp-berlin.org/en/publication/mehr-macht-weniger-markt-denken-und-handeln-in-der-geooekonomischen-zeitenwende): Dix und Röpke als zwei Herkunftslinien der Geoökonomie
+- [Tooze im Gespräch mit Natasha Lennard](https://publicseminar.org/2026/05/interview-tooze-climate-politics/) (Public Seminar, Mai 2026, englisch): was sich seit den frühen Neunzigern in der Klimapolitik umgekehrt hat
 
 ---
 
 ## Verbindungen
 
-### → [[Sigl-Gloeckner und Kaczmarczyk — Geld ist genug da]]
+### → [[Adam Tooze — Krise und demokratische Gelegenheit#Therapie oder Politik — der Streit mit Göpel|Adam Tooze — Krise und demokratische Gelegenheit]]
 
-Die Regrettables unter Beschuss aus dem eigenen Lager: In Lüneburg fragt Göpel nach Übergewinnen auf Munition, Kaczmarczyk bestreitet mit Tom Krebs das „olivgrüne Wirtschaftswunder“, und Sigl-Glöckner zeigt, dass eine bedauerliche Ausgabe ohne Verhandlungsmacht zur doppelt bedauerlichen wird.
+Zwei Jahre vorher stritten die beiden schon einmal, auf der Utopie-Konferenz in Lüneburg. Göpel suchte mit Grundgesetz und Nachhaltigkeitszielen ein Ziel jenseits der Lager. Tooze hielt es für eine „Irreführung“, dass die Klimafrage einen unpolitischen Raum eröffne, er setzt auf Mehrheiten. Polykrise hieß für ihn schon damals „eine Aufforderung, präzise zu sein“.
 
-### → [[Edgar Morin — Das komplexe Denken]]
+### → [[Christoph Hein — Geooekonomie NEU DENKEN#Dix und Röpke — Ein Begriff, zwei Weltbilder|Christoph Hein — Geoökonomie NEU DENKEN]]
 
-Der Ursprung des Begriffs, an dem dieser Abend hängt. Tooze beklagt, Polykrise sei „eine Problembezeichnung und nicht unmittelbar der Begriff, mit dem man dieses Problem entziffert" — bei Morin ist genau diese Entzifferung mitgeliefert: Polykrise folgt aus der *pensée complexe*, dem Denken, das Widerspruch aushält, statt ihn wegzuschneiden. Wer Toozes Einwand ernst nimmt, dass wir seit dreißig Jahren dieselbe Antwort wiederholen, findet bei Morin die erkenntnistheoretische Begründung dafür: Eine einzelne Lösungsformel für ein verwobenes Problem muss strukturell scheitern.
+Die Geschichte von Dix und Röpke hat Göpel von Christoph Hein, sie sagt es selbst. In seiner Folge ihres Podcasts erzählt er sie ausführlicher.
 
-### → [[Maja Goepel und Achim Truger — Wachstum NEU DENKEN]]
+### → [[Edgar Morin — Das komplexe Denken#Das komplexe Denken — in Widersprüchen denken können|Edgar Morin — Das komplexe Denken]]
 
-Dort ist „Wachstum hat eine Richtung, nicht nur eine Höhe" ausbuchstabiert, mit Truger als fiskalpolitischem Gegenpart. Die Polykrise-Keynote verschiebt die Tonart: Was dort noch als Debatte um bessere Metriken erscheint, ist hier ein Rückzugsgefecht. Der über zwanzig Jahre erkämpfte Zugewinn geht nicht durch Widerlegung verloren, sondern durch Sprachverschiebung.
+Tooze nennt Edgar Morin als den, dem wir den Begriff verdanken, und sagt zugleich, das Wort benenne das Problem nur. Wer wissen will, wie Morin selbst an solche Probleme heranging, findet dort sein komplexes Denken: „in Unsicherheit und Widersprüchen denken zu können“. Dass das eine Antwort auf Toozes Leerstelle sein könnte, ist unsere Einordnung.
 
-### → [[Andreas Reckwitz — Fortschritt NEU DENKEN]]
+### → [[Arnaud Orain — Kapitalismus der Endlichkeit#Zu viel und zu wenig — die ökologische Wurzel|Arnaud Orain — Kapitalismus der Endlichkeit]]
 
-Dieselbe Stimme, zwei sehr verschiedene Plätze im Raum: Hier hält Göpel die Keynote und hat den ökonomischen Apparat in der Hand, bei Reckwitz sitzt sie daneben und wendet ein — Resilienz sei politisch längst als Ausrede fürs Nichtstun benutzt worden, und wer Verluste zumutet, während sich oben jemand freikauft, bekommt keine Zustimmung. Was Reckwitz dieser Keynote entgegenhält, ist eine Sprache für das, was verloren geht. Ihre Diagnose lebt davon, dass alles gestaltet ist — Metriken, Bilanzierung, Instrumente —, weshalb der angebliche Zielkonflikt zwischen Sozialem und Ökologischem bei ihr *„ein Designversagen"* heißt, das zum Umbauen verpflichtet. Reckwitz nennt drei Dinge, an die kein Design heranreicht: den Klimawandel, die Altersstruktur, die Sicherheitslage. Er nennt das eine Ernüchterung, die nötig ist; sie würde darin die bequemste aller Ausreden wittern. Die beiden Sätze reiben sich präzise aneinander — ein Designversagen, das seit vierzig Jahren dasselbe produziert, sieht irgendwann aus wie eine Unverfügbarkeit, und eine Unverfügbarkeit ist das stärkste Argument, das je gegen Veränderung vorgebracht wurde. Am Ende treffen sie sich in derselben Ehrlichkeit: Sie räumt ein, dass es wohl erst die Friktion braucht, er, dass ein Politiker, der im Wahlkampf von Verlusten spricht, verliert.
+Göpel stellt zwei Antworten auf knappe Ressourcen nebeneinander, zugreifen oder kooperieren. Der Wirtschaftshistoriker Arnaud Orain sieht heute die erste zurückkehren: „Auch die zügellosesten Kapitalisten“ hätten die Knappheit verstanden und wollten sich die Ressourcen „mit allen Mitteln aneignen“. Die Verbindung ist unsere.
 
-### → [[Adam Tooze — Pentagon vs. Anthropic]]
+### → [[Stremlau und Goepel — Investieren NEU DENKEN#Rüstung gerade notwendig, aber nicht nachhaltig|Stremlau und Göpel — Investieren NEU DENKEN]]
 
-Toozes eigene Vorgeschichte zum digital-finanziell-militärischen Komplex: Dort beschreibt er den Rechtsstaat als Kampffeld, auf dem der mit den meisten Milliarden gewinnt. Hier liefert Göpel die Bewertungslogik dahinter — Palantirs KGV preist kein Produkt ein, sondern eine Staatsgarantie. Zusammengelesen: Der Staat ist nicht Regulator der Tech-Macht, sondern ihr Kunde und ihr Sicherheitsversprechen.
+„Geld ist niemals neutral“, sagt die Finanzexpertin Silke Stremlau im Gespräch mit Göpel. Bei der Rüstung sind sich beide nah: Stremlau nennt sie gerade notwendig, aber nicht nachhaltig, Göpel nennt sie eine bedauerliche Ausgabe, die nicht als nachhaltige Anlage gelten soll.
 
-### → [[Francesca Bria — The Authoritarian Stack]]
+### → [[Gehring und Giessmann — Digitale Unabhaengigkeit und monetaere Souveraenitaet#Faktencheck|Gehring und Gießmann — Digitale Unabhängigkeit und monetäre Souveränität]]
 
-Brias „autoritärer Stack" und Göpels „digital-finanziell-militärischer Komplex" beschreiben dieselbe Architektur aus verschiedenen Richtungen — Bria von der Infrastruktur her, Göpel von der Finanzierung her. Göpels Zusatz ist der interessantere Teil: Souveränität muss nicht durch Aufholen entstehen, sie kann durch *Reduktion* von Ressourcenabhängigkeit gewonnen werden (*shallow AI*). Diesen Weg bietet die Stack-Logik so nicht an.
+Göpel erzählt von Richterinnen und Richtern, denen nach US-Sanktionen der Zahlungsdienstleister wegfällt. Warum das in Europa so leicht geht, zeigt eine Zahl, die dort im Faktencheck steht: Rund 61 Prozent der Kartenzahlungen im Euroraum liefen 2022 über Visa und Mastercard.
 
-### → [[Herfried Münkler — Europas Platz in der neuen Weltordnung]]
+### → [[Sigl-Gloeckner und Kaczmarczyk — Geld ist genug da#Der Sektor, in dem Knappheit nicht gilt|Sigl-Glöckner und Kaczmarczyk — Geld ist genug da]]
 
-Die geopolitische Oberseite desselben Komplexes, vorgetragen von jemandem, der die Rechnung annimmt. Münkler beschreibt ein Europa im Sandwich zwischen Putin und Trump und zieht daraus eine Liste, die er vor einem Industriekongress verliest: Führungsgruppe der fünf, Ende der Einstimmigkeit, eigene nukleare Abschreckung — und, direkt an den Saal gerichtet, *„Die Herrschaft der Betriebswirte ist vorbei."* Was bei ihm Redundanz und strategische Vorratshaltung heißt, ist genau das, was Göpel als bedauerliche Ausgabe in den Büchern stehen sehen will; sein Satz von der *„Produktivität von Feindschaft"* ist die These, gegen die ihr Regrettables-Argument geschrieben wurde. Ein Panzer, der im besten Fall totes Kapital bleibt, kann nicht produktiv sein — es sei denn, jemand hat ihn vorher als Wachstum verbucht. Die schärfste Reibung liegt aber im Wort *Sicherheitspolitik*, das beide für sich reklamieren. Göpel holt damit die planetaren Grenzen aus der Moralecke: Wer weniger Ressourcendruck erzeugt, muss sich weniger darum prügeln, wer die Ressourcen bekommt. Münkler antwortet auf denselben Ressourcenwettlauf mit Abschreckung und einem Portfolio der Machtsorten. Derselbe Befund, dasselbe Wort, entgegengesetztes Instrument — und Peter Thiel steht in beiden Analysen, hier als gelangweilter Junge mit zu viel Geld, dort als Beleg dafür, dass auch die USA ins Katechontische rücken.
+In Lüneburg fragt Göpel noch einmal, warum 28 Prozent Marge auf Munition in Ordnung sein sollen. Der Ökonom Patrick Kaczmarczyk hält Rüstung als Wachstumsmotor für einen Irrtum, ein „olivgrünes Wirtschaftswunder“ werde es nicht geben. Die Ökonomin Philippa Sigl-Glöckner verteidigt die Ausgaben und warnt zugleich vor einem Staat, der bei ein oder zwei Anbietern auch den doppelten Preis zahlt.
 
-### → [[Gehring und Giessmann — Digitale Unabhaengigkeit und monetaere Souveraenitaet]]
+### → [[Maja Goepel und Achim Truger — Wachstum NEU DENKEN#Das Buch, das niemand aufschlägt|Maja Göpel und Achim Truger — Wachstum NEU DENKEN]]
 
-Dort die strukturelle Zahl — der überwiegende Teil grenzüberschreitender Zahlungen läuft über US-Anbieter. Hier der Ernstfall: Die Trump-Administration greift Richterinnen und Aktivistinnen an, indem sie ihnen den Zahlungsdienstleister entzieht. Die abstrakte Abhängigkeit erweist sich als anwendbare Waffe.
+Göpel ärgert sich, dass man die breiteren Indikatoren von 2011 noch einmal hervorholen muss. Der Ökonom Achim Truger erzählt ihr, was im Rat der Wirtschaftsweisen aus einem breiteren Indikatorensystem wurde: Keine sechs Wochen später nahm das eigene Jahresgutachten wieder das Wachstum pro Kopf zum Vorbild. Es bestimme „gar nicht das eigene Handeln“.
 
-### → [[Yanis Varoufakis — Technofeudalism]]
+### → [[Zeitgeist/Maja Goepel — Wieso nur die Reichen reicher werden#Ohne Clash?|Maja Göpel — Wieso nur die Reichen reicher werden]]
 
-Die produktivste Reibung im Bestand. Varoufakis liest dieselbe Konzentration als *Technofeudalismus* — Plattformrente statt Profit, Vasallen statt Wettbewerber. Göpel widerspricht implizit: Was sie beschreibt, ist keine Rückkehr zum Feudalen, sondern eine **staatskapitalistische** Variante, in der das Militär als Kunde die Bewertung trägt. Die Frage zwischen beiden lautet: Ist die neue Macht dem Staat entwachsen — oder ist sie sein Produkt?
+Im Dezember sagt Göpel es beim *Standard* noch einmal: Größere Sprünge kämen wohl erst mit „dem einen oder anderen Scheppern“. Dort erklärt sie auch, warum eine Reichensteuer für sie nur abfedert.
 
-### → [[Jan-Keno Janssen — Nvidia Tokenextremismus]]
+### → [[Andreas Reckwitz — Fortschritt NEU DENKEN#Unverfügbarkeit — und der geerdete Fortschritt|Andreas Reckwitz — Fortschritt NEU DENKEN]]
 
-Beide sehen dieselbe Zirkularität der KI-Ökonomie von entgegengesetzten Enden: Janssen von der Hardware her, Göpel von der Finanzierung her — „nur noch durch Schulden und sich gegenseitig stützende Kredite voranrasende KI-Systeme". Göpels Frage schließt den Kreis, den die Investitionslogik offen lässt: Wenn möglichst viele Menschen ersetzt werden, wer kauft dann noch das Produzierte?
+Den Konflikt zwischen sozialen und ökologischen Zielen nennt Göpel ein Designversagen, also etwas, das man umbauen kann. Der Soziologe Andreas Reckwitz zählt im Gespräch mit ihr auf, was sich nicht einfach umbauen lässt: Klimawandel, Altersstruktur, Sicherheitslage. Göpel widerspricht dort nicht, sie sucht mit ihm nach einem „geerdeten“ Fortschritt. Die Gegenüberstellung ist unsere.
 
-### → [[Stremlau und Goepel — Investieren NEU DENKEN]]
+### Weitere Berührungen
 
-Die natürliche Fortsetzung des Finanzmarkt-Strangs. Dort „Geld ist niemals neutral" als Prinzip, hier als Machtbefund: Index-Anbieter wie MSCI setzen die Bedingungen, unter denen ein Land als Schwellenland gilt und welcher Investorenschutz gegeben sein muss — Akteure ohne jede demokratische Legitimation, denen keine Gegenmacht gegenübersteht. Und wir alle sollen unsere Rente dort hineinlegen.
-
-### → [[Konstantin Flemig — Deutschland als Ruestungs-Grossmacht|Konstantin Flemig — Deutschland als Rüstungs-Großmacht]]
-
-Der Regrettables-Satz an dem Ort, an dem er sich entscheidet. Göpels Munitionshersteller mit 28 Prozent Marge heißt Rheinmetall, und Flemig führt vor, was aus dem Unternehmen in drei Jahren geworden ist: Artilleriemunition von 70.000 auf 1,1 Millionen Schuss im Jahr, ein Greenfield-Werk in Unterlüß, Standorte bis in die Ukraine hinein, dazu die Prognose, die Verteidigungsindustrie könne bis 2030 ein Drittel der wegfallenden Autoarbeitsplätze auffangen. Damit ist Göpels Bitte, man möge sich wenigstens einig bleiben, dass diese Ausgaben schnellstmöglich unnötig werden sollten, faktisch schon abgeräumt — eine Jobmaschine hofft nicht auf ihr Ende. Ihre Palantir-Pointe bekommt hier außerdem ein europäisches Gegenstück im Klartext: Rheinmetall verlangt ein Staatsfinanzierungsmodell nach dem Vorbild der fünfziger Jahre, bei dem der Staat die Fixkosten leerstehender Kapazitäten mitträgt. Was in Kalifornien in ein Kurs-Gewinn-Verhältnis eingepreist wird, wird in Niedersachsen beantragt. Und wo Göpel fragt, wem der knappe Bestand gehört, stellt sich hier die schlichtere Variante: Wem gehört eine Fabrik, die nur trägt, solange die Bedrohung anhält — und wer bezahlt sie, wenn sie nachlässt?
-
-### → [[Panorama/Neoliberalismus — Was zaehlt]]
-
-Die Note steuert dem Panorama zwei Bausteine bei, die dort fehlten: Herman Dalys *unökonomisches Wachstum* und Göpels *Regrettables*. Toozes These, der Neoliberalismus sei weniger ein Wirtschaftsprogramm als eine Verdrängungstechnik, gibt der Herrschaft der Kennzahl eine historische Rückseite — sie hat nicht nur eine Logik, sie hatte eine Aufgabe.
-
-### → [[Panorama/Autoritaerer Internationalismus]]
-
-Das Panorama liest die autoritäre Vernetzung politisch-ideologisch; Göpel liefert die ökonomische Unterseite — Erpressung als Regulierungspolitik (LNG gegen Lieferkettengesetz) und Datenzerstörung als Rechtsstrategie: keine Daten, kein Beweis, kein Verfahren. Autoritarismus erscheint hier nicht als Gesinnung, sondern als Geschäftsmodell mit Staatsgarantie.
-
-### → [[Frauke Fischer — Kann KI die Natur retten|Frauke Fischer — Kann KI die Natur retten?]]
-
-Die Fortsetzung von Göpels Biodiversitäts-Frage in der Praxis. Wo Göpel die EZB-Zahl als Argument gegen den Greenpeace-Verdacht setzt, rechnet die Tropenökologin Fischer den Einzelfall durch: 150.000 Liter Wasser pro Auto, gratis geliefert — bei 50 Cent pro Liter würde jedes Auto 75.000 Euro teurer. Bemerkenswerter ist, wie genau Fischers Schlusskapitel Göpels dystopische Bahn einholt. „Konzentrierte Kontrolle über knappe Ressourcen durch bessere Beobachtung" ist bei Fischer kein Szenario mehr, sondern ein Modell, das vorhersagt, wo ein bestimmter Walhai in drei Tagen schwimmt — schützbar und bejagbar mit demselben Datensatz. Ihre Konsequenz, Naturschutzdaten in geschlossene Räume zu legen, ist die operative Antwort auf Göpels Befund, dass die dystopische Bahn keine neue Technologie brauchte, nur die Bereitschaft, die vorhandene anders zu benutzen.
-
-### → [[Nicolaus und Winistoerfer — Warum wir die Welt vermessen|Madlen Nicolaus und Martin Winistörfer — Warum wir die Welt vermessen]]
-
-Was aus Göpels WBGU-Vorschlag geworden ist. Sie hatte Sensorik, großmaßstäbliches Monitoring und Simulation gefordert, um ökologische Sollbruchstellen bearbeitbar zu machen, und sich dafür von beiden Seiten Widerstand geholt. Jahre später steht ein Messtechnik-Konzern damit auf einer Bühne — und die Note zeigt, was der Weg dorthin mit dem Argument gemacht hat: Aus „wir müssen die Natur endlich bilanzieren" ist „unsere Sensoren retten sie" geworden, und der Vortrag endet beim Arbeitskräftemangel und humanoiden Robotern. Göpels härtester Satz — wer den Status quo will, muss nur verhindern, dass gerechnet wird — bekommt dort eine unbequeme Ergänzung: Es wird gerechnet, nur wächst das Geschäft des Rechnenden am stärksten in Rüstung und Bergbau, und beides kommt im Vortrag nicht vor.
-
-### → [[Arnaud Orain — Kapitalismus der Endlichkeit]]
-
-Die unbequeme Ergänzung zur ökologischen Diagnose. Orain hält fest, dass „auch die zügellosesten Kapitalisten" die Knappheit längst verstanden haben — und daraus nicht Suffizienz ableiten, sondern den Griff nach dem Rest. Die Erkenntnis der Endlichkeit ist ein Befund ohne eingebaute Ethik. Damit bekommt Toozes Frage, ob die grüne Modernisierung als westliche Standardantwort noch trägt, eine schärfere Fassung, und Göpels digital-finanziell-militärischer Komplex eine fünfhundertjährige Vorgeschichte.
-
-### → [[Adam Tooze — Krise und demokratische Gelegenheit]]
-
-Die politische Vorgeschichte von 2024: Dasselbe Paar streitet auf der Utopie-Konferenz, ob sich ein Ziel jenseits der Lager formulieren lässt — Göpel mit Grundgesetz und Nachhaltigkeitszielen, Tooze mit Mehrheit statt Konsens.
-
-### → [[Andrew Fraser — Dhakas giftiger Alltag]]
-
-Göpels Satz, man sehe, höre und rieche Klimagase nicht, hat in Bangladesch eine Entsprechung im Arsen, das man nicht sieht, nicht schmeckt und nicht riecht; dort wurde es durch rote und grüne Farbe an den Pumpen sichtbar gemacht. Ihre These vom „Designversagen“ statt Zielkonflikt bekommt an Dhakas Ziegelöfen eine harte Probe, denn die saubere Technik kostet dort Millionen und drei von vier Arbeitsplätzen. Die Übertragung ist unsere.
-
-### → [[Zeitgeist/Maja Goepel — Wieso nur die Reichen reicher werden|Maja Göpel — Wieso nur die Reichen reicher werden]]
-
-Den Riss zwischen Design und Macht hält Göpel im Dezember 2026 beim *Standard* offener aus: Größere Sprünge kämen wohl erst mit „dem einen oder anderen Scheppern“; statt am Steuersatz will sie mit Donella Meadows am Ziel des Finanzsystems ansetzen ([[Zeitgeist/Maja Goepel — Wieso nur die Reichen reicher werden#Ohne Clash?|Ohne Clash?]]).
+- [[Zeitgeist/DW Reporter — Widerstand gegen die KI-Rechenzentren in den USA#Das Glas|DW Reporter]]: woher das Glas mit dem braunen Wasser kommt
+- [[Anita Engels — Klimawende und kollektives Handeln#Faktencheck|Anita Engels]]: was mit der amerikanischen Datenbank der teuren Katastrophen geschah
+- [[Frauke Fischer — Kann KI die Natur retten#Was dieselben Daten anrichten|Frauke Fischer]]: Wer Wälder und Tiere gut beobachten kann, kann sie schützen und auch ausbeuten
+- [[Jan-Keno Janssen — Nvidia Tokenextremismus#Tokenextremismus Wenn Konsum zur Pflicht wird|Jan-Keno Janssen]]: der Fall zu Göpels Satz, man müsse so viel KI benutzen, wie man nur könne
+- [[Adam Tooze — Pentagon vs. Anthropic#Toozes Analyse Die Inversion des Linken Projekts|Adam Tooze zum Pentagon]]: der Staat als Kunde, der eine KI-Firma auch bestrafen kann. Es geht um Anthropic; diese Note ist mit Claude geschrieben, einem Modell dieser Firma.
+- [[Panorama/Neoliberalismus — Was zaehlt#Das Problem — die Herrschaft der Kennzahl|Neoliberalismus — Was zählt]]: wer festlegt, was in der Wirtschaft zählt, dieselbe Frage wie bei Göpel
 
 ---
 
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte
-> - Göpel sagt, der Zielkonflikt zwischen Sozialem und Ökologischem sei ein *Designversagen*. Aber jedes Design hat Auftraggeber — *wenn das Design seit vierzig Jahren dasselbe Versagen produziert, ist es dann noch Versagen?*
-> - Tooze nennt den Neoliberalismus eine Technik, die Polykrise zuzudecken. *Was, wenn Zudecken manchmal die einzige Form ist, in der eine Gesellschaft mit einem unlösbaren Problem weiterleben kann — und was folgt daraus für den, der aufdeckt?*
-> - Die Palantir-Bewertung setzt darauf, dass der Staat Kunde bleibt. *Wenn Börsenkurse Erwartungen an staatliche Gewalt einpreisen — welchem Wähler gehört diese Entscheidung dann noch?*
-> - Beide sprechen davon, dass Europa dagegenhalten müsse. *Womit eigentlich — und wer in Europa hätte etwas zu verlieren, wenn es das täte?*
-> - Göpel fragt, ab wann man sich Begriffe zurückholen darf. *Gibt es Wörter, die man besser verloren gibt — und wer entscheidet das?*
+> - Göpel sagt, der Konflikt zwischen Sozialem und Ökologischem sei ein Designversagen. Jedes Design hat Auftraggeber. *Wer hätte etwas davon gehabt, es anders zu bauen, und wer hat es verhindert?*
+> - Tooze gehört selbst zu denen, die seit Jahrzehnten dieselbe Antwort geben, und er kennt keine bessere. *Wann ist Wiederholung Beharrlichkeit, und wann ist sie eine Ausrede?*
+> - In Dänemark sagen die Versicherer: Wir sind noch weit davon entfernt. *Hilft ein zu starkes Beispiel einer richtigen Sache, oder schadet es ihr, sobald jemand nachsieht?*
+> - Göpel fragt, ab wann wir uns Begriffe zurückholen dürfen. *Gibt es Wörter, die man besser verloren gibt?*
+> - Eine bedauerliche Ausgabe soll man bedauern, auch wenn sie nötig ist. *Welche deiner eigenen Ausgaben würdest du so nennen?*
+
+---
+
+> [!note] Neu geschrieben am 23.12.2026
+> Die erste Fassung vom 25. Juli hatte Fehler, die wir hier nennen, weil andere Notes sie übernommen hatten. Sie datierte den Abend auf den Tag der Veröffentlichung und „korrigierte“ darum Tooze, obwohl er Morins Tod richtig datiert hatte. Sie erklärte Göpels Quelle Christoph Hein für falsch, auch das zu Unrecht. Sie bestritt den gemeinsamen Brief aus den USA und Katar, den es gibt. Göpel war von 2017 bis 2020 Generalsekretärin des WBGU, nicht ab 2009, und die Frage am Ende stellte die Moderatorin, nicht das Publikum. Das Beispiel Dänemark stand im Aufmacher wie eine Tatsache, und die Zahl zum Tankrabatt galt als bestätigt. Dass Juncker sich auf Morin berief, war nicht belegt. Einige Zitate waren verhört: Göpel sagt, das Militär werde Palantir „im Zweifel“ heraushauen, Tooze spricht von den 2010er Jahren, und vom altmodischen Dashboard spricht er, nicht sie. Sieben Verbindungen haben wir gestrichen, weil die Notes am anderen Ende sie nicht trugen. Alle Zitate sind neu am Ton geprüft.

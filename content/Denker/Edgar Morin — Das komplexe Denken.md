@@ -174,7 +174,7 @@ Aber Morins Leonardo ist nicht die ganze Antwort. Die wirkungsstärksten Arbeite
 
 ### → [[Zeitgeist/Adam Tooze und Maja Goepel — Die Polykrise|Adam Tooze und Maja Göpel — Die Polykrise]]
 
-Adam Tooze hält Morin in diesem Talk einen Nachruf und führt den Polykrise-Begriff ausdrücklich auf ihn zurück — Morin starb am 29. Mai 2026 mit 104 Jahren. Zugleich zeigt der Abend die Lücke, die Morin füllt: Tooze nennt Polykrise „eine Problembezeichnung und nicht den Begriff, mit dem man das Problem entziffert“. Genau diese Entzifferung ist das komplexe Denken.
+Adam Tooze hält Morin in diesem Talk einen Nachruf und führt den Polykrise-Begriff ausdrücklich auf ihn zurück — Morin starb am 29. Mai 2026 mit 104 Jahren. Zugleich sagt Tooze, der Begriff habe „eine gewisse Leere“, er sei „eine Problembezeichnung“ und nicht der Begriff, mit dem man das Problem entziffert. Morins komplexes Denken könnte bei dieser Entzifferung helfen, so unsere Einordnung.
 
 ### → [[Das verwobene Denken — im Geiste Edgar Morins]]
 

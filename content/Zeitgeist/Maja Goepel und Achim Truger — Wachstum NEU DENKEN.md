@@ -261,7 +261,7 @@ Die Schwesterfolge derselben Reihe, gegen die Reckwitz argumentiert. Hier wird d
 
 ### → [[Zeitgeist/Adam Tooze und Maja Goepel — Die Polykrise|Adam Tooze und Maja Göpel — Die Polykrise]]
 
-Dieselbe These in schärferer Lage: Göpel argumentiert dort für ein besseres Maß, hier für die Verteidigung dessen, was schon erreicht war. Ihr Befund — der Zugewinn von zwanzig Jahren rutscht weg, nicht widerlegt, sondern aus der Sprache gedrängt.
+Dieselbe These in schärferer Lage: Göpel argumentiert dort für ein besseres Maß, hier für die Verteidigung dessen, was schon erreicht war. Sie ärgert sich, dass zwanzig Jahre mühsam erreichter Ergänzungen gerade wegrutschen und man Indikatoren wieder hervorholen muss, die schon 2011 vorlagen.
 
 
 ### → [[Martin Oetting — Happy Planet Index 2026]]

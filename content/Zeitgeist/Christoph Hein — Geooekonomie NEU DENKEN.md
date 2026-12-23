@@ -370,6 +370,10 @@ Wie die Abhängigkeit von den USA beim Gas aussieht, rechnet Patrick Kaczmarczyk
 
 Was Göpel hier über die Berichtspflichten als Kampfbegriff sagt, erzählt Silke Stremlau im selben Podcast von innen: Unter dem Stichwort Bürokratieabbau habe sich der Rückschlag gegen die Nachhaltigkeitsregeln gesammelt, und Abgeordnete kannten oft nur die Geschichten von tausend Datenpunkten. Zugleich nennt sie die Berichte, die Banken heute liefern, „Zahlenfriedhöfe“.
 
+### → [[Zeitgeist/Adam Tooze und Maja Goepel — Die Polykrise#Geoökonomie ein Wort, zwei Schlüsse|Adam Tooze und Maja Göpel — Die Polykrise]]
+
+Auf dem Surplus-Abend im Juni 2026 erzählt Göpel die Geschichte von Dix und Röpke weiter und nennt Hein als den, von dem sie sie hat. Sie macht daraus ein Plädoyer: Röpke wieder nach vorne holen.
+
 ---
 
 ## Weiterdenken

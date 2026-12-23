@@ -1164,7 +1164,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Tsitsi Dangarembga|Tsitsi Dangarembga]]** — Simbabwische Schriftstellerin und Filmemacherin (*Nervous Conditions*, Booker-Shortlist 2020, Friedenspreis 2021); Kolonialismus in den Köpfen, Schwarzer Feminismus, Kunst als Widerstand, „Ubuntu 2.0"
 
-**[[DenkerVita/Adam Tooze|Adam Tooze]]** — Britischer Wirtschaftshistoriker (Columbia University, European Institute); vom Historiker der NS-Kriegswirtschaft zum meistgelesenen Chronisten der „Polykrise“; Newsletter *Chartbook* — Ökonomie immer als Machtfrage gelesen
+**[[DenkerVita/Adam Tooze|Adam Tooze]]** — Wirtschaftshistoriker an der Columbia University; von Hitlers Kriegswirtschaft (*Ökonomie der Zerstörung*) über die Finanzkrise (*Crashed*) zur Klimapolitik; machte das Wort Polykrise bekannt, Newsletter *Chartbook*
 
 **[[DenkerVita/Achim Truger|Achim Truger]]** — Ökonom, Professor für Sozioökonomie (Duisburg-Essen), seit 2019 „Wirtschaftsweiser“ auf Vorschlag der Gewerkschaften; Keynesianer im Rat der Angebotsökonomen — scharfe, nüchterne Kritik an der Schuldenbremse, Plädoyer für öffentliche Investitionen
 

@@ -2,7 +2,8 @@
 title: Adam Tooze — DenkerVita
 description: "Adam Tooze liest Geld als Machtfrage. Der Wirtschaftshistoriker schrieb über Hitlers Kriegswirtschaft und den Crash von 2008 und machte das Wort Polykrise populär."
 date: 2026-07-07
-aktualisiert: 2026-07-25
+aktualisiert: 2026-12-23
+raetsel: "Er hob ein Wort vom Gehweg auf, das ein anderer verloren hatte. Bald lag es auf jedem Tisch."
 tags: [denker-vita, wirtschaft, geschichte, krisen, geopolitik]
 ---
 
@@ -18,89 +19,88 @@ tags: [denker-vita, wirtschaft, geschichte, krisen, geopolitik]
 
 </details>
 
-
 ## Biographischer Snapshot
 
 > [!info] Wer spricht?
-> **Adam Tooze** (*1967) — britischer Wirtschaftshistoriker, Professor an der Columbia University in New York, wo er das European Institute leitet. Zwei Sprachen, zwei Länder, eine Prägung: aufgewachsen zwischen England und Heidelberg, begann er als Historiker der NS-Kriegswirtschaft und wurde zum meistgelesenen Chronisten der Gegenwartskrisen — von der Finanzkrise 2008 über Covid bis zur „Polykrise". Sein Newsletter *Chartbook* hat ein eigenes Genre öffentlicher Ökonomie geschaffen: dicht, datengesättigt, global. Kein Ideologe, sondern ein Strukturdenker, der die Ökonomie immer als Machtfrage liest.
+> **Adam Tooze** (*1967, London*) ist Wirtschaftshistoriker und Professor für Geschichte an der Columbia University in New York, wo er seit 2015 das European Institute leitet. Aufgewachsen ist er in England und bei Heidelberg. Er begann mit der Statistik der Weimarer Republik und der Wirtschaft des Nationalsozialismus und kam über den Ersten Weltkrieg und die Finanzkrise von 2008 in der Gegenwart an. Seinen Newsletter *Chartbook* schreibt er fast täglich, er ist Mitherausgeber des Wirtschaftsmagazins *Surplus*. Das Wort *Polykrise* hat er bekannt gemacht, erfunden hat er es nicht, das sagt er selbst.
+>
+> Ihn interessiert, was sich aus dem Alten nicht erklären lässt. Wer die neuere Geschichte deutet, solle eher annehmen, dass etwas ohne Beispiel sein könnte, sagt er; die Gegenwart „zerbricht uns fortwährend“ ([Guardian, 15.01.2026](https://www.theguardian.com/business/2026/jan/15/the-crisis-whisperer-how-adam-tooze-makes-sense-of-our-bewildering-age), unsere Übersetzung).
 
 ## Biografie
 
 - **Beruf:** Wirtschaftshistoriker, Autor, Kolumnist
-- **Fachgebiet:** Wirtschaftsgeschichte, Politische Ökonomie, Geopolitik der Finanzmärkte
-- **Institution:** Kathryn-und-Shelby-Cullom-Davis-Professor für Geschichte, Columbia University; Direktor des European Institute
-- **Geburtsjahr:** 1967 (5. Juli, London)
-- **Nationalität:** Britisch
+- **Stellung:** Kathryn and Shelby Cullom Davis Professor of History an der Columbia University ([Columbia, Stand 08/2026](https://history.columbia.edu/person/adam-tooze/)), Direktor des European Institute seit dem 1. Juli 2015 ([Columbia](https://europe.columbia.edu/news/adam-tooze-incoming-director-european-institute)), Vorsitz des Committee on Global Thought ([World Leaders Forum](https://worldleaders.columbia.edu/directory/adam-tooze))
+- **Geboren:** 1967 in London ([DNB](https://d-nb.info/gnd/114645825)). Seit dem Frühjahr 2025 ist der gebürtige Brite amerikanischer Staatsbürger ([Guardian, 15.01.2026](https://www.theguardian.com/business/2026/jan/15/the-crisis-whisperer-how-adam-tooze-makes-sense-of-our-bewildering-age)).
 
 ### Werdegang
 
-- Geboren in London, teils in **Heidelberg** aufgewachsen — die britisch-deutsche Doppelprägung wird zum roten Faden seines Werks: Er denkt Europa nicht von außen, sondern von innen.
-- Studium in Cambridge (King's College) und an der Freien Universität Berlin, Promotion an der London School of Economics.
-- Familiengeschichte als Politikum: Sein Großvater **Arthur Wynn** war, wie erst nach dessen Tod bekannt wurde, ein sowjetischer Agent — er soll in den 1930ern die „Oxford Group" von Spionen für Moskau angeworben haben. Diese verwobene Herkunft zwischen den Ideologien und Nationen des 20. Jahrhunderts durchzieht Toozes Blick auf Macht und Geschichte.
-- Akademische Stationen: Cambridge, Yale (Direktor des International Security Studies), seit 2015 Columbia University.
-- **Vom NS-Historiker zum Gegenwartsanalytiker:** Sein Durchbruch kam 2006 mit *The Wages of Destruction* (deutsch: *Ökonomie der Zerstörung*) — einer monumentalen Wirtschaftsgeschichte des Dritten Reichs, die zeigt, dass Hitlers Krieg von Anfang an ein ökonomisch getriebenes Va-banque-Spiel gegen die materielle Übermacht der USA war. Von dort arbeitete sich Tooze immer näher an die Gegenwart heran.
-- **Chartbook:** Seit 2020 schreibt er den Substack-Newsletter *Chartbook* — mehrmals wöchentlich, mit Zehntausenden Abonnenten. Aus dem akademischen Historiker wurde ein öffentlicher Intellektueller in Echtzeit, der Zölle, Zinskurven und Kriege noch am Tag der Nachricht historisch einordnet. Dazu der Podcast *Ones and Tooze*.
-- **„Polycrisis":** Tooze populariserte den Begriff der Polykrise — die Einsicht, dass die Krisen unserer Zeit (Finanzen, Klima, Pandemie, Krieg, KI) nicht nebeneinander stehen, sondern sich wechselseitig verstärken und keine einzelne Ursache mehr haben.
+- **Ein Tisch von Albert Speer.** Der Vater, der Molekularbiologe John Tooze, ging als Exekutivsekretär der Forschungsorganisation EMBO nach Heidelberg ([EMBO](https://www.embo.org/history/john-tooze-biography/)). Adam war sechs. In dem Dorf, in das die Familie zog, wohnten auch die Speers. Sie luden die Eltern zum Essen ein und boten ihnen einen Tisch an. „Die ganze Zeit, die wir in Deutschland waren, aßen wir von Albert Speers Tisch“, erzählt er, und dass er sich in seiner Jugend oft gefragt habe, was für ein Heydrich er wohl geworden wäre ([Guardian, 15.01.2026](https://www.theguardian.com/business/2026/jan/15/the-crisis-whisperer-how-adam-tooze-makes-sense-of-our-bewildering-age), unsere Übersetzung). Rund dreißig Jahre später schrieb er ein Buch, das auch Speers angebliches Rüstungswunder auseinandernimmt ([sehepunkte 2007](https://sehepunkte.de/2007/10/12876.html)).
+- **Zwei Großeltern.** *Ökonomie der Zerstörung* ist Peggy und Arthur Wynn gewidmet, den Eltern der Mutter. Beide schrieben in den dreißiger Jahren unter einem gemeinsamen Decknamen ein Buch über die Geschäfte der britischen Konservativen ([Guardian, 17.02.2010](https://www.theguardian.com/society/2010/feb/17/margaret-wynn-obituary)). Arthur Wynn, später Beamter, suchte damals in Oxford nach Kandidaten für den sowjetischen Geheimdienst. Das geht aus einem Vermerk des KGB hervor, über den die *Times* 2009 berichtete ([Times, 13.05.2009](https://zbphysik.univie.ac.at/broda/dokumente/Spion_Times_2009-05-13.pdf)). Ob aus den Kandidaten bedeutende Agenten wurden, lässt sich nicht feststellen ([Prospect](https://www.prospectmagazine.co.uk/politics/45407/dreaming-spies-the-inside-story-of-the-kgb-at-oxford)).
+- **Weg von der Ökonomie.** 1989 machte er am King's College in Cambridge seinen Abschluss in Ökonomie. Er war gut darin, hielt das Fach aber für „eine absolut toxische Kultur“ und wechselte zur Geschichte ([Guardian, 15.01.2026](https://www.theguardian.com/business/2026/jan/15/the-crisis-whisperer-how-adam-tooze-makes-sense-of-our-bewildering-age)). Den Mauerfall erlebte er in Berlin, wo er sein Studium fortsetzte ([eigene Website](https://adamtooze.com/bio/)). Promoviert wurde er 1996 an der London School of Economics, betreut von Alan Milward, mit einer Arbeit über amtliche Statistik in Deutschland zwischen den Kriegen ([eigene Website](https://adamtooze.com/statistics-and-the-german-state/)).
+- **Cambridge, Yale, Columbia.** Von 1996 bis 2009 lehrte er in Cambridge, danach in Yale, wo er Paul Kennedy als Leiter der International Security Studies nachfolgte. Seit 2015 ist er an der Columbia University ([eigene Website](https://adamtooze.com/bio/)).
+- **Öffentlicher Historiker.** Der erste *Chartbook*-Brief ging am 15. November 2020 hinaus ([Chartbook 1](https://adamtooze.substack.com/p/chartbook-1)). Im Januar 2026 hatte der Newsletter mehr als 160.000 Abonnenten, dazu eine chinesische Ausgabe ([Guardian](https://www.theguardian.com/business/2026/jan/15/the-crisis-whisperer-how-adam-tooze-makes-sense-of-our-bewildering-age)), im Dezember nennt die Startseite über 184.000 ([Chartbook](https://adamtooze.substack.com/)). Mit Cameron Abadi macht er bei *Foreign Policy* den wöchentlichen Podcast *Ones and Tooze* ([Apple Podcasts](https://podcasts.apple.com/us/podcast/ones-and-tooze/id1584397047)). Er schreibt für die *Financial Times* und die *London Review of Books*.
+- **Surplus.** Das deutsche Magazin gibt er seit dem Start Anfang 2025 mit heraus, heute mit Isabella Weber, Martyna Linartas und Maurice Höfgen ([taz](https://taz.de/Neue-linke-Oekonomiezeitschrift-Surplus/!6061115/); [Surplus](https://www.surplusmagazin.de/about/)). Eine englische Ausgabe, bei der er Publisher ist, soll Anfang 2027 voll starten ([Surplus](https://www.surplus.media/about/)).
+
+### Auszeichnungen
+
+Leverhulme Prize 2002 ([eigene Website](https://adamtooze.com/statistics-and-the-german-state/)) · Wolfson History Prize 2007 für *Ökonomie der Zerstörung* ([Wolfson Foundation](https://www.wolfsonhistoryprize.org.uk/past-winners/2007-winners/the-wages-of-destruction/)) · Los Angeles Times Book Prize für *Sintflut* ([eigene Website](https://adamtooze.com/the-deluge/)) · Lionel Gelber Prize 2019 für *Crashed* ([Columbia](https://history.columbia.edu/2019/03/04/tooze-gelber-prize-winner/)) · Hans-Matthöfer-Preis 2019, geteilt mit Harald Schumann und Elisa Simantke ([FES](https://www.fes.de/abteilung-analyse-planung-und-beratung/hans-matthoefer-preis-fuer-wirtschaftspublizistik/bisherige-preistraegerinnen)) · Preis der Keynes-Gesellschaft für Wirtschaftspublizistik 2023 ([Keynes-Gesellschaft](https://keynes-gesellschaft.de/preise-der-keynes-gesellschaft/))
 
 ## Bücher & Publikationen
 
-| Titel | Jahr | Beschreibung |
-|---|---|---|
-| [Ökonomie der Zerstörung (The Wages of Destruction)](https://www.genialokal.de/Suche/?q=tooze+oekonomie+der+zerstoerung) | 2006 | Die Wirtschaftsgeschichte des Nationalsozialismus — Hitlers Krieg als ökonomisch getriebenes Wettrennen gegen die materielle Übermacht der USA. Sein wissenschaftliches Hauptwerk, mehrfach preisgekrönt. |
-| [Sintflut (The Deluge)](https://www.genialokal.de/Suche/?q=tooze+sintflut) | 2014 | Die Neuordnung der Welt nach 1916 — wie die USA zur globalen Ordnungsmacht aufstiegen und Europa in die Zwischenkriegszeit taumelte. |
-| [Crashed](https://www.genialokal.de/Suche/?q=tooze+crashed) | 2018 | Sein bekanntestes Buch: zehn Jahre Finanzkrise als globale Geschichte. Wie 2008 aus einer US-Hypothekenkrise eine Weltkrise wurde — und wie die Notenbanken mit Dollar-Swap-Lines das System stabilisierten und zugleich die politischen Verwerfungen von Trump bis Brexit vorbereiteten. |
-| [Welt im Lockdown (Shutdown)](https://www.genialokal.de/Suche/?q=tooze+welt+im+lockdown) | 2021 | Die Pandemie als ökonomisches und politisches Ereignis — die erste Krise der Polykrise-Ära, in der Staaten und Zentralbanken in nie gekanntem Ausmaß intervenierten. |
+- *Statistics and the German State, 1900–1945. The Making of Modern Economic Knowledge* (Cambridge University Press 2001, nur englisch): wie Deutschland lernte, seine Wirtschaft in Zahlen zu sehen
+- [*Ökonomie der Zerstörung. Die Geschichte der Wirtschaft im Nationalsozialismus*](https://www.genialokal.de/Suche/?q=9783570554074) (*The Wages of Destruction*, 2006; deutsch von Yvonne Badal, Siedler 2007, Neuausgabe Pantheon 2018, ISBN 978-3-570-55407-4)
+- [*Sintflut. Die Neuordnung der Welt 1916–1931*](https://www.genialokal.de/Suche/?q=9783570553152) (*The Deluge*, 2014; deutsch von Norbert Juraschitz und Thomas Pfeiffer, Siedler 2015, Pantheon 2017, ISBN 978-3-570-55315-2)
+- [*Crashed. Wie zehn Jahre Finanzkrise die Welt verändert haben*](https://www.genialokal.de/Suche/?q=9783570554098) (deutsch von Norbert Juraschitz, Karsten Petersen und Thorsten Schmidt, Siedler 2018, Pantheon 2019 als *Wie die Finanzkrise die Welt verändert hat*, ISBN 978-3-570-55409-8)
+- [*Welt im Lockdown. Die globale Krise und ihre Folgen*](https://www.genialokal.de/Suche/?q=9783406773464) (*Shutdown*; deutsch von Andreas Wirthensohn, C.H.Beck 2021, ISBN 978-3-406-77346-4)
+- *Zeitenwende oder Polykrise? Das Modell Deutschland auf dem Prüfstand* (Willy Brandt Lecture 2022, Bundeskanzler-Willy-Brandt-Stiftung, ISBN 978-3-933090-35-5)
+
+**Herausgegeben:** *Normalität und Fragilität. Demokratie nach dem Ersten Weltkrieg* (mit Tim B. Müller, Hamburger Edition 2015, ISBN 978-3-86854-294-3)
+
+**Angekündigt für das Frühjahr 2027:** [*Carbon. Die Klimakrise und der Niedergang des Westens*](https://www.chbeck.de/tooze-carbon/product/41966583) (C.H.Beck, ISBN 978-3-406-85907-6), englisch als [*Carbon. Climate Crisis and the Eclipse of the West*](https://www.penguinrandomhouse.com/books/647187/carbon-by-adam-tooze/)
+
+*Deutsche Ausgaben nach dem Katalog der Deutschen Nationalbibliothek.*
 
 ## Empfehlenswerte Videos & Vorträge
 
-- [Navigating the Poly-crisis — Keynote 2023](https://www.youtube.com/watch?v=y5coEWMNcrk) — Toozes Grundvortrag zur Polykrise: warum die Krisen unserer Zeit sich nicht mehr entkoppeln lassen.
-- [Adam Tooze on Global Uncertainty and Moving Beyond the Polycrisis — Ones and Tooze Ep. 238](https://www.youtube.com/watch?v=eoyHOrnTDzk) — Live-Folge seines Podcasts vor Publikum, kompakter Überblick über seine Gegenwartsanalyse.
-- [Adam Tooze on approaching history, polycrisis, the contemporary USA… and Batman](https://www.youtube.com/watch?v=2W0uYt3Gi_Y) — Langes, persönliches Gespräch über Methode, Herkunft und die Frage, wie man Geschichte im Vollzug schreibt.
-- [Pentagon vs. Anthropic: Wer kontrolliert die KI? — Surplus](https://www.youtube.com/watch?v=3wizXzdTQCc) — Deutschsprachiges Interview (Lukas Scholle, 2026): KI als Machtfrage zwischen Staat und Konzernen.
+- [Die Polykrise, mit Maja Göpel](https://www.youtube.com/watch?v=YZvZ8LCGy-Q) (Surplus, 2026, 42 Min., deutsch): der frei zugängliche Teil des Abends, siehe [[Zeitgeist/Adam Tooze und Maja Goepel — Die Polykrise|Note]]
+- [Electrostates, Petrostates and the New Cold War](https://www.youtube.com/watch?v=gLnxzkiB-GI) (London Review of Books, gehalten im Oktober 2025, 85 Min., englisch): China, die Energiewende und die Vereinigten Staaten
+- [The Munro Lecture](https://www.youtube.com/watch?v=Th1pZfKi4SI) (Simon Fraser University, April 2026, 132 Min., englisch): was er heute unter Polykrise versteht
+- [Navigating the poly-crisis](https://www.youtube.com/watch?v=y5coEWMNcrk) (ODI Global, 2023, 97 Min., englisch): die Keynote aus der Zeit, als das Wort überall war
+- [Ones and Tooze, Folge 238](https://www.youtube.com/watch?v=eoyHOrnTDzk) (*Foreign Policy*, April 2026, 42 Min., englisch): sein Podcast, live vor Publikum in Washington
+- [Approaching history, polycrisis, the contemporary USA, Batman …](https://www.youtube.com/watch?v=2W0uYt3Gi_Y) (Crisis and Critique, 2025, 96 Min., englisch): langes Gespräch über seine Arbeitsweise
+- [KI-Bubble: Kommt der große Crash?](https://www.youtube.com/watch?v=Xd0XVVZ2Rho) (Surplus, Mai 2026, 20 Min., deutsch)
+- [Pentagon vs. Anthropic: Der Kampf um die KI-Kontrolle](https://www.youtube.com/watch?v=3wizXzdTQCc) (Surplus, März 2026, 18 Min., deutsch), siehe [[Adam Tooze — Pentagon vs. Anthropic|Note]]
 
 ## Kernthesen
 
-### Polykrise — Krisen verstärken sich wechselseitig
-Die großen Erschütterungen der Gegenwart — Finanzen, Klima, Pandemie, Krieg, KI, Migration — sind nicht voneinander getrennt. Sie greifen ineinander, verstärken sich, und keine lässt sich mehr auf eine einzelne Ursache zurückführen. „Polykrise" ist kein Modewort, sondern die ehrliche Beschreibung eines Zustands, in dem die alten Steuerungsinstrumente nicht mehr greifen.
-
-### Das Finanzsystem als Machtstruktur
-Geld ist bei Tooze nie neutral. In *Crashed* zeigt er, dass die eigentliche Weltmacht 2008 nicht die Politik war, sondern das Netzwerk der Zentralbanken — konkret die **Dollar-Swap-Lines**, mit denen die US-Notenbank das globale Finanzsystem mit Liquidität flutete und damit über Wohl und Wehe ganzer Volkswirtschaften entschied. Die **Dollar-Hegemonie** ist die stillste und härteste Machtstruktur der Gegenwart.
-
-### Wirtschaftsgeschichte als Gegenwartsanalyse
-Tooze arbeitet nicht als Archivar der Vergangenheit, sondern nutzt die historische Tiefe, um das Jetzt zu entschlüsseln. Der NS-Historiker und der Chronist von 2008 und Covid sind dieselbe Person mit derselben Methode: die materiellen Kräfteverhältnisse hinter den Ereignissen freilegen.
-
-### Klimapolitik ist Fiskalpolitik
-Wer die Klimakrise bewältigen will, muss über Geld reden — über Staatsverschuldung, Investitionsvolumen, industrielle Transformation. Tooze besteht darauf, dass der grüne Umbau keine moralische, sondern eine handfeste finanz- und industriepolitische Frage ist, entscheidend über Erfolg oder Scheitern.
+1. **In der Polykrise lässt sich kaum noch eine einzelne Ursache nennen und darum auch keine einzelne Lösung.** Die Schocks sind verschieden, greifen aber so ineinander, „dass das Ganze noch überwältigender ist als die Summe der Teile“ ([Financial Times, 28.10.2022](https://capita.org/wp-content/uploads/2025/10/Welcome-to-the-world-of-the-polycrisis.pdf), unsere Übersetzung). Gefunden hat er das Wort bei Jean-Claude Juncker, geprägt hat es Edgar Morin. Es soll zur Genauigkeit zwingen, „nicht einfach die Hände in die Luft zu schmeißen“ ([[Adam Tooze — Krise und demokratische Gelegenheit|Note]], ▶ 6:08).
+2. **Nicht jede Erschütterung ist eine Krise.** Für die Weltlage in Trumps zweiter Amtszeit fand er das Wort im September 2025 weniger passend, weil die Brüche gewollt seien. „Wenn dir jemand ein Messer ins Herz sticht, ist das keine Krise. Es ist Mord“ ([Financial Times, 06.09.2025](https://capita.org/wp-content/uploads/2025/10/Polycrisis-%E2%80%94-is-this-the-sequel_.pdf), unsere Übersetzung). Aufgegeben hat er es nicht, auch 2026 arbeitet er damit, etwa am Abend mit Göpel ([[Zeitgeist/Adam Tooze und Maja Goepel — Die Polykrise#Toozes Einwand Wir wiederholen uns|Note]]).
+3. **2008 wurde die amerikanische Notenbank zum Kreditgeber letzter Instanz für die Welt, und es fiel kaum auf.** *Crashed* zeigt, wie sie anderen Zentralbanken über Tauschgeschäfte Dollar verschaffte und so das System stützte ([American Prospect, 18.01.2019](https://prospect.org/2019/01/18/whose-recovery-it/)). Das war für ihn keine bloße Technik: Das Politische an der politischen Ökonomie müsse man ernst nehmen, schreibt er im Buch.
+4. **Hitlers Krieg war auch eine Antwort auf den Aufstieg der USA.** Tooze liest ihn als Reaktion auf eine heraufziehende Vormacht, und Deutschland war nach seiner Rechnung von Anfang an zu schwach, um ihn zu gewinnen ([eigene Website](https://adamtooze.com/the-wages-of-destruction/); [sehepunkte 2007](https://sehepunkte.de/2007/10/12876.html)). Aus der Wirtschaft allein erklärt Tooze ihn nicht, die Ideologie behält bei ihm ihr eigenes Gewicht.
+5. **Klimapolitik braucht das Finanzministerium.** Ohne dessen Kontrolle gebe es „keine ernsthafte Klimapolitik“, schrieb er 2021 mit Joseph Stiglitz ([eigene Website](https://adamtooze.com/2021/10/27/it-would-be-a-mistake-to-grant-him-his-wish/), unsere Übersetzung). Inzwischen schaut er vor allem nach Osten: China sei die Klimakrise und zugleich ihre Lösung ([Guardian, 15.01.2026](https://www.theguardian.com/business/2026/jan/15/the-crisis-whisperer-how-adam-tooze-makes-sense-of-our-bewildering-age)).
+6. **Auf die Polykrise geben wir seit fast dreißig Jahren dieselbe Antwort, die grüne Modernisierung.** Eine bessere Alternative sieht er nicht. Er fragt, was sich in dieser Zeit verändert hat ([[Zeitgeist/Adam Tooze und Maja Goepel — Die Polykrise#Toozes Einwand Wir wiederholen uns|Note]], ▶ 40:24).
 
 ## Politische Einordnung
 
-- **Linksliberal, aber empirie- statt theoriegetrieben:** Tooze steht klar links der Mitte und schreibt für linke Magazine (Mitherausgeber von *Surplus*), doch er ist kein Ideologe. Seine Autorität speist sich aus Daten, Diagrammen und historischer Präzision, nicht aus einem geschlossenen theoretischen System.
-- **Anschlussfähig über das Spektrum hinweg:** Er wird von Linken als scharfer Kapitalismusanalytiker gelesen und zugleich von liberalen und konservativen Ökonomen als seriöser Strukturdenker geschätzt. Kritiker wie Bewunderer finden sich quer durchs Spektrum — ein seltener Fall in einer polarisierten Debatte.
-- **Kein Aktivist:** Tooze verschreibt keine Rezepte. Er diagnostiziert. Das macht ihn für manche zu vage, für viele aber gerade darum vertrauenswürdig.
+Er selbst nennt sich in *Crashed* einen „left-liberal historian“, dessen Loyalitäten zwischen England, Deutschland, der „Insel Manhattan“ und der EU geteilt seien (zitiert bei [Anderson 2019](https://adamtooze.com/wp-content/uploads/2019/10/Anderson-NLR-119-1.pdf)). Marxist ist er nicht, eine Theorie des 19. Jahrhunderts zum Maß aller Dinge zu machen, findet er bequem. Der Autor eines langen Porträts sieht ihn im letzten Jahrzehnt deutlich nach links gerückt ([Guardian, 15.01.2026](https://www.theguardian.com/business/2026/jan/15/the-crisis-whisperer-how-adam-tooze-makes-sense-of-our-bewildering-age)).
+
+Er mischt sich ein. 2019 hielt er auf Einladung von Chuck Schumer, dem Fraktionschef der Demokraten im US-Senat, einen Vortrag vor den Senatoren der Partei. Er riet, so erzählt er es, zu großen Investitionen, auch wenn die Schulden steigen ([Guardian, 15.01.2026](https://www.theguardian.com/business/2026/jan/15/the-crisis-whisperer-how-adam-tooze-makes-sense-of-our-bewildering-age)). 2021 warnte er mit Stiglitz vor einem Finanzminister Christian Lindner, die *Neue Zürcher Zeitung* riet, nicht auf die beiden zu hören ([NZZ, 28.10.2021](https://www.nzz.ch/meinung/der-andere-blick/stiglitz-und-tooze-warnen-vor-lindner-hoert-nicht-auf-sie-nzz-ld.1652558)).
+
+Kritik kommt von mehreren Seiten. Der marxistische Historiker Perry Anderson warf ihm vor, er steige mitten in die Ereignisse ein, ohne ihre Ursachen in der Struktur zu suchen, und sei von Amerika geblendet ([New Left Review 119, 2019](https://adamtooze.com/wp-content/uploads/2019/10/Anderson-NLR-119-1.pdf)). Den Sprung mitten hinein hat Tooze sich seither als Arbeitsweise zu eigen gemacht ([Guardian, 15.01.2026](https://www.theguardian.com/business/2026/jan/15/the-crisis-whisperer-how-adam-tooze-makes-sense-of-our-bewildering-age)). Andrew Stuttaford störte sich im konservativen *City Journal* am „schieren Umfang“ der Ideologie in *Shutdown* und nannte das Buch zugleich einen erstklassigen ersten Entwurf der Geschichte ([City Journal, 19.10.2021](https://www.city-journal.org/article/slanted-but-essential)).
 
 ## Verbindungen zu anderen Denkern
 
-### → [[DenkerVita/Yanis Varoufakis|Yanis Varoufakis]]
-Beide lesen 2008 als Epochenbruch und das Finanzsystem als härteste Machtstruktur der Gegenwart. Doch dort scheiden sich ihre Wege: Varoufakis ruft den Technofeudalismus aus und schreibt als kämpfender Politiker mit einer geschlossenen These, Tooze bleibt der abwägende Empiriker beim Strukturbefund. Die Diagnose teilen sie, den Sprung zur großen Erzählung macht nur einer.
-
-### → [[DenkerVita/Heiner Flassbeck|Heiner Flassbeck]]
-Flassbeck und Tooze denken die Eurokrise und die Rolle der Staatsverschuldung von der Makroökonomie her — Geld ist kein moralisches, sondern ein Steuerungsproblem. Flassbeck argumentiert normativer und keynesianisch-zugespitzt, Tooze historisch-global; wo Flassbeck Rezepte gegen die Austerität verschreibt, kartiert Tooze die Kräfteverhältnisse, ohne selbst zu verordnen.
-
-### → [[DenkerVita/Ulrike Herrmann|Ulrike Herrmann]]
-Herrmann und Tooze verbindet der Blick der Wirtschaftsjournalistin bzw. des -historikers auf die materiellen Grundlagen der Krise — beide misstrauen den glatten Wachstumserzählungen. Doch Herrmann zieht die radikalere Konsequenz (Schrumpfung, „grünes Schrumpfen"), während Tooze darauf besteht, dass Klimapolitik als Fiskal- und Investitionspolitik machbar bleibt. Wachstumskritik gegen Transformationsökonomie.
-
-### → [[DenkerVita/Claudia Kemfert|Claudia Kemfert]]
-Kemfert liefert die energieökonomische Seite von Toozes These „Klimapolitik ist Fiskalpolitik": Der grüne Umbau entscheidet sich an Investitionsvolumen und industrieller Struktur, nicht an Moral. Beide rechnen gegen die Illusion, Klimaschutz sei teuer und Nichtstun billig — Kemfert im Detail der Energiemärkte, Tooze im globalen Kapitalfluss.
-
-### → [[DenkerVita/Francesca Bria|Francesca Bria]]
-Toozes Frage „Wer kontrolliert die KI — Staat oder Konzern?" (Pentagon vs. Anthropic) trifft Brias Kernthema der digitalen und technologischen Souveränität. Beide lesen die KI- und Plattformmacht als Fortsetzung der Machtstruktur des Geldes mit anderen Mitteln; Bria denkt dabei stärker in politischen Gegenentwürfen (öffentliche Infrastruktur), Tooze im diagnostischen Strukturbefund.
-
-### → [[DenkerVita/Jörn Leonhard|Jörn Leonhard]]
-
-Dieselbe Neuordnung nach dem Ersten Weltkrieg, von Tooze aus Geld und amerikanischer Macht erzählt, von Leonhard (*Der überforderte Frieden*) aus den Erwartungen.
+- [[DenkerVita/Maja Goepel|Maja Göpel]] — In unseren Notes treffen sie zweimal aufeinander, 2024 und 2026. Sie sucht Ziele, auf die sich alle einigen können, er setzt auf Mehrheiten und Gegner ([[Adam Tooze — Krise und demokratische Gelegenheit#Therapie oder Politik — der Streit mit Göpel|Note]]).
+- [[DenkerVita/Edgar Morin|Edgar Morin]] — Von ihm stammt das Wort Polykrise. Tooze gedachte seiner im Juni 2026, zwölf Tage nach seinem Tod ([[Zeitgeist/Adam Tooze und Maja Goepel — Die Polykrise#Toozes Einwand Wir wiederholen uns|Note]]).
+- [[DenkerVita/Yanis Varoufakis|Yanis Varoufakis]] — Tooze las 2017 seinen Bericht über den griechischen Schuldenstreit. Die Drohung gegen die Europäische Zentralbank fand er genial, eher eine „schmutzige Bombe“ als eine Atomrakete, und ihm fehlte, was sie für Portugal, Spanien und Italien bedeutet hätte ([Tooze 2017](https://adamtooze.com/2017/07/01/reading-varoufakis-frustrated-strategist-greek-financial-deterrence/)).
+- [[DenkerVita/Isabella Weber|Isabella Weber]] — Sie geben *Surplus* gemeinsam heraus und lesen die Inflation von 2022 beide als Preisschock. Über die Folgen sind sie sich weniger einig ([[Isabella Weber — Antifaschistische Wirtschaftspolitik|Note]]).
+- [[DenkerVita/Heiner Flassbeck|Heiner Flassbeck]] — Zwei Blicke auf die Eurokrise. Flassbeck sucht die Ursache in den deutschen Löhnen, die zu lange zu niedrig waren. Tooze achtet darauf, wer über die Zeit verfügte: Berlin konnte warten, Athen und Madrid nicht ([[Adam Tooze — Krise und demokratische Gelegenheit#Ein „Nö“ zum Auftakt|Note]]). Die Gegenüberstellung ist unsere.
+- [[DenkerVita/Ulrike Herrmann|Ulrike Herrmann]] — Sie hält grünes Wachstum für eine Illusion und rechnet mit dem Schrumpfen. Er sieht zur grünen Modernisierung „keine bessere Alternative“.
+- [[DenkerVita/Francesca Bria|Francesca Bria]] — Beide beschäftigt das Verhältnis von Tech-Konzernen und amerikanischem Staat. Bria sieht sie zusammenrücken, Tooze zeigt am Fall Anthropic, wie der Staat eine Firma bestraft, die ihm Grenzen setzt. Brias Gegenentwurf ist eine eigene digitale Infrastruktur für Europa.
+- [[DenkerVita/Jörn Leonhard|Jörn Leonhard]] — Dieselbe Neuordnung nach dem Ersten Weltkrieg, von Tooze aus Geld und amerikanischer Macht erzählt, von Leonhard (*Der überforderte Frieden*) aus den Erwartungen.
 
 ## Gedankenwelten-Notes
 
-- [[Adam Tooze — Krise und demokratische Gelegenheit]] — Utopie-Konferenz Leuphana 2024: Mehrheit statt Konsens, Freund und Feind von links, Nostalgie vergangener Zukünfte; offener Streit mit Maja Göpel
-- [[Adam Tooze — Pentagon vs. Anthropic]] — KI-Kontrolle als Machtfrage zwischen Staat und Konzernen (Surplus-Interview)
-- [[Zeitgeist/Adam Tooze und Maja Goepel — Die Polykrise|Adam Tooze und Maja Göpel — Die Polykrise]] — Tooze zur Herkunft des Polykrise-Begriffs (Morin, Juncker) und zu seinem Zweifel, ob grüne Modernisierung als Antwort noch trägt
+- [[Zeitgeist/Adam Tooze und Maja Goepel — Die Polykrise|Adam Tooze und Maja Göpel — Die Polykrise]] — woher der Begriff kommt, und warum wir uns seit dreißig Jahren wiederholen (Surplus 2026)
+- [[Adam Tooze — Krise und demokratische Gelegenheit]] — Mehrheit statt Konsens, Freund und Feind von links, offener Streit mit Maja Göpel (Utopie-Konferenz, Leuphana 2024)
+- [[Adam Tooze — Pentagon vs. Anthropic]] — die Kontrolle über die KI als Machtfrage zwischen Staat und Konzern (Surplus 2026)

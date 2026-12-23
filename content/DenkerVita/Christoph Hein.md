@@ -75,4 +75,4 @@ Christoph Hein ist als FAZ-Journalist dem **liberal-konservativen Spektrum** zuz
 
 ## Gedankenwelten-Notes
 
-*(Aktuell keine Gedankenwelten-Notes zu Christoph Hein im Vault)*
+- [[Zeitgeist/Christoph Hein — Geooekonomie NEU DENKEN|Christoph Hein — Geoökonomie NEU DENKEN]] — sein Gespräch mit Maja Göpel über Dix, Röpke und Europas Platz
