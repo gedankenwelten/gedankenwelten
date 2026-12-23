@@ -432,7 +432,7 @@ Unser Einwand zum Bild vom Dach, dass dort längst auch Pensionsfonds und Sparer
 
 ### → [[Zeitgeist/Martin Andree - Monopole zerstoeren unsere Demokratie|Martin Andree — Monopole zerstören unsere Demokratie]]
 
-Andree nennt *The Sovereign Individual* „keine Verschwörungstheorie, sondern ein publiziertes Programm“. Göpel zieht eine ähnliche Grenze an anderer Stelle, bei der Oligarchie: Sie beruft sich auf beobachtbare Zahlungen statt auf einen geheimen Plan. Andree baut Monopole auf „abschaffbare Rechtsprivilegien“, Göpel und Pistor bauen Finanzprodukte auf Verträge; in beiden Fällen lässt sich herausnehmen, was gesetzt wurde (die Parallele ist unsere).
+Andree sagt über Bücher wie *The Sovereign Individual*, eine Verschwörungstheorie sei das nicht, sie hätten es „ja auch noch offen aufgeschrieben“. Göpel zieht eine ähnliche Grenze an anderer Stelle, bei der Oligarchie: Sie beruft sich auf beobachtbare Zahlungen statt auf einen geheimen Plan. Andree baut Monopole auf „abschaffbare Rechtsprivilegien“, Göpel und Pistor bauen Finanzprodukte auf Verträge; in beiden Fällen lässt sich herausnehmen, was gesetzt wurde (die Parallele ist unsere).
 
 ### → [[Zeitgeist/Kulturzeit — Warum sich die Tech-Elite mit Trump verbuendet|Kulturzeit — Warum sich die Tech-Elite mit Trump verbündet]]
 

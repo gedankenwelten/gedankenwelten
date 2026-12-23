@@ -197,7 +197,7 @@ Wie lange Vorsorge braucht, wenn die Krise vorbei ist, zeigt der Rhein. Nach dem
 - **[[Ray Dalio — Der grosse Zyklus und die Rechnung Amerikas#Was das Referat weglässt|Ray Dalio]]:** Ein starker CEO ist von einem Demagogen kaum zu unterscheiden, und der Übergang zur Autokratie geschieht meist innerhalb der Regeln.
 - **[[Herfried Muenkler — Die Sehnsucht nach Ordnung#Angst sucht sich ihre Gegenstände|Herfried Münkler]]:** Den Starken wählt man aus Angst, und gegen Angst ist die Mitte hilflos.
 - **[[Ardalan Ibrahim — Die Partei fuer Losdemokratie#Ein Fürst gegen die Aristokratie|Ardalan Ibrahim]]:** Seine eigene Partei führt er bewusst von oben, weil Basisdemokratie an der Wirklichkeit gescheitert sei.
-- **[[Martin Andree - Monopole zerstoeren unsere Demokratie#Ozonloch vs. Klimakrise — was eine zerstörte Öffentlichkeit kostet|Martin Andree]]:** Beim Ozonloch ermöglichte eine funktionierende Öffentlichkeit schnelles gemeinsames Handeln.
+- **[[Martin Andree - Monopole zerstoeren unsere Demokratie#Ozonloch vs. Klimakrise — was eine zerstörte Öffentlichkeit kostet|Martin Andree]]:** Beim Ozonloch habe eine funktionierende Öffentlichkeit gemeinsames Handeln möglich gemacht. In den USA stimmt das früh, Europa bremste zunächst.
 - **[[Christoph Hein — Geooekonomie NEU DENKEN#Europäische Wirtschaft in Asien — spielt sie überhaupt eine Rolle?|Christoph Hein]]:** China ist schnell ohne Abstimmungsschleifen, Europa langsam, aber mit Standards.
 
 </details>
@@ -297,7 +297,7 @@ Macht verdirbt vor allem dort, wo Rechenschaft fehlt: Brasilianische Bürgermeis
 - **[[phoenix — Orbán abgewählt#Warum ist Orbán so deutlich gescheitert?|Gawrich zu Ungarn]]:** Trotz gekaperter Institutionen scheiterte Orbán an Schulen, Krankenhäusern und Korruption. Die Abwahl blieb die letzte Rechenschaft.
 - **[[Denker/Michael Hartmann — Herkunft schlaegt Parteibuch#Wenn die Grenzen zwischen den Sektoren verschwimmen|Michael Hartmann]]:** Der direkte Wechsel aus der Wirtschaft in ein Ministeramt war in Deutschland siebzig Jahre lang fast unbekannt, jetzt sitzen zwei solche Fälle im Kabinett.
 - **[[Walther Ziegler — Popper in 60 Minuten#Die offene Gesellschaft — Falsifikation als politisches Prinzip|Karl Popper]]:** Demokratie heißt, eine Regierung ohne Blutvergießen loswerden zu können.
-- **[[Martin Andree - Monopole zerstoeren unsere Demokratie#Medien sind die Grundlage der Demokratie — und 60 % davon gehören zwei Konzernen|Martin Andree]]:** Über 60 Prozent der Öffentlichkeit laufen über zwei Konzerne, und die Kontrolle von Meinungsmacht fehlt ihnen.
+- **[[Martin Andree - Monopole zerstoeren unsere Demokratie#Medien sind die Grundlage der Demokratie — und über 60 % davon sind digital|Martin Andree]]:** Niemand dürfe allein bestimmen, wer ein Megafon bekommt. Genau das sieht er im digitalen Teil der Öffentlichkeit, den Alphabet und Meta beherrschten.
 
 - **[[Nico Semsrott — Bruessel sehen und sterben#Die zahnlosen Kontrolleure|Nico Semsrott]]:** Kontrollgremien, die Kontrolle nur simulieren.
 - **[[SPIEGEL TV — Spahns Maskendeal und das Spendendinner#Das Spendendinner 9.999 Euro pro Person|SPIEGEL TV]]:** 9.999 Euro pro Gast, einen Euro unter der Offenlegungsgrenze.

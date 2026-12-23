@@ -240,7 +240,7 @@ Hochschild erzählt von unten, was Clüver Ashbrook von oben datiert: den 30-jä
 
 ### → [[Zeitgeist/Martin Andree - Monopole zerstoeren unsere Demokratie]]
 
-Andree teilt die Diagnose der „Machtverklumpung“ aus Tech-Monopolen und Trump-Regierung, die Europa destabilisiert — und setzt Clüver Ashbrooks konkretem Europa-Programm (DSA/DMA verteidigen, Parteispendengesetze) seine Hoffnung entgegen: Diese Monopole stehen auf abschaffbaren Rechtsprivilegien. Wo Clüver Ashbrook den Überwachungsstaat als kaum aufhaltbar zeichnet, sagt Andree, wo der Hebel läge.
+Andree sieht Tech-Monopole und Trump-Regierung zu einer Macht „verklumpt“, wo Clüver Ashbrook streitende Konkurrenten beschreibt. Und er setzt Clüver Ashbrooks konkretem Europa-Programm (DSA/DMA verteidigen, Parteispendengesetze) seine Hoffnung entgegen: Diese Monopole stehen auf abschaffbaren Rechtsprivilegien. Wo Clüver Ashbrook den Überwachungsstaat als kaum aufhaltbar zeichnet, sagt Andree, wo der Hebel läge.
 
 ### → [[Zeitgeist/Thomas Fricke — Wie die Wirtschaftskrise den Rechten nützt (Surplus)]]
 

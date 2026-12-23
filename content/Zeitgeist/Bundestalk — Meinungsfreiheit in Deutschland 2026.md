@@ -230,7 +230,7 @@ Redeckers Analyse der faschistischen Ausnahmezustandsrhetorik — die Meinungsfr
 
 ### → [[Zeitgeist/Martin Andree - Monopole zerstoeren unsere Demokratie|Martin Andree — Monopole zerstören unsere Demokratie]]
 
-Die strukturelle Gegenthese zur deutschen Debatte: Andree zeichnet nach, wie das Meinungsfreiheits-Narrativ von den Techkonzernen erfunden und über Trump zu europäischen Rechtspopulisten gewandert ist — und dass die eigentliche Frage nicht ist, was gesagt werden darf, sondern wem das Forum gehört, in dem gesprochen wird.
+Die strukturelle Gegenthese zur deutschen Debatte: Andree zeichnet nach, wie das Meinungsfreiheits-Narrativ aus seiner Sicht von den Techkonzernen über Trump zu europäischen Rechtspopulisten gewandert ist — und dass die eigentliche Frage nicht ist, was gesagt werden darf, sondern wem das Forum gehört, in dem gesprochen wird.
 
 ### → [[Kai Ambos — Gaza, Sudan, Myanmar und der Genozid]]
 

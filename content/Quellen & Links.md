@@ -2359,6 +2359,7 @@ tags:
 | **Vortrag / Video** | [Monopole zerstören unsere Demokratie — Interview mit Prof. Dr. Martin Andree (Greenpeace Deutschland)](https://www.youtube.com/watch?v=fpSBIaRokTE) |
 | **Notiz** | [[Zeitgeist/Martin Andree - Monopole zerstoeren unsere Demokratie]] |
 | **DenkerVita** | [[DenkerVita/Martin Andree]] |
+| **Zur Überarbeitung (23.12.2026)** | [Andree 2025, *Social Sciences*](https://doi.org/10.3390/socsci14050303) · [Vermessung der digitalen Welt](https://vermessungderdigitalenwelt.de/) · [Vorschlag Andree/Peifer für den Medienstaatsvertrag](https://mstv2go.de/) · [Entwurf der Länder, September 2026](https://rundfunkkommission.rlp.de/fileadmin/rundfunkkommission/Dokumente/DMStV_2/Dokumente/2026-09-28_ANHOERUNG_DMStV_II_RFK.pdf) · [Landtag NRW, Anhörung 30.10.2025](https://www.landtag.nrw.de/portal/WWW/dokumentenarchiv/Dokument/MMA18-1039.pdf) · [Frankfurt, mit Georgios Gounalakis](https://www.youtube.com/watch?v=a5_Ejg6JCY8) |
 | **Transkript** | `Gedankenwelten/Transkripte/Andree_Monopole_Demokratie_Transkript.txt` |
 
 ## Arlie Hochschild — Stolen Pride

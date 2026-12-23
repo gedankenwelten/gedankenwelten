@@ -772,7 +772,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Mark Reicher|Mark Reicher]]** — Informatiker und Geopolitik-YouTuber (VisualPolitik DE, eigener Kanal, Podcast *Wertewesten*); lebt in Prag; Moderator von VisualPolitik DE 2020–2024, nach der Trennung Vorwurf an dessen Autoren, Kreml-Propaganda nicht mehr von der Wirklichkeit zu unterscheiden; im Streit mit Heinrich der Strengere („eiserner Besen" gegen Kreml-nahe Stimmen im öffentlich finanzierten Raum); Differenzierung statt Objektivität
 
-**[[DenkerVita/Martin Andree|Martin Andree]]** — Medienwissenschaftler, apl. Professor Universität zu Köln; BigTech-Monopole als Demokratiegefahr, „Machtverklumpung" aus Tech-Oligarchen und Trump-Regierung, Entflechtung nach Telekom-Vorbild; *Atlas der digitalen Welt* (2020), *Big Tech muss weg!* (2023, Günter-Wallraff-Sonderpreis)
+**[[DenkerVita/Martin Andree|Martin Andree]]** — Medienwissenschaftler, apl. Professor Universität zu Köln; zwanzig Jahre Marketing bei Henkel; misst, wie sich die Aufmerksamkeit im deutschen Netz verteilt, und will die Plattformen per Medienrecht öffnen; *Atlas der digitalen Welt* (2020), *Big Tech muss weg!* (2023, Sonderpreis beim Günter-Wallraff-Preis 2024), *Vermessung der digitalen Welt* (2026)
 
 **[[DenkerVita/Martin Winistoerfer|Martin Winistörfer]]** — Director AI Research bei Hexagon (Leica Geosystems, Heerbrugg/CH); KI auf Mess- und Geodaten — Reality Capture, Vertikalstruktur von Wäldern, autonome Fahrzeuge, Solarpotenzial ganzer Städte; Industriepraktiker ohne publiziertes Werk
 

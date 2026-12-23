@@ -104,7 +104,7 @@ Der Dortmund-Fan neben dem Schalker. El-Mafaalani bringt die Demografie ins Gesp
 
 ### → [[DenkerVita/Martin Andree|Martin Andree]]
 
-In Lüneburg verweist Brosda auf ihn als den, der Modelle zur Entflechtung der Plattformen ausgearbeitet hat. Andree belegt mit Zahlen, wie wenige Plattformen die digitale Öffentlichkeit beherrschen; Brosda verhandelt als Medienpolitiker der Länder die Staatsverträge, mit denen man ihnen beikommen müsste, und fragt, wie man eine Plattform aufknackt, wenn keine politische Einheit größer ist als sie.
+In Lüneburg verweist Brosda auf ihn als den, der Modelle gegen die Macht der Plattformen ausgearbeitet hat. Andree belegt mit Zahlen, wie wenige Plattformen die digitale Öffentlichkeit beherrschen; Brosda verhandelt als Medienpolitiker der Länder die Staatsverträge, mit denen man ihnen beikommen müsste, und fragt, wie man eine Plattform aufknackt, wenn keine politische Einheit größer ist als sie.
 
 ---
 

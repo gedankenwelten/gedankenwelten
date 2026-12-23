@@ -111,6 +111,7 @@ Er nennt sich Marxist und schränkt es im selben Atemzug ein: Marx habe seinen B
 - [[DenkerVita/Arnaud Orain|Arnaud Orain]] — Für Orain ist der Kapitalismus nicht gestorben, er ist in einen älteren Modus zurückgefallen, den der Monopole und Zölle. Die Gegenüberstellung ist unsere.
 - [[DenkerVita/Markus Gabriel|Markus Gabriel]] — Gabriel will den Kapitalismus ethisch erneuern, Varoufakis das Eigentum neu ordnen. Auch diese Brücke schlagen wir.
 - [[DenkerVita/Francesca Bria|Francesca Bria]] — Bria zeichnet nach, wie Tech-Konzerne Aufgaben des Staates übernehmen, und will öffentliche digitale Infrastruktur dagegensetzen. Varoufakis beschreibt dieselben Konzerne von der Ökonomie her.
+- [[DenkerVita/Martin Andree|Martin Andree]] — Der Medienwissenschaftler misst, was Varoufakis beschreibt, und braucht dafür kein neues Zeitalter: Für ihn sind es Monopole, die ein Gesetz öffnen kann. Die Gegenüberstellung ist unsere.
 
 ## Gedankenwelten-Notes
 

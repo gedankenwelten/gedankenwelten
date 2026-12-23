@@ -346,7 +346,7 @@ El-Mafaalanis Demografie, die er hier nur skizziert, ist dort ausgearbeitet, mit
 
 ### → [[Martin Andree - Monopole zerstoeren unsere Demokratie|Martin Andree — Monopole zerstören unsere Demokratie]]
 
-Brosda verweist am Ende auf Andree, der gleich nebenan spricht. Andree liefert die Zahlen zur Machtkonzentration, die Brosda in drei Schritten erzählt, und das Instrument, das ihm fehlt: Entflechtung und Interoperabilität statt eines Aufknackens von innen. Wo Brosda auf europäische Technologie hofft, setzt Andree auf Kartellrecht, und beide wissen, dass Europa bisher keines von beiden ernsthaft versucht hat.
+Brosda verweist am Ende auf Andree, der gleich nebenan spricht. Andree liefert die Zahlen zur Machtkonzentration, die Brosda in drei Schritten erzählt, und das Instrument, das ihm fehlt: freie Links, offene Standards und Haftung statt eines Aufknackens von innen. Wo Brosda auf europäische Technologie hofft, setzt Andree auf neue Regeln im Medienrecht.
 
 ### → [[Andreas Reckwitz — Fortschritt NEU DENKEN|Andreas Reckwitz — Fortschritt NEU DENKEN]]
 
