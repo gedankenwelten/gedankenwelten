@@ -301,7 +301,7 @@ Das Buch, das El-Mafaalani Marks auf der Bühne entgegenhält. Unter Fromms Form
 
 ### → [[Judith Mangelsdorf — Flourishing und Mattering|Judith Mangelsdorf — Flourishing und Mattering]]
 
-Mangelsdorfs Anti-Mattering, nicht gesehen oder für den eigenen Beitrag abgewiesen zu werden, ist Marks' erste Form der Scham, die Anerkennungsscham. Ihr Sohn hängt einen Zettel an die Tür, „Hier wohnt die Traurigkeit“, und sie geht hinein: Schambegleitung im Kleinen. Marks liefert die Zwischenstufe, die bei ihr fehlt. Das Nichtgesehenwerden allein kippt niemanden; erst die Scham, die daraus wird, lässt sich einsammeln.
+Mangelsdorfs Anti-Mattering, nicht gesehen oder für den eigenen Beitrag abgewiesen zu werden, ist Marks' erste Form der Scham, die Anerkennungsscham. Ihr Kind legt einen Zettel vor die Tür, „Hier wohnt die Traurigkeit und knetet“, und sie geht hinein: Schambegleitung im Kleinen. Marks liefert die Zwischenstufe, die bei ihr fehlt. Das Nichtgesehenwerden allein kippt niemanden; erst die Scham, die daraus wird, lässt sich einsammeln.
 
 ### → [[Christine Braehler — Selbstmitgefuehl, Scham und reife Liebe|Christine Brähler — Selbstmitgefühl, Scham und reife Liebe]]
 

@@ -720,7 +720,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Martin Buber|Martin Buber]]** — jüdischer Religionsphilosoph (1878–1965), Wien–Heppenheim–Jerusalem; *Ich und Du* (1923), das dialogische Prinzip, Erzähler des Chassidismus, Bibelverdeutschung mit Rosenzweig, Binationalist; „Der Mensch wird am Du zum Ich“
 
-**[[DenkerVita/Judith Mangelsdorf|Judith Mangelsdorf]]** — Psychologin und Glücksforscherin; erste volle Professorin für Positive Psychologie im deutschsprachigen Raum (DHGS Berlin, seit 2021), Direktorin der DGPP; Wachstum braucht kein Leid (Meta-Analyse zu posttraumatischem und postekstatischem Wachstum, IPPA-Dissertationspreis 2019), Flourishing und Languishing als zwei Kontinua, Mattering und Anti-Mattering, *No wellness without fairness*
+**[[DenkerVita/Judith Mangelsdorf|Judith Mangelsdorf]]** — Psychologin und Glücksforscherin; erste volle Professorin für Positive Psychologie im deutschsprachigen Raum (DHGS Berlin, seit 2021), Direktorin der DGPP; Braucht Wachstum Leid? (Meta-Analyse über 122 Studien: auch nach schönen Ereignissen, die Ursache bleibt offen; IPPA-Dissertationspreis 2019), Flourishing und Languishing als zwei Kontinua, Mattering und Anti-Mattering, *No wellness without fairness*
 
 **[[DenkerVita/Marie-Madeleine Maucourt|Marie-Madeleine Maucourt]]** — Genossenschaftspraktikerin, Direktorin der Union régionale des Scop Grand Est; begleitet Belegschaftsübernahmen wie Bergère de France (2024); partizipatives Management gegen den „knallharten Kapitalismus“
 

@@ -270,7 +270,7 @@ Klees „Feuerbachs Stuhl“ — Sehen kostet Zeit, weil das Werk geronnene Zeit
 
 ### → [[Judith Mangelsdorf — Flourishing und Mattering]]
 
-Die Positive Psychologie misst, was Rosa für unverfügbar erklärt. Mangelsdorfs *Mattering* — das Gefühl, dass die Welt eine andere ist, weil ich da bin — ist Resonanz aus der Gegenrichtung gedacht und in Skalen operationalisiert. Sie zitiert Rosa im Gespräch sogar selbst (immer auf dem Weg zum Flughafen). Die offene Frage geht an beide: Wenn Gelingen genau dort geschieht, wo wir es nicht verfügbar machen — was tut dann ein Fragebogen, der es erhebt, und ein Masterstudiengang, der es lehrt?
+Die Positive Psychologie misst, was Rosa für unverfügbar erklärt. Mangelsdorfs *Mattering* — das Gefühl, dass die Welt eine andere ist, weil ich da bin — ist Resonanz aus der Gegenrichtung gedacht und in Skalen operationalisiert. Im Gespräch bringt der Gastgeber Rosa ins Spiel (immer auf dem Weg zum Flughafen). Die offene Frage geht an beide: Wenn Gelingen genau dort geschieht, wo wir es nicht verfügbar machen — was tut dann ein Fragebogen, der es erhebt, und ein Masterstudiengang, der es lehrt?
 
 ### → [[Philipp Blom — Die Unterwerfung]]
 

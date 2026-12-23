@@ -1116,7 +1116,7 @@ tags:
 | **Notiz** | [[Geistesblitz/Judith Mangelsdorf — Flourishing und Mattering]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Mangelsdorf_Positive_Psychologie_Transkript.txt` |
 | **Vita** | [[DenkerVita/Judith Mangelsdorf]] |
-| **Buch (Hrsg.)** | *Positive Psychologie*, Beltz Juventa, angekündigt 25.02.2027 — 94 Kapitel, über 100 Forschende |
+| **Buch (Hrsg.)** | *Positive Psychologie*, Beltz Juventa, angekündigt für den 18.03.2027 — 93 Kapitel, fast 150 Beteiligte |
 
 ## Good News — Gute Nachrichten August 2026 Teil 2 (29.08.2026)
 

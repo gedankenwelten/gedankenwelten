@@ -48,6 +48,10 @@ Die Gedankenwelten (luc)
 
 ### Geistesblitz
 
+> **23.12.** — [[Geistesblitz/Judith Mangelsdorf — Flourishing und Mattering|Judith Mangelsdorf — Flourishing und Mattering]]
+>
+> Merkt es jemand, wenn du fehlst? Judith Mangelsdorf über das Gefühl, dass die Welt ohne einen eine andere wäre, und darüber, ob es gerecht verteilt ist.
+
 > **23.12.** — [[Geistesblitz/Silke Leopold — Bachs Weihnachtsoratorium|Silke Leopold — Bachs Weihnachtsoratorium]]
 >
 > Das Licht fällt auf die, die sonst niemand sieht, und zuerst erschrecken sie. Silke Leopold hört in Bachs Weihnachtsoratorium, für wen es scheint.
@@ -64,11 +68,7 @@ Die Gedankenwelten (luc)
 >
 > Er fand im Gehirn Anzeichen dafür, wie sich ein Mensch gleich entscheiden wird, Sekunden bevor der es selbst wusste. Warum der Hirnforscher John-Dylan Haynes den freien Willen trotzdem nicht begräbt.
 
-> **22.12.** — [[Geistesblitz/Wolfgang Fiedler — Geheimnisse des Vogelzugs|Wolfgang Fiedler — Geheimnisse des Vogelzugs]]
->
-> Ein Storch kam mit einem Pfeil aus Afrika zurück, und Europa ahnte, wohin die Vögel im Winter gehen. Zweihundert Jahre später tragen sie Sender, und wie sie den Weg finden, ist noch immer offen.
-
-> → *5 weitere in* [[Geistesblitz]]
+> → *6 weitere in* [[Geistesblitz]]
 
 ### Kultur
 
