@@ -384,11 +384,6 @@
      "aufrufe": 5
     },
     {
-     "pfad": "/DenkerVita/Felix-Benneckenstein",
-     "leser": 4,
-     "aufrufe": 4
-    },
-    {
      "pfad": "/Denker/Rutger-Bregman-Ist-der-Mensch-wirklich-gut",
      "leser": 3,
      "aufrufe": 8
@@ -400,6 +395,11 @@
     },
     {
      "pfad": "/Denker/Paul-Klee-Schoepferische-Konfession",
+     "leser": 3,
+     "aufrufe": 3
+    },
+    {
+     "pfad": "/DenkerVita/Felix-Benneckenstein",
      "leser": 3,
      "aufrufe": 3
     },

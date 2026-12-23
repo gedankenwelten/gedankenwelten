@@ -225,7 +225,8 @@ ssh <server> "cd ~/services/cortex && bash scripts/pull-and-rebuild.sh"
 ```
 
 Danach die fertige Note auf der Website öffnen, **immer in Firefox** (seit 22.12.2026: Ein unangemeldetes Chrome
-zählt in der Leserstatistik als Leser). Selbst prüfen in einem anderen Browser: `?nicht-zaehlen` an die Adresse hängen.
+zählt in der Leserstatistik als Leser). Firefox reicht, kein zusätzlicher Kontrollblick in Chrome (seit 23.12.2026): Ob die Seite
+steht, sagt `curl`. Nur wenn ein Layout zu prüfen ist, in einem anderen Browser mit `?nicht-zaehlen` an der Adresse.
 
 ```bash
 open -a Firefox "https://gedankenwelten.org/<Rubrik>/<Slug>"

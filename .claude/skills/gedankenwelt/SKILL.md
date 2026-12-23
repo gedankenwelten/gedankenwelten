@@ -1330,7 +1330,8 @@ Rückfall, wenn der Embed-Server des Mac nicht läuft: `ssh <server> "~/services
 > Kuratierung). Der Quellen-Ingest läuft daher über diesen manuellen Mac-Pfad.
 
 **Nur auf dem Mac:** Note in **Firefox** öffnen, nach dem Sync, nie in Chrome (seit 22.12.2026: Ein unangemeldetes Chrome
-zählt in der Leserstatistik als Leser). Selbst prüfen in einem anderen Browser: `?nicht-zaehlen` an die Adresse hängen.
+zählt in der Leserstatistik als Leser). Firefox reicht, kein zusätzlicher Kontrollblick in Chrome (seit 23.12.2026): Ob die Seite
+steht, sagt `curl`. Nur wenn ein Layout zu prüfen ist, in einem anderen Browser mit `?nicht-zaehlen` an der Adresse.
 
 **Pflicht:** Slug NIE „aus dem Kopf" bauen — immer den deterministischen One-Liner unten verwenden. Der häufigste Fehler ist, dass ` - ` (Space-Dash-Space) im Dateinamen zu `---` wird, weil die Mehrfach-Bindestrich-Kollabierung vergessen wird.
 
