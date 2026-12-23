@@ -2105,3 +2105,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Davide Moro
 **Status:** ✓ Vollanalyse — [[DenkerVita/Davide Moro]]
+
+## José Vicente Granado
+**Status:** ✓ Vollanalyse — [[DenkerVita/Jose Vicente Granado]]

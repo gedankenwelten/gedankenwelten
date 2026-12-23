@@ -200,6 +200,10 @@ Maio ergänzt mit dem Begriff der **Gemeinschaftlichkeit**:
 
 Krauthausens „Jeder von uns stirbt behindert“ ist ihre geteilte Verletzbarkeit im Alltag — mit dem Zusatz, dass gegen Schmerz kein Aufzug hilft.
 
+### → [[Kultur/ARTE Re — Ein Dorf laesst seine Alten nicht im Stich#Wo ist Herminia?|ARTE Re — Ein Dorf lässt seine Alten nicht im Stich]]
+
+Ein Sozialarbeiter in einem spanischen Dorf will die Alten so betreuen, wie sie es wollen, und sucht dann stundenlang nach einer Vierundachtzigjährigen, die spazieren gegangen ist. Die Nähe zu Maio sehen wir.
+
 ---
 
 ## Weiterführende Quellen

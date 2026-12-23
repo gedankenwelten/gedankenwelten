@@ -306,6 +306,10 @@ Die Stimmen dort streiten darüber, ob jemand sich selbst zu viel wegnimmt, wenn
 
 Auch Jérômes Kinder wollten nicht übernehmen, was seit sechs Generationen in der Familie war. Er hat den Hof zwei jungen Leuten von außen gegeben und glaubt, dass seine Vorfahren damit zufrieden wären.
 
+### → [[Kultur/ARTE Re — Ein Dorf laesst seine Alten nicht im Stich#Wo ist Herminia?|ARTE Re — Ein Dorf lässt seine Alten nicht im Stich]]
+
+Auch Herminia, 84, will in ihrem Dorf bleiben. Dort hat ein Verein ein Haus eingerichtet, in dem sie abends schläft und morgens wieder losgeht.
+
 ---
 
 ## Weiterdenken

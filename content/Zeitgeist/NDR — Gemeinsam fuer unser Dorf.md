@@ -271,6 +271,10 @@ Die Kehrseite des Ehrenamts, das eine Lücke füllt: Bei den Tafeln ist aus der 
 
 Dasselbe Bedürfnis in der Großstadt: ein Ort, an dem man mit Leuten ins Reden kommt, die man sonst nur im Vorbeigehen sieht. In Frankfurt-Bockenheim ist es ein Hof mit Zelten und Holztischen.
 
+### → [[Kultur/ARTE Re — Ein Dorf laesst seine Alten nicht im Stich#Ein Hut auf dem Tisch|ARTE Re — Ein Dorf lässt seine Alten nicht im Stich]]
+
+Im spanischen Pescueza trägt ein Verein von etwa hundert Leuten ein Altenzentrum. Als die Region 70.000 Euro strich, ging es darum, wo die Alten wohnen.
+
 ---
 
 ## Weiterdenken

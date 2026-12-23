@@ -7,6 +7,17 @@ tags:
 ---
 
 
+## ARTE Re: — Ein Dorf lässt seine Alten nicht im Stich
+
+| | |
+|---|---|
+| **Reportage** | [Ein Dorf lässt seine Alten nicht im Stich](https://www.youtube.com/watch?v=ryLMrq89wl8) (ARTE Re:, Diana Deutschle, hr 2024, 30 Min., auf YouTube seit 21.05.2026) · [ARTE-Mediathek](https://www.arte.tv/de/videos/115493-004-A/re-ein-dorf-laesst-seine-alten-nicht-im-stich/) mit spanischem Ton |
+| **Das Dorf** | [Amigos de Pescueza](https://www.amigosdepescueza.org/) · [65ymás, 2024, zum gestrichenen Zuschuss](https://www.65ymas.com/sociedad/pescueza-proyecto-mayores-luchan-fin-apoyo-junta-extremadura_58215_102.html) · [COPE, Juli 2026](https://www.cope.es/emisoras/extremadura/caceres-provincia/caceres/noticias/pescueza-busca-inversores-casas-domoticas-envejecer-corazon-caceres-20260713_3403580.html) |
+| **Granado selbst** | [Vortrag 2025](https://www.youtube.com/watch?v=GsNXSsitLrc) · [Gespräch in der Kneipe, um 2016](https://www.youtube.com/watch?v=h3fJ_fLoaWg) |
+| **Forschung** | [Langer & Rodin 1976](https://doi.org/10.1037/0022-3514.34.2.191) |
+| **Notiz** | [[Kultur/ARTE Re — Ein Dorf laesst seine Alten nicht im Stich]] · [[DenkerVita/Jose Vicente Granado]] |
+| **Transkript** | `Gedankenwelten/Transkripte/ARTERe_Pescueza_Transkript.txt` · Untertitel des Senders: `…_UT_deutsch.txt`, `…_UT_spanisch.txt` |
+
 ## Hessischer Rundfunk — Solidarisch kochen in der Ada-Kantine
 
 | | |

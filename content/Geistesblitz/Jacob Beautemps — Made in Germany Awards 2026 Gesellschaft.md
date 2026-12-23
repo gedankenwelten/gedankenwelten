@@ -321,6 +321,10 @@ Zweifach verbunden. Weigel-Jech erklärt deutsche Präzisionstechnik mit Mensche
 ### → [[Denker/Xiang Biao — Das Nahe ist verschwunden#Taub für den Schmerz: KI und Einsamkeit|Xiang Biao — Das Nahe ist verschwunden]]
 Was die Jury bei halloHelga fürchtet, hat der Anthropologe Xiang Biao in ein Bild gefasst: Einsamkeit sei ein Schmerz und damit ein Alarm, und eine KI, die das emotionale Bedürfnis sofort stillt, mache taub für ihn; gemessen hat er das nicht, aber es ist die Frage, die eine Studie zu Helga stellen müsste.
 
+### → [[Kultur/ARTE Re — Ein Dorf laesst seine Alten nicht im Stich#Wo ist Herminia?|ARTE Re — Ein Dorf lässt seine Alten nicht im Stich]]
+
+In einem spanischen Dorf geht der Sozialarbeiter selbst los, wenn die alte Frau nicht auftaucht. Dort kennt allerdings auch jeder jeden.
+
 ---
 
 ## Weiterdenken

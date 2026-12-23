@@ -28,6 +28,10 @@ Die Gedankenwelten (luc)
 >
 > Ein Bauer hat keine Kinder, die den Hof wollen, zwei junge Leute haben keinen Hof. Im Aveyron finden sie zusammen, und dann kommt die Bank. Wem gehört das Land, von dem alle essen?
 
+> **23.12.** — [[Kultur/ARTE Re — Ein Dorf laesst seine Alten nicht im Stich|ARTE Re — Ein Dorf lässt seine Alten nicht im Stich]]
+>
+> Herminia ist 84 und hat keine Zeit. In Pescueza, einem Dorf mit rund 150 Leuten, sollen die Alten bleiben können, solange es irgend geht. Was es braucht, damit am Tisch niemand fehlt.
+
 > **23.12.** — [[Kultur/ARTE Re — Italiens neue Landwirte|ARTE Re — Italiens neue Landwirte]]
 >
 > Zwei Freunde aus einer Karosseriewerkstatt räumen Brombeeren aus einem Hang bei Genua, ein Anthropologe streitet in Rom um 22 Hektar. Keiner von ihnen hat einen Hof geerbt, und reich wird auch keiner.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Ein Arzt von 81 Jahren reitet im georgischen Hochgebirge zu seinen Kranken. Seine eigene Frau liegt krank im Tal und möchte, dass er kommt. Er weiß das, und er bleibt.
 
-> **22.12.** — [[Kultur/Hans Maggi — Das Knie und das Meer|Hans Maggi — Das Knie und das Meer]]
->
-> Ein Portemonnaie bleibt am See liegen, ein Knie streikt, eine Wäscheleine hilft. Von Bozen bis an die kroatische Küste, und zwei Frauen im Supermarkt sehen, dass etwas nicht stimmt.
-
-> → *3 weitere in* [[Kultur]]
+> → *4 weitere in* [[Kultur]]
 
 ### Zeitgeist
 

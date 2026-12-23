@@ -242,6 +242,10 @@ In Harmstorf südlich von Hamburg retten zweihundert Leute ihren Gasthof, weil e
 
 Eine Telefonseelsorgerin darf niemandem erzählen, dass sie eine ist, und erfährt selten, was aus den Anrufern wird. Gerd sieht seine Gäste kauen. Beide geben Zeit her, und bei beiden kommt etwas zurück. Beim einen ist es ein Grinsen, bei der anderen eine Nachricht an der Pinnwand.
 
+### → [[Kultur/ARTE Re — Ein Dorf laesst seine Alten nicht im Stich#Ein Kuss vor dem Frühstück|ARTE Re — Ein Dorf lässt seine Alten nicht im Stich]]
+
+Die andere Note zu diesem Abend. In einem spanischen Dorf mit rund 150 Einwohnern sitzen die Alten am selben Tisch wie ihre Nachbarinnen von früher, und ein Verein sorgt dafür, dass sie bleiben können, solange es geht.
+
 ---
 
 ## Weiterdenken

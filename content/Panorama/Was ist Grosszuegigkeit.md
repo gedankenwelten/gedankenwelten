@@ -234,6 +234,7 @@ Zu viel kann es auch für die Gruppe werden: Wo Kooperierende Trittbrettfahrer n
 | 22.12.2026 | [[Zeitgeist/Ruben Mawick — Als Sanitaeter an der Ukraine-Front#Nachbesprechung|Ruben Mawick — Als Sanitäter an der Ukraine-Front]] | Wann wird Großzügigkeit zu viel: Schmidbauers eigene Klarstellung zum Helfersyndrom, Helfersyndrom-Messung (Maringgele 2023), außergewöhnliche Altruisten (Rhoads 2023), Beschwerden bei Freiwilligen (Thormar 2010) |
 | 22.12.2026 | [[Kultur/ARTE Fernweh — Der alte Arzt und sein Pferd#Nachbesprechung|ARTE Fernweh — Der alte Arzt und sein Pferd]] | Wann wird Großzügigkeit zu viel: der Fremde oder die eigene Frau, Sartres Schüler, Camus’ Arzt, Levinas’ Dritter, Urteil über Helfer (McManus 2020) |
 | 23.12.2026 | [[Kultur/hr — Solidarisch kochen in der Ada-Kantine#Warum niemand etwas beweisen muss|hr — Solidarisch kochen in der Ada-Kantine]] | Beginnt Großzügigkeit, wo der Anspruch endet: Wer sein Recht nicht einfordert (Buslei u. a. 2019, Friedrichsen u. a. 2018), und ein Tisch, an dem niemand etwas nachweisen muss |
+| 23.12.2026 | [[Kultur/ARTE Re — Ein Dorf laesst seine Alten nicht im Stich#Was der Film nicht erzählt|ARTE Re — Ein Dorf lässt seine Alten nicht im Stich]] | Kann eine Gesellschaft großzügig sein: ein Dorf versorgt seine Alten, und ein Teil davon hing an einem Zuschuss, den die neue Regionalregierung nicht mehr in den Haushalt schrieb |
 
 ---
 

@@ -378,6 +378,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Anke Graness|Anke Graneß]]** — Philosophin in Hildesheim (Afrika, interkulturelle Philosophie, Philosophiegeschichte), schreibt die Geschichte der Philosophie von Afrika aus neu und denkt über relationale Ontologien nach; *Philosophie in Afrika* (2023)
 
+**[[DenkerVita/Jose Vicente Granado|José Vicente Granado]]** — Früher Priester, 2007–2019 Bürgermeister von Pescueza in der Extremadura; Miterfinder des Projekts „Quédate con nosotros“, mit dem ein Dorf seine Alten selbst versorgt
+
 **[[DenkerVita/Franziska Goerlitz|Franziska Görlitz]]** — Juristin der Gesellschaft für Freiheitsrechte; Verfassungsbeschwerden gegen Palantir-Datenanalyse bei der Polizei, warnt vor Diensten mit operativen Befugnissen ohne wirksame Kontrolle
 
 **[[DenkerVita/Jenny Guenther|Jenny Günther]]** — Podcasterin („Einmischen! Politik Podcast“, seit 2018) und Beamtin aus Brandenburg; früher CDU, dann AfD, machte 2017 ihren Austritt öffentlich; tritt für ein AfD-Verbot ein und sieht das Problem dabei

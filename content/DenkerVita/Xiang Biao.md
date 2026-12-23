@@ -84,6 +84,7 @@ Eine deutsche Buchübersetzung kennt die Deutsche Nationalbibliothek nicht (Abfr
 - [[DenkerVita/Judith Mangelsdorf|Judith Mangelsdorf]] — Mattering, „diese Welt ist eine andere, weil ich da bin“, ist die Gegenformel zu Xiangs „the world does not need me“; beide wehren sich dagegen, Beziehungen zum Mittel zu machen (bei ihm „joy is joy“).
 - [[DenkerVita/Simone Weil|Simone Weil]] — Weils Entwurzelung, für sie die Krankheit der Moderne, und Xiangs verschwundenes Nahes beschreiben einen verwandten Verlust; Weil warnt, Entwurzelte entwurzelten andere, Xiang, wer nicht mehr mit sich sein könne, mache andere zu Werkzeugen (so unsere Verbindung, Xiang nennt Weil nicht).
 - [[DenkerVita/Zhao Tingyang|Zhao Tingyang]] — Zwei chinesische Denker, die das vereinzelte Subjekt verwerfen, aus entgegengesetzter Richtung: Zhao baut eine Ordnung der Koexistenz von der Welt her, Xiang beginnt bei den ersten fünfhundert Metern; Xiangs Forderung, die Höhe und das Feine zusammenzudenken, spannt beide zusammen (unsere Einordnung, keiner nennt den anderen).
+- [[DenkerVita/Jose Vicente Granado|José Vicente Granado]] — Was Xiang in den Hochhäusern vermisst, gibt es in Granados spanischem Dorf noch: Dort kenne man voneinander sogar die Marke der Unterwäsche, sagt er. Von Xiang spricht er nicht, die Brücke ist unsere
 
 ## Gedankenwelten-Notes
 

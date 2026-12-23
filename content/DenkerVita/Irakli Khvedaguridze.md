@@ -83,6 +83,7 @@ Ein Buch hat er nicht geschrieben, und einen eigenen Kanal haben wir nicht gefun
 
 - **[[DenkerVita/Ruben Mawick|Ruben Mawick]]** — Der eine fuhr als Freiwilliger an die Front in der Ukraine, der andere reitet zu Hirten. Beide gehen dorthin zurück, wo sie sich gebraucht wissen, und beide wollen aufhören, wenn die eigene Kraft nicht mehr reicht.
 - **[[DenkerVita/Emmanuel Levinas|Emmanuel Levinas]]** — Der Philosoph denkt vom Anspruch des Anderen her und kennt auch den Dritten, dessentwegen man abwägen muss. Khvedaguridze steckt mitten in dieser Rechnung. Die Nähe ist unsere Beobachtung.
+- **[[DenkerVita/Jose Vicente Granado|José Vicente Granado]]** — Auch er ging zurück in das Dorf seiner Kindheit, mit dreißig, und wollte dort einen Ort schaffen, an dem die Alten bleiben können. Khvedaguridze ist oben im Winter allein. Den Vergleich ziehen wir.
 
 ## Gedankenwelten-Notes
 

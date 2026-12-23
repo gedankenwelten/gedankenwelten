@@ -391,6 +391,10 @@ Ob eine Antwort einen Unterschied macht, unterscheidet zwei KI-Erfindungen für 
 ### → [[Denker/Xiang Biao — Das Nahe ist verschwunden#Drei Wurzeln der Einsamkeit|Xiang Biao — Das Nahe ist verschwunden]]
 Mattering von der anderen Seite: Der Anthropologe Xiang Biao beschreibt Arbeiter, die der Welt nicht mehr sagen können, was sie sind, bis zum Gefühl „the world does not need me“, und eine Jugend, die in ein Tal ruft, das nicht einmal ein Echo gibt; Mangelsdorf misst das Gefühl im Einzelnen, Xiang liest es als Spur einer Verschiebung in Arbeit, Menschenbild und Geräten.
 
+### → [[Kultur/ARTE Re — Ein Dorf laesst seine Alten nicht im Stich#Bis halb eins|ARTE Re — Ein Dorf lässt seine Alten nicht im Stich]]
+
+Für alte Menschen gebe es keine bessere Therapie, als sich nützlich zu fühlen, sagt ein Sozialarbeiter in Spanien. Mit Mangelsdorf gelesen, fragt man nach denen, die nichts mehr beitragen können.
+
 ---
 
 ## Weiterdenken
