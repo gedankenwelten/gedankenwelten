@@ -2273,6 +2273,16 @@ tags:
 | **Zur Einordnung** | [Visit Kraljevica: tunere](https://www.visitkraljevica.hr/en/tunere-eng/) · [Trentino Cultura: Forte di Civezzano](https://www.cultura.trentino.it/Luoghi/Tutti-i-luoghi-della-cultura/Fortificazioni/Forte-di-Civezzano) · [EU-Kommission: Binnengrenzkontrollen](https://home-affairs.ec.europa.eu/policies/schengen/schengen-area/temporary-reintroduction-border-control_en) |
 | **Transkripte** | `Gedankenwelten/Transkripte/HansMaggi_Rueckenwind_3_Italien_Transkript.txt` · `…_4_Slowenien_Kroatien_Transkript.txt` (dazu Whisper-Abschrift und Sprecher-Datei) |
 
+## Hans Maggi — Geradeaus, no problem (Rückenwind, Etappe 3)
+
+| | |
+|---|---|
+| **Videos** | [Insel-Hopping in Kroatien — Fahrradweltreise Kroatien [#5]](https://www.youtube.com/watch?v=oOVgfJy0Yk4) · [Bosnien-Herzegowina & Montenegro — Fahrradreise Balkan [#6]](https://www.youtube.com/watch?v=E6D_aQgaYVM) (Aufnahmen März 2023) |
+| **Notiz** | [[Hans Maggi — Geradeaus, no problem]] |
+| **DenkerVita** | [[DenkerVita/Hans Maggi]] |
+| **Zur Einordnung** | [ICTY: Urteilsverkündung Prlić u. a.](https://www.icty.org/x/cases/prlic/trans/en/130529IT.htm) · [Islamische Gemeinde Stolac](https://miz-stolac.ba/o-nama/) · [Minenbericht Bosnien für 2023](https://www.apminebanconvention.org/fileadmin/_APMBC-DOCUMENTS/Art7Reports/2024-Bosnia-and-Herzegovina-Art7Report-for2023.pdf) · [Eurostat: BIP je Einwohner in Kaufkraft](https://ec.europa.eu/eurostat/databrowser/view/tec00114/default/table?lang=en) |
+| **Transkripte** | `Gedankenwelten/Transkripte/HansMaggi_Rueckenwind_5_Kroatien_Inseln_Transkript.txt` · `…_6_Bosnien_Montenegro_Transkript.txt` (dazu Whisper-Abschrift und Sprecher-Datei) |
+
 ## Hans Maggi — Kurdistan im Nordirak
 
 | | |

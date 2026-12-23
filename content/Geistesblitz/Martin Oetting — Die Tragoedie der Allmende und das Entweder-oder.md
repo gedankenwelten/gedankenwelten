@@ -329,6 +329,10 @@ Der Ökonom Johannes Euler erzählt Hardin und Ostrom als zweite von drei „Ver
 
 Ein Stück Land zwischen Markt und Staat, an dem man die Mühe sehen kann: Der Boden gehört der Stadt Rom, die Arbeit macht eine Genossenschaft, und picknicken darf, wer will.
 
+### → [[Kultur/Hans Maggi — Geradeaus, no problem#Gerade hoch|Hans Maggi — Geradeaus, no problem]]
+
+Der offene Zugang, vom Fahrrad aus gesehen: Auf einer Hochebene in Bosnien suchen zwei Weltreisende einen Zeltplatz und finden eine Müllhalde. Was niemandem gehöre, da liege Müll drauf, heißt es im Video. Dass darin Oettings Unterschied zwischen Niemandsland und Allmende steckt, ist unsere Lesart.
+
 ---
 
 ## Weiterdenken

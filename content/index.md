@@ -112,11 +112,11 @@ Die Gedankenwelten (luc)
 >
 > In Frankfurt kochen Freiwillige aus gerettetem Gemüse für alle, die kommen, und bringen ihnen das Essen an den Tisch. Eine Reporterin hilft sieben Tage mit und lernt, wer hier wen satt macht.
 
-> **22.12.** — [[Kultur/ARTE Fernweh — Der alte Arzt und sein Pferd|ARTE Fernweh — Der alte Arzt und sein Pferd]]
+> **23.12.** — [[Kultur/Hans Maggi — Geradeaus, no problem|Hans Maggi — Geradeaus, no problem]]
 >
-> Ein Arzt von 81 Jahren reitet im georgischen Hochgebirge zu seinen Kranken. Seine eigene Frau liegt krank im Tal und möchte, dass er kommt. Er weiß das, und er bleibt.
+> Ein Boot will keine Fahrräder, ein Weg bricht ab, und ein Fremder zeigt trotzdem nach vorn. Über die kroatischen Inseln durch Bosnien nach Montenegro, mit einem Knie, dem es langsam besser geht.
 
-> → *4 weitere in* [[Kultur]]
+> → *5 weitere in* [[Kultur]]
 
 ### Panorama
 

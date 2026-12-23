@@ -297,6 +297,10 @@ halloHelga ist eine KI-Stimme, die alleinlebende ältere Menschen anruft. Sie so
 
 *Ich bin, weil wir sind*, zitiert Brownlee aus der afrikanischen Philosophie und geht weiter. Die Philosophin Anke Graneß bleibt bei solchen Sätzen stehen und fragt, woher sie kommen und was sie verlangen. Brownlee leitet aus der Verbundenheit ein Recht des Einzelnen ab. Graneß greift den Einwand auf, solche Ethiken könnten den Einzelnen der Gemeinschaft unterordnen. Zusammen gelesen sind das zwei Seiten derselben Frage, das ist unsere Lesart.
 
+### → [[Kultur/Hans Maggi — Geradeaus, no problem#Neunzig Kilometer|Hans Maggi — Geradeaus, no problem]]
+
+Brownlees kleine Verbindung, unbeabsichtigt gefilmt: Nach neunzig Kilometern Gegenwind sagt eine Radreisende in Podgorica, was es zu essen gibt, und die zwei können vor Lachen nicht mehr aufhören. Einen Witz hat keiner gemacht. Die Brücke ist unsere.
+
 ---
 
 ## Weiterdenken

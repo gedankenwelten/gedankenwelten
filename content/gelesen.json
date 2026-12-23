@@ -5,8 +5,8 @@
  "pfade": [
   {
    "pfad": "/DenkerVita/Hans-Maggi",
-   "leser": 209,
-   "aufrufe": 238
+   "leser": 212,
+   "aufrufe": 241
   },
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
@@ -25,8 +25,8 @@
   },
   {
    "pfad": "/DenkerVita/Stephan-Bartunek",
-   "leser": 64,
-   "aufrufe": 68
+   "leser": 63,
+   "aufrufe": 67
   },
   {
    "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
@@ -80,8 +80,8 @@
   },
   {
    "pfad": "/Denker/Simone-Weil-Aufmerksamkeit,-die-seltenste-Grosszuegigkeit",
-   "leser": 14,
-   "aufrufe": 19
+   "leser": 15,
+   "aufrufe": 20
   },
   {
    "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
@@ -310,8 +310,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 121,
-     "aufrufe": 140
+     "leser": 124,
+     "aufrufe": 143
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -364,14 +364,14 @@
      "aufrufe": 8
     },
     {
-     "pfad": "/Geistesblitz/Judith-Mangelsdorf-Flourishing-und-Mattering",
-     "leser": 8,
-     "aufrufe": 8
-    },
-    {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
      "leser": 7,
      "aufrufe": 8
+    },
+    {
+     "pfad": "/Geistesblitz/Judith-Mangelsdorf-Flourishing-und-Mattering",
+     "leser": 7,
+     "aufrufe": 7
     },
     {
      "pfad": "/DenkerVita/Valentina-Chiofalo",
@@ -455,6 +455,11 @@
     },
     {
      "pfad": "/Denker/Roberto-Simanowski-Sprachmaschinen",
+     "leser": 2,
+     "aufrufe": 2
+    },
+    {
+     "pfad": "/Denker/Simone-Weil-Aufmerksamkeit,-die-seltenste-Grosszuegigkeit",
      "leser": 2,
      "aufrufe": 2
     },
@@ -602,11 +607,6 @@
      "pfad": "/DenkerVita/Blaise-Pascal",
      "leser": 1,
      "aufrufe": 2
-    },
-    {
-     "pfad": "/DenkerVita/Dagmar-Simonsen",
-     "leser": 1,
-     "aufrufe": 2
     }
    ]
   },
@@ -615,8 +615,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 209,
-     "aufrufe": 238
+     "leser": 212,
+     "aufrufe": 241
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -635,8 +635,8 @@
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
-     "leser": 64,
-     "aufrufe": 68
+     "leser": 63,
+     "aufrufe": 67
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
@@ -690,8 +690,8 @@
     },
     {
      "pfad": "/Denker/Simone-Weil-Aufmerksamkeit,-die-seltenste-Grosszuegigkeit",
-     "leser": 14,
-     "aufrufe": 19
+     "leser": 15,
+     "aufrufe": 20
     },
     {
      "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
@@ -925,8 +925,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 324,
-     "aufrufe": 361
+     "leser": 327,
+     "aufrufe": 364
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1064,6 +1064,11 @@
      "aufrufe": 23
     },
     {
+     "pfad": "/Denker/Simone-Weil-Aufmerksamkeit,-die-seltenste-Grosszuegigkeit",
+     "leser": 20,
+     "aufrufe": 25
+    },
+    {
      "pfad": "/DenkerVita/Albert-Camus",
      "leser": 20,
      "aufrufe": 21
@@ -1072,11 +1077,6 @@
      "pfad": "/Zeitgeist/Koschi-Politik-Trump-von-FOX-und-Netanyahu-in-die-Ecke-gedraengt",
      "leser": 20,
      "aufrufe": 20
-    },
-    {
-     "pfad": "/Denker/Simone-Weil-Aufmerksamkeit,-die-seltenste-Grosszuegigkeit",
-     "leser": 19,
-     "aufrufe": 24
     },
     {
      "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
@@ -1230,8 +1230,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 324,
-     "aufrufe": 361
+     "leser": 327,
+     "aufrufe": 364
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1369,6 +1369,11 @@
      "aufrufe": 23
     },
     {
+     "pfad": "/Denker/Simone-Weil-Aufmerksamkeit,-die-seltenste-Grosszuegigkeit",
+     "leser": 20,
+     "aufrufe": 25
+    },
+    {
      "pfad": "/DenkerVita/Albert-Camus",
      "leser": 20,
      "aufrufe": 21
@@ -1377,11 +1382,6 @@
      "pfad": "/Zeitgeist/Koschi-Politik-Trump-von-FOX-und-Netanyahu-in-die-Ecke-gedraengt",
      "leser": 20,
      "aufrufe": 20
-    },
-    {
-     "pfad": "/Denker/Simone-Weil-Aufmerksamkeit,-die-seltenste-Grosszuegigkeit",
-     "leser": 19,
-     "aufrufe": 24
     },
     {
      "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
@@ -1530,8 +1530,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 175,
-     "aufrufe": 175
+     "leser": 177,
+     "aufrufe": 177
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -1550,8 +1550,8 @@
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
-     "leser": 53,
-     "aufrufe": 53
+     "leser": 52,
+     "aufrufe": 52
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
@@ -1644,6 +1644,11 @@
      "aufrufe": 6
     },
     {
+     "pfad": "/Denker/Simone-Weil-Aufmerksamkeit,-die-seltenste-Grosszuegigkeit",
+     "leser": 6,
+     "aufrufe": 6
+    },
+    {
      "pfad": "/DenkerVita/Hartmut-Rosa",
      "leser": 5,
      "aufrufe": 5
@@ -1700,11 +1705,6 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Jessen",
-     "leser": 5,
-     "aufrufe": 5
-    },
-    {
-     "pfad": "/Denker/Simone-Weil-Aufmerksamkeit,-die-seltenste-Grosszuegigkeit",
      "leser": 5,
      "aufrufe": 5
     },
