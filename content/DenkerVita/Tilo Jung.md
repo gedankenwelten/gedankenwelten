@@ -104,6 +104,7 @@ Seine Stärke liegt nach unserer Einschätzung im Format selbst. Drei Stunden oh
 - [[DenkerVita/Maurice Hoefgen]] — Beide fordern eine radikale Wirtschaftsreform, Höfgen über Staatsausgaben aus der Sicht der Modern Monetary Theory, Jung über Umverteilung und Vergesellschaftung; Höfgen stellte in Folge 612 die Zuschauerfragen
 - [[DenkerVita/Heiner Flassbeck]] — Teilt die Diagnose der Nachfragekrise und Vermögensungleichheit; Flassbeck ist keynesianischer Ökonom, Jung politischer Journalist
 - [[DenkerVita/Veronika Grimm|Veronika Grimm]] — Gast in Folge 612 (2022), dreieinhalb Stunden Streit über Wachstum, Suffizienz, Fracking und die reichsten Familien; Jung hält ihr die Erbschaftsteuer vor, die sie am Ende selbst erhöhen würde.
+- [[DenkerVita/Julian Reichelt|Julian Reichelt]] — Auch er sagt offen, wo er steht, nur auf der anderen Seite: „klar rechts“. Beide haben eine politische Agenda zu anderer Gelegenheit bestritten. Ob Offenheit dem Publikum hilft, fragt die Nachbesprechung unserer [[Zeitgeist/ZAPP — Wie gross ist NIUS wirklich#Parteiisch, aber offen?|ZAPP-Note]].
 
 ---
 

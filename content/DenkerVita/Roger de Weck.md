@@ -110,6 +110,9 @@ Beide beschreiben eine Öffentlichkeit im Erregungszustand: Pörksen als *große
 ### → [[DenkerVita/Ulf Poschardt|Ulf Poschardt]]
 Der Gegenpol im bürgerlichen Lager. Poschardt führt als Herausgeber der *Welt* den Kulturkampf gegen ein linksliberales Milieu, den de Weck für eine Ablenkung hält, mit der Konservative sich selbst schaden. Wer verstehen will, worum es in *Glanz und Elend der Konservativen* geht, kann beide nebeneinanderlegen.
 
+### → [[DenkerVita/Julian Reichelt|Julian Reichelt]]
+Reichelts Wunsch nach einem neuen bürgerlichen Lager legte ihm Wolfgang M. Schmitt in Lüneburg vor. De Weck antwortete, die CDU würde daran implodieren. Aufregung hält er für das Gegenteil von Aufmerksamkeit, Reichelt nennt Respektlosigkeit gegenüber der Macht einen Teil seines Credos; die Gegenüberstellung ist unsere.
+
 ---
 
 ## Gedankenwelten-Notes

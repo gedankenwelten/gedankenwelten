@@ -253,6 +253,10 @@ Die mögliche Folgewirkung: Schönauers ÖRR-Insider beschreiben, wie Kampagnen 
 
 Was Selvi Aksünger geschah, erklärt, warum andere schweigen: Die Erziehungswissenschaftlerin Asmaa Dehbi sagt in einer SRF-Reportage, Musliminnen, die Druck in der Familie erleben, sprächen nicht öffentlich, weil ihre Geschichte sofort als „Beweis“ gegen alle benutzt würde. Hier wurde eine harmlose Geste zum Beweis gemacht, und niemand hatte gefragt.
 
+### → [[Zeitgeist/ZAPP — Wie gross ist NIUS wirklich#Dreizehn Reden, genauer besehen|ZAPP — Wie groß ist NIUS wirklich?]]
+
+Jasper Prigges Beobachtung, NIUS wirke bis in die CDU hinein, trifft hier auf eine Zählung. In den Kleinen Anfragen von Juli 2023 bis Februar 2026 steht das Portal nur bei der AfD, in 45 von 1.790. Was Politiker posten oder worüber sie nach einer Sendung nur reden, ist darin nicht enthalten.
+
 
 ---
 

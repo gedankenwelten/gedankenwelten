@@ -318,6 +318,10 @@ Nach den Midterms 2026 nennt Bernd Pickert Stephen Miller als den, der das Proje
 
 Der Mann, den Bannon 2013 fand: Fault Lines zeigt, was aus der „Dekonstruktion des Verwaltungsstaats“ wird, wenn jemand sie verwaltet statt sendet. Seit dem 9. November 2026 ist Miller Stabschef, bekanntgegeben am 6. November.
 
+### → [[Zeitgeist/ZAPP — Wie gross ist NIUS wirklich#Zahllose, sagt Reichelt|ZAPP — Wie groß ist NIUS wirklich?]]
+
+Noch ein großer Anspruch, den ein Reporter nachmisst: Julian Reichelt sagt, Formulierungen aus seinen Sendungen stünden „teilweise absatzweise“ in Bundestagsreden, und Nils Altland vom NDR findet einen einzigen Fall, der annähernd passt. Das Vorbild seiner Morgensendung ist *Fox & Friends*. Die Nähe zu Bannon ist unsere Lesart, eine Verbindung ist nicht belegt.
+
 ---
 
 ## Weiterdenken

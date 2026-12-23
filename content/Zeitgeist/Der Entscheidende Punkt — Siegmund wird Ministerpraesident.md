@@ -430,6 +430,10 @@ Zehn Tage später führt Lucke seinen Satz von den schwachen Demokraten zu Ende:
 
 Wie Jessen kennt auch der AfD-Beobachter Justus Bender die Hoffnung, es möge doch noch gut gehen; die andere Hoffnung wäre, sagt er, „ein UFO kommt vom Mars und holt die ab“. In seinem Szenario für 2033 macht diese Sehnsucht den Weg frei, so lesen wir es.
 
+### → [[Zeitgeist/ZAPP — Wie gross ist NIUS wirklich#Kein politisches Ziel|ZAPP — Wie groß ist NIUS wirklich?]]
+
+Lucke sagt, interessierte Medien wie NIUS arbeiteten auf eine Zusammenarbeit von AfD und CDU hin. Hier antwortet der Chefredakteur, einige Wochen vor Siegmunds Wahl befragt: Er verfolge kein politisches Ziel, sehe NIUS aber „klar positioniert“ an der Schnittstelle der beiden Parteien.
+
 ---
 
 ## Weiterdenken

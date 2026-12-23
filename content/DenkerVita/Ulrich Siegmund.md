@@ -134,6 +134,7 @@ Wir ordnen ihn so ein: Siegmund ist kein Ideologe im Stil seines Parteifreunds [
 - [[DenkerVita/Marina Kormbaki|Marina Kormbaki]] — Sie hörte ihn in Merseburg kaum Politisches sagen, dafür von Zukunft, von Geschichte, die man schreiben werde, von einer „Wende 2.0“, und das Publikum reagierte spürbar. Das ist die Außenansicht dessen, was die DW in Ihlewitz als Kümmerer zeigt.
 - [[DenkerVita/Matthias Quent|Matthias Quent]] — Er hält Siegmunds Person für weniger entscheidend, als die TikTok-Erzählung annimmt: Der Sympathieträger erkläre vielleicht drei oder vier Prozentpunkte, „das Problem sind die anderen vierzig“. Was eine AfD-Landesregierung in die Hand bekommt, zählte er auf, bevor Siegmund selbst von Erlassen „mit dem Knopfdruck“ sprach; zum selben Hebel kommen sie unabhängig voneinander, so unsere Einordnung.
 - [[DenkerVita/Claudia Wittig|Claudia Wittig]] — Seine Minderheitsregierung ist am ehesten auf ihre Fraktion angewiesen. Die „Kontaktschuld“ nennt sie „ein fürchterliches undemokratisches Ding“; als er Rüstungsgüter mit der Abschiebeoffensive verband, widersprach sie: „Abschiebungen sind keine militärische Aufgabe.“ Ob BSW-Abgeordnete ihn mitgewählt haben, ist nicht belegt.
+- [[DenkerVita/Julian Reichelt|Julian Reichelt]] — Der NIUS-Chefredakteur lobte ihn schon ein Jahr vor der Wahl für „grundvernünftige Ansichten“. Regiere die AfD, wolle er sehen: „Sind Sie genauso wie alle anderen?“
 
 ---
 
@@ -147,5 +148,6 @@ Wir ordnen ihn so ein: Siegmund ist kein Ideologe im Stil seines Parteifreunds [
 - [[Zeitgeist/Robert Misik, Antonie Rietzschel, Saskia Esken — Erziehung zur Grausamkeit|Misik, Rietzschel, Esken — Erziehung zur Grausamkeit]] — Rietzschel begleitete ihn im Wahlkampf und beschreibt die Hoffnung seiner Anhänger
 - [[Zeitgeist/StreitClub — Extremismus und der Schutz der Demokratie|StreitClub — Extremismus und der Schutz der Demokratie]] — Matthias Quent hält seine Person für weniger entscheidend, als die Debatte annimmt
 - [[Zeitgeist/Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen|Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen?]] — wie BILD ihn vor und nach der Wahl zeigte: „Ich bin normal“, „Der Krimi um Siegmund“, das Kussfoto
+- [[Zeitgeist/ZAPP — Wie gross ist NIUS wirklich#Ein Fehler, sagt Reichelt|ZAPP — Wie groß ist NIUS wirklich?]] — wie NIUS ihn vor der Wahl lobte, und ein gemeinsamer Beitrag, den der Chefredakteur einen Fehler nennt
 
 *Quellen: Landtag Sachsen-Anhalt (Kurzlebenslauf, Verhaltensregeln, Bericht zur Wahl vom 08.12.2026), tagesschau (08.12. und 11.09.2026, Liveblog 08./09.12.2026), Euronews (07.09.2026), t-online (07.09.2026), Correctiv (10.01.2024), Podcast {ungeskriptet} (August 2026, Transkript gelesen), DW Reporter (2026). Stand: 13.12.2026.*

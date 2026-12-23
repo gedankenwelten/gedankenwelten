@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*444 Notes — automatisch generiert · nach Thema sortiert*
+*445 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -268,6 +268,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft|Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft]] — Wer Verrohung nur am Täter erklärt, schützt die Strukturen, die sie hervorbringen. Heitmeyer fragt, was Markt, Vereinzelung, Netz und Krisen aus uns machen.
 - [[Zeitgeist/Yanis Varoufakis — Trump Has Lost Everything|Yanis Varoufakis — Trump Has Lost Everything]] — Trumps einziger Erfolg war, sich nicht in einen Nahostkrieg ziehen zu lassen – nun hat er es doch. Yanis Varoufakis über den Iran als Wendepunkt, über Gewalt und Schwellen.
 - [[Zeitgeist/Yonatan Zeigen — A Place For Us All|Yonatan Zeigen — A Place For Us All]] — Die Hamas ermordete am 7. Oktober seine Mutter. Yonatan Zeigen will danach mit einer jüdisch-arabischen Partei in die Knesset und sagt vorher, wann sie aufgeben würde. So kommt es.
+- [[Zeitgeist/ZAPP — Wie gross ist NIUS wirklich|ZAPP — Wie groß ist NIUS wirklich?]] — Julian Reichelt sagt, seine Sätze stünden in den Reden des Bundestags. Ein Reporter hat nachgesehen, und wir haben nachgezählt.
 - [[Zeitgeist/ZDFinfo — Feindbild Queer nach dem CSD-Anschlag|ZDFinfo — Feindbild Queer nach dem CSD-Anschlag]] — Nach dem tödlichen Anschlag auf den Berliner CSD fragt eine Dokumentation, woher der Hass auf queere Menschen kommt. Die Antworten führen nach rechts, zum Islamismus und in die Mitte.
 - [[Zeitgeist/Zhao Tingyang, Forst und Williams — Tianxia und die Bedeutungen der Demokratie|Zhao Tingyang, Forst und Williams — Tianxia und die Bedeutungen der Demokratie]] — Das Individuum ist für Zhao Tingyang eine Fiktion, der Ausgangspunkt der Politik muss die Welt sein. Rainer Forst hält mit einem anderen Universalismus dagegen.
 

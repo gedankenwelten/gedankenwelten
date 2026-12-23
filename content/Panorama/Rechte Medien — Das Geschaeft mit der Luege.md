@@ -110,6 +110,7 @@ Anklage ohne Lösung wäre nur Empörung mit anderen Vorzeichen. Drei Gegenmitte
 | [[Topfvollgold — NiUS erfindet Islam-Skandal]] | Zeitgeist | Der im Eilverfahren untersagte Bericht („sämtlich unwahr") |
 | [[Topfvollgold — Mordfall Stade und das Versagen von NiUS]] | Zeitgeist | Zu Unrecht Verdächtigte per Namensverwechslung, Hetzjagd, Asymmetrie der Korrektur |
 | [[Topfvollgold — BILD und NIUS: Wie erfundene Geschichten Hass schüren]] | Zeitgeist | Das Muster über mehrere Fälle, mit den Einschränkungen im Faktencheck |
+| [[Zeitgeist/ZAPP — Wie gross ist NIUS wirklich\|ZAPP — Wie groß ist NIUS wirklich?]] | Zeitgeist | Wie viel von der Diskursmacht nachweisbar ist: in den Bundestagsreden fast nichts, in den Kleinen Anfragen nur bei der AfD, die Wirkung auf das Publikum ungemessen |
 | [[Heizungshammer — wie ein erfundenes Wort ein Gesetz kippte]] | Zeitgeist | BILD-Kampagne als Politikmaschine: ein erfundenes Wort kippt ein Gesetz |
 | [[Gilda con Arne — Rechte Milliardaere kaufen Medien]] | Zeitgeist | Eigentümerebene: Diskursmacht als Verlustgeschäft (Gotthardt, Bolloré, KESMA) |
 | [[Staiy — News Leipzig Medienschweigen und Rechte Mediabubble (10.05.2026)]] | Zeitgeist | Klick-Anreiz und Angst: der Teufelskreis, von dem BILD, Welt und NIUS profitieren |

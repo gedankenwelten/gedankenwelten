@@ -261,6 +261,10 @@ Zwei Sterbeweisen desselben Staatsversprechens. Hier werden Aufnahmezusagen an g
 
 Ein Jahr später legt Schönauer den Shopping-Fall neben vier weitere gerügte BILD-Artikel und ein Jahr Titelseiten vor der Wahl in Sachsen-Anhalt. Unter der korrigierten Fassung steht inzwischen ein Satz zur Rüge; ein Veröffentlichungsdatum nennt die Übersicht des Presserats noch nicht.
 
+### → [[Zeitgeist/ZAPP — Wie gross ist NIUS wirklich#Wie misst man Einfluss?|ZAPP — Wie groß ist NIUS wirklich?]]
+
+Wie weit sich Politik nach Portalen richtet, vermutet Schönauer hier; dort wird gesucht. In den Bundestagsreden fand der NDR fast nichts, und die Nachbesprechung zeigt, auf welchen Wegen Einfluss läuft, ohne gleiche Sätze zu hinterlassen.
+
 ---
 
 ## Weiterdenken

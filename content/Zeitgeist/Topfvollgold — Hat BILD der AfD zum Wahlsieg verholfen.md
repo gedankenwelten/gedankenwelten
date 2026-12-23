@@ -314,6 +314,10 @@ Dasselbe Maß an die andere Seite des Marktes gelegt: Dort lässt Schönauer Ins
 
 Die beiden Wahlsieger, die BILD so verschieden zeichnete. Siegmund selbst sagt, über Rundfunk und Tageszeitungen schaffe es die AfD nicht, „die hassen uns alle“, während ihn die BILD am Sonntag als „normal“ porträtierte.
 
+### → [[Zeitgeist/ZAPP — Wie gross ist NIUS wirklich#Wie misst man Einfluss?|ZAPP — Wie groß ist NIUS wirklich?]]
+
+Dort geht es um Abgeordnete, hier um Wähler. Zählt man, auf welche Medien die AfD in ihren Kleinen Anfragen verweist, steht BILD doppelt so oft da wie NIUS, 88 zu 44 Anfragen. Ob sie dem jeweiligen Artikel zustimmt, sagt die Zählung nicht.
+
 ---
 
 ## Weiterdenken

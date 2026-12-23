@@ -118,12 +118,14 @@ Alle Titel nach dem Katalog der Deutschen Nationalbibliothek über [lobid](https
 - [[DenkerVita/Kevin Kuehnert|Kevin Kühnert]] — Mit ihr am 14.12.2026 bei *Hart aber fair* eingeladen. Beim Verbot liegen sie nah: Er hält den Versuch bei realistischer Aussicht für richtig und fragt, ob ein Scheitern der AfD „einen heiligen Schein“ verschaffen würde; sie spricht von der Opferrolle.
 - [[DenkerVita/Dana-Sophia Valentiner|Dana-Sophia Valentiner]] — Die juristische Gegenposition: Nach dem GFF-Gutachten sei das Argument, ein Antrag scheitere in Karlsruhe, „nicht mehr haltbar“. Brosius-Gersdorf hält die Frage, ob die Verstöße das Gesamtbild der Partei prägen, für den schwierigen Kern.
 - [[DenkerVita/Claudia Wittig|Claudia Wittig]] — Mit der BSW-Politikerin sei sie bei *Hart aber fair* „ganz hervorragend in eine Sachdiskussion gekommen“, erzählt Brosius-Gersdorf. Im Befund trennt sie viel: Sie nennt Ziele im AfD-Programm menschenwürdewidrig, Wittig wusste auf die Frage nach der Einstufung als gesichert rechtsextremistisch nicht, „ob das meine Einschätzung ist“.
+- [[DenkerVita/Julian Reichelt|Julian Reichelt]] — Der NIUS-Chefredakteur schrieb im Sommer 2025 über ihre Kandidatur: „Muss verhindert werden!“, und rief dazu auf, den Unionsabgeordneten zu schreiben. Dass sie für Abtreibung bis zur Geburt oder für die Abschaffung des ganzen Paragrafen 218 sei, nennt sie „absolut falsch“; er besteht darauf, dass er kommentiert habe. Dass NIUS den Widerstand in der Union auslöste, ist nicht belegt, sie selbst spricht von einem Einfluss unter mehreren.
 
 ---
 
 ## Gedankenwelten-Notes
 
 - [[Frauke Brosius-Gersdorf und Michel Friedman — Respekt]] — Jüdisches Museum Frankfurt, 15.12.2026: eine Woche nach der Wahl Siegmunds über Parteiverbot, Person und Amt, die leise Störung im Landtag, Hass im Netz und den Förderauftrag, den die Verfassung armen Kindern schuldig bleibt
+- [[Zeitgeist/ZAPP — Wie gross ist NIUS wirklich|ZAPP — Wie groß ist NIUS wirklich?]] — NDR, 10.12.2026: ihr Interview über den Sommer 2025, und in der Nachbesprechung, wer wann was schrieb
 
 ---
 

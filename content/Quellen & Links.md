@@ -7268,7 +7268,7 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Video** | [Warum wir so polarisiert denken](https://www.youtube.com/watch?v=XtA-bYbMykk) |
 | **Notiz** | [[Martin Oetting — Die Tragoedie der Allmende und das Entweder-oder]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Oetting_Allmende_Transkript.txt` |
-| **Primärtexte** | [Hardin 1968](https://www.garretthardinsociety.org/articles/art_tragedy_of_the_commons.html) · [Hardin 1998](https://hdl.handle.net/10535/3915) · [Lloyd 1833](https://en.wikisource.org/wiki/Two_Lectures_on_the_Checks_to_Population) · [Lloyd 1834, Wert](https://archive.org/details/lectureonnotiono00lloy) · [Moore & White 2010 über Lloyd](https://doi.org/10.1108/S0743-4154%282010%29000028B011) · [Locher 2013](https://doi.org/10.3917/rhmc.601.0007) |
+| **Primärtexte** | [Hardin 1968](https://www.garretthardinsociety.org/articles/art_tragedy_of_the_commons.html) · [Hardin 1998](https://hdl.handle.net/10535/3915) · [Lloyd 1833](https://en.wikisource.org/wiki/Two_Lectures_on_the_Checks_to_Population) · [Lloyd 1834, Wert](https://archive.org/details/lectureonnotiono00lloy) · [Menzies, Vortrag 2022](https://www.youtube.com/watch?v=6G9e9u-KMXY) · [Bollier 2014 über Menzies](http://bollier.org/blog/probing-commons-inside-heather-menzies%E2%80%99-new-book) · [Moore & White 2010 über Lloyd](https://doi.org/10.1108/S0743-4154%282010%29000028B011) · [Locher 2013](https://doi.org/10.3917/rhmc.601.0007) |
 
 ## Scott R. Stroud / Ambedkar und Dewey
 
@@ -7367,3 +7367,13 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Notiz** | [[Denker/Josef Pieper — Glueck im Schauen\|Josef Pieper — Glück im Schauen]] |
 | **DenkerVita** | [[DenkerVita/Josef Pieper]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Pieper_Glueck_im_Schauen_Transkript.txt` |
+
+## ZAPP — Wie groß ist NIUS wirklich? (NDR, 10.12.2026)
+
+| | |
+|---|---|
+| **Vortrag / Video** | [Wir konfrontieren Julian Reichelt mit den Fakten](https://www.youtube.com/watch?v=n0MLDvsNlnw) |
+| **Notiz** | [[Zeitgeist/ZAPP — Wie gross ist NIUS wirklich\|ZAPP — Wie groß ist NIUS wirklich?]] |
+| **DenkerVita** | [[DenkerVita/Julian Reichelt]] |
+| **Primärquellen** | [Bundestag, DIP: Plenarprotokolle und Kleine Anfragen](https://dip.bundestag.de/) (auch Quelle der Grafik) · [Abschlussbericht der Kommission zur reproduktiven Selbstbestimmung 2024](https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/K/Kom-rSF/Abschlussbericht_Kom-rSF.pdf) · [OVG Schleswig, 23.04.2026](https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/OVG/Presse/PI_OVG/2026_04_23-beschwerde_nius_erfolglos) |
+| **Transkript** | `Gedankenwelten/Transkripte/ZAPP_Wie_gross_ist_NIUS_Transkript.txt` |

@@ -404,6 +404,10 @@ Biebricher zieht dieselbe Grenze am Gestus statt an der Demokratie: Rechtsradika
 
 Die historische Nahaufnahme zu de Wecks Satz über die Liberalkonservativen. Der Historiker Christian Goeschel zeigt, dass weder Mussolini noch Hitler sich an die Macht putschten oder gewählt wurden: Der König ernannte den einen, Hindenburg den anderen, während ihre Bewegungen Gewalt und Parlamentsarbeit verbanden. Seine Lehre für heute liegt nahe bei de Weck: Demokraten dürfen sich nicht nur verteidigen, sie müssen die Agenda selbst setzen.
 
+### → [[Zeitgeist/ZAPP — Wie gross ist NIUS wirklich#Kein politisches Ziel|ZAPP — Wie groß ist NIUS wirklich?]]
+
+Hier spricht Reichelt selbst über das bürgerliche Lager, nach dem Schmitt de Weck in Lüneburg fragt. Er wünscht sich, dass CDU und AfD miteinander reden und einen Weg finden, sich abzustimmen, und ist beim Koalieren „sehr, sehr skeptisch“.
+
 ---
 
 ## Weiterdenken

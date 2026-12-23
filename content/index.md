@@ -28,6 +28,10 @@ Die Gedankenwelten (luc)
 >
 > Ein Journalist rechnet vor, wie die AfD Deutschland regieren könnte. Das meiste daran geschieht so leise, dass man nebenbei picknicken kann.
 
+> **23.12.** — [[Zeitgeist/ZAPP — Wie gross ist NIUS wirklich|ZAPP — Wie groß ist NIUS wirklich?]]
+>
+> Julian Reichelt sagt, seine Sätze stünden in den Reden des Bundestags. Ein Reporter hat nachgesehen, und wir haben nachgezählt.
+
 > **23.12.** — [[Zeitgeist/Kimberley Brownlee — Gibt es ein Recht auf Verbundenheit|Kimberley Brownlee — Gibt es ein Recht auf Verbundenheit?]]
 >
 > Niemand kann verlangen, dass jemand sein Freund wird. Aber darf man verlangen, dass es den anderen nicht gleichgültig ist, ob man dazugehört? Die Philosophin Kimberley Brownlee sagt ja.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Annette Kehnel erzählt bei Maja Göpel von Krisen, die gut ausgingen: ein Wald, ein Fluss, ein Loch im Himmel. Offen bleibt, wer die Rettung bezahlt hat.
 
-> **23.12.** — [[Zeitgeist/Yanis Varoufakis — Technofeudalism|Yanis Varoufakis — Technofeudalism]]
->
-> Wer amazon.com betritt, verlässt den Markt, sagt Yanis Varoufakis. Profit werde zum Tribut, der Kapitalismus sei vorbei. Was an der These trägt und warum ihr gerade Linke widersprechen.
-
-> → *26 weitere in* [[Zeitgeist]]
+> → *27 weitere in* [[Zeitgeist]]
 
 ### Denker
 

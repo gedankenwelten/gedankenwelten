@@ -36,6 +36,9 @@ tags: [meta]
 ## Bojan Pancevski
 **Status:** ✓ Vollanalyse — [[DenkerVita/Bojan Pancevski]]
 
+## Julian Reichelt
+**Status:** ✓ Vollanalyse — [[DenkerVita/Julian Reichelt]]
+
 ## Karim El-Gawhary
 **Status:** ✓ Vollanalyse — [[DenkerVita/Karim El-Gawhary]]
 
