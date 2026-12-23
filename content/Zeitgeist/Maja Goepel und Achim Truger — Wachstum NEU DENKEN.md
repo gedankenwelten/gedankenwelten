@@ -421,6 +421,10 @@ Trugers Institutskollegin Miriam Rehm führt seine Liste der blinden Flecken des
 
 Den Gedanken, dass ein wachsender Kuchen den Verteilungsstreit erspart, erzählt Göpel im *Standard* als Haus, dessen Keller man immer größer macht. Dort verteidigt sie auch die Degrowth-Forschung als „Mathe“, deren Streit Truger hier für fruchtlos hält ([[Zeitgeist/Maja Goepel — Wieso nur die Reichen reicher werden#Mathe statt Verzicht|Mathe statt Verzicht]]).
 
+### → [[Zeitgeist/Annette Kehnel und Maja Goepel — Krise NEU DENKEN|Annette Kehnel und Maja Göpel — Krise NEU DENKEN]]
+
+Truger sagt, Krisen würgten die Debatte über ein anderes Wirtschaften ab. Kehnel erzählt von Krisen, die Neues hervorbrachten. Die Nachbesprechung dort fragt, wie oft das eine und wie oft das andere geschieht.
+
 ---
 
 ## Weiterdenken

@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*442 Notes — automatisch generiert · nach Thema sortiert*
+*443 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -425,6 +425,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Demirovic und Lorey — Foucaults Gouvernementalitaet|Alex Demirović und Isabell Lorey — Foucaults Gouvernementalität]] — Für Foucault hat der Staat kein Wesen, er ist der Effekt einer Regierungskunst. Alex Demirović und Isabell Lorey lesen mit ihm den Neoliberalismus: eine Macht, die über die Freiheit regiert.
 - [[Zeitgeist/Andreas Loeschel — Strom NEU DENKEN|Andreas Löschel — Strom NEU DENKEN]] — Negative Strompreise sind kein Marktversagen, sondern ein Designproblem — und die Standortdebatte müsste auf Energiestückkosten schauen, nicht auf die Kilowattstunde.
 - [[Zeitgeist/Andrew Fraser — Dhakas giftiger Alltag|Andrew Fraser — Dhakas giftiger Alltag]] — In Dhaka macht krank, was man zum Leben braucht: das Wasser, das Essen, die Luft. Eine Reportage folgt dem Gift vom Fluss bis in die Lunge, und die Ziegel, aus denen die Stadt wächst, gehören dazu.
+- [[Zeitgeist/Annette Kehnel und Maja Goepel — Krise NEU DENKEN|Annette Kehnel und Maja Göpel — Krise NEU DENKEN]] — Annette Kehnel erzählt bei Maja Göpel von Krisen, die gut ausgingen: ein Wald, ein Fluss, ein Loch im Himmel. Offen bleibt, wer die Rettung bezahlt hat.
 - [[Zeitgeist/Annette Kehnel — Vom Mittelalter für die Zukunft lernen|Annette Kehnel — Vom Mittelalter für die Zukunft lernen]] — Für die Historikerin Annette Kehnel ist das finstere Mittelalter eine Erfindung der Moderne. Sie erzählt von Fischern, die ihren See schonten. Geschichte schult den Möglichkeitssinn.
 - [[Zeitgeist/ARTE Re — Europas Fluesse ohne Wasser|ARTE Re — Europas Flüsse ohne Wasser]] — Ein Rheinschiff fährt mit einem Drittel seiner Ladung, die Fracht kostet viermal so viel, und unter dem Kiel bleibt ein Schullineal Wasser. Eine Reportage über Schiffer, Mühlen und Kosten, die auf keinem Preisschild stehen.
 - [[Zeitgeist/ARTE — Das Krankenhaus im Zug|ARTE — Das Krankenhaus im Zug]] — Wo der Arzt fehlt oder zu teuer ist, kommt ein Zug. Eine ARTE-Reportage begleitet den Phelophepa durch die Nordkap-Provinz Südafrikas: ein Gelingen seit 1994 und ein stiller Befund über ein Land, das ihn noch immer braucht.

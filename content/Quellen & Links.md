@@ -4782,6 +4782,15 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Transkript** | `Gedankenwelten/Transkripte/SRF_IranKrieg_Geopolitik_Transkript.txt` |
 | **Sprecher** | `Gedankenwelten/Transkripte/SRF_IranKrieg_Geopolitik_Sprecher.txt` |
 
+### Krise NEU DENKEN (mit Maja Göpel)
+
+| | |
+|---|---|
+| **Podcast / Video** | [Krise NEU DENKEN mit Annette Kehnel](https://www.youtube.com/watch?v=Mq12M0NquRk) (22.12.2026) |
+| **Notiz** | [[Zeitgeist/Annette Kehnel und Maja Goepel — Krise NEU DENKEN]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Kehnel_Goepel_Krise_NEU_DENKEN_Transkript.txt` |
+| **Grafik** | Cholera 1866 nach [Luckin 1977](https://doi.org/10.1017/S0025727300037157) |
+
 ### Vom Mittelalter für die Zukunft lernen
 
 | | |

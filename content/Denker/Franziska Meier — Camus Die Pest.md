@@ -274,6 +274,9 @@ Ein Arzt der AIDS-Krise als Gegenbild zu Rieux' Flucht ins Abstrakte, so unsere 
 
 Ein Arzt, der im georgischen Hochgebirge Fremde versorgt, während seine kranke Frau im Tal auf ihn wartet. An Rieux erinnert daran uns zweierlei, die nüchterne Pflicht und die ferne Frau; nur ist hier kein Tor verschlossen.
 
+### → [[Zeitgeist/Annette Kehnel und Maja Goepel — Krise NEU DENKEN|Annette Kehnel und Maja Göpel — Krise NEU DENKEN]]
+
+Kehnel liest Boccaccios Aufbruch aus dem Florenz der Pest als Beispiel dafür, dass eine Einzelne sagen kann: Lasst uns losziehen.
 
 ---
 

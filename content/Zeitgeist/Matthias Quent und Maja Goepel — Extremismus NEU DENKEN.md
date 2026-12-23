@@ -250,3 +250,7 @@ Quents Baseballschlägerjahre von der anderen Seite: Eichi jagte mit seiner Cliq
 
 ### → [[Zeitgeist/Benneckenstein und Wichmann — Zwischen Hass und Ausstieg]]
 Dennis Chiponda floh in den Neunzigern in der Lausitz vor Neonazis, so wie Quent in Thüringen verprügelt wurde. Mit ihm am Tisch: ein Ex-Neonazi und ein Ausstiegsbegleiter, und die Frage, was Menschen hinein- und wieder hinausführt.
+
+### → [[Zeitgeist/Annette Kehnel und Maja Goepel — Krise NEU DENKEN|Annette Kehnel und Maja Göpel — Krise NEU DENKEN]]
+
+Göpel erinnert dort selbst an dieses Gespräch: Ohnmacht als Nährboden. Kehnel erzählt das ältere Beispiel, die Verfolgung der Juden in Straßburg 1349.

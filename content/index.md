@@ -36,15 +36,15 @@ Die Gedankenwelten (luc)
 >
 > Eine Gegnerin und die Verfasser zählen getrennt nach, was aus dem Plan geworden ist. Einmal trafen sie sich bei 55 Prozent. Was die Zahl misst und warum sie kaum noch steigt.
 
+> **23.12.** — [[Zeitgeist/Annette Kehnel und Maja Goepel — Krise NEU DENKEN|Annette Kehnel und Maja Göpel — Krise NEU DENKEN]]
+>
+> Annette Kehnel erzählt bei Maja Göpel von Krisen, die gut ausgingen: ein Wald, ein Fluss, ein Loch im Himmel. Offen bleibt, wer die Rettung bezahlt hat.
+
 > **23.12.** — [[Zeitgeist/Yanis Varoufakis — Technofeudalism|Yanis Varoufakis — Technofeudalism]]
 >
 > Wer amazon.com betritt, verlässt den Markt, sagt Yanis Varoufakis. Profit werde zum Tribut, der Kapitalismus sei vorbei. Was an der These trägt und warum ihr gerade Linke widersprechen.
 
-> **23.12.** — [[Zeitgeist/ARTE — Im Sog der Sucht-Maschine|ARTE — Im Sog der Sucht-Maschine]]
->
-> Wer heute eine Anzeige kauft, kauft Menschen und keinen Ort mehr. Ein ARTE-Film folgt dem Geld und findet am anderen Ende Lügner, Datenhändler und Betrüger.
-
-> → *24 weitere in* [[Zeitgeist]]
+> → *25 weitere in* [[Zeitgeist]]
 
 ### Denker
 
@@ -124,6 +124,10 @@ Die Gedankenwelten (luc)
 >
 > Eigentum bindet, Wettbewerb bricht Macht, und wer entscheidet, wer führt? Vier offene Fragen zum Staat als Eigentümer und Lenker, von Ahlen 1947 bis zum Nvidia-Chef 2026.
 
+> **23.12.** — [[Panorama/Wie handelt eine Demokratie|Wie handelt eine Demokratie?]]
+>
+> Vom Willen zur Tat: Woran bleibt eine Demokratie hängen, wer berät und wer entscheidet, muss sie langsam sein, was kostet ein gebrochenes Versprechen, wer bewacht die Handelnden, und mit wem fängt sie nach einer Diktatur neu an? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
+
 > **23.12.** — [[Panorama/Wie viel Reichtum vertraegt eine Demokratie|Wie viel Reichtum verträgt eine Demokratie?]]
 >
 > Was bewirkt eine Vermögensteuer, was darf man erben, braucht Reichtum eine Grenze, wem gehört was, wem gehören die Emissionen, und ist Neid ein Argument? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
@@ -135,10 +139,6 @@ Die Gedankenwelten (luc)
 > **23.12.** — [[Panorama/Was ist Grosszuegigkeit|Was ist Großzügigkeit?]]
 >
 > Beginnt Großzügigkeit, wo der Anspruch endet, und wer kann sie sich leisten? Vier offene Fragen nach der Lüneburger Utopie-Konferenz 2026, und die Stimmen, die sich an ihnen reiben.
-
-> **23.12.** — [[Panorama/Warum waehlen Menschen Autoritaere|Warum wählen Menschen Autoritäre?]]
->
-> Aus Not oder aus Überzeugung, aus Kränkung oder aus Kalkül? Sechs offene Fragen dazu, warum Menschen autoritär wählen, von Weimar bis Schwerin, und die Stimmen, die sich an ihnen reiben.
 
 > → *22 weitere in* [[Panorama]]
 

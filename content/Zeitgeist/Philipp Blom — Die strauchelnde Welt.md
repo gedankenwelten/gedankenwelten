@@ -422,6 +422,10 @@ Das Gegenbild zu Bloms Zurückgebliebenen: In Tirana und Belgrad werden junge Me
 
 Van Reybrouck erklärt, warum Gewählte geloste Räte ungern neben sich dulden: Sie haben Jahre auf den Sitz hingearbeitet. Bloms Vorzug des Loses, dass niemand Karriere daraus macht, ist aus ihrer Sicht das Ärgernis, so lesen wir es.
 
+### → [[Zeitgeist/Annette Kehnel und Maja Goepel — Krise NEU DENKEN|Annette Kehnel und Maja Göpel — Krise NEU DENKEN]]
+
+Kehnel erzählt die Geschichte des Ozonvertrags ausführlich. Dass das Problem einfacher war als das Klima, gibt sie zu, und sie warnt, gelöste Probleme sähen hinterher immer einfach aus.
+
 ---
 
 ## Weiterdenken

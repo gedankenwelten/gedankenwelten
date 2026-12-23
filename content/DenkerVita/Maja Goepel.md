@@ -130,6 +130,7 @@ Parteipolitisch tritt sie in den Notes nicht auf. Wir ordnen sie der sozial-öko
 - [[Zeitgeist/Christoph Butterwegge — Armut NEU DENKEN]] — Vermögensungleichheit und strukturelle Machtkonzentration
 - [[Zeitgeist/Stremlau und Goepel — Investieren NEU DENKEN|Stremlau & Göpel — Investieren NEU DENKEN]] — ESG, EU-Taxonomie und Transformationsfinanzierung; „Geld ist niemals neutral“
 - [[Zeitgeist/Matthias Quent und Maja Goepel — Extremismus NEU DENKEN|Matthias Quent und Maja Göpel — Extremismus NEU DENKEN]] — Ohnmacht als Rohstoff, Hoffnung aus dem Handeln
+- [[Zeitgeist/Annette Kehnel und Maja Goepel — Krise NEU DENKEN|Annette Kehnel und Maja Göpel — Krise NEU DENKEN]] — Krisen als Wendepunkte; Göpel erinnert daran, dass auch das Dritte Reich eine Transformation war, und will das Alte „mit Ehre“ bestatten
 - [[Zeitgeist/Andreas Loeschel — Strom NEU DENKEN|Andreas Löschel — Strom NEU DENKEN]] — negative Strompreise, Energiestückkosten und die Standortdebatte
 - [[Zeitgeist/Christoph Hein — Geooekonomie NEU DENKEN|Christoph Hein — Geoökonomie NEU DENKEN]] — Europas Platz zwischen den USA und China
 - [[Zeitgeist/Hartwin Maas — Bildung NEU DENKEN]] — kritisches Denken in der Schule, wenn die KI die Hausaufgaben macht

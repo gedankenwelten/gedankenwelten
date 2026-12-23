@@ -402,6 +402,10 @@ Das wachsende Panorama zur KI führt diese Note als Stimme unter „Verlernen wi
 
 Wie sich ein Habitus fortpflanzt, zeigt der Film an Kindern, die auch den sinnlosen Schritt nachmachen. Und wer nur die Form kopiert, verliert das implizite Wissen, das in der Praxis steckt: die Nardoo-Kuchen ohne das Wasser.
 
+### → [[Zeitgeist/Annette Kehnel und Maja Goepel — Krise NEU DENKEN|Annette Kehnel und Maja Göpel — Krise NEU DENKEN]]
+
+Reckwitz sucht eine Verlustpolitik, die ohne Schuldige auskommt. Kehnel antwortet mit einem Vogel, der rechtzeitig Abschied nimmt, und Göpel mit dem Gedanken, das Alte in den Kohlerevieren „mit Ehre“ zu bestatten.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

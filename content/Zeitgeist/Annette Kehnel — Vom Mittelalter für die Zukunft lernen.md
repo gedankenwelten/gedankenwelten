@@ -408,6 +408,10 @@ Der Ökonom Johannes Euler nennt Commons eine „hergestellte soziale Form“ un
 
 Kehnel schult den Möglichkeitssinn an der Geschichte, der Schriftsteller Axel Hacke am Erzählen. Das Wort hat er von Robert Musil.
 
+### → [[Zeitgeist/Annette Kehnel und Maja Goepel — Krise NEU DENKEN|Annette Kehnel und Maja Göpel — Krise NEU DENKEN]]
+
+Neun Monate später ist das Buch zum Phönix erschienen, und Kehnel erzählt bei Maja Göpel daraus: vom Bannwald in Andermatt, vom Londoner Gestank und vom Montrealer Protokoll. Dort geht es um die Frage, wer für das Gelingen bezahlt hat.
+
 ---
 
 ## Weiterdenken

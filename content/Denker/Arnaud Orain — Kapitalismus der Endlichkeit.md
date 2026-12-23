@@ -346,6 +346,10 @@ Orains offene Frage, ob knappe Güter je geteilt wurden, ohne dass eine Übermac
 
 Ein Kandidat für das fehlende dritte Wort ist das Commoning des Ökonomen Johannes Euler (so unsere Lesart). Für ortsgebundene Rohstoffe wie seltene Erden hat aber auch er nur den Satz, einen Mechanismus auf der Makroebene „müsste es irgendwie geben“, das stehe „noch sehr in Zukunft“.
 
+### → [[Zeitgeist/Annette Kehnel und Maja Goepel — Krise NEU DENKEN|Annette Kehnel und Maja Göpel — Krise NEU DENKEN]]
+
+Kehnel erzählt die niederländische Blüte des 17. Jahrhunderts vom Wind her. Unsere Note legt die Ostindische Kompanie und die Banda-Inseln daneben, die andere Hälfte derselben Epoche, von der Orain ausgeht.
+
 ---
 
 ## Weiterdenken
