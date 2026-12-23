@@ -132,6 +132,7 @@ Gegründet mit Tochter Elisabeth ([malisastiftung.org](https://malisastiftung.or
 - [[DenkerVita/Vandana Shiva|Vandana Shiva]] — Dieselbe Frage in entgegengesetztem Ton: Shiva führt die Agrarchemie auf die Kriegsindustrie zurück, Furtwängler setzt sich mit Bayer an einen Tisch und warnt vor Gräben zwischen Konventionellen und Ökos.
 - [[DenkerVita/Maren Urner|Maren Urner]] — Beide arbeiten daran, wie Medien Krisen zeigen: Urner gründete 2016 Perspective Daily, im selben Jahr entstand die MaLisa Stiftung, die zählt, was das Fernsehen zeigt.
 - [[DenkerVita/Ulrike Herrmann|Ulrike Herrmann]] — Herrmann sucht das Problem in der Produktion, nicht im Konsum; Furtwängler endet beim Einkaufswagen und beim Balkon, verlangt aber auch, dass sich Naturschutz für Landwirte rechnen muss.
+- [[DenkerVita/Karl-Otto Zentel|Karl-Otto Zentel]] — Der Nothelfer ist Imker und geht zu seinen Bienen, wenn ihm Erlebnisse nachgehen (→ [[Karl-Otto Zentel und Anica Heinlein — Nothilfe und Gaza|Note]]). Er kümmert sich um die Bienen, denen es nach Furtwängler gut geht; sie sorgt sich um die wilden Insekten.
 
 ---
 - **[[DenkerVita/Teja Tscharntke|Teja Tscharntke]]** — Mosaik statt Siegel: Er gibt ihrem Satz über Mosaiklandschaften die Zahlen und widerspricht ihrem „mehr Bio kaufen“.

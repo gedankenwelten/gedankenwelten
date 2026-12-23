@@ -81,6 +81,7 @@ El-Gawhary sagt von sich, er wolle über den Nahen Osten so berichten, „wie er
 ## Verbindungen zu anderen Denkern
 
 - [[DenkerVita/Kamran Safiarian|Kamran Safiarian]] — Der deutsch-iranische ZDF-Reporter warnt, eine Demokratie lasse sich im Iran nicht herbeibomben, es fehlten Parteien und Gewerkschaften. El-Gawhary hat nach Umstürzen in der arabischen Welt gesehen, wie die alte Herrschaft zurückkehren kann und wie froh viele trotzdem sind, dass der Herrscher weg ist. Die Brücke ist unsere.
+- [[DenkerVita/Anica Heinlein|Anica Heinlein]] — Was er als Reporter will, versucht sie in der politischen Arbeit von CARE: Betroffene sollen selbst sprechen, sie organisiert das Dolmetschen (→ [[Karl-Otto Zentel und Anica Heinlein — Nothilfe und Gaza|Note]]).
 
 ## Gedankenwelten-Notes
 

@@ -335,6 +335,10 @@ Saragusti macht vor, was das Oxforder Podium meist auslässt: unterscheiden. Sie
 
 Krüger sieht doppelte Standards bei bombardierten Krankenhäusern: Syrien wird dem Präsidenten angelastet, Kundus gilt als Fehler auf niedriger Ebene. Das ist das Argument von Stöbe und Maynard an einem anderen Paar. Der Faktencheck dort warnt, ungleiche Fälle ließen doppelte Standards größer aussehen, als der Vergleich trägt; dieselbe Probe gehört an Maynards 75 zu 0,8 (so unsere Einordnung).
 
+### → [[Karl-Otto Zentel und Anica Heinlein — Nothilfe und Gaza]]
+
+Auch CARE gab Israel die Daten seiner palästinensischen Mitarbeiter nicht und darf seit Ende 2025 kein eigenes Personal mehr nach Gaza schicken. Zwei von CARE erklären dort, warum sie in Pressemitteilungen vorsichtiger sprechen als in politischen Gesprächen.
+
 ---
 
 ## Weiterdenken

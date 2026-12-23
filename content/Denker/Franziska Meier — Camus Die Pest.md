@@ -278,6 +278,10 @@ Ein Arzt, der im georgischen Hochgebirge Fremde versorgt, während seine kranke 
 
 Kehnel liest Boccaccios Aufbruch aus dem Florenz der Pest als Beispiel dafür, dass eine Einzelne sagen kann: Lasst uns losziehen.
 
+### → [[Karl-Otto Zentel und Anica Heinlein — Nothilfe und Gaza]]
+
+Zwei Helfer von heute, die weitermachen und zu Hause merken, wie schwer sich davon erzählen lässt.
+
 ---
 
 ## Weiterdenken

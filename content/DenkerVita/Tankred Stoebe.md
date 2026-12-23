@@ -105,6 +105,7 @@ Zum Druck auf Kritiker in Deutschland sagt er, eine Filmveranstaltung, die er mo
 - [[DenkerVita/Ruben Mawick|Ruben Mawick]] — Stöbes gleicher Maßstab für die Ukraine und Gaza hat bei Mawick die Frontseite: der Rotkreuzwagen als „Zielscheibe und kein Schutz“, gezielte Angriffe auf Sanitäter.
 - [[DenkerVita/Christoph Safferling|Christoph Safferling]] — Safferling verlangt, das Recht gleichmäßig anzuwenden, auch gegen Verbündete und gegen Deutschland selbst; Stöbe verlangt dasselbe als Arzt für Krankenhäuser, in der Ukraine wie in Gaza.
 - [[DenkerVita/Wolfgang Kaleck|Wolfgang Kaleck]] — Für Kaleck ist Straflosigkeit der eigentliche Feind; Stöbes Klage, nach Angriffen auf Krankenhäuser komme die unabhängige Untersuchung fast nie, zeigt sie am Krankenbett (so unsere Einordnung).
+- [[DenkerVita/Karl-Otto Zentel|Karl-Otto Zentel]] — Der Generalsekretär von CARE Deutschland sagt selbst, seine Organisation sei nicht so frei wie Ärzte ohne Grenzen. CARE nimmt Geld vom Staat, Stöbes Organisation lebt fast ganz von privaten Mitteln (→ [[Karl-Otto Zentel und Anica Heinlein — Nothilfe und Gaza|Note]]).
 
 ---
 

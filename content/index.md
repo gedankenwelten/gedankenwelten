@@ -44,7 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Constanze Kurz nennt die KI einen Papagei und nutzt sie trotzdem. Gefährlich wird es für sie, wo niemand mehr nachprüft: im Krieg, bei der Polizei, im Programmcode.
 
-> → *33 weitere in* [[Zeitgeist]]
+> → *34 weitere in* [[Zeitgeist]]
 
 ### Denker
 

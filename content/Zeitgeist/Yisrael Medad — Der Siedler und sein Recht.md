@@ -215,6 +215,10 @@ Spiegelbildliche Erkenntnisverweigerung. Wo Potter beschreibt, wie Teile der Lin
 
 Der direkte Zusammenprall zweier Wirklichkeiten: Johnson analysiert, wie das Leid in Gaza aus der Berichterstattung verschwand; Medad sagt schlicht, es existiere nicht. Was bei Johnson als medial hergestellte Unsichtbarkeit erscheint, ist hier bereits vollständige Abwesenheit im Bewusstsein — die Endstufe desselben Vorgangs.
 
+### → [[Karl-Otto Zentel und Anica Heinlein — Nothilfe und Gaza]]
+
+Eine andere Nachbarschaft: Dort bietet der Siedler dem palästinensischen Bauern alles, wenn er geht. Und zwei Helfer berichten von dem Hunger in Gaza, den Medad bestreitet.
+
 ---
 
 ### → [[Panorama/Sieben Zeugen, kein Konsens|Sieben Zeugen, kein Konsens]]

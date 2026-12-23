@@ -6,6 +6,16 @@ tags:
   - links
 ---
 
+## Karl-Otto Zentel & Anica Heinlein — Nothilfe und Gaza
+
+| | |
+|---|---|
+| **Gespräch** | [CARE-Chef Karl-Otto Zentel & Anica Heinlein](https://www.youtube.com/watch?v=YX_Tr1y1j_4) (Jung & Naiv 872, Tilo Jung, Publikumsfragen: Hans Jessen, 22.12.2026, 210 Min.) |
+| **Gaza** | [Urteil des Obersten Gerichts Israels, 19.05.2026, hebräisch](https://www.law.co.il/media/computer-law/aida.pdf) · [amtliche Liste der zugelassenen Organisationen](https://www.gov.il/he/pages/approved_organizations_list) |
+| **Reden oder schweigen** | [Humanitarian Outcomes 2024](https://humanitarianoutcomes.org/sites/default/files/publications/awsr_2024.pdf) |
+| **Notiz** | [[Zeitgeist/Karl-Otto Zentel und Anica Heinlein — Nothilfe und Gaza]] · [[DenkerVita/Karl-Otto Zentel]] · [[DenkerVita/Anica Heinlein]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Zentel_Heinlein_CARE_Nothilfe_Gaza_Transkript.txt` |
+
 ## Rüdiger Safranski — Wie bleiben wir menschlich?
 
 | | |

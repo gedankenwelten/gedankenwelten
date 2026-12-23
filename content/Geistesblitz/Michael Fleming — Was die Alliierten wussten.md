@@ -272,6 +272,10 @@ Ein Jahrzehnt früher dasselbe Muster: Gareth Jones berichtete vom Hunger in der
 
 Über Myanmar sagt Jens Stappenbeck 2019: „Early Warning war da, Early Action hat gefehlt“, und Adama Dieng, Frühwarnung nütze nichts ohne politischen Willen. So liest sich Flemings Satz von den Beweisen, die allein nicht genügen, für die Gegenwart.
 
+### → [[Karl-Otto Zentel und Anica Heinlein — Nothilfe und Gaza]]
+
+Was folgt aus Wissen, wenn es angekommen ist? Ohne die Verbrechen gleichzusetzen, stellt sich die Frage auch hier: Anica Heinlein erzählt, wie gut Ministerien und Bundestag über Gaza Bescheid wussten und wie wenig nach ihrer Erfahrung geschah.
+
 ---
 
 ## Weiterdenken

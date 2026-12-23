@@ -262,6 +262,10 @@ Kai Ambos sagt über den Irankrieg, neu sei nicht die Verletzung, neu sei die of
 
 Am unheimlichsten an den Sudan-Leaks ist ihr Betriebsalltag: undichte Bomben, 15 Kilogramm Chlor pro Sprengkopf als Vorschlag in einer internen Nachricht, tote Skorpione nach nächtlichen Gaslecks. Darin lässt sich Arendts „Herrschaft des Niemand“ wiedererkennen, ein Verbrechen in der Form von Dienstwegen und Testmeldungen. An einer Stelle reibt sich der Fall an ihrem Begriff. Die Planer wussten nach den Dokumenten genau, welche Abkommen sie brechen, und planten die Tarnung mit — kühles Kalkül unter militärischem Druck eher als Gedankenlosigkeit. Dieser Unterschied schärft die Frage, ob das Banale beim Entwerfen liegt oder erst dort, wo andere die Bomben befüllen.
 
+### → [[Karl-Otto Zentel und Anica Heinlein — Nothilfe und Gaza]]
+
+Dort geht es um Zeltstangen, die vor Gaza liegen bleiben, weil sie auch militärisch nutzbar sein könnten. CARE, die Organisation der beiden, hatte auch das Wasserwerk in Omdurman mit Chlor beliefert; ob dieses Chlor in den Bomben landete, ist offen.
+
 ---
 
 ## Weiterdenken

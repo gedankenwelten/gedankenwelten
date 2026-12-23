@@ -2141,3 +2141,9 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Rüdiger Safranski
 **Status:** ✓ Vollanalyse → [[DenkerVita/Ruediger Safranski]]
+
+## Karl-Otto Zentel
+**Status:** ✓ Vollanalyse — [[DenkerVita/Karl-Otto Zentel]]
+
+## Anica Heinlein
+**Status:** ✓ Vollanalyse — [[DenkerVita/Anica Heinlein]]

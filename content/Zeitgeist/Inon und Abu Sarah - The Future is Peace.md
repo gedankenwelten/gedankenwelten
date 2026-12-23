@@ -205,6 +205,10 @@ Das kognitionswissenschaftliche Fundament der Naivitäts-Umkehrung: Urner beschr
 
 Doppelte Brücke: Mandelas Versöhnung, die weiter reichte als das Recht (Ubuntu), als historisches Vorbild des „Gleichheit modellierens" — und Sarrs rehabilitierte Utopie als *Prozess mit Datum*: Die 2030-Roadmap ist genau das, gegen den Verwaltungsmodus der Katastrophe.
 
+### → [[Karl-Otto Zentel und Anica Heinlein — Nothilfe und Gaza]]
+
+Ein palästinensischer Bauer telefoniert auf Hebräisch mit dem Siedler, der ihn zum Gehen bewegen will. Die gemeinsame Sprache ist da, das gleiche Recht fehlt, so lesen wir es.
+
 ---
 
 ### → [[Duezen Tekkal — Deutschland ist bedroht]]

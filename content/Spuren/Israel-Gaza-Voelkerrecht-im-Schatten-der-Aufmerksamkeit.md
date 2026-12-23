@@ -893,6 +893,10 @@ Stöbe und die Nachbesprechung zeigen die These der Spur am einzelnen Krankenhau
 
 Ambos rechnet für Gaza mit einem Urteil nach 2030 und betont, dass auch ein Nein zum Völkermord die Verbrechen gerichtlich festhalten würde.
 
+### → [[Karl-Otto Zentel und Anica Heinlein — Nothilfe und Gaza]]
+
+Der Rechtsstreit um die Helfer: Am 19. Mai 2026 wies Israels Oberstes Gericht die Klagen von Hilfsorganisationen gegen die neue Registrierungspflicht ab, auch die von CARE ([Urteil, hebräisch](https://www.law.co.il/media/computer-law/aida.pdf)). Verlangt werden unter anderem Namen, Ausweisnummern und Kontaktdaten der palästinensischen Mitarbeiter. CARE hat das abgelehnt und darf nach eigener Auskunft seit Jahresbeginn kein Personal mehr nach Gaza schicken.
+
 ## Quellen
 
 - [ICJ — South Africa v. Israel (Verfahrensstand, Wikipedia-Überblick mit Primärquellen)](https://en.wikipedia.org/wiki/South_Africa's_genocide_case_against_Israel)

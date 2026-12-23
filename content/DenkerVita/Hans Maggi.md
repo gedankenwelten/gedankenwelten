@@ -151,6 +151,7 @@ Dazu gehört eine Spannung, die man beim Zuschauen mitnimmt. Die Titel arbeiten 
 - [[Yin und Yang — Alles trägt sein Gegenteil in sich]] — Sokotra zeigt beides zugleich, Armut neben Zufriedenheit, Plastik am Strand neben großer Herzlichkeit. Hans verweigert das Urteil, ohne wegzuschauen.
 - [[Panorama/Was ist Wohlstand#Macht mehr Geld zufriedener?|Was ist Wohlstand?]] — Abdullah ist dort eine der Stimmen zur Frage, ob mehr Geld zufriedener macht.
 - [[Panorama/Was ist Grosszuegigkeit#Muss man sich Großzügigkeit leisten können?|Was ist Großzügigkeit?]] — Die Kurdistan-Etappe trägt zwei Fragen des Panoramas: ob man sich Großzügigkeit leisten können muss und [[Panorama/Was ist Grosszuegigkeit#Wann wird Großzügigkeit zu viel?|wann sie zu viel wird]].
+- [[DenkerVita/Karl-Otto Zentel|Karl-Otto Zentel]] — Auch er war als Fremder auf Afghanistans Straßen unterwegs, in den 1990ern, in einheimischer Tracht und mit Lebensmitteln für das eingeschlossene Kabul. Heute leitet er CARE Deutschland (→ [[Karl-Otto Zentel und Anica Heinlein — Nothilfe und Gaza|Note]]); die Brücke ist unsere.
 
 ---
 

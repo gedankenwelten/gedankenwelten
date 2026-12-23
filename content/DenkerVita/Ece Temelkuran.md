@@ -95,6 +95,7 @@ raetsel: "Erst daheim, dann in der Fremde derselbe Rat: still sein, um bleiben z
 ## Verbindungen zu anderen Denkern
 
 - [[DenkerVita/Eva von Redecker|Eva von Redecker]] — im September 2026 gemeinsam auf der Bühne der Robert Bosch Academy, im Gespräch über Heimat und das Bleiben.
+- [[DenkerVita/Karl-Otto Zentel|Karl-Otto Zentel]] — Temelkuran warnt, Wut mit Handeln zu verwechseln. Der Nothelfer von CARE kennt die Wut über tägliche Ungerechtigkeit und will sie als Ansporn für seine Arbeit nehmen (→ [[Karl-Otto Zentel und Anica Heinlein — Nothilfe und Gaza|Note]]).
 
 ---
 

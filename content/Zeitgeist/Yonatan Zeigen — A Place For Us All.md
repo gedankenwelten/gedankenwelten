@@ -302,6 +302,10 @@ El-Mafaalani beschreibt, wie Kinder strukturell benachteiligt werden, ohne dass 
 
 Kultur oder Lage, das fragt der Kanal an der deutschen Kriminalstatistik. Unsere [[BissenBlaBla — AfD-Behauptungen zur Auslaenderkriminalitaet#Kultur oder Lage|Nachbesprechung]] dort zeigt die Grenze der Antwort: In schwedischen Registerdaten bleibt nach Kontrolle von Alter, Einkommen und Wohnort ein kleinerer Rest.
 
+### → [[Karl-Otto Zentel und Anica Heinlein — Nothilfe und Gaza]]
+
+Auch Anica Heinlein von CARE spricht über die Grenze dessen, was Hilfe erreicht. Der zeitweilige deutsche Stopp von Rüstungsexporten im Sommer 2025 habe in Israel gewirkt, sagten ihr Kontakte dort.
+
 ---
 
 ## Weiterdenken

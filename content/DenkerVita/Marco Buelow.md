@@ -81,6 +81,7 @@ Die Kritik an ihm ist ebenso belegt. Die Zeit sah 2018 einen Mann, der ein Grund
 - [[DenkerVita/Ardalan Ibrahim|Ardalan Ibrahim]] — Er empfahl Bülows letzten Vortrag. Bülow wollte Bürgerräte als Ergänzung des Parlaments und berief sich auf das Grundgesetz; Ibrahim will das Los als Ersatz und misstraut dem geschriebenen Recht.
 - [[DenkerVita/Albert Camus|Albert Camus]] — Bülows Leitstern der „permanenten Revolte“: das Nein, das nicht aufhört, „bis hierher und nicht weiter“.
 - [[DenkerVita/Jan van Aken|Jan van Aken]] — Die Gegenstimme in der Rüstungsfrage: teilt Bülows Zweifel an der Aufrüstung, erkennt aber die Bedrohung durch Russland an, die Bülow ausblendet.
+- [[DenkerVita/Anica Heinlein|Anica Heinlein]] — Eine Lobbyistin aus Überzeugung, die im Bundestag für humanitäre Hilfe wirbt, bei einer Organisation mit viel öffentlichem Geld (→ [[Karl-Otto Zentel und Anica Heinlein — Nothilfe und Gaza|Note]]). An ihr lässt sich Bülows Unterscheidung zwischen Lobbyismus und Profitlobbyismus prüfen, so unsere Lesart.
 
 ## Gedankenwelten-Notes
 

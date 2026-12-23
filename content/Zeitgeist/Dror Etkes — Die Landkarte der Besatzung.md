@@ -209,6 +209,10 @@ Saragusti beschreibt, wie Redaktionen aufhören zu zeigen; Etkes, wie das Bildun
 
 Etkes' Korrektur — „es fehlen nur zwei Wörter: die einzige Demokratie *für Juden* im Nahen Osten" — trifft eine Formel, die in deutschen Debatten unbefragt läuft. Heinrichs Thema ist genau diese Sorte Satz: die Formulierung, die durch Auslassung falsch wird, ohne je zu lügen.
 
+### → [[Karl-Otto Zentel und Anica Heinlein — Nothilfe und Gaza]]
+
+Was Etkes auf Karten festhält, erlebt Anica Heinlein bei einer Familie: ein Siedlerpaar in Sichtweite, eine gehetzte Herde und zwei Nachbarn, die auf Hebräisch telefonieren.
+
 ---
 
 ### → [[Panorama/Sieben Zeugen, kein Konsens|Sieben Zeugen, kein Konsens]]
