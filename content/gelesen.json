@@ -5,8 +5,8 @@
  "pfade": [
   {
    "pfad": "/DenkerVita/Hans-Maggi",
-   "leser": 207,
-   "aufrufe": 236
+   "leser": 208,
+   "aufrufe": 237
   },
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
@@ -134,6 +134,11 @@
    "aufrufe": 9
   },
   {
+   "pfad": "/Geistesblitz/Judith-Mangelsdorf-Flourishing-und-Mattering",
+   "leser": 8,
+   "aufrufe": 11
+  },
+  {
    "pfad": "/DenkerVita/Sascha-Chaimowicz",
    "leser": 8,
    "aufrufe": 9
@@ -142,11 +147,6 @@
    "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
    "leser": 8,
    "aufrufe": 9
-  },
-  {
-   "pfad": "/Geistesblitz/Judith-Mangelsdorf-Flourishing-und-Mattering",
-   "leser": 7,
-   "aufrufe": 10
   },
   {
    "pfad": "/DenkerVita/Hartmut-Rosa",
@@ -310,8 +310,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 119,
-     "aufrufe": 138
+     "leser": 120,
+     "aufrufe": 139
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -359,14 +359,14 @@
      "aufrufe": 11
     },
     {
+     "pfad": "/Geistesblitz/Judith-Mangelsdorf-Flourishing-und-Mattering",
+     "leser": 8,
+     "aufrufe": 11
+    },
+    {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
      "leser": 8,
      "aufrufe": 8
-    },
-    {
-     "pfad": "/Geistesblitz/Judith-Mangelsdorf-Flourishing-und-Mattering",
-     "leser": 7,
-     "aufrufe": 10
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
@@ -615,8 +615,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 207,
-     "aufrufe": 236
+     "leser": 208,
+     "aufrufe": 237
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -744,6 +744,11 @@
      "aufrufe": 9
     },
     {
+     "pfad": "/Geistesblitz/Judith-Mangelsdorf-Flourishing-und-Mattering",
+     "leser": 8,
+     "aufrufe": 11
+    },
+    {
      "pfad": "/DenkerVita/Sascha-Chaimowicz",
      "leser": 8,
      "aufrufe": 9
@@ -752,11 +757,6 @@
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
      "leser": 8,
      "aufrufe": 9
-    },
-    {
-     "pfad": "/Geistesblitz/Judith-Mangelsdorf-Flourishing-und-Mattering",
-     "leser": 7,
-     "aufrufe": 10
     },
     {
      "pfad": "/DenkerVita/Hartmut-Rosa",
@@ -925,8 +925,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 321,
-     "aufrufe": 358
+     "leser": 322,
+     "aufrufe": 359
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1230,8 +1230,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 321,
-     "aufrufe": 358
+     "leser": 322,
+     "aufrufe": 359
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1530,8 +1530,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 173,
-     "aufrufe": 173
+     "leser": 174,
+     "aufrufe": 174
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -1619,14 +1619,14 @@
      "aufrufe": 9
     },
     {
-     "pfad": "/DenkerVita/Marina-Kormbaki",
+     "pfad": "/Geistesblitz/Judith-Mangelsdorf-Flourishing-und-Mattering",
      "leser": 8,
      "aufrufe": 8
     },
     {
-     "pfad": "/Geistesblitz/Judith-Mangelsdorf-Flourishing-und-Mattering",
-     "leser": 7,
-     "aufrufe": 7
+     "pfad": "/DenkerVita/Marina-Kormbaki",
+     "leser": 8,
+     "aufrufe": 8
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
