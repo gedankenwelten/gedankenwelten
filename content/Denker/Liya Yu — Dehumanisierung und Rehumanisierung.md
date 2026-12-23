@@ -300,6 +300,10 @@ Weils Satz, vor einem Menschen in der Gewalt anderer verhalte man sich wie vor e
 
 Die Anklage im Fall Pretti gibt einem Mann, den die Regierung auf ein Etikett geschrumpft hatte, die anderen Kategorien zurück: Intensivpfleger, einer, der filmte und eine gestoßene Frau auffing, Handy in der einen Hand, Brille in der anderen. Die Nähe zu Yus Rehumanisierung durch mehrere Kategorien ist unsere Lesart.
 
+### → [[Denker/Ruediger Safranski — Wie bleiben wir menschlich#Der Nächste und der Fernste|Rüdiger Safranski — Wie bleiben wir menschlich?]]
+
+Auch Safranski hält die Empathie für überfordert, wenn man zu viel vom Elend der Welt erfährt. Die Nachbesprechung dort trägt zusammen, was die Forschung dazu sagt: Manches spricht eher für ein Ausweichen als für einen leeren Vorrat.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

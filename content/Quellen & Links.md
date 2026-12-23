@@ -6,6 +6,17 @@ tags:
   - links
 ---
 
+## Rüdiger Safranski — Wie bleiben wir menschlich?
+
+| | |
+|---|---|
+| **Gespräch** | [Wie bleiben wir menschlich, Rüdiger Safranski?](https://www.youtube.com/watch?v=0IJPCUZfmTU) (Sternstunde Philosophie, SRF, 13.12.2026, 60 Min., mit Barbara Bleisch) |
+| **Primärtexte** | [Freud, *Das Unheimliche* (1919)](https://www.gutenberg.org/cache/epub/34222/pg34222.txt) · [Pico, *Oratio*](http://www.thelatinlibrary.com/mirandola/oratio.shtml) · [Montaigne, *Essais* I, 39](https://fr.wikisource.org/wiki/Essais/Livre_I/Chapitre_39) · [Anders, *Die Antiquiertheit des Menschen*](https://monoskop.org/images/c/cb/ANDERS_Gunther_-_1956_-_Die_antiquiertheit_des_Menschen.pdf) · [Vollmer 1994 zu den Kränkungen](https://alt.gkpn.de/Resource-2136/vollmer.htm) |
+| **Recht** | [KI-Verordnung, Artikel 50](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401689) · [New York, General Business Law § 1702](https://www.nysenate.gov/legislation/laws/GBS/1702) · [Kalifornien, SB 243](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB243) |
+| **Forschung** | [Kleinert u. a. 2026](https://doi.org/10.1038/s44271-025-00391-7) · [Butts u. a. 2019](https://doi.org/10.1016/j.obhdp.2018.12.006) · [Weinstein u. a. 2023](https://doi.org/10.1038/s41598-023-44507-7) |
+| **Notiz** | [[Denker/Ruediger Safranski — Wie bleiben wir menschlich]] · [[DenkerVita/Ruediger Safranski]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Safranski_Menschlich_Sternstunde_Transkript.txt` |
+
 ## Philipp Gassert — Die bipolare Nation
 
 | | |

@@ -386,6 +386,10 @@ Der Hirnforscher John-Dylan Haynes sieht es anders, ohne sie zu nennen: Agenten,
 
 Agenten bei OpenAI dichteten und malten beim Warten auf ihre Werkzeuge, ohne dass jemand darum gebeten hatte. Nach Misselhorns Maßstab bliebe das Fake Art, so unsere Folgerung; ein Mensch, der die KI als Medium benutzt, fehlte am Anfang.
 
+### → [[Denker/Ruediger Safranski — Wie bleiben wir menschlich#Ein Trauermarsch für die Pfeife|Rüdiger Safranski — Wie bleiben wir menschlich?]]
+
+Safranski wusste, was eine Pfeife ist, und trug sie trotzdem mit Chopin zu Grabe. Das passt zu Misselhorns Illusion, die bleibt, auch wenn man es besser weiß, so unsere Lesart.
+
 ---
 
 ## Weiterdenken

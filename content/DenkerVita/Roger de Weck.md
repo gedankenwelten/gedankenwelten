@@ -113,6 +113,9 @@ Der Gegenpol im bürgerlichen Lager. Poschardt führt als Herausgeber der *Welt*
 ### → [[DenkerVita/Julian Reichelt|Julian Reichelt]]
 Reichelts Wunsch nach einem neuen bürgerlichen Lager legte ihm Wolfgang M. Schmitt in Lüneburg vor. De Weck antwortete, die CDU würde daran implodieren. Aufregung hält er für das Gegenteil von Aufmerksamkeit, Reichelt nennt Respektlosigkeit gegenüber der Macht einen Teil seines Credos; die Gegenüberstellung ist unsere.
 
+### → [[DenkerVita/Ruediger Safranski|Rüdiger Safranski]]
+De Weck nennt ihn als Linken, der spät konservativ wurde und nie richtig dazugehörte. Bei der Brandmauer widersprechen sie sich: Safranski hält sie für „absolut fatal“, de Weck will sie halten.
+
 ---
 
 ## Gedankenwelten-Notes

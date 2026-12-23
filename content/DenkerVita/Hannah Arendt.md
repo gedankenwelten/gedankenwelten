@@ -181,6 +181,10 @@ Voughts Gegenmittel gegen die Herrschaft des Büros ist der gewählte Präsident
 
 Arendts „Recht, Rechte zu haben“ meint die politische Gemeinschaft, Brownlees Recht den menschlichen Kontakt im Alltag (der Vergleich ist unserer). In der Sternstunde greift sie Arendts Unterschied zwischen Alleinsein und Verlassenheit auf.
 
+### → [[DenkerVita/Ruediger Safranski|Rüdiger Safranski]]
+
+Er teilt ihren Gedanken, dass Denken ein Gespräch mit sich selbst ist, und macht daraus eine Aufgabe für den Einzelnen. Die politische Folgerung, die Arendt daraus zieht, spricht er in der Sternstunde vom Dezember 2026 nicht an.
+
 ---
 
 ## Gedankenwelten-Notes

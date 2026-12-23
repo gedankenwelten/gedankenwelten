@@ -1020,6 +1020,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## S
 
+**[[DenkerVita/Ruediger Safranski|Rüdiger Safranski]]** — Philosoph und Schriftsteller (geb. 1945 in Rottweil), erzählt Denker und Dichter aus dem Grenzverkehr von Leben und Werk (Schopenhauer, Heidegger, Nietzsche, Goethe); *Einzeln sein* (2021), *Die Vierte Kränkung* über KI (2026); mit Sloterdijk *Das Philosophische Quartett*; umstritten mit Äußerungen zu Migration und AfD
+
 **[[DenkerVita/James C. Scott|James C. Scott]]** — Politikwissenschaftler und Anthropologe (1936–2024), Yale; unauffälliger Widerstand der Bauern, der Staat, der seine Leute lesbar macht, und die Menschen, die ihm auswichen; *Seeing Like a State* (1998), *Die Mühlen der Zivilisation* (dt. 2019)
 
 **[[DenkerVita/Bafta Sarbo|Bafta Sarbo]]** — Sozialwissenschaftlerin, Redakteurin bei Jacobin; kritisiert mit marxistischem Rassismusbegriff einen Antirassismus der Mittelklasse (Hrsg. „Die Diversität der Ausbeutung“, 2022)

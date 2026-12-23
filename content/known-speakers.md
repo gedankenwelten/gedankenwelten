@@ -2138,3 +2138,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Philipp Gassert
 **Status:** ✓ Vollanalyse — [[DenkerVita/Philipp Gassert]]
+
+## Rüdiger Safranski
+**Status:** ✓ Vollanalyse → [[DenkerVita/Ruediger Safranski]]

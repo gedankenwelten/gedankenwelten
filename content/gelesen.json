@@ -5,13 +5,13 @@
  "pfade": [
   {
    "pfad": "/DenkerVita/Hans-Maggi",
-   "leser": 212,
-   "aufrufe": 241
+   "leser": 216,
+   "aufrufe": 245
   },
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
-   "leser": 187,
-   "aufrufe": 203
+   "leser": 188,
+   "aufrufe": 204
   },
   {
    "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -20,8 +20,8 @@
   },
   {
    "pfad": "/DenkerVita/Mark-Reicher",
-   "leser": 72,
-   "aufrufe": 79
+   "leser": 71,
+   "aufrufe": 78
   },
   {
    "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -310,8 +310,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 124,
-     "aufrufe": 143
+     "leser": 128,
+     "aufrufe": 147
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -320,8 +320,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 35,
-     "aufrufe": 37
+     "leser": 36,
+     "aufrufe": 38
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -439,6 +439,11 @@
      "aufrufe": 3
     },
     {
+     "pfad": "/Zeitgeist/Albrecht-von-Lucke-und-Jenny-Guenther-Verbieten-oder-eintreten",
+     "leser": 2,
+     "aufrufe": 3
+    },
+    {
      "pfad": "/Zeitgeist/Heike-Kluever-Brandmauer-neu-denken",
      "leser": 2,
      "aufrufe": 3
@@ -494,11 +499,6 @@
      "aufrufe": 2
     },
     {
-     "pfad": "/DenkerVita/Patrick-Legun",
-     "leser": 2,
-     "aufrufe": 2
-    },
-    {
      "pfad": "/DenkerVita/Tilo-Jung",
      "leser": 2,
      "aufrufe": 2
@@ -530,11 +530,6 @@
     },
     {
      "pfad": "/Spuren/Zurueck-in-die-EU-wer-kehrt-zurueck",
-     "leser": 2,
-     "aufrufe": 2
-    },
-    {
-     "pfad": "/Zeitgeist/Albrecht-von-Lucke-und-Jenny-Guenther-Verbieten-oder-eintreten",
      "leser": 2,
      "aufrufe": 2
     },
@@ -607,6 +602,11 @@
      "pfad": "/DenkerVita/Blaise-Pascal",
      "leser": 1,
      "aufrufe": 2
+    },
+    {
+     "pfad": "/DenkerVita/Dagmar-Simonsen",
+     "leser": 1,
+     "aufrufe": 2
     }
    ]
   },
@@ -615,13 +615,13 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 212,
-     "aufrufe": 241
+     "leser": 216,
+     "aufrufe": 245
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 187,
-     "aufrufe": 203
+     "leser": 188,
+     "aufrufe": 204
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -630,8 +630,8 @@
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 72,
-     "aufrufe": 79
+     "leser": 71,
+     "aufrufe": 78
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -925,8 +925,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 327,
-     "aufrufe": 364
+     "leser": 331,
+     "aufrufe": 368
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -940,8 +940,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 187,
-     "aufrufe": 203
+     "leser": 188,
+     "aufrufe": 204
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -1230,8 +1230,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 327,
-     "aufrufe": 364
+     "leser": 331,
+     "aufrufe": 368
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1245,8 +1245,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 187,
-     "aufrufe": 203
+     "leser": 188,
+     "aufrufe": 204
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -1530,13 +1530,13 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 177,
-     "aufrufe": 177
+     "leser": 179,
+     "aufrufe": 179
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 160,
-     "aufrufe": 160
+     "leser": 161,
+     "aufrufe": 161
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -1545,8 +1545,8 @@
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 65,
-     "aufrufe": 65
+     "leser": 64,
+     "aufrufe": 64
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",

@@ -291,6 +291,10 @@ Hampes „metaphorischer Verschiebebahnhof“: Wir beschreiben Gehirne wie Compu
 
 Der Hirnforscher John-Dylan Haynes ist vorsichtiger als Scobel in seinem Nebensatz: Dass im Gehirn eine lückenlose Kausalkette läuft, habe „eigentlich niemand bewiesen“, für wahrscheinlich hält er es.
 
+### → [[Denker/Ruediger Safranski — Wie bleiben wir menschlich#Toter Geist|Rüdiger Safranski — Wie bleiben wir menschlich?]]
+
+Safranski spielte seinen Pfeifen einen Trauermarsch und nennt die KI „toten Geist“, damit wir sie nicht für lebendig halten. Barbara Bleischs Einwand, dass nicht tot sein kann, was nie gelebt hat, passt zu Scobels Beobachtung an der Redewendung.
+
 ---
 
 ## Weiterdenken

@@ -48,6 +48,10 @@ Die Gedankenwelten (luc)
 
 ### Denker
 
+> **23.12.** — [[Denker/Ruediger Safranski — Wie bleiben wir menschlich|Rüdiger Safranski — Wie bleiben wir menschlich?]]
+>
+> Rüdiger Safranski trug seine Pfeifen mit Chopins Trauermarsch zu Grabe. Heute fragt er, was aus uns wird, wenn wir dauernd mit etwas reden, das nicht lebt.
+
 > **23.12.** — [[Denker/Liya Yu — Der neuropolitische Gesellschaftsvertrag|Liya Yu — Der neuropolitische Gesellschaftsvertrag]]
 >
 > Wie überleben wir einander? Liya Yu baut den Gesellschaftsvertrag neu, mit Hobbes und für Gehirne, die im anderen jederzeit den Menschen übersehen können.
@@ -64,11 +68,7 @@ Die Gedankenwelten (luc)
 >
 > Nach 40 Jahren kehrt Han an die Universität zurück, von der er einst weglief, und erzählt, woher sein Glück kommt: aus Erde, Klaviertasten und einem langen Blick ohne Absicht.
 
-> **22.12.** — [[Denker/Benjamin Andrae — Nichts ist endgueltig vorbei|Benjamin Andrae — Nichts ist endgültig vorbei]]
->
-> Der Tisch von gestern steht noch da, nur nicht heute. Benjamin Andrae gibt der Vergangenheit ihr Sein zurück und muss dann erklären, was aus dem Leid wird, das wir vorbei wünschen.
-
-> → *7 weitere in* [[Denker]]
+> → *8 weitere in* [[Denker]]
 
 ### Geistesblitz
 

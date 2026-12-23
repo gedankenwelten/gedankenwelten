@@ -355,6 +355,10 @@ Das Wort, das Simanowski im Abschnitt über den Wertexport nennt, ausgeschrieben
 
 Simanowski lässt offen, ob es für die Kopfarbeit je ein Fitnessstudio geben wird. Der Hirnforscher Henning Beck sagt bei Daniel Jung, ohne sich auf ihn zu beziehen, es gebe eines längst: die Schule. Auch Beck fürchtet die Maschine, die sich „einschleimt“, und nutzt sie wie Simanowski als Widersprechende.
 
+### → [[Denker/Ruediger Safranski — Wie bleiben wir menschlich#Wenn hinter dem Text niemand steht|Rüdiger Safranski — Wie bleiben wir menschlich?]]
+
+Auch Safranski ließ die Maschine in fremdem Namen antworten, in seinem eigenen, und lachte über das Ergebnis. Seine Sorge gilt weniger der verlorenen Übung als dem „subjektlosen Etwas“, mit dem wir dann reden.
+
 ---
 
 ## Weiterdenken

@@ -41,7 +41,7 @@ raetsel: "Zwei Stühle, ein Licht, eine Frage. Die Antwort darf warten."
 
 **Die Stimme am Sonntagmorgen (2010–2026):** Sechzehn Jahre lang moderiert sie im Wechsel mit Wolfram Eilenberger und anderen die *Sternstunde Philosophie* auf SRF 1. Daneben schreibt sie Kolumnen für das *Philosophie Magazin* (2013–2019) und den *Tages-Anzeiger*/*Der Bund* (2018–2023), führt das „Café Philo“ im Literaturhaus Hamburg (2019–2023) und die Reihe „Barbara Bleisch trifft“ in der Dampfzentrale Bern (seit 2021). 2020 kürt sie der *Schweizer Journalist* zur Journalistin des Jahres in der Kategorie Gesellschaft, 2024 erhält sie mit Yves Bossart den Prophil-Preis der Deutschen Gesellschaft für Philosophie. Seit 2024 leitet sie zusammen mit Konrad Paul Liessmann das *Philosophicum Lech*.
 
-**Die besten Jahre (seit 2024):** *Mitte des Lebens. Eine Philosophie der besten Jahre* wird 2024 zum Spiegel-Bestseller. Im Mai 2025 bekommt sie mit *Sternstunde Philosophie: Zimmer 42* einen eigenen Podcast. Seit April 2026 ist sie Mitglied von PEN Berlin. Im August 2026 leitet sie auf der Utopie-Konferenz der Leuphana Universität Lüneburg erstmals das „Utopie-Quartett“. Ende September 2026 gibt SRF bekannt, dass sie auf eigenen Wunsch die Fernsehmoderation abgibt; ihr Nachfolger ist der Philosoph Michael Räber. „Es drängt mich nach Neuland“, sagt sie, und meint den Podcast und mehr Zeit für Bücher. Bleisch lebt mit ihrer Familie und zwei Töchtern in Zürich.
+**Die besten Jahre (seit 2024):** *Mitte des Lebens. Eine Philosophie der besten Jahre* wird 2024 zum Spiegel-Bestseller. Im Mai 2025 bekommt sie mit *Sternstunde Philosophie: Zimmer 42* einen eigenen Podcast. Seit April 2026 ist sie Mitglied von PEN Berlin. Im August 2026 leitet sie auf der Utopie-Konferenz der Leuphana Universität Lüneburg erstmals das „Utopie-Quartett“. Ende September 2026 gibt SRF bekannt, dass sie auf eigenen Wunsch die Fernsehmoderation abgibt; ihr Nachfolger ist der Philosoph Michael Räber. „Es drängt mich nach Neuland“, sagt sie, und meint den Podcast und mehr Zeit für Bücher. Ihre letzte Sternstunde im Fernsehen läuft am 13. Dezember 2026, zu Gast ist Rüdiger Safranski. Am Ende dankt sie dafür, dass sie sechzehn Jahre lang „Gespräche zum Funkeln und Gedanken zum Leuchten bringen“ durfte ([▶ 59:20](https://www.youtube.com/watch?v=0IJPCUZfmTU&t=3560)). Bleisch lebt mit ihrer Familie und zwei Töchtern in Zürich.
 
 ---
 
@@ -68,6 +68,7 @@ raetsel: "Zwei Stühle, ein Licht, eine Frage. Die Antwort darf warten."
 - [Wir müssen uns von anderen unabhängig machen: Barbara Bleisch über die Mitte des Lebens](https://www.youtube.com/watch?v=9t9t1V5EuvI) — FAZ, November 2024 (37 Min.). Die Lebensmitte als philosophisches Niemandsland zwischen Kindheit und Alter.
 - [Barbara Bleisch über die Mitte des Lebens und den Wert von Philosophie](https://www.youtube.com/watch?v=d_6Lz4wz-PM) — Hotel Matze, August 2024 (2 Std. 30 Min.). Das lange, persönliche Gespräch über die Lebensmitte, die Sternstunde und wozu Philosophie taugt.
 - [Barbara Bleisch über „Mitte des Lebens. Eine Philosophie der besten Jahre“](https://www.youtube.com/watch?v=0jYLKbRXvKM) — Hanser Verlag, April 2024 (1:30 Min.). Die Kurzfassung des Buchs von der Autorin selbst.
+- [Wie bleiben wir menschlich, Rüdiger Safranski?](https://www.youtube.com/watch?v=0IJPCUZfmTU) — Sternstunde Philosophie, 13. Dezember 2026 (60 Min.). Ihre letzte Sendung im Fernsehen: Sie fragt Safranski, wie tot sein kann, was nie gelebt hat, und wo die bleiben, denen es elend geht.
 - [Warum lohnt sich ein sokratisches Leben, Agnes Callard?](https://www.youtube.com/watch?v=YPLVdDPiMzk) — Sternstunde Philosophie, Juni 2026. Bleisch als Gesprächsführerin: Sie hält Callards Sokrates den Zen-Buddhismus entgegen.
 
 ---
@@ -111,10 +112,14 @@ Im Utopie-Quartett stellt sie ihm die Frage, die ihre beiden Themen verbindet: W
 ### → [[DenkerVita/Agnes Callard|Agnes Callard]]
 Zwei Philosophinnen, die das Fach aus dem Seminar holen. Callard will das Leben dem sokratischen Fragen unterwerfen, Bleisch hielt ihr in der Sternstunde den Zen-Gedanken entgegen, das Fragen auch ruhen zu lassen.
 
+### → [[DenkerVita/Ruediger Safranski|Rüdiger Safranski]]
+Gast ihrer letzten Sternstunde im Fernsehen. Sie fragte ihn, wie tot sein kann, was nie gelebt hat, und was mit denen ist, denen es elend geht; er hält die Mitmenschlichkeit für zum Teil überfordert.
+
 ---
 
 ## Gedankenwelten-Notes
 
+- [[Denker/Ruediger Safranski — Wie bleiben wir menschlich|Rüdiger Safranski — Wie bleiben wir menschlich?]] — ihre letzte Sternstunde Philosophie (13.12.2026); hält Safranski entgegen, dass man auch die anderen zum Denken braucht, und fragt zweimal nach der Mitmenschlichkeit
 - [[Harald Welzer und Barbara Bleisch — Grosszuegigkeit und Gegenwaertigkeit|Harald Welzer und Barbara Bleisch — Großzügigkeit und Gegenwärtigkeit]] — Gastgeberin, Leuphana 2026; hält Welzer ihre Definition vor und zieht die Grenze: Wo ein Recht besteht, hat Großzügigkeit nichts zu suchen
 - [[Susanne Boshammer — Was heisst verzeihen|Susanne Boshammer — Was heißt verzeihen?]] — als Gastgeberin des Abendgesprächs, Leuphana 2026; vertritt beim *Philomena*-Streit die Selbstachtung gegen Boshammers Souveränität
 - [[Simone Weil — Aufmerksamkeit, die seltenste Grosszuegigkeit]] — im Gespräch mit Mae Bengert, Leuphana 2026; liest Weil mit Iris Murdoch säkular: großzügig ist, was sich nicht einklagen lässt (die Sprechstunde gegen das Zuhören)

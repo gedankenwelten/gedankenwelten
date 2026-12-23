@@ -254,6 +254,10 @@ Der Camus davor, 1947. Rieux, der Erzähler der *Pest*, sagt bis zum Schluss nic
 
 Ein Gegenbeispiel zu Satz 5: Anderthalb Stunden lang sah der Schriftsteller Axel Hacke Regenwürmern und Pfützen zu und vergaß „dieses eigene, geschundene, belastete Ich“. Ob das schon Ferien von sich selbst sind oder nur eine Pause, bleibt offen.
 
+### → [[Denker/Ruediger Safranski — Wie bleiben wir menschlich#Denkt man allein?|Rüdiger Safranski — Wie bleiben wir menschlich?]]
+
+Safranski sagt fast mit Arendts Worten, wer mit sich selbst reden könne, der könne auch gut mit anderen reden. Mit Agnes Callard steht dort eine Gegenstimme, die dem Selbstgespräch weniger zutraut.
+
 ---
 
 ## Weiterdenken

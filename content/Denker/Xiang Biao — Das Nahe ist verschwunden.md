@@ -339,6 +339,7 @@ Und das Kollektiv hat eine Kehrseite, die Xiang nicht erwähnt. In deutschen St�
 - [[Denker/Ai Weiwei — Freiheit heisst Kampf|Ai Weiwei — Freiheit heißt Kampf]] — Eine zweite chinesische Stimme im Ausland mit der Gegenthese: Für Ai Weiwei, einen Menschen ohne Ort, ist Freiheit Kampf und an die eigenen inneren Bedingungen gebunden; nach Xiang braucht sie ein konkretes Kollektiv (unsere Gegenüberstellung).
 - [[Kultur/ARTE Fernweh — Der alte Arzt und sein Pferd|ARTE Fernweh — Der alte Arzt und sein Pferd]] — Ein Dorf, aus dem die Nachbarn wirklich weggezogen sind: Ein Arzt bleibt allein und ist über tausend Quadratkilometer für alle da, nur für den nächsten Menschen im Tal nicht (unsere Gegenüberstellung).
 - [[Zeitgeist/Kimberley Brownlee — Gibt es ein Recht auf Verbundenheit#Das Bedürfnis, gebraucht zu werden|Kimberley Brownlee — Gibt es ein Recht auf Verbundenheit?]] — „Niemand braucht mich“, berichten chronisch einsame Menschen auch bei der Philosophin Kimberley Brownlee. Xiang fragt, woher das Gefühl kommt, sie fragt, was wir einander darum schulden.
+- [[Denker/Ruediger Safranski — Wie bleiben wir menschlich#Der Nächste und der Fernste|Rüdiger Safranski — Wie bleiben wir menschlich?]] — Auch er beklagt, dass der Nahbereich verkümmert, während wir mit Fernen kommunizieren. Bei Xiang beginnt im Nahen der Weg in die Welt, bei Safranski klingt es eher nach Entlastung von ihr, so lesen wir die beiden.
 
 ---
 

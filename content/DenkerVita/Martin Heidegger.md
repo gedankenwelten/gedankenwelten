@@ -107,6 +107,7 @@ Die philosophische Wirkung ist davon nicht abtrennbar, aber auch nicht darauf re
 - [[DenkerVita/Albert Camus|Albert Camus]] — Das Sein zum Tode und das Absurde beschreiben einen verwandten Befund: Der Mensch steht vor seiner Endlichkeit, und keine Ordnung der Welt nimmt sie ihm ab. Heideggers Angst führt in die Eigentlichkeit, Camus' Absurdes in die Revolte. Im *Mythos des Sisyphos* nennt Camus Heidegger unter den Denkern, die das Absurde gesehen haben.
 
 - [[DenkerVita/Carl Mika|Carl Mika]] — Der Māori-Philosoph nennt Heidegger als Hintergrund seines Denkens und schrieb 2014 über Heideggers Geviert und whakapapa; seine Kritik einer zerstückelten Welt liegt nahe an Heideggers Gestell (unsere Einordnung).
+- [[DenkerVita/Ruediger Safranski|Rüdiger Safranski]] — Schrieb 1994 mit *Ein Meister aus Deutschland* die Biografie über Leben, Denken und Verstrickung in den Nationalsozialismus. Nach den *Schwarzen Heften* sagte er 2014, man müsse stärker bemerken, „dass in sein philosophisches Denken Antisemitismus eingeflossen ist“.
 
 ---
 

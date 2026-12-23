@@ -389,6 +389,10 @@ Zwei Gäste bei Jung, fast derselbe Satz. Körner sieht eine „leider die klare
 
 Die Gegenprobe zu Becks Stromkabel im Baum. Ein Chip im Kopf übersetzt Casey Harrells versuchtes Sprechen in Text, und der Neurologe Simon Jacob braucht eine KI, um Aufzeichnungen zu trennen, die für ihn „identisch“ aussehen. Becks Orchester stützt das eher: Jedes Gehirn hat laut Film ein eigenes Muster, „so individuell wie ein Fingerabdruck“, das Training dauert Monate und gelingt nur mit einem, der mitmacht. Ausgelesen wird eine geübte Absicht, kein Gedanke, den ein anderer laden könnte. Offen bleibt Becks Satz an einer Stelle: Inzwischen lassen sich Decoder von einer Person auf die nächste übertragen (→ Nachbesprechung dort).
 
+### → [[Denker/Ruediger Safranski — Wie bleiben wir menschlich#Wenn hinter dem Text niemand steht|Rüdiger Safranski — Wie bleiben wir menschlich?]]
+
+Für Beck zählt bei Gefühlen, was bei mir ankommt. Safranski fragt, was es auf Dauer mit uns macht, wenn auf der anderen Seite niemand ist.
+
 ---
 
 ## Weiterdenken

@@ -287,6 +287,10 @@ Herbarts Satz „Jeder Skeptiker ist ein Anfänger“, den Wilholt in seiner Vor
 
 Der Hirnforscher Henning Beck hält menschliche Gespräche für anstrengend, „die anderen widersprechen“, und gerade diese Nervigkeit für nötig. Kritisch heißt bei ihm, sich selbst hinterfragen zu können, nicht skeptisch abzulehnen. Ob seine selbstgebauten KI-Widersacher Callards anderen Menschen ersetzen können, ist die Frage, die sich mit ihr stellt (so unsere Lesart).
 
+### → [[Denker/Ruediger Safranski — Wie bleiben wir menschlich#Denkt man allein?|Rüdiger Safranski — Wie bleiben wir menschlich?]]
+
+Ein halbes Jahr später spielt Barbara Bleisch ihrem Gast eine Stelle aus diesem Gespräch vor. Safranski stimmt halb zu: Andere brauche man auch, aber schon im Denken selbst finde ein Gespräch statt.
+
 ---
 
 ## Weiterdenken
