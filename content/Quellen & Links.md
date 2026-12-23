@@ -7,6 +7,16 @@ tags:
 ---
 
 
+## Hessischer Rundfunk — Solidarisch kochen in der Ada-Kantine
+
+| | |
+|---|---|
+| **Film** | [7 Tage… solidarisch kochen im Ehrenamt](https://www.youtube.com/watch?v=bhwC_dmnoxo) (hr, Selina Rust und Eva Grewenig, 2021, 30 Min.) |
+| **Notiz** | [[Kultur/hr — Solidarisch kochen in der Ada-Kantine]] |
+| **Transkript** | `Gedankenwelten/Transkripte/hr_AdaKantine_Transkript.txt` |
+| **Stand heute** | [ada-kantine.org, Archiv vom 23.11.2026](https://web.archive.org/web/20261123124105/https://ada-kantine.org/) · [entwicklungsstadt.de zum Haus](https://www.entwicklungsstadt.de/kulturcampus-bockenheim-frankfurt-sichert-ehemalige-akademie-der-arbeit/) |
+| **Forschung** | [Buslei u. a. 2019, DIW Wochenbericht](https://doi.org/10.18723/diw_wb:2019-49-1) · [Friedrichsen u. a. 2018, J Public Econ](https://doi.org/10.1016/j.jpubeco.2018.10.008) |
+
 ## ARTE Re: — Junge Franzosen übernehmen alte Höfe
 
 | | |

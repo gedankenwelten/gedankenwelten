@@ -33,8 +33,9 @@ hochgesetztes `aktualisiert:`.
 
 ## 2026-12-24 · Heiligabend
 
-In vielen polnischen Familien steht am Heiligen Abend ein Teller zu viel auf dem Tisch. Er ist für einen Gast, mit dem niemand rechnet, oder für die, die fehlen; woher der Brauch kommt, darüber sind sich die Volkskundler nicht einig. Manche Menschen decken das ganze Jahr für jemanden mit, den sie noch nicht kennen: in Stuttgart vor einer Kirche, nachts am Telefon. Und in der Schweiz hängt ein Mädchen aus Syrien Sterne an einen Christbaum, den es sich gewünscht hat. Wer hat einen Platz am Tisch?
+In vielen polnischen Familien steht am Heiligen Abend ein Teller zu viel auf dem Tisch. Er ist für einen Gast, mit dem niemand rechnet, oder für die, die fehlen; woher der Brauch kommt, lässt sich schwer sagen. Manche Menschen decken das ganze Jahr für jemanden mit, den sie noch nicht kennen: in Frankfurt in einem Hof, in Stuttgart vor einer Kirche, nachts am Telefon. Und in der Schweiz hängt ein Mädchen aus Syrien Sterne an einen Christbaum, den es sich gewünscht hat. Wer hat einen Platz am Tisch?
 
+- [[hr — Solidarisch kochen in der Ada-Kantine]]
 - [[Harry Pfau — Harry macht satt]]
 - [[Die Frage — Was passiert, wenn ich bei der TelefonSeelsorge anrufe]] — wer heute jemanden zum Reden braucht: 0800 111 0 111, kostenlos, Tag und Nacht
 - [[SRF — Eine syrische Familie kommt an]]

@@ -5,8 +5,8 @@
  "pfade": [
   {
    "pfad": "/DenkerVita/Hans-Maggi",
-   "leser": 193,
-   "aufrufe": 220
+   "leser": 194,
+   "aufrufe": 221
   },
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
@@ -44,14 +44,14 @@
    "aufrufe": 38
   },
   {
+   "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
+   "leser": 33,
+   "aufrufe": 38
+  },
+  {
    "pfad": "/DenkerVita/Manuel-Koschi-Politik",
    "leser": 33,
    "aufrufe": 35
-  },
-  {
-   "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-   "leser": 32,
-   "aufrufe": 37
   },
   {
    "pfad": "/Denker/Platon-Das-Höhlengleichnis",
@@ -310,8 +310,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 110,
-     "aufrufe": 127
+     "leser": 111,
+     "aufrufe": 128
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -370,8 +370,8 @@
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-     "leser": 5,
-     "aufrufe": 6
+     "leser": 6,
+     "aufrufe": 7
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -615,8 +615,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 193,
-     "aufrufe": 220
+     "leser": 194,
+     "aufrufe": 221
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -654,14 +654,14 @@
      "aufrufe": 38
     },
     {
+     "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
+     "leser": 33,
+     "aufrufe": 38
+    },
+    {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
      "leser": 33,
      "aufrufe": 35
-    },
-    {
-     "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-     "leser": 32,
-     "aufrufe": 37
     },
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
@@ -925,8 +925,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 307,
-     "aufrufe": 342
+     "leser": 308,
+     "aufrufe": 343
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -960,8 +960,8 @@
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-     "leser": 109,
-     "aufrufe": 125
+     "leser": 110,
+     "aufrufe": 126
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
@@ -1230,8 +1230,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 307,
-     "aufrufe": 342
+     "leser": 308,
+     "aufrufe": 343
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1265,8 +1265,8 @@
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-     "leser": 109,
-     "aufrufe": 125
+     "leser": 110,
+     "aufrufe": 126
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
@@ -1530,8 +1530,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 161,
-     "aufrufe": 161
+     "leser": 162,
+     "aufrufe": 162
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",

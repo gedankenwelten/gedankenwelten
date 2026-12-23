@@ -32,6 +32,10 @@ Die Gedankenwelten (luc)
 >
 > Zwei Freunde aus einer Karosseriewerkstatt räumen Brombeeren aus einem Hang bei Genua, ein Anthropologe streitet in Rom um 22 Hektar. Keiner von ihnen hat einen Hof geerbt, und reich wird auch keiner.
 
+> **23.12.** — [[Kultur/hr — Solidarisch kochen in der Ada-Kantine|hr — Solidarisch kochen in der Ada-Kantine]]
+>
+> In Frankfurt kochen Freiwillige aus gerettetem Gemüse für alle, die kommen, und bringen ihnen das Essen an den Tisch. Eine Reporterin hilft sieben Tage mit und lernt, wer hier wen satt macht.
+
 > **22.12.** — [[Kultur/ARTE Fernweh — Der alte Arzt und sein Pferd|ARTE Fernweh — Der alte Arzt und sein Pferd]]
 >
 > Ein Arzt von 81 Jahren reitet im georgischen Hochgebirge zu seinen Kranken. Seine eigene Frau liegt krank im Tal und möchte, dass er kommt. Er weiß das, und er bleibt.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Ein Portemonnaie bleibt am See liegen, ein Knie streikt, eine Wäscheleine hilft. Von Bozen bis an die kroatische Küste, und zwei Frauen im Supermarkt sehen, dass etwas nicht stimmt.
 
-> **22.12.** — [[Kultur/ARTE — Die Waechter des Regenwaldes|ARTE — Die Wächter des Regenwaldes]]
->
-> In Guatemala fällen Holzfäller Bäume, damit der Wald stehen bleibt. Eine Reise zu Menschen, die vom Wald leben und ihn darum hüten, und zu der Frage, wann das gelingt.
-
-> → *2 weitere in* [[Kultur]]
+> → *3 weitere in* [[Kultur]]
 
 ### Zeitgeist
 

@@ -267,6 +267,10 @@ In Stuttgart wird eine Rentnerin, die erst als Kundin kam, Helferin, „dass ich
 
 Die Kehrseite des Ehrenamts, das eine Lücke füllt: Bei den Tafeln ist aus der Hilfe eine Institution geworden, auf die Ämter verweisen. Die Gründerin der Berliner Tafel hält einen Vordruck des Sozialamts in die Kamera, auf dem die Tafel schon zum Ankreuzen steht.
 
+### → [[Kultur/hr — Solidarisch kochen in der Ada-Kantine#Vorbeigehen|hr — Solidarisch kochen in der Ada-Kantine]]
+
+Dasselbe Bedürfnis in der Großstadt: ein Ort, an dem man mit Leuten ins Reden kommt, die man sonst nur im Vorbeigehen sieht. In Frankfurt-Bockenheim ist es ein Hof mit Zelten und Holztischen.
+
 ---
 
 ## Weiterdenken

@@ -329,6 +329,10 @@ Am Abend der Siegmund-Wahl erklärt Hans Jessen den Erfolg der AfD mit einer Sol
 
 Die Schlange vor der Tafel ist ein Fall für Prainsacks drittes Prinzip, Demütigung vermeiden, außerhalb des Staates (so unsere Lesart): Der Nahrungsgeograph Timo Sedelmeier nennt den Nachweis der Bedürftigkeit einen „finanziellen Striptease“ und setzt der Gabe das Recht „ohne Ansehen der Person“ entgegen. Die Anthropologin Bénédicte Bonzi will das Recht auf Nahrung in die Verfassung schreiben, dort, wo Prainsack fragt, ob der Boden der Grundbedürfnisse hingehört.
 
+### → [[Kultur/hr — Solidarisch kochen in der Ada-Kantine#Warum niemand etwas beweisen muss|hr — Solidarisch kochen in der Ada-Kantine]]
+
+Prainsacks drittes Prinzip, Demütigung vermeiden, beim Mittagessen: In der Frankfurter Ada-Kantine fragt niemand nach der Bedürftigkeit, und serviert wird am Platz.
+
 ---
 
 ## Weiterdenken

@@ -387,6 +387,10 @@ Das *stigma bragging* trifft einen Teil der ADHS-Welle, die die Freiburger Psych
 
 Bafta Sarbo erzählt, wie Kommilitonen ihren Slang nachäfften, als Witz unter Bekannten und darum kaum anzusprechen: Klassenkampf von oben, mit Lachen, im Seminar.
 
+### → [[Kultur/hr — Solidarisch kochen in der Ada-Kantine#Warum niemand etwas beweisen muss|hr — Solidarisch kochen in der Ada-Kantine]]
+
+Inge hat knapp 800 Euro im Monat und sammelt Pfandflaschen. Ob ihr mehr zustünde, wissen wir nicht. Die Nachbesprechung dort fragt, warum so viele das, was ihnen zusteht, nie beantragen.
+
 ---
 
 ## Weiterdenken

@@ -341,6 +341,10 @@ Ehrenamt im freundlichen Licht: vier Dörfer, die Bad, Gasthof, Laden und ein le
 ### → [[Christoph Butterwegge — Armut NEU DENKEN]]
 Der Film sagt, die Tafeln seien besonders nach den Hartz-Reformen ab 2005 gewachsen. Butterwegge nennt die Agenda 2010 und die Hartz-Gesetze als erste von drei Weichenstellungen: Sie hätten einen breiten Niedriglohnsektor geschaffen, in dem sich die Armut ausbreitet. Über Tafeln spricht er nicht. Die „vier oder fünf großen Ketten“, die nach ihm den Lebensmittelhandel beherrschen, sind aber dieselben großen Supermärkte und Discounter, mit denen Tafel Deutschland nach Steppuhn fast überall Rahmenverträge hat (die Gleichsetzung ist unsere).
 
+### → [[Kultur/hr — Solidarisch kochen in der Ada-Kantine#Warum niemand etwas beweisen muss|hr — Solidarisch kochen in der Ada-Kantine]]
+
+Eine Küche ohne Schlange und ohne Nachweis: In der Ada-Kantine essen Bedürftige, Studierende und Nachbarn im selben Hof und werden bedient. Ein Recht auf das Essen hat auch dort niemand.
+
 ---
 
 ## Weiterdenken

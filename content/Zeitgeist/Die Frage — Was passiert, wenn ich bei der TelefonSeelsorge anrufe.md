@@ -264,6 +264,10 @@ Harry Pfau hat als Rettungsschwimmer erlebt, was Simonsens Bild meint, und darau
 
 Das sichtbare Ende des Ehrenamts: In vier Dörfern tragen Menschenketten Kisten und Rentner bauen Treppen, und das ganze Dorf sieht zu. Am Telefon bleibt das Ehrenamt unsichtbar. Was beide über Jahre hält, ist auch die Gemeinschaft untereinander, so unsere Lesart.
 
+### → [[Kultur/hr — Solidarisch kochen in der Ada-Kantine#Gerds Suppe|hr — Solidarisch kochen in der Ada-Kantine]]
+
+Gerd kocht ehrenamtlich Eintopf und sieht, wie die Augen der Gäste leuchten. Am Telefon sieht man das nicht. Beide erzählen, warum jemand jahrelang unbezahlt für Fremde da ist.
+
 ---
 
 ## Weiterdenken

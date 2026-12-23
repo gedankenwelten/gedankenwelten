@@ -277,6 +277,10 @@ Ehrenamt auf dem Land: Vier Dörfer in Niedersachsen halten Bad, Gasthaus, Laden
 
 Die große Form dessen, was Harry im Kleinen tut: Tafeln, Restos du Cœur und Food Banks in drei Ländern, mit Nachweis, Farbsystem und Rahmenverträgen. Die Gründerin der Berliner Tafel, Sabine Werth, sagt dort so deutlich wie Pfau, die Tafel leiste, was eigentlich der Staat leisten müsste; und wie in Harrys Bude sind manche Helferinnen ihre eigenen Kundinnen.
 
+### → [[Kultur/hr — Solidarisch kochen in der Ada-Kantine#Zwei Bestecke|hr — Solidarisch kochen in der Ada-Kantine]]
+
+In Frankfurt wird aus dem, was der Markt übrig lässt, ein Menü, und Freiwillige bringen es an den Tisch. Auch dort muss niemand etwas nachweisen. Einem Gast schmeckt das Brot nicht, und die Reporterin merkt, dass sie Dankbarkeit erwartet hatte.
+
 ---
 
 ## Weiterdenken
