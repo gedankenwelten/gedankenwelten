@@ -1170,7 +1170,8 @@ Bei mehreren Quellen:
 
 Falls die Monatsdatei noch nicht existiert: neue Datei anlegen (Frontmatter + Überschrift aus `journal/04.2026.md` übernehmen).
 
-Danach `index.md` aktualisieren: neuesten Journal-Teaser oben in die `## 📰 Journal`-Sektion einfügen. Format:
+Danach `index.md` aktualisieren: neuesten Journal-Teaser oben in die `## 📰 Journal`-Sektion einfügen und unten kürzen, sodass höchstens fünf stehen
+bleiben (seit 23.12.2026; ohne das Kürzen waren es 66 geworden, das Journal selbst behält alle). Format:
 
 ```markdown
 > **DD.MM.YYYY** — Titel 📝

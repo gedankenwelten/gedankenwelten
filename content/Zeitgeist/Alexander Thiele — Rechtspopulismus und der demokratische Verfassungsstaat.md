@@ -134,7 +134,7 @@ Thieles Rezept hat schon einmal gewirkt — das ist die überraschendste Stelle 
 
 Ohne die Unterscheidung in ein gutes und ein schlechtes Volk, in Pass- und Biodeutsche, wäre sie eine langweilige Partei, die bei drei Prozent vor sich hin dümpelt. Die Feindmarkierung ist kein Auswuchs, den man wegoperieren könnte, sie ist das Organ.
 
-[▶ 64:09](https://www.youtube.com/watch?v=Y16yv3FrxTg&t=3849) Symptomatisch findet Thiele den Wahlslogan von 2017: *Deutschland. Aber normal.* Ein normatives Leitbild, das jeder Form von Vielfalt widerspricht. Daher die Werbung mit Vater, Mutter, Kind; daher die Wut auf Gendersprache, deren Emotionalität mehr über die Empörten verrät als über die Sprache.
+[▶ 64:09](https://www.youtube.com/watch?v=Y16yv3FrxTg&t=3849) Symptomatisch findet Thiele den Wahlslogan von 2017: *Deutschland. Aber normal.* *(so überschrieb die AfD ihr [Programm zur Bundestagswahl 2021](https://de.wikipedia.org/wiki/Bundestagswahl_2021#Weblinks))* Ein normatives Leitbild, das jeder Form von Vielfalt widerspricht. Daher die Werbung mit Vater, Mutter, Kind; daher die Wut auf Gendersprache, deren Emotionalität mehr über die Empörten verrät als über die Sprache.
 
 [▶ 66:26](https://www.youtube.com/watch?v=Y16yv3FrxTg&t=3986) Der Haken an der Sache: Homogenität ist nicht herstellbar. Hat man zwei Leute, hat man drei Meinungen. Also hört der Homogenisierungswahn nie auf, und es kann jeden treffen — die üblichen Verdächtigen zuerst, dann die Akademiker, die früher Akademiker hießen und heute *woke*, und die schon bei den Karlsbader Beschlüssen im Verdacht standen, nachzudenken und andere zu überzeugen.
 
