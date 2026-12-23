@@ -31,6 +31,14 @@ Drei, vier Sätze: was, woher, wozu.
 Die erste Note ist die große. Die Bestands-Notes werden über die Karte nach vorn geholt, nicht über ein
 hochgesetztes `aktualisiert:`.
 
+## 2026-12-24 · Heiligabend
+
+In vielen polnischen Familien steht am Heiligen Abend ein Teller zu viel auf dem Tisch. Er ist für einen Gast, mit dem niemand rechnet, oder für die, die fehlen; woher der Brauch kommt, darüber sind sich die Volkskundler nicht einig. Manche Menschen decken das ganze Jahr für jemanden mit, den sie noch nicht kennen: in Stuttgart vor einer Kirche, nachts am Telefon. Und in der Schweiz hängt ein Mädchen aus Syrien Sterne an einen Christbaum, den es sich gewünscht hat. Wer hat einen Platz am Tisch?
+
+- [[Harry Pfau — Harry macht satt]]
+- [[Die Frage — Was passiert, wenn ich bei der TelefonSeelsorge anrufe]] — wer heute jemanden zum Reden braucht: 0800 111 0 111, kostenlos, Tag und Nacht
+- [[SRF — Eine syrische Familie kommt an]]
+
 ## 2026-12-23 · Kisan Diwas, Indiens Tag der Bauern
 
 Seit 2001 feiert Indien am 23. Dezember seine Bauern. Es ist der Geburtstag von Charan Singh, 1902 in einer Bauernfamilie geboren und 1979 für ein knappes halbes Jahr Premierminister. In Uttar Pradesh hatte er das Gesetz mitgeschrieben, das Anfang der fünfziger Jahre die Macht der Großgrundbesitzer brach und den kleinen und mittleren Bauern ihr Land sicherte. Die Frage dahinter reicht weit über Indien hinaus: Wem gehört der Boden, von dem alle essen, und wer will ihn morgen noch bestellen?
