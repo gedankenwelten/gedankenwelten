@@ -17,6 +17,18 @@ tags:
 | **Notiz** | [[Zeitgeist/Mai Thi Nguyen-Kim und Maja Goepel — Missverstehen Sie mich richtig]] · [[DenkerVita/Mai Thi Nguyen-Kim]] |
 | **Transkript** | `Gedankenwelten/Transkripte/NguyenKim_Goepel_Missverstehen_Transkript.txt` |
 
+## Ailton Krenak — Die Erde bewohnen
+
+| | |
+|---|---|
+| **Vortrag** | [Habiter la Terre à l'Anthropocène](https://www.youtube.com/watch?v=0r75TSGxQBo) (Collège de France, 29.04.2025, Portugiesisch, 107 Min., Moderation Philippe Descola) · [mit französischer Dolmetscherin](https://www.youtube.com/watch?v=GHViWnWMOKk) · [Ankündigungstext](https://www.college-de-france.fr/fr/agenda/conferencier-invite/ailton-krenak/pour-une-florescidade-et-une-florestania-habiter-la-terre-anthropocene) |
+| **Zweitquelle** | [Roda Viva](https://www.youtube.com/watch?v=BtpbCuPKTq4) (TV Cultura, 19.04.2021, Portugiesisch, 93 Min.) |
+| **Rio Doce** | [Urteil des TRF6, 2026](https://www.mpf.mp.br/o-mpf/unidades/prr6/noticias/trf6-condena-samarco-e-tres-ex-gerentes-por-rompimento-de-barragem-em-mariana-mg) · [Klage im Namen des Flusses, 2017](https://plataformajuma.jur.puc-rio.br/visualizacao_caso/1349/0/) · [Lopes u. a. 2025](https://doi.org/10.1016/j.envpol.2025.125897) |
+| **Rechte der Natur** | [Soliev u. a. 2025](https://doi.org/10.1088/2515-7620/ade5f2) |
+| **Bewohnter Wald** | [Prümers u. a. 2022](https://doi.org/10.1038/s41586-022-04780-4) · [Watling u. a. 2017](https://doi.org/10.1073/pnas.1614359114) |
+| **Notiz** | [[Denker/Ailton Krenak — Die Erde bewohnen]] · [[DenkerVita/Ailton Krenak]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Krenak_Habiter_la_Terre_Transkript.txt` · `Krenak_Roda_Viva_2021_Transkript.txt` |
+
 ## Karl-Otto Zentel & Anica Heinlein — Nothilfe und Gaza
 
 | | |

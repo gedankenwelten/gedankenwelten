@@ -94,6 +94,7 @@ Wir ordnen ihn der demokratischen Linken zu, mit ihm selbst als Beleg: Als Jugen
 
 ## Verbindungen zu anderen Denkern
 
+- [[DenkerVita/Ailton Krenak|Ailton Krenak]] — Wesche will der Natur Eigentumsrechte zuerkennen. Für Krenak ist der Rio Doce schon ein Großvater, bevor ihm jemand etwas zuerkennt; dass es Gesetze für Flüsse braucht, bedauerte er 2018 (unsere Verbindung).
 - [[DenkerVita/Chico Mendes|Chico Mendes]] — Mendes warb für Reservate, in denen der Wald dem Staat gehört und die Zapfer ihn nutzen dürfen; bei Wesche gehört er sich selbst. Im Reservat, das Mendes' Namen trägt, ging seit 1990 etwa ein Zehntel des Waldes verloren. Die Gegenüberstellung ist unsere.
 - [[DenkerVita/Marie Ange Ngo Bieng|Marie Ange Ngo Bieng]] — Die Waldökologin begründet den Erhalt auch vom Nutzen für die Bewohner her, Wesche vom Eigentum der Natur an sich selbst. Beide lassen die Nutzung zu und binden sie an den Erhalt (unsere Einordnung).
 - [[DenkerVita/Eva von Redecker]] — Beide setzen am modernen Eigentum an. Redecker sieht im Verfügen, das sich zur Not durch Zerstörung beweist, den Kern des Phantombesitzes, den der Faschismus verteidigt. Wesche wendet die Eigentumslogik, statt sie zu verwerfen: Wem der Wald nicht gehört, der darf ihn nutzen wie ein Bibliotheksbuch, aber nicht verbrennen.

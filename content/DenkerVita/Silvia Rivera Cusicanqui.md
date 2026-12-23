@@ -86,6 +86,7 @@ Sie wird emerita an der UMSA, arbeitet aber weiter — eine Figur der Hartnäcki
 
 ## Verbindungen zu anderen Denkern
 
+- **[[DenkerVita/Ailton Krenak|Ailton Krenak]]** — Berge und Flüsse gehören bei beiden zu den Ahnen; über Boliviens plurinationalen Staat urteilen sie verschieden, er nannte die Verfassung 2021 ein Vorbild (unsere Verbindung)
 - **[[Denker/Ambedkar - Kaste als Ontologie|Ambedkar]]** — dieselbe fraktale Struktur der Unterdrückung (Kette der Scharniere / Turm ohne Treppen), entgegengesetzte Antwort: Verfassung und Konversion vs. Misstrauen gegen jede Institution
 - **[[Denker/Kojin Karatani — Tauschformen und die Ueberwindung der Triade|Kojin Karatani]]** — ihre Neocomunidad ist gelebter Mode D: Assoziation jenseits von Kapital, Nation und Staat
 - **[[Denker/Chantal Mouffe — Das Politische und die Politik|Chantal Mouffe]]** — Ch'ixi und Agonismus: zwei Theorien des produktiven, nie aufgelösten Widerspruchs

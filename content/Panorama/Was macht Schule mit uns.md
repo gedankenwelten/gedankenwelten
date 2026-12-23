@@ -2,7 +2,7 @@
 title: "Was macht Schule mit uns?"
 date: 2026-10-04
 erstellt: 2026-10-04
-aktualisiert: 2026-12-22
+aktualisiert: 2026-12-24
 description: "Ein Schemel in der Ecke, eine Empfehlung nach der vierten Klasse, eine Ziffer unter der Klassenarbeit, ein Handy in der Tasche: Fünf offene Fragen dazu, was Schule aus Kindern macht, und die Stimmen, die sich an ihnen reiben."
 panorama-art: wachsend
 raetsel: "Die Ecke ist leer. Der Schemel darin steht noch."
@@ -246,6 +246,8 @@ Ob alle Kinder in dieselbe Klasse gehören, ist in Deutschland weniger entschied
 
 Was Schule darüber hinaus leistet, ist schwer zu messen. Ob politische Bildung die Wahlbeteiligung hebt, ist kaum belegt ([Manning & Edwards 2014](https://doi.org/10.1080/00131911.2013.763767)). Messbar ist dagegen zweierlei. Kritisches Denken lässt sich lehren, in jedem Alter und Fach, mit einem mittleren Effekt, am besten im Gespräch, an echten Problemen und mit einem Mentor ([Abrami et al. 2015](https://doi.org/10.3102/0034654314551063), Meta-Analyse über 341 Effekte). Und als fünf westeuropäische Länder die Schulpflicht verlängerten, lehnten die Jahrgänge, die ein Jahr länger zur Schule mussten, Einwanderung später seltener ab und standen rechtsextremen Parteien ferner ([Cavaillé & Marshall 2019](https://doi.org/10.1017/s0003055418000588), natürliches Experiment). Und die vielzitierten Effektgrößen-Ranglisten à la Hattie sind methodisch umstritten; im Feld gilt schon ein Effekt von 0,2 als groß ([Kraft 2020](https://doi.org/10.3102/0013189X20912798)). Unter all dem liegt eine nüchterne Zahl: Zum Schuljahr 2026/27 sind rund 10.000 Lehrerstellen unbesetzt, zwölf Prozent der Lehrkräfte haben keine anerkannte Lehramtsqualifikation ([Deutsches Schulportal](https://www.deutsches-schulportal.de/bildungswesen/lehrermangel-bleibt-bundesweit-ein-problem/); Bildungsbericht 2026).
 
+Und ginge es ohne Schule? Bei Jägern und Sammlern lernen Kinder durch Spielen, Zusehen und Mitmachen, und gegen Ende der Kindheit können sie sich zum Teil selbst versorgen; unterrichtet werden trotzdem vor allem die Älteren, im Schwierigen ([Lew-Levy u. a. 2017](https://doi.org/10.1007/s12110-017-9302-2), Auswertung von 58 Arbeiten). Viele dieser Gemeinschaften sehen in der Schule beides, eine Gefahr für Sprache und Wissen und eine Quelle von Stärke ([Ninkova u. a. 2024](https://doi.org/10.3102/00346543241255614), Übersichtsarbeit). Was fehlt, wo sie fehlt, ist messbar: Kinder von Müttern mit zwölf Schuljahren sterben um 31 Prozent seltener vor dem fünften Geburtstag als Kinder von Müttern ohne Schule ([Balaj u. a. 2021](https://doi.org/10.1016/s0140-6736(21)00534-1), Meta-Analyse, Zusammenhang).
+
 **Die Stimmen**
 
 - **[[Simone Weil — Aufmerksamkeit, die seltenste Grosszuegigkeit#Das Denken aussetzen eine negative Anstrengung|Simone Weil, gelesen von Mae Bengert]]:** Was Kinder in der Schule zuerst lernen sollen, ist Aufmerksamkeit; jede Übung, auch die Geometrieaufgabe, die ungelöst bleibt, lehrt, bei einer Sache zu bleiben, die sich nicht sofort erschließt. In einer Zeit des „kollektiven ADS“ hält Bengert das für das Dringendste.
@@ -257,8 +259,10 @@ Was Schule darüber hinaus leistet, ist schwer zu messen. Ob politische Bildung 
 - **[[Zeitgeist/Die Neuen Zwanziger — Salon Lektueren Dezember 2025#Bildung, die nichts verwerten muss|Wolfgang M. Schmitt]]:** Die Meritokratie bringt eine „ungebildete Elite“ hervor; die Gegenkraft ist zweckfreie Bildung.
 - **[[Raul Krauthausen — Teilgabe statt Teilhabe#Schicksalsgemeinschaft und das Recht auf Niederlagen|Raúl Krauthausen]]:** Schule und Kita sind Schicksalsgemeinschaften, einer der wenigen Orte, an denen man mit Kindern zusammengewürfelt wird, die anders sind, und Vorurteile verlernt, bevor sie sich festsetzen. Kleinere Klassen nützten vor allem den Nichtbehinderten, „das ist einfach Mathematik“ (Faktencheck: vereinfacht, die Effekte sind klein).
 - **[[Adorno und Becker — Erziehung zur Muendigkeit#Die Kunst des Madigmachens|Theodor W. Adorno]]:** Schule soll zum Widerspruch und zum Widerstand erziehen, ganz handfest: mit der Klasse einen Film ansehen oder eine Illustrierte lesen und zeigen, wie sie gemacht sind. Lehren lässt sich das, am deutlichsten wächst das Wissen; das Verhalten ändert sich weniger ([Cho u. a. 2025](https://doi.org/10.1093/hcr/hqaf004), Meta-Analyse).
+- **[[Denker/Ailton Krenak — Die Erde bewohnen#Von den Kindern lernen|Ailton Krenak]]:** Kleine Kinder erziehen zu wollen, ist ein Irrtum; Erwachsene sollten sich ein paar Stunden am Tag hinsetzen und von ihnen lernen. Er kenne keine heutige Erfahrung von Bildung, die er gern mit nach Hause nähme.
+- **[[Malala Yousafzai — Ein optimistischer Blick auf die Zukunft der Maedchenbildung#Bildung heißt Emanzipation — nicht Beschulung|Malala Yousafzai]]:** Zugang ohne Qualität ist eine verdeckte Niederlage; Bildung heißt, ein eigenes Leben träumen zu dürfen.
 
-<details><summary>Weitere Stimmen (19)</summary>
+<details><summary>Weitere Stimmen (18)</summary>
 
 - **[[Hartwin Maas — Bildung NEU DENKEN#Kognitives Outsourcing & Halbbildung (Adorno)|Hartwin Maas]]:** Siebzig Prozent nutzen KI für Hausaufgaben; Auslagern verhindert Bildung, und Halbbildung ist ihr Todfeind.
 - **[[Manfred Spitzer — Hirnforscher Feldbach#10. Willensbildung — das eigentliche Schulziel|Manfred Spitzer]]:** Musik, Sport und Theater sind die wichtigsten Fächer; das Problem der Lehrlinge ist nicht Bruchrechnen, sondern dass sie nichts mehr wollen.
@@ -274,7 +278,6 @@ Was Schule darüber hinaus leistet, ist schwer zu messen. Ob politische Bildung 
 - **[[Duezen Tekkal — Deutschland ist bedroht#Was Deutschland versäumt hat|Düzen Tekkal]]:** „Haben wir diese Werte überhaupt unterrichtet? Das haben wir nicht.“
 - **[[Tiana Travels — Das amerikanische Betriebssystem#Die Schule der stillen Konformität|Tiana]]:** Gehorsam vor Urteilsvermögen: Die Schule lehrt Ausdauer statt Kritik.
 - **[[Erich Fromm — Psychoanalyse des Faschismus#Erziehung als Gegenkraft Rationale vs. irrationale Autorität|Erich Fromm]]:** Das Gegenmittel gegen den Faschismus beginnt in der Schule: lehren, auszudrücken, was man fühlt und denkt.
-- **[[Malala Yousafzai — Ein optimistischer Blick auf die Zukunft der Maedchenbildung#Bildung heißt Emanzipation — nicht Beschulung|Malala Yousafzai]]:** Zugang ohne Qualität ist eine verdeckte Niederlage; Bildung heißt, ein eigenes Leben träumen zu dürfen.
 - **[[André Zimpel — Neurodiversität#8. Inklusion — was sie bedeutet und was nicht|André Zimpel]]:** Inklusion heißt Brücken bauen; wer Autisten nach Verwertbarkeit einsetzt, beutet sie aus.
 - **[[Judith Mangelsdorf — Flourishing und Mattering#Die Jüngsten und das Handy|Judith Mangelsdorf]]:** „Zugehörigkeit schlägt Algorithmus.“
 - **[[Aladin El-Mafaalani — Kinder als diskriminierte Minderheit (taz lab 2025)#Freier Fall Bildungsergebnisse auf historischem Tiefstand|Aladin El-Mafaalani]]:** Das schlechteste PISA-Ergebnis ist „durchgeflutscht“, weil die Boomer keine Eltern mehr sind.
@@ -291,6 +294,7 @@ Was Schule darüber hinaus leistet, ist schwer zu messen. Ob politische Bildung 
 
 | Datum | Note | Vertieft |
 |---|---|---|
+| 24.12.2026 | [[Denker/Ailton Krenak — Die Erde bewohnen#Von den Kindern lernen\|Ailton Krenak — Die Erde bewohnen]] | Wozu ist Schule da? → Geht es ohne? (Lew-Levy u. a. 2017, Ninkova u. a. 2024, Balaj u. a. 2021) · Krenak als Stimme, Malala Yousafzai nach vorn |
 | 22.12.2026 | [[Kultur/ARTE Re — Ein Gymnasium fuer Roma#Nachbesprechung\|ARTE Re — Ein Gymnasium für Roma]] | Sortiert die Schule nach Herkunft? Getrennte Schulen (FRA 2024, EuGH zur Slowakei 2026, Hajdu u. a. 2018), Schulpflicht nur bis sechzehn (Adamecz u. a. 2026, Adamecz 2023) · Orsós und Csovcsics als Stimmen |
 | 21.11.2026 | [[Zeitgeist/Die Neuen Zwanziger — Salon Lektueren Dezember 2025#Vererbt Bildung Privilegien?\|Die Neuen Zwanziger — Salon Lektüren Dezember 2025]] | Sortiert die Schule: Privatschulen und Sonderungsverbot (Destatis 2026, Görlitz u. a. 2018, Wrase & Helbig 2016, Helbig u. a. 2022), Rostock-Zahl an der Stadtstatistik geprüft, Bildungstrichter (DZHW 2024), Ivy-Plus (Chetty u. a.) · Schmitt und Schulz als Stimmen |
 | 20.11.2026 | [[Aladin El-Mafaalani — Kinder als diskriminierte Minderheit (taz lab 2025)#Nachbesprechung\|Aladin El-Mafaalani — Kinder als diskriminierte Minderheit]] | Sortiert die Schule nach Herkunft? → Hilft die Kita? (van Huizen & Plantenga 2018, Felfe & Lalive 2018, Quebec: Baker u. a. 2008/2019, NICHD 1997, Vandell u. a. 2010, Zachrisson u. a. 2013), Elternzeit (Dotti Sani & Treas 2016) · El-Mafaalani als Stimme |

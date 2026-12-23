@@ -2,7 +2,7 @@
 title: "Schöner Wohnen"
 date: 2026-09-26
 erstellt: 2026-09-26
-aktualisiert: 2026-10-23
+aktualisiert: 2026-12-24
 description: "Die Zeitschrift fragt, wie man schön einrichtet. Davor steht eine andere Frage: ob man sich eine Wohnung überhaupt leisten kann — und wem die Stadt gehört, in der sie steht."
 panorama-art: wachsend
 tags:
@@ -107,6 +107,8 @@ Zwei Städte zeigen, was es heißt, den Boden nicht aus der Hand zu geben. Ulm b
 
 Der andere Hebel ist die Steuer. Baden-Württemberg besteuert seit 2025 für die Grundsteuer nur noch den Boden, und der Bundesfinanzhof hat das im Mai 2026 für verfassungsgemäß erklärt ([Finanzministerium BW](https://fm.baden-wuerttemberg.de/de/service/presse/pressemitteilung/pid/bundesfinanzhof-bestaetigt-baden-wuerttembergisches-grundsteuermodell)). Eine Bodenwertsteuer verzerrt wenig, weil sich Boden nicht vermehren und nicht verstecken lässt, kann aber ärmere Eigentümer belasten ([Kalkuhl et al. 2018](https://doi.org/10.1016/j.landusepol.2018.07.008)). Pittsburgh besteuerte ab 1980 den Boden fünfmal so hoch wie die Gebäude und erlebte einen Bauboom, zu dem die Steuer laut der Studie beitrug, ohne ihn zu verursachen ([Oates & Schwab 1997](https://doi.org/10.1086/ntj41789240)). Und wer eine Steuer auf Grundstücke erhöht, sollte wissen, wo sie landet: Eine Auswertung von 5.200 Reformen in deutschen Gemeinden findet, dass eine höhere Grundsteuer nach drei Jahren vollständig in den Mieten ankommt ([Löffler & Siegloch 2021](https://doi.org/10.2139/ssrn.3812069), noch nicht begutachtet).
 
+Auch das Grün gehört in diese Rechnung. In 17 von 28 untersuchten Städten in Europa und Nordamerika ging neues Grün der Verdrängung voraus ([Anguelovski u. a. 2022](https://doi.org/10.1038/s41467-022-31572-1), statistisches Modell). Am wieder freigelegten Bach Cheonggyecheon in Seoul wurde der Boden um 30 bis 50 Prozent teurer, doppelt so stark wie anderswo in der Stadt ([Landscape Performance Series](https://www.landscapeperformance.org/case-study-briefs/cheonggyecheon-stream-restoration-project), Fallstudie). Wer eine Stadt kühler und schöner macht, ohne den Boden zu halten, kann sie für die zu teuer machen, die schon da wohnen.
+
 **Die Stimmen**
 
 - **[[Walther Ziegler — Smith in 60 Minuten#Wo die Unsichtbare Hand versagt|Walther Ziegler]]:** Innenstadtwohnungen lassen sich nicht beliebig vermehren; am Wohnungsmarkt stößt Adam Smiths unsichtbare Hand an eine Grenze.
@@ -115,6 +117,7 @@ Der andere Hebel ist die Steuer. Baden-Württemberg besteuert seit 2025 für die
 - **[[Gilda con Arne 27 — Die alte Tante SPD will zurück zu Opa Schröder#Thema 1: Die SPD und die Sehnsucht nach Schröder|Gilda Sahebi und Arne Semsrott]]:** Als Vonovia die Deutsche Wohnen übernahm, fiel dank Steuerprivilegien keine Grunderwerbsteuer an; nötig sei eine Bodenwertzuwachssteuer.
 - **[[Studio Bonn — Extremer Reichtum#Wem gehört BMW?|Fabian Pfeffer]]:** *Wem gehört die Stadt?* Dass Großunternehmen in Berlin Tausende Wohnungen besitzen, sei eine Entscheidung gewesen, die Privatisierungen um die Jahrtausendwende; Genossenschaften sind eine Eigentumsform zwischen privat und staatlich, die sich politisch ausweiten lässt.
 - **[[Studio Bonn — Extremer Reichtum#Wohnen als Anlage|Kevin Kühnert]]:** Ab 300 Wohnungen gilt ein Bestand im Erbfall als Unternehmen und wird weitgehend verschont, *„was natürlich offensichtlicher Humbug ist“*, weil man Wohnungen nicht ins Ausland verlagern kann.
+- **[[Denker/Ailton Krenak — Die Erde bewohnen#Zwei Wörter für einen Ausweg|Ailton Krenak]]:** Man könnte sagen, die Städte stehen beim Wald in der Schuld. Gefragt ist dann, wem wir den Boden schulden (so unsere Umkehrung); einen Plan für die Rückzahlung gibt er nicht.
 
 > [!question] Die Reibung
 > Ulm und Wien zeigen, dass eine Stadt, die ihren Boden behält, anders bauen kann. Aber auch in Wien entscheidet jemand, wer hineindarf, und wer draußen bleibt, zahlt den freien Markt. *Ist Boden, der der Stadt gehört, ein Gemeingut — oder nur ein anderer Eigentümer, mit anderen Regeln für die Tür?*
@@ -147,6 +150,7 @@ Selbst tun heißt auch mitentscheiden. In Freiburg fragte ein Bürgerentscheid 2
 | 27.09.2026 | [[Elif Eralp — Berlin-Wahl 2026 bei Jung und Naiv#Nachbesprechung|Elif Eralp — Berlin-Wahl 2026 bei Jung & Naiv]] | Vergesellschaftung nach der Wahl: Koalitionsbedingung, Rechnungshof, Verkehrswert-Antrag Bayerns, Wiener Evidenz; Eralp, Wesche, Hartmann, Steinke, Popper |
 | 10.10.2026 | [[Isabella Weber — Antifaschistische Wirtschaftspolitik#Wirken Preisdeckel?|Isabella Weber — Antifaschistische Wirtschaftspolitik]] | Enteignen, regulieren oder bauen? Weber (Deckel, Vergesellschaftung und grüner Neubau zugleich) und Klüssendorf (Deckel vor Vergesellschaftung) als Stimmen; Katalonien als Gegenbefund zum Angebotsschwund (Jofre-Monseny et al. 2023) |
 | 23.10.2026 | [[Studio Bonn — Extremer Reichtum#Wem gehört BMW?|Studio Bonn — Extremer Reichtum]] | Wem gehört der Boden? Pfeffers „Wem gehört die Stadt?“ und Kühnerts 300-Wohnungen-Verschonung als Stimmen; GSW-Verkauf 2004 gegen Hamburgs SAGA |
+| 24.12.2026 | [[Denker/Ailton Krenak — Die Erde bewohnen#Kann eine Stadt Wald werden?|Ailton Krenak — Die Erde bewohnen]] | Wem gehört der Boden? Grün und Verdrängung (Anguelovski u. a. 2022), Cheonggyecheon in Seoul · Krenak als Stimme |
 
 ---
 

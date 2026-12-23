@@ -281,6 +281,10 @@ So unsere Einordnung: Wilsons Einwand ist in Graneß' Wiedergabe nicht nur, dass
 
 ## Verbindungen
 
+### → [[Denker/Ailton Krenak — Die Erde bewohnen|Ailton Krenak — Die Erde bewohnen]]
+
+Graneß zeigt in ihrer Antrittsvorlesung sein Buch, hier spricht er selbst. Der Fluss Watu ist für ihn ein Großvater, und er besteht darauf, dass das keine Analogie sei. Was relationale Ontologie heißt, kann man an diesem einen Satz nachprüfen (unsere Brücke).
+
 ### → [[Gedanken/Das unsichtbare Netzwerk — Ubuntu#Wenn das schöne Wort zur Waffe wird|Das unsichtbare Netzwerk — Ubuntu]]
 
 Lucs Gedanke nennt dieselben Gewährsleute wie Graneß: Tutu, der das Wort in die Wahrheitskommission trug, und Ramose, für den die Person durch andere wird. Dann bleibt er bei der Gefahr, dass Ubuntu zur Einheits-Rhetorik wird, die Kritiker zum Schweigen bringt. Graneß nimmt denselben Einwand auf, den der Harmonisierung. Die Gedanken-Note antwortet darauf mit dem Wohlsein, das sich prüfen lässt; Graneß antwortet, dass zur Gemeinschaft Differenz, Aushandlung und Widerstand gehören.

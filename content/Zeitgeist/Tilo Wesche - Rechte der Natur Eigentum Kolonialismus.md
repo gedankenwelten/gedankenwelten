@@ -400,6 +400,10 @@ Das fügt der Naturrechts-These eine wichtige Dimension hinzu: Sie zielt genau a
 
 ## Verbindungen
 
+### → [[Denker/Ailton Krenak — Die Erde bewohnen#Kann ein Fluss Rechte haben?|Ailton Krenak — Kann ein Fluss Rechte haben?]]
+
+Im Namen des Rio Doce wurde 2017 geklagt, das Gericht wies den Fluss ab, ohne in der Sache zu entscheiden. Krenak, der an diesem Fluss lebt, würdigte solche Rechte und bedauerte, dass es sie braucht. Dort steht auch, was die Rechte anderswo gebracht haben, von Los Cedros bis zum Atrato.
+
 ### → [[Kultur/ARTE — Die Waechter des Regenwaldes#Der Baum, der fällt|ARTE — Die Wächter des Regenwaldes]]
 
 Wesche vergleicht die Natur mit einem Bibliotheksbuch, das man benutzen, aber nicht zerstören darf. Die Holzfäller von Árbol Verde arbeiten in einem Wald, der ihnen nicht gehört, für 25 Jahre und unter Auflagen. Eigentümer bleibt dort freilich der Staat, bei Wesche wäre es der Wald selbst.

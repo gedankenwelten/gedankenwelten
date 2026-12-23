@@ -190,6 +190,9 @@ Das ist kein Reformprogramm — es ist eine Erfindungsaufgabe.
 
 ## Verbindungen
 
+### → [[Denker/Ailton Krenak — Die Erde bewohnen|Ailton Krenak — Die Erde bewohnen]]
+Zwei Vorträge vor europäischem Publikum über die Erde als gemeinsamen Ort. Mbembe schöpft aus dem afrikanischen Archiv und wehrt die Rückkehr zu einer reinen Herkunft ab, Krenak spricht aus der Überlieferung seines Volkes und lässt diesen Vorbehalt weg (unsere Zusammenstellung).
+
 ### → [[Jok Madut Jok — Elitenpakt ist kein Frieden]]
 Joks Befund — Bombardierung der Nuer, Hunger als Ruhigstellung, ein Staat, der einen Teil seines Volkes abschreibt — ist Mbembes Nekropolitik im Konkreten; sein „Sind wir die Hüter unseres Bruders?" fordert genau das being with others ein, das Mbembe dem Sein voranstellt.
 

@@ -409,6 +409,9 @@ Bloms Frist trägt also für die gelebte Erinnerung. Was danach kommt, entscheid
 
 ## Verbindungen
 
+### → [[Denker/Ailton Krenak — Die Erde bewohnen#Vom Homo zum Humus|Ailton Krenak — Die Erde bewohnen]]
+Blom erzählt, wie der Gedanke der Unterwerfung in die Welt kam; Krenak lebt an einem Fluss, der unter ihm begraben wurde. Aus *Homo sapiens* möchte er *Humus sapiens* machen, das ist Bloms „Wir sind Natur“ in einem Wort (unsere Brücke).
+
 ### → [[Denker/Harald Welzer — Toetungsarbeit|Harald Welzer — Tötungsarbeit]]
 Welzer zeigt, warum das „Nie wieder“ nicht nur ausläuft, sondern sich verbiegt: Die Enkel ordnen die Partikel der Familiengeschichte neu, bis aus der antisemitischen Großmutter eine Widerständlerin wird.
 

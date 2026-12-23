@@ -78,6 +78,7 @@ Kopenawa ist Fürsprecher der Landrechte seines Volkes; seine Gegner sind in sei
 
 ## Verbindungen zu anderen Denkern
 
+- [[DenkerVita/Ailton Krenak|Ailton Krenak]] — Freund und Reisegefährte aus dem Volk der Krenak. Ende der Neunzigerjahre standen beide in Athen vor den Ruinen des Zeustempels, und Kopenawa sagte nach Krenaks Erinnerung, nun wisse er, von wo die Goldsucher aufgebrochen sind. In seinem Pariser Vortrag trägt Krenak Kopenawas Erdesser und den stürzenden Himmel weiter (→ [[Denker/Ailton Krenak — Die Erde bewohnen|Die Erde bewohnen]]).
 - [[DenkerVita/Chico Mendes|Chico Mendes]] — Beide verteidigten in den 1980er-Jahren den Amazonas und suchten Gehör im Ausland. Der Kautschukzapfer sprach von Arbeit und Einkommen, der Schamane vom lebenden Wald, der den Himmel hält. Die Verbindung ist unsere.
 - [[DenkerVita/Marie Ange Ngo Bieng|Marie Ange Ngo Bieng]] — Sie erforscht Waldgemeinden in Guatemala, die ihren Wald nur auf Zeit und unter Auflagen nutzen dürfen; Kopenawa kämpfte um ein anerkanntes Territorium. Zwei Antworten auf die Frage, wem ein Wald anvertraut wird (unsere Einordnung).
 - [[DenkerVita/Anke Graness|Anke Graneß]] — In ihrer Hildesheimer Antrittsvorlesung (2025) liest sie seine Sätze über Bücher und Gedächtnis und stellt sie neben Sokrates' Schriftkritik im *Phaidros*. Den Widerspruch, dass er sein Misstrauen gegen das Papier einem Buch anvertraute, erklärt sie mit seinem Ziel, seinem Volk weltweit Gehör zu verschaffen.

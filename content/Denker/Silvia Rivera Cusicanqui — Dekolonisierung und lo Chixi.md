@@ -251,6 +251,10 @@ Rivera Cusicanqui spricht frei und aus der Erinnerung, und in der Sache hält si
 
 ## Verbindungen
 
+### → [[Denker/Ailton Krenak — Die Erde bewohnen|Ailton Krenak — Die Erde bewohnen]]
+
+Auch für Krenak gehört der Fluss zur Familie. Boliviens plurinationale Verfassung nannte er 2021 ein Vorbild; Rivera Cusicanqui sieht von innen, wie dieser Staat sich mit Indigenen schmückt. Beim Matriarchat trennen sie sich noch einmal: Er hält es für die Erinnerung an lange Zeiten, sie nennt es für Bolivien einen Mythos.
+
 ### → [[Gedanken/Vertrauen und das aufgeloeste Opfer|Vertrauen und das aufgelöste Opfer]]
 
 Die Kette der Scharniere als Grenze des Vertrauens: Wo der Alltag den eigenen Platz über Verachtung nach unten sichert und die Kolonie bis in den Kopf reicht, ist Vertrauen nur noch schwer zu halten — der Vertrauensvorschuss trifft nicht auf neutralen Boden. Beide Notes antworten auf derselben Ebene: tägliche Praxis statt großer Geste.

@@ -560,6 +560,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## K
 
+**[[DenkerVita/Ailton Krenak|Ailton Krenak]]** — Journalist, Autor und Sprecher der indigenen Bewegung Brasiliens (Volk der Krenak), 1987 mit geschwärztem Gesicht vor der Verfassunggebenden Versammlung, seit 2024 als erster Indigener in der Academia Brasileira de Letras; die Menschheit ist ein Klub, der Fluss ein Großvater, Nachhaltigkeit ein Mythos; *Ideen, um das Ende der Welt zu vertagen* (2019, dt. 2021)
+
 **[[DenkerVita/Davi Kopenawa|Davi Kopenawa]]** — Yanomami-Schamane und Sprecher (Brasilien), Mitgründer und Präsident der Hutukara Associação Yanomami, Right Livelihood Award 2019; Worte leben im Gedächtnis, nicht auf Papierhäuten, und wenn der Wald stirbt, stürzt der Himmel; *Der Sturz des Himmels* (mit Bruce Albert, 2010, dt. 2024)
 
 **[[DenkerVita/Marcus Keupp|Marcus Keupp]]** — Militärökonom, Dozent an der Militärakademie an der ETH Zürich (seit 2013); Abnutzung und Nachschub entscheiden Kriege, Verhandeln erst aus Stärke; *Spurwechsel* (2025); bekannt auch durch die Prognose, Russland verliere den Krieg bis Oktober 2023
