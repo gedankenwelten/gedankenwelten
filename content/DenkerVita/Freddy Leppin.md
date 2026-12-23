@@ -75,7 +75,7 @@ Am ausführlichsten hat Leppin sich im November 2026 erklärt, in [[GoodNews/Goo
 
 Auch eine Auswahl des Guten braucht einen Maßstab. In der [Jahresausgabe 2026](https://www.youtube.com/watch?v=3FpML7Lxbmc) heißen die Kapitel Energie, Ozeane, Wälder, Wildtiere, Demokratie, Wissenschaft, Gesundheit und Gesellschaft; im Kapitel Demokratie geht es um die Abwahl Viktor Orbáns. Die [Dezember-Ausgabe](https://www.youtube.com/watch?v=PwTFqI02DGc) meldete, dass Ungarn sein Gesetz gegen LGBTQ-Inhalte im Kern zurücknimmt und Brasilien die Arbeitswoche verkürzt. Wir lesen daraus einen Kompass aus Naturschutz, sauberer Energie, Rechtsstaat und gleichen Rechten. Wer sich eine andere Zukunft wünscht, würde anders auswählen, und dieser Einwand ist fair. Eine Parteinähe ist uns nicht bekannt. Nach welchen Regeln ausgewählt wird, haben wir auf den Seiten des Kanals nicht gefunden.
 
-## Sehenswert
+## Empfehlenswerte Videos & Vorträge
 
 | Video | Datum | Worum es geht |
 |---|---|---|
