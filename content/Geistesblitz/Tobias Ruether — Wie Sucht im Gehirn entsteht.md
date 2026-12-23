@@ -285,7 +285,7 @@ Böhmes prädiktives Gehirn erklärt, warum Rüthers „trügerisches Gedächtni
 
 ### → [[Die Neurobiologie der Liebe]]
 
-Die helle Schwester: Verliebtsein aktiviert dasselbe Belohnungssystem (VTA, Nucleus caudatus), das Rüther bei der Sucht beschreibt — nur ist die Quelle ein Mensch, nicht ein Molekül. Liebeskummer zeigt sich im fMRT als Entzug mit Craving-Signatur; der Unterschied ist, dass die Liebe sich in Bindung wandeln kann, statt in Toleranz zu eskalieren.
+Die helle Schwester: Auch Verliebte antworten beim Bild des geliebten Menschen mit dem Belohnungssystem, und bei Verlassenen meldet sich ein Gebiet, das man vom Verlangen nach Kokain kennt. Ganz dasselbe ist es nicht, die Metaanalysen finden Gemeinsames und Verschiedenes. Und mit den Jahren kann bei der Liebe die Besessenheit nachlassen und die Nähe bleiben.
 
 ### → [[GoodNews/Good News - Gute Nachrichten September 2026|Good News — Gute Nachrichten September 2026]]
 

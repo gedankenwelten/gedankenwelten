@@ -46,7 +46,7 @@ tags: [denker-vita, neurowissenschaft, neuroimaging, liebe, deutschland]
 
 ## Kernthesen
 - **Liebe ist im Gehirn sichtbar — als Aktivierung umschriebener Belohnungs- und Bindungsareale**, nicht als diffuses Ganzkörpergefühl.
-- **Romantische und mütterliche Liebe teilen ein neuronales Fundament** — überlappende Belohnungsnetzwerke, dazu eine auffällige Deaktivierung kritisch-bewertender Hirnregionen. „Liebe macht blind" hat ein bildgebendes Korrelat.
+- **Romantische und mütterliche Liebe teilen ein neuronales Fundament** — überlappende Belohnungsnetzwerke, dazu eine auffällige Deaktivierung von Regionen für soziale Einschätzung. Die Autoren sehen darin einen Schritt zur Erklärung von „Liebe macht blind“; das Urteil der Verliebten haben sie nicht geprüft.
 - **Das Gehirn ist kein passiver Kamerasensor**: Wahrnehmung — besonders Bewegung und visuelle Stabilität — ist aktive Konstruktion, die Eigenbewegung und Erwartung einrechnet.
 
 ## Wissenschaftliche Einordnung
@@ -57,7 +57,7 @@ Bartels gehört zur Tradition der **funktionellen Bildgebung** in der Nachfolge 
 
 **[[DenkerVita/Helen Fisher|Helen Fisher]]** — Die Gruppe um Fisher bestätigte 2005 das Bild, das Bartels und Zeki fünf Jahre zuvor gezeichnet hatten, und verlegte den Schwerpunkt ins ventrale Tegmentum. Sie machte daraus eine weitreichende Deutung: Liebe als Trieb, nicht als Emotion. Der Befund stammt aus dem Labor, die große Erzählung von Fisher. Bei ihr markiert die Note auch den Interessenkonflikt als Beraterin von Match.com.
 
-**[[DenkerVita/Arthur Aron|Arthur Aron]]** — Der Sozialpsychologe in Fishers Team, der die Momentaufnahme in die Zeit verlängert. Bartels und Zeki scannten frisch Verliebte und Mütter. Aron und Kollegen fanden 2012 dieselbe Aktivität im Belohnungssystem bei Paaren nach gut zwanzig Ehejahren, verbunden mit Bindungsregionen. Das stützt Bartels' Befund von 2004, dass romantische Liebe und Bindung ein Fundament teilen.
+**[[DenkerVita/Arthur Aron|Arthur Aron]]** — Der Sozialpsychologe in Fishers Team, der die Momentaufnahme in die Zeit verlängert. Bartels und Zeki scannten Verliebte und Mütter. Aron und Kollegen fanden 2012 ähnliche Aktivität im Belohnungssystem bei siebzehn Menschen nach gut zwanzig Ehejahren, verbunden mit Bindungsregionen. Das stützt Bartels' Befund von 2004, dass romantische Liebe und Bindung ein Fundament teilen.
 
 **[[DenkerVita/Donatella Marazziti|Donatella Marazziti]]** — Eine andere Linse auf denselben Ausnahmezustand. Bartels zeigt im Scanner, wie beim Anblick des Geliebten die kritisch bewertenden Areale leiser werden („Liebe macht blind"). Marazziti misst im Blut einen Serotoninwert, der bei Verliebten dem von Zwangskranken gleicht. Blindheit und Obsession, Bild und Biochemie, beide mit kleinen Stichproben und unter demselben Vorbehalt.
 

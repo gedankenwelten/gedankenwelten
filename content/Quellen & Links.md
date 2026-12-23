@@ -2170,7 +2170,7 @@ tags:
 
 | | |
 |---|---|
-| **Schlüsselstudien** | Bartels & Zeki 2000 ([DOI](https://doi.org/10.1097/00001756-200011270-00046)) · Aron/Fisher/Brown 2005 ([DOI](https://doi.org/10.1152/jn.00838.2004)) · Bartels & Zeki 2004 ([DOI](https://doi.org/10.1016/j.neuroimage.2003.11.003)) · Marazziti et al. 1999 ([DOI](https://doi.org/10.1017/S0033291798007946)) · Acevedo et al. 2012 ([DOI](https://doi.org/10.1093/scan/nsq092)) |
+| **Schlüsselstudien** | Bartels & Zeki 2000 ([DOI](https://doi.org/10.1097/00001756-200011270-00046)) · Aron/Fisher/Brown 2005 ([DOI](https://doi.org/10.1152/jn.00838.2004)) · Bartels & Zeki 2004 ([DOI](https://doi.org/10.1016/j.neuroimage.2003.11.003)) · Marazziti et al. 1999 ([DOI](https://doi.org/10.1017/S0033291798007946)) · Acevedo et al. 2012 ([DOI](https://doi.org/10.1093/scan/nsq092)) · Fisher et al. 2010 ([DOI](https://doi.org/10.1152/jn.00784.2009)) · Fisher et al. 2016 ([DOI](https://doi.org/10.3389/fpsyg.2016.00687)) · Shih et al. 2022 ([DOI](https://doi.org/10.3390/brainsci12070830)) · Langeslag 2024 ([DOI](https://doi.org/10.3390/bs14050383)) · Yang et al. 2024 ([DOI](https://doi.org/10.1016/j.neuropsychologia.2024.109003)) |
 | **Vorträge** | [Helen Fisher — The brain in love (TED)](https://www.ted.com/talks/helen_fisher_the_brain_in_love) |
 | **Notiz** | [[Geistesblitz/Die Neurobiologie der Liebe]] |
 

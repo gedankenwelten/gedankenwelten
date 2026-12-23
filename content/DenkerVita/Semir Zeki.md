@@ -42,7 +42,7 @@ Zeki gründete das **Institute of Neuroesthetics** mit Standorten in London und 
 
 **Schlüsselstudien (mit Andreas Bartels):**
 
-- Bartels, A. & Zeki, S. (2000): *The neural basis of romantic love.* **NeuroReport** 11(17): 3829–3834. [PubMed 11117499](https://pubmed.ncbi.nlm.nih.gov/11117499/) · [Volltext (NeuroReport)](https://journals.lww.com/neuroreport/fulltext/2000/11270/the_neural_basis_of_romantic_love.46.aspx) — fMRT von 17 frisch Verliebten beim Betrachten von Partnerbildern. Aktivierung in medialer Insula, anteriorem Cingulum, Nucleus caudatus und Putamen; Deaktivierung u.a. in Amygdala und posteriorem Cingulum.
+- Bartels, A. & Zeki, S. (2000): *The neural basis of romantic love.* **NeuroReport** 11(17): 3829–3834. [PubMed 11117499](https://pubmed.ncbi.nlm.nih.gov/11117499/) · [Volltext (NeuroReport)](https://journals.lww.com/neuroreport/fulltext/2000/11270/the_neural_basis_of_romantic_love.46.aspx) — fMRT von 17 tief Verliebten (im Schnitt gut zwei Jahre) beim Betrachten von Partnerbildern. Aktivierung in medialer Insula, anteriorem Cingulum, Nucleus caudatus und Putamen; Deaktivierung u.a. in Amygdala und posteriorem Cingulum.
 - Bartels, A. & Zeki, S. (2004): *The neural correlates of maternal and romantic love.* **NeuroImage** 21(3): 1155–1166. [Bartels & Zeki 2004](https://doi.org/10.1016/j.neuroimage.2003.11.003) — Vergleich mütterlicher und romantischer Liebe: gemeinsames belohnungs- und bindungsbezogenes Netzwerk, jeweils eigene zusätzliche Areale.
 
 ## Empfehlenswerte Videos & Vorträge
@@ -57,7 +57,7 @@ Zeki gründete das **Institute of Neuroesthetics** mit Standorten in London und 
 - **Funktionelle Spezialisierung.** Es gibt kein einheitliches „Sehzentrum". Der visuelle Kortex zerlegt die Welt in getrennte Attribute — Farbe (V4), Bewegung (V5) — die parallel und an verschiedenen Orten verarbeitet werden.
 - **Neuroästhetik.** Ästhetische Erfahrung ist hirnphysiologisch fassbar. Über alle Künste hinweg korreliert das Erleben von Schönheit mit Aktivität im medialen orbitofrontalen Kortex — ein gemeinsames neuronales Korrelat für Bild, Klang und sogar mathematische Eleganz.
 - **Künstler als Neurowissenschaftler.** Maler erforschen — unbewusst, mit ihren eigenen Mitteln — dieselben Gesetze der Wahrnehmung, die das Gehirn nutzt. Kunst ist eine Erweiterung der Funktionen des visuellen Gehirns.
-- **Die Biologie der Liebe.** Romantische und mütterliche Liebe sind keine diffusen Gefühle, sondern aktivieren spezifische, belohnungs- und bindungsbezogene Netzwerke — wobei kritisches Urteilsvermögen (Amygdala, präfrontale Areale) zugleich heruntergefahren wird. „Liebe macht blind" hat eine messbare neuronale Signatur.
+- **Die Biologie der Liebe.** Romantische und mütterliche Liebe sind keine diffusen Gefühle, sondern aktivieren spezifische, belohnungs- und bindungsbezogene Netzwerke — wobei zugleich Gebiete leiser werden, die mit negativen Gefühlen und sozialer Einschätzung verbunden sind. Das bringe uns einer Erklärung für „Liebe macht blind“ näher, schreiben Bartels und Zeki; ob Verliebte schlechter urteilen, haben sie nicht geprüft.
 
 ## Wissenschaftliche Einordnung
 

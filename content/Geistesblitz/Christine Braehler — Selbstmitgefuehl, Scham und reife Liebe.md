@@ -265,7 +265,7 @@ Brähler liefert die psychotherapeutische Form von Rüthers „motivieren statt 
 
 ### → [[Die Neurobiologie der Liebe]]
 
-Brählers „reife Liebe" ist die psychotherapeutische Beschreibung dessen, was die Neurobiologie als Übergang vom Dopamin-Trieb der Verliebtheit zum Oxytocin-Vasopressin-Bindungssystem fasst — die Liebe, die bleibt, wenn der Rausch endet.
+Auch dort ist vom Bindungssystem die Rede, gemeint sind aber Hormone und Hirngebiete. Brähler meint die Erfahrungen, die jeder aus Kindheit und ersten Beziehungen mitbringt und die wach werden, sobald man sich selbst liebevoll begegnet. Dass beide Bedeutungen zusammengehören, ist unsere Vermutung.
 
 ### → [[Zeitgeist/Philip Schlaffer — Kann man sich aendern]]
 Ein Ex-Neonazi hängt in der Zelle ein Jahr lang den Spiegel ab, weil er sich nicht erträgt; sein Psychologe fragt, wie man leben soll, wenn man sich jeden Morgen hasst. Brählers Scham, bei einem Täter.

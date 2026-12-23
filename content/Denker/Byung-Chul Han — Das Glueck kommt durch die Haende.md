@@ -364,7 +364,7 @@ Dem Theologen Wolfgang Huber fällt auf, dass viele Bücher zur Ethik der Digita
 
 ### → [[Die Neurobiologie der Liebe]]
 
-Han führt das Glück der Berührung auf das Hormon Oxytocin zurück. Die Note zur Neurobiologie der Liebe erzählt, welche Rolle es in der Forschung spielt: Es gehört zu dem System, das Bindung trägt, wenn der erste Rausch vorbei ist. Über Berührung sagen diese Studien nichts, ihre Teilnehmer sahen Fotos. Was für die Berührung selbst belegt ist, steht hier im [[#Faktencheck]].
+Han führt das Glück der Berührung auf das Hormon Oxytocin zurück. Die Note zur Neurobiologie der Liebe erzählt, welche Rolle es in der Forschung spielt: Lange galt es als das Hormon, das Bindung trägt, wenn die erste Verliebtheit vorbei ist; so einfach ist es wohl nicht, es ist schon am Anfang erhöht. Über Berührung sagen die Hirnscans nichts, ihre Teilnehmer sahen Fotos. Was für die Berührung selbst belegt ist, steht hier im [[#Faktencheck]].
 
 ---
 

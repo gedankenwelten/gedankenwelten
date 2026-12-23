@@ -88,11 +88,11 @@ Die Gedankenwelten (luc)
 >
 > Das Licht fällt auf die, die sonst niemand sieht, und zuerst erschrecken sie. Silke Leopold hört in Bachs Weihnachtsoratorium, für wen es scheint.
 
-> **22.12.** — [[Geistesblitz/Aileen Oeberst — Falsche Erinnerungen|Aileen Oeberst — Falsche Erinnerungen]]
+> **23.12.** — [[Geistesblitz/Die Neurobiologie der Liebe|Die Neurobiologie der Liebe — Verliebtsein als natürliche Sucht?]]
 >
-> Drei Gespräche, etwas Nachhilfe, und mehr als die Hälfte erinnert sich an etwas, das nie geschah. Aileen Oeberst über ein Gedächtnis, das nach bestem Wissen erfindet.
+> Beim Bild des geliebten Menschen antwortet ein System, das auch die Sucht für sich nutzt. Doch die Liebe kann anders ausgehen: Die Besessenheit lässt nach, und die Nähe bleibt.
 
-> → *8 weitere in* [[Geistesblitz]]
+> → *9 weitere in* [[Geistesblitz]]
 
 ### Kultur
 

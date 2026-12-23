@@ -236,7 +236,7 @@ Die klinische Schwester-Note. Was Schultz als Reward Prediction Error misst, beh
 
 ### → [[Die Neurobiologie der Liebe]]
 
-Dieselbe VTA, andere Quelle: Was Schultz als Reward Prediction Error beschreibt, treibt auch das Verliebtsein — das Belohnungssystem feuert auf Erwartung und Überraschung, weshalb das Sehnen nach dem Geliebten stärker brennt als die Erfüllung. Liebe als natürlicher, an einen Menschen gebundener Belohnungsreiz statt chemischer Überflutung.
+Auch beim Bild eines geliebten Menschen wird das Gebiet aktiv, in dem die Dopaminzellen sitzen. Ob dort derselbe Vorhersagefehler am Werk ist, den Schultz gemessen hat, und ob er miterklärt, warum der Anfang einer Liebe so hell leuchtet, ist unsere Vermutung. Schultz spricht über Lernen und Belohnung, nicht über Liebe.
 
 ### → [[Mark Benecke — Zu Besuch in der Drogenhilfe Halle]]
 
