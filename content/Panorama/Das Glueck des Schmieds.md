@@ -2,7 +2,7 @@
 title: "Das Glück des Schmieds"
 date: 2026-09-26
 erstellt: 2026-09-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-23
 description: "Jeder ist seines Glückes Schmied, sagt das Sprichwort. Aber wer hat den Hammer, wer den Amboss, wer die Kohle? Vier Fragen zu Fleiß, Wohlstand, Sicherheit und Herkunft."
 panorama-art: wachsend
 tags:
@@ -49,6 +49,8 @@ Eine ökologische Seite hat die Frage auch. In den OECD-Ländern von 1970 bis 20
 
 Lange Wochen sind dagegen oben zu Hause: In Deutschland arbeiteten 2025 7,1 Prozent der Vollzeitkräfte 49 Stunden und mehr, Selbstständige mit Beschäftigten zu 44,5, Arbeitnehmer zu 4,1 Prozent ([Destatis, Juli 2026](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/07/PD26_263_13.html)); in den USA wuchs der Anteil langer Wochen seit 1979 im obersten Lohnfünftel und fiel im untersten ([Kuhn & Lozano 2005](https://doi.org/10.3386/w11895), Arbeitsmarktdaten). Ab 55 Wochenstunden steigt das Schlaganfallrisiko um rund ein Drittel ([Kivimäki u. a. 2015](https://doi.org/10.1016/s0140-6736(15)60295-1), Meta-Analyse), und die Reform zur Wochenhöchstarbeitszeit hängt seit dem Entwurf vom Juni 2026 fest ([tagesschau, 18.06.2026](https://www.tagesschau.de/inland/innenpolitik/entwurf-arbeitszeitgesetz-100.html)).
 
+Ob lange Tage schaden, hängt auch daran, wer sie festlegt. Wer länger am Tag und dafür an weniger Tagen arbeitet, ist mit dem Dienstplan oft zufriedener und fehlt offenbar häufiger wegen Krankheit; insgesamt sind die Folgen ungewiss ([Bernstrøm u. a. 2025](https://doi.org/10.1007/s00420-025-02153-8), Übersichtsarbeit). Können Beschäftigte ihre Zeiten mitbestimmen, geht es ihnen tendenziell besser, während Flexibilität im Interesse des Betriebs unklare oder schlechte Folgen hat ([Joyce u. a. 2010](https://doi.org/10.1002/14651858.cd008009.pub2), Cochrane-Übersicht, nur zehn Studien). Österreich erlaubt seit 2018 zwölf Stunden am Tag und gibt das Recht, die elfte und zwölfte ohne Begründung abzulehnen. Wie viel dieses Recht im Betrieb wert ist, ist umstritten.
+
 **Die Stimmen**
 
 - **[[Zeitgeist/Die Neuen Zwanziger — Salon Lektueren Dezember 2025#Die Freizeitkluft — wer lange arbeitet, versteht die Kürzere nicht|Wolfgang M. Schmitt]]:** Wer oben so viel arbeitet, habe für Leute, die weniger arbeiten wollen, „überhaupt gar kein Verständnis“; darum sehe es für kürzere Arbeitszeiten „gerade schlecht“ aus.
@@ -65,7 +67,7 @@ Lange Wochen sind dagegen oben zu Hause: In Deutschland arbeiteten 2025 7,1 Proz
 
 - **[[Maurice Hoefgen — Heute Show entlarvt Kanzler Merz#Arbeitszeit: Der Durchschnitt lügt|Maurice Höfgen]]:** Die Jahresarbeitszeit pro Kopf sank von 1.554 auf rund 1.343 Stunden, die Teilzeitquote stieg von 18,5 auf fast 40 Prozent, die Erwerbstätigenquote auf 77,2 Prozent.
 - **[[Teresa Buecker — Zeit NEU DENKEN#Arbeitsverdichtung und der Technologie-Rebound|Teresa Bücker]]:** Mit der Waschmaschine stiegen die Ansprüche an saubere Wäsche, mit der KI steigt, was an einem Tag herauszuholen ist; gewonnene Zeit wird als Erwartung wieder aufgezehrt.
-- **[[Der Dara — Merz 72-Stunden-Arbeitswoche#Merz beim DGB-Bundeskongress — Buhrufe und Gelächter|Der Dara]]:** Merz fordert vor dem DGB-Bundeskongress Einschnitte und „Eigenverantwortung“ und erntet Buhrufe und Gelächter.
+- **[[Der Dara — Merz 72-Stunden-Arbeitswoche#Die große Zahl und der Acht-Stunden-Tag|Der Dara]]:** Der Feierabend nach acht Stunden ist nicht vom Himmel gefallen; Gewerkschaften haben ihn erkämpft, und darum kann er auch wieder abgeschafft werden.
 - **[[Die Neuen Zwanziger — Rechtes Denken, Herr Hegemon, Let Them Theory|Die Neuen Zwanziger]]:** Der Sezession-Herausgeber Erik Lehnert sagt offen, was weniger Einwanderung bedeutet: länger arbeiten, weniger Urlaub.
 - **[[Martin Oetting — Happy Planet Index 2026#Mehr arbeiten? Die Gegenrechnung|Saamah Abdallah]]** (bei Martin Oetting): Eine Gesellschaft, die ihre Arbeitszeit verkürzt, verbraucht weniger und lebt gesünder und zufriedener; diskutiert werde stattdessen die „Lifestyle-Teilzeit“.
 
@@ -175,6 +177,7 @@ Wo zur Herkunft die Hautfarbe kommt, hält auch der Aufstieg nicht. In den USA k
 | 21.11.2026 | [[Zeitgeist/Die Neuen Zwanziger — Salon Lektueren Dezember 2025#Macht der Glaube an Leistung ungleicher?\|Die Neuen Zwanziger — Salon Lektüren Dezember 2025]] | Wessen Glück: Rechtfertigung durch Gewöhnung (Trump 2018), Schulmeritokratie (Batruch u. a. 2022), Europa über die Zeit (Bartram 2023), Glück statt Leistung trennt USA und Norwegen (Almås u. a. 2020), Unfairness statt Ungleichheit (Starmans u. a. 2017), Deutschland: SOEP/ISSP (bpb) · Schmitt als Stimme |
 | 15.12.2026 | [[Denker/Demirovic und Sarbo — bell hooks und die Bedeutung von Klasse#Was der Aufstieg kostet\|Demirović und Sarbo — bell hooks und die Bedeutung von Klasse]] | Wessen Glück: Aufstieg und Abstieg nach Hautfarbe (Chetty u. a. 2020), *skin-deep resilience* (Brody u. a. 2013, Miller u. a. 2015, Chen u. a. 2022), kulturelle Passung (Stephens u. a. 2012), gespaltener Habitus (Friedman 2016) und Miethes Einwand (2023) · Stimme hooks |
 | 15.12.2026 | [[Zeitgeist/MONITOR — Die neue Grundsicherung#Was bewirken Sanktionen?\|MONITOR — Die neue Grundsicherung]] | Macht Sicherheit träge: Langzeitwirkung (Wolf 2024), Übersicht über 94 Studien (Pattaro u. a. 2022), Grenze der Drohwirkung (IAB 2024), Zwischenbilanz des IAB, neue Regeln seit Juli 2026 |
+| 23.12.2026 | [[Zeitgeist/Der Dara — Merz 72-Stunden-Arbeitswoche#Wer bestimmt, wann Feierabend ist?\|Der Dara — Merz plant 72-Stunden-Arbeitswoche]] | Arbeiten wir zu wenig: lange Tage gegen freie Tage (Bernstrøm u. a. 2025), elf Stunden Ruhe (Djupedal u. a. 2025), wer über die Zeit entscheidet (Joyce u. a. 2010, Wöhrmann u. a. 2020), Österreichs Zwölf-Stunden-Tag seit 2018 · Dara als Stimme neu gefasst |
 | 26.09.2026 | [[Herfried Muenkler — Die Sehnsucht nach Ordnung#Der Aufzug und der Schmied|Herfried Münkler — Die Sehnsucht nach Ordnung]] | Der Aufzug, das Sprichwort und Merz' Appell · Anstoß zu diesem Panorama |
 | 26.09.2026 | Gespräch (Luc) | Handlungsmacht als Abfolge: erst der Entschluss, dann die Werkzeuge |
 | 28.09.2026 | [[Omar Yaghi — Die Welt retten mit Chemie#Trauben und Käse am Zoll|Omar Yaghi — Die Welt retten mit Chemie?]] | Der amerikanische Traum aus Gewinnersicht, als Gegenstimme zu Bärfuss |

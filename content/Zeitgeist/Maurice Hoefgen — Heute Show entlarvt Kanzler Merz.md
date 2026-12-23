@@ -201,7 +201,7 @@ Höfgens DIW-Dezildaten und Arbeitsmarktanalyse liefern den empirischen Unterbau
 
 ### → [[Der Dara — Merz 72-Stunden-Arbeitswoche]]
 
-Komplementäre Perspektive auf die Merz-Regierung: Während Höfgen die makroökonomischen Widersprüche aufzeigt, dokumentiert Der Dara den Widerstand der Gewerkschaften beim DGB-Kongress (Mai 2026) — Merz wird ausgebuht, als er Sozialabbau und Arbeitszeitverlängerung fordert.
+Höfgen rechnet Merz' Satz nach, Dara zeigt den Kanzler vor Publikum: Beim DGB-Kongress im Mai 2026 wird er ausgebuht, als es um Krankenkasse und Rente geht. Das Video verbindet das mit dem Plan der Koalition, die tägliche Höchstarbeitszeit durch eine wöchentliche zu ersetzen.
 
 ### → [[Horst Evers — Kostenloser Nahverkehr als Utopie]]
 

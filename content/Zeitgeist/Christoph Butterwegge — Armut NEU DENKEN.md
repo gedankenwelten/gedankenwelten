@@ -320,7 +320,7 @@ Studio Bonn beschreibt die Oberseite der Schere, die Butterwegge von unten analy
 
 ### → [[Der Dara — Merz 72-Stunden-Arbeitswoche]]
 
-Der Dara dokumentiert die praktische Umsetzung der von Butterwegge analysierten Dynamik: Merz' Arbeitszeitreform und Sozialabbau beim DGB-Kongress (Mai 2026) als Umverteilung nach oben im Gewand von „Wirtschaftsreform". Die Gewerkschaften leisten Widerstand.
+Butterwegge beschreibt, wie politische Entscheidungen den Niedriglohnsektor wachsen ließen. Dara malt das Machtverhältnis dahinter als Szene im Büro des Chefs aus: Wer bei einer Kündigung tief fällt, fragt nicht nach mehr Lohn.
 
 ### → [[Yanis Varoufakis — Technofeudalism]]
 

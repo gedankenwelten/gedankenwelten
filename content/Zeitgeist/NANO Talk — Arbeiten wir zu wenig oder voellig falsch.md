@@ -214,7 +214,7 @@ Bücker und der NANO-Talk sind konzeptuell untrennbar: Beide benennen Sorgearbei
 
 ### → [[Zeitgeist/Der Dara — Merz 72-Stunden-Arbeitswoche]]
 
-Spiegelverkehrtes Argument: Der NANO-Talk stellt die These auf, dass wir nicht zu wenig, sondern falsch arbeiten. Der Dara dokumentiert, wie die Merz-Regierung exakt das Gegenteil fordert — mehr Stunden als ökonomisches Heilmittel. Der NANO-Talk ist die theoretische Rahmung für die politische Konfrontation, die Der Dara empirisch zeigt.
+Der Talk fragt, ob wir falsch arbeiten, Dara, wer darüber entscheidet, wie lange. Sein Video vom Mai 2026 handelt vom Streit um den Acht-Stunden-Tag, laut und parteiisch, mit einem Satz, der bleibt: Der Feierabend sei nicht vom Himmel gefallen.
 
 ### → [[Denker/Walther Ziegler — Marx in 60 Minuten]]
 

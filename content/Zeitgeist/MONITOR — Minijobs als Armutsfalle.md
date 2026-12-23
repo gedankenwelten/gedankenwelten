@@ -194,7 +194,7 @@ Minijobs als Mikrobeispiel für Herrmanns Makro-Diagnose: "Oben wird gegeben, un
 
 ### → [[Der Dara — Merz 72-Stunden-Arbeitswoche]]
 
-Merz beim DGB-Kongress: Fordert längere Arbeitszeiten, während seine Partei das Minijob-System verteidigt. Der Dara zeigt den Widerspruch aus Arbeitnehmersicht — die Gewerkschaften buhen Merz aus und benennen die Machtverschiebung hinter der Rhetorik.
+Hier geht es um zu wenige abgesicherte Stunden, dort um zu viele an einem Tag. Dara erzählt den Streit um den Acht-Stunden-Tag aus der Sicht der Gewerkschaften, samt den Buhrufen für Merz beim DGB-Kongress im Mai 2026.
 
 ### → [[MONITOR — Sparhammer gegen Jugendliche]]
 

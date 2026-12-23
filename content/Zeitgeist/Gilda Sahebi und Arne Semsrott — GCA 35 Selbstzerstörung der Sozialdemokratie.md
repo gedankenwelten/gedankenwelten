@@ -245,7 +245,7 @@ Das Panorama bündelt den Kontext für die CDU-Broschüre und Söders Kurs: Die 
 
 ### → [[Der Dara — Merz 72-Stunden-Arbeitswoche]]
 
-Beide Notes beschreiben dieselbe Grundbewegung aus zwei Richtungen: Die sozialdemokratische Erosion der Arbeitnehmerinteressen (GCA #35: Labour kürzt Wohlfahrt, SPD seit Agenda 2010) und die aktive Demontage der Arbeitnehmerrechte durch konservative Regierungen (Merz beim DGB, Arbeitszeitgesetz). Zusammen dokumentieren sie, wie die politische Mitte die Arbeiterklasse von links und rechts gleichzeitig aufgibt.
+Beim Acht-Stunden-Tag lässt sich die Frage dieser Folge an einem Fall verfolgen: Die SPD hat die Wochengrenze im Koalitionsvertrag mit unterschrieben, und Teile der Partei und die Gewerkschaften halten dagegen. Was bis Dezember 2026 daraus wurde, steht dort unter „Was seither geschah“.
 
 ### → [[Zeitgeist/phoenixRunde — Streit um Reformen, wer zahlt wie viel]]
 

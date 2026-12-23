@@ -2971,6 +2971,7 @@ tags:
 | **Vortrag / Video** | [Merz Plant 72-Stunden-Arbeitswoche Und Wird Dafür Heftig ZERLEGT!](https://www.youtube.com/watch?v=5UkPzz8gCys) |
 | **Notiz** | [[Zeitgeist/Der Dara — Merz 72-Stunden-Arbeitswoche]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Dara_Merz_72h_Arbeitswoche_Transkript.txt` |
+| **Zum Nachprüfen** | [Merz' Rede im Wortlaut](https://www.bundesregierung.de/breg-de/service/newsletter-und-abos/bulletin/bk-bundeskonkress-dgb-2430232) · [Fahimis Redemanuskript](https://www.dgb.de/fileadmin/download_center/Reden/Grundsatzrede_Yasmin_Fahimi.pdf) · [Rechnung des Hugo Sinzheimer Instituts](https://www.boeckler.de/de/auf-einen-blick-17945-debatte-um-die-arbeitszeit-69628.htm) |
 
 ## Tim Meyer & Jan Hegenberg — In China lachen sie über unsere Energiewende
 
