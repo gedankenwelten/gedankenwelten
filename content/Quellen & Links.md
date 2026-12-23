@@ -7252,7 +7252,7 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Video** | [Warum wir so polarisiert denken](https://www.youtube.com/watch?v=XtA-bYbMykk) |
 | **Notiz** | [[Martin Oetting — Die Tragoedie der Allmende und das Entweder-oder]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Oetting_Allmende_Transkript.txt` |
-| **Primärtexte** | [Hardin 1968](https://www.garretthardinsociety.org/articles/art_tragedy_of_the_commons.html) · [Hardin 1998](https://hdl.handle.net/10535/3915) · [Lloyd 1833](https://en.wikisource.org/wiki/Two_Lectures_on_the_Checks_to_Population) · [Locher 2013](https://doi.org/10.3917/rhmc.601.0007) |
+| **Primärtexte** | [Hardin 1968](https://www.garretthardinsociety.org/articles/art_tragedy_of_the_commons.html) · [Hardin 1998](https://hdl.handle.net/10535/3915) · [Lloyd 1833](https://en.wikisource.org/wiki/Two_Lectures_on_the_Checks_to_Population) · [Lloyd 1834, Wert](https://archive.org/details/lectureonnotiono00lloy) · [Moore & White 2010 über Lloyd](https://doi.org/10.1108/S0743-4154%282010%29000028B011) · [Locher 2013](https://doi.org/10.3917/rhmc.601.0007) |
 
 ## Scott R. Stroud / Ambedkar und Dewey
 

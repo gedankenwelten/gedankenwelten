@@ -269,11 +269,6 @@
    "aufrufe": 6
   },
   {
-   "pfad": "/Geistesblitz/Daniel-Jung-KI-hilft,-KI-hindert",
-   "leser": 4,
-   "aufrufe": 6
-  },
-  {
    "pfad": "/Geistesblitz/Rainer-Mausfeld-Was-unterscheidet-den-menschlichen-Geist",
    "leser": 4,
    "aufrufe": 6
@@ -302,6 +297,11 @@
    "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
    "leser": 4,
    "aufrufe": 5
+  },
+  {
+   "pfad": "/Denker/Hannah-Arendt-Zur-Person",
+   "leser": 4,
+   "aufrufe": 4
   }
  ],
  "zeitraeume": {
@@ -879,11 +879,6 @@
      "aufrufe": 6
     },
     {
-     "pfad": "/Geistesblitz/Daniel-Jung-KI-hilft,-KI-hindert",
-     "leser": 4,
-     "aufrufe": 6
-    },
-    {
      "pfad": "/Geistesblitz/Rainer-Mausfeld-Was-unterscheidet-den-menschlichen-Geist",
      "leser": 4,
      "aufrufe": 6
@@ -912,6 +907,11 @@
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
      "leser": 4,
      "aufrufe": 5
+    },
+    {
+     "pfad": "/Denker/Hannah-Arendt-Zur-Person",
+     "leser": 4,
+     "aufrufe": 4
     }
    ]
   },

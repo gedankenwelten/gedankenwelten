@@ -1,6 +1,7 @@
 ---
 title: William Forster Lloyd — DenkerVita
 description: "Die Kühe auf der Gemeindeweide waren für William Forster Lloyd nur ein Gleichnis: Der Oxforder Ökonom meinte 1832 den Arbeitsmarkt. Hardin machte 1968 die Tragödie der Allmende daraus."
+aktualisiert: 2026-12-23
 raetsel: "Er meinte die Menschen. Gelesen hat man die Kühe."
 tags: [denker-vita, wirtschaft, commons, geschichte, großbritannien]
 ---
@@ -18,49 +19,87 @@ tags: [denker-vita, wirtschaft, commons, geschichte, großbritannien]
 </details>
 
 > [!info] Wer spricht?
-> **William Forster Lloyd** (1794–1852) war ein englischer Geistlicher, Mathematiker und Ökonom in Oxford. Im Herbst 1832 hielt er als Drummond-Professor für Politische Ökonomie zwei Vorlesungen über das Bevölkerungswachstum. Darin steht eine halbe Seite über Rinder auf einer Gemeindeweide, die Garrett Hardin 1968 aufgriff und als „Tragedy of the Commons“ berühmt machte. Bei Lloyd ist die Weide ein Vergleich: Gemeint ist der Arbeitsmarkt, auf dem jedes Kind, sobald es arbeiten kann, den anderen das Brot schmälert. Die Wirtschaftsgeschichte kennt ihn außerdem als einen der frühen Vordenker des Grenznutzens.
+> **William Forster Lloyd** (1794–1852) war Geistlicher, Mathematiker und Ökonom in Oxford. Im Herbst 1832 sprach er über das Wachstum der Bevölkerung und verglich den Arbeitsmarkt mit einer Gemeindeweide, auf der immer so viel Vieh steht, wie sie eben noch trägt. Das Bild füllt rund zwei von 75 Druckseiten. 136 Jahre später machte der Biologe Garrett Hardin daraus die „Tragödie der Allmende“, und seither kennt man Lloyd als den Mann mit den Kühen. Ihm ging es um die Menschen, die nichts besaßen als ihre Arbeitskraft. In späteren Vorlesungen, die wir nur aus der Forschung kennen, verteidigte er ihr Recht auf Hilfe.
 
 ## Biografie
 
-- **Herkunft:** geboren 1794, Sohn von Thomas Lloyd, Pfarrer von Aston-sub-Edge in Gloucestershire, jüngerer Bruder von Charles Lloyd, dem späteren Bischof von Oxford ([Dictionary of National Biography, 1885–1900](https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Lloyd,_William_Forster)). Das Geburtsjahr schwankt: Die Seite zur Geschichte des ökonomischen Denkens der New School nennt 1795 ([HET-Website](https://www.hetwebsite.net/het/profiles/lloyd.htm)).
-- **Ausbildung:** Westminster School, 1812 Christ Church, Oxford. 1815 Bachelor mit einem ersten Rang in Mathematik und einem zweiten in den alten Sprachen, 1818 Master (DNB).
-- **Oxford:** 1823 Lektor für Griechisch, bis Ende 1824 Mathematik-Dozent an Christ Church (DNB). 1830 erschien seine erste Schrift, eine Sammlung historischer Getreidepreise, die er aus Handschriften in Oxford zusammentrug (DNB, Titel des Werks). Von 1832 bis 1837 hatte er den Drummond-Lehrstuhl für Politische Ökonomie (DNB), als Nachfolger von Richard Whately (HET-Website).
-- **Später:** 1834 Mitglied der Royal Society. Er hatte die Priesterweihe, aber nie ein Pfarramt, und lebte auf seinem Gut Prestwood bei Missenden in Buckinghamshire, wo er am 2. Juni 1852 starb (DNB).
-- **Nachleben:** Zu Lebzeiten kaum beachtet. Seine Werttheorie entdeckte der Ökonom E. R. A. Seligman 1903 wieder (HET-Website), die Weide später Garrett Hardin ([Barnett 2021](https://doi.org/10.1007/978-3-030-58471-9_8), Kapitel im *Palgrave Companion to Oxford Economics*).
+Über Lloyd ist wenig bekannt. Die Ökonomiehistoriker Gregory Moore und Michael White, die seinen Spuren nachgegangen sind, fanden keine Anekdote und keine Beschreibung seines Wesens ([Moore & White 2010](https://doi.org/10.1108/S0743-4154%282010%29000028B011), hier nach der [Konferenzfassung von 2009](https://web.archive.org/web/2012/http://www.hetsa.org.au/hetsa2009/conference_papers/14.%20Gregory%20Moore%20and%20Michael%20V.%20White%20Placing%20william%20Forster%20lloyd%20in%20Context.pdf)). Es bleiben ein paar Daten und seine Vorlesungen.
+
+Er kommt 1794 als Sohn des Pfarrers Thomas Lloyd zur Welt. Der Einflussreiche der Familie ist sein älterer Bruder Charles: Er bereitet in Oxford den späteren Premierminister Robert Peel auf das Examen vor und wird Bischof von Oxford, zwei Jahre vor seinem Tod 1829. William besucht die Westminster School und geht 1812 an das College des Bruders, Christ Church. 1815 schließt er ab, in Mathematik mit dem ersten Rang, in den alten Sprachen mit dem zweiten. 1823 ist er Lektor für Griechisch, bis Ende 1824 unterrichtet er Mathematik ([Dictionary of National Biography](https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Lloyd,_William_Forster)). Dann verliert sich seine Spur für einige Jahre.
+
+1830 taucht er mit einem Buch voller Getreidepreise wieder auf. Zusammengesucht hat er sie in den Archiven der Universität und der Colleges, bis zurück ins 14. Jahrhundert. Im [Vorwort](https://archive.org/details/pricesofcorninox00lloy) beklagt er, wie wenig man darüber weiß, was die arbeitenden Armen früherer Zeiten sich von ihrem Lohn kaufen konnten.
+
+1832 bekommt er für fünf Jahre den Drummond-Lehrstuhl für Politische Ökonomie. Dessen Satzung verlangt, jedes Jahr eine Vorlesung drucken zu lassen. 1834 nimmt ihn die Royal Society auf. 1837 scheint seine Zeit in Oxford zu enden. Er ist geweihter Geistlicher, hat aber nie ein Kirchenamt und lebt auf seinem Besitz in Prestwood in Buckinghamshire. Dort stirbt er am 2. Juni 1852 (Dictionary of National Biography).
+
+## Die Weide und die Menschen
+
+Lloyds Vorlesungen von 1832 handeln vom Bevölkerungswachstum. Der Ökonom Robert Malthus hatte den Armen geraten, später zu heiraten und weniger Kinder zu bekommen; täten das fast alle, würden die Löhne steigen. Lloyd hält diese Hoffnung für müßig, solange Menschen nur von ihrer Arbeit leben. Wer verzichtet, hat selbst zu wenig davon. Und verzichten die anderen, kann der Einzelne erst recht heiraten, ohne dass es ihm schadet. Außerdem weiß ein Arbeiter nie, ob er morgen noch Arbeit hat, und kann kaum vorausplanen.
+
+Das Muster dahinter erklärt er an einer Weide. Warum ist das Vieh auf der Gemeindeweide so mickrig, fragt er, und warum ist sie so viel kahler als die eingezäunten Felder daneben? Wer auf dem eigenen Feld ein Tier zu viel hält, nimmt dem eigenen Vieh das Futter weg. Auf der gemeinsamen Weide verteilt sich der Verlust auf alle. Also stehen dort am Ende mehr Tiere.
+
+Im nächsten Absatz sagt er, wofür das Bild steht: Der Arbeitsmarkt sei in Wahrheit eine solche Gemeindeweide, offen für die Geborenen und die Ungeborenen. Das Kalb komme mit einem Satz Zähne hinein, das Kind mit einem Paar Hände ([Vorlesung I](https://en.wikisource.org/wiki/Two_Lectures_on_the_Checks_to_Population/Lecture_1), Übersetzungen hier und im Folgenden von uns). So sei dieser Markt immer bis an die Grenze gefüllt. Eine wirkliche Weide beschreibt Lloyd nicht, er nennt keinen Ort und keinen Bericht. Er rechnet auch nichts vor, er argumentiert in Worten.
+
+Der wichtigste Satz steht für uns einige Seiten vorher. Dass ein Land übervölkert sei, beweise noch nicht, dass die Menschen selbst schuld sind:
+
+> „Der Fehler liegt vielleicht nicht bei ihnen als Einzelnen, sondern in der Verfassung der Gesellschaft, zu der sie gehören.“
+
+Was er damit meint, erzählt die [zweite Vorlesung](https://en.wikisource.org/wiki/Two_Lectures_on_the_Checks_to_Population/Lecture_2). Hundert Jahre zuvor hätten vermutlich noch viele Arbeiterfamilien ein Stück Land oder ein kleines Vermögen gehabt, das ihnen Halt gab. Seither hätten Fabriken und Großhöfe die Kleinen verdrängt, das Erstgeburtsrecht habe das Land in wenigen Händen gehalten, und die Klasse derer, die nur vom Verkauf ihrer Arbeit leben, sei gewaltig angewachsen. In einer [Fußnote](https://archive.org/details/twolecturesonch00lloygoog) zählt er auch die Einhegungen zu den Ursachen: Das eingezäunte Land sei an die gegangen, die schon welches hatten. Fabriken und Großhöfe will er damit ausdrücklich nicht verdammen, sie brächten Gutes und Schlechtes zugleich.
+
+Milde ist das nicht immer. Mit Malthus' Bild vom Festmahl der Natur beschreibt er die Aufgabe so: Die schon am Tisch sitzen, bei ihm die Älteren, sollen begrenzen können, wer noch hereinkommt. Ungleichheit hält er für nötig, weil sie zur Anstrengung ansporne, und Privateigentum an Land für besser als offenen Zugang. Aber das Bevölkerungswachstum, das für das Eigentum spreche, spreche auch dagegen, dass es sich in wenigen Händen ballt. Die Vorlesung endet mit dem Wunsch, dass genügend Eigentum über das ganze Gefüge der Gesellschaft verteilt sei.
+
+## Das Recht der Armen
+
+1834 verschärft das Parlament die Armengesetze. Wer arbeiten kann und Hilfe braucht, soll sie im Regelfall nur noch im Arbeitshaus bekommen ([National Archives](https://www.nationalarchives.gov.uk/education/resources/1834-poor-law/)). Eine treibende Kraft dahinter ist Nassau Senior, der erste Inhaber von Lloyds eigenem Lehrstuhl.
+
+Lloyd widerspricht in drei Vorlesungsreihen. Frei zugänglich haben wir sie nicht gefunden, wir kennen sie nur durch Moore und White. Danach nennt er die Hilfe für Arme eine Sache der Gerechtigkeit und nicht der Wohltätigkeit. Dass jemand den üblichen Lohn bekommen hat, heiße noch nicht, dass der Lohn ein gerechter Anteil war. Und er beruft sich auf Thomas Jefferson und die Eigentumslehre: Die Erde sei das gemeinsame Erbe aller, die auf ihr leben. Wo das Land sehr ungleich verteilt ist, hätten die Leerausgegangenen ein Recht darauf, nicht zugrunde zu gehen. Die Armut insgesamt, meint er, könnten die Gesetze nicht beseitigen. Auch der Ökonomiehistoriker Vincent Barnett nennt ihn einen entschiedenen Befürworter der Armenhilfe ([Barnett 2021](https://doi.org/10.1007/978-3-030-58471-9_8), Zusammenfassung).
+
+Der Mann, dessen Weide später als Beweis gegen das Gemeineigentum diente, hat demnach die Erde selbst ein gemeinsames Erbe genannt.
+
+> [!question] Weitergedacht
+> Lloyd hielt offenen Zugang für ruinös und die Erde trotzdem für ein Erbe aller. *Was schuldet einer, dem ein Stück davon gehört, denen, die keines haben?*
+
+## Was ist etwas wert?
+
+Im Herbst 1833 spricht Lloyd über den Wert der Dinge ([Volltext](https://archive.org/details/lectureonnotiono00lloy)). Ein Hungriger hat eine Unze zu essen, und sie ist ihm sehr wichtig. Die zweite zählt schon weniger, die dritte noch weniger, bis er satt ist und es ihm gleich ist, ob er eine Unze hergibt oder behält. Das Verlangen gleiche einer Uhrfeder, sagt Lloyd: Je weiter sie sich entspannt, desto schwächer drückt sie. Wert sei ein Gefühl, und es zeige sich immer an der Grenze zwischen dem gestillten und dem ungestillten Bedürfnis.
+
+Darum seien dieselben Dinge einem Armen mehr wert als einem Reichen. Sogar ein Hund habe einen Sinn für Wert, wenn er einen Knochen vergräbt: Er weiß, dass es nicht immer einen gibt.
+
+Zu Lebzeiten blieb das ohne großes Echo. 1903 las der Ökonom Edwin Seligman diese Vorlesung und erklärte Lloyd zum ersten Denker des Grenznutzens, also der Lehre, dass jede weitere Einheit einer Sache weniger zählt als die davor. 1927 wurde sie nachgedruckt. Auch Barnett sieht die Lehre hier vorweggenommen. Moore und White widersprechen: Lloyd habe nicht erklären wollen, wie Nachfrage und Preis zusammenhängen, sondern warum Menschen für das Nötigste bis an die Grenze ihrer Kraft arbeiten.
 
 ## Bücher & Publikationen
 
 | Titel | Jahr | Beschreibung |
 |---|---|---|
-| *Prices of Corn in Oxford in the Beginning of the Fourteenth Century* | 1830 | Getreidepreise in Oxford vom 14. Jahrhundert an, „collected from manuscripts at Oxford“ (Untertitel) — eine Quellenarbeit, keine Modellrechnung. |
-| [Two Lectures on the Checks to Population](https://www.genialokal.de/Suche/?q=Lloyd+Two+Lectures+on+the+Checks+to+Population) | gehalten 1832, gedruckt 1833 | Die beiden Vorlesungen über die Hemmnisse des Bevölkerungswachstums, mit dem Gleichnis von der Gemeindeweide. Frei lesbar bei [Wikisource](https://en.wikisource.org/wiki/Two_Lectures_on_the_Checks_to_Population) und [archive.org](https://archive.org/details/twolecturesonch00lloygoog). |
-| [A Lecture on the Notion of Value](https://www.genialokal.de/Suche/?q=Lloyd+Lecture+on+the+Notion+of+Value) | gehalten 1833, gedruckt 1834 | Wert als Gefühl an der Grenze zwischen befriedigten und unbefriedigten Bedürfnissen, eine frühe Fassung des abnehmenden Grenznutzens. Frei lesbar bei [archive.org](https://archive.org/details/lectureonnotiono00lloy). |
-| *Four Lectures on Poor Laws* | 1835 | Vorlesungen über die Armengesetze (DNB). |
-| *Two Lectures on the Justice of Poor Laws, and One Lecture on Rent* | 1837 | Über die Gerechtigkeit der Armenfürsorge und über die Grundrente (DNB). |
-
-*Die Jahre der Vorlesungen folgen den Titelblättern: Die Bevölkerungsvorlesungen wurden „in Michaelmas Term 1832“ gehalten und 1833 gedruckt, die Wertvorlesung im Herbst 1833 gehalten (Katalogdatum des Drucks bei archive.org: 1834).*
+| [Prices of Corn in Oxford in the Beginning of the Fourteenth Century](https://archive.org/details/pricesofcorninox00lloy) | 1830 | Getreidepreise aus Oxforder Handschriften, vom Anfang des 14. Jahrhunderts und von 1583 bis in seine Zeit. |
+| [Two Lectures on the Checks to Population](https://archive.org/details/twolecturesonch00lloygoog) | gehalten 1832, gedruckt 1833 | Über die Hemmnisse des Bevölkerungswachstums, mit dem Gleichnis von der Weide. Auch bei [Wikisource](https://en.wikisource.org/wiki/Two_Lectures_on_the_Checks_to_Population). |
+| [A Lecture on the Notion of Value](https://archive.org/details/lectureonnotiono00lloy) | gehalten 1833, gedruckt 1834 | Über den Wert als Gefühl. |
+| *Four Lectures on Poor-Laws* | 1835 | Über die Armengesetze und die Arbeitslosigkeit. |
+| *Two Lectures on Poor-Laws* | 1836 | Kritik am neuen Armengesetz. |
+| *Two Lectures on the Justice of Poor-Laws, and One Lecture on Rent* | 1837 | Armenhilfe als Recht; über die Grundrente. |
+| [Lectures on Population, Value, Poor-Laws and Rent](https://www.genialokal.de/Suche/?q=Lloyd+Lectures+on+Population+Value+Poor+Laws+and+Rent) | 1837 | Sammelband der Vorlesungen, 1968 nachgedruckt. |
 
 ## Kernthesen
 
-- **Wer auf die gemeinsame Weide ein Tier mehr stellt, trägt nur einen kleinen Teil der Kosten.** Lloyd fragt, warum die Rinder auf einer Gemeindeweide so „puny and stunted“ seien und die Weide so abgegrast, anders als die eingezäunten Felder daneben. Seine Antwort: Auf der eigenen Weide frisst das zusätzliche Tier dem eigenen Vieh das Futter weg, auf der gemeinsamen verteilt sich der Verlust auf alle. Darum liegt der „point of saturation“ auf der Allmende höher. *(Beleg: Two Lectures, [Vorlesung I](https://en.wikisource.org/wiki/Two_Lectures_on_the_Checks_to_Population/Lecture_1), Absatz über „inclosed grounds and commons“)*
-- **Die Weide ist ein Gleichnis für den Arbeitsmarkt.** „The field for the employment of labour is in fact a common“, frei für die Geborenen und die Ungeborenen; das Kalb kommt mit den Zähnen hinein, das Kind mit zwei arbeitsfähigen Händen. Darum sei dieser Markt immer bis an die Sättigung gefüllt. *(Beleg: Two Lectures, [Vorlesung I](https://en.wikisource.org/wiki/Two_Lectures_on_the_Checks_to_Population/Lecture_1), unmittelbar nach dem Weide-Absatz)*
-- **Gemeinsames Arbeiten teilt den Antrieb.** Arbeiten zwei für einen gemeinsamen Ertrag, fällt jedem nur die Hälfte des Mehrertrags zu, bei vielen fast nichts. Daraus folgert Lloyd seinen Einwand gegen „systems of equality, with a community of labour and of goods“. *(Beleg: Two Lectures, [Vorlesung I](https://en.wikisource.org/wiki/Two_Lectures_on_the_Checks_to_Population/Lecture_1), Absätze zur gemeinsamen Arbeit und zur gemeinsamen Börse)*
-- **Seit Swifts Zeit sind die kleinen Besitzungen verschwunden, die Arbeiterfamilien einen Halt gaben.** Lloyd vergleicht sie mit den Häuslerstellen norwegischer Höfe und beschreibt, wie die Fabriken, die Zusammenlegung der Höfe und das Erstgeburtsrecht eine wachsende Klasse hervorbrachten, die nur vom Verkauf ihrer Arbeit lebt. Er will das ausdrücklich nicht als Verdammung von Industrie und Großhöfen verstanden wissen. *(Beleg: Two Lectures, [Vorlesung II](https://en.wikisource.org/wiki/Two_Lectures_on_the_Checks_to_Population/Lecture_2), Absätze zu Swift und Norwegen)*
-- **Privateigentum an Land teilt den Ertrag in feste Anteile.** Zu den üblichen Gründen für Privateigentum an Boden füge die Bevölkerungslehre einen hinzu: Besser seien Anteile von bestimmter Größe, je einer für eine Familie, als dass alle zugelassen werden und sich der Anteil nach ihrer Zahl richtet. *(Beleg: Two Lectures, [Vorlesung II](https://en.wikisource.org/wiki/Two_Lectures_on_the_Checks_to_Population/Lecture_2), Absatz „The common reasons for the establishment of private property in land“)*
-- **Der Wert einer Sache sinkt mit der Menge, die man schon hat.** Seinem Hungrigen ist die erste Unze Nahrung viel wichtiger als die zweite; Wert sei „a feeling of the mind which shows itself always at the margin of separation between satisfied and unsatisfied wants“. *(Beleg: A Lecture on the Notion of Value, 1833, zitiert auf der [HET-Website](https://www.hetwebsite.net/het/profiles/lloyd.htm))*
+1. **Wo der Schaden sich auf alle verteilt, fehlt dem Einzelnen der Grund zur Vorsicht.** Das gilt bei Lloyd für die Weide, die gemeinsame Kasse und die gemeinsame Arbeit. Es ist auch sein Einwand gegen die Gütergemeinschaft.
+2. **Der Arbeitsmarkt ist eine solche Weide.** Jeder darf hinein, sobald er arbeiten kann, und darum ist er immer bis an die Grenze gefüllt.
+3. **Armut ist noch kein Beweis für die Schuld der Armen.** Es kann auch daran liegen, wie eine Gesellschaft eingerichtet ist.
+4. **Eigentum schützt, wenn viele es haben.** Lloyd will Privateigentum, aber nicht in wenigen Händen.
+5. **Wert ist ein Gefühl.** Er hängt davon ab, wie viel jemand schon hat.
 
 ## Politische / ideologische Einordnung
 
-Lloyd gehört in die Bevölkerungsdebatte nach Malthus. Die HET-Website rechnet ihn zur Oxford-Dubliner Gruppe britischer Vorläufer der Grenznutzenschule und liest seine Vorlesungen als Einwand gegen Malthus: Bei der Unsicherheit, in der Arbeiter lebten, sei der Appell an „moral restraint“ zwecklos. Der Ökonomiehistoriker Vincent Barnett schreibt, Lloyd sei ein entschiedener Befürworter der Armenfürsorge gewesen ([Barnett 2021](https://doi.org/10.1007/978-3-030-58471-9_8), Zusammenfassung).
+Moore und White ordnen Lloyd einem gemäßigten Toryismus zu: Eine Gesellschaft hat oben und unten, und die oben haben Pflichten. Ganz geht er für sie darin nicht auf, dafür sei seine Begründung der Armenhilfe zu vielschichtig.
 
-Martin Oetting nennt ihn in seinem Video einen „Amateurmathematiker“, der ohne Quellen über die Allmende geschrieben habe, und gibt eine Deutung der Autorin Heather Menzies wieder: Lloyd habe die Unabhängigkeit der Allmende-Nutzer brechen und sie in Lohnarbeit zwingen wollen. Ein Amateur war Lloyd nicht, er hatte Mathematik mit erstem Rang abgeschlossen und unterrichtet. Mathematische Modelle enthalten seine Vorlesungen aber auch nicht; sie argumentieren in Worten. Dass er die verarmte Gemeindeweide nirgends belegt, trifft zu: Sie steht als rhetorische Frage da, ohne Ort und ohne Bericht. Zur Deutung von Menzies sagen Lloyds Vorlesungen zweierlei. Er spricht sich für Privateigentum an Land aus, und er beklagt im selben Text, dass immer mehr Familien nur noch vom Verkauf ihrer Arbeit leben. Welche Lesart trägt, ordnen wir als offen ein; Menzies' eigene Stelle im Buch haben wir nicht einsehen können.
+Hardin nannte ihn 1968 einen [„mathematical amateur“](https://www.garretthardinsociety.org/articles/art_tragedy_of_the_commons.html). Der Filmemacher Martin Oetting übernimmt das in seinem [[Martin Oetting — Die Tragoedie der Allmende und das Entweder-oder|Video über die Allmende]] und sagt, Lloyd habe ohne Belege über die Allmende geschrieben. Das zweite stimmt für die Weide, das erste nicht: Lloyd hatte Mathematik studiert und unterrichtet.
+
+Oetting gibt auch eine Vermutung der Autorin [[DenkerVita/Heather Menzies|Heather Menzies]] wieder. Danach wollte Lloyd die Unabhängigkeit der Allmende-Nutzer brechen und sie in die Lohnarbeit zwingen. Ihre Stelle im Buch konnten wir nicht einsehen. Lloyds Vorlesungen sprechen eher dagegen, denn er führt gerade die wachsende Zahl besitzloser Lohnarbeiter als Übel an und nennt die Einhegungen als eine Ursache. Über seine Absicht beweist das nichts, und zurück zur Allmende will er auch nicht. Der Historiker Fabien Locher liest die Weide als Beitrag zum damaligen Streit um die Einhegungen, auf der Seite des Privateigentums ([Locher 2013](https://doi.org/10.3917/rhmc.601.0007)).
 
 ## Verbindungen zu anderen Denkern
 
-- [[DenkerVita/Garrett Hardin]] — Hardin machte 1968 aus Lloyds halber Seite über Rinder die Tragödie der Allmende und nannte ihn einen „mathematical amateur“. Beide schrieben eigentlich über Bevölkerung. Lloyd folgerte daraus Privateigentum an Land und verteidigte zugleich die Armenfürsorge; Hardin forderte, die Freiheit zur Fortpflanzung aufzugeben, und später, armen Ländern keine Nahrungshilfe zu geben.
-- [[DenkerVita/Isabella Weber]] — Weber greift Malthus' Logik an, die Armenhilfe vermehre nur die Armen. Lloyd stand in derselben Debatte auf der anderen Seite: Nach Vincent Barnett war er ein entschiedener Befürworter der Armenfürsorge. Ausgerechnet ihn nahm Hardin später zum Vorläufer.
-- [[DenkerVita/Karl Marx]] — Zehn Jahre nach Lloyds Vorlesungen schrieb Marx über das rheinische Holzdiebstahlsgesetz und fand darin, wie er 1859 festhielt, die ersten Anlässe für seine Beschäftigung mit Ökonomie. Lloyd beschreibt in derselben Zeit die wachsende Klasse derer, die nur vom Verkauf ihrer Arbeit leben, eher mit Sorge und trotzdem für Privateigentum an Land; zwei Blicke auf denselben Vorgang, so unsere Gegenüberstellung.
-- [[DenkerVita/Clara Mattei]] — Matteis Anfang des Kapitalismus, die Einhegung der Allmende, ist der Streit, in den Lloyd laut dem Historiker Fabien Locher mit seiner Weide eingriff. Und Lloyd gilt als früher Vordenker des Grenznutzens, auf dem die neoklassische „reine Ökonomie“ aufbaut, die Mattei bei Pantaleoni und De Stefani gegen die Arbeiterbewegung gewendet sieht; Lloyd selbst nennt sie nicht. Dass ein Vorläufer dieser Lehre die Armenfürsorge verteidigte, zeigt, so unsere Lesart, dass eine Idee ihr Lager nicht mitbringt.
+- [[DenkerVita/Garrett Hardin]] — Er druckte 1964 einen Teil von Lloyds Vorlesungen nach und machte 1968 aus der Weide die Tragödie der Allmende. Beide schrieben über Bevölkerung. Lloyd suchte den Fehler in der Einrichtung der Gesellschaft und verteidigte die Hilfe für Arme. Hardin forderte, die Freiheit zur Fortpflanzung aufzugeben, und sprach sich gegen Nahrungshilfe für arme Länder aus.
+- [[DenkerVita/Isabella Weber]] — Weber greift die Denkfigur an, Hilfe gegen den Hunger mache alles nur schlimmer, und führt sie auf Malthus zurück. Lloyd teilt Malthus' Sorge um das Bevölkerungswachstum, nennt dessen Kritik am Recht auf Hilfe aber laut Moore und White absurd. Die Verbindung ziehen wir, Weber nennt Lloyd nicht.
+- [[DenkerVita/Karl Marx]] — Zehn Jahre nach Lloyds Vorlesungen schrieb Marx über das rheinische Holzdiebstahlsgesetz, nach eigener Auskunft einer der ersten Anlässe, sich mit Ökonomie zu beschäftigen. Beide sahen eine Klasse wachsen, die nur ihre Arbeit zu verkaufen hat. Lloyd wollte das Eigentum breiter streuen, Marx das Privateigentum an den Produktionsmitteln abschaffen. Die Gegenüberstellung ist unsere.
+- [[DenkerVita/Clara Mattei]] — Für Mattei beginnt der Kapitalismus, im Anschluss an Ellen Meiksins Wood, damit, dass die Allmende eingehegt wird und Menschen nicht mehr ohne Geld leben können. Lloyd beschrieb einen Teil dieses Vorgangs, als er noch im Gang war. Außerdem gilt er vielen als Vorläufer der Grenznutzenlehre, die nach Mattei später gegen die Arbeiterbewegung gewendet wurde. Mattei nennt ihn nicht; die Verbindung ist unsere.
 
 ## Gedankenwelten-Notes
 

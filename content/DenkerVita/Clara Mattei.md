@@ -105,7 +105,7 @@ Mattei bezeichnet sich als *antikapitalistisch* — nicht als kommunistisch oder
 - [[DenkerVita/Maurice Hoefgen]] — Höfgens MMT-Perspektive auf Staatsfinanzierung ergänzt Matteis strukturelle Austeritäts-Analyse, geht aber nicht an die Eigentumsfrage
 - [[DenkerVita/Marcel Fratzscher|Marcel Fratzscher]] — der Gegenfall zu ihrer These. Fratzscher behandelt die Sparlogik als Denkfehler, der sich mit Daten korrigieren lässt, und widerlegt sie öffentlich seit Jahren; für Mattei ist sie ein Werkzeug zur Herstellung von Marktabhängigkeit und überlebt deshalb jede Widerlegung. Liest man ihn mit Mattei, wären seine „guten Schulden" die Grenze dessen, was ein Institutspräsident sagen kann (unsere Zuspitzung; über Fratzscher hat sie sich nicht geäußert).
 - [[DenkerVita/Daron Acemoglu|Daron Acemoglu]] — sein Modell sieht Repression statt Umverteilung erst ab einem Kipppunkt; für Mattei gehört sie zum Kern des Kapitalismus
-- [[DenkerVita/William Forster Lloyd]] — Lloyd griff 1832 mit seiner Weide in den Streit um die Einhegungen ein, mit dem für Mattei der Kapitalismus beginnt.
+- [[DenkerVita/William Forster Lloyd]] — Für Mattei beginnt der Kapitalismus mit der Einhegung der Allmende. Lloyd zählte die Einhegungen 1832 zu den Ursachen dafür, dass immer mehr Menschen nur noch vom Verkauf ihrer Arbeit lebten, und zog trotzdem das Privateigentum der offenen Weide vor.
 - [[DenkerVita/Russell Vought|Russell Vought]] — ein verwandter Einwand gegen ungewählte Fachleute, von rechts: Vought will unabhängige Behörden dem Präsidenten unterstellen, Mattei die Wirtschaftspolitik den Bürgern. Aufeinander beziehen sie sich in unseren Texten nicht
 
 ---
