@@ -49,7 +49,7 @@ In vielen polnischen Familien steht am Heiligen Abend ein Teller zu viel auf dem
 - [[hr — Solidarisch kochen in der Ada-Kantine]]
 - [[ARTE Re — Ein Dorf laesst seine Alten nicht im Stich]]
 - [[Harry Pfau — Harry macht satt]]
-- [[Die Frage — Was passiert, wenn ich bei der TelefonSeelsorge anrufe]] — wer heute jemanden zum Reden braucht: 0800 111 0 111, kostenlos, Tag und Nacht
+- [[Die Frage — Was passiert, wenn ich bei der TelefonSeelsorge anrufe]] — 0800 111 0 111, kostenlos, Tag und Nacht
 - [[SRF — Eine syrische Familie kommt an]]
 
 ## 2026-12-23 · Kisan Diwas, Indiens Tag der Bauern
