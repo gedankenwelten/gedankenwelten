@@ -76,6 +76,10 @@ Die Gedankenwelten (luc)
 >
 > Ein Schemel in der Ecke, eine Empfehlung nach der vierten Klasse, eine Ziffer unter der Klassenarbeit, ein Handy in der Tasche: Fünf offene Fragen dazu, was Schule aus Kindern macht, und die Stimmen, die sich an ihnen reiben.
 
+> **24.12.** — [[Panorama/Kann ein Fluss Rechte haben|Kann ein Fluss Rechte haben?]]
+>
+> In Neuseeland ist ein Fluss eine Rechtsperson, in Spanien hat eine Lagune eine Steuernummer. Offene Fragen dazu, was das ändert, wer für das Wasser spricht und ob ein Verwandter Paragrafen braucht.
+
 > **24.12.** — [[Panorama/Wer bringt das Falsche in Umlauf|Wer bringt das Falsche in Umlauf?]]
 >
 > Alle Parteien sagen Falsches, aber nicht alle gleich oft und nicht zum selben Zweck. Fünf offene Fragen dazu, was gemessen ist, was gewollt ist, wer die Prüfer prüft und ob es hilft, das Falsche zu widerlegen.
@@ -88,11 +92,7 @@ Die Gedankenwelten (luc)
 >
 > Wofür ist das Labor verantwortlich, wer bezahlt es, wie weit darf man ihm glauben, und was ändert die Maschine daran? Fünf offene Fragen an die Forschung und die Stimmen, die sich an ihnen reiben.
 
-> **23.12.** — [[Panorama/Wie viel Ueberwachung vertraegt die Freiheit|Wie viel Überwachung verträgt die Freiheit?]]
->
-> Orwells Teleschirm brauchte einen Beobachter. Die Überwachung von heute braucht nur ein Archiv, das alles verknüpft. Vier offene Fragen: ob sie wirkt, was sie mit Menschen macht, wo sie kippt, und ob ein anderer Anbieter etwas ändert.
-
-> → *25 weitere in* [[Panorama]]
+> → *26 weitere in* [[Panorama]]
 
 ### Geistesblitz
 

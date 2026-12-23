@@ -234,6 +234,11 @@
    "aufrufe": 6
   },
   {
+   "pfad": "/Zeitgeist/Dietmar-Dath-und-Wolfgang-M.-Schmitt-Verschwendung-als-Moeglichkeit",
+   "leser": 5,
+   "aufrufe": 6
+  },
+  {
    "pfad": "/Denker/Paul-Klee-Schoepferische-Konfession",
    "leser": 5,
    "aufrufe": 5
@@ -280,11 +285,6 @@
   },
   {
    "pfad": "/Zeitgeist/Claudia-Kemfert-Ist-die-Abhängigkeit-vom-Öl-unser-Untergang-(Der-Standard)",
-   "leser": 4,
-   "aufrufe": 5
-  },
-  {
-   "pfad": "/Zeitgeist/Dietmar-Dath-und-Wolfgang-M.-Schmitt-Verschwendung-als-Moeglichkeit",
    "leser": 4,
    "aufrufe": 5
   },
@@ -399,17 +399,17 @@
      "aufrufe": 4
     },
     {
-     "pfad": "/Denker/Paul-Klee-Schoepferische-Konfession",
-     "leser": 3,
-     "aufrufe": 3
-    },
-    {
      "pfad": "/DenkerVita/Felix-Benneckenstein",
      "leser": 3,
      "aufrufe": 3
     },
     {
      "pfad": "/DenkerVita/Marcant",
+     "leser": 3,
+     "aufrufe": 3
+    },
+    {
+     "pfad": "/Zeitgeist/Dietmar-Dath-und-Wolfgang-M.-Schmitt-Verschwendung-als-Moeglichkeit",
      "leser": 3,
      "aufrufe": 3
     },
@@ -455,6 +455,11 @@
     },
     {
      "pfad": "/Denker/Landemore-und-Van-Reybrouck-Das-Los-und-die-Besten",
+     "leser": 2,
+     "aufrufe": 2
+    },
+    {
+     "pfad": "/Denker/Paul-Klee-Schoepferische-Konfession",
      "leser": 2,
      "aufrufe": 2
     },
@@ -540,11 +545,6 @@
     },
     {
      "pfad": "/Zeitgeist/Bundestalk-Meinungsfreiheit-in-Deutschland-2026",
-     "leser": 2,
-     "aufrufe": 2
-    },
-    {
-     "pfad": "/Zeitgeist/Dietmar-Dath-und-Wolfgang-M.-Schmitt-Verschwendung-als-Moeglichkeit",
      "leser": 2,
      "aufrufe": 2
     },
@@ -844,6 +844,11 @@
      "aufrufe": 6
     },
     {
+     "pfad": "/Zeitgeist/Dietmar-Dath-und-Wolfgang-M.-Schmitt-Verschwendung-als-Moeglichkeit",
+     "leser": 5,
+     "aufrufe": 6
+    },
+    {
      "pfad": "/Denker/Paul-Klee-Schoepferische-Konfession",
      "leser": 5,
      "aufrufe": 5
@@ -890,11 +895,6 @@
     },
     {
      "pfad": "/Zeitgeist/Claudia-Kemfert-Ist-die-Abhängigkeit-vom-Öl-unser-Untergang-(Der-Standard)",
-     "leser": 4,
-     "aufrufe": 5
-    },
-    {
-     "pfad": "/Zeitgeist/Dietmar-Dath-und-Wolfgang-M.-Schmitt-Verschwendung-als-Moeglichkeit",
      "leser": 4,
      "aufrufe": 5
     },
@@ -1744,6 +1744,11 @@
      "aufrufe": 4
     },
     {
+     "pfad": "/Zeitgeist/Dietmar-Dath-und-Wolfgang-M.-Schmitt-Verschwendung-als-Moeglichkeit",
+     "leser": 4,
+     "aufrufe": 4
+    },
+    {
      "pfad": "/DenkerVita/Martina-Mescher",
      "leser": 3,
      "aufrufe": 3
@@ -1820,11 +1825,6 @@
     },
     {
      "pfad": "/Zeitgeist/Jens-Christian-Wagner-Buchenwald-und-deutsche-Erinnerung",
-     "leser": 3,
-     "aufrufe": 3
-    },
-    {
-     "pfad": "/Zeitgeist/Martin-Oetting-Happy-Planet-Index-2026",
      "leser": 3,
      "aufrufe": 3
     }

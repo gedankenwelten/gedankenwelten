@@ -361,6 +361,10 @@ Das deutsche Recht sagt, Grundwasser sei „nicht eigentumsfähig“, und ordnet
 
 Kleine Orte gegen einen großen Konzern, und es wird ähnlich gerechnet. In Mason County rechnet der Wirtschaftsförderer vor, das Rechenzentrum würde das Schulbudget im Grunde verdoppeln; unsere DW-Note ordnet die Rechnung als vereinfacht ein. In Treuchtlingen sagt die Bürgermeisterin, die Stadt brauche ihre Gewerbebetriebe, und van Baalen hält dagegen, ein fairer Wasserpreis könnte Schulen und Gehwege bezahlen. Beide Reportagen fragen, wo der Nutzen landet und wer die Kosten trägt. Unsere Note zu den Rechenzentren hält fest, dass der Widerstand dort über weite Strecken einer von Eigentümern ist. In Treuchtlingen streiten Bürger um Wasser, das rechtlich niemandem gehört, und können nur über die Bedingungen der Erlaubnis mitreden, so unsere Lesart.
 
+### → [[Panorama/Kann ein Fluss Rechte haben#Rechte, bessere Gesetze oder ein ehrlicher Preis?|Kann ein Fluss Rechte haben? — Rechte, bessere Gesetze oder ein ehrlicher Preis?]]
+
+Wasser gehört rechtlich niemandem, und trotzdem entscheidet jemand, wer es bekommt. Was wäre anders, wenn es selbst am Tisch säße?
+
 ---
 
 ## Weiterdenken

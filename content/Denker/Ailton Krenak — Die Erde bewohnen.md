@@ -212,7 +212,7 @@ Auch das berühmteste Beispiel hat einen Haken, den man selten liest. Der Whanga
 
 Beim Rio Doce selbst liegt seit Februar 2024 ein Gesetzentwurf im Landtag von Minas Gerais ([Eco Jurisprudence Monitor](https://ecojurisprudence.org/initiatives/minas-gerais-state-brazil-law-rights-of-the-rio-doce/)). An der Mündung war die Gemeinde Linhares schneller. Sie hat 2024 die Wellen anerkannt, Surfer gehören zu den Hütern ([UOL 2024](https://www.uol.com.br/ecoa/ultimas-noticias/2024/10/09/lei-reconhece-ondas-da-foz-do-rio-doce-como-seres-vivos-com-direitos-legais.htm)).
 
-→ Weiter bei **[[Zeitgeist/Tilo Wesche - Rechte der Natur Eigentum Kolonialismus#Die Natur als Eigentümerin — das Bibliotheksbuch-Argument|Tilo Wesche]]**, der der Natur Eigentum geben will, und bei **[[Zeitgeist/Barbara Prainsack — Solidaritaet NEU DENKEN#Drei Felder: Klima, Wirtschaft, Daten|Barbara Prainsack]]**, für die am eigenen Rechtsstatus kein Weg vorbeiführt.
+→ Weiter im Panorama: **[[Panorama/Kann ein Fluss Rechte haben#Braucht ein Verwandter Rechte?|Kann ein Fluss Rechte haben?]]**, mit Tilo Wesche, der der Natur Eigentum geben will, mit Barbara Prainsack, für die am eigenen Rechtsstatus kein Weg vorbeiführt, und mit denen, die bessere Gesetze oder einen Preis für den klügeren Weg halten.
 
 ### Kann eine Stadt Wald werden?
 

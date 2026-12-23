@@ -337,6 +337,10 @@ Prainsacks drittes Prinzip, Demütigung vermeiden, beim Mittagessen: In der Fran
 
 Solidarität lasse sich nicht einfordern, sagt Prainsack. Die Philosophin Kimberley Brownlee hält ein Stück Zugehörigkeit für einforderbar: Niemand müsse mein Freund sein, aber ob ich dazugehöre, dürfe den anderen nicht gleichgültig sein (die Gegenüberstellung ist unsere).
 
+### → [[Panorama/Kann ein Fluss Rechte haben#Wer spricht für den Fluss?|Kann ein Fluss Rechte haben? — Wer spricht für den Fluss?]]
+
+Prainsack sieht für Teile der Natur keinen Weg am eigenen Rechtsstatus vorbei. Das Panorama zeigt, wer am Whanganui und am Mar Menor spricht, und was geschah, solange niemand da war.
+
 ---
 
 ## Weiterdenken

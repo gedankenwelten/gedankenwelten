@@ -314,6 +314,10 @@ Das Eigeninteresse an einem frühen Fall: 1813 erkannte Napoleon die Schweizer N
 
 Der Refrain, gegen den Keller spricht: Ein Zürcher Podium im Mai 2026 beginnt mit Carneys Satz vom Ende der regelbasierten Ordnung und kehrt immer wieder zu „Nostalgie ist keine Strategie“ zurück; Verteidigungsminister Martin Pfister sieht mit dem Völkerrecht den Schutz der Kleinen und die Akzeptanz der Neutralität erodieren und hält an der Neutralitätspolitik von 1993 fest, nach der die Schweiz Sanktionen bei Verstößen gegen die UN-Charta mitträgt.
 
+### → [[Panorama/Kann ein Fluss Rechte haben#Was ändert sich, wenn ein Fluss Rechte hat?|Kann ein Fluss Rechte haben? — Was ändert sich, wenn ein Fluss Rechte hat?]]
+
+Keller spricht über Menschen, die vor Gericht das Klima einklagen. Hier klagt der Wald oder der Fluss, und die Frage nach der Durchsetzung bleibt dieselbe (unsere Brücke).
+
 ---
 
 ## Weiterdenken

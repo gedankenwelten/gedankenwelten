@@ -490,6 +490,10 @@ Anke Graneß zeigt am Māori-Prinzip whakapapa, wie Wissen aus Verbindungen von 
 
 Wem gehört Grundwasser? Rechtlich niemandem; ein Allgäuer Quellbauer sagt, das Tiefenwasser gehöre den Generationen nach uns. Eine Nachbarfrage zu Wesches Fluss, der sich selbst gehört.
 
+### → [[Panorama/Kann ein Fluss Rechte haben#Was ändert sich, wenn ein Fluss Rechte hat?|Kann ein Fluss Rechte haben? — Was ändert sich, wenn ein Fluss Rechte hat?]]
+
+Das Panorama geht seinen Beispielen nach: Los Cedros, wo der Bergbau aufhörte, und das Mar Menor, dem das Gesetz bisher nicht anzusehen ist. Dazu die Frage, ob ein Recht etwas ändert, solange niemand es durchsetzt.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

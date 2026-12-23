@@ -6,6 +6,15 @@ tags:
   - links
 ---
 
+## Panorama: Kann ein Fluss Rechte haben?
+
+| | |
+|---|---|
+| **Gesetz** | [Te Awa Tupua Act 2017, Neuseeland](https://ecojurisprudence.org/wp-content/uploads/2022/02/New-Zealand_Te-Awa-Tupua-Act-2017_127.pdf) |
+| **Urteile** | [Los Cedros, Ecuador 2021](https://www.garn.org/wp-content/uploads/2022/06/Los-Cedros-Decision-ENGLISH-Final.pdf) · [Drewes Farms v. Toledo, 2020](https://www.courthousenews.com/wp-content/uploads/2020/02/lake-erie.pdf) · [LG Erfurt, 8 O 836/22](https://landesrecht.thueringen.de/bsth/document/NJRE001589362) · [OLG Jena, 7 U 802/24](https://landesrecht.thueringen.de/bsth/document/NJRE001626483) |
+| **Aufsatz** | [Christopher Stone: Should Trees Have Standing? (1972)](https://iseethics.wordpress.com/wp-content/uploads/2013/02/stone-christopher-d-should-trees-have-standing.pdf) |
+| **Notiz** | [[Panorama/Kann ein Fluss Rechte haben]] |
+
 ## Mai Thi Nguyen-Kim und Maja Göpel — Missverstehen Sie mich richtig
 
 | | |

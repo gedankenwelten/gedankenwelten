@@ -33,6 +33,7 @@ Jedes Panorama folgt diesem Aufbau:
 
 | Thema | Datei | Notes |
 |---|---|---|
+| Kann ein Fluss Rechte haben? *(wachsend)* | [[Kann ein Fluss Rechte haben]] | ~15 |
 | ICE und die Menschen *(wachsend, Hybrid: Sachstand, Register, Fragen)* | [[ICE und die Menschen]] | ~      25 |
 | Wie weit darf der Staat lenken? *(wachsend)* | [[Wie weit darf der Staat lenken]] | ~25 |
 | Wann soll der Staat Unternehmer sein? *(wachsend)* | [[Wann soll der Staat Unternehmer sein]] | ~20 |

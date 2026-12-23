@@ -397,6 +397,10 @@ Der Eimer Sand auf dem Acker: Bodenbearbeitung könne einen Boden nur schonen, s
 
 Fiedler arbeitet selbst mit besenderten Vögeln und ist bei Vorhersagen vorsichtig: Nach einem Vulkanausbruch findet man in den Daten oft unruhige Tiere, im Voraus klappt es bisher nicht.
 
+### → [[Panorama/Kann ein Fluss Rechte haben#Rechte, bessere Gesetze oder ein ehrlicher Preis?|Kann ein Fluss Rechte haben? — Rechte, bessere Gesetze oder ein ehrlicher Preis?]]
+
+Fischer will, dass die Natur in der Rechnung vorkommt, andere wollen, dass sie vor Gericht vorkommt. Hier stehen Preis, Recht und gutes Umweltgesetz nebeneinander.
+
 ---
 
 ## Weiterdenken

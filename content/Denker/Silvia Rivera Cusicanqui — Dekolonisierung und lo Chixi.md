@@ -339,6 +339,10 @@ Anke Graneß sucht die Form, in der eine Philosophiegeschichte mündliche, autor
 
 Eine andere Form der Autonomie gegenüber dem Staat: Der Politikwissenschaftler James C. Scott beschreibt Bergvölker Südostasiens, die dem Steuereintreiber mit wandernden Feldern auswichen. Bei Rivera Cusicanqui kämpfen die Gemeinschaften gegen die Abgaben; der Vergleich ist unserer.
 
+### → [[Panorama/Kann ein Fluss Rechte haben#Braucht ein Verwandter Rechte?|Kann ein Fluss Rechte haben? — Braucht ein Verwandter Rechte?]]
+
+Flüsse, die mit einem sprechen, und Gerichte, die über sie urteilen: Das Panorama fragt, was beim Übersetzen vom einen ins andere verloren geht.
+
 ---
 
 ## Weiterdenken

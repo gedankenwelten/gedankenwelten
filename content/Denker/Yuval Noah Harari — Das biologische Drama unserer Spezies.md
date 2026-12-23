@@ -271,6 +271,10 @@ Hararis Davos-Thesen treffen auf Widerspruch: Suleyman stellt dem „Messer, das
 
 Stellt Goodalls Revolution vor eine neue Frage: Sudan hatte einen Namen, und seine Zellen leben weiter. Bleibt er ein Einzelner, oder wird er zur Zelllinie?
 
+### → [[Panorama/Kann ein Fluss Rechte haben#Braucht ein Verwandter Rechte?|Kann ein Fluss Rechte haben? — Braucht ein Verwandter Rechte?]]
+
+Harari nennt den Fluss in Neuseeland im Vorbeigehen als Beispiel für eine juristische Fiktion. Das Panorama bleibt bei ihm stehen: Was hat er davon?
+
 ---
 
 ## Weiterdenken

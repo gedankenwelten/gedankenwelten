@@ -412,6 +412,10 @@ Kehnel schult den Möglichkeitssinn an der Geschichte, der Schriftsteller Axel H
 
 Neun Monate später ist das Buch zum Phönix erschienen, und Kehnel erzählt bei Maja Göpel daraus: vom Bannwald in Andermatt, vom Londoner Gestank und vom Montrealer Protokoll. Dort geht es um die Frage, wer für das Gelingen bezahlt hat.
 
+### → [[Panorama/Kann ein Fluss Rechte haben#Wer spricht für den Fluss?|Kann ein Fluss Rechte haben? — Wer spricht für den Fluss?]]
+
+Wer spricht für die, die nicht selbst sprechen können? Bei Kehnel sind es die Nachkommen, hier Flüsse, Wälder und Wellen (unsere Brücke).
+
 ---
 
 ## Weiterdenken

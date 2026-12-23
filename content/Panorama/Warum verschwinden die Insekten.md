@@ -159,6 +159,10 @@ Dass Umweltpolitik als Wahlkriterium vor allem die Gegner mobilisiert, ist ein F
 
 Die Krefelder Studie, die Unstatistik und die Alarmzahl von Sánchez-Bayo zeigen, wie eine Zahl in der Öffentlichkeit wächst, kippt und den Befund darunter mitnimmt.
 
+### → [[Panorama/Kann ein Fluss Rechte haben|Kann ein Fluss Rechte haben?]]
+
+Flüsse und Lagunen haben in einigen Ländern Vormünder vor Gericht; das Panorama fragt, was es ihnen gebracht hat.
+
 ---
 
 ## Weiterdenken

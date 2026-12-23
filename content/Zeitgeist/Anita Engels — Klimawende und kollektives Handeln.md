@@ -432,6 +432,10 @@ Göpel sagt, in den USA würden die Daten zerstört, an denen man den Schaden ab
 
 Mai Thi Nguyen-Kim liest dieselbe Art von Umfragen hoffnungsvoller: Vielleicht sei die Klimabewegung schon gekippt, „wir kriegen es nur nicht mit“. Engels würde fragen, wie teuer die Zustimmung sein dürfte, bis sie bröckelt, so unsere Vermutung.
 
+### → [[Panorama/Kann ein Fluss Rechte haben#Rechte, bessere Gesetze oder ein ehrlicher Preis?|Kann ein Fluss Rechte haben? — Rechte, bessere Gesetze oder ein ehrlicher Preis?]]
+
+„Eigentum verpflichtet“ reicht Engels als Grundlage. Ob die Natur daneben eigene Rechte braucht, darüber streiten hier die Stimmen.
+
 ---
 
 ## Weiterdenken

@@ -197,6 +197,7 @@ Unter allem liegt die Frage nach dem Hegemon. Orain beschreibt die liberalen Pha
 - [[Panorama/Was kann das Voelkerrecht#Wer setzt es durch?|Was kann das Völkerrecht? — Wer setzt es durch?]] — Veto, Gerichte und Friedenstruppen; die Rechtsseite der dritten Frage.
 - [[Panorama/Wie viel Reichtum vertraegt eine Demokratie#Wem gehört was?|Wie viel Reichtum verträgt eine Demokratie? — Wem gehört was?]] — Eigentum und Gemeingut im Inneren einer Gesellschaft.
 - [[Panorama/Warum waehlen Menschen Autoritaere#Materieller Kern oder Einstellung?|Warum wählen Menschen Autoritäre? — Materieller Kern oder Einstellung?]] — Wo das Nullsummendenken an der Wahlurne ankommt.
+- [[Panorama/Kann ein Fluss Rechte haben|Kann ein Fluss Rechte haben?]] — Hier teilen Menschen das Wasser unter sich auf, dort bekommt das Wasser selbst eine Stimme.
 
 ---
 
