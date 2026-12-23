@@ -125,7 +125,7 @@ NiUS ändert daraufhin den Artikel massiv — räumt aber keinen einzigen Fehler
 
 ---
 
-### Reichelts Verteidigung — "Zu 100 Prozent stimmt alles"
+### Reichelts Verteidigung — „Doch, stimmt. Zu 100 %“
 
 [▶ 28:11](https://www.youtube.com/watch?v=XiC0qsyka0M&t=1691) — Im *based*-Podcast (13.04.2026) hält ein Gastgeber Reichelt den Hergang vor:
 

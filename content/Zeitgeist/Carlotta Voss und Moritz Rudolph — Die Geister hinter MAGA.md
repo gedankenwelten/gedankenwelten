@@ -40,7 +40,7 @@ aliases:
 Quelle: [Die Geister hinter MAGA: Ideengeschichtliche Linien neoreaktionären Denkens](https://www.youtube.com/watch?v=DLKg11OBkWA) — Gespräch & Bücherschau im Deutschen Hygiene-Museum Dresden, 19.08.2026, in der Reihe „Männlichkeit.Macht.USA" (Kooperation mit der Bundeszentrale für politische Bildung)
 
 > [!info] Wer spricht?
-> **Dr. Carlotta Voß** — Politikwissenschaftlerin und Ideenhistorikerin, Jahrgang 1993. Studium der Geschichte, Politikwissenschaft **und Theologie** in Berlin und Oxford; die Theologie ist bei diesem Thema kein Zufall. Promotion 2021 über Ironie und politisches Urteil bei Thukydides, danach Postdoc bei Rainer Forst in Frankfurt, seit September 2025 Fellow am Forschungsinstitut für Philosophie Hannover mit dem Projekt *Postliberalismus und Politiken gelingenden Lebens*. Lebt als politische Referentin in Berlin. Sie liest die postliberale Rechte als Denkbewegung mit eigenen Vordenkern — und hält ihr mit dem Entwurf einer „personalen Demokratie" ein eigenes Programm entgegen.
+> **Dr. Carlotta Voß** — Politikwissenschaftlerin und Ideenhistorikerin, Jahrgang 1993. Studium der Geschichte, Politikwissenschaft **und Theologie** an der Freien Universität Berlin, Forschungsaufenthalte in Oxford; die Theologie ist bei diesem Thema kein Zufall. Promotion 2021 über Ironie und politisches Urteil bei Thukydides, danach Postdoc bei Rainer Forst in Frankfurt, seit September 2025 Fellow am Forschungsinstitut für Philosophie Hannover mit dem Projekt *Postliberalismus und Politiken gelingenden Lebens*. Lebt als politische Referentin in Berlin. Sie liest die postliberale Rechte als Denkbewegung mit eigenen Vordenkern — und hält ihr mit dem Entwurf einer „personalen Demokratie" ein eigenes Programm entgegen.
 >
 > → [[DenkerVita/Carlotta Voss|DenkerVita]]
 >
@@ -152,7 +152,7 @@ Voß' Beobachtung zur Form ist dabei die schärfere: Thiel imitiere die Sprache 
 
 [▶ 40:41](https://www.youtube.com/watch?v=DLKg11OBkWA&t=2441) Und dann tut Voß etwas, das den Abend von einer Abrechnung unterscheidet: Sie nimmt Leo Strauss gegen seine Vereinnahmung in Schutz. Sie sei „ganz froh", dass Thiel Strauss von sich aus freigebe, denn Strauss sei ein sehr lesenswerter Philosoph. Seine Kritik richte sich gegen den Historismus, nicht spezifisch gegen die Demokratie:
 
-> *„Im Gegenteil — also anders als Yarvin oder Andreessen, die die Demokratie abschaffen wollen, ist Leo Strauss ein Verteidiger der Demokratie."*
+> *„Im Gegenteil — also anders als Yarvin oder Andreessen, die die Demokratie abschaffen wollen, ist Leo Strauss ein Verteidiger der Demokratie, ist sicherlich ein elitärer Denker."*
 
 Strauss gehöre nicht in den Giftschrank. Die Bemerkung sitzt, weil sie im laufenden Betrieb einen Reflex ausbremst: Wer von Thiel gelesen wird, ist damit noch nicht erledigt. Sie entscheidet damit allerdings eine Frage, die offen ist — ob Strauss die liberale Demokratie verteidigt oder untergräbt, wird in der Forschung seit Jahrzehnten gestritten (→ Faktencheck). Rudolph ergänzt die Fußnote zur Wirkungsgeschichte — es gebe auch in China viele Strauss-Leser.
 
