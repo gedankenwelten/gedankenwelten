@@ -4651,7 +4651,7 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 
 | | |
 |---|---|
-| **Vortrag / Video** | [MAGA 2.0 — Die Geburt einer neuen Bewegung?](https://www.youtube.com/watch?v=pn8fJV_k3JA) |
+| **Vortrag / Video** | [Bildet sich gerade ein NEUES MAGA? Abkehr vom Personenkult Trump!](https://www.youtube.com/watch?v=pn8fJV_k3JA) |
 | **Notiz** | [[Zeitgeist/Koshi Politik — MAGA 2.0: Die Geburt der desillusionisierten Basis]] |
 | **Transkript** | `Gedankenwelten/Transkripte/KoshiPolitik_MAGA_Neues_Transkript.txt` |
 

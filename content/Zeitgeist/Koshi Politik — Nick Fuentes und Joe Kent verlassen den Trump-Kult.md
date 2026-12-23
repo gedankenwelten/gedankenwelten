@@ -114,7 +114,7 @@ Schlussmontage bei Koschi:
 Qatar-Angriff schließt den Kreis: Trump ließ sich von Qatar schmieren — und Qatar wurde trotzdem angegriffen.
 
 ### → [[Zeitgeist/Koshi Politik — MAGA 2.0: Die Geburt der desillusionisierten Basis]]
-Nick Fuentes und Joe Kent verkörpern exakt das MAGA 2.0-Phänomen, das Koschi neun Tage zuvor beschrieben hatte.
+Neun Tage zuvor hatte Koschi Anhänger beschrieben, die der Botschaft treu bleiben und Trump verlassen. Fuentes und Kent sind zwei prominente Beispiele für den Bruch.
 
 ### → [[Zeitgeist/MONITOR — Irankrieg und das Ende des Völkerrechts]]
 Die Fatwa-Information war bekannt. Der Krieg wurde trotzdem geführt. Das ist das Völkerrechtsproblem, das MONITOR beschreibt: ein Angriffskrieg ohne tatsächliche Bedrohung.

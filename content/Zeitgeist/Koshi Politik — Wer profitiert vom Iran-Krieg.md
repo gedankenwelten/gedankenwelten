@@ -147,7 +147,7 @@ MONITOR analysiert die völkerrechtliche Dimension des Krieges. Koschi ergänzt 
 Direkte Fortsetzung: Was passiert innenpolitisch, nachdem die MAGA-Basis merkt, dass sie für fremde Interessen in den Krieg geschickt wird?
 
 ### → [[Zeitgeist/Koshi Politik — MAGA 2.0: Die Geburt der desillusionisierten Basis]]
-Die finanzielle Entblößung des Iran-Krieges ist der Auslöser für MAGA 2.0 — Ex-MAGA die sich vom Personenkult lösen.
+Zehn Tage später beschreibt Koschi Anhänger, die sich von Trump betrogen fühlen. Ihr Grund ist das gebrochene Versprechen, keine neuen Kriege im Nahen Osten zu führen; wer daran verdient, spielt dort kaum eine Rolle.
 
 ### → [[Geistesblitz/Dr. Pablo Hagemeyer — Narzissmus, innere Leere und das Selbst]]
 Hagemeyer: Narzissten brauchen externe Bestätigung und sind manipulierbar durch Schmeichelei und Geld. Die Golfstaaten haben genau das ausgenutzt.

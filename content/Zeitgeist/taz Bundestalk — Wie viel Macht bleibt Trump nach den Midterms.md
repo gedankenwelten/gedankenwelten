@@ -605,7 +605,7 @@ Bierskys Pyramide vom April sagte voraus, was die Midterms zeigten: Die unterste
 
 ### → [[Zeitgeist/Koshi Politik — MAGA 2.0: Die Geburt der desillusionisierten Basis#Die Kern-These MAGA 2.0|Koshi Politik — MAGA 2.0]]
 
-Die stärkste Gegenstimme zu Junges Satz, solche Bewegungen bräuchten einen Führer, der sich nicht kopieren lässt. Koschi beschrieb im April Anhänger, die der Botschaft treu bleiben und den Personenkult verlassen, weil Trump genau den Krieg führt, den er abschaffen wollte. Marjorie Taylor Greene ist diese Figur. Hat Koschi recht, braucht der Trumpismus keinen Erben mit Nahbarkeit, nur eine Botschaft ohne den Mann.
+Die stärkste Gegenstimme zu Junges Satz, solche Bewegungen bräuchten einen Führer, der sich nicht kopieren lässt. Koschi beschrieb im März Anhänger, die der Botschaft treu bleiben und den Personenkult verlassen, weil Trump genau den Krieg führt, den er abschaffen wollte. Marjorie Taylor Greene ist diese Figur. Hat Koschi recht, braucht der Trumpismus keinen Erben mit Nahbarkeit, nur eine Botschaft ohne den Mann.
 
 ### → [[Denker/Aladin El-Mafaalani — Misstrauensgemeinschaften und was die AfD wirklich stoppt (taz FUTURZWEI-Talk)#Populisten als körpergewordenes Misstrauen|Aladin El-Mafaalani — Misstrauensgemeinschaften]]
 

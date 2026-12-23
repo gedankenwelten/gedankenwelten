@@ -151,7 +151,7 @@ Direkter Vorgänger: Hegseth baut ein weißes, christlich-nationales Militär au
 
 ### → [[Koshi Politik — MAGA 2.0: Die Geburt der desillusionisierten Basis]]
 
-Der erste Moment, wo MAGA-Anhänger systematisch abspringen. Hier: selbst diehard-Republikaner reagieren auf das Jesus-Bild kritisch — die Desillusionierung hat eine neue Qualität erreicht.
+Im März war der Anlass für den Ärger der Krieg gegen den Iran, hier ist es das Jesus-Bild. Wie viele Anhänger deswegen wirklich gehen, zeigt keines der beiden Videos; die Umfragen dazu stehen in der verlinkten Note.
 
 ### → [[Koshi Politik — MAGA-Risse: Fox News, NFL und Mehdi Hasan]]
 
