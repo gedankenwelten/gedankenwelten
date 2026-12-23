@@ -114,7 +114,7 @@ Ihr Gegenüber beim Brainwash Festival 2021 und ihr Mitstreiter für das Los. Er
 
 ### → [[DenkerVita/Albert Moukheiber|Albert Moukheiber]]
 
-In der ARTE-Dokumentation mit ihm steht, wann viele Köpfe klüger sind als einer: wenn jeder erst allein nachdenkt, wenn die Gruppe verschieden ist, wenn sie begründet und sagt, wie sicher sie sich ist. Frankreichs Konvente zu Klima und Sterbehilfe gelten dort als gelungenes Beispiel. Landemore baut vor allem auf die Verschiedenheit. Die erste Bedingung hilft gerade ihren Schüchternen, so unsere Brücke, denn wer unvorbereitet in die Runde geht, den ziehen die Wortstarken mit (→ [[Albert Moukheiber — Mein Hirn und die anderen#9. Weisheit der Vielen — Galtons fehlgeschlagener Beweis der Dummheit|Weisheit der Vielen]]).
+In der ARTE-Dokumentation mit ihm steht, wann viele Köpfe klüger sind als einer: wenn jeder erst allein nachdenkt, wenn die Gruppe verschieden ist, wenn sie begründet und sagt, wie sicher sie sich ist. Frankreichs Konvente zu Klima und Sterbehilfe gelten dort als gelungenes Beispiel. Landemore baut vor allem auf die Verschiedenheit. Die erste Bedingung hilft gerade ihren Schüchternen, so unsere Brücke, denn wer unvorbereitet in die Runde geht, den ziehen die Wortstarken mit (→ [[Albert Moukheiber — Mein Hirn und die anderen#Wann viele klüger sind als einer|Weisheit der Vielen]]).
 
 ### → [[DenkerVita/Alexander Bogner|Alexander Bogner]]
 

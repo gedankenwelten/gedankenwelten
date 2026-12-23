@@ -1,13 +1,16 @@
 ---
 title: "Albert Moukheiber — Mein Hirn und ich (1/2)"
-description: "Das Gehirn bildet die Welt nicht ab, es baut sie aus Erwartungen. Albert Moukheiber über Täuschungen, Trampelpfade des Denkens und den kurzen Moment, in dem wir uns selbst beim Denken zusehen."
-aktualisiert: 2026-04-16
+description: "Ein Baby staunt über keinen Zaubertrick. Staunen kann nur, wer schon etwas erwartet. Albert Moukheiber über ein Gehirn, das ergänzt, vorhersagt und abkürzt."
+aktualisiert: 2026-12-23
 date: 16.04.2026
+raetsel: "Fast alle dachten an einen zweiten Würfel. Dabei war der Beutel leer."
 tags:
   - geistesblitz
   - psychologie
   - philosophie
-  - year-2025
+  - neurowissenschaft
+  - wahrnehmung
+  - year-2026
 aliases:
   - Moukheiber
   - Kognitive Verzerrungen Moukheiber
@@ -26,144 +29,162 @@ aliases:
 
 </details>
 
-Quelle: [Wie unser Gehirn uns austrickst — ARTE-Doku (1/2)](https://www.youtube.com/watch?v=dJpKtebSDkI)
-Teil 2: [Wie unser Gehirn uns austrickst (2/2)](https://youtu.be/-WU3_5S1NYI)
-*(Beide Folgen sind nicht mehr frei zu sehen, Stand 22.12.2026: In der ARTE-Mediathek sind sie abgelaufen, die Videos auf YouTube sind privat. Die Zeitmarken im Text führen darum ins Leere; geschrieben ist die Note nach dem Transkript.)*
+> [!abstract] Worum es geht
+> Ein Baby von zehn Monaten schaut einem Zauberer zu und staunt über nichts. Zum Staunen muss man schon etwas erwartet haben. Der Neurowissenschaftler Albert Moukheiber führt über einen Jahrmarkt, durch einen dunklen Wald und auf ein verkehrt gebautes Fahrrad, um zu zeigen, wie viel unser Gehirn ergänzt, vorhersagt und abkürzt, bevor wir etwas davon merken. Am Ende steht eine Frage, die jeder für sich beantwortet: Wie viel Automatismus gestatte ich mir?
+
+Quelle: *Wie unser Gehirn uns austrickst*, Folge 1, ARTE, April 2026, Regie Vincent Amouroux. Teil 2: [[Albert Moukheiber — Mein Hirn und die anderen]]
+*(Auf Deutsch ist der Film nicht mehr zu sehen, darum sind die Zeitmarken nur Stellenangaben; geschrieben ist die Note nach der Abschrift.)*
 
 > [!info] Wer spricht?
-> **Albert Moukheiber** (*1982, Beit Mery, Libanon*) — Neurowissenschaftler, klinischer Psychologe und Amateurzauberer.
+> **Albert Moukheiber** (*1982, Beit Mery, Libanon*) ist promovierter Neurowissenschaftler und klinischer Psychologe in Paris. Zehn Jahre arbeitete er am Hôpital Pitié-Salpêtrière mit Menschen, die unter Angst leiden, heute behandelt er weiter Patienten und lehrt an der Université Paris 8. Er zaubert als Amateur und hat das Kollektiv **Chiasma** mitgegründet, das über kritisches Denken aufklärt. Der Film ist frei nach seinem ersten Buch entstanden, auf Deutsch *Fake Brain* (Goldmann, 2021). Er führt als Erzähler hindurch; wo andere Forschende sprechen, steht ihr Name dabei.
 >
-> Libanesisch-französische Biografie: Studium an der American University of Beirut, Promotion in Neurowissenschaften an der Université Paris VI, Master Klinische Psychologie (Paris V + VIII). Zehn Jahre Kliniker am Hôpital Pitié-Salpêtrière mit Schwerpunkt Angststörungen und Resilienz. Seit 2012 Lehrbeauftragter an der Université Paris 8. Mitgründer von **Chiasma**, einem Kollektiv das Neurowissenschaften popularisiert — Vorträge, Workshops, öffentlicher Diskurs.
->
-> Wichtigstes Werk: *Votre cerveau vous joue des tours* (2019, dt. *Dein Gehirn spielt dir Tricks*) — in 12 Sprachen übersetzt; Grundlage dieser ARTE-Doku.
-> Kernkonzepte: Kognitive Verzerrungen, Vorhersagegehirn, A-priori-Annahmen, Automatismen, Metakognition
+> → [[DenkerVita/Albert Moukheiber|DenkerVita]]
 
 ---
 
 ## Inhalt
 
-### Das Gehirn als Rekonstruktionsmaschine
+### Ein Organ, das ergänzt
 
-[▶ 2:28](https://www.youtube.com/watch?v=dJpKtebSDkI&t=148) — Unser Gehirn bildet die Welt nicht originalgetreu ab. Es empfängt nicht passiv Sinnesreize, sondern konstruiert aktiv eine Version der Realität — lückenergänzend, vorhersagend, interpretierend.
+Der Film beginnt auf dem Jahrmarkt, zwischen Lichtern, Lärm und Gerüchen. Moukheiber hat den Ort gewählt, weil hier alles mit den Sinnen spielt. Und er stellt gleich klar, worauf er hinauswill. [▶ 2:28]
 
-> *„Es ist gefährlich zu glauben, wir hätten Zugang zur Realität. Das Gehirn ist kein passiver Empfänger, sondern ein Organ, das fehlende [Information] ergänzt."*
+> *„Es ist gefährlich zu glauben, wir hätten Zugang zur Realität. Das Gehirn ist kein passiver Empfänger, sondern ein Organ, das fehlende Informationen extrapoliert und ergänzt.“*
 
-Das visuelle System macht das greifbar: Fotorezeptoren auf der Netzhaut liefern elektrische Signale — das eigentliche Bild entsteht erst im visuellen Cortex durch aktive Rekonstruktion. Periphere Sicht ist fast farblos; das Gehirn ergänzt Farbe aus Erfahrungswerten, damit das Sichtfeld kohärent erscheint.
+Der Physiologe Yves Rossetti aus Lyon sagt es nüchterner. Was wir wahrnehmen, sei „die Wirkung der Welt, also der Materie und Energie auf unsere Rezeptoren“. [▶ 4:22] Licht fällt auf die Netzhaut, die Netzhaut macht daraus elektrische Signale, und erst dahinter entsteht, was wir ein Bild nennen. Das Gehirn wählt aus, was es davon weiterverarbeitet, und deutet den Rest.
 
-> [!note] Eigene Einschätzung
-> Das ist die Grunderschütterung: Wir leben nicht *in* der Realität, sondern in einer bewohnbaren Übersetzung davon. Was wir für direkte Wahrnehmung halten, ist immer schon Interpretation. Platons Höhlengleichnis kommt hier in neurobiologische Sprache — wir sehen nicht die Dinge selbst, sondern die Schatten, die unser Gehirn aus Signalen webt. 2400 Jahre nach Platon liefert die Kognitionswissenschaft die empirische Bestätigung.
+Wie viel wir uns dabei selbst vormachen, zeigt der Rand des Sehfelds. Er müsse eigentlich schwarz-weiß sein, heißt es im Film, das Gehirn färbe ihn ein. [▶ 5:26] Ganz so ist es nicht, Farbe sehen wir auch außen, nur schwächer *(→ [[#Faktencheck|Faktencheck]])*. Der Kern stimmt trotzdem, und ein Versuch macht ihn fast unheimlich. Menschen sahen sich mit einer Brille für virtuelle Realität um, während der Computer fast das ganze Bild entfärbte und nur dort Farbe ließ, wo sie gerade hinschauten. Beinahe ein Drittel merkte nichts ([Cohen u. a. 2020](https://doi.org/10.1073/pnas.1922294117), Experiment). Wir halten unsere Welt für bunter, als wir sie sehen.
 
-### Optische Täuschungen als Forschungswerkzeuge
+### Wissen hilft hier nicht
 
-[▶ 7:51](https://www.youtube.com/watch?v=dJpKtebSDkI&t=471) — Optische Täuschungen sind keine Kuriosität, sondern Werkzeug. Sie machen sichtbar, was normalerweise unsichtbar bleibt: die permanente Interpretationsarbeit des Gehirns.
+Zwei Felder auf einem Schachbrett, eines im Licht, eines im Schatten eines Zylinders. Das erste sieht dunkel aus, das zweite hell. Beide haben denselben Grauton. Edward Adelson hat das Bild 1995 am MIT entworfen, und wer ein Feld ausschneidet und auf das andere legt, sieht es sofort. [▶ 11:34]
 
-Adelsons Schachbrett-Illusion (MIT, 1995): Feld A und B erscheinen verschieden dunkel, sind aber identisch. Das Gehirn führt dabei drei Operationen parallel durch: Schachbrettmuster erkennen, Kontrastvergleich mit Nachbarfeldern, Kompensation für den Zylinderabschatten.
+Das Gehirn hat dabei keinen Fehler gemacht. Es kennt Schachbretter, es vergleicht mit den Nachbarfeldern, und es weiß aus Erfahrung, dass Flächen im Schatten heller sind, als sie scheinen. All das rechnet es ein. *„Das zeigt sehr eindrucksvoll, dass unser Gehirn eine Art intuitiver Statistiker ist“*, heißt es im Film. [▶ 12:46]
 
-[▶ 12:40](https://www.youtube.com/watch?v=dJpKtebSDkI&t=760):
-> *„Das zeigt sehr eindrucksvoll, dass unser Gehirn eine Art intuitiver Statistiker ist. Es führt blitzschnell eine Vielzahl mentaler Operationen durch."*
+Und das Merkwürdige: Man kennt jetzt die Lösung, schaut wieder hin, und die Felder sind wieder verschieden. „Wissen allein genügt nicht.“ [▶ 12:40]
 
-Das Entscheidende: Selbst wenn man weiß, dass die Felder gleich sind, bleibt die Täuschung bestehen. **Wissen schützt nicht vor Wahrnehmungsverzerrung.** Das Gehirn läuft auf einer anderen Ebene als das rationale Verstehen.
+> [!question] Weitergedacht
+> Beim Schachbrett lässt sich ein Feld ausschneiden und auf das andere legen. *Womit legt man zwei Menschen übereinander, von denen einer dunkler wirkt, weil er im Schatten steht?*
 
-### A priori: Das Gehirn sagt voraus
+### Das Gehirn geht voraus
 
-[▶ 13:32](https://www.youtube.com/watch?v=dJpKtebSDkI&t=812) — Das zweite Grundprinzip: *Predictive Processing*. Bevor ein Reiz ankommt, hat das Gehirn bereits eine Erwartung gebildet — aus Erfahrung komprimiert zu Vorhersagemodellen.
+Fast jeder ist schon einmal auf eine stehende Rolltreppe getreten und kurz gestolpert. Der Körper hatte sich auf Bewegung eingestellt. [▶ 13:28] Im Labor ließ sich das nachstellen: Wer mehrmals auf eine fahrende Plattform gestiegen war, lief auch auf die stehende zu schnell, obwohl man ihm gesagt hatte, dass sie steht ([Reynolds & Bronstein 2003](https://doi.org/10.1007/s00221-003-1444-2), 14 Personen). Der Kopf wusste es, die Beine nicht.
 
-Die defekte Rolltreppe: Das Gehirn antizipiert Bewegung, ist kurz desorientiert wenn keine kommt, korrigiert. Zwei Züge am Bahnhof — man hat das Gefühl sich zu bewegen, obwohl der eigene Zug still steht. Erst nach Sekunden korrigiert die Realität die Vorhersage.
+Die Vorhersage nennt der Film eine zentrale Funktion des Gehirns. Was wir schon mitbringen, bevor wir hinsehen, heißt in den Kognitionswissenschaften *a priori*: Vorwissen und Erwartung. [▶ 18:20] Darum glauben wir im stehenden Zug zu fahren, wenn der Zug nebenan losrollt. Und darum dreht sich die Silhouette einer Tänzerin mal links-, mal rechtsherum. Das Bild verrät nicht, welcher Arm vorne ist, also entscheidet das Gehirn. Schaut man kurz auf eine zweite Tänzerin daneben, deren Richtung eindeutig ist, und dann zurück, tanzt die erste mit. [▶ 18:56]
 
-[▶ 18:20](https://www.youtube.com/watch?v=dJpKtebSDkI&t=1100) — In den Kognitionswissenschaften heißt dieser Ausgangszustand *A priori*: das Vorwissen und die Erwartungen, die die Wahrnehmung steuern, bevor neue Information ankommt. Die Drehtänzerin-Illusion macht das sichtbar: Das Gehirn kann die Drehrichtung einer mehrdeutigen Figur nicht bestimmen — und übernimmt deshalb die Richtung der benachbarten, eindeutigen Figuren.
+Manche Forscher machen daraus eine Theorie des ganzen Gehirns, das unablässig rät und seine Vermutungen an der Welt prüft. Sie ist einflussreich, und sie ist noch nicht entschieden: Eine neue Übersicht findet die Belege uneinheitlich ([Furutachi & Hofer 2026](https://doi.org/10.1146/annurev-neuro-102124-031410), Übersichtsarbeit).
 
-> [!note] Eigene Einschätzung
-> Predictive Processing hat eine radikale philosophische Konsequenz: Wahrnehmung ist kein Fenster zur Welt, sondern Hypothesentesten. Das Gehirn generiert Vorhersagen und prüft sie gegen eingehende Signale — wenn die Signale schwach oder mehrdeutig sind, gewinnt die Vorhersage. Das erklärt nicht nur optische Täuschungen, sondern auch Vorurteile, politische Wahrnehmungsverzerrungen, selektive Erinnerung. Wir sehen im wörtlichen Sinne das, was wir erwarten zu sehen.
+### Ein Zauberer vor dem Baby
 
-### Automatismen: Die Trampelpfade des Denkens
+Zauberei lebt von solchen Vermutungen. Der Magier beginnt eine Bewegung, und der Zuschauer führt sie im Kopf zu Ende. Was aber, wenn jemand noch gar nichts vermutet? Ein Illusionist zeigt seine Tricks einem Kind von zehn Monaten. *„Für mich war es, als würde ich vor einer Wand zaubern“*, erzählt er. *„Ich könnte einen Zug erscheinen lassen, und es würde denken, ah, normal.“* [▶ 16:14]
 
-[▶ 25:13](https://www.youtube.com/watch?v=dJpKtebSDkI&t=1513) — Durch Wiederholung bilden sich neuronale Trampelpfade: Netzwerkverbindungen, die mit jeder Nutzung stabiler werden. Erlernte Automatismen setzen mentale Ressourcen frei — man kann Fahrrad fahren und gleichzeitig den Tag planen.
+Ein zweites Kind ist fünf Monate älter. Es hat gelernt, dass Dinge nach unten fallen und dass sie weiter da sind, wenn man sie nicht mehr sieht. Als der Zauberer etwas verschwinden lässt, ist es verblüfft und vergnügt. [▶ 16:50] Zwei Kinder sind kein Beweis, aber ein schönes Bild: Staunen kann nur, wer schon eine Ordnung im Kopf hat, die jemand stören kann.
 
-Das Experiment mit dem umgekehrten Fahrrad zeigt die Kehrseite: Jahrelang eingespeicherte Automatismen werden zur Hürde, wenn sich die Regeln ändern. Dreht man den Lenker links, fährt das Rad rechts — und obwohl man das weiß, scheitert fast jeder. Der schottische YouTuber Mike Boyd trainierte das umgekehrte Lenken intensiv und brauchte danach genauso lange, das normale Radfahren wiederzulernen.
+Dann zaubert Moukheiber selbst, mit Karten, direkt in die Kamera. Am Ende verrät er, was man übersehen hat. Seine Brille hat sich verändert, die Gläser fehlen, das weiße T-Shirt ist schwarz geworden. *„Sie haben nichts bemerkt. Keine Sorge, das zeigt nur, dass Ihr Gehirn perfekt funktioniert.“* [▶ 22:20] Aufmerksamkeit leuchte wie eine Taschenlampe im Dunkeln immer nur einen kleinen Teil der Umwelt aus.
 
-[▶ 29:51](https://www.youtube.com/watch?v=dJpKtebSDkI&t=1791) — Kognitive Verzerrungen sind die mentale Version solcher Automatismen: nützlich in vertrauten Kontexten, gefährlich wenn der Kontext sich ändert.
+### Trampelpfade und ein verkehrtes Fahrrad
 
-### Kognitive Verzerrungen: Nicht Fehler, sondern Anpassungen
+Was wir oft tun, tun wir irgendwann, ohne daran zu denken. Moukheiber vergleicht das mit Trampelpfaden, die mit jedem Schritt breiter werden. [▶ 25:13] Er fährt mit dem Rad zur Arbeit und plant dabei seinen Tag.
 
-[▶ 30:36](https://www.youtube.com/watch?v=dJpKtebSDkI&t=1836) — Das Konzept kognitiver Verzerrungen wurde in den 1970ern von Amos Tversky und Daniel Kahneman entwickelt. Ihr Hauptbefund: Menschen treffen keine kühlen, rationalen Entscheidungen — das Bild des *homo oeconomicus* ist eine Illusion.
+Dann steigt er auf ein Rad, das nach rechts fährt, wenn man nach links lenkt. Das zu wissen, reicht nicht. Er kommt ein paar Zentimeter weit, die Passanten auch nicht weiter. *„Das ist für einen Film über das Gehirn“*, erklärt er einem. *„Ich habe keins“*, sagt der. *„Dann schaffen Sie es vielleicht.“* [▶ 28:08] Der Schotte Mike Boyd hat es sich mit stundenlangem Üben beigebracht, laut Film brauchte er danach genauso lange, um wieder ein gewöhnliches Fahrrad zu fahren. [▶ 28:40]
 
-Aber Moukheiber betont eine wichtige Nuance: Verzerrungen sind keine Defekte. Sie sind evolutionäre Anpassungen an eine Welt, in der schnelle Urteile überlebenswichtig waren.
+Mit Denkmustern sei es ähnlich, sagt Moukheiber. Sie tragen uns schnell und meist gut durch den Tag, bis sich die Regeln ändern. Dann stehen sie im Weg, auch wenn man seine Meinung ändern möchte. [▶ 29:21]
 
-[▶ 31:24](https://www.youtube.com/watch?v=dJpKtebSDkI&t=1884):
-> *„Unsere Wahrnehmung hat sich in einer gefährlichen Welt voller Raubtiere entwickelt. Wir mussten schnell entscheiden. Es ist also besser sich zu irren, wenn diese Einschätzung dem Überleben der Art dient — lieber einmal zu oft einen Tiger sehen..."*
+### Fehler oder Erbe?
 
-Drei exemplarische Verzerrungen:
+Kognitive Verzerrungen heißen diese Muster, wenn sie in die Irre führen. Den Begriff prägten in den 1970er Jahren die Psychologen Amos Tversky und Daniel Kahneman. Für den Film sind sie *„alles andere als Fehler“*, ein Ergebnis der Evolution. Besser, man sieht einen Tiger zu viel als einen zu wenig. [▶ 31:03] So einig, wie das klingt, ist sich die Forschung nicht: Tversky und Kahneman beschrieben sehr wohl systematische Fehler, andere halten manche davon für vernünftig *(→ [[#Faktencheck|Faktencheck]])*.
 
-**Verfügbarkeitsverzerrung** ([▶ 35:12](https://www.youtube.com/watch?v=dJpKtebSDkI&t=2112)): Wir bevorzugen automatisch leicht zugängliche Erinnerungen. Der Proband beim nächtlichen Waldspaziergang greift auf Horrorfilm-Bilder zurück — nicht weil der Wald gefährlich ist, sondern weil diese Bilder präsenter sind als nie erlebte ruhige Waldnächte.
+Was im Einzelnen gemeint ist, zeigen drei Geschichten.
 
-**Überlebensverzerrung** ([▶ 36:44](https://www.youtube.com/watch?v=dJpKtebSDkI&t=2204)): Im Zweiten Weltkrieg wollten Ingenieure die Bereiche verstärken, die bei zurückgekehrten Flugzeugen die meisten Einschusslöcher zeigten. Der Statistiker Abraham Wald erkannte den Fehler: Diese Flieger *überlebten trotz* der Treffer — die abgeschossenen wurden *woanders* getroffen. Man muss immer auch die nicht-sichtbaren Misserfolge mitdenken.
+Zwei junge Leute, eher Stadtmenschen und ohne Erfahrung mit Nachtwanderungen, laufen nachts allein durch den Wald, jeder mit einer kleinen Taschenlampe. Hinter ihnen ist es stockdunkel, in der Ferne ein Motorrad. *„Ich will rennen, aber ich habe Angst“*, sagt eine Stimme. [▶ 34:41] Einer denkt an all die Horrorfilme, die er gesehen hat. Ruhige Nächte im Wald kennt er keine, also greift sein Kopf nach dem, was da ist. Das ist die **Verfügbarkeitsverzerrung**: Was leicht einfällt, erscheint wahrscheinlich. [▶ 35:48] Ein erfahrener Waldführer liefe denselben Weg und dächte sich nichts.
 
-**Optimismusverzerrung** ([▶ 40:32](https://www.youtube.com/watch?v=dJpKtebSDkI&t=2432)): Wir überschätzen systematisch unsere Erfolgsaussichten. Das EEG-Experiment von Stefano Palminteri (CNRS) zeigt: Das Gehirn verarbeitet positive Rückmeldungen stärker als negative — bei drei negativen Signalen blendet es zwei davon aus. Ohne Optimismusverzerrung wären wir nach Misserfolgen handlungsunfähig. Doch im Casino oder bei wiederholten Fehlinvestitionen kann sie zur Falle werden.
+Im Zweiten Weltkrieg kamen Flugzeuge mit Einschusslöchern zurück. Wo soll man sie verstärken? Dort, wo die meisten Löcher sind, denkt man, bis einer sagt: Diese hier sind heimgekommen. Die anderen wurden woanders getroffen. [▶ 36:44] Das ist die **Überlebensverzerrung**. Sie sitzt auch in der Diät, die ein Freund empfiehlt, weil sie bei ihm gewirkt hat, und in jedem Ratgeber, in dem Erfolgreiche ihr Geheimnis verraten. Wer nicht heimkam, wird nicht gefragt. Der Mathematiker, den der Film nicht nennt, war Abraham Wald, und seine Geschichte ist inzwischen selbst ein bisschen geschmückt worden *(→ [[#Faktencheck|Faktencheck]])*.
 
-> [!note] Eigene Einschätzung
-> Die Überlebensverzerrung ist eines der mächtigsten und am wenigsten bewussten Denkmuster. Wir sehen immer nur die Gewinner — die erfolgreichen Bücher in Bestsellerlisten, die Unternehmen die überlebt haben, die Diäten die bei Freunden funktioniert haben. Die Schriftstellerin, die nicht veröffentlicht wurde; das Startup das scheiterte; die Diät die nichts bewirkte — sie sind unsichtbar. Das verzerrt unsere gesamte Einschätzung von Erfolgswahrscheinlichkeiten fundamental. Es lässt sich nicht durch Wissen allein korrigieren — man muss aktiv nach dem Fehlenden fragen.
+Bleibt die **Optimismusverzerrung**. Der Neurowissenschaftler Stefano Palminteri lässt Menschen am Bildschirm zwischen zwei Zeichen wählen, die Geld bringen oder kosten. Aus Gewinnen lernen sie dabei mehr als aus Verlusten, so sein Befund. Von drei schlechten Rückmeldungen in Folge blende das Gehirn zwei aus, sagt der Film. [▶ 43:39] In einer Studie seiner Gruppe galt das nur für einen Teil der Menschen: Die eine Hälfte lernte fast nur aus Gutem, die andere aus beidem etwa gleich viel ([Lefebvre u. a. 2017](https://doi.org/10.1038/s41562-017-0067), erster von zwei Versuchen). Nützlich sei die Neigung, sagt der Film, weil sie uns nach einem Misserfolg weitermachen lässt. Im Casino mache sie arm. [▶ 45:13]
+
+> [!question] Weitergedacht
+> Man sieht die Löcher in den Flugzeugen, die zurückkamen. *Von welchem Rat, nach dem du lebst, kennst du nur die Heimkehrer?*
 
 ### Metakognition: Der Moment zwischen Reiz und Reaktion
 
-[▶ 46:09](https://www.youtube.com/watch?v=dJpKtebSDkI&t=2769) — Metakognition ist die Fähigkeit, die eigenen Gedanken zu beobachten und zu hinterfragen. Sie war ein Schlüsselfaktor in der Entwicklung neuer psychotherapeutischer Ansätze (u.a. Kognitive Verhaltenstherapie, ACT).
+In der Achterbahn meldet sich eine kleine Stimme: Das hättest du besser gelassen. Gedanken über die eigenen Gedanken nennt die Forschung Metakognition. [▶ 45:52] Wer Angst hat und meint, es werde alles schiefgehen, kann diesen Gedanken bemerken und fragen, ob er stimmt. Darauf bauen neuere Therapien auf, und sie wirken *(→ [[#Faktencheck|Faktencheck]])*. Die Ausdauersportlerin Chloë Lanthier nutzt dieselbe Fähigkeit am Berg. Am Start denkt sie nicht an die ganze Strecke, unterwegs nur an den nächsten Verpflegungspunkt. [▶ 48:11]
 
-Moukheibers entscheidende Frage: *Wie viel Automatismus gestatte ich mir?*
+Entkommen kann man seinen Mustern auch so nicht, sagt Moukheiber, und zaubert noch einmal. Er steckt einen verdrehten Zauberwürfel in einen Beutel, schüttelt, zieht ihn gelöst heraus. Die meisten, meint er, würden nun wohl einen zweiten Würfel vermuten. Der Beutel ist leer; er kann den Würfel mit einer Hand lösen und tat es, während er ihn hineinsteckte. [▶ 49:16] Der Trick ist ihm dabei nicht wichtig. Ihm geht es um den zweiten Würfel, den man sofort zu sehen meint und den es nie gab. [▶ 50:05]
 
-[▶ 50:11](https://www.youtube.com/watch?v=dJpKtebSDkI&t=3011):
-> *„Wie viel Automatismus gestatte ich mir? Denn dieses Maß bestimmt meine Freiheit."*
+> *„Wie viel Automatismus gestatte ich mir? Denn dieses Maß bestimmt meine Freiheit.“* [▶ 50:38]
 
-Automatisch reagieren: schnell, ressourcensparend, aber ohne Kontrolle. Innehalten und bewusst handeln: langsam, kostspielig, aber selbstbestimmt. Die Kunst liegt nicht darin, immer bewusst zu handeln — das ist unmöglich —, sondern zu wissen *wann* es sich lohnt, aus dem Automatismus herauszutreten.
+Man könne auf einen Reiz automatisch reagieren oder innehalten und bewusst entscheiden. Das eine ist schnell und gibt die Kontrolle ab, das andere kostet Zeit und Kraft. Immer innezuhalten, ginge gar nicht. Man kann nur wählen, wo es sich lohnt.
 
 > [!note] Eigene Einschätzung
-> Das klingt nach dem Kernproblem der Vipassana-Praxis. Sati (Achtsamkeit) ist genau dieses Innehalten — der Moment zwischen Reiz und Reaktion, den ein oft Viktor Frankl zugeschriebener Satz *Freiheit* nennt. Goenka würde sagen: Automatische Sankharas (Reaktionsmuster) sind das Gegenteil von Freiheit. Moukheibers neurobiologische Sprache und Goenkas Dhamma-Sprache beschreiben dasselbe Phänomen: den Unterschied zwischen *reagieren* (blind, gewohnheitsmäßig) und *antworten* (bewusst, gewählt). Die Neurobiologie liefert hier den empirischen Unterbau für eine jahrtausendealte Praxisweisheit.
+> Ein Satz, der oft Viktor Frankl zugeschrieben wird, legt die Freiheit in den Raum zwischen Reiz und Reaktion. Wer meditiert, kennt diesen Raum als Übung: etwas spüren und noch nicht antworten. Moukheiber spricht davon nicht, die Brücke ist unsere. Er bringt etwas mit, das in solchen Sätzen gern fehlt, nämlich den Preis. Aufmerksamkeit ist knapp. Wer sie an einer Stelle ausgibt, läuft an anderer auf dem Trampelpfad.
 
 ---
 
 ## Faktencheck
 
-> [!success] Bestätigt — Adelson-Schachbrett-Illusion
-> Entwickelt 1995 von Edward Adelson am MIT, ein etabliertes Instrument der Wahrnehmungspsychologie. Quelle: [Edward Adelson, MIT](https://persci.mit.edu/gallery/checkershadow)
+> [!success] Bestätigt — Schachbrett und Rolltreppe
+> Adelsons Täuschung ist von 1995 und bis heute auf der [Seite seiner Gruppe am MIT](https://persci.mit.edu/gallery/checkershadow) zu sehen. Das Stolpern auf der stehenden Rolltreppe ist im Labor gezeigt, wenn auch mit wenigen Personen; beim zweiten Versuch war es fast verschwunden ([Reynolds & Bronstein 2003](https://doi.org/10.1007/s00221-003-1444-2)).
 
-> [!success] Bestätigt — Kahneman/Tversky: Kognitive Verzerrungen
-> Amos Tversky und Daniel Kahneman entwickelten die Heuristiken-und-Biases-Forschung ab 1974. Kahneman erhielt 2002 den Wirtschaftsnobelpreis. Quelle: [Tversky & Kahneman (1974), Science](https://www.science.org/doi/10.1126/science.185.4157.1124)
+> [!warning] Zu weit — „Unsere periphere Sicht müsste schwarz-weiß sein“
+> Außen auf der Netzhaut sitzen weniger Farbrezeptoren, aber genug, um Farbe weit am Rand zu erkennen ([Hansen u. a. 2009](https://doi.org/10.1167/9.4.26), Experiment). Richtig ist, dass sie dort schwächer wird und wir das kaum bemerken.
 
-> [!warning] Vereinfacht — WWII-Flugzeug-Geschichte
-> Inhaltlich korrekt, aber die Doku nennt den Namen des Mathematikers nicht: Es war **Abraham Wald**, österreichisch-amerikanischer Statistiker. Seine tatsächliche Analyse war methodisch komplexer (sequentielle Analysemethoden). Quelle: [Abraham Wald — Wikipedia](https://en.wikipedia.org/wiki/Abraham_Wald)
+> [!warning] Umstritten — „Alles andere als Fehler“
+> Dass sich Übervorsicht lohnt, wenn ein Irrtum viel teurer ist als der andere, ist eine angesehene Theorie ([Haselton & Nettle 2006](https://doi.org/10.1207/s15327957pspr1001_3)). Sie passt zum Tiger, erklärt aber nicht jede Verzerrung, und überprüfen lässt sich die Urgeschichte schwer. Tversky und Kahneman sahen beides: Die Faustregeln des Denkens seien sparsam und meist wirksam, führten aber zu „systematischen und vorhersagbaren Fehlern“ ([1974](https://doi.org/10.1126/science.185.4157.1124), unsere Übersetzung). Der Psychologe Gerd Gigerenzer hält dagegen, viele angebliche Verzerrungen seien gar keine ([2018](https://doi.org/10.1561/105.00000092)). Der Film macht aus dem Streit eine einzige Ansicht.
 
-> [!success] Bestätigt — Optimismusverzerrung (Palminteri)
-> Stefano Palminteri ist tatsächlich Forschungsleiter am CNRS (École Normale Supérieure Paris) und hat umfangreich zur Optimismusverzerrung im Kontext von Reinforcement Learning publiziert. Quelle: [Palminteri Lab](https://www.palminteri-lab.com)
+> [!warning] Vereinfacht — zwei von drei schlechten Rückmeldungen
+> Das Verhältnis ist eine Veranschaulichung. Im ersten Versuch der Studie von 2017 lernte die Hälfte der Teilnehmenden aus Gutem fast siebenmal so stark wie aus Schlechtem, die andere Hälfte ausgewogen. Andere Forscher zeigten, dass bloßes Festhalten an einer Gewohnheit ein ähnliches Muster erzeugen kann ([Sugawara & Katahira 2021](https://doi.org/10.1038/s41598-020-80593-7)); Palminteri prüfte nach und fand den Effekt kleiner, aber vorhanden ([2023](https://doi.org/10.1037/bne0000541)). Dass wir ohne ihn nach Misserfolgen nicht mehr aufstünden, hat dieses Experiment nicht untersucht.
+
+> [!warning] Ausgeschmückt — die Flugzeuge
+> Abraham Wald schrieb 1943 acht [Memoranden](https://archive.org/details/DTIC_ADA091073) darüber, wie man aus den Treffern an Heimkehrern berechnet, was die anderen zum Absturz brachte. Seine Methode wurde noch in Korea und Vietnam verwendet ([Mangel & Samaniego 1984](https://doi.org/10.1080/01621459.1984.10478038)). Ingenieure, die an der falschen Stelle panzern wollten, fanden wir in dem, was wir davon gelesen haben, nicht. Und das berühmte Bild mit den roten Punkten geht auf einen Webdesigner zurück, der um 2005 [ausgedachte Punkte](https://www.cameronmoll.com/journal/abraham-wald-red-bullet-holes-origin-story) auf ein Flugzeug setzte. So ist ausgerechnet von dieser Geschichte die schönste Fassung übrig geblieben, und die anderen übersieht man.
+>
+> *Korrigiert am 23.12.2026: Hier stand, Walds Analyse habe sequentielle Methoden verwendet. Das ist eine andere seiner Arbeiten. Außerdem nannten wir einen deutschen Buchtitel, den es nicht gibt.*
+
+> [!success] Bestätigt — Gedanken über Gedanken helfen
+> Metakognitive Therapie wirkt, am besten belegt bei Angst und Depression ([Normann & Morina 2018](https://doi.org/10.3389/fpsyg.2018.02211), Meta-Analyse von 25 Studien). Training gegen Denkfehler im Allgemeinen hilft dagegen nur wenig ([Swaryandini u. a. 2025](https://doi.org/10.1038/s41562-025-02253-y), Meta-Analyse). Moukheibers Satz, dass auch der Geübte seinen Mustern nicht entkommt, passt dazu.
 
 ---
 
 ## Weiterführende Quellen
 
-*Aus der Video-Beschreibung:*
-- [Wie unser Gehirn uns austrickst (2/2) — ARTE](https://youtu.be/-WU3_5S1NYI) — Zweite Folge: wie *andere* unser Denken beeinflussen
-- ARTE Mediathek, Originalfilm (1/2) — nicht mehr verfügbar (Stand 22.12.2026)
-
-*Im Video genannte Werke und Personen:*
-- Albert Moukheiber: *Votre cerveau vous joue des tours* (Allary Éditions, 2019) — dt. *Dein Gehirn spielt dir Tricks*, engl. *Your Brain Is Playing Tricks on You* (2022), in 12 Sprachen übersetzt
-- [Tversky & Kahneman (1974): „Judgment under Uncertainty: Heuristics and Biases"](https://www.science.org/doi/10.1126/science.185.4157.1124) — *Science* — Grundlagenarbeit zu kognitiven Verzerrungen
-- [Adelson Checkershadow Illusion — MIT](https://persci.mit.edu/gallery/checkershadow) — 1995
-- [Abraham Wald — Überlebendenverzerrung im WWII](https://en.wikipedia.org/wiki/Abraham_Wald) — Statistiker, dessen Namen die Doku unterschlägt
-- [Chiasma — Kollektiv für Neurowissenschaft-Popularisierung](https://www.chiasma.fr)
+- Albert Moukheiber: [Fake Brain. Warum unser Gehirn uns Streiche spielt und wie wir es überlisten können](https://www.genialokal.de/Suche/?q=9783442178889) (Goldmann, 2021; im Original *Votre cerveau vous joue des tours*, 2019), das Buch, nach dem der Film frei entstand
+- [Amos Tversky und Daniel Kahneman: Judgment under Uncertainty](https://doi.org/10.1126/science.185.4157.1124) (*Science*, 1974), der Aufsatz, mit dem das Fach begann
+- [Chiasma](https://www.chiasma.co/), das Kollektiv für kritisches Denken
+- Weitere Vorträge und ein frei zugängliches Gespräch auf Deutsch stehen in der [[DenkerVita/Albert Moukheiber#Empfehlenswerte Videos & Vorträge|Vita]]
 
 ---
 
 ## Verbindungen
 
-- [[ARTE 42 — Koennen wir uns aendern|Können wir uns ändern? (ARTE 42)]] — Wenn „Persönlichkeit nur ein Konstrukt" vieler Hirnprozesse ist, stellt sich Moukheibers Frage: *Wer* will sich da eigentlich ändern? Sein Vorhersagegehirn erklärt, warum Selbstbilder so stabil sind — das psychologische Pendant zum „Gummiband" der Persönlichkeitsforschung. Beide misstrauen dem monokausalen Alltagsdenken über das Ich.
-- [[Claus-Christian Carbon — Wahrnehmung und Wirklichkeit]] — Direkter thematischer Zwilling: Carbon untersucht ebenfalls, wie Wahrnehmung konstruiert wird und welche Konsequenzen das für unser Weltbild hat — beide kommen aus der Kognitionspsychologie, Carbon stärker aus der Kunstwahrnehmung, Moukheiber aus der klinischen Praxis
-- [[Manfred Spitzer — KI, Gehirn und Lernen]] — Beide arbeiten an der Schnittstelle Neurowissenschaft + gesellschaftliche Relevanz; Spitzer fokussiert auf digitale Sucht und Lernverlust durch Screens, Moukheiber auf kognitive Verzerrungen und mentale Freiheit
-- [[Jonathan Haidt — Die moralischen Wurzeln von Liberalen und Konservativen]] — Moukheiber fragt an Sinnestäuschungen: „Wie viel Automatismus gestatte ich mir?“ Haidts Rat, für einen Moment aus der eigenen Moral-Matrix zu treten, lesen wir als dieselbe Übung beim moralischen Urteil
-- [[Platon — Das Höhlengleichnis]] — Platon: Wir sehen Schatten, nicht die Dinge selbst. Moukheiber: Wir sehen Rekonstruktionen, nicht die Welt selbst. 2400 Jahre Abstand, dieselbe epistemische Grundfrage — jetzt mit fMRT-Daten
-- [[S.N. Goenka — Vipassana]] — Goenkas Sankharas (automatische Reaktionsmuster) entsprechen Moukheibers Automatismen; Sati (Achtsamkeit) ist die Praxisantwort auf Moukheibers philosophische Frage „Wie viel Automatismus gestatte ich mir?" — Vipassana als Training des metakognitiven Muskels
-- [[André Zimpel — Neurodiversität]] — Zimpel betont, dass neuronale Unterschiede zu fundamental verschiedenen Wahrnehmungen führen — Ergänzung und Einschränkung zu Moukheibers Universalaussagen: Das Gehirn funktioniert nicht für alle gleich
-- [[Die Neuen Zwanziger — Salon Lektueren Januar 2026]] — Giulia Enders' „das Gehirn ist nicht der Boss" als populärwissenschaftliche Bestätigung von Moukheibers Predictive Processing
-- [[Gerald Huether — Lebendigkeit und das Ende der Hierarchien]] — Hüther und Moukheiber teilen die These, dass Selbstbild und Persönlichkeit Konstruktionen des Gehirns sind. Hüther fügt eine konzeptuelle Vertiefung hinzu: Das Gehirn merkt sich *Lösungen*, nicht Probleme — was wir Persönlichkeit nennen, sind verfestigte Kindheits-Lösungen für inkohärente Zustände. Wo Moukheiber dekonstruiert, baut Hüther weiter und bietet einen Ausweg über *Einladen-Ermutigen-Inspirieren*.
-- [[Liya Yu — Neuropolitik und die Grenzen der Moral]] — Yu beschreibt die kollektive, politische Dimension der kognitiven Verzerrungen, die Moukheiber individuell analysiert
-- [[Rebecca Boehme — So trickst du dein Gehirn aus]] — Böhme ergänzt Moukheibers Analyse um die Interventions-Perspektive: Wie kann man festgefahrene Vorhersagemodelle aktiv ändern? Reappraisal, Meditation, Psychedelika als Werkzeuge — und die politische Dimension der Aufmerksamkeitsökonomie
-- [[Geistesblitz/Barbara Tversky — Denken beginnt nicht im Kopf]] — Tversky fügt die verkörperte Dimension hinzu, die Moukheiber auslässt: Gesten denken mit, der Körper ist nicht nur Input-Kanal sondern aktiver Mit-Denker — eine produktive Erweiterung des Predictive-Processing-Rahmens
-- [[Wolfram Schultz — Dopamin mehr als ein Glueckshormon]] — Schultz liefert den biochemischen Unterbau für Moukheibers A-priori-Prinzip: Der Reward Prediction Error (RPE) ist die neuronale Instanz, die entscheidet, ob eine Vorhersage aktualisiert wird — Dopamin als messbares Korrektursignal für Moukheibers "Priors". Beide beschreiben dasselbe System: das Gehirn als Erwartungsmaschine, die durch Abweichungen lernt.
-- [[GoodNews/Good News - Wenn du glaubst die Welt geht unter|Good News — Wenn du glaubst, die Welt geht unter]] — Freddy Leppin erzählt Moukheibers Tiger als Löwen und nutzt dasselbe Erbe von Tversky und Kahneman für die Nachrichten; seine drei Demokratien, die hielten, sind ein Lehrbeispiel für die Überlebensverzerrung.
-- [[Geistesblitz/John-Dylan Haynes — Haben wir einen freien Willen#Der Stein, den man herausnimmt|John-Dylan Haynes — Haben wir einen freien Willen?]] — Moukheibers Innehalten im Labor: Eine angelaufene Bewegung ließ sich noch abbrechen, wenn das Stoppsignal mehr als etwa 200 Millisekunden vorher kam. Das Signal kam im Versuch allerdings vom Computer.
+### → [[Albert Moukheiber — Mein Hirn und die anderen]]
+Die zweite Folge. Hier ist jeder mit seinem Gehirn allein, dort kommen die anderen dazu: das Gesicht der Mutter, das Publikum, die Gruppe, die Maschine.
+
+### → [[Claus-Christian Carbon — Wahrnehmung und Wirklichkeit]]
+Der Zwilling dieser Note. Auch der Psychologe Carbon beschreibt, wie das Gehirn Lücken mit dem Wahrscheinlichen füllt, und geht dabei tiefer in die Sehforschung und in die Kunst.
+
+### → [[Rebecca Boehme — So trickst du dein Gehirn aus]]
+Wenn das Gehirn vorhersagt, kann man die Vorhersage ändern? Die Hirnforscherin Böhme setzt dort an, wo Moukheiber aufhört, bei Umdeuten und Üben, und sagt auch, wo die Macht der Gedanken endet.
+
+### → [[Geistesblitz/André Zimpel — Neurodiversität|André Zimpel — Neurodiversität]]
+Moukheiber spricht von *dem* Gehirn. „Von nah betrachtet gleicht kein Gehirn dem anderen“, sagt der Pädagoge André Zimpel und zeigt an Autismus, ADHS und Down-Syndrom, wie verschieden Menschen wahrnehmen.
+
+### → [[Geistesblitz/John-Dylan Haynes — Haben wir einen freien Willen#Der Stein, den man herausnimmt|John-Dylan Haynes — Haben wir einen freien Willen?]]
+Moukheibers Innehalten im Labor, so lesen wir es: Eine schon angelaufene Bewegung ließ sich abbrechen, wenn das Stoppsignal mehr als etwa 200 Millisekunden vorher kam. Das Signal gab im Versuch allerdings ein Computer.
+
+### → [[S.N. Goenka — Vipassana]]
+Goenka lehrt, eine Empfindung zu bemerken, ohne auf sie zu reagieren. Wir sehen darin eine Übung für genau den Augenblick, nach dem Moukheiber fragt. Er selbst spricht über Meditation in diesem Film nicht.
+
+### → [[Platon — Das Höhlengleichnis]]
+Die Gefangenen halten Schatten für die Dinge. Moukheiber zeigt, dass wir an unseren Bildern mitbauen. Der Unterschied: Aus Platons Höhle führt ein Weg hinaus, aus dem eigenen Gehirn nicht.
+
+### → [[GoodNews/Good News - Wenn du glaubst die Welt geht unter|Good News — Wenn du glaubst, die Welt geht unter]]
+Freddy Leppin erzählt dieselbe Urgeschichte mit einem Löwen und fragt, warum uns schlechte Nachrichten so fesseln. Seine drei Demokratien, die jedes Mal hielten, sind ein Lehrstück der Überlebensverzerrung.
+
+---
+
+## Weiterdenken
+
+> [!question] Was Sokrates vielleicht gefragt hätte
+> - Wissen allein genüge nicht gegen die Täuschung, sagt der Film und klärt uns zwei Folgen lang auf. *Wozu dann?*
+> - Wenn eine Verzerrung uns nach Niederlagen aufstehen lässt, *wollten wir sie loswerden, wenn wir könnten?*
+> - „Unser Gehirn, das sind wir“, heißt es im Film. „Wir sind nicht unser Gehirn“, sagt Moukheiber im selben Monat der Zeitschrift *Télérama*. *Und wenn das Gehirn uns austrickst, wer ist dann der Getäuschte?*
+> - Der Waldführer hat dieselben Augen und eine andere Nacht. *Wie viel Welt kann man teilen, ohne die Erfahrung zu teilen?*
+> - An welcher Stelle deines Tages wäre ein Innehalten seinen Preis wert, und an welcher wäre es verschwendet?

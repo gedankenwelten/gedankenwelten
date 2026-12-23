@@ -174,7 +174,7 @@ Eine Maschine, die zustimmt, kann sogar das Gedächtnis verändern. 200 Menschen
 - **[[Jacob Beautemps — Made in Germany Awards 2026 Gesellschaft#halloHelga die Stimme am Festnetz|Colin Grahm]]:** Seine KI-Stimme ruft einsame Ältere an und soll „nur ergänzen“; ein Notfallsystem lehnt er ab, solange „die KI dafür noch nicht gemacht“ sei, im Beispiel antwortet sie: „Das klingt wirklich wunderbar.“
 - **[[Die Frage — Was passiert, wenn ich bei der TelefonSeelsorge anrufe#Ins Loch steigen|Dagmar Simonsen]]:** Wer tief unten ist, dem hilft kein „hier scheint die Sonne“; die Telefonseelsorgerin steigt mit ins Loch, statt aufzuheitern.
 
-- **[[Albert Moukheiber — Mein Hirn und die anderen#11. KI und das Ende des kalibrierten Vertrauens|Albert Moukheiber]]:** Kinder lassen sich von einem Roboter leichter umstimmen als von einem Erwachsenen; es braucht ein System, das die Zuverlässigkeit der Maschine bewertet.
+- **[[Albert Moukheiber — Mein Hirn und die anderen#Vertrauen wir der Maschine zu leicht?|Albert Moukheiber]]:** In einem Versuch ließen sich Kinder von einem Roboter leichter umstimmen als von einem Menschen, über viele Studien hinweg zeigt sich das nicht; es braucht ein System, das die Zuverlässigkeit der Maschine bewertet.
 - **[[Markus Gabriel — Universelle Moral#Das Prinzip der Ethik — Die anderen könnten recht haben|Markus Gabriel]]** (zweiter Befund): *„Die anderen könnten recht haben. Das ist das Prinzip der Ethik.“* Mit sich selbst kann man nicht Schach spielen.
 
 </details>

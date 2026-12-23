@@ -310,9 +310,9 @@ Anderl gibt beiden Seiten der Jury-Debatte recht. Ein Chatbot liefert funktional
 
 Mattering fragt, ob ich jemandem fehle, und eine Maschine vermisst niemanden. Mangelsdorfs Satz über das Gefragtwerden, dessen Antwort keinen Unterschied macht, trennt zwei der Erfindungen: Helga fragt, aber das Gespräch kommt bei niemandem an; Ledumi meldet die Entscheidungen des Kindes zurück, damit sie gesehen werden. Mangelsdorf spricht nicht über KI, die Übertragung ist unsere.
 
-### → [[Geistesblitz/Albert Moukheiber — Mein Hirn und die anderen#11. KI und das Ende des kalibrierten Vertrauens|Albert Moukheiber — Mein Hirn und die anderen]]
+### → [[Geistesblitz/Albert Moukheiber — Mein Hirn und die anderen#Vertrauen wir der Maschine zu leicht?|Albert Moukheiber — Mein Hirn und die anderen]]
 
-Die Mahnung zu Ledumi: In Laurence Devillers' Versuch ließen sich Schulkinder von einem Roboter oder Smartspeaker leichter umstimmen als von einem Erwachsenen. Ledumi umgeht viel davon durch seine Bauart, kein freies Gespräch, kein Mikrofon. Das Vertrauen, das Kinder einer sprechenden Figur schenken, ist aber genau der Hebel, mit dem „bis zehn zählen“ wirken soll, und dieses Vertrauen erbt, wer die Vorgaben für das allgemeine Sprachmodell schreibt.
+Die Mahnung zu Ledumi: In Laurence Devillers' Versuch ließen sich Schulkinder von einem Roboter oder Smartspeaker leichter umstimmen als von einem Erwachsenen; über viele Studien hinweg trauen Kinder der Technik allerdings nicht mehr als Menschen. Ledumi umgeht viel davon durch seine Bauart, kein freies Gespräch, kein Mikrofon. Das Vertrauen, das Kinder einer sprechenden Figur schenken, ist aber genau der Hebel, mit dem „bis zehn zählen“ wirken soll, und dieses Vertrauen erbt, wer die Vorgaben für das allgemeine Sprachmodell schreibt.
 
 ### → [[Geistesblitz/Breaking Lab — SmarAct und die Welt des Allerkleinsten#Werkzeugmacherland|Breaking Lab — SmarAct und die Welt des Allerkleinsten]]
 

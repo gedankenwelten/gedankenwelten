@@ -217,7 +217,7 @@ Seit die KI schreibt, wackelt auch die schriftliche Prüfung selbst. An zwei bri
 - **[[Hartwin Maas — Bildung NEU DENKEN#Erlernte Hilflosigkeit — das Seligman-Experiment|Hartwin Maas]]:** Kinder, denen niemand das Scheitern zumutet, brechen später daran zusammen.
 - **[[André Zimpel — Neurodiversität#3. Selbsteinschätzung — der stärkste Bildungsfaktor|André Zimpel]]:** Den eigenen Lernweg findet ein Kind im Dialog, nicht in der Bewertung.
 - **[[Goepel, Bleisch, El-Mafaalani, Schmitt — Verhaerten ueberall, und nun#Vertrauensvorschuss in der vermessenen Gesellschaft|Barbara Bleisch]]:** Die Lehrerin traut dem Kind etwas zu, bevor es etwas bewiesen hat, und genau dieser Vorschuss verschwindet im vermessenen Leben.
-- **[[Albert Moukheiber — Mein Hirn und die anderen#5. Sozialer Stress — das Raubtier sitzt im Publikum|Jacques Barck (bei Moukheiber)]]:** Wer sich bewertet fühlt, erstarrt; selbst Promovierte verstummen bei Fragen, deren Antwort sie kennen.
+- **[[Albert Moukheiber — Mein Hirn und die anderen#Das Raubtier sitzt im Publikum|Jacques Barik (bei Moukheiber)]]:** Wer sich bewertet fühlt, erstarrt; selbst Fachleute mit Master verstummen bei Fragen, deren Antwort sie kennen.
 - **Stefan Ruppaner** ([▶ 9:56](https://www.youtube.com/watch?v=baoJB6HrpWo&t=596), *Schule von unten*): Keine Klassenzimmer, kein Unterricht im alten Sinn, keine Klassenarbeiten; die Kinder bestimmen Tempo, Lernpartner und die Form ihres *Gelingensnachweises* ([▶ 26:09](https://www.youtube.com/watch?v=baoJB6HrpWo&t=1569)).
 - **[[Geistesblitz/Daniel Jung — KI hilft, KI hindert#Publikumsfragen|Daniel Jung]]:** „Alles schriftliche rezeptartige ist vorbei“, die Prüfung müsse wohl mündlicher werden; wie genau, dafür habe er „ehrlicherweise nicht die Antwort“.
 

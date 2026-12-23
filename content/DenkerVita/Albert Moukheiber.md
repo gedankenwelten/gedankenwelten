@@ -1,9 +1,10 @@
 ---
 title: Albert Moukheiber — DenkerVita
-description: "Albert Moukheiber nutzt den Zaubertrick als Labor: Wer sieht, wie eine Illusion das Gehirn täuscht, versteht seine Selbsttäuschung — und misstraut der Neuromania der eigenen Zunft."
+description: "Hirnforscher, Psychologe, Amateurzauberer: Albert Moukheiber erklärt mit Vergnügen das Gehirn und warnt zugleich davor, alles mit dem Gehirn zu erklären."
 date: 2026-07-07
-aktualisiert: 2026-07-07
-tags: [denker-vita, neurowissenschaft, psychologie, kognition]
+aktualisiert: 2026-12-23
+raetsel: "Er maß, wohin Ängstliche nicht schauen. Heute geht er neben ihnen her."
+tags: [denker-vita, neurowissenschaft, psychologie, kognition, frankreich, libanon]
 ---
 
 # Albert Moukheiber — DenkerVita
@@ -18,85 +19,92 @@ tags: [denker-vita, neurowissenschaft, psychologie, kognition]
 
 </details>
 
+> [!abstract] Worum es geht
+> Ein Zauberer zeigt etwas, damit wir etwas anderes übersehen. Albert Moukheiber macht es ähnlich, nur verrät er danach den Trick: Der Pariser Neurowissenschaftler und Psychologe führt vor, wie das Gehirn sich täuscht, im Vortrag, im Buch, im Fernsehen. Sein zweites Thema läuft dem ersten entgegen. Wer alles mit dem Gehirn erklärt, sagt er, übersieht den Menschen, der es hat, und die Verhältnisse, in denen er lebt.
 
 ## Biographischer Snapshot
 
 > [!info] Wer spricht?
-> **Albert Moukheiber** (*1982, Beit Mery, Libanon*) — Doktor der kognitiven Neurowissenschaften, klinischer Psychologe und Amateurzauberer. Libanesisch-französische Biografie: Studium an der American University of Beirut, Promotion in Neurowissenschaften an der Université Paris VI (Pierre et Marie Curie), Master Klinische Psychologie (Paris V + VIII). Zehn Jahre Kliniker am Hôpital Pitié-Salpêtrière in Paris mit Schwerpunkt Angststörungen und Resilienz, heute in eigener Praxis. Seit 2012 Lehrbeauftragter an der Université Paris 8. Mitgründer von **Chiasma**, einem Kollektiv, das über kritisches Denken und die Bildung von Meinungen aufklärt.
+> **Albert Moukheiber** (*1982, Beit Mery, Libanon*) ist promovierter Neurowissenschaftler und klinischer Psychologe. Er lebt in Paris, behandelt Patienten, lehrt an der Université Paris 8 und spricht vor großem Publikum über das Denken und seine Fehler. Zehn Jahre arbeitete er am Hôpital Pitié-Salpêtrière, mit den Schwerpunkten Angststörungen und Resilienz ([Radio France](https://www.radiofrance.fr/personnes/albert-moukheiber)). Er hat das Kollektiv **Chiasma** mitgegründet, das über kritisches Denken aufklärt.
 >
-> Bücher: *Votre cerveau vous joue des tours* (2019), *Neuromania* (2024)
-> Kernkonzepte: Kognitive Verzerrungen, Vorhersagegehirn, Metakognition, Neuromythen
+> Bücher: *Votre cerveau vous joue des tours* (2019, deutsch *Fake Brain*), *Le cerveau pas bête* (2023, für Kinder), *Neuromania* (2024)
+> Kernthemen: kognitive Verzerrungen, Meinungsbildung, Angst, Kritik an der Neuro-Mode
 
 ---
 
 ## Biografie
 
-Moukheiber kommt aus Beit Mery in den Bergen über Beirut und trägt zwei Kulturen in sich — die libanesische Herkunft und die französische Wissenschaftswelt, in der er sich einen Namen gemacht hat. Sein Weg führte von der American University of Beirut nach Paris, wo er in kognitiven Neurowissenschaften promovierte und zugleich die klinische Psychologie erlernte. Zehn Jahre lang arbeitete er am Hôpital Pitié-Salpêtrière, einem der großen Häuser der französischen Psychiatrie, und erforschte dort Angststörungen und die Frage, was Menschen widerstandsfähig macht.
+Das Abitur bestand er knapp, und danach studierte er erst einmal gar nicht. Er arbeitete in einer IT-Firma und ließ seine Eltern glauben, er gehe zur Universität. Als sie es merkten, schickten sie ihn an die American University of Beirut ([L'Orient Today 2024](https://today.lorientlejour.com/article/1426125/albert-moukheiber-its-not-the-people-who-are-leaving-lebanon-its-lebanon-that-is-abandoning-its-people.html)). Dort saß er in einem Wahlkurs in Psychologie und blieb hängen. „Man hat sich ein bisschen gegenseitig ausgesucht“, sagt er über sich und das Fach ([Télérama 2026](https://www.telerama.fr/television/le-neuroscientifique-albert-moukheiber-adapte-un-livre-en-docu-plongee-dans-la-psyche-d-un-plaisant-boss-du-cerveau-7030633.php), unsere Übersetzung). Nebenbei war er Sanitäter, und der Umgang mit Patienten gefiel ihm.
 
-Was ihn von vielen Kollegen unterscheidet, ist die Lust am Zeigen. Moukheiber ist Amateurzauberer, und die Illusion ist bei ihm kein Hobby am Rand, sondern Methode: Wer versteht, wie ein Zaubertrick das Gehirn austrickst, versteht auch, wie das Gehirn sich ständig selbst täuscht. In der ARTE-Doku führt er die Experimente teils mit seiner Tochter vor — Wissenschaft nicht als Vorlesung, sondern als etwas Berührbares.
+Zum Master ging er nach Frankreich. Seine erste Forschung galt Brillen für virtuelle Realität, mit denen Menschen ihre Angst vor der U-Bahn, dem Flugzeug oder dem Reden vor Publikum üben konnten. In der Doktorarbeit, 2010 in Paris abgeschlossen, verfolgte er mit einer Kamera, wie Menschen mit sozialer Angst dem Blick anderer ausweichen ([theses.fr](https://theses.fr/2010PA066491)). Noch während er sie schrieb, stand er zum ersten Mal selbst auf einer Bühne.
 
-Mit **Chiasma**, dem Kollektiv, das er mitgegründet hat, verlässt er den Elfenbeinturm ganz. Chiasma popularisiert nicht nur Neurowissenschaft, sondern schult kritisches Denken: wie Meinungen entstehen, wie sie sich verhärten, und wie man geistig beweglich bleibt. Genau diese Haltung durchzieht auch sein zweites Buch, das mit dem Wort *Neuromania* die eigene Zunft aufs Korn nimmt.
+Er tritt auf, er schreibt Kolumnen, er zaubert ein wenig, und im Porträt seines Kollektivs steht, er tue das unter dem Vorwand, die Aufmerksamkeit zu erforschen ([Chiasma](https://www.chiasma.co/)). Seine Sprechstunde hält er seit der Pandemie im Gehen, am Canal Saint-Martin in Paris; den Körper mitzunehmen, scheine dem Denken gutzutun. Per Video behandelt er auch Menschen im Libanon ([L'Orient Today 2024](https://today.lorientlejour.com/article/1426125/albert-moukheiber-its-not-the-people-who-are-leaving-lebanon-its-lebanon-that-is-abandoning-its-people.html)).
+
+Das Land hat ihn nicht losgelassen. Seit 2002 ging er dort, so erzählt er im selben Gespräch, bei allen Demonstrationen mit, und vor zwei Wahlen half er, Gesprächsgruppen und gemeinsame Listen auf die Beine zu stellen. Was er dort sieht, beschreibt er mit den Begriffen seines Fachs: Ein Gesetz gebe den Menschen einen Rahmen, in dem sie voraussehen können, was geschieht. Falle er weg, werde das Leben unplanbar, die Angst wachse, die Geduld schwinde. Über die Auswanderer, die zu ihm kommen, sagt er: Nicht die Menschen verließen den Libanon, der Libanon verlasse seine Menschen.
+
+2025 bekam er für *Neuromania* den Preis „Sciences et société“ der [Académie littéraire de Bretagne](https://academiedebretagne.com/2025/12/prix-sciences-et-societe-2025/). Im April 2026 lief auf ARTE der Zweiteiler *Wie unser Gehirn uns austrickst*, frei nach seinem ersten Buch, mit ihm als Gastgeber.
 
 ---
 
 ## Bücher & Publikationen
 
-- [Votre cerveau vous joue des tours](https://www.genialokal.de/Suche/?q=moukheiber+cerveau) (Allary Éditions, 2019) — sein Debüt-Essay über kognitive Verzerrungen, in 12 Sprachen übersetzt und Grundlage der ARTE-Doku *Wie unser Gehirn uns austrickst*.
-- [Neuromania — Le vrai du faux sur votre cerveau](https://www.genialokal.de/Suche/?q=moukheiber+neuromania) (Allary Éditions, 2024) — eine kritische Abrechnung mit dem inflationären Reden über „das Gehirn": was die Neurowissenschaft belegt und was ihr fälschlich zugeschrieben wird.
+- [Fake Brain. Warum unser Gehirn uns Streiche spielt und wie wir es überlisten können](https://www.genialokal.de/Suche/?q=9783442178889) (Goldmann, 2021, übersetzt von Nikolaus de Palézieux). Die deutsche Ausgabe von *Votre cerveau vous joue des tours* (Allary, 2019). Der Verlag nennt zwölf Sprachen.
+- *Le cerveau pas bête* (Bayard, 2023, mit Raphaël Martin), ein Kinderbuch, nur französisch.
+- [Neuromania. Le vrai du faux sur votre cerveau](https://www.genialokal.de/Suche/?q=moukheiber+neuromania) (Allary, 2024). Was die Hirnforschung weiß und was ihr angedichtet wird. Eine deutsche Ausgabe gibt es nicht (Stand Dezember 2026).
 
-*(Bislang keine eigenständige deutsche Buchausgabe bekannt — die genialokal-Suchen zeigen, was aktuell verfügbar ist.)*
+*Korrigiert am 23.12.2026: Hier stand, es gebe keine deutsche Ausgabe. Unsere Notes nannten daneben einen deutschen Titel, der nicht existiert. Beides ist an der Deutschen Nationalbibliothek berichtigt.*
 
 ---
 
 ## Empfehlenswerte Videos & Vorträge
 
-- [Mein Hirn und ich — Wie unser Gehirn uns austrickst (1/2)](https://www.youtube.com/watch?v=dJpKtebSDkI) — ARTE-Doku: kognitive Verzerrungen, das Vorhersagegehirn, optische Täuschungen als Werkzeug. *(Seit Dezember 2026 nicht mehr frei zu sehen.)*
-- [Mein Hirn und die anderen — Wie unser Gehirn uns austrickst (2/2)](https://www.youtube.com/watch?v=-WU3_5S1NYI) — ARTE-Doku: das soziale Gehirn, Einfluss der Gruppe auf Wahrnehmung und Entscheidung. *(Seit Dezember 2026 nicht mehr frei zu sehen.)*
-- [Neuromania — le vrai du faux sur votre cerveau](https://www.youtube.com/watch?v=IylkBawg6yI) — Gespräch über sein zweites Buch und die Grenzen der Hirnforschung (französisch).
-- [Votre cerveau vous joue des tours — Conférence](https://www.youtube.com/watch?v=DgtbyX68N0c) — Vortrag über die Rolle des Zweifels in der Entscheidungsfindung (französisch).
+- [Bin ich mein Hirn?](https://www.youtube.com/watch?v=jR-aoAsrAmg) — ARTE, *Offene Ideen*, 2022, 21 Minuten, deutsch. Moukheiber über die Neuro-Mode; der kürzeste Weg zu seinem zweiten Thema.
+- [Pourquoi tu fais plus confiance à une IA qu'à un humain](https://www.youtube.com/watch?v=IDpdBH3xWgs) — Trench Tech, September 2026, eine Stunde, französisch. Warum wir Menschen misstrauen können und Maschinen kaum.
+- [Neuromania — le vrai du faux sur votre cerveau](https://www.youtube.com/watch?v=IylkBawg6yI) — Gespräch über das Buch, französisch.
+- [Votre cerveau vous joue des tours](https://www.youtube.com/watch?v=DgtbyX68N0c) — Vortrag über den Zweifel beim Entscheiden, französisch.
+- *Wie unser Gehirn uns austrickst* — ARTE, zwei Teile, 2026. Auf Deutsch nicht mehr zu sehen; die französische Fassung verleiht [ARTE für 4,99 Euro](https://vod.arte.tv/detail/notre-cerveau-nous-joue-des-tours) (Stand 23.12.2026).
 
 ---
 
 ## Kernthesen
 
-1. **Das Gehirn konstruiert Realität, es bildet sie nicht ab.** Wahrnehmung ist aktive Rekonstruktion — das Gehirn füllt Lücken, rät voraus, glättet. Was wir für die Welt halten, ist ein ständig aktualisiertes Modell der Welt.
-2. **Kognitive Verzerrungen sind Feature, kein Bug.** Die mentalen Abkürzungen (Heuristiken), die uns in die Irre führen, sind zugleich die, die uns überhaupt handlungsfähig machen. Sie sind keine Fehler des Systems, sondern sein Funktionsprinzip.
-3. **Gegen die „Neuromania".** Nicht jedes menschliche Problem lässt sich auf ein Individuum und sein Gehirn reduzieren. Hirnscans erklären weniger, als das populäre Reden über sie behauptet — Moukheiber zieht scharf die Grenze zwischen belegter Forschung und Neuromythos.
-4. **Mentale Gesundheit braucht Kontext, nicht nur Neurochemie.** Wer psychisches Leiden allein im Gehirn verortet, blendet das Soziale, das Politische, das Biografische aus. Der Mensch ist ein hochsoziales Wesen; sein Denken ist auf die anderen abgestimmt.
-5. **Metakognition ist übbar.** Weil wir wissen können, *wie* unser Denken sich täuscht, können wir den Zweifel kultivieren und geistig beweglich bleiben — die eigentliche Mission von Chiasma.
+1. **Das Gehirn bildet die Welt nicht ab, es ergänzt sie.** Was die Sinne liefern, ist lückenhaft; den Rest steuern Erfahrung und Erwartung bei. Das ist der Ausgangspunkt der [[Albert Moukheiber — Mein Hirn und ich|ARTE-Dokumentation]].
+
+2. **Verzerrungen helfen und schaden, je nach Lage.** Dieselbe Abkürzung im Denken, die im Alltag schnell zum Ziel führt, führt anderswo in die Irre. Frei davon zu sein, hält er weder für möglich noch für wünschenswert. Wie weit man sie als Erbe der Evolution lesen darf, ist umstritten (→ [[Albert Moukheiber — Mein Hirn und ich#Faktencheck|Faktencheck]]).
+
+3. **Man kann den eigenen Gedanken zusehen.** Seinen Mustern entkommt man damit nicht, sagt er im Film. Man kann aber innehalten und fragen: *„Wie viel Automatismus gestatte ich mir? Denn dieses Maß bestimmt meine Freiheit.“* (→ [[Albert Moukheiber — Mein Hirn und ich#Metakognition: Der Moment zwischen Reiz und Reaktion|Metakognition]])
+
+4. **Ein Korrelat ist keine Ursache.** Dass zwei Dinge zusammen auftreten, sagt noch nicht, dass eines das andere bewirkt. Schon die Messung ist künstlich: Wer für einen Versuch im lauten Hirnscanner durch Facebook scrolle, tue etwas anderes als jemand, der zu Hause mit Chips und Freunden auf dem Sofa sitzt. [▶ 8:51](https://www.youtube.com/watch?v=jR-aoAsrAmg&t=531) Dass eine Region im Gehirn aufleuchtet, erkläre wenig: *„Es ist reine Tautologie zu sagen, wir haben im Gehirn eine Zone für dies und das gefunden.“* [▶ 9:57](https://www.youtube.com/watch?v=jR-aoAsrAmg&t=597) Alles, was Menschen tun, habe schließlich irgendwo im Gehirn seinen Ort.
+
+5. **Der Blick aufs Gehirn macht das System unsichtbar.** Wer Verhalten nur beim Einzelnen sucht, bei seinen Botenstoffen oder Denkfehlern, lädt ihm die Verantwortung auf und nimmt sie ihm zugleich ab: Schuld hat dann das Gehirn. Er nennt das den *„Irrtum über die einzige Ursache“*. [▶ 17:46](https://www.youtube.com/watch?v=jR-aoAsrAmg&t=1066) In einem Satz: „Wir sind nicht unser Gehirn, wir sind ein Gehirn, in einem Körper, in einer Umgebung.“ (Télérama 2026, unsere Übersetzung)
+
+6. **Misstrauen haben wir für Menschen gelernt, für Maschinen nicht.** Dass andere lügen können, wissen wir seit der Kindheit. Bei Thermometer und Metermaß brauchten wir diese Vorsicht nie. [▶ 4:05](https://www.youtube.com/watch?v=IDpdBH3xWgs&t=245) Nun müssten wir sie auf die KI übertragen, *„das Problem ist, dass man so etwas nicht verordnen kann“*. [▶ 8:12](https://www.youtube.com/watch?v=IDpdBH3xWgs&t=492) Aufklärung allein hält er für *„sehr, sehr weit davon entfernt, auszureichen“*; sie schiebe die Last wieder auf den Einzelnen. [▶ 51:54](https://www.youtube.com/watch?v=IDpdBH3xWgs&t=3114) (unsere Übersetzung) Das sagt einer, der selbst ein Kollektiv zur Aufklärung mitgegründet hat. Für die Lösungen, sagt er offen, sei er nicht der Fachmann. [▶ 33:40](https://www.youtube.com/watch?v=IDpdBH3xWgs&t=2020)
+
+> [!question] Weitergedacht
+> Er warnt davor, menschliche Schwierigkeiten dem Gehirn zuzuschreiben, und wird mit Filmen und Büchern bekannt, in denen *das Gehirn* uns austrickst. *Lässt sich ein Bild bekämpfen, das man selbst so gern benutzt, oder ist gerade das die ehrlichste Stelle, um es zu tun?*
 
 ---
 
 ## Verbindungen zu anderen Denkern
 
-### → [[DenkerVita/Claus-Christian Carbon|Claus-Christian Carbon]]
-Der engste Fachverwandte — Carbon erforscht Wahrnehmung als aktiven Konstruktionsprozess und die Verlässlichkeit optischer wie kognitiver Täuschungen. Genau Moukheibers Kernthese, dass das Gehirn Realität rekonstruiert statt abbildet, ist Carbons empirisches Alltagsgeschäft. Zwei Zugänge zur selben Einsicht: der Wahrnehmungspsychologe im Labor, der Kliniker mit dem Zaubertrick.
-
-### → [[DenkerVita/Barbara Tversky|Barbara Tversky]]
-Tversky zeigt, wie Denken aus Wahrnehmung und Bewegung im Raum hervorgeht — das Gehirn als handelndes, nicht bloß empfangendes Organ. Das flankiert Moukheibers Vorhersagegehirn: Kognition ist keine passive Abbildung, sondern ein aktives, verkörpertes Modellieren der Welt.
-
-### → [[DenkerVita/Rebecca Boehme|Rebecca Böhme]]
-Böhme arbeitet an der Schnittstelle von Neurowissenschaft, Selbstwahrnehmung und dem sozialen Körper — und teilt Moukheibers Skepsis gegen die vorschnelle Reduktion des Menschen auf Hirnprozesse. Beide erinnern daran, dass mentale Gesundheit Kontext braucht, nicht nur Neurochemie; ihre gemeinsame Front ist die gegen die „Neuromania".
-
 ### → [[DenkerVita/Liya Yu|Liya Yu]]
-Yu überträgt die Neurowissenschaft ins Politische — wie Gehirne Gruppen bilden, dehumanisieren, sich abgrenzen. Das verlängert Moukheibers zweites Buch (das soziale Gehirn) in die Machtfrage: Wo er die Gruppeneinflüsse auf Wahrnehmung beschreibt, fragt Yu nach ihren politischen Folgen. Verwandte Werkzeuge, verschiedene Reichweite.
+Verwandtes Werkzeug, andere Reichweite. Die Politologin Liya Yu nimmt die Hirnforschung mit in die Politik und will Gesellschaften so bauen, dass unser Gehirn die anderen als Menschen sieht. Moukheiber erklärt das soziale Gehirn ebenso gern, fragt aber auch, was man übersieht, wenn man politische Fragen beim Gehirn sucht.
 
 ### → [[DenkerVita/Jonathan Haidt|Jonathan Haidt]]
-Beide beschreiben den Menschen als primär intuitiv-vorurteilendes Wesen, dessen bewusste Vernunft oft nachträglich rationalisiert. Haidts moralische Intuitionen sind Moukheibers kognitive Verzerrungen im ethischen Feld — Feature, nicht Bug. Wo sie sich reiben: Haidt zieht daraus große kulturkritische Thesen, wo Moukheiber gerade vor der Überdehnung solcher Hirn-Erklärungen warnt.
+Haidt vergleicht den Menschen mit einem Reiter auf einem Elefanten: Die Vernunft hält die Zügel, entschieden hat das Gefühl. Moukheiber zeigt an Sinnestäuschungen etwas Ähnliches, so unsere Lesart. Haidt baut daraus große Thesen über Politik und Jugend, Moukheiber misstraut Erklärungen mit nur einer Ursache.
 
-### → [[DenkerVita/André Zimpel|André Zimpel]]
-Zimpels Neurodiversität ergänzt Moukheibers These, dass Verzerrungen Funktionsprinzip statt Defekt sind — auf die Vielfalt der Gehirne übertragen: Abweichung ist nicht Fehler, sondern Variation. Beide misstrauen der Norm-Erzählung darüber, wie ein Gehirn „richtig" zu funktionieren habe.
+### → [[DenkerVita/Claus-Christian Carbon|Claus-Christian Carbon]]
+Der nächste Fachverwandte. Auch der Psychologe Carbon beschreibt Sehen als Deuten: Lücken füllt das Gehirn mit dem Wahrscheinlichen. Er kommt von der Kunst und der Ästhetik, Moukheiber aus der Klinik.
 
 ### → [[DenkerVita/Aileen Oeberst|Aileen Oeberst]]
-Beide wollen, dass man den eigenen Überzeugungen auf die Finger schaut, so unsere Brücke. Moukheiber hält den Zweifel an sich selbst für übbar. Oeberst, Sozialpsychologin, setzt auf eine einfache Technik: gezielt nach dem fragen, was gegen die eigene Überzeugung spricht.
+Beide wollen, dass wir den eigenen Überzeugungen auf die Finger schauen, so unsere Brücke. Die Sozialpsychologin Oeberst setzt auf eine einfache Technik: gezielt nach dem fragen, was dagegen spricht.
 
 ### → [[DenkerVita/Hélène Landemore|Hélène Landemore]]
-
-Sie macht aus der Klugheit der Gruppe ein Argument für das Los. Beim französischen Konvent zum Lebensende, den die ARTE-Dokumentation als Beispiel nennt, saß sie im Leitungsgremium.
+Sie macht aus der Klugheit der Gruppe ein Argument für das Los. Beim französischen Konvent zum Lebensende, den der ARTE-Film als Beispiel nennt, saß sie im Leitungsgremium.
 
 ---
 
 ## Gedankenwelten-Notes
 
-- [[Albert Moukheiber — Mein Hirn und ich]] — ARTE-Doku (1/2): kognitive Verzerrungen, Vorhersagegehirn, A-priori-Annahmen
-- [[Albert Moukheiber — Mein Hirn und die anderen]] — ARTE-Doku (2/2): das soziale Gehirn, Schwarmdenken, Gruppeneinfluss
+- [[Albert Moukheiber — Mein Hirn und ich]] — Teil 1: wie das Gehirn ergänzt, vorhersagt und abkürzt
+- [[Albert Moukheiber — Mein Hirn und die anderen]] — Teil 2: wie die anderen unser Denken formen, zum Guten und zum Schlechten

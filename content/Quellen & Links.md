@@ -3529,7 +3529,8 @@ tags:
 
 | | |
 |---|---|
-| **Vortrag / Video** | [Wie unser Gehirn uns austrickst (2/2) — ARTE-Doku](https://www.youtube.com/watch?v=-WU3_5S1NYI) |
+| **Vortrag / Video** | [Wie unser Gehirn uns austrickst (2/2) — ARTE-Doku](https://www.youtube.com/watch?v=-WU3_5S1NYI) (inzwischen privat, Stand 23.12.2026) |
+| **Film heute** | [*Notre cerveau nous joue des tours*, ARTE VOD, französisch, 4,99 €](https://vod.arte.tv/detail/notre-cerveau-nous-joue-des-tours) |
 | **Notiz** | [[Albert Moukheiber — Mein Hirn und die anderen]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Moukheiber_Hirn_Anderen_Transkript.txt` |
 
@@ -3539,7 +3540,10 @@ tags:
 
 | | |
 |---|---|
-| **Vortrag / Video** | [Wie unser Gehirn uns austrickst — ARTE-Doku (1/2)](https://www.youtube.com/watch?v=dJpKtebSDkI) |
+| **Vortrag / Video** | [Wie unser Gehirn uns austrickst — ARTE-Doku (1/2)](https://www.youtube.com/watch?v=dJpKtebSDkI) (inzwischen privat, Stand 23.12.2026) |
+| **Film heute** | [*Notre cerveau nous joue des tours*, ARTE VOD, französisch, 4,99 €](https://vod.arte.tv/detail/notre-cerveau-nous-joue-des-tours) |
+| **Buch** | *Fake Brain* (Goldmann, 2021) |
+| **Weitere Videos** | [Bin ich mein Hirn? (ARTE, 2022)](https://www.youtube.com/watch?v=jR-aoAsrAmg) · [Trench Tech, September 2026, französisch](https://www.youtube.com/watch?v=IDpdBH3xWgs) |
 | **Notiz** | [[Albert Moukheiber — Mein Hirn und ich]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Moukheiber_Gehirn_Transkript.txt` |
 

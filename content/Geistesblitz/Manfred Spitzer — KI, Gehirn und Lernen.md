@@ -351,7 +351,7 @@ Spitzers „künstliche Intuition“ hat in Hintons „dark knowledge“ ihr tec
 
 ## Verbindung zu [[Albert Moukheiber — Mein Hirn und die anderen]]
 
-Moukheibers Teil 2 ergänzt Spitzers KI-Skepsis um die soziale Dimension: Laurence Devillers zeigt, dass Kinder Robotern mehr vertrauen als Menschen — und dass KI soziale Funktionen übernimmt, ohne die kognitiven Konsequenzen zu tragen. Spitzer befürchtet kognitive Atrophie durch Auslagerung; Moukheiber zeigt, dass dabei auch Vertrauensinfrastruktur und soziale Kognition beschädigt werden.
+Moukheibers Teil 2 ergänzt Spitzers KI-Skepsis um die soziale Dimension: In Laurence Devillers' Versuch ließen sich Kinder von einem Roboter leichter umstimmen als von einem Menschen. Über viele Studien hinweg zeigt sich ein solcher Vorzug bei Kindern allerdings nicht. Spitzer befürchtet kognitive Atrophie durch Auslagerung; Moukheiber zeigt, dass dabei auch Vertrauensinfrastruktur und soziale Kognition beschädigt werden.
 
 ## Verbindung zu [[Albert Moukheiber — Mein Hirn und ich]]
 

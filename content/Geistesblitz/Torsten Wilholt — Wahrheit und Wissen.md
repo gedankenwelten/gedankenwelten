@@ -253,7 +253,7 @@ Callard und Wilholt ziehen dieselbe Linie aus zwei Richtungen. Bei Callard ist d
 
 ### → [[Albert Moukheiber — Mein Hirn und die anderen]]
 
-Was Wilholt als vierte Wissensquelle einführt, die Mitteilung anderer, beschreibt Moukheiber von der Kognitionsforschung her als epistemische Abhängigkeit, auf der Kultur und Wissenschaft ruhen. Bachelards Formel „gegen sein Gehirn denken, mit dem Gehirn der anderen“ ist die Kurzfassung einer sozialen Erkenntnistheorie. Moukheiber schärft den Punkt für die Gegenwart: Unsere Mechanismen, Vertrauen zu kalibrieren, sind für Menschen gebaut und versagen vor Maschinen, die wie verlässliche Gesprächspartner wirken.
+Was Wilholt als vierte Wissensquelle einführt, die Mitteilung anderer, beschreibt Moukheiber von der Kognitionsforschung her als soziales Lernen, für das Vertrauen die Schlüsselrolle spielt. Seine Formel, „gegen sein Gehirn zu denken mit dem Gehirn der anderen“, die er Bachelard zuschreibt, lesen wir als Kurzfassung einer sozialen Erkenntnistheorie. Moukheiber schärft den Punkt für die Gegenwart: Unsere Mechanismen, Vertrauen zu kalibrieren, sind für Menschen gebaut und versagen vor Maschinen, die wie verlässliche Gesprächspartner wirken.
 
 ### → [[Ken Ono — Wenn das Wissen billig wird]]
 

@@ -120,7 +120,7 @@ Wilholt ist kein politischer Autor im Sinn einer Parteinahme, doch seine Philoso
 
 - [[DenkerVita/Rene Descartes|René Descartes]] — Wilholt liest den Traum und den bösen Dämon als Prüfsteine, nicht als Bekenntnis zum Skeptizismus. Der kartesische Maßstab der Gewissheit ist für ihn zugleich die Falle, in der der naive Skeptiker landet.
 - [[DenkerVita/Agnes Callard|Agnes Callard]] — Callards sokratisches Nichtwissen und Wilholts Fallibilismus ziehen dieselbe Linie: Die Möglichkeit des Irrtums hebt Wissen nicht auf, sie treibt die Suche an.
-- [[DenkerVita/Albert Moukheiber|Albert Moukheiber]] — Die epistemische Abhängigkeit, die Moukheiber aus der Kognitionsforschung beschreibt, ist Wilholts soziale Erkenntnistheorie von der anderen Seite her gesehen.
+- [[DenkerVita/Albert Moukheiber|Albert Moukheiber]] — Dass wir das meiste von anderen lernen und dafür vertrauen müssen, beschreibt Moukheiber aus der Kognitionsforschung. Wir lesen es als Wilholts soziale Erkenntnistheorie, von der anderen Seite her gesehen.
 - [[DenkerVita/Aladin El-Mafaalani|Aladin El-Mafaalani]] — Konstruktives und destruktives Misstrauen übersetzen die Trennung von Fallibilismus und Skeptizismus in die Politik; wo Vertrauen zerfällt, verliert eine Gesellschaft eine Wissensquelle.
 - [[DenkerVita/Ken Ono|Ken Ono]] — Wenn Maschinen richtige Antworten billig machen, wird Wilholts Frage nach der Verlässlichkeit des Weges zur knappen Ware.
 - [[DenkerVita/Juergen Kornmeier|Jürgen Kornmeier]] — gelebter Fallibilismus („Ich glaube nichts, halte aber alles für möglich“) und zugleich ein Fall für Wilholts Frage, wo eine sonst verlässliche Quelle ihre blinde Stelle hat.

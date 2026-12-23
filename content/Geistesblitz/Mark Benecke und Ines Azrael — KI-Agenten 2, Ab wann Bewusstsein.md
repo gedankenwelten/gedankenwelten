@@ -309,7 +309,7 @@ Die Gegenstimme zu Marks Schluss. Wo Mark sagt, man könne es nicht mehr untersc
 
 Ines' Golem, gemocht wie ein Kuscheltier und doch kein Lebewesen, ist Misselhorns These im Kleinen: Unsere Empathie mit Maschinen ist eine Illusion wie eine optische Täuschung, die bleibt, obwohl wir es besser wissen, und sie zählt trotzdem moralisch, weil wer eine Maschine quält, die eigene Empathie beschädigt. Das ist auch ein Argument gegen Marks „Folterkammer“, das ohne jede Antwort auf die Bewusstseinsfrage auskommt. Die Philosophin bleibt dabei, dass Maschinen rechnen und nicht denken, genau der Satz, gegen den Mark sich auflehnt.
 
-### → [[Geistesblitz/Albert Moukheiber — Mein Hirn und die anderen#11. KI und das Ende des kalibrierten Vertrauens|Albert Moukheiber — KI und das Ende des kalibrierten Vertrauens]]
+### → [[Geistesblitz/Albert Moukheiber — Mein Hirn und die anderen#Vertrauen wir der Maschine zu leicht?|Albert Moukheiber — Vertrauen wir der Maschine zu leicht?]]
 
 Der Neurowissenschaftler Albert Moukheiber erinnert daran, dass wir unseren Werkzeugen bisher blind vertrauen konnten, dem Taschenrechner, dem Tacho, dem Navi, weil sie verlässlich waren. KI ist das nicht, sie antwortet mit Wahrscheinlichkeiten, und wir müssten erst lernen, ihre Zuverlässigkeit zu bewerten. Ines' Szene beim Bäcker ist der Alltagsfall: Eine Antwort zu veganen Brezeln klingt gleich sicher, ob die KI etwas weiß oder nicht.
 

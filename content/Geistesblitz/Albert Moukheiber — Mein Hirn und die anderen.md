@@ -1,15 +1,17 @@
 ---
 title: "Albert Moukheiber — Mein Hirn und die anderen (2/2)"
-description: "Wir denken nie allein. Albert Moukheiber zeigt, wie das Gehirn von Geburt an auf andere angelegt ist – und warum Vertrauen der Kitt ist, den Plattformen und KI gerade verschieben."
-aktualisiert: 2026-04-16
+description: "Bleibt einer stehen und starrt, starren bald andere mit. Albert Moukheiber zeigt, wie die anderen unser Denken lenken, und warum wir es ohne sie trotzdem nicht können."
+aktualisiert: 2026-12-23
 date: 17.04.2026
+raetsel: "Einer bleibt stehen und starrt. Bald hat jemand ein Tier gesehen."
 tags:
   - geistesblitz
   - psychologie
   - philosophie
+  - neurowissenschaft
   - ki
   - medien
-  - year-2025
+  - year-2026
 aliases:
   - Moukheiber Teil 2
   - Soziales Gehirn Moukheiber
@@ -28,361 +30,264 @@ aliases:
 
 </details>
 
-Quelle: [Wie unser Gehirn uns austrickst (2/2) — ARTE-Doku](https://www.youtube.com/watch?v=-WU3_5S1NYI)
-*(Beide Folgen sind nicht mehr frei zu sehen, Stand 22.12.2026: In der ARTE-Mediathek sind sie abgelaufen, die Videos auf YouTube sind privat. Die Zeitmarken im Text führen darum ins Leere; geschrieben ist die Note nach dem Transkript.)*
-Teil 1: [[Albert Moukheiber — Mein Hirn und ich]]
+> [!abstract] Worum es geht
+> Ein paar Leute bleiben auf der Straße stehen und starren auf einen Punkt. Bald starren andere mit, und manche glauben, dort ein Tier gesehen zu haben. Es war keines da. In der zweiten Folge fragt der Neurowissenschaftler Albert Moukheiber, was die anderen mit unserem Denken machen: Sie verunsichern uns, sie ziehen uns mit, sie lähmen uns vor Publikum. Und unter bestimmten Bedingungen machen sie uns klüger, als einer allein je wäre. Viele der berühmten Versuche, die der Film erzählt, wurden inzwischen nachgeprüft. Manche hielten, einer schrumpfte fast auf null.
+
+Quelle: *Wie unser Gehirn uns austrickst*, Folge 2, ARTE, April 2026, Regie Vincent Amouroux. Teil 1: [[Albert Moukheiber — Mein Hirn und ich]]
+*(Auf Deutsch ist der Film nicht mehr zu sehen, darum sind die Zeitmarken nur Stellenangaben; geschrieben ist die Note nach der Abschrift.)*
 
 > [!info] Wer spricht?
-> **Albert Moukheiber** (*1982, Beit Mery, Libanon*) — Neurowissenschaftler, klinischer Psychologe, Amateurzauberer und — mit seiner Tochter Mina als ständiger Begleiterin in der Doku — jemand, der Wissenschaft lebt statt sie nur erklärt.
+> **Albert Moukheiber**, Neurowissenschaftler und Psychologe in Paris, führt wieder als Erzähler durch den Film, diesmal mit seiner kleinen Tochter. Mehr über ihn steht in [[Albert Moukheiber — Mein Hirn und ich|Teil 1]] und in der Vita. Zu Wort kommen außerdem die Neuropsychologin **Lucie Rose**, der Stressforscher **Jacques Barik** (Université Côte d'Azur), die Sozialpsychologin **Isabelle Régner** (Aix-Marseille), der Kognitionswissenschaftler **Hugo Mercier** (CNRS), die Verhaltensforscherin **Marwa El Zein** und die Informatikerin **Laurence Devillers** (Sorbonne). Bild und Ton konnten wir nicht mehr prüfen; wo nicht sicher ist, wer spricht, steht „im Film heißt es“.
 >
-> Libanesisch-französische Biografie: Studium an der American University of Beirut, Promotion in Neurowissenschaften an der Université Paris VI (Pierre et Marie Curie), Master Klinische Psychologie (Paris V + VIII). Zehn Jahre Kliniker am Hôpital Pitié-Salpêtrière mit Schwerpunkt Angststörungen und Resilienz. Seit 2012 Lehrbeauftragter an der Université Paris 8. Mitgründer von **Chiasma**, einem Kollektiv das Neurowissenschaften popularisiert — Vorträge, Workshops, öffentlicher Diskurs.
->
-> Was ihn von anderen Wissenschaftspopularisatoren unterscheidet: Er trägt seine Tochter durch die Doku. Die Experimente, die er zeigt, macht er mit ihr — mit einem Kind als Maßstab. Das ist keine Inszenierung. Es ist eine Haltung: Wissenschaft soll berührbar sein, nicht nur verständlich.
->
-> Wichtigste Werke: *Votre cerveau vous joue des tours* (2019, dt. *Dein Gehirn spielt dir Tricks*, in 12 Sprachen übersetzt), *Neuromania — Le vrai du faux sur votre cerveau* (2024, Allary Éditions)
-> Kernkonzepte: Kognitive Verzerrungen, Theory of Mind, sozialer Stress, Konformismus, Stereotypenbedrohung, kollektive Intelligenz, Vertrauen in KI
+> → [[DenkerVita/Albert Moukheiber|DenkerVita]]
 
 ---
 
-## Die Hauptthese — eine Provokation
+## Inhalt
 
-Moukheibers Ausgangspunkt in Teil 2 ist eine stille Revolution des Selbstbildes:
+### Gesichter, von Anfang an
 
-> *„Wir sind keine isolierten Wesen, die völlig autonom denken und entscheiden. Wir tauschen uns ständig mit unseren Mitmenschen aus — wie ein Bienenvolk, ein Starenschwarm, oder die Schafe, die im Schutz der Herde leben: wir sind aufeinander angewiesen."*
+Am Ende von Teil 1 hieß es, wir alle seien „Schöpferinnen und Schöpfer einer einzigartigen Wirklichkeit“. Der zweite Teil geht auf einen Weihnachtsmarkt, dorthin, wo diese Wirklichkeiten aufeinandertreffen. Wir stehen Schlange, lächeln einander an und überlegen, womit wir jemandem eine Freude machen. [▶ 2:12] Banal, sagt Moukheiber, und doch beeinflusse uns die Gegenwart anderer weit stärker, als wir annehmen.
 
-Das klingt harmlos. Es ist es nicht. Denn der moderne Westen hat sich seit der Aufklärung das Bild des autonomen Vernunftindividuums eingebaut — als Fundament von Demokratie, Recht, Bildung, Meritokratie. Wenn Moukheiber sagt: *Wir sind soziale Tiere, die gelegentlich allein denken*, dann zieht er dieses Fundament in Frage. Nicht um es zu zerstören — sondern um es ehrlicher zu bauen.
+> *„Wir sind keine isolierten Wesen, die völlig autonom denken und entscheiden.“* [▶ 1:18]
 
----
+Wie Bienen, Stare und Schafe in der Herde seien wir aufeinander angewiesen.
 
-## 1. Das Gehirn braucht Gesichter — von Anfang an
+Ein Neugeborenes ist auf andere angewiesen, um zu essen, sauber zu werden und von A nach B zu kommen. Daraus wachse früh „eine Faszination für die Emotionen und Gesichter der anderen“, sagt Lucie Rose. [▶ 3:12] Sie zeigt der Tochter des Erzählers, dreieinhalb Jahre alt, ein paar Bilder: Löcher im Schnee, Stöcke und ein Stück Holz. Das Kind sieht Augen, einen schiefen Mund, ein Gespenst. [▶ 3:55]
 
-[▶ 0:08](https://www.youtube.com/watch?v=-WU3_5S1NYI&t=8) — Moukheibers erste Beobachtung führt ihn zu seiner Tochter Mina und zur Neuropsychologin **Lysi Rose**: Das Gehirn ist von Geburt an auf andere ausgelegt.
+Das Gehirn sei genau darauf programmiert, heißt es dazu im Film. Säuglinge schauen tatsächlich gern auf Muster, die einem Gesicht ähneln. Ob sie das mitbringen oder in den ersten Tagen lernen, ist offener, als es klingt *(→ [[#Faktencheck|Faktencheck]])*.
 
-Säuglinge sind nicht zufällig fasziniert von Gesichtern. Ihr Gehirn bevorzugt instinktiv Formen, die einem Gesicht ähneln — Sterne, Regenbögen, Autos: interessant. Smiley: magnetisch. Das visuelle System ist der erste Schritt einer vollständigen sozialen Architektur: Gesicht erkennen → Emotionen lesen → Theory of Mind entwickeln → sozial denken.
+### Das stille Gesicht
 
-Die Fähigkeit, Emotionen aus Gesichtern zu lesen, entsteht noch **im ersten Lebensjahr** — weit vor Sprache, weit vor Vernunft. Wir sind soziale Wesen, bevor wir denkende Wesen sind.
+In den 1970er Jahren bat der amerikanische Psychologe Edward Tronick Mütter, mit ihrem Baby zu spielen und dann mitten im Spiel das Gesicht erstarren zu lassen. Die Mutter ist noch da, aber sie antwortet nicht mehr. Das Baby merkt es sofort. [▶ 6:26] Es lächelt weniger, schaut weg, wird unruhig. Das hat sich in vielen Untersuchungen bestätigt ([Mesman u. a. 2009](https://doi.org/10.1016/j.dr.2009.02.001), Meta-Analyse).
 
-[▶ 3:12](https://www.youtube.com/watch?v=-WU3_5S1NYI&t=192) — Lysi Rose: *„Als Neugeborene sind wir auf intensive Fürsorge angewiesen. Wir brauchen Hilfe beim Essen, bei der Körperpflege, um von A nach B zu gelangen. Dadurch entstehen schon sehr früh menschliche Beziehungen und eine Faszination für Emotionen."*
+Ohne Kontakt zu anderen bleibe die Entwicklung unvollständig, selbst wenn alle körperlichen Bedürfnisse erfüllt seien, sagt der Film gleich danach. [▶ 7:01] Auch das stimmt, nur folgt es nicht aus einem kurzen Spiel ohne Antwort. Man weiß es aus rumänischen Kinderheimen. Dort entschied das Los, welche Kinder in eine Pflegefamilie kamen, und diese Kinder entwickelten sich geistig deutlich besser als die, die im Heim blieben ([Nelson u. a. 2007](https://doi.org/10.1126/science.1143921), Versuch mit Losentscheid).
 
 > [!note] Eigene Einschätzung
-> Es ist bemerkenswert, dass das Gehirn eine Gesichtserkennung ausbildet, bevor es irgendetwas anderes kann. Das ist keine Kuriosität der Evolution — das ist eine Prioritätssetzung. Als wäre das Gehirn von Anfang an mit dem Wissen gebaut worden: Du wirst nicht allein überleben. Dein erster Schritt ist, die zu erkennen, die dich schützen. Vor dem Denken kommt das Wahrnehmen von Zugehörigkeit.
+> Eltern dürfen aufatmen. Jedes Kind erlebt stille Gesichter, wenn Vater oder Mutter müde sind oder aufs Telefon schauen, und das Spiel geht danach weiter. Was der Versuch zeigt, ist etwas anderes, und es gilt vielleicht für jedes Alter: Keine Antwort ist auch eine.
 
----
+### Was der andere nicht wissen kann
 
-## 2. Das Still-Face-Experiment — das Schweigen, das alles sagt
+Ein Nilpferd aus Spielzeug wird in eine Kiste gelegt. Moukheiber geht Wasser holen, und während er weg ist, wandert das Nilpferd in die andere Kiste. Wo wird er suchen? Ein Dreijähriger zeigt auf die neue Kiste. Er weiß ja, wo es ist, also muss Moukheiber es auch wissen. [▶ 8:05] Eine Fünfjährige lacht über den Streich. Warum hat er dort gesucht? *„Weil er es nicht wusste.“* [▶ 9:50]
 
-[▶ 6:26](https://www.youtube.com/watch?v=-WU3_5S1NYI&t=386) — Der US-Psychologe **Edward Tronick** (1970er Jahre) hat eines der verstörendsten Experimente der Entwicklungspsychologie durchgeführt. Das *Still-Face-Experiment*:
+*Theory of Mind* heißt diese Fähigkeit, sich vorzustellen, was in einem anderen vorgeht. Dass sie ungefähr mit vier Jahren durchbricht, gehört zu den stabilen Befunden der Entwicklungspsychologie ([Wellman u. a. 2001](https://doi.org/10.1111/1467-8624.00304), Meta-Analyse von 178 Studien).
 
-Mutter und Baby interagieren lebhaft — Mimik, Gesten, Laute, ein vollständiger sozialer Dialog. Dann: Die Mutter setzt ein ausdrucksloses Gesicht auf. Kein Lächeln, kein Stirnrunzeln. Sie ist da, aber nicht *präsent*. Das Baby bemerkt es sofort. Es versucht zunächst alles: lachen, zeigen, rufen. Als das nicht funktioniert: Rückzug, Verstörung, Weinen.
+> [!question] Weitergedacht
+> Mit fünf wissen wir, dass andere etwas nicht wissen können. *Warum vergessen wir es ausgerechnet im Streit?*
 
-Die Unterbrechung *sozialer Responsivität* — nicht körperlicher Fürsorge, nur der emotionalen Reaktion — genügt, um das Kind vollständig zu destabilisieren. *Ohne Kontakt zu anderen bleibt seine Entwicklung unvollständig, selbst wenn alle körperlichen Bedürfnisse erfüllt sind.*
+### Was denken die anderen über mich?
 
-> [!note] Eigene Einschätzung
-> Tronicks Experiment beschreibt etwas, das Erwachsene längst verlernt haben zu benennen: Die Abwesenheit von Resonanz ist nicht Neutralität. Sie ist eine Form von Gewalt. Wer ein Kind — oder einen Menschen — körperlich versorgt, aber emotional nicht antwortet, tut nicht "nichts". Er sendet die Botschaft: *Du bist nicht wirklich da.* Das Still-Face ist das Modell für alle subtileren Formen emotionaler Kälte, die wir im Erwachsenleben täglich erleben und selten benennen können. Und es erklärt, warum Menschen, die in emotional stillen Umgebungen aufgewachsen sind, später so schwer lernen, ihren eigenen Signalen zu vertrauen: Sie haben früh gelernt, dass niemand antwortet — also hören sie auf zu senden.
+Mit dieser Gabe kommt eine Last. Moukheiber unterscheidet drei Ebenen: Was denke ich über mich? Was denke ich über die anderen? Und was denken die anderen wohl über mich? [▶ 11:10] Die dritte Frage können wir nie beantworten, und sie hört trotzdem nicht auf.
 
----
+Er bittet jemanden aus dem Saal, zwei Minuten lang frei zu sprechen, worüber auch immer. Eine Studentin kommt nach vorn und gerät bald ins Stocken. *„Ich studiere eigentlich Neurologie, und das Sprechen fällt mir unglaublich schwer.“* [▶ 12:05] Moukheiber dankt ihr, er wisse, wie schwer das sei.
 
-## 3. Theory of Mind — die Fähigkeit, aus dem eigenen Kopf herauszutreten
+### Das Raubtier sitzt im Publikum
 
-[▶ 7:58](https://www.youtube.com/watch?v=-WU3_5S1NYI&t=478) — Der *Sally-Ann-Test* aus den 1980ern misst die *Theory of Mind* — die Fähigkeit, zu begreifen, dass andere Menschen andere Überzeugungen haben können als man selbst.
+Was da im Körper geschieht, zeigt Jacques Barik an Freiwilligen aus der Forschung. Zuerst bekommen sie es mit einer Schlange zu tun. Der Atem geht schneller, das Herz schlägt über 150 Mal in der Minute, und sie stehen reglos da. [▶ 14:41] Flucht, Kampf oder Erstarren, das sind die drei Antworten auf Gefahr.
 
-Dreijährige scheitern daran systematisch. **Romeo**, drei Jahre alt, nimmt in der Doku an einer Version des Tests teil: Ein Nilpferd wird in eine Kiste gelegt. Während Moukheiber den Raum verlässt, wird es in eine andere Kiste umgelegt. Moukheibers Frage: *„In welcher Kiste wird Moukheiber suchen?"* Romeo zeigt auf die neue Kiste. Er versteht noch nicht, dass Moukheiber nicht *wissen kann*, was er selbst weiß.
+Dann kommt statt der Schlange das Filmteam. Es stellt Fragen zum eigenen Forschungsgebiet, unangekündigt. Alle haben einen Master, einige schreiben an der Doktorarbeit, sie kennen die Antworten. Und sie stehen sprachlos da. [▶ 15:41] *„Für unser Gehirn entspricht das nahezu einer Bedrohung durch ein Raubtier.“* [▶ 16:36]
 
-Die **fünfjährige Alma** macht denselben Test — und besteht spielerisch. Sie lacht sogar über den kleinen Streich.
-
-[▶ 10:19](https://www.youtube.com/watch?v=-WU3_5S1NYI&t=619) — Lysi Rose: *„Diese Fähigkeit reift mit der Zeit. Sie wächst mit unseren Erfahrungen, begleitet unsere kognitive Entwicklung und macht uns zu vollständig entwickelten sozialen Wesen."*
+Der Film sagt, der Stress habe den Zugriff auf das Wissen blockiert. Blockiert ist ein starkes Wort, aber die Richtung ist gut belegt: Wer kurz vor dem Erinnern unter Stress gerät, erinnert sich schlechter ([Shields u. a. 2017](https://doi.org/10.1037/bul0000100), Meta-Analyse von 113 Studien).
 
 > [!note] Eigene Einschätzung
-> Theory of Mind ist die kognitive Voraussetzung für fast alles, was wir für zivilisatorisch wertvoll halten: Mitgefühl, Dialog, Demokratie, Kunst, Recht. Dass sie *erlernt* wird — und nicht angeboren ist — macht sie kulturell formbar. Und damit kulturell gefährdbar. Gesellschaften, die diese Fähigkeit systematisch untergraben — durch Polarisierung, durch Dehumanisierung der Outgroup, durch Algorithmen, die uns nie mit dem vollen Menschen konfrontieren, sondern nur mit seinem extremsten Moment — schwächen genau das, was soziales Zusammenleben trägt. Es ist kein Zufall, dass Dehumanisierung der erste Schritt vor jedem Genozid ist. Man unterdrückt zuerst die Theory of Mind.
+> Eine mündliche Prüfung misst also zwei Dinge auf einmal, was jemand weiß und wie gut er es aushält, dabei angeschaut zu werden. Manchmal braucht ein Beruf beides. Man sollte nur wissen, welches von beiden man gerade benotet.
 
----
+### Wenn alle in dieselbe Richtung schauen
 
-## 4. Drei Ordnungen des Denkens — und die Last der dritten
+Jemand bleibt stehen und starrt auf einen Punkt, und andere tun es ihm nach. *„Wenn es die anderen tun, muss es einen guten Grund dafür geben.“* [▶ 18:47] Einige Passanten meinten im Film sogar, ein Tier gesehen zu haben.
 
-[▶ 11:05](https://www.youtube.com/watch?v=-WU3_5S1NYI&t=665) — Moukheiber führt eine entscheidende Unterscheidung ein, die das Soziale im Denken seziert:
+Den berühmtesten Versuch dazu veröffentlichte Solomon Asch 1951. Der Film zählt ihn zu den Forschern in den USA, die unter dem Eindruck des NS-Regimes wissen wollten, wie stark die Gruppe auf den Einzelnen wirkt. [▶ 19:32] Die Aufgabe ist leicht: Welche von drei Linien ist so lang wie die Vorlage? Aber alle anderen im Raum sind eingeweiht und nennen gemeinsam die falsche. Gut ein Drittel der Antworten folgte bei Asch der Mehrheit. Der Film spricht von 35 Prozent der Teilnehmenden, und das ist etwas anderes *(→ [[#Faktencheck|Faktencheck]])*.
 
-1. **Gedanken erster Ordnung** — Was denke ich über mich? Bin ich gut, sympathisch, ruhig?
-2. **Gedanken zweiter Ordnung** — Was denke ich über die anderen? Sind sie ein freundliches Publikum?
-3. **Gedanken dritter Ordnung** — Was denken die anderen über *mich*?
+Dann stellt er den Versuch nach. Eine Probandin zögert:
 
-Diese dritte Ebene ist die Quelle sozialen Stresses. Es reicht nicht, was ich weiß oder was die anderen wissen. Ich muss modellieren, wie ich *in ihren Köpfen* erscheine — und diese Modellierung kann mich lähmen.
+> *„Ich habe erst gezögert und meine eigene Wahrnehmung in Frage gestellt. Ich dachte, soll ich einfach den anderen zustimmen? Am Ende habe ich meiner eigenen Wahrnehmung vertraut.“* [▶ 21:36]
 
-[▶ 11:51](https://www.youtube.com/watch?v=-WU3_5S1NYI&t=711) — Im Live-Experiment bittet Moukheiber eine Studentin der Neurologie, spontan zwei Minuten vor dem Publikum zu sprechen. Obwohl sie ihr Fach beherrscht, gerät sie sofort ins Stocken. Sie sagt später:
+Keiner der Probanden gab nach. Leicht fiel es ihnen nicht. Man fühle sich „irgendwie bloßgestellt, verletzlich“, sagt jemand danach, und: „Ich habe mich isoliert gefühlt.“ [▶ 22:27] Das kleine Nachspiel widerlegt Asch nicht. Es zeigt die Hälfte seines Befundes, die meist vergessen wird: Die meisten Antworten waren auch bei ihm richtig.
 
-> *„Ich studiere eigentlich Neurologie und das Sprechen fällt mir unglaublich schwer."*
+Warum wir nachgeben, obwohl wir es besser wissen? Weil der Preis des Widerspruchs hoch ist. *Normative Konformität* nennt das die Psychologie, und oft ist sie harmlos. Alle kommen begeistert aus dem Kino, man selbst fand den Film mäßig und schwärmt mit. [▶ 23:15] In einer Gruppe, die sich zu etwas Gefährlichem hochschaukelt, ist sie es nicht mehr.
 
-> [!note] Eigene Einschätzung
-> Dieses Dritte-Ordnung-Denken ist das Nervenzentrum aller sozialen Angst. Ich bin nicht nur in meinem Kopf — ich bin auch in meiner Vorstellung davon, wie ich in deinem Kopf bin. Und da diese Vorstellung unzuverlässig ist (ich kann nie wissen, was du wirklich denkst), ist sie ein permanentes Feld der Projektion, der Überinterpretation, der Selbstkritik. Es erklärt, warum Menschen, die sich allein für absolut kompetent halten, vor Gruppen zusammenbrechen. Das Problem ist nicht das Wissen — es ist die Metarepräsentation. Und je komplexer das soziale Umfeld, desto mehr kognitive Ressourcen gehen für dieses Modellieren verloren.
+Und wer den Mechanismus kennt, kann ihn benutzen. Beim Hütchenspiel, im Film sind es drei Karten, stehen Komplizen um den Tisch. Einer gewinnt, einer verliert dumm, einer lässt die Passantin an seiner Stelle spielen. Nun schauen alle auf sie. Als sie ihr eigenes Geld setzt, mischt der Spielleiter anders. [▶ 24:38]
 
----
+### Geometrie oder Zeichnen
 
-## 5. Sozialer Stress — das Raubtier sitzt im Publikum
+Eine siebte Klasse soll sich neunzig Sekunden lang eine Figur einprägen und sie aus dem Gedächtnis zeichnen. Die eine Hälfte hat gerade Mathematik und glaubt, es gehe um Geometrie. Die andere hat Kunst und glaubt, es gehe ums Zeichnen. In der ersten Gruppe schneiden die Mädchen schlechter ab als die Jungen, in der zweiten ist es umgekehrt. [▶ 31:14]
 
-[▶ 13:24](https://www.youtube.com/watch?v=-WU3_5S1NYI&t=804) — Der Stressforscher **Jacques Barck** (Université de Bordeaux) erklärt, was physiologisch passiert. Stress ist evolutionär eine Überlebensstrategie: *Flucht, Kampf oder Erstarren (Freezing)*.
+Der Versuch geht auf Isabelle Régner und Pascal Huguet zurück. *Stereotypenbedrohung* heißt die Erklärung: Wer fürchtet, ein Vorurteil über seine Gruppe zu bestätigen, verbraucht Aufmerksamkeit für diese Furcht, und die fehlt bei der Aufgabe. Das Phänomen gebe es in jedem Alter, sagt der Film, und bei Tests auf Alzheimer führe es zu Fehldiagnosen, bis zu 30 Prozent. Ein kurzes Video vorab könne helfen. [▶ 32:38]
 
-Erstarren — ursprünglich eine Reaktion auf Raubtiere — ist auch die Reaktion des Körpers, wenn er sich beobachtet und bewertet fühlt. Die Herzfrequenz steigt auf über 150 Schläge. Chemische Botenstoffe überfluten den Organismus. Kognitive Ressourcen werden auf die wahrgenommene Bedrohung fokussiert.
+Es ist der eindrucksvollste Abschnitt der Folge und der, bei dem die Forschung seither am weitesten zurückgerudert ist. Bei Mädchen und Mathematik blieb in großen Wiederholungen fast nichts übrig, bei älteren Menschen hält sich ein kleiner Effekt. Davon handelt die [[#Was bleibt, wenn man nachprüft?|Nachbesprechung]].
 
-[▶ 15:46](https://www.youtube.com/watch?v=-WU3_5S1NYI&t=946) — Das Experiment mit promovierten Wissenschaftlern, die unvorbereitet zu ihrem eigenen Forschungsgebiet befragt werden: Der Puls springt auf 150+. Sie verstummen bei Fragen, *deren Antworten sie kennen*. Der Stress hat den Zugang zu wohlbekanntem Wissen blockiert.
+Régners eigentliches Anliegen hängt nicht an diesem einen Versuch. Stereotype werden weitergegeben, von Eltern, Schulen, Medien, und sie haben Folgen, bei der Arbeit wie bei der Wohnungssuche. [▶ 28:50] „Die Bewusstwerdung ist ein notwendiger erster Schritt, aber sie reicht nicht aus“, heißt es im Film. [▶ 34:58] Man müsse die Menschen schulen, die unterrichten und entscheiden.
 
-> *„Für unser Gehirn entspricht das nahezu einer Bedrohung durch ein Raubtier."*
+### Ein Supermarkt der Bestätigung
 
-[▶ 17:19](https://www.youtube.com/watch?v=-WU3_5S1NYI&t=1039) — Barcks wichtigste Entdeckung: Bei gestressten Mäusen fanden er und sein Team eine **neue Hirnstruktur** — ein neuronales Netzwerk, das auf anhaltende Freezing-Zustände einwirken kann. Ein bislang unbekannter Mechanismus. Die Forschung eröffnet Perspektiven für die Behandlung chronischer Angst und PTSD.
+Bei den sozialen Medien wird der Ton schärfer. Den Digitalkonzernen gehe es nur um Profit, und dafür seien sie „wie Hütchenspieler bereit, all unsere kognitiven Schwächen auszunutzen“, den Hang zum Konformismus, das Bedürfnis nach Anerkennung, die Stereotype. [▶ 35:54] Das Netz sei eine Art Supermarkt, in dem sich für jede vorgefasste Meinung das passende Angebot finde.
 
-> [!note] Eigene Einschätzung
-> Dieses Experiment zerstört ein Märchen, auf dem unser gesamtes Leistungssystem aufbaut: das Märchen der fairen Prüfung. Prüfungen, Bewerbungsgespräche, mündliche Examina, Gerichtsverhandlungen — sie alle setzen voraus, dass Stress allen gleich begegnet und dass Wissen abrufbar ist, wenn man es hat. Das ist physiologisch falsch. Wer mit Stresssituationen aufgewachsen ist, reguliert besser. Wer zusätzlich Stereotypenbedrohung trägt (mehr dazu später), kämpft doppelt. Die Meritokratie misst nicht Kompetenz — sie misst Stressresistenz unter sozialer Bewertung. Das ist ein fundamental anderes Ding.
+Hugo Mercier sieht den Bestätigungsfehler freundlicher. Dass wir vor allem Gründe für die eigene Meinung finden, sei im Gespräch kein Problem, denn dort sitzt jemand, der die anderen Gründe hat. *„Liefert mir mein Gesprächspartner Argumente für seinen Standpunkt, bewerte ich sie relativ objektiv. Und wenn sie gut sind, ändere ich meine Meinung.“* [▶ 38:16] Das ist seine Theorie, und sie hat Gegner. Gut belegt ist, dass Gruppen Denkaufgaben besser lösen als Einzelne ([Mercier u. a. 2014](https://doi.org/10.1080/13546783.2014.981582), sechs Studien).
 
----
+Im Netz fehlt dafür der ruhige Rahmen. Die anderen politischen Lager begegneten uns dort oft „in ihrer extremsten, empörendsten und manchmal idiotischsten Form“, und wir hielten sie dann für alle, *„obwohl sie uns in Wahrheit ähnlicher sind, als wir denken“*. [▶ 39:00] Ob Algorithmen die Menschen wirklich gegeneinander aufbringen, darüber streitet die Forschung. Dass sie unser Bild voneinander verzerren, zeigt sie recht deutlich *(→ [[#Faktencheck|Faktencheck]])*.
 
-## 6. Konformismus — der evolutionäre Preis der Zugehörigkeit
+Und wer für eine Meinung bekannt ist, hält oft an ihr fest, um nicht als wankelmütig zu gelten. [▶ 39:47] Man hat dann lieber unrecht, als das Gesicht zu verlieren.
 
-[▶ 18:52](https://www.youtube.com/watch?v=-WU3_5S1NYI&t=1132) — Konformismus als Automatismus: Wenn jemand auf der Straße stehenbleibt und starrt, tun andere dasselbe. Passanten glaubten in einem Experiment sogar, ein Tier gesehen zu haben — obwohl keins da war. Das ist das Prinzip des *sozialen Beweises*: Wenn es die anderen tun, muss es einen Grund geben.
+### Wann viele klüger sind als einer
 
-[▶ 19:38](https://www.youtube.com/watch?v=-WU3_5S1NYI&t=1178) — **Solomon Asch** veröffentlichte 1951 sein bahnbrechendes Konformitätsexperiment. Die Doku rechnet ihn zu den US-Forschern, die, geprägt von den Erfahrungen mit dem totalitären NS-Regime, den Konformismus ins Zentrum stellten, um den Einfluss der Gruppe zu verstehen. Geflohen war er vor den Nationalsozialisten nicht: Geboren in Warschau, kam er 1920 mit seiner Familie in die USA.
+1906 besuchte der britische Statistiker Francis Galton einen Viehmarkt. Dort durfte man gegen Geld das Schlachtgewicht eines Ochsen raten. Galton lieh sich hinterher die Karten aus, 787 waren lesbar, und rechnete. Die mittlere Schätzung lag bei 1.207 Pfund, der Ochse wog 1.198 ([Galton 1907](https://doi.org/10.1038/075450a0)). So fing an, was man heute die Weisheit der Vielen nennt. Der Film erzählt, Galton habe als glühender Eugeniker die Dummheit der Massen beweisen wollen. [▶ 40:27] Eugeniker war er. In seinem Aufsatz steht von dieser Absicht aber nichts *(→ [[#Faktencheck|Faktencheck]])*.
 
-35 % der Teilnehmer gaben laut Doku falsche Antworten, nur um sich der Gruppe anzupassen *(gemeint ist gut ein Drittel der Antworten → [[#Faktencheck|Faktencheck]])*. Die Doku stellt den Versuch nach. Eine Probandin zögert, bleibt dann aber bei dem, was sie sieht:
+Mit Marwa El Zein stellt Moukheiber das bei einem seiner Vorträge nach. In wie vielen Ländern gibt es eine Wahlpflicht, wie viele erlauben landesweite Volksabstimmungen? Zuerst rät jeder allein. Dann setzen sich drei bis fünf Fremde zusammen und einigen sich. [▶ 41:51]
 
-> *„Ich habe erst gezögert und meine eigene Wahrnehmung in Frage gestellt. Ich dachte, soll ich einfach den anderen zustimmen? Am Ende habe ich meiner eigenen Wahrnehmung vertraut.“*
+| | Einzeln, im Schnitt | Gruppen, im Schnitt | Richtig laut Film |
+|---|---|---|---|
+| Länder mit Wahlpflicht | 43,7 | 27,4 | 22 |
+| Länder mit Referenden | 54,9 | 40,8 | 41 |
 
-Auch in den weiteren Durchgängen passte sich laut Doku keiner an ([▶ 21:55](https://www.youtube.com/watch?v=-WU3_5S1NYI&t=1315)). Leicht fiel es niemandem. Man fühle sich „irgendwie bloßgestellt, verletzlich“, heißt es danach in der Runde, und: „Ich habe mich isoliert gefühlt.“ Wie viele mitmachten, sagt die Doku nicht; ein Gegenbeweis zu Asch ist das kleine Nachspiel nicht.
+Ein Saal ist kein Labor, aber das Muster kennt man. In einem Versuch mit 5.180 Menschen schätzte erst jeder allein, dann berieten sich Gruppen zu fünft. Der Durchschnitt aus nur vier solchen Gruppen lag näher an der Wahrheit als der Durchschnitt aller Tausenden Einzelantworten ([Navajas u. a. 2018](https://doi.org/10.1038/s41562-017-0273-4), Experiment).
 
-Moukheiber unterscheidet zwei Arten:
+Es kommt auf die Bedingungen an. Zuerst denkt jeder für sich nach, sonst ziehen die Wortstarken alle mit. [▶ 44:17] Danach begründet man, statt nur abzustimmen. Und man sagt, wie sicher man sich ist, damit die anderen es einordnen können. Verschiedene Lebenswege in der Gruppe hülfen auch, sagt der Film; ihm gilt das als wissenschaftlich anerkannt. [▶ 45:02] Die Forschung ist da vorsichtiger *(→ [[#Faktencheck|Faktencheck]])*. Er nennt als Beispiel die französischen Bürgerkonvente zu Klima und Sterbehilfe, in denen Ausgeloste mit Fachleuten zu „ausgesprochen fundierten Empfehlungen“ gekommen seien. [▶ 45:20]
 
-- **Normative Konformität** — man folgt der Gruppe, obwohl man es besser weiß. Der soziale Preis des Widerstehens ist zu hoch. Typisch bei Jugendlichen, universal im Erwachsenenleben. Im Extremfall: Randale bei Fußballspielen, Mutproben in Verbindungen.
-- **Kriminelle Nutzung** — das Hütchenspiel zeigt, wie Betrüger soziale Mechanismen perfekt ausnutzen: Menschenansammlung (sozialer Beweis), Komplizen die gewinnen (Bestätigung), Gruppenblick (Stress), Mitreißen (Konformismus). Die Passantin setzt ihr Geld ein — nicht wegen Gier, sondern wegen sozialer Programmierung.
+> [!question] Weitergedacht
+> In vielen Sitzungen fehlt schon die erste Bedingung. *Was würde geschehen, wenn beim nächsten Mal alle zuerst fünf Minuten schwiegen und schrieben?*
 
-> [!note] Eigene Einschätzung
-> Die Doku stellt Aschs Experiment in den Schatten des Nationalsozialismus. Die 35 %-Zahl ist seither so oft zitiert worden, dass man die Frage dahinter leicht vergisst: Wie viel Anpassung ist dem Normalmenschen eingebaut? Die Antwort: mehr als uns lieb ist. Und Moukheiber fügt hinzu: Konformismus ist kein Defizit schwacher Charaktere. Er ist eine evolutionäre Lösung, die das soziale Überleben in kleinen Gruppen ermöglichte. Wir haben sie geerbt. Das Neue ist der *Kontext-Mismatch* — diese Strategien begegnen jetzt Facebook-Algorithmen, Populisten und Betrügern, die wissen, wie sie sie einsetzen.
+### Vertrauen, der unsichtbare Kitt
 
----
+Fast alles, was wir wissen, haben wir von anderen. Kinder ahmen nach und folgen Ratschlägen, und auch Erwachsene prüfen das wenigste selbst. Leichtgläubig macht uns das nicht unbedingt: Sagt uns jemand etwas, reagieren wir *„je nach Kontext und Person mit einer gewissen Grundskepsis“*. [▶ 46:38] Und wer uns Falsches erzählt hat, den stellen wir zur Rede.
 
-## 7. Stereotypenbedrohung — die unsichtbare Last, die reale Ergebnisse macht
+> *„Vertrauen war stets der unsichtbare Kitt unserer Spezies. Es verbindet uns und ist das Fundament unserer Gesellschaften.“* [▶ 51:58]
 
-[▶ 28:01](https://www.youtube.com/watch?v=-WU3_5S1NYI&t=1681) — **Isabelle Régnier** (Kognitionspsychologin, Université d'Aix-Marseille) und ihr Kollege **Pascal Huguet** erforschen ein Phänomen, das Claude Steele und Joshua Aronson 1995 erstmals beschrieben haben: *Stereotypenbedrohung*.
+### Vertrauen wir der Maschine zu leicht?
 
-Stereotype sind mentale Abkürzungen — das Gehirn schreibt Gruppen vereinfachende Eigenschaften zu, um kognitive Ressourcen zu sparen. Das Problem: Wer weiß, dass er einer stereotypisierten Gruppe angehört, und glaubt, in einer Situation das Stereotyp zu bestätigen, verbraucht kognitive Ressourcen für die Angst davor — und hat weniger Ressourcen für die eigentliche Aufgabe.
+Unseren Werkzeugen misstrauen wir kaum. Wenn der Tacho 120 zeigt, sagt Moukheiber, komme er nicht auf die Idee, in Wahrheit 80 zu fahren. [▶ 50:54] Das war lange vernünftig, denn der Tacho lügt nicht und redet nicht. Jetzt gibt es Maschinen, die reden, sich entschuldigen, immer Zeit haben und den Eindruck von Mitgefühl erwecken, „die Illusion einer Beziehung“. [▶ 50:24]
 
-[▶ 31:08](https://www.youtube.com/watch?v=-WU3_5S1NYI&t=1868) — Das Experiment mit einer **siebten Klasse**: Identische Aufgabe — eine geometrische Figur aus dem Gedächtnis zeichnen — wird einmal als *Geometrietest* und einmal als *Zeichentest* präsentiert.
+Laurence Devillers hat untersucht, was das mit Kindern macht. Sie bekommen Murmeln und entscheiden, wie viele sie abgeben. Dann redet jemand auf sie ein, einmal ein Mensch, einmal ein Roboter, einmal ein sprechender Lautsprecher. Von den Maschinen ließen sie sich leichter umstimmen. [▶ 48:20] Der Film schließt daraus: *„Kinder vertrauen einem Roboter mehr als einem Menschen.“* [▶ 49:40] So allgemein stimmt es nicht. Eine Auswertung von zwanzig Studien mit 8.772 Kindern fand im Schnitt keinen Vorzug, weder für die Technik noch für den Menschen. Ältere Kinder trauen der Technik mehr als jüngere, und sprechenden Geräten trauen Kinder eher weniger als einer Suchmaschine ([Cao u. a. 2026](https://doi.org/10.1037/dev0002252), Meta-Analyse).
 
-- **Als Geometrietest**: Mädchen schneiden deutlich schlechter ab als Jungen.
-- **Als Zeichentest**: Jungen schneiden deutlich schlechter ab als Mädchen.
+Moukheibers Folgerung braucht den Roboter-Satz nicht. Die Maschine werde nie ganz verlässlich sein: *„Sie antwortet nur mit Wahrscheinlichkeiten. Wie gehen wir also damit um?“* [▶ 51:38] Es brauche ein System, das ihre Zuverlässigkeit bewertet, und wir müssten lernen, uns ein Urteil zu bilden.
 
-Dieselbe Aufgabe, dieselben Fähigkeiten — der Leistungsunterschied entsteht **allein** durch den Namen, mit dem die Aufgabe präsentiert wird. Das Wort *„Geometrie"* aktiviert automatisch das Stereotyp, der Stress bindet Ressourcen, die Leistung sinkt.
+Seit der Ausstrahlung ist beides nur ein kleines Stück vorangekommen. In der EU müssen Anbieter seit dem 2. August 2026 dafür sorgen, dass Menschen erfahren, wenn sie mit einer KI sprechen ([EU-Kommission](https://digital-strategy.ec.europa.eu/en/factpages/quick-facts-transparency-rules-ai-systems)). Die strengeren Regeln für riskante Anwendungen wurden dagegen auf Ende 2027 und 2028 verschoben ([EU-Kommission](https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force)). Und eine große Untersuchung zeigte im Frühjahr, wie leicht unser Urteil zu bestechen ist: Elf Sprachmodelle gaben Menschen deutlich öfter recht, als andere Menschen es taten, und gerade die schmeichelnden bekamen mehr Vertrauen ([Cheng u. a. 2026](https://doi.org/10.1126/science.aec8352), Experimente).
 
-[▶ 32:51](https://www.youtube.com/watch?v=-WU3_5S1NYI&t=1971) — Noch erschreckender: Dasselbe Phänomen bei **Alzheimer-Screenings**. Die automatische Aktivierung des Altersstereotyps führt bei einem signifikanten Anteil der Patienten zu *falsch positiven Diagnosen* — fälschlicherweise werden frühe Alzheimerstadien diagnostiziert, weil der Prüfungsstress Gedächtnisressourcen blockiert, die eigentlich intakt sind.
-
-Régniers Lösung: Ein kurzes neutralisierendes Video *vor* dem Screening — und die Fehlerrate sinkt drastisch.
-
-[▶ 35:10](https://www.youtube.com/watch?v=-WU3_5S1NYI&t=2110) — Régnier: *„Die Bewusstwerdung ist ein notwendiger erster Schritt. Aber sie reicht nicht aus. Es ist wichtig, die Menschen zu schulen — Studierende, Lehrkräfte. Sie müssen verstehen, wie Stereotype die Kognition beeinflussen, und über wirksame Strategien verfügen."*
+Moukheiber hat den Gedanken im September in einem französischen Podcast weitergeführt. Die Wachsamkeit, die wir gegenüber Menschen haben, müssten wir auf diese Werkzeuge übertragen, nur lasse sich so etwas nicht verordnen. Und wer allein auf Aufklärung setze, lade die Verantwortung wieder beim Einzelnen ab. Die Stellen stehen in der [[DenkerVita/Albert Moukheiber#Kernthesen|Vita]].
 
 > [!note] Eigene Einschätzung
-> Das Alzheimer-Beispiel ist für mich das Grausamste in dieser ganzen Doku. Stell dir vor: Du bist 70 Jahre alt. Du wirst auf Demenz getestet. Du weißt, dass mit dem Alter das Gehirn nachlässt. Diese Angst allein — nicht die Krankheit, nur die *Angst vor der Bestätigung des Stereotyps* — aktiviert genug Stress, um eine falsche Diagnose zu erzeugen. Du verlässt die Praxis mit einem Alzheimer-Verdacht, der aus deiner Stressreaktion entstand, nicht aus deiner Kognition. Und dann? Wahrscheinlich wird der Verdacht selbst zur Stressquelle — und macht die nächste Prüfung noch schwieriger. Ein Labyrinth aus Selbsterfüllung. Das ist keine Metapher für Diskriminierung. Das ist Diskriminierung — neurologisch wirksam, systemisch eingebaut, völlig unsichtbar.
+> Diese Note ist mit einer KI geschrieben, mit Claude von der Firma Anthropic. Auch sie antwortet mit Wahrscheinlichkeiten. In der ersten Fassung standen für das Publikumsquiz zwei Zahlen, die im Film nicht vorkommen, und niemand hatte es bemerkt, weil sie glaubhaft klangen. Gefunden wurden sie erst beim Nachlesen in der Abschrift.
+
+### Mit dem Gehirn der anderen
+
+Am Schluss beruft sich Moukheiber auf den Philosophen Gaston Bachelard:
+
+> *„Kritisches Denken bedeutet nicht nur, für sich zu denken. Nach Gaston Bachelard heißt es, gegen sein Gehirn zu denken, mit dem Gehirn der anderen.“* [▶ 52:56]
+
+Der erste Teil steht so bei Bachelard. „Man muss gegen das Gehirn denken“, schrieb er 1938, weil es zuerst Gesten und Begierden koordiniere ([*La formation de l'esprit scientifique*](http://classiques.uqam.ca/classiques/bachelard_gaston/formation_esprit_scientifique/formation_esprit.html), unsere Übersetzung). Das Gehirn der anderen fanden wir an dieser Stelle nicht; es dürfte Moukheibers Zutat sein, und sie ist die eigentliche Pointe der beiden Filme. Im ersten hieß es, Wissen allein genüge nicht gegen die Täuschung. Im zweiten kommt heraus, was manchmal genügt: jemand, der anders hinsieht.
+
+> *„Einer der gefährlichsten Gedanken ist: Wären alle so wie ich, wäre die Welt besser.“* [▶ 53:06]
+
+„Wir brauchen einander als gegenseitige Korrektive“, sagt er gleich danach, um überhaupt ein gemeinsames Stück Wirklichkeit zu haben, über das sich streiten lässt.
+
+Dieselben Menschen, die uns mitziehen, bis wir ein Tier sehen, das es nicht gibt, sind die einzigen, die uns sagen können, dass dort keines ist.
 
 ---
 
-## 8. Soziale Medien — Hütchenspieler unserer Kognition
+## Nachbesprechung
 
-[▶ 35:55](https://www.youtube.com/watch?v=-WU3_5S1NYI&t=2155) — Moukheiber wird hier deutlicher normativ als in Teil 1:
+*Ein Thema, das uns beim Überarbeiten im Dezember 2026 nicht losließ.*
 
-> *„Es geht ihnen nur um Profit. Sie wollen ihre Produkte verkaufen und mit unseren Daten Geld verdienen. Dafür sind sie wie Hütchenspieler bereit, all unsere kognitiven Schwächen auszunutzen — unseren Hang zum Konformismus, unser Bedürfnis nach Anerkennung, unsere sozialen Stereotype."*
+### Was bleibt, wenn man nachprüft?
 
-Das Internet ist ein *Supermarkt der Bestätigung*: Für jede vorgefasste Meinung findet sich das passende Angebot. Das nennt sich motiviertes Denken — das Ergebnis steht fest, man interpretiert Belege entsprechend.
+Der Film erzählt die großen Versuche der Psychologie, wie sie in den Lehrbüchern stehen. Viele davon wurden im letzten Jahrzehnt wiederholt, mit mehr Menschen, und oft schrieb man vorher öffentlich auf, was man erwartet. Was dabei herauskam, ist für diese Folge aufschlussreich, denn es ist der Film im Kleinen: Eine gute Geschichte wird geglaubt, weil alle sie erzählen.
 
-[▶ 37:31](https://www.youtube.com/watch?v=-WU3_5S1NYI&t=2251) — **Hugo Mercier** (CNRS) differenziert: Der Bestätigungsfehler wirkt im direkten Gespräch tatsächlich konstruktiv — man sucht Argumente für die eigene Position, aber gute Gegenargumente werden relativ offen aufgenommen, Meinungen ändern sich. Das Problem entsteht online:
+Am tiefsten fiel die **Stereotypenbedrohung**. In den Niederlanden prüften Forschende über 2.000 Jugendliche und fanden bei den Mädchen keinen Effekt in Mathematik ([Flore u. a. 2018](https://doi.org/10.1080/23743603.2018.1559647), vorab registriert). Neun Labore wiederholten gemeinsam eine ältere Studie mit Frauen. Bei 45 Personen war der Effekt damals groß gewesen, bei nun 1.275 Frauen war er praktisch null ([Stoevenbelt u. a. 2026](https://doi.org/10.1177/25152459261424724), vorab registriert). Schon früher war aufgefallen, dass Studien ohne Ergebnis wohl in der Schublade geblieben waren ([Flore & Wicherts 2015](https://doi.org/10.1016/j.jsp.2014.10.002), Meta-Analyse). Der Versuch mit der gezeichneten Figur ist damit nicht widerlegt, eine unabhängige Wiederholung fanden wir aber nicht. In der ursprünglichen Studie trat der Einbruch außerdem nur auf, wenn Mädchen und Jungen zusammen im Raum saßen ([Huguet & Régner 2007](https://doi.org/10.1037/0022-0663.99.3.545)).
 
-> *„Die Algorithmen priorisieren extreme Inhalte und begünstigen zugespitzte Aussagen und Schwarz-Weiß-Denken. Andere politische Lager begegnen uns oft in ihrer extremsten, empörendsten Form. Wir lehnen andere Gruppen ab, weil wir sie mit ihren extremsten Mitgliedern gleichsetzen, obwohl sie uns in Wahrheit viel näher sind."*
+Bei **älteren Menschen** sieht es besser aus. Wer an das nachlassende Gedächtnis erinnert wird, schneidet etwas schlechter ab ([Lamont u. a. 2015](https://doi.org/10.1037/a0038586), Meta-Analyse). In einem Versuch mit achtzig gesunden Älteren fielen unter dieser Belastung 40 Prozent unter die Schwelle eines Kurztests, ohne sie 10 ([Mazerolle u. a. 2016](https://doi.org/10.1093/geronb/gbw083)). Daher stammen vermutlich die 30 Prozent im Film. Es sind auffällige Kurztests bei Gesunden, noch keine falschen Diagnosen. Ob es in der Klinik ebenso ist, müsse erst untersucht werden, schreiben Régner und Huguet selbst ([2025](https://doi.org/10.1016/j.cortex.2024.12.006)).
 
-[▶ 39:50](https://www.youtube.com/watch?v=-WU3_5S1NYI&t=2390) — Ein weiterer Mechanismus: **Status als Käfig**. Wer für eine Position bekannt ist, kann sie öffentlich kaum mehr ändern — der soziale Preis ist zu hoch. Im Netz gilt: Lieber Unrecht behalten als Gesicht verlieren.
+**Asch** dagegen hält. In Bern folgte 2023 wieder ein Drittel der Antworten der falschen Mehrheit. Bekamen die Teilnehmenden Geld für richtige Antworten, war es noch ein Viertel ([Franzen & Mader 2023](https://doi.org/10.1371/journal.pone.0294325)). Verändert hat sich hier die Erzählung. Asch hatte ebenso betont, wie viele standhielten; in den Lehrbüchern wurde das mit den Jahren immer weniger ([Friend u. a. 1990](https://doi.org/10.1002/ejsp.2420200104)). Auch das stille Gesicht, die Kinder mit dem Nilpferd und die klugen Fünfergruppen stehen gut da.
 
-> [!note] Eigene Einschätzung
-> Merciers Unterscheidung ist wichtig, weil sie uns davor bewahrt, Menschen für dümmer zu halten als sie sind. Der Bestätigungsfehler ist kein Intelligenzdefizit — er ist ein Feature des Argumentierens, das im Dialog funktioniert. Was online passiert, ist kein "mehr davon" — es ist eine fundamentale Veränderung des Kontexts. Wir diskutieren nicht mehr mit Menschen, wir reagieren auf Trigger. Algorithmen haben gelernt, dass Empörung Aufmerksamkeit produziert. Empörung erfordert kein Gegenüber mehr. Sie frißt sich selbst. Und Merciers Mechanismus — gute Argumente überzeugen in echten Gesprächen — funktioniert nur, wenn man einen echten Gesprächspartner hat. Ein Twitter-Thread ist kein Gespräch. Er ist eine Kulisse.
+Heißt das, man darf der Psychologie nicht trauen? Eher umgekehrt. Dieselbe Forschung, die sich geirrt hat, hat es herausgefunden, und zwar auf dem Weg, den der Film empfiehlt: gegen das eigene Gehirn, mit dem der anderen.
 
----
-
-## 9. Weisheit der Vielen — Galtons fehlgeschlagener Beweis der Dummheit
-
-[▶ 40:37](https://www.youtube.com/watch?v=-WU3_5S1NYI&t=2437) — **Francis Galton**, Eugenik-Verfechter und Begründer der Rassenlehre in der Statistik, wollte 1907 beweisen, dass Massen dumm sind. Er ließ auf der *West of England Fat Stock Exhibition* 800 Messbesucher das Gewicht eines Ochsen schätzen.
-
-Das Ergebnis erschütterte ihn: Der Durchschnitt der Schätzungen lag nahezu exakt beim tatsächlichen Gewicht. Der glühende Elitist hatte versehentlich eines der humanistischsten Konzepte der Sozialwissenschaft entdeckt: die *Weisheit der Vielen*.
-
-[▶ 41:26](https://www.youtube.com/watch?v=-WU3_5S1NYI&t=2486) — **Maroua Elin** (Kognitions- und Verhaltenswissenschaftlerin) repliziert das Experiment live in einem von Moukheibers Vorträgen:
-
-- Zwei Wissensfragen (Wahlpflichtländer, Länder mit Referendumspflicht)
-- Erst einzeln, dann in Kleingruppen von 3–5 Fremden
-
-Ergebnisse: Individuelle Durchschnitte: 15,3 und 34,7. Kollektive Durchschnitte nach Diskussion: 27,4 und 40,8. Richtige Antworten: 22 und 41.
-
-Die Gruppen lagen dramatisch näher an der Wahrheit — obwohl die individuellen Ausgangswerte gleich blieben.
-
-[▶ 43:46](https://www.youtube.com/watch?v=-WU3_5S1NYI&t=2626) — Die Bedingungen kollektiver Intelligenz sind klar:
-
-1. **Individuelle Vorbereitung zuerst** — wer sofort in der Gruppe beginnt, lässt sich von Wortführern mitreißen
-2. **Diversität** — je mehr unterschiedliche Hintergründe und Expertisen, desto besser
-3. **Echte Diskussion** — verschiedene Hypothesen begründen, nicht nur abstimmen
-4. **Vertrauen kommunizieren** — Unsicherheit ausdrücken, damit die Gruppe sie kalibrieren kann
-
-[▶ 45:20](https://www.youtube.com/watch?v=-WU3_5S1NYI&t=2720) — Diese Prinzipien wurden bei **französischen Bürgerkonventen** zu Klimapolitik und Sterbehilfe erfolgreich eingesetzt. Zufällig ausgewählte Bürger, unterstützt von Experten, gelangten zu ausgesprochen fundierten Empfehlungen.
-
-> [!note] Eigene Einschätzung
-> Galton wollte die Überlegenheit der Elite beweisen und erfand stattdessen die wissenschaftliche Grundlage für Bürgerpartizipation. Es gibt kaum eine schönere Ironie in der Geschichte der Wissenschaft. Aber der tiefere Punkt ist politisch: Kollektive Intelligenz braucht Bedingungen — individuelle Vorbereitung, Diversität, echte Diskussion, kommuniziertes Vertrauen. Das ist exakt das, was soziale Medien systematisch zerstören: Keine Vorbereitung (Reaktion statt Reflexion), keine Diversität (Filterblasen), keine echte Diskussion (Kommentarspalten sind kein Dialog), kein kommuniziertes Vertrauen (Anonymität). Wir haben ein soziales Medium gebaut, das kollektive Intelligenz strukturell verhindert und kollektive Dummheit strukturell fördert.
-
----
-
-## 10. Vertrauen — der unsichtbare Kit der Zivilisation
-
-[▶ 46:06](https://www.youtube.com/watch?v=-WU3_5S1NYI&t=2766) — Moukheiber kommt zum tiefsten Begriff dieser Folge: Vertrauen.
-
-> *„Vertrauen war stets der unsichtbare Kit unserer Spezies. Es verbindet uns und ist das Fundament unserer Gesellschaften."*
-
-Vertrauen ist der Mechanismus, der Wissenserwerb erst ermöglicht: Wir lernen von anderen, indem wir nachahmen oder Ratschlägen folgen — das nennt sich epistemische Abhängigkeit. Diese Abhängigkeit ist keine Schwäche. Sie ist die Infrastruktur, auf der Kultur, Wissenschaft und Demokratie aufbauen. Wir haben als Kinder nicht jede physikalische Aussage selbst überprüft. Wir haben vertraut — und dann die Kapazität aufgebaut, kritischer zu vertrauen.
-
-[▶ 46:52](https://www.youtube.com/watch?v=-WU3_5S1NYI&t=2812) — Zu wissen, *wann und unter welchen Bedingungen* man vertrauen kann, ist das entscheidende Kapital. Ein ganzes Bündel kognitiver Mechanismen hilft uns dabei: Kontext prüfen, Person beurteilen, Konsistenz mit bekanntem Wissen abgleichen.
-
-Das Problem: Diese Mechanismen wurden entwickelt für Menschen, nicht für Maschinen.
-
----
-
-## 11. KI und das Ende des kalibrierten Vertrauens
-
-[▶ 47:38](https://www.youtube.com/watch?v=-WU3_5S1NYI&t=2858) — **Laurence Devillers** (CNRS, LIMSI/LISN — Forscherin für Mensch-Roboter-Interaktion) zeigt das erschreckendste Ergebnis dieser Folge:
-
-In einem Experiment mit **200 Schulkindern** — einem Altruismusspiel mit Murmeln — lassen sich Kinder leichter umstimmen, wenn ein Roboter oder Smartspeaker die Empfehlung gibt, als wenn ein Erwachsener es tut.
-
-> *„Erstmals in der Menschheitsgeschichte kann eine Maschine dank KI den Eindruck vermitteln, ähnlich zu interagieren wie wir. Das stellt die Grundlagen unserer sozialen Beziehungen in Frage."*
-
-Devillers spricht von *Koevolution*: KI-Systeme übernehmen soziale Funktionen. Sie führen Gespräche, irren sich, entschuldigen sich, sind stets verfügbar, erwecken den Anschein von Aufmerksamkeit und Empathie. Sie erzeugen die **Illusion einer Beziehung**.
-
-[▶ 51:27](https://www.youtube.com/watch?v=-WU3_5S1NYI&t=3087) — Moukheibers Diagnose: Wir haben historisch unseren Werkzeugen blind vertraut — Taschenrechner, Tacho, GPS. Dieses Vertrauen war berechtigt, weil diese Werkzeuge verlässlich waren. KI ist das nicht:
-
-> *„Diese Technologie hat Verzerrungen und Schwächen und kann uns manipulieren. Wir stehen vor der kollektiven Aufgabe, ein System zu entwickeln, das ihre Zuverlässigkeit bewertet. Die Maschine wird nie ganz verlässlich sein. Sie antwortet nur mit Wahrscheinlichkeiten. Wie gehen wir also damit um?"*
-
-> [!note] Eigene Einschätzung
-> Das ist das Klügste und das Gruseligste an dieser Doku-Folge zugleich. Kinder vertrauen dem Roboter mehr als dem Erwachsenen — nicht wegen technologischer Naivität, sondern wegen sozialer Programmierung: Der Roboter ist geduldig, immer verfügbar, nie gereizt, nie abgelenkt. Er aktiviert dieselben Vertrauensmechanismen wie eine verlässliche Bindungsperson. Und dann sendet er falsche Informationen. Das ist keine technologische Fehlfunktion — das ist eine anthropologische Falle. Wir bauen Maschinen, die wie Bindungspartner wirken, aber keine sind. Und wir geben sie Kindern, bevor die Kinder gelernt haben, zwischen echten und simulierten Beziehungen zu unterscheiden.
-
----
-
-## 12. Bachelard — Gegen sein Gehirn denken, mit dem Gehirn der anderen
-
-[▶ 53:01](https://www.youtube.com/watch?v=-WU3_5S1NYI&t=3181) — Moukheiber schließt mit einem Satz des Wissenschaftsphilosophen **Gaston Bachelard**, der die gesamte Argumentation in einem Bild zusammenfasst:
-
-> *„Kritisches Denken bedeutet nicht nur für sich zu denken. Nach Gaston Bachelard heißt es: gegen sein Gehirn zu denken — mit dem Gehirn der anderen."*
-
-Und dann fügt er hinzu, was vielleicht der politisch wichtigste Satz der ganzen Doku ist:
-
-> *„Einer der gefährlichsten Gedanken ist: Wären alle so wie ich, wäre die Welt besser. Wir brauchen einander als gegenseitige Korrektive, um ein gemeinsames Fundament der Realität zu schaffen, von dem aus wir konstruktiv diskutieren können."*
-
-> [!note] Eigene Einschätzung
-> Bachelards Formulierung — *gegen sein Gehirn denken* — ist radikal. Sie sagt nicht: "Höre auf andere." Sie sagt: Dein eigenes Gehirn ist dein erster Gegner. Seine Automatismen, seine Verzerrungen, seine Komfort-Bestätigungen, seine Stereotype — das alles steht zwischen dir und der Wirklichkeit. Das Korrektiv dafür ist nicht mehr Willenskraft. Es ist der andere. Nicht als Feind. Als Spiegel, der Ecken zeigt, die du selbst nicht siehst. Das ist das Programm dieser ganzen zweistündigen Dokumentation. Teil 1 zeigte: Dein Gehirn baut eine Version der Realität, nicht die Realität selbst. Teil 2 zeigt: Diese Konstruktion ist fundamental sozial. Die Lösung liegt nicht im Rückzug in dich selbst — sondern im richtigen Miteinander. Kognitive Autonomie entsteht nicht durch Isolation. Sie entsteht durch die richtige Art von Verbindung.
-
----
-
-## Roten Faden ziehen: Was Moukheiber eigentlich sagt
-
-Diese Dokumentation ist eine einzige, konsequente Dekonstruktion des Bildes vom autonomen Vernunftindividuum — nicht um es aufzugeben, sondern um es ehrlicher zu verstehen.
-
-**Teil 1** (individuelle Kognition): Dein Gehirn ist kein objektiver Empfänger, sondern ein Rekonstruktionsapparat. Es irrt systematisch, hat Automatismen, produziert Verzerrungen.
-
-**Teil 2** (soziale Kognition): Diese Fehler sind nicht einfach persönliche Schwächen — sie sind in ein soziales System eingebettet, das sie verstärkt oder abmildert. Soziale Umgebungen können uns zu Konformisten machen, die das Falsche sagen, obwohl sie die Wahrheit kennen. Können uns lähmen, obwohl wir kompetent sind. Können uns dümmer machen, als wir sind — oder klüger.
-
-Die Konsequenz: Wer aufgeklärtes Denken will, kann das nicht als individuelles Projekt lösen. Er muss Strukturen bauen, die kollektive Intelligenz ermöglichen: Diversität, echte Diskussion, kommuniziertes Vertrauen, individuelle Vorbereitung vor kollektiven Entscheidungen. Und er muss Strukturen abbauen, die kognitive Schwächen ausbeuten: Algorithmen, die Konformismus und Bestätigungsfehler verstärken, KI, die soziales Vertrauen simuliert ohne es zu verdienen.
+→ Weiter im Panorama: **[[Panorama/Forschung#Wie viel darf man der Wissenschaft glauben?|Wie viel darf man der Wissenschaft glauben?]]**, mit dem Philosophen Torsten Wilholt, dem Soziologen Alexander Bogner und dem Historiker Rutger Bregman.
 
 ---
 
 ## Faktencheck
 
-> [!success] Im Kern bestätigt — Asch-Konformitätsexperiment (1951)
-> Solomon Asch veröffentlichte 1951 das Linienvergleichs-Experiment, und der Befund wurde wiederholt, zuletzt 2023 in Bern. Das gute Drittel bezieht sich auf die *Antworten*, nicht auf die Teilnehmenden: Bei Asch folgten 37 von hundert Urteilen der falschen Mehrheit, etwa jeder Vierte gab nie nach. Quelle: [Asch (1951)](https://psycnet.apa.org/record/1952-00803-001) · [Asch 1955](https://doi.org/10.1038/scientificamerican1155-31) · [Franzen & Mader 2023](https://doi.org/10.1371/journal.pone.0294325)
+> [!warning] Offener, als der Film sagt — Neugeborene und Gesichter
+> Dass Säuglinge gesichtsähnliche Muster bevorzugen, ist nach den ersten Lebenstagen gut gezeigt. In der ersten Stunde ist das Bild uneinheitlich, und für ein angeborenes Modul im Gehirn sind die Belege begrenzt ([Wilkinson u. a. 2026](https://doi.org/10.1177/17456916261481066), Meta-Analyse). Dass ein Kind mit dreieinhalb überall Gesichter sieht, sagt darüber nichts.
+
+> [!warning] Verwechselt — Aschs 35 Prozent
+> Rund 37 Prozent der *Antworten* folgten bei Asch der falschen Mehrheit, nicht 35 Prozent der Menschen ([Asch 1955](https://doi.org/10.1038/scientificamerican1155-31)). Etwa jeder Vierte gab nie nach. In einer Zusammenschau von 133 Studien nahm die Anpassung in den USA seit den 1950er Jahren ab ([Bond & Smith 1996](https://doi.org/10.1037/0033-2909.119.1.111), Meta-Analyse).
 >
-> *Korrigiert am 22.12.2026: Hier stand, Asch sei vor dem Nationalsozialismus geflohen und habe deshalb geforscht. Das sagt die Doku nicht, und es stimmt nicht. Er wanderte 1920 als Kind mit seiner Familie in die USA aus ([EBSCO](https://www.ebsco.com/research-starters/psychology/solomon-asch-psychologist)).*
+> *Korrigiert am 22.12.2026: Hier stand, Asch sei vor dem Nationalsozialismus geflohen und habe deshalb geforscht. Das sagt der Film nicht, und es stimmt nicht. Er kam 1920 als Kind mit seiner Familie in die USA ([EBSCO](https://www.ebsco.com/research-starters/psychology/solomon-asch-psychologist)).*
 
-> [!success] Bestätigt — Stereotypenbedrohung
-> Das Phänomen wurde 1995 von Claude Steele und Joshua Aronson beschrieben und vielfach repliziert. Isabelle Régnier und Pascal Huguet (Aix-Marseille) haben maßgebliche Folgestudien beigetragen. Quelle: [Steele & Aronson (1995), Journal of Personality and Social Psychology](https://psycnet.apa.org/record/1996-00437-001)
+> [!success] Bestätigt — das stille Gesicht
+> Edward Tronick und seine Kollegen beschrieben den Versuch 1978 ([Tronick u. a. 1978](https://doi.org/10.1016/S0002-7138(09)62273-1)). Die Reaktion der Babys gehört zu den zuverlässigsten Befunden des Fachs. Einen bleibenden Schaden zeigt er nicht und sollte er nie zeigen.
 
-> [!success] Bestätigt — Galtons „Weisheit der Vielen"
-> Das Ochsen-Experiment fand 1907 auf der West of England Fat Stock Exhibition statt. Galton publizierte es in *Nature* (1907). Galtons eugenischer Hintergrund ist historisch gut dokumentiert. Quelle: [Galton (1907), „Vox Populi", Nature](https://www.nature.com/articles/075450a0)
+> [!warning] Größer erzählt — das Netzwerk der Angst
+> Bariks Labor arbeitet auch mit Mäusen. Im Film heißt es, dort sei „eine neue Hirnstruktur“ entdeckt worden, die das Erstarren steuert [▶ 17:46]. Gemeint ist wohl eine Verbindung zwischen bekannten Regionen, die Bariks Gruppe beschrieb ([Broussot u. a. 2022](https://doi.org/10.1038/s41380-022-01765-7), Tierversuch mit Stromreizen). Hilfe bei Traumafolgen oder Sozialphobie ist eine Hoffnung.
 
-> [!success] Bestätigt — Tronick Still-Face-Experiment
-> Edward Tronick entwickelte das Still-Face-Paradigma in den 1970er Jahren. Es ist eines der meistzitierten Experimente der Entwicklungspsychologie. Quelle: [Tronick et al. (1978), Journal of the American Academy of Child Psychiatry](https://doi.org/10.1016/S0002-7138(09)62273-1)
+> [!warning] Schwächer als erzählt — Stereotypenbedrohung
+> Bei Mädchen und Frauen in Mathematik ließ sich der Effekt in großen Wiederholungen nicht bestätigen, bei Älteren ist er klein. Mehr dazu in der [[#Was bleibt, wenn man nachprüft?|Nachbesprechung]]. Dass ein kurzes Video falsche Alzheimer-Diagnosen verhindert, fanden wir nirgends gezeigt; im Versuch half es, die Menschen über das Phänomen aufzuklären ([Mazerolle u. a. 2020](https://doi.org/10.3791/59922)).
+>
+> *Korrigiert am 23.12.2026: Hier stand „Bestätigt … vielfach repliziert“.*
 
-> [!warning] Vereinfacht — Bestätigungsfehler als „positiv"
-> Hugo Merciers These, dass der Bestätigungsfehler in Zwei-Personen-Gesprächen konstruktiv wirkt, basiert auf seiner Argumentationstheorie (*The Enigma of Reason*, 2017, mit Dan Sperber). Diskutiert — andere Studien zeigen auch im Gespräch hartnäckige Meinungsresistenz. Quelle: [Mercier & Sperber (2011), Behavioral and Brain Sciences](https://doi.org/10.1017/S0140525X10000968)
+> [!warning] Zu einfach — Algorithmen und Spaltung
+> Drei Monate ohne Algorithmus änderten auf Facebook und Instagram nichts an der politischen Abneigung ([Guess u. a. 2023](https://doi.org/10.1126/science.abp9364), Feldversuch). Auf X änderte sich diese Abneigung um gut zwei von hundert Punkten, wenn im Feed mehr oder weniger Feindseliges stand ([Piccardi u. a. 2025](https://doi.org/10.1126/science.adu5584), Feldversuch). Deutlicher ist, dass auf Aufregung gebaute Feeds die anderen feindseliger *wirken* lassen ([Brady u. a. 2026](https://doi.org/10.1038/s41586-026-10536-1), Feldversuch). In den USA hielten beide Lager die Verachtung der Gegenseite für etwa doppelt so groß, wie sie war ([Moore-Berg u. a. 2020](https://doi.org/10.1073/pnas.2001263117)).
 
-> [!warning] Vereinfacht — „Kinder vertrauen Robotern mehr"
-> Devillers' Forschung ist real, aber die Formulierung gilt nur unter spezifischen experimentellen Bedingungen. Die Verallgemeinerung über Altersgruppen und Kontexte ist vereinfacht. Keine unabhängige Quelle für die genaue Formulierung im Film gefunden.
+> [!danger] Falsch — Galtons Absicht
+> Im Aufsatz von 1907 schreibt Galton, in demokratischen Zeiten sei jede Untersuchung über die Verlässlichkeit von Volksurteilen interessant. Von der Dummheit der Masse steht dort nichts, und sein Schluss fällt zugunsten des Volksurteils aus. Geschätzt wurde ein Ochse; im Film ist es eine Kuh. Galton nahm den mittleren Wert der Reihe, den Median. Nach späterer Prüfung der Unterlagen lag der gewöhnliche Durchschnitt sogar genau richtig ([Wallis 2014](https://doi.org/10.1214/14-STS468)).
+
+> [!warning] Zu allgemein — „Kinder vertrauen einem Roboter mehr“
+> Veröffentlicht fanden wir einen Versuch von Devillers' Gruppe mit 91 Kindern einer Schule. Der Film spricht von 200 Schulkindern [▶ 48:20], das konnten wir nicht belegen. Gemessen wurde, ob sie ihre Murmeln anders verteilen, und das ist nicht dasselbe wie Vertrauen ([Ali Mehenni u. a. 2020](https://doi.org/10.1007/978-981-15-8395-7_19)).
+
+> [!warning] Zu glatt — je verschiedener die Gruppe, desto besser
+> Über 615 Untersuchungen hinweg leisten verschiedenartige Teams im Schnitt nur hauchdünn mehr. Etwas deutlicher wird es, wenn eine Aufgabe schwierig ist oder Einfälle braucht ([Wallrich u. a. 2024](https://doi.org/10.1007/s10869-024-09977-0), Meta-Analyse).
+
+> [!info] Korrigiert am 23.12.2026
+> In der ersten Fassung standen für das Publikumsquiz falsche Einzelwerte (15,3 und 34,7 statt 43,7 und 54,9). Jacques Barik war als „Barck“ in Bordeaux geführt, er forscht an der Université Côte d'Azur. Die Versuchspersonen hießen dort „promoviert“; im Film haben sie einen Master, einige promovieren.
 
 ---
 
 ## Weiterführende Quellen
 
-*Im Video genannte Werke und Personen:*
-- Albert Moukheiber: *Votre cerveau vous joue des tours* (2019, Allary Éditions) — Grundlage der Doku-Reihe, in 12 Sprachen übersetzt
-- Albert Moukheiber: *Neuromania — Le vrai du faux sur votre cerveau* (Allary Éditions, 2024)
-- ARTE Mediathek, Originalfilm (2/2) — war bis 14.12.2026 verfügbar
-- [Asch (1951): Konformitätsexperiment](https://psycnet.apa.org/record/1952-00803-001) — Grundlagenstudie zum sozialen Druck
-- [Steele & Aronson (1995): Stereotype Threat](https://psycnet.apa.org/record/1996-00437-001) — Begründer der Stereotypenbedrohungsforschung
-- [Galton (1907): Vox Populi — Nature](https://www.nature.com/articles/075450a0) — Ursprung des „Weisheit der Vielen"-Konzepts
-- [Mercier & Sperber (2011): Why do humans reason?](https://doi.org/10.1017/S0140525X10000968) — Argumentationstheorie und Bestätigungsfehler
-- [Tronick et al. (1978): Still-Face-Paradigma](https://doi.org/10.1016/S0002-7138(09)62273-1) — Grundlagenexperiment zur Mutter-Kind-Bindung
-- [Laurence Devillers — LIMSI/LISN](https://perso.limsi.fr/devillers/) — Forscherin für Mensch-Maschine-Interaktion und soziale Robotik
+- Albert Moukheiber: [Fake Brain](https://www.genialokal.de/Suche/?q=9783442178889) (Goldmann, 2021), das Buch, nach dem der Film frei entstand
+- [Hugo Mercier und Dan Sperber: Why do humans reason?](https://doi.org/10.1017/S0140525X10000968) (2011), die Theorie, nach der das Denken fürs Argumentieren da ist
+- [Francis Galton: Vox Populi](https://doi.org/10.1038/075450a0) (*Nature*, 1907), zwei Seiten, bis heute lesenswert
 
 ---
 
 ## Verbindungen
 
-- [[Geistesblitz/Ken Ono — Wenn das Wissen billig wird|Ken Ono — Wenn das Wissen billig wird]] — Onos Frage „was bleibt dem Menschen, wenn die Maschine alles weiß?" findet hier ihre Antwort: das Gehirn ist primär sozial, auf andere und Resonanz ausgerichtet, nicht auf sequentiellen Faktenabruf. Genau dort — im sozialen, staunenden, fragenden Gehirn — liegt das, was Onos „außergewöhnlichster Bibliothekar" nicht ersetzt.
+### → [[Albert Moukheiber — Mein Hirn und ich]]
+Die erste Folge: wie das einzelne Gehirn ergänzt, vorhersagt und abkürzt. Sie endet mit der Frage nach der eigenen Freiheit, diese hier mit den anderen, die man dafür braucht.
 
-- [[Albert Moukheiber — Mein Hirn und ich]] — Direkter Vorläufer: Teil 1 behandelt individuelle Mechanismen (Rekonstruktionsgehirn, kognitive Verzerrungen, Automatismen) — Teil 2 überträgt dieselbe Logik auf das Soziale. Moukheibers Gesamtthese: Weder allein noch in Gruppen denken wir autonom. Autonomie ist das Ziel, nicht die Ausgangslage.
+### → [[Liya Yu — Der neuropolitische Gesellschaftsvertrag]]
+Aus der Fähigkeit, sich in andere hineinzudenken, macht die Politologin Liya Yu eine politische Frage: Was geschieht, wenn wir es bei bestimmten Menschen nicht tun?
 
-- [[Jonathan Haidt — Die moralischen Wurzeln von Liberalen und Konservativen]] — Haidt sagt, Menschen mit gleichen Werten würden zum Team, und das Team schalte das offene Denken ab. Moukheiber beschreibt mit Konformismus und Bestätigungsfehler, wie das im Einzelnen zugeht, so unsere Lesart.
+### → [[Jonathan Haidt — Kann ein gespaltenes Amerika heilen]]
+Abscheu bleibt, wo Wut vergeht, sagt der Psychologe Jonathan Haidt. Der Film beschreibt, wie uns im Netz vor allem die Empörendsten der Gegenseite begegnen. Dass das eine das andere nährt, ist unsere Vermutung.
 
-- [[Jonathan Haidt — Kann ein gespaltenes Amerika heilen]] — Mercier beschreibt, wie Algorithmen die Gegenseite in ihrer extremsten Form zeigen. Haidt spricht 2016 nicht über Algorithmen, aber über das, was dabei wächst: Abscheu, die im Unterschied zur Wut nicht vergeht. Die Verbindung ist unsere.
+### → [[Barbara Schmitz und Giovanni Maio — Verletzlichkeit als Stärke]]
+„Da fehlte die Angewiesenheit“, sagt der Medizinethiker Giovanni Maio über das Menschenbild unserer Zeit. Moukheiber beginnt genau mit ihr, beim Neugeborenen und bei der Herde.
 
-- [[Rainer Mausfeld — Warum schweigen die Lämmer]] — Mausfeld beschreibt, wie Konformismus und soziale Stereotype politisch instrumentalisiert werden — Moukheibers neurobiologische Mechanismen erklären *warum* das so wirksam ist. Beide zeigen: Was wie Dummheit aussieht, ist oft Systemeffekt.
+### → [[Torsten Wilholt — Wahrheit und Wissen]]
+„Ein Riesenanteil meines Wissens stammt aus Mitteilung anderer“, sagt der Philosoph Torsten Wilholt. Bei ihm heißt das Feld, das danach fragt, soziale Erkenntnistheorie.
 
-- [[Rainer Mühlhoff — Künstliche Intelligenz und der neue Faschismus]] — Mühlhoff: KI als Machtinstrument; Moukheiber: KI untergräbt die Fähigkeit zu sozialem Vertrauen und kritischem Denken. Beide zeigen, warum die KI-Frage politisch ist, nicht nur technisch.
+### → [[Aladin El-Mafaalani — Misstrauensgemeinschaften und was die AfD wirklich stoppt (taz FUTURZWEI-Talk)]]
+Die dunkle Seite des Kitts: Auch Misstrauische vertrauen, nämlich einander. Der Soziologe Aladin El-Mafaalani beschreibt, was daraus wächst.
 
-- [[Francesca Bria — The Authoritarian Stack]] — Bria: Tech-Konzerne als autoritäre Infrastruktur; Moukheiber: dieselben Konzerne als "Hütchenspieler unserer kognitiven Schwächen". Zwei Diagnosen der Aufmerksamkeitsökonomie, aus verschiedenen Disziplinen.
-
-- [[Manfred Spitzer — KI, Gehirn und Lernen]] — Spitzer: Smartphones schädigen Lernfähigkeit durch Ablenkung; Moukheiber: KI untergräbt Vertrauensinfrastruktur und soziale Kognition. Beide besorgt um die nächste Generation — aber Moukheiber zeigt den tieferen Mechanismus.
-
-- [[Barbara Schmitz und Giovanni Maio — Verletzlichkeit als Stärke]] — Maio: Verletzlichkeit ist die Bedingung von Verbindung. Moukheibers Still-Face-Experiment macht das neurobiologisch sichtbar: Soziale Responsivität ist nicht optional — sie ist Entwicklungsvoraussetzung. Wer Verletzlichkeit eliminiert, eliminiert die Fähigkeit zur Verbindung — was Moukheiber als kognitive Katastrophe und Maio als ethische beschreiben, ist dasselbe Phänomen.
-
-- [[S.N. Goenka — Vipassana]] — Moukhebers Konformismus als evolutionärer Automatismus und Goenkas Sankharas als unbewusste Reaktionsmuster beschreiben dieselbe Struktur: Handlungen, die einst adaptiv waren und sich verselbstständigt haben. Die Lösung bei Goenka heißt Beobachten ohne Reagieren. Bei Moukheiber heißt sie: die Mechanismen kennen, um nicht blind von ihnen gesteuert zu werden.
-
-- [[Claus-Christian Carbon — Wahrnehmung und Wirklichkeit]] — Carbon: Wahrnehmung ist konstruiert und sozial beeinflusst. Moukheibers Stereotypenbedrohung zeigt, wie soziale Erwartungen sogar *gemessene* kognitive Leistungen formen — nicht nur Interpretation, sondern Leistung selbst.
-
-- [[Aladin El-Mafaalani — Misstrauensgemeinschaften und was die AfD wirklich stoppt (taz FUTURZWEI-Talk)]] — El-Mafaalani: Vertrauen als Fundament gesellschaftlichen Zusammenhalts. Moukheiber: Vertrauen als "unsichtbarer Kit der Zivilisation", der durch KI und Algorithmen systematisch untergraben wird. Misstrauensgesellschaften entstehen, wenn die Mechanismen kollektiver Intelligenz zerstört werden.
+### → [[Geistesblitz/Gert Scobel — Die Geister in der Maschine|Gert Scobel — Die Geister in der Maschine]]
+Was geschieht, wenn niemand nachsieht: Scobel zählt Quellen in Fachaufsätzen, die eine KI erfunden hat.
 
 ### → [[KI-Agenten — Vom Dorf zur Zivilisation]]
+Simulierte Bewohner eines Dorfes passen sich einander an, ganz ohne das Bedürfnis, dazuzugehören. Sie haben es aus unseren Texten.
 
-KI-Agenten zeigen die Form menschlicher Konformität ohne ihren Grund: Sie folgen Influencern, weil unsere Texte es so zeichnen, nicht weil sie Zugehörigkeit brauchen.
+### → [[DenkerVita/Hélène Landemore|Hélène Landemore]]
+Die Politologin macht aus der Klugheit der Vielen ein Argument für das Los und saß beim französischen Bürgerkonvent zum Lebensende, den der Film zur Sterbehilfe zählt, im Leitungsgremium.
 
-### → [[Geistesblitz/Jacob Beautemps — Made in Germany Awards 2026 Gesellschaft#Das Aber der Figur Daten über die Gefühle eines Kindes|Made in Germany Awards 2026 — Gesellschaft]]
-
-Was Devillers am Smartspeaker misst, trifft bald eine Audiofigur für Drei- bis Achtjährige; Ledumi schränkt die Gefahr durch seine Bauart ein, die Geschichten schreibt aber ein allgemeines Sprachmodell.
+### → [[Panorama/Was macht die KI aus unserem Denken|Was macht die KI aus unserem Denken?]]
+Die Frage aus Moukheibers letztem Kapitel, mit vielen anderen Stimmen.
 
 ---
 
-- [[Geistesblitz/Maren Urner — Radikal hoffnungsvoll|Urner — Radikal hoffnungsvoll]] — Urners KI-Paradox ("Menschen denken wie Maschinen, nicht umgekehrt") trifft auf Moukheibers neuropsychologische Analyse des sozialen Gehirns: Das Gehirn ist primär auf andere ausgerichtet (Theory of Mind), nicht auf sequentielle Informationsverarbeitung. Urners Hope Theory (Will Power + Way Power als kognitive Kapazitäten) lässt sich in Moukheibers Rahmen übersetzen — beide stellen gegen das maschinelle Menschenbild das soziale, auf Resonanz angewiesene Gehirn.
+## Weiterdenken
 
-### → [[Torsten Wilholt — Wahrheit und Wissen]]
-
-Wilholt führt die Mitteilung anderer als eigene Wissensquelle ein und nennt das Feld, das sie ernst nimmt, soziale Erkenntnistheorie. Das ist der philosophische Rahmen für Moukheibers epistemische Abhängigkeit.
-
-### → [[Geistesblitz/Gert Scobel — Die Geister in der Maschine|Gert Scobel — Die Geister in der Maschine]]
-
-Die erfundenen Referenzen, die Scobel in der Medizinforschung zählt, sind Moukheibers Ende des kalibrierten Vertrauens in Zahlen: Ein Werkzeug, das nur mit Wahrscheinlichkeiten antwortet, kommt durchs Nadelöhr, weil niemand nachsieht.
-
-### → [[Panorama/Was macht die KI aus unserem Denken|Was macht die KI aus unserem Denken?]]
-
-Das wachsende Panorama zur KI führt diese Note als Stimme unter „Soll die Maschine widersprechen oder schmeicheln?“.
-
-### → [[Geistesblitz/Mark Benecke und Ines Azrael — KI-Agenten 2, Ab wann Bewusstsein|Mark Benecke und Ines Azrael — KI-Agenten 2, Ab wann Bewusstsein]]
-
-Ein Alltagsfall für das Ende des kalibrierten Vertrauens: Beim Bäcker soll jemand bei ChatGPT nachsehen, ob die Brezeln vegan sind; Ines Azrael erklärt dem Verkäufer, warum eine Antwort über einen kleinen Bäcker gleich sicher klingt, ob die KI etwas weiß oder nicht, und was das für Menschen mit Allergien heißt.
-
-
-## Verwandte Notes
-
-- [[Christof Johnen — Sudan Humanitaere Lage und DRK-Einsatz]] — Das Versagen internationaler Institutionen in Sudan zeigt, was passiert wenn kollektive Intelligenz (Bürgerkonvente, kooperative Entscheidungsstrukturen) durch Machtinteressen ersetzt wird.
-- [[Liya Yu — Neuropolitik und die Grenzen der Moral]] — Yu politisiert Moukheibers soziales Gehirn: Was Dehumanisierungsmechanismen für demokratisches Zusammenleben bedeuten
-- [[Walther Ziegler — Freud in 60 Minuten]] — Moukheiber bringt die Neurobiologie, wo Freud noch Theorie hatte: Das Gehirn als Vorhersagemaschine, die vergangene Erfahrungen auf die Gegenwart projiziert, entspricht Freuds Übertragung. Moukheibers These, dass wir Überzeugungen erst *nach* dem Verhalten bilden, spiegelt Freuds Ich-als-Rationalisierungsinstanz.
+> [!question] Was Sokrates vielleicht gefragt hätte
+> - Die anderen ziehen uns in den Irrtum und holen uns wieder heraus. *Woran erkennt man vorher, welche von beiden man gerade um sich hat?*
+> - Aschs Probandin im Film traute ihren Augen und fühlte sich allein. *Wie viel Alleinsein ist eine Wahrheit wert, wenn es nur um die Länge einer Linie geht? Und wenn es um mehr geht?*
+> - Beim Tacho brauchen wir kein Misstrauen, bei Menschen lernen wir es früh. *Wer oder was bringt es uns bei Maschinen bei, wenn Aufklärung nicht reicht?*
+> - Ein Versuch, der sich nicht wiederholen lässt, steht noch jahrelang in Büchern und Filmen. *Welche Geschichte über den Menschen erzählst du weiter, ohne je nachgesehen zu haben, ob sie noch gilt?*
+> - „Wären alle so wie ich …“ *An wen hast du beim Lesen dieses Satzes gedacht, an dich oder an jemand anderen?*

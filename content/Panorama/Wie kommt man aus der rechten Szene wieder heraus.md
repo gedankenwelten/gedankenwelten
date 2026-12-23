@@ -68,7 +68,7 @@ Einen dritten Weg hinein gibt es, über den die Ausstiegsforschung selten sprich
 <details><summary>Weitere Stimmen (9)</summary>
 
 - **[[Philip Schlaffer — Kann man sich aendern#„Da lag keine braune Bananenschale“|Philip Schlaffer]]:** Kein Reinrutschen — Weichen gestellt durch Schule, einen gehassten Vater, die Suche nach Ersatzvätern; die Szene als Jugendsozialarbeit mit Grillen, Bier und Boxtraining. „Rechtsextremismus funktioniert — kurzzeitig.“
-- **[[Albert Moukheiber — Mein Hirn und die anderen#6. Konformismus — der evolutionäre Preis der Zugehörigkeit|Albert Moukheiber]]:** Sich der Gruppe anzupassen ist evolutionär eingebaut — bei Asch folgte ein Drittel der Antworten der falschen Mehrheit.
+- **[[Albert Moukheiber — Mein Hirn und die anderen#Wenn alle in dieselbe Richtung schauen|Albert Moukheiber]]:** Sich der Gruppe anzupassen ist evolutionär eingebaut — bei Asch folgte ein Drittel der Antworten der falschen Mehrheit.
 - **[[Benneckenstein und Wichmann — Zwischen Hass und Ausstieg#Was man ausblenden kann|Felix Benneckenstein]]** (Ausblenden): Der Bruder mit Down-Syndrom saß jeden Tag am Tisch, und er las sich trotzdem in die Holocaustleugnung ein; Wichmann nennt das „Konfliktkompensation — das ist menschlich“.
 - **[[Marcant und Eichi — Ausstieg aus der Neonazi-Szene#„Gesagt wurde uns eigentlich gar nichts"|Eichi]]** (zweiter Befund): Kein Flugblatt, keine Schulung — das Feindbild war ein Ziel für Langeweile und Schnaps.
 - **[[Julie Pagis — Psychologie der charismatischen Kontrolle#Fernando Der „rote Prophet" und die biographische Sackgasse|Julie Pagis]]** (übertragbar, Sekte): Hineingezogen wird, wer in einer „biographischen Sackgasse“ steckt — „zufriedene Menschen lassen sich nicht unterwerfen“.

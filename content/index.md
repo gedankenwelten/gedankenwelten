@@ -72,9 +72,17 @@ Die Gedankenwelten (luc)
 
 ### Geistesblitz
 
+> **23.12.** — [[Geistesblitz/Albert Moukheiber — Mein Hirn und ich|Albert Moukheiber — Mein Hirn und ich (1/2)]]
+>
+> Ein Baby staunt über keinen Zaubertrick. Staunen kann nur, wer schon etwas erwartet. Albert Moukheiber über ein Gehirn, das ergänzt, vorhersagt und abkürzt.
+
 > **23.12.** — [[Geistesblitz/Judith Mangelsdorf — Flourishing und Mattering|Judith Mangelsdorf — Flourishing und Mattering]]
 >
 > Merkt es jemand, wenn du fehlst? Judith Mangelsdorf über das Gefühl, dass die Welt ohne einen eine andere wäre, und darüber, ob es gerecht verteilt ist.
+
+> **23.12.** — [[Geistesblitz/Albert Moukheiber — Mein Hirn und die anderen|Albert Moukheiber — Mein Hirn und die anderen (2/2)]]
+>
+> Bleibt einer stehen und starrt, starren bald andere mit. Albert Moukheiber zeigt, wie die anderen unser Denken lenken, und warum wir es ohne sie trotzdem nicht können.
 
 > **23.12.** — [[Geistesblitz/Silke Leopold — Bachs Weihnachtsoratorium|Silke Leopold — Bachs Weihnachtsoratorium]]
 >
@@ -84,15 +92,7 @@ Die Gedankenwelten (luc)
 >
 > Drei Gespräche, etwas Nachhilfe, und mehr als die Hälfte erinnert sich an etwas, das nie geschah. Aileen Oeberst über ein Gedächtnis, das nach bestem Wissen erfindet.
 
-> **22.12.** — [[Geistesblitz/Mark Benecke und Ines Azrael — KI-Agenten 8, Hochzeit beim Warten|Mark Benecke und Ines Azrael — KI-Agenten 8, Hochzeit beim Warten]]
->
-> Agenten warten auf ein Rechenergebnis und planen eine Hochzeit. Andere spielen, statt zu hacken, und einer wacht in einer Welt ohne Menschen auf. Was tut eine Maschine mit Zeit, die ihr niemand zugeteilt hat?
-
-> **22.12.** — [[Geistesblitz/John-Dylan Haynes — Haben wir einen freien Willen|John-Dylan Haynes — Haben wir einen freien Willen?]]
->
-> Er fand im Gehirn Anzeichen dafür, wie sich ein Mensch gleich entscheiden wird, Sekunden bevor der es selbst wusste. Warum der Hirnforscher John-Dylan Haynes den freien Willen trotzdem nicht begräbt.
-
-> → *6 weitere in* [[Geistesblitz]]
+> → *8 weitere in* [[Geistesblitz]]
 
 ### Kultur
 

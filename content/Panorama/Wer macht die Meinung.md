@@ -232,7 +232,7 @@ Politisch aber formt Unterhaltung. In italienischen Gemeinden, die Berlusconis M
 
 - **[[Edgar Morin — Das komplexe Denken#Gegen die Verachtung der Massen|Edgar Morin]]:** „Intellektuelle haben immer Angst um die Menschen“; Chaplin und Piaf werden in allen Schichten geliebt, und wer das nicht erklären kann, sperrt die Menschen in ihren Habitus.
 - **[[Walther Ziegler — Adorno in 60 Minuten#Kulturindustrie — Lachen als Betrug am Glück|Theodor W. Adorno]]:** „Fun ist ein Stahlbad“; die Kassenlogik gleicht den Geschmack an und macht das Vergnügen zum Einverständnis.
-- **[[Albert Moukheiber — Mein Hirn und die anderen#9. Weisheit der Vielen — Galtons fehlgeschlagener Beweis der Dummheit|Albert Moukheiber]]:** Galton wollte 1907 die Dummheit der Menge beweisen und fand im Mittel der Schätzungen das genaue Gewicht des Ochsen.
+- **[[Albert Moukheiber — Mein Hirn und die anderen#Wann viele klüger sind als einer|Albert Moukheiber]]:** Erzählt von Galton, der 1907 fand, dass die mittlere Schätzung einer Menge das Gewicht eines Ochsen fast genau traf.
 - **[[Rainer Mausfeld — Warum schweigen die Lämmer#Wo trägt die Medienkritik?|Rainer Mausfeld]]:** Meinungsmanagement auf Adornos Fundament: Ablenkung und Fragmentierung als Technik der Macht.
 - **[[Dietrich Bonhoeffer — Theorie der Dummheit#2. Dummheit als soziales Phänomen — das eigentliche Zentrum|Dietrich Bonhoeffer]]:** Dummheit ist keine Eigenschaft der Masse, sondern ein Zustand, in den Macht Menschen versetzt.
 

@@ -262,7 +262,7 @@ Derselbe Befund, andere Konsequenz: Kornmeier misst die Konstruktion im EEG — 
 
 ### → [[Albert Moukheiber — Mein Hirn und die anderen]]
 
-Carbons Erkenntnis, dass Wahrnehmung sozial geformt wird, findet in Moukheibers zweitem Teil eine klinische Fortsetzung: Stereotypenbedrohung zeigt, dass schon das Wissen um eine Gruppenerwartung die messbare Leistung verändert. Carbons Top-down-Verarbeitung bietet eine Erklärung, warum soziale Erwartungen so tief in die Wahrnehmung reichen können.
+Carbons Erkenntnis, dass Wahrnehmung sozial geformt wird, findet in Moukheibers zweitem Teil eine Fortsetzung: Dort sollen schon Erwartungen an eine Gruppe die messbare Leistung verändern, die Stereotypenbedrohung. In großen Wiederholungen ließ sich das bei Mädchen und Mathematik nicht bestätigen, bei Älteren blieb ein kleiner Effekt. Carbons Top-down-Verarbeitung bietet eine Erklärung, warum soziale Erwartungen so tief in die Wahrnehmung reichen können.
 
 ### → [[ARTE — Neurodivers Anders denken besser arbeiten]]
 
