@@ -175,10 +175,10 @@ Dann sagt er: „Ich weiß, dass ich Ihre Frage nicht beantworte. Es gibt keine 
 
 Das Stadium *homo* hätten wir hinter uns. Humus werden, statt uns selbst immer weiter zu wiederholen, „bis zum Überdruss, das hat sich doch müde gelaufen“. In der Rechnung des Planeten seien wir eine Bakterie, noch dazu eine, die ausstirbt ([▶ 84:20](https://www.youtube.com/watch?v=0r75TSGxQBo&t=5060)), und das sei gut so, es helfe gegen die Überschätzung der menschlichen Macht. Eine Menschheit im Humus könnte dem Organismus Erde dienen und bei seiner Erneuerung helfen. Denen, die die Erde jetzt so irrsinnig ausbeuten, gehöre der Titel *sapiens* aberkannt ([▶ 85:52](https://www.youtube.com/watch?v=0r75TSGxQBo&t=5152)).
 
-Der Gedanke von der kurzen Anwesenheit zieht sich durch den ganzen Abend. Früher am Nachmittag hatte Krenak ihn bei Claude Lévi-Strauss gefunden, auf dem Umweg über das Vorwort des brasilianischen Anthropologen Eduardo Viveiros de Castro zu Kopenawas Buch: Der Mensch sei erst vor Kurzem auf der Erde erschienen und werde nicht länger da sein als sie ([▶ 32:44](https://www.youtube.com/watch?v=0r75TSGxQBo&t=1964)).
+Der Gedanke von der kurzen Anwesenheit zieht sich durch die ganze Veranstaltung. Schon im Vortrag hatte Krenak ihn bei Claude Lévi-Strauss gefunden, auf dem Umweg über das Vorwort des brasilianischen Anthropologen Eduardo Viveiros de Castro zu Kopenawas Buch: Der Mensch sei erst vor Kurzem auf der Erde erschienen und werde nicht länger da sein als sie ([▶ 32:44](https://www.youtube.com/watch?v=0r75TSGxQBo&t=1964)).
 
 > [!note] Eigene Einschätzung
-> *Homo* und *humus* gehen auf dieselbe Wurzel zurück, der Mensch heißt auf Latein der Irdische ([Wiktionary](https://en.wiktionary.org/wiki/homo#Latin)). Der Redelehrer Quintilian fand das schon im ersten Jahrhundert albern: Als ob nicht alle Tiere denselben Ursprung hätten. Krenak hätte ihm zugestimmt und die Folgerung umgedreht. Seine Pointe ist also eine Rückkehr. Heikel ist ein Satz daneben: Wenn die Hälfte der Menschen verschwände, würde die andere nach ein paar Monaten oder einem Jahr finden, es sei alles in Ordnung ([▶ 83:29](https://www.youtube.com/watch?v=0r75TSGxQBo&t=5009)). Er meint das als Anklage gegen die Gleichgültigkeit. Wer nur die Bakterie hört, kann es für Gleichgültigkeit halten. Kurz davor nennt er Gaza und die Ukraine als Orte, an denen für Genozide gerade gute Bedingungen herrschten *(so seine Worte, kein Rechtsbegriff im Vortrag)*; das spricht für die Anklage. Dazwischen steht aber auch der Satz, er denke an ein Hinauswachsen über diesen Menschen, „nicht eigentlich an seine Rettung“. Ganz auflösen lässt sich das nicht.
+> *Homo* und *humus* gehen auf dieselbe Wurzel zurück, der Mensch heißt auf Latein der Irdische ([Wiktionary](https://en.wiktionary.org/wiki/homo#Latin)). Der Redelehrer Quintilian fand das schon im ersten Jahrhundert albern: Als ob nicht alle Tiere denselben Ursprung hätten. Mit Krenak gelesen, spricht genau das für das Wort (unsere Brücke). Seine Pointe ist also eine Rückkehr. Heikel ist ein Satz daneben: Wenn die Hälfte der Menschen verschwände, würde die andere nach ein paar Monaten oder einem Jahr finden, es sei alles in Ordnung ([▶ 83:29](https://www.youtube.com/watch?v=0r75TSGxQBo&t=5009)). Er meint das als Anklage gegen die Gleichgültigkeit. Wer nur die Bakterie hört, kann es für Gleichgültigkeit halten. Kurz davor nennt er Gaza und die Ukraine als Orte, an denen für Genozide gerade gute Bedingungen herrschten *(so seine Worte, kein Rechtsbegriff im Vortrag)*; das spricht für die Anklage. Dazwischen steht aber auch der Satz, er denke an ein Hinauswachsen über diesen Menschen, „nicht eigentlich an seine Rettung“. Ganz auflösen lässt sich das nicht.
 
 ---
 
@@ -196,7 +196,7 @@ Der Gedanke von der kurzen Anwesenheit zieht sich durch den ganzen Abend. Frühe
 
 ## Nachbesprechung
 
-*Vier Fragen, die der Nachmittag offen lässt. Hier recherchieren wir weiter; wo Krenak selbst dazu etwas gesagt hat, steht es dabei.*
+*Vier Fragen, die der Vortrag offen lässt. Hier recherchieren wir weiter; wo Krenak selbst dazu etwas gesagt hat, steht es dabei.*
 
 ### Kann ein Fluss Rechte haben?
 
