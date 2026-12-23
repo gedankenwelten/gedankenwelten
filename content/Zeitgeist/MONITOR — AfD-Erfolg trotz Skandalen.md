@@ -30,9 +30,9 @@ Quelle: [AfD-Erfolg trotz Skandalen: Warum wählen so viele Menschen die AfD? �
 
 ### Rekordergebnisse trotz Radikalisierung
 
-[▶ 0:01](https://www.youtube.com/watch?v=CrG1GY0AC-M&t=1) — 2024: eine der größten Protestwellen in der deutschen Geschichte gegen Rechtsextremismus. 2026: Die AfD erzielt ihre besten Wahlergebnisse im Westen — Rheinland-Pfalz 19,5 %, Baden-Württemberg über 18 %. Bei der Bundestagswahl kommt sie in ostdeutschen Hochburgen wie Mark Rannstedt (Sachsen) auf 36 %.
+[▶ 0:01](https://www.youtube.com/watch?v=CrG1GY0AC-M&t=1) — 2024: eine der größten Protestwellen in der deutschen Geschichte gegen Rechtsextremismus. 2026: Die AfD erzielt ihre besten Wahlergebnisse im Westen — Rheinland-Pfalz 19,5 %, Baden-Württemberg über 18 %. Bei der Bundestagswahl kommt sie in ostdeutschen Hochburgen wie Markranstädt (Sachsen) auf 36 %.
 
-Die Partei hat sich über diese Jahre kontinuierlich radikalisiert — Verbindungen zu rechtsextremen Strukturen, Remigrations-Forderungen vom Spitzenkandidaten Markus Frohnmeier ("Bis die Startbahn glüht"), Forderungen nach Massenabschiebungen. Und Skandale, die bei anderen Parteien Stimmen kosten würden — Vetternwirtschaftsvorwürfe mitten im Wahlkampf — prallen an der AfD spurlos ab.
+Die Partei hat sich über diese Jahre kontinuierlich radikalisiert — Verbindungen zu rechtsextremen Strukturen, Remigrations-Forderungen vom Spitzenkandidaten Markus Frohnmaier ("Bis die Startbahn glüht"), Forderungen nach Massenabschiebungen. Und Skandale, die bei anderen Parteien Stimmen kosten würden — Vetternwirtschaftsvorwürfe mitten im Wahlkampf — prallen an der AfD spurlos ab.
 
 [▶ 1:33](https://www.youtube.com/watch?v=CrG1GY0AC-M&t=93) — Eindrücke aus Westerburg (Rheinland-Pfalz), AfD-Kreisverband-Heringsessen: "Das hatten die anderen Parteien ja auch alle." Der Vetternwirtschaftsvorwurf verpufft. Radikale Einstellungen? "Das stört mich nicht."
 
@@ -82,7 +82,7 @@ Themenübernahme → Legitimierung → Radikalisierungsspirale.
 
 ### Aktivisten unter Druck — geschwächte Demokratiebewegung
 
-[▶ 6:15](https://www.youtube.com/watch?v=CrG1GY0AC-M&t=375) — Mark Rannstedt, Sachsen. David Heidler, Demokratieaktivist, 2024 für sein Engagement von Rechtsextremen bedroht:
+[▶ 6:15](https://www.youtube.com/watch?v=CrG1GY0AC-M&t=375) — Markranstädt, Sachsen. David Heidler, Demokratieaktivist, 2024 für sein Engagement von Rechtsextremen bedroht:
 
 > *„Wenn ich hingehe und sage, wir haben hier eine Gefahr durch Rechtsextremismus, ist nicht der Rechtsextremismus die Gefahr, sondern ich, weil ich das thematisiere."*
 
@@ -102,13 +102,16 @@ Sie beziffert diesen Graubereich auf **rund 20 % der Bevölkerung**: nicht recht
 > Das Leibniz-Zentrum für Europäische Wirtschaftsforschung (ZEW) hat im Vorfeld der Bundestagswahl 2025 tatsächlich Parteiprogramme analysiert. Die Befunde bestätigen, dass das AfD-Programm Gutverdienende stärker entlasten würde als Geringverdienende. Vergleichbare Analysen kamen zu ähnlichen Ergebnissen (u.a. Bertelsmann-Stiftung, DIW).
 
 > [!success] Bestätigt — Union mit AfD-Stimmen im Bundestag (2025)
-> Im Februar 2025 brachte die CDU/CSU-Fraktion unter Friedrich Merz einen Migrationsantrag in den Bundestag ein, der nur mit den Stimmen der AfD eine Mehrheit erzielte. Dieser Vorgang löste erhebliche Debatten aus; die SPD und Grüne sprachen von einem Tabubruch.
+> Am 29. Januar 2025 nahm der Bundestag einen Entschließungsantrag der CDU/CSU-Fraktion unter Friedrich Merz zur Migration mit 348 zu 344 Stimmen an ([Bundestag](https://www.bundestag.de/dokumente/textarchiv/2025/kw05-de-regierungserklaerung-1041594)); ohne die 75 Stimmen der AfD hätte er keine Mehrheit gehabt ([tagesschau](https://www.tagesschau.de/inland/innenpolitik/migration-antrag-union-100.html)). Dieser Vorgang löste erhebliche Debatten aus; die SPD und Grüne sprachen von einem Tabubruch.
 
-> [!warning] Vereinfacht — Wahlergebnisse BW/RLP 2026
-> Die genannten Zahlen (Rheinland-Pfalz 19,5 %, Baden-Württemberg 18 %+) sind glaubwürdig im Rahmen der aktuellen Entwicklung und Umfragetrends, aber ich kann die exakten finalen Ergebnisse dieser Landtagswahlen 2026 nicht unabhängig verifizieren. Die Aussage, dass es sich um "Rekordergebnisse im Westen" handelt, ist plausibel.
+> [!success] Bestätigt — Wahlergebnisse BW/RLP 2026
+> Nach den amtlichen Endergebnissen kam die AfD in Rheinland-Pfalz auf 19,5 % der Landesstimmen und in Baden-Württemberg auf 18,8 % der Zweitstimmen. Dass es ihre besten Ergebnisse im Westen sind, sagt der Beitrag; verglichen haben wir das nicht. Quelle: [Landeswahlleiter Rheinland-Pfalz](https://www.wahlen.rlp.de/landtagswahl/bekanntmachungen/bekanntmachung-endergebnis-lw-2026) · [Innenministerium Baden-Württemberg](https://im.baden-wuerttemberg.de/de/service/presse-und-oeffentlichkeitsarbeit/pressemitteilung/pid/endgueltiges-landesergebnis-der-landtagswahl-2026-festgestellt)
 
 > [!warning] Vereinfacht — "Faschismus"-Begriff bei Quent
 > Quent nutzt das Wort "faschistisch" in Bezug auf das AfD-Bewegungsmodell. Das ist in der Rechtsextremismusforschung umstritten — viele Forscher unterscheiden zwischen faschistischen Elementen und rechtspopulistischer Demokratieerosion. Quents Einordnung hat eine analytische Grundlage (Sorel, Paxton), ist aber nicht Forschungskonsens.
+
+> [!note] Korrigiert am 23.12.2026
+> In der Verbindung zur NIUS-Note stand, Julian Reichelt habe „nach dem Gerichtsurteil“ gesagt, alles stimme zu 100 Prozent. Der Podcast erschien am 13. April 2026, das Gericht entschied am 21. April, und Reichelts Satz galt der Frage, ob der Steuerzahler das Buffet finanziert habe. Außerdem berichtigt: der Tag der Migrationsabstimmung und zwei Namen (Markranstädt, Frohnmaier).
 
 ---
 
@@ -203,7 +206,7 @@ MONITORs empirischer Befund (AfD-Wähler suchen den Bruch, nicht kompetente Regi
 Quent ist in der MONITOR-Reportage als Experte vertreten — im NEU DENKEN Gespräch entfaltet er die dort angerissene These der „Verherrlichung der Ohnmacht" systematisch: vier Reaktionsmuster, empirische Clusteranalyse (30% ohnmächtig, 16% kämpfend), Faschismus als Technik der Emotionalisierung
 
 ### → [[Zeitgeist/Topfvollgold — NiUS erfindet Islam-Skandal]]
-Reichelts "Zu 100 Prozent stimmt alles" nach dem Gerichtsurteil illustriert die Normalisierungs-These: Rechte Medienarbeit braucht keine Faktentreue, nur Dauerbeschallung. Die Korrekturen — Faktencheck, Klarstellung, Gerichtsbeschluss — ändern das NiUS-Narrativ in seiner Zielgruppe nicht.
+NIUS schrieb, der Steuerzahler habe ein Ramadan-Buffet in der Dortmunder Arbeitsagentur finanziert. Als ein Podcaster Julian Reichelt am 13. April 2026 vorhielt, das stimme nicht, antwortete er: „Doch, stimmt. Zu 100 %“, und verwies auf die Betriebskosten der Kantine. Acht Tage später nannte das Landgericht Köln die angegriffenen Aussagen im Eilverfahren „sämtlich unwahr“. Küpper beschreibt hier, wie Gewöhnung durch Wiederholung entsteht; dort lässt sich verfolgen, wie lange eine Geschichte läuft, bevor ein Gericht über sie entscheidet. Die Brücke ist unsere.
 
 ### → [[Zeitgeist/SPIEGEL TV — Spahns Maskendeal und das Spendendinner|SPIEGEL TV — Spahns Maskendeal]]
 

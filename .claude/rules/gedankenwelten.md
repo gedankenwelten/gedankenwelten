@@ -64,7 +64,9 @@ Gedankenwelten/
 > 4. **Abgleichen:** Was er findet und in der Absicht nicht steht, ist eine stille Verschiebung. Sie wird
 >    Andreas vorgelegt und dann zurückgenommen oder bewusst behalten. Den Bericht samt Abgleich neben die
 >    Fassung legen (`… — <datum>.fremd.md`).
-> 5. **Fremdblick** (seit 14.11.2026, Andreas' Ja): Der Fremden-Test fragt, *was* sich geändert hat. Ob die
+> 5. **Fremdblick — seit 23.12.2026 abgeschaltet, Schritt entfällt** (Andreas: „streichen den fremdblick fürs erste. muss etwas
+>    sparen“). Nicht durch andere bezahlte Modelle ersetzen. **An seine Stelle tritt die zweite Kontrolle mit Sonnet
+>    (`gedankenwelt`, Schritt 6a), ab sofort Pflicht auch beim Modernisieren**, nach dem Fremden-Test und vor dem Deploy. Bis dahin galt (seit 14.11.2026, Andreas' Ja): Der Fremden-Test fragt, *was* sich geändert hat. Ob die
 >    neue Fassung der Quelle gerecht wird, fragen zwei Modelle anderer Herkunft (Gemini, Kimi):
 >    `python3 .claude/scripts/fremdblick.py --note … --quelle …`. Das gilt auch für neue Notes (→ `gedankenwelt`, Schritt 5f).
 >    Die Funde sind Material und werden am Transkript nachgeprüft. Budget bis 50 $ im Monat (seit 20.12.2026, vorher 30 $, davor 10–20 $), das Skript bremst selbst.

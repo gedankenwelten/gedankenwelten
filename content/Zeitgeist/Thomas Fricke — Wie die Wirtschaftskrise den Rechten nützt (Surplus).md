@@ -57,7 +57,7 @@ Evidenz:
 
 Ein Psychologe (zitiert von Fricke) beschreibt das Kernphänomen als ***„unpredictable stress"*** — Menschen können mit Stress umgehen, wenn er vorhersehbar und händelbar ist. Unkontrollierbarer, unvorhersehbarer Stress treibt das Gehirn in den Modus: nach einfachen Antworten suchen, Autoritäre bevorzugen. Analog: Detroit-Pleite, geplatzte Aufstiegsträume, Corona-Verschwörungstheoretiker.
 
-Andreas Reckwitz analysiert in seinem aktuellen Buch die gesellschaftliche *Verlustempfindung* als historisches Muster.
+Der Soziologe Andreas Reckwitz analysiert in *Verlust. Ein Grundproblem der Moderne* (2024) die gesellschaftliche *Verlustempfindung* als historisches Muster.
 
 ### Austerität als Brandbeschleuniger
 
@@ -119,8 +119,11 @@ Konkrete Ansätze:
 > [!warning] Nicht verifizierbar — Staatsdefizitabbau ~2% BIP durch Lindner 2022–2025
 > Die Größenordnung ist plausibel (Schuldenbremse, Haushaltssperren 2023–2024), aber die exakte Zahl von ~2% des BIP für diesen Zeitraum ließ sich nicht mit einer Primärquelle belegen.
 
-> [!warning] Vereinfacht — Reckwitz: „aktuelles Buch" zur Verlustempfindung
-> Reckwitz behandelt gesellschaftliche Verlusterfahrungen vor allem in *Das Ende der Illusionen* (2019) und *Die Gesellschaft der Singularitäten* (2017). Ein "aktuelles Buch" 2025/26 zu diesem Thema ist nicht verifizierbar — die Zuschreibung ist zeitlich ungenau.
+> [!success] Bestätigt — Reckwitz über Verlust
+> Fricke nennt keinen Titel, nur „in seinem Buch letztes Jahr“. Dem Thema nach gemeint ist *Verlust. Ein Grundproblem der Moderne*, 2024 bei Suhrkamp erschienen, also ein Jahr früher, als er im März 2026 sagt. Mehr dazu in [[Andreas Reckwitz — Fortschritt NEU DENKEN]]. Quelle: [Deutsche Nationalbibliothek](https://d-nb.info/1324696974)
+
+> [!note] Korrigiert am 23.12.2026
+> Hier stand, ein aktuelles Buch von Reckwitz zu diesem Thema sei nicht zu finden. Das war falsch.
 
 ---
 
@@ -129,6 +132,7 @@ Konkrete Ansätze:
 - [Fetzer (2019) — Did Austerity Cause Brexit? (American Economic Review)](https://www.aeaweb.org/articles?id=10.1257/aer.20181164) — Kernstudie zur Austerität-Brexit-These, peer-reviewed
 - [Galofré-Vilà et al. (2021) — Austerity and the Rise of the Nazi Party (Economic History Review)](https://doi.org/10.1017/S0022050720000601) — Empirische Studie zu Brüning und NSDAP-Wahlergebnissen
 - [AP VoteCast 2024](https://apnews.com/projects/election-results-2024/ap-votecast/) — Repräsentative US-Wahlbefragung zu Themenpriorisierung nach Partei
+- Andreas Reckwitz: [*Verlust. Ein Grundproblem der Moderne*](https://www.genialokal.de/Suche/?q=9783518588222) (Suhrkamp, 2024) — das Buch, auf das Fricke sich bezieht
 - Andreas Reckwitz: *Das Ende der Illusionen* (Suhrkamp, 2019) — Gesellschaftliche Verlustempfindung der Mittelschicht als politisches Substrat
 
 ---

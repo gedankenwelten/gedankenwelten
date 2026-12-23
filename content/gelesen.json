@@ -6,7 +6,7 @@
   {
    "pfad": "/DenkerVita/Hans-Maggi",
    "leser": 207,
-   "aufrufe": 235
+   "aufrufe": 236
   },
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
@@ -30,8 +30,8 @@
   },
   {
    "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-   "leser": 60,
-   "aufrufe": 68
+   "leser": 59,
+   "aufrufe": 67
   },
   {
    "pfad": "/DenkerVita/Der-Dara",
@@ -60,8 +60,8 @@
   },
   {
    "pfad": "/DenkerVita/Kalayo",
-   "leser": 22,
-   "aufrufe": 28
+   "leser": 23,
+   "aufrufe": 29
   },
   {
    "pfad": "/DenkerVita/Jan-Keno-Janssen",
@@ -310,7 +310,7 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 120,
+     "leser": 119,
      "aufrufe": 138
     },
     {
@@ -335,8 +335,8 @@
     },
     {
      "pfad": "/DenkerVita/Kalayo",
-     "leser": 14,
-     "aufrufe": 14
+     "leser": 15,
+     "aufrufe": 15
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
@@ -616,7 +616,7 @@
     {
      "pfad": "/DenkerVita/Hans-Maggi",
      "leser": 207,
-     "aufrufe": 235
+     "aufrufe": 236
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -640,8 +640,8 @@
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 60,
-     "aufrufe": 68
+     "leser": 59,
+     "aufrufe": 67
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
@@ -670,8 +670,8 @@
     },
     {
      "pfad": "/DenkerVita/Kalayo",
-     "leser": 22,
-     "aufrufe": 28
+     "leser": 23,
+     "aufrufe": 29
     },
     {
      "pfad": "/DenkerVita/Jan-Keno-Janssen",
@@ -926,7 +926,7 @@
     {
      "pfad": "/DenkerVita/Hans-Maggi",
      "leser": 321,
-     "aufrufe": 357
+     "aufrufe": 358
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -980,8 +980,8 @@
     },
     {
      "pfad": "/DenkerVita/Kalayo",
-     "leser": 55,
-     "aufrufe": 64
+     "leser": 56,
+     "aufrufe": 65
     },
     {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
@@ -1231,7 +1231,7 @@
     {
      "pfad": "/DenkerVita/Hans-Maggi",
      "leser": 321,
-     "aufrufe": 357
+     "aufrufe": 358
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1285,8 +1285,8 @@
     },
     {
      "pfad": "/DenkerVita/Kalayo",
-     "leser": 55,
-     "aufrufe": 64
+     "leser": 56,
+     "aufrufe": 65
     },
     {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
@@ -1579,12 +1579,12 @@
      "aufrufe": 24
     },
     {
-     "pfad": "/DenkerVita/Jan-Keno-Janssen",
-     "leser": 18,
-     "aufrufe": 18
+     "pfad": "/DenkerVita/Kalayo",
+     "leser": 19,
+     "aufrufe": 19
     },
     {
-     "pfad": "/DenkerVita/Kalayo",
+     "pfad": "/DenkerVita/Jan-Keno-Janssen",
      "leser": 18,
      "aufrufe": 18
     },

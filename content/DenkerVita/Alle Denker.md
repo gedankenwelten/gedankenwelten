@@ -1210,7 +1210,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Vandana Shiva|Vandana Shiva]]** — Physikerin, Ökofeministin & Umweltaktivistin (Navdanya, Alt-Nobelpreis 1993); Earth Democracy, production boundary, Biopiraterie, Saatgut als Gemeingut — das Lebendige gegen das mechanistische „kapitalistische Patriarchat"; zugleich wissenschaftlich umstritten (Bt-Baumwolle/Suizide)
 
-**[[DenkerVita/Carlotta Voss|Carlotta Voß]]** — Politikwissenschaftlerin & Ideenhistorikerin (FIPH Hannover), Publizistin; erforscht den Postliberalismus als eigenständige Ideologie — J. D. Vance, politische Theologie und die Katechontik hinter MAGA, und setzt eine „personale Demokratie" (Plessner, Ricœur, Cornel West) dagegen
+**[[DenkerVita/Carlotta Voss|Carlotta Voß]]** — Historikerin und Politikwissenschaftlerin (FIPH Hannover), Publizistin; liest die Vordenker um J. D. Vance im Original, nimmt sie ernst, ohne sie für gut gedacht zu halten, und setzt eine „personale Demokratie“ (Plessner, Cornel West) dagegen
 
 **[[DenkerVita/JD Vance|JD Vance]]** — US-Vizepräsident seit 2025, schrieb über die Arbeiterstädte, die der Freihandel zurückließ; erklärte am Vorabend von Doral die Ära des Globalismus für beendet
 

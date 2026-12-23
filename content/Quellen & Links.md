@@ -1017,7 +1017,7 @@ tags:
 
 | | |
 |---|---|
-| **Video** | [If you think the world is ending, watch this](https://www.youtube.com/watch?v=v2NVu_Na6Nc) — Good News, 23.11.2026, 29:41 Min. (keine öffentliche Quellenliste; Quellen im Bild eingeblendet) |
+| **Video** | [If you think the world is ending, watch this](https://www.youtube.com/watch?v=v2NVu_Na6Nc) — Good News, 23.11.2026, 29:41 Min. · [Quellenliste](https://good-news.notion.site/If-You-Think-the-World-Is-Ending-Watch-This-42460ebea8a380cab02cd29ee3c287e6) |
 | **Notiz** | [[GoodNews/Good News - Wenn du glaubst die Welt geht unter]] · [[DenkerVita/Freddy Leppin]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Leppin_WorldEnding_Transkript.txt` |
 

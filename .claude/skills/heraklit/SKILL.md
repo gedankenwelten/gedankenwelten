@@ -103,7 +103,10 @@ Nach dem Vertiefen erneut prüfen:
 □ ## Weiterdenken mit 3–5 Fragen vorhanden?
 ```
 
-Danach der **Fremdblick** (→ `gedankenwelt`, Schritt 5f): `fremdblick.py --note … --quelle …`. Gemini und
+**Danach die zweite Kontrolle mit Sonnet** (→ `gedankenwelt`, Schritt 6a), seit 23.12.2026 Pflicht auch beim Vertiefen und
+Modernisieren.
+
+**Der Fremdblick ist seit 23.12.2026 abgeschaltet und entfällt** (Andreas: sparen). Bis dahin folgte er hier (→ `gedankenwelt`, Schritt 5f): `fremdblick.py --note … --quelle …`. Gemini und
 Kimi lesen die vertiefte Note gegen das Transkript. Die Funde am Transkript nachprüfen und erst dann übernehmen.
 
 ### Schritt 6 — RAG Re-Ingest + Deploy

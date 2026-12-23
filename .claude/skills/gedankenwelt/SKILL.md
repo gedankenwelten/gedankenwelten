@@ -947,7 +947,12 @@ Bild es wirklich klarer macht, erkennbar künstlerisch wie die Banner (Künstler
 
 ---
 
-## Schritt 5f — Fremdblick: zwei Modelle anderer Herkunft (seit 14.11.2026)
+## Schritt 5f — Fremdblick: zwei Modelle anderer Herkunft (seit 14.11.2026, abgeschaltet seit 23.12.2026)
+
+> [!important] Abgeschaltet, der Schritt entfällt (seit 23.12.2026)
+> Andreas: „denke wir streichen den fremdblick fürs erste. muss etwas sparen für die nächste zeit.“ In 30 Tagen waren es
+> fast 48 $. Das Skript endet sofort (Exit 3). Nicht durch andere bezahlte Modelle ersetzen. Die zweite Kontrolle mit
+> Sonnet (Schritt 6a) bleibt. Was folgt, gilt erst wieder, wenn Andreas ihn einschaltet.
 
 Alle anderen Prüfungen (Sherlock, Aristarch, Fremden-Test) laufen auf Claude, dem Modell, das die Note
 schreibt, und teilen damit seine blinden Flecken. Zwei Modelle anderer Herkunft lesen die fertige Note
@@ -1003,7 +1008,7 @@ Montaigne wird selbstständig:
    - Wenn kein Verbindungs-Abschnitt vorhanden: am Ende der Note anlegen
    - Nicht existierende Dateinamen aus Montaignes Liste stillschweigend ignorieren
 
-## Schritt 6a — Zweite Kontrolle mit Sonnet (Pflicht bei neuen Notes, seit 09.12.2026)
+## Schritt 6a — Zweite Kontrolle mit Sonnet (Pflicht bei neuen Notes seit 09.12.2026, beim Modernisieren seit 23.12.2026)
 
 Doppelt hält besser. Die schreibende Session prüft ihre eigene Note mit denselben Gewohnheiten, mit denen sie sie
 geschrieben hat; ein Zitat, das vor der Wendung aufhört, oder ein Satz, der sicherer klingt als die Quelle, fällt ihr
@@ -1013,17 +1018,20 @@ Ziegler-Modernisierungen vom 08./09.12.: In der alten Nietzsche-Note wichen 11 v
 waren erfunden; bei Kant stand ein erfundenes Nietzsche-Zitat in den Verbindungen. Keiner dieser Fehler war beim
 Schreiben aufgefallen.
 
-**Wann:** wenn die Note inhaltlich fertig ist, nach Fremdblick (5f) und Montaigne (6), vor dem Ingest und vor dem
+**Wann:** wenn die Note inhaltlich fertig ist, nach Montaigne (6), vor dem Ingest und vor dem
 Deploy. Bei jeder neuen Note, auch Gedanken und Panoramen, sobald Zitate, Namen, Zahlen oder Verbindungen darin
-stehen. Eine im selben Lauf neu angelegte Vita prüft derselbe Agent mit. Gilt nicht für Modernisierungen (dort gibt es
-Fremden-Test und Fremdblick) und nicht für reine Korrekturen.
+stehen. Eine im selben Lauf neu angelegte Vita prüft derselbe Agent mit. **Seit 23.12.2026 auch bei
+jeder Modernisierung und Vertiefung** von Note, Vita oder Panorama, nach dem Fremden-Test (Andreas: „sonnet kann das
+absofort auch beim modernisieren übernehmen“): Der Fremden-Test sieht nur, was sich geändert hat, und der Fremdblick,
+der die Fassung gegen die Quelle hielt, ist abgeschaltet. Bei Viten ohne Transkript bekommt der Agent die
+Quellenlinks der Vita. Gilt nicht für reine Korrekturen.
 
 **Modell: Sonnet (seit 17.12.2026, Andreas, vorerst).** Vom 09. bis 16.12. lief die Kontrolle mit Fable, solange das
 Wochenbudget es zuließ. Das verbrauchte zu viele Token, die Woche war zu früh am Anschlag. Sonnet fand an anderen
 Notes ähnlich viel (meist 10 bis 29 Funde, der größte Teil getragen). Es bleibt ein anderes Modell als das schreibende
 Opus, mit anderen blinden Flecken. Fable nur, wenn Andreas es für eine Note ausdrücklich sagt.
 
-**Wie:** ein frischer Agent mit `model: "sonnet"` (Agent-Tool, `subagent_type: general-purpose`), kein Fork. Er bekommt
+**Wie:** ein frischer Agent mit `model: "sonnet"` (das Kürzel nimmt das neueste Sonnet, am 23.12.2026 nachgesehen: 5.6; Agent-Tool, `subagent_type: general-purpose`), kein Fork. Er bekommt
 nur, was ein Fremder bekäme: die fertige Note, das Transkript (VTT und TXT, bei Namen die VTT), die Sprecher-Datei,
 falls es eine gibt, und eine neue Vita. **Keine Absicht, keine Arbeitsnotizen, keine Befunde aus Sherlock oder Fremdblick
 über das hinaus, was in der Note steht.** Sonst übernimmt er die Sicht der Schreibenden. Auftrag, sinngemäß:

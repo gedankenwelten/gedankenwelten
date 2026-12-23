@@ -58,6 +58,8 @@ Quelle: [The Economic Legacy of Racism](https://www.youtube.com/watch?v=j2RgwVHS
 
 Die Unabhängigkeitserklärung ist damit ein Freiheitsversprechen an eine Minderheit der Bevölkerung. Weiße Frauen waren im strengen Sinn nicht mitgemeint; schwarze Menschen waren ausdrücklich ausgeschlossen, und zwar von allen Früchten der Staatsgründung.
 
+Über den ersten Satz, die Sklaverei als Antrieb der Unabhängigkeit, streiten Historiker. Als das *1619 Project* der *New York Times* 2019 schrieb, der Schutz der Sklaverei sei ein Hauptgrund der Kolonisten gewesen, widersprach die Historikerin Leslie Harris; später schränkte die Zeitung das auf „einige“ Kolonisten ein. Dass die Sklaverei in die Mitte der amerikanischen Geschichte gehört, sagt auch Harris (→ [[Zeitgeist/Philipp Gassert — Die bipolare Nation#Wem gehört 1776?|Wem gehört 1776?]]).
+
 Darity setzt diesen Befund an den Anfang, weil sein ganzes Argument darauf beruht, dass Ungleichheit einen Ursprung hat, den man benennen kann. Wer diesen Ursprung ausblendet, muss die Erklärung woanders suchen — und findet sie regelmäßig bei denen, die den Schaden tragen.
 
 ### Die Schuld beim Benachteiligten
