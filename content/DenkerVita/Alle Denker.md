@@ -666,7 +666,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Lilith Roska|Lilith Roska]]** — Online-Redakteurin im Social-Media-Team der Arolsen Archives; digitale Erinnerungskultur für ein junges Publikum, Aufklärung über codierte Rechtsextreme-Geschichtsumdeutung (Zahlen, Memes, Emojis)
 
-**[[DenkerVita/Liya Yu|Liya Yu]]** — Politikwissenschaftlerin, neuropolitische Philosophin; Mitbegründerin Neuropolitik; Mentalisierung statt Moralisierung, Dehumanisierung als kognitive Fähigkeit, In-Group-Erweiterung
+**[[DenkerVita/Liya Yu|Liya Yu]]** — Politikwissenschaftlerin, neuropolitische Philosophin in Berlin; ein Gesellschaftsvertrag nach Hobbes, gebaut auf den Schwächen unserer Gehirne; Entmenschlichung als Fähigkeit, Mentalisieren statt Moralisieren
 
 **[[DenkerVita/Lucy Brown|Lucy Brown]]** — US-amerikanische Neurowissenschaftlerin (Albert Einstein College of Medicine); fMRT-Forschung zur romantischen Liebe mit Helen Fisher & Arthur Aron; Liebe als mammalisches Antriebs-/Belohnungssystem (ventrales Tegmentum, Nucleus caudatus)
 

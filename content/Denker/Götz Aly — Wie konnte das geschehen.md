@@ -277,7 +277,7 @@ Bleibt das einfachste Ergebnis des Abends, und vielleicht das wichtigste. Was re
 
 - [[Erich Fromm — Psychoanalyse des Faschismus]] — Aly erklärt das materielle Interesse des Kleinbürgertums am NS-Regime; Fromm das psychische Bedürfnis dahinter. Beide zusammen machen das "Warum" vollständig: Klasse + Charakter
 - [[Steffen Mau — Spaltung der Gesellschaft]] — Mau zeigt eine modernisierte Variante von Alys NS-Mechanismus: statt materieller Teilhabe erkauft die Meritokratie-Ideologie Loyalität durch Selbstbindung — wer an Leistungsgerechtigkeit glaubt, hat keinen Grund zur Revolte
-- [[Liya Yu — Der neuropolitische Gesellschaftsvertrag]] — Yu liefert das neurowissenschaftliche Substrat zur historischen Mittäterschaft: Dehumanisierung als kognitive Fähigkeit, die unter bestimmten Bedingungen systematisch aktiviert wird
+- [[Liya Yu — Der neuropolitische Gesellschaftsvertrag]] — Ein Gegenstück: Yus stärkstes Bild ist ein Gehirn, das Obdachlose wie einen Stuhl verarbeitet. In derselben Studie blieb die Region für das Mitdenken bei beneideten Gruppen aktiv. Alys Antisemitismus des Neides erklärt das Bild also nicht, so unsere Folgerung.
 
 ---
 

@@ -198,7 +198,7 @@ Terre-Patrie und Tianxia sind zwei Entwürfe einer planetaren Schicksalsgemeinsc
 
 ### → [[Liya Yu — Der neuropolitische Gesellschaftsvertrag]]
 
-Yus Absage an das rationalistische Menschenbild — wer die Wahrheit versteht, handle richtig — trifft sich mit Morins nüchternem Befund, dass technischer und wissenschaftlicher Fortschritt zu keinem ethischen führt. Beide sind Naturalisten, die das Gehirn ernst nehmen, und gerade darum gegen den Machbarkeitsglauben, der aus Wissen automatisch Besserung ableitet.
+Yu bezweifelt, dass Menschen richtig handeln, sobald sie die Wahrheit kennen. Morin zieht eine verwandte Lehre aus der Geschichte: Technischer und wissenschaftlicher Fortschritt habe zu keinem ethischen geführt. Die Nähe sehen wir, Yu nennt ihn nicht. Und sie ist zuversichtlicher als er, was Eingriffe angeht, wenn sie nur beim Gehirn ansetzen.
 
 ### → [[DenkerVita/Gert Scobel]]
 

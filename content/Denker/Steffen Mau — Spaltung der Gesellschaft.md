@@ -411,6 +411,10 @@ Maus Satz „je intensiver der Kontakt, desto geringer die Vorurteile“ stützt
 
 Die Theorie hinter diesem Gespräch: die vier Arenen, die Arten von Triggern und der stillschweigende Gesellschaftsvertrag, in der Fassung eines kürzeren Podiums.
 
+### → [[Denker/Liya Yu — Der neuropolitische Gesellschaftsvertrag#Ein Fest, ein Garten, eine Schulklasse|Liya Yu — Der neuropolitische Gesellschaftsvertrag]]
+
+Yu rät Stadtplanern zu Orten, an denen Fremde eine halbe Stunde lang auf dasselbe schauen, etwa in einem Gemeinschaftsgarten. Was die Forschung über solchen Kontakt weiß, steht oben: Er senkt Vorurteile, in strengen Studien schwächer als erhofft.
+
 ### → [[Zeitgeist/DW Reporter — AfD und rechte Influencer in Sachsen-Anhalt|DW Reporter — AfD und rechte Influencer in Sachsen-Anhalt]]
 
 Eine Clique im Querfurter Stadtbad, die sich über die AfD uneinig ist, das ausspricht und befreundet bleibt: der Befund gegen die gespaltene Gesellschaft, mitten in der Hochburg. Zugleich ein Gegentest zu den Polarisierungsunternehmern: Der erfolgreichste Satz des AfD-Spitzenkandidaten ist eine zutreffende Beschreibung, kein Trigger.

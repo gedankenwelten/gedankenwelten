@@ -493,9 +493,9 @@ weil sie im Streifendienst verschwindet, wo niemand eine Razzia filmen kann.
 
 Was der Familie Pretti am längsten wehtut, ist keine Handlung, sondern eine Wortwahl: *assassin*,
 *domestic terrorist*, *agitator* — über einen erschossenen US-Bürger, gepostet von der zweithöchsten
-Ebene der Regierung, und sieben Monate später noch online. Yus Befund erklärt, warum das mehr ist als
-Beleidigung: Dehumanisierung ist eine abschaltbare Wahrnehmungsleistung, und die Sprache schaltet sie
-ab, bevor irgendein Verfahren beginnt. Die Umschreibung des Opfers zum Täter ist die billigste
+Ebene der Regierung, und sieben Monate später noch online. Mit Yu gelesen ist das mehr als
+Beleidigung: Solche Worte machen es leichter, den Menschen dahinter nicht mehr zu sehen, noch
+bevor irgendein Verfahren beginnt. Die Umschreibung des Opfers zum Täter ist die billigste
 verfügbare Form von Straflosigkeit.
 
 ### → [[MONITOR — Abschiebungen vs. Fachkräfte]]

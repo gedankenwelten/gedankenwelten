@@ -363,7 +363,7 @@ Und die Leser? In der Mainzer Langzeitstudie vertrauten Ende 2024 47 Prozent der
 - [[Steffen Mau — Spaltung der Gesellschaft]] — 80% erkennen Ungleichheit, aber „folgenloses Bewusstsein" — asymmetrisches Agenda Setting verhindert politische Konsequenzen
 - [[Steffen Mau — Triggerpunkte Konsens und Konflikt]] — Polarisierungsunternehmer als die konkreten Akteure hinter Mausfelds „kognitiven Managementtechniken"
 - [[Heinz Bude — Gesellschaft der Angst]] — Budes diffuse Angst als Symptom; Mausfeld liefert die strukturelle Erklärung: kognitive Managementtechniken erzeugen die Ohnmacht
-- [[Liya Yu — Neuropolitik und die Grenzen der Moral]] — Yu zeigt die neuronalen Mechanismen, die Mausfelds psychologische Demobilisierung erst ermöglichen
+- [[Liya Yu — Neuropolitik und die Grenzen der Moral]] — Mausfeld fragt, wie Macht unsere Wahrnehmung lenkt, Yu, was unsere Gehirne von sich aus übersehen. Dass das eine das andere erst möglich mache, sagt sie nicht.
 - [[Panorama/NoAfD|Panorama: NoAfD]] — Mausfelds Angst-Umlenkung (die aus Entsicherung entstehende psychische Energie wird auf Feindbilder gelenkt) ist im Panorama als Machttechnik-Dimension des Scharnier-Mechanismus eingeordnet: Die Abwertung nach unten ist kein Selbstläufer — sie wird bewirtschaftet.
 - [[Demirovic und Lorey — Foucaults Gouvernementalitaet]] — Mausfelds unsichtbare Machttechniken konkretisieren Foucaults Gouvernementalität: Die „Lämmer" sind die erfolgreich regierten Subjekte
 - [[Martyna Linartas — Unverdiente Ungleichheit]] — Die „Leistungsgesellschaft"-Erzählung als neoliberales Narrativ, das Vermögenskonzentration legitimiert — Mausfelds Bewusstseinsbewirtschaftung am empirischen Beispiel

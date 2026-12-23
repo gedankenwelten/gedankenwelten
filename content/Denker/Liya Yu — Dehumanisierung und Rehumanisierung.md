@@ -85,14 +85,14 @@ Quelle: [Liya Yu: Neuropolitik – Neue Wege aus Populismus und Polarisierung (L
 
 > *„Unsere Hirne können täglich nur so viele Menschen humanisieren."*
 
-Yu erzählt die Szene, die jeder kennt: langer Tag, Streit, Regen — und auf dem Heimweg eine obdachlose Person. Man weiß: Blickkontakt würde Empathie auslösen, ein Gespräch, eine Verpflichtung. Und man schaut weg. Keine Bosheit — das Gehirn schützt sich vor Humanisierung, wenn es ausgelastet ist; dieselbe Bewegung wie morgens bei den Kriegsnachrichten, die man heute nicht auch noch an sich heranlassen kann. Obdachlose sind weltweit die am stärksten dehumanisierte Gruppe; in den USA kommen Sozialhilfeempfänger dazu, in Hongkong philippinische Hausangestellte — jede Gesellschaft hat ihre eigenen Stühle. Yus Pointe ist die Entmoralisierung: Es macht dich nicht zum schlechten Menschen. Es geht schlicht nicht anders. Aber gerade weil es ein Mechanismus ist und kein Charakterfehler, lässt es sich managen — man muss das eigene Gehirn kennenlernen wie ein Instrument, das man stimmen kann.
+Yu erzählt die Szene, die jeder kennt: langer Tag, Streit, Regen — und auf dem Heimweg eine obdachlose Person. Man weiß: Blickkontakt würde Empathie auslösen, ein Gespräch, eine Verpflichtung. Und man schaut weg. Keine Bosheit — das Gehirn schützt sich vor Humanisierung, wenn es ausgelastet ist; dieselbe Bewegung wie morgens bei den Kriegsnachrichten, die man heute nicht auch noch an sich heranlassen kann. Obdachlose gehören weltweit zu den am stärksten dehumanisierten Gruppen; in den USA kommen Sozialhilfeempfänger dazu, in Hongkong philippinische Hausangestellte — jede Gesellschaft hat ihre eigenen Stühle. Yus Pointe ist die Entmoralisierung: Es macht dich nicht zum schlechten Menschen. Es geht schlicht nicht anders. Aber gerade weil es ein Mechanismus ist und kein Charakterfehler, lässt es sich managen — man muss das eigene Gehirn kennenlernen wie ein Instrument, das man stimmen kann.
 
 > [!note] Eigene Einschätzung
 > Das ist die vielleicht heilsamste Stelle des Vortrags — und die heikelste. Heilsam, weil sie die Scham aus dem Wegschauen nimmt und damit Energie freisetzt, die der Shaming-Diskurs verbrennt. Heikel, weil „Empathie ist begrenzt" sich auch als Ausrede lesen lässt, es gar nicht erst zu versuchen. Yu selbst zieht die Grenze sauber: Der Mechanismus entschuldigt den einzelnen Moment, nicht die Gewohnheit. Die Konsequenz wäre ein bewusster Umgang mit dem eigenen Empathie-Budget — wem gebe ich heute meine Humanisierung? — statt der Illusion, man schulde sie allen gleichzeitig.
 
 ### Wenn der Mensch zum Stuhl wird
 
-[▶ 33:11](https://www.youtube.com/watch?v=woDAlWqcpfA&t=1991) — Dann der Befund, auf dem Yus gesamtes Werk ruht: die Studie ihres Doktorvaters Lasana Harris. Beim Stereotypisieren anderer Menschen ist der **mediale präfrontale Cortex** (mPFC) aktiv — die Hirnregion, die wir brauchen, um uns in andere hineinzuversetzen. Bei einer bestimmten, ekelbasierten Dehumanisierung aber — im US-Kontext ausgelöst durch Bilder von Obdachlosen, Drogenkonsumenten, Sozialhilfeempfängern — schaltet der mPFC ab.
+[▶ 33:11](https://www.youtube.com/watch?v=woDAlWqcpfA&t=1991) — Dann der Befund, auf dem Yus gesamtes Werk ruht: die Studie ihres Doktorvaters Lasana Harris. Beim Stereotypisieren anderer Menschen ist der **mediale präfrontale Cortex** (mPFC) aktiv — die Hirnregion, die wir brauchen, um uns in andere hineinzuversetzen. Bei einer bestimmten, ekelbasierten Dehumanisierung aber — im US-Kontext ausgelöst durch Bilder von Obdachlosen, Drogenkonsumenten, Sozialhilfeempfängern — schaltet der mPFC ab. *(sie sprach schwächer an, bei zehn Versuchspersonen → [[#Faktencheck|Faktencheck]])*
 
 > *„Wenn ich jemanden dehumanisiere, passiert auf meiner Hirnebene dasselbe, als wenn ich mir einen Stuhl anschaue."*
 
@@ -114,7 +114,7 @@ Was da abschaltet, ist noch nicht Empathie, sondern etwas Grundlegenderes: **Men
 
 ### Der Dissonanz auf der Spur — warum Yu ins Gehirn schaut
 
-[▶ 47:05](https://www.youtube.com/watch?v=woDAlWqcpfA&t=2825) — Der Ursprung ihres Ansatzes ist eine Wunde. Als deutsche Chinesin, oft die einzige asiatische Frau im Raum, erlebte Yu wiederholt Menschen, die „unheimlich schöne Dinge" über Menschenrechte und Inklusion sagten — und sie im direkten Umgang nicht humanisierten. Sie konnte den Finger nicht darauf legen, aber sie kannte die Dissonanz. Die Geschichte kennt sie auch: Kant, der die Sklaverei am Ende ablehnte und Schwarze dennoch in seinen Schriften herabsetzte; hochrangige Nazis, die Goethe lasen und Wagner liebten; indische Polizisten, die nach einem Jahr Menschenrechtstraining wunderbar über Gandhi sprachen — nur für die muslimische Minderheit galten die Rechte nicht. Das Gesagte und das Getane laufen auseinander, und keine Ideologiekritik erklärt warum. Yus Antwort: Weil Werte und Mentalisierung in verschiedenen Systemen wohnen. Man kann das eine perfekt beherrschen, während das andere selektiv abschaltet. Deshalb der Hirn-Ansatz — als einziger Weg, dieser Dissonanz auf den Grund zu gehen. Und deshalb ihr Credo, mit Maya Angelou und Terenz: *Nichts Menschliches ist mir fremd* — auch das Dunkle nicht, gerade das Dunkle nicht.
+[▶ 47:05](https://www.youtube.com/watch?v=woDAlWqcpfA&t=2825) — Der Ursprung ihres Ansatzes ist eine Wunde. Als deutsche Chinesin, oft die einzige asiatische Frau im Raum, erlebte Yu wiederholt Menschen, die „unheimlich schöne Dinge" über Menschenrechte und Inklusion sagten — und sie im direkten Umgang nicht humanisierten. Sie konnte den Finger nicht darauf legen, aber sie kannte die Dissonanz. Die Geschichte kennt sie auch: Kant, der die Sklaverei am Ende ablehnte und Schwarze dennoch in seinen Schriften herabsetzte; hochrangige Nazis, die Goethe lasen und Wagner liebten; indische Polizisten, die nach einem Jahr Menschenrechtstraining wunderbar über Gandhi sprachen — nur für die muslimische Minderheit galten die Rechte nicht. Das Gesagte und das Getane laufen auseinander, und keine Ideologiekritik erklärt warum. Yu vermutet die Antwort im Gehirn: Man kann schöne Werte vertreten und den Menschen vor sich trotzdem nicht als vollen Menschen wahrnehmen. Deshalb der Hirn-Ansatz — als einziger Weg, dieser Dissonanz auf den Grund zu gehen. Und deshalb ihr Credo, mit Maya Angelou und Terenz: *Nichts Menschliches ist mir fremd* — auch das Dunkle nicht, gerade das Dunkle nicht.
 
 ### Der künstliche Vertrag und die Gesamtkunstbefreiung
 
@@ -131,8 +131,8 @@ Utopie ist für Yu nichts Naturgegebenes, sondern etwas, das noch nicht existier
 
 ## Faktencheck
 
-> [!success] Bestätigt — Harris/Fiske: mPFC-Deaktivierung bei Dehumanisierung
-> Die Studie von Lasana Harris und Susan Fiske zeigte, dass Bilder extremer Fremdgruppen (Obdachlose, Drogenabhängige) den medialen präfrontalen Cortex nicht aktivieren — anders als alle anderen sozialen Gruppen — und stattdessen Ekel-assoziierte Aktivierung (Insula, Amygdala) auslösen. Quelle: [Harris & Fiske 2006, *Psychological Science*](https://doi.org/10.1111/j.1467-9280.2006.01793.x)
+> [!warning] Vereinfacht — Harris/Fiske: „Der mediale präfrontale Cortex schaltet ab“
+> Bei Fotos von Obdachlosen und Drogenabhängigen sprach die Region schwächer an als bei anderen Gruppen und blieb unter der Schwelle für einen Befund; stumm war sie nicht. Gemessen wurden zehn Studierende, die Bilder von Dingen sahen zwölf andere, ein Stuhl war nicht dabei ([Harris & Fiske 2006](https://doi.org/10.1111/j.1467-9280.2006.01793.x), im Original gelesen). Eine unabhängige Wiederholung haben wir nicht gefunden. Ausführlich: [[Denker/Liya Yu — Der neuropolitische Gesellschaftsvertrag#Was weiß der Scanner mehr?|Was weiß der Scanner mehr?]] *(Korrigiert am 23.12.2026, vorher „Bestätigt“ ohne Angabe der Studiengröße.)*
 
 > [!success] Bestätigt — Other-Race-Effekt bei Säuglingen
 > Säuglinge zeigen mit 3 Monaten erste Eigengruppen-Präferenz bei Gesichtern; zwischen 6 und 9 Monaten verengt sich die Unterscheidungsfähigkeit auf eigene Ethnie (perceptual narrowing). Quelle: [Kelly et al. 2007, *Psychological Science*](https://doi.org/10.1111/j.1467-9280.2007.02029.x)
@@ -141,7 +141,7 @@ Utopie ist für Yu nichts Naturgegebenes, sondern etwas, das noch nicht existier
 > Kteily, Hodson & Bruneau zeigten in mehreren Studien (u.a. Israeli-Palästinenser-Kontext), dass das Gefühl, dehumanisiert zu werden, Gegenaggression und Kooperationsverweigerung stärker vorhersagt als bloßes Vorurteil (dislike). Quelle: [Kteily et al. 2016, *Journal of Personality and Social Psychology*](https://doi.org/10.1037/pspa0000044)
 
 > [!success] Bestätigt — Schmerz-Unterbehandlung schwarzer Patienten
-> Schwarze Patienten in den USA erhalten systematisch weniger Schmerzmittel; die Virginia-Studie zeigte, dass falsche biologische Überzeugungen („dickere Haut") die Schmerz-Fehleinschätzung vorhersagen. Ein Online-Experiment aus dieser Studie ließ sich 2024 in einer großen Wiederholung nicht bestätigen ([Holzmeister et al. 2024](https://doi.org/10.1038/s41562-024-02062-9)). Dass Schwarze in den USA seltener Schmerzmittel bekommen, zeigen dagegen Behandlungsdaten aus vielen Studien ([Meghani, Byun & Gallagher 2012, Meta-Analyse](https://doi.org/10.1111/j.1526-4637.2011.01310.x)). Quelle: [Hoffman et al. 2016, *PNAS*](https://doi.org/10.1073/pnas.1516047113)
+> Schwarze Patienten in den USA erhalten systematisch weniger Schmerzmittel; die Virginia-Studie zeigte, dass falsche biologische Überzeugungen („dickere Haut") die Schmerz-Fehleinschätzung vorhersagen. Der Teil dieser Studie, an dem Laien teilnahmen, ließ sich 2024 in einer großen Wiederholung nicht bestätigen ([Holzmeister et al. 2024](https://doi.org/10.1038/s41562-024-02062-9)). Dass Schwarze in den USA seltener Schmerzmittel bekommen, zeigen dagegen Behandlungsdaten aus vielen Studien ([Meghani, Byun & Gallagher 2012, Meta-Analyse](https://doi.org/10.1111/j.1526-4637.2011.01310.x)). Quelle: [Hoffman et al. 2016, *PNAS*](https://doi.org/10.1073/pnas.1516047113)
 
 > [!success] Bestätigt — Trump-Zugewinne 2020 bei Hispanics und Schwarzen
 > Trump verbesserte sich 2020 gegenüber 2016 bei hispanischen Wählern deutlich: 28 % → 38 % (+10 Punkte) laut Pew Validated Voters ([Behind Biden's 2020 Victory](https://www.pewresearch.org/politics/2021/06/30/behind-bidens-2020-victory/)). Der leichte Zugewinn bei schwarzen Männern stammt aus Edison-Exit-Polls — Pew weist ihn nicht separat aus, schwarze Wähler insgesamt blieben bei ~92 % Biden. Yus Kernaussage (Zugewinn bei beiden Gruppen) trägt.
@@ -195,7 +195,7 @@ Die Keynote-Note zur akademischen Fassung: Hirndaten nicht ontologisch lesen, de
 
 ### → [[Gedanken/Das unsichtbare Netzwerk — Die Macht in Dir]]
 
-Lucs Gravitations-These findet hier ihr neurowissenschaftliches Gegenstück: Rehumanisierung geschieht in der einzelnen Begegnung — multiple Kategorien sehen, mentalisieren, den Blick nicht abwenden — und wirkt unsichtbar weiter, wie die Fäden der Weber. Yu liefert den Mechanismus, warum die kleine Begegnung nicht klein ist: Sie schaltet im Gehirn des anderen buchstäblich die Menschwahrnehmung wieder ein.
+Lucs Gravitations-These findet hier ihr neurowissenschaftliches Gegenstück: Rehumanisierung geschieht in der einzelnen Begegnung — multiple Kategorien sehen, mentalisieren, den Blick nicht abwenden — und wirkt unsichtbar weiter, wie die Fäden der Weber. Yu liefert den Mechanismus, warum die kleine Begegnung nicht klein ist: Wer hinsieht, nimmt den anderen wieder als Menschen wahr, und das verändert zuerst den, der hinsieht.
 
 ### → [[Gedanken/Vertrauen und das aufgeloeste Opfer]]
 
@@ -211,7 +211,7 @@ Der produktivste Widerspruch im Bestand: Bregman verteidigt das gute Menschenbil
 
 ### → [[Zeitgeist/Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft]]
 
-Heitmeyer beschreibt soziologisch, was Yu neuronal vermisst: gruppenbezogene Menschenfeindlichkeit als Verrohungsprozess, der sich Schicht für Schicht normalisiert. Seine „Durchrohung" ist die gesellschaftliche Skalierung dessen, was bei Yu als mPFC-Abschaltung im Einzelhirn beginnt.
+Heitmeyer sucht die Ursache in den Verhältnissen, die Menschenfeindlichkeit Schicht für Schicht normal werden lassen. Yu setzt beim einzelnen Gehirn an. Er würde ihr wohl entgegenhalten, dass die Strukturen aus der Kritik geraten, wenn man die Verrohung aus dem Einzelnen erklärt.
 
 ### → [[Denker/Aladin El-Mafaalani — Misstrauensgemeinschaften und was die AfD wirklich stoppt (taz FUTURZWEI-Talk)]]
 
@@ -219,7 +219,7 @@ Beide suchen nach dem, was gegen die AfD wirklich wirkt, und beide verwerfen den
 
 ### → [[Denker/Hannah Arendt — Die Banalität des Bösen]]
 
-Yus stärkstes Motiv — Nazis, die Goethe lasen; Kant, der die Sklaverei ablehnte und Schwarze dennoch herabsetzte — ist Arendts Frage in neuer Sprache: Das Böse braucht kein Dämonengesicht, es entsteht im Ausfall des Sich-Hineinversetzens. Was Arendt „Gedankenlosigkeit" nannte, bekommt bei Yu ein neuronales Substrat: die abgeschaltete Mentalisierung.
+Yus stärkstes Motiv — Nazis, die Goethe lasen; Kant, der die Sklaverei ablehnte und Schwarze dennoch herabsetzte — ist Arendts Frage in neuer Sprache: Das Böse braucht kein Dämonengesicht, es entsteht im Ausfall des Sich-Hineinversetzens. Was Arendt „Gedankenlosigkeit" nannte, ähnelt dem, was Yu die ausbleibende Mentalisierung nennt. Die Brücke ist unsere, und gerade Eichmann gilt heute als überzeugter Täter.
 
 ### → [[Spuren/USA-ICE-Einwanderungsvollzug-im-Schatten-der-Aufmerksamkeit|Spur: USA und ICE — Einwanderungsvollzug im Schatten der Aufmerksamkeit]]
 
@@ -230,7 +230,7 @@ behördlich institutionalisiert.
 
 ### → [[Denker/Erich Fromm — Psychoanalyse des Faschismus]]
 
-Beide verwerfen das rationalistische Aufklärungs-Menschenbild — und beantworten dieselbe Frage („warum begehren die Unterdrückten nicht auf?") auf verschiedenen Tiefenschichten: Fromm in der Charakterstruktur (autoritärer Charakter, Verdrängung), Yu im Mechanismus (Werte und Mentalisierung wohnen in getrennten Systemen).
+Beide verwerfen das rationalistische Aufklärungs-Menschenbild — und beantworten dieselbe Frage („warum begehren die Unterdrückten nicht auf?") auf verschiedenen Tiefenschichten: Fromm in der Charakterstruktur (autoritärer Charakter, Verdrängung), Yu an der Grenze der eigenen Gruppe. Zusammengestellt haben wir beide, Yu nennt ihn nicht.
 
 ### → [[Denker/Carel van Schaik und Kai Michel — Die drei Naturen des Menschen]]
 
@@ -238,7 +238,7 @@ Die dritte Position neben Bregman und Yu: van Schaik liest den Menschen als evol
 
 ### → [[Zeitgeist/Nicholas Potter — Die neue autoritäre Linke (taz Talk)]]
 
-Innen- und Außenansicht desselben Phänomens: Yu kritisiert das „pietistische Reinheitsgebot" ihrer eigenen linken Bubble neuronal (wer den Gegner nicht mentalisieren darf, verliert die Konfliktlösungsfähigkeit), Potter kartiert denselben autoritären Zug diskursiv — Abweichung wird sanktioniert statt verhandelt.
+Zwei Blicke auf einen verwandten Zug: Yu kritisiert das „pietistische Reinheitsgebot" ihrer eigenen linken Bubble neuronal (wer den Gegner nicht mentalisieren darf, verliert die Konfliktlösungsfähigkeit), Potter beschreibt kleine autoritäre Gruppen am linken Rand, in denen Abweichung bestraft wird. Die Linke im Ganzen meint er nicht.
 
 ### → [[Gedanken/Gefangene des Systems — Elitenerziehung und die Verrohung der Macht]]
 
@@ -246,11 +246,11 @@ Yus Mechanismus in Anwendung: Die Gedanken-Note nutzt die mPFC-Abschaltung berei
 
 ### → [[Denker/Robert Musil — Die Verwirrungen des Zoeglings Toerless]]
 
-Die literarische Urszene, ein Jahrhundert vor dem Hirnscan: Musils Beineberg erklärt 1906, das bloße Menschsein sei „eine bloße äffende, äußerliche Ähnlichkeit" — und die imaginären Zahlen werden im Roman ausgerechnet mit einem Stuhl erklärt, den man einem Abwesenden hinstellt. Was Yu misst, hat Musil erzählt: bis hin zum Zuschauer, dessen Faszination das Mitleid ersetzt.
+Die literarische Urszene, ein Jahrhundert vor dem Hirnscan: Musils Beineberg erklärt 1906, das bloße Menschsein sei „eine bloße äffende, äußerliche Ähnlichkeit" — und die imaginären Zahlen werden im Roman ausgerechnet mit einem Stuhl erklärt, den man einem Abwesenden hinstellt. Was Yu am Hirnscan zeigt, hat Musil erzählt: bis hin zum Zuschauer, dessen Faszination das Mitleid ersetzt.
 
 ### → [[Martin Buber und Emmanuel Levinas — Ich, Du und der Andere]]
 
-Was Yu als Abschalten der Mentalisierung misst, nannte Buber 1923 das Grundwort Ich–Es. Levinas ging weiter und sah die Gewalt schon im Denken, das den Anderen einordnet.
+Was Yu als Abschalten der Mentalisierung beschreibt, erinnert an das, was Buber 1923 das Grundwort Ich–Es nannte. Levinas ging weiter und sah die Gewalt schon im Denken, das den Anderen einordnet.
 
 ### → [[Harry Pfau — Harry macht satt]]
 Rehumanisierung im Klassenzimmer: Ein früherer Obdachloser erzählt Jugendlichen, wie es auf der Straße ist, bis sie sagen, das könnte ihnen auch passieren.

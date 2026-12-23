@@ -395,7 +395,7 @@ Die Gegenprobe im Großen: Was hier für die kleine Geste gilt, gilt dort für e
 
 ### → [[Denker/Liya Yu — Dehumanisierung und Rehumanisierung]]
 
-Die neurowissenschaftliche Unterfütterung der Gravitations-These: Yu zeigt den Mechanismus, warum die kleine Begegnung nicht klein ist — wer einen Menschen in mehreren Kategorien sieht und mentalisiert, schaltet in dessen Gehirn buchstäblich die Menschwahrnehmung wieder ein. Rehumanisierung geschieht im Maßstab 1:1 und wirkt unsichtbar weiter, wie die Fäden der Weber.
+Yu gibt der Gravitations-These einen Grund, warum die kleine Begegnung nicht klein ist: Wer einen Menschen in mehreren Kategorien sieht und sich in ihn hineindenkt, nimmt ihn wieder als Menschen wahr. Verändert wird zuerst der, der hinsieht. Rehumanisierung geschieht im Maßstab 1:1 und wirkt unsichtbar weiter, wie die Fäden der Weber.
 
 ### → [[Gedanken/Der Stein in der Luft — was wir werfen, faellt zurueck|Der Stein in der Luft — was wir werfen, fällt zurück]]
 

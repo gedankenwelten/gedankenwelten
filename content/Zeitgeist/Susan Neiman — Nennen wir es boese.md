@@ -301,6 +301,10 @@ Winkelmanns Einwand hat ebenfalls Daten. Über 67 Arbeiten hinweg wirken moralis
 
 Arendt sagt, das radikal Böse lasse sich nicht durch die bösen Motive Eigennutz, Habgier und Machtgier erklären. Neiman dreht die Blickrichtung um. Gefährlich ist für sie eine Kultur, die *nur noch* diese Motive kennt, denn wo jeder für eigennützig gilt, sieht das Böse normal aus. Ihr Begriff von Ideologie als einem Maß an Banalitäten, die niemand mehr prüft, ist Arendts Gedankenlosigkeit, übertragen von einem Mann auf eine ganze Epoche.
 
+### → [[Denker/Liya Yu — Der neuropolitische Gesellschaftsvertrag#Mit wem man nicht zu Abend essen möchte|Liya Yu — Der neuropolitische Gesellschaftsvertrag]]
+
+Neiman will das Wort böse zurückholen, Yu will vom Moralisieren weg und sagt, wir alle könnten entmenschlichen. Die Forschung in beiden Notes gibt jeder ein Stück: Moralische Sprache bringt die eigenen Leute an die Urne, die Gegenseite erreicht sie kaum.
+
 ### → [[Carsten Brosda — Naechste Demokratie|Carsten Brosda — Nächste Demokratie?]]
 
 Brosda vermisst mit Cassirer die eigenen Bilder der Demokraten und fürchtet die alten Mythen, in denen der Mensch dem Menschen ein Wolf ist. Neiman beschreibt dieselbe Lücke als „mehr Netto vom Brutto“. In einem Punkt widersprechen sie sich: Brosda nennt Gerechtigkeit transaktional und zieht Solidarität vor. Für Neiman ist Gerechtigkeit der Moralbegriff überhaupt.

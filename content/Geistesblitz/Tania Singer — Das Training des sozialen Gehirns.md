@@ -264,7 +264,7 @@ Singer nennt sich einen „Inner Change Agent“ und lässt die Institutionen un
 
 ### → [[Denker/Liya Yu — Neuropolitik und die Grenzen der Moral#Mentalisierung — der Schlüssel jenseits der Empathie|Liya Yu — Neuropolitik und die Grenzen der Moral]]
 
-Singers drittes Modul übt, was Liya Yu für grundlegender hält als Empathie: die Perspektive des anderen, die *Theory of Mind*. Singers eigener Befund setzt dem eine Grenze, großzügiger machte das warme Affektmodul, das Perspektivmodul nicht. Beide zielen auf die Grenze der eigenen Gruppe, Yu über ein banales Detail, Singer über den täglichen Anruf.
+Singers drittes Modul übt, was Liya Yu für grundlegender hält als Empathie: die Perspektive des anderen, die *Theory of Mind*. Singers eigener Befund setzt dem eine Grenze, großzügiger machte das warme Affektmodul, das Perspektivmodul nicht. Beide zielen auf die Grenze der eigenen Gruppe, Yu über ein banales Detail, Singer über den täglichen Anruf. In ihrer [[Denker/Liya Yu — Der neuropolitische Gesellschaftsvertrag#Mentalisieren ist weniger als Empathie|Keynote]] beruft sich Yu für den Unterschied auf Singer.
 
 ### → [[Denker/Carlo Cipolla — Die fünf Gesetze der Dummheit#Wann wird Helfen zum Selbstschaden?|Carlo Cipolla — Die fünf Gesetze der Dummheit]]
 

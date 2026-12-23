@@ -240,7 +240,7 @@ Tugendhat und Levinas saßen beide in Heideggers Freiburger Hörsaal und haben s
 
 ### → [[Liya Yu — Dehumanisierung und Rehumanisierung]]
 
-Yus Befund, dass beim Dehumanisieren im Gehirn dasselbe geschieht wie beim Anblick eines Stuhls, ist Bubers Ich–Es im Hirnscan. Ihre Meta-Dehumanisierung zeigt, wie Gegenseitigkeit ins Negative kippen kann — genau dort, wo Buber sie als Heilmittel sieht. Und ihr Rezept, mehr Kategorien statt einer großen Schublade, hätte Levinas zögern lassen: Für ihn beginnt die Gewalt schon im Kategorisieren.
+Yus Bild, dass wir einen entmenschlichten Menschen fast wie einen Stuhl ansehen, erinnert an Bubers Ich–Es. Ihre Meta-Dehumanisierung zeigt, wie Gegenseitigkeit ins Negative kippen kann — genau dort, wo Buber sie als Heilmittel sieht. Und ihr Rezept, mehr Kategorien statt einer großen Schublade, hätte Levinas zögern lassen: Für ihn beginnt die Gewalt schon im Kategorisieren.
 
 ### → [[Hannah Arendt — Die Banalität des Bösen]]
 

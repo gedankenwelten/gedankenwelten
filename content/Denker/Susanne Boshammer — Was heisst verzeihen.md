@@ -339,7 +339,7 @@ Die Schwester-Note vom Morgen derselben Konferenz. Bleisch sagt dort, Großzügi
 Safferling sagt über die Spruchkammern der Nachkriegszeit, man habe sich „wechselseitig unglaublich viel verziehen“. In Boshammers Begriffen war das Nachsicht und Vergessen, Schwamm drüber, denn verziehen werden kann nur, was zuvor als Unrecht ausgesprochen wurde. Ihre Antwort an den Zuhörer, der nach der Erinnerungskultur fragt, ist die Gegenrechnung: Verzeihen heißt nicht vergessen.
 
 ### → [[Liya Yu — Dehumanisierung und Rehumanisierung]]
-Boshammers Geständnis in der Fragerunde, es falle ihr schwer, bei Rechten Überzeugung und Person zu trennen, ist Yus Meta-Dehumanisierung im Selbstversuch. Was Boshammer als Übung beschreibt, die Fähigkeit behalten, Menschen zu sehen, nennt Yu Rehumanisierung durch mehrere Kategorien: die Lügnerin wieder als Person sehen, die gelogen hat.
+Boshammers Geständnis in der Fragerunde, es falle ihr schwer, bei Rechten Überzeugung und Person zu trennen, zeigt im Kleinen, was Yu von uns allen sagt: Auch wer es besser weiß, sieht nicht jeden als ganzen Menschen. Was Boshammer als Übung beschreibt, die Fähigkeit behalten, Menschen zu sehen, nennt Yu Rehumanisierung durch mehrere Kategorien: die Lügnerin wieder als Person sehen, die gelogen hat.
 
 ### → [[Hannah Arendt — Denken ohne Geländer]]
 Arendts frühe Formel vom „unverzeihlichen, radikal Bösen“, das keine Freundschaft vergeben konnte, ist die stärkste Gegenposition zu Boshammers Satz, Verzeihen sei eine Großzügigkeit, die allen zur Verfügung steht. Zwischen beiden steht Eva Mozes Kor, die das Unverzeihliche verzieh und dafür angefeindet wurde.

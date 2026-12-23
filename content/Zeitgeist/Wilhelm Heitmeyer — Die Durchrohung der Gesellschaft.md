@@ -492,7 +492,7 @@ Heitmeyers strukturelle Brutalität trifft auf die Jugendhilfe-Kürzungen mit be
 
 ### → [[Denker/Liya Yu — Dehumanisierung und Rehumanisierung]]
 
-Das neuronale Substrat der Durchrohung: Was Heitmeyer soziologisch als schichtweise Normalisierung gruppenbezogener Menschenfeindlichkeit beschreibt, beginnt bei Yu als mPFC-Abschaltung im Einzelhirn — und ihre Rehumanisierungs-Strategien sind der Versuch, den Prozess an der Wurzel umzukehren.
+Der Gegenpol: Was Heitmeyer als schichtweise Normalisierung von Menschenfeindlichkeit beschreibt, sucht Yu im einzelnen Gehirn, und dort setzen auch ihre Wege zurück an. Aus Heitmeyers Sicht gerieten damit wohl die Strukturen aus dem Blick.
 
 ### → [[Denker/Robert Musil — Die Verwirrungen des Zoeglings Toerless]]
 
@@ -520,7 +520,7 @@ Die Durchrohung im Zeitraffer eines Schuljahres, erzählt 1906: Vom Diebstahl ü
 - [[Walther Ziegler — Kafka in 60 Minuten]] — Kafkas Seil-Metapher ist die literarische Grundlage für Heitmeyers These: Wenn Kapitalismus die Seile systematisch kappt, folgt Verrohung — Entsolidarisierung als strukturelles Programm
 - [[Poerksen und Goepel — Debatte neu denken|Pörksen und Göpel — Debatte NEU DENKEN]] — Pörksens „Gamifizierung von Grausamkeit" beschreibt kommunikativ, was Heitmeyer strukturell analysiert: die Normalisierung des Empathieverlusts in digitalisierten Öffentlichkeiten
 - [[Steffen Mau — Spaltung der Gesellschaft]] — Maus „Polarisierungsunternehmer" benennt die politischen Akteure, die Heitmeyers gesellschaftliches Substrat der Menschenfeindlichkeit gezielt aktivieren und in elektorale Erfolge übersetzen
-- [[Liya Yu — Neuropolitik und die Grenzen der Moral]] — Heitmeyers soziologische „Verrohung" und Yus neurowissenschaftliche „Dehumanisierung" beschreiben dasselbe Phänomen aus komplementären Perspektiven
+- [[Liya Yu — Neuropolitik und die Grenzen der Moral]] — Einig sind sich beide darin, dass Belehrung gegen Erfahrung nicht ankommt. Uneins wären sie über den Ort: Heitmeyer sucht die Durchrohung in den Strukturen, Yu die Entmenschlichung im Einzelnen
 - [[Petersdorff und Seydack — Wie wir unsere Leichtigkeit retten]] — Das fragile „Wir" bei Petersdorff/Seydack spiegelt Heitmeyers Diagnose des Empathieverlusts.
 - [[Markus Gabriel — Universelle Moral]] — Heitmeyer beschreibt die Symptome (Verrohung, Kontrollverlust), Gabriel die philosophische Therapie (Ethical Literacy, Diskursmonetarisierung)
 - [[Ronen Steinke — Meinungsfreiheit Voelkermord und Verfassungsschutz]] — Steinke beschreibt die rechtliche Seite der Verrohung: wie eine Paragraphenflut und selektive Strafverfolgung den gesellschaftlichen Diskursraum einschränken — Heitmeyers Empathieverlust als institutionalisierte Praxis

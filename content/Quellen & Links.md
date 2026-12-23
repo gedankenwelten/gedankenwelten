@@ -5280,6 +5280,7 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 |---|---|
 | **Vortrag / Video** | [Ist unser Gehirn eine Gefahr für die Menschheit? \| Liya Yu](https://www.youtube.com/watch?v=8E-LtCSPon0) |
 | **Notiz** | [[Liya Yu — Neuropolitik und die Grenzen der Moral]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Yu_Hirn_statt_Moral_Transkript.txt` |
 
 ## Liya Yu — Der neuropolitische Gesellschaftsvertrag
 
@@ -5288,7 +5289,6 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Vortrag / Video** | [Neuropolitics with Dr. Liya Yu \| Nu Rho Psi 2025 Keynote](https://www.youtube.com/watch?v=-GrWo_vzC_Q) |
 | **Notiz** | [[Liya Yu — Der neuropolitische Gesellschaftsvertrag]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Yu_Neuropolitics_Transkript.txt` |
-| **Transkript** | `Gedankenwelten/Transkripte/Yu_Hirn_statt_Moral_Transkript.txt` |
 
 ## Dirk von Petersdorff & Niclas Seydack — Leichtigkeit
 

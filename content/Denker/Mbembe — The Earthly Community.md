@@ -195,7 +195,7 @@ Joks Befund — Bombardierung der Nuer, Hunger als Ruhigstellung, ein Staat, der
 
 ### → [[Denker/Liya Yu — Neuropolitik und die Grenzen der Moral]]
 
-Beide analysieren den Mechanismus, durch den Menschen zu "töt-baren" oder aus der Moral ausgegrenzten Wesen werden — aber auf radikal verschiedenen Ebenen. Yu erklärt neurobiologisch, wie der präfrontale Kortex abschaltet und Dehumanisierung zur kognitiven Routine wird. Mbembe zeigt, dass dieselbe Dehumanisierung keine individuelle Fehlfunktion ist, sondern eine historisch gewachsene politische Infrastruktur — erprobt in Kolonialkriegen, perfektioniert in der atlantischen Sklaverei. Yus Neuropolitik liefert den Mechanismus, Mbembes Nekropolitik die Architektur: Beide brauchen einander, um das vollständige Bild zu erklären.
+Beide analysieren den Mechanismus, durch den Menschen zu "töt-baren" oder aus der Moral ausgegrenzten Wesen werden — aber auf radikal verschiedenen Ebenen. Yu fragt, was im Gehirn geschieht, wenn Dehumanisierung zur Routine wird. Mbembe zeigt, dass dieselbe Dehumanisierung keine individuelle Fehlfunktion ist, sondern eine historisch gewachsene politische Infrastruktur — erprobt in Kolonialkriegen, perfektioniert in der atlantischen Sklaverei. Yu schaut auf den Einzelnen, Mbembe auf die Ordnung, in der er handelt. Nebeneinandergestellt haben wir sie.
 
 ### → [[Zeitgeist/Anna-Verena Nosthoff — Kybernetik und die Macht der Tech-Eliten (scobel)]]
 

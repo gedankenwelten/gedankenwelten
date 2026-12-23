@@ -261,7 +261,7 @@ Friedman verortet Antisemitismus strukturell rechtsaußen — ergänzt Potters A
 
 ### → [[Liya Yu — Der neuropolitische Gesellschaftsvertrag]]
 
-Yu kritisiert Cancel Culture als „potenziell totalitär", weil sie Mentalisierung verhindert; beide sehen die Linke in einem Reinheitsparadox gefangen
+Yu setzt der Cancel Culture die Toleranz entgegen, die Hobbes aus dem Bürgerkrieg gelernt habe: mit Leuten leben, mit denen man nicht zu Abend essen möchte. Potter beschreibt kleine autoritäre Gruppen, die genau diese Toleranz aufkündigen. Die Nähe sehen wir, keiner nennt den anderen.
 
 ### → [[Denker/Liya Yu — Dehumanisierung und Rehumanisierung]]
 

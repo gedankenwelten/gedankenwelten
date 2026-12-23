@@ -269,7 +269,7 @@ Kemper ordnete Höcke als erster analytisch als Faschisten ein — Wagner liefer
 
 ### → [[Liya Yu — Dehumanisierung und Rehumanisierung]]
 
-Wagners dunkelster Befund — der wirksamste Zaun war die zur „Gefahr" erklärte Bevölkerung, die Flüchtige zu Tausenden auslieferte — ist Yus Dehumanisierung im historischen Ernstfall: die Fähigkeit, Menschen als Nicht-Menschen zu behandeln, aktiviert durch Propaganda vom „gefährlichen Verbrecher". Wagners Frage nach der Grenze zwischen Sicherheitsdebatte und Entmenschlichung findet in Yus Neuropolitik den Mechanismus, den es zu verlernen gilt.
+Wagners dunkelster Befund — der wirksamste Zaun war die zur „Gefahr" erklärte Bevölkerung, die Flüchtige zu Tausenden auslieferte — lässt sich mit Yu als Entmenschlichung lesen, geschürt durch die Propaganda vom „gefährlichen Verbrecher". Wagners Frage nach der Grenze zwischen Sicherheitsdebatte und Entmenschlichung stellen beide.
 
 ### → [[Erich Fromm — Psychoanalyse des Faschismus]]
 

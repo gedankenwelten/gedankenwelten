@@ -46,6 +46,30 @@ Die Gedankenwelten (luc)
 
 > → *24 weitere in* [[Zeitgeist]]
 
+### Denker
+
+> **23.12.** — [[Denker/Liya Yu — Der neuropolitische Gesellschaftsvertrag|Liya Yu — Der neuropolitische Gesellschaftsvertrag]]
+>
+> Wie überleben wir einander? Liya Yu baut den Gesellschaftsvertrag neu, mit Hobbes und für Gehirne, die im anderen jederzeit den Menschen übersehen können.
+
+> **22.12.** — [[Denker/Landemore und Van Reybrouck — Das Los und die Besten|Hélène Landemore und David Van Reybrouck — Das Los und die Besten]]
+>
+> Wählen heißt auslesen, losen heißt probieren wie mit dem Löffel. Hélène Landemore und David Van Reybrouck über eine Demokratie, in der jeder einmal an der Reihe ist, und über das, was dem Los fehlt.
+
+> **22.12.** — [[Denker/Byung-Chul Han — Das Glueck kommt durch die Haende|Byung-Chul Han — Das Glück kommt durch die Hände]]
+>
+> Nach 40 Jahren kehrt Han an die Universität zurück, von der er einst weglief, und erzählt, woher sein Glück kommt: aus Erde, Klaviertasten und einem langen Blick ohne Absicht.
+
+> **22.12.** — [[Denker/Benjamin Andrae — Nichts ist endgueltig vorbei|Benjamin Andrae — Nichts ist endgültig vorbei]]
+>
+> Der Tisch von gestern steht noch da, nur nicht heute. Benjamin Andrae gibt der Vergangenheit ihr Sein zurück und muss dann erklären, was aus dem Leid wird, das wir vorbei wünschen.
+
+> **22.12.** — [[Denker/Immanuel Kant — Was ist Aufklärung?|Immanuel Kant — Was ist Aufklärung?]]
+>
+> Den Wahlspruch kennt jeder, den Aufsatz kaum einer. Mit Gert Scobel und Kants Wortlaut gelesen: warum das Amt „privat“ heißt, was Selbstdenken nicht verlangt und wen Kant nicht mitmeint.
+
+> → *6 weitere in* [[Denker]]
+
 ### Geistesblitz
 
 > **23.12.** — [[Geistesblitz/Judith Mangelsdorf — Flourishing und Mattering|Judith Mangelsdorf — Flourishing und Mattering]]
@@ -141,30 +165,6 @@ Die Gedankenwelten (luc)
 > 1938 hieß es in Prag „über uns ohne uns“. Diese Spur prüft an den Verhandlungen über die Ukraine, Venezuela und Taiwan, ob die Großen wieder den Rahmen ziehen, bevor die Betroffenen am Tisch sitzen.
 
 > → *9 weitere in* [[Spuren]]
-
-### Denker
-
-> **22.12.** — [[Denker/Landemore und Van Reybrouck — Das Los und die Besten|Hélène Landemore und David Van Reybrouck — Das Los und die Besten]]
->
-> Wählen heißt auslesen, losen heißt probieren wie mit dem Löffel. Hélène Landemore und David Van Reybrouck über eine Demokratie, in der jeder einmal an der Reihe ist, und über das, was dem Los fehlt.
-
-> **22.12.** — [[Denker/Byung-Chul Han — Das Glueck kommt durch die Haende|Byung-Chul Han — Das Glück kommt durch die Hände]]
->
-> Nach 40 Jahren kehrt Han an die Universität zurück, von der er einst weglief, und erzählt, woher sein Glück kommt: aus Erde, Klaviertasten und einem langen Blick ohne Absicht.
-
-> **22.12.** — [[Denker/Benjamin Andrae — Nichts ist endgueltig vorbei|Benjamin Andrae — Nichts ist endgültig vorbei]]
->
-> Der Tisch von gestern steht noch da, nur nicht heute. Benjamin Andrae gibt der Vergangenheit ihr Sein zurück und muss dann erklären, was aus dem Leid wird, das wir vorbei wünschen.
-
-> **22.12.** — [[Denker/Immanuel Kant — Was ist Aufklärung?|Immanuel Kant — Was ist Aufklärung?]]
->
-> Den Wahlspruch kennt jeder, den Aufsatz kaum einer. Mit Gert Scobel und Kants Wortlaut gelesen: warum das Amt „privat“ heißt, was Selbstdenken nicht verlangt und wen Kant nicht mitmeint.
-
-> **22.12.** — [[Denker/James C. Scott — Die Kunst dem Staat auszuweichen|James C. Scott — Die Kunst, dem Staat auszuweichen]]
->
-> Reis reift sichtbar und auf einen Schlag, Maniok wartet im Boden. James C. Scott erzählt, wie Menschen dem Staat davonliefen, was sie dafür pflanzten und woran ihre Freiheit zerbrach.
-
-> → *5 weitere in* [[Denker]]
 
 ### Gedanken
 

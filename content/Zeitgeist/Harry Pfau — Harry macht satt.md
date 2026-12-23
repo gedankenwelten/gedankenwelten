@@ -261,7 +261,7 @@ Dasselbe Bild, zwei Lehren. Bei Dagmar Simonsen springt der Rettungsschwimmer er
 „Es braucht manchmal so ein bissl was, dass jemand gebraucht wird“: Mattering in Alltagssprache, und die Rentnerin, die von der Kundin zur Helferin wird, ist Mangelsdorfs Ehrenamt als Quelle von Bedeutsamkeit. Ihre Warnung, Bedeutsamkeit nicht an Leistung zu knüpfen, trifft den Film mit Fahne und Preisen eher als Harry, der am Ende die Freundschaft nennt.
 
 ### → [[Liya Yu — Dehumanisierung und Rehumanisierung#Empathie ist ein endlicher Vorrat|Liya Yu — Dehumanisierung und Rehumanisierung]]
-Yu nennt Obdachlose die am stärksten entmenschlichte Gruppe. Harrys Schulbesuche sind Rehumanisierung im Kleinen: Er erzählt, wie es ist, angepinkelt zu werden, bis die Klasse sagt, „das könnte uns auch passieren“.
+Yu zählt Obdachlose zu den am stärksten entmenschlichten Gruppen. Harrys Schulbesuche sind Rehumanisierung im Kleinen: Er erzählt, wie es ist, angepinkelt zu werden, bis die Klasse sagt, „das könnte uns auch passieren“.
 
 ### → [[Semsrott — Zur Gegenmacht#Praktische Solidarität statt Charity — Sanktionsfrei und der Freiheitsfonds|Arne Semsrott — Zur Gegenmacht]]
 Der Freiheitsfonds kauft genau die Menschen aus der Ersatzfreiheitsstrafe frei, von denen Harry den Schülern erzählt. Beide stehen vor der Frage, ob Hilfe von unten die Lücke des Staates füllt oder verdeckt, und Harry beantwortet sie 2025 selbst: Die Bude tue, „was eigentlich der Staat übernehmen sollte“.

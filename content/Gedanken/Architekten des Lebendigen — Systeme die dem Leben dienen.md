@@ -200,10 +200,10 @@ Yu zeigt: Moralisierung scheitert nicht, weil die Werte falsch sind, sondern wei
 
 Yu ergänzt Follow This' Judo-Technik um eine zweite: **Die Kraft der Banalität**. Van Baal nutzt die Sprache des Kapitals, um das Leben zu schützen. Yu nutzt die Banalität einer Gemüsefrage, um den Humanisierungsschalter im Gehirn umzulegen. Beides umgeht die Ideologie und adressiert den Mechanismus direkt.
 
-**In-Group-Erweiterung als Systemdesign**: Was die Genossenschaft institutionell tut — jeden als gleichberechtigtes Mitglied inkludieren — beschreibt Yu als neuronalen Prozess: die *Erweiterung der In-Group-Grenze*. Die Infrahumanisierung (komplexe Emotionen nur der eigenen Gruppe zuschreiben) ist bis zum fünften Lebensjahr fest verankert — aber die Grenze ist verschiebbar. Genossenschaften verschieben sie durch geteiltes Eigentum. Bürgerenergie verschiebt sie durch gemeinsame Produktion. Yu erklärt, *warum* das neuronal funktioniert: Wer an etwas Gemeinsamem arbeitet, aktiviert den mPFC füreinander.
+**In-Group-Erweiterung als Systemdesign**: Was die Genossenschaft institutionell tut — jeden als gleichberechtigtes Mitglied inkludieren — beschreibt Yu als neuronalen Prozess: die *Erweiterung der In-Group-Grenze*. Die Infrahumanisierung (komplexe Emotionen nur der eigenen Gruppe zuschreiben) ist bis zum fünften Lebensjahr fest verankert — aber die Grenze ist verschiebbar. Genossenschaften verschieben sie durch geteiltes Eigentum. Bürgerenergie verschiebt sie durch gemeinsame Produktion. Yu sagt, ein gemeinsames Projekt erweitere die eigene Gruppe. Welche Hirnregion dabei mitspielt, ist nicht gezeigt.
 
 > [!note] Eigene Einschätzung
-> Yu bringt etwas ein, das den Architekten bisher fehlte: eine **neuronal fundierte Antwort auf die Skalierungsfrage**. Unsere offene Frage war: Können die Prinzipien skalieren? Yus Antwort: Ja, weil Mentalisierung kein teures Großprojekt erfordert, sondern in jede bestehende Struktur eingebaut werden kann — in Schulen, Stadtviertel, Unternehmen, politische Formate. Es braucht keinen Systemumbau. Es braucht Designentscheidungen, die den mPFC im Alltag aktivieren statt ihn abschalten zu lassen. Das ist billiger als jedes Werteprogramm und wirksamer als jede Moralpredigt.
+> Yu bringt etwas ein, das den Architekten bisher fehlte: einen **Hinweis zur Skalierungsfrage**. Unsere offene Frage war: Können die Prinzipien skalieren? Aus Yus Ansatz folgern wir: vielleicht, weil Mentalisierung kein teures Großprojekt erfordert, sondern in jede bestehende Struktur eingebaut werden kann — in Schulen, Stadtviertel, Unternehmen, politische Formate. Es braucht keinen Systemumbau. Es braucht Entscheidungen, die im Alltag das Hineindenken in andere erleichtern. Ob das mehr bewirkt als Werteprogramme, ist nicht geprüft.
 
 **Das liberale Gehirn ist unglücklich — und das ist ein Designproblem**: In der Keynote bringt Yu einen Befund ein, der für die Architekten-Architektur weitreichende Konsequenzen hat: Konservative berichten konsistent *mehr Glück* als Liberale. Das tägliche Mentalisieren einer hyperdiversen Gesellschaft — Toleranz, Ambiguität, offene Zeithorizonte — ist *kognitiv anstrengend*. Das „liberale Gehirn" fühlt sich nicht gut.
 
@@ -422,7 +422,7 @@ Yu liefert Baustein Nr. 3: Mentalisierung als Architekturprinzip. Die Kraft der 
 
 ### → [[Liya Yu — Der neuropolitische Gesellschaftsvertrag]]
 
-Yus Keynote liefert drei Ergänzungen: (1) den Hobbes-Rahmen — liberale Systeme sind *künstlich*, nicht natürlich, und genau das macht sie wertvoll; (2) das Designprinzip der kognitiven Lastkompensation — das liberale Gehirn ist nachweislich unglücklicher, Architektur muss das berücksichtigen; (3) Spatial Awe als neuen Baustein — Stadtplanung und Architektur als neuropolitische Instrumente.
+Yus Keynote liefert drei Ergänzungen: (1) den Hobbes-Rahmen — liberale Systeme sind *künstlich*, nicht natürlich, und genau das macht sie wertvoll; (2) das Designprinzip der kognitiven Lastkompensation — Liberale beschreiben sich in Umfragen als unglücklicher, und Yu führt das auf die Mühe zurück, viele Gruppen mitzudenken; (3) Spatial Awe als neuen Baustein — Stadtplanung und Architektur als neuropolitische Instrumente.
 
 ### → [[Maja Goepel — Mut zur Zukunft]]
 

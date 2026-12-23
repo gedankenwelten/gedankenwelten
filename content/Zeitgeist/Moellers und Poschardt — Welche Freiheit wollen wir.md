@@ -204,7 +204,7 @@ Petersdorffs Kulturgeschichte der Leichtigkeit seit den 70ern ist das direkte ku
 
 ### → [[Denker/Liya Yu — Neuropolitik und die Grenzen der Moral]]
 
-Yu erklärt neurologisch, warum das linksliberale Menschenbild scheitert — dasselbe Modell, das Poschardt als moralisches Überlegenheitsgefühl angreift. Yus Befund, dass liberale und konservative Gehirne Ambiguität strukturell verschieden verarbeiten, unterfüttert Möllers' Prämisse, dass Demokratie als Aushandlungsprozess den unauflösbaren Dissens institutionell anerkennen muss statt aufzulösen.
+Yu erklärt neurologisch, warum das linksliberale Menschenbild scheitert — dasselbe Modell, das Poschardt als moralisches Überlegenheitsgefühl angreift. Yu sagt auch, dass wir Mehrdeutigkeit verschieden gut aushalten; die Hirnbefunde dazu ließen sich in einer großen Studie nicht wiederholen. Zu Möllers passt der Gedanke trotzdem, zu seiner Prämisse, dass Demokratie als Aushandlungsprozess den unauflösbaren Dissens institutionell anerkennen muss statt aufzulösen.
 
 ### → [[Geistesblitz/Gert Scobel — Zuckersteuer, Nudging und die Frage der Schuld|Gert Scobel — Zuckersteuer, Nudging und die Frage der Schuld]]
 

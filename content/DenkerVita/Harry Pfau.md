@@ -66,7 +66,7 @@ Im August 2020, im ersten Corona-Sommer, richtete er mit der Sozialarbeiterin Co
 - [[DenkerVita/Dagmar Simonsen|Dagmar Simonsen]] — beide benutzen das Bild des Rettungsschwimmers: Sie lehrt, sich erst zu sichern, Harry lernte am See, dass man nicht jeden retten kann
 - [[DenkerVita/Judith Mangelsdorf|Judith Mangelsdorf]] — Mattering, das Gefühl, gebraucht zu werden; an der Bude wird aus der Kundin eine Helferin
 - [[DenkerVita/Arne Semsrott|Arne Semsrott]] — sein Freiheitsfonds kauft Menschen aus der Ersatzfreiheitsstrafe frei; beide fragen, ob Hilfe von unten die Lücke des Staates füllt oder verdeckt
-- [[DenkerVita/Liya Yu|Liya Yu]] — Obdachlose als die am stärksten entmenschlichte Gruppe; Harrys Schulbesuche sind Rehumanisierung im Kleinen
+- [[DenkerVita/Liya Yu|Liya Yu]] — Obdachlose als eine der am stärksten entmenschlichten Gruppen; Harrys Schulbesuche sind Rehumanisierung im Kleinen
 - [[DenkerVita/Sabine Werth|Sabine Werth]] — gründete 1993 die erste deutsche Tafel in Berlin und sagt wie Pfau, die Versorgung sei eigentlich Sache des Staates; in ihrer Ausgabestelle im Film braucht es einen Bedürftigkeitsnachweis, bei Pfau nicht.
 - [[DenkerVita/Jose Vicente Granado|José Vicente Granado]] — Harry findet, seine Arbeit sollte eigentlich der Staat machen; Granado will, dass die Leute im Dorf anfangen und der Staat hilft. Beide stehen vor derselben Lücke, so unsere Lesart
 

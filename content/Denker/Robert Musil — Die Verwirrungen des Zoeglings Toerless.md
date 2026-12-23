@@ -71,7 +71,7 @@ Quelle: [Robert Musil, *Die Verwirrungen des Zöglings Törleß* (1906), Volltex
 
 > *„Es ist so, wie wenn man sagen würde: hier saß sonst immer jemand, stellen wir ihm also auch heute einen Stuhl hin; und selbst, wenn er inzwischen gestorben wäre, so tun wir doch, als ob er käme."* (Abschnitt 4)
 
-Der Stuhl des Abwesenden — bei Musil ein Bild für das Rechnen mit dem Unwirklichen, bei Yu ein Hirnscan-Befund für das Verrechnen des Wirklichen: Der dehumanisierte Mensch aktiviert dieselben Areale wie ein Möbelstück. Törleß sucht Hilfe beim Mathematikprofessor und bekommt die Bankrotterklärung der Autorität: solche Begriffe seien „rein mathematische Denknotwendigkeiten", und einstweilen gelte — *„Lieber Freund, du mußt einfach glauben"* (Abschnitt 5). Auch Kant, den ihm der Professor hinschiebt, hilft nicht weiter. Von da an weiß Törleß, dass es zwei Welten gibt: die helle des Verstandes, in der alles aufgeht, und eine dunkle darunter, für die niemand ihm eine Sprache gibt. Der ganze Roman ist der Versuch, zwischen beiden nicht zu zerbrechen.
+Der Stuhl des Abwesenden — bei Musil ein Bild für das Rechnen mit dem Unwirklichen, bei Yu ein Bild aus der Hirnforschung für das Verrechnen des Wirklichen: Den dehumanisierten Menschen sähen wir fast wie ein Möbelstück an. Törleß sucht Hilfe beim Mathematikprofessor und bekommt die Bankrotterklärung der Autorität: solche Begriffe seien „rein mathematische Denknotwendigkeiten", und einstweilen gelte — *„Lieber Freund, du mußt einfach glauben"* (Abschnitt 5). Auch Kant, den ihm der Professor hinschiebt, hilft nicht weiter. Von da an weiß Törleß, dass es zwei Welten gibt: die helle des Verstandes, in der alles aufgeht, und eine dunkle darunter, für die niemand ihm eine Sprache gibt. Der ganze Roman ist der Versuch, zwischen beiden nicht zu zerbrechen.
 
 ### Wie man einen Menschen zum Dieb macht
 
@@ -146,7 +146,7 @@ Beinebergs Satz, das Quälen falle ihm schwer und gerade darin liege sein Wert, 
 
 ### → [[Denker/Liya Yu — Dehumanisierung und Rehumanisierung]]
 
-Die Note, aus deren Gespräch diese Lektüre entstand — und die unheimlichste Entsprechung im Bestand: Yus Hirnscan-Befund (der dehumanisierte Mensch wird prozessiert wie ein Stuhl) steht bei Musil als Gleichnis der imaginären Zahlen („stellen wir ihm also auch heute einen Stuhl hin") und als Beinebergs Programm („das bloße Menschsein bedeutet gar nichts — eine bloße äffende Ähnlichkeit"). Der Roman ist die Innenansicht dessen, was Yu von außen misst; ihre Rehumanisierungs-Strategien sind die Antwort auf eine Frage, die Törleß nicht einmal stellen kann.
+Die Note, aus deren Gespräch diese Lektüre entstand — und die unheimlichste Entsprechung im Bestand: Yus Bild aus der Hirnforschung (der dehumanisierte Mensch, angesehen fast wie ein Stuhl) steht bei Musil als Gleichnis der imaginären Zahlen („stellen wir ihm also auch heute einen Stuhl hin") und als Beinebergs Programm („das bloße Menschsein bedeutet gar nichts — eine bloße äffende Ähnlichkeit"). Der Roman ist die Innenansicht dessen, was Yu von außen beschreibt; ihre Rehumanisierungs-Strategien sind die Antwort auf eine Frage, die Törleß nicht einmal stellen kann.
 
 ### → [[Gedanken/Gefangene des Systems — Elitenerziehung und die Verrohung der Macht]]
 

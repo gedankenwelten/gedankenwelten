@@ -32,7 +32,7 @@ Quelle: [Ist unser Gehirn eine Gefahr für die Menschheit? | Liya Yu](https://ww
 > [!info] Wer spricht?
 > **Liya Yu** (*Hunan, China / aufgewachsen in Deutschland*) — Politikwissenschaftlerin und neuropolitische Philosophin, Mitbegründerin des Forschungsfeldes **Neuropolitik**.
 >
-> Studium der politischen Philosophie in Cambridge (Christ's College, bei Quentin Skinner und Duncan Kelly), Promotion an der Columbia University über die politische Neurowissenschaft rassistischer Ausgrenzung und Dehumanisierung. Fast zehn Jahre in den USA — beide Obama-Amtsperioden und die ersten Trump-Jahre in Charlottesville und New York. Als deutsch-chinesische Frau hat sie Rassismus in Deutschland seit der Kindheit erfahren, was ihren Forschungsansatz maßgeblich geprägt hat. Jüngst gewähltes jüngstes Vorstandsmitglied der Vereinigung Deutscher Wissenschaftler (VDW).
+> Studium der politischen Philosophie in Cambridge (Christ's College, bei Quentin Skinner und Duncan Kelly), Promotion an der Columbia University über die politische Neurowissenschaft rassistischer Ausgrenzung und Dehumanisierung. Fast zehn Jahre in den USA — beide Obama-Amtsperioden und die ersten Trump-Jahre in Charlottesville und New York. Als deutsch-chinesische Frau hat sie Rassismus in Deutschland seit der Kindheit erfahren, was ihren Forschungsansatz maßgeblich geprägt hat. Seit 2025 im Beirat der Vereinigung Deutscher Wissenschaftler (VDW).
 >
 > Wichtigste Werke: *Vulnerable Minds: The Neuropolitics of Divided Societies* (Columbia University Press, 2022), *Hirn statt Moral* (Econ/Ullstein, 2026)
 > Kernkonzepte: Neuropolitik, Mentalisierung, Dehumanisierung, In-Group/Out-Group-Erweiterung
@@ -85,7 +85,7 @@ Drei Formen der Dehumanisierung, die sie beschreibt:
 2. **Mechanistische Dehumanisierung** — Menschen als maschinenähnlich wahrnehmen (trifft asiatische/jüdische Menschen: „kalt", „kalkulierend", „keine Kreativität")
 3. **Objektivierung** — der mediale präfrontale Cortex schaltet sich ab; die Person wird neuronal wie ein Stuhl verarbeitet
 
-[▶ 47:15](https://www.youtube.com/watch?v=8E-LtCSPon0&t=2835) — Die neurowissenschaftliche Entdeckung: Wenn wir jemanden dehumanisieren, schaltet sich der *mediale präfrontale Cortex* aus — genau das Areal, das für Mentalisierung zuständig ist. Neuronal sehen wir einen Menschen dann wie ein nicht-menschliches Objekt.
+[▶ 47:15](https://www.youtube.com/watch?v=8E-LtCSPon0&t=2835) — Die neurowissenschaftliche Entdeckung: Wenn wir jemanden dehumanisieren, schaltet sich der *mediale präfrontale Cortex* aus — genau das Areal, das für Mentalisierung zuständig ist. Neuronal sehen wir einen Menschen dann wie ein nicht-menschliches Objekt. *(sie sprach schwächer an, bei zehn Versuchspersonen → [[#Faktencheck|Faktencheck]])*
 
 ### Mentalisierung — der Schlüssel jenseits der Empathie
 
@@ -127,8 +127,8 @@ Yu plädiert dafür, diese Grenze nicht durch Moralisierung zu verschieben, sond
 > Der Ausgangsbefund steht: Kanai et al. (2011) fanden bei rund 90 Londoner Studierenden einen größeren anterioren cingulären Cortex bei Liberalen und eine größere rechte Amygdala bei Konservativen. Er hat sich aber nicht gehalten, wie er erzählt wird. Eine große MRT-Replikation mit rund 900 Teilnehmenden fand den Amygdala-Zusammenhang nur noch winzig (Petropoulos Petalas et al. 2024), und eine präregistrierte Studie in vier Ländern fand keine unterschiedlichen physiologischen Reaktionen auf Bedrohung (Bakker et al. 2020). Unterschiede gibt es, aber sie sind klein, korrelativ und taugen nicht für „das konservative Gehirn“. *(Korrigiert am 11.10.2026, vorher „Bestätigt“ mit Kanai allein; dieselbe Einordnung steht in [[Zeitgeist/Maja Goepel und Jagoda Marinic — Vertrauen, utopisch|Göpel/Marinić — Vertrauen]] und [[Denker/Liya Yu — Dehumanisierung und Rehumanisierung|Yu — Dehumanisierung]].)*
 > Quelle: [Kanai et al. 2011, *Current Biology*](https://doi.org/10.1016/j.cub.2011.03.017) · [Petropoulos Petalas et al. 2024, *iScience*](https://doi.org/10.1016/j.isci.2024.110532) · [Bakker et al. 2020, *Nature Human Behaviour*](https://doi.org/10.1038/s41562-020-0823-z)
 
-> [!success] Bestätigt — Medialer präfrontaler Cortex und Dehumanisierung
-> Lasana Harris und Susan Fiske zeigten 2006, dass bei der Wahrnehmung stark dehumanisierter Gruppen (z.B. Obdachlose) der mediale präfrontale Cortex tatsächlich weniger Aktivität zeigt — die neuronale Signatur von Objektwahrnehmung. Quelle: [Harris & Fiske (2006), Psychological Science](https://doi.org/10.1111/j.1467-9280.2006.01793.x)
+> [!warning] Vereinfacht — Harris/Fiske: „Der mediale präfrontale Cortex schaltet ab“
+> Bei Fotos von Obdachlosen und Drogenabhängigen sprach die Region schwächer an als bei anderen Gruppen und blieb unter der Schwelle für einen Befund; stumm war sie nicht. Gemessen wurden zehn Studierende, die Bilder von Dingen sahen zwölf andere, ein Stuhl war nicht dabei ([Harris & Fiske 2006](https://doi.org/10.1111/j.1467-9280.2006.01793.x), im Original gelesen). Eine unabhängige Wiederholung haben wir nicht gefunden. Ausführlich: [[Denker/Liya Yu — Der neuropolitische Gesellschaftsvertrag#Was weiß der Scanner mehr?|Was weiß der Scanner mehr?]] *(Korrigiert am 23.12.2026, vorher „Bestätigt“ ohne Angabe der Studiengröße.)*
 
 > [!success] Bestätigt — Infrahumanisierung bei Kindern
 > Die Forschung zur Infrahumanisierung (Jacques-Philippe Leyens u.a.) bestätigt, dass Erwachsene der eigenen Gruppe mehr „menschliche“ Gefühle wie Scham oder Reue zuschreiben als fremden — bei Sechs- bis Siebenjährigen ist es schon nachweisbar. Quelle: [Leyens et al. (2000), Personality and Social Psychology Review](https://doi.org/10.1207/s15327957pspr0402_06) · [Martin, Bennett & Murray (2007), British Journal of Developmental Psychology](https://doi.org/10.1348/026151007x216261)
@@ -191,23 +191,23 @@ Moukheibers kognitive Verzerrungen sind die individuelle Ebene dessen, was Yu al
 
 ### → [[Erich Fromm — Psychoanalyse des Faschismus]]
 
-Fromm analysiert den autoritären Charakter psychoanalytisch; Yu bietet die neurowissenschaftliche Grundierung — Fromms „Flucht vor der Freiheit" wird bei Yu zur messbaren Aktivierung der Amygdala
+Fromm fragt, warum Menschen vor der Freiheit in die Unterwerfung fliehen, und sucht die Antwort im Charakter und in der Gesellschaft, die ihn formt. Yu sucht sie an den Grenzen der eigenen Gruppe. Zusammengestellt haben wir beide, sie nennt ihn nicht.
 
 ### → [[Hannah Arendt — Die Banalität des Bösen]]
 
-Yu studierte Arendt, bevor sie zur Neuropolitik wechselte; Arendts „Gedankenlosigkeit" als Quelle des Bösen findet in Yus Dehumanisierungsforschung ein neurowissenschaftliches Substrat
+Yu arbeitete zu Arendt, bevor sie zur Hirnforschung kam ([▶ 4:35](https://www.youtube.com/watch?v=8E-LtCSPon0&t=275)). Arendt vermisst an Eichmann, dass er vom Standpunkt eines anderen denkt. Dass das dem Mentalisieren ähnelt, ist unsere Lesart, und gerade Eichmann gilt heute als überzeugter Täter.
 
 ### → [[Steffen Mau — Triggerpunkte Konsens und Konflikt]]
 
-Maus soziologische Triggerpunkte treffen auf Yus neuronale Trigger; wo Mau fragt, welche Themen spalten, fragt Yu, welche Gehirnmechanismen die Spaltung ermöglichen
+Mau fragt, welche Themen eine Gesellschaft reizen und wer die Spaltung bewirtschaftet. Yu fragt, was dabei in den Köpfen geschieht. Das eine ersetzt das andere nicht.
 
 ### → [[Aladin El-Mafaalani — Misstrauensgemeinschaften und was die AfD wirklich stoppt (taz FUTURZWEI-Talk)]]
 
-El-Mafaalani beschreibt Misstrauensgemeinschaften soziologisch; Yus Neuropolitik liefert die kognitive Erklärung, warum Vertrauen so fragil ist und Misstrauen so leicht aktiviert wird
+El-Mafaalani beschreibt, wie leicht man ins Misstrauen fällt und wie schwer man zurückkommt. Yu nennt eine Erfahrung, die Gespräche abbrechen lässt: das Gefühl, nicht als Mensch gesehen zu werden. Ob das eine das andere speist, ist unsere Frage.
 
 ### → [[Rainer Mausfeld — Warum schweigen die Lämmer]]
 
-Mausfeld analysiert, wie Machtstrukturen unsere Wahrnehmung manipulieren; Yu zeigt die neuronalen Mechanismen, die diese Manipulation erst ermöglichen
+Mausfeld fragt, wie Macht unsere Wahrnehmung lenkt, Yu, was unsere Gehirne von sich aus übersehen. Dass das eine das andere erst möglich mache, sagt sie nicht.
 
 ### → [[Immanuel Kant — Was ist Aufklärung?]]
 
@@ -223,11 +223,11 @@ Spannende Gegenposition zu Yu: Wo „Neue Akropolis" auf evolutionäre Kooperati
 
 ### → [[Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft]]
 
-Heitmeyers „Verrohung" und Yus „Dehumanisierung" beschreiben dasselbe Phänomen aus unterschiedlichen Perspektiven: soziologisch vs. neurowissenschaftlich
+Heitmeyer sucht die Durchrohung in den Strukturen, Yu die Entmenschlichung im einzelnen Gehirn. Er würde ihr wohl widersprechen: Wer Verrohung aus dem Einzelnen erklärt, nimmt die Strukturen aus der Kritik. Einig sind sich beide darin, dass Belehrung gegen Erfahrung nicht ankommt.
 
 ### → [[Gefangene des Systems — Elitenerziehung und die Verrohung der Macht]]
 
-Yus Neuropolitik als sechste Theorieschicht: mPFC-Abschaltung als neuronaler Mechanismus der Dehumanisierung, die in Elite-Erziehungssystemen systematisch verstärkt wird. Yus Kritik am rationalistischen Menschenbild erklärt, warum Information die Gefangenen strukturell nicht erreicht
+Luc nimmt Yus Bild vom abgeschalteten Mitdenken auf und fragt, ob Internate und Elitenerziehung es einüben. Dort steht auch, wie schmal die Grundlage dieses Bildes ist.
 
 ### → [[Architekten des Lebendigen — Systeme die dem Leben dienen]]
 

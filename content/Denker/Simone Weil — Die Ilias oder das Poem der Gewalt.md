@@ -326,7 +326,7 @@ Derselbe Essay, gelesen von Weil-Kennerinnen statt von einer Gewaltforscherin. D
 
 ### → [[Liya Yu — Dehumanisierung und Rehumanisierung#Wenn der Mensch zum Stuhl wird|Liya Yu — Dehumanisierung und Rehumanisierung]]
 
-Weil liest bei Homer, wie sich die anderen vor einem Menschen, den man jederzeit töten kann, verhalten, „als gäbe es ihn nicht“. Liya Yu misst achtzig Jahre später dasselbe im Hirnscan: Bei der Entmenschlichung reagiert das Gehirn wie beim Anblick eines Stuhls, und die leise Folge, das Übersehen, hält sie für die schlimmere. Die Reihenfolge unterscheidet beide: Bei Yu geht die Entmenschlichung der Gewalt voraus, bei Weil macht erst die Gewalt den Menschen zum Ding. Die Nachbesprechung findet Belege für beide Richtungen.
+Weil liest bei Homer, wie sich die anderen vor einem Menschen, den man jederzeit töten kann, verhalten, „als gäbe es ihn nicht“. Liya Yu findet achtzig Jahre später ein verwandtes Bild im Hirnscan: Bei der Entmenschlichung reagiere das Gehirn fast wie beim Anblick eines Stuhls *(der Befund dahinter ist schmal → [[Denker/Liya Yu — Der neuropolitische Gesellschaftsvertrag#Was weiß der Scanner mehr?|Was weiß der Scanner mehr?]])*, und die leise Folge, das Übersehen, hält sie für mindestens so schlimm. Die Reihenfolge unterscheidet beide: Bei Yu geht die Entmenschlichung der Gewalt voraus, bei Weil macht erst die Gewalt den Menschen zum Ding. Die Nachbesprechung findet Belege für beide Richtungen.
 
 ### → [[Hannah Arendt — Die Banalität des Bösen#Das Denken als Schutz|Hannah Arendt — Die Banalität des Bösen]]
 
