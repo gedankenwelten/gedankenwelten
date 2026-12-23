@@ -362,7 +362,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Fabian Pfeffer|Fabian Pfeffer]]** — Soziologieprofessor LMU München, Gründungsdirektor ISI; Münzstapel-Visualisierung: reichste Deutsche = 1/3 Weg zum Mond; dynastische Persistenz von Reichtum über 100 Jahre
 
-**[[DenkerVita/Freddy Leppin|Freddy Leppin]]** — Content Creator, Gründer YouTube-Kanäle *Good News* (monatliche positive Nachrichten) und *MegaBuilds* (>1,5 Mio. Abonnenten); Negativitätsbias-Gegenentwurf, Kuratierung verifizierten Fortschritts; Engineering und Innovation als narrative Kraft
+**[[DenkerVita/Freddy Leppin|Freddy Leppin]]** — Videomacher aus Deutschland, mit Luis Malter hinter den YouTube-Kanälen *Good News* und *MegaBuilds*; sammelt belegte gute Nachrichten, legt die Quellen offen und will die „fehlende Hälfte“ zurücklegen
 
 **[[DenkerVita/Frauke Fischer|Frauke Fischer]]** — Biologin, Biodiversitätsexpertin (Uni Würzburg, Gründerin „agentur auf!“ und PERÚ PURO); erzählt Artenvielfalt über konkrete Ökosystemleistungen statt über Aussterberaten — *Was hat die Mücke je für uns getan?*, *Wal macht Wetter!*, *Kann KI die Natur retten?*
 

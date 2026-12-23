@@ -991,6 +991,16 @@ tags:
 | **Transkript** | `Gedankenwelten/Transkripte/Wilholt_Wahrheit_Wissen_Transkript.txt` |
 | **Fund** | Diogenes, Nacht 31.08.2026 (`gedankenwelten_pro`) |
 
+## Freddy Leppin — Quellen der Vita
+
+| | |
+|---|---|
+| **Kanäle** | [Good News](https://www.youtube.com/@Good__News) · [MegaBuilds](https://www.youtube.com/@MegaBuildsYT) · [Freddy](https://www.youtube.com/@Freddy-Again) |
+| **Seiten** | [Quellenlisten des Kanals](https://good-news.notion.site/Good-News-Sources-f9d63ff1c5834d39a12f5fee9ca42edb) · [Buchseite mit Entstehung und Team](https://shop.good-news.io/products/the-good-news-book) · [Newsletter](https://www.good-news.io/about-us) |
+| **Videos** | [This Good News Story Is a Little Different](https://www.youtube.com/watch?v=LvFpbDPFDCI) (29.11.2026) · [Your Yearly Dose of Good News (2026)](https://www.youtube.com/watch?v=3FpML7Lxbmc) (21.12.2026) · [September 2025, Abschied von Regis](https://www.youtube.com/watch?v=oQdqEa6iqV0) · [What Happens When You Only Watch Good News?](https://www.youtube.com/watch?v=BV_8fJx-G2U) (12.04.2025) |
+| **Notiz** | [[DenkerVita/Freddy Leppin]] |
+| **Transkripte** | `Gedankenwelten/Transkripte/Leppin_Marathon_…`, `Leppin_YearlyDose2026_…`, `Leppin_RegisAbschied2025_…`, `Leppin_OnlyGoodNews2025_…` |
+
 ## Freddy Leppin — If you think the world is ending, watch this
 
 | | |
