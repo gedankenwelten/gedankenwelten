@@ -263,6 +263,10 @@ Was das Mahnmal ohne Beschilderung voraussetzt, fehlte in Hermeskeil. Die Schrif
 
 bell hooks wird im teuren Geschäft für eine Angestellte gehalten, wie der Chefredakteur am Lastenaufzug. Bafta Sarbo hält dagegen, man müsse fragen, aus welcher Klassenposition man vom Rassismus betroffen ist.
 
+### → [[Zeitgeist/Philipp Gassert — Die bipolare Nation#Was dem Sklaven der vierte Juli ist|Philipp Gassert — Die bipolare Nation]]
+
+Der Historiker Philipp Gassert traut der Sprache der Freiheit Folgen zu, „schlägt man den Bogen nur lang genug“. Wilkersons Jahreszahl 2111 sagt, wie lang er für die Nachfahren der Versklavten ist (unsere Verbindung).
+
 ---
 ## Weiterdenken
 

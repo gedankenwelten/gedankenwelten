@@ -2132,3 +2132,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Kimberley Brownlee
 **Status:** ✓ Vollanalyse — [[DenkerVita/Kimberley Brownlee]]
+
+## Philipp Gassert
+**Status:** ✓ Vollanalyse — [[DenkerVita/Philipp Gassert]]

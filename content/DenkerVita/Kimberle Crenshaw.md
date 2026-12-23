@@ -71,7 +71,7 @@ Yin und Yang gebieten, die Kritiker ernst zu nehmen, statt sie pauschal als Desi
 - [[DenkerVita/Akala|Akala]] — der Erinnerungskampf als gemeinsames Feld: „Wem gehört der Lehrplan“ und der „Krieg um die Erinnerung“ fragen dasselbe; Race stets mit Klasse zusammengedacht.
 - [[DenkerVita/Eva von Redecker|Eva von Redecker]] — Redeckers neuer Faschismus und Crenshaws *reform and retrenchment* beschreiben den Rückbau als Schatten des Fortschritts — die Widerlegung des Rolltreppen-Optimismus von zwei Kontinenten aus.
 - [[DenkerVita/Liya Yu|Liya Yu]] — beide verlassen den Shaming-Diskurs zugunsten der Ebene unter der Intention: Dehumanisierung als Hirnfähigkeit, Diskriminierung als Struktur ohne Vorsatz.
-
+- [[DenkerVita/Philipp Gassert|Philipp Gassert]] — Der Historiker hält am Fortschritt fest, bei allen Rückschritten, und beruft sich dafür auf Douglass und King. Crenshaws *reform and retrenchment* ist die skeptischere Lesart derselben Geschichte (unsere Gegenüberstellung).
 
 ## Gedankenwelten-Notes
 

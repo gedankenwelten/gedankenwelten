@@ -44,7 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Wer amazon.com betritt, verlässt den Markt, sagt Yanis Varoufakis. Profit werde zum Tribut, der Kapitalismus sei vorbei. Was an der These trägt und warum ihr gerade Linke widersprechen.
 
-> → *25 weitere in* [[Zeitgeist]]
+> → *26 weitere in* [[Zeitgeist]]
 
 ### Denker
 

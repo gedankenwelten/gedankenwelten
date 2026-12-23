@@ -6,6 +6,18 @@ tags:
   - links
 ---
 
+## Philipp Gassert — Die bipolare Nation
+
+| | |
+|---|---|
+| **Gespräch** | [Philipp Gassert: Die bipolare Nation](https://www.youtube.com/watch?v=YreqLEDPgFc) (Einmischen! Politik Podcast, Jenny Günther, 22.10.2026, 90 Min.) |
+| **Vorträge** | [Was Amerika der Welt gegeben hat](https://www.youtube.com/watch?v=xDLQkobBXvI) (Atlantische Akademie Rheinland-Pfalz, Juni 2026, 93 Min.) · [Die amerikanische Unabhängigkeitserklärung und die Welt von heute](https://www.youtube.com/watch?v=F-BEMkmQEAk) (MARCHIVUM Mannheim, Sommer 2026, 69 Min.) |
+| **Buch** | Philipp Gassert: [*Die bipolare Nation*](https://www.dtv.de/buch/die-bipolare-nation-28538) (dtv 2026), nicht gelesen |
+| **Forschung** | [Svolik 2015](https://doi.org/10.1017/s0007123413000550) · [Hall 2015](https://doi.org/10.1017/s0003055414000641) · [Polacko 2021](https://doi.org/10.1080/01402382.2021.1916294) · [Rau & Stokes 2024](https://doi.org/10.1073/pnas.2422543121) · [Bazzi u. a. 2020](https://doi.org/10.3982/ecta16484) · [Farrell u. a. 2021](https://doi.org/10.1126/science.abe4943) |
+| **Geschichte** | [Monticello, Getting Word: Sally Hemings](https://gettingword.monticello.org/people/sally-hemings/) · [Frederick Douglass 1852](https://en.wikisource.org/wiki/What_to_the_Slave_is_the_Fourth_of_July%3F) · [Frederick Douglass 1876](https://frederickdouglasspapersproject.com/s/digitaledition/item/17976) |
+| **Notiz** | [[Zeitgeist/Philipp Gassert — Die bipolare Nation]] · [[DenkerVita/Philipp Gassert]] |
+| **Transkripte** | `Gedankenwelten/Transkripte/Gassert_Bipolare_Nation_Transkript.txt` · `Gedankenwelten/Transkripte/Gassert_AtlantischeAkademie_Transkript.txt` · `Gedankenwelten/Transkripte/Gassert_Marchivum_Transkript.txt` |
+
 ## Kimberley Brownlee — Gibt es ein Recht auf Verbundenheit?
 
 | | |

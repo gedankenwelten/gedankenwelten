@@ -108,6 +108,7 @@ Wie weit das Wort Faschismus trägt und was es bei denen bewirkt, die es hören,
 - [[DenkerVita/Cathryn Cluever Ashbrook|Cathryn Clüver Ashbrook]] — Unsere Note fasst ihre Analyse so: Hinter Trumps Umbau stehe Strategie, keine Laune ([[Zeitgeist/Cathryn Cluever Ashbrook - Der amerikanische Weckruf|Der amerikanische Weckruf]]). Brinkbäumer vermisst beim China-Gipfel jedes klare Ziel, sagt aber über die Innenpolitik Ähnliches wie sie: Die Republikaner arbeiteten daran, die Verhältnisse unumkehrbar zu machen. Außenpolitisch planlos, innenpolitisch planvoll, so verbinden wir die beiden.
 - [[DenkerVita/Elmar Thevessen|Elmar Theveßen]] — Auch er ein deutscher Journalist, der aus der Nähe über Trumps Amerika berichtet. Er nennt die regelbasierte Nachkriegsordnung „das erfolgreichste Experiment der Menschheitsgeschichte in Sachen Demokratie und Marktwirtschaft“ und will sie renovieren statt zerstören ([[Zeitgeist/Elmar Thevessen - Die neue Weltunordnung|Die neue Weltunordnung]]). Brinkbäumer hält den Westen, wie wir ihn kannten, schon für vergangen.
 - [[DenkerVita/Ece Temelkuran|Ece Temelkuran]] — Wie er nennt sie es Faschismus. Bei ihr ist er global und systemisch und verschwindet nicht mit seinen Anführern, er bezieht das Wort auf Schlüsselfiguren der Regierung Trump.
+- [[DenkerVita/Philipp Gassert|Philipp Gassert]] — Dasselbe Bild, die andere Erwartung: Der Historiker traut dem amerikanischen Pendel zu, dass es zurückschlägt, und begründet das mit 250 Jahren Verfassungsgeschichte.
 
 ---
 

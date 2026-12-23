@@ -587,6 +587,10 @@ Ein Land, an dem sich Webers These prüfen lässt (unsere Brücke): Der Mindestl
 
 Hardins „Lifeboat Ethics“ (1974) gegen eine Welt-Nahrungsbank ist eine spätere Fassung der Malthus-Figur, die Weber zurückverfolgt, so unsere Lesart; Weber nennt Hardin nicht.
 
+### → [[Zeitgeist/Philipp Gassert — Die bipolare Nation#Radikal oder Mitte?|Philipp Gassert — Die bipolare Nation]]
+
+Der Einwand gegen die Vergesellschaftung, diesmal von einem Historiker, der die Rechte ebenfalls aufhalten will: Philipp Gassert fürchtet, dass radikale Lösungen keine Mehrheit finden. Die Podcasterin Jenny Günther hält dagegen, die Rechte gewinne erst recht, wenn man nichts tue.
+
 ---
 
 ## Weiterdenken

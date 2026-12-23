@@ -512,6 +512,10 @@ Die Gegenprobe zum Dokumentieren: Im Fall Domaschk schrieb der Apparat selbst al
 
 Menschen in Einzelhaft brächen langsam zusammen, sagt die Philosophin Kimberley Brownlee, und der Staat dürfe niemanden dort hineinstecken. Kalesnikavas Gewissheit, nicht vergessen zu sein, zeigt für uns, was ihr Recht auf Zugehörigkeit schützen will.
 
+### → [[Zeitgeist/Philipp Gassert — Die bipolare Nation#Was dem Sklaven der vierte Juli ist|Philipp Gassert — Die bipolare Nation]]
+
+Was ein unehrlicher Satz trotzdem wert sein kann: Der Historiker Philipp Gassert erzählt, wie Frederick Douglass und Martin Luther King die amerikanischen Gründer beim Wort nahmen. Scherbakowa beschreibt ein Land, in dem es dieses Wort nicht mehr gibt (unsere Brücke).
+
 ---
 
 ## Weiterdenken

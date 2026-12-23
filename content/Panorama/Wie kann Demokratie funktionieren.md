@@ -2,7 +2,7 @@
 title: "Wie kann Demokratie funktionieren?"
 date: 2026-09-26
 erstellt: 2026-09-26
-aktualisiert: 2026-12-22
+aktualisiert: 2026-12-23
 description: "Wer entscheidet — Gewählte, Geloste oder alle? Und was hält die Mehrheit in Schranken? Sieben offene Fragen zur Bauweise der Demokratie, und die Stimmen, die sich an ihnen reiben."
 panorama-art: wachsend
 tags:
@@ -235,6 +235,8 @@ Wie oft halten die Leitplanken, wenn jemand an ihnen rüttelt? Die Zahlen sprech
 
 Eine neue Probe auf die Leitplanken ist der Umgang mit einem Land, das eine gesichert rechtsextremistische Partei regiert. Nach der Wahl Ulrich Siegmunds in Sachsen-Anhalt gaben die Innenminister ihre Einstimmigkeit auf, es reichen 13 von 16 Stimmen ([tagesschau, 30.09.2026](https://www.tagesschau.de/inland/innenpolitik/innenminister-einstimmigkeit-100.html)), und ein vom Bundestag am 13. November beschlossenes Gesetz erlaubt dem Bundesamt für Verfassungsschutz „Anpassungen“ der Zusammenarbeit bis zum Zugang zum gemeinsamen Informationssystem, wenn „überragend wichtige Sicherheitsinteressen“ erheblich beeinträchtigt würden und die Mehrheit der Landesämter zustimmt ([Drucksache 21/9161](https://dserver.bundestag.de/btd/21/091/2109161.pdf)). Das erste Rundfunkurteil verbietet dem Bund, Landesregierungen nach ihrer parteipolitischen Richtung verschieden zu behandeln, erlaubt aber Vorabsprachen unter Parteifreunden ([BVerfGE 12, 205](https://www.servat.unibe.ch/dfr/bv012205.html)); und schon 1986 ließ Karlsruhe zu, dass die Grünen „aus zwingenden Gründen des Geheimschutzes“ aus einem Geheimdienst-Gremium blieben ([BVerfGE 70, 324](https://www.servat.unibe.ch/dfr/bv070324.html)).
 
+Schützt dabei das Alter? Vor dem Putsch ja: Nach etwa zwei Jahrzehnten ist er kaum noch zu befürchten. Für den Abbau durch gewählte Amtsinhaber ließ sich kein solcher Schutz nachweisen, bei allerdings nur 27 Fällen ([Svolik 2015](https://doi.org/10.1017/s0007123413000550), statistisches Modell, Demokratien seit 1789). Die Vereinigten Staaten fielen im V-Dem-Index 2025 in einem Jahr von Rang 20 auf 51, Deutschland steht auf 15. Die Zwischenwahlen vom November 2026 nannten dann 98 Prozent der befragten Politikwissenschaftler frei und fair, und ihre Note für die amerikanische Demokratie stieg von 61 auf 69 von 100 ([Bright Line Watch 2026](https://brightlinewatch.org/voter-confidence-and-election-evaluations-after-the-2026-midterms/)).
+
 **Die Stimmen**
 
 - **[[Frauke Brosius-Gersdorf und Michel Friedman — Respekt#Die Hand und das Amt|Frauke Brosius-Gersdorf und Michel Friedman]]:** Sie trennt Person und Amt: Eine nicht verbotene Partei ist gleich zu behandeln, ein Land darf bei tatsächlichen Anhaltspunkten von Geheimem ausgeschlossen werden. Er hält das für politisch, nicht verfassungsrechtlich gedacht, wie einst gegenüber den Grünen.
@@ -247,8 +249,10 @@ Eine neue Probe auf die Leitplanken ist der Umgang mit einem Land, das eine gesi
 - **[[Philip Manow — Autoritäre Zeiten: Die Macht der Wähler#Westdeutsche Demophobie vs. ostdeutsche Demokratieerfahrung|Philip Manow]]:** Der wehrhafte Demokratiediskurs behandelt den Demos als gefährlichen Gesellen; wer 1989 erlebt hat, dass das Volk etwas ausrichten kann, hört darin etwas anderes.
 - **[[Gesine Schwan — Macht NEU DENKEN#Demokratische Kultur als Fundament — nicht nur Institutionen|Gesine Schwan]]:** Jede institutionelle Vorkehrung lässt sich missbrauchen; es schützt am Ende nur der Geist, in dem man sie hält.
 
-<details><summary>Weitere Stimmen (24)</summary>
+<details><summary>Weitere Stimmen (26)</summary>
 
+- **[[Zeitgeist/Philipp Gassert — Die bipolare Nation#Schützt das Alter einer Demokratie?|Philipp Gassert]]:** Auf lange Sicht sorgt er sich mehr um die deutsche Demokratie als um die amerikanische, weil 250 Jahre Verfassung ein Gewicht hätten; das Alter der Institutionen sei „Fluch und Segen“, und dass die Einzelstaaten die Wahlen ausrichten, gerade jetzt eine Sicherheit.
+- **[[DenkerVita/Klaus Brinkbäumer#1. Das Pendel der amerikanischen Demokratie bleibt vielleicht stehen|Klaus Brinkbäumer]]** (März 2026): Zum amerikanischen Pendel gehörte die Selbstkorrektur, und die sei „wahrscheinlich“ vorbei. „Es steht noch nicht ganz fest.“
 - **[[Good News - Wenn du glaubst die Welt geht unter#Halten die Leitplanken?|Freddy Leppin]]:** Südkorea, Brasilien, Ungarn: *„each time someone tested how far they could push … the guardrails held“*; die Nachbesprechung hält dagegen, dass er nur Fälle zeigt, die gut ausgingen.
 
 - **[[Wolodymyr Selenskyj — Ein Praesident im Krieg#Wahlen im Krieg|Wolodymyr Selenskyj]]:** Auf Trumps Forderung nach einem neuen Präsidenten antwortet er im Gespräch nur mit „Nein“; seit Dezember 2025 sagt er, gewählt werden könne binnen 60 bis 90 Tagen, wenn die Verbündeten die Sicherheit der Wahl garantieren.
@@ -301,6 +305,8 @@ Ob der Wohlstand die Demokratie trägt, hat die Forschung zweigeteilt. Reicher z
 
 Was die Bereitschaft der Bürger untergräbt, sich einzubringen, hat eine zweite Spur, die Ungleichheit. In amerikanischen Bundesstaaten war sie der stärkste Faktor für das Vertrauen unter Fremden, und dieses Vertrauen trug vor allem das Engagement vor Ort ([Uslaner & Brown 2005](https://doi.org/10.1177/1532673x04271903)); mit Paneldaten und Instrumentvariable bleibt der Effekt auf das Vertrauen bestehen, aber nur in reichen Ländern ([Barone & Mocetti 2016](https://doi.org/10.1111/ecin.12309)). In ungleicheren Demokratien sinken politisches Interesse, Gespräch und Wahlbeteiligung bei allen außer den Wohlhabendsten ([Solt 2008](https://doi.org/10.1111/j.1540-5907.2007.00298.x)), in Europa auch die Teilnahme am Vereinsleben ([Lancee & van de Werfhorst 2012](https://doi.org/10.1016/j.ssresearch.2012.04.005)). Für die Konzentration des *Vermögens* liegt bisher eine Korrelation vor: In 29 Ländern und 741 US-Regionen sind die Hilfsbereitschaft und das Ehrenamt geringer, wo die reichsten zehn Prozent mehr besitzen ([Schechtl, Trinh, Carranza & Pfeffer 2026](https://doi.org/10.1177/15365042261442494), Kurzbeitrag, nicht kausal).
 
+Auch für den Bestand der Demokratie zählt offenbar, wie der Reichtum verteilt ist. Im Ländervergleich gehört die Ungleichheit zu den stärksten Vorzeichen dafür, dass eine Demokratie von innen abgetragen wird, auch in reichen und alten ([Rau & Stokes 2024](https://doi.org/10.1073/pnas.2422543121), ein statistischer Zusammenhang).
+
 Dass Mitwirken das Urteil stärkt, ist für die Teilnehmenden belegt: Wer in einem gelosten Bürgerrat sitzt, traut sich danach mehr politisches Urteil zu ([Theuwis, van Ham & Jacobs 2025](https://doi.org/10.1111/1475-6765.12722), Metaanalyse). Ein dichtes Vereinsleben allein schützt aber nicht; in deutschen Städten der Zwischenkriegszeit traten die Menschen dort schneller in die NSDAP ein, wo es mehr Vereine gab, vor allem in politisch unruhigen Ländern der Republik ([Satyanath, Voigtländer & Voth 2017](https://doi.org/10.1086/690949), Einzelstudie, in der Methode umstritten).
 
 Zum Urteilen gehört, was man den anderen zutraut. In den USA halten Republikaner wie Demokraten die Gegenseite eher für unintelligent als für unmoralisch ([Hartman u. a. 2022](https://doi.org/10.1177/01461672221089451), vier Studien). Beide halten die Verachtung der anderen für etwa doppelt so groß, wie sie ist ([Moore-Berg u. a. 2020](https://doi.org/10.1073/pnas.2001263117)). Ob es in Deutschland ebenso ist, wissen wir nicht.
@@ -324,8 +330,9 @@ Dass Demokratie eine Gewohnheit ist, die man üben muss, war der Gedanke John De
 - **[[Denker/Xiang Biao — Das Nahe ist verschwunden#Freiheit braucht ein Nahes|Xiang Biao]]:** Wer den Kontakt zu einem konkreten Kollektiv verliert, an dem er mitwirken und gegen das er widersprechen kann, wird nach dem Anthropologen nicht freier, sondern von Kräften diszipliniert, auf die er keinen Einfluss hat.
 - **[[Denker/Scott Stroud — Ambedkar, Dewey und die soziale Demokratie#Demokratie als Gewohnheit|B.R. Ambedkar, nach Scott Stroud]]:** Demokratie ist mit Dewey eine Gewohnheit des Zusammenlebens; Kaste ist ein Geisteszustand, und ein Verbot beseitigt ihre Ursache nicht, so Stroud, erst die Änderung der Vorstellungen im Kopf. In *Annihilation of Caste* nennt Ambedkar die Brüderlichkeit „only another name for democracy“.
 
-<details><summary>Weitere Stimmen (12)</summary>
+<details><summary>Weitere Stimmen (13)</summary>
 
+- **[[Zeitgeist/Philipp Gassert — Die bipolare Nation#Roastbeef und Apfelkuchen|Philipp Gassert]]:** In den USA seien Demokratie und Wohlstand seit dem 19. Jahrhundert „eine untrennbare Kombination“; stottert der Motor, gerät das Ganze in Gefahr. Ob die Demokratie das gute Leben liefern muss, lässt er als Frage stehen.
 - **[[Studio Bonn — Extremer Reichtum#Wer hilft, wo sich Vermögen ballt|Fabian Pfeffer]]:** Wo Vermögen sich ballt, fragen die unteren 99 Prozent: *„Warum muss ich mich an die Regeln halten? Was macht denn mein Beitrag noch?“* Für die Demokratie hält er das für mindestens so gefährlich wie die direkte Einflussnahme der Reichen.
 - **[[Philip Manow — Autoritäre Zeiten: Die Macht der Wähler#Bildung als Erklärung — und seine Grenzen|Philip Manow]]:** Wer „mehr politische Bildung“ fordert, meint oft, die anderen seien zu doof; was fehlt, ist nicht Wissen, sondern Übung im Debattieren.
 - **[[Oschmann und Kowalczuk — Kraenkung oder Freiheitsschock#Publikumsfragen|Ein Zuhörer in Halberstadt]]:** 1989 mit der Kerze auf dem Domplatz, heute anderthalb Jahre für eine Baugenehmigung statt sechs Wochen; die Jungen spürten, dass sie ihre Zukunft so nicht selbst gestalten können.
@@ -428,6 +435,7 @@ Eine dritte Achse ist die Sperrklausel. Unter ihr zählt eine Stimme nichts. In 
 | 03.12.2026 | [[Denker/Xiang Biao — Das Nahe ist verschwunden#Braucht Freiheit ein konkretes Kollektiv?\|Xiang Biao — Das Nahe ist verschwunden]] | Was braucht Demokratie von ihren Bürgern: Tocqueville, Arendt, Theuwis 2025, Einsamkeitsbarometer 2024, Bertlich 2025, Satyanath 2017 (die Kehrseite des Kollektivs) |
 | 16.12.2026 | [[Zeitgeist/Heike Kluever — Brandmauer neu denken#Was bleibt von einem Tag mit der Abgeordneten?\|Heike Klüver — Brandmauer NEU DENKEN]] | Das Los: ein Tag mit der Abgeordneten ohne Beschluss, wer kommt und was bleibt (Wappenhans u. a. 2026, Minozzi u. a. 2015, Grönlund u. a. 2022) |
 | 18.12.2026 | [[Denker/Scott Stroud — Ambedkar, Dewey und die soziale Demokratie#Lässt sich Demokratie als Gewohnheit lernen?\|Scott Stroud — Ambedkar, Dewey und die soziale Demokratie]] | Was braucht Demokratie von ihren Bürgern: Demokratie als Gewohnheit, gelebte Unberührbarkeit (Thorat & Joshi 2020, Pew 2021), Quoten und Normen (Chauchard 2014), Kontakt im Cricket (Lowe 2021) |
+| 23.12.2026 | [[Zeitgeist/Philipp Gassert — Die bipolare Nation#Schützt das Alter einer Demokratie?\|Philipp Gassert — Die bipolare Nation]] | Wie schützen Institutionen: Schützt das Alter? (Svolik 2015, V-Dem 2026 USA und Deutschland, Bright Line Watch nach den Midterms). Was braucht Demokratie von ihren Bürgern: Muss sie Wohlstand liefern? (Rau & Stokes 2024, Magalhães 2017) · neu Gassert, Brinkbäumer |
 
 ## Verbindungen
 

@@ -242,6 +242,10 @@ Miriam Rehm findet für Einwanderer in Österreich eine Vermögenslücke, die si
 
 bell hooks will arme Weiße und arme Schwarze in einem gemeinsamen Kampf zusammenbringen; Daritys Befund über die relative Position zeigt, wogegen dieser Vorschlag anläuft.
 
+### → [[Zeitgeist/Philipp Gassert — Die bipolare Nation#Wem gehört 1776?|Philipp Gassert — Die bipolare Nation]]
+
+Wie eng hing die Unabhängigkeit an der Sklaverei? Die Gassert-Note erzählt den Streit darüber, samt der Historikerin Leslie Harris, die dem *1619 Project* in diesem Punkt widersprach und es trotzdem verteidigt. Das gehört als Vorbehalt neben Daritys ersten Satz.
+
 ---
 
 ## Weiterdenken

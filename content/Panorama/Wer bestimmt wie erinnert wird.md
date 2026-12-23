@@ -2,7 +2,7 @@
 title: "Wer bestimmt, wie erinnert wird?"
 date: 2026-10-10
 erstellt: 2026-10-10
-aktualisiert: 2026-12-22
+aktualisiert: 2026-12-23
 description: "Eine Gemeinde, ein Amt, eine Regierung, ein geteiltes Land: Fünf offene Fragen danach, wem ein Gedenken gehört, was Macht an der Erinnerung ändern kann, ob Erinnerung schützt, wessen Tote erinnert werden und ob die Wahrheit versöhnt."
 raetsel: "Ein Kranz kostet wenig. Teuer ist, wer ihn niederlegen darf."
 panorama-art: wachsend
@@ -75,6 +75,8 @@ Das AfD-Regierungsprogramm 2026 will die Landeszentrale durch ein „Landesinsti
 
 Polen zeigt, wie weit eine Regierung gehen kann und was sie zurücknehmen muss. Im Januar 2018 stellte eine Novelle des IPN-Gesetzes unter Strafe, dem polnischen Volk oder Staat „wider die Tatsachen“ Mitverantwortung an NS-Verbrechen zuzuschreiben, mit bis zu drei Jahren Haft ([Dz.U. 2018 poz. 369](https://eli.gov.pl/eli/DU/2018/369/ogl)). Nach Kritik unter anderem von [Yad Vashem](https://www.yadvashem.org/press-release/27-january-2018-18-43.html) strich der Sejm die Strafbestimmung im Juni wieder, die zivilrechtliche Klage zum Schutz des „guten Namens“ blieb ([Dz.U. 2018 poz. 1277](https://eli.gov.pl/eli/DU/2018/1277/ogl)); die Forschung spricht von „mnemonischem Populismus“ ([Kończal 2020, Fachaufsatz](https://doi.org/10.1017/s1062798720000502)). Das 2017 gegründete staatliche Pilecki-Institut ließ die neue Regierung bestehen, setzte 2024 einen deutsch-polnischen Historiker an die Spitze, der es „deutlich reformieren“ sollte ([DW](https://www.dw.com/pl/nowy-dyrektor-o-instytucie-pileckiego-wymaga-znacz%C4%85cej-reformy/a-70690426)), und berief ihn im August 2025 nach Streit um Personal und Programm wieder ab ([PAP](https://www.pap.pl/aktualnosci/cienkowska-niedopelnienie-obowiazkow-powodem-odwolania-dyrektora-instytutu-pileckiego)). Eine Erinnerungseinrichtung kann also einen Regierungswechsel überleben und trotzdem zum Schauplatz jedes neuen Kurses werden.
 
+In den USA lässt sich vergleichen, was von der Bauart abhängt. Wo die Wand dem Bund gehört, wird umgehängt: In den Nationalparks entfernte die Regierung nach eigener Liste 57 Tafeln, Bücher und andere Stücke ([USA Today](https://www.usatoday.com/story/news/politics/2026/06/18/trump-national-parks-executive-order-history/90615415007/)); ein Berufungsgericht ließ das im Juli 2026 vorerst zu ([Case Law Wire](https://caselawwire.com/federal/national-parks-conservation-assn-v-us-dept-of-the-interior-first-circuit-stays-district-courts-preliminary-injunction-blocking-removal-of-interpretive-materials/)). Gegen das Nationalmuseum für amerikanische Geschichte, das zum Smithsonian gehört, schrieb das Weiße Haus zunächst einen Bericht von 162 Seiten ([Juli 2026](https://www.whitehouse.gov/wp-content/uploads/2026/07/Smithsonian-Report-Saving-Americas-Story.pdf)). Die Bürger streiten weniger, als sie glauben: 83 Prozent der Republikaner wollen Sklaverei und Segregation im Unterricht, die Demokraten schätzen weniger als die Hälfte ([More in Common 2022](https://www.moreincommon.com/media/y4rpsigy/defusing-the-history-wars_more-in-common-1.pdf), Umfragen).
+
 **Die Stimmen**
 
 - **[[Bartunek — Tillschneider vor der Synagoge in Halle#Die Drohung|Fabian Keubel]]:** Wer die AfD nicht hereinlässt, verliert die Förderung, und über die Gedenkkultur entscheidet dann die neue Regierung.
@@ -83,6 +85,9 @@ Polen zeigt, wie weit eine Regierung gehen kann und was sie zurücknehmen muss. 
 - **[[Isabel Wilkerson — Race Caste and Social Justice#Berlin ohne Beschilderung|Isabel Wilkerson]]:** Das Mahnmal ohne Beschilderung funktioniert, weil jedes Kind die Geschichte in der Schule lernt; wer den Lehrplan schreibt, schreibt am Mahnmal mit.
 - **[[Philipp Blom — Die strauchelnde Welt#Der Schuster neben der Schuhfabrik|Philipp Blom]]:** Am schiefgestellten Lueger-Denkmal erklärt er seinem Sohn einen Antisemiten, der zugleich ein wichtiger Bürgermeister war; eine Stadt kann ihr Denkmal umdeuten, ohne es zu stürzen.
 - **[[Simplicissimus — Der Freiwillige von Auschwitz#Wem gehört ein Held?|Jack Fairweather]]:** Polen durfte seine Helden fünfzig Jahre nicht ehren und holt es nach wie jedes Land, aber das Gesetz darüber, wie man vom Holocaust sprechen darf, hat Pileckis Geschichte zum Werkzeug der Politik gemacht.
+
+- **[[Zeitgeist/Philipp Gassert — Die bipolare Nation#Das Schwert im Museum|Philipp Gassert]]:** Den marmornen Washington, der sein Schwert zurückgibt, liest er am Eingang der Jubiläumsausstellung als Kommentar der Kuratorinnen zu Trump; die Statue steht dort allerdings seit 1964.
+- **[[Cathryn Cluever Ashbrook - Der amerikanische Weckruf#1776 — ein Versprechen, kein Besitz|Cathryn Clüver Ashbrook]]:** Freiheit verdient man nicht einmal und besitzt sie dann; sie „muss mit ewiger Wachsamkeit einhergehen“.
 
 <details><summary>Weitere Stimmen (1)</summary>
 
@@ -226,6 +231,7 @@ Beides zugleich, den Nutzen für die Gemeinschaft und die Last für die Einzelne
 | 14.12.2026 | [[Geistesblitz/Anke Graness — Denken in Beziehungen#Versöhnt die Wahrheit?\|Anke Graneß — Denken in Beziehungen]] | Versöhnt die Wahrheit? Ruanda: Gacaca und die Beziehung zwischen den Gruppen (Rimé u. a. 2011), Zeuginnen (Brounéus 2008), Vergebung (Kanyangara u. a. 2014); Ubuntu als Definition erst ab 1993 (Gade 2011); Kommission allein vs. mit Prozessen (Olsen u. a. 2010) |
 | 22.12.2026 | [[Gerhard Wiese — Anklaeger im Auschwitz-Prozess#Was bewirkt ein Zeitzeuge im Klassenzimmer?\|Gerhard Wiese — Ankläger im Auschwitz-Prozess]] | Schützt Erinnerung? Zeitzeugen im Unterricht: Bertram, Wagner & Trautwein 2017 (Feldexperiment, 35 Klassen), Lee & Beck 2021 (drei Schulen in Arkansas) · neu Wiese |
 | 22.12.2026 | [[Yonatan Zeigen — A Place For Us All#Was bewirkt gemeinsames Trauern?\|Yonatan Zeigen — A Place For Us All]] | Versöhnt die Wahrheit? Sierra Leone im Feldexperiment (Cilliers u. a. 2016: mehr Vergebung, mehr seelische Last); gemeinsame Gedenkfeier und Parents Circle (Shnabel u. a. 2018, Braun-Lewensohn & Kitain 2016) · neu Zeigen |
+| 23.12.2026 | [[Zeitgeist/Philipp Gassert — Die bipolare Nation#Wem gehört 1776?\|Philipp Gassert — Die bipolare Nation]] | Was kann eine Regierung ändern? Der erste US-Fall: Nationalparks (57 Stücke, Berufungsgericht Juli 2026), President's House in Philadelphia, Smithsonian-Bericht; 1619 Project (Harris); More in Common 2022 · neu Gassert, Clüver Ashbrook |
 
 ---
 

@@ -273,6 +273,10 @@ Akala zeigt, dass Rassenwissenschaft produziert wurde, weil eine Ökonomie sie b
 
 Akalas Samstagsschule ergänzte den gewöhnlichen Unterricht, die Dr.-Ámbédkar-Schule in Miskolc ersetzt ihn für Roma-Jugendliche, die anderswo hinausgefallen sind. Beide haben Angehörige der Minderheit gegründet, in Miskolc gemeinsam mit einem Soziologen aus der Mehrheit.
 
+### → [[Zeitgeist/Philipp Gassert — Die bipolare Nation#Das Schwert im Museum|Philipp Gassert — Die bipolare Nation]]
+
+Der Historiker Philipp Gassert nennt Haiti im Vortrag nur kurz, als eine der Republiken, die in der Diktatur endeten, während die der USA hielt. Akala fragt nach etwas anderem: wer damals frei wurde. Die Gegenüberstellung ist unsere.
+
 ---
 ### → [[Denker/Lukas Baerfuss — Die Fesseln der eigenen Herkunft|Lukas Bärfuss — Die Fesseln der eigenen Herkunft]]
 

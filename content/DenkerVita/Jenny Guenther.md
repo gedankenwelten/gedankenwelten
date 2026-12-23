@@ -72,9 +72,11 @@ Ihre Urteile können hart ausfallen. Einen Monat nach der Landtagswahl in Sachse
 - [[DenkerVita/Robert Misik|Robert Misik]] — Im Oktober 2026 fragt sie ihn nach der Verantwortung der Anhänger und erzählt dabei von sich: Ihr sei es in der AfD nicht anders gegangen, und erwachsen sei man trotzdem. „Selber schuld“ will er so nicht sagen, er sieht „eine Mischung aus Selbstverantwortung und nicht sehen wollen“ und die Leute zugleich als Opfer.
 - [[DenkerVita/Felix Benneckenstein|Felix Benneckenstein]] — Zwei, die ihren Ausstieg öffentlich erzählen und sich die Ausrede nehmen: Sie sagte dem *nd*, sie hätte es besser wissen müssen, er, er habe sich das „gezielt rausgepickt“. Die Wege sind sehr verschieden, bei ihr etwa ein Jahr in einer Partei, bei ihm rund neun Jahre Neonazi-Szene; das Nebeneinander ist unseres.
 - [[DenkerVita/Justus Bender|Justus Bender]] — Im Oktober 2026 ihr Gast und Streitpartner: Er warnt davor, dass Demokraten sich über Einzelheiten zerstreiten, sie antwortet, diese Einzelheiten seien das Leben der Menschen.
+- [[DenkerVita/Philipp Gassert|Philipp Gassert]] — Im Oktober 2026 ihr Gast. Sie will Wohnungskonzerne enteignen, zur Not ohne Entschädigung, er hält das im Rechtsstaat für unmöglich und sucht eine Mehrheit gegen rechts. Eine klare Lösung sieht auch er nicht.
 
 ## Gedankenwelten-Notes
 
+- [[Zeitgeist/Philipp Gassert — Die bipolare Nation|Philipp Gassert — Die bipolare Nation]]
 - [[Zeitgeist/Justus Bender — Deutschland 2033|Justus Bender — Deutschland 2033]]
 - [[Zeitgeist/Albrecht von Lucke und Jenny Guenther — Verbieten oder eintreten|Albrecht von Lucke und Jenny Günther — Verbieten oder eintreten]]
 - [[Zeitgeist/Christian Goeschel — Mussolini und Hitler|Christian Goeschel — Mussolini und Hitler]]

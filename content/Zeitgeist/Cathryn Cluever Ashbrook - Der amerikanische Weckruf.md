@@ -258,6 +258,10 @@ Was der Erfolg der religiösen Rechten am Supreme Court für Frauen konkret bede
 
 Die Gegenkräfte sind föderal, so steht es oben: Im Dezember klagt ein Bundesstaat einen Bundesbeamten wegen Mordes an Alex Pretti an, und zugleich zeigt der Fall, wo eine solche Gegenkraft hängen bleiben kann, bei der Auslieferung, vor dem Bundesgericht, beim Justizministerium (so unsere Lesart).
 
+### → [[Zeitgeist/Philipp Gassert — Die bipolare Nation#Roastbeef und Apfelkuchen|Philipp Gassert — Die bipolare Nation]]
+
+Noch eine Bilanz zum 250. Geburtstag. Der Historiker Philipp Gassert versteht das Streben nach Glück als Versprechen eines guten Lebens, das die Demokratie einlösen muss, Clüver Ashbrook als Einsatz für die Gemeinschaft. Und er ist zuversichtlicher als sie, dass das Land Trump übersteht.
+
 ---
 
 ## Weiterdenken

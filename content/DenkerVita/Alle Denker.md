@@ -382,6 +382,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## G
 
+**[[DenkerVita/Philipp Gassert|Philipp Gassert]]** — Zeithistoriker (Universität Mannheim, *1965), transatlantische Beziehungen und Protestgeschichte; *Die bipolare Nation* (2026) liest die Widersprüche der USA seit 1776 als auch europäische
+
 **[[DenkerVita/Gregor Gysi|Gregor Gysi]]** — Rechtsanwalt und Politiker der Linken (*1948); verteidigte in der DDR Regimekritiker, übernahm 1989 die SED, eröffnete 2025 als Alterspräsident den Bundestag; Mehrheiten und Wahrheiten, Kompromiss, Ost-West
 
 **[[DenkerVita/Anke Graness|Anke Graneß]]** — Philosophin in Hildesheim (Afrika, interkulturelle Philosophie, Philosophiegeschichte), schreibt die Geschichte der Philosophie von Afrika aus neu und denkt über relationale Ontologien nach; *Philosophie in Afrika* (2023)

@@ -253,6 +253,10 @@ Eingewanderte Frauen werden bei Partnertötungen weit überdurchschnittlich oft 
 
 Auch bell hooks fängt bei der eigenen Erfahrung an, beim Haushaltsgeld und bei Maklern, die Klasse sagen und Hautfarbe meinen. Bafta Sarbo kritisiert sie dafür von links: Ihr fehle der Begriff der Ausbeutung.
 
+### → [[Zeitgeist/Philipp Gassert — Die bipolare Nation#Was dem Sklaven der vierte Juli ist|Philipp Gassert — Die bipolare Nation]]
+
+Derselbe Douglass, ein anderer Schluss. Der Historiker Philipp Gassert liest aus den Reden von 1852 und 1876 vor allem den Anspruch, den man einfordern kann, und sieht darin auf lange Sicht Fortschritt. Crenshaw zählt die Jahre des Rückbaus.
+
 ---
 
 ## Weiterdenken

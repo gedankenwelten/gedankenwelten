@@ -83,8 +83,9 @@ Seit der Wahl vom 20. September 2026 ist die Frage keine Theorie mehr. Die Linke
 - **[[Tilo Wesche - Rechte der Natur Eigentum Kolonialismus#Demokratie als Errungenschaft — aber nicht als Endzustand|Tilo Wesche]]:** Der Entscheid konnte versanden, weil das Parlament ihn als unverbindliche Aufforderung behandeln durfte. Er ist für ihn ein Lehrstück für verbindlichere direkte Demokratie.
 - **[[Isabella Weber — Antifaschistische Wirtschaftspolitik#Berlin und der Artikel 15|Isabella Weber]]:** Vergesellschaftung, Mietendeckel und grüner öffentlicher Neubau zugleich, nicht als Entweder-oder; Wohngeld statt Deckel finanziere nur die Übergewinne konzentrierter Märkte, und der Artikel 15 stamme aus dem antifaschistischen Gründungskonsens.
 
-<details><summary>Weitere Stimmen (6)</summary>
+<details><summary>Weitere Stimmen (7)</summary>
 
+- **[[Zeitgeist/Philipp Gassert — Die bipolare Nation#„Wir reden doch hier über Amerika“|Philipp Gassert und Jenny Günther]]:** Sie will enteignen, weil die Wohnungen einst „für 'n Apfel und 'n Ei“ verkauft wurden. Er sieht dafür außerhalb Berlins keine Mehrheit, und in Berlin waren am Wahltag 2026 51 Prozent dagegen, 37 dafür ([rbb24](https://www.rbb24.de/politik/berlin-wahl-2026/beitraege/vergesellschaftung-immobilienkonzerne-mehrheit-dagegen-umfrage.html)).
 - **[[Varoufakis — 2008 Crash, Populismus und Europa#Ehrliche Ökonomie: Warum Vermögenssteuern allein nicht reichen|Yanis Varoufakis]]:** Mietpreisbremsen sind im Prinzip richtig und als einziges Mittel unzureichend.
 - **[[Isabella Weber — Antifaschistische Wirtschaftspolitik#Berlin und der Artikel 15|Tim Klüssendorf]]:** Keine Berührungsängste mit Boden in öffentlicher Hand, die SPD habe darüber schon in den Siebzigern gestritten; in Berlin helfe ein Mietendeckel jetzt aber mehr als eine Vergesellschaftung, deren Kosten niemand absehen kann.
 - **[[Gilda Sahebi und Arne Semsrott — GCA 33 Liegenddemos, Schwarz-Rot, Sea-Watch#Ein Jahr Schwarz-Rot: 86% Unzufriedenheit und die Frage nach dem Warum|Gilda con Arne 33]]:** Die angekündigte staatliche Wohnungsbaugesellschaft des Bundes sei gut, aber allein nicht ausreichend.

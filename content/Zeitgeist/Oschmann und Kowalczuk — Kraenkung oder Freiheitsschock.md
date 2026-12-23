@@ -563,6 +563,10 @@ Gysi steht Oschmann näher, so unsere Einordnung: 1990 habe sich niemand für da
 
 Der NS-Historiker Götz Aly widerspricht Kowalczuk in beidem: Wer die AfD mit der NSDAP gleichsetze, müsse sich mit ihr nicht mehr beschäftigen, und den Versuch, sie zu verbieten, nennt er „relativ irrsinnig“.
 
+### → [[Zeitgeist/Philipp Gassert — Die bipolare Nation#Muss Demokratie Wohlstand liefern?|Philipp Gassert — Die bipolare Nation]]
+
+Für die USA hält der Historiker Philipp Gassert Demokratie und Wohlstand für „eine untrennbare Kombination“, also für das, was Kowalczuk bei der Generation Kohl einen Grundirrtum nennt. Die Nachbesprechung dort prüft, was die Forschung dazu weiß.
+
 ---
 
 ## Weiterdenken

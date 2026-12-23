@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*443 Notes — automatisch generiert · nach Thema sortiert*
+*444 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -206,6 +206,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Philip Manow — Autoritäre Zeiten: Die Macht der Wähler|Philip Manow — Autoritäre Zeiten: Die Macht der Wähler]] — Für Philip Manow ist Protestwahl ein Signal, kein Defekt: Wer Macht an EU und Märkte abgibt, lässt den Wählern kaum Wahl. „Autoritär“ hält er für ein Etikett, das mehr verdeckt als erklärt.
 - [[Zeitgeist/Philip Schlaffer — Kann man sich aendern|Philip Schlaffer — Kann man sich ändern?]] — Zwanzig Jahre Täter, ein abgehängter Spiegel in der Zelle, ein Sportverein, der heimlich abstimmt — und eine Zuhörerin, die sagt: Vergeben dürfen nur die Opfer.
 - [[Zeitgeist/Philipp Blom — Die strauchelnde Welt|Philipp Blom — Die strauchelnde Welt]] — Wie aus dem Jubel der Jahrtausendwende in einer Generation die Zeit der Monster wurde: Philipp Blom über Entwürdigung, gesichtslose Gegner, den falschen Liberalismus und die Unterschrift, mit der Diktaturen beginnen.
+- [[Zeitgeist/Philipp Gassert — Die bipolare Nation|Philipp Gassert — Die bipolare Nation]] — Wer „alle Menschen“ sagt und es nicht meint, gibt den anderen einen Satz in die Hand. Ein Historiker zieht Bilanz über 250 Jahre USA.
 - [[Zeitgeist/phoenix — Orbán abgewählt|phoenix — Orbán abgewählt]] — Historische Wahlbeteiligung, Erdrutschsieg für Péter Magyar, Orbán in der Opposition. phoenix fragt am Wahlabend, warum das System so deutlich scheiterte und was das für Europa heißt.
 - [[Zeitgeist/phoenixRunde — Arm und Reich in Deutschland|phoenixRunde — Arm und Reich in Deutschland]] — 81 Prozent finden den Wohlstand ungerecht verteilt, quer durch alle Lager, und wählen doch Gegensätzliches. Die phoenixRunde streitet, ob Deutschland eine Erbengesellschaft geworden ist.
 - [[Zeitgeist/phoenixRunde — Streit um Reformen, wer zahlt wie viel|phoenixRunde — Streit um Reformen, wer zahlt wie viel]] — Reform oder Deform? Christoph Butterwegge sieht den Sozialstaat in vielen kleinen Schritten abgebaut und die Demografie als vorgeschobenes Argument. Eine Runde darüber, wer zahlt.

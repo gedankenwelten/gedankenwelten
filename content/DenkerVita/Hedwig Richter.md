@@ -114,6 +114,7 @@ Beide Seiten haben ein Recht auf ihren Punkt. Die Kritik trifft die Begriffe und
 - [[DenkerVita/Robin Celikates|Robin Celikates]] — Der Gegenpol beim Protest: Für Celikates haben disruptive, manchmal gewaltsame Proteste Lernprozesse erzwungen, für Richter kam Demokratie öfter über Petitionen als über Barrikaden. Beide zeigen, wie die Erinnerung Protest verzerrt, in entgegengesetzter Richtung: King zu brav erinnert, die Suffragetten zu laut.
 - [[DenkerVita/Kimberle Crenshaw|Kimberlé Crenshaw]] — Richter beschreibt den Ausschluss aus dem Wahllokal als Frage des „richtigen Körpers“ und betont, es mache einen Riesenunterschied, ob man von einem weißen oder schwarzen Mann, einem Arbeiter oder Bürger spricht; für solche Überschneidungen hat Crenshaw den Begriff Intersektionalität geprägt.
 - [[DenkerVita/Immanuel Kant|Immanuel Kant]] — Kant bestritt 1784, dass eine Revolution die Denkungsart reformiere; Richter erzählt, wie langsam sich die Selbstverständlichkeit änderte, dass Frauen nicht wählen.
+- [[DenkerVita/Philipp Gassert|Philipp Gassert]] — Auch er setzt auf „behutsame Reformen“, erforscht aber die Straße: Protest zeige an, wo eine Gesellschaft Probleme hat, und darin liege seine demokratische Qualität.
 
 ---
 

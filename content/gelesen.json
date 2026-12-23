@@ -55,8 +55,8 @@
   },
   {
    "pfad": "/Denker/Platon-Das-Höhlengleichnis",
-   "leser": 27,
-   "aufrufe": 40
+   "leser": 28,
+   "aufrufe": 41
   },
   {
    "pfad": "/DenkerVita/Kalayo",
@@ -359,6 +359,11 @@
      "aufrufe": 11
     },
     {
+     "pfad": "/Denker/Platon-Das-Höhlengleichnis",
+     "leser": 8,
+     "aufrufe": 8
+    },
+    {
      "pfad": "/Geistesblitz/Judith-Mangelsdorf-Flourishing-und-Mattering",
      "leser": 7,
      "aufrufe": 10
@@ -367,11 +372,6 @@
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
      "leser": 7,
      "aufrufe": 8
-    },
-    {
-     "pfad": "/Denker/Platon-Das-Höhlengleichnis",
-     "leser": 7,
-     "aufrufe": 7
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -665,8 +665,8 @@
     },
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
-     "leser": 27,
-     "aufrufe": 40
+     "leser": 28,
+     "aufrufe": 41
     },
     {
      "pfad": "/DenkerVita/Kalayo",
@@ -990,8 +990,8 @@
     },
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
-     "leser": 43,
-     "aufrufe": 56
+     "leser": 44,
+     "aufrufe": 57
     },
     {
      "pfad": "/Denker/Rainer-Mausfeld-Warum-schweigen-die-Lämmer",
@@ -1295,8 +1295,8 @@
     },
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
-     "leser": 43,
-     "aufrufe": 56
+     "leser": 44,
+     "aufrufe": 57
     },
     {
      "pfad": "/Denker/Rainer-Mausfeld-Warum-schweigen-die-Lämmer",
@@ -1569,12 +1569,12 @@
      "aufrufe": 26
     },
     {
-     "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-     "leser": 24,
-     "aufrufe": 24
+     "pfad": "/Denker/Platon-Das-Höhlengleichnis",
+     "leser": 25,
+     "aufrufe": 25
     },
     {
-     "pfad": "/Denker/Platon-Das-Höhlengleichnis",
+     "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
      "leser": 24,
      "aufrufe": 24
     },
