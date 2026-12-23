@@ -270,8 +270,11 @@ Die Runde hielt die lahme Ente schon am Tag nach der Wahl für die falsche Erwar
 
 **Gerichte**
 - [Litigation Tracker](https://www.justsecurity.org/107087/tracker-litigation-legal-challenges-trump-administration/), Just Security. Zählt den jeweils letzten Stand, auch vorläufige Beschlüsse
-- [Litigation Tracker](https://litigationtracker.law.georgetown.edu/), Georgetown University, Gesundheitsrecht
-- Supreme Court: Akten [26-589](https://www.supremecourt.gov/docket/docketfiles/html/public/26-589.html) (Klimafonds), [26-239](https://www.supremecourt.gov/docket/docketfiles/html/public/26-239.html) (Asyl), [26-272](https://www.supremecourt.gov/docket/docketfiles/html/public/26-272.html) (Militär), [26A841](https://www.supremecourt.gov/docket/docketfiles/html/public/26a841.html) (Venezuela)
+- [Litigation Tracker zum Gesundheitsrecht](https://litigationtracker.law.georgetown.edu/), Georgetown University
+- [Supreme Court, Akte 26-589 zum Klimafonds der EPA](https://www.supremecourt.gov/docket/docketfiles/html/public/26-589.html)
+- [Supreme Court, Akte 26-239 zum Asyl an der Südgrenze](https://www.supremecourt.gov/docket/docketfiles/html/public/26-239.html)
+- [Supreme Court, Akte 26-272 zu trans Menschen im Militär](https://www.supremecourt.gov/docket/docketfiles/html/public/26-272.html)
+- [Supreme Court, Akte 26A841 zum Schutzstatus für Venezuela](https://www.supremecourt.gov/docket/docketfiles/html/public/26a841.html)
 
 **Kongress**
 - [Congressional Review Act im neuen Kongress](https://www.americanactionforum.org/insight/looking-ahead-to-regulatory-policy-in-the-120th-congress/), American Action Forum
