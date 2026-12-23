@@ -411,6 +411,10 @@ Vier Monate später sitzt Albrecht von Lucke bei derselben Gastgeberin und fürc
 
 Der Historiker Götz Aly sucht das Versagen ebenfalls zuerst bei der Mitte, in Weimar wie heute. Beide sagen, dass man für Zumutungen werben muss; beim Volksbegriff der AfD urteilt Thiele schärfer.
 
+### → [[Zeitgeist/Justus Bender — Deutschland 2033#Warum gute Politik nichts nützen soll|Justus Bender — Deutschland 2033]]
+
+Der Journalist Justus Bender widerspricht Thieles Hoffnung: Mit guter Politik hole man AfD-Wähler nicht zurück, sie wollten gesehen werden und sich rächen. Die Forschung gibt nach unserer Lesart jedem einen Teil.
+
 ---
 
 ## Weiterdenken

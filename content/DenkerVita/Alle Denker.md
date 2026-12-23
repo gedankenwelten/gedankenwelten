@@ -106,6 +106,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Henning Beck|Henning Beck]]** — Neurowissenschaftler und Biochemiker, Science-Slam-Meister 2012 und Sachbuchautor („Besser denken“), der das menschliche Denken als mehr als Intelligenz gegen die KI abgrenzt
 
+**[[DenkerVita/Justus Bender|Justus Bender]]** — Journalist, stellvertretender Leiter des Politikressorts der *Frankfurter Allgemeinen Sonntagszeitung*, berichtet seit 2013 über die AfD; *Deutschland 2033. Ein Szenario* (2026) spielt durch, wie sie regieren könnte
+
 **[[DenkerVita/Susan Benesch|Susan Benesch]]** — Menschenrechtsjuristin und Gründerin des Dangerous Speech Project, erforscht, welche Rede Gewalt zwischen Gruppen anstiftet und wie man ihr ohne Zensur begegnet
 
 **[[DenkerVita/Cathy Buerger|Cathy Buerger]]** — Anthropologin, erforscht Gegenrede im Netz und wen sie erreicht; früher Forschungsdirektorin des Dangerous Speech Project, heute am Center for the Study of Organized Hate

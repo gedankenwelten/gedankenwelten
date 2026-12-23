@@ -87,6 +87,7 @@ Wir lesen Quent als engagierten Wissenschaftler: Er forscht empirisch und argume
 - [[DenkerVita/Anna Lehmann|Anna Lehmann]] — Sie beschreibt die AfD-Stimme als Erfahrung von Selbstwirksamkeit für die, die sich ungesehen fühlen; Quent misst, dass Selbstwirksamkeit in einer ungleichen Gesellschaft ein Privileg ist. Die Brücke ist unsere.
 - [[DenkerVita/Ulrich Siegmund|Ulrich Siegmund]] — Was Quent im September für eine AfD-Landesregierung beschrieb, Fördermittel, Daten, Stellen, kündigte Siegmund als Regierungsprogramm an, über Erlasse und Förderbescheide; seit dem 8. Dezember 2026 ist er Ministerpräsident.
 - [[DenkerVita/Heike Kluever|Heike Klüver]] — Beide sehen, dass es normal geworden ist, die AfD offen zu wählen. Klüver fürchtet schon vom Prüfverfahren einen Gegenschlag, Quent will die Verbotswürdigkeit klären lassen.
+- [[DenkerVita/Justus Bender|Justus Bender]] — Beide suchen den Grund für den Erfolg der AfD stark bei den Gefühlen. Quent will vom Gericht klären lassen, ob ein Verbot trägt, der Journalist Bender hält es noch nicht für so weit.
 
 ## Gedankenwelten-Notes
 

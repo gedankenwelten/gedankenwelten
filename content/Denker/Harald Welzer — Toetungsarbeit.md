@@ -319,6 +319,10 @@ Was die Arbeitsteilung vor Gericht bedeutete: Die Frankfurter Ankläger wollten 
 
 Die Psychologin Aileen Oeberst empfiehlt *Opa war kein Nazi* in ihrem Vortrag und zeigt, was dabei im Einzelnen geschieht: Wir spulen keinen Film ab, wir überlegen, wie es gewesen sein könnte, und füllen die Lücken mit dem, was uns plausibel erscheint.
 
+### → [[Zeitgeist/Justus Bender — Deutschland 2033#Es wird still|Justus Bender — Deutschland 2033]]
+
+Der Journalist Justus Bender erzählt von einem Deutschland, in dem die Grundordnung fällt und man trotzdem im Park picknicken kann. Dass *Shifting Baselines* erklären könnten, warum es niemand merkt, ist unsere Brücke.
+
 ---
 
 ## Weiterdenken

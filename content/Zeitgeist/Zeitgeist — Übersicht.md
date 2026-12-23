@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*440 Notes — automatisch generiert · nach Thema sortiert*
+*441 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -160,6 +160,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Julie Pagis — Psychologie der charismatischen Kontrolle|Julie Pagis — Zwischen Politik und Sekte: Die Psychologie der Kontrolle]] — Charismatische Kontrolle braucht keine Religion. Die Soziologin Julie Pagis erzählt von einem „roten Propheten“, der eine maoistische Gruppe beherrschte, und davon, wie Selbstkritik zur Waffe wurde.
 - [[Zeitgeist/Jung und Naiv — 1 Jahr Kanzler Merz|Jung & Naiv — 1 Jahr Kanzler Merz]] — Ein Jahr Merz, gemessen an den eigenen Prognosen: Einer räumt seinen Irrtum ein, an Gaza zerbricht die Runde fast, und Ulrike Herrmann rechnet die Umverteilung nach oben vor.
 - [[Zeitgeist/Jung und Naiv — Ulrike Herrmann, Geld als Waffe|Jung & Naiv — Ulrike Herrmann: Geld als Waffe]] — Im Mai 2022 sagte Ulrike Herrmann das nahe Ende des Krieges voraus. Aus dem Irrtum wurde ein Buch: warum Putin am Geld hängt, das der Krieg verteilt, und wer hier die Verteidigung bezahlt.
+- [[Zeitgeist/Justus Bender — Deutschland 2033|Justus Bender — Deutschland 2033]] — Ein Journalist rechnet vor, wie die AfD Deutschland regieren könnte. Das meiste daran geschieht so leise, dass man nebenbei picknicken kann.
 - [[Zeitgeist/Katharina Nocun — Wie KI-Content das politische Vorfeld der extremen Rechten praegt|Katharina Nocun — Wie KI-Content das politische Vorfeld der extremen Rechten prägt]] — Eine Soldatin mit Millionenpublikum, die es nie gab: Katharina Nocun zeigt, wie KI-erfundene Menschen rechten Botschaften ein Gesicht geben, bis hin zur gefälschten Straßenumfrage.
 - [[Zeitgeist/Kevin Kuehnert — Lobbyist fuer die Zivilgesellschaft|Kevin Kühnert — Lobbyist für die Zivilgesellschaft]] — Ein Politiker verlässt freiwillig die Macht — und benennt von außen, was er von innen nur andeuten durfte: Geld ist Macht, und die soziale Frage wurde ins Kulturelle verschoben.
 - [[Zeitgeist/Klarsprech — Peter Thiel und ObjectionAI|Klarsprech — Peter Thiel und ObjectionAI]] — Peter Thiel finanzierte die Klage, die Gawker ruinierte. Sein Startup ObjectionAI verspricht das per KI schneller und billiger. Klarsprech zeichnet den Weg von PayPal über Palantir dorthin nach.

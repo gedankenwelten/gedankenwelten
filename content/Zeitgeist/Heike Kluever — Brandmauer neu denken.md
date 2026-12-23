@@ -325,6 +325,10 @@ Klüver fragt, was das Mitregieren mit der radikalen Partei macht, Biebricher, w
 
 Auch der Historiker Götz Aly hält wenig von einem Verbot und verweist auf das, was man jetzt an der Regierung in Magdeburg sehen könne. Ob das ihre Wähler beeindruckt, ist nach Klüvers Zahlen fraglich.
 
+### → [[Zeitgeist/Justus Bender — Deutschland 2033#Eine Rechnung aus kleinen Schritten|Justus Bender — Deutschland 2033]]
+
+Der Journalist Justus Bender spielt durch, was Klüver zählt: eine Union, die auf Entzauberung setzt und die AfD am Ende allein regieren lässt. Es ist ein Szenario und kein Befund, und unsere Note sucht die Stellen, an denen die Kette reißen könnte.
+
 ---
 
 ## Weiterdenken

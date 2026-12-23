@@ -338,6 +338,10 @@ Auch der Staatsrechtler Alexander Thiele kehrt zuerst vor der Tür der anderen P
 
 Einen Tag vor dieser Folge stritten Albrecht von Lucke und Jenny Günther bei *Einmischen!* über dieselbe Frage. Auch Lucke scheut die Jahre bis zu einem Urteil. Er fürchtet allerdings, dass sich die Gegner der AfD dann zurücklehnen. Günther hält dagegen: „Sollen wir warten, bis es passiert?“
 
+### → [[Zeitgeist/Justus Bender — Deutschland 2033#Wer sitzt im Boot?|Justus Bender — Deutschland 2033]]
+
+Auch der Journalist Justus Bender mahnt mit dem Streit um die Arbeitslosenversicherung von 1930. Jenny Günther antwortet ihm, solche Details seien „das reale Leben für Menschen“. Wer entscheidet, was eine Kleinigkeit ist, fragen wir von dort aus auch hier.
+
 ---
 
 ## Weiterdenken

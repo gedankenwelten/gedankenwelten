@@ -929,6 +929,10 @@ Frauke Brosius-Gersdorf verteidigt den Ausschluss eines Landes aus dem Informati
 
 Der Historiker Götz Aly nennt das Beobachten einen der anderen Wege neben dem Verbot: Man werde sehen, was die Regierung in Sachsen-Anhalt durchsetzen kann und was Gerichte kassieren. Danach fragt diese Spur.
 
+### → [[Zeitgeist/Justus Bender — Deutschland 2033#Gesagt, fortgeschrieben, erfunden|Justus Bender — Deutschland 2033]]
+
+Der Journalist Justus Bender hat ausgemalt, wie eine AfD-Regierung über Personal, Erlasse und Weisungen umbaut. Es ist ein Szenario; diese Spur zählt nur, was tatsächlich geschieht.
+
 ## Quellen
 
 - [GFF — Pressemitteilung zum Gutachten, 25.06.2026](https://freiheitsrechte.org/ueber-die-gff/presse/pressemitteilungen-der-gesellschaft-fur-freiheitsrechte/afd-ist-nachweislich-verfassungswidrig-gesellschaft-fuer-freiheitsrechte-stellt-nach-einem-jahr-arbeit-umfassendes-wissenschaftliches-gutachten-vor) · [afd-gutachten.de (Volltext)](https://afd-gutachten.de/)

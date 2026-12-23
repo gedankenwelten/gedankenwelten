@@ -250,6 +250,10 @@ Riesige Demonstrationen nach der Potsdam-Recherche, und keiner sei in die Partei
 
 Seit 1931 war Hannah Arendt überzeugt, dass die Nationalsozialisten an die Macht kommen würden. Ob sie da nicht in eine Partei habe eintreten wollen, fragte Günter Gaus sie 1964; sie habe es für hoffnungslos gehalten, sagte sie. Verantwortlich fühlte sie sich seit dem Reichstagsbrand, von da an habe sie nicht mehr gemeint, *„dass man jetzt einfach zusehen kann“* ([▶ 11:31](https://www.youtube.com/watch?v=J9SyTEUi6Kw&t=691)). Die Brücke zu Günthers *„Sollen wir warten, bis es passiert?“* ist unsere und trägt nur die Frage nach dem Zeitpunkt: Arendt sprach über das Ende einer Demokratie, Lucke und Günther streiten in einer, die Wahlen, Gerichte und Parteien noch hat.
 
+### → [[Zeitgeist/Justus Bender — Deutschland 2033#Wer sitzt im Boot?|Justus Bender — Deutschland 2033]]
+
+Zwei Monate vorher stritt Günther mit dem Journalisten Justus Bender über die CDU. Dass die AfD sich an der Macht nicht entzaubert, sagen beide; gegen diese Gewissheit richtet sich im Dezember Luckes Einwand, so unsere Lesart.
+
 ---
 
 ## Weiterdenken

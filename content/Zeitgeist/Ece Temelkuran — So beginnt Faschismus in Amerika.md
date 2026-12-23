@@ -416,6 +416,10 @@ Verfolgt, ob die Institutionen halten, auf die sich Amerikaner laut Temelkuran z
 
 Minneapolis, das Temelkuran einen Vorboten nennt, als laufende Chronik: die Toten des Januar 2026 und was die Justiz daraus macht.
 
+### → [[Zeitgeist/Justus Bender — Deutschland 2033#Es wird still|Justus Bender — Deutschland 2033]]
+
+Im Szenario des Journalisten Justus Bender steht die Müdigkeit am Anfang: Am Abend, an dem die AfD 2033 gewinnt, haben ihre Gegner das Streiten satt, danach wird es still. Temelkuran beschreibt sie als Folge langer Herrschaft; zusammen gelesen ergibt das, so unsere Lesart, einen Kreis.
+
 ---
 
 ## Weiterdenken

@@ -115,6 +115,7 @@ Klüver argumentiert als Wissenschaftlerin: „Letztlich gucke ich in die Daten�
 - [[DenkerVita/Alexander Thiele|Alexander Thiele]] — Beide halten ein Parteiverbot nicht für die Lösung, aber verschieden streng. Der Staatsrechtler, der es 2024 noch befürwortet hatte, sagt heute, es saniere keine Brücke. Die Politikwissenschaftlerin warnt, die Wähler seien danach nicht weg, und fürchtet einen Gegenschlag. Beide wollen die Brandmauer halten.
 - [[DenkerVita/Steffen Mau|Steffen Mau]] — Überzeichnete Missstände würden gezielt gestreut, sagt Klüver. Mau hat für solche Akteure das Wort Polarisierungsunternehmer. Dass beide ein Land beschreiben, das sich schlechter vorkommt, als die Einzelnen es erleben, ist unsere Lesart.
 - [[DenkerVita/Nicole Deitelhoff|Nicole Deitelhoff]] — Die Friedensforscherin brachte die sechs Prozentpunkte im September 2026 in den StreitClub, ohne Klüvers Namen zu nennen, als Einwand gegen die Hoffnung auf Entzauberung.
+- [[DenkerVita/Justus Bender|Justus Bender]] — Mit dem Journalisten sprach sie am Abend der Wahl in Sachsen-Anhalt beim Literaturfestival Berlin. Beide halten die Entzauberung für einen Irrtum; für ihn ist die Brandmauer eine Gewissensfrage, sie begründet sie mit ihren Daten.
 
 ---
 

@@ -2,7 +2,7 @@
 title: "Warum wählen Menschen Autoritäre?"
 date: 2026-09-27
 erstellt: 2026-09-27
-aktualisiert: 2026-12-22
+aktualisiert: 2026-12-23
 description: "Aus Not oder aus Überzeugung, aus Kränkung oder aus Kalkül? Sechs offene Fragen dazu, warum Menschen autoritär wählen, von Weimar bis Schwerin, und die Stimmen, die sich an ihnen reiben."
 panorama-art: wachsend
 tags:
@@ -49,6 +49,8 @@ Die Nachwahlzahlen aus Sachsen-Anhalt 2026 zeigen beides zugleich. 61 Prozent de
 
 Wie das Gefühl in die Wahl kommt, hat die Emotionsforschung genauer angesehen, und die Antwort ist eindeutiger als bei der Frage nach dem Geld: Es ist die Wut, nicht die Angst. Wer in der spanischen Krise wütend war, wurde populistischer, wer Angst hatte, nicht ([Rico, Guinjoan & Anduiza 2017](https://doi.org/10.1111/spsr.12261)); nach den Pariser Anschlägen 2015 trieb Wut zum Front National, Angst hielt davon ab ([Vasilopoulos et al. 2018](https://doi.org/10.1111/pops.12513)). Die Wut richtet sich dabei meist nach oben, und sie kommt nicht nur aus Ohnmacht: Wer sich politisch kompetent fühlt, ist eher wütend und eher populistisch ([Rico, Guinjoan & Anduiza 2019](https://doi.org/10.1111/1475-6765.12374)). Dass Ärger nach unten weitergereicht wird, ist im Labor belegt, als verschobene Aggression ([Marcus-Newhall et al. 2000, Meta-Analyse](https://doi.org/10.1037/0022-3514.78.4.670)) und als Strafe, die nach erlittenem Unrecht doppelt so hart auf eine Minderheit fällt ([Bauer et al. 2023](https://doi.org/10.1093/ej/uead005)). An Wählern gemessen ist der ganze Weg von der Angst über die Wut zum Sündenbock noch nicht.
 
+Ob AfD-Anhänger ein bestimmter Menschenschlag sind, lässt sich nur zum Teil bejahen. In einer Befragung von 4.351 Menschen beschreiben sie sich als die am wenigsten ängstlichen aller Parteianhänger und als deutlich weniger verträglich ([Hamann & Jäckle 2025](https://doi.org/10.1007/s11615-025-00637-3), Kurzfragebogen mit Selbstauskunft). Gewissenhafter ist, wer sich weiter rechts einordnet, im Schnitt nur um eine Winzigkeit ([Krieger u. a. 2019](https://doi.org/10.1016/j.jrp.2019.04.012), vier Langzeitbefragungen). Eine andere Untersuchung fand AfD-Sympathisanten überdurchschnittlich autoritär, aggressiv und unsolidarisch und auch ängstlicher, gefragt nach Überfremdung, Kriminalität und Terror ([Hampel 2021](https://doi.org/10.23668/psycharchives.4850), 312 Sympathisanten, nicht in einer begutachteten Zeitschrift). Mehr dazu in der [[Zeitgeist/Justus Bender — Deutschland 2033#Gibt es den typischen AfD-Wähler?|Bender-Nachbesprechung]].
+
 Ein Scharnier zwischen beiden ist das Nullsummendenken: Gefühlte Benachteiligung erzeugt es, unabhängig von Einkommen und Ideologie ([Ongis & Davidai 2021](https://doi.org/10.1037/xge0001144)), und in 15 europäischen Ländern sagt die Frage, wen man für einen Sozialstaat *würdig* hält, die Wahl radikal rechter Parteien stark voraus, der gewünschte Umfang des Sozialstaats kaum ([Attewell 2020](https://doi.org/10.1080/01402382.2020.1715704)). Kausal läuft es in beide Richtungen; eine frisch gewählte populistische Regierung senkte im Experiment das Nullsummendenken ihrer Anhänger ([Papaioannou et al. 2022](https://doi.org/10.1111/bjop.12602)).
 
 Eine Gegenprobe, die selten gemacht wird, schlägt Tom Krebs vor: die Corona-Krise. Die Verunsicherung war groß, und die AfD stieg nicht; bei Forsa fiel sie schon im Februar 2020, vor dem Lockdown, von 13 auf 10 Prozent und stand bis Ende 2021 bei 8 bis 11 ([wahlrecht.de](https://www.wahlrecht.de/umfragen/forsa.htm)). Krebs folgert, dass zur materiellen Verunsicherung das Gefühl kommen muss, der Staat reagiere nicht. Das verschiebt das Gewicht vom Geld auf die Wahrnehmung staatlichen Handelns und passt zu dem, was die Einzeldaten oben zeigen; messen lässt es sich schwerer als ein Strompreis.
@@ -70,6 +72,7 @@ Eine Einstellung, die in der deutschen Debatte kaum vorkommt, ist in den USA gut
 - **[[Arlie Hochschild — Stolen Pride#Das Stolz-Paradox|Arlie Hochschild]]:** Wer seinen Stolz auf Eigenleistung baut, erlebt Jobverlust als Scham, und Trump fördert diese Scham „wie Bergleute Kohle“.
 - **[[Zeitgeist/Die Neuen Zwanziger — Salon Lektueren Dezember 2025#Populismus als Antwort|Daniel Markovits]]** (gelesen im Salon der Neuen Zwanziger): Populismus sei „eine natürliche und sogar angemessene Reaktion auf extreme meritokratische Ungleichheit“; Trump siegte dort, wo die Diplome fehlen.
 - **[[DW Reporter — AfD und rechte Influencer in Sachsen-Anhalt#Was fehlt, ist nicht das Brot|Querfurt]]:** Die Clique hat Arbeit, die Arbeitslosigkeit hat sich mehr als halbiert; was fehlt, sind Jugendclub, Arzt und Anerkennung.
+- **[[Zeitgeist/Justus Bender — Deutschland 2033#Warum gute Politik nichts nützen soll|Justus Bender]]:** Geld ist es nicht. Die AfD sammle Menschen, die Ordnung lieben und zur Angst neigen, und sie wollten gesehen werden und sich rächen; ob sie wirklich ängstlicher sind als andere, darin widersprechen sich die Studien.
 
 <details><summary>Weitere Stimmen (20)</summary>
 
@@ -380,6 +383,7 @@ Auf der großen Bühne sieht der Gegenschlag so aus. Der Anteil der Menschen, di
 
 | Datum | Note | Vertieft |
 |---|---|---|
+| 23.12.2026 | [[Zeitgeist/Justus Bender — Deutschland 2033#Gibt es den typischen AfD-Wähler?\|Justus Bender — Deutschland 2033]] | Materieller Kern oder Einstellung? Die Persönlichkeit der AfD-Anhänger (Hamann & Jäckle 2025, Krieger u. a. 2019, Hampel 2021) · Bender als Stimme |
 | 22.12.2026 | [[Zeitgeist/Goetz Aly — Ist die AfD die neue NSDAP#Hat die Mitte Weimar verspielt?\|Götz Aly — Ist die AfD die neue NSDAP?]] | Was lehrt Weimar? Der Anteil der Mitte: Erdmann, Winkler (letzte Verantwortung bei den Machteliten), Ullrichs Brandstifter, Brünings Sparpolitik (Galofré-Vilà u. a. 2021) · Aly als dritte Stimme |
 | 04.12.2026 | [[NDR — Gemeinsam fuer unser Dorf#Halten Treffpunkte und Engagement eine Demokratie fest?\|NDR — Gemeinsam für unser Dorf]] | Was holt Wähler zurück? Die Gegenrichtung zum Verlust der Gemeinschaftsorte: gerettete Orte ungemessen, Bundesprogramme (Heddesheimer u. a. 2026), Schule der Demokratie in Panels (van Ingen & van der Meer 2015, Bekkers 2011), bonding und bridging (Fierro u. a. 2026) |
 | 02.12.2026 | [[Zeitgeist/Christian Goeschel — Mussolini und Hitler#Ernannt, nicht gewählt Wer öffnete die Tür?\|Christian Goeschel — Mussolini und Hitler]] | Was lehrt Weimar? → wer die Tür öffnete: Reichstagswahlen 1932/33 (Bundestag nach Falter, 58 % für Republikgegner), Bracher-Konsens (bpb), Ziblatt 2017, Capoccia 2001, Acemoglu u. a. 2022, Acerbo-Gesetz 1924, Bermeo 2016 · Goeschel als Stimme |

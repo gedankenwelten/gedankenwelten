@@ -6,6 +6,18 @@ tags:
   - links
 ---
 
+## Justus Bender — Deutschland 2033
+
+| | |
+|---|---|
+| **Vortrag** | [Wenn Rechtsextreme regieren – ein Szenario](https://www.youtube.com/watch?v=B2yBoO_f99E) (Evangelische Stadtakademie München, veröffentlicht 05.10.2026, 55 Min.) |
+| **Gespräch** | [2033 – ein Szenario(?)](https://www.youtube.com/watch?v=eYL9ie_Le1I) (Einmischen!, Jenny Günther, 27.10.2026, 2:05 Std.) |
+| **Buch** | [Leseprobe, S. 31–50](https://info3-shop.de/wp-content/uploads/2026/09/Leseprobe_Deutschland-2033.pdf) · Rezensionen: [SWR](https://www.swr.de/kultur/literatur/justus-bender-deutschland-2033-ein-szenario-100.html), [Das Parlament](https://www.das-parlament.de/kultur/politisches/das-duestere-szenario-vom-afd-sieg-im-jahr-2033) |
+| **Recht** | [WD 7-011/25, Weisungsrecht](https://www.bundestag.de/resource/blob/1063734/WD-7-011-25-pdf.pdf) · [AfD-Antwort an den Richterbund Sachsen-Anhalt](https://www.richterbund-sachsen-anhalt.de/fileadmin/Sachsen-Anhalt/Dokumente/AFD_Wahlpruefsteine.pdf) · [Steinbeis, Ein Volkskanzler](https://verfassungsblog.de/ein-volkskanzler/) |
+| **Forschung** | [Hamann & Jäckle 2025](https://doi.org/10.1007/s11615-025-00637-3) · [Hampel 2021](https://doi.org/10.23668/psycharchives.4850) · [Krieger u. a. 2019](https://doi.org/10.1016/j.jrp.2019.04.012) · [Bergh & Kärnä 2026](https://doi.org/10.1007/s11127-026-01458-7) |
+| **Notiz** | [[Zeitgeist/Justus Bender — Deutschland 2033]] · [[DenkerVita/Justus Bender]] |
+| **Transkripte** | `Gedankenwelten/Transkripte/Bender_Muenchen_Wenn_Rechtsextreme_regieren_Transkript.txt` · `Gedankenwelten/Transkripte/Bender_Deutschland2033_Transkript.txt` |
+
 ## ARTE — Im Sog der Sucht-Maschine (Online-Werbung)
 
 | | |

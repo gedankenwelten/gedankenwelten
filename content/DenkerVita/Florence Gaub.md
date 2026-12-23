@@ -108,6 +108,9 @@ Yu nennt Gaub als Partnerin einer Zusammenarbeit über die Zeithorizonte liberal
 ### → [[DenkerVita/Marina Weisband|Marina Weisband]]
 Am Morgen desselben Konferenztages sprach Weisband über Vertrauen durch Beteiligung. Gaubs Satz, die Zukunft sei partizipativ oder sie werde abgelehnt, ist die Zukunftsforschungs-Fassung von Weisbands Kinderparlament: Wer nicht mitgestaltet, fühlt sich nicht gemeint.
 
+### → [[DenkerVita/Justus Bender|Justus Bender]]
+Auch der Journalist arbeitet mit einem Szenario, für Deutschland im Jahr 2033. Gaub entwickelt Szenarien in gemischten Gruppen und prüft sie später, er hat seines als Buch geschrieben und lädt zum Widerspruch ein; der Vergleich ist unserer.
+
 ---
 
 ## Gedankenwelten-Notes

@@ -114,6 +114,9 @@ Was er aus der Theorie ableitet, zählt sie aus: Regieren entzaubert diese Parte
 ### → [[DenkerVita/Tibor Derdak|Tibor Derdák]]
 Der ungarische Soziologe nennt die Schule ein Kastensystem, El-Mafaalani sieht im deutschen Schulsystem die Ständegesellschaft fortleben. Derdák zog daraus den Schluss, selbst eine Schule zu gründen.
 
+### → [[DenkerVita/Justus Bender|Justus Bender]]
+Der Journalist nennt das Internet die gemeinsame Ursache des Rechtspopulismus, El-Mafaalani beschreibt genauer, was es tut: Es verbindet Misstrauische. Dass die AfD sich beim Regieren entzaubert, erwarten beide nicht.
+
 ## Gedankenwelten-Notes
 
 **Wo er spricht**

@@ -2126,3 +2126,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Silke Leopold
 **Status:** ✓ Vollanalyse — [[DenkerVita/Silke Leopold]]
+
+## Justus Bender
+**Status:** ✓ Vollanalyse — [[DenkerVita/Justus Bender]]

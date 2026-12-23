@@ -426,6 +426,10 @@ Wo Lucke „ich unterstelle“ sagt, sagt Gysi „ich garantiere Ihnen“: Fünf
 
 Zehn Tage später führt Lucke seinen Satz von den schwachen Demokraten zu Ende: Der *„normale Widerstandsakt“* müsste sein, in eine Partei einzutreten. Jenny Günther hält das Verbotsverfahren dagegen und sagt zu ihm: *„Albrecht, ab in die Parteien“*.
 
+### → [[Zeitgeist/Justus Bender — Deutschland 2033#Das UFO vom Mars|Justus Bender — Deutschland 2033]]
+
+Wie Jessen kennt auch der AfD-Beobachter Justus Bender die Hoffnung, es möge doch noch gut gehen; die andere Hoffnung wäre, sagt er, „ein UFO kommt vom Mars und holt die ab“. In seinem Szenario für 2033 macht diese Sehnsucht den Weg frei, so lesen wir es.
+
 ---
 
 ## Weiterdenken
