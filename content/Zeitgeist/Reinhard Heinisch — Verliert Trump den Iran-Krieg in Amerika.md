@@ -179,7 +179,7 @@ Koschi dokumentiert Trumps Truth-Social-Rhetorik während des DHS-Shutdowns — 
 Hegseth als konkretes Fallbeispiel für Heinischs These: Als Frontmann und potentieller Sündenbock exponiert, damit Trump sich bei innenpolitischem Scheitern distanzieren kann.
 
 ### → [[Zeitgeist/Koshi Politik — Iran-Krieg: MAGA-Risse und Russland im Hintergrund]]
-Koschi dokumentiert, was Heinisch analysiert: Die ~77% MAGA-Zustimmung beginnt zu bröckeln, MAGA 2.0 entsteht. Russland fütter Iran mit US-Positionsdaten — während die USA Russland indirekt beim Ukraine-Krieg helfen. Das ist Heinischs Paradox der Trump-Koalition in konkreten Zahlen.
+Koschi zeigt an Tagesmeldungen, was Heinisch analysiert. In den ersten Kriegstagen hielten 77 Prozent der Republikaner die Angriffe für richtig, unter denen, die sich zu MAGA zählen, waren es 90 ([NBC News](https://www.nbcnews.com/politics/trump-administration/poll-majority-voters-disapproves-trump-handled-iran-rcna261564), 27. Februar bis 3. März 2026). Koschi erwartet, dass die Zustimmung sinkt, und verweist auf Trump-nahe Stimmen, die sich gegen den Krieg stellen. Dazu nennt er einen Bericht von CBS News, nach dem Russland dem Iran Daten über US-Stellungen liefert, während Washington Moskau bei den Sanktionen entgegenkommt.
 
 ### → [[Zeitgeist/Koshi Politik — MAGA-Risse: Fox News, NFL und Mehdi Hasan]]
 Fox News konfrontiert Trump durch Peter Doocy. „Schrödinger's War" — kein Krieg, solange es kein War Powers Resolution gibt. Mehdi Hasan nennt ihn „inkompetenten Autoritären". Das ist Heinischs Einschätzung — kein Rally-around-the-flag-Effekt — als gelebter Mediendiskurs.
