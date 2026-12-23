@@ -218,4 +218,4 @@ Manuel liefert am 13.04.2026 den empirischen Beleg für Heinischs These: drei US
 
 ### → [[Koschi Politik — Trump von FOX und Netanyahu in die Ecke gedraengt]]
 
-Koschi dokumentiert Heinischs Thesen in Echtzeit: Fox Business beginnt zu warnen (das von Heinisch beschriebene Bröckeln der Medienbasis), Netanyahu manövriert Trump live auf 60 Minutes in eine Bodentruppen-Logik (Heinischs Szenario des außenpolitischen Kontrollverlusts), und die 35%-Zustimmungsrate bestätigt den innenpolitischen Schaden — nicht als Prognose, sondern als Gegenwart.
+Sieben Wochen später rechnet Koschi mit den Bodentruppen, die Heinisch für undenkbar hielt. Pläne für einen begrenzten Einsatz gegen das Uranlager gab es laut CNN tatsächlich; Trump stoppte sie, auch aus Sorge vor Verlusten.

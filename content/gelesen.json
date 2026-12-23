@@ -25,8 +25,8 @@
   },
   {
    "pfad": "/DenkerVita/Stephan-Bartunek",
-   "leser": 63,
-   "aufrufe": 67
+   "leser": 64,
+   "aufrufe": 68
   },
   {
    "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
@@ -35,13 +35,13 @@
   },
   {
    "pfad": "/DenkerVita/Der-Dara",
-   "leser": 48,
-   "aufrufe": 53
+   "leser": 49,
+   "aufrufe": 54
   },
   {
    "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-   "leser": 35,
-   "aufrufe": 39
+   "leser": 36,
+   "aufrufe": 40
   },
   {
    "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
@@ -315,23 +315,23 @@
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 47,
-     "aufrufe": 63
+     "leser": 46,
+     "aufrufe": 62
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 39,
-     "aufrufe": 40
+     "leser": 37,
+     "aufrufe": 38
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
-     "leser": 28,
-     "aufrufe": 31
+     "leser": 29,
+     "aufrufe": 32
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-     "leser": 14,
-     "aufrufe": 17
+     "leser": 15,
+     "aufrufe": 18
     },
     {
      "pfad": "/DenkerVita/Kalayo",
@@ -339,12 +339,12 @@
      "aufrufe": 14
     },
     {
-     "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
+     "pfad": "/DenkerVita/Der-Dara",
      "leser": 13,
      "aufrufe": 16
     },
     {
-     "pfad": "/DenkerVita/Der-Dara",
+     "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
      "leser": 12,
      "aufrufe": 15
     },
@@ -554,11 +554,6 @@
      "aufrufe": 2
     },
     {
-     "pfad": "/Zeitgeist/Isabella-Weber-Antifaschistische-Wirtschaftspolitik",
-     "leser": 2,
-     "aufrufe": 2
-    },
-    {
      "pfad": "/Zeitgeist/MONITOR-Die-neue-Grundsicherung",
      "leser": 2,
      "aufrufe": 2
@@ -607,6 +602,11 @@
      "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
      "leser": 1,
      "aufrufe": 2
+    },
+    {
+     "pfad": "/DenkerVita/Bernhard-Poerksen",
+     "leser": 1,
+     "aufrufe": 2
     }
    ]
   },
@@ -635,8 +635,8 @@
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
-     "leser": 63,
-     "aufrufe": 67
+     "leser": 64,
+     "aufrufe": 68
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
@@ -645,13 +645,13 @@
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
-     "leser": 48,
-     "aufrufe": 53
+     "leser": 49,
+     "aufrufe": 54
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-     "leser": 35,
-     "aufrufe": 39
+     "leser": 36,
+     "aufrufe": 40
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
@@ -965,18 +965,18 @@
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-     "leser": 98,
-     "aufrufe": 109
+     "leser": 99,
+     "aufrufe": 110
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
-     "leser": 79,
-     "aufrufe": 84
+     "leser": 80,
+     "aufrufe": 85
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
-     "leser": 72,
-     "aufrufe": 80
+     "leser": 73,
+     "aufrufe": 81
     },
     {
      "pfad": "/DenkerVita/Kalayo",
@@ -1270,18 +1270,18 @@
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-     "leser": 98,
-     "aufrufe": 109
+     "leser": 99,
+     "aufrufe": 110
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
-     "leser": 79,
-     "aufrufe": 84
+     "leser": 80,
+     "aufrufe": 85
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
-     "leser": 72,
-     "aufrufe": 80
+     "leser": 73,
+     "aufrufe": 81
     },
     {
      "pfad": "/DenkerVita/Kalayo",
@@ -1550,8 +1550,8 @@
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
-     "leser": 52,
-     "aufrufe": 52
+     "leser": 53,
+     "aufrufe": 53
     },
     {
      "pfad": "/DenkerVita/Der-Dara",

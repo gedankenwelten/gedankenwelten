@@ -239,7 +239,7 @@ Bestätigt von iranischer Seite: „Trump will raus, Israel nicht." Amiris Einsc
 
 ### → [[Koschi Politik — Trump von FOX und Netanyahu in die Ecke gedraengt]]
 
-Netanyahus 60-Minutes-Auftritt ist die aktuellste Instanz der Strategie, die Blumenthal/Hedges historisch rekonstruieren: Netanyahu nutzt US-Medien, um Trump in Kriegspositionen zu manövrieren — diesmal nicht hinter verschlossenen Türen, sondern live vor Millionen Zuschauern. Koschi liefert den Echtzeit-Beweis für Blumenthals Architektur.
+Koschi liest Netanjahus Auftritt bei „60 Minutes“ im Mai 2026 ähnlich wie Blumenthal die früheren bei Fox News: als Versuch, Trump öffentlich festzulegen. Der Wortlaut des Interviews gibt das nur zum Teil her; Netanjahu spricht vom Bergen des Urans mit Abkommen und weicht der Frage nach Gewalt aus.
 
 ### → [[Zeitgeist/Adam Johnson - How to Sell a Genocide|Adam Johnson — How to Sell a Genocide]]
 
