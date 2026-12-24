@@ -291,6 +291,10 @@ Eine Studentin übersetzt umsonst für ihr LinkedIn-Profil. Für Brown verhält 
 
 Hier streiten sie, wie viel Prozent und mit welcher Stimme. Dort geht es um die Frage davor: Warum sollte die Allgemeinheit überhaupt Anteile bekommen, und was haben Staaten mit solchen Paketen erlebt?
 
+### → [[Zeitgeist/Presseclub — Was wird aus unseren Jobs#Was wiegt eine Stimme, wenn niemand die Arbeit braucht?|Presseclub — Was wird aus unseren Jobs?]]
+
+Katrin Bennhold kommt im Presseclub von einer anderen Seite auf die Bürgeraktie. Die Modelle hätten vom Wissen aller gelernt, und wer seine Arbeit nicht mehr entziehen könne, verliere politische Macht. Für diese Sorge wäre das Stimmrecht wichtiger als die Dividende, so unsere Lesart.
+
 ---
 
 ## Weiterdenken

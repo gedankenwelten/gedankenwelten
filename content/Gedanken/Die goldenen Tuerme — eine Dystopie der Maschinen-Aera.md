@@ -129,6 +129,10 @@ Der Weg in die Türme, Wurf für Wurf. Ein KI-Vortrag rät gewöhnlichen Unterne
 
 Was diese Dystopie erzählt, rechnen drei Ökonomen als Modell durch: Wer seinen Hebel verliert, wird ab einem Kipppunkt eher unterdrückt als versorgt. Das Papier nennt selbst die Vermutung, dass KI die Repression noch billiger macht.
 
+### → [[Zeitgeist/Presseclub — Was wird aus unseren Jobs#Der Hebel|Presseclub — Was wird aus unseren Jobs?]]
+
+Katrin Bennhold von der *New York Times* spricht im Mai 2026 im Fernsehen denselben Verlust aus: Ohne gebrauchte Arbeit keine politische Macht. Sie nennt den Hebel des Produzenten, den des Käufers nicht.
+
 ---
 
 ## Weiterdenken

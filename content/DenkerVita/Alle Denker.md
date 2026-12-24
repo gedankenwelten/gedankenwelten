@@ -108,6 +108,10 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## B
 
+**[[DenkerVita/Katrin Bennhold|Katrin Bennhold]]** — Journalistin der *New York Times* (*The World*); fragt, was aus politischer Macht wird, wenn Arbeit verschwindet
+
+**[[DenkerVita/Patrick Bernau|Patrick Bernau]]** — Wirtschaftsjournalist (FAS, *1981), *Bürokratische Republik Deutschland*; will KI erst nutzen und dann über das Verteilen reden
+
 **[[DenkerVita/Marie-Kristin Boese|Marie-Kristin Boese]]** — ARD-Korrespondentin in Mexiko-Stadt seit 2022, zuständig auch für Mittelamerika, Kuba und Venezuela; sagt offen, dass die Qualität leidet, wo man nicht selbst hinschauen darf
 
 **[[DenkerVita/Sheila Dow|Sheila Dow]]** — schottische Ökonomin (University of Stirling); fragt, wie ihr Fach zu Wissen kommt, und will mehrere Denkschulen nebeneinander gelehrt sehen
@@ -735,6 +739,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Utz Löffler|Utz Löffler]]** — Wassergruppe Treuchtlingen; hält den bayerischen Wassercent wegen seiner Ausnahmen für wirkungslos
 
 ## M
+
+**[[DenkerVita/Miriam Meckel|Miriam Meckel]]** — Publizistin und Kommunikationswissenschaftlerin (St. Gallen, *1967); sieht Bildung für das KI-Zeitalter als Aufgabe des Staates
 
 **[[DenkerVita/Davide Moro|Davide Moro]]** — Gemüsebauer bei Genua, Mitgründer von OrtoBee; holt mit seinem Freund verwilderte Hänge zurück und lernt aus den eigenen Fehlern
 

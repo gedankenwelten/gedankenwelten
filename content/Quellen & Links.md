@@ -6,6 +6,17 @@ tags:
   - links
 ---
 
+## Presseclub — Was wird aus unseren Jobs? (ARD/phoenix)
+
+| | |
+|---|---|
+| **Sendung / Video** | [Die KI-Revolution – Was wird aus unseren Jobs?](https://www.youtube.com/watch?v=ewnJH16bExc) (31.05.2026, 57 Min.) |
+| **Arbeitsmarkt** | [IAB, Oktober 2026](https://iab-forum.de/ki-als-jobkiller-fuer-berufseinsteiger-entwarnung-mit-vorbehalt/) · [Brynjolfsson u. a., August 2026](https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf) |
+| **Grafik Estland/Deutschland** | Eurostat [isoc_eb_ai](https://ec.europa.eu/eurostat/databrowser/view/isoc_eb_ai/default/table?lang=en) · [isoc_ai_iaiu](https://ec.europa.eu/eurostat/databrowser/view/isoc_ai_iaiu/default/table?lang=en) |
+| **Notiz** | [[Zeitgeist/Presseclub — Was wird aus unseren Jobs]] |
+| **Viten** | [[DenkerVita/Katrin Bennhold]] · [[DenkerVita/Miriam Meckel]] · [[DenkerVita/Patrick Bernau]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Presseclub_KI_Jobs_Transkript.txt` |
+
 ## Maja Göpel, Astrid Deilmann und Siri Hummel — Zivilgesellschaft NEU DENKEN (re:publica 2026)
 
 | | |

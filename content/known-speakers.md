@@ -3,6 +3,15 @@ title: Known Speakers — DenkerVita Index
 tags: [meta]
 ---
 
+## Katrin Bennhold
+**Status:** ✓ Vollanalyse → [[DenkerVita/Katrin Bennhold]]
+
+## Miriam Meckel
+**Status:** ✓ Vollanalyse → [[DenkerVita/Miriam Meckel]]
+
+## Patrick Bernau
+**Status:** ✓ Vollanalyse → [[DenkerVita/Patrick Bernau]]
+
 ## Astrid Deilmann
 **Status:** ✓ Vollanalyse → [[DenkerVita/Astrid Deilmann]]
 

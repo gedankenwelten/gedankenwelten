@@ -359,6 +359,10 @@ Jungs Gespräch mit dem Informatiker, mit dem er den Prototyp baute, der aus ein
 
 Bei Jung zu Gast nennt der Hirnforscher Henning Beck die Schule ein „Fitnessstudio fürs Denken“. Er hat sich KI-Fassungen seiner selbst gebaut, die ihm widersprechen, und das sei manchmal „fast aufwendiger“, als selbst zu recherchieren. Das ist die Mentor-Zeile von Jungs Folie samt ihrem Preis (so unsere Lesart).
 
+### → [[Zeitgeist/Presseclub — Was wird aus unseren Jobs#Estland, zweimal gemessen|Presseclub — Was wird aus unseren Jobs?]]
+
+Miriam Meckel erzählt dort von Estland, wo Schüler staatlich organisiert mit einer KI lernen, die zurückfragt. Es ist Jungs Mentor, im ganzen Land ausprobiert. Ob er wirkt, war Ende 2026 noch nicht ausgewertet.
+
 ---
 
 ## Weiterdenken

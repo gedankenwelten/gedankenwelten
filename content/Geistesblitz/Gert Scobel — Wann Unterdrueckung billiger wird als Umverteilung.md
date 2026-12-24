@@ -302,6 +302,10 @@ Die Spur fragt, wohin das Seil zwischen geteilter Fülle und goldenen Türmen ru
 
 Lucs Dystopie erzählt, was das Modell als Annahme setzt: Die Arbeiter verlieren ihren Hebel, und Macht brauchte bisher die Vielen, auch die Soldaten, die meutern konnten. Darauf stützt das Papier den festen Preis der Repression, sie braucht Armee und Sicherheitskräfte. Die Dystopie denkt den Schritt weiter, den das Papier nur als Vermutung nennt: eine Herrschaft, die die Vielen nicht mehr braucht. Auch die Bunker der Reichen, die das Papier erwähnt, kommen bei ihr vor.
 
+### → [[Zeitgeist/Presseclub — Was wird aus unseren Jobs#Was wiegt eine Stimme, wenn niemand die Arbeit braucht?|Presseclub — Was wird aus unseren Jobs?]]
+
+Was das Modell rechnet, sagte Katrin Bennhold im Mai 2026 am Presseclub-Tisch in einem Satz: Wer seine Arbeit nicht mehr entziehen könne, habe keine politische Macht mehr. Die Nachbesprechung dort hält Befunde daneben, die das Papier nicht hat: Proteste, die Industriearbeiter trugen, endeten häufiger in Demokratien. Und sie nennt ein Gegenbeispiel, die Rentner.
+
 ---
 
 ## Weiterdenken

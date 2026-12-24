@@ -44,7 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Rund 630.000 Vereine gibt es im Land. 551 Fragen zu ein paar davon haben einen Verdacht groß gemacht, der jetzt an allen hängt. Was ist dran, und was geriet dabei alles in einen Topf?
 
-> → *50 weitere in* [[Zeitgeist]]
+> → *51 weitere in* [[Zeitgeist]]
 
 ### Denker
 

@@ -304,6 +304,10 @@ Der Leiter der IAB-Prognosen im Juni 2026: Informatiker und Übersetzer geraten 
 
 Misselhorns erster Grundsatz (KI soll Selbstbestimmung fördern, nicht ersetzen) gibt der Spur ihr ethisches Kriterium: Die Verletzung liegt darin, dass KI ausgerechnet das Genuin-Menschliche ersetzt — Kunst, Journalismus, soziale Beziehungen — statt der „blöden, dreckigen, langweiligen Jobs“, wie sie sagt.
 
+### → [[Zeitgeist/Presseclub — Was wird aus unseren Jobs#Ist das die KI oder die Konjunktur?|Presseclub — Was wird aus unseren Jobs?]]
+
+Eine Fernsehrunde vom Mai 2026, nachgerechnet im Dezember. Metas Belegschaft, dort noch der Beleg gegen die Angst, lag Ende September 15 Prozent unter dem Vorjahr. Die Nachbesprechung stellt die amerikanischen Zahlen zu Berufseinsteigern neben die deutschen des IAB vom Oktober.
+
 ---
 
 ## Weiterdenken

@@ -395,6 +395,10 @@ Die Gegenprobe zu Becks Stromkabel im Baum. Ein Chip im Kopf übersetzt Casey Ha
 
 Für Beck zählt bei Gefühlen, was bei mir ankommt. Safranski fragt, was es auf Dauer mit uns macht, wenn auf der anderen Seite niemand ist.
 
+### → [[Zeitgeist/Presseclub — Was wird aus unseren Jobs#Zwei Dinge sind anders als bei der Dampfmaschine|Presseclub — Was wird aus unseren Jobs?]]
+
+Meckel erzählt Becks Gedanken mit Kohle: Sparsamere Dampfmaschinen ließen den Verbrauch steigen. Katrin Bennhold hält dagegen, diesmal könnten Maschinen auch die neue Arbeit übernehmen, die dabei entsteht.
+
 ---
 
 ## Weiterdenken

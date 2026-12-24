@@ -302,6 +302,10 @@ Weber sieht die KI in seinen Zahlen bisher nicht den Arbeitsmarkt beherrschen. U
 
 Er leitet am selben Institut die Migrationsforschung, untersucht also die Leute, die in Webers Rechnung inzwischen fehlen. Für ihn waren 400.000 Zuwanderer im Jahr das Mindeste. Die Prognose für 2026 rechnet mit 125.000.
 
+### → [[Zeitgeist/Presseclub — Was wird aus unseren Jobs#Ist das die KI oder die Konjunktur?|Presseclub — Was wird aus unseren Jobs?]]
+
+Zwei Tage vor Webers Gespräch saßen vier Journalisten über derselben Frage. Die Nachbesprechung dort trägt nach, was Webers eigenes Institut im Oktober 2026 fand: Bei jungen Beschäftigten wiegt die schwache Konjunktur schwerer als die Nähe zur KI, mit einem Warnsignal in der Industrie.
+
 ---
 
 ## Weiterdenken
