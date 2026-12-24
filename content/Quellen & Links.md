@@ -6,6 +6,17 @@ tags:
   - links
 ---
 
+## Maja Göpel und Enzo Weber — Fachkräfte NEU DENKEN (Mission Wertvoll, 2026)
+
+| | |
+|---|---|
+| **Podcast / Video** | [Fachkräfte NEU DENKEN mit Enzo Weber](https://www.youtube.com/watch?v=Xw4RHHzUjpw) (02.06.2026, 75 Min.) |
+| **Zahlen der Grafik** | [IAB-Kurzbericht 17/2026](https://doku.iab.de/kurzber/2026/kb2026-17.pdf) · [IAB-Arbeitszeitrechnung, Zeitreihe](https://doku.iab.de/arbeitsmarktdaten/AZ_Komponenten.xlsx) |
+| **Von Weber** | [Flexibilität unterstützen, nicht erzwingen](https://www.ifo.de/DocDL/sd-2026-10-zdg-weber-e-arbeitsmarktreformen.pdf) (ifo Schnelldienst 10/2026) |
+| **Notiz** | [[Zeitgeist/Maja Goepel und Enzo Weber — Fachkraefte NEU DENKEN]] |
+| **Vita** | [[DenkerVita/Enzo Weber]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Goepel_Weber_Fachkraefte_Transkript.txt` |
+
 ## ARD-Korrespondentinnen — Schrumpfende Spielräume (WDR Europaforum, re:publica 2026)
 
 | | |

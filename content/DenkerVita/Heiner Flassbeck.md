@@ -109,6 +109,7 @@ Flassbeck war Staatssekretär unter einem Sozialdemokraten. Heute lässt er an k
 - [[DenkerVita/Clara Mattei|Clara Mattei]] — für Flassbeck ist Sparpolitik ein Denkfehler, für Mattei ein Werkzeug, das seinen Zweck erfüllt.
 - [[DenkerVita/Tom Krebs|Tom Krebs]] — beide führen den Rechtsruck auf wirkliche Verluste zurück; Krebs fragt dabei nach dem Eigentum.
 - [[DenkerVita/Adam Tooze|Adam Tooze]] — achtet bei der Eurokrise darauf, wer warten konnte und wer nicht: Berlin ja, Athen und Madrid nicht.
+- [[DenkerVita/Enzo Weber|Enzo Weber]] — der Prognostiker des IAB hält Lohnsenkung ebenfalls für den falschen Weg. Flassbeck argumentiert mit den Nachbarn in der Währungsunion, Weber mit der Leistungsfähigkeit im eigenen Land.
 
 ## Gedankenwelten-Notes
 

@@ -136,6 +136,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Frauke Brosius-Gersdorf|Frauke Brosius-Gersdorf]]** — Verfassungs- und Sozialrecht, Potsdamer Staatsrechtlerin, deren Wahl ans Bundesverfassungsgericht 2025 scheiterte; schreibt über Menschenwürde, Parteienprivileg und Generationengerechtigkeit.
 
+**[[DenkerVita/Enzo Weber|Enzo Weber]]** — Ökonom (*1980 in Berlin), leitet seit 2011 die Prognosen am IAB, Professor in Regensburg; Erneuerungskrise, X-Tage-Woche, Abfindungen für neue Jobs, Weiterbildung ins Blaue
+
 **[[DenkerVita/Herbert Brücker|Herbert Brücker]]** — Migrations- und Arbeitsmarktökonom, leitet seit 2005 den Migrationsbereich am IAB, seit 2018 Professor an der HU Berlin; Integration Geflüchteter in Arbeit, Anerkennung von Abschlüssen, Zweifel an Pull-Effekten
 
 **[[DenkerVita/Sabrina Bernd|Sabrina Bernd]]** — Zeitzeugin der queeren Szene Münchens seit 1973, engagiert im Forum Queeres Archiv; erzählt von der Freiheit vor AIDS und den Toten danach

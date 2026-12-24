@@ -39,6 +39,9 @@ tags: [meta]
 ## bell hooks
 **Status:** ✓ Vollanalyse — [[DenkerVita/bell hooks]]
 
+## Enzo Weber
+**Status:** ✓ Vollanalyse — [[DenkerVita/Enzo Weber]]
+
 ## Herbert Brücker
 **Status:** ✓ Vollanalyse — [[DenkerVita/Herbert Brücker]]
 

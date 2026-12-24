@@ -386,6 +386,10 @@ Wer pünktlich geht, ob Mann oder Frau, kann auch Kinder großziehen, sagt Ueno.
 
 Auf Uenos Frage, warum diese Arbeit unter aller anderen steht, hatte die Ökonomin Sadie Alexander 1930 eine nüchterne Antwort: weil sie keinen Preis hat. Ihr Rat war das Gegenteil von Uenos Anliegen: hinaus in die bezahlte Arbeit.
 
+### → [[Zeitgeist/Maja Goepel und Enzo Weber — Fachkraefte NEU DENKEN|Maja Göpel und Enzo Weber — Fachkräfte NEU DENKEN]]
+
+Dieselbe Stelle im Lebenslauf, in Zahlen: Mit Mitte zwanzig verdienen Frauen in Deutschland fast so viel wie Männer, zehn Jahre später klafft es. Weber erklärt es mit Steuern, Erwartungen und fehlender Betreuung und sagt, viele richteten sich darin ein. Uenos „missliches Gleichgewicht“ beschreibt, so unsere Lesart, warum das so zäh ist.
+
 ---
 
 ## Weiterdenken

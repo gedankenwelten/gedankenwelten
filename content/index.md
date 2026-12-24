@@ -40,11 +40,11 @@ Die Gedankenwelten (luc)
 >
 > „Haben die Leute keine zwei Beine?“ Shida Bazyar will nicht hören, dass jemand nach rechts getrieben wird. Ronen Steinke hält den geknickten Stolz dagegen. Ein Streitgespräch am Ende des Jahres 2026.
 
-> **24.12.** — [[Zeitgeist/taz Bundestalk — 2026 in vier Thesen|2026 in vier Thesen: Wer erbt, wer bremst, wer kommt nicht hinterher?]]
+> **24.12.** — [[Zeitgeist/Maja Goepel und Enzo Weber — Fachkraefte NEU DENKEN|Maja Göpel und Enzo Weber — Fachkräfte NEU DENKEN]]
 >
-> Vier aus der taz ziehen Thesen aus einem Glas: über eine CDU, die bröckelt, einen Rollback, der stockt, eine Demokratie, die nicht nachkommt, und eine Linke, die wieder gewinnen kann.
+> Dem Land fehlen Leute, und zugleich schickt es gute Leute nach Hause. Der Arbeitsmarktforscher Enzo Weber will die alten Industriejobs nicht retten. Er will mit denselben Menschen neue schaffen.
 
-> → *45 weitere in* [[Zeitgeist]]
+> → *46 weitere in* [[Zeitgeist]]
 
 ### Denker
 

@@ -171,6 +171,10 @@ Empirisches Komplement: MONITOR zeigt den institutionellen Mechanismus, durch de
 ### → [[Veronika Grimm — Der Preis als Signal (Jung & Naiv 612)]]
 Höfgen stellte Grimm genau Flassbecks Frage, ob der deutsche Lohndruck nach der Agenda 2010 die Nachbarn in die Krise getrieben habe. Sie sah Verschiebungen, aber keinen klar zu trennenden Effekt.
 
+### → [[Zeitgeist/Maja Goepel und Enzo Weber — Fachkraefte NEU DENKEN|Maja Göpel und Enzo Weber — Fachkräfte NEU DENKEN]]
+
+Auch Weber nennt es falsch, auf Misserfolg mit niedrigeren Löhnen zu antworten, er spricht von einer Kapitulation. Sein Grund ist ein anderer: Flassbeck denkt an die Nachbarn, denen Deutschland Aufträge abnimmt, Weber an die eigene Leistungsfähigkeit. Deutschland solle die höchsten Lohnkosten Europas anstreben, und die Produktivität dazu.
+
 ---
 
 ## Weiterdenken

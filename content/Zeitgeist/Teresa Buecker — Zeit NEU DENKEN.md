@@ -256,3 +256,7 @@ Marquardt stellt dieselbe Zeitfrage aus entgegengesetzter Richtung: Wo Bücker f
 ### → [[Denker/Chizuko Ueno — Was Frauen im Weg steht#Ein schlechtes Gleichgewicht|Chizuko Ueno — Was Frauen im Weg steht]]
 
 Die japanische Soziologin Chizuko Ueno setzt wie Bücker bei der Arbeitszeit an: Gingen Männer und Frauen pünktlich, ließen sich auch Kinder großziehen. Bückers Hinweis, dass die Sorge nach Feierabend erst beginnt, trifft auch dieses Rezept, so unsere Lesart.
+
+### → [[Zeitgeist/Maja Goepel und Enzo Weber — Fachkraefte NEU DENKEN|Maja Göpel und Enzo Weber — Fachkräfte NEU DENKEN]]
+
+Eine andere Folge desselben Podcasts: Der Arbeitsmarktforscher Enzo Weber wehrt sich gegen dasselbe Bild vom faulen Land. Ihm geht es weniger um freie Zeit als darum, dass die Laufbahn von Frauen nach dem ersten Kind nicht dauerhaft abknickt. Seine Rechnung: 90 plus 90 Prozent ist mehr als 100 plus 50.

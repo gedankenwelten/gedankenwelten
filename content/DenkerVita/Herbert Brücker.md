@@ -102,6 +102,7 @@ Brücker tritt als Wissenschaftler auf; eine Parteibindung ist uns nicht bekannt
 
 - **[[DenkerVita/Christian Walburg|Christian Walburg]]** — Der Kriminologe hält in [[Christian Walburg — Migration, Flucht und Kriminalitaet|seinem Vortrag]] fest, dass eine Politik der „Pull-Faktor-Bekämpfung“ die Lage von Menschen absichtlich verschlechtere und so Kriminalität erst schaffe. Brücker kommt von der anderen Seite zum selben Zweifel am Pull-Argument: Kürzungen schaden der Integration, und mehr Anträge bringen sie empirisch nicht. Dass die beiden zusammengehören, ist unsere Einordnung.
 - **[[DenkerVita/Gerald Knaus|Gerald Knaus]]** — Knaus will Asylverfahren in sicheren Drittstaaten, verbunden mit legalen Wegen und Kontingenten. Brücker teilt den Ruf nach Kontingenten, bezweifelt aber, dass sich genug Drittstaaten finden, und verweist auf das Ende der Rücknahmen durch die Türkei seit 2020, also auf das Abkommen, das auf Knaus' Vorschlag zurückgeht. Brücker spricht dabei nicht über Knaus; die Gegenüberstellung ist unsere.
+- **[[DenkerVita/Enzo Weber|Enzo Weber]]** — Kollege am IAB, zuständig für die Prognosen. Im Dezember 2023 erklärten sie gemeinsam, warum das Land 400.000 Zuwanderer im Jahr brauche; Webers Bereich rechnet für 2026 mit 125.000 (→ [[Zeitgeist/Maja Goepel und Enzo Weber — Fachkraefte NEU DENKEN#Heute ist blöd|Fachkräfte NEU DENKEN]]).
 
 ---
 

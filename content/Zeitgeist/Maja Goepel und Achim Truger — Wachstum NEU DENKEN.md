@@ -425,6 +425,10 @@ Den Gedanken, dass ein wachsender Kuchen den Verteilungsstreit erspart, erzählt
 
 Truger sagt, Krisen würgten die Debatte über ein anderes Wirtschaften ab. Kehnel erzählt von Krisen, die Neues hervorbrachten. Die Nachbesprechung dort fragt, wie oft das eine und wie oft das andere geschieht.
 
+### → [[Zeitgeist/Maja Goepel und Enzo Weber — Fachkraefte NEU DENKEN|Maja Göpel und Enzo Weber — Fachkräfte NEU DENKEN]]
+
+Acht Monate später im selben Podcast. Wo Truger planvoll und schrittweise umbauen will, verlangt Weber eine berechenbare Industriepolitik mit Fristen, Prüfung und Ausstieg, und er fragt, wer die Leute dafür sind.
+
 ---
 
 ## Weiterdenken

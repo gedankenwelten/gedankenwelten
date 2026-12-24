@@ -199,3 +199,7 @@ Hier geht es um zu wenige abgesicherte Stunden, dort um zu viele an einem Tag. D
 ### → [[MONITOR — Sparhammer gegen Jugendliche]]
 
 Strukturell dasselbe Sparparadox auf einer anderen Zeitachse: Minijobs erzeugen Altersarmut durch kurzfristige Beitragsfreiheit — Jugendhilfekürzungen erzeugen Psychiatrie- und Obdachlosigkeitskosten durch kurzfristige Präventionsverzicht. In beiden Fällen spart der Staat heute an sozialer Infrastruktur und zahlt morgen das Mehrfache.
+
+### → [[Zeitgeist/Maja Goepel und Enzo Weber — Fachkraefte NEU DENKEN|Maja Göpel und Enzo Weber — Fachkräfte NEU DENKEN]]
+
+Der IAB-Forscher Enzo Weber nennt den steuerfreien Minijob als einen der Gründe, warum Frauen in den Dreißigern beruflich „die zweite Geige“ spielen und dort bleiben.

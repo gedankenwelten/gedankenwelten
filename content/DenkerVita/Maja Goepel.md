@@ -108,6 +108,7 @@ Parteipolitisch tritt sie in den Notes nicht auf. Wir ordnen sie der sozial-öko
 - [[DenkerVita/Bernhard Poerksen]] — Gast in *NEU DENKEN*; Pörksens Konstruktivismus trifft ihre Frage, wie Kommunikation Wandel ermöglicht oder verhindert
 - [[DenkerVita/Gesine Schwan]] — Gast in *NEU DENKEN*; Schwan bringt die politiktheoretische Seite der Gestaltungsmacht, Göpel die ökonomische und systemische
 - [[DenkerVita/Erich Fromm]] — Fromms Frage nach dem Verhältnis von Wirtschaftsordnung und Charakter liegt nah an ihrer Kritik am Wachstum als Selbstzweck; 2021 erhielt sie den Erich-Fromm-Preis
+- [[DenkerVita/Enzo Weber|Enzo Weber]] — Gast in *NEU DENKEN*; sie fragt nach dem Ziel der Wirtschaft, er nach den Menschen, die sie umbauen sollen
 
 ---
 
@@ -153,5 +154,6 @@ Parteipolitisch tritt sie in den Notes nicht auf. Wir ordnen sie der sozial-öko
 - [[Zeitgeist/Carsten Brosda — Naechste Demokratie|Carsten Brosda — Nächste Demokratie?]] — 2026, mit El-Mafaalani; *Gut leben in Deutschland* als gemeinsames Zielbild, Bürgerräte gegen die Schublade
 - [[Zeitgeist/Mithu Sanyal und Seyda Kurt — Entgegenkommen, wenn es feindlich wird|Mithu Sanyal und Şeyda Kurt — Entgegenkommen, wenn es feindlich wird?]] — 2026; Verteidigungsfähigkeit ohne Eskalationsspirale
 - [[Zeitgeist/Sigl-Gloeckner und Kaczmarczyk — Geld ist genug da|Sigl-Glöckner & Kaczmarczyk — Geld ist genug da?]] — 2026, mit Wolfgang M. Schmitt; Knappheit als Entscheidung, Pettits Freiheit als Nichtbeherrschung
+- [[Zeitgeist/Maja Goepel und Enzo Weber — Fachkraefte NEU DENKEN|Maja Göpel und Enzo Weber — Fachkräfte NEU DENKEN]] — warum gute Leute mit Abfindungen nach Hause gehen; sie fragt, warum ein Polier nicht in die Pflege soll, und dreht die Formel um: über die Arbeit der Zukunft reden
 
 **In den Panoramen:** [[Panorama/Was ist Wohlstand|Was ist Wohlstand?]] · [[Panorama/Wie kann Demokratie funktionieren|Wie kann Demokratie funktionieren?]] · [[Panorama/Was ist Grosszuegigkeit|Was ist Großzügigkeit?]]

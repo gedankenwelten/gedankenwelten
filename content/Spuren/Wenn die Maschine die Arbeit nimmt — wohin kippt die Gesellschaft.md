@@ -281,6 +281,10 @@ Das bislang stärkste Material für die Kalt-Bedingung dieser Spur, jedenfalls f
 
 Ein Theoriemodell zum Pol der Türme: Je mehr Maschinen arbeiten, desto teurer wird Umverteilung, während Repression einen festen Preis hat. Es ist eine Rechnung unter Annahmen und kein Messpunkt für den Verlauf.
 
+### → [[Zeitgeist/Maja Goepel und Enzo Weber — Fachkraefte NEU DENKEN|Maja Göpel und Enzo Weber — Fachkräfte NEU DENKEN]]
+
+Der Leiter der IAB-Prognosen im Juni 2026: Informatiker und Übersetzer geraten unter Druck, den Arbeitsmarkt insgesamt beherrsche die KI bisher nicht. Wer nach einem KI-sicheren Job fragt, den fragt er zurück, ob er wirklich einen Job wolle, an dem aller Fortschritt vorbeigeht.
+
 ## Quellen
 
 *Pilot — die Quellenbasis wächst mit den Sweeps. Erste Anker:*
