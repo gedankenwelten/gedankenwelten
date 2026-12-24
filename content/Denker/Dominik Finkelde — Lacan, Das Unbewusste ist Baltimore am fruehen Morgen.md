@@ -69,7 +69,7 @@ Quelle: [5. Vorlesung: Jacques Lacan, „Das Unbewusste ist Baltimore am frühen
 
 ### Ein Fenster in Baltimore
 
-[▶ 42:11](https://www.youtube.com/watch?v=VmX5UzjvMJk&t=2531) — Im Oktober 1966 bereitet ein Pariser Psychoanalytiker einen Vortrag für die Johns Hopkins University vor. Es ist früh, noch nicht ganz hell. Vor dem Fenster zeigt ein Neonlicht jede Minute an, dass wieder eine vergangen ist, unten rollt der Verkehr. Lacan schaut, und dann schreibt er auf, was er sieht ([▶ 43:10](https://www.youtube.com/watch?v=VmX5UzjvMJk&t=2590)):
+[▶ 42:11](https://www.youtube.com/watch?v=VmX5UzjvMJk&t=2531) — Im Oktober 1966 bereitet ein Pariser Psychoanalytiker einen Vortrag für die Johns Hopkins University vor. Es ist früh, noch nicht ganz hell. Vor dem Fenster zeigt ein Neonlicht jede Minute an, dass wieder eine vergangen ist, unten rollt der Verkehr. Lacan schaut hinaus, und später im Vortrag erzählt er, was er sah ([▶ 43:10](https://www.youtube.com/watch?v=VmX5UzjvMJk&t=2590)):
 
 > *„Ich sagte zu mir, dass exakt alles, was ich sehen konnte, einige Bäume in der Entfernung ausgenommen, das Resultat von Gedanken war, von aktiv denkenden Gedanken, wobei die von den Subjekten eingenommene Funktion nicht ganz offenkundig war.“*
 
@@ -85,7 +85,7 @@ Finkelde legt den Ton anders. Er stellt sich den Mann am Fenster vor, dem die Ei
 
 Die Zumutung liegt auf der Hand. Wir glauben an einen Kern. *„Kehre zu dir selbst zurück, höre auf die Stimme deines Herzens“*, so fasst Finkelde diese Hoffnung zusammen, mit Absicht klischeehaft ([▶ 5:29](https://www.youtube.com/watch?v=VmX5UzjvMJk&t=329)). Lacan drehe sie um: Wer nach dem Eigensten suche, finde dort *„nicht den Innenraum, sondern eine merkwürdige Außenlandschaft“* und ein Stimmengewirr, das von anderen kam ([▶ 6:14](https://www.youtube.com/watch?v=VmX5UzjvMJk&t=374)). Niemand hat sich die Familie ausgesucht, in die er geriet, oder die Sprache, in der er seine Geheimnisse hat.
 
-Dass wir ein Innenleben haben, bestreitet er nicht. Er fragt, woher es kommt. In einem seiner Seminare, erzählt Finkelde, nahm er dafür einen Handschuh, den man auf links dreht: innen und außen, aber ein und dasselbe Leder ([▶ 29:59](https://www.youtube.com/watch?v=VmX5UzjvMJk&t=1799)). *„Das Selbst ist eine Falte der symbolischen Ordnung“*, sagt er, eine Falte also in dem Stoff aus Sprache, Gesetz und Gewohnheit, der vor uns da war ([▶ 28:29](https://www.youtube.com/watch?v=VmX5UzjvMJk&t=1709)). Und weil in jedem etwas sitzt, das sich nicht falten lässt, wirft der Stoff bei jedem andere Falten ([▶ 29:14](https://www.youtube.com/watch?v=VmX5UzjvMJk&t=1754)).
+Dass wir ein Innenleben haben, bestreitet er nicht. Er fragt, woher es kommt. In einem seiner Seminare, erzählt Finkelde, nahm er dafür einen Handschuh, den man auf links dreht: innen und außen, aber ein und dasselbe Leder ([▶ 29:59](https://www.youtube.com/watch?v=VmX5UzjvMJk&t=1799)). *„Das Selbst ist eine Falte der symbolischen Ordnung“*, sagt Finkelde, eine Falte also in dem Stoff aus Sprache, Gesetz und Gewohnheit, der vor uns da war ([▶ 28:29](https://www.youtube.com/watch?v=VmX5UzjvMJk&t=1709)). Und weil in jedem etwas sitzt, das sich nicht falten lässt, wirft der Stoff bei jedem andere Falten ([▶ 29:14](https://www.youtube.com/watch?v=VmX5UzjvMJk&t=1754)).
 
 > [!question] Weitergedacht
 > Wenn du dich fragst, was du wirklich willst, in wessen Sprache fragst du da? *Und gibt es einen Wunsch, von dem du sagen kannst, er war schon da, bevor ihn dir jemand vorgemacht hat?*
