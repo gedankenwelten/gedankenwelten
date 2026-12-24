@@ -250,6 +250,7 @@ Die Philosophie trennt Neid, der haben will, was der andere hat, von Groll über
 - **[[Michael Hartmann — Herkunft schlaegt Parteibuch#Die Zahl, an der alles hängt|Michael Hartmann]]:** Wie jemand über höhere Steuern auf Erbschaften urteilt, hängt an der Herkunft; Großbürgerkinder in der Elite halten die Verteilung mit großer Mehrheit für gerecht. Das Motiv wirkt auf beiden Seiten.
 - **[[Torsten Heinrich — Was die Tagesschau verschweigt#Biografie Von der AfD nach Panama|Torsten Heinrich]]:** Ihn hat der „deutsche Sozialneid“ aus dem Land getrieben; ein Drittel seines Bekanntenkreises habe seinem Unternehmen den Misserfolg gewünscht.
 - **[[Pankaj Mishra — Zeitalter des Zorns#Mimetische Rivalität Girard trifft Rousseau|Pankaj Mishra]]:** Das Versprechen der Gleichheit erzeuge *„unappeasable existential envy“*, den Neid auf den, der lebendiger scheint als man selbst.
+- **[[Denker/Philipp Huebl — Moral und Empoerung#Der Nachbar ist schlimmer als der Feind|Philipp Hübl]]:** Neid kann antreiben, es dem anderen gleichzutun, oder dazu, ihn herunterzuholen; in kleinen Gruppen habe er dafür gesorgt, dass niemand zu viel behielt.
 - **[[Tiana Travels — Das amerikanische Betriebssystem#Temporarily Embarrassed Millionaires|Tiana Travels]]:** Das Spiegelbild des Neids: Arme lehnen Steuern für Reiche ab, weil sie sich als künftige Reiche sehen.
 
 <details><summary>Weitere Stimmen (1)</summary>

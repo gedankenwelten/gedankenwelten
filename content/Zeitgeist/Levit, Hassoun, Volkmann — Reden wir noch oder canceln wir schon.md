@@ -344,6 +344,10 @@ Ai Weiwei erklärt abgesagte Ausstellungen ähnlich wie Levit die Ausladungen na
 
 Volkmanns „moralischer Absolutheitsanspruch“ und Hassouns Einladung in die Bäckerei gehören dort zu zwei Fragen: Mögen wir einander noch, und hilft es, miteinander zu reden?
 
+### → [[Denker/Philipp Huebl — Moral und Empoerung#Der Nachbar ist schlimmer als der Feind|Philipp Hübl — Moral und Empörung]]
+
+Hübl deutet den Fall Thilo Mischke als Streit um Status und Codes und räumt später ein, er könne sich irren. Der Faktencheck trägt nach, was kritisiert wurde.
+
 ---
 
 ## Weiterdenken

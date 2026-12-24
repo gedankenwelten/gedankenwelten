@@ -56,6 +56,10 @@ Die Gedankenwelten (luc)
 >
 > Feminismus heißt für sie, dass Schwache als Schwache geachtet werden. Die Soziologin Chizuko Ueno fragt, wozu es mehr Frauen an der Spitze braucht und wer dann die Sorge übernimmt.
 
+> **24.12.** — [[Denker/Philipp Huebl — Moral und Empoerung|Philipp Hübl — Moral und Empörung]]
+>
+> Wer sich empört, spricht immer auch über sich. Der Philosoph Philipp Hübl liest Moral als Spiel um Ansehen, nimmt sich selbst nicht aus und wirbt am Ende für ein bieder klingendes Wort: Bescheidenheit.
+
 > **24.12.** — [[Denker/Carolin Emcke — Hoffnung in hoffnungslosen Zeiten|Carolin Emcke — Hoffnung in hoffnungslosen Zeiten]]
 >
 > Zwanzig Fabelwesen, nach Wahrscheinlichkeit geordnet: Carolin Emcke übt mit ihrem Publikum, das Unmögliche zu denken, und nennt das Hoffnung.
@@ -64,11 +68,7 @@ Die Gedankenwelten (luc)
 >
 > Der Fluss ist ein Großvater, die Stadt eine Ruine des Waldes, und immer trägt jemand die Steine. Ailton Krenak fragt in Paris, ob wir Bürger des Waldes werden können.
 
-> **24.12.** — [[Denker/Erich Fromm — Psychologie fuer Nichtpsychologen|Erich Fromm — Psychologie für Nichtpsychologen]]
->
-> Wir verlieben uns in ein Phantom und folgen einem Heiler, den es nicht gibt. Erich Fromm 1973 über eine Psychologie, die jeder jeden Tag betreibt, die Frage ist nur, wie gut.
-
-> → *13 weitere in* [[Denker]]
+> → *14 weitere in* [[Denker]]
 
 ### Geistesblitz
 
@@ -96,6 +96,10 @@ Die Gedankenwelten (luc)
 
 ### Panorama
 
+> **24.12.** — [[Panorama/Wirkt Protest|Wirkt Protest?]]
+>
+> Wer laut wird, wird gehört, aber nicht unbedingt verstanden. Drei offene Fragen dazu, was Protest bewirkt: die Straße, die Störung und die Gewalt, mit dem Stand der Forschung und den Stimmen, die sich daran reiben.
+
 > **24.12.** — [[Panorama/Was macht Schule mit uns|Was macht Schule mit uns?]]
 >
 > Ein Schemel in der Ecke, eine Empfehlung nach der vierten Klasse, eine Ziffer unter der Klassenarbeit, ein Handy in der Tasche: Fünf offene Fragen dazu, was Schule aus Kindern macht, und die Stimmen, die sich an ihnen reiben.
@@ -111,10 +115,6 @@ Die Gedankenwelten (luc)
 > **24.12.** — [[Panorama/Schoener Wohnen|Schöner Wohnen]]
 >
 > Die Zeitschrift fragt, wie man schön einrichtet. Davor steht eine andere Frage: ob man sich eine Wohnung überhaupt leisten kann — und wem die Stadt gehört, in der sie steht.
-
-> **24.12.** — [[Panorama/Wie handelt eine Demokratie|Wie handelt eine Demokratie?]]
->
-> Vom Willen zur Tat: Woran bleibt eine Demokratie hängen, wer berät und wer entscheidet, muss sie langsam sein, was kostet ein gebrochenes Versprechen, wer bewacht die Handelnden, und mit wem fängt sie nach einer Diktatur neu an? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
 
 > → *29 weitere in* [[Panorama]]
 

@@ -6,6 +6,16 @@ tags:
   - links
 ---
 
+## Philipp Hübl — Moral und Empörung (Hotel Matze, 2025)
+
+| | |
+|---|---|
+| **Gespräch** | [Philosoph Philipp Hübl über Moral, Selbstüberschätzung, Narzissmus und Empörung](https://www.youtube.com/watch?v=mQ3Jolgkej0) (Hotel Matze, 07.05.2025, 3:09 Std.) |
+| **Buch** | Philipp Hübl: *Moralspektakel* (Siedler 2024) |
+| **Forschung** | [Grubbs u. a. 2019](https://doi.org/10.1371/journal.pone.0223749) · [MIDEM 2023](https://www.stiftung-mercator.de/content/uploads/2023/07/TUD_MIDEM_Polarisationsstudie_DEU_RZ-1.pdf) · [Kalev u. a. 2006](https://doi.org/10.1177/000312240607100404) · [Leach u. a. 2025](https://doi.org/10.1177/19485506251335373) |
+| **Notiz** | [[Denker/Philipp Huebl — Moral und Empoerung]] · [[DenkerVita/Philipp Hübl]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Huebl_Moral_Empoerung_Transkript.txt` |
+
 ## Shida Bazyar und Ronen Steinke — Ist der Rechtsruck eine Entscheidung?
 
 | | |

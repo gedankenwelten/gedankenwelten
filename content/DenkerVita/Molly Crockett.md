@@ -82,6 +82,7 @@ Crockett hat bislang kein eigenes Buch veröffentlicht. Das Werk lebt in Fachauf
 - [[DenkerVita/Steffen Mau|Steffen Mau]] — Crockett zeigt, dass Empörung online vor allem im eigenen Lager kreist. Mau misst, dass die Gesellschaft weit weniger gespalten ist, als sie sich fühlt. Zusammen erklären sie die Lücke zwischen der Lautstärke und der Verteilung der Meinungen.
 - [[DenkerVita/Morpheus|Cedric Mössner (Morpheus)]] — Gesprächspartner in derselben Note: Mössner sucht die Ursache im Code, der Reaktion misst, Crockett im alten Gefühl, das der Code bedient, und widerspricht dem Schluss, Empörung einfach herauszurechnen, weil gemeinsame Empörung gerade Gruppen ohne Stimme Gehör verschafft.
 - [[DenkerVita/Mai Thi Nguyen-Kim|Mai Thi Nguyen-Kim]] — Über Bilder von Frauen- und Männergehirnen sagt Nguyen-Kim, in jeder Abbildung stecke eine Vereinfachung. Das ist nah an Crocketts Warnung vor dem Hirnbild, das jeden Artikel überzeugender macht, so unsere Brücke.
+- [[DenkerVita/Philipp Hübl|Philipp Hübl]] — Hübl zeigt, was Empörung dem Empörten bringt, Crockett auch ihren Nutzen für die Gruppe. Sie sucht den Schaden eher in der Plattform als im Charakter.
 
 ## Gedankenwelten-Notes
 

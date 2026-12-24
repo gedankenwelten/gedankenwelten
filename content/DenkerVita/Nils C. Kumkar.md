@@ -92,6 +92,10 @@ Beide stehen vor demselben Rätsel, stabile Einstellungen und eine aufgewühlte 
 
 Sahebi hält Polarisierung für ein Instrument der Macht und das Verbinden für die Antwort. Kumkar hält sie für ein Muster, das bleibt, und fragt, worum gestritten werden sollte.
 
+### → [[DenkerVita/Philipp Hübl|Philipp Hübl]]
+
+Kumkar erklärt den Lagerstreit im Netz aus der Lage der Schreibenden, Hübl aus ihrem Wunsch nach Ansehen. Die Gegenüberstellung ist unsere.
+
 ---
 
 ## Gedankenwelten-Notes

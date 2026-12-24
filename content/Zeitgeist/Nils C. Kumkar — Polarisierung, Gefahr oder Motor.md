@@ -289,6 +289,10 @@ Luc beschreibt von innen, was Kumkar von außen beschreibt. Wer einen Witz beurt
 
 Hier kommt Kumkar schon einmal vor, in einem Radiogespräch, das Wolfgang M. Schmitt und Stefan Schulz besprechen. Dort erklärt er die gefühlte Polarisierung auch mit dem Berliner Umfeld der Journalisten und mit den Medienstrategien der Rechten, also stärker mit Personen als auf der re:publica.
 
+### → [[Denker/Philipp Huebl — Moral und Empoerung#Wozu man sich empört|Philipp Hübl — Moral und Empörung]]
+
+Kumkar erklärt den Lagerstreit im Netz aus der Lage der Schreibenden, Hübl aus ihrem Wunsch nach Ansehen. Beide kennen die Lautstärke, nur einer braucht dafür eitle Menschen.
+
 ---
 
 ## Weiterdenken

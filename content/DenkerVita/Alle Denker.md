@@ -494,6 +494,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/John-Dylan Haynes|John-Dylan Haynes]]** — Psychologe und Hirnforscher (* 1971; Charité, Bernstein Center Berlin), Direktor des Berlin Center for Advanced Neuroimaging; liest Hinweise auf Entscheidungen aus der Hirnaktivität und hält den freien Willen trotzdem nicht für widerlegt
 
+**[[DenkerVita/Philipp Hübl|Philipp Hübl]]** — Philosoph und Autor (*1975), 2012–2018 Juniorprofessor in Stuttgart, danach Gastprofessor an der UdK Berlin; Moral als Statusspiel, Kritik an Symbolpolitik, moralische Bescheidenheit; *Die aufgeregte Gesellschaft* (2019), *Moralspektakel* (2024)
+
 ## I
 
 **[[DenkerVita/Julia Inthorn|Julia Inthorn]]** — Professorin für Angewandte Ethik an der Hochschule für Philosophie München, Medizinethikerin, Mathematik und Statistik studiert; nimmt die vermenschlichende Alltagsrede über Chatbots ernst, bevor sie urteilt

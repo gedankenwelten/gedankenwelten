@@ -362,6 +362,10 @@ Pikant ist, dass der umgekehrte Weg gut zu Haidt passt. Von ihm stammt der Gedan
 
 - [[Zeitgeist/Tiana Travels — Das amerikanische Betriebssystem]] — Tiana erzählt, wie amerikanische Kinder jeden Morgen der Flagge Treue schwören. Das lässt sich als Haidts Fundament der Loyalität im Klassenzimmer lesen, so unsere Verbindung.
 
+### → [[Denker/Philipp Huebl — Moral und Empoerung#Mehr moralische Bescheidenheit|Philipp Hübl — Moral und Empörung]]
+
+Siebzehn Jahre nach Haidts moralischer Demut landet der Philosoph Philipp Hübl bei der moralischen Bescheidenheit. Haidt fragt, was die Gegenseite sieht, Hübl fragt, wo man sich selbst überschätzt.
+
 ---
 
 ## Weiterdenken

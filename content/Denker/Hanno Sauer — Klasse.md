@@ -391,6 +391,10 @@ Bafta Sarbo erzählt, wie Kommilitonen ihren Slang nachäfften, als Witz unter B
 
 Inge hat knapp 800 Euro im Monat und sammelt Pfandflaschen. Ob ihr mehr zustünde, wissen wir nicht. Die Nachbesprechung dort fragt, warum so viele das, was ihnen zusteht, nie beantragen.
 
+### → [[Denker/Philipp Huebl — Moral und Empoerung#Dazugehören und oben stehen|Philipp Hübl — Moral und Empörung]]
+
+Der Philosoph Philipp Hübl erzählte beim selben Gastgeber ein halbes Jahr zuvor eine verwandte Geschichte: Moral als Weg zu Ansehen. Wo Sauer nach der Rangordnung fragt, fragt Hübl, ob die Mittel wirken, die dort vorgezeigt werden.
+
 ---
 
 ## Weiterdenken

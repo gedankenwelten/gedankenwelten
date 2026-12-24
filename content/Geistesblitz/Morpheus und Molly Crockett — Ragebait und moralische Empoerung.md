@@ -361,6 +361,10 @@ Mai Thi Nguyen-Kim stellt den Kommentarspalten eine verwandte Frage: Wer schreib
 
 Kumkar erklärt die Lagerbildung im Netz ohne Algorithmus: Zu viele reden gleichzeitig mit Unbekannten, und das Lager ist die schnellste Art, sich zurechtzufinden. Diese Note zeigt, was die Sortierung nach Reaktion noch obendrauf legt.
 
+### → [[Denker/Philipp Huebl — Moral und Empoerung#Wozu man sich empört|Philipp Hübl — Moral und Empörung]]
+
+Hübl beschreibt, was Empörung dem Empörten bringt, Crockett auch, was die Gruppe davon hat. Seine Nachbesprechung sammelt, wann sie Menschen zum Handeln bringt und wann nur zum Teilen.
+
 ---
 
 ## Weiterdenken

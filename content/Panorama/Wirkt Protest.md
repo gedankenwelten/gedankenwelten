@@ -2,7 +2,7 @@
 title: "Wirkt Protest?"
 date: 2026-11-06
 erstellt: 2026-11-06
-aktualisiert: 2026-12-22
+aktualisiert: 2026-12-24
 panorama-art: wachsend
 description: "Wer laut wird, wird gehört, aber nicht unbedingt verstanden. Drei offene Fragen dazu, was Protest bewirkt: die Straße, die Störung und die Gewalt, mit dem Stand der Forschung und den Stimmen, die sich daran reiben."
 raetsel: "Das Denkmal ist höflicher, als der Mann es war."
@@ -65,6 +65,8 @@ Für Aufstände gegen Regime gibt es eine große Zählung. In über fünfhundert
 ausgewertet hat, hatten gewaltfreie etwa doppelt so oft Erfolg wie gewaltsame ([Chenoweth 2020](https://doi.org/10.1353/jod.2020.0046)).
 Eine Replikation hält diesen Befund allerdings für empfindlich gegenüber der Auswahl der Daten (Dworschak 2023, [Replikation](https://doi.org/10.5129/001041523x16745900727169)).
 Der Vorsprung schrumpft allerdings. In den 1990er Jahren gelangen nach Chenoweths Zählung 65 Prozent der gewaltfreien Aufstände, seit 2010 weniger als 34 Prozent, die bewaffneten nur noch 8 Prozent; die Bewegungen sind kleiner geworden, im Schnitt 1,3 statt 2,7 Prozent der Bevölkerung, und mehr als die Hälfte duldet gewaltbereite Ränder ([Chenoweth 2020](https://doi.org/10.1353/jod.2020.0046), Essay mit Daten). Gezählt werden dort nur Kampagnen, die eine Regierung stürzen, einen Staat abspalten oder eine Besatzung vertreiben wollen; Reformbewegungen wie die für das Frauenwahlrecht fehlen in diesen Daten. Eine streitbare Neuauswertung mit Fällen aus dem 19. Jahrhundert kommt für Kampagnen mit unbewaffneter Gewalt auf mehr Erfolg als für rein gewaltfreie ([Anisin 2020](https://doi.org/10.1177/0896920520913982), Neuauswertung, umstritten). Die bekannte 3,5-Prozent-Regel nennt Chenoweth selbst eine Beschreibung vergangener Fälle, keine Anleitung: In Bahrain scheiterte 2011 bis 2014 eine Bewegung mit mehr als sechs Prozent, die meisten erfolgreichen erreichten die Schwelle nie, und Schwung, Organisation, Führung und Ausdauer seien so wichtig wie die Masse ([Chenoweth 2020](https://www.hks.harvard.edu/sites/default/files/2024-05/Erica%20Chenoweth_2020-005.pdf), Arbeitspapier). Wo ein Regime lange herrscht, zermürbt die leise Repression mehr als die laute: Nach Gezi 2013 senkten gezielte Festnahmen von Aktivisten die Zahl der Proteste, Gewalt auf der Straße trieb sie hoch ([Demirel-Pegg & Rasler 2020](https://doi.org/10.1177/0731121420914291), Ereignisdaten), und doch hielten die Gruppen ihre Fähigkeit zum Widerstand in einer Art Wartestand bereit, bis 2017 und 2019 wieder Massen kamen ([Zihnioğlu 2021](https://doi.org/10.1080/14742837.2021.2003193), Studie zu Aktivistengruppen).
+Am Anfang steht oft die Empörung. Das Gefühl einer Ungerechtigkeit gehört zu den stärksten Antrieben gemeinsamen Handelns, ebenso die moralische Überzeugung, und beide bewegen auch Menschen, die selbst nicht betroffen sind ([Agostini & van Zomeren 2021](https://doi.org/10.1037/bul0000256), Meta-Analyse über 403 Stichproben). Im Netz trägt sie weit und bindet schlecht: Empörte Beiträge zu Petitionen wurden öfter geteilt, brachten aber bei gleicher Reichweite weniger Unterschriften als solche, die vom Handeln, vom Wir und von Hilfe sprachen ([Leach u. a. 2025](https://doi.org/10.1177/19485506251335373), Beobachtungsdaten aus 1,3 Millionen Beiträgen).
+
 Was fehlt: eine belastbare Antwort darauf, wie oft Protest in einer Demokratie ein Gesetz bewirkt. Bewegung, Medien
 und Parteien verstärken sich gegenseitig, und wer am Ende entscheidet, ist selten die Straße.
 
@@ -90,6 +92,7 @@ Ob Repression eine Bewegung lähmt oder antreibt, hängt an Bedingungen. Gewalt 
 - **[[Paul Lance — Amerikaner fragt Deutsche ueber Trump#Apathie als eigentliches Problem|Paul Lance]]:** „No Kings“ sei eine Teilnahmetrophäe der Weißen, acht Millionen von 340; das eigentliche Problem sei Apathie, solange es einen nicht selbst trifft.
 - **[[Al Jazeera — Stephen Millers Krieg#Der Mann hinter dem Gesicht|Naureen Shah]]:** Rechenschaft erreicht den Mann ohne Wahlamt nicht; es fallen die Figuren auf dem Brett, das Gesicht vor dem Publikum wechselt, er bleibt.
 - **[[Zeitgeist/3Cat — Wake up Serbia, der Studentenaufstand#Eine Bewegung ohne Anführer|Serbiens Studierende]]:** Ohne Anführer kann niemand sie kaufen, aber auch niemand für sie entscheiden: viereinhalb Stunden Plenum ohne Ergebnis, „wir sind zwanzig“, und gewonnen hat eine Liste, auf der kein Studierender stand.
+- **[[Denker/Philipp Huebl — Moral und Empoerung#Wozu man sich empört|Philipp Hübl]]:** Wer sich empört, spricht immer auch über sich; je weiter die Aufregung über den Schaden hinausgeht, desto eher geht es um Ansehen. Vom Nutzen der Empörung spricht er kaum.
 
 <details><summary>Weitere Stimmen (9)</summary>
 
@@ -213,6 +216,7 @@ Wo die Grenze zwischen Kraft und Gewalt verläuft, ist auch in den Daten nicht e
 
 | Datum | Note | vertieft |
 |---|---|---|
+| 24.12.2026 | [[Denker/Philipp Huebl — Moral und Empoerung#Wann nützt Empörung?\|Philipp Hübl — Moral und Empörung]] | Was erreicht die Straße? Empörung als Antrieb (Agostini & van Zomeren 2021), Streit Spring u. a. 2018 gegen Brady & Crockett 2019, Petitionen im Netz (Leach u. a. 2025) · Stimme Hübl |
 | 22.12.2026 | [[Zeitgeist/Yonatan Zeigen — A Place For Us All#Hat die Zivilgesellschaft eine gläserne Decke?\|Yonatan Zeigen — A Place For Us All]] | Was erreicht die Straße? Gesetze ohne Partei (Htun & Weldon 2012), Bewegungsparteien (Anria 2018, Dain & March 2026), Mindestlohn und Behindertenrente in Israel · Zeigen als Stimme |
 | 22.12.2026 | [[Denker/Landemore und Van Reybrouck — Das Los und die Besten#Geht es ohne Gewalt?\|Landemore und Van Reybrouck — Das Los und die Besten]] | Und wenn es brennt? Wie Bürgerräte entstanden: Gelbwesten und Klimakonvent, Island und Irland nach der Finanzkrise (Courant 2021), Ostbelgien ohne Unruhe (Niessen & Reuchamps 2020) |
 | 21.12.2026 | [[Zeitgeist/Michael Roth — Verharmlosen Linke Islamismus#Nachbesprechung\|Michael Roth — Verharmlosen Linke Islamismus?]] | Was erreicht die Straße? Erste Messung der Demos gegen rechts 2024 auf Kreisebene (Stephan & Schürmann 2025, Arbeitspapier), wer damals demonstrierte (Koos u. a. 2026) · Und wenn es brennt? Krawall und Zustimmung in Barcelona (Muñoz & Anduiza 2019), die Nacht vom 31. Oktober · Roth |

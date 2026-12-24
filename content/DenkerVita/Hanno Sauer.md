@@ -75,6 +75,7 @@ Eine Partei vertritt Sauer nicht, und eine Mitgliedschaft ist uns nicht bekannt.
 - [[DenkerVita/Lukas Baerfuss|Lukas Bärfuss]] — Bärfuss führt am eigenen Ehrendoktor vor, was Sauer theoretisch beschreibt: Signale, die nicht nach Signalen aussehen dürfen, und wie es ist, wenn einem die Übung dafür fehlt; seinen Aufstieg schreibt er mehr dem Glück zu als dem eigenen Willen.
 - [[DenkerVita/Michael Hartmann|Michael Hartmann]] — Sauer findet Klassismus weniger geächtet als Rassismus oder Sexismus, Hartmann zeigt es an der Frauenquote, die vor allem bürgerliche Akademikerinnen nach oben brachte, und will die Quote darum an der sozialen Position festmachen.
 - [[DenkerVita/Paul Ricoeur|Paul Ricœur]] — Sauer stellt seine Klassentheorie selbst in Ricœurs Hermeneutik des Verdachts; Ricœur hält ihr die Frage entgegen, was nach dem Verdacht kommt, ein Hinhören, das sich trotzdem ansprechen lässt.
+- [[DenkerVita/Philipp Hübl|Philipp Hübl]] — Beide lesen Moral als Währung im Kampf um Ansehen, beide saßen bei Hotel Matze. Sauer fragt nach der Rangordnung dahinter, Hübl danach, ob die vorgezeigten Mittel wirken.
 
 ## Gedankenwelten-Notes
 

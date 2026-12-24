@@ -139,3 +139,7 @@ Bubers Unterscheidung von Bestätigen und Billigen ist ein alter Ausweg aus dies
 ### → [[Zeitgeist/Nils C. Kumkar — Polarisierung, Gefahr oder Motor|Nils C. Kumkar — Polarisierung: Gefahr oder Motor?]]
 
 Der Soziologe beschreibt von außen, was hier von innen erzählt wird. Jemanden schnell einem Lager zuzuschlagen, hilft uns, in einem unübersichtlichen Gespräch zu wissen, was er wohl meint. So wird aus einer Abkürzung die Falle.
+
+### → [[Denker/Philipp Huebl — Moral und Empoerung#Das Mittel und das Ziel|Philipp Hübl — Moral und Empörung]]
+
+Hübl beschreibt das Gendern als Erkennungszeichen einer gebildeten Gruppe. Der Gedanke hier zeigt die Rückseite: „Gendergaga“ ist auch eins.

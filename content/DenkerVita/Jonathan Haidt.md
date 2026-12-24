@@ -134,6 +134,9 @@ Ein Kontrast in der Frage, warum Menschen politisch handeln, wie sie handeln, so
 
 Wir lesen Crockett als Übersetzung von Haidts Moralpsychologie in die Plattformfrage: Das Netz vervielfacht den persönlichen Nutzen der Empörung (Ruf, Belohnung) und entwertet ihren sozialen Nutzen, weil alles empört und die Signale nichts mehr unterscheiden. Crockett beschreibt Empörung als Wut und Ekel zugleich, Haidt trennt die beiden.
 
+### → [[DenkerVita/Philipp Hübl|Philipp Hübl]]
+Haidt rät 2008 zur moralischen Demut, Hübl 2025 zur moralischen Bescheidenheit. Der eine fragt, was die Gegenseite sieht, der andere, wo man sich selbst überschätzt.
+
 ---
 
 ## Gedankenwelten-Notes

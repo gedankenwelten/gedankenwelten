@@ -2171,3 +2171,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Chizuko Ueno
 **Status:** ✓ Vollanalyse — [[DenkerVita/Chizuko Ueno]]
+
+## Philipp Hübl
+**Status:** ✓ Vollanalyse → [[DenkerVita/Philipp Hübl]]
