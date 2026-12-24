@@ -391,6 +391,10 @@ In Frankreich kauft die Bürgerbewegung Terre de Liens Höfe und verpachtet sie.
 
 Euler sprach in einer Ringvorlesung, die Studierende von Rethinking Economics organisiert hatten. Die Ökonomin Sheila Dow setzt auf genau solche Gruppen; die Nachbesprechung ihrer Note fragt, was aus den Lehrplänen geworden ist.
 
+### → [[Geistesblitz/Bernd Ladwig — Was ist politische Theorie#Niemand findet den Staat im Regierungsviertel|Bernd Ladwig — Was ist politische Theorie?]]
+
+Ladwig sagt allgemein, was Euler an der Gütermatrix vorführt: Ein Modell macht etwas sichtbar, indem es anderes ausschließt. Darum solle man wissen, welche Brille man trägt.
+
 ---
 
 ## Weiterdenken

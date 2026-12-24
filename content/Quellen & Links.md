@@ -7714,3 +7714,13 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **DenkerVita** | [[DenkerVita/Simon Schnetzer]] |
 | **Zahlen der Grafik** | [infratest dimap, RP](https://www.tagesschau.de/wahl/archiv/2026-03-22-LT-DE-RP/umfrage-alter.shtml) · [BW](https://www.tagesschau.de/wahl/archiv/2026-03-08-LT-DE-BW/umfrage-alter.shtml) · Forschungsgruppe Wahlen: [ST](https://www.zdfheute.de/politik/deutschland/wahl-sachsen-anhalt-wahlverhalten-nach-alter-geschlecht-bildung-100.html), [MV](https://www.zdfheute.de/politik/deutschland/landtagswahl-mecklenburg-vorpommern-wahlverhalten-alter-geschlecht-100.html), [BE](https://www.morgenpost.de/politik/article413206563/die-mitte-verliert-die-jungen-linke-dominiert-in-berlin-afd-fuehrt-in-mv.html) |
 | **Transkript** | `Gedankenwelten/Transkripte/ZEIT_Jugend_AfD_Transkript.txt` |
+
+## Bernd Ladwig / Was ist politische Theorie?
+
+| | |
+|---|---|
+| **Vortrag / Video** | [Was ist politische Theorie? Vorlesung 1 Moderne politische Theorie](https://www.youtube.com/watch?v=-8KOFDYDWjE) (FU Berlin, 27.04.2022, 73 Min.) |
+| **Notiz** | [[Geistesblitz/Bernd Ladwig — Was ist politische Theorie]] |
+| **DenkerVita** | [[DenkerVita/Bernd Ladwig]] |
+| **Von Ladwig** | [Regelverletzungen im demokratischen Rechtsstaat, 2006](https://publishup.uni-potsdam.de/frontdoor/index/index/docId/2016) · [Rawls und die Tiere, Theorieblog 2021](https://www.theorieblog.de/index.php/2021/10/rawls-und-die-tiere/) |
+| **Transkript** | `Gedankenwelten/Transkripte/Ladwig_Politische_Theorie_Vorlesung1_Transkript.txt` |

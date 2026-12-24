@@ -98,6 +98,7 @@ Rawls wird oft als Theoretiker der Sozialdemokratie oder des linken Liberalismus
 - [[DenkerVita/Erich Fromm]] — Fromm fragt, ob die Fixierung auf Güter das Problem ist; Rawls fragt, wie man sie gerecht verteilt
 - [[DenkerVita/Martyna Linartas]] — Liefert die empirischen Daten zu Rawls' Differenzprinzip: die Erbengesellschaft verletzt es fundamental
 - [[DenkerVita/Heiner Flassbeck]] — Makroökonomische Belege für die Verletzung des Differenzprinzips: stagnierende Löhne bei explodierenden Kapitalerträgen
+- [[DenkerVita/Bernd Ladwig|Bernd Ladwig]] — Rawls ließ die Tiere aus seiner Theorie der Gerechtigkeit heraus. Ladwig benutzt dieselben Werkzeuge und kommt zum entgegengesetzten Schluss.
 
 ---
 

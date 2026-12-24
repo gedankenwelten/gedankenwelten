@@ -138,6 +138,7 @@ Beide erzählten zum Jahrhundertjahr den Ersten Weltkrieg in einem großen Buch 
 - [[DenkerVita/Nicole Deitelhoff|Nicole Deitelhoff]] — Im April 2022 nannte sie ihn als einen, bei dem eine vor allem auf Abschreckung zielende Politik anklinge, und hielt dagegen, dass Frieden auch Verflechtung und gemeinsame Institutionen brauche.
 - [[DenkerVita/Juergen Angelow|Jürgen Angelow]] — Hans Jessen legte ihm Münklers These vor, eine multipolare Welt sei krisenhafter; Angelow widersprach, ein Hegemon, der Ruhe schaffen könne, sei nirgends in Sicht.
 - [[DenkerVita/Freddy Leppin|Freddy Leppin]] — Der YouTuber findet unter allen Sorgen seiner Zuschauer dasselbe Gefühl und antwortet Sorge für Sorge mit Zahlen. Nach Münklers Unterscheidung zwischen Furcht und Angst dürfte das schwer gelingen.
+- [[DenkerVita/Bernd Ladwig|Bernd Ladwig]] — Sein Doktorand: 1999 bei Münkler und Axel Honneth mit einer Arbeit über Gerechtigkeit und Verantwortung promoviert, vorher Mitarbeiter an den Bänden über das Fremde.
 
 ---
 

@@ -320,6 +320,10 @@ Den Aufhalter, bei dem Hacke nicht stehen bleiben will, nimmt diese Note auseina
 
 Schmitt sah in Mussolini den Mann, der einem Volk einen Mythos gibt. Goeschel hat untersucht, wie solche Einheit hergestellt wurde, mit Planungsakten und Inszenierung. Den späteren Schmitt mit seinen Großräumen erkennt er in der Idee wieder, die Welt unter drei Mächten aufzuteilen.
 
+### → [[Geistesblitz/Bernd Ladwig — Was ist politische Theorie#Mit dem Gegner ein Bier|Bernd Ladwig — Was ist politische Theorie?]]
+
+Ladwig fällt eine Folge von Schmitts Formel auf: Streit zwischen demokratischen Parteien wäre dann weniger politisch als eine Feindschaft. Schmitt hat das 1932 selbst so gesehen; innerhalb des Staates gebe es nur „sekundäre“ Begriffe von politisch.
+
 ---
 
 ## Weiterdenken

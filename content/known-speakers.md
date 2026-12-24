@@ -2231,3 +2231,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Benjamin Schramm
 **Status:** ✓ Vollanalyse → [[DenkerVita/Benjamin Schramm]]
+
+## Bernd Ladwig
+**Status:** ✓ Vollanalyse → [[DenkerVita/Bernd Ladwig]]

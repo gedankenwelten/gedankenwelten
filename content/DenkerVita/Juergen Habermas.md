@@ -111,6 +111,7 @@ Im *Historikerstreit* (1986) verteidigt er die kritische Auseinandersetzung mit 
 - [[DenkerVita/Carsten Brosda]] — Brosdas Dissertation steht auf der Diskurstheorie, und in Lüneburg begründet er die Demokratie mit Habermas' kontrafaktischer Unterstellung: Wir unterstellen Verständigung, obwohl sie nicht gesichert ist, weil die Alternative Faustkampf oder Schweigen hieße. Habermas liefert die Theorie, Brosda versucht sie in Medienstaatsverträge und Stadtteilzentren zu übersetzen.
 
 - [[DenkerVita/John Dewey|John Dewey]] — der amerikanische Pragmatist, für den Demokratie vor allem eine Form gemeinsam geteilter und mitgeteilter Erfahrung war; die Nähe zur Verständigung als Grund der Demokratie ist unsere Einordnung (→ [[Scott Stroud — Ambedkar, Dewey und die soziale Demokratie]])
+- [[DenkerVita/Bernd Ladwig|Bernd Ladwig]] — Stützt auf ihn den Gedanken, dass man Gesetze aus Einsicht befolgen können muss, auch wenn man es aus anderen Gründen tut. Seinen Nachruf überschrieb er 2026 mit „Kein Freund von Harmlosigkeiten“.
 
 ---
 

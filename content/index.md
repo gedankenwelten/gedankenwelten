@@ -84,15 +84,15 @@ Die Gedankenwelten (luc)
 >
 > Fünfzehntausend Bücher müssen umziehen, und niemand will sie haben. Gert Scobel fragt, was wir wegwerfen, wenn wir eine Bibliothek auflösen, und warum wir das Gedruckte bald vermissen könnten.
 
+> **24.12.** — [[Geistesblitz/Bernd Ladwig — Was ist politische Theorie|Bernd Ladwig — Was ist politische Theorie?]]
+>
+> Was unterscheidet ein Gesetz von einem Bankräuber? Beide können zwingen, aber nur eines muss sich rechtfertigen. Bernd Ladwig erklärt, wozu es politische Theorie gibt.
+
 > **23.12.** — [[Geistesblitz/Albert Moukheiber — Mein Hirn und ich|Albert Moukheiber — Mein Hirn und ich (1/2)]]
 >
 > Ein Baby staunt über keinen Zaubertrick. Staunen kann nur, wer schon etwas erwartet. Albert Moukheiber über ein Gehirn, das ergänzt, vorhersagt und abkürzt.
 
-> **23.12.** — [[Geistesblitz/Judith Mangelsdorf — Flourishing und Mattering|Judith Mangelsdorf — Flourishing und Mattering]]
->
-> Merkt es jemand, wenn du fehlst? Judith Mangelsdorf über das Gefühl, dass die Welt ohne einen eine andere wäre, und darüber, ob es gerecht verteilt ist.
-
-> → *12 weitere in* [[Geistesblitz]]
+> → *13 weitere in* [[Geistesblitz]]
 
 ### Kultur
 

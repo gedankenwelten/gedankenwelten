@@ -230,6 +230,10 @@ Kumkar kommt aus der Soziologie zu einem ähnlichen Schluss: Die zwei Pole seien
 
 Der Schmitt, mit und gegen den Mouffe denkt, im Zusammenhang gelesen. Hacke trennt sie von ihm: Ihr gehe es darum, Ausgegrenzte hereinzuholen, seine Demokratie brauche ein Volk aus einem Guss.
 
+### → [[Geistesblitz/Bernd Ladwig — Was ist politische Theorie#Mit dem Gegner ein Bier|Bernd Ladwig — Was ist politische Theorie?]]
+
+Ladwig gebraucht „Politik“ und „das Politische“ als ein Wort und hält Schmitts Zuspitzung auf die Feindschaft für verfehlt. Sein Beispiel, Parteien, die nach dem Streit miteinander ein Bier trinken können, liegt trotzdem nahe bei Mouffes Gegner, dessen Recht auf seine Meinung man anerkennt.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

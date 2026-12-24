@@ -90,6 +90,7 @@ Hier beginnt der Streit, und er ist ernst zu nehmen. Der offene Brief Berliner L
 - [[DenkerVita/Theodor W. Adorno]] — Celikates zitiert Adornos *Aufarbeitung der Vergangenheit* und stellt sich zugleich gegen die spätere Abwendung der Frankfurter Schule von der Praxis. Adorno ließ 1969 das besetzte Institut räumen; Celikates hat Uni-Besetzungen in Frankfurt begleitet.
 - [[DenkerVita/Susan Neiman|Susan Neiman]] — teilt seinen Befund vom staatlichen Anti-Antisemitismus und begründet ihn als Jüdin und israelische Staatsbürgerin
 - [[DenkerVita/Kimberley Brownlee|Kimberley Brownlee]] — Sie verteidigt den zivilen Ungehorsam vom Gewissen her und setzte 2012 auf Überzeugen. Celikates versteht ihn als Praxis von Bewegungen und lässt mehr Konfrontation zu.
+- [[DenkerVita/Bernd Ladwig|Bernd Ladwig]] — Kollege an der Freien Universität. Beide haben über zivilen Ungehorsam geschrieben, und beide finden Rawls' Modell zu eng; Ladwig kommt 2021 über die Tierrechte dorthin.
 
 ## Gedankenwelten-Notes
 

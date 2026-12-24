@@ -101,3 +101,4 @@ Das macht die Weimarer Schriften nicht wertlos. Dass eine Verfassung sich schüt
 - [[Zeitgeist/Der Entscheidende Punkt — Siegmund wird Ministerpraesident|Der Entscheidende Punkt — Siegmund wird Ministerpräsident]] — „Reinster Carl Schmitt“: der Satz des AfD-Fraktionschefs über Parlamentarismus und Demokratie
 - [[Zeitgeist/Carlotta Voss und Moritz Rudolph — Die Geister hinter MAGA|Carlotta Voß und Moritz Rudolph — Die Geister hinter MAGA]] — Der Katechon und seine heutigen Benutzer
 - [[Zeitgeist/Christian Goeschel — Mussolini und Hitler#Die Welt in Sphären|Christian Goeschel — Mussolini und Hitler]] — Großräume und „raumfremde Mächte“
+- [[Geistesblitz/Bernd Ladwig — Was ist politische Theorie#Mit dem Gegner ein Bier|Bernd Ladwig — Was ist politische Theorie?]] — Die „seltsame Folge“ des Freund-Feind-Kriteriums: Ist der Streit unter Parteien dann überhaupt noch politisch?

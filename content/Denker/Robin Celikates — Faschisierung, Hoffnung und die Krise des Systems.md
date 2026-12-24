@@ -462,6 +462,10 @@ Dieselbe Erinnerung, andersherum gelesen. Die Historikerin Hedwig Richter sagt, 
 
 Celikates fragt, wer sich Hoffnungslosigkeit leisten kann, Emcke fragt, woher sie kommt, und hält sie für gemacht. Beide misstrauen einer Hoffnung, die nur beruhigt.
 
+### → [[Geistesblitz/Bernd Ladwig — Was ist politische Theorie#Warum halten wir uns an Gesetze?|Bernd Ladwig — Was ist politische Theorie?]]
+
+Ladwig, an derselben Universität, bindet zivilen Ungehorsam an die Unversehrtheit der Gegner und lädt dem Ungehorsamen die Beweislast auf. Celikates fragt vorher, was überhaupt als Gewalt gilt.
+
 ---
 
 ## Weiterdenken

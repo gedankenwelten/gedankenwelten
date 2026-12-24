@@ -417,6 +417,10 @@ Für Pieper dient alles Tun einem Schauen, das selbst kein Mittel mehr ist. Aren
 
 „Es bin nicht ich, das ist das Gesetz“: So fasst Rosa zusammen, was man von Menschen hört, die nur noch ausführen, weit entfernt von Arendts Gegenstand. Er fragt nicht nach der Schuld, die dabei verschwindet. Ihn beschäftigt, dass der Satz wohl auch den auszehrt, der ihn sagt.
 
+### → [[Geistesblitz/Bernd Ladwig — Was ist politische Theorie#Der Bankräuber und das Gesetz|Bernd Ladwig — Was ist politische Theorie?]]
+
+Ladwig sagt, der Staat schulde mir einen Grund, sonst unterscheide ihn nichts vom Bankräuber. Arendt dreht es um: Wer gehorcht, hat zugestimmt und kann sich auf den Gehorsam nicht berufen.
+
 ---
 
 ## Weiterdenken

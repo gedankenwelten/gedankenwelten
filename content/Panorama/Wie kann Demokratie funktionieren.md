@@ -101,6 +101,8 @@ Die zweite Grenze des Demos ist das Alter. Bei der Europawahl 2024 waren 3,0 Mil
 
 Muss ein Volk einander ähnlich sein, um sich selbst zu regieren? Der Staatsrechtler Carl Schmitt, später Verteidiger der Nürnberger Gesetze, behauptete es 1926 und nahm die Vertreibung der Griechen aus der Türkei als Beispiel. Der Sozialdemokrat Hermann Heller hielt 1928 dagegen, nötig sei ein gewisser Grad *sozialer* Homogenität, der Glaube, sich mit dem Gegner noch einigen zu können, und den zerstöre die Kluft zwischen den Klassen ([Le Bouëdec 2022](https://hal.science/hal-03092763v1)). Im Ländervergleich fand sich für den Satz, Demokratie gelinge eher in ethnisch einheitlichen Staaten, kaum ein Beleg ([Fish & Brooks 2004](https://doi.org/10.1353/jod.2004.0009), nur Zusammenfassung gelesen). Das Vertrauen dagegen ist in vielfältigen Umgebungen im Schnitt niedriger, vor allem unter Nachbarn ([Dinesen u. a. 2020](https://doi.org/10.1146/annurev-polisci-052918-020708), Meta-Analyse über 87 Studien, nur Zusammenfassung gelesen).
 
+Eine dritte Grenze fällt kaum auf: Es geht um Menschen. Über Tiere wird mitentschieden, ohne dass sie vorkommen. Sue Donaldson und Will Kymlicka schlugen 2011 vor, Haustiere als Mitbürger zu behandeln ([Verlagstext](https://willkymlicka.ca/publications/books/zoopolis)). Bernd Ladwig widerspricht: Bürgerschaft könnten sie nicht verstehen, ein Interesse dazuzugehören hätten sie trotzdem ([Ladwig 2015](https://doi.org/10.12759/hsr.40.2015.4.32-46), Aufsatz, nur Zusammenfassung gelesen), und vertreten müssten sie Menschen ([Ladwig 2021](https://www.theorieblog.de/index.php/2021/10/rawls-und-die-tiere/), Theorieblog). Als Basel-Stadt im Februar 2022 über ein Grundrecht für Affen auf Leben und Unversehrtheit abstimmte, sagten rund 75 Prozent Nein ([Wikipedia](https://de.wikipedia.org/wiki/Kantonale_Volksinitiative_%C2%ABGrundrechte_f%C3%BCr_Primaten%C2%BB)).
+
 **Die Stimmen**
 
 - **[[Elif Eralp — Berlin-Wahl 2026 bei Jung und Naiv#Wer darf wählen?|Elif Eralp]]:** Wer fünf Jahre in Berlin lebt, soll Abgeordnetenhaus und Bezirke mitwählen. Rot-Rot-Grün habe dafür nur „zu lange gebraucht“, dabei scheitert es am Grundgesetz.
@@ -116,10 +118,11 @@ Muss ein Volk einander ähnlich sein, um sich selbst zu regieren? Der Staatsrech
 - **[[Zeitgeist/Sandra Navidi — Frauenrechte in Trumps Amerika#Gibt es ein Wahlrecht, das man halten muss?|Sandra Navidi]]:** Niemand muss Frauen das Wahlrecht nehmen, es genügt, es ihnen „so schwer wie möglich“ zu machen, etwa mit einem Nachweis, der an der Namensänderung nach der Heirat hängt.
 - **[[Denker/Jens Hacke — Carl Schmitt revisited#Publikumsfragen|Jens Hacke]]:** Homogenität ist kein verbotenes Wort, auch die „Mitte“ ist eine solche Formel. Bedrohlich wird sie, wenn wie bei Carl Schmitt von oben festgelegt wird, wer gleich genug ist.
 
-<details><summary>Weitere Stimmen (2)</summary>
+<details><summary>Weitere Stimmen (3)</summary>
 
 - **[[Zeitgeist/Ardalan Ibrahim — Die Partei fuer Losdemokratie#Wir leben in der Aristokratie|Ardalan Ibrahim]]:** Die große Entdeckung des 19. Jahrhunderts sei gewesen, dass man wählen lassen kann, ohne die Macht der Vermögenden zu gefährden.
 - **[[Ernesto Laclau — Macht und Repraesentation#Repräsentation — der Vertreter formt das Vertretene|Ernesto Laclau]]:** Das Volk ist nicht vorgegeben; erst die Vertretung formt, wer dazugehört.
+- **[[Geistesblitz/Bernd Ladwig — Was ist politische Theorie#Gehören die Tiere in den Satz?|Bernd Ladwig]]:** Das Kollektiv, für das politische Entscheidungen verbindlich sein sollen, umfasse Menschen und Tiere. Mitstimmen könnten sie nicht, vertreten müsse man sie. Dass nur eine Minderheit der Bürger so weit gehen will, räumt er ein.
 
 </details>
 
@@ -442,6 +445,7 @@ Eine dritte Achse ist die Sperrklausel. Unter ihr zählt eine Stimme nichts. In 
 | 06.11.2026 | [[Zeitgeist/taz Bundestalk — Wie viel Macht bleibt Trump nach den Midterms#Nachbesprechung|taz Bundestalk — Wie viel Macht bleibt Trump nach den Midterms?]] | Wie schützen Institutionen vor Willkür: die Verwaltung als Leitplanke; Schedule Policy/Career (~50.000 Stellen), 317.000 Abgänge 2025, Supreme Court 6:3 (FTC) und 5:4 (Fed); Pendleton und Leistung (Aneja & Xu 2024, Lewis 2007), Gegenbefund (Spenkuch et al. 2023); Kongress: Untersuchungen wirken (Kriner & Schickler 2014), Anordnungen bei geteilter Regierung (Kaufman & Rogowski 2023) |
 | 06.11.2026 | [[Zeitgeist/ARD Mitreden — Woher kommt die Wut der Gen Z#Nachbesprechung\|ARD Mitreden — Woher kommt die Wut der Gen Z?]] | Wer gehört zum Demos: das Alter als zweite Grenze (Wahlberechtigte nach Alter, Wahlalter 16 in Österreich und Schottland) · Bürgerräte: der Bürgerrat Bildung und Lernen als deutscher Fall des folgenlosen Rats |
 | 11.11.2026 | [[Zeitgeist/Sandra Navidi — Frauenrechte in Trumps Amerika#Nachbesprechung\|Sandra Navidi — Frauenrechte in Trumps Amerika]] | Wer gehört zum Demos? Hürden vor der Urne: Ausweis kaum wirksam (Cantoni & Pons 2021, Grimmer u. a. 2018), Registrierung schon (Kansas, Fish v. Schwab; New Hampshire 2025/26), Shelby County (Morris & Miller 2025), Registrierung um 1900 (Perez 2021) · Stimme Navidi |
+| 24.12.2026 | [[Geistesblitz/Bernd Ladwig — Was ist politische Theorie#Gehören die Tiere in den Satz?\|Bernd Ladwig — Was ist politische Theorie?]] | *Wer gehört zum Demos?*, die Grenze zum Tier: Donaldson & Kymlicka 2011, Ladwig 2015, Abstimmung Basel-Stadt 2022 |
 
 ---
 | 06.11.2026 | [[Ronen Steinke — Meinungsfreiheit Voelkermord und Verfassungsschutz#Nachbesprechung|Ronen Steinke — Meinungsfreiheit, Völkermord & Verfassungsschutz]] | Was ein Parteiverbot bewirkt: Teilverbot nach §46 BVerfGG, NPD 2003/2017, Vlaams Blok, Refah, Batasuna (Arenas 2021), Wilders-Anklage (van Spanje & de Vreese 2015) |
