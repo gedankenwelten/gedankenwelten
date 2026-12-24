@@ -68,7 +68,7 @@ Die Gedankenwelten (luc)
 >
 > Der Fluss ist ein Großvater, die Stadt eine Ruine des Waldes, und immer trägt jemand die Steine. Ailton Krenak fragt in Paris, ob wir Bürger des Waldes werden können.
 
-> → *14 weitere in* [[Denker]]
+> → *15 weitere in* [[Denker]]
 
 ### Geistesblitz
 

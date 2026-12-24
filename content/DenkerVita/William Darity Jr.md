@@ -90,6 +90,7 @@ Darity ist heterodoxer Ökonom mit klar linkem Politikprofil — Arbeitsplatzgar
 - [[DenkerVita/Sven Beckert|Sven Beckert]] — Beckert liefert die Vorgeschichte: Plantage, Hafen, Kredit und Spinnerei als ein Kreislauf, mit New York als Baumwollstadt, wo Darity die Komplizenschaft des Nordens benennt. Die Reibung liegt im Freiheitsbegriff. Beckert verteidigt den Arbeitsvertrag als Errungenschaft gegenüber dem Zwang, Darity rechnet vor, was er denen einbrachte, die ohne Startkapital in ihn eintraten.
 - [[DenkerVita/Akala|Akala]] — Akala zeigt, dass Rassenwissenschaft produziert wurde, weil eine Ökonomie sie brauchte. Darity sieht 2016 dieselbe Bewegung zurückkehren, durch die Hintertür der Genomik, über rassenspezifische Krankheiten und Medikamente. Bei beiden entlastet die Biologisierung, statt zu erklären — die Opferbeschuldigung eine Ebene tiefer: nicht mehr „ihr strengt euch nicht an“, sondern „ihr seid so“.
 - [[DenkerVita/Henrietta Lacks|Henrietta Lacks]] — keine Versicherung, kein Vermögen, und ein Vergleich erst nach Jahrzehnten, privat und vertraulich
+- [[DenkerVita/Sadie Alexander|Sadie Alexander]] — Auf ihre Rede von 1945 berufen sich Darity und Darrick Hamilton, wenn sie für eine staatliche Jobgarantie werben ([Darity & Hamilton 2018](https://doi.org/10.1007/978-3-319-66376-0_9)). Alexander hoffte auf den gemeinsamen Vorteil weißer und Schwarzer Arbeiter, Darity erklärt, warum eine Gruppe ihren Vorsprung verteidigt.
 
 ## Gedankenwelten-Notes
 

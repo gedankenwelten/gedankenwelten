@@ -5,8 +5,8 @@
  "pfade": [
   {
    "pfad": "/DenkerVita/Hans-Maggi",
-   "leser": 228,
-   "aufrufe": 258
+   "leser": 229,
+   "aufrufe": 259
   },
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
@@ -109,9 +109,14 @@
    "aufrufe": 11
   },
   {
-   "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
-   "leser": 11,
+   "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
+   "leser": 10,
    "aufrufe": 11
+  },
+  {
+   "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
+   "leser": 10,
+   "aufrufe": 10
   },
   {
    "pfad": "/DenkerVita/Giulia-Enders",
@@ -129,11 +134,6 @@
    "aufrufe": 11
   },
   {
-   "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
-   "leser": 9,
-   "aufrufe": 10
-  },
-  {
    "pfad": "/DenkerVita/Marina-Kormbaki",
    "leser": 9,
    "aufrufe": 10
@@ -147,11 +147,6 @@
    "pfad": "/DenkerVita/Sascha-Chaimowicz",
    "leser": 8,
    "aufrufe": 9
-  },
-  {
-   "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
-   "leser": 7,
-   "aufrufe": 7
   },
   {
    "pfad": "/DenkerVita/Marcant",
@@ -187,6 +182,16 @@
    "pfad": "/Zeitgeist/Ardalan-Ibrahim-Die-Partei-fuer-Losdemokratie",
    "leser": 6,
    "aufrufe": 7
+  },
+  {
+   "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
+   "leser": 6,
+   "aufrufe": 6
+  },
+  {
+   "pfad": "/DenkerVita/Andreas-Schmitz",
+   "leser": 6,
+   "aufrufe": 6
   },
   {
    "pfad": "/DenkerVita/Freddy-Leppin",
@@ -235,11 +240,6 @@
   },
   {
    "pfad": "/Denker/Paul-Klee-Schoepferische-Konfession",
-   "leser": 5,
-   "aufrufe": 5
-  },
-  {
-   "pfad": "/DenkerVita/Andreas-Schmitz",
    "leser": 5,
    "aufrufe": 5
   },
@@ -310,18 +310,18 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 138,
-     "aufrufe": 158
+     "leser": 139,
+     "aufrufe": 159
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 44,
-     "aufrufe": 62
+     "leser": 43,
+     "aufrufe": 61
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 35,
-     "aufrufe": 37
+     "leser": 34,
+     "aufrufe": 36
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -370,8 +370,8 @@
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-     "leser": 6,
-     "aufrufe": 7
+     "leser": 5,
+     "aufrufe": 6
     },
     {
      "pfad": "/DenkerVita/Valentina-Chiofalo",
@@ -435,6 +435,11 @@
     },
     {
      "pfad": "/Denker/Rainer-Mühlhoff-Künstliche-Intelligenz-und-der-neue-Faschismus",
+     "leser": 2,
+     "aufrufe": 3
+    },
+    {
+     "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
      "leser": 2,
      "aufrufe": 3
     },
@@ -594,11 +599,6 @@
      "aufrufe": 2
     },
     {
-     "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
-     "leser": 1,
-     "aufrufe": 2
-    },
-    {
      "pfad": "/DenkerVita/Bernhard-Poerksen",
      "leser": 1,
      "aufrufe": 2
@@ -615,8 +615,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 228,
-     "aufrufe": 258
+     "leser": 229,
+     "aufrufe": 259
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -719,9 +719,14 @@
      "aufrufe": 11
     },
     {
-     "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
-     "leser": 11,
+     "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
+     "leser": 10,
      "aufrufe": 11
+    },
+    {
+     "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
+     "leser": 10,
+     "aufrufe": 10
     },
     {
      "pfad": "/DenkerVita/Giulia-Enders",
@@ -739,11 +744,6 @@
      "aufrufe": 11
     },
     {
-     "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
-     "leser": 9,
-     "aufrufe": 10
-    },
-    {
      "pfad": "/DenkerVita/Marina-Kormbaki",
      "leser": 9,
      "aufrufe": 10
@@ -757,11 +757,6 @@
      "pfad": "/DenkerVita/Sascha-Chaimowicz",
      "leser": 8,
      "aufrufe": 9
-    },
-    {
-     "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
-     "leser": 7,
-     "aufrufe": 7
     },
     {
      "pfad": "/DenkerVita/Marcant",
@@ -797,6 +792,16 @@
      "pfad": "/Zeitgeist/Ardalan-Ibrahim-Die-Partei-fuer-Losdemokratie",
      "leser": 6,
      "aufrufe": 7
+    },
+    {
+     "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
+     "leser": 6,
+     "aufrufe": 6
+    },
+    {
+     "pfad": "/DenkerVita/Andreas-Schmitz",
+     "leser": 6,
+     "aufrufe": 6
     },
     {
      "pfad": "/DenkerVita/Freddy-Leppin",
@@ -845,11 +850,6 @@
     },
     {
      "pfad": "/Denker/Paul-Klee-Schoepferische-Konfession",
-     "leser": 5,
-     "aufrufe": 5
-    },
-    {
-     "pfad": "/DenkerVita/Andreas-Schmitz",
      "leser": 5,
      "aufrufe": 5
     },
@@ -925,8 +925,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 343,
-     "aufrufe": 381
+     "leser": 344,
+     "aufrufe": 382
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1099,6 +1099,11 @@
      "aufrufe": 21
     },
     {
+     "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
+     "leser": 18,
+     "aufrufe": 19
+    },
+    {
      "pfad": "/DenkerVita/Torsten-Heinrich",
      "leser": 17,
      "aufrufe": 21
@@ -1112,11 +1117,6 @@
      "pfad": "/Denker/Erich-Fromm-Psychoanalyse-des-Faschismus",
      "leser": 17,
      "aufrufe": 19
-    },
-    {
-     "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
-     "leser": 17,
-     "aufrufe": 18
     },
     {
      "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
@@ -1230,8 +1230,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 343,
-     "aufrufe": 381
+     "leser": 344,
+     "aufrufe": 382
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1404,6 +1404,11 @@
      "aufrufe": 21
     },
     {
+     "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
+     "leser": 18,
+     "aufrufe": 19
+    },
+    {
      "pfad": "/DenkerVita/Torsten-Heinrich",
      "leser": 17,
      "aufrufe": 21
@@ -1417,11 +1422,6 @@
      "pfad": "/Denker/Erich-Fromm-Psychoanalyse-des-Faschismus",
      "leser": 17,
      "aufrufe": 19
-    },
-    {
-     "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
-     "leser": 17,
-     "aufrufe": 18
     },
     {
      "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
@@ -1634,7 +1634,7 @@
      "aufrufe": 6
     },
     {
-     "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
+     "pfad": "/DenkerVita/Andreas-Schmitz",
      "leser": 6,
      "aufrufe": 6
     },
@@ -1664,6 +1664,11 @@
      "aufrufe": 5
     },
     {
+     "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
+     "leser": 5,
+     "aufrufe": 5
+    },
+    {
      "pfad": "/Denker/Paul-Klee-Schoepferische-Konfession",
      "leser": 5,
      "aufrufe": 5
@@ -1679,7 +1684,7 @@
      "aufrufe": 5
     },
     {
-     "pfad": "/DenkerVita/Andreas-Schmitz",
+     "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
      "leser": 5,
      "aufrufe": 5
     },
@@ -1720,11 +1725,6 @@
     },
     {
      "pfad": "/DenkerVita/Martin-Sorg",
-     "leser": 4,
-     "aufrufe": 4
-    },
-    {
-     "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
      "leser": 4,
      "aufrufe": 4
     },

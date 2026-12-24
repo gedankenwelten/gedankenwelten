@@ -127,6 +127,7 @@ Auch nach ihrem Tod bleibt sie ein Streitpunkt der amerikanischen Bildungspoliti
 - **[[DenkerVita/Tibor Derdak|Tibor Derdák]]** — auch er beruft sich auf Paulo Freire, will dessen Marxismus aber abstreifen wie ein Gewand.
 - **[[DenkerVita/Imola Malek|Imola Málek]]** — verbindet wie hooks die Anklage der Verhältnisse mit Rat für den Einzelnen (so unsere Einordnung).
 - **[[DenkerVita/Chizuko Ueno|Chizuko Ueno]]** — Beiden genügt kein Feminismus, der nur nach oben will. Die japanische Soziologin sagt für ihr Land, das Geschlecht erfülle dort die Funktion von Rasse und Klasse, wo hooks drei ineinandergreifende Stränge sieht (so unsere Gegenüberstellung).
+- **[[DenkerVita/Sadie Alexander|Sadie Alexander]]** — wollte schon 1930 weiße und Schwarze Arbeiter zusammenbringen, über die Gewerkschaft. Unsere Brücke.
 
 ## Gedankenwelten-Notes
 

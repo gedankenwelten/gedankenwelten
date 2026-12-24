@@ -3,6 +3,12 @@ title: Known Speakers — DenkerVita Index
 tags: [meta]
 ---
 
+## Sadie Alexander
+**Status:** ✓ Vollanalyse → [[DenkerVita/Sadie Alexander]]
+
+## Nina Banks
+**Status:** ✓ Vollanalyse → [[DenkerVita/Nina Banks]]
+
 ## Imran Ahmed
 **Status:** ✓ Vollanalyse → [[DenkerVita/Imran Ahmed]]
 

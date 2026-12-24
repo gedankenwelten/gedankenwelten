@@ -477,6 +477,10 @@ Martin Oetting erzählt den Anfang mit dem Holz von Trier und Hardins zwei Auswe
 
 Der Ökonom Johannes Euler erzählt die Einhegung als erste von drei „Verunsichtbarungen“ der Commons, mit derselben Folge wie bei Wood: Wer seine Subsistenzmittel verliert, muss sich auf dem Arbeitsmarkt verdingen. Dagegen stellt er das Commoning, das gemeinsame Tun, aus dem Commons erst entstehen.
 
+### → [[Denker/Nina Banks — Sadie Alexander#Arbeit für alle, die wollen|Nina Banks über Sadie Alexander — Wessen Arbeit zählt?]]
+
+Kalecki schrieb 1943, wem die Angst vor der Entlassung nützt. Die Ökonomin Sadie Alexander sagte 1945, was sie unter den Arbeitern anrichtet: Sie fürchten einander. Beide wollten Vollbeschäftigung.
+
 ---
 
 ## Weiterdenken

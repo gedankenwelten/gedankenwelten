@@ -383,6 +383,10 @@ Was Sigl-Glöckner die Umkehrung nennt, das Geld, das die Ziele diktiert, erinne
 
 Kaczmarczyks *De-Risking* hat bei Silke Stremlau Gesichter: ausländische Infrastrukturinvestoren, die mit 9 bis 12 Prozent Renditeerwartung ins Kanzleramt fahren, während deutsche Pensionskassen mit 4 bis 6 Prozent rechnen. Das höhere Angebot, sagt sie, könne ein Stadtwerk nur über höhere Preise für Wärme und Strom bezahlen.
 
+### → [[Denker/Nina Banks — Sadie Alexander#Was geschieht, wenn ein Ort allen Arbeit gibt?|Nina Banks über Sadie Alexander — Wessen Arbeit zählt?]]
+
+Sigl-Glöckners Einwand gegen die Jobgarantie, daneben eine frühe Befürworterin: Sadie Alexander verlangte 1945 Arbeit für alle, als Schutz der Schwarzen vor der Angst der Weißen. Die Nachbesprechung erzählt, was ein Versuch in Österreich ergeben hat.
+
 ---
 
 ## Weiterdenken

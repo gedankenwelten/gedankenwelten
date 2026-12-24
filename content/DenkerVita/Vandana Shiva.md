@@ -87,6 +87,7 @@ Das Muster ist erkennbar: Ihre *strukturellen* Befunde — dass Konzern-Saatgut 
 
 - [[DenkerVita/Davi Kopenawa|Davi Kopenawa]] — Der Yanomami-Schamane nennt die Weißen erfinderisch, aber ohne Weisheit, Bruce Albert zufolge das „Volk der Waren“, und verteidigt wie Shiva ein Wissen, das an Wald und Vorfahren hängt, gegen eine Ordnung, die das Lebendige verwertet.
 - [[DenkerVita/Giacomo Lepri|Giacomo Lepri]] — Seine römische Genossenschaft Coraggio zeichnete Shiva 2013 nach deren Angabe als „Real Food Hero“ aus, als sie noch um Land stritt.
+- [[DenkerVita/Nina Banks|Nina Banks]] — Shiva kritisiert, was das Bruttoinlandsprodukt nicht zählt; die Ökonomin aus Pennsylvania bezweifelt, dass man alles zählen sollte. Unsere Brücke.
 
 ## Gedankenwelten-Notes
 

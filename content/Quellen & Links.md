@@ -6,6 +6,16 @@ tags:
   - links
 ---
 
+## Nina Banks über Sadie Alexander — Wessen Arbeit zählt? (INET, 2018)
+
+| | |
+|---|---|
+| **Video** | [America's First Black Economist](https://www.youtube.com/watch?v=ne2IYTjF7ko) (Institute for New Economic Thinking, 07.02.2018, 7 Min., Englisch) |
+| **Aufsätze** | [Banks 2022](https://doi.org/10.1257/jep.36.4.205) · [Banks 2008](https://doi.org/10.1080/00346760701335707) · [Rutherford 2026](https://doi.org/10.1017/S1053837225101016) · [Mossell 1921, Dissertation](https://archive.org/details/standardofliving00mossrich) |
+| **Forschung** | [Frymer & Grumbach 2021](https://doi.org/10.1111/ajps.12537) · [Couch & Fairlie 2010](https://doi.org/10.1353/dem.0.0086) · [Derenoncourt & Montialoux 2021](https://doi.org/10.1093/qje/qjaa031) · [Kasy & Lehner 2023](https://doi.org/10.31235/osf.io/cd25u) |
+| **Notiz** | [[Denker/Nina Banks — Sadie Alexander]] · [[DenkerVita/Sadie Alexander]] · [[DenkerVita/Nina Banks]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Banks_Sadie_Alexander_Transkript.txt` |
+
 ## Philipp Hübl — Moral und Empörung (Hotel Matze, 2025)
 
 | | |

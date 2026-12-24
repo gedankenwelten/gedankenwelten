@@ -99,6 +99,7 @@ Bis April 2023 wurden laut dem Marktforscher Beijing OpenBook über eine Million
 - [[DenkerVita/Xiang Biao|Xiang Biao]] — Beide haben in China ein großes Publikum: Auf der Plattform Douban galt sein Gesprächsbuch als einflussreichstes des Jahres 2020, ihr Briefwechsel mit Suzumi Suzuki stand 2022 auf Platz eins der Bücher des Jahres. Der Anthropologe will aus privaten Nöten öffentliche Themen machen. Mit der Hausarbeit hat Ueno das 1990 getan, gegen Ökonomen und auch gegen Hausfrauen, die darin einen Akt der Liebe sahen (unsere Verbindung).
 - [[DenkerVita/Yasuo Deguchi|Yasuo Deguchi]] — Der Philosoph aus Kyoto findet im Nichtkönnen den Grund, warum jeder unersetzlich ist, Ueno verlangt Achtung für Schwache, ohne sie zu begründen. Der Einwand seines Kollegen Takahiro Nakajima, ein geschlechtsloses Wir lasse die alten Verhältnisse leicht, wie sie sind, könnte auch von ihr kommen (so unsere Lesart).
 - [[DenkerVita/Daniel Markovits|Daniel Markovits]] — Beide sagten 2019 der Elite, zu der sie gehören, dass ihr Erfolg kein reines Verdienst ist, sie in Tokio, er als Jurist in Yale. Markovits beschreibt einen goldenen Käfig, der auch die Gewinner einschließt. Ueno bat die Erstsemester, ihre Mittel für Benachteiligte einzusetzen und die eigene Schwäche zuzugeben (unsere Gegenüberstellung).
+- [[DenkerVita/Nina Banks|Nina Banks]] — Beide fragen, warum unbezahlte Arbeit so wenig zählt, Ueno bei Pflege und Hausarbeit, Banks bei dem, was Schwarze Frauen für ihr Viertel tun. Unsere Brücke.
 
 ## Gedankenwelten-Notes
 

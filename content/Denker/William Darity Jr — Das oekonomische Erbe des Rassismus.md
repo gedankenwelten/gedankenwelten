@@ -248,6 +248,10 @@ bell hooks will arme Weiße und arme Schwarze in einem gemeinsamen Kampf zusamme
 
 Wie eng hing die Unabhängigkeit an der Sklaverei? Die Gassert-Note erzählt den Streit darüber, samt der Historikerin Leslie Harris, die dem *1619 Project* in diesem Punkt widersprach und es trotzdem verteidigt. Das gehört als Vorbehalt neben Daritys ersten Satz.
 
+### → [[Denker/Nina Banks — Sadie Alexander#Zuletzt geholt, zuerst entlassen|Nina Banks über Sadie Alexander — Wessen Arbeit zählt?]]
+
+Die Ökonomin Sadie Alexander hoffte 1945, die Feindschaft weißer Arbeiter vergehe, sobald genug Arbeit für alle da ist. Daritys Vergleichsgruppe lässt daran zweifeln: Wer seinen Abstand verteidigt, verliert ihn gerade dann. Den Zweifel melden wir an, nicht er. Darity fordert die Jobgarantie selbst und beruft sich dabei auf Alexander ([Darity & Hamilton 2018](https://doi.org/10.1007/978-3-319-66376-0_9)).
+
 ---
 
 ## Weiterdenken

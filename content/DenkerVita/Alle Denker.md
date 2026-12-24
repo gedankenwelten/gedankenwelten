@@ -16,6 +16,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## A
 
+**[[DenkerVita/Sadie Alexander|Sadie Alexander]]** — Ökonomin, Anwältin und Bürgerrechtlerin (1898–1989, Philadelphia); 1921 erster Schwarzer Mensch in den USA mit einem Doktor in Ökonomie; verlangte 1945 Arbeit für alle, um die Demokratie vor der Angst zu schützen
+
 **[[DenkerVita/Imran Ahmed|Imran Ahmed]]** — Gründer des CCDH (bis 2026 Center for Countering Digital Hate), früher Labour-Berater; Hass bleibt im Netz, weil er sich lohnt; von X verklagt, von der US-Regierung für ausweisbar erklärt, wegen seiner Methode umstritten
 
 **[[DenkerVita/Benjamin Andrae|Benjamin Andrae]]** — Philosoph und Physiker (München), Geschäftsführer der Kulturberatung METRUM; argumentiert aus dem gelebten Leben dafür, dass die Vergangenheit noch existiert
@@ -103,6 +105,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Ilham Alijew|Ilham Alijew]]** — Aserbaidschans Präsident seit 2003, Nachfolger seines Vaters; nennt Öl ein Geschenk Gottes und unterschrieb mit Armenien die Washingtoner Friedenserklärung
 
 ## B
+
+**[[DenkerVita/Nina Banks|Nina Banks]]** — feministische Ökonomin (Bucknell University); versteht das Engagement Schwarzer Frauen für ihre Viertel als unbezahlte Arbeit und hat Sadie Alexanders Reden aus dem Archiv geholt
 
 **[[DenkerVita/Henning Beck|Henning Beck]]** — Neurowissenschaftler und Biochemiker, Science-Slam-Meister 2012 und Sachbuchautor („Besser denken“), der das menschliche Denken als mehr als Intelligenz gegen die KI abgrenzt
 

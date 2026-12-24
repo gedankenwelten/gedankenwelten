@@ -382,6 +382,10 @@ Auf Uenos Folie steht ein Ich, das „hilf mir“ sagen kann. Die kanadische Phi
 
 Wer pünktlich geht, ob Mann oder Frau, kann auch Kinder großziehen, sagt Ueno. Die Publizistin Teresa Bücker schaut auf die Stunden danach. Eine Kita decke nur die Zeit der Erwerbsarbeit ab, zu Hause müsse noch gekocht, gewaschen und zum Arzt gegangen werden. Mit der Philosophin Frigga Haug stellt sie einen Tag vor, in dem Erwerbsarbeit und Sorge je vier Stunden haben. Ueno streicht die Überstunden, Bücker fragt weiter, ob der volle Arbeitstag selbst zu lang ist, so lesen wir die beiden.
 
+### → [[Denker/Nina Banks — Sadie Alexander#Sie zog den anderen Schluss|Nina Banks über Sadie Alexander — Wessen Arbeit zählt?]]
+
+Auf Uenos Frage, warum diese Arbeit unter aller anderen steht, hatte die Ökonomin Sadie Alexander 1930 eine nüchterne Antwort: weil sie keinen Preis hat. Ihr Rat war das Gegenteil von Uenos Anliegen: hinaus in die bezahlte Arbeit.
+
 ---
 
 ## Weiterdenken

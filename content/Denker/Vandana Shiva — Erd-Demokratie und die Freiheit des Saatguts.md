@@ -266,4 +266,8 @@ Der Ökonom Johannes Euler nennt Patente auf Wissen mit James Boyle eine zweite 
 
 Die römische Genossenschaft Coraggio, die Shiva 2013 nach deren Angabe als „Real Food Hero“ auszeichnete, als sie noch um Land stritt. Was danach kam, erzählt die Note zum indischen Tag der Bauern.
 
+### → [[Denker/Nina Banks — Sadie Alexander#Wertlos wie Luft und Wasser|Nina Banks über Sadie Alexander — Wessen Arbeit zählt?]]
+
+Bei Shiva zieht das Bruttoinlandsprodukt die Grenze, bei Sadie Alexander schon 1930 der Preis: Was zu Hause getan wird, gilt als „wertlos“ wie Luft und Wasser. Shiva verteidigt, was draußen liegt, Alexander wollte die Frauen auf die andere Seite holen.
+
 ---

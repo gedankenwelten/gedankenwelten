@@ -294,6 +294,10 @@ hooks nannte Thích Nhất Hạnh einen ihrer Lehrer (→ ihre Vita). Sein achts
 
 Die Ökonomin Imola Málek rät jungen Roma, sich vorbildlich zu verhalten, und sagt fast im selben Atemzug, schuld an der Ausgrenzung sei die Gesellschaft. Ein Fall, an dem sich prüfen lässt, wann Respektabilität ein Rat ist und wann eine Forderung, so unsere Einordnung.
 
+### → [[Denker/Nina Banks — Sadie Alexander#Zuletzt geholt, zuerst entlassen|Nina Banks über Sadie Alexander — Wessen Arbeit zählt?]]
+
+Weiße und Schwarze Arme in einem gemeinsamen Kampf, das schlug schon 1930 die Ökonomin Sadie Alexander vor, über Gewerkschaft und Lohn. Dass beide zusammengehören, ist unsere Brücke; hooks nennt sie in den Auszügen hier nicht.
+
 ---
 
 ## Weiterdenken
