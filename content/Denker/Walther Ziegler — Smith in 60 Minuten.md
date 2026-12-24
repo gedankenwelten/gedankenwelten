@@ -245,3 +245,7 @@ Yorans „Warum der Markt das nicht richtet“ (BSH-Konzentration, wertlose Revi
 ### → [[Susan Neiman — Nennen wir es boese|Susan Neiman — Nennen wir es böse]]
 
 Neiman nimmt Smiths Metzger-Satz als Ausgangsfall: Gegen ihn sei nichts zu sagen, wohl aber gegen den Schluss, alles menschliche Handeln sei Eigennutz. Der verkürzte Smith, den sie meint, ist der ohne die *Theorie der ethischen Gefühle*.
+
+### → [[Geistesblitz/Sheila Dow — Was Adam Smith im Studium lernte#Das Fach vor den Fächern|Sheila Dow — Was Adam Smith im Studium lernte]]
+
+Die schottische Ökonomin Sheila Dow erzählt, woher Smiths Denken kam: Seine Lehre vom Wohlstand war das letzte Kapitel einer Vorlesung über Moral. Tauschen braucht für sie Normen und Rücksicht, Eigennutz allein genügt nicht.

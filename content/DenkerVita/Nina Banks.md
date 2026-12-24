@@ -79,6 +79,7 @@ Banks versteht sich als feministische Ökonomin. Sie wirbt für eine staatliche 
 - **[[DenkerVita/Sadie Alexander|Sadie Alexander]]** — die Ökonomin, der sie seit 2003 nachgeht.
 - **[[DenkerVita/Chizuko Ueno|Chizuko Ueno]]** — fragt aus Japan, warum die Sorge um Menschen so wenig zählt. Banks fragt dasselbe für das Viertel. Unsere Brücke.
 - **[[DenkerVita/Vandana Shiva|Vandana Shiva]]** — kritisiert die Grenze, die das Bruttoinlandsprodukt um das Zählbare zieht. Banks bezweifelt, dass man alles auf die andere Seite holen sollte. Unsere Brücke.
+- **[[DenkerVita/Sheila Dow|Sheila Dow]]** — Banks zeigt an Sadie Alexander, wen das Fach nicht hören wollte, Dow fragt, welche Denkweisen es nicht mehr lehrt. Unsere Brücke.
 
 ## Gedankenwelten-Notes
 

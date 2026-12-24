@@ -106,6 +106,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## B
 
+**[[DenkerVita/Sheila Dow|Sheila Dow]]** — schottische Ökonomin (University of Stirling); fragt, wie ihr Fach zu Wissen kommt, und will mehrere Denkschulen nebeneinander gelehrt sehen
+
 **[[DenkerVita/Nina Banks|Nina Banks]]** — feministische Ökonomin (Bucknell University); versteht das Engagement Schwarzer Frauen für ihre Viertel als unbezahlte Arbeit und hat Sadie Alexanders Reden aus dem Archiv geholt
 
 **[[DenkerVita/Henning Beck|Henning Beck]]** — Neurowissenschaftler und Biochemiker, Science-Slam-Meister 2012 und Sachbuchautor („Besser denken“), der das menschliche Denken als mehr als Intelligenz gegen die KI abgrenzt

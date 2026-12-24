@@ -342,6 +342,10 @@ Die mildere Lesart derselben Kritik: Biebricher hält die neoliberalen Denker ni
 
 Miriam Rehm beschreibt die hochgezogene Zugbrücke für Deutschland als Rückzug der Reichen aus dem Gemeinsamen, mit Privatuniversitäten, eigenen Krankenhäusern und Gated Communities, nennt das aber noch keine Oligarchie.
 
+### → [[Geistesblitz/Sheila Dow — Was Adam Smith im Studium lernte#Zwei, die zusammengehören|Sheila Dow — Was Adam Smith im Studium lernte]]
+
+Brown sagt, die Klassiker hätten den Staat nie zum Markt machen wollen. Die Ökonomin Sheila Dow erklärt, warum Smith beide anders dachte: Staat und Markt wuchsen für ihn in derselben Geschichte und stützen einander.
+
 ---
 
 ## Weiterdenken

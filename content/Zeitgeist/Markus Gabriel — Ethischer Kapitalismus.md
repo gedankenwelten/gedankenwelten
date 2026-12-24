@@ -254,6 +254,10 @@ Produktive Spannung: Gabriel begründet Profit als Folge des moralisch Richtigen
 
 Zwei unvereinbare Definitionen desselben Gegenstands. Gabriel zählt die Vertragsfreiheit zu den Bedingungen des Kapitalismus und schreibt ihr die Abschaffung der Sklaverei zu; Beckert definiert ihn über die Kommodifizierung von Arbeitskraft, weshalb die Sklavenplantage bei ihm eine Betriebsform innerhalb der Ordnung ist. Wer Gabriel folgt, kann ethisch reformieren; wer Beckert folgt, muss erklären, warum dieselbe Ordnung 164 Jahre ohne Freiwilligkeit auskam.
 
+### → [[Geistesblitz/Sheila Dow — Was Adam Smith im Studium lernte#Miserable Händler|Sheila Dow — Was Adam Smith im Studium lernte]]
+
+Gabriel liest Smiths unsichtbare Hand als menschliche Freiheit und setzt auf *sympathy*. Die Ökonomin Sheila Dow kommt mit weniger aus: Handel funktioniert, weil beide Seiten überlegen, was die andere annehmbar fände.
+
 ---
 
 ## Weiterdenken

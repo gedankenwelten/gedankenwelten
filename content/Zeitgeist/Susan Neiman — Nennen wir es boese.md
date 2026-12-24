@@ -401,6 +401,10 @@ Vier Monate vor der Buchmesse, am Einstein Forum: Neiman moderiert die Vorstellu
 
 Michael Roth ist SPD-Mitglied seit 1987, Neiman sitzt in der Grundwertekommission der Partei. Beide wenden sich gegen das Denken in Gruppen, und beide ziehen daraus entgegengesetzte Schlüsse: Neiman wählte 2026 in Berlin die Linke wegen deren Haltung zu Gaza, Roth sieht in derselben Linken ein Milieu, das den Islamismus verharmlost, und ärgert sich über einen leichtfertigen Genozid-Begriff.
 
+### → [[Geistesblitz/Sheila Dow — Was Adam Smith im Studium lernte#Miserable Händler|Sheila Dow — Was Adam Smith im Studium lernte]]
+
+Neiman verteidigt Smiths Metzger-Satz gegen den Schluss, alles Handeln sei Eigennutz. Die Ökonomin Sheila Dow setzt beim Metzger selbst an: Schon wer kauft, versetzt sich in den anderen und fragt, was der annehmbar fände.
+
 ---
 
 ## Weiterdenken

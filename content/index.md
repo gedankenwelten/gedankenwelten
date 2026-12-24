@@ -76,6 +76,10 @@ Die Gedankenwelten (luc)
 >
 > Ein KI-Agent rügt seinen Chef für den Ton. Zwei Unternehmer, die solche Agenten bauen, zeigen, wie wenig dahintersteckt, und fragen, was wir aus der Hand geben, wenn wir sie wie Kollegen behandeln.
 
+> **24.12.** — [[Geistesblitz/Sheila Dow — Was Adam Smith im Studium lernte|Sheila Dow — Was Adam Smith im Studium lernte]]
+>
+> Smith lernte erst Moralphilosophie, dann über Märkte nachzudenken. Die Ökonomin Sheila Dow fragt, was verloren geht, wenn Studierende nur noch die neueste Theorie bekommen.
+
 > **24.12.** — [[Geistesblitz/Gert Scobel — Wohin mit den Buechern|Gert Scobel — Wohin mit den Büchern?]]
 >
 > Fünfzehntausend Bücher müssen umziehen, und niemand will sie haben. Gert Scobel fragt, was wir wegwerfen, wenn wir eine Bibliothek auflösen, und warum wir das Gedruckte bald vermissen könnten.
@@ -88,11 +92,7 @@ Die Gedankenwelten (luc)
 >
 > Merkt es jemand, wenn du fehlst? Judith Mangelsdorf über das Gefühl, dass die Welt ohne einen eine andere wäre, und darüber, ob es gerecht verteilt ist.
 
-> **23.12.** — [[Geistesblitz/Albert Moukheiber — Mein Hirn und die anderen|Albert Moukheiber — Mein Hirn und die anderen (2/2)]]
->
-> Bleibt einer stehen und starrt, starren bald andere mit. Albert Moukheiber zeigt, wie die anderen unser Denken lenken, und warum wir es ohne sie trotzdem nicht können.
-
-> → *11 weitere in* [[Geistesblitz]]
+> → *12 weitere in* [[Geistesblitz]]
 
 ### Kultur
 

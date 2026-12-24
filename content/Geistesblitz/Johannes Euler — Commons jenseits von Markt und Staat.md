@@ -387,6 +387,10 @@ Ein bayerisches Gegenstück zu Eulers Komitees. In Huttenwang im Ostallgäu verw
 
 In Frankreich kauft die Bürgerbewegung Terre de Liens Höfe und verpachtet sie. Die Nachbesprechung stellt das neben zwei andere Wege, an Ackerland zu kommen. Ob daraus ein Commons wird, ist mit Euler eine offene Frage.
 
+### → [[Geistesblitz/Sheila Dow — Was Adam Smith im Studium lernte#Lehren als Streitgespräch|Sheila Dow — Was Adam Smith im Studium lernte]]
+
+Euler sprach in einer Ringvorlesung, die Studierende von Rethinking Economics organisiert hatten. Die Ökonomin Sheila Dow setzt auf genau solche Gruppen; die Nachbesprechung ihrer Note fragt, was aus den Lehrplänen geworden ist.
+
 ---
 
 ## Weiterdenken

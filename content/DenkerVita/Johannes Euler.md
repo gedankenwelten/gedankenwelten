@@ -80,6 +80,7 @@ Die andere Seite, so unsere Lesart: Wer Commons über gelingende Praxis bestimmt
 - [[DenkerVita/Heather Menzies]] — Beide fassen die Allmende als Tätigkeit. Euler nennt Commons eine „hergestellte soziale Form“, für die kanadische Schriftstellerin Menzies entstand die Allmende ihrer schottischen Vorfahren durch Praktiken Tag für Tag neu. Beide halten mit Ostrom fest, dass sie Regeln und gegenseitige Aufsicht brauchte.
 - [[DenkerVita/Clara Mattei]] — Für beide beginnt die Lohnabhängigkeit mit der Einhegung. Euler: Wer seine Subsistenzmittel verliert, muss sich auf dem Arbeitsmarkt verdingen; die Ökonomin Mattei mit der Historikerin Ellen Meiksins Wood: Mit dem gemeinsamen Land verschwand die Möglichkeit, ohne Geld zu leben. Euler setzt das Commoning dagegen, Mattei das partizipative Budget.
 - [[DenkerVita/Kojin Karatani]] — Euler sieht Commons täglich und weltweit am Werk. Der Philosoph Karatani hält die freie, gegenseitige Assoziation ohne Herrschaft für etwas, das nie dauerhaft bestand und als regulative Idee wirkt. Die Gegenüberstellung ist unsere.
+- [[DenkerVita/Sheila Dow|Sheila Dow]] — die schottische Ökonomin sprach wie er vor der Pluralen Ökonomik; sie will den Hauptstrom des Fachs um andere Schulen ergänzen, er zeigt, was Markt und Staat nicht erfassen.
 
 ## Gedankenwelten-Notes
 

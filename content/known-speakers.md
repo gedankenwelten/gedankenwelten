@@ -3,6 +3,9 @@ title: Known Speakers — DenkerVita Index
 tags: [meta]
 ---
 
+## Sheila Dow
+**Status:** ✓ Vollanalyse → [[DenkerVita/Sheila Dow]]
+
 ## Sadie Alexander
 **Status:** ✓ Vollanalyse → [[DenkerVita/Sadie Alexander]]
 
