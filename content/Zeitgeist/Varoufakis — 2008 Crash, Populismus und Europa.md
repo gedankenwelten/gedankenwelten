@@ -26,7 +26,7 @@ Quelle: [From the 2008 Crash to the Rise of Populism | Yanis Varoufakis](https:/
 > [!info] Wer spricht?
 > **Yanis Varoufakis** (*1961, Athen*) — griechisch-australischer Ökonom, Politiker und Autor. Von Januar bis Juli 2015 griechischer Finanzminister unter Alexis Tsipras (SYRIZA). Er führte die legendären Verhandlungen gegen die Troika, trat nach dem ignorierten OXI-Referendum zurück. Mitgründer von DiEM25 und Autor von *Technofeudalism* (2023).
 >
-> Das Gespräch führen **Rory Stewart** (ehemaliger konservativer Abgeordneter und Außenminister) und **Alistair Campbell** (ehemaliger Spin Doctor unter Tony Blair) im Podcast [„The Rest Is Politics: Leading“](https://www.youtube.com/@LeadingTRIP) — ein Format, das bewusst kontroverse Stimmen aus verschiedenen politischen Lagern einlädt.
+> Das Gespräch führen **Rory Stewart** (ehemaliger konservativer Abgeordneter, 2019 [britischer Entwicklungsminister](https://www.gov.uk/government/people/rory-stewart)) und **Alastair Campbell** (ehemaliger Spin Doctor unter Tony Blair) im Podcast [„The Rest Is Politics: Leading“](https://www.youtube.com/@LeadingTRIP) — ein Format, das bewusst kontroverse Stimmen aus verschiedenen politischen Lagern einlädt.
 >
 > → [[DenkerVita/Yanis Varoufakis|DenkerVita]]
 
