@@ -248,6 +248,10 @@ Der Nahost-Korrespondent Karim El-Gawhary nennt es seinen Leitfaden, Menschen �
 ### → [[Kultur/ARTE Re — Ein Gymnasium fuer Roma#Ein Haus im guten Viertel|ARTE Re — Ein Gymnasium für Roma]]
 Der Sohn der Familie ist froh, ein Schüler wie alle andern zu sein. Eine Schule in Ungarn geht den anderen Weg: Dort lernen Roma-Jugendliche unter sich und sollen als Gymnasiasten gesehen werden, „auch wenn sie natürlich Roma bleiben“.
 
+### → [[Kultur/DW — Mariupol, neue Fassaden, alte Angst#Wer geht und wer zurückkommt|DW — Mariupol: Neue Fassaden, alte Angst]]
+
+Im März 2022 sieht die Familie die Bilder aus Mariupol im Fernsehen. Hier erzählt eine Helferin, was aus der Stadt wurde, und von Geflohenen, die trotzdem zurückgekehrt sind.
+
 ---
 
 ## Weiterdenken

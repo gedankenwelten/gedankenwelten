@@ -342,6 +342,10 @@ Eine Reportage, an der sich El-Gawharys Leitfaden in einem ganz anderen Feld pr�
 ### → [[Kultur/SRF — Eine syrische Familie kommt an#„Willst du die Wahrheit hören?“|SRF — Eine syrische Familie kommt an]]
 Acht Jahre lang lässt Andrea Pfalzgraf eine syrische Familie in der Schweiz selbst erzählen, nah an El-Gawharys Leitfaden, so unsere Lesart. Die Tochter Judi macht dabei auf etwas aufmerksam: Als Flüchtling fühlt sie sich nur, wenn man mit ihr darüber spricht.
 
+### → [[Kultur/DW — Mariupol, neue Fassaden, alte Angst|DW — Mariupol: Neue Fassaden, alte Angst]]
+
+Das erste Dorf nach der Front, in diesem Fall eine Stadt: ein gezeichneter Film darüber, wie Menschen unter der Besatzung wohnen, Bus fahren und Angst haben. Die Verbindung ziehen wir.
+
 ---
 
 ## Weiterdenken

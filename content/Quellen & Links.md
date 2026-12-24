@@ -253,6 +253,16 @@ tags:
 | **Notiz** | [[Kultur/ARTE Re — Ein Dorf laesst seine Alten nicht im Stich]] · [[DenkerVita/Jose Vicente Granado]] |
 | **Transkript** | `Gedankenwelten/Transkripte/ARTERe_Pescueza_Transkript.txt` · Untertitel des Senders: `…_UT_deutsch.txt`, `…_UT_spanisch.txt` |
 
+## Deutsche Welle — Mariupol: Neue Fassaden, alte Angst
+
+| | |
+|---|---|
+| **Film** | [Mariupol: Neue Fassaden, die alte Angst](https://www.youtube.com/watch?v=k_2u1rMmCis) (DW Deutsch, 2026, 11 Min.) · [russische Fassung](https://www.youtube.com/watch?v=b-fEBMbwU-c) |
+| **Notiz** | [[Kultur/DW — Mariupol, neue Fassaden, alte Angst]] |
+| **Transkript** | `Gedankenwelten/Transkripte/DW_Mariupol_Transkript.txt` · russisch: `…_russisch_Transkript.txt` · Untertitel und Stimmen: `…_Sprecher.txt` |
+| **Vereinte Nationen** | [OHCHR, 45. Bericht, 09.12.2026](https://ukraine.ohchr.org/sites/default/files/2026-12/2026-12-09%20OHCHR%2045th%20periodic%20report%20on%20Ukraine%20ENG.pdf) · [OHCHR zu Mariupol, Juni 2022](https://www.ohchr.org/en/statements-and-speeches/2022/06/high-commissioner-updates-human-rights-council-mariupol-ukraine) |
+| **Dokumentation** | [Human Rights Watch, Beneath the Rubble](https://www.hrw.org/feature/russia-ukraine-war-mariupol) · [DW zu den Neubauten](https://www.dw.com/de/mariupol-besatzer-neubauten-wohnungen-russland-v2/a-78309875) |
+
 ## Hessischer Rundfunk — Solidarisch kochen in der Ada-Kantine
 
 | | |

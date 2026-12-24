@@ -415,6 +415,9 @@ Stöbe misst Gaza und die Ukraine am selben Maßstab, und Ärzte ohne Grenzen mu
 
 Ein alter Arzt im Kaukasus geht wie Mawick dorthin, wo er sich gebraucht weiß, und will aufhören, wenn die Kraft nicht mehr reicht. Dort hört man auch, wer zu Hause auf den Helfer wartet.
 
+### → [[Kultur/DW — Mariupol, neue Fassaden, alte Angst|DW — Mariupol: Neue Fassaden, alte Angst]]
+
+Auch Kristina hält es nicht aus, zu Hause zu sitzen. Sie ist Russin und fährt jeden Monat in das besetzte Mariupol, mit Hilfsgütern hin und mit Menschen zurück.
 
 ---
 

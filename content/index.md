@@ -94,6 +94,30 @@ Die Gedankenwelten (luc)
 
 > → *11 weitere in* [[Geistesblitz]]
 
+### Kultur
+
+> **24.12.** — [[Kultur/DW — Mariupol, neue Fassaden, alte Angst|DW — Mariupol: Neue Fassaden, alte Angst]]
+>
+> Von weitem sehen die Häuser gewöhnlich aus, von nahem scheint der Himmel hindurch. Eine Russin fährt Monat für Monat in das besetzte Mariupol und erzählt, wen sie dort im Auto hat.
+
+> **23.12.** — [[Kultur/ARTE Re — Junge Franzosen uebernehmen alte Hoefe|ARTE Re — Junge Franzosen übernehmen alte Höfe]]
+>
+> Ein Bauer hat keine Kinder, die den Hof wollen, zwei junge Leute haben keinen Hof. Im Aveyron finden sie zusammen, und dann kommt die Bank. Wem gehört das Land, von dem alle essen?
+
+> **23.12.** — [[Kultur/ARTE Re — Ein Dorf laesst seine Alten nicht im Stich|ARTE Re — Ein Dorf lässt seine Alten nicht im Stich]]
+>
+> Herminia ist 84 und hat keine Zeit. In Pescueza, einem Dorf mit rund 150 Leuten, sollen die Alten bleiben können, solange es irgend geht. Was es braucht, damit am Tisch niemand fehlt.
+
+> **23.12.** — [[Kultur/ARTE Re — Italiens neue Landwirte|ARTE Re — Italiens neue Landwirte]]
+>
+> Zwei Freunde aus einer Karosseriewerkstatt räumen Brombeeren aus einem Hang bei Genua, ein Anthropologe streitet in Rom um 22 Hektar. Keiner von ihnen hat einen Hof geerbt, und reich wird auch keiner.
+
+> **23.12.** — [[Kultur/hr — Solidarisch kochen in der Ada-Kantine|hr — Solidarisch kochen in der Ada-Kantine]]
+>
+> In Frankfurt kochen Freiwillige aus gerettetem Gemüse für alle, die kommen, und bringen ihnen das Essen an den Tisch. Eine Reporterin hilft sieben Tage mit und lernt, wer hier wen satt macht.
+
+> → *6 weitere in* [[Kultur]]
+
 ### Panorama
 
 > **24.12.** — [[Panorama/Wirkt Protest|Wirkt Protest?]]
@@ -117,30 +141,6 @@ Die Gedankenwelten (luc)
 > Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben.
 
 > → *29 weitere in* [[Panorama]]
-
-### Kultur
-
-> **23.12.** — [[Kultur/ARTE Re — Junge Franzosen uebernehmen alte Hoefe|ARTE Re — Junge Franzosen übernehmen alte Höfe]]
->
-> Ein Bauer hat keine Kinder, die den Hof wollen, zwei junge Leute haben keinen Hof. Im Aveyron finden sie zusammen, und dann kommt die Bank. Wem gehört das Land, von dem alle essen?
-
-> **23.12.** — [[Kultur/ARTE Re — Ein Dorf laesst seine Alten nicht im Stich|ARTE Re — Ein Dorf lässt seine Alten nicht im Stich]]
->
-> Herminia ist 84 und hat keine Zeit. In Pescueza, einem Dorf mit rund 150 Leuten, sollen die Alten bleiben können, solange es irgend geht. Was es braucht, damit am Tisch niemand fehlt.
-
-> **23.12.** — [[Kultur/ARTE Re — Italiens neue Landwirte|ARTE Re — Italiens neue Landwirte]]
->
-> Zwei Freunde aus einer Karosseriewerkstatt räumen Brombeeren aus einem Hang bei Genua, ein Anthropologe streitet in Rom um 22 Hektar. Keiner von ihnen hat einen Hof geerbt, und reich wird auch keiner.
-
-> **23.12.** — [[Kultur/hr — Solidarisch kochen in der Ada-Kantine|hr — Solidarisch kochen in der Ada-Kantine]]
->
-> In Frankfurt kochen Freiwillige aus gerettetem Gemüse für alle, die kommen, und bringen ihnen das Essen an den Tisch. Eine Reporterin hilft sieben Tage mit und lernt, wer hier wen satt macht.
-
-> **23.12.** — [[Kultur/Hans Maggi — Geradeaus, no problem|Hans Maggi — Geradeaus, no problem]]
->
-> Ein Boot will keine Fahrräder, ein Weg bricht ab, und ein Fremder zeigt trotzdem nach vorn. Über die kroatischen Inseln durch Bosnien nach Montenegro, mit einem Knie, dem es langsam besser geht.
-
-> → *5 weitere in* [[Kultur]]
 
 ### Spuren
 

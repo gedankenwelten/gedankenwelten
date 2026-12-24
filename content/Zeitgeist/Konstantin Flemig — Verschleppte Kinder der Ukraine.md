@@ -267,6 +267,10 @@ Wie die Absicht aussieht, wenn die Täter sie selbst aussprechen: Die Männer de
 
 Im früheren Video zeigt Flemig, wie Russland die eigenen Kinder erzieht: Neugeborene in Uniform, Kindergartenkinder in Papppanzern. Was in den Lagern als prorussische Umerziehung geschieht, beschreibt der Yale-Bericht nicht im Einzelnen; dass dort dieselbe Pädagogik auf Kinder der anderen Seite trifft, ist unsere Vermutung.
 
+### → [[Kultur/DW — Mariupol, neue Fassaden, alte Angst#Der Pass|DW — Mariupol: Neue Fassaden, alte Angst]]
+
+Der russische Pass, den der Bericht bei den Kindern nennt, begegnet in Mariupol den Erwachsenen: Ohne ihn, erzählt eine Helferin, gibt es keinen Arzt und keine Rente.
+
 ---
 
 ## Weiterdenken

@@ -523,6 +523,10 @@ Die ukrainische Seite desselben Schweigens: Bauern ohne Tagebücher, Täter, die
 
 Woher Putins Geschichtsstoff kommt: Die „Wiedervereinigung“ von Perejaslaw ist ein Mythos des 19. Jahrhunderts, entstanden als Antwort auf die ukrainische Nationalbewegung.
 
+### → [[Kultur/DW — Mariupol, neue Fassaden, alte Angst#Am Checkpoint|DW — Mariupol: Neue Fassaden, alte Angst]]
+
+Wie die Angst vor der Allmacht des Staates heute entsteht, erzählt eine russische Helferin von einem Checkpoint bei Mariupol: Ein Grenzer fragt eine alte Frau, warum sie sich vor Uniformen fürchte. Der Vergleich ist unserer.
+
 ---
 
 ## Weiterdenken
