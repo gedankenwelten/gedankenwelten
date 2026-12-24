@@ -241,6 +241,9 @@ Die Probe auf Theveßens Thukydides-Regel — der zweite Satz, der einordnet —
 
 Was NSPM-7 auf dem Papier definiert, zeigt diese Note auf der Straße: Miller nennt Proteste gegen ICE „domestic terrorism“ und den getöteten Pfleger Alex Pretti einen „domestic terrorist“.
 
+### → [[Zeitgeist/ARD-Korrespondentinnen — Schrumpfende Spielraeume|ARD-Korrespondentinnen — Schrumpfende Spielräume]]
+Gudrun Engel, Theveßens Kollegin von der ARD in Washington, erzählt vom Alltag derer, die Volksfeinde genannt werden: wer noch ins Weiße Haus darf und warum ihr Team nicht mehr auf dem Kamerapodest stehen will.
+
 ---
 
 ## Weiterdenken

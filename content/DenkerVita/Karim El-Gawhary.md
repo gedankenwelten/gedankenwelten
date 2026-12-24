@@ -85,5 +85,6 @@ El-Gawhary sagt von sich, er wolle über den Nahen Osten so berichten, „wie er
 
 ## Gedankenwelten-Notes
 
+- Verbunden mit [[Zeitgeist/ARD-Korrespondentinnen — Schrumpfende Spielraeume|ARD-Korrespondentinnen — Schrumpfende Spielräume]] — er gehört zu den Unterzeichnern des offenen Briefs für Sophie von der Tann
 - [[Zeitgeist/Bundestalk — Iran USA und die Strasse von Hormus|Bundestalk — Iran, USA und die Straße von Hormus]] — zugeschaltet aus Kairo, mit Bernd Pickert, Lisa Schneider und Ulrike Herrmann
 - [[Karim El-Gawhary — Subjekte ihrer eigenen Geschichte]] — Jung & Naiv 857 (15.10.2026): Menschen als Subjekte, Redaktionen voller Angst, das Wort Besatzung

@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*457 Notes — automatisch generiert · nach Thema sortiert*
+*458 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -347,6 +347,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/PhoenixRunde — Machtpoker in Peking, Trump trifft Xi|PhoenixRunde — Machtpoker in Peking: Trump trifft Xi]] — Trump fliegt zu Xi, nicht umgekehrt, und schon das ist die Botschaft. Am Vorabend des Gipfels streitet eine Runde, wer wen braucht, was Taiwan wert ist und wer die Regeln schreibt.
 - [[Zeitgeist/PhoenixRunde — Trumps Iran-Krieg: Chaos oder Strategie?|PhoenixRunde — Trumps Iran-Krieg: Chaos oder Strategie?]] — Vier Wochen Krieg, und Iran hält mit Hormus einen stärkeren Hebel als zuvor. Weiß Washington, was es mit diesem Krieg will? Und was hat Europa selbst versäumt?
 - [[Zeitgeist/Sandra Navidi — Epsteins Mittäter und Trump kommen davon (Der Standard)|Sandra Navidi — Epsteins Mittäter und Trump kommen davon (Der Standard)]] — Sieben Jahre nach Epsteins Tod ist die Bilanz eine Anwesenheitsliste von Abwesenden — und die Frage, warum Rechenschaft überall funktioniert außer dort, wo die Akten liegen.
+- [[Zeitgeist/ARD-Korrespondentinnen — Schrumpfende Spielraeume|Schrumpfende Spielräume — Vier ARD-Korrespondentinnen berichten]] — Die Polizei in Peking weiß, in welchem Café man sitzt, und nach Gaza kommt man nur mit der Armee. Vier Korrespondentinnen erzählen, wie es ist, über etwas zu berichten, das man nicht sehen soll.
 - [[Zeitgeist/Staiy — News: Die Regierung zockt euch ab (02.04.2026)|Staiy — News: Die Regierung zockt euch ab (02.04.2026)]] — Geringverdiener minus 200 Euro, Millionäre plus 14.000: Staiy rechnet die Steuerpläne nach und fragt, wen die Regierung entlastet. Dazu Trumps Zollbilanz und ein Urteil gegen Jacques Tilly.
 - [[Zeitgeist/Sternstunde Philosophie — Der Iran-Krieg und die Geopolitik der Gegenwart|Sternstunde Philosophie — Der Iran-Krieg und die Geopolitik der Gegenwart]] — Ein grausames Regime und ein Angriff, der das Völkerrecht bricht: Für Cyrus Schayegh und Kamran Safiarian ist beides wahr. Offen bleibt, ob man mit diesem Regime noch reden darf.
 - [[Zeitgeist/Susanne Weigelin-Schwiedrzik — China in den Krieg treiben|Susanne Weigelin-Schwiedrzik — Amerikas Plan, China in den Krieg zu treiben]] — Zwei Supermächte lächeln in Washington und rüsten dahinter für einen Konflikt, den keine überleben würde. Seltene Erden gegen Chips, Beiboot Europa.

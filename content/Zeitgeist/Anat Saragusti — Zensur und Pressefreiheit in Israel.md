@@ -242,6 +242,9 @@ Das Panorama liest alle sieben Gespräche dieser Reise nebeneinander — und zei
 
 Der Blick von außen auf dieselbe Selbstzensur: Karim El-Gawhary beschreibt deutschsprachige Redaktionen, in denen eine „riesige Gruppe in der Mitte“ vor allem Angst hat, etwas falsch zu machen. Eine Armee-Tour nach Gaza hätte er nie angenommen: „Das Beste ist, du triffst keinen einzigen Palästinenser.“
 
+### → [[Zeitgeist/ARD-Korrespondentinnen — Schrumpfende Spielraeume|ARD-Korrespondentinnen — Schrumpfende Spielräume]]
+Die Sicht von der anderen Seite der verschlossenen Grenze: Die ARD-Korrespondentin Sophie von der Tann erzählt, wie man über Gaza berichtet, ohne hineinzudürfen, und was der Militärzensor ihr in Israel zu zeigen verbietet.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

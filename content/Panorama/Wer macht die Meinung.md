@@ -2,7 +2,7 @@
 title: "Wer macht die Meinung?"
 date: 2026-10-15
 erstellt: 2026-10-15
-aktualisiert: 2026-12-23
+aktualisiert: 2026-12-24
 description: "Lenkt jemand die öffentliche Meinung, oder lenkt die Routine? Sechs offene Fragen zu Redaktionen, Besitzern, Plattformen, Staaten und Unterhaltung, und dazu, wann Misstrauen gegen Medien wach hält und wann es blind macht."
 raetsel: "Das Band läuft aus der Presse in tausend Hände. Wo fängt der Satz an?"
 panorama-art: wachsend
@@ -54,6 +54,8 @@ Wie eine Absicht in die Routine übergeht, bis sie keinen Befehl mehr braucht, l
 
 Ein Teil der Schlagseite braucht weder Besitzer noch Absicht, nur Leser. In einem Experiment in 17 Ländern reagierten Menschen körperlich stärker auf negative als auf positive Fernsehnachrichten, mit großen Unterschieden zwischen den Einzelnen ([Soroka, Fournier & Nir 2019](https://doi.org/10.1073/pnas.1908369116), Experiment). Bei rund 105.000 getesteten Schlagzeilen hob jedes negative Wort die Klickrate um 2,3 Prozent ([Robertson u. a. 2023](https://doi.org/10.1038/s41562-023-01538-4), Feldexperimente, Robustheit in einer Nachprüfung angefochten). Wer nach Reichweite misst, bekommt die Negativität also mitgeliefert. Wie diese Schlagseite beim Leser ankommt und was gegen sie hilft, fragt der nächste Abschnitt.
 
+Dieselbe Routine entscheidet, welche Länder überhaupt vorkommen. In einem Vergleich von 38 Ländern waren die USA schon um die Jahrtausendwende das Land, über das am meisten berichtet wurde; am besten sagten Handel und die Präsenz der Nachrichtenagenturen die Aufmerksamkeit voraus ([Wu 2000](https://doi.org/10.1093/joc/50.2.110), Vergleichsstudie). Auf 35 Nachrichtenseiten in zehn Sprachen erklärten Wirtschaftsleistung, ein Bevölkerungsmaß und die Heftigkeit der Konflikte mehr als zwei Drittel der Unterschiede, und Kriege wurden vor allem dann sichtbar, wenn sie im Nahen Osten stattfanden ([Segev 2014](https://doi.org/10.1177/1464884914521579), drei Jahre Daten). Niemand muss ein Land verschweigen, damit es fehlt ([[Zeitgeist/ARD-Korrespondentinnen — Schrumpfende Spielraeume#Warum es so oft um die USA geht|Nachbesprechung ARD-Korrespondentinnen]]).
+
 Woran man den Einfluss eines einzelnen Mediums erkennt, ist schwerer zu sagen, als der Streit darüber vermuten lässt. Der NDR hat 2026 mehr als 20.000 Artikel des Portals NIUS mit allen Bundestagsreden abgeglichen und fast keine übernommenen Sätze gefunden. Einfluss läuft aber oft ohne gleiche Sätze. Fragen im Parlament folgen den Themen der Medien stärker als umgekehrt ([Vliegenthart u. a. 2016](https://doi.org/10.1111/1475-6765.12134), sieben Länder ohne Deutschland), und wo in den USA mehr Menschen Fox News sahen, rückten nach Jahren auch die Lokalzeitungen nach rechts, vermutlich ihren Lesern hinterher ([Widmer u. a. 2026](https://doi.org/10.1093/ej/ueag116), natürliches Experiment). In unserer eigenen Auszählung der Kleinen Anfragen von Juli 2023 bis Februar 2026 steht NIUS nur bei der AfD, und auch dort deutlich seltener als *Welt*, *Tagesschau* und *Spiegel*.
 
 **Die Stimmen**
@@ -69,8 +71,9 @@ Woran man den Einfluss eines einzelnen Mediums erkennt, ist schwerer zu sagen, a
 
 - **[[Zeitgeist/ZAPP — Wie gross ist NIUS wirklich#Zahllose, sagt Reichelt|Julian Reichelt und Nils Altland]]:** Reichelt sagt, Sätze aus seinen Sendungen stünden „teilweise absatzweise“ in Bundestagsreden; der NDR-Reporter hat gesucht und einen einzigen Fall gefunden, der mit viel gutem Willen passt.
 
-<details><summary>Weitere Stimmen (8)</summary>
+<details><summary>Weitere Stimmen (9)</summary>
 
+- **[[Zeitgeist/ARD-Korrespondentinnen — Schrumpfende Spielraeume#Zu wenig und zu viel|Gudrun Engel]]:** Im Hintergrund geschehe „unfassbar viel mehr“, als man berichten könne, weil die Aktualität treibt; welche Meldung vorn steht, entscheide sie nicht, und die Nachfrage nach den USA sei riesig.
 - **[[Good News - Wenn du glaubst die Welt geht unter#Wenn es blutet, kommt es nach vorn|Freddy Leppin]]:** *„This isn't a conspiracy. It's an incentive.“* Redaktionen unter Geldnot setzten stärker auf das Negative, weil es das Publikum hält; Nachrichten seien nicht der Schurke, schief sei das Verhältnis.
 
 - **[[Staiy — News Leipzig Medienschweigen und Rechte Mediabubble (10.05.2026)#Der Mechanismus Nachrichtenfaktoren als Teufelskreis|Staiy]]:** Verzerrung entsteht aus ökonomischem Druck, nicht aus böser Absicht, und gerade das macht sie schwer zu durchbrechen.
@@ -275,6 +278,7 @@ Politisch aber formt Unterhaltung. In italienischen Gemeinden, die Berlusconis M
 | 23.12.2026 | [[Zeitgeist/ZAPP — Wie gross ist NIUS wirklich#Nachbesprechung\|ZAPP — Wie groß ist NIUS wirklich?]] | Wie misst man Einfluss? (Vliegenthart u. a. 2016, von Nordheim & Rieger 2020, Widmer u. a. 2026, Bergan 2009, Cluverius 2017, Broockman & Skovron 2018, Cohen u. a. 2008; eigene Auszählung der Kleinen Anfragen) → *Lenkt jemand, oder lenkt die Routine?* · Parteiisch, aber offen? (Chiang & Knight 2011, Broockman & Kalla 2025, DuBosar u. a. 2025, Reuters DNR 2020, BVerfGE 52, 283) → *Was macht die Schlagseite mit dem Leser?* |
 | 23.12.2026 | [[Zeitgeist/Martin Andree - Monopole zerstoeren unsere Demokratie#Wer misst Meinungsmacht?\|Martin Andree — Monopole zerstören unsere Demokratie]] | Wem gehört die Öffentlichkeit? Medienvielfaltsmonitor 2026 ohne Google und Meta, Intermediärsstudie 2023, die 30-Prozent-Grenze im Fernsehen, der Länderentwurf mit einer Umsatzschwelle; Feeds im Wahlkampf 2025 (Verwiebe u. a. 2025) |
 | 23.12.2026 | [[Zeitgeist/Annette Dittert — Dear Britain#Wem gehören Presse und Partei?\|Annette Dittert — Dear Britain]] | Wem gehört die Öffentlichkeit? Zeitungen und Parteispenden in Großbritannien (Foos & Bischof 2022, Media Reform Coalition 2025, Electoral Commission Q3 2026, Parteiengesetz § 25) |
+| 24.12.2026 | [[Zeitgeist/ARD-Korrespondentinnen — Schrumpfende Spielraeume#Nachbesprechung\|ARD-Korrespondentinnen — Schrumpfende Spielräume]] | Welche Länder vorkommen: Wu 2000, Segev 2014, Ludescher zu Tagesschau und ZIB 1 → *Lenkt jemand, oder lenkt die Routine?* |
 
 ---
 

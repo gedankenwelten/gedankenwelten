@@ -44,7 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Vier aus der taz ziehen Thesen aus einem Glas: über eine CDU, die bröckelt, einen Rollback, der stockt, eine Demokratie, die nicht nachkommt, und eine Linke, die wieder gewinnen kann.
 
-> → *44 weitere in* [[Zeitgeist]]
+> → *45 weitere in* [[Zeitgeist]]
 
 ### Denker
 

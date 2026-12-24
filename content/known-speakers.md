@@ -3,6 +3,18 @@ title: Known Speakers — DenkerVita Index
 tags: [meta]
 ---
 
+## Marie-Kristin Boese
+**Status:** ✓ Vollanalyse → [[DenkerVita/Marie-Kristin Boese]]
+
+## Gudrun Engel
+**Status:** ✓ Vollanalyse → [[DenkerVita/Gudrun Engel]]
+
+## Sophie von der Tann
+**Status:** ✓ Vollanalyse → [[DenkerVita/Sophie von der Tann]]
+
+## Tamara Anthony
+**Status:** ✓ Vollanalyse → [[DenkerVita/Tamara Anthony]]
+
 ## Sheila Dow
 **Status:** ✓ Vollanalyse → [[DenkerVita/Sheila Dow]]
 

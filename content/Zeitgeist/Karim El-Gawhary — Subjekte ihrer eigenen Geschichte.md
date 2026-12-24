@@ -346,6 +346,9 @@ Acht Jahre lang lässt Andrea Pfalzgraf eine syrische Familie in der Schweiz sel
 
 Das erste Dorf nach der Front, in diesem Fall eine Stadt: ein gezeichneter Film darüber, wie Menschen unter der Besatzung wohnen, Bus fahren und Angst haben. Die Verbindung ziehen wir.
 
+### → [[Zeitgeist/ARD-Korrespondentinnen — Schrumpfende Spielraeume|ARD-Korrespondentinnen — Schrumpfende Spielräume]]
+Sophie von der Tann, von der El-Gawhary hier spricht, erzählt auf der re:publica selbst von ihrer Arbeit und von den Ortskräften, deren Namen man zu selten liest.
+
 ---
 
 ## Weiterdenken

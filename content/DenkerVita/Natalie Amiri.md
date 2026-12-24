@@ -108,6 +108,7 @@ Vorworte: Ali Fathollah-Nejad, [*Iran – Wie der Westen seine Werte und Interes
 
 ## Gedankenwelten-Notes
 
+- Verbunden mit [[Zeitgeist/ARD-Korrespondentinnen — Schrumpfende Spielraeume|ARD-Korrespondentinnen — Schrumpfende Spielräume]] — vier ARD-Kolleginnen über Länder, die Berichterstattung verhindern
 - [[Natalie Amiri — Hoelle auf Erden im Iran]] — *phoenix persönlich*: Lage im Iran, Revolutionsgarde, Wirtschaft im Krieg (April 2026)
 - Zitiert oder verlinkt in [[Zeitgeist/Sternstunde Philosophie — Der Iran-Krieg und die Geopolitik der Gegenwart|Sternstunde Philosophie — Der Iran-Krieg]], [[Zeitgeist/Diba Mirzaei — Irankrieg & Geschichte (Jung & Naiv 815)|Diba Mirzaei — Irankrieg & Geschichte]], [[Zeitgeist/PhoenixRunde — Trumps Iran-Krieg: Chaos oder Strategie?|PhoenixRunde — Trumps Iran-Krieg]], [[Zeitgeist/Markus Reisner — Strasse von Hormus fragil|Markus Reisner — Straße von Hormus fragil]], [[Zeitgeist/Bundestalk — Iran USA und die Strasse von Hormus|Bundestalk — Iran, USA und die Straße von Hormus]] und [[Zeitgeist/Max Blumenthal & Chris Hedges — Wie Israel Trump in den Krieg trieb|Blumenthal & Hedges — Wie Israel Trump in den Krieg trieb]]
 

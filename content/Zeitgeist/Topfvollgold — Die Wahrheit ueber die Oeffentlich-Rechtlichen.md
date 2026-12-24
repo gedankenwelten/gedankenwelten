@@ -198,6 +198,9 @@ Uwe Krüger beschreibt von außen, was die ÖRR-Insider von innen erleben: Gleic
 
 Das Maß, das die Insider an ihre eigenen Sender anlegen, den Umgang mit dem eigenen Fehler, legt Schönauer dort an BILD an: Der Presserat rügt, und der Hinweis darauf kommt spät, gebündelt und klein.
 
+### → [[Zeitgeist/ARD-Korrespondentinnen — Schrumpfende Spielraeume|ARD-Korrespondentinnen — Schrumpfende Spielräume]]
+Dieselben Sender, von der Bühne aus erzählt: Vier Korrespondentinnen sprechen offen über Zensur und Überlastung, und sie danken den Kollegen, deren Namen nicht im Abspann stehen.
+
 ---
 
 ## Weiterdenken

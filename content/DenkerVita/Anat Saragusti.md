@@ -80,4 +80,5 @@ Saragusti steht klar im linken, friedensbewegten Spektrum Israels — geprägt v
 
 ## Gedankenwelten-Notes
 
+- Verbunden mit [[Zeitgeist/ARD-Korrespondentinnen — Schrumpfende Spielraeume|ARD-Korrespondentinnen — Schrumpfende Spielräume]] — die gesperrte Grenze von Gaza aus Sicht einer deutschen Korrespondentin
 - [[Anat Saragusti — Zensur und Pressefreiheit in Israel]]

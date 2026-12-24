@@ -6,6 +6,15 @@ tags:
   - links
 ---
 
+## ARD-Korrespondentinnen — Schrumpfende Spielräume (WDR Europaforum, re:publica 2026)
+
+| | |
+|---|---|
+| **Gespräch** | [Schrumpfende Spielräume – ARD-Korrespondentinnen berichten](https://www.youtube.com/watch?v=pW--yGuzszk) (20.05.2026, 55 Min., CC BY-SA 4.0) |
+| **Zum Nachprüfen** | [Reporter ohne Grenzen, Rangliste 2026](https://www.reporter-ohne-grenzen.de/rangliste/2026) · [FCCC Media Freedoms Report 2025](https://fccchina.org/2026/07/13/media-freedoms-report-2025-the-new-abnormal/) · [+972 zur Militärzensur](https://www.972mag.com/15-articles-israeli-army-media-interference/) · [CPJ, Journalisten in Haft 2026](https://cpj.org/special-reports/journalist-jailings-rise-to-341-in-2026/) · [Segev 2014](https://doi.org/10.1177/1464884914521579) · [Plaut & Klein 2019](https://doi.org/10.1080/1461670x.2019.1638292) |
+| **Notiz** | [[Zeitgeist/ARD-Korrespondentinnen — Schrumpfende Spielraeume]] · [[DenkerVita/Tamara Anthony]] · [[DenkerVita/Sophie von der Tann]] · [[DenkerVita/Gudrun Engel]] · [[DenkerVita/Marie-Kristin Boese]] |
+| **Transkript** | `Gedankenwelten/Transkripte/ARD_Korrespondentinnen_Transkript.txt` |
+
 ## Benjamin Schramm — Das gesellschaftliche Unbewusste (Erich-Fromm-Gesellschaft 2026)
 
 | | |

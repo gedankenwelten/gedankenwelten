@@ -16,6 +16,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## A
 
+**[[DenkerVita/Tamara Anthony|Tamara Anthony]]** — leitete 2019–2024 das ARD-Studio Peking, heute NDR Investigation, Mitgründerin von Hostwriter; was man nicht zeigen darf, gehört in den Bericht
+
 **[[DenkerVita/Sadie Alexander|Sadie Alexander]]** — Ökonomin, Anwältin und Bürgerrechtlerin (1898–1989, Philadelphia); 1921 erster Schwarzer Mensch in den USA mit einem Doktor in Ökonomie; verlangte 1945 Arbeit für alle, um die Demokratie vor der Angst zu schützen
 
 **[[DenkerVita/Imran Ahmed|Imran Ahmed]]** — Gründer des CCDH (bis 2026 Center for Countering Digital Hate), früher Labour-Berater; Hass bleibt im Netz, weil er sich lohnt; von X verklagt, von der US-Regierung für ausweisbar erklärt, wegen seiner Methode umstritten
@@ -105,6 +107,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Ilham Alijew|Ilham Alijew]]** — Aserbaidschans Präsident seit 2003, Nachfolger seines Vaters; nennt Öl ein Geschenk Gottes und unterschrieb mit Armenien die Washingtoner Friedenserklärung
 
 ## B
+
+**[[DenkerVita/Marie-Kristin Boese|Marie-Kristin Boese]]** — ARD-Korrespondentin in Mexiko-Stadt seit 2022, zuständig auch für Mittelamerika, Kuba und Venezuela; sagt offen, dass die Qualität leidet, wo man nicht selbst hinschauen darf
 
 **[[DenkerVita/Sheila Dow|Sheila Dow]]** — schottische Ökonomin (University of Stirling); fragt, wie ihr Fach zu Wissen kommt, und will mehrere Denkschulen nebeneinander gelehrt sehen
 
@@ -309,6 +313,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Anneliese Dischinger|Anneliese Dischinger]]** — Sprecherin der Wassergruppe Treuchtlingen; seit 2018 gegen die kostenlose Tiefengrundwasser-Förderung durch Altmühltaler/Aldi Nord
 
 ## E
+
+**[[DenkerVita/Gudrun Engel|Gudrun Engel]]** — Leiterin des ARD-Studios Washington seit 2022; über schwindenden Zugang zum Weißen Haus und die Flut, in der das Wichtige untergeht
 
 **[[DenkerVita/Carolin Emcke|Carolin Emcke]]** — Philosophin und Publizistin (Berlin), früher Reporterin in Kriegsgebieten für *Spiegel* und *Zeit*, Friedenspreis 2016; Zeugenschaft und Gewalt, universelle Menschenrechte, Hoffnung als Übung; *Gegen den Hass* (2016), *Was zählt ein Mensch?* (2026)
 
@@ -1176,6 +1182,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Benedikt Scharpf|Benedikt Scharpf]]** — Quellbauer, fasst im Allgäu oberflächennahes Quellwasser und will das tiefe Grundwasser für kommende Generationen schonen
 
 ## T
+
+**[[DenkerVita/Sophie von der Tann|Sophie von der Tann]]** — ARD-Korrespondentin in Tel Aviv 2021–2026, Hanns-Joachim-Friedrichs-Preis 2025; über Gaza ohne Zugang, Militärzensur und die Ortskräfte ohne Namen
 
 **[[DenkerVita/Raymond Torres|Raymond Torres]]** — Ökonom, Konjunkturdirektor der Denkfabrik Funcas (Madrid), 2007–2016 Leiter der Forschungsabteilung der ILO; warum Spaniens Wachstum in den Haushalten nicht ankommt: Wohnungsmangel, niedrige Löhne, unterschätzte Inflation
 
