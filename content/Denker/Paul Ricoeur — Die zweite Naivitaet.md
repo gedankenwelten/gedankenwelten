@@ -317,6 +317,10 @@ Benjamin Andrae verzichtet wie Ricœur auf ein Ich, das gleich bleibt wie ein Di
 
 Ein Schafbauer im Aveyron gibt den Hof, der seit sechs Generationen in der Familie war, an zwei junge Leute von außen und fühlt sich seinen Vorfahren etwas schuldig. Mit Ricœur gelesen ist das Weitergeben schon die Bezahlung, so unsere Lesart.
 
+### → [[Denker/Erich Fromm — Psychologie fuer Nichtpsychologen#Den Zeugen entfernen|Erich Fromm — Psychologie für Nichtpsychologen]]
+
+„Es ist immer der andere, der schuldig ist“, sagt Ricœur über die Empörung. Der Psychoanalytiker Erich Fromm beschreibt 1973, wie das im Kleinen aussieht: Wer auf ein verdrängtes Motiv hingewiesen wird, will den Zeugen loswerden. Die Brücke ist unsere.
+
 ---
 
 ## Weiterdenken

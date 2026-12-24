@@ -60,15 +60,15 @@ Die Gedankenwelten (luc)
 >
 > Der Fluss ist ein Großvater, die Stadt eine Ruine des Waldes, und immer trägt jemand die Steine. Ailton Krenak fragt in Paris, ob wir Bürger des Waldes werden können.
 
+> **24.12.** — [[Denker/Erich Fromm — Psychologie fuer Nichtpsychologen|Erich Fromm — Psychologie für Nichtpsychologen]]
+>
+> Wir verlieben uns in ein Phantom und folgen einem Heiler, den es nicht gibt. Erich Fromm 1973 über eine Psychologie, die jeder jeden Tag betreibt, die Frage ist nur, wie gut.
+
 > **23.12.** — [[Denker/Ruediger Safranski — Wie bleiben wir menschlich|Rüdiger Safranski — Wie bleiben wir menschlich?]]
 >
 > Rüdiger Safranski trug seine Pfeifen mit Chopins Trauermarsch zu Grabe. Heute fragt er, was aus uns wird, wenn wir dauernd mit etwas reden, das nicht lebt.
 
-> **23.12.** — [[Denker/Liya Yu — Der neuropolitische Gesellschaftsvertrag|Liya Yu — Der neuropolitische Gesellschaftsvertrag]]
->
-> Wie überleben wir einander? Liya Yu baut den Gesellschaftsvertrag neu, mit Hobbes und für Gehirne, die im anderen jederzeit den Menschen übersehen können.
-
-> → *11 weitere in* [[Denker]]
+> → *12 weitere in* [[Denker]]
 
 ### Panorama
 

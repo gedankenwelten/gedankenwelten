@@ -2,7 +2,7 @@
 title: Erich Fromm — DenkerVita
 description: "Warum folgen Menschen Autoritäten, die ihnen schaden? Erich Fromm fand die Antwort in der Furcht vor der Freiheit und den Ausweg im Sein statt im Haben."
 date: 2026-04-19
-aktualisiert: 2026-11-13
+aktualisiert: 2026-12-24
 raetsel: "Erst sang er mit. Dann fragte er ein Leben lang, warum alle sangen."
 tags: [denker-vita, philosophie, psychologie, humanismus, psychoanalyse, faschismus, autoritarismus, religion, frankfurt]
 ---
@@ -43,6 +43,8 @@ In New York schreibt er *Escape from Freedom* (1941), das Buch, mit dem er weltw
 
 In Mexiko lehrt er ab 1951 an der Medizinischen Fakultät der UNAM und bildet dort Psychoanalytiker aus. Mitte der 1950er zieht er nach Cuernavaca, wo er im August 1957 mit dem Zen-Gelehrten D. T. Suzuki einen Workshop über Zen-Buddhismus und Psychoanalyse hält. Daneben wird er politisch: 1957 gehört er zu den Gründern von SANE, der amerikanischen Bewegung gegen Atomwaffen, 1962 reist er zur Friedenskonferenz nach Moskau, ab 1965 ist er einer der Hauptredner gegen den Vietnamkrieg. Ende 1966 erleidet er einen ersten Herzinfarkt.
 
+Was er anderen rät, übt er selbst. In einem Text aus dem Nachlass schreibt er, er habe sich in den letzten vierzig Jahren täglich selbst analysiert ([*Vom Haben zum Sein*](https://books.openpublishing.com/document/307266)). Bis zu einer Stunde am Tag nimmt er sich Zeit für Träume, Meditation, Konzentrations- und Bewegungsübungen, angeregt von Suzukis Zen und in seinem letzten Lebensjahrzehnt von dem buddhistischen Mönch Nyanaponika Mahathera, der ihn Übungen zur Achtsamkeit lehrt ([Funk 2006](https://opus4.kobv.de/opus4-Fromm/frontdoor/deliver/index/docId/10088/file/Funk_R_2006.pdf)). „Das macht man bis zum letzten Tag des Lebens“, sagt er 1973 im Radio ([▶ 79:13](https://www.youtube.com/watch?v=1phRLKoyAvY&t=4753)).
+
 Ab 1969 verbringt er die Sommer in Locarno, 1974 gibt er das Haus in Cuernavaca auf und bleibt ganz im Tessin. Dort schreibt er, im Gespräch mit Marx und Meister Eckhart, *Haben oder Sein* (1976). Es wird in Deutschland und Italien zum Kultbuch der alternativen Bewegung, und Fromm, der nie wieder in Deutschland lebt, spricht in den Siebzigern oft in westdeutschen Sendern. Sein meistverkauftes Buch bleibt *Die Kunst des Liebens*, mit rund 25 Millionen Exemplaren (Deutsche Biographie). Nach zwei weiteren Herzinfarkten 1977 und 1978 stirbt er am 18. März 1980 in Muralto an einem vierten, fünf Tage vor seinem 80. Geburtstag. Seinen Nachlass verwaltet Rainer Funk, sein Assistent der letzten Jahre; er liegt heute im Erich-Fromm-Institut Tübingen.
 
 ## Bücher & Publikationen
@@ -69,6 +71,7 @@ Gesamtausgabe in zwölf Bänden, herausgegeben und kommentiert von Rainer Funk (
 ## Empfehlenswerte Videos & Vorträge
 
 - [„Menschliches Wachstum“ (SDR 1971)](https://www.youtube.com/watch?v=E38YE7aXZ1o) — Vortrag aus der Reihe „Überdruss und Überfluss“, veranlasst von Hans Jürgen Schultz. → [[Erich Fromm — Menschliches Wachstum]]
+- [„Psychologie für Nichtpsychologen“ (SDR 1973)](https://www.youtube.com/watch?v=1phRLKoyAvY) — Radiovortrag über Verdrängung, Widerstand und Übertragung im Alltag, gesendet am 1. November 1973 als Einführung in die gleichnamige Reihe von Hans Jürgen Schultz. → [[Erich Fromm — Psychologie fuer Nichtpsychologen|Erich Fromm — Psychologie für Nichtpsychologen]]
 - [„Im Namen des Lebens“ (SDR, aufgenommen 1973)](https://www.youtube.com/watch?v=N9rdSkGvVxA) — Hans Jürgen Schultz im Gespräch mit Fromm über seinen Weg, aufgenommen in Zürich, gesendet im Januar 1974. → [[Erich Fromm — Im Namen des Lebens]]
 - [„Psychoanalyse des Faschismus“ (SWF 1975)](https://www.youtube.com/watch?v=oQfBsZdy8Bg) — Renate Schneider-Sittel im Gespräch mit Fromm, Reihe „Doppelpunkt“. → [[Erich Fromm — Psychoanalyse des Faschismus]]
 - [Gespräch zu „Haben oder Sein“ (SWF 1977)](https://www.youtube.com/watch?v=L_2mn39AU0c) — mit Micaela Lämmle und Jürgen Lodemann in Locarno. → [[Erich Fromm — Haben oder Sein]]
@@ -89,6 +92,8 @@ Gesamtausgabe in zwölf Bänden, herausgegeben und kommentiert von Rainer Funk (
 5. **Rationale und irrationale Autorität.** Irrationale Autorität herrscht durch Angst und vertieft die Abhängigkeit; rationale gründet in Kompetenz und arbeitet daran, überflüssig zu werden ([▶ 24:46](https://www.youtube.com/watch?v=oQfBsZdy8Bg&t=1486)).
 
 6. **Religiös ohne Gott.** Fromm glaubt nicht an einen Gott und nennt seine Haltung in *Ihr werdet sein wie Gott* eine nicht-theistische Mystik. Religiös heißt für ihn: „Gerechtigkeit tun, die Wahrheit sagen, den Mitmenschen lieben“. Als Heiner Gautschy ihn 1979 fragt, ob das nicht „Christentum minus Gott“ sei, stimmt er zu und ergänzt: „Prophetismus minus Gott“ ([▶ 42:31](https://www.youtube.com/watch?v=r56cO4I-o_s&t=2551)). Gautschys Satz, ein Prophet sei eigentlich ein Warner, nennt er „die beste Definition eines Propheten“ und nimmt sie für sich an ([▶ 37:11](https://www.youtube.com/watch?v=r56cO4I-o_s&t=2231)).
+
+7. **Übertragung, weit gefasst.** Fromm nimmt Freuds Begriff aus dem Behandlungszimmer heraus. Wir sehen andere „durch die Brille unserer Wünsche und Ängste“, verlieben uns in ein Phantom und machen einen Politiker zum Heiler. In der Psychoanalyse stellt er sich zu denen, die von den Beziehungen zwischen Menschen ausgehen, neben Winnicott, Fairbairn und Balint, verwandt mit Sullivan und Laing (1973, [▶ 48:38](https://www.youtube.com/watch?v=1phRLKoyAvY&t=2918), [▶ 62:49](https://www.youtube.com/watch?v=1phRLKoyAvY&t=3769)).
 
 ## Politische Einordnung
 
@@ -114,6 +119,7 @@ Politisch tätig ist er vor allem in der Friedensbewegung: SANE 1957, der Kampf 
 ## Gedankenwelten-Notes
 
 - [[Erich Fromm — Menschliches Wachstum]] — der Vortrag von 1971 aus der Reihe „Überdruss und Überfluss“: Konsumkritik, autoritäre Moral, der „ewige Säugling“
+- [[Erich Fromm — Psychologie fuer Nichtpsychologen|Erich Fromm — Psychologie für Nichtpsychologen]] — der Radiovortrag von 1973: jeder Mensch als Psychologe, Verdrängung, Widerstand und Übertragung bis in Liebe und Politik, die tägliche Selbstanalyse
 - [[Erich Fromm — Im Namen des Lebens]] — das Gespräch mit Hans Jürgen Schultz (1973): intellektuelle Autobiografie mit Propheten, Marx, Bachofen, Buddhismus und Freud, Nekrophilie und Biophilie, die Wahrheit als einzige Pflicht des Intellektuellen
 - [[Erich Fromm — Psychoanalyse des Faschismus]] — das SWF-Gespräch von 1975: autoritärer Charakter, Kleinbürgertum, Milgram, offene und anonyme Autorität, der kategorische Imperativ der Technik
 - [[Erich Fromm — Haben oder Sein]] — das SWF-Gespräch von 1977: Haben und Sein, Bruch mit Freud, die Entstehung des Buches

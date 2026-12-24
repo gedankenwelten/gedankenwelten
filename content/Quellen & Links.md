@@ -3583,6 +3583,19 @@ tags:
 
 ---
 
+## Erich Fromm — Psychologie für Nichtpsychologen (SDR 1973)
+
+| | |
+|---|---|
+| **Vortrag / Video** | [Erich Fromm: Psychologie für Nichtpsychologen](https://www.youtube.com/watch?v=1phRLKoyAvY) |
+| **Notiz** | [[Denker/Erich Fromm — Psychologie fuer Nichtpsychologen\|Erich Fromm — Psychologie für Nichtpsychologen]] |
+| **DenkerVita** | [[DenkerVita/Erich Fromm]] |
+| **Druckfassung** | [Gesamtausgabe Band VIII, S. 71–90](https://books.openpublishing.com/document/303764) |
+| **Weitere Quellen** | [*Vom Haben zum Sein*, Nachlass](https://books.openpublishing.com/document/307266) · [Funk 2006](https://opus4.kobv.de/opus4-Fromm/frontdoor/deliver/index/docId/10088/file/Funk_R_2006.pdf) |
+| **Transkript** | `Gedankenwelten/Transkripte/Fromm_Nichtpsychologen_Whisper_Transkript.txt` |
+
+---
+
 ## Erich Fromm — Im Namen des Lebens (SDR 1973/74)
 
 | | |

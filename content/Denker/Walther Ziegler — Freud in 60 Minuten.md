@@ -287,6 +287,10 @@ Die Psychologin Aileen Oeberst hält dagegen: Für die Verdrängung traumatische
 
 Der Soziologe Norbert Elias übernimmt das Über-Ich und gibt ihm, so lesen wir es, eine Geschichte: Der innere Zwang wuchs über Jahrhunderte, je enger die Menschen voneinander abhingen. Das Tierische solle man bis zu einem gewissen Grad beherrschen, unterdrücken müsse man es nicht. Wie weit seine These trägt, ist umstritten.
 
+### → [[Denker/Erich Fromm — Psychologie fuer Nichtpsychologen#Der Bart, den niemand trug|Erich Fromm — Psychologie für Nichtpsychologen]]
+
+Der Psychoanalytiker Erich Fromm hält 1973 drei Begriffe für den Kern der Psychoanalyse, das Unbewusste, den Widerstand und die Übertragung, und nennt das seine persönliche Auffassung. Die Übertragung sieht er auch außerhalb der Behandlung am Werk, in der Verliebtheit und in der Begeisterung für politische Führer.
+
 ---
 
 ## Weiterdenken

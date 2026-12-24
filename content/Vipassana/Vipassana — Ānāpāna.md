@@ -149,6 +149,10 @@ Bei Adriaan ist Ānāpāna das Fundament seines Stufenmodells, die erste Schicht
 
 Ānāpāna ist der Eingang. Ohne die geschärfte Aufmerksamkeit dieser Tage kein Vipassana, und ohne Vipassana keine Erfahrung von [[Vipassana — Anicca|Anicca]]. Wie Sīla, Samādhi und Paññā zusammenhängen, steht in [[Vipassana — Sila Samadhi Panna|Sīla, Samādhi, Paññā]].
 
+### → [[Denker/Erich Fromm — Psychologie fuer Nichtpsychologen#Jeden Morgen, bis zum letzten Tag|Erich Fromm — Psychologie für Nichtpsychologen]]
+
+Der Psychoanalytiker Erich Fromm verband 1973 die tägliche Selbstanalyse mit Atem- und Konzentrationsübungen, wie man sie zum Beispiel in der buddhistischen Meditation finde. Goenka würde das Wort Atemübung zurückweisen, so lesen wir ihn: Hier wird der Atem beobachtet und in Ruhe gelassen.
+
 - [[DenkerVita/S.N. Goenka|S.N. Goenka — DenkerVita]] — Leben, Lehrerlinie und Vermächtnis
 
 ---

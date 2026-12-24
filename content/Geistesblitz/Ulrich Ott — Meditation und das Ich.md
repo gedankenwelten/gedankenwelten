@@ -289,6 +289,10 @@ Von Metzinger leiht Ott nur ein Bild, den Ego-Tunnel. Lucs Gedanke legt aus, was
 
 Was in der Stille auftaucht, kann erlebt sein oder ein Bild. Das Gegenmittel der Psychologin Aileen Oeberst ist die Frage nach der Quelle, und in unserer Nachbesprechung steht eine Studie, in der sich überraschend zurückgekehrte Erinnerungen häufiger bestätigen ließen als solche, die in einer Therapie auftauchten.
 
+### → [[Denker/Erich Fromm — Psychologie fuer Nichtpsychologen#Jeden Morgen, bis zum letzten Tag|Erich Fromm — Psychologie für Nichtpsychologen]]
+
+Der Psychoanalytiker Erich Fromm empfahl 1973, sich nach einer nicht zu langen Analyse jeden Morgen selbst zu analysieren, verbunden mit Atem- und Konzentrationsübungen. Scobels Einwand, wer allein übt, habe niemanden, der etwas bemerkt, trifft auch ihn, so unsere Lesart.
+
 ---
 
 ## Weiterdenken

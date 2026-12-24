@@ -366,6 +366,10 @@ bell hooks, die Fromm als Teenager las, kritisiert Konsum als falsches Aufstiegs
 
 Eine junge Schafbäuerin verdient kaum siebenhundert Euro im Monat und nennt sich unermesslich reich, weil sie Tiere, Ausrüstung und Land hat. Ob das Haben ist oder Sein, lässt sich an ihr schön fragen, die Brücke ist unsere.
 
+### → [[Denker/Erich Fromm — Psychologie fuer Nichtpsychologen#„Auf Wiedersehen“, sagte der Besucher|Erich Fromm — Psychologie für Nichtpsychologen]]
+
+Vier Jahre vorher erklärt Fromm die Verdrängung im Radio am Einzelnen: ein Kollege, der zur Begrüßung „Auf Wiedersehen“ sagt, ein Vater, der aus Liebe zu prügeln glaubt. Dort steht auch, wie Menschen sich wehren, wenn man sie darauf hinweist.
+
 ---
 
 ## Weiterdenken

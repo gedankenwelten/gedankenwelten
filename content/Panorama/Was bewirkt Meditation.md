@@ -2,7 +2,7 @@
 title: "Was bewirkt Meditation, und woran messen wir das?"
 date: 2026-11-03
 erstellt: 2026-11-03
-aktualisiert: 2026-12-22
+aktualisiert: 2026-12-24
 description: "Der Scanner fand weniger, als versprochen wurde, das Verhalten mehr, als man dachte, und die Nebenwirkungen kamen spät zur Sprache. Drei offene Fragen zur Meditation und zu dem, was sich an ihr messen lässt."
 raetsel: "Der Scanner fand nichts. Die Nachbarn sagen, er sei freundlicher geworden."
 panorama-art: wachsend
@@ -90,6 +90,8 @@ Bescheidener ist die Frage, ob man es überhaupt mit sich aushält, wenn nichts 
 
 Und das Ich, das leiser werden soll? Hier widerspricht die Messung einer Erwartung. In zwei Experimenten mit Yogaübenden und Meditierenden war die Neigung, sich selbst in besonders gutem Licht zu sehen, nach der Übung höher als ohne ([Gebauer u. a. 2018](https://doi.org/10.1177/0956797618764621)), und eine präregistrierte Wiederholung in Kanada bestätigte das; die Erklärung, dass man stolz auf das wird, was man übt, zeigte sich erst in der gemeinsamen Auswertung beider Studien ([Vaughan-Johnston u. a. 2021](https://doi.org/10.1177/0956797621997366)). Über 26 Stichproben hinweg hängt Achtsamkeit dagegen schwach mit weniger Narzissmus zusammen, wobei selbst die Richtung unsicher bleibt ([Ganster u. a. 2025](https://doi.org/10.1016/j.paid.2025.113299), Meta-Analyse).
 
+Ob man sich durch Meditation besser kennenlernt, ist eine alte Hoffnung und kaum geprüft. Als möglichen Weg zur Selbsterkenntnis beschreibt sie [Carlson 2013](https://doi.org/10.1177/1745691612462584) (Theorie und Übersicht). Nach zwei Wochen Übung schätzten Teilnehmende ihr eigenes Gedächtnis treffender ein, ihre Wahrnehmung nicht ([Baird u. a. 2014](https://doi.org/10.1037/a0036882), randomisierte Studie). In einem anderen Versuch wurde das Urteil über die eigenen Urteile nach Übungen zur Körperbeobachtung sogar ungenauer ([Schmidt u. a. 2019](https://doi.org/10.1016/j.concog.2019.03.001), Trainingsstudie). Und wer seine Gefühle schlecht regulieren kann, war nach fünf Minuten Achtsamkeit eher weiter von den eigenen Vorlieben entfernt ([Thakur & Baumann 2024](https://doi.org/10.1371/journal.pone.0303505), zwei Experimente).
+
 **Die Stimmen**
 
 - **[[S.N. Goenka — Vipassana#Aufmerksam und gleichmütig — warum es beides braucht|S.N. Goenka]]:** Bemerken allein befreit niemanden; erst das Nicht-Reagieren auf die Empfindung macht die Technik aus.
@@ -101,6 +103,7 @@ Und das Ich, das leiser werden soll? Hier widerspricht die Messung einer Erwartu
 - **[[Tania Singer — Das Training des sozialen Gehirns#Was hält vom Trainingsbefund?|Tania Singer]]:** Gegeben wird aus dem Fürsorgesystem, nicht aus der Einsicht: Nur das Affektmodul machte großzügiger, und erst die Übung zu zweit senkte das Kortisol, weil man die Angst vor dem Urteil des anderen verlernt.
 - **[[Rebecca Boehme — So trickst du dein Gehirn aus#Zwischen Reiz und Reaktion — Freiheit als trainierbare Fähigkeit|Rebecca Böhme]]:** Der Achtsamkeitsboom ist teils zur Konsumwelle verkommen, schnelle Häppchen statt Veränderung über Jahre.
 - **[[Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich#Heraus aus dem Einzelnen, mit dem Körper|Yasuo Deguchi]]:** Nicht-Selbst und wahres Ich sagen für ihn letztlich das Gleiche, nämlich dass uns das einzelne Ich nicht festhalten darf. Im Zazen könne man das erfahren.
+- **[[Denker/Erich Fromm — Psychologie fuer Nichtpsychologen#Jeden Morgen, bis zum letzten Tag|Erich Fromm]]** (1973): Am besten verbindet man Atem- und Konzentrationsübungen mit der Selbstanalyse, jeden Morgen, bis zum letzten Tag; es gehe darum, sich zu erkennen und von Angst und Gier frei zu werden.
 
 > [!question] Die Reibung
 > Gegen Angst wirkt der Kurs so gut wie die Tablette, und das ist gut gemessen. Beim Mitgefühl, um das es Ricard und dem Dalai Lama eigentlich geht, zeigt sich die Wirkung vor allem dort, wo der Lehrer mitschreibt und die Vergleichsgruppe nichts tut. *Wirkt Meditation dort am sichersten, wo sie am wenigsten von dem will, wofür die Traditionen sie erfunden haben?*
@@ -151,6 +154,7 @@ Und es gibt einen zweiten Schaden, den keine Studie misst: den an der Absicht. W
 | 15.12.2026 | [[Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich#Kein Ich oder ein größeres?\|Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich]] | Was sich ändert: das Ich (Gebauer 2018, Wiederholung Vaughan-Johnston 2021, Ganster 2025) |
 | 20.12.2026 | [[Ulrich Ott — Meditation und das Ich#Nachbesprechung\|Ulrich Ott — Meditation und das Ich]] | Was das Gehirn zeigt: Psilocybin und das Ruhenetzwerk (Siegel 2024), Training bindet ein statt abschalten (Rahrig 2022), Substanz und Übung getrennt (Moujaes 2023) · Wem es schadet: Retreats (Pauly 2021, Hadash 2026), Vorbereitung ungeprüft (Matko & Van Dam 2025), Begleitung (Canby 2025) |
 | 22.12.2026 | [[Denker/Josef Pieper — Glueck im Schauen#Können wir noch schauen, wenn nichts zu tun ist?\|Josef Pieper — Glück im Schauen]] | Was sich ändert: allein mit den eigenen Gedanken (Wilson 2014, Widerspruch Fox 2014), Freude daran und Meditationserfahrung in elf Ländern (Buttrick 2019) |
+| 24.12.2026 | [[Denker/Erich Fromm — Psychologie fuer Nichtpsychologen#Kann man sich selbst auf die Schliche kommen?\|Erich Fromm — Psychologie für Nichtpsychologen]] | Was sich ändert: Selbsterkenntnis als These (Carlson 2013), Gedächtnis ja, Wahrnehmung nein (Baird 2014), Körperbeobachtung und Selbsturteil (Schmidt 2019) · nur hier im Panorama: Entfremdung nach kurzer Übung (Thakur & Baumann 2024) · Fromm als Stimme |
 
 Beim Anlegen am 03.11.2026 kamen hinzu: Fox 2014, Valk 2017, Goyal 2014, Galante 2021, Hoge 2022, Kuyken 2016, Kreplin 2018, Goldberg 2021, Britton 2021, Schlosser 2019, Lindahl 2017.
 

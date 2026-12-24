@@ -210,3 +210,6 @@ Charisma durch das Gewöhnliche: Der kommende Propagandaminister isst mit den An
 
 Paul gestand ein Komplott, das es nicht gab, und glaubte vielleicht selbst daran. Wie wenig es dafür braucht, hat die Psychologin Aileen Oeberst an harmlosen Geschichten gemessen: Nach drei Gesprächen mit starker Suggestion hatten 56 Prozent ganz oder in Bruchstücken eine Erinnerung an etwas, das nie geschehen war.
 
+### → [[Denker/Erich Fromm — Psychologie fuer Nichtpsychologen#In ein Phantom verliebt, einem Heiler gefolgt|Erich Fromm — Psychologie für Nichtpsychologen]]
+
+Der Psychoanalytiker Erich Fromm sucht 1973 bei den Anhängern: Die meisten Menschen sehnten sich nach einem, der heilt und es gut meint, und übertrügen diese Erwartung auf den, der sich so aufspielt. Pagis nennt dazu die Umstände, unter denen das bei Fernandos Gruppe gelang.

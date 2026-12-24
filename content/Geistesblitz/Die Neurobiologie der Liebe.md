@@ -214,6 +214,10 @@ Der Psychiater Manfred Spitzer erzählt von dem Gebiet, das im Scanner bei Kokai
 
 Der Philosoph Byung-Chul Han macht aus dem Oxytocin eine Gesellschaftsdiagnose: Wo niemand mehr den anderen berührt, fehle das Hormon und mit ihm das Glück. Die Studien dieser Note tragen das nicht: Im Scanner sahen die Teilnehmer Fotos, berührt wurde niemand. Dass Berührung guttut, ist an anderer Stelle gut belegt; der Weg über dieses eine Hormon ist zu einfach. Beides steht im [[Byung-Chul Han — Das Glueck kommt durch die Haende#Faktencheck|Faktencheck der Han-Note]].
 
+### → [[Denker/Erich Fromm — Psychologie fuer Nichtpsychologen#In ein Phantom verliebt, einem Heiler gefolgt|Erich Fromm — Psychologie für Nichtpsychologen]]
+
+„Sie haben sich verliebt in ein Phantom“, sagt der Psychoanalytiker Erich Fromm 1973 über Paare, die nach einem halben Jahr einen anderen Menschen vor sich sehen. Er spricht aus seiner Deutung der Übertragung, gemessen hat er nichts. Seine Frage, wen man eigentlich liebt, beantwortet kein Hirnbild.
+
 ---
 
 ## Weiterdenken

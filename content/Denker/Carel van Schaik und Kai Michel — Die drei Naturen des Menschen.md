@@ -309,6 +309,10 @@ Eine Rückfrage an die ethnografischen Belege: Der Politikwissenschaftler James 
 
 Die beiden Akte dieser Geschichte kann man bei Bach hören, so unsere Lesart: am ersten Weihnachtstag Pauken und Trompeten für den Herrscher des Himmels, am zweiten eine Hirtenmusik für die, denen die Nachricht zuerst galt.
 
+### → [[Denker/Erich Fromm — Psychologie fuer Nichtpsychologen#Zwei Bilder vom Menschen, und in beiden fehlt er|Erich Fromm — Psychologie für Nichtpsychologen]]
+
+Schon 1973 nennt der Psychoanalytiker Erich Fromm den Krieg und die Sklaverei Erfindungen, „ich sage absichtlich Erfindung“. Er richtet das gegen die Lehre vom angeborenen Aggressionsinstinkt und setzt den Bruch später an, bei den großen Städten und Königen ab etwa 4000 vor Christus.
+
 ---
 
 ## Weiterdenken
