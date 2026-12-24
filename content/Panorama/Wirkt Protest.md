@@ -264,6 +264,10 @@ Eine Folge der Schüsse in Minneapolis, die weder von der Straße noch aus dem K
 
 Eine frühere Sprecherin der Letzten Generation geht heute an Haustüren statt auf die Straße. In Treuchtlingen begleitet Aimée van Baalen eine Wasser-Initiative, und die Reportage zeigt, wie schwer die leise Form Aufmerksamkeit findet.
 
+### → [[Panorama/Was ist Hoffnung|Was ist Hoffnung?]]
+
+Dort die Frage davor: ob Hoffnung Menschen überhaupt zum Handeln bringt oder ob Zorn und das Gefühl, gemeinsam etwas zu bewirken, die stärkeren Antriebe sind.
+
 ---
 
 ## Weiterdenken

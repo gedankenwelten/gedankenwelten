@@ -584,6 +584,31 @@ Barbara Schmitz und Giovanni Maio — Verletzlichkeit als Stärke.md  ← Umlaut
 
 ---
 
+### Sprachzeile bei fremdsprachigen Quellen (seit 24.12.2026, Andreas' Idee)
+
+Spricht jemand in der Quelle eine andere Sprache als Deutsch, steht direkt unter der `Quelle:`-Zeile eine ruhige,
+kursive Zeile: in welcher Sprache das Original ist und woher unser Deutsch kommt.
+
+```markdown
+*Im Original auf Englisch. Die Zitate haben wir übersetzt.*
+*Im Original auf Französisch. Die Zitate folgen der deutschen Synchronfassung.*
+*Im Original auf Chinesisch. Die Zitate haben wir aus den englischen Untertiteln übersetzt.*
+```
+
+Dazu im Frontmatter `originalsprache:` mit dem Sprachkürzel (`en`, `fr`, `zh` …; mehrere als Liste).
+
+- **Warum:** Wer ein deutsches Zitat in Anführungszeichen liest, hält es für den Wortlaut. Die Zeile sagt, wie nah er
+  am Original ist, und eine Übersetzung aus Untertiteln ist weiter weg als eine aus dem Ton.
+- **Es zählt die Sprache der Quelle, nicht die Herkunft des Menschen.** Byung-Chul Han bekommt die Zeile, wenn er
+  Koreanisch spricht, und keine, wenn er Deutsch spricht. So wird niemand als „international“ markiert.
+- **Der zweite Satz muss stimmen.** Nachsehen, womit wirklich gearbeitet wurde (Ton, Untertitel, Synchronfassung). Die
+  Sprache der Untertitel-Datei allein verrät es nicht: YouTube übersetzt Untertitel auch maschinell.
+- **Mehrere Sprachen:** sagen, wer welche spricht („Callard spricht Englisch, Bleisch Deutsch“).
+- **Bleiben Zitate im Original stehen,** sagt die Zeile das („Die Zitate stehen im Original, unsere Übersetzung daneben“).
+- **Auch beim Modernisieren** (heraklit, aristarch, Nachschärfen): Fehlt die Zeile, kommt sie dazu. Der übrige Bestand wird
+  vorerst nicht eigens nachgetragen (Andreas, 24.12.2026).
+- Kein Kasten, und keine zweite Angabe zur Sprache in der `Quelle:`-Zeile. Für Bücher und Artikel gilt dasselbe.
+
 ### Wenn Zeitgeist-Note
 
 > [!warning] `date:` = **Verarbeitungstag (heute)**, NICHT das Quelldatum des Videos/Podcasts
@@ -612,6 +637,8 @@ aliases:
 > (2–4 Sätze: Worum geht es? Worauf lässt man sich ein? Erste Zeile entspricht dem `description:`-Frontmatter.)
 
 Quelle: [Titel](https://www.youtube.com/watch?v=VIDEO_ID)
+
+*Im Original auf Englisch. Die Zitate haben wir übersetzt.*   ← nur bei fremdsprachiger Quelle, dann auch `originalsprache: en` im Frontmatter → „Sprachzeile“
 
 > [!info] Wer spricht?
 > **Name** — Kurzbeschreibung (Rolle, Expertise, Kontext)
@@ -692,6 +719,8 @@ aliases:
 > (2–4 Sätze: Worum geht es? Worauf lässt man sich ein? Erste Zeile entspricht dem `description:`-Frontmatter.)
 
 Quelle: [Titel](https://www.youtube.com/watch?v=VIDEO_ID)
+
+*Im Original auf Englisch. Die Zitate haben wir übersetzt.*   ← nur bei fremdsprachiger Quelle, dann auch `originalsprache: en` im Frontmatter → „Sprachzeile“
 
 > [!info] Wer spricht?
 > **Name** (*Geburtsjahr, Ort*) — Kernbeschreibung in einem Satz.

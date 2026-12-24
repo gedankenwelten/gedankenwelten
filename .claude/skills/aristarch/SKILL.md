@@ -135,6 +135,8 @@ f="<pfad>"; for k in "assets/.*banner" "^description:" "^raetsel:" "\[!abstract\
   (→ `rules/gedankenwelten.md`, Pflicht-Checkliste)
 - **Sokrates-Fragen** (2–4 inline, `## Weiterdenken`), wo sie fehlen
 - **Zeitgeist:** `## Was seither geschah` mit Stand-Datum (→ `/moin` 3a)
+- **Sprachzeile** bei fremdsprachiger Quelle, dazu `originalsprache:` (→ `gedankenwelt`, „Sprachzeile“); am Transkript
+  nachsehen, woher unser Deutsch stammt
 - **Vita:** echte Videos statt Suchlinks, Werke mit ISBN, Notes-Liste aus dem Bestand, `raetsel:`
 - Kommt Substanz dazu (Was seither geschah, neue Abschnitte), wird `aktualisiert:` gebumpt;
   bei reiner Korrektur und bloßen Standard-Bausteinen (Banner, Wandspruch, description) nicht.
@@ -224,7 +226,7 @@ Kein Journal-Eintrag für eine reine Korrektur — es sei denn, ein Fehler hatte
 - [ ] Transkript (VTT bei Namen) bzw. Primärquellen bei der Vita
 - [ ] Zitate · Namen/Zahlen/Daten · Studien/DOIs · unsere Sätze · lebende Personen · Links · Bilder
 - [ ] Befundliste mit Schwere, Gesamturteil
-- [ ] Modernisierung angesprochen und nachgezogen (Banner → `/gedankenart`, description, Aufmacher, raetsel, Sokrates, Was seither geschah)
+- [ ] Modernisierung angesprochen und nachgezogen (Banner → `/gedankenart`, description, Aufmacher, raetsel, Sprachzeile, Sokrates, Was seither geschah)
 - [ ] Korrekturen nach Andreas' Ja, ohne `aktualisiert:`-Bump
 - [ ] Jede Korrektur quergeprüft (`korrektur_quer.py`): Note, Backlinks, Vitas
 - [ ] `link_pruefung.py --note` → Exit 0

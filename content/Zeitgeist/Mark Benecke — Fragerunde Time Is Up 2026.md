@@ -225,3 +225,7 @@ Wann Biomasse etwas über Vielfalt sagt und wann nicht, verhandeln die Krefelder
 ### → [[GoodNews/Good News - Gute Nachrichten November 2026|Good News — Gute Nachrichten November 2026]]
 
 Rapa Nui als Fall für Pöttingers Einwände gegen 30×30: Das Schutzgebiet führt ein Rat mit dem gewählten Meeresrat der Insel, und das neue Geld ist für Patrouillen bestimmt. Offen bleibt, wie lange ein Schutz hält, der an amerikanischem Stiftungsgeld ohne genannte Summe hängt.
+
+### → [[Denker/Carolin Emcke — Hoffnung in hoffnungslosen Zeiten#Der Schmerz, der nicht mehr hinnimmt|Carolin Emcke — Hoffnung in hoffnungslosen Zeiten]]
+
+Benecke stellt die Hoffnung jedem frei, Emcke will sie lernen. Beide achten auf denselben Moment, in dem jemand etwas nicht länger mitmachen will; bei Emcke gehört er zu den Quellen der Hoffnung.

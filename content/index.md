@@ -52,6 +52,10 @@ Die Gedankenwelten (luc)
 >
 > Feminismus heißt für sie, dass Schwache als Schwache geachtet werden. Die Soziologin Chizuko Ueno fragt, wozu es mehr Frauen an der Spitze braucht und wer dann die Sorge übernimmt.
 
+> **24.12.** — [[Denker/Carolin Emcke — Hoffnung in hoffnungslosen Zeiten|Carolin Emcke — Hoffnung in hoffnungslosen Zeiten]]
+>
+> Zwanzig Fabelwesen, nach Wahrscheinlichkeit geordnet: Carolin Emcke übt mit ihrem Publikum, das Unmögliche zu denken, und nennt das Hoffnung.
+
 > **24.12.** — [[Denker/Ailton Krenak — Die Erde bewohnen|Ailton Krenak — Die Erde bewohnen]]
 >
 > Der Fluss ist ein Großvater, die Stadt eine Ruine des Waldes, und immer trägt jemand die Steine. Ailton Krenak fragt in Paris, ob wir Bürger des Waldes werden können.
@@ -64,11 +68,7 @@ Die Gedankenwelten (luc)
 >
 > Wie überleben wir einander? Liya Yu baut den Gesellschaftsvertrag neu, mit Hobbes und für Gehirne, die im anderen jederzeit den Menschen übersehen können.
 
-> **23.12.** — [[Denker/Paul Klee — Schoepferische Konfession|Paul Klee — Schöpferische Konfession]]
->
-> „Kunst gibt nicht das Sichtbare wieder, sondern macht sichtbar“: Paul Klees Text von 1920, ganz gelesen. Eine Linie geht wandern, vor dem Bild steht ein Stuhl, und 1937 hängt er am Pranger.
-
-> → *10 weitere in* [[Denker]]
+> → *11 weitere in* [[Denker]]
 
 ### Panorama
 
@@ -92,7 +92,7 @@ Die Gedankenwelten (luc)
 >
 > Vom Willen zur Tat: Woran bleibt eine Demokratie hängen, wer berät und wer entscheidet, muss sie langsam sein, was kostet ein gebrochenes Versprechen, wer bewacht die Handelnden, und mit wem fängt sie nach einer Diktatur neu an? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
 
-> → *27 weitere in* [[Panorama]]
+> → *28 weitere in* [[Panorama]]
 
 ### Geistesblitz
 

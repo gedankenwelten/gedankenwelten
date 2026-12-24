@@ -3147,7 +3147,17 @@ tags:
 | **Notiz** | [[Good News - Gute Nachrichten Mai 2026]] |
 | **Transkript** | `Gedankenwelten/Transkripte/GoodNews_May_Transkript.txt` |
 
-# Quellen & Links
+# Quellen & Links## Carolin Emcke — Hoffnung in hoffnungslosen Zeiten (Streitraum, 2026)
+
+| | |
+|---|---|
+| **Rede** | [Streitraum: »Hoffnung in hoffnungslosen Zeiten«](https://www.youtube.com/watch?v=LnfVrm8lHEQ) (Schaubühne Berlin, 25.10.2026, 50 Min.) |
+| **Zum Förderende** | [Schaubühne](https://www.schaubuehne.de/de/presse/streitraum-an-der-schaubuehne-steht-vor-dem-aus.html) · [Tagesschau, 12.11.2026](https://www.tagesschau.de/inland/innenpolitik/bundeszentrale-fuer-politische-bildung-ausrichtung-100.html) · [FragDenStaat](https://fragdenstaat.de/anfrage/foerderstopp-streitraum/) |
+| **Forschung** | [Geiger u. a. 2023](https://doi.org/10.3389/fpsyg.2023.1139427) · [van Zomeren u. a. 2019](https://doi.org/10.1016/j.gloenvcha.2019.04.003) · [Eckerle u. a. 2026](https://doi.org/10.1016/j.jenvp.2026.103179) · [Shtulman & Morgan 2017](https://doi.org/10.3758/s13423-016-1206-3) |
+| **Notiz** | [[Denker/Carolin Emcke — Hoffnung in hoffnungslosen Zeiten]] · [[DenkerVita/Carolin Emcke]] · [[Panorama/Was ist Hoffnung]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Emcke_Hoffnung_Streitraum_Transkript.txt` |
+
+
 
 ## Der Dara — Merz plant 72-Stunden-Arbeitswoche
 

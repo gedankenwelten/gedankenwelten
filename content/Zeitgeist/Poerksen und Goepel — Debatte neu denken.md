@@ -231,3 +231,7 @@ Auf dem re:publica-Panel verlangt der CDU-Abgeordnete Johannes Volkmann, den „
 ### → [[GoodNews/Good News - Wenn du glaubst die Welt geht unter|Good News — Wenn du glaubst, die Welt geht unter]]
 
 Freddy Leppins Bloomberg-Gizmodo-Beispiel zeigt Watzlawicks Wirklichkeit zweiter Ordnung im Alltag der Schlagzeilen; die Nachbesprechung dort schränkt den Polarisierungsmythos für Teile Europas ein.
+
+### → [[Denker/Carolin Emcke — Hoffnung in hoffnungslosen Zeiten#Gemacht, also umkehrbar|Carolin Emcke — Hoffnung in hoffnungslosen Zeiten]]
+
+Emcke beschreibt die sozialen Medien als Spiegelkabinett, das immer nur das Eigene zeigt. Pörksens Filterclash widerspricht ihr, und die Forschung liegt dazwischen.

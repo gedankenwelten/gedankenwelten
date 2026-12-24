@@ -338,6 +338,7 @@ Bevor Aristoteles die Note als fertig betrachtet:
 □ Frontmatter `description:` gesetzt (philosophischer Einzeiler, ~120–180 Z., Kern statt „In diesem Vortrag…")?
 □ Frontmatter `aktualisiert: <heute>` gesetzt?
 □ Aufmacher-Callout `> [!abstract] Worum es geht` direkt unter der `#`-Überschrift, vor `Quelle:` (2–4 Sätze, bei Bedarf mehr)?
+□ Fremdsprachige Quelle: Sprachzeile unter `Quelle:` und `originalsprache:` im Frontmatter (→ gedankenwelt, „Sprachzeile“)?
 ```
 
 > **Aufmacher (Pflicht, ganz oben):** Direkt nach der `# Überschrift`, **vor** der

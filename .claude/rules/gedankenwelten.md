@@ -86,6 +86,9 @@ Gedankenwelten/
 >    war. Verbindungssätze haben keine Vorlage und altern still; beim Umschreiben ist es am billigsten, sie
 >    einmal mitzulesen.
 >
+> 8. **Sprachzeile nachziehen** (seit 24.12.2026): Ist die Quelle fremdsprachig, steht unter `Quelle:`, in welcher Sprache
+>    das Original ist und woher unser Deutsch kommt. Wortlaut und Grund → `gedankenwelt`-Skill, „Sprachzeile“.
+>
 > **Wann:** beim Modernisieren und Nachschärfen, bei Vertiefungen (heraklit), bei Panoramen und Vitas, also
 > überall, wo eigene Sätze umgeschrieben werden. **Nicht** bei reinen Korrekturen (aristarch, Tippfehler,
 > Namen). Er ersetzt weder Transkript noch Faktencheck: Einen Fehler, der vorher und nachher gleich dasteht,

@@ -416,6 +416,10 @@ Neun Monate später ist das Buch zum Phönix erschienen, und Kehnel erzählt bei
 
 Wer spricht für die, die nicht selbst sprechen können? Bei Kehnel sind es die Nachkommen, hier Flüsse, Wälder und Wellen (unsere Brücke).
 
+### → [[Denker/Carolin Emcke — Hoffnung in hoffnungslosen Zeiten#Zwanzig Wesen, die es nicht gibt|Carolin Emcke — Hoffnung in hoffnungslosen Zeiten]]
+
+Zwei Übungen im Möglichkeitssinn: Kehnel sucht ihn in der Vergangenheit, Emcke lässt ihr Publikum Fabelwesen nach Wahrscheinlichkeit ordnen.
+
 ---
 
 ## Weiterdenken

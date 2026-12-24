@@ -256,6 +256,12 @@ Philipp Blom zieht dieselbe Linie von der Vorkriegszeit in die Gegenwart und fin
 
 Zachariah findet die Wurzel des antikolonialen Nationalismus wie Mishra in der deutschen Romantik, bei Herder und Fichte, liest die Aufklärung aber als das, was die Linke verteidigen muss, nicht als Besitz einer Minderheit.
 
+### → [[Denker/Carolin Emcke — Hoffnung in hoffnungslosen Zeiten#Das ewige Gestern|Carolin Emcke — Hoffnung in hoffnungslosen Zeiten]]
+
+Emcke liest das Ressentiment mit Cynthia Fleury als Kränkung, die sich selbst wiederkäut. Mishra fragt nach dem gebrochenen Versprechen, mit dem sie begann.
+
+---
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

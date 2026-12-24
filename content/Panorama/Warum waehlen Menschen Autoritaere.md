@@ -493,6 +493,10 @@ Die Jahre davor: Beschämung, Herkunft und Mitsprache in der Schule — wer dort
 
 Am 8. Dezember 2026 wird in Sachsen-Anhalt der erste AfD-Ministerpräsident gewählt, mit fünf Stimmen über die eigene Fraktion hinaus. Tilo Jung erinnert an Anhalt 1932, Albrecht von Lucke hält den Weimar-Vergleich für schwach; die Frage, wie Konservative mit der radikalen Rechten umgehen (→ Was lehrt Weimar?), stellt sich hier an einem Fall.
 
+### → [[Panorama/Was ist Hoffnung|Was ist Hoffnung?]]
+
+Wenn eine Demokratie keine gemeinsame Zukunft mehr beschreibt, bekommt Zulauf, wer die Vergangenheit verspricht. Dort stehen die Stimmen, die nach Bildern einer anderen Welt suchen, und die, die ihnen misstrauen.
+
 ---
 
 ## Weiterdenken

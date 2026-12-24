@@ -270,6 +270,9 @@ Ricœur wählt 1993 ausdrücklich Arendts Natalität gegen Heideggers Sein zum T
 
 In *Vita activa* fand Arendt ihre Hoffnung für die Welt am schönsten in den Weihnachtsoratorien ausgedrückt: „Uns ist ein Kind geboren.“ Die Musikwissenschaftlerin Silke Leopold hört in Bachs Oratorium auf die, denen das zuerst gesagt wird.
 
+### → [[Denker/Carolin Emcke — Hoffnung in hoffnungslosen Zeiten#Begabt zum Umweg|Carolin Emcke — Hoffnung in hoffnungslosen Zeiten]]
+
+Emcke stützt ihre erste Quelle der Hoffnung auf Arendts Begabung zum Neuanfang und holt sie in den Alltag, zu Fehlern, Zufällen und Umwegen. In *Vita activa* steht das Wort, um das es ihr geht, schon da: Was nicht zu erwarten ist, darf doch erhofft werden.
 
 ---
 

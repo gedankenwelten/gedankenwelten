@@ -323,6 +323,10 @@ Die Bilanz, mit der Sánchez antrat, haben wir an anderer Stelle nachgerechnet: 
 - [[Panorama/Warum waehlen Menschen Autoritaere#Materieller Kern oder Einstellung?|Warum wählen Menschen Autoritäre?]] — Das Panorama fragt, ob Not oder Haltung autoritär wählen lässt, und führt die Mietstudie schon als Beleg, dass das Materielle über den eigenen Platz wirkt; Spanien ist ein Fall, in dem die Miete und das Lager zusammenkommen (so unsere Lesart).
 - [[Panorama/Schoener Wohnen#Warum ist Wohnen so teuer geworden?|Schöner Wohnen]] — Tilo Jung sagt dort über Deutschland fast Raymond Torres' Satz, das BIP wachse und bei den meisten komme nichts an, sucht die Ursache aber beim Eigentum an Immobilien statt beim fehlenden Wohnraum; unter „Enteignen, regulieren oder bauen?“ steht Kataloniens Mietregulierung ab 2020 mit einem freundlicheren Befund als die erste Auswertung zum Gesetz von 2023, die diese Note zitiert.
 
+### → [[Denker/Carolin Emcke — Hoffnung in hoffnungslosen Zeiten#Der Schmerz, der nicht mehr hinnimmt|Carolin Emcke — Hoffnung in hoffnungslosen Zeiten]]
+
+In Berlin nennt Emcke die Proteste für die geräumte Rentnerin aus Madrid als Beispiel dafür, woraus Hoffnung entsteht. Der Faktencheck dort erzählt, wie es mit der Wohnung ausging.
+
 ---
 
 ## Weiterdenken

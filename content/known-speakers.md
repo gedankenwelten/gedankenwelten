@@ -69,6 +69,9 @@ tags: [meta]
 ## Barbara Prainsack
 **Status:** ✓ Vollanalyse — [[DenkerVita/Barbara Prainsack]]
 
+## Carolin Emcke
+**Status:** ✓ Vollanalyse → [[DenkerVita/Carolin Emcke]]
+
 ## Ernst Gelegs
 **Status:** ✓ Vollanalyse → [[DenkerVita/Ernst Gelegs]]
 

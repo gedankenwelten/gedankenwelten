@@ -273,6 +273,10 @@ Daths lange Kette unsichtbarer Arbeit und Kurts künstliche Knappheit: Wer sein 
 
 Feinbergs Nowheresville in der Medizin: Henrietta Lacks' Zellen wurden großzügig geteilt, aber die Frau, von der sie stammten, hatte kein Recht, gefragt zu werden.
 
+### → [[Panorama/Was ist Hoffnung|Was ist Hoffnung?]]
+
+Carolin Emcke verlangt von denen, die etwas ändern wollen, Großherzigkeit miteinander. Dort geht es darum, was sie überhaupt anfangen lässt.
+
 ---
 
 ## Weiterdenken
