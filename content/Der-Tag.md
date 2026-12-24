@@ -40,6 +40,14 @@ Am 26. Dezember 1734 erklang in Leipzig zum ersten Mal die zweite Kantate von Ba
 - [[Silke Leopold — Bachs Weihnachtsoratorium]]
 - [[Platon — Das Höhlengleichnis]] — auch hier tut das Licht zuerst weh
 
+## 2026-12-25 · Weihnachtsfrieden 1914
+
+Spät am Heiligabend 1914 hörten britische Soldaten in Flandern, wie im Graben gegenüber gesungen wurde, und sahen Laternen und kleine Tannenbäume. Am Weihnachtstag trafen sich beide Seiten im Niemandsland, tauschten Geschenke und begruben ihre Toten. Das geschah nicht überall, und Anfang 1915 verbot die deutsche Heeresleitung solche Treffen. Was bringt Menschen dazu, im Feind wieder jemanden zu sehen, und warum hielt es nicht?
+
+- [[Simone Weil — Die Ilias oder das Poem der Gewalt]]
+- [[Liya Yu — Dehumanisierung und Rehumanisierung]]
+- [[ZDF — Wehrdienst verweigern]]
+
 ## 2026-12-24 · Heiligabend
 
 In vielen polnischen Familien steht am Heiligen Abend ein Teller zu viel auf dem Tisch. Er ist für einen Gast, mit dem niemand rechnet, oder für die, die fehlen; woher der Brauch kommt, lässt sich schwer sagen. Manche Menschen decken das ganze Jahr für jemanden mit, den sie noch nicht kennen: in Frankfurt in einem Hof, in Stuttgart vor einer Kirche, nachts am Telefon. Und in der Schweiz hängt ein Mädchen aus Syrien Sterne an einen Christbaum, den es sich gewünscht hat. Wer hat einen Platz am Tisch?

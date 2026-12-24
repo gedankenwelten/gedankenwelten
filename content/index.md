@@ -44,7 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Rund 630.000 Vereine gibt es im Land. 551 Fragen zu ein paar davon haben einen Verdacht groß gemacht, der jetzt an allen hängt. Was ist dran, und was geriet dabei alles in einen Topf?
 
-> → *52 weitere in* [[Zeitgeist]]
+> → *48 weitere in* [[Zeitgeist]]
 
 ### Denker
 
@@ -116,7 +116,7 @@ Die Gedankenwelten (luc)
 >
 > In Frankfurt kochen Freiwillige aus gerettetem Gemüse für alle, die kommen, und bringen ihnen das Essen an den Tisch. Eine Reporterin hilft sieben Tage mit und lernt, wer hier wen satt macht.
 
-> → *6 weitere in* [[Kultur]]
+> → *5 weitere in* [[Kultur]]
 
 ### Panorama
 
@@ -164,7 +164,7 @@ Die Gedankenwelten (luc)
 >
 > 1938 hieß es in Prag „über uns ohne uns“. Diese Spur prüft an den Verhandlungen über die Ukraine, Venezuela und Taiwan, ob die Großen wieder den Rahmen ziehen, bevor die Betroffenen am Tisch sitzen.
 
-> → *6 weitere in* [[Spuren]]
+> → *3 weitere in* [[Spuren]]
 
 ### Gedanken
 
