@@ -188,3 +188,5 @@ Bärfuss' Satz „Die Wahrheit hat etwas Totalitäres“ ist die praktische Kurz
 ### → [[Wolfgang Huber — Bonhoeffer und die Wahrheit]]
 Siebzig Jahre nach Nietzsche denkt auch Bonhoeffer Wahrheit als Relation zwischen Fragendem, Antwortendem und Lage. Er verankert sie aber in einer Wirklichkeit, die eine Lüge zerstören kann.
 
+### → [[Dominik Finkelde — Lacan, Das Unbewusste ist Baltimore am fruehen Morgen|Dominik Finkelde — Lacan: Das Unbewusste ist Baltimore am frühen Morgen]]
+Die fünfte Vorlesung derselben Reihe. Nietzsche fragt, wie die Menschen zu ihren Wörtern kamen, Lacan, was die Wörter mit dem Kind machen, das in sie hineingeboren wird.

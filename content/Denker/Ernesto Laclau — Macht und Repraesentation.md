@@ -207,6 +207,10 @@ Münkler warnt: *„Wer sagt Volk, der hat eine Vorstellung eigentlich von autor
 
 Wie aus verstreuten Forderungen erst durch einen Repräsentanten ein „Wir“ wird, lässt sich am Morgen nach den US-Midterms 2026 beobachten. Theveßen sagt, Trump habe die Demokraten „eigenhändig“ erneuert. Röller sieht „starke Stränge, aber noch keine Einheit“ und wartet auf einen neuen Obama.
 
+### → [[Denker/Dominik Finkelde — Lacan, Das Unbewusste ist Baltimore am fruehen Morgen#Die Null, mit der es anfängt|Dominik Finkelde — Lacan: Das Unbewusste ist Baltimore am frühen Morgen]]
+
+Hier steht, woher der Mangel kommt, den Laclau in die Politik mitnimmt: Bei Lacan beginnt das Subjekt mit einer Leerstelle, und Finkelde nennt das sein Glück.
+
 ---
 
 ## Weiterdenken

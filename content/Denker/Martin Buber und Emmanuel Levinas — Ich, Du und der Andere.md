@@ -277,6 +277,10 @@ Ein Grazer Wiki-Gründer stellt 2026 Bubers Frage an Maschinen: Er spricht einen
 
 So unsere Einordnung: Bubers zwei Pole, die Gewissheit im Eigenen und die Achtung vor dem widersprechenden Fremden, zeigen sich hier im Kleinen und innerhalb einer Tradition. Drei junge Jüdinnen in Berlin, liberal, orthodox und säkular, widersprechen einander bei Ehe, Perücke und Rabbinerinnen und lassen einander gelten.
 
+### → [[Denker/Dominik Finkelde — Lacan, Das Unbewusste ist Baltimore am fruehen Morgen#Spaghetti und ein schlechtes Versteck|Dominik Finkelde — Lacan: Das Unbewusste ist Baltimore am frühen Morgen]]
+
+Auch bei Jacques Lacan entsteht das Ich am anderen, nur kühler. Sein großer Anderer ist eine Instanz, deren Wunsch man erfüllen will; Bubers Du ist eine Begegnung.
+
 ---
 
 ## Weiterdenken

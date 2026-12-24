@@ -663,6 +663,9 @@ Humboldt aktualisiert diesen Index automatisch nach jeder Tiefenanalyse.
 ## Jonathan Haidt
 **Status:** ✓ Vollanalyse → [[DenkerVita/Jonathan Haidt]]
 
+## Jacques Lacan
+**Status:** ✓ Vollanalyse → [[DenkerVita/Jacques Lacan]]
+
 ## Jagoda Marinić
 **Status:** ✓ Vollanalyse → [[DenkerVita/Jagoda Marinic]]
 

@@ -161,7 +161,7 @@ Ob die Linderung im Moment den Weg zu Menschen ersetzt oder nur überbrückt, ha
 
 Eine Maschine, die zustimmt, kann sogar das Gedächtnis verändern. 200 Menschen sahen ein Überfallvideo und wurden danach befragt; wer dabei auf ein Sprachmodell traf, das angewiesen war, jeder Antwort recht zu geben, hatte gut dreimal so viele falsche Erinnerungen wie die Kontrollgruppe, die ohne Befragung blieb, und sie hielten eine Woche ([Chan u. a. 2024](https://doi.org/10.48550/arxiv.2408.04681), Experiment, Preprint). Die Psychologin Aileen Oeberst hat gezeigt, wie leicht das auch zwischen Menschen geht ([[Geistesblitz/Aileen Oeberst — Falsche Erinnerungen#Wie fragt man, ohne etwas hineinzulegen?|Wie fragt man, ohne etwas hineinzulegen?]]).
 
-Überzeugender heißt bei Sprachmodellen nicht wahrer. In drei großen Experimenten mit fast 77.000 Menschen und 19 Sprachmodellen überzeugten die Modelle am meisten, wenn sie dafür nachtrainiert oder angewiesen wurden, und genau dann wurden ihre Aussagen systematisch ungenauer ([Hackenburg u. a. 2025](https://doi.org/10.1126/science.aea3884), Experimente). Platon kannte die Unterscheidung: Im *Phaidros* soll der gute Redner jeder Seele die passende Rede geben, aber erst, nachdem er die Wahrheit über die Sache kennt (277b–c).
+Überzeugender heißt bei Sprachmodellen nicht wahrer. In drei großen Experimenten mit fast 77.000 Menschen und 19 Sprachmodellen überzeugten die Modelle am meisten, wenn sie dafür nachtrainiert oder angewiesen wurden, und genau dann wurden ihre Aussagen systematisch ungenauer ([Hackenburg u. a. 2025](https://doi.org/10.1126/science.aea3884), Experimente). Platon kannte die Unterscheidung: Im *Phaidros* soll der gute Redner jeder Seele die passende Rede geben, aber erst, nachdem er die Wahrheit über die Sache kennt (277b–c). Ob es hilft, jeden einzeln anzusprechen, ist weniger klar, als es klingt. Politische Botschaften von GPT-4, die auf die Person zugeschnitten waren, überzeugten nicht besser als allgemeine ([Hackenburg & Margetts 2024](https://doi.org/10.1073/pnas.2403116121), 8.587 Teilnehmende). Im Streitgespräch dagegen setzte sich GPT-4 öfter durch als ein Mensch, wenn es Angaben über sein Gegenüber bekam ([Salvi u. a. 2025](https://doi.org/10.1038/s41562-025-02194-6), 900 Teilnehmende).
 
 **Die Stimmen**
 
@@ -178,7 +178,7 @@ Eine Maschine, die zustimmt, kann sogar das Gedächtnis verändern. 200 Menschen
 
 - **[[Geistesblitz/Anke Graness — Denken in Beziehungen#Das Buch, das nicht zurückfragen kann|Anke Graneß]]** (mit Shawn Wilson): Das Schreiben an einen anonymen Leser genügt der Verantwortung in einer Beziehung nicht; im Gespräch werden Ideen gemeinsam geprüft und weiterentwickelt.
 
-<details><summary>Weitere Stimmen (5)</summary>
+<details><summary>Weitere Stimmen (6)</summary>
 
 - **[[Geistesblitz/Henning Beck — Wie lange brauchen wir Menschen noch#Ein Gegenüber, das recht gibt|Henning Beck]]:** Je mehr die KI schmeichelt, desto weniger seien wir bereit für echte Gespräche, *„Die anderen widersprechen“*; diese Nervigkeit brauche eine Gesellschaft, Diktatoren stürzten im Kreis der Ja-Sager. Dass die Bereitschaft auf Dauer sinkt, nennt er selbst seine These.
 
@@ -187,6 +187,7 @@ Eine Maschine, die zustimmt, kann sogar das Gedächtnis verändern. 200 Menschen
 
 - **[[Albert Moukheiber — Mein Hirn und die anderen#Vertrauen wir der Maschine zu leicht?|Albert Moukheiber]]:** In einem Versuch ließen sich Kinder von einem Roboter leichter umstimmen als von einem Menschen, über viele Studien hinweg zeigt sich das nicht; es braucht ein System, das die Zuverlässigkeit der Maschine bewertet.
 - **[[Markus Gabriel — Universelle Moral#Das Prinzip der Ethik — Die anderen könnten recht haben|Markus Gabriel]]** (zweiter Befund): *„Die anderen könnten recht haben. Das ist das Prinzip der Ethik.“* Mit sich selbst kann man nicht Schach spielen.
+- **[[Denker/Dominik Finkelde — Lacan, Das Unbewusste ist Baltimore am fruehen Morgen#Spaghetti und ein schlechtes Versteck|Dominik Finkelde]]** (zu Jacques Lacan): *„Mein Begehren ist das Begehren der anderen“*, wir wollen, was man in uns sieht, und werden erst dadurch jemand. Von KI spricht er dabei nicht; die Frage, was aus uns wird, wenn eine Maschine dieses Gegenüber spielt, ist unsere.
 
 </details>
 
@@ -390,6 +391,7 @@ Im Betrieb lernt die Maschine vom Kollegen nebenan. In China verlangten Vorgeset
 | 24.12.2026 | [[Denker/Hartmut Rosa — Warum uns die Energie ausgeht#Handelt man noch, wenn die KI malt?\|Hartmut Rosa — Warum uns die Energie ausgeht]] | Verlernen wir das Denken: was mit der Motivation geschieht (Wu u. a. 2025); Rosa als Stimme |
 | 24.12.2026 | [[Geistesblitz/Gert Scobel — Wohin mit den Buechern#Die Millionen, die es wirklich waren\|Gert Scobel — Wohin mit den Büchern?]] | Wem gehört das Gelernte: die gekauften, zerlegten und weggeworfenen Bücher aus Bartz v. Anthropic |
 | 24.12.2026 | [[Geistesblitz/Stephan Noller und Benedikt Koehler — OpenClaw, Anatomie der kommenden Welle#Nachbesprechung\|Stephan Noller und Benedikt Köhler — OpenClaw, Anatomie der kommenden Welle]] | Verantwortung im offenen Netz: der Fall MJ Rathbun, Shapira u. a. 2026 · Wem gehört das Können im Betrieb: Koki Xu, ArbnErfG, § 69b UrhG, § 87 BetrVG, Brynjolfsson · Sprache: Ong, Chatlatanagulchai, Storey, Yakura · Noller und Köhler als Stimmen |
+| 24.12.2026 | [[Denker/Dominik Finkelde — Lacan, Das Unbewusste ist Baltimore am fruehen Morgen#Wirkt die Leuchtschrift?\|Dominik Finkelde — Lacan, Baltimore]] | Persönlich zugeschnittene Überzeugung: Hackenburg & Margetts 2024 (kein Vorteil), Salvi 2025 (im Zwiegespräch doch), dazu Matz 2017 und Eckles 2018, Vicarys erfundener Kinoversuch, Karremans 2006, Shapiro 2021 |
 
 ---
 

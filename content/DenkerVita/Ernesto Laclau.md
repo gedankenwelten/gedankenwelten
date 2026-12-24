@@ -100,6 +100,7 @@ Er war nie ein Kommunist, sondern intellectual leftist, der radikale demokratisc
 - [[DenkerVita/Wendy Brown]] — Laclau zeigt, dass „Demokratie" und „Freiheit" umkämpft werden müssen. Brown zeigt, wie der Neoliberalismus diesen Kampf stillstellt, indem er demokratische Vernunft durch Marktvernunft ersetzt und den *demos* in Humankapital verwandelt. Ihre Diagnose erklärt, warum ein linker Populismus nach Laclaus Bauplan heute so schwer zu mobilisieren ist.
 - [[DenkerVita/Michel Foucault]] — Verwandt und grundverschieden. Foucault beschreibt Diskurse als Machtnetze, die Subjekte hervorbringen und normalisieren. Laclau beharrt darauf, dass kein Diskurs sich je schließt: Die Leerstelle verhindert die totale Normalisierung und hält jede Ordnung anfechtbar. Macht als diffuses Netz gegen Macht als umkämpfte, vorläufige Fixierung.
 - [[DenkerVita/Jok Madut Jok]] — Jok zeigt Laclaus Theorie im Südsudan. Die Führer schmieden ihre ethnische Basis erst zum Kampfkollektiv, Ethnizität ist ihr Werkzeug und nicht die Ursache des Krieges. Auch Joks Gegenentwurf, ein „Wir jenseits der Stammeslinie", wäre in Laclaus Begriffen ein hegemonialer Akt: ein anderes Volk konstruieren.
+- [[DenkerVita/Jacques Lacan|Jacques Lacan]] — Von ihm hat Laclau den Mangel: Weil sich weder ein Mensch noch eine Gesellschaft ganz fixieren lässt, bleibt Raum zum Handeln.
 
 ---
 

@@ -292,7 +292,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Dirk von Petersdorff|Dirk von Petersdorff]]** — Literaturwissenschaftler, Lyriker; Freiheitsgewinn durch Wahrheitsverlust, Ironie, Leichtigkeit als historisches Lebensgefühl der 70er-90er
 
-**[[DenkerVita/Dominik Finkelde|Dominik Finkelde]]** — (Vollanalyse vorhanden, Details ausstehend)
+**[[DenkerVita/Dominik Finkelde|Dominik Finkelde]]** — Jesuit, Theaterautor und Philosophieprofessor in München; liest Lacan und Žižek als Philosophen und fragt, was vom Subjekt bleibt
 
 **[[DenkerVita/Dietmar Dath|Dietmar Dath]]** — Schriftsteller, Journalist und Übersetzer (*1970; Spex-Chefredakteur, FAZ), marxistischer Science-Fiction-Romancier; Verschwendung als Überschuss, Produktion statt bloßer Verteilung, Science Fiction als Denkmaschine; *Die Abschaffung der Arten*, *Maschinenwinter*, *Niegeschichte*, *Gentzen*
 
@@ -661,6 +661,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Irakli Khvedaguridze|Irakli Khvedaguridze]]** — Bergarzt in Tuschetien (Georgien), lebt als Einziger das ganze Jahr in seinem Geburtsdorf und reitet zu Hirten und Dorfbewohnern
 
 ## L
+
+**[[DenkerVita/Jacques Lacan|Jacques Lacan]]** — französischer Psychiater und Psychoanalytiker (1901–1981); las Freud mit der Sprachwissenschaft und fand das Innerste draußen, bei den anderen: Spiegelstadium, der große Andere, das Reale
 
 **[[DenkerVita/Hélène Landemore|Hélène Landemore]]** — Politische Theoretikerin (Yale); will gewählte Politik durch ausgeloste Bürgerversammlungen ergänzen oder ersetzen und arbeitete an Konventen in Frankreich und Connecticut mit
 

@@ -48,6 +48,10 @@ Die Gedankenwelten (luc)
 
 ### Denker
 
+> **24.12.** — [[Denker/Dominik Finkelde — Lacan, Das Unbewusste ist Baltimore am fruehen Morgen|Dominik Finkelde — Lacan: Das Unbewusste ist Baltimore am frühen Morgen]]
+>
+> Ein Fenster, Neonlicht, Verkehr. Lacan sieht hinaus und findet draußen, was wir innen suchen. Dominik Finkelde erklärt, wie das Unbewusste auf die Straße kam.
+
 > **24.12.** — [[Denker/Walther Ziegler — Spinoza in 60 Minuten|Walther Ziegler — Spinoza in 60 Minuten]]
 >
 > Gott ist die Natur, und sie kümmert sich nicht um uns. Trotzdem sollen wir sie lieben. Walther Ziegler erklärt Spinoza und fragt, warum Einstein an dessen Gott glaubte.
@@ -64,11 +68,7 @@ Die Gedankenwelten (luc)
 >
 > Wer sich empört, spricht immer auch über sich. Der Philosoph Philipp Hübl liest Moral als Spiel um Ansehen, nimmt sich selbst nicht aus und wirbt am Ende für ein bieder klingendes Wort: Bescheidenheit.
 
-> **24.12.** — [[Denker/Carolin Emcke — Hoffnung in hoffnungslosen Zeiten|Carolin Emcke — Hoffnung in hoffnungslosen Zeiten]]
->
-> Zwanzig Fabelwesen, nach Wahrscheinlichkeit geordnet: Carolin Emcke übt mit ihrem Publikum, das Unmögliche zu denken, und nennt das Hoffnung.
-
-> → *16 weitere in* [[Denker]]
+> → *17 weitere in* [[Denker]]
 
 ### Geistesblitz
 

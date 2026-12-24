@@ -184,6 +184,7 @@ Ricœur war kein Parteiphilosoph, aber auch nie unpolitisch. Der Einstieg kam fr
 - [[DenkerVita/Dietrich Bonhoeffer]] — Ricœurs Tragik des Handelns, die Wahl zwischen dem Übel und dem Schlimmeren, für die es keine Regel gibt, hat bei Bonhoeffer ihren schwersten Fall: den Pazifisten im Umfeld eines Attentats, der die Spannung in den Begriff der Schuldübernahme legt. Beide verorten die Wahrheit in Beziehungen; der Lügner verrät bei Ricœur den anderen und die Sprache, bei Bonhoeffer zerstört die Lüge Wirklichkeit.
 - [[DenkerVita/Albert Camus|Albert Camus]] — Jahrgang 1913 wie Ricœur, und auch er verlor den Vater im Ersten Weltkrieg. Im Algerienkrieg standen beide zwischen den Fronten, beide ehrlich über das, was sie nicht lösen konnten. Ricœur geht durch die Wüste der Kritik, um wieder angesprochen zu werden; Camus hält das Schweigen der Welt aus, ohne auf eine Antwort zu warten.
 - [[DenkerVita/Friedrich Nietzsche|Friedrich Nietzsche]] — Neben Marx und Freud einer der drei „Meister des Verdachts“ aus dem Freud-Buch von 1965. Ricœur hält ihre Kritik für unumgänglich und fragt, wie man nach dem Entlarven wieder zuhören lernt.
+- [[DenkerVita/Jacques Lacan|Jacques Lacan]] — Ricœur saß jahrelang in seinem Seminar und behandelte ihn im Freud-Buch dann nicht. Lacan nahm es ihm dauerhaft übel.
 
 ---
 

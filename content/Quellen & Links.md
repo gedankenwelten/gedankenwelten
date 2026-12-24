@@ -6,6 +6,18 @@ tags:
   - links
 ---
 
+## Dominik Finkelde — Jacques Lacan: Das Unbewusste ist Baltimore am frühen Morgen
+
+| | |
+|---|---|
+| **Vorlesung** | [5. Vorlesung, Philosophie der Neuesten Zeit, SS 2026](https://www.youtube.com/watch?v=VmX5UzjvMJk) (Hochschule für Philosophie München, 1 Std. 13 Min.) |
+| **Lacans Vortrag** | [Of Structure as the Inmixing of an Otherness](https://www.lacan.com/hotel.htm) (Baltimore 1966, englisch) · [deutsch von Dominik Finkelde](https://www.matthes-seitz-berlin.de/buch/struktur.-andersheit.-subjektkonstitution.html) (August Verlag, 2015) |
+| **Zum Nachprüfen** | [Frege, *Die Grundlagen der Arithmetik*](https://www.gutenberg.org/ebooks/48312) · [Sokal 1996](https://physics.nyu.edu/faculty/sokal/transgress_v2/transgress_v2_singlefile.html) · [Billig 2006](https://doi.org/10.1177/0263276406066367) · [Moll & Khalulyan 2017](https://doi.org/10.1080/15248372.2016.1243116) · [Stanford Encyclopedia: Lacan](https://plato.stanford.edu/entries/lacan/) |
+| **Notiz** | [[Denker/Dominik Finkelde — Lacan, Das Unbewusste ist Baltimore am fruehen Morgen]] · [[DenkerVita/Jacques Lacan]] · [[DenkerVita/Dominik Finkelde]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Finkelde_Lacan_Baltimore_Transkript.txt` |
+
+---
+
 ## Jana Hensel und Heinz Bude — Die gekränkte Gesellschaft (Schaubühne 2026)
 
 | | |

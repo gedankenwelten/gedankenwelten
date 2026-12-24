@@ -294,6 +294,10 @@ Der Soziologe Norbert Elias übernimmt das Über-Ich und gibt ihm, so lesen wir 
 
 Der Psychoanalytiker Erich Fromm hält 1973 drei Begriffe für den Kern der Psychoanalyse, das Unbewusste, den Widerstand und die Übertragung, und nennt das seine persönliche Auffassung. Die Übertragung sieht er auch außerhalb der Behandlung am Werk, in der Verliebtheit und in der Begeisterung für politische Führer.
 
+### → [[Denker/Dominik Finkelde — Lacan, Das Unbewusste ist Baltimore am fruehen Morgen#Wie eine Sprache|Dominik Finkelde — Lacan: Das Unbewusste ist Baltimore am frühen Morgen]]
+
+Was Freud in Trieben und Energien dachte, las Lacan als Sprache. Der Philosoph Dominik Finkelde erklärt, warum er das Unbewusste auf der Straße sucht und nicht im Keller. Was gegen Lacan spricht, steht dabei.
+
 ---
 
 ## Weiterdenken

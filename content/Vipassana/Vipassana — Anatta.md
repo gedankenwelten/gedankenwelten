@@ -173,6 +173,10 @@ In der Kyoto-Schule führt der Weg aus dem einzelnen Ich zu einem größeren, wa
 
 Auch bei Benjamin Andrae bleibt niemand durch die Zeit derselbe. Er lässt aber jede neue Person alle früheren als Teile enthalten, wie Kreise im Wasser. Goenka fragt nach dem einen Bläschen, das ich wäre, und es ist schon weg.
 
+### → [[Denker/Dominik Finkelde — Lacan, Das Unbewusste ist Baltimore am fruehen Morgen#Kein festes Ich, drei Wege dorthin|Dominik Finkelde — Lacan: Das Unbewusste ist Baltimore am frühen Morgen]]
+
+Auch Jacques Lacan fand kein festes Ich, auf dem Weg über das Sprechen statt über den Körper. Finkelde grenzt ihn ausdrücklich vom Buddhismus ab. In der Nachbesprechung stehen beide neben einem Laborversuch, in dem Menschen eine Wahl begründen, die sie nie getroffen haben.
+
 ---
 
 ## Weiterdenken
