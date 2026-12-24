@@ -224,6 +224,10 @@ Brown und Demirović/Lorey nutzen denselben Foucault-Begriff — aber von versch
 
 Loreys Figur der Freiheit als Köder bekommt belegte Fälle aus dem Alltag, Keep America Beautiful, BP und Coca-Cola, und mit i-frame und s-frame eine Unterscheidung aus der Verhaltensforschung.
 
+### → [[Denker/Wendy Brown — Wenn Menschen Kapital werden#Was bei Foucault steht|Wendy Brown — Wenn Menschen Kapital werden]]
+
+Dieselben Vorlesungen, am Text nachgelesen: Der „Unternehmer seiner selbst“ steht bei Foucault, die Warnung davor, jeden Menschen für einen ökonomischen zu halten, auch. Brown geht an dieser Stelle weiter als er.
+
 ### → [[Thomas Biebricher — Die Krise der Konservativen]]
 
 Biebricher kam über Foucaults Vorlesungen und den Freiburger Ordoliberalismus zur Neoliberalismus-Forschung. Er erinnert daran, dass man Foucault früher als Gegner der Identitätspolitik las, nicht als ihren Gewährsmann.

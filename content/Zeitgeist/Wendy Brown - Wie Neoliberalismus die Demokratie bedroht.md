@@ -350,6 +350,11 @@ Brown sagt, die Klassiker hätten den Staat nie zum Markt machen wollen. Die Ök
 
 Gut drei Jahre später saß der Journalist Anand Giridharadas bei demselben Gastgeber und sagte es knapper: Die Reichen nutzten für ihre Weltverbesserung ungern die Demokratie, weil sie dort nur eine Stimme haben.
 
+### → [[Denker/Wendy Brown — Wenn Menschen Kapital werden|Wendy Brown — Wenn Menschen Kapital werden]]
+
+Der lange Vortrag zum selben Buch, acht Monate früher. Er füllt aus, was hier nur anklingt: wie der Mensch zum Humankapital wird, was davon bei Foucault steht, das Urteil *Citizens United* und eine Fragerunde, in der Brown die Grenzen ihrer Diagnose zieht.
+
+
 ---
 
 ## Weiterdenken

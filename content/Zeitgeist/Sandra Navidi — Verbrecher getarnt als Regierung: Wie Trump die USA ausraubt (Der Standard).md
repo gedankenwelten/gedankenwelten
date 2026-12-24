@@ -290,6 +290,10 @@ Navidi zeigt das US-Extremszenario dessen, was Studio Bonn als Demokratiegefahr 
 
 Holy Koolaid erklärt die ideologische Infrastruktur (Exzeptionalismus, Land-of-the-Free-Mythos), die verhindert, dass die Bevölkerung Navidis dokumentierten Ausplünderungsmechanismus als systemisches Problem erkennt — nicht als individuellen Skandal.
 
+### → [[Denker/Wendy Brown — Wenn Menschen Kapital werden#Wenn Rede Kapital ist|Wendy Brown — Wenn Menschen Kapital werden]]
+
+Dasselbe Urteil, vor Trump gelesen. Brown fragt weniger, wer sich mit dem Geld etwas kauft, als was aus dem Bürger wird, wenn Rede wie Kapital behandelt wird; die Nachbesprechung dort trägt zusammen, was die Forschung über Geld und Wahlen weiß.
+
 ### → [[Zeitgeist/Cathryn Cluever Ashbrook - Der amerikanische Weckruf]]
 
 Derselbe Befund von der zweiten deutsch-amerikanischen Innensicht — Clüver Ashbrook nennt die legalisierte Selbstbereicherung „plutokratischen Populismus“ und beschreibt dieselbe Norm-Bruch-Mechanik, die Navidi vom Finanzplatz her seziert.

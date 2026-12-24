@@ -502,6 +502,11 @@ Walther Ziegler erzählt denselben Spinoza vom anderen Ende her. Bei Hampe bilde
 
 Wolfgang M. Schmitt spielt auf einer Bühne in Essen Hampes Satz vom „technischen Aberglauben“ ein. Stefan Schulz macht daraus eine Sorge: dass politische, wirtschaftliche und religiöse Macht in denselben Händen landen.
 
+### → [[Denker/Wendy Brown — Wenn Menschen Kapital werden#Was ist ein Studium wert?|Wendy Brown — Wenn Menschen Kapital werden]]
+
+Das Ranking, auf das Hampe die Hochschulen schauen sah, ist in den USA inzwischen Gesetz: Studiengänge, deren Absolventen zu wenig verdienen, verlieren die Bundeskredite. Brown hatte 2014 vor so etwas gewarnt.
+
+
 ---
 
 ## Weiterdenken

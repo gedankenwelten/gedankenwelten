@@ -60,15 +60,15 @@ Die Gedankenwelten (luc)
 >
 > Eine Rosenknospe im Morgenlicht, und niemand bemerkt sie. Benjamin Schramm erklärt mit Erich Fromm, wie eine Gesellschaft aussiebt, was ihre Menschen merken dürfen.
 
+> **24.12.** — [[Denker/Wendy Brown — Wenn Menschen Kapital werden|Wendy Brown — Wenn Menschen Kapital werden]]
+>
+> Eine Studentin übersetzt umsonst, für ihr Profil. Wendy Brown fragt, was einer Demokratie geschieht, wenn Bürger, Staat und Rede sich wie Kapital verhalten.
+
 > **24.12.** — [[Denker/Hartmut Rosa — Warum uns die Energie ausgeht|Hartmut Rosa — Warum uns die Energie ausgeht]]
 >
 > Eine Scheibe Wurst mehr, ein zugedrücktes Auge: Hartmut Rosa sucht die verlorene Energie nicht im Wellnessurlaub. Er findet sie dort, wo jemand noch entscheiden darf.
 
-> **24.12.** — [[Denker/Chizuko Ueno — Was Frauen im Weg steht|Chizuko Ueno — Was Frauen im Weg steht]]
->
-> Feminismus heißt für sie, dass Schwache als Schwache geachtet werden. Die Soziologin Chizuko Ueno fragt, wozu es mehr Frauen an der Spitze braucht und wer dann die Sorge übernimmt.
-
-> → *20 weitere in* [[Denker]]
+> → *21 weitere in* [[Denker]]
 
 ### Geistesblitz
 

@@ -136,4 +136,5 @@ Sein Spätwerk interessierte sich für liberale Gouvernementalität und wurde �
 - [[scobel — Foucault Aufklaerung als Haltung]] — Foucaults Aufklärungsessay: Unmündigkeit, Befreier-Paradox, Aufklärung als tägliche Haltung
 - [[Denker/Abdolkarim Soroush — Reformation des Glaubens von innen|Abdolkarim Soroush — Reformation des Glaubens von innen]] — Soroushs Qabz va Bast als islamisches Äquivalent zu Foucaults Machtanalytik des Diskurses: Wer das Verstehen kontrolliert, kontrolliert die Religion
 - [[Walther Ziegler — Foucault in 60 Minuten]] — Foucaults Frühwerk kompakt: Panoptikum, Wahnsinn und Gesellschaft, Episteme, Dispositiv und Tod des Subjekts
+- [[Denker/Wendy Brown — Wenn Menschen Kapital werden#Was bei Foucault steht|Wendy Brown — Wenn Menschen Kapital werden]] — wo Brown sich auf die *Geburt der Biopolitik* stützt und wo sie über Foucault hinausgeht
 - [[Demirovic und Lorey — Foucaults Gouvernementalitaet]] — Foucaults Mittelwerk: Gouvernementalität als Regierungskunst, Neoliberalismus als antifaschistische Selbstbegrenzung, Humankapital und Prekarisierung — tl;dr Podcast #51 mit Isabell Lorey

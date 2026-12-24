@@ -283,6 +283,11 @@ Wir werden gesprochen, sagt Simanowski, und haben doch eine Beziehung zu dem, wa
 
 Die Gewinner mieden die Demokratie, weil sie dort nur eine Stimme haben, sagt Giridharadas. Altmans Angebot von fünf Prozent ohne Mitsprache lässt sich mit diesem Satz lesen, das ist unsere Brücke: Geld ja, Stimme nein.
 
+### → [[Denker/Wendy Brown — Wenn Menschen Kapital werden#Ein Ehrenamt fürs Profil|Wendy Brown — Wenn Menschen Kapital werden]]
+
+Eine Studentin übersetzt umsonst für ihr LinkedIn-Profil. Für Brown verhält sie sich wie Kapital, ohne es zu merken. Das ist, so unsere Brücke, ein weiteres der kleinen Geschäfte, von denen Klein erzählt.
+
+
 ---
 
 ## Weiterdenken
