@@ -6,6 +6,17 @@ tags:
   - links
 ---
 
+## Die Anstalt LIVE — Nach oben treten (ZDF Satire, re:publica 2026)
+
+| | |
+|---|---|
+| **Podium / Video** | [Wie schafft man es, nach oben zu treten?](https://www.youtube.com/watch?v=iAi4am7fKJY) (19.05.2026, 75 Min.) |
+| **Was seither geschah** | [ZDF zur 100. Ausgabe](https://presseportal.zdf.de/pressemappe/default-20c900d8d1) · [offener Brief aus dem Fernsehrat](https://netzpolitik.org/2026/wir-halten-die-absage-fuer-einen-fehler/) · [DWDL-Interview](https://www.dwdl.de/interviews/107207/das_anstalttrio_fassungslos_unglaeubig_und_wuetend/) |
+| **Forschung** | [Burgers & Brugman 2021](https://doi.org/10.1177/00936502211032100) (Meta-Analyse zu Satire) |
+| **Notiz** | [[Zeitgeist/Die Anstalt LIVE — Nach oben treten]] |
+| **Viten** | [[DenkerVita/Dietrich Krauss]] · [[DenkerVita/Claus von Wagner]] · [[DenkerVita/Max Uthoff]] · [[DenkerVita/Maike Kühl]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Anstalt_LIVE_republica_Transkript.txt` |
+
 ## Wendy Brown — Wenn Menschen Kapital werden (C21, UW-Milwaukee 2014)
 
 | | |

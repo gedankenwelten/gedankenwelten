@@ -314,6 +314,10 @@ Die Anstalt-Nummer zu Uwe Krügers *Meinungsmacht* (2014) ging bis zum Bundesger
 
 Aus dem Bürgergeld ist seit Juli 2026 wieder die Grundsicherung geworden. [[MONITOR — Die neue Grundsicherung#Die Milliarden|MONITOR]] hat nachgesehen, was die Reform bisher spart, und die Mietkosten sollen als Nächstes an die Reihe kommen.
 
+### → [[Zeitgeist/Die Anstalt LIVE — Nach oben treten#Der Mann hinter der Wand|Die Anstalt LIVE — Nach oben treten]]
+
+Das Werkstattgespräch zu dieser Nummer. Die vier Macher erzählen, warum eine Figur im Sketch nicht wissen darf, was das Publikum lernen soll, und streiten darüber, ob man den Mann treffen soll oder den Mechanismus.
+
 ---
 
 ## Weiterdenken

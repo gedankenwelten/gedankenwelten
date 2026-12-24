@@ -220,8 +220,9 @@ Wie aus einem Befund eine Waffe wird, lässt sich an Krügers Dissertation verfo
 - **[[Topfvollgold — BILD und NIUS: Wie erfundene Geschichten Hass schüren#Keine Korrektur — und politische Konsequenzen|Topfvollgold zu BILD und NIUS]]:** BILD korrigiert nach über einer Woche, und die Korrektur geht nicht viral; bei NIUS fand Schönauer bis zum Video keine.
 - **[[Poerksen und Goepel — Debatte neu denken#Medienbildung und öffentlich-rechtlicher Rundfunk|Bernhard Pörksen]]:** Engagierte Objektivität statt Beliebigkeit, und Medienbildung nach finnischem Vorbild.
 
-<details><summary>Weitere Stimmen (6)</summary>
+<details><summary>Weitere Stimmen (7)</summary>
 
+- **[[Zeitgeist/Die Anstalt LIVE — Nach oben treten#Wohin tritt, wer nach oben tritt?|Dietrich Krauß]]:** Das Treten gegen „die da oben“ sei auch ein rechter Gestus geworden; Satire müsse sich fragen, wieweit sie ein System mit delegitimiert, „das auch seine Vorteile hat“.
 - **[[Immanuel Kant — Was ist Aufklärung?#Selbst denken, und sich dabei verlaufen|Immanuel Kant]]:** Selbst denken heißt, den Grund, aus dem man etwas glaubt, zur allgemeinen Regel machen zu können; dass es Rom gibt, darf auch wissen, wer nie dort war.
 - **[[Paul Ricoeur — Die zweite Naivitaet#4. Die zweite Naivität — Verdacht und Vertrauen|Paul Ricœur]]:** Die Meister des Verdachts, Marx, Nietzsche und Freud, sind unumgänglich, aber nicht genug; nach ihnen kommt eine zweite Naivität, ein Zuhören, das weiß, was es weiß, und sich trotzdem ansprechen lässt.
 - **[[Uwe Krueger — Mainstream und kritische Journalistik#Sachverhalt oder Deutung was die Kritik von 2014 über 2022 sagt|Uwe Krüger, neun Jahre später]]:** Seine Kritik an den Deutungen von 2014 hat Rückhalt bekommen, seine Sätze über Odessa und die Maidan-Schützen haben die Gerichte nur zum Teil bestätigt; wer daraus 2022 an den Tatsachen zweifelt, hat die Ebene gewechselt.
@@ -242,11 +243,14 @@ Die Fragen oben gelten den Nachrichten. Ein älterer Streit gilt dem, was zwisch
 
 Politisch aber formt Unterhaltung. In italienischen Gemeinden, die Berlusconis Mediaset früh empfingen, wurde 1994 eher Berlusconi gewählt, über fünf Wahlen hinweg, und wer als Kind viel davon sah, war als Erwachsener *„less cognitively sophisticated and civic-minded“* ([Durante, Pinotti & Tesei 2019](https://doi.org/10.1257/aer.20150958)). In Indonesien ging mit mehr Fernsehen die Teilnahme am Vereinsleben zurück ([Olken 2009](https://doi.org/10.1257/app.1.4.1)), und erzählende Unterhaltung verändert Einstellungen, wochenlang messbar ([Rahmani et al. 2025](https://doi.org/10.1017/bpp.2025.10010), Meta-Analyse). Das Weltbild färbt Fernsehen nur schwach ([Morgan & Shanahan 1997](https://doi.org/10.1080/23808985.1997.11678937), Meta-Analyse). Hier berührt die Frage die erste dieses Panoramas: Unterhaltung lenkt, ohne dass jemand lenken muss.
 
+Und Satire? Wer sie sieht, lernt etwa so viel wie aus gewöhnlichen Nachrichten; umgestimmt wird kaum jemand, und man tut das Gehörte leichter als Witz ab. Satire über ein Thema lehrt mehr, Satire über eine Person lehrt weniger und überzeugt stärker ([Burgers & Brugman 2021](https://doi.org/10.1177/00936502211032100), Meta-Analyse, fast nur US-Studien).
+
 **Die Stimmen**
 
 - **[[Edgar Morin — Das komplexe Denken#Gegen die Verachtung der Massen|Edgar Morin]]:** „Intellektuelle haben immer Angst um die Menschen“; Chaplin und Piaf werden in allen Schichten geliebt, und wer das nicht erklären kann, sperrt die Menschen in ihren Habitus.
 - **[[Walther Ziegler — Adorno in 60 Minuten#Kulturindustrie — Lachen als Betrug am Glück|Theodor W. Adorno]]:** „Fun ist ein Stahlbad“; die Kassenlogik gleicht den Geschmack an und macht das Vergnügen zum Einverständnis.
 - **[[Albert Moukheiber — Mein Hirn und die anderen#Wann viele klüger sind als einer|Albert Moukheiber]]:** Erzählt von Galton, der 1907 fand, dass die mittlere Schätzung einer Menge das Gewicht eines Ochsen fast genau traf.
+- **[[Zeitgeist/Die Anstalt LIVE — Nach oben treten#Ein Ortsverein in Ingolstadt|Claus von Wagner]]:** Verstand als Zwölfjähriger die Pointen im Kabarett nicht und las darum Zeitung; heute erzählen ihm Leute, die *Anstalt* habe sie politisiert.
 - **[[Rainer Mausfeld — Warum schweigen die Lämmer#Wo trägt die Medienkritik?|Rainer Mausfeld]]:** Meinungsmanagement auf Adornos Fundament: Ablenkung und Fragmentierung als Technik der Macht.
 - **[[Dietrich Bonhoeffer — Theorie der Dummheit#2. Dummheit als soziales Phänomen — das eigentliche Zentrum|Dietrich Bonhoeffer]]:** Dummheit ist keine Eigenschaft der Masse, sondern ein Zustand, in den Macht Menschen versetzt.
 
@@ -279,6 +283,7 @@ Politisch aber formt Unterhaltung. In italienischen Gemeinden, die Berlusconis M
 | 23.12.2026 | [[Zeitgeist/Martin Andree - Monopole zerstoeren unsere Demokratie#Wer misst Meinungsmacht?\|Martin Andree — Monopole zerstören unsere Demokratie]] | Wem gehört die Öffentlichkeit? Medienvielfaltsmonitor 2026 ohne Google und Meta, Intermediärsstudie 2023, die 30-Prozent-Grenze im Fernsehen, der Länderentwurf mit einer Umsatzschwelle; Feeds im Wahlkampf 2025 (Verwiebe u. a. 2025) |
 | 23.12.2026 | [[Zeitgeist/Annette Dittert — Dear Britain#Wem gehören Presse und Partei?\|Annette Dittert — Dear Britain]] | Wem gehört die Öffentlichkeit? Zeitungen und Parteispenden in Großbritannien (Foos & Bischof 2022, Media Reform Coalition 2025, Electoral Commission Q3 2026, Parteiengesetz § 25) |
 | 24.12.2026 | [[Zeitgeist/ARD-Korrespondentinnen — Schrumpfende Spielraeume#Nachbesprechung\|ARD-Korrespondentinnen — Schrumpfende Spielräume]] | Welche Länder vorkommen: Wu 2000, Segev 2014, Ludescher zu Tagesschau und ZIB 1 → *Lenkt jemand, oder lenkt die Routine?* |
+| 24.12.2026 | [[Zeitgeist/Die Anstalt LIVE — Nach oben treten#Nachbesprechung\|Die Anstalt LIVE — Nach oben treten]] | Lernt man, wenn man lacht? (Burgers & Brugman 2021, Dobmeier u. a. 2023) → *Macht Unterhaltung dumm?* · Nach oben treten, wenn die Falschen mittreten (Baumgartner & Morris 2006, Iyengar 1996, Betz & DiDonato 2024) → *Wann wird Misstrauen blind?* |
 
 ---
 

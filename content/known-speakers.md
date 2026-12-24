@@ -3,6 +3,18 @@ title: Known Speakers — DenkerVita Index
 tags: [meta]
 ---
 
+## Dietrich Krauß
+**Status:** ✓ Vollanalyse → [[DenkerVita/Dietrich Krauss]]
+
+## Claus von Wagner
+**Status:** ✓ Vollanalyse → [[DenkerVita/Claus von Wagner]]
+
+## Max Uthoff
+**Status:** ✓ Vollanalyse → [[DenkerVita/Max Uthoff]]
+
+## Maike Kühl
+**Status:** ✓ Vollanalyse → [[DenkerVita/Maike Kühl]]
+
 ## Marie-Kristin Boese
 **Status:** ✓ Vollanalyse → [[DenkerVita/Marie-Kristin Boese]]
 

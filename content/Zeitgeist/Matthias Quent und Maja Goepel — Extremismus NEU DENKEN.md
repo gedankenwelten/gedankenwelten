@@ -243,6 +243,7 @@ Der Gegentest zu dieser Note. Tekkal setzt Islamismus und Rechtsextremismus als 
 ### → [[Andreas Puettmann — Werte NEU DENKEN]]
 
 Dieselbe Gastgeberin, entgegengesetzte Herkunft, dieselbe Schlussfolgerung. Quent kommt über die Baseballschlägerjahre zur wehrhaften Demokratie, der Katholik Püttmann über Allensbach und die Adenauer-Stiftung. Beide blicken auf die passive Mehrheit: Quents Ohnmächtige und Resignierte, Püttmanns Gemäßigte, die „oft habituell etwas lau" sind.
+- [[Zeitgeist/Die Anstalt LIVE — Nach oben treten#Wohin tritt, wer nach oben tritt?|Die Anstalt LIVE — Nach oben treten]] — Dietrich Krauß beruft sich auf Quents Wort von der revolutionären Stimmung im Osten und fragt, ob Satire gegen „die da oben“ den Falschen hilft.
 - [[StreitClub — Extremismus und der Schutz der Demokratie]] — Quent vier Monate später, am Abend nach der Wahl in Sachsen-Anhalt, und diesmal mit Widerspruch auf der Bühne: Aus der Löwenstein-These wird dort eine Handlungsforderung (Klärung der Verbotswürdigkeit, Plattformregulierung), und die Ohnmachtsdiagnose bekommt eine biografische Spitze — mit einer anderen CD wäre er vielleicht selbst Nazi geworden
 
 ### → [[Zeitgeist/Marcant und Eichi — Ausstieg aus der Neonazi-Szene]]

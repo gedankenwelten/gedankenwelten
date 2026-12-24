@@ -316,6 +316,10 @@ Nähe als Recherchekapital, an einem Fall fern von Bilderberg und Davos: Der WSJ
 
 Stöbe und Maynard führen Krügers Vorwurf doppelter Standards bei bombardierten Krankenhäusern an einem neuen Paar fort, Ukraine gegen Gaza.
 
+### → [[Zeitgeist/Die Anstalt LIVE — Nach oben treten#Faktencheck|Die Anstalt LIVE — Nach oben treten]]
+
+Zwölf Jahre nach der Tafelnummer erzählt das Team der *Anstalt* den Prozess als glatten Sieg: „Ihr habt alles richtig gemacht.“ Was der Bundesgerichtshof wirklich sagte, steht hier und dort im Faktencheck.
+
 ---
 
 ## Weiterdenken

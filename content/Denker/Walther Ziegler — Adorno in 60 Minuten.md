@@ -333,6 +333,7 @@ Der Satz stammt aus einem Rundfunkvortrag vom Februar 1969, gesendet neun Tage n
 - [[Walther Ziegler — Recht auf Freiheit oder zur Freiheit verurteilt]] — In der Fragerunde beruft sich Ziegler auf Adorno: Dass Jeffersons Glücksversprechen für die Ureinwohner Amerikas nicht galt, widerlege das Versprechen nicht. Man müsse das Soll dem Ist entgegenhalten.
 - [[Rainer Mausfeld — Warum schweigen die Lämmer]] — Auch Mausfeld fragt, warum Menschen sich fügen, und antwortet mit erzeugter Angst und gelenkter Meinung. Er sucht Akteure und Absichten, wo Adorno eine Struktur beschreibt. Der Vergleich ist unserer.
 - [[Philipp Blom — Die Unterwerfung]] — Blom erzählt eine verwandte Geschichte, ohne sich auf Horkheimer und Adorno zu berufen: Die Aufklärer übernahmen die Herrschaftsformel „Macht euch die Erde untertan“ und etikettierten sie um, die Seele wurde zur Vernunft, die Machtstruktur blieb dieselbe. Seine Antwort heißt: *Wir sind Natur*.
+- [[Zeitgeist/Die Anstalt LIVE — Nach oben treten#Ein Ortsverein in Ingolstadt|Die Anstalt LIVE — Nach oben treten]] — Ein Gegenbild zum Lachen als Betrug: Claus von Wagner verstand mit zwölf die Pointen im Kabarett nicht und begann darum, Zeitung zu lesen. Den Bezug zu Adorno stellen wir her.
 
 ---
 

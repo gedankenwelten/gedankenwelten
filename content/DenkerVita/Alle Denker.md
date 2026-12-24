@@ -588,6 +588,10 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## K
 
+**[[DenkerVita/Maike Kühl|Maike Kühl]]** — Schauspielerin und Kabarettistin (*1976), Kom(m)ödchen und seit 2024 *Die Anstalt*; nach unten treten sei einfach, weil es keine Information braucht
+
+**[[DenkerVita/Dietrich Krauss|Dietrich Krauß]]** — Head-Autor der *Anstalt* seit 2014, vorher ARD-Journalist, promoviert über Derrida; der Witz als Kern der Sache, und die Frage, ob das Treten nach oben den Falschen hilft
+
 **[[DenkerVita/Ailton Krenak|Ailton Krenak]]** — Journalist, Autor und Sprecher der indigenen Bewegung Brasiliens (Volk der Krenak), 1987 mit geschwärztem Gesicht vor der Verfassunggebenden Versammlung, seit 2024 als erster Indigener in der Academia Brasileira de Letras; die Menschheit ist ein Klub, der Fluss ein Großvater, Nachhaltigkeit ein Mythos; *Ideen, um das Ende der Welt zu vertagen* (2019, dt. 2021)
 
 **[[DenkerVita/Davi Kopenawa|Davi Kopenawa]]** — Yanomami-Schamane und Sprecher (Brasilien), Mitgründer und Präsident der Hutukara Associação Yanomami, Right Livelihood Award 2019; Worte leben im Gedächtnis, nicht auf Papierhäuten, und wenn der Wald stirbt, stürzt der Himmel; *Der Sturz des Himmels* (mit Bruce Albert, 2010, dt. 2024)
@@ -1236,6 +1240,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## U
 
+**[[DenkerVita/Max Uthoff|Max Uthoff]]** — Kabarettist und Jurist (*1967), seit 2014 Gastgeber der *Anstalt*; nach oben treten, „fertig!“, und das Lob der satten Beleidigung
+
 **[[DenkerVita/Chizuko Ueno|Chizuko Ueno]]** — Soziologin und Feministin (geb. 1948, Toyama), emeritiert an der Universität Tokio; fragt, warum Sorgearbeit so wenig zählt, und verteidigt das Sterben allein zu Hause gegen das Wort vom „einsamen Tod“
 
 ## V
@@ -1269,6 +1275,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/JD Vance|JD Vance]]** — US-Vizepräsident seit 2025, schrieb über die Arbeiterstädte, die der Freihandel zurückließ; erklärte am Vorabend von Doral die Ära des Globalismus für beendet
 
 ## W
+
+**[[DenkerVita/Claus von Wagner|Claus von Wagner]]** — Kabarettist (*1977), seit 2014 Gastgeber der *Anstalt*; will Mechanismen zeigen statt Köpfe, weil Menschengemachtes sich ändern lässt
 
 **[[DenkerVita/Gerhard Wiese|Gerhard Wiese]]** — Jurist, Oberstaatsanwalt a. D.; schrieb im ersten Frankfurter Auschwitz-Prozess die Anklage gegen Boger und Kaduk und erzählt bis heute an Schulen und Universitäten davon
 

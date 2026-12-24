@@ -233,6 +233,10 @@ Direkte Brücke zum Befund „fehlende Busanbindung ↔ AfD-Wahl": Abgehängtsei
 
 Die formale Zwillingsnote: Kabarett, das statt Empörung vorrechnet, und dabei zur selben Diagnose kommt — es liegt am politischen Willen, nicht am Geld. Evers zeigt, dass die bessere Lösung funktionieren würde; Die Anstalt zeigt, dass die bestehende Konstruktion längst funktioniert, nur für die Aktionäre.
 
+### → [[Zeitgeist/Die Anstalt LIVE — Nach oben treten#Wohin tritt, wer nach oben tritt?|Die Anstalt LIVE — Nach oben treten]]
+
+Claus von Wagner begründet auf der re:publica, warum Satire Zusammenhänge erklären soll: Was Menschen gemacht haben, können Menschen ändern. Evers rechnet vor, wie so eine Änderung aussähe.
+
 ---
 
 ## Weiterdenken

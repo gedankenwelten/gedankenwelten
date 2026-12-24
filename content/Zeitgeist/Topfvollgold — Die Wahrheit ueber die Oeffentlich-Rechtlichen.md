@@ -201,6 +201,10 @@ Das Maß, das die Insider an ihre eigenen Sender anlegen, den Umgang mit dem eig
 ### → [[Zeitgeist/ARD-Korrespondentinnen — Schrumpfende Spielraeume|ARD-Korrespondentinnen — Schrumpfende Spielräume]]
 Dieselben Sender, von der Bühne aus erzählt: Vier Korrespondentinnen sprechen offen über Zensur und Überlastung, und sie danken den Kollegen, deren Namen nicht im Abspann stehen.
 
+### → [[Zeitgeist/Die Anstalt LIVE — Nach oben treten#Was seither geschah|Die Anstalt LIVE — Nach oben treten]]
+
+Vier Leute aus dem ZDF versichern, sie hätten nie Zensur erlebt. Zwei Monate später lädt der Sender einen Musiker aus ihrer Jubiläumssendung aus, und sie widersprechen in derselben Sendung.
+
 ---
 
 ## Weiterdenken

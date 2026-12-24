@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*461 Notes — automatisch generiert · nach Thema sortiert*
+*462 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -201,6 +201,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/MONITOR — Irankrieg und das Ende des Völkerrechts|MONITOR — Irankrieg und das Ende des Völkerrechts?]] — Der Bruch ist nicht neu, neu ist die Gleichgültigkeit danach. Am Ende ist das Völkerrecht trotzdem nicht, sagt Kai Ambos: Missachtung können sich nur die Großen leisten.
 - [[Zeitgeist/Morpheus — Warum alle chinesische KI nutzen|Morpheus — Warum alle chinesische KI nutzen]] — Sechs chinesische Spitzenmodelle in 26 Tagen, fast verschenkt. Morpheus fragt, warum sie so billig sind, was ihre Zensur verrät und welche Tür Europa sich selbst bauen müsste.
 - [[Zeitgeist/Morpheus - Whistleblower mundtot machen|Morpheus — Whistleblower mundtot machen (powered by AI)]] — Wer droht, muss nicht gewinnen: Die Klage selbst ist die Strafe. Morpheus testet Objection.ai, ein KI-Tribunal aus Peter Thiels Umfeld, und fragt, wem es Macht über den Diskurs gibt.
+- [[Zeitgeist/Die Anstalt LIVE — Nach oben treten|Nach oben treten — Die Anstalt über ihr Handwerk]] — Ein Mann geht hinter eine Wand und kommt als Fachmann wieder hervor. Vier Leute von der Anstalt erzählen, wie aus einer Rentenformel ein Witz wird und was passiert, wenn auch die Falschen nach oben treten.
 - [[Zeitgeist/NANO Talk — Arbeiten wir zu wenig oder voellig falsch|NANO Talk — Arbeiten wir zu wenig oder völlig falsch?]] — KI macht Arbeit schneller, nicht leichter, und Sorgearbeit zählt keine Statistik. Eine Runde über Arbeitszeit, die halbe Demokratie im Betrieb und Faschismus als Kapitulation vor der Sorge.
 - [[Zeitgeist/NANO Talk - Eliten Machtmissbrauch und Verantwortung|NANO Talk — Eliten: Zwischen Machtmissbrauch und Verantwortung]] — Ist Elite Verdienst oder Macht? Der Elitenforscher Michael Hartmann sagt: immer Macht. Eine Runde über Epstein, Cum-Ex und Tech-Oligarchen, und ob Förderung gegen Machtmissbrauch schützt.
 - [[Zeitgeist/NDR — Gemeinsam fuer unser Dorf|NDR — Gemeinsam für unser Dorf]] — Vier Dörfer in Niedersachsen retten ihr Hallenbad, ihre Kneipe, ihren Laden und ein leeres Haus selbst. Eine Reportage über das Ehrenamt, wenn es trägt, und über den Moment, in dem die Begeisterung nicht mehr reicht.
