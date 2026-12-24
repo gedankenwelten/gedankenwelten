@@ -337,6 +337,9 @@ Ein europäischer Verwandter mit blindem Fleck, so unsere Einordnung. Der Soziol
 
 Die Philosophin Kimberley Brownlee stützt sich auf den Gedanken „Ich bin, weil wir sind“, wenn sie beschreibt, was Einzelhaft und Übersehenwerden einem Menschen nehmen, und spricht von einem Recht auf Zugehörigkeit.
 
+### → [[Geistesblitz/Gert Scobel — Wohin mit den Buechern#Zwei Thesen vor dem Umzug|Gert Scobel — Wohin mit den Büchern?]]
+Die Gegenposition zu Kopenawa. Was dort die Schwäche des Buchs ist, dass es weder antwortet noch mitwächst, hält Gert Scobel für seine Stärke: Der Text bleibt, wie er gedruckt wurde.
+
 ---
 
 ## Weiterdenken

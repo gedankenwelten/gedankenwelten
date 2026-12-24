@@ -711,6 +711,16 @@ tags:
 | **DenkerVita** | [[DenkerVita/Martin Oetting]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Oetting_GenZ_Transkript.txt` |
 
+## Gert Scobel — Wohin mit den Büchern? (scobel, 2026)
+
+| | |
+|---|---|
+| **Video** | [Warum plötzlich Millionen Bücher im Müll landen – scobel](https://www.youtube.com/watch?v=mmzGL1uniRI) — scobel, 04.06.2026, 28 Min |
+| **Notiz** | [[Geistesblitz/Gert Scobel — Wohin mit den Buechern]] · [[DenkerVita/Gert Scobel]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Scobel_Buecher_Muell_Transkript.txt`, `Gedankenwelten/Transkripte/Scobel_Buecher_Muell_whisper.vtt` |
+
+---
+
 ## Gert Scobel — Zuckersteuer, Nudging und die Frage der Schuld (scobel, 2026)
 
 | | |

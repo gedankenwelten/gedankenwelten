@@ -2,7 +2,7 @@
 title: Gert Scobel — DenkerVita
 description: "Gert Scobel meditiert seit vierzig Jahren und redet offen über die Nebenwirkungen: ein Philosoph im Fernsehen, der die Hirnforschung ernst nimmt und ihre Grenzen benennt."
 date: 2026-05-23
-aktualisiert: 2026-11-03
+aktualisiert: 2026-12-24
 raetsel: "Was wirkt, wirkt nach beiden Seiten. Auch das Stillsitzen."
 tags:
   - denker-vita
@@ -50,6 +50,10 @@ Von 1995 bis 2007 gehörte er zu den Moderatoren der täglichen 3sat-*Kulturzeit
 
 An der Hochschule Bonn-Rhein-Sieg ist er Honorarprofessor für Interdisziplinarität und Philosophie und gehört dem Direktorium des Zentrums für Ethik und Verantwortung an. Die phil.COLOGNE, das internationale Festival der Philosophie in Köln, hat er mitbegründet; seit 2013 gehört er zu ihrer Programmleitung ([H-BRS](https://www.h-brs.de/de/gert-scobel)).
 
+### Fünfzehntausend Bücher
+
+Im Juni 2026 erzählt er auf seinem Kanal, dass er umziehen muss und mit ihm etwa fünfzehntausend Bücher, von denen nach Ansicht seiner Familie 14.950 zu viel sind ([▶ 7:37](https://www.youtube.com/watch?v=mmzGL1uniRI&t=457)). Gesammelt habe er sie nie: Ein Buch habe die Spur zum nächsten gelegt. Die meisten habe er gelesen, für die Arbeit gebraucht, und geglaubt, er könne sie einmal weitergeben.
+
 ### Der Praktizierende
 
 Was ihn von vielen Wissenschaftsjournalisten unterscheidet: Er beobachtet die Praxis, über die er spricht, nicht nur von außen. Er meditiere seit etwa vierzig Jahren, sagt er 2026, blicke sehr positiv darauf, „auch wenn es immer wieder einen auf und ab gab“ ([▶ 0:00](https://www.youtube.com/watch?v=aFb1JkIqN6U&t=0)). Gerade darum spricht er offen über die Nebenwirkungen und rät, in manchen Phasen einfach weniger zu meditieren. 2016 schrieb er das Nachwort zur deutschen Ausgabe von Kōun Yamadas *Das Tor des Zen*, 2018 erschien sein eigenes Buch über Achtsamkeit, *NichtDenken*.
@@ -77,6 +81,7 @@ Was ihn von vielen Wissenschaftsjournalisten unterscheidet: Er beobachtet die Pr
 ## Empfehlenswerte Videos & Vorträge
 
 - [Meditation kann gefährlich sein!](https://www.youtube.com/watch?v=aFb1JkIqN6U) (eigener Kanal, 2026) — drei Wellen der Meditationsforschung, Nebenwirkungen, Jhanas und das harte Problem des Bewusstseins
+- [Warum plötzlich Millionen Bücher im Müll landen](https://www.youtube.com/watch?v=mmzGL1uniRI) (eigener Kanal, 2026) — sein Umzug, das Los der Privatbibliotheken und was vom Gedruckten bleiben soll
 - [Willkommen (zurück)](https://www.youtube.com/watch?v=nK6CS4rPIXQ) (eigener Kanal, 2025) — der Neustart des Kanals
 - [Achtsamkeit kann auch gefährlich sein](https://www.youtube.com/watch?v=QukUtDNeQ1I) (3sat) — ein früherer Blick auf die Seiteneffekte der Praxis
 - [Die unheimliche Macht der Meditation](https://www.youtube.com/watch?v=zZBABahsy4Y) (mit Ulrich Ott, 3sat)
@@ -92,6 +97,7 @@ Was ihn von vielen Wissenschaftsjournalisten unterscheidet: Er beobachtet die Pr
 3. **Das harte Problem bleibt.** Auch wenn man jedes Hirnmuster tiefer Meditation kartieren könnte, bliebe offen, warum es sich so anfühlt; Dōgens „sich selbst vergessen“ verschiebt die Frage, ohne sie zu lösen ([[Geistesblitz/Gert Scobel — Meditation kann gefaehrlich sein#Das harte Problem — und Dōgens Antwort|Note]]).
 4. **Das Zweckdenken hat einen blinden Fleck.** Die Frage „Wozu?“ verwandelt alles in Mittel; im Moment des Aufwachens, bevor jemand „zu Hause“ ist, zeigt sich ein Dasein ohne Zweck, und dort beginnt vielleicht Freiheit ([[Geistesblitz/Gert Scobel - Die gefaehrlichste Frage unseres Lebens|Note]]).
 5. **Jede Wissenschaft treibt Geister aus, und neue ziehen ein.** Der jüngste wohne in der Statistik der Sprachmodelle, die Muster finden, die kein Mensch sieht, und manchmal Quellen erfinden ([[Geistesblitz/Gert Scobel — Die Geister in der Maschine|Note]]).
+6. **Das Gedruckte ist ein Anker.** Je mehr synthetische Texte und Daten sich in unser Wissen mischen, desto mehr brauche es Bezugspunkte, die sich nicht mehr verändern; das seien für ihn neben anderen Menschen vor allem Bücher. Gegen KI richtet sich das nicht, er ist „klar für den Einsatz“ ([[Geistesblitz/Gert Scobel — Wohin mit den Buechern#Zwei Thesen vor dem Umzug|Note]]; mehrere Behauptungen des Essays halten nicht, → [[Geistesblitz/Gert Scobel — Wohin mit den Buechern#Faktencheck|Faktencheck]]).
 
 ---
 
@@ -118,6 +124,7 @@ Parteipolitisch tritt Scobel in den Notes nicht auf. Er hat aber über Politik g
 - [[Geistesblitz/Gert Scobel — Die Geister in der Maschine]] — Krakauers Exorzismus der Wissenschaft, Ryles Kategorienfehler, halluzinierte Quellen und die Intelligenzkränkung
 - [[Geistesblitz/Gert Scobel — Zuckersteuer, Nudging und die Frage der Schuld]] — Zuckersteuer und Freiheitsargument, fünf Denkfehler der freien Wahl, i-frame und s-frame
 - [[Geistesblitz/Gert Scobel — Wann Unterdrueckung billiger wird als Umverteilung|Gert Scobel — Wann Unterdrückung billiger wird als Umverteilung]] — Acemoglus Modell *Automation and Repression*: Umverteilung oder Repression, der Kipppunkt, der Putsch gegen die Demokratie
+- [[Geistesblitz/Gert Scobel — Wohin mit den Buechern|Gert Scobel — Wohin mit den Büchern?]] — die Bibliothek beim Umzug, Randnotizen als Biografie, Papier gegen Bildschirm und das Buch als Anker in der KI-Flut
 - [[Denker/Immanuel Kant — Was ist Aufklärung?]] — Fake News, Experten, Zweifel: Kant hatte recht
 - [[Gedanken/Diese 6 Gedanken koennten dein Leben neu ordnen|Diese 6 Gedanken könnten dein Leben neu ordnen — Folge 1]] — Kant, Aristoteles, Sokrates, Heraklit, Erasmus, Zhuangzi
 - [[Gedanken/Diese 6 Gedanken koennten dein Leben neu ordnen — Folge 2|Diese 6 Gedanken könnten dein Leben neu ordnen — Folge 2]] — Sartre, Camus, Wittgenstein, Arendt, Simone Weil

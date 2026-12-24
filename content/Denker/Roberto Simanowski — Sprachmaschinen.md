@@ -359,6 +359,9 @@ Simanowski lässt offen, ob es für die Kopfarbeit je ein Fitnessstudio geben wi
 
 Auch Safranski ließ die Maschine in fremdem Namen antworten, in seinem eigenen, und lachte über das Ergebnis. Seine Sorge gilt weniger der verlorenen Übung als dem „subjektlosen Etwas“, mit dem wir dann reden.
 
+### → [[Geistesblitz/Gert Scobel — Wohin mit den Buechern#Der Ärger fängt mit der Schrift an|Gert Scobel — Wohin mit den Büchern?]]
+Auch Gert Scobel beginnt bei Platons Misstrauen gegen die Schrift und verteidigt dann das Gedruckte: Ein Buch ist stur, es ändert sich nicht, und darum taugt es als Bezugspunkt, wenn Maschinen immer mehr Texte schreiben. Das ist der Abstand, den König Thamus übersah, noch einmal vom Material her gedacht.
+
 ---
 
 ## Weiterdenken

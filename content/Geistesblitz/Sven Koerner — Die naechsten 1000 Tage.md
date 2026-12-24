@@ -403,6 +403,9 @@ Die Spur prüft, ob das Narrativ eines KI-Hauses seiner Position im Feld folgt (
 
 Ein anderer Gast bei Daniel Jung, der Hirnforscher Henning Beck, sagt fast dasselbe wie Körner mit seiner „klaren Minorität“: KI mache die Schlauen schlauer und die Dummen dümmer. Wer übernimmt, was herauskommt, gehöre zum „Prompt-Proletariat“.
 
+### → [[Geistesblitz/Gert Scobel — Wohin mit den Buechern#Die Millionen, die es wirklich waren|Gert Scobel — Wohin mit den Büchern?]]
+Die Bücher mit dem abgeschnittenen Rücken, von denen Körner spricht, noch einmal vom Papier her: was mit den Originalen geschah, und was das für den Wert des Gedruckten heißt.
+
 ---
 
 ## Weiterdenken

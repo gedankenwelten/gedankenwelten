@@ -303,6 +303,9 @@ Piepers Annahme liegt, so lesen wir es, nah bei der von Andrae, und er sagt offe
 
 Der Soziologe Norbert Elias fragt im Zug, ob die Zeit vergeht oder nur unser Leben. Mit Andrae gelesen, verginge keines von beiden. Elias hätte darin wohl den Wunsch nach etwas Bleibendem erkannt, den er überall am Werk sah; das ist unsere Vermutung.
 
+### → [[Geistesblitz/Gert Scobel — Wohin mit den Buechern#Was im Container liegt|Gert Scobel — Wohin mit den Büchern?]]
+Eine Probe auf Andraes Gedanken, die Brücke ist unsere: Wer im Alter seine Bibliothek auflöst, hat laut Scobel das Gefühl, alles Gelesene sei nur ein Umweg zur Mülltonne gewesen. Wenn das Vergangene nicht aufhört zu sein, stimmt das nicht.
+
 ---
 
 ## Weiterdenken

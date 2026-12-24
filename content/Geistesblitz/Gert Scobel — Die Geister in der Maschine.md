@@ -295,6 +295,9 @@ Der Hirnforscher John-Dylan Haynes ist vorsichtiger als Scobel in seinem Nebensa
 
 Safranski spielte seinen Pfeifen einen Trauermarsch und nennt die KI „toten Geist“, damit wir sie nicht für lebendig halten. Barbara Bleischs Einwand, dass nicht tot sein kann, was nie gelebt hat, passt zu Scobels Beobachtung an der Redewendung.
 
+### → [[Geistesblitz/Gert Scobel — Wohin mit den Buechern#Zwei Thesen vor dem Umzug|Gert Scobel — Wohin mit den Büchern?]]
+Ein Vierteljahr vorher, beim Umzug mit fünfzehntausend Büchern, zog er schon die Folgerung: Wer erfundene Texte erkennen will, braucht Bezugspunkte, die sich nicht mehr verändern.
+
 ---
 
 ## Weiterdenken
