@@ -100,6 +100,7 @@ Im *Historikerstreit* (1986) verteidigt er die kritische Auseinandersetzung mit 
 
 ## Verbindungen zu anderen Denkern
 
+- [[DenkerVita/Carl Schmitt|Carl Schmitt]] — Der Gegenspieler, an dem er sich lange abarbeitete. 1964 nannte er ihn einen „legitimen Schüler Max Webers“; der Ideenhistoriker Jens Hacke findet Schmitts Bild vom Parlament trotzdem im *Strukturwandel der Öffentlichkeit* wieder.
 - [[DenkerVita/Wilhelm Heitmeyer|Wilhelm Heitmeyer]] — Zwei Tage nach Habermas' Tod setzte Heitmeyer seine Plattform-Kritik bei dessen später Ratlosigkeit über den Zerfall der einen Öffentlichkeit an. Die Kolonialisierung der Lebenswelt ist die ältere Gestalt dessen, was er Ökonomisierung des Sozialen nennt.
 - [[DenkerVita/Theodor W. Adorno]] — Sein Lehrer in Frankfurt, dessen Befund er teilte und dessen Verzweiflung er nicht übernahm. Wo Adorno die Vernunft selbst als Werkzeug der Herrschaft las, suchte Habermas den Teil der Aufklärung, der noch nicht eingelöst ist, und fand ihn in den Geltungsansprüchen, die jeder erhebt, der spricht.
 - [[DenkerVita/Niklas Luhmann]] — Der große Streit der deutschen Gesellschaftstheorie, 1971 als gemeinsames Buch ausgetragen, *Theorie der Gesellschaft oder Sozialtechnologie*. Für Habermas liegt in der Sprache eine Vernunft, an der sich Recht und Politik messen lassen müssen; für Luhmann ist auch die Unterstellung des herrschaftsfreien Diskurses nur eine Operation eines Systems, mit eigenen blinden Flecken.

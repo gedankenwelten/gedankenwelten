@@ -68,7 +68,7 @@ Die Gedankenwelten (luc)
 >
 > Wer sich empört, spricht immer auch über sich. Der Philosoph Philipp Hübl liest Moral als Spiel um Ansehen, nimmt sich selbst nicht aus und wirbt am Ende für ein bieder klingendes Wort: Bescheidenheit.
 
-> → *17 weitere in* [[Denker]]
+> → *18 weitere in* [[Denker]]
 
 ### Geistesblitz
 

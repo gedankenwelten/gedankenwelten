@@ -324,6 +324,10 @@ Goeschels Satz, Mussolini und Hitler seien „nicht von der Mehrheit der Bevölk
 
 Gut zwei Wochen später stellt Günther einem anderen Gast die Frage, die an Goeschels Rat anschließt: *„Sollen wir warten, bis es passiert?“* Sie meint das AfD-Verbot, Albrecht von Lucke wünscht sich Eintritte in die Parteien.
 
+### → [[Denker/Jens Hacke — Carl Schmitt revisited|Jens Hacke — Carl Schmitt revisited]]
+
+Wer der Mann mit den Großräumen war. Hacke erzählt, wie fasziniert Schmitt in den Zwanzigern von Mussolini war, mehr und länger als zunächst von Hitler.
+
 ---
 
 ## Weiterdenken

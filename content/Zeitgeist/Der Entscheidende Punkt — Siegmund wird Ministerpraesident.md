@@ -438,6 +438,10 @@ Lucke sagt, interessierte Medien wie NIUS arbeiteten auf eine Zusammenarbeit von
 
 Zwei Wochen später fragt die taz-Runde, wer der Minderheitsregierung die nächsten Mehrheiten verschafft, diesmal in offener Abstimmung.
 
+### → [[Denker/Jens Hacke — Carl Schmitt revisited#Demokratie ohne Liberale|Jens Hacke — Carl Schmitt revisited]]
+
+Was Lucke mit „reinster Carl Schmitt“ meint: 1923 und 1926 trennte der Staatsrechtler die Demokratie vom Parlament und schrieb, die eine könne es ohne das andere geben. Der Vortrag ist ein halbes Jahr älter als Kirchners Satz.
+
 ---
 
 ## Weiterdenken

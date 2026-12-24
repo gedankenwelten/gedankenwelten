@@ -134,6 +134,7 @@ Er wirkte lieber über Menschen als über Ämter. Für Ernst von Weizsäcker hat
 
 ## Verbindungen zu anderen Denkern
 
+- [[DenkerVita/Carl Schmitt|Carl Schmitt]] — Der Lehrer seines Lehrers Ernst Rudolf Huber.
 - [[DenkerVita/Theodor W. Adorno|Theodor W. Adorno]] — Gesprächspartner im Hessischen Rundfunk und Gutachter für Beckers Institut. Becker sucht die Mündigkeit im Umbau der Schule, Adorno hält ihm vor, das bleibe zu sehr im Rahmen der Institution.
 - [[DenkerVita/Juergen Habermas|Jürgen Habermas]] — Arbeitete um 1960 an der Konzeption des Instituts für Bildungsforschung mit und beriet es danach in Fragen der Theorie (Behm 2023, S. 185).
 - [[DenkerVita/Erich Fromm|Erich Fromm]] — Seine „rationale Autorität“ gründet in Kompetenz und arbeitet daran, überflüssig zu werden. Becker sagt über den Lehrer fast dasselbe; die Nähe ist unsere Beobachtung, er nennt Fromm im Gespräch nicht.

@@ -254,6 +254,10 @@ Seit 1931 war Hannah Arendt überzeugt, dass die Nationalsozialisten an die Mach
 
 Zwei Monate vorher stritt Günther mit dem Journalisten Justus Bender über die CDU. Dass die AfD sich an der Macht nicht entzaubert, sagen beide; gegen diese Gewissheit richtet sich im Dezember Luckes Einwand, so unsere Lesart.
 
+### → [[Denker/Jens Hacke — Carl Schmitt revisited#Die gleiche Chance, auch für ihre Feinde?|Jens Hacke — Carl Schmitt revisited]]
+
+Luckes „Du schaltest einen Konkurrenten aus“ hat eine Vorgeschichte. Carl Schmitt fragte 1932, wer entscheidet, ob ein Gegner die gleiche Chance verdient, und hielt einen unparteiischen Dritten für unmöglich. Das Grundgesetz setzte ihn ein.
+
 ---
 
 ## Weiterdenken

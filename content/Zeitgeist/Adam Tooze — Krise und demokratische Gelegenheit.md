@@ -372,6 +372,10 @@ Dieselbe Hoffnung, geschichtlich erzählt: Krisen als Momente gesellschaftlicher
 
 Toozes Satz über die Politik, die niemanden hinter sich lassen will, steht dort neben Mouffe, Deitelhoff und Sahebi.
 
+### → [[Denker/Jens Hacke — Carl Schmitt revisited|Jens Hacke — Carl Schmitt revisited]]
+
+Woher der Satz vom Ausnahmezustand kommt, den Tooze sich hier ausleiht, und was sein Autor später damit rechtfertigte. Für Hacke besagt er nicht viel mehr als „Might makes right“.
+
 ---
 
 ## Weiterdenken

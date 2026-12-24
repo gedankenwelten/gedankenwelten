@@ -2201,3 +2201,9 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Baruch de Spinoza
 **Status:** ✓ Vollanalyse → [[DenkerVita/Baruch de Spinoza]]
+
+## Jens Hacke
+**Status:** ✓ Vollanalyse → [[DenkerVita/Jens Hacke]]
+
+## Carl Schmitt
+**Status:** ✓ Vollanalyse → [[DenkerVita/Carl Schmitt]]

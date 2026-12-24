@@ -226,6 +226,10 @@ Die Historikerin besprach 2023 Mouffes *Towards a Green Democratic Revolution* u
 
 Kumkar kommt aus der Soziologie zu einem ähnlichen Schluss: Die zwei Pole seien nicht abzuschaffen, es komme darauf an, worüber gestritten wird. Mouffe nennt er im Vortrag nicht, die Nähe ist unsere Lesart. Was bei ihm offenbleibt, ist ihre Unterscheidung von Gegner und Feind.
 
+### → [[Denker/Jens Hacke — Carl Schmitt revisited|Jens Hacke — Carl Schmitt revisited]]
+
+Der Schmitt, mit und gegen den Mouffe denkt, im Zusammenhang gelesen. Hacke trennt sie von ihm: Ihr gehe es darum, Ausgegrenzte hereinzuholen, seine Demokratie brauche ein Volk aus einem Guss.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

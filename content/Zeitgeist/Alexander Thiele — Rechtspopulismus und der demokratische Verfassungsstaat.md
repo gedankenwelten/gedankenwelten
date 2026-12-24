@@ -415,6 +415,10 @@ Der Historiker Götz Aly sucht das Versagen ebenfalls zuerst bei der Mitte, in W
 
 Der Journalist Justus Bender widerspricht Thieles Hoffnung: Mit guter Politik hole man AfD-Wähler nicht zurück, sie wollten gesehen werden und sich rächen. Die Forschung gibt nach unserer Lesart jedem einen Teil.
 
+### → [[Denker/Jens Hacke — Carl Schmitt revisited#Braucht Demokratie Gleichartigkeit?|Jens Hacke — Carl Schmitt revisited]]
+
+Thiele sagt, Homogenität lasse sich nicht herstellen, darum höre der Versuch nie auf. Dort steht, wer sie 1926 zur Bedingung der Demokratie erklärte, und was die Forschung dazu findet.
+
 ---
 
 ## Weiterdenken

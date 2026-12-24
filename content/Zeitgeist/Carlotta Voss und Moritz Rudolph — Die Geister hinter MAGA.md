@@ -539,3 +539,7 @@ Zwei Fälle derselben Operation, mit unterschiedlichem Ausgang. Voß nimmt Leo S
 ### → [[Zeitgeist/Christian Goeschel — Mussolini und Hitler#Die Welt in Sphären|Christian Goeschel — Mussolini und Hitler]]
 
 Der Historiker Christian Goeschel liefert die Vorgeschichte zur Großraum-Lesart. Die Idee, die USA, Russland und China könnten die Welt unter sich aufteilen, erinnert ihn an die faschistischen Entwürfe der dreißiger und vierziger Jahre, besonders an Carl Schmitt. Genau darum sei es bei der Achse gegangen: die regelbasierte Ordnung des Völkerbunds durch eine zu ersetzen, „in der einzig und allein das Recht des Stärkeren galt“.
+
+### → [[Denker/Jens Hacke — Carl Schmitt revisited#Ein Satz wie Donnerhall|Jens Hacke — Carl Schmitt revisited]]
+
+Der Mann, von dem Thiel den Katechon hat. Hacke will bei diesem esoterischen Schmitt nicht stehen bleiben und zeigt den Verfassungsjuristen, der 1932 aufschrieb, wie man eine Verfassung legal beseitigt.

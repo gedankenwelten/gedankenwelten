@@ -7651,3 +7651,14 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **DenkerVita** | [[DenkerVita/Baruch de Spinoza]] · [[DenkerVita/Walther Ziegler]] |
 | **Primärquellen** | [*Ethik*, übers. von Berthold Auerbach](https://projekt-gutenberg.org/authors/baruch-de-spinoza/books/ethik) · [*Theologisch-politischer Traktat*, übers. von Jakob Stern](https://projekt-gutenberg.org/authors/baruch-de-spinoza/books/der-theologisch-politische-traktat) · [Briefe, lateinisch, hg. von Hugo Ginsberg](https://archive.org/details/derbriefwechsel01colegoog) · [Einsteins Telegramm, JTA 28.04.1929](https://www.jta.org/archive/professor-einstein-declares-his-faith-in-spinozas-god) |
 | **Transkript** | `Gedankenwelten/Transkripte/Ziegler_Spinoza_Transkript.txt` |
+
+## Jens Hacke — Carl Schmitt revisited (01.06.2026)
+
+| | |
+|---|---|
+| **Vortrag / Video** | [Carl Schmitt revisited](https://www.youtube.com/watch?v=lrDjaJUGxHY) (Stiftung Demokratie Saarland, 109 Min.) |
+| **Notiz** | [[Denker/Jens Hacke — Carl Schmitt revisited]] |
+| **DenkerVita** | [[DenkerVita/Jens Hacke]] · [[DenkerVita/Carl Schmitt]] |
+| **Primärquellen** | [Schmitt, Vorbemerkung von 1926 (Leseprobe)](https://www.duncker-humblot.de/_files_media/leseproben/9783428550302.pdf) · [*Legalität und Legitimität*](https://archive.org/details/CarlSchmittLegalitatUndLegitimitat) · [*Der Begriff des Politischen*, 1932](https://archive.org/details/carl-schmitt-der-begriff-des-politischen-1932) · [Aufsätze 1933–1936](https://archive.org/details/carl-schmitt-gesammelte-schriften-1933-1936) |
+| **Hackes Essay** | [Carl Schmitt, Gegneranalyse](https://gegneranalyse.de/personen/carl-schmitt/) |
+| **Transkript** | `Gedankenwelten/Transkripte/Hacke_Carl_Schmitt_revisited_Transkript.txt` |

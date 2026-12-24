@@ -167,7 +167,9 @@ Thiel nennt sich libertär und christlich. Beobachter beschreiben ihn als konser
 - [[DenkerVita/Hannah Arendt|Hannah Arendt]] — die Gegenstimme zum Ausweg: Freiheit entsteht für sie gerade im gemeinsamen Handeln der Vielen, im Politischen, aus dem Thiel entkommen will
 - [[DenkerVita/Daron Acemoglu|Daron Acemoglu]] — der Gegenpol: hält geteilten Wohlstand für die Bedingung der Demokratie und rechnet im Modell den Kapitaleigner durch, dem die umverteilende Demokratie zu teuer wird
 
-René Girard, Leo Strauss und Carl Schmitt, die drei Denker, aus denen Thiel sein Weltbild baut, haben im Garten noch keine eigene Note.
+- [[DenkerVita/Carl Schmitt|Carl Schmitt]] — einer der drei Denker aus *The Straussian Moment*. Jens Hacke vermutet, Leute wie Thiel suchten sich den umstrittensten Autor, den sie finden können, und das Gefühl, mehr zu wissen als andere
+
+René Girard und Leo Strauss, die beiden anderen, haben im Garten noch keine eigene Note.
 
 ## Gedankenwelten-Notes
 

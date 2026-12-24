@@ -336,6 +336,10 @@ Der Anthropologe Xiang Biao liest Arendts Einsamkeit vom Aufzug her, in dem Nach
 
 In der Sternstunde wird die Philosophin Kimberley Brownlee gefragt, ob Arendts Verlassenheit auf heute passt. Sie spricht von einem Zusammenhang zwischen chronischer Einsamkeit und Radikalisierung; dass eins das andere verursacht, sagt sie nicht.
 
+### → [[Denker/Jens Hacke — Carl Schmitt revisited#Demokratie ohne Liberale|Jens Hacke — Carl Schmitt revisited]]
+
+Arendts Gegenfigur bekommt hier ihre eigene Note. Der einheitliche Volkswille, für Arendt der Anfang der Katastrophe, ist bei Schmitt das Vorbild der Demokratie.
+
 ---
 
 ## Weiterdenken
