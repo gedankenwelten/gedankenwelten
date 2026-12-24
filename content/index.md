@@ -44,7 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Dem Land fehlen Leute, und zugleich schickt es gute Leute nach Hause. Der Arbeitsmarktforscher Enzo Weber will die alten Industriejobs nicht retten. Er will mit denselben Menschen neue schaffen.
 
-> → *47 weitere in* [[Zeitgeist]]
+> → *48 weitere in* [[Zeitgeist]]
 
 ### Denker
 

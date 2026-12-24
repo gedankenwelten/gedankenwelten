@@ -328,6 +328,11 @@ Ein Gegenfall zur Kette von der Stagnation nach rechts: Spanien wuchs 2025 um 2,
 
 Ein späteres Video Oettings zeigt dasselbe Muster: Aus Lloyds Weide wird bei ihm eine Absicht, aus Hardins Person ein Urteil über sein Modell.
 
+### → [[Zeitgeist/Thomas Biebricher — Rechtspopulismus als Klassenprojekt#Es gibt nicht das Kapital|Thomas Biebricher — Rechtspopulismus als Klassenprojekt]]
+
+Driouich hält die meisten Kapitaleigner für gleichgültig. Biebricher zeichnet von den Börsenkonzernen ein ähnliches Bild und sucht die Ausnahme bei Familienfirmen. Wo genau sich deren Interessen von denen der Konzerne trennen, könne man noch nicht sagen.
+
+
 ---
 
 ## Weiterdenken

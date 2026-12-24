@@ -291,6 +291,10 @@ Bendsen nennt mild „Externalität“, was Dörre als „Landnahme“ schärft 
 
 Driouich gibt dem autoritären Liberalismus eine ökonomische Begründung: Er wird nötig, wenn ohne Wachstum die Gewinne nur noch auf Kosten von Löhnen und Steuern steigen.
 
+### → [[Zeitgeist/Thomas Biebricher — Rechtspopulismus als Klassenprojekt#Nach Gutsherrenart|Thomas Biebricher — Rechtspopulismus als Klassenprojekt]]
+
+Wo Dörre mit Hermann Heller von autoritärem Liberalismus spricht, sagt Biebricher Patrimonialismus: Der Unternehmer geht in die Politik und behandelt den Staat wie seinen Besitz. Weg mit den Regeln, und dann durchregieren.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

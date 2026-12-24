@@ -318,6 +318,11 @@ Am Abend von Siegmunds Wahl sagt der Publizist Albrecht von Lucke, interessierte
 
 Das Panorama fragt nach den Eigentümern. Der Unternehmer Frank Gotthardt trägt bei NIUS Verluste in Millionenhöhe, und dort steht unsere Deutung, damit werde Diskursmacht gekauft. Hier sieht man, wie schwer sich diese Macht nachweisen lässt: in den Bundestagsreden fast nichts, in den Anfragen allein die AfD, zur Wirkung auf das Publikum keine Studie, die wir kennen.
 
+### → [[Zeitgeist/Thomas Biebricher — Rechtspopulismus als Klassenprojekt#Wer hat das Pendel angestoßen?|Thomas Biebricher — Rechtspopulismus als Klassenprojekt]]
+
+Biebricher sagt, der Rückschlag gegen den Wertewandel komme nicht von selbst, es brauche sichtbare Akteure und Medien, die ihn betreiben. Sein Interviewer Matthias Ubl nennt als Beispiel den Geldgeber von NIUS. Wie viel so ein Portal bewirkt, ist damit noch offen.
+
+
 ---
 
 ## Weiterdenken

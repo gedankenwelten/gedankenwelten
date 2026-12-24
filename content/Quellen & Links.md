@@ -6,6 +6,26 @@ tags:
   - links
 ---
 
+## Wendy Brown — Wenn Menschen Kapital werden (C21, UW-Milwaukee 2014)
+
+| | |
+|---|---|
+| **Vortrag** | [Undoing the Demos: Neoliberalism and Political Life](https://www.youtube.com/watch?v=CAgfxJ84jQs) (24.10.2014, 107 Min., englisch) |
+| **Zum Nachprüfen** | [Citizens United v. FEC, Begründung](https://www.law.cornell.edu/supct/html/08-205.ZO.html) · [Obama, Rede zur Lage der Nation 2013](https://obamawhitehouse.archives.gov/the-press-office/2013/02/12/remarks-president-state-union-address) · [Brown bei Tocqueville21, 2020](https://tocqueville21.com/interviews/ruins-and-renewal-an-interview-with-wendy-brown/) · [NRSC v. FEC, 2026](https://www.supremecourt.gov/opinions/25pdf/24-621_h315.pdf) · [Kalla & Broockman 2016](https://doi.org/10.1111/ajps.12180) · [Klumpp u. a. 2016](https://doi.org/10.1086/685691) |
+| **Notiz** | [[Denker/Wendy Brown — Wenn Menschen Kapital werden]] |
+| **DenkerVita** | [[DenkerVita/Wendy Brown]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Brown_Undoing_Demos_Transkript.txt` |
+
+## Thomas Biebricher — Rechtspopulismus als Klassenprojekt (Jacobin Talks 2026)
+
+| | |
+|---|---|
+| **Gespräch** | [Rechtspopulismus als Klassenprojekt](https://www.youtube.com/watch?v=dNT4Qmzkg6A) (Jacobin Magazin, 26.06.2026, 52 Min.) |
+| **Buch** | [Oben rechts. Rechtspopulismus als Klassenprojekt](https://www.suhrkamp.de/buch/oben-rechts-t-9783518128138) (Suhrkamp 2026) |
+| **Zahlen der Grafik** | [Infratest dimap für die ARD, Bundestagswahl 2025 nach Tätigkeit](https://www.tagesschau.de/wahl/archiv/2025-02-23-BT-DE/umfrage-job.shtml) |
+| **Notiz** | [[Zeitgeist/Thomas Biebricher — Rechtspopulismus als Klassenprojekt]] · [[DenkerVita/Thomas Biebricher]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Biebricher_Klassenprojekt_Transkript.txt` |
+
 ## Naomi Klein und Yanis Varoufakis — Wem gehört dein Gesicht? (DiEM25 2026)
 
 | | |

@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*460 Notes — automatisch generiert · nach Thema sortiert*
+*461 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -247,6 +247,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Susan Neiman — Nennen wir es boese|Susan Neiman — Nennen wir es böse]] — Wer Moral für etwas hält, das nur Idioten glauben, hat schon verloren, bevor er streitet — Susan Neiman über die Ideologie hinter Trump und eine Linke, die sich vor dem Wort Gerechtigkeit fürchtet.
 - [[Zeitgeist/Teresa Buecker — Zeit NEU DENKEN|Teresa Bücker — Zeit NEU DENKEN]] — Ohne Zeit keine Freiheit. Teresa Bücker hält dem Bild vom faulen Deutschland die unsichtbare Sorgearbeit entgegen und fragt, ob freie Zeit ein demokratisches Recht sein müsste.
 - [[Zeitgeist/Thomas Biebricher — Die Krise der Konservativen|Thomas Biebricher — Die Krise der Konservativen]] — Konservativ heißt bewahren. Thomas Biebricher fragt, warum ausgerechnet Konservative das disruptivste Wirtschaftssystem verteidigen, und zieht die Grenze nach rechts dort, wo jemand das Haus einreißen will.
+- [[Zeitgeist/Thomas Biebricher — Rechtspopulismus als Klassenprojekt|Thomas Biebricher — Rechtspopulismus als Klassenprojekt]] — Wenn alle nach unten schauen, wer rechts wählt, schaut einer nach oben. Thomas Biebricher fragt nach den Chefs, die den Staat für einen Sanierungsfall halten, und nach dem kleinen Laden, der ihnen glaubt.
 - [[Zeitgeist/Thomas Fricke — Wie die Wirtschaftskrise den Rechten nützt (Surplus)|Thomas Fricke — Wie die Wirtschaftskrise den Rechten nützt (Surplus)]] — Nicht Migration treibt die Menschen nach rechts, sagt Thomas Fricke, sondern das Gefühl, die Kontrolle über das eigene Leben zu verlieren – und Sparpolitik verstärkt es.
 - [[Zeitgeist/Bartunek — Tillschneider vor der Synagoge in Halle|Tillschneider vor der Synagoge in Halle]] — Wer einen Anschlag zum Amoklauf erklärt, muss den Täter nicht verstehen — und hat beim Gedenken trotzdem einen Platz in der ersten Reihe verlangt.
 - [[Zeitgeist/Tilo Jung — Erben Wirtschaft AfD-Strategie|Tilo Jung — Erben, Wirtschaft, AfD-Strategie]] — Wem gehört der Mehrwert, dem Gründer, der alles riskiert, oder denen, die ihn erarbeiten? Tilo Jung und der Unternehmer Tim Gabel streiten über Erbe, Eigentum und die Strategie der AfD.

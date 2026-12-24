@@ -363,6 +363,10 @@ Manow erklärt, warum Biebrichers „Mitte“ programmatisch leer wirkt. Seit 19
 
 Brown ist die schärfere Lesart derselben Kritik. Biebricher nennt die neoliberalen Denker ausdrücklich keine Antidemokraten und hält ihr Argument, den Markt so weit auszudehnen, dass weniger kollektiv entschieden werden muss, für nicht zu Ende gedacht. Für Brown ist genau diese Ausdehnung der Kern, eine „stealth revolution“, die den Demos von innen auflöst, während die Wahlen weiterlaufen. Wer zwischen beiden steht, muss entscheiden, ob er von Bedenken gegen Mehrheiten spricht oder vom Umbau der Demokratie selbst.
 
+### → [[Denker/Wendy Brown — Wenn Menschen Kapital werden#Was seither geschah|Wendy Brown — Wenn Menschen Kapital werden]]
+
+2014 sah Brown vor allem den Markt, der alles nach seinem Bild formt, das Argument, das Biebricher für nicht zu Ende gedacht hält. Später las sie, wie die neoliberalen Gründer die Demokratie selbst angriffen, und rückte damit näher an seinen Befund.
+
 ### → [[Clara Mattei — Geschichte der Austeritaetspolitik|Clara Mattei — Geschichte der Austeritätspolitik]]
 
 Die stärkste Gegenstimme zu einem Nebensatz Biebrichers. Unabhängige Zentralbanken sind für ihn der wenig umstrittene Fall der Entdemokratisierung, für Mattei der liberale Weg zur selben Sparpolitik, die der Faschismus mit Gewalt durchsetzte. Ihre Archivfunde zu Einaudi und Montagu Norman zeigen die wirtschaftliche Seite der „Präventivangst“ des italienischen Bürgertums, von der Biebricher spricht.
@@ -384,6 +388,11 @@ Anita Engels sucht eine Folge früher genau die fehlende Position: eine konserva
 ### → [[Zeitgeist/taz Bundestalk — 2026 in vier Thesen#Der Platz, den jemand frei macht|taz Bundestalk — 2026 in vier Thesen]]
 
 Sabine am Orde, seit Jahren mit der CDU befasst, sagt voraus, dass die AfD den Platz einnimmt, den eine zerfallende CDU frei macht. Ihr Kollege Stefan Reinecke erwartet ein Wegbröseln. Beide reden über Magdeburg im Winter 2026.
+
+### → [[Zeitgeist/Thomas Biebricher — Rechtspopulismus als Klassenprojekt|Thomas Biebricher — Rechtspopulismus als Klassenprojekt]]
+
+Der Vorläufer aus dem Sommer 2026. Dort sucht Biebricher den Rechtsruck bei den Unternehmern: beim Papierhändler Poujade, beim Politiker, der den Staat wie seine Firma führt, und bei Chefs, die an der Brandmauer rütteln.
+
 
 ---
 

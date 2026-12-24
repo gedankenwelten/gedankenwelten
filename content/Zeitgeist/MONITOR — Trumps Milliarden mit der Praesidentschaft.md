@@ -170,6 +170,10 @@ MONITOR schließt mit einer Diagnose, die über den Einzelfall hinausgeht: Keine
 
 ## Verbindungen
 
+### → [[Zeitgeist/Thomas Biebricher — Rechtspopulismus als Klassenprojekt#Nach Gutsherrenart|Thomas Biebricher — Rechtspopulismus als Klassenprojekt]]
+
+Biebricher hat für das, was MONITOR recherchiert, einen alten Begriff: Patrimonialismus. Der Staat wird behandelt, als gehöre er dem, der ihn regiert.
+
 ### → [[Sandra Navidi — Verbrecher getarnt als Regierung: Wie Trump die USA ausraubt (Der Standard)]]
 
 Navidi und MONITOR analysieren dasselbe Phänomen aus verschiedenen Winkeln: Navidi liefert den Gesamtrahmen — Trump als kleptokratischer Präsident, die USA als „Verbrecherstaat" — während MONITOR einzelne Deals granular nachzeichnet. Wo Navidi die Polymarket-Insider-Wetten und die SEC-Entmachtung beschreibt, zeigt MONITOR den konkreten Ölpreis-Fall vom 7. April. Zusammen ergeben sie ein vollständiges Bild der Trump-Kleptokratie.

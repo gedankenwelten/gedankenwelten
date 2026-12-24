@@ -2,7 +2,7 @@
 title: Thomas Biebricher — DenkerVita
 description: "Wer bewahren will, müsste dem Kapitalismus misstrauen: Thomas Biebricher erforscht den Neoliberalismus und die Krise der Konservativen zwischen Mitte und rechts außen."
 date: 2026-11-25
-aktualisiert: 2026-11-25
+aktualisiert: 2026-12-24
 raetsel: "Um neun ist es billiger. Um zwei nach neun klingelt die Theorie."
 tags: [denker-vita, politikwissenschaft, konservatismus, neoliberalismus, kapitalismus, demokratie, populismus, philosophie, deutschland, cdu]
 ---
@@ -73,6 +73,8 @@ tags: [denker-vita, politikwissenschaft, konservatismus, neoliberalismus, kapita
 - **Der Neoliberalismus entzieht der Demokratie ihre Gegenstände.** Sein Hauptkritikpunkt: Neoliberale Theorie und Praxis versuchen, bestimmte Entscheidungen dem Zugriff des demokratischen Souveräns und seiner Vertreter zu entziehen. Bei unabhängigen Zentralbanken sei das weniger umstritten, bei der Schuldenbremse oder bei Handelsfragen, die in Freihandelsabkommen ausgelagert werden, schon. *(Beleg: [▶ 2:07:55](https://www.youtube.com/watch?v=H8Ig7iCEBfI&t=7675)–[▶ 2:08:40](https://www.youtube.com/watch?v=H8Ig7iCEBfI&t=7720))*
 - **„Wir sind die Mitte“ ist noch kein Programm.** Wer sich nur als Mitte bestimmt, muss nicht sagen, wofür er steht, denn die Mitte definiert sich darüber, nicht extrem zu sein. Darin sieht Biebricher eine „programmatische Schwäche“ und eine stille Hufeisentheorie: Die Ränder erscheinen alle gleich schlecht. *(Beleg: [▶ 2:00:20](https://www.youtube.com/watch?v=H8Ig7iCEBfI&t=7220)–[▶ 2:01:06](https://www.youtube.com/watch?v=H8Ig7iCEBfI&t=7266))*
 
+- **Der Rechtspopulismus hat auch ein Oben.** Die gängige Erklärung, kleine Leute liefen aus Verdruss über linke Eliten nach rechts, hält er für unvollständig und fragt nach der Angebotsseite: nach Parteien, Medien und Geldgebern, die wirtschaftlich neoliberal und gesellschaftlich autoritär sind. Unter den Kapitalfraktionen interessieren ihn die Familienunternehmen; worin sich ihre wirtschaftlichen Interessen genau von denen der Börsenkonzerne unterscheiden, könne man beim heutigen Forschungsstand *„nicht präzise benennen“*. Zu den geteilten Interessen komme möglicherweise ein Habitus, der des Firmenlenkers. Dazu gehört sein Begriff *Patrimonialismus*: Der Unternehmer in der Politik behandelt den Staat wie seinen Besitz. *(Beleg: Jacobin Talks, [▶ 1:32](https://www.youtube.com/watch?v=dNT4Qmzkg6A&t=92)–[▶ 3:04](https://www.youtube.com/watch?v=dNT4Qmzkg6A&t=184), [▶ 9:57](https://www.youtube.com/watch?v=dNT4Qmzkg6A&t=597), [▶ 20:40](https://www.youtube.com/watch?v=dNT4Qmzkg6A&t=1240)–[▶ 22:11](https://www.youtube.com/watch?v=dNT4Qmzkg6A&t=1331))*
+
 ## Politische / ideologische Einordnung
 
 Sich selbst hat Biebricher nach eigenen Worten „nie als konservativ“ gesehen, das Milieu sei ihm aber nicht fremd; der Blick von außen zeige manches, was man von innen nicht sieht. Konservative, mit denen er zu tun habe, fänden sich in seinen Beschreibungen wieder, auch in den kritischen ([▶ 6:05](https://www.youtube.com/watch?v=H8Ig7iCEBfI&t=365)–[▶ 6:50](https://www.youtube.com/watch?v=H8Ig7iCEBfI&t=410)). Ein Parteiamt oder eine Mitgliedschaft ist uns nicht bekannt.
@@ -90,6 +92,7 @@ Wir ordnen ihn einer demokratietheoretisch argumentierenden Kritik des Neolibera
 ## Gedankenwelten-Notes
 
 - [[Thomas Biebricher — Die Krise der Konservativen]]
+- [[Zeitgeist/Thomas Biebricher — Rechtspopulismus als Klassenprojekt|Thomas Biebricher — Rechtspopulismus als Klassenprojekt]]
 - [[Roger de Weck — Was ist konservativ]] *(erwähnt: Moderator Schmitt zitiert* Mitte/Rechts*)*
 
 ---

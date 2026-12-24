@@ -338,6 +338,11 @@ Was Fromm rationale Autorität nennt, beschreibt der Bildungspolitiker Hellmut B
 
 Die Kyoto-Schule sucht das wahre Ich jenseits des einzelnen. Mit Fromm lässt sich fragen, wann daraus Unterwerfung wird.
 
+### → [[Zeitgeist/Thomas Biebricher — Rechtspopulismus als Klassenprojekt#Warum rückt der kleine Laden nach rechts?|Thomas Biebricher — Rechtspopulismus als Klassenprojekt]]
+
+Fromms Kleinbürger, siebzig Jahre später gemessen: Wo große Konzerne eine Branche unter sich aufteilen, verlieren Inhaber kleiner Firmen das Vertrauen in die Institutionen, und die radikale Rechte gewinnt. Die Studie steht in der Nachbesprechung zu Biebricher.
+
+
 ---
 
 ## Weiterdenken

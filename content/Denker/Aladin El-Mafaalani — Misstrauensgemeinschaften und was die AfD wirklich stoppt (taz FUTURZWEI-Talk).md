@@ -645,6 +645,11 @@ Anja Krüger erklärt die Lust am großen Bruch mit dem Satz *„der Staat tut j
 
 Dasselbe Rätsel, stabile Einstellungen und eine aufgewühlte Gesellschaft, mit einer anderen Lösung. El-Mafaalani sieht Misstrauische, die einander gefunden haben. Kumkar sieht eine öffentliche Rede, die abläuft, „als gäbe es zwei Lager“.
 
+### → [[Zeitgeist/Thomas Biebricher — Rechtspopulismus als Klassenprojekt#Der verhinderte Erlöser|Thomas Biebricher — Rechtspopulismus als Klassenprojekt]]
+
+El-Mafaalani erklärt mit dem Team, warum Anhänger auch bei schlechter Leistung bleiben. Biebricher schaut auf die Figur an der Spitze, bei Trump und Berlusconi: Erlöser und Verfolgter zugleich.
+
+
 ---
 
 ## Weiterdenken

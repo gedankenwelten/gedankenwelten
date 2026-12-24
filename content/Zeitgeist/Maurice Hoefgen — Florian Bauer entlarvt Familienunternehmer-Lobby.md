@@ -208,6 +208,11 @@ Der dritte Fall im selben Format, eine Etage höher. Hier lehnt eine Lobbyistin 
 
 Dieselbe Lobby, dasselbe Kommentarformat, umgekehrtes Urteil: Oetting wirft einem ZDF-Journalisten vor, in einer Pressekonferenz nicht nachzuhaken, in der eine Nachfrage gar nicht vorgesehen war. Bauer hatte dafür ein ganzes Interview.
 
+### → [[Zeitgeist/Thomas Biebricher — Rechtspopulismus als Klassenprojekt#Welche Unternehmer gehen nach rechts?|Thomas Biebricher — Rechtspopulismus als Klassenprojekt]]
+
+Biebricher sieht in Familienunternehmen eine eigene Kapitalfraktion und erinnert daran, dass ihr Verband in der Eurokrise gegen die Hilfen für Griechenland stand. Die Nachbesprechung hält Spenden und Umfragen daneben, und die stützen das nur zum Teil.
+
+
 ---
 
 ## Weiterdenken

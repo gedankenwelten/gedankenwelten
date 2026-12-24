@@ -2,7 +2,7 @@
 title: "NoAfD"
 date: 2026-04-27
 erstellt: 2026-04-27
-aktualisiert: 2026-12-23
+aktualisiert: 2026-12-24
 description: "Was will die AfD, wenn sie vor vielen leise spricht? Fünf offene Fragen, gemessen an Wortlaut, Programm und Praxis, mit dem Mann, der seit Dezember 2026 in Sachsen-Anhalt ihr erster Ministerpräsident ist."
 raetsel: "Leise im Studio. Die Vorlage für die erste Unterschrift ist schon gedruckt."
 panorama-art: wachsend
@@ -158,6 +158,8 @@ Darunter liegt ein Mechanismus, den mehrere Notes von verschiedenen Seiten besch
 
 Dahinter stehen materielle Gründe, die keine Ausrede sind und trotzdem wirken: Ungleichheit, Erbschaft statt Leistung, das Gefühl von Kontrollverlust nach Austerität und Inflation (Butterwegge, Linartas, Flassbeck, Fricke). Und ein Netz, das über Deutschland hinausreicht: CPAC, Heritage und das Atlas-Netzwerk, Elon Musk als Verstärker, der die Reichweite besitzt, KI-Inhalte, die ein Vorfeld schaffen, in dem erfundene Frauen echte Wut erzeugen.
 
+Und das Geld der Wirtschaft? Es fließt bisher vor allem woandershin. Von Firmen und Organisationen bekam die CDU 2024 rund 15 Millionen Euro, die AfD 332.000 ([Abgeordnetenwatch](https://www.abgeordnetenwatch.de/recherchen/parteispenden/parteispenden-neue-liste-zeigt-wer-die-parteikassen-fuellt), nach den Rechenschaftsberichten). Im Jahr darauf wuchsen ihre Großspenden von so gut wie nichts auf rund fünf Millionen Euro ([LobbyControl](https://www.lobbycontrol.de/parteienfinanzierung/parteispenden-2025-afd-grossspenden-explodieren-123936/)); fast die Hälfte davon ist eine Plakatspende, die das Berliner Verwaltungsgericht für unzulässig hält, weil der wahre Spender nicht feststellbar ist ([Urteil vom 07.05.2026](https://www.berlin.de/gerichte/verwaltungsgericht/presse/pressemitteilungen/2026/pressemitteilung.1669167.php), Berufung war möglich). In den Chefetagen der Industrie sahen 2024 drei Viertel der Befragten in der AfD ein Risiko für EU und Euro ([Bergmann & Diermeier 2024](https://www.iwkoeln.de/fileadmin/user_upload/Studien/Kurzberichte/PDF/2024/IW-Kurzbericht_2024-Unternehmensbefragung-Risiken-AfD.pdf), arbeitgebernahes Institut). Mehr dazu in der [[Zeitgeist/Thomas Biebricher — Rechtspopulismus als Klassenprojekt#Welche Unternehmer gehen nach rechts?|Biebricher-Nachbesprechung]].
+
 **Die Stimmen**
 
 - **[[Denker/Silvia Rivera Cusicanqui — Dekolonisierung und lo Chixi#Kolonialismus als Scharnier — eine Kette, die alle durchzieht|Silvia Rivera Cusicanqui]]:** Der Faschismus bietet jedem eine Identität oberhalb von irgendwem; so wählen auch Eingewanderte gegen die Neuankömmlinge.
@@ -167,6 +169,7 @@ Dahinter stehen materielle Gründe, die keine Ausrede sind und trotzdem wirken: 
 - **[[Zeitgeist/Annette Dittert — Dear Britain#Migration als Vehikel, nicht als Thema|Annette Dittert]]:** Migration ist das Vehikel, nicht das Thema; in Großbritannien sieht man, wohin dasselbe Schema führt.
 - **[[Zeitgeist/Katharina Nocun — Wie KI-Content das politische Vorfeld der extremen Rechten praegt#Frauen, die es nicht gibt|Katharina Nocun]]:** Erfundene Frauen erzählen erfundene Geschichten, und die Wut darauf ist echt.
 - **[[Denker/Aladin El-Mafaalani — Misstrauensgemeinschaften und was die AfD wirklich stoppt (taz FUTURZWEI-Talk)#Misstrauensgemeinschaften haben kein positives Projekt|Aladin El-Mafaalani]]:** Misstrauensgemeinschaften haben kein positives Projekt; was sie zusammenhält, ist das gemeinsame Nein.
+- **[[Zeitgeist/Thomas Biebricher — Rechtspopulismus als Klassenprojekt#Der Gürtel um Stuttgart|Thomas Biebricher]]:** In Gegenden, denen es jahrzehntelang immer besser ging, politisiert die AfD die Angst vor dem Verlust, wohl mehr noch als den Verlust selbst.
 
 <details><summary>Weitere Stimmen (5)</summary>
 
@@ -234,6 +237,7 @@ Was das Feuer löscht, ist weniger umstritten, als die Debatte vermuten lässt. 
 | 16.12.2026 | [[Zeitgeist/Heike Kluever — Brandmauer neu denken#Wohin gehen die Stimmen nach einem Verbot?\|Heike Klüver — Brandmauer NEU DENKEN]] | Was hilft? Wohin die Stimmen einer verbotenen Partei gehen (Kao & Weigand 2026, Arenas 2021), der Ausschluss von der Finanzierung, der Bundesratsantrag zur Prüfung |
 | 22.12.2026 | [[Zeitgeist/Albrecht von Lucke und Jenny Guenther — Verbieten oder eintreten#Kann man eine Partei verbieten, die 44 Prozent wählen?\|Lucke und Günther — Verbieten oder eintreten?]] | Was hilft? Die Größe einer Partei im Verbotsverfahren (BVerfG 2017, Meinel und Müller gegen Hecker), Merz' Absage an die Arbeitsgruppe |
 | 23.12.2026 | [[Zeitgeist/Justus Bender — Deutschland 2033#Wer darf einem Staatsanwalt sagen, was er tun soll?\|Justus Bender — Deutschland 2033]] | Was tut sie, wo sie Macht hat? Das Weisungsrecht gegenüber Staatsanwälten: AfD-Gesetzentwurf 2024 gegen die Antwort des Landesverbands 2026; Bergh & Kärnä 2026 zur Entzauberung |
+| 24.12.2026 | [[Zeitgeist/Thomas Biebricher — Rechtspopulismus als Klassenprojekt#Welche Unternehmer gehen nach rechts?\|Thomas Biebricher — Rechtspopulismus als Klassenprojekt]] | Woraus schöpft sie ihre Kraft? Unternehmensspenden 2024 und Großspenden 2025, Urteil zur Plakatspende, Verbände und Chefetagen (Kinderman 2020, Bergmann & Diermeier 2024) |
 
 ---
 

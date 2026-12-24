@@ -255,6 +255,11 @@ Auch der Milliardär habe am Sonntag nur eine Stimme, wendet Tilo Jung dort mit 
 
 Das jüngste Geschenk mit Bedingungen: OpenAI bietet dem Staat fünf Prozent seiner Aktien an, ohne Sitz im Aufsichtsgremium. Geld ja, Stimme nein, so lesen wir es mit Giridharadas.
 
+### → [[Zeitgeist/Thomas Biebricher — Rechtspopulismus als Klassenprojekt#Nach Gutsherrenart|Thomas Biebricher — Rechtspopulismus als Klassenprojekt]]
+
+Noch ein Gutsherr. Bei Biebricher verschenkt er nichts, er zieht ins Ministerium ein und führt den Staat, als gehöre er ihm.
+
+
 ---
 
 ## Weiterdenken
