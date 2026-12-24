@@ -124,6 +124,10 @@ Beide nehmen der Bildung ihr Aufstiegsversprechen, von entgegengesetzten Enden: 
 
 Seine Kollegin in Yale sucht den Ursprung der Elite im Wählen selbst und will darum losen. Die Studie über die Yale-Studierenden, an der Markovits mitschrieb, passt zu ihrem Argument (unsere Verbindung).
 
+### → [[DenkerVita/Chizuko Ueno|Chizuko Ueno]]
+
+Im April 2019 sagte die japanische Soziologin den Erstsemestern der Universität Tokio, dass sie an den Lohn der Anstrengung glauben könnten, verdankten sie ihrer Umgebung. Markovits' Buch erschien im September desselben Jahres; voneinander sprechen beide in unseren Quellen nicht (unsere Verbindung).
+
 ## Gedankenwelten-Notes
 
 **Wo sein Buch besprochen wird**

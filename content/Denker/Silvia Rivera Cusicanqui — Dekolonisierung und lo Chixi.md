@@ -343,6 +343,10 @@ Eine andere Form der Autonomie gegenüber dem Staat: Der Politikwissenschaftler 
 
 Flüsse, die mit einem sprechen, und Gerichte, die über sie urteilen: Das Panorama fragt, was beim Übersetzen vom einen ins andere verloren geht.
 
+### → [[Denker/Chizuko Ueno — Was Frauen im Weg steht#Dass ich dieses Kind nicht umgebracht habe|Chizuko Ueno — Was Frauen im Weg steht]]
+
+Die japanische Soziologin Chizuko Ueno hofft, dass Sorge Gewaltlosigkeit einübt. Rivera Cusicanquis Nana Rosita zeigt die andere Seite: was ein Kind lernt, dem man sagt, dass es die nicht liebhaben muss, die es trägt (unsere Brücke).
+
 ---
 
 ## Weiterdenken

@@ -85,6 +85,7 @@ Eine deutsche Buchübersetzung kennt die Deutsche Nationalbibliothek nicht (Abfr
 - [[DenkerVita/Simone Weil|Simone Weil]] — Weils Entwurzelung, für sie die Krankheit der Moderne, und Xiangs verschwundenes Nahes beschreiben einen verwandten Verlust; Weil warnt, Entwurzelte entwurzelten andere, Xiang, wer nicht mehr mit sich sein könne, mache andere zu Werkzeugen (so unsere Verbindung, Xiang nennt Weil nicht).
 - [[DenkerVita/Zhao Tingyang|Zhao Tingyang]] — Zwei chinesische Denker, die das vereinzelte Subjekt verwerfen, aus entgegengesetzter Richtung: Zhao baut eine Ordnung der Koexistenz von der Welt her, Xiang beginnt bei den ersten fünfhundert Metern; Xiangs Forderung, die Höhe und das Feine zusammenzudenken, spannt beide zusammen (unsere Einordnung, keiner nennt den anderen).
 - [[DenkerVita/Jose Vicente Granado|José Vicente Granado]] — Was Xiang in den Hochhäusern vermisst, gibt es in Granados spanischem Dorf noch: Dort kenne man voneinander sogar die Marke der Unterwäsche, sagt er. Von Xiang spricht er nicht, die Brücke ist unsere
+- [[DenkerVita/Chizuko Ueno|Chizuko Ueno]] — Auch die japanische Soziologin hat in China ein großes Publikum, ihr Briefwechsel mit Suzumi Suzuki stand 2022 auf Platz eins der Douban-Bücher des Jahres. Was Xiang von Forschern verlangt, aus einem privaten Problem ein öffentliches Thema zu machen, hat sie mit der unbezahlten Hausarbeit getan (unsere Verbindung).
 
 ## Gedankenwelten-Notes
 

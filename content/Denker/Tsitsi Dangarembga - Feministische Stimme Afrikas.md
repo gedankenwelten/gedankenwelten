@@ -309,6 +309,10 @@ Graneß zeigt die ethische Seite von Ubuntu und Utu an einem Begrüßungsritual 
 
 Dangarembga findet das Rassendenken schon bei Kant. Die Note über seinen Aufklärungsaufsatz geht dem nach: was er drucken ließ, was nur in seinen Notizen steht, und worüber die Forschung streitet.
 
+### → [[Denker/Chizuko Ueno — Was Frauen im Weg steht#Wozu eigentlich mehr Frauen?|Chizuko Ueno — Was Frauen im Weg steht]]
+
+Ein „Seid wie wir“ hört auch die japanische Soziologin Chizuko Ueno, bei ihr kommt es von den Männern, und sie lehnt es ab. Wo Dangarembga selbst den Status eines Patriarchen hat, warnt Ueno, ein Tausch der Plätze lasse die Rangordnung stehen (unsere Gegenüberstellung).
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

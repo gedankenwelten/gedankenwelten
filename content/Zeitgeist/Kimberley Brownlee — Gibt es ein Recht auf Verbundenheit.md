@@ -301,6 +301,10 @@ halloHelga ist eine KI-Stimme, die alleinlebende ältere Menschen anruft. Sie so
 
 Brownlees kleine Verbindung, unbeabsichtigt gefilmt: Nach neunzig Kilometern Gegenwind sagt eine Radreisende in Podgorica, was es zu essen gibt, und die zwei können vor Lachen nicht mehr aufhören. Einen Witz hat keiner gemacht. Die Brücke ist unsere.
 
+### → [[Denker/Chizuko Ueno — Was Frauen im Weg steht#Wer macht die Arbeit, die übrig bleibt?|Chizuko Ueno — Was Frauen im Weg steht]]
+
+Elizabeth Brakes Einwand, die Last der Fürsorge träfe vor allem Frauen und Minderheiten, führt zur japanischen Soziologin Chizuko Ueno. Sie zeigt an drei Modellen, Staat, Markt und Familie, wer jeweils bezahlt; von Brownlee spricht sie nicht.
+
 ---
 
 ## Weiterdenken

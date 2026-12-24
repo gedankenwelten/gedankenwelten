@@ -6,6 +6,17 @@ tags:
   - links
 ---
 
+## Chizuko Ueno — Was Frauen im Weg steht
+
+| | |
+|---|---|
+| **Vortrag** | [女性の活躍を阻むもの](https://www.youtube.com/watch?v=mGBruwB-7Us) (International House of Japan, 01.09.2020, Japanisch, 68 Min.) |
+| **Essay** | [Ueno zur ersten Regierungschefin](https://wan.or.jp/article/show/12241) (*Sekai* 1/2026, bei WAN) |
+| **Allein sterben** | [Asahi 2021](https://www.asahi.com/relife/article/14250651) · [Nakamaaru 2022, mit Misato Kojima](https://nakamaaru.asahi.com/article/14796362) · [Polizeibehörde 2025](https://www.npa.go.jp/publications/statistics/shitai/hitorigurashi/R7nennreikaisoubetu.pdf) · [Nakou u. a. 2025](https://doi.org/10.1007/s40520-024-02925-1) |
+| **Geburten** | [Weltbank](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN) (Grafik) · [Hellstrand u. a. 2021](https://doi.org/10.1215/00703370-9373618) · [Begall & Hiekel 2025](https://doi.org/10.1111/padr.12721) |
+| **Notiz** | [[Denker/Chizuko Ueno — Was Frauen im Weg steht]] · [[DenkerVita/Chizuko Ueno]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Ueno_Frauen_im_Weg_Transkript.txt` |
+
 ## taz Bundestalk — 2026 in vier Thesen (23.12.2026)
 
 | | |

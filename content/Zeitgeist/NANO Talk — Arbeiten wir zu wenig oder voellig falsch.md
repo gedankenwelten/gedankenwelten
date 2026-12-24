@@ -242,6 +242,10 @@ Teresa Bücker hat mit *Alle Zeit* (2022) eine der wichtigsten deutschsprachigen
 
 Schaupps zweite Hälfte der Demokratie, gefilmt: Eine Belegschaft wählt ihren Verwaltungsrat und damit ihre Chefs. Der Preis steht mit im Bild, mehr Arbeit für dasselbe Geld.
 
+### → [[Denker/Chizuko Ueno — Was Frauen im Weg steht#Unter aller anderen Arbeit|Chizuko Ueno — Was Frauen im Weg steht]]
+
+Die japanische Soziologin Chizuko Ueno fragt seit 1990, warum die Arbeit an Kinderbett und Sterbebett unter aller anderen steht. Redeckers Satz, je notwendiger etwas sei, desto mehr halte man es unten, liest sich wie eine Antwort darauf; die Verbindung ist unsere.
+
 ---
 
 ## Weiterdenken

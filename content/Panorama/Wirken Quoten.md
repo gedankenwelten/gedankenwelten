@@ -2,7 +2,7 @@
 title: "Wirken Quoten?"
 date: 2026-10-10
 erstellt: 2026-10-10
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-24
 description: "Ein Platz am Tisch, reserviert: Was ändert eine Quote unterhalb der Quote, wen hebt sie und wen nicht, kostet sie die, die sie heben soll, ihr Ansehen, und ändert sie, was entschieden wird? Vier offene Fragen und die Stimmen, die an ihnen reiben."
 raetsel: "Der Stuhl war frei gehalten. Gesessen hat, wer die Treppe kannte."
 panorama-art: wachsend
@@ -104,6 +104,8 @@ In den USA ist der Befund dünner. Bürgermeisterinnen, die knapp gewannen, füh
 
 Ein Land ist weit darüber hinaus: Ruanda hat seit 2008 mehr Frauen als Männer im Parlament, seit 2024 sind es 63,8 Prozent ([IPU](https://data.ipu.org/women-ranking/?date_month=10&date_year=2026)). Frauenthemen kommen dort leichter auf die Tagesordnung, die Gesetze selbst ändern sich wenig ([Devlin & Elgie 2008](https://doi.org/10.1093/pa/gsn007), Interviewstudie). Die größte Wirkung fand die Ethnologin Jennie Burnet abseits der Gesetze, im Respekt für Frauen in Familie und Gemeinde, mit mehr Streit in Ehen als Preis ([Burnet 2011](https://doi.org/10.1017/s1743923x11000250), Ethnografie). Und sie beschreibt ein Paradox: Je mehr Frauen beteiligt sind, desto weniger können sie bewegen, weil der Staat zugleich enger wird ([Burnet 2008](https://doi.org/10.1093/afraf/adn024), Ethnografie); Präsident Kagame gewann 2024 mit 99 Prozent.
 
+Aus Japan kommen zwei Antworten, die nicht recht zusammenpassen. Kommunen mit mindestens einer Rätin hatten im Schnitt gut vier Maßnahmen zur Vereinbarkeit von Beruf und Familie statt gut zwei, ein Anteil von einem Fünftel und mehr brachte nichts hinzu ([Yamamoto 2022](https://doi.org/10.50867/afreport.2022_075), Forschungsbericht, 555 Kommunen). Beim Ausbau der Kinderbetreuung fand eine andere Auswertung keinen gesicherten Zusammenhang ([Yamada 2024](https://doi.org/10.1093/ssjj/jyae016), Mehrebenenanalyse). Und es zählt, wo die Frauen sitzen: In 22 Demokratien gingen mehr weibliche Abgeordnete mit niedrigeren Rüstungsausgaben einher, eine Frau an der Regierungsspitze mit höheren, je nach Frauenanteil und Parteidisziplin verschieden stark ([Koch & Fulton 2011](https://doi.org/10.1017/s0022381610000824), Ländervergleich 1970–2000).
+
 Was fehlt: eine Antwort für frei gewählte Parlamente, in denen schon ein Drittel Frauen sitzt. Die starken Befunde stammen aus Gemeinderäten und aus Ländern, in denen der Staat wenig liefert.
 
 **Die Stimmen**
@@ -114,6 +116,7 @@ Was fehlt: eine Antwort für frei gewählte Parlamente, in denen schon ein Dritt
 - **[[Zeitgeist/Sandra Navidi — Frauenrechte in Trumps Amerika#Wählen Frauen anders?|Sandra Navidi]]:** Frauen seien eher sozial eingestellt und wählten eher Demokraten, und genau darum wolle die Rechte sie aus der Wahl drängen.
 - **[[Kultur/Ruanda — Land der Frauen#Zweiter Teil — Die Erdnüsse von Bugesera|Immaculée, Bugesera (Ruanda, 2009)]]:** Ihre Frauenkooperative entscheidet per Handzeichen, und die Präsidentin bremst den eigenen Eifer, damit keine Frau geht; verändert hat sich zuerst, wer im Dorf das Wort hat.
 - **[[Denker/Silvia Rivera Cusicanqui — Dekolonisierung und lo Chixi#Der Mehrwert kennt kein Lager|Silvia Rivera Cusicanqui]]:** Eine indigene Frau im Ministeramt kann auch ein symbolischer Mehrwert sein, den andere abschöpfen; ihr Beispiel ist die Kulturministerin, die die rechte Übergangspräsidentin Áñez 2019 ernannte.
+- **[[Denker/Chizuko Ueno — Was Frauen im Weg steht#Wozu eigentlich mehr Frauen?|Chizuko Ueno]]:** Der Anteil der Frauen ist ein Mittel, ändern soll sich die Gesellschaft. Dass Firmen mit Frauen mehr verdienen, bestreitet sie nicht, als Grund genügt es ihr nicht; und über die erste Regierungschefin Japans hat sie sich nicht gefreut.
 
 > [!question] Die Reibung
 > In Westbengalens Dörfern veränderte die Ratsvorsitzende, wofür Geld ausgegeben wurde, in Spaniens Gemeinden änderte die Listenquote die Finanzen nicht. *Wirkt eine Frau am Tisch dort am meisten, wo der Staat am wenigsten liefert, und was hieße das für einen Bundestag, der schon zu einem Drittel weiblich ist?*
@@ -132,6 +135,7 @@ Was fehlt: eine Antwort für frei gewählte Parlamente, in denen schon ein Dritt
 | 03.12.2026 | [[Zeitgeist/hr — Wir wollen mehr, Arbeit ohne Barrieren#Wirken Quoten?\|hr — Wir wollen mehr. Arbeit ohne Barrieren]] | Was ändert eine Quote unterhalb der Quote? Schwelle bei 40 (Hiesinger 2022), Ungarn (Krekó & Telegdy 2025), Anrechnung von Werkstattaufträgen (§ 223 SGB IX, Kaltenborn 2025) |
 | 03.12.2026 | [[Kultur/Ruanda — Land der Frauen#Was seither geschah\|Ruanda — Land der Frauen]] | Ändert sie, was entschieden wird? Ruanda: Frauenmehrheit seit 2008, 63,8 % (IPU 2026), Agenda statt Gesetze (Devlin & Elgie 2008), Respekt im Alltag (Burnet 2011), Paradox im autoritären Staat (Burnet 2008) · Stimme Immaculée |
 | 15.12.2026 | [[Denker/Demirovic und Sarbo — bell hooks und die Bedeutung von Klasse#Wen hebt die Repräsentation?\|Demirović und Sarbo — bell hooks und die Bedeutung von Klasse]] | Wen hebt sie? Schwarze Bürgermeister (Hopkins & McCabe 2012, Nye u. a. 2015), Prop 209 (Bleemer 2022), Klassenkanäle an der Spitze (Chetty, Deming & Friedman 2025), Harvard nach SFFA (18 → 9,3 %) · Stimme Sarbo |
+| 24.12.2026 | [[Denker/Chizuko Ueno — Was Frauen im Weg steht#Mehr Frauen, wozu?\|Chizuko Ueno — Was Frauen im Weg steht]] | Ändert sie, was entschieden wird? Japan: Rätinnen und Vereinbarkeit (Yamamoto 2022, Yamada 2024), Parlament und Regierungsspitze (Koch & Fulton 2011), Takaichi als erste Regierungschefin, Unterhaus 2026 mit 14,6 % · Stimme Ueno |
 
 ---
 

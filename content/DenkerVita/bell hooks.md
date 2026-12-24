@@ -126,6 +126,7 @@ Auch nach ihrem Tod bleibt sie ein Streitpunkt der amerikanischen Bildungspoliti
 - **[[DenkerVita/Isabel Wilkerson|Isabel Wilkerson]]** — Wilkerson zeigt Kaste an Menschen, die trotz Rang und Wohlstand für Personal gehalten werden (ihr Beispiel ist der *Vogue*-Chefredakteur Edward Enninful); hooks erzählt eine verwandte Szene als Frage nach Klasse und Hautfarbe (so unsere Lesart).
 - **[[DenkerVita/Tibor Derdak|Tibor Derdák]]** — auch er beruft sich auf Paulo Freire, will dessen Marxismus aber abstreifen wie ein Gewand.
 - **[[DenkerVita/Imola Malek|Imola Málek]]** — verbindet wie hooks die Anklage der Verhältnisse mit Rat für den Einzelnen (so unsere Einordnung).
+- **[[DenkerVita/Chizuko Ueno|Chizuko Ueno]]** — Beiden genügt kein Feminismus, der nur nach oben will. Die japanische Soziologin sagt für ihr Land, das Geschlecht erfülle dort die Funktion von Rasse und Klasse, wo hooks drei ineinandergreifende Stränge sieht (so unsere Gegenüberstellung).
 
 ## Gedankenwelten-Notes
 

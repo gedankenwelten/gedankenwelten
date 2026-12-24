@@ -92,6 +92,7 @@ Beide Aufsätze hat das Kyoto Institute of Philosophy finanziell unterstützt, s
 - [[DenkerVita/Martin Buber|Martin Buber]] — „Der Mensch wird am Du zum Ich.“ Buber braucht ein Gegenüber, Deguchi ein Wir, zu dem auch Straßen und Sauerstoff gehören (unsere Einordnung).
 - [[DenkerVita/Thich Nhat Hanh|Thich Nhat Hanh]] — *Interbeing* heißt: Nichts existiert für sich allein. Deguchi begründet Verwandtes aus der Handlung, mit den Werkzeugen der analytischen Philosophie (unsere Einordnung).
 - [[DenkerVita/Kojin Karatani|Kojin Karatani]] — Er untersucht, wie Kapital, Nation und Staat einander stützen. Das ist eine Rückfrage an jedes Wir, auch an eines, das ein Konzern fördert (unsere Einordnung).
+- [[DenkerVita/Chizuko Ueno|Chizuko Ueno]] — Die Soziologin verlangt Achtung für Schwache als Schwache, er macht das Nichtkönnen zum Grund der Unersetzlichkeit. An sein Wir ließe sich mit ihr fragen, wer darin die Sorge übernimmt (unsere Einordnung).
 
 ## Gedankenwelten-Notes
 

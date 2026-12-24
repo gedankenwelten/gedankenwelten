@@ -252,3 +252,7 @@ Der NANO Talk ist Bückers unmittelbarste Parallele: Schaupp und Redecker benenn
 ### → [[Geistesblitz/Marquardt - Zeit als Schluessel zum guten Leben]]
 
 Marquardt stellt dieselbe Zeitfrage aus entgegengesetzter Richtung: Wo Bücker fragt *wer* das Recht auf Zeit hat (Machtfrage), fragt Marquardt *wie* Zeit erfüllt erlebt wird (Phänomenologie). Der produktive Widerspruch: Ohne Bückers Zeitgerechtigkeit bleibt Marquardts Zeitphilosophie Privileg-Denken — ohne Marquardts Tiefendimension bleibt Bückers Zeitpolitik strukturell, aber leer von gelebtem Sinn.
+
+### → [[Denker/Chizuko Ueno — Was Frauen im Weg steht#Ein schlechtes Gleichgewicht|Chizuko Ueno — Was Frauen im Weg steht]]
+
+Die japanische Soziologin Chizuko Ueno setzt wie Bücker bei der Arbeitszeit an: Gingen Männer und Frauen pünktlich, ließen sich auch Kinder großziehen. Bückers Hinweis, dass die Sorge nach Feierabend erst beginnt, trifft auch dieses Rezept, so unsere Lesart.

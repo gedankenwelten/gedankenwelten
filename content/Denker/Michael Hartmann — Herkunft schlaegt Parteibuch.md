@@ -394,6 +394,10 @@ Sauer beobachtet, dass über Menschen, die „irgendwie unterschichtlich“ wirk
 
 bell hooks kritisierte schon 2000 einen Feminismus, der bürgerliche Frauen in mächtige Positionen brachte und den Zusammenhang mit Klasse vergaß; Hartmann findet das an der Frauenquote wieder.
 
+### → [[Denker/Chizuko Ueno — Was Frauen im Weg steht#Wer macht die Arbeit, die übrig bleibt?|Chizuko Ueno — Was Frauen im Weg steht]]
+
+Eine Gegenstimme aus Japan: Für Hartmann entscheidet die soziale Position, die Soziologin Chizuko Ueno sagt, in Japan wirke das Geschlecht so wie anderswo Rasse und Klasse. Beide beschreiben Führungsschichten, die sich immer wieder selbst hervorbringen (unsere Gegenüberstellung).
+
 ---
 
 ## Weiterdenken

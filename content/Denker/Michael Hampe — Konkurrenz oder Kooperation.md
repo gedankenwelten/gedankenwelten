@@ -490,6 +490,10 @@ Im Publikumsteil hält Hampe beides fest: Kants Aufforderung gelte noch, und üb
 
 Hampes Frontier, der Raum ohne Staat auf Kosten der Indigenen, hat bei dem Politikwissenschaftler James C. Scott ältere Verwandte, so unsere Lesart. Auch die Freien an den Rändern der alten Reiche lebten zum Teil davon, dass sie andere verkauften.
 
+### → [[Denker/Chizuko Ueno — Was Frauen im Weg steht#Wozu eigentlich mehr Frauen?|Chizuko Ueno — Was Frauen im Weg steht]]
+
+„Es gibt gar nicht Starke und Schwache“, so gibt Hampe Kropotkin wieder. Die japanische Soziologin Chizuko Ueno behält das Wort und verlangt eine Gesellschaft, in der Schwache als Schwache geachtet werden (unsere Gegenüberstellung).
+
 ---
 
 ## Weiterdenken

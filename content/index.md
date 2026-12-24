@@ -48,6 +48,10 @@ Die Gedankenwelten (luc)
 
 ### Denker
 
+> **24.12.** — [[Denker/Chizuko Ueno — Was Frauen im Weg steht|Chizuko Ueno — Was Frauen im Weg steht]]
+>
+> Feminismus heißt für sie, dass Schwache als Schwache geachtet werden. Die Soziologin Chizuko Ueno fragt, wozu es mehr Frauen an der Spitze braucht und wer dann die Sorge übernimmt.
+
 > **24.12.** — [[Denker/Ailton Krenak — Die Erde bewohnen|Ailton Krenak — Die Erde bewohnen]]
 >
 > Der Fluss ist ein Großvater, die Stadt eine Ruine des Waldes, und immer trägt jemand die Steine. Ailton Krenak fragt in Paris, ob wir Bürger des Waldes werden können.
@@ -64,11 +68,7 @@ Die Gedankenwelten (luc)
 >
 > „Kunst gibt nicht das Sichtbare wieder, sondern macht sichtbar“: Paul Klees Text von 1920, ganz gelesen. Eine Linie geht wandern, vor dem Bild steht ein Stuhl, und 1937 hängt er am Pranger.
 
-> **22.12.** — [[Denker/Landemore und Van Reybrouck — Das Los und die Besten|Hélène Landemore und David Van Reybrouck — Das Los und die Besten]]
->
-> Wählen heißt auslesen, losen heißt probieren wie mit dem Löffel. Hélène Landemore und David Van Reybrouck über eine Demokratie, in der jeder einmal an der Reihe ist, und über das, was dem Los fehlt.
-
-> → *9 weitere in* [[Denker]]
+> → *10 weitere in* [[Denker]]
 
 ### Panorama
 
@@ -92,7 +92,7 @@ Die Gedankenwelten (luc)
 >
 > Vom Willen zur Tat: Woran bleibt eine Demokratie hängen, wer berät und wer entscheidet, muss sie langsam sein, was kostet ein gebrochenes Versprechen, wer bewacht die Handelnden, und mit wem fängt sie nach einer Diktatur neu an? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
 
-> → *26 weitere in* [[Panorama]]
+> → *27 weitere in* [[Panorama]]
 
 ### Geistesblitz
 

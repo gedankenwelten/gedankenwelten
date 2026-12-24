@@ -2162,3 +2162,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Mai Thi Nguyen-Kim
 **Status:** ✓ Vollanalyse — [[DenkerVita/Mai Thi Nguyen-Kim]]
+
+## Chizuko Ueno
+**Status:** ✓ Vollanalyse — [[DenkerVita/Chizuko Ueno]]

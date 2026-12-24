@@ -1198,6 +1198,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## U
 
+**[[DenkerVita/Chizuko Ueno|Chizuko Ueno]]** — Soziologin und Feministin (geb. 1948, Toyama), emeritiert an der Universität Tokio; fragt, warum Sorgearbeit so wenig zählt, und verteidigt das Sterben allein zu Hause gegen das Wort vom „einsamen Tod“
+
 ## V
 
 **[[DenkerVita/Russell Vought|Russell Vought]]** — Trumps Haushaltsdirektor (OMB), Autor von Kapitel 2 im Handbuch von Project 2025; der Präsident müsse nicht alles ausgeben, was der Kongress bewilligt

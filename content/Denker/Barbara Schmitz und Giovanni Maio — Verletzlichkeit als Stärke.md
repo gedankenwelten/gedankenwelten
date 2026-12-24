@@ -204,6 +204,10 @@ Krauthausens „Jeder von uns stirbt behindert“ ist ihre geteilte Verletzbarke
 
 Ein Sozialarbeiter in einem spanischen Dorf will die Alten so betreuen, wie sie es wollen, und sucht dann stundenlang nach einer Vierundachtzigjährigen, die spazieren gegangen ist. Die Nähe zu Maio sehen wir.
 
+### → [[Denker/Chizuko Ueno — Was Frauen im Weg steht#Dass ich dieses Kind nicht umgebracht habe|Chizuko Ueno — Was Frauen im Weg steht]]
+
+Die japanische Soziologin Chizuko Ueno teilt den Ausgangspunkt, jeder Starke werde einmal schwach, und fragt nach der Macht der Sorgenden: Sorge ist für sie eine Übung darin, diese Macht zu zügeln (unsere Verbindung).
+
 ---
 
 ## Weiterführende Quellen
