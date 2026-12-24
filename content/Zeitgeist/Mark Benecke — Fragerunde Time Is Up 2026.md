@@ -125,11 +125,11 @@ Ihre Erklärung ist nicht Resignation der Menschen, sondern Verdrängung durch a
 
 [▶ 47:20](https://www.youtube.com/watch?v=Rqhnn6AZ5AA&t=2840) — Die unvermeidliche Frage: Gibt es noch Hoffnung? Pöttinger dreht sie um: „Brauche ich Hoffnung, wenn ich Entschlossenheit habe? Brauche ich Hoffnung, wenn ich Wut habe?"
 
-[▶ 48:05](https://www.youtube.com/watch?v=Rqhnn6AZ5AA&t=2885) — Benecke antwortet mit der wohl tiefgründigsten Passage der Runde. Die messbaren Bedingungen lassen die „klassische Hoffnung aus dem Kinderbuch" nicht mehr zu. Was bleibt: der Handlungsspielraum, den man selbst absteckt. Nicht als Vermächtnis, nicht als politisches Konstrukt — sondern als Entscheidung im nächsten Moment.
+[▶ 48:05](https://www.youtube.com/watch?v=Rqhnn6AZ5AA&t=2885) — Benecke antwortet mit der wohl tiefgründigsten Passage der Runde. Die messbaren Bedingungen lassen die „klassische Hoffnung aus dem Kinderbuch" nicht mehr zu. Was bleibt: der Handlungsspielraum, den man selbst absteckt. Ob man ihn als Vermächtnis, als Ermächtigung oder als politisches Konstrukt versteht, ist ihm „völlig egal“. Die Hoffnung selbst stellt er jedem frei:
 
-> *„Vergiss mal die Hoffnung jetzt. Überleg dir mal, was du mit der Zeit machen willst, die du wirklich hast. Was wirst du in den nächsten fünf Minuten machen?"* [▶ 49:35](https://www.youtube.com/watch?v=Rqhnn6AZ5AA&t=2975)
+> *„Vergiss mal die Hoffnung jetzt, die kannst du haben oder nicht. Das ist persönlicher Geschmack wie Religion oder Sportverein, die man gut findet, oder Musik, die man gut findet. Das braucht man gar nicht antasten. Aber überleg dir mal, was du mit der Zeit machen willst, die du jetzt wirklich hast. […] Was willst du in den nächsten fünf Minuten machen?“* [▶ 48:50](https://www.youtube.com/watch?v=Rqhnn6AZ5AA&t=2930)
 
-[▶ 50:20](https://www.youtube.com/watch?v=Rqhnn6AZ5AA&t=3020) — Das Kriterium, das er aus Gesprächen destilliert: Menschen ändern sich nicht aus Hoffnung, sondern aus Verweigerung. „Ich wollte nicht Teil sein von etwas erkennbar Schlechtem." Das braucht keine Hoffnung — nur Klarheit.
+[▶ 50:20](https://www.youtube.com/watch?v=Rqhnn6AZ5AA&t=3020) — Wer sein Verhalten geändert hat, erzählt Benecke, nennt ihm als Grund: „weil ich nicht Teil sein wollte von dem erkennbar Schlechten“. Dafür brauche man „interessanterweise keine Hoffnung“.
 
 [▶ 55:38](https://www.youtube.com/watch?v=Rqhnn6AZ5AA&t=3338) — Benecke erzählt von älteren Menschen auf den Philippinen in den 1990ern, die ihm ruhig mitteilten: „Wir haben beschlossen, dass wir jetzt aussterben." Nicht bitter, sondern pragmatisch — die Jungen gehen in die Täler, die Kultur stirbt, aber die Nachkommen leben weiter. Ein Bild, das er auf die globale Situation überträgt: Die Frage ist nicht, ob die Menschheit überlebt, sondern welche Kultur, welche Werte wir als Vermächtnis hinterlassen.
 
@@ -166,6 +166,9 @@ Für den Forensiker Benecke ist das der ultimative Skandal: Es ist, als würde m
 > [!warning] Vereinfacht — Kuba als Vorbild solidarischer Gesundheitspolitik
 > Kuba entsandte während der COVID-19-Pandemie Ärzteteams in verschiedene Länder, darunter Italien. Das kubanische Gesundheitssystem wird international anerkannt, steht aber auch in der Kritik wegen Zwangseinsätzen und niedrigen Gehältern der Ärzte. Quelle: [The Lancet — Cuba's response to COVID-19](https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(20)30882-3/) *(Keine unabhängige Quelle für die vollständige Darstellung gefunden)*
 
+> [!note] Korrigiert am 24.12.2026
+> Beneckes Satz zur Hoffnung stand hier verkürzt, ohne „die kannst du haben oder nicht“ und ohne Auslassungszeichen. Das klang, als rate er von ihr ab. Er stellt sie jedem frei. Das Zitat ist am Ton vervollständigt, unsere Sätze drumherum sind angepasst.
+
 ---
 
 ## Verbindungen
@@ -180,7 +183,7 @@ Direkter Vorgänger: Die Fragerunde schließt unmittelbar an den Hauptvortrag an
 
 ### → [[Maja Goepel — Mut zur Zukunft]]
 
-Göpels „Agency gegen Ohnmacht" ist die akademische Fassung von Beneckes pragmatischem „Was machst du in den nächsten 5 Minuten?". Beide antworten auf Hoffnungslosigkeit nicht mit Trost, sondern mit Handlungsspielraum — Göpel struktureller, Benecke individueller.
+Göpels „Agency gegen Ohnmacht" ist die akademische Fassung von Beneckes pragmatischem „Was willst du in den nächsten fünf Minuten machen?“. Beide antworten auf Hoffnungslosigkeit nicht mit Trost, sondern mit Handlungsspielraum — Göpel struktureller, Benecke individueller.
 
 ### → [[Eva von Redecker — Dieser Drang nach Härte]]
 

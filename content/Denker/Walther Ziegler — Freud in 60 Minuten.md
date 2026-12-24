@@ -173,7 +173,7 @@ Freud betont, dass diese Formen *fließend* sind. Jeder kennt das Neurosenhafte 
 
 ### Die Psychoanalyse — Gespräch als Revolution
 
-[▶ 42:46](https://www.youtube.com/watch?v=RcCL4OathoE&t=2566) — Freuds Therapie ist radikal in ihrer Schlichtheit: Man hört zu. Ohne Medikamente, ohne Eiswasser, ohne Zentrifuge. Der Analytiker ist ein Spiegel — er bietet dem Patienten eine **Projektionsfläche**, auf die der Patient seine alten Verletzungen überträgt (die *Übertragung*). Wer den Vater nie überwinden konnte, wird den Analytiker irgendwann als Vater sehen — und kann dann diese Beziehung in sicherem Raum neu erleben und emotional umdeuten.
+[▶ 42:46](https://www.youtube.com/watch?v=RcCL4OathoE&t=2566) — Freuds Therapie ist radikal in ihrer Schlichtheit: Man hört zu. Ohne Medikamente, ohne Eiswasser, ohne Zentrifuge. [▶ 45:02](https://www.youtube.com/watch?v=RcCL4OathoE&t=2702) Der Analytiker ist ein Spiegel — er bietet dem Patienten eine **Projektionsfläche**, auf die der Patient seine alten Verletzungen überträgt (die *Übertragung*). Wer mit dem Vater, einem Fremden oder sonst jemandem etwas Schlimmes erlebt hat, sagt Ziegler, kann den Analytiker dafür nehmen und ihn manchmal sogar beschimpfen, weil in ihm alles noch einmal auflebt. Gelingt der Prozess, steht am Ende eine „gefühlsmäßige Umbesetzung“.
 
 [▶ 45:48](https://www.youtube.com/watch?v=RcCL4OathoE&t=2748) — Das ist der Kern: Die Vergangenheit lässt sich nicht ändern. Aber wie man die Vergangenheit *empfindet*, kann sich verändern.
 
@@ -223,6 +223,9 @@ Religionen entstehen nach Freud aus der Projektion des kindlichen Schutzbedürfn
 > [!warning] Vereinfacht — Libet-Experimente / Bereitschaftspotenzial
 > Der Bezug auf Libet stammt von uns, nicht von Ziegler. Libet fand 1983 im Mittel rund 350 Millisekunden zwischen dem Anstieg der Hirnaktivität und dem bewussten Entschluss, bei einfachen Handbewegungen. Schurger und Kollegen zeigten 2012, dass sich dieser Anstieg auch als spontane Schwankung deuten lässt. Dass das Ich nie entscheidet, folgt daraus nicht (→ [[Geistesblitz/Gert Scobel — Die Geister in der Maschine#Faktencheck|Scobel-Note]]). *(Korrigiert am 22.12.2026, vorher „Bestätigt“.)*
 > Quelle: [Libet u. a. 1983, *Brain*](https://academic.oup.com/brain/article-abstract/106/3/623/347020) (Experiment) · [Schurger, Sitt & Dehaene 2012, *PNAS*](https://doi.org/10.1073/pnas.1210467109) (Einzelstudie)
+
+> [!note] Korrigiert am 24.12.2026
+> Im Abschnitt zur Psychoanalyse stand als Beispiel für die Übertragung ein Satz über den Vater, den man „nie überwinden konnte“. So sagt Ziegler es nicht. Jetzt steht dort sein eigenes Beispiel.
 
 ---
 

@@ -24,6 +24,10 @@ Die Gedankenwelten (luc)
 
 ### Zeitgeist
 
+> **24.12.** — [[Zeitgeist/Nils C. Kumkar — Polarisierung, Gefahr oder Motor|Nils C. Kumkar — Polarisierung: Gefahr oder Motor?]]
+>
+> Vier von fünf Deutschen halten ihr Land für gespalten, in den Meinungen findet die Forschung die zwei Lager kaum. Nils Kumkar sucht die Spaltung dort, wo sie entsteht: im Gespräch.
+
 > **24.12.** — [[Zeitgeist/taz Bundestalk — 2026 in vier Thesen|2026 in vier Thesen: Wer erbt, wer bremst, wer kommt nicht hinterher?]]
 >
 > Vier aus der taz ziehen Thesen aus einem Glas: über eine CDU, die bröckelt, einen Rollback, der stockt, eine Demokratie, die nicht nachkommt, und eine Linke, die wieder gewinnen kann.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Julian Reichelt sagt, seine Sätze stünden in den Reden des Bundestags. Ein Reporter hat nachgesehen, und wir haben nachgezählt.
 
-> **23.12.** — [[Zeitgeist/Kimberley Brownlee — Gibt es ein Recht auf Verbundenheit|Kimberley Brownlee — Gibt es ein Recht auf Verbundenheit?]]
->
-> Niemand kann verlangen, dass jemand sein Freund wird. Aber darf man verlangen, dass es den anderen nicht gleichgültig ist, ob man dazugehört? Die Philosophin Kimberley Brownlee sagt ja.
-
-> → *35 weitere in* [[Zeitgeist]]
+> → *36 weitere in* [[Zeitgeist]]
 
 ### Denker
 

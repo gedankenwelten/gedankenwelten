@@ -293,7 +293,7 @@ Göpels „menschenzentrierte Fortschrittsagenda“ und die vier blinden Flecken
 
 ### → [[Mark Benecke — Fragerunde Time Is Up 2026]]
 
-Göpels „Agency gegen Ohnmacht“ ist die akademische Fassung von Beneckes „Was wirst du in den nächsten fünf Minuten machen?“. Beide antworten auf Hoffnungslosigkeit nicht mit Trost, sondern mit Handlungsspielraum.
+Göpels „Agency gegen Ohnmacht“ ist die akademische Fassung von Beneckes „Was willst du in den nächsten fünf Minuten machen?“. Beide antworten auf Hoffnungslosigkeit nicht mit Trost, sondern mit Handlungsspielraum.
 
 ### → [[Matthias Quent und Maja Goepel — Extremismus NEU DENKEN]]
 

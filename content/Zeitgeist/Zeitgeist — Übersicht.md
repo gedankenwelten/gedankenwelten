@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*448 Notes — automatisch generiert · nach Thema sortiert*
+*449 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -202,6 +202,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/NDR — Gemeinsam fuer unser Dorf|NDR — Gemeinsam für unser Dorf]] — Vier Dörfer in Niedersachsen retten ihr Hallenbad, ihre Kneipe, ihren Laden und ein leeres Haus selbst. Eine Reportage über das Ehrenamt, wenn es trägt, und über den Moment, in dem die Begeisterung nicht mehr reicht.
 - [[Zeitgeist/Nicholas Potter — Die neue autoritäre Linke (taz Talk)|Nicholas Potter — Die neue autoritäre Linke (taz Talk)]] — Ein Fahndungsplakat mit seinem Gesicht und roten Dreiecken vor der eigenen Haustür. Nicholas Potter beschreibt eine kleine, vernetzte, autoritäre Linke, die der 7. Oktober radikalisiert hat.
 - [[Zeitgeist/Nico Semsrott — Bruessel sehen und sterben|Nico Semsrott — Brüssel sehen und sterben]] — Regeln, die niemand kontrolliert, wirken nicht, und im EU-Parlament kontrollieren sich die Kontrollierten selbst. Nico Semsrotts satirisches Abschlussreferat nach fünf Jahren in Brüssel.
+- [[Zeitgeist/Nils C. Kumkar — Polarisierung, Gefahr oder Motor|Nils C. Kumkar — Polarisierung: Gefahr oder Motor?]] — Vier von fünf Deutschen halten ihr Land für gespalten, in den Meinungen findet die Forschung die zwei Lager kaum. Nils Kumkar sucht die Spaltung dort, wo sie entsteht: im Gespräch.
 - [[Zeitgeist/Oschmann und Kowalczuk — Kraenkung oder Freiheitsschock|Oschmann und Kowalczuk — Kränkung oder Freiheitsschock]] — Zwei Ostdeutsche, beide Jahrgang 1967, lesen dieselben dreißig Jahre gegensätzlich: Der eine sieht einen Osten, den der Westen erfunden hat, der andere einen, der in der Freiheit nie ankam.
 - [[Zeitgeist/Paul Lance — Amerikaner fragt Deutsche ueber Trump|Paul Lance — Amerikaner fragt Deutsche über Trump]] — In Berlin nennt jeder, den Paul Lance fragt, Trump ohne Zögern einen Faschisten. Der Amerikaner fragt, warum so viele seiner Landsleute tun, als passiere das alles nicht.
 - [[Zeitgeist/Philip Manow — Autoritäre Zeiten: Die Macht der Wähler|Philip Manow — Autoritäre Zeiten: Die Macht der Wähler]] — Für Philip Manow ist Protestwahl ein Signal, kein Defekt: Wer Macht an EU und Märkte abgibt, lässt den Wählern kaum Wahl. „Autoritär“ hält er für ein Etikett, das mehr verdeckt als erklärt.
