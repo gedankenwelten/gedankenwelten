@@ -300,6 +300,10 @@ Kehnel übt das Unmögliche an der Vergangenheit statt an Fabelwesen. Die Geschi
 
 Dort stehen Emcke und Bloch neben den Stimmen, die ihnen recht geben, und denen, die es anders sehen.
 
+### → [[Zeitgeist/Jana Hensel und Heinz Bude — Die gekraenkte Gesellschaft#Wohin mit der Kränkung?|Jana Hensel und Heinz Bude — Die gekränkte Gesellschaft]]
+
+Bude sagt, eine Kränkung lasse sich fast nur bewältigen, indem man einen Schuldigen findet. Fleurys Gegenmittel, das Emcke übernimmt, wäre die Ausnahme.
+
 ---
 
 ## Weiterdenken

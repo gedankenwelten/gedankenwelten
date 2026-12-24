@@ -567,6 +567,10 @@ Der NS-Historiker Götz Aly widerspricht Kowalczuk in beidem: Wer die AfD mit de
 
 Für die USA hält der Historiker Philipp Gassert Demokratie und Wohlstand für „eine untrennbare Kombination“, also für das, was Kowalczuk bei der Generation Kohl einen Grundirrtum nennt. Die Nachbesprechung dort prüft, was die Forschung dazu weiß.
 
+### → [[Zeitgeist/Jana Hensel und Heinz Bude — Die gekraenkte Gesellschaft#„Ich hätte diesen Begriff nicht gewählt“|Jana Hensel und Heinz Bude — Die gekränkte Gesellschaft]]
+
+Bude bringt das Wort Kränkung mit, und Jana Hensel lehnt es ab: Sie will über Konflikte reden. Dass die Ostdeutschen die AfD gekapert hätten, sagt sie auch, und damit steht sie an dieser Stelle näher bei Kowalczuk als sonst.
+
 ---
 
 ## Weiterdenken

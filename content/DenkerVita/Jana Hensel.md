@@ -2,7 +2,7 @@
 title: Jana Hensel — DenkerVita
 description: "Seit „Zonenkinder“ erzählt Jana Hensel den Osten von innen. In seiner Abkehr von der Demokratie sieht sie einen materiellen Kern, dessen erste Abbruchkante Hartz IV war."
 date: 2026-09-27
-aktualisiert: 2026-09-27
+aktualisiert: 2026-12-24
 tags: [denker-vita, deutschland, demokratie, afd, soziale-ungleichheit, medien]
 ---
 
@@ -37,7 +37,7 @@ Danach folgten Essays und Zeitungsarbeit, unter anderem für *Die Zeit* und *Die
 
 Seit 2018 ist sie Autorin bei *ZEIT Online*. Sie porträtierte Robert Habeck, interviewte Angela Merkel über ihre Amtszeit und schrieb im Dezember 2019, kurz nach dem Bekanntwerden seiner Stasi-Tätigkeit, ein vielbeachtetes Porträt des neuen *Berliner-Zeitung*-Verlegers Holger Friedrich. Das *Medium Magazin* wählte sie 2019 zur [Journalistin des Jahres in der Kategorie Kultur](https://www.oberauer.com/2019/12/19/ehrung-fuer-gisela-friedrichsen-die-gerichtsreporterin-ist-journalistin-des-jahres-in-der-kategorie-lebenswerk/). Nach eigener Auskunft hat sie lange über die Grünen und die Ampel berichtet, ihre Themen seien „Bundespolitik und Osten".
 
-Das Buch von 2026 nennt sie eines, das sie „nie schreiben wollte". Es erschien im Februar 2026, vor den Landtagswahlen in Sachsen-Anhalt und Mecklenburg-Vorpommern, und stand zehn Wochen auf der *Spiegel*-Bestsellerliste. Für das Buch sprach sie unter anderem mit Protestwählern und AfD-Politikern. Im Februar 2026 geriet sie bei *Markus Lanz* mit dem CDU-Abgeordneten Sepp Müller aneinander: Der Osten habe kein Migrationsproblem, sagte sie, und wer das Gegenteil behaupte, singe „das Lied der AfD". Am 21. September 2026, nach den Landtagswahlen, war sie zum ersten Mal Gast in der Runde „Der entscheidende Punkt" bei *Jung & Naiv*.
+Das Buch von 2026 nennt sie eines, das sie „nie schreiben wollte". Es erschien im Februar 2026, vor den Landtagswahlen in Sachsen-Anhalt und Mecklenburg-Vorpommern, und stand zehn Wochen auf der *Spiegel*-Bestsellerliste. Für das Buch sprach sie unter anderem mit Protestwählern und AfD-Politikern. Im Februar 2026 geriet sie bei *Markus Lanz* mit dem CDU-Abgeordneten Sepp Müller aneinander: Der Osten habe kein Migrationsproblem, sagte sie, und wer das Gegenteil behaupte, singe „das Lied der AfD". Am 21. September 2026, nach den Landtagswahlen, war sie zum ersten Mal Gast in der Runde „Der entscheidende Punkt" bei *Jung & Naiv*, eine Woche später saß sie an der Schaubühne Heinz Bude gegenüber. Dort erzählte sie, wie sie 1989 als Dreizehnjährige mit ihrer Mutter in Leipzig demonstrierte, für sie bis heute *„eine Sternstunde in der deutschen Geschichte“* ([▶ 16:10](https://www.youtube.com/watch?v=m3hLcZVjgEc&t=970)).
 
 ---
 
@@ -59,6 +59,7 @@ Das Buch von 2026 nennt sie eines, das sie „nie schreiben wollte". Es erschien
 ## Empfehlenswerte Videos & Vorträge
 
 - [DER ENTSCHEIDENDE PUNKT: Nach den Landtagswahlen — mit Jana Hensel (ZEIT) und Marina Kormbaki (SPIEGEL)](https://www.youtube.com/watch?v=IrJkGoR-6Y8) (Jung & Naiv, 21.09.2026): Ihr erster Auftritt in der Runde mit [[DenkerVita/Tilo Jung|Tilo Jung]] und [[DenkerVita/Hans Jessen|Hans Jessen]], neben [[DenkerVita/Marina Kormbaki|Marina Kormbaki]]. Hartz IV als erste „Abbruchkante", der materielle Kern des Rechtsrucks und ihr Einspruch gegen den Determinismus. **Startpunkt.**
+- [Streit ums Politische: »Die gekränkte Gesellschaft«](https://www.youtube.com/watch?v=m3hLcZVjgEc) (Schaubühne Berlin, 28.09.2026, 1 Std. 11 Min.): Hensel im Gespräch mit [[DenkerVita/Heinz Bude|Heinz Bude]] über ihr Buch. Sie lehnt sein Wort „Kränkung“ ab und erzählt den langen Weg nach rechts, der erst nach links führte. → [[Zeitgeist/Jana Hensel und Heinz Bude — Die gekraenkte Gesellschaft|Note]]
 - [Jana Hensel: Es war einmal ein Land](https://www.youtube.com/watch?v=1nI4PgFbfQI) (YouTube, Kanal Antje Schrupp, 13.02.2026, 8 Min.): Kurze Buchbesprechung der Politikwissenschaftlerin Antje Schrupp, gut als Einstieg vor der Lektüre.
 - [„Das ist ein Buch, das ich nie schreiben wollte"](https://www.aufbau-verlage.de/aufbau/im-gespraech/jana-hensel-es-war-einmal-ein-land) (Aufbau Verlag, 2026, Text): Verlagsinterview zur Entstehung von *Es war einmal ein Land*.
 - [Jana Hensel bei Markus Lanz: „Der Osten hat kein Migrationsproblem"](https://www.freitag.de/autoren/maxi-leinkauf/jana-hensel-bei-markus-lanz-der-osten-hat-kein-migrationsproblem) (*der Freitag*, 2026): Nachbericht zu ihrem Streit mit Sepp Müller (CDU); dazu der [Bericht im *Tagesspiegel*](https://www.tagesspiegel.de/politik/sie-singen-das-lied-der-afd-ost-talk-und-hitzige-debatten-bei-markus-lanz-15246709.html).
@@ -75,6 +76,8 @@ Das Buch von 2026 nennt sie eines, das sie „nie schreiben wollte". Es erschien
 3. **Nichts daran ist Schicksal.** Gegen den Determinismus, der ihr in Hans Jessens Analyse mitschwang (Jessen wies das zurück), verweist sie auf Momente, in denen die Entwicklung aufgehalten wurde: 2019 kamen die Grünen in drei ostdeutsche Landesregierungen, die Ampel war für sie eine Art „progressives Interregnum", in dem die AfD schon zur ostdeutschen Regionalpartei zu schrumpfen schien. Auch Manuela Schwesig habe gezeigt, „dass man die AfD aufhalten kann“, obwohl sie hinter ihr blieb und ihre große Erzählung am Wahlabend „verpufft“ sei; eine Sozialpolitikerin, die sagen kann, sie komme „ziemlich von unten“.
 
 4. **Die Ostdeutschen sind eine eigene Erfahrungsgruppe, keine verspäteten Westdeutschen.** Von *Zonenkinder* über *Achtung Zone* bis zum Gespräch mit Naika Foroutan zieht sich der Gedanke, dass die ostdeutsche Erfahrung von Umbruch, Entwertung und Nichtanerkennung ernst genommen werden muss und nicht in einer Anpassungsgeschichte verschwinden darf. Mit Foroutan beschreibt sie Parallelen zwischen Ostdeutschen und Migranten: Beide wurden in der Bundesrepublik als „die Anderen" behandelt.
+
+5. **Der Osten brachte einen Vorsprung mit, den niemand spiegelte.** Aus einer unfreien Gesellschaft kam eine in der Gleichheit der Geschlechter emanzipiertere, sagt Hensel an der Schaubühne: Die Frauen arbeiteten und waren ökonomisch unabhängig ([▶ 57:23](https://www.youtube.com/watch?v=m3hLcZVjgEc&t=3443)). Weder die westdeutsche Linke noch die Deutungen Angela Merkels hätten das gesehen. Die Forschung gibt ihr hier weitgehend recht (→ [[Zeitgeist/Jana Hensel und Heinz Bude — Die gekraenkte Gesellschaft#Der Vorsprung, den keiner sah|Nachbesprechung]]).
 
 ---
 
@@ -100,6 +103,7 @@ Hensel ist keine Parteipolitikerin und keine Aktivistin. Sie schreibt aus der li
 ## Verbindungen zu anderen Denkern
 
 - [[DenkerVita/Steffen Mau|Steffen Mau]] — Zwei ostdeutsche Stimmen, die die AfD-Stärke im Osten aus der Transformation erklären; Mau greift Hensels Bild vom autoritären Elternhaus auf. Er datiert den Bruch anders, über biografisch geronnene Veränderungsmüdigkeit und die Vermögensfrage. Sein „folgenloses Bewusstsein“ stellt die Frage, die Hensels These offenlässt: warum materieller Unmut nicht nach links mobilisiert.
+- [[DenkerVita/Heinz Bude|Heinz Bude]] — Ihr Gastgeber an der Schaubühne im September 2026. Er sucht die Erklärung in der Kränkung und im Ressentiment, sie besteht auf handfesten Konflikten um Verteilung, Anerkennung und Repräsentation. Einig werden sie sich über Willy Brandt.
 - [[DenkerVita/Herfried Münkler|Herfried Münkler]] — Gegenposition. Münkler liest „Wir sind das Volk“ als gepanzertes Syndrom, Hensel nimmt die ostdeutsche Erfahrung als eigene ernst. Der Vorwurf ihrer Kritiker, bei ihr fehle die Prägung durch die Diktatur, ist Münklers These.
 - [[DenkerVita/Aladin El-Mafaalani|Aladin El-Mafaalani]] — Dieselbe Beobachtung, zwei Deutungen: Hensels „lange Abschiedsbewegung“ der Nichtwähler, die in der AfD einen Ort finden, ist bei El-Mafaalani die Vergemeinschaftung vorher isolierter Misstrauender. Wo sie einen materiellen Kern sieht, sieht er stabile Einstellungen.
 - [[DenkerVita/Klaus Doerre|Klaus Dörre]] — Beide finden die Basis der AfD im ostdeutschen Arbeitermilieu. Dörre ergänzt Hensels materiellen Kern um eine emotionale Ökonomie, den „Outlaw-Stolz“, den die Linke nicht mehr besetzt — eine mögliche Antwort darauf, wie die soziale Frage nach rechts wanderte.
@@ -109,6 +113,7 @@ Hensel ist keine Parteipolitikerin und keine Aktivistin. Sie schreibt aus der li
 
 ## Gedankenwelten-Notes
 
+- [[Zeitgeist/Jana Hensel und Heinz Bude — Die gekraenkte Gesellschaft|Jana Hensel und Heinz Bude — Die gekränkte Gesellschaft]]
 - [[Der Entscheidende Punkt — Nach den Landtagswahlen]]
 - [[Denker/Steffen Mau — Spaltung der Gesellschaft]] (erwähnt: Hensels Bild vom autoritären Elternhaus DDR und dem neuen Partner BRD)
 

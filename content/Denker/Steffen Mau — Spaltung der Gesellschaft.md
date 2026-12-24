@@ -559,6 +559,10 @@ Eine Antwort auf Maus Frage, warum die Verteilung niemanden mobilisiert, aus der
 
 Kumkar kommt zum selben Befund und fragt, warum sich das Bild der zwei Lager trotzdem hält. Mau sucht die Leute, die Erregung schüren, Kumkar zuerst die Form, in der öffentlich geredet wird. In seiner Nachbesprechung steht auch, was sich seit Maus Daten von 2022 verändert hat: Die Wählergruppen rücken auseinander.
 
+### → [[Zeitgeist/Jana Hensel und Heinz Bude — Die gekraenkte Gesellschaft#Wohin die soziale Frage gewandert ist|Jana Hensel und Heinz Bude — Die gekränkte Gesellschaft]]
+
+Maus Unzufriedenheit ohne Übersetzer hat bei Jana Hensel eine Richtung bekommen: Die soziale Frage werde im Osten nach rechts delegiert. Sie erzählt auch, dass Vordenker der Neuen Rechten Mau lesen.
+
 ---
 
 ## Weiterdenken

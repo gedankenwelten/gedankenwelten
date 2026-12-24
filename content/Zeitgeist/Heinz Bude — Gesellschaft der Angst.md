@@ -384,6 +384,10 @@ Ein Unternehmer aus genau dieser Generation, Jahrgang 1978, beschreibt bei Break
 
 Zwölf Jahre später heißt Hartz IV wieder Grundsicherung, und die Politik verspricht den Arbeitenden Härte gegen die anderen. Was davon bei einer Mutter in Grundsicherung ankommt, erzählt [[MONITOR — Die neue Grundsicherung#Was der Ton anrichtet|MONITOR]].
 
+### → [[Zeitgeist/Jana Hensel und Heinz Bude — Die gekraenkte Gesellschaft#Wohin mit der Kränkung?|Jana Hensel und Heinz Bude — Die gekränkte Gesellschaft]]
+
+Zwölf Jahre später nimmt Bude den Vergleich unter Gleichen wieder auf und nennt das Gefühl nun Kränkung. Jana Hensel widerspricht ihm schon beim Wort.
+
 ---
 
 ## Weiterdenken

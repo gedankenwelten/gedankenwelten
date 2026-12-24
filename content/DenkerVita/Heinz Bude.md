@@ -2,7 +2,7 @@
 title: Heinz Bude — DenkerVita
 description: "Der Schreinersohn aus Wuppertal liest Deutschland an seinen Stimmungen ab: Heinz Bude beschrieb die Angst der Mitte und beriet 2020 eine Regierung, die mit dieser Angst rechnen musste."
 date: 2026-05-05
-aktualisiert: 2026-10-19
+aktualisiert: 2026-12-24
 raetsel: "Der Vater hobelte Bretter. Der Sohn horcht, wie ein Land knarrt."
 tags: [denker-vita, soziologie, generationen, deutschland, soziale-ungleichheit, angst, demokratie]
 ---
@@ -93,6 +93,7 @@ Dazu Aufsätze und Gespräche, zuletzt *Aus dem Maschinenraum der Beratung in Ze
 - [„Brauchen wir eine Boomer-Soziologie?“](https://www.youtube.com/watch?v=pl848sxbTjU) (Humboldt-Universität, 16.01.2024, 1 Std. 23 Min.) — Die eigene Generation, von den Kriegseltern über den Tunix-Kongress bis zum „Wirkungswillen ohne Letztbegründung“. → [[Zeitgeist/Heinz Bude — Boomer-Soziologie|Note]]
 - [„Gesellschaft im Ausnahmezustand – Was lernen wir aus der Coronakrise?“](https://www.youtube.com/watch?v=5j5WHi67-go) (Universität Graz, 24.01.2024) — Podium über Soziologie in der Pandemie, mit Budes Bericht aus der Beratung und der Gegenrede von Klaus Kraemer.
 - [Vertrauen & Fortschritt? Heinz Bude, Florence Gaub, Maja Göpel, Jagoda Marinić](https://www.youtube.com/watch?v=Bv5uNEDvr2s) (Utopie-Konferenz, Leuphana Lüneburg, 30.08.2024, 1 Std. 8 Min.) — Vertrauen als Entschluss, aufzuhören zu zweifeln, und der Streit um die übernommene Angst. → [[Zeitgeist/Maja Goepel und Jagoda Marinic — Vertrauen, utopisch|Note]]
+- [Streit ums Politische: »Die gekränkte Gesellschaft«](https://www.youtube.com/watch?v=m3hLcZVjgEc) (Schaubühne Berlin, 28.09.2026, 1 Std. 11 Min.) — Der Auftakt der neuen Spielzeit mit [[DenkerVita/Jana Hensel|Jana Hensel]]: warum das Versprechen der Gleichheit Kränkungen hervorbringt, und ob das den Osten erklärt. → [[Zeitgeist/Jana Hensel und Heinz Bude — Die gekraenkte Gesellschaft|Note]]
 - [Abschied von den Boomern](https://www.youtube.com/watch?v=AgwBpNSZWx4) (Stiftung Demokratie Saarland, 10.02.2025, 1 Std. 45 Min.) — Das Boomer-Buch als Vortrag mit Diskussion: die Generation, die überall zu viele war, im Westen wie im Osten.
 
 ---
@@ -112,6 +113,8 @@ Dazu Aufsätze und Gespräche, zuletzt *Aus dem Maschinenraum der Beratung in Ze
 6. **Die Boomer haben das Schweigen gelernt und die Skepsis behalten.** Für seine eigene Generation greift Bude zu Begriffen konservativer Autoren: Hermann Lübbes „kommunikatives Beschweigen“ der Nachkriegszeit und Hans-Peter Schwarz' „ausgebliebene Katastrophe“. Die Boomer sind für ihn die erste Generation, die das Schlimme in der Vergangenheit und in der Zukunft vermutet, und ihre Formel für das Handeln heißt „Wirkungswille ohne Letztbegründung“ ([▶ 53:29](https://www.youtube.com/watch?v=pl848sxbTjU&t=3209)).
 
 7. **Vertrauen ist ein riskanter Vorgriff.** In Lüneburg 2024 bestimmt er Vertrauen als Entschluss: „Wenn man vertraut, hört man auf zu zweifeln“ ([▶ 16:00](https://www.youtube.com/watch?v=Bv5uNEDvr2s&t=960)), ein Vorgriff auf Zukunft, für den jemand einstehen muss. Gesucht sei nicht *take back control*, sondern *get back competences*. Dieselbe Frage, wie eine liberale Gesellschaft „Folgebereitschaft“ herstellt, ohne sie zu erzwingen, ist der wunde Punkt seiner Corona-Jahre.
+
+8. **Hinter dem Ressentiment steckt eine Kränkung.** Moderne Gesellschaften versprechen Gleichheit und bringen damit laufend Erfahrungen von Ungleichheit hervor. Eine Kränkung lasse sich *„fast gar nicht anders bewältigen“*, als dass man einen Schuldigen findet, sagt er 2026 an der Schaubühne ([▶ 2:12](https://www.youtube.com/watch?v=m3hLcZVjgEc&t=132)). Seine Gesprächspartnerin Jana Hensel hält ihm entgegen, damit würden aus Konflikten Gefühle.
 
 ---
 
@@ -135,6 +138,7 @@ Dazu Aufsätze und Gespräche, zuletzt *Aus dem Maschinenraum der Beratung in Ze
 - **Hartmut Rosa** → Kontrastfigur: Resonanz vs. Boomer-Gegenwartsorientierung
 - **[[DenkerVita/Ruben Mawick|Ruben Mawick]]** → Mawicks „Wehrpflicht als Füreinander-Einstehen“ ist gelebte Soziologie von Budes Solidaritäts- und Angst-Diagnose: das Füreinander, das die atomisierte Gesellschaft verlernt.
 - **[[DenkerVita/Steffen Mau|Steffen Mau]]** → Auf der Schaubühne 2023 der Befragte: Bude liest aus *Triggerpunkte* den impliziten Gesellschaftsvertrag heraus, der erst im Streit sichtbar wird, und hält Maus Befund Willy Brandts Wahlkampf von 1972 entgegen, der mit einem einzigen dramatisierten Thema gewann.
+- **[[DenkerVita/Jana Hensel|Jana Hensel]]** → Im September 2026 sein Gast an der Schaubühne: Seine Studie über Wittenberge zeigt ihm Menschen, die den Umbruch nüchtern hinnahmen; Hensel erkennt in denselben Menschen die späteren Nichtwähler.
 - **[[DenkerVita/Aladin El-Mafaalani|Aladin El-Mafaalani]]** → Was Bude 2014 als Mobilisierung von Misstrauen mit wechselnden Gegenständen beschrieb, baut El-Mafaalani ein Jahrzehnt später zur Theorie der Misstrauensgemeinschaften aus.
 - **[[DenkerVita/Herfried Münkler|Herfried Münkler]]** → Münklers Angst, die sich ihre Objekte sucht, und Budes wandelbares Misstrauen beschreiben denselben Mechanismus, zwölf Jahre auseinander.
 - **[[DenkerVita/Arlie Russell Hochschild|Arlie Russell Hochschild]]** → Budes Swimming-Pool-Effekt und Hochschilds drei Schichten des Verlusts in Kentucky sind relative Deprivation in zwei Gesellschaften; Hochschild verfolgt weiter, wie der Rückstand zu Scham wird.
@@ -153,6 +157,7 @@ Dazu Aufsätze und Gespräche, zuletzt *Aus dem Maschinenraum der Beratung in Ze
 ## Gedankenwelten-Notes
 
 **Bude selbst spricht**
+- [[Zeitgeist/Jana Hensel und Heinz Bude — Die gekraenkte Gesellschaft|Jana Hensel und Heinz Bude — Die gekränkte Gesellschaft]] — Schaubühne 2026: Kränkung, Ressentiment und die Frage, ob es eine ostdeutsche Gesellschaft gibt
 - [[Zeitgeist/Heinz Bude — Gesellschaft der Angst|Heinz Bude — Gesellschaft der Angst]] — Wiener Stadtgespräch 2014: Statusangst der Mitte, Swimming-Pool-Effekt, Null-Fehler-Generation, liberales Kümmern
 - [[Zeitgeist/Heinz Bude — Boomer-Soziologie|Heinz Bude — Brauchen wir eine Boomer-Soziologie?]] — Humboldt-Universität 2024: die eigene Generation zwischen Beschweigen und No Future
 - [[Zeitgeist/Maja Goepel und Jagoda Marinic — Vertrauen, utopisch|Maja Göpel und Jagoda Marinić — Vertrauen, utopisch?]] — Leuphana 2024: „Ich habe die Angst der Leute übernommen“, eingeordnet gegen das Strategiepapier und seine „Schockwirkung“

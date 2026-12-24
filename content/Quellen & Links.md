@@ -6,6 +6,18 @@ tags:
   - links
 ---
 
+## Jana Hensel und Heinz Bude — Die gekränkte Gesellschaft (Schaubühne 2026)
+
+| | |
+|---|---|
+| **Gespräch** | [Streit ums Politische: »Die gekränkte Gesellschaft«](https://www.youtube.com/watch?v=m3hLcZVjgEc) (Schaubühne Berlin, 28.09.2026, 1 Std. 11 Min.) |
+| **Buch** | [Jana Hensel, *Es war einmal ein Land*](https://www.aufbau-verlage.de/aufbau/es-war-einmal-ein-land/978-3-351-04288-2) (Aufbau, 2026) |
+| **Forschung und Daten** | [Fervers 2018](https://doi.org/10.1177/0958928718774259) · [Siebel u. a. 2026](https://doi.org/10.3389/fsoc.2026.1759913) · [Lippmann u. a. 2020](https://doi.org/10.1093/ej/uez057) · [Allensbach 2024](https://www.ifd-allensbach.de/fileadmin/kurzberichte_dokumentationen/FAZ_August2024_Ost_West.pdf) · [Bundestagswahlen Ost](https://wahlen-in-deutschland.de/buBundOst.htm) |
+| **Notiz** | [[Zeitgeist/Jana Hensel und Heinz Bude — Die gekraenkte Gesellschaft]] · [[DenkerVita/Jana Hensel]] · [[DenkerVita/Heinz Bude]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Hensel_Bude_Gekraenkte_Gesellschaft_Transkript.txt`, `…_Whisper.txt`, `…_Sprecher.txt` |
+
+---
+
 ## Sheila Dow — Was Adam Smith im Studium lernte (INET, 2018)
 
 | | |

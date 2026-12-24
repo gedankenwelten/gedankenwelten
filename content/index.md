@@ -44,7 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Recht braucht einen Boden, auf dem es steht: Der Völkerrechtler Matthias Goldmann erklärt, warum die USA den Anker einziehen und warum er eine neue Grundlage nur in mehr Gleichheit sieht.
 
-> → *40 weitere in* [[Zeitgeist]]
+> → *41 weitere in* [[Zeitgeist]]
 
 ### Denker
 

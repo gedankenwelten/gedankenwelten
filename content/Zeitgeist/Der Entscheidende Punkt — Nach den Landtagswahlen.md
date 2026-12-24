@@ -361,6 +361,10 @@ Antonie Rietzschel, die Siegmund im Wahlkampf begleitete, beschreibt die Hoffnun
 
 Die Folge danach, am Tag der Wahl des ersten AfD-Ministerpräsidenten in Sachsen-Anhalt. Aus der „Hoffnungspartei“ wird bei Hans Jessen eine Hoffnung auf ein Gestern, das es nie gab, und Albrecht von Lucke hofft auf einen heilsamen Schock, den Anna Lehmann nicht sieht.
 
+### → [[Zeitgeist/Jana Hensel und Heinz Bude — Die gekraenkte Gesellschaft#Ein Weg nach rechts, der über links führt|Jana Hensel und Heinz Bude — Die gekränkte Gesellschaft]]
+
+Eine Woche später erzählt Hensel ihre Geschichte noch einmal, diesmal Heinz Bude, der Schröders Reform für nötig hielt und von Kränkung sprechen will. Die Nachbesprechung dort prüft die Hartz-IV-These an einer Studie und an der Wahlbeteiligung.
+
 ---
 
 ## Weiterdenken

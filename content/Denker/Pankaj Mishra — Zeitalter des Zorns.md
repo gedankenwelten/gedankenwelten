@@ -260,6 +260,10 @@ Zachariah findet die Wurzel des antikolonialen Nationalismus wie Mishra in der d
 
 Emcke liest das Ressentiment mit Cynthia Fleury als Kränkung, die sich selbst wiederkäut. Mishra fragt nach dem gebrochenen Versprechen, mit dem sie begann.
 
+### → [[Zeitgeist/Jana Hensel und Heinz Bude — Die gekraenkte Gesellschaft#Wohin mit der Kränkung?|Jana Hensel und Heinz Bude — Die gekränkte Gesellschaft]]
+
+Heinz Bude beschreibt im Kleinen, was Mishra in der Weltgeschichte sieht: Das Versprechen der Gleichheit bringt den Vergleich hervor, der wehtut. Bei ihm geht es um eine Eigentumswohnung und um den Osten Deutschlands.
+
 ---
 
 ## Weiterdenken

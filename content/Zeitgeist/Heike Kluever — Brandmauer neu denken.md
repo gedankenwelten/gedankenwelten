@@ -337,6 +337,10 @@ Göpel erzählt von derselben Umfrage auch im Gespräch mit Mai Thi Nguyen-Kim, 
 
 In der taz-Runde empfiehlt Stefan Reinecke, wenige sichtbare Orte zu reparieren und es jedem zu erzählen. Es ist, so unsere Lesart, das Mittel, das Klüver bei rechten Regierungsparteien vermutet, diesmal für die andere Seite.
 
+### → [[Zeitgeist/Jana Hensel und Heinz Bude — Die gekraenkte Gesellschaft#Was trägt das Wort Kränkung?|Jana Hensel und Heinz Bude — Die gekränkte Gesellschaft]]
+
+Dieselben Allensbacher Zahlen, in die Länge gezogen: 2002 fühlten sich 57 Prozent der Ostdeutschen als Bürger zweiter Klasse, 2024 noch 32, und die AfD wuchs trotzdem.
+
 ---
 
 ## Weiterdenken
