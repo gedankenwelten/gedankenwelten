@@ -93,7 +93,7 @@ Redecker entwickelt dafür einen philosophischen Erklärungsrahmen: Sorgearbeit 
 Das isländische Beispiel zeigt: Wenn man Gleichstellung als Systemfrage begreift — paritätische Elternzeit, gesetzliche Lohngleichheit, frühe Bildung — sinkt der *bereinigte* Gender Pay Gap auf rund 3,6% *(unbereinigt liegt er bei 10,4%)*.  *(Faktencheck: vereinfacht)* Deutschland liegt fünfmal schlechter.
 
 > [!question] Weitergedacht
-> Redecker sagt: *je notwendiger etwas ist, desto mehr wird versucht, es unsichtbar zu halten.* Gilt das auch jenseits des Patriarchats — für Klimaschutz, für Demokratiepflege, für Bildung? Warum ist Notwendigkeit offenbar kein politischer Schutz?
+> Redecker sagt, *„dass je notwendiger etwas ist, desto mehr man versucht, es unten zu halten“* [▶ 38:39](https://www.youtube.com/watch?v=PCPoI5vGb6s&t=2319). Gilt das auch jenseits des Patriarchats — für Klimaschutz, für Demokratiepflege, für Bildung? Warum ist Notwendigkeit offenbar kein politischer Schutz?
 
 ---
 
@@ -173,6 +173,9 @@ Das ist kein Sentimentalismus. Es ist eine politische Herleitung: Wer Sorgearbei
 
 > [!success] Bestätigt — Historisch: Technologisierung führt nicht zu weniger Arbeit
 > Technologischer Fortschritt hat seit der Dampfmaschine nicht systematisch zu Arbeitszeitreduktion geführt — Arbeitszeitverkürzungen wurden erkämpft, nicht geschenkt. Quelle: [Huberman/Minns, 2007 — The times they are not changin'](https://doi.org/10.1017/S0022050707000253)
+
+> [!note] Korrigiert am 24.12.2026
+> In der Frage zur Sorgearbeit stand als Satz Eva von Redeckers, man versuche das Notwendige „unsichtbar“ zu halten. Gesagt hat sie „unten zu halten“.
 
 ---
 
