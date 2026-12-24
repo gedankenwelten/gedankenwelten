@@ -34,7 +34,7 @@ Kilian Hampel wurde 1995 in Kempten im Allgäu geboren (eigene Website). Er stud
 
 Von 2019 bis 2024 war er Doktorand und wissenschaftlicher Mitarbeiter am Future of Work Lab Konstanz bei Florian Kunze und wurde mit einer Arbeit über *New Work and Digital Competencies with Aging Workforces* promoviert. Seit 2025 ist er dort Senior Research Fellow, nach eigener Beschreibung in „unabhängiger, beratender Tätigkeit als Schnittstelle zwischen Praxis und Wissenschaft“. Die Universität Konstanz führt ihn auf ihrer Seite der Senior Research Fellows. Seit Beginn der Pandemie betreut er mit Kunze die Konstanzer Homeoffice-Studie.
 
-Seit 2023 ist er Mitautor der Trendstudie *Jugend in Deutschland*, zunächst mit dem Studiengründer Simon Schnetzer und dem Bildungsforscher Klaus Hurrelmann; die Ausgabe 2026, *Zukunft unter Druck*, schrieb er mit Schnetzer und der Potsdamer Erziehungswissenschaftlerin Nina Kolleck, Hurrelmann begleitet sie als Senior Expert. Er tritt als Speaker und Seminarleiter vor Organisationen auf; seine Website verzeichnet Interviews und Auftritte von WDR und SWR bis WELT und Spiegel. Bei „Mitreden!“ grenzte er seine Rolle selbst ein: „Ich bin Jugendforscher … kein Protestforscher, kein Extremismusforscher.“
+Seit 2023 ist er Mitautor der Trendstudie *Jugend in Deutschland*, zunächst mit dem Studiengründer [[DenkerVita/Simon Schnetzer|Simon Schnetzer]] und dem Bildungsforscher Klaus Hurrelmann; die Ausgabe 2026, *Zukunft unter Druck*, schrieb er mit Schnetzer und der Potsdamer Erziehungswissenschaftlerin Nina Kolleck, Hurrelmann begleitet sie als Senior Expert. Er tritt als Speaker und Seminarleiter vor Organisationen auf; seine Website verzeichnet Interviews und Auftritte von WDR und SWR bis WELT und Spiegel. Bei „Mitreden!“ grenzte er seine Rolle selbst ein: „Ich bin Jugendforscher … kein Protestforscher, kein Extremismusforscher.“
 
 ---
 
@@ -75,7 +75,8 @@ Seit 2023 ist er Mitautor der Trendstudie *Jugend in Deutschland*, zunächst mit
 
 ## Verbindungen zu anderen Denkern
 
-*(wird von Montaigne befüllt)*
+### → [[DenkerVita/Simon Schnetzer|Simon Schnetzer]]
+Gründer und Leiter der Studie, an der Hampel mitschreibt. Schnetzer setzt beim Zuhören an, Hampel warnt vor Beteiligung, auf die nichts folgt.
 
 ---
 

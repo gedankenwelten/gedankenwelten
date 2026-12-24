@@ -2210,3 +2210,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Joschka Fischer
 **Status:** ✓ Vollanalyse → [[DenkerVita/Joschka Fischer]]
+
+## Simon Schnetzer
+**Status:** ✓ Vollanalyse → [[DenkerVita/Simon Schnetzer]]

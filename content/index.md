@@ -28,6 +28,10 @@ Die Gedankenwelten (luc)
 >
 > Vier von fünf Deutschen halten ihr Land für gespalten, in den Meinungen findet die Forschung die zwei Lager kaum. Nils Kumkar sucht die Spaltung dort, wo sie entsteht: im Gespräch.
 
+> **24.12.** — [[Zeitgeist/DIE ZEIT — Junge Menschen und die AfD|DIE ZEIT — Junge Menschen und die AfD]]
+>
+> Die Jugend rückt nach rechts, heißt es. Fünf Landtagswahlen später sieht man etwas anderes: Sie wählt die AfD etwa so oft wie ihr Land und die Linke viel öfter. Und jeder Fünfte sagt, er plane zu gehen.
+
 > **24.12.** — [[Zeitgeist/Shida Bazyar und Ronen Steinke — Ist der Rechtsruck eine Entscheidung|Shida Bazyar und Ronen Steinke — Ist der Rechtsruck eine Entscheidung?]]
 >
 > „Haben die Leute keine zwei Beine?“ Shida Bazyar will nicht hören, dass jemand nach rechts getrieben wird. Ronen Steinke hält den geknickten Stolz dagegen. Ein Streitgespräch am Ende des Jahres 2026.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Eine Zahl ohne ihren Weg sagt nichts: Mai Thi Nguyen-Kim erzählt, wie man einer Studie zuhört, warum Fakten nötig sind und doch selten jemanden bewegen.
 
-> **24.12.** — [[Zeitgeist/Matthias Goldmann — Die Oekonomie des Voelkerrechts|Matthias Goldmann — Die Ökonomie des Völkerrechts]]
->
-> Recht braucht einen Boden, auf dem es steht: Der Völkerrechtler Matthias Goldmann erklärt, warum die USA den Anker einziehen und warum er eine neue Grundlage nur in mehr Gleichheit sieht.
-
-> → *42 weitere in* [[Zeitgeist]]
+> → *43 weitere in* [[Zeitgeist]]
 
 ### Denker
 

@@ -1388,3 +1388,4 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 - [[DenkerVita/John van Hengel|John van Hengel]] — Begründer der Food Banks, eröffnete 1967 in Phoenix die erste und gründete 1976 Second Harvest, heute Feeding America
 - [[DenkerVita/Carl Schmitt|Carl Schmitt]] — Staatsrechtler (1888–1985); Ausnahmezustand, Freund und Feind, Demokratie ohne Liberalismus; ab 1933 Rechtfertiger des NS-Regimes; *Der Begriff des Politischen*, *Legalität und Legitimität*
 - [[DenkerVita/Jens Hacke|Jens Hacke]] — Historiker und Politikwissenschaftler (geb. 1973 in Bonn); Liberalismus der Zwischenkriegszeit, Herausgeber von Moritz Julius Bonn; *Existenzkrise der Demokratie* (2018)
+- [[DenkerVita/Simon Schnetzer|Simon Schnetzer]] — Jugendforscher und Volkswirt (geb. 1979 in Kempten), Gründer der Trendstudie *Jugend in Deutschland*; die Wahl der Ränder als leise Form von Protest, Jugend-Zukunftsrat im Kanzleramt

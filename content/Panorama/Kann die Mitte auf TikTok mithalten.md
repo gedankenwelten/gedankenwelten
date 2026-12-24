@@ -157,6 +157,9 @@ Quent ausführlicher: Ohnmacht als Rohstoff, Hoffnung, die aus dem Handeln kommt
 ### → [[Panorama/Darf Europa mit Diktaturen Handel treiben|Darf Europa mit Diktaturen Handel treiben?]]
 Folge 1 der Reihe.
 
+### → [[Zeitgeist/DIE ZEIT — Junge Menschen und die AfD|DIE ZEIT — Junge Menschen und die AfD]]
+Simon Schnetzer erzählt von Jungen, die sich fragen, ob die anderen Parteien überhaupt existieren, weil sie im Feed nicht vorkommen. Für die Glaubwürdigkeit der AfD hält er trotzdem etwas anderes für wichtiger: die Unglaubwürdigkeit der Regierung.
+
 ---
 
 ## Quellen

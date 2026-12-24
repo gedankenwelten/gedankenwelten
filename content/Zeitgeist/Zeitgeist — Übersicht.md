@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*455 Notes — automatisch generiert · nach Thema sortiert*
+*456 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -111,6 +111,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Die Neuen Zwanziger — Salon Lektueren Maerz 2026|Die Neuen Zwanziger — Salon Lektüren März 2026]] — Für Peter Sloterdijk sind Trump, Putin und Modi Erben der Fürsten, hervorgebracht von der Demokratie selbst. Das stärkere Buch findet der Salon bei Adrian Daub, der ins Silicon Valley hinabsteigt.
 - [[Zeitgeist/Die Neuen Zwanziger — Was haelt hundert Jahre|Die Neuen Zwanziger — Was hält hundert Jahre?]] — Zwei Podcaster sollen über das Jahr 2120 reden und landen beim Rewe: Was lässt sich auf Dauer stellen, eine Demokratie, ein Konzern, ein Bioladen, eine Freundschaft?
 - [[Zeitgeist/Nachtsitzung — Die rechte Internationale: CPAC und sein Netzwerk bis nach Deutschland|Die rechte Internationale: CPAC und sein Netzwerk bis nach Deutschland]] — Eine Konferenz als Heiratsmarkt der Rechten: Biersky folgt dem CPAC-Netz von Washington über Budapest bis Berlin und schöpft daraus Hoffnung. Was davon hielt, steht hier mit.
+- [[Zeitgeist/DIE ZEIT — Junge Menschen und die AfD|DIE ZEIT — Junge Menschen und die AfD]] — Die Jugend rückt nach rechts, heißt es. Fünf Landtagswahlen später sieht man etwas anderes: Sie wählt die AfD etwa so oft wie ihr Land und die Linke viel öfter. Und jeder Fünfte sagt, er plane zu gehen.
 - [[Zeitgeist/Dietmar Dath und Wolfgang M. Schmitt — Verschwendung als Moeglichkeit|Dietmar Dath und Wolfgang M. Schmitt — Verschwendung als Möglichkeit?]] — Was sich nicht rechnet, wird gestrichen: der lange Artikel, der ungeprüfte Beweis, die Gabe ohne Gegengabe. Dietmar Dath verteidigt die Verschwendung und fragt, welche Ordnung Großzügigkeit wirklich macht.
 - [[Zeitgeist/Dobusch und Zaboura — Ganz normale Medien und Faschismus|Dobusch und Zaboura — Ganz normale Medien und ihr Beitrag zum Comeback des Faschismus]] — Wie Brownings „ganz normale Männer“ wirken ganz normale Medien mit: Leonhard Dobusch und Nadia Zaboura zeigen an Qualitätsblättern, wie „umstritten“ und falsche Balance der extremen Rechten helfen.
 - [[Zeitgeist/Dror Etkes — Die Landkarte der Besatzung|Dror Etkes — Die Landkarte der Besatzung]] — Er wuchs in einer Siedlung auf und kartiert heute jede neue. Sein Befund über die Zweistaatenlösung ist der unbequemste dieser Reihe: Sie ist vorbei — und er weiß nicht, was danach kommt.

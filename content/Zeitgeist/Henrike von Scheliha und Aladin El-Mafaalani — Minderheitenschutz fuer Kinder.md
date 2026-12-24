@@ -336,6 +336,9 @@ Barbara Prainsack stößt von der Solidarität her auf dieselbe Lücke: Künftig
 
 Eine junge Anruferin bittet im Radio die Älteren, für die Jungen zu wählen, mit derselben Rechnung, an der El-Mafaalani ansetzt: Rein von der Anzahl her hätten die Jungen keine Stimme. Sie hofft auf genau die Stellvertretung, der er misstraut.
 
+### → [[Zeitgeist/DIE ZEIT — Junge Menschen und die AfD|DIE ZEIT — Junge Menschen und die AfD]]
+Simon Schnetzer wünscht sich einen Jugend-Zukunftsrat im Kanzleramt, der die Politik herausfordert. Das Verfahren dazu, wer wann angehört wird und wer sich rechtfertigen muss, steht hier.
+
 ---
 
 ## Weiterdenken

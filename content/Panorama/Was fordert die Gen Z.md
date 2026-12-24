@@ -556,8 +556,9 @@ Wie sie wirkt, ist kaum untersucht.
 - **[[Denker/Robin Celikates — Faschisierung, Hoffnung und die Krise des Systems#Was King damals war|Robin Celikates]]:** Fortschritt wurde oft durch Protest erzwungen, der zu seiner Zeit als radikal galt.
 - **[[Denker/Rutger Bregman — Ist der Mensch wirklich gut#Held vs. Radikaler — moralische Ambition|Rutger Bregman]]:** Fridays for Future habe Bewusstsein geweckt, aber wer die Welt ändern wolle, müsse irgendwann ein Gesetz durchbringen.
 
-<details><summary>Weitere Stimmen (2)</summary>
+<details><summary>Weitere Stimmen (3)</summary>
 
+- **[[Zeitgeist/DIE ZEIT — Junge Menschen und die AfD#Das offene Fenster|Simon Schnetzer]]:** Ein Jugend-Zukunftsrat im Kanzleramt, dem die Regierung ihre großen Themen vorlegt; der erste Schritt sei, zuzuhören.
 - **[[Denker/Philipp Blom — Die Unterwerfung#Rauchende Trümmer und die Suffragetten|Philipp Blom]]:** Die Suffragetten informierten ein Jahrhundert lang höflich, dann wurden sie laut; das Wahlrecht brachte ihnen trotzdem erst der Krieg.
 - **[[Zeitgeist/Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft#Gewalt als Anerkennung|Wilhelm Heitmeyer]]:** Wo Anerkennung fehlt, wird Gewalt zu einer Quelle davon, von den Tätern aus gesehen.
 

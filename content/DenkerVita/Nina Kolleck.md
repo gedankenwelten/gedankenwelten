@@ -105,6 +105,9 @@ Kollecks Rat, Jugendliche in Bürgerräten und Kommissionen mitentscheiden zu la
 ### → [[DenkerVita/Wilhelm Heitmeyer|Wilhelm Heitmeyer]]
 Kolleck erklärt die Gewalt nach den Gen-Z-Protesten mit Ungleichheit; Heitmeyer erklärt solche Gewalt seit vierzig Jahren mit Desintegration, mit fehlender Anerkennung und tragenden Beziehungen.
 
+### → [[DenkerVita/Simon Schnetzer|Simon Schnetzer]]
+Mit ihm und Kilian Hampel schrieb sie die Trendstudie *Jugend in Deutschland 2026*. Er nennt die Wahl der Ränder eine leise Form von Protest; sie sagt in der Pressemitteilung, unter der Oberfläche braue sich etwas zusammen.
+
 ---
 
 ## Gedankenwelten-Notes

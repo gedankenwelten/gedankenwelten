@@ -370,6 +370,9 @@ Krauthausen nennt die Kindheit die Zeit, in der wir alle behindert waren — Adu
 
 Adorno hielt 1969 die Ablösung von einer Vaterfigur für den Weg zur Mündigkeit. El-Mafaalanis Frage nach den netten Eltern prüft, was davon bleibt, wenn es kaum noch etwas gibt, wogegen man sich stellen müsste.
 
+### → [[Zeitgeist/DIE ZEIT — Junge Menschen und die AfD|DIE ZEIT — Junge Menschen und die AfD]]
+Der Jugendforscher Simon Schnetzer beschreibt dieselbe Kluft zwischen jungen Frauen und Männern in seiner Studie von 2026 und wünscht sich ebenfalls einen Zukunftsrat, bei ihm im Kanzleramt.
+
 ---
 
 ## Weiterdenken

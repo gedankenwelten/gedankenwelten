@@ -697,6 +697,9 @@ Caniperk sagt, viele Jugendliche merkten schon in der Schule, dass sie nicht gle
 
 Elf Tage nach dem Protest tut ein Erwachsener, worum die Anruferin bittet, und stellt sich hinter die Jungen; aus ihren sechs Forderungen hört er aber vor allem eine heraus, die gerechte Verteilung der Lasten.
 
+### → [[Zeitgeist/DIE ZEIT — Junge Menschen und die AfD|DIE ZEIT — Junge Menschen und die AfD]]
+Im März 2026, sieben Monate vor den Protesten, sprach Hampels Mitautor Simon Schnetzer von einer „leisen Form von Protest“. Dort stehen auch die Wahlzahlen der Jungen, Land für Land.
+
 ---
 
 ## Weiterdenken

@@ -7674,3 +7674,13 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Primärquellen** | [Schmitt, Vorbemerkung von 1926 (Leseprobe)](https://www.duncker-humblot.de/_files_media/leseproben/9783428550302.pdf) · [*Legalität und Legitimität*](https://archive.org/details/CarlSchmittLegalitatUndLegitimitat) · [*Der Begriff des Politischen*, 1932](https://archive.org/details/carl-schmitt-der-begriff-des-politischen-1932) · [Aufsätze 1933–1936](https://archive.org/details/carl-schmitt-gesammelte-schriften-1933-1936) |
 | **Hackes Essay** | [Carl Schmitt, Gegneranalyse](https://gegneranalyse.de/personen/carl-schmitt/) |
 | **Transkript** | `Gedankenwelten/Transkripte/Hacke_Carl_Schmitt_revisited_Transkript.txt` |
+
+## DIE ZEIT — Junge Menschen und die AfD (26.03.2026)
+
+| | |
+|---|---|
+| **Vortrag / Video** | [„Ich kann verstehen, dass junge Menschen sich verarscht fühlen“](https://www.youtube.com/watch?v=lLmVa3YqDU8) (DIE ZEIT, 27 Min.) |
+| **Notiz** | [[Zeitgeist/DIE ZEIT — Junge Menschen und die AfD]] |
+| **DenkerVita** | [[DenkerVita/Simon Schnetzer]] |
+| **Zahlen der Grafik** | [infratest dimap, RP](https://www.tagesschau.de/wahl/archiv/2026-03-22-LT-DE-RP/umfrage-alter.shtml) · [BW](https://www.tagesschau.de/wahl/archiv/2026-03-08-LT-DE-BW/umfrage-alter.shtml) · Forschungsgruppe Wahlen: [ST](https://www.zdfheute.de/politik/deutschland/wahl-sachsen-anhalt-wahlverhalten-nach-alter-geschlecht-bildung-100.html), [MV](https://www.zdfheute.de/politik/deutschland/landtagswahl-mecklenburg-vorpommern-wahlverhalten-alter-geschlecht-100.html), [BE](https://www.morgenpost.de/politik/article413206563/die-mitte-verliert-die-jungen-linke-dominiert-in-berlin-afd-fuehrt-in-mv.html) |
+| **Transkript** | `Gedankenwelten/Transkripte/ZEIT_Jugend_AfD_Transkript.txt` |
