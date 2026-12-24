@@ -274,6 +274,11 @@
    "aufrufe": 6
   },
   {
+   "pfad": "/DenkerVita/Rainer-Rothfuss",
+   "leser": 4,
+   "aufrufe": 5
+  },
+  {
    "pfad": "/Zeitgeist/Claudia-Kemfert-Ist-die-Abhängigkeit-vom-Öl-unser-Untergang-(Der-Standard)",
    "leser": 4,
    "aufrufe": 5
@@ -295,11 +300,6 @@
   },
   {
    "pfad": "/Denker/Liya-Yu-Neuropolitik-und-die-Grenzen-der-Moral",
-   "leser": 4,
-   "aufrufe": 4
-  },
-  {
-   "pfad": "/Denker/Silvia-Rivera-Cusicanqui-Dekolonisierung-und-lo-Chixi",
    "leser": 4,
    "aufrufe": 4
   }
@@ -884,6 +884,11 @@
      "aufrufe": 6
     },
     {
+     "pfad": "/DenkerVita/Rainer-Rothfuss",
+     "leser": 4,
+     "aufrufe": 5
+    },
+    {
      "pfad": "/Zeitgeist/Claudia-Kemfert-Ist-die-Abhängigkeit-vom-Öl-unser-Untergang-(Der-Standard)",
      "leser": 4,
      "aufrufe": 5
@@ -905,11 +910,6 @@
     },
     {
      "pfad": "/Denker/Liya-Yu-Neuropolitik-und-die-Grenzen-der-Moral",
-     "leser": 4,
-     "aufrufe": 4
-    },
-    {
-     "pfad": "/Denker/Silvia-Rivera-Cusicanqui-Dekolonisierung-und-lo-Chixi",
      "leser": 4,
      "aufrufe": 4
     }

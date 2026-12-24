@@ -436,6 +436,10 @@ Mai Thi Nguyen-Kim liest dieselbe Art von Umfragen hoffnungsvoller: Vielleicht s
 
 „Eigentum verpflichtet“ reicht Engels als Grundlage. Ob die Natur daneben eigene Rechte braucht, darüber streiten hier die Stimmen.
 
+### → [[Zeitgeist/re-publica — X, bleiben oder gehen#Weil Leute wie du bleiben|re:publica — X, bleiben oder gehen?]]
+
+Auf die Frage nach dem Boykott setzt Engels eher auf den Imageschaden als auf ausbleibende Käufer. Der Auszug dreier Parteien von X ist ein Fall dafür, so unsere Lesart: Dröge spricht von einer „Signalfunktion“, gezählt wird meist die Reichweite.
+
 ---
 
 ## Weiterdenken

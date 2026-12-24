@@ -99,6 +99,7 @@ Rawls wird oft als Theoretiker der Sozialdemokratie oder des linken Liberalismus
 - [[DenkerVita/Martyna Linartas]] — Liefert die empirischen Daten zu Rawls' Differenzprinzip: die Erbengesellschaft verletzt es fundamental
 - [[DenkerVita/Heiner Flassbeck]] — Makroökonomische Belege für die Verletzung des Differenzprinzips: stagnierende Löhne bei explodierenden Kapitalerträgen
 - [[DenkerVita/Bernd Ladwig|Bernd Ladwig]] — Rawls ließ die Tiere aus seiner Theorie der Gerechtigkeit heraus. Ladwig benutzt dieselben Werkzeuge und kommt zum entgegengesetzten Schluss.
+- [[DenkerVita/Karl Lauterbach|Karl Lauterbach]] — Der SPD-Politiker nennt die Lektüre von Rawls den Punkt, an dem sich seine politische Haltung drehte.
 
 ---
 

@@ -6,6 +6,17 @@ tags:
   - links
 ---
 
+## re:publica — X, bleiben oder gehen (Katharina Dröge, Karl Lauterbach, 2026)
+
+| | |
+|---|---|
+| **Podium / Video** | [X – Should I stay or should I go?](https://www.youtube.com/watch?v=Rebid34Fn9g) (20.05.2026, 33 Min., CC BY-SA 4.0) |
+| **Forschung** | [Prama u. a. 2026](https://arxiv.org/abs/2612.06041) (Preprint, auch Quelle der Grafik) · [Gauthier u. a. 2026](https://doi.org/10.1038/s41586-026-10098-2) · [Bursztyn u. a. 2025](https://doi.org/10.1257/aer.20231468) |
+| **Zahlen** | [ARD/ZDF-Medienstudie 2025](https://www.media-perspektiven.de/fileadmin/user_upload/media-perspektiven/pdf/2025/MP_31_2025_ARD_ZDF-Medienstudie_Social_Media_zwischen_Wachstum_und_Saettigung_Nutzungsmuster_und_Plattformdynamiken_in_Deutschland.pdf) · [X in Deutschland nach DSA-Bericht](https://socialmediatransparency.org/x/germany) |
+| **Notiz** | [[Zeitgeist/re-publica — X, bleiben oder gehen]] |
+| **Viten** | [[DenkerVita/Katharina Droege]] · [[DenkerVita/Karl Lauterbach]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Droege_Lauterbach_X_republica26_Wortlaut.vtt` |
+
 ## Presseclub — Was wird aus unseren Jobs? (ARD/phoenix)
 
 | | |

@@ -160,6 +160,10 @@ Folge 1 der Reihe.
 ### → [[Zeitgeist/DIE ZEIT — Junge Menschen und die AfD|DIE ZEIT — Junge Menschen und die AfD]]
 Simon Schnetzer erzählt von Jungen, die sich fragen, ob die anderen Parteien überhaupt existieren, weil sie im Feed nicht vorkommen. Für die Glaubwürdigkeit der AfD hält er trotzdem etwas anderes für wichtiger: die Unglaubwürdigkeit der Regierung.
 
+### → [[Zeitgeist/re-publica — X, bleiben oder gehen#Zwölf Prozent gepostet, ein Prozent gezeigt|re:publica — X, bleiben oder gehen?]]
+
+Dieselbe Frage auf X. Lauterbach verzichtet dort auf Angriffe, die Reichweite brächten, und schreibt zur Sache; Dröge hält das unter diesem Algorithmus für verloren und ist gegangen.
+
 ---
 
 ## Quellen

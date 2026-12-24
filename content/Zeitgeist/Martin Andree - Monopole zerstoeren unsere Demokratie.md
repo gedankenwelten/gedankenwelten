@@ -374,6 +374,10 @@ Han fehlt der lange Blick, den das Smartphone nimmt, gleich, wer es gebaut hat. 
 
 Beide kommen unabhängig zum selben Motiv. Dittert erklärt so, warum sich Elon Musk für britische Politik interessiert: Die EU stehe für Regeln, die Macht kontrollieren können. Andree sagt es knapper, sie wollten sich „die lästige Digitalregulierung vom Hals halten“.
 
+### → [[Zeitgeist/re-publica — X, bleiben oder gehen#Zwölf Prozent gepostet, ein Prozent gezeigt|re:publica — X, bleiben oder gehen?]]
+
+Die Messung, mit der Katharina Dröge ihren Abschied von X begründet, passt zu Andrees „runterdimmen“. Der Unterschied liegt im Hebel: Sie geht und nimmt andere mit, er will den Plattformen per Gesetz die Vorrechte nehmen.
+
 ---
 
 ## Weiterdenken

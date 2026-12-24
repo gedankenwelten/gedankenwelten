@@ -165,13 +165,14 @@ Bleibt das Gespräch unter Vertrauten. Wer mit Freunden und Familie über das Kl
 - **[[Zeitgeist/Ingrid Brodnig — Gegenstrategien zum Frauenhass#Gegenstrategien Wem schenke ich meine Antwort?|Ingrid Brodnig]]:** Vor jeder Antwort fragen, welcher Zielgruppe man den Post schenkt; antworten lohnt fürs Publikum, nicht für den Angreifer.
 - **[[Zeitgeist/Mai Thi Nguyen-Kim und Maja Goepel — Missverstehen Sie mich richtig#Der Onkel|Mai Thi Nguyen-Kim]]:** Wer sie für „verbrannt“ hält, den erreicht sie nicht mehr; sie setzt auf Zuschauer, die einen guten Vergleich an ihren Onkel weitergeben. Messen könne sie das nicht, überzeugt ist sie davon.
 
-<details><summary>Weitere Stimmen (5)</summary>
+<details><summary>Weitere Stimmen (6)</summary>
 
 - **[[Dietrich Bonhoeffer — Theorie der Dummheit#3. Der Weg heraus — Befreiung, nicht Bildung|Dietrich Bonhoeffer]]:** Unter dem Eindruck der Macht verfangen Gründe nicht; Tatsachen, die dem Vorurteil widersprechen, „brauchen einfach nicht geglaubt zu werden“. Er schrieb das 1942, in einer Diktatur, und nur für solche Umstände.
 - **[[Zeitgeist/Alena Buyx — Gesellschaft NEU DENKEN#Der Verachtungsmarker|Alena Buyx]]:** Mit reiner Information reißt man nichts; wer vorher weiß, was kommt, kann den Effekt durchbrechen.
 - **[[Zeitgeist/Lars Wienand — Russentrolle und russische Desinformation#Bleibt das Original hängen?|Lars Wienand]]:** Er stempelt jede gezeigte Fälschung, weil im Unterbewusstsein immer etwas hängen bleibt.
 - **[[Zeitgeist/Thomas Laschyk — Vermoegenssteuer gegen Fake News#Ein Schwamm gegen die Flut|Thomas Laschyk]]:** Faktenchecks ohne die Ursachen sind, als wische man eine Flut mit einem Schwamm auf; er spricht als Faktenchecker in eigener Sache.
 - **[[Zeitgeist/Alles wird Strom — Warum Millionen Energiewende-Mythen glauben#Hilft Erklären gegen gesäten Zweifel?|Alles wird Strom]]:** Robin vertraut auf die gute Erklärung gegen den gesäten Zweifel; die Nachbesprechung dort findet, Erklären hilft ein wenig und schadet kaum.
+- **[[Zeitgeist/re-publica — X, bleiben oder gehen#Nützt es, wenn die Vernünftigen bleiben?|Katharina Dröge und Karl Lauterbach]]:** Er will auf X weiter widersprechen, für die Mitlesenden und am liebsten verabredet; sie sagt, dort schiebe jeder Widerspruch den nach oben, dem man widerspricht.
 
 </details>
 
@@ -191,6 +192,7 @@ Bleibt das Gespräch unter Vertrauten. Wer mit Freunden und Familie über das Kl
 | 22.12.2026 | [[Zeitgeist/Goetz Aly — Ist die AfD die neue NSDAP#Wer pfeift, und wer geht mit?\|Götz Aly — Ist die AfD die neue NSDAP?]] | Ist es gewollt? Alys Vermutung gegen Frankfurts Bullshit, drei Fälle (Windräder in Riesa, Schnitzel auf dem Gillamoos, Messerzahl aus Sachsen-Anhalt), die Sage von Hameln · neu Aly |
 | 23.12.2026 | [[Zeitgeist/Annette Dittert — Dear Britain#Vom Verbrechen zum Vehikel\|Annette Dittert — Dear Britain]] | Ist es gewollt? Southport 2024 und der Fall Nowak 2026 (HMICFRS 2025, Kingdon 2026, Brey 2026, Müller & Schwarz 2021, Ivandić u. a. 2024) |
 | 24.12.2026 | [[Zeitgeist/Mai Thi Nguyen-Kim und Maja Goepel — Missverstehen Sie mich richtig#Hilft der Onkel?\|Mai Thi Nguyen-Kim und Maja Göpel — Missverstehen Sie mich richtig]] | Hilft es, das Falsche zu widerlegen: Gespräche unter Vertrauten (Goldberg 2019, Lawson 2019), Haustürgespräche (Kalla & Broockman 2017, 2020), Konsens und Haltung (Većkalov 2024), Gefühl und Handeln (Vlasceanu 2024), unterschätzte Mehrheit (Geiger 2025) · neu Nguyen-Kim |
+| 24.12.2026 | [[Zeitgeist/re-publica — X, bleiben oder gehen#Nützt es, wenn die Vernünftigen bleiben?\|X: bleiben oder gehen?]] | Hilft es, das Falsche zu widerlegen: Bleiben und widersprechen auf X, Reconquista Internet (Garland u. a. 2022, Keller & Askanius 2020); neu: Stimmen Dröge und Lauterbach |
 
 ---
 

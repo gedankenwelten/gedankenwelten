@@ -288,6 +288,10 @@ Der Ökonom Johannes Euler hält die Einteilung nach Ausschließbarkeit und Riva
 
 Varoufakis will Plattformen verpflichten, die Beiträge eines Umgezogenen weiter an die alten Leser zu liefern. Die EU-Kommission lehnte eine solche Pflicht im April 2026 vorerst ab, auch mit dem Argument, die Nachfrage sei begrenzt.
 
+### → [[Zeitgeist/re-publica — X, bleiben oder gehen#Weil Leute wie du bleiben|re:publica — X, bleiben oder gehen?]]
+
+Drei Parteien ziehen am selben Tag von X aus, und einige mit sehr vielen Followern bleiben. Dröge und Lauterbach streiten über den Knoten, den die Nachbesprechung hier beschreibt: Er bleibt, weil die anderen da sind, und die sind da, weil Leute wie er bleiben.
+
 ---
 
 ## Weiterdenken

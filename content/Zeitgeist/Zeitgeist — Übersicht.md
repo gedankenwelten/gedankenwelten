@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*464 Notes — automatisch generiert · nach Thema sortiert*
+*465 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -278,6 +278,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/taz Bundestalk — Wie viel Macht bleibt Trump nach den Midterms|Wie viel Macht bleibt Trump nach den Midterms?]] — Abgewählt ist nicht entmachtet: Am Tag nach dem demokratischen Erdrutsch fragt die taz-Runde, was ein Präsident noch kann, dem die Lust fehlt, aber nicht der Apparat.
 - [[Zeitgeist/Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft|Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft]] — Wer Verrohung nur am Täter erklärt, schützt die Strukturen, die sie hervorbringen. Heitmeyer fragt, was Markt, Vereinzelung, Netz und Krisen aus uns machen.
 - [[Zeitgeist/Winnie Byanyima — Ungleichheit bedroht die Demokratie|Winnie Byanyima — Ungleichheit bedroht die Demokratie]] — Vier Dollar am Tag in Myanmar, 500 Milliarden Dollar in Steueroasen: Winnie Byanyima rechnet vor, was Afrika entgeht, und stellt die Politik vor eine Wahl. Was davon trägt, acht Jahre später.
+- [[Zeitgeist/re-publica — X, bleiben oder gehen|X: bleiben oder gehen?]] — Zwei Gegner von Elon Musk streiten eine halbe Stunde über seine Plattform. Sie sagt: Ihr werdet dort gar nicht mehr gezeigt. Er holt das Handy heraus und zeigt seine Zahl.
 - [[Zeitgeist/Yanis Varoufakis — Trump Has Lost Everything|Yanis Varoufakis — Trump Has Lost Everything]] — Trumps einziger Erfolg war, sich nicht in einen Nahostkrieg ziehen zu lassen – nun hat er es doch. Yanis Varoufakis über den Iran als Wendepunkt, über Gewalt und Schwellen.
 - [[Zeitgeist/Yonatan Zeigen — A Place For Us All|Yonatan Zeigen — A Place For Us All]] — Die Hamas ermordete am 7. Oktober seine Mutter. Yonatan Zeigen will danach mit einer jüdisch-arabischen Partei in die Knesset und sagt vorher, wann sie aufgeben würde. So kommt es.
 - [[Zeitgeist/ZAPP — Wie gross ist NIUS wirklich|ZAPP — Wie groß ist NIUS wirklich?]] — Julian Reichelt sagt, seine Sätze stünden in den Reden des Bundestags. Ein Reporter hat nachgesehen, und wir haben nachgezählt.

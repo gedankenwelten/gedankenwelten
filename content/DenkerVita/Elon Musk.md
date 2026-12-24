@@ -277,6 +277,7 @@ Im Sinn der Note *Gefangene des Systems*: Musk ist kein Ideologe, der ein geschl
 - [[Zeitgeist/Kevin Kuehnert — Lobbyist fuer die Zivilgesellschaft|Kevin Kühnert — Lobbyist für die Zivilgesellschaft]] — DOGE als Beispiel dafür, wie extremer Reichtum Spielregeln aushebelt.
 - [[Zeitgeist/Thomas Laschyk — Vermoegenssteuer gegen Fake News|Thomas Laschyk — Vermögenssteuer gegen Fake News]] — die DIW-Studie, nach der nur Musks Grok die AfD empfahl.
 - [[Zeitgeist/Amlinger und Nachtwey — Zerstoerungslust demokratischer Faschismus|Amlinger & Nachtwey — Zerstörungslust]] — Musk und der AfD-Wähler aus Sachsen als ungleiche Verbündete der Destruktion.
+- [[Zeitgeist/re-publica — X, bleiben oder gehen|re:publica — X, bleiben oder gehen?]] — Dröge und Lauterbach streiten, ob man Musks Plattform verlassen soll; dazu die Messung, wen der Feed vor der Wahl 2025 zeigte.
 
 ---
 

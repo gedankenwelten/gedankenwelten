@@ -322,6 +322,9 @@ Das Panorama fragt nach den Eigentümern. Der Unternehmer Frank Gotthardt trägt
 
 Biebricher sagt, der Rückschlag gegen den Wertewandel komme nicht von selbst, es brauche sichtbare Akteure und Medien, die ihn betreiben. Sein Interviewer Matthias Ubl nennt als Beispiel den Geldgeber von NIUS. Wie viel so ein Portal bewirkt, ist damit noch offen.
 
+### → [[Zeitgeist/re-publica — X, bleiben oder gehen#Was seither geschah|re:publica — X, bleiben oder gehen?]]
+
+NiUS meldete sich am Tag, an dem SPD, Grüne und Linke X verließen, auf Bluesky an. Dort blieb es klein: 57 Beiträge, der letzte im Juni, gut 2.300 Follower (Stand 24.12.2026).
 
 ### → [[Zeitgeist/Maja Goepel, Astrid Deilmann und Siri Hummel — Zivilgesellschaft NEU DENKEN#Fünfhunderteinundfünfzig Fragen|Maja Göpel, Astrid Deilmann und Siri Hummel — Zivilgesellschaft NEU DENKEN]]
 

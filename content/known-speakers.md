@@ -3,6 +3,12 @@ title: Known Speakers — DenkerVita Index
 tags: [meta]
 ---
 
+## Katharina Dröge
+**Status:** ✓ Vollanalyse → [[DenkerVita/Katharina Droege]]
+
+## Karl Lauterbach
+**Status:** ✓ Vollanalyse → [[DenkerVita/Karl Lauterbach]]
+
 ## Katrin Bennhold
 **Status:** ✓ Vollanalyse → [[DenkerVita/Katrin Bennhold]]
 

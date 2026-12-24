@@ -272,6 +272,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## D
 
+
+**[[DenkerVita/Katharina Droege|Katharina Dröge]]** — Volkswirtin, seit 2021 Fraktionsvorsitzende der Grünen im Bundestag; Regeln für Märkte und Plattformen, Schulden für Investitionen; ging im Mai 2026 von X
 **[[DenkerVita/Astrid Deilmann|Astrid Deilmann]]** — Historikerin, seit Oktober 2022 Geschäftsführende Vorständin von Campact, vorher WWF Deutschland; Druck auf die Zivilgesellschaft, Macht der Plattformen, eigene Themen setzen
 
 **[[DenkerVita/Paul Dans|Paul Dans]]** — Jurist, bis Sommer 2024 Direktor des Project 2025 (Heritage Foundation) und Mitherausgeber des *Mandate for Leadership*; „Personnel is policy“: Wer das Personal bestimmt, bestimmt die Politik
@@ -688,6 +690,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## L
 
+
+**[[DenkerVita/Karl Lauterbach|Karl Lauterbach]]** — Mediziner, Gesundheitsökonom und SPD-Politiker, Gesundheitsminister 2021 bis 2025; Bürgerversicherung, Krankenhausreform, mehr Wissenschaft in der Politik; blieb auf X
 **[[DenkerVita/Jacques Lacan|Jacques Lacan]]** — französischer Psychiater und Psychoanalytiker (1901–1981); las Freud mit der Sprachwissenschaft und fand das Innerste draußen, bei den anderen: Spiegelstadium, der große Andere, das Reale
 
 **[[DenkerVita/Hélène Landemore|Hélène Landemore]]** — Politische Theoretikerin (Yale); will gewählte Politik durch ausgeloste Bürgerversammlungen ergänzen oder ersetzen und arbeitete an Konventen in Frankreich und Connecticut mit
