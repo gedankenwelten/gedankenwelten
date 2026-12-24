@@ -390,6 +390,10 @@ Die Angebotsseite, die der Manow-Note fehlt, in Gestalt eines Mannes, und ihre G
 
 Landemore räumt einen Teil des Einwands selbst ein: Das Los kappe die Verbindung zur Zustimmung. Gegen Manows Sorge vor den Eloquenten steht ihre Erfahrung, dass die besten Ideen manchmal von Leuten kommen, die endlich einmal zu Wort kommen.
 
+### → [[Zeitgeist/Die Neuen Zwanziger — Was haelt hundert Jahre#Ein großer Tag für die Demokratie|Die Neuen Zwanziger — Was hält hundert Jahre?]]
+
+Wolfgang M. Schmitt nimmt Manows Vorrang der Abwahl am Tag nach den US-Zwischenwahlen als Lehre für das eigene, linke Lager: erst einmal auf dem Auszählen ausruhen, statt die Demokratie zu ihrem Schutz illiberaler zu machen.
+
 ## Weiterführend
 
 - **Philip Manow**: *Unter Beobachtung. Die Bestimmung der liberalen Demokratie und ihrer Freunde* (Suhrkamp, 2023)

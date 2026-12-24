@@ -2,7 +2,7 @@
 title: "Wie teilt man eine endliche Welt?"
 date: 2026-12-05
 erstellt: 2026-12-05
-aktualisiert: 2026-12-23
+aktualisiert: 2026-12-24
 description: "Wer glaubt, es reiche nicht für alle, greift zu. Am Bodensee einigten sich Fischer jedes Jahr neu, beim Ozon die ganze Welt. Offene Fragen dazu, wie man teilt, was nicht mehr wächst."
 raetsel: "Ein Brot, rund wie die Welt. Einer kommt mit dem Schwert, die anderen mit einem Seil."
 panorama-art: wachsend
@@ -98,6 +98,8 @@ Dasselbe zeigt sich bei der Wasserversorgung. Eine systematische Übersicht übe
 
 Auch ein geteilter Wald muss etwas einbringen. Im Norden Guatemalas überließ der Staat zwölf Gemeinden Regenwald zur Nutzung. Bei neun ging kaum Wald verloren, drei scheiterten bis 2009: Ihr Mahagoni war schon geschlagen, die Leute waren neu zugezogen, die Beratung brach ab, und am Ende verkauften Mitglieder das Land ([CIFOR 2018](https://www.landscapealliance.org/publications/pdf_files/brief/7160-brief.pdf), dem Modell nahestehend). Im brasilianischen Reservat, das nach dem Kautschukzapfer Chico Mendes heißt, wichen viele Bewohner auf Vieh aus, als der Kautschukpreis fiel ([Prestes Dürrnagel u. a. 2026](https://doi.org/10.3389/fbuil.2026.1766645), Interviews). Ob Nutzung oder strenges Verbot einen Wald besser schützt, hat darum keine allgemeine Antwort: Im Petén schnitt die Nutzung besser ab, der Abstand schrumpft aber, wenn man die Lage herausrechnet ([Blackman 2015](https://doi.org/10.1016/j.ecolecon.2015.01.009), Satellitendaten). In Brasilien hielten streng geschützte Gebiete besser als Sammelreservate, unter hohem Druck besonders die Gebiete der Indigenen ([Nolte u. a. 2013](https://doi.org/10.1073/pnas.1214786110), 292 Schutzgebiete) (→ [[Kultur/ARTE — Die Waechter des Regenwaldes#Nachbesprechung|Die Wächter des Regenwaldes, Nachbesprechung]]).
 
+Und wenn die Ordnung ausfällt? Dann helfen Menschen einander meist, der Zerfall in Plünderung und Kampf ist nach der Katastrophenforschung überwiegend ein Mythos ([Tierney, Bevc & Kuligowski 2006](https://doi.org/10.1177/0002716205285589), Medienanalyse zu Katrina). Von Dauer ist das selten: Nach dem Hochwasser von York zerfielen Hilfsgruppen, als das gemeinsame Schicksal vorbei war oder jemand sich ungleich behandelt fühlte ([Ntontis u. a. 2020](https://doi.org/10.1016/j.ijdrr.2020.101493), 19 Interviews). Von 83 amerikanischen Kommunen des 19. Jahrhunderts hielten die religiösen länger als die weltlichen, besonders jene, die ihren Mitgliedern viel abverlangten ([Sosis & Bressler 2003](https://doi.org/10.1177/1069397103037002003), historische Daten) (→ [[Zeitgeist/Die Neuen Zwanziger — Was haelt hundert Jahre#Was tun Menschen, wenn es wirklich zusammenbricht?|Die Neuen Zwanziger, Nachbesprechung]]).
+
 Teilen ohne Herrscher gibt es also, aber selten ohne Führung, Regeln und Strafen, und fast nie ohne einen größeren Rahmen, der es zulässt.
 
 **Die Stimmen**
@@ -113,8 +115,9 @@ Teilen ohne Herrscher gibt es also, aber selten ohne Führung, Regeln und Strafe
 - **[[Denker/Carel van Schaik und Kai Michel — Die drei Naturen des Menschen#Der Sündenfall der Sesshaftigkeit|Carel van Schaik und Kai Michel]]** (Evolutionsbiologe und Historiker): Sobald Ernten nicht mehr geteilt, sondern besessen werden, folgen Reichtum, Macht, Herrschaft und Staat. Van Schaik warnt selbst davor, die Frühzeit zu romantisieren.
 - **[[Geistesblitz/Johannes Euler — Commons jenseits von Markt und Staat#Anerkennung, Aneignung, Verteidigung|Johannes Euler]]** (Ökonom und Commons-Forscher): Commons seien keine Sorte Gut, sondern eine Praxis, *„könnte eigentlich alles Commons sein oder werden“*, und darum immer umkämpft, es gehe um *„Anerkennung, Aneignung und Verteidigung“*. Sein eigenes Buch kennt aber auch Wasserkomitees, deren Präsident nach Auskunft eines Gesprächspartners *„ein Tyrann“* ist.
 
-<details><summary>Weitere Stimmen (8)</summary>
+<details><summary>Weitere Stimmen (9)</summary>
 
+- **[[Zeitgeist/Die Neuen Zwanziger — Was haelt hundert Jahre#Das Ferienlager und der Rewe|Stefan Schulz]]** (Soziologe und Podcaster), über ein Camp für solidarisches Preppen: *„Nur Rewe ist auf Dauer gestellt.“* Wer sich freiwillig zusammentut, müsse sagen können, wie es weitergeht, wenn die Ferien vorbei sind.
 - **[[Kultur/ARTE — Die Waechter des Regenwaldes#Vierzig Tage grün|Alejandro]]** (Palmblattpflücker in Uaxactún, Guatemala): *„Bevor wir die Konzession erhielten, haben wir massenhaft geerntet.“* Seither gebe es einen Ernteplan, und man ernte *„nach Qualität und nicht nach Menge“*.
 - **[[DenkerVita/Chico Mendes#Kernthesen|Chico Mendes]]** (Kautschukzapfer und Gewerkschafter, 1988 ermordet): *„Wir wollen Amazonien weder in ein unantastbares Nationalheiligtum verwandeln, noch wollen wir ein verwüstetes Amazonien.“* Der Wald solle denen anvertraut bleiben, die von ihm leben.
 - **[[Zeitgeist/NDR — Gemeinsam fuer unser Dorf#Ein Bad, das die Stadt schließen wollte|Ein Ehrenamtlicher im Uslarer Bürgerbad]]**, das Bürger retteten, als die Stadt es schließen wollte: *„Wir improvisieren ja eigentlich nur.“* Getragen wird das Bad auch von Geld aus Stadt, Land und Bund.
@@ -184,6 +187,7 @@ Unter allem liegt die Frage nach dem Hegemon. Orain beschreibt die liberalen Pha
 | 20.12.2026 | [[Zeitgeist/BR Unkraut — Wem gehoert unser Wasser#Ein Dorf als Allmende\|BR Unkraut — Wem gehört unser Wasser?]] | Können Menschen Knappes teilen: Huttenwang als Wassergemeinschaft von rund 160 Menschen (Ostrom 2010), Führung aus der Gruppe (Gutiérrez u. a. 2011), schneller Wandel (Dietz u. a. 2003), Schwächen kleiner Versorger (UBA, LfU 2016); Treuchtlingen als staatliche Zuteilung an einem gemeinsamen Speicher |
 | 22.12.2026 | [[Kultur/ARTE — Die Waechter des Regenwaldes#Nachbesprechung\|ARTE — Die Wächter des Regenwaldes]] | Können Menschen Knappes teilen: drei von zwölf Waldkonzessionen im Petén gescheitert (CIFOR 2018, Bocci 2019, Kusters u. a. 2022), das Chico-Mendes-Reservat zwischen Kautschuk und Vieh (Wallace u. a. 2018, Prestes Dürrnagel u. a. 2026), Nutzung gegen strengen Schutz in Brasilien (Nolte u. a. 2013, Jusys 2018) |
 | 22.12.2026 | [[Denker/James C. Scott — Die Kunst dem Staat auszuweichen#Kein Getreide, kein Staat?\|James C. Scott — Die Kunst, dem Staat auszuweichen]] | Können Menschen Knappes teilen: Getreide und Herrschaft (Mayshar u. a. 2022, Kommentar Cook u. a. 2026), Tiwanaku lebte von Quinoa und Knollen (Miller u. a. 2021) |
+| 24.12.2026 | [[Zeitgeist/Die Neuen Zwanziger — Was haelt hundert Jahre#Was tun Menschen, wenn es wirklich zusammenbricht?\|Die Neuen Zwanziger — Was hält hundert Jahre?]] | Können Menschen Knappes teilen: Hilfe nach Katastrophen (Tierney u. a. 2006, Drury u. a. 2019), wie lange sie hält (Ntontis u. a. 2020), Lebensdauer von Kommunen (Sosis & Bressler 2003) · Schulz als Stimme |
 | 23.12.2026 | [[Zeitgeist/Martin Andree - Monopole zerstoeren unsere Demokratie#War es beim Ozonloch die Öffentlichkeit?\|Martin Andree — Monopole zerstören unsere Demokratie]] | Trägt das Teilen vom Dorf bis zur Welt: Ozon, Öffentlichkeit und Industrie (Sunstein 2007, Maxwell & Briscoe 1997, Dugoua 2025), der erste FCKW-freie Kühlschrank von Foron und Greenpeace 1993 |
 
 ---

@@ -277,6 +277,10 @@ Eine mögliche Antwort auf Yorans Frage, woran man echten Fortschritt erkennt: Z
 
 Yorans ETFs haben einen Verwalter, und ein Dokumentarfilm von 2019 fragt nach dessen Macht. Er zeigt den Mechanismus, in dem Yoran sich wiederfindet, im großen Maßstab: Millionen Sparer machen einen Konzern zum Großaktionär fast aller Firmen, deren Produkte sie kaufen.
 
+### → [[Zeitgeist/Die Neuen Zwanziger — Was haelt hundert Jahre#Google, sagt niemand mehr|Die Neuen Zwanziger — Was hält hundert Jahre?]]
+
+Die Gegenstimme zu Yorans Hortgruppe, die niemanden aus WhatsApp lässt: Wolfgang M. Schmitt hält Plattformen für vergänglich, weil auch Facebook einmal unverzichtbar schien. Der Faktencheck dort zeigt, dass Doctorow das Sterben der Plattformen selbst mitgedacht hat.
+
 ---
 
 ## Weiterdenken

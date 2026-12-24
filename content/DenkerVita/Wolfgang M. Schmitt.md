@@ -2,7 +2,7 @@
 title: Wolfgang M. Schmitt — DenkerVita
 description: "Was erzählt ein Blockbuster über den Kapitalismus? Wolfgang M. Schmitt liest Filme und Influencer als Ideologie, mit Adorno und Kracauer im Rücken, auf YouTube und in seinen Podcasts."
 date: 2026-04-25
-aktualisiert: 2026-04-25
+aktualisiert: 2026-12-24
 tags: [denker-vita, kulturkritik, kapitalismus, medien]
 ---
 
@@ -64,6 +64,7 @@ Ab 2016 moderiert er bei Massengeschmack-TV, verlässt das Format aber wegen pol
 - [Die Filmanalyse](https://www.youtube.com/@DieFilmanalyse) — ~112.000 Abos, ~691 Videos. Flaggschiff: ideologiekritische Analysen von Blockbustern (Marvel, Disney, Barbie)
 - [Wohlstand für Alle](https://www.youtube.com/@WohlstandFuerAlle) — mit Ole Nymoen, ~55.800 Abos. Wöchentliche Wirtschafts-Dekonstruktionen
 - [Die Neuen Zwanziger](https://www.youtube.com/@neuezwanziger) — mit Stefan Schulz. Monatliche Spontanhistorisierung + Salon-Buchbesprechungen
+- [Die Neuen Zwanziger – Live aus 2120](https://www.youtube.com/watch?v=f2_ojie69yk) — mit Stefan Schulz, Literaturdistrikt Essen (04.11.2026, 1:56 Std.)
 - [SRF Sternstunde Philosophie](https://www.srf.ch/play/tv/sternstunde-philosophie) — „Ich poste, also bin ich" (2022): Influencer-Gesellschaft als philosophisches Problem
 - [phil.cologne 2021](https://philcologne.de/) — Auftritt auf dem Philosophie-Festival
 
@@ -76,6 +77,8 @@ Ab 2016 moderiert er bei Massengeschmack-TV, verlässt das Format aber wegen pol
 3. **Primat der Ökonomie:** „Wirtschaftliche Themen sind im linken Spektrum vollkommen unterrepräsentiert. Es wird über Identitätspolitik gestritten, statt den Fokus auf die Wirtschaft zu legen."
 4. **Gegen die Individualisierung von Schuld:** *Selbst Schuld!* kritisiert die Ideologie der persönlichen Verantwortung bei gleichzeitiger Ausblendung gesellschaftlicher Bedingungen.
 5. **Kracauer-Methode:** Filme — besonders die scheinbar unpolitischen — sagen mehr über eine Gesellschaft aus als jede Sonntagsrede. Die Methode: nicht die Kamera analysieren, sondern die Ideologie hinter dem Plot.
+6. **Legalistischer Rassismus:** Den völkischen Rassismus hält er nicht mehr für die größte Gefahr der kommenden Jahrzehnte. Zunehmen werde einer, der nach dem Pass sortiert, der Eingebürgerte anerkennt und mit allen anderen *„auch ganz anders“* verfährt. *(Beleg: [▶ 33:30](https://www.youtube.com/watch?v=f2_ojie69yk&t=2010) in [[Zeitgeist/Die Neuen Zwanziger — Was haelt hundert Jahre#Der Bäcker, der nicht mehr da ist|Was hält hundert Jahre?]])*
+7. **Die rühmliche Ausnahme:** Ein Unternehmen, das kaum Gewinn will und einer Stiftung gehört, zeige schon, wie Wirtschaften nach Bedürfnissen aussähe; im Kapitalismus müsse es aber eine Ausnahme bleiben. *(Beleg: [▶ 103:23](https://www.youtube.com/watch?v=f2_ojie69yk&t=6203), [▶ 106:25](https://www.youtube.com/watch?v=f2_ojie69yk&t=6385) in [[Zeitgeist/Die Neuen Zwanziger — Was haelt hundert Jahre#Ein Laden, der niemandem gehören soll|Was hält hundert Jahre?]])*
 
 ---
 
@@ -100,6 +103,7 @@ Stilistisch wird er als „Marxismus im Maßanzug" beschrieben — rhetorisch ve
 
 ## Gedankenwelten-Notes
 
+- [[Zeitgeist/Die Neuen Zwanziger — Was haelt hundert Jahre|Die Neuen Zwanziger — Was hält hundert Jahre?]] — live mit Stefan Schulz in Essen, 04.11.2026
 - [[Roger de Weck — Was ist konservativ|Roger de Weck — Was ist konservativ, was reaktionär?]] — als Gastgeber des Konservatismus-Abends, Leuphana 2026; drängt bei Merkel und fragt: Warum nicht Rot-Rot-Grün?
 - [[Dietmar Dath und Wolfgang M. Schmitt — Verschwendung als Moeglichkeit|Dietmar Dath und Wolfgang M. Schmitt — Verschwendung als Möglichkeit?]] — als Gesprächspartner Daths, Leuphana 2026; verteidigt das emanzipatorische Potenzial der KI als Produktivkraft
 - [[Sigl-Gloeckner und Kaczmarczyk — Geld ist genug da]]

@@ -6,6 +6,29 @@ tags:
   - links
 ---
 
+## Sheila Dow — Was Adam Smith im Studium lernte (INET, 2018)
+
+| | |
+|---|---|
+| **Video** | [Teaching Economics the Adam Smith Way](https://www.youtube.com/watch?v=t0G_fNyCd5Y) (Institute for New Economic Thinking, 06.06.2018, 10 Min., Englisch) |
+| **Volltexte** | [*Wealth of Nations*](https://www.gutenberg.org/ebooks/3300) · [*Theory of Moral Sentiments*](https://www.gutenberg.org/ebooks/67363) · [Rae, *Life of Adam Smith*](https://www.gutenberg.org/ebooks/17196) |
+| **Forschung und Berichte** | [Girardi u. a. 2023](https://doi.org/10.1002/soej.12672) · [Montes 2003](https://doi.org/10.1080/1042771032000058325) · [Rethinking Economics 2024](https://www.rethinkeconomics.org/wp-content/uploads/2024/11/Rethink-online.pdf) |
+| **Notiz** | [[Geistesblitz/Sheila Dow — Was Adam Smith im Studium lernte]] · [[DenkerVita/Sheila Dow]] |
+| **Transkript** | `Gedankenwelten/Transkripte/INET_Dow_AdamSmith_Whisper.vtt` (Wortlaut; die YouTube-Untertitel sind eine Rückübersetzung) |
+
+---
+
+## Die Neuen Zwanziger — Was hält hundert Jahre? (Live aus 2120)
+
+| | |
+|---|---|
+| **Live-Podcast** | [Die Neuen Zwanziger – Live aus 2120](https://www.youtube.com/watch?v=f2_ojie69yk) (Literaturdistrikt, PACT Zollverein Essen, 04.11.2026, 1:56 Std.) |
+| **Dazu** | [OMR Podcast 954 mit Götz Rehn](https://plus.rtl.de/omr-podcast-p_17265/audio/mit-bio-zum-milliardenumsatz-alnatura-grunder-gotz-rehn-954-c_2191397) · [OLG Frankfurt, 12 U 13/17](https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/olg-frankfurt-am-main-kooperationsvertrag-zwischen-dm-und-alnatura-wirksam-beendet-2019-02-13) · [Kollapscamp](https://kollapscamp.de/) · [CIRCLE, Jugendwahl 2026](https://circle.tufts.edu/2026-election) |
+| **Notiz** | [[Zeitgeist/Die Neuen Zwanziger — Was haelt hundert Jahre]] |
+| **Transkript** | `Gedankenwelten/Transkripte/NeueZwanziger_Literaturdistrikt_Transkript.txt`, `…_Whisper.vtt`, `…_Sprecher.txt` |
+
+---
+
 ## Stephan Noller und Benedikt Köhler — OpenClaw, Anatomie der kommenden Welle (re:publica 26)
 
 | | |

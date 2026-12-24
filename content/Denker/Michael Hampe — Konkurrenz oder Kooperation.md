@@ -498,6 +498,10 @@ Hampes Frontier, der Raum ohne Staat auf Kosten der Indigenen, hat bei dem Polit
 
 Walther Ziegler erzählt denselben Spinoza vom anderen Ende her. Bei Hampe bilden die biblischen Geschichten das Herz, bei Ziegler steht der Gott im Mittelpunkt, zu dem man nicht beten kann, weil er selbst das Erdbeben ist. Dass Spinoza auch einen Weg für die vielen vorsah, die seinen Beweisen nicht folgen, hört man nur bei Hampe.
 
+### → [[Zeitgeist/Die Neuen Zwanziger — Was haelt hundert Jahre#Google, sagt niemand mehr|Die Neuen Zwanziger — Was hält hundert Jahre?]]
+
+Wolfgang M. Schmitt spielt auf einer Bühne in Essen Hampes Satz vom „technischen Aberglauben“ ein. Stefan Schulz macht daraus eine Sorge: dass politische, wirtschaftliche und religiöse Macht in denselben Händen landen.
+
 ---
 
 ## Weiterdenken

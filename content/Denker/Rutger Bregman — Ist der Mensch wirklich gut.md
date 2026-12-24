@@ -377,6 +377,10 @@ Van Reybrouck erzählt, wie geloste Bürger in Straßburg Europaabgeordnete besc
 
 Der Politikwissenschaftler James C. Scott liefert, so unsere Verbindung, einen Grund für Bregmans Vertrauen in die Selbstorganisation: Arbeit gelinge nur, weil Menschen sich außerhalb der Regeln verständigen. Abschaffen wollte auch er den Staat nicht, nur zähmen.
 
+### → [[Zeitgeist/Die Neuen Zwanziger — Was haelt hundert Jahre#Was tun Menschen, wenn es wirklich zusammenbricht?|Die Neuen Zwanziger — Was hält hundert Jahre?]]
+
+Die Nachbesprechung dort führt den Mythos vom Plündern weiter: Menschen helfen einander nach Katastrophen meist, aber die Hilfsgruppen halten selten lange.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*452 Notes — automatisch generiert · nach Thema sortiert*
+*453 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -109,6 +109,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Die Neuen Zwanziger — Salon Lektueren Dezember 2025|Die Neuen Zwanziger — Salon Lektüren Dezember 2025]] — Die Leistungsgesellschaft hält alle gefangen, auch ihre Gewinner, die bis zur Erschöpfung arbeiten. Wolfgang M. Schmitt und Stefan Schulz lesen Daniel Markovits' „The Meritocracy Trap“, und Wolfgang fragt, warum das Buch den Kapitalismus nicht beim Namen nennt.
 - [[Zeitgeist/Die Neuen Zwanziger — Salon Lektueren Februar 2026|Die Neuen Zwanziger — Salon Lektüren Februar 2026]] — Einst forderte Ulrike Herrmann das Schrumpfen, nun vergleicht sie Bruttoinlandsprodukte. Der Salon verreißt „Geld als Waffe“ als eines der schlechtesten Bücher, die er je besprochen hat.
 - [[Zeitgeist/Die Neuen Zwanziger — Salon Lektueren Maerz 2026|Die Neuen Zwanziger — Salon Lektüren März 2026]] — Für Peter Sloterdijk sind Trump, Putin und Modi Erben der Fürsten, hervorgebracht von der Demokratie selbst. Das stärkere Buch findet der Salon bei Adrian Daub, der ins Silicon Valley hinabsteigt.
+- [[Zeitgeist/Die Neuen Zwanziger — Was haelt hundert Jahre|Die Neuen Zwanziger — Was hält hundert Jahre?]] — Zwei Podcaster sollen über das Jahr 2120 reden und landen beim Rewe: Was lässt sich auf Dauer stellen, eine Demokratie, ein Konzern, ein Bioladen, eine Freundschaft?
 - [[Zeitgeist/Nachtsitzung — Die rechte Internationale: CPAC und sein Netzwerk bis nach Deutschland|Die rechte Internationale: CPAC und sein Netzwerk bis nach Deutschland]] — Eine Konferenz als Heiratsmarkt der Rechten: Biersky folgt dem CPAC-Netz von Washington über Budapest bis Berlin und schöpft daraus Hoffnung. Was davon hielt, steht hier mit.
 - [[Zeitgeist/Dietmar Dath und Wolfgang M. Schmitt — Verschwendung als Moeglichkeit|Dietmar Dath und Wolfgang M. Schmitt — Verschwendung als Möglichkeit?]] — Was sich nicht rechnet, wird gestrichen: der lange Artikel, der ungeprüfte Beweis, die Gabe ohne Gegengabe. Dietmar Dath verteidigt die Verschwendung und fragt, welche Ordnung Großzügigkeit wirklich macht.
 - [[Zeitgeist/Dobusch und Zaboura — Ganz normale Medien und Faschismus|Dobusch und Zaboura — Ganz normale Medien und ihr Beitrag zum Comeback des Faschismus]] — Wie Brownings „ganz normale Männer“ wirken ganz normale Medien mit: Leonhard Dobusch und Nadia Zaboura zeigen an Qualitätsblättern, wie „umstritten“ und falsche Balance der extremen Rechten helfen.

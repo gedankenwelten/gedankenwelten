@@ -318,6 +318,10 @@ Die Frage aus dem Abschnitt über Sanktionsfrei und den Freiheitsfonds, wann pra
 
 Die Frage, wann praktische Solidarität das Problem stabilisiert, stellt dort die Gründerin der ersten deutschen Tafel selbst: „Nehmen wir den Staat nicht mit dem, was wir tun, aus der Pflicht?“ Die Doku zeigt in drei Ländern, wie aus einer Nothilfe eine Institution wurde, mit der der Staat rechnet.
 
+### → [[Zeitgeist/Die Neuen Zwanziger — Was haelt hundert Jahre#Das Ferienlager und der Rewe|Die Neuen Zwanziger — Was hält hundert Jahre?]]
+
+Wolfgang M. Schmitt ist skeptisch gegen den Begriff Zivilgesellschaft in Semsrotts Buch, Stefan Schulz greift das auf und fragt, wie man so etwas *„auf Dauer“* stellt. Seine Pointe: Ein Camp ist ein Ferienlager, auf Dauer gestellt ist der Rewe.
+
 ---
 
 ## Weiterdenken

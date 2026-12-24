@@ -635,6 +635,10 @@ Pickerts Beobachtung, dass gute Daten bei den Leuten nicht ankommen, lässt sich
 
 Sieben Wochen später zieht Pickert im Jahresrückblick das Fazit für den Westen insgesamt: Man habe die Demokratie erhalten wollen, wie sie ist, und das sei zu wenig.
 
+### → [[Zeitgeist/Die Neuen Zwanziger — Was haelt hundert Jahre#Ein großer Tag für die Demokratie|Die Neuen Zwanziger — Was hält hundert Jahre?]]
+
+Am selben 4. November sitzen zwei Podcaster in Essen auf der Bühne und feiern, was die taz-Runde nüchtern nimmt. Wolfgang M. Schmitt genügt es, dass jemand abgewählt werden kann; ob die Demokraten geliebt werden, ist für ihn nicht die Frage.
+
 ---
 
 ## Weiterdenken
