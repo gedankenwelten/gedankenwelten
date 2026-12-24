@@ -199,6 +199,10 @@ Die zweite skeptische Forschungsstimme der Reihe. Was Hautli-Janisz auf Moltbook
 
 Dass ein Wechsel gelingt und trotzdem nichts heißt, zeigt sich auch beim Tier: Ein Zebrafink ruft einer Maschine zurück, die vom Sinn seiner Rufe nichts weiß.
 
+### → [[Geistesblitz/Stephan Noller und Benedikt Koehler — OpenClaw, Anatomie der kommenden Welle|Stephan Noller und Benedikt Köhler — OpenClaw, Anatomie der kommenden Welle]]
+
+Der Bauplan zur Messung. Köhler führt vor, dass ein Agent aus einer Schleife und ein paar Textdateien besteht, die ihn wecken und lenken. Was Hautli-Janisz im Großen zählt, erzählt der Vortrag im Kleinen: Seinen Zeitplan, sein Gedächtnis und seinen Ton kann man in Klartext lesen und ändern.
+
 ---
 
 ## Weiterdenken

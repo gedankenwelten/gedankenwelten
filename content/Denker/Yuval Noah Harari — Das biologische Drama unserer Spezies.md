@@ -275,6 +275,10 @@ Stellt Goodalls Revolution vor eine neue Frage: Sudan hatte einen Namen, und sei
 
 Harari nennt den Fluss in Neuseeland im Vorbeigehen als Beispiel für eine juristische Fiktion. Das Panorama bleibt bei ihm stehen: Was hat er davon?
 
+### → [[Geistesblitz/Stephan Noller und Benedikt Koehler — OpenClaw, Anatomie der kommenden Welle#Der Rasenmäher und der Kollege|Stephan Noller und Benedikt Köhler — OpenClaw, Anatomie der kommenden Welle]]
+
+Für Harari ist die KI ein Messer, das selbst entscheidet. Noller fragt, warum wir sie nicht wie einen Rasenmäher behandeln, dem auch niemand guten Morgen sagt, und hält das für eine Entscheidung, die noch offen ist.
+
 ---
 
 ## Weiterdenken

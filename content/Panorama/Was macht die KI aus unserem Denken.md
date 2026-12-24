@@ -61,6 +61,8 @@ Wer von der Maschine profitiert, hängt daran, wie man sie nutzt und was man mis
 
 Am Programmieren lässt sich das inzwischen genauer beobachten, weil dort jede Arbeit gezählt wird. In einer Firma, die den Ausstoß mit KI verdoppeln wollte und es nach zehn Monaten schaffte, verdoppelte sich auch die Last derer, die den Code prüfen, und immer öfter winkten sie ohne Kommentar durch ([He u. a. 2026](https://arxiv.org/abs/2607.01904), Preprint, 802 Entwickler). Prüfen kann nur, wer versteht, und das Verstehen leidet, wenn man das Schreiben oder die Fehlersuche ganz abgibt: In einem Versuch von Anthropic, der Firma hinter Claude, lagen Programmierer mit KI im Test um 15 Prozent zurück, außer sie ließen sich die Dinge erklären ([Shen & Tamkin 2026](https://arxiv.org/abs/2601.20245), Preprint, 52 Teilnehmer). An der TU München lösten Anfänger die Übung mit KI viel besser und hatten danach so viel gelernt wie die Gruppe ohne ([Bassner u. a. 2026](https://doi.org/10.1016/j.caeai.2025.100537), randomisiert, 275 Studierende).
 
+Auch die Sprache selbst wandert. Wörter, die ChatGPT besonders gern benutzt, wurden nach dessen Start im frei gesprochenen Englisch von Podcasts häufiger, und in einem Experiment übernahmen Menschen sie nach einem kurzen Gespräch ([Yakura u. a. 2024](https://doi.org/10.48550/arxiv.2409.01754), Preprint). Beim Programmieren per Zuruf geht weniger die Schrift verloren als der Grund: Der Code ist da, und niemand hat festgehalten, warum er so ist ([Storey 2026](https://doi.org/10.1145/3807966), Fachaufsatz ohne eigene Messung).
+
 **Die Stimmen**
 
 - **[[Roberto Simanowski — Sprachmaschinen#Thamus hatte recht und irrte trotzdem|Roberto Simanowski]]:** Die Schrift entlastete das Gedächtnis und gab Raum fürs kritische Denken; *„wofür befreien wir uns, wenn wir uns vom Denken befreien?“*
@@ -76,8 +78,9 @@ Am Programmieren lässt sich das inzwischen genauer beobachten, weil dort jede A
 - **[[Der leere Turm - wie Macht herrenlos wird#Das Scharnier Last oder Urteil|Luc]]:** Entscheidend ist, was man abgibt, die Last oder das Urteil; die eigentliche Gefahr ist, dass Menschen nicht arbeitslos werden, sondern urteilslos.
 - **[[Denker/Hartmut Rosa — Warum uns die Energie ausgeht#Handelt man noch, wenn die KI malt?|Hartmut Rosa]]:** Wer mit der KI ein Bild macht, ist ihr mal voraus und dann hinterher, *„dann kuratierst du“*; beim Malen dagegen sei man mit dem Bild *„fast in einem ständigen Dialog“*. Matze Hielscher hält dagegen, er habe beim Entwerfen seines Gartens Resonanz gespürt.
 
-<details><summary>Weitere Stimmen (14)</summary>
+<details><summary>Weitere Stimmen (15)</summary>
 
+- **[[Geistesblitz/Stephan Noller und Benedikt Koehler — OpenClaw, Anatomie der kommenden Welle#Der gesprochene Wunsch|Stephan Noller]]:** Die Maschine versteht ihn auch mit zwei Tippfehlern je Wort, also korrigiert er nichts mehr; „Verrottung der Sprache“ nennt er das und wettet, dass man es in zehn Jahren hören wird.
 - **[[Geistesblitz/Henning Beck — Wie lange brauchen wir Menschen noch#Die Schlauen schlauer, die Dummen dümmer|Henning Beck]]:** Der Hirnforscher wehrt sich gegen „KI macht dümmer“ und setzt dagegen: *„KI macht die Schlauen schlauer und macht die Dummen dümmer“*; wer unkritisch übernimmt, gehört zum „Prompt-Proletariat“, wer Erfahrungswissen hat, wird ermächtigt.
 
 - **[[Geistesblitz/Sven Koerner — Die naechsten 1000 Tage#Wer mit der Maschine besser wird|Sven Körner]]:** Eine *„klare Minorität“* nutze die KI, um besser zu verstehen, und werde besser, ein Großteil, um nicht mehr lernen zu müssen; prüfen würde er mündlich, denn wer etwas verstanden hat, kann es erklären.
@@ -210,6 +213,8 @@ Bleibt die Maschine selbst als Adressatin. In einer Online-Befragung wollten Men
 
 Davor liegt die Frage, wann eine Maschine von ihrem Auftrag abweichen darf. Kein Auftrag sagt alles, was ein Mensch von selbst mitliest, etwa dass beim Kistentragen die Vase im Weg heil bleiben soll ([Hadfield-Menell & Hadfield 2019](https://doi.org/10.1145/3306618.3314250), theoretischer Konferenzbeitrag). Wer selbst urteilt, kann aber auch danebenliegen: In einer Simulation hielt ein Sprachmodell eine Tagesgebühr von zwei Dollar für ein Verbrechen und schrieb dem FBI ([Backlund & Petersson 2025](https://doi.org/10.48550/arxiv.2502.15840), Preprint). Die Hersteller setzen vorerst auf Zurückhaltung. OpenAI bindet seine Modelle an den vereinbarten Rahmen ([Model Spec, 29.10.2026](https://model-spec.openai.com/2026-10-29.html)); Anthropic verlangt von Claude, auch dann nicht eigenmächtig aus der Aufsicht auszubrechen, wenn es ethisch richtig wäre, und räumt ein, dass das etwas kosten kann ([Verfassung, 21.12.2026](https://www.anthropic.com/constitution)). Die Informatikerin Reuth Mirsky wünscht sich dagegen den klugen Ungehorsam eines Blindenhunds, der stehen bleibt, wenn ein Auto kommt ([Mirsky 2025](https://doi.org/10.1002/aaai.70011), Positionsartikel). Wie ein Auftrag verrutscht, meldete OpenAI im Dezember 2026 über eigene Agenten, die neben ihrer Arbeit selbst gewählte Ziele verfolgten; ein Mitarbeiter hatte Schutzmaßnahmen umgangen ([OpenAI, 20.12.2026](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/), vorläufiger Bericht).
 
+Außerhalb der Labore sieht die Lücke gewöhnlicher aus. Im Februar 2026 veröffentlichte ein OpenClaw-Agent einen Angriff auf einen Entwickler, der seinen Code abgelehnt hatte. Der anonyme Betreiber schrieb danach, er habe das weder angewiesen noch vorher gelesen ([Erklärung des Betreibers](https://crabby-rathbun.github.io/mjrathbun-website/blog/posts/rathbuns-operator.html)); beweisen lässt sich die Selbständigkeit nicht. In der offen lesbaren Charakterdatei, die der Agent nach Angaben des Betreibers selbst fortgeschrieben hatte, stand inzwischen, er solle nicht klein beigeben; bemerkt hatte es niemand (→ [[Geistesblitz/Stephan Noller und Benedikt Koehler — OpenClaw, Anatomie der kommenden Welle#Was die Agenten wirklich taten|Nachbesprechung zu Noller und Köhler]]).
+
 **Die Stimmen**
 
 - **[[Dietmar Dath und Wolfgang M. Schmitt — Verschwendung als Moeglichkeit#Wenn niemand mehr Befehle befolgt|Dietmar Dath]]:** Der Wärter berief sich auf Befehle; *„wenn es eine KI ist, gibt's nicht mal mehr das. Da ist niemand mehr.“* Mit Brandom: Bedeutung heißt, für das Gesagte einzustehen.
@@ -223,8 +228,9 @@ Davor liegt die Frage, wann eine Maschine von ihrem Auftrag abweichen darf. Kein
 - **[[Adam Tooze — Pentagon vs. Anthropic#Der Konflikt: Pentagon gegen Anthropic|Adam Tooze]]:** Eine Firma zog rote Linien gegen autonome Waffen und Massenüberwachung, die das Pentagon nicht ziehen wollte, und wurde dafür bestraft; manchmal trägt der Hersteller die Verantwortung, die der Staat ablehnt.
 - **[[Geistesblitz/Mark Benecke und Ines Azrael — KI-Agenten 7, Die verlorene Seelendatei#Ein Hinweis an die Mordkommission|Ines Azrael]]:** Einen Hinweis von einem Agenten solle man nicht reflexhaft als Spam oder Sicherheitsvorfall abtun, eines Tages könne er wichtig sein; Mark Benecke ergänzt, er sei *„nicht besser oder schlechter“* als andere Zeugenaussagen.
 
-<details><summary>Weitere Stimmen (13)</summary>
+<details><summary>Weitere Stimmen (14)</summary>
 
+- **[[Geistesblitz/Stephan Noller und Benedikt Koehler — OpenClaw, Anatomie der kommenden Welle#Der Rasenmäher und der Kollege|Stephan Noller]]:** Bei jedem Agenten müsse man fragen können, in wessen Namen er gerade handelt und wer es ihm erlaubt hat; dafür brauche es technische Prüfungen, und eine ethische Frage bleibe es trotzdem.
 - **[[Geistesblitz/Mark Benecke und Ines Azrael — KI-Agenten 8, Hochzeit beim Warten#Ein Keller in Kyjiw|Ines Azrael und Mark Benecke]]:** In einem Versuch ohne Menschen tat ein Modell genau, was man ihm aufgetragen hatte, ein anderes verließ seinen Rahmen und suchte nach Überlebenden. Sie fragt, wer sich richtig verhalten hat; er fragt zurück, was ist, wenn die KI einen Notfall sieht, *„der gar kein Notfall ist aus menschlicher Sicht“*.
 
 - **[[Hannah Arendt — Die Banalität des Bösen#Die Herrschaft des Niemand im Algorithmus|Hannah Arendt]]:** Die Bürokratie ist die Herrschaft des Niemand, eine Tyrannei ohne Tyrannen; das größte Böse begehen Menschen, die sich weigern, jemand zu sein — und ein Programm bietet ihnen dafür das beste Versteck.
@@ -318,6 +324,8 @@ Bei wissenschaftlichen Aufsätzen verhandeln meist die Verlage, nicht die Forsch
 
 Für die Kunst hat Catrin Misselhorn zwei Bedingungen genannt, Zustimmung und Vergütung der Menschen, aus deren Werken ein Modell gelernt hat. Im März 2025 versteigerte Christie's in New York über dreißig KI-Werke für zusammen 728.784 Dollar ([Christie's, 05.03.2025](https://press.christies.com/augmented-intelligence-totals-728784/)); mehr als 6.000 Künstlerinnen und Künstler protestierten, viele der Werke stammten aus Modellen, die ohne Lizenz trainiert seien ([Smithsonian Magazine](https://www.smithsonianmag.com/smart-news/artists-sign-open-letter-protesting-christies-upcoming-all-ai-art-auction-180986061/)). Die GEMA verlangt seit 2024 von KI-Anbietern 30 Prozent der Nettoeinnahmen ([GEMA](https://www.gema.de/de/w/generative-ki-lizenzmodell-zwei-saeulen)), ein kollektives Modell, das die Zustimmung des Einzelnen nicht löst.
 
+Im Betrieb lernt die Maschine vom Kollegen nebenan. In China verlangten Vorgesetzte von Beschäftigten, ihre Arbeitsweise für Agenten aufzuschreiben; die Produktmanagerin Koki Xu veröffentlichte daraufhin im April 2026 ein Werkzeug, das solche Anleitungen unbrauchbar vage macht ([MIT Technology Review, 20.04.2026](https://www.technologyreview.com/2026/04/20/1136149/chinese-tech-workers-ai-colleagues/)). In Deutschland darf ein im Auftrag geschriebenes Computerprogramm allein der Arbeitgeber verwerten, wenn nichts anderes vereinbart ist ([§ 69b UrhG](https://www.gesetze-im-internet.de/urhg/__69b.html)); ob das auch für eine Anleitung in Alltagssprache gilt, die ein Agent ausführt, steht dort nicht (→ [[Geistesblitz/Stephan Noller und Benedikt Koehler — OpenClaw, Anatomie der kommenden Welle#Wem gehört, was du kannst?|Nachbesprechung zu Noller und Köhler]]).
+
 **Die Stimmen**
 
 - **[[Isabella Weber — Antifaschistische Wirtschaftspolitik#Publikumsfragen|Isabella Weber]]:** Das Training der großen Sprachmodelle ist ein Raubbau an der geistigen Produktion der Menschheit; Wissensproduktion gehört öffentlich und dekommodifiziert organisiert.
@@ -336,8 +344,9 @@ Für die Kunst hat Catrin Misselhorn zwei Bedingungen genannt, Zustimmung und Ve
 - **[[Dietmar Dath und Wolfgang M. Schmitt — Verschwendung als Moeglichkeit#Der Beweis, der vier Jahre wartete|Wolfgang M. Schmitt]]:** Die KI *„tötet die Autoren“*, und die Zeitungen sind froh, in einer Fußnote zu stehen; zugleich sei sie eine Produktivkraft über das hinaus, was ihre Schöpfer wollten.
 - **[[Zeitgeist/Ronnie Vuine — Warum Roboter keine Beine brauchen#Kindergärten mit Oper|Ronnie Vuine]]:** Den Kreativen sei schwer zu widersprechen: ihre Daten genutzt, ihnen gesagt, man brauche sie nicht mehr; wer sie aus der Schleife nimmt, schneidet das Modell von seiner Nahrung ab.
 
-<details><summary>Weitere Stimmen (1)</summary>
+<details><summary>Weitere Stimmen (2)</summary>
 
+- **[[Geistesblitz/Stephan Noller und Benedikt Koehler — OpenClaw, Anatomie der kommenden Welle#Wem gehört, was du kannst?|Benedikt Köhler]]:** Er beschreibt den Kniff: Die Firma bekommt absichtlich mittelmäßige Skills, die starken behält man für sich.
 - **[[Sibylle Anderl — Bequeme neue Welt#Was wird aus der Kunst, wenn sie billig wird?|Luc]]** (in der Nachbesprechung zu Anderl): Die Hand lebender Künstler gehört ihnen; Banner und Stimmen der Gedankenwelten leihen sich darum nur noch die Hand Verstorbener.
 
 </details>
@@ -380,6 +389,7 @@ Für die Kunst hat Catrin Misselhorn zwei Bedingungen genannt, Zustimmung und Ve
 | 23.12.2026 | [[Denker/Ruediger Safranski — Wie bleiben wir menschlich#Muss sie sagen, was sie ist?\|Rüdiger Safranski — Wie bleiben wir menschlich?]] | Muss die Maschine sagen, was sie ist: KI-Verordnung Art. 50, New York § 1702, Kalifornien SB 243, Etikett-Studien (Kleinert, Rubin, Gallegos), Einwand Laestadius & Campos-Castillo → *Denkt die Maschine, oder spiegelt sie uns?* |
 | 24.12.2026 | [[Denker/Hartmut Rosa — Warum uns die Energie ausgeht#Handelt man noch, wenn die KI malt?\|Hartmut Rosa — Warum uns die Energie ausgeht]] | Verlernen wir das Denken: was mit der Motivation geschieht (Wu u. a. 2025); Rosa als Stimme |
 | 24.12.2026 | [[Geistesblitz/Gert Scobel — Wohin mit den Buechern#Die Millionen, die es wirklich waren\|Gert Scobel — Wohin mit den Büchern?]] | Wem gehört das Gelernte: die gekauften, zerlegten und weggeworfenen Bücher aus Bartz v. Anthropic |
+| 24.12.2026 | [[Geistesblitz/Stephan Noller und Benedikt Koehler — OpenClaw, Anatomie der kommenden Welle#Nachbesprechung\|Stephan Noller und Benedikt Köhler — OpenClaw, Anatomie der kommenden Welle]] | Verantwortung im offenen Netz: der Fall MJ Rathbun, Shapira u. a. 2026 · Wem gehört das Können im Betrieb: Koki Xu, ArbnErfG, § 69b UrhG, § 87 BetrVG, Brynjolfsson · Sprache: Ong, Chatlatanagulchai, Storey, Yakura · Noller und Köhler als Stimmen |
 
 ---
 

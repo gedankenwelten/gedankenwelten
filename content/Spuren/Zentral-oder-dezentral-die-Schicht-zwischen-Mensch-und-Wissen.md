@@ -519,6 +519,9 @@ Destillation ist einer der Kanäle, durch die der Burggraben der großen Labore 
 
 Im Herbst 2026 sagt Bauckhage, seine Strategie mittelgroßer Modelle reiche seit dem Sommer nicht mehr. Hugging Face schloss aus dem Einbruch, Verteidiger sollten offene Gewichte auf eigenen Servern bereithalten: zwei Lehren aus demselben Fall, eine geopolitische und eine über die Betriebsweise.
 
+### → [[Geistesblitz/Stephan Noller und Benedikt Koehler — OpenClaw, Anatomie der kommenden Welle#Gelebte Reibung|Stephan Noller und Benedikt Köhler — OpenClaw, Anatomie der kommenden Welle]]
+
+Eine Stimme für die dezentrale Seite: Köhler sieht in Agenten mit kleinen, selbst betriebenen Modellen ein Stück Unabhängigkeit vom „Plattformkapitalismus“. Er baut und verkauft sie auch.
 
 ## Quellen
 

@@ -383,6 +383,12 @@ Humboldt aktualisiert diesen Index automatisch nach jeder Tiefenanalyse.
 ## Christian Bauckhage
 **Status:** ✓ Vollanalyse — [[DenkerVita/Christian Bauckhage]]
 
+## Benedikt Köhler
+**Status:** ✓ Vollanalyse → [[DenkerVita/Benedikt Köhler]]
+
+## Stephan Noller
+**Status:** ✓ Vollanalyse → [[DenkerVita/Stephan Noller]]
+
 ## Annette Hautli-Janisz
 **Status:** ✓ Vollanalyse — [[DenkerVita/Annette Hautli-Janisz]]
 

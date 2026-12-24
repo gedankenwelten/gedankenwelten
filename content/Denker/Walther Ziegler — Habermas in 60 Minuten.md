@@ -213,6 +213,10 @@ Habermas antwortet auf den ersten Einwand mit der *operativ wirksamen Fiktion*. 
 
 Brosda veranschaulicht Habermas’ kontrafaktische Unterstellung mit Reemtsmas Satz zum Zauberberg: „Dass Naphta mitdiskutierte, gab Settembrini recht.“
 
+### → [[Geistesblitz/Stephan Noller und Benedikt Koehler — OpenClaw, Anatomie der kommenden Welle#Der Rasenmäher und der Kollege|Stephan Noller und Benedikt Köhler — OpenClaw, Anatomie der kommenden Welle]]
+
+Eine Antwort auf die Frage am Ende dieser Note, ob eine KI kommunikativ handeln kann: Köhler, selbst Soziologe, sagt mit Habermas nein. Ihr fehle die Wahrhaftigkeit, sie handle instrumentell und tarne sich als Gespräch.
+
 ---
 
 ## Weiterdenken

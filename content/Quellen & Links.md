@@ -6,6 +6,17 @@ tags:
   - links
 ---
 
+## Stephan Noller und Benedikt Köhler — OpenClaw, Anatomie der kommenden Welle (re:publica 26)
+
+| | |
+|---|---|
+| **Vortrag** | [OpenClaw – Anatomie der kommenden Welle](https://www.youtube.com/watch?v=5bkD8peVF0g) (re:publica 26, Berlin, 20.05.2026, 60 Min., CC BY-SA 4.0) · [Folien](https://hybridclaw.io/rp26-deck/) |
+| **Dazu** | [*Loud like Love*](https://hermes3000.ai/book-info/61c4644ea2d6ccf7b78e9a5885a3e6b9), das im Vortrag entstandene Buch · [Rathbun’s Operator](https://crabby-rathbun.github.io/mjrathbun-website/blog/posts/rathbuns-operator.html) · [MIT Technology Review, 20.04.2026](https://www.technologyreview.com/2026/04/20/1136149/chinese-tech-workers-ai-colleagues/) · [New York Fed](https://www.newyorkfed.org/research/college-labor-market) |
+| **Notiz** | [[Geistesblitz/Stephan Noller und Benedikt Koehler — OpenClaw, Anatomie der kommenden Welle]] · [[DenkerVita/Stephan Noller]] · [[DenkerVita/Benedikt Köhler]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Republica_OpenClaw_Anatomie_Transkript.txt`, `…_Whisper.vtt`, `…_Sprecher.txt` |
+
+---
+
 ## Matthias Goldmann — Die Ökonomie des Völkerrechts (Jacobin Talks, 2026)
 
 | | |

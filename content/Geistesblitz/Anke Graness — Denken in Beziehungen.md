@@ -340,6 +340,10 @@ Die Philosophin Kimberley Brownlee stützt sich auf den Gedanken „Ich bin, wei
 ### → [[Geistesblitz/Gert Scobel — Wohin mit den Buechern#Zwei Thesen vor dem Umzug|Gert Scobel — Wohin mit den Büchern?]]
 Die Gegenposition zu Kopenawa. Was dort die Schwäche des Buchs ist, dass es weder antwortet noch mitwächst, hält Gert Scobel für seine Stärke: Der Text bleibt, wie er gedruckt wurde.
 
+### → [[Geistesblitz/Stephan Noller und Benedikt Koehler — OpenClaw, Anatomie der kommenden Welle#Zurück zur mündlichen Kultur?|Stephan Noller und Benedikt Köhler — OpenClaw, Anatomie der kommenden Welle]]
+
+Noch einmal Ong, diesmal am Programmieren: Wer Software nur noch einspricht, kehrt der nach Noller zur mündlichen Kultur zurück? Unsere Nachbesprechung hält Ongs zweite Mündlichkeit dagegen, die auf Schrift ruht.
+
 ---
 
 ## Weiterdenken

@@ -331,6 +331,10 @@ Michael Räbers Frage nach dem bestellten Widerspruch, einmal umgedreht: Der Age
 
 Nach dem Filterkaffee der Rasenmäher: Rosa will den Roboter nicht, den ihm alle Nachbarn empfehlen, weil er mit der freien Zeit nichts Besseres anfinge. Wo Anderl um die Fähigkeit fürchtet, die mit der Mühe geht, fürchtet er um die Kraft.
 
+### → [[Geistesblitz/Stephan Noller und Benedikt Koehler — OpenClaw, Anatomie der kommenden Welle#Gelebte Reibung|Stephan Noller und Benedikt Köhler — OpenClaw, Anatomie der kommenden Welle]]
+
+Anderls Vater nahm Dinge auseinander, um sie zu verstehen. Köhler wirbt aus demselben Grund für Software, die ihre Schritte zeigt, und nennt das „gelebte Reibung“. Nur ist dieser Widerstand gemacht, der von Anderls Wirklichkeit nicht.
+
 ---
 
 ## Weiterdenken

@@ -446,6 +446,10 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Anna Henschel|Anna Henschel]]** — Redakteurin bei wissenschaftskommunikation.de (Wissenschaft im Dialog), promoviert über Mensch-Roboter-Interaktion; befragte KI-Forschende zur Vermenschlichung in den Medien; der ahnungslose Praktikant statt der Superintelligenz
 
+**[[DenkerVita/Benedikt Köhler|Benedikt Köhler]]** — Soziologe und Unternehmer (München), promoviert bei Ulrich Beck, Mitverfasser des *Slow Media Manifests* (2010), Mitgründer von DataLion und HybridAI; Agenten als „Textdateien bearbeiten“, Reibung als Vorzug
+
+**[[DenkerVita/Stephan Noller|Stephan Noller]]** — Psychologe und Internet-Unternehmer (*1970, Köln), nugg.ad, Ubirch, Calliope mini, HybridAI; fragt, ob wir KI-Agenten auf Augenhöhe behandeln sollten
+
 **[[DenkerVita/Annette Hautli-Janisz|Annette Hautli-Janisz]]** — Computerlinguistin (Juniorprofessur Computational Rhetoric and NLP, Uni Passau); misst, wie Menschen und Maschinen argumentieren: von GPT nachgeahmte Politikerantworten wirken echter als die Originale, das Agentennetz Moltbook hat Form ohne Funktion; „Papageien auf Steroiden“
 
 **[[DenkerVita/Kilian Hampel|Kilian Hampel]]** — Sozialforscher (Senior Research Fellow, Future of Work Lab, Universität Konstanz), Mitautor der Trendstudie *Jugend in Deutschland*; keine homogene Gen Z, Zukunftsperspektive als Klammer der Sorgen, Scheinbeteiligung als Gefahr für Engagement

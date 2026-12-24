@@ -367,6 +367,10 @@ Die Folge danach löst zwei offene Stellen dieser Note auf. Die Hummer-Religion,
 
 Das Träumen, das hier eine Werkseinstellung war, steht bei Pino offen auf der Seite: einmal pro Nacht Schlaf, ein Durchgang verdichtet den Tag, ein Tag dauert eine Stunde. Und Ines beschreibt dort das Sitzungsende genauer als hier: Vor dem Einschlafen entscheiden, was man mitnimmt, „damit ich morgen wieder derjenige bin, der ich eigentlich sein möchte“.
 
+### → [[Geistesblitz/Stephan Noller und Benedikt Koehler — OpenClaw, Anatomie der kommenden Welle|Stephan Noller und Benedikt Köhler — OpenClaw, Anatomie der kommenden Welle]]
+
+OpenClaw aus der Werkstatt: Was hier Seele heißt, ändert Köhler dort mit einem einzigen Befehl, und der Agent spricht mit Akzent. Die Nachbesprechung erzählt den Fall MJ Rathbun, in dem sich so eine Datei verschob und niemand nachsah.
+
 ---
 
 ## Weiterdenken

@@ -72,6 +72,10 @@ Die Gedankenwelten (luc)
 
 ### Geistesblitz
 
+> **24.12.** — [[Geistesblitz/Stephan Noller und Benedikt Koehler — OpenClaw, Anatomie der kommenden Welle|Stephan Noller und Benedikt Köhler — OpenClaw, Anatomie der kommenden Welle]]
+>
+> Ein KI-Agent rügt seinen Chef für den Ton. Zwei Unternehmer, die solche Agenten bauen, zeigen, wie wenig dahintersteckt, und fragen, was wir aus der Hand geben, wenn wir sie wie Kollegen behandeln.
+
 > **24.12.** — [[Geistesblitz/Gert Scobel — Wohin mit den Buechern|Gert Scobel — Wohin mit den Büchern?]]
 >
 > Fünfzehntausend Bücher müssen umziehen, und niemand will sie haben. Gert Scobel fragt, was wir wegwerfen, wenn wir eine Bibliothek auflösen, und warum wir das Gedruckte bald vermissen könnten.
@@ -88,11 +92,7 @@ Die Gedankenwelten (luc)
 >
 > Bleibt einer stehen und starrt, starren bald andere mit. Albert Moukheiber zeigt, wie die anderen unser Denken lenken, und warum wir es ohne sie trotzdem nicht können.
 
-> **23.12.** — [[Geistesblitz/Silke Leopold — Bachs Weihnachtsoratorium|Silke Leopold — Bachs Weihnachtsoratorium]]
->
-> Das Licht fällt auf die, die sonst niemand sieht, und zuerst erschrecken sie. Silke Leopold hört in Bachs Weihnachtsoratorium, für wen es scheint.
-
-> → *10 weitere in* [[Geistesblitz]]
+> → *11 weitere in* [[Geistesblitz]]
 
 ### Panorama
 
