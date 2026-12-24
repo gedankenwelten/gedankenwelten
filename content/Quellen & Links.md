@@ -2884,7 +2884,7 @@ tags:
 
 | | |
 |---|---|
-| **Vortrag / Video** | [From the 2008 Crash to the Rise of Populism (Russ Politics)](https://www.youtube.com/watch?v=QEgpcMSf56g) |
+| **Vortrag / Video** | [From the 2008 Crash to the Rise of Populism (The Rest Is Politics: Leading)](https://www.youtube.com/watch?v=QEgpcMSf56g) |
 | **Notiz** | [[Zeitgeist/Varoufakis — 2008 Crash, Populismus und Europa]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Varoufakis_2008Crash_Transkript.txt` |
 

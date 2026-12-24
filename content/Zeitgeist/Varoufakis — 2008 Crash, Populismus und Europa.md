@@ -26,7 +26,7 @@ Quelle: [From the 2008 Crash to the Rise of Populism | Yanis Varoufakis](https:/
 > [!info] Wer spricht?
 > **Yanis Varoufakis** (*1961, Athen*) — griechisch-australischer Ökonom, Politiker und Autor. Von Januar bis Juli 2015 griechischer Finanzminister unter Alexis Tsipras (SYRIZA). Er führte die legendären Verhandlungen gegen die Troika, trat nach dem ignorierten OXI-Referendum zurück. Mitgründer von DiEM25 und Autor von *Technofeudalism* (2023).
 >
-> Das Gespräch führen **Rory Stewart** (ehemaliger konservativer Abgeordneter und Außenminister) und **Alistair Campbell** (ehemaliger Spin Doctor unter Tony Blair) im Podcast „Russ Politics" — ein Format, das bewusst kontroverse Stimmen aus verschiedenen politischen Lagern einlädt.
+> Das Gespräch führen **Rory Stewart** (ehemaliger konservativer Abgeordneter und Außenminister) und **Alistair Campbell** (ehemaliger Spin Doctor unter Tony Blair) im Podcast [„The Rest Is Politics: Leading“](https://www.youtube.com/@LeadingTRIP) — ein Format, das bewusst kontroverse Stimmen aus verschiedenen politischen Lagern einlädt.
 >
 > → [[DenkerVita/Yanis Varoufakis|DenkerVita]]
 
@@ -42,7 +42,7 @@ Varoufakis erzählt seine Familiengeschichte nicht als Anekdote — er erzählt 
 
 Als sein Vater 1945 in Athen Chemie studieren wollte, wurde er — nicht wegen kommunistischer Überzeugungen, sondern wegen seiner Weigerung, den Kommunismus zu verurteilen — von der Geheimpolizei verhaftet und vier Jahre in ein Konzentrationslager gesteckt. Die Logik des Staates: Wer nicht verurteilt, verdächtig ist. Die Antwort des Vaters: ein Satz, der familiäre Legende wurde.
 
-> *„I'm not a communist, but I'm not going to denounce communism. Similarly, I'm not Buddhist — but if you asked me to denounce Buddhism, I wouldn't do it."*
+> *„Sir, I'm not Buddhist. I'm not Muslim, but if you asked me to denounce Islam or Buddhism, I wouldn't do it because it's none of your business. Similarly, I'm not a communist, but I'm not going to denounce communists.“* [▶ 10:00](https://www.youtube.com/watch?v=QEgpcMSf56g&t=600)
 
 Er unterschrieb nie. Und am Ende wurde er tatsächlich Communist — weil die Haft ihn mit echten Kommunisten zusammenbrachte. Ein Lehrstück darüber, wie Repression das erzeugt, was sie unterdrücken will.
 

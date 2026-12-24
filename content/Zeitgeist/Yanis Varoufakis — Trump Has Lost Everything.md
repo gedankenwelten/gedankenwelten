@@ -133,9 +133,9 @@ Zentralbanken, die jetzt Zinsen erhöhen, begehen „gross negligence" — energ
 
 ---
 
-## Deutschlands Einreiseverbot — BMW löst das Problem
+## Deutschlands Einreiseverbot und die Einladung zu BMW
 
-[▶ 57:24](https://www.youtube.com/watch?v=JXeBY86ATJk&t=3444) — Eine Anekdote, die das Machtgefüge offenlegt: Varoufakis wurde die Einreise nach Deutschland verboten. Dann lud ihn der BMW-Vorstand zur Keynote der BMW Foundation Berlin ein. „Don't worry. Doesn't apply to us." Er ging, niemand stoppte ihn. Sein Gerichtsverfahren, in dem er das *Recht auf Begründung* des Verbots einklagt, wird alle zwei Monate vertagt.
+[▶ 57:24](https://www.youtube.com/watch?v=JXeBY86ATJk&t=3444) — Ob das deutsche Einreiseverbot noch gelte, will Dugmore wissen. Varoufakis antwortet mit einer Anekdote: Noch während des Verbots habe ihn der „managing director of BMW“ zu einer Keynote bei der BMW Foundation in Berlin eingeladen. Er habe darauf hingewiesen, dass er nicht einreisen dürfe, und zur Antwort bekommen: „Don't worry about that. Doesn't apply to us.“ Er sei gefahren, und die Behörden hätten ihn nicht angerührt *(das bekannte Verbot galt fünf Tage im April 2024, die Rede hielt er im Oktober → [[#Faktencheck|Faktencheck]])*. Seither klagt er, weil man ihm die Gründe des Verbots nicht nenne. Der Termin werde, sagt er, alle zwei Monate vertagt.
 
 ---
 
@@ -155,6 +155,12 @@ Zentralbanken, die jetzt Zinsen erhöhen, begehen „gross negligence" — energ
 
 > [!success] Bestätigt — Griechisch-israelisches Militärabkommen
 > Griechenland und Israel unterzeichneten 2015 ein erweitertes Verteidigungsabkommen. Die Details zu Luftraumnutzung ohne griechische Regierungszustimmung sind schwer unabhängig zu verifizieren, aber die enge Militärkooperation und gemeinsame Übungen sind gut dokumentiert. Quelle: [Kathimerini — Greece-Israel Defense Cooperation](https://www.ekathimerini.com/)
+
+> [!warning] Zeitlich nicht belegt — Mit BMW durch das Einreiseverbot
+> Das Verbot gab es. Nach dem Mailverkehr seines Anwalts mit der Bundespolizei war es auf den 10. bis 14. April 2024 beschränkt, die Tage des Berliner Palästina-Kongresses ([taz](https://taz.de/Palaestina-Kongress-in-Berlin/!6005394/)). Die Keynote bei der BMW Foundation hielt er am [10. Oktober 2024](https://www.bmw-foundation.org/stories/yanis-varoufakis), ein halbes Jahr später. Schon im Mai schrieb die [Süddeutsche](https://www.sueddeutsche.de/politik/palaestina-einreiseverbot-1.7251504), er dürfe wieder frei reisen und wolle vor dem Verwaltungsgericht Potsdam feststellen lassen, dass das Verbot rechtswidrig war. Ein späteres Verbot haben wir nicht gefunden. Dass BMW ihm eine Ausnahme verschafft hätte, geben diese Quellen nicht her. Wann die Einladung kam und was dabei gesagt wurde, wissen wir nur von ihm.
+
+> [!note] Korrigiert am 24.12.2026
+> Hier stand, BMW habe das Problem des Einreiseverbots gelöst, und die Anekdote lege „das Machtgefüge offen“. Das war unsere Zuspitzung, und die Daten tragen sie nicht.
 
 ---
 
