@@ -5,8 +5,8 @@
  "pfade": [
   {
    "pfad": "/DenkerVita/Hans-Maggi",
-   "leser": 227,
-   "aufrufe": 257
+   "leser": 228,
+   "aufrufe": 258
   },
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
@@ -254,11 +254,6 @@
    "aufrufe": 5
   },
   {
-   "pfad": "/Spuren/Zurueck-in-die-EU-wer-kehrt-zurueck",
-   "leser": 5,
-   "aufrufe": 5
-  },
-  {
    "pfad": "/Zeitgeist/Maja-Goepel-Wieso-nur-die-Reichen-reicher-werden",
    "leser": 5,
    "aufrufe": 5
@@ -302,6 +297,11 @@
    "pfad": "/Denker/Liya-Yu-Neuropolitik-und-die-Grenzen-der-Moral",
    "leser": 4,
    "aufrufe": 4
+  },
+  {
+   "pfad": "/Denker/Silvia-Rivera-Cusicanqui-Dekolonisierung-und-lo-Chixi",
+   "leser": 4,
+   "aufrufe": 4
   }
  ],
  "zeitraeume": {
@@ -310,8 +310,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 137,
-     "aufrufe": 157
+     "leser": 138,
+     "aufrufe": 158
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -354,14 +354,14 @@
      "aufrufe": 13
     },
     {
-     "pfad": "/DenkerVita/Manuel-Koschi-Politik",
-     "leser": 8,
-     "aufrufe": 11
-    },
-    {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
      "leser": 8,
      "aufrufe": 8
+    },
+    {
+     "pfad": "/DenkerVita/Manuel-Koschi-Politik",
+     "leser": 7,
+     "aufrufe": 10
     },
     {
      "pfad": "/Geistesblitz/Judith-Mangelsdorf-Flourishing-und-Mattering",
@@ -484,6 +484,11 @@
      "aufrufe": 2
     },
     {
+     "pfad": "/DenkerVita/Benjamin-Biersky",
+     "leser": 2,
+     "aufrufe": 2
+    },
+    {
      "pfad": "/DenkerVita/Bennet-Brämer",
      "leser": 2,
      "aufrufe": 2
@@ -602,11 +607,6 @@
      "pfad": "/DenkerVita/Blaise-Pascal",
      "leser": 1,
      "aufrufe": 2
-    },
-    {
-     "pfad": "/DenkerVita/Dagmar-Simonsen",
-     "leser": 1,
-     "aufrufe": 2
     }
    ]
   },
@@ -615,8 +615,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 227,
-     "aufrufe": 257
+     "leser": 228,
+     "aufrufe": 258
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -864,11 +864,6 @@
      "aufrufe": 5
     },
     {
-     "pfad": "/Spuren/Zurueck-in-die-EU-wer-kehrt-zurueck",
-     "leser": 5,
-     "aufrufe": 5
-    },
-    {
      "pfad": "/Zeitgeist/Maja-Goepel-Wieso-nur-die-Reichen-reicher-werden",
      "leser": 5,
      "aufrufe": 5
@@ -912,6 +907,11 @@
      "pfad": "/Denker/Liya-Yu-Neuropolitik-und-die-Grenzen-der-Moral",
      "leser": 4,
      "aufrufe": 4
+    },
+    {
+     "pfad": "/Denker/Silvia-Rivera-Cusicanqui-Dekolonisierung-und-lo-Chixi",
+     "leser": 4,
+     "aufrufe": 4
     }
    ]
   },
@@ -925,8 +925,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 342,
-     "aufrufe": 380
+     "leser": 343,
+     "aufrufe": 381
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -994,14 +994,14 @@
      "aufrufe": 57
     },
     {
+     "pfad": "/DenkerVita/Benjamin-Biersky",
+     "leser": 38,
+     "aufrufe": 47
+    },
+    {
      "pfad": "/Denker/Rainer-Mausfeld-Warum-schweigen-die-Lämmer",
      "leser": 38,
      "aufrufe": 45
-    },
-    {
-     "pfad": "/DenkerVita/Benjamin-Biersky",
-     "leser": 37,
-     "aufrufe": 46
     },
     {
      "pfad": "/DenkerVita/Hartmut-Rosa",
@@ -1230,8 +1230,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 342,
-     "aufrufe": 380
+     "leser": 343,
+     "aufrufe": 381
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1299,14 +1299,14 @@
      "aufrufe": 57
     },
     {
+     "pfad": "/DenkerVita/Benjamin-Biersky",
+     "leser": 38,
+     "aufrufe": 47
+    },
+    {
      "pfad": "/Denker/Rainer-Mausfeld-Warum-schweigen-die-Lämmer",
      "leser": 38,
      "aufrufe": 45
-    },
-    {
-     "pfad": "/DenkerVita/Benjamin-Biersky",
-     "leser": 37,
-     "aufrufe": 46
     },
     {
      "pfad": "/DenkerVita/Hartmut-Rosa",
@@ -1530,8 +1530,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 187,
-     "aufrufe": 187
+     "leser": 188,
+     "aufrufe": 188
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -1799,11 +1799,6 @@
      "aufrufe": 3
     },
     {
-     "pfad": "/Spuren/Zurueck-in-die-EU-wer-kehrt-zurueck",
-     "leser": 3,
-     "aufrufe": 3
-    },
-    {
      "pfad": "/Zeitgeist/Wendy-Brown-Wie-Neoliberalismus-die-Demokratie-bedroht",
      "leser": 3,
      "aufrufe": 3
@@ -1825,6 +1820,11 @@
     },
     {
      "pfad": "/Zeitgeist/Martin-Oetting-Happy-Planet-Index-2026",
+     "leser": 3,
+     "aufrufe": 3
+    },
+    {
+     "pfad": "/DenkerVita/Patrick-Legun",
      "leser": 3,
      "aufrufe": 3
     }

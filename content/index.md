@@ -48,6 +48,10 @@ Die Gedankenwelten (luc)
 
 ### Denker
 
+> **24.12.** — [[Denker/Hartmut Rosa — Warum uns die Energie ausgeht|Hartmut Rosa — Warum uns die Energie ausgeht]]
+>
+> Eine Scheibe Wurst mehr, ein zugedrücktes Auge: Hartmut Rosa sucht die verlorene Energie nicht im Wellnessurlaub. Er findet sie dort, wo jemand noch entscheiden darf.
+
 > **24.12.** — [[Denker/Chizuko Ueno — Was Frauen im Weg steht|Chizuko Ueno — Was Frauen im Weg steht]]
 >
 > Feminismus heißt für sie, dass Schwache als Schwache geachtet werden. Die Soziologin Chizuko Ueno fragt, wozu es mehr Frauen an der Spitze braucht und wer dann die Sorge übernimmt.
@@ -64,11 +68,31 @@ Die Gedankenwelten (luc)
 >
 > Wir verlieben uns in ein Phantom und folgen einem Heiler, den es nicht gibt. Erich Fromm 1973 über eine Psychologie, die jeder jeden Tag betreibt, die Frage ist nur, wie gut.
 
-> **23.12.** — [[Denker/Ruediger Safranski — Wie bleiben wir menschlich|Rüdiger Safranski — Wie bleiben wir menschlich?]]
->
-> Rüdiger Safranski trug seine Pfeifen mit Chopins Trauermarsch zu Grabe. Heute fragt er, was aus uns wird, wenn wir dauernd mit etwas reden, das nicht lebt.
+> → *13 weitere in* [[Denker]]
 
-> → *12 weitere in* [[Denker]]
+### Geistesblitz
+
+> **24.12.** — [[Geistesblitz/Gert Scobel — Wohin mit den Buechern|Gert Scobel — Wohin mit den Büchern?]]
+>
+> Fünfzehntausend Bücher müssen umziehen, und niemand will sie haben. Gert Scobel fragt, was wir wegwerfen, wenn wir eine Bibliothek auflösen, und warum wir das Gedruckte bald vermissen könnten.
+
+> **23.12.** — [[Geistesblitz/Albert Moukheiber — Mein Hirn und ich|Albert Moukheiber — Mein Hirn und ich (1/2)]]
+>
+> Ein Baby staunt über keinen Zaubertrick. Staunen kann nur, wer schon etwas erwartet. Albert Moukheiber über ein Gehirn, das ergänzt, vorhersagt und abkürzt.
+
+> **23.12.** — [[Geistesblitz/Judith Mangelsdorf — Flourishing und Mattering|Judith Mangelsdorf — Flourishing und Mattering]]
+>
+> Merkt es jemand, wenn du fehlst? Judith Mangelsdorf über das Gefühl, dass die Welt ohne einen eine andere wäre, und darüber, ob es gerecht verteilt ist.
+
+> **23.12.** — [[Geistesblitz/Albert Moukheiber — Mein Hirn und die anderen|Albert Moukheiber — Mein Hirn und die anderen (2/2)]]
+>
+> Bleibt einer stehen und starrt, starren bald andere mit. Albert Moukheiber zeigt, wie die anderen unser Denken lenken, und warum wir es ohne sie trotzdem nicht können.
+
+> **23.12.** — [[Geistesblitz/Silke Leopold — Bachs Weihnachtsoratorium|Silke Leopold — Bachs Weihnachtsoratorium]]
+>
+> Das Licht fällt auf die, die sonst niemand sieht, und zuerst erschrecken sie. Silke Leopold hört in Bachs Weihnachtsoratorium, für wen es scheint.
+
+> → *10 weitere in* [[Geistesblitz]]
 
 ### Panorama
 
@@ -93,30 +117,6 @@ Die Gedankenwelten (luc)
 > Vom Willen zur Tat: Woran bleibt eine Demokratie hängen, wer berät und wer entscheidet, muss sie langsam sein, was kostet ein gebrochenes Versprechen, wer bewacht die Handelnden, und mit wem fängt sie nach einer Diktatur neu an? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
 
 > → *29 weitere in* [[Panorama]]
-
-### Geistesblitz
-
-> **23.12.** — [[Geistesblitz/Albert Moukheiber — Mein Hirn und ich|Albert Moukheiber — Mein Hirn und ich (1/2)]]
->
-> Ein Baby staunt über keinen Zaubertrick. Staunen kann nur, wer schon etwas erwartet. Albert Moukheiber über ein Gehirn, das ergänzt, vorhersagt und abkürzt.
-
-> **23.12.** — [[Geistesblitz/Judith Mangelsdorf — Flourishing und Mattering|Judith Mangelsdorf — Flourishing und Mattering]]
->
-> Merkt es jemand, wenn du fehlst? Judith Mangelsdorf über das Gefühl, dass die Welt ohne einen eine andere wäre, und darüber, ob es gerecht verteilt ist.
-
-> **23.12.** — [[Geistesblitz/Albert Moukheiber — Mein Hirn und die anderen|Albert Moukheiber — Mein Hirn und die anderen (2/2)]]
->
-> Bleibt einer stehen und starrt, starren bald andere mit. Albert Moukheiber zeigt, wie die anderen unser Denken lenken, und warum wir es ohne sie trotzdem nicht können.
-
-> **23.12.** — [[Geistesblitz/Silke Leopold — Bachs Weihnachtsoratorium|Silke Leopold — Bachs Weihnachtsoratorium]]
->
-> Das Licht fällt auf die, die sonst niemand sieht, und zuerst erschrecken sie. Silke Leopold hört in Bachs Weihnachtsoratorium, für wen es scheint.
-
-> **23.12.** — [[Geistesblitz/Die Neurobiologie der Liebe|Die Neurobiologie der Liebe — Verliebtsein als natürliche Sucht?]]
->
-> Beim Bild des geliebten Menschen antwortet ein System, das auch die Sucht für sich nutzt. Doch die Liebe kann anders ausgehen: Die Besessenheit lässt nach, und die Nähe bleibt.
-
-> → *9 weitere in* [[Geistesblitz]]
 
 ### Kultur
 
