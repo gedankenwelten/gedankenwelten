@@ -28,6 +28,10 @@ Die Gedankenwelten (luc)
 >
 > Vier von fünf Deutschen halten ihr Land für gespalten, in den Meinungen findet die Forschung die zwei Lager kaum. Nils Kumkar sucht die Spaltung dort, wo sie entsteht: im Gespräch.
 
+> **24.12.** — [[Zeitgeist/Shida Bazyar und Ronen Steinke — Ist der Rechtsruck eine Entscheidung|Shida Bazyar und Ronen Steinke — Ist der Rechtsruck eine Entscheidung?]]
+>
+> „Haben die Leute keine zwei Beine?“ Shida Bazyar will nicht hören, dass jemand nach rechts getrieben wird. Ronen Steinke hält den geknickten Stolz dagegen. Ein Streitgespräch am Ende des Jahres 2026.
+
 > **24.12.** — [[Zeitgeist/taz Bundestalk — 2026 in vier Thesen|2026 in vier Thesen: Wer erbt, wer bremst, wer kommt nicht hinterher?]]
 >
 > Vier aus der taz ziehen Thesen aus einem Glas: über eine CDU, die bröckelt, einen Rollback, der stockt, eine Demokratie, die nicht nachkommt, und eine Linke, die wieder gewinnen kann.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Ein Journalist rechnet vor, wie die AfD Deutschland regieren könnte. Das meiste daran geschieht so leise, dass man nebenbei picknicken kann.
 
-> **23.12.** — [[Zeitgeist/ZAPP — Wie gross ist NIUS wirklich|ZAPP — Wie groß ist NIUS wirklich?]]
->
-> Julian Reichelt sagt, seine Sätze stünden in den Reden des Bundestags. Ein Reporter hat nachgesehen, und wir haben nachgezählt.
-
-> → *36 weitere in* [[Zeitgeist]]
+> → *37 weitere in* [[Zeitgeist]]
 
 ### Denker
 

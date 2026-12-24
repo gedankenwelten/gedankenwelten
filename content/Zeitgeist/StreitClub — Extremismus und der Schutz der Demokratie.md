@@ -439,6 +439,11 @@ Eine Woche nach der Wahl Siegmunds vertritt Friedman im Jüdischen Museum diesel
 
 Dieselbe Wahl, von der Zeitung her gefragt: Mats Schönauer zeigt, wie BILD in den Tagen vor dem 6. September Migration als Kriminalität und Betrug auf die Titelseite hob. Die Nachbesprechung dort findet in den Umfragen keinen Sprung, nur ein Jahr auf demselben Niveau, und zitiert Quents Satz über die anderen vierzig.
 
+### → [[Zeitgeist/Shida Bazyar und Ronen Steinke — Ist der Rechtsruck eine Entscheidung|Shida Bazyar und Ronen Steinke — Ist der Rechtsruck eine Entscheidung?]]
+
+Friedmans mündiger Wähler kehrt bei der Schriftstellerin Shida Bazyar wieder: „Haben die Leute keine zwei Beine, auf denen sie stehen?“ Ronen Steinke antwortet eher wie Kazim und fragt, was sie dorthin bringt.
+
+
 ---
 
 ## Weiterdenken

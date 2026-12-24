@@ -327,6 +327,11 @@ Die Bilanz, mit der Sánchez antrat, haben wir an anderer Stelle nachgerechnet: 
 
 In Berlin nennt Emcke die Proteste für die geräumte Rentnerin aus Madrid als Beispiel dafür, woraus Hoffnung entsteht. Der Faktencheck dort erzählt, wie es mit der Wohnung ausging.
 
+### → [[Zeitgeist/Shida Bazyar und Ronen Steinke — Ist der Rechtsruck eine Entscheidung|Shida Bazyar und Ronen Steinke — Ist der Rechtsruck eine Entscheidung?]]
+
+Ronen Steinke erklärt sich das Ende der Regierung Sánchez auch mit dem Tag von Ceuta. Der Faktencheck dort stellt die Umfragen daneben: Beim Institut CIS verloren die Sozialisten zwei Punkte und hatten sie im November wieder, bei der Wahl lagen sie dann darunter.
+
+
 ---
 
 ## Weiterdenken

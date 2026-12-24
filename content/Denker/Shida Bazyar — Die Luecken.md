@@ -283,6 +283,11 @@ Für Bazyar sind die Lücken „die Menschen, die es nicht mehr gibt“. Rina, e
 
 Das Holocaust-Mahnmal in Berlin brauche keine Erklärtafeln, sagt die amerikanische Autorin Isabel Wilkerson, weil hier jeder die Geschichte von der Grundschule an lerne. Bazyar ist in Deutschland aufgewachsen, glaubte viel über die NS-Zeit zu wissen und erfuhr doch erst 2018 aus einem Buch, was in ihrem Geburtsort geschehen war. Im Roman steht Parvaneh Sharifi auf einem Parkplatz, den ihr niemand erklärt. Schon unsere Note zu Wilkerson fand das Berliner Bild zu schmeichelhaft, und Hermeskeil gibt ihr einen Grund mehr.
 
+### → [[Zeitgeist/Shida Bazyar und Ronen Steinke — Ist der Rechtsruck eine Entscheidung|Shida Bazyar und Ronen Steinke — Ist der Rechtsruck eine Entscheidung?]]
+
+„Weil sie das sein wollen“ war Bazyars Regel für die Figuren im Roman. Im Streitgespräch mit Ronen Steinke Ende 2026 legt sie sie auf Wähler von heute: Niemand werde nach rechts getrieben, jeder habe zwei Beine. Steinke hält den geknickten Stolz dagegen.
+
+
 ---
 
 ## Weiterdenken

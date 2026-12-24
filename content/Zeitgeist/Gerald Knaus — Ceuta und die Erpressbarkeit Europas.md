@@ -416,6 +416,11 @@ Dieselbe Lehre beim Gas: Wer von Russland zu den USA wechselt, schafft nach Patr
 
 Vier Monate nach Ceuta erzählt der Weltspiegel die Krise als Station in Sánchez' Abstieg, mit „knapp 80.000“ Menschen und ohne die Rückkehr nach Marokko; der Faktencheck dort rückt die Zahl zurecht. Knaus' „Bilder schlagen Zahlen“ lässt sich so bis in den Wahlkampf verfolgen (unsere Brücke).
 
+### → [[Zeitgeist/Shida Bazyar und Ronen Steinke — Ist der Rechtsruck eine Entscheidung|Shida Bazyar und Ronen Steinke — Ist der Rechtsruck eine Entscheidung?]]
+
+Ein halbes Jahr später streiten Shida Bazyar und Ronen Steinke über denselben Tag. Er sieht den Kontrollverlust in den Wohnzimmern, sie die Rückkehr fast aller und die Toten, über die kaum jemand sprach.
+
+
 ---
 
 ## Weiterdenken

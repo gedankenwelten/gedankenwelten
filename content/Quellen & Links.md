@@ -6,6 +6,16 @@ tags:
   - links
 ---
 
+## Shida Bazyar und Ronen Steinke — Ist der Rechtsruck eine Entscheidung?
+
+| | |
+|---|---|
+| **Gespräch** | [So überwinden wir den Rechtsruck. Mit Shida Bazyar](https://www.youtube.com/watch?v=Pjer9Z5ad6c) (Süddeutsche Zeitung, 23.12.2026, 51 Min.) |
+| **Forschung** | [Marx 2025](https://doi.org/10.1177/00104140251328038) · [Conway u. a. 2017](https://doi.org/10.5964/jspp.v5i1.732) · [Hansen & Olsen 2022](https://doi.org/10.1080/09644008.2022.2087871) · [Debus & Traunmüller 2025](https://doi.org/10.1007/s11615-025-00604-y) · [Rees u. a. 2021](https://doi.org/10.1177/1834490921991424) · [Kazarovytska u. a. 2022](https://doi.org/10.5964/jspp.8337) |
+| **Kartei** | [SZ-Datenbank](https://www.sueddeutsche.de/projekte/artikel/politik/nsdap-mitgliederkartei-nazi-datenbank-archiv-e290410/) · [Bundesarchiv](https://www.bundesarchiv.de/nsdap-mitgliederkartei/) |
+| **Notiz** | [[Zeitgeist/Shida Bazyar und Ronen Steinke — Ist der Rechtsruck eine Entscheidung]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Bazyar_Steinke_Rechtsruck_Transkript.txt` |
+
 ## Nils C. Kumkar — Polarisierung: Gefahr oder Motor? (re:publica 26)
 
 | | |

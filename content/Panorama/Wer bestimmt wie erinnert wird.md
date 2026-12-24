@@ -2,7 +2,7 @@
 title: "Wer bestimmt, wie erinnert wird?"
 date: 2026-10-10
 erstellt: 2026-10-10
-aktualisiert: 2026-12-23
+aktualisiert: 2026-12-24
 description: "Eine Gemeinde, ein Amt, eine Regierung, ein geteiltes Land: Fünf offene Fragen danach, wem ein Gedenken gehört, was Macht an der Erinnerung ändern kann, ob Erinnerung schützt, wessen Tote erinnert werden und ob die Wahrheit versöhnt."
 raetsel: "Ein Kranz kostet wenig. Teuer ist, wer ihn niederlegen darf."
 panorama-art: wachsend
@@ -108,6 +108,8 @@ Die räumlichen Studien widersprechen einander. Wo früher ein Konzentrationslag
 
 Einen Hinweis gibt es dort, wo die Erinnerung vor der Haustür liegt. In Berliner Wahlbezirken mit neuen Stolpersteinen schnitt die AfD bei der nächsten Wahl im Schnitt knapp einen Prozentpunkt schlechter ab ([Turkoglu, Ditlmann & Firestone 2023](https://doi.org/10.1073/pnas.2221158120), Längsschnitt über sieben Wahlen, von uns nur in der Zusammenfassung gelesen); warum, konnte die Studie nicht klären. Das bloße Foto der Steine löst im Experiment Trauer und Zorn aus, ändert die Ansichten über Minderheiten aber kaum ([Ruipérez Núñez & Sauter 2025](https://doi.org/10.1017/xps.2025.10022), 738 meist sehr tolerante Befragte). Für Kleinstädte fehlt uns eine solche Untersuchung.
 
+Seit 2026 kann jeder in der NSDAP-Kartei nach den eigenen Großeltern suchen. Beim Bundesarchiv gingen bis November mehr als 120.000 Anfragen zur NS-Zeit ein, im ganzen Vorjahr etwa 75.000 ([Kölner Stadt-Anzeiger/dpa](https://www.ksta.de/kultur-medien/bundesarchiv-anfragen-zur-ns-zeit-stark-gestiegen-1442617)). Ob das Nachsehen aufklärt oder entlastet, hat niemand gemessen. Für die ganze Nation gibt es einen Hinweis: Wer las, Deutschland habe seine Vergangenheit gut aufgearbeitet, hielt die Deutschen danach für moralischer; der Wunsch nach einem Schlussstrich wuchs dabei nur wenig ([Kazarovytska u. a. 2022](https://doi.org/10.5964/jspp.8337), eine Befragung und drei Experimente). Mehr in der [[Zeitgeist/Shida Bazyar und Ronen Steinke — Ist der Rechtsruck eine Entscheidung#Was macht die Karte mit einer Familie?|Nachbesprechung zu Bazyar und Steinke]].
+
 Für den Übergang vom kommunikativen zum kulturellen Gedächtnis bleibt Jan Assmann der Grundtext ([1995](https://doi.org/10.2307/488538)).
 
 Bei Gedenkstätten zählt nach MEMO 2025 weniger der Ort als die Freiwilligkeit: Mehr als die Hälfte der ersten Besuche fand mit der Schulklasse statt, und gerade diese wurden am wenigsten als freiwillig erlebt ([MEMO 2025](https://www.stiftung-evz.de/assets/1_Was_wir_f%C3%B6rdern/Bilden/Bilden_fuer_lebendiges_Erinnern/MEMO_Studie/Gedenkansto%C3%9F/Gedenkansto%C3%9F_MEMO-Studie_2025_2._Auflage.pdf), Selbstauskunft). Ein Umfrageexperiment aus Deutschland zeigt kleine, aber messbare Effekte von Holocaust-Darstellungen auf die Absicht, gegen Antisemitismus einzutreten, bei AfD-Anhängern am stärksten durch die Geschichte eines einzelnen Opfers ([Firestone, Ditlmann & Turkoglu 2025](https://doi.org/10.1093/sf/soaf142), Umfrageexperiment). Hamburg macht den Besuch ab Klasse 5 im Oktober 2026 dennoch zur Pflicht ([News4teachers](https://www.news4teachers.de/2026/10/drittes-bundesland-macht-ns-gedenkstaettenbesuch-fuer-schueler-zur-pflicht/)).
@@ -124,7 +126,7 @@ Und der Zeitzeuge im Klassenzimmer? In 35 neunten Klassen sprach ein Teil der Ju
 
 - **[[Philipp Blom — Die Unterwerfung#„Nie wieder“ und seine Frist|Philipp Blom]]:** Vermeidungshaltungen halten zwei, drei Generationen; was danach trägt, entscheidet sich an Denkmal, Schule, Partei und Kampagne.
 - **[[Harald Welzer — Toetungsarbeit#Was ist aus Opa geworden?|Harald Welzer]]:** Das Familiengedächtnis macht aus den Großeltern Helden, und bei den Urenkeln reißt die Erzählung ganz ab.
-- **[[Denker/Shida Bazyar — Die Luecken#Wie aus Mitläufern Helfer werden|Shida Bazyar]]:** Ein Ort kann über das Lager im Wald reden und die eigene Hauptstraße auslassen; das sei „sehr bequem“, sagt die Schriftstellerin über ihren Geburtsort Hermeskeil.
+- **[[Denker/Shida Bazyar — Die Luecken#Wie aus Mitläufern Helfer werden|Shida Bazyar]]:** Ein Ort kann über das Lager im Wald reden und die eigene Hauptstraße auslassen; das sei „sehr bequem“, sagt die Schriftstellerin über ihren Geburtsort Hermeskeil. Auch die Suche in der NSDAP-Kartei hält sie vor allem für [[Zeitgeist/Shida Bazyar und Ronen Steinke — Ist der Rechtsruck eine Entscheidung#Die Karte des Großvaters|Selbstentlastung]].
 - **[[Arolsen Archives — Wie Rechtsextreme Geschichte umdeuten#Der einsame Pinguin und die Grenzen der Erinnerungskultur|Gina Wiedemann]]:** Die Schulfakten sitzen bei Jugendlichen sehr häufig, alles darüber hinaus nicht; problematischer als die radikalisierte Jugend sind die, die faktenferner werden, und der Erinnerung fehlt das Aktivierende.
 - **[[Zeitgeist/Jens-Christian Wagner — Buchenwald und deutsche Erinnerung#„Engagiert euch" — und Artikel 1|Jens-Christian Wagner]]:** Der Buchenwald-Direktor will nicht indoktrinieren und gibt Hessels „Engagiert euch“ mit, denn Aufregen allein ist wohlfeil.
 - **[[Susanne Boshammer — Was heisst verzeihen#Publikumsfragen|Susanne Boshammer]]:** Die heutige Generation hat nichts zu verzeihen, aber Grund zu erinnern — Erinnerung ist Wissen über die Möglichkeiten menschlicher Grausamkeit.
@@ -232,6 +234,7 @@ Beides zugleich, den Nutzen für die Gemeinschaft und die Last für die Einzelne
 | 22.12.2026 | [[Gerhard Wiese — Anklaeger im Auschwitz-Prozess#Was bewirkt ein Zeitzeuge im Klassenzimmer?\|Gerhard Wiese — Ankläger im Auschwitz-Prozess]] | Schützt Erinnerung? Zeitzeugen im Unterricht: Bertram, Wagner & Trautwein 2017 (Feldexperiment, 35 Klassen), Lee & Beck 2021 (drei Schulen in Arkansas) · neu Wiese |
 | 22.12.2026 | [[Yonatan Zeigen — A Place For Us All#Was bewirkt gemeinsames Trauern?\|Yonatan Zeigen — A Place For Us All]] | Versöhnt die Wahrheit? Sierra Leone im Feldexperiment (Cilliers u. a. 2016: mehr Vergebung, mehr seelische Last); gemeinsame Gedenkfeier und Parents Circle (Shnabel u. a. 2018, Braun-Lewensohn & Kitain 2016) · neu Zeigen |
 | 23.12.2026 | [[Zeitgeist/Philipp Gassert — Die bipolare Nation#Wem gehört 1776?\|Philipp Gassert — Die bipolare Nation]] | Was kann eine Regierung ändern? Der erste US-Fall: Nationalparks (57 Stücke, Berufungsgericht Juli 2026), President's House in Philadelphia, Smithsonian-Bericht; 1619 Project (Harris); More in Common 2022 · neu Gassert, Clüver Ashbrook |
+| 24.12.2026 | [[Zeitgeist/Shida Bazyar und Ronen Steinke — Ist der Rechtsruck eine Entscheidung#Was macht die Karte mit einer Familie?\|Shida Bazyar und Ronen Steinke — Ist der Rechtsruck eine Entscheidung?]] | Schützt Erinnerung? Die NSDAP-Kartei am Familientisch: Anfragen beim Bundesarchiv 2026, Täter in der eigenen Familie (Rees u. a. 2021), gelungene Aufarbeitung als Entlastung (Kazarovytska u. a. 2022) |
 
 ---
 

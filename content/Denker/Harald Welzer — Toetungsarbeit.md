@@ -326,6 +326,11 @@ Die Psychologin Aileen Oeberst empfiehlt *Opa war kein Nazi* in ihrem Vortrag un
 
 Der Journalist Justus Bender erzählt von einem Deutschland, in dem die Grundordnung fällt und man trotzdem im Park picknicken kann. Dass *Shifting Baselines* erklären könnten, warum es niemand merkt, ist unsere Brücke.
 
+### → [[Zeitgeist/Shida Bazyar und Ronen Steinke — Ist der Rechtsruck eine Entscheidung|Shida Bazyar und Ronen Steinke — Ist der Rechtsruck eine Entscheidung?]]
+
+2026 kann jeder in der NSDAP-Kartei nach dem Großvater suchen. Shida Bazyar fürchtet, dass das vor allem der Entlastung dient, Ronen Steinke sieht darin einen Anfang. Welzers Familiengespräche zeigen, wie leicht aus dem einen das andere wird.
+
+
 ---
 
 ## Weiterdenken

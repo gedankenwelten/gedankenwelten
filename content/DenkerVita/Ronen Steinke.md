@@ -2,7 +2,7 @@
 title: Ronen Steinke — DenkerVita
 description: "Ronen Steinke, Jurist und SZ-Redakteur, schaut der Justiz auf die Finger: wie sie Arme härter trifft als Reiche und wie neue Paragrafen das Sagbare enger ziehen."
 date: 2026-05-01
-aktualisiert: 2026-11-06
+aktualisiert: 2026-12-24
 raetsel: "Mit dreizehn trat er vor die Tora. Vor der Tür stand die Polizei."
 tags: [denker-vita, recht, meinungsfreiheit, journalismus, verfassungsschutz, antisemitismus, deutschland]
 ---
@@ -68,7 +68,7 @@ Seine Bücher folgen einer Spur: wer vom Recht geschützt wird und wer nicht. Na
 - [Jung & Naiv, Folge 616: Klassenjustiz, Völkerrecht und Kriegsverbrechen](https://www.youtube.com/watch?v=eCUidr03-lA) (22.12.2022, 3:35 Std.): sein erstes Gespräch bei Tilo Jung.
 - [Lage der Nation 330: Klassenjustiz in Deutschland?](https://www.youtube.com/watch?v=A7DkhIx0kmA) (13.04.2023, 81 Min.)
 - [Der jüdische Naziankläger – Fritz Bauer zum 120. Geburtstag](https://www.youtube.com/watch?v=Lbw14Ry6pJM) (NS-Dokumentationszentrum München, 20.07.2023, 1:46 Std.)
-- Zum Hören: SZ-Podcast *Ist das gerecht?* (seit 2025), zum Beispiel [mit Hubert Wetzel: Die Krise linker Politik](https://www.youtube.com/watch?v=u9VYe8xMNCs) (28.08.2026)
+- Zum Hören: SZ-Podcast *Ist das gerecht?* (seit 2025), zum Beispiel [mit Hubert Wetzel: Die Krise linker Politik](https://www.youtube.com/watch?v=u9VYe8xMNCs) (28.08.2026) und [mit Shida Bazyar: So überwinden wir den Rechtsruck](https://www.youtube.com/watch?v=Pjer9Z5ad6c) (23.12.2026)
 
 ---
 
@@ -112,6 +112,7 @@ Diese Wehrhaftigkeit hat bei ihm zwei Seiten. Er ist für ein AfD-Verbotsverfahr
 **Als Sprecher**
 - [[Zeitgeist/Ronen Steinke — Meinungsfreiheit Voelkermord und Verfassungsschutz|Ronen Steinke — Meinungsfreiheit, Völkermord & Verfassungsschutz]]: Jung & Naiv, Folge 823 (2026)
 - [[Zeitgeist/Steinke und Marinic — Quo vadis Meinungsfreiheit|Steinke & Marinić — Quo vadis Meinungsfreiheit?]]: re:publica 26 (2026)
+- [[Zeitgeist/Shida Bazyar und Ronen Steinke — Ist der Rechtsruck eine Entscheidung|Shida Bazyar und Ronen Steinke — Ist der Rechtsruck eine Entscheidung?]]: Gastgeber und Mitstreiter im SZ-Podcast, über den geknickten Stolz der AfD-Wähler, Ceuta und die Scham (2026)
 
 **Wo er zitiert oder eingeordnet wird**
 - [[Zeitgeist/Presseclub — Brandmauer nach links|Presseclub — Brandmauer nach links]]: Sebastian Puschner beruft sich auf Steinke im Streit um die Rote Hilfe.

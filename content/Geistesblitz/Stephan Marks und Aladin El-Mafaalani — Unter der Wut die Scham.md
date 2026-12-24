@@ -371,6 +371,11 @@ Eine Zuhörerin hört in der Sprache der Regierung Beschämung, Marks stimmt kna
 
 El-Mafaalani nennt ihn zum Abschied als einen der Soziologen, die mit Scham viel gearbeitet haben. Bei Elias wachsen die Selbstzwänge den Kindern „ins Fleisch“, blind und zu manchen Zeiten grausam. Das ist unsere Rückfrage an Marks: Wie viel von der Scham, die von innen kommt, war einmal Beschämung?
 
+### → [[Zeitgeist/Shida Bazyar und Ronen Steinke — Ist der Rechtsruck eine Entscheidung|Shida Bazyar und Ronen Steinke — Ist der Rechtsruck eine Entscheidung?]]
+
+Ronen Steinke vermutet hinter der Anziehung der AfD auch eine Scham über die deutsche Geschichte, die man loswerden will. Shida Bazyar bezweifelt schon, dass da Scham ist: Das sei „fast schon der wohlwollende Blick“, eher sei es vielen egal.
+
+
 ---
 
 ## Weiterdenken
