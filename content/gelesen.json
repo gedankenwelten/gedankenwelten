@@ -80,8 +80,8 @@
   },
   {
    "pfad": "/Denker/Simone-Weil-Aufmerksamkeit,-die-seltenste-Grosszuegigkeit",
-   "leser": 15,
-   "aufrufe": 20
+   "leser": 14,
+   "aufrufe": 19
   },
   {
    "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
@@ -264,11 +264,6 @@
    "aufrufe": 5
   },
   {
-   "pfad": "/DenkerVita/Mae-Bengert",
-   "leser": 4,
-   "aufrufe": 6
-  },
-  {
    "pfad": "/Geistesblitz/Daniel-Jung-KI-hilft,-KI-hindert",
    "leser": 4,
    "aufrufe": 6
@@ -300,6 +295,11 @@
   },
   {
    "pfad": "/Denker/Hannah-Arendt-Zur-Person",
+   "leser": 4,
+   "aufrufe": 4
+  },
+  {
+   "pfad": "/Denker/Liya-Yu-Neuropolitik-und-die-Grenzen-der-Moral",
    "leser": 4,
    "aufrufe": 4
   }
@@ -690,8 +690,8 @@
     },
     {
      "pfad": "/Denker/Simone-Weil-Aufmerksamkeit,-die-seltenste-Grosszuegigkeit",
-     "leser": 15,
-     "aufrufe": 20
+     "leser": 14,
+     "aufrufe": 19
     },
     {
      "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
@@ -874,11 +874,6 @@
      "aufrufe": 5
     },
     {
-     "pfad": "/DenkerVita/Mae-Bengert",
-     "leser": 4,
-     "aufrufe": 6
-    },
-    {
      "pfad": "/Geistesblitz/Daniel-Jung-KI-hilft,-KI-hindert",
      "leser": 4,
      "aufrufe": 6
@@ -910,6 +905,11 @@
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Zur-Person",
+     "leser": 4,
+     "aufrufe": 4
+    },
+    {
+     "pfad": "/Denker/Liya-Yu-Neuropolitik-und-die-Grenzen-der-Moral",
      "leser": 4,
      "aufrufe": 4
     }
@@ -1714,11 +1714,6 @@
      "aufrufe": 4
     },
     {
-     "pfad": "/DenkerVita/Mae-Bengert",
-     "leser": 4,
-     "aufrufe": 4
-    },
-    {
      "pfad": "/DenkerVita/Joerg-Baberowski",
      "leser": 4,
      "aufrufe": 4
@@ -1757,6 +1752,11 @@
      "pfad": "/Zeitgeist/Dietmar-Dath-und-Wolfgang-M.-Schmitt-Verschwendung-als-Moeglichkeit",
      "leser": 4,
      "aufrufe": 4
+    },
+    {
+     "pfad": "/DenkerVita/Mae-Bengert",
+     "leser": 3,
+     "aufrufe": 3
     },
     {
      "pfad": "/DenkerVita/Martina-Mescher",
