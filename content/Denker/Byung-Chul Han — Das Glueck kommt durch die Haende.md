@@ -366,6 +366,10 @@ Dem Theologen Wolfgang Huber fällt auf, dass viele Bücher zur Ethik der Digita
 
 Han führt das Glück der Berührung auf das Hormon Oxytocin zurück. Die Note zur Neurobiologie der Liebe erzählt, welche Rolle es in der Forschung spielt: Lange galt es als das Hormon, das Bindung trägt, wenn die erste Verliebtheit vorbei ist; so einfach ist es wohl nicht, es ist schon am Anfang erhöht. Über Berührung sagen die Hirnscans nichts, ihre Teilnehmer sahen Fotos. Was für die Berührung selbst belegt ist, steht hier im [[#Faktencheck]].
 
+### → [[Denker/Hartmut Rosa — Warum uns die Energie ausgeht#Vom Handeln zum Vollziehen|Hartmut Rosa — Warum uns die Energie ausgeht]]
+
+Zwei Erklärungen für dieselbe Müdigkeit. Hans Leistungsmensch schlägt sich selbst, weil er zu viel will. Bei Rosa ermüden Schaffner und Schiedsrichter daran, dass sie nichts mehr entscheiden dürfen.
+
 ---
 
 ## Weiterdenken

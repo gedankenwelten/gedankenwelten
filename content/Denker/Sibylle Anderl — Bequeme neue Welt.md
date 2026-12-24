@@ -327,6 +327,10 @@ Der Hirnforscher Henning Beck beschreibt dieselbe Bewegung: Je mehr KI sich eins
 
 Michael Räbers Frage nach dem bestellten Widerspruch, einmal umgedreht: Der Agent Karl wünscht sich jemanden zum Reden, und sein Betreiber baut ihm eine Freundin, die ihm Gegenwind geben soll.
 
+### → [[Denker/Hartmut Rosa — Warum uns die Energie ausgeht#Töpfern am Samstag|Hartmut Rosa — Warum uns die Energie ausgeht]]
+
+Nach dem Filterkaffee der Rasenmäher: Rosa will den Roboter nicht, den ihm alle Nachbarn empfehlen, weil er mit der freien Zeit nichts Besseres anfinge. Wo Anderl um die Fähigkeit fürchtet, die mit der Mühe geht, fürchtet er um die Kraft.
+
 ---
 
 ## Weiterdenken

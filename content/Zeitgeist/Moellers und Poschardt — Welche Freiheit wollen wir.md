@@ -223,6 +223,10 @@ Der Streit um Shklars *Freiheit von Furcht* — Poschardt beansprucht sie für d
 ### → [[Denker/Franziska Meier — Camus Die Pest#Was 2020 jeder wiedererkannte|Franziska Meier — Der Krankheit einen Namen geben]]
 Camus' Roman stellt im Quarantänelager eines Stadions schon die Frage dieses Abends: ob die Krankheit oder ihre Therapie unmenschlicher ist. Meier las ihn im Mai 2020, ohne das Hinterher, und sah in den Verordnungen zum Schutz des Kollektivs den Ort, an dem der Einzelfall aus dem Blick gerät, beim Arzt wie bei der Behörde.
 
+### → [[Denker/Hartmut Rosa — Warum uns die Energie ausgeht#Spielraum für wen?|Hartmut Rosa — Warum uns die Energie ausgeht]]
+
+Möllers' Satz von der leeren Bürokratiekritik lässt sich an Rosa prüfen, dessen Buch er rezensiert hat. Die Nachbesprechung dort fragt mit Studien aus Ämtern und Schulen, wem der Spielraum nützt.
+
 ## Weiterdenken
 
 > [!question] Was Aristoteles vielleicht gefragt hätte

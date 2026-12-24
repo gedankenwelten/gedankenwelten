@@ -347,6 +347,10 @@ Beide halten Selbstfürsorge für keine Schwäche. Van Wagensveld kommt aus der 
 
 Enders erzählt die Hypothese, Menschen mit ADHS seien in schlafenden Gruppen die Wachsamen gewesen. Die ARTE-Dokumentation fragt allgemeiner, welche Eigenschaften einmal nützlich waren und heute als Störung gelten, und was eine Arbeitswelt gewinnt, die sich darauf einstellt. Enders' „mind with matter“ zielt in dieselbe Richtung.
 
+### → [[Denker/Hartmut Rosa — Warum uns die Energie ausgeht#Der Bäcker hat an dem Tag kein Burnout|Hartmut Rosa — Warum uns die Energie ausgeht]]
+
+Beim selben Gastgeber sucht Rosa die Kraft dort, wo Enders sie verlieren sieht: zwischen den Menschen. Sie kam in Japan nach zehn Stunden unerschöpft nach Hause und erklärt es mit weniger Reibung; bei ihm ermüdet die Glätte, in der niemand mehr etwas entscheiden darf.
+
 ---
 
 ## Weiterdenken

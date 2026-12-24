@@ -183,6 +183,10 @@ Die Universität hatte drei Kritiken bestellt.
 
 ## Verbindungen in der Gedankenwelt
 
+### → [[Denker/Hartmut Rosa — Warum uns die Energie ausgeht#Der Bäcker hat an dem Tag kein Burnout|Hartmut Rosa — Warum uns die Energie ausgeht]]
+
+Gut sechs Jahre später fragt Rosa bei Hotel Matze, warum wir trotz aller Entlastung erschöpft sind. Seine Antwort sind verschwundene Spielräume und eine „soziale Energie“, von der er noch nicht weiß, ob es sie gibt.
+
 ### → [[Andreas Reckwitz — Fortschritt NEU DENKEN]]
 
 Dasselbe Schlüsselwort, umgekehrtes Vorzeichen. Rosas *Unverfügbarkeit* ist die Bedingung gelingenden Lebens, die die Moderne im Verfügbarmachen zerstört; Reckwitz' Unverfügbarkeit ist der harte Rest — Klima, Demografie, Sicherheitslage —, an dem die Moderne ihre Ernüchterung lernt. Beide kommen von Charles Taylor her, beide erklären den Fortschrittsimperativ aus der Weltbeziehung statt aus der Ökonomie; wo Rosa Steigerung und dynamische Stabilisierung als Struktur beschreibt, sitzt sie bei Reckwitz im Habitus, im Kreditvertrag, im Investitionsplan. Die Reibung: Rosa will das Unverfügbare zurückgewinnen, Reckwitz will lernen, es zu erleiden.

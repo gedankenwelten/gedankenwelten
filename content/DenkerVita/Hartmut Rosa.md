@@ -2,7 +2,7 @@
 title: Hartmut Rosa — DenkerVita
 description: "Je mehr Zeit wir sparen, desto weniger haben wir: Hartmut Rosa beschreibt die Beschleunigung der Moderne und setzt ihr die Resonanz entgegen, ein Weltverhältnis, das antwortet."
 date: 2026-07-07
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-24
 raetsel: "Für eine Platte sparte er wochenlang. Bei fünfzig Millionen fragt er, was fehlt."
 tags: [denker-vita, soziologie, philosophie, beschleunigung, resonanz, moderne, kapitalismus, religion, deutschland]
 ---
@@ -43,6 +43,8 @@ In Jena baut er mit Klaus Dörre und Stephan Lessenich von 2011 bis 2020 die DFG
 
 Mit *Resonanz* (2016) wendet sich sein Werk. Die Beschleunigungsbücher hatten beschrieben, was schiefläuft; jetzt sucht er einen Begriff für das gelingende Weltverhältnis. Daraus wächst ein Publikum weit über das Fach hinaus. Mit Wolfgang Endres schreibt er Bücher zur *Resonanzpädagogik*, 2022 hält er beim Würzburger Diözesanempfang den Vortrag, aus dem *Demokratie braucht Religion* wird, und 2025 spricht er an der Hochschule für Philosophie der Jesuiten in München. Im Gespräch mit Ö1 erzählt er, warum er nachts mit dem Teleskop zu den Sternen schaut und in Kirchen Bach auf der Orgel spielt ([Ö1, 2023](https://oe1.orf.at/programm/20230218/709212/Der-Soziologe-Hartmut-Rosa)); 2023 hat er eine kleine Soziologie des Heavy Metal geschrieben. Das jüngste Buch, *Situation und Konstellation* (Januar 2026), stand auf Platz 1 der Sachbuch-Bestenliste von WELT, NZZ, rbbKultur und Ö1 ([Suhrkamp](https://www.suhrkamp.de/buch/hartmut-rosa-situation-und-konstellation-t-9783518588338)).
 
+Im Frühjahr 2026 ist er für drei Monate mit einem Fellowship im dänischen Aarhus, als er bei Matze Hielscher sitzt und mehr von sich erzählt als sonst. Er sei religiös aufgewachsen, ohne strenge konfessionelle Bindung. Seine Eltern verstanden sich als spirituelle Sucher, und lange Zeit sei er in einer hinduistischen Gruppe gewesen. Irgendwann habe er beschlossen, eine Erklärung für den Sinn der Welt gar nicht wissen zu wollen, das Grundgefühl sei geblieben ([▶ 2:22:02](https://www.youtube.com/watch?v=fMKRQlalYGU&t=8522)). In einem Londoner Tagebuch von 1988 fand er kürzlich den Satz, der Klimawandel werde uns alle umbringen ([▶ 1:43:23](https://www.youtube.com/watch?v=fMKRQlalYGU&t=6203)). „Weisheitslehrer“ genannt zu werden, ist für ihn „wirklich das Letzte“; er beschreibe nicht die Torheiten der anderen, er beschreibe sich selbst ([▶ 15:36](https://www.youtube.com/watch?v=fMKRQlalYGU&t=936)). Hielscher hält ihn für dauernd berührt. Rosa antwortet mit dem, was ihm seine Patenkinder beim Skifahren gesagt haben: Er lasse sich gar nicht richtig ein, er fahre so langsam, dass nichts passieren könne. Er lasse sich auf vieles ein, sagt er dazu, aber immer so, dass er „antwortfähig“ bleibe ([▶ 2:16:00](https://www.youtube.com/watch?v=fMKRQlalYGU&t=8160)). Seine zwei großen Sorgen sind, dass ihm nichts mehr einfällt und dass er das Interesse an der Musik, den Sternen und den Bergen verliert ([▶ 2:17:32](https://www.youtube.com/watch?v=fMKRQlalYGU&t=8252)).
+
 ---
 
 ## Bücher & Publikationen
@@ -75,6 +77,7 @@ Dazu Herausgaben und Gemeinschaftsbände, zuletzt *Nach dem Privateigentum?* (mi
 - [Wozu nützt eigentlich Religion, Hartmut Rosa?](https://www.youtube.com/watch?v=MPUW5GbnJcE) (Sternstunde Religion, SRF Kultur, veröffentlicht 06.01.2020, 59 Min.) — Religion als Resonanzquelle einer säkularen Gesellschaft, zwei Jahre vor dem Buch.
 - [Hartmut Rosa: Plädoyer für die Rückeroberung der Spielräume](https://www.youtube.com/watch?v=aRE2ZTovn-8) (Karl Popper-Lecture, Österreichische Akademie der Wissenschaften, veröffentlicht 19.11.2025, 1 Std. 11 Min.) — Handeln und Vollziehen, kurz vor *Situation und Konstellation*.
 - [Funktionierst du noch oder lebst du schon?](https://www.youtube.com/watch?v=nzcVZ993xGs) (Sternstunde Philosophie, SRF Kultur, veröffentlicht 07.09.2026, 59 Min.) — Navi, Thermomix, Videoschiedsrichter: was wir verlieren, wenn Systeme uns das Urteilen abnehmen.
+- [Burnout trotz Achtsamkeit – warum uns die Energie ausgeht](https://www.youtube.com/watch?v=fMKRQlalYGU) (Hotel Matze, veröffentlicht 20.05.2026, 2 Std. 35 Min.) — Das lange Gespräch zu *Situation und Konstellation*: Handeln und Vollziehen, soziale Energie, Hüllen. → [[Denker/Hartmut Rosa — Warum uns die Energie ausgeht|Note]]
 
 ---
 
@@ -92,7 +95,9 @@ Dazu Herausgaben und Gemeinschaftsbände, zuletzt *Nach dem Privateigentum?* (mi
 
 6. **Mediopassiv.** Resonanz liegt zwischen Aktiv und Passiv. Unsere Sprache kenne nur „ich werfe“ und „ich werde geworfen“, sagt Rosa 2019 in Flensburg; Sanskrit, Hebräisch und Altgriechisch hätten dazwischen das Medium, das Beteiligtsein an einer Sache. Wer so in der Welt steht, ist weder allmächtig noch ohnmächtig, sondern „teilmächtig“ ([▶ 14:29](https://www.youtube.com/watch?v=4lAwdWchjz4&t=869)).
 
-7. **Vom Handeln zum Vollziehen.** In *Situation und Konstellation* (2026) beschreibt Rosa, wie Richtlinien, Formulare, Algorithmen und Apps die Wege zur Entscheidung vorzeichnen. Wo das Urteilen in der Situation der Vollzugslogik einer Konstellation weicht, schwinden die Ermessensspielräume, das Gefühl der Ohnmacht wächst, und mit der Urteilskraft verkümmert die Handlungsenergie. Dagegen setzt er die Stärkung menschlicher Handlungsfähigkeit auf allen Ebenen ([Suhrkamp](https://www.suhrkamp.de/buch/hartmut-rosa-situation-und-konstellation-t-9783518588338)).
+7. **Vom Handeln zum Vollziehen.** In *Situation und Konstellation* (2026) beschreibt Rosa, wie Richtlinien, Formulare, Algorithmen und Apps die Wege zur Entscheidung vorzeichnen. Wo das Urteilen in der Situation der Vollzugslogik einer Konstellation weicht, schwinden die Ermessensspielräume, das Gefühl der Ohnmacht wächst, und mit der Urteilskraft verkümmert die Handlungsenergie. Dagegen setzt er die Stärkung menschlicher Handlungsfähigkeit auf allen Ebenen ([Suhrkamp](https://www.suhrkamp.de/buch/hartmut-rosa-situation-und-konstellation-t-9783518588338)). Der Jurist Christoph Möllers hielt dem Buch in der FAZ ungenaue Begriffe und hinkende Beispiele vor ([Perlentaucher](https://www.perlentaucher.de/buch/hartmut-rosa/situation-und-konstellation.html)).
+
+   Daraus wächst sein nächstes Thema, die *soziale Energie*. Der Mensch sei keine Batterie; die Kraft entstehe im Handeln zwischen uns und der Welt. Ob es diese Energie gibt oder ob sie nur ein Bild ist, lässt er im Mai 2026 offen ([▶ 1:28:14](https://www.youtube.com/watch?v=fMKRQlalYGU&t=5294)).
 
 8. **Demokratie braucht Räume des Hörens.** Religion kann für Rosa ein Ort sein, an dem eine Gesellschaft das Hinhören einübt, ohne das Demokratie nicht auskommt; im Gespräch mit Ö1 nennt er sie eine vertikale Resonanzerfahrung ([Ö1, 2023](https://oe1.orf.at/programm/20230218/709212/Der-Soziologe-Hartmut-Rosa)). Die Neuausgabe von 2026 nimmt ausdrücklich auch das Gefahrenpotenzial institutionalisierter Religion in den Blick.
 
@@ -135,6 +140,7 @@ Ein philosophischer Gesprächspartner für Rosas Grundfrage nach dem gelingenden
 
 **Rosa selbst spricht**
 - [[Denker/Hartmut Rosa — Resonanz und Unverfügbarkeit|Hartmut Rosa — Resonanz und Unverfügbarkeit]] — Flensburg 2019: Resonanz, Unverfügbarkeit, das Mediopassiv und der Streit mit drei Kritikern
+- [[Denker/Hartmut Rosa — Warum uns die Energie ausgeht|Hartmut Rosa — Warum uns die Energie ausgeht]] — Hotel Matze 2026: Handeln und Vollziehen, Burnout, die Hüllen und die Regel, die nicht Regel ist
 
 **Wo Rosa sonst vorkommt**
 - [[Denker/Sibylle Anderl — Bequeme neue Welt|Sibylle Anderl — Bequeme neue Welt]] — die Sternstunde blendet Rosa mit seinem Filterkaffee ein: Augenmaß gegen die Kapselmaschine

@@ -32,7 +32,7 @@ Quelle: [Freud in 60 Minuten](https://www.youtube.com/watch?v=RcCL4OathoE)
 > [!info] Wer spricht?
 > **Dr. Walther Ziegler** — Philosoph, Hochschuldozent und Autor der Reihe *„X in 60 Minuten"*, die klassische Denker einem breiten Publikum erschließt. Im Freud-Vortrag zeigt Ziegler, wie ein Wiener Arzt das Selbstverständnis des modernen Menschen radikal verändert hat — und warum das „Ich" dabei am schlechtesten wegkommt. → [[DenkerVita/Walther Ziegler|DenkerVita]]
 >
-> **Sigmund Freud** (*1856, Freiberg/Mähren — †1939, London*) — Arzt, Neurologe und Begründer der Psychoanalyse. Studierte in Wien, wo er zeitlebens arbeitete bis zur Vertreibung durch den Nationalsozialismus 1938. Schüler des Neurologen Jean-Martin Charcot in Paris; entwickelte aus der Hypnose die freie Assoziation und schließlich die Gesprächstherapie. Von den Lesern der *New York Times* zum bedeutendsten Denker des 20. Jahrhunderts gewählt. Dabei fürchterlich umstritten: Philosophen hielten seine Theorie des Unbewussten für logisch widersprüchlich, Biologen für nicht messbar, Feministen für patriarchal. Und doch hat kaum jemand so tief verändert, wie wir über uns selbst sprechen.
+> **Sigmund Freud** (*1856, Freiberg/Mähren — †1939, London*) — Arzt, Neurologe und Begründer der Psychoanalyse. Studierte in Wien, wo er zeitlebens arbeitete bis zur Vertreibung durch den Nationalsozialismus 1938. Schüler des Neurologen Jean-Martin Charcot in Paris; entwickelte aus der Hypnose die freie Assoziation und schließlich die Gesprächstherapie. Die Leser der *New York Times* hätten ihn zum bedeutendsten Denker des 20. Jahrhunderts gewählt, sagt Ziegler gleich zu Beginn; belegen ließ sich das nicht (→ [[#Faktencheck|Faktencheck]]). Dabei ist Freud fürchterlich umstritten: Philosophen hielten seine Theorie des Unbewussten für logisch widersprüchlich, Biologen für nicht messbar, Feministen für patriarchal. Und doch hat kaum jemand so tief verändert, wie wir über uns selbst sprechen.
 >
 > Wichtigste Werke: *Die Traumdeutung* (1900), *Drei Abhandlungen zur Sexualtheorie* (1905), *Das Ich und das Es* (1923), *Totem und Tabu* (1913), *Die Zukunft einer Illusion* (1927), *Das Unbehagen in der Kultur* (1930)
 > Kernkonzepte: Unbewusstes, Triebtheorie, Ödipuskomplex, Es/Ich/Über-Ich, Libido, Sublimierung, Verdrängung, Übertragung, Psychoanalyse
@@ -211,8 +211,8 @@ Religionen entstehen nach Freud aus der Projektion des kindlichen Schutzbedürfn
 
 ## Faktencheck
 
-> [!success] Bestätigt — New York Times-Wahl
-> Freud wurde von Lesern der New York Times zum bedeutendsten Denker des 20. Jahrhunderts gewählt. Das Ranking erschien 1999 anlässlich der Jahrtausendwende. Quelle: [New York Times (1999)](https://archive.nytimes.com/www.nytimes.com/books/99/12/19/specials/freud-century.html)
+> [!warning] Nicht belegt — New York Times-Wahl
+> Die Leser der *New York Times* hätten Freud zum bedeutendsten Denker des 20. Jahrhunderts gewählt, sagt Ziegler zu Beginn ([▶ 0:00](https://www.youtube.com/watch?v=RcCL4OathoE&t=0)), und so steht es auch im [Klappentext seines Buches](https://books.google.com/books/about/Freud_in_60_Minuten.html?id=wAgaCAAAQBAJ). Eine solche Wahl haben wir nicht gefunden. Quelle: Keine unabhängige Quelle gefunden (Stand 24.12.2026). *(Bis dahin stand hier „Bestätigt“, mit einem Link, der ins Leere führte.)*
 
 > [!success] Bestätigt — Psychiatrische Behandlungsmethoden im 19. Jahrhundert
 > Hydrotherapie (Eiswasser, Kaltbäder), Rotationstherapie und Schaukeln waren im 19. Jahrhundert verbreitete psychiatrische Behandlungsformen. Quellen: Porter, Roy: *Madness: A Brief History* (2002); Shorter, Edward: *A History of Psychiatry* (1997). Quelle: [History of Psychiatry (Shorter)](https://www.cambridge.org/core/journals/psychological-medicine/article/abs/history-of-psychiatry-from-the-era-of-the-asylum-to-the-age-of-prozac-edward-shorter/76CB33CD2B0B59FF7C4FBC4B30E03F10)
@@ -225,7 +225,7 @@ Religionen entstehen nach Freud aus der Projektion des kindlichen Schutzbedürfn
 > Quelle: [Libet u. a. 1983, *Brain*](https://academic.oup.com/brain/article-abstract/106/3/623/347020) (Experiment) · [Schurger, Sitt & Dehaene 2012, *PNAS*](https://doi.org/10.1073/pnas.1210467109) (Einzelstudie)
 
 > [!note] Korrigiert am 24.12.2026
-> Im Abschnitt zur Psychoanalyse stand als Beispiel für die Übertragung ein Satz über den Vater, den man „nie überwinden konnte“. So sagt Ziegler es nicht. Jetzt steht dort sein eigenes Beispiel.
+> Im Abschnitt zur Psychoanalyse stand als Beispiel für die Übertragung ein Satz über den Vater, den man „nie überwinden konnte“. So sagt Ziegler es nicht. Jetzt steht dort sein eigenes Beispiel. Außerdem galt die Leserwahl der *New York Times* im Faktencheck als bestätigt, ohne dass es einen Beleg gab.
 
 ---
 

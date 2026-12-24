@@ -4328,6 +4328,14 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 
 ---
 
+## Hartmut Rosa — Warum uns die Energie ausgeht
+
+| | |
+|---|---|
+| **Gespräch** | [Burnout trotz Achtsamkeit – warum uns die Energie ausgeht](https://www.youtube.com/watch?v=fMKRQlalYGU) (Hotel Matze, 20.05.2026) |
+| **Notiz** | [[Denker/Hartmut Rosa — Warum uns die Energie ausgeht]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Rosa_Burnout_Hotel_Matze_Transkript.txt` |
+
 ## Hartmut Rosa
 
 | | |

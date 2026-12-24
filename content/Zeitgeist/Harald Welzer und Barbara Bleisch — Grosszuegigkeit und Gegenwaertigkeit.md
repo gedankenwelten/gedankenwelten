@@ -319,6 +319,10 @@ Welzers Sedativ bekommt einen Befund aus dem Experiment, den grünen Nudge, der 
 ### → [[Harry Pfau — Harry macht satt]]
 Die umgekehrte Szene: Harry Pfau bekommt zehn Euro von einem Obdachlosen, und für ihn ist gerade das die Großzügigkeit, die etwas kostet.
 
+### → [[Denker/Hartmut Rosa — Warum uns die Energie ausgeht#Regel ist nicht Regel|Hartmut Rosa — Warum uns die Energie ausgeht]]
+
+Der Gedanke, den Bleisch hier am Schaffner anführt, in Rosas eigenen Worten: Eine Regel ist Teil der Situation. Er nennt dort auch die Kehrseite, etwa Arbeitgeber, die sich auf sein Buch berufen und beim Arbeitsschutz mehr Spielraum wollen.
+
 ---
 
 ## Weiterdenken

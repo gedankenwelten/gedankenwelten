@@ -2,7 +2,7 @@
 title: "Wie kann Demokratie funktionieren?"
 date: 2026-09-26
 erstellt: 2026-09-26
-aktualisiert: 2026-12-23
+aktualisiert: 2026-12-24
 description: "Wer entscheidet — Gewählte, Geloste oder alle? Und was hält die Mehrheit in Schranken? Sieben offene Fragen zur Bauweise der Demokratie, und die Stimmen, die sich an ihnen reiben."
 panorama-art: wachsend
 tags:
@@ -240,6 +240,8 @@ Eine neue Probe auf die Leitplanken ist der Umgang mit einem Land, das eine gesi
 
 Schützt dabei das Alter? Vor dem Putsch ja: Nach etwa zwei Jahrzehnten ist er kaum noch zu befürchten. Für den Abbau durch gewählte Amtsinhaber ließ sich kein solcher Schutz nachweisen, bei allerdings nur 27 Fällen ([Svolik 2015](https://doi.org/10.1017/s0007123413000550), statistisches Modell, Demokratien seit 1789). Die Vereinigten Staaten fielen im V-Dem-Index 2025 in einem Jahr von Rang 20 auf 51, Deutschland steht auf 15. Die Zwischenwahlen vom November 2026 nannten dann 98 Prozent der befragten Politikwissenschaftler frei und fair, und ihre Note für die amerikanische Demokratie stieg von 61 auf 69 von 100 ([Bright Line Watch 2026](https://brightlinewatch.org/voter-confidence-and-election-evaluations-after-the-2026-midterms/)).
 
+Willkür hat auch eine kleine Gestalt, die am Schalter. Auf erfundene Anfragen antworteten alle deutschen Jobcenter gleich oft, bei nichtdeutschen Namen aber mit schlechteren Auskünften ([Hemker & Rink 2017](https://doi.org/10.1111/ajps.12312), Feldexperiment). Das Ermessen kann auch schützen: In den Noten deutscher Lehrkräfte ist der Rückstand von Kindern aus Einwandererfamilien kleiner als in anonym ausgewerteten Tests ([Bredtmann, Otten & Vonnahme 2026](https://doi.org/10.1016/j.econedurev.2026.102834)). Wie hart eine Regel fast ohne Ausnahme wird, zeigte die niederländische Kinderbetreuungsaffäre. Die Venedig-Kommission riet danach, Härtefall- und Verhältnismäßigkeitsklauseln in künftigen Gesetzen zu erwägen ([Venedig-Kommission 2021](https://rm.coe.int/0900001680a43582)).
+
 **Die Stimmen**
 
 - **[[Frauke Brosius-Gersdorf und Michel Friedman — Respekt#Die Hand und das Amt|Frauke Brosius-Gersdorf und Michel Friedman]]:** Sie trennt Person und Amt: Eine nicht verbotene Partei ist gleich zu behandeln, ein Land darf bei tatsächlichen Anhaltspunkten von Geheimem ausgeschlossen werden. Er hält das für politisch, nicht verfassungsrechtlich gedacht, wie einst gegenüber den Grünen.
@@ -251,6 +253,7 @@ Schützt dabei das Alter? Vor dem Putsch ja: Nach etwa zwei Jahrzehnten ist er k
 - **[[StreitClub — Extremismus und der Schutz der Demokratie#Erstes Instrument das Parteiverbot|StreitClub]]:** Friedman will das Verbot aus Prinzip, Kazim misstraut dem Verfassungsschutz als Kronzeugen, Quent will die gerichtliche Klärung, Deitelhoff verweist darauf, dass Polen seine Regierung selbst abgewählt hat.
 - **[[Philip Manow — Autoritäre Zeiten: Die Macht der Wähler#Westdeutsche Demophobie vs. ostdeutsche Demokratieerfahrung|Philip Manow]]:** Der wehrhafte Demokratiediskurs behandelt den Demos als gefährlichen Gesellen; wer 1989 erlebt hat, dass das Volk etwas ausrichten kann, hört darin etwas anderes.
 - **[[Gesine Schwan — Macht NEU DENKEN#Demokratische Kultur als Fundament — nicht nur Institutionen|Gesine Schwan]]:** Jede institutionelle Vorkehrung lässt sich missbrauchen; es schützt am Ende nur der Geist, in dem man sie hält.
+- **[[Denker/Hartmut Rosa — Warum uns die Energie ausgeht#Regel ist nicht Regel|Hartmut Rosa]]:** Eine Regel ist Teil der Situation und nicht alles, was in ihr zählt; Spielräume brauchen Vertrauen, am Arbeitsplatz müssten sie demokratisch ausgehandelt werden. Eine Studentin hielt ihm entgegen, dass sich vielleicht nur die Mächtigen Spielraum wünschen.
 
 <details><summary>Weitere Stimmen (26)</summary>
 
@@ -440,6 +443,7 @@ Eine dritte Achse ist die Sperrklausel. Unter ihr zählt eine Stimme nichts. In 
 | 18.12.2026 | [[Denker/Scott Stroud — Ambedkar, Dewey und die soziale Demokratie#Lässt sich Demokratie als Gewohnheit lernen?\|Scott Stroud — Ambedkar, Dewey und die soziale Demokratie]] | Was braucht Demokratie von ihren Bürgern: Demokratie als Gewohnheit, gelebte Unberührbarkeit (Thorat & Joshi 2020, Pew 2021), Quoten und Normen (Chauchard 2014), Kontakt im Cricket (Lowe 2021) |
 | 23.12.2026 | [[Zeitgeist/Philipp Gassert — Die bipolare Nation#Schützt das Alter einer Demokratie?\|Philipp Gassert — Die bipolare Nation]] | Wie schützen Institutionen: Schützt das Alter? (Svolik 2015, V-Dem 2026 USA und Deutschland, Bright Line Watch nach den Midterms). Was braucht Demokratie von ihren Bürgern: Muss sie Wohlstand liefern? (Rau & Stokes 2024, Magalhães 2017) · neu Gassert, Brinkbäumer |
 | 23.12.2026 | [[Zeitgeist/Annette Dittert — Dear Britain#Was ein Referendum hinterlässt\|Annette Dittert — Dear Britain]] | Was kann direkte Demokratie: Was bleibt nach dem Brexit-Referendum? (Hobolt u. a. 2020, Phillips & Stoeckel 2025, Dunn u. a. 2026, Tausch u. a. 2024, NatCen 2024) |
+| 24.12.2026 | [[Denker/Hartmut Rosa — Warum uns die Energie ausgeht#Spielraum für wen?\|Hartmut Rosa — Warum uns die Energie ausgeht]] | Wie schützen Institutionen vor Willkür: das Ermessen am Schalter (Hemker & Rink 2017, Bredtmann u. a. 2026), Härtefallklauseln (Venedig-Kommission 2021); Rosa als Stimme |
 
 ## Verbindungen
 

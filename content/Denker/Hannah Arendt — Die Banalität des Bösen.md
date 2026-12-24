@@ -413,6 +413,10 @@ Ob Arendts Satz über das Gehorchen Kant gerecht wird, prüft die Nachbesprechun
 
 Für Pieper dient alles Tun einem Schauen, das selbst kein Mittel mehr ist. Arendts Rangfolge steht dagegen: Bei ihr ist das Handeln zwischen Menschen das Höchste.
 
+### → [[Denker/Hartmut Rosa — Warum uns die Energie ausgeht#Der Bäcker hat an dem Tag kein Burnout|Hartmut Rosa — Warum uns die Energie ausgeht]]
+
+„Es bin nicht ich, das ist das Gesetz“: So fasst Rosa zusammen, was man von Menschen hört, die nur noch ausführen, weit entfernt von Arendts Gegenstand. Er fragt nicht nach der Schuld, die dabei verschwindet. Ihn beschäftigt, dass der Satz wohl auch den auszehrt, der ihn sagt.
+
 ---
 
 ## Weiterdenken
