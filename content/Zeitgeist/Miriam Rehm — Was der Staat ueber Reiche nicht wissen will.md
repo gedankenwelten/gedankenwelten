@@ -452,6 +452,10 @@ Dasselbe Karlsruher Verfahren, von der anderen Seite. Oetting rechnet am einzeln
 
 ### → [[DenkerVita/Miriam Rehm|Miriam Rehm — DenkerVita]]
 
+### → [[Winnie Byanyima — Ungleichheit bedroht die Demokratie]]
+
+Dieselbe Lücke, von Afrika aus gesehen: Ein Drittel des Geldes wohlhabender Afrikaner liege unversteuert im Ausland, sagt Winnie Byanyima. Auch das ist eine Schätzung, aus dem Grund, den Rehm erklärt.
+
 ---
 
 ## Weiterdenken

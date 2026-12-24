@@ -244,6 +244,10 @@ Sergey Lagodinsky, selbst Völkerrechtler, nennt den Irakkrieg den „Sündenfal
 
 Safferling teilt Kalecks Befund der Selektivität und Ambos’ Vorschlag eines EU-Sitzes im Sicherheitsrat, weist aber Carneys Schluss zurück, die regelbasierte Ordnung sei nur eine „Fiktion“.
 
+### → [[Matthias Goldmann — Die Oekonomie des Voelkerrechts|Matthias Goldmann — Die Ökonomie des Völkerrechts]]
+
+Goldmann fragt nach dem Boden unter der Ordnung, über die hier gestritten wird. Kalecks Forderung, auch in der Weltwirtschaft Vorrechte abzugeben, macht er zur Bedingung: Ohne materielle Gleichheit trage das Recht nicht.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

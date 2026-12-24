@@ -591,6 +591,10 @@ Hardins „Lifeboat Ethics“ (1974) gegen eine Welt-Nahrungsbank ist eine spät
 
 Der Einwand gegen die Vergesellschaftung, diesmal von einem Historiker, der die Rechte ebenfalls aufhalten will: Philipp Gassert fürchtet, dass radikale Lösungen keine Mehrheit finden. Die Podcasterin Jenny Günther hält dagegen, die Rechte gewinne erst recht, wenn man nichts tue.
 
+### → [[Matthias Goldmann — Die Oekonomie des Voelkerrechts|Matthias Goldmann — Die Ökonomie des Völkerrechts]]
+
+Goldmann nennt Weber als Gewährsfrau für Chinas Sonderweg und stellt ihre Frage zwischen den Staaten: welche Wirtschaft ein Recht braucht, das für alle gilt.
+
 ---
 
 ## Weiterdenken

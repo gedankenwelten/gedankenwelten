@@ -388,6 +388,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## G
 
+**[[DenkerVita/Matthias Goldmann|Matthias Goldmann]]** — Völkerrechtler an der EBS Universität und am Max-Planck-Institut in Heidelberg; forscht zu Staatsschulden, Kolonialunrecht und Völkerrecht; These: Recht braucht einen Träger, und der neue Boden heißt Gleichheit zwischen den Staaten (*International Law of Equals*)
+
 **[[DenkerVita/Philipp Gassert|Philipp Gassert]]** — Zeithistoriker (Universität Mannheim, *1965), transatlantische Beziehungen und Protestgeschichte; *Die bipolare Nation* (2026) liest die Widersprüche der USA seit 1776 als auch europäische
 
 **[[DenkerVita/Gregor Gysi|Gregor Gysi]]** — Rechtsanwalt und Politiker der Linken (*1948); verteidigte in der DDR Regimekritiker, übernahm 1989 die SED, eröffnete 2025 als Alterspräsident den Bundestag; Mehrheiten und Wahrheiten, Kompromiss, Ost-West
@@ -1037,6 +1039,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Monika Ruehl|Monika Rühl]]** — Romanistin und frühere Handelsdiplomatin des Bundes (Delegierte für Handelsverträge 2008), seit 2014 Vorsitzende der Geschäftsleitung von economiesuisse; die Schweiz als Wirtschaft ohne Macht in einer Welt der Willkür, Marktzugang auf drei Schienen (EU, Freihandel, USA), Regulierung ist oft hausgemacht
 
 **[[DenkerVita/Maja Riniker|Maja Riniker]]** — FDP-Politikerin (AG), 2019–2026 Nationalrätin in der Sicherheitspolitischen Kommission, Nationalratspräsidentin 2024/25, im Oktober 2026 in den Aargauer Regierungsrat gewählt; wer neutral sein will, muss sich verteidigen können
+
+**[[DenkerVita/Winnie Byanyima|Winnie Byanyima]]** — Flugzeugingenieurin und Politikerin aus Uganda, half Museveni an die Macht und wurde seine Kritikerin; leitete Oxfam International (2013–2019) und UNAIDS (2019–2026), Stimme gegen Ungleichheit und für Steuergerechtigkeit
 
 **[[DenkerVita/William Ruto|William Ruto]]** — Präsident Kenias seit 2022, promovierter Pflanzenökologe; wirbt für mehr Handel statt Hilfe und billigeres Kapital für Afrika, in seiner Amtszeit starben Dutzende Protestierende
 

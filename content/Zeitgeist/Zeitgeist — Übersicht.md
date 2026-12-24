@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*450 Notes — automatisch generiert · nach Thema sortiert*
+*452 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -269,6 +269,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Leonie Heims und Tim Stark — Who the fck is Agartha|Who the f#ck is Agartha? — Vom Vril-Roman zur rechtsextremen Meme-Welt]] — Ein Verschwörungsmythos reist 150 Jahre — vom viktorianischen Roman über Himmlers Pseudoforschung bis in den TikTok-Feed, wo der Witz die Tarnung der Ideologie ist.
 - [[Zeitgeist/taz Bundestalk — Wie viel Macht bleibt Trump nach den Midterms|Wie viel Macht bleibt Trump nach den Midterms?]] — Abgewählt ist nicht entmachtet: Am Tag nach dem demokratischen Erdrutsch fragt die taz-Runde, was ein Präsident noch kann, dem die Lust fehlt, aber nicht der Apparat.
 - [[Zeitgeist/Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft|Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft]] — Wer Verrohung nur am Täter erklärt, schützt die Strukturen, die sie hervorbringen. Heitmeyer fragt, was Markt, Vereinzelung, Netz und Krisen aus uns machen.
+- [[Zeitgeist/Winnie Byanyima — Ungleichheit bedroht die Demokratie|Winnie Byanyima — Ungleichheit bedroht die Demokratie]] — Vier Dollar am Tag in Myanmar, 500 Milliarden Dollar in Steueroasen: Winnie Byanyima rechnet vor, was Afrika entgeht, und stellt die Politik vor eine Wahl. Was davon trägt, acht Jahre später.
 - [[Zeitgeist/Yanis Varoufakis — Trump Has Lost Everything|Yanis Varoufakis — Trump Has Lost Everything]] — Trumps einziger Erfolg war, sich nicht in einen Nahostkrieg ziehen zu lassen – nun hat er es doch. Yanis Varoufakis über den Iran als Wendepunkt, über Gewalt und Schwellen.
 - [[Zeitgeist/Yonatan Zeigen — A Place For Us All|Yonatan Zeigen — A Place For Us All]] — Die Hamas ermordete am 7. Oktober seine Mutter. Yonatan Zeigen will danach mit einer jüdisch-arabischen Partei in die Knesset und sagt vorher, wann sie aufgeben würde. So kommt es.
 - [[Zeitgeist/ZAPP — Wie gross ist NIUS wirklich|ZAPP — Wie groß ist NIUS wirklich?]] — Julian Reichelt sagt, seine Sätze stünden in den Reden des Bundestags. Ein Reporter hat nachgesehen, und wir haben nachgezählt.
@@ -330,6 +331,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/auslandsjournal — Lassen wir Putin gewinnen|Lassen wir Putin gewinnen? — Ein Streit über Stärke]] — Ein Moderator, der zweimal den Anwalt der Gegenseite spielt, und zwei, die ihm widersprechen: Drei ZDF-Korrespondenten streiten, ob Europa aus Stärke verhandeln kann, solange es seine Stärke vor allem verkündet.
 - [[Zeitgeist/Maria Furtwaengler — Das Ende der Insekten|Maria Furtwängler — Das Ende der Insekten?]] — Drei Stunden Autobahn, fast kein Insekt auf der Scheibe. Maria Furtwängler sucht die Ursache und findet sie auf dem Acker — bei Bauern, die selbst nicht mehr weiterwissen.
 - [[Zeitgeist/Markus Reisner — Strasse von Hormus fragil|Markus Reisner — Lage an der Straße von Hormus ist fragil]] — Militärisch überlegen heißt nicht strategisch gewonnen. Markus Reisner zeigt, wie der Iran mit Schnellbooten und Minen die Straße von Hormus hält und das Patt zur Gefahr wird.
+- [[Zeitgeist/Matthias Goldmann — Die Oekonomie des Voelkerrechts|Matthias Goldmann — Die Ökonomie des Völkerrechts]] — Recht braucht einen Boden, auf dem es steht: Der Völkerrechtler Matthias Goldmann erklärt, warum die USA den Anker einziehen und warum er eine neue Grundlage nur in mehr Gleichheit sieht.
 - [[Zeitgeist/Max Blumenthal & Chris Hedges — Wie Israel Trump in den Krieg trieb|Max Blumenthal & Chris Hedges — Wie Israel Trump in den Krieg trieb]] — Für Max Blumenthal hat Israel Trump über Jahre in den Iran-Krieg gedrängt, mit Spendern, Beratern und Angst. Belegtes und Spekulatives liegen dicht beieinander; der Faktencheck trennt sie.
 - [[Zeitgeist/Michael Moss — Salz Zucker Fett|Michael Moss — Salz, Zucker, Fett]] — Ein Kriegsreporter geht in die Labore der Lebensmittelkonzerne und findet keine Verschwörung — nur Menschen, die Glückspunkte berechnen, und Aktionäre, die keinen Bissen weniger dulden.
 - [[Zeitgeist/MONITOR — Trumps Milliarden mit der Praesidentschaft|MONITOR — Wie die Trumps Milliarden mit der Präsidentschaft verdienen]] — 950 Millionen Dollar auf fallendes Öl, Minuten bevor Trump die Waffenruhe verkündet. MONITOR zeigt die Präsidentschaft als Geschäftsmodell, von Krypto bis Drohnen-Investments.

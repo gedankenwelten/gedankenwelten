@@ -279,6 +279,10 @@ Die Gegenprobe auf Sarrs Utopie. Orain beschreibt, wie Staatsbetriebe aus den Em
 
 Sarrs Hysterese-Begriff im Kleinformat: Ein Stigma aus den Dreißigern hält Eltern in Toronto davon ab, ihre Töchter in den Pan Yard zu lassen. Und ein Einwand gegen die Utopie aus eigenen Quellen — Trinidads Nationalinstrument wurde nicht aus dem Eigenen geschöpft, sondern aus den leeren Fässern der Ölindustrie, die das Land ausnahm. Umwidmung des Fremden als dritter Weg zwischen Nachahmung und Rückgriff.
 
+### → [[Winnie Byanyima — Ungleichheit bedroht die Demokratie]]
+
+Byanyima, 2018 Chefin von Oxfam International, fragt nach dem Geld für den eigenen Weg: Was den Staaten Afrikas an Steuern entgeht, müssen sie sich leihen oder schenken lassen. Sarrs Misstrauen gegen das Wort „Entwicklung“ teilt sie im Video nicht, das Ziel der Selbstbestimmung schon (unsere Einordnung).
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

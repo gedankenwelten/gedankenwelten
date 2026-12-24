@@ -2,8 +2,8 @@
 title: "Was kann das Völkerrecht?"
 date: 2026-10-05
 erstellt: 2026-10-05
-aktualisiert: 2026-12-23
-description: "Klare Normen, kaum Vollstreckung, ein Gericht, das seine eigenen Richter nicht schützen kann. Sieben offene Fragen: Schreckt das Völkerrecht ab, ist es Siegerjustiz, wer setzt es durch, wann ist es Völkermord, lässt er sich verhüten, hilft es, den Bruch zu benennen, und wann darf ein Staat zuerst schlagen?"
+aktualisiert: 2026-12-24
+description: "Klare Normen, kaum Vollstreckung, ein Gericht, das seine eigenen Richter nicht schützen kann. Acht offene Fragen: Schreckt das Völkerrecht ab, ist es Siegerjustiz, wer setzt es durch, wann ist es Völkermord, lässt er sich verhüten, hilft es, den Bruch zu benennen, wann darf ein Staat zuerst schlagen, und worauf ruht es?"
 raetsel: "Der Platz ist leer. Die Waage steht. Nur die Schatten bewegen sich."
 panorama-art: wachsend
 tags:
@@ -30,7 +30,7 @@ tags:
 </details>
 
 > [!abstract] Worum es geht
-> Klare Normen, kaum Vollstreckung, ein Gericht, das seine eigenen Richter nicht vor Sanktionen schützen kann. Seit Russland die Ukraine überfiel, die USA und Israel den Iran bombardieren und in Den Haag über Gaza verhandelt wird, heißt es oft, das Völkerrecht sei am Ende. Die einen halten es für ein Werkzeug der Starken, die anderen für das Einzige, was zwischen uns und dem Recht des Stärkeren steht. Dieses Panorama stellt sieben Fragen, an denen sich die Stimmen der Gedankenwelten reiben: ob das Völkerrecht überhaupt etwas bewirkt, ob es nur die Verlierer trifft, wer es durchsetzen soll, wenn die Mächtigsten es nicht wollen, wann ein Verbrechen Völkermord heißen darf, ob es sich verhüten lässt, bevor es geschieht, ob es hilft, einen Bruch beim Namen zu nennen, und wann ein Staat zuerst schlagen darf. Zu jeder Frage der Stand der Forschung, wo es einen gibt.
+> Klare Normen, kaum Vollstreckung, ein Gericht, das seine eigenen Richter nicht vor Sanktionen schützen kann. Seit Russland die Ukraine überfiel, die USA und Israel den Iran bombardieren und in Den Haag über Gaza verhandelt wird, heißt es oft, das Völkerrecht sei am Ende. Die einen halten es für ein Werkzeug der Starken, die anderen für das Einzige, was zwischen uns und dem Recht des Stärkeren steht. Dieses Panorama stellt acht Fragen, an denen sich die Stimmen der Gedankenwelten reiben: ob das Völkerrecht überhaupt etwas bewirkt, ob es nur die Verlierer trifft, wer es durchsetzen soll, wenn die Mächtigsten es nicht wollen, wann ein Verbrechen Völkermord heißen darf, ob es sich verhüten lässt, bevor es geschieht, ob es hilft, einen Bruch beim Namen zu nennen, wann ein Staat zuerst schlagen darf, und worauf dieses Recht ruht, wenn die Macht, die es trug, nicht mehr will. Zu jeder Frage der Stand der Forschung, wo es einen gibt.
 
 > [!info] Ein wachsendes Panorama
 > Die meisten Panoramen sind Momentaufnahmen. Dieses wächst: Wenn eine Note in ihrer *Nachbesprechung* eine dieser Fragen vertieft, kommt ihre Stimme hierher, und was sie an Forschung mitbringt, auch. Die erste war [[Christoph Safferling — Nuernberg und die Ohnmacht des Voelkerrechts|Christoph Safferling bei Jung & Naiv]] im Oktober 2026. Unten steht, welche Notes seither dazukamen.
@@ -277,6 +277,29 @@ Im Fall Iran 2026 beriefen sich die USA am Ende nicht auf die Unmittelbarkeit. I
 
 ---
 
+## Worauf ruht es?
+
+Im Januar 2026 verfügte Washington den Rückzug aus 66 internationalen Organisationen und Verträgen ([Weißes Haus](https://www.whitehouse.gov/presidential-actions/2026/01/withdrawing-the-united-states-from-international-organizations-conventions-and-treaties-that-are-contrary-to-the-interests-of-the-united-states/)). Die Sicherheitsstrategie vom Vorjahr sagt, die Zeit sei vorbei, in der die USA die Weltordnung „like Atlas“ stützten ([NSS 2025, S. 12](https://www.whitehouse.gov/wp-content/uploads/2025/12/2025-National-Security-Strategy.pdf)). Bricht das Recht zusammen, wenn sein stärkster Träger geht? Die Theorie der hegemonialen Stabilität legt es nahe. Duncan Snidal hielt schon 1985 dagegen, dass der Niedergang einer Vormacht zu einem besseren und gerechteren Ergebnis führen kann ([Snidal 1985](https://doi.org/10.1017/s002081830002703x), Modellrechnung). Normen überstehen viel Nichtbefolgung ([Percy & Sandholtz 2022](https://doi.org/10.1177/13540661221126018), vier Fälle).
+
+Manches entstand und entsteht ohne die Vormacht. Das Statut des Strafgerichtshofs nahmen 120 Staaten an, gegen die Stimme der USA. Das Abkommen zum Schutz der Hohen See trat zehn Tage nach der Rückzugsverfügung in Kraft ([UN](https://www.un.org/bbnjagreement/en)). Und 62 Mitglieder der Welthandelsorganisation haben sich einen Ersatz für das lahmgelegte Berufungsgericht gebaut ([EU-Kommission, 09.09.2026](https://policy.trade.ec.europa.eu/news/eu-welcomes-cambodia-wto-appeal-arrangement-2026-09-09_en)); bis März 2026 hatte er zwei Berufungen entschieden ([WTO](https://www.wto.org/english/news_e/news26_e/mc14_28mar26_350_e.htm)). Beim Gewaltverbot kennen wir kein solches Beispiel.
+
+Die zweite Antwort sucht den Boden in der Wirtschaft. Sie hat Gewicht und Lücken: Die Unternehmenskonzentration in den USA wuchs das ganze letzte Jahrhundert hindurch ([Kwon, Ma & Zimmermann 2024](https://doi.org/10.1257/aer.20220621), Langzeitdaten), auch während das Regelwerk entstand, und erklärt den Umschwung darum nicht allein. Die dritte sucht ihn im Süden: Den Durchbruch der Menschenrechte sieht der Historiker Steven Jensen in den Sechzigern, angeführt von Jamaika, Liberia, Ghana und den Philippinen ([Jensen 2016](https://doi.org/10.1017/CBO9781316282571), Monografie). Samuel Moyn datiert ihn auf die Siebziger und fragt, warum er mit wachsender Ungleichheit zusammenfiel (→ [[Matthias Goldmann — Die Oekonomie des Voelkerrechts#Kamen die Menschenrechte mit dem Markt?|Nachbesprechung]]).
+
+**Die Stimmen**
+
+- **[[Matthias Goldmann — Die Oekonomie des Voelkerrechts#Im Schlepptau der Interessen|Matthias Goldmann]]:** Auf der Macht. Universelle Gedanken setzten sich meist nur „im Schlepptau von wichtigen Interessen“ durch; nun brauche das Recht einen neuen Boden, und das sei materielle Gleichheit zwischen den Staaten.
+- **[[WDR Europaforum — Out of order Voelkerrecht#Ambos Völkerrecht ist Eigeninteresse, kein Idealismus|Kai Ambos]]:** Auf dem Eigeninteresse der Schwächeren. Das Gewaltverbot schützt sie, und Deutschland gehört dazu; eine Welt des Stärkeren nützt nur den USA und China.
+- **[[Christoph Safferling — Nuernberg und die Ohnmacht des Voelkerrechts#Fiktion oder Recht Carney und der Sicherheitsrat|Christoph Safferling]]:** Auf der Erfahrung von 1945. Es sei keine Fiktion, sondern „tatsächlich ein Rechtssystem“, und wenn die Gründer sich verabschieden, sollten die anderen umso mehr darauf bestehen.
+- **[[WDR Europaforum — Out of order Voelkerrecht#Jaff Die Welt war für 85 % der Menschheit nie in Ordnung|Sham Jaff]]:** Lange auf einer Auslassung. Die Ordnung nach 1945 galt neben fortgesetzten Kolonialkriegen, für die meisten Menschen war sie nie in Ordnung.
+- **[[WDR Europaforum — Out of order Voelkerrecht#Reform Wer soll anfangen, wenn nicht Europa?|Wolfgang Kaleck]]:** Auf der Bereitschaft zum Verzicht. Wer mit Afrika, Asien und Lateinamerika ernsthaft reden will, muss Vorrechte abgeben, auch in der Weltwirtschaft.
+- **[[Vijay Prashad — Marxismus als Methode#„Eine großartige Idee" — das Völkerrecht|Vijay Prashad]]:** Auf der Charta selbst, weil sie ein Vertrag ist. Gebrochen werde sie ständig, nur nicht von Sambia, Simbabwe oder Jamaika.
+- **[[Arnaud Orain — Kapitalismus der Endlichkeit#Fünf Jahrhunderte Pendel|Arnaud Orain]]:** Auf einer Phase. Offene Märkte unter einer Vormacht und geschlossene Reiche wechseln sich seit Jahrhunderten ab, der jüngste Bruch liege in den 2010er Jahren.
+
+> [!question] Die Reibung
+> Goldmann sagt, ohne Gleichheit trägt es nicht. Ambos sagt, die Schwächeren brauchen es und müssen es darum schützen. Safferling besteht darauf, dass es gilt, gleich wer es trägt. *Wenn morgen ein kleiner Staat überfallen wird, welcher dieser drei Sätze bringt ihm Hilfe? Und wenn erst die Gleichheit kommen muss: Was gilt bis dahin?*
+
+---
+
 ## Nachbesprechungen, die hierher führen
 
 | Datum | Note | vertieft |
@@ -293,6 +316,7 @@ Im Fall Iran 2026 beriefen sich die USA am Ende nicht auf die Unmittelbarkeit. I
 | 10.12.2026 | [[MONITOR — Irankrieg und das Ende des Völkerrechts#Nachbesprechung\|MONITOR — Irankrieg und das Ende des Völkerrechts]] | Zwei neue Fragen. *Hilft es, den Bruch zu benennen?*: Merz' Wortlaut, Baerbock, Sánchez/Macron/Starmer, Res. 2817, GIGA-Umfrage; Hafner-Burton 2008, Zhou u. a. 2022, Terman & Voeten 2017, Deitelhoff & Zimmermann 2018, Panke & Petersohn 2011, Percy & Sandholtz 2022, Schmidt & Sikkink 2019, Eisentraut 2024, Lawson & Zarakol 2023. *Wann darf ein Staat zuerst schlagen?*: Caroline, Osirak/Res. 487, NSS 2002, Chatham House (Wilmshurst 2006), Braut-Hegghammer 2011, US-Brief und State-Department-Memo 2026, Herdegen |
 | 20.12.2026 | [[Kai Ambos — Gaza, Sudan, Myanmar und der Genozid#Nachbesprechung\|Kai Ambos — Gaza, Sudan, Myanmar und der Genozid]] | *Wann ist es Völkermord?*: das Myanmar-Urteil in Ambos' eigener Besprechung (Just Security), Mehrheit und Sondervotum, Milanovic, Cohen & Shany, Heller; die deutsche Erklärung und der Verzicht auf die Intervention für Israel. *Lässt sich Völkermord verhüten?*: Sudan, El Fascher und der Bericht der UN-Mission (A/HRC/61/77), „markers of genocide“, Kushayb-Urteil ohne Völkermord |
 | 23.12.2026 | [[Karl-Otto Zentel und Anica Heinlein — Nothilfe und Gaza#Reden oder schweigen\|Karl-Otto Zentel und Anica Heinlein — Nothilfe und Gaza]] | Hilft es, den Bruch zu benennen? Die Helfer zwischen Zugang und Zeugnis: Humanitarian Outcomes 2024, Sudan 2009, Registrierungen in Gaza 2026, IKRK 1942 und die vier Bedingungen von 2005, Ärzte ohne Grenzen (Brauman 2012), Äthiopien 1985 · Heinlein und Royle als Stimmen |
+| 24.12.2026 | [[Matthias Goldmann — Die Oekonomie des Voelkerrechts#Nachbesprechung\|Matthias Goldmann — Die Ökonomie des Völkerrechts]] | Neue Frage *Worauf ruht es?*: hegemoniale Stabilität (Snidal 1985), Percy & Sandholtz 2022, Recht ohne die Vormacht (Strafgerichtshof, Hochseeabkommen, Ersatz für das WTO-Berufungsgericht), Kwon u. a. 2024, Menschenrechte und Markt (Moyn, Jensen 2016, Goldmann 2021) |
 ---
 
 ## Verbindungen

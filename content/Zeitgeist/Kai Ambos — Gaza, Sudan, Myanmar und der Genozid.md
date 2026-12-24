@@ -393,6 +393,10 @@ Die Spur misst, ob das Recht im Fall Gaza vertagt wird, bis niemand mehr hinsieh
 
 Der SPD-Politiker Michael Roth ärgert sich, der Begriff Genozid werde „einfach mal so rausgerotzt“. Ambos' Trennung von Tat und Absicht zeigt, was dieser Ärger trifft: so unsere Einschätzung, die Parole, nicht die Frage, die vor Gericht liegt.
 
+### → [[Matthias Goldmann — Die Oekonomie des Voelkerrechts|Matthias Goldmann — Die Ökonomie des Völkerrechts]]
+
+Im Mai 2026 wollte Goldmann das Myanmar-Urteil abwarten, bevor er weiterredet, und hielt ein Völkermord-Urteil zu Gaza für zunehmend wahrscheinlich. Ambos liest das Urteil hier und kommt zu einer ähnlichen Erwartung.
+
 ---
 
 ## Weiterdenken

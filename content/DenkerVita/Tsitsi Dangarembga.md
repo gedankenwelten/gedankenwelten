@@ -86,6 +86,7 @@ Dangarembga steht **links-emanzipatorisch, antikolonial und feministisch** — v
 - **[[DenkerVita/Achille Mbembe|Achille Mbembe]]** — geteilte Diagnose des Kolonialismus als fortlebender Infrastruktur und Ubuntu als Gegenbegriff; Mbembe visionär-planetar, Dangarembga anti-utopisch und praktisch.
 - **[[DenkerVita/Christoph Butterwegge|Christoph Butterwegge]]** — Armut als hergestelltes, funktionales Produkt statt Naturzustand — bei ihr als koloniale Waffe radikalisiert.
 
+- **[[DenkerVita/Winnie Byanyima|Winnie Byanyima]]** — beide sahen Befreier an die Macht kommen und wurden enttäuscht, in Simbabwe und in Uganda; Byanyima hatte selbst zu ihnen gehört (unsere Parallele).
 - [[DenkerVita/Micere Mugo|Mĩcere Gĩthae Mũgo]] — Die kenianische Dichterin lehrte ab 1984 an der University of Zimbabwe und wurde Bürgerin Simbabwes; ihr Beispiel für Utu/Ubuntu ist ein Gruß der Shona, „Mir geht es nur gut, wenn es dir gut geht“, nahe an Dangarembgas Frage, wie wir gemeinsam Wohlsein schaffen.
 
 ---

@@ -534,6 +534,10 @@ Die „kühle Liberale“, von der Steinke spricht, im Gespräch mit Michel Frie
 
 Ambos, auf den Steinke sich bei der hohen Hürde beruft, hält das Myanmar-Urteil beim Beweis der Absicht für flexibler und teilt Steinkes Linie beim Existenzrecht: kein Sondergesetz für einen einzelnen Staat.
 
+### → [[Matthias Goldmann — Die Oekonomie des Voelkerrechts|Matthias Goldmann — Die Ökonomie des Völkerrechts]]
+
+Auch Goldmann erwartet, dass der hessische Entwurf zum Existenzrecht Israels in Karlsruhe scheitert. Er liest ihn als autoritären Reflex, Steinke sieht in dem Beharren dahinter trotzdem „schon was Wertvolles“.
+
 ---
 
 ## Weiterdenken

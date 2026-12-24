@@ -495,6 +495,10 @@ Ambos zum Myanmar-Urteil: Die Pflicht zur Verhütung, auf die Safferling die Gaz
 
 Einer der jungen Staatsanwälte erzählt selbst. Gerhard Wiese war für das Auschwitz-Verfahren zuständig, bis der Bundesgerichtshof im Februar 1969 die Beihilfe-Theorie der Ankläger verwarf, drei Monate vor der Entscheidung zur kalten Verjährung.
 
+### → [[Matthias Goldmann — Die Oekonomie des Voelkerrechts|Matthias Goldmann — Die Ökonomie des Völkerrechts]]
+
+Safferling besteht darauf, dass das Völkerrecht ein Rechtssystem ist, gleich wer es bricht. Goldmann fragt, wer es trägt, wenn die USA nicht mehr wollen, und sucht den neuen Boden in der Gleichheit der Staaten.
+
 ---
 
 ## Weiterdenken

@@ -350,6 +350,10 @@ Ein Kandidat für das fehlende dritte Wort ist das Commoning des Ökonomen Johan
 
 Kehnel erzählt die niederländische Blüte des 17. Jahrhunderts vom Wind her. Unsere Note legt die Ostindische Kompanie und die Banda-Inseln daneben, die andere Hälfte derselben Epoche, von der Orain ausgeht.
 
+### → [[Matthias Goldmann — Die Oekonomie des Voelkerrechts|Matthias Goldmann — Die Ökonomie des Völkerrechts]]
+
+Der Völkerrechtler beschreibt denselben Umschwung vom Recht her. Bei Orain endet die offene Phase, weil die Sieger von gestern schlechte Verlierer sind; bei Goldmann, weil die größten Firmen keine Regeln mehr brauchen.
+
 ---
 
 ## Weiterdenken

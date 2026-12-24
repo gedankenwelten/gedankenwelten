@@ -327,6 +327,10 @@ Auch Sergey Lagodinsky verwirft die „Multipolarität“, aus der Gegenrichtung
 
 Die Kerala-Geschichte hat in Bangladesch ein Gegenstück: Das bloße Testen und Markieren der Brunnen schützte in einem Gebiet etwa 130.000 Menschen für weniger als einen Dollar pro Kopf, teure staatliche Tiefbrunnen erreichten kaum 7.000. Auf dem Fischmarkt fragt Fraser zurück, womit man den Fisch waschen solle, wenn das Wasser verseucht ist, dieselbe Wendung von der Einsicht der Betroffenen zu dem, was ihnen fehlt. Die Brücke ist unsere.
 
+### → [[Matthias Goldmann — Die Oekonomie des Voelkerrechts|Matthias Goldmann — Die Ökonomie des Völkerrechts]]
+
+Auch Goldmann verteidigt das Völkerrecht von links, setzt aber auf ein Bündnis der Mittelmächte mit Europa. Prashad traut Europa diese Rolle nicht zu.
+
 ---
 
 ## Weiterdenken

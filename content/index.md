@@ -40,11 +40,11 @@ Die Gedankenwelten (luc)
 >
 > Eine Zahl ohne ihren Weg sagt nichts: Mai Thi Nguyen-Kim erzählt, wie man einer Studie zuhört, warum Fakten nötig sind und doch selten jemanden bewegen.
 
-> **23.12.** — [[Zeitgeist/Justus Bender — Deutschland 2033|Justus Bender — Deutschland 2033]]
+> **24.12.** — [[Zeitgeist/Matthias Goldmann — Die Oekonomie des Voelkerrechts|Matthias Goldmann — Die Ökonomie des Völkerrechts]]
 >
-> Ein Journalist rechnet vor, wie die AfD Deutschland regieren könnte. Das meiste daran geschieht so leise, dass man nebenbei picknicken kann.
+> Recht braucht einen Boden, auf dem es steht: Der Völkerrechtler Matthias Goldmann erklärt, warum die USA den Anker einziehen und warum er eine neue Grundlage nur in mehr Gleichheit sieht.
 
-> → *37 weitere in* [[Zeitgeist]]
+> → *39 weitere in* [[Zeitgeist]]
 
 ### Denker
 

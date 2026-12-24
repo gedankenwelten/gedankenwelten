@@ -6,6 +6,17 @@ tags:
   - links
 ---
 
+## Matthias Goldmann — Die Ökonomie des Völkerrechts (Jacobin Talks, 2026)
+
+| | |
+|---|---|
+| **Gespräch** | [Die Ökonomie des Völkerrechts](https://www.youtube.com/watch?v=y4i_zdRgXLg) (Jacobin Magazin, 29.05.2026, 49 Min.) |
+| **Aufsatz** | [International Law of Equals](https://verfassungsblog.de/international-law-of-equals/) (Verfassungsblog, 03.03.2026) |
+| **Dokumente** | [US-Sicherheitsstrategie 2025](https://www.whitehouse.gov/wp-content/uploads/2025/12/2025-National-Security-Strategy.pdf) · [BVerfG 2 BvR 1626/25](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2026/02/rk20260203_2bvr162625.html) |
+| **Forschung** | [Snidal 1985](https://doi.org/10.1017/s002081830002703x) · [Kwon u. a. 2024](https://doi.org/10.1257/aer.20220621) · [Irwin 2024](https://doi.org/10.1093/wbro/lkae003) · [Jensen 2016](https://doi.org/10.1017/CBO9781316282571) |
+| **Notiz** | [[Zeitgeist/Matthias Goldmann — Die Oekonomie des Voelkerrechts]] · [[DenkerVita/Matthias Goldmann]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Goldmann_Oekonomie_des_Voelkerrechts_Transkript.txt` |
+
 ## Nina Banks über Sadie Alexander — Wessen Arbeit zählt? (INET, 2018)
 
 | | |
@@ -15,6 +26,16 @@ tags:
 | **Forschung** | [Frymer & Grumbach 2021](https://doi.org/10.1111/ajps.12537) · [Couch & Fairlie 2010](https://doi.org/10.1353/dem.0.0086) · [Derenoncourt & Montialoux 2021](https://doi.org/10.1093/qje/qjaa031) · [Kasy & Lehner 2023](https://doi.org/10.31235/osf.io/cd25u) |
 | **Notiz** | [[Denker/Nina Banks — Sadie Alexander]] · [[DenkerVita/Sadie Alexander]] · [[DenkerVita/Nina Banks]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Banks_Sadie_Alexander_Transkript.txt` |
+
+## Winnie Byanyima — Ungleichheit bedroht die Demokratie (INET, 2018)
+
+| | |
+|---|---|
+| **Video** | [Global Inequality is a Threat to Democracy](https://www.youtube.com/watch?v=4hSlqBrAKF8) (Institute for New Economic Thinking, 29.08.2018, 11 Min., Englisch) |
+| **Berichte** | [Oxfam 2016](https://www-cdn.oxfam.org/s3fs-public/file_attachments/bp210-economy-one-percent-tax-havens-180116-en_0.pdf) · [Oxfam 2015, Myanmar](https://www-cdn.oxfam.org/s3fs-public/file_attachments/bp209-made-in-myanmar-garment-workers-091215-en_0.pdf) · [EU Tax Observatory 2024](https://taxobservatory.eu/www-site/uploads/2026/04/global_tax_evasion_report_24.pdf) · [UNEP 2026](https://www.unep.org/en/publications/report/adaptation-gap-report-2026) |
+| **Forschung** | [Rau & Stokes 2024](https://doi.org/10.1073/pnas.2422543121) · [Scheve & Stasavage 2017](https://doi.org/10.1146/annurev-polisci-061014-101840) · [Palacios-López u. a. 2017](https://doi.org/10.1016/j.foodpol.2016.09.017) · [Campbell 2013 zum Brandeis-Zitat](https://greenbag.org/v16n3/v16n3_articles_campbell.pdf) |
+| **Notiz** | [[Zeitgeist/Winnie Byanyima — Ungleichheit bedroht die Demokratie]] · [[DenkerVita/Winnie Byanyima]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Byanyima_Global_Inequality_Transkript.txt` |
 
 ## Philipp Hübl — Moral und Empörung (Hotel Matze, 2025)
 

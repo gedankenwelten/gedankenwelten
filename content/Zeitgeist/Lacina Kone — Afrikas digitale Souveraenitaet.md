@@ -276,6 +276,10 @@ Das wachsende Panorama zur KI führt diese Note als Stimme unter „Wessen Werte
 
 Dieselbe Lücke, ohne Maschine beantwortet: Wo Koné auf KI-gestützte Triage im Dorf setzt, bringt der südafrikanische Gesundheitszug Phelophepa Behandlung, Studierende und eine Brillenwerkstatt an siebzig Orte im Jahr, selten öfter als alle zwei Jahre an denselben. Beide Antworten zeigen, wie weit der Weg zum nächsten Arzt ist (unsere Einordnung).
 
+### → [[Winnie Byanyima — Ungleichheit bedroht die Demokratie]]
+
+Acht Jahre vor Koné verlangt Winnie Byanyima denselben Sprung, von der Landwirtschaft direkt in eine Wirtschaft des Wissens. Bei ihr beginnt er mit der Steuer, aus der die Schule bezahlt wird.
+
 ---
 
 ## Weiterdenken

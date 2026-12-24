@@ -9,6 +9,9 @@ tags: [meta]
 ## Nina Banks
 **Status:** ✓ Vollanalyse → [[DenkerVita/Nina Banks]]
 
+## Winnie Byanyima
+**Status:** ✓ Vollanalyse → [[DenkerVita/Winnie Byanyima]]
+
 ## Imran Ahmed
 **Status:** ✓ Vollanalyse → [[DenkerVita/Imran Ahmed]]
 
@@ -2180,3 +2183,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Philipp Hübl
 **Status:** ✓ Vollanalyse → [[DenkerVita/Philipp Hübl]]
+
+## Matthias Goldmann
+**Status:** ✓ Vollanalyse → [[DenkerVita/Matthias Goldmann]]

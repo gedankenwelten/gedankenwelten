@@ -313,6 +313,10 @@ Dangarembga findet das Rassendenken schon bei Kant. Die Note über seinen Aufkl�
 
 Ein „Seid wie wir“ hört auch die japanische Soziologin Chizuko Ueno, bei ihr kommt es von den Männern, und sie lehnt es ab. Wo Dangarembga selbst den Status eines Patriarchen hat, warnt Ueno, ein Tausch der Plätze lasse die Rangordnung stehen (unsere Gegenüberstellung).
 
+### → [[Winnie Byanyima — Ungleichheit bedroht die Demokratie]]
+
+Die Uganderin Winnie Byanyima gehörte selbst zu den Befreiern, die 1986 an die Macht kamen, und hält ihnen heute Korruption und Unterdrückung vor. Dangarembga beschreibt an Simbabwe, wie Befreier eine Struktur übernehmen, die zum Abschöpfen gebaut war (unsere Gegenüberstellung).
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte
