@@ -165,7 +165,7 @@ Eine Leerstelle anderer Art betrifft die Toten der Kolonialzeit. Den Völkermord
 - **[[Stefan Creuzberger — Geschichtspolitik Deutschland und Russland#Was noch nicht angekommen ist|Stefan Creuzberger]]:** Das Bewusstsein für 27 Millionen sowjetische Tote soll auf Dauer dem für die sechs Millionen ermordeten Juden „vergleichbar“ werden; der Krieg gegen die Ukraine entbinde davon nicht.
 - **[[Georgine Kellermann — Der lange Weg zu mir selbst|Gwendolyn Ann Smith]]** (zitiert): Ein Gedenktag kann aus dem Vergessen entstehen. Drei Jahre nach dem Mord an Chanelle Pickett erinnerte sich kaum noch jemand an sie, „in so kurzer Zeit schon vergessen“; seit 1999 werden jeden 20. November die Namen der getöteten trans Menschen gelesen.
 
-<details><summary>Weitere Stimmen (6)</summary>
+<details><summary>Weitere Stimmen (7)</summary>
 
 - **[[Jens-Christian Wagner — Buchenwald und deutsche Erinnerung#Geschichtsrevisionismus Die Mechanik der Umdeutung|Sascha Schlösser]]** (zitiert): Am Tag der Befreiung Buchenwalds solle man lieber der „blutjungen“ Gefallenen von Gispersleben gedenken, die zum größten Teil der Waffen-SS angehörten.
 - **[[Jens-Christian Wagner — Buchenwald und deutsche Erinnerung#Die Entlastungserzählungen — Ost, West und der Mythos vom Befehlsnotstand|Jens-Christian Wagner]]:** Die Bundesrepublik erzählte von der „kleinen Clique“ und vom Befehlsnotstand und pflegte daneben ihren eigenen Opferdiskurs: Luftkrieg, Flucht, Vertreibung, Teilung.
@@ -176,6 +176,8 @@ Eine Leerstelle anderer Art betrifft die Toten der Kolonialzeit. Den Völkermord
 - **[[Irina Scherbakowa — Der lange Schatten des Stalinismus#Kruste und Schaum: die Geschichtspolitik|Irina Scherbakowa]]:** Auch Russland hat seine Lücke: Nach dem Preis des Sieges, nach Kriegsgefangenen, Zwangsarbeitern und deportierten Völkern wurde nicht gefragt.
 
 - **[[Benjamin Zachariah und Lutz Raphael — Das postkoloniale Volk#Wessen Tote werden erinnert?|Lutz Raphael]]** (über Benjamin Zachariahs Buch): Wo Zugehörigkeit am richtigen Passwort hängt, gibt es ein Opfervolk und ein Tätervolk; die Deutschen kennten das Wort. Ein Bekenntnis entscheidet, wer mitreden darf, auch im deutschen Erinnerungsstreit, so unsere Nachbesprechung.
+
+- **[[Denker/Benjamin Schramm — Das gesellschaftliche Unbewusste#Verdrängt oder nie gelernt?|Benjamin Schramm]]:** Er stieß erst als Erwachsener auf die 14 Millionen toten Zivilisten der Sowjetunion und sieht darin ein Stück gesellschaftliche Verdrängung im Sinne Erich Fromms. Ob es heute noch Verdrängung ist oder schon Nichtwissen, fragt unsere Nachbesprechung.
 
 </details>
 
@@ -235,6 +237,7 @@ Beides zugleich, den Nutzen für die Gemeinschaft und die Last für die Einzelne
 | 22.12.2026 | [[Yonatan Zeigen — A Place For Us All#Was bewirkt gemeinsames Trauern?\|Yonatan Zeigen — A Place For Us All]] | Versöhnt die Wahrheit? Sierra Leone im Feldexperiment (Cilliers u. a. 2016: mehr Vergebung, mehr seelische Last); gemeinsame Gedenkfeier und Parents Circle (Shnabel u. a. 2018, Braun-Lewensohn & Kitain 2016) · neu Zeigen |
 | 23.12.2026 | [[Zeitgeist/Philipp Gassert — Die bipolare Nation#Wem gehört 1776?\|Philipp Gassert — Die bipolare Nation]] | Was kann eine Regierung ändern? Der erste US-Fall: Nationalparks (57 Stücke, Berufungsgericht Juli 2026), President's House in Philadelphia, Smithsonian-Bericht; 1619 Project (Harris); More in Common 2022 · neu Gassert, Clüver Ashbrook |
 | 24.12.2026 | [[Zeitgeist/Shida Bazyar und Ronen Steinke — Ist der Rechtsruck eine Entscheidung#Was macht die Karte mit einer Familie?\|Shida Bazyar und Ronen Steinke — Ist der Rechtsruck eine Entscheidung?]] | Schützt Erinnerung? Die NSDAP-Kartei am Familientisch: Anfragen beim Bundesarchiv 2026, Täter in der eigenen Familie (Rees u. a. 2021), gelungene Aufarbeitung als Entlastung (Kazarovytska u. a. 2022) |
+| 24.12.2026 | [[Denker/Benjamin Schramm — Das gesellschaftliche Unbewusste#Verdrängt oder nie gelernt?\|Benjamin Schramm — Das gesellschaftliche Unbewusste]] | Wessen Tote werden erinnert? Die sowjetischen Toten mit Fromm gelesen: Gaucks „Erinnerungsschatten“ (2015), MEMO IV 2021, und der Unterschied zwischen Verdrängen und Nichtwissen |
 
 ---
 

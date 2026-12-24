@@ -370,6 +370,10 @@ Eine junge Schafbäuerin verdient kaum siebenhundert Euro im Monat und nennt sic
 
 Vier Jahre vorher erklärt Fromm die Verdrängung im Radio am Einzelnen: ein Kollege, der zur Begrüßung „Auf Wiedersehen“ sagt, ein Vater, der aus Liebe zu prügeln glaubt. Dort steht auch, wie Menschen sich wehren, wenn man sie darauf hinweist.
 
+### → [[Denker/Benjamin Schramm — Das gesellschaftliche Unbewusste#Drei Siebe|Benjamin Schramm — Das gesellschaftliche Unbewusste]]
+
+Wie die kollektive Verdrängung arbeitet, die Fromm hier nur an Beispielen zeigt: Sprache, Logik und Tabus sieben aus, was eine Gesellschaft bemerken darf. Schramm geht dafür zu Fromms Texten von 1960 und 1962 zurück.
+
 ---
 
 ## Weiterdenken

@@ -130,6 +130,7 @@ Politisch tätig ist er vor allem in der Friedensbewegung: SANE 1957, der Kampf 
 - [[Panorama/Wie werden gewoehnliche Menschen zu Taetern|Wie werden gewöhnliche Menschen zu Tätern?]] — als Stimme in drei Fragen, vom autoritären Charakter bis zur rationalen Autorität
 - [[Panorama/Warum waehlen Menschen Autoritaere|Warum wählen Menschen Autoritäre?]] — die Kleinbürgerthese, an den Wahldaten gemessen
 - [[Panorama/Was macht Schule mit uns|Was macht Schule mit uns?]] — rationale Autorität als das, was schützt
+- [[Denker/Benjamin Schramm — Das gesellschaftliche Unbewusste|Benjamin Schramm — Das gesellschaftliche Unbewusste]] — die drei gesellschaftlichen Filter, an Fromms Aufsatz von 1960 nachgelesen, und die Angst, aus der Menschlichkeit zu fallen
 - [[Amlinger und Nachtwey — Zerstoerungslust demokratischer Faschismus|Amlinger & Nachtwey — Zerstörungslust]] — Fromms „Destruktivität ist das Ergebnis ungelebten Lebens“ als Gegenwartssoziologie
 - [[Matthias Quent und Maja Goepel — Extremismus NEU DENKEN|Quent & Göpel — Extremismus NEU DENKEN]] — Quents Ohnmachts-Konzept, auf Fromm gebaut
 - [[Gedanken/Architekten des Lebendigen — Systeme die dem Leben dienen|Architekten des Lebendigen]] — der Sein-Modus als Bauprinzip (Luc)

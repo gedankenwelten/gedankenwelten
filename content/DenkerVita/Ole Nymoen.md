@@ -103,6 +103,7 @@ Mitzudenken ist der Einwand, den er in derselben Reportage im Hörsaalgebäude z
 
 **Erwähnt in:**
 
+- [[Denker/Benjamin Schramm — Das gesellschaftliche Unbewusste#Was in der Talkshow wirklich gesagt wird|Benjamin Schramm — Das gesellschaftliche Unbewusste]] — der Auftritt bei *Markus Lanz* am 04.03.2026, genau nachgelesen
 - [[DenkerVita/Wolfgang M. Schmitt|Wolfgang M. Schmitt]] — Co-Host von *Wohlstand für Alle*, Co-Autor zweier Bücher
 - [[DenkerVita/Marina Weisband|Marina Weisband]] — Streitgespräch bei *Bosetti Late Night*, März 2025
 - [[DenkerVita/Andrey Gurkov|Andrey Gurkov]] — saß mit ihm bei *Markus Lanz* am 23.07.2025

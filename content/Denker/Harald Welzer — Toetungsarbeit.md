@@ -330,6 +330,9 @@ Der Journalist Justus Bender erzählt von einem Deutschland, in dem die Grundord
 
 2026 kann jeder in der NSDAP-Kartei nach dem Großvater suchen. Shida Bazyar fürchtet, dass das vor allem der Entlastung dient, Ronen Steinke sieht darin einen Anfang. Welzers Familiengespräche zeigen, wie leicht aus dem einen das andere wird.
 
+### → [[Denker/Benjamin Schramm — Das gesellschaftliche Unbewusste#Warum wir sieben|Benjamin Schramm — Das gesellschaftliche Unbewusste]]
+
+Erich Fromm hielt das Bedürfnis, zur Gruppe zu gehören, meistens sogar für stärker als den Wunsch zu überleben. Józefów liest sich wie eine Probe darauf, mit einem Unterschied: Welzers Männer wussten, was sie taten.
 
 ---
 

@@ -6,6 +6,16 @@ tags:
   - links
 ---
 
+## Benjamin Schramm — Das gesellschaftliche Unbewusste (Erich-Fromm-Gesellschaft 2026)
+
+| | |
+|---|---|
+| **Vortrag** | [Benjamin Schramm: Das gesellschaftliche Unbewusste](https://www.youtube.com/watch?v=QuI8mbbEGd8) (Jahrestagung „Pathologie der Normalität“, Mai 2026, 48 Min.) |
+| **Gezeigter Ausschnitt** | [Markus Lanz vom 04.03.2026](https://www.youtube.com/watch?v=_qyEIFJPwNA) |
+| **Fromm im Original** | [„Psychoanalysis and Zen Buddhism“, 1960](https://archive.org/details/dli.ernet.506185) |
+| **Zum Nachprüfen** | [Ünal u. a. 2016](https://doi.org/10.1016/j.jml.2015.10.009) · [Miyamoto u. a. 2010](https://doi.org/10.1037/a0018430) · [Matthes u. a. 2018](https://doi.org/10.1177/0093650217745429) · [Brandt 2013](https://doi.org/10.1037/a0031751) · [MDR, Wem gehört der Osten?](https://reportage.mdr.de/wgdo) |
+| **Notiz** | [[Denker/Benjamin Schramm — Das gesellschaftliche Unbewusste]] · [[DenkerVita/Benjamin Schramm]] |
+
 ## Joschka Fischer — Suche nach dem Silberstreif: Europa und die Polykrise (re:publica 2026)
 
 | | |

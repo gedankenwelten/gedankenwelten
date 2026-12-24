@@ -282,6 +282,10 @@ Eine Mutter spielt mit ihrem Baby und lässt plötzlich das Gesicht erstarren. D
 
 Der politische Denker Laclau nimmt Lacans Mangel in die Gesellschaft mit. Weil kein Gemeinwesen je mit sich fertig wird, bleibt Platz zum Handeln. Das klingt wie Finkeldes heller Schluss, auf die Politik übertragen.
 
+### → [[Denker/Benjamin Schramm — Das gesellschaftliche Unbewusste#Das Unbewusste ist kein Keller|Benjamin Schramm — Das gesellschaftliche Unbewusste]]
+
+Auch Erich Fromm wollte keinen Keller. Bei ihm trennt die Gesellschaft das Bemerkte vom Unbemerkten, unter anderem durch die Sprache. Anders als Lacan denkt er sich darunter einen ganzen Menschen, der nur beschnitten wird, so unsere Gegenüberstellung.
+
 ---
 
 ## Weiterdenken

@@ -361,6 +361,10 @@ Was Creuzberger dem deutschen Gedächtnis vorhält, sagt der ukrainische Präsid
 
 Das Kapitel, das hier nur am Ende vorkommt: wie die Ukraine im deutschen Blick hinter Russland verschwand, bis hin zu Gogol, den man für einen Russen hielt.
 
+### → [[Denker/Benjamin Schramm — Das gesellschaftliche Unbewusste#Verdrängt oder nie gelernt?|Benjamin Schramm — Das gesellschaftliche Unbewusste]]
+
+Der Fromm-Forscher Schramm nennt die sowjetischen Toten als Beispiel für gesellschaftliche Verdrängung. Creuzbergers Geschichte zeigt, wie das Schweigen entstand; ob es heute noch Verdrängung ist, bleibt dort offen.
+
 ---
 
 ## Weiterdenken

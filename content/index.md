@@ -56,6 +56,10 @@ Die Gedankenwelten (luc)
 >
 > Gott ist die Natur, und sie kümmert sich nicht um uns. Trotzdem sollen wir sie lieben. Walther Ziegler erklärt Spinoza und fragt, warum Einstein an dessen Gott glaubte.
 
+> **24.12.** — [[Denker/Benjamin Schramm — Das gesellschaftliche Unbewusste|Benjamin Schramm — Das gesellschaftliche Unbewusste]]
+>
+> Eine Rosenknospe im Morgenlicht, und niemand bemerkt sie. Benjamin Schramm erklärt mit Erich Fromm, wie eine Gesellschaft aussiebt, was ihre Menschen merken dürfen.
+
 > **24.12.** — [[Denker/Hartmut Rosa — Warum uns die Energie ausgeht|Hartmut Rosa — Warum uns die Energie ausgeht]]
 >
 > Eine Scheibe Wurst mehr, ein zugedrücktes Auge: Hartmut Rosa sucht die verlorene Energie nicht im Wellnessurlaub. Er findet sie dort, wo jemand noch entscheiden darf.
@@ -64,11 +68,7 @@ Die Gedankenwelten (luc)
 >
 > Feminismus heißt für sie, dass Schwache als Schwache geachtet werden. Die Soziologin Chizuko Ueno fragt, wozu es mehr Frauen an der Spitze braucht und wer dann die Sorge übernimmt.
 
-> **24.12.** — [[Denker/Philipp Huebl — Moral und Empoerung|Philipp Hübl — Moral und Empörung]]
->
-> Wer sich empört, spricht immer auch über sich. Der Philosoph Philipp Hübl liest Moral als Spiel um Ansehen, nimmt sich selbst nicht aus und wirbt am Ende für ein bieder klingendes Wort: Bescheidenheit.
-
-> → *18 weitere in* [[Denker]]
+> → *19 weitere in* [[Denker]]
 
 ### Geistesblitz
 

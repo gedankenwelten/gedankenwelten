@@ -346,6 +346,10 @@ Fromm empfiehlt für den Morgen Atemübungen und Konzentrationsübungen, wie man
 
 Was Fromm an Spinoza bewundert, ist in einem Brief ein Bild geworden. Ein Stein fliegt durch die Luft und meint, er wolle es so. Die Menschen seien sich ihres Verlangens bewusst und kennten die Ursachen nicht.
 
+### → [[Denker/Benjamin Schramm — Das gesellschaftliche Unbewusste#Das Unbewusste ist kein Keller|Benjamin Schramm — Das gesellschaftliche Unbewusste]]
+
+Was Fromm im Radio am Einzelnen erklärt, wendet Schramm mit ihm auf die Gesellschaft an. Dabei fällt der Keller weg: „Etwas wie das Unbewusste gibt es nicht“, schreibt Fromm 1962, es gibt nur Bemerktes und Unbemerktes.
+
 ---
 
 ## Weiterdenken

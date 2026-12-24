@@ -2213,3 +2213,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Simon Schnetzer
 **Status:** ✓ Vollanalyse → [[DenkerVita/Simon Schnetzer]]
+
+## Benjamin Schramm
+**Status:** ✓ Vollanalyse → [[DenkerVita/Benjamin Schramm]]
