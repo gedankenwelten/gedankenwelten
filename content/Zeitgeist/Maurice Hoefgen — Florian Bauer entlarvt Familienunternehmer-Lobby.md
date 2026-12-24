@@ -131,8 +131,8 @@ Dieses Muster ist nicht auf Ostermann beschränkt — es ist das Standard-Werkze
 > Quelle: [Steueränderungsgesetz 2025 — Bundesfinanzministerium](https://www.bundesfinanzministerium.de/Content/DE/Pressemitteilungen/Finanzpolitik/2025/09/2025-09-10-steueraenderungsgesetz-2025.html)
 
 > [!success] Bestätigt — Familienunternehmer rissen Brandmauer zur AfD ein, Ostermann ruderte zurück
-> Im November 2024 hob Ostermann das Kontaktverbot zur AfD auf und lud AfD-Vertreter erstmals zum parlamentarischen Abend ein. Nach massiver Kritik, Mitgliederaustritten (u.a. Rossmann) und dem Rückzug von Räumlichkeiten durch die Deutsche Bank revidierte der Verband den Schritt.
-> Quelle: [AfD und Familienunternehmer: Die Brandmauer steht wieder — taz](https://taz.de/AfD-und-Familienunternehmer/!6133808/)
+> Im Oktober 2025 lud der Verband erstmals AfD-Vertreter zu einem parlamentarischen Abend ein; Ostermann erklärte das Kontaktverbot für aufgehoben. Nach massiver Kritik, Austritten (u. a. Rossmann und Vorwerk) und dem Rückzug von Räumlichkeiten durch die Deutsche Bank nannte sie die Einladung am 30. November 2025 einen Fehler. *(Korrigiert am 24.12.2026: Hier stand November 2024.)*
+> Quelle: [AfD und Familienunternehmer: Die Brandmauer steht wieder — taz](https://taz.de/AfD-und-Familienunternehmer/!6133808/) · [tagesschau, 01.12.2025](https://www.tagesschau.de/inland/gesellschaft/verband-familienunternehmer-afd-100.html)
 
 > [!warning] Vereinfacht — Ostermann ist FDP-Mitglied
 > Ostermann war FDP-Mitglied (seit 2013, zeitweise NRW-Landesschatzmeisterin). Seit ihrer Wahl zur Präsidentin der Familienunternehmer im April 2023 ruht die Mitgliedschaft. Die Aussage "ist FDP-Mitglied" ist formal ungenau — treffender: war FDP-Mitglied, Mitgliedschaft ruht seit 2023.
@@ -167,7 +167,7 @@ Dieses Muster ist nicht auf Ostermann beschränkt — es ist das Standard-Werkze
 
 *Weiterführende Quellen (Sherlock):*
 - [87 Milliarden Euro fehlen — Steuer-Desaster (ddbnews.de)](https://www.ddbnews.de/87-milliarden-euro-fehlen-deutschland-steht-vor-einem-steuer-desaster/) — Zusammenfassung der 170. Steuerschätzung Mai 2026
-- [AfD und Familienunternehmer: Die Brandmauer steht wieder — taz](https://taz.de/AfD-und-Familienunternehmer/!6133808/) — Chronologie der Brandmauer-Episode November 2024
+- [AfD und Familienunternehmer: Die Brandmauer steht wieder — taz](https://taz.de/AfD-und-Familienunternehmer/!6133808/) — Chronologie der Brandmauer-Episode vom Herbst 2025
 - [Brandmauer-Streit: Ostermann legt nach — t-online](https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101016466/brandmauer-streit-chefin-der-familienunternehmer-ostermann-legt-nach.html) — Ostermanns Argumentation und Rückzug
 - [Marie-Christine Ostermann — Wikipedia](https://de.wikipedia.org/wiki/Marie-Christine_Ostermann) — Biografie, FDP-Mitgliedschaft
 - [Steueränderungsgesetz 2025 — Bundesfinanzministerium](https://www.bundesfinanzministerium.de/Content/DE/Pressemitteilungen/Finanzpolitik/2025/09/2025-09-10-steueraenderungsgesetz-2025.html) — Unternehmens- und Bürgerseitig-Entlastungen
