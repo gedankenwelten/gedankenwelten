@@ -420,6 +420,10 @@ Wer spricht für die, die nicht selbst sprechen können? Bei Kehnel sind es die 
 
 Zwei Übungen im Möglichkeitssinn: Kehnel sucht ihn in der Vergangenheit, Emcke lässt ihr Publikum Fabelwesen nach Wahrscheinlichkeit ordnen.
 
+### → [[Zeitgeist/Anand Giridharadas — Der neue Feudalismus#Durfte der Gutsherr nehmen, was er wollte?|Anand Giridharadas — Der neue Feudalismus]]
+
+Ein Beispiel für das finstere Mittelalter, das die Gegenwart als Gegenbild braucht, so unsere Einordnung. Giridharadas malt den Lord, der nach Laune Weizen nimmt; in englischen Gutsakten steht es meist anders.
+
 ---
 
 ## Weiterdenken

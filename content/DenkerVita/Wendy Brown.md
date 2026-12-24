@@ -103,6 +103,7 @@ tags: [denker-vita, demokratie, kapitalismus, neoliberalismus, usa, philosophie,
 - [[DenkerVita/Ulf Poschardt]] — Die Gegenlektüre ihres Freiheitsbegriffs, so unsere Einordnung. Für Poschardt beweisen Milei und Musks DOGE, dass ein radikaler Rückbau des Staates möglich ist, und weniger Staat heißt bei ihm mehr Freiheit. Brown beschreibt, wie eine Demokratie, die nach dem Bild des Marktes geformt wird, Gleichheit und Volkssouveränität verliert, und in *In the Ruins*, wie auf diesem Boden eine antidemokratische Rechte wächst. Poschardt wirbt nicht für die AfD und grenzt sich in der Außenpolitik scharf von ihr ab; ob sein Programm trotzdem in Browns Muster fällt, ist unsere Frage.
 - [[DenkerVita/Pankaj Mishra]] — Ursache und Nachbeben: Brown beschreibt die Mechanik, mit der das Versprechen von 1789 ökonomisch ausgehöhlt wird, Mishra den Zorn derer, denen Gleichheit versprochen und verweigert wurde. Er sucht die Wurzel tiefer, bei Rousseau und im Ressentiment der Moderne selbst, sie in einer Regierungsrationalität des späten 20. Jahrhunderts.
 - [[DenkerVita/Daron Acemoglu|Daron Acemoglu]] — sieht die Demokratie wie Brown von innen ausgehöhlt, erklärt es aber mit Macht und Institutionen und hofft auf einen erneuerten Liberalismus
+- **[[DenkerVita/Anand Giridharadas|Anand Giridharadas]]** — Er führt beim selben Gastgeber weiter, was Brown 2015 über die Philanthropen als neue Herrscher sagte.
 
 ## Gedankenwelten-Notes
 

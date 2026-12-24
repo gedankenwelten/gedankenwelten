@@ -28,6 +28,10 @@ Die Gedankenwelten (luc)
 >
 > Vier von fünf Deutschen halten ihr Land für gespalten, in den Meinungen findet die Forschung die zwei Lager kaum. Nils Kumkar sucht die Spaltung dort, wo sie entsteht: im Gespräch.
 
+> **24.12.** — [[Zeitgeist/Anand Giridharadas — Der neue Feudalismus|Anand Giridharadas — Der neue Feudalismus]]
+>
+> Wer spendet, entscheidet mit: welche Schule, welche Krankheit, welches Stipendium. Anand Giridharadas nennt das neuen Feudalismus. Was an dem Bild trägt, und was der echte Gutsherr nicht durfte.
+
 > **24.12.** — [[Zeitgeist/DIE ZEIT — Junge Menschen und die AfD|DIE ZEIT — Junge Menschen und die AfD]]
 >
 > Die Jugend rückt nach rechts, heißt es. Fünf Landtagswahlen später sieht man etwas anderes: Sie wählt die AfD etwa so oft wie ihr Land und die Linke viel öfter. Und jeder Fünfte sagt, er plane zu gehen.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Vier aus der taz ziehen Thesen aus einem Glas: über eine CDU, die bröckelt, einen Rollback, der stockt, eine Demokratie, die nicht nachkommt, und eine Linke, die wieder gewinnen kann.
 
-> **24.12.** — [[Zeitgeist/Mai Thi Nguyen-Kim und Maja Goepel — Missverstehen Sie mich richtig|Mai Thi Nguyen-Kim und Maja Göpel — Missverstehen Sie mich richtig]]
->
-> Eine Zahl ohne ihren Weg sagt nichts: Mai Thi Nguyen-Kim erzählt, wie man einer Studie zuhört, warum Fakten nötig sind und doch selten jemanden bewegen.
-
-> → *43 weitere in* [[Zeitgeist]]
+> → *44 weitere in* [[Zeitgeist]]
 
 ### Denker
 
@@ -132,13 +132,13 @@ Die Gedankenwelten (luc)
 >
 > Wer glaubt, es reiche nicht für alle, greift zu. Am Bodensee einigten sich Fischer jedes Jahr neu, beim Ozon die ganze Welt. Offene Fragen dazu, wie man teilt, was nicht mehr wächst.
 
+> **24.12.** — [[Panorama/Wann soll der Staat Unternehmer sein|Wann soll der Staat Unternehmer sein?]]
+>
+> Eigentum bindet, Wettbewerb bricht Macht, und wer entscheidet, wer führt? Vier offene Fragen zum Staat als Eigentümer und Lenker, von Ahlen 1947 bis zum Nvidia-Chef 2026.
+
 > **24.12.** — [[Panorama/Kann ein Fluss Rechte haben|Kann ein Fluss Rechte haben?]]
 >
 > In Neuseeland ist ein Fluss eine Rechtsperson, in Spanien hat eine Lagune eine Steuernummer. Offene Fragen dazu, was das ändert, wer für das Wasser spricht und ob ein Verwandter Paragrafen braucht.
-
-> **24.12.** — [[Panorama/Wer bringt das Falsche in Umlauf|Wer bringt das Falsche in Umlauf?]]
->
-> Alle Parteien sagen Falsches, aber nicht alle gleich oft und nicht zum selben Zweck. Fünf offene Fragen dazu, was gemessen ist, was gewollt ist, wer die Prüfer prüft und ob es hilft, das Falsche zu widerlegen.
 
 > → *31 weitere in* [[Panorama]]
 

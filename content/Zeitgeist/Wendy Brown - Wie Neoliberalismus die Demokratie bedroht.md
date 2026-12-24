@@ -346,6 +346,10 @@ Miriam Rehm beschreibt die hochgezogene Zugbrücke für Deutschland als Rückzug
 
 Brown sagt, die Klassiker hätten den Staat nie zum Markt machen wollen. Die Ökonomin Sheila Dow erklärt, warum Smith beide anders dachte: Staat und Markt wuchsen für ihn in derselben Geschichte und stützen einander.
 
+### → [[Zeitgeist/Anand Giridharadas — Der neue Feudalismus#Eine Stimme ist ihnen nicht genug|Anand Giridharadas — Der neue Feudalismus]]
+
+Gut drei Jahre später saß der Journalist Anand Giridharadas bei demselben Gastgeber und sagte es knapper: Die Reichen nutzten für ihre Weltverbesserung ungern die Demokratie, weil sie dort nur eine Stimme haben.
+
 ---
 
 ## Weiterdenken

@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*456 Notes — automatisch generiert · nach Thema sortiert*
+*457 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -62,6 +62,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Alena Buyx — Gesellschaft NEU DENKEN|Alena Buyx — Gesellschaft NEU DENKEN]] — Eine Ärztin erklärt Gesellschaft über den Körper: warum wir Krisen zu spät erkennen, was der Klick ist, der Menschen umbauen lässt, und woher Zuversicht kommt, wenn die Daten sie nicht hergeben.
 - [[Zeitgeist/Ami Ayalon — Wir haben den Krieg gewonnen|Ami Ayalon — Wir haben den Krieg gewonnen]] — Israels früherer Geheimdienstchef sagt zwei Sätze, die einander tragen: Wir haben den Krieg längst gewonnen und weigern uns, es zu sehen — und wäre ich Palästinenser, ich würde kämpfen.
 - [[Zeitgeist/Amlinger und Nachtwey — Zerstoerungslust demokratischer Faschismus|Amlinger & Nachtwey — Zerstörungslust: Elemente des demokratischen Faschismus]] — Mehr als jeder siebte Amerikaner stimmt dem Satz zu, die Gesellschaft gehöre niedergebrannt. Amlinger und Nachtwey fragen, woher diese Lust kommt, und finden das Gefühl, blockiert zu sein.
+- [[Zeitgeist/Anand Giridharadas — Der neue Feudalismus|Anand Giridharadas — Der neue Feudalismus]] — Wer spendet, entscheidet mit: welche Schule, welche Krankheit, welches Stipendium. Anand Giridharadas nennt das neuen Feudalismus. Was an dem Bild trägt, und was der echte Gutsherr nicht durfte.
 - [[Zeitgeist/Anat Saragusti — Zensur und Pressefreiheit in Israel|Anat Saragusti — Zensur und Pressefreiheit in Israel]] — Die Frau, die 1982 als erste israelische Journalistin Arafat interviewte, beschreibt, wie Israels freie Presse stirbt — nicht durch Verbote, sondern durch Selbstzensur.
 - [[Zeitgeist/Andreas Kemper — Faschismen im 21. Jahrhundert|Andreas Kemper — Faschismen im 21. Jahrhundert]] — „Nie wieder Faschismus“ heißt: Es darf ihn nicht wieder geben, nicht: Es wird ihn nicht geben. Andreas Kemper unterscheidet drei Faschismen der Gegenwart: völkisch, klerikal, postfordistisch.
 - [[Zeitgeist/Andreas Kemper — Technofaschismus und die AfD|Andreas Kemper — Technofaschismus und die AfD]] — Für Andreas Kemper begann die AfD als Unternehmernetzwerk gegen den Sozialstaat. Er zieht die Linie von Sarrazin über Höckes Pseudonym bis zu Techmilliardären, die den Minimalstaat wollen.

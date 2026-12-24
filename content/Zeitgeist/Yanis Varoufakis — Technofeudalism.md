@@ -283,6 +283,10 @@ Hier ist das Wort in der öffentlichen Debatte angekommen. „Die Superreichen m
 
 Zwei spätere Gespräche mit ihm. Im ersten vergleicht er Amazon mit einer sowjetischen Planungsbehörde in Privatbesitz, im zweiten erzählt er, wie er als Neunjähriger mit seiner Mutter den Onkel im Gewahrsam der griechischen Geheimpolizei besuchte.
 
+### → [[Zeitgeist/Anand Giridharadas — Der neue Feudalismus#Durfte der Gutsherr nehmen, was er wollte?|Anand Giridharadas — Der neue Feudalismus]]
+
+Dasselbe Wort fünf Jahre früher, mit umgekehrter Richtung. Giridharadas meint die Geschenke der Tech-Milliardäre, die Schulen und Forschungsprogramme, über die niemand abgestimmt hat. Dort steht auch, was die Mittelalterforschung zur angeblichen Willkür der Gutsherren sagt.
+
 ---
 
 ## Weiterdenken

@@ -274,3 +274,8 @@ Miriam Rehm nimmt mit Anwar Shaikhs „das ist ihr Job“ die Moral aus der Gier
 ### → [[Denker/Hanno Sauer — Klasse#Die Angst der Reichen|Hanno Sauer — Klasse]]
 
 Sauer liest die Angst der sehr Reichen als Eingeständnis, wie viel Glück beim Aufstieg war, spricht von sehr hohen Hecken und warnt zugleich davor, Reiche zu Schurken oder Clowns zu machen, weil das vor allem uns entlastet. Osnos' Bunker ist die gebaute Form dieser Angst.
+
+### → [[Zeitgeist/Anand Giridharadas — Der neue Feudalismus#Woher hat er das Geld?|Anand Giridharadas — Der neue Feudalismus]]
+
+Wo Osnos fragt, wie die Ultrareichen leben und geben, fragt der Journalist Anand Giridharadas, warum sie so viel zu geben haben und wer über das Geschenk mitentscheidet.
+

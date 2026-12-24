@@ -343,3 +343,8 @@ Wilkersons Trennlinie „If you can act your way out of it, it's class — if yo
 ### → [[Denker/Hanno Sauer — Klasse#Signale, die nicht nach Signalen aussehen dürfen|Hanno Sauer — Klasse]]
 
 Sprezzatura in der Sprache der Signaltheorie: Bei Sauer wirkt ein Statussignal nur, wenn es nicht als Absicht erscheint, und wer oben steht, sendet Kontersignale, Understatement statt Logo. Die Mühelosigkeit, die Horowski am Hof und in Eton findet, folgt derselben Regel, drei Jahrhunderte früher.
+
+### → [[Zeitgeist/Anand Giridharadas — Der neue Feudalismus#Durfte der Gutsherr nehmen, was er wollte?|Anand Giridharadas — Der neue Feudalismus]]
+
+Hier wird das Wort benutzt, vor dem Horowski warnt. Die Note prüft es an englischen Gutsakten: Um 1300 war weitgehend festgelegt, was der Herr nehmen durfte.
+

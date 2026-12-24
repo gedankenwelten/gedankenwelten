@@ -395,6 +395,10 @@ Inge hat knapp 800 Euro im Monat und sammelt Pfandflaschen. Ob ihr mehr zustünd
 
 Der Philosoph Philipp Hübl erzählte beim selben Gastgeber ein halbes Jahr zuvor eine verwandte Geschichte: Moral als Weg zu Ansehen. Wo Sauer nach der Rangordnung fragt, fragt Hübl, ob die Mittel wirken, die dort vorgezeigt werden.
 
+### → [[Zeitgeist/Anand Giridharadas — Der neue Feudalismus#Eine Stimme ist ihnen nicht genug|Anand Giridharadas — Der neue Feudalismus]]
+
+Sauer ist das Bild vom bösen Reichen zu bequem. Giridharadas bedient es streckenweise, sein stärkstes Argument kommt aber ohne Schurken aus: Auch wer Gutes will, entscheidet beim Spenden allein.
+
 ---
 
 ## Weiterdenken

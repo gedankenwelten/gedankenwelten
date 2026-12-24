@@ -345,6 +345,10 @@ Der Film sagt, die Tafeln seien besonders nach den Hartz-Reformen ab 2005 gewach
 
 Eine Küche ohne Schlange und ohne Nachweis: In der Ada-Kantine essen Bedürftige, Studierende und Nachbarn im selben Hof und werden bedient. Ein Recht auf das Essen hat auch dort niemand.
 
+### → [[Zeitgeist/Anand Giridharadas — Der neue Feudalismus#Kann eine Stiftung etwas, das ein Parlament nicht kann?|Anand Giridharadas — Der neue Feudalismus]]
+
+Recht oder Almosen, im großen Maßstab: In Kalifornien schloss 2026 eine Schule, die das Ehepaar Chan und Zuckerberg finanziert hatte, und der öffentliche Schulbezirk musste Platz schaffen.
+
 ---
 
 ## Weiterdenken

@@ -2214,5 +2214,8 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 ## Simon Schnetzer
 **Status:** ✓ Vollanalyse → [[DenkerVita/Simon Schnetzer]]
 
+## Anand Giridharadas
+**Status:** ✓ Vollanalyse → [[DenkerVita/Anand Giridharadas]]
+
 ## Benjamin Schramm
 **Status:** ✓ Vollanalyse → [[DenkerVita/Benjamin Schramm]]

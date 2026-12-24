@@ -392,6 +392,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## G
 
+**[[DenkerVita/Anand Giridharadas|Anand Giridharadas]]** — Amerikanischer Journalist und Autor (*Winners Take All*, *The.Ink*); Kritik an den Reichen, die die Welt verbessern wollen, ohne etwas abzugeben
+
 **[[DenkerVita/Matthias Goldmann|Matthias Goldmann]]** — Völkerrechtler an der EBS Universität und am Max-Planck-Institut in Heidelberg; forscht zu Staatsschulden, Kolonialunrecht und Völkerrecht; These: Recht braucht einen Träger, und der neue Boden heißt Gleichheit zwischen den Staaten (*International Law of Equals*)
 
 **[[DenkerVita/Philipp Gassert|Philipp Gassert]]** — Zeithistoriker (Universität Mannheim, *1965), transatlantische Beziehungen und Protestgeschichte; *Die bipolare Nation* (2026) liest die Widersprüche der USA seit 1776 als auch europäische

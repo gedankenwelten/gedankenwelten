@@ -123,6 +123,7 @@ Ihre Radikalität liegt in der **konzeptuellen Kohärenz**: Sie nimmt die bürge
 - [[DenkerVita/Lukas Baerfuss|Lukas Bärfuss]] — Zwei, die ihr Erbe nicht behalten wollten, von den entgegengesetzten Enden: Sie gab Millionen an einen Bürgerrat ab, er schlug ein Erbe aus, das nur aus Schulden bestand. Beide halten das Erben für eine politische Frage. Engelhorn fordert höhere Erbschafts- und Vermögensteuern, Bärfuss eine Neubestimmung dessen, was überhaupt vererbbar sein darf.
 - [[DenkerVita/Leon Black|Leon Black]] — Das Gegenbild beim selben Gegenstand. Black zahlte laut Senate Finance Committee rund 170 Millionen Dollar für Steuer- und Nachlassplanung, die ihm über eine Milliarde an Steuern erspart haben soll, und ein von Apollo beauftragter Bericht fand daran kein Fehlverhalten. Engelhorn gründete „Tax Me Now“, damit Vermögen wie ihres höher besteuert wird.
 - [[Denker/Landemore und Van Reybrouck — Das Los und die Besten#Schaum|Landemore und Van Reybrouck — Das Los und die Besten]] — Landemore fordert für geloste Räte einklagbare Rechte, damit sie nicht am Willen des Fürsten hängen. Engelhorns Guter Rat entschied wirklich, weil eine Erbin es so wollte (unsere Einordnung).
+- **[[DenkerVita/Anand Giridharadas|Anand Giridharadas]]** — Er kritisiert, dass Reiche allein bestimmen, wohin ihre Wohltaten gehen. Engelhorn gab diese Entscheidung an einen gelosten Rat ab. Die Verbindung ziehen wir.
 
 ---
 

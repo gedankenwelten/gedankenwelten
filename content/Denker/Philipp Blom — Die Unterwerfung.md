@@ -481,6 +481,10 @@ Auch Ai Weiwei liest das Verhältnis der Deutschen zu ihrer Geschichte als Verle
 
 Bloms Gegenformel *Deus sive natura*, ausführlich erklärt. Beim Nachlesen zeigt sich auch eine Grenze: Spinoza hält das Verbot, Tiere zu schlachten, für Aberglauben und erlaubt, sie nach Belieben zu nutzen. Den Verzicht auf Herrschaft folgert Blom, nicht Spinoza.
 
+### → [[Zeitgeist/Anand Giridharadas — Der neue Feudalismus#Eine Stimme ist ihnen nicht genug|Anand Giridharadas — Der neue Feudalismus]]
+
+Am Sonntag hat auch der Milliardär nur eine Stimme, sagt Blom, vorher hatte er Stiftungen. Giridharadas macht daraus sein ganzes Thema, und die Note fragt auch, was Stiftungen Gutes bewirkt haben.
+
 ---
 
 ## Weiterdenken

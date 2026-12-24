@@ -16,6 +16,17 @@ tags:
 | **Zum Nachprüfen** | [Ünal u. a. 2016](https://doi.org/10.1016/j.jml.2015.10.009) · [Miyamoto u. a. 2010](https://doi.org/10.1037/a0018430) · [Matthes u. a. 2018](https://doi.org/10.1177/0093650217745429) · [Brandt 2013](https://doi.org/10.1037/a0031751) · [MDR, Wem gehört der Osten?](https://reportage.mdr.de/wgdo) |
 | **Notiz** | [[Denker/Benjamin Schramm — Das gesellschaftliche Unbewusste]] · [[DenkerVita/Benjamin Schramm]] |
 
+## Anand Giridharadas — Der neue Feudalismus (INET 2019)
+
+| | |
+|---|---|
+| **Gespräch** | [The New Feudalism](https://www.youtube.com/watch?v=n-2TEwdRnX0) (Institute for New Economic Thinking, 09.01.2019, 21 Min., mit Rob Johnson, Englisch) |
+| **Zum Nachprüfen** | [Bailey 2019](https://doi.org/10.1093/ehr/cez002) · [Rob Reich 2016](https://doi.org/10.1017/S1049096516000718) · [Opportunity Insights, Tabelle 2](https://opportunityinsights.org/wp-content/uploads/2018/04/mrc_table2.csv) · [SFGate zur Primary School](https://www.sfgate.com/bayarea/article/primary-school-palo-alto-22162195.php) |
+| **Notiz** | [[Zeitgeist/Anand Giridharadas — Der neue Feudalismus]] · [[DenkerVita/Anand Giridharadas]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Giridharadas_New_Feudalism_Transkript.txt` |
+
+---
+
 ## Joschka Fischer — Suche nach dem Silberstreif: Europa und die Polykrise (re:publica 2026)
 
 | | |
