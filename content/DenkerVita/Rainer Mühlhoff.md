@@ -99,6 +99,7 @@ Wir ordnen Rainer Mühlhoff einer machtkritischen, kapitalismuskritischen Philos
 
 - [[DenkerVita/Wolfgang Coy]] — Eine Generation früher und aus demselben Umfeld, dem Forum InformatikerInnen für Frieden und gesellschaftliche Verantwortung, kritisierte Coy die Expertensysteme als überschätzt. Mühlhoffs Diskrepanz zwischen Können und Zutrauen hat dort ihren Vorläufer, ebenso sein Zweifel an Vorhersagen aus Datenmengen.
 - [[DenkerVita/Daron Acemoglu|Daron Acemoglu]] — sieht wie Mühlhoff in KI ohne Gegenmacht eine Umverteilung nach oben und rechnet durch, wann Kapitaleigner der Demokratie Repression vorziehen
+- [[DenkerVita/Baruch de Spinoza|Baruch de Spinoza]] — In der Dissertation *Immersive Macht* liest Mühlhoff Spinozas Lehre von den Affekten mit Foucault zusammen: Macht zwingt nicht nur von außen, sie bindet über Gefühle ein.
 
 ## Gedankenwelten-Notes
 

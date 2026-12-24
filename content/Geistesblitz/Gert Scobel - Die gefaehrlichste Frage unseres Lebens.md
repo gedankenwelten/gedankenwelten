@@ -210,6 +210,9 @@ Blom liest Spinozas *Deus sive natura* politisch: Wenn nichts außerhalb der Nat
 
 Hampe selbst, zwei Jahre nach *Wozu?*, im Gespräch mit Scobel. Dort ist Freiheit die Macht, das Gewollte zu verwirklichen, und damit eine Antwort auf den Einwand dieser Note, Zwecklosigkeit sei ein Privileg der Gesicherten.
 
+### → [[Denker/Walther Ziegler — Spinoza in 60 Minuten#Etwas lieben, das nicht zurückliebt|Walther Ziegler — Spinoza in 60 Minuten]]
+
+Scobel findet die zwecklose Natur befreiend. Walther Ziegler fragt weiter: Wie soll man etwas lieben, das nichts mit uns vorhat? Spinozas Antwort steht in der *Ethik* und fehlt im Vortrag. Wer Gott liebt, kann nicht danach streben, dass Gott ihn wiederliebt.
 
 ---
 

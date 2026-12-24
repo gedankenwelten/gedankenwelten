@@ -325,6 +325,7 @@ Für die deutsche Mitbestimmung im Aufsichtsrat haben Simon Jäger, Benjamin Sch
 - [[GoodNews/ARTE Re — Wenn Arbeiter Chefs werden|ARTE Re — Wenn Arbeiter Chefs werden]] — Fromms These, das Interesse an der Arbeit wachse mit der Mitbestimmung über die eigenen Arbeitsbedingungen, erprobt in einer Spinnerei, die ihren Beschäftigten gehört: zwei Stunden gemeinsam auf der Messe ersetzen einen Monat Hierarchie, und die Erschöpfung wächst mit.
 - [[Gedanken/Wuerde im Alltag — wenn der Markt den Wert misst|Würde im Alltag — wenn der Markt den Wert misst]] — Fromms Satz, in der Marktgesellschaft habe versagt, wer keinen Profit macht, weitergedacht an Isabella Webers Befund von 2026: Wer am Markt scheitert, greift nach dem Versprechen, Herkunft verbürge seinen Wert.
 - [[Denker/Erich Fromm — Psychologie fuer Nichtpsychologen#In ein Phantom verliebt, einem Heiler gefolgt|Erich Fromm — Psychologie für Nichtpsychologen]] — 1973 erklärt Fromm den Glauben an falsche Führer mit der Übertragung: Die meisten Menschen sehnten sich nach einem, der heilt und es gut meint. Die Hypnose, die er hier beschreibt, setzt bei dem an, der die Rolle spielt.
+- [[Denker/Walther Ziegler — Spinoza in 60 Minuten#Verschwindet ein Gefühl, wenn man es versteht?|Walther Ziegler — Spinoza in 60 Minuten]] — Fromm hält das Lesen von Spinoza für eine bessere Psychotherapie als viele Therapien. Die Nachbesprechung dort fragt, was die Forschung zum Verstehen von Gefühlen weiß: Umdeuten hilft ein wenig, bloßes Benennen nicht immer.
 
 ---
 

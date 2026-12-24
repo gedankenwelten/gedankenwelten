@@ -2,7 +2,7 @@
 title: Walther Ziegler — DenkerVita
 description: "Platon, Kant, Foucault in je einer Stunde: Walther Ziegler erklärt große Denker mit Originalzitaten und Alltagsbeispielen und fragt, was sie uns heute noch zu sagen haben."
 date: 2026-04-26
-aktualisiert: 2026-11-16
+aktualisiert: 2026-12-24
 raetsel: "Er bestellte das Frühstück der Existenzialisten. Es kamen Espresso und Zigarette."
 tags: [denker-vita, philosophie, didaktik, deutschland]
 ---
@@ -27,6 +27,12 @@ tags: [denker-vita, philosophie, didaktik, deutschland]
 > Die Reihe umfasst 26 Einzelbände zu je einem Denker, dazu fünf Sammelbände und zwei Themenbände (Stand DNB, Oktober 2026); übersetzt ist sie ins Englische, Französische, Vietnamesische und Koreanische. Bevor er Philosophie vermittelte, war der promovierte Philosoph Auslandskorrespondent, Reporter und Nachrichtenchef bei ProSieben; von 2007 bis 2015 leitete er die Medienakademie, eine Hochschule für Film- und Fernsehstudiengänge im Verbund der Hochschule Mittweida ([Autorenseite](https://walther-ziegler.jimdofree.com/autor/)). Über seinen YouTube-Kanal (*Dr. Walther Ziegler*) erreicht er ein Publikum weit über den akademischen Betrieb hinaus.
 >
 > Kernleistung: Philosophische Tiefe in allgemeinverständlicher Sprache, für Leser ohne Vorkenntnisse.
+
+---
+
+## Woher das Fragen kommt
+
+Im Spinoza-Vortrag erzählt Ziegler zwei Dinge über sich. Mit sechs Jahren sah er auf dem Kochbuch seiner Mutter eine Frau mit einem Kochbuch, auf dem wieder eine Frau mit einem Kochbuch war, und so weiter, immer kleiner. Es habe ihn „verrückt gemacht“, weil er als Kind die Dinge zu Ende bringen wollte. Der Vater legte nach, mit dem Raum gehe es im Großen genauso ([▶ 40:36](https://www.youtube.com/watch?v=lWrBy4Qk69I&t=2436)). Und von seinem Doktorvater behielt er den Rat, man müsse nicht immer alles wissen, mit einer guten Frage sei schon viel gewonnen ([▶ 69:34](https://www.youtube.com/watch?v=lWrBy4Qk69I&t=4174)).
 
 ---
 
@@ -114,16 +120,17 @@ Zieglers didaktisches Prinzip folgt einem klaren Dreischritt:
 | Camus | [YouTube](https://www.youtube.com/watch?v=f6dF1Nf1TqM) | [[Walther Ziegler — Camus in 60 Minuten]] |
 | Heidegger | [YouTube](https://www.youtube.com/watch?v=cG3ol6AYAWI) | [[Walther Ziegler — Heidegger in 60 Minuten]] |
 | Rawls | [YouTube](https://www.youtube.com/watch?v=HWoJUo0o89I) | [[Walther Ziegler — Rawls in 60 Minuten]] |
+| Spinoza | [YouTube](https://www.youtube.com/watch?v=lWrBy4Qk69I) | [[Walther Ziegler — Spinoza in 60 Minuten]] |
 
 ---
 
 ## Bedeutung für Gedankenwelten
 
-Walther Ziegler ist mit **22 Notes** eine der am stärksten vertretenen Stimmen bei uns. Das ist kein Zufall: Seine Vorlesungsreihe deckt die philosophische Grundbildung ab, die als Fundament für alle anderen Gedankenwelten-Notes dient.
+Walther Ziegler ist mit **23 Notes** eine der am stärksten vertretenen Stimmen bei uns. Das ist kein Zufall: Seine Vorlesungsreihe deckt die philosophische Grundbildung ab, die als Fundament für alle anderen Gedankenwelten-Notes dient.
 
 Die Ziegler-Notes bilden ein **philosophisches Koordinatensystem**:
 
-- **Erkenntnistheorie:** Descartes (Rationalismus, Cogito) → Platon (Ideenlehre) → Kant (Kategorien, Ding an sich) → Foucault (Episteme)
+- **Erkenntnistheorie:** Descartes (Rationalismus, Cogito) → Spinoza (eine Substanz, Gott oder die Natur) → Platon (Ideenlehre) → Kant (Kategorien, Ding an sich) → Foucault (Episteme)
 - **Geschichtsphilosophie:** Hegel (Dialektik, Weltgeist) → Marx (Historischer Materialismus) → Adorno (Dialektik der Aufklärung)
 - **Existenz & Freiheit:** Schopenhauer (Wille, Leiden) → Nietzsche (Übermensch, Wille zur Macht) → Heidegger (Sein-zum-Tode, das Man) → Sartre (radikale Freiheit) → Camus (das Absurde, Revolte)
 - **Gesellschaft & Gerechtigkeit:** Konfuzius (Ren, Ordnung) → Smith (unsichtbare Hand) → Popper (offene Gesellschaft) → Habermas (Diskurs) → Rawls (Schleier des Nichtwissens)
@@ -168,6 +175,7 @@ Jede Zeitgeist-Note bei uns — ob Butterwegge über Armut, Mattei über Austeri
 - [[Walther Ziegler — Camus in 60 Minuten]] — Gefühl der Absurdität, die drei verbotenen Fluchten, Sisyphos, Revolte, Quantität der Erfahrung
 - [[Walther Ziegler — Heidegger in 60 Minuten]] — Sinn von Sein, In-der-Welt-Sein, Sorge, Sein-zum-Tode, das Man, Ruf des Gewissens, Technik und Kehre
 - [[Walther Ziegler — Rawls in 60 Minuten]] — Verfahrensgerechtigkeit, Schleier des Nichtwissens, Urzustand, Minimax-Regel, Differenzprinzip
+- [[Walther Ziegler — Spinoza in 60 Minuten]] — Gott oder die Natur, Wunder, der Stein und der freie Wille, Redefreiheit, Gleichmut, der Gott Einsteins
 
 ---
 

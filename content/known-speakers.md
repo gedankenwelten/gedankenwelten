@@ -2192,3 +2192,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Matthias Goldmann
 **Status:** ✓ Vollanalyse → [[DenkerVita/Matthias Goldmann]]
+
+## Baruch de Spinoza
+**Status:** ✓ Vollanalyse → [[DenkerVita/Baruch de Spinoza]]

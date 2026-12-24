@@ -48,6 +48,10 @@ Die Gedankenwelten (luc)
 
 ### Denker
 
+> **24.12.** — [[Denker/Walther Ziegler — Spinoza in 60 Minuten|Walther Ziegler — Spinoza in 60 Minuten]]
+>
+> Gott ist die Natur, und sie kümmert sich nicht um uns. Trotzdem sollen wir sie lieben. Walther Ziegler erklärt Spinoza und fragt, warum Einstein an dessen Gott glaubte.
+
 > **24.12.** — [[Denker/Hartmut Rosa — Warum uns die Energie ausgeht|Hartmut Rosa — Warum uns die Energie ausgeht]]
 >
 > Eine Scheibe Wurst mehr, ein zugedrücktes Auge: Hartmut Rosa sucht die verlorene Energie nicht im Wellnessurlaub. Er findet sie dort, wo jemand noch entscheiden darf.
@@ -64,11 +68,7 @@ Die Gedankenwelten (luc)
 >
 > Zwanzig Fabelwesen, nach Wahrscheinlichkeit geordnet: Carolin Emcke übt mit ihrem Publikum, das Unmögliche zu denken, und nennt das Hoffnung.
 
-> **24.12.** — [[Denker/Ailton Krenak — Die Erde bewohnen|Ailton Krenak — Die Erde bewohnen]]
->
-> Der Fluss ist ein Großvater, die Stadt eine Ruine des Waldes, und immer trägt jemand die Steine. Ailton Krenak fragt in Paris, ob wir Bürger des Waldes werden können.
-
-> → *15 weitere in* [[Denker]]
+> → *16 weitere in* [[Denker]]
 
 ### Geistesblitz
 
@@ -140,7 +140,7 @@ Die Gedankenwelten (luc)
 >
 > Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben.
 
-> → *29 weitere in* [[Panorama]]
+> → *30 weitere in* [[Panorama]]
 
 ### Spuren
 

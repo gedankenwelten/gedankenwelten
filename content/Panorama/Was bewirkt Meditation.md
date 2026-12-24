@@ -94,6 +94,8 @@ Und das Ich, das leiser werden soll? Hier widerspricht die Messung einer Erwartu
 
 Ob man sich durch Meditation besser kennenlernt, ist eine alte Hoffnung und kaum geprüft. Als möglichen Weg zur Selbsterkenntnis beschreibt sie [Carlson 2013](https://doi.org/10.1177/1745691612462584) (Theorie und Übersicht). Nach zwei Wochen Übung schätzten Teilnehmende ihr eigenes Gedächtnis treffender ein, ihre Wahrnehmung nicht ([Baird u. a. 2014](https://doi.org/10.1037/a0036882), randomisierte Studie). In einem anderen Versuch wurde das Urteil über die eigenen Urteile nach Übungen zur Körperbeobachtung sogar ungenauer ([Schmidt u. a. 2019](https://doi.org/10.1016/j.concog.2019.03.001), Trainingsstudie). Und wer seine Gefühle schlecht regulieren kann, war nach fünf Minuten Achtsamkeit eher weiter von den eigenen Vorlieben entfernt ([Thakur & Baumann 2024](https://doi.org/10.1371/journal.pone.0303505), zwei Experimente).
 
+Hilft es schon, ein Gefühl zu erkennen? Das Benennen dämpft im Hirnscanner die Reaktion auf bedrückende Bilder und gilt als beiläufige Form der Regulierung ([Torre & Lieberman 2018](https://doi.org/10.1177/1754073917742706), Übersichtsarbeit). In zwei kleinen Experimenten störte es aber: Wer sein Gefühl erst benannte und dann annehmend betrachten sollte, fühlte sich schlechter als ohne das Benennen ([Nook u. a. 2021](https://doi.org/10.1007/s42761-021-00036-y)). Für eine Übung, die ohne Worte beobachten will, ist das ein interessanter Fingerzeig, mehr nicht.
+
 **Die Stimmen**
 
 - **[[S.N. Goenka — Vipassana#Aufmerksam und gleichmütig — warum es beides braucht|S.N. Goenka]]:** Bemerken allein befreit niemanden; erst das Nicht-Reagieren auf die Empfindung macht die Technik aus.
@@ -107,6 +109,7 @@ Ob man sich durch Meditation besser kennenlernt, ist eine alte Hoffnung und kaum
 - **[[Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich#Heraus aus dem Einzelnen, mit dem Körper|Yasuo Deguchi]]:** Nicht-Selbst und wahres Ich sagen für ihn letztlich das Gleiche, nämlich dass uns das einzelne Ich nicht festhalten darf. Im Zazen könne man das erfahren.
 - **[[Denker/Erich Fromm — Psychologie fuer Nichtpsychologen#Jeden Morgen, bis zum letzten Tag|Erich Fromm]]** (1973): Am besten verbindet man Atem- und Konzentrationsübungen mit der Selbstanalyse, jeden Morgen, bis zum letzten Tag; es gehe darum, sich zu erkennen und von Angst und Gier frei zu werden.
 - **[[Denker/Hartmut Rosa — Warum uns die Energie ausgeht#Was er zur Achtsamkeit sagt|Hartmut Rosa]]:** Der Mensch ist keine Batterie, die man in der Wellnessoase auflädt; wer die Woche über nur Vorgaben ausführt, dem fehle das Handeln unter Menschen. Über Meditation selbst sagt er dort nichts.
+- **[[Denker/Walther Ziegler — Spinoza in 60 Minuten#Verschwindet ein Gefühl, wenn man es versteht?|Baruch de Spinoza]]** (1677): Ein Affekt hört auf, Leidenschaft zu sein, sobald wir ihn klar verstehen. Von Meditation spricht er nicht; sein Weg führt über den Begriff, nicht über die Empfindung.
 
 > [!question] Die Reibung
 > Gegen Angst wirkt der Kurs so gut wie die Tablette, und das ist gut gemessen. Beim Mitgefühl, um das es Ricard und dem Dalai Lama eigentlich geht, zeigt sich die Wirkung vor allem dort, wo der Lehrer mitschreibt und die Vergleichsgruppe nichts tut. *Wirkt Meditation dort am sichersten, wo sie am wenigsten von dem will, wofür die Traditionen sie erfunden haben?*
@@ -159,6 +162,7 @@ Und es gibt einen zweiten Schaden, den keine Studie misst: den an der Absicht. W
 | 22.12.2026 | [[Denker/Josef Pieper — Glueck im Schauen#Können wir noch schauen, wenn nichts zu tun ist?\|Josef Pieper — Glück im Schauen]] | Was sich ändert: allein mit den eigenen Gedanken (Wilson 2014, Widerspruch Fox 2014), Freude daran und Meditationserfahrung in elf Ländern (Buttrick 2019) |
 | 24.12.2026 | [[Denker/Erich Fromm — Psychologie fuer Nichtpsychologen#Kann man sich selbst auf die Schliche kommen?\|Erich Fromm — Psychologie für Nichtpsychologen]] | Was sich ändert: Selbsterkenntnis als These (Carlson 2013), Gedächtnis ja, Wahrnehmung nein (Baird 2014), Körperbeobachtung und Selbsturteil (Schmidt 2019) · nur hier im Panorama: Entfremdung nach kurzer Übung (Thakur & Baumann 2024) · Fromm als Stimme |
 | 24.12.2026 | [[Denker/Hartmut Rosa — Warum uns die Energie ausgeht#Hilft Achtsamkeit gegen Burnout?\|Hartmut Rosa — Warum uns die Energie ausgeht]] | Was sich ändert: Achtsamkeit gegen Burnout (Lin 2026, Esperança 2026, Panagioti 2017, Fleming 2024); Rosa als Stimme |
+| 24.12.2026 | [[Denker/Walther Ziegler — Spinoza in 60 Minuten#Verschwindet ein Gefühl, wenn man es versteht?\|Walther Ziegler — Spinoza in 60 Minuten]] | Was sich ändert: Gefühle benennen (Lieberman 2007, Torre & Lieberman 2018, Widerspruch Nook 2021), umdeuten (Webb 2012); Spinoza als Stimme |
 
 Beim Anlegen am 03.11.2026 kamen hinzu: Fox 2014, Valk 2017, Goyal 2014, Galante 2021, Hoge 2022, Kuyken 2016, Kreplin 2018, Goldberg 2021, Britton 2021, Schlosser 2019, Lindahl 2017.
 

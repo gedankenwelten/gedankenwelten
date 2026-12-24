@@ -105,7 +105,7 @@ Die Kritik an *Die Unterwerfung* ([Perlentaucher](https://www.perlentaucher.de/b
 - **[[DenkerVita/Andreas Reckwitz|Andreas Reckwitz]]** — dieselbe Genealogie des Fortschritts als säkularisierte Heilsgeschichte; Reckwitz will lernen, Verlust zu tragen, Blom hofft auf einen neuen „Metabolismus“.
 - **[[DenkerVita/Hartmut Rosa|Hartmut Rosa]]** — Blom schätzt dessen Resonanzbegriff und gibt dem Verfügbarmachen der Welt eine Vorgeschichte bis zum Gilgamesch.
 - **Theodor W. Adorno & Max Horkheimer** — die *Dialektik der Aufklärung* als Vorläuferin; Blom erzählt dieselbe Herrschaft über Natur als Kontinuität der Theologie → [[Walther Ziegler — Adorno in 60 Minuten]]
-- **Baruch de Spinoza** — *Deus sive natura* ist Bloms Gegenformel zur Unterwerfung → [[Gert Scobel - Die gefaehrlichste Frage unseres Lebens]]
+- [[DenkerVita/Baruch de Spinoza|Baruch de Spinoza]] — *Deus sive natura* ist Bloms Gegenformel zur Unterwerfung → [[Gert Scobel - Die gefaehrlichste Frage unseres Lebens]]
 - **[[DenkerVita/Martyna Linartas|Martyna Linartas]]** — die Erbengesellschaft als Befund hinter Bloms „neuem Adel“; beide mit Piketty.
 - **Tilo Wesche** — gibt der Natur rechtlich zurück, was ihr der Bibelsatz nahm → [[Tilo Wesche - Rechte der Natur Eigentum Kolonialismus]]
 - **[[DenkerVita/Michael Hampe|Michael Hampe]]** — Spinozist wie Blom; liest den freien Willen als Erbe der Theologie, wie Blom den Fortschritt.

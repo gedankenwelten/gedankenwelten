@@ -132,6 +132,7 @@ In der Sowjetischen Besatzungszone und der DDR überwog bis in die 1980er Jahre 
 - [[DenkerVita/Dominik Finkelde|Dominik Finkelde]] — Für den Münchner Jesuiten ist Nietzsche die Drehscheibe, an der sich die Moderne spaltet: Er kritisiere nicht Fehlformen der Vernunft, sondern ihren Geltungsanspruch im Ganzen. Seine Lehre zur Philosophie der Neuesten Zeit führt von Nietzsche über Foucault, Derrida und Deleuze bis Žižek.
 - [[DenkerVita/Stephan Marks|Stephan Marks]] — Eine leise Seite Nietzsches und ein offener Widerspruch: „Was ist dir das Menschlichste? — Jemandem Scham ersparen“ (*Die fröhliche Wissenschaft* 274). Der Sozialwissenschaftler Marks zitiert den Satz und widerspricht: Wer jede Scham erspart, lässt den anderen mit seinem Fehler allein. Er will Scham zumuten, ohne zu beschämen.
 - [[DenkerVita/Benjamin Andrae|Benjamin Andrae]] — Er beruft sich auf Nietzsches Satz, der Begriff einer Sache werde vollständiger, je mehr Affekte zu Wort kommen, und lässt darum Gefühle in der Frage mitreden, ob die Vergangenheit noch existiert.
+- [[DenkerVita/Baruch de Spinoza|Baruch de Spinoza]] — „Ich habe einen Vorgänger und was für einen!“, schreibt Nietzsche am 30. Juli 1881 an Franz Overbeck. In fünf Punkten findet er sich wieder, darunter die Leugnung der Willensfreiheit und der Zwecke ([Postkarte 135](http://www.nietzschesource.org/#eKGWB/BVN-1881,135)).
 
 ## Gedankenwelten-Notes
 

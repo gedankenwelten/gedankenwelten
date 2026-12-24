@@ -126,6 +126,7 @@ Kein Parteidenker. Hampe steht in der Tradition einer skeptischen, pragmatischen
 
 - [[DenkerVita/John Dewey|John Dewey]] — der Pragmatist, auf den Hampe sich beruft, wenn er die großen Theorien essentialistisch nennt und die Schule als Ort sieht, über den eine Gesellschaft sich erneuert; was Deweys Student Ambedkar aus der Gewohnheit machte, zeigt [[Scott Stroud — Ambedkar, Dewey und die soziale Demokratie]].
 - **[[DenkerVita/John-Dylan Haynes|John-Dylan Haynes]]** — Der Hirnforscher kommt vom Scanner her zu einer Freiheit, die mit dem Naturgesetz vereinbar ist; er sucht sie in Wünschen zweiter Ordnung, Hampe in der Macht, das Gewollte umzusetzen.
+- [[DenkerVita/Baruch de Spinoza|Baruch de Spinoza]] — Hampe nimmt von ihm zwei Gedanken mit: Im Kopf sitzt kein Schalter, der frei Ja oder Nein sagt, und Religion kann das Herz bilden, ohne dass ihre Geschichten Tatsachen sein müssen.
 
 ---
 

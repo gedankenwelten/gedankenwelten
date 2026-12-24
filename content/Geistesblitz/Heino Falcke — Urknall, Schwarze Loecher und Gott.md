@@ -404,6 +404,10 @@ Ein Kapitel vor Falckes erstem Leben: Nach dem Chemiker Oliver Trapp hing der An
 
 Benjamin Andrae macht aus dem Licht, das Zeit braucht, ein Argument: Gäbe es nur die Gegenwart, empfinge ich von jedem Gegenüber bloß Nachrichten aus einer Vergangenheit, die es nicht mehr gibt. Weil ihm dieses Bild zu einsam ist, spricht es für ihn dafür, dass die Vergangenheit noch existiert.
 
+### → [[Denker/Walther Ziegler — Spinoza in 60 Minuten#Der Gott Einsteins|Walther Ziegler — Spinoza in 60 Minuten]]
+
+Zwei Physiker, zwei Götter. Einstein glaubte an Spinozas Gott, der sich in der Harmonie des Seienden zeigt und sich nicht um Menschen kümmert. Falckes Gott hört zu. Beide verbinden ihren Glauben mit dem Staunen über die Naturgesetze, so unsere Gegenüberstellung.
+
 ---
 
 ## Weiterdenken

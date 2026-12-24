@@ -2,7 +2,7 @@
 title: "Was bewirkt Strafe?"
 date: 2026-12-02
 erstellt: 2026-12-02
-aktualisiert: 2026-12-02
+aktualisiert: 2026-12-24
 description: "Härter oder weicher? Die Forschung fragt anders: wie sicher die Folge kommt, was die Haft aus dem Bestraften macht, und was die Strafe dem schuldet, dem Unrecht geschah."
 raetsel: "Nicht wie schwer die Tür ist, sondern ob sie zufällt."
 panorama-art: wachsend
@@ -92,6 +92,8 @@ Und manche trifft die Haft, weil sie arm sind. Wer eine Geldstrafe nicht zahlen 
 
 Das deutsche Recht kennt mehr als einen Zweck. „Die Schuld des Täters ist Grundlage für die Zumessung der Strafe“, beginnt § 46 StGB, und im selben Absatz sind die Wirkungen auf sein künftiges Leben zu berücksichtigen ([§ 46 StGB](https://www.gesetze-im-internet.de/stgb/__46.html)). Das Bundesverfassungsgericht zählt zu einer angemessenen Strafe ausdrücklich „Schuldausgleich, Prävention, Resozialisierung, Sühne und Vergeltung für begangenes Unrecht“ ([BVerfGE 45, 187](https://www.servat.unibe.ch/dfr/bv045187.html)). Vergeltung steckt also im Recht selbst, nicht nur im Bauchgefühl der Zuschauer.
 
+Und wenn der Täter gar nicht anders konnte? Wer den freien Willen bestreitet, müsste die Vergeltung aufgeben und dürfte nur noch vorbeugen. In einer Reihe von vier Studien wollten Menschen, die am freien Willen zweifelten oder denen man Hirnforschung erklärt hatte, tatsächlich weniger vergelten ([Shariff u. a. 2014](https://doi.org/10.1177/0956797614534693); eine Wiederholung misslang). Über 145 Experimente hinweg ließ sich der Glaube daran zwar schwächen, messbare Folgen fanden sich aber nicht ([Genschow u. a. 2022](https://doi.org/10.1177/10888683221087527), Meta-Analyse).
+
 Was Opfer von der Strafe haben, ist erstaunlich wenig erforscht. Der Psychologe Ulrich Orth befragte Opfer von Gewalttaten vor und nach dem Prozess: Eine höhere Strafe stillte ihre Rachegefühle nur teilweise und nur vorübergehend, und Jahre später sagte die Strafhöhe sie nicht mehr voraus ([Orth 2004](https://doi.org/10.1002/ab.20003), zwei kleine Einzelstudien). Er folgert selbst, dass sich schärfere Strafen damit nicht begründen lassen. In Experimenten der Sozialpsychologie stellte sich Genugtuung vor allem dann ein, wenn der Täter verstand, wofür er bestraft wurde ([Gollwitzer u. a. 2011](https://doi.org/10.1002/ejsp.782), Experimente). In einer neueren Reihe war es die Veränderung des Täters und nicht die Strafe, die das Gefühl gab, Gerechtigkeit sei geschehen ([Hechler u. a. 2023](https://doi.org/10.1111/bjso.12613), Experimente mit Alltagskränkungen, nicht mit Straftaten).
 
 Daran knüpft an, was die wiederherstellende Gerechtigkeit versucht, *restorative justice*: Treffen zwischen Täter und Opfer senkten in zehn randomisierten Studien die Rückfälle mäßig, und die Opfer waren zufriedener als nach einem gewöhnlichen Verfahren ([Strang u. a. 2013](https://doi.org/10.4073/csr.2013.12), Campbell-Übersicht). Für Gewalt in Partnerschaften gibt es dazu keine Wirkungsstudien, und Machtgefälle und Retraumatisierung sind bekannte Risiken; die Istanbul-Konvention verbietet darum verpflichtende Schlichtung (Art. 48, [Europarat 2011](https://rm.coe.int/168008482e)). Auch der größte Versuch dieser Art hat Grenzen gezeigt. In Südafrika, das Tätern Straffreiheit gegen die ganze Wahrheit anbot, fanden Opfer die Amnestie im Rückblick ungerechter als am Anfang, und ihr Wunsch nach Rechenschaft wuchs ([Backer 2010](https://doi.org/10.1093/ijtj/ijq015), Panelstudie mit 153 Opfern).
@@ -106,10 +108,11 @@ Für Frauen nach Gewalt durch den Partner ist die erste Schuld des Staates eine 
 - **[[Ralf K. Wuestenberg — Versoehnung und Amnestie#Amnestie ja, Amnesie nein|Ralf K. Wüstenberg]]:** Was ein Opfer braucht, sei oft nicht zuerst die Strafe für den Täter, sondern gesehen zu werden; so begründet der Theologe Südafrikas Tausch von Wahrheit gegen Straffreiheit.
 - **[[NDR Story — Richter und Taeter, Wiedersehen auf St. Pauli#Madona Hass und Dank zugleich|Madona]]:** Als Angeklagte wollte sie, dass der Richter sie selbst fragt, was passiert ist: „Es war schon Unrecht, weil es staut sich 'ne Wut.“
 - **[[Eve Morisi — Camus gegen die Todesstrafe#Alles Töten auf einer Ebene|Albert Camus]]:** Wenn der Staat tötet, tötet er kalt, ohne die Leidenschaft, die den einzelnen Täter entschuldigt; so liest die Literaturwissenschaftlerin Ève Morisi seinen Einwand.
-<details><summary>Weitere Stimmen (2)</summary>
+<details><summary>Weitere Stimmen (3)</summary>
 
 - **[[Ralf K. Wuestenberg — Versoehnung und Amnestie#Rache, Recht und Vergessen — die Einführung|Jörg Benedict]]:** Der Rostocker Rechtsprofessor, der Wüstenbergs Vortrag einleitet: Das Recht sei aus der Rache gekommen und habe sie eingehegt, schon das „Auge um Auge“ habe sie auf ein Maß begrenzt.
 - **[[Michael Hampe — Warum Debatten ueber KI und Willen truegen#Strafrecht — der Rücktritt von der Tat|Michael Hampe]]:** Das Strafrecht setzt eine Instanz voraus, die im letzten Moment zurücktreten kann; der Philosoph hält sie für wenig plausibel, abschaffen will er die Unterscheidungen trotzdem nicht.
+- **[[Denker/Walther Ziegler — Spinoza in 60 Minuten#Wofür straft man, wenn niemand anders konnte?|Baruch de Spinoza]]** (1676): Wer durch einen Hundebiss toll wird, ist zu entschuldigen und wird doch mit Recht getötet; der gute Richter straft ohne Hass, zum Schutz der anderen.
 </details>
 
 > [!question] Die Reibung
@@ -124,6 +127,7 @@ Für Frauen nach Gewalt durch den Partner ist die erste Schuld des Staates eine 
 | 17.11.2026 | [[NDR Story — Richter und Taeter, Wiedersehen auf St. Pauli#Wirkt Strafe bei Jugendlichen?\|NDR Story — Richter und Täter, Wiedersehen auf St. Pauli]] | Gründungsnote. *Macht Haft besser?* bei Jugendlichen: Hohmann-Fricke & Jehle 2024, Aizer & Doyle 2015, Petrosino 2010/2013, Lipsey 2009, Laub & Sampson 2001; Etikettierung (Bernburg & Krohn 2003, Motz u. a. 2019); Täter-Opfer-Treffen (Strang u. a. 2013) |
 | 25.11.2026 | [[Christina Clemm — Gegen Frauenhass#Hilft Strafe?\|Christina Clemm — Gegen Frauenhass]] | Gründungsnote. Härte gegen Gewissheit bei Gewalt gegen Frauen: Chalfin & McCrary 2017, Loeffler & Nagin 2022, Bhuller u. a. 2020, Festnahme-Experimente (Sherman & Berk 1984, Maxwell u. a. 2002, Sherman & Harris 2015), Campbell u. a. 2003, Täterprogramme (Arce u. a. 2020, Travers u. a. 2021), Istanbul-Konvention Art. 48 |
 | 02.12.2026 | *Anlage des Panoramas* | Abschreckung allgemein (Nagin 2013, Dölling u. a. 2009, NRC 2012), überlegte Taten (Kleven u. a. 2011, Simpson u. a. 2014, Paternoster & Simpson 1996), Opferforschung (Orth 2004, Gollwitzer u. a. 2011, Hechler u. a. 2023), Wegsperr-Effekt (Buonanno & Raphael 2013), Rechtslage (§§ 43, 46 StGB, § 2 StVollzG, Lebach-Urteil), Ersatzfreiheitsstrafe (BT-Drs. 21/7170) |
+| 24.12.2026 | [[Denker/Walther Ziegler — Spinoza in 60 Minuten#Wofür straft man, wenn niemand anders konnte?\|Walther Ziegler — Spinoza in 60 Minuten]] | Strafe ohne freien Willen: Shariff u. a. 2014, Genschow u. a. 2022; Spinoza (Brief 78, *Ethik* IV 63) als Stimme |
 
 ---
 

@@ -7594,3 +7594,13 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **DenkerVita** | [[DenkerVita/Julian Reichelt]] |
 | **Primärquellen** | [Bundestag, DIP: Plenarprotokolle und Kleine Anfragen](https://dip.bundestag.de/) (auch Quelle der Grafik) · [Abschlussbericht der Kommission zur reproduktiven Selbstbestimmung 2024](https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/K/Kom-rSF/Abschlussbericht_Kom-rSF.pdf) · [OVG Schleswig, 23.04.2026](https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/OVG/Presse/PI_OVG/2026_04_23-beschwerde_nius_erfolglos) |
 | **Transkript** | `Gedankenwelten/Transkripte/ZAPP_Wie_gross_ist_NIUS_Transkript.txt` |
+
+## Walther Ziegler — Spinoza in 60 Minuten (23.12.2026)
+
+| | |
+|---|---|
+| **Vortrag / Video** | [Spinoza in 60 Minuten – der Gott Einsteins](https://www.youtube.com/watch?v=lWrBy4Qk69I) |
+| **Notiz** | [[Walther Ziegler — Spinoza in 60 Minuten]] |
+| **DenkerVita** | [[DenkerVita/Baruch de Spinoza]] · [[DenkerVita/Walther Ziegler]] |
+| **Primärquellen** | [*Ethik*, übers. von Berthold Auerbach](https://projekt-gutenberg.org/authors/baruch-de-spinoza/books/ethik) · [*Theologisch-politischer Traktat*, übers. von Jakob Stern](https://projekt-gutenberg.org/authors/baruch-de-spinoza/books/der-theologisch-politische-traktat) · [Briefe, lateinisch, hg. von Hugo Ginsberg](https://archive.org/details/derbriefwechsel01colegoog) · [Einsteins Telegramm, JTA 28.04.1929](https://www.jta.org/archive/professor-einstein-declares-his-faith-in-spinozas-god) |
+| **Transkript** | `Gedankenwelten/Transkripte/Ziegler_Spinoza_Transkript.txt` |

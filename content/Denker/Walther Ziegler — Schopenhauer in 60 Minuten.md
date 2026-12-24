@@ -300,6 +300,10 @@ Langeweile befällt nach Schopenhauer sogar die klügeren Tiere. Ob sie auch den
 
 Auch Pieper kommt vor dem Bild zur Ruhe, doch bei ihm setzt das Wollen nicht aus, es kommt an. Voraussetzung ist eine Zustimmung zur Welt, die Schopenhauer verweigert.
 
+### → [[Denker/Walther Ziegler — Spinoza in 60 Minuten#Der Stein, der glaubt, er wolle fliegen|Walther Ziegler — Spinoza in 60 Minuten]]
+
+Im Spinoza-Vortrag sagt Ziegler, Schopenhauer habe den Willen zum Leben bei Spinoza abgeschrieben. Dort strebt jedes Ding danach, in seinem Sein zu bleiben, und Spinoza sieht darin nichts Blindes und kein Leiden. Der Unterschied ist unsere Anmerkung.
+
 ---
 
 ## Weiterdenken

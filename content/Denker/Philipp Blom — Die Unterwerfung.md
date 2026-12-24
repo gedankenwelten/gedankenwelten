@@ -477,6 +477,10 @@ Hampe sieht bei den Tech-Unternehmern ein voraufklärerisches Religionsverständ
 
 Auch Ai Weiwei liest das Verhältnis der Deutschen zu ihrer Geschichte als Verletzung, aber mit umgekehrtem Schluss. Für ihn ist die Wunde der 1930er- und 40er-Jahre nie verheilt und lässt die Deutschen heute über Israel und Palästina schweigen. Blom dagegen sieht Vermeidungshaltungen, die nach zwei bis drei Generationen auslaufen.
 
+### → [[Denker/Walther Ziegler — Spinoza in 60 Minuten#Gott oder die Natur|Walther Ziegler — Spinoza in 60 Minuten]]
+
+Bloms Gegenformel *Deus sive natura*, ausführlich erklärt. Beim Nachlesen zeigt sich auch eine Grenze: Spinoza hält das Verbot, Tiere zu schlachten, für Aberglauben und erlaubt, sie nach Belieben zu nutzen. Den Verzicht auf Herrschaft folgert Blom, nicht Spinoza.
+
 ---
 
 ## Weiterdenken

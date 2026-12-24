@@ -398,6 +398,10 @@ Der Hirnforscher Henning Beck teilt Hampes Zweifel an der Emergenz durch Größe
 
 Der Hirnforscher John-Dylan Haynes suchte an zwei Knöpfen nach dem, was Hampe das Relais nennt, und fand ein Vorzeichen, das nur wenig besser trifft als der Zufall. Auch er hält Freiheit und Naturgesetz für vereinbar; anders als Hampe setzt er auf Wünsche, die sich auf Wünsche richten. Die Gegenüberstellung ist unsere.
 
+### → [[Denker/Walther Ziegler — Spinoza in 60 Minuten#Der Stein, der glaubt, er wolle fliegen|Walther Ziegler — Spinoza in 60 Minuten]]
+
+Das Bild zu Hampes Relais: Ein Stein fliegt, weiß von seiner Bewegung und hält sich darum für frei. Im selben Brief sagt Spinoza, was er stattdessen Freiheit nennt, aus der Notwendigkeit der eigenen Natur zu handeln.
+
 ---
 
 ## Weiterdenken

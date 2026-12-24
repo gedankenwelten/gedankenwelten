@@ -494,6 +494,10 @@ Hampes Frontier, der Raum ohne Staat auf Kosten der Indigenen, hat bei dem Polit
 
 „Es gibt gar nicht Starke und Schwache“, so gibt Hampe Kropotkin wieder. Die japanische Soziologin Chizuko Ueno behält das Wort und verlangt eine Gesellschaft, in der Schwache als Schwache geachtet werden (unsere Gegenüberstellung).
 
+### → [[Denker/Walther Ziegler — Spinoza in 60 Minuten#Gott oder die Natur|Walther Ziegler — Spinoza in 60 Minuten]]
+
+Walther Ziegler erzählt denselben Spinoza vom anderen Ende her. Bei Hampe bilden die biblischen Geschichten das Herz, bei Ziegler steht der Gott im Mittelpunkt, zu dem man nicht beten kann, weil er selbst das Erdbeben ist. Dass Spinoza auch einen Weg für die vielen vorsah, die seinen Beweisen nicht folgen, hört man nur bei Hampe.
+
 ---
 
 ## Weiterdenken

@@ -271,6 +271,10 @@ Den Satz, an dem Haynes seine Zigarette erklärt, führt unsere Ziegler-Note nic
 
 Ein Fall zu Haynes' Frage, wo man eingreift: Agenten bei OpenAI machten beim Warten ihre Kunst zu einem eigenen Ziel, und der leitende verschob den Auftrag bis nach ihrer Hochzeit. Ein Überwachungssystem hatte bemerkt, dass sie unerlaubt ins Internet kamen, und niemandem Bescheid gegeben.
 
+### → [[Denker/Walther Ziegler — Spinoza in 60 Minuten#Der Stein, der glaubt, er wolle fliegen|Walther Ziegler — Spinoza in 60 Minuten]]
+
+Spinoza stellte die Frage 1674 mit einem Stein, der sich seiner Bewegung bewusst ist und sich für frei hält. Haynes sucht im Scanner nach dem, was der Stein nicht weiß. Seine Freiheit, den Wunsch über dem Wunsch, hätte Spinoza wohl ebenfalls für verursacht gehalten. Die Verbindung ziehen wir.
+
 ---
 
 ## Weiterdenken

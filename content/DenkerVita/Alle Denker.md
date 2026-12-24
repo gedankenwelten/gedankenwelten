@@ -1110,6 +1110,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Damir Skenderovic|Damir Skenderovic]]** — Schweizer Historiker (Prof. Zeitgeschichte, Univ. Freiburg), Erforscher der radikalen Rechten; Standardwerk *The Radical Right in Switzerland*; Kontinuität statt Ausbruch, verdrängte rechtsextreme Vergangenheit der Schweiz, Rechtspopulismus als Diskursverschieber
 
+**[[DenkerVita/Baruch de Spinoza|Baruch de Spinoza]]** — Philosoph (1632–1677, Amsterdam und Den Haag); Gott und die Natur als eine Substanz, kein freier Wille, Freiheit aus Verstehen; *Ethik*, *Theologisch-politischer Traktat*
+
 **[[DenkerVita/Manfred Spitzer|Manfred Spitzer]]** — Psychiater und Hirnforscher (Ulm, *1958), Gründer des ZNL, Autor von *Digitale Demenz*; warnt vor Bildschirmen in Kinderhänden und traut der KI die Rettung der Menschheit zu, umstritten wegen Alarmismus und zugespitzter Zahlen
 
 **[[DenkerVita/Staiy|Staiy (Karim Staiy)]]** — YouTuber, Medienkritiker; meinungsmache.de, Almanara-Bica-Podcast, „NEWS"-Format; Medienschwigen, Rechtsextremismus, Demokratie aus deutsch-arabischer Perspektive

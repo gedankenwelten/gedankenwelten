@@ -197,3 +197,8 @@ Wilholt stellt klar, dass Descartes den Traum und den bösen Dämon als Prüfste
 ### → [[Geistesblitz/Anke Graness — Denken in Beziehungen|Anke Graneß — Denken in Beziehungen]]
 
 Anke Graneß fragt, ob Descartes' Substanz, die keines anderen Dinges bedarf, eine europäische Sonderposition ist, und stellt seinem Satz aus dem *Discours* über die schwer zu entdeckenden Wahrheiten ein Erkennen gegenüber, das in Gemeinschaft geprüft wird.
+
+### → [[Denker/Walther Ziegler — Spinoza in 60 Minuten#Eine Substanz, viele Gestalten|Walther Ziegler — Spinoza in 60 Minuten]]
+
+Spinoza streicht Descartes' Zweiteilung: Körper und Geist sind dasselbe, einmal als Ding und einmal als Gedanke betrachtet. Die Frage, wie der Geist den Beinen Bescheid gibt, stellt sich damit nicht mehr.
+

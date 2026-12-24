@@ -342,6 +342,10 @@ Fromm will, dass man nach einer nicht zu langen Analyse sein eigener Analytiker 
 
 Fromm empfiehlt für den Morgen Atemübungen und Konzentrationsübungen, wie man sie zum Beispiel in der buddhistischen Meditation finde, und verbindet sie mit der Selbstanalyse. Der Vipassana-Lehrer S. N. Goenka zieht hier eine Grenze: Ānāpāna sei keine Atemübung, der Atem werde beobachtet, wie er kommt und geht. Fromm fragt nach den Motiven, Goenka lässt am Atem üben, das Wirkliche zu bemerken. Nebeneinandergestellt haben wir die beiden.
 
+### → [[Denker/Walther Ziegler — Spinoza in 60 Minuten#Der Stein, der glaubt, er wolle fliegen|Walther Ziegler — Spinoza in 60 Minuten]]
+
+Was Fromm an Spinoza bewundert, ist in einem Brief ein Bild geworden. Ein Stein fliegt durch die Luft und meint, er wolle es so. Die Menschen seien sich ihres Verlangens bewusst und kennten die Ursachen nicht.
+
 ---
 
 ## Weiterdenken
