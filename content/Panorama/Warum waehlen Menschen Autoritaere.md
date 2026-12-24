@@ -501,6 +501,10 @@ Am 8. Dezember 2026 wird in Sachsen-Anhalt der erste AfD-Ministerpräsident gew�
 
 Wenn eine Demokratie keine gemeinsame Zukunft mehr beschreibt, bekommt Zulauf, wer die Vergangenheit verspricht. Dort stehen die Stimmen, die nach Bildern einer anderen Welt suchen, und die, die ihnen misstrauen.
 
+### → [[Panorama/Wie gespalten sind wir|Panorama: Wie gespalten sind wir?]]
+
+Dort geht es um das Verhältnis aller zueinander, hier um die Wähler einer Seite. Beide treffen sich am Graben um die AfD.
+
 ---
 
 ## Weiterdenken

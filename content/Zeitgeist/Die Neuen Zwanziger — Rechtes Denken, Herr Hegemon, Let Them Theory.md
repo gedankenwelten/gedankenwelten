@@ -72,7 +72,7 @@ Stefan und Wolfgang diagnostizieren: klassische Debilität im Žižek'schen Sinn
 
 ### Nils Kumkar — Drei Ursachen der gefühlten Polarisierung [▶ 47:00]
 
-Im selben SWR-Gespräch liefert der Soziologe **Nils Kumkar** die analytische Gegenposition. Sein Kernargument: Eine „Krise des Gemeinsamen" und „Erschöpfung von Zukunftsvorstellungen" erzeugen Nullsummenspiel-Denken — wenn Frauen Rechte einfordern, fühlen Männer sich automatisch beschnitten.
+Im selben SWR-Gespräch liefert der Soziologe [[DenkerVita/Nils C. Kumkar|**Nils C. Kumkar**]] die analytische Gegenposition. Sein Kernargument: Eine „Krise des Gemeinsamen" und „Erschöpfung von Zukunftsvorstellungen" erzeugen Nullsummenspiel-Denken — wenn Frauen Rechte einfordern, fühlen Männer sich automatisch beschnitten.
 
 Die gefühlte Polarisierung ist kein Abbild der Gesellschaft, sondern Produkt dreier Faktoren: **(1)** das soziale Nahumfeld von Journalist:innen in Berlin, **(2)** gezielte Medienstrategien der Rechten, **(3)** massenmediale Konfliktinszenierung. [▶ 50:06]
 
@@ -139,7 +139,9 @@ Stefan und Wolfgang schließen mit einer ironischen Anwendung: Let them buy the 
 > Alexander Gauland bezeichnete die Flüchtlingskrise 2015 tatsächlich als „Geschenk" für die AfD, die zu jenem Zeitpunkt wegen interner Machtkämpfe (Lucke-Abspaltung) vor dem Zerfall stand. Quelle: [tagesschau.de — Chronik der AfD](https://www.tagesschau.de/inland/innenpolitik/afd-chronik-100.html)
 
 > [!warning] Vereinfacht — Kumkars Drei-Faktoren-Modell
-> Kumkars Analyse der gefühlten Polarisierung ist plausibel und deckt sich mit seiner Forschung (*Aufstand der Gefühle*, 2024), vereinfacht aber die Rolle von Social-Media-Algorithmen als eigenständigem Treiber — ein Faktor, den er in der Radiosendung nicht separat benennt. Keine unabhängige Quelle gefunden, die genau diese Dreier-Zerlegung bestätigt.
+> Kumkars Analyse der gefühlten Polarisierung ist plausibel und deckt sich mit seiner Forschung (*Polarisierung. Die Ordnung der Politik*, Suhrkamp 2025), vereinfacht aber die Rolle von Social-Media-Algorithmen als eigenständigem Treiber — ein Faktor, den er in der Radiosendung nicht separat benennt. Keine unabhängige Quelle gefunden, die genau diese Dreier-Zerlegung bestätigt.
+>
+> *Korrigiert am 24.12.2026: Hier und in der Quellenliste stand ein Buch, das Kumkar nicht geschrieben hat („Aufstand der Gefühle“, 2024). Gemeint war „Polarisierung“.*
 
 > [!warning] Vereinfacht — Ben Shapiros Obama-These
 > Shapiros Behauptung, Obama habe 2012 die Identitätspolitik „erfunden", ist eine stark vereinfachte Erzählung. Identitätspolitische Strategien existierten in beiden Parteien lange vor Obama. Die These vom „Narrowcasting" hat einen wahren Kern (datengetriebene Kampagnenführung), aber die Kausalitätskette von Obama zu Trump ist revisionistisch. Quelle: [The Atlantic — How Obama Changed the Game](https://www.theatlantic.com/politics/archive/2017/01/how-obama-changed-the-game/513936/)
@@ -160,7 +162,7 @@ Stefan und Wolfgang schließen mit einer ironischen Anwendung: Let them buy the 
 - Armin Mohler: *Die Konservative Revolution in Deutschland 1918–1932* (1950)
 - Armin Mohler: *Der faschistische Stil* (1973)
 - Götz Kubitschek: *Provokation* (2007)
-- Nils Kumkar: *Aufstand der Gefühle* (2024) — Analyse der gefühlten Polarisierung
+- Nils C. Kumkar: [*Polarisierung. Die Ordnung der Politik*](https://www.suhrkamp.de/buch/nils-c-kumkar-polarisierung-t-9783518128145) (Suhrkamp 2025) — Analyse der gefühlten Polarisierung
 - Omri Böhm: *Radikaler Universalismus* — Kritik der Identitätspolitik
 - Christoph Kucklick: *Die granulare Gesellschaft* — Datengetriebener Wahlkampf seit Obama 2012
 - Ben Shapiro: *Lions and Scavengers* — Shapiros Gesellschaftstheorie
@@ -234,3 +236,6 @@ Kubitscheks "politischer Staat, in dem über bestimmte Dinge nicht mehr diskutie
 
 Dieselbe Übung an amerikanischem Material: zwei Ideenhistoriker lesen Rand, Thiel, Yarvin und Andreessen, statt sie zu verurteilen. Was hier Mohlers „faschistischer Stil" und Kubitscheks Agonalität ist, heißt dort Trolling und esoterisches Schreiben — Yarvin baut eine Gewaltfantasie aus und ruft danach „schlechter Traum, sorry". Und „notfalllibertär" findet in Andreessens Manifest sein Spiegelbild: ein Prinzip, das die eigene Ausnahme schon mitliefert.
 
+### → [[Zeitgeist/Nils C. Kumkar — Polarisierung, Gefahr oder Motor|Nils C. Kumkar — Polarisierung: Gefahr oder Motor?]]
+
+Kumkars Gedanke in seinen eigenen Worten, ein Vortrag auf der re:publica 2026. Dort tritt das Berliner Umfeld der Journalisten zurück, und die Form des öffentlichen Gesprächs rückt nach vorn.

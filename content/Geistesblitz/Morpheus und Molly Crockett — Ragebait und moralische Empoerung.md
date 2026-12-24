@@ -357,6 +357,10 @@ Mössner sagt, Code könne man ändern. Im Film erzählt der frühere YouTube-En
 
 Mai Thi Nguyen-Kim stellt den Kommentarspalten eine verwandte Frage: Wer schreibt dort überhaupt, und wie viele denken wirklich so?
 
+### → [[Zeitgeist/Nils C. Kumkar — Polarisierung, Gefahr oder Motor#Lauter Vernünftige, umgeben von Extremisten|Nils C. Kumkar — Polarisierung: Gefahr oder Motor?]]
+
+Kumkar erklärt die Lagerbildung im Netz ohne Algorithmus: Zu viele reden gleichzeitig mit Unbekannten, und das Lager ist die schnellste Art, sich zurechtzufinden. Diese Note zeigt, was die Sortierung nach Reaktion noch obendrauf legt.
+
 ---
 
 ## Weiterdenken

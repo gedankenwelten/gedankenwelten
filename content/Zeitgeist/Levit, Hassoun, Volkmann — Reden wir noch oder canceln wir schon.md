@@ -340,6 +340,10 @@ Ai Weiwei erklärt abgesagte Ausstellungen ähnlich wie Levit die Ausladungen na
 
 Ähnlich wie Levit sagt der SPD-Politiker Michael Roth, er habe den Antisemitismus lange nur bei Rechtsextremen und in kleinen Migrantenkreisen gesucht; nach dem 7. Oktober finde er ihn auch in seiner „eigenen linken progressiven Familie“. Zugleich nennt Roth „antimuslimischen Rassismus“ einen Kampfbegriff, und Hassouns Team arbeitet mit genau diesem Begriff gegen Antisemitismus und antimuslimischen Rassismus zugleich. Beide Seiten dieses Abends treffen also Roth.
 
+### → [[Panorama/Wie gespalten sind wir|Panorama: Wie gespalten sind wir?]]
+
+Volkmanns „moralischer Absolutheitsanspruch“ und Hassouns Einladung in die Bäckerei gehören dort zu zwei Fragen: Mögen wir einander noch, und hilft es, miteinander zu reden?
+
 ---
 
 ## Weiterdenken

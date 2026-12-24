@@ -222,6 +222,10 @@ Gysi will CDU, CSU, SPD, Grüne und Linke an einen Tisch holen, um verlorene Wä
 
 Die Historikerin besprach 2023 Mouffes *Towards a Green Democratic Revolution* und fand im Hauptkapitel viel optimistische Rhetorik und „sehr wenig Theoriearbeit“ ([theorieblog](https://www.theorieblog.de/index.php/2023/02/radikaldemokratische-sprachlosigkeit-lesenotiz-zu-chantal-mouffes-towards-a-green-democratic-revolution/)). Sie selbst arbeitet mit dem streitbaren Politikbegriff des Philosophen Helmuth Plessner.
 
+### → [[Zeitgeist/Nils C. Kumkar — Polarisierung, Gefahr oder Motor#Einen anderen Streit anfangen|Nils C. Kumkar — Polarisierung: Gefahr oder Motor?]]
+
+Kumkar kommt aus der Soziologie zu einem ähnlichen Schluss: Die zwei Pole seien nicht abzuschaffen, es komme darauf an, worüber gestritten wird. Mouffe nennt er im Vortrag nicht, die Nähe ist unsere Lesart. Was bei ihm offenbleibt, ist ihre Unterscheidung von Gegner und Feind.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

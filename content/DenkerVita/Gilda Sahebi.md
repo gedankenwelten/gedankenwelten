@@ -91,6 +91,10 @@ Kurze SPD-Mitgliedschaft (2009–2014), heute parteilos. Ihre Arbeit ist explizi
 - [[DenkerVita/Kamran Safiarian|Kamran Safiarian]] — Der in Teheran geborene ZDF-Reporter nennt den Krieg von 2026 ein „riesengroßes Dilemma“. Sahebi fand ihn völkerrechtlich sehr klar und hielt es trotzdem für möglich, dass er das Land befreit. Safiarian glaubt nicht, dass sich eine Demokratie herbeibomben lässt.
 - [[DenkerVita/Shida Bazyar|Shida Bazyar]] — Auch ihre Eltern flohen als Gegner des Regimes aus dem Iran, sie selbst kam im Hunsrück zur Welt. Sahebi beschreibt, wie Mächtige Spaltung betreiben; die Schriftstellerin Bazyar sagt über den Vorwurf, wer Rassismus anspreche, spalte: „Die Spaltungen sind schon vorhanden.“
 
+### → [[DenkerVita/Nils C. Kumkar|Nils C. Kumkar]]
+
+Ein Widerspruch: Für Sahebi ist Polarisierung ein Instrument der Macht, dem sie das Verbinden entgegensetzt. Kumkar hält sie für ein Muster, das bleibt, und fragt, worum gestritten werden sollte.
+
 ## Gedankenwelten-Notes
 
 - [[Gilda con Arne — Rechte Milliardaere kaufen Medien]]

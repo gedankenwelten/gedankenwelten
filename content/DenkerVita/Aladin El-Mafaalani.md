@@ -117,6 +117,10 @@ Der ungarische Soziologe nennt die Schule ein Kastensystem, El-Mafaalani sieht i
 ### → [[DenkerVita/Justus Bender|Justus Bender]]
 Der Journalist nennt das Internet die gemeinsame Ursache des Rechtspopulismus, El-Mafaalani beschreibt genauer, was es tut: Es verbindet Misstrauische. Dass die AfD sich beim Regieren entzaubert, erwarten beide nicht.
 
+### → [[DenkerVita/Nils C. Kumkar|Nils C. Kumkar]]
+
+Dasselbe Rätsel, stabile Einstellungen in einer aufgewühlten Gesellschaft. El-Mafaalani löst es über die Misstrauischen, die einander gefunden haben, Kumkar über die Form der öffentlichen Rede.
+
 ## Gedankenwelten-Notes
 
 **Wo er spricht**

@@ -9,6 +9,16 @@ raetsel: "Er fragt den Lügner, wobei ihm das Lügen hilft."
 
 # Nils C. Kumkar
 
+![[assets/Nils-C-Kumkar-vita-banner.jpg|Tuschezeichnung auf gelblichem Papier: In einer weiten leeren Ebene sitzt ein Mann von hinten gesehen auf einem Stuhl und schreibt mit. Links und rechts ragt je ein großer Grammophontrichter auf, auf denen Krähen sitzen.|1200]]
+
+<details><summary>🎨</summary>
+
+**Paul Flora** (angelehnt) — feine Tuscheschraffur, viel leeres Papier, Krähen und trockener Humor. Flora, weil hier einer zwischen zwei Trichtern sitzt und mitschreibt, was sie tun, wenn sie reden. Eine erfundene Szene, kein Porträt.
+
+*Prompt:* Wide panoramic banner, 12:5 aspect ratio, pen and ink drawing in the style of Paul Flora: fine spidery black hatching on warm ivory paper, one thin wash of pale blue-grey. A wide empty plain under a huge sky. On the left a tall crooked gramophone horn, on the right another tall crooked gramophone horn, both turned toward each other. Between them, small, a man on a simple wooden chair, seen from behind, legs crossed, leaning forward with one hand behind his ear, a notebook on his knee, listening. A few black crows sit on both horns, unimpressed. Dry, melancholic humour, much empty space, delicate cross-hatching. No text, no letters, no signature.
+
+</details>
+
 ## Biographischer Snapshot
 
 > [!info] Wer spricht?
@@ -56,7 +66,7 @@ raetsel: "Er fragt den Lügner, wobei ihm das Lügen hilft."
 
 1. **Die Spaltung sitzt im Gespräch.** In den Meinungen der Deutschen findet er keine zwei Lager. Gespalten sei die politische Kommunikation, die abläuft, „als gäbe es zwei Lager“.
 2. **Polarisierung leistet etwas.** Sie macht unübersichtliche Debatten lesbar, gibt Nachrichten Gewicht und bringt Menschen zur Wahl. Darum hält er sie für kaum abschaffbar.
-3. **Rechtspopulismus ist eine Strategie.** Erfolgreich sei, wer einen der beiden Pole besetzt und sich als die Partei der Ausgeschlossenen zeigt. Den Gedanken entwickelt er an einem Text des Libertären Murray Rothbard von 1992.
+3. **Rechtspopulismus ist eine Strategie.** Erfolgreich sei, wer einen der beiden Pole besetzt und sich als „die Partei der anderen“ zeigt. Er stützt sich dabei auf einen Text des Libertären Murray Rothbard von 1992.
 4. **Alternative Fakten weichen aus.** Sie sollen selten überzeugen. Sie verhindern, dass aus einer unbequemen Tatsache etwas folgt.
 5. **Über Nazis reden, wenn man Nazis meint.** Das Wort Polarisierung sei oft eine unpolitische Art, über die extreme Rechte zu sprechen.
 
@@ -72,7 +82,7 @@ Kumkar spricht als Soziologe und hält sich mit Ratschlägen zurück. Am Ende se
 
 ### → [[DenkerVita/Steffen Mau|Steffen Mau]]
 
-Maus *Triggerpunkte* ist der Ausgangspunkt, auf dem Kumkar aufbaut: keine Spaltung durch die Mitte. Mau fragt weiter, wer die Erregung schürt, Kumkar fragt, warum die Zwei-Lager-Form so gut funktioniert, auch wo niemand sie schürt.
+Beide finden in den Einstellungen keine Spaltung durch die Mitte. Mau fragt weiter, wer die Erregung schürt, Kumkar fragt, warum die Zwei-Lager-Form so gut funktioniert, auch wo niemand sie schürt.
 
 ### → [[DenkerVita/Aladin El-Mafaalani|Aladin El-Mafaalani]]
 

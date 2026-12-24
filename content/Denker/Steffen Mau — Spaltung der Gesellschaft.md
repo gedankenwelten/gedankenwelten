@@ -555,6 +555,10 @@ Der Satz, den Mau von Habermas übernimmt, die Ostdeutschen hätten keine eigene
 
 Eine Antwort auf Maus Frage, warum die Verteilung niemanden mobilisiert, aus der Statuspsychologie: Wer im Kampf gegen Rassismus und Sexismus moralische Feinfühligkeit zeigt, gewinnt an Rang und greift darum die Rangordnung selbst selten an. Sauer meint damit ausdrücklich auch sein eigenes akademisches Milieu.
 
+### → [[Zeitgeist/Nils C. Kumkar — Polarisierung, Gefahr oder Motor|Nils C. Kumkar — Polarisierung: Gefahr oder Motor?]]
+
+Kumkar kommt zum selben Befund und fragt, warum sich das Bild der zwei Lager trotzdem hält. Mau sucht die Leute, die Erregung schüren, Kumkar zuerst die Form, in der öffentlich geredet wird. In seiner Nachbesprechung steht auch, was sich seit Maus Daten von 2022 verändert hat: Die Wählergruppen rücken auseinander.
+
 ---
 
 ## Weiterdenken

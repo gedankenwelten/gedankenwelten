@@ -311,6 +311,10 @@ Scherbakowa legt die Wirkung der Propaganda auf die Nachfrage: Sie sei nur erfol
 ### → [[Michael Fleming — Was die Alliierten wussten]]
 Ein Fall, in dem Absicht und Routine beide in den Akten stehen: beratende Zensur aus dem Ministerium, die die Redaktionen verinnerlichten.
 
+### → [[Panorama/Wie gespalten sind wir|Panorama: Wie gespalten sind wir?]]
+
+Was das Bild, das Medien und Plattformen zeichnen, mit unserem Blick aufeinander macht.
+
 ---
 
 ## Weiterdenken

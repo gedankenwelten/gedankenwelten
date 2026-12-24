@@ -83,6 +83,10 @@ Mau versteht sich als empirischer Soziologe, nicht als politischer Aktivist. Er 
 - [[DenkerVita/Heike Kluever|Heike Klüver]] — Sie beruft sich auf seine Warnung vor Gewalt nach einem AfD-Verbot. Und was bei ihm Polarisierungsunternehmer tun, heißt bei ihr, überzogene Bilder gezielt zu streuen; die Brücke ist unsere.
 - [[DenkerVita/Norbert Elias|Norbert Elias]] — *Was ist Soziologie?* ist Maus Tipp für den Einstieg ins Fach, mit dem Hinweis, dass die Sprache manchen schwerfallen kann.
 
+### → [[DenkerVita/Nils C. Kumkar|Nils C. Kumkar]]
+
+Beide finden in den Einstellungen der Deutschen keine Spaltung durch die Mitte. Mau fragt, wer die Erregung schürt, Kumkar, warum die Zwei-Lager-Form so gut funktioniert, auch wo niemand sie schürt.
+
 ---
 
 ## Gedankenwelten-Notes

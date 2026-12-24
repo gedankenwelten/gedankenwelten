@@ -366,3 +366,7 @@ Crockett liefert die Forschung zu Haidts Satz vom Dopamin der Empörung: Empöru
 ### → [[Zeitgeist/auslandsjournal — Ausgetrumpt#An der Zapfsäule oder an den Werten?|auslandsjournal — Ausgetrumpt (Der Trump Effekt #80)]]
 
 Am Morgen nach den Midterms 2026 sagt Theveßen, die Wähler seien gekommen, um abzustrafen, nicht wegen besserer Konzepte. Das ist negative Parteilichkeit, diesmal gegen den Amtsinhaber gewendet. Ob sie in Wut oder in Abscheu wurzelt, entscheidet nach Haidt, ob sie zurückpendeln kann.
+
+### → [[Panorama/Wie gespalten sind wir|Panorama: Wie gespalten sind wir?]]
+
+Haidts Amerika neben den deutschen Zahlen: Die Abneigung zwischen den Parteien stieg in den USA am stärksten, in Westdeutschland sank sie von 1977 bis 2017.

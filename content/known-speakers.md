@@ -810,6 +810,9 @@ Humboldt aktualisiert diesen Index automatisch nach jeder Tiefenanalyse.
 ## Niklas Luhmann
 **Status:** ✓ Vollanalyse → [[DenkerVita/Niklas Luhmann]]
 
+## Nils C. Kumkar
+**Status:** ✓ Vollanalyse → [[DenkerVita/Nils C. Kumkar]]
+
 ## Nadia Zaboura
 **Status:** ✓ Vollanalyse → [[DenkerVita/Nadia Zaboura]]
 

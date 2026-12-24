@@ -366,6 +366,10 @@ Dieselbe PSOE, die hier mit dem Kohleausstieg von 2018 als gelungener Fall mater
 
 Dieselbe Hoffnung, geschichtlich erzählt: Krisen als Momente gesellschaftlicher Erfindungskraft. Toozes Vorfrage, wer bestimmt, was Krise ist, steht dort in der Nachbesprechung.
 
+### → [[Panorama/Wie gespalten sind wir|Panorama: Wie gespalten sind wir?]]
+
+Toozes Satz über die Politik, die niemanden hinter sich lassen will, steht dort neben Mouffe, Deitelhoff und Sahebi.
+
 ---
 
 ## Weiterdenken

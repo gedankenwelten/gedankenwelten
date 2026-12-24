@@ -641,6 +641,10 @@ Gysi erzählt den Vertrauensverlust an Merz und der Schuldenbremse und nennt den
 
 Anja Krüger erklärt die Lust am großen Bruch mit dem Satz *„der Staat tut ja gar nichts für mich“*. Das liegt nah bei El-Mafaalanis Gedanken, Vertrauen komme zurück, wenn es spürbar bergauf geht.
 
+### → [[Zeitgeist/Nils C. Kumkar — Polarisierung, Gefahr oder Motor#Als gäbe es zwei Lager|Nils C. Kumkar — Polarisierung: Gefahr oder Motor?]]
+
+Dasselbe Rätsel, stabile Einstellungen und eine aufgewühlte Gesellschaft, mit einer anderen Lösung. El-Mafaalani sieht Misstrauische, die einander gefunden haben. Kumkar sieht eine öffentliche Rede, die abläuft, „als gäbe es zwei Lager“.
+
 ---
 
 ## Weiterdenken

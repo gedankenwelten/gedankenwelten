@@ -136,3 +136,6 @@ Ricœurs Antigone-Satz markiert die Schwelle, an der diese Note die Ideologisier
 
 Bubers Unterscheidung von Bestätigen und Billigen ist ein alter Ausweg aus dieser Spirale: dem Gegner als Person Ja sagen, ohne seiner Position zuzustimmen.
 
+### → [[Zeitgeist/Nils C. Kumkar — Polarisierung, Gefahr oder Motor|Nils C. Kumkar — Polarisierung: Gefahr oder Motor?]]
+
+Der Soziologe beschreibt von außen, was hier von innen erzählt wird. Jemanden schnell einem Lager zuzuschlagen, hilft uns, in einem unübersichtlichen Gespräch zu wissen, was er wohl meint. So wird aus einer Abkürzung die Falle.

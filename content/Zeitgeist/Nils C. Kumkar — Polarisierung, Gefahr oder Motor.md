@@ -29,6 +29,25 @@ stimme:
 
 # Nils C. Kumkar — Polarisierung: Gefahr oder Motor?
 
+![[assets/Nils-C-Kumkar-Polarisierung-banner.jpg|Gemälde: Auf einem hellen, leeren Platz stehen Hunderte kleine Gestalten in Mänteln und Hüten in zwei großen Spiralen. In der Lücke dazwischen einzelne Menschen, vorn zwei im Gespräch mit einem Hund, hinten blasse Fabriken mit Schornsteinen.|1200]]
+
+<details><summary>🎨</summary>
+
+**L. S. Lowry** (angelehnt) — die Streichholzmenschen vor den Fabriken Nordenglands, kalkiges Weiß, Schwarz, ein wenig Zinnober. Lowry, weil bei ihm jeder für sich steht und erst die Menge eine Figur ergibt. Hier legt sie sich um zwei Pole wie Eisenspäne um einen Magneten, und dazwischen reden zwei Leute über ihren Hund.
+
+*Prompt:* Wide panoramic banner, 12:5 aspect ratio, oil painting in the style of L. S. Lowry: a chalky off-white ground, hundreds of tiny dark matchstick figures in coats and hats, a few in dull red or ochre, seen from slightly above on an empty town square. The figures stand in long curved rows, exactly like iron filings around the two poles of a magnet, arcs bending from one dense knot of people on the left to another dense knot on the right. Many stand calmly in the middle, two chatting with a dog between them. Pale mill buildings and thin chimneys far on the horizon. Flat, dry paint, muted greys, ivory white, black, touches of vermilion. No text, no letters, no flags, no signature.
+
+</details>
+
+<details><summary>✒️</summary>
+
+**Angelehnt an Sebastian Haffner** — ein Versuch in dieser Tonlage. Geliehen: Ein Paradox in kurzen, klaren Sätzen auseinandernehmen, ohne es zu glätten.
+*Beim Schreiben still gewählt am 24.12.2026.*
+
+Keine Nachahmung, nur eine Anlehnung — die Gedanken sind die von Nils C. Kumkar, die Erzählstimme ist unsere.
+
+</details>
+
 > [!abstract] Worum es geht
 > Vier von fünf Deutschen halten ihre Gesellschaft für gespalten. Fragt man sie aber nach ihren Meinungen, sind die zwei Lager schwer zu finden. Der Soziologe Nils C. Kumkar hält deshalb niemanden für hysterisch. Er vermutet, dass wir am falschen Ort suchen: Gespalten sei die Art, wie öffentlich über Politik geredet wird, und das habe Gründe, die so schnell nicht verschwinden. Das bringt Leute an die Wahlurne, und es macht den Platz frei, auf dem die extreme Rechte sitzt. Seine Antwort auf die Titelfrage lautet darum: beides, und leider nur zusammen.
 
@@ -45,7 +64,7 @@ Quelle: [Nils C. Kumkar – Polarisierung: Gefahr oder Motor für die Demokratie
 
 ### Die Angst ist messbar, die Lager sind es kaum
 
-[▶ 0:00](https://www.youtube.com/watch?v=CDExxGr2WeI&t=0) — Kumkar beginnt mit zwei Handzeichen. Wer sorgt sich, dass die Meinungen immer weiter auseinanderdriften? Wer ist in seiner eigenen Meinung extremer geworden? Zwischen den beiden Antworten klafft die Lücke, um die es ihm geht. In fast allen westlichen Gesellschaften sei die Sorge um Polarisierung im letzten Jahrzehnt gewachsen. Die Polarisierung der Meinungen finde man in Deutschland „einfach gar nicht“, anderswo bleibe sie hinter der Befürchtung zurück *(ganz so glatt ist es nicht, bei einzelnen Themen stehen sich zwei Hälften gegenüber → [[#Faktencheck|Faktencheck]])*.
+[▶ 0:00](https://www.youtube.com/watch?v=CDExxGr2WeI&t=0) — Kumkar beginnt mit zwei Handzeichen. Wer sorgt sich, dass die Meinungen immer weiter auseinanderdriften? Wer ist in seiner eigenen Meinung extremer geworden? Zwischen den beiden Antworten klafft die Lücke, um die es ihm geht. In fast allen westlichen Gesellschaften sei die Sorge um Polarisierung im letzten Jahrzehnt gewachsen. Die Polarisierung der Meinungen finde man in Deutschland „einfach gar nicht“, anderswo bleibe sie hinter der Befürchtung zurück *(seit 2014 rücken die Wählergruppen auseinander, zwei feste Lager sind es nicht → [[#Faktencheck|Faktencheck]])*.
 
 [▶ 2:17](https://www.youtube.com/watch?v=CDExxGr2WeI&t=137) — Was findet man stattdessen? Viel Einigkeit und einen unordentlichen Rest:
 
@@ -59,7 +78,7 @@ Er stellt darum eine andere Frage ([▶ 1:31](https://www.youtube.com/watch?v=CD
 
 [▶ 3:02](https://www.youtube.com/watch?v=CDExxGr2WeI&t=182) — Der erste Fund kam aus einem Bremer Forschungsprojekt über Bilder von Politik. Kumkar und seine Kollegen setzten Menschen aus jeweils einer Berufsgruppe zusammen und ließen sie über Politik reden. In allen Runden kam das Gespräch schnell auf die Polarisierung, das große Problem der Gegenwart.
 
-[▶ 3:47](https://www.youtube.com/watch?v=CDExxGr2WeI&t=227) — Beim genauen Hinhören meinten sie Verschiedenes. Die einen fanden, bestimmte Standpunkte kämen nicht mehr zu Wort. Die anderen, man könne keine Politik mehr machen, ohne dass ständig jemand dazwischenredet. Wieder andere, die Politik höre nicht auf sie. Kumkar hält alle drei Sorgen für berechtigt. Sie widersprechen sich nur: Was die einen beruhigen würde, mehr Stimmen, wäre für die anderen gerade das Übel.
+[▶ 3:47](https://www.youtube.com/watch?v=CDExxGr2WeI&t=227) — Beim genauen Hinhören meinten sie Verschiedenes. Die einen fanden, bestimmte Standpunkte kämen nicht mehr zu Wort. Die anderen, man könne keine Politik mehr machen, ohne dass ständig jemand dazwischenredet. Wieder andere, die Politik höre nicht auf sie. Kumkar hält alle drei Sorgen für berechtigt, nur reden die Gruppen von unterschiedlichen Dingen. Man kann noch weiter gehen, finden wir: Was die einen beruhigen würde, mehr Stimmen, wäre für die anderen gerade das Übel.
 
 > *„Ist ja auch kein Wunder, wenn sich jeder um sein eigenes Problem sorgt, aber denkt, man hätte ein geteiltes.“* ([▶ 4:33](https://www.youtube.com/watch?v=CDExxGr2WeI&t=273))
 
@@ -109,7 +128,7 @@ Sein Beispiel ist die brandenburgische Landtagswahl vom September 2024, in der d
 > *„Das Problem ist, jetzt wählen die Leute und die wählen auch rechts.“*
 
 > [!note] Eigene Einschätzung
-> Das ist die unbequemste Stelle des Vortrags, und die Forschung gibt ihm darin weitgehend recht. Wer Beteiligung für den Gesundheitszustand der Demokratie hält, bekommt hier zwei Messwerte, die nicht zusammenpassen. Die Leute sind wieder da, und es ist die Abneigung, die sie gebracht hat.
+> Das ist die unbequemste Stelle des Vortrags. Dass scharfe Gegensätze und Abneigung Menschen an die Urne bringen, ist gut belegt. Ob sie auch den deutschen Anstieg seit 2009 erklären, ist damit nicht gezeigt. Falls Kumkar recht hat, bekommt jeder, der hohe Beteiligung für ein Zeichen von Gesundheit hält, zwei Messwerte, die nicht zusammenpassen: Die Leute sind wieder da, und gekommen sind sie aus Abneigung.
 
 > [!question] Weitergedacht
 > Wenn Abneigung die Wahllokale füllt: *Ist eine leisere Demokratie mit halb leeren Wahllokalen die gesündere, oder nur die bequemere für die, die ohnehin gehört werden?*
@@ -124,15 +143,15 @@ Sein Beispiel ist die brandenburgische Landtagswahl vom September 2024, in der d
 
 ### Ein Platz, der fünfzig Prozent wert ist
 
-[▶ 16:43](https://www.youtube.com/watch?v=CDExxGr2WeI&t=1003) — Nun kommt er zu dem, was er das Süßere nennt und was bitter ist. Fragt man nach, wovor sich die Leute bei „Polarisierung“ fürchten, landet man oft beim Aufstieg der extremen Rechten. [▶ 17:28](https://www.youtube.com/watch?v=CDExxGr2WeI&t=1048) — Dann solle man das auch sagen:
+[▶ 16:43](https://www.youtube.com/watch?v=CDExxGr2WeI&t=1003) — Zum Schluss, kündigt er an, werde es düster. Fragt man nach, wovor sich die Leute bei „Polarisierung“ fürchten, landet man oft beim Aufstieg der extremen Rechten. [▶ 17:28](https://www.youtube.com/watch?v=CDExxGr2WeI&t=1048) — Dann solle man das auch sagen:
 
 > *„Ich glaube, wir würden oft sehr viel besser fahren, wenn wir über Nazis reden, wenn wir Nazis meinen …“*
 
-Das Wort Polarisierung sei eine unpolitische Art geworden, über Politik zu sprechen. [▶ 18:13](https://www.youtube.com/watch?v=CDExxGr2WeI&t=1093) — Die verbreitete Erklärung, eine gespaltene Gesellschaft bringe eben eine extreme Rechte hervor, hält er für unplausibel. Er dreht sie um. Ideologisch hätten völkische Nationalisten, Libertäre und Reaktionäre wenig gemeinsam. Gemeinsam hätten sie eine Art, Politik zu machen, und die Anleitung dazu findet er bei dem amerikanischen Libertären Murray Rothbard, der Anfang der Neunziger über Rechtspopulismus als Strategie schrieb ([▶ 18:58](https://www.youtube.com/watch?v=CDExxGr2WeI&t=1138)). Man müsse sich „als der negative Pol in das präetablierte Polarisierungsschema“ einklinken.
+Das Wort Polarisierung sei eine unpolitische Art geworden, über Politik zu sprechen. [▶ 18:13](https://www.youtube.com/watch?v=CDExxGr2WeI&t=1093) — Die verbreitete Erklärung, eine gespaltene Gesellschaft bringe eben eine extreme Rechte hervor, hält er für unplausibel. Er dreht sie um. Ideologisch hätten völkische Nationalisten, Libertäre und Reaktionäre wenig gemeinsam. Gemeinsam hätten sie eine Art, Politik zu machen. Er nennt sie „Rechtspopulismus als Strategie“ und leiht sich den Ausdruck bei dem amerikanischen Libertären Murray Rothbard, der Anfang der Neunziger darüber schrieb ([▶ 18:58](https://www.youtube.com/watch?v=CDExxGr2WeI&t=1138)). Den Stil beschreibt Kumkar mit eigenen Worten: sich „als der negative Pol in das präetablierte Polarisierungsschema“ einklinken.
 
 > *„Das Geheimnis ist, sie müssen es schaffen, eines dieser beiden Lager zu sein. Dann gehört ihnen 50% des Diskursraums, egal wie blödsinnig und klein sie sind.“* ([▶ 18:58](https://www.youtube.com/watch?v=CDExxGr2WeI&t=1138))
 
-[▶ 19:43](https://www.youtube.com/watch?v=CDExxGr2WeI&t=1183) — Darum sei es fast gleich, ob eine Talkshow die AfD einlädt. Kommt sie, redet man mit ihr, kommt sie nicht, redet man über sie. Die Partei habe den Grundkonflikt der Politik zu ihrem Prinzip gemacht, sie sei „die Partei der anderen“.
+[▶ 19:43](https://www.youtube.com/watch?v=CDExxGr2WeI&t=1183) — Darum sei es fast gleich, ob eine Talkshow die AfD einlädt. Kommt sie, redet man mit ihr, kommt sie nicht, redet man über sie. Die Partei habe den Grundkonflikt der Politik zu ihrem Prinzip gemacht, sie sei „die Partei der anderen“. Von „Altparteien“ habe schon Bernd Lucke gesprochen, der damals als gemäßigt galt ([▶ 20:30](https://www.youtube.com/watch?v=CDExxGr2WeI&t=1230)) *(belegt ist das für Januar 2014 → [[#Faktencheck|Faktencheck]])*.
 
 [▶ 20:30](https://www.youtube.com/watch?v=CDExxGr2WeI&t=1230) — Auf der Folie dazu hängt ein Plakat der FPÖ von 1994, Jörg Haider, daneben der Satz: „Sie sind gegen ihn, weil er für Euch ist.“ Kumkar erklärt den Reiz so: Regiert zu werden, sei für die meisten Menschen ein Ärgernis. Man sitzt in der Schule und steht nicht an der Tafel, man steht vor Gericht und ist nicht der Richter,
 
@@ -168,17 +187,21 @@ Wie man den Punkt aufbricht, sagt er auf der Bühne nicht. Die halbe Stunde ist 
 
 ### Meinung, Abneigung, Eindruck
 
-„Polarisierung“ kann dreierlei heißen: Die Meinungen liegen auseinander. Die Leute mögen einander nicht. Oder sie halten das Land für gespalten. Kumkar spricht über das Erste und das Dritte. Das Zweite, in der Forschung *affektive Polarisierung* genannt, kommt im Vortrag nicht vor. Dort liegt der interessanteste Teil des Befunds.
+„Polarisierung“ kann dreierlei heißen: Die Meinungen liegen auseinander. Die Leute mögen einander nicht. Oder sie halten das Land für gespalten. Kumkar spricht über das Erste und das Dritte. Das Zweite, in der Forschung *affektive Polarisierung* genannt, streift er nur, wenn er sagt, dass Menschen gegen eine Partei wählen. Beim Namen nennt er es nicht. Dort liegt aber der interessanteste Teil des Befunds.
 
 **Bei den Meinungen** hat er für die lange Sicht gute Zeugen. Von 1980 bis 2010 hingen die Ansichten der Deutschen zu verschiedenen Themen sogar immer loser zusammen, mit Ausnahme der Geschlechterfragen ([Munzert & Bauer 2013](https://doi.org/10.1017/psrm.2013.7), Allbus-Daten). Von 1989 bis 2019 blieben die Haltungen zu Einwanderung, EU, Wirtschaft und Umwelt ziemlich stabil; gewachsen ist, wie wichtig die Leute Einwanderung und Umwelt nehmen ([Teney & Rupieper 2023](https://doi.org/10.1007/s11577-023-00884-5), Langzeitvergleich). Beide Reihen enden vor der Pandemie und vor dem Krieg in der Ukraine.
 
-Für die Zeit danach gibt es einen Gegenbefund. Das Dresdner Mercator Forum Migration und Demokratie ließ 2025 fast 4.400 Menschen in Deutschland befragen. Beim Klimaschutz wollen 42 Prozent mehr Maßnahmen und 40 Prozent nicht, und die einen lehnen die anderen auch gefühlsmäßig ab. Ähnlich liegt es bei der Ukraine-Hilfe und der Rüstung. Die Forscher nennen das „Spaltungszone“. Bei der Zuwanderung sieht es anders aus, da wollen 67 Prozent Beschränkungen, es gibt also eine klare Mehrheit und trotzdem viel Gereiztheit ([MIDEM 2025](https://forum-midem.de/wp-content/uploads/2025/10/PM-Polarisierungsstudie_2025_MIDEM.pdf), Befragung, eigene Veröffentlichung des Instituts). Zwei Hälften bei *einem* Thema sind noch keine zwei Lager. Dafür müssten es bei Klima, Ukraine und Rüstung dieselben Hälften sein, und das sagt die Pressemitteilung nicht. „Einfach gar nicht“ ist trotzdem zu viel gesagt.
+Fragt man nach den Wählern der Parteien und zählt die letzten Jahre mit, sieht es anders aus. Ein halbes Jahr nach dem Vortrag, im November 2026, legte der Wahlforscher Lukas Stötzer von der Universität Witten/Herdecke eine Auswertung über 62.000 Befragte von 1991 bis 2025 vor. Über zwanzig Jahre blieben die Abstände zwischen den Wählergruppen ungefähr gleich, seit 2014 haben sie sich mehr als verdoppelt. Am weitesten liegen AfD-Wähler von denen der Grünen und der Linken entfernt, und zwar bei Zuwanderung und Werten; seit 2021 wächst auch der Abstand in Geldfragen, dort zwischen Union und Linken ([Universität Witten/Herdecke 2026](https://nachrichten.idw-online.de/2026/11/25/wie-gespalten-ist-deutschland-wirklich), Mitteilung zur Allbus-Auswertung). Zwei Lager sieht auch Stötzer nicht, denn wer bei der Migration weit auseinanderliegt, kann beim Sozialstaat einig sein. Genau das hatte Kumkar gesagt. Aber die Meinungen bewegen sich, und sie ordnen sich stärker nach Parteien.
 
-**Bei der Abneigung** ist die Überraschung größer. In einem Vergleich von zwölf reichen Ländern über vier Jahrzehnte stieg sie in den USA am stärksten. In Deutschland *sank* sie, stärker als in jedem anderen der zwölf Länder ([Boxell, Gentzkow & Shapiro 2024](https://doi.org/10.1162/rest_a_01160), Zeitreihenvergleich). Der Soziologe Ansgar Hudde hat die deutschen Daten von 1977 bis 2020 aufgeschlüsselt, über 700.000 Befragte. Zwischen den meisten Parteien blieb das Verhältnis gleich oder wurde wärmer. Eine Ausnahme gibt es: Zwischen den Anhängern der AfD und allen anderen liegt ein tiefer Graben ([Hudde 2022](https://doi.org/10.1177/23780231221132366), Datenvisualisierung). Hudde schreibt darum, Deutschland sei nicht in der Mitte geteilt, die Bruchlinie trenne rund zehn Prozent vom Rest. Das war der Stand von 2020. Bei der Bundestagswahl 2025 kam die AfD auf 20,8 Prozent.
+Auch bei einzelnen Themen stehen sich Hälften gegenüber. Das Dresdner Mercator Forum Migration und Demokratie befragte 2025 fast 4.400 Menschen in Deutschland. Beim Klimaschutz wollten 42 Prozent mehr Maßnahmen und 40 Prozent nicht, und die einen lehnten die anderen auch gefühlsmäßig ab. Bei der Zuwanderung gab es dagegen eine klare Mehrheit, 67 Prozent für Beschränkungen, und trotzdem viel Gereiztheit ([MIDEM 2025](https://forum-midem.de/wp-content/uploads/2025/10/PM-Polarisierungsstudie_2025_MIDEM.pdf), Befragung, eigene Veröffentlichung des Instituts).
 
-Das passt zu Kumkar und geht doch über ihn hinaus. Er sagt, wir sollten Nazis sagen, wenn wir Nazis meinen, und von Polarisierung schweigen. Die Daten geben ihm recht, dass der Graben nicht zwischen zwei Hälften verläuft. Sie zeigen aber auch, dass die Leute an dieser einen Stelle mehr erleben als ein misslungenes Gespräch.
+**Bei der Abneigung** ist die Überraschung größer. In einem Vergleich von zwölf reichen Ländern über vier Jahrzehnte stieg sie in den USA am stärksten. In Westdeutschland *sank* sie zwischen 1977 und 2017, stärker als in jedem anderen der zwölf Länder ([Boxell, Gentzkow & Shapiro 2024](https://doi.org/10.1162/rest_a_01160), Zeitreihenvergleich). Der Soziologe Ansgar Hudde hat die deutschen Daten von 1977 bis 2020 aufgeschlüsselt, über 700.000 Befragte. Zwischen den meisten Parteien blieb das Verhältnis gleich oder wurde wärmer. Eine Ausnahme gibt es: Zwischen den Anhängern der AfD und allen anderen liegt ein tiefer Graben ([Hudde 2022](https://doi.org/10.1177/23780231221132366), Datenvisualisierung). Hudde schreibt darum, Deutschland sei nicht in der Mitte geteilt, die Bruchlinie trenne rund zehn Prozent vom Rest. Das war der Stand von 2020. Bei der Bundestagswahl 2025 kam die AfD auf 20,8 Prozent.
+
+Das passt zu Kumkar und geht doch über ihn hinaus. Er sagt, wir sollten Nazis sagen, wenn wir Nazis meinen, und das Wort Polarisierung für den politischen Konflikt aufheben. Die Daten geben ihm recht, dass der Graben nicht zwischen zwei Hälften verläuft. Sie zeigen aber auch, dass die Leute an dieser einen Stelle mehr erleben als ein misslungenes Gespräch.
 
 Wie der Graben entsteht, ist inzwischen untersucht: In den Landtagswahlen von 1990 bis 2023 machte der Streit über kulturelle Fragen die Lager nur dort feindselig, wo die AfD antrat ([Paltra, Sältzer & Stecker 2025](https://doi.org/10.1007/s11109-025-10088-6), Vergleich von 116 Wahlen). Mehr dazu steht bei Steffen Mau unter [[Steffen Mau — Spaltung der Gesellschaft#Gibt es Polarisierungsunternehmer?|„Gibt es Polarisierungsunternehmer?“]].
+
+→ Weiter im Panorama: **[[Panorama/Wie gespalten sind wir#Liegen unsere Meinungen weiter auseinander?|Liegen unsere Meinungen weiter auseinander?]]**, mit Steffen Mau, Aladin El-Mafaalani und Stefan Reinecke.
 
 ### Einen anderen Streit anfangen
 
@@ -188,7 +211,7 @@ Die Rezensenten setzen genau hier an. In der [taz](https://taz.de/Buch-zur-Polar
 
 Mouffe hatte die Warnung schon in den Neunzigern ausgesprochen, in der Zeit also, die Kumkar die Ausnahme nennt: Wo die Mitte keinen echten Gegensatz mehr anbietet, sucht sich der Streit einen anderen Ort (→ [[Denker/Chantal Mouffe — Das Politische und die Politik#6. Warum Konsens-Demokratien Populismus erzeugen|Mouffe]]). Ihr Ziel war der Gegner, den man bekämpft und dessen Recht zu reden man verteidigt. Diese Unterscheidung fehlt uns bei Kumkar. Ein zweiter Pol ist schnell gebaut. Dass er den Gegner nicht zum Feind macht, ist die eigentliche Arbeit.
 
-→ Weiter im Panorama: **[[Panorama/Warum waehlen Menschen Autoritaere#Protest oder Überzeugung?|Protest oder Überzeugung?]]**, mit Hans Jessen, Michel Friedman, Philip Manow und Aladin El-Mafaalani.
+→ Weiter im Panorama: **[[Panorama/Wie gespalten sind wir#Einander näherkommen oder besser streiten?|Einander näherkommen oder besser streiten?]]**, mit Chantal Mouffe, Gilda Sahebi, Bernhard Pörksen und Jouanna Hassoun. Ob die Wähler der AfD protestieren oder überzeugt sind, steht unter [[Panorama/Warum waehlen Menschen Autoritaere#Protest oder Überzeugung?|„Protest oder Überzeugung?“]].
 
 ---
 
@@ -200,7 +223,7 @@ Mouffe hatte die Warnung schon in den Neunzigern ausgesprochen, in der Zeit also
 > 2025 nahmen mehr als 81 Prozent der Befragten in Deutschland die Gesellschaft als gespalten wahr ([MIDEM 2025](https://forum-midem.de/wp-content/uploads/2025/10/PM-Polarisierungsstudie_2025_MIDEM.pdf)), eine Studie von Diakonie und evangelischer Kirche kam auf 80 Prozent ([midi 2025](https://www.diakonie.de/informieren/infothek/2025/februar/studie-vier-von-fuenf-bundesbuergern-empfinden-spaltung-der-gesellschaft)). Gefragt wurde nach der Wahrnehmung, Kumkar spricht von Sorge.
 
 > [!warning] Vereinfacht: Polarisierte Meinungen fänden sich in Deutschland „einfach gar nicht“
-> Für die lange Sicht trägt der Satz: keine Zunahme von 1989 bis 2019 ([Teney & Rupieper 2023](https://doi.org/10.1007/s11577-023-00884-5)), davor sogar ein loserer Zusammenhang der Meinungen ([Munzert & Bauer 2013](https://doi.org/10.1017/psrm.2013.7)). 2025 standen sich beim Klimaschutz aber 42 und 40 Prozent gegenüber, auch bei Ukraine-Hilfe und Rüstung sieht MIDEM stark entgegengesetzte Lager. Es gibt also Themen mit zwei Hälften, nur keinen Beleg für zwei durchgehende Lager.
+> Für die Zeit bis 2019 trägt der Satz: keine durchgehende Zunahme seit 1989 ([Teney & Rupieper 2023](https://doi.org/10.1007/s11577-023-00884-5)), von 1980 bis 2010 sogar ein loserer Zusammenhang der Meinungen ([Munzert & Bauer 2013](https://doi.org/10.1017/psrm.2013.7)). Für die Gegenwart ist er zu glatt. Vergleicht man die Wähler der Parteien miteinander, haben sich die Meinungsabstände seit 2014 mehr als verdoppelt, in zwei feste Lager zerfällt das Land auch danach nicht ([Universität Witten/Herdecke, 25.11.2026](https://nachrichten.idw-online.de/2026/11/25/wie-gespalten-ist-deutschland-wirklich)). Diese Auswertung erschien erst nach dem Vortrag. Beim Klimaschutz standen sich 2025 42 und 40 Prozent gegenüber ([MIDEM 2025](https://forum-midem.de/wp-content/uploads/2025/10/PM-Polarisierungsstudie_2025_MIDEM.pdf)).
 
 > [!warning] Vereinfacht: Die Hälfte der AfD-Wähler habe gewählt, um andere zu verhindern
 > Bei der SPD stimmt es, der Wert lag mit 75 Prozent noch etwas höher, als Kumkar ihn im Kopf hatte ([tagesschau/infratest dimap 2024](https://www.tagesschau.de/inland/wahl-brandenburg-erkenntnisse-100.html)). Für die AfD fanden wir die spiegelbildliche Frage nicht. Vier von zehn ihrer Wähler stimmten aus Enttäuschung über andere Parteien für sie, und anders als 2019 überwogen die, die aus Überzeugung wählten ([Wahlanalyse Brandenburg 2024](https://www.politico.eu/wp-content/uploads/2024/09/23/Clean-Wahlanalyse-LTW-Brandenburg-202497.pdf)).
@@ -240,7 +263,7 @@ Mouffe hatte die Warnung schon in den Neunzigern ausgesprochen, in der Zeit also
 
 ### → [[Steffen Mau — Spaltung der Gesellschaft#Radikalisierung ja, Spaltung nein|Steffen Mau — Die (gefühlte) Spaltung der Gesellschaft]]
 
-Mau liefert den Befund, auf dem Kumkar steht: keine Spaltung durch die Mitte. Bei der Ursache gehen sie auseinander. Mau sieht *Polarisierungsunternehmer*, die Erregung von oben schüren. Kumkar braucht dafür zunächst niemanden mit böser Absicht, die zwei Pole stecken schon in Parteien, Medien und Plattformen. Wer davon lebt, kommt bei ihm danach.
+Mau kommt zum selben Befund wie Kumkar: keine Spaltung durch die Mitte. Bei der Ursache gehen sie auseinander. Mau sieht *Polarisierungsunternehmer*, die Erregung von oben schüren. Kumkar braucht dafür zunächst niemanden mit böser Absicht, die zwei Pole stecken schon in Parteien, Medien und Plattformen. Wer davon lebt, kommt bei ihm danach.
 
 ### → [[Aladin El-Mafaalani — Misstrauensgemeinschaften und was die AfD wirklich stoppt (taz FUTURZWEI-Talk)#Das Paradox Einstellungen stabil, Gesellschaft polarisiert|Aladin El-Mafaalani — Misstrauensgemeinschaften]]
 
@@ -274,5 +297,5 @@ Hier kommt Kumkar schon einmal vor, in einem Radiogespräch, das Wolfgang M. Sch
 > - Wenn wir uns wie zwei Lager benehmen, uns wie zwei Lager beschimpfen und wie zwei Lager wählen: *Was fehlt dann noch, damit wir zwei Lager sind?*
 > - Kumkar sagt, wer auf Meinungen zielt, zielt daneben. *Woran sollte jemand arbeiten, der einen AfD-Wähler in der Familie hat?*
 > - Am Küchentisch rettet uns der zuckende Mundwinkel, wir wechseln das Thema. *Ist das Frieden, oder haben wir nur lange nicht gewusst, was die anderen denken?*
-> - Der Platz des Neinsagers ist laut Kumkar immer zu vergeben. *Wer könnte ihn einnehmen, ohne ihn zu missbrauchen, und würden wir ihm zuhören?*
+> - In einer Ordnung mit zwei Polen ist der Platz des Neinsagers zu vergeben. *Wer könnte ihn einnehmen, ohne ihn zu missbrauchen, und würden wir ihm zuhören?*
 > - Was wäre das stärkste Gegenargument? Vielleicht dieses: *Wenn Polarisierung ein Muster ist, das niemand gewollt hat, wer trägt dann noch die Verantwortung für sie?*

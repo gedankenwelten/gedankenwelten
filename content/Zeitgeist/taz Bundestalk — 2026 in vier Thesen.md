@@ -371,6 +371,10 @@ Republikaner hätten verloren. Es ist die Gegenprobe zu Reineckes Rat: Eine Wahl
 
 Die Spur hält fest, was die Regierung Siegmund tut. Ob die CDU im Landtag bei AfD-Anträgen mitstimmt, wird sich dort zeigen.
 
+### → [[Panorama/Wie gespalten sind wir|Panorama: Wie gespalten sind wir?]]
+
+Reinecke und Pickert stehen dort mit ihrem Streit: Hat sich nur das Selbstbild verdüstert, oder zählt, was an der Urne geschieht?
+
 ---
 
 ## Weiterdenken

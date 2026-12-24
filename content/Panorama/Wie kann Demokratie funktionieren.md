@@ -500,6 +500,10 @@ Die anthropologische Begründung der Leitplanken: Mausfeld nennt die Demokratie 
 
 Am Abend der Siegmund-Wahl will Anna Lehmann Demokratie als Lebensform im Alltag einüben, vom Klassenrat an; Volksentscheide nennt sie ein wunderbares Mittel, sagt aber auch „ich sage jetzt nicht Volksentscheide oder Bürgerräte“, es brauche mehr Elemente, in denen Menschen Teil eines Projekts sind.
 
+### → [[Panorama/Wie gespalten sind wir|Panorama: Wie gespalten sind wir?]]
+
+Ob Gegensätze der Demokratie schaden oder ihr Leute bringen, und was Gespräche über Lagergrenzen hinweg ausrichten.
+
 ---
 
 ## Weiterdenken

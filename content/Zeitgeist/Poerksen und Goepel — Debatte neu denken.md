@@ -235,3 +235,7 @@ Freddy Leppins Bloomberg-Gizmodo-Beispiel zeigt Watzlawicks Wirklichkeit zweiter
 ### → [[Denker/Carolin Emcke — Hoffnung in hoffnungslosen Zeiten#Gemacht, also umkehrbar|Carolin Emcke — Hoffnung in hoffnungslosen Zeiten]]
 
 Emcke beschreibt die sozialen Medien als Spiegelkabinett, das immer nur das Eigene zeigt. Pörksens Filterclash widerspricht ihr, und die Forschung liegt dazwischen.
+
+### → [[Panorama/Wie gespalten sind wir|Panorama: Wie gespalten sind wir?]]
+
+Pörksens Unterscheidung zwischen Spektakel und programmatischer Polarisierung steht dort neben Mouffe, Sahebi und Tooze.

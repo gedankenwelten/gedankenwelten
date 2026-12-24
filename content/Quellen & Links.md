@@ -6,6 +6,16 @@ tags:
   - links
 ---
 
+## Nils C. Kumkar — Polarisierung: Gefahr oder Motor? (re:publica 26)
+
+| | |
+|---|---|
+| **Vortrag** | [Polarisierung: Gefahr oder Motor für die Demokratie?](https://www.youtube.com/watch?v=CDExxGr2WeI) (re:publica 26, 20.05.2026, 28 Min., CC BY-SA 4.0) · [Sessionseite](https://re-publica.com/de/session/polarisierung-gefahr-oder-motor-fuer-die-demokratie) |
+| **Buch** | [*Polarisierung. Die Ordnung der Politik*](https://www.suhrkamp.de/buch/nils-c-kumkar-polarisierung-t-9783518128145) (Suhrkamp 2025) |
+| **Forschung** | [Witten/Herdecke 2026](https://nachrichten.idw-online.de/2026/11/25/wie-gespalten-ist-deutschland-wirklich) · [MIDEM 2025](https://forum-midem.de/polarisierungsbarometer-2025/) · [Teney & Rupieper 2023](https://doi.org/10.1007/s11577-023-00884-5) · [Hudde 2022](https://doi.org/10.1177/23780231221132366) · [Boxell u. a. 2024](https://doi.org/10.1162/rest_a_01160) |
+| **Notiz** | [[Zeitgeist/Nils C. Kumkar — Polarisierung, Gefahr oder Motor]] · [[DenkerVita/Nils C. Kumkar]] · [[Panorama/Wie gespalten sind wir]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Kumkar_Polarisierung_rp26_Transkript.txt` |
+
 ## Carolin Emcke — Hoffnung in hoffnungslosen Zeiten (Streitraum, 2026)
 
 | | |
