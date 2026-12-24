@@ -27,7 +27,7 @@ tags: [denker-vita, philosophie, psychologie, psychoanalyse, österreich]
 >
 > Freud baute die Internationale Psychoanalytische Vereinigung auf, verlor die wichtigsten Schüler (Jung 1912, Adler schon früher) durch intellektuelle Brüche, und litt ab 1923 an Kieferkrebs, der 33 Operationen erforderte — er rauchte täglich bis zu 20 Zigarren. 1938 retteten ihn internationale Fürsprecher vor den Nazis; er emigrierte nach London. Dort starb er ein Jahr später, nach eigener Bitte durch eine Morphin-Überdosis seines Arztes.
 >
-> Von den Lesern der *New York Times* 1999 zum bedeutendsten Denker des 20. Jahrhunderts gewählt. Dabei bis heute radikal umstritten: Philosophen nennen seine Theorie des Unbewussten logisch widersprüchlich, Neurowissenschaftler vermissen Falsifizierbarkeit, Feministen kritisieren den androzentrischen Zuschnitt. Und doch ist er unausweichlich: Kaum jemand hat so tief verändert, wie wir über uns selbst sprechen.
+> Bis heute ist er radikal umstritten: Philosophen nennen seine Theorie des Unbewussten logisch widersprüchlich, Neurowissenschaftler vermissen Falsifizierbarkeit, Feministen kritisieren den androzentrischen Zuschnitt. Und doch ist er unausweichlich: Kaum jemand hat so tief verändert, wie wir über uns selbst sprechen.
 >
 > Kernkonzepte: Unbewusstes, Triebtheorie, Ödipuskomplex, Es/Ich/Über-Ich, Libido, Sublimierung, Verdrängung, Übertragung, Neurose/Psychose, Psychoanalyse
 
@@ -122,3 +122,6 @@ Seine Kulturkritik in *Das Unbehagen in der Kultur* hat eine pessimistisch-konse
 ## Gedankenwelten-Notes
 
 - [[Walther Ziegler — Freud in 60 Minuten]] — Freuds Gesamtsystem: Unbewusstes, Triebtheorie, Es/Ich/Über-Ich, Psychoanalyse, Religionskritik
+
+> [!note] Korrigiert am 24.12.2026
+> Hier stand, die Leser der *New York Times* hätten Freud 1999 zum bedeutendsten Denker des 20. Jahrhunderts gewählt. Dafür haben wir keinen unabhängigen Beleg gefunden, der Satz ist gestrichen. Mehr dazu im Faktencheck von [[Walther Ziegler — Freud in 60 Minuten#Faktencheck|Freud in 60 Minuten]].
