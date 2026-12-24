@@ -5,8 +5,8 @@
  "pfade": [
   {
    "pfad": "/DenkerVita/Hans-Maggi",
-   "leser": 231,
-   "aufrufe": 262
+   "leser": 232,
+   "aufrufe": 263
   },
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
@@ -20,8 +20,8 @@
   },
   {
    "pfad": "/DenkerVita/Mark-Reicher",
-   "leser": 71,
-   "aufrufe": 78
+   "leser": 70,
+   "aufrufe": 77
   },
   {
    "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -40,8 +40,8 @@
   },
   {
    "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-   "leser": 38,
-   "aufrufe": 42
+   "leser": 37,
+   "aufrufe": 41
   },
   {
    "pfad": "/DenkerVita/Manuel-Koschi-Politik",
@@ -60,8 +60,8 @@
   },
   {
    "pfad": "/DenkerVita/Kalayo",
-   "leser": 24,
-   "aufrufe": 30
+   "leser": 26,
+   "aufrufe": 32
   },
   {
    "pfad": "/DenkerVita/Jan-Keno-Janssen",
@@ -114,12 +114,12 @@
    "aufrufe": 11
   },
   {
-   "pfad": "/DenkerVita/Giulia-Enders",
+   "pfad": "/Geistesblitz/Judith-Mangelsdorf-Flourishing-und-Mattering",
    "leser": 9,
-   "aufrufe": 13
+   "aufrufe": 14
   },
   {
-   "pfad": "/Geistesblitz/Judith-Mangelsdorf-Flourishing-und-Mattering",
+   "pfad": "/DenkerVita/Giulia-Enders",
    "leser": 9,
    "aufrufe": 13
   },
@@ -147,11 +147,6 @@
    "pfad": "/DenkerVita/Sascha-Chaimowicz",
    "leser": 8,
    "aufrufe": 9
-  },
-  {
-   "pfad": "/DenkerVita/Marcant",
-   "leser": 7,
-   "aufrufe": 7
   },
   {
    "pfad": "/Denker/Rainer-Mausfeld-Warum-schweigen-die-Lämmer",
@@ -190,6 +185,11 @@
   },
   {
    "pfad": "/DenkerVita/Freddy-Leppin",
+   "leser": 6,
+   "aufrufe": 6
+  },
+  {
+   "pfad": "/DenkerVita/Marcant",
    "leser": 6,
    "aufrufe": 6
   },
@@ -311,12 +311,12 @@
     {
      "pfad": "/DenkerVita/Hans-Maggi",
      "leser": 142,
-     "aufrufe": 162
+     "aufrufe": 161
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 45,
-     "aufrufe": 64
+     "leser": 44,
+     "aufrufe": 63
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -340,17 +340,17 @@
     },
     {
      "pfad": "/DenkerVita/Kalayo",
-     "leser": 13,
-     "aufrufe": 13
-    },
-    {
-     "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 12,
-     "aufrufe": 15
+     "leser": 14,
+     "aufrufe": 14
     },
     {
      "pfad": "/Zeitgeist/G20-Miami-Die-Reden-im-Wortlaut",
      "leser": 11,
+     "aufrufe": 13
+    },
+    {
+     "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
+     "leser": 10,
      "aufrufe": 13
     },
     {
@@ -360,12 +360,12 @@
     },
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
-     "leser": 8,
-     "aufrufe": 8
+     "leser": 7,
+     "aufrufe": 7
     },
     {
      "pfad": "/Geistesblitz/Judith-Mangelsdorf-Flourishing-und-Mattering",
-     "leser": 7,
+     "leser": 6,
      "aufrufe": 8
     },
     {
@@ -519,11 +519,6 @@
      "aufrufe": 2
     },
     {
-     "pfad": "/DenkerVita/Tilo-Jung",
-     "leser": 2,
-     "aufrufe": 2
-    },
-    {
      "pfad": "/Geistesblitz/Mark-Benecke-und-Ines-Azrael-KI-Agenten-4,-Religioese-und-verliebte-KIs",
      "leser": 2,
      "aufrufe": 2
@@ -607,6 +602,11 @@
      "pfad": "/DenkerVita/Dagmar-Simonsen",
      "leser": 1,
      "aufrufe": 2
+    },
+    {
+     "pfad": "/DenkerVita/Heino-Falcke",
+     "leser": 1,
+     "aufrufe": 2
     }
    ]
   },
@@ -615,8 +615,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 231,
-     "aufrufe": 262
+     "leser": 232,
+     "aufrufe": 263
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -630,8 +630,8 @@
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 71,
-     "aufrufe": 78
+     "leser": 70,
+     "aufrufe": 77
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -650,8 +650,8 @@
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-     "leser": 38,
-     "aufrufe": 42
+     "leser": 37,
+     "aufrufe": 41
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
@@ -670,8 +670,8 @@
     },
     {
      "pfad": "/DenkerVita/Kalayo",
-     "leser": 24,
-     "aufrufe": 30
+     "leser": 26,
+     "aufrufe": 32
     },
     {
      "pfad": "/DenkerVita/Jan-Keno-Janssen",
@@ -724,12 +724,12 @@
      "aufrufe": 11
     },
     {
-     "pfad": "/DenkerVita/Giulia-Enders",
+     "pfad": "/Geistesblitz/Judith-Mangelsdorf-Flourishing-und-Mattering",
      "leser": 9,
-     "aufrufe": 13
+     "aufrufe": 14
     },
     {
-     "pfad": "/Geistesblitz/Judith-Mangelsdorf-Flourishing-und-Mattering",
+     "pfad": "/DenkerVita/Giulia-Enders",
      "leser": 9,
      "aufrufe": 13
     },
@@ -757,11 +757,6 @@
      "pfad": "/DenkerVita/Sascha-Chaimowicz",
      "leser": 8,
      "aufrufe": 9
-    },
-    {
-     "pfad": "/DenkerVita/Marcant",
-     "leser": 7,
-     "aufrufe": 7
     },
     {
      "pfad": "/Denker/Rainer-Mausfeld-Warum-schweigen-die-Lämmer",
@@ -800,6 +795,11 @@
     },
     {
      "pfad": "/DenkerVita/Freddy-Leppin",
+     "leser": 6,
+     "aufrufe": 6
+    },
+    {
+     "pfad": "/DenkerVita/Marcant",
      "leser": 6,
      "aufrufe": 6
     },
@@ -925,8 +925,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 347,
-     "aufrufe": 386
+     "leser": 349,
+     "aufrufe": 388
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -980,8 +980,8 @@
     },
     {
      "pfad": "/DenkerVita/Kalayo",
-     "leser": 57,
-     "aufrufe": 66
+     "leser": 59,
+     "aufrufe": 68
     },
     {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
@@ -1230,8 +1230,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 347,
-     "aufrufe": 386
+     "leser": 349,
+     "aufrufe": 388
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1285,8 +1285,8 @@
     },
     {
      "pfad": "/DenkerVita/Kalayo",
-     "leser": 57,
-     "aufrufe": 66
+     "leser": 59,
+     "aufrufe": 68
     },
     {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
@@ -1530,8 +1530,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 189,
-     "aufrufe": 189
+     "leser": 191,
+     "aufrufe": 191
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -1545,8 +1545,8 @@
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 64,
-     "aufrufe": 64
+     "leser": 63,
+     "aufrufe": 63
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -1569,19 +1569,19 @@
      "aufrufe": 25
     },
     {
-     "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-     "leser": 24,
-     "aufrufe": 24
-    },
-    {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
      "leser": 24,
      "aufrufe": 24
     },
     {
+     "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
+     "leser": 23,
+     "aufrufe": 23
+    },
+    {
      "pfad": "/DenkerVita/Kalayo",
-     "leser": 20,
-     "aufrufe": 20
+     "leser": 21,
+     "aufrufe": 21
     },
     {
      "pfad": "/DenkerVita/Jan-Keno-Janssen",
@@ -1850,8 +1850,8 @@
     },
     {
      "pfad": "/DenkerVita/Kalayo",
-     "leser": 1,
-     "aufrufe": 1
+     "leser": 2,
+     "aufrufe": 2
     },
     {
      "pfad": "/DenkerVita/Rainer-Rothfuss",
