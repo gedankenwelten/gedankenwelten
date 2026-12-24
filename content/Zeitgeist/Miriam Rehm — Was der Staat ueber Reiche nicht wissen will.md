@@ -460,6 +460,10 @@ Dieselbe Lücke, von Afrika aus gesehen: Ein Drittel des Geldes wohlhabender Afr
 
 Wie sehr die Zahl von der Methode abhängt, zeigt die Nachbesprechung dort: Je nach Quelle sind die Niederlande oder die Slowakei am gleichsten, und mit der Rente gerechnet sinkt der deutsche Vermögens-Gini von 0,79 auf 0,59.
 
+### → [[Geistesblitz/Mariana Mazzucato — Der Staat als Unternehmer|Mariana Mazzucato — Der Staat als Unternehmer]]
+
+Rehm beruft sich auf Mazzucatos Gedanken vom Staat mit dem langen Atem. Die Note rechnet ihr berühmtestes Beispiel nach und zeigt, wo die Belege gut sind (bei der Forschung) und wo dünn (bei großen Missionen).
+
 ---
 
 ## Weiterdenken

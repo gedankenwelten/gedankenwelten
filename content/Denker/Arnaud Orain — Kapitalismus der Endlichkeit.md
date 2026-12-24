@@ -354,6 +354,10 @@ Kehnel erzählt die niederländische Blüte des 17. Jahrhunderts vom Wind her. U
 
 Der Völkerrechtler beschreibt denselben Umschwung vom Recht her. Bei Orain endet die offene Phase, weil die Sieger von gestern schlechte Verlierer sind; bei Goldmann, weil die größten Firmen keine Regeln mehr brauchen.
 
+### → [[Geistesblitz/Mariana Mazzucato — Der Staat als Unternehmer|Mariana Mazzucato — Der Staat als Unternehmer]]
+
+Orain liest den Zugriff als Zeichen von Schwäche. Mazzucato wirft Trumps Firmenanteilen vor, abzuschöpfen, ohne etwas zu erschaffen. Zusammen gelesen, so unsere Brücke, ergibt das einen Staat, der nimmt, weil ihm der Plan für das Nächste fehlt.
+
 ---
 
 ## Weiterdenken

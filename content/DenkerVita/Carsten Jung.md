@@ -99,6 +99,7 @@ Durch Procurement-Standards können Regierungen Märkte formen: Was der Staat ka
 - [[DenkerVita/Yanis Varoufakis|Yanis Varoufakis]] — Die Gegenstimme zu Jungs Vertrauen in gelenkte Märkte: Wenn Cloud-Kapital den Markt nicht mehr bedient, sondern ersetzt und Tribut statt Profit erhebt, dann reicht es nicht, Bürger zu Anteilseignern zu machen oder Anreize nach dem Muster des Inflation Reduction Act zu setzen.
 - [[DenkerVita/Lacina Kone|Lacina Koné]] — Seine „nützlichste, nicht mächtigste KI“ für Afrika ist Directionism unter anderen Vorzeichen und berührt die offene Frage an Jung, ob Lenkung über Beschaffung nur Staaten mit großen Budgets offensteht oder auch jenen, die ihre Infrastruktur einkaufen müssen.
 - [[Denker/Rainer Mühlhoff — Künstliche Intelligenz und der neue Faschismus|Rainer Mühlhoff]] — Mühlhoffs Desouveränisierung, die an private Plattformen ausgelagerte Verwaltung, ist das Szenario, gegen das Jungs Industriepolitik anschreibt: Wo Mühlhoff die Übernahme diagnostiziert, verlangt Jung, dass der Staat als Käufer und Investor die Richtung behält.
+- [[DenkerVita/Mariana Mazzucato|Mariana Mazzucato]] — Die Ökonomin, deren Denken in Missionen er auf künstliche Intelligenz überträgt. Beide fragen nach den Gewinnen: Wer investiert, soll daran teilhaben.
 
 ## Gedankenwelten-Notes
 

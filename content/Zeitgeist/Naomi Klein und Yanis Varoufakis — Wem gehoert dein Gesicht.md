@@ -287,6 +287,9 @@ Die Gewinner mieden die Demokratie, weil sie dort nur eine Stimme haben, sagt Gi
 
 Eine Studentin übersetzt umsonst für ihr LinkedIn-Profil. Für Brown verhält sie sich wie Kapital, ohne es zu merken. Das ist, so unsere Brücke, ein weiteres der kleinen Geschäfte, von denen Klein erzählt.
 
+### → [[Geistesblitz/Mariana Mazzucato — Der Staat als Unternehmer|Mariana Mazzucato — Der Staat als Unternehmer]]
+
+Hier streiten sie, wie viel Prozent und mit welcher Stimme. Dort geht es um die Frage davor: Warum sollte die Allgemeinheit überhaupt Anteile bekommen, und was haben Staaten mit solchen Paketen erlebt?
 
 ---
 

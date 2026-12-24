@@ -114,6 +114,7 @@ Er nennt sich Marxist und schränkt es im selben Atemzug ein: Marx habe seinen B
 - [[DenkerVita/Martin Andree|Martin Andree]] — Der Medienwissenschaftler misst, was Varoufakis beschreibt, und braucht dafür kein neues Zeitalter: Für ihn sind es Monopole, die ein Gesetz öffnen kann. Die Gegenüberstellung ist unsere.
 - **[[DenkerVita/Anand Giridharadas|Anand Giridharadas]]** — Der amerikanische Journalist nennt schon 2018 die Tech-Milliardäre neue Lords. Er meint ihre Geschenke, Varoufakis ihre Gebühren.
 - **[[DenkerVita/Naomi Klein|Naomi Klein]]** — Eine Verbündete seit den Jahren nach der Finanzkrise. Beide sehen Daten und Gesichter enteignet; nach dem 7. Oktober 2023 fand sie andere Worte als er.
+- [[DenkerVita/Mariana Mazzucato|Mariana Mazzucato]] — Sie warnte 2019 vor einem digitalen Feudalismus, den er für eingetreten hält. Sie will die Regeln ändern, er das Eigentum, so unsere Gegenüberstellung.
 
 ## Gedankenwelten-Notes
 

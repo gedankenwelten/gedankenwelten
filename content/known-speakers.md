@@ -2252,3 +2252,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Naomi Klein
 **Status:** ✓ Vollanalyse → [[DenkerVita/Naomi Klein]]
+
+## Mariana Mazzucato
+**Status:** ✓ Vollanalyse → [[DenkerVita/Mariana Mazzucato]]

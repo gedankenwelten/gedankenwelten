@@ -84,15 +84,15 @@ Die Gedankenwelten (luc)
 >
 > Smith lernte erst Moralphilosophie, dann über Märkte nachzudenken. Die Ökonomin Sheila Dow fragt, was verloren geht, wenn Studierende nur noch die neueste Theorie bekommen.
 
+> **24.12.** — [[Geistesblitz/Mariana Mazzucato — Der Staat als Unternehmer|Der Staat als Unternehmer]]
+>
+> Solyndra kennt jeder als Pleite des Staates, dass auch Tesla einen Staatskredit bekam, kaum einer. Wer das Risiko mitträgt, soll am Gewinn teilhaben, sagt Mariana Mazzucato. Wir haben nachgerechnet.
+
 > **24.12.** — [[Geistesblitz/Gert Scobel — Wohin mit den Buechern|Gert Scobel — Wohin mit den Büchern?]]
 >
 > Fünfzehntausend Bücher müssen umziehen, und niemand will sie haben. Gert Scobel fragt, was wir wegwerfen, wenn wir eine Bibliothek auflösen, und warum wir das Gedruckte bald vermissen könnten.
 
-> **24.12.** — [[Geistesblitz/Bernd Ladwig — Was ist politische Theorie|Bernd Ladwig — Was ist politische Theorie?]]
->
-> Was unterscheidet ein Gesetz von einem Bankräuber? Beide können zwingen, aber nur eines muss sich rechtfertigen. Bernd Ladwig erklärt, wozu es politische Theorie gibt.
-
-> → *14 weitere in* [[Geistesblitz]]
+> → *15 weitere in* [[Geistesblitz]]
 
 ### Kultur
 
@@ -134,7 +134,7 @@ Die Gedankenwelten (luc)
 
 > **24.12.** — [[Panorama/Wann soll der Staat Unternehmer sein|Wann soll der Staat Unternehmer sein?]]
 >
-> Eigentum bindet, Wettbewerb bricht Macht, und wer entscheidet, wer führt? Vier offene Fragen zum Staat als Eigentümer und Lenker, von Ahlen 1947 bis zum Nvidia-Chef 2026.
+> Eigentum bindet, Wettbewerb bricht Macht, und wer entscheidet, wer führt? Fünf offene Fragen zum Staat als Eigentümer, Lenker und Teilhaber, von Ahlen 1947 bis zum Nvidia-Chef 2026.
 
 > **24.12.** — [[Panorama/Kann ein Fluss Rechte haben|Kann ein Fluss Rechte haben?]]
 >

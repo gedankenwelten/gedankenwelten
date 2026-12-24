@@ -45,8 +45,8 @@
   },
   {
    "pfad": "/DenkerVita/Manuel-Koschi-Politik",
-   "leser": 33,
-   "aufrufe": 37
+   "leser": 34,
+   "aufrufe": 38
   },
   {
    "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
@@ -114,11 +114,6 @@
    "aufrufe": 11
   },
   {
-   "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
-   "leser": 10,
-   "aufrufe": 10
-  },
-  {
    "pfad": "/DenkerVita/Giulia-Enders",
    "leser": 9,
    "aufrufe": 13
@@ -140,6 +135,11 @@
   },
   {
    "pfad": "/Denker/Erich-Fromm-Psychoanalyse-des-Faschismus",
+   "leser": 9,
+   "aufrufe": 9
+  },
+  {
+   "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
    "leser": 9,
    "aufrufe": 9
   },
@@ -182,11 +182,6 @@
    "pfad": "/Zeitgeist/Ardalan-Ibrahim-Die-Partei-fuer-Losdemokratie",
    "leser": 6,
    "aufrufe": 7
-  },
-  {
-   "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
-   "leser": 6,
-   "aufrufe": 6
   },
   {
    "pfad": "/DenkerVita/Andreas-Schmitz",
@@ -237,6 +232,11 @@
    "pfad": "/Zeitgeist/Dietmar-Dath-und-Wolfgang-M.-Schmitt-Verschwendung-als-Moeglichkeit",
    "leser": 5,
    "aufrufe": 6
+  },
+  {
+   "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
+   "leser": 5,
+   "aufrufe": 5
   },
   {
    "pfad": "/Denker/Paul-Klee-Schoepferische-Konfession",
@@ -311,7 +311,7 @@
     {
      "pfad": "/DenkerVita/Hans-Maggi",
      "leser": 142,
-     "aufrufe": 163
+     "aufrufe": 162
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -354,14 +354,14 @@
      "aufrufe": 13
     },
     {
+     "pfad": "/DenkerVita/Manuel-Koschi-Politik",
+     "leser": 8,
+     "aufrufe": 11
+    },
+    {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
      "leser": 8,
      "aufrufe": 8
-    },
-    {
-     "pfad": "/DenkerVita/Manuel-Koschi-Politik",
-     "leser": 7,
-     "aufrufe": 10
     },
     {
      "pfad": "/Geistesblitz/Judith-Mangelsdorf-Flourishing-und-Mattering",
@@ -655,8 +655,8 @@
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
-     "leser": 33,
-     "aufrufe": 37
+     "leser": 34,
+     "aufrufe": 38
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
@@ -724,11 +724,6 @@
      "aufrufe": 11
     },
     {
-     "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
-     "leser": 10,
-     "aufrufe": 10
-    },
-    {
      "pfad": "/DenkerVita/Giulia-Enders",
      "leser": 9,
      "aufrufe": 13
@@ -750,6 +745,11 @@
     },
     {
      "pfad": "/Denker/Erich-Fromm-Psychoanalyse-des-Faschismus",
+     "leser": 9,
+     "aufrufe": 9
+    },
+    {
+     "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
      "leser": 9,
      "aufrufe": 9
     },
@@ -792,11 +792,6 @@
      "pfad": "/Zeitgeist/Ardalan-Ibrahim-Die-Partei-fuer-Losdemokratie",
      "leser": 6,
      "aufrufe": 7
-    },
-    {
-     "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
-     "leser": 6,
-     "aufrufe": 6
     },
     {
      "pfad": "/DenkerVita/Andreas-Schmitz",
@@ -847,6 +842,11 @@
      "pfad": "/Zeitgeist/Dietmar-Dath-und-Wolfgang-M.-Schmitt-Verschwendung-als-Moeglichkeit",
      "leser": 5,
      "aufrufe": 6
+    },
+    {
+     "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
+     "leser": 5,
+     "aufrufe": 5
     },
     {
      "pfad": "/Denker/Paul-Klee-Schoepferische-Konfession",
@@ -955,8 +955,8 @@
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
-     "leser": 127,
-     "aufrufe": 143
+     "leser": 128,
+     "aufrufe": 144
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
@@ -1260,8 +1260,8 @@
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
-     "leser": 127,
-     "aufrufe": 143
+     "leser": 128,
+     "aufrufe": 144
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
@@ -1560,8 +1560,8 @@
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
-     "leser": 29,
-     "aufrufe": 29
+     "leser": 30,
+     "aufrufe": 30
     },
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
@@ -1684,11 +1684,6 @@
      "aufrufe": 5
     },
     {
-     "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
-     "leser": 5,
-     "aufrufe": 5
-    },
-    {
      "pfad": "/DenkerVita/Ralf-Stockmann",
      "leser": 5,
      "aufrufe": 5
@@ -1735,6 +1730,11 @@
     },
     {
      "pfad": "/Zeitgeist/Energiesubventionen-Deutschland-Atomkraft-vs.-Erneuerbare-Energien",
+     "leser": 4,
+     "aufrufe": 4
+    },
+    {
+     "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
      "leser": 4,
      "aufrufe": 4
     },

@@ -75,6 +75,9 @@ Büttner argumentiert für europäische KI-Souveränität aus der Perspektive vo
 ### → [[DenkerVita/Frederike Kaltheuner|Frederike Kaltheuner]]
 Kaltheuner arbeitet an den konkreten Regeln und Schäden algorithmischer Systeme — Rechenschaft, Aufsicht, die Rechte der Betroffenen. Bria setzt eine Ebene höher an, bei Eigentum und Infrastruktur; zusammen ergeben beide die zwei Hälften einer demokratischen Techpolitik: wem die Systeme gehören (Bria) und wie man die einhegt, die man nicht besitzt (Kaltheuner).
 
+### → [[DenkerVita/Mariana Mazzucato|Mariana Mazzucato]]
+Bria ist Honorarprofessorin an Mazzucatos Institut in London. Ihr EuroStack lässt sich als Mission in Mazzucatos Sinn lesen: ein öffentliches Ziel, an dem viele Firmen bauen. Die Lesart ist unsere.
+
 ## Gedankenwelten-Notes
 
 - [[Francesca Bria — The Authoritarian Stack]] — Brias Kartierung der staatsähnlichen Macht der US-Tech-Konzerne

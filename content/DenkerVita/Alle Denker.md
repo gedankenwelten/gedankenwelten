@@ -246,6 +246,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Christoph Hein|Christoph Hein]]** — Wirtschaftsjournalist (FAZ); 25 Jahre Asien-Korrespondent, Geoökonomie, Weltwirtschaft als geopolitisches Machtinstrument
 
+**[[DenkerVita/Mariana Mazzucato|Mariana Mazzucato]]** — Ökonomin (geb. 1968 in Rom), University College London, Gründungsdirektorin des Institute for Innovation and Public Purpose; *Das Kapital des Staates*, *Mission*, *Ein Kapitalismus, der allen nützt*; wer bei neuer Technik das Risiko trägt und wer den Gewinn bekommt
+
 **[[DenkerVita/Clara Mattei|Clara Mattei]]** — Ökonomin; Austerität als Kern des Kapitalismus, Liberalismus-Faschismus-Konvergenz, *The Capital Order*
 
 **[[DenkerVita/Constanze Kurz|Constanze Kurz]]** — Informatikerin, CCC-Sprecherin, netzpolitik.org-Redakteurin; Technologiekritik, Datenschutz, Überwachung durch Polizei-Software wie Palantir; Vortragende zu Grundrechten im digitalen Zeitalter, technische Sachverständige vor Bundesverfassungsgericht; Theodor-Heuss-Medaille 2013

@@ -6,6 +6,17 @@ tags:
   - links
 ---
 
+## Mariana Mazzucato — Der Staat als Unternehmer (INET)
+
+| | |
+|---|---|
+| **Vortrag / Video** | [The Government as Entrepreneur](https://www.youtube.com/watch?v=urLFQ4Ov_7U) (New Economic Thinking, 07.03.2018, 19 Min., englisch) |
+| **Tesla und Solyndra** | [Tesla, Quartalsbericht 2/2012](https://ir.tesla.com/_flysystem/s3/sec/000119312512332138/d364775d10q.html) · [Kreditprogramm des US-Energieministeriums](https://www.energy.gov/lpo/portfolio) · [Generalinspekteur zu Solyndra](https://www.energy.gov/sites/prod/files/2015/08/f26/11-0078-I.pdf) |
+| **Mazzucato 2026** | [Making Industrial Strategy Great Again](https://www.foreignaffairs.com/united-states/making-industrial-strategy-great-again) (*Foreign Affairs*) |
+| **Gegenseite** | [Questioning the Entrepreneurial State](https://doi.org/10.1007/978-3-030-94273-1) (2022, frei zugänglich) |
+| **Notiz** | [[Geistesblitz/Mariana Mazzucato — Der Staat als Unternehmer]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Mazzucato_Government_Entrepreneur_Transkript.txt` |
+
 ## Die Anstalt LIVE — Nach oben treten (ZDF Satire, re:publica 2026)
 
 | | |

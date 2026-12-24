@@ -266,6 +266,9 @@ Schwan unterscheidet Herrschaftsmacht (Nullsumme) von Gestaltungsmacht (kooperat
 
 Großmanns Tal des Todes kehrt bei drei Energie-Erfindungen wieder, deren Abers alle am Schritt vom Prototyp zur Fabrik hängen. Dort tritt SPRIND als Mitveranstalterin eines Preises auf, der Sichtbarkeit gibt und den Siegern eine Finanzierung in Aussicht stellt.
 
+### → [[Geistesblitz/Mariana Mazzucato — Der Staat als Unternehmer|Mariana Mazzucato — Der Staat als Unternehmer]]
+
+Der Staat als Geldgeber, der als Erster kommt: Was die SPRIND beim Höhenwindturm tat, beschreibt Mazzucato als Regel. Die Note zeigt auch die Gegenstücke, bei denen es schiefging.
 
 ---
 

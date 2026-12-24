@@ -86,6 +86,7 @@ Ostrom lässt sich schwer einem Lager zuordnen, und beide Seiten berufen sich au
 - [[DenkerVita/Marco Waehner]] — Was Ostrom an Weiden und Fischgründen untersuchte, beschreibt der Soziologe für das Fediverse: ein Kollektivgut, das alle nutzen und wenige tragen. Seine Lösung liegt wie ihre in der Organisation. Sein geliehenes Bonmot, dezentrale Netze funktionierten nur in der Praxis und nicht in der Theorie, ist das Spiegelbild dessen, was der Ostrom Workshop „Ostrom's Law“ nennt, so unsere Lesart.
 - [[DenkerVita/Anita Engels]] — Die Soziologin sucht die Klimawende im gemeinsamen Organisieren dort, wo man steht. Ihr Nahwärmenetz zeigt die Kehrseite einer von Ostroms Bedingungen, nach der der Staat die Selbstorganisation anerkennen muss: Die Dorfgenossenschaft gab auf, als sich die Förderbedingungen dreimal änderten, so unsere Einordnung.
 - [[DenkerVita/Veronika Grimm]] — Die Gegenstimme. Ostrom fand im Labor, dass schon das Miteinander-Reden die Übernutzung senkt, gegen die Vorhersage der Spieltheorie. Grimm verteidigt den Homo oeconomicus als nötige Vereinfachung und setzt auf einen Emissionshandel mit sinkender Obergrenze. Beide halten Regeln für den Schlüssel; uneins sind sie darin, wer sie setzt und welches Menschenbild darunter liegt, so unsere Gegenüberstellung.
+- [[DenkerVita/Mariana Mazzucato|Mariana Mazzucato]] — Zwei Wege zum Gemeinwohl: Ostrom sammelte erst Fälle und dann Regeln, Mazzucato beginnt mit dem Kompass. Den Vergleich zieht ihr Kritiker Bryan Cheang.
 
 ## Gedankenwelten-Notes
 

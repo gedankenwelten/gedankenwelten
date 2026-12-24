@@ -3,7 +3,7 @@ title: "Wann soll der Staat Unternehmer sein?"
 date: 2026-11-25
 erstellt: 2026-11-25
 aktualisiert: 2026-12-24
-description: "Eigentum bindet, Wettbewerb bricht Macht, und wer entscheidet, wer führt? Vier offene Fragen zum Staat als Eigentümer und Lenker, von Ahlen 1947 bis zum Nvidia-Chef 2026."
+description: "Eigentum bindet, Wettbewerb bricht Macht, und wer entscheidet, wer führt? Fünf offene Fragen zum Staat als Eigentümer, Lenker und Teilhaber, von Ahlen 1947 bis zum Nvidia-Chef 2026."
 raetsel: "Zwei Hände greifen nach einem Schlüssel. Wo die Tür ist, fragt keiner."
 panorama-art: wachsend
 tags:
@@ -36,7 +36,7 @@ aliases:
 </details>
 
 > [!abstract] Worum es geht
-> Der Staat als Eigentümer ist in Deutschland ein altes Thema mit neuem Druck: Niedersachsen hält ein Viertel von Salzgitter, Berlin hat sein Stromnetz zurückgekauft, und am Anfang der Bundesrepublik stand ein CDU-Programm, das Bergbau und Großeisenindustrie vergesellschaften wollte. Und in Washington lässt ein Präsident den Chef des wertvollsten Konzerns der Welt zurück ins Amt drücken. Dieses Panorama fragt, wer wirtschaftliche Macht brechen soll, ob Staatseigentum Industrie im Land hält, wem die Netze gehören sollen und ob eine Regierung bestimmen darf, wer ein Unternehmen führt.
+> Der Staat als Eigentümer ist in Deutschland ein altes Thema mit neuem Druck: Niedersachsen hält ein Viertel von Salzgitter, Berlin hat sein Stromnetz zurückgekauft, und am Anfang der Bundesrepublik stand ein CDU-Programm, das Bergbau und Großeisenindustrie vergesellschaften wollte. Und in Washington lässt ein Präsident den Chef des wertvollsten Konzerns der Welt zurück ins Amt drücken. Dieses Panorama fragt, wer wirtschaftliche Macht brechen soll, ob Staatseigentum Industrie im Land hält, wem die Netze gehören sollen, ob eine Regierung bestimmen darf, wer ein Unternehmen führt, und ob der Staat mitverdienen soll, wo er das Risiko mitgetragen hat.
 
 > [!info] Ein wachsendes Panorama
 > Die meisten Panoramen sind Momentaufnahmen. Dieses wächst: Wenn eine Note in ihrer *Nachbesprechung* eine dieser Fragen vertieft, kommt ihre Stimme hierher, und was sie an Forschung mitbringt, auch. Angelegt am 25.11.2026, als vier Nachbesprechungen ohne Panorama auf dieselbe Frage zuliefen: zwei mit Tom Krebs, eine mit Isabella Weber, eine aus dem ZDF-Podcast *Der Trump Effekt*. Wo es um Preise geht statt um Eigentum, steht mehr in [[Panorama/Wann darf der Staat Preise setzen|Wann darf der Staat Preise setzen?]], wo um das Schubsen Einzelner, in [[Panorama/Wie weit darf der Staat lenken|Wie weit darf der Staat lenken?]].
@@ -134,6 +134,25 @@ Die Forschung sieht das Problem weniger im Eigentum als in der Verbindung. Wird 
 
 ---
 
+## Soll der Staat am Gewinn beteiligt sein?
+
+Hier geht es um eine kleinere Beteiligung als bei den Hütten und Netzen: Der Staat gibt einer Firma früh Geld, und wenn sie groß wird, hat er davon einen Zins, eine Lizenzgebühr, Steuern oder gar nichts. Das amerikanische Energieministerium nimmt Zinsen. Von 54,5 ausgezahlten Milliarden Dollar gelten 1,9 Prozent als verloren, 7,4 Milliarden Zinsen kamen herein, die eigenen Kosten des Geldes nicht abgezogen ([US-Energieministerium](https://www.energy.gov/lpo/portfolio), Stand November 2026). Am Aufstieg von Tesla, das dort 465 Millionen geliehen hatte, war es nicht beteiligt.
+
+Mit Anteilen gehen die jüngsten Erfahrungen in beide Richtungen. Washington hält seit 2025 ein Paket von Intel, gekauft für 8,9 Milliarden Dollar, im Juli 2026 42 Milliarden wert ([Fortune](https://fortune.com/2026/07/26/the-u-s-government-invested-27-billion-in-corporate-stakes-good-luck-finding-them/)), kurz vor Weihnachten noch gut 25. Der Bund stieg 2020 mit 300 Millionen Euro bei CureVac ein und hat davon 0,6 Prozent an BioNTech übrig ([Drucksache 21/7662](https://dserver.bundestag.de/btd/21/076/2107662.pdf)). BioNTech selbst hatte er gefördert, unseres Wissens ohne einen Anteil zu nehmen; dort kam das Geld als Gewerbesteuer in Mainz an (→ [[Geistesblitz/Mariana Mazzucato — Der Staat als Unternehmer#Wer mitzahlt, soll der mitverdienen?|Wer mitzahlt, soll der mitverdienen?]]). Einzelne Fälle sagen wenig. Kritiker verlangen, das ganze Bündel staatlicher Vorhaben auszuwerten statt der Treffer ([Wennberg & Sandström 2022](https://doi.org/10.1007/978-3-030-94273-1), Sammelband der Gegenseite). Eine Übersicht über 49 staatliche „Missionen“ fand keine einzige mit Kosten-Nutzen-Rechnung ([Batbaatar u. a. 2024](https://doi.org/10.1007/978-3-031-49196-2_8), nur Zusammenfassung gelesen).
+
+**Die Stimmen**
+
+- **[[Geistesblitz/Mariana Mazzucato — Der Staat als Unternehmer#Drei Millionen Aktien|Mariana Mazzucato]]:** Wer das Risiko trägt, soll am Erfolg teilhaben, durch Anteile, Auflagen oder niedrigere Preise. Ihre Tesla-Rechnung von 2018 ging nicht auf, die von 2026 schon. Trumps Beteiligung an Intel lehnt sie ab, weil Arbeitsstandards und der Verzicht auf Aktienrückkäufe gestrichen wurden.
+- **[[rp26 — KI-Industriepolitik richtig gemacht#Verteilungsfragen Wer profitiert?|Carsten Jung]]:** Alle wollen in KI investieren, und niemand redet über die Gewinne. Bürgerinnen und Bürger sollten Anteilseigner werden können, so wie Frankreich es bei Mistral ist.
+- **[[Zeitgeist/Naomi Klein und Yanis Varoufakis — Wem gehoert dein Gesicht#Welche Ideen dann herumliegen|Yanis Varoufakis]]:** Google und Meta sollen zwanzig Prozent ihrer Aktien an einen Fonds der Allgemeinheit abgeben, mit Stimmrecht, später dreißig.
+
+*Eine Stimme, die Anteile des Staates ablehnt und Steuern für den besseren Weg hält, fehlt im Bestand noch.*
+
+> [!question] Die Reibung
+> Mazzucato will Anteile mit Bedingungen, Trump nahm Anteile und strich die Bedingungen. *Wenn der Staat an einer Firma verdient, wer achtet dann noch darauf, dass sie sich benimmt?*
+
+---
+
 ## Nachbesprechungen, die hierher führen
 
 | Datum | Note | vertieft |
@@ -146,6 +165,7 @@ Die Forschung sieht das Problem weniger im Eigentum als in der Verbindung. Wird 
 | 20.12.2026 | [[Geistesblitz/Johannes Euler — Commons jenseits von Markt und Staat#Wasser, das man selbst gebohrt hat\|Johannes Euler — Commons jenseits von Markt und Staat]] | Wem sollen die Netze gehören? Selbst gebaute Wassernetze in Cochabamba gegen den Ausbau des städtischen Versorgers (Euler 2020), Lizenzen für Komitees am Misicuni-Stausee 2024, Gemeinschafts-Wasserversorgung in Kolumbien und Dekret 0960 von 2025 |
 | 23.12.2026 | [[Zeitgeist/Yanis Varoufakis — Technofeudalism#Ist das noch Kapitalismus?\|Yanis Varoufakis — Technofeudalism]] | Wer soll wirtschaftliche Macht brechen? Lehnsherr oder Monopolist: Morozov 2025, Rikap 2023, Stan 2025, Preisaufschläge (De Loecker u. a. 2020, Kritik Basu 2019), Varoufakis' Antwort an die Kritiker 2026 · Varoufakis als Stimme |
 | 23.12.2026 | [[Zeitgeist/Martin Andree - Monopole zerstoeren unsere Demokratie#Kann man Monopole zerlegen?\|Martin Andree — Monopole zerstören unsere Demokratie]] | Wer soll wirtschaftliche Macht brechen? AT&T 1956 und 1984 (Watzinger u. a. 2020, Watzinger & Schnitzer 2022), Entbündelung in Großbritannien (Nardotto u. a. 2015), Interoperabilität (Scott Morton & Kades 2021, Bourreau & Krämer 2026); Stimme Andree berichtigt (Telekom geöffnet, nicht getrennt) |
+| 24.12.2026 | [[Geistesblitz/Mariana Mazzucato — Der Staat als Unternehmer#Wer mitzahlt, soll der mitverdienen?\|Mariana Mazzucato — Der Staat als Unternehmer]] | Soll der Staat am Gewinn beteiligt sein? (neue Frage) Zinsen, Lizenzen, Steuern, Preise, Anteile: US-Kreditprogramm, Moderna, BioNTech und Mainz, CureVac, Intel; Wennberg & Sandström 2022, Batbaatar u. a. 2024 |
 | 24.12.2026 | [[Zeitgeist/Anand Giridharadas — Der neue Feudalismus#Durfte der Gutsherr nehmen, was er wollte?\|Anand Giridharadas — Der neue Feudalismus]] | Wer soll wirtschaftliche Macht brechen? Was am Bild vom Lehnsherrn trägt und was hinkt (Bailey 2019, Kanzaka 2002) |
 
 ---

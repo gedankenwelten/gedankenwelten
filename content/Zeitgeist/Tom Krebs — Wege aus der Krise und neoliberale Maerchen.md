@@ -443,6 +443,10 @@ Wie sich die Frage im nächsten Heizwinter stellt, mit einer Familie, die bei mi
 
 Wie das Referenzmodell in einem Regierungsgutachten klingt, und wo es selbst Marktmacht einräumt, zeigt das Kurzgutachten der Ministeriumsberater vom März 2026.
 
+### → [[Geistesblitz/Mariana Mazzucato — Der Staat als Unternehmer|Mariana Mazzucato — Der Staat als Unternehmer]]
+
+In der Fragerunde grenzt Krebs sich von Mazzucato ab: große Schnittmenge, sie mehr Marktgestaltung, er mehr Eigentum. Dort steht ihr eigener Vorschlag, Anteile an geförderten Firmen, und was aus solchen Anteilen bei CureVac und Intel geworden ist.
+
 ---
 
 ## Weiterdenken

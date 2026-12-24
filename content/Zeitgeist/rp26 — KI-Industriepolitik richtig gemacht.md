@@ -245,6 +245,10 @@ Kaltheuner/Jung verwenden die Energiewende explizit als Analogiemodell für KI-I
 
 Christian Bauckhage zieht im Herbst 2026 den Gegenschluss: Nach dem Sommer der Agenten genügten Europas mittelgroße Modelle nicht mehr, Europa brauche große eigene Modelle, also das Rennen ums Skalieren, vor dem hier gewarnt wird.
 
+### → [[Geistesblitz/Mariana Mazzucato — Der Staat als Unternehmer|Mariana Mazzucato — Der Staat als Unternehmer]]
+
+Jungs Frage, wer an den Gewinnen der KI teilhat, hat Mazzucato 2018 an Tesla gestellt. Die Note rechnet nach und sieht sich an, was Staaten seither mit Anteilen erlebt haben.
+
 ---
 
 ## Weiterdenken

@@ -325,6 +325,10 @@ Bogner verlangt genau Yaghis Arbeitsteilung, getrennte Zuständigkeiten für Wis
 
 Auslese ohne jemanden, der auswählt: Bei Oliver Trapps präbiotischen Katalysatoren setzt sich durch, wer am schnellsten ist. Es ist das Gegenstück zu Yaghis Selektionswissenschaft, in der die Auswahl eine menschliche und darum wertende Entscheidung bleibt.
 
+### → [[Geistesblitz/Mariana Mazzucato — Der Staat als Unternehmer|Mariana Mazzucato — Der Staat als Unternehmer]]
+
+Yaghi will bezahlt und in Ruhe gelassen werden, Mazzucato will dem Geld eine Aufgabe geben. Bei der Grundlagenforschung sind sie sich näher, als es klingt: Dort will auch sie keine Anteile, das Wissen soll frei fließen.
+
 ---
 
 ## Weiterdenken

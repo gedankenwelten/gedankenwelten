@@ -84,6 +84,7 @@ Widerspruch kommt aus der eigenen Zunft. Rüdiger Bachmann und Christian Bayer n
 - [[DenkerVita/Veronika Grimm|Veronika Grimm]] — Die Gegenrechnung zu seinen Preisbremsen: den Schock nur bis zur neuen Normalität dämpfen, damit der Preis den Strukturwandel treibt; beim Netz Vertrauen in die bisherigen Betreiber statt öffentliches Eigentum.
 - [[DenkerVita/Philippa Sigl-Gloeckner|Philippa Sigl-Glöckner]] — Beide wollen die Schuldenbremse umbauen statt abschaffen und halten Rüstung bei konzentrierten Anbietern für teuer eingekauft. Sie misstraut dem Staat als Monopolisten, dem Krebs Netze, Wohnungen und Stahlbeteiligungen anvertrauen will: *„Es gibt niemand im Land, dem gegenüber ich schwächer bin als dem Staat.“*
 - [[DenkerVita/Ulrike Herrmann|Ulrike Herrmann]] — Zwei Planer mit entgegengesetztem Ziel. Krebs will mit indikativer Planung zurück zum Wachstumstrend, Herrmann nach dem Vorbild der britischen Kriegswirtschaft in eine geplante Schrumpfung. Beide halten Planung in einer Marktwirtschaft für demokratisch machbar; die Grenzen des Wachstums lässt Krebs offen, er rede über die nächsten dreißig Jahre.
+- [[DenkerVita/Mariana Mazzucato|Mariana Mazzucato]] — Er sieht eine große Schnittmenge; sie denke mehr über die Gestaltung von Märkten nach, er mehr über das Eigentum.
 
 ## Gedankenwelten-Notes
 
