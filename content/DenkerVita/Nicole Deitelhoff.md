@@ -99,6 +99,7 @@ Die EU nach ihrer Demokratie zu beurteilen, da „fangen wir falsch an“. Zu fr
 - [[DenkerVita/Gesine Schwan|Gesine Schwan]] — Schwans kommunale Beiräte kamen zehnmal zu einstimmigen Empfehlungen, obwohl die Beteiligten weit auseinander standen. Deitelhoff hält den Konsens als Ziel der Demokratie für die falsche Idee. Vielleicht beschreibt die eine, was am runden Tisch gelingt, und die andere, was ein ganzes Land aushalten muss (unsere Verbindung).
 - [[Denker/Chantal Mouffe — Das Politische und die Politik|Chantal Mouffe]] — Für beide braucht Demokratie Gegnerschaft, und beide denken dabei an Carl Schmitts Freund und Feind. Mouffe hält die Grenze zwischen Wir und Ihr für unvermeidbar und will sie demokratisch formen; für Deitelhoff endet dort, wo der andere nur noch Feind ist, das Zusammenleben. Dass sie sich auf Mouffe bezieht, haben wir nicht gefunden.
 - [[DenkerVita/Valentina Chiofalo|Valentina Chiofalo]] — Die Juristin untersucht, wie sich Demokratien mit den Mitteln der Verfassung schützen, Deitelhoff, was der Streit dazu beitragen kann (unsere Verbindung).
+- [[DenkerVita/Joschka Fischer|Joschka Fischer]] — Im November 2026 sprach sie mit ihm in Frankfurt über Europa; er bejahte, dass es einen eigenen nuklearen Schutz brauche.
 
 ## Gedankenwelten-Notes
 

@@ -370,6 +370,10 @@ Der Medienforscher Uwe Krüger untersucht Journalisten, die den Eliten nahe sind
 
 Pancevskis Prognose ruht auf einer Annahme über den Bedarf: Deutschland plane neue Gaskraftwerke, das Gas müsse von irgendwo kommen. Das Panorama hält die Rechnung eines Gutachters dagegen, nach der sich die Dunkelflaute nach dem Kohleausstieg ohne neue Gaskraftwerke schließen ließe, mit umgerüsteten Anlagen und grünem Wasserstoff. Die Schwachstellen dieser Rechnung nennt es selbst. Trägt sie auch nur zum Teil, ist die Geographie weniger Schicksal, als Pancevski meint.
 
+### → [[Zeitgeist/Joschka Fischer — Europa und die Polykrise#Die Eier im russischen Korb|Joschka Fischer — Europa und die Polykrise]]
+
+Der Anfang der Leitung, erinnert vom damaligen Außenminister. Fischer legt die Verträge in die Zeit nach Rot-Grün; unterschrieben wurde die Grundsatzvereinbarung zehn Tage vor der Wahl 2005.
+
 ---
 
 ## Weiterdenken

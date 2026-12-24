@@ -318,6 +318,10 @@ Der Refrain, gegen den Keller spricht: Ein Zürcher Podium im Mai 2026 beginnt m
 
 Keller spricht über Menschen, die vor Gericht das Klima einklagen. Hier klagt der Wald oder der Fluss, und die Frage nach der Durchsetzung bleibt dieselbe (unsere Brücke).
 
+### → [[Zeitgeist/Joschka Fischer — Europa und die Polykrise#Die Nacht zum 8. April|Joschka Fischer — Europa und die Polykrise]]
+
+Derselbe Satz von Trump über die Zivilisation, die heute Nacht sterbe. Keller hört die Ankündigung eines Genozids, Fischer dachte in jener Nacht an den Atomkrieg.
+
 ---
 
 ## Weiterdenken

@@ -264,6 +264,10 @@ Für Merkel gehört Diplomatie immer dazu, sie spricht von Russland. Der Journal
 
 Merkels Frage aus der Sicht eines Landes außerhalb der EU: Auf einem Zürcher Podium setzt der Unternehmer Marco Sieber darauf, dass die EU nach einem Nein „zwei Jahre sauer“ sei und dann wieder verhandle, Monika Rühl von economiesuisse traut der Erklärung mit den USA nicht zu, die Schweiz vor der „Willkür“ des Präsidenten zu schützen, und Eva Herzog stellt sich das Verhandeln mit jedem Land einzeln „viel komplizierter“ vor.
 
+### → [[Zeitgeist/Joschka Fischer — Europa und die Polykrise#Ein Vermittler und ein Papst|Joschka Fischer — Europa und die Polykrise]]
+
+Zwei Tage später auf derselben Bühne. Fischer widerspricht: Worte ohne Macht machten keinen Eindruck. Eine aktivere Rolle der EU wünscht auch er sich. Der tiefere Unterschied liegt bei den Kleinen, deren Gleichheit Merkel verteidigt und die Fischer in der Sicherheit nicht gelten sieht.
+
 ---
 
 ## Weiterdenken

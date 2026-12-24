@@ -272,3 +272,7 @@ Friedmans These hat einen Ort: die Synagoge von Halle an Jom Kippur 2019 — und
 ### → [[UBS Center — Die Schweiz zwischen den Grossmaechten]]
 
 Strack-Zimmermann ein zweites Mal, diesmal als Außenstimme in Zürich: Die Schweiz spiele in Brüssel „eigentlich keine Rolle“, Neutralität sei keine weiße Flagge, und ihre größte Sorge sei, dass die Gesellschaft auseinanderfliegt, nicht eine Rakete; der frühere Armeechef Thomas Süssli fasst Serraos Befund dort in drei Wörter, „reich und schwach“ (unsere Einordnung).
+
+### → [[Zeitgeist/Joschka Fischer — Europa und die Polykrise#Was er unterschätzt hat|Joschka Fischer — Europa und die Polykrise]]
+
+Die Föderation, über die hier gestritten wird, schlug Fischer als Außenminister im Jahr 2000 vor. Sechsundzwanzig Jahre später sagt er, unterschätzt habe er die Zeit, die es braucht.

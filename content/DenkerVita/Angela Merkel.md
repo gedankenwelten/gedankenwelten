@@ -77,6 +77,7 @@ Was bleibt, ist das Bild einer Frau, die Macht nüchtern ausübte und sie freiwi
 - **[[DenkerVita/Adam Tooze|Adam Tooze]]** — Für Tooze ist Krise ein Deutungskampf, und die Eurorettung sein Lehrstück: Die Alternativlosigkeit erzeugte Zwänge, und Berlin hatte stets Zeit für Lösungen, die Athen, Madrid und Lissabon nicht hatten. Die Schattenseite dessen, was ihre Vita als Zusammenhalt Europas verbucht.
 - **[[DenkerVita/Roger de Weck|Roger de Weck]]** — Für de Weck der Inbegriff der aufgeklärten Konservativen, die die Union defensiv modernisierte und dabei Wählerinnen gewann, auch wenn sie gegen die Ehe für alle stimmte. Wolfgang M. Schmitt hielt ihm ihre asymmetrische Demobilisierung entgegen, eine Politik ohne Vision.
 - **[[DenkerVita/Jana Hensel|Jana Hensel]]** — Der ostdeutsche Blick auf die erste Ostdeutsche im Kanzleramt: Merkel habe den Glauben an die Demokratie im Osten noch einmal belebt, bevor er brach. Die Abbruchkante setzt Hensel bei Hartz IV an; die Union treffe es erst zehn Jahre später.
+- **[[DenkerVita/Joschka Fischer|Joschka Fischer]]** — Außenminister der Regierung, gegen die sie Opposition machte. Im Mai 2026 widersprach er ihr auf derselben Bühne: Diplomatie wirke nur mit Macht im Rücken.
 
 ## Gedankenwelten-Notes
 

@@ -118,6 +118,9 @@ Mit ihm sprach sie 2026 im Brecht-Haus über Emily Brontës *Sturmhöhe*. In Lü
 ### → [[DenkerVita/Shida Bazyar|Shida Bazyar]]
 Wie Sanyal von Anfang an beim PEN Berlin. Sanyal will verstehen, ohne zu teilen. Bazyar lässt bei ihren Nazi-Figuren weg, was sie entlasten würde, weil sie fürchtet, dass das Verstehen ins Verharmlosen rutscht. Die Gegenüberstellung ist unsere.
 
+### → [[DenkerVita/Joschka Fischer|Joschka Fischer]]
+Sie hält ihm vor, er habe das „nie wieder Auschwitz“ in einen Grund für Krieg umgedreht.
+
 ---
 
 ## Gedankenwelten-Notes

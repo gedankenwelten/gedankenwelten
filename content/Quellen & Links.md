@@ -6,6 +6,18 @@ tags:
   - links
 ---
 
+## Joschka Fischer — Suche nach dem Silberstreif: Europa und die Polykrise (re:publica 2026)
+
+| | |
+|---|---|
+| **Gespräch** | [WDR Europaforum: Joschka Fischer](https://www.youtube.com/watch?v=fVTyzqi44hk) (re:publica 26, 20.05.2026, 28 Min., mit Louis Klamroth, CC BY-SA 4.0) |
+| **Humboldt-Rede** | [Vom Staatenverbund zur Föderation](https://germanhistorydocs.org/de/ein-neues-deutschland-1990-2023/europaeische-foederation-12-mai-2000) (12.05.2000, Wortlaut) |
+| **Zum Nachprüfen** | [Energie-Chronik, September 2005](https://www.udo-leuschner.de/energie-chronik/050902.htm) · [Gesprächsprotokoll Kennedy und de Gaulle, 1961](https://history.state.gov/historicaldocuments/frus1961-63v14/d30) · [Fuhrmann & Sechser 2014](https://doi.org/10.1111/ajps.12082) · [Kelemen & McNamara 2021](https://doi.org/10.1177/00104140211047393) |
+| **Notiz** | [[Zeitgeist/Joschka Fischer — Europa und die Polykrise]] · [[DenkerVita/Joschka Fischer]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Fischer_Polykrise_Transkript.txt` |
+
+---
+
 ## Dominik Finkelde — Jacques Lacan: Das Unbewusste ist Baltimore am frühen Morgen
 
 | | |

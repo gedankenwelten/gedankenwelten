@@ -116,6 +116,9 @@ Reichelts Wunsch nach einem neuen bürgerlichen Lager legte ihm Wolfgang M. Schm
 ### → [[DenkerVita/Ruediger Safranski|Rüdiger Safranski]]
 De Weck nennt ihn als Linken, der spät konservativ wurde und nie richtig dazugehörte. Bei der Brandmauer widersprechen sie sich: Safranski hält sie für „absolut fatal“, de Weck will sie halten.
 
+### → [[DenkerVita/Joschka Fischer|Joschka Fischer]]
+De Weck nennt ihn seinen Freund, der heute das hohe Lied Adenauers singe.
+
 ---
 
 ## Gedankenwelten-Notes

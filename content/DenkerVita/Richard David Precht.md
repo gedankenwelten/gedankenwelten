@@ -172,6 +172,9 @@ Sein schärfster Kritiker im Vault. Flemig widerlegt die Rohstoff-Logik des Spit
 
 Zwei Stimmen zu Prechts Klage über die schwindende Meinungsfreiheit. Steinke hält die Diagnose, Menschen hätten Angst, sich zu äußern, für die „Weinerlichkeit“ von Männern in hoher Position, die Widerspruch nicht vertragen. Mau nennt sich einen Freund der freien Rede, „auch ein bisschen aus DDR-Erfahrung“, und ist skeptisch gegen pauschales Abräumen; zum Fall von 2023 fragt er nur, warum ein Richard David Precht „überhaupt eine Honorarprofessur braucht“.
 
+### → [[DenkerVita/Joschka Fischer|Joschka Fischer]]
+Mit Fischer als Außenminister und dem Krieg in Jugoslawien begann für Precht die Entfremdung von den Grünen. Fischer sagt 2026, der Pazifismus seiner Partei sei nur unter amerikanischem Schutz möglich gewesen.
+
 ---
 
 ## Gedankenwelten-Notes

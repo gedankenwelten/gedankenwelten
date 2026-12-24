@@ -2207,3 +2207,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Carl Schmitt
 **Status:** ✓ Vollanalyse → [[DenkerVita/Carl Schmitt]]
+
+## Joschka Fischer
+**Status:** ✓ Vollanalyse → [[DenkerVita/Joschka Fischer]]

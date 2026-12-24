@@ -445,6 +445,10 @@ Den Konflikt zwischen sozialen und ökologischen Zielen nennt Göpel ein Designv
 - [[Adam Tooze — Pentagon vs. Anthropic#Toozes Analyse Die Inversion des Linken Projekts|Adam Tooze zum Pentagon]]: der Staat als Kunde, der eine KI-Firma auch bestrafen kann. Es geht um Anthropic; diese Note ist mit Claude geschrieben, einem Modell dieser Firma.
 - [[Panorama/Neoliberalismus — Was zaehlt#Das Problem — die Herrschaft der Kennzahl|Neoliberalismus — Was zählt]]: wer festlegt, was in der Wirtschaft zählt, dieselbe Frage wie bei Göpel
 
+### → [[Zeitgeist/Joschka Fischer — Europa und die Polykrise#„Es ist meine Welt“|Joschka Fischer — Europa und die Polykrise]]
+
+Dasselbe Wort im Titel, ein engerer Blick. Bei Fischer ist die Krise geopolitisch; das Klima kommt in dem Gespräch mit dem früheren hessischen Umweltminister nicht vor.
+
 ---
 
 ## Weiterdenken

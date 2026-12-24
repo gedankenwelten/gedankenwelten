@@ -417,6 +417,10 @@ Die Gegenstimme zu „verstehen, ohne zu teilen“, aus der Literatur: Shida Baz
 
 El-Mafaalanis Frage, ob irgendwann die AfD über die Aufrüstung verfügt, bekommt hier eine Antwort, die Tilo Jung nicht beruhigt: Herrmann hat vor Putin mehr Angst als vor der AfD und setzt auf eine europäische Armee.
 
+### → [[Zeitgeist/Joschka Fischer — Europa und die Polykrise#Der Silberstreif|Joschka Fischer — Europa und die Polykrise]]
+
+Sanyal nennt Fischer gleich zu Beginn, als den, der „nie wieder Auschwitz“ umgedreht habe. Fischer findet im Mai 2026 seine Hoffnung darin, dass es zu Europa keine Alternative gebe, und benutzt damit den Gedanken, mit dem für sie das Politische endet.
+
 ---
 
 ## Weiterdenken

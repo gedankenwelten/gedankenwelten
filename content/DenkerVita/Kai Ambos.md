@@ -66,6 +66,7 @@ Ambos gilt als scharfer, überparteilicher Kritiker westlicher Doppelstandards, 
 - [[DenkerVita/Alexander Schwarz]] — Ambos' „für alle oder für niemanden“ am deutschen Einzelfall: Der ECCHR-Jurist hält der Bundesanwaltschaft vor, zur Ukraine binnen Wochen ermittelt zu haben, zu Gaza nicht. Anders als Ambos, der Rechtslage und politische Bewertung trennt, leitet Schwarz aus dem Recht direkt Forderungen an die Regierung ab.
 - [[DenkerVita/Cyrus Schayegh|Cyrus Schayegh]] — Der Genfer Historiker hält den Angriff auf den Iran für völkerrechtswidrig und sagt: „Es gibt kein Dilemma.“ Ambos hatte kurz vor dem Krieg, bei der Frage nach einer humanitären Intervention, von einem Dilemma gesprochen, weil Gewaltverbot und Menschenrechte gegeneinander stehen.
 - [[DenkerVita/Nicole Deitelhoff|Nicole Deitelhoff]] — Auch die Friedensforscherin hält den Angriff auf den Iran für völkerrechtswidrig und misst den Westen an seinen eigenen Regeln. Sie fragt als Politikwissenschaftlerin weiter, was eine Norm am Leben hält, und fürchtet am meisten das Schweigen.
+- [[DenkerVita/Joschka Fischer|Joschka Fischer]] — Der Außenminister des Kosovo-Kriegs, an dem Ambos auch den Westen misst.
 
 ## Gedankenwelten-Notes
 - [[WDR Europaforum — Out of order Voelkerrecht]]

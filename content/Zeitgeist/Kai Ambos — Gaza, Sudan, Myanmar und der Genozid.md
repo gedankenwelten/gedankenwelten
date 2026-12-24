@@ -397,6 +397,10 @@ Der SPD-Politiker Michael Roth ärgert sich, der Begriff Genozid werde „einfac
 
 Im Mai 2026 wollte Goldmann das Myanmar-Urteil abwarten, bevor er weiterredet, und hielt ein Völkermord-Urteil zu Gaza für zunehmend wahrscheinlich. Ambos liest das Urteil hier und kommt zu einer ähnlichen Erwartung.
 
+### → [[Zeitgeist/Joschka Fischer — Europa und die Polykrise#Die Eier im russischen Korb|Joschka Fischer — Europa und die Polykrise]]
+
+Der Außenminister des Kosovo-Kriegs, siebenundzwanzig Jahre später. Nach den Fehlern von Rot-Grün gefragt, spricht er über Russland und Energie; der Krieg von 1999 kommt in dem Gespräch nicht vor.
+
 ---
 
 ## Weiterdenken

@@ -358,6 +358,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Gerlinde Feiel-Schmidt|Gerlinde Feiel-Schmidt]]** — Vortragende der Neuen Akropolis Wien (Treffpunkt Philosophie), Physiotherapeutin und Osteopathin; Menschenbild, Aristoteles, Glück als Übung
 
+**[[DenkerVita/Joschka Fischer|Joschka Fischer]]** — Außenminister und Vizekanzler 1998 bis 2005, der erste Grüne in diesem Amt; Kosovo, das Nein zum Irakkrieg, die Idee einer europäischen Föderation
+
 **[[DenkerVita/Mathias Fischer|Mathias Fischer]]** — Informatiker, Professor für Rechnernetze (Uni Hamburg); Angriffserkennung und Sicherheit kritischer Infrastrukturen, Verteidigung in der Tiefe statt Burggraben
 
 **[[DenkerVita/Michael Fleming|Michael Fleming]]** — Historiker (Polish University Abroad, London); die Nachrichten über Auschwitz kamen früh in London an, gebremst wurden sie dort, durch eine Zensur, die niemand befehlen musste
