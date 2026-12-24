@@ -2237,3 +2237,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Bernd Ladwig
 **Status:** ✓ Vollanalyse → [[DenkerVita/Bernd Ladwig]]
+
+## Naomi Klein
+**Status:** ✓ Vollanalyse → [[DenkerVita/Naomi Klein]]

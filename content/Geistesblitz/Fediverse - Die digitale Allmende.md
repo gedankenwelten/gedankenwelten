@@ -284,6 +284,10 @@ Woher die Tragödie der Allmende kommt: Martin Oetting verfolgt sie zu Lloyd (18
 
 Der Ökonom Johannes Euler hält die Einteilung nach Ausschließbarkeit und Rivalität, auf der das Kollektivgut-Problem ruht, für sozial hergestellt. Seine Unterscheidung, ob geteilt wird, um daran zu verdienen, oder nicht, liest sich wie Wähners Vorbehalt gegen die Monetarisierung, von der anderen Seite her (so unsere Lesart); sein Beispiel ist Couchsurfing.
 
+### → [[Zeitgeist/Naomi Klein und Yanis Varoufakis — Wem gehoert dein Gesicht#Welche Ideen dann herumliegen|Naomi Klein und Yanis Varoufakis — Wem gehört dein Gesicht?]]
+
+Varoufakis will Plattformen verpflichten, die Beiträge eines Umgezogenen weiter an die alten Leser zu liefern. Die EU-Kommission lehnte eine solche Pflicht im April 2026 vorerst ab, auch mit dem Argument, die Nachfrage sei begrenzt.
+
 ---
 
 ## Weiterdenken

@@ -89,6 +89,7 @@ Der Nobelpreisträger Joseph Stiglitz besprach *Winners Take All* 2018 in der *N
 - **[[DenkerVita/Yanis Varoufakis|Yanis Varoufakis]]** — Auch er spricht von einem neuen Feudalismus und meint die Gebühren der Plattformen. Giridharadas meint die Geschenke ihrer Besitzer.
 - **[[DenkerVita/Wendy Brown|Wendy Brown]]** — Die Philosophin nannte die Philanthropen aus dem Silicon Valley schon 2015 die neuen Herrscher, beim selben Gastgeber.
 - **[[DenkerVita/Marlene Engelhorn|Marlene Engelhorn]]** — Die Erbin zog aus einer ähnlichen Kritik eine praktische Folge: Sie ließ andere darüber entscheiden, wohin ihr Geld geht. Die Verbindung ziehen wir.
+- **[[DenkerVita/Naomi Klein|Naomi Klein]]** — Sie sieht zu, wer nach Katastrophen nimmt, er, wer danach gibt. Beide fragen, wer bestimmt, was Wandel heißt; die Brücke ist unsere.
 
 ---
 

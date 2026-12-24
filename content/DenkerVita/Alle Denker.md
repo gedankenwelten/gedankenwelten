@@ -1403,3 +1403,4 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 - [[DenkerVita/Benjamin Schramm|Benjamin Schramm]] — Pädagoge und Fromm-Forscher; Doktorarbeit über Erich Fromm und Abraham Maslow, Erweiterter Vorstand der Erich-Fromm-Gesellschaft, erklärt Fromms gesellschaftliche Filter
 - [[DenkerVita/Simon Schnetzer|Simon Schnetzer]] — Jugendforscher und Volkswirt (geb. 1979 in Kempten), Gründer der Trendstudie *Jugend in Deutschland*; die Wahl der Ränder als leise Form von Protest, Jugend-Zukunftsrat im Kanzleramt
 - [[DenkerVita/Bernd Ladwig|Bernd Ladwig]] — Politischer Philosoph (geb. 1966 in Köln), FU Berlin; Gerechtigkeit, Menschenrechte, ziviler Ungehorsam und eine *Politische Philosophie der Tierrechte* (2020)
+- [[DenkerVita/Naomi Klein|Naomi Klein]] — Kanadische Autorin (geb. 1970 in Montreal); *No Logo!*, *Die Schock-Strategie*, *Doppelgänger*, mit Astra Taylor *Endzeitfaschismus* (2026); Marken, Krisen, Klima und die neue Rechte

@@ -362,6 +362,10 @@ Auch Safranski ließ die Maschine in fremdem Namen antworten, in seinem eigenen,
 ### → [[Geistesblitz/Gert Scobel — Wohin mit den Buechern#Der Ärger fängt mit der Schrift an|Gert Scobel — Wohin mit den Büchern?]]
 Auch Gert Scobel beginnt bei Platons Misstrauen gegen die Schrift und verteidigt dann das Gedruckte: Ein Buch ist stur, es ändert sich nicht, und darum taugt es als Bezugspunkt, wenn Maschinen immer mehr Texte schreiben. Das ist der Abstand, den König Thamus übersah, noch einmal vom Material her gedacht.
 
+### → [[Zeitgeist/Naomi Klein und Yanis Varoufakis — Wem gehoert dein Gesicht#Das blaue Hemd|Naomi Klein und Yanis Varoufakis — Wem gehört dein Gesicht?]]
+
+Varoufakis hört seine Fälschung reden und glaubt sich zunächst selbst, weil jeder Satz von ihm sein könnte. Was fehlt, ist unsere Einordnung mit Simanowski, die gelebte Geschichte hinter dem Satz.
+
 ---
 
 ## Weiterdenken

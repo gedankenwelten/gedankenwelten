@@ -113,9 +113,11 @@ Er nennt sich Marxist und schränkt es im selben Atemzug ein: Marx habe seinen B
 - [[DenkerVita/Francesca Bria|Francesca Bria]] — Bria zeichnet nach, wie Tech-Konzerne Aufgaben des Staates übernehmen, und will öffentliche digitale Infrastruktur dagegensetzen. Varoufakis beschreibt dieselben Konzerne von der Ökonomie her.
 - [[DenkerVita/Martin Andree|Martin Andree]] — Der Medienwissenschaftler misst, was Varoufakis beschreibt, und braucht dafür kein neues Zeitalter: Für ihn sind es Monopole, die ein Gesetz öffnen kann. Die Gegenüberstellung ist unsere.
 - **[[DenkerVita/Anand Giridharadas|Anand Giridharadas]]** — Der amerikanische Journalist nennt schon 2018 die Tech-Milliardäre neue Lords. Er meint ihre Geschenke, Varoufakis ihre Gebühren.
+- **[[DenkerVita/Naomi Klein|Naomi Klein]]** — Eine Verbündete seit den Jahren nach der Finanzkrise. Beide sehen Daten und Gesichter enteignet; nach dem 7. Oktober 2023 fand sie andere Worte als er.
 
 ## Gedankenwelten-Notes
 
+- [[Zeitgeist/Naomi Klein und Yanis Varoufakis — Wem gehoert dein Gesicht|Naomi Klein und Yanis Varoufakis — Wem gehört dein Gesicht?]] — DiEM25 (Februar 2026): seine gefälschten Videos, das blaue Hemd, drei Forderungen an die Plattformen
 - [[Yanis Varoufakis — Technofeudalism]] — das Gespräch mit Eshe Nelson (Ende 2023): Cloud-Kapital, Cloud-Rente und die Zentralbanken, mit Faktencheck und der Debatte um den Begriff
 - [[Varoufakis — 2008 Crash, Populismus und Europa]] — über die Familie, die Ökonomie als „Religion mit Gleichungen“ und die Griechenlandkrise (2026)
 - [[Yanis Varoufakis — Trump Has Lost Everything]] — New Statesman (2026): Kindheit unter der Junta, *Raise Your Soul*, Trump und der Iran-Krieg

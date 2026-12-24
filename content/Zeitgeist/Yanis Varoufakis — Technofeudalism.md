@@ -287,6 +287,10 @@ Zwei spätere Gespräche mit ihm. Im ersten vergleicht er Amazon mit einer sowje
 
 Dasselbe Wort fünf Jahre früher, mit umgekehrter Richtung. Giridharadas meint die Geschenke der Tech-Milliardäre, die Schulen und Forschungsprogramme, über die niemand abgestimmt hat. Dort steht auch, was die Mittelalterforschung zur angeblichen Willkür der Gutsherren sagt.
 
+### → [[Zeitgeist/Naomi Klein und Yanis Varoufakis — Wem gehoert dein Gesicht#Zehn neue Köpfe|Naomi Klein und Yanis Varoufakis — Wem gehört dein Gesicht?]]
+
+Zwei Jahre später erlebt er seine These am eigenen Gesicht: Hunderte gefälschte Videos, und Google schickt Formulare. Sein Vorschlag, zwanzig Prozent der Aktien in einen Fonds der Allgemeinheit zu legen, steht dort neben dem, was OpenAI und Bernie Sanders 2026 anboten und forderten.
+
 ---
 
 ## Weiterdenken

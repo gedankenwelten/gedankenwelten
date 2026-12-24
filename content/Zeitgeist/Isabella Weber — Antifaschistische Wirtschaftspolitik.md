@@ -595,6 +595,10 @@ Der Einwand gegen die Vergesellschaftung, diesmal von einem Historiker, der die 
 
 Goldmann nennt Weber als Gewährsfrau für Chinas Sonderweg und stellt ihre Frage zwischen den Staaten: welche Wirtschaft ein Recht braucht, das für alle gilt.
 
+### → [[Zeitgeist/Naomi Klein und Yanis Varoufakis — Wem gehoert dein Gesicht#Welche Ideen dann herumliegen|Naomi Klein und Yanis Varoufakis — Wem gehört dein Gesicht?]]
+
+Von Klein stammt mit Astra Taylor das Wort „Endzeitfaschismus“. Hier rät sie, für die nächste Finanzkrise fertige Forderungen bereitzulegen, und beruft sich dabei auf Milton Friedman.
+
 ---
 
 ## Weiterdenken

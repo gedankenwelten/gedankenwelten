@@ -251,6 +251,10 @@ Der Philosoph bremst. Das Bild vom bösen Reichen ist ihm zu bequem: Man wolle w
 
 Auch der Milliardär habe am Sonntag nur eine Stimme, wendet Tilo Jung dort mit Christian Wulff ein. Vorher aber habe er Stiftungen, Thinktanks und Parteispenden gehabt, antwortet Blom. Es ist Giridharadas' Satz, von der anderen Seite erzählt.
 
+### → [[Zeitgeist/Naomi Klein und Yanis Varoufakis — Wem gehoert dein Gesicht#Zwanzig, fünf oder fünfzig Prozent?|Naomi Klein und Yanis Varoufakis — Wem gehört dein Gesicht?]]
+
+Das jüngste Geschenk mit Bedingungen: OpenAI bietet dem Staat fünf Prozent seiner Aktien an, ohne Sitz im Aufsichtsgremium. Geld ja, Stimme nein, so lesen wir es mit Giridharadas.
+
 ---
 
 ## Weiterdenken

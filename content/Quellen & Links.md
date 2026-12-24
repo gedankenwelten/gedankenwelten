@@ -6,6 +6,15 @@ tags:
   - links
 ---
 
+## Naomi Klein und Yanis Varoufakis — Wem gehört dein Gesicht? (DiEM25 2026)
+
+| | |
+|---|---|
+| **Gespräch** | [You Don't Own Your Narrative Anymore](https://www.youtube.com/watch?v=7iRc3ZkHzRU) (04.02.2026, 60 Min., CC BY) |
+| **Zum Nachprüfen** | [Varoufakis im *Guardian*](https://www.yanisvaroufakis.eu/2026/01/05/im-watching-myself-on-youtube-saying-things-i-would-never-say-this-is-the-deepfake-menace-we-must-confront/) · [Lawfare zu Staatsanteilen an KI-Firmen](https://www.lawfaremedia.org/article/scaling-sovereign-wealth--evaluating-mechanisms-for-the-u.s.-government-to-own-parts-of-ai-companies) · [Diel u. a. 2024](https://doi.org/10.1016/j.chbr.2024.100538) · [Vaccari & Chadwick 2020](https://doi.org/10.1177/2056305120903408) · [Schiff u. a. 2024](https://doi.org/10.1017/s0003055423001454) |
+| **Notiz** | [[Zeitgeist/Naomi Klein und Yanis Varoufakis — Wem gehoert dein Gesicht]] · [[DenkerVita/Naomi Klein]] |
+| **Transkript** | `Gedankenwelten/Transkripte/KleinVaroufakis_Narrative_Transkript.txt` |
+
 ## Maja Göpel und Enzo Weber — Fachkräfte NEU DENKEN (Mission Wertvoll, 2026)
 
 | | |

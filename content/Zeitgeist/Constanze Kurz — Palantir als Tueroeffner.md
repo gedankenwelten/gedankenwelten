@@ -316,6 +316,9 @@ Eine Cyber-Analystin fragt, warum Baden-Württemberg Palantir statt europäische
 ### → [[Zeitgeist/Grenzgaenger Studios — Wie Peter Thiel den Westen umbauen will|Grenzgänger Studios — Wie Peter Thiel den Westen umbauen will]]
 Der Mann hinter Palantir. Beide stützen sich auf dieselbe netzpolitik-Recherche vom Oktober 2026 und kommen beim Lavender-Vorwurf zum selben Urteil.
 
+### → [[Zeitgeist/Naomi Klein und Yanis Varoufakis — Wem gehoert dein Gesicht#Alles verlieren und für alles haften|Naomi Klein und Yanis Varoufakis — Wem gehört dein Gesicht?]]
+
+Varoufakis erzählt, Algorithmen für britische Krankenhäuser seien in Gaza trainiert worden. Belegt ist das nicht, und Palantir arbeitete schon seit 2020 für den Gesundheitsdienst.
 
 ---
 

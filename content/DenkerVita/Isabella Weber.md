@@ -93,6 +93,8 @@ Ihre stärkste Leistung ist eine Vorhersage, die eintrat. Die Preisdeckel, für 
 - [[DenkerVita/Daron Acemoglu|Daron Acemoglu]] — bindet wie Weber die Rettung der Demokratie an geteilten Wohlstand, sucht ihn aber in Institutionen und Gegenmacht statt in Preisinstrumenten
 - [[DenkerVita/Garrett Hardin]] — Hardins „Lifeboat Ethics“ (1974) gegen eine Welt-Nahrungsbank ist eine spätere Fassung der Malthus-Figur, die Weber zurückverfolgt, so unsere Lesart; Weber nennt Hardin nicht.
 
+- [[DenkerVita/Naomi Klein|Naomi Klein]] — Prägte mit Astra Taylor das Wort „Endzeitfaschismus“, das Weber aufgreift.
+
 ## Gedankenwelten-Notes
 
 - [[Isabella Weber — Antifaschistische Wirtschaftspolitik]] — Buchpremiere mit Audretsch, Klüssendorf und Schwerdtner: Gründungskonsens, strategische Preiskontrollen, radikaler Gradualismus; dazu der Surplus-Vortrag vier Wochen später (Kollateralschaden, Deckel als Versicherung, die Lohnfrage)

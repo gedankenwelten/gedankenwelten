@@ -231,6 +231,10 @@ Die Juristin Susan Benesch zieht die Grenze anders: Sie fragt, welche Rede ein P
 
 Frauke Brosius-Gersdorf nennt den Rückzug der Angegriffenen aus der öffentlichen Kommunikation brandgefährlich und setzt beim Rechtsstaat an.
 
+### → [[Zeitgeist/Naomi Klein und Yanis Varoufakis — Wem gehoert dein Gesicht#Gedemütigt, bis man schweigt|Naomi Klein und Yanis Varoufakis — Wem gehört dein Gesicht?]]
+
+Naomi Klein sieht im Entkleiden per KI und im verdrehten Videoausschnitt dasselbe Werkzeug: Leute sollen sich zweimal überlegen, ob sie noch öffentlich auftreten.
+
 ---
 
 ## Weiterdenken
