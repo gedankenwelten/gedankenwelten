@@ -323,6 +323,10 @@ Das Panorama fragt nach den Eigentümern. Der Unternehmer Frank Gotthardt trägt
 Biebricher sagt, der Rückschlag gegen den Wertewandel komme nicht von selbst, es brauche sichtbare Akteure und Medien, die ihn betreiben. Sein Interviewer Matthias Ubl nennt als Beispiel den Geldgeber von NIUS. Wie viel so ein Portal bewirkt, ist damit noch offen.
 
 
+### → [[Zeitgeist/Maja Goepel, Astrid Deilmann und Siri Hummel — Zivilgesellschaft NEU DENKEN#Fünfhunderteinundfünfzig Fragen|Maja Göpel, Astrid Deilmann und Siri Hummel — Zivilgesellschaft NEU DENKEN]]
+
+Eine Studie aus dem Institut von Siri Hummel hat Beiträge über Nichtregierungsorganisationen ausgezählt: Unter den Kanälen mit den meisten abfälligen Beiträgen steht NIUS an erster Stelle. Der steile Anstieg kam aber erst nach der Anfrage der Union mit den 551 Fragen.
+
 ---
 
 ## Weiterdenken

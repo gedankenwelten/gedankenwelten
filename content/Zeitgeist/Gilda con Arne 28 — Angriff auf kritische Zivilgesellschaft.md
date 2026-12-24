@@ -279,3 +279,7 @@ Semsrott entwickelt hier die strategische Antwort auf den in #28 dokumentierten 
 ### → [[Zeitgeist/rp26 — Stresstest fuer die Demokratie Ostdeutschland]]
 
 Das rp26-Panel zeigt die menschlichen Kosten der hier dokumentierten Demokratie-Leben-Kürzungen: Romy Arnold belegt, wie Thüringen und Sachsen-Anhalt ohne alternative Auffangstrukturen dastehen — was GCA #28 als Berliner Mechanismus beschreibt, wird hier zu konkreter Handlungslosigkeit im Krisengebiet.
+
+### → [[Zeitgeist/Maja Goepel, Astrid Deilmann und Siri Hummel — Zivilgesellschaft NEU DENKEN#Was seither geschah|Maja Göpel, Astrid Deilmann und Siri Hummel — Zivilgesellschaft NEU DENKEN]]
+
+Neun Monate später liegen die Zahlen zu „Demokratie leben!“ vor: rund 170 Projekte dürfen Anträge stellen, der Etat sinkt auf 170 Millionen Euro. Siri Hummel hat nachgezählt, woher der Verdacht gegen die Vereine kam, und trennt, was in der Debatte zusammenfiel: Fördergeld, Steuervorteil und das Recht, politisch zu sein.

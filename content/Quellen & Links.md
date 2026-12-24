@@ -6,6 +6,19 @@ tags:
   - links
 ---
 
+## Maja Göpel, Astrid Deilmann und Siri Hummel — Zivilgesellschaft NEU DENKEN (re:publica 2026)
+
+| | |
+|---|---|
+| **Podcast / Video** | [Zivilgesellschaft NEU DENKEN](https://www.youtube.com/watch?v=d6P8AENIq0g) (Mission Wertvoll, 19.05.2026, 62 Min.) |
+| **Anfrage und Antwort** | [Drucksache 20/15035](https://dserver.bundestag.de/btd/20/150/2015035.pdf) (551 Fragen) · [Drucksache 20/15101](https://dserver.bundestag.de/btd/20/151/2015101.pdf) |
+| **Recht** | [BFH, V R 60/17](https://www.bundesfinanzhof.de/de/entscheidung/entscheidungen-online/detail/STRE201910035/) (Attac) · [§ 27 PartG](https://www.gesetze-im-internet.de/partg/__27.html) |
+| **Forschung** | [Büttner, Hummel & Nicke 2026](https://www.ssoar.info/ssoar/handle/document/108344) · [Hummel u. a. 2025](https://www.ssoar.info/ssoar/handle/document/106281) · [ZiviZ-Survey 2023](https://www.ziviz.de/sites/ziv/files/ziviz-survey_2023_hauptbericht.pdf) |
+| **Campact** | [Transparenzbericht 2025](https://campact.org/transparenzbericht-2025) |
+| **Notiz** | [[Zeitgeist/Maja Goepel, Astrid Deilmann und Siri Hummel — Zivilgesellschaft NEU DENKEN]] |
+| **Viten** | [[DenkerVita/Astrid Deilmann]] · [[DenkerVita/Siri Hummel]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Goepel_Deilmann_Hummel_Zivilgesellschaft_Transkript.txt` |
+
 ## Mariana Mazzucato — Der Staat als Unternehmer (INET)
 
 | | |

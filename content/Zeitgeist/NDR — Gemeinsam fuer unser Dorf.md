@@ -275,6 +275,10 @@ Dasselbe Bedürfnis in der Großstadt: ein Ort, an dem man mit Leuten ins Reden 
 
 Im spanischen Pescueza trägt ein Verein von etwa hundert Leuten ein Altenzentrum. Als die Region 70.000 Euro strich, ging es darum, wo die Alten wohnen.
 
+### → [[Zeitgeist/Maja Goepel, Astrid Deilmann und Siri Hummel — Zivilgesellschaft NEU DENKEN#Was man sich aussuchen kann|Maja Göpel, Astrid Deilmann und Siri Hummel — Zivilgesellschaft NEU DENKEN]]
+
+Siri Hummel beschreibt, was im Film geschieht, ohne ihn zu kennen: Man merkt, dass man es allein nicht kann, tut es mit anderen, und am Ende steht etwas da. Und sie erklärt, warum solche Vereine seit 2025 unter einen Verdacht geraten sind, der ihnen gar nicht galt.
+
 ---
 
 ## Weiterdenken

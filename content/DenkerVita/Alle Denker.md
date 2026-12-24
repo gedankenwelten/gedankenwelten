@@ -268,6 +268,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## D
 
+**[[DenkerVita/Astrid Deilmann|Astrid Deilmann]]** — Historikerin, seit Oktober 2022 Geschäftsführende Vorständin von Campact, vorher WWF Deutschland; Druck auf die Zivilgesellschaft, Macht der Plattformen, eigene Themen setzen
+
 **[[DenkerVita/Paul Dans|Paul Dans]]** — Jurist, bis Sommer 2024 Direktor des Project 2025 (Heritage Foundation) und Mitherausgeber des *Mandate for Leadership*; „Personnel is policy“: Wer das Personal bestimmt, bestimmt die Politik
 
 **[[DenkerVita/Tibor Derdak|Tibor Derdák]]** — Soziologe und Lehrer (*1961), Mitgründer und Direktor der Dr.-Ámbédkar-Schule in Miskolc; Abitur für Roma-Jugendliche, „Unterdrückte“ statt „Benachteiligte“, Schule als Kastensystem
@@ -449,6 +451,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Christian Goeschel|Christian Goeschel]]** — Historiker in Manchester, der die Allianz von Mussolini und Hitler als inszenierte Freundschaft liest und Faschismus vergleicht, ohne gleichzusetzen; *Mussolini und Hitler* (2018/19), *München 38* (2026, mit Daniel Hedinger)
 
 ## H
+
+**[[DenkerVita/Siri Hummel|Siri Hummel]]** — Politik- und Kommunikationswissenschaftlerin, seit 2023 Direktorin des Maecenata Instituts; Shrinking Civic Space, Anti-NGO-Diskurs, Stiftungen und Demokratie
 
 **[[DenkerVita/Anica Heinlein|Anica Heinlein]]** — Politikwissenschaftlerin, leitet Advocacy und Berliner Büro von CARE Deutschland, Co-Vorsitzende von VENRO; 2010–2014 bei der Rechtshilfe St. Yves in Jerusalem; Lobbyistin aus Überzeugung, die überflüssig werden will
 

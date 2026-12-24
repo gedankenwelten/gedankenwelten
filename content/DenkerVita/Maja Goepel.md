@@ -145,6 +145,7 @@ Parteipolitisch tritt sie in den Notes nicht auf. Wir ordnen sie der sozial-öko
 - [[Zeitgeist/Alena Buyx — Gesellschaft NEU DENKEN|Alena Buyx — Gesellschaft NEU DENKEN]] — Zusammenhalt; Göpel legt fünf Bruchstellen der westlichen Zivilisation hin, Buyx ergänzt die Leiblichkeit
 - [[Zeitgeist/Barbara Prainsack — Solidaritaet NEU DENKEN|Barbara Prainsack — Solidarität NEU DENKEN]] — Solidarität als Praxis, Nullsummendenken, die Rente als Würde
 - [[Zeitgeist/Heike Kluever — Brandmauer neu denken|Heike Klüver — Brandmauer NEU DENKEN]] — was die Daten zur Einbindung der radikalen Rechten sagen; Göpel will das Prüfverfahren, Klüver nicht
+- [[Zeitgeist/Maja Goepel, Astrid Deilmann und Siri Hummel — Zivilgesellschaft NEU DENKEN|Maja Göpel, Astrid Deilmann und Siri Hummel — Zivilgesellschaft NEU DENKEN]] — live von der re:publica 2026, mit Campact und dem Maecenata Institut; sie schlägt gemeinsame Umgangsformen als Maßstab vor und setzt am Ende eine grüne Mütze auf
 
 **Als Gastgeberin der Utopie-Konferenz (Leuphana):**
 

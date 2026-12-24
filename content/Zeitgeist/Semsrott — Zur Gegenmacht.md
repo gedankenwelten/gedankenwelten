@@ -322,6 +322,10 @@ Die Frage, wann praktische Solidarität das Problem stabilisiert, stellt dort di
 
 Wolfgang M. Schmitt ist skeptisch gegen den Begriff Zivilgesellschaft in Semsrotts Buch, Stefan Schulz greift das auf und fragt, wie man so etwas *„auf Dauer“* stellt. Seine Pointe: Ein Camp ist ein Ferienlager, auf Dauer gestellt ist der Rewe.
 
+### → [[Zeitgeist/Maja Goepel, Astrid Deilmann und Siri Hummel — Zivilgesellschaft NEU DENKEN#Wie politisch darf ein Verein sein?|Maja Göpel, Astrid Deilmann und Siri Hummel — Zivilgesellschaft NEU DENKEN]]
+
+Semsrott liest die 551 Fragen als Liste zum Einschüchtern. Hier liegt die Anfrage daneben, samt der Antwort der Regierung, und die Frage, die in ihr steckte, wird Schicht für Schicht beantwortet: Was darf ein Verein, mit Steuervorteil, mit Fördergeld, im Wahlkampf?
+
 ---
 
 ## Weiterdenken

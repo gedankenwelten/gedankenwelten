@@ -259,6 +259,9 @@ Das jüngste Geschenk mit Bedingungen: OpenAI bietet dem Staat fünf Prozent sei
 
 Noch ein Gutsherr. Bei Biebricher verschenkt er nichts, er zieht ins Ministerium ein und führt den Staat, als gehöre er ihm.
 
+### → [[Zeitgeist/Maja Goepel, Astrid Deilmann und Siri Hummel — Zivilgesellschaft NEU DENKEN#Was man sich aussuchen kann|Maja Göpel, Astrid Deilmann und Siri Hummel — Zivilgesellschaft NEU DENKEN]]
+
+Siri Hummel hat für eine Stiftung gearbeitet und leitet heute ein Institut, das zu einer gehört. Sie nennt Stiftungen „sehr undemokratisch“ und hält sie trotzdem für wichtig. Als Gegenmittel setzt sie auf viele kleine Gaben statt auf wenige große.
 
 ---
 

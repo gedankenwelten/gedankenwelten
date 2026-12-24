@@ -250,3 +250,7 @@ Wie dünn die Hilfsstruktur in Sachsen-Anhalt ist, zeigt die Drogenhilfe Halle: 
 
 ### → [[Zeitgeist/Benneckenstein und Wichmann — Zwischen Hass und Ausstieg]]
 Gegenstimme zu Lina Mitschke: Der Lausitzer Dennis Chiponda nennt „rechter Osten, liberaler Westen“ eine German Legend; der bayerische Ex-Neonazi Benneckenstein spricht von derselben Ideologie, trat im Osten aber „mit breiter Brust“ auf.
+
+### → [[Zeitgeist/Maja Goepel, Astrid Deilmann und Siri Hummel — Zivilgesellschaft NEU DENKEN#Was kannst du für sie tun|Maja Göpel, Astrid Deilmann und Siri Hummel — Zivilgesellschaft NEU DENKEN]]
+
+Auf derselben re:publica hält Siri Hummel die Kürzungen für fatal und setzt trotzdem darauf, dass viele kleine Spenden einen Teil auffangen. Romy Arnolds Landkreis ohne Anlaufstelle ist die Gegenprobe dazu.

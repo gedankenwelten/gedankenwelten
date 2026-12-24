@@ -40,11 +40,11 @@ Die Gedankenwelten (luc)
 >
 > „Haben die Leute keine zwei Beine?“ Shida Bazyar will nicht hören, dass jemand nach rechts getrieben wird. Ronen Steinke hält den geknickten Stolz dagegen. Ein Streitgespräch am Ende des Jahres 2026.
 
-> **24.12.** — [[Zeitgeist/Maja Goepel und Enzo Weber — Fachkraefte NEU DENKEN|Maja Göpel und Enzo Weber — Fachkräfte NEU DENKEN]]
+> **24.12.** — [[Zeitgeist/Maja Goepel, Astrid Deilmann und Siri Hummel — Zivilgesellschaft NEU DENKEN|Maja Göpel, Astrid Deilmann und Siri Hummel — Zivilgesellschaft NEU DENKEN]]
 >
-> Dem Land fehlen Leute, und zugleich schickt es gute Leute nach Hause. Der Arbeitsmarktforscher Enzo Weber will die alten Industriejobs nicht retten. Er will mit denselben Menschen neue schaffen.
+> Rund 630.000 Vereine gibt es im Land. 551 Fragen zu ein paar davon haben einen Verdacht groß gemacht, der jetzt an allen hängt. Was ist dran, und was geriet dabei alles in einen Topf?
 
-> → *49 weitere in* [[Zeitgeist]]
+> → *50 weitere in* [[Zeitgeist]]
 
 ### Denker
 

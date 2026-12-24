@@ -3,6 +3,12 @@ title: Known Speakers — DenkerVita Index
 tags: [meta]
 ---
 
+## Astrid Deilmann
+**Status:** ✓ Vollanalyse → [[DenkerVita/Astrid Deilmann]]
+
+## Siri Hummel
+**Status:** ✓ Vollanalyse → [[DenkerVita/Siri Hummel]]
+
 ## Dietrich Krauß
 **Status:** ✓ Vollanalyse → [[DenkerVita/Dietrich Krauss]]
 

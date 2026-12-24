@@ -242,3 +242,6 @@ Ein zweiter Aussteiger aus der SPD-Fraktion, mit derselben Asymmetrie-Diagnose u
 
 Kühnerts Tante Susanne hat ein Gegenstück bekommen: Oetting rechnet dieselbe Gegenüberstellung von Depot und Firma am Fall des Neffen durch, der in Karlsruhe klagt. Der Faktencheck dort zeigt auch, dass die Stundung nach geltendem Recht höchstens sieben Jahre läuft; zwanzig sieht erst das SPD-Konzept von 2026 vor.
 
+### → [[Zeitgeist/Maja Goepel, Astrid Deilmann und Siri Hummel — Zivilgesellschaft NEU DENKEN#Ein Verlust, der frei macht|Maja Göpel, Astrid Deilmann und Siri Hummel — Zivilgesellschaft NEU DENKEN]]
+
+Campact erzählt dieselbe Geschichte wie die Finanzwende, mit einem Unterschied: Die eine gab die Gemeinnützigkeit ab, der anderen wurde sie genommen. Beide sagen, es gehe ihnen seither besser. Auch der Gegner mit der Maske kommt dort vor.
