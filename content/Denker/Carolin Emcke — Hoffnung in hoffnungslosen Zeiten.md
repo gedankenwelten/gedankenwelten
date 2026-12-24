@@ -119,7 +119,7 @@ Schön ist, was sie aus Arendt macht. Man erwartet jetzt den großen Aufbruch. S
 
 > *„[…] der uns auf einen Umweg gebracht hat, der uns aber auf einmal etwas sehen oder verstehen lässt, das uns vorher nicht klar war.“* [▶ 26:46](https://www.youtube.com/watch?v=LnfVrm8lHEQ&t=1606)
 
-Der bewusste Vorsatz, etwas genauer zu begreifen und ehrlicher zu sein, kommt auch vor, aber erst danach. Auch die Zuneigung zu einem anderen Menschen steht in dieser Reihe, und das Gespräch, in dem aus einem privaten Unbehagen ein gemeinsames Problem wird [▶ 27:31](https://www.youtube.com/watch?v=LnfVrm8lHEQ&t=1651). „Denken heißt überschreiten“, zitiert sie Bloch und fügt an, dass sich selten einer allein überschreitet.
+Der bewusste Vorsatz, etwas genauer zu begreifen und ehrlicher zu sein, kommt auch vor, aber erst danach. Dazu nennt sie die Zuneigung zu einem anderen Menschen und das Gespräch, in dem aus einem privaten Unbehagen ein gemeinsames Problem wird [▶ 27:31](https://www.youtube.com/watch?v=LnfVrm8lHEQ&t=1651). „Denken heißt überschreiten“, zitiert sie Bloch und fügt an, dass sich selten einer allein überschreitet.
 
 > [!note] Eigene Einschätzung
 > Der Fehler als Quelle der Hoffnung ist der Gedanke, der von dieser Rede bleiben könnte. Wir behandeln Irrtümer als Verlust, den man klein hält. Hier sind sie die Stelle, an der ein Leben aus der Rechnung fällt. Das entlastet auch: Wer hofft, muss den richtigen Weg nicht schon kennen. Er muss nur bereit sein, einen falschen zu bemerken und nicht sofort umzukehren.
