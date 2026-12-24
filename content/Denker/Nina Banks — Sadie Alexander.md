@@ -76,13 +76,13 @@ Quelle: [America's First Black Economist](https://www.youtube.com/watch?v=ne2IYT
 
 > *„Mir wurde klar, dass sie sich weiter mit ökonomischen Ideen beschäftigt hat.“* [▶ 1:05](https://www.youtube.com/watch?v=ne2IYTjF7ko&t=65)
 
-Was zwischen Ökonomin und Anwältin liegt, erzählt das Video nicht. Im Juni 1921 hatte Alexander ihren Doktor von der University of Pennsylvania, mit einer Arbeit über hundert Schwarze Familien, die aus dem Süden nach Philadelphia gezogen waren. Eine Stelle an einer Hochschule bekam sie nicht. Zwei Jahre rechnete sie für eine Schwarze Versicherung in North Carolina, dann heiratete sie, kehrte zurück, und auch als Lehrerin wollte die Stadt sie nicht: An den höheren Schulen nahm man von den Frauen nur weiße ([Banks 2022](https://doi.org/10.1257/jep.36.4.205)). Bis in den USA wieder ein Schwarzer Mensch in Ökonomie promovierte, vergingen neun Jahre ([Rutherford 2026](https://doi.org/10.1017/S1053837225101016)).
+Was zwischen Ökonomin und Anwältin liegt, erzählt das Video nicht. 1921 hatte Alexander ihren Doktor von der University of Pennsylvania, mit einer Arbeit über hundert Schwarze Familien, die aus dem Süden nach Philadelphia gezogen waren. Eine Stelle an einer Hochschule bekam sie nicht. Zwei Jahre rechnete sie für eine Schwarze Versicherung in North Carolina, dann heiratete sie, kehrte zurück, und auch als Lehrerin wollte die Stadt sie nicht: An den höheren Schulen nahm man von den Frauen nur weiße ([Banks 2022](https://doi.org/10.1257/jep.36.4.205)). Bis in den USA wieder ein Schwarzer Mensch in Ökonomie promovierte, vergingen neun Jahre ([Rutherford 2026](https://doi.org/10.1017/S1053837225101016)).
 
 Ihre Reden blieben im Archiv ihrer Universität, viele von Hand geschrieben. Die Schrift war so schlecht, dass Banks sich eine Liste anlegte, welcher Kringel ein L war und welcher ein P ([NPR](https://www.npr.org/transcripts/1031413037)).
 
 ### Wertlos wie Luft und Wasser
 
-[▶ 3:28](https://www.youtube.com/watch?v=ne2IYTjF7ko&t=208) Schwarze Frauen in den USA haben immer auch außerhalb des eigenen Haushalts gearbeitet, in der Sklaverei und danach. Verheiratete Schwarze Frauen gingen weit häufiger einer bezahlten Arbeit nach als andere Ehefrauen, sagt Banks, als die im Land geborenen wie als die Einwanderinnen aus Europa. Von dort kommt Alexanders Blick auf das, was zu Hause geschieht.
+[▶ 3:28](https://www.youtube.com/watch?v=ne2IYTjF7ko&t=208) Schwarze Frauen in den USA arbeiten seit langem auch außerhalb des eigenen Haushalts, auch nach dem Ende der Sklaverei. Verheiratete Schwarze Frauen gingen weit häufiger einer bezahlten Arbeit nach als andere Ehefrauen, sagt Banks, als die im Land geborenen wie als die Einwanderinnen aus Europa. Von dort kommt Alexanders Blick auf das, was zu Hause geschieht.
 
 > *„Ihr Argument war, dass die Hausarbeit mit dem Aufstieg des Marktes als Arbeit abgewertet wurde. Sie galt nicht mehr als produktiv.“* [▶ 3:59](https://www.youtube.com/watch?v=ne2IYTjF7ko&t=239)
 
