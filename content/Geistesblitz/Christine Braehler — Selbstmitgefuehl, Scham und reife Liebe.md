@@ -299,6 +299,10 @@ Eine Mutter liest ihren ADHS-Befund und erträgt ihn kaum, weil sie plötzlich M
 
 Ähnliches beschreibt der Meditationsforscher Ulrich Ott für das offene Gewahrsein: Es steigt auf, was die stärkste emotionale Ladung hat, oft aus der Kindheit, und er nennt das Selbsttherapie. Er setzt auf Werkzeuge, mit denen man die Erregung senkt, und in seinem Programm auf Psychologen und sich selbst als „Notfallanker“. Brähler zieht die Grenze bei tiefen Verletzungen schärfer.
 
+### → [[Denker/Stephan Marks — Warum wir Scham weitergeben#Was die Scham verkleidet|Stephan Marks — Warum wir Scham weitergeben]]
+
+Marks ordnet die Abwehr der Scham ganz ähnlich, nach außen und gegen sich selbst, und fragt weiter, wer sie abbekommt, wenn einer sie nicht bei sich behält.
+
 ---
 
 ## Weiterdenken

@@ -607,6 +607,10 @@ Weil beschrieb 1939/40 an der *Ilias*, was die Forschung heute moralische Verlet
 
 Der Historiker Jürgen Angelow hält das militärische Argument für die Wehrpflicht für schwach, gebraucht würden eher Leute am Joystick. Pazifist ist er keiner, darin trifft er sich mit Nymoen; anders als dieser hält er für nötig, dass Deutschland sich verteidigen kann.
 
+### → [[Denker/Stephan Marks — Warum wir Scham weitergeben#Das schnelle Sorry|Stephan Marks — Warum wir Scham weitergeben]]
+
+Stephan Marks erzählt von einem Freund, der in Vietnam, wie er sagt, zum Mörder wurde. Die Scham verlor er in der Therapie nicht, nur ihre überflutende Kraft; später erzählte er in Schulklassen, was er getan hatte.
+
 ---
 
 ## Weiterdenken

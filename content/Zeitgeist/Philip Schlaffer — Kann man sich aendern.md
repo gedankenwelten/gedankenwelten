@@ -287,6 +287,10 @@ Ein Gegenbild zu Schlaffers Satz, Haft läutere nicht: Ein Mann, heute Wirt an d
 
 Für den Einzelnen sei eine schlechte Gemeinschaft immer noch besser als nichts, sagt die Philosophin Kimberley Brownlee, er werde danach greifen. Das passt zu Schlaffers Angst, ohne die Szene gar nichts mehr zu sein (unsere Verbindung).
 
+### → [[Denker/Stephan Marks — Warum wir Scham weitergeben#Was geschieht, wenn man die Scham behält?|Stephan Marks — Warum wir Scham weitergeben]]
+
+Die Häftlingsstudie aus der Nachbesprechung hier hat eine zweite Hälfte, und sie steht dort: Wo die Scham *nicht* in Schuldzuweisung kippte, hemmte sie den Rückfall.
+
 ---
 
 ## Weiterdenken

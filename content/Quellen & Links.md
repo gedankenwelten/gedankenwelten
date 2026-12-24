@@ -6135,6 +6135,16 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Konferenz** | [leuphana.de/utopie](https://www.leuphana.de/utopie) |
 | **Transkript** | `Gedankenwelten/Transkripte/Leuphana_Verhaerten_Transkript.txt` (YouTube-Automatikuntertitel, deutsch) |
 
+## Stephan Marks — Warum wir Scham weitergeben (Hotel Matze, 2026)
+
+| | |
+|---|---|
+| **Gespräch** | [Scham-Experte: Warum wir uns schämen – und niemand darüber spricht](https://www.youtube.com/watch?v=gk8BL2npgIU) (Hotel Matze, 03.05.2026, 1 Std. 48 Min.) |
+| **Notiz** | [[Denker/Stephan Marks — Warum wir Scham weitergeben]] |
+| **DenkerVita** | [[DenkerVita/Stephan Marks]] |
+| **Forschung** | Tangney u. a. 2014 · Cibich u. a. 2016 · Makkai & Braithwaite 1994 · Tyler u. a. 2007 · Willer u. a. 2013 · Gothreau & Haas 2026 · DiMuccio & Knowles 2023 |
+| **Transkript** | `Gedankenwelten/Transkripte/Marks_HotelMatze_Transkript.txt`, zweite Abschrift und Sprecher daneben |
+
 ## Stephan Marks & Aladin El-Mafaalani — Unter der Wut die Scham?
 
 | | |

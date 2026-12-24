@@ -68,7 +68,7 @@ Die Gedankenwelten (luc)
 >
 > Feminismus heißt für sie, dass Schwache als Schwache geachtet werden. Die Soziologin Chizuko Ueno fragt, wozu es mehr Frauen an der Spitze braucht und wer dann die Sorge übernimmt.
 
-> → *19 weitere in* [[Denker]]
+> → *20 weitere in* [[Denker]]
 
 ### Geistesblitz
 

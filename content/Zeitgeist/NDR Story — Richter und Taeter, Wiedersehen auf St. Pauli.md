@@ -222,6 +222,10 @@ Madona hätte sich gewünscht, der Richter hätte allein mit ihr gesprochen, sta
 
 Boshammers Formel „Ich erlaube dir, eine andere zu werden“ geschieht in der Reportage am Tresen: Christian ist heute Wirt, niemand glaubt ihm mehr, dass er im Knast war, und Krieten sagt, er sei auch stolz. Die Nachbesprechung dort nennt die Forschung zum Ausstieg aus der Kriminalität: Wer sich ändert, braucht die Anerkennung anderer. Die Kehrseite sagt Madona: „Wenn du einmal Täter warst, dann bist du der Täter.“
 
+### → [[Denker/Stephan Marks — Warum wir Scham weitergeben#Ich bin ein Schwein|Stephan Marks — Warum wir Scham weitergeben]]
+
+„Wenn du einmal Täter warst, dann bist du der Täter“: Madonas Satz kommt von außen. Von innen beschreibt ihn Stephan Marks: Heftige Scham macht aus „ich habe diese Kamera gestohlen“ ein „ich bin ein Schwein“.
+
 ---
 
 ## Weiterdenken

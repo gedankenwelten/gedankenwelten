@@ -290,6 +290,10 @@ Die Brücke ins Heute. Propaganda wirke nur, wo man ihr glauben will, sagt Scher
 
 Die Frage, in die die Nachbesprechung dieser Note führt: was die wussten, die nur dabei waren, und was das Wissen in ihnen auslöste.
 
+### → [[Denker/Stephan Marks — Warum wir Scham weitergeben#Zwei Blicke|Stephan Marks — Warum wir Scham weitergeben]]
+
+Marks' Interviewte erzählten mit leuchtenden Augen, Hitler habe sie angesehen; bei Lucie Kluge ist es Goebbels, der alle beim Namen kannte. Zwei Arten, sich gesehen zu fühlen.
+
 ---
 
 ## Weiterdenken

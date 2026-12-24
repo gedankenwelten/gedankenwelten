@@ -385,6 +385,10 @@ Die rechtliche Seite des Prozesses, in dem Eva Mozes Kor öffentlich verzieh: Da
 
 Benjamin Andrae treibt den Gedanken, dass wir andere werden, bis zum Äußersten: In jedem Augenblick sei man eine neue Person. Die Tat aber bleibe für immer so, wie man sie getan hat. Eine Verjährung des Vorwurfs ließe sich damit denken, ein Verschwinden der Tat nicht, so unsere Lesart.
 
+### → [[Denker/Stephan Marks — Warum wir Scham weitergeben#Das schnelle Sorry|Stephan Marks — Warum wir Scham weitergeben]]
+
+Was vor dem Bekenntnis in einem vorgehen muss, beschreibt der Schamforscher Stephan Marks: Eine gelungene Entschuldigung brauche die Scham, das schnelle Sorry wolle sie nur loswerden.
+
 ---
 
 ## Weiterdenken
