@@ -76,6 +76,10 @@ Die Gedankenwelten (luc)
 >
 > Ein KI-Agent rügt seinen Chef für den Ton. Zwei Unternehmer, die solche Agenten bauen, zeigen, wie wenig dahintersteckt, und fragen, was wir aus der Hand geben, wenn wir sie wie Kollegen behandeln.
 
+> **24.12.** — [[Geistesblitz/ARTE — Gibt es heute mehr soziale Ungleichheit als frueher|Gibt es heute mehr soziale Ungleichheit als früher?]]
+>
+> Um 1900 besaß das reichste Prozent in Europa mehr als die Hälfte von allem, heute ein Viertel. Trotzdem sind die Allerreichsten reicher als je. Wer nach Ungleichheit fragt, muss sagen: wovon, wo und seit wann.
+
 > **24.12.** — [[Geistesblitz/Sheila Dow — Was Adam Smith im Studium lernte|Sheila Dow — Was Adam Smith im Studium lernte]]
 >
 > Smith lernte erst Moralphilosophie, dann über Märkte nachzudenken. Die Ökonomin Sheila Dow fragt, was verloren geht, wenn Studierende nur noch die neueste Theorie bekommen.
@@ -88,11 +92,7 @@ Die Gedankenwelten (luc)
 >
 > Was unterscheidet ein Gesetz von einem Bankräuber? Beide können zwingen, aber nur eines muss sich rechtfertigen. Bernd Ladwig erklärt, wozu es politische Theorie gibt.
 
-> **23.12.** — [[Geistesblitz/Albert Moukheiber — Mein Hirn und ich|Albert Moukheiber — Mein Hirn und ich (1/2)]]
->
-> Ein Baby staunt über keinen Zaubertrick. Staunen kann nur, wer schon etwas erwartet. Albert Moukheiber über ein Gehirn, das ergänzt, vorhersagt und abkürzt.
-
-> → *13 weitere in* [[Geistesblitz]]
+> → *14 weitere in* [[Geistesblitz]]
 
 ### Kultur
 

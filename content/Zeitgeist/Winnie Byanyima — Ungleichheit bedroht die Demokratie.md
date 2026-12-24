@@ -269,6 +269,10 @@ Die Ökonomin Rehm erklärt, warum man über die größten Vermögen so wenig we
 
 Fünf Monate nach diesem Film saß Byanyima in Davos auf demselben Podium wie der niederländische Historiker. Sein Satz über die Steuern wurde berühmt. Als danach ein früherer Finanzchef von Yahoo auf die niedrige Arbeitslosigkeit verwies, antwortete sie: „Sie zählen nicht die Würde der Menschen. Sie zählen ausgebeutete Menschen“ ([Women's Agenda](https://womensagenda.com.au/latest/watch-winnie-byanyima-take-down-a-former-yahoo-cfo-at-davos/)).
 
+### → [[Geistesblitz/ARTE — Gibt es heute mehr soziale Ungleichheit als frueher#Murmeln, Steuern und ein geschlossener Kreis|ARTE — Gibt es heute mehr soziale Ungleichheit als früher?]]
+
+Ein historischer Fall zu Byanyimas Warnung: Die Medici wurden erst reich und dann Herren von Florenz. Dass zu viel Ungleichheit eine Gesellschaft irgendwann zerbricht, lässt sich nach den Funden der Archäologie allerdings nicht als Regel sagen.
+
 ---
 
 ## Weiterdenken

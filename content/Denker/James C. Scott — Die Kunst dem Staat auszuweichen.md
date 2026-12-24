@@ -332,6 +332,10 @@ Der Staat müsse denken wie ein Anarchist, sagt der Historiker Rutger Bregman. A
 
 Scott, Professor in Yale, erzählt von Völkern, die dem Staat davonliefen. Die bolivianische Soziologin Silvia Rivera Cusicanqui, Anarchistin mit Aymara-Wurzeln, erzählt von Gemeinschaften, die mit ihm stritten: Eine sehr lange Tradition von Kämpfen gegen Steuern kennzeichne sie, und die Selbständigkeit gegenüber dem Staat verbinde sie mit dem Anarchismus. Zusammengelesen, was keiner von beiden tut, teilen sie eine Vorliebe für das Vorläufige. Bei Scott teilt sich das Dorf im Streit und zieht weiter, bei ihr dürfen Gemeinschaften auf Zeit bestehen.
 
+### → [[Geistesblitz/ARTE — Gibt es heute mehr soziale Ungleichheit als frueher#Eine Stadt ohne Königsgrab|ARTE — Gibt es heute mehr soziale Ungleichheit als früher?]]
+
+Scott misstraut den frühen Kornstaaten. Teotihuacan ist der Fall, der nicht ins Bild passt: eine Großstadt mit Pyramiden, ohne Königsgrab und mit kaum größeren Häusern für die Elite.
+
 ---
 
 ## Weiterdenken

@@ -62,6 +62,7 @@ Heute forscht sie als Postdoc an der FU im Projekt „The Deserving Rich“ (Vol
 ## Empfehlenswerte Videos & Vorträge
 
 - [Jung & Naiv Folge 765 — Über Umverteilung von Reichtum](https://www.youtube.com/watch?v=13RiLPYd9nA) (05.06.2025, 3 Stunden 11 Minuten) — das ausführlichste Gespräch: Herkunft, Erbengesellschaft, Erbschaftsteuer, Interviews mit der Wirtschaftselite, Grunderbe; es fragt Hans Jessen, danach die Zuschauer
+- [ARTE — Gibt es heute mehr soziale Ungleichheit als früher?](https://www.youtube.com/watch?v=Pr3NQXwgpCM) (24.05.2026, 24 Minuten) — sie erklärt die Elefantenkurve und stellt ein Lineal auf, an dem die reichste Familie Deutschlands zehn Kilometer hoch steht
 - [Jung & Naiv — Wirtschaftsbriefing vom 14. Oktober 2024](https://www.youtube.com/watch?v=M3wNw6QPSPo) (2 Stunden 29 Minuten) — Ungleichheit, Flaute, Share Deals
 - [TEDxInnsbruck](https://www.youtube.com/watch?v=cOh38yiqaPU) (25.02.2025) — der kurze Einstieg
 - [Precht (ZDF)](https://www.youtube.com/watch?v=GeO0D1HV7Zs) (02.11.2025) — im Gespräch mit Richard David Precht
@@ -114,6 +115,7 @@ Sich selbst nennt sie „Team Demokratin“ und „Team Postwachstum“, keine �
 ## Gedankenwelten-Notes
 
 - [[Martyna Linartas — Unverdiente Ungleichheit]] — Jung & Naiv Folge 765, 2025
+- [[Geistesblitz/ARTE — Gibt es heute mehr soziale Ungleichheit als frueher|ARTE — Gibt es heute mehr soziale Ungleichheit als früher?]] — eine von vier Fachleuten in der Dokumentation, 2026
 - In Panoramen als Stimme: [[Panorama/Wie viel Reichtum vertraegt eine Demokratie|Wie viel Reichtum verträgt eine Demokratie?]] · [[Panorama/Wie kann Demokratie funktionieren|Wie kann Demokratie funktionieren?]] · [[Panorama/Was ist Wohlstand|Was ist Wohlstand?]] · [[Panorama/Was fordert die Gen Z|Was fordert die Gen Z?]]
 
 ---

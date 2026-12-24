@@ -7735,3 +7735,13 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **DenkerVita** | [[DenkerVita/Bernd Ladwig]] |
 | **Von Ladwig** | [Regelverletzungen im demokratischen Rechtsstaat, 2006](https://publishup.uni-potsdam.de/frontdoor/index/index/docId/2016) · [Rawls und die Tiere, Theorieblog 2021](https://www.theorieblog.de/index.php/2021/10/rawls-und-die-tiere/) |
 | **Transkript** | `Gedankenwelten/Transkripte/Ladwig_Politische_Theorie_Vorlesung1_Transkript.txt` |
+
+## ARTE — Gibt es heute mehr soziale Ungleichheit als früher? (24.05.2026)
+
+| | |
+|---|---|
+| **Vortrag / Video** | [Gibt es heute mehr soziale Ungleichheit als früher? \| Stimmt es, dass ...?](https://www.youtube.com/watch?v=Pr3NQXwgpCM) |
+| **Notiz** | [[Geistesblitz/ARTE — Gibt es heute mehr soziale Ungleichheit als frueher\|ARTE — Gibt es heute mehr soziale Ungleichheit als früher?]] |
+| **Quellenliste der Redaktion** | [Google Doc](https://docs.google.com/document/d/1BHW3MM7g6_FS0f36bJgLuljaze56Jd8ZDWxpwhinKB4/edit) |
+| **Zahlen der Grafik** | [World Inequality Database über Our World in Data](https://ourworldindata.org/grapher/wealth-share-richest-1-percent) |
+| **Transkript** | `Gedankenwelten/Transkripte/ARTE_Ungleichheit_frueher_Transkript.txt` |

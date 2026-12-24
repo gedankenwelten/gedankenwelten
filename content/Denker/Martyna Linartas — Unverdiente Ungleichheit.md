@@ -360,6 +360,10 @@ Die Gegenposition zum Deckel: Der Philosoph Hanno Sauer will „von unten deckel
 
 Wo Linartas Erbschaft- und Vermögensteuer stärken will, antwortet Maja Göpel auf die Reichensteuer mit „Jain“: Sie federe ab, die Wurzel liege in Regeln, die Kapital- und Arbeitseinkommen verschieden behandeln ([[Zeitgeist/Maja Goepel — Wieso nur die Reichen reicher werden#Hebelpunkte Warum die Reichensteuer nur abfedert|Hebelpunkte]]).
 
+### → [[Geistesblitz/ARTE — Gibt es heute mehr soziale Ungleichheit als frueher#Pest, Kriege, Steuern|ARTE — Gibt es heute mehr soziale Ungleichheit als früher?]]
+
+In der ARTE-Dokumentation vertritt Linartas dieselbe These zum 20. Jahrhundert: Steuern hätten mehr ausgeglichen als die Zerstörung. Die Nachbesprechung dort stellt ihr die deutsche Zerlegung von 2026 (Kurseinbrüche und Steuern) und Daniel Waldenström gegenüber, der beides für zweitrangig hält.
+
 ---
 
 ## Weiterdenken

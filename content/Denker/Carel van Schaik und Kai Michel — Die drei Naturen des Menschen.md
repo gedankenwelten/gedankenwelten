@@ -313,6 +313,10 @@ Die beiden Akte dieser Geschichte kann man bei Bach hören, so unsere Lesart: am
 
 Schon 1973 nennt der Psychoanalytiker Erich Fromm den Krieg und die Sklaverei Erfindungen, „ich sage absichtlich Erfindung“. Er richtet das gegen die Lehre vom angeborenen Aggressionsinstinkt und setzt den Bruch später an, bei den großen Städten und Königen ab etwa 4000 vor Christus.
 
+### → [[Geistesblitz/ARTE — Gibt es heute mehr soziale Ungleichheit als frueher#Der erfundene Anfang|ARTE — Gibt es heute mehr soziale Ungleichheit als früher?]]
+
+Die Archäologin Linda Manzanilla nennt es dort einen Mythos, dass Jäger und Sammler alle den gleichen Status hatten. Rang habe es früh gegeben, Reichtum noch nicht. Zu den Wildbeutern, die ihre Gleichheit jeden Tag verteidigen mussten, passt das besser, als es klingt.
+
 ---
 
 ## Weiterdenken

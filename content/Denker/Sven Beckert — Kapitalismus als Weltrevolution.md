@@ -345,6 +345,10 @@ Hartmann empfiehlt im Gespräch ein brillantes Buch eines Harvard-Wirtschaftshis
 
 Interessanter ist, wohin die beiden auseinandergehen. Beide trennen sauber zwischen Wunsch und Befund, und beide kommen zu entgegengesetzten Prognosen. Beckert zieht aus der Geschichte Zuversicht, weil Ordnungen gemacht und darum änderbar sind; Hartmann hält den Zusammenbruch für unwahrscheinlich und sagt dazu, er hätte ihn gern gesehen. Der Historiker argumentiert vom offenen Moment her, der Soziologe von der Zählung, dass sich an der Spitze in hundertfünfzig Jahren nichts bewegt hat.
 
+### → [[Geistesblitz/ARTE — Gibt es heute mehr soziale Ungleichheit als frueher#Zwei Geschichten statt einer|ARTE — Gibt es heute mehr soziale Ungleichheit als früher?]]
+
+Was Beckert als Geschichte des Kapitalismus erzählt, taucht dort als Geschichte der Ungleichheit zwischen Ländern auf, bis zu Haiti, das seine früheren Sklavenhalter entschädigen musste.
+
 ---
 
 ## Weiterdenken

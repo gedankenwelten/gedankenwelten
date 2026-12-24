@@ -456,6 +456,10 @@ Dasselbe Karlsruher Verfahren, von der anderen Seite. Oetting rechnet am einzeln
 
 Dieselbe Lücke, von Afrika aus gesehen: Ein Drittel des Geldes wohlhabender Afrikaner liege unversteuert im Ausland, sagt Winnie Byanyima. Auch das ist eine Schätzung, aus dem Grund, den Rehm erklärt.
 
+### → [[Geistesblitz/ARTE — Gibt es heute mehr soziale Ungleichheit als frueher#Wer misst, und was kommt heraus?|ARTE — Gibt es heute mehr soziale Ungleichheit als früher?]]
+
+Wie sehr die Zahl von der Methode abhängt, zeigt die Nachbesprechung dort: Je nach Quelle sind die Niederlande oder die Slowakei am gleichsten, und mit der Rente gerechnet sinkt der deutsche Vermögens-Gini von 0,79 auf 0,59.
+
 ---
 
 ## Weiterdenken
