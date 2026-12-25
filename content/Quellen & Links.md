@@ -6,6 +6,16 @@ tags:
   - links
 ---
 
+## Jim Al-Khalili — Woher das Gehirn kommt (ARTE 2026)
+
+| | |
+|---|---|
+| **Filme** | [Geheimnisse unseres Gehirns 1/2: Von der Nervenzelle zum Denkorgan](https://www.youtube.com/watch?v=iiDgvUVqZr4) · [2/2: Intelligent durch Beziehungen](https://www.youtube.com/watch?v=19jMqyiGvyc) (ARTE, englisch, im Original *Secrets of the Brain*, BBC und Open University 2025; [Mediathek](https://www.arte.tv/de/videos/128791-002-A/geheimnisse-unseres-gehirns-2-2/) bis 31.03.2027) |
+| **Dazu** | [Why Evolution Split Your Brain In Half](https://www.youtube.com/watch?v=ybuhqtDVO_A) (*Unbaffled*, 30.06.2026, englisch) |
+| **Notiz** | [[Geistesblitz/Jim Al-Khalili — Woher das Gehirn kommt]] |
+| **DenkerVita** | [[DenkerVita/Jim Al-Khalili]] · [[DenkerVita/Robin Dunbar]] · [[DenkerVita/Michael Gazzaniga]] · [[DenkerVita/Gillian Forrester]] |
+| **Transkript** | `Gedankenwelten/Transkripte/ARTE_Gehirn_1_Denkorgan_Transkript.txt` · `ARTE_Gehirn_2_Beziehungen_Transkript.txt` · `AlKhalili_Haelften_Transkript.txt` |
+
 ## Lea Gimpel — Die große Einhegung (re:publica 26)
 
 | | |

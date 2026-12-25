@@ -278,6 +278,10 @@ Simone Weil hungerte selbst, um den Hunger der anderen zu fühlen, ein Mitleiden
 
 Der tägliche Anruf, der hier zwischen zwei Menschen wirkt, wird bei halloHelga zu einem einseitigen Gespräch mit einer KI-Stimme, ohne dass jemand zurück zuhört.
 
+### → [[Geistesblitz/Jim Al-Khalili — Woher das Gehirn kommt|Jim Al-Khalili — Woher das Gehirn kommt]]
+
+Die Vorgeschichte zum sozialen Gehirn: Robin Dunbars These, dass Primaten ihre großen Gehirne füreinander brauchen, und der Streit darüber, ob es nicht doch das Obst war.
+
 ---
 
 ## Weiterdenken

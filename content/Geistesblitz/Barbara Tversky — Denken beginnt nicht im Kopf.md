@@ -268,6 +268,10 @@ Die Milkshake-Studie, die Böhme erzählt (Crum et al. 2011), ist ein direkter e
 
 Tversky beschreibt den Körper als Anker des Bewusstseins — im Deprivationsexperiment verliert das Ich ohne Körpersignale seinen Halt. Goenka dreht diese These philosophisch um: Was wir für den Anker halten, ist selbst vergänglich — Anattā. Kein festes Ich, nur ein Geist-Materie-Phänomen in Bewegung. Tversky fragt empirisch, was Kognition braucht. Vipassana fragt praktisch, was passiert, wenn man diesen Anker loslässt.
 
+### → [[Geistesblitz/Jim Al-Khalili — Woher das Gehirn kommt|Jim Al-Khalili — Woher das Gehirn kommt]]
+
+Gillian Forrester vermutet, dass der Satz aus der Handlung kommt: Nesseln abstreifen, Feuerstein schlagen, immer das eine vor dem anderen. Tverskys Beobachtung, dass die Geste vor dem Wort kommt, stünde dann am Ende einer sehr langen Geschichte. Ob es so war, ist offen.
+
 ---
 
 ## Weiterdenken

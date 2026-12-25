@@ -3,6 +3,18 @@ title: Known Speakers — DenkerVita Index
 tags: [meta]
 ---
 
+## Jim Al-Khalili
+**Status:** ✓ Vollanalyse → [[DenkerVita/Jim Al-Khalili]]
+
+## Robin Dunbar
+**Status:** ✓ Vollanalyse → [[DenkerVita/Robin Dunbar]]
+
+## Michael Gazzaniga
+**Status:** ✓ Vollanalyse → [[DenkerVita/Michael Gazzaniga]]
+
+## Gillian Forrester
+**Status:** ✓ Vollanalyse → [[DenkerVita/Gillian Forrester]]
+
 ## Lea Gimpel
 **Status:** ✓ Vollanalyse → [[DenkerVita/Lea Gimpel]]
 

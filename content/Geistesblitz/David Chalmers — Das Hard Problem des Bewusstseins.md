@@ -235,3 +235,7 @@ Wie weit die „leichten“ Probleme tragen, zeigen Schweine: Eine KI erkennt in
 ### → [[Geistesblitz/Mark Benecke und Ines Azrael — KI-Agenten 8, Hochzeit beim Warten#Was sagt eine Merkmalsliste über Bewusstsein aus?|Mark Benecke und Ines Azrael — KI-Agenten 8, Hochzeit beim Warten]]
 
 Der Kriminalbiologe Mark Benecke hält eine Merkmalsliste des Hirnforschers Gerhard Roth an KI-Agenten und findet kaum Unterschiede zum Menschen. Mit Chalmers gefragt: Beantwortet das die leichten Fragen oder die schwere?
+
+### → [[Geistesblitz/Jim Al-Khalili — Woher das Gehirn kommt|Jim Al-Khalili — Woher das Gehirn kommt]]
+
+Zwei Fälle, an denen Chalmers’ Frage greifbar wird: eine Maus, deren gedachter Ort sich auf dem Bildschirm verfolgen lässt, und Menschen, deren Hirnhälften getrennt wurden. Ob in ihnen ein Bewusstsein wohnt oder zwei, können die Forscher bis heute nicht entscheiden.

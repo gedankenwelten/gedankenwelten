@@ -80,6 +80,10 @@ Die Gedankenwelten (luc)
 >
 > Einteilen tut jeder Mensch. Gefährlich wird es, wenn wir vergessen, dass wir die Grenze selbst gezogen haben. Ein Modell, das den Weg zum Völkermord zeigen will, und was es nicht sehen kann.
 
+> **25.12.** — [[Geistesblitz/Jim Al-Khalili — Woher das Gehirn kommt|Jim Al-Khalili — Woher das Gehirn kommt]]
+>
+> Ein Wurm schwimmt zum Licht, eine Kröte schnappt lieber rechts, ein Schimpanse wägt eine halbe Traube ab. 600 Millionen Jahre Gehirn, und nichts davon begann als Denken.
+
 > **25.12.** — [[Geistesblitz/Lesch, Teichmann, Herrmann, Traidl-Hoffmann — Wie man Hitzetote zaehlt|Hitzetote: Wie man zählt, was auf keinem Totenschein steht]]
 >
 > Rund 16.000 Hitzetote schätzt das RKI für 2026, auf Totenscheinen steht Hitze im Schnitt 21-mal im Jahr. Wie aus einer Differenz eine Zahl wird, und warum sie trägt.
@@ -88,11 +92,7 @@ Die Gedankenwelten (luc)
 >
 > Über hundert Erbrechte galten im Kaiserreich, die Sowjetunion wollte das Erben abschaffen, die USA nahmen bis zu 77 Prozent. Der Historiker Jürgen Dinkel erzählt, warum das meiste in der Familie blieb.
 
-> **25.12.** — [[Geistesblitz/Sina Haghiri — Nachsicht|Sina Haghiri — Was ist Nachsicht?]]
->
-> Man kann wütend bleiben, die Pakete zurückverlangen und trotzdem nachsichtig sein. Nachsicht heißt nur, der ersten Erklärung nicht zu trauen, wenn sie lautet: Der ist eben böse.
-
-> → *20 weitere in* [[Geistesblitz]]
+> → *21 weitere in* [[Geistesblitz]]
 
 ### Kultur
 

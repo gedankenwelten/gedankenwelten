@@ -266,6 +266,10 @@ Ob die Grenze bei der Kombinationsfähigkeit liegt, wird gerade an Pottwalen gep
 
 Noch ein Beispiel gegen das starre Tier, so unsere Lesart: Zugvögel erben ungefähr eine Richtung, und junge Störche schauen sich das Segeln bei Artgenossen ab, die es besser können.
 
+### → [[Geistesblitz/Jim Al-Khalili — Woher das Gehirn kommt|Jim Al-Khalili — Woher das Gehirn kommt]]
+
+Dieselbe Frage von der anderen Seite: Mausfeld fragt, was den Menschen vom Tier trennt, die Filme zeigen, was er von ihm geerbt hat, vom Druckfühler der Einzeller bis zur geteilten Aufmerksamkeit der Kröte. Dort steht auch der Kartentest mit Bier und Limonade, ein Musterbeispiel der Idee eigener Bauteile für das Soziale, samt der Einwände.
+
 ---
 
 ## Weiterdenken

@@ -16,6 +16,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## A
 
+**[[DenkerVita/Jim Al-Khalili|Jim Al-Khalili]]** — Theoretischer Physiker (*1962 in Bagdad), Emeritus der University of Surrey, seit 2011 Gastgeber von *The Life Scientific* (BBC Radio 4); sucht Quanteneffekte im Lebendigen und hält den Zweifel für die Stärke der Wissenschaft; *Im Haus der Weisheit* (2011), *Der Quantenbeat des Lebens* (2015)
+
 **[[DenkerVita/Renate Aris|Renate Aris]]** — Holocaust-Überlebende und Zeitzeugin (Dresden/Chemnitz), früher Kostümchefin beim DDR-Fernsehen; entging 1945 der Deportation, erzählt ohne Bitterkeit und lässt nichts weg
 
 **[[DenkerVita/Tamara Anthony|Tamara Anthony]]** — leitete 2019–2024 das ARD-Studio Peking, heute NDR Investigation, Mitgründerin von Hostwriter; was man nicht zeigen darf, gehört in den Bericht
@@ -286,6 +288,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## D
 
+**[[DenkerVita/Robin Dunbar|Robin Dunbar]]** — Anthropologe und Evolutionspsychologe (*1947), emeritierter Professor in Oxford; das soziale Gehirn, die umstrittene Zahl 150, Klatsch als Fellpflege mit Worten
+
 
 **[[DenkerVita/Juergen Dinkel|Jürgen Dinkel]]** — Historiker (Universität Leipzig); wie das Erbe seit dem 19. Jahrhundert über alle Systeme hinweg meist in der Familie blieb, Erbengesellschaft statt reiner Leistungsgesellschaft, Geschichte der Bündnisfreien
 
@@ -386,6 +390,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## F
 
+**[[DenkerVita/Gillian Forrester|Gillian Forrester]]** — Professorin für vergleichende Kognition (University of Sussex); Händigkeit, Hirnhälften und der Ursprung der Sprache in den Händen, bei Menschenaffen und Kleinkindern
+
 **[[DenkerVita/Andrew Fraser|Andrew Fraser]]** — Reise- und Reportage-YouTuber, filmt seit 2023 Lebensweisen und Umweltschäden in Süd- und Südostasien, zuvor Co-Host der Best Ever Food Review Show
 
 **[[DenkerVita/Lars Feld|Lars Feld]]** — Finanzwissenschaftler (*1966), Direktor des Walter Eucken Instituts in Freiburg, 2011–2021 Wirtschaftsweiser, 2022–2024 Berater von Finanzminister Lindner; wirkte an der Schuldenbremse mit und verteidigt sie bis heute, will Klimaschutz vor allem über den CO₂-Preis, forschte über Steuermoral und direkte Demokratie
@@ -427,6 +433,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Faisal bin Farhan|Faisal bin Farhan]]** — Saudi-Arabiens Außenminister, in Frankfurt geboren; misst Energiesicherheit daran, ob die Energie bei den Bedürftigsten ankommt
 
 ## G
+
+**[[DenkerVita/Michael Gazzaniga|Michael Gazzaniga]]** — Neurowissenschaftler (*1939), Emeritus der UC Santa Barbara; Split-Brain-Forschung mit Roger Sperry und Joseph Bogen, der „Interpreter“, der unser Tun nachträglich begründet
 
 **[[DenkerVita/Lea Gimpel|Lea Gimpel]]** — Director of Policy und AI Lead der Digital Public Goods Alliance, zuvor Co-Leiterin von FAIR Forward (GIZ); sucht Regeln, die offenes Wissen vor der Ausbeutung durch KI schützen
 

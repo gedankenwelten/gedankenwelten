@@ -178,6 +178,10 @@ Die Gefangenen halten Schatten für die Dinge. Moukheiber zeigt, dass wir an uns
 ### → [[GoodNews/Good News - Wenn du glaubst die Welt geht unter|Good News — Wenn du glaubst, die Welt geht unter]]
 Freddy Leppin erzählt dieselbe Urgeschichte mit einem Löwen und fragt, warum uns schlechte Nachrichten so fesseln. Seine drei Demokratien, die jedes Mal hielten, sind ein Lehrstück der Überlebensverzerrung.
 
+### → [[Geistesblitz/Jim Al-Khalili — Woher das Gehirn kommt|Jim Al-Khalili — Woher das Gehirn kommt]]
+
+Woher das Vorhersagen kommen könnte: Wer aus dem Wasser an Land schaut, sieht weit und hat Zeit, den nächsten Schritt durchzuspielen. Im Labor springt ein blauer Fleck auf dem Bildschirm schon zur Futterstelle, bevor die Maus losläuft.
+
 ---
 
 ## Weiterdenken

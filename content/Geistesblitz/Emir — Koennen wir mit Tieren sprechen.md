@@ -280,6 +280,10 @@ Die Panorama-Frage, ob die Maschine uns spiegelt, von außen gestellt: Hier antw
 
 Chalmers trennt die „leichten“ Probleme, Verhalten und Informationsverarbeitung, vom harten: warum es überhaupt Erleben gibt. Die Schweine-Studie löst ein leichtes, so unsere Zuordnung: Das Netz erkennt die vorher festgelegte Lage wieder, ein Gefühl übersetzt es nicht. Das harte Problem bleibt beim Tier so offen wie beim Menschen.
 
+### → [[Geistesblitz/Jim Al-Khalili — Woher das Gehirn kommt|Jim Al-Khalili — Woher das Gehirn kommt]]
+
+Eine Schimpansin wählt die sichere halbe Traube, Gorillas streifen Brennnesseln ab, ohne sich zu stechen. Auch hier die Frage, wie viel wir einem Tier zutrauen dürfen, und wo die Erzählung schneller ist als der Versuch.
+
 ---
 
 ## Weiterdenken
