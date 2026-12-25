@@ -94,6 +94,7 @@ Ihre stärkste Leistung ist eine Vorhersage, die eintrat. Die Preisdeckel, für 
 - [[DenkerVita/Garrett Hardin]] — Hardins „Lifeboat Ethics“ (1974) gegen eine Welt-Nahrungsbank ist eine spätere Fassung der Malthus-Figur, die Weber zurückverfolgt, so unsere Lesart; Weber nennt Hardin nicht.
 
 - [[DenkerVita/Naomi Klein|Naomi Klein]] — Prägte mit Astra Taylor das Wort „Endzeitfaschismus“, das Weber aufgreift.
+- [[DenkerVita/Achim Truger|Achim Truger]] — Besprach im Oktober 2026 ihre *Antifaschistische Wirtschaftspolitik* in *Surplus*. Preisbremsen für einzelne Güter hielt auch er 2024 für möglicherweise sinnvoll.
 
 ## Gedankenwelten-Notes
 

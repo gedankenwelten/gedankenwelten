@@ -383,7 +383,7 @@ Butterwegge hat die Steuerverschiebung dokumentiert, aus der Höfgens Instrument
 
 ### → [[Maja Goepel und Achim Truger — Wachstum NEU DENKEN|Maja Göpel und Achim Truger — Wachstum NEU DENKEN]]
 
-Truger steht ungefähr dort, wo Fratzscher steht: heterodox in der Sache, reformerisch im Instrument — Ausgabenregel statt Abschaffung, die Schuldenbremse als Falle, die man justieren kann. Göpel und Truger nehmen zugleich Höfgens Warnung nach links vorweg: transformieren statt schrumpfen, weil eine Kennzahl, die Wohlstand nicht messen kann, auch als Ziel nach unten nichts taugt. Ihr Satz, die ökonomischen Grenzen seien politisch konstruiert und das Problem seien die Narrative, ist derselbe Befund wie hier — nur ohne den Streit darüber, wer beim Erzählen unsauber bleibt.
+Truger steht ungefähr dort, wo Fratzscher steht: heterodox in der Sache, reformerisch im Instrument. Beide wollen eine andere Schuldenregel und keine Abschaffung, Fratzscher über eine Grenze für das Ausgabenwachstum, Truger über eine Ausnahme für Investitionen. Göpel und Truger nehmen zugleich Höfgens Warnung nach links vorweg: transformieren statt schrumpfen, weil eine Kennzahl, die Wohlstand nicht messen kann, auch als Ziel nach unten nichts taugt. Ihr Satz, die ökonomischen Grenzen seien politisch konstruiert und das Problem seien die Narrative, ist derselbe Befund wie hier — nur ohne den Streit darüber, wer beim Erzählen unsauber bleibt.
 
 ### → [[Maurice Hoefgen — Heute Show entlarvt Kanzler Merz]]
 

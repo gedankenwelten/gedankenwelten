@@ -75,7 +75,7 @@ Widerspruch kommt aus der eigenen Zunft. Rüdiger Bachmann und Christian Bayer n
 
 - [[DenkerVita/Patrick Kaczmarczyk|Patrick Kaczmarczyk]] — Postdoc an seinem Mannheimer Kompetenzzentrum und Koautor der Studien zu Stromnetzen und Rüstungsmultiplikator; teilt die Diagnose, argumentiert aber mit der katholischen Soziallehre statt mit Polanyi.
 - [[DenkerVita/Heiner Flassbeck|Heiner Flassbeck]] — Beide nehmen dem Rechtsruck das Moralische und lesen ihn als Reaktion auf realen Verlust. Flassbeck setzt auf Nachfrage und Löhne, Krebs („ich bin ja kein Keynesianer“) auf die Eigentumsfrage.
-- [[DenkerVita/Achim Truger|Achim Truger]] — Hat *Kapital und Krise* rezensiert; Krebs nennt ihn „on a journey“ und an seiner Seite in der Vergesellschaftungsfrage. Truger kämpft im Sachverständigenrat mit Minderheitsvoten, den Krebs lieber abschaffen würde.
+- [[DenkerVita/Achim Truger|Achim Truger]] — Hat *Kapital und Krise* rezensiert; Krebs nennt ihn „on a journey“ und an seiner Seite in der Vergesellschaftungsfrage. Truger sitzt im Sachverständigenrat, den Krebs lieber abschaffen würde.
 - [[DenkerVita/Marcel Fratzscher|Marcel Fratzscher]] — Für Krebs der Typus des Mitte-links-Mainstreams: mehr Umverteilung, aber kein Verständnis für strategische Industriepolitik und einen gestaltenden Staat.
 - [[DenkerVita/Clara Mattei|Clara Mattei]] — Beide greifen die technokratische Zentralbank an; Mattei sieht in Sparpolitik ein Werkzeug des Kapitals, Krebs schwankt zwischen Irrtum („verwirrt“) und Interesse („Sprachrohr“).
 - [[DenkerVita/Karl Marx|Karl Marx]] — Für Krebs „einfach ein klassischer Ökonom“, der sich für langfristige Strukturen interessierte; seine Ausbeutungsdefinition übersetzt er in die Aufteilung eines Überschusses zwischen Kapital und Arbeit.

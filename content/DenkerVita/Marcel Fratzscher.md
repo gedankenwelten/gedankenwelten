@@ -96,7 +96,7 @@ Das gehört zum Bild: ein Ökonom, dessen empirische Grundhaltung stark ist und 
 
 ## Verbindungen zu anderen Denkern
 
-**[[DenkerVita/Achim Truger|Achim Truger]]** — der nächste Verwandte im Vault. Dieselbe Doppelbewegung: heterodox in der Sache, reformerisch im Instrument. Truger will die Schuldenbremse justieren statt bestreiten, Fratzscher ersetzt sie durch eine Ausgabenregel — beide bleiben im Rahmen der Schuldentragfähigkeit und arbeiten von innen gegen die Regel, deren Logik sie nicht angreifen. Wer wissen will, wo die Grenze des institutionell Sagbaren in Deutschland liegt, findet sie bei diesen zwei.
+**[[DenkerVita/Achim Truger|Achim Truger]]** — der nächste Verwandte bei uns. Dieselbe Doppelbewegung: heterodox in der Sache, reformerisch im Instrument. Truger will die Schuldenbremse justieren statt bestreiten, Fratzscher ersetzt sie durch eine Ausgabenregel — beide bleiben im Rahmen der Schuldentragfähigkeit und arbeiten von innen gegen die Regel, deren Logik sie nicht angreifen. Wer wissen will, wo die Grenze des institutionell Sagbaren in Deutschland liegt, findet sie bei diesen zwei.
 
 **[[DenkerVita/Maurice Hoefgen|Maurice Höfgen]]** — der Kritiker von links, der ihm inhaltlich zustimmt. Aus der MMT gelesen ist Fratzschers Argumentation ein halber Schritt: Er widerlegt die schwäbische Hausfrau mit der Lebensdauer des Staates statt mit dem Unterschied zwischen Währungsherausgeber und Währungsnutzer und lässt so das Bild von der Schuld als Last stehen. Die Note [[Maurice Hoefgen — Marcel Fratzscher entlarvt 10 Wirtschaftsmythen|Zehn Wirtschaftsmythen, zwei Widerlegungen]] arbeitet diesen Streit im Einzelnen durch — samt der Gegenfrage, was Höfgens Position im Euroraum kostet.
 

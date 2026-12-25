@@ -93,6 +93,7 @@ Gerade dort setzt die Kritik an. Der Ökonom Lukas Rühli von der marktliberalen
 
 - [[DenkerVita/Wolfgang Coy]] — Von der Informatik her teilt Coy Herrmanns Misstrauen gegen eine Ökonomie, die den Markt idealisiert: Dass die Gesamtheit der Investoren alles wisse, nennt er „eine absurde Vorstellung“. Gegen die Überraschung hilft für ihn auch der schnellste Rechner nicht.
 - [[DenkerVita/Lars Feld|Lars Feld]] — Ihr Gegenüber beim Freiburger Streitgespräch 2023. Er setzt auf eine sinkende Menge an CO₂-Rechten und auf Techniken, die es noch nicht gibt; sie glaubt nicht, dass die Politik den Preis je hoch genug steigen lässt.
+- [[DenkerVita/Achim Truger|Achim Truger]] — Ihr Gesprächspartner im taz Talk vom Februar 2025. Für den Klimaschutz hält sie Schrumpfen für unvermeidlich; er sagt, wie man geordnet schrumpft, wisse bisher niemand.
 
 ## Gedankenwelten-Notes
 

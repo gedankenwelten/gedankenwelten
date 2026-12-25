@@ -1314,7 +1314,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Adam Tooze|Adam Tooze]]** — Wirtschaftshistoriker an der Columbia University; von Hitlers Kriegswirtschaft (*Ökonomie der Zerstörung*) über die Finanzkrise (*Crashed*) zur Klimapolitik; machte das Wort Polykrise bekannt, Newsletter *Chartbook*
 
-**[[DenkerVita/Achim Truger|Achim Truger]]** — Ökonom, Professor für Sozioökonomie (Duisburg-Essen), seit 2019 „Wirtschaftsweiser“ auf Vorschlag der Gewerkschaften; Keynesianer im Rat der Angebotsökonomen — scharfe, nüchterne Kritik an der Schuldenbremse, Plädoyer für öffentliche Investitionen
+**[[DenkerVita/Achim Truger|Achim Truger]]** — Ökonom, Professor für Sozioökonomie (Duisburg-Essen), seit 2019 „Wirtschaftsweiser“ auf Vorschlag der Gewerkschaften; Keynesianer, der die Schuldenbremse umbauen will: Kredit für Investitionen, für die Rüstung auf Dauer nicht
 
 **[[DenkerVita/Hans-Thomas Tillschneider|Hans-Thomas Tillschneider]]** — Islamwissenschaftler und AfD-Politiker, Chefideologe des als gesichert rechtsextremistisch eingestuften Landesverbands Sachsen-Anhalt, seit Oktober 2026 Landtagsvizepräsident; Ethnopluralist, Kreml-nah, nennt den Synagogenanschlag von Halle einen „Amoklauf“
 

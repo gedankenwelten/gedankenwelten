@@ -84,7 +84,7 @@ Die Gegenpositionen sind ebenfalls deutlich. Wo Wieland 2022 Transfers als Infla
 - [[DenkerVita/Isabella Weber|Isabella Weber]] — Der Gegenpol bei der Inflation: Wieland liest einen Energiepreisschock als Angebotsschock, gegen den die Notenbank den realen Zins heben muss; Weber liest die Inflation von 2021 bis 2023 als Verkäuferinflation, gegen die Zinserhöhungen allein die Kredite für den Umbau verteuern.
 - [[DenkerVita/Marcel Fratzscher|Marcel Fratzscher]] — Zwei, die das Handwerk in Notenbanken lernten und Gegensätzliches folgern: Fratzscher hält ein höheres Inflationsziel für vertretbar und will die Schuldenbremse ersetzen, Wieland verlangt eine regelgebundene Notenbank und sagt, man sei mit der Schuldenbremse sehr gut gefahren.
 - [[DenkerVita/Philippa Sigl-Gloeckner|Philippa Sigl-Glöckner]] — Beide sitzen in der Expertenkommission der Bundesregierung zur Schuldenregel, mit gegensätzlichem Ausgangspunkt: Wieland hält feste Fiskalregeln für bewährt, Sigl-Glöckner fand für die 60-Prozent-Grenze keine gute Begründung.
-- [[DenkerVita/Achim Truger|Achim Truger]] — Bis 2022 saßen beide im Sachverständigenrat, Truger dort oft mit dem Minderheitsvotum. Wo Wieland vor Entlastungspaketen als „linke Tasche, rechte Tasche“ warnte, hält Truger Sparen in der Krise für krisenverschärfend.
+- [[DenkerVita/Achim Truger|Achim Truger]] — Bis 2022 saßen beide im Sachverständigenrat, Truger in den ersten beiden Jahren mehrfach mit eigenem Votum. Wo Wieland vor Entlastungspaketen als „linke Tasche, rechte Tasche“ warnte, hält Truger Sparen in der Krise für krisenverschärfend.
 
 ## Gedankenwelten-Notes
 

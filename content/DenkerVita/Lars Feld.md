@@ -106,7 +106,7 @@ Offen bleibt für uns eine Spannung. In der Studie für Union Investment sagt Fe
 ## Verbindungen zu anderen Denkern
 
 - [[DenkerVita/Ulrike Herrmann|Ulrike Herrmann]] — Seine Gegnerin in Freiburg 2023. Sie hält das Ende des Wachstums für unausweichlich und will es planen, er hält es für eine Frage der Regeln; am Schluss fragt sie ihn, woran er merken würde, dass er sich irrt, und er vertagt die Antwort.
-- [[DenkerVita/Achim Truger|Achim Truger]] — 2018 stellte Feld seine Eignung für den Sachverständigenrat öffentlich infrage, 2019 unterschrieben beide dasselbe Klimagutachten. Bei der Schuldenbremse stehen sie gegeneinander: Feld verteidigt sie, Truger will sie reformieren.
+- [[DenkerVita/Achim Truger|Achim Truger]] — 2018 stellte Feld seine Qualifikation für den Sachverständigenrat öffentlich infrage, 2019 unterschrieben beide dasselbe Klimagutachten. Bei der Schuldenbremse stehen sie gegeneinander: Feld verteidigt sie, Truger will sie reformieren.
 - [[DenkerVita/Tom Krebs|Tom Krebs]] — Beide sitzen beratend in der Mindestlohnkommission. Krebs will planen und investieren, Feld will Grenzen setzen und den Rest den Preisen überlassen.
 - [[DenkerVita/Veronika Grimm|Veronika Grimm]] — Nahe bei ihm in den Mitteln: feste Fiskalregeln, ein Emissionshandel mit sinkender Menge, Skepsis gegen Verbote.
 - [[DenkerVita/Justus Haucap|Justus Haucap]] — Sein Partner im Podcast und im Kronberger Kreis; der eine kommt vom Wettbewerb her, der andere von den Staatsfinanzen.

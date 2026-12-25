@@ -273,7 +273,7 @@ Einer der Indikatoren neben dem BIP, für 134 Länder berechnet: Deutschland err
 
 ### → [[Denker/Heiner Flassbeck — Nachfragekrise und Schuldenlogik]]
 
-Flassbeck zeigt keynesianisch präzise die Unmöglichkeit, in Nachfragekrisen sparen zu können — exakt das, was Trügers Schuldenbremsen-Kritik ökonomisch verlangt. Die mathematische Logik der sektoralen Finanzierungssalden bestätigt: Die „Schwarze Null" ist nicht nur falsch, sondern mathematisch unmöglich.
+Flassbeck zeigt keynesianisch präzise die Unmöglichkeit, in Nachfragekrisen sparen zu können — exakt das, was Trugers Schuldenbremsen-Kritik ökonomisch verlangt. Die mathematische Logik der sektoralen Finanzierungssalden bestätigt: Die „Schwarze Null" ist nicht nur falsch, sondern mathematisch unmöglich.
 
 
 ### → [[Zeitgeist/Heiner Flassbeck — Deutschlands groesstes Tabu]]
@@ -283,33 +283,33 @@ Das Tabu-Gespräch ergänzt Trugers institutionelle Schuldenbremsen-Analyse um d
 
 ### → [[Denker/Heiner Flassbeck — Merz Rentenluege und globale Ungleichheit]]
 
-Konkrete Policy-Versagen (Sparparadoxon bei Renten): Wenn die Schwarze Null heilig ist, scheitert auch Rentenreform an der Dogmatik. Goepel/Trüger: Das ist das Paradoxon des Spardogmas.
+Konkrete Policy-Versagen (Sparparadoxon bei Renten): Wenn die Schwarze Null heilig ist, scheitert auch Rentenreform an der Dogmatik. Göpel/Truger: Das ist das Paradoxon des Spardogmas.
 
 **Soziale Folgen & Ungleichheit:**
 
 
 ### → [[Zeitgeist/Christoph Butterwegge — Armut NEU DENKEN]]
 
-Butterwegge dokumentiert die *sozialen Folgen* der Austeritätspolitik (Armutsgefährdung, Lebenserwartungslücke); Goepel/Trüger analysieren die *ökonomische Logik* dahinter. Wer nicht investiert, produziert strukturell Armut.
+Butterwegge dokumentiert die *sozialen Folgen* der Austeritätspolitik (Armutsgefährdung, Lebenserwartungslücke); Göpel/Truger analysieren die *ökonomische Logik* dahinter. Wer nicht investiert, produziert strukturell Armut.
 
 
 ### → [[Denker/Martyna Linartas — Unverdiente Ungleichheit]]
 
-Linartas belegt: Mit der Normalisierung des Neoliberalismus stieg der Erbschaftsanteil am Vermögen wieder über 50%. Das ist das Ergebnis von Jahrzehnten Nichtinvestition — genau die Politik, die Trüger kritisiert. Vermögenstheoretisch + Einkommensperspektive + Fiskalkritik = Anatomie der Ungleichheit.
+Linartas belegt: Mit der Normalisierung des Neoliberalismus stieg der Erbschaftsanteil am Vermögen wieder über 50%. Das ist das Ergebnis von Jahrzehnten Nichtinvestition — genau die Politik, die Truger kritisiert. Vermögenstheoretisch + Einkommensperspektive + Fiskalkritik = Anatomie der Ungleichheit.
 
 **Philosophie des Wirtschaftens:**
 
 
 ### → [[Denker/Erich Fromm — Haben oder Sein]]
 
-Fromm stellt die fundamentale Frage, die unter Trügers Wachstumskritik liegt: Ist der Lebenszweck *Haben* (Akkumulation, BIP) oder *Sein* (volle menschliche Entfaltung)? Göpel/Trüger formulieren diese alte humanistische Kritik des Kapitalismus in makroökonomischer Sprache.
+Fromm stellt die fundamentale Frage, die unter Trugers Wachstumskritik liegt: Ist der Lebenszweck *Haben* (Akkumulation, BIP) oder *Sein* (volle menschliche Entfaltung)? Göpel/Truger formulieren diese alte humanistische Kritik des Kapitalismus in makroökonomischer Sprache.
 
 **NEU DENKEN-Formate:**
 
 
 ### → [[Zeitgeist/Poerksen und Goepel — Debatte neu denken]]
 
-Direkter Format-Partner: Pörksen diskutiert mit Goepel das *Wie* demokratischer Debatte; hier besprechen Goepel/Trüger das *Was* (Wachstum & Wohlstand). Beide sind zentrale Ausdrücke des Mindshift zur Transformation.
+Direkter Format-Partner: Pörksen diskutiert mit Goepel das *Wie* demokratischer Debatte; hier besprechen Göpel/Truger das *Was* (Wachstum & Wohlstand). Beide sind zentrale Ausdrücke des Mindshift zur Transformation.
 
 
 ### → [[Zeitgeist/Maja Goepel — Mut zur Zukunft]]
@@ -369,7 +369,7 @@ Der Einwand gegen die dritte Option. Wo Göpel und Truger die Frage wachsen-oder
 
 ### → [[Maurice Hoefgen — Marcel Fratzscher entlarvt 10 Wirtschaftsmythen|Zehn Wirtschaftsmythen, zwei Widerlegungen]]
 
-Truger und Fratzscher stehen auf derselben Position: heterodox in der Sache, reformerisch im Instrument — Ausgabenregel statt Abschaffung. Und Höfgen wiederholt dort die Warnung, die Göpel und Truger hier vorwegnehmen: Eine Kennzahl, die Wohlstand nicht messen kann, taugt auch als Ziel nach unten nichts, weshalb Degrowth den Fehler nur mit gekipptem Vorzeichen fortschreibt.
+Truger und Fratzscher stehen dicht beieinander: heterodox in der Sache, reformerisch im Instrument. Beide wollen eine andere Schuldenregel und keine Abschaffung, Fratzscher über eine Grenze für das Ausgabenwachstum, Truger über eine Ausnahme für Investitionen. Und Höfgen wiederholt dort die Warnung, die Göpel und Truger hier vorwegnehmen: Eine Kennzahl, die Wohlstand nicht messen kann, taugt auch als Ziel nach unten nichts, weshalb Degrowth den Fehler nur mit gekipptem Vorzeichen fortschreibt.
 
 
 ### → [[Heiner Flassbeck — Die Wahrheit ueber Staatsschulden]]

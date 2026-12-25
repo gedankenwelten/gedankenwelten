@@ -408,7 +408,7 @@ Eralps Nachbesprechung stellt die Zahlen nebeneinander: Verkehrswert, die 8 bis 
 
 ### → [[Maja Goepel und Achim Truger — Wachstum NEU DENKEN]]
 
-Trugers „planvoll, gemeinsam, schrittweise“ ist die Vorform von Krebs' geplanter Marktwirtschaft, und beide wehren den Vorwurf der Planwirtschaft auf dieselbe Weise ab. Uneins sind sie beim BIP, das Krebs als Warnsignal verteidigt und Göpel und Truger als Tacho ohne Ziel kritisieren, und beim Sachverständigenrat. Krebs will ihn abschaffen, Truger sitzt darin und zeigt mit seinen Minderheitsvoten, wie weit man von innen kommt.
+Trugers „planvoll, gemeinsam, schrittweise“ ist die Vorform von Krebs' geplanter Marktwirtschaft, und beide wehren den Vorwurf der Planwirtschaft auf dieselbe Weise ab. Uneins sind sie beim BIP, das Krebs als Warnsignal verteidigt und Göpel und Truger als Tacho ohne Ziel kritisieren, und beim Sachverständigenrat. Krebs will ihn abschaffen, Truger sitzt darin, mal mit der Mehrheit, mal mit eigenem Votum.
 
 ### → [[Demokratische Wertschoepfung|Demokratische Wertschöpfung]]
 

@@ -166,7 +166,7 @@ Am genauesten wird er, wo es um ihn selbst geht. Als Minister in Kiel hatte er e
 
 [▶ 1:10:41](https://www.youtube.com/watch?v=Tudt-udunRs&t=4241) Am Ende jedes *Politikteils* darf der Gast Sätze nennen, die er nicht mehr hören will. Habeck, der von den Worten kommt, hat zu viele.
 
-*„Wir müssen nur besser kommunizieren“* [▶ 1:12:26](https://www.youtube.com/watch?v=Tudt-udunRs&t=4346): die billigste Ausrede. Meistens sei die Politik falsch gewesen und nicht ihre Erklärung. Das ist ein bemerkenswerter Satz von jemandem, dem genau das nachgesagt wird. Der Marktforscher Martin Oetting hält ihn für das Beispiel eines Politikers, der Unbequemes tat und es [[Martin Oetting — Faschismus stoppen mit der Wahrheit#Willy Brandt gegen Habeck — Mut *und* Kommunikation|schlecht vermittelte]]. Habeck nimmt diese Erklärung nicht an.
+*„Wir müssen nur besser kommunizieren“* [▶ 1:12:26](https://www.youtube.com/watch?v=Tudt-udunRs&t=4346): die billigste Ausrede. Meistens sei die Politik falsch gewesen und nicht ihre Erklärung. Das ist ein bemerkenswerter Satz von jemandem, dem genau das nachgesagt wird. Der Marktforscher Martin Oetting hält ihn für das Beispiel eines Politikers, der Unbequemes tat und es [[Martin Oetting — Faschismus stoppen mit der Wahrheit|schlecht vermittelte]]. Habeck nimmt diese Erklärung nicht an.
 
 *Die hart arbeitende Mitte* [▶ 1:13:16](https://www.youtube.com/watch?v=Tudt-udunRs&t=4396): Jeder glaube zu verstehen, was gemeint ist, und es stimme fast nie. Viele arbeiten hart und sind arm. Andere sind reich und stehen mitten in der Gesellschaft.
 
