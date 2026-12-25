@@ -395,6 +395,10 @@ Ein Oldenburger Hersteller von Nanometer-Antrieben begründet seinen Standort ge
 
 Gegen das Verschwinden eines Handwerks baut ein Forschungsteam aus dem KIT einen virtuellen Lehrmeister, der Handgriffe in Mixed Reality aufzeichnet; was er nicht aufzeichnet, ist das Warum.
 
+### → [[Zeitgeist/Lea Gimpel — Die grosse Einhegung#Reibung|Lea Gimpel — Die große Einhegung]]
+
+Fragen ist langsam, Nehmen geht schnell, sagt der Film. Gimpel will die Langsamkeit als Schutz zurück: eine Schwelle, an der man anhalten und verhandeln muss.
+
 ---
 
 ## Weiterdenken

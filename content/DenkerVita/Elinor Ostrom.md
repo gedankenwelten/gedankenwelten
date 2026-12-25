@@ -87,9 +87,11 @@ Ostrom lässt sich schwer einem Lager zuordnen, und beide Seiten berufen sich au
 - [[DenkerVita/Anita Engels]] — Die Soziologin sucht die Klimawende im gemeinsamen Organisieren dort, wo man steht. Ihr Nahwärmenetz zeigt die Kehrseite einer von Ostroms Bedingungen, nach der der Staat die Selbstorganisation anerkennen muss: Die Dorfgenossenschaft gab auf, als sich die Förderbedingungen dreimal änderten, so unsere Einordnung.
 - [[DenkerVita/Veronika Grimm]] — Die Gegenstimme. Ostrom fand im Labor, dass schon das Miteinander-Reden die Übernutzung senkt, gegen die Vorhersage der Spieltheorie. Grimm verteidigt den Homo oeconomicus als nötige Vereinfachung und setzt auf einen Emissionshandel mit sinkender Obergrenze. Beide halten Regeln für den Schlüssel; uneins sind sie darin, wer sie setzt und welches Menschenbild darunter liegt, so unsere Gegenüberstellung.
 - [[DenkerVita/Mariana Mazzucato|Mariana Mazzucato]] — Zwei Wege zum Gemeinwohl: Ostrom sammelte erst Fälle und dann Regeln, Mazzucato beginnt mit dem Kompass. Den Vergleich zieht ihr Kritiker Bryan Cheang.
+- [[DenkerVita/Lea Gimpel|Lea Gimpel]] — Gimpel überträgt die acht Regeln auf Wikipedia und offene Datensätze. Grenzen und örtlich passende Regeln wendet sie an, Aufsicht und Strafen erklärt sie nur.
 
 ## Gedankenwelten-Notes
 
+- [[Zeitgeist/Lea Gimpel — Die grosse Einhegung|Lea Gimpel — Die große Einhegung]]
 - [[Martin Oetting — Die Tragoedie der Allmende und das Entweder-oder]]
 - [[Annette Kehnel — Vom Mittelalter für die Zukunft lernen]]
 - [[Fediverse - Die digitale Allmende|Fediverse — Die digitale Allmende]]

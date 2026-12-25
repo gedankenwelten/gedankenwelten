@@ -386,6 +386,10 @@ VisiNav hilft dem Einzelnen in einer Umgebung, die kaum auf blinde Menschen ausg
 
 Misselhorns erster Grundsatz liest sich wie das Programm dieses Videos: KI soll helfen und Selbstbestimmung fördern. Sie klagt, dass KI Kunst und Beziehungen ersetzt statt der versprochenen *„blöden, dreckigen, langweiligen Jobs“*; Physical AI zielt genau auf diese Arbeit. Ihre Dialektik des Technischen schärft Stellers Satz, das Exoskelett passe sich dem Menschen an „und nicht umgekehrt“: Technik erweitert erst die Freiheit und zwingt uns dann, uns auf sie einzustellen.
 
+### → [[Zeitgeist/Lea Gimpel — Die grosse Einhegung#Zaun oder Abgabe?|Lea Gimpel — Die große Einhegung]]
+
+AlphaFold gab zurück, was es aus einer offenen Datenbank gelernt hatte. Gimpel beschreibt den anderen Fall, in dem nichts zurückkommt, und fragt, welche Schwelle offene Bestände schützt.
+
 ---
 
 ## Weiterdenken

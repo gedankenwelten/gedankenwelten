@@ -395,6 +395,10 @@ Euler sprach in einer Ringvorlesung, die Studierende von Rethinking Economics or
 
 Ladwig sagt allgemein, was Euler an der Gütermatrix vorführt: Ein Modell macht etwas sichtbar, indem es anderes ausschließt. Darum solle man wissen, welche Brille man trägt.
 
+### → [[Zeitgeist/Lea Gimpel — Die grosse Einhegung#Ist Wissen eine Weide?|Lea Gimpel — Die große Einhegung]]
+
+Eulers Wikipedia-Artikel, den zwei zugleich lesen können, ohne dass er weniger wird, wird heute millionenfach von Maschinen abgerufen. Die Nachbesprechung dort trennt, was sich dabei erschöpft und was nicht: Der Text bleibt, Server, Zeit und Geld gehen aus.
+
 ---
 
 ## Weiterdenken

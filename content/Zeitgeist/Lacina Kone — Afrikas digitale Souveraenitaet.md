@@ -347,6 +347,10 @@ Dieselbe Lücke, ohne Maschine beantwortet: Wo Koné auf KI im Dorf setzt, bring
 
 Acht Jahre vor Koné verlangt Winnie Byanyima einen Sprung, von der Landwirtschaft direkt in eine Wirtschaft, die von Wissen lebt. Bei ihr beginnt er mit der Steuer, aus der die Schule bezahlt wird.
 
+### → [[Zeitgeist/Lea Gimpel — Die grosse Einhegung#Reibung|Lea Gimpel — Die große Einhegung]]
+
+Gimpel erzählt von einer Lizenz, die aus der Sorge entstand, die Koné ausspricht. NOODL gibt afrikanische Sprachdaten frei und verlangt von Nutzern aus reichen Ländern eine Gegenleistung. Im April 2026 war sie auf einen einzigen Datensatz angewandt.
+
 ---
 
 ## Weiterdenken

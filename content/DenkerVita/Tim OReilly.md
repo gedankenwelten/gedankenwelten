@@ -89,6 +89,7 @@ Im Streit um Softwarelizenzen hielt Morozov ihm auch vor, von Nebenkosten für a
 - [[DenkerVita/Yanis Varoufakis|Yanis Varoufakis]] — Beide beschreiben, wie Plattformen von den Händlern und Produzenten zehren, die auf sie angewiesen sind. Varoufakis sieht darin eine Mutation des Kapitalismus und will das Eigentum neu ordnen, O'Reilly will die Regeln des Marktes ändern. Die Gegenüberstellung ist unsere.
 - [[DenkerVita/Martin Andree|Martin Andree]] — Für beide sind die Regeln gemacht und also änderbar. Andree setzt auf Gesetze, O'Reilly auf Offenlegung, auf öffentlichen Druck und auf Unternehmer, die ihr eigenes Interesse begreifen.
 - [[DenkerVita/Daron Acemoglu|Daron Acemoglu]] — Dessen Buch über reiche und arme Nationen kannte O'Reilly nach eigenen Worten noch nicht, als er *WTF?* schrieb. Dessen Unterschied zwischen ausgebeuteten und besiedelten Kolonien fand er im Gespräch seiner eigenen Beobachtung ähnlich, dass Technik am fruchtbarsten ist, solange niemand Geld in ihr vermutet ([▶ 10:39](https://www.youtube.com/watch?v=MVwt6nYE6pM&t=639)).
+- [[DenkerVita/Lea Gimpel|Lea Gimpel]] — Beide sprechen vom Abbau der digitalen Allmende. Er appelliert an die Firmen, Signale zu achten, sie rüstet die aus, deren Signale missachtet werden.
 
 ## Gedankenwelten-Notes
 - [[Zeitgeist/Tim OReilly — Wer bekommt was und warum|Wer bekommt was, und warum?]]

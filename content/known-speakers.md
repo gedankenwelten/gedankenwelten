@@ -3,6 +3,9 @@ title: Known Speakers — DenkerVita Index
 tags: [meta]
 ---
 
+## Lea Gimpel
+**Status:** ✓ Vollanalyse → [[DenkerVita/Lea Gimpel]]
+
 ## Stefan Kühl
 **Status:** ✓ Vollanalyse → [[DenkerVita/Stefan Kuehl]]
 

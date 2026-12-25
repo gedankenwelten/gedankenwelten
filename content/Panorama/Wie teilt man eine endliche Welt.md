@@ -2,7 +2,7 @@
 title: "Wie teilt man eine endliche Welt?"
 date: 2026-12-05
 erstellt: 2026-12-05
-aktualisiert: 2026-12-24
+aktualisiert: 2026-12-25
 description: "Wer glaubt, es reiche nicht für alle, greift zu. Am Bodensee einigten sich Fischer jedes Jahr neu, beim Ozon die ganze Welt. Offene Fragen dazu, wie man teilt, was nicht mehr wächst."
 raetsel: "Ein Brot, rund wie die Welt. Einer kommt mit dem Schwert, die anderen mit einem Seil."
 panorama-art: wachsend
@@ -98,6 +98,8 @@ Dasselbe zeigt sich bei der Wasserversorgung. Eine systematische Übersicht übe
 
 Auch ein geteilter Wald muss etwas einbringen. Im Norden Guatemalas überließ der Staat zwölf Gemeinden Regenwald zur Nutzung. Bei neun ging kaum Wald verloren, drei scheiterten bis 2009: Ihr Mahagoni war schon geschlagen, die Leute waren neu zugezogen, die Beratung brach ab, und am Ende verkauften Mitglieder das Land ([CIFOR 2018](https://www.landscapealliance.org/publications/pdf_files/brief/7160-brief.pdf), dem Modell nahestehend). Im brasilianischen Reservat, das nach dem Kautschukzapfer Chico Mendes heißt, wichen viele Bewohner auf Vieh aus, als der Kautschukpreis fiel ([Prestes Dürrnagel u. a. 2026](https://doi.org/10.3389/fbuil.2026.1766645), Interviews). Ob Nutzung oder strenges Verbot einen Wald besser schützt, hat darum keine allgemeine Antwort: Im Petén schnitt die Nutzung besser ab, der Abstand schrumpft aber, wenn man die Lage herausrechnet ([Blackman 2015](https://doi.org/10.1016/j.ecolecon.2015.01.009), Satellitendaten). In Brasilien hielten streng geschützte Gebiete besser als Sammelreservate, unter hohem Druck besonders die Gebiete der Indigenen ([Nolte u. a. 2013](https://doi.org/10.1073/pnas.1214786110), 292 Schutzgebiete) (→ [[Kultur/ARTE — Die Waechter des Regenwaldes#Nachbesprechung|Die Wächter des Regenwaldes, Nachbesprechung]]).
 
+Selbst Wissen, das sich beim Lesen nicht verbraucht, hat eine endliche Seite. Ostrom trennte mit der Bibliothekarin Charlotte Hess die Idee, die nicht weniger wird, von der Einrichtung, die sie bewahrt ([Hess & Ostrom 2003](https://scholarship.law.duke.edu/lcp/vol66/iss1/5/), Aufsatz). An der zweiten zehren heute die Crawler der KI-Firmen: Auf Wikimedias Seiten kamen 2025 mindestens 65 Prozent der teuersten Anfragen von Bots ([Wikimedia 2025](https://diff.wikimedia.org/2025/04/01/how-crawlers-impact-the-operations-of-the-wikimedia-projects/)) (→ [[Zeitgeist/Lea Gimpel — Die grosse Einhegung#Ist Wissen eine Weide?|Gimpel, Nachbesprechung]]).
+
 Und wenn die Ordnung ausfällt? Dann helfen Menschen einander meist, der Zerfall in Plünderung und Kampf ist nach der Katastrophenforschung überwiegend ein Mythos ([Tierney, Bevc & Kuligowski 2006](https://doi.org/10.1177/0002716205285589), Medienanalyse zu Katrina). Von Dauer ist das selten: Nach dem Hochwasser von York zerfielen Hilfsgruppen, als das gemeinsame Schicksal vorbei war oder jemand sich ungleich behandelt fühlte ([Ntontis u. a. 2020](https://doi.org/10.1016/j.ijdrr.2020.101493), 19 Interviews). Von 83 amerikanischen Kommunen des 19. Jahrhunderts hielten die religiösen länger als die weltlichen, besonders jene, die ihren Mitgliedern viel abverlangten ([Sosis & Bressler 2003](https://doi.org/10.1177/1069397103037002003), historische Daten) (→ [[Zeitgeist/Die Neuen Zwanziger — Was haelt hundert Jahre#Was tun Menschen, wenn es wirklich zusammenbricht?|Die Neuen Zwanziger, Nachbesprechung]]).
 
 Teilen ohne Herrscher gibt es also, aber selten ohne Führung, Regeln und Strafen, und fast nie ohne einen größeren Rahmen, der es zulässt.
@@ -115,7 +117,7 @@ Teilen ohne Herrscher gibt es also, aber selten ohne Führung, Regeln und Strafe
 - **[[Denker/Carel van Schaik und Kai Michel — Die drei Naturen des Menschen#Der Sündenfall der Sesshaftigkeit|Carel van Schaik und Kai Michel]]** (Evolutionsbiologe und Historiker): Sobald Ernten nicht mehr geteilt, sondern besessen werden, folgen Reichtum, Macht, Herrschaft und Staat. Van Schaik warnt selbst davor, die Frühzeit zu romantisieren.
 - **[[Geistesblitz/Johannes Euler — Commons jenseits von Markt und Staat#Anerkennung, Aneignung, Verteidigung|Johannes Euler]]** (Ökonom und Commons-Forscher): Commons seien keine Sorte Gut, sondern eine Praxis, *„könnte eigentlich alles Commons sein oder werden“*, und darum immer umkämpft, es gehe um *„Anerkennung, Aneignung und Verteidigung“*. Sein eigenes Buch kennt aber auch Wasserkomitees, deren Präsident nach Auskunft eines Gesprächspartners *„ein Tyrann“* ist.
 
-<details><summary>Weitere Stimmen (9)</summary>
+<details><summary>Weitere Stimmen (10)</summary>
 
 - **[[Zeitgeist/Die Neuen Zwanziger — Was haelt hundert Jahre#Das Ferienlager und der Rewe|Stefan Schulz]]** (Soziologe und Podcaster), über ein Camp für solidarisches Preppen: *„Nur Rewe ist auf Dauer gestellt.“* Wer sich freiwillig zusammentut, müsse sagen können, wie es weitergeht, wenn die Ferien vorbei sind.
 - **[[Kultur/ARTE — Die Waechter des Regenwaldes#Vierzig Tage grün|Alejandro]]** (Palmblattpflücker in Uaxactún, Guatemala): *„Bevor wir die Konzession erhielten, haben wir massenhaft geerntet.“* Seither gebe es einen Ernteplan, und man ernte *„nach Qualität und nicht nach Menge“*.
@@ -126,6 +128,7 @@ Teilen ohne Herrscher gibt es also, aber selten ohne Führung, Regeln und Strafe
 - **[[Denker/Arnaud Orain — Kapitalismus der Endlichkeit#Der Wettbewerb wird abgeschafft — und Peter Thiel liefert die Theorie|Peter Thiel]]**, über Orain: Wettbewerb und Kapitalismus seien Gegensätze, erst der Monopolist könne an die Zukunft denken. Die Gegenrede zu jedem Teilen.
 - **[[Zeitgeist/BR Unkraut — Wem gehoert unser Wasser#Wasser haben oder Wasser brauchen|Michael Neher]]** (Wassergemeinschaft Huttenwang, Ostallgäu): *„Wir würden unser Wasser wahrscheinlich mit Zähnen und Klauen verteidigen. Wir würden das nicht an eine Firma verkaufen.“* Das Dorf misst seine Quelle selbst, mit Eimer und Stoppuhr, und nimmt, was sie bringt.
 - **[[Denker/James C. Scott — Die Kunst dem Staat auszuweichen#Das Feld, das davonläuft|James C. Scott]]** (Politikwissenschaftler und Anthropologe, 1936–2024): Wer keinen Herrn wollte, ging fort und pflanzte, was sich schlecht eintreiben lässt: *„Wenn der Staat Ihren Maniok will, muss er ihn Knolle für Knolle ausgraben.“* Fachleute halten seine These für zu allgemein, und auch unter den Entkommenen verkauften manche ihre Nachbarn.
+- **[[Zeitgeist/Lea Gimpel — Die grosse Einhegung#Acht Regeln für eine Weide aus Daten|Lea Gimpel]]** (Digital Public Goods Alliance): Sie überträgt Ostroms Regeln auf Daten und Code. Ein Gemeingut solle kein *„free for all“* sein, sonst kämen die Trittbrettfahrer. Die Note fragt zurück, wie man Strafen gegen jemanden durchsetzt, der seinen Namen fälscht.
 
 </details>
 
@@ -189,6 +192,7 @@ Unter allem liegt die Frage nach dem Hegemon. Orain beschreibt die liberalen Pha
 | 22.12.2026 | [[Denker/James C. Scott — Die Kunst dem Staat auszuweichen#Kein Getreide, kein Staat?\|James C. Scott — Die Kunst, dem Staat auszuweichen]] | Können Menschen Knappes teilen: Getreide und Herrschaft (Mayshar u. a. 2022, Kommentar Cook u. a. 2026), Tiwanaku lebte von Quinoa und Knollen (Miller u. a. 2021) |
 | 24.12.2026 | [[Zeitgeist/Die Neuen Zwanziger — Was haelt hundert Jahre#Was tun Menschen, wenn es wirklich zusammenbricht?\|Die Neuen Zwanziger — Was hält hundert Jahre?]] | Können Menschen Knappes teilen: Hilfe nach Katastrophen (Tierney u. a. 2006, Drury u. a. 2019), wie lange sie hält (Ntontis u. a. 2020), Lebensdauer von Kommunen (Sosis & Bressler 2003) · Schulz als Stimme |
 | 23.12.2026 | [[Zeitgeist/Martin Andree - Monopole zerstoeren unsere Demokratie#War es beim Ozonloch die Öffentlichkeit?\|Martin Andree — Monopole zerstören unsere Demokratie]] | Trägt das Teilen vom Dorf bis zur Welt: Ozon, Öffentlichkeit und Industrie (Sunstein 2007, Maxwell & Briscoe 1997, Dugoua 2025), der erste FCKW-freie Kühlschrank von Foron und Greenpeace 1993 |
+| 25.12.2026 | [[Zeitgeist/Lea Gimpel — Die grosse Einhegung#Ist Wissen eine Weide?\|Lea Gimpel — Die große Einhegung]] | Können Menschen Knappes teilen: Wissen als Gemeingut mit endlicher Einrichtung (Hess & Ostrom 2003, Boyle 2003), Last der Bots bei Wikimedia |
 
 ---
 

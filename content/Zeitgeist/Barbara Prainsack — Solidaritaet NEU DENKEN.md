@@ -341,6 +341,10 @@ Solidarität lasse sich nicht einfordern, sagt Prainsack. Die Philosophin Kimber
 
 Prainsack sieht für Teile der Natur keinen Weg am eigenen Rechtsstatus vorbei. Das Panorama zeigt, wer am Whanganui und am Mar Menor spricht, und was geschah, solange niemand da war.
 
+### → [[Zeitgeist/Lea Gimpel — Die grosse Einhegung#Ist Wissen eine Weide?|Lea Gimpel — Die große Einhegung]]
+
+Gimpel überträgt Ostroms Regeln für Weiden auf Daten. Prainsack hielt 2019 fest, dass das nicht einfach geht. In der Nachbesprechung steht, wo die Übertragung trägt, bei Servern und Menschen, und wo nicht. Gimpels Lizenzbeispiel sortiert nach Herkunft, Prainsack nach öffentlichem Wert.
+
 ---
 
 ## Weiterdenken

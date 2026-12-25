@@ -80,6 +80,7 @@ Seine Allianz trägt dabei zwei Spannungen in sich. Im [Vorstand](https://smarta
 - [[DenkerVita/Carsten Jung]] — Konés „nützlichste KI“ und Jungs AI Directionism teilen die Annahme, dass sich die Richtung der Technik politisch lenken lässt. Offen bleibt, ob das nur Staaten mit großen Budgets können oder auch jene, die ihre Infrastruktur einkaufen müssen.
 - [[DenkerVita/Francesca Bria]] — Beide wehren sich gegen Daten als Rohstoff, aus dem anderswo der Wert entsteht. Im Weg unterscheiden sie sich: Bria will Daten als Gemeingut und öffentliches Geld für einen EuroStack, Koné verlangt „meaningful control over the terms“ und ausdrücklich nicht, dass jedes Kabel dem Staat gehört.
 - [[DenkerVita/Nicole Buettner|Nicole Büttner]] und [[DenkerVita/Pascal Kaufmann]] — Die europäische Hälfte derselben Frage. Koné eröffnet mit Europas Abhängigkeit, rund 80 Prozent seiner Technologien kämen von außen; Kaufmann schätzt die Abhängigkeit von amerikanischer Technik auf über 90 Prozent. Für Büttner heißt Souveränität, vom Tisch aufstehen zu können, weil es eine Alternative gibt.
+- [[DenkerVita/Lea Gimpel|Lea Gimpel]] — Gimpel leitete bei der GIZ das KI-Vorhaben FAIR Forward mit, das 2021 am KI-Leitfaden von Smart Africa mitarbeitete. Mit der Lizenz NOODL wirbt sie für einen Weg, afrikanische Sprachdaten zu teilen, ohne sie zu verschenken. Eine persönliche Zusammenarbeit ist nicht belegt.
 
 ## Gedankenwelten-Notes
 - [[Zeitgeist/Lacina Kone — Afrikas digitale Souveraenitaet|Lacina Koné — Afrikas digitale Souveränität]]

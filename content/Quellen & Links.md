@@ -6,6 +6,17 @@ tags:
   - links
 ---
 
+## Lea Gimpel — Die große Einhegung (re:publica 26)
+
+| | |
+|---|---|
+| **Vortrag / Video** | [The Great Enclosure: Survival Tactics for the Digital Commons](https://www.youtube.com/watch?v=2Nut7CNVVcg) (re:publica 26, 20.05.2026, englisch, CC BY-SA 4.0) |
+| **Dazu** | [Rethinking Friction in the Age of AI](https://www.digitalpublicgoods.net/blog/rethinking-friction-in-the-age-of-ai) · [The DPG Defence Playbook](https://content.digitalpublicgoods.net/The_DPG_Defence_Playbook_90d076d138.pdf) |
+| **Daten** | [Wikimedia Foundation, Pageviews API](https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/all-projects/all-access/user/monthly/2022010100/2026120100) (eigene Grafik) |
+| **Notiz** | [[Zeitgeist/Lea Gimpel — Die grosse Einhegung]] |
+| **DenkerVita** | [[DenkerVita/Lea Gimpel]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Gimpel_The_Great_Enclosure_Transkript.txt` |
+
 ## Stefan Kühl — Wie aus Nationalsozialisten Demokraten wurden (2026)
 
 | | |

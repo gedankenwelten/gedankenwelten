@@ -296,6 +296,10 @@ Drei Parteien ziehen am selben Tag von X aus, und einige mit sehr vielen Followe
 
 O'Reilly erzählt vom Web als Geschenk, das Firmen abbauen wie eine Mine. Wähners Befund ergänzt ihn um die unbequeme Hälfte: Eine Allmende kippt auch, wenn niemand sie plündert.
 
+### → [[Zeitgeist/Lea Gimpel — Die grosse Einhegung#Reibung|Lea Gimpel — Die große Einhegung]]
+
+Gimpel empfiehlt offene Protokolle wie ActivityPub, damit die Nutzer entscheiden, wer hineindarf. Wähners Messung zeigt, wie ungleich sich diese Mitsprache verteilt. Dazu kommt bei ihr ein Trittbrettfahrer, der gar nichts beitragen kann: Bots spenden nicht.
+
 ---
 
 ## Weiterdenken

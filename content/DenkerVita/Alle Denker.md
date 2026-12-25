@@ -428,6 +428,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## G
 
+**[[DenkerVita/Lea Gimpel|Lea Gimpel]]** — Director of Policy und AI Lead der Digital Public Goods Alliance, zuvor Co-Leiterin von FAIR Forward (GIZ); sucht Regeln, die offenes Wissen vor der Ausbeutung durch KI schützen
+
 **[[DenkerVita/Anand Giridharadas|Anand Giridharadas]]** — Amerikanischer Journalist und Autor (*Winners Take All*, *The.Ink*); Kritik an den Reichen, die die Welt verbessern wollen, ohne etwas abzugeben
 
 **[[DenkerVita/Matthias Goldmann|Matthias Goldmann]]** — Völkerrechtler an der EBS Universität und am Max-Planck-Institut in Heidelberg; forscht zu Staatsschulden, Kolonialunrecht und Völkerrecht; These: Recht braucht einen Träger, und der neue Boden heißt Gleichheit zwischen den Staaten (*International Law of Equals*)

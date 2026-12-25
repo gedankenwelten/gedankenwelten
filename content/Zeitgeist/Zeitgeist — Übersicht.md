@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*482 Notes — automatisch generiert · nach Thema sortiert*
+*483 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -184,6 +184,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Kurz und Goerlitz — Palantir und die deutsche Polizei|Kurz & Görlitz — Palantir und die deutsche Polizei (re:publica 26)]] — Wer ein gestohlenes Fahrrad anzeigt, kann schon drin sein. Constanze Kurz und Franziska Görlitz zeigen, wie Palantir in deutsche Polizeien kam – ohne jede Evaluation.
 - [[Zeitgeist/Koerber-Stiftung — Wenn Debatten nach rechts kippen|Körber-Stiftung — Wenn Debatten nach rechts kippen]] — Mehr als die Hälfte der Befragten in Europa hat ein enges Bild davon, wer dazugehört. Je lauter es geweckt wird, desto öfter wird danach gewählt. Ein Abend darüber, wer weckt.
 - [[Zeitgeist/Laura Zoeckler — Buergerenergie und die Demokratisierung der Energiewende|Laura Zöckler — Bürgerenergie und die Demokratisierung der Energiewende]] — Eine Person, eine Stimme, egal wie viel sie einzahlt. Laura Zöckler zeigt, wie Genossenschaften die Energiewende in Bürgerhand halten – und wo sie an Grenzen stoßen.
+- [[Zeitgeist/Lea Gimpel — Die grosse Einhegung|Lea Gimpel — Die große Einhegung]] — Offenes Wissen wird nicht weniger, wenn man es liest. Aber die Server, die Geduld und die Leser, die etwas zurückgeben, werden es. Wie schützt man ein Gemeingut vor KI-Crawlern, ohne es einzuzäunen?
 - [[Zeitgeist/Levit, Hassoun, Volkmann — Reden wir noch oder canceln wir schon|Levit, Hassoun, Volkmann — Reden wir noch oder canceln wir schon?]] — Eine Palästinenserin, ein jüdischer Pianist und ein CDU-Abgeordneter reden über das Canceln, und mitten im Gespräch zeigt sich, wie schnell man selbst übereinander statt miteinander spricht.
 - [[Zeitgeist/Maja Goepel und Jagoda Marinic — Vertrauen, utopisch|Maja Göpel und Jagoda Marinić — Vertrauen, utopisch?]] — Vertrauen heißt, die Hand zu reichen, ohne zu wissen, ob man über den Tisch gezogen wird. Drei Runden fragen, woher es kommt, wer es verspielt und was die Angst daraus macht.
 - [[Zeitgeist/Maja Goepel — Mut zur Zukunft|Maja Göpel — Mut zur Zukunft]] — Kipppunkte entscheiden sich, solange offen ist, wohin es kippt. Maja Göpel liest den Kampf gegen „woke“ als Wunsch, wieder blind zu schalten, und nennt es mutig, ehrlich hinzusehen.

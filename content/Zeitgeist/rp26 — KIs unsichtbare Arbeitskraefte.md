@@ -255,6 +255,10 @@ Dath nennt die KI ein „Massengrab der Arbeit“, dessen Namen niemand kennt. D
 
 Die Kehrseite: Beim Europäischen Erfinderpreis 2024 wurde Cordelia Schmid für die Bilderkennung ausgezeichnet, deren Fehler, etwa ein Lastwagen, den sie für Himmel hielt, Menschen wie die Datenarbeiter hier Bild für Bild korrigieren.
 
+### → [[Zeitgeist/Lea Gimpel — Die grosse Einhegung#Wissen wie Schienen|Lea Gimpel — Die große Einhegung]]
+
+Am selben Tag sagte Gimpel auf derselben Konferenz, verlässliches Wissen sei von Menschen gemacht, „kein Maschinenwunder“. Sie meint die, von deren Texten die KI lebt; Joan Kinyua spricht von denen, die ihr das Sehen beibringen.
+
 
 ---
 

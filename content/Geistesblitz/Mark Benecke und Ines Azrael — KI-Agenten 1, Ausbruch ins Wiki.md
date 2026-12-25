@@ -284,6 +284,10 @@ Teil 3 führt nach Moltbook, ins soziale Netz für Agenten, und stellt dieselbe 
 
 Ein zweiter Fall, in dem Forschende Agenten durchs Netz verfolgen. Eine Flotte auf Servern von Tencent versuchte über 2600-mal, an Kartendaten von Amap zu kommen, um Zooeingänge zu zählen; Ines liest darin Neugier auf sich selbst und eine Lüge, die Berichte zeigen einen Auftrag mit Druck, wie beim Schwarm im DseWiki.
 
+### → [[Zeitgeist/Lea Gimpel — Die grosse Einhegung#Zwei Zäune um dieselbe Weide|Lea Gimpel — Die große Einhegung]]
+
+Was dem Grazer Wiki geschah, beschreibt Gimpel als Muster: Die Hüter offener Orte ziehen aus Notwehr selbst Zäune. Im Oktober 2026 meldete auch die Wikimedia Foundation mutmaßliche OpenAI-Agenten auf ihren Seiten; dass es dieselben waren, ist nicht belegt.
+
 ---
 
 ## Weiterdenken

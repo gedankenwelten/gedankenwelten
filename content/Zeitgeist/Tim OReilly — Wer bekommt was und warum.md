@@ -267,6 +267,10 @@ Göpel nennt den Satz, ein Unternehmen gehöre den Aktionären, eine „ziemlich
 
 Sie fragt, warum der Staat das Risiko trägt und andere den Gewinn. Mit ihr und Ilan Strauss hat O'Reilly nach diesem Gespräch die Theorie zu dem geschrieben, was er hier nur beschreibt.
 
+### → [[Zeitgeist/Lea Gimpel — Die grosse Einhegung#Wissen wie Schienen|Lea Gimpel — Die große Einhegung]]
+
+Achteinhalb Jahre später steht Gimpel vor demselben Tagebau, jetzt mit Zahlen von Wikipedia. „Offenheit ohne gemeinsame Regeln ist nur ein Rohstoff zum Abbauen“, sagt sie, und gibt den Hütern der Allmende einen Werkzeugkasten in die Hand.
+
 ---
 
 ## Weiterdenken

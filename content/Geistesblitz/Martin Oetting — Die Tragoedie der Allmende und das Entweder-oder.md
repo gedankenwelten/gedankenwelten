@@ -333,6 +333,10 @@ Ein Stück Land zwischen Markt und Staat, an dem man die Mühe sehen kann: Der B
 
 Der offene Zugang, vom Fahrrad aus gesehen: Auf einer Hochebene in Bosnien suchen zwei Weltreisende einen Zeltplatz und finden eine Müllhalde. Was niemandem gehöre, da liege Müll drauf, heißt es im Video. Dass darin Oettings Unterschied zwischen Niemandsland und Allmende steckt, ist unsere Lesart.
 
+### → [[Zeitgeist/Lea Gimpel — Die grosse Einhegung#Acht Regeln für eine Weide aus Daten|Lea Gimpel — Die große Einhegung]]
+
+Noch eine Weide ohne Nachbarn, so unsere Lesart: Gimpel überträgt Ostroms Regeln auf offene Daten. Bauer Kunze ließ sich vom Gerede bremsen, ein Crawler mit falschem Namen lässt sich davon nicht bremsen.
+
 ---
 
 ## Weiterdenken
