@@ -270,4 +270,8 @@ Die römische Genossenschaft Coraggio, die Shiva 2013 nach deren Angabe als „R
 
 Bei Shiva zieht das Bruttoinlandsprodukt die Grenze, bei Sadie Alexander schon 1930 der Preis: Was zu Hause getan wird, gilt als „wertlos“ wie Luft und Wasser. Shiva verteidigt, was draußen liegt, Alexander wollte die Frauen auf die andere Seite holen.
 
+### → [[Stiglitz und Sheng — Wer schreibt die Regeln der Globalisierung|Stiglitz und Sheng — Wer schreibt die Regeln der Globalisierung?]]
+
+Patentregeln, an Medikamenten erzählt: Joseph Stiglitz sagt, sie hätten die Gewinne der Pharmafirmen erhöht, auf Kosten der Kranken. Die Note verfolgt, was in der Pandemie aus dem Versuch wurde, sie auszusetzen.
+
 ---

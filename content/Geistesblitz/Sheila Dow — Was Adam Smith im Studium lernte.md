@@ -204,6 +204,10 @@ So sieht aus, was Dow Hoffnung macht: Euler sprach 2021 in einer Ringvorlesung, 
 
 Auch der Philosoph Markus Gabriel stellt Smiths *sympathy* in den Mittelpunkt und liest die unsichtbare Hand als menschliche Freiheit. Das ist seine eigene Deutung. Dow bleibt beim Handfesten: beim Angebot, das der andere annehmbar finden muss.
 
+### → [[Stiglitz und Sheng — Wer schreibt die Regeln der Globalisierung|Stiglitz und Sheng — Wer schreibt die Regeln der Globalisierung?]]
+
+Joseph Stiglitz erhebt einen verwandten Vorwurf für die Gegenwart: Die Ökonomie habe die Risiken des Freihandels gekannt, und die Politik habe sie nicht erwähnt. Bei Dow lässt sich nachlesen, dass schon Smith Ausnahmen machte.
+
 ---
 
 ## Weiterdenken

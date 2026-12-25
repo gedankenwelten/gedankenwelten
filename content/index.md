@@ -44,7 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Digitale Souveränität ist das Recht, die Systeme zu gestalten, die uns gestalten. Lacina Koné baut dafür an Afrikas digitalem Markt und fragt Europa, ob es mitbauen will.
 
-> → *64 weitere in* [[Zeitgeist]]
+> → *65 weitere in* [[Zeitgeist]]
 
 ### Denker
 

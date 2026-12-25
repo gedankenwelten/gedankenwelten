@@ -3,6 +3,12 @@ title: Known Speakers — DenkerVita Index
 tags: [meta]
 ---
 
+## Joseph Stiglitz
+**Status:** ✓ Vollanalyse → [[DenkerVita/Joseph Stiglitz]]
+
+## Andrew Sheng
+**Status:** ✓ Vollanalyse → [[DenkerVita/Andrew Sheng]]
+
 ## Omer Bartov
 **Status:** ✓ Vollanalyse → [[DenkerVita/Omer Bartov]]
 

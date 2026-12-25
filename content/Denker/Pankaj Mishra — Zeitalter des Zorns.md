@@ -264,6 +264,10 @@ Emcke liest das Ressentiment mit Cynthia Fleury als Kränkung, die sich selbst w
 
 Heinz Bude beschreibt im Kleinen, was Mishra in der Weltgeschichte sieht: Das Versprechen der Gleichheit bringt den Vergleich hervor, der wehtut. Bei ihm geht es um eine Eigentumswohnung und um den Osten Deutschlands.
 
+### → [[Stiglitz und Sheng — Wer schreibt die Regeln der Globalisierung|Stiglitz und Sheng — Wer schreibt die Regeln der Globalisierung?]]
+
+Dort steht die Zahl, der Mishra misstraut, mit dem, was die Forschung zum Handel dazu sagt. Andrew Sheng erklärt den Zorn mit der Angst um den Arbeitsplatz, Mishra mit einem Versprechen, das viel älter ist als die jüngste Globalisierung.
+
 ---
 
 ## Weiterdenken

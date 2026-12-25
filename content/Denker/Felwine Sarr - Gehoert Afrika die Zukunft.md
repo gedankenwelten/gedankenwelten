@@ -283,6 +283,10 @@ Sarrs Hysterese-Begriff im Kleinformat: Ein Stigma aus den Dreißigern hält Elt
 
 Byanyima, 2018 Chefin von Oxfam International, fragt nach dem Geld für den eigenen Weg: Was den Staaten Afrikas an Steuern entgeht, müssen sie sich leihen oder schenken lassen. Sarrs Misstrauen gegen das Wort „Entwicklung“ teilt sie im Video nicht, das Ziel der Selbstbestimmung schon (unsere Einordnung).
 
+### → [[Stiglitz und Sheng — Wer schreibt die Regeln der Globalisierung|Stiglitz und Sheng — Wer schreibt die Regeln der Globalisierung?]]
+
+Auch der Ökonom Andrew Sheng aus Hongkong will weg von der Hilfe aus Mitleid, weil sie auf Dauer womöglich nicht zu bezahlen sei. Sarrs Grund ist ein anderer, ihm geht es darum, wer handelt.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

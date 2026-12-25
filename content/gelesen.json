@@ -5,8 +5,8 @@
  "pfade": [
   {
    "pfad": "/DenkerVita/Hans-Maggi",
-   "leser": 244,
-   "aufrufe": 276
+   "leser": 245,
+   "aufrufe": 277
   },
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
@@ -355,8 +355,8 @@
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
-     "leser": 8,
-     "aufrufe": 11
+     "leser": 7,
+     "aufrufe": 10
     },
     {
      "pfad": "/Geistesblitz/Judith-Mangelsdorf-Flourishing-und-Mattering",
@@ -470,6 +470,11 @@
     },
     {
      "pfad": "/DenkerVita/Anat-Saragusti",
+     "leser": 2,
+     "aufrufe": 2
+    },
+    {
+     "pfad": "/DenkerVita/Annette-Kehnel",
      "leser": 2,
      "aufrufe": 2
     },
@@ -602,11 +607,6 @@
      "pfad": "/Geistesblitz/Anke-Graness-Denken-in-Beziehungen",
      "leser": 1,
      "aufrufe": 2
-    },
-    {
-     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Mai-2026",
-     "leser": 1,
-     "aufrufe": 2
     }
    ]
   },
@@ -615,8 +615,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 244,
-     "aufrufe": 276
+     "leser": 245,
+     "aufrufe": 277
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -925,8 +925,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 363,
-     "aufrufe": 403
+     "leser": 364,
+     "aufrufe": 404
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1230,8 +1230,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 363,
-     "aufrufe": 403
+     "leser": 364,
+     "aufrufe": 404
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1530,8 +1530,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 199,
-     "aufrufe": 199
+     "leser": 200,
+     "aufrufe": 200
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",

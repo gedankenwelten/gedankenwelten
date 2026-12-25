@@ -244,6 +244,10 @@ Morins Schubladen in der Botanik: Eine Pflanzenform, die auf mehreren Bergen una
 
 Wie Adorno sich den Umgang mit Massenkultur in der Schule vorstellte, steht in seinem letzten Gespräch mit Hellmut Becker: gemeinsam ins Kino, den Schlager zerlegen, das Schlechte „madig machen“. Das kommt der Haltung nahe, die Morin den Intellektuellen vorhält.
 
+### → [[Stiglitz und Sheng — Wer schreibt die Regeln der Globalisierung|Stiglitz und Sheng — Wer schreibt die Regeln der Globalisierung?]]
+
+Andrew Sheng, früher Leiter der Hongkonger Börsenaufsicht, sagt über die Ökonomie, was Morin über das Denken sagt: Sie habe das Wichtige weggelassen und den Menschen zur Maschine gemacht. Die Parallele ziehen wir.
+
 ---
 
 ## Weiterdenken

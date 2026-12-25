@@ -283,6 +283,10 @@ Goldmann sagte im Mai, man müsse auf das Myanmar-Urteil warten. Ambos hat es ge
 
 Goldmanns Bumerang ist auch Jungs Schluss: Wer Doppelstandards im eigenen Land fürchtet, müsse sie schon draußen bekämpfen.
 
+### → [[Stiglitz und Sheng — Wer schreibt die Regeln der Globalisierung|Stiglitz und Sheng — Wer schreibt die Regeln der Globalisierung?]]
+
+Der Ökonom Joseph Stiglitz erzählt den Teil davor: Die Regeln der Globalisierung seien im Interesse der Konzerne geschrieben worden. Heute will er sie notfalls ohne die USA neu bauen, was Goldmanns Bündnis der Übrigen nahekommt, so unsere Lesart.
+
 ---
 
 ## Weiterdenken

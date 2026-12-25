@@ -275,6 +275,10 @@ Fünf Monate nach diesem Film saß Byanyima in Davos auf demselben Podium wie de
 
 Ein historischer Fall zu Byanyimas Warnung: Die Medici wurden erst reich und dann Herren von Florenz. Dass zu viel Ungleichheit eine Gesellschaft irgendwann zerbricht, lässt sich nach den Funden der Archäologie allerdings nicht als Regel sagen.
 
+### → [[Stiglitz und Sheng — Wer schreibt die Regeln der Globalisierung|Stiglitz und Sheng — Wer schreibt die Regeln der Globalisierung?]]
+
+Zwei Ökonomen aus derselben Kommission, im selben Jahr beim selben Institut veröffentlicht. Joseph Stiglitz sagt wie Byanyima, dass Konzerne an den Regeln mitschrieben, und zeigt es an Patenten; Andrew Sheng sucht für arme Länder ein Modell ohne Almosen und nennt keines.
+
 ---
 
 ## Weiterdenken

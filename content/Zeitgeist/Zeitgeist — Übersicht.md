@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*479 Notes — automatisch generiert · nach Thema sortiert*
+*480 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -366,6 +366,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/ARD-Korrespondentinnen — Schrumpfende Spielraeume|Schrumpfende Spielräume — Vier ARD-Korrespondentinnen berichten]] — Die Polizei in Peking weiß, in welchem Café man sitzt, und nach Gaza kommt man nur mit der Armee. Vier Korrespondentinnen erzählen, wie es ist, über etwas zu berichten, das man nicht sehen soll.
 - [[Zeitgeist/Staiy — News: Die Regierung zockt euch ab (02.04.2026)|Staiy — News: Die Regierung zockt euch ab (02.04.2026)]] — Geringverdiener minus 200 Euro, Millionäre plus 14.000: Staiy rechnet die Steuerpläne nach und fragt, wen die Regierung entlastet. Dazu Trumps Zollbilanz und ein Urteil gegen Jacques Tilly.
 - [[Zeitgeist/Sternstunde Philosophie — Der Iran-Krieg und die Geopolitik der Gegenwart|Sternstunde Philosophie — Der Iran-Krieg und die Geopolitik der Gegenwart]] — Ein grausames Regime und ein Angriff, der das Völkerrecht bricht: Für Cyrus Schayegh und Kamran Safiarian ist beides wahr. Offen bleibt, ob man mit diesem Regime noch reden darf.
+- [[Zeitgeist/Stiglitz und Sheng — Wer schreibt die Regeln der Globalisierung|Stiglitz und Sheng — Wer schreibt die Regeln der Globalisierung?]] — Der eine sucht die Schuld bei denen, die die Regeln schrieben, der andere bei der Brille, durch die alle schauten. Zwei Ökonomen über die Globalisierung, acht Jahre später nachgelesen.
 - [[Zeitgeist/Susanne Weigelin-Schwiedrzik — China in den Krieg treiben|Susanne Weigelin-Schwiedrzik — Amerikas Plan, China in den Krieg zu treiben]] — Zwei Supermächte lächeln in Washington und rüsten dahinter für einen Konflikt, den keine überleben würde. Seltene Erden gegen Chips, Beiboot Europa.
 - [[Zeitgeist/Susanne Weigelin-Schwiedrzik — Chinas Neuordnung der Welt|Susanne Weigelin-Schwiedrzik — Chinas Neuordnung der Welt]] — Eine Sinologin dreht die Kamera um und schaut von Peking aus auf uns — und was sie dort findet, ist eine Führung, deren größte Angst dem eigenen Land gilt.
 - [[Zeitgeist/taz Reingehen — ICE-Razzia Hyundai und ein Jahr Schwarz-Rot|taz Reingehen — ICE-Razzia Hyundai und ein Jahr Schwarz-Rot]] — Eine Razzia in Georgia ging um die Welt, in der Bar nebenan redet man über Mieten. Dazu ein Jahr Schwarz-Rot, über das in den Ministerien kaum jemand offen reden will.

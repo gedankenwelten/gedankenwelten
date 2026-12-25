@@ -190,7 +190,7 @@ Globale Dimension des Minijob-Prinzips: Hier der Minijobber in Altersarmut, dort
 
 ### → [[Jung und Naiv — 1 Jahr Kanzler Merz|Jung & Naiv — 1 Jahr Kanzler Merz]]
 
-Minijobs als Mikrobeispiel für Herrmanns Makro-Diagnose: "Oben wird gegeben, unten wird genommen." CDU verteidigt das Minijob-System gegen IAB/ifo/OECD-Konsens — dieselbe Struktur wie bei der Steuerreform.
+Minijobs als Mikrobeispiel für die Diagnose, die Tilo Jung dort auf einen Satz bringt: "Oben wird gegeben, unten wird genommen." CDU verteidigt das Minijob-System gegen IAB/ifo/OECD-Konsens — dieselbe Struktur wie bei der Steuerreform.
 
 ### → [[Der Dara — Merz 72-Stunden-Arbeitswoche]]
 
@@ -203,3 +203,6 @@ Strukturell dasselbe Sparparadox auf einer anderen Zeitachse: Minijobs erzeugen 
 ### → [[Zeitgeist/Maja Goepel und Enzo Weber — Fachkraefte NEU DENKEN|Maja Göpel und Enzo Weber — Fachkräfte NEU DENKEN]]
 
 Der IAB-Forscher Enzo Weber nennt den steuerfreien Minijob als einen der Gründe, warum Frauen in den Dreißigern beruflich „die zweite Geige“ spielen und dort bleiben.
+
+> [!note] Korrekturnotiz, 25.12.2026
+> In den Verbindungen stand „Oben wird gegeben, unten wird genommen“ als Satz von Ulrike Herrmann. Er stammt von Tilo Jung, der damit bei Jung & Naiv zu Albrecht von Lucke überleitet (Transkript, ▶ 7:41).

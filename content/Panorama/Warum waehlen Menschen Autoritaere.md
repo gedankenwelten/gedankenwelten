@@ -86,8 +86,9 @@ Ein Milieu kommt in der Debatte selten vor, die Inhaber kleiner Firmen. In viele
 - **[[DW Reporter — AfD und rechte Influencer in Sachsen-Anhalt#Was fehlt, ist nicht das Brot|Querfurt]]:** Die Clique hat Arbeit, die Arbeitslosigkeit hat sich mehr als halbiert; was fehlt, sind Jugendclub, Arzt und Anerkennung.
 - **[[Zeitgeist/Justus Bender — Deutschland 2033#Warum gute Politik nichts nützen soll|Justus Bender]]:** Geld ist es nicht. Die AfD sammle Menschen, die Ordnung lieben und zur Angst neigen, und sie wollten gesehen werden und sich rächen; ob sie wirklich ängstlicher sind als andere, darin widersprechen sich die Studien.
 
-<details><summary>Weitere Stimmen (27)</summary>
+<details><summary>Weitere Stimmen (28)</summary>
 
+- **[[Zeitgeist/Stiglitz und Sheng — Wer schreibt die Regeln der Globalisierung#Ein Flugzeug, das nie landet|Andrew Sheng]]** (2018): *„Es ist die Unsicherheit um den Arbeitsplatz, die den Populismus geschaffen hat“*; die alte Theorie habe die Ungleichheit übersehen, und der Rückstoß kam in der Wahlkabine.
 - **[[Zeitgeist/Andreas Speit — Autoritaere Rebellion#Sie rebellieren, und mehr nicht|Andreas Speit]]:** Viele seien *„unglaublich antiautoritär“* und wendeten sich doch *„autoritären Optionen“* zu; die einen suchten eine neue Autorität, die anderen erkennten nur noch sich selbst an.
 - **[[Zeitgeist/Thomas Biebricher — Rechtspopulismus als Klassenprojekt#Nach Gutsherrenart|Thomas Biebricher]]** (Jacobin): Man müsse auch auf die Angebotsseite schauen. Mancher Inhaber eines kleinen Betriebs erkenne sich vielleicht im Unternehmer-Politiker wieder, der gegen Vorschriften wettert und durchregieren will.
 - **[[Denker/Nina Banks — Sadie Alexander#Der selbsternannte Messias|Sadie Alexander]]** (1939 und 1945, wiedergegeben von Nina Banks): Wer um seine Arbeit fürchtet, fürchtet den Nachbarn und verkauft die Freiheit an einen selbsternannten Messias; helfen würde Arbeit für alle. Banks sieht das 2016 bestätigt *(die Forschung ist sich darüber nicht einig)*.
@@ -444,6 +445,7 @@ Auf der großen Bühne sieht der Gegenschlag so aus. Der Anteil der Menschen, di
 
 | Datum | Note | Vertieft |
 |---|---|---|
+| 25.12.2026 | [[Zeitgeist/Stiglitz und Sheng — Wer schreibt die Regeln der Globalisierung#Hat der Freihandel geholfen oder geschadet?\|Stiglitz und Sheng — Wer schreibt die Regeln der Globalisierung?]] | Materieller Kern oder Einstellung? Was dem China-Schock vorausging: Freihandel und Wachstum (Irwin 2024), Weltmarkt und Armut (Goldberg & Reed 2020), Folgen in den USA nach zwanzig Jahren (Autor, Dorn & Hanson 2021) gegen neue Stellen anderswo (Bloom u. a. 2024) · Sheng als Stimme |
 | 25.12.2026 | [[Zeitgeist/Doerre - Klassen Kapitalismus und Demokratie#Macht Mitreden im Betrieb demokratischer?\|Klaus Dörre — Klassen, Kapitalismus & Demokratie]] | Was holt Wähler zurück? Betriebsrat und politische Neigung: weniger NPD, DVU, Republikaner, kein Zusammenhang bei der AfD (Jirjahn & Le 2023, 2024), Mitbestimmung wirtschaftlich (Jäger, Noy & Schoefer 2022) |
 | 25.12.2026 | [[Zeitgeist/Koerber-Stiftung — Wenn Debatten nach rechts kippen#Umgestimmt oder geweckt?\|Körber-Stiftung — Wenn Debatten nach rechts kippen]] | Was holt Wähler zurück? Wecken statt umstimmen: Kustov u. a. 2021, May & Czymara 2024, May 2025 · neue Stimmen May und Hillje |
 | 24.12.2026 | [[Zeitgeist/Thomas Biebricher — Rechtspopulismus als Klassenprojekt#Warum rückt der kleine Laden nach rechts?\|Thomas Biebricher — Rechtspopulismus als Klassenprojekt]] | Materieller Kern: Inhaber kleiner Firmen (Malhotra, Margalit & Shi 2025), Marktmacht der Konzerne (Crescioli & Van Overbeke 2026), Selbständige und AfD 2025 · Biebricher als Stimme |

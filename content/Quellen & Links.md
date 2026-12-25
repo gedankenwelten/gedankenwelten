@@ -6,6 +6,14 @@ tags:
   - links
 ---
 
+## Joseph Stiglitz und Andrew Sheng — Die Regeln der Globalisierung
+
+| | |
+|---|---|
+| **Videos** | [How to Rewrite the Rules of Globalization](https://www.youtube.com/watch?v=Gsq4o3KY9sE) (INET, 10.01.2018) · [Making Sense of Globalization in the 21st Century](https://www.youtube.com/watch?v=ZY6RpD6yaAs) (INET, 13.06.2018) |
+| **Notiz** | [[Zeitgeist/Stiglitz und Sheng — Wer schreibt die Regeln der Globalisierung\|Stiglitz und Sheng — Wer schreibt die Regeln der Globalisierung?]] |
+| **Transkripte** | `Gedankenwelten/Transkripte/Stiglitz_RulesGlobalization_Transkript.txt` · `Gedankenwelten/Transkripte/Sheng_MakingSenseGlobalization_Transkript.txt` |
+
 ## Tim O'Reilly — Wer bekommt was, und warum? (2017)
 
 | | |

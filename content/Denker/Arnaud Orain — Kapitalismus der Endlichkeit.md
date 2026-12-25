@@ -358,6 +358,10 @@ Der Völkerrechtler beschreibt denselben Umschwung vom Recht her. Bei Orain ende
 
 Orain liest den Zugriff als Zeichen von Schwäche. Mazzucato wirft Trumps Firmenanteilen vor, abzuschöpfen, ohne etwas zu erschaffen. Zusammen gelesen, so unsere Brücke, ergibt das einen Staat, der nimmt, weil ihm der Plan für das Nächste fehlt.
 
+### → [[Stiglitz und Sheng — Wer schreibt die Regeln der Globalisierung|Stiglitz und Sheng — Wer schreibt die Regeln der Globalisierung?]]
+
+Joseph Stiglitz und der frühere Hongkonger Finanzaufseher Andrew Sheng erklären das Ende derselben offenen Phase anders: der eine mit Konzernen, für die die Regeln geschrieben wurden, der andere mit einer Theorie, die den Menschen zur Maschine machte. Knappe Rohstoffe als Ursache nennt in den beiden Filmen keiner.
+
 ---
 
 ## Weiterdenken
