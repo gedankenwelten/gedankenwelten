@@ -2758,7 +2758,7 @@ tags:
 | **Notiz** | [[Hans Maggi — Sokotra]] |
 | **DenkerVita** | [[DenkerVita/Hans Maggi]] |
 | **Kanal** | [Hans Maggi (YouTube)](https://www.youtube.com/channel/UCPR1tzTGQV2Unxsrr4XuLQg) — Reise-/Fahrrad-Weltreise, Projekt „Rückenwind" |
-| **Transkripte** | `Gedankenwelten/Transkripte/HansMaggi_Jemen_1_KulturSchock_Transkript.txt` · `…_2_Sokotra_…` · `…_3_Hoehlenmensch_…` |
+| **Transkripte** | `Gedankenwelten/Transkripte/HansMaggi_Jemen_1_KulturSchock_Transkript.txt` · `…_2_Sokotra_…` · `…_3_Hoehlenmensch_…` · Untertitel im Bild: `HansMaggi_Jemen_Untertitel.txt` |
 
 ## Hans Maggi — Aufbruch und Alpen (Rückenwind, Etappe 1)
 

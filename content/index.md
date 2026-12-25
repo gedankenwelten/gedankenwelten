@@ -94,6 +94,30 @@ Die Gedankenwelten (luc)
 
 > → *18 weitere in* [[Geistesblitz]]
 
+### Kultur
+
+> **25.12.** — [[Kultur/Hans Maggi — Sokotra|Hans Maggi — Sokotra]]
+>
+> Allein mit dem Rad über eine Insel am Rand des Krieges: Kinder, die rennen, ein Berg ohne Wasser, eine Ziege im Arm und ein Mann von vierundsechzig Jahren, der in seiner Höhle den ganzen Tag singt.
+
+> **24.12.** — [[Kultur/DW — Mariupol, neue Fassaden, alte Angst|DW — Mariupol: Neue Fassaden, alte Angst]]
+>
+> Von weitem sehen die Häuser gewöhnlich aus, von nahem scheint der Himmel hindurch. Eine Russin fährt Monat für Monat in das besetzte Mariupol und erzählt, wen sie dort im Auto hat.
+
+> **23.12.** — [[Kultur/ARTE Re — Junge Franzosen uebernehmen alte Hoefe|ARTE Re — Junge Franzosen übernehmen alte Höfe]]
+>
+> Ein Bauer hat keine Kinder, die den Hof wollen, zwei junge Leute haben keinen Hof. Im Aveyron finden sie zusammen, und dann kommt die Bank. Wem gehört das Land, von dem alle essen?
+
+> **23.12.** — [[Kultur/ARTE Re — Ein Dorf laesst seine Alten nicht im Stich|ARTE Re — Ein Dorf lässt seine Alten nicht im Stich]]
+>
+> Herminia ist 84 und hat keine Zeit. In Pescueza, einem Dorf mit rund 150 Leuten, sollen die Alten bleiben können, solange es irgend geht. Was es braucht, damit am Tisch niemand fehlt.
+
+> **23.12.** — [[Kultur/ARTE Re — Italiens neue Landwirte|ARTE Re — Italiens neue Landwirte]]
+>
+> Zwei Freunde aus einer Karosseriewerkstatt räumen Brombeeren aus einem Hang bei Genua, ein Anthropologe streitet in Rom um 22 Hektar. Keiner von ihnen hat einen Hof geerbt, und reich wird auch keiner.
+
+> → *6 weitere in* [[Kultur]]
+
 ### Panorama
 
 > **25.12.** — [[Panorama/Wie viel Ueberwachung vertraegt die Freiheit|Wie viel Überwachung verträgt die Freiheit?]]
@@ -141,30 +165,6 @@ Die Gedankenwelten (luc)
 > Ungarn und Serbien haben ihre Autoritären abgewählt, Brasilien hat ihre Rückkehr knapp verhindert. Der leichtere Teil ist geschafft. Gelingt der Rückbau, ohne das Werkzeug des Vorgängers?
 
 > → *3 weitere in* [[Spuren]]
-
-### Kultur
-
-> **24.12.** — [[Kultur/DW — Mariupol, neue Fassaden, alte Angst|DW — Mariupol: Neue Fassaden, alte Angst]]
->
-> Von weitem sehen die Häuser gewöhnlich aus, von nahem scheint der Himmel hindurch. Eine Russin fährt Monat für Monat in das besetzte Mariupol und erzählt, wen sie dort im Auto hat.
-
-> **23.12.** — [[Kultur/ARTE Re — Junge Franzosen uebernehmen alte Hoefe|ARTE Re — Junge Franzosen übernehmen alte Höfe]]
->
-> Ein Bauer hat keine Kinder, die den Hof wollen, zwei junge Leute haben keinen Hof. Im Aveyron finden sie zusammen, und dann kommt die Bank. Wem gehört das Land, von dem alle essen?
-
-> **23.12.** — [[Kultur/ARTE Re — Ein Dorf laesst seine Alten nicht im Stich|ARTE Re — Ein Dorf lässt seine Alten nicht im Stich]]
->
-> Herminia ist 84 und hat keine Zeit. In Pescueza, einem Dorf mit rund 150 Leuten, sollen die Alten bleiben können, solange es irgend geht. Was es braucht, damit am Tisch niemand fehlt.
-
-> **23.12.** — [[Kultur/ARTE Re — Italiens neue Landwirte|ARTE Re — Italiens neue Landwirte]]
->
-> Zwei Freunde aus einer Karosseriewerkstatt räumen Brombeeren aus einem Hang bei Genua, ein Anthropologe streitet in Rom um 22 Hektar. Keiner von ihnen hat einen Hof geerbt, und reich wird auch keiner.
-
-> **23.12.** — [[Kultur/hr — Solidarisch kochen in der Ada-Kantine|hr — Solidarisch kochen in der Ada-Kantine]]
->
-> In Frankfurt kochen Freiwillige aus gerettetem Gemüse für alle, die kommen, und bringen ihnen das Essen an den Tisch. Eine Reporterin hilft sieben Tage mit und lernt, wer hier wen satt macht.
-
-> → *5 weitere in* [[Kultur]]
 
 ### Gedanken
 

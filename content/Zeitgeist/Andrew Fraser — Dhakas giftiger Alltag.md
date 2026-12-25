@@ -274,7 +274,7 @@ Auch dort steht der Smog über der Stadt und kommt aus demselben Ofen wie die Ge
 
 ### → [[Hans Maggi — Sokotra]]
 
-Zwei Reise-YouTuber, zwei entgegengesetzte Schieflagen des Blicks. Maggi sieht auf Sokotra zufriedene Menschen und gibt zu, dass sein Bild verzerrt sein muss, weil er der exotische Gast ist. Fraser beginnt mit einer Rangliste der Giftigkeit und kommt erst im Lauf des Films bei den Menschen an. Auch auf Sokotra liegt Plastik an jedem Strand, und Leute trinken die letzten Tropfen aus weggeworfenen Flaschen. Zusammen zeigen die beiden Filme, wie sehr das Gelingen wie das Elend am Blick des Besuchers hängt, so unsere Einordnung.
+Zwei Reise-YouTuber, zwei entgegengesetzte Schieflagen des Blicks. Maggi sieht auf Sokotra zufriedene Menschen und gibt zu, dass sein Bild verzerrt sein muss, weil er der exotische Gast ist. Fraser beginnt mit einer Rangliste der Giftigkeit und kommt erst im Lauf des Films bei den Menschen an. Auch auf Sokotra klagt Maggi über den Plastikmüll, und Leute trinken die letzten Tropfen aus weggeworfenen Flaschen. Zusammen zeigen die beiden Filme, wie sehr das Gelingen wie das Elend am Blick des Besuchers hängt, so unsere Einordnung.
 
 ### → [[Karim El-Gawhary — Subjekte ihrer eigenen Geschichte]]
 

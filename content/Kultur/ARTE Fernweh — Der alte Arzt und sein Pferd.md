@@ -292,7 +292,7 @@ In Südafrika fährt ein Krankenhaus auf Schienen zu denen, die keinen Arzt habe
 
 ### → [[Kultur/Hans Maggi — Sokotra#Dritter Teil — Der Höhlenmensch|Hans Maggi — Sokotra]]
 
-Abdullah lebt allein in der Höhle, in der er geboren ist, und auf die Frage, warum er geblieben sei, sagt er *Because I like it*. Irakli braucht für dieselbe Frage viele Sätze: das Erbe, die Söhne, die Kranken, Gott. Vielleicht stimmen sie alle. Vielleicht steht hinter ihnen auch der kurze von Sokotra.
+Abdullah lebt allein in der Höhle, in der er geboren ist, und auf die Frage, warum er geblieben sei, sagt er *Because I like the nature*. Seine Familie wohnt in der Stadt nebenan. Irakli braucht für dieselbe Frage viele Sätze: das Erbe, die Söhne, die Kranken, Gott. Vielleicht stimmen sie alle. Vielleicht steht hinter ihnen auch der kurze von Sokotra.
 
 ### → [[Xiang Biao — Das Nahe ist verschwunden#Den Nachbarn kann man nicht wegziehen|Xiang Biao — Das Nahe ist verschwunden]]
 
