@@ -152,7 +152,7 @@ Und umgekehrt: Was hält es zusammen? Die Forschung zur Integration beschreibt e
 
 <details><summary>Weitere Stimmen (1)</summary>
 
-- **[[auslandsjournal — Putins Zielscheibe Europa#Bischkek — das Gegenbild|Elmar Theveßen]]:** Die Autokraten helfen einander, während die USA sich und den Westen schwächen, und China ist *„mit hoher Wahrscheinlichkeit der lachende Dritte“* — Eigendorf hält dagegen, Peking stütze Moskau nur, solange es billig ist.
+- **[[auslandsjournal — Putins Zielscheibe Europa#Bischkek — das Gegenbild|Elmar Theveßen]]:** Die Autokraten helfen einander, während die USA sich und den Westen schwächen, und China ist *„mit hoher Wahrscheinlichkeit der lachende Dritte“* — ohne dass Peking Moskau lange über Wasser halten wolle, darin sind er und Eigendorf sich einig.
 
 </details>
 

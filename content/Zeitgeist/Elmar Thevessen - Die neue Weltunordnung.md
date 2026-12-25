@@ -123,8 +123,8 @@ Die Fragerunde (ab [▶ 76:08](https://www.youtube.com/watch?v=u08t-GOQp0I&t=456
 - **Muss 2028 ein ebenso radikaler Rückbau kommen — Supreme Court auf 13 Richter aufstocken, Strafverfolgung der Regierung?** — Theveßens klarste Warnung: Der größte Fehler der Demokraten wäre Vergeltung. Manche der 16 Monate hätten echte Anliegen enttäuschter Menschen adressiert; man müsse „Politik auch für die machen, die dreimal Donald Trump gewählt haben“. Der erhobene Zeigefinger moralischer Überlegenheit habe die Demokraten die Macht gekostet — nicht weil Klimaschutz und Minderheitenrechte falsch wären, sondern weil der Eindruck entstand, sie seien wichtiger als der American Dream für alle.
 - **Was wollen Thiel und Trump eigentlich?** — Trump wolle nur Macht („Psychologen sagen, das ist bösartiger Narzissmus“). Thiel, Vance' Mentor, und seine Bewegung glaubten dagegen an den Staat als Startup mit starkem CEO, einziges Kriterium: Produktivität. Curtis Yarvin, „der Prophet dieser Bewegung“, habe für die Unproduktiven vorgeschlagen, sie „in Biodiesel zu verwandeln“ — als Scherz deklariert, gefolgt vom ernsten Vorschlag, sie in virtuelle Welten wegzusperren. (Treppenwitz aus dem Saal: Yarvin baut sich gerade ein Standbein in Argentinien.)
 - **Rat an junge Journalistinnen, die sich vor US-Reisen fürchten** — Grundprinzipien, Fehlerkultur, Wahrhaftigkeit statt Wahrheitsbesitz.
-- **Wie erreicht man die Gegenseite wieder?** — Raus aus dem Elfenbeinturm: alle vier Jahre 9.000 Kilometer mit zwei Wohnmobilen über die kleinen Straßen, pures Zufallsprinzip, zuhören. „Wir sind mindestens so sehr eine Bubble wie alle möglichen Social-Media-Kanäle.“
-- **Social Media und die News Deserts** — In den USA ganze Landstriche ohne verlässliche Lokalnachrichten; Deutschland habe mit öffentlich-rechtlichem Rundfunk plus Regionalzeitungen noch die Infrastruktur zum Gegenhalten — wenn man nicht über jedes Stöckchen springt und wieder zu den Menschen geht. Sein letzter Satz gehört dem Publikum: das Gespräch mit Andersdenkenden nicht den Journalisten allein überlassen.
+- **Wie erreicht man die Gegenseite wieder?** — Raus aus dem Elfenbeinturm: alle vier Jahre 9.000 Kilometer mit zwei Wohnmobilen über die kleinen Straßen, pures Zufallsprinzip, zuhören.
+- **Social Media und die News Deserts** — In den USA ganze Landstriche ohne verlässliche Lokalnachrichten; Deutschland habe mit öffentlich-rechtlichem Rundfunk plus Regionalzeitungen noch die Infrastruktur zum Gegenhalten — wenn man nicht über jedes Stöckchen springt und wieder zu den Menschen geht. Den letzten Satz hat die Moderatorin Sandra Müller vom SWR: „Wir sind mindestens so sehr eine Bubble wie alle möglichen Social-Media-Kanäle“ ([▶ 98:56](https://www.youtube.com/watch?v=u08t-GOQp0I&t=5936)), das Gespräch mit Andersdenkenden dürfe man darum nicht den Journalisten allein überlassen.
 
 ---
 
@@ -207,7 +207,7 @@ Das Doppelbild desselben Tages. Beide Notes entstehen zum 250. Geburtstag der US
 
 ### → [[Zeitgeist/Dobusch und Zaboura — Ganz normale Medien und Faschismus|Dobusch & Zaboura — Ganz normale Medien und Faschismus]]
 
-Theveßens „Normalisierungsfalle“ ist die Innensicht des Praktikers auf genau das, was Dobusch/Zaboura strukturell durchleuchten: „Performing Balance by Practicing Bias“. Sein NPR-Beispiel (aus Trumps Milwaukee-Tirade wird eine „breit gefächerte politische Rede“) ist der Einzelfall zu ihrer Systemdiagnose — das Bemühen um Ausgewogenheit, das das Unnormale einebnet. Sein Thukydides-Gebot („der zweite Satz“) ist der handwerkliche Gegenentwurf zu ihrer False-Balance-Kritik.
+Was wir oben die Normalisierungsfalle nennen, ist die Innensicht des Praktikers auf genau das, was Dobusch/Zaboura strukturell durchleuchten: „Performing Balance by Practicing Bias“. Sein NPR-Beispiel (aus Trumps Milwaukee-Tirade wird eine „breit gefächerte politische Rede“) ist der Einzelfall zu ihrer Systemdiagnose — das Bemühen um Ausgewogenheit, das das Unnormale einebnet. Sein Thukydides-Gebot („der zweite Satz“) ist der handwerkliche Gegenentwurf zu ihrer False-Balance-Kritik.
 
 ### → [[Zeitgeist/auslandsjournal — Trump allein zu Haus|auslandsjournal — Trump allein zu Haus (One-and-Done)]]
 
@@ -258,3 +258,6 @@ Theveßen zählt auf, was per Notstand geschah. Die Nachbesprechung dort fragt, 
 > - „Es wird nie wieder wie vor Donald Trump“ — Theveßen sagt es ohne Trauer, fast als Befreiung. Was an der alten Ordnung *sollte* nicht wiederkommen, auch wenn man sie gegen ihre Zerstörer verteidigt?
 > - Sein Rat an die Demokraten lautet: keine Vergeltung, Politik auch für Trump-Wähler. Aber wo endet Versöhnung und beginnt die Straflosigkeit, die den nächsten Regelbruch einlädt — genau das Dilemma, an dem Bidens „Normalität“ scheiterte?
 > - Die Republik wurde vor 250 Jahren aus dem Widerstand gegen einen König geboren; heute prüft das Finanzministerium Geldscheine mit dem Konterfei des Präsidenten. Erkennt eine Nation den Moment, in dem ihre Gründungserzählung von der Beschreibung zur Beschwörung wird?
+
+> [!note] Korrigiert am 26.12.2026
+> Der Satz „Wir sind mindestens so sehr eine Bubble …“ und der Schlussappell stammen von der Moderatorin Sandra Müller, wir hatten sie Theveßen zugeschrieben. „Normalisierungsfalle“ ist unser Wort, nicht seines.

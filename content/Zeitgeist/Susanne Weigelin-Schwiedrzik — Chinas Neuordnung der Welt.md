@@ -297,7 +297,7 @@ Die Fortsetzung drei Monate später, diesmal vom amerikanischen Plan her gelesen
 
 ### → [[Zeitgeist/auslandsjournal — Putins Zielscheibe Europa|auslandsjournal — Putins Zielscheibe Europa]]
 
-Beim Gipfel der Shanghaier Organisation in Bischkek stehen in der ZDF-Runde zwei Lesarten nebeneinander: Elmar Theveßen sieht China als lachenden Dritten, Katrin Eigendorf hält dagegen, Peking habe kein Interesse daran, eine untergehende russische Wirtschaft am Laufen zu halten. Weigelin-Schwiedrzik beschreibt die Organisation von innen: ein Dreieck, in dem jeder den anderen braucht und bremst. Ihr Rat, keine Großmacht spielen zu wollen, trifft dort auf Eigendorfs Satz „Die Europäer finden ihr Rückgrat“.
+Beim Gipfel der Shanghaier Organisation in Bischkek setzt die ZDF-Runde zwei Akzente: Elmar Theveßen sieht China als lachenden Dritten, Katrin Eigendorf ergänzt, Peking habe kein Interesse daran, eine untergehende russische Wirtschaft am Laufen zu halten. Weigelin-Schwiedrzik beschreibt die Organisation von innen: ein Dreieck, in dem jeder den anderen braucht und bremst. Ihr Rat, keine Großmacht spielen zu wollen, trifft dort auf Eigendorfs Satz „Die Europäer finden ihr Rückgrat“.
 
 ### → [[Herfried Münkler — Europas Platz in der neuen Weltordnung]]
 

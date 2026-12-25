@@ -192,9 +192,9 @@ Was von Eigendorfs Analyse unabhängig davon trägt, ist die Umkehr der Blickric
 
 Während sie aufzeichnen, kommen Meldungen über neue amerikanische Angriffe auf den Iran herein. Theveßens Bilanz: „Wir schwächen uns gerade fröhlich weiter, während China mit hoher Wahrscheinlichkeit der lachende Dritte ist."
 
-Eigendorf hält dagegen, und der Einwand ist gut: China habe kein Interesse daran, eine untergehende russische Wirtschaft am Laufen zu halten, nur damit dieser Krieg weitergeht. Peking stützt Russland, solange es billig ist und nützt. Ein Bündnis der Autokraten sieht auf Gipfelfotos geschlossener aus, als es in den Büchern ist.
+Eigendorf stimmt zu, *„Definitiv“* ([▶ 50:30](https://www.youtube.com/watch?v=Get3sRghxyg&t=3030)), und setzt den Akzent anders: China habe kein Interesse daran, eine untergehende russische Wirtschaft am Laufen zu halten, um diesen Krieg weiterzuführen. Auch Theveßen hatte eingeschränkt, er wolle nicht sagen, dass alle in Bischkek Putin lange über Wasser halten wollen. Ein Bündnis der Autokraten sieht auf Gipfelfotos geschlossener aus, als es in den Büchern ist.
 
-Das ist die produktivste Stelle der Folge, weil zwei kompetente Leute dieselben Fakten unterschiedlich gewichten und keiner den anderen überredet. Röller lässt es stehen. Das ist gutes Handwerk.
+Zwei kompetente Leute gewichten dieselben Fakten verschieden, er die Hilfe unter Autokraten, sie die Schwäche Russlands, und beides passt nebeneinander. Röller lässt es stehen. Das ist gutes Handwerk.
 
 ### Lake America
 
@@ -347,7 +347,7 @@ Derselbe Hans-Thomas Tillschneider, fünf Tage vor derselben Wahl, aus dem entge
 
 ### → [[Zeitgeist/Susanne Weigelin-Schwiedrzik — Chinas Neuordnung der Welt|Susanne Weigelin-Schwiedrzik — Chinas Neuordnung der Welt]]
 
-Der Widerspruch zu beiden China-Lesarten am Tisch. Theveßen sieht in Bischkek die geschlossene Autokratenfront und China als lachenden Dritten; Eigendorf hält dagegen, Peking habe kein Interesse, eine untergehende Wirtschaft am Laufen zu halten. Die Sinologin gibt der zweiten Position ihr Fundament und nimmt der ersten die Dramatik: Von Peking aus sieht wenig nach Masterplan aus, eher nach einer Führung, deren größte Angst dem Kontrollverlust im eigenen Land gilt (dass sie eine russische Niederlage trotzdem nicht will, sagt die Sinologin [später bei Ö1](https://www.arminwolf.at/2026/10/09/weigelin-schwiedrzik-im-gespraech/)). Das Gipfelfoto ist geschlossener als die Bücher. Direkt anwendbar wird sie dort, wo die Folge offen bleibt — bei Röllers Frage, ob Europa wegen der Schattenflotte China und Indien auf den Schlips zu treten bereit ist. Ihre Antwort wäre unbequem: Europa solle aufhören, Großmacht spielen zu wollen, weil Großmacht nur ist, wen andere Großmächte dafür halten. Gegen „Die Europäer finden ihr Rückgrat" steht damit die Frage, ob es um Rückgrat geht oder um eine Rolle, die niemand außer Europa vergeben hat.
+Die Gegenprobe zu beiden China-Akzenten am Tisch. Theveßen sieht in Bischkek die geschlossene Autokratenfront und China als lachenden Dritten; Eigendorf betont, Peking habe kein Interesse, eine untergehende Wirtschaft am Laufen zu halten. Die Sinologin gibt dem zweiten Gedanken ihr Fundament und nimmt der ersten die Dramatik: Von Peking aus sieht wenig nach Masterplan aus, eher nach einer Führung, deren größte Angst dem Kontrollverlust im eigenen Land gilt (dass sie eine russische Niederlage trotzdem nicht will, sagt die Sinologin [später bei Ö1](https://www.arminwolf.at/2026/10/09/weigelin-schwiedrzik-im-gespraech/)). Das Gipfelfoto ist geschlossener als die Bücher. Direkt anwendbar wird sie dort, wo die Folge offen bleibt — bei Röllers Frage, ob Europa wegen der Schattenflotte China und Indien auf den Schlips zu treten bereit ist. Ihre Antwort wäre unbequem: Europa solle aufhören, Großmacht spielen zu wollen, weil Großmacht nur ist, wen andere Großmächte dafür halten. Gegen „Die Europäer finden ihr Rückgrat" steht damit die Frage, ob es um Rückgrat geht oder um eine Rolle, die niemand außer Europa vergeben hat.
 
 ### → [[Zeitgeist/Elmar Thevessen - Die neue Weltunordnung|Elmar Theveßen — Die neue Weltunordnung]]
 
@@ -391,3 +391,6 @@ Drei Monate später sagt Eigendorf dasselbe leiser („So stark ist Russland nic
 > - Eigendorf nennt Russland ein Auslaufmodell und erwartet zugleich keinen demokratischen Umschwung. *Was ist ein Sieg, wenn er das Regime nicht beendet, sondern nur seine Reichweite?*
 > - Wir bemerken einen umbenannten See schneller als ein zerfallendes Bündnis. *Welche Verschiebung übersehe ich gerade, weil sie keinen Gegenstand hat, den man in die Kamera halten kann?*
 > - Eigendorf sagt, Moskau stärke Radikale „links oder rechts, hauptsache radikal". *Wenn das stimmt — an welcher Stelle habe ich zuletzt eine Position eingenommen, weil sie richtig ist, und an welcher, weil sie die Gegenseite ärgert?*
+
+> [!note] Korrigiert am 26.12.2026
+> Beim Gipfel von Bischkek hatten wir einen Widerspruch zwischen Eigendorf und Theveßen beschrieben. Nachgehört stimmt sie ihm zu und setzt nur einen anderen Akzent.
