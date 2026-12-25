@@ -797,9 +797,10 @@ tags:
 |---|---|
 | **Video, Teil 1** | [Kyoto-Schule: Wie Japan Philosophie studiert](https://www.youtube.com/watch?v=6IzfSLZ5SGU) (scobel, 03.12.2026, 16 Min.) |
 | **Video, Teil 2** | [Das wahre Ich: Die zentrale Frage der Kyoto-Schule](https://www.youtube.com/watch?v=x-QV1o-O_es) (scobel, 10.12.2026, 19 Min.) |
-| **Ergänzend** | [The Kyoto School](https://plato.stanford.edu/entries/kyoto-school/) (Stanford Encyclopedia, Bret W. Davis) · [Nishida: Über das Gute](https://www.aozora.gr.jp/cards/000182/files/946.html) (japanischer Volltext) · [Ives 2001](https://otani.repo.nii.ac.jp/record/8537/files/EBN_Vol.33%20No.2_OCR_05.pdf) (Zen und Krieg) |
+| **Video, Teil 3** | [Was dich ausmacht, steckt nicht nur in dir](https://www.youtube.com/watch?v=4iGCp24iFgc) (scobel, 17.12.2026, 23 Min.) |
+| **Ergänzend** | [The Kyoto School](https://plato.stanford.edu/entries/kyoto-school/) (Stanford Encyclopedia, Bret W. Davis) · [Nishida: Über das Gute](https://www.aozora.gr.jp/cards/000182/files/946.html) (japanischer Volltext) · [Ives 2001](https://otani.repo.nii.ac.jp/record/8537/files/EBN_Vol.33%20No.2_OCR_05.pdf) (Zen und Krieg) · [Nishida: Prinzip der neuen Weltordnung](https://www.aozora.gr.jp/cards/000182/files/3668_70012.html) (1943, japanischer Volltext) · [Panel zu Nishitani 2005](https://www.bun.kyoto-u.ac.jp/wp-content/uploads/rel-annual2005_1.pdf) (japanisch) · [Osaki 2025](https://apjjf.org/2025/10/osaki) · [Tanaka 2010](https://www.jstage.jst.go.jp/article/jnpa/7/0/7_77/_article/-char/ja/) (japanisch) |
 | **Notiz** | [[Denker/Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich\|Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich]] |
-| **Transkript** | `Gedankenwelten/Transkripte/Deguchi_Wie_Japan_Philosophie_studiert_Transkript.txt` · `Deguchi_Das_wahre_Ich_Kyoto_Schule_Transkript.txt` |
+| **Transkript** | `Gedankenwelten/Transkripte/Deguchi_Wie_Japan_Philosophie_studiert_Transkript.txt` · `Deguchi_Das_wahre_Ich_Kyoto_Schule_Transkript.txt` · `Deguchi_Leere_Nihilismus_Krieg_Transkript.txt` |
 
 ## MONITOR — Die neue Grundsicherung
 

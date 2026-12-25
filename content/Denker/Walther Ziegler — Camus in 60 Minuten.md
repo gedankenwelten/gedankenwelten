@@ -243,3 +243,7 @@ Woher das Etikett kommt, das diese Einführung wie fast alle trägt. Kaplan zeig
 ### → [[Geistesblitz/Axel Hacke — Ueber die Heiterkeit#Untröstlich und heiter|Axel Hacke — Über die Heiterkeit]]
 
 Barbara Bleisch fragt den Schriftsteller Axel Hacke, ob der Blick von oben nicht ins Absurde kippt, so wie bei Ziegler auf dem Pariser Hochhaus. Hacke meint, man könne den Ernst sehen und trotzdem heiter sein, und zeigt auf den Zeichner Sempé, der seine winzigen Menschen „wirklich lieb“ habe.
+
+### → [[Denker/Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich#Überwinden oder versöhnen?|Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich]]
+
+Bei Zieglers Camus besiegt Sisyphos sein Schicksal durch Verachtung. Der japanische Philosoph Deguchi schlägt vor, sich mit der Sinnlosigkeit zu versöhnen, über das Gefühl und am besten mit anderen. Die Gegenüberstellung ist unsere.

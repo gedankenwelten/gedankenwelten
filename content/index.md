@@ -56,6 +56,10 @@ Die Gedankenwelten (luc)
 >
 > Ein Shaolin-Meister legt die eigene Identität ab, Rolle um Rolle, bis zu dem Lehrer, den er Vater nannte und gegen den heute wegen Missbrauchsverdachts ermittelt wird.
 
+> **25.12.** — [[Denker/Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich|Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich]]
+>
+> Aus dem Ich heraus, aber wohin? Der Philosoph Yasuo Deguchi erzählt von der Kyoto-Schule, ihrer einen Frage und dem Fehler, den ihr Gründer im Krieg beging.
+
 > **25.12.** — [[Denker/ARTE — Habermas, Philosoph und Europaeer|ARTE — Habermas, Philosoph und Europäer]]
 >
 > Ein Junge, den die anderen auf dem Schulhof schlecht verstehen, macht aus der Verständigung eine Philosophie. Der ARTE-Film über Jürgen Habermas, und die Stimmen, die ihm fehlen.
@@ -64,11 +68,7 @@ Die Gedankenwelten (luc)
 >
 > Ein Fenster, Neonlicht, Verkehr. Lacan sieht hinaus und findet draußen, was wir innen suchen. Dominik Finkelde erklärt, wie das Unbewusste auf die Straße kam.
 
-> **24.12.** — [[Denker/Walther Ziegler — Spinoza in 60 Minuten|Walther Ziegler — Spinoza in 60 Minuten]]
->
-> Gott ist die Natur, und sie kümmert sich nicht um uns. Trotzdem sollen wir sie lieben. Walther Ziegler erklärt Spinoza und fragt, warum Einstein an dessen Gott glaubte.
-
-> → *24 weitere in* [[Denker]]
+> → *25 weitere in* [[Denker]]
 
 ### Geistesblitz
 

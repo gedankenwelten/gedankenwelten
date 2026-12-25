@@ -1,7 +1,8 @@
 ---
 title: Yasuo Deguchi — DenkerVita
 description: "Niemand kann auch nur allein Rad fahren: Der Kyoto-Philosoph Yasuo Deguchi sieht im Nichtkönnen den Grund, warum jeder Einzelne gebraucht wird."
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-25
+modernisiert: 2026-12-25
 raetsel: "Er stieg allein aufs Rad. Unterwegs zählte er die Mitfahrer."
 tags: [denker-vita, philosophie, japan, buddhismus, zen, logik, paradox, ki]
 ---
@@ -64,6 +65,7 @@ tags: [denker-vita, philosophie, japan, buddhismus, zen, logik, paradox, ki]
 
 - [Kyoto-Schule: Wie Japan Philosophie studiert](https://www.youtube.com/watch?v=6IzfSLZ5SGU) — scobel im Gespräch, Teil 1, 03.12.2026, 16 Min., deutsch gedolmetscht. Was es in Japan gab, bevor es das Wort Philosophie gab.
 - [Das wahre Ich: Die zentrale Frage der Kyoto-Schule](https://www.youtube.com/watch?v=x-QV1o-O_es) — scobel im Gespräch, Teil 2, 10.12.2026, 19 Min., deutsch gedolmetscht. Nishida, der Zen-Boom der 1890er Jahre und Heidegger als Sparringspartner.
+- [Was dich ausmacht, steckt nicht nur in dir](https://www.youtube.com/watch?v=4iGCp24iFgc) — scobel im Gespräch, Teil 3, 17.12.2026, 23 Min., deutsch gedolmetscht. Nishidas Ort, Nishitanis Himmel, der Nihilismus und die Kyoto-Schule im Krieg.
 - [Living with AI: Master, Slave or Fellow?](https://www.youtube.com/watch?v=IU_ie80TDPQ) — gekürzter Vortrag an der Universität Klagenfurt vom Juni 2026, 21 Min., englisch. Der WE-turn am Beispiel Fahrrad, gut zum Einstieg.
 - [WE-turn: From Incapability to a Society of Multilayered Values](https://www.youtube.com/watch?v=kTCI8zb-Bb4) — Forum Humanum Lecture an der New School in New York, 04.10.2024, 1 Std. 48 Min., englisch.
 - [A New Technology Needs a New Philosophy](https://www.youtube.com/watch?v=CfvEZswIJdU) — mit Jun Sawada (NTT) beim GESDA-Gipfel 2026, 31 Min., englisch. Die beiden Vorsitzenden des Instituts auf einer Bühne.
@@ -77,6 +79,8 @@ tags: [denker-vita, philosophie, japan, buddhismus, zen, logik, paradox, ki]
 5. **Künstliche Intelligenz als Gefährtin.** Das Bild von Herr und Sklave hält er für falsch, in beide Richtungen. Mensch und Maschine sollen Gefährten sein ([▶ 2:17](https://www.youtube.com/watch?v=IU_ie80TDPQ&t=137), [▶ 3:49](https://www.youtube.com/watch?v=IU_ie80TDPQ&t=229)). Das letzte Wort über das eigene Leben darf die KI dem Menschen nicht nehmen ([▶ 18:25](https://www.youtube.com/watch?v=IU_ie80TDPQ&t=1105)).
 6. **Philosophie gab es in Japan vor dem Wort.** Das ist, wie er selbst sagt, seine Meinung. Der Begriff kam erst mit der Öffnung zum Westen. Dōgens Texte aus dem 13. Jahrhundert seien trotzdem „auf jeden Fall philosophische Texte“ ([▶ 5:21](https://www.youtube.com/watch?v=6IzfSLZ5SGU&t=321), nach der Dolmetscherin).
 7. **Die Kyoto-Schule fragt nach dem wahren Ich.** Die Antworten wechselten, die Frage blieb ([▶ 10:00](https://www.youtube.com/watch?v=x-QV1o-O_es&t=600), [▶ 10:46](https://www.youtube.com/watch?v=x-QV1o-O_es&t=646)). Drei Züge findet er bei allen: heraus aus dem Individualismus, keine Trennung von Subjekt und Objekt, und das Tun mit dem eigenen Körper, zum Beispiel in der Zen-Meditation ([▶ 13:04](https://www.youtube.com/watch?v=x-QV1o-O_es&t=784), [▶ 13:50](https://www.youtube.com/watch?v=x-QV1o-O_es&t=830)).
+8. **Nishidas Irrtum im Krieg war ein philosophischer.** Nishida, Tanabe, Nishitani und Kōyama hätten die Regierung unterstützt, das sei nicht zu leugnen. Wer das Einzelne zu etwas Größerem führen wolle, dürfe beim Nationalstaat nicht stehen bleiben ([▶ 18:57](https://www.youtube.com/watch?v=4iGCp24iFgc&t=1137), [▶ 20:55](https://www.youtube.com/watch?v=4iGCp24iFgc&t=1255), nach der Dolmetscherin).
+9. **Mit der Sinnlosigkeit kann man sich versöhnen, wegdenken kann man sie nicht.** So liest er Nishitani: Logik helfe gegen den Nihilismus nicht, das Gefühl schon, am besten in Gesellschaft ([▶ 14:14](https://www.youtube.com/watch?v=4iGCp24iFgc&t=854), [▶ 16:53](https://www.youtube.com/watch?v=4iGCp24iFgc&t=1013)).
 
 ## Einwände
 
