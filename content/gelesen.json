@@ -5,8 +5,8 @@
  "pfade": [
   {
    "pfad": "/DenkerVita/Hans-Maggi",
-   "leser": 246,
-   "aufrufe": 278
+   "leser": 247,
+   "aufrufe": 279
   },
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
@@ -310,8 +310,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 147,
-     "aufrufe": 167
+     "leser": 148,
+     "aufrufe": 168
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -615,8 +615,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 246,
-     "aufrufe": 278
+     "leser": 247,
+     "aufrufe": 279
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -925,8 +925,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 365,
-     "aufrufe": 405
+     "leser": 366,
+     "aufrufe": 406
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1164,6 +1164,11 @@
      "aufrufe": 13
     },
     {
+     "pfad": "/Spuren/Loosh-und-Solar-Flash-was-aus-einer-datierten-Prophezeiung-wird",
+     "leser": 12,
+     "aufrufe": 15
+    },
+    {
      "pfad": "/Denker/Hannah-Arendt-Denken-ohne-Geländer",
      "leser": 12,
      "aufrufe": 14
@@ -1190,11 +1195,6 @@
     },
     {
      "pfad": "/DenkerVita/Eva-von-Redecker",
-     "leser": 11,
-     "aufrufe": 14
-    },
-    {
-     "pfad": "/Spuren/Loosh-und-Solar-Flash-was-aus-einer-datierten-Prophezeiung-wird",
      "leser": 11,
      "aufrufe": 14
     },
@@ -1230,8 +1230,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 365,
-     "aufrufe": 405
+     "leser": 366,
+     "aufrufe": 406
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1469,6 +1469,11 @@
      "aufrufe": 13
     },
     {
+     "pfad": "/Spuren/Loosh-und-Solar-Flash-was-aus-einer-datierten-Prophezeiung-wird",
+     "leser": 12,
+     "aufrufe": 15
+    },
+    {
      "pfad": "/Denker/Hannah-Arendt-Denken-ohne-Geländer",
      "leser": 12,
      "aufrufe": 14
@@ -1499,11 +1504,6 @@
      "aufrufe": 14
     },
     {
-     "pfad": "/Spuren/Loosh-und-Solar-Flash-was-aus-einer-datierten-Prophezeiung-wird",
-     "leser": 11,
-     "aufrufe": 14
-    },
-    {
      "pfad": "/DenkerVita/Kerstin-Paschke",
      "leser": 11,
      "aufrufe": 13
@@ -1530,8 +1530,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 201,
-     "aufrufe": 201
+     "leser": 202,
+     "aufrufe": 202
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",

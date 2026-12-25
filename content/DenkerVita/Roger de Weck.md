@@ -108,7 +108,7 @@ Für de Weck der Inbegriff einer aufgeklärten Konservativen, die trotzdem gegen
 Beide beschreiben eine Öffentlichkeit im Erregungszustand: Pörksen als *große Gereiztheit*, de Weck als Aufregungsbewirtschaftung, die Aufmerksamkeit zerstört. Pörksen setzt das Zuhören dagegen, de Weck die Langeweile und den Journalismus, der sich Zeit nimmt.
 
 ### → [[DenkerVita/Ulf Poschardt|Ulf Poschardt]]
-Der Gegenpol im bürgerlichen Lager. Poschardt führt als Herausgeber der *Welt* den Kulturkampf gegen ein linksliberales Milieu, den de Weck für eine Ablenkung hält, mit der Konservative sich selbst schaden. Wer verstehen will, worum es in *Glanz und Elend der Konservativen* geht, kann beide nebeneinanderlegen.
+Der Gegenpol im bürgerlichen Lager. Poschardt, bis Juni 2026 Herausgeber der *Welt*, führt den Kulturkampf gegen ein linksliberales Milieu, den de Weck für eine Ablenkung hält, mit der Konservative sich selbst schaden. Die Brandmauer will der eine halten, der andere weghaben. Wer verstehen will, worum es in *Glanz und Elend der Konservativen* geht, kann beide nebeneinanderlegen.
 
 ### → [[DenkerVita/Julian Reichelt|Julian Reichelt]]
 Reichelts Wunsch nach einem neuen bürgerlichen Lager legte ihm Wolfgang M. Schmitt in Lüneburg vor. De Weck antwortete, die CDU würde daran implodieren. Aufregung hält er für das Gegenteil von Aufmerksamkeit, Reichelt nennt Respektlosigkeit gegenüber der Macht einen Teil seines Credos; die Gegenüberstellung ist unsere.
