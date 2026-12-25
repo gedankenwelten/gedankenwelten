@@ -400,6 +400,10 @@ Die Gegenposition zu Grimms Homo oeconomicus: Oetting nennt Hardins Hirten „er
 
 Die Gegenposition zu Grimms Satz, man müsse vereinfachen und das Modell dann ausbauen: Für Shaikh wird aus einer verbesserten Phantasie keine Wirklichkeit. In der Nachbesprechung kommt Grimms Einwand zu Wort.
 
+### → [[Zeitgeist/Ulrike Herrmann und Lars Feld — Das Ende des Kapitalismus#Eine Menge, kein Verbot|Ulrike Herrmann und Lars Feld — Das Ende des Kapitalismus?]]
+
+Lars Feld vertritt in Freiburg denselben Weg: eine sinkende Menge an CO₂-Rechten, den Preis macht der Markt. Ulrike Herrmann sagt ihm voraus, die Politik werde den Preis nie so hoch steigen lassen, dass er lenkt.
+
 ---
 
 ## Weiterdenken

@@ -607,6 +607,10 @@ Von Klein stammt mit Astra Taylor das Wort „Endzeitfaschismus“. Hier rät si
 
 Shaikh deutet dieselben amerikanischen Kriegspreise anders: Der Aufschwung habe gehalten, weil die Gewinne nicht litten. Was daran stimmt, steht dort im Faktencheck.
 
+### → [[Zeitgeist/Ulrike Herrmann und Lars Feld — Das Ende des Kapitalismus#Taugt die Kriegswirtschaft als Vorbild?|Ulrike Herrmann und Lars Feld — Das Ende des Kapitalismus?]]
+
+Auch Ulrike Herrmann beruft sich auf den Zweiten Weltkrieg, sie auf die britische Zuteilung. Die Nachbesprechung fragt, was davon ohne Krieg übrig bliebe.
+
 ---
 
 ## Weiterdenken

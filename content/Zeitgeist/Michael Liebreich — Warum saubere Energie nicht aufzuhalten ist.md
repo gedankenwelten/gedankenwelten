@@ -273,6 +273,10 @@ Liebreichs „nicht Dutzende, nicht Hunderte, sondern Tausende“ kleine Reaktor
 
 Felix Goldbachs kleine Geschichte des Wirkungsgrads (Kerze, Glühbirne, LED, Holzfeuer, Gastherme, Wärmepumpe) ist Liebreichs „Burning stuff is stupid“ als Zeitstrahl. Sein Wort „Modernisierungsprogramm“ beschreibt die Verdrängung durch das Bessere, die Liebreich an Pferd und Festnetz zeigt. Liebreichs langer Schwanz schwieriger Sektoren heißt bei Goldbach: Die ersten achtzig Prozent erneuerbarer Strom sind leicht, die letzten mit Hochtemperatur und Wasserstoff dauern lange. Auch die Interessen liegen gleich: Beide verdienen an der Wende, über die sie sprechen, und das steht in beiden Notes offen da.
 
+### → [[Zeitgeist/Ulrike Herrmann und Lars Feld — Das Ende des Kapitalismus#Reicht der Ökostrom?|Ulrike Herrmann und Lars Feld — Das Ende des Kapitalismus?]]
+
+Ulrike Herrmann rechnet dort vor, dass über neunzig Prozent der Wirtschaft noch auf Ökostrom umzustellen seien. Liebreichs Hinweis auf die verlorene Primärenergie ist der Einwand, der an dem Abend nicht fiel.
+
 ---
 
 ## Weiterdenken

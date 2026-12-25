@@ -211,7 +211,7 @@ Es ist bemerkenswert, dass eine Frau, die neunzig Minuten lang Interessen und Me
 > [!warning] Vereinfacht — Synthetisches Kerosin „bis zu 41-mal so teuer"
 > PtL-Kerosin aus der Sahara koste in der Herstellung bis zu 41-mal so viel wie fossiles Öl aus Saudi-Arabien, durchgerechnet vom Wuppertal Institut.
 > Die Studie existiert (MENA-Fuels, BMWK-gefördert, Dezember 2022) — sie nennt aber keinen Faktor, sondern absolute Herstellungskosten: **1,92–2,65 €/Liter für 2030**, fallend auf **1,22–1,65 €/Liter bis 2050**. Der Faktor 41 ist Herrmanns eigene Division: obere PtL-Kosten geteilt durch die reinen *Förderkosten* nahöstlichen Rohöls (~10 $/Barrel ≈ 6 ct/Liter). Diese Wahl des Nenners macht das Ergebnis — der teuerste Ökopfad gegen die billigste Ölquelle der Welt, ohne Raffination. Zwei Verkürzungen nützen ihrer These: In ihrem eigenen taz-Artikel steht die Spanne „**10- bis 40-mal**", im Interview erscheint nur die Obergrenze. Und „wird immer teuer bleiben, und zwar aus physikalischen Gründen" widerspricht der zitierten Studie selbst, die einen Kostenrückgang um rund 40 % bis 2050 projiziert — die Physik fixiert den Wirkungsgrad, nicht den Preis. Zu Marktpreisen liegt der Faktor 2026 bei rund 4–6 (PtL 3.000–5.500 $/t gegen Kerosin 700–900 $/t); das räumt sie in ihrem Artikel selbst ein, im Interview nicht.
-> Quelle: [Wuppertal Institut — MENA-Fuels](https://wupperinst.org/a/wi/a/s/ad/4683) · [Herrmann, taz 18.02.2023](https://taz.de/Oeko-Energie-zu-teuer/!5912869/) · [T&E, e-SAF-Marktreport 2025](https://uploads.transportenvironment.org/production/files/202504_e-kerosene_report.pdf)
+> Quelle: [Wuppertal Institut — MENA-Fuels](https://wupperinst.org/fa/redaktion/downloads/projects/MENA-Fuels_Synthesebericht_Zusammenfassung_de.pdf) · [Herrmann, taz 18.02.2023](https://taz.de/Oeko-Energie-zu-teuer/!5912869/) · [T&E, e-SAF-Marktreport 2025](https://uploads.transportenvironment.org/production/files/202504_e-kerosene_report.pdf)
 
 > [!success] Bestätigt — Nur rund 10 % des Endenergiebedarfs aus Solar und Wind
 > In Deutschland deckten Solar und Wind derzeit nur etwa 10 % des Endenergiebedarfs.
@@ -323,7 +323,7 @@ Es ist bemerkenswert, dass eine Frau, die neunzig Minuten lang Interessen und Me
 
 *Zum Nachprüfen (Faktencheck-Belege):*
 
-- [Wuppertal Institut — MENA-Fuels](https://wupperinst.org/a/wi/a/s/ad/4683) — die BMWK-geförderte Studie, auf die sie sich beruft; nennt absolute Herstellungskosten, keinen Faktor
+- [Wuppertal Institut — MENA-Fuels](https://wupperinst.org/fa/redaktion/downloads/projects/MENA-Fuels_Synthesebericht_Zusammenfassung_de.pdf) — die BMWK-geförderte Studie, auf die sie sich beruft; nennt absolute Herstellungskosten, keinen Faktor
 - [Ulrike Herrmann, „Öko-Energie zu teuer", taz 18.02.2023](https://taz.de/Oeko-Energie-zu-teuer/!5912869/) — ihre eigene Herleitung des Kostenfaktors, inklusive der im Interview weggelassenen Untergrenze „10-mal"
 - [Transport & Environment, e-SAF-Marktreport 2025](https://uploads.transportenvironment.org/production/files/202504_e-kerosene_report.pdf) — aktueller europäischer Kostenstand für E-Kerosin
 - [Rhodium Group, China's Economy: Rightsizing 2025](https://rhg.com/research/chinas-economy-rightsizing-2025-looking-ahead-to-2026/) — die maßgebliche unabhängige Rekonstruktion chinesischer Wachstumszahlen
@@ -448,6 +448,10 @@ Der Stand zu ihrer Crash-Erwartung: Nach dem Hoch vom 6. Oktober 2026 stürzten 
 ### → [[Zeitgeist/Jung und Naiv — Ulrike Herrmann, Geld als Waffe|Jung & Naiv — Ulrike Herrmann: Geld als Waffe]]
 
 Fünf Monate später prüfen Tilo Jung und Hans Jessen fast vier Stunden lang, was an „Putin kann nicht aufhören“ hält. Der grüne Stahl muss dort hinter der Aufrüstung warten: „tragisch, aber nicht zu ändern“.
+
+### → [[Zeitgeist/Ulrike Herrmann und Lars Feld — Das Ende des Kapitalismus#Der Weg, über den niemand spricht|Ulrike Herrmann und Lars Feld — Das Ende des Kapitalismus?]]
+
+Dieselbe These drei Jahre früher, im Streit mit dem Ökonomen Lars Feld. Damals hing sie vor allem an der Menge des Ökostroms, hier am Preis. Feld hält ihr vor, dass die Briten die Zuteilung nur mittrugen, weil Krieg war.
 
 ---
 

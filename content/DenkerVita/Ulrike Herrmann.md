@@ -92,9 +92,11 @@ Gerade dort setzt die Kritik an. Der Ökonom Lukas Rühli von der marktliberalen
 - [[DenkerVita/Klaus Doerre|Klaus Dörre]] — Auch er sieht im ständigen Wachstum eine Gefahr, kann mit ihrer geplanten Schrumpfung aber „wenig anfangen“, wie er 2024 im nd sagte.
 
 - [[DenkerVita/Wolfgang Coy]] — Von der Informatik her teilt Coy Herrmanns Misstrauen gegen eine Ökonomie, die den Markt idealisiert: Dass die Gesamtheit der Investoren alles wisse, nennt er „eine absurde Vorstellung“. Gegen die Überraschung hilft für ihn auch der schnellste Rechner nicht.
+- [[DenkerVita/Lars Feld|Lars Feld]] — Ihr Gegenüber beim Freiburger Streitgespräch 2023. Er setzt auf eine sinkende Menge an CO₂-Rechten und auf Techniken, die es noch nicht gibt; sie glaubt nicht, dass die Politik den Preis je hoch genug steigen lässt.
 
 ## Gedankenwelten-Notes
 
+- [[Zeitgeist/Ulrike Herrmann und Lars Feld — Das Ende des Kapitalismus|Ulrike Herrmann und Lars Feld — Das Ende des Kapitalismus?]] — Freiburg 2023: grünes Schrumpfen gegen CO₂-Preis, die britische Kriegswirtschaft im Streit, und ihre Frage, woran der andere seinen Irrtum merken würde
 - [[Zeitgeist/Jung und Naiv — Ulrike Herrmann, Geld als Waffe|Jung & Naiv — Ulrike Herrmann: Geld als Waffe]] — fast vier Stunden zum Buch (12/2026): die Prognose, die nicht eintraf, Putins Kriegswirtschaft als Rad ohne Bremse, die Friedensdividende und die Frage, wer die Aufrüstung bezahlt
 - [[Denker/Ulrike Herrmann — Technisch moeglich oekonomisch unbezahlbar]] — STANDARD-Gespräch 07/2026: technisch machbar ist nicht ökonomisch effizient, drei Mächtige in ihren eigenen Fallen, ihr Widerspruch gegen Varoufakis
 - [[Zeitgeist/Bundestalk — Iran USA und die Strasse von Hormus]] — sie sitzt selbst in der Runde und wendet *Geld als Waffe* auf die blockierte Meerenge an

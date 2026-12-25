@@ -444,6 +444,10 @@ Mai Thi Nguyen-Kim liest dieselbe Art von Umfragen hoffnungsvoller: Vielleicht s
 
 Auf die Frage nach dem Boykott setzt Engels eher auf den Imageschaden als auf ausbleibende Käufer. Der Auszug dreier Parteien von X ist ein Fall dafür, so unsere Lesart: Dröge spricht von einer „Signalfunktion“, gezählt wird meist die Reichweite.
 
+### → [[Zeitgeist/Ulrike Herrmann und Lars Feld — Das Ende des Kapitalismus#Wer nimmt die Menschen mit?|Ulrike Herrmann und Lars Feld — Das Ende des Kapitalismus?]]
+
+Ulrike Herrmann und Lars Feld streiten darüber, was die Menschen mittragen würden. Engels erklärt, warum die Mehrheiten da und trotzdem leise sind.
+
 ---
 
 ## Weiterdenken

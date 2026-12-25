@@ -96,6 +96,7 @@ Die Kritik setzt an drei Stellen an. Die erste betrifft die Unabhängigkeit: Ihr
 - [[DenkerVita/Ulrike Herrmann|Ulrike Herrmann]] — Rechnet die Kette aus Sonnenstrom, Entsalzung und Elektrolyse durch, die Grimm als Partnerschaft mit dem Süden entwirft, und kommt zum Gegenteil: grünes Schrumpfen statt grünes Wachstum.
 - [[DenkerVita/Claudia Kemfert|Claudia Kemfert]] — Einig beim CO2-Preis mit Klimageld, gegeneinander bei der Kernkraft und der Übergewinnsteuer.
 - [[DenkerVita/Elinor Ostrom]] — Beide halten Regeln für den Schlüssel. Ostrom fand, dass schon das Miteinander-Reden die Übernutzung senkt, Grimm setzt auf den Preis; uneins sind sie im Menschenbild, so unsere Gegenüberstellung.
+- [[DenkerVita/Lars Feld|Lars Feld]] — Nahe bei ihr in den Mitteln: feste Fiskalregeln und ein Emissionshandel mit sinkender Menge. Im Streit mit Ulrike Herrmann vertrat er 2023 fast ihre Position.
 
 ## Gedankenwelten-Notes
 

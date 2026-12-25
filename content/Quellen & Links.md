@@ -6,6 +6,15 @@ tags:
   - links
 ---
 
+## Ulrike Herrmann und Lars Feld — Das Ende des Kapitalismus? (2023)
+
+| | |
+|---|---|
+| **Video** | [Das Ende des Kapitalismus? Streitgespräch Ulrike Herrmann & Lars Feld](https://www.youtube.com/watch?v=-n4K7gh-rzw) (Freiburger Horizonte, FRIAS und Colloquium politicum, Universität Freiburg, 17.04.2023, 99 Min.) |
+| **Notiz** | [[Zeitgeist/Ulrike Herrmann und Lars Feld — Das Ende des Kapitalismus]] |
+| **DenkerVita** | [[DenkerVita/Ulrike Herrmann]] · [[DenkerVita/Lars Feld]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Herrmann_Feld_Ende_Kapitalismus_Transkript.txt` (Sprecher: `Herrmann_Feld_Ende_Kapitalismus_Sprecher.txt`) |
+
 ## Barbara Bleisch — Welcher Mensch möchte ich gewesen sein? (2026)
 
 | | |

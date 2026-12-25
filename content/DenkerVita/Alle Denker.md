@@ -388,6 +388,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Andrew Fraser|Andrew Fraser]]** — Reise- und Reportage-YouTuber, filmt seit 2023 Lebensweisen und Umweltschäden in Süd- und Südostasien, zuvor Co-Host der Best Ever Food Review Show
 
+**[[DenkerVita/Lars Feld|Lars Feld]]** — Finanzwissenschaftler (*1966), Direktor des Walter Eucken Instituts in Freiburg, 2011–2021 Wirtschaftsweiser, 2022–2024 Berater von Finanzminister Lindner; wirkte an der Schuldenbremse mit und verteidigt sie bis heute, will Klimaschutz vor allem über den CO₂-Preis, forschte über Steuermoral und direkte Demokratie
+
 **[[DenkerVita/Deborah Feldman|Deborah Feldman]]** — Schriftstellerin, Autorin von *Unorthodox* und *Judenfetisch*, streitbare Stimme zu Israel, jüdischer Identität und deutscher Erinnerungskultur
 
 **[[DenkerVita/Gerlinde Feiel-Schmidt|Gerlinde Feiel-Schmidt]]** — Vortragende der Neuen Akropolis Wien (Treffpunkt Philosophie), Physiotherapeutin und Osteopathin; Menschenbild, Aristoteles, Glück als Übung

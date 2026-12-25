@@ -429,6 +429,10 @@ Truger sagt, Krisen würgten die Debatte über ein anderes Wirtschaften ab. Kehn
 
 Acht Monate später im selben Podcast. Wo Truger planvoll und schrittweise umbauen will, verlangt Weber eine berechenbare Industriepolitik mit Fristen, Prüfung und Ausstieg, und er fragt, wer die Leute dafür sind.
 
+### → [[Zeitgeist/Ulrike Herrmann und Lars Feld — Das Ende des Kapitalismus#Ein Segen, der wachsen muss|Ulrike Herrmann und Lars Feld — Das Ende des Kapitalismus?]]
+
+Hier stehen sich die beiden Lager gegenüber, zwischen denen Truger nicht wählen will: Ulrike Herrmann hält Schrumpfen für unvermeidlich, Lars Feld hält es für eine Folge falscher Annahmen.
+
 ---
 
 ## Weiterdenken

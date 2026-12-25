@@ -287,3 +287,6 @@ Ein archäologischer Fall gegen den Historizismus. Der Landesarchäologe Harald 
 
 Zum geschlossenen Staat, den Popper bei Platon findet, gehört auch die Musik. Wald-Fuhrmann erzählt, wie Platon nur die Tonarten zulassen will, die gute Wächter formen. Ziegler geht darauf nicht ein, der Bauplan ist aber derselbe, so sehen wir es.
 
+### → [[Zeitgeist/Ulrike Herrmann und Lars Feld — Das Ende des Kapitalismus#Was müsste passieren?|Ulrike Herrmann und Lars Feld — Das Ende des Kapitalismus?]]
+
+Poppers Frage im Alltag: Was müsste geschehen, damit du merkst, dass du dich irrst? Ulrike Herrmann stellt sie Lars Feld zum CO₂-Preis. Er vertagt die Antwort. Den Bezug zu Popper ziehen wir.

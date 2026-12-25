@@ -79,6 +79,8 @@ Tooze liefert die historisch-globale Einbettung für Trugers Fiskaldebatte: wie 
 - [[DenkerVita/Marcel Fratzscher|Marcel Fratzscher]] — der nächste Verwandte in der Position: heterodox in der Sache, reformerisch im Instrument. Beide wollen die Schuldenbremse justieren statt bestreiten und arbeiten von innen gegen eine Regel, deren Logik sie nicht angreifen — die Grenze des institutionell Sagbaren in der deutschen Fiskaldebatte verläuft ungefähr zwischen ihnen und Flassbeck.
 ### → [[DenkerVita/Veronika Grimm|Veronika Grimm]]
 Kollegin im Sachverständigenrat und Gegenpol: Sie verteidigt Fiskalregeln und Wachstum, das sich über einen hohen CO2-Preis vom Klima löst; Truger beschreibt von innen, wie das Wachstumsziel die anderen frisst.
+### → [[DenkerVita/Lars Feld|Lars Feld]]
+2018 stellte Feld Trugers Eignung für den Sachverständigenrat öffentlich infrage, 2019 unterschrieben beide dasselbe Klimagutachten. Bei der Schuldenbremse blieben sie Gegner: Feld verteidigt sie, Truger will sie reformieren.
 
 ## Gedankenwelten-Notes
 

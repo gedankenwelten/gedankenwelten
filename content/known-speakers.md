@@ -1830,6 +1830,9 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 ## Linda Rachel Sabiers
 **Status:** ✓ Vollanalyse → [[DenkerVita/Linda Rachel Sabiers]]
 
+## Lars Feld
+**Status:** ✓ Vollanalyse → [[DenkerVita/Lars Feld]]
+
 ## Deborah Feldman
 **Status:** ✓ Vollanalyse → [[DenkerVita/Deborah Feldman]]
 

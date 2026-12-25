@@ -55,7 +55,7 @@ Im September 2025 holte ihn Katherina Reiche in ihren neuen Beraterkreis. Die Au
 - J. Haucap, A. Rasch, J. Stiebale: *How Mergers Affect Innovation: Theory and Evidence* — International Journal of Industrial Organization, 2019. [Artikel](https://www.sciencedirect.com/science/article/pii/S0167718717303685)
 - J. Haucap, C. Heldman: *On the sociology of cartels* — European Journal of Law and Economics, 2023. [Artikel](https://link.springer.com/article/10.1007/s10657-023-09780-x)
 - Grimm, Haucap, Kolev, Wieland: [*Eskalation im Nahen Osten: Auswirkungen auf Europa – und was (nicht) zu tun ist*](https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/J-L/20260325-kurzgutachten-energiekrise.pdf?__blob=publicationFile&v=4) — Kurzgutachten des wissenschaftlichen Beraterkreises, 13.03.2026.
-- [*Feld & Haucap — Das Ökonomie Briefing*](https://www.thepioneer.de/originals/feld-und-haucap) — Podcast und Kolumne bei *The Pioneer*, mit Lars Feld.
+- [*Feld & Haucap — Das Ökonomie Briefing*](https://www.thepioneer.de/originals/feld-und-haucap) — Podcast und Kolumne bei *The Pioneer*, mit [[DenkerVita/Lars Feld|Lars Feld]].
 - [Profil am DICE](https://www.dice.hhu.de/diceteam/professorinnen-und-professoren/prof-dr-justus-haucap)
 
 ## Empfehlenswerte Videos & Vorträge
@@ -86,6 +86,7 @@ Offen bleibt, was geschieht, wo diese Unterscheidung im Alltag verschwimmt. Wer 
 - [[DenkerVita/Tom Krebs|Tom Krebs]] — Beide halten die Gaspreisbremse von 2022 für gescheitert, von entgegengesetzten Enden: Krebs nennt sie eine „Pseudopreisbremse“, Haucap einen „echten Misserfolg“. Einig sind sie, dass Märkte ohne Wettbewerb nicht halten, was das Lehrbuch verspricht; Krebs will solche Märkte in öffentlicher Hand, Haucap will sie entflechten und scharf beaufsichtigen.
 - [[DenkerVita/Tim Kluessendorf|Tim Klüssendorf]] — Nah bei der Entflechtung und der Absage an den Tankrabatt, getrennt bei den Menschen auf dem Land: Klüssendorf greift trotzdem zum Rabatt, Haucap will gezielt über die Pendlerpauschale helfen.
 - [[DenkerVita/Volker Quaschning|Volker Quaschning]] — Von der anderen Seite der Energiedebatte zum selben Befund: Den Tankrabatt hält Quaschning für verbranntes Geld, die Lösung sieht er in der kartellrechtlichen Entflechtung von Ölkonzernen, Raffinerien und Tankstellen.
+- [[DenkerVita/Lars Feld|Lars Feld]] — Sein Partner im gemeinsamen Podcast und im Kronberger Kreis. Haucap kommt vom Wettbewerb her, Feld von den Staatsfinanzen.
 
 ## Gedankenwelten-Notes
 

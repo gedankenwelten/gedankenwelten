@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*480 Notes — automatisch generiert · nach Thema sortiert*
+*481 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -275,6 +275,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Torsten Heinrich — Was die Tagesschau verschweigt|Torsten Heinrich — Was dir die Tagesschau verschweigt]] — Wer sagt, er sei neutral, führt andere schon hinters Licht, meint Torsten Heinrich. Er legt offen, wo er steht, und will trotzdem fair urteilen: über die Ukraine, über Gaza, über sich.
 - [[Zeitgeist/auslandsjournal — Trump allein zu Haus|Trump allein zu Haus — Das One-and-Done-Syndrom]] — Unterschrift, Foto, fertig: Drei ZDF-Korrespondenten beschreiben Trumps Außenpolitik als „One and done“ – ein Mann, der Symbol mit Substanz verwechselt und sich so selbst isoliert.
 - [[Zeitgeist/Nachtsitzung - Trumps Machtbasis bricht zusammen|Trumps Machtbasis bricht zusammen]] — Eine Pyramide aus Wählern, Influencern, Abgeordneten und Geldgebern trägt einen Mann. Im April 2026 sah Biersky sie von unten bröckeln. Was davon hielt, steht hier mit.
+- [[Zeitgeist/Ulrike Herrmann und Lars Feld — Das Ende des Kapitalismus|Ulrike Herrmann und Lars Feld — Das Ende des Kapitalismus?]] — Sie will schrumpfen und rationieren, er will einen Preis auf CO₂. Am Schluss fragt sie, woran er merken würde, dass er sich irrt. Die Frage passt auf beide, und 2030 läuft die Frist ab.
 - [[Zeitgeist/Uwe Krueger — Mainstream und kritische Journalistik|Uwe Krüger — Mainstream und die Aufgaben einer kritischen Journalistik]] — Ein Fischschwarm braucht keinen Dirigenten: Uwe Krüger zeigt 2017, wie Leitmedien gleich klingen, ohne dass jemand lenkt — und neun Jahre später wird nachgeprüft, was davon trägt.
 - [[Zeitgeist/Uwe Krueger — Netzwerke der Meinungsmacht|Uwe Krüger — Netzwerke der Meinungsmacht]] — Ein Chefredakteur im Vorstand der Atlantik-Brücke, ein Foto, aus dem er herausgeschnitten wurde: Uwe Krüger über Nähe zwischen Journalisten und Eliten, und warum sich ihr Einfluss nicht beweisen lässt.
 - [[Zeitgeist/Varoufakis — 2008 Crash, Populismus und Europa|Varoufakis — 2008 Crash, Populismus und Europa]] — Für Yanis Varoufakis war 2008 das 1929 seiner Generation und die Ökonomie eine Religion mit Gleichungen. Er erzählt vom Vater im Lager, vom Bailout Griechenlands, von Europas Strukturfehler.
