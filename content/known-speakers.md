@@ -15,6 +15,9 @@ tags: [meta]
 ## Gillian Forrester
 **Status:** ✓ Vollanalyse → [[DenkerVita/Gillian Forrester]]
 
+## Florian Butollo
+**Status:** ✓ Vollanalyse → [[DenkerVita/Florian Butollo]]
+
 ## Lea Gimpel
 **Status:** ✓ Vollanalyse → [[DenkerVita/Lea Gimpel]]
 

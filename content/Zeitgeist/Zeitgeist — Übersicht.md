@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*483 Notes — automatisch generiert · nach Thema sortiert*
+*484 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -473,6 +473,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Kontrovers BR24 - Energiewende Solarabschaltung Mittelstand|Energiewende mit Tücken — Wenn der Versorger die eigene Solaranlage abschaltet]] — Die Bauordnung schreibt ihm die Solaranlage vor, der Netzbetreiber schaltet sie ab. BR24 Kontrovers zeigt an einem fränkischen Metallbetrieb, wo die Energiewende am Netz hängen bleibt.
 - [[Zeitgeist/erneuerbare tv — Bidirektionales Laden Vehicle-to-Grid|erneuerbare tv — Bidirektionales Laden / Vehicle-to-Grid]] — Hunderte Carsharing-Autos in Utrecht laden mittags Solarstrom und geben ihn abends zurück. Das E-Auto als Speicher spart Trafohäuschen und zahlt in Frankreich schon Geld aus.
 - [[Zeitgeist/erneuerbare tv — Sommerwaerme im Erdreich|erneuerbare tv — Sommerwärme im Erdreich]] — Sommerwärme im Boden einlagern und im Winter zurückholen: Ein Unternehmen in Kupferzell macht das ganze Gebäude zur Wärmebatterie, gesteuert vom Wetterbericht.
+- [[Zeitgeist/Florian Butollo — Das knappe Gut Arbeit|Florian Butollo — Das knappe Gut Arbeit]] — Forscher gingen in die Betriebe und suchten Maschinen, die Menschen ersetzen. Sie fanden vor allem Menschen, die fehlen. Der Soziologe Florian Butollo fragt, was wir mit der knappen Arbeit tun wollen.
 - [[Zeitgeist/Gabriel Yoran - Die Entkrempelung der Welt|Gabriel Yoran — Die Entkrempelung der Welt]] — Ein Herd, den man neu starten muss, ein Duschschlauch mit Premium-Funktion: Gabriel Yoran zeigt, warum die Dinge schlechter werden — und warum die Rettung des Planeten nicht am Einkaufskorb hängen darf.
 - [[Zeitgeist/Harry Pfau — Harry macht satt|Harry Pfau — Harry macht satt]] — Dreizehn Jahre lebte Harry Pfau auf der Straße. Heute verteilt er in Stuttgart gerettete Lebensmittel an alle, die kommen, und weiß, dass man nicht jeden retten kann.
 - [[Zeitgeist/Heiner Flassbeck — Deutschlands Lohn-Irrsinn|Heiner Flassbeck — Deutschlands Lohn-Irrsinn]] — Für Heiner Flassbeck zählen die Lohnstückkosten, und nach Jahren des Lohndumpings seit Schröder ist Deutschland nicht zu teuer. Wer die Arbeitskosten weiter drückt, öffnet die Tür zur Deflation.

@@ -288,6 +288,10 @@ Was Meckel an Estland beeindruckt, die KI, die zurückfragt, hält auch der Math
 
 Schmalzrieds Erfahrung, mit KI eher mehr zu arbeiten, hat beim Hirnforscher Henning Beck einen Grund: Was billiger wird, wird mehr verlangt, und die Erwartungen wachsen mit. Es ist Meckels Kohle, übertragen auf PowerPoint-Folien.
 
+### → [[Zeitgeist/Florian Butollo — Das knappe Gut Arbeit|Florian Butollo — Das knappe Gut Arbeit]]
+
+Die Runde streitet, ob die KI die Jobs nimmt. Butollo hält das für die falsche Sorge, weil überall Menschen fehlen. Bei den Einsteigerjobs ist er sicherer, als die Zahlen es hergeben, die hier in der Nachbesprechung stehen.
+
 ---
 
 ## Weiterdenken

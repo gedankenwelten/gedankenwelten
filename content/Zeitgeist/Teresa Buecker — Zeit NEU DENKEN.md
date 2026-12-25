@@ -260,3 +260,7 @@ Die japanische Soziologin Chizuko Ueno setzt wie Bücker bei der Arbeitszeit an:
 ### → [[Zeitgeist/Maja Goepel und Enzo Weber — Fachkraefte NEU DENKEN|Maja Göpel und Enzo Weber — Fachkräfte NEU DENKEN]]
 
 Eine andere Folge desselben Podcasts: Der Arbeitsmarktforscher Enzo Weber wehrt sich gegen dasselbe Bild vom faulen Land. Ihm geht es weniger um freie Zeit als darum, dass die Laufbahn von Frauen nach dem ersten Kind nicht dauerhaft abknickt. Seine Rechnung: 90 plus 90 Prozent ist mehr als 100 plus 50.
+
+### → [[Zeitgeist/Florian Butollo — Das knappe Gut Arbeit|Florian Butollo — Das knappe Gut Arbeit]]
+
+Bückers Waschmaschine, vom Betrieb aus erzählt: Auch der Soziologe Florian Butollo beschreibt, wie sich gesparte Zeit sofort wieder füllt. Er will eine kurze Vollzeit für alle und hält nichts davon, dass Frauen einfach nachholen, was Männer zu viel arbeiten.

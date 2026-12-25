@@ -310,6 +310,10 @@ Die Probe auf „Was wir nicht messen können, können wir nicht verbessern“: 
 
 Ein zweites Werbeformat aus der Präzisionstechnik, SmarAct bei Breaking Lab, baut sich nach derselben Figur auf, unsichtbar unter allem, und trägt dort, wo die Physik prüfbar ist.
 
+### → [[Zeitgeist/Florian Butollo — Das knappe Gut Arbeit|Florian Butollo — Das knappe Gut Arbeit]]
+
+Nicolaus begründet humanoide Roboter unter anderem mit fehlenden Menschen. Butollos Forschungsgruppe fand in den Betrieben dasselbe Motiv und eine Ernüchterung dazu: Dass die Technik wirklich Personal spart, gelinge „in den seltensten Fällen“.
+
 ---
 
 ## Weiterdenken

@@ -91,6 +91,7 @@ Seine Positionen lassen sich keinem Lager ganz zuschlagen. Mit den Gewerkschafte
 - [[DenkerVita/Herbert Brücker|Herbert Brücker]] — Kollege am selben Institut. Brücker erforscht die Zuwanderung, die in Webers Prognosen einer der drei Posten ist.
 - [[DenkerVita/Heiner Flassbeck|Heiner Flassbeck]] — auch er hält niedrigere Löhne für den falschen Weg. Flassbeck denkt dabei an die Nachbarn in der Währungsunion, Weber an die Leistungsfähigkeit im eigenen Land.
 - [[DenkerVita/Teresa Bücker|Teresa Bücker]] — beide widersprechen dem Bild vom faulen Land. Ihr geht es um freie Zeit, ihm um die berufliche Entwicklung.
+- [[DenkerVita/Florian Butollo|Florian Butollo]] — sieht als Soziologe dasselbe Problem, die Menschen werden knapp. Weber will mehr Stunden und bessere Laufbahnen, Butollo fragt, welche Arbeit man bleiben lassen kann.
 
 ---
 

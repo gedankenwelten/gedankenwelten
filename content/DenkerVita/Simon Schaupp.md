@@ -73,6 +73,7 @@ Er arbeitet an der Schnittstelle von Arbeitssoziologie, kritischer Theorie und �
 - [[DenkerVita/Joan Kinyua]] — Kinyua annotierte jahrelang Trainingsdaten für ein, zwei Dollar die Stunde. Ihre Arbeit ist der Prototyp dessen, was Schaupp algorithmische Arbeitssteuerung nennt: Menschen, die eine KI möglich machen und dabei unsichtbar bleiben. Mit der Data Labelers Association Kenya organisiert sie, was er „Technopolitik von unten“ nennt.
 - [[DenkerVita/Hartmut Rosa]] — „KI ist insbesondere eine Beschleunigungsmaschine“, sagt Schaupp im NANO Talk: Sie beschleunigt Produktion, Verteilung und Konsum und erhöht damit den Durchsatz an Material und Energie. Rosa hat die Beschleunigung als Grundbewegung der Moderne beschrieben und setzt ihr die Resonanz entgegen; Schaupp setzt die kürzere Arbeitszeit dagegen und fragt, wem die Beschleunigung nützt.
 - [[DenkerVita/Valentine Fanjeaux]] — Schaupps „halbe Demokratie“, wir wählen die Regierung, aber nicht den Chef, ist in Bar-le-Duc aufgehoben: Die Belegschaft hat ihre Produktionsleiterin zur Vorsitzenden gewählt. Die ARTE-Kamera zeigt auch den Preis, drei bis vier Stunden mehr am Tag für das gleiche Geld, und damit eine Spannung zu seiner Forderung nach weniger Arbeit.
+- [[DenkerVita/Florian Butollo|Florian Butollo]] — Auch er geht als Arbeitssoziologe in die Betriebe. Er rechnete mit algorithmischer Kontrolle und fand vor allem Personalmangel. Kürzer arbeiten wollen beide.
 
 ## Gedankenwelten-Notes
 

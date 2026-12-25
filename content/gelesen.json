@@ -174,11 +174,6 @@
    "aufrufe": 7
   },
   {
-   "pfad": "/Zeitgeist/Marcant-und-Maren-Kindheit-in-der-Neonazi-Szene",
-   "leser": 6,
-   "aufrufe": 7
-  },
-  {
    "pfad": "/DenkerVita/Andreas-Schmitz",
    "leser": 6,
    "aufrufe": 6
@@ -220,6 +215,11 @@
   },
   {
    "pfad": "/Zeitgeist/Dietmar-Dath-und-Wolfgang-M.-Schmitt-Verschwendung-als-Moeglichkeit",
+   "leser": 5,
+   "aufrufe": 6
+  },
+  {
+   "pfad": "/Zeitgeist/Marcant-und-Maren-Kindheit-in-der-Neonazi-Szene",
    "leser": 5,
    "aufrufe": 6
   },
@@ -316,7 +316,7 @@
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
      "leser": 41,
-     "aufrufe": 57
+     "aufrufe": 56
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -335,8 +335,8 @@
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-     "leser": 15,
-     "aufrufe": 15
+     "leser": 14,
+     "aufrufe": 14
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
@@ -379,11 +379,6 @@
      "aufrufe": 4
     },
     {
-     "pfad": "/DenkerVita/Valentina-Chiofalo",
-     "leser": 4,
-     "aufrufe": 4
-    },
-    {
      "pfad": "/Denker/Rainer-Mausfeld-Warum-schweigen-die-Lämmer",
      "leser": 3,
      "aufrufe": 6
@@ -415,6 +410,11 @@
     },
     {
      "pfad": "/DenkerVita/Felix-Benneckenstein",
+     "leser": 3,
+     "aufrufe": 3
+    },
+    {
+     "pfad": "/DenkerVita/Valentina-Chiofalo",
      "leser": 3,
      "aufrufe": 3
     },
@@ -784,11 +784,6 @@
      "aufrufe": 7
     },
     {
-     "pfad": "/Zeitgeist/Marcant-und-Maren-Kindheit-in-der-Neonazi-Szene",
-     "leser": 6,
-     "aufrufe": 7
-    },
-    {
      "pfad": "/DenkerVita/Andreas-Schmitz",
      "leser": 6,
      "aufrufe": 6
@@ -830,6 +825,11 @@
     },
     {
      "pfad": "/Zeitgeist/Dietmar-Dath-und-Wolfgang-M.-Schmitt-Verschwendung-als-Moeglichkeit",
+     "leser": 5,
+     "aufrufe": 6
+    },
+    {
+     "pfad": "/Zeitgeist/Marcant-und-Maren-Kindheit-in-der-Neonazi-Szene",
      "leser": 5,
      "aufrufe": 6
     },

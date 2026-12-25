@@ -397,6 +397,10 @@ Bregman will vom Gedanken der Erbsünde den Zweifel an sich selbst behalten. Der
 
 Der Gedanke nimmt Bregmans Welpen als Beispiel: Wer dazugehören will, ist angenehm und läuft auch mit. Dort bekommt auch der Wolf seinen Schatten.
 
+### → [[Zeitgeist/Florian Butollo — Das knappe Gut Arbeit|Florian Butollo — Das knappe Gut Arbeit]]
+
+Welche Arbeit trägt uns, und welche könnte weg? Bregman liest es an den Listen der unverzichtbaren Berufe ab, der Soziologe Florian Butollo fragt es, weil überall Menschen fehlen.
+
 ### → [[Gedanken/Vertrauen und das aufgeloeste Opfer]]
 
 Luc beschreibt die selbsterfüllende Prophezeiung im Kleinen: Wer einem Menschen mit Misstrauen begegnet, bekommt eine Fassade zu sehen.

@@ -249,6 +249,10 @@ Schaupps zweite Hälfte der Demokratie, gefilmt: Eine Belegschaft wählt ihren V
 
 Die japanische Soziologin Chizuko Ueno fragt seit 1990, warum die Arbeit an Kinderbett und Sterbebett unter aller anderen steht. Redeckers Satz, je notwendiger etwas sei, desto mehr halte man es unten, liest sich wie eine Antwort darauf; die Verbindung ist unsere.
 
+### → [[Zeitgeist/Florian Butollo — Das knappe Gut Arbeit|Florian Butollo — Das knappe Gut Arbeit]]
+
+Schaupps Beschleunigungsmaschine aus der Nähe: Butollo fragt eine Podcasterin, ob sie mit KI weniger arbeitet. Tut sie nicht. In der Note haben wir nachgerechnet, dass die Arbeitszeit je Kopf in Deutschland von 1960 an trotzdem über Jahrzehnte sank.
+
 ---
 
 ## Weiterdenken

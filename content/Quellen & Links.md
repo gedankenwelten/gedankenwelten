@@ -16,6 +16,17 @@ tags:
 | **DenkerVita** | [[DenkerVita/Jim Al-Khalili]] · [[DenkerVita/Robin Dunbar]] · [[DenkerVita/Michael Gazzaniga]] · [[DenkerVita/Gillian Forrester]] |
 | **Transkript** | `Gedankenwelten/Transkripte/ARTE_Gehirn_1_Denkorgan_Transkript.txt` · `ARTE_Gehirn_2_Beziehungen_Transkript.txt` · `AlKhalili_Haelften_Transkript.txt` |
 
+## Florian Butollo — Das knappe Gut Arbeit (2026)
+
+| | |
+|---|---|
+| **Gespräch / Podcast** | [Florian Butollo, Das knappe Gut Arbeit und ich](https://www.youtube.com/watch?v=S8nRRGKfMpQ) (Einmischen! Politik Podcast, Jenny Günther, 31.08.2026) |
+| **Buch** | [*Das knappe Gut Arbeit*](https://www.suhrkamp.de/buch/florian-butollo-das-knappe-gut-arbeit-t-9783518128152), Suhrkamp 2026 · [Leseprobe](https://res.cloudinary.com/suhrkamp/images/q_auto/v1769822865/162724/das-knappe-gut-arbeit_9783518128152_leseprobe.pdf) |
+| **Daten** | [Institut Arbeit und Qualifikation, Erwerbstätige und Arbeitsstunden 1970–2025](https://www.sozialpolitik-aktuell.de/files/sozialpolitik-aktuell/_Politikfelder/Arbeitsmarkt/Datensammlung/PDF-Dateien/tabIV46.pdf) (eigene Grafik) |
+| **Notiz** | [[Zeitgeist/Florian Butollo — Das knappe Gut Arbeit]] |
+| **DenkerVita** | [[DenkerVita/Florian Butollo]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Butollo_KnappesGutArbeit_Transkript.txt` (genauer im Wortlaut: `Butollo_KnappesGutArbeit_Whisper.txt`) |
+
 ## Lea Gimpel — Die große Einhegung (re:publica 26)
 
 | | |

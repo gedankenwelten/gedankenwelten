@@ -84,6 +84,7 @@ Nachtwey kommt aus der radikalen Linken (Linksruck, frühe 2000er) und ist heute
 - [[DenkerVita/Steve Bannon]] — Nachtwey beschreibt die Erzählung vom reinigenden Feuer: Erst muss alles brennen, dann entsteht etwas Reineres. In Bannons Endzeitfilmen sah eine Filmkritikerin genau diese Einladung, und aus *The Fourth Turning* nahm er die Vorstellung, dass jeder Zyklus der Geschichte in einem Winter endet. Nach Nachtwey verschont die rechte Destruktivität die Mächtigen; daran lässt sich Bannons Selbstbild als Gegner der Wall Street prüfen.
 - [[DenkerVita/Wendy Brown]] — Bei beiden ist das Autoritäre kein Gegner des Marktes. Brown sieht rechtsautoritäre Bewegungen in den Ruinen des Neoliberalismus wachsen, Nachtwey eine Rebellion gegen die normativen Einbettungen des Kapitalismus, die einen „entfesselten, muskulären Kapitalismus“ will, ohne die Sperrklinken gegen Diskriminierung. Brown liefert die Genealogie, Nachtwey die Gefühlslage der Gegenwart.
 - [[DenkerVita/Kevin Roberts|Kevin Roberts]] — In Nachtweys re:publica-Vortrag steht das Buch des Heritage-Präsidenten für die Verbindung von Zerstörung und Wiedergeburt. Der Untertitel vom Niederbrennen wurde vor dem Erscheinen geändert, das Bild vom kontrollierten Brand blieb im Buch.
+- [[DenkerVita/Florian Butollo|Florian Butollo]] — Mit ihm gab Nachtwey 2018 einen Band zu Marx heraus. Die einseitige Erzählung vom Abstieg teilt Butollo heute nicht, weil Beschäftigte an Marktmacht gewonnen hätten. Einen Namen nennt er dabei nicht, die Gegenüberstellung ist unsere.
 
 ---
 

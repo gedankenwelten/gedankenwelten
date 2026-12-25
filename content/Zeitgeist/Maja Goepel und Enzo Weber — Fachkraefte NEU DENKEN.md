@@ -306,6 +306,10 @@ Er leitet am selben Institut die Migrationsforschung, untersucht also die Leute,
 
 Zwei Tage vor Webers Gespräch saßen vier Journalisten über derselben Frage. Die Nachbesprechung dort trägt nach, was Webers eigenes Institut im Oktober 2026 fand: Bei jungen Beschäftigten wiegt die schwache Konjunktur schwerer als die Nähe zur KI, mit einem Warnsignal in der Industrie.
 
+### → [[Zeitgeist/Florian Butollo — Das knappe Gut Arbeit|Florian Butollo — Das knappe Gut Arbeit]]
+
+Dieselbe Diagnose, eine andere Kur: Auch der Soziologe Florian Butollo sieht, dass die Menschen knapp werden. Weber sucht die fehlenden Stunden dort, wo Laufbahnen abknicken. Butollo fragt, welche Arbeit wir bleiben lassen könnten.
+
 ---
 
 ## Weiterdenken

@@ -73,6 +73,7 @@ Ihre Urteile können hart ausfallen. Einen Monat nach der Landtagswahl in Sachse
 - [[DenkerVita/Felix Benneckenstein|Felix Benneckenstein]] — Zwei, die ihren Ausstieg öffentlich erzählen und sich die Ausrede nehmen: Sie sagte dem *nd*, sie hätte es besser wissen müssen, er, er habe sich das „gezielt rausgepickt“. Die Wege sind sehr verschieden, bei ihr etwa ein Jahr in einer Partei, bei ihm rund neun Jahre Neonazi-Szene; das Nebeneinander ist unseres.
 - [[DenkerVita/Justus Bender|Justus Bender]] — Im Oktober 2026 ihr Gast und Streitpartner: Er warnt davor, dass Demokraten sich über Einzelheiten zerstreiten, sie antwortet, diese Einzelheiten seien das Leben der Menschen.
 - [[DenkerVita/Philipp Gassert|Philipp Gassert]] — Im Oktober 2026 ihr Gast. Sie will Wohnungskonzerne enteignen, zur Not ohne Entschädigung, er hält das im Rechtsstaat für unmöglich und sucht eine Mehrheit gegen rechts. Eine klare Lösung sieht auch er nicht.
+- [[DenkerVita/Florian Butollo|Florian Butollo]] — Im August 2026 ihr Gast. Sie hält den Ruf nach mehr Arbeit für einen Versuch, die Löhne zu drücken; er gibt ihr in vielem recht und sieht das Motiv heute eher im Personalmangel.
 
 ## Gedankenwelten-Notes
 
@@ -84,3 +85,4 @@ Ihre Urteile können hart ausfallen. Einen Monat nach der Landtagswahl in Sachse
 - [[Zeitgeist/Christian Goeschel — Mussolini und Hitler|Christian Goeschel — Mussolini und Hitler]]
 - [[Geistesblitz/Harald Meller und Kai Michel — Im Herzen der Macht|Harald Meller und Kai Michel — Im Herzen der Macht]]
 - [[Zeitgeist/Alexander Thiele — Rechtspopulismus und der demokratische Verfassungsstaat|Alexander Thiele — Rechtspopulismus und der demokratische Verfassungsstaat]]
+- [[Zeitgeist/Florian Butollo — Das knappe Gut Arbeit|Florian Butollo — Das knappe Gut Arbeit]]

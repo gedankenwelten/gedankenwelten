@@ -399,6 +399,10 @@ Für Beck zählt bei Gefühlen, was bei mir ankommt. Safranski fragt, was es auf
 
 Meckel erzählt Becks Gedanken mit Kohle: Sparsamere Dampfmaschinen ließen den Verbrauch steigen. Katrin Bennhold hält dagegen, diesmal könnten Maschinen auch die neue Arbeit übernehmen, die dabei entsteht.
 
+### → [[Zeitgeist/Florian Butollo — Das knappe Gut Arbeit|Florian Butollo — Das knappe Gut Arbeit]]
+
+Der Soziologe Butollo sieht dieselbe Bewegung und nennt einen anderen Grund. Bei Beck wächst der Anspruch, weil der Mensch besser werden will, bei Butollo, weil der Wettbewerb jede gesparte Stunde zur neuen Erwartung macht.
+
 ---
 
 ## Weiterdenken

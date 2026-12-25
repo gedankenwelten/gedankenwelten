@@ -216,6 +216,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Aimée van Baalen|Aimée van Baalen]]** — Klimaaktivistin, früher Sprecherin der Letzten Generation, seit 2025 mit Guter Grund im Streit ums Grundwasser (Treuchtlingen, Baruth)
 
+**[[DenkerVita/Florian Butollo|Florian Butollo]]** — Arbeitssoziologe, Professor für Digitale Transformation und Arbeit an der Goethe-Universität Frankfurt (*Das knappe Gut Arbeit*); zeigt, warum trotz Automatisierung Arbeitskräfte knapp werden, und fragt, wofür wir arbeiten wollen
+
 **[[DenkerVita/Kristina Becker|Kristina Becker]]** — Kommunalpolitikerin (CSU), Erste Bürgermeisterin von Treuchtlingen, steht im Streit um das Tiefengrundwasser zwischen Gewerbe, Bürgern und Schutz
 
 **[[DenkerVita/Dorothee Bucka|Dorothee Bucka]]** — Wasser-Aktivistin, Wassergruppe Treuchtlingen; will das Wasserrecht zurück in Bürgerhand

@@ -285,6 +285,10 @@ Ein Theoriemodell zum Pol der Türme: Je mehr Maschinen arbeiten, desto teurer w
 
 Der Leiter der IAB-Prognosen im Juni 2026: Informatiker und Übersetzer geraten unter Druck, den Arbeitsmarkt insgesamt beherrsche die KI bisher nicht. Wer nach einem KI-sicheren Job fragt, den fragt er zurück, ob er wirklich einen Job wolle, an dem aller Fortschritt vorbeigeht.
 
+### → [[Zeitgeist/Florian Butollo — Das knappe Gut Arbeit|Florian Butollo — Das knappe Gut Arbeit]]
+
+Die Gegenstimme zur Prämisse. Der Arbeitssoziologe Florian Butollo suchte mit seiner Forschungsgruppe in Fabriken, Lagern und Kliniken nach Maschinen, die Menschen ersetzen, und fand Betriebe, denen die Leute fehlen. Trägt das, spricht es für die Kalt-Bedingung dieser Spur: Arbeit bleibt zentral. Es sind Eindrücke aus Fallstudien, kein Messwert für den Verlauf, und ob die Arbeit künftig wächst oder schrumpft, nennt er selbst offen.
+
 ## Quellen
 
 *Pilot — die Quellenbasis wächst mit den Sweeps. Erste Anker:*
