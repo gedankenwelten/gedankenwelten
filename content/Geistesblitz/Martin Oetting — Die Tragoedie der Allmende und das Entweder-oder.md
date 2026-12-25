@@ -52,7 +52,7 @@ Keine Nachahmung, nur eine Anlehnung — die Gedanken sind die von Martin Oettin
 Quelle: [Warum wir so polarisiert denken](https://www.youtube.com/watch?v=XtA-bYbMykk) (Martin Oetting, 18.12.2026, 14 Min.) — ein Essay-Video mit Quellenliste in der Beschreibung; Oetting stützt sich vor allem auf die Kurzfassung des Historikers Fabien Locher bei *CNRS News* und den Essay von Michelle Nijhuis in *Aeon*. Das Video enthält eine Einladung zur Veranstaltung „Das Ende der Hilflosigkeit“ von System Delta, GermanZero und Mehr Demokratie ([▶ 3:49](https://www.youtube.com/watch?v=XtA-bYbMykk&t=229)).
 
 > [!info] Wer spricht?
-> **Martin Oetting** (Dr.) — Marktforscher, Unternehmer und politischer Essayist. Promoviert über Mundpropaganda, zehn Jahre Mitinhaber und Forschungschef der Word-of-Mouth-Plattform trnd, heute Autor des Newsletters **Wirtschaft21** und Mitgründer der Initiative **System Delta**, die Wirtschaft als gestaltbares System begreift. Er spricht als Partei: Mitten im Video lädt er zu einem Abend ein, den System Delta mit GermanZero und Mehr Demokratie ausrichtet, am Ende wirbt er für den Newsletter. Es ist seine sechste Note in den Gedankenwelten.
+> **Martin Oetting** (Dr.) — Filmemacher, Autor und YouTuber, früher in der Werbung. Promoviert über Mundpropaganda, zehn Jahre Mitinhaber und Forschungschef der Word-of-Mouth-Plattform trnd, heute Autor des Newsletters **Wirtschaft21** und Mitgründer der Initiative **System Delta**, die Wirtschaft als gestaltbares System begreift. Er spricht als Partei: Mitten im Video lädt er zu einem Abend ein, den System Delta mit GermanZero und Mehr Demokratie ausrichtet, am Ende wirbt er für den Newsletter. Es ist seine sechste Note in den Gedankenwelten.
 >
 > → [[DenkerVita/Martin Oetting|DenkerVita]]
 

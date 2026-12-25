@@ -120,16 +120,16 @@ Und dann: **Basis Nord** — ein geheimer Marinestützpunkt, den die Sowjetunion
 
 ---
 
-### Gestapo trifft NKWD — und Katin
+### Gestapo trifft NKWD — und Katyn
 
-[▶ ~30:00](https://www.youtube.com/watch?v=spIFlsMuSrk&t=1800) — Die Kooperation geht tiefer: 1939 und 1940 halten Gestapo und NKWD mehrere Konferenzen ab, um den polnischen Widerstand zu koordinieren. Informationsaustausch über Saboteure, gemeinsame Planung der Vernichtung der polnischen Elite.
+[▶ 26:53](https://www.youtube.com/watch?v=spIFlsMuSrk&t=1613) — Die Kooperation geht tiefer: 1939 und 1940 halten Gestapo und NKWD mehrere Konferenzen ab, um den Kampf gegen den polnischen Widerstand abzustimmen. Sie tauschen Informationen über Saboteure aus. Und sie hätten dort, sagt Flemig, „letztendlich die physische Vernichtung der polnischen Elite geplant“ *(dafür fehlt nach neuerer Forschung der Beleg → [[#Faktencheck|Faktencheck]])*.
 
 Stalin liefert **600 deutsche Kommunisten und Juden**, die in die UdSSR geflohen waren, direkt an die Gestapo aus — aus sowjetischen Gulags in deutsche Konzentrationslager.
 
-Im Frühjahr 1940: Das **Massaker von Katin**. Auf Befehl des Politbüros erschießt das NKWD rund **22.000 polnische Offiziere, Intellektuelle und Verwaltungsbeamte**. Ziel: Die Führungsstruktur der polnischen Nation dauerhaft zu liquidieren. Ein gemeinsames Projekt zweier totalitärer Systeme gegen ein Volk.
+Im Frühjahr 1940: Das **Massaker von Katyn**. Auf Befehl des Politbüros erschießt das NKWD rund **22.000 polnische Offiziere, Intellektuelle und Verwaltungsbeamte**. Ziel: Die Führungsstruktur der polnischen Nation dauerhaft zu liquidieren. Von diesem Frühjahr an ermordet die deutsche Besatzung in ihrem Teil Polens in der „AB-Aktion“ mehrere Tausend Menschen, vor allem aus der Elite. Zwei Verbrechen gegen dasselbe Volk; dass sie abgesprochen waren, ist nicht belegt.
 
 > [!note] Eigene Einschätzung
-> Das ist der Moment, an dem die ideologische Konkurrenz vollständig von der Interessenkonvergenz überlagert wird. Die Gestapo, die kommunistische Flüchtlinge verfolgte — und das NKWD, das Kommunisten verhörte — sitzen an einem Tisch und planen gemeinsam Vernichtung. Flemig sagt es nicht explizit, aber es liegt nahe: Totalitäre Systeme importieren nicht die Ideologie des Partners. Sie importieren die Methode.
+> Das ist der Moment, an dem die ideologische Konkurrenz vollständig von der Interessenkonvergenz überlagert wird. Die Gestapo, die kommunistische Flüchtlinge verfolgte — und das NKWD, das Kommunisten verhörte — sitzen an einem Tisch. Für den Massenmord an der polnischen Elite brauchte es wohl trotzdem keine Absprache: Beide wollten ein Polen, das sich nicht mehr selbst führen kann, und kamen jeder für sich auf dasselbe Mittel.
 
 ---
 
@@ -145,7 +145,7 @@ Dann: Operation Barbarossa. Die größte Militärinvasion der Geschichte, 3,8 Mi
 
 [▶ ~38:00](https://www.youtube.com/watch?v=spIFlsMuSrk&t=2280) — Was nach dem Krieg folgt, ist die Voraussetzung für Putins Propaganda: keine Aufarbeitung. Das geheime Zusatzprotokoll des Hitler-Stalin-Pakts wurde von der Sowjetunion **bis 1989** geleugnet. Erst unter Gorbatschow wurde es verurteilt. Heute verteidigt Putin den Pakt als „notwendiges Übel" oder sogar als „genialen diplomatischen Schachzug."
 
-Seit 2021 (Gesetz 278-FZ vom 1. Juli): Gesetze, die die Gleichsetzung von Nazi-Deutschland und Sowjetunion unter Strafe stellen. Kritik an der positiven Darstellung der UdSSR gilt als Angriff auf den Staat. Geschichte, die nicht zur Erzählung passt — Katin, die gemeinsame Parade in Brest-Litowsk, Basis Nord, die Gestapo-NKWD-Konferenzen — wird gesetzlich unsichtbar gemacht.
+Seit 2021 (Gesetz 278-FZ vom 1. Juli): Gesetze, die die Gleichsetzung von Nazi-Deutschland und Sowjetunion unter Strafe stellen. Kritik an der positiven Darstellung der UdSSR gilt als Angriff auf den Staat. Geschichte, die nicht zur Erzählung passt — Katyn, die gemeinsame Parade in Brest-Litowsk, Basis Nord, die Gestapo-NKWD-Konferenzen — wird gesetzlich unsichtbar gemacht.
 
 Flemigs Schlussthese ist prägnant: Ideologie ist Schulbuchware. In der Realpolitik arbeiten Diktaturen zusammen, wenn die Interessen es gebieten. Das sah man 1922, 1939 — und es sieht man heute in der Achse Russland-Iran-China-Nordkorea. Unterschiedliche Ideologien, gemeinsames Ziel: die liberale Weltordnung zu destabilisieren.
 
@@ -171,10 +171,11 @@ Flemigs Schlussthese ist prägnant: Ideologie ist Schulbuchware. In der Realpoli
 > [!success] Bestätigt — Basis Nord: sowjetische U-Boot-Basis für die Kriegsmarine
 > Die Basis Basis Nord (auch: Basis West) in der Nähe von Teriberka/Murmansk ist historisch belegt. Sie wurde Ende 1940 aufgegeben, ermöglichte aber deutschen Schiffen im Atlantikfeldzug logistische Unterstützung. Quelle: Robert Forczyk: *Case White: The Invasion of Poland 1939*.
 
-> [!success] Bestätigt — Gestapo-NKWD-Konferenzen 1939/40
-> Historisch belegt: Mehrere Konferenzen zwischen Gestapo und NKWD zur Koordination der Unterdrückung des polnischen Widerstandes. Quellengrundlage: polnische und deutsche Archivmaterialien.
+> [!warning] Nicht belegt — Auf den Konferenzen sei die Vernichtung der polnischen Elite geplant worden
+> Treffen zwischen deutschen und sowjetischen Stellen gab es. Dass dort der Mord an der polnischen Elite verabredet wurde, vermutete die ältere Literatur, weil Katyn und die deutsche AB-Aktion so nah beieinander liegen. Der Historiker Sławomir Kalbarczyk vom polnischen Institut für Nationales Gedenken hält das für widerlegt: In Krakau und Zakopane sei es im Dezember 1939 um den Austausch von Bevölkerung gegangen. Der Mord an den Offizieren sei nach den sowjetischen Akten da noch nicht einmal geplant gewesen, und die Deutschen hätten bis zum Krieg gegen die Sowjetunion wohl nichts von ihm gewusst.
+> Quelle: [Kalbarczyk, in: *Zbrodnia Katyńska*, IPN, S. 18–19](http://pamiec.pl/ftp/pamiec_ebooki/Zbrodnia_katynska.pdf) (polnisch)
 
-> [!success] Bestätigt — Massaker von Katin
+> [!success] Bestätigt — Massaker von Katyn
 > Rund 22.000 polnische Offiziere und Intellektuelle wurden im Frühjahr 1940 auf Befehl des sowjetischen Politbüros erschossen. Die UdSSR leugnete die Verantwortung bis 1990. Quelle: [Europäischer Gerichtshof für Menschenrechte, 2013](https://hudoc.echr.coe.int/).
 
 > [!warning] Vereinfacht — Wirtschaftliche Verluste ohne UdSSR-Unterstützung: „9–12 Monate"
@@ -200,7 +201,7 @@ Fromm analysiert, wie faschistische Charakterstrukturen entstehen und warum Mens
 
 ### → [[Hannah Arendt — Die Banalität des Bösen]]
 
-Arendt beschreibt Bürokratien des Bösen — den industriellen Charakter der Vernichtung, in dem niemand persönlich verantwortlich ist. Die Gestapo-NKWD-Konferenzen sind ein Paradefall: Zwei Geheimpolizeien, die Vernichtungspläne wie Verwaltungsakte behandeln. Katin ist das Produkt: 22.000 Erschießungen, systematisch geplant, akribisch vollzogen — und 50 Jahre geleugnet.
+Arendt beschreibt Bürokratien des Bösen — den industriellen Charakter der Vernichtung, in dem niemand persönlich verantwortlich ist. Katyn, so unsere Einordnung, trägt Züge davon: Das Politbüro fasst einen Beschluss, das NKWD vollzieht ihn an rund 22.000 Menschen, nach Listen, und der Staat leugnet es fünfzig Jahre lang. Flemig nennt Arendt nicht.
 
 ### → [[Konstantin Flemig — Ukraine Gebietsgewinne 2026]]
 
@@ -260,3 +261,6 @@ Später zählt Flemig, wohin diese Erziehung auch führt: Laut Yale-Bericht wurd
 ### → [[Zeitgeist/Christian Goeschel — Mussolini und Hitler#Die Legende von der Parenthese|Christian Goeschel — Mussolini und Hitler]]
 
 Der andere Verbündete, der vergessen wollte. Der Historiker Christian Goeschel beschreibt, wie Italien nach 1945 die Achse zum Tabu machte und den Faschismus zur „Parenthese“ in seiner langen Geschichte erklärte. Anders als in Russland ist der Antifaschismus dort Verfassungsauftrag; das Schweigen über die eigene Rolle als Partner Hitlers gab es trotzdem.
+
+> [!note] Korrekturnotiz, 25.12.2026
+> Hier stand, Gestapo und NKWD hätten die Vernichtung der polnischen Elite gemeinsam geplant, und Katyn sei das „Produkt“ ihrer Konferenzen. Das Erste sagt Flemig, wir hatten es als bestätigt geführt; das Zweite war unser eigener Satz. Beides ist nicht belegt. Außerdem hieß der Ort bei uns „Katin“.

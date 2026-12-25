@@ -240,7 +240,7 @@ Ein zweiter Aussteiger aus der SPD-Fraktion, mit derselben Asymmetrie-Diagnose u
 
 ### → [[Martin Oetting — Erbschaftsteuer, Reiche und das ZDF|Martin Oetting — Die Erbschaftsteuer, Katherina Reiche und das ZDF]]
 
-Kühnerts Tante Susanne hat ein Gegenstück bekommen: Oetting rechnet dieselbe Gegenüberstellung von Depot und Firma am Fall des Neffen durch, der in Karlsruhe klagt. Der Faktencheck dort zeigt auch, dass die Stundung nach geltendem Recht höchstens sieben Jahre läuft; zwanzig sieht erst das SPD-Konzept von 2026 vor.
+Kühnerts Tante Susanne hat ein Gegenstück bekommen: Kühnert stellt Goldbarren gegen ein Milliarden-Firmenerbe, Oetting ein Depot gegen eine Firma, beide eine Million wert. Er rechnet das am Fall eines Neffen durch, der in Karlsruhe klagt. Der Faktencheck dort zeigt auch, dass die Stundung nach geltendem Recht höchstens sieben Jahre läuft; zwanzig sieht erst das SPD-Konzept von 2026 vor.
 
 ### → [[Zeitgeist/Maja Goepel, Astrid Deilmann und Siri Hummel — Zivilgesellschaft NEU DENKEN#Ein Verlust, der frei macht|Maja Göpel, Astrid Deilmann und Siri Hummel — Zivilgesellschaft NEU DENKEN]]
 

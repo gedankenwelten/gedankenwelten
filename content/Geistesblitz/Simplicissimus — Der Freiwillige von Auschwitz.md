@@ -301,7 +301,7 @@ In dieser Note heißt es, Großzügigkeit komme aus der Fülle, und Mangel erzeu
 ### → [[Geistesblitz/Iason Chandrinos — Griechenland unter deutscher Besatzung#Vom Besatzungskrieg zum Bürgerkrieg|Iason Chandrinos — Griechenland unter deutscher Besatzung]]
 Das Spiegelbild: In Griechenland wurde nach dem Bürgerkrieg der kommunistische Anteil am Widerstand aus dem Gedächtnis getilgt, in Polen tilgten die Kommunisten den nicht-kommunistischen und erschossen Pilecki. In beiden Ländern galt der Widerstand gegen die Deutschen danach als verdächtig, nur jeweils der des anderen Lagers.
 
-### → [[Konstantin Flemig — Was Moskau verschweigt: Nazis und Sowjets verbündet#Gestapo trifft NKWD — und Katin|Konstantin Flemig — Was Moskau verschweigt]]
+### → [[Konstantin Flemig — Was Moskau verschweigt: Nazis und Sowjets verbündet#Gestapo trifft NKWD — und Katyn|Konstantin Flemig — Was Moskau verschweigt]]
 Beide Diktaturen richteten ihre Gewalt gegen die polnische Elite, das ist der Hintergrund, vor dem das Pilecki-Institut ihn zum Symbol des Kampfes „gegen beide Totalitarismen“ macht. Und die Gesetze stehen nebeneinander: Russland stellt unter Strafe, die Sowjetunion mit NS-Deutschland gleichzusetzen, Polen stellte 2018 kurz unter Strafe, dem eigenen Volk Mitverantwortung zuzuschreiben.
 
 ### → [[Paul Ricoeur — Die zweite Naivitaet#7. Das Tragische des Handelns — zwischen dem Übel und dem Schlimmeren|Paul Ricœur — Die zweite Naivität]]

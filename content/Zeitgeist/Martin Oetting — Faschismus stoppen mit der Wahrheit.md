@@ -36,7 +36,7 @@ aliases:
 Quelle: [Was wir jetzt tun müssen, um den Faschismus zu stoppen.](https://www.youtube.com/watch?v=2gAesrpJ8yQ)
 
 > [!info] Wer spricht?
-> **Martin Oetting** (Dr.) ist ein deutscher Marktforscher, Unternehmer und politischer Essayist — einer, der vom Werben übers Filmemachen zur großen Systemfrage kam. Promoviert über Mundpropaganda, jahrelang Mitinhaber und Forschungschef der Word-of-Mouth-Plattform **trnd**, schreibt er heute den Newsletter **Wirtschaft21**, betreibt einen politischen YouTube-Kanal und baut die zivilgesellschaftliche Initiative **System Delta** auf. Sein Anliegen: Wirtschaft nicht als Naturgesetz, sondern als gestaltbares System zu begreifen — und durch Druck aus der Bevölkerung die Parteien zur ehrlichen Auseinandersetzung mit der Faktenlage zu zwingen, bevor die Multikrise dem Faschismus die Tür öffnet.
+> **Martin Oetting** (Dr.) ist Filmemacher, Autor und YouTuber — einer, der vom Werben übers Filmemachen zur großen Systemfrage kam. Promoviert über Mundpropaganda, jahrelang Mitinhaber und Forschungschef der Word-of-Mouth-Plattform **trnd**, schreibt er heute den Newsletter **Wirtschaft21**, betreibt einen politischen YouTube-Kanal und baut die zivilgesellschaftliche Initiative **System Delta** auf. Sein Anliegen: Wirtschaft nicht als Naturgesetz, sondern als gestaltbares System zu begreifen — und durch Druck aus der Bevölkerung die Parteien zur ehrlichen Auseinandersetzung mit der Faktenlage zu zwingen, bevor die Multikrise dem Faschismus die Tür öffnet.
 >
 > → [[DenkerVita/Martin Oetting|DenkerVita]]
 

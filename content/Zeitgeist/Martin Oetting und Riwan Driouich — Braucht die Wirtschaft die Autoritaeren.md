@@ -53,7 +53,7 @@ Keine Nachahmung, nur eine Anlehnung — die Gedanken sind die von Martin Oettin
 Quellen: [Die dunkle Allianz gegen unsere Freiheit](https://www.youtube.com/watch?v=1GcaOETrwzM) (Martin Oetting, 28.07.2026, 14 Min.) · [Fascistic turn in Europe: debunking its drivers, trends and ways forward](https://www.youtube.com/watch?v=7NWPrUiYuwQ) (Webinar des European Environmental Bureau und der Wellbeing Economy Alliance in der „Reclaim the Economy Week“, 29.01.2026, 90 Min., Englisch) · [Am Ende des Wirtschaftswachstums … wird's besser](https://www.youtube.com/watch?v=hTaE_fjR52I) (Martin Oetting, 13.01.2026, 18 Min.) · Steffen Lange und Matthias Schmelzer: [Beyond Growth: Europe's Path to Sustainability and Stability](https://www.intereconomics.eu/contents/year/2025/number/6/article/beyond-growth-europe-s-path-to-sustainability-and-stability.html), *Intereconomics* 60 (6), 2025, S. 329–335
 
 > [!info] Wer spricht?
-> **Martin Oetting** (Dr.) — Marktforscher, Unternehmer und politischer Essayist, Autor des Newsletters **Wirtschaft21** und Mitgründer der Initiative **System Delta**, die Wirtschaft als gestaltbares System begreift. Er erzählt in beiden Videos fremde Arbeiten für ein breites Publikum nach und sagt dazu, wo er eigene Thesen anfügt.
+> **Martin Oetting** (Dr.) — Filmemacher, Autor und YouTuber, früher in der Werbung, Autor des Newsletters **Wirtschaft21** und Mitgründer der Initiative **System Delta**, die Wirtschaft als gestaltbares System begreift. Er erzählt in beiden Videos fremde Arbeiten für ein breites Publikum nach und sagt dazu, wo er eigene Thesen anfügt.
 >
 > → [[DenkerVita/Martin Oetting|DenkerVita]]
 >

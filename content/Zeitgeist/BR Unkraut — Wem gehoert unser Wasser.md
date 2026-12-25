@@ -329,7 +329,7 @@ Die Historikerin Annette Kehnel zählt das Grundwasser ausdrücklich zu den Ding
 
 ### → [[Geistesblitz/Martin Oetting — Die Tragoedie der Allmende und das Entweder-oder#Allmende ist nicht Niemandsland|Martin Oetting — Die Tragödie der Allmende und das Entweder-oder]]
 
-Der Marktforscher und Essayist Martin Oetting trennt den offenen Zugang, bei dem jeder nimmt, von der Allmende, die eine Gemeinschaft verwaltet, und vermutet, das Entweder-oder von Privateigentum und Staat stamme aus Hardins Bild. Das Grundwasser unter Treuchtlingen passt in keine seiner Schubladen: Es gehört niemandem, und eine Behörde vergibt Erlaubnisse. Huttenwang dagegen ist der Fall, den Oetting meint, wenn er sagt, dass „Menschen, die sich dezentral gemeinsam organisieren“, Lösungen finden. Dass beide Wege tragen können, Selbstverwaltung wie Behörde, ist unsere Lesart.
+Der Filmemacher und Autor Martin Oetting trennt den offenen Zugang, bei dem jeder nimmt, von der Allmende, die eine Gemeinschaft verwaltet, und vermutet, das Entweder-oder von Privateigentum und Staat stamme aus Hardins Bild. Das Grundwasser unter Treuchtlingen passt in keine seiner Schubladen: Es gehört niemandem, und eine Behörde vergibt Erlaubnisse. Huttenwang dagegen ist der Fall, den Oetting meint, wenn er sagt, dass „Menschen, die sich dezentral gemeinsam organisieren“, Lösungen finden. Dass beide Wege tragen können, Selbstverwaltung wie Behörde, ist unsere Lesart.
 
 ### → [[Geistesblitz/Johannes Euler — Commons jenseits von Markt und Staat#Die Fragerunde|Johannes Euler — Commons jenseits von Markt und Staat]]
 

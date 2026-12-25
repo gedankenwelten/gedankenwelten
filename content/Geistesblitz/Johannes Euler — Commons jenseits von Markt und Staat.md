@@ -341,7 +341,7 @@ Euler nennt Commons eine umkämpfte Praxis, in der es auch um Verteidigung geht.
 
 ### → [[Geistesblitz/Martin Oetting — Die Tragoedie der Allmende und das Entweder-oder#Was zwischen Markt und Staat schon da ist|Martin Oetting — Die Tragödie der Allmende und das Entweder-oder]]
 
-Der Marktforscher Martin Oetting geht denselben Weg von Hardins Weide zu Ostrom und wird dabei schärfer: Die Tragödie sei „totaler erfundener Quatsch“. Euler sagt vorsichtiger, Ostrom habe Hardin „in ihrer Grundsätzlichkeit“ widerlegt, und geht dann einen Schritt weiter, zur Gütermatrix. Oettings Nachbesprechung findet, als unsere Einordnung, dass vieles, was zwischen Markt und Staat lange hält, groß und darum unsichtbar geworden ist. Das steht nahe bei Eulers „weit verbreitetem Missverständnis“, Commons gebe es nur in Alternativprojekten. Ob Euler eine Genossenschaftsbank ein Commons nennen würde, sagt er nicht.
+Der Filmemacher und Autor Martin Oetting geht denselben Weg von Hardins Weide zu Ostrom und wird dabei schärfer: Die Tragödie sei „totaler erfundener Quatsch“. Euler sagt vorsichtiger, Ostrom habe Hardin „in ihrer Grundsätzlichkeit“ widerlegt, und geht dann einen Schritt weiter, zur Gütermatrix. Oettings Nachbesprechung findet, als unsere Einordnung, dass vieles, was zwischen Markt und Staat lange hält, groß und darum unsichtbar geworden ist. Das steht nahe bei Eulers „weit verbreitetem Missverständnis“, Commons gebe es nur in Alternativprojekten. Ob Euler eine Genossenschaftsbank ein Commons nennen würde, sagt er nicht.
 
 ### → [[Zeitgeist/Annette Kehnel — Vom Mittelalter für die Zukunft lernen#Backhaus und Kühlhaus|Annette Kehnel — Vom Mittelalter für die Zukunft lernen]]
 

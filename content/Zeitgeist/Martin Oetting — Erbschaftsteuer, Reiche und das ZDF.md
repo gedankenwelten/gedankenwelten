@@ -52,7 +52,7 @@ Keine Nachahmung, nur eine Anlehnung — die Gedanken sind die von Martin Oettin
 Quelle: [Katharina Reiche, der ZDF-Redakteur, die Erbschaftssteuer und das Bundesverfassungsgericht](https://www.youtube.com/watch?v=kBPC-yPWOC8) (Martin Oetting, 27.10.2026, 25 Min.) — der kommentierte Ausschnitt stammt aus der [Pressekonferenz zur Herbstprojektion 2026](https://www.youtube.com/live/AIy2Xr-s08c?t=2680) (phoenix, ab 44:40).
 
 > [!info] Wer spricht?
-> **Martin Oetting** (Dr.) — Marktforscher, Unternehmer und politischer Essayist. Promoviert über Mundpropaganda, zehn Jahre Mitinhaber und Forschungschef der Word-of-Mouth-Plattform trnd, heute Autor des Newsletters **Wirtschaft21** und Mitgründer der Initiative **System Delta**, die Wirtschaft als gestaltbares System begreift. In diesem Video spricht er als Partei, und er sagt es: Er hat den [Unternehmer-Aufruf](https://www.unternehmer-aufruf.de/) für eine gerechtere Erbschaftsteuer mitunterzeichnet ([▶ 9:06](https://www.youtube.com/watch?v=kBPC-yPWOC8&t=546)).
+> **Martin Oetting** (Dr.) — Filmemacher, Autor und YouTuber, früher in der Werbung. Promoviert über Mundpropaganda, zehn Jahre Mitinhaber und Forschungschef der Word-of-Mouth-Plattform trnd, heute Autor des Newsletters **Wirtschaft21** und Mitgründer der Initiative **System Delta**, die Wirtschaft als gestaltbares System begreift. In diesem Video spricht er als Partei, und er sagt es: Er hat den [Unternehmer-Aufruf](https://www.unternehmer-aufruf.de/) für eine gerechtere Erbschaftsteuer mitunterzeichnet ([▶ 9:06](https://www.youtube.com/watch?v=kBPC-yPWOC8&t=546)).
 >
 > → [[DenkerVita/Martin Oetting|DenkerVita]]
 
@@ -279,7 +279,7 @@ Reiches Satz, man unterscheide nicht zwischen betriebsgebundenem und freiem Kapi
 
 ### → [[Zeitgeist/Kevin Kuehnert — Lobbyist fuer die Zivilgesellschaft|Kevin Kühnert — Lobbyist für die Zivilgesellschaft]]
 
-Kühnert spielt dasselbe Gedankenexperiment durch: Tante Susanne vererbt Goldbarren, darauf „einen saftigen zweistelligen Prozentsatz“, auf das Milliarden-Firmenerbe „so gut wie gar nichts“. Gegen den Insolvenz-Mythos setzen beide die Stundung als gewöhnlichen Kredit. Kühnert spricht von bis zu zwanzig Jahren; geltendes Recht sind höchstens sieben, mit Zinsen ab dem zweiten Jahr, zwanzig Jahre stehen erst im SPD-Konzept von 2026 (→ [[#Faktencheck|Faktencheck]]). Beide sprechen offen als Partei.
+Kühnert spielt ein ähnliches Gedankenexperiment durch: Tante Susanne vererbt Goldbarren, darauf „einen saftigen zweistelligen Prozentsatz“, auf das Milliarden-Firmenerbe „so gut wie gar nichts“. Gegen den Insolvenz-Mythos setzen beide die Stundung als gewöhnlichen Kredit. Kühnert spricht von bis zu zwanzig Jahren; geltendes Recht sind höchstens sieben, mit Zinsen ab dem zweiten Jahr, zwanzig Jahre stehen erst im SPD-Konzept von 2026 (→ [[#Faktencheck|Faktencheck]]). Beide sprechen offen als Partei.
 
 ### → [[Zeitgeist/Staiy — News Briefwahl, Femizid und Erbschaftssteuer (28.08.2026)|Staiy — News Briefwahl, Femizid und Erbschaftssteuer (28.08.2026)]]
 

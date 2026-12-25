@@ -144,7 +144,7 @@ Gegen die radikale Rechte zieht er eine klare Linie. Für den übrigen Streit sa
 
 <details><summary>Weitere Notes, die sich auf ihn beziehen (13)</summary>
 
-- [[Zeitgeist/Martin Oetting — Erbschaftsteuer, Reiche und das ZDF|Martin Oetting — Erbschaftsteuer, Reiche und das ZDF]] — rechnet sein Beispiel von Tante Susanne am Fall eines klagenden Neffen durch; dort auch der Faktencheck zur Stundung.
+- [[Zeitgeist/Martin Oetting — Erbschaftsteuer, Reiche und das ZDF|Martin Oetting — Erbschaftsteuer, Reiche und das ZDF]] — rechnet ein ähnliches Beispiel durch, ein Depot gegen eine Firma, am Fall eines klagenden Neffen; dort auch der Faktencheck zur Stundung.
 - [[Zeitgeist/Die Anstalt — Warum Wohnen unbezahlbar wird|Die Anstalt — Warum Wohnen unbezahlbar wird]] — führt seine Wohngeld-Rechnung als Szene vor, mit Wien als Gegenbild.
 - [[Zeitgeist/Valentiner und Moini - GFF-Gutachten AfD verfassungswidrig|Valentiner und Moini — GFF-Gutachten]] — sein „heiliger Schein“ gegen das juristische Gutachten.
 - [[Zeitgeist/Marco Buelow — Korrumpiert|Marco Bülow — Korrumpiert]] — der zweite Aussteiger aus der SPD-Fraktion, der das Abschleifen anders liest.
