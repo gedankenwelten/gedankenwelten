@@ -308,7 +308,7 @@ Heins Satz, dass „Wandel durch Handel“ immer nur die anderen wandeln sollte,
 
 ### → [[Susanne Weigelin-Schwiedrzik — China in den Krieg treiben]]
 
-Sie beschreibt Chinas Weg als „Häfen statt Stützpunkte", Heins Hambantota-Befund spricht dagegen. Sein Bündnis der Mittelmächte mit Japan, Australien und Indien ist genau das, was China laut ihr verhindern muss; ihr Gegenbild für Europa ist das Beiboot, das Verbindung zu allen Großen hält.
+Sie beschreibt einen Weg über Häfen, ohne Truppen überall in der Welt; Hein sieht diese Häfen oft im Zusammenhang mit einer Militarisierung. Zu seinem Bündnis der Mittelmächte gehören Japan, Australien und Indien, und einen Zusammenschluss Japans mit diesen Ländern will China ihr zufolge verhindern; ihr Gegenbild für Europa ist das Beiboot, das Verbindung zu allen Großen hält.
 
 ### → [[Martin Oetting — Happy Planet Index 2026]]
 

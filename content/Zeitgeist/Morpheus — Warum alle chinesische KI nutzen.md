@@ -249,7 +249,7 @@ KI-Modelle lesen täglich Verträge in Anwaltskanzleien, Patientenakten in Krank
 
 ### → [[Susanne Weigelin-Schwiedrzik — China in den Krieg treiben]]
 
-Die geopolitische Lesart zur Technik hier: Chinas offene Modelle als risikobewusste Wette auf breite Anwendung gegen Amerikas Wette auf die Superintelligenz. Ihre These, Sanktionen erzeugten Konkurrenten, findet in MoE und Effizienz ihre Anschauung; die Destillation relativiert sie.
+Die geopolitische Lesart zur Technik hier: Chinas offene Modelle als risikobewusste Wette auf breite Anwendung gegen Amerikas Wette auf die Superintelligenz. Der Gedanke aus dem Gespräch, Sanktionen könnten China zu einer besseren Erfindung treiben, findet in MoE und Effizienz ihre Anschauung; die Destillation relativiert sie.
 
 ### → [[Zeitgeist/rp26 — KI-Industriepolitik richtig gemacht]]
 

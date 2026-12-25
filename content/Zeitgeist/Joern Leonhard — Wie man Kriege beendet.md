@@ -382,7 +382,7 @@ Leonhard stellt 1918 gegen 1945: hier die Legende vom unbesiegten Heer, dort die
 
 ### → [[Susanne Weigelin-Schwiedrzik — Chinas Neuordnung der Welt]]
 
-Japan ist für Leonhard neben Deutschland der erfolgreichste Lernprozess nach einer Niederlage. Weigelin-Schwiedrzik zeigt, wie dieser Erfolg von innen klingen kann, wenn japanische Außenpolitiker vom eigenen Land als „Sklavenstaat“ sprechen. Hat die Chance der Niederlage ein Verfallsdatum?
+Japan ist für Leonhard neben Deutschland der erfolgreichste Lernprozess nach einer Niederlage. Weigelin-Schwiedrzik zeigt, wie dieser Erfolg von innen klingen kann, wenn in japanischer Literatur zur Außenpolitik vom eigenen Land als „Sklavenstaat“ die Rede ist. Hat die Chance der Niederlage ein Verfallsdatum?
 
 ### → [[Zeitgeist/Ulrike von Hirschhausen — Eingefrorene Konflikte|Ulrike von Hirschhausen — Eingefrorene Konflikte]]
 

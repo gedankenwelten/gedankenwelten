@@ -303,7 +303,7 @@ Die Vorgeschichte der Umarmung. Im Mai 2026 in Peking empfingen weder Xi noch se
 
 ### → [[Zeitgeist/Susanne Weigelin-Schwiedrzik — Chinas Neuordnung der Welt#Die ménage à trois und ihr Preis|Susanne Weigelin-Schwiedrzik — Chinas Neuordnung der Welt]]
 
-Im August beschrieb die Sinologin Trump, Putin und Xi als *ménage à trois*: drei etwa gleich starke Akteure, „nicht Freundschaft, aber Anerkennung“, verbunden durch das Wissen, keinen Krieg gegeneinander führen zu wollen. In Shenzhen sitzen die drei zum ersten Mal gemeinsam am Tisch, doch Steimer verneint die Prämisse: Auf Augenhöhe seien sie nicht, Putin bekomme seinen Platz von den beiden anderen. Weigelin-Schwiedrziks Methode antwortet zugleich auf den Blumenschmuck. Sie vergleicht, was gesagt, getan und gedacht wird, und das Schweigen dazwischen ist bei ihr ein Datum, aber nur zusammen mit dem Handeln.
+Im Juni beschrieb die Sinologin Trump, Putin und Xi als mögliche *ménage à trois*: drei etwa gleich starke Akteure, „nicht Freundschaft, aber Anerkennung“, verbunden durch das Wissen, keinen Krieg gegeneinander führen zu wollen. In Shenzhen sitzen die drei zum ersten Mal gemeinsam am Tisch, doch Steimer verneint die Prämisse: Auf Augenhöhe seien sie nicht, Putin bekomme seinen Platz von den beiden anderen. Weigelin-Schwiedrziks Methode antwortet zugleich auf den Blumenschmuck. Sie vergleicht, was gesagt, getan und gedacht wird, und das Schweigen dazwischen ist bei ihr ein Datum, aber nur zusammen mit dem Handeln.
 
 ### → [[Zeitgeist/Hanna Notte und Sergey Lagodinsky — Globales Kraeftemessen#Das Bild vom isolierten Russland|Hanna Notte und Sergey Lagodinsky — Globales Kräftemessen]]
 

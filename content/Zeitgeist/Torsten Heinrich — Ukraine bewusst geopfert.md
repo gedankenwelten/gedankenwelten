@@ -147,7 +147,7 @@ Das ist der entscheidende Unterschied zu Sonneborn: Sonneborn sieht Absicht (Kri
 
 ### → [[Susanne Weigelin-Schwiedrzik — Chinas Neuordnung der Welt]]
 
-Dieselbe Skepsis gegen das Wort Masterplan, gegensätzlich verbucht. Die Trennung von Nutzen und Absicht — dass ein eingefrorener Krieg Russland bindet, macht ihn noch nicht zum Plan — wendet Weigelin-Schwiedrzik auf China an, wenn sie sagt, auch in Peking habe 2013 niemand die eigene Belt-and-Road-Strategie gekannt. Bei der Rechnung trennen sie sich. „Zum Sterben zu viel, zum Leben zu wenig" beschreibt eine Ukraine, die zwischen Großmächten verheizt wird, und behandelt das als Skandal; sie beschreibt denselben Vorgang von oben und mit trockenem Spott als vertrauensbildende Maßnahme — Grönland für Trump, die Ostukraine für Putin, Taiwan für Xi —, deren Ertrag weniger Krieg an den Rändern sei. Wer beide liest, sieht, was diese Nüchternheit kostet.
+Eine ähnliche Vorsicht, gegensätzlich verbucht (so unsere Lesart). Die Trennung von Nutzen und Absicht — dass ein eingefrorener Krieg Russland bindet, macht ihn noch nicht zum Plan — wendet Weigelin-Schwiedrzik auf China an, wenn sie sagt, auch in Peking habe 2013 niemand die eigene Belt-and-Road-Strategie gekannt. Bei der Rechnung trennen sie sich. „Zum Sterben zu viel, zum Leben zu wenig" gilt der Hilfe für die Ukraine unter Biden. Sie tippt mit trockenem Spott, wie ein Tauschgeschäft der drei Großen aussehen könnte, Grönland für Trump, die Ostukraine für Putin, Taiwan für Xi, und hält es selbst für unwahrscheinlich. Nebeneinander gelegt erinnern die beiden an die, über die dabei verhandelt würde.
 
 ### → [[Konstantin Flemig — Russlands Katastrophen-Monat]]
 
