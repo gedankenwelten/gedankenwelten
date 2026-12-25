@@ -115,9 +115,11 @@ Er nennt sich Marxist und schränkt es im selben Atemzug ein: Marx habe seinen B
 - **[[DenkerVita/Anand Giridharadas|Anand Giridharadas]]** — Der amerikanische Journalist nennt schon 2018 die Tech-Milliardäre neue Lords. Er meint ihre Geschenke, Varoufakis ihre Gebühren.
 - **[[DenkerVita/Naomi Klein|Naomi Klein]]** — Eine Verbündete seit den Jahren nach der Finanzkrise. Beide sehen Daten und Gesichter enteignet; nach dem 7. Oktober 2023 fand sie andere Worte als er.
 - [[DenkerVita/Mariana Mazzucato|Mariana Mazzucato]] — Sie warnte 2019 vor einem digitalen Feudalismus, den er für eingetreten hält. Sie will die Regeln ändern, er das Eigentum, so unsere Gegenüberstellung.
+- [[DenkerVita/Grace Blakeley|Grace Blakeley]] — Sie antwortete 2026 in London auf seine Frage, was eine linke Regierung tut, wenn die Zentralbank gegen sie arbeitet: Kapitalflüsse begrenzen, über den Auftrag der Bank nachdenken, für Investitionen leihen. Er selbst will den Banken das Monopol auf den Zahlungsverkehr nehmen.
 
 ## Gedankenwelten-Notes
 
+- [[Zeitgeist/Corbyn, Polanski, Blakeley, Varoufakis — Der Tag nach dem Sieg|Corbyn, Polanski, Blakeley, Varoufakis — Der Tag nach dem Sieg]] — DiEM25, London (März 2026): er fragt die britische Linke, was am Tag nach dem Wahlsieg geschieht
 - [[Zeitgeist/Naomi Klein und Yanis Varoufakis — Wem gehoert dein Gesicht|Naomi Klein und Yanis Varoufakis — Wem gehört dein Gesicht?]] — DiEM25 (Februar 2026): seine gefälschten Videos, das blaue Hemd, drei Forderungen an die Plattformen
 - [[Yanis Varoufakis — Technofeudalism]] — das Gespräch mit Eshe Nelson (Ende 2023): Cloud-Kapital, Cloud-Rente und die Zentralbanken, mit Faktencheck und der Debatte um den Begriff
 - [[Varoufakis — 2008 Crash, Populismus und Europa]] — über die Familie, die Ökonomie als „Religion mit Gleichungen“ und die Griechenlandkrise (2026)

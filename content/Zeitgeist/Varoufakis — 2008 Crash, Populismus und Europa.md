@@ -262,6 +262,10 @@ Wie die deutschen Leitmedien 2015 über Varoufakis sprachen, ohne ihn sprechen z
 
 Dieselbe Wunde von rechts erzählt. Bannon beginnt bei den AT&T-Aktien, die sein Vater im Oktober 2008 verkaufte, und nennt die Gegenwart wie Varoufakis einen Feudalismus. Am Ende macht er die Einwanderung zur Schuldigen.
 
+### → [[Zeitgeist/Corbyn, Polanski, Blakeley, Varoufakis — Der Tag nach dem Sieg|Corbyn, Polanski, Blakeley, Varoufakis — Der Tag nach dem Sieg]]
+
+In London stellt Varoufakis die Frage, an der Griechenland 2015 scheiterte, dem Vorsitzenden der britischen Grünen: Was tust du, wenn die Zentralbank gegen dich arbeitet?
+
 ---
 
 ## Weiterdenken

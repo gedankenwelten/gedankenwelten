@@ -2,7 +2,7 @@
 title: "Wie handelt eine Demokratie?"
 date: 2026-09-27
 erstellt: 2026-09-27
-aktualisiert: 2026-12-24
+aktualisiert: 2026-12-25
 description: "Vom Willen zur Tat: Woran bleibt eine Demokratie hängen, wer berät und wer entscheidet, muss sie langsam sein, was kostet ein gebrochenes Versprechen, wer bewacht die Handelnden, und mit wem fängt sie nach einer Diktatur neu an? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben."
 panorama-art: wachsend
 tags:
@@ -229,6 +229,8 @@ Ob schon die Ankündigung kostet, ist weniger klar. Wähler urteilen nach vorn: 
 
 Auch die gut begründete Kehrtwende verzeihen Wähler selten. In einem deutschen Experiment mit gut 3.000 Befragten schnitt der Wechsel überwiegend schlecht ab, selbst wenn eine Krise oder neue wissenschaftliche Erkenntnisse ihn erklärten ([Nasr & Hoes 2024](https://doi.org/10.1111/1475-6765.12650), Umfrageexperiment). Und wer Zeitung liest, erfährt mehr von gebrochenen als von gehaltenen Zusagen ([Müller 2020](https://doi.org/10.1080/10584609.2020.1744779), 22 Zeitungen aus vier Ländern, ohne Deutschland).
 
+Ein Versprechen kann auch scheitern, bevor es jemand bricht, weil man es nicht glaubt. Fast alle Vorschläge, mit denen Labour 2019 antrat, fanden einzeln große Mehrheiten. Als Paket hielten viele das Programm für unrealistisch und riskant, und die meisten glaubten nicht, dass die Partei den Wandel liefern würde ([Labour Together 2019](https://static1.squarespace.com/static/64f707cf512076037f612f60/t/6502d80a36bf4871fa3df09d/1694685197545/Labour+Together+2019+Election+Review+final.pdf), S. 63 f., Auswertung einer Partei-Initiative).
+
 Wohin die Enttäuschten gehen, hängt vom Angebot ab. Misstrauen führt in die Nichtwahl, zu ungültigen Stimmen oder zu Populisten ([Hooghe, Marien & Pauwels 2011](https://doi.org/10.1111/j.1477-7053.2010.01338.x)), und die Protestwahl vertieft das Misstrauen weiter ([Hooghe & Dassonneville](https://doi.org/10.1017/gov.2016.18)). Über alle Studien hinweg ist der Zusammenhang zwischen Vertrauen und Wahlentscheidung aber nur schwach bis mäßig ([Devine 2024](https://doi.org/10.1007/s11109-024-09916-y), Meta-Analyse über 61 Studien).
 
 Die Fälle zeigen, wie verschieden das ausgeht. Berlin hat drei Enttäuschungen hinter sich: den Verkauf der GSW 2004 durch den rot-roten Senat, nach dem die PDS von 22,6 auf 13,4 Prozent fiel, aus mehreren Gründen und vor allem in die Nichtwahl; den Mietendeckel, den Karlsruhe 2021 kippte, und nach dem der Volksentscheid fünf Monate später gewann; den liegen gebliebenen Entscheid, der 2026 der Linken 75.000 frühere Nichtwähler brachte ([[Presseclub — Brandmauer nach links#Was macht eine enttäuschte Hoffnung mit einer Stadt?|Nachbesprechung]]). Syriza brach 2015 ihr Kernversprechen, gewann im September trotzdem wieder und verlor erst Jahre später, an die Konservativen ([Tsatsanis & Teperoglou 2016](https://doi.org/10.1080/13608746.2016.1208906)). Labour unter Starmer verbrannte eine Hoffnung mit einer symbolischen ersten Kürzung. Die Föderale Modernisierungsagenda vom Dezember 2025 zählte über 200 Maßnahmen; der erste Fortschrittsbericht meldete im Juni 2026 bei fast 100 von 223 Fortschritte, vieles tritt erst 2027 in Kraft, und im selben Frühjahr erreichte Merz mit 16 Prozent Zufriedenheit den schlechtesten Wert, den der DeutschlandTrend je für einen Kanzler gemessen hat ([WDR, 07.05.2026](https://presse.wdr.de/plounge/tv/das_erste/2026/05/20260507_deutschlandtrend_bilanz_schwarz_rot.html)).
@@ -245,8 +247,9 @@ Die Fälle zeigen, wie verschieden das ausgeht. Berlin hat drei Enttäuschungen 
 - **[[Der Entscheidende Punkt — Nach den Landtagswahlen#Die Hoffnungspartei|Marina Kormbaki]]:** Die AfD ist zur Hoffnungspartei geworden, für Nichtwähler, die sich verraten fühlen, und das Gefühl ist oft real unterfüttert.
 - **[[Gilda Sahebi und Arne Semsrott — GCA 35 Selbstzerstörung der Sozialdemokratie#Labour unter Starmer Wie man eine Hoffnung in zwei Jahren verbrennt|Gilda Sahebi und Arne Semsrott]]:** Labour hat eine Hoffnung in zwei Jahren verbrannt, mit einer Kürzung, die mehr Symbol war als Geld.
 
-<details><summary>Weitere Stimmen (8)</summary>
+<details><summary>Weitere Stimmen (9)</summary>
 
+- **[[Zeitgeist/Corbyn, Polanski, Blakeley, Varoufakis — Der Tag nach dem Sieg#Der Staat ist kein Schraubenschlüssel|Grace Blakeley]]:** Wer immer auf den nächsten Retter wartet, kippt zwischen Erlösung und „völliger Verzweiflung“ hin und her; so ging es ihr mit Corbyn.
 - **[[Aladin El-Mafaalani — Misstrauensgemeinschaften und was die AfD wirklich stoppt (taz FUTURZWEI-Talk)#Was helfen könnte|Aladin El-Mafaalani]]** (taz-Talk, März 2026): Vertrauen wächst, wenn es spürbar bergauf geht, vielleicht schon, bevor alles gut ist; den Bürokratieabbau von Bund und Ländern nannte er „spektakulär“, beschlossen, noch nicht umgesetzt, und meinte, man werde es im nächsten Jahr merken.
 - **[[Carsten Brosda — Naechste Demokratie#Weitermachen, wo die anderen aufgehört haben|Maja Göpel]]:** Peter Altmaier erklärte ihr einmal, verfehlte Ziele seien ein Zeichen dafür, dass sie zu hoch gesetzt waren.
 - **[[Elif Eralp — Berlin-Wahl 2026 bei Jung und Naiv#Mieten sind Armutspolitik|Elif Eralp]]:** Die Lehre aus dem Mietendeckel: Bei den wichtigsten Dingen schnell sein und einen Plan B haben.
@@ -388,6 +391,7 @@ Die umgekehrte Lage kennt Serbien seit Oktober 2026: Die Neuen bringen gar kein 
 
 | Datum | Note | Vertieft |
 |---|---|---|
+| 25.12.2026 | [[Zeitgeist/Corbyn, Polanski, Blakeley, Varoufakis — Der Tag nach dem Sieg#Warum reicht beliebte Politik nicht?\|Corbyn, Polanski, Blakeley, Varoufakis — Der Tag nach dem Sieg]] | Was kostet ein Versprechen: beliebte Vorschläge, denen niemand glaubt (Labour Together 2019, Opinium 2019, YouGov und Ipsos 2026); Stimme Blakeley |
 | 24.12.2026 | [[Zeitgeist/taz Bundestalk — 2026 in vier Thesen#Ist die Demokratie zu langsam?\|taz Bundestalk — 2026 in vier Thesen]] | Gründlich oder schnell? Was Peking lernt und was der Bundestag in einer Woche schafft |
 | 23.12.2026 | [[Zeitgeist/Adam Tooze und Maja Goepel — Die Polykrise#Muss es erst knallen?\|Adam Tooze und Maja Göpel — Die Polykrise]] | Gründlich oder schnell? Lösen Krisen Reformen aus (Drazen & Easterly 2001, Nohrstedt u. a. 2021, Hilbig & Riaz 2024), die Energiekrise 2022 als Probe (Pavlenko & Cherp 2025); Stimme Göpel |
 | 23.12.2026 | [[Zeitgeist/Annette Kehnel und Maja Goepel — Krise NEU DENKEN#Muss es erst stinken?\|Annette Kehnel und Maja Göpel — Krise NEU DENKEN]] | Gründlich oder schnell? Anpassung erst, wenn es die Mächtigen trifft (van Bavel u. a. 2018), London 1858, Montreal als Vertrag vor dem Beweis |

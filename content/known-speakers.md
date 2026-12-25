@@ -2309,3 +2309,12 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Anne Hähnig
 **Status:** ✓ Vollanalyse → [[DenkerVita/Anne Hähnig]]
+
+## Jeremy Corbyn
+**Status:** ✓ Vollanalyse → [[DenkerVita/Jeremy Corbyn]]
+
+## Zack Polanski
+**Status:** ✓ Vollanalyse → [[DenkerVita/Zack Polanski]]
+
+## Grace Blakeley
+**Status:** ✓ Vollanalyse → [[DenkerVita/Grace Blakeley]]

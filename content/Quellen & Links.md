@@ -6,6 +6,18 @@ tags:
   - links
 ---
 
+## Corbyn, Polanski, Blakeley, Varoufakis — Der Tag nach dem Sieg (2026)
+
+| | |
+|---|---|
+| **Podium** | [Can the Left Still Win?](https://www.youtube.com/watch?v=7ZKTOLLHe9o) (DiEM25, „Resistance Is Existence“, Troxy London, 24.03.2026, online seit 13.04.2026, 52 Min., Englisch) |
+| **Texte** | Blakeley: [No One is Coming to Save Us](https://graceblakeley.substack.com/p/no-one-is-coming-to-save-you) · [From Corbyn to Polanski](https://graceblakeley.substack.com/p/from-corbyn-to-polanski-in-and-against) |
+| **Berichte** | [Forde Report 2022](https://labour.org.uk/wp-content/uploads/2023/01/The-Forde-Report.pdf) · [Labour Together, Election Review 2019](https://static1.squarespace.com/static/64f707cf512076037f612f60/t/6502d80a36bf4871fa3df09d/1694685197545/Labour+Together+2019+Election+Review+final.pdf) · [Climate Change Committee, 11.03.2026](https://www.theccc.org.uk/2026/03/11/cost-of-net-zero-by-2050-less-than-a-single-fossil-fuel-price-shock-ccc/) · [YouGov, Mai 2026](https://yougov.com/en-gb/articles/54846-most-britons-think-water-and-energy-companies-should-be-nationalised) |
+| **Forschung** | [Barta & Johnston 2018](https://doi.org/10.1177/0010414017710263) · [Mosley 2000](https://doi.org/10.1162/002081800551352) · [Przeworski & Wallerstein 1988](https://doi.org/10.2307/1958056) · [Fulla 2024](https://doi.org/10.1017/S0960777322000881) · [Magud, Reinhart & Rogoff 2007](https://doi.org/10.24148/wp2007-31) · [Advani & Tarrant 2021](https://doi.org/10.1111/1475-5890.12283) |
+| **Notiz** | [[Zeitgeist/Corbyn, Polanski, Blakeley, Varoufakis — Der Tag nach dem Sieg]] |
+| **Viten** | [[DenkerVita/Jeremy Corbyn]] · [[DenkerVita/Zack Polanski]] · [[DenkerVita/Grace Blakeley]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Varoufakis_CanTheLeft_Transkript.txt` |
+
 ## Jürgen Dinkel — Wie das Erben in der Familie blieb (2026)
 
 | | |

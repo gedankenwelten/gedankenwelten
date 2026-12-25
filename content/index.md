@@ -36,15 +36,15 @@ Die Gedankenwelten (luc)
 >
 > Digitale Souveränität ist das Recht, die Systeme zu gestalten, die uns gestalten. Lacina Koné baut dafür an Afrikas digitalem Markt und fragt Europa, ob es mitbauen will.
 
+> **25.12.** — [[Zeitgeist/Corbyn, Polanski, Blakeley, Varoufakis — Der Tag nach dem Sieg|Corbyn, Polanski, Blakeley, Varoufakis — Der Tag nach dem Sieg]]
+>
+> Angenommen, die Linke gewinnt. Was tut sie am Tag, an dem die Geldautomaten leer sind? Vier Menschen auf einer Londoner Bühne suchen eine Antwort, und einer macht einen Witz.
+
 > **25.12.** — [[Zeitgeist/StreitClub — Medienkrise und das Lagerfeuer der Nation|StreitClub #18 — Medienkrise und das Lagerfeuer der Nation]]
 >
 > Soll ein Journalist für etwas brennen oder jeden Tag zweifeln? Tilo Jung und Anne Hähnig streiten darüber, wem die Presse nah sein darf und wer sie bezahlt.
 
-> **25.12.** — [[Zeitgeist/Andreas Speit — Autoritaere Rebellion|Andreas Speit — Autoritäre Rebellion]]
->
-> Wer den Märchenwald retten will, kann sich darin verlaufen. Andreas Speit über Menschen, die gegen „die da oben“ rebellieren und dabei autoritär werden.
-
-> → *55 weitere in* [[Zeitgeist]]
+> → *56 weitere in* [[Zeitgeist]]
 
 ### Denker
 
@@ -112,9 +112,9 @@ Die Gedankenwelten (luc)
 >
 > Die Zeitschrift fragt, wie man schön einrichtet. Davor steht eine andere Frage: ob man sich eine Wohnung überhaupt leisten kann — und wem die Stadt gehört, in der sie steht.
 
-> **25.12.** — [[Panorama/Wie viel Reichtum vertraegt eine Demokratie|Wie viel Reichtum verträgt eine Demokratie?]]
+> **25.12.** — [[Panorama/Wie handelt eine Demokratie|Wie handelt eine Demokratie?]]
 >
-> Was bewirkt eine Vermögensteuer, was darf man erben, braucht Reichtum eine Grenze, wem gehört was, wem gehören die Emissionen, und ist Neid ein Argument? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
+> Vom Willen zur Tat: Woran bleibt eine Demokratie hängen, wer berät und wer entscheidet, muss sie langsam sein, was kostet ein gebrochenes Versprechen, wer bewacht die Handelnden, und mit wem fängt sie nach einer Diktatur neu an? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
 
 > → *31 weitere in* [[Panorama]]
 

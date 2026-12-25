@@ -485,6 +485,10 @@ Kalecki schrieb 1943, wem die Angst vor der Entlassung nützt. Die Ökonomin Sad
 
 Reitz sagt in einem Satz, was Mattei am italienischen Archiv erzählt: Wo sich der Liberalismus mit Gewalt gegen sozialistische Möglichkeiten wehrt, droht der Faschismus. Die Note stellt daneben, wo Eigentümer stattdessen nachgaben.
 
+### → [[Zeitgeist/Corbyn, Polanski, Blakeley, Varoufakis — Der Tag nach dem Sieg|Corbyn, Polanski, Blakeley, Varoufakis — Der Tag nach dem Sieg]]
+
+Grace Blakeley nennt die Bank von England dort „angeblich unabhängig“ und will, dass sie den Menschen Rechenschaft schuldet. Es ist Matteis Reformschritt als Vorhaben für eine Regierung, so unsere Lesart.
+
 ---
 
 ## Weiterdenken

@@ -108,6 +108,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## B
 
+**[[DenkerVita/Grace Blakeley|Grace Blakeley]]** — Britische Autorin (* 1993), nennt sich Marxistin; der Staat ist für sie ein soziales Verhältnis, kein Werkzeug; *Vulture Capitalism* (2024), deutsch *Die Geburt der Freiheit aus dem Geist des Sozialismus*
+
 **[[DenkerVita/Susanne Baer|Susanne Baer]]** — Rechtswissenschaftlerin (*1964), Richterin des Bundesverfassungsgerichts 2011 bis 2023, Präsidentin des Deutschen Juristinnenbundes; nennt das Verfassungsgericht den Sicherheitsgurt der Demokratie; *Rote Linien* (2025)
 
 **[[DenkerVita/Katrin Bennhold|Katrin Bennhold]]** — Journalistin der *New York Times* (*The World*); fragt, was aus politischer Macht wird, wenn Arbeit verschwindet
@@ -213,6 +215,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Dorothee Bucka|Dorothee Bucka]]** — Wasser-Aktivistin, Wassergruppe Treuchtlingen; will das Wasserrecht zurück in Bürgerhand
 
 ## C
+
+**[[DenkerVita/Jeremy Corbyn|Jeremy Corbyn]]** — Britischer Politiker (* 1949), Labour-Vorsitzender 2015 bis 2020, Mitgründer von Your Party; nach einem Wahlsieg beginnt für ihn die Mobilisierung erst
 
 **[[DenkerVita/Burak Caniperk|Burak Caniperk]]** — Sozialarbeiter und Streetworker (Outreach gGmbH, Berlin-Schöneberg), Autor von *Auf Augenhöhe* (2024); Armut statt Herkunft als Ursache der Wut, Beziehungsarbeit und Prävention
 
@@ -975,6 +979,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Ulrich Ott|Ulrich Ott]]** — Psychologe und Meditationsforscher (IGPP Freiburg, Bender Institute of Neuroimaging Gießen), erklärt Meditation mit dem vorhersagenden Gehirn und erforscht ihre Risiken
 
 ## P
+
+**[[DenkerVita/Zack Polanski|Zack Polanski]]** — Vorsitzender der Grünen in England und Wales (* 1982), früher Schauspieler; verbindet Klima und Ungleichheit zum „Öko-Populismus“
 
 **[[DenkerVita/Bojan Pancevski|Bojan Pancevski]]** — Journalismus, Chefkorrespondent für europäische Politik beim Wall Street Journal, rekonstruierte die Nord-Stream-Sprengung durch eine ukrainische Gruppe
 

@@ -476,6 +476,10 @@ Drei Monate nach der Wahl streitet die taz-Runde, ob Eralps Weg ein Vorbild ist.
 
 Zwei Monate nach der Wahl sitzt der Soziologe am selben Tisch und erklärt, warum aus solchen Versprechen selten etwas wird. Die Nachbesprechung führt den Stand weiter: 10.000 Wohnungen als Grenze, 16 Milliarden Entschädigung, ein Gegengesetz des Bundes.
 
+### → [[Zeitgeist/Corbyn, Polanski, Blakeley, Varoufakis — Der Tag nach dem Sieg|Corbyn, Polanski, Blakeley, Varoufakis — Der Tag nach dem Sieg]]
+
+Was Eralp aus dem Mietendeckel gelernt hat, den zweiten Weg vorzubereiten, fragt Varoufakis in London die britische Linke: Was geschieht am Tag nach dem Sieg?
+
 ---
 
 ## Weiterdenken
