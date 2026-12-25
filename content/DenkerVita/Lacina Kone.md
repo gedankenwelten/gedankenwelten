@@ -1,6 +1,8 @@
 ---
 title: Lacina Koné — DenkerVita
 description: "Afrika soll die nützlichste KI bauen, nicht die mächtigste: Lacina Koné leitet die Allianz Smart Africa und verhandelt digitale Souveränität, mit Europa auf Augenhöhe."
+aktualisiert: 25.12.2026
+raetsel: "Vierzig Uhren an einer Wand, jede im Recht. Einer geht herum und stellt sie."
 tags: [denker-vita, technologie, ki, geopolitik, afrika]
 ---
 
@@ -18,31 +20,33 @@ tags: [denker-vita, technologie, ki, geopolitik, afrika]
 
 ## Biografie
 
-- **Beruf:** IT- und Telekommunikations-Manager, Digitalpolitik-Stratege. Seit 2019 **Director General & CEO des Smart Africa Secretariat** (Kigali, Ruanda) — der von der Afrikanischen Union getragenen Allianz von inzwischen 42+ Staaten mit dem Ziel eines *Single Digital Market for Africa* bis 2030.
-- **Herkunft:** Ivorer (Côte d'Ivoire). Trilingual: Französisch, Englisch, Arabisch.
-- **Ausbildung:** Bachelor in Elektronik-/Ingenieurwesen (Ajman University, 1993), Master in Datenkommunikation, MBA. Über 25 Jahre Erfahrung in Telekommunikation, Satellitentechnik und Intelligent Transport Systems.
-- **Werdegang vor Smart Africa:**
-  - Internationale Stationen bei **Intelsat** (Satellitenbetreiber) und **Booz Allen Hamilton** in den USA.
-  - **2011–2017** Senior Adviser des Präsidenten und des Premierministers von Côte d'Ivoire — mitverantwortlich für nationale IKT-Strategien und digitale Identitätsprogramme.
-  - **2017–2018** Berater des Premierministers für Digitale Transformation und Verwaltungsreformen.
-- **Anerkennung:** 2021 Platz 12 unter den „50 Persönlichkeiten, die Afrikas digitale Transformation vorantreiben"; 2022 Platz 3 der „10 Africa Digital Trendsetters" (Jeune-Afrique-Technologie-Ranking).
+- **Beruf:** Ingenieur und Digitalpolitiker. Seit März 2019 **Director General & CEO des Smart Africa Secretariat** in Kigali, Ruanda. Smart Africa ist eine eigenständige zwischenstaatliche Allianz mit 43 Mitgliedsländern (Stand Dezember 2026) und will bis 2030 einen gemeinsamen digitalen Markt für Afrika schaffen. Die Staats- und Regierungschefs der Afrikanischen Union billigten ihr Manifest 2014 ([Smart Africa](https://smartafrica.org/who-we-are/)).
+- **Herkunft:** Côte d'Ivoire. Er spricht Französisch, Englisch und Arabisch; bei seiner Ernennung 2019 war er 52 Jahre alt ([Smart Africa](https://smartafrica.org/mr-lacina-kone-appointed-director-general-of-the-smart-africa-secretariat/)).
+- **Ausbildung auf drei Kontinenten:** Bachelor in Elektronik an der Ajman University in den Vereinigten Arabischen Emiraten, Master in Datenkommunikation an der Brunel University in Großbritannien, MBA an der George Washington University in den USA ([re:publica](https://re-publica.com/user/26346)).
+- **Werdegang vor Smart Africa:** über 25 Jahre in Telekommunikation, Satellitentechnik und intelligenten Verkehrssystemen ([World Economic Forum](https://www.weforum.org/people/lacina-kone/))
+  - Den größten Teil seines Berufslebens verbrachte er in den USA, unter anderem beim Satellitenbetreiber **Intelsat** und bei der Beratungsfirma **Booz Allen Hamilton**, in technischen und leitenden Aufgaben.
+  - **2011–2017** Berater des Präsidenten der Côte d'Ivoire, **2017–2018** Berater des Premierministers für digitale Transformation und Verwaltungsreform ([Broadband Commission](https://www.broadbandcommission.org/commissioner/lacina-kone/); das Profil der re:publica nennt für den Präsidenten 2011–2019).
+- **Bei Smart Africa** folgte er auf Hamadoun Touré, den ersten Leiter des Sekretariats. Damals zählte die Allianz 24 Mitgliedsländer, heute sind es 43. In seine Zeit fallen gemeinsame Konzepte für digitale Identität, Start-ups, vernetzte Dörfer und Breitband ([Broadband Commission](https://www.broadbandcommission.org/commissioner/lacina-kone/)).
+- **Weitere Ämter:** früher Mitglied der Broadband Commission for Sustainable Development ([Liste der Ehemaligen](https://www.broadbandcommission.org/former-commissioners/)), seit Mai 2024 im Vorstand der Partnership for Digital Access in Africa ([re:publica](https://re-publica.com/user/26346)).
+- **Anerkennung:** 2021 Platz 12 unter 50 Persönlichkeiten der digitalen Transformation Afrikas, 2022 Platz 3 unter zehn „Africa digital trendsetters“ im Technik-Ranking von *Jeune Afrique* ([Weltbank](https://blogs.worldbank.org/en/team/l/lacina-kone)).
 
 ## Öffentliche Arbeit, Kanäle & Engagement
 
-Koné hat kein publiziertes Buchwerk — er wirkt als institutioneller Stratege, Redner und Op-Ed-Autor.
+Bücher von ihm haben wir nicht gefunden. Er wirkt über Reden, Interviews und Gastbeiträge.
 
 | Kanal / Plattform | Link |
 |---|---|
 | Smart Africa (Organisation) | [smartafrica.org](https://smartafrica.org/) |
-| Ernennung zum DG (2019) | [Smart Africa Pressemitteilung](https://smartafrica.org/mr-lacina-kone-appointed-director-general-of-the-smart-africa-secretariat/) |
-| World Economic Forum Profil | [weforum.org](https://www.weforum.org/people/lacina-kone/) |
-| Broadband Commission (Commissioner) | [broadbandcommission.org](https://www.broadbandcommission.org/commissioner/lacina-kone/) |
-| World Bank Blogs (Autor) | [blogs.worldbank.org](https://blogs.worldbank.org/en/team/l/lacina-kone) |
+| Ernennung zum Director General (2019) | [Smart Africa](https://smartafrica.org/mr-lacina-kone-appointed-director-general-of-the-smart-africa-secretariat/) |
+| World Economic Forum, Profil | [weforum.org](https://www.weforum.org/people/lacina-kone/) |
+| Broadband Commission | [broadbandcommission.org](https://www.broadbandcommission.org/commissioner/lacina-kone/) |
+| Weltbank-Blog | [blogs.worldbank.org](https://blogs.worldbank.org/en/team/l/lacina-kone) |
 
-**Op-Ed & Interviews:**
-- Gemeinsamer Op-Ed mit **Anna Sophie Herken** (Vorstand GIZ): [*Digitale Souveränität: Nur zusammen bleiben wir unabhängig*](https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/nur-zusammen-bleiben-wir-unabhaengig) (Tagesspiegel Background) — Kernbild: „Zwei kleine Flüsse treffen sich und bilden einen größeren." Afrika und Europa teilen dieselben Abhängigkeiten und brauchen dieselben Antworten; gemeinsam hätten sie genug wirtschaftliches, technologisches und demografisches Gewicht, um eigene Standards zu setzen, während USA und China die digitale Ordnung prägen.
-- The Africa Report: [*'Africa is looking to create the most useful AI, not the most powerful'*](https://www.theafricareport.com/376738/smart-africas-lacina-kone-africa-is-looking-to-create-the-most-useful-ai-not-the-most-powerful/)
-- Tech With Africa (zur re:publica-/EU-Africa-Debatte 2026): [*Smart Africa CEO Calls for Equal EU-Africa AI Partnership*](https://www.techwithafrica.com/2026/05/29/smart-africa-ceo-calls-for-equal-eu-africa-ai-partnership/)
+**Gastbeiträge & Interviews:**
+- Mit **Anna Sophie Herken** aus dem Vorstand der GIZ: [*Nur zusammen bleiben wir unabhängig*](https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/nur-zusammen-bleiben-wir-unabhaengig) (Tagesspiegel Background, 26.05.2026). Zwei kleine Flüsse treffen sich und bilden einen größeren: Afrika und Europa kämpften mit denselben Abhängigkeiten und hätten nur gemeinsam das Gewicht, eigene Standards zu setzen, während die USA und China die digitale Ordnung prägen.
+- [*Why Africa needs one rulebook for satellite internet*](https://www.theafricaceoforum.com/en/ressources/insights-africa-satellite-internet-regulation-lacina-kone/) (Africa CEO Forum, 10.09.2026). Über die Nutzungslücke und darüber, warum Staaten mit Satellitenbetreibern gemeinsam verhandeln sollten.
+- [*La crise de gouvernance à AFRINIC*](https://cio-mag.com/interview-exclusive-avec-lacina-kone-dg-de-smart-africa-la-crise-de-gouvernance-a-afrinic/) (CIO Mag, 2025, französisch). Über die Vergabestelle für Afrikas IP-Adressen.
+- [*Africa is looking to create the most useful AI, not the most powerful*](https://www.theafricareport.com/376738/smart-africas-lacina-kone-africa-is-looking-to-create-the-most-useful-ai-not-the-most-powerful/) (The Africa Report, 17.02.2025).
 
 ## Empfehlenswerte Videos & Vorträge
 
@@ -52,25 +56,30 @@ Koné hat kein publiziertes Buchwerk — er wirkt als institutioneller Stratege,
 
 ## Kernthesen
 
-- **Selbst Geschichte schreiben statt sie erleiden.** Afrikas digitale Zukunft darf nicht von außen definiert werden — der Kontinent muss die Technologie mitgestalten, nicht nur an ihr teilnehmen. „Die Frage ist nicht mehr, *ob* Afrika Teil der KI-Transformation ist, sondern *ob es sie mitgestaltet*."
-- **Digitale Souveränität als Fundament.** Vertrauen, digitale Souveränität und lokale Wertschöpfung sind die drei Pfeiler jeder Kooperation — nicht Datenlokalisierung als Selbstzweck, sondern Kontrolle über Infrastruktur, Regeln und Wertschöpfungsketten.
-- **Nützlichste, nicht mächtigste KI.** Afrika ziele nicht auf das leistungsstärkste Modell, sondern auf KI, die afrikanische Realitäten, Sprachen und ökonomische Prioritäten abbildet.
-- **Single Digital Market bis 2030.** Harmonisierung von Regulierung, Infrastruktur und Datenpolitik über die Mitgliedsstaaten hinweg — getragen vom **AfCFTA Digital Trade Protocol** und institutionalisiert im neuen **Africa AI Council**.
-- **Partnerschaft auf Augenhöhe.** Das alte Geber/Empfänger-Denken zwischen Europa und Afrika ist überholt; beide Kontinente teilen dieselben Abhängigkeiten von US- und chinesischer Tech und können nur gemeinsam eigene Standards setzen.
+- **Mitgestalten statt nur dabei sein.** „Die Frage ist nicht mehr, ob Afrika Teil der KI-Transformation sein wird, sondern ob der Kontinent sie mitgestaltet“ ([Tech With Africa, 29.05.2026](https://www.techwithafrica.com/2026/05/29/smart-africa-ceo-calls-for-equal-eu-africa-ai-partnership/), unsere Übersetzung).
+- **Souveränität als Recht und Fähigkeit der Menschen,** die digitalen Systeme zu gestalten, die zunehmend sie gestalten. Abschottung, Zensur oder das Abschalten des Internets rechtfertige sie nicht ([▶ 13:00](https://www.youtube.com/watch?v=j4xfSWZ6EM8&t=780)). Nicht jede Leitung müsse dem Staat gehören, die Länder müssten aber über die Bedingungen mitbestimmen.
+- **Die nützlichste KI, nicht die mächtigste.** Sie soll Afrikas Sprachen und Wirklichkeit verstehen und echte Probleme lösen. Kleine Modelle, die mit wenig Strom auskommen, reichten für vieles; Chinas DeepSeek habe gezeigt, dass man nicht den ganzen Ozean kochen müsse, um eine Tasse Tee zu bekommen ([The Africa Report](https://www.theafricareport.com/376738/smart-africas-lacina-kone-africa-is-looking-to-create-the-most-useful-ai-not-the-most-powerful/)).
+- **Ein Markt bis 2030.** Gemeinsame Regeln für Daten, Identitäten und Zahlungen, getragen vom Protokoll der Afrikanischen Freihandelszone für den digitalen Handel und dem Africa AI Council, den Smart Africa im November 2025 vorstellte ([Smart Africa](https://smartafrica.org/the-smart-africas-board-unveils-the-inaugural-africa-ai-council-to-lead-the-continents-ai-transformation/)).
+- **Das Netz ist da, der Zugang fehlt.** „Afrikas Problem ist nicht die Konnektivität“: Viele lebten im Netz und nutzten es nicht, weil Geräte und Daten zu teuer sind ([▶ 24:36](https://www.youtube.com/watch?v=j4xfSWZ6EM8&t=1476)).
+- **Partner statt Geber und Empfänger.** Vertrauen, digitale Souveränität und Wertschöpfung vor Ort sollen die Zusammenarbeit tragen. Das alte Verhältnis zwischen Europa und Afrika hält er für überholt, er will gemeinsame Investitionen und einen Platz am Tisch, solange über Standards noch verhandelt wird.
 
 ## Politische / strategische Einordnung
 
-Koné ist kein Systemkritiker, sondern **panafrikanischer Institutionen-Architekt** — er baut die zwischenstaatliche Maschinerie (Smart Africa, Africa AI Council, Digital Trade Protocol), die Souveränität operationalisieren soll. Seine Haltung ist pragmatisch-multilateral: Kooperation mit Europa, GIZ, Weltbank und Broadband Commission, aber unter der Bedingung symmetrischer Machtverhältnisse. Digitale Souveränität ist bei ihm weniger Abschottung als **Verhandlungsmacht** — die Fähigkeit, in einer von USA und China dominierten Ordnung eigene Regeln durchzusetzen.
+Koné ist ein Pragmatiker der Zusammenarbeit. Er baut an den Einrichtungen, die Souveränität praktisch machen sollen: Räte, Protokolle, gemeinsame Datendienste. Im Oktober 2026 prüften Benin, Ghana und Ruanda in einem ersten Versuch digitale Identitäten über ihre Grenzen hinweg, noch mit künstlichen Daten ([Smart Africa](https://smartafrica.org/benin-ghana-and-rwanda-take-major-step-towards-africas-single-digital-market-through-cross-border-digital-identity-interoperability/)). Er arbeitet dafür mit Europa, der GIZ, der Weltbank und auch mit großen Technikkonzernen. Souveränität ist bei ihm vor allem **Verhandlungsmacht** (unsere Lesart): Einzeln hört auf diese Länder kaum jemand, als Block vielleicht schon.
+
+Seine Allianz trägt dabei zwei Spannungen in sich. Im [Vorstand](https://smartafrica.org/the-board-2/) sitzen neben den Staatschefs unter Ruandas Präsident Paul Kagame auch Firmen wie Google und Huawei. Und mehrere Mitgliedsländer schalten das Internet ab, was Koné selbst mit Souveränität für unvereinbar erklärt. Eine öffentliche Kritik daran haben wir von ihm nicht gefunden, eine Rechtfertigung auch nicht. Umstritten war 2025 zudem der Vorschlag der Allianz, einen afrikanischen Rat für die Internetverwaltung zu schaffen: Kritiker fürchteten mehr Einfluss der Regierungen, Smart Africa versteht ihn als Ort der Abstimmung. Mehr dazu in der [[Zeitgeist/Lacina Kone — Afrikas digitale Souveraenitaet#Wer hält den Schalter?|Nachbesprechung unserer Note]].
 
 ## Verbindungen zu anderen Denkern
 
-- [[DenkerVita/Felwine Sarr]] — Dieselbe Kernfigur: Afrika als Subjekt, das nicht mehr um Einlass bittet, sondern im Raum baut. Sarr denkt die Zukunft aus eigenen Quellen und verlangt, dass Technik weisen Zielen dient; Koné übersetzt das in Protokolle, Allianzen und seine Formel von der nützlichsten statt der mächtigsten KI. Beide Fäden laufen zudem nach Ruanda, bei Koné über Smart Africa in Kigali, bei Sarr über Gacaca und den Völkermord.
-- [[DenkerVita/Ngugi wa Thiongo|Ngũgĩ wa Thiong’o]] — Konés stärkster Satz, ein Kontinent, der nicht in seinen eigenen Sprachen denken könne, könne die Systeme nicht regieren, die ihn regieren, verlängert Ngũgĩs Lebensthema ins Digitale. Ngũgĩ verließ das Englische für das Gĩkũyũ, weil wer die Sprache eines Volkes tötet, sein Gedächtnis tötet; Koné will afrikanische Datensätze und Sprachmodelle, damit die Maschine die über 2.000 Sprachen des Kontinents nicht weiter übergeht.
-- [[DenkerVita/Roberto Simanowski]] — Den Epistemizid durch Sprachmodelle sehen beide. Simanowski wünscht sich einen westlichen Chatbot, der andere Perspektiven mitliefert; Koné will, dass Afrika mit eigenen Datensätzen und Modellen Mitautor wird. Zwischen ihnen liegt der Unterschied, ob man vertreten wird oder sich selbst vertritt, und die Frage, wer sich das Zweite leisten kann.
-- [[DenkerVita/Frederike Kaltheuner]] — Die skeptische Stimme von derselben re:publica: Für Kaltheuner bleibt die Rede von KI-Souveränität leer, solange sie an US-Modellen und US-Infrastruktur hängt und niemand den Markt umbaut. Konés institutioneller Optimismus, Souveränität über Allianzen, Handelsprotokolle und einen Africa AI Council zu verhandeln, muss sich an genau diesem Einwand messen lassen.
-- [[DenkerVita/Carsten Jung]] — Konés „nützlichste, nicht mächtigste KI“ ist Jungs AI Directionism unter anderen Vorzeichen: Die Richtung der Technik ist politisch lenkbar. Offen bleibt, ob Lenkung über Beschaffung nur Staaten mit großen Budgets offensteht oder auch jenen, die ihre Infrastruktur einkaufen müssen.
-- [[DenkerVita/Francesca Bria]] — Beide wehren sich gegen Daten als Rohstoff, aus dem anderswo der Wert entsteht, und beide verstehen Souveränität als Machtfrage darüber, wer den Stack kontrolliert. Im Weg unterscheiden sie sich: Bria will Daten als Gemeingut und öffentliches Kapital für einen EuroStack, Koné verlangt „meaningful control over the terms“ und ausdrücklich keine Verstaatlichung jedes Kabels.
-- [[DenkerVita/Nicole Buettner|Nicole Büttner]] und [[DenkerVita/Pascal Kaufmann]] — Die europäische Hälfte desselben Problems. Koné eröffnet ausgerechnet mit Europas Abhängigkeit, rund 80 Prozent der digitalen Technologien kommen von außen, Kaufmann schätzt die Abhängigkeit von amerikanischer Technik auf über 90 Prozent. Wie Koné verstehen beide Souveränität als Gestaltungsmacht statt Abschottung, und sein Bild der zwei Flüsse, die einen Strom bilden, ist die Einladung, beide Abhängigkeiten gemeinsam zu beantworten.
+*Die Verbindungen ziehen wir; Koné nennt keinen der Genannten, soweit wir ihn gelesen und gehört haben.*
+
+- [[DenkerVita/Felwine Sarr]] — Beide wollen Afrika als Subjekt seiner eigenen Geschichte. Sarr verlangt, dass Technik weisen Zielen dient, und misstraut dem westlichen Wachstumsweg. Koné will auf diesem Weg mitbestimmen, mit Protokollen, Allianzen und seiner Formel von der nützlichsten KI.
+- [[DenkerVita/Ngugi wa Thiongo|Ngũgĩ wa Thiong’o]] — Ein Kontinent, der nicht in seinen eigenen Sprachen denken könne, könne die Systeme nicht ganz regieren, die ihn regieren, sagt Koné. Das führt Ngũgĩs Lebensthema ins Digitale. Ngũgĩ wandte sich als Romanautor vom Englischen ab und schrieb auf Gĩkũyũ, denn wer die Sprache eines Volkes tötet, tötet sein Gedächtnis; Koné will afrikanische Datensätze und Sprachmodelle, damit die Maschine die über 2.000 Sprachen des Kontinents nicht übergeht.
+- [[DenkerVita/Roberto Simanowski]] — Beide sehen, dass Sprachmodelle ganze Wissenswelten übergehen. Simanowski wünscht sich einen westlichen Chatbot, der andere Perspektiven anbietet; Koné will, dass Afrika mit eigenen Datensätzen und Modellen Mitautor wird. Dazwischen liegt der Unterschied, ob man vertreten wird oder für sich selbst spricht, und die Frage, wer sich das Zweite leisten kann.
+- [[DenkerVita/Frederike Kaltheuner]] — Die skeptische Stimme von derselben re:publica: Für Kaltheuner bleibt Europas Rede von KI-Souveränität leer, solange sie an US-Modellen und US-Infrastruktur hängt und niemand den Markt umbaut. An diesem Einwand muss sich auch Konés Weg über Allianzen und Protokolle messen lassen.
+- [[DenkerVita/Carsten Jung]] — Konés „nützlichste KI“ und Jungs AI Directionism teilen die Annahme, dass sich die Richtung der Technik politisch lenken lässt. Offen bleibt, ob das nur Staaten mit großen Budgets können oder auch jene, die ihre Infrastruktur einkaufen müssen.
+- [[DenkerVita/Francesca Bria]] — Beide wehren sich gegen Daten als Rohstoff, aus dem anderswo der Wert entsteht. Im Weg unterscheiden sie sich: Bria will Daten als Gemeingut und öffentliches Geld für einen EuroStack, Koné verlangt „meaningful control over the terms“ und ausdrücklich nicht, dass jedes Kabel dem Staat gehört.
+- [[DenkerVita/Nicole Buettner|Nicole Büttner]] und [[DenkerVita/Pascal Kaufmann]] — Die europäische Hälfte derselben Frage. Koné eröffnet mit Europas Abhängigkeit, rund 80 Prozent seiner Technologien kämen von außen; Kaufmann schätzt die Abhängigkeit von amerikanischer Technik auf über 90 Prozent. Für Büttner heißt Souveränität, vom Tisch aufstehen zu können, weil es eine Alternative gibt.
 
 ## Gedankenwelten-Notes
 - [[Zeitgeist/Lacina Kone — Afrikas digitale Souveraenitaet|Lacina Koné — Afrikas digitale Souveränität]]

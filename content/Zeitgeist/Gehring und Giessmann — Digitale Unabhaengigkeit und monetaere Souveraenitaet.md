@@ -345,7 +345,7 @@ Hier die Abhängigkeit, dort ihr Ernstfall: Göpel sagt, die Trump-Regierung ent
 
 ### → [[Zeitgeist/Lacina Kone — Afrikas digitale Souveraenitaet|Lacina Koné — Afrikas digitale Souveränität]]
 
-Konés Warnung vor Daten als neuem Rohstoff, gespiegelt im Zahlungsverkehr. Sein Mobile Money, bei dem Afrika die Kartennetze übersprungen hat (rund 70 % der weltweiten Transaktionen, nach Koné), ist das Gegenbild zum europäischen Befund der Abhängigkeit.
+Konés Warnung vor Daten als neuem Rohstoff, gespiegelt im Zahlungsverkehr. Sein Mobile Money, bei dem Afrika die Kartennetze übersprungen hat (südlich der Sahara rund zwei Drittel des weltweiten Werts, 2025), ist das Gegenbild zum europäischen Befund der Abhängigkeit.
 
 ### → [[Denker/Francesca Bria — The Authoritarian Stack|Francesca Bria — The Authoritarian Stack]]
 

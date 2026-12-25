@@ -2569,6 +2569,8 @@ tags:
 | **Vortrag / Video** | [re:publica 26 — Writing Our Own History: The Path to Africa's Digital Sovereignty](https://www.youtube.com/watch?v=j4xfSWZ6EM8) (CC BY-SA 4.0) |
 | **Notiz** | [[Lacina Kone — Afrikas digitale Souveraenitaet|Lacina Koné — Afrikas digitale Souveränität]] |
 | **DenkerVita** | [[DenkerVita/Lacina Kone]] |
+| **Gastbeitrag** | [Herken & Koné: Nur zusammen bleiben wir unabhängig](https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/nur-zusammen-bleiben-wir-unabhaengig) (Tagesspiegel Background, 26.05.2026) |
+| **Studie** | [Freyburg & Garbe 2018: Internet Shutdowns and Ownership at Election Times](https://ijoc.org/index.php/ijoc/article/download/8546/2464) |
 | **Transkript** | `Gedankenwelten/Transkripte/Kone_Digital_Sovereignty_Transkript.txt` |
 
 ## phoenix-Runde — Rentenreform 2026

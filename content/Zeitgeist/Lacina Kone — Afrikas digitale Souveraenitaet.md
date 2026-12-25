@@ -1,8 +1,10 @@
 ---
 title: "Lacina Koné — Afrikas digitale Souveränität"
 date: 01.07.2026
-description: "Digitale Souveränität ist nicht Abschottung, sondern das Recht, die Systeme mitzugestalten, die uns gestalten — und Afrika wartet nicht länger auf eine Einladung in die Zukunft."
-aktualisiert: 01.07.2026
+description: "Digitale Souveränität ist das Recht, die Systeme zu gestalten, die uns gestalten. Lacina Koné baut dafür an Afrikas digitalem Markt und fragt Europa, ob es mitbauen will."
+aktualisiert: 25.12.2026
+originalsprache: en
+raetsel: "Du sahst eine Ruine. Wir sahen das Gerüst."
 tags:
   - zeitgeist
   - kalender
@@ -29,17 +31,19 @@ aliases:
 </details>
 
 > [!abstract] Worum es geht
-> Zwei Zahlen, ein Bruch: Afrika liefert 2 % der weltweiten KI-Trainingsdaten, Europa importiert 80 % der Technologien, von denen es abhängt. Lacina Koné, Chef von Smart Africa, macht daraus eine einzige Frage — wie bleibt man offen für die Welt, ohne die Macht zu verlieren, die eigene digitale Zukunft zu formen? Seine Antwort ist eine Neudefinition von Souveränität: nicht Abschottung, sondern das Recht, die Systeme mitzugestalten, die uns zunehmend gestalten. Und eine Ansage: Afrika steht nicht mehr an der Tür und bittet um Einlass — es ist im Raum und baut bereits.
+> Digitale Souveränität ist für Lacina Koné das Recht und die Fähigkeit der Menschen, die Systeme zu gestalten, die zunehmend sie gestalten. Auf der re:publica 26 erzählt der Chef der Staatenallianz Smart Africa von einem Kontinent, der nicht mehr an der Tür steht und um Einlass bittet, und fragt Europa, ob es mitbauen will. Es geht um Daten als neuen Rohstoff, um 2.000 Sprachen, die in der KI kaum vorkommen, und um die Frage, wer die Regeln schreibt. Diese Note prüft seine Zahlen und fragt, wie weit die Staaten seines Bündnisses diesem Satz folgen.
 
 > [!info] Anlass — Unabhängigkeitstag Ruanda
-> Am 1. Juli 1962 wurde Ruanda von Belgien unabhängig — ein Datum, das die ganze koloniale Bogenspannung trägt: erst die von der Kolonialverwaltung in Ausweisen festgeschriebene Spaltung zwischen Hutu und Tutsi, drei Jahrzehnte später der Völkermord von 1994, danach der eigene, mühsame Weg der Versöhnung und des Aufbaus. Der Tag hält eine Frage wach: Was heißt Selbstbestimmung *nach* der Fremdherrschaft — und wer darf die eigene Geschichte erzählen? Kein Zufall, dass der Faden bei diesem Vortrag nach Kigali zurückläuft: Smart Africa, das Koné führt, hat dort seinen Sitz. „Writing Our Own History" ist die politische Unabhängigkeit von 1962, weitergedacht ins Digitale.
+> Am 1. Juli 1962 wurde Ruanda von Belgien unabhängig. In den 1930er Jahren hatte die belgische Verwaltung alle Menschen im Land als Hutu, Tutsi oder Twa registriert und in Ausweise geschrieben, was vorher wechseln konnte. Die Regierung nach der Unabhängigkeit behielt die Ausweise bei, nun gegen die Tutsi ([Human Rights Watch 1999](https://www.hrw.org/reports/1999/rwanda/Geno1-3-09.htm)). 1994 kam der Völkermord, danach der mühsame Weg der Versöhnung und des Aufbaus. Der Tag hält eine Frage wach: Was heißt Selbstbestimmung *nach* der Fremdherrschaft, und wer erzählt die eigene Geschichte? Smart Africa hat seinen Sitz in Kigali, und „Writing Our Own History“, der Titel des Vortrags, stellt dieselbe Frage für das Digitale. Die Verbindung zum Datum ziehen wir, Koné spricht nicht davon.
 
-Quelle: [re:publica 26 — Lacina Koné: Writing Our Own History: The Path to Africa's Digital Sovereignty](https://www.youtube.com/watch?v=j4xfSWZ6EM8)
+Quelle: [re:publica 26 — Lacina Koné: Writing Our Own History: The Path to Africa's Digital Sovereignty](https://www.youtube.com/watch?v=j4xfSWZ6EM8) · 19.05.2026 in Berlin, 29 Min.
+
+*Im Original auf Englisch. Die Zitate haben wir übersetzt, einzelne Sätze stehen im Wortlaut daneben.*
 
 > [!info] Wer spricht?
-> **Lacina Koné** (*Côte d'Ivoire*) — seit 2019 Director General und CEO des *Smart Africa Secretariat* mit Sitz in Kigali (Ruanda), einer von der Afrikanischen Union getragenen Allianz von über 40 Staaten mit dem Ziel eines gemeinsamen digitalen Binnenmarkts bis 2030.
+> **Lacina Koné** (*Côte d'Ivoire*) leitet seit März 2019 das Sekretariat von *Smart Africa* in Kigali, einer zwischenstaatlichen Allianz, die zur Zeit des Vortrags 42 afrikanische Länder zählte und bis 2030 einen gemeinsamen digitalen Markt schaffen will.
 >
-> Elektronik-Ingenieur mit MBA und über 25 Jahren in Telekommunikation und Satellitentechnik — Stationen bei Intelsat und Booz Allen Hamilton in den USA, danach von 2011 bis 2018 IKT-Berater des Präsidenten und Premiers der Côte d'Ivoire (Digitalstrategien, digitale Identität). Koné spricht nicht als Theoretiker, sondern als Praktiker der Koordination: einer, der 42 Länder mit unterschiedlichen Gesetzen, Zahlungssystemen und Datenregimen an einen Tisch bringt. Kein Systemkritiker, sondern ein panafrikanischer Institutionen-Architekt — pragmatisch-multilateral, aber unter der Bedingung symmetrischer Machtverhältnisse. Eine institutionelle Stimme aus dem Globalen Süden, im westlich dominierten KI-Diskurs selten zu hören.
+> Er ist Elektronikingenieur mit MBA und arbeitete in den USA für den Satellitenbetreiber Intelsat und die Beratungsfirma Booz Allen Hamilton. Danach beriet er in der Côte d'Ivoire den Präsidenten (2011–2017) und den Premierminister (2017–2018) in Fragen der Digitalisierung. Er redet als Praktiker, der Regierungen mit verschiedenen Gesetzen und Bezahlsystemen an einen Tisch bringen muss. Im deutschen Gespräch über KI hört man eine solche Stimme aus einem afrikanischen Staatenbündnis selten.
 >
 > → [[DenkerVita/Lacina Kone|DenkerVita]]
 
@@ -47,148 +51,210 @@ Quelle: [re:publica 26 — Lacina Koné: Writing Our Own History: The Path to Af
 
 ## Inhalt
 
-![[assets/Kone_zwei_regionen_2_80.jpg|Vortragsfolie „Zwei Regionen. Eine gemeinsame Frage.“ auf blauem Grund, nebeneinander zwei große Zahlen. Links in Grün 2 Prozent, darunter: Afrika, 2 Prozent der weltweiten KI-Trainingsdaten stammen aus Afrika. Rechts in Orange 80 Prozent, darunter: Europa, 80 Prozent der Technologien, von denen die EU abhängt, werden importiert. Unten die Frage: Wie bleiben wir offen für die Welt und behalten zugleich die Macht, unsere eigene digitale Zukunft zu gestalten? Rechts unten das Logo von Smart Africa.|700]]
+![[assets/Kone_zwei_regionen_2_80.jpg|Englische Vortragsfolie „Zwei Regionen. Eine gemeinsame Frage.“ auf blauem Grund, nebeneinander zwei große Zahlen. Links in Grün 2 Prozent, darunter: Afrika, 2 Prozent der weltweiten KI-Trainingsdaten stammen aus Afrika. Rechts in Orange 80 Prozent, darunter: Europa, 80 Prozent der Technologien, von denen die EU abhängt, werden importiert. Unten die Frage: Wie bleiben wir offen für die Welt und behalten zugleich die Macht, unsere eigene digitale Zukunft zu gestalten? Rechts unten das Logo von Smart Africa.|700]]
+
+*Folien: Lacina Koné / Smart Africa, Standbilder aus dem Video der re:publica, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)*
 
 ### Zwei Realitäten, eine Frage
 
-[▶ 0:00](https://www.youtube.com/watch?v=j4xfSWZ6EM8&t=0) — Koné beginnt nicht mit einer Vision, sondern mit einem Gefälle. Afrika steuert rund 2 % der weltweiten KI-Trainingsdaten bei; Europa importiert etwa 80 % der Technologien, von denen es abhängt. Zwei Regionen, zwei sehr verschiedene Ausgangslagen — und doch eine gemeinsame Frage:
+[▶ 0:33](https://www.youtube.com/watch?v=j4xfSWZ6EM8&t=33) — Koné beginnt mit zwei Zahlen. Aus Afrika kommen nur etwa zwei Prozent der Daten, mit denen die KI-Modelle der Welt trainiert werden. Europa führt rund 80 Prozent der Technologien ein, von denen es abhängt *(beide Zahlen sind weniger fest, als sie klingen → [[#Faktencheck|Faktencheck]])*. Dann legt er beide unter dieselbe Frage:
 
-> *„How do we remain open to the world while still retaining power to shape our own digital future?"*
+> *„Wie bleiben wir offen für die Welt und behalten trotzdem die Macht, unsere eigene digitale Zukunft zu formen?“* [▶ 0:58](https://www.youtube.com/watch?v=j4xfSWZ6EM8&t=58)
 
-Das ist der rhetorische Kunstgriff, mit dem der ganze Vortrag steht und fällt: Koné stellt Afrika und Europa nicht als Ungleiche gegenüber (der eine reich, der andere arm), sondern als zwei Seiten desselben strukturellen Problems. Beide sind abhängig — nur an verschiedenen Enden der Wertschöpfungskette. Damit entzieht er der klassischen Entwicklungshilfe-Erzählung von Anfang an den Boden. Es geht nicht um Bedürftigkeit, sondern um eine geteilte strategische Lage.
+Wer in Berlin über Afrika spricht, wird oft als Bittsteller gehört oder als Fall. Koné nimmt sich diesen Platz gar nicht erst. Er stellt Europa daneben, mit seiner eigenen Abhängigkeit, und das Publikum der re:publica sitzt auf einmal mit im Bild. Gleich sind die beiden darum nicht, und das sagt er später selbst: Afrika und Europa stünden nicht vor denselben Größenordnungen, wohl aber vor „demselben strategischen Muster“ ([▶ 10:30](https://www.youtube.com/watch?v=j4xfSWZ6EM8&t=630)). Beide fragen sich, wie man weltweit zusammenarbeitet, ohne die Fähigkeit zu verlieren, vor Ort zu entscheiden.
 
 ### Smart Africa — von der Vision zur Umsetzung
 
-[▶ 2:22](https://www.youtube.com/watch?v=j4xfSWZ6EM8&t=142) — Koné ist präzise darin, was Smart Africa *nicht* ist:
+[▶ 2:22](https://www.youtube.com/watch?v=j4xfSWZ6EM8&t=142) — Wofür spricht er? Smart Africa sei ein Bündnis von 42 Ländern und mehr als 40 Partnern aus Wirtschaft und Institutionen, verankert in einem zwischenstaatlichen Abkommen, geführt auf der Ebene der Staatschefs. „Allianz der Willigen“ nennt er es. Bis 2030 soll daraus ein gemeinsamer digitaler Markt für den ganzen Kontinent werden.
 
-> *„We are not a donor mechanism. We are not a development project. We are a continental implementation platform."*
+> *„Wir sind kein Gebermechanismus. Wir sind kein Entwicklungsprojekt. Wir sind eine kontinentale Plattform für die Umsetzung.“* [▶ 2:50](https://www.youtube.com/watch?v=j4xfSWZ6EM8&t=170)
 
-Der Kern des Problems, das die Allianz löst, heißt Fragmentierung. Über 50 Länder, verschiedene Gesetze, Zahlungssysteme, Datenregime, Infrastrukturniveaus. Einzeln sind viele afrikanische Märkte zu klein, um zu konkurrieren; zusammen bilden sie einen der größten künftigen Digitalmärkte der Welt. Genau darum, so Koné, sei die Kontinentale Freihandelszone AfCFTA und ihr *Digital Trade Protocol* so wichtig: Zum ersten Mal schreibe Afrika die Regeln seiner digitalen Ökonomie selbst nieder — „shaped by Africans, aligned by African priority, and open to trusted global partners". Kein fertiges Haus, aber ein Fundament.
+Das Problem, an dem die Allianz arbeitet, heißt Zersplitterung: über 50 Länder mit eigenen Gesetzen, Bezahlsystemen, Datenregeln und sehr verschieden guten Netzen. Allein sind viele dieser Märkte zu klein. Darum hängt für ihn so viel an der Afrikanischen Freihandelszone und ihrem Protokoll für den digitalen Handel, das Datenflüsse, digitale Identitäten und elektronische Zahlungen über Grenzen hinweg regeln soll. Zum ersten Mal schreibe Afrika die Regeln seiner digitalen Wirtschaft selbst auf, von Afrikanern gestaltet und offen für Partner, denen man vertraut. „Kein fertiges Haus, aber ein Fundament“ ([▶ 4:47](https://www.youtube.com/watch?v=j4xfSWZ6EM8&t=287)).
 
-Hier zeigt sich die eigentliche These schon im Organisatorischen: Souveränität beginnt nicht bei der Technik, sondern bei der Fähigkeit, überhaupt gemeinsam entscheiden zu können. Die „coordination architecture" ist das eigentliche Produkt.
+> *„Afrika steht nicht an der Tür des digitalen Zeitalters und bittet um Einlass. Wir sind schon im Raum, und wir bauen.“* [▶ 5:46](https://www.youtube.com/watch?v=j4xfSWZ6EM8&t=346)
+
+Was er baut, nennt er „coordination architecture“, eine Architektur der Abstimmung. Das klingt nach Verwaltung und ist vielleicht der eigentliche Gedanke: Souverän wird man erst, wenn man überhaupt gemeinsam entscheiden kann.
+
+> [!note] Eigene Einschätzung
+> Afrika dürfe nicht bloß Kunde amerikanischer oder asiatischer KI bleiben, sagte Koné 2025. Am Tisch seiner Allianz sitzen auch solche Anbieter. Den [Vorstand](https://smartafrica.org/the-board-2/) führt Ruandas Präsident Paul Kagame, neben den Staatschefs stehen dort neun Firmen als „Platinum Members“, darunter Google und Huawei (Stand 25.12.2026). Koné kennt den Einwand. Gefragt, ob man Konzernen wie Meta als Partnern trauen könne, sagte er 2025, sie seien gekommen, weil sie nicht wollten, dass dort gegen ihre Interessen entschieden werde. Die Ziele dürften verschieden sein, wichtig sei, weiter zusammenzuarbeiten ([The Africa Report](https://www.theafricareport.com/376738/smart-africas-lacina-kone-africa-is-looking-to-create-the-most-useful-ai-not-the-most-powerful/)). Das ist offen gesagt, und es beantwortet nicht, wessen Interessen sich am Ende durchsetzen.
 
 ### Die ehrliche Doppelbuchung: Chance und Wirklichkeit
 
-![[assets/Kone_1_in_4_2050.jpg|Vortragsfolie „Bis 2050“ auf blauem Grund, in riesigen weißen Ziffern: 1 von 4 Menschen auf diesem Planeten wird Afrikaner sein. Darunter: Über 60 Prozent der Afrikaner sind heute unter 25. Am Fuß die Frage: Wer wird diese Intelligenz aufbauen, mit wessen Daten, in wessen Sprachen und nach wessen Regeln? Rechts unten das Logo von Smart Africa.|700]]
+![[assets/Kone_1_in_4_2050.jpg|Englische Vortragsfolie „Bis 2050“ auf blauem Grund, in riesigen weißen Ziffern: 1 von 4 Menschen auf diesem Planeten wird Afrikaner sein. Darunter: Über 60 Prozent der Afrikaner sind heute unter 25. Am Fuß die Frage: Wer wird diese Intelligenz aufbauen, mit wessen Daten, in wessen Sprachen und nach wessen Regeln? Rechts unten das Logo von Smart Africa.|700]]
 
-[▶ 6:11](https://www.youtube.com/watch?v=j4xfSWZ6EM8&t=371) — Koné leistet sich, was in Zukunftsreden selten ist: er bucht beide Seiten. Die Chance ist demografisch überwältigend — bis 2050 wird jeder vierte Mensch auf dem Planeten Afrikaner sein, schon heute sind über 60 % der Afrikaner unter 25. „One of the greatest concentrations of human potential the world will see this century." Und im selben Atemzug die Lücken: nur etwa 38 % Konnektivität gegenüber einem globalen Schnitt von 68 %, KI-Systeme, in denen die meisten der afrikanischen Sprachen schlicht unsichtbar bleiben.
+[▶ 6:11](https://www.youtube.com/watch?v=j4xfSWZ6EM8&t=371) — „Lasst uns ehrlich sein“, sagt Koné und führt beide Spalten. Auf der einen Seite die Jugend: 2050 wird jeder vierte Mensch der Erde in Afrika leben, und schon heute sind mehr als 60 Prozent der Menschen dort unter 25. Koné sieht darin eine der größten Ansammlungen menschlicher Möglichkeiten dieses Jahrhunderts. Ob KI ihr Leben prägen wird, sei keine Frage mehr. Offen sei, wer diese Intelligenz baut, mit wessen Daten, in wessen Sprachen und nach wessen Regeln.
 
-Doch dann die entscheidende Umdeutung:
+Auf der anderen Seite die Lücken. Online waren 2024 nur etwa 38 Prozent der Menschen in Afrika, weltweit 68. Viele afrikanische Sprachen kommen in den großen KI-Systemen nicht vor. Etliche Länder haben eine KI-Strategie, stehen aber noch am Anfang. Und doch fange der Kontinent nicht bei null an: Rechenzentren gehen in Casablanca, Lagos, Nairobi, Kigali und Johannesburg ans Netz, das Forschungsnetzwerk Masakhane und das südafrikanische Unternehmen Lelapa AI arbeiten an Modellen für afrikanische Sprachen.
 
-> *„The African story is not the story of absence. It is a story of unfinished construction."*
+> *„Die Geschichte Afrikas ist keine Geschichte der Abwesenheit. Es ist die Geschichte eines unfertigen Baus.“* [▶ 9:21](https://www.youtube.com/watch?v=j4xfSWZ6EM8&t=561)
+
+Der Unterschied hat Folgen für jeden, der helfen will. Wer einen leeren Platz sieht, bringt seinen eigenen Plan mit. Wer eine Baustelle sieht, muss erst fragen, was hier schon steht und wer die Bauleitung hat.
 
 > [!question] Weitergedacht
-> Wenn der Unterschied zwischen „Mangel" und „unfertigem Bau" darüber entscheidet, ob eine Partnerschaft *auffüllt* oder *mitbaut* — wie oft nennen wir im Globalen Norden „Hilfe", was in Wahrheit die Fortschreibung einer Abhängigkeit ist?
-
-Diese Unterscheidung ist das moralische Scharnier des Vortrags. Wer einen leeren Raum sieht, kommt als Wohltäter und füllt ihn — und bestimmt die Bedingungen. Wer einen unfertigen Bau sieht, kommt als Partner und verstärkt, was schon wächst. Data Center in Casablanca, Lagos, Nairobi, Kigali; Forschungskollektive wie Masakhane und Lelapa AI, die an afrikanischen Sprachmodellen arbeiten — Afrika beginnt nicht bei null.
+> *Wie oft nennen wir „Hilfe“, was in Wahrheit heißt: Wir bringen den Plan mit?*
 
 ### Die Rohstoff-Warnung: Daten als neue Extraktion
 
-[▶ 14:34](https://www.youtube.com/watch?v=j4xfSWZ6EM8&t=874) — Der historisch schärfste Moment. Koné zieht die Linie vom Kolonialismus zur Gegenwart:
+[▶ 14:34](https://www.youtube.com/watch?v=j4xfSWZ6EM8&t=874) — Mitten in der Aufzählung von Kabeln, Funkmasten und Rechenzentren greift Koné weit zurück:
 
-> *„If Africa's data is generated in Africa here, but stored, processed, monetized, and governed elsewhere, then Africa will remain at the lower end of the digital value chain. We have seen this before with the raw material. We cannot repeat with the data."*
+> *„Wenn Afrikas Daten hier in Afrika entstehen, aber anderswo gespeichert, verarbeitet, zu Geld gemacht und verwaltet werden, dann bleibt Afrika am unteren Ende der digitalen Wertschöpfung. Das haben wir mit den Rohstoffen schon einmal erlebt. Wir können es mit den Daten nicht wiederholen.“*
 
-Das ist genau die Bogenspannung des heutigen Tages. Die koloniale Ökonomie nahm Rohstoffe aus dem Boden, veredelte sie anderswo und verkaufte sie zurück. Kaffee, Kobalt, Kautschuk — der Kontinent lieferte den Anfang der Kette und blieb vom Ende ausgeschlossen. Kaum unabhängig, droht dasselbe Muster im Digitalen: Daten werden in Afrika erzeugt, aber der Wert entsteht auf Servern in Virginia oder Frankfurt. Selbstbestimmung 1962 war politisch; 2026 stellt sie sich als Frage neu, wer die Infrastruktur besitzt, auf der ein Kontinent denkt.
+Mehr sagt er zur Geschichte nicht, und mehr braucht es im Saal wohl auch nicht. Kaffee, Kautschuk, Kobalt (die Beispiele sind unsere): Der Kontinent lieferte den Anfang der Kette, verdient wurde am Ende. An Tagen wie dem 1. Juli liest sich das als zweite Hälfte eines Satzes. 1962 ging es darum, wer regiert. Jetzt geht es auch darum, wem die Leitungen gehören, über die ein Land spricht, zahlt und lernt.
 
-Wichtig ist Konés Nuance: Er fordert *nicht*, dass jedes Kabel und jedes Data Center staatlich sein müsse. Souveränität heißt „meaningful control over the terms" — Kontrolle über die Bedingungen, nicht Verstaatlichung. Das ist der Unterschied zwischen einem Souveränisten und einem Autarkisten.
+Koné zieht daraus keinen Ruf nach dem Staat. Nicht jedes Kabel, nicht jede Cloud müsse in staatlicher Hand sein. Die Länder müssten aber wirksam mitbestimmen, zu welchen Bedingungen ihre kritische Infrastruktur gebaut, bezahlt, verwaltet und genutzt wird: „meaningful control over the terms“ ([▶ 15:03](https://www.youtube.com/watch?v=j4xfSWZ6EM8&t=903)).
 
 ### Was Souveränität wirklich heißt
 
-[▶ 13:02](https://www.youtube.com/watch?v=j4xfSWZ6EM8&t=782) — Koné räumt mit dem Missverständnis auf, das den Begriff vergiftet:
+[▶ 12:51](https://www.youtube.com/watch?v=j4xfSWZ6EM8&t=771) — Zum Kern kommt er mit einer Reihe von Verneinungen. Digitale Souveränität sei keine Isolation, kein Protektionismus, keine Firewall. „Und ganz sicher ist sie keine Rechtfertigung für Zensur oder dafür, das Internet abzuschalten“ ([▶ 13:07](https://www.youtube.com/watch?v=j4xfSWZ6EM8&t=787)). Dann der Satz, auf den der Vortrag zuläuft:
 
-> *„Digital sovereignty is not isolation. It is not protectionist. It is not a firewall. It is certainly not a justification for censorship or shutting down the internet."*
+> *„Digitale Souveränität ist das Recht und die Fähigkeit der Menschen, die digitalen Systeme zu gestalten, die zunehmend sie gestalten.“* [▶ 13:12](https://www.youtube.com/watch?v=j4xfSWZ6EM8&t=792)
 
-Sondern positiv gewendet:
-
-> *„Digital sovereignty is the right and the capacity of the people to shape the digital systems that increasingly shape them."*
-
-Das ist ein bemerkenswert dichter Satz, weil er die Machtfrage umkehrt. Nicht der Staat gegen die Bürger (die Abschottungs-Lesart, mit der Autokraten „Souveränität" kapern), sondern die Menschen gegenüber den Systemen. Souveränität ist bei Koné ausdrücklich *die Grundlage sinnvoller Offenheit* — wer über die Systeme, von denen er abhängt, kein Mitspracherecht hat, ist nicht offen, sondern bloß abhängig.
+Er übersetzt ihn sofort in Sätze, die jemand sagen können muss: Diese Infrastruktur dient unseren Zielen. Über diese Daten wird mit unserer Zustimmung verfügt. „Dieser Algorithmus darf hinterfragt werden.“ Dieses KI-System versteht unsere Sprachen. Diese Partnerschaft macht uns fähiger und nicht abhängiger. So verstanden ist Souveränität die Voraussetzung für Offenheit. Wer bei den Systemen, auf die er angewiesen ist, nicht mitreden darf, habe die Zusammenarbeit nicht gewählt, er nehme Abhängigkeit hin, „und digitale Apartheid“ ([▶ 13:58](https://www.youtube.com/watch?v=j4xfSWZ6EM8&t=838)).
 
 > [!note] Eigene Einschätzung
-> Hier liegt die intellektuelle Pointe des Vortrags — und eine wichtige Klarstellung für den europäischen Diskurs, in dem „digitale Souveränität" oft nach Festung klingt. Koné trennt sauber: Abschottung ist die *Verwechslung* von Souveränität mit Angst. Echte Souveränität ist Gestaltungsmacht, und die verträgt sich mit Offenheit — sie ist ihre Bedingung. Wer das ernst nimmt, kann „Souveränität" nicht mehr als Codewort für Zensur oder Netzsperren benutzen, ohne sich selbst zu widersprechen.
+> In Europa klingt digitale Souveränität oft nach Festung, und Autokraten benutzen das Wort, wenn sie Zensur meinen. Koné nimmt es beiden ab. Das Wort, das seinen Satz trägt, heißt „Menschen“. Koné hätte „Staaten“ sagen können, er leitet schließlich eine Allianz von Staaten. An diesem Wort lässt sich jede Politik messen, die sich auf Souveränität beruft, auch die der Regierungen in seinem eigenen Vorstand → [[#Wer hält den Schalter?|Nachbesprechung]].
 
-Souveränität ruht für Koné auf drei Säulen: **Infrastruktur** (Kabel, Clouds, Data Center, Energie, Rechenkapazität), **Daten, Identität und Vertrauen** (digitale Identität als Tor zu Rechten und Teilhabe — weltweit fehlt über 850 Millionen Menschen ein offizieller Identitätsnachweis) und **Governance und Ethik**.
+Drei Dinge brauche diese Souveränität: **Infrastruktur**, also Kabel, Rechenzentren, Energie und Rechenleistung. **Daten, Identität und Vertrauen**, denn ohne amtlichen Ausweis bleibt die Tür zu Bank, Schule und Klinik zu, und mehr als 850 Millionen Menschen weltweit haben keinen. Für sie gehe es bei der Digitalisierung um Sichtbarkeit und Würde, nicht um Bequemlichkeit „wie bei uns“ ([▶ 15:58](https://www.youtube.com/watch?v=j4xfSWZ6EM8&t=958)). Und **Governance und Ethik**, die Frage, wer die Regeln macht.
 
 ### Der Souveränitäts-Riss verläuft durch die Sprache
 
-![[assets/Kone_2000_sprachen.jpg|Vortragsfolie „Regierungsführung und Ethik“ auf blauem Grund, in riesigen weißen Ziffern: mehr als 2000 Sprachen werden in ganz Afrika gesprochen. Darunter: Die meisten großen KI-Systeme funktionieren nur in einem Bruchteil davon gut. Am Fuß der Satz: Ein Kontinent, der nicht in seinen eigenen Sprachen denken kann, kann die Systeme nicht vollständig steuern, die zunehmend ihn steuern. Rechts unten das Logo von Smart Africa.|700]]
+![[assets/Kone_2000_sprachen.jpg|Englische Vortragsfolie „Governance und Ethik“ auf blauem Grund, in riesigen weißen Ziffern: mehr als 2000 Sprachen werden in ganz Afrika gesprochen. Darunter: Die meisten großen KI-Systeme funktionieren nur in einem Bruchteil davon gut. Am Fuß der Satz: Ein Kontinent, der nicht in seinen eigenen Sprachen denken kann, kann die Systeme nicht vollständig steuern, die zunehmend ihn steuern. Rechts unten das Logo von Smart Africa.|700]]
 
-[▶ 16:53](https://www.youtube.com/watch?v=j4xfSWZ6EM8&t=1013) — Die dritte Säule verdichtet Koné zu seinem stärksten Bild. Über 2.000 Sprachen werden in Afrika gesprochen; die großen KI-Systeme funktionieren nur in einem Bruchteil davon. Das sei kein technisches Detail:
+[▶ 16:39](https://www.youtube.com/watch?v=j4xfSWZ6EM8&t=999) — KI redet inzwischen mit, wenn es um Kredite geht, um Schulen, Arbeitsplätze, Migration und Sicherheit. Versteht sie die Sprachen und die Wirklichkeit der Menschen nicht, über die sie urteilt, dann sind ihre Ergebnisse nicht neutral. Sie seien ungleich, sagt Koné. In Afrika werden mehr als 2.000 Sprachen gesprochen, die meisten großen Systeme beherrschen nur einen Bruchteil davon gut.
 
-> *„A continent that cannot reason in its own languages cannot fully govern the systems that increasingly govern it."*
+> *„A continent that cannot reason in its own languages cannot fully govern the systems that increasingly govern it.“* [▶ 17:28](https://www.youtube.com/watch?v=j4xfSWZ6EM8&t=1048)
+>
+> *Ein Kontinent, der nicht in seinen eigenen Sprachen denken kann, kann die Systeme nicht ganz regieren, die zunehmend ihn regieren.*
 
-Wenn KI-Systeme über Kredit, Bildung, Beschäftigung, Migration und Sicherheit mitentscheiden, aber die Sprachen und Wirklichkeiten eines Kontinents nicht verstehen, produzieren sie keine neutralen, sondern ungleiche Ergebnisse. Die Konsequenz ist ein Programm: investieren in afrikanische Datensätze, Sprachmodelle, Benchmarks, Talente und Governance — über den Africa AI Council. Das Ziel formuliert Koné als Rollenwechsel: Afrika als „co-author" der KI, nicht als „afterthought", nicht als Nachahmung Europas und nicht in Gegnerschaft zu ihm, sondern im Dialog.
+Gemessen ist das auch: Ein Vergleich über 64 afrikanische Sprachen fand bei den meisten Aufgaben große Abstände zwischen ihnen und Sprachen wie dem Englischen ([Ojo u. a. 2025](https://doi.org/10.18653/v1/2025.findings-acl.976), Benchmark-Studie).
+
+Er nennt das eine Souveränitätslücke und zählt auf, was sie schließen soll: afrikanische Datensätze, Sprachmodelle, Prüfmaßstäbe, Fachleute und Regeln, gebündelt im Africa AI Council, dem KI-Rat seiner Allianz. Afrika solle die KI als Mitautor prägen, „nicht als nachträglicher Einfall“ ([▶ 18:03](https://www.youtube.com/watch?v=j4xfSWZ6EM8&t=1083)), weder als Kopie Europas noch gegen Europa.
 
 ### Zwei Flüsse, ein Strom — die Partnerschaft neu gedacht
 
-[▶ 11:31](https://www.youtube.com/watch?v=j4xfSWZ6EM8&t=691) — Für das Verhältnis zu Europa findet Koné ein Bild, das aus einem gemeinsamen Op-Ed mit der GIZ-Geschäftsführerin Anna Sophie Herken stammt:
+[▶ 11:05](https://www.youtube.com/watch?v=j4xfSWZ6EM8&t=665) — Das alte Verhältnis von Geber und Empfänger hält Koné für überholt. An seine Stelle sollen gemeinsame Investitionen treten, gemeinsame Entwicklung, Weitergabe von Technik und geteilte Regeln. Das Bild dafür stammt aus einem Gastbeitrag, den er mit Anna Sophie Herken aus dem Vorstand der GIZ geschrieben hat:
 
-> *„Two small rivers that converge form a stronger current. Separately each struggles against the terrain, together they move mountains."*
+> *„Zwei kleine Flüsse, die zusammenfließen, werden zu einem stärkeren Strom. Allein kämpft jeder mit dem Gelände, zusammen versetzen sie Berge.“* [▶ 11:45](https://www.youtube.com/watch?v=j4xfSWZ6EM8&t=705)
 
-Das alte Modell von Geber und Empfänger sei „obsolete". An seine Stelle träten Ko-Investment, Ko-Kreation, Technologietransfer, geteilte Governance. Europa bringe industrielle Tiefe, regulatorische Erfahrung, Forschungskapazität; Afrika demografische Dynamik, Adoptionsgeschwindigkeit, unternehmerische Energie und einen der größten künftigen Digitalmärkte. Konés drei konkrete Einladungen an europäische Institutionen: ko-investieren ohne Lock-in, in afrikanische Talente und Ökosysteme investieren, und Afrika als *Mitautor* globaler KI-Standards einbeziehen — nicht fertige Regelwerke nachträglich vorlegen.
+Europa bringe Industrie, Erfahrung mit Regeln und Forschung mit, Afrika junge Menschen, Tempo und einen der größten digitalen Märkte von morgen. „Das ist keine Wohltätigkeit. Es ist eine Strategie“ ([▶ 12:26](https://www.youtube.com/watch?v=j4xfSWZ6EM8&t=746)). Drei Einladungen macht er daraus ([▶ 18:23](https://www.youtube.com/watch?v=j4xfSWZ6EM8&t=1103)): in digitale Infrastruktur mitinvestieren, ohne Afrika an einen Anbieter zu ketten. Forschende, Universitäten, Statistikämter und Sprachgemeinschaften fördern. Und Afrika an den Tisch holen, solange über Standards noch geredet wird: „Bringt keine Rahmenwerke nach Afrika, wenn sie anderswo schon fertig entworfen sind.“
 
-> *„Aligned, we shape the norms. Divided, we follow them."*
+Das Zeitalter der Intelligenz, sagt er, werde nicht nur aus Brüssel, Washington oder Peking regiert. Und dann, knapp wie auf einem Plakat: „Aligned, we shape the norms. Divided, we follow them“ ([▶ 21:04](https://www.youtube.com/watch?v=j4xfSWZ6EM8&t=1264)). Gemeinsam prägen wir die Normen, getrennt befolgen wir sie.
 
-Und mit einem Seitenhieb auf die Machtgeografie der KI:
-
-> *„The intelligent age will not be governed only from Brussels, Washington D.C., or Beijing. Africa must be part of that table."*
-
-### Der Leapfrog als Beweis — und die nützlichste KI
-
-[▶ 26:44](https://www.youtube.com/watch?v=j4xfSWZ6EM8&t=1604) — In der Fragerunde wird Koné am konkretesten. Auf die Frage nach den Risiken antwortet er mit einer Geschichte: Zwischen 1960 und 2025 wuchs Afrikas Bevölkerung von 200 Millionen auf 1,4 Milliarden — ohne dass Schulen und Krankenhäuser im selben Maß mitwuchsen. Die Antwort war nicht Warten, sondern Überspringen. Finanzdienstleistungen ohne Banken: Mobile Money, bei dem Afrika mit rund 70 % der globalen Transaktionen führt.
-
-Daraus leitet er eine Haltung zur KI ab, die den ganzen Silicon-Valley-Hype unterläuft:
-
-> *„We want to build the most useful AI, not the most powerful one. We don't need an AI girlfriend or boyfriend in Africa. We need AI that solves real problems."*
-
-Das größte KI-Anwendungsfeld sieht er im Gesundheitswesen: Wo in Europa etwa ein Arzt auf 1.000 Menschen kommt, ist es in Afrika einer auf 20.000. KI-gestützte Triage im Dorf, bevor jemand ins Krankenhaus kommt — „it is already happening, it is not a rhetoric". Das eigentliche Risiko sei nicht die Disruption, sondern die „strategic irrelevance through delays": irrelevant zu werden, weil man zu lange beraten hat.
+Zum Schluss wird er dringend, für beide Kontinente zugleich. Das größte Risiko sei nicht mehr nur der technische Umbruch. Es sei, durch Zögern strategisch bedeutungslos zu werden ([▶ 21:34](https://www.youtube.com/watch?v=j4xfSWZ6EM8&t=1294)). Die KI warte nicht, bis die Politik sich sortiert hat, und die Märkte warteten nicht auf die Institutionen. Afrika warte auch nicht, auf keine Erlaubnis, modern zu sein.
 
 > [!question] Weitergedacht
-> Koné trennt die *nützlichste* von der *mächtigsten* KI. Was, wenn diese Unterscheidung nicht nur für Afrika gilt — was, wenn der reiche Norden, gerade weil er sich die mächtigste leisten kann, verlernt zu fragen, welche Probleme seine KI überhaupt löst?
+> Koné drängt, denn wer zu lange berät, kommt zu spät. Er fordert aber auch Zustimmung, Vertrauen und Algorithmen, die man hinterfragen darf, und all das braucht Zeit. *Was gibst du zuerst auf, wenn beides nicht zugleich geht?*
+
+---
+
+## Publikumsfragen
+
+*Für zwei Fragen reichte die Zeit. Beide Fragenden stellten sich nicht vor.*
+
+**Gibt es den politischen Willen zur digitalen Unabhängigkeit?** [▶ 23:46](https://www.youtube.com/watch?v=j4xfSWZ6EM8&t=1426) — Den Willen gebe es, sagt Koné, er allein reiche aber nicht. Seit 2019 erlebe er, dass es eher am Verständnis fehle. Wer glaube, sein größtes Problem seien Schulen ohne Anschluss, der beschließe ein Gesetz für Schulanschlüsse, auch wenn die Leitung längst liegt und etwas anderes fehlt. Dann der Satz, der seine eigene Folie zurechtrückt:
+
+> *„Alle reden über Konnektivität. Ich sage den Leuten: Afrikas Problem ist nicht die Konnektivität.“* [▶ 24:36](https://www.youtube.com/watch?v=j4xfSWZ6EM8&t=1476)
+
+Bei rund 50 Prozent liege die „Nutzungslücke“: Das Netz ist da, die Menschen nutzen es nicht, weil Internet und Geräte zu teuer sind, weil Inhalte aus der eigenen Umgebung fehlen und der sichere Umgang damit. Die 38 Prozent aus dem Vortrag erzählen also weniger von fehlenden Masten als vom Preis, von der Sprache der Inhalte und vom Können → [[#Das Netz ist da|Nachbesprechung]].
+
+**Was geschieht, wenn die Regeln zu spät kommen, gerade im Gesundheitswesen?** [▶ 25:14](https://www.youtube.com/watch?v=j4xfSWZ6EM8&t=1514) — Gefragt wird nach den Risiken einer KI, die der Politik davonläuft. Koné antwortet mit dem Risiko, sie zu verpassen: „Das Risiko ist das Chaos“ ([▶ 26:15](https://www.youtube.com/watch?v=j4xfSWZ6EM8&t=1575)). Er erzählt es in Zahlen. 1960 lebten in Afrika 200 Millionen Menschen, 1980 waren es 480 Millionen, 2025 dann 1,4 Milliarden *(1960 waren es nach UN-Zahlen schon mehr → [[#Faktencheck|Faktencheck]])*. Sind die Schulen im selben Maß gewachsen? Die Krankenhäuser? Nein. „Also haben wir keine Wahl.“
+
+Einmal habe der Sprung schon geklappt. Finanzdienste ohne Banken, das sei Mobile Money, und Afrika liege dort vorn. Jetzt solle Medizin ohne Krankenhaus folgen, mit KI, die im Dorf eine erste Einschätzung gibt, bevor jemand den weiten Weg macht. Das geschehe schon, sagt er, es sei keine Rhetorik ([▶ 27:53](https://www.youtube.com/watch?v=j4xfSWZ6EM8&t=1673)). In Europa komme ein Arzt auf 1.000 Menschen, in Afrika einer auf 20.000 *(im Durchschnitt der WHO-Region Afrika ist es deutlich besser → [[#Faktencheck|Faktencheck]])*. Afrikas Ziel sei „die nützlichste KI, nicht die mächtigste“:
+
+> *„Wir brauchen in Afrika keine KI-Freundin und keinen KI-Freund. Wir brauchen eine KI, die echte Probleme löst.“* [▶ 28:11](https://www.youtube.com/watch?v=j4xfSWZ6EM8&t=1691)
+
+Gefragt war allerdings auch, ob sich Schäden durch eine KI ohne Regeln wieder gutmachen lassen. Darauf geht er nicht ein. In einem Dorf, in dem niemand nachprüfen kann, ob die Maschine richtig lag, wiegt diese Frage besonders schwer.
+
+> [!question] Weitergedacht
+> *Wenn die Alternative zur KI kein Arzt ist, sondern niemand: Darf die Maschine dann schlechter sein als ein Arzt, und wer sagt es den Kranken?*
+
+---
+
+## Nachbesprechung
+
+*Zwei Sätze aus Berlin weitergedacht: der über die Menschen und der über das Netz, das schon da ist.*
+
+### Wer hält den Schalter?
+
+Souveränität sei keine Rechtfertigung dafür, das Internet abzuschalten, sagt Koné. In mehreren Ländern seiner Allianz geschieht genau das. Die Organisation Access Now zählte für 2025 in Afrika 30 Netzsperren in 15 Ländern ([Bericht vom 31.03.2026](https://www.accessnow.org/press-release/resilience-and-resistance-internet-shutdowns-in-africa-in-2025/)). Elf dieser Länder stehen mit ihrem Staatschef auf der [Vorstandsseite](https://smartafrica.org/the-board-2/) von Smart Africa, zehn davon mit Sperren im eigenen Land; die Zentralafrikanische Republik traf nur die Folge einer Sperre in Kamerun. Tansania, mit acht Sperren der höchste Wert, steht nicht auf der Vorstandsseite. Ruanda, das den Vorsitz führt, steht nicht auf der Liste der Sperren.
+
+Uganda gehört dazu. Vier Monate vor Konés Auftritt, zwei Tage vor der Präsidentschaftswahl, wies die Aufsichtsbehörde dort die Mobilfunkanbieter an, das Internet abzuschalten, gegen Falschinformation und Wahlbetrug, wie sie sagte. Noch am 5. Januar hatten die Behörden solche Pläne bestritten ([Cloudflare](https://blog.cloudflare.com/q1-2026-internet-disruption-summary/)). Mit Koné hat das unmittelbar nichts zu tun: Ein Sekretariat kann keinem Präsidenten etwas verbieten. Eine öffentliche Kritik von ihm oder der Allianz an solchen Sperren haben wir nicht gefunden, eine Rechtfertigung auch nicht. Es bleibt der Satz aus Berlin, und der ist deutlicher als vieles, was Regierungen dazu sagen.
+
+Warum die Frage zu seinem Thema gehört, zeigt eine Studie über 33 Wahlen in Afrika südlich der Sahara zwischen 2014 und 2016. Bei zehn davon wurde das Netz gestört. Wo eine autoritäre Regierung die Mehrheit an mindestens einem Internetanbieter hielt, geschah es jedes Mal. Wo demokratische Regierungen einen Anbieter besaßen, in 14 Fällen, geschah es nie ([Freyburg & Garbe 2018](https://ijoc.org/index.php/ijoc/article/download/8546/2464), Fallvergleich, kleine Zahlen). Eigene Leitungen allein schützen also niemanden. Es kommt darauf an, wem die Regierung Rechenschaft schuldet, die sie besitzt. In vier Fällen kam es auch ohne staatliche Mehrheit zu Sperren, jedes Mal bei Gewalt rund um die Wahl.
+
+Der Streit hat Afrikas Internetverwaltung längst erreicht. Die Vergabestelle für IP-Adressen, AFRINIC, war jahrelang durch Rechtsstreit gelähmt. Smart Africa schlug 2025 einen afrikanischen Rat für die Internetverwaltung vor, kurz CAIGA. Kritiker aus der Netzgemeinde, zuerst die Kenianerin Alice Munyua und der Nigerianer Amin Dayekh, sahen darin eine Aufsicht der Regierungen über eine Einrichtung, die bisher ihre Mitglieder führen ([The Register](https://www.theregister.com/2025/11/27/icann_caiga_internet_governance/)). Der Internetforscher Milton Mueller schrieb von einem völlig unerprobten Rat, ausgewählt von einem Gremium voller Staatschefs ([Internet Governance Project](https://www.internetgovernance.org/2025/11/15/icann-fosters-some-not-so-smart-ideas-for-afrinic/)). Koné hatte schon im Sommer 2025 gewarnt, die Krise der Vergabestelle schade dem ganzen Kontinent, und dafür geworben, die Staaten besser einzubinden ([CIO Mag, französisch](https://cio-mag.com/interview-exclusive-avec-lacina-kone-dg-de-smart-africa-la-crise-de-gouvernance-a-afrinic/)). Im März 2026 stellte Smart Africa klar, der Rat solle abstimmen und beraten, nicht regulieren und nicht über Adressen entscheiden ([Smart Africa](https://smartafrica.org/strengthening-africas-voice-in-global-internet-governance-the-blueprint-and-the-emergence-of-caiga/)).
+
+Auch dort, wo Regierungen abschalten, gibt es Gegenwehr, und sie kommt aus Afrika. Die Afrikanische Kommission für Menschenrechte forderte 2024 alle Staaten auf, das Netz vor, während und nach Wahlen offen zu lassen ([Resolution 580](https://achpr.au.int/en/adopted-resolutions/580-internet-shutdowns-elections-africa-achprres580-lxxvii)). Der Gerichtshof der westafrikanischen Staatengemeinschaft erklärte 2025 Senegals Sperren von 2023 für rechtswidrig ([Premium Times](https://www.premiumtimesng.com/foreign/west-africa-foreign/794267-ecowas-court-declares-senegals-internet-shutdown-unlawful.html)). „Dieser Algorithmus darf hinterfragt werden“, sagt Koné. Für den Schalter gilt das auch.
+
+→ Weiter im Panorama: **[[Panorama/Wie viel Ueberwachung vertraegt die Freiheit#Wo kippt Schutz in Herrschaft?|Wo kippt Schutz in Herrschaft?]]**, mit Constanze Kurz, James C. Scott und Susanne Weigelin-Schwiedrzik.
+
+### Das Netz ist da
+
+„Afrikas Problem ist nicht die Konnektivität“: Der Satz fiel nebenbei, nach dem Vortrag, und die Zahlen geben ihm recht, sogar deutlicher, als er es sagt. Südlich der Sahara leben laut Mobilfunkverband GSMA neun Prozent der Menschen ohne Empfang. 66 Prozent wohnen im Bereich eines mobilen Netzes und nutzen es nicht. Die größte Hürde ist der Preis des Geräts: Von allen Menschen weltweit, die in dieser Lücke leben, besitzen 70 Prozent kein eigenes ([Telefónica zum GSMA-Bericht 2026](https://www.telefonica.com/en/communication-room/blog/coverage-usage-gsma-state-mobile-connectivity-2026/), den Bericht selbst haben wir nicht gelesen).
+
+Koné ist dabei geblieben. Im September 2026 sagte er, das nächste Maß dürfe nicht mehr sein, ob es ein Signal gibt. Es müsse sein, ob sich ein Mensch den Anschluss leisten kann, ob er ihn zu nutzen weiß und ob daraus etwas für ihn wird ([Africa CEO Forum](https://www.theafricaceoforum.com/en/ressources/insights-africa-satellite-internet-regulation-lacina-kone/)). Auch in der Rede hatte er gesagt, verlässliches und bezahlbares Breitband sei für viele noch außer Reichweite. Rechenzentren und Clouds, von denen er dort ebenfalls sprach, schließen diese Lücke nicht, ein billigeres Telefon vielleicht schon.
+
+Und was wird daraus, wenn das schnelle Netz kommt? Eine viel zitierte Studie fand, dass die Ankunft der Seekabel um 2010 in zwölf afrikanischen Ländern mehr Menschen in Arbeit brachte, vor allem Ausgebildete ([Hjort & Poulsen 2019](https://doi.org/10.1257/aer.20161385), *American Economic Review*). Der Ökonom David Roodman rechnete nach und hält die Ergebnisse für größtenteils nicht robust, unter anderem, wenn man die Orte anders bestimmt ([Roodman 2024](https://doi.org/10.48550/arxiv.2401.13694), Preprint). Ob ein Kabel Arbeit schafft, ist also offener, als es lange klang. Für Konés Kernsatz spricht beides: Die Leitung ist der Anfang.
+
+*Ein eigenes Panorama zu dieser Frage gibt es bei uns noch nicht.*
 
 ---
 
 ## Faktencheck
 
-> [!success] Bestätigt — Afrika ~2 % der KI-Trainingsdaten
-> Afrika trägt nur rund 2 % der weltweiten KI-Trainingsdaten bei. Die Zahl ist eine viel zitierte Schätzung (je nach Abgrenzung kursieren auch niedrigere Werte für Afrika+Südamerika kombiniert), aber die Größenordnung und die Kernaussage — massive Unterrepräsentanz — sind belegt. Passt zu weiteren Kennziffern: <1 % der Rechenzentren, ~3 % des KI-Talentpools.
-> Quelle: [GIZ — Africa's AI Revolution Needs Data](https://www.giz.de/en/regions/africa/african-union/news/africas-ai-revolution-needs-you-lets-build-it-data)
+> [!warning] Nicht belegbar — Zwei Prozent der KI-Trainingsdaten
+> Die Zahl steht überall, auch bei der [Weltbank](https://openknowledge.worldbank.org/server/api/core/bitstreams/c304bb7a-8ce3-401b-8a77-be3f0a57435d/content), die sich auf die deutsche Entwicklungsgesellschaft GIZ beruft. Die [GIZ](https://www.giz.de/sites/default/files/media/els-document/2025-10/giz-africa-relevant-open-datasets-102025-1.pdf) verweist auf einen Aufsatz, dessen DOI es nicht gibt (am 25.12.2026 bei doi.org und Crossref geprüft). Eine Messung haben wir nicht gefunden. Dass Afrika stark unterrepräsentiert ist, lässt sich dagegen messen: Die Sprachen südlich der Sahara machen nach demselben Weltbank-Bericht rund 0,057 Prozent der Adressen in Common Crawl aus, einem großen Archiv des Netzes, aus dem Sprachmodelle lernen.
 
-> [!success] Bestätigt — Europa importiert ~80 % seiner Technologie
-> Die EU deckt über 80 % ihrer zentralen digitalen Produkte, Dienste, Infrastruktur und IP aus Nicht-EU-Ländern. Präzise gilt der Wert für *digitale* Technologien (nicht Technologie schlechthin) — in einem Vortrag über digitale Souveränität ist das genau der gemeinte Rahmen.
-> Quelle: [Atlantic Council — Digital sovereignty in Europe](https://www.atlanticcouncil.org/in-depth-research-reports/report/digital-sovereignty-europes-declaration-of-independence/)
+> [!warning] Vereinfacht — Europa importiert 80 Prozent seiner Technologien
+> Die EU-Kommission schreibt, die EU sei bei über 80 Prozent der *digitalen* Produkte, Dienste, Infrastruktur und des geistigen Eigentums auf andere Länder angewiesen. Im Vortrag über digitale Souveränität ist das wohl gemeint, gesagt ist „Technologien“. Wie die Zahl berechnet wurde, steht an der Stelle nicht.
+> Quelle: [EU-Kommission, COM(2023) 570](https://data.consilium.europa.eu/doc/document/ST-13558-2023-INIT/en/pdf)
 
-> [!success] Bestätigt — Konnektivität 38 % vs. 68 %
-> 2024 nutzten nur 38 % der afrikanischen Bevölkerung das Internet — der weltweit niedrigste Wert — gegenüber einem globalen Schnitt von 68 %. Exakt die ITU-Zahlen.
-> Quelle: [ITU Facts and Figures 2024 — Internet use](https://www.itu.int/itu-d/reports/statistics/2024/11/10/ff24-internet-use/)
+> [!success] Bestätigt — 38 Prozent online, weltweit 68
+> So stand es für 2024 bei der Internationalen Fernmeldeunion ITU, Koné nennt das Jahr dazu. Die Ausgabe 2026 nennt 42 und 76 Prozent. Weil die ITU ihre Reihen nachträglich ändert, lassen sich die Zahlen nicht einfach als Fortschritt lesen; die meisten Länder Nordafrikas zählt sie zudem zu den arabischen Staaten.
+> Quelle: [ITU 2024](https://www.itu.int/itu-d/reports/statistics/2024/11/10/ff24-internet-use/) · [ITU 2026](https://www.itu.int/itu-d/reports/statistics/wp-content/uploads/sites/5/2026/11/ITUFactsAndFigures2026.pdf)
 
-> [!success] Bestätigt — Demografie 2050 und Jugend
-> Bis 2050 wird mehr als jeder vierte Mensch weltweit Afrikaner sein (1960: 1 von 11). Über 60 % der Afrikaner sind heute unter 25 — Afrika hat die jüngste Bevölkerung der Welt.
-> Quelle: [World Economic Forum — Over 60% of Africa's population is under 25](https://www.weforum.org/stories/2023/08/africa-youth-global-growth-digital-economy/)
+> [!success] Bestätigt — Jeder vierte Mensch, und die meisten jung
+> Die Vereinten Nationen erwarten für 2050 rund 2,5 von 9,7 Milliarden Menschen in Afrika, etwas mehr als ein Viertel. Unter 25 sind heute knapp 59 Prozent, südlich der Sahara knapp 61 (von uns aus der UN-Alterstabelle gerechnet).
+> Quelle: [UN, World Population Prospects 2024](https://population.un.org/wpp/) · [Our World in Data](https://ourworldindata.org/grapher/population-with-un-projections)
 
-> [!success] Bestätigt — 850 Mio. ohne Identitätsnachweis
-> Rund 850 Millionen Menschen weltweit haben keinen offiziellen Identitätsnachweis (World Bank ID4D, Stand 2021; gesunken von ~1 Mrd. 2018). Über die Hälfte lebt in Subsahara-Afrika und Südasien.
-> Quelle: [World Bank — 850 million people globally don't have ID](https://blogs.worldbank.org/en/digital-development/850-million-people-globally-dont-have-id-why-matters-and-what-we-can-do-about)
+> [!warning] Vereinfacht — Von 200 Millionen auf 1,4 Milliarden
+> Für 1960 schätzen die Vereinten Nationen rund 284 Millionen Menschen in ganz Afrika, für 1980 rund 483 Millionen, für 2025 rund 1,55 Milliarden. Der Bogen stimmt: Seit 1980 kam gut eine Milliarde dazu, wie Koné sagt.
+> Quelle: [Our World in Data nach UN 2024](https://ourworldindata.org/grapher/population-with-un-projections)
 
-> [!success] Bestätigt — über 2.000 Sprachen
-> In Afrika werden je nach Abgrenzung zwischen 1.250 und über 2.000 Sprachen gesprochen — rund ein Drittel aller Sprachen der Welt. „Über 2.000" ist die gängige, vertretbare Angabe.
-> Quelle: [Wikipedia — Languages of Africa](https://en.wikipedia.org/wiki/Languages_of_Africa)
+> [!success] Bestätigt — Über 2.000 Sprachen, wenige davon in der KI
+> Ethnologue zählt in Afrika 2.167 Sprachen. Eine Übersicht über Sprachmodelle fand 42, die überhaupt unterstützt werden, und nur vier, die durchgängig vorkommen: Amharisch, Swahili, Afrikaans und Malagasy.
+> Quelle: [Ethnologue](https://www.ethnologue.com/insights/continents-most-indigenous-languages/) · [Hussen u. a. 2025](https://doi.org/10.48550/arxiv.2506.02280) (Übersichtsarbeit)
 
-> [!success] Bestätigt — Mobile Money führend, ~1,4 Bio. USD
-> 2025 flossen 1,4 Billionen US-Dollar durch Mobile-Money-Wallets in Subsahara-Afrika — rund zwei Drittel des globalen Transaktionswerts, nach Transaktionszahl sogar ~74 %. Der Sprecher-Wert „~70 %" liegt exakt im belegten Band; präzise bezieht sich die Zahl auf *Subsahara*-Afrika, nicht den ganzen Kontinent — inhaltlich unerheblich.
-> Quelle: [GSMA — Global mobile money market hits $1.4tn](https://www.gsma.com/newsroom/press-release/maturing-global-mobile-money-market-hits-1-4tn-in-transaction-value/) · [Connecting Africa — $1.4T in sub-Saharan Africa 2025](https://www.connectingafrica.com/mobile-money/-1-4t-flowed-through-mobile-money-in-sub-saharan-africa-in-2025-gsma)
+> [!success] Bestätigt — 850 Millionen ohne Identitätsnachweis
+> So schätzte es die Weltbank für 2021. Ihre neuere Schätzung liegt bei rund 800 Millionen. Mehr als die Hälfte davon sind Kinder, deren Geburt nicht registriert wurde.
+> Quelle: [Weltbank ID4D 2025](https://documents1.worldbank.org/curated/en/099061526195037307/pdf/P505783-9210f6e7-7448-4668-92af-056e5c6ac310.pdf)
 
-> [!success] Bestätigt — Smart Africa: 42+ Staaten, Single Digital Market 2030
-> Smart Africa (gegr. 2013) ist eine Allianz von 42 Mitgliedstaaten (~1,2 Mrd. Menschen) plus 50+ Privatpartnern, mit dem erklärten Ziel eines Single African Digital Market bis 2030.
-> Quelle: [Smart Africa — Transform Africa Summit 2025](https://smartafrica.org/transform-africa-summit-2025-conakry-becomes-the-epicenter-of-digital-cooperation-in-africa/)
+> [!warning] Vereinfacht — Mobile Money, „größer als jede Bank der Welt“
+> Durch Mobile-Money-Konten südlich der Sahara flossen 2025 rund 1,4 Billionen Dollar, etwa 66 Prozent des weltweiten Werts. Konés „70 Prozent“ liegen nah daran. Es handelt sich um bewegtes Geld, nicht um Einnahmen. Der Vergleich mit den Banken „außerhalb des Swift-Systems“ bleibt unklar; am Zahlungsvolumen gemessen trägt er nicht, denn allein JPMorgan wickelte an seinem Rekordtag 16,1 Billionen Dollar ab.
+> Quelle: [Connecting Africa zum GSMA-Bericht](https://www.connectingafrica.com/mobile-money/-1-4t-flowed-through-mobile-money-in-sub-saharan-africa-in-2025-gsma) · [JPMorgan, Jahresbericht 2025](https://www.jpmorganchase.com/ir/annual-report/2025/ar-ceo-letter-petno-rohrbaugh)
 
-> [!warning] Vereinfacht — Arzt-Dichte 1 : 20.000
-> Der Kontrast ist real, aber beide Zahlen sind grob gerundet. Der afrikanische *Durchschnitt* liegt bei rund 1 Arzt pro 4.000–5.000 Menschen (World Bank/WHO); „1 : 20.000" trifft nur die am schlechtesten versorgten Länder und ländlichen Regionen, nicht den Kontinent. Umgekehrt hat Europa 3,5–6 Ärzte pro 1.000 — die Angabe „1 : 1.000" *unterschätzt* Europa und macht den wahren Abstand sogar kleiner, als er ist. Als rhetorische Illustration der Versorgungslücke tragfähig, als Statistik überzeichnet.
-> Quelle: [Physicians per 1,000 — Sub-Saharan Africa, World Bank](https://data.worldbank.org/indicator/SH.MED.PHYS.ZS?locations=ZG) · [Visual Capitalist — Doctor density](https://www.visualcapitalist.com/mapped-highest-and-lowest-doctor-density-world/)
+> [!warning] Vereinfacht — Ein Arzt auf 20.000 Menschen
+> Die Weltgesundheitsorganisation zählt in ihrer Region Afrika 3,1 Ärzte je 10.000 Menschen, also etwa einen auf 3.200. In Europa sind es 40, etwa einer auf 250. Unter den 47 Ländern der Region liegt nur Niger bei 1 zu 20.000 oder darunter. Beide Zahlen Konés sind also zu schlecht, die für Afrika stärker. Der Abstand ist auch so gewaltig, rund dreizehnfach statt zwanzigfach.
+> Quelle: [WHO, Global Health Observatory](https://ghoapi.azureedge.net/api/HWF_0001) (Durchschnitte für 2024, Niger für 2023)
 
-> [!warning] Vereinfacht — Bevölkerung 1960 ~200 Mio.
-> Der Wachstumsbogen stimmt, die Basiszahl nicht ganz: 1980 (~482 Mio.) und 2025 (~1,4–1,55 Mrd.) passen; für 1960 nennen die UN-Daten aber ~284 Mio., nicht 200 Mio. Die Rundung nach unten lässt das ohnehin dramatische Wachstum noch etwas steiler wirken.
-> Quelle: [Macrotrends — Africa Population 1950–2026](https://www.macrotrends.net/global-metrics/countries/afr/africa/population)
+> [!success] Bestätigt — 42 Staaten, zwischenstaatlich verankert
+> Sieben Staatschefs gründeten Smart Africa 2013, die Staats- und Regierungschefs der Afrikanischen Union billigten das Manifest im Januar 2014. Das Gründungsabkommen gilt seit der fünften Ratifikation 2023. Smart Africa ist damit eine eigene internationale Organisation, die Afrikanische Union sitzt im Vorstand mit am Tisch.
+> Quelle: [Smart Africa, Who we are](https://smartafrica.org/who-we-are/) · [Transform Africa Summit 2023](https://smartafrica.org/transform-africa-summit-2023-press-release-conclusions-distributions/)
+
+> [!note] Korrigiert am 25.12.2026
+> Die erste Fassung vom 1. Juli 2026 führte die zwei Prozent als bestätigt, nannte Smart Africa „von der Afrikanischen Union getragen“ und schrieb, Konés Zahlen machten den Abstand bei den Ärzten kleiner; sie machen ihn größer. Ein Zitat zur „nützlichsten KI“ war aus zwei Sätzen zusammengezogen, das Wort von der „strategischen Bedeutungslosigkeit“ stand in der Fragerunde, gilt aber dem Schluss des Vortrags und beiden Kontinenten. In einer Verbindung hatten wir die 80 Prozent Afrika zugeschrieben, sie gelten Europa. Ein Link zu Mobile Money führte zu den Zahlen von 2023. Vorsichtiger urteilen wir jetzt auch über die 80 Prozent und den Vergleich von Mobile Money mit den Banken.
+
+---
+
+## Was seither geschah
+
+*Stand: 25.12.2026*
+
+- **Mai 2026:** Eine Woche nach dem Vortrag erschien der Gastbeitrag, den Koné in Berlin zitiert hatte: [„Nur zusammen bleiben wir unabhängig“](https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/nur-zusammen-bleiben-wir-unabhaengig), geschrieben mit Anna Sophie Herken von der GIZ. Auch dort heißt das größte Risiko, „geopolitisch irrelevant“ zu werden.
+- **September 2026:** In der Debatte um Internet aus dem All rät Koné den Staaten, gemeinsam zu verhandeln. Souveränität sei weder Abschottung noch staatliche Kontrolle, sagt er wieder. Zu den gemeinsamen Regeln, die er vorschlägt, gehören allerdings auch Standards für das rechtmäßige Abhören ([Africa CEO Forum](https://www.theafricaceoforum.com/en/ressources/insights-africa-satellite-internet-regulation-lacina-kone/)).
+- **Oktober 2026:** Benin, Ghana und Ruanda haben in einem Versuch digitale Identitäten über ihre Grenzen hinweg geprüft, vorerst mit künstlichen Daten ([Smart Africa](https://smartafrica.org/benin-ghana-and-rwanda-take-major-step-towards-africas-single-digital-market-through-cross-border-digital-identity-interoperability/)). Liberia wurde das 43. Mitglied ([Präsidialamt](https://www.emansion.gov.lr/index.php/media/press-release/liberia-joins-smart-africa-alliance-43rd-member-advancing-president-boakais)).
+- **November 2026:** Der Konzern Cassava bringt 12.000 KI-Chips von Nvidia nach Afrika, der erste Standort in Kapstadt läuft. Nvidia und Google sind an Cassava beteiligt ([CIO Africa](https://cioafrica.co/sovereign-ai-africa-is-buying-the-chips-not-the-rules/)). „Zu welchen Bedingungen, von wem und zu wessen Nutzen“, hatte Koné in Berlin gefragt.
+- **Dezember 2026:** Das Protokoll zum digitalen Handel, sein „Fundament“, ist beschlossen, aber im Vertragsregister der Afrikanischen Union stand am 5. Dezember noch kein Datum für das Inkrafttreten. 22 Länder müssen es ratifizieren ([AfricaBusiness](https://africabusiness.com/2026/12/04/afcfta-digital-trade-protocol-african-smes/)).
 
 ---
 
@@ -196,25 +262,22 @@ Das größte KI-Anwendungsfeld sieht er im Gesundheitswesen: Wo in Europa etwa e
 
 *Aus der Video-Beschreibung:*
 
-- [Session-Seite re:publica 26](https://re-publica.com/de/session/writing-our-own-history-path-africas-digital-sovereignty) — offizielle Programmseite des Vortrags
+- [Session-Seite re:publica 26](https://re-publica.com/de/session/writing-our-own-history-path-africas-digital-sovereignty) — Programmseite des Vortrags
 - [Lacina Koné bei re:publica](https://re-publica.com/user/26346) — Sprecherprofil
 - Unterstützt von der [Stiftung Mercator](https://www.stiftung-mercator.de/)
 
 *Im Vortrag erwähnt:*
 
-- **Smart Africa** — kontinentale Allianz, Sitz Kigali ([smartafrica.org](https://smartafrica.org/))
-- **AfCFTA Digital Trade Protocol** — Rahmen für grenzüberschreitenden Datenverkehr, digitale Identitäten, elektronische Zahlungen
-- **Masakhane** — Forschungskollektiv für afrikanische Sprach-KI ([masakhane.io](https://www.masakhane.io/))
-- **Lelapa AI** — südafrikanisches KI-Startup für Low-Resource-Sprachen
-- Gemeinsamer Op-Ed mit **Anna Sophie Herken** (GIZ) zur Afrika-Europa-Digitalkooperation
+- [Smart Africa](https://smartafrica.org/) — die Allianz, Sitz Kigali
+- [Masakhane](https://www.masakhane.io/) — Forschungsnetzwerk für afrikanische Sprachen in der KI
+- [Africa AI Council](https://smartafrica.org/the-smart-africas-board-unveils-the-inaugural-africa-ai-council-to-lead-the-continents-ai-transformation/) — 15 Mitglieder, davon sieben Minister (November 2025)
 
-*Zur Einordnung der Zahlen (Sherlock):*
+*Zum Weiterlesen:*
 
-- [ITU — Measuring Digital Development, Facts and Figures 2024 (PDF)](https://www.itu.int/itu-d/reports/statistics/wp-content/uploads/sites/5/2024/11/2402588_1e_Measuring-digital-development-Facts-and-Figures-2024_v4.pdf) — Primärquelle zu Konnektivität, Stadt-Land-Gefälle, Gender-Gap
-- [World Bank ID4D — Global Dataset](https://id4d.worldbank.org/global-dataset) — Rohdaten zur globalen Identitätslücke
-- [GSMA — State of the Industry Report on Mobile Money](https://www.gsma.com/newsroom/press-release/mobile-money-surpasses-two-billion-registered-accounts-and-over-half-a-billion-monthly-active-users-globally/) — Afrikas Mobile-Money-Führung
-- [McKinsey — Leading, not lagging: Africa's gen AI opportunity](https://www.mckinsey.com/capabilities/quantumblack/our-insights/leading-not-lagging-africas-gen-ai-opportunity) — Datenlücke, Talent, Infrastruktur
-- [UNECA — Africa's Population Crosses 1.5 Billion](https://www.uneca.org/stories/(blog)-as-africa%E2%80%99s-population-crosses-1.5-billion,-the-demographic-window-is-opening-getting) — demografisches Fenster
+- [Weltbank ID4D: Global Dataset](https://id4d.worldbank.org/global-dataset) — Daten zur weltweiten Identitätslücke
+- [GSMA: State of the Industry Report on Mobile Money](https://www.gsma.com/sotir/) — der jährliche Bericht
+- [McKinsey: Leading, not lagging](https://www.mckinsey.com/capabilities/quantumblack/our-insights/leading-not-lagging-africas-gen-ai-opportunity) — die Sicht einer Unternehmensberatung auf Afrikas KI-Chancen
+- [Rydzak, Karanja & Opiyo 2020](https://ijoc.org/index.php/ijoc/article/download/12770/3185) — Netzsperren in Afrika beenden Proteste oft nicht, häufig gehen sie weiter oder werden heftiger (Fallstudien 2017 bis 2019)
 
 ---
 
@@ -222,71 +285,75 @@ Das größte KI-Anwendungsfeld sieht er im Gesundheitswesen: Wo in Europa etwa e
 
 ### → [[Zeitgeist/Buettner und Kaufmann — KI-Souveraenitaet in Europa|Büttner & Kaufmann — KI-Souveränität in Europa]]
 
-Dieselbe Umkehrung von einer anderen Weltgegend aus: Souveränität nicht als Abschottung, sondern als Wahlfreiheit und Gestaltungsmacht. Konés 80-%-Importquote Afrikas und die europäische US-Abhängigkeit sind, in Konés Worten, „zwei Seiten desselben strukturellen Problems" — Europa sitzt nur eine Kabinenklasse höher im selben Boot.
+Die europäische Hälfte von Konés Folie. Er sagt, Europa führe rund 80 Prozent seiner Technologien ein, Pascal Kaufmann schätzt die Abhängigkeit von amerikanischer Technik auf über 90 Prozent. Für Nicole Büttner heißt Souveränität, vom Verhandlungstisch aufstehen zu können. Koné will erst einmal an ihm sitzen, solange die Regeln noch offen sind.
 
 ### → [[Zeitgeist/Gehring und Giessmann — Digitale Unabhaengigkeit und monetaere Souveraenitaet|Gehring & Gießmann — Digitale Unabhängigkeit und monetäre Souveränität]]
 
-Souveränität an der Infrastruktur-Wurzel: Wo Koné vor Daten als neuer Rohstoff-Extraktion warnt, zeigen Gehring & Gießmann dasselbe Muster im Zahlungsverkehr (laut EZB laufen rund 61 % der Kartenzahlungen im Euroraum über Visa und Mastercard). Konés Mobile-Money-Leapfrog (Afrika führt mit ~70 % der globalen Transaktionen) ist das positive Gegenbild zum europäischen Abhängigkeits-Befund.
+Beim Bezahlen ist die Lage umgekehrt. In Europa laufen laut EZB rund 61 Prozent der Kartenzahlungen im Euroraum über Visa und Mastercard, südlich der Sahara zahlen Millionen per Telefon, ohne Karte und oft ohne Bank. Hier hat der Süden den Weg übersprungen, an dem Europa heute hängt (unsere Gegenüberstellung).
 
 ### → [[Zeitgeist/rp26 — KI-Industriepolitik richtig gemacht|rp26 — KI-Industriepolitik richtig gemacht]]
 
-Konés „nützlichste, nicht mächtigste KI" ist praktisch Carsten Jungs *AI Directionism* — die Anwendung lenken, nicht nur Infrastruktur bauen. Kaltheuners Skepsis (Souveränitätsrhetorik ohne Marktumbau bleibt leer) ist der kritische Gegenpol zu Konés institutionellem Optimismus: baut Smart Africa echte Gestaltungsmacht oder nur eine „coordination architecture" über weiter fremden Servern?
+Von derselben re:publica. Carsten Jung will lenken, welche KI-Anwendungen entstehen, das ist Konés „nützlichste KI“ in der Sprache der Industriepolitik. Frederike Kaltheuner warnt: Wer nichts an der Marktmacht ändert, landet bei OpenAI im Krankenhaus. Das ist auch eine Frage an Smart Africa: Entsteht dort Gestaltungsmacht, oder wird nur abgestimmt, was auf fremden Servern läuft?
 
 ### → [[Zeitgeist/Christoph Hein — Geooekonomie NEU DENKEN|Christoph Hein — Geoökonomie NEU DENKEN]]
 
-Hein liefert die geoökonomische Landkarte, auf der Koné steht: Wirtschaft als Machtwaffe, multipolare Ordnung, der Globale Süden, der sich die Ellenbogen breit macht. Konés Satz, das intelligente Zeitalter werde „nicht nur aus Brüssel, Washington oder Peking regiert", ist Heins Multipolarität, ins Digitale übersetzt.
+Hein sieht Schwellenländer, die sich die Ellenbogen breit machen, und eine Welt mit vielen Zentren. Koné klingt höflicher und will dasselbe: dass über das Zeitalter der Intelligenz nicht nur in Brüssel, Washington und Peking entschieden wird.
 
 ### → [[Spuren/Zentral-oder-dezentral-die-Schicht-zwischen-Mensch-und-Wissen|Zentral oder dezentral — wer kontrolliert das Sprachmodell?]]
 
-Die Spur fragt, ob die Schicht zwischen Mensch und Wissen zentral-besessen oder offen-anfechtbar bleibt. Koné liefert die geopolitische Dimension derselben Achse: Ein Kontinent, „der nicht in seinen eigenen Sprachen denken kann, kann die Systeme nicht regieren, die ihn regieren" — 2000+ unsichtbare Sprachen als der Ort, an dem der Kontroll-Riss verläuft.
+Die Spur fragt, ob die Schicht zwischen Mensch und Wissen wenigen gehört oder anfechtbar bleibt. Koné gibt ihr eine Landkarte: Wer eine der 2.000 Sprachen spricht, die kein Modell versteht, steht vor dieser Schicht wie vor einer verschlossenen Tür.
 
 ### → [[Zeitgeist/Adam Tooze — Pentagon vs. Anthropic|Adam Tooze — Pentagon vs. Anthropic]]
 
-Tooze kartiert den Kampf um die KI-Kontrolle *innerhalb* der Machtzentren; Koné blickt von *außerhalb* des Tischs darauf und verlangt einen Platz daran. Zusammen ergeben sie die volle Machtgeografie der KI — wer die Regeln schreibt und wer sie befolgt.
+Tooze beschreibt den Kampf um die KI in den Zentren der Macht. Koné schaut von außen auf denselben Tisch und verlangt einen Stuhl.
 
 ### → [[Zeitgeist/Markus Gabriel — Ethische Intelligenz (scobel)|Markus Gabriel — Ethische Intelligenz]]
 
-Gabriels These, der Westen verstehe KI grundfalsch, findet bei Koné eine Stimme aus dem Globalen Süden: „Wir brauchen keine KI-Freundin, wir brauchen KI, die echte Probleme löst." Beide setzen der Silicon-Valley-Logik der mächtigsten Maschine eine Frage nach Zweck und Ethik entgegen — bei Koné als dritte Souveränitäts-Säule (Governance & Ethik).
+Hier reiben sich zwei. Gabriel hält es für das Missverständnis des Westens, KI als Werkzeug zu sehen, wie einen Hammer. Koné will genau das, ein Werkzeug, das echte Probleme löst. Einig sind sie an anderer Stelle: Was in den Modellen steckt, ist enger als die Welt, für die sie sprechen sollen. Gabriel meint damit die Werte, Koné die Sprachen.
 
 ### → [[Gedanken/Die geteilte Fuelle — eine Utopie der Maschinen-Aera|Die geteilte Fülle — eine Utopie der Maschinen-Ära]]
 
-Konés „nützlichste, nicht mächtigste KI" ist die Bedingung, unter der diese Utopie überhaupt steht: eine Technik, die dem Menschen und dem Lebendigen dient statt Macht und Geld zu bündeln. Er erdet, was dort vorausgedacht wird — Triage im Dorf, Leapfrogging, Mobile Money zeigen, dass „KI, die echte Probleme löst" kein frommer Wunsch ist. Die Kehrseite — KI als Konzentrations-Motor — baut den finsteren Zwilling, → [[Gedanken/Die goldenen Tuerme — eine Dystopie der Maschinen-Aera|die goldenen Türme]].
+Die Utopie leiht sich Konés Wort von der nützlichsten KI und macht es zu ihrer Bedingung. Ihr finsterer Zwilling, → [[Gedanken/Die goldenen Tuerme — eine Dystopie der Maschinen-Aera|die goldenen Türme]], erzählt, was geschieht, wenn die Maschine stattdessen Macht bündelt.
 
 ### → [[Panorama/Autoritaerer Internationalismus|Panorama — Autoritärer Internationalismus]]
 
-Das Panorama beschreibt *privatisierte Souveränität* — die Tech-Oligarchie, die Governance-Domänen an sich zieht. Koné formuliert den Gegenentwurf: Souveränität als „das Recht der Menschen, die Systeme mitzugestalten, die sie zunehmend gestalten". Zugleich die Warnung im Spiegel — dass Autokraten genau dieses Wort als Codewort für Zensur und Netzsperren kapern, was Koné ausdrücklich zurückweist.
+Francesca Bria beschreibt dort *privatisierte Souveränität*: Konzerne übernehmen, was einmal Sache des Staates war. Konés Satz vom Recht der Menschen, die Systeme zu gestalten, liest sich wie die Gegenformel. Er schützt aber auch in die andere Richtung, gegen Staaten, die Souveränität sagen und den Schalter meinen (unsere Lesart).
 
 ### → [[Felwine Sarr - Gehoert Afrika die Zukunft|Felwine Sarr — Gehört Afrika die Zukunft?]]
 
-Das philosophische Fundament von Konés Souveränitätsforderung: Sarrs utopisches Bewusstsein — Afrika als Subjekt der eigenen Geschichte, nicht Objekt fremder Diskurse — buchstabiert Koné technologisch aus. Beide Fäden laufen zudem nach Ruanda: Koné über Smart Africa/Kigali, Sarr über Gacaca und den Völkermord.
+Sarr will Afrika als Subjekt seiner eigenen Geschichte sehen, Koné nennt seinen Vortrag „Writing Our Own History“. Der Unterschied liegt im Ziel. Sarr fragt, ob Afrika den Weg des Westens überhaupt gehen soll. Koné fragt, wie es auf diesem Weg mitbestimmt.
 
 ### → [[Zeitgeist/Decolonize the Digital — Wem gehoert die Infrastruktur|Decolonize the Digital — Wem gehört die Infrastruktur]]
 
-Konés Warnung, Daten dürften nicht zum neuen Rohstoff werden, geht in diesem Panel einen Schritt zurück zum alten: Kave Bulambo, geboren in der DR Kongo, nimmt *dekolonisieren* wörtlich und landet beim Kobalt, bevor sie die Linie über die Datenarbeit in Kenia und Indien in die KI-Gegenwart zieht. Dieselbe Diagnose, zwei Etagen — Koné verhandelt Souveränität als Chef einer Staatenallianz, das Panel buchstabiert sie für Organisationen ohne jede Verhandlungsmacht durch.
+Koné warnt, Daten dürften nicht den Weg der Rohstoffe gehen. In diesem Panel erinnert Kave Bulambo, geboren in der DR Kongo, an den Rohstoff selbst, das Kobalt, und an die Arbeiter in Kenia und Indien, die Daten in die Modelle einspeisen und schädliche Inhalte wieder herausnehmen. Koné verhandelt für Staaten, das Panel spricht für Organisationen, die niemand an den Verhandlungstisch bittet.
 
 ### → [[Roberto Simanowski — Sprachmaschinen|Roberto Simanowski — Sprachmaschinen]]
 
-Was Koné von innen als Sprachlücke beschreibt, beschreibt Simanowski von außen als „Epistemizid“ und Wertexport: vertreten werden gegen sich selbst vertreten.
+Was Koné als Lücke in den Sprachen beschreibt, nennt Simanowski mit einem Vorwurf aus dem globalen Süden „Epistemizid“ und fragt nach dem Wertexport der Modelle. Er wünscht sich einen Chatbot, der viele Perspektiven anbietet. Koné will eigene Modelle. Dazwischen liegt der Unterschied, ob man vertreten wird oder für sich selbst spricht.
 
 ### → [[Panorama/Was macht die KI aus unserem Denken|Was macht die KI aus unserem Denken?]]
 
-Das wachsende Panorama zur KI führt diese Note als Stimme unter „Wessen Werte trägt die Maschine?“.
+Das wachsende Panorama zur KI führt diese Note als Stimme unter „Wessen Werte trägt die Maschine?“ und unter „Wem gehört, was die Maschine von uns gelernt hat?“.
+
+### → [[Panorama/Wie viel Ueberwachung vertraegt die Freiheit|Wie viel Überwachung verträgt die Freiheit?]]
+
+Die Nachbesprechung über Netzsperren führt dorthin, zur Frage, wo Schutz in Herrschaft kippt.
 
 ### → [[ARTE — Das Krankenhaus im Zug]]
 
-Dieselbe Lücke, ohne Maschine beantwortet: Wo Koné auf KI-gestützte Triage im Dorf setzt, bringt der südafrikanische Gesundheitszug Phelophepa Behandlung, Studierende und eine Brillenwerkstatt an siebzig Orte im Jahr, selten öfter als alle zwei Jahre an denselben. Beide Antworten zeigen, wie weit der Weg zum nächsten Arzt ist (unsere Einordnung).
+Dieselbe Lücke, ohne Maschine beantwortet: Wo Koné auf KI im Dorf setzt, bringen in Südafrika zwei Gesundheitszüge namens Phelophepa Behandlung, Studierende und eine Brillenwerkstatt an zusammen siebzig Orte im Jahr, selten öfter als alle zwei Jahre an denselben. Beide Antworten zeigen, wie weit der Weg zum nächsten Arzt ist (unsere Einordnung).
 
 ### → [[Winnie Byanyima — Ungleichheit bedroht die Demokratie]]
 
-Acht Jahre vor Koné verlangt Winnie Byanyima denselben Sprung, von der Landwirtschaft direkt in eine Wirtschaft des Wissens. Bei ihr beginnt er mit der Steuer, aus der die Schule bezahlt wird.
+Acht Jahre vor Koné verlangt Winnie Byanyima einen Sprung, von der Landwirtschaft direkt in eine Wirtschaft, die von Wissen lebt. Bei ihr beginnt er mit der Steuer, aus der die Schule bezahlt wird.
 
 ---
 
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte
-> - Wenn Souveränität „die Grundlage sinnvoller Offenheit" ist — *kann ein Land dann überhaupt offen sein, das keine Kontrolle über seine digitale Infrastruktur hat, oder ist das nur ein anderes Wort für Ausgeliefertsein?*
-> - Koné warnt, Daten könnten zur neuen Rohstoff-Extraktion werden. Gilt diese Warnung nur für Afrika — oder sitzt Europa gegenüber den US-Hyperscalern im selben Boot, nur eine Kabinenklasse höher?
-> - Wem nützt es, wenn „digitale Souveränität" als Abschottung missverstanden wird — und wer profitiert davon, den Begriff in diese Ecke zu stellen?
-> - Wenn ein Kontinent „in seinen eigenen Sprachen nicht denken kann", verliert er Souveränität. Was verlieren *wir*, wenn unser Denken zunehmend durch Systeme läuft, die in der Sprache und Logik weniger Konzerne trainiert wurden?
-> - Koné will „die nützlichste KI, nicht die mächtigste". Ist das ein Verzicht aus Not — oder die klarere Frage, die sich der reiche Norden zu stellen verlernt hat?
+> - Koné sagt „die Menschen“ und vertritt Staaten. *Woran würdest du merken, dass ein Land souveräner geworden ist und nicht nur seine Regierung?*
+> - Eine Zahl steht bei der GIZ, bei der Weltbank und auf einer Folie in Berlin, und wo sie herkommt, weiß keiner genau. *Ändert das etwas daran, was sie zeigen sollte?*
+> - Eine KI, die deine Sprache kaum kann, entscheidet über deinen Kredit. *Wäre dir ein schlechteres Modell lieber, das aus deinem Land kommt?*
+> - Google und Huawei sitzen mit am Tisch einer Allianz, die Afrikas digitale Zukunft in eigene Hände legen will. *Hilft es, wenn die Starken mitreden, oder schreiben sie dann mit?*
+> - Koné will die nützlichste KI, nicht die mächtigste. *Ist das ein Verzicht aus Not oder die klarere Frage, die sich der reiche Norden zu stellen verlernt hat?*

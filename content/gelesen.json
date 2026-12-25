@@ -199,6 +199,11 @@
    "aufrufe": 6
   },
   {
+   "pfad": "/Denker/Paul-Ricoeur-Die-zweite-Naivitaet",
+   "leser": 5,
+   "aufrufe": 9
+  },
+  {
    "pfad": "/DenkerVita/Dietmar-Dath",
    "leser": 5,
    "aufrufe": 7
@@ -257,11 +262,6 @@
    "pfad": "/Zeitgeist/Maja-Goepel-Wieso-nur-die-Reichen-reicher-werden",
    "leser": 5,
    "aufrufe": 5
-  },
-  {
-   "pfad": "/Denker/Paul-Ricoeur-Die-zweite-Naivitaet",
-   "leser": 4,
-   "aufrufe": 8
   },
   {
    "pfad": "/Geistesblitz/Daniel-Jung-KI-hilft,-KI-hindert",
@@ -464,6 +464,11 @@
      "aufrufe": 2
     },
     {
+     "pfad": "/Denker/Paul-Ricoeur-Die-zweite-Naivitaet",
+     "leser": 2,
+     "aufrufe": 2
+    },
+    {
      "pfad": "/Denker/Roberto-Simanowski-Sprachmaschinen",
      "leser": 2,
      "aufrufe": 2
@@ -600,11 +605,6 @@
     },
     {
      "pfad": "/DenkerVita/Heino-Falcke",
-     "leser": 1,
-     "aufrufe": 2
-    },
-    {
-     "pfad": "/DenkerVita/Judith-Mangelsdorf",
      "leser": 1,
      "aufrufe": 2
     }
@@ -809,6 +809,11 @@
      "aufrufe": 6
     },
     {
+     "pfad": "/Denker/Paul-Ricoeur-Die-zweite-Naivitaet",
+     "leser": 5,
+     "aufrufe": 9
+    },
+    {
      "pfad": "/DenkerVita/Dietmar-Dath",
      "leser": 5,
      "aufrufe": 7
@@ -867,11 +872,6 @@
      "pfad": "/Zeitgeist/Maja-Goepel-Wieso-nur-die-Reichen-reicher-werden",
      "leser": 5,
      "aufrufe": 5
-    },
-    {
-     "pfad": "/Denker/Paul-Ricoeur-Die-zweite-Naivitaet",
-     "leser": 4,
-     "aufrufe": 8
     },
     {
      "pfad": "/Geistesblitz/Daniel-Jung-KI-hilft,-KI-hindert",
@@ -1659,6 +1659,11 @@
      "aufrufe": 5
     },
     {
+     "pfad": "/Denker/Paul-Ricoeur-Die-zweite-Naivitaet",
+     "leser": 5,
+     "aufrufe": 5
+    },
+    {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
      "leser": 5,
      "aufrufe": 5
@@ -1710,11 +1715,6 @@
     },
     {
      "pfad": "/DenkerVita/Martina-Mescher",
-     "leser": 4,
-     "aufrufe": 4
-    },
-    {
-     "pfad": "/Denker/Paul-Ricoeur-Die-zweite-Naivitaet",
      "leser": 4,
      "aufrufe": 4
     },

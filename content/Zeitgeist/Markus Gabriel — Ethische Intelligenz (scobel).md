@@ -179,7 +179,7 @@ Der Bonner Kollege aus der Informatik als produktiver Kontrast: Wo Gabriel die K
 
 ### → [[Zeitgeist/Lacina Kone — Afrikas digitale Souveraenitaet|Lacina Koné — Afrikas digitale Souveränität]]
 
-Eine Stimme aus dem Globalen Süden zu Gabriels These, der Westen verstehe KI falsch: „Wir brauchen keine KI-Freundin, wir brauchen KI, die echte Probleme löst." Zweck und Ethik gegen die Logik der mächtigsten Maschine.
+Eine Reibung: Gabriel hält es für ein Missverständnis, KI als Werkzeug zu sehen, Koné will genau das, „eine KI, die echte Probleme löst“. Einig sind sie darin, dass in den Modellen zu wenig von der Welt steckt: Gabriel vermisst Werte, Koné Sprachen.
 
 ### → [[Markus Gabriel — Ethischer Kapitalismus]]
 

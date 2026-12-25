@@ -79,7 +79,7 @@ Bis hierhin habe ich so getan, als sei die Maschine gut. Das ist der blinde Flec
 
 Einer sagt es nicht als Schwärmerei, sondern als Praktiker aus einem Kontinent, der ums Mitbauen ringt — [[Lacina Kone — Afrikas digitale Souveraenitaet|Lacina Koné]], der Kopf von Smart Africa: Man wolle die *nützlichste* KI bauen, nicht die mächtigste; man brauche keine KI-Freundin, sondern KI, die echte Probleme löst. Ein Satz, der den ganzen Silicon-Valley-Hype unterläuft. Nicht das größte Modell, das schnellste Kapital, die eindrucksvollste Demo — sondern die Frage, die in der reichen Welt zu selten fällt: Welches *konkrete* Problem löst dieses Ding eigentlich, und für wen?
 
-Bei ihm ist die Antwort greifbar. Wo in Europa ein Arzt auf tausend Menschen kommt, ist es in weiten Teilen Afrikas einer auf Zehntausende — und eine KI, die im Dorf eine erste Einschätzung trifft, bevor jemand den weiten Weg ins Krankenhaus antritt, ist kein Zukunftsversprechen, sie läuft schon. Das ist die nützlichste KI: nicht die, die am meisten kann, sondern die, die dort hilft, wo der Mensch fehlt.
+Bei ihm ist die Antwort greifbar. Wo in Europa ein Arzt auf rund 250 Menschen kommt, ist es in Afrika einer auf mehr als 3.000 — und eine KI, die im Dorf eine erste Einschätzung trifft, bevor jemand den weiten Weg ins Krankenhaus antritt, ist kein Zukunftsversprechen, sie läuft schon. Das ist die nützlichste KI: nicht die, die am meisten kann, sondern die, die dort hilft, wo der Mensch fehlt.
 
 Genau das ist die Bedingung, unter der diese ganze Utopie steht. Eine KI, die Macht und Geld bündelt, baut die goldenen Türme des Zwillingsszenarios. Eine KI, die dem Menschen und dem Lebendigen dient — Gesundheit, Nahrung, Wissen, Zeit, eine geheilte Umwelt —, baut die geteilte Fülle. Es ist dieselbe Technik. Der Unterschied ist eine Haltung: nützlich vor mächtig, teilen vor horten, dienen vor herrschen. Nicht was die Maschine *kann* entscheidet, wohin wir kippen, sondern was sie für *alle* tut.
 
@@ -114,7 +114,7 @@ Der finstere Zwilling. Dieselbe Tatsache — die Maschine macht den Menschen als
 Die Spur, die beide Pole als Enden eines Seils hält und über die Zeit verfolgt, wohin das Tauziehen tatsächlich rutscht.
 
 ### → [[Lacina Kone — Afrikas digitale Souveraenitaet]]
-Der Praktiker, der die Utopie erdet: „die nützlichste KI, nicht die mächtigste". Koné beweist, dass „KI, die echte Probleme löst" kein frommer Wunsch ist, sondern schon läuft — Triage im Dorf, Mobile Money ohne Banken. Nützlich vor mächtig ist die Bedingung, unter der die geteilte Fülle überhaupt steht.
+Der Praktiker, der die Utopie erdet: „die nützlichste KI, nicht die mächtigste". Für Koné ist „KI, die echte Probleme löst" kein frommer Wunsch: Die Triage im Dorf laufe schon, und mit Mobile Money sei der Sprung über die Banken gelungen. Nützlich vor mächtig ist die Bedingung, unter der die geteilte Fülle überhaupt steht.
 
 ### → [[Architekten des Lebendigen — Systeme die dem Leben dienen]]
 Die Haltung hinter dieser Utopie: Technik nicht als Selbstzweck, sondern als System, das dem Leben dient. Die geteilte Fülle ist ein solches System — wenn der Mensch es so baut.
