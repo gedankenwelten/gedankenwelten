@@ -471,6 +471,10 @@ Tscharntkes kleine Felder, von denen aus gesehen, die sie bestellen: Zwei Freund
 
 Wenn in Frankreich ein Hof aufhört, nimmt das Land oft der Nachbar, und für ihn ist das vernünftig. Tscharntkes Satz, dem einzelnen Landwirt sei nichts vorzuwerfen, die Politik sei gefragt, passt auch hierher. Die Übertragung ist unsere.
 
+### → [[Geistesblitz/Jakob Zinsstag — Eine einzige Gesundheit|Jakob Zinsstag — Eine einzige Gesundheit]]
+
+Tscharntke misst, was Vögel und Fledermäuse am Kakao verdienen, Zinsstag, was geimpfte Hunde und Schafe den Menschen an Krankheit ersparen. Beide rechnen mit Tieren, die sonst in keiner Bilanz stehen.
+
 ---
 
 ## Weiterdenken

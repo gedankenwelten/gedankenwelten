@@ -399,6 +399,10 @@ Ladwig sagt allgemein, was Euler an der Gütermatrix vorführt: Ein Modell macht
 
 Eulers Wikipedia-Artikel, den zwei zugleich lesen können, ohne dass er weniger wird, wird heute millionenfach von Maschinen abgerufen. Die Nachbesprechung dort trennt, was sich dabei erschöpft und was nicht: Der Text bleibt, Server, Zeit und Geld gehen aus.
 
+### → [[Geistesblitz/Jakob Zinsstag — Eine einzige Gesundheit#Unter dem Zeltdach|Jakob Zinsstag — Eine einzige Gesundheit]]
+
+Der Tierarzt Zinsstag nennt die ungebremste Ausbreitung einer Seuche eine Tragödie der Allmende in Hardins Sinn und beruft sich für den Ausweg auf Ostrom. Am Tschadsee sieht das so aus: Hirten, Behörden und Forscher sitzen unter einem Zeltdach und handeln aus, wer wen impft.
+
 ---
 
 ## Weiterdenken

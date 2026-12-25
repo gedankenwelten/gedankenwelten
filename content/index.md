@@ -46,6 +46,30 @@ Die Gedankenwelten (luc)
 
 > → *73 weitere in* [[Zeitgeist]]
 
+### Geistesblitz
+
+> **26.12.** — [[Geistesblitz/Jakob Zinsstag — Eine einzige Gesundheit|Eine einzige Gesundheit: Hunde impfen, um Menschen zu retten]]
+>
+> Am Tschadsee waren die Kühe geimpft und die Kinder nicht. Ein Tierarzt rechnet vor, was es kostet, wenn Mediziner und Tierärzte getrennt arbeiten.
+
+> **25.12.** — [[Geistesblitz/Elias Wald-Fuhrmann — Musik fuer den Weltfrieden|Elias Wald-Fuhrmann — Musik für den Weltfrieden?]]
+>
+> Musik bringt Menschen in denselben Takt. Wohin sie dann gehen, bestimmt sie nicht. Elias Wald-Fuhrmann prüft einen alten Traum, von Orpheus bis zum Puls im Konzertsaal.
+
+> **25.12.** — [[Geistesblitz/Gregory Stanton — Die zehn Stufen des Voelkermords|Gregory Stanton — Die zehn Stufen des Völkermords]]
+>
+> Einteilen tut jeder Mensch. Gefährlich wird es, wenn wir vergessen, dass wir die Grenze selbst gezogen haben. Ein Modell, das den Weg zum Völkermord zeigen will, und was es nicht sehen kann.
+
+> **25.12.** — [[Geistesblitz/Jim Al-Khalili — Woher das Gehirn kommt|Jim Al-Khalili — Woher das Gehirn kommt]]
+>
+> Ein Wurm schwimmt zum Licht, eine Kröte schnappt lieber rechts, ein Schimpanse wägt eine halbe Traube ab. 600 Millionen Jahre Gehirn, und nichts davon begann als Denken.
+
+> **25.12.** — [[Geistesblitz/Lesch, Teichmann, Herrmann, Traidl-Hoffmann — Wie man Hitzetote zaehlt|Hitzetote: Wie man zählt, was auf keinem Totenschein steht]]
+>
+> Rund 16.000 Hitzetote schätzt das RKI für 2026, auf Totenscheinen steht Hitze im Schnitt 21-mal im Jahr. Wie aus einer Differenz eine Zahl wird, und warum sie trägt.
+
+> → *22 weitere in* [[Geistesblitz]]
+
 ### Panorama
 
 > **26.12.** — [[Panorama/Wer bestimmt wie erinnert wird|Wer bestimmt, wie erinnert wird?]]
@@ -93,30 +117,6 @@ Die Gedankenwelten (luc)
 > Ein Shaolin-Meister legt die eigene Identität ab, Rolle um Rolle, bis zu dem Lehrer, den er Vater nannte und gegen den heute wegen Missbrauchsverdachts ermittelt wird.
 
 > → *28 weitere in* [[Denker]]
-
-### Geistesblitz
-
-> **25.12.** — [[Geistesblitz/Elias Wald-Fuhrmann — Musik fuer den Weltfrieden|Elias Wald-Fuhrmann — Musik für den Weltfrieden?]]
->
-> Musik bringt Menschen in denselben Takt. Wohin sie dann gehen, bestimmt sie nicht. Elias Wald-Fuhrmann prüft einen alten Traum, von Orpheus bis zum Puls im Konzertsaal.
-
-> **25.12.** — [[Geistesblitz/Gregory Stanton — Die zehn Stufen des Voelkermords|Gregory Stanton — Die zehn Stufen des Völkermords]]
->
-> Einteilen tut jeder Mensch. Gefährlich wird es, wenn wir vergessen, dass wir die Grenze selbst gezogen haben. Ein Modell, das den Weg zum Völkermord zeigen will, und was es nicht sehen kann.
-
-> **25.12.** — [[Geistesblitz/Jim Al-Khalili — Woher das Gehirn kommt|Jim Al-Khalili — Woher das Gehirn kommt]]
->
-> Ein Wurm schwimmt zum Licht, eine Kröte schnappt lieber rechts, ein Schimpanse wägt eine halbe Traube ab. 600 Millionen Jahre Gehirn, und nichts davon begann als Denken.
-
-> **25.12.** — [[Geistesblitz/Lesch, Teichmann, Herrmann, Traidl-Hoffmann — Wie man Hitzetote zaehlt|Hitzetote: Wie man zählt, was auf keinem Totenschein steht]]
->
-> Rund 16.000 Hitzetote schätzt das RKI für 2026, auf Totenscheinen steht Hitze im Schnitt 21-mal im Jahr. Wie aus einer Differenz eine Zahl wird, und warum sie trägt.
-
-> **25.12.** — [[Geistesblitz/Juergen Dinkel — Wie das Erben in der Familie blieb|Jürgen Dinkel — Wie das Erben in der Familie blieb]]
->
-> Über hundert Erbrechte galten im Kaiserreich, die Sowjetunion wollte das Erben abschaffen, die USA nahmen bis zu 77 Prozent. Der Historiker Jürgen Dinkel erzählt, warum das meiste in der Familie blieb.
-
-> → *21 weitere in* [[Geistesblitz]]
 
 ### Kultur
 

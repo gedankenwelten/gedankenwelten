@@ -303,6 +303,10 @@ Der Medizinethikerin schrieben in denselben Tagen Kolleginnen aus den Notaufnahm
 
 Die Klimasoziologin nennt die Hitzetoten dieses Sommers als Beispiel dafür, wie wenig eine Regierung aufgreift, was von unten kommt. Lesch vermisst dieselben Worte beim Kanzler und beim Bundespräsidenten.
 
+### → [[Geistesblitz/Jakob Zinsstag — Eine einzige Gesundheit#Warum verschwindet die Tollwut nicht?|Jakob Zinsstag — Eine einzige Gesundheit]]
+
+Hier ist der kühle Saal nur für Sitzungen da, im Tschad ist der Gesundheitsminister nur für Menschen da und nicht für die Hunde, von denen sie die Tollwut bekommen. In beiden Notes liegt die Hilfe bereit und scheitert an einer Zuständigkeit.
+
 ---
 
 ## Weiterdenken

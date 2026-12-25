@@ -94,6 +94,7 @@ Wir ordnen ihn als Bevölkerungsökologen ein, der aus der Endlichkeit der Welt 
 - [[DenkerVita/Isabella Weber]] — Weber verfolgt die Denkfigur, Hilfe gegen den Hunger mache alles schlimmer, bis zu Malthus zurück. Hardins „Lifeboat Ethics“ gegen eine Welt-Nahrungsbank folgt derselben Figur, so unsere Lesart; Weber nennt Hardin nicht.
 - [[DenkerVita/Arnaud Orain]] — Für den Wirtschaftshistoriker entscheidet die Weltsicht: Wer glaubt, es reiche nicht für alle, greift zu, bevor ein anderer greift. Hardins Rettungsboot ist diese Weltsicht in reiner Form, so unsere Lesart; es fällt allerdings in die Jahrzehnte zwischen zwei von Orains Endlichkeitsphasen.
 - [[DenkerVita/Michael Hampe]] — Hampe nennt den Sozialdarwinismus, eine biologische Rangordnung, der das Politische folgen soll, eine Vorform des Faschismus. Hardins Gedanke von 1968, wenn schon ungleich vererbt werde, sollten die biologisch Tauglicheren mehr erben, steht in dieser Nähe, so unsere Lesart; Hampe nennt Hardin nicht.
+- [[DenkerVita/Jakob Zinsstag|Jakob Zinsstag]] — Er überträgt Hardins Bild auf die Seuche: Dass die Tollwut sich ungehindert ausbreitet, nennt er eine Tragödie der Allmende. Den Ausweg sucht er bei Ostrom, in Regeln, die alle Beteiligten aushandeln.
 
 ## Gedankenwelten-Notes
 

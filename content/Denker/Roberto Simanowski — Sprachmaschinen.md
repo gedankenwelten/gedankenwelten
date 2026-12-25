@@ -366,6 +366,10 @@ Auch Gert Scobel beginnt bei Platons Misstrauen gegen die Schrift und verteidigt
 
 Varoufakis hört seine Fälschung reden und glaubt sich zunächst selbst, weil jeder Satz von ihm sein könnte. Was fehlt, ist unsere Einordnung mit Simanowski, die gelebte Geschichte hinter dem Satz.
 
+### → [[Geistesblitz/Jakob Zinsstag — Eine einzige Gesundheit#Was in einem Wort steckt|Jakob Zinsstag — Eine einzige Gesundheit]]
+
+Auch der Tierarzt Zinsstag spricht vom Epistemizid. Sein Beispiel ist klein: Im arabischen Wort für Tollwut steckt der Hund, von dem sie kommt. Wer es bloß übersetzt, hat dieses Wissen verloren.
+
 ---
 
 ## Weiterdenken

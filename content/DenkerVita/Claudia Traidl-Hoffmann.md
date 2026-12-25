@@ -82,6 +82,7 @@ Sie berät Bund und Freistaat: im Beirat Globale Umweltveränderungen, in einer 
 - [[DenkerVita/Harald Lesch|Harald Lesch]] — Er befragt sie in der Doku zur Hitze und trägt ihr den Einwand vor, die Toten seien doch vorerkrankt gewesen.
 - [[DenkerVita/Mai Thi Nguyen-Kim|Mai Thi Nguyen-Kim]] — „Wie haben die das denn gemessen?“ ist Nguyen-Kims erste Frage an jede Studie. Am Streit um Pollen und Corona sieht man, warum: Dieselben Zahlen vertrugen zwei Erklärungen.
 - [[DenkerVita/Alena Buyx|Alena Buyx]] — Zwei Medizinprofessorinnen, die die Politik beraten. Buyx versteht Gesundheit als gemeinsames Gut, Traidl-Hoffmann will sie bei jeder politischen Entscheidung mitdenken.
+- [[DenkerVita/Jakob Zinsstag|Jakob Zinsstag]] — Sie will die Gesundheit vor die Krankheit stellen. Der Basler Tierarzt fängt noch früher an, beim Tier, von dem die Krankheit kommt (unsere Gegenüberstellung).
 
 ## Gedankenwelten-Notes
 

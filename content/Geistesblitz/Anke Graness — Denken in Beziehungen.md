@@ -344,6 +344,10 @@ Die Gegenposition zu Kopenawa. Was dort die Schwäche des Buchs ist, dass es wed
 
 Noch einmal Ong, diesmal am Programmieren: Wer Software nur noch einspricht, kehrt der nach Noller zur mündlichen Kultur zurück? Unsere Nachbesprechung hält Ongs zweite Mündlichkeit dagegen, die auf Schrift ruht.
 
+### → [[Geistesblitz/Jakob Zinsstag — Eine einzige Gesundheit#Das kranke Huhn|Jakob Zinsstag — Eine einzige Gesundheit]]
+
+Der Gruß der Shona fragt auch nach den Tieren und den Feldern. Zinsstag kommt als Tierarzt und mit Gleichungen zum selben Gedanken. Als er mit Heilern der Maya ein krankes Huhn untersuchte, fanden sie keine gemeinsame Grundlage des Wissens und trotzdem einen Weg, zusammen zu helfen.
+
 ---
 
 ## Weiterdenken

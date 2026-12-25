@@ -88,6 +88,7 @@ Ostrom lässt sich schwer einem Lager zuordnen, und beide Seiten berufen sich au
 - [[DenkerVita/Veronika Grimm]] — Die Gegenstimme. Ostrom fand im Labor, dass schon das Miteinander-Reden die Übernutzung senkt, gegen die Vorhersage der Spieltheorie. Grimm verteidigt den Homo oeconomicus als nötige Vereinfachung und setzt auf einen Emissionshandel mit sinkender Obergrenze. Beide halten Regeln für den Schlüssel; uneins sind sie darin, wer sie setzt und welches Menschenbild darunter liegt, so unsere Gegenüberstellung.
 - [[DenkerVita/Mariana Mazzucato|Mariana Mazzucato]] — Zwei Wege zum Gemeinwohl: Ostrom sammelte erst Fälle und dann Regeln, Mazzucato beginnt mit dem Kompass. Den Vergleich zieht ihr Kritiker Bryan Cheang.
 - [[DenkerVita/Lea Gimpel|Lea Gimpel]] — Gimpel überträgt die acht Regeln auf Wikipedia und offene Datensätze. Grenzen und örtlich passende Regeln wendet sie an, Aufsicht und Strafen erklärt sie nur.
+- [[DenkerVita/Jakob Zinsstag|Jakob Zinsstag]] — Der Tierarzt und Epidemiologe beruft sich auf sie und auf das Walliser Dorf Törbel, wo sein Vater ein Haus hatte. Dass Reden hilft, sieht man auch im Tschad, wo Hirten, Behörden und Forscher unter einem Zeltdach aushandeln, wie Mensch und Vieh zu ihren Impfungen kommen (unsere Lesart).
 
 ## Gedankenwelten-Notes
 

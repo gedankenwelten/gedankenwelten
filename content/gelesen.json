@@ -5,8 +5,8 @@
  "pfade": [
   {
    "pfad": "/DenkerVita/Hans-Maggi",
-   "leser": 265,
-   "aufrufe": 299
+   "leser": 266,
+   "aufrufe": 300
   },
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
@@ -310,8 +310,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 164,
-     "aufrufe": 186
+     "leser": 165,
+     "aufrufe": 187
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -340,8 +340,8 @@
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
-     "leser": 14,
-     "aufrufe": 14
+     "leser": 13,
+     "aufrufe": 13
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
@@ -499,6 +499,11 @@
      "aufrufe": 2
     },
     {
+     "pfad": "/DenkerVita/Freddy-Leppin",
+     "leser": 2,
+     "aufrufe": 2
+    },
+    {
      "pfad": "/DenkerVita/Hartmut-Rosa",
      "leser": 2,
      "aufrufe": 2
@@ -602,11 +607,6 @@
      "pfad": "/DenkerVita/Udo-Marquardt",
      "leser": 1,
      "aufrufe": 2
-    },
-    {
-     "pfad": "/Geistesblitz/Anke-Graness-Denken-in-Beziehungen",
-     "leser": 1,
-     "aufrufe": 2
     }
    ]
   },
@@ -615,8 +615,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 265,
-     "aufrufe": 299
+     "leser": 266,
+     "aufrufe": 300
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -925,8 +925,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 384,
-     "aufrufe": 426
+     "leser": 385,
+     "aufrufe": 427
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1154,6 +1154,11 @@
      "aufrufe": 16
     },
     {
+     "pfad": "/DenkerVita/Freddy-Leppin",
+     "leser": 13,
+     "aufrufe": 15
+    },
+    {
      "pfad": "/Zeitgeist/Jan-Keno-Janssen-Nvidia-Tokenextremismus",
      "leser": 13,
      "aufrufe": 15
@@ -1170,11 +1175,6 @@
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Denken-ohne-Geländer",
-     "leser": 12,
-     "aufrufe": 14
-    },
-    {
-     "pfad": "/DenkerVita/Freddy-Leppin",
      "leser": 12,
      "aufrufe": 14
     },
@@ -1230,8 +1230,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 384,
-     "aufrufe": 426
+     "leser": 385,
+     "aufrufe": 427
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1459,6 +1459,11 @@
      "aufrufe": 16
     },
     {
+     "pfad": "/DenkerVita/Freddy-Leppin",
+     "leser": 13,
+     "aufrufe": 15
+    },
+    {
      "pfad": "/Zeitgeist/Jan-Keno-Janssen-Nvidia-Tokenextremismus",
      "leser": 13,
      "aufrufe": 15
@@ -1475,11 +1480,6 @@
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Denken-ohne-Geländer",
-     "leser": 12,
-     "aufrufe": 14
-    },
-    {
-     "pfad": "/DenkerVita/Freddy-Leppin",
      "leser": 12,
      "aufrufe": 14
     },
@@ -1530,8 +1530,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 217,
-     "aufrufe": 217
+     "leser": 218,
+     "aufrufe": 218
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -1769,6 +1769,11 @@
      "aufrufe": 3
     },
     {
+     "pfad": "/DenkerVita/Freddy-Leppin",
+     "leser": 3,
+     "aufrufe": 3
+    },
+    {
      "pfad": "/DenkerVita/Marina-Klimchuk",
      "leser": 3,
      "aufrufe": 3
@@ -1820,11 +1825,6 @@
     },
     {
      "pfad": "/DenkerVita/Patrick-Legun",
-     "leser": 3,
-     "aufrufe": 3
-    },
-    {
-     "pfad": "/DenkerVita/Niclas-Seydack",
      "leser": 3,
      "aufrufe": 3
     }

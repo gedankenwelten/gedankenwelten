@@ -106,6 +106,7 @@ Simanowskis geopolitischer Souveränitätsverlust ist Brias Ausgangspunkt. Er be
 ### → [[DenkerVita/Shawn Wilson|Shawn Wilson]]
 
 Wilson misstraut dem Schreiben an einen anonymen Leser, weil es der Verantwortung gegenüber den Beziehungen nicht genügt, aus denen Wissen entsteht; Simanowskis Lesart des *Phaidros*, dass erst das Aufgeschriebene Abstand und kritisches Denken schafft, ist die Gegenrede.
+- [[DenkerVita/Jakob Zinsstag|Jakob Zinsstag]] — Beide sprechen vom Epistemizid, vom Verschwinden von Wissen. Simanowski sieht die Gefahr in Sprachmodellen, der Tierarzt Zinsstag im nachlässigen Übersetzen.
 
 ---
 

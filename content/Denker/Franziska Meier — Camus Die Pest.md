@@ -282,6 +282,10 @@ Kehnel liest Boccaccios Aufbruch aus dem Florenz der Pest als Beispiel dafür, d
 
 Zwei Helfer von heute, die weitermachen und zu Hause merken, wie schwer sich davon erzählen lässt.
 
+### → [[Geistesblitz/Jakob Zinsstag — Eine einzige Gesundheit#Je früher, desto billiger|Jakob Zinsstag — Eine einzige Gesundheit]]
+
+In Oran sterben zuerst die Ratten. Neben Zinsstags Vortrag gelesen, beginnt der Roman genau dort: Ein Erreger, den man bei den Tieren bemerkt, ist noch keine Epidemie unter Menschen (unsere Lesart).
+
 ---
 
 ## Weiterdenken

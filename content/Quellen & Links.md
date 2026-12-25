@@ -6,6 +6,17 @@ tags:
   - links
 ---
 
+## Jakob Zinsstag — Eine einzige Gesundheit (2026)
+
+| | |
+|---|---|
+| **Vortrag** | [One Health – Hunde impfen statt Menschen behandeln](https://www.youtube.com/watch?v=un573jVdGp0) (Katholische Akademie Freiburg, 18.01.2023) |
+| **Gespräch** | [One Health: From Practice to Philosophy](https://www.youtube.com/watch?v=7Q40uvmnsJ0) (Hanoi, März 2026) |
+| **Studien** | [Schelling u. a. 2007](https://doi.org/10.3201/eid1303.060391) (Tschad) · [Roth u. a. 2003](https://pmc.ncbi.nlm.nih.gov/articles/PMC2572379/) (Mongolei, Quelle der Grafik) · [Mindekem u. a. 2017](https://doi.org/10.3389/fvets.2017.00038) (Kosten der Tollwut) · [Zinsstag u. a. 2022](https://doi.org/10.3390/diseases10030065) (Rückblick) |
+| **Notiz** | [[Geistesblitz/Jakob Zinsstag — Eine einzige Gesundheit]] |
+| **DenkerVita** | [[DenkerVita/Jakob Zinsstag]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Zinsstag_One_Health_un573jVdGp0_Transkript.txt` |
+
 ## Heike Kleffner — An der Seite der Angegriffenen (2026)
 
 | | |

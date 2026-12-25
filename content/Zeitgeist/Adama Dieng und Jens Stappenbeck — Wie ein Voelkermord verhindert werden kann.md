@@ -349,6 +349,10 @@ Diengs Satz, Völkermord sei ein Prozess, ist bei Stanton ein ganzes Modell, mit
 
 Bartov verlangt 2026, Deutschlands Staatsräson müsse der Schutz des Völkerrechts sein. Die Leitlinien von 2017, an die Dieng erinnert, erwähnt er nicht; zusammen gelesen fordert er etwas, das Berlin zum Teil schon aufgeschrieben hatte, so unsere Lesart.
 
+### → [[Geistesblitz/Jakob Zinsstag — Eine einzige Gesundheit#Die Ziegen von Brabant|Jakob Zinsstag — Eine einzige Gesundheit]]
+
+Stappenbeck sagt, Früherkennung aus mehreren Quellen sei treffsicherer als jede für sich. In den Niederlanden zeigte sich an einer Tierkrankheit, was geschieht, wenn die Quellen einander nicht kennen: Die Befunde lagen vor, nur nicht bei denen, die danach suchten. Die Parallele ziehen wir.
+
 ---
 
 ## Weiterdenken

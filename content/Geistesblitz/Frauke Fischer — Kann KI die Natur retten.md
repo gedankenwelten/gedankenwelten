@@ -401,6 +401,10 @@ Fiedler arbeitet selbst mit besenderten Vögeln und ist bei Vorhersagen vorsicht
 
 Fischer will, dass die Natur in der Rechnung vorkommt, andere wollen, dass sie vor Gericht vorkommt. Hier stehen Preis, Recht und gutes Umweltgesetz nebeneinander.
 
+### → [[Geistesblitz/Jakob Zinsstag — Eine einzige Gesundheit#Wem nützt ein geimpftes Schaf?|Jakob Zinsstag — Eine einzige Gesundheit]]
+
+Fischer stellt die Rechnung, die nie gestellt wird, für das Wasser eines Autos. Zinsstag stellt sie für 25 Millionen Schafe, Ziegen und Rinder. Aus einem Verlustgeschäft wird ein Gewinn, sobald man mitzählt, was die Familien verdienen und verlieren.
+
 ---
 
 ## Weiterdenken

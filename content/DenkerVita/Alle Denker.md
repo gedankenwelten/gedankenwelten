@@ -1448,6 +1448,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Karl-Otto Zentel|Karl-Otto Zentel]]** — humanitäre Hilfe; Generalsekretär von CARE Deutschland seit 2012, zuvor Rotes Kreuz, Welthungerhilfe (Afghanistan) und Deutsches Komitee Katastrophenvorsorge; im November 2025 eine Woche in Gaza; Hilfe richte sich nach der Not, und wer sie bekommen hat, könne selbst helfen
 
+**[[DenkerVita/Jakob Zinsstag|Jakob Zinsstag]]** — Tierarzt und Epidemiologe (Swiss TPH, Universität Basel); One Health heißt für ihn, den Mehrwert nachzuweisen, wenn Human- und Tiermedizin zusammenarbeiten, von gemeinsamen Impfteams im Tschad bis zur Hundeimpfung gegen Tollwut
+
 **[[DenkerVita/Katharina Zweig|Katharina Zweig]]** — Informatikerin (Algorithm Accountability Lab, RPTU Kaiserslautern-Landau), Gestalterin des Studiengangs Sozioinformatik, Enquete-Kommission KI; Sprachmodelle erzeugen „intelligible Texturen“, Texte, die nach Nachdenken aussehen; aus Reasoning im Benchmark wurde Thinking im Marketing
 
 **[[DenkerVita/Kerstin Zettl-Schabath|Kerstin Zettl-Schabath]]** — Politikwissenschaftlerin, Cyber Threat Intelligence (DCSO), vorher EuRepoC Heidelberg; untersucht, wie Autokratien und Demokratien Hacker als Stellvertreter einsetzen — *Staatliche Cyberkonflikte*

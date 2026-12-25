@@ -2408,3 +2408,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Ronald Ofteringer
 **Status:** ✓ Vollanalyse → [[DenkerVita/Ronald Ofteringer]]
+
+## Jakob Zinsstag
+**Status:** ✓ Vollanalyse → [[DenkerVita/Jakob Zinsstag]]
