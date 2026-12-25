@@ -97,6 +97,7 @@ Trump rief ihn als „Prime Minister of Qatar“ auf. Al Thani gratulierte zur W
 - **[[DenkerVita/Karim El-Gawhary|Karim El-Gawhary]]** — Der Korrespondent beklagt, die Menschen in Gaza seien in deutschsprachigen Medien oft nur als Masse vorgekommen, und will sie als „Subjekte ihrer eigenen Geschichte“ zeigen. Al Thani sagt, es schmerze, wenn über die Menschen in Gaza geredet werde, als seien sie „some sort of different people“. Der eine spricht über Redaktionen, der andere über Politik; die Brücke schlagen wir.
 - **[[DenkerVita/Faisal bin Farhan|Faisal bin Farhan]]** — Zwei Außenminister vom Golf, zwei Wege zum selben Konflikt: Faisal leitete mit Frankreich die UN-Konferenz zur Zweistaatenlösung, Al Thani vermittelt direkt mit der Hamas. In Miami sprachen beide über die Sicherheit der Seewege und über Wirtschaft, nicht über Gaza.
 - **[[DenkerVita/Donald Trump|Donald Trump]]** — Nach dem israelischen Angriff auf Doha habe Trump ihm Frust und Enttäuschung übermitteln lassen, sagt Al Thani, „because he knows everything about the process and how helpful we were throughout“. In Miami gratulierte er Trump zur Waffenruhe zwischen Russland und der Ukraine über die Feiertage. Wie viel davon Höflichkeit gegenüber dem Gastgeber ist, lässt sich aus den Worten nicht lesen.
+- **[[DenkerVita/Ronald Ofteringer|Ronald Ofteringer]]** — Auch er will mit Gruppen reden, die auf Terrorlisten stehen, aus der Erfahrung beim Roten Kreuz und ohne einen Staat im Rücken. Er räumt ein, dass es vielleicht nicht für jede Gruppe gilt.
 
 ---
 

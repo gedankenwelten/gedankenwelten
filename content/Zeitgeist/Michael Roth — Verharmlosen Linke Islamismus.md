@@ -406,6 +406,10 @@ Die Gegenstimme aus Roths eigener Nachbarschaft: Die Philosophin Susan Neiman si
 
 Roth sagt, der Begriff Genozid werde „einfach mal so rausgerotzt“. Der Strafrechtler Kai Ambos zeigt, wie man ihn ernst nimmt: Strittig seien beim Völkermord fast nie die Taten, „auch bei Gaza“ nicht, sondern die Absicht, eine Gruppe zu zerstören. Und: „Wenn du sagst kein Genozid in Gaza, entlastest du Israel nicht.“ Das Myanmar-Urteil hat den Beweis dieser Absicht nach Ambos' Lesart beweglicher gemacht. Roths Ärger trifft darum, so unsere Einschätzung, die Parolen, nicht die Frage vor Gericht.
 
+### → [[Ronald Ofteringer — Die Welt in Truemmern#Der orange Overall|Ronald Ofteringer — Die Welt in Trümmern]]
+
+Ofteringer erzählt, der „Islamische Staat“ habe Muslimen einreden wollen, sie könnten in Köln oder Paris nicht zu Hause sein. Es ist die andere Seite von Roths Satz über die „intoleranten Nationalisten“, so unsere Lesart.
+
 ---
 
 ## Weiterdenken

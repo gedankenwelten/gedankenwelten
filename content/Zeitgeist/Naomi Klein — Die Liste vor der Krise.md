@@ -293,6 +293,10 @@ Die Ökonomin Weber schreibt den Gegenplan aus, den Klein verlangt. Schocks häl
 
 Der ZDF-Korrespondent zählt auf, was mit den Notständen der zweiten Amtszeit geschah, von der Ölförderung bis zu den Razzien. Dort steht die Praxis zu Kleins Satz von der Erlaubnis, Versprechen zu brechen.
 
+### → [[Ronald Ofteringer — Die Welt in Truemmern#Was in der Schublade lag|Ronald Ofteringer — Die Welt in Trümmern]]
+
+Das deutsche Gegenstück, so unsere Brücke: Nach dem 11. September wurden hier Gesetzentwürfe hervorgeholt, die vorher nicht durchsetzbar gewesen waren. Ofteringer hat es von dem Anwalt Wolfgang Kaleck.
+
 ---
 
 ## Weiterdenken

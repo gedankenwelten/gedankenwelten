@@ -6,6 +6,18 @@ tags:
   - links
 ---
 
+## Ronald Ofteringer — Die Welt in Trümmern (2026)
+
+| | |
+|---|---|
+| **Gespräch / Podcast** | [Ronald Ofteringer: Die Welt in Trümmern](https://www.youtube.com/watch?v=mMGZ6mqpl9I) (Einmischen! Politik Podcast, Jenny Günther, 03.11.2026) |
+| **Buch** | [*Die Welt in Trümmern. Über das Scheitern der Antiterrorkriege und ihre Folgen*](https://bastei-luebbe.de/Buecher/Sachbuecher/Die-Welt-in-Truemmern/9783869951683), Quadriga 2026 |
+| **Aufsatz** | [25 Jahre Nine Eleven](https://www.blaetter.de/ausgabe/2026/september/25-jahre-nine-eleven), *Blätter*, September 2026 |
+| **Studien** | [Jones & Libicki 2008](https://www.rand.org/pubs/monographs/MG741-1.html) · [Rigterink 2020](https://doi.org/10.1017/S0003055420000908) · [Thurston 2018](https://doi.org/10.1787/0780622a-en) |
+| **Notiz** | [[Zeitgeist/Ronald Ofteringer — Die Welt in Truemmern]] |
+| **DenkerVita** | [[DenkerVita/Ronald Ofteringer]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Ofteringer_Welt_in_Truemmern_Transkript.txt` (Sprecher: `Ofteringer_Welt_in_Truemmern_Sprecher.txt`) |
+
 ## Florian Bieber — Serbien vor und nach der Abwahl (2026)
 
 | | |

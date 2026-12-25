@@ -387,6 +387,7 @@ Und die Leser? In der Mainzer Langzeitstudie vertrauten Ende 2024 47 Prozent der
 - [[Ece Temelkuran — So beginnt Faschismus in Amerika]] — Temelkuran warnt, Wut fühle sich schon wie Handeln an. Das liegt nahe bei Mausfeld, der Bewegungen an ihrer Empörung versanden sieht. Die Forschung in ihrer Note hält dagegen: Ärger mobilisiert.
 - [[Ernst Gelegs — Ist das Regime Orbán am Ende]] — Eine Gegenprobe zu Mausfelds Satz, Veränderung komme fast immer erst nach großen Blutspuren, so unsere Lesart: Ungarn wählte Orbán im April 2026 nach sechzehn Jahren ab, mit einer Zweidrittelmehrheit für die Opposition.
 - [[Paul Ricoeur — Die zweite Naivitaet|Paul Ricœur — Die zweite Naivität]] — Ricœur nimmt die Schule des Verdachts ernst, Marx, Nietzsche, Freud, und fragt, was nach ihr kommt: eine zweite Naivität, die wieder zuhört. In unserer Lesart steht Mausfelds Frage, wem eine Angst nützt, in dieser Linie; Mausfeld selbst beruft sich nicht auf Ricœur.
+- [[Ronald Ofteringer — Die Welt in Truemmern#Die Treppen hinauf|Ronald Ofteringer — Die Welt in Trümmern]] — Der Islamwissenschaftler Ronald Ofteringer beschreibt, was auf das unbestimmte Wort vom „Krieg gegen den Terror“ folgte: ein Krieg ohne Ort, der auch in Mailand galt. Wo Mausfeld Absicht sieht, sieht er eine „verhängnisvolle Kette von Handlungen“.
 
 ---
 

@@ -290,6 +290,10 @@ Das Panorama fragt, wem ein Gedenktag gehört, und führt Jihan Alomar als eine 
 
 Auch Renate Aris erzählt Schulklassen, wie ihre Mutter sie rettete. Im Februar 1945 riss sie den Kindern in Dresden den Stern von der Jacke und gab ihnen einen fremden Namen. Die Verbrechen vergleichen wir nicht, nebeneinander stehen zwei Frauen, die als Kinder überlebten und davon sprechen.
 
+### → [[Ronald Ofteringer — Die Welt in Truemmern#Mit wem man sich verbündet|Ronald Ofteringer — Die Welt in Trümmern]]
+
+Der frühere Rotkreuz-Mann Ronald Ofteringer erzählt, wie der „Islamische Staat“ aus dem Krieg im Irak hervorging. Das erklärt seine Herkunft. Den Tätern von Shingal nimmt es nichts von ihrer Schuld, so unsere Einordnung.
+
 ---
 
 ## Weiterdenken

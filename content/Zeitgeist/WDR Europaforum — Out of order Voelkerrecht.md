@@ -252,6 +252,10 @@ Goldmann fragt nach dem Boden unter der Ordnung, über die hier gestritten wird.
 
 Ambos nennt das Warten auf Washington inakzeptabel. Jung zeigt, wie es in der Pressekonferenz klingt, und unsere Nachbesprechung fragt, welche Gründe eine Regierung dafür haben könnte.
 
+### → [[Ronald Ofteringer — Die Welt in Truemmern#Fünfzehn alte Männer|Ronald Ofteringer — Die Welt in Trümmern]]
+
+Was Kaleck in wenigen Sätzen über Guantánamo sagt, erzählt Ofteringer ausführlich, mit einer Folge, die selten vorkommt: Weil gefoltert wurde, warten auch die Angehörigen der Opfer des 11. September bis heute auf einen Prozess.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

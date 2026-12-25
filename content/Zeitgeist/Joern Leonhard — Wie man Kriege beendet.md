@@ -432,6 +432,10 @@ Auch Angelow hält den Umgang mit Frankreich 1815 für klüger als Versailles. F
 
 Zu Leonhards Opfern, die den Krieg verlängern, stellt die Wirtschaftsjournalistin Ulrike Herrmann das Geld: Sold, Entschädigungen und Rüstungslöhne drehen sich wie ein Riesenrad, und wer es anhält, enttäuscht alle, die davon leben.
 
+### → [[Ronald Ofteringer — Die Welt in Truemmern#Reden mit denen, die schießen|Ronald Ofteringer — Die Welt in Trümmern]]
+
+Ronald Ofteringer, früher beim Roten Kreuz, will auch mit dschihadistischen Gruppen verhandeln. Leonhards Versuchsballon ist die Gegenfrage dazu, so unsere Brücke: Woran erkennt man, ob ein Angebot ernst gemeint ist?
+
 ---
 
 ## Weiterdenken

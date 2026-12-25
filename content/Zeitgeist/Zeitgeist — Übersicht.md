@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*486 Notes — automatisch generiert · nach Thema sortiert*
+*487 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -210,7 +210,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Morpheus — Warum alle chinesische KI nutzen|Morpheus — Warum alle chinesische KI nutzen]] — Sechs chinesische Spitzenmodelle in 26 Tagen, fast verschenkt. Morpheus fragt, warum sie so billig sind, was ihre Zensur verrät und welche Tür Europa sich selbst bauen müsste.
 - [[Zeitgeist/Morpheus - Whistleblower mundtot machen|Morpheus — Whistleblower mundtot machen (powered by AI)]] — Wer droht, muss nicht gewinnen: Die Klage selbst ist die Strafe. Morpheus testet Objection.ai, ein KI-Tribunal aus Peter Thiels Umfeld, und fragt, wem es Macht über den Diskurs gibt.
 - [[Zeitgeist/Die Anstalt LIVE — Nach oben treten|Nach oben treten — Die Anstalt über ihr Handwerk]] — Ein Mann geht hinter eine Wand und kommt als Fachmann wieder hervor. Vier Leute von der Anstalt erzählen, wie aus einer Rentenformel ein Witz wird und was passiert, wenn auch die Falschen nach oben treten.
-- [[Zeitgeist/NANO Talk — Arbeiten wir zu wenig oder voellig falsch|NANO Talk — Arbeiten wir zu wenig oder völlig falsch?]] — KI macht Arbeit schneller, nicht leichter, und Sorgearbeit zählt keine Statistik. Eine Runde über Arbeitszeit, die halbe Demokratie im Betrieb und Faschismus als Kapitulation vor der Sorge.
+- [[Zeitgeist/NANO Talk — Arbeiten wir zu wenig oder voellig falsch|NANO Talk — Arbeiten wir zu wenig oder völlig falsch?]] — Macht KI die Arbeit leichter oder nur schneller? Sorgearbeit zählt jedenfalls keine Statistik. Eine Runde über Arbeitszeit, die halbe Demokratie im Betrieb und Faschismus als Kapitulation vor der Sorge.
 - [[Zeitgeist/NANO Talk - Eliten Machtmissbrauch und Verantwortung|NANO Talk — Eliten: Zwischen Machtmissbrauch und Verantwortung]] — Ist Elite Verdienst oder Macht? Der Elitenforscher Michael Hartmann sagt: immer Macht. Eine Runde über Epstein, Cum-Ex und Tech-Oligarchen, und ob Förderung gegen Machtmissbrauch schützt.
 - [[Zeitgeist/Naomi Klein — Die Liste vor der Krise|Naomi Klein — Die Liste vor der Krise]] — Im Juni 2017 sagt Naomi Klein, Trump habe eine giftige Liste, die auf die erste große Krise wartet. Neun Jahre später lässt sich Punkt für Punkt nachsehen, wo sie recht hatte und wo es anders kam.
 - [[Zeitgeist/NDR — Gemeinsam fuer unser Dorf|NDR — Gemeinsam für unser Dorf]] — Vier Dörfer in Niedersachsen retten ihr Hallenbad, ihre Kneipe, ihren Laden und ein leeres Haus selbst. Eine Reportage über das Ehrenamt, wenn es trägt, und über den Moment, in dem die Begeisterung nicht mehr reicht.
@@ -364,6 +364,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Patrick Kaczmarczyk — Droht die naechste Gaspreiskrise|Patrick Kaczmarczyk — Droht die nächste Gaspreiskrise?]] — Wer sich von einem Lieferanten löst, kann sich an den nächsten binden. Patrick Kaczmarczyk über halbvolle Speicher, Flüssiggas aus Amerika und die Frage, wer die Rechnung im Winter bezahlt.
 - [[Zeitgeist/PhoenixRunde — Machtpoker in Peking, Trump trifft Xi|PhoenixRunde — Machtpoker in Peking: Trump trifft Xi]] — Trump fliegt zu Xi, nicht umgekehrt, und schon das ist die Botschaft. Am Vorabend des Gipfels streitet eine Runde, wer wen braucht, was Taiwan wert ist und wer die Regeln schreibt.
 - [[Zeitgeist/PhoenixRunde — Trumps Iran-Krieg: Chaos oder Strategie?|PhoenixRunde — Trumps Iran-Krieg: Chaos oder Strategie?]] — Vier Wochen Krieg, und Iran hält mit Hormus einen stärkeren Hebel als zuvor. Weiß Washington, was es mit diesem Krieg will? Und was hat Europa selbst versäumt?
+- [[Zeitgeist/Ronald Ofteringer — Die Welt in Truemmern|Ronald Ofteringer — Die Welt in Trümmern]] — Fünfzehn Männer sitzen noch in Guantánamo, einen Prozess zum 11. September gab es nie. Der frühere Rotkreuz-Mann Ronald Ofteringer zieht Bilanz aus 25 Jahren Krieg gegen den Terror.
 - [[Zeitgeist/Sandra Navidi — Epsteins Mittäter und Trump kommen davon (Der Standard)|Sandra Navidi — Epsteins Mittäter und Trump kommen davon (Der Standard)]] — Sieben Jahre nach Epsteins Tod ist die Bilanz eine Anwesenheitsliste von Abwesenden — und die Frage, warum Rechenschaft überall funktioniert außer dort, wo die Akten liegen.
 - [[Zeitgeist/ARD-Korrespondentinnen — Schrumpfende Spielraeume|Schrumpfende Spielräume — Vier ARD-Korrespondentinnen berichten]] — Die Polizei in Peking weiß, in welchem Café man sitzt, und nach Gaza kommt man nur mit der Armee. Vier Korrespondentinnen erzählen, wie es ist, über etwas zu berichten, das man nicht sehen soll.
 - [[Zeitgeist/Staiy — News: Die Regierung zockt euch ab (02.04.2026)|Staiy — News: Die Regierung zockt euch ab (02.04.2026)]] — Geringverdiener minus 200 Euro, Millionäre plus 14.000: Staiy rechnet die Steuerpläne nach und fragt, wen die Regierung entlastet. Dazu Trumps Zollbilanz und ein Urteil gegen Jacques Tilly.

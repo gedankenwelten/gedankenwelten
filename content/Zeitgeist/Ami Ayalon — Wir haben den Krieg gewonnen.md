@@ -263,6 +263,10 @@ Der Historiker Cyrus Schayegh, der Verwandte in Israel hat, beschreibt das „Ra
 
 Zu einem Satz wie Ayalons „Kriegsverbrechen, aber kein Genozid“ nennt Ambos die juristische Folge: Auch ein Urteil ohne Völkermord hielte die Verbrechen fest. Ayalons Nein teilt er nicht; nach dem Myanmar-Urteil hält er ein Ja für wahrscheinlicher geworden.
 
+### → [[Ronald Ofteringer — Die Welt in Truemmern#Der Halbsatz, der fehlte|Ronald Ofteringer — Die Welt in Trümmern]]
+
+Ronald Ofteringer, früher beim Roten Kreuz, legt den Fehler früher als Ayalon. Beim Krieg gegen den Terror war für ihn schon die erste Antwort falsch, und nach dem 7. Oktober fehlte ihm von Beginn an der Zusatz „im Rahmen des Rechts“. Ayalon gibt dem Krieg zwölf Monate, in denen er gerecht war.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

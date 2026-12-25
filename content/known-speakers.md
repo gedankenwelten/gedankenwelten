@@ -2396,3 +2396,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Herbert Simon
 **Status:** ✓ Vollanalyse → [[DenkerVita/Herbert Simon]]
+
+## Ronald Ofteringer
+**Status:** ✓ Vollanalyse → [[DenkerVita/Ronald Ofteringer]]

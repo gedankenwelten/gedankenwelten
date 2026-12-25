@@ -164,6 +164,10 @@ Widerspruch zum Elitenpakt: Leonhard sieht im Wiener Kongress, wo Aristokraten u
 
 Die Gewaltforscherin Hanna Pfeifer liest Weils Ilias gegen die Gegenwart: Konflikte ohne Anfang und Ende, in denen niemand mehr gewinnt. Gegen den Deus ex Machina setzt sie Vermittler, Verfahren und Wahrheitskommissionen, das, was Joks Elitenpakt fehlte.
 
+### → [[Ronald Ofteringer — Die Welt in Truemmern#Reden mit denen, die schießen|Ronald Ofteringer — Die Welt in Trümmern]]
+
+Ofteringer, früher beim Roten Kreuz, erlebte im Sahel, wie Gespräche mit einer dschihadistischen Gruppe ausgeschlossen wurden und der Krieg sich ausbreitete. Neben Joks Elitenpakt gelesen, bleibt die Frage offen, was teurer ist: ein halber Frieden oder keiner.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

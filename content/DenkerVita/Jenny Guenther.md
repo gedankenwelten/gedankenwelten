@@ -75,6 +75,7 @@ Ihre Urteile können hart ausfallen. Einen Monat nach der Landtagswahl in Sachse
 - [[DenkerVita/Philipp Gassert|Philipp Gassert]] — Im Oktober 2026 ihr Gast. Sie will Wohnungskonzerne enteignen, zur Not ohne Entschädigung, er hält das im Rechtsstaat für unmöglich und sucht eine Mehrheit gegen rechts. Eine klare Lösung sieht auch er nicht.
 - [[DenkerVita/Florian Butollo|Florian Butollo]] — Im August 2026 ihr Gast. Sie hält den Ruf nach mehr Arbeit für einen Versuch, die Löhne zu drücken; er gibt ihr in vielem recht und sieht das Motiv heute eher im Personalmangel.
 - [[DenkerVita/Ramona Wuttig|Ramona Wuttig]] — Im November 2026 zu Gast bei ihr. Beide erzählen von einer Frau in der Schule, die eingriff, als es darauf ankam; Günther hält ihr vor, sie sei doch aufgestiegen, und Wuttig will daraus keine Regel machen lassen.
+- [[DenkerVita/Ronald Ofteringer|Ronald Ofteringer]] — Im November 2026 zu Gast bei ihr. Wer Menschen die Würde nimmt, um sie zu brechen, treibe sie zur Gegenwehr, sagt sie; Ofteringer erzählt dazu, wie der IS die Bilder aus Guantánamo benutzte, und hält zugleich fest, dass sich Muslime in aller Welt deshalb keineswegs solchen Gruppen anschlossen.
 
 ## Gedankenwelten-Notes
 
@@ -87,3 +88,4 @@ Ihre Urteile können hart ausfallen. Einen Monat nach der Landtagswahl in Sachse
 - [[Geistesblitz/Harald Meller und Kai Michel — Im Herzen der Macht|Harald Meller und Kai Michel — Im Herzen der Macht]]
 - [[Zeitgeist/Alexander Thiele — Rechtspopulismus und der demokratische Verfassungsstaat|Alexander Thiele — Rechtspopulismus und der demokratische Verfassungsstaat]]
 - [[Zeitgeist/Florian Butollo — Das knappe Gut Arbeit|Florian Butollo — Das knappe Gut Arbeit]]
+- [[Zeitgeist/Ronald Ofteringer — Die Welt in Truemmern|Ronald Ofteringer — Die Welt in Trümmern]]

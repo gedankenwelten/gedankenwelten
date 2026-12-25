@@ -1000,6 +1000,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Martin Oetting|Martin Oetting]]** — Filmemacher & politischer Essayist, früher Werbung; Wachstumskritik, ökonomische Sackgasse als Nährboden des Faschismus, System Delta
 
+**[[DenkerVita/Ronald Ofteringer|Ronald Ofteringer]]** — Islamwissenschaftler (* 1960), von 2000 bis 2023 beim Internationalen Komitee vom Roten Kreuz (Kairo, Bamako, Sahel); zieht Bilanz aus 25 Jahren Krieg gegen den Terror und will auch mit dschihadistischen Gruppen verhandeln
+
 **[[DenkerVita/Arnaud Orain|Arnaud Orain]]** — Wirtschaftshistoriker & Ökonom (EHESS Paris); der Kapitalismus pendelt zwischen liberalen Phasen und einem „Kapitalismus der Endlichkeit“ aus Monopolen, militarisierten Meeren und Landnahme — seit 2010 wieder letzterer
 
 **[[DenkerVita/Tim OReilly|Tim O'Reilly]]** — Verleger, Autor und Investor (O'Reilly Media); machte „Open Source“ und „Web 2.0“ groß und fragt, warum Plattformen ihrem Umfeld mehr nehmen als geben

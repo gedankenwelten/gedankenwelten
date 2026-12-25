@@ -104,6 +104,7 @@ Darin liegt die Spannung des Abends. Ihre Mitdiskutanten, zwei Ärzte, sprechen 
 - [[DenkerVita/Wolfgang Kaleck|Wolfgang Kaleck]] — Beide sehen in Abu Ghraib einen Riss im Anspruch des Westens; wo Royle daraus „power is back“ folgert und rät, seine Kämpfe zu wählen, setzt Kaleck gegen das Recht des Stärkeren die Stärke des Rechts.
 - [[DenkerVita/Helen Keller|Helen Keller]] — Gegenstimme zu Royles „beinahe Tod der Regeln“: Keller hält die Rede vom Ende des Völkerrechts für gefährlich, weil daraus folge, man müsse sich nicht mehr daran halten; in der Forderung nach einer Reform des Sicherheitsrats treffen sich beide.
 - [[DenkerVita/Susan Neiman|Susan Neiman]] — Royles Satz, die menschliche Natur werde sich nicht ändern, steht in der Linie, die Neiman als Ideologie kritisiert („so ist der Mensch“); zu Royle selbst hat Neiman sich nicht geäußert (so unsere Einordnung).
+- [[DenkerVita/Ronald Ofteringer|Ronald Ofteringer]] — Er datiert den Bruch zwei Jahre früher als Royle, auf die Kriegserklärung nach dem 11. September. Wo sie manchmal zum stillen Druck rät, hätte er sich von den Verbündeten einen offenen Halbsatz gewünscht, so unsere Gegenüberstellung.
 
 ---
 
