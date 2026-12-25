@@ -339,6 +339,10 @@ Krüger sieht doppelte Standards bei bombardierten Krankenhäusern: Syrien wird 
 
 Auch CARE gab Israel die Daten seiner palästinensischen Mitarbeiter nicht und darf seit Ende 2025 kein eigenes Personal mehr nach Gaza schicken. Zwei von CARE erklären dort, warum sie in Pressemitteilungen vorsichtiger sprechen als in politischen Gesprächen.
 
+### → [[Zeitgeist/Tilo Jung — Voelkerrecht Schmoelkerrecht|Tilo Jung — Völkerrecht, Schmölkerrecht]]
+
+Ein halbes Jahr vor Oxford trägt Jung in Berlin vor, was er Royle hier entgegenhält: wie eine Regierung spricht, wenn der Täter ein Freund ist.
+
 ---
 
 ## Weiterdenken

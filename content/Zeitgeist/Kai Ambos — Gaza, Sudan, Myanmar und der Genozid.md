@@ -401,6 +401,10 @@ Im Mai 2026 wollte Goldmann das Myanmar-Urteil abwarten, bevor er weiterredet, u
 
 Der Außenminister des Kosovo-Kriegs, siebenundzwanzig Jahre später. Nach den Fehlern von Rot-Grün gefragt, spricht er über Russland und Energie; der Krieg von 1999 kommt in dem Gespräch nicht vor.
 
+### → [[Zeitgeist/Tilo Jung — Voelkerrecht Schmoelkerrecht|Tilo Jung — Völkerrecht, Schmölkerrecht]]
+
+„Ob Freund oder Feind“, sagt Ambos über das Völkerrecht. Jung prüft an den Sätzen deutscher Regierungssprecher, ob Berlin sich daran hält.
+
 ---
 
 ## Weiterdenken

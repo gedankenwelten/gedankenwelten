@@ -40,11 +40,11 @@ Die Gedankenwelten (luc)
 >
 > Digitale Souveränität ist das Recht, die Systeme zu gestalten, die uns gestalten. Lacina Koné baut dafür an Afrikas digitalem Markt und fragt Europa, ob es mitbauen will.
 
-> **25.12.** — [[Zeitgeist/Corbyn, Polanski, Blakeley, Varoufakis — Der Tag nach dem Sieg|Corbyn, Polanski, Blakeley, Varoufakis — Der Tag nach dem Sieg]]
+> **25.12.** — [[Zeitgeist/Tilo Jung — Voelkerrecht Schmoelkerrecht|Tilo Jung — Völkerrecht, Schmölkerrecht]]
 >
-> Angenommen, die Linke gewinnt. Was tut sie am Tag, an dem die Geldautomaten leer sind? Vier Menschen auf einer Londoner Bühne suchen eine Antwort, und einer macht einen Witz.
+> Wann heißt ein Angriff Verbrechen und wann komplex? Tilo Jung legt Sätze deutscher Regierungen nebeneinander. Wir haben die Protokolle dazu gelesen, auch die Zeile danach.
 
-> → *58 weitere in* [[Zeitgeist]]
+> → *59 weitere in* [[Zeitgeist]]
 
 ### Denker
 

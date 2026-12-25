@@ -54,6 +54,18 @@ tags:
 | **Vita** | [[DenkerVita/Juergen Dinkel]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Dinkel_Erben_Transkript.txt` |
 
+## Tilo Jung — Völkerrecht, Schmölkerrecht (re:publica 26)
+
+| | |
+|---|---|
+| **Vortrag** | [Völkerrecht, Schmölkerrecht: Deutsche Doppelstandards](https://www.youtube.com/watch?v=YzrWYnhs9aA) (re:publica 26, 20.05.2026, 28 Min., CC BY-SA 4.0) |
+| **Protokolle** | [FragDenStaat, Regierungspressekonferenzen](https://fragdenstaat.de/pressekonferenzen/) (nach Datum: `…/regierungspressekonferenz-vom-TT-MM-JJJJ/`) |
+| **Forschung** | [Lewis, Modirzadeh & Blum 2019](https://doi.org/10.2139/ssrn.3420959) · [Labuda 2023](https://doi.org/10.1017/s0922156523000237) |
+| **Urteile** | [BVerwG 2 WD 12.04, 21.06.2005](https://www.bverwg.de/210605U2WD12.04.0) · [IGH, Nicaragua gegen Deutschland](https://www.icj-cij.org/case/193) |
+| **Notiz** | [[Zeitgeist/Tilo Jung — Voelkerrecht Schmoelkerrecht]] |
+| **Vita** | [[DenkerVita/Tilo Jung]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Jung_Voelkerrecht_YzrWYnhs9aA_Transkript.txt` |
+
 ## StreitClub #18 — Medienkrise, Tilo Jung und Anne Hähnig (2026)
 
 | | |

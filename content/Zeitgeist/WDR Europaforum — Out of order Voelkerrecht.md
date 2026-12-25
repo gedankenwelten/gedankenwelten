@@ -248,6 +248,10 @@ Safferling teilt Kalecks Befund der Selektivität und Ambos’ Vorschlag eines E
 
 Goldmann fragt nach dem Boden unter der Ordnung, über die hier gestritten wird. Kalecks Forderung, auch in der Weltwirtschaft Vorrechte abzugeben, macht er zur Bedingung: Ohne materielle Gleichheit trage das Recht nicht.
 
+### → [[Zeitgeist/Tilo Jung — Voelkerrecht Schmoelkerrecht#Was spricht für das Schweigen?|Tilo Jung — Völkerrecht, Schmölkerrecht]]
+
+Ambos nennt das Warten auf Washington inakzeptabel. Jung zeigt, wie es in der Pressekonferenz klingt, und unsere Nachbesprechung fragt, welche Gründe eine Regierung dafür haben könnte.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

@@ -84,6 +84,8 @@ Was ihn bekannt gemacht hat, ist das Beharren. Das Interview mit dem ukrainische
 
 6. **Deutschland trägt Mitverantwortung für Gaza.** Holocaust-Vergleiche lehnt er ab, der Holocaust sei „noch mal eine ganz andere Stufe“ ([▶ 2:02:02](https://www.youtube.com/watch?v=fIPc1Ody4iE&t=7322)). Wer aber Israel diplomatisch und mit Waffen unterstützt habe, trage Mitverantwortung, „wenn er dann juristisch einer ist“, für einen Völkermord. Die Verantwortlichen sollten keine politische Rolle mehr spielen, wer Beihilfe geleistet habe, „sollte vor Gericht landen“ ([▶ 2:16:31](https://www.youtube.com/watch?v=fIPc1Ody4iE&t=8191), [▶ 2:18:04](https://www.youtube.com/watch?v=fIPc1Ody4iE&t=8284), [▶ 2:19:34](https://www.youtube.com/watch?v=fIPc1Ody4iE&t=8374)). Den juristischen Stand verfolgt die Spur [[Spuren/Israel-Gaza-Voelkerrecht-im-Schatten-der-Aufmerksamkeit|Israel, Gaza und das Völkerrecht]].
 
+7. **Erst kommt der Täter, dann das Recht.** Auf der re:publica 26 legt er Antworten deutscher Regierungen aus elf Jahren nebeneinander. Berlin kenne das Völkerrecht und wende es an, „aber selektiv“ ([▶ 4:39](https://www.youtube.com/watch?v=YzrWYnhs9aA&t=279)). „Vergleiche heißt, meine Damen und Herren, nicht gleichsetzen“ ([▶ 6:09](https://www.youtube.com/watch?v=YzrWYnhs9aA&t=369)). Unsere Note hat die Protokolle dazu gelesen: Die Zitate stimmen, manche Ausschnitte enden vor einem Satz, der sie einschränkt ([[Zeitgeist/Tilo Jung — Voelkerrecht Schmoelkerrecht|Völkerrecht, Schmölkerrecht]]).
+
 ---
 
 ## Politische Einordnung
@@ -114,6 +116,7 @@ Seine Stärke liegt nach unserer Einschätzung im Format selbst. Drei Stunden oh
 **Er selbst als Gast:**
 - [[Tilo Jung — Erben Wirtschaft AfD-Strategie]] — Streitgespräch bei Tim Gabel (April 2026)
 - [[Zeitgeist/StreitClub — Medienkrise und das Lagerfeuer der Nation|StreitClub #18 — Medienkrise und das Lagerfeuer der Nation]] — mit Anne Hähnig über Aktivismus, Bezahlschranken, Nähe zur Macht und die Plattformen (Juni 2026)
+- [[Zeitgeist/Tilo Jung — Voelkerrecht Schmoelkerrecht|Tilo Jung — Völkerrecht, Schmölkerrecht]] — Vortrag auf der re:publica 26 über die Sprache deutscher Regierungen (Mai 2026)
 
 **Er moderiert *Der entscheidende Punkt*:**
 - [[Jung und Naiv — 1 Jahr Kanzler Merz|Jung & Naiv — 1 Jahr Kanzler Merz]] — mit Albrecht von Lucke und Ulrike Herrmann (Mai 2026)

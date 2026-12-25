@@ -542,6 +542,10 @@ Auch Goldmann erwartet, dass der hessische Entwurf zum Existenzrecht Israels in 
 
 Die frühere Verfassungsrichterin Susanne Baer nennt den Antrag ein „fast unverzichtbares Signal“, unabhängig vom Ausgang. Dass Steinke das Urteil dem Gericht überlassen will, passt dazu; sie erinnert daran, was für eine Aufgabe das für die Richter ist.
 
+### → [[Zeitgeist/Tilo Jung — Voelkerrecht Schmoelkerrecht#Völkermord verhindern, bevor er feststeht|Tilo Jung — Völkerrecht, Schmölkerrecht]]
+
+Drei Wochen nach diesem Gespräch hält Jung einen Vortrag über dieselbe Doppelmoral. Zum Völkermord argumentiert er dort mit der Pflicht, ihn zu verhindern, die nicht auf ein Urteil wartet.
+
 ---
 
 ## Weiterdenken

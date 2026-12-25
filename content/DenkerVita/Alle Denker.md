@@ -1254,7 +1254,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Tilman Reitz|Tilman Reitz]]** — Soziologe, Professor für Wissenssoziologie und Gesellschaftstheorie Universität Jena; kam aus der Philosophie; fragt, was Eigentum leistet, wenn Wissen sich kopieren lässt und Boden nicht; *Nach dem Privateigentum?* (2024, mit Silke van Dyk und Hartmut Rosa)
 
-**[[DenkerVita/Tilo Jung|Tilo Jung]]** — Politikjournalist, Gründer Jung & Naiv; transparenter Journalismus, Suffizienz statt Wachstum, marxistische Kapitalismuskritik, Grimme Online Award
+**[[DenkerVita/Tilo Jung|Tilo Jung]]** — Politikjournalist, Gründer Jung & Naiv; offengelegte Haltung, Suffizienz statt Wachstum, Kapitalismuskritik, doppelte Maßstäbe im Völkerrecht, Grimme Online Award
 
 **[[DenkerVita/Tilo Wesche|Tilo Wesche]]** — Philosoph, Professor Praktische Philosophie Universität Oldenburg; Kritische Theorie (Adorno), Eigentumstheorie, Rechte der Natur; *Die Rechte der Natur — Vom nachhaltigen Eigentum* (2023); Schulzeit in Namibia unter der Apartheid; Kolonialismus als Eigentumsrechts-Frage
 

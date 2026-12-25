@@ -279,6 +279,10 @@ Zum hessischen Entwurf kommen beide auf dasselbe juristische Ergebnis, aber mit 
 
 Goldmann sagte im Mai, man müsse auf das Myanmar-Urteil warten. Ambos hat es gelesen: Es mache ein Völkermord-Urteil zu Gaza wahrscheinlicher, meint er, und er erklärt, warum.
 
+### → [[Zeitgeist/Tilo Jung — Voelkerrecht Schmoelkerrecht#„So ist halt Politik“|Tilo Jung — Völkerrecht, Schmölkerrecht]]
+
+Goldmanns Bumerang ist auch Jungs Schluss: Wer Doppelstandards im eigenen Land fürchtet, müsse sie schon draußen bekämpfen.
+
 ---
 
 ## Weiterdenken

@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*473 Notes — automatisch generiert · nach Thema sortiert*
+*474 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -368,6 +368,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/taz Reingehen — ICE-Razzia Hyundai und ein Jahr Schwarz-Rot|taz Reingehen — ICE-Razzia Hyundai und ein Jahr Schwarz-Rot]] — Eine Razzia in Georgia ging um die Welt, in der Bar nebenan redet man über Mieten. Dazu ein Jahr Schwarz-Rot, über das in den Ministerien kaum jemand offen reden will.
 - [[Zeitgeist/Nachtsitzung — TheTrumpWeek Oelkrise, KI-Staatsfonds, Thiel|TheTrumpWeek — Ölkrise, KI-Staatsfonds und Thiels Abgang]] — Ein Förderer zieht nach Buenos Aires, die Ölreserve leert sich, ein KI-Fonds soll den Bürgern Rendite bringen. Im Juni 2026 liest Biersky darin den Anfang vom Ende Trumps. Was davon eintraf, steht hier mit.
 - [[Zeitgeist/Tiana Travels — Das amerikanische Betriebssystem|Tiana Travels — Das amerikanische Betriebssystem]] — Amerika hat nicht nur strukturelle Defekte — es hat seinen Bürgern ein ideologisches Betriebssystem installiert, das sie davon abhält, diese Defekte als solche zu erkennen.
+- [[Zeitgeist/Tilo Jung — Voelkerrecht Schmoelkerrecht|Tilo Jung — Völkerrecht, Schmölkerrecht]] — Wann heißt ein Angriff Verbrechen und wann komplex? Tilo Jung legt Sätze deutscher Regierungen nebeneinander. Wir haben die Protokolle dazu gelesen, auch die Zeile danach.
 - [[Zeitgeist/auslandsjournal — Trump im Autokraten-Zirkus|Trump im Autokraten-Zirkus — Was die Bilder aus Shenzhen sagen]] — Eine Umarmung am Flughafen, ein Platz in der Mitte, ein „Wer ist das?“ an der Tür: Drei Korrespondenten lesen Shenzhen aus Bildern, und eine von ihnen warnt davor, zu viel hineinzulesen.
 - [[Zeitgeist/auslandsjournal — Trumps Buddies|Trumps Buddies — Was Freundschaft kostet]] — Ein Konzernchef, den der Präsident zurück ins Amt drückt, ein Kriegsherr, den er „mein Freund“ nennt: Drei ZDF-Korrespondenten fragen, was Trump daran hat, und am Ende, was wir selbst zu geben bereit sind.
 - [[Zeitgeist/UBS Center — Die Schweiz zwischen den Grossmaechten|UBS Center — Die Schweiz zwischen den Großmächten]] — Reich und schwach zu sein, sei eine ganz schlechte Voraussetzung, sagt der frühere Armeechef. Ein Zürcher Podium im Mai 2026 fragt, was die Neutralität noch trägt, wenn die Regeln brechen, und stellt fest, wie wenig die Schweiz sich darüber einig ist.

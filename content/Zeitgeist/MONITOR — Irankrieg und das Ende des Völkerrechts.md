@@ -338,6 +338,10 @@ Der Nachfolgebeitrag zeigt, wer an der Präsidentschaft verdient, auch im Krieg:
 
 Wenige Tage nach der Sendung bittet Trump die Verbündeten um Hilfe in der Straße von Hormus. Ambos hatte festgestellt, dass es diesmal nicht einmal eine Koalition der Willigen gab.
 
+### → [[Zeitgeist/Tilo Jung — Voelkerrecht Schmoelkerrecht#Zwei Angriffskriege|Tilo Jung — Völkerrecht, Schmölkerrecht]]
+
+Was im März „noch geprüft“ wurde, fragt Jung im April und im Mai wieder nach. Der Vortrag zeigt die Antworten hintereinander, unsere Note liest die Protokolle dazu.
+
 ---
 
 ## Weiterdenken

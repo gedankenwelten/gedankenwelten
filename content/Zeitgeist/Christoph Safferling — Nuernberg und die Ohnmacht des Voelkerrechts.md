@@ -499,6 +499,10 @@ Einer der jungen Staatsanwälte erzählt selbst. Gerhard Wiese war für das Ausc
 
 Safferling besteht darauf, dass das Völkerrecht ein Rechtssystem ist, gleich wer es bricht. Goldmann fragt, wer es trägt, wenn die USA nicht mehr wollen, und sucht den neuen Boden in der Gleichheit der Staaten.
 
+### → [[Zeitgeist/Tilo Jung — Voelkerrecht Schmoelkerrecht#Fünf Fragen an jeden Satz|Tilo Jung — Völkerrecht, Schmölkerrecht]]
+
+Die Carney-Rede, die Jung hier vorliest, ist dort sein Kronzeuge. Aus ihr macht er fünf Fragen, mit denen man jede Regierungserklärung prüfen kann.
+
 ---
 
 ## Weiterdenken
