@@ -71,7 +71,7 @@ Sein Stil — Satire mit ernstem Kern — macht es Kritikern leicht, ihn nicht e
 
 ## Verbindungen zu anderen Denkern
 
-- [[DenkerVita/Rainer Mausfeld]] — Mausfelds Elitenkritik und Medienmanipulationsanalyse bilden das theoretische Fundament für Sonneborns politische Satire
+- [[DenkerVita/Rainer Mausfeld]] — Beide halten die Kontrolle der Macht für zu schwach und die großen Medien für zu gefügig, der eine im Vortrag, der andere in der Satire. Dass sich Sonneborn auf Mausfeld beruft, ist uns nicht bekannt
 - [[DenkerVita/Nico Semsrott]] — 2019–2021 gemeinsam für Die PARTEI im EU-Parlament; Bruch 2021 über Umgang mit Rassismuskritik. Semsrott liefert die systemische Transparenz-Analyse, die Sonneborns Satire ergänzt
 - Noam Chomsky — Manufacturing Consent als intellektuelle Grundlage für Sonneborns Medienkritik
 - Julian Assange — Kronzeuge für Sonneborns These vom Krieg als Geschäftsmodell (WikiLeaks-Enthüllungen)

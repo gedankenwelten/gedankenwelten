@@ -40,7 +40,7 @@ Diese Show ist Semsrotts „Abschlussreferat" — die Aufzeichnung aus dem Admir
 Das ist nicht nur ein rhetorischer Trick, sondern die Essenz seiner fünf Jahre: Das EU-Parlament ist ein Ort, an dem die Regeln nicht kontrolliert werden — und genau deshalb funktionieren sie nicht. Semsrott überträgt das Prinzip auf Steuern, Tempolimits, Vokabellernen — überall dasselbe Muster. Kontrolle ist kein Misstrauen, sondern die Voraussetzung dafür, dass Regeln überhaupt wirken. Was banal klingt, hat im EU-Kontext explosive Konsequenzen: Denn die Leute, die über Kontrolle entscheiden, sind dieselben, die kontrolliert werden müssten.
 
 > [!note] Eigene Einschätzung
-> Die Transparenz-These erinnert an Rainer Mausfelds Analyse von Machtstrukturen — mit dem Unterschied, dass Semsrott nicht theoretisiert, sondern aus fünf Jahren Praxis berichtet. Was Mausfeld als „Demokratie-Management" beschreibt, erlebt Semsrott als konkreten Alltag: Regeln, die nur auf dem Papier existieren, um den Eindruck von Kontrolle zu wahren.
+> Die Transparenz-These erinnert an Rainer Mausfelds Analyse von Machtstrukturen — mit dem Unterschied, dass Semsrott nicht theoretisiert, sondern aus fünf Jahren Praxis berichtet. Mausfeld spricht von einem Trojanischen Pferd, vorn die Aufschrift „Demokratie“, innen gesicherte Macht. Semsrott beschreibt einen Alltag, der dazu passt, so unsere Lesart: Regeln, die nur auf dem Papier existieren, um den Eindruck von Kontrolle zu wahren.
 
 ---
 
@@ -184,7 +184,7 @@ Die Brüder Semsrott kämpfen auf verschiedenen Ebenen gegen dasselbe Problem: i
 
 ### → [[Rainer Mausfeld — Warum schweigen die Lämmer]]
 
-Mausfeld theoretisiert, was Semsrott erlebt hat. Mausfelds „Demokratie-Management" — die Simulation demokratischer Kontrolle bei gleichzeitiger Machtkonzentration — ist eine exakte Beschreibung dessen, was Semsrott im EU-Parlament vorfindet: zahnlose Kontrollgremien, Transparenz-Attrappen, ein freies Mandat als Schild gegen Rechenschaft. Der Unterschied: Mausfeld analysiert das System von außen als Kognitionswissenschaftler, Semsrott von innen als Teilnehmer. Beide kommen zum selben Schluss — das System ist kein Unfall, sondern Design.
+Mausfeld vergleicht demokratische Zugeständnisse mit einem Trojanischen Pferd: vorn die Aufschrift „Demokratie“, innen Mechanismen, mit denen Eliten ihre Macht sichern. Semsrott erzählt aus dem EU-Parlament von zahnlosen Kontrollgremien, Transparenz-Attrappen und einem freien Mandat, das vor Rechenschaft schützt. Das passt zusammen, so unsere Lesart. Mausfeld schließt von der Geschichte auf das System, Semsrott berichtet aus seinem Innern.
 
 ### → [[Staiy — News Machtmissbrauch CDU CSU (25.03.2026)]]
 

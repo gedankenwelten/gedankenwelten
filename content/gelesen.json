@@ -315,8 +315,8 @@
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 40,
-     "aufrufe": 54
+     "leser": 39,
+     "aufrufe": 53
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -479,6 +479,11 @@
      "aufrufe": 2
     },
     {
+     "pfad": "/DenkerVita/Andrew-Fraser",
+     "leser": 2,
+     "aufrufe": 2
+    },
+    {
      "pfad": "/DenkerVita/Annette-Kehnel",
      "leser": 2,
      "aufrufe": 2
@@ -600,11 +605,6 @@
     },
     {
      "pfad": "/DenkerVita/Udo-Marquardt",
-     "leser": 1,
-     "aufrufe": 2
-    },
-    {
-     "pfad": "/Geistesblitz/Anke-Graness-Denken-in-Beziehungen",
      "leser": 1,
      "aufrufe": 2
     }

@@ -904,7 +904,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Maoz Inon|Maoz Inon]]** — Israelischer Sozialunternehmer & Friedensaktivist, Gründer der Abraham-Hostels, des Jesus Trail und Fauzi Azar Inn, Co-CEO InterAct International; verlor seine Eltern am 7. Oktober 2023 und wählte öffentlich Frieden statt Rache; Co-Autor The Future Is Peace (2026)
 
-**[[DenkerVita/Rainer Mausfeld|Rainer Mausfeld]]** — Wahrnehmungspsychologe und Kognitionsforscher (Uni Kiel, emeritiert); anerkannter Grundlagenforscher, ab 2015 machtkritischer Analytiker von Meinungsmanagement und „Demokratie-Management“; *Warum schweigen die Lämmer?* (2018), *Angst und Macht* (2019), *Hybris und Nemesis* (2023)
+**[[DenkerVita/Rainer Mausfeld|Rainer Mausfeld]]** — Wahrnehmungspsychologe und Kognitionsforscher (Uni Kiel, emeritiert); anerkannter Grundlagenforscher, seit 2015 Vorträge und Bücher über Macht, Medien und Angst; *Warum schweigen die Lämmer?* (2018), *Angst und Macht* (2019), *Hybris und Nemesis* (2023)
 
 **[[DenkerVita/Albert Moukheiber|Albert Moukheiber]]** — Kognitiver Neurowissenschaftler, klinischer Psychologe und Amateurzauberer (*1982, Libanon; Paris); Kritik der „Neuromania“ und der Hirn-Mythen, Mitgründer des Kollektivs Chiasma für kritisches Denken; *Votre cerveau vous joue des tours* (2019), *Neuromania* (2024)
 

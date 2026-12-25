@@ -82,7 +82,7 @@ Links, aber pragmatisch geworden. Semsrott empfiehlt nach 5 Jahren EU-Innensicht
 
 - [[DenkerVita/Martin Sonneborn]] — 2019–2021 gemeinsam im EU-Parlament für Die PARTEI. Sonneborn performt die Absurdität, Semsrott analysiert sie systemisch. Der Bruch 2021 markiert die Grenze zwischen Satire als Selbstzweck und Satire als politischem Werkzeug.
 - [[DenkerVita/Arne Semsrott]] — Bruder. Beide kämpfen gegen institutionelle Intransparenz — Arne national (FragDenStaat, IFG), Nico auf EU-Ebene. Gemeinsame Prägung: die verbotene Schülerzeitung *Sophies Unterwelt*.
-- [[DenkerVita/Rainer Mausfeld]] — Mausfelds „Demokratie-Management" ist die theoretische Beschreibung dessen, was Semsrott im EU-Parlament erlebt: Simulation von Kontrolle bei gleichzeitiger Machtkonzentration.
+- [[DenkerVita/Rainer Mausfeld]] — Mausfeld vergleicht demokratische Zugeständnisse mit einem Trojanischen Pferd, das vorn „Demokratie“ trägt und innen Macht sichert. Was Semsrott über die Kontrolle im EU-Parlament erzählt, liest sich daneben wie ein Fallbeispiel; den Vergleich ziehen wir.
 
 ---
 

@@ -42,7 +42,7 @@ raetsel: "Dieselbe Hand, die die Geige stimmt, spannt auch den Bogen."
 Quelle: [Rainer Mausfeld — Macht MUSS eingehegt werden (Angst und Macht), Evangelische Akademie Frankfurt, 2020](https://www.youtube.com/watch?v=_ByKMZ1NAe0) · Westend Verlag, Saalaufnahme mit Folien; dieselbe Aufnahme sendete die SWR Tele-Akademie.
 
 > [!info] Wer spricht?
-> **Rainer Mausfeld** (*1949*) — Wahrnehmungspsychologe und Kognitionsforscher, bis zur Emeritierung Professor für Allgemeine Psychologie an der Christian-Albrechts-Universität zu Kiel. In seinem Fach Grundlagenforscher zu Wahrnehmung, Farbe und den Strukturen des menschlichen Geistes, öffentlich bekannt geworden ab 2015 als machtkritischer Analytiker von Meinungslenkung und „Demokratie-Management“.
+> **Rainer Mausfeld** (*1949*) — Wahrnehmungspsychologe und Kognitionsforscher, bis zur Emeritierung Professor für Allgemeine Psychologie an der Christian-Albrechts-Universität zu Kiel. In seinem Fach Grundlagenforscher zu Wahrnehmung, Farbe und den Strukturen des menschlichen Geistes, öffentlich bekannt geworden ab 2015 als machtkritischer Analytiker von Angst, Medien und Meinungsmanagement.
 >
 > Wichtigste Werke: *Warum schweigen die Lämmer?* (2018), *Angst und Macht* (2019), *Hybris und Nemesis* (2023)
 >

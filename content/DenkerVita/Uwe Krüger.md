@@ -92,7 +92,7 @@ Krüger arbeitet als empirischer Medienforscher, steht aber erkennbar in einer h
 
 ## Verbindungen zu anderen Denkern
 
-- **[[DenkerVita/Rainer Mausfeld|Rainer Mausfeld]]** — liest denselben Gleichklang der Leitmedien als gelenktes Meinungsmanagement; Krüger sieht einen Schwarm ohne Dirigenten und räumt ein, dass Einfluss sich nicht beweisen lässt.
+- **[[DenkerVita/Rainer Mausfeld|Rainer Mausfeld]]** — liest denselben Gleichklang der Leitmedien als Meinungsmanagement im Sinn der Eliten, das nach seinen Worten keine zentrale Lenkung braucht; Krüger sieht einen Schwarm ohne Dirigenten und räumt ein, dass Einfluss sich nicht beweisen lässt.
 - **[[DenkerVita/Adam Johnson|Adam Johnson]]** — zählt wie Krüger, wer in den Medien zu Wort kommt, in der Tradition des Propagandamodells; bei ihm fehlen die Palästinenser, bei Krügers Raster die Ukrainer.
 - **[[DenkerVita/Leonhard Dobusch|Leonhard Dobusch]]** und **[[DenkerVita/Nadia Zaboura|Nadia Zaboura]]** — dieselben Berufsnormen von der Gegenseite: Ihnen macht falsche Ausgewogenheit Sorgen, Krüger ein zu enger Korridor.
 - **[[DenkerVita/Alexander Thiele|Alexander Thiele]]** — beschreibt das Parlament von 2015 ohne Gegenstimme, also genau den Elitendiskurs, den Bennetts Indexing in die Medien überträgt.

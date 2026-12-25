@@ -1,6 +1,8 @@
 ---
 title: Rainer Mausfeld — DenkerVita
-description: "Wie wird in Demokratien Zustimmung organisiert und Empörung zerstreut? Der Kieler Psychologe Rainer Mausfeld fragt es scharf; Kritiker sehen darin verschwörungstheoretische Züge."
+description: "Wie nehmen wir wahr, und wer lenkt, was wir sehen? Der Kieler Psychologe Rainer Mausfeld forschte zur ersten Frage und wurde mit der zweiten bekannt, gefeiert und umstritten."
+raetsel: "Er fragte, wie Farbe im Kopf entsteht. Dann fragte er, wer dort malt."
+modernisiert: 2026-12-25
 tags: [denker-vita, psychologie, medien, macht, demokratie]
 ---
 
@@ -16,24 +18,33 @@ tags: [denker-vita, psychologie, medien, macht, demokratie]
 
 </details>
 
-
 ## Biographischer Snapshot
 
 > [!info] Wer spricht?
-> **Rainer Mausfeld** (*1949*) — Wahrnehmungspsychologe und Kognitionsforscher, bis zur Emeritierung Professor für Allgemeine Psychologie an der Christian-Albrechts-Universität zu Kiel. In seinem Fach ein anerkannter Grundlagenforscher zu Wahrnehmung, Farbe und den Strukturen des menschlichen Geistes — in der breiten Öffentlichkeit bekannt geworden erst spät, ab 2015, als machtkritischer Analytiker von Meinungslenkung und „Demokratie-Management".
+> **Rainer Mausfeld** (*1949*) — Wahrnehmungspsychologe und Kognitionsforscher, von 1993 bis 2016 Professor an der Universität Kiel, seit 2004 Mitglied der Leopoldina, der Nationalen Akademie der Wissenschaften. Einem großen Publikum bekannt wurde er ab 2015 mit Vorträgen über Macht, Medien und Angst.
 >
 > Wichtigste Werke: *Warum schweigen die Lämmer?* (2018), *Angst und Macht* (2019), *Hybris und Nemesis* (2023)
-> Kernbegriffe: Demokratie-Management, kognitive Abwehrtechniken, Fragmentierung der Empörung, Angst als Herrschaftsinstrument
+> Kernbegriffe: Meinungs- und Empörungsmanagement, Angst als Herrschaftstechnik, Binnenangst, Elitendemokratie, Schutzbalken
 
 ---
 
 ## Biografie
 
-Mausfeld ist über den weitaus größten Teil seines Lebens ein klassischer Grundlagenwissenschaftler: Wahrnehmungspsychologie, Kognitionsforschung, die Frage, wie der Geist aus Reizen eine Welt baut. Farbwahrnehmung, die begrifflichen Strukturen hinter dem Sehen, die Architektur des Denkens — sein Feld ist die stille, langsame Arbeit am Fundament des Menschlichen, weit weg von Talkshow und Tagespolitik. Er lehrt in Kiel, publiziert in Fachzeitschriften, ist unter Kollegen respektiert und der breiten Öffentlichkeit vollkommen unbekannt.
+### Die stille Arbeit
 
-Der Bruch kommt spät. 2015 hält Mausfeld an der Uni Kiel einen Vortrag mit einem Titel, der hängen bleibt: *Warum schweigen die Lämmer?* Es ist ein Vortrag über die Techniken des Meinungs- und Empörungsmanagements — darüber, wie in formalen Demokratien Zustimmung organisiert und Widerstand entschärft wird, ohne dass ein einziger Schuss fällt. Ein Mitschnitt landet auf YouTube. Und dann geschieht etwas, das der Wissenschaftsbetrieb nicht vorgesehen hat: Der Vortrag wird millionenfach geklickt, in etlichen Versionen weiterverbreitet, geteilt, kommentiert. Ein Wahrnehmungspsychologe Mitte sechzig wird über Nacht zur Stimme einer diffusen Unzufriedenheit mit dem, was Demokratie geworden ist.
+Mausfeld studierte von 1969 bis 1979 Psychologie, Mathematik und Philosophie in Bonn und mathematische Psychologie in Nijmegen. Danach arbeitete er zwei Jahre am Institut für Test- und Begabungsforschung der Studienstiftung des deutschen Volkes, promovierte 1984 in Bonn, war 1987 Gastprofessor im kalifornischen Irvine und habilitierte sich 1990. Über Mannheim kam er 1993 nach Kiel ([Leopoldina](https://www.leopoldina.org/mitglieder/mitgliederverzeichnis/detail/rainer-mausfeld/)). Dort vertrat er bis zum Winter 2015/16 die Allgemeine Psychologie II, Wahrnehmung und Kognition ([Universität Kiel](https://www.psychologie.uni-kiel.de/de/institut/geschichte)).
 
-Aus dem Vortrag wird ein Buch (2018), das zum Bestseller wird, und aus dem einen Buch eine zweite Karriere: *Angst und Macht* (2019) und *Hybris und Nemesis* (2023) vertiefen die Linie. Mausfeld tritt nun auf Bühnen, in Interviews, auf Kanälen — außerhalb der Institution, die ihn geprägt hat. Genau diese Verortung *außerhalb* des akademischen Diskurses macht ihn zur Reibungsfläche: für die einen ein Aufklärer, der endlich ausspricht, was in Seminaren totgeschwiegen wird; für die anderen ein Emeritus, der die Strenge seines eigenen Fachs verlässt, sobald er über Politik spricht.
+Sein Thema war die Farbe, und was sie über den Geist verrät. Im Alltag halten wir das Sehen gern für ein Messgerät, das die Welt abliest. Mausfeld nannte diese Auffassung unangemessen ([Mausfeld 2005](http://www.uni-kiel.de/psychologie/mausfeld/pubs/Wahrnehmung_Theorieperspektiven.pdf), Handbuchartikel). Fragen nach „Wahrheit“ oder nach der Übereinstimmung mit der Außenwelt hätten in einer Erklärung der Wahrnehmung nichts zu suchen, sie gehörten in die Alltagssprache oder in die Philosophie ([Mausfeld 2015](https://doi.org/10.3758/s13423-014-0763-6)). Ebenso bestritt er, dass die Ebene der Nervenzellen einen Vorrang habe, wenn man Geistiges erklären will. Eine Hirnforschung, die das stillschweigend voraussetze, drohe theoriearm zu werden und gewinne zugleich leicht öffentlichen Beifall ([Mausfeld 2012](https://doi.org/10.3389/fpsyg.2012.00067)).
+
+### Die Folter und das eigene Fach
+
+Politisch wurde er zuerst an seinem eigenen Fach. 2009 beschrieb er in der *Psychologischen Rundschau*, wie Psychologen an den Verhörmethoden von Guantánamo, Abu Ghraib und Bagram mitgewirkt hatten, an der „weißen Folter“, die keine sichtbaren Spuren hinterlässt. Er zeigte auch, wie der amerikanische Fachverband APA diese Mitarbeit berufsethisch zu rechtfertigen suchte ([Mausfeld 2009](https://doi.org/10.1026/0033-3042.60.4.229)). Ein Jahr später stellte er dazu eine Frage, die in den Lämmern wiederkehrt: Wer Guantánamo einen „Schandfleck“ nennt, setzt schon voraus, dass der Stoff darunter sauber ist. Welche politischen und psychischen Mechanismen lassen uns übersehen, was offen daliegt? ([Wissenschaft & Frieden, 2010](https://wissenschaft-und-frieden.de/artikel/foltern-ohne-spuren/))
+
+### Die Lämmer
+
+Am 22. Juni 2015 hielt er an der Universität Kiel den Vortrag *Warum schweigen die Lämmer?*, über Techniken, die schwere Verletzungen moralischer Normen „durch die herrschenden Eliten“ für die Bevölkerung unsichtbar machen ([Textfassung](https://archive.org/stream/Laemmer/WarumSchweigenDieLaemmer_djvu.txt)). Ein Mitschnitt kam wenige Tage später auf YouTube und wurde dort seither knapp 600.000-mal aufgerufen. Sein Heidelberger Vortrag über die Angst von 2019 kommt auf rund 2,1 Millionen Aufrufe (beide Stand Dezember 2026).
+
+Das Buch, das denselben Titel trägt, sei „nicht geplant“ gewesen, schreibt er in der Einleitung; der Verleger habe es angestoßen, berichtet der Kommunikationswissenschaftler [Michael Meyen](https://web.archive.org/web/2020/https://medienblog.hypotheses.org/2864). Es erschien 2018 und kam sofort auf die Bestsellerliste des *Spiegel* ([Rubikon, 2018](https://www.manova.news/artikel/schweigende-lammer-getroffene-hunde)). Seither schreibt der emeritierte Wahrnehmungsforscher vor allem über Demokratie, Angst und Krieg.
 
 ---
 
@@ -41,76 +52,94 @@ Aus dem Vortrag wird ein Buch (2018), das zum Bestseller wird, und aus dem einen
 
 | Titel | Jahr | Beschreibung |
 |---|---|---|
-| [Warum schweigen die Lämmer?](https://www.genialokal.de/Suche/?q=mausfeld+warum+schweigen+die+laemmer) | 2018 | Sein Hauptwerk zur öffentlichen Wirkung: Techniken der Meinungs- und Empörungslenkung, die Verwandlung der repräsentativen in eine „neoliberale Elitendemokratie". |
-| [Angst und Macht](https://www.genialokal.de/Suche/?q=mausfeld+angst+und+macht) | 2019 | Angst als Herrschaftstechnik — wie diffuse Bedrohungsgefühle erzeugt und politisch nutzbar gemacht werden. |
-| [Hybris und Nemesis](https://www.genialokal.de/Suche/?q=mausfeld+hybris+und+nemesis) | 2023 | Über die Selbstermächtigung von Machteliten und die inneren Widersprüche, die auf sie zurückfallen. |
-| [Der Schein des Wirklichen](https://www.genialokal.de/Suche/?q=mausfeld+schein+des+wirklichen) | 2024 | Essays näher an seiner wahrnehmungspsychologischen Herkunft — wie das Bild von Wirklichkeit entsteht. |
+| [Warum schweigen die Lämmer?](https://www.genialokal.de/Suche/?q=mausfeld+warum+schweigen+die+laemmer) | 2018 | Texte und Interviews. Untertitel: „Wie Elitendemokratie und Neoliberalismus unsere Gesellschaft und unsere Lebensgrundlagen zerstören“ |
+| [Angst und Macht](https://www.genialokal.de/Suche/?q=mausfeld+angst+und+macht) | 2019 | Wie Angst erzeugt und zum Erhalt von Macht genutzt wird |
+| [Tamtam und Tabu](https://www.genialokal.de/Suche/?q=mausfeld+dahn+tamtam+und+tabu) | 2020, erweitert 2022 | mit Daniela Dahn, zuerst über drei Jahrzehnte deutsche Einheit, in der Neuausgabe bis zur „Zeitenwende“ |
+| [Hybris und Nemesis](https://www.genialokal.de/Suche/?q=mausfeld+hybris+und+nemesis) | 2023 | Wie der Demokratie ihre ursprüngliche Bedeutung genommen wurde; „Einsichten aus 5000 Jahren“ |
+| [Hegemonie oder Untergang](https://www.genialokal.de/Suche/?q=mausfeld+hegemonie+oder+untergang) | 2025 | Über Kriege und die Krise des Westens, dessen Lebensform nach Mausfeld wesentlich auf der Ausbeutung schwächerer Länder beruht |
+| [Demokratie – ein Nachruf](https://www.genialokal.de/Suche/?q=mausfeld+demokratie+ein+nachruf) | 2026 | Über die Idee der gesellschaftlichen Selbstbestimmung, wie die Aufklärung sie entwarf |
+
+2024 erschien außerdem der schmale Band *Demokratie oder zivilisatorischer Abgrund*. Zu Sheldon Wolins *Umgekehrter Totalitarismus* (Westend 2022) schrieb er die Einführung. Viele seiner Fachaufsätze stehen frei auf der [Seite der Universität Kiel](https://www.uni-kiel.de/psychologie/mausfeld/).
 
 ---
 
 ## Empfehlenswerte Videos & Vorträge
 
-- [Warum schweigen die Lämmer? — Techniken des Meinungs- und Empörungsmanagements](https://www.youtube.com/watch?v=Rx5SZrOsb6M) — Der Vortrag von 2015, der alles auslöste; Uni Kiel.
-- [Warum schweigen die Lämmer? — Vortrag im DAI Heidelberg](https://www.youtube.com/watch?v=-kLzmatet8w) — Eine ausgebaute, sorgfältig bebilderte Fassung des Kernvortrags.
-- [Westend fragt nach — mit Rainer Mausfeld](https://www.youtube.com/watch?v=9-4FSx2i91Q) — Gespräch zum Buch, in dem er seine Thesen im Dialog schärft.
+- [Warum schweigen die Lämmer? — Techniken des Meinungs- und Empörungsmanagements](https://www.youtube.com/watch?v=Rx5SZrOsb6M) — der Kieler Vortrag von 2015, mit dem es anfing.
+- [Warum schweigen die Lämmer? — Angsterzeugung als Herrschaftstechnik](https://www.youtube.com/watch?v=-kLzmatet8w) — DAI Heidelberg 2019. Gleicher Titel, anderer Vortrag: Hier geht es um die Angst.
+- [Demokratie und Menschenbild](https://www.youtube.com/watch?v=TCZ24kdcs6E) — DAI Heidelberg 2023, mit langer Fragerunde.
+- [Macht MUSS eingehegt werden (Angst und Macht)](https://www.youtube.com/watch?v=_ByKMZ1NAe0) — Evangelische Akademie Frankfurt 2020, mit Folien; der kürzeste Weg zu seinem Menschenbild.
+- [Westend fragt nach](https://www.youtube.com/watch?v=9-4FSx2i91Q) — sechs Minuten des Verlags zum Buch, 2018.
 
 ---
 
 ## Kernthesen
 
-- **Demokratie-Management.** Formale Demokratien seien so umgebaut, dass die zentralen Machtfragen — Eigentum, Verteilung, Krieg — dem demokratischen Zugriff entzogen bleiben. Gewählt werde über das Nebensächliche, entschieden über das Wesentliche anderswo. „Repräsentation" liest er dabei nicht nur als Ermächtigung, sondern auch als Einhegung: als Kanal, der Beteiligung verspricht und Zugriff begrenzt.
-- **Kognitive Abwehrtechniken.** Herrschaft arbeite heute nicht primär mit Zwang, sondern mit „soft power" — Techniken, die verhindern, dass empirisch zugängliche Tatsachen überhaupt ins öffentliche Bewusstsein dringen: Themen setzen, Rahmen vorgeben, Aufmerksamkeit lenken.
-- **Fragmentierung der Empörung.** Widerstand werde entschärft, indem berechtigter Unmut in tausend Einzelthemen zersplittert wird, die nie zu einer gemeinsamen Machtfrage zusammenfinden. Empörung wird erzeugt *und* zerstreut.
-- **Angst als Herrschaftsinstrument.** Diffuse Bedrohungsgefühle — vor Terror, Migration, Abstieg, Krieg — hielten Gesellschaften in einem Zustand, in dem Sicherheit wichtiger scheint als Selbstbestimmung. Wer Angst steuert, steuert die Zustimmung.
-- **Die Doppelnatur des Geistes.** Im Vortrag „Angst und Macht“ (2020) leitet er Kunst und Grausamkeit aus derselben Quelle ab: einem Geist, der sich von starren Instinkten gelöst hat und mit Humboldt „von endlichen Mitteln unendlichen Gebrauch“ macht. Weil dem Streben nach Macht die innere Bremse fehle, brauche es zivilisatorische Schutzbalken. Was die Forschung dazu sagt → [[Geistesblitz/Rainer Mausfeld — Was unterscheidet den menschlichen Geist|Was unterscheidet den menschlichen Geist?]]
+- **Angst als Herrschaftstechnik.** Vor einer bestimmten Gefahr kann man fliehen, vor einer Angst ohne Gegenstand nicht. „Man muss sozusagen Außenfurcht in Binnenangst verwandeln“, sagt er, „das ist der Witz von Angst als Herrschaftsinstrument.“ Den Gedanken führt er auf den Politikwissenschaftler Franz Neumann zurück. *([▶ 13:26](https://www.youtube.com/watch?v=-kLzmatet8w&t=806), Heidelberg 2019)*
+- **Demokratie als Aufkleber.** Die repräsentative Demokratie sei in den USA ausdrücklich erfunden worden, um eine ernsthafte Demokratie zu verhindern. Schon seit Solon, sagt er, glichen demokratische Zugeständnisse einem Trojanischen Pferd: vorn die Aufschrift „Demokratie“ und einige Reformen, innen Mechanismen, mit denen Eliten ihre Macht sichern. Die amerikanische Verfassung nennt er als Beispiel. *([▶ 69:51](https://www.youtube.com/watch?v=TCZ24kdcs6E&t=4191), Heidelberg 2023; [▶ 26:33](https://www.youtube.com/watch?v=_ByKMZ1NAe0&t=1593), Frankfurt 2020; wie weit das trägt → [[Denker/Rainer Mausfeld — Warum schweigen die Lämmer#Faktencheck|Faktencheck]])*
+- **Sichtbare Tatsachen, unsichtbarer Zusammenhang.** Unrecht muss man nicht verschweigen, um es verschwinden zu lassen. Es genügt, Fakten als Meinungen auszugeben, sie in Einzelfälle zu zerlegen, aus ihrem Zusammenhang zu lösen und in einen freundlicheren zu stellen. *([Kieler Vortrag 2015](https://archive.org/stream/Laemmer/WarumSchweigenDieLaemmer_djvu.txt), Textfassung)*
+- **Verwirrung statt Überredung.** Mit Philip Mirowski, den er einen der besten Kenner des Neoliberalismus nennt, beschreibt er eine Technik, die niemanden mehr überzeugen will: Eine Flut zusammenhangloser Informationen nehme den Menschen die Fähigkeit, überhaupt noch Überzeugungen zu bilden. *([▶ 40:36](https://www.youtube.com/watch?v=_ByKMZ1NAe0&t=2436), Frankfurt 2020)*
+- **Dieselbe Quelle für Schöpferkraft und Aggression.** Der menschliche Geist habe sich in einigen Fähigkeiten von starren Instinkten gelöst. Das mache ihn schöpferisch und zugleich ohne innere Bremse aggressiv, darum brauche es zivilisatorische „Schutzbalken“, und die Demokratie sei einer. *([▶ 10:06 bis 13:10](https://www.youtube.com/watch?v=_ByKMZ1NAe0&t=606), Frankfurt 2020)* Was die Forschung dazu sagt → [[Geistesblitz/Rainer Mausfeld — Was unterscheidet den menschlichen Geist|Was unterscheidet den menschlichen Geist?]]
 
 ---
 
 ## Politische Einordnung
 
-Hier ist Ehrlichkeit auf beiden Seiten Pflicht — Mausfeld ist eine Figur, an der sich die Geister scheiden, und beide Lager haben Substanz.
+Mausfeld argumentiert von links. Links zu sein bedeute „zwangsläufig, anti-kapitalistisch zu sein“, auf dem Boden eines Humanismus, der für alle gilt, und gegen Rassismus und ethnischen Nationalismus ([Interview, 2016](https://www.uni-kiel.de/psychologie/mausfeld/pubs/Der%20Mensch%20im%20Geflecht%20von%20Medien,%20Manipulation%20und%20Macht_Interview_nrhZ.pdf)). Seine Medienkritik beruft sich auf das Propagandamodell von Edward Herman und Noam Chomsky, seine Demokratietheorie auf die Rechtstheoretikerin Ingeborg Maus.
 
-**Die eine Seite:** Mausfeld steht in einer ernstzunehmenden machtkritischen Tradition — der von Noam Chomsky und Edward Herman (*Manufacturing Consent*), von der Propaganda- und Ideologiekritik der Frankfurter Schule. Seine Grundfrage — wie in offenen Gesellschaften Zustimmung *organisiert* wird, ohne dass Zwang sichtbar wird — ist keine Erfindung von Wutbürgern, sondern seit Jahrzehnten seriöser Forschungsgegenstand. Als Kognitionswissenschaftler bringt er ein präzises Vokabular für die psychologischen Mechanismen mit, die andere nur ahnen. Dass Millionen ihm zuhören, ist auch ein Symptom eines realen Repräsentationsdefizits, das er benennt.
+### Was für ihn spricht
 
-**Die andere Seite — dokumentiert, nicht behauptet:** Der Verschwörungstheorie-Forscher Michael Butter bescheinigt Mausfelds Medien- und Kapitalismuskritik „stark populistische und mitunter auch verschwörungstheoretische Züge“ — seine Vorträge versprächen mehr, als sie einlösten. Historiker und Politikwissenschaftler werfen ihm eine *verkürzte Eliten-Erzählung* vor: ein zu geschlossenes Bild von „den Eliten", das die Widersprüche und Ausdifferenzierungen realer Machtverhältnisse einebnet (etwa die historische Komplexität der Menschenrechtserklärung von 1789, die er selbst als bloßes Elitenprojekt liest). Aus dem skeptischen Milieu (GWUP) kommt der Vorwurf, seine Beweisführung arbeite mit Suggestion statt mit prüfbarer Empirie. Und: Seine Rezeption reicht bis in „alternative" und Querfront-nahe Medien, was ihm den Ruf einträgt, anschlussfähig nach rechts zu sein — wobei Mausfeld dem entgegnet, gerade „Querfront" und „Verschwörungstheorie" seien selbst *Kampfbegriffe*, mit denen unbequeme Kritik stigmatisiert werde.
+Seine Grundfrage, wie in offenen Gesellschaften Zustimmung entsteht, ohne dass jemand Zwang spürt, wird seit Jahrzehnten ernsthaft erforscht, und einiges stützt ihn. Der Politikwissenschaftler Lance Bennett stellte 1990 die Hypothese auf, dass die Presse nur so weit streitet wie die politischen Eliten selbst ([Bennett 1990](https://doi.org/10.1111/j.1460-2466.1990.tb02265.x)). Vor dem Irakkrieg kamen in den großen US-Sendern am häufigsten Regierungsvertreter zu Wort, Kriegsgegner aus dem eigenen Land kaum ([Hayes & Guardino 2010](https://doi.org/10.1080/10584600903502615)). Ob jemand das lenkt, beantworten diese Studien nicht. Die Übersicht mit Gegenbefunden steht in der Note → [[Denker/Rainer Mausfeld — Warum schweigen die Lämmer#Wo trägt die Medienkritik?|Wo trägt die Medienkritik?]]
 
-Beides gleichzeitig festzuhalten ist der einzig faire Umgang: Mausfeld ist weder der mutige Wahrsager, als den ihn seine Fangemeinde feiert, noch der Verschwörungsideologe, als den ihn Teile seiner Kritiker abtun. Er ist ein ernstzunehmender Machtkritiker mit realen analytischen Schwächen — dessen größte Stärke (die scharfe Vereinfachung, die Millionen erreicht) zugleich seine größte Angriffsfläche ist.
+Zustimmung kam auch aus dem Fach. Meyen fragte, was dieser Mann habe, „was wir nicht haben“, und schrieb, Mausfelds Kritik gehe „weit über das hinaus, was die akademische Medienforschung empirisch zu bieten hat“. Das zielte auf die eigene Zunft, die solche Fragen kaum untersuche. Der Text war eine Auftragsarbeit für den Westend Verlag und Rubikon, was Meyen gleich im ersten Satz offenlegt ([Meyen, 2018](https://web.archive.org/web/2020/https://medienblog.hypotheses.org/2864)).
+
+### Was ihm vorgeworfen wird
+
+Der Amerikanist Michael Butter, der über Verschwörungstheorien forscht, bescheinigt Mausfelds Medien- und Kapitalismuskritik „stark populistische und mitunter auch verschwörungstheoretische Züge“. Von seinem Fach her habe er „keine besondere Kompetenz auf den Gebieten“, zu denen er sich öffentlich äußere ([*„Nichts ist, wie es scheint“*, Suhrkamp 2018, S. 62 f.](https://books.google.com/books?id=7bM_DwAAQBAJ)).
+
+Der Journalist Tanjev Schultz, Professor für Journalismus in Mainz, nannte das Lämmer-Buch in der *Süddeutschen Zeitung* „ein Buch für den linken Wutbürger“. Es übergehe, dass dieselbe Presse über Steuerflucht streite und Recherchen wie die Panama Papers hervorbringe. Man müsse „nur ein paar Vokabeln von links nach rechts drehen“, und schon könnten auch Trump oder die „Lügenpresse“-Rufer der Analyse folgen. Dass das Buch offenbar zustimmend ein Zitat bringt, nach dem die neoliberale Wirtschaftsordnung in gut einem Jahr so viele Menschen umbringe wie der deutsche Faschismus in sechs, nannte er „halbseiden“, man könne auch sagen „infam“ ([SZ, 12.11.2018](https://www.sueddeutsche.de/politik/soziale-gerechtigkeit-die-da-oben-wir-da-unten-1.4203219)). Der Satz stammt von Jean Ziegler, dem früheren UN-Sonderberichterstatter für das Recht auf Nahrung. Darauf wies das Onlinemagazin Rubikon hin, das selbst Texte von Mausfeld druckt. Schultz blieb auf Nachfrage bei seinem Urteil: Mausfeld verwende den Satz offenbar zustimmend, und die Ursachen seien in beiden Fällen ganz andere ([Rubikon, 2018](https://www.manova.news/artikel/schweigende-lammer-getroffene-hunde)).
+
+### Was er selbst dazu sagt
+
+Eine direkte Antwort auf Butter oder Schultz haben wir nicht gefunden. Zur Sache hatte er sich vorher geäußert, und deutlich. Das Wort „Verschwörungstheorie“ nennt er 2016 einen „ideologisch zutiefst verseuchten Begriff“. Den Theorien selbst traut er ebenso wenig: Menschen suchten für komplexe Ereignisse lieber konkrete Schuldige als Strukturen, und genau das lenke „in den meisten Fällen“ von den Zentren der Macht ab. Auch der Ruf „Lügenpresse“ lenke „nur von einer ernsthaften Medienkritik ab“. Die Neue Rechte bediene sich linker Themen, dahinter stehe aber „eine nationalistische Agenda“ ([Interview, 2016](https://www.uni-kiel.de/psychologie/mausfeld/pubs/Der%20Mensch%20im%20Geflecht%20von%20Medien,%20Manipulation%20und%20Macht_Interview_nrhZ.pdf)). Und über die Techniken der Massenmedien heißt es schon 2015, sie müssten „nicht erst durch eine Art zentraler Lenkung implementiert werden“. Sie gehörten zur normalen Arbeitsweise, nach dem Sprichwort „Wes Brot ich ess, des Lied ich sing“ ([Kieler Vortrag](https://archive.org/stream/Laemmer/WarumSchweigenDieLaemmer_djvu.txt)).
+
+> [!note] Eigene Einschätzung
+> Wer nur die Kritiker liest, erfährt nicht, dass Mausfeld ihren wichtigsten Einwand kennt und teilt: Wer Strukturen verstehen will, darf keine Drahtzieher suchen. Er hält sich nur nicht immer daran. Im selben Interview schreibt er den „Machteliten“ eine „Doppelstrategie“ zu, Verschwörungstheorien erst zu verbreiten und dann zu ächten, und 2019 sagt er, der Rechtspopulismus sei geschürt worden. Belege für diese Absichten nennt er dort nicht. In den Anmerkungen von 2015 übernimmt er außerdem die These, die CIA habe den Begriff „Verschwörungstheorie“ gezielt verbreitet; das Dokument, auf das sie sich stützt, gibt das nach Butters Prüfung nicht her ([Butter 2020](https://theconversation.com/theres-a-conspiracy-theory-that-the-cia-invented-the-term-conspiracy-theory-heres-why-132117)).
+>
+> Stark ist er, wo er einen Mechanismus zeigt, den jeder nachprüfen kann. Angreifbar wird er, wo aus der Struktur eine Absicht wird. An einzelnen Sätzen prüfen wir das in der Note [[Denker/Rainer Mausfeld — Warum schweigen die Lämmer#Wo die Analyse sich schließt|Warum schweigen die Lämmer?]]
 
 ---
 
 ## Verbindungen zu anderen Denkern
 
-### → [[DenkerVita/Adam Johnson|Adam Johnson]]
-Johnson führt die Chomsky-Herman-Tradition der Propaganda-Analyse (*Manufacturing Consent*) praktisch fort, aus der auch Mausfeld schöpft — nur mit dem Strichliste-Handwerk des Empirikers statt der großen These. Wo Mausfeld die Mechanik des „Demokratie-Managements" theoretisch entfaltet, zählt Johnson die konkreten Fälle nach. Der eine liefert das Modell, der andere den Beleg — und deckt zugleich Mausfelds Schwäche auf, dass dessen scharfe Verallgemeinerung die prüfbare Empirie oft schuldig bleibt.
-
-### → [[DenkerVita/Nadia Zaboura|Nadia Zaboura]]
-Beide analysieren, wie Öffentlichkeit hergestellt statt gespiegelt wird — Zaboura an der „falschen Balance", die extremen Positionen dasselbe Gewicht gibt wie belegten Fakten, Mausfeld an der Lenkung von Aufmerksamkeit und Rahmen. Zaboura arbeitet dabei näher am Handwerk des Journalismus und meidet die geschlossene Eliten-Erzählung, die Mausfeld angekreidet wird — eine Medienkritik, die schärfer trennt, wo Steuerung und wo Struktur wirkt.
-
-### → [[DenkerVita/Isabell Lorey|Isabell Lorey]]
-Mausfelds „Angst als Herrschaftsinstrument" und Loreys „Regierung der Prekären" treffen sich im selben Befund: Unsicherheit ist kein Nebenprodukt, sondern ein Steuerungsmittel. Lorey gibt der Angst einen governmentalen Unterbau (Foucault), wo Mausfeld sie psychologisch fasst — die diffuse Bedrohung, die Sicherheit wichtiger erscheinen lässt als Selbstbestimmung, ist bei beiden die eigentliche Herrschaftsressource.
-
-### → [[DenkerVita/Bernhard Poerksen|Bernhard Pörksen]]
-Pörksen teilt Mausfelds Interesse an Sprache und Aufmerksamkeit als Machtfaktor — die „Fragmentierung der Empörung" bei Mausfeld und Pörksens „Empörungsindustrie" beschreiben verwandte Dynamiken einer erhitzten, zersplitterten Öffentlichkeit. Doch Pörksen bleibt der abwägende Kommunikationswissenschaftler, der die Verantwortung auch beim Publikum sucht, während Mausfeld sie fast ganz bei den Machteliten verortet — dieselbe Diagnose, unterschiedliche Adressaten.
-
-### → [[DenkerVita/Martin Sonneborn|Martin Sonneborn]]
-Was Mausfeld analytisch als „Demokratie-Management" seziert — die Entkopplung von Wahl und tatsächlicher Macht —, führt Sonneborn satirisch vor: Die PARTEI legt die Leerstellen des Politikbetriebs offen, indem sie seine Formen deadpan übernimmt und ad absurdum treibt. Die Satire tut mit dem Lachen, was Mausfeld mit der Theorie versucht — die eingehegte Beteiligung als solche sichtbar zu machen.
+- **[[DenkerVita/Uwe Krüger|Uwe Krüger]]** — Der Medienforscher beschreibt den Gleichklang der Leitmedien als Schwarm ohne Dirigenten. Mausfeld kommt ihm 2015 nahe, wenn er sagt, es brauche keine zentrale Lenkung, und entfernt sich, wo er den Eliten eine Strategie zuschreibt.
+- **[[DenkerVita/Adam Johnson|Adam Johnson]]** — Beide stehen in der Linie von Herman und Chomsky. Mausfeld beschreibt Techniken, Johnson zählt Wörter, Gäste und Quellen in der US-Berichterstattung über Gaza. Was bei dem einen These bleibt, lässt sich beim anderen nachrechnen.
+- **[[DenkerVita/Nadia Zaboura|Nadia Zaboura]]** — Auch sie fragt, wie Öffentlichkeit entsteht. Ihre Sorge ist die falsche Balance, die faschistisches und demokratisches Denken wie zwei gleichwertige Meinungen behandelt; sie erklärt sie aus dem Berufsethos, dem vorgestellten Publikum und wahrgenommenen Machtverhältnissen, ohne jemanden dahinter.
+- **[[DenkerVita/Isabell Lorey|Isabell Lorey]]** — Lorey nennt es „Regieren durch Unsicherheit“, Mausfeld Angst als Herrschaftstechnik. Sie denkt von Foucault und Butler her, er von Neumann und der Psychologie. Dass beide dasselbe Feld beschreiben, ist unsere Lesart.
+- **[[DenkerVita/Katharina Nocun|Katharina Nocun]]** — Nocun erklärt Verschwörungsglauben aus dem Gefühl, die Kontrolle zu verlieren. Mausfeld nennt dasselbe Gefühl eine Quelle der Angst, die sich zur Herrschaft nutzen lässt. Über das Wort „Verschwörungstheorie“ würden sie vermutlich streiten.
+- **[[DenkerVita/Carel van Schaik|Carel van Schaik]]** — Dieselbe Frage nach der Natur des Menschen, zwei Bilder. Mausfeld sieht eine Aggression ohne innere Bremse, van Schaik ein altes Ethos der Jäger und Sammler, das auf Mitreden und begrenzte Ungleichheit setzt. Beide wollen, dass große Macht und großer Reichtum begrenzt werden.
+- **[[DenkerVita/Rutger Bregman|Rutger Bregman]]** — Für beide ist das Menschenbild eine politische Frage. Bregman hält den Menschen im Grunde für gut. Mausfeld hält schon die Frage nach gut oder böse für unsinnig.
 
 ---
 
-### → [[DenkerVita/Carel van Schaik|Carel van Schaik]]
+## Weiterdenken
 
-Dieselbe Frage nach der Natur des Menschen, die entgegengesetzte Antwort. Wo Mausfeld eine Gattung ohne innere Bremse für Aggression und Macht sieht, sieht van Schaik ein von Natur aus kooperatives, gleichheitsliebendes Wesen, dessen Kriege erst mit der Sesshaftigkeit kamen. Einig sind sich beide im Schluss, dass die Macht der Wenigen klein gehalten werden muss. → [[Geistesblitz/Rainer Mausfeld — Was unterscheidet den menschlichen Geist|Was unterscheidet den menschlichen Geist?]]
+> [!question] Was Sokrates vielleicht gefragt hätte
+> - Aus der Erklärung der Wahrnehmung hält Mausfeld den Begriff „Wahrheit“ heraus, in der Politik verlangt er sie. *Welchen Maßstab braucht man, um eine Darstellung verzerrt zu nennen, und wer legt ihn an?*
+> - Er warnt davor, Schuldige zu suchen, wo Strukturen wirken. *Kann man über Macht sprechen, ohne dass die Zuhörer trotzdem nach Gesichtern suchen?*
+> - Zwei Millionen Aufrufe für einen Vortrag, der fragt, warum die Lämmer schweigen. *Schweigen die Lämmer, oder hört nur niemand hin, der etwas ändern könnte?*
 
-### → [[DenkerVita/Rutger Bregman|Rutger Bregman]]
-
-Bregmans „im Grunde gut“ ist das helle Gegenbild zu Mausfelds Doppelnatur. Beide halten das zynische Menschenbild für ein Herrschaftsmittel, aber Mausfeld besteht darauf, dass Kunst und Grausamkeit aus derselben Quelle kommen.
+---
 
 ## Gedankenwelten-Notes
 
+- [[Denker/Rainer Mausfeld — Warum schweigen die Lämmer|Rainer Mausfeld — Warum schweigen die Lämmer?]]
 - [[Geistesblitz/Rainer Mausfeld — Was unterscheidet den menschlichen Geist|Rainer Mausfeld — Was unterscheidet den menschlichen Geist?]]
-- [[Denker/Rainer Mausfeld — Warum schweigen die Lämmer|Rainer Mausfeld — Warum schweigen die Lämmer]]
-- [[Gedanken/Gefangene des Systems — Elitenerziehung und die Verrohung der Macht|Gefangene des Systems — Elitenerziehung und die Verrohung der Macht]]
-- [[Gedanken/Wer die Begriffe praegt — Sprache, Macht und die Haltung des Lernenden|Wer die Begriffe prägt — Sprache, Macht und die Haltung des Lernenden]]
+- [[Panorama/Wer macht die Meinung|Wer macht die Meinung?]]
 - [[Gedanken/Der leere Turm - wie Macht herrenlos wird|Der leere Turm — wie Macht herrenlos wird]]
+- [[Gedanken/Wer die Begriffe praegt — Sprache, Macht und die Haltung des Lernenden|Wer die Begriffe prägt — Sprache, Macht und die Haltung des Lernenden]]
 - [[Denker/Colin Crouch — Postdemokratie nach den Krisen|Colin Crouch — Postdemokratie nach den Krisen]]
 - [[Denker/Rutger Bregman — Ist der Mensch wirklich gut|Rutger Bregman — Ist der Mensch wirklich gut]]
+
+> [!note] Korrigiert
+> **25.12.2026:** Neu geschrieben und belegt. Hier stand, „Historiker und Politikwissenschaftler“ würfen Mausfeld eine verkürzte Eliten-Erzählung vor, etwa bei der Menschenrechtserklärung von 1789; dafür haben wir keinen Namen und keine Quelle gefunden, ebenso wenig für den „Ruf“, nach rechts anschlussfähig zu sein; den Einwand macht namentlich Tanjev Schultz. Der Vorwurf aus dem Umfeld der Skeptiker-Organisation GWUP war das Fazit eines YouTube-Kanals, das ihr Blog zitierte. Die Begriffe „Demokratie-Management“ und „kognitive Abwehrtechniken“ haben wir in seinen Vorträgen nicht gefunden, zerlegt werden bei ihm die Fakten und nicht die Empörung. Ein Buch *Der Schein des Wirklichen* (2024) führt die Deutsche Nationalbibliothek nicht. Der Kieler Vortrag wurde nicht über Nacht millionenfach geklickt, und der Heidelberger ist ein anderer Vortrag. Neu ist vor allem, was er selbst über Verschwörungstheorien, „Lügenpresse“ und die Neue Rechte sagt.
