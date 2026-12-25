@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*485 Notes — automatisch generiert · nach Thema sortiert*
+*486 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -413,6 +413,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Michael Sterner — Energiewende ist gelebter Patriotismus|Michael Sterner — Energiewende ist gelebter Patriotismus]] — Ein Energieprofessor erobert ein Wort zurück: Wer sein Land liebt, macht es unabhängig — von Öl, Gas und den Kriegen, die an ihnen hängen.
 - [[Zeitgeist/MONITOR — Abschiebungen vs. Fachkräfte|MONITOR — Abschiebungen vs. Fachkräfte]] — Zehn Jahre Bäcker, dann abgeschoben: Die Theorieprüfung fehlte, dazu alte Bagatellstrafen. MONITOR zeigt Betriebe, die Leute verlieren, die sie suchen, und einen Spurwechsel, den es kaum gibt.
 - [[Zeitgeist/MONITOR — Fleischindustrie Menschen als Ware|MONITOR — Wie die Fleischindustrie Menschen zur Ware macht]] — „Drei bestellen, zwei bezahlen“ – ein Mengenrabatt auf Menschen. MONITOR zeigt, wie die Fleischindustrie Arbeiter aus Indien bis Vietnam über Schulden an sich bindet.
+- [[Zeitgeist/Musa Deli — Kinder die fuer ihre Eltern entscheiden|Musa Deli — Kinder, die für ihre Eltern entscheiden]] — Ein Zwölfjähriger übersetzt dem Vater, was der Arzt sagt, und der Vater fragt: Ja oder nein? Musa Deli über Familien, die immer zurückgehen wollten, und was das Bleiben mit ihnen gemacht hat.
 - [[Zeitgeist/Norio — Kupferschiefer-Mine in der Lausitz|Norio — Vergessener DDR-Schatz: Neue Giga-Mine rettet Deutschlands Industrie?]] — Unter der Lausitz liegt Kupfer, das Deutschland unabhängiger machen könnte. Norio zeigt die Chance einer neuen Mine – und die Briefkastenfirmen hinter dem Unternehmen, das sie heben will.
 - [[Zeitgeist/Presseclub — Drohnen, Sprengstoff, Sabotage|Presseclub — Drohnen, Sprengstoff, Sabotage: Wie reagieren auf Russlands Angriffe?]] — Eine Drohne, die nicht zündete, und ein Wort, das beruhigt — wie Deutschland einen Angriff benennt, den es weder vollständig beweisen darf noch ernsthaft bestreiten kann.
 - [[Zeitgeist/rp26 — KI-Industriepolitik richtig gemacht|rp26 — KI-Industriepolitik richtig gemacht]] — Marktkonzentration, Fragilität, Subventionen — kein freier KI-Markt. „AI Directionism“ als Gegenmodell: die Anwendung lenken, nicht nur Infrastruktur bauen.

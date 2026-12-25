@@ -391,6 +391,9 @@ Was geschieht, wenn die Frauenfrage zur Prüfung wird, die man immer verfehlen k
 
 Neun Jahre später, nach einem islamistischen Anschlag auf den Berliner CSD, sagt Eren Güvercin fast dasselbe: Rechtsextreme und Islamisten erzählten dieselben Geschichten, „nur eben mit anderem Vokabular“. Muslime kämen nicht weiter, wenn sie nach jedem Anschlag sagten, das habe nichts mit dem Islam zu tun.
 
+### → [[Zeitgeist/Musa Deli — Kinder die fuer ihre Eltern entscheiden#Ja oder nein|Musa Deli — Kinder, die für ihre Eltern entscheiden]]
+Was aus „kannst du arbeiten“ ohne „kannst du Deutsch“ wurde, sieht man bei Musa Deli: Sein Vater arbeitete über vierzig Jahre bei Ford, und beim Arzt übersetzte der zwölfjährige Sohn. Die Versäumnisse sucht er in diesem Gespräch in Ämtern und Versorgung, von Religion ist kaum die Rede.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

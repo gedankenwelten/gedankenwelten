@@ -279,6 +279,9 @@ Jenny Günther wundert sich, woher im Osten der Wunsch nach der alten Familie ko
 
 Wuttig fordert für Obdachlose eine Wohnung ohne Bedingungen und nennt das Stichwort selbst, Housing First. Bei Harry Pfau in Stuttgart lief es andersherum, er trank längst nicht mehr, als er eine Wohnung bekam. In den bisherigen Studien behält eine Wohnung viel öfter, wer sie zuerst bekommt; beim Trinken zeigt sich kein klarer Unterschied. Pfau setzt den Akzent anders als sie. Zurück komme, wer begreife, „das sind nicht die anderen, sondern im Prinzip du selber“, und wer dann auch das Glück habe, dass ihm Leute helfen.
 
+### → [[Zeitgeist/Musa Deli — Kinder die fuer ihre Eltern entscheiden#Gäste haben sich zu benehmen|Musa Deli — Kinder, die für ihre Eltern entscheiden]]
+Auch in dieser Kindheit gab es einen einzigen Wasserplatz und eine Lehrerin, nur schlug sie. Das Jugendamt, zu dem Wuttig begleitet wurde, war für viele Familien um Musa Deli das Amt, das einem die Kinder nimmt, wenn man sich beschwert.
+
 ---
 
 ## Weiterdenken

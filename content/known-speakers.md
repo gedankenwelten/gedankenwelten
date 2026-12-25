@@ -15,6 +15,9 @@ tags: [meta]
 ## Gillian Forrester
 **Status:** ✓ Vollanalyse → [[DenkerVita/Gillian Forrester]]
 
+## Musa Deli
+**Status:** ✓ Vollanalyse → [[DenkerVita/Musa Deli]]
+
 ## Ramona Wuttig
 **Status:** ✓ Vollanalyse → [[DenkerVita/Ramona Wuttig]]
 

@@ -252,6 +252,9 @@ Der Sohn der Familie ist froh, ein Schüler wie alle andern zu sein. Eine Schule
 
 Im März 2022 sieht die Familie die Bilder aus Mariupol im Fernsehen. Hier erzählt eine Helferin, was aus der Stadt wurde, und von Geflohenen, die trotzdem zurückgekehrt sind.
 
+### → [[Zeitgeist/Musa Deli — Kinder die fuer ihre Eltern entscheiden#Beschriftete Türen|Musa Deli — Kinder, die für ihre Eltern entscheiden]]
+Deutsch lernen und sich mit Werten und Normen auseinandersetzen müsse jeder, sagt Musa Deli, Sohn eines Kölner Fordarbeiters aus der Türkei, „aber dabei sich nicht unsichtbar machen“. Raoaas Mütze stellt die Frage, wo das eine aufhört und das andere anfängt.
+
 ---
 
 ## Weiterdenken

@@ -408,6 +408,9 @@ Die historische Nahaufnahme zu de Wecks Satz über die Liberalkonservativen. Der
 
 Hier spricht Reichelt selbst über das bürgerliche Lager, nach dem Schmitt de Weck in Lüneburg fragt. Er wünscht sich, dass CDU und AfD miteinander reden und einen Weg finden, sich abzustimmen, und ist beim Koalieren „sehr, sehr skeptisch“.
 
+### → [[Zeitgeist/Musa Deli — Kinder die fuer ihre Eltern entscheiden#Wer das Problem braucht|Musa Deli — Kinder, die für ihre Eltern entscheiden]]
+Für Musa Deli ist das Migrationsproblem eine „Riesenressource“, weil Probleme mehr Zustimmung bringen als Lösungen. De Wecks verlierende Konservative sind ein Einwand dagegen, den wir hier danebenstellen; die beiden sprechen nicht miteinander.
+
 ---
 
 ## Weiterdenken

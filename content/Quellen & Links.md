@@ -6,6 +6,17 @@ tags:
   - links
 ---
 
+## Musa Deli — Kinder, die für ihre Eltern entscheiden (2026)
+
+| | |
+|---|---|
+| **Gespräch / Video** | [Migration: „Die Politik braucht das Problem, nicht die Lösung“](https://www.youtube.com/watch?v=0KmQ5_iN3do) (CORRECTIV im Gespräch, Anette Dowideit, 11.06.2026) |
+| **Buch** | [*Unsichtbare Mauern*](https://www.bonifatius-verlag.de/shop/unsichtbare-mauern/), Bonifatius 2026 |
+| **Studien** | [Shen u. a. 2022](https://doi.org/10.1037/amp0001035) · [Schulz u. a. 2013](https://doi.org/10.1026/0049-8637/a000087) (dolmetschende Kinder) |
+| **Notiz** | [[Zeitgeist/Musa Deli — Kinder die fuer ihre Eltern entscheiden]] |
+| **DenkerVita** | [[DenkerVita/Musa Deli]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Deli_Gastarbeiter_Seele_Transkript.txt` (Sprecher: `Deli_Gastarbeiter_Seele_Sprecher.txt`) |
+
 ## Ramona Wuttig — Aller Aufstieg ist schwer (2026)
 
 | | |

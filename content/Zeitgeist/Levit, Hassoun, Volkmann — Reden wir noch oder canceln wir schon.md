@@ -348,6 +348,9 @@ Volkmanns „moralischer Absolutheitsanspruch“ und Hassouns Einladung in die B
 
 Hübl deutet den Fall Thilo Mischke als Streit um Status und Codes und räumt später ein, er könne sich irren. Der Faktencheck trägt nach, was kritisiert wurde.
 
+### → [[Zeitgeist/Musa Deli — Kinder die fuer ihre Eltern entscheiden#Wer das Problem braucht|Musa Deli — Kinder, die für ihre Eltern entscheiden]]
+Die Gegenthese zu Volkmann kommt aus einem Kölner Gesundheitszentrum: Die Politik brauche das Problem und nicht die Lösung, sagt Musa Deli, und die Rede vom importierten Antisemitismus grenze aus. Unsere Note geht dabei nur ein Stück mit, denn eine Absicht belegt er nicht.
+
 ---
 
 ## Weiterdenken

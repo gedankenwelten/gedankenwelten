@@ -300,6 +300,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Paul Dans|Paul Dans]]** — Jurist, bis Sommer 2024 Direktor des Project 2025 (Heritage Foundation) und Mitherausgeber des *Mandate for Leadership*; „Personnel is policy“: Wer das Personal bestimmt, bestimmt die Politik
 
+**[[DenkerVita/Musa Deli|Musa Deli]]** — Sozialwissenschaftler und Sozialpsychologe (* 1982), leitet das Gesundheitszentrum für Migrantinnen und Migranten in Köln; über die Lebenslüge der Rückkehr und die Kinder, die für ihre Eltern entscheiden
+
 **[[DenkerVita/Tibor Derdak|Tibor Derdák]]** — Soziologe und Lehrer (*1961), Mitgründer und Direktor der Dr.-Ámbédkar-Schule in Miskolc; Abitur für Roma-Jugendliche, „Unterdrückte“ statt „Benachteiligte“, Schule als Kastensystem
 
 **[[DenkerVita/Yasuo Deguchi|Yasuo Deguchi]]** — Philosoph (*1962, Universität Kyoto), Ko-Vorsitzender des Kyoto Institute of Philosophy; „Self-as-We“: Niemand handelt allein, darum ist das Selbst ein Wir, zu dem das Ich gehört

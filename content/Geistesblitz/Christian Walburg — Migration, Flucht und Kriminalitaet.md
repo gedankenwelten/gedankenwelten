@@ -389,6 +389,9 @@ Zwei Lebensläufe aus dem Hamburger Jugendgericht neben Walburgs Befund: Einer w
 ### → [[Denker/Norbert Elias — Lessons in Sociology#Wer zuerst da war|Norbert Elias — Vergeht die Zeit, oder vergehen wir?]]
 Der Mann hinter Walburgs Schlusszitat. Die Studie über die Etablierten und die Außenseiter beruht auf einem einzigen Ort bei Leicester, und zwei Soziologen aus Elias' eigener Schule meinen, seine Theorie habe ihm den Blick auf die Daten getrübt. Was beim Lesen hängen bleibt: Die beiden Gruppen unterschieden sich vor allem darin, wie lange sie schon dort wohnten.
 
+### → [[Zeitgeist/Musa Deli — Kinder die fuer ihre Eltern entscheiden#Ein Waschbecken für das gute Leben|Musa Deli — Kinder, die für ihre Eltern entscheiden]]
+Wie sich der Satz „die gehen ja wieder“ von innen anhört, erzählt Musa Deli. Seine Eltern sagten ihn selbst, um die Enge auszuhalten, und er nennt ihn eine Lebenslüge und zugleich einen Schutz.
+
 ---
 
 ## Weiterdenken

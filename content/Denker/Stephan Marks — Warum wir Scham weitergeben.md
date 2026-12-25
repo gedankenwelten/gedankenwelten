@@ -265,6 +265,9 @@ Die Psychotherapeutin ordnet die Abwehr der Scham ganz ähnlich wie Marks: Schul
 
 Marks' Interviewte schwärmen von einem Blick, Lucie Kluge von einem Namen: „Der kannte uns alle beim Namen.“ Zwei Arten, sich gesehen zu fühlen, und beide halten dem Wissen um die Verbrechen stand.
 
+### → [[Zeitgeist/Musa Deli — Kinder die fuer ihre Eltern entscheiden#Das Butterbrot in der Tasche|Musa Deli — Kinder, die für ihre Eltern entscheiden]]
+Seine Mutter kochte ihm morgens Eier mit Gewürzen und Knoblauchwurst, und weil in der Pause alle hinsahen, ließ Musa Deli sein Brot in der Tasche. Neben Pecolas Löwenzahn gelegt, die Brücke ist unsere, sieht man noch einmal, wie schnell ein Kind lernt, sich für das Eigene zu schämen.
+
 ---
 
 ## Weiterdenken
