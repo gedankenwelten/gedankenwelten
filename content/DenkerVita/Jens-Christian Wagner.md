@@ -48,7 +48,7 @@ Verheiratet, zwei Töchter.
 
 - **Täter statt nur Opfer in den Blick nehmen.** Die NS-Verbrechen waren kein anonymer Apparat, sondern das Werk von Menschen mit Namen — Wissen um die Täterschaft ist Voraussetzung dafür, dass „so etwas nie wieder" mehr ist als eine Floskel.
 - **Die Lager waren mitten in der Gesellschaft, nicht am Rand.** Zwangsarbeit fand in Kleinstädten, Fabriken, vor aller Augen statt. Die Legende vom kollektiven Nichtwissen zerbricht an der Mikrogeschichte.
-- **Erinnerung ist kein Besitz, sondern Arbeit.** Gedenken muss jede Generation neu leisten; ein Mahnmal wirkt nur, solange die Gesellschaft den Text dahinter kennt.
+- **Auseinandersetzung statt Erinnern.** „Ich persönlich habe schon Probleme mit dem Begriff ‚Erinnern‘“, sagt er. Erinnern könne man sich nur an etwas, das man selbst erlebt hat. Wer es von 16-Jährigen einfordert, erreiche nichts oder löse Abwehr aus. Passender findet er „Auseinandersetzung“, selbstbestimmt und freiwillig ([MiGAZIN 2022](https://www.migazin.de/2022/01/21/interview-historiker-wagner-art-aufarbeitung/); ähnlich bei Jung & Naiv, [▶ 16:37](https://www.youtube.com/watch?v=6_5AxaCtGfI&t=997)).
 - **Geschichtsrevisionismus ist ein Angriff auf die Demokratie, nicht bloß auf die Geschichte.** Wer die NS-Erinnerung als „Schuldkult" diffamiert, will die demokratische Selbstverständigung selbst auflösen.
 - **„Die NS-Verbrechen verbieten es, stolz auf die deutsche Geschichte zu sein."** (2025) — Wagners Absage an jeden „unverkrampften" Nationalstolz, der über die Verbrechen hinweggehen will.
 
@@ -72,3 +72,6 @@ Diese Haltung hat einen Preis: Hassmails, Morddrohungen, pöbelnde Anrufe, und n
 ## Gedankenwelten-Notes
 
 - [[Jens-Christian Wagner — Buchenwald und deutsche Erinnerung]]
+
+> [!note] Korrigiert am 25.12.2026
+> Unter den Kernthesen stand „Erinnerung ist kein Besitz, sondern Arbeit“. Das hat Wagner, soweit wir sehen, nie gesagt; es war unser eigener Gedanke. Dem Wort „Erinnern“ misstraut er sogar. Jetzt steht dort, was er wirklich sagt, mit Beleg.
