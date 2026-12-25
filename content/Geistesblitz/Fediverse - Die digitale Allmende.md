@@ -262,7 +262,7 @@ Das Panorama erklärt, warum das Fediverse keine technische Nische ist: Im Absch
 
 ### → [[Francesca Bria — The Authoritarian Stack]]
 
-Bria und Wähner beschreiben komplementäre Ebenen desselben Problems: Bria kartografiert die institutionelle Architektur der Machtübernahme — Wähner erklärt soziologisch, warum dezentrale Alternativen strukturell unterlegen sind. Ihre Verbindung ist nicht nur diagnostisch: Bria hat als CTO Barcelonas gezeigt, dass demokratische Dateninfrastruktur möglich ist, wenn öffentliche Institutionen Träger werden. Wähner zieht die Grenze anders: Behörden sollen das offene Netz nutzen, tragen sollen es Vereine und NGOs, nicht der Staat. Beide landen bei derselben These: Technologische Souveränität ist keine Frage von Code, sondern von Macht und politischem Willen.
+Bria und Wähner beschreiben komplementäre Ebenen desselben Problems: Bria kartografiert die institutionelle Architektur der Machtübernahme — Wähner erklärt soziologisch, warum dezentrale Alternativen strukturell unterlegen sind. Ihre Verbindung ist nicht nur diagnostisch: Bria hat als CTO Barcelonas gezeigt, dass demokratische Dateninfrastruktur möglich ist, wenn öffentliche Institutionen Träger werden. Wähner zieht die Grenze anders: Behörden sollen das offene Netz nutzen, tragen sollen es Vereine und NGOs, nicht der Staat. Gemeinsam ist beiden, so unsere Lesart, dass sie die Lösung nicht in der Technik suchen, sondern darin, wer das Netz trägt.
 
 ### → [[Renee DiResta — Invisible Rulers]]
 
