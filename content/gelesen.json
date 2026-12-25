@@ -5,8 +5,8 @@
  "pfade": [
   {
    "pfad": "/DenkerVita/Hans-Maggi",
-   "leser": 237,
-   "aufrufe": 268
+   "leser": 239,
+   "aufrufe": 270
   },
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
@@ -129,17 +129,17 @@
    "aufrufe": 10
   },
   {
+   "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
+   "leser": 9,
+   "aufrufe": 10
+  },
+  {
    "pfad": "/Denker/Erich-Fromm-Psychoanalyse-des-Faschismus",
    "leser": 9,
    "aufrufe": 9
   },
   {
    "pfad": "/DenkerVita/Sascha-Chaimowicz",
-   "leser": 8,
-   "aufrufe": 9
-  },
-  {
-   "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
    "leser": 8,
    "aufrufe": 9
   },
@@ -310,23 +310,23 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 140,
-     "aufrufe": 159
+     "leser": 142,
+     "aufrufe": 161
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 42,
-     "aufrufe": 59
+     "leser": 41,
+     "aufrufe": 58
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 34,
-     "aufrufe": 36
+     "leser": 33,
+     "aufrufe": 35
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
-     "leser": 32,
-     "aufrufe": 35
+     "leser": 31,
+     "aufrufe": 34
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
@@ -384,6 +384,11 @@
      "aufrufe": 5
     },
     {
+     "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
+     "leser": 4,
+     "aufrufe": 5
+    },
+    {
      "pfad": "/Denker/Rainer-Mausfeld-Warum-schweigen-die-Lämmer",
      "leser": 3,
      "aufrufe": 6
@@ -400,11 +405,6 @@
     },
     {
      "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
-     "leser": 3,
-     "aufrufe": 4
-    },
-    {
-     "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
      "leser": 3,
      "aufrufe": 4
     },
@@ -544,11 +544,6 @@
      "aufrufe": 2
     },
     {
-     "pfad": "/Zeitgeist/Heiner-Flassbeck-Deutschlands-groesstes-Tabu",
-     "leser": 2,
-     "aufrufe": 2
-    },
-    {
      "pfad": "/Zeitgeist/MONITOR-Die-neue-Grundsicherung",
      "leser": 2,
      "aufrufe": 2
@@ -607,6 +602,11 @@
      "pfad": "/DenkerVita/Mae-Bengert",
      "leser": 1,
      "aufrufe": 2
+    },
+    {
+     "pfad": "/DenkerVita/Simone-Weil",
+     "leser": 1,
+     "aufrufe": 2
     }
    ]
   },
@@ -615,8 +615,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 237,
-     "aufrufe": 268
+     "leser": 239,
+     "aufrufe": 270
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -739,17 +739,17 @@
      "aufrufe": 10
     },
     {
+     "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
+     "leser": 9,
+     "aufrufe": 10
+    },
+    {
      "pfad": "/Denker/Erich-Fromm-Psychoanalyse-des-Faschismus",
      "leser": 9,
      "aufrufe": 9
     },
     {
      "pfad": "/DenkerVita/Sascha-Chaimowicz",
-     "leser": 8,
-     "aufrufe": 9
-    },
-    {
-     "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
      "leser": 8,
      "aufrufe": 9
     },
@@ -925,8 +925,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 356,
-     "aufrufe": 395
+     "leser": 358,
+     "aufrufe": 397
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -985,8 +985,8 @@
     },
     {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
-     "leser": 47,
-     "aufrufe": 66
+     "leser": 48,
+     "aufrufe": 67
     },
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
@@ -1230,8 +1230,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 356,
-     "aufrufe": 395
+     "leser": 358,
+     "aufrufe": 397
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1290,8 +1290,8 @@
     },
     {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
-     "leser": 47,
-     "aufrufe": 66
+     "leser": 48,
+     "aufrufe": 67
     },
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
@@ -1530,8 +1530,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 194,
-     "aufrufe": 194
+     "leser": 195,
+     "aufrufe": 195
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",

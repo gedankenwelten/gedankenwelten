@@ -14,7 +14,7 @@ status: offen
 konfidenz: 63%
 review-takt: 30-tage
 eroeffnet: 2026-07-06
-aktualisiert: 2026-12-20
+aktualisiert: 2026-12-25
 raetsel: "Was einer sagt, steht im Programm. Was er tut, steht im Amtsblatt."
 description: "Das GFF-Gutachten weist der AfD verfassungswidrige Ziele nach. Diese Spur beobachtet über Jahre, ob ihre Praxis das Urteil einlöst — dort, wo sie wirklich Macht hat."
 ---
@@ -42,14 +42,42 @@ description: "Das GFF-Gutachten weist der AfD verfassungswidrige Ziele nach. Die
 > wird für die Menschen etwas getan, für alle Menschen? Eine Langzeit-Spur, angelegt auf Jahre — solange
 > die AfD eine größere Rolle spielt.
 
-*Stand 20.12.2026 · unsere Einschätzung: 63 %, unverändert seit dem 08.09. · Seit dem 08.12. regiert in Sachsen-Anhalt
+*Stand 25.12.2026 · unsere Einschätzung: 63 %, unverändert seit dem 08.09. · Seit dem 08.12. regiert in Sachsen-Anhalt
 die erste AfD-geführte Landesregierung, die Probe auf Ebene 4 hat begonnen · Nachgetragen am 20.12.: der Justizminister
-und sein Staatssekretär · Was wir vermuten und woran wir merken, ob
+und sein Staatssekretär, am 25.12.: die Kündigung der Rundfunkverträge · Was wir vermuten und woran wir merken, ob
 wir falsch liegen, steht [[#Die These|unter dem Verlauf]].*
 
 ---
 
 ## Verlauf
+
+### 2026-12-25 — Nachtrag: Das Kabinett leitet die Kündigung der Rundfunkverträge ein (Konfidenz 63 % → 63 %)
+
+Dieser Eintrag ist kein Sweep. Er führt nur den Rundfunk fort, der am 13.12. noch ein Antrag der AfD-Fraktion war.
+
+**Befund (Ebene 4, Dimension C):** Am 16.12. forderte der Landtag die Landesregierung mit 43 zu 39 Stimmen auf, sieben
+Medienstaatsverträge zum 31. Dezember 2029 zu kündigen, mit den Stimmen von AfD und BSW
+([BR24, 16.12.](https://www.br.de/nachrichten/deutschland-welt/mit-stimmen-von-afd-und-bsw-landtag-in-sachsen-anhalt-fuer-kuendigung-der-rundfunkstaatsvertraege,VdyH7pu)).
+Am 22.12. fasste das Kabinett den Beschluss, und Siegmund beauftragte den Chef der Staatskanzlei *„mit der Einleitung der
+Kündigung“*. Gekündigt ist damit noch nichts: Die Staatskanzlei schreibt selbst, die *„eigentliche Unterschrift unter die
+Kündigung“* verzögere sich, weil zuerst ein Gesetz die Rechtssicherheit schaffen soll
+([Staatskanzlei, 22.12.](https://presse.sachsen-anhalt.de/not-rated/2026/12/22/ministerpraesident-siegmund-bringt-kuendigung-der-medienstaatsvertraege-auf-den-weg)).
+Der Entwurf soll bis Februar in den Landtag, das BSW hat nach Siegmunds Worten Zustimmung signalisiert
+([MDR, 23.12.](https://www.mdr.de/nachrichten/sachsen-anhalt/landespolitik/neue-regierung-kuendigung-staatsvertraege,landespressekonferenz-kabinett-100.html)).
+
+**Deutung:** Aus der Ankündigung ist ein Verfahren der Regierung geworden, das ist mehr als eine Rede. Unser Maßstab fragt aber,
+ob der Rundfunk am Ende der Kontrolle durch die AfD dient, statt die AfD zu kontrollieren. Das entscheidet sich an dem, was an die Stelle der Verträge treten soll, und dazu liegt kein Entwurf vor. Darum bleibt die Einschätzung bei 63 %.
+
+**Gegenbeobachtung (Pflicht):** Die Regierung hält sich bisher an den Weg, den die im April geänderte Landesverfassung
+verlangt: Sie fragt das Parlament, und sie nimmt dafür in Kauf, dass sie ihr Versprechen erst später einlöst. Einen
+Staatsvertrag zu kündigen steht einem Land zu. Die Staatskanzlei nennt den Schritt eine *„ausgestreckte Hand“* an die anderen Länder,
+und das BSW hat seine Stimmen an eine Kommission geknüpft, die klären soll, wie der Rundfunk verfassungskonform aussehen kann
+([BR24, 22.12.](https://www.br.de/nachrichten/deutschland-welt/sachsen-anhalt-afd-regierung-bringt-kuendigung-von-medienstaatsvertraegen-auf-weg,VeXQ6ro)).
+Dagegen steht, was der MDR sagt: Ein Konzept für einen Rundfunk nach den Vorgaben der Verfassung fehle weiterhin; gegen eine
+Kündigung will er juristisch vorgehen (MDR, ebd.).
+
+**Worauf wir schauen:** auf den Gesetzentwurf, auf die Besetzung der Kommission und darauf, wer den geplanten „Grundfunk“
+beaufsichtigen und bezahlen soll.
 
 ### 2026-12-20 — Nachtrag: der Justizminister und sein Staatssekretär (Konfidenz 63 % → 63 %)
 
@@ -818,7 +846,7 @@ Die typischen Schritte, gegen die jeder Befund dieser Spur geprüft wird:
 |---|---|---|---|
 | **1 — Schiedsrichter besetzen** | Gerichte, Wahlbehörden, Staatsanwaltschaften mit Loyalisten füllen oder lahmlegen | Ungarn (Verfassungsgericht 2010–13), Polen (Justizreform 2015–17) | Thüringen: Richterwahl blockiert, Zugriff auf VS-Kontrolle gefordert — **Vorstufe erkennbar**; 09/2026: Blockade unverändert, Übergangslösung aber **nicht** gerichtlich angegriffen |
 | **2 — Gegner delegitimieren** | Opposition und Zivilgesellschaft als Verräter/Agenten markieren, dann juristisch verfolgen | Türkei (nach 2016), Ungarn (NGO-Gesetze), USA (ICE/DOJ ab 2025) | Rhetorik massiv belegt (>220 GFF-Belege); 09/2026 **erster Maßnahmen-Befund**: Sonneberg schiebt „Demokratie leben!" aus dem Kontrollbereich des Jugendhilfeausschusses. Zugleich: dasselbe Instrument (Ausforschung, Förderentzug) wird von Union und Bundesregierung bedient — **Macht-Muster, nicht nur AfD-Muster** |
-| **3 — Medien gleichschalten** | Öffentlichen Rundfunk übernehmen, private Medien ökonomisch erdrosseln | Ungarn (MTVA), Polen (TVP) | Forderungen (ÖRR-Abschaffung) ja; Zugriff: noch keiner. 11/2026 Nein zum Digitalen Medien-Staatsvertrag (mit dem BSW), 12/2026 Antrag der Fraktion, die Rundfunkstaatsverträge zum 31.12.2029 zu kündigen |
+| **3 — Medien gleichschalten** | Öffentlichen Rundfunk übernehmen, private Medien ökonomisch erdrosseln | Ungarn (MTVA), Polen (TVP) | Forderungen (ÖRR-Abschaffung) ja; Zugriff: noch keiner. 11/2026 Nein zum Digitalen Medien-Staatsvertrag (mit dem BSW), 12/2026 fordert der Landtag (AfD und BSW) die Kündigung der Rundfunkstaatsverträge zum 31.12.2029, das Kabinett leitet sie ein; das Zustimmungsgesetz steht aus |
 | **4 — Spielregeln ändern** | Wahlrecht, Gerichtszuständigkeiten, Föderalismus zum eigenen Vorteil umbauen | Ungarn (Wahlrecht 2011), US-Gerrymandering | Keine Gelegenheit bisher |
 | **5 — Klassen schaffen** | Rechte nach Zugehörigkeit staffeln — Staatsbürgerschaft als Waffe | Indien (CAA/NRC), Trump-Dekret zum birthright citizenship | Programme ja (Ausbürgerung, selektive Förderung); Umsetzung: keine |
 
@@ -979,6 +1007,11 @@ Vier aus der taz fragen am Jahresende, ob die CDU-Fraktion bei AfD-Anträgen mit
 - [Spiegel, 15.12.2026](https://www.spiegel.de/politik/deutschland/afd-in-sachsen-anhalt-traeumte-siegmunds-justizminister-einst-vom-nationalen-sozialismus-a-cf37190a-4ec4-44c1-8338-5a3cea6d13af) · [Welt, 15.12.2026](https://www.welt.de/politik/deutschland/plus6b206c29f68742fe093ef594/afd-regierung-in-sachsen-anhalt-illegal-ist-mein-lieblingswort-vom-neonazi-aufmarsch-ins-justizminister-amt.html) — beide hinter der Bezahlschranke, nur Vorspann gelesen
 - [LTO, 08.12.2026 — das Kabinett](https://www.lto.de/recht/nachrichten/n/afd-sachsen-anhalt-kabinett-siegmund-minister-bennet-braemer) · [LTO, 11.12.2026 — Juristische Verbände in Sorge](https://www.lto.de/recht/nachrichten/n/sachsen-anhalt-afd-jusitzminister-braemer-dav-brak-drb-richterbund) · [SWP, 08.12.2026 — die Staatssekretäre](https://www.swp.de/politik/machtwechsel-in-sachsen-anhalt-ingenieurin-cdu-politiker-diplomat-die-staatssekretaere-der-afd-79833976.html)
 - [AfD Sachsen-Anhalt — Antworten auf die Wahlprüfsteine des Richterbunds](https://www.richterbund-sachsen-anhalt.de/fileadmin/Sachsen-Anhalt/Dokumente/AFD_Wahlpruefsteine.pdf) (am PDF gelesen) · [Volksstimme, 17.12.2026 — Rechtsausschuss am 13. Januar](https://www.volksstimme.de/sachsen-anhalt/so-reagieren-landespolitiker-auf-die-vergangenheit-des-neuen-justizministers-von-sachsen-anhalt-4375976)
+
+**Nachtrag 25.12.2026 (Rundfunk):**
+
+- [Staatskanzlei, 22.12.2026 — Einleitung der Kündigung](https://presse.sachsen-anhalt.de/not-rated/2026/12/22/ministerpraesident-siegmund-bringt-kuendigung-der-medienstaatsvertraege-auf-den-weg) · [MDR, 23.12.2026 — Kabinettspressekonferenz](https://www.mdr.de/nachrichten/sachsen-anhalt/landespolitik/neue-regierung-kuendigung-staatsvertraege,landespressekonferenz-kabinett-100.html) · [beck-aktuell, 22.12.2026 — Kündigung mit Gesetz absichern](https://www.beck-aktuell.de/heute-im-recht/rechtspolitik-gesetzgebung/siegmund-afd-sachsen-anhalt-medienstaatsvertraege-rundfunk-2026-12-22)
+- [BR24, 16.12.2026 — der Landtagsbeschluss](https://www.br.de/nachrichten/deutschland-welt/mit-stimmen-von-afd-und-bsw-landtag-in-sachsen-anhalt-fuer-kuendigung-der-rundfunkstaatsvertraege,VdyH7pu) · [BR24, 22.12.2026 — das Kabinett](https://www.br.de/nachrichten/deutschland-welt/sachsen-anhalt-afd-regierung-bringt-kuendigung-von-medienstaatsvertraegen-auf-weg,VeXQ6ro)
 
 > [!note] Für den nächsten Sweep (Takt 30 Tage, also ~08.10.2026)
 > Vier Termine stehen fest im Kalender, alle vier können die Konfidenz bewegen:
