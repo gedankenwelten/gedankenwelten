@@ -213,7 +213,7 @@ Die Frage nach dem "Groschen, der gefallen ist": Medien beginnen zu realisieren,
 
 ### → [[Zeitgeist/Jung und Naiv — 1 Jahr Kanzler Merz|Jung & Naiv — 1 Jahr Kanzler Merz]]
 
-Beide Notes ziehen dieselbe Schwarz-Rot-Jahresbilanz (AfD auf 27%, Merz verfehlt Versprechen), aber die GCA-Note benennt Empathiemangel als politisches Symptom am konkreten Fall der sterbenden Frau — was Herrmanns Diagnose "Merz weiß nicht, wie man führt" um die moralische Dimension ergänzt.
+Beide Notes ziehen dieselbe Schwarz-Rot-Jahresbilanz (AfD auf 27%, Merz verfehlt Versprechen), aber die GCA-Note benennt Empathiemangel als politisches Symptom am konkreten Fall der sterbenden Frau — was Ulrike Herrmanns Diagnose, dass Merz „tatsächlich überhaupt nicht weiß, wie man führt“ ([▶ 21:00](https://www.youtube.com/watch?v=ENfbE-kdnNM&t=1260)), um die moralische Dimension ergänzt.
 
 ### → [[Zeitgeist/taz Reingehen — ICE-Razzia Hyundai und ein Jahr Schwarz-Rot]]
 

@@ -41,8 +41,9 @@ VITA_DIR = GW / "DenkerVita"
 OUT_PATH = SCRIPT_DIR.parent / "data" / "sources.jsonl"
 
 # --- Markdown link regex -----------------------------------------------------
-# [text](url) — url may contain parens-free path; we stop at the first ')'.
-MD_LINK = re.compile(r"\[([^\]]+)\]\((https?://[^)\s]+)\)")
+# [text](url) — ein Klammerpaar in der Adresse gehört dazu, z. B. doi.org/10.1016/S0140-6736(03)12345-6 oder
+# Wikisource-Titel. Bis 25.12.2026 endete die Adresse an der ersten „)“, 121 Einträge waren abgeschnitten.
+MD_LINK = re.compile(r"\[([^\]]+)\]\((https?://(?:[^()\s]|\([^()\s]*\))+)\)")
 # Trailing prose after a link on a bullet line: "- [..](..) — description"
 DESC_AFTER = re.compile(r"\)\s*[—–-]\s*(.+?)\s*$")
 
@@ -76,7 +77,9 @@ def classify(url: str) -> str:
 def normalise_url(url: str) -> str:
     """Canonical form for dedup: drop tracking params + fragment, lowercase host,
     strip trailing slash. Keep YouTube ?v= and other meaningful query params."""
-    url = url.rstrip(".,;)\"'")  # strip trailing punctuation that leaked into the match
+    # Satzzeichen am Ende weg, eine schließende Klammer aber nur, wenn ihr die öffnende fehlt (…/wiki/Tirol_(Lied))
+    while url and (url[-1] in ".,;\"'" or (url[-1] == ")" and url.count(")") > url.count("("))):
+        url = url[:-1]
     s = urlsplit(url)
     host = s.netloc.lower()
     # youtu.be/<id> -> youtube watch
