@@ -44,12 +44,47 @@ description: "Das GFF-Gutachten weist der AfD verfassungswidrige Ziele nach. Die
 
 *Stand 25.12.2026 · unsere Einschätzung: 63 %, unverändert seit dem 08.09. · Seit dem 08.12. regiert in Sachsen-Anhalt
 die erste AfD-geführte Landesregierung, die Probe auf Ebene 4 hat begonnen · Nachgetragen am 20.12.: der Justizminister
-und sein Staatssekretär, am 25.12.: die Kündigung der Rundfunkverträge · Was wir vermuten und woran wir merken, ob
+und sein Staatssekretär, am 25.12.: die Kündigung der Rundfunkverträge
+und der Waffen-Erlass · Was wir vermuten und woran wir merken, ob
 wir falsch liegen, steht [[#Die These|unter dem Verlauf]].*
 
 ---
 
 ## Verlauf
+
+### 2026-12-25 — Nachtrag: Der Innenminister stoppt den Waffenentzug für AfD-Mitglieder (Konfidenz 63 % → 63 %)
+
+Auch dieser Eintrag ist kein Sweep. Er hält einen einzelnen Vorgang fest, der in dieselbe Kabinettswoche fällt.
+
+**Befund (Ebene 4, Dimension C):** Am 22.12. gab Innenminister Matthias Büttner (AfD) bekannt, dass die Waffenbehörden im Land die laufenden
+Verfahren gegen Mitglieder und Unterstützer der AfD ruhen lassen sollen. Es geht nach seinen Angaben um rund hundert Fälle
+([ZDF, 23.12.](https://www.zdfheute.de/politik/deutschland/afd-waffenerlaubnis-sachsen-anhalt-100.html)). Der Erlass gilt, bis sein Haus
+geprüft hat, ob der Verfassungsschutz den AfD-Landesverband weiter als gesichert rechtsextremistisch einstuft; das Ergebnis kündigt er
+bis spätestens Anfang Februar an ([MDR, 23.12.](https://www.mdr.de/nachrichten/sachsen-anhalt/landespolitik/neue-regierung-kuendigung-staatsvertraege,landespressekonferenz-kabinett-100.html)).
+Er wolle die Betroffenen *„ein Stück weit entlasten“* ([n-tv, 22.12.](https://www.n-tv.de/politik/Sachsen-Anhalt-setzt-Waffenverfahren-gegen-AfD-Mitglieder-aus-id31672625.html)).
+
+Sechs Tage vorher stand es anders auf dem Papier. In der Antwort auf eine Kleine Anfrage der Linken schrieb dasselbe Ministerium,
+eine Mitgliedschaft im AfD-Landesverband begründe *„grundsätzlich die gesetzliche Vermutung der Unzuverlässigkeit“*
+([Drs. 9/209](https://padoka.landtag.sachsen-anhalt.de/files/drs/wp9/drs/d0209dak.pdf)). Es berief sich auf das
+Oberverwaltungsgericht, das im August in drei Fällen den Entzug der Erlaubnis rechtskräftig bestätigt hatte
+([OVG, 10.08.](https://ovg.sachsen-anhalt.de/fileadmin/tsa_rssinclude/oberverwaltungsgericht_10_08_2026_pressemitteilung_keine-waffen-fuer-mitglieder-und-unterstuetzer-von-vereinigungen-die-bestrebungen-verfolgen-die-sich-gegen-die-verfassungsmaessige-ordnung-richten-ob.pdf)).
+
+**Deutung:** Hier trifft ein Minister eine Anordnung, die Mitgliedern seiner eigenen Partei nützt, und er begründet sie mit einer
+Prüfung, über die er selbst entscheidet. Das ist mehr als eine Ankündigung. Die Gerichte hatten sich zudem nicht einfach auf die
+Einstufung verlassen, sie werteten das Material selbst aus; und die Waffenbehörden müssen laut dem Waffenrechtler Markus Eisenbarth
+eigenständig prüfen (ZDF, ebd.). Ob daraus ein Eingriff in die Institutionen wird, zeigt sich am Ende der Prüfung: Kommt eine
+begründete neue Bewertung, oder verschwindet die Einstufung, weil die Partei jetzt das Haus führt? Bis dahin lassen wir
+die Einschätzung bei 63 %.
+
+**Gegenbeobachtung (Pflicht):** Der Erlass setzt aus, er hebt nichts auf, und er ist befristet. Rechtskräftige Urteile
+sind, soweit bekannt, nicht angetastet. Wer eine Einstufung überprüft, kann gute Gründe haben, bis dahin niemandem die Erlaubnis zu
+nehmen. Auch vor dem Regierungswechsel hatten mehrere Kreise noch kein förmliches Verfahren eingeleitet, etwa aus Personalmangel
+([MDR, 19.12.](https://www.mdr.de/nachrichten/sachsen-anhalt/landespolitik/update-afd-waffen-gericht-erlaubnis-waffenentzug,landesregierung-verfassungsschutz-oberverwaltungsgericht-100.html)).
+Der Staatsrechtler Markus Ogorek hält es für möglich, dass der Verfassungsschutz die Tatsachen bisher falsch bewertet hat. Er nennt es aber
+*„rechtsstaatlich besonders heikel“*, dass der Minister über die eigene Partei befindet
+([MDR, 24.12.](https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/staatsrechtler,afd-neubewertung-100.html)).
+
+**Was wir nicht gesehen haben:** den Wortlaut des Erlasses. Wir kennen ihn nur aus Büttners Pressekonferenz und den Berichten darüber.
 
 ### 2026-12-25 — Nachtrag: Das Kabinett leitet die Kündigung der Rundfunkverträge ein (Konfidenz 63 % → 63 %)
 
@@ -1007,6 +1042,11 @@ Vier aus der taz fragen am Jahresende, ob die CDU-Fraktion bei AfD-Anträgen mit
 - [Spiegel, 15.12.2026](https://www.spiegel.de/politik/deutschland/afd-in-sachsen-anhalt-traeumte-siegmunds-justizminister-einst-vom-nationalen-sozialismus-a-cf37190a-4ec4-44c1-8338-5a3cea6d13af) · [Welt, 15.12.2026](https://www.welt.de/politik/deutschland/plus6b206c29f68742fe093ef594/afd-regierung-in-sachsen-anhalt-illegal-ist-mein-lieblingswort-vom-neonazi-aufmarsch-ins-justizminister-amt.html) — beide hinter der Bezahlschranke, nur Vorspann gelesen
 - [LTO, 08.12.2026 — das Kabinett](https://www.lto.de/recht/nachrichten/n/afd-sachsen-anhalt-kabinett-siegmund-minister-bennet-braemer) · [LTO, 11.12.2026 — Juristische Verbände in Sorge](https://www.lto.de/recht/nachrichten/n/sachsen-anhalt-afd-jusitzminister-braemer-dav-brak-drb-richterbund) · [SWP, 08.12.2026 — die Staatssekretäre](https://www.swp.de/politik/machtwechsel-in-sachsen-anhalt-ingenieurin-cdu-politiker-diplomat-die-staatssekretaere-der-afd-79833976.html)
 - [AfD Sachsen-Anhalt — Antworten auf die Wahlprüfsteine des Richterbunds](https://www.richterbund-sachsen-anhalt.de/fileadmin/Sachsen-Anhalt/Dokumente/AFD_Wahlpruefsteine.pdf) (am PDF gelesen) · [Volksstimme, 17.12.2026 — Rechtsausschuss am 13. Januar](https://www.volksstimme.de/sachsen-anhalt/so-reagieren-landespolitiker-auf-die-vergangenheit-des-neuen-justizministers-von-sachsen-anhalt-4375976)
+
+**Nachtrag 25.12.2026 (Waffen-Erlass):**
+
+- [ZDF, 23.12.2026 — Büttner legt den Entzug auf Eis](https://www.zdfheute.de/politik/deutschland/afd-waffenerlaubnis-sachsen-anhalt-100.html) · [n-tv, 22.12.2026](https://www.n-tv.de/politik/Sachsen-Anhalt-setzt-Waffenverfahren-gegen-AfD-Mitglieder-aus-id31672625.html) · [MDR, 24.12.2026 — Staatsrechtler zum Interessenkonflikt](https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/staatsrechtler,afd-neubewertung-100.html)
+- [Landtag, Drs. 9/209 — Antwort des Innenministeriums, 16.12.2026](https://padoka.landtag.sachsen-anhalt.de/files/drs/wp9/drs/d0209dak.pdf) · [OVG Sachsen-Anhalt, 10.08.2026 — Pressemitteilung zu den Beschlüssen vom 07.08.](https://ovg.sachsen-anhalt.de/fileadmin/tsa_rssinclude/oberverwaltungsgericht_10_08_2026_pressemitteilung_keine-waffen-fuer-mitglieder-und-unterstuetzer-von-vereinigungen-die-bestrebungen-verfolgen-die-sich-gegen-die-verfassungsmaessige-ordnung-richten-ob.pdf) · [MDR, 19.12.2026 — wie die Kreise vorgehen](https://www.mdr.de/nachrichten/sachsen-anhalt/landespolitik/update-afd-waffen-gericht-erlaubnis-waffenentzug,landesregierung-verfassungsschutz-oberverwaltungsgericht-100.html)
 
 **Nachtrag 25.12.2026 (Rundfunk):**
 
