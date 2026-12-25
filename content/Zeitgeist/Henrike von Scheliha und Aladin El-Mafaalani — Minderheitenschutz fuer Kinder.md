@@ -343,6 +343,10 @@ Simon Schnetzer wünscht sich einen Jugend-Zukunftsrat im Kanzleramt, der die Po
 
 Wenn ein Verfassungsgericht für jemanden da sei, dann für die, die politisch nichts zu sagen haben, sagt Susanne Baer über den Klimabeschluss. Von Scheliha will, dass die Jungen gehört werden, bevor es ein Gericht braucht.
 
+### → [[Zeitgeist/Frauke Brosius-Gersdorf — Generationengerechtigkeit im Grundgesetz#Drei Gründe, und ein Wort, das fehlt|Frauke Brosius-Gersdorf — Steht Generationengerechtigkeit im Grundgesetz?]]
+
+Auch Frauke Brosius-Gersdorf trägt den Klimabeschluss über das Klima hinaus, zu Schulden und Rente. Sie leitet daraus ab, welche Politik gerecht wäre. Von Scheliha lässt das Ergebnis offen und will den Jungen einen Platz im Verfahren geben.
+
 ---
 
 ## Weiterdenken

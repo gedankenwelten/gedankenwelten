@@ -310,6 +310,10 @@ Im November saß Misik selbst als Gast auf dem Podium. Er sei kein Freund von Pa
 
 Was ein Verbot bewirken kann und was nicht, steht dort mit Forschung und Gegenstimmen, samt dem Stand der Arbeitsgruppe von Bund und Ländern.
 
+### → [[Zeitgeist/Frauke Brosius-Gersdorf — Generationengerechtigkeit im Grundgesetz#Der Satz aus Karlsruhe|Frauke Brosius-Gersdorf — Steht Generationengerechtigkeit im Grundgesetz?]]
+
+Baer erzählt, warum das Gericht die Freiheit in die Zeit stellte. Frauke Brosius-Gersdorf will den Gedanken auf Schulden und Rente anwenden. Wie zurückhaltend eine Kammer desselben Senats im Januar 2026 bei der Rente war, steht dort daneben.
+
 ---
 
 ## Weiterdenken

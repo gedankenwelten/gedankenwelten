@@ -382,6 +382,9 @@ Wie der Staat das „Notwendige“ ausrechnet, das Schmitt hier für getan hält
 
 El-Mafaalanis These, 1975 vom anderen Ende her gesagt: Größere Gleichheit, so der Soziologe Norbert Elias, bedeute „größere Zurückhaltung auf allen Seiten“. Er zählte sich zu denen, die sie wollen. Gemessen hat das unseres Wissens niemand so, wie er es behauptet.
 
+### → [[Zeitgeist/Frauke Brosius-Gersdorf — Generationengerechtigkeit im Grundgesetz#Was dagegen spricht|Frauke Brosius-Gersdorf — Steht Generationengerechtigkeit im Grundgesetz?]]
+
+Schmitts Frage, ob man für den Klimaschutz in der Verfassung und zugleich gegen die Schuldenbremse sein kann, bekommt dort eine Antwort von einer Verfassungsrechtlerin: Für sie folgt beides aus demselben Gebot. Dagegen steht Göpels Kriterium, die Unumkehrbarkeit.
 
 ---
 

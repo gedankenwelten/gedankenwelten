@@ -6,6 +6,16 @@ tags:
   - links
 ---
 
+## Frauke Brosius-Gersdorf — Generationengerechtigkeit im Grundgesetz (2026)
+
+| | |
+|---|---|
+| **Vortrag** | [Generationengerechtigkeit](https://www.uni-potsdam.de/fileadmin/projects/lehrstuhl-brosius-gersdorf/Dokumente/Aktuelles/Vortrag_Generationengerechtigkeit_Juristische_Gesellschaft_Dresden.pdf) (Dresdner Juristische Gesellschaft, 10.11.2026, Manuskript, 10 S.) |
+| **Video** | [„Wir brauchen eine Politik der Vernunft“](https://www.youtube.com/watch?v=geC8BGD8oeM) (IM/PULS 2026, Kanal Bündnis 90/Die Grünen, 03.06.2026, 16 Min.) |
+| **Notiz** | [[Zeitgeist/Frauke Brosius-Gersdorf — Generationengerechtigkeit im Grundgesetz]] |
+| **DenkerVita** | [[DenkerVita/Frauke Brosius-Gersdorf]] |
+| **Transkript** | `Gedankenwelten/Transkripte/BrosiusGersdorf_Politik_der_Vernunft_Transkript.txt` |
+
 ## Omer Bartov — Völkermord verhindern (2026)
 
 | | |

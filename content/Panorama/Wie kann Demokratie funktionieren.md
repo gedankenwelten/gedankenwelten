@@ -272,6 +272,7 @@ Wie neutral müssen die sein, die zwischen Staat und Bürger stehen? Das Recht s
 - **[[Gesine Schwan — Macht NEU DENKEN#Demokratische Kultur als Fundament — nicht nur Institutionen|Gesine Schwan]]:** Jede institutionelle Vorkehrung lässt sich missbrauchen; es schützt am Ende nur der Geist, in dem man sie hält.
 - **[[Denker/Hartmut Rosa — Warum uns die Energie ausgeht#Regel ist nicht Regel|Hartmut Rosa]]:** Eine Regel ist Teil der Situation und nicht alles, was in ihr zählt; Spielräume brauchen Vertrauen, am Arbeitsplatz müssten sie demokratisch ausgehandelt werden. Eine Studentin hielt ihm entgegen, dass sich vielleicht nur die Mächtigen Spielraum wünschen.
 - **[[Denker/Jens Hacke — Carl Schmitt revisited#Das Manual|Jens Hacke]]:** Schmitts Buch von 1932 zeigt, wie man eine Verfassung legal beseitigt, und damit auch, was eine wehrhafte bräuchte. Demokratie müsse aber mehr sein als ihre Institutionen: Sie müsse Hoffnung machen.
+- **[[Zeitgeist/Frauke Brosius-Gersdorf — Generationengerechtigkeit im Grundgesetz#Drei Gründe, und ein Wort, das fehlt|Frauke Brosius-Gersdorf]]:** Herrschaft der Mehrheit ist Herrschaft auf Zeit; ein Parlament darf dem nächsten nicht den Spielraum nehmen. Daraus und aus dem Klimabeschluss folgert sie ein Gebot der Generationengerechtigkeit auch für Schulden und Rente. Karlsruhe hat das für die Rente bisher nicht übernommen.
 
 <details><summary>Weitere Stimmen (26)</summary>
 
@@ -430,6 +431,7 @@ Eine dritte Achse ist die Sperrklausel. Unter ihr zählt eine Stimme nichts. In 
 
 | Datum | Note | Vertieft |
 |---|---|---|
+| 25.12.2026 | [[Zeitgeist/Frauke Brosius-Gersdorf — Generationengerechtigkeit im Grundgesetz#Ein Satz für die Enkel, oder eine Stimme?\|Frauke Brosius-Gersdorf — Steht Generationengerechtigkeit im Grundgesetz?]] | Wie schützen Institutionen die Demokratie vor Willkür: Ein Satz für die Enkel, oder eine Stimme? (Drs. 16/3399, Rath & Benner 2021, BVerfG 26.01.2026) · Stimme Brosius-Gersdorf |
 | 25.12.2026 | [[Denker/Rutger Bregman — Ist der Mensch wirklich gut#Muss man mit dem Schurken rechnen?\|Rutger Bregman — Ist der Mensch wirklich gut?]] | Wie schützen Institutionen die Demokratie vor Willkür: Muss man mit dem Schurken rechnen? (Hume, *Federalist* Nr. 51, Frey 1997, Falk & Kosfeld 2006, Ziegelmeyer u. a. 2012) |
 | 25.12.2026 | [[ARTE — Habermas, Philosoph und Europaeer#Reden am Tisch alle gleich?\|ARTE — Habermas, Philosoph und Europäer]] | Was braucht Demokratie von ihren Bürgern: Reden am Tisch alle gleich? (Karpowitz u. a. 2012, Gerber u. a. 2016) · Stimme Habermas |
 | 24.12.2026 | [[Zeitgeist/Presseclub — Was wird aus unseren Jobs#Was wiegt eine Stimme, wenn niemand die Arbeit braucht?\|Presseclub — Was wird aus unseren Jobs?]] | Was braucht Demokratie von ihren Bürgern: Hängt politische Macht an der Arbeit? (Dahlum u. a. 2019, Ross 2015, Haber & Menaldo 2011) · Stimme Bennhold |

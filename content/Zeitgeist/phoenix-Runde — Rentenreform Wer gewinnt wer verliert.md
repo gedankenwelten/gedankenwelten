@@ -205,6 +205,10 @@ Hebt die Verteilungsfrage Lohn gegen Kapital aus dem Rentensystem heraus: Die La
 
 Von der Scham, die Vollath hier anspricht, erzählt in [[MONITOR — Die neue Grundsicherung#Was der Ton anrichtet|MONITOR — Die neue Grundsicherung]] eine Mutter aus dem Supermarkt. Sie bezieht die Leistung für Erwerbsfähige, hier geht es um die im Alter.
 
+### → [[Zeitgeist/Frauke Brosius-Gersdorf — Generationengerechtigkeit im Grundgesetz#Dieselbe Grenze, zweimal|Frauke Brosius-Gersdorf — Steht Generationengerechtigkeit im Grundgesetz?]]
+
+Die Verfassungsrechtlerin prüft dieselben Vorschläge der Kommission daran, ob sie zwischen den Jahrgängen gerecht verteilen. Vollaths Einwand, dass Arme kürzer leben, kommt in dieser Rechnung nicht vor.
+
 ---
 
 ## Weiterdenken

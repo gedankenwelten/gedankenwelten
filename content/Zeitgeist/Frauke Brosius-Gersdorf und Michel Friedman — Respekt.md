@@ -405,6 +405,10 @@ Der Sommer, von dem Brosius-Gersdorf hier erzählt, von der anderen Seite: Julia
 
 Susanne Baer trennt den Antrag vom Urteil: Das Signal zähle, unabhängig davon, was vor Gericht passiert. Brosius-Gersdorfs Sorge, ein Scheitern stärke die AfD, bleibt dort unbeantwortet.
 
+### → [[Zeitgeist/Frauke Brosius-Gersdorf — Generationengerechtigkeit im Grundgesetz#Wofür sie auf die Straße ginge|Frauke Brosius-Gersdorf — Steht Generationengerechtigkeit im Grundgesetz?]]
+
+Was sie hier „Zukunftsvergessenheit der Politik“ nennt, hatte sie fünf Wochen zuvor in Dresden juristisch ausgeführt: als Frage, ob das Grundgesetz künftige Generationen auch bei Schulden und Rente schützt.
+
 ---
 
 ## Weiterdenken

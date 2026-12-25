@@ -142,6 +142,10 @@ phoenixRunde Reformen 2026 als politische Kontroverse in Echtzeit — die Argume
 
 Der jüngste Akt (29.06.2026): Die Rentenkommission macht aus der Kapitalmarkt-Erzählung erstmals einen gesetzlichen Pflicht-Baustein nach schwedischem AP7-Vorbild. Damit wird der Panorama-Befund „Kapitaldeckung löst nichts, sie verschiebt" zur konkreten Reform-Entscheidung — und die Streitrunde spielt genau die hier kartierten Achsen durch (Umlage vs. Kapital, Einzahlerbasis, verdeckte Armut).
 
+### → [[Zeitgeist/Frauke Brosius-Gersdorf — Generationengerechtigkeit im Grundgesetz|Frauke Brosius-Gersdorf — Steht Generationengerechtigkeit im Grundgesetz?]]
+
+Schuldet der Staat jeder Generation dasselbe Verhältnis von Beitrag und Rente? Die Verfassungsrechtlerin Frauke Brosius-Gersdorf leitet das aus dem Umlageverfahren ab. Das Bundesverfassungsgericht hat im Januar 2026 eine Beschwerde gegen das Rentenpaket nicht angenommen.
+
 ## Notes
 
 | Note | Schwerpunkt |

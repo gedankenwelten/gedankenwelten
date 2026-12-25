@@ -40,11 +40,11 @@ Die Gedankenwelten (luc)
 >
 > Digitale Souveränität ist das Recht, die Systeme zu gestalten, die uns gestalten. Lacina Koné baut dafür an Afrikas digitalem Markt und fragt Europa, ob es mitbauen will.
 
-> **25.12.** — [[Zeitgeist/Tilo Jung — Voelkerrecht Schmoelkerrecht|Tilo Jung — Völkerrecht, Schmölkerrecht]]
+> **25.12.** — [[Zeitgeist/Frauke Brosius-Gersdorf — Generationengerechtigkeit im Grundgesetz|Frauke Brosius-Gersdorf — Steht Generationengerechtigkeit im Grundgesetz?]]
 >
-> Wann heißt ein Angriff Verbrechen und wann komplex? Tilo Jung legt Sätze deutscher Regierungen nebeneinander. Wir haben die Protokolle dazu gelesen, auch die Zeile danach.
+> 2021 hat Karlsruhe die Freiheit in die Zeit gestellt. Frauke Brosius-Gersdorf will den Gedanken auf Schulden und Rente anwenden. Wie weit trägt ein Satz, der für das Klima geschrieben wurde?
 
-> → *60 weitere in* [[Zeitgeist]]
+> → *61 weitere in* [[Zeitgeist]]
 
 ### Denker
 

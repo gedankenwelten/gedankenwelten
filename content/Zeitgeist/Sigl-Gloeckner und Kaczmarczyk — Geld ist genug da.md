@@ -387,6 +387,10 @@ Kaczmarczyks *De-Risking* hat bei Silke Stremlau Gesichter: ausländische Infras
 
 Sigl-Glöckners Einwand gegen die Jobgarantie, daneben eine frühe Befürworterin: Sadie Alexander verlangte 1945 Arbeit für alle, als Schutz der Schwarzen vor der Angst der Weißen. Die Nachbesprechung erzählt, was ein Versuch in Österreich ergeben hat.
 
+### → [[Zeitgeist/Frauke Brosius-Gersdorf — Generationengerechtigkeit im Grundgesetz#Erben die Enkel nur die Schulden?|Frauke Brosius-Gersdorf — Steht Generationengerechtigkeit im Grundgesetz?]]
+
+Sigl-Glöckner stört, dass Generationengerechtigkeit immer mit Sparen gleichgesetzt wird. Dort steht die juristische Fassung des Sparens, samt der Frage, was die Enkel außer den Schulden noch erben.
+
 ---
 
 ## Weiterdenken
