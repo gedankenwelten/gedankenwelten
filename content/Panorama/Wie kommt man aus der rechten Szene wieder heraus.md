@@ -58,7 +58,7 @@ Einen dritten Weg hinein gibt es, über den die Ausstiegsforschung selten sprich
 - **[[Marcant und Eichi — Ausstieg aus der Neonazi-Szene#Bomberjacke statt Weltbild|Eichi]]:** Politik hat ihn nie interessiert, er wollte „die Jungs nicht enttäuschen“ — und besteht doch darauf: „Ich hatte die Wahl.“
 - **[[StreitClub — Extremismus und der Schutz der Demokratie#Drittes Instrument Entzauberung — und Friedmans vierte Idee|Matthias Quent]]:** „Hätte mir jemand eine Böhse-Onkelz-CD gegeben, wäre ich damals vielleicht auch Nazi geworden“ — Radikalisierung hängt an Angeboten und Zufall, nicht am Charakter.
 - **[[Marcant — Ausstieg aus der rechten Szene#Trendrechts — Radikalisierung ohne Überzeugung|Felix]]:** Über Freunde und TikTok hinein, „ich war Trend rechts“ — Nachahmung von Vorbildern, die cool wirken.
-- **[[Marcant — Ausstieg aus der rechten Szene#Der Algorithmus als Radikalisierungsmaschine|Marcant]]:** Der Feed konditioniert Angst; Felix hasste Ausländer, ohne je eine schlechte Erfahrung mit einem gemacht zu haben.
+- **[[Marcant — Ausstieg aus der rechten Szene#Der Algorithmus als Radikalisierungsmaschine|Marcant]]:** Der Feed macht Angst; Felix hasste Ausländer, ohne je eine schlechte Erfahrung mit einem gemacht zu haben.
 - **[[Matthias Quent und Maja Goepel — Extremismus NEU DENKEN#Ohnmacht als Kernmechanismus — Fromms vier Reaktionsmuster|Quent und Göpel]]:** Ohnmacht ist der Kern — wer nichts bewirken kann, tritt nach unten.
 - **[[Leonie Heims und Tim Stark — Who the fck is Agartha#Der Witz, der keiner ist Gruppenidentität statt Glauben|Heims und Stark]]:** Die Meme-Szene hält kein Glaube zusammen, sondern eine Geheimsprache „von jungen Männern für junge Männer“.
 - **[[Sternstunde Philosophie — Droht ein neuer Faschismus#Lifestyle-Faschismus Active Clubs, Körperkult, Schwiegersohn-Optik|Damir Skenderovic]]:** Rechtsextremismus hing immer an Jugendkulturen; neu ist nur die Verpackung.
@@ -74,7 +74,7 @@ Einen dritten Weg hinein gibt es, über den die Ausstiegsforschung selten sprich
 - **[[Julie Pagis — Psychologie der charismatischen Kontrolle#Fernando Der „rote Prophet" und die biographische Sackgasse|Julie Pagis]]** (übertragbar, Sekte): Hineingezogen wird, wer in einer „biographischen Sackgasse“ steckt — „zufriedene Menschen lassen sich nicht unterwerfen“.
 - **[[Leonie Heims und Tim Stark — Who the fck is Agartha#Die entpolitisierte Zwischenzeit Call of Duty als Erstkontakt|Tim Stark]]:** Die Popkultur hat die Anschlussstelle gebaut, ohne es zu wollen.
 - **[[Hartwin Maas — Bildung NEU DENKEN#Social Media-Falle Algorithmus, Mainstream & Empathieverlust|Hartwin Maas]]:** Der Algorithmus belohnt Polarisierung, und Jugendlichen fehlt das Werkzeug, das zu durchschauen.
-- **[[Marcant — Ausstieg aus der rechten Szene#Wie viel hat der Feed getan?|Felix]]** (Nachbesprechung): Heute ist sein Feed „ganz normal“ — der Feed folgt dem Nutzer mindestens so sehr wie umgekehrt; hineingebracht haben ihn zuerst Freunde.
+- **[[Marcant — Ausstieg aus der rechten Szene#Wie viel hat der Feed getan?|Felix]]** (Nachbesprechung): Heute ist sein Feed „ganz normal“ — angefangen hat es mit Freunden, den größeren Anteil gibt er selbst TikTok; ob der Feed zog oder folgte, bleibt offen.
 
 - **[[Benneckenstein und Wichmann — Zwischen Hass und Ausstieg#Ost, West und die Nazis, die ihre Ruhe haben|Felix Benneckenstein]]** (Siedler): Fast sein ganzes altes Umfeld wohne heute mit anderen Neonazis in Gemeinden und habe dort seine Ruhe.
 </details>
