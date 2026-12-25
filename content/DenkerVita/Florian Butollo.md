@@ -88,6 +88,7 @@ Er widerspricht aber auch dem eigenen Lager. Die gewerkschaftliche Linke habe im
 - [[DenkerVita/Oliver Nachtwey|Oliver Nachtwey]] — Gemeinsam gaben sie 2018 Marx heraus. Nachtwey beschrieb die *Abstiegsgesellschaft*, in der die Rolltreppe für viele nach unten fährt. Butollo sagt heute, die einseitige Abstiegserzählung teile er nicht, weil Beschäftigte an Marktmacht gewonnen hätten. Einen Namen nennt er dabei nicht, die Gegenüberstellung ist unsere.
 - [[DenkerVita/Simon Schaupp|Simon Schaupp]] — Zwei Arbeitssoziologen, die in Betriebe gehen. Schaupp fand Beschäftigte, die von Algorithmen gesteuert und entwertet werden, und nennt das kybernetische Proletarisierung. Butollo suchte unter anderem genau das und fand vor allem Personalmangel. Kürzer arbeiten wollen beide.
 - [[DenkerVita/Teresa Bücker|Teresa Bücker]] — Bücker denkt die Zeit vom Haushalt her, Butollo vom Betrieb. Beide kommen darauf, dass Technik Ansprüche erhöht statt Zeit freizugeben, und beide wollen die Erwerbsarbeit kürzen, damit die Sorgearbeit gerechter verteilt werden kann.
+- [[DenkerVita/Fabian Braesemann|Fabian Braesemann]] — Der Ökonom und der Soziologe trauen den großen Jobprognosen nicht. Braesemann hofft mit Ole Teutloff, dass KI einen Teil der Leute ersetzt, die durch die Alterung fehlen. Butollo hält sie dafür in Industrie und Logistik für einen „Tropfen auf dem heißen Stein“.
 
 ## Gedankenwelten-Notes
 - [[Florian Butollo — Das knappe Gut Arbeit]]

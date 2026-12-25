@@ -2,6 +2,7 @@
 title: "NANO Talk — Arbeiten wir zu wenig oder völlig falsch?"
 description: "Macht KI die Arbeit leichter oder nur schneller? Sorgearbeit zählt jedenfalls keine Statistik. Eine Runde über Arbeitszeit, die halbe Demokratie im Betrieb und Faschismus als Kapitulation vor der Sorge."
 aktualisiert: 2026-05-15
+raetsel: "Ein Bein, gebrochen in der Bronzezeit und verheilt. Wer trug das Wasser?"
 date: 15.05.2026
 tags:
   - zeitgeist
@@ -33,6 +34,9 @@ aliases:
 **Prompt:** Käthe Kollwitz expressionist social realism, charcoal: working people with strong hands — one caring for a child, one at a machine, one tending a garden. The dignity of labour and unpaid care side by side.
 
 </details>
+
+> [!abstract] Worum es geht
+> Macht KI die Arbeit leichter oder nur schneller? Der Ökonom Fabian Braesemann, die Philosophin Eva von Redecker und der Soziologe Simon Schaupp sind sich darüber nicht einig. Während in Deutschland gefordert wird, mehr zu arbeiten, fragen sie, welche Arbeit überhaupt gezählt wird. Kochen, Pflegen und Trösten kommen in kaum einer Rechnung vor. Es geht um kürzere Arbeitszeit, um Betriebe, in denen niemand seinen Chef wählt, und am Ende um die Frage, was aus einer Gesellschaft wird, die sich das Kümmern nicht mehr zutraut.
 
 Quelle: [Arbeiten wir zu wenig – oder völlig falsch? | NANO Talk](https://www.youtube.com/watch?v=PCPoI5vGb6s) (3sat, 2026)
 
@@ -121,7 +125,7 @@ In der Donut-Ökonomie (Kate Raworth) wäre Arbeit nicht länger Selbstzweck. Es
 
 Redecker präzisiert das ökologische Argument: Es gibt eine *„dritte Arbeit"* — die Arbeit der Natur selbst. Ökologische Kreisläufe, Selbstregulation, Wiederherstellungsprozesse. Diese werden in ökonomischen Debatten nicht als Arbeit gesehen, sondern als Bestand, den man schonen oder verbrauchen kann. Das ist die blinde Stelle: *„Zu verstehen, wie viel Zeit schafft oder kostet unsere Arbeit [die natürliche Arbeit] — das ist eine ganz wichtige Perspektive."*
 
-Braesemann stimmt der Analyse zu, bleibt aber bei konkreten Schritten: Das Elterngeldmodell im Vergleich zu Island zeige, dass gezielte Institutionengestaltung funktioniert. An dieser Stelle kommen alle drei zur selben Schlussfolgerung: Nicht das Ausmaß der Arbeit ist das Problem, sondern ihre Verteilung, Sichtbarkeit und Bewertung.
+Braesemann hält am Donut für wichtig, dass er Wirtschaft und Ökologie zusammendenkt [▶ 51:17](https://www.youtube.com/watch?v=PCPoI5vGb6s&t=3077). Wer weiteres Wachstum wolle, müsse es von der ökologischen Belastung entkoppeln, auch wenn das nicht perfekt gelinge. Dann kehrt er zu den kleinen Schritten zurück: Island scheine das Elterngeld anders geregelt zu haben als Deutschland, und die Ergebnisse seien andere. Einer Reform des Elterngelds stimmt Redecker zu. Ob kleine Schritte genügen, wo Schaupp den großen Umbau im Betrieb verlangt, bleibt in der Runde offen.
 
 ---
 
@@ -195,7 +199,7 @@ Das ist kein Sentimentalismus. Es ist eine politische Herleitung: Wer Sorgearbei
 > Schaupps Satz, Technik habe noch nie zu weniger Arbeit geführt, stand hier als „bestätigt“. Die Studie, auf die wir uns beriefen, zeigt für die Zeit seit 1870 das Gegenteil, und unser Link führte zu einem ganz anderen Aufsatz. Einordnung, Verbindung zu Marx und die Frage am Ende sind neu gefasst.
 
 > [!note] Noch einmal korrigiert am 25.12.2026
-> Dass Berufe mit viel KI mehr Arbeit bedeuten, stand hier als „bestätigt“, mit einem Link, der zu einem ganz anderen Bericht führte. Es gibt Studien dafür und eine große dagegen. Die Zahl der BBC ist jetzt richtig zugeordnet. Außerdem standen zwei Gedanken Eva von Redeckers bei Fabian Braesemann: dass mehr Zeit eine politische Entscheidung braucht und dass es den Algorithmus hinter ChatGPT seit 2017 gibt.
+> Dass Berufe mit viel KI mehr Arbeit bedeuten, stand hier als „bestätigt“, mit einem Link, der zu einem ganz anderen Bericht führte. Es gibt Studien dafür und eine große dagegen. Die Zahl der BBC ist jetzt richtig zugeordnet. Außerdem standen zwei Gedanken Eva von Redeckers bei Fabian Braesemann: dass mehr Zeit eine politische Entscheidung braucht und dass es den Algorithmus hinter ChatGPT seit 2017 gibt. Und beim Thema Demokratie hieß es, alle drei kämen zur selben Schlussfolgerung. Das gibt das Gespräch nicht her.
 
 ---
 

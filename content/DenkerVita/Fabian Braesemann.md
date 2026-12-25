@@ -1,8 +1,10 @@
 ---
 title: Fabian Braesemann — DenkerVita
-description: "Mit Jobbörsen- und Lohndaten misst Fabian Braesemann am Oxford Internet Institute, wen KI tatsächlich trifft: oft eher Programmierer und Designer als die körperliche Routinearbeit."
+description: "Wen trifft die KI bei der Arbeit? Der Ökonom Fabian Braesemann zählte mit Kollegen an drei Millionen Ausschreibungen nach. Diesmal gerät der Schreibtisch unter Druck, und Umschulen greift ihm zu kurz."
 date: 2026-05-15
 aktualisiert: 2026-05-15
+modernisiert: 2026-12-25
+raetsel: "Die Maschine kam nicht zum Pflug. Sie setzte sich an den Schreibtisch."
 tags: [denker-vita, wirtschaft, ki, arbeit, oxford, deutschland]
 ---
 
@@ -21,66 +23,81 @@ tags: [denker-vita, wirtschaft, ki, arbeit, oxford, deutschland]
 ## Biographischer Snapshot
 
 > [!info] Wer spricht?
-> Dr. Fabian Braesemann ist ein Ökonom und Datenanalyst, der die Schnittstelle von KI, Arbeitsmärkten und digitaler Transformation untersucht. Er arbeitet am Oxford Internet Institute und kombiniert großangelegte empirische Datenanalyse mit komplexitätswissenschaftlichem Denken — nicht ideologisch, sondern faktengestützt. Er nutzt selbst KI-Agenten für seine Arbeitsmarktforschung und versteht deshalb die Chancen *und* Grenzen dieser Technologien aus eigenem Arbeiten.
+> Dr. Fabian Braesemann ist Ökonom und Datenanalyst am Oxford Internet Institute und forscht dort zu KI und Arbeit. Er wertet große Datenmengen aus, um zu sehen, wie neue Technik den Arbeitsmarkt, das Wohnen oder die Gründung von Firmen verändert. Im [[Zeitgeist/NANO Talk — Arbeiten wir zu wenig oder voellig falsch|NANO Talk]] erzählt er, dass ein Vorhaben, das er schon vor Jahren geplant hatte, erst mit KI-Agenten möglich wurde ([▶ 1:54](https://www.youtube.com/watch?v=PCPoI5vGb6s&t=114)).
 
 ## Biografie
 
-Fabian Braesemann studierte Wirtschaftswissenschaften in Berlin, Warschau und Wien. Er promovierte an der Universität für Bodenkultur Wien und arbeitet heute als **Departmental Research Lecturer in AI & Work** am Oxford Internet Institute der University of Oxford.
+Fabian Braesemann studierte Wirtschaftswissenschaften in Berlin, Warschau und Wien und promovierte an der **Wirtschaftsuniversität Wien** ([Complexity Science Hub](https://csh.ac.at/fabian-braesemann/)). Seit 2017 arbeitet er am Oxford Internet Institute der Universität Oxford, erst als Data Scientist, dann als wissenschaftlicher Mitarbeiter, seit Juli 2022 als **Departmental Research Lecturer in AI & Work** ([Institutsseite](https://www.oii.ox.ac.uk/people/profiles/fabian-braesemann/)). Dazu gehört er dem Complexity Science Hub in Wien und dem Einstein Center Digital Future in Berlin an.
 
-Parallel ist er **Associate Faculty Member** am Complexity Science Hub Wien und **Associated Researcher** am Einstein Center Digital Future (Berlin). Seine Laufbahn ist geprägt von der Überzeugung, dass komplexe Systeme nur mit Datengewinnen verstanden werden können — nicht durch politische oder moralische Erzählungen.
+In Oxford leitet er die *Science of Startups Initiative*, die herausfinden will, warum manche jungen Firmen Erfolg haben und andere nicht. Außerdem ist er Mitgründer und Geschäftsführer der DWG Datenwissenschaftlichen Gesellschaft Berlin. Sie entwickelt aus dieser Forschung ein Persönlichkeitsquiz für Gründerinnen und Gründer, das 2025 den European AI Innovation Award bekam; vergeben wird er von der Arbeitsgemeinschaft der Selbstständigen in der SPD ([OII, 16.12.2025](https://www.oii.ox.ac.uk/news-events/oii-researcher-dr-fabian-braesemann-wins-european-ai-innovation-award/)).
+
+Komplexe Systeme zu verstehen hält er für entscheidend, um die großen Probleme der Gegenwart zu lösen. Die Wissenschaft solle dieses Denken stärker in Politik und Öffentlichkeit tragen, heißt es in seinem Profil am Complexity Science Hub.
 
 ## Bücher & Publikationen
 
-| Titel | Jahr | Beschreibung |
+Ein Buch haben wir nicht gefunden. Er veröffentlicht in Fachzeitschriften, meist mit anderen zusammen.
+
+| Titel | Jahr | Worum es geht |
 |---|---|---|
-| [Complexity Economics, Network Science & Labour Markets](https://www.genialokal.de/Suche/?q=Braesemann+complexity) | 2019+ | Akademische Publikationen zu komplexen ökonomischen Systemen und deren Auswirkungen auf Arbeitsmärkte |
-| [KI & Arbeit: Empirische Perspektiven](https://www.genialokal.de/Suche/?q=Braesemann+AI+work) | 2023+ | Laufende Forschung zur empirischen Wirkung von KI auf Jobqualität, Lohnentwicklung und Neuqualifizierung |
-| Working Papers (Oxford Internet Institute) | laufend | Datengestützte Analysen zu Startup-Ökosystemen, Plattformökonomie und Arbeitsmarktdynamiken |
+| [Resilienz statt Reskilling: Wie KI den Arbeitsmarkt verändert und wie wir darauf reagieren müssen](https://doi.org/10.2478/wd-2025-0184) | 2025 | Mit Ole Teutloff, *Wirtschaftsdienst*. Warum Umschulungen zu kurz greifen. Auf Deutsch, [frei lesbar](https://www.wirtschaftsdienst.eu/inhalt/jahr/2025/heft/10/beitrag/resilienz-statt-reskilling-wie-ki-den-arbeitsmarkt-veraendert-und-wie-wir-darauf-reagieren-muessen.html) |
+| [Wohnungskrise: Systemische Wohnungspolitik](https://doi.org/10.2478/wd-2025-0196) | 2025 | *Wirtschaftsdienst*. Der Wohnungsmarkt als System, das man an den richtigen Hebeln bewegen muss |
+| [Winners and losers of generative AI](https://doi.org/10.1016/j.jebo.2024.106845) | 2025 | Mit Teutloff, Einsiedler, Kässi, Mishkin und del Rio-Chanona. Was ChatGPT mit der Nachfrage nach Freiberuflern machte ([freie Fassung](https://discovery.ucl.ac.uk/id/eprint/10204198/)) |
+| [Who uses general-purpose AI?](https://doi.org/10.1007/s12525-025-00853-0) | 2026 | Mit Gerling und Teubner. Befragung von 344 frühen Nutzern von ChatGPT |
+| [The impact of founder personalities on startup success](https://doi.org/10.1038/s41598-023-41980-y) | 2023 | Mit McCarthy, Gong, Stephany, Rizoiu und Kern. Welche Rolle die Persönlichkeit beim Gründen spielt |
+| [The global polarisation of remote work](https://doi.org/10.1371/journal.pone.0274630) | 2022 | Mit Stephany, Teutloff, Kässi, Graham und Lehdonvirta. Wohin die Fernarbeit wirklich geht |
 
 ## Empfehlenswerte Videos & Vorträge
 
-- [Fabian Braesemann on AI and Labour Markets](https://www.youtube.com/results?search_query=Fabian+Braesemann+AI+labour) — Vorträge und Interviews zum Schnittpunkt KI und Arbeit
-- NANO Talk (3sat) — Zu Arbeitsmarktfragen und KI-Integration (mit anderen Sprechern)
+- [Wir müssen mehr arbeiten – stimmt das wirklich?](https://www.youtube.com/watch?v=PCPoI5vGb6s) — NANO Talk, 3sat 2026 (zuerst „Arbeiten wir zu wenig – oder völlig falsch?“), mit Eva von Redecker und Simon Schaupp. *(Anlass dieser Vita.)*
+- [Startup-Ökosysteme](https://www.youtube.com/watch?v=mqScXiCIm8g) — Vortrag in Heilbronn, Dezember 2025, auf Deutsch
+- [Why the Future of Work is not Remote](https://www.youtube.com/watch?v=8tTuYJAcNiA) — Vortrag bei der Startupnight Berlin 2022, auf Englisch
+- [The impact of founder personalities on startup success](https://www.youtube.com/watch?v=3QmYBtrFhtw) — Oxford Internet Institute, 2024, auf Englisch
 
 ## Kernthesen
 
-1. **KI ersetzt Jobs differenziert nach Qualifizierung** — nicht „alle Jobs verschwinden", sondern hochqualifizierte Tätigkeiten (Coding, Design, Content) sind stärker betroffen als körperliche Routinearbeit (die schon längst teilautomatisiert ist).
+1. **Diesmal trifft es den Schreibtisch.** Im Zentrum des Umbruchs stünden nicht mehr zuerst Fabrikarbeit und Routine, schreiben Teutloff und Braesemann, sondern hochqualifizierte Büroberufe, die als sicher galten: Schriftsteller, Übersetzer, aber auch Programmierer und Wissenschaftler. Betroffen heißt dabei noch nicht ersetzt. Ob eine Stelle verschwindet oder sich nur verändert, sage diese Messung nicht. *(Beleg: [Wirtschaftsdienst 10/2025](https://www.wirtschaftsdienst.eu/inhalt/jahr/2025/heft/10/beitrag/resilienz-statt-reskilling-wie-ki-den-arbeitsmarkt-veraendert-und-wie-wir-darauf-reagieren-muessen.html))*
 
-2. **Empirie schlägt Angst** — Die öffentliche Debatte wird von Apokalyptik dominiert; Braesemann arbeitet mit echten Daten (Jobbörsen, Lohnstatistiken, Jobwechsel), die ein differenzierteres Bild zeigen als Worst-Case-Szenarien.
+2. **KI schafft Gewinner und Verlierer.** Die Studie wertet über drei Millionen Ausschreibungen einer Plattform für Freiberufler aus, von Januar 2021 bis September 2023. Nach dem Start von ChatGPT fiel die Nachfrage beim Schreiben und Übersetzen um 20 bis 50 Prozent gegenüber dem erwartbaren Verlauf, vor allem bei kurzen Aufträgen. Aufträge für maschinelles Lernen nahmen um 24 Prozent zu, die für KI-Chatbots verdreifachten sich fast. Wo KI die Arbeit eher ergänzt als ersetzt, wurden insgesamt allerdings weniger Anfänger gesucht. Löhne misst die Studie nicht, und ob sich das auf feste Stellen übertragen lässt, ist offen; die Autoren erwarten es, nur langsamer. *(Beleg: [Teutloff u. a. 2025](https://doi.org/10.1016/j.jebo.2024.106845), Einzelstudie)*
 
-3. **Neuqualifizierung ist möglich, aber teuer** — Der Staat muss massiv in Umschulung investieren; das ist kein technisches, sondern ein politisch-ökonomisches Problem.
+3. **Resilienz statt Umschulung.** Welche Fähigkeiten in fünf oder zehn Jahren gefragt sind, wisse niemand. „Wenn wir also Buchhalter zu Finanzberatern umschulen und KI auch diese Jobs ersetzt, dann haben wir nichts gewonnen.“ Teutloff und Braesemann setzen auf drei Dinge: Grundfähigkeiten wie kritisches Denken und Lernfähigkeit, leichtere Wechsel zwischen den Branchen und ein verlässliches Einkommen, während sich jemand neu orientiert. In der Studie hatten sie mit ihren Mitautoren noch Umschulungsprogramme verlangt, auch dort schon mit Betonung der Grundlagen. *(Beleg: [Wirtschaftsdienst 10/2025](https://www.wirtschaftsdienst.eu/inhalt/jahr/2025/heft/10/beitrag/resilienz-statt-reskilling-wie-ki-den-arbeitsmarkt-veraendert-und-wie-wir-darauf-reagieren-muessen.html))*
 
-4. **Komplexitätswissenschaft besser als klassische Ökonomie** — Gleichgewichtsmodelle verstehen Übergangsprozesse nicht; Netzwerkanalysen und Agent-Based Modelling sind aussagekräftiger.
+4. **Der Arbeitsmarkt ist ein komplexes System.** KI wirke nie allein, sondern zusammen mit Alterung, Klimawandel und Migration; ihren Anteil sauber herauszurechnen, sei „schlicht unmöglich“. Im NANO Talk folgt daraus sein Misstrauen gegen die eine große Stellschraube, auch gegen eine allgemeine Arbeitszeitverkürzung. Er will „kleinere, maßgeschneiderte Interventionen“ an verschiedenen Stellen, etwa ein anders geregeltes Elterngeld nach dem Beispiel Islands. *(Beleg: [Wirtschaftsdienst 10/2025](https://www.wirtschaftsdienst.eu/inhalt/jahr/2025/heft/10/beitrag/resilienz-statt-reskilling-wie-ki-den-arbeitsmarkt-veraendert-und-wie-wir-darauf-reagieren-muessen.html); [▶ 46:25](https://www.youtube.com/watch?v=PCPoI5vGb6s&t=2785) und [▶ 51:50](https://www.youtube.com/watch?v=PCPoI5vGb6s&t=3110) im NANO Talk)*
 
-5. **KI-Agenten sind auch für ihn Werkzeug, nicht Lösung** — Er nutzt sie für seine Datenanalysen, weiß aber um ihre Grenzen und Halluzinationen; Wissenschaft bleibt menschliches Urteilsvermögen.
+5. **Kein Epochenbruch, aber Regeln braucht es.** Die KI beschleunige eine Digitalisierung, die seit Jahrzehnten läuft. Zwischen Untergang und goldenem Zeitalter liege die Wahrheit „irgendwo in der Mitte“. Kontrolliert und reguliert werden müsse sie trotzdem, im Sinne der Menschen und der Demokratie. Sich an den Rand zu stellen, während in den USA und in China Wissen und Daten monopolisiert werden, hält er für keine Antwort. *(Beleg: [▶ 8:15](https://www.youtube.com/watch?v=PCPoI5vGb6s&t=495), [▶ 18:53](https://www.youtube.com/watch?v=PCPoI5vGb6s&t=1133) und [▶ 23:30](https://www.youtube.com/watch?v=PCPoI5vGb6s&t=1410) im NANO Talk)*
+
+6. **Fernarbeit bringt die Arbeit nicht aufs Land.** Über eine Plattform kann theoretisch jeder von überall arbeiten. In den Daten ziehen aber die großen Städte die Aufträge an sich, viele Länder des Globalen Südens kommen kaum vor, und gut bezahlt wird, wer gefragte Fähigkeiten hat. *(Beleg: [Braesemann u. a. 2022](https://doi.org/10.1371/journal.pone.0274630), Einzelstudie, Zusammenfassung gelesen)*
+
+7. **Den einen Gründertyp gibt es nicht.** In einem Datensatz von gut 21.000 Start-ups fanden die Autoren sechs Persönlichkeitstypen. Größere Teams mit verschiedenen Charakteren hatten häufiger Erfolg. Aus dieser Forschung entsteht das Quiz seiner eigenen Firma. *(Beleg: [McCarthy u. a. 2023](https://doi.org/10.1038/s41598-023-41980-y), Einzelstudie, Zusammenfassung gelesen)*
 
 ## Politische Einordnung
 
-Keine starre ideologische Verankerung erkennbar. Braesemann vertritt eine pragmatische, datengestützte Position: Die Fragen sind nicht „KI: gut oder böse", sondern „Wie steuern wir Übergänge? Wer trägt Umschulungskosten? Wie schützen wir Arbeitnehmer strukturell?" — klassisch linke Fragen, aber mit akademischer Sachlichkeit.
+In einem Lager verortet er sich in den Texten, die wir gelesen haben, nicht. Seine Vorschläge mischen Markt und Staat. Für den Arbeitsmarkt wirbt er mit Teutloff für „Flexicurity“, also beweglichere Arbeitsmärkte bei verlässlicher sozialer Sicherung. Dazu zählen die beiden auch Anreize für unternehmerisches Risiko und einen flexiblen Renteneintritt. Gegen die Wohnungsnot schlägt er einen Handel mit Zertifikaten vor, der Luxusneubau verteuert und günstige Mietwohnungen fördert. Eine solche Politik komme „ohne strikte Verbote“ aus und überlasse das Feld doch nicht „den auf Gewinnmaximierung ausgerichteten Marktkräften“ ([Wirtschaftsdienst 11/2025](https://doi.org/10.2478/wd-2025-0196)).
 
 ## Verbindungen zu anderen Denkern
 
-- [[DenkerVita/Simon Schaupp]] — Im NANO Talk saßen sie am selben Tisch, und ihr Streit ist einer der Maßstäbe. Schaupp sieht Arbeiter, die die Algorithmen trainieren, die sie ersetzen, und will die Arbeitszeit insgesamt verkürzen; Braesemann misst mit Jobbörsen- und Lohndaten, wen es tatsächlich trifft, und setzt auf kleinere, zugeschnittene Eingriffe nach dem Muster des Elterngelds.
-- [[DenkerVita/Eva von Redecker]] — Die dritte Stimme derselben Runde: „Man muss an allen Schrauben drehen." Redecker zählt drei Arten von Arbeit, Erwerb, Sorge und die Eigenarbeit der Natur, und sagt, der Kapitalismus zähle nur die erste. Jobbörsen und Lohnstatistiken zählen ebenfalls nur die erste; was KI an Sorgearbeit verschiebt, taucht in Braesemanns Daten nicht auf, und genau dorthin richtet Redecker den Blick.
-- [[DenkerVita/Joan Kinyua]] — Braesemanns Daten zeigen, wessen Arbeit die KI übernimmt. Kinyua zeigt die Arbeit, die sie erst möglich macht: Annotatorinnen in Nairobi, die für ein, zwei Dollar die Stunde Trainingsdaten beschriften. „KI ist keine Magie. Es sind Menschen." Zur Arbeitsmarktfrage gehören beide Seiten.
-- [[DenkerVita/Carsten Jung]] — Braesemann hofft im NANO Talk, dass KI Zeit freisetzt, etwa für die Patienten im Krankenhaus, und will sie im Sinne der Menschen reguliert sehen. Dass Wissen und Daten dabei monopolisiert werden, sieht auch er. Jungs Hauptfrage schließt dort an: Wem fallen die Gewinne zu? Er will, dass der Staat die Richtung der KI lenkt, über das, was er einkauft, und über eine Beteiligung an den Erträgen.
-- [[DenkerVita/Jan-Keno Janssen]] — Beide schauen auf dieselbe Berufsgruppe und lesen sie verschieden. Janssen rechnet Nvidias Produktivitätsversprechen nach und findet, dass es vor allem Softwareentwickler erfasst, die mit KI am meisten anfangen können. Braesemann zählt dieselben Programmierer zu denen, deren Tätigkeiten am stärksten betroffen sind; was dort als Gewinn gemessen wird, kann hier als verlorene Stelle auftauchen.
-- [[DenkerVita/Ken Ono]] — Onos Satz, Wissen sei billig geworden, ist Braesemanns Befund aus der Sicht eines Mathematikers: Ersetzbar wird zuerst, wer von reinem Fachwissen lebt, nicht die körperliche Routinearbeit. Ono sucht den menschlichen Wert in der guten Frage, Braesemann bleibt bei der Frage, wer die Umschulung bezahlt.
-- [[DenkerVita/Heiner Flassbeck]] — Flassbecks Lohnstückkostenregel sagt, Löhne sollen mit der Produktivität plus Inflationsziel steigen. Hebt KI die Produktivität, wäre das sein Maßstab dafür, was bei den Beschäftigten ankommen soll; Braesemann rechnet nicht von der Gesamtwirtschaft her, sondern von Netzwerken und einzelnen Übergängen.
+- [[DenkerVita/Simon Schaupp|Simon Schaupp]] — Im NANO Talk streiten sie über das Mittel: Schaupp will kürzere Arbeitszeit für alle, Braesemann viele kleine Eingriffe. In der Sorge liegen sie näher beieinander, als es am Tisch wirkt. Wer durch Maschinen ersetzbar wird, verhandelt schlechter, sagt Schaupp ([▶ 55:19](https://www.youtube.com/watch?v=PCPoI5vGb6s&t=3319)). Fast dasselbe steht in Braesemanns Aufsatz mit Teutloff: Ersetzt die KI Arbeitskraft, sinke die Verhandlungsmacht der Beschäftigten.
+- [[DenkerVita/Eva von Redecker|Eva von Redecker]] — Als er die Wahrheit in der Mitte sucht, widerspricht sie: In der kritischen Theorie glaube man, dass die Wahrheit „einen Zeitkern hat“ ([▶ 19:45](https://www.youtube.com/watch?v=PCPoI5vGb6s&t=1185)). Bei der Sorgearbeit wollen beide mehr Zeit für sie. Er hofft, dass die KI Zeit freimacht, wenn sie Verwaltungsarbeit übernimmt. Sie glaubt nicht, dass Sorge von selbst aufgewertet wird, und verlangt, die Zeit aus der Lohnarbeit zu befreien ([▶ 38:15](https://www.youtube.com/watch?v=PCPoI5vGb6s&t=2295)).
+- [[DenkerVita/Enzo Weber|Enzo Weber]] — Zwei Ökonomen mit derselben Ausgangslage: Niemand weiß, was die KI in ein paar Jahren kann. Weber will darum auch Weiterbildung ohne festes Ziel, Braesemann setzt auf Grundfähigkeiten. Beide sagen, dass Beweglichkeit Sicherheit braucht. Weber macht sie am Kündigungsschutz fest, Braesemann und Teutloff am Einkommen zwischen zwei Stellen.
+- [[DenkerVita/Florian Butollo|Florian Butollo]] — Beide misstrauen den Prognosen über verschwundene Jobs, und beide sehen, dass die Alterung den Betrieben die Leute nimmt. Braesemann und Teutloff hoffen, dass KI die Lücke füllen hilft. Butollo nennt sie dafür in Industrie und Logistik einen „Tropfen auf dem heißen Stein“ und fragt, welche Arbeit man sein lassen kann.
+- [[DenkerVita/Joan Kinyua|Joan Kinyua]] — Auch sie arbeitete über eine Plattform, am anderen Ende. Braesemanns Studien zählen, wer dort noch Aufträge bekommt. Kinyua erzählt, wie es ist, auf sie zu warten: bis zu zwanzig Stunden am Tag bereit, um wenigstens zwanzig Dollar in der Woche zu verdienen, mit Arbeit, die KI erst möglich macht.
+- [[DenkerVita/Carsten Jung|Carsten Jung]] — Beide wollen die KI nicht sich selbst überlassen. Braesemann verlangt Regeln im Sinne der Menschen und sieht, dass Wissen und Daten monopolisiert werden. Jungs Hauptfrage schließt dort an: Wem fallen die Gewinne zu? Er will, dass der Staat die Richtung der KI lenkt, über das, was er einkauft, und über eine Beteiligung an den Erträgen.
+- [[DenkerVita/Jan-Keno Janssen|Jan-Keno Janssen]] — Beide schauen auf die Softwareentwickler. Janssen rechnet Nvidias Produktivitätsversprechen nach und findet, dass es nur diese eine Berufsgruppe erfasst, die mit KI am meisten anfangen kann. In der Studie von Braesemann und seinen Kollegen zeigt sich, dass auch dort nicht alle gewinnen: Maschinelles Lernen und Chatbots waren gefragter, Aufträge rund um JavaScript, HTML und CSS gingen zurück.
+- [[DenkerVita/Ken Ono|Ken Ono]] — Der Mathematiker sagt, Wissen sei billig geworden, und sucht den Wert des Menschen in der guten Frage. Braesemann und Teutloff kommen vom Arbeitsmarkt her in dieselbe Gegend: kritisches Denken und die Fähigkeit zu lernen statt der nächsten Fertigkeit, die wieder veraltet.
 
 ## Gedankenwelten-Notes
 
-- [[Spuren/Faehigkeit-vor-Wirkung-wie-schnell-die-KI-in-der-Welt-ankommt|Fähigkeit vor Wirkung]] — die Spur zum Abstand zwischen KI-Fähigkeit und messbarer Wirkung; seine Arbeitsmarktdaten sind ein Kandidat für ihre Messreihen
-- [[Zeitgeist/NANO Talk — Arbeiten wir zu wenig oder voellig falsch]]
+- [[Zeitgeist/NANO Talk — Arbeiten wir zu wenig oder voellig falsch|NANO Talk — Arbeiten wir zu wenig oder völlig falsch?]]
+- [[Spuren/Faehigkeit-vor-Wirkung-wie-schnell-die-KI-in-der-Welt-ankommt|Fähigkeit vor Wirkung]] — die Spur zum Abstand zwischen dem, was KI kann, und dem, was man davon in der Wirtschaft misst; die Freelancer-Studie passt in ihre Arbeitsmarktreihe
 
 ---
 
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte
-> - Wenn KI Hochqualifizierte schneller ersetzt als Routinearbeiter — *widerspricht das nicht der Hoffnung auf Upskilling durch Bildung?*
-> - Braesemann nutzt KI selbst für seine Forschung — *trägt das nicht zu seiner optimistischen Sicht bei, oder rückt es ihn näher an die Wahrheit?*
-> - Was verstehen wir als „Arbeitsmarkt"? — *Ist eine Gesellschaft mit massenhafter Umschulung noch eine Marktwirtschaft oder ein Verwaltungsstaat?*
+> - Lange hieß es, wer sich bildet, ist vor der Maschine sicher. Jetzt geraten gerade gebildete Berufe unter Druck. *Wozu lernen wir dann, wenn nicht für den sicheren Platz?*
+> - Wenn Anfänger seltener gebraucht werden — *woher kommen in zehn Jahren die Erfahrenen?*
+> - Resilienz heißt, dass Menschen mit dem Wandel zurechtkommen. *Wer entscheidet, welchen Wandel sie aushalten müssen?*
+> - Braesemanns Studie zählt, was ausgeschrieben wird. *Was müsste man zählen, um auch die Arbeit zu sehen, die keiner ausschreibt?*
 
 > [!note] Korrigiert am 25.12.2026
-> In der Verbindung zu Carsten Jung stand, Braesemann verlange politische Entscheidungen darüber, wie die Gewinne der KI verteilt werden. Das sagt er im NANO Talk nicht; den Gedanken, dass mehr Zeit eine politische Entscheidung braucht, bringt dort Eva von Redecker ein.
+> Diese Vita trug mehrere Fehler. Promoviert hat Fabian Braesemann an der Wirtschaftsuniversität Wien, nicht an der Universität für Bodenkultur. Zwei Titel in der Tabelle seiner Werke ließen sich nicht finden; jetzt stehen dort seine Aufsätze. Dass er massive staatliche Umschulung fordere, stimmt so nicht: In seinem Aufsatz vom Herbst 2025 greift sie ihm zu kurz. Seine KI-Studie wertet Ausschreibungen für Freiberufler aus, keine Lohndaten. Für seine angebliche Kritik an der klassischen Ökonomie und für seine Warnung vor Halluzinationen fanden wir keinen Beleg; im NANO Talk spricht Eva von Redecker über Halluzinationen. Auch dass er politische Entscheidungen über die Verteilung der KI-Gewinne verlange, sagt er dort nicht. Kernthesen, politische Einordnung und Verbindungen sind darum neu gefasst, eine Verbindung zu Heiner Flassbeck ist entfallen.

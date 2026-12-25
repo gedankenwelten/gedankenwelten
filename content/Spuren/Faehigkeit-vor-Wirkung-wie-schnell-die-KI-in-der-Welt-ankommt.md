@@ -278,8 +278,8 @@ Hype ist ein System mit Rückkopplungen, und auch die Kritik füttert es. Für d
 rechnet Janssen von der Käuferseite nach.
 
 ### → [[DenkerVita/Fabian Braesemann|Fabian Braesemann]]
-Misst mit Jobbörsen- und Lohndaten, wen KI tatsächlich trifft — oft eher Programmierer und Designer als die körperliche
-Routinearbeit. Ein Kandidat für die Arbeitsmarktreihe dieser Spur.
+Zählt mit Kollegen an drei Millionen Ausschreibungen für Freiberufler nach: Die Nachfrage nach Schreiben und Übersetzen fiel nach
+ChatGPT um 20 bis 50 Prozent gegenüber dem erwartbaren Verlauf, die nach KI-Chatbots stieg stark. Löhne misst die Studie nicht. Ein Kandidat für die Arbeitsmarktreihe dieser Spur.
 
 ### → [[Zettl-Schabath, Fischer, Strotmann — Angriffsziel Infrastruktur]]
 
