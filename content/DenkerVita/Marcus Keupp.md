@@ -85,6 +85,7 @@ Keupp versteht sich ausdrücklich nicht als neutraler Beobachter. 2023 sagte er 
 - [[DenkerVita/Hanna Notte]] — Notte stützt seinen Befund der Abhängigkeit von China mit genaueren Zahlen, rund 40 Prozent der russischen Importe und 35 Prozent der Exporterlöse. Dem Tempo widerspricht sie: Russland stehe nicht vor dem Kollaps und könne „noch gut eine Weile weiterkämpfen“. Beim Atomschatten trennt sie, was Keupp zusammenzieht: Die Drohkulisse habe sich abgenutzt, und Moskau sei zum hybriden Krieg gegen Europa übergegangen.
 - [[DenkerVita/Susanne Weigelin-Schwiedrzik]] — Die Realistin gegen den Verfechter des westfälischen Prinzips. Sie will sich in die Logik des Kreml hineindenken, bis ein Anker für Verhandlungen sichtbar wird; Keupp sieht schon im Reden über Verhandlungen die Aufwertung eines Kriegsverbrechers. Das Dreieck Trump, Putin, Xi beschreibt sie als *ménage à trois* gleich starker Mächte, er Putin als „Vasall Chinas“.
 - [[DenkerVita/Claudia Wittig]] — Die schärfste Gegenstimme beim Verhandeln. Wittig will Waffenlieferungen einstellen, weil Deutschland als „faktisch Kriegspartei“ kein glaubwürdiger Gesprächspartner sei. Keupp will die Ukraine so ausstatten, dass Putin „keine Chance hat“, und erst dann reden.
+- [[DenkerVita/Mark Reicher|Mark Reicher]] — Der YouTuber teilt die Annahme, dass Nachschub und Industrie gegen Russland arbeiten, und ist an derselben Stelle angreifbar: bei Terminen. Ein Kanalcheck fand seine Fehlprognosen fast immer zu günstig für die Ukraine. (Unsere Brücke.)
 
 ## Gedankenwelten-Notes
 

@@ -32,7 +32,7 @@ aliases:
 </details>
 
 > [!abstract] Worum es geht
-> Muss eine wehrhafte Demokratie Propaganda aus ihren Sendern und Instituten kehren, oder entwertet sie sich damit selbst? In Folge #32 von *Wertewesten* geraten die beiden Hosts erstmals offen aneinander: Mark Reicher will „mit eisernem Besen kehren", Torsten Heinrich hält das für Zensur und setzt auf die besseren Argumente. Es ist das Toleranz-Paradox von Karl Popper, live verhandelt, von zwei Männern, die *beide* erklärt auf derselben Seite stehen und sich trotzdem nicht einig werden, was Freiheit aushalten muss.
+> Muss eine wehrhafte Demokratie Propaganda aus ihren Sendern und Instituten kehren, oder entwertet sie sich damit selbst? In Folge #32 von *Wertewesten* geraten die beiden Hosts offen aneinander: Mark Reicher will „mit eisernem Besen kehren", Torsten Heinrich hält das für Zensur und setzt auf die besseren Argumente. Es ist das Toleranz-Paradox von Karl Popper, live verhandelt, von zwei Männern, die *beide* erklärt auf derselben Seite stehen und sich trotzdem nicht einig werden, was Freiheit aushalten muss.
 
 Quelle: [#32 Kampf gegen Russenpropaganda? (Wertewesten)](https://www.youtube.com/watch?v=sIM_03kJI5A)
 
