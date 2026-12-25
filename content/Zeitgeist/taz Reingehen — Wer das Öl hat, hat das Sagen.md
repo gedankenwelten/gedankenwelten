@@ -255,7 +255,7 @@ die Aushöhlung des Lieferkettengesetzes folgt dem gleichen Muster: Lobbyismus u
 
 ### → [[Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft]]
 
-die systematische Nicht-Strafverfolgung von Gewalt am Arbeitsplatz (wie im Fall Begum) ist Teil der gesellschaftlichen Verrohung, die Heitmeyer beschreibt
+Heitmeyer nennt es „Lernen am Erfolg“, wenn Täter wissen, dass nichts folgt. Im Fall Begum blieben die Beschwerden ohne Antwort
 
 ### → [[Konstantin Flemig — US-Seeblockade gegen Iran]]
 

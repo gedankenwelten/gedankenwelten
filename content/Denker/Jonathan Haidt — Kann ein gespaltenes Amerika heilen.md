@@ -335,7 +335,7 @@ Moukhebers Analyse algorithmischer Polarisierung ist die neurobiologische Ergän
 Fromms Analyse des autoritären Charakters — die freiwillige Unterwerfung unter Gruppen-Autorität aus innerer Leere — erklärt, *welche* Menschen besonders anfällig für Haidts Stammeslogik sind. Haidts Moral Foundations beschreiben, auf welchen Kanälen die Manipulation wirkt; Fromm erklärt, warum manche Menschen diese Kanäle nicht selbst regulieren können: ihnen fehlt die innere Bezogenheit, die Eigenständigkeit ermöglichen würde.
 
 ### → [[Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft]]
-Heitmeyer beschreibt die Eskalationsstufe, die Haidt befürchtet: Wenn Stammeslogik nicht beruhigt wird, führt sie nicht nur zu Polarisierung, sondern zu *Verrohung* — dem systematischen Abbau von Empathie, Respekt und demokratischen Normen. Haidts Abscheu-Diagnose ist der psychologische Mechanismus; Heitmeyers "Durchrohung" ist das gesellschaftliche Ergebnis.
+Haidt erklärt, wie aus Wut Abscheu wird, die bleibt. Heitmeyer fragt, welche Strukturen aus solchen Emotionen Macht über andere werden lassen, und warnt davor, bei der Psychologie stehen zu bleiben. Nebeneinander gelesen ergänzen sie sich, so unsere Einordnung.
 
 ### → [[Geistesblitz/ARTE — Forschung Fake und faule Tricks]]
 Lewandowskis Experiment aus der ARTE-Doku (kognitive Dissonanz und Verschwörungstheorien als Abwehrreaktion auf unwillkommenen wissenschaftlichen Konsens) ist die empirische Bestätigung von Haidts Moral-Foundations-These: Menschen reagieren nicht rational auf Fakten, sondern tribal — Agnotologie greift genau dort an.

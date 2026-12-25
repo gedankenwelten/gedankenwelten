@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*477 Notes — automatisch generiert · nach Thema sortiert*
+*478 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -211,6 +211,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Die Anstalt LIVE — Nach oben treten|Nach oben treten — Die Anstalt über ihr Handwerk]] — Ein Mann geht hinter eine Wand und kommt als Fachmann wieder hervor. Vier Leute von der Anstalt erzählen, wie aus einer Rentenformel ein Witz wird und was passiert, wenn auch die Falschen nach oben treten.
 - [[Zeitgeist/NANO Talk — Arbeiten wir zu wenig oder voellig falsch|NANO Talk — Arbeiten wir zu wenig oder völlig falsch?]] — KI macht Arbeit schneller, nicht leichter, und Sorgearbeit zählt keine Statistik. Eine Runde über Arbeitszeit, die halbe Demokratie im Betrieb und Faschismus als Kapitulation vor der Sorge.
 - [[Zeitgeist/NANO Talk - Eliten Machtmissbrauch und Verantwortung|NANO Talk — Eliten: Zwischen Machtmissbrauch und Verantwortung]] — Ist Elite Verdienst oder Macht? Der Elitenforscher Michael Hartmann sagt: immer Macht. Eine Runde über Epstein, Cum-Ex und Tech-Oligarchen, und ob Förderung gegen Machtmissbrauch schützt.
+- [[Zeitgeist/Naomi Klein — Die Liste vor der Krise|Naomi Klein — Die Liste vor der Krise]] — Im Juni 2017 sagt Naomi Klein, Trump habe eine giftige Liste, die auf die erste große Krise wartet. Neun Jahre später lässt sich Punkt für Punkt nachsehen, wo sie recht hatte und wo es anders kam.
 - [[Zeitgeist/NDR — Gemeinsam fuer unser Dorf|NDR — Gemeinsam für unser Dorf]] — Vier Dörfer in Niedersachsen retten ihr Hallenbad, ihre Kneipe, ihren Laden und ein leeres Haus selbst. Eine Reportage über das Ehrenamt, wenn es trägt, und über den Moment, in dem die Begeisterung nicht mehr reicht.
 - [[Zeitgeist/Nicholas Potter — Die neue autoritäre Linke (taz Talk)|Nicholas Potter — Die neue autoritäre Linke (taz Talk)]] — Ein Fahndungsplakat mit seinem Gesicht und roten Dreiecken vor der eigenen Haustür. Nicholas Potter beschreibt eine kleine, vernetzte, autoritäre Linke, die der 7. Oktober radikalisiert hat.
 - [[Zeitgeist/Nico Semsrott — Bruessel sehen und sterben|Nico Semsrott — Brüssel sehen und sterben]] — Regeln, die niemand kontrolliert, wirken nicht, und im EU-Parlament kontrollieren sich die Kontrollierten selbst. Nico Semsrotts satirisches Abschlussreferat nach fünf Jahren in Brüssel.

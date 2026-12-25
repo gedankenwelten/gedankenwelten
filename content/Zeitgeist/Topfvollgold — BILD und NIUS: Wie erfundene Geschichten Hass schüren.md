@@ -195,7 +195,7 @@ Mausfelds Analyse der Zustimmungsproduktion durch Medien: Aus seiner Sicht wäre
 
 ### → [[Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft]]
 
-Heitmeyers These der institutionalisierten Verrohung findet hier ein konkretes Fallbeispiel: Medien als aktive Treiber von Enthemmung und Gewaltfantasien in den Kommentarspalten
+Heitmeyer beschreibt Rage Bait, Inhalte, die Empörung schüren und mit der Eskalation rechnen. Hier lässt sich zusehen, was davon in den Kommentarspalten ankommt
 
 ### → [[MONITOR — AfD-Erfolg trotz Skandalen]]
 

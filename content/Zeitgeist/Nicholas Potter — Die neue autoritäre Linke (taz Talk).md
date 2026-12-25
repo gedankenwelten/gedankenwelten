@@ -209,7 +209,7 @@ Potters RT-/Kreml-Recherche liefert die westliche Belegkette zum Doku-Muster —
 
 ### → [[Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft]]
 
-Beide Notes analysieren gesellschaftliche Verrohung und Gewaltbereitschaft als politisches Phänomen; Potters «neue autoritäre Linke» ist ein konkreter Ausdruck jener enthemmten Gruppengewalt, die Heitmeyer als Symptom des Kontrollverlusts demokratischer Institutionen beschreibt.
+Beide Notes analysieren gesellschaftliche Verrohung und Gewaltbereitschaft als politisches Phänomen; Potters «neue autoritäre Linke» ist ein Beispiel für das, was Heitmeyer in der Fragerunde nur streift: Auch Linksextreme seien auf den „demokratiegefährdenden Weg“ eingebogen.
 
 ### → [[Eva von Redecker — Dieser Drang nach Härte]]
 

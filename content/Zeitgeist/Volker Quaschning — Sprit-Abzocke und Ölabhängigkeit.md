@@ -222,9 +222,6 @@ Manow untersucht, wie demokratische Systeme unter wirtschaftlichem Stress reagie
 ### → [[Zeitgeist/Annette Kehnel — Vom Mittelalter für die Zukunft lernen]]
 Kehnel zeigt anhand historischer Commons-Modelle, dass Ressourcenteilung und kollektive Infrastruktur (ÖPNV, Gemeinschaftsgüter) eine erprobte Alternative zu privatem Konsum sind — direkte Brücke zu Quaschnings Forderung nach günstigem ÖPNV und Umverteilung statt Tankrabatt.
 
-### → [[Zeitgeist/Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft]]
-Heitmeyer analysiert, wie soziale Desintegration und Ungleichheit politische Radikalisierung befeuern. Quaschnings Beobachtung, dass Menschen ohne Auto politisch vergessen werden und die AfD daraus Kapital schlägt, ist ein konkretes Fallbeispiel dieser Dynamik.
-
 ### → [[Zeitgeist/Andreas Kemper — Faschismen im 21. Jahrhundert]]
 Kemper zeigt, wie populistische Bewegungen gezielt wirtschaftliche Frustration instrumentalisieren. Quaschnings Analyse der AfD-Scheinsolution (60ct-Senkung) ist genau diese Strategie: substanzlose Symbolpolitik als Mobilisierungswerkzeug.
 

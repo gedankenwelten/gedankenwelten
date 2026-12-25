@@ -428,7 +428,7 @@ Buyx nennt ihre US-Zahlen ausdrücklich strategisch gewählt: Determinanten des 
 
 ### → [[Zeitgeist/Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft|Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft]]
 
-Heitmeyer beschreibt Verrohung als Prozess, der durch alle Räume geht und von Strukturen eingefordert wird; Buyx liefert den kleinsten prüfbaren Indikator dafür — die Verachtung im Ton, drei Schritte vor dem Nihilismus. Ihre Beobachtung, das Torpedieren von Umgangsformen sei Strategie zur Normalisierung von Grausamkeit, ist Heitmeyers These in einem Satz. Offen bleibt, was ein individueller Marker gegen einen Prozess ausrichtet, der strukturell erzwungen wird.
+Heitmeyer beschreibt Verrohung als Prozess, der durch alle Räume geht und von Strukturen ermöglicht und angestoßen wird; Buyx liefert den kleinsten prüfbaren Indikator dafür — die Verachtung im Ton, drei Schritte vor dem Nihilismus. Ihre Beobachtung, das Torpedieren von Umgangsformen sei Strategie zur Normalisierung von Grausamkeit, passt dazu. Offen bleibt, was ein individueller Marker gegen einen Prozess ausrichtet, den Strukturen tragen.
 
 ### → [[Maja Goepel und Jagoda Marinic — Vertrauen, utopisch|Maja Göpel und Jagoda Marinić — Vertrauen, utopisch?]]
 

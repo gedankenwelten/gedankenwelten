@@ -63,6 +63,7 @@ Verheiratet ist sie mit dem Filmemacher Avi Lewis, der seit März 2026 die sozia
 ## Empfehlenswerte Videos & Vorträge
 
 - [You Don't Own Your Narrative Anymore](https://www.youtube.com/watch?v=7iRc3ZkHzRU) — mit Yanis Varoufakis, DiEM25, Februar 2026 (60 Min.), Grundlage unserer Note
+- [How to Resist Trump's „Toxic To-Do List“](https://www.youtube.com/watch?v=yg7kgSwHd-0) — mit Rob Johnson, INET, Juni 2017 (16 Min.), Grundlage unserer zweiten Note
 - [The Shock Doctrine](https://www.youtube.com/watch?v=hA736oK9FPg) — Vortrag zum Buch, pdxjustice Media
 - [This Changes Everything](https://www.youtube.com/watch?v=cD1q9bfa5dE) — Loyola Marymount University
 - [Naomi Klein on Her New Book „Doppelganger“](https://www.youtube.com/watch?v=NDWrHd-izFg) — Democracy Now! (42 Min.)
@@ -74,7 +75,7 @@ Verheiratet ist sie mit dem Filmemacher Avi Lewis, der seit März 2026 die sozia
 ## Kernthesen
 
 1. **Die Marke ist wichtiger als das Ding.** Konzerne verkaufen Lebensgefühl und lagern die Arbeit aus. Später wurde aus diesem Rat an Firmen ein Rat an Menschen: Jeder soll sich selbst vermarkten.
-2. **Schocks werden benutzt.** Nach Kriegen, Stürmen und Finanzkrisen setzen Regierungen durch, was sonst am Widerstand scheiterte. In der Krise zählt, welche Ideen bereitliegen, und das gilt für alle Seiten.
+2. **Schocks werden benutzt.** Nach Kriegen, Stürmen und Finanzkrisen setzen Regierungen durch, was sonst am Widerstand scheiterte. In der Krise zählt, welche Ideen bereitliegen, und das gilt für alle Seiten. Trump nannte sie schon 2017 einen Schock, der immer weiterrollt; 2025 sagte sie, er brauche gar keinen mehr von außen ([Vancouver Sun bei Yahoo](https://ca.news.yahoo.com/elbows-trump-arms-other-says-180026203.html)).
 3. **Das Klima lässt sich nicht nebenbei retten.** Privatisierung, Deregulierung und Sparpolitik blockieren, was nötig wäre.
 4. **Verschwörungserzählungen treffen ein echtes Unbehagen und geben ihm falsche Schuldige.** Wo die Linke Themen liegen lässt, etwa die Macht der Konzerne, hebt die Rechte sie auf und verdreht sie (nach den Besprechungen bei [Perlentaucher](https://www.perlentaucher.de/buch/naomi-klein/doppelgaenger.html)).
 5. **Der neue Faschismus rechnet mit dem Untergang.** Er verspricht keine goldene Zukunft mehr, er baut Bunker. Es sei „keine bloße Wiederholung“, sagt sie, eher eine Fortsetzung in einer Zeit globaler Existenzkrisen ([Democracy Now!, 15.09.2026](https://www.democracynow.org/2026/9/15/klein_taylor_end_times_fascism)).
@@ -106,6 +107,7 @@ Klein steht links und versteckt es nicht. 2019 unterstützte sie Jeremy Corbyn, 
 ## Gedankenwelten-Notes
 
 - [[Zeitgeist/Naomi Klein und Yanis Varoufakis — Wem gehoert dein Gesicht]]
+- [[Zeitgeist/Naomi Klein — Die Liste vor der Krise]]
 
 ---
 

@@ -204,7 +204,7 @@ Pörksens „Filterclash" — das permanente Aufeinanderprallen verschiedener We
 
 ### → [[Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft]]
 
-Heitmeyers Diagnose digitaler Plattformen als „Verrohungsmaschinen" ist die empirische Bestätigung von Gabriels Strukturanalyse: Wo die Triangulation fehlt und reine gegenstandslose Sozialität herrscht, erodiert Empathie. Heitmeyer beschreibt die Symptome, Gabriel die architektonische Ursache.
+Heitmeyers Diagnose digitaler Plattformen als „Verrohungsmaschinen" berührt Gabriels Strukturanalyse: Wo die Triangulation fehlt, der gemeinsame Gegenstand, korrigiert niemand mehr. Heitmeyer schaut auf die Normen, die dabei verloren gehen, Gabriel auf den Bau der Netzwerke.
 
 ### → [[Marcant — Ausstieg aus der rechten Szene]]
 

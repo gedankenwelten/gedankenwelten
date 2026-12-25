@@ -60,7 +60,7 @@ Robert Proctor, Wissenschaftshistoriker an der Stanford University, hat in jahrz
 Unwissen entsteht nicht nur durch Ignoranz, sondern durch Design: gezielt gesteuerte Forschungsagenden, strategisch platzierte Zweifel, orchestrierte Gegenexpertise. Die Doku folgt diesem Muster durch vier Jahrzehnte und vier Industrien — und zeigt dabei, wie dasselbe Playbook jedes Mal neu aufgelegt wurde.
 
 > [!note] Eigene Einschätzung
-> Der Begriff Agnotologie ist das fehlende Konzept hinter vielen Phänomenen, die ich in anderen Notes dokumentiert habe: Mausfelds Analyse der Meinungsmanipulation, Topfvollgolds Recherchen zu BILD/NIUS, Heitmeyers institutioneller Enthemmung. Sie alle beschreiben Konsequenzen; Agnotologie benennt den Mechanismus dahinter. Wer Zweifel produziert, muss die Fakten nicht gewinnen — er muss nur verhindern, dass sie handlungsrelevant werden.
+> Der Begriff Agnotologie ist das fehlende Konzept hinter vielen Phänomenen, die ich in anderen Notes dokumentiert habe: Mausfelds Analyse der Meinungsmanipulation, Topfvollgolds Recherchen zu BILD/NIUS, Heitmeyers „selbsttäuschenden Beruhigungsformeln“. Sie alle beschreiben Konsequenzen; Agnotologie benennt den Mechanismus dahinter. Wer Zweifel produziert, muss die Fakten nicht gewinnen — er muss nur verhindern, dass sie handlungsrelevant werden.
 
 ---
 
@@ -249,7 +249,7 @@ Lewandowskis kognitive Dissonanz-Befunde sind die psychologische Tiefenstruktur 
 
 ### → [[Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft]]
 
-Heitmeyers institutionelle Enthemmung und Agnotologie greifen ineinander: wenn Wissenschaftsautorität gezielt untergraben wird, lösen sich institutionelle Normen schneller auf
+Heitmeyer wirft Politik, Wirtschaft, Medien und auch Forschern „selbsttäuschende Beruhigungsformeln“ vor. Agnotologie untersucht die Beruhigung, die jemand mit Absicht herstellt
 
 ### → [[Topfvollgold — BILD und NIUS: Wie erfundene Geschichten Hass schüren]]
 

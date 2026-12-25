@@ -288,6 +288,15 @@ tags:
 | **Notiz** | [[Zeitgeist/Thomas Biebricher — Rechtspopulismus als Klassenprojekt]] · [[DenkerVita/Thomas Biebricher]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Biebricher_Klassenprojekt_Transkript.txt` |
 
+## Naomi Klein — Die Liste vor der Krise (INET 2017)
+
+| | |
+|---|---|
+| **Gespräch** | [How to Resist Trump's „Toxic To-Do List“](https://www.youtube.com/watch?v=yg7kgSwHd-0) (New Economic Thinking, 15.06.2017, 16 Min., mit Rob Johnson) |
+| **Zum Nachprüfen** | [Millers Wunschliste, NYT im Independent](https://www.independent.co.uk/news/world/americas/us-politics/coronavirus-us-trump-stephen-miller-immigration-us-border-control-a9497356.html) · [van Hooren, Kaasch & Starke 2014, Die Schock-Routine](https://doi.org/10.1080/13501763.2014.887757) · [Goitein 2025 zu Notständen](https://nationalsecurity.law.georgetown.edu/wp-content/uploads/2025/10/Goitein-The-Dangers-and-Limits-of-Government-by-Emergency-Rule-Special-Edition-JNSLP-2.pdf) |
+| **Notiz** | [[Zeitgeist/Naomi Klein — Die Liste vor der Krise]] · [[DenkerVita/Naomi Klein]] |
+| **Transkript** | `Gedankenwelten/Transkripte/NaomiKlein_ToxicToDo_Transkript.txt` |
+
 ## Naomi Klein und Yanis Varoufakis — Wem gehört dein Gesicht? (DiEM25 2026)
 
 | | |
@@ -5015,7 +5024,8 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Notiz** | [[Zeitgeist/Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft]] |
 | **Kritiken zum Buch** | [taz](https://taz.de/Gewalt-in-der-Gesellschaft/!6236138/) · [Publik-Forum](https://www.publik-forum.de/rezensionen/machtfragen-marktchaos-und-ein-anderer-jesus?idw=7335) · [Endstation Rechts](https://www.endstation-rechts.de/news/neuerscheinungen-zum-rechtsextremismus-0426) |
 | **BKA-Lagebild** | [Häusliche Gewalt 2025](https://www.bka.de/SharedDocs/Downloads/DE/Publikationen/JahresberichteUndLagebilder/HaeuslicheGewalt/HaeuslicheGewalt2025.pdf?__blob=publicationFile&v=3) |
-| **Transkript** | `Gedankenwelten/Transkripte/Heitmeyer_Verrohung_Transkript.txt` |
+| **Gespräch zum Buch** | [Deutschlandfunk, Hintergrund Sachbuch (23.12.2026)](https://www.deutschlandfunk.de/wie-viel-haerte-bestimmt-unsere-gesellschaft-100.html) |
+| **Transkript** | `Gedankenwelten/Transkripte/Heitmeyer_Verrohung_Whisper.vtt` (neu, vollständig) · `Heitmeyer_Verrohung_Transkript.txt` (Untertitel, lückenhaft) · `Heitmeyer_DLF_Hintergrund_Sachbuch_2026-12-23_Whisper.vtt` |
 | **Spektrum** | Empirisch-demokratisch, sozialstrukturell — warnt vor Verharmlosung gesellschaftlicher Verrohung |
 
 ---

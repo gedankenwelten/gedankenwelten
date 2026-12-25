@@ -244,6 +244,10 @@ Was NSPM-7 auf dem Papier definiert, zeigt diese Note auf der Straße: Miller ne
 ### → [[Zeitgeist/ARD-Korrespondentinnen — Schrumpfende Spielraeume|ARD-Korrespondentinnen — Schrumpfende Spielräume]]
 Gudrun Engel, Theveßens Kollegin von der ARD in Washington, erzählt vom Alltag derer, die Volksfeinde genannt werden: wer noch ins Weiße Haus darf und warum ihr Team nicht mehr auf dem Kamerapodest stehen will.
 
+### → [[Zeitgeist/Naomi Klein — Die Liste vor der Krise#Braucht der Notstand noch einen Schock?|Naomi Klein — Die Liste vor der Krise]]
+
+Theveßen zählt auf, was per Notstand geschah. Die Nachbesprechung dort fragt, warum in den USA eine Unterschrift genügt, wo in Deutschland zwei Drittel des Bundestags nötig wären.
+
 ---
 
 ## Weiterdenken

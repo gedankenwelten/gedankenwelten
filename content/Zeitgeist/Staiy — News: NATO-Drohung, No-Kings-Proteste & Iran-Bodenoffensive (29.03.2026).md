@@ -182,4 +182,4 @@ Die drei Szenarien (Chark, Uranlager, Küste) und Tucker Carlsons Kurswechsel ge
 
 ### → [[Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft]]
 
-Der TU-München-Fall ist kein Randthema: Heitmeyer argumentiert, dass Verrohung und Machtmissbrauch in Institutionen beginnen, die sich für immun halten — Exzellenzuniversitäten inklusive. Das fehlende Krisenmanagement der TU ist ein Schulbeispiel institutioneller Desensibilisierung.
+Heitmeyer sagt, Strukturen schaffen Abhängigkeiten und sind immer von Machtverhältnissen gefüllt, auch im Betrieb. Mit diesem Blick lässt sich der Fall an der TU München lesen, sofern die Vorwürfe der Ärztin zutreffen.

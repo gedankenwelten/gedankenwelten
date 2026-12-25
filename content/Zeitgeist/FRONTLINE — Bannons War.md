@@ -322,6 +322,10 @@ Der Mann, den Bannon 2013 fand: Fault Lines zeigt, was aus der „Dekonstruktion
 
 Noch ein großer Anspruch, den ein Reporter nachmisst: Julian Reichelt sagt, Formulierungen aus seinen Sendungen stünden „teilweise absatzweise“ in Bundestagsreden, und Nils Altland vom NDR findet einen einzigen Fall, der annähernd passt. Das Vorbild seiner Morgensendung ist *Fox & Friends*. Die Nähe zu Bannon ist unsere Lesart, eine Verbindung ist nicht belegt.
 
+### → [[Zeitgeist/Naomi Klein — Die Liste vor der Krise#Der rollende Schock|Naomi Klein — Die Liste vor der Krise]]
+
+Was Bannon als Rezept beschreibt, jeden Tag drei Schläge, nannte Naomi Klein im selben Frühjahr 2017 einen Schock, der immer weiterrollt. Sie warnte, dass dahinter ein Wirtschaftsprogramm vorankommt, während alle auf die Show sehen.
+
 ---
 
 ## Weiterdenken

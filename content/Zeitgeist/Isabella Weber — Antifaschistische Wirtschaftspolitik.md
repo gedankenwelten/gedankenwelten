@@ -599,6 +599,10 @@ Goldmann nennt Weber als Gewährsfrau für Chinas Sonderweg und stellt ihre Frag
 
 Von Klein stammt mit Astra Taylor das Wort „Endzeitfaschismus“. Hier rät sie, für die nächste Finanzkrise fertige Forderungen bereitzulegen, und beruft sich dabei auf Milton Friedman.
 
+### → [[Zeitgeist/Naomi Klein — Die Liste vor der Krise#Wer bekämpft den Faschismus?|Naomi Klein — Die Liste vor der Krise]]
+
+„Linker Wirtschaftspopulismus bekämpft den Faschismus“, sagte Naomi Klein 2017. Weber arbeitet aus, was das heißen könnte. Dort steht auch, welcher Teil des Satzes erforscht ist und welcher noch Hoffnung.
+
 ---
 
 ## Weiterdenken

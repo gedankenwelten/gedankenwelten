@@ -380,6 +380,10 @@ Wie der Einsatz in den Läden ankam: In einem Taco-Lokal an der Lake Street lie�
 
 Millers Satz an die Beamten, *„You have federal immunity“*, kommt hier vor Gericht: Minnesota klagt den Border-Patrol-Agenten Jesus Ochoa wegen Mordes an Alex Pretti an, und ob er Immunität bekommt, prüft ein Bundesrichter im Einzelfall. Ellisons Satz, Ochoa habe individuell entschieden, aber Trump *„lit the fuse“*, trennt wie die Nachbesprechung hier den Einzelnen vom Hebel oben (so unsere Lesart).
 
+### → [[Zeitgeist/Naomi Klein — Die Liste vor der Krise#Eine Liste gab es|Naomi Klein — Die Liste vor der Krise]]
+
+Der Film zeigt Millers zweite Runde. Dort steht die erste: eine Wunschliste mit rund fünfzig Ideen aus dem Frühjahr 2017, von denen eine drei Jahre auf eine Seuche wartete. Um dieselbe Zeit warnte Naomi Klein vor einer Liste, die auf die Krise wartet.
+
 ---
 
 ## Weiterdenken

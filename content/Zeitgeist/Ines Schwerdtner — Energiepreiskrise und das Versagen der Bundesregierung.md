@@ -192,7 +192,7 @@ Zeitlich unmittelbar benachbart: CDU/CSU und SPD als Blockierer progressiver Ene
 Sahebi/Semsrott analysieren dasselbe Bundesregierungsversagen — Übergewinnsteuer blockiert, Tempolimit verweigert, Outsourcing statt Strukturreform — aus liberaler Perspektive. Schwerdtner liefert die linke politökonomische Rahmung; GCA #28 den journalistischen Echtzeit-Kommentar.
 
 ### → [[Zeitgeist/Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft]]
-Heitmeyer analysiert, wie staatliche Untätigkeit und erlebte Ohnmacht zur sozialen Erosion führen. Schwerdtners Beschreibung der öffentlichen Frustration über die Bundesregierung ist ein konkretes Fallbeispiel dieser Dynamik.
+Heitmeyer beschreibt, wie Krisen, die die Politik nicht mehr bewältigt, Kontrollverlust hinterlassen und wie manche darauf aggressiv reagieren. Schwerdtner beschreibt die Frustration davor. Einen direkten Weg vom Frust zur Aggression sieht Heitmeyer nicht.
 
 ### → [[Staiy — News: Altersvorsorge 2.0, MwSt-Debatte & Demo Coline Fernandez (27.03.2026)]]
 STAIYs MwSt-Debatte und Rentenanalyse zeigen dieselbe Logik wie Schwerdtners Energiepolitik-Kritik: Bundesregierung greift zu regressiven Instrumenten (MwSt statt Vermögenssteuer) statt zu strukturellen Eingriffen. Das Muster der Belastungsverschiebung nach unten ist das verbindende Element.

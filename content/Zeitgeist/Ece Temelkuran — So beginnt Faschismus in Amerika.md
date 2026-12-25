@@ -299,7 +299,7 @@ BissenBlaBla liefert die empirische Querschnittsanalyse zu Temelkurans Sieben-St
 
 ### → [[Zeitgeist/Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft]]
 
-Heitmeyers Konzept der institutionellen Enthemmung deckt sich mit Temelkurans drittem Schritt (die Scham aus dem öffentlichen Raum verbannen)
+Was Heitmeyer Enthemmung nennt, weggeschmolzene Hemmschwellen vor allem in den Netzen, berührt Temelkurans dritten Schritt, die Scham abzuschaffen
 
 ### → [[Zeitgeist/Philip Manow — Autoritäre Zeiten: Die Macht der Wähler]]
 

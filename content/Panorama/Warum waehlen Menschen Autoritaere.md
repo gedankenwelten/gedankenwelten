@@ -313,7 +313,9 @@ Radikal oder gemäßigt? In den USA verlor eine Partei in der Hauptwahl neun bis
 - **[[Tom Krebs — Wege aus der Krise und neoliberale Maerchen#Drei Schübe für die AfD|Tom Krebs]]:** Die AfD wuchs in drei Schüben, jeder nach einem wirtschaftspolitischen Versäumnis; wer sie klein machen will, muss Strom und Mieten billiger machen, notfalls über öffentliches Eigentum.
 - **[[Susan Neiman — Nennen wir es boese#Was in New York anders läuft|Susan Neiman]]:** „Mehr Netto vom Brutto“ feuert niemanden an; Mamdani gewann, weil er Bezahlbarkeit als Gerechtigkeit erzählte und bei Gaza nicht nachgab, und wer einem Prinzip gegen den eigenen Vorteil treu bleibt, dem traut man auch die anderen zu.
 
-<details><summary>Weitere Stimmen (42)</summary>
+<details><summary>Weitere Stimmen (43)</summary>
+
+- **[[Zeitgeist/Naomi Klein — Die Liste vor der Krise#Wer bekämpft den Faschismus?|Naomi Klein]]** (Juni 2017): *„Linker Wirtschaftspopulismus bekämpft den Faschismus.“* Dass Sparpolitik die Ränder stärkt, ist gut belegt; ihre Beispiele für den Rückweg, UKIP und die Goldene Morgenröte, tragen schlecht.
 
 - **[[Zeitgeist/Andreas Speit — Autoritaere Rebellion#Wir haben keine Erzählung|Andreas Speit]]:** Wer die Sprache der AfD übernimmt, *„hilft nur den autoritären Rebellen“*. Es fehle eine positive Utopie, und linke Milieus täten spirituelle Bedürfnisse zu schnell ab.
 - **[[Zeitgeist/Koerber-Stiftung — Wenn Debatten nach rechts kippen#Reden, aber wovon?|Antonia May]]:** Über Migration zu schweigen sei „eine falsche Interpretation“ ihrer Forschung; schaden tue es, die Sprache der Ausgrenzung zu übernehmen. Die Partei zu entzaubern, indem man sie regieren lässt, sieht sie bisher nirgends gelingen, geforscht hat sie dazu nicht.

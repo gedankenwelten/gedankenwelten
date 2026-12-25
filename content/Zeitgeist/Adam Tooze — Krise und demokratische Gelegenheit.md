@@ -376,6 +376,10 @@ Toozes Satz über die Politik, die niemanden hinter sich lassen will, steht dort
 
 Woher der Satz vom Ausnahmezustand kommt, den Tooze sich hier ausleiht, und was sein Autor später damit rechtfertigte. Für Hacke besagt er nicht viel mehr als „Might makes right“.
 
+### → [[Zeitgeist/Naomi Klein — Die Liste vor der Krise#Wem nützt eine Krise?|Naomi Klein — Die Liste vor der Krise]]
+
+Tooze fragt, ob Progressive aus Krisen Gelegenheiten machen können. Die Nachbesprechung dort sammelt, was die Forschung dazu weiß: Nach Wirtschaftskrisen ist der große Umbau eher die Ausnahme.
+
 ---
 
 ## Weiterdenken

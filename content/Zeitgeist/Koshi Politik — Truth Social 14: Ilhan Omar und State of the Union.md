@@ -110,7 +110,7 @@ Minnesota-Gouverneur: Diese Mittel versorgen die Ärmsten der Ärmsten mit mediz
 ## Verbindungen
 
 ### → [[Zeitgeist/Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft]]
-Heitmeyer beschreibt institutionelle Verrohung — der Einsatz staatlicher Ressourcen (Medicaid-Kürzung) als Waffe in persönlichen politischen Fehden ist ein Paradebeispiel.
+Heitmeyers Formel ist die Verbindung von negativen Emotionen und Machtausübung. Gekürztes Medicaid-Geld als Waffe in einer persönlichen Fehde passt dazu, so unsere Lesart.
 
 ### → [[Denker/Eva von Redecker — Dieser Drang nach Härte]]
 Redecker: Härte als Reaktion auf Unsicherheit. Trumps Sprache über Omar und Tlaib — „zurückschicken", „Anstalt" — ist die Inszenierung von Härte als politisches Versprechen.

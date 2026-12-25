@@ -210,7 +210,7 @@ Manows Öffnung/Schließung-Modell erklärt präzise, warum Lehnerts „länger 
 
 ### → [[Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft]]
 
-Heitmeyers These der entsicherten Mitte und der Individualisierung als Gewaltquelle spiegelt sich in Mel Robbins' Let-Them-Philosophie: Wenn Solidarität verfällt, wird Entsolidarisierung zum Bestseller
+Heitmeyer beschreibt die Schattenseite der Individualisierung: Was als Wert gilt, bestimme ich. Mel Robbins' Let-Them-Philosophie macht daraus einen Lebensrat
 
 ### → [[Evan Osnos — Megayachten und die Seele der Ultrareichen]]
 

@@ -295,6 +295,10 @@ Hier streiten sie, wie viel Prozent und mit welcher Stimme. Dort geht es um die 
 
 Katrin Bennhold kommt im Presseclub von einer anderen Seite auf die Bürgeraktie. Die Modelle hätten vom Wissen aller gelernt, und wer seine Arbeit nicht mehr entziehen könne, verliere politische Macht. Für diese Sorge wäre das Stimmrecht wichtiger als die Dividende, so unsere Lesart.
 
+### → [[Zeitgeist/Naomi Klein — Die Liste vor der Krise#Was seither geschah|Naomi Klein — Die Liste vor der Krise]]
+
+Dieselbe Naomi Klein, neun Jahre früher: Damals warnte sie vor den Ideen, die für die Krise bereitliegen. Punkt für Punkt steht dort, was davon eintraf und was nicht.
+
 ---
 
 ## Weiterdenken

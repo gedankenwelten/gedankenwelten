@@ -263,6 +263,10 @@ Der Podcaster Benjamin Biersky sagt im April 2026, Trump sei für Heritage „nu
 
 Das Panorama ordnet Heritage in ein Netz ein und nennt eine frühe Messung: Vier Tage nach Amtsantritt ähnelten laut *Time* knapp zwei Drittel von Trumps Dekreten ganz oder teilweise Vorschlägen aus dem Plan. Das zählt Dekrete, der Tracker zählt Ziele, darum widersprechen sich die Zahlen nicht. Offen fragt es, ob Project 2025 umkehrbar ist; diese Note antwortet nach Bauart: Dekret, Gesetz, Urteil, aufgelöste Behörde.
 
+### → [[Zeitgeist/Naomi Klein — Die Liste vor der Krise#Was in der Schublade liegt|Naomi Klein — Die Liste vor der Krise]]
+
+Sechs Jahre vor dem gedruckten Plan rechnete Naomi Klein mit einer Liste, die auf die erste große Krise wartet. Dieser hier brauchte keine Krise, ihm genügte ein Wahlsieg.
+
 ---
 
 ## Weiterdenken

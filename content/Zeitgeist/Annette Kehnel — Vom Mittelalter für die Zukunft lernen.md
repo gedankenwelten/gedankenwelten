@@ -349,7 +349,7 @@ Kehnel nennt die Bedürfnisse nach Sicherheit, Heimat und Zugehörigkeit legitim
 
 ### → [[Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft]]
 
-Heitmeyer beschreibt, wie mit Bindungen und gemeinsamen Ritualen auch der Halt verloren geht. Kehnels Dorf mit Backhaus, Kühlhaus und sechs Gasthäusern, von denen keines blieb, ist ein Bild dieses Verlusts aus erster Hand.
+Heitmeyer nennt die Auflösung von Milieus, in denen man sich von Angesicht zu Angesicht begegnete, unter den Gründen für den Rückgang der Empathie. Kehnels Dorf mit Backhaus, Kühlhaus und sechs Gasthäusern, von denen keines blieb, ist ein Bild dieses Verlusts aus erster Hand.
 
 ### → [[Erich Fromm — Haben oder Sein]]
 

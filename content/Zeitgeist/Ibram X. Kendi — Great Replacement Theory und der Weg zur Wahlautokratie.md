@@ -251,7 +251,7 @@ Kemper klassifiziert die verschiedenen Faschismen der Gegenwart (Klerikalfaschis
 
 ### → [[Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft]]
 
-Heitmeyer analysiert gesellschaftliche Verrohung als Klimawandel der Menschenwürde. GRT ist der Ideologiemotor dieser Verrohung: Wenn eine ganze Gruppe als Gefahr, als Invasoren, als Replacers gilt, verlieren diese Menschen ihren moralischen Schutzstatus. Kendi und Heitmeyer beschreiben zwei Seiten desselben Prozesses.
+Heitmeyer beschreibt, wie die Abwertung anderer der eigenen Aufwertung dient. Die GRT liefert dazu eine Ideologie, so unsere Lesart: Wenn eine ganze Gruppe als Gefahr, als Invasoren, als Replacers gilt, verlieren diese Menschen ihren moralischen Schutzstatus.
 
 ### → [[Zeitgeist/Sandra Navidi — Verbrecher getarnt als Regierung: Wie Trump die USA ausraubt (Der Standard)]]
 Kendi beschreibt den Weg zur Wahlautokratie als Projekt; Navidi zeigt, wo dieses Projekt ankommt: Midterms-Manipulation, mögliche Wahlaussetzung unter Kriegsvorwand, Internierungslager für 100.000. Aus Kendis Prognose wird Navidis Bestandsaufnahme.

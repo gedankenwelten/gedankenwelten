@@ -104,4 +104,4 @@ Kemper: Faschismus ist nicht nur ideologisch — er ist performativ. Dieser Post
 Hagemeyer: Narzissmus braucht Stimulation und Wichtigkeit. „Was für eine Ehre" — die Tötung anderer als Selbstbestätigung. Das ist das narzisstische Kalkül in seiner gefährlichsten Form.
 
 ### → [[Zeitgeist/Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft]]
-Heitmeyer: Wenn institutionelle Verrohung den Punkt erreicht, wo ein Staatsoberhaupt öffentlich über Töten als Ehrensache schreibt — dann ist das Ende der Zivilisierungsnorm erreicht.
+Heitmeyer spricht von der Verbindung negativer Emotionen mit Machtdemonstration, die immer weniger durch Normen eingehegt wird. Mit diesem Blick gelesen, ist der Post ein Beispiel, so unsere Einordnung.

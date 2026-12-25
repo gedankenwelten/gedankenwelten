@@ -186,7 +186,7 @@ Ulrike Herrmanns Bilanz — „Die Reichen werden beschenkt, unten wird gespart"
 
 ### → [[Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft]]
 
-Heitmeyers Kernbegriff der „Durchrohung" — strukturelle Brutalität, nicht individuelle Verkommenheit — trifft auf die Jugendhilfe-Kürzungen mit besonderer Schärfe: Wer Einzelfallhilfen durch Gruppenangebote ersetzt und §41a streicht, hat eine Entscheidung für die Strukturlogik getroffen, die Heitmeyer beschreibt. Der Sparentscheid wird als Haushaltszwang dargestellt — in Wirklichkeit ist es eine politische Priorisierung.
+Heitmeyer beschreibt, wie Nützlichkeit, Verwertbarkeit und Effizienz zum Maßstab für Menschen werden. Wer Einzelfallhilfen durch Gruppenangebote ersetzt und §41a streicht, rechnet in dieser Logik, so unsere Lesart. Der Sparentscheid wird als Haushaltszwang dargestellt — in Wirklichkeit ist es eine politische Priorisierung.
 
 ### → [[Heiner Flassbeck — Deutschlands groesstes Tabu]]
 

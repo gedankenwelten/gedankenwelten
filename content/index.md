@@ -32,6 +32,10 @@ Die Gedankenwelten (luc)
 >
 > Ein Verfassungsgericht hat keine Polizei und keinen Geldbeutel. Es lebt davon, dass man ihm folgt. Susanne Baer saß zwölf Jahre darin und nennt es einen Sicherheitsgurt.
 
+> **25.12.** — [[Zeitgeist/Naomi Klein — Die Liste vor der Krise|Naomi Klein — Die Liste vor der Krise]]
+>
+> Im Juni 2017 sagt Naomi Klein, Trump habe eine giftige Liste, die auf die erste große Krise wartet. Neun Jahre später lässt sich Punkt für Punkt nachsehen, wo sie recht hatte und wo es anders kam.
+
 > **25.12.** — [[Zeitgeist/Jens Bisky — Wie die Weimarer Republik zerstoert wurde|Jens Bisky — Wie die Weimarer Republik zerstört wurde]]
 >
 > Wie hätte sich das Ende von Weimar verhindern lassen? Jens Bisky sagt: Ich weiß es nicht. Er zählt sieben Dinge auf, mit denen rechnen musste, wer es versuchte.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Digitale Souveränität ist das Recht, die Systeme zu gestalten, die uns gestalten. Lacina Koné baut dafür an Afrikas digitalem Markt und fragt Europa, ob es mitbauen will.
 
-> **25.12.** — [[Zeitgeist/Frauke Brosius-Gersdorf — Generationengerechtigkeit im Grundgesetz|Frauke Brosius-Gersdorf — Steht Generationengerechtigkeit im Grundgesetz?]]
->
-> 2021 hat Karlsruhe die Freiheit in die Zeit gestellt. Frauke Brosius-Gersdorf will den Gedanken auf Schulden und Rente anwenden. Wie weit trägt ein Satz, der für das Klima geschrieben wurde?
-
-> → *62 weitere in* [[Zeitgeist]]
+> → *63 weitere in* [[Zeitgeist]]
 
 ### Denker
 

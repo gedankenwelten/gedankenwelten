@@ -221,7 +221,3 @@ Wangs Beobachtung, dass Staatsvertrauen auf KI-Vertrauen übergeht, bestätigt M
 
 Reinhardts strukturelles Argument findet seine empirische Fallstudie
 
-### → [[Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft]]
-
-Heitmeyers Verrohungs-Framework verbindet den Bogen von Teheran über kriminalisierte Aktivisten bis zum normalisierten Tabubruch
-

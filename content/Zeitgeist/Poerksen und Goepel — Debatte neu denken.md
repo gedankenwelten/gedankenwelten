@@ -178,7 +178,7 @@ Carbon liefert die neurowissenschaftliche Empirie für Pörksens Konstruktivismu
 
 ### → [[Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft]]
 
-Heitmeyers „Durchrohung" analysiert strukturell, was Pörksen kommunikativ als „Gamifizierung von Grausamkeit" beschreibt: die Normalisierung von Empathieverlust
+Heitmeyer nennt die Plattformen „Verrohungsmaschinen“, die gesellschaftliche Abstumpfung erzeugen. Göpels „Gamifizierung von Grausamkeit“ ist ein Beispiel dafür, wie das Einüben aussieht
 
 ### → [[Erich Fromm — Psychoanalyse des Faschismus]]
 
