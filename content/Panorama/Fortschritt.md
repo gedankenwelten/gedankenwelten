@@ -83,9 +83,9 @@ Die Alltagsempirie dagegen ist banal und deshalb überzeugend — Herde, die man
 
 ### Der technische Fortschritt liefert nicht, was er verspricht
 
-Der Fortschrittsglaube hat seine Keimzelle im Labor — erst dort dachte man kontinuierliche Verbesserung, dann übertrug die Aufklärungsphilosophie die Figur auf die Gesellschaft. Umso härter trifft der historische Befund aus dem [[NANO Talk — Arbeiten wir zu wenig oder voellig falsch|NANO-Talk]]: Technologischer Fortschritt hat seit der Dampfmaschine **nie** systematisch zu weniger Arbeit geführt. Bei den großen Industrialisierungsschüben nahm die Arbeitszeit tendenziell zu ([Huberman/Minns 2007](https://doi.org/10.1017/S0022050707000253)). Jede Arbeitszeitverkürzung wurde erkämpft.
+Der Fortschrittsglaube hat seine Keimzelle im Labor — erst dort dachte man kontinuierliche Verbesserung, dann übertrug die Aufklärungsphilosophie die Figur auf die Gesellschaft. Eines seiner Versprechen war freie Zeit, und ob er es hält, ist umstritten. Im [[NANO Talk — Arbeiten wir zu wenig oder voellig falsch#Arbeitszeitverkürzung als ökologische Kernforderung|NANO-Talk]] sagt der Soziologe Simon Schaupp, Technik habe noch kein einziges Mal dazu geführt, dass Leute weniger arbeiten. Für den Anfang der Industrialisierung in England spricht einiges für ihn. Danach dreht es sich: In vierzehn Industrieländern hat sich das Arbeitsjahr von 1870 bis 2000 im Schnitt fast halbiert ([Huberman & Minns 2007](https://doi.org/10.1016/j.eeh.2007.03.002), Langzeitvergleich, ab 1950 mit Teilzeit). Die Autoren bringen das mit steigenden Löhnen und dem politischen Gewicht der Arbeitenden in Verbindung. Dass Maschinen allein genügt hätten, zeigen die Zahlen nicht.
 
-Bei KI wiederholt sich das Muster in Echtzeit. Was das Exponentielle mit uns macht, rechnet [[Christian Bauckhage - KI Wir haben noch gar nichts gesehen|Christian Bauckhage]] nüchtern vor; die Reaktion darauf steht in Reckwitz' Umfragebefund: In den USA sind mehr Menschen skeptisch als optimistisch. Er hält das für eine Form von Vernunft. Und davor liegt ohnehin die ältere Frage, die [[Der Zauberlehrling — Vibe Coding und die Eigendynamik der Magie|Der Zauberlehrling]] stellt: Wer Magie ruft, ohne sie zu verstehen, verliert die Kontrolle über die Geister, die er rief.
+Bei der KI ist wieder offen, bei wem der Gewinn ankommt. Was das Exponentielle mit uns macht, rechnet [[Christian Bauckhage - KI Wir haben noch gar nichts gesehen|Christian Bauckhage]] nüchtern vor; die Reaktion darauf steht in Reckwitz' Umfragebefund: In den USA sind mehr Menschen skeptisch als optimistisch. Er hält das für eine Form von Vernunft. Und davor liegt ohnehin die ältere Frage, die [[Der Zauberlehrling — Vibe Coding und die Eigendynamik der Magie|Der Zauberlehrling]] stellt: Wer Magie ruft, ohne sie zu verstehen, verliert die Kontrolle über die Geister, die er rief.
 
 → [Lösungsansatz ↓](#technik-als-gestaltungsaufgabe-behandeln)
 
@@ -184,7 +184,7 @@ Auf der anderen Seite steht [[Rutger Bregman — Ist der Mensch wirklich gut|Rut
 | [[Martin Oetting — Happy Planet Index 2026]] | Zeitgeist | Lösung — ein anderer Maßstab, mit Rangliste |
 | [[Maja Goepel — Mut zur Zukunft]] | Zeitgeist | Lösung — Zukunft als Gestaltungsraum |
 | [[Gabriel Yoran - Die Entkrempelung der Welt]] | Zeitgeist | Problem — die Dinge werden schlechter, während die Kennzahl steigt |
-| [[NANO Talk — Arbeiten wir zu wenig oder voellig falsch]] | Zeitgeist | Problem — technischer Fortschritt hat nie Arbeit gespart |
+| [[NANO Talk — Arbeiten wir zu wenig oder voellig falsch]] | Zeitgeist | Problem — die gewonnene Zeit kommt nicht von allein an |
 | [[Christian Bauckhage - KI Wir haben noch gar nichts gesehen]] | Geistesblitz | Problem — das Exponentielle und unsere Überforderung |
 | [[Der Zauberlehrling — Vibe Coding und die Eigendynamik der Magie]] | Gedanken | Problem — Kontrolle über die gerufenen Geister |
 | [[Tilo Wesche - Rechte der Natur Eigentum Kolonialismus]] | Zeitgeist | Ursache — der Fortschrittsimperativ im Eigentumsbegriff |
@@ -210,3 +210,6 @@ Auf der anderen Seite steht [[Rutger Bregman — Ist der Mensch wirklich gut|Rut
 - [[Neoliberalismus — Was zaehlt]] — welche Bewertungsordnung sich seit 1980 durchgesetzt hat
 - [[Demokratische Wertschoepfung]] — wie Wirtschaften aussähe, das demokratisch verantwortet ist
 - [[Autoritaerer Internationalismus]] — wer die Gestaltungsmacht hält, wenn Technik gestaltet werden soll
+
+> [!note] Korrigiert am 25.12.2026
+> Hier stand als historischer Befund, technischer Fortschritt habe nie zu weniger Arbeit geführt. Das ist Simon Schaupps Satz, und die Studie, die wir dafür nannten, zeigt seit 1870 das Gegenteil. Auch der Link dazu führte zu einem anderen Aufsatz.

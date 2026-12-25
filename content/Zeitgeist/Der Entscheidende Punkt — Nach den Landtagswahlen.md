@@ -308,7 +308,7 @@ Am tragfähigsten ist, was die Forschung einen Statusverlust nennt: Das Materiel
 
 ### → [[Jung und Naiv — 1 Jahr Kanzler Merz|Jung & Naiv — 1 Jahr Kanzler Merz]]
 
-Das ist die Fortsetzung, diesmal ohne von Lucke und Herrmann, und das Urteil über Merz rutscht eine Ebene tiefer. Im Mai ging es ums Handwerk: Herrmanns Kanzler, der keine Mehrheiten organisiert, und von Luckes Eingeständnis, er habe auf Lernfähigkeit gesetzt. Jetzt reden Hensel und Jessen über Haltung, über einen Kanzler, der klar spricht, weil er sich nicht verantwortlich fühlt, und dem das Bewusstsein des Dienens fehlt. Im Mai hatte von Lucke das Szenario einer von der AfD tolerierten Unionsregierung berichtet; Hensel und Kormbaki weisen es nun zurück, weil es die CDU zerlegen würde.
+Das ist die Fortsetzung, diesmal ohne von Lucke und Herrmann, und das Urteil über Merz rutscht eine Ebene tiefer. Im Mai ging es ums Handwerk: Herrmanns Kanzler, der keine Mehrheiten organisiert, und von Luckes Eingeständnis, er habe auf Lernfähigkeit gesetzt. Jetzt reden Hensel und Jessen über Haltung, über einen Kanzler, der klar spricht, weil er sich nicht verantwortlich fühlt, und dem das Bewusstsein des Dienens fehlt. Im Mai hatte Tilo Jung als Berliner Gerücht erzählt, Jens Spahn könnte sich mit Hilfe der AfD zum Kanzler wählen lassen. Von Lucke hielt das schon damals für undenkbar, weil es die Union zerreißen würde; Hensel und Kormbaki weisen es nun für den Moment aus demselben Grund zurück. *(Korrigiert am 25.12.2026: Hier stand, von Lucke habe das Szenario berichtet.)*
 
 ### → [[Philip Manow — Autoritäre Zeiten: Die Macht der Wähler]]
 

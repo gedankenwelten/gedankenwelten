@@ -53,9 +53,9 @@ Quelle: [DER ENTSCHEIDENDE PUNKT: 1 Jahr Kanzler Merz & Groko | Mit Albrecht von
 
 Die Sendung beginnt mit einem selbstkritischen Rückblick: Alle vier hatten ein Jahr zuvor — direkt nach der Wahl von Friedrich Merz — ihre Prognosen abgegeben. Das Ergebnis ist eindeutig: Tilo Jung, der vorausgesagt hatte, die Regierung werde vor allem die Reichen begünstigen und sozial unten sparen, lag richtig. Albrecht von Lucke, der auf die Lernfähigkeit von Merz gehofft hatte, konzidiert seinen Irrtum mit bemerkenswert wenig Federlesens.
 
-> *„Tilo hatte recht. Das passiert."* — Albrecht von Lucke, einräumend
+> *„Lucke war zu gut meinend in der Annahme, da kommt etwas an Fähigkeit des Umdenkens raus.“* — Albrecht von Lucke über sich selbst ([▶ 12:48](https://www.youtube.com/watch?v=ENfbE-kdnNM&t=768))
 
-Von Lucke hatte die These vertreten, das Amt präge den Menschen mehr als der Mensch das Amt. Diese klassische politische Weisheit trifft auf Merz nicht zu. Anders als bei einem 69-Jährigen, dem man grundsätzlich Lernfähigkeit unterstellen könnte, schlägt bei Merz eine impulsgesteuerte Persönlichkeit durch, die sich durch das Kanzleramt nicht hat disziplinieren lassen. Ulrike Herrmann hatte ein Jahr zuvor präzise formuliert, Merz sei *lernunfähig* und habe von Wirtschaft weniger Ahnung als viele andere — beides hat sich bestätigt.
+Von Lucke hatte die These vertreten, das Amt präge den Menschen mehr als der Mensch das Amt. Diese klassische politische Weisheit trifft auf Merz nicht zu. Anders als bei einem 69-Jährigen, dem man grundsätzlich Lernfähigkeit unterstellen könnte, schlägt bei Merz eine impulsgesteuerte Persönlichkeit durch, die sich durch das Kanzleramt nicht hat disziplinieren lassen. Ulrike Herrmann hatte ihm das Amt schon 2025 nicht zugetraut. Jung zitiert sie aus der [Sendung von damals](https://www.youtube.com/watch?v=9Ui9x_ngJwE): Merz wisse von Wirtschaft weniger als viele andere, könne nicht verhandeln und werde keine vier Jahre durchhalten ([▶ 10:27](https://www.youtube.com/watch?v=ENfbE-kdnNM&t=627)). Von Lucke hat dazu das Wort „lernunfähig“ im Ohr ([▶ 9:53](https://www.youtube.com/watch?v=ENfbE-kdnNM&t=593)); in den automatischen Untertiteln von 2025 steht es nicht. In der Sache gibt er ihr heute recht, „im Kern in all diesen Punkten“.
 
 Hans Jessen steuert das prägnanteste Bild bei: Merz' Politikstil sei wie ein Kind, das Autoscooter fährt — er rempelt bei allen an und macht munter weiter. Das Autoscooter-Bild verweist nicht nur auf einen nationalen Stil, sondern auch auf die transatlantische Seelenverwandtschaft: Merz und Trump haben denselben narzisstischen Grundreflex, auf Kritik mit Trotz zu reagieren.
 
@@ -64,7 +64,7 @@ Hans Jessen steuert das prägnanteste Bild bei: Merz' Politikstil sei wie ein Ki
 
 ---
 
-## Der Autoscooter-Kanzler: Strukturelle Lernunfähigkeit
+## Der Autoscooter-Kanzler: Ansagen statt Mehrheiten
 
 [▶ 20:39](https://www.youtube.com/watch?v=ENfbE-kdnNM&t=1239)
 
@@ -146,7 +146,9 @@ Herrmann macht auf einen psychologisch-ökonomischen Mechanismus aufmerksam: Wen
 
 > *„Die Leute sollten länger arbeiten, später in Rente gehen, früher sterben. Die Gesundheitsversorgung wird eingeschränkt, damit sie wahrscheinlich auch wieder früher sterben sollen."* — Tilo Jung
 
-Tilo Jung präsentiert eine Liste von AfD-Forderungen der letzten Jahre, die die Merz-Regierung ohne AfD-Beteiligung umgesetzt hat: Grenzkontrollen mit Zurückweisung, Familiennachzug eingeschränkt, Bürgergeld zu Grundsicherung, ukrainische Geflüchtete aus dem Bürgergeld heraus *(gilt nur für Ankünfte ab 1. April 2025 und war im Mai 2026 noch nicht beschlossen → [[#Faktencheck|Faktencheck]])*, verschärfte Ausweisungsregeln, Lieferkettengesetz geschwächt *(im Mai 2026 erst im parlamentarischen Verfahren → [[#Faktencheck|Faktencheck]])*, Verbrenner-Ausnahmen verlängert. CDU-Generalsekretär Linnemann sei nach Jungs Informationen deprimiert *(ein Bericht darüber fand sich nicht → [[#Faktencheck|Faktencheck]])* — man habe die AfD-Agenda umgesetzt, und die AfD wächst trotzdem. Das zeigt, dass die CDU das Prinzip des Rechtsextremismus nicht versteht: Man kann Populisten nicht dadurch kleinhalten, dass man ihre Politik macht.
+Tilo Jung präsentiert eine Liste von AfD-Forderungen der letzten Jahre, die die Merz-Regierung ohne AfD-Beteiligung umgesetzt hat: Grenzkontrollen mit Zurückweisung, Familiennachzug eingeschränkt, Bürgergeld zu Grundsicherung, ukrainische Geflüchtete aus dem Bürgergeld heraus *(gilt nur für Ankünfte ab 1. April 2025 und war im Mai 2026 noch nicht beschlossen → [[#Faktencheck|Faktencheck]])*, verschärfte Ausweisungsregeln, Lieferkettengesetz geschwächt *(im Mai 2026 erst im parlamentarischen Verfahren → [[#Faktencheck|Faktencheck]])*, Verbrenner-Ausnahmen verlängert.
+
+Ulrike Herrmann schließt daran an ([▶ 2:03:37](https://www.youtube.com/watch?v=ENfbE-kdnNM&t=7417)). Wie sie höre, sei CDU-Generalsekretär Linnemann „ganz deprimiert“ *(ein Bericht darüber fand sich nicht → [[#Faktencheck|Faktencheck]])*: Bei der Migration habe man alles gemacht, und trotzdem zahle es nicht ein. Für sie zeigt das, dass die CDU nicht versteht, wie das mit der AfD funktioniert und wie man sie klein hält. Ihr Gegenbeispiel ist Daniel Günther in Schleswig-Holstein, der geräuschlos regiere und Probleme mit der Migration löse, statt sie ständig zum Thema zu machen.
 
 ---
 
@@ -183,13 +185,17 @@ Von Lucke erklärt das Paradox. Reiche hat erkannt, dass Merz eine Lücke gelass
 
 [▶ 116:37](https://www.youtube.com/watch?v=ENfbE-kdnNM&t=6997)
 
-Die Runde ist sich einig: Merz wird bis 2029 keine Wähler zurückgewinnen. Die AfD wächst weiter, nicht weil Migration das zentrale Thema bleibt — die Zahlen gehen zurück — sondern weil das Grundgefühl bleibt: *die können es einfach nicht*.
+Von Lucke hat die Hoffnung auf Merz weitgehend aufgegeben: Er sehe dessen Lernfähigkeit nicht mehr und auch keine Wende in der Wirtschaft ([▶ 2:11:43](https://www.youtube.com/watch?v=ENfbE-kdnNM&t=7903)). Dass die Migrationszahlen gesunken sind, hole keine AfD-Wähler zurück. Den entscheidenden Punkt sieht er in einem Satz, der in der Runde schon gefallen war: „Die können es nicht“ ([▶ 1:58:27](https://www.youtube.com/watch?v=ENfbE-kdnNM&t=7107)).
 
-Ulrike Herrmann gibt wieder, was in Berlin umgeht: Jens Spahn schiele darauf, Merz als Kanzler zu ersetzen — entweder durch eine Minderheitsregierung mit AfD-Duldung oder durch eine Neukonfiguration vor 2029. Daraus entwickelt sie ein Szenario: Wenn 2029 Spahn für die CDU und Klingbeil für die SPD antreten — beide unbeliebt —, entsteht ein riesiges Feld in der Mitte. Jemand wie Hendrik Wüst könnte als unabhängiger Kandidat in dieses Vakuum stoßen, CDU und SPD zerstören, vor der AfD landen — eine Bewegungspartei, wie Macron oder Sebastian Kurz sie vorgemacht haben. Von Lucke folgt ihr darin ausdrücklich nicht („Ich bin da nicht bei dir, Ulrike“).
+Tilo Jung gibt wieder, was er seit mindestens einem Jahr in Berlin von immer mehr Leuten höre, ohne Namen zu nennen: Jens Spahn wolle Merz noch in dieser Legislaturperiode als Kanzler ersetzen, mit einer Minderheitsregierung, die sich auf die AfD stützt, oder gleich gemeinsam mit ihr ([▶ 2:06:01](https://www.youtube.com/watch?v=ENfbE-kdnNM&t=7561)).
 
-> *„Diese beiden Parteien der politischen Mitte könnten in die Zange geraten — von links durch eine erstarkende Linkspartei, von rechts durch die AfD. Das ist keine unwahrscheinliche Perspektive."* — Albrecht von Lucke
+Ulrike Herrmann kann sich das vorstellen und denkt weiter ([▶ 2:07:34](https://www.youtube.com/watch?v=ENfbE-kdnNM&t=7654)): Träten 2029 Spahn für die CDU und Klingbeil für die SPD an, beide unbeliebt, bliebe in der Mitte ein riesiges Feld frei. Jemand wie Hendrik Wüst könnte dann als unabhängiger Kandidat mit eigener Partei antreten und vor der AfD landen; CDU und SPD wären zerstört. Deutschland wäre reif für eine Bewegungspartei wie bei Macron oder Sebastian Kurz.
 
-Ulrike Herrmann macht das ökonomische Grundproblem scharf: Bundesrepublikanische Regierungen haben ihren Erfolg immer daran gemessen, dass sie etwas zu verteilen hatten. In einer schrumpfenden oder stagnierenden Wirtschaft mit wachsender Ungleichheit fehlt diese Grundlage. Und keine Partei der Mitte hat bisher eine Antwort, wie man Menschen in einer solchen Situation Stabilität und Teilhabe vermittelt, ohne auf nationalistisches Ressentiment zu setzen.
+Von Lucke hält beides für unwahrscheinlich. Eine Minderheitsregierung mit der AfD sei „gar nicht denkbar“, sie würde die Union zerreißen ([▶ 2:12:41](https://www.youtube.com/watch?v=ENfbE-kdnNM&t=7961)). Und für eine Bewegung wie die von Macron sehe er „den Charismatiker hier bei uns nicht“ ([▶ 2:20:41](https://www.youtube.com/watch?v=ENfbE-kdnNM&t=8441)). Seine Sorge ist eine andere, er hat sie schon vorher am Beispiel Frankreichs beschrieben. Wenn die Regierung keinen Fuß auf den Boden bekomme, sei es nicht unwahrscheinlich:
+
+> *„… dass sich diese beiden Parteien, Union und SPD, in der Mitte immer mehr ineinander verhakt schrumpfenderweise betätigen, während die Linkspartei […] und auf der Rechten die AfD immer weiter wachsen.“* — Albrecht von Lucke ([▶ 2:01:25](https://www.youtube.com/watch?v=ENfbE-kdnNM&t=7285))
+
+Auch das ökonomische Grundproblem benennt er ([▶ 1:59:03](https://www.youtube.com/watch?v=ENfbE-kdnNM&t=7143)): Voraussetzung für den Erfolg einer Regierung sei in der Bundesrepublik bisher immer gewesen, dass sie etwas zu verteilen hatte. Für eine schrumpfende Wirtschaft gebe es bisher kein anderes Modell, und auch diese Regierung habe keine andere Antwort. Springt die Wirtschaft nicht an, rechnet er mit ihrem weiteren Abstieg und damit, dass die Leute weiter zur AfD laufen.
 
 > [!question] Weitergedacht
 > Welche politische Kraft könnte das Vakuum füllen, das entsteht, wenn CDU und SPD gleichzeitig schrumpfen? Und wäre eine neue Mitte-Bewegung stabilisierend oder würde sie die demokratische Fragmentierung verstärken?
@@ -291,8 +297,8 @@ Ulrike Herrmann macht das ökonomische Grundproblem scharf: Bundesrepublikanisch
 > Quelle: [ZDFheute, 21.04.2026](https://www.zdfheute.de/politik/deutschland/merz-rente-basisabsicherung-spd-kritik-100.html)
 
 > [!warning] Nicht verifizierbar — Linnemann „deprimiert“
-> **Jung: Generalsekretär Linnemann sei „ganz deprimiert“, weil man bei der Migration alles gemacht habe und es trotzdem nicht einzahle.**
-> Jung beruft sich auf Gehörtes („wie ich jetzt höre“, [▶ 123:30](https://www.youtube.com/watch?v=ENfbE-kdnNM&t=7410)). Ein Bericht über eine solche Äußerung ließ sich nicht finden.
+> **Herrmann: Generalsekretär Linnemann sei „ganz deprimiert“, weil man bei der Migration alles gemacht habe und es trotzdem nicht einzahle.**
+> Herrmann beruft sich auf Gehörtes („wie ich jetzt höre“, [▶ 2:03:37](https://www.youtube.com/watch?v=ENfbE-kdnNM&t=7417)). Ein Bericht über eine solche Äußerung ließ sich nicht finden.
 
 > [!warning] Vereinfacht — Produktivität „seit 1760 jedes Jahr um 1,5 %“
 > **Herrmann: Die Produktivität im Kapitalismus wächst seit 1760 jedes Jahr um ungefähr 1,5 %. KI sei Teil dieses normalen Prozesses.**
@@ -303,6 +309,9 @@ Ulrike Herrmann macht das ökonomische Grundproblem scharf: Bundesrepublikanisch
 > **Von Lucke: Die Migrationswerte sind gesunken, ohne dass AfD-Wähler zurückkehren.**
 > Das BAMF zählte 2025 113.236 Asylerstanträge, 50,7 % weniger als 2024 mit 229.751 ([BAMF, 12.01.2026](https://www.bamf.de/SharedDocs/Meldungen/DE/2026/260112-asylzahlen-dezember-und-gesamtjahr-2025.html)). Der Rückgang begann schon vor der Regierung Merz: 2024 lagen die Erstanträge 30,2 % unter 2023 mit 329.120 ([BAMF, 2025](https://www.bamf.de/SharedDocs/Meldungen/DE/2025/250109-asylzahlen-dezember-und-gesamtjahr-2024.html)).
 > Quelle: [BAMF, Asylzahlen Gesamtjahr 2025](https://www.bamf.de/SharedDocs/Meldungen/DE/2026/260112-asylzahlen-dezember-und-gesamtjahr-2025.html)
+
+> [!note] Korrigiert am 25.12.2026
+> Mehrere Sätze standen beim falschen Sprecher. Das Gerücht über Spahn und die AfD erzählt Tilo Jung, nicht Ulrike Herrmann; die Bemerkung über Linnemann macht sie, nicht er. Dass Regierungen bisher immer etwas zu verteilen hatten, sagt Albrecht von Lucke, und die Nägel zum eigenen Sarg sind Hans Jessens Bild. Ein Zitat von Luckes war frei zusammengezogen, jetzt steht der Wortlaut da. Bei „Tilo hatte recht“ reden mehrere durcheinander, der Sprecher ist nicht sicher zu hören; der Satz ist ersetzt. „Lernunfähig“ schreibt von Lucke Herrmann aus der Erinnerung zu, belegt ist es für 2025 nicht. Dass die ganze Runde Merz bis 2029 abgeschrieben habe, stand hier zu Unrecht. Geprüft am Ton.
 
 ---
 
@@ -322,7 +331,7 @@ Die Fortsetzung. Hier gilt die Reform vor allem als Symbol; MONITOR zeigt im Dez
 
 ### → [[DenkerVita/Kevin Kuehnert|Kevin Kühnert — Verteilungspolitik und soziale Demokratie]]
 
-Kühnert beschreibt von innen, wie die Politik seit den Neunzigern „verlernt hat, in diesen Kategorien zu denken“: Löhne, Steuern, Verteilung, öffentliche Infrastruktur, Wohnen ([[Zeitgeist/Kevin Kuehnert — Lobbyist fuer die Zivilgesellschaft#Die verschobene Frage: vom Sozialen ins Kulturelle|MARCANT]]). Von Lucke zieht in dieser Sendung den härteren Schluss für die SPD: Sie schmiede die Nägel zu ihrem eigenen Sarg.
+Kühnert beschreibt von innen, wie die Politik seit den Neunzigern „verlernt hat, in diesen Kategorien zu denken“: Löhne, Steuern, Verteilung, öffentliche Infrastruktur, Wohnen ([[Zeitgeist/Kevin Kuehnert — Lobbyist fuer die Zivilgesellschaft#Die verschobene Frage: vom Sozialen ins Kulturelle|MARCANT]]). Hans Jessen zieht in dieser Sendung den härteren Schluss für die SPD: Sie schmiede „die Nägel zu ihrem eigenen Sarg“ ([▶ 1:07:57](https://www.youtube.com/watch?v=ENfbE-kdnNM&t=4077)). Von Lucke stimmt ihm zum Teil zu.
 
 ### → [[Zeitgeist/Der Entscheidende Punkt — Siegmund wird Ministerpraesident#Die letzten Punkte|Der Entscheidende Punkt — Siegmund wird Ministerpräsident]]
 

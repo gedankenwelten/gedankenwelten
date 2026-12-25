@@ -322,7 +322,7 @@ Dieselbe Leerstelle, aus der Medizin gedacht. Reckwitz' Befund, die moderne Kult
 
 ### → [[Panorama/Fortschritt|Panorama — Fortschritt]]
 
-Diese Note ist die Wirbelsäule eines neuen Panoramas: 29 Notes im Bestand kreisen um das Fortschrittsversprechen, ohne bisher verbunden zu sein — Hegel gegen Schopenhauer, Mishra und Crenshaw zur Frage *für wen und wie lange*, der Befund, dass technischer Fortschritt nie Arbeit gespart hat. Reckwitz liefert den Begriffsapparat, der den Cluster zusammenhält.
+Diese Note ist die Wirbelsäule eines neuen Panoramas: 29 Notes im Bestand kreisen um das Fortschrittsversprechen, ohne bisher verbunden zu sein — Hegel gegen Schopenhauer, Mishra und Crenshaw zur Frage *für wen und wie lange*, der Streit, ob technischer Fortschritt je Arbeit gespart hat. Reckwitz liefert den Begriffsapparat, der den Cluster zusammenhält.
 
 ### → [[Hartmut Rosa — Resonanz und Unverfügbarkeit]]
 

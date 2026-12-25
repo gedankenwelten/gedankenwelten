@@ -107,7 +107,7 @@ Schaupp macht den direktesten politischen Vorschlag: *Arbeitszeitverkürzung bei
 
 Braesemann ist skeptischer gegenüber Makrolösungen. Der Coronaschock habe gezeigt, wie schnell pauschale Reduzierungen negative Folgen haben. Lieber kleinere, maßgeschneiderte Interventionen — wie beim Elterngeld im Vergleich zu Island. Schaupp und Redecker widersprechen nicht dem Prinzip, wohl aber der Bescheidenheit: *„Man muss an allen Schrauben drehen"* (Redecker). Die strukturellen Probleme sind zu groß für Mikropolitik.
 
-Schaupp schärft nach: Technologischer Fortschritt hat historisch *noch nie* zu weniger Arbeit geführt — nicht bei der Dampfmaschine, nicht danach. Im Gegenteil: Die Möglichkeit, Arbeitskräfte durch Maschinen zu ersetzen, verbessert die Verhandlungsposition der Arbeitgeber. *„Entsprechend haben wir die Entwicklung, dass bei den großen Industrialisierungsschüben die Arbeitszeit tendenziell eher zunimmt."*
+Schaupp schärft nach [▶ 54:52](https://www.youtube.com/watch?v=PCPoI5vGb6s&t=3292): In der Geschichte des Kapitalismus habe technologische Entwicklung *„noch nie, noch kein einziges Mal“* dazu geführt, dass Leute weniger arbeiten. Der Zusammenhang laufe, wenn überhaupt, andersherum. Wer Menschen durch Maschinen ersetzen kann, verhandelt aus der stärkeren Position und kann sie dazu bringen, noch mehr Stunden zu akzeptieren. *„Und entsprechend haben wir auch die Entwicklung, dass bei den großen Industrialisierungsschüben […] die Arbeitszeit tendenziell eher zunimmt und eben nicht abnimmt.“* *(das gilt wohl für den Anfang; von 1870 bis 2000 hat sich das Arbeitsjahr in den Industrieländern im Schnitt fast halbiert → [[#Faktencheck|Faktencheck]])*
 
 ---
 
@@ -171,11 +171,17 @@ Das ist kein Sentimentalismus. Es ist eine politische Herleitung: Wer Sorgearbei
 > [!success] Bestätigt — Island Frauenstreik 1975: 90% der Frauen
 > Am 24. Oktober 1975 streikten rund 90% der isländischen Frauen. Quelle: [Icelandmag: The 1975 Women's Strike](https://icelandmag.is/article/1975-womens-strike-when-90-icelandic-women-went-strike-protest-gender-inequality)
 
-> [!success] Bestätigt — Historisch: Technologisierung führt nicht zu weniger Arbeit
-> Technologischer Fortschritt hat seit der Dampfmaschine nicht systematisch zu Arbeitszeitreduktion geführt — Arbeitszeitverkürzungen wurden erkämpft, nicht geschenkt. Quelle: [Huberman/Minns, 2007 — The times they are not changin'](https://doi.org/10.1017/S0022050707000253)
+> [!warning] Vereinfacht — Technik habe „noch kein einziges Mal“ zu weniger Arbeit geführt
+> [▶ 54:52](https://www.youtube.com/watch?v=PCPoI5vGb6s&t=3292). Für den Anfang spricht einiges dafür: In England arbeiteten Männer 1830 deutlich mehr Stunden im Jahr als 1760, wohl ein Fünftel oder mehr. Ob das an den Maschinen lag, ist offen, denn gerade im Gewerbe fand der Autor keinen Anstieg. Danach dreht sich die Richtung. In vierzehn Industrieländern sank das Arbeitsjahr von rund 3.100 Stunden 1870 auf rund 1.600 im Jahr 2000, in Deutschland von knapp 3.300 auf knapp 1.500. Schon von 1870 bis 1913, mitten in der Hochindustrialisierung, sank es in dreizehn der vierzehn Länder, nur in Kanada nicht. Ab 1950 zählt die Reihe Teilzeit mit; doch auch die volle Woche schrumpfte, von gut 64 Stunden 1870 auf rund 40 im Jahr 1980.
+>
+> Dass die Maschinen das von allein bewirkt hätten, zeigt die Reihe nicht. Die Studie bringt kürzere Zeiten mit steigenden Löhnen zusammen und mit dem politischen Gewicht der Arbeitenden: vor 1913 in Europa mit dem Wahlrecht, wenn auch schwach belegt, ab 1970 mit den Gewerkschaften. Zu Schaupps Gedanken, dass die Verhandlungsmacht zählt, passt das.
+> Quelle: [Huberman & Minns 2007](https://doi.org/10.1016/j.eeh.2007.03.002) ([freie Fassung von 2005](https://www.tcd.ie/triss/assets/PDFs/iiis/iiisdp95.pdf), aus ihr stammen die Zahlen) · [Voth 2001](https://doi.org/10.1017/s0022050701042085) (Einzelstudie nach Zeugenaussagen vor Gericht, große Unsicherheit) · für Westdeutschland ab 1960 unsere Rechnung in [[Zeitgeist/Florian Butollo — Das knappe Gut Arbeit#Als es einmal ging|Das knappe Gut Arbeit]]
 
 > [!note] Korrigiert am 24.12.2026
 > In der Frage zur Sorgearbeit stand als Satz Eva von Redeckers, man versuche das Notwendige „unsichtbar“ zu halten. Gesagt hat sie „unten zu halten“.
+
+> [!note] Korrigiert am 25.12.2026
+> Schaupps Satz, Technik habe noch nie zu weniger Arbeit geführt, stand hier als „bestätigt“. Die Studie, auf die wir uns beriefen, zeigt für die Zeit seit 1870 das Gegenteil, und unser Link führte zu einem ganz anderen Aufsatz. Einordnung, Verbindung zu Marx und die Frage am Ende sind neu gefasst.
 
 ---
 
@@ -191,6 +197,8 @@ Das ist kein Sentimentalismus. Es ist eine politische Herleitung: Wer Sorgearbei
 - [Statistics Iceland: Unadjusted gender pay gap 10.4% (2024)](https://www.statice.is/publications/news-archive/social-affairs/unadjusted-gender-pay-gap-2024/)
 - [IW Köln: Bundesweit fehlen über 306.000 U3-Kitaplätze](https://www.iwkoeln.de/presse/pressemitteilungen/wido-geis-thoene-bundesweit-fehlen-ueber-306000-u3-kitaplaetze.html)
 - [Icelandmag: The 1975 Women's Strike](https://icelandmag.is/article/1975-womens-strike-when-90-icelandic-women-went-strike-protest-gender-inequality)
+- [Huberman & Minns 2007](https://doi.org/10.1016/j.eeh.2007.03.002): *The times they are not changin'* — Tage und Stunden der Arbeit in vierzehn Ländern, 1870 bis 2000 ([freie Fassung von 2005](https://www.tcd.ie/triss/assets/PDFs/iiis/iiisdp95.pdf))
+- [Voth 2001](https://doi.org/10.1017/s0022050701042085): *The Longest Years* — Arbeitszeit in England, 1760 bis 1830
 
 *Im Gespräch erwähnte Werke und Konzepte:*
 - Eva von Redecker: *Dieser Drang nach Härte. Über den neuen Faschismus* (2026, S. Fischer)
@@ -221,7 +229,7 @@ Der Talk fragt, ob wir falsch arbeiten, Dara, wer darüber entscheidet, wie lang
 
 ### → [[Denker/Walther Ziegler — Marx in 60 Minuten]]
 
-Der NANO-Talk greift Marx' "Maschinenfragment" auf, ohne es zu benennen: Die historische Beobachtung, dass technologischer Fortschritt nie zu weniger Arbeit führte, ist Marx' Paradox der Automatisierung im Kapitalismus — Maschinen steigern Profit, nicht Freizeit. Schaupp macht dasselbe Argument für KI. Die Marx-Note liefert die ideengeschichtliche Tiefenschicht für Schaupps Analyse.
+Bei Ziegler hofft Marx auf das Reich der Freiheit: Eines Tages sind die Maschinen so produktiv, dass der Einzelne nicht mehr so lange arbeiten muss. Schaupp nennt den Haken. Dieselbe Maschine macht den Menschen ersetzbar und schwächt ihn, wenn über die gewonnene Zeit verhandelt wird. Dass die Arbeitszeit seit 1870 trotzdem sank, spricht eher für Marx' Hoffnung, und die Frage, wer das durchgesetzt hat, eher für Schaupp. Den Namen Marx nennt in der Runde niemand, die Verbindung ist unsere.
 
 ### → [[Zeitgeist/Clara Mattei — Geschichte der Austeritaetspolitik]]
 
@@ -259,6 +267,6 @@ Schaupps Beschleunigungsmaschine aus der Nähe: Butollo fragt eine Podcasterin, 
 
 > [!question] Was Sokrates vielleicht gefragt hätte
 > - Braesemann plädiert für maßgeschneiderte Mikro-Interventionen, Schaupp für strukturelle Transformation. *Können beide recht haben — oder schließen sie sich aus?*
-> - Wenn technologischer Fortschritt historisch noch nie zu weniger Arbeit geführt hat — *warum glauben wir weiterhin daran, dass KI der erste Ausnahmefall sein könnte?*
+> - Von 1870 bis 2000 hat sich das Arbeitsjahr in den Industrieländern fast halbiert, während die Maschinen immer besser wurden. Die KI mache nach ersten Studien eher mehr Arbeit, heißt es in der Runde. *Was war damals anders: die Technik, die Löhne oder die Menschen, die kürzere Tage durchsetzen konnten?*
 > - Redecker sagt: Das älteste Zeichen von Sorge sind bronzezeitliche Skelette mit geheilten Knochen. *Wie viel politische Kraft steckt in dieser Erinnerung — und warum reicht sie offenbar nicht?*
 > - *Ist die Donut-Ökonomie eine realistische Utopie oder ein beruhigendes Bild, das die Machtfrage umgeht?*

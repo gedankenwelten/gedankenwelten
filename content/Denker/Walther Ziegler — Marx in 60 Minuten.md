@@ -158,7 +158,7 @@ Quelle: [Marx in 60 Minuten](https://www.youtube.com/watch?v=thoI8naBo4E)
 
 [▶ 64:38](https://www.youtube.com/watch?v=thoI8naBo4E&t=3878) — *„Der wirkliche Reichtum der Gesellschaft hängt nicht ab von der Länge der Mehrarbeit, sondern von ihrer Produktivität."* Die Produktivität ist heute so hoch, dass Millionen Menschen von der Arbeit „freigestellt" sind — nur heißt das bei uns Arbeitslosigkeit, nicht Freiheit.
 
-[▶ 66:10](https://www.youtube.com/watch?v=thoI8naBo4E&t=3970) — *„Das Reich der Freiheit beginnt in der Tat erst da, wo das Arbeiten, das durch Not und äußere Zweckmäßigkeit bestimmt ist, aufhört."* Marx' schönste Vision: Wenn die Maschinen genug produzieren, könnte der Mensch nur noch 20 Stunden arbeiten — den Rest der Zeit der Selbstentfaltung, der Kunst, der Wissenschaft, der Kultur widmen. Ziegler vermutet: Marx wäre heute ein Verfechter des bedingungslosen Grundeinkommens.
+[▶ 66:10](https://www.youtube.com/watch?v=thoI8naBo4E&t=3970) — *„Das Reich der Freiheit beginnt in der Tat erst da, wo das Arbeiten, das durch Not und äußere Zweckmäßigkeit bestimmt ist, aufhört."* Marx' schönste Vision: Wenn die Maschinen genug produzieren, muss der Mensch vielleicht nicht mehr so lange arbeiten und kann sich der Kunst, der Wissenschaft, der Kultur widmen. Ziegler malt es mit zwanzig Stunden aus. Ziegler vermutet: Marx wäre heute ein Verfechter des bedingungslosen Grundeinkommens.
 
 ---
 
@@ -209,7 +209,7 @@ Quelle: [Marx in 60 Minuten](https://www.youtube.com/watch?v=thoI8naBo4E)
 - [[Walther Ziegler — Habermas in 60 Minuten]] — Habermas antwortet auf Marx: Nicht der Klassenkampf, sondern die Sprache ist der Motor der Geschichte. Habermas übernimmt Marx' Kritik an instrumenteller Rationalität (Kolonialisierung der Lebenswelt durch Markt und Bürokratie), löst aber das Emanzipationspotenzial aus der Ökonomie heraus und verortet es in der kommunikativen Vernunft — kein Endziel, aber eine Richtung.
 - [[Walther Ziegler — Camus in 60 Minuten]] — Camus kritisiert Marx direkt: Die Idee eines Endziels der Geschichte ist eine unzulässige Sinnerklärung, die ganze Generationen verheizt. Der historische Materialismus als säkulare Heilslehre — nicht weniger eine Flucht als die Religion
 - [[Kojin Karatani — Tauschformen und die Ueberwindung der Triade]] — Karatani ist der schärfste zeitgenössische Marx-Kritiker aus dem marxistischen Lager: Marx behandelte Staat und Nation als bloßen Überbau des Kapitals. Karatani zeigt, warum genau das alle Revolutionen scheitern ließ — Staat und Nation sind eigenständige Tausch-Modi (B und A), keine Ableitung von Mode C.
-- [[Zeitgeist/NANO Talk — Arbeiten wir zu wenig oder voellig falsch]] — Schaupp greift implizit Marx' "Maschinenfragment" auf: Technologie erhöht nie die Freizeit, sondern die Verhandlungsmacht des Kapitals. NANO liefert den aktuellen Beweis für KI.
+- [[Zeitgeist/NANO Talk — Arbeiten wir zu wenig oder voellig falsch]] — Bei Ziegler hofft Marx auf eine Zeit, in der die Maschinen so viel schaffen, dass der Einzelne vielleicht nicht mehr so lange arbeiten muss. Der Soziologe Simon Schaupp nennt dort den Haken: Wer durch eine Maschine ersetzbar ist, verhandelt schlechter über die gewonnene Zeit. Die Verbindung ziehen wir.
 
 ### → [[Tsitsi Dangarembga - Feministische Stimme Afrikas]]
 

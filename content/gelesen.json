@@ -5,8 +5,8 @@
  "pfade": [
   {
    "pfad": "/DenkerVita/Hans-Maggi",
-   "leser": 255,
-   "aufrufe": 288
+   "leser": 256,
+   "aufrufe": 289
   },
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
@@ -145,8 +145,8 @@
   },
   {
    "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
-   "leser": 8,
-   "aufrufe": 8
+   "leser": 7,
+   "aufrufe": 7
   },
   {
    "pfad": "/Denker/Rainer-Mausfeld-Warum-schweigen-die-Lämmer",
@@ -310,8 +310,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 155,
-     "aufrufe": 176
+     "leser": 156,
+     "aufrufe": 177
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -320,8 +320,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 35,
-     "aufrufe": 37
+     "leser": 34,
+     "aufrufe": 36
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -360,8 +360,8 @@
     },
     {
      "pfad": "/Geistesblitz/Judith-Mangelsdorf-Flourishing-und-Mattering",
-     "leser": 6,
-     "aufrufe": 8
+     "leser": 5,
+     "aufrufe": 7
     },
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
@@ -615,8 +615,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 255,
-     "aufrufe": 288
+     "leser": 256,
+     "aufrufe": 289
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -755,8 +755,8 @@
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
-     "leser": 8,
-     "aufrufe": 8
+     "leser": 7,
+     "aufrufe": 7
     },
     {
      "pfad": "/Denker/Rainer-Mausfeld-Warum-schweigen-die-Lämmer",
@@ -925,8 +925,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 374,
-     "aufrufe": 415
+     "leser": 375,
+     "aufrufe": 416
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1230,8 +1230,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 374,
-     "aufrufe": 415
+     "leser": 375,
+     "aufrufe": 416
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1530,8 +1530,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 210,
-     "aufrufe": 210
+     "leser": 211,
+     "aufrufe": 211
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -1739,11 +1739,6 @@
      "aufrufe": 4
     },
     {
-     "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
-     "leser": 4,
-     "aufrufe": 4
-    },
-    {
      "pfad": "/Zeitgeist/Marcant-und-Maren-Kindheit-in-der-Neonazi-Szene",
      "leser": 4,
      "aufrufe": 4
@@ -1780,6 +1775,11 @@
     },
     {
      "pfad": "/DenkerVita/Torsten-Heinrich",
+     "leser": 3,
+     "aufrufe": 3
+    },
+    {
+     "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
      "leser": 3,
      "aufrufe": 3
     },

@@ -400,7 +400,7 @@ Matthias Quent zitierte im September einen Zwischenruf aus demselben Landtag, *�
 
 ### → [[Zeitgeist/Jung und Naiv — 1 Jahr Kanzler Merz|Jung & Naiv — 1 Jahr Kanzler Merz]]
 
-Ein Jahr nach dem Streit, an den Jung zum Schluss erinnert (die Sendung zum Koalitionsvertrag), gestand Lucke dort *„Tilo hatte recht“*, hier folgt der „Lehrling im Kanzleramt“. Dass Merz keine Mehrheiten am Telefon baut, sagte dort Ulrike Herrmann, an der Adenauer-Stiftung und am EU-Gipfel; hier erzählt Lehmann es von den Kreisvorsitzenden.
+Ein Jahr nach dem Streit, an den Jung zum Schluss erinnert (die Sendung zum Koalitionsvertrag), gestand Lucke dort, er sei *„zu gut meinend“* gewesen, hier folgt der „Lehrling im Kanzleramt“. Dass Merz keine Mehrheiten am Telefon baut, sagte dort Ulrike Herrmann, an der Adenauer-Stiftung und am EU-Gipfel; hier erzählt Lehmann es von den Kreisvorsitzenden. *(Korrigiert am 25.12.2026: Hier stand als Luckes Satz „Tilo hatte recht“; wer das sagt, ist am Ton nicht sicher zu hören.)*
 
 ### → [[Panorama/Wie kann Demokratie funktionieren#Was kann direkte Demokratie — und was nicht?|Panorama: Wie kann Demokratie funktionieren? — Was kann direkte Demokratie?]]
 
