@@ -1181,6 +1181,9 @@ Humboldt aktualisiert diesen Index automatisch nach jeder Tiefenanalyse.
 ## Gerlinde Feiel-Schmidt
 **Status:** ✓ Vollanalyse → [[DenkerVita/Gerlinde Feiel-Schmidt]]
 
+## Bernhard Pörksen
+**Status:** ✓ Vollanalyse → [[DenkerVita/Bernhard Poerksen]]
+
 ## Bernhard Seiwald
 **Status:** ✓ Vollanalyse → [[DenkerVita/Bernhard Seiwald]]
 

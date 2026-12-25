@@ -1014,6 +1014,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## P
 
+**[[DenkerVita/Bernhard Poerksen|Bernhard Pörksen]]** — Medienwissenschaftler (*1969 in Freiburg im Breisgau), Professor in Tübingen; Filterclash statt Filterblase, redaktionelle Gesellschaft, Zuhören mit Ich-Ohr und Du-Ohr; *Die große Gereiztheit* (2018), *Zuhören* (2025)
+
 **[[DenkerVita/Zack Polanski|Zack Polanski]]** — Vorsitzender der Grünen in England und Wales (* 1982), früher Schauspieler; verbindet Klima und Ungleichheit zum „Öko-Populismus“
 
 **[[DenkerVita/Bojan Pancevski|Bojan Pancevski]]** — Journalismus, Chefkorrespondent für europäische Politik beim Wall Street Journal, rekonstruierte die Nord-Stream-Sprengung durch eine ukrainische Gruppe

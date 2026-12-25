@@ -9,7 +9,7 @@ tags:
   - debattenkultur
   - medien
   - demokratie
-  - year-2025
+  - year-2026
 aliases:
   - Pörksen Göpel Debattenkultur
   - Debatte Neu Denken
@@ -48,7 +48,7 @@ Quelle: [Debatte NEU DENKEN mit Bernhard Pörksen und Maja Göpel](https://www.y
 
 ### Konstruktivismus als Werkzeug — nicht als Ideologie
 
-[▶ 3:57](https://www.youtube.com/watch?v=5HVhsYhmxTg&t=237) Pörksen erzählt, wie er über die Begegnung mit Heinz von Foerster zum Konstruktivismus kam — als 27-jähriger Volontär schrieb er dem 87-jährigen Kybernetiker einen Brief, kündigte seinen Job und verbrachte drei Wochen auf einem Hügel in Kalifornien mit ihm. Daraus entstand *Wahrheit ist die Erfindung eines Lügners*.
+[▶ 3:57](https://www.youtube.com/watch?v=5HVhsYhmxTg&t=237) Pörksen erzählt, wie er über die Begegnung mit Heinz von Foerster zum Konstruktivismus kam — als 27-jähriger Volontär schrieb er dem Kybernetiker, der Mitte achtzig war, einen Brief, kündigte seinen Job und verbrachte drei Wochen auf einem Hügel in Kalifornien mit ihm. Daraus entstand *Wahrheit ist die Erfindung eines Lügners*.
 
 Heute sieht Pörksen den Titel kritisch: Die fröhliche Distanz zu allem Faktischen sei ihm „abhanden gekommen". Der Satz könnte als Playbook für alternative Fakten gelesen werden. Für ihn war der Konstruktivismus immer eine **Philosophie der Unterlegenen** — ein Korrektiv gegen ideologische Wahrheitsansprüche. Doch in einer Welt, in der Wahrheitsrelativismus dominant wird, braucht es ein Gegenkorrektiv.
 
@@ -93,7 +93,7 @@ Pörksen bestätigt aus seiner Erfahrung im Silicon Valley: [▶ 35:46](https://
 
 **3. Dialogmythos** [▶ 53:23](https://www.youtube.com/watch?v=5HVhsYhmxTg&t=3203) — Vorschnelle Dialogbehauptungen sind gefährlich. Zwei Stunden mit einem AfD-Vertreter werden als „gelingender Dialog" inszeniert — aber Menschen erkennen Heuchelei sofort. Wenn Dialog nur Fassadenkommunikation ist, zerstört er Vertrauen.
 
-**4. Filterblasenmythos** [▶ 56:30](https://www.youtube.com/watch?v=5HVhsYhmxTg&t=3390) — Eli Parisers These der algorithmischen Selbstisolation ist empirisch nicht belegt. Pörksens Gegenkonzept: **Filterclash** — wir leiden nicht unter zu wenig, sondern unter zu viel Konfrontation mit anderen Weltsichten. Jeder Klick ist „ein Ticket in ein anderes Wirklichkeitsuniversum". Das erzeugt eine **Gereiztheit** als Grundstimmung. Göpel wendet ein, dass durch die Übernahme von X durch Musk eine kuratierte Schließung stattfinde — Pörksen räumt ein, dass „digitaler Feudalismus" die Schließung leichter mache.
+**4. Filterblasenmythos** [▶ 56:30](https://www.youtube.com/watch?v=5HVhsYhmxTg&t=3390) — Eli Parisers These der algorithmischen Selbstisolation hält Pörksen für empirisch nicht belegt *(die Studien sind sich da nicht einig → [[#Faktencheck|Faktencheck]])*. Pörksens Gegenkonzept: **Filterclash** — wir leiden nicht unter zu wenig, sondern unter zu viel Konfrontation mit anderen Weltsichten. Jeder Klick ist „ein Ticket in ein anderes Wirklichkeitsuniversum". Das erzeugt eine **Gereiztheit** als Grundstimmung. Göpel wendet ein, dass durch die Übernahme von X durch Musk eine kuratierte Schließung stattfinde — Pörksen räumt ein, es könne sein, dass der „digitale Feudalismus“ die Schließung erleichtere, bleibt aber dabei, dass man dem anderen im Netz nicht entkomme.
 
 **5. Polarisierungsmythos** [▶ 68:40](https://www.youtube.com/watch?v=5HVhsYhmxTg&t=4120) — In den meisten europäischen Ländern sei die Polarisierungsangst stark verbreitet, das Gefühl aber, so zeigten soziologische Studien, im Vergleich zu den USA übertrieben, „zumindest etwas“ und abseits der Reizthemen. Pörksens Unterscheidung: Zu viel **Spektakelpolarisierung** (personalisiertes Auftrumpfen), zu wenig **programmatische Polarisierung** (Ringen um sachlich begründete Gegensätze, Visionen statt Emotionen).
 
@@ -115,8 +115,10 @@ Zum ÖRR: Die Verunsicherung sei groß, die Begriffe unklar. Es brauche Figuren,
 
 ## Faktencheck
 
-> [!success] Bestätigt — Filterblasen empirisch nicht belegt
-> Pörksen behauptet, Eli Parisers Filterblase sei empirisch nicht nachweisbar. Das bestätigt die Forschung: Eine Metastudie von Möller et al. (2020) in *Internet Research* und Studien von Guess et al. (2023) zeigen, dass algorithmische Personalisierung die Informationsvielfalt weniger einschränkt als angenommen. Quelle: [Guess et al., Science 2023](https://www.science.org/doi/10.1126/science.abp9364)
+> [!warning] Vereinfacht — „Es gibt empirisch gesprochen keine Belege für die Filterblasen-Theorie“
+> So eindeutig ist die Forschung nicht. Eine Übersicht über 129 Studien, vor allem zur verwandten Echokammer, findet keinen Konsens, das Ergebnis hängt stark von der Messmethode ab ([Hartmann u. a. 2025](https://doi.org/10.1007/s42001-025-00381-z), systematische Übersicht). Auf Facebook kam 2020 bei US-Nutzern das meiste aus gleichgesinnten Quellen, wobei Politik nur einen kleinen Teil ausmachte; als Forscher den Anteil senkten, änderten sich die Haltungen trotzdem nicht messbar ([Nyhan u. a. 2023](https://doi.org/10.1038/s41586-023-06297-w), Feldexperiment). Ob es Algorithmen sind, die einschließen, wie Pariser annahm, haben beide Arbeiten nicht direkt geprüft. Seinen Filterclash nennt Pörksen selbst theoretisch, nicht empirisch.
+>
+> *Korrigiert am 25.12.2026: Hier stand „Bestätigt“, dazu eine „Metastudie von Möller et al. (2020)“, die wir nicht gefunden haben.*
 
 > [!success] Bestätigt — Finnland als Vorbild für Medienkompetenz
 > Finnland führt seit 2016 systematisch Medienkompetenz im Lehrplan, als Reaktion auf russische Desinformation. Das Land belegt regelmäßig den ersten Platz im Media Literacy Index des European Policies Initiative Center. Quelle: [Open Society Institute Sofia — Media Literacy Index 2024](https://osis.bg/?p=4243&lang=en)
