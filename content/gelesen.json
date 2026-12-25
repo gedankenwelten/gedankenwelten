@@ -6,7 +6,7 @@
   {
    "pfad": "/DenkerVita/Hans-Maggi",
    "leser": 262,
-   "aufrufe": 295
+   "aufrufe": 296
   },
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
@@ -311,17 +311,17 @@
     {
      "pfad": "/DenkerVita/Hans-Maggi",
      "leser": 161,
-     "aufrufe": 182
+     "aufrufe": 183
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 41,
-     "aufrufe": 55
+     "leser": 40,
+     "aufrufe": 54
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 34,
-     "aufrufe": 36
+     "leser": 33,
+     "aufrufe": 35
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -404,11 +404,6 @@
      "aufrufe": 4
     },
     {
-     "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-     "leser": 3,
-     "aufrufe": 3
-    },
-    {
      "pfad": "/DenkerVita/Felix-Benneckenstein",
      "leser": 3,
      "aufrufe": 3
@@ -452,6 +447,11 @@
      "pfad": "/Zeitgeist/Heike-Kluever-Brandmauer-neu-denken",
      "leser": 2,
      "aufrufe": 3
+    },
+    {
+     "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
+     "leser": 2,
+     "aufrufe": 2
     },
     {
      "pfad": "/Denker/Landemore-und-Van-Reybrouck-Das-Los-und-die-Besten",
@@ -616,7 +616,7 @@
     {
      "pfad": "/DenkerVita/Hans-Maggi",
      "leser": 262,
-     "aufrufe": 295
+     "aufrufe": 296
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -926,7 +926,7 @@
     {
      "pfad": "/DenkerVita/Hans-Maggi",
      "leser": 381,
-     "aufrufe": 422
+     "aufrufe": 423
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1231,7 +1231,7 @@
     {
      "pfad": "/DenkerVita/Hans-Maggi",
      "leser": 381,
-     "aufrufe": 422
+     "aufrufe": 423
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",

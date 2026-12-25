@@ -56,9 +56,9 @@ Quelle: [Arbeiten wir zu wenig – oder völlig falsch? | NANO Talk](https://www
 
 Die Runde beginnt mit einer Diagnose, die sofort in Differenzen führt. Schaupp sieht einen doppelten Epochenbruch: technologisch und ökologisch — aber keiner davon realise sich gesellschaftlich. Die KI verspricht enorme Produktivitätspotenziale, die nicht ankommen. Die fossile Energie untergräbt die Arbeitsproduktivität durch Klimafolgen, wird aber weiter subventioniert. *„Wir leben in einer Art Interregnum, wo das Alte sozusagen eigentlich tot ist, aber zombiemäßig weiter marschiert."*
 
-Braesemann widerspricht: Zumindest auf der digitalen Ebene sieht er keinen Bruch, sondern eine *„stetige Entwicklung, die jetzt natürlich rasanter beschleunigt wurde."* KI-Bilderkennung am Flughafen, Smartphone-Algorithmen — das sei keine Singularität, sondern Kontinuität. Der Transformer-Algorithmus hinter ChatGPT existiert seit 2017.
+Braesemann widerspricht: Zumindest auf der digitalen Ebene sieht er keinen Bruch, sondern eine *„stetige Entwicklung, die jetzt natürlich rasanter beschleunigt wurde."* KI-Bilderkennung am Flughafen, Smartphone-Algorithmen — das sei keine Singularität, sondern Kontinuität.
 
-Redecker kritisiert die Rahmung selbst. Die Frage, ob wir von KI *ersetzt* werden, kommt aus einer *„Doppelgängerfurcht"* — sie fixiert auf das isolierte Produkt, nicht auf die gesellschaftlichen Produktions- und Eigentumsverhältnisse dahinter. *„So eine KI fällt ja nicht vom Himmel."* Dahinter stehen spezifische Investitionen, Firmen, staatliche Infrastruktur — und monopolistische Interessen.
+Redecker kritisiert die Rahmung selbst. Die Frage, ob wir von KI *ersetzt* werden, kommt aus einer *„Doppelgängerfurcht"* — sie fixiert auf das isolierte Produkt, nicht auf die gesellschaftlichen Produktions- und Eigentumsverhältnisse dahinter. *„So eine KI fällt ja nicht vom Himmel."* Dahinter stehen spezifische Investitionen, Firmen, staatliche Infrastruktur — und monopolistische Interessen. Auch den plötzlichen Quantensprung sieht sie nicht so stark, wie er von außen wirkt: Den Algorithmus hinter ChatGPT gebe es seit 2017.
 
 > [!question] Weitergedacht
 > Das Interregnum-Bild (Gramsci!) — wenn das Alte stirbt und das Neue nicht geboren werden kann: *Wer profitiert genau davon, dass der Epochenbruch verdrängt wird?*
@@ -71,9 +71,9 @@ Redecker kritisiert die Rahmung selbst. Die Frage, ob wir von KI *ersetzt* werde
 
 Schaupp benennt den seiner Meinung nach eigentlichen ökologischen Kern, der in der KI-Debatte fehlt: *„KI ist insbesondere eine Beschleunigungsmaschine."* In den meisten Anwendungen geht es nicht um Ersatz, sondern um die Beschleunigung bestehender Produktions-, Distributions- und Konsumptionsprozesse — was zwingend an einen erhöhten Materie- und Energiedurchsatz gekoppelt ist. Das sei die viel größere Gefahr als der reine Energieverbrauch der Rechenzentren.
 
-Die empirischen Daten zeigen: Berufe mit hoher KI-Exposition brauchen *mehr* Arbeitszeit, nicht weniger. *„Paradoxerweise genau das Gegenteil tritt ein."* Eine Berkeley-Studie von Februar belegt, dass KI-unterstützte Bereiche arbeitsintensiver werden. Die BBC fand 20% Fehlerquote bei KI-generierten Nachrichtenzusammenfassungen — was Nacharbeit erzeugt statt sie zu sparen.
+Braesemann setzt auf eine andere Möglichkeit: Übernimmt die KI in Praxis und Krankenhaus die Verwaltung, bleibe hoffentlich mehr Zeit für die Patienten. Schaupp würde sich der Hoffnung gern anschließen, sieht in der Forschung aber ein anderes Bild [▶ 25:27](https://www.youtube.com/watch?v=PCPoI5vGb6s&t=1527): Es gebe schon Belege dafür, dass Beschäftigte in Berufen mit hoher KI-Exposition, also dort, wo die KI viele Aufgaben übernehmen oder erleichtern könnte, länger arbeiten und weniger Freizeit haben. Erhofft war Entlastung, und nun sehe man, dass *„paradoxerweise genau das Gegenteil eintritt“*.
 
-Braesemann plädiert für die Möglichkeit eines anderen Outcomes — wenn administrative Prozesse übernommen werden, könnte das Zeit für echte Patienteninteraktion freimachen. Aber er räumt ein: das passiert eben nicht automatisch. Es braucht politische Entscheidungen, wie Produktivitätsgewinne verteilt werden.
+Redecker hält es für naiv, auf die Technik zu warten. Mehr Zeit im Gesundheitswesen könne eine so reiche Gesellschaft schon heute politisch beschließen. Dann nennt sie zwei Studien [▶ 27:12](https://www.youtube.com/watch?v=PCPoI5vGb6s&t=1632). Eine aus Berkeley, im Februar erschienen, zeige, dass die Arbeit dort, wo KI eingesetzt wird, intensiver werde und mehr anfalle, weil man so viel nachkorrigieren müsse. Und eine der BBC habe ergeben, dass beim Zusammenfassen von Nachrichtenartikeln *„20% Fehler eingeführt werden“*. *(in Berkeley ging es um eine einzige Firma, in Dänemark ließ sich keine Wirkung auf die Arbeitszeit messen, und die BBC prüfte Antworten auf Nachrichtenfragen → [[#Faktencheck|Faktencheck]])*
 
 Redecker ergänzt die geopolitische Dimension: Die aktuelle KI-Entwicklung mit riesigen monopolisierten Sprachmodellen *„ökologisch eine Katastrophe"* — und wird gerade dazu genutzt, die Energiewende rückabzuwickeln. *„Wir erleben, dass der Stoff der Demokratie eingehegt wird"* — ähnlich wie die Frühneuzeit Land einhegte für die Wollproduktion, wird heute Sprache zu einer möglichen Ware.
 
@@ -165,8 +165,19 @@ Das ist kein Sentimentalismus. Es ist eine politische Herleitung: Wer Sorgearbei
 > [!warning] Vereinfacht — Produktivitätslücke USA–Deutschland
 > Braesemann nennt 20–25% höhere Produktivität pro Stunde in den USA. Die Größenordnung ist plausibel, aber die Kausalität (reine Digitalisierung) ist umstritten — Wirtschaftsstruktur und Sektorenmix spielen erheblich mit. Keine unabhängige Quelle gefunden für die genaue Zahl.
 
-> [!success] Bestätigt — KI-exponierte Berufe: mehr Arbeit, nicht weniger
-> Berufe mit hoher KI-Exposition werden arbeitsintensiver, nicht weniger. Genereller Befund gut belegt; die BBC-Zahl (20% Fehler bei KI-Zusammenfassungen) wurde nicht spezifiziert. Quelle: Keine unabhängige Quelle für die BBC-Zahl; Befund bestätigt durch [Brynjolfsson et al., Stanford 2023](https://hai.stanford.edu/sites/default/files/2023-04/HAI_AI-Index-Report_2023.pdf)
+> [!warning] Vereinfacht — KI-exponierte Berufe: mehr Arbeit, nicht weniger
+> Belege dafür gibt es, einhellig sind sie nicht. Schaupps Satz [▶ 25:27](https://www.youtube.com/watch?v=PCPoI5vGb6s&t=1527) passt zu einer Auswertung amerikanischer Zeittagebücher; er nennt keine Studie, die Zuordnung ist unsere. Im Jahr nach dem Start von ChatGPT stieg die Arbeitszeit in stark exponierten Berufen dort um drei bis vier Wochenstunden stärker als in wenig exponierten, je nach Fassung der Studie. Verglichen werden Berufe. Ob jemand selbst KI benutzt, weiß die Studie nicht.
+>
+> Die Berkeley-Studie, die Redecker nennt [▶ 27:12](https://www.youtube.com/watch?v=PCPoI5vGb6s&t=1632), begleitete acht Monate lang eine einzige amerikanische Technikfirma mit rund 200 Beschäftigten. Die Arbeit wurde dort dichter und zog sich in Pausen und Abende. Das Nachkorrigieren kommt vor, etwa bei den Entwicklern, die mit KI geschriebenen Code ihrer Kollegen prüfen mussten. Im Vordergrund steht aber anderes: Die Leute nahmen sich von sich aus mehr vor, weil es mit KI ging.
+>
+> Dagegen steht Dänemark. Dort wurden Umfragen mit amtlichen Lohn- und Stundendaten verbunden. Zwei Jahre nach dem Start von ChatGPT ließ sich keine Wirkung der Chatbots auf Verdienst und erfasste Arbeitszeit messen, Ausschläge über zwei Prozent schließen die Autoren aus. Verändert hat sich, woraus die Arbeit besteht.
+> Quelle: [Jiang u. a. 2025](https://doi.org/10.3386/w33536) (Arbeitspapier, nicht begutachtet; [freie Fassung vom August 2025](https://faculty.marshall.usc.edu/Gerard-Hoberg/CETAFE/papers/paper7.pdf)) · [Ranganathan & Ye, *Harvard Business Review*, 9.2.2026](https://hbr.org/2026/02/ai-doesnt-reduce-work-it-intensifies-it) (Feldstudie, Zwischenbericht) · [Humlum & Vestergaard 2025](https://doi.org/10.3386/w33777) (Arbeitspapier, Fassung vom März 2026)
+
+> [!warning] Vereinfacht — BBC: 20 Prozent Fehler beim Zusammenfassen von Nachrichten
+> Die Zahl stimmt fast, gemessen wurde etwas anderes. Die BBC stellte im Dezember 2024 vier KI-Assistenten hundert Fragen zu Nachrichten und bat sie, dafür möglichst BBC-Artikel zu nutzen. Von den Antworten, die sich auf die BBC beriefen, enthielten 19 Prozent falsche Aussagen, Zahlen oder Daten. Das heißt: Etwa jede fünfte dieser Antworten enthielt solche Fehler, nicht ein Fünftel ihres Inhalts war falsch. Und es waren Antworten auf Fragen, keine Zusammenfassungen vorgelegter Artikel.
+>
+> Bei der größeren Nachfolgestudie von Europäischer Rundfunkunion und BBC, mit 22 Sendern aus 18 Ländern, hatten 20 Prozent der Antworten erhebliche Mängel bei der Genauigkeit, 45 Prozent mindestens einen erheblichen Mangel irgendeiner Art, am häufigsten bei den Quellenangaben. Welche der beiden Studien Redecker meint, sagt sie nicht.
+> Quelle: [BBC, Februar 2025](https://www.bbc.co.uk/aboutthebbc/documents/bbc-research-into-ai-assistants.pdf) · [EBU und BBC, Oktober 2025](https://www.ebu.ch/Report/MIS-BBC/NI_AI_2025.pdf)
 
 > [!success] Bestätigt — Island Frauenstreik 1975: 90% der Frauen
 > Am 24. Oktober 1975 streikten rund 90% der isländischen Frauen. Quelle: [Icelandmag: The 1975 Women's Strike](https://icelandmag.is/article/1975-womens-strike-when-90-icelandic-women-went-strike-protest-gender-inequality)
@@ -182,6 +193,9 @@ Das ist kein Sentimentalismus. Es ist eine politische Herleitung: Wer Sorgearbei
 
 > [!note] Korrigiert am 25.12.2026
 > Schaupps Satz, Technik habe noch nie zu weniger Arbeit geführt, stand hier als „bestätigt“. Die Studie, auf die wir uns beriefen, zeigt für die Zeit seit 1870 das Gegenteil, und unser Link führte zu einem ganz anderen Aufsatz. Einordnung, Verbindung zu Marx und die Frage am Ende sind neu gefasst.
+
+> [!note] Noch einmal korrigiert am 25.12.2026
+> Dass Berufe mit viel KI mehr Arbeit bedeuten, stand hier als „bestätigt“, mit einem Link, der zu einem ganz anderen Bericht führte. Es gibt Studien dafür und eine große dagegen. Die Zahl der BBC ist jetzt richtig zugeordnet. Außerdem standen zwei Gedanken Eva von Redeckers bei Fabian Braesemann: dass mehr Zeit eine politische Entscheidung braucht und dass es den Algorithmus hinter ChatGPT seit 2017 gibt.
 
 ---
 
@@ -199,6 +213,11 @@ Das ist kein Sentimentalismus. Es ist eine politische Herleitung: Wer Sorgearbei
 - [Icelandmag: The 1975 Women's Strike](https://icelandmag.is/article/1975-womens-strike-when-90-icelandic-women-went-strike-protest-gender-inequality)
 - [Huberman & Minns 2007](https://doi.org/10.1016/j.eeh.2007.03.002): *The times they are not changin'* — Tage und Stunden der Arbeit in vierzehn Ländern, 1870 bis 2000 ([freie Fassung von 2005](https://www.tcd.ie/triss/assets/PDFs/iiis/iiisdp95.pdf))
 - [Voth 2001](https://doi.org/10.1017/s0022050701042085): *The Longest Years* — Arbeitszeit in England, 1760 bis 1830
+- [Jiang u. a. 2025](https://doi.org/10.3386/w33536): *AI and the Extended Workday* — Arbeitszeit und Freizeit in KI-exponierten Berufen, USA, 2004 bis 2023
+- [Humlum & Vestergaard 2025](https://doi.org/10.3386/w33777): *Still Waters, Rapid Currents* — KI-Chatbots, Verdienst und Arbeitszeit in Dänemark
+- [Ranganathan & Ye 2026](https://hbr.org/2026/02/ai-doesnt-reduce-work-it-intensifies-it): *AI Doesn't Reduce Work—It Intensifies It* — Feldstudie der UC Berkeley in einer Technikfirma
+- [BBC 2025](https://www.bbc.co.uk/aboutthebbc/documents/bbc-research-into-ai-assistants.pdf): *Representation of BBC News content in AI Assistants*
+- [EBU und BBC 2025](https://www.ebu.ch/Report/MIS-BBC/NI_AI_2025.pdf): *News Integrity in AI Assistants*
 
 *Im Gespräch erwähnte Werke und Konzepte:*
 - Eva von Redecker: *Dieser Drang nach Härte. Über den neuen Faschismus* (2026, S. Fischer)
