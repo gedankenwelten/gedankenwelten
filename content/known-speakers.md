@@ -2291,3 +2291,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Elias Wald-Fuhrmann
 **Status:** ✓ Vollanalyse → [[DenkerVita/Elias Wald-Fuhrmann]]
+
+## Sina Haghiri
+**Status:** ✓ Vollanalyse → [[DenkerVita/Sina Haghiri]]

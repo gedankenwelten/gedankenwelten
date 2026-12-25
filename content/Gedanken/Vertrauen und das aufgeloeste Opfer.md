@@ -78,6 +78,9 @@ Eines fehlt in diesem Text, und es fehlt mit Absicht: das *Wie*. Mit welchen Han
 
 ## Verbindungen
 
+### → [[Geistesblitz/Sina Haghiri — Nachsicht|Sina Haghiri — Was ist Nachsicht?]]
+„Präventives Misstrauen“ nennt der Psychotherapeut Sina Haghiri, was hier die Fassade erzeugt: Wer damit rechnet, übervorteilt zu werden, handelt selbst eigennütziger und bestätigt so die anderen.
+
 - [[Gedanken/Der leere Turm - wie Macht herrenlos wird]] — Die Schwester-Note: Wenn der herrenlose Souverän aus Milliarden kleiner Urteils-Abgaben besteht, ist der Vertrauensvorschuss das Gegenteil im Maßstab 1:1 — Last teilen, Urteil behalten, jeden Tag.
 - [[Gedanken/Das unsichtbare Netzwerk — Die Macht in Dir]] — Das Fundament dieses Gedankens: Jeder Mensch hat die Macht, im Alltäglichen Vertrauen oder Misstrauen zu schaffen. Der Vorschuss ist diese Macht in ihrer konkretesten Form.
 - [[Gedanken/Yin und Yang — Alles trägt sein Gegenteil in sich]] — Der bewusste Vorschuss trägt sein Gegenteil in sich: Zum Geben gehört das Nein, zur Offenheit die Grenze. Erst das unterscheidet ihn von der Naivität.

@@ -5,8 +5,8 @@
  "pfade": [
   {
    "pfad": "/DenkerVita/Hans-Maggi",
-   "leser": 235,
-   "aufrufe": 266
+   "leser": 237,
+   "aufrufe": 268
   },
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
@@ -310,8 +310,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 139,
-     "aufrufe": 158
+     "leser": 141,
+     "aufrufe": 160
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -435,11 +435,6 @@
     },
     {
      "pfad": "/Denker/Rainer-Mühlhoff-Künstliche-Intelligenz-und-der-neue-Faschismus",
-     "leser": 2,
-     "aufrufe": 3
-    },
-    {
-     "pfad": "/Zeitgeist/ARTE-Mit-offenen-Karten-Trumps-Wirtschaftspolitik",
      "leser": 2,
      "aufrufe": 3
     },
@@ -607,6 +602,11 @@
      "pfad": "/DenkerVita/Judith-Mangelsdorf",
      "leser": 1,
      "aufrufe": 2
+    },
+    {
+     "pfad": "/DenkerVita/Mae-Bengert",
+     "leser": 1,
+     "aufrufe": 2
     }
    ]
   },
@@ -615,8 +615,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 235,
-     "aufrufe": 266
+     "leser": 237,
+     "aufrufe": 268
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -925,8 +925,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 354,
-     "aufrufe": 393
+     "leser": 356,
+     "aufrufe": 395
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1230,8 +1230,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 354,
-     "aufrufe": 393
+     "leser": 356,
+     "aufrufe": 395
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1530,8 +1530,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 192,
-     "aufrufe": 192
+     "leser": 194,
+     "aufrufe": 194
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",

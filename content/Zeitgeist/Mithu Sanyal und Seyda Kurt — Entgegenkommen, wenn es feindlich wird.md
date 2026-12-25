@@ -357,6 +357,9 @@ Eine Bedingung hat die Bereitschaft, sich zu beteiligen, auch nach den Daten. In
 
 ## Verbindungen
 
+### → [[Geistesblitz/Sina Haghiri — Nachsicht|Sina Haghiri — Was ist Nachsicht?]]
+Haghiri sagt, Nachsicht komme aus einer Position der Stärke. Kurts Satz, es gebe sie nur, wo das eigene Leben gesichert ist, macht daraus eine Bedingung. Die Nachbesprechung dort fragt, wem Nachsicht trotzdem abverlangt wird.
+
 ### → [[Zeitgeist/ZDF — Wehrdienst verweigern|ZDF — Wehrdienst verweigern? Eine Frage des Gewissens]]
 
 Dieselbe Unterscheidung zwischen Selbst- und Staatsverteidigung trägt Ole Nymoen in der ZDF-Reportage bis zur letzten Konsequenz: Wenn hier Krieg ausbräche, würde er zu fliehen versuchen, und auch ein verpflichtendes Gesellschaftsjahr lehnt er ab.

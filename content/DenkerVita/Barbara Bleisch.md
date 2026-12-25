@@ -119,6 +119,7 @@ Gast ihrer letzten Sternstunde im Fernsehen. Sie fragte ihn, wie tot sein kann, 
 
 ## Gedankenwelten-Notes
 
+- [[Geistesblitz/Sina Haghiri — Nachsicht|Sina Haghiri — Was ist Nachsicht?]] — als Gastgeberin von *Zimmer 42* (15.12.2026); erzählt vom nachsichtigen Vater, der einmal „blöde Kuh“ hätte sagen sollen, und bringt Kants krummes Holz mit
 - [[Denker/Ruediger Safranski — Wie bleiben wir menschlich|Rüdiger Safranski — Wie bleiben wir menschlich?]] — ihre letzte Sternstunde Philosophie (13.12.2026); hält Safranski entgegen, dass man auch die anderen zum Denken braucht, und fragt zweimal nach der Mitmenschlichkeit
 - [[Harald Welzer und Barbara Bleisch — Grosszuegigkeit und Gegenwaertigkeit|Harald Welzer und Barbara Bleisch — Großzügigkeit und Gegenwärtigkeit]] — Gastgeberin, Leuphana 2026; hält Welzer ihre Definition vor und zieht die Grenze: Wo ein Recht besteht, hat Großzügigkeit nichts zu suchen
 - [[Susanne Boshammer — Was heisst verzeihen|Susanne Boshammer — Was heißt verzeihen?]] — als Gastgeberin des Abendgesprächs, Leuphana 2026; vertritt beim *Philomena*-Streit die Selbstachtung gegen Boshammers Souveränität

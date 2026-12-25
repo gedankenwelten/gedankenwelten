@@ -323,6 +323,9 @@ Die Grenze zeigt sich dort, wo „unversöhnt“ kippt. Soldaten, die im Krieg g
 
 ## Verbindungen
 
+### → [[Geistesblitz/Sina Haghiri — Nachsicht|Sina Haghiri — Was ist Nachsicht?]]
+Bei Boshammer drückt Nachsicht ein Auge zu, und erst das Verzeihen schaut hin. Der Psychotherapeut Sina Haghiri widerspricht dem Wortgebrauch: Seine Nachsicht duldet nichts, sie sucht nur nach einer zweiten Erklärung für das, was der andere getan hat.
+
 ### → [[Geistesblitz/Iason Chandrinos — Griechenland unter deutscher Besatzung|Iason Chandrinos — Griechenland unter deutscher Besatzung]]
 Ein Schwamm drüber zwischen Staaten: 1958 tauschte Bonn einen Kredit gegen den Verzicht Athens, deutsche Kriegsverbrecher selbst zu verfolgen. Berlin hält die Reparationsfrage heute für abschließend geregelt, Athen nicht. Daran lässt sich Boshammers Frage nach einer moralischen Verjährung prüfen.
 

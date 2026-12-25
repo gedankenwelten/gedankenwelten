@@ -295,6 +295,9 @@ Göpels Kriterium der Irreversibilität hat damit ein Gegenüber, das genauer pr
 
 ## Verbindungen
 
+### → [[Geistesblitz/Sina Haghiri — Nachsicht|Sina Haghiri — Was ist Nachsicht?]]
+Bleischs Vertrauensvorschuss von der anderen Seite: Mit Haghiri spricht sie über das Misstrauen, das sich vorsorglich schützt, und darüber, ob Vorsicht nicht doch besser ist als Nachsicht.
+
 ### → [[Kojin Karatani — Tauschformen und die Ueberwindung der Triade|Kojin Karatani — Tauschformen und die Überwindung der Triade]]
 
 Bleischs Mauss ist Karatanis Tauschform A: die Gabe, die bindet, verpflichtet und darum auch beschämen kann. Schmitts „jedem nach seinen Bedürfnissen“ wäre bei Karatani Tauschform D, die Wiederkehr der Gabe auf höherer Stufe, frei und ohne Schuld. El-Mafaalanis Superman-Satz trifft genau diese Stelle, denn eine verallgemeinerte Großzügigkeit hebt sich auf. Karatani antwortet, D existiere ohnehin nie dauerhaft und wirke als regulative Idee. Vielleicht ist das die einzige Form, in der Schmitts Utopie den Einwand übersteht.

@@ -258,6 +258,9 @@ Wichtig: Selbstmord ist kein Ausweg. *„Weit entfernt Verneinung des Willens zu
 
 ## Verbindungen
 
+### → [[Geistesblitz/Sina Haghiri — Nachsicht|Sina Haghiri — Was ist Nachsicht?]]
+Nachsicht aus dem entgegengesetzten Menschenbild: Schopenhauer rät dazu, weil alle leiden, Haghiri, weil die meisten es besser meinen, als wir denken.
+
 - [[Walther Ziegler — Hegel in 60 Minuten]] — Der große Antagonist: Hegel sieht Geschichte als Fortschritt zur Freiheit, Schopenhauer sieht nur endlose Wiederholung. Hegel kehrt ins Berlin der Cholera zurück und stirbt, offiziell an ihr; Schopenhauer überlebt, weil er flieht. Hegel glaubt an den Weltgeist — Schopenhauer an den blinden Willen
 - [[Walther Ziegler — Nietzsche in 60 Minuten]] — Nietzsche beginnt als Schopenhauer-Jünger und bricht dann radikal mit ihm: Wo Schopenhauer den Willen *verneint*, bejaht Nietzsche ihn als „Wille zur Macht". Amor Fati statt Nirwana. Beide diagnostizieren das Leiden — aber die Therapie ist diametral entgegengesetzt
 - [[Walther Ziegler — Platon in 60 Minuten]] — Schopenhauers „Welt als Vorstellung" ist Platons Höhlengleichnis in säkularer Sprache: Was wir für die Realität halten, sind nur Schattenbilder. Schopenhauer übernimmt sogar Platons Ideen, aber als Stufen des blinden Willens, nicht als das Gute hinter allem

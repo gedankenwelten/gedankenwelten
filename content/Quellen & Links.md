@@ -6,6 +6,17 @@ tags:
   - links
 ---
 
+## Sina Haghiri — Was ist Nachsicht? (2026)
+
+| | |
+|---|---|
+| **Podcast / Video** | [Menschenfreund bleiben trotz allem, Sina Haghiri?](https://www.youtube.com/watch?v=yyK8kbsE44g) (Zimmer 42, SRF Kultur, 15.12.2026, 59 Min.) |
+| **Dazu** | [Ex Libris, Next Chapter (2025)](https://www.youtube.com/watch?v=I-PNeo9Vob0) · [LitLounge, Fangen wir an (2026)](https://www.youtube.com/watch?v=3txX72Fuf1I) |
+| **Forschung** | [Gerlach 2017](https://doi.org/10.1371/journal.pone.0183814) · [Breines & Chen 2012](https://doi.org/10.1177/0146167212445599) · [Malle 2006](https://doi.org/10.1037/0033-2909.132.6.895) · [Okonofua u. a. 2022](https://doi.org/10.1126/sciadv.abj0691) · [Zheng u. a. 2017](https://doi.org/10.1080/1359432x.2017.1392940) |
+| **Notiz** | [[Geistesblitz/Sina Haghiri — Nachsicht]] |
+| **Vita** | [[DenkerVita/Sina Haghiri]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Haghiri_Nachsicht.de-orig_Transkript.txt` |
+
 ## Tilman Reitz — Eigentum und Herrschaft (Jung & Naiv 864)
 
 | | |

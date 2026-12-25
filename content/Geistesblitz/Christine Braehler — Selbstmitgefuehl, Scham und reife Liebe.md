@@ -228,6 +228,9 @@ Das Gespräch mündet in einem Gedanken über Vertrauen. Hinter dem Perfektionsz
 
 ## Verbindungen
 
+### → [[Geistesblitz/Sina Haghiri — Nachsicht|Sina Haghiri — Was ist Nachsicht?]]
+Haghiri wirbt für die Nachsicht mit sich selbst auch mit ihrem Nutzen, einer Studie aus Berkeley, nach der Milde zum Lernen anregt. Unser Faktencheck dort zeigt, wie schmal der Befund ist, und Brählers Warnung vor dem Optimieren steht daneben.
+
 ### → [[Zeitgeist/MDR exactly — Kinder im Burnout|MDR exactly — Kinder im Burnout]]
 Eine Zehntklässlerin, die „mit einer 3 nicht mehr leben“ konnte, obwohl niemand ihr die Eins abverlangte: der innere Kritiker in einem Kind.
 

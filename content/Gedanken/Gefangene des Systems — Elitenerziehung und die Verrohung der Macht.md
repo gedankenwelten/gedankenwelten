@@ -437,6 +437,9 @@ Die Forschung ist im Text mit DOI verlinkt.
 
 ## Verbindungen
 
+### → [[Geistesblitz/Sina Haghiri — Nachsicht|Sina Haghiri — Was ist Nachsicht?]]
+Erklären, ohne zu entschuldigen, diesmal im Kleinen: Haghiris Patientin versteht die Kindheit der Tante, die sie misshandelt hat, und bleibt beim Kontaktabbruch.
+
 ### → [[Panorama/Wie werden gewoehnliche Menschen zu Taetern|Wie werden gewöhnliche Menschen zu Tätern?]]
 Das wachsende Panorama zur Frage, die diese Note von oben stellt: Gedankenlosigkeit, Überzeugung, Gruppe, Gelegenheit. Die drei Kräfte sind eine Antwort für die Mächtigen; das Panorama hält die Antworten für die Vielen dagegen.
 

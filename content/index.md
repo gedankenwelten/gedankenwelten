@@ -76,6 +76,10 @@ Die Gedankenwelten (luc)
 >
 > Musik bringt Menschen in denselben Takt. Wohin sie dann gehen, bestimmt sie nicht. Elias Wald-Fuhrmann prüft einen alten Traum, von Orpheus bis zum Puls im Konzertsaal.
 
+> **25.12.** — [[Geistesblitz/Sina Haghiri — Nachsicht|Sina Haghiri — Was ist Nachsicht?]]
+>
+> Man kann wütend bleiben, die Pakete zurückverlangen und trotzdem nachsichtig sein. Nachsicht heißt nur, der ersten Erklärung nicht zu trauen, wenn sie lautet: Der ist eben böse.
+
 > **24.12.** — [[Geistesblitz/Stephan Noller und Benedikt Koehler — OpenClaw, Anatomie der kommenden Welle|Stephan Noller und Benedikt Köhler — OpenClaw, Anatomie der kommenden Welle]]
 >
 > Ein KI-Agent rügt seinen Chef für den Ton. Zwei Unternehmer, die solche Agenten bauen, zeigen, wie wenig dahintersteckt, und fragen, was wir aus der Hand geben, wenn wir sie wie Kollegen behandeln.
@@ -88,11 +92,7 @@ Die Gedankenwelten (luc)
 >
 > Smith lernte erst Moralphilosophie, dann über Märkte nachzudenken. Die Ökonomin Sheila Dow fragt, was verloren geht, wenn Studierende nur noch die neueste Theorie bekommen.
 
-> **24.12.** — [[Geistesblitz/Mariana Mazzucato — Der Staat als Unternehmer|Der Staat als Unternehmer]]
->
-> Solyndra kennt jeder als Pleite des Staates, dass auch Tesla einen Staatskredit bekam, kaum einer. Wer das Risiko mitträgt, soll am Gewinn teilhaben, sagt Mariana Mazzucato. Wir haben nachgerechnet.
-
-> → *16 weitere in* [[Geistesblitz]]
+> → *17 weitere in* [[Geistesblitz]]
 
 ### Panorama
 
