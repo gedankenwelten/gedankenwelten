@@ -472,6 +472,10 @@ Gysi nennt die Vergesellschaftung die Folge eines eigenen Fehlers: Rot-Rot habe 
 
 Drei Monate nach der Wahl streitet die taz-Runde, ob Eralps Weg ein Vorbild ist. Sabine am Orde bezweifelt es und nimmt ihr übel, dass sie zum Ausschluss der Abgeordneten Emde nicht öffentlich auftrat.
 
+### → [[Zeitgeist/Tilman Reitz — Eigentum und Herrschaft#Berlin nach dem Gespräch|Tilman Reitz — Eigentum und Herrschaft]]
+
+Zwei Monate nach der Wahl sitzt der Soziologe am selben Tisch und erklärt, warum aus solchen Versprechen selten etwas wird. Die Nachbesprechung führt den Stand weiter: 10.000 Wohnungen als Grenze, 16 Milliarden Entschädigung, ein Gegengesetz des Bundes.
+
 ---
 
 ## Weiterdenken

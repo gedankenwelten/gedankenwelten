@@ -291,6 +291,10 @@ Dasselbe Wort fünf Jahre früher, mit umgekehrter Richtung. Giridharadas meint 
 
 Zwei Jahre später erlebt er seine These am eigenen Gesicht: Hunderte gefälschte Videos, und Google schickt Formulare. Sein Vorschlag, zwanzig Prozent der Aktien in einen Fonds der Allgemeinheit zu legen, steht dort neben dem, was OpenAI und Bernie Sanders 2026 anboten und forderten.
 
+### → [[Zeitgeist/Tilman Reitz — Eigentum und Herrschaft#Das Wissen aller, in wenigen Händen|Tilman Reitz — Eigentum und Herrschaft]]
+
+Der Jenaer Soziologe widerspricht der These, ohne Varoufakis zu nennen: Es gehe weiter um lebendige Arbeit, auch bei Google. Für die KI schlägt er vor, nur den Profit zu verbieten.
+
 ---
 
 ## Weiterdenken

@@ -2,7 +2,7 @@
 title: "Wie viel Reichtum verträgt eine Demokratie?"
 date: 2026-10-23
 erstellt: 2026-10-23
-aktualisiert: 2026-12-24
+aktualisiert: 2026-12-25
 description: "Was bewirkt eine Vermögensteuer, was darf man erben, braucht Reichtum eine Grenze, wem gehört was, wem gehören die Emissionen, und ist Neid ein Argument? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben."
 raetsel: "Ein Münzstapel wächst auch, während sein Besitzer schläft."
 panorama-art: wachsend
@@ -204,8 +204,9 @@ Wem was gehört, weiß in Deutschland niemand genau. Eine Vermögensstatistik gi
 - **[[Maja Goepel — Wieso nur die Reichen reicher werden#Finanzialisierung, oder Die Party ist egal|Maja Göpel]]:** Dass ein Unternehmen den Aktionären gehören soll, nennt sie ein Fehldesign, *„du hast quasi Anrecht und Verantwortung entkoppelt“*; Verantwortungseigentum sei eine Rechtsform, die niemandem etwas wegnehmen wollte und trotzdem bekämpft wurde.
 - **[[Zeitgeist/Yanis Varoufakis — Technofeudalism#Wem soll die Cloud gehören?|Yanis Varoufakis]]:** In seinem Buch bekommt jede Beschäftigte eine Aktie und eine Stimme, unverkäuflich; im Dezember 2026 fordert er, den Techlords die Anteile zu nehmen, statt sie zu besteuern, denn eine Steuer erkenne ihr Eigentum erst an. Im Februar 2026 hatte er noch zwanzig Prozent der Aktien für einen Fonds der Allgemeinheit verlangt, mit Stimmrecht (→ [[Zeitgeist/Naomi Klein und Yanis Varoufakis — Wem gehoert dein Gesicht#Zwanzig, fünf oder fünfzig Prozent?|Klein und Varoufakis]]). Der Wirtschaftsjournalist Norbert Häring, der seine Diagnose teilt, hält den Buchentwurf für „sehr naiv-technikgläubig“ und traut der Genossenschaft mehr zu.
 
-<details><summary>Weitere Stimmen (12)</summary>
+<details><summary>Weitere Stimmen (13)</summary>
 
+- **[[Zeitgeist/Tilman Reitz — Eigentum und Herrschaft#Markt ja, riesige Vermögen nein|Tilman Reitz]]:** Märkte dürfen bleiben, das Privateigentum an Produktionsmitteln will er „radikal runterfahren“ bis abschaffen, und riesige Vermögen soll es nicht mehr geben, weil sie zu Macht werden.
 - **[[Zeitgeist/Die Neuen Zwanziger — Was haelt hundert Jahre#Ein Laden, der niemandem gehören soll|Wolfgang M. Schmitt]]:** Ein Bioladen, der sich selbst gehören will und kaum Gewinn braucht, sei schon ein Stück Sozialismus, im Kapitalismus aber zur rühmlichen Ausnahme verurteilt. Die Note hält dagegen, dass Stiftungen in Dänemark ein Viertel der größten Firmen kontrollieren.
 - **[[Martin Oetting und Riwan Driouich — Braucht die Wirtschaft die Autoritaeren#Drei Kreise, vier Wege|Martin Oetting]]:** Investoren an Artikel 14 erinnern, „Eigentum verpflichtet“, und Genossenschaften und Unternehmen in Verantwortungseigentum stärken.
 
@@ -300,6 +301,7 @@ Die Philosophie trennt Neid, der haben will, was der andere hat, von Groll über
 | 13.12.2026 | [[Maja Goepel — Wieso nur die Reichen reicher werden#Nachbesprechung\|Maja Göpel — Wieso nur die Reichen reicher werden]] | *Wem gehört was?*: Shareholder Primacy im Recht (eBay v. Newmark, § 76 AktG, Fleischer 2017), Kurzfristigkeit (Asker u. a. 2015, Graham u. a. 2005, Gilje & Taillard 2016), GmgV ohne Entwurf, BDI-Einwand · *Was bewirkt eine Vermögensteuer?*: Kapital gegen Arbeit (DIW 2017, Bach u. a. 2023, Yagan 2023), Reichensteuer 47 % und Bierbrauer · Göpel als Stimme in drei Fragen, Oetting |
 | 23.12.2026 | [[Zeitgeist/Yanis Varoufakis — Technofeudalism#Wem soll die Cloud gehören?\|Yanis Varoufakis — Technofeudalism]] | *Wem gehört was?*: eine Aktie und eine Stimme je Beschäftigter (Buchauszug, Noema), Härings Einwand 2024, „Nehmt ihre Anteile“ (Project Syndicate 2026, gelesen bis zur Bezahlschranke) · Varoufakis als Stimme |
 | 24.12.2026 | [[Zeitgeist/Naomi Klein und Yanis Varoufakis — Wem gehoert dein Gesicht#Zwanzig, fünf oder fünfzig Prozent?\|Naomi Klein und Yanis Varoufakis — Wem gehört dein Gesicht?]] | *Wem gehört was?*: Anteile an KI-Firmen für alle, Varoufakis 20 %, OpenAI 5 %, Sanders 50 %, Einwände bei Lawfare |
+| 25.12.2026 | [[Zeitgeist/Tilman Reitz — Eigentum und Herrschaft#Bleibt Eigentum, wo es ist?\|Tilman Reitz — Eigentum und Herrschaft]] | *Wem gehört was?*: wie fest Eigentum über die Umbrüche sitzt (Albers u. a. 2026, Lastenausgleich, Ager u. a. 2021, Alesina u. a. 2020) · Reitz als Stimme |
 
 ---
 

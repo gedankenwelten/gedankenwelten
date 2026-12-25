@@ -265,6 +265,10 @@ Scherbakowa sieht dieselbe Rückkehr Stalins als Symbol des starken Staates, erk
 
 Wo Baberowski „wir wissen es nicht“ sagt, legt Thumann sich fest: Putin handle aus inneren russischen Gegebenheiten, aus der Sorge um seine Macht.
 
+### → [[Zeitgeist/Tilman Reitz — Eigentum und Herrschaft#Wenn der Liberalismus sich mit Gewalt verteidigt|Tilman Reitz — Eigentum und Herrschaft]]
+
+Tilo Jung legt Baberowskis These von der Repräsentation als Abwehr des Pöbels später dem Soziologen Tilman Reitz vor. Der findet sie historisch gut belegbar, hält aber die Drehtüren zwischen Staat, Militär und Konzernen für wichtiger ([▶ 8:20](https://www.youtube.com/watch?v=KM4Qag8VuLM&t=500)).
+
 ---
 
 ### → [[Herfried Münkler — Europas Platz in der neuen Weltordnung]]

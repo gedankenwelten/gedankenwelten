@@ -6,6 +6,18 @@ tags:
   - links
 ---
 
+## Tilman Reitz — Eigentum und Herrschaft (Jung & Naiv 864)
+
+| | |
+|---|---|
+| **Video** | [Soziologe Tilman Reitz über die Eigentums- & Herrschaftsverhältnisse](https://www.youtube.com/watch?v=KM4Qag8VuLM) (12.11.2026, 3:07 Std.) |
+| **Buch** | van Dyk, Reitz & Rosa: [Nach dem Privateigentum?](https://campus.de/wissenschaft/soziologie/nach-dem-privateigentum/CAM45492) (Campus 2024, Open Access) |
+| **Forschung** | [Albers, Bartels & Schularick 2026](https://doi.org/10.1093/jeea/jvag004) · [Ager, Boustan & Eriksson 2021](https://doi.org/10.1257/aer.20191422) · [Alesina u. a. 2020](https://doi.org/10.3386/w27053) · [Banabak 2022](https://doi.org/10.1080/12265934.2022.2110144) |
+| **Berlin** | [Sondierungspapier](https://spd.berlin/media/2026/10/Sondierung.pdf) · [LTO](https://www.lto.de/recht/hintergruende/h/vergesellschaftung-kabinett-eckpunkte-bundesgesetz-berlin-dobrindt-gesetzentwurf) · [Kommission 2023](https://www.berlin.de/kommission-vergesellschaftung/_assets/abschlussbericht_vergesellschaftung-grosser-wohnungsunternehmen-230627.pdf) |
+| **Notiz** | [[Zeitgeist/Tilman Reitz — Eigentum und Herrschaft]] |
+| **Vita** | [[DenkerVita/Tilman Reitz]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Reitz_Eigentum_Herrschaft_Transkript.txt` |
+
 ## Elias Wald-Fuhrmann — Musik für den Weltfrieden? (2026)
 
 | | |

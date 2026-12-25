@@ -444,6 +444,10 @@ Wesche liefert das juristische Getriebe zu Beckerts Kriegskapitalismus: Beckert 
 
 Zeigt am menschlichen Gewebe, wie ein Recht festlegt, wer als Eigentümer zählt: John Moore gehörten seine Zellen nicht, seinem Arzt gehörte das Patent auf die Linie.
 
+### → [[Zeitgeist/Tilman Reitz — Eigentum und Herrschaft#Wenn der Zaun wandert, verliert der Nachbar|Tilman Reitz — Eigentum und Herrschaft]]
+
+Ein Kollege aus demselben Sonderforschungsbereich setzt beim Boden an: Er lässt sich nicht vermehren, also nimmt jeder Zaun dem Nachbarn etwas. Reitz fragt nach der Macht, die daran hängt, Wesche nach dem Recht der Natur, sich selbst zu gehören.
+
 ---
 
 ### → [[Vandana Shiva — Erd-Demokratie und die Freiheit des Saatguts]]

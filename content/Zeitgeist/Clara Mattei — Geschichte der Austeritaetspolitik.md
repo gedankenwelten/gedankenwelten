@@ -481,6 +481,10 @@ Der Ökonom Johannes Euler erzählt die Einhegung als erste von drei „Verunsic
 
 Kalecki schrieb 1943, wem die Angst vor der Entlassung nützt. Die Ökonomin Sadie Alexander sagte 1945, was sie unter den Arbeitern anrichtet: Sie fürchten einander. Beide wollten Vollbeschäftigung.
 
+### → [[Zeitgeist/Tilman Reitz — Eigentum und Herrschaft#Wenn der Liberalismus sich mit Gewalt verteidigt|Tilman Reitz — Eigentum und Herrschaft]]
+
+Reitz sagt in einem Satz, was Mattei am italienischen Archiv erzählt: Wo sich der Liberalismus mit Gewalt gegen sozialistische Möglichkeiten wehrt, droht der Faschismus. Die Note stellt daneben, wo Eigentümer stattdessen nachgaben.
+
 ---
 
 ## Weiterdenken

@@ -480,6 +480,10 @@ Kellermann beschreibt aus eigener Erfahrung ein Stück dessen, was Redecker Fant
 
 Hampe beschreibt dieselbe Tech-Elite, die sich über Intelligenz einen Rang zuschreibt, bei Jung & Naiv als „Intelligenzfaschismus“ mit Männerbund-Zügen, führt ihn aber auf den Sozialdarwinismus und die Macht als Selbstzweck zurück statt auf den Phantombesitz.
 
+### → [[Zeitgeist/Tilman Reitz — Eigentum und Herrschaft#Wenn der Liberalismus sich mit Gewalt verteidigt|Tilman Reitz — Eigentum und Herrschaft]]
+
+Bei Redecker verteidigt der Faschismus einen Besitz, den es nicht oder nicht mehr gibt. Bei Reitz droht er, wo sich der Liberalismus mit Gewalt gegen sozialistische Möglichkeiten wehrt. Dass beides zusammengehört, ist unsere Lesart.
+
 ---
 
 ## Weiterdenken

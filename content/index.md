@@ -22,6 +22,30 @@ Die Gedankenwelten (luc)
 
 *Alles fließt — auch eine Gedankenwelt. Hier sammelt sich, was zuletzt entstanden ist.*
 
+### Zeitgeist
+
+> **25.12.** — [[Zeitgeist/Tilman Reitz — Eigentum und Herrschaft|Tilman Reitz — Eigentum und Herrschaft]]
+>
+> Wer sich beim Boden mehr nimmt, nimmt es dem Nachbarn weg. Der Soziologe Tilman Reitz fragt, warum sich an Eigentum so wenig ändern lässt, und wo die Zwänge aufhören und die Macht beginnt.
+
+> **24.12.** — [[Zeitgeist/Nils C. Kumkar — Polarisierung, Gefahr oder Motor|Nils C. Kumkar — Polarisierung: Gefahr oder Motor?]]
+>
+> Vier von fünf Deutschen halten ihr Land für gespalten, in den Meinungen findet die Forschung die zwei Lager kaum. Nils Kumkar sucht die Spaltung dort, wo sie entsteht: im Gespräch.
+
+> **24.12.** — [[Zeitgeist/Anand Giridharadas — Der neue Feudalismus|Anand Giridharadas — Der neue Feudalismus]]
+>
+> Wer spendet, entscheidet mit: welche Schule, welche Krankheit, welches Stipendium. Anand Giridharadas nennt das neuen Feudalismus. Was an dem Bild trägt, und was der echte Gutsherr nicht durfte.
+
+> **24.12.** — [[Zeitgeist/DIE ZEIT — Junge Menschen und die AfD|DIE ZEIT — Junge Menschen und die AfD]]
+>
+> Die Jugend rückt nach rechts, heißt es. Fünf Landtagswahlen später sieht man etwas anderes: Sie wählt die AfD etwa so oft wie ihr Land und die Linke viel öfter. Und jeder Fünfte sagt, er plane zu gehen.
+
+> **24.12.** — [[Zeitgeist/Shida Bazyar und Ronen Steinke — Ist der Rechtsruck eine Entscheidung|Shida Bazyar und Ronen Steinke — Ist der Rechtsruck eine Entscheidung?]]
+>
+> „Haben die Leute keine zwei Beine?“ Shida Bazyar will nicht hören, dass jemand nach rechts getrieben wird. Ronen Steinke hält den geknickten Stolz dagegen. Ein Streitgespräch am Ende des Jahres 2026.
+
+> → *49 weitere in* [[Zeitgeist]]
+
 ### Denker
 
 > **25.12.** — [[Denker/ARTE — Habermas, Philosoph und Europaeer|ARTE — Habermas, Philosoph und Europäer]]
@@ -76,6 +100,14 @@ Die Gedankenwelten (luc)
 >
 > Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
 
+> **25.12.** — [[Panorama/Schoener Wohnen|Schöner Wohnen]]
+>
+> Die Zeitschrift fragt, wie man schön einrichtet. Davor steht eine andere Frage: ob man sich eine Wohnung überhaupt leisten kann — und wem die Stadt gehört, in der sie steht.
+
+> **25.12.** — [[Panorama/Wie viel Reichtum vertraegt eine Demokratie|Wie viel Reichtum verträgt eine Demokratie?]]
+>
+> Was bewirkt eine Vermögensteuer, was darf man erben, braucht Reichtum eine Grenze, wem gehört was, wem gehören die Emissionen, und ist Neid ein Argument? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
+
 > **25.12.** — [[Panorama/Wer bestimmt wie erinnert wird|Wer bestimmt, wie erinnert wird?]]
 >
 > Eine Gemeinde, ein Amt, eine Regierung, ein geteiltes Land: Fünf offene Fragen danach, wem ein Gedenken gehört, was Macht an der Erinnerung ändern kann, ob Erinnerung schützt, wessen Tote erinnert werden und ob die Wahrheit versöhnt.
@@ -84,39 +116,7 @@ Die Gedankenwelten (luc)
 >
 > Wer entscheidet — Gewählte, Geloste oder alle? Und was hält die Mehrheit in Schranken? Sieben offene Fragen zur Bauweise der Demokratie, und die Stimmen, die sich an ihnen reiben.
 
-> **24.12.** — [[Panorama/Wirkt Protest|Wirkt Protest?]]
->
-> Wer laut wird, wird gehört, aber nicht unbedingt verstanden. Drei offene Fragen dazu, was Protest bewirkt: die Straße, die Störung und die Gewalt, mit dem Stand der Forschung und den Stimmen, die sich daran reiben.
-
-> **24.12.** — [[Panorama/Was macht Schule mit uns|Was macht Schule mit uns?]]
->
-> Ein Schemel in der Ecke, eine Empfehlung nach der vierten Klasse, eine Ziffer unter der Klassenarbeit, ein Handy in der Tasche: Fünf offene Fragen dazu, was Schule aus Kindern macht, und die Stimmen, die sich an ihnen reiben.
-
 > → *31 weitere in* [[Panorama]]
-
-### Zeitgeist
-
-> **24.12.** — [[Zeitgeist/Nils C. Kumkar — Polarisierung, Gefahr oder Motor|Nils C. Kumkar — Polarisierung: Gefahr oder Motor?]]
->
-> Vier von fünf Deutschen halten ihr Land für gespalten, in den Meinungen findet die Forschung die zwei Lager kaum. Nils Kumkar sucht die Spaltung dort, wo sie entsteht: im Gespräch.
-
-> **24.12.** — [[Zeitgeist/Anand Giridharadas — Der neue Feudalismus|Anand Giridharadas — Der neue Feudalismus]]
->
-> Wer spendet, entscheidet mit: welche Schule, welche Krankheit, welches Stipendium. Anand Giridharadas nennt das neuen Feudalismus. Was an dem Bild trägt, und was der echte Gutsherr nicht durfte.
-
-> **24.12.** — [[Zeitgeist/DIE ZEIT — Junge Menschen und die AfD|DIE ZEIT — Junge Menschen und die AfD]]
->
-> Die Jugend rückt nach rechts, heißt es. Fünf Landtagswahlen später sieht man etwas anderes: Sie wählt die AfD etwa so oft wie ihr Land und die Linke viel öfter. Und jeder Fünfte sagt, er plane zu gehen.
-
-> **24.12.** — [[Zeitgeist/Shida Bazyar und Ronen Steinke — Ist der Rechtsruck eine Entscheidung|Shida Bazyar und Ronen Steinke — Ist der Rechtsruck eine Entscheidung?]]
->
-> „Haben die Leute keine zwei Beine?“ Shida Bazyar will nicht hören, dass jemand nach rechts getrieben wird. Ronen Steinke hält den geknickten Stolz dagegen. Ein Streitgespräch am Ende des Jahres 2026.
-
-> **24.12.** — [[Zeitgeist/Maja Goepel, Astrid Deilmann und Siri Hummel — Zivilgesellschaft NEU DENKEN|Maja Göpel, Astrid Deilmann und Siri Hummel — Zivilgesellschaft NEU DENKEN]]
->
-> Rund 630.000 Vereine gibt es im Land. 551 Fragen zu ein paar davon haben einen Verdacht groß gemacht, der jetzt an allen hängt. Was ist dran, und was geriet dabei alles in einen Topf?
-
-> → *48 weitere in* [[Zeitgeist]]
 
 ### Kultur
 

@@ -1004,6 +1004,9 @@ Humboldt aktualisiert diesen Index automatisch nach jeder Tiefenanalyse.
 ## Tiana (Where Tiana Travels)
 **Status:** ✓ Vollanalyse → [[DenkerVita/Tiana Travels]]
 
+## Tilman Reitz
+**Status:** ✓ Vollanalyse → [[DenkerVita/Tilman Reitz]]
+
 ## Tilo Wesche
 **Status:** ✓ Vollanalyse → [[DenkerVita/Tilo Wesche]]
 

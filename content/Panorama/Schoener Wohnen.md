@@ -2,7 +2,7 @@
 title: "Schöner Wohnen"
 date: 2026-09-26
 erstellt: 2026-09-26
-aktualisiert: 2026-12-24
+aktualisiert: 2026-12-25
 description: "Die Zeitschrift fragt, wie man schön einrichtet. Davor steht eine andere Frage: ob man sich eine Wohnung überhaupt leisten kann — und wem die Stadt gehört, in der sie steht."
 panorama-art: wachsend
 tags:
@@ -72,6 +72,8 @@ Für das Bauen gibt es inzwischen deutsche Evidenz. Ein Prozent mehr neue Wohnun
 
 Seit der Wahl vom 20. September 2026 ist die Frage keine Theorie mehr. Die Linke wurde stärkste Kraft, und ihr Sonderparteitag machte die Umsetzung des Entscheids am 25. September zur Bedingung einer Koalition ([Tagesspiegel](https://www.tagesspiegel.de/berlin/naturlich-hassen-sie-uns-linke-legt-sich-auf-vergesellschaftung-von-immobilienkonzernen-in-berlin-fest-16096595.html)). Die Hürde, an der es hängt, ist der Preis. Der Landesrechnungshof hat 2024 aus eigenem Antrieb nachgerechnet und sieht „keine Möglichkeit, eine Vergesellschaftung mit vertretbaren Risiken umzusetzen“ ([taz](https://taz.de/Neues-Gutachten-zu-Enteignung/!5993681/)). Zum Verkehrswert von rund 42 Milliarden Euro trägt sich der Bestand nur mit Zuschüssen oder höheren Mieten, deutlich darunter wächst das Rechtsrisiko. Genau dort setzt ein Antrag Bayerns im Bundesrat an, der einen „äquivalenten Ausgleich“ verlangt, also den Verkehrswert ([BR-Drs. 380/26](https://www.bundesrat.de/SharedDocs/drucksachen/2026/0301-0400/380-26.pdf?__blob=publicationFile&v=1)). Das reine Verbotsgesetz, das Merz angekündigt hat, halten die meisten Staatsrechtler für stumpf ([LTO](https://www.lto.de/recht/hintergruende/h/vergesellschaftung-wohnungen-berlin-verbotsgesetz-verfassungswidrig)). Was ein öffentlicher Bestand für die Mieten der anderen bedeutet, zeigt Wien. Ein hoher Anteil gemeinnütziger Wohnungen drückt dort die privaten Mieten im Viertel, beim Gemeindebau mit seinen strengeren Zugangsregeln ist der Effekt viel kleiner ([Banabak 2022](https://doi.org/10.1080/12265934.2022.2110144), eine Stadt, Querschnitt). Zu seinem Bestand kam Wien über eine stark progressive Wohnbausteuer und Bodenkäufe, nicht über Enteignung ([Wien Geschichte Wiki](https://www.geschichtewiki.wien.gv.at/Wohnbaupolitik_des_%22Roten_Wien%22)).
 
+Was daraus im Herbst wurde, ist kleiner als der Volksentscheid und trifft auf mehr Widerstand. Linke, Grüne und SPD einigten sich in den Sondierungen auf Konzerne ab 10.000 Wohnungen, von denen jeder 10.000 behalten darf; es ginge um rund 160.000 Wohnungen für höchstens 16 Milliarden Euro, Mitte 2028 soll das Gesetz ins Parlament ([Sondierungspapier](https://spd.berlin/media/2026/10/Sondierung.pdf)). Am 16. Dezember 2026 beschloss das Bundeskabinett Eckpunkte für ein „Investitionsschutzgesetz“: kein Verbot, aber Vergesellschaftung nur bei marktbeherrschenden Unternehmen und erheblicher Wohnungsnot, erst nach allen milderen Mitteln, mit einer Entschädigung, die sich am Verkehrswert richtet und auf einmal gezahlt wird ([LTO](https://www.lto.de/recht/hintergruende/h/vergesellschaftung-kabinett-eckpunkte-bundesgesetz-berlin-dobrindt-gesetzentwurf); [beck-aktuell](https://www.beck-aktuell.de/heute-im-recht/rechtspolitik-gesetzgebung/anti-vergesellschaftungsgesetz-eckpunkte-2026-12-16)). Ob der Bund das darf, ist unter Juristen umstritten.
+
 **Die Stimmen**
 
 - **[[Semsrott — Zur Gegenmacht#Die versteckten Mehrheiten — was die Bevölkerung wirklich will|Arne Semsrott]]:** 59,1 Prozent stimmten in Berlin für „Deutsche Wohnen & Co enteignen“, mehr Menschen, als CDU und SPD zusammen gewählt hatten; eine Minderheit verhindert die Umsetzung.
@@ -83,8 +85,9 @@ Seit der Wahl vom 20. September 2026 ist die Frage keine Theorie mehr. Die Linke
 - **[[Tilo Wesche - Rechte der Natur Eigentum Kolonialismus#Demokratie als Errungenschaft — aber nicht als Endzustand|Tilo Wesche]]:** Der Entscheid konnte versanden, weil das Parlament ihn als unverbindliche Aufforderung behandeln durfte. Er ist für ihn ein Lehrstück für verbindlichere direkte Demokratie.
 - **[[Isabella Weber — Antifaschistische Wirtschaftspolitik#Berlin und der Artikel 15|Isabella Weber]]:** Vergesellschaftung, Mietendeckel und grüner öffentlicher Neubau zugleich, nicht als Entweder-oder; Wohngeld statt Deckel finanziere nur die Übergewinne konzentrierter Märkte, und der Artikel 15 stamme aus dem antifaschistischen Gründungskonsens.
 
-<details><summary>Weitere Stimmen (7)</summary>
+<details><summary>Weitere Stimmen (8)</summary>
 
+- **[[Zeitgeist/Tilman Reitz — Eigentum und Herrschaft#Berlin wo die Struktur aufhört und die Macht anfängt|Tilman Reitz]]:** Bis zu einem Punkt erklären Schulden und Gerichte, warum der Entscheid liegen blieb, danach beginne die Macht: „Man will das im Keim ersticken.“ Beim Boden greife das Versprechen des Kapitalismus nicht, weil niemand ihn vermehren kann.
 - **[[Zeitgeist/Philipp Gassert — Die bipolare Nation#„Wir reden doch hier über Amerika“|Philipp Gassert und Jenny Günther]]:** Sie will enteignen, weil die Wohnungen einst „für 'n Apfel und 'n Ei“ verkauft wurden. Er sieht dafür außerhalb Berlins keine Mehrheit, und in Berlin waren am Wahltag 2026 51 Prozent dagegen, 37 dafür ([rbb24](https://www.rbb24.de/politik/berlin-wahl-2026/beitraege/vergesellschaftung-immobilienkonzerne-mehrheit-dagegen-umfrage.html)).
 - **[[Varoufakis — 2008 Crash, Populismus und Europa#Ehrliche Ökonomie: Warum Vermögenssteuern allein nicht reichen|Yanis Varoufakis]]:** Mietpreisbremsen sind im Prinzip richtig und als einziges Mittel unzureichend.
 - **[[Isabella Weber — Antifaschistische Wirtschaftspolitik#Berlin und der Artikel 15|Tim Klüssendorf]]:** Keine Berührungsängste mit Boden in öffentlicher Hand, die SPD habe darüber schon in den Siebzigern gestritten; in Berlin helfe ein Mietendeckel jetzt aber mehr als eine Vergesellschaftung, deren Kosten niemand absehen kann.
@@ -151,6 +154,7 @@ Selbst tun heißt auch mitentscheiden. In Freiburg fragte ein Bürgerentscheid 2
 | 10.10.2026 | [[Isabella Weber — Antifaschistische Wirtschaftspolitik#Wirken Preisdeckel?|Isabella Weber — Antifaschistische Wirtschaftspolitik]] | Enteignen, regulieren oder bauen? Weber (Deckel, Vergesellschaftung und grüner Neubau zugleich) und Klüssendorf (Deckel vor Vergesellschaftung) als Stimmen; Katalonien als Gegenbefund zum Angebotsschwund (Jofre-Monseny et al. 2023) |
 | 23.10.2026 | [[Studio Bonn — Extremer Reichtum#Wem gehört BMW?|Studio Bonn — Extremer Reichtum]] | Wem gehört der Boden? Pfeffers „Wem gehört die Stadt?“ und Kühnerts 300-Wohnungen-Verschonung als Stimmen; GSW-Verkauf 2004 gegen Hamburgs SAGA |
 | 24.12.2026 | [[Denker/Ailton Krenak — Die Erde bewohnen#Kann eine Stadt Wald werden?|Ailton Krenak — Die Erde bewohnen]] | Wem gehört der Boden? Grün und Verdrängung (Anguelovski u. a. 2022), Cheonggyecheon in Seoul · Krenak als Stimme |
+| 25.12.2026 | [[Zeitgeist/Tilman Reitz — Eigentum und Herrschaft#Berlin nach dem Gespräch\|Tilman Reitz — Eigentum und Herrschaft]] | Enteignen, regulieren oder bauen? Der Berliner Kompromiss (10.000 Wohnungen, 16 Milliarden) und die Eckpunkte des Bundes vom 16.12.2026 · Reitz als Stimme |
 
 ---
 

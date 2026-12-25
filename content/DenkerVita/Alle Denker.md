@@ -1226,6 +1226,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Oliver Trapp|Oliver Trapp]]** — Organische Chemie/präbiotische Chemie, sucht im Labor den Übergang von Meteoritenstaub und CO₂ zu Katalysatoren, die sich selbst verändern.
 **[[DenkerVita/Tiana Travels|Tiana (Where Tiana Travels)]]** — Amerikanische YouTuberin in Paris; analysiert US-Systemprobleme (Gesundheitsmarkt, Schulen, Wahlverhalten) aus europäischer Distanz; Political-Science-Absolventin; "Temporarily Embarrassed Millionaires" als Erklärung für paradoxes Wahlverhalten
 
+**[[DenkerVita/Tilman Reitz|Tilman Reitz]]** — Soziologe, Professor für Wissenssoziologie und Gesellschaftstheorie Universität Jena; kam aus der Philosophie; fragt, was Eigentum leistet, wenn Wissen sich kopieren lässt und Boden nicht; *Nach dem Privateigentum?* (2024, mit Silke van Dyk und Hartmut Rosa)
+
 **[[DenkerVita/Tilo Jung|Tilo Jung]]** — Politikjournalist, Gründer Jung & Naiv; transparenter Journalismus, Suffizienz statt Wachstum, marxistische Kapitalismuskritik, Grimme Online Award
 
 **[[DenkerVita/Tilo Wesche|Tilo Wesche]]** — Philosoph, Professor Praktische Philosophie Universität Oldenburg; Kritische Theorie (Adorno), Eigentumstheorie, Rechte der Natur; *Die Rechte der Natur — Vom nachhaltigen Eigentum* (2023); Schulzeit in Namibia unter der Apartheid; Kolonialismus als Eigentumsrechts-Frage

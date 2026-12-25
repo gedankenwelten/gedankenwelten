@@ -314,6 +314,10 @@ Ricœurs kleine Ethik hat drei Glieder: das gute Leben, mit und für die anderen
 
 Den Satz, mit dem der AfD-Fraktionschef in Magdeburg den ersten AfD-Ministerpräsidenten feierte, der Parlamentarismus habe verloren, die Demokratie gewonnen, ordnet Albrecht von Lucke Carl Schmitt zu. Er lässt sich als Beispiel für das lesen, was die beiden demokratischen Faschismus nennen; so ordnen wir es ein.
 
+### → [[Zeitgeist/Tilman Reitz — Eigentum und Herrschaft#Wenn der Liberalismus sich mit Gewalt verteidigt|Tilman Reitz — Eigentum und Herrschaft]]
+
+Reitz beruft sich auf das Buch der beiden, wenn er AfD-Wählern abnimmt, dass sie die Demokratie behalten wollen. Die Partei hält er in dieser Frage für gespalten.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

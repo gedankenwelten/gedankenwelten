@@ -278,6 +278,10 @@ Mau beschreibt die *demobilisierte Klassengesellschaft*: Klasse strukturiert Leb
 
 Dörres „Landnahme" ist Beckerts Kriegskapitalismus in die Gegenwart verlängert — dieselbe Aneignung des noch nicht Kommodifizierten, heute gerichtet auf Natur, Zeit und Zukunft. Und Dörre buchstabiert den Einwand aus, der bei Beckert nur als Stichwort vorkommt: dass formale Demokratie ohne Wirtschaftsdemokratie keine sei, weil das Kapital der Souverän bleibt.
 
+### → [[Zeitgeist/Tilman Reitz — Eigentum und Herrschaft#Wenn der Liberalismus sich mit Gewalt verteidigt|Tilman Reitz — Eigentum und Herrschaft]]
+
+Ein Kollege aus Jena zieht die Linie weiter: Wo sich der Liberalismus mit Gewalt gegen sozialistische Möglichkeiten verteidigt, droht für ihn der Faschismus. Er nennt das selbst eine sehr einfache Formel.
+
 ---
 
 - [[Amlinger und Nachtwey — Zerstoerungslust demokratischer Faschismus|Amlinger & Nachtwey — Zerstörungslust]] — A/Ns These des demokratischen Faschismus ist das emotionale Pendant zu Dörres struktureller Beobachtung, dass Faschismus in liberalen Demokratien von innen wächst. Dörres Outlaw-Stolz und A/Ns Zerstörungslust beschreiben denselben affektiven Boden — aus Klassen- vs. Gefühlsstruktur-Perspektive.
