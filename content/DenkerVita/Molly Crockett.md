@@ -83,6 +83,7 @@ Crockett hat bislang kein eigenes Buch veröffentlicht. Das Werk lebt in Fachauf
 - [[DenkerVita/Morpheus|Cedric Mössner (Morpheus)]] — Gesprächspartner in derselben Note: Mössner sucht die Ursache im Code, der Reaktion misst, Crockett im alten Gefühl, das der Code bedient, und widerspricht dem Schluss, Empörung einfach herauszurechnen, weil gemeinsame Empörung gerade Gruppen ohne Stimme Gehör verschafft.
 - [[DenkerVita/Mai Thi Nguyen-Kim|Mai Thi Nguyen-Kim]] — Über Bilder von Frauen- und Männergehirnen sagt Nguyen-Kim, in jeder Abbildung stecke eine Vereinfachung. Das ist nah an Crocketts Warnung vor dem Hirnbild, das jeden Artikel überzeugender macht, so unsere Brücke.
 - [[DenkerVita/Philipp Hübl|Philipp Hübl]] — Hübl zeigt, was Empörung dem Empörten bringt, Crockett auch ihren Nutzen für die Gruppe. Sie sucht den Schaden eher in der Plattform als im Charakter.
+- [[DenkerVita/Kalayo|Kalayo]] — Der YouTuber erzählt offen, wie Klicks und Einnahmen mitbestimmen, worüber er spricht. Eine verwandte Schleife von der Seite dessen, der sendet, so unsere Brücke.
 
 ## Gedankenwelten-Notes
 

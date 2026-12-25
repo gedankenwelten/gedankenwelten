@@ -124,6 +124,7 @@ Darum gilt für ihn in den Gedankenwelten, was für jeden parteiischen Kommentar
 - [[DenkerVita/Christoph Butterwegge]] — Butterwegge liefert den Unterbau zu Daras Argument, Sozialabbau sei Umverteilung nach oben. Daras Exkurs zum Bürgergeld als Verhandlungsmacht, ohne Sicherungsnetz sinkt der Lohn, den man noch ausschlagen kann, ist Butterwegges strukturelle Armutsanalyse im Alltag.
 - [[DenkerVita/Eva von Redecker]] — Im NANO-Talk halten sie und Simon Schaupp dagegen, dass wir nicht zu wenig arbeiten, sondern falsch, und dass die unsichtbare Sorgearbeit in keiner Stundenrechnung vorkommt. Dara dokumentiert, wie die Regierung das Gegenteil verlangt. Für Yasmin Fahimis Satz von der „organisierten politischen Kriminalität im Kapitalismus“, den Dara hervorhebt, liefert von Redecker den Rahmen: den Staat als Eigentum im neuen Faschismus.
 - [[DenkerVita/Ulrike Herrmann]] — Herrmanns Bilanz nach einem Jahr Merz, „oben wird gegeben, unten wird genommen“, ist die Totale, der DGB-Eklat die Szene darin. Sie zieht die Rechnung noch tiefer: Wohlstand entsteht für sie aus Technik und Investition, investiert wird nur, wo Nachfrage ist. Wer unten spart und länger arbeiten lässt, bekommt so kein Wachstum.
+- [[DenkerVita/Kalayo|Kalayo]] — Beide kommentieren Politik auf YouTube, zugespitzt und mit großer Reichweite. Dara nennt seine Seite, Kalayo weist den „Kampf gegen rechts“ für sich zurück, er mache „Nachrichten über die USA“. Öffentlich entschuldigt haben sich beide schon.
 
 ---
 

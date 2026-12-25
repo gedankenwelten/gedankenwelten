@@ -5,8 +5,8 @@
  "pfade": [
   {
    "pfad": "/DenkerVita/Hans-Maggi",
-   "leser": 239,
-   "aufrufe": 270
+   "leser": 240,
+   "aufrufe": 272
   },
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
@@ -55,8 +55,8 @@
   },
   {
    "pfad": "/DenkerVita/Kalayo",
-   "leser": 27,
-   "aufrufe": 33
+   "leser": 28,
+   "aufrufe": 34
   },
   {
    "pfad": "/Denker/Platon-Das-Höhlengleichnis",
@@ -234,6 +234,11 @@
    "aufrufe": 5
   },
   {
+   "pfad": "/DenkerVita/Albert-Moukheiber",
+   "leser": 5,
+   "aufrufe": 5
+  },
+  {
    "pfad": "/DenkerVita/Freddy-Leppin",
    "leser": 5,
    "aufrufe": 5
@@ -297,11 +302,6 @@
    "pfad": "/Zeitgeist/Energiesubventionen-Deutschland-Atomkraft-vs.-Erneuerbare-Energien",
    "leser": 4,
    "aufrufe": 5
-  },
-  {
-   "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
-   "leser": 4,
-   "aufrufe": 5
   }
  ],
  "zeitraeume": {
@@ -311,7 +311,7 @@
     {
      "pfad": "/DenkerVita/Hans-Maggi",
      "leser": 142,
-     "aufrufe": 161
+     "aufrufe": 162
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -329,12 +329,12 @@
      "aufrufe": 34
     },
     {
-     "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-     "leser": 16,
-     "aufrufe": 16
+     "pfad": "/DenkerVita/Kalayo",
+     "leser": 17,
+     "aufrufe": 17
     },
     {
-     "pfad": "/DenkerVita/Kalayo",
+     "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
      "leser": 16,
      "aufrufe": 16
     },
@@ -389,6 +389,11 @@
      "aufrufe": 5
     },
     {
+     "pfad": "/DenkerVita/Albert-Moukheiber",
+     "leser": 4,
+     "aufrufe": 4
+    },
+    {
      "pfad": "/Denker/Rainer-Mausfeld-Warum-schweigen-die-Lämmer",
      "leser": 3,
      "aufrufe": 6
@@ -407,11 +412,6 @@
      "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
      "leser": 3,
      "aufrufe": 4
-    },
-    {
-     "pfad": "/DenkerVita/Albert-Moukheiber",
-     "leser": 3,
-     "aufrufe": 3
     },
     {
      "pfad": "/DenkerVita/Felix-Benneckenstein",
@@ -615,8 +615,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 239,
-     "aufrufe": 270
+     "leser": 240,
+     "aufrufe": 272
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -665,8 +665,8 @@
     },
     {
      "pfad": "/DenkerVita/Kalayo",
-     "leser": 27,
-     "aufrufe": 33
+     "leser": 28,
+     "aufrufe": 34
     },
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
@@ -844,6 +844,11 @@
      "aufrufe": 5
     },
     {
+     "pfad": "/DenkerVita/Albert-Moukheiber",
+     "leser": 5,
+     "aufrufe": 5
+    },
+    {
      "pfad": "/DenkerVita/Freddy-Leppin",
      "leser": 5,
      "aufrufe": 5
@@ -907,11 +912,6 @@
      "pfad": "/Zeitgeist/Energiesubventionen-Deutschland-Atomkraft-vs.-Erneuerbare-Energien",
      "leser": 4,
      "aufrufe": 5
-    },
-    {
-     "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
-     "leser": 4,
-     "aufrufe": 5
     }
    ]
   },
@@ -925,8 +925,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 358,
-     "aufrufe": 397
+     "leser": 359,
+     "aufrufe": 399
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -980,8 +980,8 @@
     },
     {
      "pfad": "/DenkerVita/Kalayo",
-     "leser": 61,
-     "aufrufe": 70
+     "leser": 62,
+     "aufrufe": 71
     },
     {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
@@ -1230,8 +1230,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 358,
-     "aufrufe": 397
+     "leser": 359,
+     "aufrufe": 399
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1285,8 +1285,8 @@
     },
     {
      "pfad": "/DenkerVita/Kalayo",
-     "leser": 61,
-     "aufrufe": 70
+     "leser": 62,
+     "aufrufe": 71
     },
     {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
@@ -1530,8 +1530,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 195,
-     "aufrufe": 195
+     "leser": 196,
+     "aufrufe": 196
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -1574,14 +1574,14 @@
      "aufrufe": 23
     },
     {
-     "pfad": "/Denker/Platon-Das-Höhlengleichnis",
+     "pfad": "/DenkerVita/Kalayo",
      "leser": 23,
      "aufrufe": 23
     },
     {
-     "pfad": "/DenkerVita/Kalayo",
-     "leser": 22,
-     "aufrufe": 22
+     "pfad": "/Denker/Platon-Das-Höhlengleichnis",
+     "leser": 23,
+     "aufrufe": 23
     },
     {
      "pfad": "/DenkerVita/Jan-Keno-Janssen",
@@ -1684,6 +1684,11 @@
      "aufrufe": 5
     },
     {
+     "pfad": "/DenkerVita/Albert-Moukheiber",
+     "leser": 5,
+     "aufrufe": 5
+    },
+    {
      "pfad": "/DenkerVita/Ralf-Stockmann",
      "leser": 5,
      "aufrufe": 5
@@ -1745,11 +1750,6 @@
     },
     {
      "pfad": "/Zeitgeist/Marcant-und-Maren-Kindheit-in-der-Neonazi-Szene",
-     "leser": 4,
-     "aufrufe": 4
-    },
-    {
-     "pfad": "/DenkerVita/Albert-Moukheiber",
      "leser": 4,
      "aufrufe": 4
     },

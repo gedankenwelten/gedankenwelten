@@ -39,7 +39,7 @@ aktualisiert: 17.07.2026
 Quelle: [Epstein-Zensur nachgewiesen!! Trump und Blanche überführt, Kongress-Anhörung wird politische Bombe](https://www.youtube.com/watch?v=0GDMq54TjuM) (KALAYO OFFICIAL, 15.07.2026)
 
 > [!info] Wer spricht?
-> **Kalayo** — pseudonymer deutschsprachiger Politik-YouTuber (Kanal *KALAYO OFFICIAL*, ~124.000 Abonnenten), der die US-Politik für ein deutschsprachiges Publikum einordnet: Fokus auf Elite-Korruption, die Epstein-Akten und den autoritären Umbau unter Trump. Der Name ist Cebuano (philippinisch) und bedeutet „Feuer". Klar positioniert, Empörungsformat mit Clickbait-Titeln — aber mit der Gewohnheit, Originaldokumente (Gerichtsanträge, FOIA-Schreiben) einzublenden und O-Töne lang laufen zu lassen. Betreibt daneben das Spendenprojekt „KALAYO hilft" (betterplace.org), das Empörung in konkretes Helfen überführt.
+> **Kalayo** — pseudonymer deutschsprachiger Politik-YouTuber (Kanal *KALAYO OFFICIAL*, ~124.000 Abonnenten), der die US-Politik für ein deutschsprachiges Publikum einordnet: Fokus auf Elite-Korruption, die Epstein-Akten und den autoritären Umbau unter Trump. Der Name ist Cebuano (philippinisch) für „Feuer", nach seinen eigenen Worten nicht ganz die gemeinte Bedeutung. Klar positioniert, Empörungsformat mit Clickbait-Titeln — aber mit der Gewohnheit, Originaldokumente (Gerichtsanträge, FOIA-Schreiben) einzublenden und O-Töne lang laufen zu lassen. Betreibt daneben das Spendenprojekt „KALAYO hilft" (betterplace.org), das Empörung in konkretes Helfen überführt.
 >
 > → [[DenkerVita/Kalayo|DenkerVita]]
 

@@ -650,7 +650,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Kai Michel|Kai Michel]]** — Historiker und Literaturwissenschaftler; mit Carel van Schaik die evolutionäre Bibel-Trilogie (*Tagebuch der Menschheit*, *Wahrheit über Eva*, *Mensch sein*); die drei Naturen des Menschen, Religion als Bewältigungs- und Normalisierungsmaschine, egalitärer Normalzustand des Homo sapiens
 
-**[[DenkerVita/Kalayo|Kalayo]]** — Pseudonymer deutscher Politik-YouTuber (KALAYO OFFICIAL, ~124.000 Abonnenten); deutschsprachige Einordnung der US-Politik mit Fokus auf Epstein-Akten, Trump-Kritik und Elite-Korruption; Empörungsformat mit Clickbait-Titeln, aber ehrlich progressiv; betreibt das Spendenprojekt „KALAYO hilft“ (betterplace.org); Name = Cebuano für „Feuer“
+**[[DenkerVita/Kalayo|Kalayo]]** — Deutschsprachiger YouTuber unter Pseudonym (KALAYO OFFICIAL, 137.000 Abonnenten, Dezember 2026), früher im Vertrieb; erklärt fast täglich die Epstein-Akten und Trumps Amerika, laut und zugespitzt, mit Quellen und öffentlichen Korrekturen; Spendenaktion „KALAYO hilft“ (betterplace.org)
 
 **[[DenkerVita/Kerstin Paschke|Kerstin Paschke]]** — Privatdozentin, Fachärztin für Kinder- und Jugendpsychiatrie; seit 2025 ärztliche Leiterin des DZSKJ am UKE Hamburg, Studienleiterin der DAK-Mediensucht-Studie; Porsche mit Käfer-Bremsen; Schutz als Fundament der Befähigung; Kinder auf Zeit aus dem Fahrwasser der Plattformen
 
