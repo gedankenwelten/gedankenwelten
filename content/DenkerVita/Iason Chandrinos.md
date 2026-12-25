@@ -76,7 +76,7 @@ Chandrinos arbeitet zu Themen, die in Griechenland bis heute politisch aufgelade
 
 - [[DenkerVita/Götz Aly|Götz Aly]] — Aly rechnet aus, wie Raub die Volksgemeinschaft zusammenhielt; Chandrinos zeigt in Griechenland, wer ihn bezahlte, mit Besatzungskosten, Zwangsanleihe und Hunger.
 - [[DenkerVita/Harald Welzer|Harald Welzer]] — Beide schauen auf gewöhnliche Männer, die töteten. Welzer erklärt es aus Situation und Gruppe, Chandrinos betont mit Mazower die ermutigte Brutalität und die Verachtung der Besetzten.
-- [[DenkerVita/Jens-Christian Wagner|Jens-Christian Wagner]] — Zwei Historiker der Zwangsarbeit und der Gedenkstätten. Beide lesen den Geschichtsrevisionismus von rechts als Kampf um die Gegenwart, in Thüringen wie in Meligalas.
+- [[DenkerVita/Jens-Christian Wagner|Jens-Christian Wagner]] — Zwei Historiker der Zwangsarbeit. Chandrinos erzählt, wie die Goldene Morgenröte ein Gedenken in Meligalas zu einem großen Fest machte. Wagner erzählt von einem AfD-Abgeordneten, der am Tag der Befreiung Buchenwalds lieber gefallener deutscher Soldaten gedenken wollte. Das Muster dahinter sehen wir.
 - [[DenkerVita/Christoph Safferling|Christoph Safferling]] — Safferling beschreibt die Bonner Justiz und das Auswärtige Amt, die NS-Täter schonten; Chandrinos zeigt, wie diese Schonung in Griechenland als „Politik des Vergessens“ ankam.
 - [[DenkerVita/Yanis Varoufakis|Yanis Varoufakis]] — Der kriminalisierte Widerstand hat in Varoufakis' Familiengeschichte ein Gesicht. Die Schuldenkrise von 2015 ist für Chandrinos der Moment, in dem das Unaufgearbeitete zurückkam.
 
