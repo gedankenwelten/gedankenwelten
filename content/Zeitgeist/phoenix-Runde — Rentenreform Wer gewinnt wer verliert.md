@@ -177,6 +177,10 @@ Was diese Runde so klar macht, ist die Reinheit der vier Stimmen. Dorn denkt vom
 
 ## Verbindungen
 
+### → [[Panorama/Was schuldet der Staat den Armen|Was schuldet der Staat den Armen?]]
+
+Vollaths Punkt, dass Berechtigte aus Scham verzichten, mit den Schätzungen, wie viele es sind, und dem, was hilft.
+
 ### → [[phoenixRunde — Streit um Reformen, wer zahlt wie viel]]
 Die Schwester-Runde im selben Format und Sender — dort der Sozialstaat als Ganzes, hier die Rente als sein härtester Brennpunkt. Butterwegges Verdacht „Demontage statt Reform" ist die Generalbass-Stimme, die hier konkret wird: Wenn das Paket nur unteilbar trägt, lautet die Frage erneut, ob Sachzwang oder Absicht den Schnitt führt.
 

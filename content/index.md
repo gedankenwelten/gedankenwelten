@@ -140,7 +140,7 @@ Die Gedankenwelten (luc)
 >
 > Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben.
 
-> → *31 weitere in* [[Panorama]]
+> → *32 weitere in* [[Panorama]]
 
 ### Spuren
 

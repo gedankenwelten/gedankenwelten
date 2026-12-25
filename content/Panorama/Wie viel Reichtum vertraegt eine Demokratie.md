@@ -315,6 +315,10 @@ Die Philosophie trennt Neid, der haben will, was der andere hat, von Groll über
 
 ## Verbindungen
 
+### → [[Panorama/Was schuldet der Staat den Armen|Was schuldet der Staat den Armen?]]
+
+Das untere Ende derselben Verteilung: wann jemand arm ist, wie viel ein Mensch braucht und wohin das Geld des Sozialstaats fließt.
+
 ### → [[Panorama/Wie kann Demokratie funktionieren|Wie kann Demokratie funktionieren?]]
 Was großes Vermögen mit der Stimme macht, steht dort unter „Wiegt jede Stimme gleich?“, was es mit dem Engagement der vielen macht, unter „Was braucht Demokratie von ihren Bürgern?“.
 

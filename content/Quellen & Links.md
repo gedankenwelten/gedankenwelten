@@ -6,6 +6,15 @@ tags:
   - links
 ---
 
+## Was schuldet der Staat den Armen? (Panorama, 2026)
+
+| | |
+|---|---|
+| **Amtliche Zahlen** | [Destatis, Armutsgefährdung 2025](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/02/PD26_039_63.html) · [BMAS, Sozialbudget 2025](https://www.bmas.de/DE/Service/Publikationen/Broschueren/a230-26-sozialbudget-2025.html) · [Siebter Armuts- und Reichtumsbericht](https://dserver.bundestag.de/btd/21/032/2103250.pdf) · [Wohnkostenlücke 2025, Drs. 21/8477](https://dserver.bundestag.de/btd/21/084/2108477.pdf) |
+| **Reform** | [Kommission zur Sozialstaatsreform, Januar 2026](https://www.sozialpolitik-aktuell.de/files/sozialpolitik-aktuell/_Politikfelder/Sozialstaat/Dokumente/2026-01_abschlussbericht-sozialstaatskommission.pdf) · [Peichl u. a. 2023](https://d-nb.info/1327396718/34) |
+| **Studien** | [Bendtsen 2026](https://doi.org/10.1002/pam.70085) · [Castell u. a. 2025](https://doi.org/10.1257/pol.20220786) (Hilfe beim Antrag) · [Vivalt u. a. 2024](https://doi.org/10.3386/w32719) (Geld ohne Bedingung) |
+| **Notiz** | [[Panorama/Was schuldet der Staat den Armen]] |
+
 ## Ronald Ofteringer — Die Welt in Trümmern (2026)
 
 | | |

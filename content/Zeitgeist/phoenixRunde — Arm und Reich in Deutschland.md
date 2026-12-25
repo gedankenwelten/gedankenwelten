@@ -320,6 +320,10 @@ Keine Zuschauerfragen in dieser Sendung — phoenix Runde ist ein geschlossenes 
 
 ## Verbindungen
 
+### → [[Panorama/Was schuldet der Staat den Armen|Was schuldet der Staat den Armen?]]
+
+Führt Arbeit aus der Armut? Dort stehen Steinhaus und Gottschalk neben den Zahlen zu Aufstockern und zur Anrechnung.
+
 ### → [[Zeitgeist/Christoph Butterwegge — Armut NEU DENKEN]]
 
 Butterwegge argumentiert wie Steinhaus: Armut ist kein individuelles Versagen, sondern eine strukturelle Folge von Vermögenskonzentration und Deregulierung. Die Runde illustriert genau die politischen Widerstände, die Butterwegge beschreibt.

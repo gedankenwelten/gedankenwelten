@@ -274,6 +274,10 @@ Was die Nummer sauber trifft, ist die Grundfigur: Deutschland gibt für Subjektf
 
 ## Verbindungen
 
+### → [[Panorama/Was schuldet der Staat den Armen|Was schuldet der Staat den Armen?]]
+
+Wie viel von der Grundsicherung für Miete und Heizung weitergereicht wird, und was das übrige Sozialbudget kostet.
+
 ### → [[Zeitgeist/Kevin Kuehnert — Lobbyist fuer die Zivilgesellschaft|Kevin Kühnert — Lobbyist für die Zivilgesellschaft]]
 
 Kühnert formuliert nüchtern dieselbe Rechnung, die die Anstalt szenisch vorführt: Über Wohngeld und die Kosten der Obdachlosigkeit finanziere „die Allgemeinheit die Schieflage auf dem Wohnungsmarkt" mit — Subjektförderung ohne den Fachbegriff. Auch sein Gegenmodell ist Wien, und seine Leitfrage („Warum muss Wohnraum überhaupt als Ware behandelt werden?") ist die Prämisse, die die Bühne nie ausspricht. Wertvoll ist der Reibungspunkt: Kühnert hat den Berliner Volksentscheid ausdrücklich nicht unterstützt. Er ist damit die reale Person hinter dem Satz *„Das kann ich nicht machen. Ich bin Sozialdemokratin"* — mit Begründung statt Pointe.

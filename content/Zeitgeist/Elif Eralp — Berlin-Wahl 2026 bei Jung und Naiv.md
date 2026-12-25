@@ -404,6 +404,10 @@ Zu genau dieser Parole gibt es inzwischen ein Gericht. Das OVG Nordrhein-Westfal
 
 ## Verbindungen
 
+### → [[Panorama/Was schuldet der Staat den Armen|Was schuldet der Staat den Armen?]]
+
+Eralps Satz, der größte Armutstreiber seien die Mieten, neben dem, was über Mietzuschüsse und Vermieter belegt ist.
+
 ### → [[Duezen Tekkal — Deutschland ist bedroht]]
 
 Zwei Töchter von Eltern, die vor Verfolgung aus der Türkei flohen, ziehen gegensätzliche Schlüsse. Tekkals Vater hat sich „ins Grundgesetz gerettet“, und sie fragt, ob Deutschland seine Werte je unterrichtet hat. Eralp kommt aus einem Milieu, dessen Manifest „Integration? Nein, danke“ hieß, und legt die Pflicht beim Staat ab: Sprachkurse, Anerkennung, Regelschulen. Bei der Frage, wann ein Satz zur Gefahr wird, schauen beide auf die Wirkung statt auf den Sprecher.

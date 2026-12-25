@@ -270,6 +270,10 @@ Wir finden Baers Sorge begründet und Raths Frage trotzdem berechtigt. Wenn die 
 
 ## Verbindungen
 
+### → [[Panorama/Was schuldet der Staat den Armen|Was schuldet der Staat den Armen?]]
+
+Das menschenwürdige Existenzminimum, das Baer als Grenze nach unten nennt, und der Streit, wie man es berechnet.
+
 ### → [[Zeitgeist/Ronen Steinke — Meinungsfreiheit Voelkermord und Verfassungsschutz#Für ein AfD-Verbotsverfahren|Ronen Steinke — Meinungsfreiheit, Völkermord und Verfassungsschutz]]
 
 Steinke gibt die Antwort, die Baer schuldig bleibt: Ein mögliches Scheitern sei kein Argument gegen den Versuch, auch Mordprozesse endeten mit Freisprüchen. Und das Urteil solle man „ein bisschen auch demütig“ dem Gericht überlassen.

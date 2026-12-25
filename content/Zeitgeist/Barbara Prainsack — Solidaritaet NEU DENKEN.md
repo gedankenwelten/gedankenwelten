@@ -258,6 +258,10 @@ Im Bestand stehen die drei Lesarten nebeneinander. Philip Manow hält die Konkur
 
 ## Verbindungen
 
+### → [[Panorama/Was schuldet der Staat den Armen|Was schuldet der Staat den Armen?]]
+
+Ihr Boden für alle und ihr Satz über Institutionen, die nicht demütigen, neben anderen Stimmen und den Feldversuchen, was beim Antrag hilft.
+
 ### → [[Geistesblitz/Jacob Beautemps — Made in Germany Awards 2026 Medizin#Das Aber der Direktspende|Made in Germany Awards 2026 — Medizin]]
 
 Was eine geschlossene Solidarität in der Medizin heißt, zeigt LifeShare: Die Antikörperspende geht an einen bestimmten Kranken statt in den Pool. Prainsacks drei Bedingungen, unter denen geschlossene Solidarität giftig wird, sind der Prüfstein für die Frage, wer dann leer ausgeht.

@@ -69,6 +69,7 @@ Jedes Panorama folgt diesem Aufbau:
 | Was ist Wohlstand? *(wachsend)* | [[Was ist Wohlstand]] | ~46 |
 | Was fordert die Gen Z? *(wachsend)* | [[Was fordert die Gen Z]] | ~20 |
 | Wirkt Protest? *(wachsend)* | [[Wirkt Protest]] | ~15 |
+| Was schuldet der Staat den Armen? *(wachsend)* | [[Was schuldet der Staat den Armen]] | ~35 |
 | Wo dürfen Jugendliche sein? *(wachsend)* | [[Wo duerfen Jugendliche sein]] | ~15 |
 | Wer macht die Meinung? *(wachsend)* | [[Wer macht die Meinung]] | ~44 |
 | Wie viel Überwachung verträgt die Freiheit? *(wachsend)* | [[Wie viel Ueberwachung vertraegt die Freiheit]] | ~20 |

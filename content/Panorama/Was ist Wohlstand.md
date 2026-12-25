@@ -184,6 +184,10 @@ Offen ist auch, ob eine Demokratie ohne Wachstum hält. Lange und Schmelzer halt
 
 ## Verbindungen
 
+### → [[Panorama/Was schuldet der Staat den Armen|Was schuldet der Staat den Armen?]]
+
+Das Gegenstück: woran man misst, dass jemand in einem reichen Land arm ist.
+
 ### → [[Panorama/Fortschritt|Fortschritt]]
 
 Der Snapshot neben diesem wachsenden Panorama: [[Fortschritt#Der Maßstab ist umstritten — und wird von den Falschen gesetzt|Der Maßstab ist umstritten]] und [[Fortschritt#Den Maßstab öffentlich machen|Den Maßstab öffentlich machen]] sind die Vorgeschichte der Frage, was man messen soll.

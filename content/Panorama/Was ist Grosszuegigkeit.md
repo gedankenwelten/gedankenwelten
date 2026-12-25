@@ -259,6 +259,10 @@ Zu viel kann es auch für die Gruppe werden: Wo Kooperierende Trittbrettfahrer n
 
 ## Verbindungen
 
+### → [[Panorama/Was schuldet der Staat den Armen|Was schuldet der Staat den Armen?]]
+
+Wo der Anspruch beginnt, endet die Großzügigkeit. Dort steht, was dieser Anspruch umfasst und warum so viele ihn nicht einlösen.
+
 ### → [[Kultur/Hans Maggi — Liberia und Sierra Leone|Hans Maggi — Liberia und Sierra Leone]]
 
 In Kurdistan wird Hans Maggi beschenkt, in Liberia gibt er selbst, je 150 Dollar für zwei kaputte Brunnen. Danach fragt er sich, ob es richtig war und ob er es nicht auch für sich getan hat.

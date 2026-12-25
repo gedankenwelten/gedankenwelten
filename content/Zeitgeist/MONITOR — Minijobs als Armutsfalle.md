@@ -145,6 +145,10 @@ Dafür wären alle sozialversichert — Rente, Krankenkasse, Arbeitslosengeld.
 
 ## Verbindungen
 
+### → [[Panorama/Was schuldet der Staat den Armen|Was schuldet der Staat den Armen?]]
+
+Warum der kleine Job neben der Grundsicherung selten hinausführt, und was die Anrechnung damit zu tun hat.
+
 ### → [[phoenix-Runde — Rentenreform Wer gewinnt wer verliert]]
 Die Rentenreform-Runde streitet über Renteneintritt und Kapitalrente; die Minijob-Falle zeigt die andere Hälfte — wer nie regulär einzahlt, für den ist das Eintrittsalter eine Frage ohne Antwort.
 

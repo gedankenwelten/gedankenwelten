@@ -178,6 +178,8 @@ Und Harrys Zögern vor der eigenen Tür? Die Forschung kennt es. Menschen, die v
 
 → Verwandt im Panorama: [[Panorama/Schoener Wohnen|Schöner Wohnen]]. Die Frage, was hilft, wenn die Wohnung ganz fehlt, steht dort noch nicht.
 
+→ Weiter im Panorama: **[[Panorama/Was schuldet der Staat den Armen#Wie viel braucht ein Mensch?|Wie viel braucht ein Mensch?]]**, mit Barbara Prainsack, Ramona Wuttig und Hanno Sauer.
+
 ---
 
 ## Was seither geschah

@@ -174,6 +174,10 @@ Ihr Konter auf Kürzungsforderungen: Nicht weniger ausgeben, sondern gezielter. 
 
 ## Verbindungen
 
+### → [[Panorama/Was schuldet der Staat den Armen|Was schuldet der Staat den Armen?]]
+
+Wohin die 1,3 Billionen fließen, über die Völz, Tutt und Butterwegge streiten, zeigt dort eine Grafik.
+
 ### → [[phoenix-Runde — Rentenreform Wer gewinnt wer verliert]]
 Die jüngere Schwester-Runde im selben Format: dort der Sozialstaat als Ganzes, hier die Rente als sein härtester Brennpunkt — das unteilbare Reformpaket macht den „Demontage statt Reform"-Verdacht konkret.
 

@@ -174,6 +174,8 @@ In den USA dürfen Betriebe mit einer Sondergenehmigung Menschen mit Behinderung
 
 Die Frage liegt inzwischen auch vor Gericht, in Münster (→ [[#Was seither geschah|Was seither geschah]]).
 
+→ Weiter im Panorama: **[[Panorama/Was schuldet der Staat den Armen#Führt Arbeit aus der Armut?|Führt Arbeit aus der Armut?]]**, mit Veronika Grimm, Helena Steinhaus und Marcel Fratzscher.
+
 ---
 
 ## Was seither geschah

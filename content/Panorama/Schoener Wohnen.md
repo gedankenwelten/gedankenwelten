@@ -160,6 +160,10 @@ Selbst tun heißt auch mitentscheiden. In Freiburg fragte ein Bürgerentscheid 2
 
 ## Verbindungen
 
+### → [[Panorama/Was schuldet der Staat den Armen|Was schuldet der Staat den Armen?]]
+
+Die Miete als Teil des Sozialstaats: Von dem Geld, das die Grundsicherung für Leben und Wohnen zahlt, geht fast die Hälfte in Miete und Heizung.
+
 ### → [[Panorama/Wie viel Reichtum vertraegt eine Demokratie|Wie viel Reichtum verträgt eine Demokratie?]]
 Der Boden ist ein Teil der größeren Frage, wem gehört, was gemeinsam erarbeitet wird.
 

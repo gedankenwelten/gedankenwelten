@@ -198,6 +198,8 @@ Inges Miete zahlt das nicht. Ein Mittagessen an vier Tagen der Woche ersetzt kei
 
 → Weiter im Panorama: **[[Panorama/Was ist Grosszuegigkeit#Beginnt Großzügigkeit, wo der Anspruch endet?|Beginnt Großzügigkeit, wo der Anspruch endet?]]**, mit Barbara Bleisch, Aladin El-Mafaalani und Timo Sedelmeier.
 
+→ Auch im Panorama: **[[Panorama/Was schuldet der Staat den Armen#Warum holen so viele nicht ab, was ihnen zusteht?|Warum holen so viele nicht ab, was ihnen zusteht?]]**, mit Sarah Vollath, Barbara Prainsack und Cordula Tutt.
+
 ---
 
 ## Weiterführende Quellen

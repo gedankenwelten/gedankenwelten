@@ -199,6 +199,10 @@ Wo zur Herkunft die Hautfarbe kommt, hält auch der Aufstieg nicht. In den USA k
 
 ## Verbindungen
 
+### → [[Panorama/Was schuldet der Staat den Armen|Was schuldet der Staat den Armen?]]
+
+Ob Sicherheit träge macht, steht hier; was der Staat denen schuldet, die unten sind, steht dort.
+
 ### → [[Panorama/Wie viel Reichtum vertraegt eine Demokratie|Wie viel Reichtum verträgt eine Demokratie?]]
 Wo das Glück der Geburt in Euro gemessen wird: was man erben darf und ob Reichtum eine Grenze braucht.
 

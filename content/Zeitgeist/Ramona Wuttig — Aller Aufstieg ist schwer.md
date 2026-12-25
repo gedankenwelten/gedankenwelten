@@ -243,6 +243,10 @@ Näher an Wuttigs These kommt eine zweite Arbeit, und sie ist unbequem. In Gegen
 
 ## Verbindungen
 
+### → [[Panorama/Was schuldet der Staat den Armen|Was schuldet der Staat den Armen?]]
+
+Aus ihrem Gespräch ist dieses Panorama entstanden: wann jemand arm ist, was ein Mensch braucht und warum sich Leute schämen, die ein Recht haben.
+
 ### → [[Zeitgeist/Maja Goepel und Jagoda Marinic — Vertrauen, utopisch#Es darf kein Zufall sein|Maja Göpel und Jagoda Marinić — Vertrauen, utopisch?]]
 
 Auch Michel Friedman verdankt seinen Weg einer Lehrerin. Er kam aus Frankreich aufs deutsche Gymnasium, konnte kein Wort Deutsch, und sie gab ihm zweimal in der Woche Nachhilfe. „Und das war Zufall. Und es darf kein Zufall sein“, sagt er und verlangt, dass solche Hilfe zum System gehört. Wuttig wendet sich am Ende an die Einzelnen, die hinsehen könnten, und sagt selbst, dass das nicht das Schulsystem ändert. Mit Jagoda Marinić trifft sie sich an anderer Stelle: Viele seien sehr gebildet und stiegen trotzdem nicht auf, sagt Marinić dort. Auch Wuttig sieht den Aufstieg durch Bildung kritisch, er klappe „für manche Einzelfälle, aber nicht gesamtgesellschaftlich“ [▶ 2:06:08](https://www.youtube.com/watch?v=6vKxniRD-G8&t=7568).

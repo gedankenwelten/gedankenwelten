@@ -152,6 +152,10 @@ Butterwegge ist klar: Steuern und Umsteuern alleine reichen nicht. Es braucht ei
 
 ## Verbindungen
 
+### → [[Panorama/Was schuldet der Staat den Armen|Was schuldet der Staat den Armen?]]
+
+Butterwegges Maß, die relative Armut, und der Einwand von Georg Cremer, dass an diesem Maß jede Politik scheitern muss.
+
 ### → [[Panorama/Warum Kinder arbeiten|Warum Kinder arbeiten]]
 Armut als Lage, die Menschen hineinzwingt: Weltweit ist Kinderarbeit vor allem ein Symptom davon. In Vietnam erklären steigende Haushaltsausgaben 80 % ihres Rückgangs, und Bargeld für die Familien senkt sie verlässlicher als jedes Verbot.
 

@@ -191,6 +191,8 @@ Die Einwände kommen aus dem Haus, das den Versuch bezahlt hat. Johannes Kopf, d
 
 → Weiter in der Note: **[[Zeitgeist/Sigl-Gloeckner und Kaczmarczyk — Geld ist genug da#Streit im eigenen Lager — Jobgarantie und der Staat als Monopolist|Sigl-Glöckner und Kaczmarczyk über die Jobgarantie]]**, mit dem Einwand, dass man einem Staat als einzigem Arbeitgeber ausgeliefert ist.
 
+→ Weiter im Panorama: **[[Panorama/Was schuldet der Staat den Armen#Führt Arbeit aus der Armut?|Führt Arbeit aus der Armut?]]**, mit Veronika Grimm, Helena Steinhaus und Heinz Bude.
+
 > [!question] Weitergedacht
 > In Gramatneusiedl nahm jeder die Stelle, obwohl sie nur wenig mehr brachte als die Unterstützung. *Wofür sind sie morgens aufgestanden?*
 

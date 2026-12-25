@@ -166,7 +166,9 @@ Auch die Nullrunde hat eine Vorgeschichte, die im Film fehlt. 2026 hätte die ge
 > [!note] Eigene Einschätzung
 > Das Verfahren sieht aus wie eine Messung und enthält ein Urteil. Beides ist nötig, denn keine Statistik sagt, ob ein Blumentopf zum Leben gehört. Unredlich wird es erst, wenn das Urteil sich hinter der Rechnung versteckt. Becker will es nach vorn holen, dorthin, wo man es sehen und bestreiten kann. Wie hoch der Satz dann ausfiele, wäre damit noch nicht entschieden.
 
-Dieselbe Kasse kennt auch [[Elif Eralp — Berlin-Wahl 2026 bei Jung und Naiv#Mieten sind Armutspolitik|Elif Eralp]]. In ihrer Sozialsprechstunde erzählte eine alleinerziehende Mutter von drei Kindern, wie ihre Karte im Supermarkt nicht durchging und jemand von hinten rief: „Na, ist wohl kein Geld mehr auf dem Konto.“ Und die Politikwissenschaftlerin [[Barbara Prainsack — Solidaritaet NEU DENKEN#Drei Fragen an die Parteien|Barbara Prainsack]] fragt, ob man den Boden, unter den niemand fallen darf, in die Verfassung schreiben sollte. Ein eigenes Panorama zu der Frage, was ein Mensch zum Leben braucht, haben wir noch nicht.
+Dieselbe Kasse kennt auch [[Elif Eralp — Berlin-Wahl 2026 bei Jung und Naiv#Mieten sind Armutspolitik|Elif Eralp]]. In ihrer Sozialsprechstunde erzählte eine alleinerziehende Mutter von drei Kindern, wie ihre Karte im Supermarkt nicht durchging und jemand von hinten rief: „Na, ist wohl kein Geld mehr auf dem Konto.“ Und die Politikwissenschaftlerin [[Barbara Prainsack — Solidaritaet NEU DENKEN#Drei Fragen an die Parteien|Barbara Prainsack]] fragt, ob man den Boden, unter den niemand fallen darf, in die Verfassung schreiben sollte.
+
+→ Weiter im Panorama: **[[Panorama/Was schuldet der Staat den Armen#Wie viel braucht ein Mensch?|Wie viel braucht ein Mensch?]]**, mit Susanne Baer, Hanno Sauer, JD Vance und einem Satz von Hayek.
 
 ### Was bewirken Sanktionen?
 

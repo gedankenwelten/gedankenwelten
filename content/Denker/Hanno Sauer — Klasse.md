@@ -225,6 +225,8 @@ Bemerkenswert ist, was Menschen wählen, wenn sie ihre eigene Lage nicht kennen.
 
 → Weiter im Panorama: **[[Wie viel Reichtum vertraegt eine Demokratie#Braucht Reichtum eine Grenze?|Braucht Reichtum eine Grenze?]]**, mit Robeyns, Blom, Engelhorn und Linartas, die den Deckel wollen.
 
+→ Auch im Panorama: **[[Panorama/Was schuldet der Staat den Armen#Wie viel braucht ein Mensch?|Wie viel braucht ein Mensch?]]**, mit Irene Becker, Susanne Baer und JD Vance.
+
 ### Warum gibt es so wenige Belegschaftsfirmen?
 
 Sauer erklärt die Seltenheit mit zwei Problemen: Wer hundert Eigentümer hat, stellt ungern den hundertersten ein, und wer gleich bezahlt wird, ruht sich auf den anderen aus. Die Forschung gibt ihm beim zweiten Punkt teilweise recht, beim ersten kaum. Französische Belegschaftsgenossenschaften sind nicht kleiner als vergleichbare Firmen, wachsen gleich schnell oder schneller und sind gleich produktiv oder produktiver ([Fakhfakh, Pérotin & Gago 2012](https://doi.org/10.1177/001979391206500404), große repräsentative Stichproben). In Krisen passen sie eher den Lohn an als die Zahl der Stellen ([Burdín & Dean 2009](https://doi.org/10.1016/j.jce.2009.08.001), Vollerhebung Uruguay). In Italien ließen sie von 2011 bis 2018 weniger Stellen fallen, kürzten dafür die eigenen Löhne und wuchsen danach in Dienstleistungen und Bau stärker als gewöhnliche Firmen ([Cristini, Grasseni & Signori 2022](https://doi.org/10.1080/00036846.2022.2118963), Einzelstudie). Den hundertersten stellen sie also doch ein, auf eigene Kosten.
