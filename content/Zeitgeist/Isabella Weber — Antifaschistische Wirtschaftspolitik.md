@@ -603,6 +603,10 @@ Von Klein stammt mit Astra Taylor das Wort „Endzeitfaschismus“. Hier rät si
 
 „Linker Wirtschaftspopulismus bekämpft den Faschismus“, sagte Naomi Klein 2017. Weber arbeitet aus, was das heißen könnte. Dort steht auch, welcher Teil des Satzes erforscht ist und welcher noch Hoffnung.
 
+### → [[Denker/Anwar Shaikh — Die Wirtschaft, die es nicht gibt#Zwei Beispiele, bei denen man stockt|Anwar Shaikh — Die Wirtschaft, die es nicht gibt]]
+
+Shaikh deutet dieselben amerikanischen Kriegspreise anders: Der Aufschwung habe gehalten, weil die Gewinne nicht litten. Was daran stimmt, steht dort im Faktencheck.
+
 ---
 
 ## Weiterdenken

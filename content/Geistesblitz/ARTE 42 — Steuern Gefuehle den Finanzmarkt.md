@@ -255,6 +255,10 @@ Zwei Angriffe auf dieselbe Figur: Neue Akropolis zerlegt den Homo oeconomicus al
 ### → [[Zeitgeist/Tom Ockers — Schattenmacht BlackRock|Tom Ockers — Schattenmacht BlackRock]]
 Wer die Gefühle der Anleger bündelt: Vermögensverwalter wie BlackRock, deren Indexfonds im Flash Crash eine Rolle spielten.
 
+### → [[Denker/Anwar Shaikh — Die Wirtschaft, die es nicht gibt#Niemand optimiert|Anwar Shaikh — Die Wirtschaft, die es nicht gibt]]
+
+Auch Shaikh kannte niemanden, der wie der Homo oeconomicus rechnet. Er fragt, warum die Menge trotzdem berechenbar ist, und findet die Antwort im begrenzten Geld.
+
 ---
 
 ## Weiterdenken

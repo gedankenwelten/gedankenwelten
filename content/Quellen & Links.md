@@ -6,6 +6,15 @@ tags:
   - links
 ---
 
+## Anwar Shaikh — Die Wirtschaft, die es nicht gibt (2020)
+
+| | |
+|---|---|
+| **Video** | [What Happens When Economics Doesn’t Reflect the Real World?](https://www.youtube.com/watch?v=qIlhSSL3gbY) (Institute for New Economic Thinking, 15.01.2020, 15 Min., englisch) |
+| **Notiz** | [[Denker/Anwar Shaikh — Die Wirtschaft, die es nicht gibt]] |
+| **DenkerVita** | [[DenkerVita/Anwar Shaikh]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Shaikh_Real_World_Transkript.txt` (genauer: `Shaikh_Real_World_whisper.en.vtt`) |
+
 ## Joseph Stiglitz und Andrew Sheng — Die Regeln der Globalisierung
 
 | | |

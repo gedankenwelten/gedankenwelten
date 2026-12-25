@@ -1114,6 +1114,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## S
 
+**[[DenkerVita/Anwar Shaikh|Anwar Shaikh]]** — Ökonom (1945–2026, New School for Social Research); baute aus Smith, Ricardo, Marx und Keynes eine Theorie, in der Konkurrenz Krieg ist und der Gewinn alles antreibt
+
 **[[DenkerVita/Joseph Stiglitz|Joseph Stiglitz]]** — Ökonom (*1943, Columbia University), Wirtschaftsnobelpreis 2001, Chefökonom der Weltbank 1997–2000; *Die Schatten der Globalisierung*: Die Regeln des Welthandels dienten den Konzernen, doch das Gesetz des Dschungels wäre schlimmer
 
 **[[DenkerVita/Andrew Sheng|Andrew Sheng]]** — Früherer Zentralbanker und Finanzaufseher (Malaysia, Hongkong), Asia Global Institute; las die Asienkrise als Krise verflochtener Kapitalströme und warnt vor der Brille des 19. und 20. Jahrhunderts

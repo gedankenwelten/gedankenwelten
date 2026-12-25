@@ -208,6 +208,10 @@ Auch der Philosoph Markus Gabriel stellt Smiths *sympathy* in den Mittelpunkt un
 
 Joseph Stiglitz erhebt einen verwandten Vorwurf für die Gegenwart: Die Ökonomie habe die Risiken des Freihandels gekannt, und die Politik habe sie nicht erwähnt. Bei Dow lässt sich nachlesen, dass schon Smith Ausnahmen machte.
 
+### → [[Denker/Anwar Shaikh — Die Wirtschaft, die es nicht gibt#Schau nach, was dahintersteht|Anwar Shaikh — Die Wirtschaft, die es nicht gibt]]
+
+Beim selben Institut gibt Anwar Shaikh Studierenden den umgekehrten Rat: ein einziges Gerüst für alles statt vieler Denkweisen nebeneinander. Auch er beruft sich auf Smith.
+
 ---
 
 ## Weiterdenken

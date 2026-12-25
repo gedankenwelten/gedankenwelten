@@ -464,6 +464,10 @@ Wie sehr die Zahl von der Methode abhängt, zeigt die Nachbesprechung dort: Je n
 
 Rehm beruft sich auf Mazzucatos Gedanken vom Staat mit dem langen Atem. Die Note rechnet ihr berühmtestes Beispiel nach und zeigt, wo die Belege gut sind (bei der Forschung) und wo dünn (bei großen Missionen).
 
+### → [[Denker/Anwar Shaikh — Die Wirtschaft, die es nicht gibt#Wettbewerb ist Krieg|Anwar Shaikh — Die Wirtschaft, die es nicht gibt]]
+
+Rehms Lehrer Anwar Shaikh im Original. Bei ihm ist Gewinnstreben keine Gier, weil der Wettbewerb die Firmen dazu zwingt. Die Note fragt auch, was Kritiker dagegenhalten.
+
 ---
 
 ## Weiterdenken

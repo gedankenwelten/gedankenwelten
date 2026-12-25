@@ -396,6 +396,10 @@ Was Grimm an der Mannesmann-Auktion als Strategie beschreibt, das Signal an den 
 
 Die Gegenposition zu Grimms Homo oeconomicus: Oetting nennt Hardins Hirten „erstaunlich dämlich“ und setzt auf Ostroms Gemeinschaften. Handelbare Fangrechte bremsten in Fischereien den Zusammenbruch, eine Lösung nahe bei Grimms Preis.
 
+### → [[Denker/Anwar Shaikh — Die Wirtschaft, die es nicht gibt#Man kann eine Phantasie nicht reparieren|Anwar Shaikh — Die Wirtschaft, die es nicht gibt]]
+
+Die Gegenposition zu Grimms Satz, man müsse vereinfachen und das Modell dann ausbauen: Für Shaikh wird aus einer verbesserten Phantasie keine Wirklichkeit. In der Nachbesprechung kommt Grimms Einwand zu Wort.
+
 ---
 
 ## Weiterdenken

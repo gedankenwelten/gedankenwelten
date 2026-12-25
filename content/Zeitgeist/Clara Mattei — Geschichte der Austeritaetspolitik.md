@@ -489,6 +489,10 @@ Reitz sagt in einem Satz, was Mattei am italienischen Archiv erzählt: Wo sich d
 
 Grace Blakeley nennt die Bank von England dort „angeblich unabhängig“ und will, dass sie den Menschen Rechenschaft schuldet. Es ist Matteis Reformschritt als Vorhaben für eine Regierung, so unsere Lesart.
 
+### → [[Denker/Anwar Shaikh — Die Wirtschaft, die es nicht gibt#Zwei Beispiele, bei denen man stockt|Anwar Shaikh — Die Wirtschaft, die es nicht gibt]]
+
+Shaikh holte Mattei an die New School. Auch er führt Deutschland unter Hitler als Fall an, in dem ein Aufschwung die Gewinne nicht drückte. Die Note prüft seine Zahlen, und nicht alle halten.
+
 ---
 
 ## Weiterdenken

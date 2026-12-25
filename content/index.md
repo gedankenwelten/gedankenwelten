@@ -52,6 +52,10 @@ Die Gedankenwelten (luc)
 >
 > Überlebt hat, wer Freunde hatte, sagt der Historiker Rutger Bregman. Und was wir einander zutrauen, das werden wir. Stimmt das, und reicht es für die Welt, wie sie ist?
 
+> **25.12.** — [[Denker/Anwar Shaikh — Die Wirtschaft, die es nicht gibt|Anwar Shaikh — Die Wirtschaft, die es nicht gibt]]
+>
+> Wer eine Phantasie nachbessert, hat danach eine bessere Phantasie. Der Ökonom Anwar Shaikh fing darum bei dem an, was Firmen wirklich tun: Sie führen Krieg.
+
 > **25.12.** — [[Denker/Shi Heng Yi — Aufloesung der Identitaet|Shi Heng Yi — Die Auflösung der Identität]]
 >
 > Ein Shaolin-Meister legt die eigene Identität ab, Rolle um Rolle, bis zu dem Lehrer, den er Vater nannte und gegen den heute wegen Missbrauchsverdachts ermittelt wird.
@@ -64,11 +68,7 @@ Die Gedankenwelten (luc)
 >
 > Ein Junge, den die anderen auf dem Schulhof schlecht verstehen, macht aus der Verständigung eine Philosophie. Der ARTE-Film über Jürgen Habermas, und die Stimmen, die ihm fehlen.
 
-> **25.12.** — [[Denker/Cornelia Mooslechner-Bruell — Das Tier, das versprechen darf|Cornelia Mooslechner-Brüll — Das Tier, das versprechen darf]]
->
-> Am Dienstag sagt sich leicht zu, was am Samstag schwerfällt. Cornelia Mooslechner-Brüll liest Nietzsche: Vergessen ist eine Kraft, Versprechen eine Kunst, und beide brauchen einander.
-
-> → *26 weitere in* [[Denker]]
+> → *27 weitere in* [[Denker]]
 
 ### Geistesblitz
 

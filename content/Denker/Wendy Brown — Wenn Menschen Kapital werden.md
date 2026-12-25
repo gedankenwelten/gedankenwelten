@@ -305,6 +305,10 @@ Der Philosoph Michael Hampe hat den Wandel der Universität erlebt, den Brown be
 
 Für die Juristin Sandra Navidi beginnt mit *Citizens United* alles, was sie an Trumps Bereicherung beschreibt. Brown liest dasselbe Urteil vor Trump und sucht den Schaden woanders: weniger beim Geld als bei der Vorstellung davon, was ein Bürger ist.
 
+### → [[Denker/Anwar Shaikh — Die Wirtschaft, die es nicht gibt#Niemand optimiert|Anwar Shaikh — Die Wirtschaft, die es nicht gibt]]
+
+Gary Becker von einer anderen Seite. Sein Schüler Anwar Shaikh erzählt, wie Becker im Hörsaal bewies, dass man den rechnenden Menschen für die Marktgesetze gar nicht braucht.
+
 ---
 
 ## Weiterdenken

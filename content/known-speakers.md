@@ -63,6 +63,9 @@ tags: [meta]
 ## Tamara Anthony
 **Status:** ✓ Vollanalyse → [[DenkerVita/Tamara Anthony]]
 
+## Anwar Shaikh
+**Status:** ✓ Vollanalyse → [[DenkerVita/Anwar Shaikh]]
+
 ## Sheila Dow
 **Status:** ✓ Vollanalyse → [[DenkerVita/Sheila Dow]]
 
