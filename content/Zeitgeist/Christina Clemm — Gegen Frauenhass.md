@@ -370,6 +370,10 @@ Clemm erzählt von den Kindern in ihrem Hof, die Mädchen bei den Kaninchen, die
 
 Die Psychologin Aileen Oeberst erzählt den Fall, der neben Clemms Erfahrung am schwersten auszuhalten ist: Kinder, die nach suggestiven Befragungen an einen Missbrauch glaubten, den es nach Überzeugung eines Gutachters nie gab, und ein Heimleiter, der später einige von ihnen wirklich missbrauchte. Falsche Erinnerungen an Missbrauch seien garantiert seltener als Missbrauch, sagt sie dazu.
 
+### → [[Heike Kleffner — An der Seite der Angegriffenen#Ein neues T-Shirt|Heike Kleffner — An der Seite der Angegriffenen]]
+
+Ein solidarisches Umfeld und rasche, professionelle Unterstützung, sagt Clemm, helfe wirklich. Kleffner erzählt an einem Jungen aus Zerbst, wie das aussieht. Seine Familie wollte allerdings auch, dass der Täter bestraft wird.
+
 ---
 
 ## Weiterdenken

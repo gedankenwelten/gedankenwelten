@@ -294,6 +294,10 @@ Für den Einzelnen sei eine schlechte Gemeinschaft immer noch besser als nichts,
 
 Beide Gesichter der Scham aus der Gefängnisstudie, die auch hier vorkommt, sind dort ausführlicher erzählt.
 
+### → [[Heike Kleffner — An der Seite der Angegriffenen#Was hilft nach der Tat?|Heike Kleffner — An der Seite der Angegriffenen]]
+
+Schlaffer erinnert sich an eine seiner Taten nicht. Kleffner erzählt, wie lange so eine Tat für den anderen dauert und was Betroffene an der Beratung schätzten.
+
 ---
 
 ## Weiterdenken

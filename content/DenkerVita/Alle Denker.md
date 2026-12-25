@@ -640,6 +640,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## K
 
+**[[DenkerVita/Heike Kleffner|Heike Kleffner]]** — Freie Journalistin; recherchiert seit den 1990er Jahren rechte Gewalt und mit Frank Jansen u. a. deren Todesopfer, leitete die Mobile Opferberatung Sachsen-Anhalt (2004–2009) und war ab 2018 Geschäftsführerin des VBRG; wer rechte Gewalt zählen will, muss für sie die Betroffenen fragen.
+
 **[[DenkerVita/Stefan Kuehl|Stefan Kühl]]** — Organisationssoziologe (*1966), Universität Bielefeld und Berater bei Metaplan; fragt, was Menschen tun, weil sie einer Organisation angehören, vom Regelbruch im Betrieb bis zum Polizeibataillon 101
 
 **[[DenkerVita/Maike Kühl|Maike Kühl]]** — Schauspielerin und Kabarettistin (*1976), Kom(m)ödchen und seit 2024 *Die Anstalt*; nach unten treten sei einfach, weil es keine Information braucht

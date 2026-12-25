@@ -24,6 +24,10 @@ Die Gedankenwelten (luc)
 
 ### Zeitgeist
 
+> **26.12.** — [[Zeitgeist/Heike Kleffner — An der Seite der Angegriffenen|Heike Kleffner — An der Seite der Angegriffenen]]
+>
+> Wer rechte Gewalt erlebt, wartet oft Jahre auf ein Urteil. Heike Kleffner erzählt von einem Jungen, einem zerschlagenen Bierglas und Menschen, die beim Warten dableiben.
+
 > **25.12.** — [[Zeitgeist/Petersdorff und Seydack — Wie wir unsere Leichtigkeit retten|Dirk von Petersdorff & Niclas Seydack — Wie wir unsere Leichtigkeit retten]]
 >
 > Der eine lief mit Luft in den Sohlen durch die Achtziger, der andere kam mit elf aus der Schule und sah zwei Türme fallen. Ein Abend über ein Gefühl, das der eine erinnert und der andere sucht.
@@ -40,11 +44,31 @@ Die Gedankenwelten (luc)
 >
 > Im Juni 2017 sagt Naomi Klein, Trump habe eine giftige Liste, die auf die erste große Krise wartet. Neun Jahre später lässt sich Punkt für Punkt nachsehen, wo sie recht hatte und wo es anders kam.
 
-> **25.12.** — [[Zeitgeist/Jens Bisky — Wie die Weimarer Republik zerstoert wurde|Jens Bisky — Wie die Weimarer Republik zerstört wurde]]
->
-> Wie hätte sich das Ende von Weimar verhindern lassen? Jens Bisky sagt: Ich weiß es nicht. Er zählt sieben Dinge auf, mit denen rechnen musste, wer es versuchte.
+> → *73 weitere in* [[Zeitgeist]]
 
-> → *72 weitere in* [[Zeitgeist]]
+### Panorama
+
+> **26.12.** — [[Panorama/Wer bestimmt wie erinnert wird|Wer bestimmt, wie erinnert wird?]]
+>
+> Eine Gemeinde, ein Amt, eine Regierung, ein geteiltes Land: Fünf offene Fragen danach, wem ein Gedenken gehört, was Macht an der Erinnerung ändern kann, ob Erinnerung schützt, wessen Tote erinnert werden und ob die Wahrheit versöhnt.
+
+> **26.12.** — [[Panorama/Was bewirkt Strafe|Was bewirkt Strafe?]]
+>
+> Härter oder weicher? Die Forschung fragt anders: wie sicher die Folge kommt, was die Haft aus dem Bestraften macht, und was die Strafe dem schuldet, dem Unrecht geschah.
+
+> **25.12.** — [[Panorama/Wie viel Ueberwachung vertraegt die Freiheit|Wie viel Überwachung verträgt die Freiheit?]]
+>
+> Orwells Teleschirm brauchte einen Beobachter. Die Überwachung von heute braucht nur ein Archiv, das alles verknüpft. Vier offene Fragen: ob sie wirkt, was sie mit Menschen macht, wo sie kippt, und ob ein anderer Anbieter etwas ändert.
+
+> **25.12.** — [[Panorama/Was macht Schule mit uns|Was macht Schule mit uns?]]
+>
+> Ein Schemel in der Ecke, eine Empfehlung nach der vierten Klasse, eine Ziffer unter der Klassenarbeit, ein Handy in der Tasche: Fünf offene Fragen dazu, was Schule aus Kindern macht, und die Stimmen, die sich an ihnen reiben.
+
+> **25.12.** — [[Panorama/Wie teilt man eine endliche Welt|Wie teilt man eine endliche Welt?]]
+>
+> Wer glaubt, es reiche nicht für alle, greift zu. Am Bodensee einigten sich Fischer jedes Jahr neu, beim Ozon die ganze Welt. Offene Fragen dazu, wie man teilt, was nicht mehr wächst.
+
+> → *31 weitere in* [[Panorama]]
 
 ### Denker
 
@@ -117,30 +141,6 @@ Die Gedankenwelten (luc)
 > Herminia ist 84 und hat keine Zeit. In Pescueza, einem Dorf mit rund 150 Leuten, sollen die Alten bleiben können, solange es irgend geht. Was es braucht, damit am Tisch niemand fehlt.
 
 > → *7 weitere in* [[Kultur]]
-
-### Panorama
-
-> **25.12.** — [[Panorama/Wie viel Ueberwachung vertraegt die Freiheit|Wie viel Überwachung verträgt die Freiheit?]]
->
-> Orwells Teleschirm brauchte einen Beobachter. Die Überwachung von heute braucht nur ein Archiv, das alles verknüpft. Vier offene Fragen: ob sie wirkt, was sie mit Menschen macht, wo sie kippt, und ob ein anderer Anbieter etwas ändert.
-
-> **25.12.** — [[Panorama/Was macht Schule mit uns|Was macht Schule mit uns?]]
->
-> Ein Schemel in der Ecke, eine Empfehlung nach der vierten Klasse, eine Ziffer unter der Klassenarbeit, ein Handy in der Tasche: Fünf offene Fragen dazu, was Schule aus Kindern macht, und die Stimmen, die sich an ihnen reiben.
-
-> **25.12.** — [[Panorama/Wie teilt man eine endliche Welt|Wie teilt man eine endliche Welt?]]
->
-> Wer glaubt, es reiche nicht für alle, greift zu. Am Bodensee einigten sich Fischer jedes Jahr neu, beim Ozon die ganze Welt. Offene Fragen dazu, wie man teilt, was nicht mehr wächst.
-
-> **25.12.** — [[Panorama/Wie werden gewoehnliche Menschen zu Taetern|Wie werden gewöhnliche Menschen zu Tätern?]]
->
-> Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
-
-> **25.12.** — [[Panorama/Was macht die KI aus unserem Denken|Was macht die KI aus unserem Denken?]]
->
-> Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben.
-
-> → *31 weitere in* [[Panorama]]
 
 ### Spuren
 

@@ -3,6 +3,9 @@ title: Known Speakers — DenkerVita Index
 tags: [meta]
 ---
 
+## Heike Kleffner
+**Status:** ✓ Vollanalyse → [[DenkerVita/Heike Kleffner]]
+
 ## Florian Bieber
 **Status:** ✓ Vollanalyse → [[DenkerVita/Florian Bieber]]
 

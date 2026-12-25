@@ -5,8 +5,8 @@
  "pfade": [
   {
    "pfad": "/DenkerVita/Hans-Maggi",
-   "leser": 264,
-   "aufrufe": 298
+   "leser": 265,
+   "aufrufe": 299
   },
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
@@ -55,8 +55,8 @@
   },
   {
    "pfad": "/DenkerVita/Kalayo",
-   "leser": 29,
-   "aufrufe": 35
+   "leser": 30,
+   "aufrufe": 36
   },
   {
    "pfad": "/Denker/Platon-Das-Höhlengleichnis",
@@ -310,8 +310,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 163,
-     "aufrufe": 185
+     "leser": 164,
+     "aufrufe": 186
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -330,8 +330,8 @@
     },
     {
      "pfad": "/DenkerVita/Kalayo",
-     "leser": 18,
-     "aufrufe": 18
+     "leser": 19,
+     "aufrufe": 19
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
@@ -594,17 +594,17 @@
      "aufrufe": 2
     },
     {
-     "pfad": "/DenkerVita/Mae-Bengert",
-     "leser": 1,
-     "aufrufe": 2
-    },
-    {
      "pfad": "/DenkerVita/Simone-Weil",
      "leser": 1,
      "aufrufe": 2
     },
     {
      "pfad": "/DenkerVita/Udo-Marquardt",
+     "leser": 1,
+     "aufrufe": 2
+    },
+    {
+     "pfad": "/Geistesblitz/Anke-Graness-Denken-in-Beziehungen",
      "leser": 1,
      "aufrufe": 2
     }
@@ -615,8 +615,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 264,
-     "aufrufe": 298
+     "leser": 265,
+     "aufrufe": 299
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -665,8 +665,8 @@
     },
     {
      "pfad": "/DenkerVita/Kalayo",
-     "leser": 29,
-     "aufrufe": 35
+     "leser": 30,
+     "aufrufe": 36
     },
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
@@ -925,8 +925,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 383,
-     "aufrufe": 425
+     "leser": 384,
+     "aufrufe": 426
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -980,8 +980,8 @@
     },
     {
      "pfad": "/DenkerVita/Kalayo",
-     "leser": 63,
-     "aufrufe": 72
+     "leser": 64,
+     "aufrufe": 73
     },
     {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
@@ -1230,8 +1230,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 383,
-     "aufrufe": 425
+     "leser": 384,
+     "aufrufe": 426
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1285,8 +1285,8 @@
     },
     {
      "pfad": "/DenkerVita/Kalayo",
-     "leser": 63,
-     "aufrufe": 72
+     "leser": 64,
+     "aufrufe": 73
     },
     {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
@@ -1565,8 +1565,8 @@
     },
     {
      "pfad": "/DenkerVita/Kalayo",
-     "leser": 24,
-     "aufrufe": 24
+     "leser": 25,
+     "aufrufe": 25
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",

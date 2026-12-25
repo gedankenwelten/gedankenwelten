@@ -327,6 +327,10 @@ Eichis Mannschaft entscheidet offen über die zweite Chance, über Schlaffer ber
 
 Eichi ging ohne Ideologie im Elternhaus hinein, Maren wuchs mit ihr auf und fand heraus. Nebeneinander gelesen sprechen beide Geschichten für die Frage, ob sich jemand für das Kind interessiert.
 
+### → [[Heike Kleffner — An der Seite der Angegriffenen#Ein neues T-Shirt|Heike Kleffner — An der Seite der Angegriffenen]]
+
+Hier bleiben die Opfer Kulisse, dort steht eines in der Mitte: ein sechzehnjähriger Punk aus Zerbst, der wegen eines T-Shirts ein Auge verlor, und die Leute, die ihn danach fragten, was er sich wünscht.
+
 ---
 
 ## Weiterdenken

@@ -2,7 +2,7 @@
 title: "Wer bestimmt, wie erinnert wird?"
 date: 2026-10-10
 erstellt: 2026-10-10
-aktualisiert: 2026-12-25
+aktualisiert: 2026-12-26
 description: "Eine Gemeinde, ein Amt, eine Regierung, ein geteiltes Land: Fünf offene Fragen danach, wem ein Gedenken gehört, was Macht an der Erinnerung ändern kann, ob Erinnerung schützt, wessen Tote erinnert werden und ob die Wahrheit versöhnt."
 raetsel: "Ein Kranz kostet wenig. Teuer ist, wer ihn niederlegen darf."
 panorama-art: wachsend
@@ -157,6 +157,8 @@ Eine Leerstelle anderer Art betrifft die Toten der Kolonialzeit. Den Völkermord
 
 Der deutsche Streit darüber hat eine Vorgeschichte. 1986 fragte der Historiker Ernst Nolte, ob die NS-Verbrechen eine Antwort auf die der Bolschewisten gewesen seien; Jürgen Habermas sah darin den Versuch, die Deutschen zu entlasten. 2021 nannte der Historiker Dirk Moses das Bestehen auf der Einzigartigkeit einen „Katechismus“, von dem man sich trennen solle ([Moses 2021](https://geschichtedergegenwart.ch/the-german-catechism/)). Habermas antwortete, vergleichen dürfe man, der Sinn des Vergleichs hänge aber vom Kontext ab ([*Philosophie Magazin* 2021](https://www.philomag.de/artikel/der-neue-historikerstreit), nur der Anfang ist frei lesbar). Rothberg hält das deutsche Gedenken für eine große Leistung, die in einer Einwanderungsgesellschaft an Grenzen stößt ([Rothberg 2022](https://doi.org/10.1177/17506980221133511), Essay).
 
+Auch in der Gegenwart ist strittig, wer zu den Toten zählt. Als Todesopfer rechter Gewalt seit 1990 erkennt der Bund 117 Menschen an ([Belltower.News 2025](https://www.belltower.news/eine-luecke-von-ueber-100-toten-warum-deutschland-rechte-gewalt-verkennt-163529/)), die Amadeu Antonio Stiftung zählt mindestens 224 (nach [BT-Drs. 21/7214](https://dserver.bundestag.de/btd/21/072/2107214.pdf)); sie nimmt auch Fälle auf, in denen die Gesinnung die Tat nur begleitet oder verschärft hat. Als Brandenburg 24 strittige Fälle prüfen ließ, wurden neun nachträglich anerkannt, in vieren fand sich wohl kein politisches Motiv, elf blieben offen ([Universität Potsdam 2016](https://www.uni-potsdam.de/de/nachrichten/detail/2016-01-04-politischer-als-gedacht-altfaelle-rechtsextremer-und-rassistischer-gewalt-wurden-neu-be)).
+
 **Die Stimmen**
 
 - **[[Geistesblitz/Iason Chandrinos — Griechenland unter deutscher Besatzung#Warum der Anfang gefeiert wird und nicht das Ende|Iason Chandrinos]]:** Gefeiert wird der letzte Tag der Einigkeit, und es sei „ziemlich problematisch“, die Erinnerung eines ganzen Jahrzehnts an einem Tag zusammenzufassen.
@@ -170,8 +172,9 @@ Der deutsche Streit darüber hat eine Vorgeschichte. 1986 fragte der Historiker 
 - **[[Stefan Creuzberger — Geschichtspolitik Deutschland und Russland#Was noch nicht angekommen ist|Stefan Creuzberger]]:** Das Bewusstsein für 27 Millionen sowjetische Tote soll auf Dauer dem für die sechs Millionen ermordeten Juden „vergleichbar“ werden; der Krieg gegen die Ukraine entbinde davon nicht.
 - **[[Georgine Kellermann — Der lange Weg zu mir selbst|Gwendolyn Ann Smith]]** (zitiert): Ein Gedenktag kann aus dem Vergessen entstehen. Drei Jahre nach dem Mord an Chanelle Pickett erinnerte sich kaum noch jemand an sie, „in so kurzer Zeit schon vergessen“; seit 1999 werden jeden 20. November die Namen der getöteten trans Menschen gelesen.
 
-<details><summary>Weitere Stimmen (8)</summary>
+<details><summary>Weitere Stimmen (9)</summary>
 
+- **[[Heike Kleffner — An der Seite der Angegriffenen#Über den Täter wird nicht geredet|Heike Kleffner]]:** Die Überlebenden von Halle hätten im Prozess durchgesetzt, selbst zu bestimmen, wie über den Anschlag geredet wird, „und über den Täter wird nicht geredet“.
 - **[[Jens-Christian Wagner — Buchenwald und deutsche Erinnerung#Geschichtsrevisionismus Die Mechanik der Umdeutung|Sascha Schlösser]]** (zitiert): Am Tag der Befreiung Buchenwalds solle man lieber der „blutjungen“ Gefallenen von Gispersleben gedenken, die zum größten Teil der Waffen-SS angehörten.
 - **[[Jens-Christian Wagner — Buchenwald und deutsche Erinnerung#Die Entlastungserzählungen — Ost, West und der Mythos vom Befehlsnotstand|Jens-Christian Wagner]]:** Die Bundesrepublik erzählte von der „kleinen Clique“ und vom Befehlsnotstand und pflegte daneben ihren eigenen Opferdiskurs: Luftkrieg, Flucht, Vertreibung, Teilung.
 
@@ -246,6 +249,7 @@ Beides zugleich, den Nutzen für die Gemeinschaft und die Last für die Einzelne
 | 24.12.2026 | [[Denker/Benjamin Schramm — Das gesellschaftliche Unbewusste#Verdrängt oder nie gelernt?\|Benjamin Schramm — Das gesellschaftliche Unbewusste]] | Wessen Tote werden erinnert? Die sowjetischen Toten mit Fromm gelesen: Gaucks „Erinnerungsschatten“ (2015), MEMO IV 2021, und der Unterschied zwischen Verdrängen und Nichtwissen |
 | 25.12.2026 | [[ARTE — Habermas, Philosoph und Europaeer#Der Historikerstreit nach dem Historikerstreit\|ARTE — Habermas, Philosoph und Europäer]] | Wessen Tote werden erinnert? Vom Historikerstreit 1986 zum zweiten 2021 (Moses 2021, Habermas 2021, Rothberg 2022) · Stimme Fischer |
 | 25.12.2026 | [[Zeitgeist/Renate Aris — Wir hatten keine Kindheit#Wer erzählt, wenn niemand mehr da ist?\|Renate Aris — „Wir hatten keine Kindheit“]] | Schützt Erinnerung? Wie viele Überlebende noch erzählen können (Claims Conference 2026) und der Streit um den Alten Leipziger Bahnhof in Dresden · neu Aris |
+| 26.12.2026 | [[Heike Kleffner — An der Seite der Angegriffenen#Wann zählt ein Toter?\|Heike Kleffner — An der Seite der Angegriffenen]] | *Wessen Tote werden erinnert?* in der Gegenwart: Todesopfer rechter Gewalt, 117 (Bund) gegen 224 (Amadeu Antonio Stiftung), Prüfung der Altfälle in Brandenburg 2016 · neue Stimme Kleffner |
 
 ---
 

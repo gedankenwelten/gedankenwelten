@@ -2,7 +2,7 @@
 title: "Was bewirkt Strafe?"
 date: 2026-12-02
 erstellt: 2026-12-02
-aktualisiert: 2026-12-24
+aktualisiert: 2026-12-26
 description: "Härter oder weicher? Die Forschung fragt anders: wie sicher die Folge kommt, was die Haft aus dem Bestraften macht, und was die Strafe dem schuldet, dem Unrecht geschah."
 raetsel: "Nicht wie schwer die Tür ist, sondern ob sie zufällt."
 panorama-art: wachsend
@@ -104,12 +104,15 @@ Was Opfer von der Strafe haben, ist erstaunlich wenig erforscht. Der Psychologe 
 
 Daran knüpft an, was die wiederherstellende Gerechtigkeit versucht, *restorative justice*: Treffen zwischen Täter und Opfer senkten in zehn randomisierten Studien die Rückfälle mäßig, und die Opfer waren zufriedener als nach einem gewöhnlichen Verfahren ([Strang u. a. 2013](https://doi.org/10.4073/csr.2013.12), Campbell-Übersicht). Für Gewalt in Partnerschaften gibt es dazu keine Wirkungsstudien, und Machtgefälle und Retraumatisierung sind bekannte Risiken; die Istanbul-Konvention verbietet darum verpflichtende Schlichtung (Art. 48, [Europarat 2011](https://rm.coe.int/168008482e)). Auch der größte Versuch dieser Art hat Grenzen gezeigt. In Südafrika, das Tätern Straffreiheit gegen die ganze Wahrheit anbot, fanden Opfer die Amnestie im Rückblick ungerechter als am Anfang, und ihr Wunsch nach Rechenschaft wuchs ([Backer 2010](https://doi.org/10.1093/ijtj/ijq015), Panelstudie mit 153 Opfern).
 
+Was Betroffene rechter Gewalt an einer Opferberatung schätzten, klingt schlicht: dass jemand zuhört, sich Zeit nimmt und erklärt, wie ein Strafprozess abläuft. So antworteten in einer Online-Befragung die 69 von 175 Teilnehmern, die eine genutzt hatten; von der Polizei fühlte sich mehr als die Hälfte derer, die mit ihr zu tun hatten, nicht ernst genommen ([SeViK-Studie, IDZ Jena 2023](https://www.idz-jena.de/fileadmin/user_upload/Publikationen/SeVik_Studie.pdf), nicht repräsentativ, unter Mitarbeit des Verbands der Opferberatungen).
+
 Für Frauen nach Gewalt durch den Partner ist die erste Schuld des Staates eine andere: dass die Gefahr endet. In der großen amerikanischen Studie über getötete Frauen senkte eine frühere Festnahme des Partners wegen häuslicher Gewalt das Risiko eines Femizids deutlich ([Campbell u. a. 2003](https://doi.org/10.2105/ajph.93.7.1089), Fall-Kontroll-Studie), und Festnahmen nach häuslicher Gewalt senkten in fünf Experimenten die Rückfälle beständig, aber mäßig ([Maxwell u. a. 2002](https://doi.org/10.1111/j.1745-9133.2002.tb00107.x), gepoolte Daten). Wie viele Taten das Wegsperren gerade bei diesen Tätern verhindert, hat nach unserer Suche niemand belastbar gemessen; das ist eine Lücke, kein Befund.
 
 **Die Stimmen**
 
 - **[[Christina Clemm — Gegen Frauenhass#Der Heimweg und der Gerichtssaal|Christina Clemm]]:** Entscheidungen sollen Rechtsfrieden schaffen, das Leid der Betroffenen anerkennen, auf Entschädigung zielen und die Gefahr beenden.
 - **[[ZDF — Weil du mir gehoerst#Die hundertfünfte|Tanja]]:** Sie überlebte den Angriff ihres Partners, weil er sie für tot hielt; dass er mit guter Führung wohl in zwei Jahren freikommt, macht ihr Angst um eine dritte Frau.
+- **[[Heike Kleffner — An der Seite der Angegriffenen#Ein neues T-Shirt|Heike Kleffner]]:** Die Opferberatung fragt die Angegriffenen, was sie sich wünschen. In ihren Fällen sind es ein Prozess, ein guter Anwalt, dass das Motiv benannt wird und einmal ein neues T-Shirt.
 - **[[Susanne Boshammer — Was heisst verzeihen#Strafe, Mediation und die moralische Verjährung|Susanne Boshammer]]:** Verzeihen kann nur der Verletzte; der Staat verteidigt eine Regel und hat den Vorwurf des Opfers nicht zu vergeben. Großzügig sein kann er im Verfahren: „dass ich dich überhaupt noch anhöre“.
 - **[[Ralf K. Wuestenberg — Versoehnung und Amnestie#Amnestie ja, Amnesie nein|Ralf K. Wüstenberg]]:** Was ein Opfer braucht, sei oft nicht zuerst die Strafe für den Täter, sondern gesehen zu werden; so begründet der Theologe Südafrikas Tausch von Wahrheit gegen Straffreiheit.
 - **[[NDR Story — Richter und Taeter, Wiedersehen auf St. Pauli#Madona Hass und Dank zugleich|Madona]]:** Als Angeklagte wollte sie, dass der Richter sie selbst fragt, was passiert ist: „Es war schon Unrecht, weil es staut sich 'ne Wut.“
@@ -136,6 +139,7 @@ Für Frauen nach Gewalt durch den Partner ist die erste Schuld des Staates eine 
 | 24.12.2026 | [[Denker/Walther Ziegler — Spinoza in 60 Minuten#Wofür straft man, wenn niemand anders konnte?\|Walther Ziegler — Spinoza in 60 Minuten]] | Strafe ohne freien Willen: Shariff u. a. 2014, Genschow u. a. 2022; Spinoza (Brief 78, *Ethik* IV 63) als Stimme |
 | 24.12.2026 | [[Geistesblitz/Bernd Ladwig — Was ist politische Theorie#Warum halten wir uns an Gesetze?\|Bernd Ladwig — Was ist politische Theorie?]] | *Schreckt Strafe ab?* von der anderen Seite: Rechtmäßigkeit und faire Behandlung statt Angst (Nagin & Telep 2017, Ursache offen; Weisburd u. a. 2022) |
 | 24.12.2026 | [[Denker/Stephan Marks — Warum wir Scham weitergeben#Was geschieht, wenn man die Scham behält?\|Stephan Marks — Warum wir Scham weitergeben]] | *Macht Haft besser?* über die Scham: Tangney u. a. 2014 (zwei Gesichter der Scham), Makkai & Braithwaite 1994 (Missbilligen ohne Abstempeln), Tyler u. a. 2007 (Canberra) · neue Stimme Marks |
+| 26.12.2026 | [[Heike Kleffner — An der Seite der Angegriffenen#Was hilft nach der Tat?\|Heike Kleffner — An der Seite der Angegriffenen]] | *Was schuldet die Strafe dem Opfer?* von den Betroffenen rechter Gewalt her: SeViK-Studie 2023 (Erfahrungen mit Polizei, Justiz und Beratung) · neue Stimme Kleffner |
 
 ---
 

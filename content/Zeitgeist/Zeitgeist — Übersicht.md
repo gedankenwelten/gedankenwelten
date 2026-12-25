@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*488 Notes — automatisch generiert · nach Thema sortiert*
+*489 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -147,6 +147,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Goetz Aly — Ist die AfD die neue NSDAP|Götz Aly — Ist die AfD die neue NSDAP?]] — Ein Historiker rät davon ab, die AfD mit der NSDAP gleichzusetzen, und vergleicht dann doch, Stück für Stück. Am Ende richtet er die Frage an die Mitte.
 - [[Zeitgeist/Harald Welzer und Barbara Bleisch — Grosszuegigkeit und Gegenwaertigkeit|Harald Welzer und Barbara Bleisch — Großzügigkeit und Gegenwärtigkeit]] — Ein Transformationsforscher gesteht, seine Hoffnung sei nie so klein gewesen, und sammelt trotzdem Utopien im Alltag. Barbara Bleisch fragt ihn, wo er Großzügigkeit selbst lebt.
 - [[Zeitgeist/Hartwin Maas — Bildung NEU DENKEN|Hartwin Maas — Bildung NEU DENKEN]] — Junge Menschen sind digital intuitiv, kompetent sind sie damit noch nicht. Hartwin Maas fragt mit Maja Göpel, wie Schule kritisches Denken stärkt, wenn KI die Hausaufgaben macht.
+- [[Zeitgeist/Heike Kleffner — An der Seite der Angegriffenen|Heike Kleffner — An der Seite der Angegriffenen]] — Wer rechte Gewalt erlebt, wartet oft Jahre auf ein Urteil. Heike Kleffner erzählt von einem Jungen, einem zerschlagenen Bierglas und Menschen, die beim Warten dableiben.
 - [[Zeitgeist/Heike Kluever — Brandmauer neu denken|Heike Klüver — Brandmauer NEU DENKEN]] — Wer die radikale Rechte regieren lässt, damit sie sich blamiert, macht sie im Schnitt nicht kleiner. Was Heike Klüvers Daten über die Brandmauer sagen, und wo sie leiser werden, als die Debatte es gern hätte.
 - [[Zeitgeist/Heiner Flassbeck — Deutschlands groesstes Tabu|Heiner Flassbeck — Deutschlands größtes Tabu]] — Wenn alle sparen, muss sich jemand verschulden. Über das Sparen dürfe man in Deutschland so nicht reden, findet Heiner Flassbeck. Seine Rechnung stimmt; wer die Schulden macht, ist weniger klar.
 - [[Zeitgeist/Heinz Bude — Gesellschaft der Angst|Heinz Bude — Gesellschaft der Angst]] — Die Mitte schmilzt kaum, sie spaltet sich, und ihre Angst gilt den Kindern. Heinz Bude 2014 über Misstrauen als politische Kraft und eine Null-Fehler-Generation.

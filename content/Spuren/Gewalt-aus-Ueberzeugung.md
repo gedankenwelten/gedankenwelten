@@ -297,6 +297,10 @@ Zwei Gespräche darüber, was „Extremismus“ als Begriff leistet und wo er gl
 
 Im Jahr mit drei vollendeten politisch motivierten Tötungsdelikten wurden in Deutschland 132 Frauen von ihrem Partner oder Ex-Partner getötet; der Film fragt, warum nur die einen als Gefährder gelten.
 
+### → [[Heike Kleffner — An der Seite der Angegriffenen#Wann zählt ein Toter?|Heike Kleffner — An der Seite der Angegriffenen]]
+
+Die Gespräche hinter der zweiten Zählung: Kleffner leitete eine der Beratungsstellen, aus deren Fällen sie entsteht. Dort steht auch, warum Bund und Amadeu Antonio Stiftung bei den Todesopfern auf 117 und 224 kommen.
+
 ---
 
 ## Quellen

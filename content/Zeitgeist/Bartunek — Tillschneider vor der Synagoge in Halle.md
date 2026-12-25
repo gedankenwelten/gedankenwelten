@@ -347,6 +347,10 @@ Wer die Pressemitteilung mit „Amoklauf“ und Opferrolle als „umstrittenen V
 
 Die Spur misst, ob die Praxis einer AfD mit Machtmitteln das Gutachten des Verfassungsschutzes einlöst. Halle liefert zwei datierte Befunde: ein Landtagsvize, der sein Amt als Eintrittskarte zum Gedenken benutzt, und eine Drohung mit Förderentzug — eine Ankündigung, noch keine Maßnahme.
 
+### → [[Heike Kleffner — An der Seite der Angegriffenen#Über den Täter wird nicht geredet|Heike Kleffner — An der Seite der Angegriffenen]]
+
+Schon im Prozess 2020 wollten Überlebende selbst bestimmen, wie über den Anschlag geredet wird, und baten die Medien, den Namen des Täters wegzulassen.
+
 ---
 
 ## Weiterdenken

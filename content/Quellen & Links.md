@@ -6,6 +6,19 @@ tags:
   - links
 ---
 
+## Heike Kleffner — An der Seite der Angegriffenen (2026)
+
+| | |
+|---|---|
+| **Gespräch / Podcast** | [Rechte Gewalt und was wir dagegen tun können](https://www.youtube.com/watch?v=pcfCYhhMjoQ) (CORRECTIV, Jean Peters, aufgenommen 26.05.2026, online 25.06.2026) |
+| **Zahlen** | [VBRG, Hintergrundbericht 2025](https://verband-brg.de/wp-content/uploads/2026/07/Hintergrundbericht-VBRG-Jahresbilanz-2025.pdf) · [Bundestagsdrucksache 21/7214](https://dserver.bundestag.de/btd/21/072/2107214.pdf) (Todesopfer) · [Universität Potsdam 2016](https://www.uni-potsdam.de/de/nachrichten/detail/2016-01-04-politischer-als-gedacht-altfaelle-rechtsextremer-und-rassistischer-gewalt-wurden-neu-be) (Altfälle Brandenburg) |
+| **Studien** | [SeViK-Studie, IDZ Jena 2023](https://www.idz-jena.de/fileadmin/user_upload/Publikationen/SeVik_Studie.pdf) · [Iganski & Lagou 2015](https://doi.org/10.1177/0886260514548584) |
+| **Der Fall Zerbst** | [Mobile Opferberatung, 10.02.2006](https://www.mobile-opferberatung.de/16-jaehriger-verliert-nach-neonazistischen-angriff-beim-heimatfest-in-zerbst-das-rechte-auge-prozessauftakt-dienstag-den-14-februar-2006-900-uhr-landgericht-dessau-saal-18/) |
+| **Notiz** | [[Zeitgeist/Heike Kleffner — An der Seite der Angegriffenen]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Kleffner_Rechte_Gewalt_pcfCYhhMjoQ_Transkript.txt` |
+
+---
+
 ## Robert Habeck — Dann beginnt das Grauen (2026)
 
 | | |

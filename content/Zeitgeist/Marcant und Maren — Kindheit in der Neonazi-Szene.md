@@ -332,6 +332,10 @@ Die Anwältin fordert, Kinder zu erziehen statt Jungen und Mädchen, und setzt w
 
 Marens Zweifel begannen, so erzählt sie es, mit einem Schulbuch über einen jüdischen Jungen. Renate Aris, die als jüdisches Kind in Dresden überlebte, erzählt von einem Schüler, der ihr nach dem Vortrag die Hand gab: Ab heute denke er anders, er sei durch seine Klassenkameraden „dieser Ideologie verfallen“ gewesen [▶ 55:58](https://www.youtube.com/watch?v=sDO7GfN3Z3M&t=3358).
 
+### → [[Heike Kleffner — An der Seite der Angegriffenen#Warum sie bleiben|Heike Kleffner — An der Seite der Angegriffenen]]
+
+Maren erzählt aus dem Inneren einer Neonazi-Familie auf dem Dorf. Kleffner erzählt von denen, die in solchen Dörfern nebenan wohnen, widersprechen und bleiben.
+
 ---
 
 ## Weiterdenken

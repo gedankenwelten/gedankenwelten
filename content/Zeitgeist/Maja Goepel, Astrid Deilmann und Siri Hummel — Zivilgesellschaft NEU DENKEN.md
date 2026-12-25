@@ -289,6 +289,10 @@ Hummel nennt Stiftungen undemokratisch und wichtig zugleich und lässt es dabei.
 
 Hier verfolgen wir, was mit Vereinen geschieht, wo die AfD wirklich entscheidet, Beschluss für Beschluss.
 
+### → [[Heike Kleffner — An der Seite der Angegriffenen#Was seither geschah|Heike Kleffner — An der Seite der Angegriffenen]]
+
+Was der Streit um Geld und Gemeinnützigkeit für einen einzelnen Verein heißt: Die Mobile Opferberatung in Sachsen-Anhalt hat ihren Leuten zum Jahresende 2026 vorsorglich gekündigt.
+
 ---
 
 ## Weiterdenken
