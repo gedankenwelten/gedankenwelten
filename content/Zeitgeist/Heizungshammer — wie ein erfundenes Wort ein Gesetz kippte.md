@@ -40,7 +40,7 @@ Quelle: [Studie belegt: Wie BILD mit dem erfundenen „Heizungshammer" unsere Po
 
 Am Anfang steht keine Zahl, sondern eine Silbe. Die BILD leakt einen frühen, strengeren Entwurf zur Novelle des Gebäudeenergiegesetzes und presst ihn in ein einziges Wort: *Heizungshammer*. Ein Hammer, der auf niemanden herabfällt — kein Paragraf, kein Verbot heißt so. Die Studie zählt den Begriff über 250-mal allein in der BILD, 228-mal als „Heizungshammer". Ein Kampfbegriff, kein Sachbegriff: geboren nicht aus dem, was im Gesetz stand, sondern aus dem, was sich verkaufen ließ.
 
-Das Framing lief über drei Hebel, die die Forscher aus 333 Artikeln herausdestillierten. **Personalisierung:** Robert Habeck wird 839-mal genannt — häufiger als „Heizungsgesetz" (353) und „Wärmepumpe" (336) *zusammen*. An einer Person kann man Wut aufhängen, an einem Paragrafen nicht. **Ökonomischer Alarmismus:** der „Hammer" als Chiffre für den drohenden Ruin. **Ideologisches Framing:** das Gesetz nicht als Regel, sondern als grüne Gesinnung. Aus einer technischen Frage — wie heizen wir ab 2045 klimaneutral? — wurde ein Kulturkampf mit Feindbild.
+Das Framing lief über drei Hebel, die die Forscher aus 333 Artikeln herausdestillierten. **Personalisierung:** [[DenkerVita/Robert Habeck|Robert Habeck]] wird 839-mal genannt — häufiger als „Heizungsgesetz" (353) und „Wärmepumpe" (336) *zusammen*. An einer Person kann man Wut aufhängen, an einem Paragrafen nicht. **Ökonomischer Alarmismus:** der „Hammer" als Chiffre für den drohenden Ruin. **Ideologisches Framing:** das Gesetz nicht als Regel, sondern als grüne Gesinnung. Aus einer technischen Frage — wie heizen wir ab 2045 klimaneutral? — wurde ein Kulturkampf mit Feindbild.
 
 Dabei hielt das Bild nirgends stand: Ein „Heizungsverbot" gab es nicht (die 65-Prozent-Vorgabe galt nur für *Neuinstallationen*, Bestand und Reparatur blieben erlaubt), es war kein „Habeck-Gesetz" (das GEG stammt von Union und SPD, 2020), und kein „Technologieverbot" (erlaubt war alles Erneuerbare — Wärmepumpe, Fernwärme, Hybrid, unter Bedingungen sogar Wasserstoff). Der Kampfbegriff war ein Wort lang; die Richtigstellung braucht drei Absätze. Und drei Absätze verlieren im Boulevard immer.
 
@@ -128,3 +128,7 @@ Der Volksverpetzer nimmt sich wieder eine BILD-Schlagzeile vor, und diesmal lieg
 ### → [[Zeitgeist/Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen#Kann eine Zeitung eine Wahl drehen|Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen?]]
 
 Dieselbe Frage eine Stufe weiter, an der Wahlurne. Mats Schönauer legt ein Jahr BILD-Titelseiten neben den AfD-Sieg in Sachsen-Anhalt und sagt selbst, die Wirkung lasse sich nicht messen; die Nachbesprechung findet keine Kausalstudie, aber stabile Umfragen und eine Schlagzeile, die in das Wahlvideo eines Abgeordneten weiterwandert.
+
+### → [[Zeitgeist/Robert Habeck — Dann beginnt das Grauen#Recht haben und gewinnen|Robert Habeck — Dann beginnt das Grauen]]
+
+Der Minister, an dem sich die Kampagne festmachte, blickt drei Jahre später zurück. Dass eine Niederlage an der schlechten Kommunikation lag, hält er für die billigste Ausrede.

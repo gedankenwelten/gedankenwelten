@@ -209,6 +209,10 @@ Doppelte Brücke: Mandelas Versöhnung, die weiter reichte als das Recht (Ubuntu
 
 Ein palästinensischer Bauer telefoniert auf Hebräisch mit dem Siedler, der ihn zum Gehen bewegen will. Die gemeinsame Sprache ist da, das gleiche Recht fehlt, so lesen wir es.
 
+### → [[Zeitgeist/Robert Habeck — Dann beginnt das Grauen#Ein Alarm für die einen|Robert Habeck — Dann beginnt das Grauen]]
+
+Habeck erzählt von liberalen Israelis, die das Unrecht im Westjordanland beim Namen nennen und trotzdem sagen, es sei jetzt nicht ihr Kampf, ihnen fehle die Kraft. Inon hat am 7. Oktober seine Eltern verloren und kämpft weiter.
+
 ---
 
 ### → [[Duezen Tekkal — Deutschland ist bedroht]]

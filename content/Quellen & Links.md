@@ -6,6 +6,18 @@ tags:
   - links
 ---
 
+## Robert Habeck — Dann beginnt das Grauen (2026)
+
+| | |
+|---|---|
+| **Gespräch / Podcast** | [Dann fängt Politik an und dann beginnt das Grauen](https://www.youtube.com/watch?v=Tudt-udunRs) (*Das Politikteil*, ZEIT live, Tina Hildebrandt und Heinrich Wefing, aufgezeichnet 06.06.2026 in Hamburg) |
+| **Rede** | [Zu Israel und Antisemitismus, 01.11.2023](https://www.bundesregierung.de/breg-de/service/newsletter-und-abos/bulletin/rede-des-bundesministers-fuer-wirtschaft-und-klimaschutz-dr-robert-habeck--2248442) (Wortlaut) |
+| **Waffenlieferungen** | [taz, 16.09.2025](https://taz.de/Ruestungsgueter-fuer-Krieg-in-Gaza/!6110305/) · [tagesschau](https://www.tagesschau.de/inland/ruestungsexporte-deutschland-israel-100.html) |
+| **Studien** | [Kistinger u. a. 2026](https://doi.org/10.1007/s10640-026-01092-3) (Heizungsgesetz) · [Steenvoorden & Harteveld 2018](https://doi.org/10.1080/01402382.2017.1334138) · [O'Grady 2019](https://doi.org/10.1177/0010414018784065) |
+| **Notiz** | [[Zeitgeist/Robert Habeck — Dann beginnt das Grauen]] |
+| **DenkerVita** | [[DenkerVita/Robert Habeck]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Habeck_Grauen_whisper.vtt` (eigene Abschrift; YouTube-Fassung: `Habeck_Grauen_Transkript.txt`; Sprecher: `Habeck_Grauen_Sprecher.txt`) |
+
 ## Was schuldet der Staat den Armen? (Panorama, 2026)
 
 | | |

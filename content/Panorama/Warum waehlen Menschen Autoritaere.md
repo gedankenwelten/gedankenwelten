@@ -306,6 +306,8 @@ Ob man mit unbequemer Wahrheit zurückgewinnt, ist schwerer zu sagen als oft beh
 
 Radikal oder gemäßigt? In den USA verlor eine Partei in der Hauptwahl neun bis dreizehn Punkte, wenn sich in einer knappen Vorwahl der extremere Bewerber durchgesetzt hatte ([Hall 2015](https://doi.org/10.1017/s0003055414000641), Wahlen zum Repräsentantenhaus 1980 bis 2010). Bei den Senatswahlen 2026 schnitten Gemäßigte der Demokraten gut sechs Punkte besser ab als erwartet, Progressive gut neun schlechter ([Abramowitz 2026](https://centerforpolitics.org/crystalball/anatomy-of-a-landslide-progressives-moderates-and-the-blue-wave-in-the-2026-u-s-senate-elections/), erste Auswertung mit 13 Fällen). Ein Ruck der Sozialdemokraten nach rechts in der Wirtschaftspolitik half ihnen in 22 Ländern trotzdem nicht, wo die Ungleichheit hoch war, kostete er Stimmen ([Polacko 2021](https://doi.org/10.1080/01402382.2021.1916294)).
 
+Müssen die Demokraten die Zukunft zurückholen? So sagt es Robert Habeck: Das Wort sei nach rechts gewandert, und ohne es überlebe keine Demokratie. Die Wähler, um die es geht, erwarten allerdings wenig Gutes. In acht europäischen Ländern blickten die Anhänger der radikalen Rechten am pessimistischsten auf ihre Gesellschaft ([Steenvoorden & Harteveld 2018](https://doi.org/10.1080/01402382.2017.1334138), Befragung von 2012), und das Gefühl, die eigene Gruppe stehe zu Unrecht schlechter da als früher, sagt die Nähe zur radikalen Rechten besser voraus als das Gefühl, schlechter dazustehen als andere ([Grosche & Rothmund 2025](https://doi.org/10.1111/pops.70057), Deutschland und USA). Ob eine Zukunftserzählung Menschen erreicht, die Verfall erwarten, zeigen diese Studien nicht.
+
 **Die Stimmen**
 
 - **[[StreitClub — Extremismus und der Schutz der Demokratie#Zweites Instrument die Brandmauer|Hasnain Kazim]]:** Die Brandmauer reißt einen Graben; man müsse das Feuer auf der anderen Seite löschen. Die FPÖ liegt trotz Ibiza bei rund 40 Prozent.
@@ -317,8 +319,9 @@ Radikal oder gemäßigt? In den USA verlor eine Partei in der Hauptwahl neun bis
 - **[[Tom Krebs — Wege aus der Krise und neoliberale Maerchen#Drei Schübe für die AfD|Tom Krebs]]:** Die AfD wuchs in drei Schüben, jeder nach einem wirtschaftspolitischen Versäumnis; wer sie klein machen will, muss Strom und Mieten billiger machen, notfalls über öffentliches Eigentum.
 - **[[Susan Neiman — Nennen wir es boese#Was in New York anders läuft|Susan Neiman]]:** „Mehr Netto vom Brutto“ feuert niemanden an; Mamdani gewann, weil er Bezahlbarkeit als Gerechtigkeit erzählte und bei Gaza nicht nachgab, und wer einem Prinzip gegen den eigenen Vorteil treu bleibt, dem traut man auch die anderen zu.
 
-<details><summary>Weitere Stimmen (43)</summary>
+<details><summary>Weitere Stimmen (44)</summary>
 
+- **[[Zeitgeist/Robert Habeck — Dann beginnt das Grauen#Wer das Wort Zukunft hat|Robert Habeck]]:** Die demokratischen Parteien wollen nur noch schützen und bewahren, die Zukunft haben sie der Rechten überlassen; „ohne den Begriff von Zukunft zu besetzen, kann eine Demokratie nicht überleben“.
 - **[[Zeitgeist/Naomi Klein — Die Liste vor der Krise#Wer bekämpft den Faschismus?|Naomi Klein]]** (Juni 2017): *„Linker Wirtschaftspopulismus bekämpft den Faschismus.“* Dass Sparpolitik die Ränder stärkt, ist gut belegt; ihre Beispiele für den Rückweg, UKIP und die Goldene Morgenröte, tragen schlecht.
 
 - **[[Zeitgeist/Andreas Speit — Autoritaere Rebellion#Wir haben keine Erzählung|Andreas Speit]]:** Wer die Sprache der AfD übernimmt, *„hilft nur den autoritären Rebellen“*. Es fehle eine positive Utopie, und linke Milieus täten spirituelle Bedürfnisse zu schnell ab.
@@ -448,6 +451,7 @@ Auf der großen Bühne sieht der Gegenschlag so aus. Der Anteil der Menschen, di
 
 | Datum | Note | Vertieft |
 |---|---|---|
+| 25.12.2026 | [[Zeitgeist/Robert Habeck — Dann beginnt das Grauen#Wem gehört die Zukunft?\|Robert Habeck — Dann beginnt das Grauen]] | Was holt Wähler zurück? Zukunft versprechen, wo Verfall erwartet wird (Steenvoorden & Harteveld 2018, Grosche & Rothmund 2025) · Habeck als Stimme |
 | 25.12.2026 | [[Zeitgeist/Ramona Wuttig — Aller Aufstieg ist schwer#Was geschieht, wenn die jungen Frauen gehen?\|Ramona Wuttig — Aller Aufstieg ist schwer]] | Warum im Osten doppelt so viel? Abwanderung junger Frauen (BiB 2024, Stawarz u. a. 2024), demografische Lage und Haltungen in Thüringen (Salomo 2019), Partnermarkt und Gewalt gegen Geflüchtete (Dancygier u. a. 2021) · Wuttig als Stimme |
 | 25.12.2026 | [[Zeitgeist/Stiglitz und Sheng — Wer schreibt die Regeln der Globalisierung#Hat der Freihandel geholfen oder geschadet?\|Stiglitz und Sheng — Wer schreibt die Regeln der Globalisierung?]] | Materieller Kern oder Einstellung? Was dem China-Schock vorausging: Freihandel und Wachstum (Irwin 2024), Weltmarkt und Armut (Goldberg & Reed 2020), Folgen in den USA nach zwanzig Jahren (Autor, Dorn & Hanson 2021) gegen neue Stellen anderswo (Bloom u. a. 2024) · Sheng als Stimme |
 | 25.12.2026 | [[Zeitgeist/Doerre - Klassen Kapitalismus und Demokratie#Macht Mitreden im Betrieb demokratischer?\|Klaus Dörre — Klassen, Kapitalismus & Demokratie]] | Was holt Wähler zurück? Betriebsrat und politische Neigung: weniger NPD, DVU, Republikaner, kein Zusammenhang bei der AfD (Jirjahn & Le 2023, 2024), Mitbestimmung wirtschaftlich (Jäger, Noy & Schoefer 2022) |

@@ -113,6 +113,7 @@ Die Gegenrede formuliert die [LTO-Rezension](https://www.lto.de/recht/hintergrue
 - [[DenkerVita/Heike Kluever|Heike Klüver]] — Beide wollen die Brandmauer halten und sehen im Parteiverbot keine Lösung. Er sagt, es saniere keine Brücke, sie warnt, die Wähler seien danach nicht weg, und fürchtet einen Gegenschlag.
 - [[DenkerVita/Frauke Brosius-Gersdorf|Frauke Brosius-Gersdorf]] — Die Verfassungsrechtlerin, zu deren Causa er 2025 mitschrieb; in der Verbotsfrage liegt sie nah bei ihm, ein Verbot beseitige nicht die Probleme des Landes.
 - [[DenkerVita/Jenny Guenther|Jenny Günther]] — Seine Gastgeberin bei *Einmischen!* im August 2026. Sie tritt für ein AfD-Verbot ein, er sieht darin keine Lösung; beim Umgang der Regierung mit Recht und Beamten liegen sie nah beieinander.
+- [[DenkerVita/Robert Habeck|Robert Habeck]] — Sagt fast wortgleich, dass eine Demokratie ohne Begriff von Zukunft nicht überleben kann. Er sieht fast alle demokratischen Parteien in der Defensive, weil sie nur noch bewahren wollen.
 
 ---
 

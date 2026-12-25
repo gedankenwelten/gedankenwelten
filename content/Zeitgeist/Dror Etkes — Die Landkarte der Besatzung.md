@@ -213,6 +213,10 @@ Etkes' Korrektur — „es fehlen nur zwei Wörter: die einzige Demokratie *für
 
 Was Etkes auf Karten festhält, erlebt Anica Heinlein bei einer Familie: ein Siedlerpaar in Sichtweite, eine gehetzte Herde und zwei Nachbarn, die auf Hebräisch telefonieren.
 
+### → [[Zeitgeist/Robert Habeck — Dann beginnt das Grauen#Ein Alarm für die einen|Robert Habeck — Dann beginnt das Grauen]]
+
+Etkes richtet seinen letzten Satz an die Deutschen. Habeck, bis 2025 Vizekanzler, hat eine Nacht bei Hirten im Westjordanland verbracht und zieht daraus denselben Schluss: Das Unrecht muss Folgen haben, und die müssen von außen kommen.
+
 ---
 
 ### → [[Panorama/Sieben Zeugen, kein Konsens|Sieben Zeugen, kein Konsens]]

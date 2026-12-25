@@ -402,6 +402,10 @@ Eine Gegenstimme aus Japan: Für Hartmann entscheidet die soziale Position, die 
 
 Hartmann beschreibt, wer auswählt, die Erfurter Stadträtin Ramona Wuttig, wer gar nicht erst zur Wahl steht. Politik verlange viel unbezahlte Arbeit zu Zeiten, die für Menschen im Schichtdienst „absolut feindlich“ seien. Im Dezember 2026 war Hartmann Gast in ihrem Podcast.
 
+### → [[Zeitgeist/Robert Habeck — Dann beginnt das Grauen#Der Nachbar mit den Schweinen|Robert Habeck — Dann beginnt das Grauen]]
+
+Habeck stellt sich Wahlkreise nach Beruf, Bildung oder Einkommen vor, in denen auch ein Baggerfahrer gewinnen könnte. Hartmann will die Quote nach dem Elternhaus. Beide suchen einen Weg für die, die heute nicht im Parlament sitzen.
+
 ---
 
 ## Weiterdenken

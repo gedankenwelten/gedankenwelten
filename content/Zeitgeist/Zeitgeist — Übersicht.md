@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*487 Notes — automatisch generiert · nach Thema sortiert*
+*488 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -233,6 +233,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/rabbit hole — Ungarn-Wahl KI-Wahlkampf|rabbit hole — Ungarn-Wahl: Wird Politik zum KI-Albtraum?]] — Ein offen gekennzeichnetes Fake-Telefonat, gepostet vom Regierungschef selbst: rabbit hole zeigt, wie Fidesz den Wahlkampf mit KI flutete – und dass es Orbán am Ende nicht rettete.
 - [[Zeitgeist/republica26 — Wie gelingt die Energiewende|re:publica 26 — Wie gelingt die Energiewende? Und was bedeutet sie für unsere Demokratie?]] — Die Meinungsforscherin und der Netzbetreiber: Was die Deutschen mit der Energiewende verbinden — und warum Versorgungssicherheit das neue Wort für Freiheit ist.
 - [[Zeitgeist/Alexander Thiele — Rechtspopulismus und der demokratische Verfassungsstaat|Rechtspopulismus und der demokratische Verfassungsstaat]] — Vereinfachen ist kein Angriff auf die Demokratie. Der Angriff beginnt dort, wo jemand aufhört, die gleiche politische Freiheit aller überhaupt zu wollen.
+- [[Zeitgeist/Robert Habeck — Dann beginnt das Grauen|Robert Habeck — Dann beginnt das Grauen]] — Eine Nacht bei palästinensischen Hirten, ein Satz über Demokratien ohne Zukunft: Ein früherer Vizekanzler sagt, was er heute anders sieht, und wo er sich verteidigt.
 - [[Zeitgeist/Roger de Weck — Was ist konservativ|Roger de Weck — Was ist konservativ, was reaktionär?]] — Konservativ ist demokratisch, reaktionär ist es nicht: Roger de Weck zieht eine Grenze mitten durch das rechte Lager und fragt, warum Konservative in Krisen so oft hinüberkippen.
 - [[Zeitgeist/Ronen Steinke — Meinungsfreiheit Voelkermord und Verfassungsschutz|Ronen Steinke — Meinungsfreiheit, Völkermord & Verfassungsschutz]] — Ein Geheimdienst, der Bürger beobachtet, die kein Gesetz brechen, und Paragrafen, die niemand mehr überblickt: Ronen Steinke über die Meinungsfreiheit, das Völkerrecht und den Streit um das Wort Genozid.
 - [[Zeitgeist/rp26 — Stresstest fuer die Demokratie Ostdeutschland|rp26 — Stresstest für die Demokratie: Sind wir bereit für den Ernstfall in Ostdeutschland?]] — Was, wenn die AfD in einem ostdeutschen Land regiert? Ein Panel prüft, was dann noch hält, und beginnt bei den Vorurteilen des Westens, die das Problem verschärfen.

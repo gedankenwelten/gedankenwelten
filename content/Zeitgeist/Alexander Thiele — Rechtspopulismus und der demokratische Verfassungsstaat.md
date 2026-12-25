@@ -369,6 +369,10 @@ Uwe Krüger zeigt die mediale Seite desselben Teilhabedefizits: Nach Bennetts In
 
 Frauke Brosius-Gersdorf sagt seinen Satz in anderen Worten: Ein Verbot beseitige nicht die Probleme des Landes; eine nicht verbotene Partei sei gleich zu behandeln.
 
+### → [[Zeitgeist/Robert Habeck — Dann beginnt das Grauen#Wer das Wort Zukunft hat|Robert Habeck — Dann beginnt das Grauen]]
+
+Ein früherer Vizekanzler kommt beim selben Satz an: Ohne den Begriff von Zukunft könne eine Demokratie nicht überleben. Die demokratischen Parteien, sagt Habeck, hätten das Wort der Rechten überlassen. Einen Entwurf für 2050 bringt auch er nicht mit.
+
 ---
 
 ### → [[Zeitgeist/StreitClub — Extremismus und der Schutz der Demokratie|StreitClub #19 — Extremismus und der Schutz der Demokratie]]

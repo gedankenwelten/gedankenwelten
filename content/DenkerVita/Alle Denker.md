@@ -414,7 +414,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Fabian Bernhardt|Fabian Bernhardt]]** — Philosoph (FU Berlin, SFB „Affective Societies"); Philosophie der Rache als blinder Fleck der Moderne, Rache als reaktive Ursprungserfahrung von Moral
 
-**[[DenkerVita/Fabian Braesemann|Fabian Braesemann]]** — Ökonom, Datenanalyst (Oxford Internet Institute); KI und Arbeitsmärkte, komplexe Systeme, empirische Forschung zu Arbeitsmarktübergängen und KI-Integration
+**[[DenkerVita/Fabian Braesemann|Fabian Braesemann]]** — Ökonom, Datenanalyst (Oxford Internet Institute); KI und Arbeitsmärkte, komplexe Systeme, Freelancer-Studie zu ChatGPT, „Resilienz statt Reskilling“
 
 **[[DenkerVita/Fabian Pfeffer|Fabian Pfeffer]]** — Soziologieprofessor LMU München, Gründungsdirektor ISI; Münzstapel-Visualisierung: reichste Deutsche = 1/3 Weg zum Mond; dynastische Persistenz von Reichtum über 100 Jahre
 
@@ -489,6 +489,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Christian Goeschel|Christian Goeschel]]** — Historiker in Manchester, der die Allianz von Mussolini und Hitler als inszenierte Freundschaft liest und Faschismus vergleicht, ohne gleichzusetzen; *Mussolini und Hitler* (2018/19), *München 38* (2026, mit Daniel Hedinger)
 
 ## H
+
+**[[DenkerVita/Robert Habeck|Robert Habeck]]** — Schriftsteller und Politiker der Grünen (* 1969), Vizekanzler von 2021 bis 2025, heute an der Copenhagen Business School; meint, eine Demokratie ohne Begriff von Zukunft könne nicht überleben
 
 **[[DenkerVita/Ulrike von Hirschhausen|Ulrike von Hirschhausen]]** — Historikerin (geb. 1964 in Bombay), seit Oktober 2025 Direktorin des Deutschen Historischen Instituts Washington, vorher Professorin in Rostock; Empires und ihr Erbe in den eingefrorenen Konflikten der Gegenwart
 

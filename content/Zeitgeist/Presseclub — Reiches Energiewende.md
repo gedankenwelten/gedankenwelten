@@ -83,7 +83,7 @@ Reiser betont, dass die Flexibilisierung der Nachfrage zu wenig Beachtung findet
 
 ### Gaskraftwerke vs. Batteriespeicher
 
-[▶ 34:10](https://www.youtube.com/watch?v=uBQGQ4-GZ60&t=2050) — Reiche will ~20 neue Gaskraftwerke als Backup ausschreiben — die Pläne sind fast identisch mit denen von Robert Habeck. Der entscheidende Unterschied: Reiche fordert eine Mindestlaufzeit von 10 Stunden am Stück, was Batteriespeicher faktisch ausschließt.
+[▶ 34:10](https://www.youtube.com/watch?v=uBQGQ4-GZ60&t=2050) — Reiche will ~20 neue Gaskraftwerke als Backup ausschreiben — die Pläne sind fast identisch mit denen von [[DenkerVita/Robert Habeck|Robert Habeck]]. Der entscheidende Unterschied: Reiche fordert eine Mindestlaufzeit von 10 Stunden am Stück, was Batteriespeicher faktisch ausschließt.
 
 Weidenfeld merkt an, dass die Verdachtshaltung das eigentliche Problem sei: *„Sie schreibt so aus, dass am Ende nur Gas zugebaut werden kann"* ([▶ 34:10](https://www.youtube.com/watch?v=uBQGQ4-GZ60&t=2050)).
 

@@ -18,6 +18,9 @@ tags: [meta]
 ## Gillian Forrester
 **Status:** ✓ Vollanalyse → [[DenkerVita/Gillian Forrester]]
 
+## Robert Habeck
+**Status:** ✓ Vollanalyse → [[DenkerVita/Robert Habeck]]
+
 ## Musa Deli
 **Status:** ✓ Vollanalyse → [[DenkerVita/Musa Deli]]
 

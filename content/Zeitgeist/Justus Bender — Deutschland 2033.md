@@ -333,6 +333,10 @@ Was Bender für 2033 erfindet, lässt sich in Sachsen-Anhalt seit dem 8. Dezembe
 
 Brüning warnte 1930 vor den „falschen Methoden“, mit denen man früher die Sozialdemokraten bekämpft hatte. Bisky zeigt denselben Fehlschluss bei einem anderen Konservativen der Zeit.
 
+### → [[Zeitgeist/Robert Habeck — Dann beginnt das Grauen#Zucker, Kohle, Stahl|Robert Habeck — Dann beginnt das Grauen]]
+
+Derselbe Ausgangspunkt, ein anderer Schluss: Auch Habeck sagt, am Heizungsgesetz allein könne es nicht liegen, wenn es überall geschieht. Bender findet die Ursache im Internet, Habeck im offenen Weltmarkt.
+
 ---
 
 ## Weiterdenken

@@ -310,6 +310,10 @@ Bartov hört in den Sätzen der israelischen Führung eine Erlaubnis, ohne die S
 
 Beide suchen nach Zeichen, die vor dem Morden zu sehen sind. Stanton achtet darauf, was eine Gesellschaft mit einer Gruppe macht, vom Einteilen bis zur Verfolgung; Bartov fragt, ob die Menschen, die man forthaben will, noch irgendwo hinkönnen. In Stantons zehn Zeilen kommt diese Frage nicht vor, so unsere Beobachtung. Beim Wort „ethnische Säuberung“ widersprechen sie sich: Bei Bartov heißt so der Schritt vor dem Völkermord, Stanton will den Ausdruck [aus Recht und Presse streichen](https://www.genocidewatch.com/single-post/ethnic-cleansing-is-a-euphemism-used-for-genocide-denial-1), weil er der Leugnung diene.
 
+### → [[Zeitgeist/Robert Habeck — Dann beginnt das Grauen#Die Getriebe|Robert Habeck — Dann beginnt das Grauen]]
+
+Bartov spricht über Panzermotoren, Habeck hat über solche Lieferungen mitentschieden. Er schildert, warum sich Abwehr und Angriff bei einem Getriebe nicht trennen lassen, und sagt, im Sommer 2024 hätte Schluss sein müssen.
+
 ---
 
 ## Weiterdenken

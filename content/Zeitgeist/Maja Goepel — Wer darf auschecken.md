@@ -116,7 +116,7 @@ Göpel macht daraus einen Gedanken. Ein Konzert, ein Chor, ein Film, bei dem lin
 
 ### Die Kategorie Promi
 
-Es gibt noch eine Art, nicht da zu sein: immer im Bild zu sein. Hielscher hat den Eindruck, viele Politiker wollten heute Influencer werden. Göpel stört die Inszenierung in beiden Lagern. Söders Auftreten nennt sie *„auf jeder Ebene so unfassbar peinlich in vielen Bereichen“* [▶ 29:28](https://www.youtube.com/watch?v=px_bauf8_AA&t=1768), und bei Robert Habecks Wahlkampf am Küchentisch sei es bei ihr gekippt. *„Total daneben, weil er gar nicht die Zeit hatte zuzuhören“* [▶ 32:48](https://www.youtube.com/watch?v=px_bauf8_AA&t=1968).
+Es gibt noch eine Art, nicht da zu sein: immer im Bild zu sein. Hielscher hat den Eindruck, viele Politiker wollten heute Influencer werden. Göpel stört die Inszenierung in beiden Lagern. Söders Auftreten nennt sie *„auf jeder Ebene so unfassbar peinlich in vielen Bereichen“* [▶ 29:28](https://www.youtube.com/watch?v=px_bauf8_AA&t=1768), und bei [[DenkerVita/Robert Habeck|Robert Habecks]] Wahlkampf am Küchentisch sei es bei ihr gekippt. *„Total daneben, weil er gar nicht die Zeit hatte zuzuhören“* [▶ 32:48](https://www.youtube.com/watch?v=px_bauf8_AA&t=1968).
 
 Dann verteidigt sie die Politiker ein wenig. Uwe Schneidewind, ihr früherer Chef am Wuppertal Institut, wurde Oberbürgermeister von Wuppertal und wollte Transformationspolitik machen. Er habe ihr erzählt, er müsse sich hinstellen und Schleifen durchschneiden, sonst fühlten sich alle nicht gesehen [▶ 33:21](https://www.youtube.com/watch?v=px_bauf8_AA&t=2001). Wer regiert, muss auch gezeigt werden. Das hat er sich nicht ausgesucht.
 
@@ -267,6 +267,10 @@ Dass Rückzug und Wut zwei Antworten auf dieselbe Ohnmacht sein könnten, fragt 
 ### → [[Zeitgeist/Ece Temelkuran — So beginnt Faschismus in Amerika#Was die Türkei lehrt Erschöpfung|Ece Temelkuran — So beginnt Faschismus in Amerika]]
 
 Temelkuran kennt den Kraftakt ohne Ende aus der Türkei. Bleiben autoritäre Herrscher lange genug, komme die Erschöpfung, und mit ihr schwinde der Glaube an sich selbst und die anderen. Göpels Rat, sich abzuwechseln, liest sich daneben wie eine Vorsorge.
+
+### → [[Zeitgeist/Robert Habeck — Dann beginnt das Grauen#Der Nachbar mit den Schweinen|Robert Habeck — Dann beginnt das Grauen]]
+
+Göpel störte am Küchentisch, dass keine Zeit zum Zuhören war. Habeck erzählt aus seinen Jahren als Minister etwas Verwandtes: Als Vizekanzler kam er zwar in die Heizungskeller, aber immer mit Begleitung, und den normalen Alltag gab es für ihn nicht mehr.
 
 ---
 
