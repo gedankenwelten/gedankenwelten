@@ -376,6 +376,10 @@ Für das, was nach dem Scheitern bleibt, gibt es Hinweise aus Bioenergiedörfern
 
 ## Verbindungen
 
+### → [[Denker/Barbara Bleisch — Welcher Mensch moechte ich gewesen sein#Meine Steuer macht den Braten auch nicht fett|Barbara Bleisch — Welcher Mensch möchte ich gewesen sein?]]
+
+Engels sucht den Hebel bei den Strukturen. Bleisch glaubt, dass jeder Beitrag zählt, stützt sich aber vor allem auf die Fairness: Den eigenen Anteil leistet man wie beim Steuerzahlen, auch wenn man keine Wirkung sieht.
+
 ### → [[Zeitgeist/ARTE Re — Europas Fluesse ohne Wasser#Wer zahlt, wer plant|ARTE Re — Europas Flüsse ohne Wasser]]
 
 Engels' Befund, dass die Aufmerksamkeit fürs Klima nicht abebbt, hat am Rhein eine Gegenprobe: Dort kommt und geht das Interesse am konkreten Schaden mit dem Pegel.

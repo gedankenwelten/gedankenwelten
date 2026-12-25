@@ -56,6 +56,10 @@ Die Gedankenwelten (luc)
 >
 > Wer eine Phantasie nachbessert, hat danach eine bessere Phantasie. Der Ökonom Anwar Shaikh fing darum bei dem an, was Firmen wirklich tun: Sie führen Krieg.
 
+> **25.12.** — [[Denker/Barbara Bleisch — Welcher Mensch moechte ich gewesen sein|Barbara Bleisch — Welcher Mensch möchte ich gewesen sein?]]
+>
+> In einem guten Nachruf stehen Eigenschaften, kaum Erfolge. Barbara Bleisch über die Lebensmitte, das Bedauern als Begleitmelodie und Dinge, die man tut, weil sie schön sind.
+
 > **25.12.** — [[Denker/Shi Heng Yi — Aufloesung der Identitaet|Shi Heng Yi — Die Auflösung der Identität]]
 >
 > Ein Shaolin-Meister legt die eigene Identität ab, Rolle um Rolle, bis zu dem Lehrer, den er Vater nannte und gegen den heute wegen Missbrauchsverdachts ermittelt wird.
@@ -64,11 +68,7 @@ Die Gedankenwelten (luc)
 >
 > Aus dem Ich heraus, aber wohin? Der Philosoph Yasuo Deguchi erzählt von der Kyoto-Schule, ihrer einen Frage und dem Fehler, den ihr Gründer im Krieg beging.
 
-> **25.12.** — [[Denker/ARTE — Habermas, Philosoph und Europaeer|ARTE — Habermas, Philosoph und Europäer]]
->
-> Ein Junge, den die anderen auf dem Schulhof schlecht verstehen, macht aus der Verständigung eine Philosophie. Der ARTE-Film über Jürgen Habermas, und die Stimmen, die ihm fehlen.
-
-> → *27 weitere in* [[Denker]]
+> → *28 weitere in* [[Denker]]
 
 ### Geistesblitz
 

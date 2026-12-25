@@ -183,6 +183,10 @@ Die Universität hatte drei Kritiken bestellt.
 
 ## Verbindungen in der Gedankenwelt
 
+### → [[Denker/Barbara Bleisch — Welcher Mensch moechte ich gewesen sein#Polarlicht mit Garantie|Barbara Bleisch — Welcher Mensch möchte ich gewesen sein?]]
+
+Bleisch leiht sich Rosas Polarlichtreise mit Garantie und fragt, welche Haltung der Reisende mitbringen müsste. Sie nennt sie *modale Offenheit*: hoffen, ohne zu bestellen.
+
 ### → [[Denker/Hartmut Rosa — Warum uns die Energie ausgeht#Der Bäcker hat an dem Tag kein Burnout|Hartmut Rosa — Warum uns die Energie ausgeht]]
 
 Gut sechs Jahre später fragt Rosa bei Hotel Matze, warum wir trotz aller Entlastung erschöpft sind. Seine Antwort sind verschwundene Spielräume und eine „soziale Energie“, von der er noch nicht weiß, ob es sie gibt.

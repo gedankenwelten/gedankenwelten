@@ -280,6 +280,10 @@ Am Ende findet Welzer doch einen Begriff, den ungedeckten Vorschuss, der sich ni
 
 ## Verbindungen
 
+### → [[Denker/Barbara Bleisch — Welcher Mensch moechte ich gewesen sein#Ein Nachruf ohne Berufsbezeichnung|Barbara Bleisch — Welcher Mensch möchte ich gewesen sein?]]
+
+Sechs Wochen vorher erklärt Bleisch in einem Podcast, was sie aus Welzers *Nachruf auf mich selbst* mitgenommen hat.
+
 ### → [[Goepel, Bleisch, El-Mafaalani, Schmitt — Verhaerten ueberall, und nun|Göpel, Bleisch, El-Mafaalani, Schmitt — Verhärten. Überall. Und nun?]]
 
 Am Morgen desselben Tages hat Bleisch die These aufgestellt, die sie Welzer am Nachmittag vorlegt: Großzügigkeit keimt dort, wo wir aufhören, in der Gerechtigkeitskategorie zu denken. Im Quartett erklärt El-Mafaalani mit Tocqueville, warum mehr Gerechtigkeit mehr Konflikt erzeugt. Welzer gesteht, diesen Rollback nicht erwartet zu haben, und erklärt ihn mit der Entpolitisierung der eigenen Szene. Beide Diagnosen schließen einander nicht aus, die eine sieht den Gegenschlag als Preis des Fortschritts, die andere als Folge vergessener Gegner.

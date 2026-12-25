@@ -178,10 +178,11 @@ Eine Maschine, die zustimmt, kann sogar das Gedächtnis verändern. 200 Menschen
 
 - **[[Geistesblitz/Anke Graness — Denken in Beziehungen#Das Buch, das nicht zurückfragen kann|Anke Graneß]]** (mit Shawn Wilson): Das Schreiben an einen anonymen Leser genügt der Verantwortung in einer Beziehung nicht; im Gespräch werden Ideen gemeinsam geprüft und weiterentwickelt.
 
-<details><summary>Weitere Stimmen (6)</summary>
+<details><summary>Weitere Stimmen (7)</summary>
 
 - **[[Geistesblitz/Henning Beck — Wie lange brauchen wir Menschen noch#Ein Gegenüber, das recht gibt|Henning Beck]]:** Je mehr die KI schmeichelt, desto weniger seien wir bereit für echte Gespräche, *„Die anderen widersprechen“*; diese Nervigkeit brauche eine Gesellschaft, Diktatoren stürzten im Kreis der Ja-Sager. Dass die Bereitschaft auf Dauer sinkt, nennt er selbst seine These.
 
+- **[[Denker/Barbara Bleisch — Welcher Mensch moechte ich gewesen sein#Betreutes Denken|Barbara Bleisch]]:** *„ChatGPT widerspricht mir nur so lange, wie es mir irgendwie gefällt“* ([▶ 44:14](https://www.youtube.com/watch?v=pwHClVrcliY&t=2654)), darum sei es ein Fake-Dialog; ein Therapeut sitze leiblich im Raum und merke, wenn man nicht auspackt.
 - **[[Jacob Beautemps — Made in Germany Awards 2026 Gesellschaft#halloHelga die Stimme am Festnetz|Colin Grahm]]:** Seine KI-Stimme ruft einsame Ältere an und soll „nur ergänzen“; ein Notfallsystem lehnt er ab, solange „die KI dafür noch nicht gemacht“ sei, im Beispiel antwortet sie: „Das klingt wirklich wunderbar.“
 - **[[Die Frage — Was passiert, wenn ich bei der TelefonSeelsorge anrufe#Ins Loch steigen|Dagmar Simonsen]]:** Wer tief unten ist, dem hilft kein „hier scheint die Sonne“; die Telefonseelsorgerin steigt mit ins Loch, statt aufzuheitern.
 

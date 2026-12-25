@@ -230,6 +230,10 @@ In Callards Begriffen heißt das: Die Maschine kann Clifford spielen, wenn man s
 
 ## Verbindungen
 
+### → [[Denker/Barbara Bleisch — Welcher Mensch moechte ich gewesen sein#Betreutes Denken|Barbara Bleisch — Welcher Mensch möchte ich gewesen sein?]]
+
+Einen Monat nach diesem Gespräch nimmt Bleisch Callards Gedanken vom Denken zu zweit mit und hält ihn gegen ChatGPT, das nur so lange widerspreche, wie es einem gefällt. Das stille Nachdenken allein verteidigt sie trotzdem.
+
 ### → [[Wolfram Eilenberger — Die größte Lüge der Philosophie]]
 
 Zwei Diagnosen der Philosophie als *öffentlicher, gelebter* Praxis — beide Male aus der Sternstunde-/scobel-Welt heraus, beide gegen den Schulbetrieb. Eilenberger besteht darauf, dass Philosophie diagnostisch bleibt und keine Lösungen verkauft; Callard sagt aus demselben Grund, sie könne keine Missionarin sein — wer kein Wissen beansprucht, kann keines verkünden. Und wo Eilenberger die „Mystik als Sandfluss" als das abgekappte, nicht-begriffliche Erbe der Philosophie rehabilitiert, billigt Callard dem Zen-Mönch ausdrücklich zu, dass er vielleicht schon weiß, wie er leben soll: beide markieren die Grenze, an der das Medium des Arguments endet.

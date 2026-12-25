@@ -79,6 +79,8 @@ Gut untersucht sind andere Antriebe: das Gefühl von Ungerechtigkeit, besonders 
 
 Auch das Beruhigen hat seinen Preis. Politik belastet viele Menschen im Alltag, und gerade das schlechte Gefühl drängt sie zum Handeln; wer sich ablenkt oder die Sache umdeutet, dem geht es besser, aber er will weniger tun ([Ford u. a. 2023](https://doi.org/10.1037/pspa0000335), Tagebuchstudien und Experimente, USA). Gemeinsam Erlebtes scheint beides zu verbinden: Nach Volksmärschen und Demonstrationen fühlten sich Teilnehmende einander näher und trauten sich mehr zu ([Páez u. a. 2015](https://doi.org/10.1037/pspi0000014), vier Studien).
 
+Manchmal fehlt vielleicht weniger die Hoffnung als das Wissen voneinander. Weltweit wären 69 Prozent bereit, ein Prozent ihres Einkommens für den Klimaschutz zu geben, und in allen untersuchten Ländern unterschätzen die Befragten, wie viele andere das auch sind ([Andre u. a. 2024](https://doi.org/10.1038/s41558-024-01925-3), Befragung in 125 Ländern; gezahlt hat niemand).
+
 **Die Stimmen**
 
 - **[[Denker/Robin Celikates — Faschisierung, Hoffnung und die Krise des Systems#Wer sich Hoffnungslosigkeit leisten kann|Robin Celikates]]:** Hoffnungslosigkeit ist ein Luxus derer, die nicht kämpfen müssen; Hoffnung kann aber auch ein Beruhigungsmittel sein.
@@ -87,6 +89,7 @@ Auch das Beruhigen hat seinen Preis. Politik belastet viele Menschen im Alltag, 
 - **[[Denker/Carolin Emcke — Hoffnung in hoffnungslosen Zeiten#Der Schmerz, der nicht mehr hinnimmt|Carolin Emcke]]:** Hoffnung entsteht dort, wo jemand ein Unrecht nicht mehr erträgt und Einspruch erhebt. Beneckes „nicht Teil sein wollen“ liegt nah daran, er braucht das Wort Hoffnung dafür nur nicht.
 - **[[Zeitgeist/WDR Europaforum — Out of order Voelkerrecht#Hoffnung, konkret|Wolfgang Kaleck]]:** Seine Hoffnung kommt von Menschen, die unter größerem Risiko dieselbe Arbeit tun, und Spaß dürfe es auch machen.
 - **[[Zeitgeist/Maja Goepel — Wer darf auschecken#Ein Kraftakt ohne Ende|Maja Göpel]]:** Der Kraftakt gehe jetzt „ins Unendliche“, darum müsse man sich abwechseln und zwischendurch auftanken dürfen. Wer sich nur noch um das Eigene kümmert, könne das eine Zeit lang genießen, es bleibe nur nicht so.
+- **[[Denker/Barbara Bleisch — Welcher Mensch moechte ich gewesen sein#Meine Steuer macht den Braten auch nicht fett|Barbara Bleisch]]:** Die eigene Steuer macht den Braten auch nicht fett, und trotzdem hört niemand deswegen auf zu zahlen. Beim Klima zählt für sie der faire Anteil; sie glaubt auch, dass jeder Beitrag wirkt, aber daran hängt es nicht. So gelesen kommt man ohne Hoffnung auf Erfolg aus, das ist unsere Folgerung.
 - **[[DenkerVita/Monika Ruehl#3. Hoffnung ist keine Strategie, und an der Regulierung ist nicht immer Brüssel schuld|Monika Rühl]]:** Die Direktorin des Schweizer Wirtschaftsverbands hielt den Gegnern des EU-Pakets vor, das „Prinzip Hoffnung“ sei keine Strategie: Wo ist eure Alternative?
 - **[[Denker/Walther Ziegler — Marx in 60 Minuten#Religionskritik — Opium des Volkes|Karl Marx]]** (bei Walther Ziegler): Wer die Unterdrückten auf ein Jenseits hoffen lässt, zieht ihre Kraft vom Diesseits ab.
 
@@ -126,6 +129,7 @@ Bewirkt das Ausmalen einer besseren Gesellschaft etwas? Ein wenig. Wer sich eine
 |---|---|---|
 | 24.12.2026 | [[Denker/Carolin Emcke — Hoffnung in hoffnungslosen Zeiten#Nachbesprechung\|Carolin Emcke — Hoffnung in hoffnungslosen Zeiten]] | Gründungsnote. Hilft Hoffnung beim Handeln (Geiger 2023, van Zomeren 2019, Hasan-Aslih 2018) · Lässt sich das Unmögliche üben (Shtulman 2017 und 2023, Garcia Jimenez 2023, Eckerle 2026) · Bloch 1961 |
 | 25.12.2026 | [[Zeitgeist/Maja Goepel — Wer darf auschecken#Beruhigt oder gelähmt?\|Maja Göpel — Wer darf auschecken?]] | Hilft Hoffnung beim Handeln? Was Rückzug und Ablenkung kosten (Ford 2019 und 2023), was gemeinsames Erleben kann und was nicht (Páez 2015, Tarr 2016) |
+| 25.12.2026 | [[Denker/Barbara Bleisch — Welcher Mensch moechte ich gewesen sein#Zählt mein Beitrag, wenn er nichts ändert?\|Barbara Bleisch — Welcher Mensch möchte ich gewesen sein?]] | Hilft Hoffnung beim Handeln? Der faire Beitrag ohne Aussicht auf Wirkung (Nefsky 2019), unterschätzte Bereitschaft der anderen (Andre 2024) · Bleisch als Stimme |
 
 ---
 

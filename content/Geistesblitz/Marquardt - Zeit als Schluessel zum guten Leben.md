@@ -294,6 +294,10 @@ Die Antwort darauf, sagt Marquardt, ist, wie du gelebt hast. Die Frage kommt aus
 
 ## Verbindungen
 
+### → [[Denker/Barbara Bleisch — Welcher Mensch moechte ich gewesen sein#Ein Nachruf ohne Berufsbezeichnung|Barbara Bleisch — Welcher Mensch möchte ich gewesen sein?]]
+
+Bleisch stellt dieselbe Frage und bemerkt, dass die Antwort aus lauter Adjektiven besteht. Die Frage, was man am Ende bedauern wird, hält sie davon streng getrennt.
+
 ### → [[Denker/Hartmut Rosa — Resonanz und Unverfügbarkeit]]
 
 Rosa ist in diesem Gespräch Marquardts Gewährsmann: Die Sendung spielt Rosas Satz vom „Sich-anrufen-Lassen" ein, Marquardt stimmt zu und übersetzt ihn in seine Praxis, Rituale, Stille, „Lass Welt geschehen". Marquardt erzählt die Kulturgeschichte der Zeit, Rosa liefert die soziologische Diagnose.

@@ -3,7 +3,7 @@ title: Barbara Bleisch — DenkerVita
 description: "Was schulden wir einander, wenn nicht Dank? Barbara Bleisch, Zürcher Ethikerin und Stimme der Sternstunde Philosophie, denkt Pflicht von der Beziehung her."
 tags: [denker-vita, philosophie, ethik, familie, gerechtigkeit, medien, schweiz]
 date: 2026-10-04
-aktualisiert: 2026-10-04
+aktualisiert: 2026-12-25
 raetsel: "Zwei Stühle, ein Licht, eine Frage. Die Antwort darf warten."
 ---
 
@@ -49,6 +49,9 @@ raetsel: "Zwei Stühle, ein Licht, eine Frage. Die Antwort darf warten."
 
 | Titel | Jahr | Beschreibung |
 |---|---|---|
+| [Abenteuer. Lob der Unverfügbarkeit](https://www.genialokal.de/Suche/?q=bleisch+liessmann+abenteuer) | 2026 | Mit Konrad Paul Liessmann herausgegeben: die Vorträge des Philosophicum Lech, Band 28. |
+| [Besser um die Zukunft streiten](https://www.genialokal.de/Suche/?q=bleisch+besser+um+die+zukunft+streiten) | 2026 | Mit Kirsten Meyer, Stefan Riedener, Dominic Roser und Christian Seidel: fünf Philosophinnen und Philosophen prüfen die häufigsten Sätze der Klimadebatte. |
+| [Sand im Getriebe. Eine Philosophie der Störung](https://www.genialokal.de/Suche/?q=bleisch+liessmann+sand+im+getriebe) | 2025 | Mit Konrad Paul Liessmann herausgegeben: Philosophicum Lech, Band 27. |
 | [Mitte des Lebens. Eine Philosophie der besten Jahre](https://www.genialokal.de/Suche/?q=bleisch+mitte+des+lebens) | 2024 | Gegen das Klischee der Midlife-Crisis: die Lebensmitte als Phase, in der existenzielle Fragen neu drängen und die in die freiesten Jahre eines erwachsenen Lebens führen kann. Spiegel-Bestseller. |
 | [Ethische Entscheidungsfindung. Ein Handbuch für die Praxis](https://www.genialokal.de/Suche/?q=bleisch+huppenbauer+ethische+entscheidungsfindung) | 2021 | Mit Markus Huppenbauer und Christoph Baumberger: ein Werkzeugkasten, um moralische Konflikte in Organisationen schrittweise und begründet zu entscheiden. |
 | [Kinder wollen. Über Autonomie und Verantwortung](https://www.genialokal.de/Suche/?q=bleisch+b%C3%BCchler+kinder+wollen) | 2020 | Mit der Juristin Andrea Büchler: reproduktive Autonomie im Zeitalter von Eizellspende, Leihmutterschaft, Schwangerschaftsabbruch und Embryonenauswahl. |
@@ -64,6 +67,8 @@ raetsel: "Zwei Stühle, ein Licht, eine Frage. Die Antwort darf warten."
 
 ## Empfehlenswerte Videos & Vorträge
 
+- [Welcher Mensch möchte ich gewesen sein?](https://www.youtube.com/watch?v=pwHClVrcliY) — Podcast *Rebellisch Gesund* mit Jonas Höhn, Juli 2026 (68 Min.). Über die Lebensmitte, das Bedauern, Tun ohne Zweck und ihren Satz, ChatGPT widerspreche nur so lange, wie es einem gefällt.
+- [Wie meistern wir harte Zeiten im Leben?](https://www.youtube.com/watch?v=6eOQqYI9ujE) — *Sternstunde Philosophie* mit dem Philosophen Kieran Setiya, der die Unterscheidung von Tun mit und ohne Ziel in die Philosophie der Lebensmitte brachte.
 - [Verhärten. Überall. Und nun? — Utopie-Quartett mit Maja Göpel, Aladin El-Mafaalani und Wolfgang M. Schmitt](https://www.youtube.com/watch?v=SA2L0tiWyig) — Leuphana Universität Lüneburg, Utopie-Konferenz 2026 „Großzügigkeit, eine Utopie?“ (58 Min.). Bleisch über die dunklen Seiten der Großzügigkeit, Simone Weils Aufmerksamkeit und den geschrumpften Vertrauensvorschuss.
 - [Wir müssen uns von anderen unabhängig machen: Barbara Bleisch über die Mitte des Lebens](https://www.youtube.com/watch?v=9t9t1V5EuvI) — FAZ, November 2024 (37 Min.). Die Lebensmitte als philosophisches Niemandsland zwischen Kindheit und Alter.
 - [Barbara Bleisch über die Mitte des Lebens und den Wert von Philosophie](https://www.youtube.com/watch?v=d_6Lz4wz-PM) — Hotel Matze, August 2024 (2 Std. 30 Min.). Das lange, persönliche Gespräch über die Lebensmitte, die Sternstunde und wozu Philosophie taugt.
@@ -80,6 +85,8 @@ raetsel: "Zwei Stühle, ein Licht, eine Frage. Die Antwort darf warten."
 3. **Großzügigkeit beginnt, wo die Gerechtigkeit endet.** Großzügig ist, wer mehr tut, als die Gerechtigkeit verlangt: auf ein Patent verzichten, das einem zustünde; eine Position gelten lassen, die man nicht teilt. Wie jede aristotelische Tugend hat sie ihr Maß zwischen Geiz und Verschwendung, und auch die epistemische Großzügigkeit kennt ihre Grenze, etwa bei Verschwörungserzählungen. Ihre reinste Form ist, mit Simone Weil, die Aufmerksamkeit.
 4. **Die Lebensmitte ist eine Freiheit.** Über Kindheit und Alter haben Philosophen viel geschrieben, über die Mitte wenig. Bleisch liest sie als die Jahre, in denen viele große Entscheidungen getroffen sind und die existenziellen Fragen mit neuer Dringlichkeit wiederkehren. Wer sich ihnen stellt, kann in die freiesten Jahre seines Erwachsenenlebens gehen.
 5. **Vertrauen braucht einen Vorschuss.** In der vermessenen Gesellschaft wird jeder vorab durchleuchtet, etwa bei jeder Kreditprüfung. Der Raum für den Satz „Wir trauen ihr das zu“ schrumpft. Großzügigkeit heißt auch, Vertrauen zu geben, bevor es sich beweisen lässt, gerade Kindern gegenüber.
+6. **Bedauern gehört zu einem vollen Leben.** Bereuen kann man, was falsch war; bedauern heißt nur, dass nicht alles Platz hatte ([▶ 26:01](https://www.youtube.com/watch?v=pwHClVrcliY&t=1561)). Heute schon auszurechnen, was man am Ende bedauern wird, geht für sie nicht, denn jede Entscheidung verändert den, der sie trifft ([▶ 19:05](https://www.youtube.com/watch?v=pwHClVrcliY&t=1145)). Besser fragt man, welcher Mensch man gewesen sein möchte.
+7. **Der faire Beitrag gilt auch ohne sichtbare Wirkung.** Niemand hört auf, Steuern zu zahlen, weil die eigenen den Braten nicht fett machen. Dasselbe sagt sie vom Klima: Es geht um den Anteil, den man nach seinen Möglichkeiten leisten kann ([▶ 51:03](https://www.youtube.com/watch?v=pwHClVrcliY&t=3063)).
 
 ---
 
@@ -122,6 +129,7 @@ Der Historiker findet in Nachlassakten das Tauschgeschäft, das Bleisch als Mode
 
 ## Gedankenwelten-Notes
 
+- [[Denker/Barbara Bleisch — Welcher Mensch moechte ich gewesen sein|Barbara Bleisch — Welcher Mensch möchte ich gewesen sein?]] — im Podcast *Rebellisch Gesund* (Juli 2026); die Lebensmitte, der Nachruf in lauter Adjektiven, das Bedauern als Begleitmelodie und ein Rat in zwei Wörtern
 - [[Geistesblitz/Sina Haghiri — Nachsicht|Sina Haghiri — Was ist Nachsicht?]] — als Gastgeberin von *Zimmer 42* (15.12.2026); erzählt vom nachsichtigen Vater, der einmal „blöde Kuh“ hätte sagen sollen, und bringt Kants krummes Holz mit
 - [[Denker/Ruediger Safranski — Wie bleiben wir menschlich|Rüdiger Safranski — Wie bleiben wir menschlich?]] — ihre letzte Sternstunde Philosophie (13.12.2026); hält Safranski entgegen, dass man auch die anderen zum Denken braucht, und fragt zweimal nach der Mitmenschlichkeit
 - [[Harald Welzer und Barbara Bleisch — Grosszuegigkeit und Gegenwaertigkeit|Harald Welzer und Barbara Bleisch — Großzügigkeit und Gegenwärtigkeit]] — Gastgeberin, Leuphana 2026; hält Welzer ihre Definition vor und zieht die Grenze: Wo ein Recht besteht, hat Großzügigkeit nichts zu suchen

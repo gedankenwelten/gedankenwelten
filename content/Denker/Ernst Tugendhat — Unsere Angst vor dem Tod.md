@@ -207,6 +207,10 @@ Dann loslassen.
 
 ## Verbindungen
 
+### → [[Denker/Barbara Bleisch — Welcher Mensch moechte ich gewesen sein#Anhalten, wo alle rennen|Barbara Bleisch — Welcher Mensch möchte ich gewesen sein?]]
+
+Tugendhats Ernst kommt mit der Nähe des Todes. Bleisch sucht dasselbe Anhalten in der Mitte des Lebens. Einen Infarkt braucht es dafür nicht, die ersten Zipperlein und die alt werdenden Eltern bringen einen auch dazu.
+
 ### → [[Walther Ziegler — Heidegger in 60 Minuten]]
 
 Heidegger war Tugendhats Lehrer, und hier zeigt sich, wo der Schüler sich löst. Heidegger schiebt den Satz „Der Tod kommt gewiss, aber vorläufig noch nicht" dem verdrängenden *Man* zu und verlangt das Vorlaufen in den Tod. Tugendhat hält genau diese Gelassenheit gegenüber dem „Irgendwann" für den Normalfall. Und die Angst, die Heidegger meint, die Angst vor dem Nichts, ersetzt er durch die biologische Hypothese: Gefürchtet wird das Bald, das einen Gegenstand hat — nach Heideggers eigener Unterscheidung wäre das Furcht.

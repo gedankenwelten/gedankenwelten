@@ -309,6 +309,10 @@ Und noch etwas gehört dazu. Viele fühlen sich übersehen und wählen trotzdem 
 
 ## Verbindungen
 
+### → [[Denker/Barbara Bleisch — Welcher Mensch moechte ich gewesen sein#Ein Nachruf ohne Berufsbezeichnung|Barbara Bleisch — Welcher Mensch möchte ich gewesen sein?]]
+
+Derselbe Podcast, acht Wochen vorher. Bleisch fragt, was im Nachruf stünde, Mangelsdorf, ob es heute jemand merkt, wenn du fehlst.
+
 ### → [[Gerald Huether — Lebendigkeit und das Ende der Hierarchien]]
 
 Der Kuchen, der nicht erfolgreich sein, aber gelingen kann, ist Hüthers Bild. Beide setzen Lebendigkeit gegen bloßes Funktionieren. Hüther sucht die Ursache in früh gelernten Lösungen und in Hierarchien, die aus Menschen Objekte machen, Mangelsdorf am Ende auch in der Ungleichbehandlung.

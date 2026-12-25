@@ -350,6 +350,10 @@ Trifft er Kant? Zur Hälfte. Wenn Menschen etwas gebieten, *„was an sich böse
 
 ## Verbindungen
 
+### → [[Denker/Barbara Bleisch — Welcher Mensch moechte ich gewesen sein#Betreutes Denken|Barbara Bleisch — Welcher Mensch möchte ich gewesen sein?]]
+
+Bleisch leiht sich Faulheit, Feigheit und das Hausvieh und nennt als neuen Vormund einen „Technokapitalismus“, der daran verdient, dass wir uns das Denken abnehmen lassen.
+
 ### → [[Adorno und Becker — Erziehung zur Muendigkeit#Die Gegenstimme: Susan Neiman|Adorno und Becker — Erziehung zur Mündigkeit]]
 Adorno und der Bildungspolitiker Hellmut Becker beginnen 1969 bei Kants Definition und fragen, was Schule und Beruf dazu beitragen, dass der Mut fehlt. In derselben Note widerspricht die Philosophin Susan Neiman: Der Aufsatz sei zu einem „liberalen Mantra“ geworden, weil kaum jemand bis zu den Vormündern und ihrem „Hausvieh“ weiterlese.
 

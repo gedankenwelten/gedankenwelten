@@ -6,6 +6,15 @@ tags:
   - links
 ---
 
+## Barbara Bleisch — Welcher Mensch möchte ich gewesen sein? (2026)
+
+| | |
+|---|---|
+| **Gespräch / Podcast** | [Welcher Mensch möchte ich gewesen sein? Mit Philosophin Barbara Bleisch!](https://www.youtube.com/watch?v=pwHClVrcliY) (*Rebellisch Gesund*, detoxRebels, Folge 171, 14.07.2026, 68 Min.) |
+| **Notiz** | [[Denker/Barbara Bleisch — Welcher Mensch moechte ich gewesen sein]] |
+| **DenkerVita** | [[DenkerVita/Barbara Bleisch]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Bleisch_Lebensmitte_pwHClVrcliY_Transkript.txt` (genauer: `Bleisch_Lebensmitte_Podcast_whisper.vtt`) |
+
 ## Anwar Shaikh — Die Wirtschaft, die es nicht gibt (2020)
 
 | | |

@@ -263,6 +263,10 @@ Ein eigenes Panorama trägt der Bestand noch nicht. Es fehlt die Stimme derer, u
 
 ## Verbindungen
 
+### → [[Denker/Barbara Bleisch — Welcher Mensch moechte ich gewesen sein#Betreutes Denken|Barbara Bleisch — Welcher Mensch möchte ich gewesen sein?]]
+
+Bleisch erklärt die Lust, für sich denken zu lassen, mit Kant auch aus der Faulheit. Anderl hält das für einen Fehlschluss, allenfalls Denkfaulheit lässt sie gelten. Zum Anhalten raten beide.
+
 ### → [[Geistesblitz/Daniel Jung — KI hilft, KI hindert#Was das Handy misst|Daniel Jung — KI hilft, KI hindert]]
 
 Der Mathematik-Erklärer Daniel Jung teilt ihr „Lernen braucht Widerstand“ und setzt gegen die Plattformen auf die Aufklärung des Einzelnen, vom Azubikurs bis zum Elternführerschein. Ihr Einwand gegen den Fußabdruck-Rechner trifft genau diese Reihenfolge.
