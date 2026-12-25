@@ -24,6 +24,8 @@ stimme:
     umfang: "ganz"
     am: 2026-12-23
     geliehen: "mit der Szene beginnen statt mit der These, der konkrete Gegenstand als Beweis, kurze Sätze"
+wiedervorlage: 2027-06-05
+wiedervorlage-frage: "Was hat TikTok der EU-Kommission bis Ende Mai 2027 zu seiner süchtig machenden Gestaltung zugesagt?"
 ---
 
 # ARTE — Im Sog der Sucht-Maschine

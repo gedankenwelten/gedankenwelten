@@ -20,6 +20,8 @@ aliases:
 description: "Großbritannien war „ein paar Jahre früher dran“, sagt Annette Dittert: ein Gespräch über Politik als Nebel, einen Mord, der zum Vehikel wird, und eine Mitte, die sich selbst zerstört."
 aktualisiert: 23.12.2026
 raetsel: "Post für ein Land, das seit zehn Jahren mit sich selbst redet."
+wiedervorlage: 2027-04-05
+wiedervorlage-frage: "Was ergab der erste Teil der Chalk-Untersuchung im Fall Nowak, der bis März 2027 vorliegen soll?"
 ---
 
 # Annette Dittert — Dear Britain: Ein paar Jahre früher dran

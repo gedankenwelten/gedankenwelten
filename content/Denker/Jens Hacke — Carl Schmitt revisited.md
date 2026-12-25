@@ -328,6 +328,10 @@ Ladwig fällt eine Folge von Schmitts Formel auf: Streit zwischen demokratischen
 
 Wie der „unparteiische Dritte“, den Schmitt für unmöglich hielt, von innen aussieht, erzählt Susanne Baer nach zwölf Jahren im Bundesverfassungsgericht. Ihr Bild dafür ist der Sicherheitsgurt; am Steuer sitze das Gericht nicht.
 
+### → [[Zeitgeist/Jens Bisky — Wie die Weimarer Republik zerstoert wurde#„Mit Gewalt hätte man sie niederwerfen müssen“|Jens Bisky — Wie die Weimarer Republik zerstört wurde]]
+
+Bisky erzählt, wie 1934 ein früherer Minister der Republik bereut, dass man keine Gewalt gebraucht hat, und hält dagegen: Liberal sei, wer sich weigert, Ausnahmezustände zu akzeptieren. Mit Schmitt verbinden wir den Satz, nicht er.
+
 ---
 
 ## Weiterdenken

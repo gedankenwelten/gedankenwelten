@@ -268,3 +268,7 @@ Der Historiker Wolfgang Niess erzählt den Hitlerputsch, den die Regensburger Au
 ### → [[Zeitgeist/Goetz Aly — Ist die AfD die neue NSDAP|Götz Aly — Ist die AfD die neue NSDAP?]]
 
 Fünf Monate später führt Aly aus, was er hier andeutet, zieht einzelne Vergleiche und rät, Auftritte wie den mit Uwe Steimle in Dessau-Roßlau öffentlich zu skandalisieren. Ruchs Befund über die Skandale der frühen NSDAP lässt daran zweifeln.
+
+### → [[Zeitgeist/Jens Bisky — Wie die Weimarer Republik zerstoert wurde#Die Entrüstung findet am Nachmittag statt|Jens Bisky — Wie die Weimarer Republik zerstört wurde]]
+
+Der Tag nach Ruchs „Machtschock“, erzählt aus der Redaktion einer liberalen Zeitung: Bisky beschreibt, wie dort nach der Wahl von 1930 das Einknicken begann.

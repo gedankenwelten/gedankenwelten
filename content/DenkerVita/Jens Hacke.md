@@ -71,6 +71,7 @@ Hacke forscht über den Liberalismus und verteidigt im Vortrag die liberale Demo
 - [[DenkerVita/Carl Schmitt|Carl Schmitt]] — Der Gegner, an dem er prüft, was der Liberalismus aushält.
 - [[DenkerVita/Herfried Münkler|Herfried Münkler]] — Bei ihm lernte und lehrte er an der Humboldt-Universität; gemeinsam gaben sie zwei Bände über politische Mythen und Bilder heraus.
 - [[DenkerVita/Heinz Bude|Heinz Bude]] — In Hamburg richteten sie zusammen zwei Tagungen über das Denken der Zwischenkriegszeit aus.
+- [[DenkerVita/Jens Bisky|Jens Bisky]] — Hacke forscht über die Liberalen der Zwischenkriegszeit, Bisky erzählt, wie sie den Kampf um die Republik verloren. Beide arbeiteten, zu verschiedenen Zeiten, am Hamburger Institut für Sozialforschung.
 
 ## Gedankenwelten-Notes
 

@@ -22,6 +22,8 @@ aliases:
   - Vertrauen, das auch noch?
   - Vertrauen und Fortschritt
   - Utopie-Konferenz 2024 Vertrauen
+wiedervorlage: 2027-07-05
+wiedervorlage-frage: "Was sagt der Bericht der Corona-Enquete, der bis Ende Juni 2027 vorliegen soll?"
 ---
 
 # Maja Göpel und Jagoda Marinić — Vertrauen, utopisch?

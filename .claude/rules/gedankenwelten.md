@@ -434,6 +434,17 @@ Das Datum ist der Tag, an dem man es wissen kann, also ein paar Tage nach dem Er
 `/moin`. Nachgesehen wird an der Quelle, das Ergebnis kommt in „Was seither geschah“, und die Felder verschwinden oder bekommen das
 nächste Datum. Kein `aktualisiert:`-Bump für das bloße Eintragen. **Nicht** für Unbestimmtes („in den nächsten Jahren“) und nicht,
 wo schon eine Spur das Thema verfolgt; dort steht der Termin in der Spur.
+**„Damals und heute“, wenn der Tag da war** (seit 25.12.2026, Andreas' Ja). Ganz oben in „Was seither geschah“ stehen dann zwei
+Sätze, mehr nicht, erst die Erwartung, dann das Ergebnis:
+
+```markdown
+> [!note] Damals und heute
+> **Damals (März 2026):** Koschi rechnet damit, dass Trump nach verlorenen Zwischenwahlen im März 2027 aufhört.
+> **Heute (April 2027):** Die Wahlen gingen verloren, Trump ist noch im Amt ([Quelle](https://…)).
+```
+
+„Damals“ trifft, was der Sprecher wirklich sagte, samt seiner Einschränkung; „Heute“ hat einen gelesenen Beleg. Kein Urteil, wer recht
+hatte. Fällt auf, was alle übersehen haben, kommt das als eigener Satz in den Abschnitt darunter.
 **Warum:** Eine Note, die vor einem Ereignis endet, wird danach still falsch oder halb. So kommt sie von selbst zurück, und man
 sieht, was man vorher dachte und was kam, ohne eine eigene Sammlung.
 

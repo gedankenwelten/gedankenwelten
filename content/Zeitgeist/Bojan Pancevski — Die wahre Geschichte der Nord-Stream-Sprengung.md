@@ -27,6 +27,8 @@ stimme:
     am: 2026-12-01
     geliehen: "Kühle Klarheit, der historische Abstand zum Ereignis, das Urteil ohne Erregung"
     quelle: angekuendigt
+wiedervorlage: 2027-07-05
+wiedervorlage-frage: "Gibt es im Hamburger Nord-Stream-Prozess gegen Serhii K. ein Urteil?"
 ---
 
 # Bojan Pancevski — Die wahre Geschichte der Nord-Stream-Sprengung

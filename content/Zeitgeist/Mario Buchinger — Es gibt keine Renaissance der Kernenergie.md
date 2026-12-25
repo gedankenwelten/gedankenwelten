@@ -18,6 +18,8 @@ aliases:
   - Buchinger Kernenergie
   - RestartThinking Kernenergie
   - Pinke Einhörner Kernenergie
+wiedervorlage: 2027-03-01
+wiedervorlage-frage: "Wie stimmte die Schweiz am 28. Februar 2027 über die Aufhebung des Neubauverbots für Kernkraftwerke ab?"
 ---
 
 # Mario Buchinger — Es gibt keine Renaissance der Kernenergie

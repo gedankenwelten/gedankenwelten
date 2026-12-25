@@ -148,6 +148,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Sabrina Bernd|Sabrina Bernd]]** — Zeitzeugin der queeren Szene Münchens seit 1973, engagiert im Forum Queeres Archiv; erzählt von der Freiheit vor AIDS und den Toten danach
 
+**[[DenkerVita/Jens Bisky|Jens Bisky]]** — Germanist und Journalist, lange Feuilleton der *Süddeutschen Zeitung*, seit 2021 am Hamburger Institut für Sozialforschung (*Mittelweg 36*, *Soziopolis*); erzählt in *Die Entscheidung*, wie die Weimarer Republik zerstört wurde
+
 **[[DenkerVita/Thomas Biebricher|Thomas Biebricher]]** — Politikwissenschaftler (Politische Theorie, Goethe-Universität Frankfurt), erforscht den Neoliberalismus und die Krise des Konservatismus zwischen Mitte und rechts außen
 
 **[[DenkerVita/Matthias Bäcker|Matthias Bäcker]]** — Verfassungsrechtler (Universität Mainz), Sicherheits- und Datenschutzrecht; hält die heimlichen „Schutzmaßnahmen“ des Verfassungsschutzes für offensichtlich verfassungswidrig: Ein Rechtsstaat greift offen und rechtsschutzfähig ein

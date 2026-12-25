@@ -17,6 +17,8 @@ tags:
 aliases:
   - PhoenixRunde Trump Xi
   - Trump Peking Gipfel 2026
+wiedervorlage: 2027-01-12
+wiedervorlage-frage: "Wurde die Handelsruhe zwischen den USA und China über den 10. Januar 2027 hinaus verlängert?"
 ---
 
 # PhoenixRunde — Machtpoker in Peking: Trump trifft Xi

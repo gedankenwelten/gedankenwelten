@@ -2300,3 +2300,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Andreas Speit
 **Status:** ✓ Vollanalyse → [[DenkerVita/Andreas Speit]]
+
+## Jens Bisky
+**Status:** ✓ Vollanalyse → [[DenkerVita/Jens Bisky]]

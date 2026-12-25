@@ -25,6 +25,8 @@ stimme:
     am: 2026-12-24
     geliehen: "Gerichtsreportage: Rede und Gegenrede sprechen lassen und trocken danebenlegen, was in den Akten steht"
     quelle: angekuendigt
+wiedervorlage: 2027-05-05
+wiedervorlage-frage: "Wer gewann die französische Präsidentschaftswahl im Frühjahr 2027, und durfte Marine Le Pen antreten?"
 ---
 
 # Joschka Fischer — Europa und die Polykrise

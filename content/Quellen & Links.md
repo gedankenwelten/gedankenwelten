@@ -6,6 +6,18 @@ tags:
   - links
 ---
 
+## Jens Bisky — Wie die Weimarer Republik zerstört wurde (2026)
+
+| | |
+|---|---|
+| **Vortrag** | [Wie hätte sich die Zerstörung der Weimarer Republik verhindern lassen?](https://www.youtube.com/watch?v=EUoQLGA4OdI) (Hannah-Arendt-Institut, HAIT-Forum mit dem Deutschen Hygiene-Museum Dresden, 08.12.2026, 33 Min., CC BY-SA 4.0) |
+| **Buch** | *Die Entscheidung. Deutschland 1929 bis 1934* (Rowohlt Berlin 2024), [Leseprobe](https://www.bpb.de/system/files/dokument_pdf/Bisky_Die_Entscheidung_Leseprobe_BPB.pdf) |
+| **Quellen von damals** | [Reichstagsprotokoll 18.10.1930](https://www.digitale-sammlungen.de/de/view/bsb00000128?page=200) · [Urteil im Hitler-Prozess 1924](https://www.historisches-lexikon-bayerns.de/images/9/97/Urteil_Hitler-Ludendorff-Prozess_1924.pdf) · [Rüstow 1929](https://www.ifz-muenchen.de/heftarchiv/1959_1.pdf) · [Kabinett Brüning 19.12.1930](https://aktenreichskanzlei.bundesarchiv.de/resources/pdf/bru-D206.pdf) |
+| **Forschung** | [Winkler 1986](https://www.wiko-berlin.de/fileadmin/Jahrbuchberichte/1985/1985_86_Winkler_Heinrich_August_Jahrbuchbericht.pdf) · [Bracher 1971](https://www.ifz-muenchen.de/heftarchiv/1971_2_1_bracher.pdf) · [Bursztyn u. a. 2020](https://doi.org/10.1257/aer.20171175) · [Valentim u. a. 2025](https://doi.org/10.1017/s0007123425100586) |
+| **Notiz** | [[Zeitgeist/Jens Bisky — Wie die Weimarer Republik zerstoert wurde]] |
+| **Vita** | [[DenkerVita/Jens Bisky]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Bisky_Weimar_Transkript.txt`, Ton `…_Whisper.vtt` |
+
 ## Andreas Speit — Autoritäre Rebellion (2026)
 
 | | |

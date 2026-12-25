@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*469 Notes — automatisch generiert · nach Thema sortiert*
+*470 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -162,6 +162,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/IT Mario - 40.000 Bundestagsreden analysiert|IT Mario — 40.000 Bundestagsreden analysiert: Welche Partei ist wirklich gefährlich?]] — Eine KI liest über 40.000 Bundestagsreden, ohne zu wissen, von welcher Partei sie stammen. Beim Vorwurf liegt das BSW knapp vor der AfD, beim Populismus führt die AfD deutlich.
 - [[Zeitgeist/Ivan Krastev — Wie zukunftsfaehig ist Europa|Ivan Krastev — Wie zukunftsfähig ist Europa?]] — „Nichts ist klar, aber alles ist möglich“: Die Welt erinnert Ivan Krastev an Bulgarien in den Neunzigern. Er fragt, was Europa trägt, wenn Hoffnung etwas anderes ist als Optimismus.
 - [[Zeitgeist/Jana Hensel und Heinz Bude — Die gekraenkte Gesellschaft|Jana Hensel und Heinz Bude — Die gekränkte Gesellschaft]] — Er sagt Kränkung, sie sagt Konflikt. Auf der Bühne der Schaubühne suchen Heinz Bude und Jana Hensel das Wort für das, was der Osten seit 1990 erfahren hat.
+- [[Zeitgeist/Jens Bisky — Wie die Weimarer Republik zerstoert wurde|Jens Bisky — Wie die Weimarer Republik zerstört wurde]] — Wie hätte sich das Ende von Weimar verhindern lassen? Jens Bisky sagt: Ich weiß es nicht. Er zählt sieben Dinge auf, mit denen rechnen musste, wer es versuchte.
 - [[Zeitgeist/Jens-Christian Wagner — Buchenwald und deutsche Erinnerung|Jens-Christian Wagner — Buchenwald und deutsche Erinnerung]] — Der Buchenwald-Direktor über Verbrechen vor der eigenen Haustür, die Mythen der Entlastung — und warum Geschichtsrevisionismus ein Angriff auf die Demokratie selbst ist.
 - [[Zeitgeist/Julie Pagis — Psychologie der charismatischen Kontrolle|Julie Pagis — Zwischen Politik und Sekte: Die Psychologie der Kontrolle]] — Charismatische Kontrolle braucht keine Religion. Die Soziologin Julie Pagis erzählt von einem „roten Propheten“, der eine maoistische Gruppe beherrschte, und davon, wie Selbstkritik zur Waffe wurde.
 - [[Zeitgeist/Jung und Naiv — 1 Jahr Kanzler Merz|Jung & Naiv — 1 Jahr Kanzler Merz]] — Ein Jahr Merz, gemessen an den eigenen Prognosen: Einer räumt seinen Irrtum ein, an Gaza zerbricht die Runde fast, und Ulrike Herrmann rechnet die Umverteilung nach oben vor.

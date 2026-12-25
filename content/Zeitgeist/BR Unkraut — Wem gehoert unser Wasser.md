@@ -17,6 +17,8 @@ tags:
 aliases:
   - Wem gehört unser Wasser
   - Konflikte um die Verteilung von Trinkwasser
+wiedervorlage: 2027-03-05
+wiedervorlage-frage: "Wie entschied das Landratsamt über die Tiefenwasser-Förderung, deren Erlaubnis Ende Februar 2027 endet?"
 ---
 
 # BR Unkraut — Wem gehört unser Wasser?

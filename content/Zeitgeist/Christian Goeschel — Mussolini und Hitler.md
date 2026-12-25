@@ -328,6 +328,10 @@ Gut zwei Wochen später stellt Günther einem anderen Gast die Frage, die an Goe
 
 Wer der Mann mit den Großräumen war. Hacke erzählt, wie fasziniert Schmitt in den Zwanzigern von Mussolini war, mehr und länger als zunächst von Hitler.
 
+### → [[Zeitgeist/Jens Bisky — Wie die Weimarer Republik zerstoert wurde#Die Gegner im eigenen Haus|Jens Bisky — Wie die Weimarer Republik zerstört wurde]]
+
+Bevor Hitler ernannt werden konnte, saßen die Gegner der Republik schon in ihren Ämtern. Bisky zählt sie auf, von der Reichswehr bis zu Hindenburg.
+
 ---
 
 ## Weiterdenken

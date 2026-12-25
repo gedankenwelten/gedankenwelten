@@ -158,6 +158,9 @@ Aly schreibt gegen das Schweigen der Familien über die eigenen Verwandten. Die 
 ### → [[DenkerVita/Gerhard Wiese|Gerhard Wiese]]
 Aly saß als Schüler in Bauers Vorträgen, Wiese schrieb in Bauers Verfahren die Anklage gegen Boger und Kaduk.
 
+### → [[DenkerVita/Jens Bisky|Jens Bisky]]
+Aly nennt den Streit um die Arbeitslosenversicherung von 1930 „Pipifax“. Bisky hält dagegen, für die Familien, um die es ging, sei er oft lebenswichtig gewesen; aufeinander beziehen sich die beiden nicht.
+
 ---
 
 ## Gedankenwelten-Notes

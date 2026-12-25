@@ -20,6 +20,8 @@ raetsel: "Die Kinder sind da. Die Kreide liegt bereit. Das Geld ist auf See."
 aliases:
   - Byanyima INET
   - Global Inequality is a Threat to Democracy
+wiedervorlage: 2027-08-05
+wiedervorlage-frage: "Steht der Text der UN-Steuerkonvention, der bis Juli 2027 fertig sein soll?"
 ---
 
 # Winnie Byanyima — Ungleichheit bedroht die Demokratie

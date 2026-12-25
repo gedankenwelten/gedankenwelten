@@ -294,3 +294,7 @@ Klüver baut auf der These auf, die Skenderovic hier angreift: Die rechten Ansic
 ### → [[ARTE — Habermas, Philosoph und Europaeer#Er kommt aus dem Auto zurück|ARTE — Habermas, Philosoph und Europäer]]
 
 Die Szene, aus der das Wort „linker Faschismus“ stammt: Hannover 1967, Habermas kommt aus dem Auto zurück. Die Buchfassung enthält einen Vorbehalt, und in Briefen rückte er von dem Wort ab; geblieben ist das Schlagwort.
+
+### → [[Zeitgeist/Jens Bisky — Wie die Weimarer Republik zerstoert wurde#Aus der Geschichte das Falsche lernen|Jens Bisky — Wie die Weimarer Republik zerstört wurde]]
+
+Bisky misstraut dem schnellen Vergleich mit 1933 ebenfalls und zeigt an einem Politiker von 1930, wie man mit einer Analogie danebenliegt.

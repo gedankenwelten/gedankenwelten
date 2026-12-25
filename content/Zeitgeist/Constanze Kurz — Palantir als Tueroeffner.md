@@ -16,6 +16,8 @@ tags:
 aliases:
   - Automatisierte Datenanalysen mit Palantir
   - Unverhältnismäßig, unkontrollierbar, riskant
+wiedervorlage: 2027-03-01
+wiedervorlage-frage: "Hat Großbritannien im Februar 2027 die Ausstiegsklausel im Palantir-Vertrag des NHS genutzt?"
 ---
 
 # Constanze Kurz — Palantir als Türöffner (re:publica Vienna)

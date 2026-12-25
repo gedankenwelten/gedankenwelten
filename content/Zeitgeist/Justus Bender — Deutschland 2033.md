@@ -329,6 +329,10 @@ Wie kann etwas fallen, ohne dass es jemand beim Picknick merkt? Der Sozialpsycho
 
 Was Bender für 2033 erfindet, lässt sich in Sachsen-Anhalt seit dem 8. Dezember 2026 an einer wirklichen Regierung prüfen. Die Spur sucht an denselben unscheinbaren Orten, bei Erlassen, Stellen und Weisungen, und hat vorher aufgeschrieben, was als Eingriff zählt. Nach den ersten fünf Tagen fand sie wenig, das diese Schwelle erreicht. Sie hält auch das Ergebnis offen, das in Benders Erzählung nicht vorkommt: eine AfD, die unspektakulär und nach Recht und Gesetz regiert.
 
+### → [[Zeitgeist/Jens Bisky — Wie die Weimarer Republik zerstoert wurde#Aus der Geschichte das Falsche lernen|Jens Bisky — Wie die Weimarer Republik zerstört wurde]]
+
+Brüning warnte 1930 vor den „falschen Methoden“, mit denen man früher die Sozialdemokraten bekämpft hatte. Bisky zeigt denselben Fehlschluss bei einem anderen Konservativen der Zeit.
+
 ---
 
 ## Weiterdenken

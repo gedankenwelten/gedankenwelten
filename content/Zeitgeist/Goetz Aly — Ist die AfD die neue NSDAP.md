@@ -342,6 +342,10 @@ Einen Tag vor dieser Folge stritten Albrecht von Lucke und Jenny Günther bei *E
 
 Auch der Journalist Justus Bender mahnt mit dem Streit um die Arbeitslosenversicherung von 1930. Jenny Günther antwortet ihm, solche Details seien „das reale Leben für Menschen“. Wer entscheidet, was eine Kleinigkeit ist, fragen wir von dort aus auch hier.
 
+### → [[Zeitgeist/Jens Bisky — Wie die Weimarer Republik zerstoert wurde#Eine Partei anderen Typs|Jens Bisky — Wie die Weimarer Republik zerstört wurde]]
+
+Bisky zieht dieselbe Grenze zwischen AfD und NSDAP und fragt dann, womit rechnen musste, wer die Republik verteidigte. Wo Aly die Mitte anklagt, zählt er auf, was gegen sie stand.
+
 ---
 
 ## Weiterdenken

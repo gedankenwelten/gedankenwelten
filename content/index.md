@@ -28,6 +28,10 @@ Die Gedankenwelten (luc)
 >
 > Ein Verfassungsgericht hat keine Polizei und keinen Geldbeutel. Es lebt davon, dass man ihm folgt. Susanne Baer saß zwölf Jahre darin und nennt es einen Sicherheitsgurt.
 
+> **25.12.** — [[Zeitgeist/Jens Bisky — Wie die Weimarer Republik zerstoert wurde|Jens Bisky — Wie die Weimarer Republik zerstört wurde]]
+>
+> Wie hätte sich das Ende von Weimar verhindern lassen? Jens Bisky sagt: Ich weiß es nicht. Er zählt sieben Dinge auf, mit denen rechnen musste, wer es versuchte.
+
 > **25.12.** — [[Zeitgeist/Lacina Kone — Afrikas digitale Souveraenitaet|Lacina Koné — Afrikas digitale Souveränität]]
 >
 > Digitale Souveränität ist das Recht, die Systeme zu gestalten, die uns gestalten. Lacina Koné baut dafür an Afrikas digitalem Markt und fragt Europa, ob es mitbauen will.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Wer sich beim Boden mehr nimmt, nimmt es dem Nachbarn weg. Der Soziologe Tilman Reitz fragt, warum sich an Eigentum so wenig ändern lässt, und wo die Zwänge aufhören und die Macht beginnt.
 
-> **25.12.** — [[Zeitgeist/Koerber-Stiftung — Wenn Debatten nach rechts kippen|Körber-Stiftung — Wenn Debatten nach rechts kippen]]
->
-> Mehr als die Hälfte der Befragten in Europa hat ein enges Bild davon, wer dazugehört. Je lauter es geweckt wird, desto öfter wird danach gewählt. Ein Abend darüber, wer weckt.
-
-> → *53 weitere in* [[Zeitgeist]]
+> → *54 weitere in* [[Zeitgeist]]
 
 ### Denker
 

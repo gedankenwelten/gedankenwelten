@@ -22,6 +22,8 @@ stimme:
     umfang: "ganz"
     am: 2026-12-22
     geliehen: "die Gerichtsreporterin, die beide Seiten ausreden lässt und das Urteil in den kleinen Szenen findet"
+wiedervorlage: 2027-11-05
+wiedervorlage-frage: "Kam die vom Bundesrat gewollte Arbeitsgruppe zum AfD-Verbotsverfahren trotz des Neins von Merz zustande, und was empfahl sie bis zum 1. November 2027?"
 ---
 
 # Albrecht von Lucke und Jenny Günther — Verbieten oder eintreten?
@@ -261,6 +263,10 @@ Luckes „Du schaltest einen Konkurrenten aus“ hat eine Vorgeschichte. Carl Sc
 ### → [[Zeitgeist/Susanne Baer und Robert Misik — Rote Linien#Das Signal und die blöde Aufgabe|Susanne Baer und Robert Misik — Rote Linien]]
 
 Lucke fürchtet, nach dem Prüfauftrag lehnten sich alle zurück. Susanne Baer, zwölf Jahre Richterin in Karlsruhe, sorgt sich um das Umgekehrte: Dass niemand einen Antrag stellt, entmutige die, die sich engagieren.
+
+### → [[Zeitgeist/Jens Bisky — Wie die Weimarer Republik zerstoert wurde#„Mit Gewalt hätte man sie niederwerfen müssen“|Jens Bisky — Wie die Weimarer Republik zerstört wurde]]
+
+Günthers Frage stellte 1931 schon Erich Mühsam: Was geschieht, wenn es so weit ist? Bisky nennt sie die richtige Frage und Mühsams Antwort eine Illusion.
 
 ---
 

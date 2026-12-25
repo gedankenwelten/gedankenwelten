@@ -21,6 +21,8 @@ stimme:
     umfang: "ganz"
     am: 2026-11-21
     geliehen: "kurze, klare Sätze; Behauptung und Beleg auseinanderhalten, auch beim Experten"
+wiedervorlage: 2027-05-15
+wiedervorlage-frage: "Ist der Gipfel von Shenzhen nach sechs Monaten die Fußnote, die Keupp vorhersagte?"
 ---
 
 # Viel Symbolik, wenig Substanz — Marcus Keupp über Shenzhen

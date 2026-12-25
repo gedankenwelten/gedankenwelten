@@ -105,6 +105,7 @@ Eine Parteinähe belegen die Quellen nicht. Erkennbar ist eine Haltung, und die 
 - [[DenkerVita/Marcus Keupp|Marcus Keupp]] — Beide stellen eine Ordnung der Gleichen gegen die Aufteilung der Welt in Einflusssphären. Beim Verhältnis von Bild und Macht widersprechen sie sich: Keupp will Symbolik von Substanz trennen, Goeschel zeigt an der Achse, dass die Inszenierung selbst Substanz war, so unsere Gegenüberstellung.
 - [[DenkerVita/Iason Chandrinos|Iason Chandrinos]] — Den italienischen Angriff auf Griechenland am 28. Oktober 1940 erzählen beide von zwei Seiten: Chandrinos als Ochi-Tag, Goeschel als gescheiterten „Parallelkrieg“, nach dem sich das Verhältnis zu Hitler umkehrte.
 - [[DenkerVita/Damir Skenderovic|Damir Skenderovic]] — Beide wenden sich gegen den losen Gebrauch des Faschismus-Begriffs: Skenderovic spricht bei den Fratelli d'Italia von einem Prozess der Faschisierung, Goeschel vergleicht, ohne gleichzusetzen, und will Melonis Innenpolitik nicht kommentieren. Die Gegenüberstellung ist unsere.
+- [[DenkerVita/Jens Bisky|Jens Bisky]] — Beide vergleichen, ohne gleichzusetzen. Goeschel schaut auf die Bühne der Diktatoren, Bisky auf die, die abends davon in der Zeitung lasen.
 
 ---
 
