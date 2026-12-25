@@ -6,6 +6,17 @@ tags:
   - links
 ---
 
+## Cornelia Mooslechner-Brüll — Das Tier, das versprechen darf (2026)
+
+| | |
+|---|---|
+| **Podcast / Video** | [Das Tier, das versprechen darf – Nietzsche und das Versprechen](https://www.youtube.com/watch?v=J4BRle9Li38) (Philo Pod, PHILOSKOP, 17.12.2026, 35 Min.) |
+| **Werktext** | Nietzsche: [*Zur Genealogie der Moral* II 1–3](http://www.nietzschesource.org/eKGWB/GM-II-1) · Hannah Arendt: *Vita activa*, § 33 |
+| **Kommentar** | [Sommer 2019](https://digi.ub.uni-heidelberg.de/diglitData/pdfOrig/nietzsche_kom5_2.pdf) · [Lemm 2006](https://doi.org/10.4067/s0718-090x2006000200009) |
+| **Notiz** | [[Denker/Cornelia Mooslechner-Bruell — Das Tier, das versprechen darf]] |
+| **Vita** | [[DenkerVita/Cornelia Mooslechner-Bruell]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Mooslechner_Nietzsche_Versprechen_Transkript.txt` |
+
 ## Renate Aris — „Wir hatten keine Kindheit“ (2026)
 
 | | |

@@ -136,6 +136,7 @@ In der Sowjetischen Besatzungszone und der DDR überwog bis in die 1980er Jahre 
 
 ## Gedankenwelten-Notes
 
+- [[Denker/Cornelia Mooslechner-Bruell — Das Tier, das versprechen darf|Cornelia Mooslechner-Brüll — Das Tier, das versprechen darf]] — Mooslechner-Brüll liest den Anfang der zweiten Abhandlung der *Genealogie*: Vergessen als Kraft, das Gedächtnis des Willens und der Mensch, der versprechen darf, mit drei Einwänden
 - [[Walther Ziegler — Nietzsche in 60 Minuten]] — Ziegler liest Nietzsche als Lehrer der Selbstentfaltung, von den neuen Götzen bis zum spielenden Kind; wir haben seine Zitate im Werk nachgeschlagen und vermerkt, was aus dem Nachlass stammt und wo der Satz härter weitergeht
 - [[Dominik Finkelde — Nietzsche Ueber Wahrheit und Luege|Dominik Finkelde — Nietzsche: Über Wahrheit und Lüge]] — Finkelde liest die frühe Schrift über Wahrheit und Metapher als den Punkt, an dem die Moderne beginnt, der eigenen Vernunft zu misstrauen
 

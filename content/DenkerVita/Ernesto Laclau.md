@@ -93,6 +93,7 @@ Er war nie ein Kommunist, sondern intellectual leftist, der radikale demokratisc
 
 ## Verbindungen zu anderen Denkern
 
+- [[DenkerVita/Cornelia Mooslechner-Bruell|Cornelia Mooslechner-Brüll]] — Sie war im Herbst 2007 bei ihm an der Northwestern University und trug seine Theorie später nach Wien, in Seminare und in unsere Laclau-Note. Ihre Dissertation nennt kollektive Identität schon im Titel einen „Mangel“.
 - [[Denker/Chantal Mouffe — Das Politische und die Politik|Chantal Mouffe]] (Note, keine DenkerVita) — Seine Partnerin und Ko-Autorin von *Hegemonie und radikale Demokratie* (1985). Laclau zerlegt die Sprache des Politischen, Signifikant, Leerstelle, Repräsentation; Mouffe zieht daraus die demokratische Folgerung, den Agonismus, in dem Gegner einander bekämpfen, ohne einander vernichten zu wollen. Zwei Hälften eines Projekts.
 - [[DenkerVita/Kolja Moeller|Kolja Möller]] — Laclau steht in Kolja Möllers Reader *Populismus* (Suhrkamp 2022); beide lesen den Populismus als Form des Politischen, nicht als bloße Entgleisung. Die Verbindung ziehen wir, dass Möller auf Laclau aufbaut, sagen seine Texte nicht.
 - [[DenkerVita/Herfried Münkler]] — Beide gehen von Gramsci aus, und beide sagen, dass es „das Volk" vor seiner Führung nicht gibt. Münkler folgert daraus Misstrauen: Wer Volk sagt, meint Führung. Laclau folgert den Kampf um das Wort. Münkler erzählt zudem, wie die Neue Rechte Gramsci gründlicher las als die Linke der Achtziger, für die Laclau und Mouffe stehen; aus Laclaus Sicht überlässt Münklers Rückzug das Wort denen, die es besetzen.

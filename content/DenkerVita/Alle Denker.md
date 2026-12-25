@@ -264,6 +264,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Clara Mattei|Clara Mattei]]** — Ökonomin; Austerität als Kern des Kapitalismus, Liberalismus-Faschismus-Konvergenz, *The Capital Order*
 
+**[[DenkerVita/Cornelia Mooslechner-Bruell|Cornelia Mooslechner-Brüll]]** — österreichische Politikwissenschaftlerin und philosophische Praktikerin (PHILOSKOP, Baden bei Wien); von der radikalen Demokratietheorie zur Philosophie für den Alltag; *Radikale Freiheit*
+
 **[[DenkerVita/Constanze Kurz|Constanze Kurz]]** — Informatikerin, CCC-Sprecherin, netzpolitik.org-Redakteurin; Technologiekritik, Datenschutz, Überwachung durch Polizei-Software wie Palantir; Vortragende zu Grundrechten im digitalen Zeitalter, technische Sachverständige vor Bundesverfassungsgericht; Theodor-Heuss-Medaille 2013
 
 **[[DenkerVita/Cordula Tutt|Cordula Tutt]]** — Wirtschaftsjournalistin, Autorin (WiWo Hauptstadtbüro Berlin); Expertise: Strukturreformen durch Effizienz (nicht Kürzung), Rentensysteme, Gesundheitsökonomie, Steuergerechtigkeit; Autorin *Das große Schrumpfen* (2007); Kernerkenntnis: Zielgenauigkeit in Sozialsystemen schützt echte Arme besser als Gießkannenprinzip

@@ -53,7 +53,7 @@ Schluss-Audit: „Was verrät hier noch die Maschine?" — genau das nachschleif
 - Marquardt, Zeit: „Du hast keine Zeit. Du bist welche." · Luc
 - Misstrauensgemeinschaften: „Geld, das würden sie dir leihen. Glauben — nein." · Luc
 - Glück des Schmieds: „Jeder schmiedet sein Glück. Wer aber besaß die Kohle?" · Brecht
-- Sokotra: „Drachenblutbäume. In der Höhle ein Alter, der nichts mehr vermisst." · Bashō
+- Sokotra: „Wer hierher will, fragt die Kinder. Wer bleiben will, fragt den Regen." (seit 25.12.2026; der alte Satz „In der Höhle ein Alter, der nichts mehr vermisst" war schön und falsch: Abdullah hat neun seiner fünfzehn Kinder verloren. Ein Wandspruch darf verdichten, aber nicht verklären.)
 - Kafka (Vita): „Am Tag zählte er fremde Unfälle. Nachts schrieb er seinen eigenen." · Pessoa
 
 ## Wo die Sätze liegen

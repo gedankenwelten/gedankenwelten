@@ -331,6 +331,7 @@ Ziegler kennt das von sich: Nach acht Stunden Arbeit kommt am Abend kein kreativ
 
 ## Verbindungen
 
+- [[Denker/Cornelia Mooslechner-Bruell — Das Tier, das versprechen darf|Cornelia Mooslechner-Brüll — Das Tier, das versprechen darf]] — Dasselbe Buch, ein paar Seiten früher: Bevor Nietzsche das schlechte Gewissen erklärt, fragt er, wie ein vergessliches Tier überhaupt versprechen lernte. Dort heißt Gewissen noch der Stolz dessen, der für sich gutsagen darf.
 - [[Walther Ziegler — Adorno in 60 Minuten]] — Ziegler stellt Adorno selbst „in die Tradition Nietzsches“: Wo Gott tot ist, entsteht eine Leere, und neue Götzen füllen sie. Im Adorno-Vortrag ist es die Kulturindustrie, hier sind es Nation, Partei und Markt.
 - [[Walther Ziegler — Schopenhauer in 60 Minuten]] — Nietzsche begann als Leser Schopenhauers und wandte sich gegen ihn. In der Notiz zum Willen, der Schmerz in Vorteil verwandelt, nennt er „eine Philosophie, welche die Verneinung des Willens lehrt“, eine „Lehre der Herunterbringung“. Ziegler streift den Bruch beim Asketen, der nicht der Übermensch ist.
 - [[Dominik Finkelde — Nietzsche Ueber Wahrheit und Luege]] — Finkelde liest Nietzsches Frühtext über Wahrheit und Lüge als Ausgangspunkt des Poststrukturalismus: Wahrheit als erstarrte Metapher, Sprache als Sozialvertrag, die doppelte Übertragung vom Reiz zum Bild zum Laut. Ein Teil Nietzsches, den Ziegler nicht berührt.

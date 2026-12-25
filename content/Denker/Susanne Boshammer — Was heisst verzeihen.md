@@ -323,6 +323,9 @@ Die Grenze zeigt sich dort, wo „unversöhnt“ kippt. Soldaten, die im Krieg g
 
 ## Verbindungen
 
+### → [[Denker/Cornelia Mooslechner-Bruell — Das Tier, das versprechen darf|Cornelia Mooslechner-Brüll — Das Tier, das versprechen darf]]
+Die andere Hälfte von Hannah Arendts Paar: Mooslechner-Brüll liest mit Nietzsche und Arendt, was ein Versprechen ist, und verweist für den Fall, dass es bricht, auf das Verzeihen. Bei Nietzsche ist Vergessen eine Kraft, bei Boshammer gerade noch kein Verzeihen.
+
 ### → [[Geistesblitz/Sina Haghiri — Nachsicht|Sina Haghiri — Was ist Nachsicht?]]
 Bei Boshammer drückt Nachsicht ein Auge zu, und erst das Verzeihen schaut hin. Der Psychotherapeut Sina Haghiri widerspricht dem Wortgebrauch: Seine Nachsicht duldet nichts, sie sucht nur nach einer zweiten Erklärung für das, was der andere getan hat.
 

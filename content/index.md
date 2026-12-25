@@ -64,11 +64,11 @@ Die Gedankenwelten (luc)
 >
 > Ein Junge, den die anderen auf dem Schulhof schlecht verstehen, macht aus der Verständigung eine Philosophie. Der ARTE-Film über Jürgen Habermas, und die Stimmen, die ihm fehlen.
 
-> **24.12.** — [[Denker/Dominik Finkelde — Lacan, Das Unbewusste ist Baltimore am fruehen Morgen|Dominik Finkelde — Lacan: Das Unbewusste ist Baltimore am frühen Morgen]]
+> **25.12.** — [[Denker/Cornelia Mooslechner-Bruell — Das Tier, das versprechen darf|Cornelia Mooslechner-Brüll — Das Tier, das versprechen darf]]
 >
-> Ein Fenster, Neonlicht, Verkehr. Lacan sieht hinaus und findet draußen, was wir innen suchen. Dominik Finkelde erklärt, wie das Unbewusste auf die Straße kam.
+> Am Dienstag sagt sich leicht zu, was am Samstag schwerfällt. Cornelia Mooslechner-Brüll liest Nietzsche: Vergessen ist eine Kraft, Versprechen eine Kunst, und beide brauchen einander.
 
-> → *25 weitere in* [[Denker]]
+> → *26 weitere in* [[Denker]]
 
 ### Geistesblitz
 

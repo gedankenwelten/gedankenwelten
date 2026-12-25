@@ -269,6 +269,9 @@ Haghiri entgeht dem, wenn man hört, wie er auf Bleischs Postkarte antwortet, au
 
 ## Verbindungen
 
+### → [[Denker/Cornelia Mooslechner-Bruell — Das Tier, das versprechen darf|Cornelia Mooslechner-Brüll — Das Tier, das versprechen darf]]
+Warum bricht jemand sein Wort? Nietzsche hält für ihn einen Fußtritt bereit. Mooslechner-Brüll sucht nach einer anderen Erklärung: Vielleicht ist das Kind krank, vielleicht reicht die Kraft nicht.
+
 ### → [[Susanne Boshammer — Was heisst verzeihen|Susanne Boshammer — Was heißt verzeihen?]]
 Boshammer stellt die Nachsicht neben das Wegsehen und setzt dagegen das Verzeihen, das genau hinschaut. Haghiri zieht die Linie anders: Bei ihm schaut schon die Nachsicht hin, auf die Gründe des anderen. Nah sind sie sich an einer Stelle: Wem man bei Boshammer verzeiht, den muss man nicht wiedersehen wollen, und Haghiris Patientin versteht ihre Tante und bleibt weg.
 

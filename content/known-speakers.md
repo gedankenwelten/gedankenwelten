@@ -3,6 +3,9 @@ title: Known Speakers — DenkerVita Index
 tags: [meta]
 ---
 
+## Cornelia Mooslechner-Brüll
+**Status:** ✓ Vollanalyse → [[DenkerVita/Cornelia Mooslechner-Bruell]]
+
 ## Jürgen Dinkel
 **Status:** ✓ Vollanalyse → [[DenkerVita/Juergen Dinkel]]
 

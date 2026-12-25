@@ -235,6 +235,9 @@ Im Bestand sagt der Philosoph Fabian Bernhardt fast denselben Satz über die Rac
 
 ## Verbindungen in der Gedankenwelt
 
+### → [[Denker/Cornelia Mooslechner-Bruell — Das Tier, das versprechen darf|Cornelia Mooslechner-Brüll — Das Tier, das versprechen darf]]
+Wer sagt am Dienstag zu, und wer kommt am Samstag? Ricœurs *ipse*, die Selbstheit, die sich im Versprechen zeigt, antwortet auf die Frage, mit der Mooslechner-Brüll ihre Nietzsche-Folge beginnt. Die Verbindung ziehen wir, sie nennt Ricœur nicht.
+
 ### → [[Zeitgeist/ZDF — Wehrdienst verweigern|ZDF — Wehrdienst verweigern? Eine Frage des Gewissens]]
 
 Ricœurs ungelöster Zwiespalt zwischen Pazifismus und Verteidigung durch das Recht lebt in der ZDF-Reportage in vier Menschen weiter, am deutlichsten bei einem Achtzehnjährigen, dessen „Idealistenherz“ sagt, Militär sei nie wieder notwendig, und dessen „realistischer Gedanke“ eine freiwillige Armee für den Notfall.

@@ -210,6 +210,7 @@ Er teilt ihren Gedanken, dass Denken ein Gespräch mit sich selbst ist, und mach
 - [[Zeitgeist/Eva von Redecker — Über den neuen Faschismus (Jung & Naiv 811)|Eva von Redecker — Über den neuen Faschismus]] — Macht und Gewalt nach Arendt, Totalitarismus als etwas Schlimmeres als Faschismus.
 - [[Geistesblitz/Walther Ziegler — Recht auf Freiheit oder zur Freiheit verurteilt|Walther Ziegler — Recht auf Freiheit oder zur Freiheit verurteilt]] — eigener Abschnitt: der Sinn von Politik ist Freiheit.
 - [[Denker/Robin Celikates — Faschisierung, Hoffnung und die Krise des Systems|Robin Celikates — Faschisierung, Hoffnung und die Krise des Systems]] — die Rätedemokratie aus *Über die Revolution* als Fürsprache für sein Gegenmodell, mit wenig Empirie.
+- [[Denker/Cornelia Mooslechner-Bruell — Das Tier, das versprechen darf|Cornelia Mooslechner-Brüll — Das Tier, das versprechen darf]] — Versprechen und Verzeihen brauchen die Anwesenheit der anderen: Arendts Einwand gegen Nietzsches einsamen Souverän, aus *Vita activa*, § 33.
 - [[Zeitgeist/Philip Schlaffer — Kann man sich aendern|Philip Schlaffer — Kann man sich ändern?]] — Verzeihen als Heilmittel gegen die Unwiderruflichkeit des Handelns, und die Versöhnung aus ihrem Denktagebuch.
 - [[Denker/Alice Kaplan — Wie Der Fremde ein Klassiker wurde|Alice Kaplan — Wie Der Fremde ein Klassiker wurde]] — ihr Artikel „French Existentialism“ (*The Nation*, Februar 1946) wurde zur Hauptquelle des FBI-Berichts über Camus
 

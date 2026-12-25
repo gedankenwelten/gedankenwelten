@@ -239,6 +239,9 @@ Am Ende haben beide recht, über verschiedene Dinge. Ein Täter kann aufhören, 
 
 ## Verbindungen
 
+### → [[Denker/Cornelia Mooslechner-Bruell — Das Tier, das versprechen darf|Cornelia Mooslechner-Brüll — Das Tier, das versprechen darf]]
+„Niemand kann sich selbst verzeihen“, schreibt Hannah Arendt, und niemand sei durch ein Versprechen gebunden, das er nur sich selbst gegeben hat. Dort geht es um das Versprechen, hier um die andere Hälfte des Satzes.
+
 ### → [[Panorama/Wie kommt man aus der rechten Szene wieder heraus|Panorama: Wie kommt man aus der rechten Szene wieder heraus?]]
 
 Schlaffer liefert, was dort bei der Frage nach dem Auslöser noch dünn war: Ausbrennen statt Kind oder Partnerin — Lügen, Hausdurchsuchungen, eine geklaute Clubkasse. Sein halbes Jahr „Hauptsache raus“ vor jeder Arbeit am Weltbild ist der Lehrbuchfall für Lösen vor Umdenken. Und auf die Reibung der letzten Frage, wer über die zweite Chance entscheidet, antwortet im Saal eine Zuhörerin: nur die Opfer.

@@ -149,6 +149,9 @@ Für Frauen nach Gewalt durch den Partner ist die erste Schuld des Staates eine 
 
 ## Verbindungen
 
+### → [[Denker/Cornelia Mooslechner-Bruell — Das Tier, das versprechen darf|Cornelia Mooslechner-Brüll — Das Tier, das versprechen darf]]
+Nietzsches Vorgeschichte der Strafe: Der Schmerz habe dem Menschen ein Gedächtnis eingebrannt, und erst so habe er versprechen gelernt. Mooslechner-Brüll nennt das eine Erzählung ohne Beweis.
+
 ### → [[Panorama/Macht Migration kriminell#Was macht den Abstand kleiner?|Macht Migration kriminell? — Was macht den Abstand kleiner?]]
 Dieselbe Regel an einer anderen Drohung: Die Ausweisung schreckt kaum ab; als Italien Migranten ohne Papiere legalisierte, sank die Kriminalität der Legalisierten um gut die Hälfte. Wer etwas zu verlieren hat, hütet es.
 

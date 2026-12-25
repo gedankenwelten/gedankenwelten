@@ -37,6 +37,8 @@ Quelle: [Ernesto Laclau – Macht und Repräsentation](https://www.youtube.com/w
 > [!info] Wer spricht?
 > **Cornelia Mooslechner-Brüll** — Politikwissenschaftlerin, Lehrbeauftragte an den Instituten für Politikwissenschaft und Philosophie der Universität Wien, promoviert 2009 in Salzburg mit einer Arbeit über kollektive Identität als Mangel, seit 2016 mit eigener Philosophischer Praxis (PHILOSKOP). Dieses Video ist nach ihren Worten die kürzere Einführung; zum selben Text gibt es ein längeres.
 >
+> → [[DenkerVita/Cornelia Mooslechner-Bruell|DenkerVita]]
+>
 > Sie spricht über **Ernesto Laclau** (1935 Buenos Aires – 2014 Sevilla), den argentinischen Politiktheoretiker, der lange an der University of Essex lehrte und dort das Graduiertenprogramm in Ideologie- und Diskursanalyse gründete, aus dem die „Essex School“ hervorging. Mit Chantal Mouffe, seiner Frau, schrieb er *Hegemony and Socialist Strategy* (1985, deutsch *Hegemonie und radikale Demokratie. Zur Dekonstruktion des Marxismus*), später allein *On Populist Reason* (2005, deutsch *Die populistische Vernunft*).
 > → [[DenkerVita/Ernesto Laclau|DenkerVita]]
 
