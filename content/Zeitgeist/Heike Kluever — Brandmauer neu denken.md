@@ -341,6 +341,10 @@ In der taz-Runde empfiehlt Stefan Reinecke, wenige sichtbare Orte zu reparieren 
 
 Dieselben Allensbacher Zahlen, in die Länge gezogen: 2002 fühlten sich 57 Prozent der Ostdeutschen als Bürger zweiter Klasse, 2024 noch 32, und die AfD wuchs trotzdem.
 
+### → [[Zeitgeist/Koerber-Stiftung — Wenn Debatten nach rechts kippen#Das Bild, das schläft|Körber-Stiftung — Wenn Debatten nach rechts kippen]]
+
+Klüver zeigt, was eine Partei stärkt, die schon mitregiert. Antonia May fragt eine Stufe früher: Ein enges Bild von der Nation haben viele, und es bestimmt die Wahl umso mehr, je stärker Parteien und Nachrichten es wecken.
+
 ---
 
 ## Weiterdenken

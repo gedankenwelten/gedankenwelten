@@ -28,6 +28,10 @@ Die Gedankenwelten (luc)
 >
 > Wer sich beim Boden mehr nimmt, nimmt es dem Nachbarn weg. Der Soziologe Tilman Reitz fragt, warum sich an Eigentum so wenig ändern lässt, und wo die Zwänge aufhören und die Macht beginnt.
 
+> **25.12.** — [[Zeitgeist/Koerber-Stiftung — Wenn Debatten nach rechts kippen|Körber-Stiftung — Wenn Debatten nach rechts kippen]]
+>
+> Mehr als die Hälfte der Befragten in Europa hat ein enges Bild davon, wer dazugehört. Je lauter es geweckt wird, desto öfter wird danach gewählt. Ein Abend darüber, wer weckt.
+
 > **24.12.** — [[Zeitgeist/Nils C. Kumkar — Polarisierung, Gefahr oder Motor|Nils C. Kumkar — Polarisierung: Gefahr oder Motor?]]
 >
 > Vier von fünf Deutschen halten ihr Land für gespalten, in den Meinungen findet die Forschung die zwei Lager kaum. Nils Kumkar sucht die Spaltung dort, wo sie entsteht: im Gespräch.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Die Jugend rückt nach rechts, heißt es. Fünf Landtagswahlen später sieht man etwas anderes: Sie wählt die AfD etwa so oft wie ihr Land und die Linke viel öfter. Und jeder Fünfte sagt, er plane zu gehen.
 
-> **24.12.** — [[Zeitgeist/Shida Bazyar und Ronen Steinke — Ist der Rechtsruck eine Entscheidung|Shida Bazyar und Ronen Steinke — Ist der Rechtsruck eine Entscheidung?]]
->
-> „Haben die Leute keine zwei Beine?“ Shida Bazyar will nicht hören, dass jemand nach rechts getrieben wird. Ronen Steinke hält den geknickten Stolz dagegen. Ein Streitgespräch am Ende des Jahres 2026.
-
-> → *49 weitere in* [[Zeitgeist]]
+> → *50 weitere in* [[Zeitgeist]]
 
 ### Denker
 
@@ -108,13 +108,13 @@ Die Gedankenwelten (luc)
 >
 > Was bewirkt eine Vermögensteuer, was darf man erben, braucht Reichtum eine Grenze, wem gehört was, wem gehören die Emissionen, und ist Neid ein Argument? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
 
-> **25.12.** — [[Panorama/Wer bestimmt wie erinnert wird|Wer bestimmt, wie erinnert wird?]]
+> **25.12.** — [[Panorama/Wer macht die Meinung|Wer macht die Meinung?]]
 >
-> Eine Gemeinde, ein Amt, eine Regierung, ein geteiltes Land: Fünf offene Fragen danach, wem ein Gedenken gehört, was Macht an der Erinnerung ändern kann, ob Erinnerung schützt, wessen Tote erinnert werden und ob die Wahrheit versöhnt.
+> Lenkt jemand die öffentliche Meinung, oder lenkt die Routine? Sechs offene Fragen zu Redaktionen, Besitzern, Plattformen, Staaten und Unterhaltung, und dazu, wann Misstrauen gegen Medien wach hält und wann es blind macht.
 
-> **25.12.** — [[Panorama/Wie kann Demokratie funktionieren|Wie kann Demokratie funktionieren?]]
+> **25.12.** — [[Panorama/Warum waehlen Menschen Autoritaere|Warum wählen Menschen Autoritäre?]]
 >
-> Wer entscheidet — Gewählte, Geloste oder alle? Und was hält die Mehrheit in Schranken? Sieben offene Fragen zur Bauweise der Demokratie, und die Stimmen, die sich an ihnen reiben.
+> Aus Not oder aus Überzeugung, aus Kränkung oder aus Kalkül? Sechs offene Fragen dazu, warum Menschen autoritär wählen, von Weimar bis Schwerin, und die Stimmen, die sich an ihnen reiben.
 
 > → *31 weitere in* [[Panorama]]
 

@@ -215,6 +215,10 @@ Was der Vortrag als Struktur beschreibt, schildert ein Korrespondent aus der Pra
 
 Die Gegenprobe an dem Medium, das Dobusch und Zaboura bewusst ausließen. Mats Schönauer zeigt ein BILD-Porträt des AfD-Spitzenkandidaten unter dem Satz „Ich bin normal“ und eine Rüge des Presserats, weil BILD Trumps falsche Behauptung ohne Einordnung druckte; mit den Begriffen dieser Note gelesen, so unsere Einordnung, sind das Sanewashing und Mikrofonständerjournalismus im Boulevard.
 
+### → [[Zeitgeist/Koerber-Stiftung — Wenn Debatten nach rechts kippen#Der Chor des Verderbens|Körber-Stiftung — Wenn Debatten nach rechts kippen]]
+
+Annika Schneider kritisiert dieselbe Routine von innen: Pro und Contra, bis aus der Klimakrise eine Ja-Nein-Frage wird. In der Nachbesprechung steht das belgische Gegenmodell, ein Rundfunk, der Rechtsextreme nicht live auftreten lässt.
+
 ---
 
 ## Weiterdenken

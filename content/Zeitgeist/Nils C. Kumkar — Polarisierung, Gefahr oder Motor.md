@@ -293,6 +293,10 @@ Hier kommt Kumkar schon einmal vor, in einem Radiogespräch, das Wolfgang M. Sch
 
 Kumkar erklärt den Lagerstreit im Netz aus der Lage der Schreibenden, Hübl aus ihrem Wunsch nach Ansehen. Beide kennen die Lautstärke, nur einer braucht dafür eitle Menschen.
 
+### → [[Zeitgeist/Koerber-Stiftung — Wenn Debatten nach rechts kippen#Der Chor des Verderbens|Körber-Stiftung — Wenn Debatten nach rechts kippen]]
+
+Auch die Medienjournalistin Annika Schneider hält die Frage nach der Einladung in die Talkshow für zu klein. Bei Kumkar liegt es am Platz, den die Partei besetzt, bei Schneider an den Themen, die sie setzt.
+
 ---
 
 ## Weiterdenken

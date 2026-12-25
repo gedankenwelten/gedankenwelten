@@ -1734,6 +1734,15 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 ## Lucie Kluge
 **Status:** ✓ Vollanalyse → [[DenkerVita/Lucie Kluge]]
 
+## Annika Schneider
+**Status:** ✓ Vollanalyse → [[DenkerVita/Annika Schneider]]
+
+## Antonia May
+**Status:** ✓ Vollanalyse → [[DenkerVita/Antonia May]]
+
+## Johannes Hillje
+**Status:** ✓ Vollanalyse → [[DenkerVita/Johannes Hillje]]
+
 ## Heike Klüver
 **Status:** ✓ Vollanalyse → [[DenkerVita/Heike Kluever]]
 

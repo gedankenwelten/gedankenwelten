@@ -466,6 +466,10 @@ Celikates fragt, wer sich Hoffnungslosigkeit leisten kann, Emcke fragt, woher si
 
 Ladwig, an derselben Universität, bindet zivilen Ungehorsam an die Unversehrtheit der Gegner und lädt dem Ungehorsamen die Beweislast auf. Celikates fragt vorher, was überhaupt als Gewalt gilt.
 
+### → [[Zeitgeist/Koerber-Stiftung — Wenn Debatten nach rechts kippen#Der Wecker|Körber-Stiftung — Wenn Debatten nach rechts kippen]]
+
+May sagt wie Celikates, dass die Übernahme rechter Positionen das Original stärkt, und liefert einen Mechanismus dazu: Sie weckt ein Bild von der Nation, das vorher eher im Hintergrund lag.
+
 ---
 
 ## Weiterdenken

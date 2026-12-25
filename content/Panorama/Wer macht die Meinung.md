@@ -2,7 +2,7 @@
 title: "Wer macht die Meinung?"
 date: 2026-10-15
 erstellt: 2026-10-15
-aktualisiert: 2026-12-24
+aktualisiert: 2026-12-25
 description: "Lenkt jemand die öffentliche Meinung, oder lenkt die Routine? Sechs offene Fragen zu Redaktionen, Besitzern, Plattformen, Staaten und Unterhaltung, und dazu, wann Misstrauen gegen Medien wach hält und wann es blind macht."
 raetsel: "Das Band läuft aus der Presse in tausend Hände. Wo fängt der Satz an?"
 panorama-art: wachsend
@@ -58,6 +58,8 @@ Dieselbe Routine entscheidet, welche Länder überhaupt vorkommen. In einem Verg
 
 Woran man den Einfluss eines einzelnen Mediums erkennt, ist schwerer zu sagen, als der Streit darüber vermuten lässt. Der NDR hat 2026 mehr als 20.000 Artikel des Portals NIUS mit allen Bundestagsreden abgeglichen und fast keine übernommenen Sätze gefunden. Einfluss läuft aber oft ohne gleiche Sätze. Fragen im Parlament folgen den Themen der Medien stärker als umgekehrt ([Vliegenthart u. a. 2016](https://doi.org/10.1111/1475-6765.12134), sieben Länder ohne Deutschland), und wo in den USA mehr Menschen Fox News sahen, rückten nach Jahren auch die Lokalzeitungen nach rechts, vermutlich ihren Lesern hinterher ([Widmer u. a. 2026](https://doi.org/10.1093/ej/ueag116), natürliches Experiment). In unserer eigenen Auszählung der Kleinen Anfragen von Juli 2023 bis Februar 2026 steht NIUS nur bei der AfD, und auch dort deutlich seltener als *Welt*, *Tagesschau* und *Spiegel*.
 
+Eine Routine lässt sich auch absichtlich ändern, das zeigt Belgien. Der französischsprachige Rundfunk lässt Rechtsextreme seit den Neunzigern nicht live auftreten, in Flandern gab es keine feste Regel. In der Wallonie blieb die radikale Rechte bedeutungslos, obwohl die Haltungen zu Einwanderern in beiden Landesteilen fast gleich sind ([de Jonge 2020](https://doi.org/10.1017/gov.2020.8), Fallvergleich). An den Medien allein liegt das kaum: Auch die Parteien hielten dort früh zusammen, und eine nationalistische Bewegung wie im Norden fehlte ([[Zeitgeist/Koerber-Stiftung — Wenn Debatten nach rechts kippen#Und wenn niemand sie eingeladen hätte?|Nachbesprechung Körber-Stiftung]]).
+
 **Die Stimmen**
 
 - **[[Rainer Mausfeld — Warum schweigen die Lämmer#Wo trägt die Medienkritik?|Rainer Mausfeld]]:** Medien sind Teil des Meinungsmanagements, das die Wut auf Ablenkziele lenkt; seine Leitfrage: „Wer will mich eigentlich mit welchem Zweck zu was verpflichten?“
@@ -71,8 +73,9 @@ Woran man den Einfluss eines einzelnen Mediums erkennt, ist schwerer zu sagen, a
 
 - **[[Zeitgeist/ZAPP — Wie gross ist NIUS wirklich#Zahllose, sagt Reichelt|Julian Reichelt und Nils Altland]]:** Reichelt sagt, Sätze aus seinen Sendungen stünden „teilweise absatzweise“ in Bundestagsreden; der NDR-Reporter hat gesucht und einen einzigen Fall gefunden, der mit viel gutem Willen passt.
 
-<details><summary>Weitere Stimmen (9)</summary>
+<details><summary>Weitere Stimmen (10)</summary>
 
+- **[[Zeitgeist/Koerber-Stiftung — Wenn Debatten nach rechts kippen#Der Chor des Verderbens|Annika Schneider]]:** Auch wer die AfD nicht einlädt, lässt sich von ihr die Themen setzen; schuld sei die Routine, vom Pro und Contra bis zur Untergangsstimmung. Besser als Vorschriften fände sie Regeln, die sich die Häuser selbst geben und offenlegen.
 - **[[Zeitgeist/ARD-Korrespondentinnen — Schrumpfende Spielraeume#Zu wenig und zu viel|Gudrun Engel]]:** Im Hintergrund geschehe „unfassbar viel mehr“, als man berichten könne, weil die Aktualität treibt; welche Meldung vorn steht, entscheide sie nicht, und die Nachfrage nach den USA sei riesig.
 - **[[Good News - Wenn du glaubst die Welt geht unter#Wenn es blutet, kommt es nach vorn|Freddy Leppin]]:** *„This isn't a conspiracy. It's an incentive.“* Redaktionen unter Geldnot setzten stärker auf das Negative, weil es das Publikum hält; Nachrichten seien nicht der Schurke, schief sei das Verhältnis.
 
@@ -265,6 +268,7 @@ Und Satire? Wer sie sieht, lernt etwa so viel wie aus gewöhnlichen Nachrichten;
 
 | Datum | Note | Vertieft |
 |---|---|---|
+| 25.12.2026 | [[Zeitgeist/Koerber-Stiftung — Wenn Debatten nach rechts kippen#Und wenn niemand sie eingeladen hätte?\|Körber-Stiftung — Wenn Debatten nach rechts kippen]] | Lenkt jemand, oder lenkt die Routine? Der belgische *cordon sanitaire médiatique* (de Jonge 2020) · neue Stimme Schneider |
 | 15.10.2026 | [[Rainer Mausfeld — Warum schweigen die Lämmer#Nachbesprechung|Rainer Mausfeld — Warum schweigen die Lämmer?]] | Gründungsnote: Wo trägt die Medienkritik? Krüger 2013, Bennett 1990, Hayes & Guardino 2010, Maurer et al. 2021, Fengler et al. 2018, Imhoff & Bruder 2014, Sunstein & Vermeule 2009, Butter 2018, Mainzer Langzeitstudie 2024 · beim Anlegen ergänzt: Reese 2001, DellaVigna & Kaplan 2007, Kalla & Broockman 2018, Guess et al. 2023, Huszár et al. 2022, Medienvielfaltsmonitor 2024, Eady et al. 2023, Peisakhin & Rozenas 2018, Enikolopov et al. 2011, Uscinski et al. 2022, Hansen & Kim 2011, Curry & Stroud 2021, Freitag et al. 2023 |
 | 16.10.2026 | [[Uwe Krueger — Mainstream und kritische Journalistik#Nachbesprechung|Uwe Krüger — Mainstream und die Aufgaben einer kritischen Journalistik]] | Sachverhalt oder Deutung (Maidan-Urteil 2023, EGMR Odessa 2025, Khan 2022, Fengler et al. 2018, Maurer/Haßler/Jost 2023) → *Wann wird Misstrauen blind?* · Fischschwarm und Klimawandel-Mainstream → *Lenkt jemand, oder lenkt die Routine?* |
 | 16.10.2026 | [[Uwe Krueger — Netzwerke der Meinungsmacht#Nachbesprechung|Uwe Krüger — Netzwerke der Meinungsmacht]] | Beweist Nähe Einfluss? (van der Goot et al. 2021, Teney & Helbling 2014, Granovetter 1973) → *Lenkt jemand, oder lenkt die Routine?* · Wie aus einer Studie ein Beweis wird (BGH 2017, Ulfkotte, Neuberger, Sumner et al. 2014) → *Wann wird Misstrauen blind?* |

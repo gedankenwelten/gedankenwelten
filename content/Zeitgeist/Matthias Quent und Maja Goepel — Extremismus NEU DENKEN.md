@@ -255,3 +255,8 @@ Dennis Chiponda floh in den Neunzigern in der Lausitz vor Neonazis, so wie Quent
 ### → [[Zeitgeist/Annette Kehnel und Maja Goepel — Krise NEU DENKEN|Annette Kehnel und Maja Göpel — Krise NEU DENKEN]]
 
 Göpel erinnert dort selbst an dieses Gespräch: Ohnmacht als Nährboden. Kehnel erzählt das ältere Beispiel, die Verfolgung der Juden in Straßburg 1349.
+
+### → [[Zeitgeist/Koerber-Stiftung — Wenn Debatten nach rechts kippen#Eine Mauer um die Partei|Körber-Stiftung — Wenn Debatten nach rechts kippen]]
+
+Johannes Hillje zieht dieselbe Linie wie Quent, mit einem anderen Wort: Aus der politischen Brandmauer sei eine „soziale“ geworden, und das helfe nur der AfD.
+

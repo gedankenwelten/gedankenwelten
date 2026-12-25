@@ -242,3 +242,7 @@ Heinz Bude bringt ihn im Gespräch ins Spiel, mit der Serviette, die gebügelt s
 
 Bernd Pickert beginnt seine These zur Krise der Demokratie mit Mau. Stefan Reinecke hält dagegen, verdüstert habe sich vor allem das Bild der Gesellschaft von sich selbst.
 
+### → [[Zeitgeist/Koerber-Stiftung — Wenn Debatten nach rechts kippen#Umgestimmt oder geweckt?|Körber-Stiftung — Wenn Debatten nach rechts kippen]]
+
+Mau sieht unten keine zunehmende Spaltung und oben Leute, die ein Thema groß machen. Mays Studien passen dazu, so unsere Einordnung: Die Haltung bleibt, geweckt wird sie von außen.
+

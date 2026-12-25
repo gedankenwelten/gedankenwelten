@@ -318,6 +318,10 @@ Die beiden Wahlsieger, die BILD so verschieden zeichnete. Siegmund selbst sagt, 
 
 Dort geht es um Abgeordnete, hier um Wähler. Zählt man, auf welche Medien die AfD in ihren Kleinen Anfragen verweist, steht BILD doppelt so oft da wie NIUS, 88 zu 44 Anfragen. Ob sie dem jeweiligen Artikel zustimmt, sagt die Zählung nicht.
 
+### → [[Zeitgeist/Koerber-Stiftung — Wenn Debatten nach rechts kippen#Der Wecker|Körber-Stiftung — Wenn Debatten nach rechts kippen]]
+
+Antonia May hat für 2017 gemessen, was viele Berichte über Migration an der Urne ausrichten: Sie halfen der AfD, bei Menschen mit offenem Bild der Nation aber auch den Grünen.
+
 ---
 
 ## Weiterdenken
