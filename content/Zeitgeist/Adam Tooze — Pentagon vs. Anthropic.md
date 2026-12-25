@@ -170,7 +170,7 @@ Hegseth und das Pentagon sind dieselben Akteure im Iran-Krieg. Der Angriff auf A
 Manow analysiert, wie demokratische Regression durch Wahlen legitimiert wird. Tooze zeigt die praktische Konsequenz: Wenn die demokratisch gewählte Regierung den Rechtsstaat zur Ausblutungsstrategie umfunktioniert, verliert das Recht seine schützende Funktion — auch wenn die Spielregeln formal eingehalten werden. Das ist Manows autoritäre Demokratie in Aktion.
 
 ### → [[Denker/Rainer Mausfeld — Warum schweigen die Lämmer]]
-Mausfeld beschreibt, wie Meinungskorridore durch Bedrohung und Sanktion aufrechterhalten werden. Hegseth's Huawei-Drohung ist ein Lehrstück: Du musst keinen Zensurbefehl erlassen — es reicht, die wirtschaftliche Existenz eines Unternehmens zu bedrohen. Das Schweigen der anderen KI-Unternehmen (OpenAI's Kapitulation ohne Widerstand) ist genau das Ergebnis, das Mausfeld beschreibt.
+Mausfeld nennt die Angst eines der ältesten Machtinstrumente; dass sie auch gegen Unternehmen wirkt, ist unsere Übertragung. Hegseth's Huawei-Drohung ist ein Lehrstück: Du musst keinen Zensurbefehl erlassen — es reicht, die wirtschaftliche Existenz eines Unternehmens zu bedrohen. Das Schweigen der anderen KI-Unternehmen (OpenAI's Kapitulation ohne Widerstand) lässt sich so lesen.
 
 ### → [[Zeitgeist/Sandra Navidi — Verbrecher getarnt als Regierung: Wie Trump die USA ausraubt (Der Standard)]]
 Navidi zeigt die finanzielle Seite derselben Tech-Staat-Konvergenz, die Tooze institutionell beschreibt: Musk-Aufträge über DOGE, SEC-Entmachtung, Golden Dome als erfundenes Beschaffungsprogramm für Verbündete. Tooze: Pentagon erzwingt KI-Kooperation. Navidi: Oligarchen erhalten Staatsaufträge als Gegenleistung für Loyalität.

@@ -260,7 +260,7 @@ Dieselbe Logik auf institutioneller Ebene: Während Objection.ai Whistleblower �
 
 ### → [[Denker/Rainer Mausfeld — Warum schweigen die Lämmer]]
 
-Mausfeld analysiert, wie Chilling Effect erzeugt wird — nicht durch offene Gewalt, sondern durch diffuse Angst, die kollektives Schweigen produziert. Objection.ai ist der technologische Skalierungssprung: SLAPP-Klagen erzeugten bisher Angst bei Einzelnen durch ruinöse Kosten; der Honor Index erzeugt sie systematisch durch algorithmische Stigmatisierung. Gesteuerte Apathie als Produkt.
+Mausfeld meint, eine diffuse Angst ohne Gegenstand lähme stärker als eine, vor der man fliehen kann. Objection.ai ist der technologische Skalierungssprung: SLAPP-Klagen erzeugten bisher Angst bei Einzelnen durch ruinöse Kosten; der Honor Index erzeugt sie systematisch durch algorithmische Stigmatisierung. Gesteuerte Apathie als Produkt.
 
 ### → [[Gedanken/Das Gewebe der Freiheit - Demokratie tiefer als das Waehlen]]
 

@@ -284,7 +284,7 @@ Krüger sagt über die Schautafel von 2014, die Fakten seien „nicht falsch“,
 
 ### → [[Rainer Mausfeld — Warum schweigen die Lämmer|Rainer Mausfeld — Warum schweigen die Lämmer?]]
 
-Die beiden widersprechen sich produktiv. Mausfeld braucht Krügers Befund als Beleg für gelenktes Meinungsmanagement; Krüger selbst sagt „am Ende nicht beantwortbar“ und „kein Granitblock“.
+Die beiden widersprechen sich produktiv. Mausfeld sieht hinter der Berichterstattung eine Absicht. Krügers Studie wird gern als Beleg dafür gelesen, er selbst sagt „am Ende nicht beantwortbar“ und „kein Granitblock“.
 
 ### → [[Michael Hartmann — Herkunft schlaegt Parteibuch|Michael Hartmann — Herkunft schlägt Parteibuch]]
 

@@ -180,7 +180,7 @@ Fromms Analyse des „autoritären Charakters" ist das psychoanalytische Fundame
 
 ### → [[Rainer Mausfeld — Warum schweigen die Lämmer]]
 
-Mausfeld untersucht, wie demokratische Gesellschaften durch „kognitive Managementtechniken" ruhig gehalten werden — sanfte Herrschaft im Großen. Pagis zeigt die brutale Variante im Kleinen: wie ein einzelner Mensch über Selbstkritik, Schuldgefühle und Isolation eine Gruppe vollständig kontrolliert. Beide arbeiten mit dem Konzept der Herrschaft durch Internalisierung — die Beherrschten kontrollieren sich am Ende selbst.
+Mausfeld untersucht, wie in demokratischen Gesellschaften Angst als Herrschaftstechnik dient. Pagis zeigt die brutale Variante im Kleinen: wie ein einzelner Mensch über Selbstkritik, Schuldgefühle und Isolation eine Gruppe vollständig kontrolliert. Bei Pagis kontrollieren sich die Beherrschten am Ende selbst; Mausfeld spricht von einem Käfig, den wir kaum noch bemerken.
 
 ### → [[Demirovic und Lorey — Foucaults Gouvernementalitaet]]
 

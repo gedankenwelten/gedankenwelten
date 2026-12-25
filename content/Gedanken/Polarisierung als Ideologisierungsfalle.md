@@ -103,7 +103,7 @@ Die Wurzel des Problems: Wer das Yin im Yang nicht sehen kann oder darf, landet 
 Manow beschreibt genau diese Dynamik strukturell: Die Gewinnerklasse setzt Deutungsrahmen, die anderen nicht passen — und wundert sich dann über Protest. Political Correctness ist ein Beispiel dafür, wie gut gemeinte Normen als Herrschaftsinstrument wahrgenommen werden können.
 
 ### → [[Denker/Rainer Mausfeld — Warum schweigen die Lämmer]]
-Mausfeld: Polarisierung ist kein Zufall, sondern wird durch Meinungskorridore aktiv erzeugt. Die Frage ist immer: Wem nützt es, dass die Gesellschaft gespalten bleibt statt Lösungen zu finden?
+Mausfeld: Wut wird auf Ablenkziele gelenkt, damit sie sich nicht gegen die Macht richtet. Die Frage ist immer: Wem nützt es, dass die Gesellschaft gespalten bleibt statt Lösungen zu finden?
 
 ### → [[Vipassana/Vipassana — Zehn Tage]]
 Reaktivität als persönliches wie gesellschaftliches Problem. Die Praxis der Beobachtung ohne Reaktion ist das Gegenmittel — auf der individuellen Ebene.

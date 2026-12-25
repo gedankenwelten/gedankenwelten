@@ -186,7 +186,7 @@ Fromms „autoritärer Charakter" liefert die psychoanalytische Tiefenstruktur f
 
 ### → [[Rainer Mausfeld — Warum schweigen die Lämmer]]
 
-Mausfelds Analyse der Manipulation unterhalb der Bewusstseinsschwelle erklärt, warum Sofortetikettierung so wirksam ist: Labels aktivieren Abwehr, bevor das Du-Ohr zuhören kann
+Auch Mausfeld klagt 2023 über einen Bekenntniszwang, in dem der Andersdenkende sofort zum Feind wird. Pörksens Antwort ist das Du-Ohr, seine das begründete Argument
 
 ### → [[Aladin El-Mafaalani — Misstrauensgemeinschaften und was die AfD wirklich stoppt (taz FUTURZWEI-Talk)]]
 

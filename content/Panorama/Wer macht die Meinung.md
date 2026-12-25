@@ -263,7 +263,7 @@ Und Satire? Wer sie sieht, lernt etwa so viel wie aus gewöhnlichen Nachrichten;
 - **[[Walther Ziegler — Adorno in 60 Minuten#Kulturindustrie — Lachen als Betrug am Glück|Theodor W. Adorno]]:** „Fun ist ein Stahlbad“; die Kassenlogik gleicht den Geschmack an und macht das Vergnügen zum Einverständnis.
 - **[[Albert Moukheiber — Mein Hirn und die anderen#Wann viele klüger sind als einer|Albert Moukheiber]]:** Erzählt von Galton, der 1907 fand, dass die mittlere Schätzung einer Menge das Gewicht eines Ochsen fast genau traf.
 - **[[Zeitgeist/Die Anstalt LIVE — Nach oben treten#Ein Ortsverein in Ingolstadt|Claus von Wagner]]:** Verstand als Zwölfjähriger die Pointen im Kabarett nicht und las darum Zeitung; heute erzählen ihm Leute, die *Anstalt* habe sie politisiert.
-- **[[Rainer Mausfeld — Warum schweigen die Lämmer#Wo trägt die Medienkritik?|Rainer Mausfeld]]:** Meinungsmanagement auf Adornos Fundament: Ablenkung und Fragmentierung als Technik der Macht.
+- **[[Rainer Mausfeld — Warum schweigen die Lämmer#Wo trägt die Medienkritik?|Rainer Mausfeld]]:** Wut und Angst werden auf Ablenkziele gelenkt, sagt er; eine Absicht dahinter setzt er oft voraus, ohne sie zu zeigen.
 - **[[Dietrich Bonhoeffer — Theorie der Dummheit#2. Dummheit als soziales Phänomen — das eigentliche Zentrum|Dietrich Bonhoeffer]]:** Dummheit ist keine Eigenschaft der Masse, sondern ein Zustand, in den Macht Menschen versetzt.
 
 > [!question] Die Reibung

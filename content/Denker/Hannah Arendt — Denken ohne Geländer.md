@@ -185,10 +185,10 @@ Beide misstrauen der festen Überzeugung: Arendt hielt unter dem NS-Regime die Z
 
 ### → [[Rainer Mausfeld — Warum schweigen die Lämmer]]
 
-Mausfeld fordert philosophisch dasselbe, was Arendt existenziell beschreibt: das **selbst Denken** als einzigen Schutz gegen Manipulation und Gleichschaltung. Die Zweifler und Skeptiker — bei Arendt die moralisch Verlässlichsten — sind bei Mausfeld die epistemisch Resilienten.
+Mausfeld rät, bei jedem verordneten „Kampf gegen X“ zu fragen: „Wer will mich hier eigentlich mit welchem Zweck zu was verpflichten?“ Das liegt nahe bei Arendts **selbst Denken**; bei ihr sind die Zweifler und Skeptiker die moralisch Verlässlichsten. Den Bogen schlagen wir.
 
 > [!note] Gemeinsame Einsicht
-> Weder Arendt noch Mausfeld glauben, dass feste Wertesysteme schützen. Beide setzen auf die **Fähigkeit zum eigenen Urteil** — und beide wissen, dass diese Fähigkeit trainierbar und verlierbar ist.
+> Arendt traut festen Wertesystemen nicht und setzt auf die **Fähigkeit zum eigenen Urteil**. Mausfeld sagt mit Kant, auf Werte könne man sich in großen Gesellschaften nicht einigen, wohl aber auf Verfahren. Das sind zwei verschiedene Antworten auf dieselbe Unsicherheit.
 
 ### → [[Joerg Baberowski — Putin Herrschaft und liberale Demokratie]]
 

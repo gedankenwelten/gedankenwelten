@@ -197,7 +197,7 @@ Kempers Klerikalfaschismus und Technofaschismus-Typen finden in Nosthoffs kybern
 
 ### → [[Rainer Mausfeld — Warum schweigen die Lämmer]]
 
-Mausfelds Analyse der Zähmung demokratischer Gesellschaften durch Propaganda und Mediensteuerung passt zur Nosthoff-These: Kybernetische Feedback-Systeme als Domestizierungswerkzeug. Nosthoff liefert den technikhistorischen Unterbau
+Mausfeld spricht von „Perception Management“, der gezielten Lenkung der Wahrnehmung. Nosthoff erzählt die Technikgeschichte der Rückkopplung, mit der sich Verhalten steuern lässt. Den Bogen schlagen wir
 
 ### → [[Hartmut Rosa — Resonanz und Unverfügbarkeit]]
 

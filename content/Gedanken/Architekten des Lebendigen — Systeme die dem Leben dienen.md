@@ -104,7 +104,7 @@ Bevor wir bauen, müssen wir verstehen, warum *niemand* baut — auch nicht die,
 
 [[scobel — Luhmann Abklaerung der Aufklaerung]] beschreibt das Szenario, das jeder kennt: Man wacht auf, sichtet in drei Minuten Krisen, Kriege, Skandale — und legt den Laptop mit einem bleibenden Ohnmachtsgefühl zur Seite. *Gut informiert zu sein schützt nicht vor Handlungslähmung. Das Gegenteil scheint der Fall.*
 
-Die Medien präsentieren Katastrophe nach Katastrophe. Nicht weil die Welt nur aus Katastrophen besteht — sondern weil Angst Aufmerksamkeit bindet und Aufmerksamkeit Geld bringt. [[Rainer Mausfeld — Warum schweigen die Lämmer]] benennt die drei Techniken: Illusion der Informiertheit, Angsterzeugung, **Ohnmachtsgefühl**. Wer glaubt, nichts ändern zu können, ändert nichts.
+Die Medien präsentieren Katastrophe nach Katastrophe. Nicht weil die Welt nur aus Katastrophen besteht — sondern weil Angst Aufmerksamkeit bindet und Aufmerksamkeit Geld bringt. [[Rainer Mausfeld — Warum schweigen die Lämmer]] beschreibt, wie aus Angst ohne Gegenstand ein Gefühl der **Ohnmacht** wird. Wer glaubt, nichts ändern zu können, ändert nichts.
 
 Das Ergebnis: Schockstarre. Wir können keine klaren Gedanken mehr fassen. Wir werden handlungsunfähig. Nicht weil wir dumm sind — sondern weil das System so designt ist, dass Passivität der Normalzustand wird.
 

@@ -230,7 +230,7 @@ Weitergedacht: Wer sich nie zeigt, kann auch nicht korrigiert werden, und der Re
 
 ### → [[Rainer Mausfeld — Warum schweigen die Lämmer]]
 
-Mausfeld beschreibt, wie Meinungskorridore gesetzt werden — durch Sprache, Framing, Normierung des Denkbaren. Carbon zeigt eine Mechanik, die das erleichtert: Einmal kategorisiert, sehen wir vor allem Bestätigung. Mausfeld erklärt die politische Architektur, Carbon eine kognitive Mechanik darunter.
+Mausfeld spricht von „Perception Management“, vom Versuch, die Wahrnehmung der Bevölkerung zu lenken, auch über Wörter wie „Sachzwang“. Carbon zeigt eine Mechanik, die das erleichtert: Einmal kategorisiert, sehen wir vor allem Bestätigung. Mausfeld erklärt die politische Architektur, Carbon eine kognitive Mechanik darunter.
 
 ### → [[Dietrich Bonhoeffer — Theorie der Dummheit]]
 

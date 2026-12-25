@@ -310,7 +310,7 @@ Fromm: *„Die Kranken sind die Gesündesten."* Das System macht krank — und n
 
 ### → [[Rainer Mausfeld — Warum schweigen die Lämmer]]
 
-Mausfeld: Die Tabakindustrie als Modell für industrielle Meinungsmanipulation. Spitzer benennt exakt denselben Mechanismus für die Digitallobby. Die reichsten Firmen der Welt verteidigen ihr Geschäftsmodell — auf Kosten der Gehirne unserer Kinder.
+Mausfeld fragt bei jeder verordneten Meinung, wer uns wozu verpflichten will. Spitzer stellt diese Frage der Digitallobby. Die reichsten Firmen der Welt verteidigen ihr Geschäftsmodell — auf Kosten der Gehirne unserer Kinder.
 
 ### → [[André Zimpel — Neurodiversität]]
 

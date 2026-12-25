@@ -221,7 +221,7 @@ Der Gegenschuss (→ Einordnung oben): Die Spur *misst* mit registrierter Falsif
 
 ### → [[Rainer Mausfeld — Warum schweigen die Lämmer]]
 
-Mausfeld liefert das theoretische Modell (Meinungskorridor, Demobilisierung), Johnson die empirische US-Fallstudie mit Wortfrequenzen und Gästelisten — dieselbe Herman/Chomsky-Tradition. Johnsons Schärfung: Es braucht keine Steuerung, journalistische *Norm* genügt.
+Mausfeld beschreibt die Lenkung der Wahrnehmung als Herrschaftstechnik, Johnson liefert die empirische US-Fallstudie mit Wortfrequenzen und Gästelisten — dieselbe Herman/Chomsky-Tradition. Johnsons Schärfung: Es braucht keine Steuerung, journalistische *Norm* genügt.
 
 ### → [[Renee DiResta — Invisible Rulers]]
 

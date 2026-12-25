@@ -167,7 +167,7 @@ Ergänzt die innenpolitische Analyse um die Außendimension: Der soziale Boden d
 Ambos (MONITOR) analysiert den Krieg von außen — Völkerrecht, internationale Ordnung. Heinisch analysiert ihn von innen — was passiert in der amerikanischen Politik, wer verliert, wer gewinnt. Beide ergänzen sich: Ambos sagt, was rechtlich falsch ist; Heinisch erklärt, warum es trotzdem passiert und was es innenpolitisch bedeutet.
 
 ### → [[Denker/Rainer Mausfeld — Warum schweigen die Lämmer]]
-Mausfeld beschreibt, wie Meinungskorridore gesetzt werden. Heinischs „Stammesdenken" ist das psychologische Pendant dazu: Nicht Propaganda von oben allein — sondern die kognitiven Mechanismen, die Menschen dazu bringen, sachliche Information erst gar nicht durchzulassen.
+Mausfeld sucht die Lenkung oben. Heinischs „Stammesdenken" setzt unten an: Nicht Propaganda von oben allein — sondern die kognitiven Mechanismen, die Menschen dazu bringen, sachliche Information erst gar nicht durchzulassen.
 
 ### → [[Zeitgeist/Andreas Kemper — Technofaschismus und die AfD]]
 Kemper beschreibt den Zerfall demokratischer Normen in Europa durch Tech-Kapital und Rechtspopulismus. Heinisch beschreibt denselben Prozess in den USA — selektiver Interventionalismus als Ersatz für regelbasierte Ordnung, Stammesdenken als politisches Fundament.

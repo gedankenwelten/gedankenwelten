@@ -168,7 +168,7 @@ Manows These, dass Populisten institutionelle Krisen inszenieren, um Wählerblö
 Über Voter-ID spricht Haidt nicht. Seine Fundamente Fairness und Loyalität könnten helfen zu verstehen, warum strengere Wahlregeln vielen konservativen Wählern gerecht vorkommen, so unsere Lesart.
 
 ### → [[Rainer Mausfeld — Warum schweigen die Lämmer]]
-Mausfeld analysiert, wie Chaos und Überforderung gezielt eingesetzt werden, um kritisches Denken zu lähmen — das inszenierte Flughafen-Chaos folgt exakt dieser Logik der Demobilisierung durch Überwältigung.
+Mausfeld sagt, eine Angst ohne greifbaren Gegenstand lähme, und unbestimmte Begriffe wie „Gefährder“ gäben der Exekutive freie Hand. Ob das Chaos an den Flughäfen so gemeint war, zeigt das nicht; die Brücke ist unsere.
 
 ### → [[Hannah Arendt — Denken ohne Geländer]]
 Arendts Begriff des Bösen als Handeln ohne Nachdenken trifft auf die ICE-Beamten am SFO: keine Ausweise gezeigt, Kind getrennt — Banalität der Gewalt im institutionellen Vollzug.

@@ -106,7 +106,7 @@ Das ist die zugespitzteste Formulierung des Abends — satirisch, aber von Semsr
 Das freie Mandat — eigentlich ein demokratisches Schutzinstrument — wird von den Konservativen als Schild gegen jede Transparenzregelung missbraucht: „Man ist ja nicht weisungsgebunden — außer natürlich von den Leuten, die einen bezahlen."
 
 > [!note] Eigene Einschätzung
-> Die Aufzählung ist vernichtend. Es ist nicht so, dass keine Kontrollstrukturen existieren — es gibt sogar viele. Aber sie sind bewusst so konstruiert, dass sie nicht funktionieren. Das ist schlimmer als das Fehlen von Kontrolle: Es ist die Simulation von Kontrolle, die demokratische Legitimation vortäuscht. Mausfeld würde es „demokratisches Fassadenmanagement" nennen. Arne Semsrott — Nicos Bruder — kämpft auf nationaler Ebene mit FragDenStaat gegen exakt dasselbe Problem: Informationsfreiheitsrechte, die auf dem Papier existieren, aber in der Praxis systematisch ausgehöhlt werden.
+> Die Aufzählung ist vernichtend. Es ist nicht so, dass keine Kontrollstrukturen existieren — es gibt sogar viele. Aber sie sind bewusst so konstruiert, dass sie nicht funktionieren. Das ist schlimmer als das Fehlen von Kontrolle: Es ist die Simulation von Kontrolle, die demokratische Legitimation vortäuscht. Arne Semsrott — Nicos Bruder — kämpft auf nationaler Ebene mit FragDenStaat gegen exakt dasselbe Problem: Informationsfreiheitsrechte, die auf dem Papier existieren, aber in der Praxis systematisch ausgehöhlt werden.
 
 ---
 

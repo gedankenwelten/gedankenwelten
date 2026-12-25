@@ -204,7 +204,7 @@ Van Baals Divestment-Kritik ist Fromm in Reinform: Wer sich zurückzieht (verkau
 
 ### → [[Rainer Mausfeld — Warum schweigen die Lämmer]]
 
-Mausfelds Analyse der Meinungsmanagement-Techniken erklärt, warum Exxons Klage funktioniert: Nicht der Prozessausgang zählt, sondern der Chilling Effect — Einschüchterung als Herrschaftsinstrument.
+Mausfeld nennt die Angst eines der ältesten Machtinstrumente. Exxons Klage lässt sich so lesen: Schon die Aussicht auf den Prozess schüchtert ein, gleich wie er ausgeht. Den Vergleich ziehen wir.
 
 ### → [[Claudia Kemfert — Ist die Abhängigkeit vom Öl unser Untergang? (Der Standard)]]
 

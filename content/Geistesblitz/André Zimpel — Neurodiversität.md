@@ -264,7 +264,7 @@ Das Plädoyer am Ende der Doku — die Gesellschaft *braucht* Vielfalt, jede Eig
 
 ### → [[Rainer Mausfeld — Warum schweigen die Lämmer]]
 
-Mausfeld: Die Vorstellung einer homogenen Gesellschaft ist ein Herrschaftsinstrument — wer definiert, wer zur Mehrheit gehört, kontrolliert, wer legitime Interessen hat. Zimpel: Die Normalverteilung erzeugt *mathematisch* die Illusion homogener Gruppen. Beide zeigen: Die Idee, Menschen in Kategorien zu pressen (normal/anormal, wir/die anderen), beruht auf einer aktiv produzierten Illusion — nicht auf Tatsachen. Mausfeld erklärt die politische Funktion dieser Illusion, Zimpel beweist ihre mathematische Unhaltbarkeit.
+Mausfeld sagt über den Rassismus, er wehre den Fremden nicht ab, er erzeuge die Kategorie des Fremden erst. Zimpel zeigt an der Normalverteilung, wie die Vorstellung homogener Gruppen entsteht. Beide misstrauen der Einteilung in wir und die anderen, normal und anormal; die Brücke schlagen wir.
 
 ### → [[Erich Fromm — Haben oder Sein]]
 

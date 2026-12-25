@@ -67,7 +67,7 @@ Wichtig für die Einordnung: Johnsons Kritik zielt nicht auf „Fake News" oder 
 
 ## Verbindungen zu anderen Denkern
 
-- **[[Denker/Rainer Mausfeld — Warum schweigen die Lämmer|Rainer Mausfeld]]** — dieselbe Herman/Chomsky-Tradition, zwei Kontinente: Mausfeld theoretisiert den Meinungskorridor, Johnson vermisst ihn empirisch am US-Gaza-Fall. Johnsons Schärfung: keine Steuerung nötig, journalistische *Norm* genügt.
+- **[[Denker/Rainer Mausfeld — Warum schweigen die Lämmer|Rainer Mausfeld]]** — dieselbe Herman/Chomsky-Tradition, zwei Kontinente: Mausfeld beschreibt die Lenkung der Wahrnehmung als Technik, Johnson zählt am US-Gaza-Fall nach. Johnsons Schärfung: keine Steuerung nötig, journalistische *Norm* genügt.
 - **[[DenkerVita/Renee DiResta|Renée DiResta]]** — die Gegenpole der Propaganda-Forschung: DiResta die dezentrale Crowd (bottom-up, algorithmisch), Johnson die institutionelle Konsensfabrikation (top-down, redaktionelle Routine).
 - **[[Zeitgeist/Max Blumenthal & Chris Hedges — Wie Israel Trump in den Krieg trieb|Max Blumenthal & Chris Hedges]]** — dieselbe US-Nahost-Medienkritik, anekdotisch statt quantitativ; Johnsons Zählwerk liefert die Daten zu ihren Fallgeschichten.
 - **Edward S. Herman / Noam Chomsky** — das Fundament: *Manufacturing Consent* (1988). Johnsons Buch ist im Kern die Anwendung des Propagandamodells auf Gaza 2023–2025.

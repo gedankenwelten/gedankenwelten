@@ -272,7 +272,7 @@ Im Bestand liegt die Gegendeutung bei Marcel Fratzscher: Für ihn ist der Übers
 
 ### → [[Rainer Mausfeld — Warum schweigen die Lämmer]]
 
-Mausfeld analysiert, wie Eliten Meinungskorridore setzen und unbequeme Themen unsichtbar machen. Flassbeck berichtet aus „internen Berichten" von einem konkreten Fall: Spricht ein europäischer Finanzminister in Brüssel den Zusammenhang von Löhnen und Schulden an, verweigern die deutschen Minister das Gespräch.
+Mausfeld meint, die Aufmerksamkeit werde gezielt von der Ungleichheit weggelenkt. Flassbeck berichtet aus „internen Berichten" von einem konkreten Fall: Spricht ein europäischer Finanzminister in Brüssel den Zusammenhang von Löhnen und Schulden an, verweigern die deutschen Minister das Gespräch.
 
 ### → [[Aladin El-Mafaalani — Misstrauensgemeinschaften und was die AfD wirklich stoppt (taz FUTURZWEI-Talk)]]
 

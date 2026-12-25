@@ -384,7 +384,7 @@ Navidi benennt Trumps Schamlosigkeit als seine „Superpower" — sie meint gena
 
 ### → [[Rainer Mausfeld — Warum schweigen die Lämmer]]
 
-Mausfeld beschreibt, wie gesellschaftliche Strukturen narzisstisch organisierte Führungspersönlichkeiten begünstigen und belohnen — die kontrollierten, nicht-impulsiven Psychopathen landen in Machtpositionen (Hagemeyer). Mausfeld zeigt die systemische Seite desselben Phänomens.
+Hagemeyer sagt, die kontrollierten, nicht impulsiven Psychopathen landeten in Machtpositionen. Mausfeld fragt nach der Macht selbst: Der Hunger nach mehr habe beim Menschen keine innere Bremse, darum brauche jede Gesellschaft Schutzbalken. Über Narzissmus spricht er nicht, die Brücke ist unsere.
 
 ### → [[Matthieu Ricard — Glück, Mitgefühl und die Transformation des Geistes]]
 

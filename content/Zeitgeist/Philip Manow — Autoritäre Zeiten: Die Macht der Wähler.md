@@ -293,7 +293,7 @@ Das ist der Gegenpunkt zur rein formal-bildungsbürgerlichen Lösung. Das Proble
 Laclau liefert das theoretische Vokabular für Manows empirischen Befund: Wo Manow den realen Souveränitätsverlust des Nationalstaats (EU/WTO) beschreibt, deutet Laclau die populistische Anrufung des „Volkes" als **leeren Signifikanten**, der die Lücke füllt, die entsteht, wenn Repräsentation versagt.
 
 ### → [[Denker/Rainer Mausfeld — Warum schweigen die Lämmer]]
-Mausfeld beschreibt, wie Eliten Meinungskorridore setzen und den Demos klein halten. Manow beschreibt die andere Seite derselben Realität: Die Gewinnerklasse ist Deutungsklasse. Beide analysieren strukturelle Asymmetrie — Mausfeld von der Medienseite, Manow von der Klassenstruktur her.
+Mausfeld beschreibt, wie Eliten dem Volk seit Athen die Demokratie nur als Wort geben wollten. Manow beschreibt die andere Seite derselben Realität: Die Gewinnerklasse ist Deutungsklasse. Beide analysieren strukturelle Asymmetrie — Mausfeld von der Medienseite, Manow von der Klassenstruktur her.
 
 ### → [[Zeitgeist/Heinz Bude — Gesellschaft der Angst]]
 Bude beschreibt 2014 eine verwandte Konstellation: Misstrauensbewegungen von der Tea Party bis zur AfD, Spaltungen in der Unterklasse und in der Mitte. Vor dem illiberalen Staat als wahrscheinlicherer Gefahr als dem Chaos warnt im Wiener Gespräch der Moderator Peter Huemer; Bude stimmt zu und setzt die „Träumereien von autoritären Demokratien“ daneben.

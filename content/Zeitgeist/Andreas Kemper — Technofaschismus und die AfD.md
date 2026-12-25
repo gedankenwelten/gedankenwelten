@@ -195,7 +195,7 @@ Volller Vortrag an der Uni Paderborn — liefert die Theoriebasis, die diesem In
 Flassbeck erklärt dieselbe ökonomische Grundlage: Finanzkrise 2008 → Vermögenskonzentration → Rechtsruck. Kemper beschreibt die politischen Akteure und Netzwerke, die aus diesem Klima entstanden. Komplementäre Analysen.
 
 ### → [[Denker/Rainer Mausfeld — Warum schweigen die Lämmer]]
-Kempers Sarazin-Medienprodukt-These und Mausfelds Analyse von Elite-Meinungskorridoren ergänzen sich direkt: Die Medien haben Sarazin nicht nur berichtet — sie haben ihn als salonfähig gesetzt.
+Mausfeld zeigt am SPIEGEL von 1991, wie Titelbilder Angst vor Flüchtlingen schürten. Kempers These, Sarrazin sei ein Medienprodukt, passt dazu: Die Medien haben Sarazin nicht nur berichtet — sie haben ihn als salonfähig gesetzt.
 
 ### → [[Denker/Rainer Mühlhoff — Künstliche Intelligenz und der neue Faschismus]]
 Mühlhoff analysiert denselben Technofaschismus von der Silicon-Valley-Seite: während Kemper AfD-Netzwerke und Tech-Milliardäre verbindet, beschreibt Mühlhoff die strukturelle Logik — warum exponentielles KI-Wachstum zwingend antidemokratisch wird. Longtermismus, Desouveränisierung, Authoritarian Stack (Francesca Bria) als Gegenstücke zu Kempers Akteursanalyse.

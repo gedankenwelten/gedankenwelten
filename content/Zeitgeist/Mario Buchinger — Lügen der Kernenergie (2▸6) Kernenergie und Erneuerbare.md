@@ -188,7 +188,7 @@ Wer bewusst einen irreführenden Ausschnitt verbreitet, um eine Position zu stü
 
 ### → [[Rainer Mausfeld — Warum schweigen die Lämmer]]
 
-Ein Ausschnitt, der nur zeigt, was passt, ist ein altes Mittel der Überzeugung. Mausfeld beschreibt, wie Meinung unterhalb der Bewusstseinsschwelle geformt wird. Die Frage, die er uns hier stellt: Wann ist ein Ausschnitt Lenkung, und wann nur der Teil, über den einer gerade spricht?
+Ein Ausschnitt, der nur zeigt, was passt, ist ein altes Mittel der Überzeugung. Mausfeld nennt es „Perception Management“, wenn die Wahrnehmung absichtlich gelenkt wird. Die Frage, die sich daraus ergibt: Wann ist ein Ausschnitt Lenkung, und wann nur der Teil, über den einer gerade spricht?
 
 ### → [[Mario Buchinger — Lügen der Kernenergie (Kommentarspalte)]]
 
