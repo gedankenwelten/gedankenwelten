@@ -65,7 +65,7 @@ Dass es sich lohnen kann, einen Riesen zu öffnen oder zu teilen, zeigt der Tele
 
 <details><summary>Weitere Stimmen (2)</summary>
 
-- **[[Doerre - Klassen Kapitalismus und Demokratie#Autoritärer Liberalismus — Wenn Freiheit repressiv wird|Klaus Dörre]]:** Mit Hermann Heller warnt er vor einem autoritären Liberalismus, der Marktfreiheit gegen demokratische Mehrheiten schützt.
+- **[[Doerre - Klassen Kapitalismus und Demokratie#Autoritärer Liberalismus — Wenn Freiheit repressiv wird|Klaus Dörre]]:** Mit Hermann Heller warnt er vor einem autoritären Liberalismus: keine Fesseln für die Wirtschaft, und die Folgen fängt ein repressiver Staat auf.
 - **[[Sven Beckert — Kapitalismus als Weltrevolution#Sprache als Herrschaft|Sven Beckert]]:** „Soziale Marktwirtschaft“ sei auch eine Umtaufe, die das Wort Kapitalismus vermeiden sollte.
 
 </details>

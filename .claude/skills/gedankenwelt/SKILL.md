@@ -1315,6 +1315,25 @@ Ohne Satz ist der Saal stumm — kein Fehler, aber die Note gilt als unvollstän
 
 ---
 
+## Schritt 10e — Wiedervorlage: spricht die Note von einem Datum in der Zukunft? (seit 25.12.2026)
+
+Die fertige Note einmal darauf durchgehen: Hängt eine tragende Aussage an einem bestimmten Tag, den es noch nicht gab (Wahl, Urteil,
+Frist, Gipfel, datierte Prognose)? Dann zwei Felder ins Frontmatter:
+
+```yaml
+wiedervorlage: 2027-04-01
+wiedervorlage-frage: "Hört Trump im März 2027 auf, wie Koschi es kommen sieht?"
+```
+
+- **Datum:** der Tag, an dem man es wissen kann, ein paar Tage nach dem Ereignis. Bei mehreren das nächste. Am Beleg nachgelesen,
+  nicht aus dem Gedächtnis.
+- **Frage:** ein Satz, den eine frische Session ohne die Note versteht.
+- **Nicht** bei Unbestimmtem („in den nächsten Jahren“) und nicht, wenn eine Spur das Thema schon verfolgt. Die meisten Notes
+  bekommen keine Wiedervorlage.
+
+Das `/moin` meldet die Note dann von selbst; das Ergebnis kommt in „Was seither geschah“. Regel und Warum →
+`rules/gedankenwelten.md`, „Wiedervorlage“. Beim Modernisieren gilt der Schritt genauso.
+
 ## Schritt 11 — Commit, Push, Sync & Deploy
 
 **Zuerst die DOIs der neuen Note prüfen** (kostet nichts, Sekunden). Exit 1 heißt: ein DOI existiert nicht oder das Paper ist zurückgezogen. Dann erst korrigieren, nicht deployen:
@@ -1551,6 +1570,7 @@ erste überlas; ein dritter ist Übertreibung (Glätten ist der Tod der Stimme).
 - [ ] Eintrag in `Cortex-Log.md`
 - [ ] **Frontmatter-YAML-Check bestanden** (`python3 .claude/scripts/check_frontmatter.py` → Exit 0, Schritt 10b) — sonst bricht der ganze Quartz-Build ab
 - [ ] **Banner generiert & eingebettet (Schritt 10c):** Note immer; DenkerVita zugleich, wenn sie noch keins hat (`gen_banner.py` via fal.ai; verschiedene Künstlerhände für Note und Vita)
+- [ ] **Wiedervorlage geprüft (Schritt 10e):** Datum in der Zukunft, an dem etwas Tragendes hängt? Dann `wiedervorlage:` + `wiedervorlage-frage:`
 - [ ] **DOI-Prüfung** (`doi_pruefung.py --note`) → Exit 0 — kein Phantom-DOI, nichts Zurückgezogenes als Beleg
 - [ ] **Link-Prüfung** (`link_pruefung.py --note`) → Exit 0 — kein toter Link; „gesperrte" auf Herkunft geprüft
 - [ ] Commit, Push & Deploy — Note in Firefox geöffnet

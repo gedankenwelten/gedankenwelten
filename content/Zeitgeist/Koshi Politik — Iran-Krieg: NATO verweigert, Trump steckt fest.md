@@ -18,6 +18,8 @@ tags:
 aliases:
   - Koschi Iran NATO
   - Iran Hormuz NATO Verweigerung
+wiedervorlage: 2027-04-01
+wiedervorlage-frage: "Hört Trump im März 2027 auf, wie Koschi es kommen sieht?"
 ---
 
 # Koschi Politik — Iran-Krieg: NATO verweigert, Trump steckt fest

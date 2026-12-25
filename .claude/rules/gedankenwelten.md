@@ -422,6 +422,21 @@ Wird eine ältere Zeitgeist-Note angefasst (meist, weil sie gelesen wird), bekom
 wird ein Zeitraum (seit 20.10.2026). Ablauf und Abgrenzung (Nachbesprechung, Faktencheck, Spuren) →
 `moin`-Skill, „Nachschärfen“.
 
+**Wiedervorlage: wenn die Note von einem Datum in der Zukunft spricht** (seit 25.12.2026, Andreas' Idee). Hängt eine tragende
+Aussage an einem bestimmten Tag (Wahl, Urteil, Frist, eine datierte Prognose), kommen zwei Felder ins Frontmatter:
+
+```yaml
+wiedervorlage: 2027-04-01
+wiedervorlage-frage: "Hört Trump im März 2027 auf, wie Koschi es kommen sieht?"
+```
+
+Das Datum ist der Tag, an dem man es wissen kann, also ein paar Tage nach dem Ereignis. `cortex_todo.py` meldet die Note dann im
+`/moin`. Nachgesehen wird an der Quelle, das Ergebnis kommt in „Was seither geschah“, und die Felder verschwinden oder bekommen das
+nächste Datum. Kein `aktualisiert:`-Bump für das bloße Eintragen. **Nicht** für Unbestimmtes („in den nächsten Jahren“) und nicht,
+wo schon eine Spur das Thema verfolgt; dort steht der Termin in der Spur.
+**Warum:** Eine Note, die vor einem Ereignis endet, wird danach still falsch oder halb. So kommt sie von selbst zurück, und man
+sieht, was man vorher dachte und was kam, ohne eine eigene Sammlung.
+
 ## Zeitgeist-Notes: Faktencheck
 
 Jede Zeitgeist-Note bekommt einen Faktencheck-Abschnitt:
