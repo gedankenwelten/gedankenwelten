@@ -830,7 +830,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Marc Felix Serrao|Marc Felix Serrao]]** — Deutsch-brasilianischer Journalist; Chefredakteur NZZ Deutschland; Konservativ-liberales Korrektiv zum deutschen Mainstream
 
-**[[DenkerVita/Marcant|Marcant]]** — YouTuber (vollmarcant); Deradikalisierungsaktivismus durch Straßendialog; 500+ Menschen aus rechtsextremer Szene gebracht; Theodor-Heuss-Medaille 2026; Serie "Rechtsextrem oder verwirrtes Kind?"; Rechtsextremismusbekämpfung durch Respekt und Begegnung auf Augenhöhe
+**[[DenkerVita/Marcant|Marcant]]** — YouTuber (vollmarcant), geht mit Kamera auf Neonazi-Demos und spricht dort mit Jugendlichen, bevor sich die Ideologie festsetzt; Theodor-Heuss-Medaille 2026; Serie „Rechtsextrem oder verwirrtes Kind?“
 
 **[[DenkerVita/Stephan Marks|Stephan Marks]]** — Sozialwissenschaftler und Supervisor (*1951, Freiburg); fand in Interviews mit ehemaligen Hitler-Anhängern die Scham als Schlüssel (*Warum folgten sie Hitler?*, 2007) und lehrt seit *Scham – die tabuisierte Emotion* (2007), Scham zuzumuten, ohne zu beschämen
 
