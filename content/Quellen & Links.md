@@ -6,6 +6,18 @@ tags:
   - links
 ---
 
+## Renate Aris — „Wir hatten keine Kindheit“ (2026)
+
+| | |
+|---|---|
+| **Podcast / Video** | [Sie überlebte...](https://www.youtube.com/watch?v=sDO7GfN3Z3M) (MARCANT PODCAST, online seit 07.05.2026, 123 Min.) |
+| **Weitere Gespräche** | [bpb, 2023](https://www.bpb.de/themen/deutschlandarchiv/517699/ich-bin-das-letzte-mitglied-der-gemeinde-vor-1989/) · [MDR Sachsen, 27.01.2023](https://www.mdr.de/nachrichten/sachsen/chemnitz/annaberg-aue-schwarzenberg/holocaust-shoa-gedenken-zeitzeugin-ueberlebende-bombardierung-dresden-100.html) · [Der Spiegel, 28.08.2026](https://www.youtube.com/watch?v=7iWcPSa45cM) |
+| **Buch** | Renate Aris, Louis Pawellek: *Das Mädchen mit dem Stern* (2025, [DNB](https://d-nb.info/1374218170)) |
+| **Geschichte** | [Stadt Dresden, Alter Leipziger Bahnhof](https://www.dresden.de/de/kultur/erinnerungskultur-regionalgeschichte/auseinandersetzung-nationalsozialismus/orte-kontext/gedenkorte/07_01_02_Gedenkort-Alter-Leipziger-Bahnhof.php) · [Historikerkommission 2010](https://www.dresden.de/media/pdf/infoblaetter/Historikerkommission_Dresden1945_Abschlussbericht_V1_14a.pdf) · [Stille Helden, Handreichung 2018](https://www.gedenkstaette-stille-helden.de/gsh_content/gedenkstaette/Publikationen/pdf/Handreichung_LISUM_GSH_flitzen_verstecken_ueberleben_2018.pdf) |
+| **Notiz** | [[Zeitgeist/Renate Aris — Wir hatten keine Kindheit]] |
+| **Vita** | [[DenkerVita/Renate Aris]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Marcant_Sie_ueberlebte_Transkript.txt` (dazu eigene Abschrift `…_Whisper.txt`) |
+
 ## Corbyn, Polanski, Blakeley, Varoufakis — Der Tag nach dem Sieg (2026)
 
 | | |

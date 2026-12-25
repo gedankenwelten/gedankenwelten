@@ -294,6 +294,10 @@ Die Frage, in die die Nachbesprechung dieser Note führt: was die wussten, die n
 
 Marks' Interviewte erzählten mit leuchtenden Augen, Hitler habe sie angesehen; bei Lucie Kluge ist es Goebbels, der alle beim Namen kannte. Zwei Arten, sich gesehen zu fühlen.
 
+### → [[Zeitgeist/Renate Aris — Wir hatten keine Kindheit#Das linke Ohr|Renate Aris — „Wir hatten keine Kindheit“]]
+
+Kluge meinte, „jüdische Augen“ zu erkennen, und sah sie bei Goebbels. Renate Aris musste als Kind für die Kennkarte das linke Ohr zeigen, weil die Nazis glaubten, daran erkenne man Juden, so erinnert sie sich. „Das war keine Ideologie, das war eine Idiotie“, sagt sie.
+
 ---
 
 ## Weiterdenken

@@ -218,6 +218,7 @@ nicht belegt — und wird hier nicht hineingelesen.
 - [[DenkerVita/Wolfgang Kaleck]] — Kaleck liefert den Begriff für das, was nach dem Zeugnis kommt: Recht als Werkzeug der Machtlosen, Menschenrechte als „konkrete Utopie“. Dass derselbe Rechtsstaat, der den Genozid 2023 anerkannte, Jesidinnen und Jesiden in den Irak abschiebt, wirke für viele Betroffene wie Wortbruch und Doppelmoral, schreibt kupferblau; so gelesen ist das eine Lücke zwischen Recht und Handeln, wie Kaleck sie beschreibt, und die Angst, die Alomar ausspricht.
 - [[DenkerVita/Michel Friedman]] — Friedman lebt die Generation danach: Kind von Holocaust-Überlebenden, dessen öffentliches Sprechen aus einem geerbten Trauma kommt. Düzen Tekkal nennt das Jesidentum eine „traumatische Religion“, in der die eigene Vernichtung mitgezählt wird. Was bei Friedman weitergegeben wurde, hat Alomar selbst erlebt — beide zeigen, dass Zeugenschaft nicht mit der Erfahrung endet, sondern mit ihr beginnt.
 - [[DenkerVita/Anica Heinlein|Anica Heinlein]] — Sie traf in den Lagern im Nordirak überlebende Jesidinnen und fragte sie nicht nach dem Erlebten; viele erzählten trotzdem. Heinlein arbeitet für CARE (→ [[Karl-Otto Zentel und Anica Heinlein — Nothilfe und Gaza|Note]]).
+- [[DenkerVita/Renate Aris|Renate Aris]] — Auch sie überlebte als Kind eine Verfolgung, die ihre Familie auslöschen sollte, und geht damit in Schulen. Alomar trat mit siebzehn an die Öffentlichkeit, Aris erzählte ihren Mitschülerinnen erst 1994 davon. Nebeneinander gestellt haben wir sie, die Verbrechen vergleichen wir nicht.
 
 ---
 

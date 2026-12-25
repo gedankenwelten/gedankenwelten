@@ -259,6 +259,10 @@ Der Roman des Jahres 2026 fragt, wer in einem Ort fehlt: Die Lücken sind für S
 ### → [[Kultur/SRF — Eine syrische Familie kommt an#Kusai ein Schüler wie alle andern|SRF — Eine syrische Familie kommt an]]
 Rina wünscht sich Normalität und rechnet auf Jahrzehnte nicht damit. Kusai, als Kind aus Syrien in die Schweiz gekommen, sagt in der neunten Klasse: „Ich bin ein Schüler wie alle andern.“ Bei ihm war es die gut gemeinte Schonung der Freunde, die erst aufhören musste.
 
+### → [[Zeitgeist/Renate Aris — Wir hatten keine Kindheit#„Sie sind doch wie wir“|Renate Aris — „Wir hatten keine Kindheit“]]
+
+Rina wünscht sich, dass Jüdischsein ganz normal ist. Renate Aris, 1935 in Dresden geboren, erzählt, was sie oft hört, wenn sie sich als Jüdin vorstellt: „Sie sind doch wie wir.“ So unsere Einordnung: Wer das überrascht sagt, hatte vorher ein anderes Bild.
+
 ---
 
 ## Weiterdenken

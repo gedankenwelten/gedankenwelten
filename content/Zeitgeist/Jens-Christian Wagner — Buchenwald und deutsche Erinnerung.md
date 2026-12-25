@@ -328,3 +328,7 @@ Der forensische Blick auf den Tatort hat einen frühen Fall: 1964 reiste das Fra
 ### → [[Zeitgeist/Goetz Aly — Ist die AfD die neue NSDAP|Götz Aly — Ist die AfD die neue NSDAP?]]
 
 Der NS-Historiker Götz Aly wirbt dafür, auch der 17-Jährigen zu gedenken, die 1944 in die Waffen-SS kamen, und lehnt jedes Aufrechnen gegen den Holocaust ab. Der Fall Gispersleben zeigt, wie ähnliche Worte zum Aufrechnen dienen.
+
+### → [[Zeitgeist/Renate Aris — Wir hatten keine Kindheit#Der Zaun|Renate Aris — „Wir hatten keine Kindheit“]]
+
+Wagner sagt, die deutsche Gesellschaft sei wirksamer gewesen als die Zäune der SS. Renate Aris wuchs in Dresden als jüdisches Kind hinter einem Gartenzaun auf und erzählt, wer dort ein Brot herüberwarf und wer sie aus einem Hausflur auf die Straße warf, während Flugzeuge schossen. Beide waren bei Marcant zu Gast.

@@ -16,6 +16,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## A
 
+**[[DenkerVita/Renate Aris|Renate Aris]]** — Holocaust-Überlebende und Zeitzeugin (Dresden/Chemnitz), früher Kostümchefin beim DDR-Fernsehen; entging 1945 der Deportation, erzählt ohne Bitterkeit und lässt nichts weg
+
 **[[DenkerVita/Tamara Anthony|Tamara Anthony]]** — leitete 2019–2024 das ARD-Studio Peking, heute NDR Investigation, Mitgründerin von Hostwriter; was man nicht zeigen darf, gehört in den Bericht
 
 **[[DenkerVita/Sadie Alexander|Sadie Alexander]]** — Ökonomin, Anwältin und Bürgerrechtlerin (1898–1989, Philadelphia); 1921 erster Schwarzer Mensch in den USA mit einem Doktor in Ökonomie; verlangte 1945 Arbeit für alle, um die Demokratie vor der Angst zu schützen

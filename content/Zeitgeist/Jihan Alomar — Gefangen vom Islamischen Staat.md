@@ -286,6 +286,10 @@ Umerziehung und militärische Ausbildung belegt der Yale-Bericht auch für einen
 
 Das Panorama fragt, wem ein Gedenktag gehört, und führt Jihan Alomar als eine seiner Stimmen.
 
+### → [[Zeitgeist/Renate Aris — Wir hatten keine Kindheit#Der Befehl und die Bomben|Renate Aris — „Wir hatten keine Kindheit“]]
+
+Auch Renate Aris erzählt Schulklassen, wie ihre Mutter sie rettete. Im Februar 1945 riss sie den Kindern in Dresden den Stern von der Jacke und gab ihnen einen fremden Namen. Die Verbrechen vergleichen wir nicht, nebeneinander stehen zwei Frauen, die als Kinder überlebten und davon sprechen.
+
 ---
 
 ## Weiterdenken

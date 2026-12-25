@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*472 Notes — automatisch generiert · nach Thema sortiert*
+*473 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -544,6 +544,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/NDR Story — Richter und Taeter, Wiedersehen auf St. Pauli|NDR Story — Richter und Täter, Wiedersehen auf St. Pauli]] — Ein Jugendrichter im Ruhestand sucht die auf, die er als Kinder verurteilt hat, und fragt sie, ob er ihnen Unrecht getan hat. Eine Reportage über Strafe, die helfen soll, und über einen Richter, der selbst einmal auf der anderen Seite stand.
 - [[Zeitgeist/Presseclub — Reiches Energiewende|Presseclub — Reiches Energiewende: Rolle rückwärts oder wirtschaftlich vernünftig?]] — Solarförderung kappen, Gaskraftwerke bauen, das Netz bestimmt das Tempo: Der Presseclub streitet, ob Katharina Reiches Energiepolitik eine Rolle rückwärts ist oder ökonomisch vernünftig.
 - [[Zeitgeist/Ralf K. Wuestenberg — Versoehnung und Amnestie|Ralf K. Wüstenberg — Wahrheit gegen Straffreiheit]] — Südafrika bot seinen Folterern Straffreiheit an, wenn sie öffentlich die ganze Wahrheit sagten. Der Theologe Ralf K. Wüstenberg erzählt, was dieser Tausch gebracht hat, was er gekostet hat, und was Deutschland nach 1989 daraus hätte lernen können.
+- [[Zeitgeist/Renate Aris — Wir hatten keine Kindheit|Renate Aris — „Wir hatten keine Kindheit“]] — Ein Mann nagelt Bretter in eine Tür und legt Winteräpfel darauf. Dahinter stehen eine Mutter und zwei Kinder. Eines davon erzählt es, mit neunzig, jungen Leuten.
 - [[Zeitgeist/Staiy — News: Altersvorsorge 2.0, MwSt-Debatte & Demo Coline Fernandez (27.03.2026)|Staiy — News: Altersvorsorge 2.0, MwSt-Debatte & Demo Coline Fernandez (27.03.2026)]] — Die Riester-Rente geht, ein Depot ohne Garantie kommt. Staiy erklärt die Reform, die Debatte um 21 Prozent Mehrwertsteuer und eine Rede, die trotz Morddrohungen gehalten wurde.
 - [[Zeitgeist/Staiy — News: NATO-Drohung, No-Kings-Proteste & Iran-Bodenoffensive (29.03.2026)|Staiy — News: NATO-Drohung, No-Kings-Proteste & Iran-Bodenoffensive (29.03.2026)]] — Drei Wochen ohne Handy, und beim Einschalten warten 1.977 Nachrichten. Staiy beginnt mit einem Schulexperiment und kommt über die No-Kings-Proteste zu Trumps Drohung an die NATO.
 - [[Zeitgeist/Teja Tscharntke — Das grosse Artensterben|Teja Tscharntke — Das große Artensterben]] — Kleine Felder retten mehr Arten als das Biosiegel, sagt einer der meistzitierten Ökologen der Welt. Warum es trotzdem kaum jemand tut, ist für ihn eine Frage der Wahl, nicht des Wissens.

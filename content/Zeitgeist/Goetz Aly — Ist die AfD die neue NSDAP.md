@@ -346,6 +346,10 @@ Auch der Journalist Justus Bender mahnt mit dem Streit um die Arbeitslosenversic
 
 Bisky zieht dieselbe Grenze zwischen AfD und NSDAP und fragt dann, womit rechnen musste, wer die Republik verteidigte. Wo Aly die Mitte anklagt, zählt er auf, was gegen sie stand.
 
+### → [[Zeitgeist/Renate Aris — Wir hatten keine Kindheit#„Sie sind doch wie wir“|Renate Aris — „Wir hatten keine Kindheit“]]
+
+Eine Überlebende antwortet auf dieselbe Frage. „Absolut nicht“, sagt Renate Aris zum Vergleich von AfD und NSDAP, denn die Nazis wollten eine Menschengruppe vernichten. Beängstigend findet sie den Aufstieg der Partei trotzdem.
+
 ---
 
 ## Weiterdenken

@@ -44,7 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Angenommen, die Linke gewinnt. Was tut sie am Tag, an dem die Geldautomaten leer sind? Vier Menschen auf einer Londoner Bühne suchen eine Antwort, und einer macht einen Witz.
 
-> → *57 weitere in* [[Zeitgeist]]
+> → *58 weitere in* [[Zeitgeist]]
 
 ### Denker
 

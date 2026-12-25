@@ -85,6 +85,7 @@ Seine Unterlagen liegen als Vorlass im [Archiv des Fritz Bauer Instituts](https:
 - [[DenkerVita/Götz Aly|Götz Aly]] — Der Historiker ging als Schüler in München zu Bauers Vorträgen und hörte von seinen Eltern: „Wir haben gar nichts gewusst.“ Wiese warnt junge Leute vor einem anderen Satz, den viele sagten: „Ach, lass mich doch mit dem alten Quatsch in Ruhe.“
 - [[DenkerVita/Hannah Arendt|Hannah Arendt]] — „Und erst haben wir es nicht geglaubt“, sagte sie über die Nachricht von Auschwitz 1943. Wiese hielt 1945 als Gefangener die Bilder aus den Lagern für „russische Propaganda“. Sie war als Jüdin geflohen, er kam als Jugendlicher aus Hitlers Krieg; dass beide erst Beweise brauchten, stellen wir nebeneinander. 1966 schrieb sie die Einleitung zur amerikanischen Ausgabe von Bernd Naumanns Bericht über den Prozess, in dem er Ankläger war.
 - [[DenkerVita/Jens-Christian Wagner|Jens-Christian Wagner]] — Eine Reibung im Wort. Wagner besteht darauf, dass die NS-Verbrechen kein anonymer Apparat waren und Menschen mit Namen sie begingen. Wiese nannte Auschwitz einen Tötungsapparat, um gerade diese Menschen einzeln haftbar zu machen, so lesen wir es.
+- [[DenkerVita/Renate Aris|Renate Aris]] — Beide sprechen im hohen Alter noch in Schulen, er als Ankläger im Auschwitz-Prozess, sie als Überlebende. Er rät, zu widersprechen, wenn einer vom „alten Quatsch“ redet. Ihr saß ein Schüler gegenüber, der zu den Ermordeten „Na und?“ sagte, und sie fragte zurück.
 
 ## Gedankenwelten-Notes
 

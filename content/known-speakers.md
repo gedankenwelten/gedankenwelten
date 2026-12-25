@@ -2318,3 +2318,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Grace Blakeley
 **Status:** ✓ Vollanalyse → [[DenkerVita/Grace Blakeley]]
+
+## Renate Aris
+**Status:** ✓ Vollanalyse → [[DenkerVita/Renate Aris]]
