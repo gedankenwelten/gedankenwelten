@@ -405,6 +405,10 @@ Der Außenminister des Kosovo-Kriegs, siebenundzwanzig Jahre später. Nach den F
 
 „Ob Freund oder Feind“, sagt Ambos über das Völkerrecht. Jung prüft an den Sätzen deutscher Regierungssprecher, ob Berlin sich daran hält.
 
+### → [[Zeitgeist/Omer Bartov — Voelkermord verhindern|Omer Bartov — Völkermord verhindern]]
+
+Bartov, den Ambos als Genozidforscher mit einem prozesshaften Begriff nennt, beschreibt den Übergang, den Ambos juristisch trennt: Eine Vertreibung, aus der es keinen Ausgang gibt, werde genozidal. Dass Deutschland nicht auf den Gerichtshof warten darf, sagen beide.
+
 ---
 
 ## Weiterdenken

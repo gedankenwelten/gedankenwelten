@@ -345,6 +345,10 @@ Der Film zeigt die Plattformseite von Myanmar: Facebook habe dort 2013 keinen Mo
 
 Diengs Satz, Völkermord sei ein Prozess, ist bei Stanton ein ganzes Modell, mit einem Vorschlag zur Abwehr für jeden Schritt. Die Note fragt auch nach dem, was darin fehlt: den Ländern, die umkehrten.
 
+### → [[Zeitgeist/Omer Bartov — Voelkermord verhindern|Omer Bartov — Völkermord verhindern]]
+
+Bartov verlangt 2026, Deutschlands Staatsräson müsse der Schutz des Völkerrechts sein. Die Leitlinien von 2017, an die Dieng erinnert, erwähnt er nicht; zusammen gelesen fordert er etwas, das Berlin zum Teil schon aufgeschrieben hatte, so unsere Lesart.
+
 ---
 
 ## Weiterdenken

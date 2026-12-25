@@ -546,6 +546,10 @@ Die frühere Verfassungsrichterin Susanne Baer nennt den Antrag ein „fast unve
 
 Drei Wochen nach diesem Gespräch hält Jung einen Vortrag über dieselbe Doppelmoral. Zum Völkermord argumentiert er dort mit der Pflicht, ihn zu verhindern, die nicht auf ein Urteil wartet.
 
+### → [[Zeitgeist/Omer Bartov — Voelkermord verhindern|Omer Bartov — Völkermord verhindern]]
+
+Der Genozidforscher, den Jung hier anführt, mit seiner eigenen Begründung: Die Konvention verlange zu handeln, bevor Gerichte entschieden haben. Steinkes Rückfrage, warum Verbrechen gegen die Menschlichkeit nicht genauso empören, bleibt daneben stehen.
+
 ---
 
 ## Weiterdenken

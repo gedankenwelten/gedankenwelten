@@ -272,6 +272,10 @@ Ein Zeichen kann nicht widersprechen, heißt es dort; seine Bedeutung liegt im G
 
 Bei Weil macht die Gewalt den Menschen zum Ding. In Stantons Liste steht die Entmenschlichung vor dem Morden, auch wenn er keine feste Reihenfolge will. Die Interviews, die Aliza Luft ausgewertet hat, sprechen eher für Weils Reihenfolge.
 
+### → [[Zeitgeist/Omer Bartov — Voelkermord verhindern|Omer Bartov — Völkermord verhindern]]
+
+Bartov fügt der Suche nach Vorzeichen eine Frage hinzu, die in den zehn Zeilen nicht steht: Können die Menschen, die man vertreiben will, noch irgendwohin? „Ethnische Säuberung“ heißt bei ihm der Schritt vor dem Völkermord; Stanton möchte den Ausdruck ganz streichen.
+
 ---
 
 ## Weiterdenken

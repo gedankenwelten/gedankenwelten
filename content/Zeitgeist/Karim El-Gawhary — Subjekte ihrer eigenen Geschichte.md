@@ -349,6 +349,10 @@ Das erste Dorf nach der Front, in diesem Fall eine Stadt: ein gezeichneter Film 
 ### → [[Zeitgeist/ARD-Korrespondentinnen — Schrumpfende Spielraeume|ARD-Korrespondentinnen — Schrumpfende Spielräume]]
 Sophie von der Tann, von der El-Gawhary hier spricht, erzählt auf der re:publica selbst von ihrer Arbeit und von den Ortskräften, deren Namen man zu selten liest.
 
+### → [[Zeitgeist/Omer Bartov — Voelkermord verhindern|Omer Bartov — Völkermord verhindern]]
+
+El-Gawhary will offen darüber reden, dass die zwei Lehren aus dem Holocaust kollidieren. Der Historiker Bartov schlägt eine Rangfolge vor: Staatsräson solle zuerst der Schutz von Völkerrecht und Menschenrechten sein, und die Verantwortung für Israel bestehe darin, dem Land zu einem Recht für alle zu helfen.
+
 ---
 
 ## Weiterdenken

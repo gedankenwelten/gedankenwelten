@@ -72,6 +72,7 @@ Inon steht in der Tradition der israelischen Friedens- und Koexistenzbewegung (n
 ## Verbindungen zu anderen Denkern
 
 - **[[DenkerVita/Aziz Abu Sarah|Aziz Abu Sarah]]** — sein palästinensischer Partner. Beide verloren nahe Angehörige durch den Konflikt (Inon seine Eltern am 7. Oktober, Abu Sarah seinen Bruder Tayseer) und entschieden sich gemeinsam gegen Rache. Zusammen Co-CEOs von InterAct International, Co-Autoren von *The Future Is Peace* und Stimmen des TED-Talks „A Palestinian and an Israeli, Face to Face".
+- **[[DenkerVita/Omer Bartov|Omer Bartov]]** — in seinem Guardian-Essay von 2024 erzählt ein Freund Bartovs, er gebe Inon recht und finde doch nicht die Kraft, ihm zu folgen.
 
 ## Gedankenwelten-Notes
 

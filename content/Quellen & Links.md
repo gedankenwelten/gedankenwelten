@@ -6,6 +6,17 @@ tags:
   - links
 ---
 
+## Omer Bartov — Völkermord verhindern (2026)
+
+| | |
+|---|---|
+| **Vortrag / Video** | [Preventing Genocide, Keynote](https://www.youtube.com/watch?v=R15rRUYymho) (Heinrich-Böll-Stiftung, 11.12.2026, 45 Min., CC BY) · [Konferenzseite](https://calendar.boell.de/en/event/preventing-genocide) |
+| **Notiz** | [[Zeitgeist/Omer Bartov — Voelkermord verhindern]] |
+| **DenkerVita** | [[DenkerVita/Omer Bartov]] (neu) |
+| **Transkript** | `Gedankenwelten/Transkripte/Bartov_Preventing_Genocide_Transkript.txt` (englischer Originalton) |
+| **Recht** | [IGH, Gambia gegen Myanmar, Urteil vom 19.11.2026](https://courthousenews.com/wp-content/uploads/2026/11/the-gambia-v-myanmar-icj-judgment.pdf) · [IGH, Fall 192](https://www.icj-cij.org/case/192) · [IGH, Fall 193](https://www.icj-cij.org/case/193) |
+| **Einwände** | [Cohen & Shany 2026](https://www.justsecurity.org/165595/gambia-myanmar-unsettling-law-of-genocide/) · [Berenbaum & Rosensaft 2025](https://ejewishphilanthropy.com/not-genocide-a-response-to-omer-bartov/) |
+
 ## Gregory Stanton — Die zehn Stufen des Völkermords (2026)
 
 | | |

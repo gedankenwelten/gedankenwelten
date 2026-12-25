@@ -108,6 +108,7 @@ Sie hat sich mit Namen an deutschen Stimmen gerieben: in Aufsätzen über Gabrie
 - [[DenkerVita/Stefan Creuzberger|Stefan Creuzberger]] — Zwei Historiker gegen dieselbe deutsche Verkürzung: Er erinnert daran, dass der Vernichtungskrieg zu einem Großteil auf ukrainischem und belarussischem Boden geführt wurde, sie fragt, warum Deutschland fast nur nach Moskau sah.
 - [[DenkerVita/Michael Thumann|Michael Thumann]] — Beide lehnen die Erzählung ab, Russland reagiere nur auf den Westen; Thumann datiert Putins Nationalismus auf 2012, Davies findet die imperiale Haltung gegenüber der Ukraine schon im Zarenreich.
 - [[DenkerVita/Joerg Baberowski|Jörg Baberowski]] — Der Gewalthistoriker erklärt Gewalt aus ihrer eigenen Dynamik; Davies' „nicht geplant, aber benutzt“ steht ihm beim Holodomor nahe und gibt der Gewalt doch eine Richtung gegen die ukrainische Nation.
+- [[DenkerVita/Omer Bartov|Omer Bartov]] — Sein Buch über Buczacz empfiehlt sie zum Holocaust in der Westukraine.
 
 ---
 

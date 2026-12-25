@@ -44,7 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Wann heißt ein Angriff Verbrechen und wann komplex? Tilo Jung legt Sätze deutscher Regierungen nebeneinander. Wir haben die Protokolle dazu gelesen, auch die Zeile danach.
 
-> → *59 weitere in* [[Zeitgeist]]
+> → *60 weitere in* [[Zeitgeist]]
 
 ### Denker
 

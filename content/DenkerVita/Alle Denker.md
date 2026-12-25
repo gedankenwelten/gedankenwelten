@@ -70,6 +70,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Andreas Bartels|Andreas Bartels]]** — Neurowissenschaftler (Universität Tübingen, CIN), Leiter des Vision and Cognition Lab; bei Semir Zeki (UCL) Co-Autor der ersten fMRT-Studien zur romantischen und mütterlichen Liebe (2000, 2004), heute Forschung zu Bewegungssehen und visueller Stabilität
 
+**[[DenkerVita/Omer Bartov|Omer Bartov]]** — Israelisch-amerikanischer Historiker (* 1954, Brown University); erforschte die Verbrechen der Wehrmacht und den Mord an den Juden von Buczacz, nennt Israels Vorgehen in Gaza seit 2024 genozidal; *Anatomie eines Genozids* (2021), *Israel – Was lief falsch?* (2026)
+
 **[[DenkerVita/Andreas Kemper|Andreas Kemper]]** — Soziologe und Publizist, machte mit Heike Weinbach den Begriff Klassismus bekannt; Recherchen zu den Gründungsnetzwerken der AfD, zur Landolf-Ladig-Frage um Björn Höcke, zum Adel im Antifeminismus und zu Privatstädten; Faschismen im Plural (völkisch, klerikal, postfordistisch)
 
 **[[DenkerVita/Andreas Loeschel|Andreas Löschel]]** — Energieökonom, Professor Ruhr-Universität Bochum; Vorsitzender der Expertenkommission zum Energiewende-Monitoring; IPCC Koordinierender Leitautor Energiesysteme 7. Sachstandsbericht; Dreikonflikt Energiewende (Bezahlbarkeit, Klimaschutz, Resilienz), verhaltensökonomische Strommarktfundierung; Deutscher Wirtschaftspreis 2022

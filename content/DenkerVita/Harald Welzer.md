@@ -136,6 +136,10 @@ Welzer fragt, welche Deutungsrahmen das Töten zur Arbeit machten; Heitmeyer fra
 - [[DenkerVita/Alice Bota|Alice Bota]] — glaubt an den Impuls, die Familiengeschichte zu kennen, auch wenn die Großeltern Täter waren.
 - [[DenkerVita/Shida Bazyar|Shida Bazyar]] — Erzählt in *Die Lücken* an einer Mitläuferin, wie eine Familie ihre Geschichte umbaut, bis nach drei Generationen Widerstand daraus geworden ist. Wo Welzer den Referenzrahmen der Täter untersucht, besteht sie bei ihren Figuren auf der Entscheidung.
 
+### → [[DenkerVita/Omer Bartov|Omer Bartov]]
+
+Der Historiker der Wehrmacht hält die verinnerlichte Ideologie für entscheidend, wo Welzer Situation und Gruppe findet.
+
 ---
 - **[[DenkerVita/Teja Tscharntke|Teja Tscharntke]]** — Nennt seinen Vater ohne Milderung einen NSDAP-Aktivisten, ein Gegenfall zu *Opa war kein Nazi*.
 - [[DenkerVita/Hanna Pfeifer|Hanna Pfeifer]] — Die Gewaltforscherin findet bei jedem Gewaltakteur eine Selbstrechtfertigung („nicht alles, was legitimiert ist, ist auch legitim“). Welzers Täter, die sich im Recht fühlten, sind der Fall, an dem sie Simone Weils Symmetrie von Täter und Opfer bestreitet.

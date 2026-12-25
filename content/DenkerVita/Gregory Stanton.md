@@ -104,6 +104,7 @@ Genocide Watch urteilt auch über Konflikte, die noch andauern. Die folgenden Ei
 - [[DenkerVita/Susan Benesch|Susan Benesch]] — Sie fragt, welche Rede Gewalt wahrscheinlicher macht. Was bei Stanton einer von zehn Vorgängen ist, erforscht sie für sich, so lesen wir beide.
 - [[DenkerVita/Hanna Pfeifer|Hanna Pfeifer]] — Mit der Genozidforschung liest auch sie die Entmenschlichung in der Sprache als Frühwarnzeichen.
 - [[DenkerVita/Liya Yu|Liya Yu]] — Wenn das Gehirn schon im Alltag entmenschlicht, wie sie sagt, dann verrät Stantons vierte Stufe allein wenig über das, was kommt. Die Folgerung ist unsere.
+- [[DenkerVita/Omer Bartov|Omer Bartov]] — Beide nennen Gaza einen Völkermord; den 7. Oktober nennt Bartov ein Kriegsverbrechen und ein Verbrechen gegen die Menschlichkeit, Genocide Watch sprach von Akten des Völkermords.
 
 ---
 

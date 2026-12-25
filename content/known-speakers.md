@@ -3,6 +3,9 @@ title: Known Speakers — DenkerVita Index
 tags: [meta]
 ---
 
+## Omer Bartov
+**Status:** ✓ Vollanalyse → [[DenkerVita/Omer Bartov]]
+
 ## Cornelia Mooslechner-Brüll
 **Status:** ✓ Vollanalyse → [[DenkerVita/Cornelia Mooslechner-Bruell]]
 
