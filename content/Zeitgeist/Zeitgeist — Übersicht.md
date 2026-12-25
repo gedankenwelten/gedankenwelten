@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*484 Notes — automatisch generiert · nach Thema sortiert*
+*485 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -503,6 +503,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Nicole Bendsen - Zirkulaerer Wert statt lineares Risiko|Nicole Bendsen — Zirkulärer Wert statt lineares Risiko]] — Nur 7 % der globalen Materialströme kehren in den Kreislauf zurück. Nicole Bendsen will die Bewertungslogik der Wirtschaft drehen: Zirkularität nicht als Moral, sondern als Risikorechnung.
 - [[Zeitgeist/Patrick Legun — Die Ziegelsklaven von Lahore|Patrick Legun — Die Ziegelsklaven von Lahore]] — Ein Kredit in der Not, ein Vertrag, den niemand lesen kann — und eine Familie, die drei Generationen später noch Ziegel formt für eine Schuld, deren Anfang der Vater nicht kennt.
 - [[Zeitgeist/phoenix-Runde — Rentenreform Wer gewinnt wer verliert|phoenix-Runde — Rentenreform: Wer gewinnt, wer verliert?]] — Rente zwischen Nachhaltigkeit und Gerechtigkeit — wenn das Reformpaket nur als Ganzes trägt: Wer schultert die Last des längeren Lebens, und wer entscheidet, was fair heißt?
+- [[Zeitgeist/Ramona Wuttig — Aller Aufstieg ist schwer|Ramona Wuttig — Aller Aufstieg ist schwer]] — Ein Haus mit einem Wasserhahn, ein Sack altes Brot, eine Lehrerin, die zuhört. Die Soziologin Ramona Wuttig ist aufgestiegen und will gerade darum kein Beweis dafür sein, dass es jeder kann.
 - [[Zeitgeist/Raul Krauthausen — Teilgabe statt Teilhabe|Raúl Krauthausen — Teilgabe statt Teilhabe]] — Wer schenkt, kann zurücknehmen, und wer beschenkt wird, schuldet Dank. Raúl Krauthausen fragt, wie eine Gesellschaft aussähe, in der Behinderte selbst großzügig sein können.
 - [[Zeitgeist/rp26 — KIs unsichtbare Arbeitskraefte|rp26 — KIs unsichtbare Arbeitskräfte]] — Er trainierte die KI, die Berlins Straßen erkennt, und bekam kein Visum, um in Berlin darüber zu sprechen. Ein Talk über die Datenarbeiter des Globalen Südens, die KI erst möglich machen.
 - [[Zeitgeist/Sigl-Gloeckner und Kaczmarczyk — Geld ist genug da|Sigl-Glöckner & Kaczmarczyk — Geld ist genug da?]] — Die 60-Prozent-Grenze stammt aus einer Fußnote, die sich selbst Zufall nennt. Vier Stimmen fragen, ob Knappheit eine Tatsache ist oder eine Entscheidung — und wem sie dient.

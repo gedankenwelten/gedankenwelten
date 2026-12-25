@@ -398,6 +398,10 @@ bell hooks kritisierte schon 2000 einen Feminismus, der bürgerliche Frauen in m
 
 Eine Gegenstimme aus Japan: Für Hartmann entscheidet die soziale Position, die Soziologin Chizuko Ueno sagt, in Japan wirke das Geschlecht so wie anderswo Rasse und Klasse. Beide beschreiben Führungsschichten, die sich immer wieder selbst hervorbringen (unsere Gegenüberstellung).
 
+### → [[Zeitgeist/Ramona Wuttig — Aller Aufstieg ist schwer#Wer nicht am Tisch sitzt|Ramona Wuttig — Aller Aufstieg ist schwer]]
+
+Hartmann beschreibt, wer auswählt, die Erfurter Stadträtin Ramona Wuttig, wer gar nicht erst zur Wahl steht. Politik verlange viel unbezahlte Arbeit zu Zeiten, die für Menschen im Schichtdienst „absolut feindlich“ seien. Im Dezember 2026 war Hartmann Gast in ihrem Podcast.
+
 ---
 
 ## Weiterdenken

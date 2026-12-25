@@ -286,6 +286,10 @@ Hensel sagt, die soziale Frage werde nach rechts delegiert. Mau fragt an anderer
 
 Budes Kränkung und Hensels Konflikt stehen dort neben den anderen Antworten und neben den Studien, die sie prüfen.
 
+### → [[Zeitgeist/Ramona Wuttig — Aller Aufstieg ist schwer#Die Männer, die bleiben|Ramona Wuttig — Aller Aufstieg ist schwer]]
+
+Was aus Hensels Vorsprung wird, wenn die jungen Frauen gehen, erzählt Ramona Wuttig. Zurück blieben Männer, die sich eine Familie wünschen und niemanden dafür finden. Die Nachbesprechung dort zeigt, dass so große Lücken selten sind und die Frauen heute eher in ostdeutsche Städte ziehen als in den Westen.
+
 ---
 
 ## Weiterdenken

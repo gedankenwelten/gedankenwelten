@@ -360,6 +360,10 @@ Eribon floh aus seiner Herkunft, bell hooks wollte ihr treu bleiben; Bärfuss' Z
 
 Der Historiker stellt neben die großen Vermögen die vielen, die Schulden erben, und sagt, über sie werde kaum geredet. Bärfuss' Kiste gehört dazu. Dinkels offene Frage, warum Freunde so selten im Testament stehen, liest sich neben Bärfuss' Satz über Fürsorge jenseits der Familie besonders gut.
 
+### → [[Zeitgeist/Ramona Wuttig — Aller Aufstieg ist schwer#Die Galionsfigur, die nicht will|Ramona Wuttig — Aller Aufstieg ist schwer]]
+
+Auch die Soziologin Ramona Wuttig kam aus der Armut und will kein Beweis dafür sein, dass es jeder schafft. Wo Bärfuss seine Gesundheit nennt, nennt sie eine Lehrerin, eine Frau vom Jugendamt, eine vom BAföG und eine Professorin.
+
 ---
 
 ## Weiterdenken

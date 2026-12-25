@@ -349,6 +349,10 @@ Eine Küche ohne Schlange und ohne Nachweis: In der Ada-Kantine essen Bedürftig
 
 Recht oder Almosen, im großen Maßstab: In Kalifornien schloss 2026 eine Schule, die das Ehepaar Chan und Zuckerberg finanziert hatte, und der öffentliche Schulbezirk musste Platz schaffen.
 
+### → [[Zeitgeist/Ramona Wuttig — Aller Aufstieg ist schwer#Dieselbe Bluse|Ramona Wuttig — Aller Aufstieg ist schwer]]
+
+Wie sich der Blick der anderen von innen anfühlt, erzählt Ramona Wuttig aus ihrer Kindheit in Thüringen. An der Kleiderkammer achteten die Großeltern darauf, dass sie niemand sah. Heute kauft sie freiwillig gebraucht, und es gilt als vernünftig.
+
 ---
 
 ## Weiterdenken

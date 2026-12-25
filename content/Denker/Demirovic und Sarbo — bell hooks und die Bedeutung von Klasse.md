@@ -298,6 +298,10 @@ Die Ökonomin Imola Málek rät jungen Roma, sich vorbildlich zu verhalten, und 
 
 Weiße und Schwarze Arme in einem gemeinsamen Kampf, das schlug schon 1930 die Ökonomin Sadie Alexander vor, über Gewerkschaft und Lohn. Dass beide zusammengehören, ist unsere Brücke; hooks nennt sie in den Auszügen hier nicht.
 
+### → [[Zeitgeist/Ramona Wuttig — Aller Aufstieg ist schwer#Wer nicht am Tisch sitzt|Ramona Wuttig — Aller Aufstieg ist schwer]]
+
+Aus einem Dorf in Thüringen kommt ein verwandter Befund: Auch progressive Menschen hätten oft ein Klassismusproblem, sagt die Soziologin Ramona Wuttig. Wie hooks geht sie von der eigenen Kindheit aus. Und wie Sarbo bei hooks die Ausbeutung vermisst, vermisst bei Wuttig ein Kritiker von links die Frage nach dem Eigentum.
+
 ---
 
 ## Weiterdenken

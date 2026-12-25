@@ -281,6 +281,10 @@ Die große Form dessen, was Harry im Kleinen tut: Tafeln, Restos du Cœur und Fo
 
 In Frankfurt wird aus dem, was der Markt übrig lässt, ein Menü, und Freiwillige bringen es an den Tisch. Auch dort muss niemand etwas nachweisen. Einem Gast schmeckt das Brot nicht, und die Reporterin merkt, dass sie Dankbarkeit erwartet hatte.
 
+### → [[Zeitgeist/Ramona Wuttig — Aller Aufstieg ist schwer#Wer nicht am Tisch sitzt|Ramona Wuttig — Aller Aufstieg ist schwer]]
+
+In Erfurt setzt sich die Stadträtin Ramona Wuttig für bessere Schlafplätze im Winter ein und für einen Ort, an den Obdachlose ihren Hund mitnehmen dürfen. Damit könne man keinen Wahlkampf gewinnen, sagt sie. Eine Wohnung will sie ihnen ohne Bedingungen geben.
+
 ---
 
 ## Weiterdenken

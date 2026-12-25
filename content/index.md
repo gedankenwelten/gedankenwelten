@@ -44,7 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Wie hätte sich das Ende von Weimar verhindern lassen? Jens Bisky sagt: Ich weiß es nicht. Er zählt sieben Dinge auf, mit denen rechnen musste, wer es versuchte.
 
-> → *71 weitere in* [[Zeitgeist]]
+> → *72 weitere in* [[Zeitgeist]]
 
 ### Denker
 

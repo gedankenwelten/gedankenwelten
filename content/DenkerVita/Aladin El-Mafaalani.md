@@ -121,6 +121,10 @@ Der Journalist nennt das Internet die gemeinsame Ursache des Rechtspopulismus, E
 
 Dasselbe Rätsel, stabile Einstellungen in einer aufgewühlten Gesellschaft. El-Mafaalani löst es über die Misstrauischen, die einander gefunden haben, Kumkar über die Form der öffentlichen Rede.
 
+### → [[DenkerVita/Ramona Wuttig|Ramona Wuttig]]
+
+Das Gegenstück zu seinem Schulweg, so unsere Gegenüberstellung: Sie hatte gute Noten und kam trotzdem auf die Regelschule, ihn meldete der Vater trotz Hauptschulempfehlung am Gymnasium an.
+
 ## Gedankenwelten-Notes
 
 **Wo er spricht**

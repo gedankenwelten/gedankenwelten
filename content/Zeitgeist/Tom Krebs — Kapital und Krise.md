@@ -358,6 +358,10 @@ Kaczmarczyk, der an Krebs' Kompetenzzentrum forscht, geht in der Gaskrise 2026 w
 
 Miriam Rehm übernimmt die „geplante Marktwirtschaft“ und die Rüstungsstudie mit Kaczmarczyk und teilt den Vorbehalt, dass öffentliches Eigentum allein noch nichts löst; ihr Beispiel ist die Wiener Zentralsparkasse.
 
+### → [[Zeitgeist/Ramona Wuttig — Aller Aufstieg ist schwer#Ein zweites Brot|Ramona Wuttig — Aller Aufstieg ist schwer]]
+
+Was für die folgt, die nicht arbeiten können, beantwortet Ramona Wuttig in einer Podcastfolge, in der auch Krebs zu Gast ist. Ein menschenwürdiges Leben müsse sich niemand verdienen, auch nicht durch Arbeit. Krebs setzt beim eigenen Einkommen an, sie beim Boden für alle.
+
 ---
 
 ## Weiterdenken

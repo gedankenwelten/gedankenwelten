@@ -399,6 +399,10 @@ Der Philosoph Philipp Hübl erzählte beim selben Gastgeber ein halbes Jahr zuvo
 
 Sauer ist das Bild vom bösen Reichen zu bequem. Giridharadas bedient es streckenweise, sein stärkstes Argument kommt aber ohne Schurken aus: Auch wer Gutes will, entscheidet beim Spenden allein.
 
+### → [[Zeitgeist/Ramona Wuttig — Aller Aufstieg ist schwer#Wozu man die Armen braucht|Ramona Wuttig — Aller Aufstieg ist schwer]]
+
+Die Soziologin Ramona Wuttig erklärt, was die Rangfolge am Laufen hält: Wer für einen mäßigen Lohn arbeitet, sieht die ganz unten und strengt sich weiter an. Den Boden, den Sauer will, fordert sie auch, bezahlt von denen, die viel haben.
+
 ---
 
 ## Weiterdenken

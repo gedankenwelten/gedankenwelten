@@ -97,6 +97,7 @@ Butterwegge ist ideologisch der **Linken zuzuordnen**, partizipiert aber in der 
 - [[DenkerVita/Hans-Jürgen Völz|Hans-Jürgen Völz]] — Sein direkter Gegenspieler in der phoenixRunde: Für Völz leidet der Sozialstaat an Ineffizienz und Lohnzusatzkosten, für Butterwegge an Demontage, und dieselbe Zahl, die obersten zehn Prozent tragen 55 Prozent der Einkommensteuer, lesen beide genau umgekehrt.
 - [[DenkerVita/Cordula Tutt|Cordula Tutt]] — Sie hält den Demografiefaktor für biologische Realität, er nennt genau diese Rahmung „biologistisch“; nahe kommen sie sich im Ärger über Leistungen, die an der Not vorbeigehen, bei Tutt das Pflegegeld ohne Pflege, bei Butterwegge die Beamtenpension, die er Rentnern nach 45 Arbeitsjahren nicht erklären kann.
 - [[DenkerVita/Christine Dankbar|Christine Dankbar]] — Am selben Tisch verbündet in der Sorge, dass Abstiegsangst die AfD nährt und der Sozialstaat darum nicht angetastet werden darf, aber getrennt im Mittel: Sie will ihn schlanker und zugänglicher machen, er die Eigentumsverhältnisse und das Steuersystem ändern.
+- [[DenkerVita/Ramona Wuttig|Ramona Wuttig]] — Mit ihr saß er im Dezember 2025 auf einem Podium und gab ihr in der Kritik am Schulsystem recht. Bildung allein, fügte er an, reiche heute nicht, um aus der Armut zu kommen. Vom Klassenkampf grenzte sie sich am selben Abend ab.
 
 ---
 

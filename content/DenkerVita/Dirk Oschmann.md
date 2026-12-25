@@ -104,6 +104,7 @@ Ein Widerspruch steckt im Potsdamer Gespräch selbst. Wo Kowalczuk Wahlverhalten
 - [[DenkerVita/Herfried Münkler|Herfried Münkler]] — die Gegenposition: Münklers Erklärung über die DDR-Prägung ist das, was Oschmann Pathologisierung nennt.
 - [[DenkerVita/Ivan Krastev|Ivan Krastev]] — „Imitation als Demütigung“, die europäische Fassung des westlichen Blicks auf den Osten.
 - [[DenkerVita/Juergen Angelow|Jürgen Angelow]] — Der Historiker nennt den Wechsel der ostdeutschen Funktionseliten nach 1990 einen historischen Fehler; so unsere Lesart: die Vorgeschichte zu dem westdeutsch besetzten Diskurs, den Oschmann beschreibt.
+- [[DenkerVita/Ramona Wuttig|Ramona Wuttig]] — Auch sie kommt aus einer Arbeiterfamilie in Thüringen, eine Generation jünger. Auch sie will mehr Ostdeutsche dort sehen, wo entschieden wird; die Quote, für die er inzwischen ist, lehnt sie ab.
 
 ## Gedankenwelten-Notes
 

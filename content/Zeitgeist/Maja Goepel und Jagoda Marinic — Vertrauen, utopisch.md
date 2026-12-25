@@ -506,6 +506,10 @@ Auch Mai Thi Nguyen-Kim setzt auf den Onkel. Wer ein gutes Verhältnis zu ihm ha
 
 Auch Speit rät, Angehörige zu fragen statt sie zu widerlegen. Die Nachbesprechung dort sieht nach, was die Forschung über solche Gespräche weiß: Zuhören allein überzeugt nicht, eine erzählte Geschichte schon eher.
 
+### → [[Zeitgeist/Ramona Wuttig — Aller Aufstieg ist schwer#Was kann ein einzelner Mensch ausrichten?|Ramona Wuttig — Aller Aufstieg ist schwer]]
+
+Ob sich so ein Mensch organisieren lässt, hat eine Studie in Bonn und Köln geprüft. Kindern aus benachteiligten Familien wurde per Los für ein Jahr ein studentischer Mentor angeboten, und 59 statt 49 von hundert wechselten danach auf eine Schulform, die zum Abitur führt. Zwei Drittel des Abstands zu den besser gestellten Kindern blieben.
+
 ---
 
 ## Weiterdenken
