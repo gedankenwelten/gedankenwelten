@@ -259,6 +259,10 @@ Zu viel kann es auch für die Gruppe werden: Wo Kooperierende Trittbrettfahrer n
 
 ## Verbindungen
 
+### → [[Kultur/Hans Maggi — Liberia und Sierra Leone|Hans Maggi — Liberia und Sierra Leone]]
+
+In Kurdistan wird Hans Maggi beschenkt, in Liberia gibt er selbst, je 150 Dollar für zwei kaputte Brunnen. Danach fragt er sich, ob es richtig war und ob er es nicht auch für sich getan hat.
+
 ### → [[Wie kann Demokratie funktionieren|Wie kann Demokratie funktionieren?]]
 
 Brosdas Zurückhaltung, ein Recht nicht bis zum Letzten auszureizen, und Schmitts Frage, ob man großzügig mit der Demokratie ist, wenn man das eigene Anliegen in die Verfassung schreibt, stehen dort unter „Wie schützen Institutionen die Demokratie vor Willkür?“.

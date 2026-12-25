@@ -415,6 +415,10 @@ Die Spargruppen selbst sind gut untersucht. In Ghana, Malawi und Uganda machten 
 
 Dieselbe Forderung, dieselbe Weigerung: Auch Ärzte ohne Grenzen sollte Israel die Daten seiner Mitarbeiter geben, bot im Januar 2026 eine begrenzte Liste an und zog das Angebot eine Woche später zurück. Ende Februar mussten die letzten internationalen Kräfte Gaza verlassen. Die frühere Diplomatin Catherine Royle meint dort, Erklärungen, nach denen sich alle besser fühlen, änderten für die Menschen in Gaza nichts, manchmal helfe stiller Druck mehr. Heinlein glaubt nicht, dass hinter verschlossenen Türen mehr bewegt wird.
 
+### → [[Kultur/Hans Maggi — Liberia und Sierra Leone|Hans Maggi — Liberia und Sierra Leone]]
+
+Hilfe ohne Organisation: Ein Reisender bezahlt in zwei Dörfern die Reparatur eines Brunnens und erfährt nie, ob sie stattfand. Zentel und Heinlein arbeiten bei einer, und unter „Was bringt Entwicklungshilfe“ steht, was man über die Wirkung weiß, so unsere Brücke.
+
 ### → [[Konstantin Flemig — Sudan Chlorbomben im vergessenen Krieg]]
 
 Hier hat die Sorge vor dem Missbrauch von Hilfsgütern einen konkreten Fall, und CARE kommt darin vor. Ein durchgestochenes Dossier legt nahe, dass Sudans Armee 2024 Chlor für Bomben aus einem Wasserwerk holte, das auch CARE, das Rote Kreuz und UNICEF beliefert hatten; ob die Flaschen aus den Hilfslieferungen stammten, ist offen. Flemig sieht auch die andere Seite: Ohne Chlor kommt die Cholera. Liest man beide Notes zusammen, ist Kontrolle begründbar, und es bleibt die Frage, wer für die Zeit geradesteht, in der Zelte und Entsalzungsanlagen liegen bleiben.

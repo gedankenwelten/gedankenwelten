@@ -96,6 +96,10 @@ Die Gedankenwelten (luc)
 
 ### Kultur
 
+> **25.12.** — [[Kultur/Hans Maggi — Liberia und Sierra Leone|Hans Maggi — Liberia und Sierra Leone]]
+>
+> Zwei Dörfer im Regenwald, zwei kaputte Brunnen, eine halbe Stunde Tanz. Gut eine Woche später fährt derselbe Mann neun Stunden lang an allen Menschen vorbei.
+
 > **25.12.** — [[Kultur/Hans Maggi — Sokotra|Hans Maggi — Sokotra]]
 >
 > Allein mit dem Rad über eine Insel am Rand des Krieges: Kinder, die rennen, ein Berg ohne Wasser, eine Ziege im Arm und ein Mann von vierundsechzig Jahren, der in seiner Höhle den ganzen Tag singt.
@@ -112,11 +116,7 @@ Die Gedankenwelten (luc)
 >
 > Herminia ist 84 und hat keine Zeit. In Pescueza, einem Dorf mit rund 150 Leuten, sollen die Alten bleiben können, solange es irgend geht. Was es braucht, damit am Tisch niemand fehlt.
 
-> **23.12.** — [[Kultur/ARTE Re — Italiens neue Landwirte|ARTE Re — Italiens neue Landwirte]]
->
-> Zwei Freunde aus einer Karosseriewerkstatt räumen Brombeeren aus einem Hang bei Genua, ein Anthropologe streitet in Rom um 22 Hektar. Keiner von ihnen hat einen Hof geerbt, und reich wird auch keiner.
-
-> → *6 weitere in* [[Kultur]]
+> → *7 weitere in* [[Kultur]]
 
 ### Panorama
 

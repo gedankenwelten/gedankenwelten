@@ -304,6 +304,7 @@ Und wer an die Wurzel will, landet bei einer Politik, die mit Kinderarbeit auf d
 | [[Malala Yousafzai — Ein optimistischer Blick auf die Zukunft der Maedchenbildung\|Malala Yousafzai — Mädchenbildung]] | Schule als die Fähigkeit, ein eigenes Leben zu träumen |
 | [[Henrike von Scheliha und Aladin El-Mafaalani — Minderheitenschutz fuer Kinder\|Scheliha und El-Mafaalani — Minderheitenschutz für Kinder?]] | Kinder als Minderheit ohne Stimme, auch bei uns |
 | [[Christoph Butterwegge — Armut NEU DENKEN]] | Armut als Lage, nicht als Schuld |
+| [[Hans Maggi — Liberia und Sierra Leone#Sechzig Leone\|Hans Maggi — Liberia und Sierra Leone]] | Eine Diamantmine in Sierra Leone: Der Manager sagt selbst, es sei nicht richtig, und dass die Kinder damit ihre Schule bezahlen |
 
 ---
 

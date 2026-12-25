@@ -2,7 +2,7 @@
 title: Hans Maggi — DenkerVita
 description: "Hans Maggi fuhr mit Franzy in gut 800 Tagen ohne Flugzeug um die Welt. Seither radelt er allein dorthin, wo selten Fremde hinkommen, und filmt vor allem die Begegnungen."
 date: 2026-06-21
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-25
 raetsel: "Die Ärzte nahmen ihm das Rennen. Er behielt die Beine und verlor die Eile."
 tags: [denker-vita, reise, fahrrad, begegnung, gastfreundschaft, deutschland]
 ---
@@ -19,7 +19,7 @@ tags: [denker-vita, reise, fahrrad, begegnung, gastfreundschaft, deutschland]
 
 </details>
 
-→ Gedankenwelten-Notes: [[Hans Maggi — Aufbruch und Alpen]] · [[Hans Maggi — Das Knie und das Meer]] · [[Hans Maggi — Geradeaus, no problem]] · [[Hans Maggi — Kurdistan im Nordirak]] · [[Hans Maggi — Sokotra]]
+→ Gedankenwelten-Notes: [[Hans Maggi — Aufbruch und Alpen]] · [[Hans Maggi — Das Knie und das Meer]] · [[Hans Maggi — Geradeaus, no problem]] · [[Hans Maggi — Kurdistan im Nordirak]] · [[Hans Maggi — Sokotra]] · [[Hans Maggi — Liberia und Sierra Leone]]
 
 ---
 
@@ -66,7 +66,7 @@ Nach ein paar Monaten im Erzgebirge zog Hans zu Franzy nach Bozen ([Live-Stream,
 
 **Sokotra, November 2025.** Allein auf der jemenitischen Insel, mit Sondererlaubnis einer örtlichen Reiseagentur. Er fuhr ein neues Bambus-Gravelrad mit Mountainbike-Schaltung ([Jemen #1, ▶ 16:49](https://www.youtube.com/watch?v=rdPiTOrRfwc&t=1009); [Jemen #3, ▶ 46:38](https://www.youtube.com/watch?v=sOgUYEeIcpE&t=2798)). → [[Hans Maggi — Sokotra]]
 
-**Liberia und Sierra Leone, Februar 2026.** Die angekündigte Afrika-Reise begann in Monrovia und führte so tief wie möglich in den letzten großen Regenwald Westafrikas, von Dorf zu Dorf ([Afrika #1](https://www.youtube.com/watch?v=EcyoJXQ-4k4)). In Sierra Leone kam er mit Malaria ins Krankenhaus ([#5, ▶ 41:18](https://www.youtube.com/watch?v=Gciw1juO8jY&t=2478)). Nach acht Tagen Malaria fuhr er noch in die Diamantenstadt Koidu und weiter auf Dschungelpfaden in die Berge. Als ihm dort, noch geschwächt, ein Buschfeuer den Weg abschnitt, brach er die Tour ab: „Gesundheit ist mir einfach viel wichtiger“ ([#6, ▶ 41:52](https://www.youtube.com/watch?v=ikcjl-2QTU8&t=2512)).
+**Liberia und Sierra Leone, Februar 2026.** Die Reise begann in Monrovia und führte so tief wie möglich in den Regenwald, von Dorf zu Dorf ([Afrika #1](https://www.youtube.com/watch?v=EcyoJXQ-4k4)). In zwei Dörfern gab er je 150 Dollar für einen kaputten Brunnen ([#2, ▶ 15:17](https://www.youtube.com/watch?v=m05PhviN9jc&t=917), [#3, ▶ 17:05](https://www.youtube.com/watch?v=m0SRx1foO3Q&t=1025)). Liberia habe er „echt genossen“, sagt er im Podcast, Sierra Leone habe ihn „mental gebrochen“, weil fast jeder am Straßenrand Geld gewollt habe ([▶ 72:56](https://www.youtube.com/watch?v=77a2R6GuVl8&t=4376)). In der Diamantenstadt Koidu kam er mit Malaria ins Krankenhaus ([#5, ▶ 41:49](https://www.youtube.com/watch?v=Gciw1juO8jY&t=2509)). Nach acht Tagen fuhr er noch einmal los, auf kleinen Pfaden nach Norden in die Berge. Als ihm dort, noch geschwächt, ein Buschfeuer den Weg abschnitt, brach er die Tour ab: „Gesundheit ist mir einfach viel wichtiger“ ([#6, ▶ 42:09](https://www.youtube.com/watch?v=ikcjl-2QTU8&t=2529)). Er verlor 15 Kilo, und drei Monate später vertrug er noch immer kein öliges Essen ([▶ 81:18](https://www.youtube.com/watch?v=77a2R6GuVl8&t=4878)). → [[Hans Maggi — Liberia und Sierra Leone]]
 
 **Lesotho, Mai 2026.** Einmal von West nach Ost durch das Bergkönigreich, auf einem geliehenen Rad von Tout Terrain. Er wollte wieder eine Getriebeschaltung, „kein Bambusfahrrad mehr“ ([Lesotho #1, ▶ 4:34](https://www.youtube.com/watch?v=T10LpIlCozg&t=274)). Inzwischen gehört er zum [Adventure Team von Tout Terrain](https://tout-terrain.de/adventure-team/hans-maggi), das ihm ein Stahlrad mit Pinion-Getriebe zur Seite stellt. Aus einer Begegnung mit einer Frau in einem Dorf im Hochland wurde ein Spendenprojekt mit dem Verein World of Peace: 500 Winterjacken für Lesotho. Das Spendenziel war nach 15 Stunden erreicht ([Videobeschreibung Lesotho #1](https://www.youtube.com/watch?v=T10LpIlCozg); [World of Peace](https://world-of-peace.de/lesotho)). Am Ende der Serie deutet er Afghanistan als nächstes Ziel an ([Lesotho #4, ▶ 40:11](https://www.youtube.com/watch?v=KSiRf7X2N7s&t=2411)).
 
@@ -128,7 +128,7 @@ Auf Sokotra rechnet er nach. Vielleicht 10.000 Menschen begegne er in zwei Woche
 
 ### Geben, ohne etwas zu verderben
 
-In Kurdistan bekommen die beiden so viel geschenkt, dass sie am Tag drei bis fünf Euro ausgeben. „Man kann nicht ablehnen. Es geht einfach nicht“ ([Kurdistan #12, ▶ 4:52](https://www.youtube.com/watch?v=u1JrMDld6L4&t=292), [▶ 30:09](https://www.youtube.com/watch?v=u1JrMDld6L4&t=1809)). In Westafrika steht er auf der anderen Seite. Er will etwas dalassen, ohne dass sich herumspricht, der reiche Weiße komme. Darum, sagt er, gebe er Geld lieber dem Dorfältesten als einzelnen Leuten ([Live-Stream, ▶ 72:34](https://www.youtube.com/watch?v=MTIGaelQEM8&t=4354)). Wie schnell es kippen kann, zeigt ein Dorf in Sierra Leone: Er verteilt eine Kiste Süßigkeiten, gibt sie nach der Hälfte ab, um nicht überallhin verfolgt zu werden, und sagt danach: „Ich glaube, das mache ich nicht wieder“ ([#6, ▶ 34:14](https://www.youtube.com/watch?v=ikcjl-2QTU8&t=2054)). Die Jacken für Lesotho hat er nicht selbst gesammelt. Er hat sie über einen Verein gekauft, weil Sammelstelle, Sortieren, Container und Zoll ihn überfordert hätten ([Lesotho #1, ▶ 32:47](https://www.youtube.com/watch?v=T10LpIlCozg&t=1967)).
+In Kurdistan bekommen die beiden so viel geschenkt, dass sie am Tag drei bis fünf Euro ausgeben. „Man kann nicht ablehnen. Es geht einfach nicht“ ([Kurdistan #12, ▶ 4:52](https://www.youtube.com/watch?v=u1JrMDld6L4&t=292), [▶ 30:09](https://www.youtube.com/watch?v=u1JrMDld6L4&t=1809)). In Westafrika steht er auf der anderen Seite. Vor der Reise nimmt er sich vor, etwas dazulassen, ohne dass sich herumspricht, der reiche Weiße komme, und Geld nur dem Dorfältesten zu geben ([Live-Stream 18.01.2026, ▶ 72:34](https://www.youtube.com/watch?v=MTIGaelQEM8&t=4354)). In zwei Dörfern in Liberia macht er es so, vor aller Augen. Wie schnell es kippen kann, zeigt ein Dorf in Sierra Leone: Er verteilt eine Kiste Süßigkeiten, gibt sie nach der Hälfte ab, um nicht überallhin verfolgt zu werden, und sagt danach: „Ich glaube, das mache ich nicht wieder“ ([#6, ▶ 34:14](https://www.youtube.com/watch?v=ikcjl-2QTU8&t=2054)). Ob die beiden Brunnen in Liberia repariert wurden, für die er Geld gab, weiß er nicht. Und er zweifelt: „Vielleicht war es ja gar nicht richtig, was ich gemacht habe“, es sei aus dem Gefühl heraus geschehen ([▶ 33:29](https://www.youtube.com/watch?v=77a2R6GuVl8&t=2009), [▶ 159:40](https://www.youtube.com/watch?v=77a2R6GuVl8&t=9580)). Die Jacken für Lesotho hat er nicht selbst gesammelt. Er hat sie über einen Verein gekauft, weil Sammelstelle, Sortieren, Container und Zoll ihn überfordert hätten ([Lesotho #1, ▶ 32:47](https://www.youtube.com/watch?v=T10LpIlCozg&t=1967)).
 
 ### Was die Kamera kostet
 
@@ -161,4 +161,8 @@ Dazu gehört eine Spannung, die man beim Zuschauen mitnimmt. Die Titel arbeiten 
 - [[Hans Maggi — Das Knie und das Meer]] — Etappe 2 (#3–4, März 2023): von Bozen durch die Valsugana nach Triest und über Slowenien an die kroatische Küste. Das Portemonnaie bleibt am See liegen, das Knie streikt, eine Wäscheleine hilft
 - [[Hans Maggi — Geradeaus, no problem]] — Etappe 3 (#5–6, März 2023): über die Inseln Krk, Rab und Pag, durch die Herzegowina und nach Podgorica. Ein Boot ohne Platz für Räder, ein abgerutschter Weg, ein Zelt im Bushäuschen
 - [[Hans Maggi — Sokotra]] — die Sokotra-Trilogie (Aufnahmen November 2025): allein über die jemenitische Insel, von der lauten Hauptstadt Hadibu über das wasserlose Hochland bis in die Höhle des 64-jährigen Abdullah
+- [[Hans Maggi — Liberia und Sierra Leone]] — die Westafrika-Etappe (sechs Folgen, Februar 2026): zwei Dörfer im Regenwald, zwei kaputte Brunnen, dann Goldgrube, Diamantmine, Malaria und ein Buschfeuer
 - [[Hans Maggi — Kurdistan im Nordirak]] — zwei Wochen mit Franzy durch die kurdische Autonomieregion (Juni 2023, Etappe #12 der Weltreise): Hitze, Checkpoints und eine Gastfreundschaft, die sich nicht ablehnen lässt
+
+> [!note] Korrigiert am 25.12.2026
+> In der früheren Fassung klang es, als sei Hans erst nach der Malaria nach Koidu gefahren. Er lag dort schon krank; das Krankenhaus steht in dieser Stadt. Und dass er Geld nur dem Dorfältesten geben wolle, sagte er vor der Reise, nicht über sie.

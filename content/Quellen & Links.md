@@ -2813,6 +2813,17 @@ tags:
 | **DenkerVita** | [[DenkerVita/Joerg Baberowski]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Baberowski_SinnDesLebens_Transkript.txt` |
 
+## Hans Maggi — Liberia und Sierra Leone
+
+| | |
+|---|---|
+| **Videos** | [#1](https://www.youtube.com/watch?v=EcyoJXQ-4k4) (27.03.2026) · [#2](https://www.youtube.com/watch?v=m05PhviN9jc) (03.04.) · [#3](https://www.youtube.com/watch?v=m0SRx1foO3Q) (10.04.) · [#4](https://www.youtube.com/watch?v=xJUSCx0sX2k) (17.04.) · [#5](https://www.youtube.com/watch?v=Gciw1juO8jY) (12.06.) · [#6](https://www.youtube.com/watch?v=ikcjl-2QTU8) (19.06.) |
+| **Podcast** | [Tim Gabel Podcast, 05.07.2026](https://www.youtube.com/watch?v=77a2R6GuVl8) |
+| **Notiz** | [[Hans Maggi — Liberia und Sierra Leone]] |
+| **Transkripte** | `Gedankenwelten/Transkripte/HansMaggi_Afrika_1_Regenwald_Transkript.txt` bis `…_6_Abbruch_…` · Untertitel im Bild: `HansMaggi_Afrika_Untertitel.txt` |
+
+---
+
 ## Hans Maggi — Sokotra (Jemen)
 
 | | |

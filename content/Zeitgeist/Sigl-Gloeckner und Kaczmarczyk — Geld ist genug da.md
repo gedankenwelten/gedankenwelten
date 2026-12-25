@@ -306,6 +306,10 @@ Am Ende bleibt eine Asymmetrie, die der Abend selbst nicht auflöst. Die Knapphe
 
 ## Verbindungen
 
+### → [[Kultur/Hans Maggi — Liberia und Sierra Leone|Hans Maggi — Liberia und Sierra Leone]]
+
+Die Straßen, für die der Finanzminister 2015 Schulden machen wollte, von unten gesehen: Elf Jahre später fährt Hans Maggi mit dem Rad durch Liberia, und schon am zweiten Tag endet der Asphalt.
+
 ### → [[Zeitgeist/ARTE Re — Europas Fluesse ohne Wasser#Fluss, Schiene oder Straße?|ARTE Re — Europas Flüsse ohne Wasser]]
 
 Was Kaczmarczyk über die kaputtgesparte Bahn und über De-Risking sagt, lässt sich am Rhein 2026 sehen: Die Schiene fängt den Ausfall kaum auf, und ein Konzern wünscht sich staatlich geförderte Schiffe.
