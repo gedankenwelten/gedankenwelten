@@ -89,6 +89,15 @@ Gedankenwelten/
 > 8. **Sprachzeile nachziehen** (seit 24.12.2026): Ist die Quelle fremdsprachig, steht unter `Quelle:`, in welcher Sprache
 >    das Original ist und woher unser Deutsch kommt. Wortlaut und Grund → `gedankenwelt`-Skill, „Sprachzeile“.
 >
+> 9. **Leise modernisieren** (seit 25.12.2026, Andreas: „es soll klar werden, dass modernisiert wurde und wann. nur weiter
+>    vorne soll es nicht erscheinen“). Sagt er „leise“, läuft alles wie sonst, mit allen Prüfungen, aber `aktualisiert:`
+>    bleibt stehen, ebenso kein `forschung_aktualisiert:` und kein `presseschau_aktualisiert:`. Stattdessen kommt
+>    `modernisiert: <heute>` (ISO) ins Frontmatter; die Website zeigt es im Kopf der Note („erstellt … · modernisiert …“), und
+>    was sich geändert hat, sagt die Korrekturnotiz. Kein Teaser in der privaten `index.md`. Sagt er nur „modernisieren“, gilt
+>    der übliche Bump, wenn Substanz dazukommt.
+>    **Warum:** Die Startseite ordnet nach `aktualisiert:`. Ältere Notes zum Tagesgeschehen sollen stimmen, ohne das Neue
+>    zu verdrängen, und wer sie liest, soll trotzdem sehen, wann zuletzt jemand geprüft hat.
+>
 > **Wann:** beim Modernisieren und Nachschärfen, bei Vertiefungen (heraklit), bei Panoramen und Vitas, also
 > überall, wo eigene Sätze umgeschrieben werden. **Nicht** bei reinen Korrekturen (aristarch, Tippfehler,
 > Namen). Er ersetzt weder Transkript noch Faktencheck: Einen Fehler, der vorher und nachher gleich dasteht,
