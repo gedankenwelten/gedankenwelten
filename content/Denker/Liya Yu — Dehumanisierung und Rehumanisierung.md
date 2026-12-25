@@ -304,6 +304,10 @@ Die Anklage im Fall Pretti gibt einem Mann, den die Regierung auf ein Etikett ge
 
 Auch Safranski hält die Empathie für überfordert, wenn man zu viel vom Elend der Welt erfährt. Die Nachbesprechung dort trägt zusammen, was die Forschung dazu sagt: Manches spricht eher für ein Ausweichen als für einen leeren Vorrat.
 
+### → [[Geistesblitz/Elias Wald-Fuhrmann — Musik fuer den Weltfrieden#Was tat das Singen 1914, und warum hielt es nicht?|Elias Wald-Fuhrmann — Musik für den Weltfrieden?]]
+
+Yu setzt auf mehrere Kategorien statt einer Schublade. Am Heiligabend 1914 wurde der Feind für einen Tag auch zum Kellner aus Glasgow und zu einem, der „Stille Nacht“ sang. Danach schossen sie wieder. Ein Beispiel für ihre Strategie und zugleich für deren Grenze, so lesen wir es.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

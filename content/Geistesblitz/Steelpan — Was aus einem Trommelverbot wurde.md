@@ -325,6 +325,10 @@ Meeks' Bild von der Maroon-Gemeinschaft führt zu dem Politikwissenschaftler Jam
 
 Auch der Dudelsack der Hirten aus den Abruzzen wanderte nach oben, durch Corelli in die Konzerte Europas. Die Hirten selbst blieben in den Gassen von Rom, und ihre eigene Musik kennt niemand mehr.
 
+### → [[Geistesblitz/Elias Wald-Fuhrmann — Musik fuer den Weltfrieden#Im selben Takt|Elias Wald-Fuhrmann — Musik für den Weltfrieden?]]
+
+Warum fürchtet eine Verwaltung Trommeln? Wald-Fuhrmann hat eine Antwort, die nicht von Trinidad handelt: Gemeinsamer Takt bindet Menschen aneinander, zu jedem Zweck. Wer das weiß, spannt ihn ein oder verbietet ihn. Die Verbindung ist unsere.
+
 ---
 
 ## Weiterdenken

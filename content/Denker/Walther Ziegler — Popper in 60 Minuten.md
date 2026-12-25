@@ -282,3 +282,8 @@ Versuch und Irrtum vor der Amöbe: Der Chemiker Oliver Trapp sucht Auslese schon
 ### → [[Geistesblitz/Harald Meller und Kai Michel — Im Herzen der Macht#Keine deutschen Kaiser|Harald Meller und Kai Michel — Im Herzen der Macht]]
 
 Ein archäologischer Fall gegen den Historizismus. Der Landesarchäologe Harald Meller lehnt es ab, Heinrich I. zum ersten Deutschen zu machen: Eine lineare deutsche Geschichte folge dem Nationalismus des 19. Jahrhunderts und diene „einer aktuellen Ideologie“. Sein Ko-Autor Kai Michel nennt die Wissenschaft den Hauptfeind totalitärer Systeme, weil sie keine vorgefertigten Wahrheiten produziere. Die Brücke zu Popper ist unsere.
+
+### → [[Geistesblitz/Elias Wald-Fuhrmann — Musik fuer den Weltfrieden#Wenn die Saite reißt|Elias Wald-Fuhrmann — Musik für den Weltfrieden?]]
+
+Zum geschlossenen Staat, den Popper bei Platon findet, gehört auch die Musik. Wald-Fuhrmann erzählt, wie Platon nur die Tonarten zulassen will, die gute Wächter formen. Ziegler geht darauf nicht ein, der Bauplan ist aber derselbe, so sehen wir es.
+

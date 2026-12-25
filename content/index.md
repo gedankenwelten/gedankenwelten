@@ -46,7 +46,35 @@ Die Gedankenwelten (luc)
 
 > → *22 weitere in* [[Denker]]
 
+### Geistesblitz
+
+> **25.12.** — [[Geistesblitz/Elias Wald-Fuhrmann — Musik fuer den Weltfrieden|Elias Wald-Fuhrmann — Musik für den Weltfrieden?]]
+>
+> Musik bringt Menschen in denselben Takt. Wohin sie dann gehen, bestimmt sie nicht. Elias Wald-Fuhrmann prüft einen alten Traum, von Orpheus bis zum Puls im Konzertsaal.
+
+> **24.12.** — [[Geistesblitz/Stephan Noller und Benedikt Koehler — OpenClaw, Anatomie der kommenden Welle|Stephan Noller und Benedikt Köhler — OpenClaw, Anatomie der kommenden Welle]]
+>
+> Ein KI-Agent rügt seinen Chef für den Ton. Zwei Unternehmer, die solche Agenten bauen, zeigen, wie wenig dahintersteckt, und fragen, was wir aus der Hand geben, wenn wir sie wie Kollegen behandeln.
+
+> **24.12.** — [[Geistesblitz/ARTE — Gibt es heute mehr soziale Ungleichheit als frueher|Gibt es heute mehr soziale Ungleichheit als früher?]]
+>
+> Um 1900 besaß das reichste Prozent in Europa mehr als die Hälfte von allem, heute ein Viertel. Trotzdem sind die Allerreichsten reicher als je. Wer nach Ungleichheit fragt, muss sagen: wovon, wo und seit wann.
+
+> **24.12.** — [[Geistesblitz/Sheila Dow — Was Adam Smith im Studium lernte|Sheila Dow — Was Adam Smith im Studium lernte]]
+>
+> Smith lernte erst Moralphilosophie, dann über Märkte nachzudenken. Die Ökonomin Sheila Dow fragt, was verloren geht, wenn Studierende nur noch die neueste Theorie bekommen.
+
+> **24.12.** — [[Geistesblitz/Mariana Mazzucato — Der Staat als Unternehmer|Der Staat als Unternehmer]]
+>
+> Solyndra kennt jeder als Pleite des Staates, dass auch Tesla einen Staatskredit bekam, kaum einer. Wer das Risiko mitträgt, soll am Gewinn teilhaben, sagt Mariana Mazzucato. Wir haben nachgerechnet.
+
+> → *16 weitere in* [[Geistesblitz]]
+
 ### Panorama
+
+> **25.12.** — [[Panorama/Wie werden gewoehnliche Menschen zu Taetern|Wie werden gewöhnliche Menschen zu Tätern?]]
+>
+> Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
 
 > **25.12.** — [[Panorama/Wer bestimmt wie erinnert wird|Wer bestimmt, wie erinnert wird?]]
 >
@@ -63,10 +91,6 @@ Die Gedankenwelten (luc)
 > **24.12.** — [[Panorama/Was macht Schule mit uns|Was macht Schule mit uns?]]
 >
 > Ein Schemel in der Ecke, eine Empfehlung nach der vierten Klasse, eine Ziffer unter der Klassenarbeit, ein Handy in der Tasche: Fünf offene Fragen dazu, was Schule aus Kindern macht, und die Stimmen, die sich an ihnen reiben.
-
-> **24.12.** — [[Panorama/Wie teilt man eine endliche Welt|Wie teilt man eine endliche Welt?]]
->
-> Wer glaubt, es reiche nicht für alle, greift zu. Am Bodensee einigten sich Fischer jedes Jahr neu, beim Ozon die ganze Welt. Offene Fragen dazu, wie man teilt, was nicht mehr wächst.
 
 > → *31 weitere in* [[Panorama]]
 
@@ -93,30 +117,6 @@ Die Gedankenwelten (luc)
 > Rund 630.000 Vereine gibt es im Land. 551 Fragen zu ein paar davon haben einen Verdacht groß gemacht, der jetzt an allen hängt. Was ist dran, und was geriet dabei alles in einen Topf?
 
 > → *48 weitere in* [[Zeitgeist]]
-
-### Geistesblitz
-
-> **24.12.** — [[Geistesblitz/Stephan Noller und Benedikt Koehler — OpenClaw, Anatomie der kommenden Welle|Stephan Noller und Benedikt Köhler — OpenClaw, Anatomie der kommenden Welle]]
->
-> Ein KI-Agent rügt seinen Chef für den Ton. Zwei Unternehmer, die solche Agenten bauen, zeigen, wie wenig dahintersteckt, und fragen, was wir aus der Hand geben, wenn wir sie wie Kollegen behandeln.
-
-> **24.12.** — [[Geistesblitz/ARTE — Gibt es heute mehr soziale Ungleichheit als frueher|Gibt es heute mehr soziale Ungleichheit als früher?]]
->
-> Um 1900 besaß das reichste Prozent in Europa mehr als die Hälfte von allem, heute ein Viertel. Trotzdem sind die Allerreichsten reicher als je. Wer nach Ungleichheit fragt, muss sagen: wovon, wo und seit wann.
-
-> **24.12.** — [[Geistesblitz/Sheila Dow — Was Adam Smith im Studium lernte|Sheila Dow — Was Adam Smith im Studium lernte]]
->
-> Smith lernte erst Moralphilosophie, dann über Märkte nachzudenken. Die Ökonomin Sheila Dow fragt, was verloren geht, wenn Studierende nur noch die neueste Theorie bekommen.
-
-> **24.12.** — [[Geistesblitz/Mariana Mazzucato — Der Staat als Unternehmer|Der Staat als Unternehmer]]
->
-> Solyndra kennt jeder als Pleite des Staates, dass auch Tesla einen Staatskredit bekam, kaum einer. Wer das Risiko mitträgt, soll am Gewinn teilhaben, sagt Mariana Mazzucato. Wir haben nachgerechnet.
-
-> **24.12.** — [[Geistesblitz/Gert Scobel — Wohin mit den Buechern|Gert Scobel — Wohin mit den Büchern?]]
->
-> Fünfzehntausend Bücher müssen umziehen, und niemand will sie haben. Gert Scobel fragt, was wir wegwerfen, wenn wir eine Bibliothek auflösen, und warum wir das Gedruckte bald vermissen könnten.
-
-> → *15 weitere in* [[Geistesblitz]]
 
 ### Kultur
 

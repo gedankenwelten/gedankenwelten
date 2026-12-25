@@ -65,7 +65,7 @@ Im Frühjahr 2026 ist er für drei Monate mit einem Fellowship im dänischen Aar
 | [*Situation und Konstellation. Vom Verschwinden des Spielraums*](https://www.genialokal.de/Suche/?q=9783518588338) | 2026 | Suhrkamp | Die Lehrerin, die Noten nicht mehr zur Ermutigung geben kann, der Schiedsrichter, dessen Augenmaß der Videobeweis verdrängt: wie aus Handelnden Vollziehende werden und warum der Gesellschaft dabei die Energie ausgeht. |
 | [*Demokratie braucht Religion – gerade jetzt!*](https://www.genialokal.de/Suche/?q=9783466373628) | 2026 | Kösel | Überarbeitete und erweiterte Neuausgabe, mit einem zusätzlichen Vorwort von Charles Taylor; sie beleuchtet nun auch die Gefahren institutionalisierter Religion ([Penguin](https://www.penguin.de/buecher/hartmut-rosa-demokratie-braucht-religion-gerade-jetzt-/paperback/9783466373628)). |
 
-Dazu Herausgaben und Gemeinschaftsbände, zuletzt *Nach dem Privateigentum?* (mit Silke van Dyk und Tilman Reitz, Campus 2024) und *Phänomenologie und Kritische Theorie* (Hg. mit Alexis Gros und Jochen Dreher, Suhrkamp 2026) ([Publikationsliste, 05/2026](https://www.uni-erfurt.de/fileadmin/fakultaet/max-weber-kolleg/00_Neue_Struktur/02_Personenseiten/00_Direktorium/Rosa/Rosa_Publikationsliste_05_26.pdf)).
+Dazu Herausgaben und Gemeinschaftsbände, zuletzt *Nach dem Privateigentum?* (mit Silke van Dyk und [[DenkerVita/Tilman Reitz|Tilman Reitz]], Campus 2024) und *Phänomenologie und Kritische Theorie* (Hg. mit Alexis Gros und Jochen Dreher, Suhrkamp 2026) ([Publikationsliste, 05/2026](https://www.uni-erfurt.de/fileadmin/fakultaet/max-weber-kolleg/00_Neue_Struktur/02_Personenseiten/00_Direktorium/Rosa/Rosa_Publikationsliste_05_26.pdf)).
 
 ---
 
@@ -133,6 +133,7 @@ Ein philosophischer Gesprächspartner für Rosas Grundfrage nach dem gelingenden
 - [[DenkerVita/Heather Menzies]] — Menzies beschreibt die digitale Beschleunigung als Trennung von uns selbst, voneinander und von der Erde und antwortet mit dem „commoning“; die Nähe zur Resonanz ist unsere Lesart.
 - [[DenkerVita/Gregor Gysi|Gregor Gysi]] — Schrieb ein Vorwort zu *Demokratie braucht Religion*.
 - [[DenkerVita/Ruediger Safranski|Rüdiger Safranski]] — Sprach mit ihm im Oktober 2015 in der [Sternstunde Philosophie](https://www.youtube.com/watch?v=wk7k4hsE7ho) über Zeit und „rasenden Stillstand“. Safranski denkt vom Einzelnen her, Rosa von der Gesellschaft, so unsere Einordnung.
+- [[DenkerVita/Elias Wald-Fuhrmann|Elias Wald-Fuhrmann]] — Bei Rosa ist die Berührung durch die Welt „unverfügbar“, bei Wald-Fuhrmann, mit Schiller, die Freiheit durch Schönheit „unerzwingbar“. Beide misstrauen dem Plan, so unsere Verbindung.
 
 ---
 

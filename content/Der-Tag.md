@@ -44,6 +44,7 @@ Am 26. Dezember 1734 erklang in Leipzig zum ersten Mal die zweite Kantate von Ba
 
 Spät am Heiligabend 1914 hörten britische Soldaten in Flandern, wie im Graben gegenüber gesungen wurde, und sahen Laternen und kleine Tannenbäume. Am Weihnachtstag trafen sich beide Seiten im Niemandsland, tauschten Geschenke und begruben ihre Toten. Das geschah nicht überall, und Anfang 1915 verbot die deutsche Heeresleitung solche Treffen. Was bringt Menschen dazu, im Feind wieder jemanden zu sehen, und warum hielt es nicht?
 
+- [[Elias Wald-Fuhrmann — Musik fuer den Weltfrieden]] — ein Lied kam über das Feld, bevor sich jemand traute
 - [[Simone Weil — Die Ilias oder das Poem der Gewalt]]
 - [[Liya Yu — Dehumanisierung und Rehumanisierung]]
 - [[ZDF — Wehrdienst verweigern]]

@@ -376,6 +376,10 @@ Die Juristin Susan Benesch und die Anthropologin Cathy Buerger tragen zusammen, 
 
 Weils kleiner Abstand, im Labor gemessen, so unsere Brücke: Bis etwa 200 Millisekunden vor einer Bewegung konnten Versuchspersonen sie auf ein Signal hin noch abbrechen.
 
+### → [[Geistesblitz/Elias Wald-Fuhrmann — Musik fuer den Weltfrieden#Was tat das Singen 1914, und warum hielt es nicht?|Elias Wald-Fuhrmann — Musik für den Weltfrieden?]]
+
+Pfeifer erwähnt die Feuerpausen zu Weihnachten, bei Wald-Fuhrmann geht die Nachbesprechung ihnen nach: Was tat das Singen am Heiligabend 1914, warum trafen sich die Männer am nächsten Tag, und warum kämpften sie danach weiter? Den lichten Moment, den Weil in der *Ilias* sucht, konnte man damals hören. Die Brücke ist unsere, 1914 kommt in seinem Vortrag nicht vor.
+
 ---
 
 ## Weiterdenken

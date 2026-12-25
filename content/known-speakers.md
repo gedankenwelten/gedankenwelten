@@ -2276,3 +2276,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Mariana Mazzucato
 **Status:** ✓ Vollanalyse → [[DenkerVita/Mariana Mazzucato]]
+
+## Elias Wald-Fuhrmann
+**Status:** ✓ Vollanalyse → [[DenkerVita/Elias Wald-Fuhrmann]]

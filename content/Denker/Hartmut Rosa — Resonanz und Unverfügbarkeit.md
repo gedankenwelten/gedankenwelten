@@ -289,6 +289,9 @@ Bleischs Sprechstunde — die Stunde kann ich verlangen, das Zuhören nicht — 
 Bleisch hält Welzer Rosas *Situation und Konstellation* vor; er antwortet mit dem ironischen Zugbegleiter — Spielraum gibt es noch.
 - [[Paul Ricoeur — Die zweite Naivitaet|Paul Ricœur — Die zweite Naivität]] — Ricœurs zweite Naivität ist die Haltung, die nach der Kritik wieder zulässt, dass die Welt antwortet: hinhören, obwohl man weiß, wie es gemacht ist; Rosa nennt Ricœur dabei nicht, die Brücke ist unsere.
 
+### → [[Geistesblitz/Elias Wald-Fuhrmann — Musik fuer den Weltfrieden#Keine Pille|Elias Wald-Fuhrmann — Musik für den Weltfrieden?]]
+
+„Ein unerzwingbares Resultat“ nennt Wald-Fuhrmann mit Schiller, was Schönheit bewirken kann. Das liegt nah an Rosas Unverfügbarkeit, auch wenn er ihn nicht nennt. Dazu kommt bei ihm der Versuch, so etwas im Konzertsaal zu messen, am Atem und am Herzschlag des Publikums.
 
 ## Weiterdenken
 

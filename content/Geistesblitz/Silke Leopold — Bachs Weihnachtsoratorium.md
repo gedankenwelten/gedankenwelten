@@ -241,6 +241,10 @@ Warum feiert einer die Geburt eines Gottessohnes, der an Gott gar nicht glaubt? 
 
 Hinter Arendts Satz über die Weihnachtsoratorien steht ihr Begriff der **Natalität**: Mit jedem Menschen, der geboren wird, kommt ein Anfang in die Welt, der sich aus dem Vergangenen nicht ableiten lässt. Arendt denkt dabei an den, der anfängt. Leopold schaut mit Bach auf die, denen davon erzählt wird und die erst einmal Angst haben. Nebeneinandergelegt ergibt das eine Frage, die in keinem der beiden Texte steht: Was macht ein neuer Anfang mit denen, die schon da sind?
 
+### → [[Geistesblitz/Elias Wald-Fuhrmann — Musik fuer den Weltfrieden#Im selben Takt|Elias Wald-Fuhrmann — Musik für den Weltfrieden?]]
+
+Pauken und Trompeten gaben ursprünglich in der Schlacht Signale, bei Bach feiern sie ein Kind. Wald-Fuhrmann sagt es allgemeiner: Musik bringt Menschen in denselben Takt, für gute wie für schlechte Zwecke. Leopold zeigt, wie ein Komponist die Instrumente des Krieges am zweiten Tag einfach schweigen lässt. Die Gegenüberstellung ist unsere.
+
 ---
 
 ## Weiterdenken

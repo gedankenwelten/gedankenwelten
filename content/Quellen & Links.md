@@ -6,6 +6,17 @@ tags:
   - links
 ---
 
+## Elias Wald-Fuhrmann — Musik für den Weltfrieden? (2026)
+
+| | |
+|---|---|
+| **Vortrag / Video** | [Musik für den Weltfrieden?](https://www.youtube.com/watch?v=14PNHkXcOAM) (Hochschule Sankt Georgen, 14.01.2026, 77 Min.) |
+| **Zu 1914** | [Imperial War Museums](https://www.iwm.org.uk/history/the-real-story-of-the-christmas-truce) · [Simon Jones](https://simonjoneshistorian.com/2015/01/06/understanding-the-1914-christmas-truce/) · [MDR Geschichte](https://www.mdr.de/geschichte/weitere-epochen/erster-weltkrieg/weihnachtsfrieden-waffenruhe-christmas-truce-verbruederung-100.html) |
+| **Forschung** | [McDermott u. a. 2016](https://doi.org/10.1038/nature18635) · [Tschacher u. a. 2023](https://doi.org/10.1038/s41598-023-41960-2) · [Rai u. a. 2025](https://doi.org/10.1016/j.isci.2025.112922) · [Fink u. a. 2021](https://doi.org/10.1057/s41599-021-00858-y) · [Rennung & Göritz 2016](https://doi.org/10.1027/2151-2604/a000252) · [Wiltermuth 2012](https://doi.org/10.1080/15534510.2012.658653) |
+| **Notiz** | [[Geistesblitz/Elias Wald-Fuhrmann — Musik fuer den Weltfrieden]] |
+| **Vita** | [[DenkerVita/Elias Wald-Fuhrmann]] |
+| **Transkript** | `Gedankenwelten/Transkripte/WaldFuhrmann_Musik_Weltfrieden_Transkript.txt` |
+
 ## Körber-Stiftung — Wenn Debatten nach rechts kippen (May, Hillje, Schneider, 2026)
 
 | | |

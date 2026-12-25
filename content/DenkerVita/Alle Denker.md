@@ -1292,6 +1292,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## W
 
+**[[DenkerVita/Elias Wald-Fuhrmann|Elias Wald-Fuhrmann]]** — Musikwissenschaftler, Direktor am Max-Planck-Institut für empirische Ästhetik (Frankfurt); kommt von Athanasius Kircher und misst heute im Konzertsaal; Musik wirkt nicht von allein, nötig ist ästhetische Mündigkeit
+
 **[[DenkerVita/Claus von Wagner|Claus von Wagner]]** — Kabarettist (*1977), seit 2014 Gastgeber der *Anstalt*; will Mechanismen zeigen statt Köpfe, weil Menschengemachtes sich ändern lässt
 
 **[[DenkerVita/Gerhard Wiese|Gerhard Wiese]]** — Jurist, Oberstaatsanwalt a. D.; schrieb im ersten Frankfurter Auschwitz-Prozess die Anklage gegen Boger und Kaduk und erzählt bis heute an Schulen und Universitäten davon
