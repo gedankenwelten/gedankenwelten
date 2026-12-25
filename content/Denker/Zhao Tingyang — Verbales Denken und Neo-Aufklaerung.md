@@ -68,10 +68,10 @@ Die Bilanz, die Zhao zieht: Ungefähr **50 % des Denkens** wird vom Nomen-Denken
 
 [▶ 3:10](https://www.youtube.com/watch?v=8_gea_85sK0&t=190) Zhao situiert sein Projekt im Kontext der Komplexitätswissenschaft. Das Santa-Fe-Institut wurde 1984 von Physikern, Ökonomen und Mathematikern gegründet — darunter mehrere Nobelpreisträger — mit dem Anspruch, eine dritte Generation der Wissenschaft zu begründen (nach Newton und Einstein). Ihr Ziel: die Phänomene zu erklären, die klassische Wissenschaft nicht erfassen kann — Emergenz, Selbstorganisation, Nicht-Linearität.
 
-Zhao stellt nach 40 Jahren nüchtern fest: Der Fortschritt war begrenzt. Einzelne Entdeckungen, aber kein methodologischer Durchbruch. Seine Diagnose: Komplexitätswissenschaft versuchte, dynamische Phänomene mit einem nomenbasierten Instrumentarium zu erfassen — und scheiterte genau daran. Das Programm leidet am selben Grundproblem wie alle Wissenschaft seit Aristoteles.
+Zhao stellt nach 30 Jahren nüchtern fest: Der Fortschritt war begrenzt. Einzelne Entdeckungen, aber kein methodologischer Durchbruch. Seine Diagnose: Komplexitätswissenschaft versuchte, dynamische Phänomene mit einem nomenbasierten Instrumentarium zu erfassen — und scheiterte genau daran. Das Programm leidet am selben Grundproblem wie alle Wissenschaft seit Aristoteles.
 
 > [!question] Weitergedacht
-> Wenn Komplexitätswissenschaft nach 40 Jahren keinen methodologischen Durchbruch hatte — warum sollte eine „Verb-Logik" das leisten? Oder ist das gerade Zhaos Punkt: Die Komplexitätswissenschaft fehlte die *philosophische* Grundlage, die Verb-Denken erst möglich macht?
+> Wenn Komplexitätswissenschaft nach 30 Jahren keinen methodologischen Durchbruch hatte — warum sollte eine „Verb-Logik" das leisten? Oder ist das gerade Zhaos Punkt: Die Komplexitätswissenschaft fehlte die *philosophische* Grundlage, die Verb-Denken erst möglich macht?
 
 ---
 
