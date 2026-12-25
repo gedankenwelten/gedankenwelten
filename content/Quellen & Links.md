@@ -6,6 +6,15 @@ tags:
   - links
 ---
 
+## Hans Jessen — Porträtgespräch bei Jung & Naiv (2024)
+
+| | |
+|---|---|
+| **Video** | [Politikjournalist Hans Jessen — Jung & Naiv: Folge 695](https://www.youtube.com/watch?v=VWgqvXbRJnI) (14.03.2024, 3:44 Std.) |
+| **DenkerVita** | [[DenkerVita/Hans Jessen]] |
+| **Texte** | [Politik & Kultur](https://politikkultur.de/autor/hansjessen/) · [Übermedien](https://uebermedien.de/author/hans-jessen/) |
+| **Transkript** | `Gedankenwelten/Transkripte/Jessen_JungNaiv695_Transkript.txt` (zweite Abschrift: `Jessen_JungNaiv695_whisper.vtt`) |
+
 ## Ulrike Herrmann und Lars Feld — Das Ende des Kapitalismus? (2023)
 
 | | |

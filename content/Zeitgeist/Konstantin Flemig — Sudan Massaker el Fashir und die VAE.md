@@ -148,7 +148,7 @@ Die Goldader Sudans spiegelt das Prinzip dieser Note direkt: Wer die Rohstoffe k
 
 ### → [[Hannah Arendt — Die Banalität des Bösen]]
 
-El Fashir ist kein Ausrutscher, sondern organisiertes Töten durch Bürokratie und Befehlsketten; Arendts Konzept der institutionalisierten Grausamkeit ohne persönliche moralische Reflexion trifft hier erschreckend präzise — der PR-Krieg aus Dubai fügt eine neue Schicht hinzu: die kommunikative Normalisierung von Massenmord
+Arendts Begriff passt hier nur an einem Rand, so unsere Einordnung: weniger auf die, die in El Fashir töteten, eher auf die, die weit weg Lieferungen und Pressearbeit erledigen und sich nicht vorstellen, was daraus wird
 
 ### → [[Rainer Mausfeld — Warum schweigen die Lämmer]]
 

@@ -182,7 +182,7 @@ Quelle: [Heidegger in 60 Minuten](https://www.youtube.com/watch?v=cG3ol6AYAWI)
 
 - [[Joerg Baberowski — Putin Herrschaft und liberale Demokratie]] — Baberowskis „Wir sind Gäste des Lebens" ist gelebtes Sein-zum-Tode: Erst das Wissen um die Endlichkeit nötigt den Menschen, dem Sinnlosen einen Sinn abzutrotzen. Was Heidegger ontologisch entfaltet, übersetzt der Historiker in eine fast buddhistische Gelassenheit gegenüber der Vielfalt der Sinnentwürfe.
 - [[Hannah Arendt — Denken ohne Geländer]] — Heideggers Schülerin macht aus seinem *Denken ohne Grund* eine politische Praxis; Natalität als Gegenentwurf zur Geworfenheit, Pluralität als Antwort auf die Vereinzelung des Daseins
-- [[Hannah Arendt — Die Banalität des Bösen]] — Eichmanns *Gedankenlosigkeit* ist Heideggers Das Man in seiner extremsten politischen Konsequenz: der Mensch, der nie aus der Uneigentlichkeit heraustritt
+- [[Hannah Arendt — Die Banalität des Bösen]] — Was Arendt an Eichmann *Gedankenlosigkeit* nannte, erinnert an Heideggers Man; die Brücke ist unsere, und Eichmann selbst gilt heute als überzeugter Täter
 - [[Erich Fromm — Haben oder Sein]] — Fromms Haben-Modus ist die psychoanalytische Übersetzung von Das Man — Identität durch Besitz statt durch Sein; sein Sein-Modus beschreibt Heideggers Eigentlichkeit in alltagstauglicher Sprache
 - [[Hartmut Rosa — Resonanz und Unverfügbarkeit]] — Rosas Beschleunigungskritik ist Heideggers Gestell-Kritik soziologisch weitergedacht: Resonanz erfordert Unverfügbarkeit, also jene Offenheit, die Heidegger als besinnliches Denken fordert
 - [[Walther Ziegler — Adorno in 60 Minuten]] — Im Vortrag direkt referenziert (Jargon der Eigentlichkeit); Adornos Kulturindustrie als konkreter Mechanismus von Das Man
