@@ -231,6 +231,12 @@ tags: [denker-vita, <thema>, <herkunft>]
 
 **Ausnahme: Minderjährige** (seit 01.11.2026, Andis Ja). Schüler:innen, Jugendliche, Kinder, die in einer Quelle zu Wort kommen, bekommen **keine** Vita und erscheinen ohne Nachnamen. Was sie sagen, gehört in die Note, ihr Profil nicht ins Netz. Mit Namen und Vita nur, wer selbst schon öffentlich auftritt (Buch, Amt, eigener Kanal, Auftritt unter Namen) — und auch dann nur das Öffentliche. Im Zweifel ohne Namen.
 
+**Privates bei lebenden Personen** (seit 25.12.2026, Andreas' Ja). Herkunft, Parteivergangenheit, Sexualität, Krankheit, Familie: In die
+Vita darf, was jemand **selbst öffentlich erzählt hat** (Autobiografie, Interview) **und** was zum Verständnis seines Denkens beiträgt,
+knapp, ohne Wertung, mit gelesenem Beleg. Trägt es nichts bei, bleibt es weg, auch wenn es stimmt. Stammt es nur aus zweiter Hand oder
+widersprechen sich die Quellen, bleibt es draußen und wird Andreas vorgelegt.
+**Warum:** Wir decken nichts auf. Aber Weglassen kann auch schönen oder so klingen, als müsste man etwas verschweigen.
+
 **Link in Notes:** Jede Note die eine Person behandelt, bekommt am Ende des Speaker-Abschnitts:
 ```
 → [[DenkerVita/<Name>|DenkerVita]]

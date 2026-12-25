@@ -45,8 +45,8 @@
   },
   {
    "pfad": "/DenkerVita/Manuel-Koschi-Politik",
-   "leser": 34,
-   "aufrufe": 38
+   "leser": 35,
+   "aufrufe": 39
   },
   {
    "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
@@ -54,14 +54,14 @@
    "aufrufe": 37
   },
   {
-   "pfad": "/Denker/Platon-Das-Höhlengleichnis",
+   "pfad": "/DenkerVita/Kalayo",
    "leser": 27,
-   "aufrufe": 40
+   "aufrufe": 33
   },
   {
-   "pfad": "/DenkerVita/Kalayo",
+   "pfad": "/Denker/Platon-Das-Höhlengleichnis",
    "leser": 26,
-   "aufrufe": 32
+   "aufrufe": 39
   },
   {
    "pfad": "/DenkerVita/Jan-Keno-Janssen",
@@ -310,8 +310,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 141,
-     "aufrufe": 160
+     "leser": 140,
+     "aufrufe": 159
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -335,8 +335,8 @@
     },
     {
      "pfad": "/DenkerVita/Kalayo",
-     "leser": 15,
-     "aufrufe": 15
+     "leser": 16,
+     "aufrufe": 16
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
@@ -355,8 +355,8 @@
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
-     "leser": 7,
-     "aufrufe": 10
+     "leser": 8,
+     "aufrufe": 11
     },
     {
      "pfad": "/Geistesblitz/Judith-Mangelsdorf-Flourishing-und-Mattering",
@@ -384,12 +384,12 @@
      "aufrufe": 5
     },
     {
-     "pfad": "/Denker/Rutger-Bregman-Ist-der-Mensch-wirklich-gut",
-     "leser": 4,
-     "aufrufe": 7
+     "pfad": "/Denker/Rainer-Mausfeld-Warum-schweigen-die-Lämmer",
+     "leser": 3,
+     "aufrufe": 6
     },
     {
-     "pfad": "/Denker/Rainer-Mausfeld-Warum-schweigen-die-Lämmer",
+     "pfad": "/Denker/Rutger-Bregman-Ist-der-Mensch-wirklich-gut",
      "leser": 3,
      "aufrufe": 6
     },
@@ -655,8 +655,8 @@
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
-     "leser": 34,
-     "aufrufe": 38
+     "leser": 35,
+     "aufrufe": 39
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
@@ -664,14 +664,14 @@
      "aufrufe": 37
     },
     {
-     "pfad": "/Denker/Platon-Das-Höhlengleichnis",
+     "pfad": "/DenkerVita/Kalayo",
      "leser": 27,
-     "aufrufe": 40
+     "aufrufe": 33
     },
     {
-     "pfad": "/DenkerVita/Kalayo",
+     "pfad": "/Denker/Platon-Das-Höhlengleichnis",
      "leser": 26,
-     "aufrufe": 32
+     "aufrufe": 39
     },
     {
      "pfad": "/DenkerVita/Jan-Keno-Janssen",
@@ -955,8 +955,8 @@
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
-     "leser": 128,
-     "aufrufe": 144
+     "leser": 129,
+     "aufrufe": 145
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
@@ -980,8 +980,8 @@
     },
     {
      "pfad": "/DenkerVita/Kalayo",
-     "leser": 60,
-     "aufrufe": 69
+     "leser": 61,
+     "aufrufe": 70
     },
     {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
@@ -1260,8 +1260,8 @@
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
-     "leser": 128,
-     "aufrufe": 144
+     "leser": 129,
+     "aufrufe": 145
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
@@ -1285,8 +1285,8 @@
     },
     {
      "pfad": "/DenkerVita/Kalayo",
-     "leser": 60,
-     "aufrufe": 69
+     "leser": 61,
+     "aufrufe": 70
     },
     {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
@@ -1560,13 +1560,8 @@
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
-     "leser": 30,
-     "aufrufe": 30
-    },
-    {
-     "pfad": "/Denker/Platon-Das-Höhlengleichnis",
-     "leser": 24,
-     "aufrufe": 24
+     "leser": 31,
+     "aufrufe": 31
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
@@ -1579,9 +1574,14 @@
      "aufrufe": 23
     },
     {
+     "pfad": "/Denker/Platon-Das-Höhlengleichnis",
+     "leser": 23,
+     "aufrufe": 23
+    },
+    {
      "pfad": "/DenkerVita/Kalayo",
-     "leser": 21,
-     "aufrufe": 21
+     "leser": 22,
+     "aufrufe": 22
     },
     {
      "pfad": "/DenkerVita/Jan-Keno-Janssen",

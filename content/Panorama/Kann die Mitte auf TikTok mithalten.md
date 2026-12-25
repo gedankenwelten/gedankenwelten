@@ -164,6 +164,10 @@ Simon Schnetzer erzählt von Jungen, die sich fragen, ob die anderen Parteien ü
 
 Dieselbe Frage auf X. Lauterbach verzichtet dort auf Angriffe, die Reichweite brächten, und schreibt zur Sache; Dröge hält das unter diesem Algorithmus für verloren und ist gegangen.
 
+### → [[Zeitgeist/StreitClub — Medienkrise und das Lagerfeuer der Nation#Zu Gast beim Dealer|StreitClub #18 — Medienkrise und das Lagerfeuer der Nation]]
+
+Lara und Andi moderieren mit und urteilen strenger über die Plattformen als die Erwachsenen. Lara achtet darauf, sich über TikTok kein politisches Wissen anzueignen.
+
 ---
 
 ## Quellen

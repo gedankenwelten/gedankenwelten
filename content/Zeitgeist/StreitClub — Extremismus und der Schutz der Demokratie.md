@@ -443,6 +443,9 @@ Dieselbe Wahl, von der Zeitung her gefragt: Mats Schönauer zeigt, wie BILD in d
 
 Friedmans mündiger Wähler kehrt bei der Schriftstellerin Shida Bazyar wieder: „Haben die Leute keine zwei Beine, auf denen sie stehen?“ Ronen Steinke antwortet eher wie Kazim und fragt, was sie dorthin bringt.
 
+### → [[Zeitgeist/StreitClub — Medienkrise und das Lagerfeuer der Nation|StreitClub #18 — Medienkrise und das Lagerfeuer der Nation]]
+
+Die Folge davor, im Juni: Anne Hähnig, die Quent hier zitiert, streitet mit Tilo Jung über Aktivismus, Bezahlschranken und die Nähe zur Macht. Friedman warnt schon dort, mit der Wahl in Sachsen-Anhalt stehe die Kündigung der Staatsverträge vor der Tür.
 
 ---
 

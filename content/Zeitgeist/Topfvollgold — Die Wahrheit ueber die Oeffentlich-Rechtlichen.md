@@ -205,6 +205,10 @@ Dieselben Sender, von der Bühne aus erzählt: Vier Korrespondentinnen sprechen 
 
 Vier Leute aus dem ZDF versichern, sie hätten nie Zensur erlebt. Zwei Monate später lädt der Sender einen Musiker aus ihrer Jubiläumssendung aus, und sie widersprechen in derselben Sendung.
 
+### → [[Zeitgeist/StreitClub — Medienkrise und das Lagerfeuer der Nation#Ein Feuer für zehn Millionen|StreitClub #18 — Medienkrise und das Lagerfeuer der Nation]]
+
+Dieselbe Klage vom Publikum her: Unter den 14- bis 49-Jährigen schrumpft die Reichweite der *Tagesschau*, und Nicole Deitelhoff sagt, bei Kindern und Jugendlichen werde eher gekürzt. Der Faktencheck dort zeigt, wie weit das stimmt.
+
 ---
 
 ## Weiterdenken

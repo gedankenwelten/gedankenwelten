@@ -6,6 +6,18 @@ tags:
   - links
 ---
 
+## StreitClub #18 — Medienkrise, Tilo Jung und Anne Hähnig (2026)
+
+| | |
+|---|---|
+| **Video** | [StreitClub #18 „Medienkrise“](https://www.youtube.com/watch?v=OtXhbCrzONY) (FGZ Frankfurt, 15.06.2026, 2:13 h) |
+| **Im Gespräch** | [Kovach & Rosenstiel, *The Elements of Journalism*](https://www.tomrosenstiel.com/essential/the-elements-of-journalism/) |
+| **Daten** | [Mainzer Langzeitstudie 2025](https://presse.uni-mainz.de/medienvertrauen-in-deutschland-ist-weitgehend-stabil-aber-immer-mehr-menschen-nehmen-verrohung-oeffentlicher-debatten-wahr/) · [Digital News Report 2026](https://orientierungslust.de/wp-content/uploads/2025/11/Reuters_Institute_Digital_News_Report_2026.pdf) · [JIM-Studie 2026](https://www.lfk.de/fileadmin/PDFs/Publikationen/Studien/JIM-Studie/jim-studie-2026.pdf) · [Wüstenradar 2024](https://www.wuestenradar.de/wp-content/uploads/sites/18/2024/11/Wuestenradar-2024-web.pdf) · [Worlds of Journalism](https://worldsofjournalism.org/wp-content/uploads/WJS3-Report-Country-Reports-Germany.pdf) |
+| **Forschung** | [Keilmann 2026](https://doi.org/10.1080/1461670X.2026.2767148) · [Ang u. a. 2026](https://ang.scholars.harvard.edu/resource/paywalls) · [Ellger u. a. 2024](https://doi.org/10.1017/s0007123424000243) · [Tröger, bpb](https://www.bpb.de/shop/zeitschriften/apuz/295466/die-treuhand-und-die-privatisierung-der-ddr-presse/) |
+| **Notiz** | [[Zeitgeist/StreitClub — Medienkrise und das Lagerfeuer der Nation]] |
+| **Vita** | [[DenkerVita/Anne Hähnig]] |
+| **Transkript** | `Gedankenwelten/Transkripte/StreitClub_Medienkrise_Wortlaut.vtt`, Sprecher `…_Sprecher.txt` |
+
 ## Jens Bisky — Wie die Weimarer Republik zerstört wurde (2026)
 
 | | |

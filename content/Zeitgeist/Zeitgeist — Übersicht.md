@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*470 Notes — automatisch generiert · nach Thema sortiert*
+*471 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -248,6 +248,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Steinke und Marinic — Quo vadis Meinungsfreiheit|Steinke und Marinić — Quo vadis Meinungsfreiheit?]] — Ermittlungen wegen Äußerungen haben sich vervielfacht. Ronen Steinke und Jagoda Marinić fragen, wo die Meinungsfreiheit wirklich bedroht ist – und wie Autoritäre das Wort für sich kapern.
 - [[Zeitgeist/Sternstunde Philosophie — Droht ein neuer Faschismus|Sternstunde Philosophie — Droht ein neuer Faschismus?]] — Faschismus als entfesselte Eigentumslogik oder als Prozess der Faschisierung? Eva von Redecker und Damir Skenderovic vermessen, wo der Rechtsruck endet und das Kippen beginnt.
 - [[Zeitgeist/StreitClub — Europa allein zu Haus|StreitClub #17 — Europa allein zu Haus]] — Vier Stimmen streiten über ein verlassenes Haus: Ist die Gefahr der abgereiste Bruder, der Aggressor vor der Tür — oder die eigene Unfähigkeit, sie zu schließen?
+- [[Zeitgeist/StreitClub — Medienkrise und das Lagerfeuer der Nation|StreitClub #18 — Medienkrise und das Lagerfeuer der Nation]] — Soll ein Journalist für etwas brennen oder jeden Tag zweifeln? Tilo Jung und Anne Hähnig streiten darüber, wem die Presse nah sein darf und wer sie bezahlt.
 - [[Zeitgeist/StreitClub — Extremismus und der Schutz der Demokratie|StreitClub #19 — Extremismus und der Schutz der Demokratie]] — Drei Instrumente sollen die Demokratie schützen — Verbot, Brandmauer, Entzauberung. An einem Abend nach der Wahl wird jedes einzelne geprüft, und keines hält.
 - [[Zeitgeist/Studio Bonn — Extremer Reichtum|Studio Bonn — Extremer Reichtum]] — Wer zehn Oldtimer besitzt, wird reicher, wer einen Gebrauchtwagen hat, ärmer. Vier Stimmen über Vermögen, das sich niemand mehr vorstellen kann, und die Frage, wem was gehört.
 - [[Zeitgeist/Susan Neiman — Nennen wir es boese|Susan Neiman — Nennen wir es böse]] — Wer Moral für etwas hält, das nur Idioten glauben, hat schon verloren, bevor er streitet — Susan Neiman über die Ideologie hinter Trump und eine Linke, die sich vor dem Wort Gerechtigkeit fürchtet.

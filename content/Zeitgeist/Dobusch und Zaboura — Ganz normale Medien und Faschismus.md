@@ -219,6 +219,10 @@ Die Gegenprobe an dem Medium, das Dobusch und Zaboura bewusst ausließen. Mats S
 
 Annika Schneider kritisiert dieselbe Routine von innen: Pro und Contra, bis aus der Klimakrise eine Ja-Nein-Frage wird. In der Nachbesprechung steht das belgische Gegenmodell, ein Rundfunk, der Rechtsextreme nicht live auftreten lässt.
 
+### → [[Zeitgeist/StreitClub — Medienkrise und das Lagerfeuer der Nation#Aktivist oder Zweiflerin|StreitClub #18 — Medienkrise und das Lagerfeuer der Nation]]
+
+Zabouras Imperativ als Streit auf offener Bühne: Tilo Jung nennt sich einen Aktivisten für Wahrheit und Demokratie, Anne Hähnig von der *ZEIT* hält Zweifel für die bessere Berufsauffassung. Die Nachbesprechung dort sieht nach, was Lehrbuch und Forschung dazu sagen.
+
 ---
 
 ## Weiterdenken

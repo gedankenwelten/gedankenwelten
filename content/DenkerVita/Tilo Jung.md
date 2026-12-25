@@ -72,7 +72,7 @@ Was ihn bekannt gemacht hat, ist das Beharren. Das Interview mit dem ukrainische
 
 ## Kernthesen
 
-1. **Es gibt keine Objektivität, also legt man die Haltung offen.** „Jeder, der mir zuguckt, weiß, dass ich eine linke Socke bin, dass ich gegen diesen Kapitalismus bin.“ Er wolle nicht so tun, als sei er eine Fliege an der Wand. Wer ihm vorwerfe, nicht objektiv zu sein: „Sowas gibt's nicht. Jeder Mensch hat eine eigene subjektive Perspektive auf die Welt“ ([▶ 1:48:18](https://www.youtube.com/watch?v=fIPc1Ody4iE&t=6498), [▶ 1:51:20](https://www.youtube.com/watch?v=fIPc1Ody4iE&t=6680)). 2018 klang das noch anders: „Ich habe keine politische Agenda. Ich bin kein Politiker oder Aktivist“ (taz FUTURZWEI).
+1. **Es gibt keine Objektivität, also legt man die Haltung offen.** „Jeder, der mir zuguckt, weiß, dass ich eine linke Socke bin, dass ich gegen diesen Kapitalismus bin.“ Er wolle nicht so tun, als sei er eine Fliege an der Wand. Wer ihm vorwerfe, nicht objektiv zu sein: „Sowas gibt's nicht. Jeder Mensch hat eine eigene subjektive Perspektive auf die Welt“ ([▶ 1:48:18](https://www.youtube.com/watch?v=fIPc1Ody4iE&t=6498), [▶ 1:51:20](https://www.youtube.com/watch?v=fIPc1Ody4iE&t=6680)). 2018 klang das noch anders: „Ich habe keine politische Agenda. Ich bin kein Politiker oder Aktivist“ (taz FUTURZWEI). 2026 im StreitClub sagt er das Gegenteil: „Journalismus und Aktivismus schließen sich nicht aus“, er sei „ein Aktivist für Wahrheit und Wahrhaftigkeit“ und für die Demokratie ([▶ 90:40](https://www.youtube.com/watch?v=OtXhbCrzONY&t=5440)).
 
 2. **Genug statt mehr.** Die allermeisten Unternehmer strebten wohl jedes Jahr mehr Umsatz an; er wolle nur so viel, dass Mitarbeiter und das eigene Gehalt bezahlt sind. Wachsen müsse man nur, „weil es diese Art von Kapitalismus gibt“. Werbung, Merch und Paywall lasse er weg, „diese ganze Scheiße tue ich mich halt nicht an“. Die Spenden versteht er als Vertrauen in eine kritische Befragung der Politik, die die Leute „für demokratisch notwendig halten“ ([▶ 1:29:11](https://www.youtube.com/watch?v=fIPc1Ody4iE&t=5351), [▶ 1:30:43](https://www.youtube.com/watch?v=fIPc1Ody4iE&t=5443), [▶ 1:33:00](https://www.youtube.com/watch?v=fIPc1Ody4iE&t=5580), [▶ 1:45:15](https://www.youtube.com/watch?v=fIPc1Ody4iE&t=6315)).
 
@@ -105,6 +105,7 @@ Seine Stärke liegt nach unserer Einschätzung im Format selbst. Drei Stunden oh
 - [[DenkerVita/Heiner Flassbeck]] — Teilt die Diagnose der Nachfragekrise und Vermögensungleichheit; Flassbeck ist keynesianischer Ökonom, Jung politischer Journalist
 - [[DenkerVita/Veronika Grimm|Veronika Grimm]] — Gast in Folge 612 (2022), dreieinhalb Stunden Streit über Wachstum, Suffizienz, Fracking und die reichsten Familien; Jung hält ihr die Erbschaftsteuer vor, die sie am Ende selbst erhöhen würde.
 - [[DenkerVita/Julian Reichelt|Julian Reichelt]] — Auch er sagt offen, wo er steht, nur auf der anderen Seite: „klar rechts“. Beide haben eine politische Agenda zu anderer Gelegenheit bestritten. Ob Offenheit dem Publikum hilft, fragt die Nachbesprechung unserer [[Zeitgeist/ZAPP — Wie gross ist NIUS wirklich#Parteiisch, aber offen?|ZAPP-Note]].
+- [[DenkerVita/Anne Hähnig|Anne Hähnig]] — Die Politikchefin der *ZEIT* hält ihm im StreitClub entgegen, mit dem Beruf wähle man eine Rolle, und Aktivistin sei sie nicht. Einig sind sie sich, dass Vertrauen zu Quellen Handwerk ist.
 
 ---
 
@@ -112,6 +113,7 @@ Seine Stärke liegt nach unserer Einschätzung im Format selbst. Drei Stunden oh
 
 **Er selbst als Gast:**
 - [[Tilo Jung — Erben Wirtschaft AfD-Strategie]] — Streitgespräch bei Tim Gabel (April 2026)
+- [[Zeitgeist/StreitClub — Medienkrise und das Lagerfeuer der Nation|StreitClub #18 — Medienkrise und das Lagerfeuer der Nation]] — mit Anne Hähnig über Aktivismus, Bezahlschranken, Nähe zur Macht und die Plattformen (Juni 2026)
 
 **Er moderiert *Der entscheidende Punkt*:**
 - [[Jung und Naiv — 1 Jahr Kanzler Merz|Jung & Naiv — 1 Jahr Kanzler Merz]] — mit Albrecht von Lucke und Ulrike Herrmann (Mai 2026)

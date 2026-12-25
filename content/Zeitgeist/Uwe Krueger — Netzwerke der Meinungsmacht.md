@@ -320,6 +320,10 @@ Stöbe und Maynard führen Krügers Vorwurf doppelter Standards bei bombardierte
 
 Zwölf Jahre nach der Tafelnummer erzählt das Team der *Anstalt* den Prozess als glatten Sieg: „Ihr habt alles richtig gemacht.“ Was der Bundesgerichtshof wirklich sagte, steht hier und dort im Faktencheck.
 
+### → [[Zeitgeist/StreitClub — Medienkrise und das Lagerfeuer der Nation#Unter drei|StreitClub #18 — Medienkrise und das Lagerfeuer der Nation]]
+
+Was Krüger von außen vermisst, beschreibt dort eine Beteiligte von innen: Anne Hähnig geht in die Hintergrundrunden, auch zu denen der AfD, und erklärt, warum. Michel Friedman hat daran nie teilgenommen.
+
 ---
 
 ## Weiterdenken

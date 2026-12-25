@@ -84,6 +84,9 @@ Wenige Wochen nach Russlands Überfall auf die Ukraine widersprach sie der Idee,
 **8. Die Demokratie entscheidet sich in den Mitgliedstaaten.**
 Die EU nach ihrer Demokratie zu beurteilen, da „fangen wir falsch an“. Zu fragen sei, ob die 27 Mitgliedsländer lebendige Demokratien sind, „und da haben wir ein paar ordentliche Defizite“. Marie-Agnes Strack-Zimmermann hatte unmittelbar davor die Strukturen der EU kritisiert ([▶ 58:47](https://www.youtube.com/watch?v=he1g_SxnCkM&t=3527)).
 
+**9. Ohne die Idee der Wahrheit weiß man nicht, was ein guter Grund ist.**
+Als Michel Friedman im StreitClub sagt, *die* Wahrheit gebe es nicht, nur viele, widerspricht sie ihm. Als „regulative Idee“, der man sich nähern könne, brauche sie die Wahrheit, sonst könne sie nicht erkennen, „was wir für gute Gründe halten“ ([▶ 92:39](https://www.youtube.com/watch?v=OtXhbCrzONY&t=5559)–[▶ 93:26](https://www.youtube.com/watch?v=OtXhbCrzONY&t=5606)). Beide lassen die Frage stehen.
+
 ## Wo ihr widersprochen wird
 
 - **Die Friedensforschung und Russland.** Die Politikwissenschaftlerin Gerlinde Groitl hält der in Deutschland starken Friedens- und Konfliktforschung vor, sie habe eine verfehlte Politik mit Theorie unterfüttert, und vermisst auch bei Deitelhoff die Bereitschaft, über Blindstellen zu reden ([Portal für Politikwissenschaft, September 2026](http://pw-portal.de/das-fach-politikwissenschaft/wissenschaftlich-schlecht-geruestet-warum-die-dominanz-der-friedens-konflikt-und-governance-forschung-in-deutschland-ein-problem-ist)). Deitelhoff hatte 2024 mit Christopher Daase und Anna Geis Defizitvorwürfe zurückgewiesen: Friedens- und Sicherheitsforschung hätten sich in vierzig Jahren weitgehend verschränkt ([Daase, Deitelhoff & Geis 2024](https://doi.org/10.5771/0946-7165-2024-2-82)).
@@ -104,6 +107,7 @@ Die EU nach ihrer Demokratie zu beurteilen, da „fangen wir falsch an“. Zu fr
 ## Gedankenwelten-Notes
 
 - [[Zeitgeist/StreitClub — Europa allein zu Haus|StreitClub #17 — Europa allein zu Haus]] — April 2026, als Moderatorin: Mittelmächte, Schweigen, Demokratie in den Mitgliedstaaten
+- [[Zeitgeist/StreitClub — Medienkrise und das Lagerfeuer der Nation|StreitClub #18 — Medienkrise und das Lagerfeuer der Nation]] — Juni 2026, als Moderatorin: Spendenmodell, Medienvertrauen, die Idee der Wahrheit
 - [[Zeitgeist/StreitClub — Extremismus und der Schutz der Demokratie|StreitClub #19 — Extremismus und der Schutz der Demokratie]] — September 2026, als Moderatorin: Verbot, Brandmauer, Entzauberung
 
 **Sie kommt außerdem vor in:**

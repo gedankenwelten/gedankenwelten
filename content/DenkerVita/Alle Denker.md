@@ -462,6 +462,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## H
 
+**[[DenkerVita/Anne Hähnig|Anne Hähnig]]** — Journalistin (geb. 1988 in Freiberg), leitet mit Heinrich Wefing und Marcus Gatzke das Politikressort der ZEIT, vorher *ZEIT im Osten* und *ZEIT ONLINE*; berichten statt die AfD kleinkriegen wollen, mehr Neugier, Journalisten sind keine Aktivisten
+
 **[[DenkerVita/Siri Hummel|Siri Hummel]]** — Politik- und Kommunikationswissenschaftlerin, seit 2023 Direktorin des Maecenata Instituts; Shrinking Civic Space, Anti-NGO-Diskurs, Stiftungen und Demokratie
 
 **[[DenkerVita/Anica Heinlein|Anica Heinlein]]** — Politikwissenschaftlerin, leitet Advocacy und Berliner Büro von CARE Deutschland, Co-Vorsitzende von VENRO; 2010–2014 bei der Rechtshilfe St. Yves in Jerusalem; Lobbyistin aus Überzeugung, die überflüssig werden will

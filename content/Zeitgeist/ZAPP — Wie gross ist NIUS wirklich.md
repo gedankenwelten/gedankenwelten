@@ -330,6 +330,10 @@ NiUS meldete sich am Tag, an dem SPD, Grüne und Linke X verließen, auf Bluesky
 
 Eine Studie aus dem Institut von Siri Hummel hat Beiträge über Nichtregierungsorganisationen ausgezählt: Unter den Kanälen mit den meisten abfälligen Beiträgen steht NIUS an erster Stelle. Der steile Anstieg kam aber erst nach der Anfrage der Union mit den 551 Fragen.
 
+### → [[Zeitgeist/StreitClub — Medienkrise und das Lagerfeuer der Nation#Sagen, was ist|StreitClub #18 — Medienkrise und das Lagerfeuer der Nation]]
+
+Auch Tilo Jung ruft „Sagen, was ist“, als Michel Friedman ihn beim Wort Völkermord unterbricht. Friedmans Antwort passt auf Reichelt ebenso: „Was ist, ist nie ein Monopol der einen Betrachtung.“ Gut zehn Minuten später sagt Jung offen, er sei Aktivist.
+
 ---
 
 ## Weiterdenken

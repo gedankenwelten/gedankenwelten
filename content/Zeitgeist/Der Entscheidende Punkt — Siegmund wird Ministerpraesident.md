@@ -442,6 +442,10 @@ Zwei Wochen später fragt die taz-Runde, wer der Minderheitsregierung die nächs
 
 Was Lucke mit „reinster Carl Schmitt“ meint: 1923 und 1926 trennte der Staatsrechtler die Demokratie vom Parlament und schrieb, die eine könne es ohne das andere geben. Der Vortrag ist ein halbes Jahr älter als Kirchners Satz.
 
+### → [[Zeitgeist/StreitClub — Medienkrise und das Lagerfeuer der Nation#Was seither geschah|StreitClub #18 — Medienkrise und das Lagerfeuer der Nation]]
+
+Ein halbes Jahr vorher sitzt Jung selbst auf dem Podium, und Friedman warnt vor der Kündigung der Rundfunkverträge. Was seit dem 22. Dezember daraus geworden ist, steht dort.
+
 ---
 
 ## Weiterdenken

@@ -2303,3 +2303,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Jens Bisky
 **Status:** ✓ Vollanalyse → [[DenkerVita/Jens Bisky]]
+
+## Anne Hähnig
+**Status:** ✓ Vollanalyse → [[DenkerVita/Anne Hähnig]]

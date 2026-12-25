@@ -36,15 +36,15 @@ Die Gedankenwelten (luc)
 >
 > Digitale Souveränität ist das Recht, die Systeme zu gestalten, die uns gestalten. Lacina Koné baut dafür an Afrikas digitalem Markt und fragt Europa, ob es mitbauen will.
 
+> **25.12.** — [[Zeitgeist/StreitClub — Medienkrise und das Lagerfeuer der Nation|StreitClub #18 — Medienkrise und das Lagerfeuer der Nation]]
+>
+> Soll ein Journalist für etwas brennen oder jeden Tag zweifeln? Tilo Jung und Anne Hähnig streiten darüber, wem die Presse nah sein darf und wer sie bezahlt.
+
 > **25.12.** — [[Zeitgeist/Andreas Speit — Autoritaere Rebellion|Andreas Speit — Autoritäre Rebellion]]
 >
 > Wer den Märchenwald retten will, kann sich darin verlaufen. Andreas Speit über Menschen, die gegen „die da oben“ rebellieren und dabei autoritär werden.
 
-> **25.12.** — [[Zeitgeist/Tilman Reitz — Eigentum und Herrschaft|Tilman Reitz — Eigentum und Herrschaft]]
->
-> Wer sich beim Boden mehr nimmt, nimmt es dem Nachbarn weg. Der Soziologe Tilman Reitz fragt, warum sich an Eigentum so wenig ändern lässt, und wo die Zwänge aufhören und die Macht beginnt.
-
-> → *54 weitere in* [[Zeitgeist]]
+> → *55 weitere in* [[Zeitgeist]]
 
 ### Denker
 
