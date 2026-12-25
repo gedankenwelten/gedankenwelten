@@ -244,7 +244,7 @@ Die Milkshake-Studie, die Böhme erzählt, und Tverskys Embodied Cognition treff
 
 ### → [[Wolfram Schultz — Dopamin mehr als ein Glueckshormon]]
 
-Böhmes Predictive Processing (Erwartung formt körperliche Realität) und Schultz' RPE (Abweichung von Erwartung erzeugt Dopamin) sind zwei Seiten derselben Architektur: Das Gehirn minimiert Vorhersagefehler (Böhme), aber es ist genau dieser Fehler — die Überraschung — der Lernen und Motivation antreibt (Schultz). Böhmes Aufmerksamkeitsextraktion durch rote Eilmeldungen bekommt durch Schultz den biologischen Mechanismus: Neuigkeit als positiver RPE, der das Dopaminsystem aktiviert.
+Böhme zeigt, wie Erwartung bis in den Körper wirkt; Schultz hat gemessen, was geschieht, wenn eine Erwartung nicht stimmt: Dopaminzellen melden den Unterschied, und das Gehirn lernt daraus. Böhmes rote Eilmeldungen könnten außerdem die schnelle erste Antwort treffen, mit der diese Zellen auf alles reagieren, was plötzlich auftaucht (so unsere Einordnung).
 
 ### → [[Juergen Kornmeier — Grenzgebiete der Psychologie|Jürgen Kornmeier — Grenzgebiete der Psychologie]]
 

@@ -55,7 +55,7 @@ Anders sieht es aus, wenn man nicht das Geld zählt, sondern den Verbrauch. Der 
 - **[[Harald Welzer und Barbara Bleisch — Grosszuegigkeit und Gegenwaertigkeit#Kein SUV ist kein Verzicht|Harald Welzer]]:** Kein SUV und keine Kreuzfahrt zu haben, *„ist ja kein Verzicht“*; die Wünsche erzeuge eine ökonomische Benutzeroberfläche.
 - **[[Gabriel Yoran - Die Entkrempelung der Welt#Die demokratische Bedürfnisdebatte|Gabriel Yoran]]:** Ob ein Bedürfnis legitim ist, ist ein Tabu, *„du kannst alles machen, wenn du es nur bezahlen kannst“*; er will offen darüber verhandeln, statt es Einzelnen abzusprechen.
 - **[[Heinz Bude — Gesellschaft der Angst#Der Swimming-Pool-Effekt — Angst steigt mit Wohlstand|Heinz Bude]]:** Die Angst steige mit dem Wohlstand, sagt der Moderator Peter Huemer in Wien, und Bude gibt ihm recht: Heute sind die Kinder der Swimming-Pool, den man nicht verlieren will.
-- **[[Wolfram Schultz — Dopamin mehr als ein Glueckshormon#Immer mehr wollen — die evolutionäre Logik des positiven Fehlers|Wolfram Schultz]]:** Das Belohnungssystem ist auf Maximierung gebaut, nicht auf Sättigung; kein Besitz befriedigt auf Dauer.
+- **[[Wolfram Schultz — Dopamin mehr als ein Glueckshormon#Immer mehr wollen — die evolutionäre Logik des positiven Fehlers|Wolfram Schultz]]:** Jede gute Überraschung hebt die Erwartung, und die nächste muss größer sein, *„und damit sucht man mehr und mehr und mehr“*; 2024 schreibt er, es könne nützlich sein, dem Immer-mehr zu entsagen.
 
 <details><summary>Weitere Stimmen (12)</summary>
 
@@ -168,6 +168,7 @@ Offen ist auch, ob eine Demokratie ohne Wachstum hält. Lange und Schmelzer halt
 
 | Datum | Note | Vertieft |
 |---|---|---|
+| 25.12.2026 | [[Wolfram Schultz — Dopamin mehr als ein Glueckshormon#Kommt man aus dem Immer-mehr heraus?|Wolfram Schultz — Dopamin: Mehr als ein Glückshormon]] | Macht mehr Geld zufriedener? Die hedonische Tretmühle und ihre Revision (Diener u. a. 2006), Stimmung als Antwort auf Erwartung und Abweichung (Rutledge u. a. 2014) |
 | 15.10.2026 | [[Martin Oetting — Happy Planet Index 2026#Nachbesprechung|Martin Oetting — Happy Planet Index 2026]] | Gründungsnote: Macht mehr Geld zufriedener? Easterlin gegen Stevenson & Wolfers, Killingsworth 2021, Killingsworth/Kahneman/Mellers 2023, Röck et al. 2025, HPI-Schwelle bei ~4 gha, Fußabdruck-Streit (Blomqvist vs. Rees/Wackernagel) |
 | 15.10.2026 | [[Veronika Grimm — Der Preis als Signal (Jung & Naiv 612)#Grünes Wachstum oder Postwachstum?|Veronika Grimm — Der Preis als Signal]] | Geht Wohlstand ohne Wachstum? Entkopplung in Deutschland (OWID), Haberl 2020, Vogel & Hickel 2023, Savin & van den Bergh 2024 — die Frage, die das Panorama zuerst vorschlug |
 | 28.10.2026 | [[Martin Oetting und Riwan Driouich — Braucht die Wirtschaft die Autoritaeren#Nachbesprechung|Martin Oetting und Riwan Driouich — Braucht die Wirtschaft die Autoritären?]] | Geht Wohlstand ohne Wachstum — und hält dann die Demokratie? Lange & Schmelzer (Intereconomics 2025), Japan als „stagnation mode of regulation“ (Driouich, EAJS 2026); Stimmen Lange & Schmelzer, Driouich |

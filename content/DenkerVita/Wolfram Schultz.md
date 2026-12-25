@@ -1,8 +1,10 @@
 ---
 title: Wolfram Schultz — DenkerVita
-description: "Dopamin ist ein Lernsignal: Wolfram Schultz fand an einzelnen Nervenzellen den Belohnungsvorhersagefehler, mit dem das Gehirn misst, wie weit die Wirklichkeit von der Erwartung abweicht."
+description: "Zwei Forscher erzählen sich Witze, und eine Nervenzelle verstummt: So kam Wolfram Schultz dem Signal auf die Spur, mit dem das Gehirn misst, wie weit die Wirklichkeit von der Erwartung abweicht."
+raetsel: "Sie stießen mit Rum an, weil eine Zelle ein Stück Apfel bemerkt hatte."
 date: 2026-05-19
 aktualisiert: 2026-05-19
+modernisiert: 2026-12-25
 tags: [denker-vita, neurowissenschaft, belohnungssystem, lernmechanismen]
 ---
 
@@ -20,109 +22,106 @@ tags: [denker-vita, neurowissenschaft, belohnungssystem, lernmechanismen]
 
 ## Biografie
 
-**Wolfram Schultz** (geb. 1949) ist ein deutsch-schweizerischer Neurowissenschaftler und Professor of Neuroscience an der University of Cambridge. Er gilt weltweit als einer der führenden Dopaminforscher und wurde insbesondere durch die Entdeckung des **Reward Prediction Error** (Belohnungsvorhersagefehler) berühmt — ein fundamentales Prinzip, wie das Gehirn Belohnungen verarbeitet und lernt.
+**Wolfram Schultz**, geboren am 27. August 1944 in Meißen, ist Neurophysiologe und Professor für Neurowissenschaft an der University of Cambridge. Er hat die deutsche und die britische Staatsangehörigkeit. Bekannt wurde er durch den **Belohnungsvorhersagefehler** (*Reward Prediction Error*): Dopaminzellen melden den Unterschied zwischen erwarteter und erhaltener Belohnung.
 
-**Ausbildung:**
-- Medizinstudium an der Universität Heidelberg (Diplom 1972)
-- PhD in Physiologie an der Universität Fribourg, Schweiz
+Seine Autobiografie für die Society for Neuroscience beginnt er mit dem Satz *„Reward is in my genes“*, Belohnung liege ihm in den Genen. Der Urgroßvater hatte in Meißen eine Weinhandlung mit Schnapsbrennerei. Er selbst war nach eigenen Worten ein mäßiger Schüler, der sich langweilte und lieber an Modelleisenbahnen bastelte, die kaum je liefen. Dabei habe er gelernt, nicht aufzugeben ([Schultz 2022](https://drive.google.com/file/d/161iKusUt1berF52f3ssoCLOQJ5cnVsFp/view)).
 
-**Karriere:**
-- Postdoktorale Forschungen unter Mentor der Neurowissenschaft:
-  - Otto Detlev Creutzfeldt am Max-Planck-Institut für Biophysikalische Chemie (Göttingen)
-  - John C. Eccles an der State University of New York (Buffalo) — Nobelpreisträger für Neurophysiologie
-  - Urban Ungerstedt am Karolinska-Institut (Stockholm)
-- 1977–2001: Professur an der Universität Fribourg
-- seit 2001: Professor of Neuroscience, University of Cambridge; Wellcome Principal Research Fellow (2001–2023)
+Ab 1966 studierte er Medizin in Hamburg und Heidelberg, dazu Mathematik, und hörte Philosophie. In Hamburg saß er in Carl Friedrich von Weizsäckers Vorlesung über Kant, in Heidelberg las er Marx und die Kritische Theorie. Das habe ihn gelehrt, unverdienter Autorität zu misstrauen und einer Sache auf den Grund zu gehen. Ohne das Heidelberger Philosophieren, schreibt er, hätte er später wohl nie zwanzig Jahre lang mit den formalen Theorien der Ökonomie gearbeitet.
+
+**Stationen** (nach seinem [Lebenslauf](https://drive.google.com/file/d/1eFYUuWeT9I8W6Bv5J-4pU7p9iLEzCrRO/view)):
+
+- 1972 Dr. med., Universität Heidelberg
+- 1973–1975 Max-Planck-Institut für biophysikalische Chemie, Göttingen, bei Otto Creutzfeldt
+- 1975–1976 State University of New York, Buffalo, bei dem Nobelpreisträger John C. Eccles
+- 1976–1977 Karolinska-Institut, Stockholm, bei Urban Ungerstedt; hier lernt er das Dopaminsystem kennen
+- 1977–2001 Universität Freiburg im Üechtland (Schweiz), dort 1981 Habilitation, ab 1996 Lehrstuhl für Neurophysiologie
+- seit 2001 University of Cambridge, zunächst als Wellcome Principal Research Fellow, seit 2002 Professor; seit 2004 Fellow des Churchill College
+- 2000–2002 Präsident der European Brain and Behaviour Society
 
 ## Kernentdeckungen
 
-### Der Reward Prediction Error (RPE)
+### Vier Überraschungen
 
-In den 1980er und 1990er Jahren führte Schultz bahnbrechende Experimente mit Makaken-Affen durch, bei denen er die Aktivität einzelner Dopaminneuronen im Striatum und der Substantia nigra maß.
+Schultz wollte etwas über Parkinson lernen. Er maß an wachen Makaken die Aktivität einzelner Dopaminzellen im Mittelhirn, während die Tiere sich bewegten. Was dann kam, erzählt er als Folge von Überraschungen:
 
-**Die zentrale Entdeckung:**
+1. **Die Bewegung regt nur wenige Zellen an, und nur schwach.** Kurz und scharf antworten sie dagegen auf Reize, auf die das Tier reagiert.
+2. **Sie antworten auf Belohnung.** Der Affe greift in eine Kiste, in die er nicht hineinsehen kann, und in dem Augenblick, in dem seine Finger das Stück Apfel berühren, feuern die Zellen ([Romo & Schultz 1990](https://doi.org/10.1152/jn.1990.63.3.592)). Im Labor stieß man darauf mit Cuba Libre an.
+3. **Sie wandern mit der Vorhersage.** Kündigt ein Licht den Saft zuverlässig an, antworten sie auf das Licht und auf den Saft nicht mehr.
+4. **Es kommt auf das Unvorhergesehene an.** Kommt der angekündigte Saft nicht, verstummen sie genau in dem Moment, in dem er hätte kommen müssen. Aufgefallen ist das 1989, weil Schultz und Tomas Ljungberg einander Witze erzählten und die Fehler des Tieres übersahen. Eine Zelle, die auf etwas Ausbleibendes antwortet, hat es vorhergesagt ([Mirenowicz & Schultz 1994](https://doi.org/10.1152/jn.1994.72.2.1024)).
 
-Dopaminneuronen signalisieren nicht einfach die *Anwesenheit* einer Belohnung, sondern vielmehr die *Diskrepanz zwischen erwarteter und tatsächlicher Belohnung*:
+Die vierte Überraschung erklärte alle anderen. Eine Theorie dazu fand Schultz 1993 in der Kaffeeküche der Cambridger Psychologen. Der Lernforscher Tony Dickinson schlug ihm ein Lehrbuch auf, in dem auf einer halben Seite stand, dass Lernen genau diese Unvorhersehbarkeit braucht.
 
-- **Positive RPE** (Belohnung besser als erwartet): Dopaminausschüttung steigt
-- **Erwartete Belohnung** (genau wie vorhergesagt): Dopaminaktivität bleibt normal
-- **Negative RPE** (Belohnung schlechter als erwartet): Dopaminaktivität sinkt unter Baseline
+### Von der Lernregel zur Ökonomie
 
-Dies war eine paradigmale Verschiebung: Dopamin ist nicht das "Glückshormon", sondern ein **Lernhormon** — es signalisiert Überraschung und treibt die Anpassung von Vorhersagemodellen an.
+Read Montague, Peter Dayan und Terry Sejnowski erkannten, dass die Messungen zu einem Lernverfahren der Informatik passten, dem *Temporal Difference Learning* ([Montague, Dayan & Sejnowski 1996](https://doi.org/10.1523/jneurosci.16-05-01936.1996)). Mit Dayan und Montague schrieb Schultz im Jahr darauf den Aufsatz, der das Thema bekannt machte.
 
-### Bedeutung für Neurowissenschaft und Verhaltensökonomie
-
-Schultz' Arbeiten zeigen, dass:
-
-1. **Lernen durch Überraschung funktioniert** — das Gehirn lernt schnell, wenn die Realität die Erwartung verletzt
-2. **Dies ein universeller Mechanismus ist** — nachweisbar in Primaten, Ratten und vermutlich Menschen
-3. **Dopamin als biologischer Trainingssignal** fungiert, ähnlich wie der "Prediction Error" in Machine Learning (Temporal Difference Learning)
-
-Die Implikationen sind weitreichend: Suchtverhalten, Motivation, Entscheidungsfindung, Lernstörungen und Depression lassen sich durch Störungen dieses Systems verstehen.
+In Cambridge fragte er weiter, wie das Gehirn entscheidet. Dazu benutzte er Begriffe der Wirtschaftstheorie: Nutzen, Risiko, Präferenz. Nach seinen Messungen melden Dopaminzellen den *subjektiven* Wert einer Belohnung, das, was Ökonomen Nutzen nennen, und keine bloße Menge ([Schultz 2015](https://doi.org/10.1152/physrev.00023.2014), Übersichtsarbeit).
 
 ## Wichtige Publikationen
 
-| Titel | Jahr | Bedeutung |
+*Ein Buch für ein breites Publikum haben wir nicht gefunden. Die Aufsätze hier sind auf Englisch.*
+
+| Titel | Jahr | Worum es geht |
 |---|---|---|
-| [A neural substrate of prediction and reward](https://www.science.org/doi/10.1126/science.275.5306.1593) | 1997 | Groundbreaking paper mit Peter Dayan und P. Read Montague; etabliert theoretisches Rahmenwerk |
-| [Predictive reward signal of dopamine neurons](https://journals.physiology.org/doi/full/10.1152/jn.1998.80.1.1) | 1998 | Detaillierte neurophysiologische Beschreibung des RPE-Signals |
-| [Getting formal with dopamine and reward](https://linkinghub.elsevier.com/retrieve/pii/S0896627302009674) | 2002 | Übersichtsartikel zur Formalisierung von Reward und Dopamin |
-| [Neuronal reward and decision signals: from theories to data](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4491543) | 2015 | Umfassendes Review der Reward-Signalisierung im Gehirn |
-| A dopamine mechanism for reward maximization | 2024 | Jüngste Forschung zu neuronalen Mechanismen der Belohnungsmaximierung (PNAS) |
+| [A neural substrate of prediction and reward](https://doi.org/10.1126/science.275.5306.1593) | 1997 | mit Peter Dayan und P. Read Montague in *Science*: Dopaminsignal und Lerntheorie werden zusammengeführt |
+| [Predictive reward signal of dopamine neurons](https://doi.org/10.1152/jn.1998.80.1.1) | 1998 | die ausführliche Darstellung der Messungen |
+| [Getting formal with dopamine and reward](https://doi.org/10.1016/s0896-6273%2802%2900967-4) | 2002 | das schnelle Belohnungssignal, unterschieden vom langsamen Dopamin, das Bewegung erst ermöglicht |
+| [Neuronal reward and decision signals: from theories to data](https://doi.org/10.1152/physrev.00023.2014) | 2015 | große Übersicht, Belohnung und Entscheidung |
+| [Dopamine reward prediction-error signalling: a two-component response](https://doi.org/10.1038/nrn.2015.26) | 2016 | erst bemerken die Zellen, dass etwas da ist, dann, was es wert ist |
+| [Autobiografie, Society for Neuroscience](https://drive.google.com/file/d/161iKusUt1berF52f3ssoCLOQJ5cnVsFp/view) | 2022 | sein Weg und die Entdeckung, erzählt mit viel Selbstironie |
+| [A dopamine mechanism for reward maximization](https://doi.org/10.1073/pnas.2316658121) | 2024 | warum das System zum Immer-mehr treibt und was das kostet |
 
 ## Empfehlenswerte Videos & Vorträge
 
-- [The Rewarded Brain — Professor Wolfram Schultz, A V Hill Lecture](https://www.youtube.com/watch?v=ouv-J_iYYG0) — Überblick über Gehirn-Belohnungssysteme und ökonomische Entscheidungsfindung
-- [Dopamine: from movement via reward to rational choice — ViDA 2020](https://www.youtube.com/watch?v=pLqgakCXW5Q) — Evolutionäre Perspektive auf Dopamins Rolle von motorischer Kontrolle über Belohnung zur rationalen Entscheidung
+- [The Rewarded Brain, A V Hill Lecture](https://www.youtube.com/watch?v=ouv-J_iYYG0) — Cambridge Philosophical Society
+- [Dopamine: from movement via reward to rational choice](https://www.youtube.com/watch?v=pLqgakCXW5Q) — Virtual Dopamine, 2020
+- [All About Dopamine Neurons](https://www.youtube.com/watch?v=doN9RoSryo4) — Gespräch im Podcast *Nature & Nurture*, 2024
 
 ## Auszeichnungen & Ehren
 
-| Auszeichnung | Jahr | Institution |
+| Auszeichnung | Jahr | |
 |---|---|---|
-| **The Brain Prize** (mit Peter Dayan, Ray Dolan) | 2017 | Lundbeck Foundation (€1 Million) |
-| **Gruber Prize in Neuroscience** | 2018 | Gruber Foundation |
-| **Karl Spencer Lashley Award** | 2019 | American Philosophical Society |
-| **Fellow of the Royal Society (FRS)** | 2009 | Britische Wissenschaftselite |
-| **Member of Academia Europaea** | 2023 | Europäische Akademie |
-| **Golden Brain Award** | 2002 | Frühe Auszeichnung für Neurowissenschaft |
-
-Schultz ist außerdem Mitglied zahlreicher wissenschaftlicher Gesellschaften und war Präsident der European Brain and Behaviour Society.
-
-## Akademisches Gewicht
-
-- **h-Index: über 100** (Google Scholar) — eine der höchsten Zitationsraten in den Neurowissenschaften
-- **Über 600 Publikationen** — konsistente, hochzitierte Forschungskarriere über vier Jahrzehnte
+| Golden Brain Award | 2002 | Minerva Foundation |
+| Ipsen Prize | 2005 | geteilt |
+| [Fellow of the Royal Society](https://royalsociety.org/people/wolfram-schultz-12238/) | 2009 | |
+| Zülch-Preis | 2013 | Gertrud-Reemtsma-Stiftung, Max-Planck-Gesellschaft, geteilt |
+| [The Brain Prize](https://brainprize.org/winners/learning-and-reward-2017) | 2017 | geteilt mit Peter Dayan und Ray Dolan |
+| [Gruber Neuroscience Prize](https://gruber.yale.edu/prize/2018-gruber-neuroscience-prize) | 2018 | geteilt mit Ann Graybiel und Okihide Hikosaka |
+| [Karl Spencer Lashley Award](https://www.amphilsoc.org/prizes/karl-spencer-lashley-award) | 2019 | American Philosophical Society |
+| [Academia Europaea](https://www.ae-info.org/ae/Member/Schultz_Wolfram) | 2023 | Mitglied |
 
 ## Kernthesen
 
-1. **Dopamin signalisiert Überraschung, nicht Vergnügen** — Das Gehirn nutzt Dopamin als Trainingssignal für Vorhersagemodelle, nicht als Glücksbotenstoff
+*Die Zeitmarken gehören zum [Podcast von bild der wissenschaft](https://bildderwissenschaft.podigee.io/28-neue-episode) (2026).*
 
-2. **Der Reward Prediction Error ist der stärkste Lernmechanismus der Evolution** — gelernt wird aus der Abweichung zwischen Erwartung und Ergebnis, nicht aus der Belohnung selbst
+1. **Dopamin meldet den Unterschied.** Besser als erwartet heißt mehr Aktivität, wie erwartet keine Änderung, schlechter weniger. *„Mein Dopaminsignal sagt mir, dass der Tee schlechter war als erwartet“* ([▶ 22:53]). Er meint das schnelle Signal; daneben gebe es ein langsames Dopamin, das andere Zellen erst arbeiten lässt.
+2. **Mit dem Glück hat es zu tun, aber verwickelt.** Man freue sich schon in Erwartung ([▶ 11:13]). Dass die Erregung der Zellen ein Glücksgefühl auslöst, hält er für „sehr wahrscheinlich“ und für noch diskutiert ([▶ 13:20]).
+3. **Ein Gebiet hat nicht nur eine Aufgabe.** Dieselben Zellen dienten der Bewegung und der Belohnung ([▶ 4:47]). Mausversuche verteilen beides inzwischen eher auf verschiedene Zellen.
+4. **Das System treibt zum Immer-mehr.** Jede gute Überraschung hebt die Erwartung, die nächste muss größer sein ([▶ 35:26]). Das nütze dem Überleben, mache aber rastlos. 2024 schreibt er, es könne nützlich sein, dem *„ever more“* zu entsagen.
+5. **Drogen schließen das System kurz, schnelle Bilder nicht.** Die Sucht nach sozialen Reizen sei nicht das Gleiche wie die Drogensucht, auch wenn das Wort oft im gleichen Sinn gebraucht werde ([▶ 32:28]).
 
-3. **Belohnung wird relativ zu Erwartung berechnet** — eine kleine *unerwartete* Belohnung löst eine stärkere Dopamin-Antwort aus als eine große, die fest erwartet wurde
+**Wer widerspricht.** Der Psychologe Kent Berridge trennt Wollen und Mögen: Dopamin treibe das Verlangen, der Genuss hänge nicht daran ([Berridge & Robinson 2016](https://doi.org/10.1037/amp0000059), Übersichtsarbeit). Grundsätzlicher ist der Einwand der Gruppe um Vijay Namboodiri, das Signal sei gar kein Vorhersagefehler, es markiere rückblickend Ursachen ([Jeong u. a. 2022](https://doi.org/10.1126/science.abq6740), Mäuse). Andere Labore halten mit eigenen Versuchen dagegen. Den Stand der Debatte führt die [[Wolfram Schultz — Dopamin mehr als ein Glueckshormon#Forschungsstand|Note]].
 
-4. **Dieses Prinzip gilt universell** — Von Primaten über Ratten bis zu Computersimulationen (Temporal Difference Learning); ein evolutionär konserviertes System
+## Politische Einordnung
 
-5. **Neuroökonomie als Brückendisziplin** — Wirtschaftliche Entscheidungen folgen neurobiologischen Regeln; wir sind nicht rational, sondern neuronale Systeme sind pragmatisch
-
-## Politische / ideologische Einordnung
-
-Schultz ist Naturwissenschaftler ohne explizite politische Positionierung. Seine Forschung hat allerdings gesellschaftliche Implikationen:
-
-- **Zur Suchtbekämpfung:** Verständnis des RPE erklärt Suchtverhalten und könnte zu besseren Interventionen führen
-- **Zur KI-Sicherheit:** Temporal Difference Learning basiert auf Schultz' Prinzip; KI-Systeme könnten ähnliche "Überraschungs-Fehler" manipuliert werden
-- **Zur Motivation und Bildung:** Das System erklärt, warum ständig vorhersagbare Reize (z.B. Bildungssystem) demotivierend wirken
+Parteipolitische Äußerungen haben wir nicht gefunden. Gesellschaftlich wird er am Ende seines Aufsatzes von 2024: Die Gier, die aus dem Mechanismus folgen könne, und der Überkonsum verschlängen Ressourcen und gefährdeten das Überleben von Zivilisationen. Es könne nützlich sein, den Kreislauf anzuhalten, schreibt er, und auch, wie viel Kraft das kosten würde.
 
 ## Verbindungen zu anderen Denkern
 
-- [[DenkerVita/Tobias Rüther|Tobias Rüther]] — Die Klinik zum Mechanismus. Was Schultz als Vorhersagefehler am einzelnen Neuron misst, sieht der Suchtmediziner bei seinen Patienten: Neben dem Rausch verblasst die gewöhnliche Freude, und die Dosis muss steigen. Beides passt zu Schultz' verschobener Referenzachse, nach der die normale Welt flach wirkt. Rüthers Zahl dafür, tausendfach, ist überzeichnet (im Tierversuch etwa das Zwölffache).
-- [[DenkerVita/Chris van Tulleken|Chris van Tulleken]] — Van Tulleken nennt das Gehirn eine Vorhersagemaschine: Süßstoff kündigt Zucker an, der nie kommt, ein Signal ohne die Sache. Dazwischen liegt eine fruchtbare Reibung. Schultz beschreibt ein System, das auf Maximierung gebaut ist und nicht auf Sättigung; van Tulleken einen Körper, der seine Aufnahme so genau regelt wie Temperatur oder Blutdruck, solange er echtes Essen bekommt.
-- [[DenkerVita/Michael Moss|Michael Moss]] — Moss zeigt, wie die Industrie das Belohnungssystem vermisst: Howard Moskowitz berechnet aus Tausenden Verkostungen den *bliss point*. Schultz erklärt, warum sie dort so zuverlässig landet, denn ein System, das in der Knappheit entstand, schaltet im Überfluss nicht ab. Moss' unheimlichster Befund, dass es für Fett keinen Glückspunkt gibt, passt zu dieser Maximierungslogik.
-- [[DenkerVita/Giulia Enders|Giulia Enders]] — Beide landen beim selben Rat: nicht das Dopamin fasten, sondern die Reize. Schultz sagt nüchtern, den Dopaminspiegel könne man nicht verändern; Enders beschreibt Lockzellen, die bei Überreizung ihre Schwelle heben wie Hornhaut, und empfiehlt Langeweile, damit ein Apfel wieder belohnt. Wo Schultz den Mechanismus zeigt, fragt sie, wie man mit ihm lebt.
-- [[DenkerVita/Kerstin Paschke|Kerstin Paschke]] — Die Jugendpsychiaterin beschreibt, wie Plattformen mit variabler Belohnung binden: Das nächste Video könnte das sein, das alle teilen. Schultz liefert die Grammatik, unvorhersagbare Belohnung erzeugt die stärksten Vorhersagefehler; Paschke den Befund, dass Jugendliche dafür besonders empfänglich sind, weil ihr Belohnungssystem früher reift als die Kontrolle darüber.
-- [[DenkerVita/Alena Buyx|Alena Buyx]] — Buyx erklärt die Aufregungsökonomie über das dopaminerge System, „bei der Suche angetriggert, nicht durch das Ergebnis“, und markiert das selbst als Holzhammer. Schultz präzisiert und verschärft: Es ist der Vorhersagefehler, und ein positiver Fehler hebt die Erwartung, sodass jede Empörungsspirale eskalieren oder erlöschen muss. Buyx' Hoffnung auf eine kollektive Erschöpfung bekommt damit einen neurobiologischen Boden.
-- [[DenkerVita/Erich Fromm|Erich Fromm]] — Derselbe Befund, zwei Schuldige. Für Schultz ist das Immer-mehr-Wollen ein steinzeitliches Überlebensprogramm, das im Wohlstand nicht abschaltet. Fromm sah in *Überdruss und Überfluss* den Menschen als Gefangenen seiner Gier, gemacht von einer Industrielogik, die neue Bedürfnisse erfindet. Ist es die Evolution, oder die Ökonomie, die sie bewirtschaftet?
+*Die Brücken schlagen wir.*
+
+- [[DenkerVita/Tobias Rüther|Tobias Rüther]] — Dasselbe System, vom Krankenbett aus gesehen. Der Suchtmediziner erlebt bei seinen Patienten, wie neben dem Rausch die gewöhnliche Freude verblasst. Schultz spricht über das Verlangen danach und erklärt es mit Rezeptoren, die nach der Flut mehr erwarten.
+- [[DenkerVita/Giulia Enders|Giulia Enders]] — Ihre „Lockzellen“ sind seine Dopaminzellen. Sie stellt ihnen andere zur Seite, die „das war gut, vielen Dank“ sagen. Im Rat sind sich beide nah: weniger Reize. Wo Schultz am Neuron misst, fragt sie, wie man mit ihm lebt.
+- [[DenkerVita/Kerstin Paschke|Kerstin Paschke]] — Plattformen binden Jugendliche über unvorhersehbare Belohnung, sagt die Jugendpsychiaterin; das einundzwanzigste Video könnte das richtige sein. Gerade auf Unvorhergesehenes antworten Schultz' Zellen. Mit der Drogensucht will er das nicht gleichsetzen.
+- [[DenkerVita/Alena Buyx|Alena Buyx]] — Buyx erklärt die politische Aufregung über das dopaminerge System und nennt das selbst einen Holzhammer. Sie sagt, es springe bei der Suche an, nicht beim Ergebnis. Bei Schultz antwortet es auf beides, solange es überrascht.
+- [[DenkerVita/Chris van Tulleken|Chris van Tulleken]] — Süßstoff kündigt Zucker an, der nicht kommt. In Schultz' Sprache wäre das ein negativer Vorhersagefehler. Und eine Reibung: Schultz beschreibt ein System, das immer mehr will, van Tulleken einen Körper, der seine Aufnahme genau regelt, solange er echtes Essen bekommt.
+- [[DenkerVita/Michael Moss|Michael Moss]] — Moss erzählt, wie Lebensmitteltechniker den *bliss point* berechnen, die Süße, die wir am meisten mögen. Es ist die Industrieseite von Schultz' Thema.
+- [[DenkerVita/Erich Fromm|Erich Fromm]] — Beide beschreiben ein Wollen, das kein Ende findet. Schultz erklärt es aus einer Evolution im Mangel, Fromm aus einer Gesellschaft, die auf Konsum eingestellt ist. *Vielleicht stimmt beides, und die eine lebt von der anderen.*
+- [[DenkerVita/Semir Zeki|Semir Zeki]] — Zeki zeigte am Sehen, dass jedes Gebiet sein Merkmal hat, Farbe hier, Bewegung dort. Auch Schultz nennt das Sehen als Beispiel für ein Gebiet mit einer einzigen Aufgabe, und das Dopaminsystem als den Fall, der nicht in dieses Bild passt.
 
 ## Gedankenwelten-Notes
 
-- [[Geistesblitz/Wolfram Schultz — Dopamin mehr als ein Glueckshormon|Wolfram Schultz — Dopamin: Mehr als ein Glückshormon]] — Geistesblitz-Note aus dem Podcast von *bild der wissenschaft*: Dopamin als Lernsignal statt Glückshormon, Dopamin-Fasten, Sucht als Kurzschluss, das evolutionäre Immer-mehr-Wollen
+- [[Geistesblitz/Wolfram Schultz — Dopamin mehr als ein Glueckshormon|Wolfram Schultz — Dopamin: Mehr als ein Glückshormon]] — der Podcast von *bild der wissenschaft*: wie das Gehirn aus einer Tasse Tee lernt, was am Dopamin-Fasten dran ist, warum Drogen das System kurzschließen und wir immer mehr wollen
+
+> [!note] Modernisiert am 25.12.2026
+> Grundlage sind jetzt seine eigene Autobiografie und sein Lebenslauf. Falsch waren das Geburtsjahr (1944, nicht 1949), „deutsch-schweizerisch“ (deutsch und britisch) und der Ort der Messungen: Die Zellen liegen im Mittelhirn, nicht im Striatum. Kernthesen ohne Beleg sind gestrichen, darunter die vom „stärksten Lernmechanismus der Evolution“, ebenso unsere Spekulationen über KI-Sicherheit und Schule. Neu sind die Geschichte der Entdeckung, die Gegenstimmen und die Stellen, an denen er sagt, was wir ihm zuschreiben.

@@ -411,7 +411,7 @@ Buyx nennt Longtermism und Enklave, ohne ihre Herkunft zu erzählen; die Doku li
 
 ### → [[Geistesblitz/Wolfram Schultz — Dopamin mehr als ein Glueckshormon|Wolfram Schultz — Dopamin, mehr als ein Glückshormon]]
 
-Buyx entschuldigt sich zweimal für ihren Holzhammer; Schultz liefert das Original und verschärft es. Was ausschüttet, ist der Vorhersagefehler — und ein positiver Fehler hebt die Erwartung, sodass beim nächsten Mal mehr kommen muss. Das ist genau der Grund, warum eine Empörungsspirale die Zinne immer höher setzen muss. Buyx' Hoffnung auf die kollektive Erschöpfung hat damit einen neurobiologischen Boden und bleibt kein Gefühl.
+Buyx entschuldigt sich zweimal für ihren Holzhammer; Schultz liefert das Feinere. Bei ihm antworten die Zellen auf die Ankündigung und ebenso auf ein Ergebnis, das besser ist als erwartet. Weil jede gute Überraschung die Erwartung hebt, muss beim nächsten Mal mehr kommen. Ob das auch Empörungsspiralen erklärt, hat er nicht untersucht, den Schritt gehen Buyx und wir.
 
 ### → [[Denker/Steffen Mau — Triggerpunkte Konsens und Konflikt|Steffen Mau — Triggerpunkte]]
 

@@ -276,7 +276,7 @@ Mangelsdorf benennt das Beweisproblem der Prävention: Ihr Erfolg besteht aus de
 
 ### → [[Wolfram Schultz — Dopamin mehr als ein Glueckshormon]]
 
-Schultz beschreibt Drogen als Kurzschluss des Belohnungssystems, der die Referenzachse verschiebt, bis die normale Welt flach wirkt. Davor soll das Drug-Checking als Türöffner schützen: vor dem Moment, in dem „einer die Abfahrt kriegt, im Genusskonsum zu bleiben, und der andere eben nicht“. Die Neurobiologie erklärt den Mechanismus; die Beratungsstelle weiß, dass man den Kipppunkt nur erwischt, wenn man die Menschen schon vorher kennt.
+Schultz erklärt, wie Drogen das Belohnungssystem kurzschließen, und rät, gar nicht erst anzufangen, weil sich die Rezeptoren gewöhnlich nicht ganz erholten. Die Beratungsstelle setzt bei denen an, die schon angefangen haben, vor dem Moment, in dem „einer die Abfahrt kriegt, im Genusskonsum zu bleiben, und der andere eben nicht“.
 
 ### → [[rp26 — Stresstest fuer die Demokratie Ostdeutschland]]
 

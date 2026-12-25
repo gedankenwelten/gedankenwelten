@@ -253,7 +253,7 @@ Rüther hält dem Forschungsstand meist stand. Wo er abweicht, spitzt er zu: bei
 
 ### → [[Wolfram Schultz — Dopamin mehr als ein Glueckshormon]]
 
-Die Schwester-Note auf neuronaler Ebene. Was Rüther mit seinen (überzeichneten) Zahlen und als Toleranzspirale beschreibt, ist bei Schultz der Reward Prediction Error: Ein positiver Vorhersagefehler hebt den Erwartungswert, also braucht es beim nächsten Mal mehr Überraschung für dieselbe Antwort. Schultz liefert die Grammatik, Rüther die Klinik desselben Mechanismus.
+Die Schwester-Note auf der Ebene der Nervenzellen. Schultz unterscheidet zwei Dinge, die bei Rüther ineinandergehen: das gewöhnliche Immer-mehr, bei dem jede gute Überraschung die Erwartung hebt, und die Droge, die das System kurzschließt und die Rezeptoren überfordert. Rüther zeigt, wie sich das Zweite für Menschen anfühlt.
 
 ### → [[Manfred Spitzer — Hirnforscher Feldbach]]
 

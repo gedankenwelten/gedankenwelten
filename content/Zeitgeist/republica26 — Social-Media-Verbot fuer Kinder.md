@@ -243,7 +243,7 @@ Spitzer hat seit Jahren vor digitalen Medien gewarnt — oft pauschal und wissen
 
 ### → [[Geistesblitz/Wolfram Schultz — Dopamin mehr als ein Glueckshormon]]
 
-Paschke beschreibt die Suchtmechanismen der Plattformen — variables Belohnungslernen, unvorhersagbare Gratifikation. Schultz liefert die neuronale Grammatik dafür: Reward Prediction Error (RPE). Nicht die Belohnung selbst, sondern ihre Unvorhersagbarkeit feuert das Dopaminsystem — genau das, was TikTok-Algorithmen maximieren. Paschkes klinische Beobachtung ("1,5 Mio. suchtgefährdete Jugendliche") und Schultz' Mechanismus ("positiver RPE eskaliert Erwartungswert") beschreiben dieselbe Spirale von beiden Enden.
+Paschke erklärt, warum unvorhersehbare Belohnung bindet: Das einundzwanzigste Video könnte das richtige sein. Schultz hat gemessen, dass Dopaminzellen gerade auf das antworten, was besser kommt als erwartet. Einen Unterschied macht er deutlich: Bei schnellen Bildern werde nichts kurzgeschlossen, mit der Drogensucht sei das nicht gleichzusetzen.
 
 ### → [[Geistesblitz/Rebecca Boehme — So trickst du dein Gehirn aus]]
 

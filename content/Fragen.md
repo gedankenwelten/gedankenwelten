@@ -45,7 +45,7 @@ Fast jeder stellt sich diese Frage irgendwann in der Schule, und sie ist berecht
 
 Du merkst selbst, wie schwer es manchmal ist, das Handy wegzulegen. Das liegt auch daran, wie die Plattformen gebaut sind. Erst geht es um das, was dabei in deinem Kopf passiert, dann um die Frage, ob ein Gesetz schützen soll, und zuletzt um die Plattformen selbst und das, was sie an dir verdienen.
 
-- [[Wolfram Schultz — Dopamin mehr als ein Glueckshormon|Wolfram Schultz: Dopamin]] · Dopamin meldet nicht das Glück, sondern die Überraschung, und darum ist „Dopamin-Fasten“ ein Missverständnis
+- [[Wolfram Schultz — Dopamin mehr als ein Glueckshormon|Wolfram Schultz: Dopamin]] · warum schnelle Bilder dein Gehirn so stark ansprechen, was am „Dopamin-Fasten“ dran ist und warum das noch keine Drogensucht ist
 - [[republica26 — Social-Media-Verbot fuer Kinder|Brauchen wir ein Social-Media-Verbot für Jugendliche?]] · über Plattformen, die ausnutzen, wie leicht man hängen bleibt
 - [[Markus Gabriel — Soziale Netzwerke Neue Theorie|Markus Gabriel: Wer postet, arbeitet]] · warum soziale Netzwerke wirklich sozial sind und Nutzer eigentlich einen Lohn verdienten
 

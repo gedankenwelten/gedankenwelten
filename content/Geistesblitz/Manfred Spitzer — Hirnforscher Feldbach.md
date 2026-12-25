@@ -298,7 +298,7 @@ Mausfeld analysiert, wie Meinungsmacht unsichtbar wirkt. Spitzer: Der Marktkapit
 
 ### → [[Wolfram Schultz — Dopamin mehr als ein Glueckshormon]]
 
-Spitzers "Lernturbo" (Dopamin geht an, wenn Realität die Erwartung übertrifft) und Schultz' Reward Prediction Error (RPE) sind dasselbe Prinzip — nur beschreibt Schultz den Mechanismus präziser: Es ist nicht Freude, sondern die *Abweichung* von der Erwartung, die Dopamin triggert. Olds & Milner (1954) tauchen in beiden Notes auf als Ausgangspunkt — Schultz hat diesen Fund 30 Jahre später quantitativ ausgearbeitet.
+Spitzers „Lernturbo“, der angeht, wenn die Wirklichkeit die Erwartung übertrifft, ist Schultz' positiver Vorhersagefehler in Alltagssprache. Schultz kennt auch die Gegenrichtung: Kommt es schlechter als erwartet, werden die Zellen leiser. Dass Lernen und Glück dasselbe System seien, sagt nur Spitzer; Schultz hält den Zusammenhang mit dem Glück für wahrscheinlich und noch diskutiert.
 
 ### → [[Tobias Ruether — Wie Sucht im Gehirn entsteht]]
 

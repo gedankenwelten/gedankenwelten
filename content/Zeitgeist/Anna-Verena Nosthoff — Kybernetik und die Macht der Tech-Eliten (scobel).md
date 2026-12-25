@@ -277,7 +277,7 @@ Varoufakis benennt, was Nosthoffs kybernetische Verhaltenssteuerung *ökonomisch
 
 ### → [[Wolfram Schultz — Dopamin mehr als ein Glueckshormon]]
 
-Schultz liefert die neuronale Grammatik für das, was Nosthoff als Machtstrategie beschreibt: Soziale Medien sind als RPE-Maschinen gebaut — variables Intervall-Scheduling maximiert die Rate positiver Prediction Errors und erzeugt damit biologisch fundierte Abhängigkeit. Schultz' Biochemie macht Nosthoffs kybernetische Verhaltenssteuerung greifbar: Die Plattformen haben nicht nur ein Geschäftsmodell optimiert, sondern eine neuronale Architektur instrumentalisiert.
+Nosthoff beschreibt, wie Rückkopplung Verhalten lenkt. Schultz hat eine Rückkopplung im Gehirn gemessen: Dopaminzellen melden, wie weit ein Ergebnis von der Erwartung abweicht, und daraus wird gelernt. Dass Plattformen genau darauf gebaut sind, ist unsere Vermutung. Schultz nennt schnelle Bilder einen starken Reiz und zieht zugleich eine Grenze zur Drogensucht.
 
 ### → [[Zeitgeist/Kurz und Goerlitz — Palantir und die deutsche Polizei]]
 

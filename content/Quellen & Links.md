@@ -3598,8 +3598,11 @@ tags:
 | | |
 |---|---|
 | **Podcast** | [Bild der Wissenschaft Podcast — Dopamin: Mehr als ein Glückshormon](https://bildderwissenschaft.podigee.io/28-neue-episode) |
+| **Autobiografie** | [Wolfram Schultz, Society for Neuroscience, 2022](https://drive.google.com/file/d/161iKusUt1berF52f3ssoCLOQJ5cnVsFp/view) |
+| **Aufsatz** | [Schultz 2024, *PNAS*](https://doi.org/10.1073/pnas.2316658121) |
 | **Notiz** | [[Geistesblitz/Wolfram Schultz — Dopamin mehr als ein Glueckshormon]] |
-| **Transkript** | Online-Transkript auf Podigee (kein lokaler Download nötig) |
+| **DenkerVita** | [[DenkerVita/Wolfram Schultz\|Wolfram Schultz]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Schultz_Dopamin_Transkript.txt` · `Schultz_Dopamin_Sprecher.txt` |
 
 ## BissenBlaBla — Bilanz rechter Regierungen
 
