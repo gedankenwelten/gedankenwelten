@@ -3,7 +3,7 @@ title: "Martin Oetting — Happy Planet Index 2026: Was ist echter Wohlstand?"
 date: 14.07.2026
 description: Costa Rica vorn, die USA auf Platz 105 — der Happy Planet Index misst, wer aus wenig Welt viel Leben macht. Und stellt der deutschen Wachstumsdebatte eine unbequeme Frage.
 aktualisiert: 15.10.2026
-raetsel: "Das kleinste Land trägt die leichtesten Schuhe und kommt am weitesten."
+raetsel: "Ein kleines Land geht in leichten Schuhen und kommt am weitesten."
 tags:
   - zeitgeist
   - wirtschaft
@@ -34,7 +34,7 @@ aliases:
 Quelle: [Neues Länderranking zu ECHTEM Wohlstand](https://www.youtube.com/watch?v=jKvJP0hPxZs) (Martin Oetting, 14.07.2026)
 
 > [!info] Wer spricht?
-> **Martin Oetting** (Dr.) — deutscher Marktforscher, Unternehmer und politischer Essayist. Promoviert über Mundpropaganda, jahrelang Forschungschef der Word-of-Mouth-Plattform trnd, heute Autor des Newsletters **Wirtschaft21**, Macher des Dokumentarfilms **„Purpose"** und Mitgründer der Initiative **System Delta**, die Wirtschaft nicht als Naturgesetz, sondern als gestaltbares System begreift. Im Video sprechen außerdem **Dr. Saamah Abdallah** (Hot or Cool Institute, verantwortet den Happy Planet Index seit 2012) und die politische Ökonomin **Dr. Katherine Trebeck** (Mitgründerin der Wellbeing Economy Alliance).
+> **Martin Oetting** (Dr.) — Filmemacher und politischer Essayist, früher in der Werbung. Promoviert über Mundpropaganda, jahrelang Forschungschef der Word-of-Mouth-Plattform trnd, heute Autor des Newsletters **Wirtschaft21**, Macher des Dokumentarfilms **„Purpose"** und Mitgründer der Initiative **System Delta**, die Wirtschaft nicht als Naturgesetz, sondern als gestaltbares System begreift. Im Video sprechen außerdem **Dr. Saamah Abdallah** (Hot or Cool Institute, verantwortet den Happy Planet Index seit 2012) und die politische Ökonomin **Dr. Katherine Trebeck** (Mitgründerin der Wellbeing Economy Alliance).
 >
 > → [[DenkerVita/Martin Oetting|DenkerVita]]
 
@@ -79,14 +79,14 @@ Die Zutaten sind seit Jahrzehnten bekannt: Strom fast vollständig aus erneuerba
 
 > *„Wir hören ständig, dass alles schiefgeht in Deutschland, dass Deutschland also der kranke Mann Europas ist […] aber wenn man diese drei wichtigen Indikatoren anguckt, also Lebenserwartung, Wohlbefinden und ökologischer Fußabdruck, sieht man positive Trends bei jedem."* — Saamah Abdallah, [▶ 8:27](https://www.youtube.com/watch?v=jKvJP0hPxZs&t=507)
 
-Abdallah bleibt dabei ehrlich: Nachhaltig ist das nicht — fairer Konsum läge bei 1,5 Globalhektar, Deutschland verbraucht das Zweieinhalbfache. Aber die Richtung stimmte. Oettings Zuspitzung: Diese Verbesserung fällt exakt in die Jahre, die Friedrich Merz heute als wirtschaftliches Elend erzählt, weil das BIP kaum wuchs — die Merkel- und Ampel-Jahre. Gemessen an dem, was Menschen tatsächlich erleben (länger leben, zufriedener leben, weniger Welt verbrauchen), waren die angeblich verlorenen Jahre die besten, die der Index für Deutschland je gemessen hat.
+Abdallah bleibt dabei ehrlich: Nachhaltig ist das nicht — fairer Konsum läge bei 1,5 Globalhektar, Deutschland verbraucht das Zweieinhalbfache. Aber die Richtung stimmte. Oettings Zuspitzung: Diese Verbesserung fällt exakt in die Jahre, die Friedrich Merz heute als wirtschaftliches Elend erzählt, weil das BIP kaum wuchs — die Merkel- und Ampel-Jahre. Gemessen an dem, was Menschen tatsächlich erleben (länger leben, zufriedener leben, weniger Welt verbrauchen), waren die angeblich verlorenen Jahre die besten, die der Index für Deutschland je gemessen hat. Ganz ohne Wachstum ging das allerdings nicht: Von 2007 bis 2019 legte das BIP real um rund 17 Prozent zu, und in dieser Zeit kam der größere Teil des Anstiegs zustande. Erst seit 2019 steht die Wirtschaft fast still ([Weltbank](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD?locations=DE)).
 
 > [!question] Weitergedacht
 > Wenn dieselben Jahre je nach Messlatte als Stagnation *oder* als Bestleistung erscheinen — *sagt ein Ranking dann mehr über das Land aus oder über den, der die Messlatte gewählt hat?*
 
-### Die Kehrtwende: Merz steuert erstmals in die Gegenrichtung
+### Die Kehrtwende: Steuert Merz in die Gegenrichtung?
 
-[▶ 10:15](https://www.youtube.com/watch?v=jKvJP0hPxZs&t=615) — Und hier wird aus der Statistik Gegenwartspolitik. Oettings Vorwurf: Die aktuelle Bundesregierung sei die erste in langer Zeit, die in der Umweltpolitik Rückschritte macht — beim Klimaschutz und darüber hinaus. Ein mögliches erstes Signal steht schon in den Daten: Nach anderthalb Jahrzehnten des Sinkens ist der deutsche Fußabdruck nicht weiter gefallen. Abdallah nennt im Gespräch 3,77 Globalhektar für 2024 und 3,87 für 2025 ([▶ 10:45](https://www.youtube.com/watch?v=jKvJP0hPxZs&t=645)), das Länderprofil des Index weist 3,78 aus; so oder so ist das Sinken zum Stillstand gekommen. Ob das schon Merz ist oder statistisches Rauschen, lässt sich seriös noch nicht sagen — Abdallah formuliert vorsichtig, Oetting deutet schärfer. Die Stoßrichtung aber ist klar: Während die Daten zeigen, dass Wohlstand im relevanten Sinn ohne BIP-Fixierung wuchs, verordnet die Regierung dem Land genau diese Fixierung als Therapie.
+[▶ 10:15](https://www.youtube.com/watch?v=jKvJP0hPxZs&t=615) — Und hier wird aus der Statistik Gegenwartspolitik. Oettings Vorwurf: Die aktuelle Bundesregierung sei die erste in langer Zeit, die in der Umweltpolitik Rückschritte macht — beim Klimaschutz und darüber hinaus. Ein mögliches erstes Signal sieht er schon in den Daten: Der deutsche Fußabdruck ist zuletzt nicht weiter gefallen. Abdallah nennt im Gespräch 3,77 Globalhektar für 2024 und 3,87 für 2025 ([▶ 10:45](https://www.youtube.com/watch?v=jKvJP0hPxZs&t=645)), der veröffentlichte Datensatz weist für 2025 nur 3,78 aus, also Stillstand. Das gab es schon einmal: 2021 und 2022 stieg der Wert ebenfalls leicht, danach fiel er deutlich ([Datensatz des Index](https://hotorcool.org/wp-content/uploads/2026/07/Happy-Planet-Index-2006-2025-public-data-set.xlsx)). Ob das schon Merz ist oder statistisches Rauschen, lässt sich seriös noch nicht sagen. Oetting sagt „womöglich“. Die Stoßrichtung aber ist klar: Der Index stieg auch in den Jahren, in denen das BIP kaum noch wuchs, und die Regierung verordnet dem Land gerade das Wachstum als Therapie.
 
 ### Das BIP-Paradox: 85.800 Dollar für Platz 105
 
@@ -107,7 +107,7 @@ Das fast Dreifache an Geld, hundert Plätze weiter hinten. Wenn Wohlstand heißt
 
 ### Frauen als Maßstab: der übersehene Unterschied im Inneren
 
-[▶ 14:09](https://www.youtube.com/watch?v=jKvJP0hPxZs&t=849) — Der Index schaut diesmal auch in die Länder hinein und findet dort einen Unterschied, der quer zu allen Länderrankings liegt: das Geschlecht. Länder, in denen Frauen regieren, schneiden im Index besser ab. Und in allen elf untersuchten europäischen Ländern haben Frauen einen niedrigeren ökologischen Fußabdruck als Männer — vor allem wegen Ernährung und Verkehr. Bei den verkehrsbedingten CO₂-Emissionen liegen Männer um die Hälfte über den Frauen.
+[▶ 14:09](https://www.youtube.com/watch?v=jKvJP0hPxZs&t=849) — Der Index schaut diesmal auch in die Länder hinein und findet dort einen Unterschied, der quer zu allen Länderrankings liegt: das Geschlecht. Länder, in denen Frauen regieren, schneiden im Index besser ab. Und in allen elf untersuchten europäischen Ländern haben Frauen einen niedrigeren ökologischen Fußabdruck als Männer — vor allem wegen Ernährung und Verkehr. Bei den verkehrsbedingten CO₂-Emissionen liegen Männer um die Hälfte über den Frauen, im Report steht diese Zahl für Deutschland.
 
 > *„Also dieser Autokultur hier, ich glaube, es hat ein bisschen mehr mit Männern zu tun als mit Frauen. […] Und das sieht man in den Daten."* — Saamah Abdallah, [▶ 14:33](https://www.youtube.com/watch?v=jKvJP0hPxZs&t=873)
 
@@ -157,13 +157,13 @@ Abdallahs beiläufiger Satz hat eine Forschungslinie hinter sich. Für die OECD-
 > Costa Rica schaffte die Armee nach dem Bürgerkrieg 1948 ab (Verfassung 1949) und lenkte Mittel in Bildung und Gesundheit; der Strom stammt seit Jahren zu ~98–99 % aus Erneuerbaren. Spaniens Anteil erneuerbaren Stroms stieg von ~20 % (frühe 2000er) auf über 55 % (2024/25). Beides gut belegt und im Report als „choices and priorities" gerahmt. Quelle: [HPI 2026 Report](https://hotorcool.org/publications/the-2026-happy-planet-index-report/)
 
 > [!success] Bestätigt — Gender-Befunde
-> Der Report bestätigt alle vier Gender-Aussagen: Frauen erreichen in den untersuchten Ländern durchgängig höhere HPI-Werte (niedrigerer Fußabdruck, v. a. Verkehr und Ernährung), Länder mit weiblicher Regierungsspitze schneiden auch nach Kontrolle für Einkommen/Governance besser ab. Wichtig für die Einordnung: Das ist die *eigene* Korrelationsanalyse des Index (Selbstauskunft, beobachtend), kein kausaler Beweis. Quelle: [HPI 2026 Report — Gender](https://hotorcool.org/publications/the-2026-happy-planet-index-report/)
+> Der Report bestätigt alle vier Gender-Aussagen: Frauen erreichen in den untersuchten Ländern durchgängig höhere HPI-Werte (sie leben länger und haben einen niedrigeren Fußabdruck, v. a. bei Verkehr und Ernährung), Länder mit weiblicher Regierungsspitze schneiden auch nach Kontrolle für Einkommen/Governance besser ab. Der Effekt weiblicher Regierungsspitzen ist klein, im Schnitt 0,6 Punkte. Wichtig für die Einordnung: Das ist die *eigene* Korrelationsanalyse des Index, kein kausaler Beweis. Die Fußabdrücke nach Geschlecht sind nicht gemessen, sondern aus Unterschieden beim CO₂ hochgerechnet; die 52 % mehr beim Verkehr gelten für Deutschland. Quelle: [HPI 2026 Report — Gender](https://hotorcool.org/publications/the-2026-happy-planet-index-report/)
 
 > [!warning] Vereinfacht — „Merz macht als erste BRD-Regierung Rückschritte in der Umweltpolitik"
 > Die konkreten Rückschritte 2025 sind belegt: Förderung klimafreundlicher Wärmenetze um ~90 % gekürzt, Klimaschutzverträge fast halbiert, Rad-Infrastrukturprogramm gestrichen, EU-Naturwiederherstellungsgesetz verzögert. Der harte Kern des Vorwurfs hält also. Das rhetorische „das hat es bis Merz so noch nicht gegeben" ist dagegen ein Superlativ, der sich nicht unabhängig verifizieren lässt — er nützt Oettings Agenda und bleibt Deutung. Quelle: [Bundestag: Generaldebatte](https://www.bundestag.de/dokumente/textarchiv/2025/kw38-de-generaldebatte-1104006) · [Grüne: Rückschritt beim Klimaschutz](https://www.gruene.de/ein-totalausfall-beim-klimaschutz)
 
-> [!danger] Falsch — „Es gibt keinen Nachweis, dass absolute Entkopplung je irgendwo geklappt hätte"
-> Oettings stärkste strategische Vereinfachung — als Absolutaussage empirisch nicht haltbar. Absolute Entkopplung von CO₂ und BIP *ist* dokumentiert, auch konsumbasiert: 32 Länder senkten ihre konsumbasierten Emissionen bei wachsendem BIP (Hubacek et al. 2021, doi:[10.1016/j.adapen.2021.100074](https://doi.org/10.1016/j.adapen.2021.100074)); 11 Hocheinkommensländer erreichten 2013–2019 absolute konsumbasierte Entkopplung (Vogel & Hickel 2023, doi:[10.1016/S2542-5196(23)00174-2](https://doi.org/10.1016/s2542-5196(23)00174-2)). Ironischerweise widerlegt Oettings eigene Zahl den Satz: Deutschlands konsumbasierter Fußabdruck fiel von 5,5 auf 3,8 gha, während das reale BIP wuchs — genau ein Fall absoluter Entkopplung. Der *belegbare* Befund, den Oetting meint, aber überzieht: Die Entkopplung läuft **viel zu langsam** für die Klimaziele — bei beobachteten Raten bräuchten Hocheinkommensländer im Schnitt ~220 Jahre für eine 95-%-Reduktion (Vogel & Hickel 2023); rein technisches „grünes Wachstum" reicht als Klimastrategie nicht (Haberl et al. 2020, Review, doi:[10.1088/1748-9326/ab842a](https://doi.org/10.1088/1748-9326/ab842a)). „Zu langsam, um zu genügen" ist wahr — „nie passiert" ist falsch.
+> [!danger] Falsch — Grünes Wachstum: „keinen Nachweis, dass das jemals wirklich irgendwo auf der Erde geklappt hätte“
+> Oettings stärkste strategische Vereinfachung — als Absolutaussage empirisch nicht haltbar. Absolute Entkopplung von CO₂ und BIP *ist* dokumentiert, auch konsumbasiert: Zwischen 2015 und 2018 senkten 23 von 116 Ländern ihre konsumbasierten Emissionen bei wachsendem BIP, 32 die im eigenen Land erzeugten (Hubacek et al. 2021, doi:[10.1016/j.adapen.2021.100074](https://doi.org/10.1016/j.adapen.2021.100074)); 11 Hocheinkommensländer erreichten 2013–2019 absolute konsumbasierte Entkopplung (Vogel & Hickel 2023, doi:[10.1016/S2542-5196(23)00174-2](https://doi.org/10.1016/s2542-5196(23)00174-2)). Ironischerweise widerlegt Oettings eigene Zahl den Satz: Deutschlands konsumbasierter Fußabdruck fiel von 5,5 auf 3,8 gha, während das reale BIP wuchs — genau ein Fall absoluter Entkopplung. Der *belegbare* Befund, den Oetting meint, aber überzieht: Die Entkopplung läuft **viel zu langsam** für die Klimaziele — bei beobachteten Raten bräuchten Hocheinkommensländer im Schnitt ~220 Jahre für eine 95-%-Reduktion (Vogel & Hickel 2023); rein technisches „grünes Wachstum" reicht als Klimastrategie nicht (Haberl et al. 2020, Review, doi:[10.1088/1748-9326/ab842a](https://doi.org/10.1088/1748-9326/ab842a)). „Zu langsam, um zu genügen" ist wahr — „nie passiert" ist falsch.
 
 ---
 
@@ -193,27 +193,27 @@ Abdallahs beiläufiger Satz hat eine Forschungslinie hinter sich. Für die OECD-
 
 ### → [[Zeitgeist/Alena Buyx — Gesellschaft NEU DENKEN]]
 
-Der US-Rang 105 in Alltagsauflösung. Buyx legt dieselbe Lücke als Körperbefund hin — über die Hälfte übergewichtig, der weitaus größte Teil der Zeit drinnen, ein Drittel der jungen Männer ohne Gespräch, die Lebenserwartung lange auf Plateau. Sie nennt diese Auswahl ausdrücklich strategisch: Determinanten des guten Lebens statt makroökonomischer Indikatoren — die Begründung dafür, warum ein Index wie der HPI überhaupt gebraucht wird.
+Der US-Rang 105 in Alltagsauflösung. Buyx legt dieselbe Lücke als Körperbefund hin — über die Hälfte übergewichtig, der weitaus größte Teil der Zeit drinnen, viele junge Männer einsam, die Lebenserwartung lange auf Plateau (einige ihrer Zahlen schränkt der Faktencheck dort ein). Sie nennt diese Auswahl ausdrücklich strategisch: Determinanten des guten Lebens statt makroökonomischer Indikatoren — die Begründung dafür, warum ein Index wie der HPI überhaupt gebraucht wird.
 
 ### → [[Maja Goepel und Achim Truger — Wachstum NEU DENKEN]]
 
-Die theoretische Grundierung zu Oettings empirischem Befund: Göpel und Truger argumentieren, *warum* das BIP als Wohlstandsmaß versagt — der Index liefert die Messlatte, die sie fordern, gleich mit. Wo Göpel Wachstum konzeptuell entkoppelt, zeigt Oetting an 134 Ländern, dass es messbar ist (Costa Rica: ein Drittel des BIP, Platz 1).
+Göpel und Truger erklären, *warum* das BIP als Maß für Wohlstand nicht reicht, und verlangen, vorhandene andere Indikatoren endlich ernst zu nehmen. Der Happy Planet Index ist einer davon, so unsere Brücke; im Gespräch der beiden kommt er nicht vor. Costa Rica steht darin mit gut einem Drittel des amerikanischen BIP pro Kopf auf Platz 1.
 
 ### → [[Martin Oetting — Faschismus stoppen mit der Wahrheit]]
 
-Dieselbe Stimme, die zwei Enden desselben Gedankens hält: Dort die These, dass ökonomische Sackgassen und Erzählungen des Niedergangs den Faschismus füttern — hier der Befund, dass der behauptete Niedergang (der „kranke Mann Europas") an der relevanten Messlatte gar keiner ist. Die Faschismus-Note diagnostiziert die vergiftende Erzählung, die HPI-Note entzieht ihr die Faktenbasis.
+Dieselbe Stimme, vier Wochen früher. Dort sagt Oetting, dass Politik die unbequeme Wahrheit aussprechen muss, auch die vom Ende des Wachstums. Hier zeigt er, warum diese Wahrheit weniger bedrohlich sein könnte, als sie klingt: Länder können mit wenig Verbrauch gut leben.
 
 ### → [[Wolfram Schultz — Dopamin mehr als ein Glueckshormon]]
 
-Die neurologische Antwort auf die offene Frage dieser Note („warum fühlt sich Verzicht wie Verlust an?"): Schultz zeigt, dass Dopamin Erwartung und Differenz codiert, nicht Sättigung — genau das erklärt, warum mehr Konsum die Zufriedenheit nicht hebt, sondern nur die Messlatte des nächsten Mehr. Die Makro-Statistik trifft ihr Mikro-Fundament im Gehirn.
+Eine mögliche Antwort aus der Hirnforschung auf die offene Frage dieser Note („warum fühlt sich Verzicht wie Verlust an?"): Schultz zeigt, dass Dopamin auf die Abweichung von der Erwartung antwortet. Das könnte miterklären, warum mehr Konsum die Zufriedenheit kaum hebt und nur die Messlatte des nächsten Mehr verschiebt. Die Brücke von der Nervenzelle zur Länderstatistik schlagen wir, Schultz und der Index ziehen sie nicht.
 
 ### → [[Michael Sterner — Energiewende-Studie und Reiche-Blockade]]
 
-Konkretisiert die Costa-Rica-Lehre für Deutschland: Der Index führt Costa Ricas und Spaniens Erfolg auf erneuerbare Energie als *politische Entscheidung* zurück — Sterner zeigt, wie dieselbe Entscheidung hierzulande aktiv blockiert wird. Beide Notes deuten den deutschen Rückschritt 2024→2025 als politisch, nicht statistisch.
+Konkretisiert die Costa-Rica-Lehre für Deutschland: Der Index führt Costa Ricas und Spaniens Erfolg auf erneuerbare Energie als *politische Entscheidung* zurück — Sterner zeigt, wie dieselbe Entscheidung hierzulande aktiv blockiert wird. Ob der Stillstand beim deutschen Fußabdruck 2025 schon daher kommt, ist offen.
 
 ### → [[Felwine Sarr - Gehoert Afrika die Zukunft|Felwine Sarr — Gehört Afrika die Zukunft?]]
 
-Sarr radikalisiert Trebecks stillste Provokation — Costa Rica sei erfolgreich, *weil* es dem Norden nicht folgte. Wo der Index das als Datenpunkt liefert, macht Sarr daraus ein Programm: den Weg des globalen Südens nicht als nachzuholende Entwicklung, sondern als eigene, ökologisch leichtere Zivilisationsvorstellung. Beide kehren die Rangordnung „reich = Vorbild" um.
+Sarr radikalisiert Trebecks stillste Provokation — Costa Rica sei erfolgreich, *weil* es dem Norden nicht folgte. Wo der Index das als Datenpunkt liefert, macht Sarr daraus ein Programm: den Weg des globalen Südens nicht als nachzuholende Entwicklung, sondern als eigenen Entwurf. Beide kehren die Rangordnung „reich = Vorbild" um.
 
 ### → [[Neoliberalismus — Was zaehlt|Neoliberalismus — Was zählt]]
 
@@ -221,15 +221,15 @@ Das Panorama, in das diese Note als empirische Antwort einrastet: Es fragt, wer 
 
 ### → [[Demokratische Wertschoepfung|Demokratische Wertschöpfung]]
 
-Der Sammelknoten, in den diese Note thematisch einrastet: Wenn Wert nicht am BIP hängt, stellt sich die Frage, *wer* Wertschöpfung definiert und wem sie dient. Der Index ist das quantitative Gegenstück zu diesem qualitativen Panorama — er misst, was demokratische Wertschöpfung anstrebt.
+Der Sammelknoten, in den diese Note thematisch einrastet: Wenn Wert nicht am BIP hängt, stellt sich die Frage, *wer* Wertschöpfung definiert und wem sie dient. Der Index gibt darauf eine Antwort in Zahlen, das Panorama sucht sie bei Genossenschaften und Beteiligung.
 
 ### → [[Christoph Hein — Geooekonomie NEU DENKEN]]
 
-Zwei Perspektiven, die sich reiben: Hein misst Macht an geoökonomischer Durchsetzungsfähigkeit — Wirtschaft als Waffe im multipolaren Ringen. Oetting hält dagegen, dass die USA, geoökonomisch dominant, im Index auf Platz 105 stehen. Die produktive Spannung: Ist ökonomische Stärke Selbstzweck, oder nur wertvoll, sofern sie in Lebensqualität umschlägt?
+Zwei Blicke auf wirtschaftliche Stärke. Hein beschreibt, wie sie zur Waffe wird, und sucht für Europa einen Weg der Kooperation. Der Index stellt eine andere Frage: Die USA, wirtschaftlich so mächtig, stehen hier auf Platz 105. Was ist Stärke wert, wenn sie nicht in Lebensqualität ankommt?
 
 ### → [[Heiner Flassbeck — Merz Rentenluege und globale Ungleichheit]]
 
-Beide sezieren dieselbe Merz-Erzählung von je einer Seite: Flassbeck zeigt die faktische Unhaltbarkeit der ökonomischen Behauptungen, Oetting zeigt, dass die „verlorenen Jahre", die Merz beklagt, an der Wohlstands-Messlatte die besten der Bundesrepublik waren. Derselbe Politiker, zwei Ebenen des Faktenwiderspruchs.
+Zwei Einwände gegen denselben Kanzler. Flassbeck widerspricht Merz bei der Rente: Wer spart, braucht jemanden, der sich verschuldet. Oetting widerspricht ihm beim Wachstum: Der Happy Planet Index gibt Deutschland 2025 den besten Wert seit Beginn der Messung, obwohl die Wirtschaft seit Jahren kaum wächst.
 
 ---
 
@@ -238,6 +238,9 @@ Beide sezieren dieselbe Merz-Erzählung von je einer Seite: Flassbeck zeigt die 
 > [!question] Was Sokrates vielleicht gefragt hätte
 > - Der Index misst Zufriedenheit per Selbstauskunft. Aber Menschen passen ihre Ansprüche an ihre Verhältnisse an — *kann eine Bevölkerung zufrieden sein, weil es ihr gut geht, oder weil sie aufgehört hat, mehr zu erwarten? Und könnte der Index beides unterscheiden?*
 > - Costa Rica schützt seine Natur, hat aber auch keinen Autokonzern zu verlieren — *wie viel der costa-ricanischen Weisheit ist übertragbar, und wie viel ist der Luxus dessen, der nie ein Industrieland war?*
-> - Wenn Deutschlands beste Happy-Planet-Jahre die BIP-schwächsten waren — *was genau verteidigt die Politik, wenn sie Wachstum verteidigt: das Wohlergehen der Menschen oder die Erzählung, an der ihre eigene Legitimität hängt?*
-> - Der Fußabdruck-Anstieg 2024→2025 kommt im Video als frühes Indiz gegen Merz — *würde Oetting einen Rückgang im nächsten Jahr genauso bereitwillig als Entlastung akzeptieren? Woran erkennt man, ob ein Index Erkenntnis liefert oder Munition?*
-> - Frauen leben in allen elf untersuchten Ländern ressourcenleichter als Männer — *warum diskutieren wir Nachhaltigkeit fast nur als Technik- und Politikfrage, wenn der größte messbare Unterschied eine Kulturfrage ist?*
+> - Wenn Deutschland im Happy Planet Index auch dann noch aufstieg, als das BIP kaum wuchs — *was genau verteidigt die Politik, wenn sie Wachstum verteidigt: das Wohlergehen der Menschen oder die Erzählung, an der ihre eigene Legitimität hängt?*
+> - Der Fußabdruck, der 2025 nicht weiter sank, kommt im Video als mögliches Indiz gegen Merz — *würde Oetting einen Rückgang im nächsten Jahr genauso bereitwillig als Entlastung akzeptieren? Woran erkennt man, ob ein Index Erkenntnis liefert oder Munition?*
+> - Frauen leben nach dieser Rechnung in allen elf untersuchten Ländern ressourcenleichter als Männer — *warum diskutieren wir Nachhaltigkeit fast nur als Technik- und Politikfrage, wenn auch Gewohnheiten beim Essen und Fahren einen Unterschied machen?*
+
+> [!note] Korrekturnotiz, 25.12.2026
+> Eine zweite Kontrolle fand mehrere Fehler, fast alle in unseren eigenen Sätzen. Eine Zahl war falsch zugeordnet: 32 Länder senkten bei wachsender Wirtschaft die Emissionen aus eigener Produktion, nach dem Konsum gerechnet sind es 23. Der deutsche Fußabdruck stieg 2025 laut Datensatz praktisch nicht, und kleine Anstiege gab es schon 2021 und 2022; unsere Verbindung zu Michael Sterner las daraus zu Unrecht einen politischen Rückschritt. „Die besten Jahre der Bundesrepublik“ waren es nur seit 2006, seit es den Index gibt, und der größere Teil des Anstiegs fällt in Jahre, in denen die Wirtschaft wuchs. Bei den Befunden zu Frauen und Männern fehlte, dass sie hochgerechnet sind. Mehrere Verbindungen (Göpel und Truger, Hein, Flassbeck, Buyx, Schultz und die eigene Faschismus-Note) sagten mehr, als dort steht.

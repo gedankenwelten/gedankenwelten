@@ -153,7 +153,7 @@ Sterners Ansage an den Bayerischen Energiebeirat fasst die Lage zusammen: Reiche
 
 ### → [[Martin Oetting — Happy Planet Index 2026]]
 
-Die internationale Einordnung der Blockade: Der Happy Planet Index 2026 führt Costa Ricas und Spaniens Spitzenplätze auf erneuerbare Energie als politische Entscheidung zurück — und misst den ersten deutschen Fußabdruck-Anstieg seit anderthalb Jahrzehnten (2024→2025).
+Die internationale Einordnung der Blockade: Der Happy Planet Index 2026 führt Costa Ricas und Spaniens Spitzenplätze auf erneuerbare Energie als politische Entscheidung zurück. Der deutsche Fußabdruck sank 2025 nicht weiter; ob das schon an der Politik liegt, ist offen.
 
 ### → [[Zeitgeist/Michael Sterner — Energiewende ist gelebter Patriotismus]]
 

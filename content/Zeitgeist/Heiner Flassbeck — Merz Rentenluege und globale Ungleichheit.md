@@ -95,7 +95,7 @@ Flassbeck entlarvt den logischen Kurzschluss mit seinem Lieblingsargument, dem S
 
 ### → [[Martin Oetting — Happy Planet Index 2026]]
 
-Dieselbe Merz-Erzählung von der anderen Seite seziert: Der Happy Planet Index 2026 zeigt, dass die „verlorenen Jahre“, die Merz beklagt, an der Wohlstands-Messlatte die besten der Bundesrepublik waren.
+Ein zweiter Einwand gegen Merz, diesmal beim Wachstum: Der Happy Planet Index gibt Deutschland 2025 den besten Wert seit Beginn der Messung, obwohl die Wirtschaft seit Jahren kaum wächst.
 
 ### → [[phoenix-Runde — Rentenreform Wer gewinnt wer verliert]]
 Flassbecks Sparparadoxon ist der schärfste makroökonomische Einwand gegen das Herzstück des Pakets — die neue gesetzliche Kapitalrente nach AP7-Vorbild, die die phoenix-Runde als „Gamechanger" verhandelt.

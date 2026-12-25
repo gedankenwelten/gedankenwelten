@@ -266,7 +266,7 @@ Dieselbe These in schärferer Lage: Göpel argumentiert dort für ein besseres M
 
 ### → [[Martin Oetting — Happy Planet Index 2026]]
 
-Der Happy Planet Index liefert die Messlatte, die Göpel und Truger fordern, gleich mit: An 134 Ländern gemessen waren Deutschlands BIP-schwache Jahre die besten der Bundesrepublik — Wachstum ist nicht Wohlstand, jetzt mit Zahlen.
+Einer der Indikatoren neben dem BIP, für 134 Länder berechnet: Deutschland erreicht darin 2025 seinen besten Wert seit Beginn der Messung, obwohl die Wirtschaft seit Jahren kaum wächst.
 
 **Makroökonomie & Fiskalpolitik:**
 

@@ -976,7 +976,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Sabine am Orde|Sabine am Orde]]** — Politikwissenschaftlerin, innenpolitische Korrespondentin der taz für CDU, Kanzleramt und AfD; warnt, dass den Platz einer zerfallenden CDU die AfD einnimmt
 
-**[[DenkerVita/Martin Oetting|Martin Oetting]]** — Marktforscher & politischer Essayist; Postwachstums-Ökonomie, ökonomische Sackgasse als Nährboden des Faschismus, Initiative System Delta
+**[[DenkerVita/Martin Oetting|Martin Oetting]]** — Filmemacher & politischer Essayist, früher Werbung; Wachstumskritik, ökonomische Sackgasse als Nährboden des Faschismus, System Delta
 
 **[[DenkerVita/Arnaud Orain|Arnaud Orain]]** — Wirtschaftshistoriker & Ökonom (EHESS Paris); der Kapitalismus pendelt zwischen liberalen Phasen und einem „Kapitalismus der Endlichkeit“ aus Monopolen, militarisierten Meeren und Landnahme — seit 2010 wieder letzterer
 

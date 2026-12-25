@@ -312,7 +312,7 @@ Sie beschreibt Chinas Weg als „Häfen statt Stützpunkte", Heins Hambantota-Be
 
 ### → [[Martin Oetting — Happy Planet Index 2026]]
 
-Die produktive Gegenposition: Wo Hein Wirtschaft als Machtwaffe im multipolaren Ringen misst, steht die geoökonomisch dominante USA im Happy Planet Index 2026 auf Platz 105 — Stärke, die nicht in Lebensqualität umschlägt.
+Hein beschreibt, wie wirtschaftliche Stärke zur Waffe wird. Der Happy Planet Index 2026 fragt, was sie den Menschen bringt: Die USA stehen dort auf Platz 105.
 
 ### → [[Zeitgeist/Lacina Kone — Afrikas digitale Souveraenitaet|Lacina Koné — Afrikas digitale Souveränität]]
 

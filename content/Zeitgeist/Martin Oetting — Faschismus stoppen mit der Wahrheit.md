@@ -197,7 +197,7 @@ Philipp Ruch belegt darin historisch, was Oettings Ausgangspunkt ist: Skandale h
 
 ### → [[Martin Oetting — Happy Planet Index 2026]]
 
-Dieselbe Stimme, das andere Ende des Gedankens: Dort füttert die Niedergangs-Erzählung den Faschismus — hier zeigt der Happy Planet Index 2026, dass der behauptete Niedergang an der relevanten Messlatte keiner ist.
+Dieselbe Stimme, vier Wochen später: Oetting zeigt am Happy Planet Index, dass Länder mit wenig Verbrauch gut leben können. Das nimmt der unbequemen Wahrheit vom Ende des Wachstums etwas von ihrem Schrecken.
 
 ### → [[Panorama/NoAfD]]
 
