@@ -111,6 +111,7 @@ Innenpolitisch hat er sich nie in ein Lager sortieren lassen. Er stellte sich im
 - [[DenkerVita/Maria Kalesnikava|Maria Kalesnikava]] — Auch sie hält Isolierung für keine Strategie: Druck und Gespräch mit Lukaschenko gehörten zusammen. Anders als er setzt sie ihre Hoffnung zuerst auf die Gesellschaft im eigenen Land.
 
 - [[DenkerVita/Deborah Feldman|Deborah Feldman]] — Auch sie hält den offiziellen jüdischen Institutionen vor, die Vielfalt jüdischen Lebens zu wenig abzubilden, wie Lagodinsky 2006 dem Zentralrat. Die *taz* warf ihr allerdings vor, verächtlich über die Zuwanderer aus der früheren Sowjetunion gesprochen zu haben, zu denen er gehört.
+- [[DenkerVita/Marina Klimchuk|Marina Klimchuk]] — Kam wie er als jüdischer Kontingentflüchtling und fragt, warum die Zuwanderer aus der früheren Sowjetunion in den Debatten über jüdisches Leben so selten vorkommen.
 
 ---
 

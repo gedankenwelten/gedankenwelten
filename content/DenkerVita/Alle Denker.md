@@ -1478,7 +1478,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 - [[DenkerVita/S.N. Goenka|S.N. Goenka]] — Laienlehrer, Vipassana-Meditation; industrieller aus Burma; 340+ Zentren in 94 Ländern, alle kostenlos
 - [[DenkerVita/Sigmund Freud|Sigmund Freud]] — Arzt, Neurologe, Begründer der Psychoanalyse; Unbewusstes, Ödipuskomplex, Sublimierung
 - [[DenkerVita/Karl Marx|Karl Marx]] — Philosoph, Ökonom; Historischer Materialismus, Basis-Überbau-Theorie, Mehrwerttheorie
-- [[DenkerVita/Marina Klimchuk|Marina Klimchuk]] — Freie Journalistin; USA, Migration, Erinnerungskultur; VDRJ-Preis 2025
+- [[DenkerVita/Marina Klimchuk|Marina Klimchuk]] — Freie Journalistin aus Riwne; postsowjetisch-jüdisches Leben, Israel und Palästina, Ukraine, USA; VDRJ-Medienpreis 2025
 - [[DenkerVita/Morpheus|Morpheus (Cedric Mössner)]] — Informatik-Educator, YouTuber (TheMorpheus407); Bootstrap Academy, European Alternatives, KI-Bias-Tests
 - [[DenkerVita/IT Mario|IT Mario]] — Datenanalyst und Data-Science-YouTuber; KI-gestützte politische Sprachanalyse, Bundestags-Rhetorik, methodische Transparenz
 - [[DenkerVita/Thomas Westbrook|Thomas Westbrook (Holy Koolaid)]] — YouTube-Creator; Kult-Psychologie und amerikanische Propaganda; 7 Formen unsichtbarer Indoktrination (Exzeptionalismus, Kalter-Krieg-Binär, Pledge of Allegiance)

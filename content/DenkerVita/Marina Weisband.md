@@ -111,6 +111,9 @@ Der Gegenpol in der Kriegsfrage. Weisband, deren Familie in der Ukraine lebt, ve
 ### → [[DenkerVita/Linda Rachel Sabiers|Linda Rachel Sabiers]]
 Was *Frag uns doch!* in Antworten auf Fragen tut, tat Sabiers in ihrer SZ-Kolumne mit dem Alltäglichen und Langweiligen am jüdischen Leben. So unsere Einordnung: Beide schreiben gegen ein Bild, das vor allem aus Geschichte besteht. Im WDR-Film erzählen zwei junge Frauen aus der Ukraine und der früheren Sowjetunion von Freunden, die verbargen, dass sie jüdisch sind, eine Vorsicht, die Weisbands Familiengeschichte erklären hilft (→ [[Kultur/WDR — Junge Juedinnen in Deutschland#Die Sicherheitsschleuse vor der Kita|WDR — Junge Jüdinnen in Deutschland]]).
 
+### → [[DenkerVita/Marina Klimchuk|Marina Klimchuk]]
+Beide kamen in den neunziger Jahren als Kinder jüdischer Familien aus der Ukraine. Klimchuk vermisst die Stimmen dieser Gruppe in den deutschen Debatten; Weisband ist, so unsere Einordnung, eine der wenigen, die dort oft zu hören sind.
+
 ---
 
 ## Gedankenwelten-Notes

@@ -44,7 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Wie hätte sich das Ende von Weimar verhindern lassen? Jens Bisky sagt: Ich weiß es nicht. Er zählt sieben Dinge auf, mit denen rechnen musste, wer es versuchte.
 
-> → *75 weitere in* [[Zeitgeist]]
+> → *72 weitere in* [[Zeitgeist]]
 
 ### Denker
 
@@ -68,7 +68,7 @@ Die Gedankenwelten (luc)
 >
 > Ein Shaolin-Meister legt die eigene Identität ab, Rolle um Rolle, bis zu dem Lehrer, den er Vater nannte und gegen den heute wegen Missbrauchsverdachts ermittelt wird.
 
-> → *29 weitere in* [[Denker]]
+> → *28 weitere in* [[Denker]]
 
 ### Geistesblitz
 
@@ -92,7 +92,7 @@ Die Gedankenwelten (luc)
 >
 > Über hundert Erbrechte galten im Kaiserreich, die Sowjetunion wollte das Erben abschaffen, die USA nahmen bis zu 77 Prozent. Der Historiker Jürgen Dinkel erzählt, warum das meiste in der Familie blieb.
 
-> → *22 weitere in* [[Geistesblitz]]
+> → *21 weitere in* [[Geistesblitz]]
 
 ### Kultur
 
@@ -140,7 +140,7 @@ Die Gedankenwelten (luc)
 >
 > Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben.
 
-> → *32 weitere in* [[Panorama]]
+> → *31 weitere in* [[Panorama]]
 
 ### Spuren
 

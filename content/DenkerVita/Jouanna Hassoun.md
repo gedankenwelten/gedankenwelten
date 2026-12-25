@@ -83,6 +83,7 @@ Eine Parteizugehörigkeit ist uns nicht bekannt. Wir ordnen sie als Menschenrech
 - [[DenkerVita/Maoz Inon|Maoz Inon]] — Wie Hassoun mit Shai Hoffmann tritt er mit einem Partner der „anderen“ Erzählung auf und versteht Frieden als Infrastruktur aus Begegnungsräumen.
 - [[DenkerVita/Asmaa Dehbi|Asmaa Dehbi]] — Beide sehen Ausgrenzung und Radikalisierung als zwei Seiten einer Medaille und wehren sich dagegen, das Problem einer Religion oder Herkunft zuzuschreiben.
 - [[DenkerVita/Duezen Tekkal|Düzen Tekkal]] — Beide verlangen Schutz für alle Minderheiten, Jesiden eingeschlossen, und ziehen verschiedene Schlüsse: Für Tekkal ist Islamismuskritik selbst Minderheitenschutz, Hassoun warnt davor, Antisemitismus zum Problem muslimischer Communities allein zu machen.
+- [[DenkerVita/Marina Klimchuk|Marina Klimchuk]] — Auch sie verlangt, israelischen und palästinensischen Schmerz zugleich auszuhalten. Bei Hassouns Partner Shai Hoffmann war sie 2025 im Podcast zu Gast.
 
 ## Gedankenwelten-Notes
 
