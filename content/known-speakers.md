@@ -3,6 +3,9 @@ title: Known Speakers — DenkerVita Index
 tags: [meta]
 ---
 
+## Ulrike von Hirschhausen
+**Status:** ✓ Vollanalyse → [[DenkerVita/Ulrike von Hirschhausen]]
+
 ## Joseph Stiglitz
 **Status:** ✓ Vollanalyse → [[DenkerVita/Joseph Stiglitz]]
 

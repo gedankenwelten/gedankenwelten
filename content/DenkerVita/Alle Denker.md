@@ -476,6 +476,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## H
 
+**[[DenkerVita/Ulrike von Hirschhausen|Ulrike von Hirschhausen]]** — Historikerin (geb. 1964 in Bombay), seit Oktober 2025 Direktorin des Deutschen Historischen Instituts Washington, vorher Professorin in Rostock; Empires und ihr Erbe in den eingefrorenen Konflikten der Gegenwart
+
 **[[DenkerVita/Anne Hähnig|Anne Hähnig]]** — Journalistin (geb. 1988 in Freiberg), leitet mit Heinrich Wefing und Marcus Gatzke das Politikressort der ZEIT, vorher *ZEIT im Osten* und *ZEIT ONLINE*; berichten statt die AfD kleinkriegen wollen, mehr Neugier, Journalisten sind keine Aktivisten
 
 **[[DenkerVita/Siri Hummel|Siri Hummel]]** — Politik- und Kommunikationswissenschaftlerin, seit 2023 Direktorin des Maecenata Instituts; Shrinking Civic Space, Anti-NGO-Diskurs, Stiftungen und Demokratie

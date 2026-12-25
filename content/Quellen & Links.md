@@ -6,6 +6,16 @@ tags:
   - links
 ---
 
+## Ulrike von Hirschhausen — Eingefrorene Konflikte (2026)
+
+| | |
+|---|---|
+| **Gespräch / Podcast** | [Frozen Conflicts](https://www.youtube.com/watch?v=pTU723RE1ug) (Einmischen! Politik Podcast, Jenny Günther, 16.12.2026, erster Teil bis 1:13 h) |
+| **Vortrag (gedruckt)** | [Frozen Conflicts: A Legacy of Empire in the Twenty-First Century](https://www.ghi-dc.org/fileadmin/publications/Bulletin/bu77/GHI-77_01FEA-Hirschhausen_Frozen-Conflicts_3pp.pdf) (Bulletin des DHI Washington 77, 2026) |
+| **Notiz** | [[Zeitgeist/Ulrike von Hirschhausen — Eingefrorene Konflikte]] |
+| **DenkerVita** | [[DenkerVita/Ulrike von Hirschhausen]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Einmischen_HirschhausenKuehl_Transkript.txt` (genauer: `Einmischen_HirschhausenKuehl_pTU723RE1ug.whisper.vtt`, Sprecher: `…_Sprecher_Teil1.txt`) |
+
 ## Hans Jessen — Porträtgespräch bei Jung & Naiv (2024)
 
 | | |

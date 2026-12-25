@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*481 Notes — automatisch generiert · nach Thema sortiert*
+*482 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -423,6 +423,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/taz Reingehen — Wer das Öl hat, hat das Sagen|taz Reingehen — Wer das Öl hat, hat das Sagen]] — Wer das Öl hat, hat das Sagen, und an der Straße von Hormus hat es nicht Trump. Dazu der Fall einer Näherin aus Bangladesch und ein Lieferkettengesetz, das Stück für Stück ausgehöhlt wird.
 - [[Zeitgeist/Torsten Heinrich — Die NATO-Luege und wie aus Funken Rechtfertigung wird|Torsten Heinrich — Die NATO-Lüge und wie aus Funken Rechtfertigung wird]] — Wie aus einem wahren Funken eine Rechtfertigung wird — ein Historiker räumt der Gegenseite ein, was ihr zusteht, und zeigt genau dort, wo die Lüge beginnt.
 - [[Zeitgeist/Torsten Heinrich — Ukraine bewusst geopfert|Torsten Heinrich — Wird die Ukraine bewusst geopfert, um Russland zu schwächen?]] — Dass ein langer Krieg Europa nützt, heißt nicht, dass er so geplant war. Torsten Heinrich trennt Nutzen von Absicht und beschreibt eine Ukraine mit zu viel zum Sterben, zu wenig zum Siegen.
+- [[Zeitgeist/Ulrike von Hirschhausen — Eingefrorene Konflikte|Ulrike von Hirschhausen — Eingefrorene Konflikte]] — Wo die Waffen schweigen und nichts entschieden ist, halten wir die Ruhe für Frieden. Die Historikerin Ulrike von Hirschhausen fragt, warum Konflikte einfrieren, wer davon lebt und wie man sie auftaut.
 - [[Zeitgeist/Konstantin Flemig — Verschleppte Kinder der Ukraine|Verschleppte Kinder der Ukraine: Was die Yale-Zählung zeigt]] — Bis zu 38.601 Kinder aus der Ukraine hat Russland seit 2022 weggebracht, die meisten in Lager, manche in fremde Familien. Konstantin Flemig liest den Yale-Bericht und trennt Befund und Urteil.
 - [[Zeitgeist/ZDF — Wehrdienst verweigern|Wehrdienst verweigern? Eine Frage des Gewissens]] — Ein Pfarrer, der einst verweigerte, zieht Flecktarn an. Ein Sanitäter, der getötet hat, nennt sich Pazifist. Vier Menschen suchen, was ihr Gewissen sagt, wenn der Staat wieder fragt.
 - [[Zeitgeist/Thomas Laschyk — Wer den Spritpreis macht|Wer den Spritpreis macht]] — Der Tankrabatt tut, was er soll, und genau darin liegt der Fehler: Thomas Laschyk sucht hinter dem Streit um ein paar Cent den Markt, der die Preise macht.

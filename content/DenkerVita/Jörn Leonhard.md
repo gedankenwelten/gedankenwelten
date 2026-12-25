@@ -144,6 +144,10 @@ Der Militärökonom misst Kriege an Nachschub und Abnutzung und sagte 2023 ein D
 
 Beide erforschen den Ersten Weltkrieg. Angelow drängt für die Ukraine auf baldige Verhandlungen, Leonhard warnt vor einseitigen Zugeständnissen.
 
+### → [[DenkerVita/Ulrike von Hirschhausen|Ulrike von Hirschhausen]]
+
+Seit 2001 geben sie gemeinsam Bücher heraus, 2023 erschien *Empires*. Danach fragt er, wie Kriege zu einem Frieden kommen, der hält, und sie fährt an die Orte, an denen dieser Frieden ausblieb.
+
 ---
 
 ## Gedankenwelten-Notes

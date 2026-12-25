@@ -384,6 +384,10 @@ Leonhard stellt 1918 gegen 1945: hier die Legende vom unbesiegten Heer, dort die
 
 Japan ist für Leonhard neben Deutschland der erfolgreichste Lernprozess nach einer Niederlage. Weigelin-Schwiedrzik zeigt, wie dieser Erfolg von innen klingen kann, wenn japanische Außenpolitiker vom eigenen Land als „Sklavenstaat“ sprechen. Hat die Chance der Niederlage ein Verfallsdatum?
 
+### → [[Zeitgeist/Ulrike von Hirschhausen — Eingefrorene Konflikte|Ulrike von Hirschhausen — Eingefrorene Konflikte]]
+
+Mit ihr hat er *Empires* geschrieben. Sie nimmt die Frage auf, die hier offen blieb, ob der eingefrorene Konflikt zum Normalfall geworden ist, und erzählt, wie Menschen darin leben.
+
 ### → [[Panorama/Was kann das Voelkerrecht|Was kann das Völkerrecht?]] · [[Panorama/Wie umgehen mit Russland|Wie umgehen mit Russland?]]
 
 Die beiden wachsenden Panoramen, in die die Nachbesprechung führt.
