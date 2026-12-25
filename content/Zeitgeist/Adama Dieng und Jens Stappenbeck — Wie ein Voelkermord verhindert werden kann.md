@@ -341,6 +341,10 @@ Sieben Jahre nach der Warnung das Myanmar-Urteil, und Ambos' Schluss daraus: Die
 
 Der Film zeigt die Plattformseite von Myanmar: Facebook habe dort 2013 keinen Moderator gehabt, der Birmanisch sprach. Der Faktencheck der Film-Note hält fest, dass die UN hinter den Angriffen eine Planung der Armeeführung sieht.
 
+### → [[Geistesblitz/Gregory Stanton — Die zehn Stufen des Voelkermords#Wie oft die Warnung stimmt|Gregory Stanton — Die zehn Stufen des Völkermords]]
+
+Diengs Satz, Völkermord sei ein Prozess, ist bei Stanton ein ganzes Modell, mit einem Vorschlag zur Abwehr für jeden Schritt. Die Note fragt auch nach dem, was darin fehlt: den Ländern, die umkehrten.
+
 ---
 
 ## Weiterdenken

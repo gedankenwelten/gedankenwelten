@@ -76,6 +76,10 @@ Die Gedankenwelten (luc)
 >
 > Musik bringt Menschen in denselben Takt. Wohin sie dann gehen, bestimmt sie nicht. Elias Wald-Fuhrmann prüft einen alten Traum, von Orpheus bis zum Puls im Konzertsaal.
 
+> **25.12.** — [[Geistesblitz/Gregory Stanton — Die zehn Stufen des Voelkermords|Gregory Stanton — Die zehn Stufen des Völkermords]]
+>
+> Einteilen tut jeder Mensch. Gefährlich wird es, wenn wir vergessen, dass wir die Grenze selbst gezogen haben. Ein Modell, das den Weg zum Völkermord zeigen will, und was es nicht sehen kann.
+
 > **25.12.** — [[Geistesblitz/Juergen Dinkel — Wie das Erben in der Familie blieb|Jürgen Dinkel — Wie das Erben in der Familie blieb]]
 >
 > Über hundert Erbrechte galten im Kaiserreich, die Sowjetunion wollte das Erben abschaffen, die USA nahmen bis zu 77 Prozent. Der Historiker Jürgen Dinkel erzählt, warum das meiste in der Familie blieb.
@@ -88,11 +92,7 @@ Die Gedankenwelten (luc)
 >
 > Ein KI-Agent rügt seinen Chef für den Ton. Zwei Unternehmer, die solche Agenten bauen, zeigen, wie wenig dahintersteckt, und fragen, was wir aus der Hand geben, wenn wir sie wie Kollegen behandeln.
 
-> **24.12.** — [[Geistesblitz/ARTE — Gibt es heute mehr soziale Ungleichheit als frueher|Gibt es heute mehr soziale Ungleichheit als früher?]]
->
-> Um 1900 besaß das reichste Prozent in Europa mehr als die Hälfte von allem, heute ein Viertel. Trotzdem sind die Allerreichsten reicher als je. Wer nach Ungleichheit fragt, muss sagen: wovon, wo und seit wann.
-
-> → *18 weitere in* [[Geistesblitz]]
+> → *19 weitere in* [[Geistesblitz]]
 
 ### Kultur
 

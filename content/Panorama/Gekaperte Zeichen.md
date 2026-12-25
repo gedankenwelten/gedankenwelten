@@ -144,6 +144,10 @@ Was bei „Operation O-KKK“ ein Trollstreich war, ist bei der Moskauer Social 
 
 Kaperung von oben: Eine Geste der Trauer, entstanden 2012 in Tomsk, wird vom Kreml übernommen. Name und Form bleiben, Putin läuft mit dem Bild seines Vaters vorneweg, später tragen Menschen Bilder von Kämpfern aus dem Donbass. Hier kapert nicht eine Minderheit, sondern der Staat.
 
+### → [[Geistesblitz/Gregory Stanton — Die zehn Stufen des Voelkermords#Das blaue Tuch|Gregory Stanton — Die zehn Stufen des Völkermords]]
+
+Der äußerste Fall eines Zeichens, das man anderen umhängt: das blau-weiße Tuch, das die Roten Khmer 1978 an Menschen aus dem Osten Kambodschas ausgaben. Wer es trug, wurde getötet.
+
 ---
 
 ## Weiterdenken

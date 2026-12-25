@@ -6,6 +6,16 @@ tags:
   - links
 ---
 
+## Gregory Stanton — Die zehn Stufen des Völkermords (2026)
+
+| | |
+|---|---|
+| **Texte** | [The Ten Stages of Genocide](https://www.genocidewatch.com/tenstages) (heutige Fassung) · [Blue Scarves and Yellow Stars](https://www.genocidewatch.com/single-post/1987/03/14/Blue-Scarves-and-Yellow-Stars-Classification-and-Symbolization-in-the-Cambodian-Genocide) (1987) · [The Seven Stages of Genocide](https://www.files.ethz.ch/isn/46570/GS01.pdf) (Yale 1998) · [Could the Rwandan Genocide Have Been Prevented?](https://doi.org/10.1080/1462352042000225958) (2004) |
+| **Anstoß** | [Sprouts: Die 10 Stufen des Völkermords](https://www.youtube.com/watch?v=7JxeU95xvYU) (5 Min.) |
+| **Kritik** | [Theriault, offener Brief 2020](https://horizonweekly.ca/en/an-open-letter-to-members-of-the-international-association-of-genocide-scholars/) · [Theriault 2021](https://doi.org/10.4324/9781003010708-1) · [Straus 2012](https://doi.org/10.1017/s1537592712000709) · [Verdeja 2016](https://doi.org/10.5038/1911-9933.9.3.1314) |
+| **Notiz** | [[Geistesblitz/Gregory Stanton — Die zehn Stufen des Voelkermords]] |
+| **Vita** | [[DenkerVita/Gregory Stanton]] |
+
 ## Cornelia Mooslechner-Brüll — Das Tier, das versprechen darf (2026)
 
 | | |

@@ -341,6 +341,10 @@ Neben dem Radiofall Ruanda steht dort die andere Seite. Angélique überlebte da
 
 Jens Stappenbeck nennt Massenverbrechen „eine aktive Entscheidung“ und den Holocaust einen Mord ohne Konfliktparteien; warum dann so viele Gewöhnliche mitmachen, ist die Frage dieses Panoramas.
 
+### → [[Geistesblitz/Gregory Stanton — Die zehn Stufen des Voelkermords|Gregory Stanton — Die zehn Stufen des Völkermords]]
+
+Stanton beschreibt, was eine Gesellschaft auf dem Weg zum Völkermord durchläuft, nicht, was im Einzelnen vorgeht. Die Soziologin Aliza Luft hat Interviews mit ruandischen Tätern ausgewertet und findet: Erst kam das Töten, dann verschwand für sie der Mensch im anderen. Bei Bandura gehört die Entmenschlichung zu den Ausreden, die das Handeln erst möglich machen; beide Befunde stehen nebeneinander.
+
 ---
 
 ## Weiterdenken

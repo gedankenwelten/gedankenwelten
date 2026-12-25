@@ -380,6 +380,10 @@ Weils kleiner Abstand, im Labor gemessen, so unsere Brücke: Bis etwa 200 Millis
 
 Pfeifer erwähnt die Feuerpausen zu Weihnachten, bei Wald-Fuhrmann geht die Nachbesprechung ihnen nach: Was tat das Singen am Heiligabend 1914, warum trafen sich die Männer am nächsten Tag, und warum kämpften sie danach weiter? Den lichten Moment, den Weil in der *Ilias* sucht, konnte man damals hören. Die Brücke ist unsere, 1914 kommt in seinem Vortrag nicht vor.
 
+### → [[Geistesblitz/Gregory Stanton — Die zehn Stufen des Voelkermords#Kommt die Entmenschlichung zuerst?|Gregory Stanton — Die zehn Stufen des Völkermords]]
+
+Stantons Modell setzt die Entmenschlichung vor das Morden. Interviews mit ruandischen Tätern, die Aliza Luft 2023 ausgewertet hat, sprechen eher für Weils Reihenfolge: Die Gewalt kommt zuerst, und sie macht den Menschen zum Ding.
+
 ---
 
 ## Weiterdenken

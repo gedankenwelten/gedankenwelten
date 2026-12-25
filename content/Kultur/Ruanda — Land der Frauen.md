@@ -246,6 +246,10 @@ Lucs Gedanke warnt vor dem schönen Wort, das zur Waffe wird. In Simbabwe schmol
 ### → [[Geistesblitz/Hedwig Richter — Petitionen statt Barrikaden#Führt der friedliche Weg eher zur Demokratie?|Hedwig Richter — Petitionen statt Barrikaden]]
 Richter erzählt, wie das Frauenwahlrecht ohne Barrikaden kam. Ihre Nachbesprechung stellt die Forschung dazu: Gewaltfreie Aufbrüche führen eher in Demokratien, bewaffneter Kampf eher in die nächste Autokratie. Ruanda liegt quer zu beiden Seiten, so unsere Einordnung. Erbrecht und Sitze für Frauen kamen nach einem Völkermord, aus einer Lücke und per Verfassung von oben, näher an Philipp Bloms Rauchende-Trümmer-Theorie, die dort als Gegenstimme steht. Die Rebellenarmee, die den Völkermord beendete, regiert seither mit 99 Prozent. Ob Ruanda in den dort zitierten Daten vorkommt, haben wir nicht geprüft.
 
+### → [[Geistesblitz/Gregory Stanton — Die zehn Stufen des Voelkermords#Ruanda, der Ausweis|Gregory Stanton — Die zehn Stufen des Völkermords]]
+
+Woran die Milizen erkannten, wen sie töten sollten: Die Gruppe stand im Ausweis. Stanton erzählt, wie er Jahre vorher bat, den Eintrag zu streichen.
+
 ---
 
 ## Weiterdenken

@@ -376,6 +376,10 @@ Für Dieng ist Völkermord ein Prozess mit Vorlauf: erst die Isolierung nach Ide
 
 Ein Fall, an dem sich Beneschs Bild von Benzin und Funke prüfen lässt: Trump nannte die Demonstrierenden in Minneapolis *„paid agitators and insurrectionists“*, und ein Beamter, der wegen Mordes an Alex Pretti angeklagt ist, benutzte im Verhör dieselben Wörter. Vor Gericht steht nur der Funke; ob die Wörter die Tat mit entfachten, kann, wie Benesch über die Ruanda-Studie selbst sagt, eine solche Messung nicht zeigen (unsere Übertragung).
 
+### → [[Geistesblitz/Gregory Stanton — Die zehn Stufen des Voelkermords#Kommt die Entmenschlichung zuerst?|Gregory Stanton — Die zehn Stufen des Völkermords]]
+
+In Stantons Modell ist die entmenschlichende Rede die vierte von zehn Stufen. Ob sie dem Morden vorausgeht oder ihm folgt, ist umstritten; Beneschs Bild vom Benzin kommt ohne feste Reihenfolge aus.
+
 ---
 
 ## Weiterdenken

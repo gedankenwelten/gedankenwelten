@@ -5,18 +5,18 @@
  "pfade": [
   {
    "pfad": "/DenkerVita/Hans-Maggi",
-   "leser": 240,
-   "aufrufe": 272
+   "leser": 241,
+   "aufrufe": 273
   },
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
-   "leser": 191,
-   "aufrufe": 207
+   "leser": 192,
+   "aufrufe": 208
   },
   {
    "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-   "leser": 186,
-   "aufrufe": 227
+   "leser": 187,
+   "aufrufe": 228
   },
   {
    "pfad": "/DenkerVita/Mark-Reicher",
@@ -239,11 +239,6 @@
    "aufrufe": 5
   },
   {
-   "pfad": "/DenkerVita/Freddy-Leppin",
-   "leser": 5,
-   "aufrufe": 5
-  },
-  {
    "pfad": "/DenkerVita/Ralf-Stockmann",
    "leser": 5,
    "aufrufe": 5
@@ -302,6 +297,11 @@
    "pfad": "/Zeitgeist/Energiesubventionen-Deutschland-Atomkraft-vs.-Erneuerbare-Energien",
    "leser": 4,
    "aufrufe": 5
+  },
+  {
+   "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
+   "leser": 4,
+   "aufrufe": 5
   }
  ],
  "zeitraeume": {
@@ -310,18 +310,18 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 142,
-     "aufrufe": 162
+     "leser": 143,
+     "aufrufe": 163
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 41,
-     "aufrufe": 58
+     "leser": 42,
+     "aufrufe": 59
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 34,
-     "aufrufe": 36
+     "leser": 35,
+     "aufrufe": 37
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -384,11 +384,6 @@
      "aufrufe": 5
     },
     {
-     "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
-     "leser": 4,
-     "aufrufe": 5
-    },
-    {
      "pfad": "/DenkerVita/Albert-Moukheiber",
      "leser": 4,
      "aufrufe": 4
@@ -410,6 +405,11 @@
     },
     {
      "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
+     "leser": 3,
+     "aufrufe": 4
+    },
+    {
+     "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
      "leser": 3,
      "aufrufe": 4
     },
@@ -500,11 +500,6 @@
     },
     {
      "pfad": "/DenkerVita/Marcant",
-     "leser": 2,
-     "aufrufe": 2
-    },
-    {
-     "pfad": "/DenkerVita/Martin-Oetting",
      "leser": 2,
      "aufrufe": 2
     },
@@ -607,6 +602,11 @@
      "pfad": "/DenkerVita/Simone-Weil",
      "leser": 1,
      "aufrufe": 2
+    },
+    {
+     "pfad": "/DenkerVita/Udo-Marquardt",
+     "leser": 1,
+     "aufrufe": 2
     }
    ]
   },
@@ -615,18 +615,18 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 240,
-     "aufrufe": 272
+     "leser": 241,
+     "aufrufe": 273
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 191,
-     "aufrufe": 207
+     "leser": 192,
+     "aufrufe": 208
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 186,
-     "aufrufe": 227
+     "leser": 187,
+     "aufrufe": 228
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -849,11 +849,6 @@
      "aufrufe": 5
     },
     {
-     "pfad": "/DenkerVita/Freddy-Leppin",
-     "leser": 5,
-     "aufrufe": 5
-    },
-    {
      "pfad": "/DenkerVita/Ralf-Stockmann",
      "leser": 5,
      "aufrufe": 5
@@ -912,6 +907,11 @@
      "pfad": "/Zeitgeist/Energiesubventionen-Deutschland-Atomkraft-vs.-Erneuerbare-Energien",
      "leser": 4,
      "aufrufe": 5
+    },
+    {
+     "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
+     "leser": 4,
+     "aufrufe": 5
     }
    ]
   },
@@ -925,8 +925,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 359,
-     "aufrufe": 399
+     "leser": 360,
+     "aufrufe": 400
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -940,13 +940,13 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 191,
-     "aufrufe": 207
+     "leser": 192,
+     "aufrufe": 208
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 186,
-     "aufrufe": 227
+     "leser": 187,
+     "aufrufe": 228
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
@@ -1230,8 +1230,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 359,
-     "aufrufe": 399
+     "leser": 360,
+     "aufrufe": 400
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1245,13 +1245,13 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 191,
-     "aufrufe": 207
+     "leser": 192,
+     "aufrufe": 208
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 186,
-     "aufrufe": 227
+     "leser": 187,
+     "aufrufe": 228
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
@@ -1540,8 +1540,8 @@
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 145,
-     "aufrufe": 145
+     "leser": 146,
+     "aufrufe": 146
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -1724,11 +1724,6 @@
      "aufrufe": 4
     },
     {
-     "pfad": "/DenkerVita/Freddy-Leppin",
-     "leser": 4,
-     "aufrufe": 4
-    },
-    {
      "pfad": "/DenkerVita/Martin-Sorg",
      "leser": 4,
      "aufrufe": 4
@@ -1775,6 +1770,11 @@
     },
     {
      "pfad": "/DenkerVita/Ronnie-Vuine",
+     "leser": 3,
+     "aufrufe": 3
+    },
+    {
+     "pfad": "/DenkerVita/Freddy-Leppin",
      "leser": 3,
      "aufrufe": 3
     },
