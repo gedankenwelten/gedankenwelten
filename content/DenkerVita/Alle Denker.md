@@ -622,6 +622,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## K
 
+**[[DenkerVita/Stefan Kuehl|Stefan Kühl]]** — Organisationssoziologe (*1966), Universität Bielefeld und Berater bei Metaplan; fragt, was Menschen tun, weil sie einer Organisation angehören, vom Regelbruch im Betrieb bis zum Polizeibataillon 101
+
 **[[DenkerVita/Maike Kühl|Maike Kühl]]** — Schauspielerin und Kabarettistin (*1976), Kom(m)ödchen und seit 2024 *Die Anstalt*; nach unten treten sei einfach, weil es keine Information braucht
 
 **[[DenkerVita/Dietrich Krauss|Dietrich Krauß]]** — Head-Autor der *Anstalt* seit 2014, vorher ARD-Journalist, promoviert über Derrida; der Witz als Kern der Sache, und die Frage, ob das Treten nach oben den Falschen hilft

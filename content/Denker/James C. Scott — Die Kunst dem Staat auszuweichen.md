@@ -336,6 +336,10 @@ Scott, Professor in Yale, erzählt von Völkern, die dem Staat davonliefen. Die 
 
 Scott misstraut den frühen Kornstaaten. Teotihuacan ist der Fall, der nicht ins Bild passt: eine Großstadt mit Pyramiden, ohne Königsgrab und mit kaum größeren Häusern für die Elite.
 
+### → [[Denker/Stefan Kuehl — Wie aus Nationalsozialisten Demokraten wurden|Stefan Kühl — Wie aus Nationalsozialisten Demokraten wurden]]
+
+Scott zeigt, was Regeln kaputtmachen, Kühl, wen sie schützen. Wo Vorschriften nur auf dem Papier stehen, sagt er, laden sie zu Übergriffen und Korruption ein.
+
 ---
 
 ## Weiterdenken

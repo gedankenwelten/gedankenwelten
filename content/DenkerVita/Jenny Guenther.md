@@ -76,6 +76,7 @@ Ihre Urteile können hart ausfallen. Einen Monat nach der Landtagswahl in Sachse
 
 ## Gedankenwelten-Notes
 
+- [[Denker/Stefan Kuehl — Wie aus Nationalsozialisten Demokraten wurden|Stefan Kühl — Wie aus Nationalsozialisten Demokraten wurden]]
 - [[Zeitgeist/Ulrike von Hirschhausen — Eingefrorene Konflikte|Ulrike von Hirschhausen — Eingefrorene Konflikte]]
 - [[Zeitgeist/Philipp Gassert — Die bipolare Nation|Philipp Gassert — Die bipolare Nation]]
 - [[Zeitgeist/Justus Bender — Deutschland 2033|Justus Bender — Deutschland 2033]]

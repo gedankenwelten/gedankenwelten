@@ -3,6 +3,9 @@ title: Known Speakers — DenkerVita Index
 tags: [meta]
 ---
 
+## Stefan Kühl
+**Status:** ✓ Vollanalyse → [[DenkerVita/Stefan Kuehl]]
+
 ## Ulrike von Hirschhausen
 **Status:** ✓ Vollanalyse → [[DenkerVita/Ulrike von Hirschhausen]]
 

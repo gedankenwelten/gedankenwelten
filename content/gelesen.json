@@ -5,13 +5,13 @@
  "pfade": [
   {
    "pfad": "/DenkerVita/Hans-Maggi",
-   "leser": 245,
-   "aufrufe": 277
+   "leser": 246,
+   "aufrufe": 278
   },
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
-   "leser": 192,
-   "aufrufe": 208
+   "leser": 193,
+   "aufrufe": 209
   },
   {
    "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -31,7 +31,7 @@
   {
    "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
    "leser": 61,
-   "aufrufe": 70
+   "aufrufe": 69
   },
   {
    "pfad": "/DenkerVita/Der-Dara",
@@ -310,8 +310,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 146,
-     "aufrufe": 166
+     "leser": 147,
+     "aufrufe": 167
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -320,13 +320,13 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 34,
-     "aufrufe": 36
+     "leser": 35,
+     "aufrufe": 37
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
-     "leser": 31,
-     "aufrufe": 34
+     "leser": 30,
+     "aufrufe": 33
     },
     {
      "pfad": "/DenkerVita/Kalayo",
@@ -346,7 +346,7 @@
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
      "leser": 12,
-     "aufrufe": 16
+     "aufrufe": 15
     },
     {
      "pfad": "/Zeitgeist/G20-Miami-Die-Reden-im-Wortlaut",
@@ -615,13 +615,13 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 245,
-     "aufrufe": 277
+     "leser": 246,
+     "aufrufe": 278
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 192,
-     "aufrufe": 208
+     "leser": 193,
+     "aufrufe": 209
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -641,7 +641,7 @@
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
      "leser": 61,
-     "aufrufe": 70
+     "aufrufe": 69
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
@@ -921,12 +921,12 @@
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
      "leser": 1090,
-     "aufrufe": 1310
+     "aufrufe": 1309
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 364,
-     "aufrufe": 404
+     "leser": 365,
+     "aufrufe": 405
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -940,8 +940,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 192,
-     "aufrufe": 208
+     "leser": 193,
+     "aufrufe": 209
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -1226,12 +1226,12 @@
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
      "leser": 1090,
-     "aufrufe": 1310
+     "aufrufe": 1309
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 364,
-     "aufrufe": 404
+     "leser": 365,
+     "aufrufe": 405
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1245,8 +1245,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 192,
-     "aufrufe": 208
+     "leser": 193,
+     "aufrufe": 209
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -1530,8 +1530,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 200,
-     "aufrufe": 200
+     "leser": 201,
+     "aufrufe": 201
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -1774,11 +1774,6 @@
      "aufrufe": 3
     },
     {
-     "pfad": "/DenkerVita/Freddy-Leppin",
-     "leser": 3,
-     "aufrufe": 3
-    },
-    {
      "pfad": "/DenkerVita/Marina-Klimchuk",
      "leser": 3,
      "aufrufe": 3
@@ -1825,6 +1820,11 @@
     },
     {
      "pfad": "/DenkerVita/Patrick-Legun",
+     "leser": 3,
+     "aufrufe": 3
+    },
+    {
+     "pfad": "/DenkerVita/Niclas-Seydack",
      "leser": 3,
      "aufrufe": 3
     }

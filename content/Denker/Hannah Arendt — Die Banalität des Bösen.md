@@ -384,6 +384,9 @@ Ladwig sagt, der Staat schulde mir einen Grund, sonst unterscheide ihn nichts vo
 ### → [[Josef Pieper — Glueck im Schauen#Arbeit, Kunst und das „Was dann?“|Josef Pieper — Glück im Schauen]]
 Für Pieper dient alles Tun einem Schauen, das selbst kein Mittel mehr ist. In *Vita activa* steht das Handeln am höchsten.
 
+### → [[Denker/Stefan Kuehl — Wie aus Nationalsozialisten Demokraten wurden|Stefan Kühl — Wie aus Nationalsozialisten Demokraten wurden]]
+Eichmanns Frage, für die Zeit danach. Reinhard Höhn legte ab, was er im NS-Staat gelehrt hatte, und wurde Lehrer der westdeutschen Manager. Ob er je daran geglaubt hatte, lässt sich so schwer sagen wie bei Eichmann.
+
 ### → [[Gedanken/Diese 6 Gedanken koennten dein Leben neu ordnen — Folge 2|Diese 6 Gedanken könnten dein Leben neu ordnen — Folge 2]]
 Dort steht der andere Anfang des Gedankens: das Selbst, die einzige Person, die man nicht verlassen kann. Wer das Gespräch mit ihr abbricht, hat niemanden mehr, vor dem er einen Befehl rechtfertigen müsste.
 

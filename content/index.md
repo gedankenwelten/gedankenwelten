@@ -56,6 +56,10 @@ Die Gedankenwelten (luc)
 >
 > Wer eine Phantasie nachbessert, hat danach eine bessere Phantasie. Der Ökonom Anwar Shaikh fing darum bei dem an, was Firmen wirklich tun: Sie führen Krieg.
 
+> **25.12.** — [[Denker/Stefan Kuehl — Wie aus Nationalsozialisten Demokraten wurden|Stefan Kühl — Wie aus Nationalsozialisten Demokraten wurden]]
+>
+> Ein SS-Mann lehrt die junge Bundesrepublik das Führen. Der Soziologe Stefan Kühl fragt, was er mitbrachte, und findet etwas Unbequemeres als alte Ideen: einen, der sie einfach abgelegt hat.
+
 > **25.12.** — [[Denker/Barbara Bleisch — Welcher Mensch moechte ich gewesen sein|Barbara Bleisch — Welcher Mensch möchte ich gewesen sein?]]
 >
 > In einem guten Nachruf stehen Eigenschaften, kaum Erfolge. Barbara Bleisch über die Lebensmitte, das Bedauern als Begleitmelodie und Dinge, die man tut, weil sie schön sind.
@@ -64,11 +68,7 @@ Die Gedankenwelten (luc)
 >
 > Ein Shaolin-Meister legt die eigene Identität ab, Rolle um Rolle, bis zu dem Lehrer, den er Vater nannte und gegen den heute wegen Missbrauchsverdachts ermittelt wird.
 
-> **25.12.** — [[Denker/Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich|Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich]]
->
-> Aus dem Ich heraus, aber wohin? Der Philosoph Yasuo Deguchi erzählt von der Kyoto-Schule, ihrer einen Frage und dem Fehler, den ihr Gründer im Krieg beging.
-
-> → *28 weitere in* [[Denker]]
+> → *29 weitere in* [[Denker]]
 
 ### Geistesblitz
 

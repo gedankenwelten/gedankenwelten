@@ -223,6 +223,10 @@ Annika Schneider kritisiert dieselbe Routine von innen: Pro und Contra, bis aus 
 
 Zabouras Imperativ als Streit auf offener Bühne: Tilo Jung nennt sich einen Aktivisten für Wahrheit und Demokratie, Anne Hähnig von der *ZEIT* hält Zweifel für die bessere Berufsauffassung. Die Nachbesprechung dort sieht nach, was Lehrbuch und Forschung dazu sagen.
 
+### → [[Denker/Stefan Kuehl — Wie aus Nationalsozialisten Demokraten wurden|Stefan Kühl — Wie aus Nationalsozialisten Demokraten wurden]]
+
+Hier spricht Kühl selbst, dessen Buchtitel Pate stand. Es geht um die Zeit danach: wie ein führender NS-Jurist zum Lehrer der westdeutschen Manager wurde.
+
 ---
 
 ## Weiterdenken

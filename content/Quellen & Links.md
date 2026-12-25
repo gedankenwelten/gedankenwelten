@@ -6,6 +6,16 @@ tags:
   - links
 ---
 
+## Stefan Kühl — Wie aus Nationalsozialisten Demokraten wurden (2026)
+
+| | |
+|---|---|
+| **Gespräch / Podcast** | [Frozen Conflicts](https://www.youtube.com/watch?v=pTU723RE1ug&t=4386) (Einmischen! Politik Podcast, Jenny Günther, 16.12.2026, zweiter Teil ab 1:13:06) |
+| **Buch** | [*Führung und Gefolgschaft*, Einleitung](https://res.cloudinary.com/suhrkamp/image/upload/v1742133532/154405.pdf) (Suhrkamp 2025) |
+| **Notiz** | [[Denker/Stefan Kuehl — Wie aus Nationalsozialisten Demokraten wurden]] |
+| **DenkerVita** | [[DenkerVita/Stefan Kuehl]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Einmischen_HirschhausenKuehl_Transkript.txt` (genauer: `Einmischen_HirschhausenKuehl_pTU723RE1ug.whisper.vtt`, Sprecher: `…_Sprecher_Teil2.txt`) |
+
 ## Ulrike von Hirschhausen — Eingefrorene Konflikte (2026)
 
 | | |

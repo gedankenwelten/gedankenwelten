@@ -334,6 +334,9 @@ Der Journalist Justus Bender erzählt von einem Deutschland, in dem die Grundord
 
 Erich Fromm hielt das Bedürfnis, zur Gruppe zu gehören, meistens sogar für stärker als den Wunsch zu überleben. Józefów liest sich wie eine Probe darauf, mit einem Unterschied: Welzers Männer wussten, was sie taten.
 
+### → [[Denker/Stefan Kuehl — Wie aus Nationalsozialisten Demokraten wurden|Stefan Kühl — Wie aus Nationalsozialisten Demokraten wurden]]
+Welzer fragt, wie aus Bürgern Täter wurden, Kühl, wie aus Funktionären des NS-Staats Bürger wurden. Am Lebenslauf Reinhard Höhns zeigt er einen Wechsel ohne Einsicht: Man brauchte die Fähigkeiten und bot etwas dafür.
+
 ---
 
 ## Weiterdenken
