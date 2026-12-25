@@ -5,8 +5,8 @@
  "pfade": [
   {
    "pfad": "/DenkerVita/Hans-Maggi",
-   "leser": 247,
-   "aufrufe": 279
+   "leser": 248,
+   "aufrufe": 280
   },
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
@@ -35,8 +35,8 @@
   },
   {
    "pfad": "/DenkerVita/Der-Dara",
-   "leser": 53,
-   "aufrufe": 58
+   "leser": 54,
+   "aufrufe": 59
   },
   {
    "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
@@ -64,14 +64,14 @@
    "aufrufe": 39
   },
   {
-   "pfad": "/DenkerVita/Jan-Keno-Janssen",
-   "leser": 19,
-   "aufrufe": 20
-  },
-  {
    "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
    "leser": 18,
    "aufrufe": 24
+  },
+  {
+   "pfad": "/DenkerVita/Jan-Keno-Janssen",
+   "leser": 18,
+   "aufrufe": 19
   },
   {
    "pfad": "/DenkerVita/Byung-Chul-Han",
@@ -310,8 +310,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 148,
-     "aufrufe": 168
+     "leser": 149,
+     "aufrufe": 169
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -340,8 +340,8 @@
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
-     "leser": 14,
-     "aufrufe": 14
+     "leser": 15,
+     "aufrufe": 15
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
@@ -615,8 +615,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 247,
-     "aufrufe": 279
+     "leser": 248,
+     "aufrufe": 280
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -645,8 +645,8 @@
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
-     "leser": 53,
-     "aufrufe": 58
+     "leser": 54,
+     "aufrufe": 59
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
@@ -674,14 +674,14 @@
      "aufrufe": 39
     },
     {
-     "pfad": "/DenkerVita/Jan-Keno-Janssen",
-     "leser": 19,
-     "aufrufe": 20
-    },
-    {
      "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
      "leser": 18,
      "aufrufe": 24
+    },
+    {
+     "pfad": "/DenkerVita/Jan-Keno-Janssen",
+     "leser": 18,
+     "aufrufe": 19
     },
     {
      "pfad": "/DenkerVita/Byung-Chul-Han",
@@ -925,8 +925,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 366,
-     "aufrufe": 406
+     "leser": 367,
+     "aufrufe": 407
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -975,8 +975,8 @@
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
-     "leser": 77,
-     "aufrufe": 85
+     "leser": 78,
+     "aufrufe": 86
     },
     {
      "pfad": "/DenkerVita/Kalayo",
@@ -1230,8 +1230,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 366,
-     "aufrufe": 406
+     "leser": 367,
+     "aufrufe": 407
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1280,8 +1280,8 @@
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
-     "leser": 77,
-     "aufrufe": 85
+     "leser": 78,
+     "aufrufe": 86
     },
     {
      "pfad": "/DenkerVita/Kalayo",
@@ -1530,8 +1530,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 202,
-     "aufrufe": 202
+     "leser": 203,
+     "aufrufe": 203
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -1555,8 +1555,8 @@
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
-     "leser": 43,
-     "aufrufe": 43
+     "leser": 44,
+     "aufrufe": 44
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
@@ -1585,8 +1585,8 @@
     },
     {
      "pfad": "/DenkerVita/Jan-Keno-Janssen",
-     "leser": 18,
-     "aufrufe": 18
+     "leser": 17,
+     "aufrufe": 17
     },
     {
      "pfad": "/DenkerVita/Byung-Chul-Han",

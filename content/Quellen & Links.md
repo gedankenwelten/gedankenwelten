@@ -809,6 +809,16 @@ tags:
 | **Notiz** | [[Denker/James C. Scott — Die Kunst dem Staat auszuweichen\|James C. Scott — Die Kunst, dem Staat auszuweichen]] · Vita [[DenkerVita/James C. Scott\|James C. Scott]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Scott_Staatsflucht_Transkript.txt` |
 
+## Albrecht von Lucke — zur Person (Vita)
+
+| | |
+|---|---|
+| **Gespräch** | [Zwischentöne: „Ich kann streiten, ich kann reden“](https://www.deutschlandfunk.de/publizist-albrecht-von-lucke-ich-kann-streiten-ich-kann-reden-100.html) (Deutschlandfunk, 16.08.2026) · [Jung & Naiv, Folge 386](https://www.youtube.com/watch?v=k9bDSNimWV8) (11.11.2018) |
+| **Vortrag** | [Von Habermas zum Podcast](https://www.youtube.com/watch?v=nIzls_q-QAg) (re:publica, 20.05.2026) |
+| **Text** | [Kanzler ohne Konzept: Ein Jahr Friedrich Merz](https://www.blaetter.de/ausgabe/2026/mai/kanzler-ohne-konzept-ein-jahr-friedrich-merz) (*Blätter*, 5/2026) |
+| **Vita** | [[DenkerVita/Albrecht von Lucke\|Albrecht von Lucke]] |
+| **Transkripte** | `Gedankenwelten/Transkripte/Lucke_DLF_Zwischentoene_2026_Transkript.txt`, `…/Lucke_JungNaiv386_Transkript.txt`, `…/Lucke_republica26_Habermas_Podcast_Transkript.txt` |
+
 ## Albrecht von Lucke und Jenny Günther — Verbieten oder eintreten?
 
 | | |

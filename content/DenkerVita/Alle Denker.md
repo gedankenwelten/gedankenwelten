@@ -56,7 +56,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Arthur Aron|Arthur Aron]]** — Sozialpsychologe (Stony Brook), erforscht Nähe und Intimität empirisch; Self-Expansion-Modell der Liebe, die „36 Fragen, die zu Liebe führen", fMRT-Studien (mit Fisher & Brown): Liebe als Belohnungs-/Motivationssystem
 
-**[[DenkerVita/Albrecht von Lucke|Albrecht von Lucke]]** — Publizist, Journalist; Blätter-Redakteur; Nischengesellschaft, Konfliktunfähigkeit, Merz-Regierung als Führungsvakuum
+**[[DenkerVita/Albrecht von Lucke|Albrecht von Lucke]]** — Jurist, Politologe und Publizist, Redakteur der *Blätter für deutsche und internationale Politik*; starke Parteien und die entpolitisierte Generation nach 1989, linker Konservatismus, Merz als „Kanzler ohne Konzept“
 
 **[[DenkerVita/Alexander Schwarz|Alexander Schwarz]]** — Völkerstrafrechtler & Menschenrechtsanwalt, Co-Program Director am ECCHR; digitale Beweise (OSINT/Verifikation) für Völkerstrafverfahren, Weltrechtsprinzip, sexualisierte Gewalt vor internationalen Gerichten, deutsche Waffenexporte
 

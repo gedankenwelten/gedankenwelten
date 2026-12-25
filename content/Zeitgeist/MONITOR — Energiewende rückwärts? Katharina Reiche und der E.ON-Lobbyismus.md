@@ -295,7 +295,7 @@ Specht liefert die marktwirtschaftliche Analyse des von MONITOR dokumentierten L
 
 ### → [[Jung und Naiv — 1 Jahr Kanzler Merz|Jung & Naiv — 1 Jahr Kanzler Merz]]
 
-Die Bilanz-Runde nennt Reiche "Kommunikationsdesaster" und Symptom von Merz' Führungsvakuum — diese MONITOR-Recherche liefert den investigativen Hintergrund: Drehtür zwischen CDU-Politik und E.ON-Lobby als strukturelle Erklärung für ihre Energiepolitik.
+In der Bilanz-Runde sagt Ulrike Herrmann, Reiche könne weder nach außen noch nach innen kommunizieren ([▶ 1:20:50](https://www.youtube.com/watch?v=ENfbE-kdnNM&t=4850)). Albrecht von Lucke sieht sie in eine Lücke springen, die Merz gelassen habe ([▶ 1:23:08](https://www.youtube.com/watch?v=ENfbE-kdnNM&t=4988)). Die MONITOR-Recherche zeigt daneben ihren Weg zwischen CDU-Politik und E.ON.
 
 
 ### → [[Zeitgeist/Norio — GICON Hoehenwindturm revolutioniert Windkraft]]
