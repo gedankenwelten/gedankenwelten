@@ -305,6 +305,10 @@ Ein Anwendungsfall, so unsere Lesart: Heike Klüver will den Streit um die Brand
 
 Mai Thi Nguyen-Kim wünscht sich von der Wissenschaft Handlungsanweisungen, auch für Klima und Lockdown, und sagt am selben Abend, dass sie die „sehr, sehr oft“ nicht geben kann. Genau dazwischen liegt, so unsere Lesart, Bogners Grenze.
 
+### → [[Zeitgeist/Andreas Speit — Autoritaere Rebellion#Zwei Männer und der Mond|Andreas Speit — Autoritäre Rebellion]]
+
+Speit geht denselben Weg von Novalis zum Querdenken und fragt, was die Politik aus der romantischen Sehnsucht macht. Seine Beispiele hängen in einem Abgeordnetenbüro und stehen im Reinhardswald.
+
 ---
 
 ## Weiterdenken

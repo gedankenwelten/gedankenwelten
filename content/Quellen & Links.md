@@ -6,6 +6,18 @@ tags:
   - links
 ---
 
+## Andreas Speit — Autoritäre Rebellion (2026)
+
+| | |
+|---|---|
+| **Vortrag / Video** | [Autoritäre Rebellion – Wie antimoderne Reflexe die Gesellschaft nach rechts rücken lassen](https://www.youtube.com/watch?v=qVH1C8rMJRM) (Stiftung Demokratie Saarland, 18.05.2026, 1:38 Std.) |
+| **Buch** | *Autoritäre Rebellion* (Ch. Links Verlag 2025, ISBN 978-3-96289-232-6) |
+| **Studien** | [Mitte-Studie 2024/25](https://www.lsvd.de/media/doc/3168/fes_mitte-studie_2024-25_die_angespannte_mitte-1.pdf) · [Leipziger Autoritarismus-Studie 2026](https://www.boell.de/de/2026/11/11/die-leipziger-autoritarismus-studie-2026-methode-ergebnisse-und-langzeitverlauf) · [Uni Basel 2020](https://www.unibas.ch/dam/jcr:ba4b18d1-9c70-4764-9cce-e7252a26c351/Bericht_Umfrage_Coronaproteste_Soziologie_Uni_Basel_17_12_20.pdf) · [Böll Baden-Württemberg 2021](https://www.boell-bw.de/de/2021/11/04/zusammenfassung-der-studie) |
+| **Forschung** | [Kalla & Broockman 2020](https://doi.org/10.1017/S0003055419000923) · [Santoro u. a. 2025](https://doi.org/10.1073/pnas.2421982122) · [Fang, Heuser & Stötzer 2025](https://doi.org/10.1016/j.jpubeco.2025.105309) · [Pickel u. a. 2022](https://doi.org/10.17645/pag.v10i4.5798) |
+| **Notiz** | [[Zeitgeist/Andreas Speit — Autoritaere Rebellion]] |
+| **Vita** | [[DenkerVita/Andreas Speit]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Speit_Autoritaere_Rebellion_Transkript.txt` |
+
 ## Susanne Baer und Robert Misik — Rote Linien (2026)
 
 | | |

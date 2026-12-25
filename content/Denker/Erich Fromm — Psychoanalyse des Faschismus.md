@@ -342,6 +342,9 @@ Die Kyoto-Schule sucht das wahre Ich jenseits des einzelnen. Mit Fromm lässt si
 
 Fromms Kleinbürger, siebzig Jahre später gemessen: Wo große Konzerne eine Branche unter sich aufteilen, verlieren Inhaber kleiner Firmen das Vertrauen in die Institutionen, und die radikale Rechte gewinnt. Die Studie steht in der Nachbesprechung zu Biebricher.
 
+### → [[Zeitgeist/Andreas Speit — Autoritaere Rebellion#Sie rebellieren, und mehr nicht|Andreas Speit — Autoritäre Rebellion]]
+
+Speit erinnert an Fromms frühe Umfrage mit Hilde Weiß: Arbeiter und Angestellte, die links dachten und bei Fragen nach Erziehung oder Frauenrechten anders antworteten. Daraus macht er eine Frage an das alternative Milieu von heute.
 
 ---
 

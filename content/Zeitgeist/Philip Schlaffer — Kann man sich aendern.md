@@ -179,7 +179,7 @@ Am Ende haben beide recht, über verschiedene Dinge. Ein Täter kann aufhören, 
 > Quelle: [NachDenkSeiten, Rezension 23.05.2020](https://www.nachdenkseiten.de/?p=61190) · [Scheffold-Gymnasium](https://scheffold-gymnasium.de/vom-neonazi-zum-anti-gewalt-trainer/)
 
 > [!warning] Vereinfacht — Der „unfaire taz-Artikel“
-> Der Artikel existiert: „Ausstieg als Inszenierung“ von Hannes Stepputat und Andreas Speit, taz nord, 18.02.2017. Die Fitness-Selfies kommen darin vor, der Kern der Kritik stammt aber von der Ausstiegsforscherin Johanna Sigl: Er stelle den Ausstieg als Ausstieg aus der Kriminalität dar, „ohne auf die einst von ihm vertretene Ideologie einzugehen“, und setze sich weiter in den Mittelpunkt. Seine Erinnerung, der Reporter habe ihn nicht treffen wollen, steht gegen die taz: „Weder Schlaffer selbst noch [der Vereinschef] wollten sich dazu äußern.“ Beides kann stimmen, falls er ein Treffen statt einer Stellungnahme wollte.
+> Der Artikel existiert: „Ausstieg als Inszenierung“ von Hannes Stepputat und [[DenkerVita/Andreas Speit|Andreas Speit]], taz nord, 18.02.2017. Die Fitness-Selfies kommen darin vor, der Kern der Kritik stammt aber von der Ausstiegsforscherin Johanna Sigl: Er stelle den Ausstieg als Ausstieg aus der Kriminalität dar, „ohne auf die einst von ihm vertretene Ideologie einzugehen“, und setze sich weiter in den Mittelpunkt. Seine Erinnerung, der Reporter habe ihn nicht treffen wollen, steht gegen die taz: „Weder Schlaffer selbst noch [der Vereinschef] wollten sich dazu äußern.“ Beides kann stimmen, falls er ein Treffen statt einer Stellungnahme wollte.
 > Quelle: [taz, 18.02.2017](https://taz.de/Ausstieg-als-Inszenierung/!5384999/)
 
 > [!warning] Vereinfacht — „So ist YouTube entstanden“

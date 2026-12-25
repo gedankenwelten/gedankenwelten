@@ -2297,3 +2297,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Susanne Baer
 **Status:** ✓ Vollanalyse → [[DenkerVita/Susanne Baer]]
+
+## Andreas Speit
+**Status:** ✓ Vollanalyse → [[DenkerVita/Andreas Speit]]

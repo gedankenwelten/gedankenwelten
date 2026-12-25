@@ -500,6 +500,10 @@ Friedman erneuert im Jüdischen Museum seine Forderung, Bildung dürfe kein Zufa
 
 Auch Mai Thi Nguyen-Kim setzt auf den Onkel. Wer ein gutes Verhältnis zu ihm hat, könne ihm weitererzählen, was er von ihr selbst nicht mehr annimmt.
 
+### → [[Zeitgeist/Andreas Speit — Autoritaere Rebellion#Helfen Fragen, wo Fakten nichts helfen?|Andreas Speit — Autoritäre Rebellion]]
+
+Auch Speit rät, Angehörige zu fragen statt sie zu widerlegen. Die Nachbesprechung dort sieht nach, was die Forschung über solche Gespräche weiß: Zuhören allein überzeugt nicht, eine erzählte Geschichte schon eher.
+
 ---
 
 ## Weiterdenken

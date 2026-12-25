@@ -565,6 +565,10 @@ Die lange Linie zu Heitmeyers kurzer. Der Soziologe Norbert Elias hielt seine Ge
 
 Saskia Esken beruft sich dort auf die Mitte-Studie, die auf Heitmeyers Konzept der gruppenbezogenen Menschenfeindlichkeit aufbaut; Robert Misik erklärt die Verrohung stärker vom Agitator her als von den Strukturen, die Heitmeyer betont.
 
+### → [[Zeitgeist/Andreas Speit — Autoritaere Rebellion#Zwanzig Minuten am Flaschenautomaten|Andreas Speit — Autoritäre Rebellion]]
+
+Zwei Monate später stand Andreas Speit am selben Pult. Er nimmt Heitmeyers *rohe Bürgerlichkeit* und zeigt sie an einer Schlange vor dem Pfandautomaten.
+
 ---
 
 ## Weiterdenken

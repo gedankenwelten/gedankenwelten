@@ -32,6 +32,10 @@ Die Gedankenwelten (luc)
 >
 > Digitale Souveränität ist das Recht, die Systeme zu gestalten, die uns gestalten. Lacina Koné baut dafür an Afrikas digitalem Markt und fragt Europa, ob es mitbauen will.
 
+> **25.12.** — [[Zeitgeist/Andreas Speit — Autoritaere Rebellion|Andreas Speit — Autoritäre Rebellion]]
+>
+> Wer den Märchenwald retten will, kann sich darin verlaufen. Andreas Speit über Menschen, die gegen „die da oben“ rebellieren und dabei autoritär werden.
+
 > **25.12.** — [[Zeitgeist/Tilman Reitz — Eigentum und Herrschaft|Tilman Reitz — Eigentum und Herrschaft]]
 >
 > Wer sich beim Boden mehr nimmt, nimmt es dem Nachbarn weg. Der Soziologe Tilman Reitz fragt, warum sich an Eigentum so wenig ändern lässt, und wo die Zwänge aufhören und die Macht beginnt.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Mehr als die Hälfte der Befragten in Europa hat ein enges Bild davon, wer dazugehört. Je lauter es geweckt wird, desto öfter wird danach gewählt. Ein Abend darüber, wer weckt.
 
-> **24.12.** — [[Zeitgeist/Nils C. Kumkar — Polarisierung, Gefahr oder Motor|Nils C. Kumkar — Polarisierung: Gefahr oder Motor?]]
->
-> Vier von fünf Deutschen halten ihr Land für gespalten, in den Meinungen findet die Forschung die zwei Lager kaum. Nils Kumkar sucht die Spaltung dort, wo sie entsteht: im Gespräch.
-
-> → *52 weitere in* [[Zeitgeist]]
+> → *53 weitere in* [[Zeitgeist]]
 
 ### Denker
 

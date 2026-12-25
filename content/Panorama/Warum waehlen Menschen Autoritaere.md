@@ -312,7 +312,7 @@ Radikal oder gemäßigt? In den USA verlor eine Partei in der Hauptwahl neun bis
 
 <details><summary>Weitere Stimmen (42)</summary>
 
-- **[[Zeitgeist/Andreas Speit — Autoritaere Rebellion#Wir haben keine Erzählung|Andreas Speit]]:** Wer die Sprache der AfD übernimmt, *„hilft nur den autoritären Rebellen“*. Es fehle eine positive Utopie, und die Sehnsucht nach mehr als Berechnung habe man zu lange den Rechten überlassen.
+- **[[Zeitgeist/Andreas Speit — Autoritaere Rebellion#Wir haben keine Erzählung|Andreas Speit]]:** Wer die Sprache der AfD übernimmt, *„hilft nur den autoritären Rebellen“*. Es fehle eine positive Utopie, und linke Milieus täten spirituelle Bedürfnisse zu schnell ab.
 - **[[Zeitgeist/Koerber-Stiftung — Wenn Debatten nach rechts kippen#Reden, aber wovon?|Antonia May]]:** Über Migration zu schweigen sei „eine falsche Interpretation“ ihrer Forschung; schaden tue es, die Sprache der Ausgrenzung zu übernehmen. Die Partei zu entzaubern, indem man sie regieren lässt, sieht sie bisher nirgends gelingen, geforscht hat sie dazu nicht.
 - **[[Zeitgeist/Koerber-Stiftung — Wenn Debatten nach rechts kippen#Nur kleine Feuer|Johannes Hillje]]:** Maßnahmen sprechen nicht für sich, sie brauchen eine Erzählung; und die Debatte müsse von der Grenze ins Landesinnere, zu Schule, Aufstieg und Beruf.
 - **[[Zeitgeist/Shida Bazyar und Ronen Steinke — Ist der Rechtsruck eine Entscheidung#Achtzehntausend Probleme|Ronen Steinke]]:** Er kam in Sachsen-Anhalt ohne Belehrung, nur mit der Rechnung, was dem Land ohne die Syrer fehlt, und hörte, das seien „klugscheißerische Statistiken“ aus dem Westen.

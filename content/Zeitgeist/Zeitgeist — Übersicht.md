@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*468 Notes — automatisch generiert · nach Thema sortiert*
+*469 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -67,6 +67,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Andreas Kemper — Faschismen im 21. Jahrhundert|Andreas Kemper — Faschismen im 21. Jahrhundert]] — „Nie wieder Faschismus“ heißt: Es darf ihn nicht wieder geben, nicht: Es wird ihn nicht geben. Andreas Kemper unterscheidet drei Faschismen der Gegenwart: völkisch, klerikal, postfordistisch.
 - [[Zeitgeist/Andreas Kemper — Technofaschismus und die AfD|Andreas Kemper — Technofaschismus und die AfD]] — Für Andreas Kemper begann die AfD als Unternehmernetzwerk gegen den Sozialstaat. Er zieht die Linie von Sarrazin über Höckes Pseudonym bis zu Techmilliardären, die den Minimalstaat wollen.
 - [[Zeitgeist/Andreas Puettmann — Werte NEU DENKEN|Andreas Püttmann — Werte NEU DENKEN]] — Ein Konservativer über das C der CDU als Vorzeichen vor der Klammer, den Rechtsstaat als Luft zum Atmen und die Notwendigkeit einer Militanz der Mitte.
+- [[Zeitgeist/Andreas Speit — Autoritaere Rebellion|Andreas Speit — Autoritäre Rebellion]] — Wer den Märchenwald retten will, kann sich darin verlaufen. Andreas Speit über Menschen, die gegen „die da oben“ rebellieren und dabei autoritär werden.
 - [[Zeitgeist/Angela Merkel — Trotz allem Hoffnung Europa|Angela Merkel — Trotz allem: Hoffnung Europa?]] — Eine Frau, die 16 Jahre lang europäische Diplomatie verkörperte, über das Recht des Stärkeren, die zweite Seite der Medaille und warum Demokratie kein Selbstläufer ist.
 - [[Zeitgeist/Anna from Ukraine — Orbán verliert Ungarn (12.04.2026)|Anna from Ukraine — Orbán verliert Ungarn (12.04.2026)]] — Mit Orbáns Niederlage verliert der Kreml seinen wichtigsten Verbündeten in der EU. Die Ukrainerin Anna Danylchuk erzählt die Ungarn-Wahl als geopolitische Zäsur und bleibt bei Magyar nüchtern.
 - [[Zeitgeist/Anna-Verena Nosthoff — Kybernetik und die Macht der Tech-Eliten (scobel)|Anna-Verena Nosthoff — Kybernetik und die Macht der Tech-Eliten (scobel)]] — Kybernetik, die Lehre vom Steuern, steckt heute in allem. Anna-Verena Nosthoff zeigt, wie Tech-Eliten sich als Steuermann der Gesellschaft sehen und was aus ihrem Modell herausfällt.
