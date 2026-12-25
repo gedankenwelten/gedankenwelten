@@ -188,7 +188,7 @@ Draußen im Hof, zwischen den Zelten, hängt ein Transparent. Man sieht es nur i
 
 Die Leute mit Hartz IV hätten mehr als sie, sagt Inge. Ob das in ihrem Fall stimmt und ob ihr etwas zustünde, können wir nicht wissen. Im Allgemeinen aber gilt: Wer im Alter oder wegen dauerhaft voller Erwerbsminderung zu wenig zum Leben hat, kann die Rente mit der [Grundsicherung](https://www.gesetze-im-internet.de/sgb_12/__41.html) aufstocken lassen. Das ist ein Recht, und die eigenen Kinder müssen dafür erst einstehen, wenn eines von ihnen [mehr als 100.000 Euro im Jahr](https://www.gesetze-im-internet.de/sgb_12/__94.html) verdient. Viele machen davon keinen Gebrauch.
 
-Bei der Grundsicherung im Alter waren es rund 60 Prozent der Berechtigten, etwa 625.000 Haushalte ([Buslei u. a. 2019](https://doi.org/10.18723/diw_wb:2019-49-1), DIW, Schätzung mit Daten von 2010 bis 2015). Verwitwete und sehr alte Menschen verzichteten besonders oft. Der jüngste Armutsbericht der Bundesregierung nennt [laut Sozialverband VdK](https://www.vdk.de/aktuelles/aktuelle-meldungen/artikel/armutsbericht-hilfe-kommt-bei-aelteren-oft-nicht-an/) eine Spanne von 58 bis 88 Prozent. Genau weiß es niemand, denn wer nicht fragt, taucht in keiner Statistik auf.
+Bei der Grundsicherung im Alter waren es rund 60 Prozent der Berechtigten, etwa 625.000 Haushalte ([Buslei u. a. 2019](https://doi.org/10.18723/diw_wb:2019-49-1), DIW, Schätzung mit Daten von 2010 bis 2015). Verwitwete und sehr alte Menschen verzichteten besonders oft. Auch der jüngste Armutsbericht der Bundesregierung hält fest, dass auf die Grundsicherung im Alter mehr Berechtigte verzichten als auf die für Arbeitsuchende, bei der die Schätzungen von 33 bis 56 Prozent reichen ([Siebter Armuts- und Reichtumsbericht](https://dserver.bundestag.de/btd/21/032/2103250.pdf), S. 153). Genau weiß es niemand, denn wer nicht fragt, taucht in keiner Statistik auf.
 
 Die Forscher vermuten vier Gründe: Man weiß nichts davon, es lohnt sich kaum, der Antrag ist mühsam, und man schämt sich. Für die Scham gibt es einen Versuch im Labor. Musste man sich das Geld vor den Augen der anderen abholen, griffen weniger Teilnehmer zu, obwohl es ihnen genützt hätte ([Friedrichsen u. a. 2018](https://doi.org/10.1016/j.jpubeco.2018.10.008), Laborexperiment). Der Unterschied lag nach Angabe des DIW bei 30 Prozentpunkten.
 
@@ -257,3 +257,6 @@ Die andere Note zu diesem Abend. In einem spanischen Dorf mit rund 150 Einwohner
 > - Die Kantine braucht die Not der einen und die freie Zeit der anderen. *Was würde aus den Freundschaften dort, wenn morgen jeder genug Geld zum Essen hätte?*
 > - Gerd ist sein Leben lang arm gewesen und kocht für Arme, Katha kommt aus der Jura-Vorlesung. *Geben die beiden dasselbe?*
 > - Heute Abend sind viele Tische gedeckt. *Für wen stünde bei dir der Teller, mit dem niemand rechnet, und weiß derjenige davon?*
+
+> [!note] Korrekturnotiz, 26.12.2026
+> Hier stand für die Grundsicherung im Alter eine Spanne von 58 bis 88 Prozent, übernommen vom Sozialverband VdK. Im Armutsbericht selbst (S. 153) gilt sie für vorrangige Leistungen wie Wohngeld und Kinderzuschlag.

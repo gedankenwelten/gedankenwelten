@@ -12,7 +12,7 @@ tags: [denker-vita, medien, deutschland, demokratie]
 
 <details><summary>🎨</summary>
 
-**Ben Shahn** — sozialrealistische Tempera, spinnwebdünne Pinsellinie, flache gedämpfte Flächen aus Ocker, Schiefergrau und Ziegelrot, handgemalte Lettern. Shahns Blick für Dokumente, Arbeit und die Würde des kleinen Bürgers ist das exakte Register für eine Journalistin, deren Kernthese lautet: Das anschwellende Bürokratie-Formular *ist selbst* die Armutsfalle — und Transparenz darüber, wer zahlt und wer trägt, ist das demokratische Gegenmittel.
+**Ben Shahn** — sozialrealistische Tempera, spinnwebdünne Pinsellinie, flache gedämpfte Flächen aus Ocker, Schiefergrau und Ziegelrot, handgemalte Lettern. Shahns Blick für Dokumente, Arbeit und die Würde des kleinen Bürgers ist das exakte Register für eine Journalistin, die am anschwellenden Formular zeigt, wo Reform anfangen könnte — und Transparenz darüber fordert, wer zahlt und wer trägt.
 
 *Prompt:* A wide 1200×500 banner in the manner of Ben Shahn's social-realist tempera — spare spidery brush-line, flat muted planes of ochre, slate-grey, brick-red and cream on a textured ground, hand-lettered fragments, no photorealism. On the left, a small ordinary seated figure (no facial features), shoulders hunched, almost swallowed by a towering cascade of paper that unfurls upward — a single form swelling page by page into a great wall of thirty sheets, the topmost pages tangling into a thicket of fine lines and tiny illegible boxes. The figure holds one bewildered page up toward the light. In the center, a plain two-pan balance scale: on one pan a stack of coins, on the other a cluster of tiny standing figures — the scale tipped, weighing who pays against who is carried. To the right, a flat geometric civic building with a simplified domed roof (a parliament reduced to clean rectangles and a triangle pediment), and across its face a clean bright horizontal beam of light cutting through. A journalist's open notebook and a thin pen rest in the foreground, the pen having ruled that clear line. Scratched in hand-lettering along the top: the words WER ZAHLT — WER TRÄGT. Earthy, sober, civic; everything slightly worn, like a printed page held too long.
 
@@ -57,7 +57,7 @@ Keine bekannten Monografien veröffentlicht. Schwerpunkt auf Zeitungs- und Medie
 
 1. **Reform ≠ Kürzung:** Sozialreformen müssen nicht automatisch Sparmaßnahmen sein — Effizienzgewinne und zielgenauere Mittelverteilung sind möglich. Senkungen müssen transparent kommuniziert werden, um Vertrauenserosion zu verhindern.
 
-2. **Bürokratieabbau als primärer Reformhebel:** Die Komplexität von Sozialleistungsformularen (Beispiel: Erziehungsgeld von 5 auf 30+ Seiten) ist selbst ein Armutsproblem — Menschen verlieren Leistungen, weil sie die Anträge nicht verstehen. Echte Reform besteht darin, Zugang zu vereinfachen.
+2. **Bürokratieabbau als primärer Reformhebel:** Ihr Beispiel ist das Formular fürs Erziehungsgeld: früher vier, fünf Seiten, heute zwanzig oder dreißig, weil jede Eventualität abgedeckt werde. Das koste Arbeitszeit und Geld, die Bürger genauso wie die Unternehmen ([▶ 12:05](https://www.youtube.com/watch?v=wahG38MzZVM&t=725)).
 
 3. **Föderale Vielfalt als Experimentierfeld:** Länder wie Nordrhein-Westfalen und Baden-Württemberg zeigen, dass Bürokratieabbau funktioniert (z.B. Berichtspflichten-Befristungen 2026). Dezentrale Innovation sollte Ernst genommen und bundesweit dokumentiert werden.
 
@@ -86,7 +86,7 @@ Sie argumentiert für:
 - [[DenkerVita/Sebastian Puschner|Sebastian Puschner]] — Beide wenden sich gegen die Hexenjagd auf die Linke, aber Dankbar zielt schärfer nach innen: Den demonstrativen Eintritt Sören Pellmanns in die Rote Hilfe, den Puschner erwähnt, nennt sie Wagenburgmentalität, und der Bundesspitze bescheinigt sie Führungsschwäche.
 - [[DenkerVita/Matthias Quent|Matthias Quent]] — Was Dankbar als Journalistin knapp sagt, zwei Parteien, die man nicht gleichsetzen kann, begründet Quent sozialwissenschaftlich: Eine übersteigerte Gleichheitsidee ist mit der Demokratie verwandt, eine Ideologie der Ungleichwertigkeit nicht.
 - [[DenkerVita/Christoph Butterwegge|Christoph Butterwegge]] — Am selben phoenix-Tisch teilen beide die Sorge, dass ein angetasteter Sozialstaat die Demokratie beschädigt, doch Butterwegge sieht in den Reformen planvolle „Deformen“ und will an Eigentum und Steuern, Dankbar sucht den Hebel in Verwaltung, Zugang und Transparenz.
-- [[DenkerVita/Cordula Tutt|Cordula Tutt]] — Beide sagen, Reform sei nicht Kürzung, und meinen Verschiedenes: Tutts Zielgenauigkeit verlangt die Prüfung doppelter Bedürftigkeit, also Anträge und Nachweise, während Dankbar gerade das anschwellende Formular für eine Armutsfalle hält.
+- [[DenkerVita/Cordula Tutt|Cordula Tutt]] — Beide wollen mehr als bloßes Kürzen und meinen Verschiedenes: Tutts Zielgenauigkeit verlangt die Prüfung doppelter Bedürftigkeit, also Anträge und Nachweise, während Dankbar gerade die anschwellenden Formulare abbauen will.
 - [[DenkerVita/Robin Celikates|Robin Celikates]] — Dankbars These, dass Abstiegsangst die AfD trägt, hat bei ihm die Forschung im Rücken (gefühlter relativer Abstieg wiegt oft schwerer als tatsächliche Verarmung), doch er zieht den radikaleren Schluss: Wo sie den Sozialstaat verlässlich halten will, sieht er eine Mitte, die reale Krisen auf markierte Minderheiten abwälzt.
 - [[Zeitgeist/Thomas Fricke — Wie die Wirtschaftskrise den Rechten nützt (Surplus)|Thomas Fricke]] — Er liefert den ökonomischen Mechanismus zu ihrer Beobachtung am Reformtisch: Kontrollverlust durch Sparpolitik und ungleich verteilte Lasten nähren den Rechtspopulismus, darum ist der Sozialstaat für beide eine Frage der Demokratie, nicht nur der Kasse.
 
@@ -103,3 +103,6 @@ Sie argumentiert für:
 > - Wenn Bürokratieabbau ein Reformhebel ist, aber Kontrolle und Missbrauchsprävention verschärfen, wer entscheidet wo die Grenze liegt — und wem nutzt weniger Kontrolle?
 > - Dankbar sagt, Abstiegsangst treibt die AfD — aber ist der Sozialstaat dann ein Präventionsmittel oder eine Beschönigung des Problems (dass es echte Abstiegsrisiken gibt)?
 > - Welche Arten von Transparenz sind wirklich machbar? Ist es realistisch, dass eine Gesellschaft versteht "wer von welchen Leistungen profitiert", oder ist das eine technische Illusion?
+
+> [!note] Korrekturnotiz, 26.12.2026
+> Hier stand als ihre These, das lange Formular sei selbst eine Armutsfalle und Menschen verlören dadurch Leistungen. Das sagt sie in der phoenixRunde nicht; sie spricht von Arbeitszeit und Geld, die es Bürger und Unternehmen kostet.

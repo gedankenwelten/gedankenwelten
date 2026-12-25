@@ -215,7 +215,9 @@ Der Beitrag steht auf einer ungewöhnlich gut dokumentierten Grundlage — die v
 > [!warning] Nicht eindeutig belegt — „Wohngeld und Unterkunftskosten treiben die Mieten in Konzernrenditen"
 > Die *Beschreibung* ist unstrittig und amtlich: Deutschland gibt für Subjektförderung ein Vielfaches dessen aus, was in die Objektförderung fließt — rund zwanzig Milliarden gegen unter 3,5. Auch das IW Köln, wohnungspolitisch der Gegenpol zum Mieterbund, teilt die Diagnose des schmelzenden Bestands. Die *Wirkungsbehauptung* — dass diese Zahlungen die Mieten selbst nach oben treiben — ist in der empirischen Literatur umstritten.
 >
-> **Dafür:** Virén findet in finnischen Paneldaten (50.000 Haushalte, 2000–2008) eine substanzielle Überwälzung des Wohngelds in die Mieten ([Viren 2011](https://doi.org/10.2139/ssrn.1847624)). Eerola und Lyytikäinen bestätigen das mit einem Regressions-Diskontinuitäts-Design am finnischen Stufensystem ([SERC DP 220](https://researchonline.lse.ac.uk/id/eprint/86568/1/sercdp0220.pdf)). Hyslop und Rea finden für Neuseeland ebenfalls Preiseffekte ([Hyslop & Rea 2019](https://doi.org/10.1016/j.jhe.2019.101657)).
+> **Dafür:** Virén findet in finnischen Paneldaten (50.000 Haushalte, 2000–2008) eine substanzielle Überwälzung des Wohngelds in die Mieten ([Viren 2011](https://doi.org/10.2139/ssrn.1847624)). Eerola und Lyytikäinen bestätigen das mit einem Regressions-Diskontinuitäts-Design am finnischen Stufensystem ([SERC DP 220](https://researchonline.lse.ac.uk/id/eprint/86568/1/sercdp0220.pdf)).
+>
+> **Dazwischen:** In Auckland stiegen nach einer Erhöhung des Wohnzuschusses auch die Mieten der Empfänger, um gut ein Drittel des zusätzlichen Geldes. Hyslop und Rea lesen das aber eher so, dass Familien sich mehr oder besseren Wohnraum leisteten, als dass die Mieten allgemein stiegen; sie nennen es einen Hinweis, keinen Beweis ([Hyslop & Rea 2019](https://doi.org/10.1016/j.jhe.2019.101657)).
 > **Dagegen:** Brewer und Kollegen werten ein britisches natürliches Experiment aus — eine Kürzung für rund eine Million Haushalte. Kurzfristig trugen **etwa 90 Prozent der Last die Mieter**, nicht die Vermieter ([Brewer u. a. 2019](https://doi.org/10.1016/j.jue.2019.103198), *Journal of Urban Economics*). Eriksen und Ross finden für US-Housing-Vouchers keinen Effekt auf das Mietniveau insgesamt.
 >
 > **Solidität:** Keine Meta-Analyse, nur Primärstudien aus vier Ländern mit verschiedenen Systemen — und keine belastbare deutsche Kausalstudie zu Wohngeld oder KdU-Obergrenzen. Wer Überwälzung als bewiesen ausgibt, geht über die Evidenz hinaus; wer sie ausschließt, ebenso. Der Effekt existiert plausibel, ist kontextabhängig und in angespannten Märkten mit unelastischem Angebot am größten — was die deutschen Ballungsräume beschreibt, aber nicht misst.
@@ -259,7 +261,7 @@ Was die Nummer sauber trifft, ist die Grundfigur: Deutschland gibt für Subjektf
 
 - [Brewer u.a. (2019): „The curious incidence of rent subsidies", *Journal of Urban Economics*](https://doi.org/10.1016/j.jue.2019.103198) — die stärkste Einzelstudie *gegen* die einfache Überwälzungsthese; britisches natürliches Experiment, rund eine Million Haushalte
 - [Virén (2011): „Does Housing Allowance Feed Through into Rental Prices?"](https://doi.org/10.2139/ssrn.1847624) — die finnische Gegenevidenz *für* Überwälzung, 50.000 Haushalte im Panel
-- [Hyslop & Rea (2019), *Journal of Housing Economics*](https://doi.org/10.1016/j.jhe.2019.101657) — Preiseffekte in Neuseeland
+- [Hyslop & Rea (2019), *Journal of Housing Economics*](https://doi.org/10.1016/j.jhe.2019.101657) — Wohnzuschuss und Mieten in Neuseeland
 
 *Zu den Einzelbefunden:*
 
@@ -332,3 +334,6 @@ Das Werkstattgespräch zu dieser Nummer. Die vier Macher erzählen, warum eine F
 > - Eine Sozialwohnung, die nach 25 Jahren an den Markt fällt: *Ist das eine Förderung von Wohnraum oder eine Subvention von Eigentumsbildung mit sozialer Zwischennutzung?*
 > - Der Vorwurf trifft die Bürgergeldbeziehenden, die Miete streicht der Vermieter ein. *Welche anderen Debatten laufen nach genau diesem Muster — Kosten sichtbar bei den Empfängern, Erträge unsichtbar am anderen Ende?*
 > - Kabarett darf zuspitzen. *Wo verläuft die Grenze zwischen einer Zuspitzung, die eine Wahrheit sichtbar macht, und einer, die eine zweite Wahrheit verdeckt?*
+
+> [!note] Korrekturnotiz, 26.12.2026
+> Im Forschungsstand stand die Studie von Hyslop und Rea als Beleg dafür, dass Wohngeld die Mieten treibt. Die Autoren deuten ihren Befund eher als höhere Ausgaben für besseres Wohnen.

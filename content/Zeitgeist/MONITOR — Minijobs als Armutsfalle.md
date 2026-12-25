@@ -54,7 +54,9 @@ Minijobber arbeiten als Reinigungskraft, im Supermarkt, in der Gastronomie. Maxi
 
 ### Der Systemfehler — keine Sozialbeiträge, keine Absicherung
 
-[▶ 3:09](https://www.youtube.com/watch?v=aBMl4G-8mpY&t=189) — Arbeitsmarktforscherin **Lina Zink** benennt den Konstruktionsfehler: Minijobs sind in der Gesamtbetrachtung *teurer* als reguläre Beschäftigung. Wer dieselbe Arbeit als sozialversicherungspflichtig Beschäftigter leisten würde, hätte zwar weniger Netto — aber Ansprüche auf Rente, Arbeitslosengeld und Krankenversicherung. Im Minijob-System fällt das alles weg.
+[▶ 3:09](https://www.youtube.com/watch?v=aBMl4G-8mpY&t=189) — **Lina Zink** von der Universität Duisburg-Essen hält den Minijob als Nebenbeschäftigung für *„eine der größeren Ungerechtigkeiten“*. Wer in der eigenen Stelle Stunden aufstockt, zahlt darauf Steuern und Beiträge und hat deutlich weniger davon. Wer dieselben Stunden als Minijob nebenher arbeitet, zahlt beides nicht.
+
+Den Preis nennt später im Beitrag Ingo Schäfer vom DGB: kein Arbeitslosengeld, kein Kurzarbeitergeld, geringere Rentenansprüche. Ganz weg fällt die Rente nicht. Minijobs sind grundsätzlich rentenversicherungspflichtig, man kann sich aber auf Antrag befreien lassen ([§ 6 SGB VI](https://www.gesetze-im-internet.de/sgb_6/__6.html)).
 
 ### 2,6 Milliarden Euro — was den Sozialkassen entgeht
 
@@ -77,7 +79,7 @@ Darüber herrscht seit langem wissenschaftlicher Konsens:
 
 [▶ 6:58](https://www.youtube.com/watch?v=aBMl4G-8mpY&t=418) — Tugba Celebi, 44, verheiratet, Mutter einer Tochter mit Behinderung nach Frühgeburt. Sie putzt im Minijob — mehr Stunden sind nicht möglich. Das klassische Modell: Ehemann Vollzeit, Ehefrau Minijob. Vom Staat gefördert, aber mit einer Kehrseite, die erst später sichtbar wird.
 
-**Ingo Schäfer** (DGB) beschreibt das Problem: Minijobber erwerben kein Arbeitslosengeld, keine ausreichenden Rentenansprüche. In der Corona-Pandemie zeigte sich die Verwundbarkeit: 900.000 Minijobber verloren ihren Job — zwölfmal so viele wie bei regulär Beschäftigten.
+**Ingo Schäfer** (DGB) beschreibt das Problem: Minijobber bekommen kein Arbeitslosengeld und kein Kurzarbeitergeld, und ihre Rentenansprüche sind geringer. In der Corona-Pandemie zeigte sich die Verwundbarkeit: 900.000 Minijobber verloren ihren Job — zwölfmal so viele wie bei regulär Beschäftigten.
 
 ### Martin Scheffel — Minijobs abschaffen
 
@@ -178,7 +180,7 @@ Die Hartz-Reformen und Minijob-Expansion sind ein Kernbeispiel seiner These: Loh
 
 ### → [[Staiy — News: Altersvorsorge 2.0, MwSt-Debatte & Demo Coline Fernandez (27.03.2026)]]
 
-Direkte Konsequenzkette: Minijobs ohne Sozialversicherungspflicht → keine Renteneinzahlung → Altersarmut. Nackes Modell (SV ab 1. Euro) ist die logische Antwort auf die Altersvorsorge-Debatte.
+Direkte Konsequenzkette: Minijobs ohne Sozialversicherungspflicht → kaum Renteneinzahlung → Altersarmut. Nackes Modell (SV ab 1. Euro) ist die logische Antwort auf die Altersvorsorge-Debatte.
 
 ### → [[MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus]]
 
@@ -210,3 +212,6 @@ Der IAB-Forscher Enzo Weber nennt den steuerfreien Minijob als einen der Gründe
 
 > [!note] Korrekturnotiz, 25.12.2026
 > In den Verbindungen stand „Oben wird gegeben, unten wird genommen“ als Satz von Ulrike Herrmann. Er stammt von Tilo Jung, der damit bei Jung & Naiv zu Albrecht von Lucke überleitet (Transkript, ▶ 7:41).
+
+> [!note] Korrekturnotiz, 26.12.2026
+> Im Abschnitt „Der Systemfehler“ stand, im Minijob falle die Rente ganz weg, und das als Aussage von Lina Zink. Die fehlende Absicherung beschreibt im Beitrag Ingo Schäfer (DGB), und er spricht von reduzierten Rentenansprüchen. Zink sagt auch nicht, Minijobs seien teurer als reguläre Beschäftigung; sie spricht von der Ungerechtigkeit gegenüber denen, die in ihrer Stelle aufstocken.

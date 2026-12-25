@@ -49,7 +49,7 @@ tags: [denker-vita, wirtschaft, medien, deutschland]
 
 ## Kernthesen
 
-1. **Effizienz statt Kürzung** — Reformen brauchen Umstrukturierung, nicht einfach weniger Geld. Beispiel: 1.700 Krankenhäuser (DE) vs. 1.000 (Vergleichsländer) bei gleicher Leistung = pure Verschwendung.
+1. **Kürzen, aber nicht mit dem Rasenmäher** — Die Ausgaben *„müssen gekürzt werden, verändert werden“*, und zwar über Strukturreformen ([▶ 5:17](https://www.youtube.com/watch?v=wahG38MzZVM&t=317)). Beispiel: Statt 1.700 Krankenhäusern würden 1.000 reichen, aber schließen allein genüge nicht ([▶ 6:03](https://www.youtube.com/watch?v=wahG38MzZVM&t=363)).
 
 2. **Zielgenauigkeit ist ethisch** — "Doppelte Bedürftigkeit" (Leistung nur für echte Not, nicht Universalleistung für alle) ist sozialer als Gießkannenprinzip, das mittlere Einkommen stärker subventioniert als Arme.
 
@@ -68,7 +68,7 @@ Sie kritisiert Links-Pazifismus bei Reformen (zu viel Angst vor Veränderung) eb
 ## Verbindungen zu anderen Denkern
 
 - [[DenkerVita/Christoph Butterwegge|Christoph Butterwegge]] — Ihr schärfster Gegenpol in der phoenixRunde: Wo Tutt bei der Rente zwei Drittel der gewonnenen Lebenszeit dem Arbeiten zuschlägt, nennt Butterwegge die demografische Begründung „sozialpolitische Demagogie“ und fragt nach der Verteilung des wachsenden Reichtums statt nach der Biologie.
-- [[DenkerVita/Christine Dankbar|Christine Dankbar]] — Beide sagen, Reform sei nicht Kürzung, doch ihre Wege kreuzen sich: Tutts doppelte Bedürftigkeit braucht Prüfung und Nachweis, Dankbar hält das wachsende Antragsformular selbst für eine Armutsfalle, und genau dort liegt der Preis der Zielgenauigkeit.
+- [[DenkerVita/Christine Dankbar|Christine Dankbar]] — Beide wollen mehr als bloßes Kürzen, doch ihre Wege kreuzen sich: Tutts doppelte Bedürftigkeit braucht Prüfung und Nachweis, Dankbar will die wachsenden Formulare abbauen. Dort liegt, so lesen wir es, der Preis der Zielgenauigkeit.
 - [[DenkerVita/Hans-Jürgen Völz|Hans-Jürgen Völz]] — Der Mittelstandsökonom teilt ihren Blick auf die Ineffizienz, ein teures Gesundheitssystem mit mittelmäßigen Ergebnissen, zieht aber den Schluss, den sie ausdrücklich nicht zieht: Ausgaben senken und Unternehmen entlasten, wo sie umbauen und gezielter verteilen will.
 - [[DenkerVita/Achim Truger|Achim Truger]] — Seinen Vorschlag, Beamte in die gesetzliche Krankenversicherung zu holen, hält Tutt im Grundsatz für richtig, rechnet aber die Übergangskosten dagegen: Eine Weile zahlt der Staat doppelt, und keine Generation gewinnt sofort.
 - [[Zeitgeist/phoenix-Runde — Rentenreform Wer gewinnt wer verliert#Das längere Leben und die Frage, wer es bezahlt|Florian Dorn]] — Der CSU-Ökonom trägt ihr Argument der Zielgenauigkeit in die Rentenkommission, individuelle Gesundheitsprüfung statt pauschaler Ausnahmen, und muss sich fragen lassen, ob damit Sozialpolitik in die Arztpraxen wandert: die Kehrseite, die das Prinzip mitbringt.
@@ -87,3 +87,6 @@ Sie kritisiert Links-Pazifismus bei Reformen (zu viel Angst vor Veränderung) eb
 > - Sie sagt: "Gießkanne schadet Armen" — aber beißt diese Logik nicht in den eigenen Schwanz, wenn Zielgenauigkeit hohe Kontrolle und Bürokratie braucht?
 > - Demografiefaktor ist biologisch real — aber können wir Rentner ethisch zu später Rente "zwingen", wenn ihre Generation weniger beitragen konnte?
 > - Woher nimmt eine Demokratie die Kraft, unpopuläre Wahrheiten zu handeln, wenn sie alle vier Jahre Wahlen hat?
+
+> [!note] Korrekturnotiz, 26.12.2026
+> Als These stand hier „Effizienz statt Kürzung“. Tutt sagt aber ausdrücklich, die Ausgaben müssten gekürzt werden. Den Vergleich mit anderen Ländern bei den Krankenhäusern zieht sie nicht, und Dankbar nennt das Formular nicht „Armutsfalle“.
