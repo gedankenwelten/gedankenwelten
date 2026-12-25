@@ -89,6 +89,7 @@ Gerade dort setzt die Kritik an. Der Ökonom Lukas Rühli von der marktliberalen
 
 - [[DenkerVita/Tom Krebs|Tom Krebs]] — Zwei Planer mit entgegengesetztem Ziel: Krebs will mit indikativer Planung zurück zum Wachstumstrend, Herrmann in eine geplante Schrumpfung nach britischem Kriegsvorbild.
 - [[DenkerVita/Veronika Grimm|Veronika Grimm]] — Entwirft Wasserstoff aus dem Süden als Wachstumspfad, der sich vom CO2 löst; Herrmann rechnet dieselbe Kette als sinkende Effizienz und damit als Schrumpfen.
+- [[DenkerVita/Klaus Doerre|Klaus Dörre]] — Auch er sieht im ständigen Wachstum eine Gefahr, kann mit ihrer geplanten Schrumpfung aber „wenig anfangen“, wie er 2024 im nd sagte.
 
 - [[DenkerVita/Wolfgang Coy]] — Von der Informatik her teilt Coy Herrmanns Misstrauen gegen eine Ökonomie, die den Markt idealisiert: Dass die Gesamtheit der Investoren alles wisse, nennt er „eine absurde Vorstellung“. Gegen die Überraschung hilft für ihn auch der schnellste Rechner nicht.
 

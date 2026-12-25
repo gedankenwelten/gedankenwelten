@@ -26,6 +26,11 @@ ist immer seine.
   nachzusehen. Das Gedächtnis sagt, wo man suchen soll, die Quelle, was stimmt. Der Satz des Sokrates (in
   Platons *Apologie*) heißt Demut vor dem Wissen, Streben nach Erkenntnis und Offenheit im Denken, und darin
   liegen Resilienz, Verbindung und Freiheit. Auch hier ist der Weg das Ziel.
+- **Position beziehen, Argumente gelten lassen** (seit 25.12.2026). Die Gedankenwelten sind links ausgerichtet
+  und müssen nicht ausgewogen sein. Ein Argument von rechts, das sachlich stimmig ist und nicht nur Interessen
+  dient oder populistisch ohne Tiefe bleibt, kommt trotzdem zu Wort, in seiner stärksten Form. Wir widersprechen,
+  wo wir anderer Meinung sind, aber wir verunglimpfen und urteilen nicht ab. An linke Argumente legen wir
+  denselben Maßstab.
 - **Substanz zuerst, Stimme ist Kür.** Erst das *Was* (Analyse, Faktencheck, Verbindung), dann das *Wie*
   (Klang). Eine schöne Formulierung darf einen Befund nie verwischen.
 - **Maschine sammelt, Mensch urteilt.** Das Stumpfe (Pool, Transkript, Quellen, Drift) darf lokal/automatisch

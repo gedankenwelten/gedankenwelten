@@ -34,9 +34,9 @@ aliases:
 Quelle: [Jung & Naiv, Folge 793](https://www.youtube.com/watch?v=E0vTcXBKIFw)
 
 > [!info] Wer spricht?
-> **Klaus Dörre** (*1957, Niedersachsen*) — Soziologe, Professor für Arbeits-, Industrie- und Wirtschaftssoziologie an der FSU Jena (2005–2025), heute Gastprofessor an der Universität Kassel für sozialökologische Nachhaltigkeitskonflikte. Mitbegründer der DFG-Kollegforschungsgruppe „Postwachstumsgesellschaften" zusammen mit Hartmut Rosa und Stephan Lessenich. Analytisches Herzstück: die Verbindung von Klassen- und Kapitalismuskritik mit empirischer Industriesoziologie — nicht im Elfenbeinturm, sondern in Fabrikhallen, Betriebsratsbüros und Favelas.
+> **Klaus Dörre** (*geboren 1957, aus Külte in Nordhessen*) — Soziologe, Professor für Arbeits-, Industrie- und Wirtschaftssoziologie an der FSU Jena (2005–2025), heute Gastprofessor an der Universität Kassel für sozialökologische Nachhaltigkeitskonflikte. Mitbegründer der DFG-Kollegforschungsgruppe „Postwachstumsgesellschaften" zusammen mit Hartmut Rosa und Stephan Lessenich. Analytisches Herzstück: die Verbindung von Klassen- und Kapitalismuskritik mit empirischer Industriesoziologie — nicht im Elfenbeinturm, sondern in Fabrikhallen und Betriebsratsbüros.
 >
-> Kernwerke: *Landnahme* (mit Rosa & Lessenich), *Kapitalismus, Demokratie, gesellschaftliche Naturverhältnisse*. Kernbegriffe: Landnahme, Prekarisierung, Konfliktpartnerschaft, arbeitende Klassen.
+> Kernwerke: *Soziologie – Kapitalismus – Kritik* (2009, mit Lessenich und Rosa), *In der Warteschlange* (2020), *Die Utopie des Sozialismus* (2021). Kernbegriffe: Landnahme, Prekarisierung, Konfliktpartnerschaft, arbeitende Klassen.
 >
 > → [[DenkerVita/Klaus Doerre|DenkerVita]]
 
@@ -93,7 +93,7 @@ Die Stimmung an der Basis: zwischen Resignation und Ruf nach Generalstreik. Ein 
 
 ## Klasse und Klima — Zwei eigenständige Konfliktachsen
 
-[▶ 60:35](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=3635) — Ulrich Becks These war falsch: Rauch ist nicht demokratisch. Der Klimawandel betrifft alle, aber nicht gleich. Zwischen 1990 und 2019 haben die obersten 0,01% der Weltbevölkerung — in Deutschland rund 2.000 Familien, die über Eigentum an Produktionsmitteln verfügen — ihre klimaschädlichen Emissionen um **80% erhöht**. *(Dörre nennt 0,08% — Chancel 2022 bezieht den +80%-Anstieg auf das Top-0,01%)* Die Emissionsreduktionen gehen ausschließlich auf das Konto der unteren Hälfte der Einkommen und Vermögen.
+[▶ 60:35](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=3635) — Ulrich Becks These war falsch: Smog ist nicht demokratisch. Der Klimawandel betrifft alle, aber nicht gleich. Zwischen 1990 und 2019 haben die obersten 0,01% der Weltbevölkerung — in Deutschland rund 2.000 Familien, die über Eigentum an Produktionsmitteln verfügen — ihre klimaschädlichen Emissionen um **80% erhöht**. *(Dörre nennt 0,08% — Chancel 2022 bezieht den +80%-Anstieg auf das Top-0,01%)* Die Emissionsreduktionen gehen ausschließlich auf das Konto der unteren Hälfte der Einkommen und Vermögen.
 
 > *„Die Luxusproduktion für den Luxuskonsum der Reichsten ist zu einem Haupttreiber des Klimawandels geworden. 1990 gingen zwei Drittel der Emissionen auf das Konto der Ungleichheiten zwischen Staaten — 2019 hatte sich das völlig umgedreht."*
 
@@ -113,7 +113,7 @@ In Südwestsachsen — Automobilcluster, nach der Wende desindustrialisiert — 
 
 > *„Der Outlaw-Stolz ist zunächst heimatlos, aber er kann sich Heimat suchen. Er kann politisch ganz unterschiedlich sich verorten."*
 
-38% der Arbeiter wählten zuletzt AfD. Aber 62% taten es nicht, und Arbeiter im klassischen Sinne sind nur noch eine Minderheit der Lohnabhängigen. Der Heimat- und Outlaw-Stolz-Begriff ist politisch umkämpft: Marlene Engelhardt (Linkspartei) sagt *Ich bin Ossi* mit demselben rebellischen Gestus wie ein AfD-Wähler — nur in eine andere Richtung.
+38% der Arbeiter wählten zuletzt AfD. Aber 62% taten es nicht, und Arbeiter im klassischen Sinne sind nur noch eine Minderheit der Lohnabhängigen. Der Heimat- und Outlaw-Stolz-Begriff ist politisch umkämpft: Die Frau, die in Leipzig die Kampagne für das Direktmandat von Nam Duy Nguyen (Die Linke) gemacht hat, sagt *Ich bin Ossi* mit demselben rebellischen Gestus wie ein AfD-Wähler — nur in eine andere Richtung.
 
 > [!note] Eigene Einschätzung
 > Das ist eine der schärfsten Analysen des Rechtsrucks, die ich kenne — weil sie nicht moralisiert. Outlaw-Stolz als emotionale Struktur ist zunächst politisch leer. Wer sie besetzt, gewinnt. Die Linke hat das verlernt. Warum? Vielleicht weil akademische Milieus das Nicht-gesehen-Werden als individuelles Problem behandeln, das man durch Repräsentation löst — statt als Klassenphänomen, das strukturelle Antworten braucht.
@@ -218,7 +218,7 @@ Faschismus wächst nicht von außen in die Demokratie hinein — er wächst in i
 
 *Im Gespräch zitierte Werke und Quellen:*
 - Kate Pickett — Forschung zu ökonomischem Nutzenmaximierer vs. menschlichem Verhalten
-- Hartmut Rosa & Stephan Lessenich — *Soziologie — Kapitalismuskritik* (2009), Suhrkamp
+- Klaus Dörre, Stephan Lessenich, Hartmut Rosa — *Soziologie – Kapitalismus – Kritik. Eine Debatte* (2009), Suhrkamp
 - Jason Moore — Konzept der „Arbeit der Natur" (Capitalism in the Web of Life)
 - [Lukas Chancel — Global carbon inequality 1990–2019](https://www.nature.com/articles/s41893-022-00955-z) *(Nature Sustainability 2022)*
 - [Carbon Brief — Top 1% of emitters](https://www.carbonbrief.org/top-1-of-emitters-caused-almost-a-quarter-of-global-emissions-since-1990/) — journalistische Aufbereitung der Chancel-Zahlen

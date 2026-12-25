@@ -133,6 +133,7 @@ Ein philosophischer Gesprächspartner für Rosas Grundfrage nach dem gelingenden
 - [[DenkerVita/Heather Menzies]] — Menzies beschreibt die digitale Beschleunigung als Trennung von uns selbst, voneinander und von der Erde und antwortet mit dem „commoning“; die Nähe zur Resonanz ist unsere Lesart.
 - [[DenkerVita/Gregor Gysi|Gregor Gysi]] — Schrieb ein Vorwort zu *Demokratie braucht Religion*.
 - [[DenkerVita/Ruediger Safranski|Rüdiger Safranski]] — Sprach mit ihm im Oktober 2015 in der [Sternstunde Philosophie](https://www.youtube.com/watch?v=wk7k4hsE7ho) über Zeit und „rasenden Stillstand“. Safranski denkt vom Einzelnen her, Rosa von der Gesellschaft, so unsere Einordnung.
+- [[DenkerVita/Klaus Doerre|Klaus Dörre]] — Mitautor und Mitstreiter im Jenaer Kolleg. Wo Rosa die Steigerungslogik der Moderne beschreibt, fragt Dörre nach Klassen und Eigentum.
 - [[DenkerVita/Elias Wald-Fuhrmann|Elias Wald-Fuhrmann]] — Bei Rosa ist die Berührung durch die Welt „unverfügbar“, bei Wald-Fuhrmann, mit Schiller, die Freiheit durch Schönheit „unerzwingbar“. Beide misstrauen dem Plan, so unsere Verbindung.
 
 ---

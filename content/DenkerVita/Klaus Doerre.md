@@ -1,8 +1,9 @@
 ---
 title: Klaus Dörre — DenkerVita
-description: "Industriesoziologe Klaus Dörre fand in Werkshallen und Betriebsratsbüros eine Klassengesellschaft ohne Konflikt und einen Kapitalismus, der immer neues Land nehmen muss."
+description: "Klaus Dörre, Eisenbahnersohn aus Nordhessen, forscht in Werkshallen. Er fragt, warum so viele ihre Lage als ungerecht erleben und daraus keine gemeinsame Politik wird."
+raetsel: "Hinten auf dem Pritschenwagen hielt er sein Zeug fest. Vorn lag die Revolution."
 date: 2026-05-17
-aktualisiert: 2026-05-17
+aktualisiert: 2026-12-25
 tags: [denker-vita, soziologie, kapitalismus, gewerkschaften, deutschland, wirtschaft]
 ---
 
@@ -18,154 +19,157 @@ tags: [denker-vita, soziologie, kapitalismus, gewerkschaften, deutschland, wirts
 
 </details>
 
+## Biographischer Snapshot
+
 > [!info] Wer spricht?
-> **Klaus Dörre** (*geb. 31. Juli 1957 in Niedersachsen*) — Industriesoziologe und Kapitalismuskritiker mit empirischem Fundament. Professor für Arbeits-, Industrie- und Wirtschaftssoziologie an der Friedrich-Schiller-Universität Jena (2005–2025), seit 2025 Gastprofessor an der Universität Kassel für sozialökologische Nachhaltigkeitskonflikte. Mitbegründer der DFG-Kollegforschungsgruppe „Postwachstumsgesellschaften" mit Hartmut Rosa und Stephan Lessenich.
+> **Klaus Dörre** (geboren am 31. Juli 1957, aufgewachsen in Külte in Nordhessen) ist Arbeits- und Industriesoziologe. Von 2005 bis März 2025 war er Professor für Arbeits-, Industrie- und Wirtschaftssoziologie an der Universität Jena, seit 2025 ist er Gastprofessor für sozialökologische Nachhaltigkeitskonflikte in Kassel.
 >
-> **Kernfachgebiet:** Klassen- und Kapitalismuskritik verbunden mit empirischer Betriebsforschung — nicht im Elfenbeinturm, sondern in Fabrikhallen, Betriebsratsbüros und Favelas. Analyse der neuen Formen autoritärer Herrschaft unter neoliberalen Bedingungen.
+> Mit Hartmut Rosa und Stephan Lessenich leitete er in Jena das DFG-Kolleg „Postwachstumsgesellschaften“ (2011–2019). Im Dezember 2026 bekam er das Bundesverdienstkreuz.
 >
-> **Kernbegriffe:** Kapitalistische Landnahme, Prekarisierung, Konfliktpartnerschaft, arbeitende Klassen, autoritärer Liberalismus, Transformationswiderstand, Outlaw-Stolz
+> Wichtigste Bücher: *Soziologie – Kapitalismus – Kritik* (2009, mit Lessenich und Rosa), *In der Warteschlange* (2020), *Die Utopie des Sozialismus* (2021)
+>
+> Kernbegriffe: Landnahme · Zangenkrise · demobilisierte Klassengesellschaft · Konfliktpartnerschaft · autoritärer Liberalismus
+
+*Stationen und Jahreszahlen stammen aus seinem [Lebenslauf](https://klaus-doerre.de/ueber-mich/) und von den Universitäten Jena und Kassel. Was er über Herkunft und Irrtümer sagt, erzählt er bei Jung & Naiv (Folge 793, November 2025); diese Stellen tragen eine Zeitmarke.*
 
 ---
 
 ## Biografie
 
-Klaus Dörre wächst im Nachkriegsdeutschland in einem sozialdemokratischen Elternhaus auf — Vater SPD-Mitglied, Gewerkschafter, Kirchenvorstand. Diese Herkunft prägt sein ganzes Denken: nicht dogmatisch-marxistisch, sondern gewerkschaftlich-solidarisch geprägt. Die Arbeiterbewegung ist nicht historisches Studienobjekt, sondern erlebte Alltagskultur.
+Külte hatte 900 Einwohner, „jeder kennt jeden“, und im Garten lauerte ihm ein Ziegenbock auf ([▶ 1:37:25](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=5845)). Die Familie versorgte sich zum Teil selbst, mit Garten, Hühnern und Schweinen, daneben gab es den Lohn der Bahn. Der Vater war nach dem Krieg aus dem Sudetenland gekommen, legte Schwellen im Bauzug und arbeitete sich hoch bis zum Beamten auf Lebenszeit. Damit gab es Kredit für ein Haus, und dem Haus wurde alles untergeordnet. Die Mutter arbeitete in einer Bäckerei, später als Putzfrau ([▶ 1:39:42](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=5982)).
 
-**Studium (1976–1982):** Universität Marburg — Politikwissenschaft, Soziologie, Wirtschafts- und Sozialgeschichte, Volkswirtschaftslehre. Eine ungewöhnliche Kombination, die ihn später auszeichnet: Er kann Klasse sowohl philosophisch als auch numerisch analysieren.
+Das Elternhaus war sozialdemokratisch, der Vater eine Zeit lang in der SPD, in der Gewerkschaft und im Kirchenvorstand, die Moral streng ([▶ 1:42:43](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=6163)). Der Junge sollte etwas werden. Dann hörte er in der siebten Klasse die Rolling Stones und Jimi Hendrix, wünschte sich zu Weihnachten *Led Zeppelin II* und ließ die Haare wachsen, bis die Eltern den Friseur ins Haus bestellten; er schloss sich in der Toilette ein ([▶ 1:44:58](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=6298)). Auf einem Kanal lief der Beat-Club, auf dem anderen die Hitparade. „Kulturkämpfe“ nennt er das. Mit 18 kam der Bruch: Mit seiner damaligen Freundin fuhr er zum Studium nach Marburg, seine wenigen Sachen auf der Ladefläche eines Pritschenwagens, er selbst obendrauf, damit nichts wegflog ([▶ 1:47:15](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=6435)).
 
-**Promotion (1992):** Marburg. Dörres frühe Arbeit konzentriert sich auf strukturelle Transformationen in der Industrie — das Thema bleibt zentral für sein ganzes Leben.
+In Marburg studierte er ab 1976 Politikwissenschaft, im Nebenfach unter anderem Soziologie. Er schloss sich dem MSB Spartakus an, der Studentenorganisation der DKP, und rechnete damit, politischer Funktionär zu werden. „Wir heben die Welt aus den Angeln“, so beschreibt er das Gefühl von damals ([▶ 1:52:34](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=6754)). Nach einer Raumbesetzung, bei der es um Berufsverbote ging, wurde er in einem monatelangen Prozess auf Bewährung verurteilt. Die Auflage, eine Woche soziale Dienste, leistete er auf einem Friedhof ab; der Vater hatte es eingefädelt, und die Leute lobten den fleißigen jungen Mann, ohne den Grund zu kennen ([▶ 1:49:34](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=6574)).
 
-**Industriesoziologe (2001–2006):** Geschäftsführender Direktor des Forschungsinstituts Arbeit, Bildung, Partizipation (FIAB) an der Ruhr-Universität Bochum. Hier wird er zum "Fabrik-Soziologen", nicht nur Theoretiker. Die Forschungsgruppe arbeitet mit Betriebsräten, führt Interviews in Produktionshallen, beobachtet Transformationsprozesse nicht aus der Distanz.
+Zur Arbeitssoziologie kam er, wie er sagt, durch Zufall. Zuerst forschte er über Jugend, von 1984 bis 1989 war er Mitarbeiter am Marburger Institut für Politikwissenschaft. 1991 stellte ihn das Soziologische Forschungsinstitut in Göttingen im zweiten Anlauf ein ([▶ 2:10:10](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=7810)). 1992 folgte die Promotion über junge Gewerkschafterinnen und Gewerkschafter, 2002 die Habilitation in Göttingen über den *Kampf um Beteiligung*. Dazwischen lag Jena, wo er von 1997 bis 1999 Hochschulassistent war.
 
-**Habilitation (2002):** Universität Göttingen. Schwerpunkt: kapitalistisches Krisenmanagement und die neuen Klassen.
+Von 2001 bis 2005 leitete er in Recklinghausen das gewerkschaftsnahe Forschungsinstitut Arbeit, Bildung, Partizipation, ein Institut an der Ruhr-Universität Bochum. Dort fand er sein Thema, die Prekarität. Bei Audi in Ingolstadt traf sein Team auf ostdeutsche Facharbeiter, die als Leiharbeiter ohne Tarifvertrag am Band standen und in einem Containerdorf wohnten. Es waren wenige unter etwa 30.000 Beschäftigten. Aber jede Gruppe hatte einmal einen von ihnen neben sich, und die Drohung, das könne die Zukunft sein, disziplinierte auch die Festangestellten ([▶ 1:36:39](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=5799)). Was Unsicherheit heißt, wusste er: Langzeitarbeitslosigkeit und prekäre Stellen lagen hinter ihm, der Ruf auf eine Lebenszeitstelle kam erst mit 47 ([▶ 1:10:28](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=4228)).
 
-**Berufung nach Jena (2004–2025):** Friedrich-Schiller-Universität als Professor für Arbeits-, Industrie- und Wirtschaftssoziologie. Jena wird zum Zentrum einer kritischen Industriesoziologie in Deutschland. Dörre gründet das Jena-Zentrum für interdisziplinäre Gesellschaftsforschung.
+In Jena lehrte er ab dem Wintersemester 2004/05 zunächst als Vertretung, ab 2005 als Professor. Wer damals in der Soziologie „Kapitalismus“ sagte, habe unter Ideologieverdacht gestanden, erzählte er [2024 im nd](https://www.nd-aktuell.de/artikel/1182975.kritische-wissenschaft-klaus-doerre-darauf-hoffe-ich-dass-etwas-im-verborgenen-waechst.html). Mit Hartmut Rosa und Stephan Lessenich schrieb er darüber 2009 ein Streitbuch, von 2011 bis 2019 förderte die Deutsche Forschungsgemeinschaft ihr Kolleg über Wachstumszwänge. Dafür bekamen die drei den [Thüringer Forschungspreis 2021](https://nachrichten.idw-online.de/2021/04/14/universitaet-jena-erhaelt-zwei-thueringer-forschungspreise). Ein anderer Versuch scheiterte: Das Zentrum für interdisziplinäre Gesellschaftsforschung, das er mit den Jenaer Ökonomen aufbauen wollte, „gibt’s aber eigentlich gar nicht mehr“ ([▶ 4:05](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=245)).
 
-**Kollegforschungsgruppe (mit Rosa & Lessenich):** Die DFG finanziert acht Jahre intensive Forschung zu "Postwachstumsgesellschaften" — Schnittmenge von Ökonomie, Ökologie und Soziologie. Aus dieser Arbeit entstehen zentrale Konzepte: die Analyse kapitalistischer Landnahme als strukturelle Expansion in nicht-kapitalistische Lebensbereiche.
-
-**Gastprofessur Kassel (2025):** Mit der Emeritierung in Jena wechselt Dörre zur Universität Kassel, spezialisiert auf "Nachhaltigkeitskonflikte" — eine Synthese seiner jahrzehntelangen Arbeiten zu Klasse, Klima und Transformation.
+Seit 2025 ist er im Ruhestand und pendelt nach Kassel. Im Jenaer Bürgerradio macht er eine monatliche Musiksendung; die erste nahm er mit seinem Sohn in einer Dachkammer auf ([nd, 2024](https://www.nd-aktuell.de/artikel/1182975.kritische-wissenschaft-klaus-doerre-darauf-hoffe-ich-dass-etwas-im-verborgenen-waechst.html)). Sein Vater starb 2025. Als Dörre 2026 in Erfurt vor Betriebsräten der Deutschen Bahn sprach, [setzte er dessen Eisenbahnermütze auf](https://klaus-doerre.de/deutsche-bahn/). Am 16. Dezember 2026 überreichte ihm Thüringens Ministerpräsident Mario Voigt von der CDU das [Bundesverdienstkreuz](https://www.uni-kassel.de/uni/aktuelles-aus-der-universitaet/meldung-startseite/2026/12/17/bundesverdienstorden-an-klaus-doerre.html).
 
 ---
 
 ## Bücher & Publikationen
 
-| Titel | Jahr | Beschreibung |
+| Titel | Jahr | Angaben |
 |---|---|---|
-| [*Die neue Landnahme: Dynamiken und Grenzen des Finanzmarkt-Kapitalismus*](https://www.genialokal.de/suche/?q=Doerre+Landnahme) | 2009 | Zentrale Monografie: Wie der Kapitalismus zur Reproduktion ständig neue Räume und Sphären kolonialisieren muss — Natur, Sorgearbeit, Bildung, Gesundheit |
-| [*Soziologie — Kapitalismuskritik*](https://www.genialokal.de/suche/?q=Doerre+Rosa+Lessenich+Soziologie) (mit Hartmut Rosa, Stephan Lessenich) | 2009 | Theoretische Grundlegung; Kapitalismus als Selbstbezüglichkeitskriese; historischer Materialismus für das 21. Jahrhundert |
-| [*Kapitalismus, Demokratie, gesellschaftliche Naturverhältnisse*](https://www.genialokal.de/suche/?q=Doerre+Kapitalismus+Demokratie) | — | Vertrag mit Verlag; Manuskript unter Bearbeitung |
-| [*Risiko Kapitalismus: Landnahme, Zangenkrise, Nachhaltigkeitsrevolution*](https://www.genialokal.de/suche/?q=Doerre+Risiko+Kapitalismus) | 2019 | Update der Landnahme-Theorie unter Trump und Finanzkrise; die "Zangenkrise" als Symptom kapitalistischer Reproduktionszwänge |
+| [Umkämpfte Transformation. Konflikte um den digitalen und ökologischen Wandel](https://www.genialokal.de/Suche/?q=9783593520681) | 2025 | Hrsg. mit Steffen Liebig, Kim Lucht, Lennart Michaelis und Johanna Sittel; Campus, 366 S., ISBN 978-3-593-52068-1. Forschung aus Auto- und Zulieferwerken |
+| [Die Utopie des Sozialismus. Kompass für eine Nachhaltigkeitsrevolution](https://www.genialokal.de/Suche/?q=9783751803281) | 2021 | Matthes & Seitz, 345 S., ISBN 978-3-7518-0328-1; englisch 2024 als *Rethinking Socialism*. Sein Gegenentwurf: ein Sozialismus, der sein Scheitern mitdenkt |
+| [In der Warteschlange. Arbeiter\*innen und die radikale Rechte](https://www.genialokal.de/Suche/?q=9783896910486) | 2020 | Westfälisches Dampfboot, 355 S., ISBN 978-3-89691-048-6 |
+| [Was stimmt nicht mit der Demokratie?](https://www.genialokal.de/Suche/?q=9783518298626) | 2019 | Debatte mit Nancy Fraser, Stephan Lessenich und Hartmut Rosa, hrsg. von Hanna Ketterer und Karina Becker; Suhrkamp, 271 S., ISBN 978-3-518-29862-6 |
+| [Streikrepublik Deutschland? Die Erneuerung der Gewerkschaften in Ost und West](https://www.genialokal.de/Suche/?q=9783593505619) | 2016 | mit Thomas Goes, Stefan Schmalz und Marcel Thiel; Campus, 284 S., ISBN 978-3-593-50561-9 |
+| [Soziologie – Kapitalismus – Kritik. Eine Debatte](https://www.genialokal.de/Suche/?q=9783518295236) | 2009 | mit Stephan Lessenich und Hartmut Rosa; Suhrkamp, 327 S., ISBN 978-3-518-29523-6. Darin sein Grundtext „Die neue Landnahme“ (S. 21–86) |
+| [Kampf um Beteiligung. Arbeit, Partizipation und industrielle Beziehungen im flexiblen Kapitalismus](https://www.genialokal.de/Suche/?q=9783531136585) | 2002 | Westdeutscher Verlag, 439 S., ISBN 978-3-531-13658-5; Habilitationsschrift |
 
-**Zu Forschungsarbeiten & Essays:** Klaus Dörre veröffentlicht kontinuierlich in Fachzeitschriften und gibt Sammelbände heraus (Rosa-Luxemburg-Stiftung, Blätter für deutsche und internationale Politik). Sein umfangreichstes Werk ist derzeit der Vertrag für *Kapitalismus, Demokratie, gesellschaftliche Naturverhältnisse*.
+**Angekündigt:** *Die demobilisierte Klassengesellschaft* (Campus, ISBN 978-3-593-51358-4), in der Deutschen Nationalbibliothek mit Erscheinungsjahr 2027 verzeichnet. Das große Buch zur Landnahme steht noch aus. Er habe „über 4000 Seiten“, die er erst in Form bringen müsse, sagte er 2025 ([▶ 2:06:18](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=7578)).
+
+**Aufsätze (Auswahl):**
+
+- „Klasse, Klima, Transformation – (mehr als) eine Replik zur Kritik“, in: *Berliner Journal für Soziologie* ([Dörre, Liebig & Sittel 2026](https://doi.org/10.1007/s11609-026-00610-w))
+- „Klasse gegen Klima? Transformationskonflikte in der Autoindustrie“, ebenda ([Dörre u. a. 2023](https://doi.org/10.1007/s11609-023-00514-z))
+- „Risiko Kapitalismus. Landnahme, Zangenkrise, Nachhaltigkeitsrevolution“, in: *Große Transformation?*, Springer VS 2019, S. 3–33
+- „Arbeiterbewegung von rechts? Motive und Grenzen einer imaginären Revolte“, in: *Berliner Journal für Soziologie* ([Dörre u. a. 2018](https://doi.org/10.1007/s11609-018-0352-z))
+
+Alles Weitere steht in der [Publikationsliste der Universität Jena](https://www.soziologie.uni-jena.de/klaus-doerre).
 
 ---
 
 ## Empfehlenswerte Videos & Vorträge
 
-- [**Klassen, Kapitalismus & Demokratie** — Jung & Naiv, Folge 793](https://www.youtube.com/watch?v=E0vTcXBKIFw) (2025, 3:28h) — Das umfassendste deutschsprachige Interview zu Dörres Gesamtwerk. Themen: Autoritärer Liberalismus, Transformationswiderstand, Gewerkschaften in der Krise, Klasse und Klima, Klassenmodell der Gegenwart, Wirtschaftsdemokratie, Faschismus als in der Demokratie angelegt. Mit Zuschauerfragen.
-
-- [**Darauf hoffe ich: dass etwas im Verborgenen wächst** — ND-Gespräch](https://www.nd-aktuell.de/artikel/1182975.kritische-wissenschaft-klaus-doerre-darauf-hoffe-ich-dass-etwas-im-verborgenen-waechst.html) (2025) — Gespräch über Gewerkschaftskrise, Hoffnung und kritische Wissenschaft in autoritären Zeiten.
+- [Soziologe Klaus Dörre über Klassen, Kapitalismus & Demokratie](https://www.youtube.com/watch?v=E0vTcXBKIFw) (Jung & Naiv, Folge 793, November 2025, 3:36 Std.): das lange Gespräch, Grundlage dieser Vita
+- [What’s left?](https://www.youtube.com/watch?v=psLKojTdYa4) (Universität Jena, 27. Juni 2024, 1:37 Std.): seine Abschiedsvorlesung
+- [Die Utopie des Sozialismus](https://www.youtube.com/watch?v=cWmzVrHU9vg) (Arbeiterkammer Wien, 13. Oktober 2022, 1:25 Std.): Wiener Stadtgespräch mit der Journalistin Barbara Tóth
+- [Landnahme: Marx und die Grenzen kapitalistischer Expansion](https://www.youtube.com/watch?v=HxwAR9Q9l-8) (Vortragsreihe Karl Marx im 21. Jahrhundert, hochgeladen im Mai 2018, 1:44 Std.): sein Grundbegriff, ausführlich
 
 ---
 
 ## Kernthesen
 
-### 1. Kapitalistische Landnahme — Kapitalismus expandiert wie eine Kolonialmaschine
+1. **Der Kapitalismus muss „neues Land nehmen“.** Der Gedanke stammt von Rosa Luxemburg, das Wort fand Dörre beim Soziologen Burkart Lutz. Der Kapitalismus könne sich nicht aus eigener Kraft erhalten und müsse sich immer Neues einverleiben: Gebiete, Lebensweisen, Wissen, öffentliche Güter. Dabei zerstöre er, was er nimmt ([nd, 2024](https://www.nd-aktuell.de/artikel/1182975.kritische-wissenschaft-klaus-doerre-darauf-hoffe-ich-dass-etwas-im-verborgenen-waechst.html)). Daraus folgt die „Zangenkrise“: Wächst die Wirtschaft wie bisher, verschärfen sich die ökologischen Krisen. Bleibt das Wachstum aus, „wächst … die soziale Not“ ([Forschung & Lehre](https://www.forschung-und-lehre.de/zeitfragen/hoeher-schneller-weiter-8075)).
 
-Der Kapitalismus ist nicht einfach ein Wirtschaftssystem — er ist ein Expansionssystem. Zur Reproduktion seiner selbst muss er ständig neue Räume "landnehmen": Natur, Sorgearbeit, Bildung, Gesundheit, Zeit. Diese Prozesse sind nicht Nebenprodukte, sondern zentral für die kapitalistische Existenzsicherung. Jede "Grenze" (natürlich, sozial, temporal) wird zur Ressource für Verwertung umgewandelt.
+2. **Die Klassengesellschaft ist demobilisiert.** Die Lage der Leute hängt weiter an ihrer Klasse, aber es gelinge nicht, „Klassenerfahrung ins politische System zu transformieren“ ([▶ 2:30:43](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=9043)). Die *eine* Arbeiterklasse gibt es für ihn nicht mehr. Neben den Mittelklassen unterscheidet er drei arbeitende Klassen: eine neue mit akademischer oder vergleichbarer Bildung, aber ohne Kontrollmacht über andere (etwa 13 Prozent der Erwerbsbevölkerung), die konventionelle vom Industriearbeiter bis zur Kassiererin (etwa 34 Prozent) und eine untere, die er nicht genau beziffert. Die Zahlen folgen dem Jenaer Klassenmodell ([▶ 3:27:50](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=12470)). Zusammenkommen könnten sie nur als Bündnis ([▶ 3:30:06](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=12606)). Auch den Streit um die Renten hält er nicht in erster Linie für einen zwischen Generationen: Ausgetragen werde ein Verteilungsproblem zwischen Klassen ([▶ 1:13:35](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=4415)).
 
-Die Ökonomisierung des Sozialen ist keine Verschwörung, sondern die logische Konsequenz dieser Expansion.
+3. **Klima und Klasse gehören zusammen und sind doch zweierlei.** Ulrich Becks Satz, Not sei hierarchisch, Smog aber demokratisch, hält er für einen Irrtum: Der Klimawandel treffe alle, aber nicht alle gleich ([▶ 1:00:35](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=3635)). Er beruft sich auf den Ökonomen Lucas Chancel, nach dessen Schätzung rund 70 Prozent der Emissionen des reichsten Prozents aus Investitionen stammen und nicht aus dem Konsum ([Chancel 2022](https://doi.org/10.1038/s41893-022-00955-z)). Trotzdem sei Klimapolitik kein Klassenkampf mit anderem Namen. Natur, Geschlecht und Klasse seien eigene Konfliktachsen; eine Lohnerhöhung könne richtig sein, ohne ökologisch zu sein ([▶ 1:03:37](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=3817)). Weil der Umbau die Ärmeren gemessen an ihrem Geld mehr kostet, brauche es Umverteilung ([▶ 1:07:25](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=4045)).
 
-### 2. Die demobilisierte Klassengesellschaft
+4. **Die Konfliktpartnerschaft stirbt aus.** So nennt er, was andere Sozialpartnerschaft nennen: Man streitet, und am Ende nützt der geregelte Streit beiden Seiten. In den Vorständen der großen Konzerne finde man diese Einsicht nicht mehr ([▶ 43:05](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=2585)). Sein Beispiel ist der VW-Konflikt von 2024. Selbst dort, wo weit über 90 Prozent in der Gewerkschaft seien, stehe am Ende ein Kompromiss, der 30.000 bis 35.000 Stellen koste und den viele Beschäftigte als Niederlage sähen ([▶ 40:47](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=2447)). Die Autohersteller hätten lange auf teure Modelle gesetzt, noch 2023 Rekordgewinne gemacht und Dividenden ausgeschüttet; ihre Innovationsschwäche wälzten sie nun auf die Beschäftigten ab ([▶ 34:40](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=2080)). Und als die Ampelregierung Elon Musks Fabrik in Grünheide feierte, habe niemand ein Wort über dessen Haltung zu Gewerkschaften verloren ([▶ 42:18](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=2538)).
 
-Klassenerfahrungen strukturieren weiterhin Lebenschancen — aber sie führen nicht mehr zu politischer Mobilisierung. Das ist nicht das Verschwinden der Klasse, sondern ihre Neubestimmung: **Struktur ohne Konflikt**. Die Ungleichheit ist gesättigt — niemand mehr mobilisiert sich daran.
+5. **Der Stolz der Übersehenen ist umkämpft.** In Südwestsachsen traf er auf Beschäftigte, die sich mit ihren Konzernen gar nicht verbunden fühlten, mit ihrer Heimat umso mehr. Einige waren aus Bayern zurückgekommen, für über 1.000 Euro weniger im Monat; dahinter sieht er die Sehnsucht nach „nicht entfremdeten Sozialbeziehungen“ ([▶ 7:10](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=430)). Wer sich nicht gesehen fühlt, entwickle einen trotzigen Stolz, mit Arlie Hochschild einen „Outlaw-Stolz“. Der sei zunächst heimatlos, „aber der kann sich Heimat suchen“, links wie rechts ([▶ 59:48](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=3588)). Den Satz „Ich bin Ossi“ kennt er auch von einer Wahlkämpferin der Linken in Leipzig ([▶ 59:03](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=3543)). Bei der Bundestagswahl 2025 wählten 38 Prozent der Arbeiter die AfD ([Infratest dimap](https://www.tagesschau.de/wahl/archiv/2025-02-23-BT-DE/umfrage-job.shtml)). Dörre erinnert an die übrigen 62 ([▶ 57:32](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=3452)).
 
-Dörre unterscheidet drei arbeitende Klassen:
-- **Neue Akademiker-Klasse** (~13%): Bildung ohne Kontrollmacht, prekäre Akademiker, Clickworker, Pflegefachkräfte mit Studium
-- **Konventionelle Arbeiterklasse** (~34%): Von Industriearbeitern bis Kassiererin, schrumpfend aber strukturell kohärent
-- **Untere Klasse**: Menschen am Rand gesellschaftlicher Respektabilität, in oder unter dem Fürsorgestatus
+6. **Freie Wirtschaft, harter Staat.** Mit dem Staatsrechtler Hermann Heller, der 1932 die Regierung Papen vor Augen hatte, spricht er von „autoritärem Liberalismus“: keine Fesseln für die Wirtschaft, und die Folgen fängt ein repressiver Staat auf ([▶ 16:20](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=980)). Er sieht ihn bei Trump und „mit gewissen Einschränkungen“ bei der Regierung Merz ([▶ 20:08](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=1208)). Faschismus will er das „noch nicht“ nennen ([▶ 2:34:34](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=9274)). Als politische Gefahr sei der Faschismus aber „in liberalen Demokratien angelegt, war nie verschwunden“. Pegida auf der Straße und die AfD im Bundestag schüfen zusammen „eine faschistische Gefahr neuen Typs“ ([▶ 3:31:36](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=12696)).
 
-Einheit der Lohnabhängigen kann nur als **Bündnis divergierender Klassen** gedacht werden — nicht als Proletariat.
+7. **Wer nicht mitentscheiden darf, dem wird leicht gleichgültig, was er herstellt.** Mit dem Philosophen Günther Anders spricht er von einer „Trennung von Produktion und Gewissen“ ([▶ 2:13:59](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=8039)); im Dezember 2026 [wiederholte er den Gedanken](https://www.aufruhr-magazin.de/klimaresiliente-gesellschaft/autoindustrie-beschaeftigte-sind-mehr-als-ein-kostenfaktor/). Harmonie erwartet er nicht, wenn die Trennung fällt; vielleicht würden die Konflikte dann sogar härter ausgetragen. Keine echte Demokratie ohne Wirtschaftsdemokratie? „Dieser Meinung bin ich absolut“, antwortet er auf die Frage ([▶ 2:16:14](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=8174)); das Grundgesetz lasse sie zu ([▶ 2:18:31](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=8311)). Sein Vorschlag: Wer Subventionen bekommt, gibt dafür Anteile ab, in einen Fonds, an dem Gesellschaft und Belegschaften beteiligt sind ([▶ 2:23:05](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=8585)).
 
-### 3. Autoritärer Liberalismus — Die neue Herrschaftsform
+---
 
-Ein Begriff von Hermann Heller (1932) wird aktuell: Der Staat zieht der Wirtschaft alle Fesseln ("Freiheit" für Konzerne), unterdrückt aber Konfliktfolgen autoritär. Trump zeigt die Logik: Zölle nach innen + Nationalgarde in Städten. Oder: Merz in Deutschland: Deregulierung + Polarisierung + Übernahme von AfD-Positionen.
+## Einwände und Irrtümer
 
-Das ist nicht der "alte" Neoliberalismus (marktgetriebene Globalisierung) — der ist seit 2008 erschöpft. Es ist auch nicht Faschismus im klassischen Sinne. Es ist eine **Übergangform**: staatszentrierter Kapitalismus mit protektionistischen Grenzen und innerer Disziplinierung.
+**Ist Klasse eine Schublade?** Die Arbeitssoziologin Nicole Mayer-Ahuja, mit der er zwei Bücher herausgegeben hat, hält das Jenaer Klassenmodell für ein nützliches Raster, das den Blick verstelle: Klasse sei kein „Ding“, sie bilde sich im Umgang der Menschen miteinander immer neu ([Mayer-Ahuja 2025](https://doi.org/10.1007/s11609-025-00565-4)). Linus Westheuser, Steffen Mau und Thomas Lux erweitern seinen Blick aus dem Betrieb auf die ganze Gesellschaft und finden vier Ungleichheiten im Klimastreit, darunter die, wer sich mit grünem Lebensstil schmücken kann ([Westheuser u. a. 2025](https://doi.org/10.1007/s11609-025-00566-3)). Im Dezember 2026 antworteten Dörre, Liebig und Sittel: Den Betrieb wollen sie im Mittelpunkt behalten, das Eigentum komme in vielen Analysen zu kurz. Zugleich sehen sie eine Zeitenwende: Selbst bei VW könne von einem Gleichgewicht der Klassenkräfte „ernsthaft nicht mehr die Rede sein“ ([Dörre u. a. 2026](https://doi.org/10.1007/s11609-026-00610-w)).
 
-### 4. Transformationswiderstand — Das Kapital sabotiert die Zukunft
+**Kommt die AfD aus der sozialen Lage?** Holger Lengfeld und Clara Dilger fanden in Befragungsdaten von 2016, dass die Nähe zur AfD stark mit der Ablehnung von Flüchtlingszuwanderung zusammenhängt und nur schwächer, über diese Ablehnung vermittelt, mit niedrigem Status ([Lengfeld & Dilger 2018](https://doi.org/10.1515/zfsoz-2018-1012)). Dörre und sein Team wollten schon damals keine Erklärung aus einer einzigen Ursache geben. Ihr Befund aus Interviews mit gewerkschaftlich Organisierten: Wer die Verteilung ungerecht findet und nicht glaubt, dass sich daran etwas ändern lässt, deutet Oben gegen Unten leicht in Innen gegen Außen um ([Dörre u. a. 2018](https://doi.org/10.1007/s11609-018-0352-z)).
 
-Am Beispiel des VW-Werks Zwickau: 10.000 Arbeitende bauen stolz Luxus-SUVs, werden dann von Management und Gewerkschaft zur E-Mobilität überredet. 27% der Bevölkerung können sich ein E-Auto vorstellen — größte Gruppe. Dann: Verfassungsbeschwerde gegen Habecks Umweltprämie, Nachfrage bricht zusammen — singulär in ganz Europa. Das ist nicht Marktversagen. Das ist **Klasseninteresse**. Deutsche Konzerne haben nach 2008 Rekordgewinne im Luxussegment eingestrichen, Dividenden ausgeschüttet — und ignoriert, dass BYD inzwischen E-Autos für 20.000 Euro anbietet.
-
-Der Transformationswiderstand ist kein Versehen, sondern **System**: Kurzfristinteressen der Eigentümer gegen langfristige gesellschaftliche Notwendigkeit.
-
-### 5. Konfliktpartnerschaft als Produktivkraft stirbt aus
-
-Die IG Metall hat über 90% Organisationsgrad bei VW — doch der Tarifkonflikt 2024 führt zu 35.000 Stellenabbau und gefährdet Ostwerke langfristig. Der Grund: Das Topmanagement hat verstanden, dass es Gewerkschaften unter Globalisierungsdruck nicht mehr "braucht" — die Drohung, abzuwandern, ist Waffe genug.
-
-Elon Musk in Grünheide: Die Ampel feiert ihn, ohne ein Wort zu seinem Gewerkschaftshass zu verlieren. Das Signal an jeden Manager: Warum noch Sozialpartnerschaft spielen?
-
-### 6. Outlaw-Stolz und Heimat — Die emotionale Ökonomie des Rechtsrucks
-
-Der Begriff von Arlie Hochschild beschreibt eine emotionale Brücke: Ich bin nicht gesehen, nicht gehört, in öffentlichen Räumen unsichtbar. Im Arbeitermilieu Sachsens findet Dörre etwas Überraschendes: Menschen, die aus Bayern zurückkehren und 1.000 Euro weniger verdienen — nur um bei Familie und in vertrauter Umgebung zu sein. Das ist **Sehnsucht nach nicht entfremdeten Sozialbeziehungen**.
-
-Outlaw-Stolz ist zunächst politisch leer. Wer ihn besetzt, gewinnt. 38% der Arbeiter wählen AfD — aber 62% nicht. Der Heimat- und Rebellions-Gestus ist umkämpft: Marlen Borchardt, die den Leipziger Direktmandats-Wahlkampf von Nam Duy Nguyen (Die Linke) organisierte, sagt "Ich bin Ossi" mit demselben Gestus wie ein AfD-Wähler — nur in eine andere Richtung. Die Linke hat verlernt, diese emotionale Struktur zu besetzten.
-
-### 7. Klasse und Klima sind eigenständige Konfliktachsen
-
-Ulrich Becks These "Rauch ist demokratisch" ist falsch. Zwischen 1990 und 2019 erhöhten die obersten 0,08% der Weltbevölkerung (in Deutschland ~2.000 Familien mit Produktionsmittel-Eigentum) ihre Emissionen um **80%**. Die Reduktionen gehen vollständig auf die untere Hälfte. Das ist Klasse.
-
-Aber: Klasse und Klima sind nicht dasselbe. Die Natur ist eine **eigenständige Konfliktachse** mit eigenen Logiken (Jason Moore). Lohnerhöhungen sind richtig, aber nicht automatisch ökologisch. Klimapolitik, die Kosten auf Lohnabhängige abwälzt, ist klassenpolitisch blind. Die Schnittstelle liegt beim Eigentum an Produktionsmitteln — hier überlappen sich beide Achsen.
-
-### 8. Faschismus ist in liberalen Demokratien angelegt — wächst von innen
-
-Faschismus ist keine externe Bedrohung. Er wächst in der Demokratie. Das unterscheidet heute von Weimar: Es gibt keinen Zusammenbruch, keinen Putsch — schleichende Normalisierung. Die AfD ist eine parlamentarische Partei. Das "Zentrum Automobil" (neofaschistische Organisation mit Pseudo-Gewerkschaftstuch) versucht, in Betriebsratswahlen einzudringen.
-
-Die politische Gefahr besteht darin, dass die radikale Rechte mit Pegida die "Hoheit auf der Straße" gewonnen und parlamentarische Vertretung auf Bundesebene erreicht hat. Das schafft "eine faschistische Gefahr neuen Typs, die innerhalb der liberalen Demokratie entsteht."
-
-### 9. Wirtschaftsdemokratie — Keine echte Demokratie ohne sie
-
-Die Idee ist 250 Jahre alt. Sie wurde durch die marktgetriebene Globalisierung vom Tisch gewischt. Dörres These: Formale Demokratie ohne Wirtschaftsdemokratie ist keine echte Demokratie. Das Kapital ist der eigentliche Souverän. Laut Grundgesetz Artikel 14 verpflichtet Eigentum — aber diese Verpflichtung ist nie ausgebuchstabiert worden.
-
-Wirtschaftsdemokratie ist keine Planwirtschaft: Es geht um Mitbestimmung bei Investitionsentscheidungen, um **Transformationsräte** (lokale Gremien mit Beschäftigten und Ingenieuren), um staatliche Beteiligung an zukunftsrelevanter Infrastruktur. Die Lösung der VW-Krise wäre nicht Markt oder Plan, sondern demokratische Entscheidung darüber gewesen, ob 10.000 Arbeitsplätze in Ostdeutschland gestrichen werden.
+**Wo er sich selbst irrte.** Bei einer Abstimmung über die Ausweisung Wolf Biermanns aus der DDR enthielt er sich, dafür schäme er sich ([▶ 1:57:08](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=7028)). Den „Dritten Weg“ von Tony Blair wollte er erst einmal ernst nehmen ([▶ 1:31:14](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=5474)), die Tragweite von Hartz IV habe er zunächst nicht gesehen ([▶ 1:32:48](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=5568)). Und auf einer Tagung in Kassel sagte ihm ein junger Kollege, in Sachen Geschlecht lebe er „hinter dem Mond“; danach begann er, seine Theorie zu überprüfen ([nd, 2024](https://www.nd-aktuell.de/artikel/1182975.kritische-wissenschaft-klaus-doerre-darauf-hoffe-ich-dass-etwas-im-verborgenen-waechst.html)).
 
 ---
 
 ## Politische Einordnung
 
-Dörre ist **politisch engagiert, aber nicht parteiisch**. Seine Herkunft ist sozialdemokratisch und gewerkschaftlich. Seine Analysen sind radikal — Kapitalismuskritik, Klassen- statt Identitätspolitik, Wirtschaftsdemokratie statt Marktliberalismus.
+Dörre ist ein Linker und sagt das auch. Seit dem Studium gehört er keiner Partei an. In Thüringen warb er mehrfach für Rot-Rot-Grün, und zur Bundestagswahl 2025 rief er zum ersten Mal auf, eine bestimmte Partei zu wählen, die Linkspartei ([▶ 2:44:26](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=9866)). Er steht den Gewerkschaften nahe und kritisiert sie: Ihre Interessenvertretung sei häufig zu technokratisch ([▶ 51:25](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=3085)). „Man muss Mehrheiten gewinnen, sonst macht es mit Sozialismus keinen Sinn“, das sei schon in Marburg seine Überzeugung gewesen ([▶ 1:57:08](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=7028)). Den „staatsbürokratischen Sozialismus“ sieht er vor allem [an seinen inneren Widersprüchen gescheitert](https://klaus-doerre.de/rezension-zu-in-der-warteschlange-2/).
 
-Gleichzeitig ist er **empirisch-realistisch**: Er sieht, dass Gewerkschaften schwächer werden, dass die Linke den Arbeitermilieus abhanden gekommen ist, dass Transformation ein Klassenkampf von oben ist. Das macht ihn zum politischen Trauernden — nicht hoffnungsvoll, aber nicht ohnmächtig.
-
-Seine Kritik an der **Boomer-Gerontokratie-These** ist charakteristisch: Sie greift zu kurz. Es geht nicht um Generationen, sondern um Eigentumsinteressen. Das ist die Klassenperspektive — schärfer und weniger moralisch als Identitätskategorien.
+Für Sachsen-Anhalt erwartete er 2025, dass man je nach Wahlausgang etwas wie eine CDU-Minderheitsregierung mit Duldung der AfD versuchen werde ([▶ 2:37:34](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=9454)). Gekommen ist es anders: Seit dem 8. Dezember 2026 stellt dort die [AfD den Ministerpräsidenten](https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident).
 
 ---
 
 ## Verbindungen zu anderen Denkern
 
-- [[DenkerVita/Ernesto Laclau]] — Die Gegenstimme in der Theorie. Dörre hält am Klasseninteresse fest, genau dort, wo Laclau mit dem Marxismus bricht, und würde ihm vorwerfen, die materielle Basis des Deutungskampfs zu übersehen. Offen bleibt, ob eine Hegemonietheorie ohne Klassenanalyse erklären kann, warum Wörter wie „Freiheit“ und „Volk“ so beständig von rechts besetzt werden, und umgekehrt, ob Dörres Outlaw-Stolz, „zunächst heimatlos“ und erst noch zu besetzen, nicht selbst wie ein leerer Signifikant im Sinne Laclaus funktioniert.
-- [[DenkerVita/Steffen Mau]] — Mau übernimmt Dörres Formel von der demobilisierten Klassengesellschaft: Die Klassenlage prägt die Lebenschancen, erzeugt aber keinen Konflikt mehr, die Oben-unten-Arena ist „gesättigt“. Dörres VW-Forschung liefert die Betriebsebene dazu. Bei der Ursache gehen sie auseinander: Dörre sucht sie im Eigentum, Mau sieht die Erregung an Triggerpunkten der Zugehörigkeit in anderen Arenen.
-- [[DenkerVita/Arlie Russell Hochschild]] — Bei ihr leiht sich Dörre den Begriff, mit dem er den Rechtsruck in Südwestsachsen liest. Hochschild beschreibt in Appalachia eine Stolz-Ökonomie, in der Verluste als Scham verinnerlicht und von rechts in Schuldzuweisung verwandelt werden. Dörre betont die Offenheit dieses Gefühls: Der Outlaw-Stolz ist politisch umkämpft, 38 Prozent der Arbeiter wählen AfD, 62 Prozent nicht.
-- [[DenkerVita/Oliver Nachtwey]] und [[DenkerVita/Carolin Amlinger]] — Dörres These, der Faschismus wachse in der liberalen Demokratie von innen, ist das strukturelle Gegenstück zu ihrem „demokratischen Faschismus“. Wo Dörre die Verbindung von Kapitalismus und autoritärem Liberalismus beschreibt, arbeiten sie die Gefühlslage heraus, die sie trägt; Outlaw-Stolz und Zerstörungslust sind verwandte Namen für eine Kränkung, die sich ein Ziel sucht.
-- [[DenkerVita/Sven Beckert]] — Dörres Landnahme ist Beckerts Kriegskapitalismus in die Gegenwart verlängert: dieselbe Aneignung des noch nicht Verwerteten, heute gerichtet auf Natur, Zeit und Zukunft statt auf Zuckerinseln. Am Schluss reiben sie sich: Beckert zieht aus der Geschichte Zuversicht, Ordnungen seien gestaltbar; Dörre hält dagegen, eine formale Demokratie ohne Wirtschaftsdemokratie bleibe unvollständig, solange das Kapital der eigentliche Souverän ist.
-- [[DenkerVita/Yanis Varoufakis]] — Beide sehen in 2008 den Wendepunkt zum autoritären Kapitalismus, aber sie verorten den Motor verschieden: Dörre in der Klassenstruktur und der aufgekündigten Konfliktpartnerschaft, Varoufakis im Konstruktionsfehler einer Währungsunion ohne Fiskalunion. Offen bleibt, ob Dörres polarisierte Klassen Folge dieses Designs sind oder seine tiefere Ursache.
-- [[DenkerVita/Clara Mattei]] — Hermann Hellers autoritärer Liberalismus, den Dörre wieder aufgreift, hat bei Mattei seine empirische Geschichte: Liberale Ökonomen und Regierungen begrüßten den Faschismus, um die Arbeiterklasse zu disziplinieren. Dörre zeigt, dass die Verbindung aus Freiheit für das Kapital und Repression der Folgen wiederkehrt, statt historische Ausnahme zu bleiben.
-- [[DenkerVita/Jana Hensel]] — Beide finden die Basis der AfD im ostdeutschen Arbeitermilieu. Hensel betont den materiellen Kern, dessen erste Abbruchkante Hartz IV war; Dörre ergänzt die emotionale Ökonomie, Menschen, die aus Bayern zurückkehren und tausend Euro weniger verdienen, nur um bei ihrer Familie zu sein. Zusammen eine mögliche Antwort darauf, wie die soziale Frage nach rechts wanderte.
-- [[DenkerVita/Wilhelm Heitmeyer|Wilhelm Heitmeyer]] — Er leitet aus Dörres Landnahme die Ökonomisierung des Sozialen ab, den ersten Treiber seiner Durchrohung. Wo Dörre mit Hermann Heller vom autoritären Liberalismus spricht, setzt Heitmeyer den autoritären Nationalradikalismus, zwei Versuche, das Autoritäre zwischen Populismus und Faschismus zu fassen.
+- [[DenkerVita/Hartmut Rosa|Hartmut Rosa]] — Mitautor und Mitstreiter im Jenaer Kolleg. Auseinander gingen sie an einem Plakat der IG Metall, „Wir wollen mehr“: Rosa habe darin die Beschleunigungsspirale gesehen, erzählt Dörre, er selbst eine wichtige Forderung für die Gewerkschaften im Osten.
+- [[DenkerVita/Tilman Reitz|Tilman Reitz]] — Kollege in Jena. Bei Dörre ist der autoritäre Liberalismus vom Faschismus noch zu unterscheiden, bei Reitz droht der Faschismus dort, wo sich der Liberalismus mit Gewalt gegen sozialistische Möglichkeiten verteidigt.
+- [[DenkerVita/Steffen Mau|Steffen Mau]] — Er übernimmt die Formel von der demobilisierten Klassengesellschaft. Dörre sucht den Schlüssel im Eigentum und im Betrieb, Mau an den Triggerpunkten quer durch die Gesellschaft.
+- [[DenkerVita/Arlie Russell Hochschild|Arlie Russell Hochschild]] — Bei ihr leiht er den Outlaw-Stolz. Sie beschreibt in Kentucky, wie Verlust als Scham verinnerlicht und dann in Schuldzuweisung verwandelt wird; Dörre betont, dass der Stolz auch nach links gehen kann.
+- [[DenkerVita/Oliver Nachtwey|Oliver Nachtwey]] und [[DenkerVita/Carolin Amlinger|Carolin Amlinger]] — Mit Nachtwey forschte er 2009 über Leiharbeit, Amlinger schrieb einen Handbuchbeitrag über seinen Landnahme-Text. Ihr „demokratischer Faschismus“ und seine „faschistische Gefahr neuen Typs“ entstehen beide innerhalb der Demokratie.
+- [[DenkerVita/Wilhelm Heitmeyer|Wilhelm Heitmeyer]] — Er greift die Landnahme auf, um die Ökonomisierung des Sozialen zu erklären. Zu dem Band über die AfD, den Heitmeyer 2025 mitherausgab, steuerte Dörre das Kapitel über Arbeiterschaft und Gewerkschaften bei.
+- [[DenkerVita/Ulrike Herrmann|Ulrike Herrmann]] — Beide sehen im ständigen Wachstum eine Gefahr. Mit ihrer geplanten Schrumpfung könne er „wenig anfangen“, sagte er 2024; ein einfaches Zurück gebe es nicht.
+- [[DenkerVita/Yanis Varoufakis|Yanis Varoufakis]] — Für beide ist die Finanzkrise von 2008 die Wende. Wo Varoufakis vom Technofeudalismus spricht, ist Dörre vorsichtiger: Neofeudalismus sei ein unscharfer Begriff, „aber er benennt etwas“, nämlich oligarchische Macht. Ob sie von Dauer ist, lässt er offen ([▶ 2:56:39](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=10599)).
+- [[DenkerVita/Clara Mattei|Clara Mattei]] — Sie zeigt an den 1920er Jahren, wie nah sich liberale Ökonomen und Faschisten in der Sparpolitik kamen. Wir lesen das als Vorgeschichte zu Hellers Begriff, den Dörre aufgreift.
+- [[DenkerVita/Ernesto Laclau|Ernesto Laclau]] — Ein Gegensatz, den wir ziehen: Dörre hält am Klasseninteresse fest, wo Laclau mit dem Marxismus bricht. Und doch erinnert ein Stolz, der erst noch besetzt werden muss, an Laclaus leere Signifikanten.
+- [[DenkerVita/Sven Beckert|Sven Beckert]] — Der Historiker beschreibt mit dem Kriegskapitalismus, wie Land und Menschen mit Gewalt angeeignet wurden. Dörres Landnahme fragt, was heute angeeignet wird; die Linie dazwischen ist unsere.
+- [[DenkerVita/Jana Hensel|Jana Hensel]] — Beide sehen im Osten einen materiellen Kern des Rechtsrucks. Hensel datiert den Bruch auf Hartz IV, Dörre hört in den Werken, wie das Wort Transformation sofort an die Deindustrialisierung nach der Wende erinnert ([▶ 56:47](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=3407)).
 
 ---
 
 ## Gedankenwelten-Notes
 
-- [[Zeitgeist/Doerre - Klassen Kapitalismus und Demokratie]]
+- [[Zeitgeist/Doerre - Klassen Kapitalismus und Demokratie|Klaus Dörre — Klassen, Kapitalismus & Demokratie]]
+
+*Als Stimme in den Panoramen:*
+
+- [[Panorama/Warum waehlen Menschen Autoritaere#Materieller Kern oder Einstellung?|Warum wählen Menschen Autoritäre? — Materieller Kern oder Einstellung?]] — der Stolz der Nicht-Gesehenen, den erst jemand besetzen muss.
+- [[Panorama/Warum waehlen Menschen Autoritaere#Warum im Osten doppelt so viel?|Warum wählen Menschen Autoritäre? — Warum im Osten doppelt so viel?]] — Südwestsachsen, wo die Heimat mehr bindet als der Betrieb.
+- [[Panorama/Wie viel Reichtum vertraegt eine Demokratie#Wem gehört was?|Wie viel Reichtum verträgt eine Demokratie? — Wem gehört was?]] — keine vollständige Demokratie ohne Demokratie in der Wirtschaft.
+- [[Panorama/Wie viel Reichtum vertraegt eine Demokratie#Wem gehören die Emissionen?|Wie viel Reichtum verträgt eine Demokratie? — Wem gehören die Emissionen?]] — Investitionen statt Konsummuster.
+- [[Panorama/Wie weit darf der Staat lenken#Wer trägt die Verantwortung, der Einzelne oder das System?|Wie weit darf der Staat lenken? — Wer trägt die Verantwortung?]] — die Investitionsentscheidungen der Reichsten.
+- [[Panorama/Wann soll der Staat Unternehmer sein#Wer soll wirtschaftliche Macht brechen?|Wann soll der Staat Unternehmer sein? — Wer soll wirtschaftliche Macht brechen?]] — Hellers autoritärer Liberalismus.
+- [[Panorama/Das Glueck des Schmieds#Macht Wohlstand satt?|Das Glück des Schmieds — Macht Wohlstand satt?]] — der Rückstand der deutschen Hersteller, erzählt an einem zerlegten E-Auto aus China.
 
 ---
 
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte
-> - Dörre sagt, Wirtschaftsdemokratie und politische Demokratie gehören zusammen — *warum haben wir die erste dann in 75 Jahren Bundesrepublik nie ernsthaft eingefordert, wenn die Idee 250 Jahre alt ist?*
-> - Wenn Konfliktpartnerschaft eine bewährte Produktivkraft war — warum hat das Kapital sie aufgegeben? Sind Eigentümerrenditen wichtiger als Wachstum, oder haben globale Arbeitsmärkte das Kräfteverhältnis so verändert, dass Konflikte einfach nicht mehr nötig sind?
-> - Outlaw-Stolz ist politisch leer und umkämpft — *was müsste die institutionalisierte Linke (Gewerkschaften, Linkspartei) tun, um ihn zu besetzen, ohne ihn zu vereinnahmen?*
-> - Dörre unterscheidet Klassen- und Klimaachse als analytisch eigenständig. Ist das richtig, oder erlaubt es beiden, gegeneinander ausgespielt zu werden — wie aktuell Energiewende gegen Arbeitsplätze?
-> - *Warum akzeptiert die "demobilisierte" Arbeiterklasse noch Tarifverträge mit Massenabbau statt zum Generalstreik aufzurufen — sind die Lohnabhängigen wirklich demobilisiert, oder ist die Strategie falsch?*
+> - Dörre sieht, dass viele Beschäftigte ihr Fachwissen einbringen wollen, aber nicht nach Entscheidungsmacht drängen. *Fehlt ihnen die Gelegenheit, oder wollen sie etwas anderes als er?*
+> - Wenn der Stolz der Übersehenen sich seine Heimat erst sucht: *Was müsste eine Gewerkschaft oder Partei bieten, damit er bleibt und nicht nur benutzt wird?*
+> - Klasse und Klima sind für ihn eigene Achsen. *Schützt diese Trennung beide davor, verwechselt zu werden, oder macht sie es leichter, sie gegeneinander auszuspielen?*
+> - Im Containerdorf genügten wenige Unsichere, um viele Sichere zu zähmen. *Wer ist in deinem Betrieb diese Gruppe, und wer spricht mit ihr?*
+
+---
+
+## Quellen
+
+- Klaus Dörre: [Über mich](https://klaus-doerre.de/ueber-mich/) (Lebenslauf) · [Publikationsliste, Universität Jena](https://www.soziologie.uni-jena.de/klaus-doerre) · Buchangaben: [Deutsche Nationalbibliothek](https://www.dnb.de)
+- Gespräche: [Jung & Naiv, Folge 793](https://www.youtube.com/watch?v=E0vTcXBKIFw) (20.11.2025), unser Transkript · [nd](https://www.nd-aktuell.de/artikel/1182975.kritische-wissenschaft-klaus-doerre-darauf-hoffe-ich-dass-etwas-im-verborgenen-waechst.html) (14.06.2024) · [AufRuhr](https://www.aufruhr-magazin.de/klimaresiliente-gesellschaft/autoindustrie-beschaeftigte-sind-mehr-als-ein-kostenfaktor/) (01.12.2026)
+- Die Fachaufsätze von 2018 bis 2026 kennen wir nur in ihren Zusammenfassungen.
+
+> [!note] Korrigiert am 25.12.2026
+> Die erste Fassung vom Mai 2026 nannte Niedersachsen als Herkunft; er stammt aus Külte in Nordhessen. Sie ließ ihn in Favelas forschen; das erinnert im Gespräch nur ein Moderator mit „glaube ich“, und wir können es nicht belegen. Und sie führte zwei Aufsätze und einen Buchvertrag als Bücher. „Nicht parteiisch“ war er auch nicht: Er ist parteilos und hat zur Wahl der Linkspartei aufgerufen.

@@ -494,11 +494,6 @@
      "aufrufe": 2
     },
     {
-     "pfad": "/DenkerVita/Christian-Bauckhage",
-     "leser": 2,
-     "aufrufe": 2
-    },
-    {
      "pfad": "/DenkerVita/Dietmar-Dath",
      "leser": 2,
      "aufrufe": 2
@@ -605,6 +600,11 @@
     },
     {
      "pfad": "/DenkerVita/Heino-Falcke",
+     "leser": 1,
+     "aufrufe": 2
+    },
+    {
+     "pfad": "/DenkerVita/Judith-Mangelsdorf",
      "leser": 1,
      "aufrufe": 2
     }
