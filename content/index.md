@@ -92,7 +92,7 @@ Die Gedankenwelten (luc)
 >
 > Über hundert Erbrechte galten im Kaiserreich, die Sowjetunion wollte das Erben abschaffen, die USA nahmen bis zu 77 Prozent. Der Historiker Jürgen Dinkel erzählt, warum das meiste in der Familie blieb.
 
-> → *21 weitere in* [[Geistesblitz]]
+> → *22 weitere in* [[Geistesblitz]]
 
 ### Kultur
 

@@ -180,6 +180,10 @@ Fromms Sein-Modus ist genau das „mühelose Sein", das bei Zhuangzi aufscheint 
 ### → [[DenkerVita/Arthur Schopenhauer|Arthur Schopenhauer]]
 Schopenhauer integrierte als erster westlicher Denker Upanishaden und Buddhismus systematisch — der lebende Beweis, dass die Grenze zwischen westlicher und östlicher Linie durchlässig ist, genau dort, wo Heraklit als Brücke zum Buddha steht.
 
+### → [[Geistesblitz/Gert Scobel — Die Illusion der Kontrolle#„Ich habe mein Ich verloren“|Gert Scobel — Die Illusion der Kontrolle]]
+
+Der sechste Satz in seinem Buch: Scobel erzählt, was im *Zhuangzi* um ihn herum steht, vom Koch mit dem scharfen Messer bis zu dem Mann, der sein Ich verloren hat.
+
 ---
 
 ## Weiterdenken

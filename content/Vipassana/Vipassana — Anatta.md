@@ -177,6 +177,10 @@ Auch bei Benjamin Andrae bleibt niemand durch die Zeit derselbe. Er lässt aber 
 
 Auch Jacques Lacan fand kein festes Ich, auf dem Weg über das Sprechen statt über den Körper. Finkelde grenzt ihn ausdrücklich vom Buddhismus ab. In der Nachbesprechung stehen beide neben einem Laborversuch, in dem Menschen eine Wahl begründen, die sie nie getroffen haben.
 
+### → [[Geistesblitz/Gert Scobel — Die Illusion der Kontrolle#„Ich habe mein Ich verloren“|Gert Scobel — Die Illusion der Kontrolle]]
+
+Scobel hält einen Unterschied fest: Buddhistische Lehrtexte argumentieren oft, dass hinter dem Ich kein Träger steckt, das *Zhuangzi* erzählt, dass es weg ist. Und die Wörter wanderten: Für die ersten Übersetzungen buddhistischer Texte lieh man sich daoistische Begriffe.
+
 ---
 
 ## Weiterdenken

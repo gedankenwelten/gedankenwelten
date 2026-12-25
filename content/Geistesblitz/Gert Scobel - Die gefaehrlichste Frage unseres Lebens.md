@@ -214,6 +214,10 @@ Hampe selbst, zwei Jahre nach *Wozu?*, im Gespräch mit Scobel. Dort ist Freihei
 
 Scobel findet die zwecklose Natur befreiend. Walther Ziegler fragt weiter: Wie soll man etwas lieben, das nichts mit uns vorhat? Spinozas Antwort steht in der *Ethik* und fehlt im Vortrag. Wer Gott liebt, kann nicht danach streben, dass Gott ihn wiederliebt.
 
+### → [[Geistesblitz/Gert Scobel — Die Illusion der Kontrolle|Gert Scobel — Die Illusion der Kontrolle]]
+
+Nach dem „Wozu?“ nimmt sich Scobel die Methode vor. Unsere Lesart: Beide Male fragt er, was übrig bleibt, wenn man das Zweckdenken ruhen lässt, und beide Male schaut er dafür auch nach Ostasien.
+
 ---
 
 ## Weiterdenken

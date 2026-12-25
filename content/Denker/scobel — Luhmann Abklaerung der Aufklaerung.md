@@ -186,3 +186,7 @@ Luhmanns Formel für produktive Aufklärung lautet deshalb: **Doppelcharakter**.
 ### → [[Zeitgeist/Anita Engels — Klimawende und kollektives Handeln|Anita Engels — Klimawende und kollektives Handeln]]
 
 Die Bielefelder Soziologin Anita Engels, die Luhmann noch erlebt hat, nimmt die Grundregel beim Wort: Wer das Scheitern der Klimawende nur erfasst, bleibt gelähmt, darum dreht sie jeden Grund des Stillstands in einen Ansatzpunkt um.
+
+### → [[Geistesblitz/Gert Scobel — Die Illusion der Kontrolle|Gert Scobel — Die Illusion der Kontrolle]]
+
+Wenige Monate später gibt Scobel auf dieselbe Not eine andere Antwort. Bei Luhmann muss Komplexität reduziert werden, damit man handeln kann. Bei Zhuangzi wird der kleiner, der handeln will.

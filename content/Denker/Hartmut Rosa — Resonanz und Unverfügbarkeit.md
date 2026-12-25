@@ -297,6 +297,10 @@ Bleisch hält Welzer Rosas *Situation und Konstellation* vor; er antwortet mit d
 
 „Ein unerzwingbares Resultat“ nennt Wald-Fuhrmann mit Schiller, was Schönheit bewirken kann. Das liegt nah an Rosas Unverfügbarkeit, auch wenn er ihn nicht nennt. Dazu kommt bei ihm der Versuch, so etwas im Konzertsaal zu messen, am Atem und am Herzschlag des Publikums.
 
+### → [[Geistesblitz/Gert Scobel — Die Illusion der Kontrolle#Zwei Antworten auf eine zu große Welt|Gert Scobel — Die Illusion der Kontrolle]]
+
+Rosa sagt, dass wir alles unter Kontrolle haben wollen und fast nichts unter Kontrolle haben. Scobel legt zwei Antworten darauf nebeneinander: Herbert Simon, der mit dem Genügenden zufrieden ist, und das daoistische Nicht-Handeln.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

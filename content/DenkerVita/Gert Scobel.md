@@ -80,6 +80,7 @@ Was ihn von vielen Wissenschaftsjournalisten unterscheidet: Er beobachtet die Pr
 
 ## Empfehlenswerte Videos & Vorträge
 
+- [Die Illusion der Kontrolle](https://www.youtube.com/watch?v=ZKYeMnAm35E) (eigener Kanal, 2026) — Zhuangzi, Herbert Simon und das Nicht-Handeln
 - [Meditation kann gefährlich sein!](https://www.youtube.com/watch?v=aFb1JkIqN6U) (eigener Kanal, 2026) — drei Wellen der Meditationsforschung, Nebenwirkungen, Jhanas und das harte Problem des Bewusstseins
 - [Warum plötzlich Millionen Bücher im Müll landen](https://www.youtube.com/watch?v=mmzGL1uniRI) (eigener Kanal, 2026) — sein Umzug, das Los der Privatbibliotheken und was vom Gedruckten bleiben soll
 - [Willkommen (zurück)](https://www.youtube.com/watch?v=nK6CS4rPIXQ) (eigener Kanal, 2025) — der Neustart des Kanals
@@ -98,6 +99,7 @@ Was ihn von vielen Wissenschaftsjournalisten unterscheidet: Er beobachtet die Pr
 4. **Das Zweckdenken hat einen blinden Fleck.** Die Frage „Wozu?“ verwandelt alles in Mittel; im Moment des Aufwachens, bevor jemand „zu Hause“ ist, zeigt sich ein Dasein ohne Zweck, und dort beginnt vielleicht Freiheit ([[Geistesblitz/Gert Scobel - Die gefaehrlichste Frage unseres Lebens|Note]]).
 5. **Jede Wissenschaft treibt Geister aus, und neue ziehen ein.** Der jüngste wohne in der Statistik der Sprachmodelle, die Muster finden, die kein Mensch sieht, und manchmal Quellen erfinden ([[Geistesblitz/Gert Scobel — Die Geister in der Maschine|Note]]).
 6. **Das Gedruckte ist ein Anker.** Je mehr synthetische Texte und Daten sich in unser Wissen mischen, desto mehr brauche es Bezugspunkte, die sich nicht mehr verändern; das seien für ihn neben anderen Menschen vor allem Bücher. Gegen KI richtet sich das nicht, er ist „klar für den Einsatz“ ([[Geistesblitz/Gert Scobel — Wohin mit den Buechern#Zwei Thesen vor dem Umzug|Note]]; mehrere Behauptungen des Essays halten nicht, → [[Geistesblitz/Gert Scobel — Wohin mit den Buechern#Faktencheck|Faktencheck]]).
+7. **Bei verwickelten Vorgängen gibt es nichts zu methodisieren.** Hinter der Suche nach immer mehr Daten und besseren Modellen stecke oft „die Illusion einer Steuerbarkeit“. Statt das Modell weiter zu verfeinern, müsse der kleiner werden, der es baut ([[Geistesblitz/Gert Scobel — Die Illusion der Kontrolle#Zwei Antworten auf eine zu große Welt|Note]]).
 
 ---
 
@@ -111,6 +113,7 @@ Parteipolitisch tritt Scobel in den Notes nicht auf. Er hat aber über Politik g
 
 - [[Edgar Morin — Das komplexe Denken]] — Scobel führt öffentlich vor, was Morin als komplexes Denken entwirft: Interdisziplinarität als Beruf, und ein Buch, das *Complexify your life* heißt.
 - [[DenkerVita/Michael Hampe|Michael Hampe]] — langjähriger Gesprächspartner, beide arbeiten am METIS-Portal der ETH; Hampes *Wozu?* trägt Scobels Essay über die gefährlichste Frage, Hampes Loopingeffekt widerspricht Scobels Gefühl, die Maschine denke.
+- [[DenkerVita/Zhuangzi|Zhuangzi]] — der Daoist, zu dem Scobel mehrfach zurückkehrt, zuletzt mit dem Koch, dem Schweigen und dem verlorenen Ich.
 - [[DenkerVita/Matthieu Ricard|Matthieu Ricard]] — Mitautor der Gamma-Studie von 2004, mit der Scobels zweite Welle der Meditationsforschung beginnt.
 
 ---
@@ -124,6 +127,7 @@ Parteipolitisch tritt Scobel in den Notes nicht auf. Er hat aber über Politik g
 - [[Geistesblitz/Gert Scobel — Die Geister in der Maschine]] — Krakauers Exorzismus der Wissenschaft, Ryles Kategorienfehler, halluzinierte Quellen und die Intelligenzkränkung
 - [[Geistesblitz/Gert Scobel — Zuckersteuer, Nudging und die Frage der Schuld]] — Zuckersteuer und Freiheitsargument, fünf Denkfehler der freien Wahl, i-frame und s-frame
 - [[Geistesblitz/Gert Scobel — Wann Unterdrueckung billiger wird als Umverteilung|Gert Scobel — Wann Unterdrückung billiger wird als Umverteilung]] — Acemoglus Modell *Automation and Repression*: Umverteilung oder Repression, der Kipppunkt, der Putsch gegen die Demokratie
+- [[Geistesblitz/Gert Scobel — Die Illusion der Kontrolle]] — Wu Wei neben Herbert Simon, der Koch mit dem scharfen Messer, und warum uns sein Können bei Klima und KI nicht hilft
 - [[Geistesblitz/Gert Scobel — Wohin mit den Buechern|Gert Scobel — Wohin mit den Büchern?]] — die Bibliothek beim Umzug, Randnotizen als Biografie, Papier gegen Bildschirm und das Buch als Anker in der KI-Flut
 - [[Denker/Immanuel Kant — Was ist Aufklärung?]] — Fake News, Experten, Zweifel: Kant hatte recht
 - [[Gedanken/Diese 6 Gedanken koennten dein Leben neu ordnen|Diese 6 Gedanken könnten dein Leben neu ordnen — Folge 1]] — Kant, Aristoteles, Sokrates, Heraklit, Erasmus, Zhuangzi

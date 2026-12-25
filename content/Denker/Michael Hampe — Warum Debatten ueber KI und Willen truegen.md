@@ -402,6 +402,10 @@ Der Hirnforscher John-Dylan Haynes suchte an zwei Knöpfen nach dem, was Hampe d
 
 Das Bild zu Hampes Relais: Ein Stein fliegt, weiß von seiner Bewegung und hält sich darum für frei. Im selben Brief sagt Spinoza, was er stattdessen Freiheit nennt, aus der Notwendigkeit der eigenen Natur zu handeln.
 
+### → [[Geistesblitz/Gert Scobel — Die Illusion der Kontrolle#Was Simon über den lebenden Ochsen wusste|Gert Scobel — Die Illusion der Kontrolle]]
+
+Der Loopingeffekt im Großen: Ein veröffentlichtes Modell verändert das Verhalten, das es beschreibt. Dass seine eigenen Formeln die Lager der Firmen geleert haben könnten, erwähnt Herbert Simon 1978 in der Nobelvorlesung selbst.
+
 ---
 
 ## Weiterdenken

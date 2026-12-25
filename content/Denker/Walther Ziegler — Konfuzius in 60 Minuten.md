@@ -262,3 +262,7 @@ Dasselbe Zeichen 道 hängt in einer Allgäuer Wohnung, Teil des Spruchs „Der 
 
 > [!note] Korrigiert am 23.11.2026
 > Hier stand dreimal, Kant habe Konfuzius „nachweislich gelesen“, das sei „historisch belegt“. Das sagt Ziegler im Vortrag; belegt ist nur, dass Kant ihn kannte (AA IX 382). Auch die Sätze, der kategorische Imperativ „baue auf“ der Goldenen Regel auf und „der Kern ist identisch“, sind korrigiert: Kant selbst nannte die Regel als Prinzip „trivial“ (AA IV 430). Gestrichen ist, Kant und Konfuzius teilten die Überzeugung, ungerechte Gesetze verdienten keinen Gehorsam; Kant lehnte ein Widerstandsrecht ab. Die Goldene Regel bei Konfuzius ist nicht die „früheste dokumentierte Fassung“, ähnliche Sprüche sind aus mehreren Kulturen überliefert. Der Imperativ steht jetzt im Wortlaut der *Kritik der praktischen Vernunft*.
+
+### → [[Geistesblitz/Gert Scobel — Die Illusion der Kontrolle#Das Nichtstun, das nichts ungetan lässt|Gert Scobel — Die Illusion der Kontrolle]]
+
+Hier streitet Konfuzius gegen das Wuwei der Daoisten. Scobel erinnert daran, dass der Begriff schon in den *Gesprächen* des Konfuzius steht: Kaiser Shun regiert, indem er ehrerbietig dasitzt, das Gesicht nach Süden.

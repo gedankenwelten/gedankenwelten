@@ -1191,6 +1191,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Shi Heng Yi|Shi Heng Yi]]** — Shaolin-Meister (bürgerlich Tien Sy Vuong), Leiter des Shaolin Temple Europe; Auflösung der Identität, Peripherie vs. Essenz, der Finger der auf den Mond zeigt, Selbstführung statt Guru; öffentlicher Bruch mit seinem früheren Abt, gegen den ermittelt wird
 
+**[[DenkerVita/Herbert Simon|Herbert Simon]]** — Sozialwissenschaftler und KI-Pionier (1916–2001, Carnegie Mellon), Turing Award 1975, Wirtschaftsnobelpreis 1978; begrenzte Rationalität und *satisficing*: Menschen suchen, bis etwas gut genug ist; die Ameise am Strand, die Armut an Aufmerksamkeit und zu frühe KI-Prognosen
+
 **[[DenkerVita/Simon Schaupp|Simon Schaupp]]** — Arbeitsforscher und Soziologe (KU Leuven); kybernetische Proletarisierung, algorithmische Arbeitssteuerung, Gewerkschaften und digitale Transformation, Ökologie und Arbeitzeitverkürzung; Autor *Technopolitik von unten*
 
 **[[DenkerVita/Philippa Sigl-Gloeckner|Philippa Sigl-Glöckner]]** — Ökonomin, Gründungsdirektorin Dezernat Zukunft (Berlin), Mitglied der Schuldenbremsen-Expertenkommission 2025/26; spürte der zufälligen Herkunft der Maastricht-Quote nach, Freiheit als Nichtbeherrschung als Ziel der Finanzpolitik, Vollbeschäftigung statt fixer Schuldenquote; Autorin *Gutes Geld* (2024)
@@ -1358,6 +1360,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## W
 
+**[[DenkerVita/Ramona Wuttig|Ramona Wuttig]]** — Soziologin (* 1991) aus Thüringen, spricht als *klasse.gesellschaft* über Klassismus (*Aller Aufstieg ist schwer*); erzählt ihren Weg aus der Armut und will daraus kein Vorbild machen lassen
+
 **[[DenkerVita/Elias Wald-Fuhrmann|Elias Wald-Fuhrmann]]** — Musikwissenschaftler, Direktor am Max-Planck-Institut für empirische Ästhetik (Frankfurt); kommt von Athanasius Kircher und misst heute im Konzertsaal; Musik wirkt nicht von allein, nötig ist ästhetische Mündigkeit
 
 **[[DenkerVita/Claus von Wagner|Claus von Wagner]]** — Kabarettist (*1977), seit 2014 Gastgeber der *Anstalt*; will Mechanismen zeigen statt Köpfe, weil Menschengemachtes sich ändern lässt
@@ -1437,6 +1441,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Katharina Zweig|Katharina Zweig]]** — Informatikerin (Algorithm Accountability Lab, RPTU Kaiserslautern-Landau), Gestalterin des Studiengangs Sozioinformatik, Enquete-Kommission KI; Sprachmodelle erzeugen „intelligible Texturen“, Texte, die nach Nachdenken aussehen; aus Reasoning im Benchmark wurde Thinking im Marketing
 
 **[[DenkerVita/Kerstin Zettl-Schabath|Kerstin Zettl-Schabath]]** — Politikwissenschaftlerin, Cyber Threat Intelligence (DCSO), vorher EuRepoC Heidelberg; untersucht, wie Autokratien und Demokratien Hacker als Stellvertreter einsetzen — *Staatliche Cyberkonflikte*
+
+**[[DenkerVita/Zhuangzi|Zhuangzi]]** — Daoistischer Denker (2. Hälfte des 4. Jahrhunderts v. Chr.) und Titel eines Buches in 33 Kapiteln; Wu Wei, der Koch mit dem scharfen Messer, der Schmetterlingstraum, die Schildkröte im Schlamm
 
 **[[DenkerVita/Zhao Tingyang|Zhao Tingyang]]** — Politischer Philosoph (CASS Peking); Tianxia-System als Weltordnung, Ontologie der Koexistenz, Verbdenken, Smart Democracy, Neo-Universalismus jenseits westfälischem Staatensystem
 

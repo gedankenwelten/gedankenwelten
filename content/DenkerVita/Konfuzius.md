@@ -95,6 +95,7 @@ Der historische Missbrauch des Konfuzianismus — als Instrument kaiserlicher He
 - [[DenkerVita/Georg Wilhelm Friedrich Hegel]] — Hegel behandelt Konfuzius in seinen Vorlesungen zur Geschichte der Philosophie, ordnet ihn aber als „moralisch-praktisch" ein — keine spekulative Philosophie.
 - **Sokrates** — Achsenzeit-Zeitgenosse: beide schreiben nichts, beide werden von Schülern überliefert. Für seine Überzeugung stirbt nur Sokrates.
 - **Buddha** — Dritter Achsenzeit-Denker: beide lehren Mitgefühl und Selbstkultivierung, aber Konfuzius' Weg führt in die Gesellschaft, Buddhas in die innere Befreiung.
+- [[DenkerVita/Zhuangzi|Zhuangzi]] — in seinem Buch tritt Konfuzius oft selbst auf, mal verspottet, mal als Lehrer daoistischer Weisheit.
 - **Laozi** — Legendärer Gegenpart: Konfuzius' aktive Ethik vs. daoistisches Wuwei (Nicht-Handeln). Der Disput spiegelt die ewige Spannung zwischen Engagement und Rückzug.
 
 ---

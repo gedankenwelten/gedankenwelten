@@ -6,6 +6,27 @@ tags:
   - links
 ---
 
+## Ramona Wuttig — Aller Aufstieg ist schwer (2026)
+
+| | |
+|---|---|
+| **Gespräch / Podcast** | [Das Kapital in der Krise](https://www.youtube.com/watch?v=6vKxniRD-G8&t=4508) (Einmischen! Politik Podcast, Jenny Günther, 18.11.2026), Teil von 1:15:08 bis 2:42:47 |
+| **Buch** | [*Aller Aufstieg ist schwer*](https://www.rowohlt.de/buch/ramona-wuttig-aller-aufstieg-ist-schwer-9783499019760), Rowohlt Polaris 2026 · [Leseprobe](https://www.book2look.com/book/9783499019760.md) |
+| **Studie** | [Falk, Kosse & Pinger, Mentoring and Schooling Decisions](https://docs.iza.org/dp13387.pdf) (eigene Grafik) |
+| **Notiz** | [[Zeitgeist/Ramona Wuttig — Aller Aufstieg ist schwer]] |
+| **DenkerVita** | [[DenkerVita/Ramona Wuttig]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Wuttig_Einmischen_Transkript.txt` (genauer im Wortlaut: `Wuttig_Einmischen_Whisper.txt`; Sprecher: `Wuttig_Einmischen_Sprecher.txt`) |
+
+## Gert Scobel — Die Illusion der Kontrolle (2026)
+
+| | |
+|---|---|
+| **Video** | [Die Illusion der Kontrolle: Warum Nicht-Handeln klüger sein kann – scobel](https://www.youtube.com/watch?v=ZKYeMnAm35E) (13.08.2026) |
+| **Primärtexte** | Zhuangzi, *Das wahre Buch vom südlichen Blütenland*, übers. von Richard Wilhelm, Jena 1912 (im Bestand) · [Herbert A. Simon, Nobelvorlesung 1978](https://www.nobelprize.org/uploads/2018/06/simon-lecture.pdf) |
+| **Notiz** | [[Geistesblitz/Gert Scobel — Die Illusion der Kontrolle]] |
+| **DenkerVita** | [[DenkerVita/Gert Scobel]] · [[DenkerVita/Zhuangzi]] · [[DenkerVita/Herbert Simon]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Scobel_Illusion_Kontrolle_Transkript.txt` |
+
 ## Jim Al-Khalili — Woher das Gehirn kommt (ARTE 2026)
 
 | | |

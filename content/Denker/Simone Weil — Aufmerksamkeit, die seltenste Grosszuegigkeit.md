@@ -441,6 +441,10 @@ Die Gesänge der Fischerfrauen und Assisi, zwei Stationen auf Weils Weg, haben b
 
 Bleischs Satz von der Stunde, die man verlangen kann, und dem Zuhören, das man nicht verlangen kann, hilft dort bei der Frage, was an einem Recht auf Verbundenheit einklagbar wäre.
 
+### → [[Geistesblitz/Gert Scobel — Die Illusion der Kontrolle#Das Nichtstun, das nichts ungetan lässt|Gert Scobel — Die Illusion der Kontrolle]]
+
+Weils *negative Anstrengung* hat, so unsere Brücke, ein chinesisches Gegenstück. Auch dort stellt sich die Frage, wie man sich anstrengt, sich nicht anzustrengen, und vom „Fasten des Herzens“ ist die Rede, das leer macht.
+
 ---
 
 ## Weiterdenken

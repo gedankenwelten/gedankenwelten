@@ -15,6 +15,9 @@ tags: [meta]
 ## Gillian Forrester
 **Status:** ✓ Vollanalyse → [[DenkerVita/Gillian Forrester]]
 
+## Ramona Wuttig
+**Status:** ✓ Vollanalyse → [[DenkerVita/Ramona Wuttig]]
+
 ## Florian Butollo
 **Status:** ✓ Vollanalyse → [[DenkerVita/Florian Butollo]]
 
@@ -2381,3 +2384,9 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Tim O'Reilly
 **Status:** ✓ Vollanalyse → [[DenkerVita/Tim OReilly]]
+
+## Zhuangzi
+**Status:** ✓ Vollanalyse → [[DenkerVita/Zhuangzi]]
+
+## Herbert Simon
+**Status:** ✓ Vollanalyse → [[DenkerVita/Herbert Simon]]
