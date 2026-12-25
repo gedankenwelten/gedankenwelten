@@ -346,6 +346,10 @@ Fromms Kleinbürger, siebzig Jahre später gemessen: Wo große Konzerne eine Bra
 
 Speit erinnert an Fromms frühe Umfrage mit Hilde Weiß: Arbeiter und Angestellte, die links dachten und bei Fragen nach Erziehung oder Frauenrechten anders antworteten. Daraus macht er eine Frage an das alternative Milieu von heute.
 
+### → [[Geistesblitz/Harald Lesch und Michel Friedman — Angst vor dem Wissen#Autorität auf Zeit|Harald Lesch und Michel Friedman — Angst vor dem Wissen]]
+
+Friedmans Autorität gilt nur, solange sie sich korrigieren lässt; verwandt mit Fromms rationaler Autorität, die den Abstand zum anderen abbauen will (unsere Brücke).
+
 ---
 
 ## Weiterdenken

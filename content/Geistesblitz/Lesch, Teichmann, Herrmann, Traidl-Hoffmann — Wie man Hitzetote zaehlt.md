@@ -307,6 +307,10 @@ Die Klimasoziologin nennt die Hitzetoten dieses Sommers als Beispiel dafür, wie
 
 Hier ist der kühle Saal nur für Sitzungen da, im Tschad ist der Gesundheitsminister nur für Menschen da und nicht für die Hunde, von denen sie die Tollwut bekommen. In beiden Notes liegt die Hilfe bereit und scheitert an einer Zuständigkeit.
 
+### → [[Geistesblitz/Harald Lesch und Michel Friedman — Angst vor dem Wissen#Der Block und der Rand|Harald Lesch und Michel Friedman — Angst vor dem Wissen]]
+
+Die Öffentlichkeit sieht den Rand, an dem gerechnet und berichtigt wird, und hält darum auch das Feste für unsicher. Dass Hitze tötet, gehört zum Block, wie viele es in einer Woche waren, zum Rand (unsere Lesart).
+
 ---
 
 ## Weiterdenken

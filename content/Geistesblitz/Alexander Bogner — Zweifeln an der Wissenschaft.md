@@ -309,6 +309,10 @@ Mai Thi Nguyen-Kim wünscht sich von der Wissenschaft Handlungsanweisungen, auch
 
 Speit geht denselben Weg von Novalis zum Querdenken und fragt, was die Politik aus der romantischen Sehnsucht macht. Seine Beispiele hängen in einem Abgeordnetenbüro und stehen im Reinhardswald.
 
+### → [[Geistesblitz/Harald Lesch und Michel Friedman — Angst vor dem Wissen#Der Block und der Rand|Harald Lesch und Michel Friedman — Angst vor dem Wissen]]
+
+Lesch erklärt das Misstrauen mit dem Blickwinkel: Die Öffentlichkeit sehe nur den Rand, an dem gestritten wird, und halte darum auch den festen Block für unsicher. Bogners Skeptiker sehen etwas anderes, die Nähe zu Macht und Geld. Die Nachbesprechung dort trägt die Umfrage von 2026 nach: 56 Prozent Vertrauen in Deutschland.
+
 ---
 
 ## Weiterdenken

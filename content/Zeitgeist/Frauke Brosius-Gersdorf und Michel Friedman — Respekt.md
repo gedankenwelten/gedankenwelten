@@ -409,6 +409,10 @@ Susanne Baer trennt den Antrag vom Urteil: Das Signal zähle, unabhängig davon,
 
 Was sie hier „Zukunftsvergessenheit der Politik“ nennt, hatte sie fünf Wochen zuvor in Dresden juristisch ausgeführt: als Frage, ob das Grundgesetz künftige Generationen auch bei Schulden und Rente schützt.
 
+### → [[Geistesblitz/Harald Lesch und Michel Friedman — Angst vor dem Wissen#Muss man sich abfinden?|Harald Lesch und Michel Friedman — Angst vor dem Wissen]]
+
+Ein halbes Jahr zuvor sagt Friedman schon: „Ich finde mich nie ab.“ Dort widerspricht er einem Physiker, der eine verlorene Abstimmung hinnehmen will.
+
 ---
 
 ## Weiterdenken

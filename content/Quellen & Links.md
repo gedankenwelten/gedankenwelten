@@ -6,6 +6,17 @@ tags:
   - links
 ---
 
+## Harald Lesch und Michel Friedman — Angst vor dem Wissen (2026)
+
+| | |
+|---|---|
+| **Gespräch** | [Angst vor dem Wissen](https://www.youtube.com/watch?v=z6_YypVyks4) (Bayerische Akademie der Wissenschaften, Schelling-Forum Würzburg, 16.06.2026) · [als Podcast](https://badw.de/mediathek/podcast/media/angst-vor-dem-wissen) |
+| **Vertrauen in die Wissenschaft** | [Wissenschaftsbarometer 2026](https://wissenschaft-im-dialog.de/documents/616/Brosch%C3%BCre_Wissenschaftsbarometer_2026.pdf) · [Tabellenband](https://wissenschaft-im-dialog.de/documents/617/Ergebnisse_Subgruppen_Wissenschaftsbarometer_2026.pdf) · [Dries u. a. 2026](https://doi.org/10.1098/rsos.251896) (Meta-Analyse) |
+| **Was Forschende vom Reden abhält** | [Wissenschaft im Dialog, DZHW und NaWik 2021](https://impactunit.de/wp-content/uploads/2021/08/Ergebnisbroschuere_Wisskomm_in_DE.pdf) · [KAPAZ 2024](https://www.hiig.de/wp-content/uploads/2024/05/Erste-Ergebnisse_Umfrage-zu-Anfeindungen-gegen-Forschende.pdf) |
+| **Notiz** | [[Geistesblitz/Harald Lesch und Michel Friedman — Angst vor dem Wissen]] |
+| **DenkerVita** | [[DenkerVita/Harald Lesch]] · [[DenkerVita/Michel Friedman]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Lesch_Friedman_Angst_vor_dem_Wissen_Whisper_Transkript.txt` (Sprecher: `Lesch_Friedman_Angst_vor_dem_Wissen_Sprecher.txt`) |
+
 ## Sebastian Conrad — Den Westen NEU DENKEN (2026)
 
 | | |

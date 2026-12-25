@@ -510,6 +510,10 @@ Auch Speit rät, Angehörige zu fragen statt sie zu widerlegen. Die Nachbesprech
 
 Ob sich so ein Mensch organisieren lässt, hat eine Studie in Bonn und Köln geprüft. Kindern aus benachteiligten Familien wurde per Los für ein Jahr ein studentischer Mentor angeboten, und 59 statt 49 von hundert wechselten danach auf eine Schulform, die zum Abitur führt. Zwei Drittel des Abstands zu den besser gestellten Kindern blieben.
 
+### → [[Geistesblitz/Harald Lesch und Michel Friedman — Angst vor dem Wissen#Marschieren statt schlendern|Harald Lesch und Michel Friedman — Angst vor dem Wissen]]
+
+Zwei Jahre später erzählt Friedman in Würzburg dieselbe Geschichte vom Pinsel und der Lehrerin. Neben ihm sitzt der Arbeitersohn Lesch, der seine Professur einen Vertrag mit der Gesellschaft nennt, wo Bude sich „alimentiert“ nennt.
+
 ---
 
 ## Weiterdenken

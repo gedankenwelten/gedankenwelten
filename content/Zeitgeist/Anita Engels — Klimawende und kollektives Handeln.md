@@ -452,6 +452,10 @@ Ulrike Herrmann und Lars Feld streiten darüber, was die Menschen mittragen wür
 
 Engels nennt die Hitzetoten des Sommers 2026, über die kaum gesprochen werde. Dort steht, woher die Zahl kommt und wie sicher sie ist.
 
+### → [[Geistesblitz/Harald Lesch und Michel Friedman — Angst vor dem Wissen#Die Kneipe und das Trotzdem|Harald Lesch und Michel Friedman — Angst vor dem Wissen]]
+
+Lesch beschreibt aus Erfahrung, was hier gemessen steht: Wer laut sagt, was er denkt, findet manchmal Verbündete, die Ähnliches dachten und sich nicht trauten.
+
 ---
 
 ## Weiterdenken

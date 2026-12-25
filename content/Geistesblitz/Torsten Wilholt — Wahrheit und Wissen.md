@@ -294,6 +294,10 @@ Wie Mitteilung und prüfbarer Beleg in der Forschungspraxis auseinanderfallen: e
 
 Bogner baut auf Wilholts Unterscheidung eine Soziologie: Skepsis ist der Motor der Wissenschaft, Skeptizismus eine Kritik ohne Informationswert für sie, und wer diesen Fehlschluss zieht, tut es meist aus Kränkung und Identität, nicht aus Logik.
 
+### → [[Geistesblitz/Harald Lesch und Michel Friedman — Angst vor dem Wissen#Autorität auf Zeit|Harald Lesch und Michel Friedman — Angst vor dem Wissen]]
+
+Friedman nennt den Zweifel fast gleichbedeutend mit der Neugier, die Moderatorin hält dagegen, dass man manches doch akzeptieren müsse. Wilholts Fehlschluss ist die Antwort, die auf dem Podium fehlte (so unsere Lesart).
+
 ---
 
 ## Weiterdenken

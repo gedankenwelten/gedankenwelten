@@ -274,6 +274,10 @@ Emcke lobt im Film, wie wenig eitel Habermas mit Kritik umging [▶ 16:17](https
 
 Derselbe Fischer, Jahre später. Im Film sagt er, Deutschland sei Teil des Westens, und das sei bis heute so geblieben. In der Note stellt er fest, dass es seine Welt sei, die gerade zugrunde gehe, und hält trotzdem an Europa fest.
 
+### → [[Geistesblitz/Harald Lesch und Michel Friedman — Angst vor dem Wissen#Die Kneipe und das Trotzdem|Harald Lesch und Michel Friedman — Angst vor dem Wissen]]
+
+Lesch schwärmt von der Kneipe, Friedman erinnert daran, wer nicht hineinkam. Es ist der Streit um den Salon, noch einmal, am Tresen (unsere Brücke).
+
 ---
 
 ## Weiterdenken

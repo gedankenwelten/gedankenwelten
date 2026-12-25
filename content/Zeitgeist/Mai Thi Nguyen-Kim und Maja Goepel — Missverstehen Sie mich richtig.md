@@ -338,6 +338,10 @@ Der Neurobiologe Jürgen Kornmeier, an dessen Institut man auch Telepathie und S
 
 Zwei Milchgetränke, zwei Wege in den Körper. Bei der grünen Erdbeermilch hat der Körper den Geschmack mit einem Medikament verknüpft. Im Beispiel der Neurowissenschaftlerin Rebecca Böhme genügte ein Satz: Wer denselben Shake als „reichhaltig“ bekam, dessen Hungerhormon fiel steiler ab. Beide ziehen eine Grenze. Heilen könne man Krebs mit Gedanken nicht, sagt Böhme; Nguyen-Kim gönnt jedem das Pendel zur Chemotherapie, solange es sie nicht ersetzt.
 
+### → [[Geistesblitz/Harald Lesch und Michel Friedman — Angst vor dem Wissen#Warum sitzen sie in der Kaffeerunde?|Harald Lesch und Michel Friedman — Angst vor dem Wissen]]
+
+Lesch wirft seinen Kollegen vor, in der Kaffeerunde zu sitzen statt auf dem Marktplatz. Die Nachbesprechung hat nachgesehen, was sie abhält: vor allem die Zeit, viel seltener schlechte Erfahrungen. Das stützt eher Nguyen-Kims Vorschlag, die Regeln zu ändern.
+
 ---
 
 ## Weiterdenken

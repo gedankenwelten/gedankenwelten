@@ -335,6 +335,10 @@ Foucault starb am 25. Juni 1984 in Paris an den Folgen von AIDS, zwei Monate nac
 
 Der Welt-AIDS-Tag ist ein Gedenktag, und Sepp erzählt, dass viele aus der Szene still beerdigt wurden. Das Panorama fragt, wessen Tote erinnert werden. Es führt die trans Aktivistin Gwendolyn Ann Smith an, die erschrak, wie schnell ein Mord „schon vergessen“ war, und die Soziologin Silvia Rivera Cusicanqui, die einem Großonkel, den ihr Familienzweig verstoßen hätte, jedes Jahr den Ehrenplatz an ihrem Allerheiligen-Altar gibt. Claudes Suche ist eine leise Fassung davon, so unsere Einordnung. Freds Familie hat ihn nicht verstoßen; sein Bruder schob ihn täglich im Rollstuhl zum Essen. Vom Grab fern blieben, wenn Sepp recht hat, seine Freunde.
 
+### → [[Geistesblitz/Harald Lesch und Michel Friedman — Angst vor dem Wissen#Wer aus Angst absagt|Harald Lesch und Michel Friedman — Angst vor dem Wissen]]
+
+Friedman sagt, er brauche in einer Demokratie keinen geschützten Raum, er brauche einen offenen. Die Tür mit dem Schieberchen erzählt, wofür es den geschützten trotzdem gab (so unsere Lesart).
+
 ---
 
 ## Weiterdenken

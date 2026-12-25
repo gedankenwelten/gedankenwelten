@@ -48,6 +48,10 @@ Die Gedankenwelten (luc)
 
 ### Geistesblitz
 
+> **26.12.** — [[Geistesblitz/Harald Lesch und Michel Friedman — Angst vor dem Wissen|Harald Lesch und Michel Friedman — Angst vor dem Wissen]]
+>
+> Die Wissenschaft steht auf einem Granitblock, und gesehen wird nur der Rand, an dem gestritten wird. Zwei Männer suchen, warum das Angst macht, und werden sich nicht überall einig.
+
 > **26.12.** — [[Geistesblitz/Jakob Zinsstag — Eine einzige Gesundheit|Eine einzige Gesundheit: Hunde impfen, um Menschen zu retten]]
 >
 > Am Tschadsee waren die Kühe geimpft und die Kinder nicht. Ein Tierarzt rechnet vor, was es kostet, wenn Mediziner und Tierärzte getrennt arbeiten.
@@ -64,11 +68,7 @@ Die Gedankenwelten (luc)
 >
 > Ein Wurm schwimmt zum Licht, eine Kröte schnappt lieber rechts, ein Schimpanse wägt eine halbe Traube ab. 600 Millionen Jahre Gehirn, und nichts davon begann als Denken.
 
-> **25.12.** — [[Geistesblitz/Lesch, Teichmann, Herrmann, Traidl-Hoffmann — Wie man Hitzetote zaehlt|Hitzetote: Wie man zählt, was auf keinem Totenschein steht]]
->
-> Rund 16.000 Hitzetote schätzt das RKI für 2026, auf Totenscheinen steht Hitze im Schnitt 21-mal im Jahr. Wie aus einer Differenz eine Zahl wird, und warum sie trägt.
-
-> → *22 weitere in* [[Geistesblitz]]
+> → *23 weitere in* [[Geistesblitz]]
 
 ### Panorama
 
@@ -80,6 +80,10 @@ Die Gedankenwelten (luc)
 >
 > Härter oder weicher? Die Forschung fragt anders: wie sicher die Folge kommt, was die Haft aus dem Bestraften macht, und was die Strafe dem schuldet, dem Unrecht geschah.
 
+> **26.12.** — [[Panorama/Forschung|Forschung]]
+>
+> Wofür ist das Labor verantwortlich, wer bezahlt es, wie weit darf man ihm glauben, und was ändert die Maschine daran? Fünf offene Fragen an die Forschung und die Stimmen, die sich an ihnen reiben.
+
 > **26.12.** — [[Panorama/Geopolitik|Geopolitik]]
 >
 > „Die Starken tun, was sie können, die Schwachen erleiden, was sie müssen“ — ein Satz von 416 v. Chr., der bis heute wie ein Naturgesetz klingt. Fünf offene Fragen dazu, ob er eins ist.
@@ -87,10 +91,6 @@ Die Gedankenwelten (luc)
 > **25.12.** — [[Panorama/Wie viel Ueberwachung vertraegt die Freiheit|Wie viel Überwachung verträgt die Freiheit?]]
 >
 > Orwells Teleschirm brauchte einen Beobachter. Die Überwachung von heute braucht nur ein Archiv, das alles verknüpft. Vier offene Fragen: ob sie wirkt, was sie mit Menschen macht, wo sie kippt, und ob ein anderer Anbieter etwas ändert.
-
-> **25.12.** — [[Panorama/Was macht Schule mit uns|Was macht Schule mit uns?]]
->
-> Ein Schemel in der Ecke, eine Empfehlung nach der vierten Klasse, eine Ziffer unter der Klassenarbeit, ein Handy in der Tasche: Fünf offene Fragen dazu, was Schule aus Kindern macht, und die Stimmen, die sich an ihnen reiben.
 
 > → *31 weitere in* [[Panorama]]
 

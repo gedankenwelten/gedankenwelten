@@ -649,6 +649,9 @@ Dasselbe Rätsel, stabile Einstellungen und eine aufgewühlte Gesellschaft, mit 
 
 El-Mafaalani erklärt mit dem Team, warum Anhänger auch bei schlechter Leistung bleiben. Biebricher schaut auf die Figur an der Spitze, bei Trump und Berlusconi: Erlöser und Verfolgter zugleich.
 
+### → [[Geistesblitz/Harald Lesch und Michel Friedman — Angst vor dem Wissen#Wovor eigentlich Angst?|Harald Lesch und Michel Friedman — Angst vor dem Wissen]]
+
+Lesch zitiert denselben Satz Luhmanns und bleibt bei der hellen Hälfte: Vertrauen reduziert Komplexität, nur fehle uns die Zeit, die Dinge zu durchdringen. Dass Misstrauen dieselbe Entlastung bietet, sagt nur El-Mafaalani.
 
 ---
 

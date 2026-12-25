@@ -49,6 +49,7 @@ Heute moderiert er den StreitClub zusammen mit Nicole Deitelhoff und ist als Phi
 ## Empfehlenswerte Videos & Vorträge
 
 - [StreitClub #17 "Europa allein zu Haus"](https://www.youtube.com/watch?v=he1g_SxnCkM) — Moderation + scharfe Interventionen zu Antisemitismus und EU-Demokratiedefizit
+- [Angst vor dem Wissen](https://www.youtube.com/watch?v=z6_YypVyks4) — mit Harald Lesch, Bayerische Akademie der Wissenschaften, Juni 2026. Grundlage unserer Note.
 - [Studio Friedman (WELT)](https://www.youtube.com/results?search_query=studio+friedman+welt) — Wöchentliches Debattenformat
 
 ---
@@ -61,6 +62,7 @@ Heute moderiert er den StreitClub zusammen mit Nicole Deitelhoff und ist als Phi
 4. **Streitkultur gehört zur Aufklärung:** Demokratischer Streit braucht eine Kultur — ohne sie kippt er in Diktatur. Brutalität und Missachtung anderer Menschen haben im demokratischen Streit keinen Platz.
 5. **Faktor Zeit:** Die Reformen der EU klingen vielversprechend, aber sie ignorieren den Faktor Zeit. Sicherheit lässt sich nicht in Jahrzehnten aufbauen, wenn die Bedrohung jetzt da ist.
 6. **Haltung hat jeder, sie darf nur nicht auswählen:** Wer einen Beruf wie den Journalismus ausübt, um die eigene Haltung allgemeingültig zu machen, betreibt für ihn Aktivismus, „egal zu welchem Thema“. Wer sie hat und trotzdem die anderen Sichtweisen zeigt, macht seine Arbeit ([▶ 98:12](https://www.youtube.com/watch?v=OtXhbCrzONY&t=5892)). *Die* Wahrheit gebe es nicht, nur Menschen, die an ihren Vorstellungen davon arbeiten; missbraucht werde dieser Gedanke am meisten von den autoritären Parteien ([▶ 91:23](https://www.youtube.com/watch?v=OtXhbCrzONY&t=5483), [▶ 93:40](https://www.youtube.com/watch?v=OtXhbCrzONY&t=5620)).
+7. **Der Zweifel ist ein anderer Name für die Neugier:** Die Wissenschaft muss den Stand der Dinge vertreten und zugeben, dass er morgen überholt sein kann. Ihre Autorität gilt nur, solange sie bereit ist, „sie temporär zu leben“ ([▶ 12:34](https://www.youtube.com/watch?v=z6_YypVyks4&t=754)). Gegen die Entwertung von Wissen gebe es eine einzige Impfung, „Bildung und Kultur“ ([▶ 1:04:26](https://www.youtube.com/watch?v=z6_YypVyks4&t=3866)).
 
 ---
 
@@ -80,6 +82,7 @@ Schwer einzuordnen: Biographisch CDU, aber in der öffentlichen Debatte position
 
 ## Gedankenwelten-Notes
 
+- [[Geistesblitz/Harald Lesch und Michel Friedman — Angst vor dem Wissen]] — mit Harald Lesch in Würzburg, am Tag nach dem Bekanntwerden der Absage aus Bayreuth (Juni 2026): Autorität auf Zeit, der offene Raum, „Früher war nichts besser“
 - [[Frauke Brosius-Gersdorf und Michel Friedman — Respekt]] — Denken ohne Geländer, Jüdisches Museum Frankfurt, 15.12.2026: eine Woche nach seinem stillen Protest im Landtag von Magdeburg über Verbotsantrag, Handschlag, Hass im Netz und das Versprechen der Verfassung; „Wir haben bewusst nicht gestört und waren dabei die größte Störung“
 - [[Maja Goepel und Jagoda Marinic — Vertrauen, utopisch|Maja Göpel und Jagoda Marinić — Vertrauen, utopisch?]] — Leuphana 2024: „Vertrauen im Misstrauen“, Vertrauen ist nicht Zutrauen, und die Lehrerin, ohne die er nicht dort säße: „Es darf kein Zufall sein“
 - [[Zeitgeist/StreitClub — Extremismus und der Schutz der Demokratie|StreitClub #19 — Extremismus und der Schutz der Demokratie]] — Co-Moderation am Abend nach der Wahl in Sachsen-Anhalt (September 2026)

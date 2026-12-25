@@ -262,7 +262,11 @@ Die Impfallianz Gavi will ärmeren Ländern den Impfstoff für Gebissene bezahle
 
 ### → [[Geistesblitz/Frank Rexroth — Die Grosse Pest 1348#Das Grab des Sanmaq|Frank Rexroth — Die Große Pest 1348]]
 
-Die andere Note zu diesem Tag. Rexroth stutzt darüber, dass kein Chronist der Pest von einem großen Rattensterben schreibt. Vielleicht gab es keines, vielleicht hat niemand hingesehen. Zinsstags Arbeit beginnt mit dem Entschluss, bei den Tieren nachzusehen, bevor die Menschen krank werden. Die frühesten Pestgräber, von denen Rexroth erzählt, liegen in Kirgistan, in dem Land, in dem Zinsstags Gruppe Menschen, Schafen und Rindern zugleich Blut abnahm.
+Auch sie gehört zu diesem Tag. Rexroth stutzt darüber, dass kein Chronist der Pest von einem großen Rattensterben schreibt. Vielleicht gab es keines, vielleicht hat niemand hingesehen. Zinsstags Arbeit beginnt mit dem Entschluss, bei den Tieren nachzusehen, bevor die Menschen krank werden. Die frühesten Pestgräber, von denen Rexroth erzählt, liegen in Kirgistan, in dem Land, in dem Zinsstags Gruppe Menschen, Schafen und Rindern zugleich Blut abnahm.
+
+### → [[Zeitgeist/Lindemann, Fay, Scheibenbogen — Existieren oder leben#Wenn Anstrengung krank macht|Existieren oder leben: Long Covid und ME/CFS]]
+
+Die dritte Note zu diesem Tag beginnt dort, wo Zinsstags Kurve aufhört. Seine Kosten steigen, sobald der Erreger beim Menschen ist. Von denen, die danach krank bleiben, spricht er nicht. In Frankfurt sitzen ihre Mütter, und die Ärztin Carmen Scheibenbogen nennt eine umstrittene Modellrechnung, nach der Long Covid und ME/CFS Deutschland 2025 rund 64 Milliarden Euro gekostet haben. Den Bogen schlagen wir.
 
 ### → [[Geistesblitz/Lesch, Teichmann, Herrmann, Traidl-Hoffmann — Wie man Hitzetote zaehlt#Der Sitzungssaal ist nur für Sitzungen|Hitzetote: Wie man zählt, was auf keinem Totenschein steht]]
 

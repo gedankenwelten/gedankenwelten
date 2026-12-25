@@ -353,6 +353,23 @@ aber das Hilfetelefon steht vorn und die Nachbarländer bekommen ihre Frauen-Num
 Nummern am 25.11.2026 an hilfetelefon.de, frauenhelpline.at und opferhilfe-schweiz.ch gelesen. Der MCP-Server erkennt
 „116 016“ im Kasten und hängt dann `HILFE_FRAUEN` an. Erste Notes: [[Christina Clemm — Gegen Frauenhass]], [[ZDF — Weil du mir gehoerst]].
 
+**Vierte Fassung: Nach einem Angriff** (seit 26.12.2026, Andreas' Ja). Erzählt der **Kern** einer Note von rechter,
+rassistischer oder antisemitischer Gewalt aus der Sicht der Angegriffenen und ihrer Angehörigen, heißt der Kasten
+**„Nach einem Angriff“**. Wer so etwas erlebt hat, braucht eher eine Beratung, die sich mit solchen Taten auskennt, als eine
+Krisennummer. Den Themensatz an die Note anpassen, den Rest wörtlich übernehmen:
+
+```markdown
+> [!hilfe] Nach einem Angriff
+> In dieser Note geht es um rechte, rassistische und antisemitische Gewalt und um das, was danach hilft. Wenn du selbst angegriffen worden bist, etwas mitangesehen hast oder jemanden begleitest, gibt es Menschen, die das kennen. Sie beraten kostenlos und vertraulich, auch wenn du keine Anzeige erstattest:
+>
+> Deutschland: [Opferberatung in deinem Bundesland](https://verband-brg.de/beratung/), auf Wunsch anonym · [0800 664 52 68](tel:+498006645268) [OFEK](https://www.ofek-beratung.de/beratung-anfragen/) bei Antisemitismus · [0800 111 0 111](tel:08001110111) TelefonSeelsorge, Tag und Nacht · [116 111](tel:116111) Nummer gegen Kummer (Mo–Sa 14–20 Uhr)
+>
+> Österreich: [0800 112 112](tel:+43800112112) [Opfer-Notruf](https://www.opfer-notruf.at/) (werktags 8–20 Uhr) · [ZARA](https://www.zara.or.at/de/beratungsstellen) bei Rassismus · Schweiz: [142](tel:142) Opferhilfe
+```
+
+Nummern am 26.12.2026 an den Seiten von VBRG, OFEK, Opfer-Notruf, ZARA und der Opferhilfe Schweiz gelesen. Der MCP-Server
+erkennt den Titel und hängt dann `HILFE_ANGRIFF` an. Erste Note: [[Heike Kleffner — An der Seite der Angegriffenen]].
+
 **Ton:** kein Alarm, keine Bevormundung, das Thema schlicht benennen. Nummern am 01.11.2026 an den Seiten
 geprüft; einmal im Jahr nachsehen. Ändern sich Nummern, auch `HILFE_NUMMERN` im MCP-Server nachziehen
 (Pi, `~/services/gedankenwelten-mcp/server.py`; er baut den Hinweis aus Themensatz + dieser Konstante). Kein `aktualisiert:`-Bump für das bloße Einsetzen.
