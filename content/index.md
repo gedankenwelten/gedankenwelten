@@ -44,7 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Digitale Souveränität ist das Recht, die Systeme zu gestalten, die uns gestalten. Lacina Koné baut dafür an Afrikas digitalem Markt und fragt Europa, ob es mitbauen will.
 
-> → *63 weitere in* [[Zeitgeist]]
+> → *64 weitere in* [[Zeitgeist]]
 
 ### Denker
 
@@ -132,13 +132,13 @@ Die Gedankenwelten (luc)
 >
 > Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
 
+> **25.12.** — [[Panorama/Was macht die KI aus unserem Denken|Was macht die KI aus unserem Denken?]]
+>
+> Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben.
+
 > **25.12.** — [[Panorama/Schoener Wohnen|Schöner Wohnen]]
 >
 > Die Zeitschrift fragt, wie man schön einrichtet. Davor steht eine andere Frage: ob man sich eine Wohnung überhaupt leisten kann — und wem die Stadt gehört, in der sie steht.
-
-> **25.12.** — [[Panorama/Wie handelt eine Demokratie|Wie handelt eine Demokratie?]]
->
-> Vom Willen zur Tat: Woran bleibt eine Demokratie hängen, wer berät und wer entscheidet, muss sie langsam sein, was kostet ein gebrochenes Versprechen, wer bewacht die Handelnden, und mit wem fängt sie nach einer Diktatur neu an? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
 
 > → *31 weitere in* [[Panorama]]
 

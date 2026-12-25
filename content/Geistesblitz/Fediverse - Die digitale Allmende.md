@@ -292,6 +292,10 @@ Varoufakis will Plattformen verpflichten, die Beiträge eines Umgezogenen weiter
 
 Drei Parteien ziehen am selben Tag von X aus, und einige mit sehr vielen Followern bleiben. Dröge und Lauterbach streiten über den Knoten, den die Nachbesprechung hier beschreibt: Er bleibt, weil die anderen da sind, und die sind da, weil Leute wie er bleiben.
 
+### → [[Zeitgeist/Tim OReilly — Wer bekommt was und warum#Die Allmende und die Bergleute|Tim O'Reilly — Wer bekommt was, und warum?]]
+
+O'Reilly erzählt vom Web als Geschenk, das Firmen abbauen wie eine Mine. Wähners Befund ergänzt ihn um die unbequeme Hälfte: Eine Allmende kippt auch, wenn niemand sie plündert.
+
 ---
 
 ## Weiterdenken

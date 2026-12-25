@@ -978,6 +978,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Arnaud Orain|Arnaud Orain]]** — Wirtschaftshistoriker & Ökonom (EHESS Paris); der Kapitalismus pendelt zwischen liberalen Phasen und einem „Kapitalismus der Endlichkeit“ aus Monopolen, militarisierten Meeren und Landnahme — seit 2010 wieder letzterer
 
+**[[DenkerVita/Tim OReilly|Tim O'Reilly]]** — Verleger, Autor und Investor (O'Reilly Media); machte „Open Source“ und „Web 2.0“ groß und fragt, warum Plattformen ihrem Umfeld mehr nehmen als geben
+
 **[[DenkerVita/Dirk Oschmann|Dirk Oschmann]]** — Literaturwissenschaftler (Leipzig), liest „den Osten“ als westdeutsche Zuschreibung und die Ost-West-Ungleichheit als materielle Frage; Gegenspieler von Kowalczuks „Freiheitsschock“
 
 **[[DenkerVita/Elinor Ostrom|Elinor Ostrom]]** — Politikwissenschaftlerin und Wirtschaftsnobelpreisträgerin 2009 (1933–2012); zeigte an Feldstudien, wie Nutzer ihre Allmenden selbst verwalten, und warnte vor jedem Patentrezept

@@ -6,6 +6,15 @@ tags:
   - links
 ---
 
+## Tim O'Reilly — Wer bekommt was, und warum? (2017)
+
+| | |
+|---|---|
+| **Gespräch / Video** | [Narrative as Destiny: Steering Markets and Innovation to Serve Society](https://www.youtube.com/watch?v=MVwt6nYE6pM) (Institute for New Economic Thinking, Dezember 2017, 21 Min., englisch) |
+| **Notiz** | [[Zeitgeist/Tim OReilly — Wer bekommt was und warum]] |
+| **DenkerVita** | [[DenkerVita/Tim OReilly]] |
+| **Transkript** | `Gedankenwelten/Transkripte/OReilly_NarrativeAsDestiny_Transkript.txt` (Sprecher: `OReilly_NarrativeAsDestiny_Sprecher.txt`) |
+
 ## Der Dara — Vita, Stand Dezember 2026
 
 | | |

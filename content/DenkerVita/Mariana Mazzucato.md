@@ -108,6 +108,7 @@ Wir ordnen Mazzucato links der Mitte ein, innerhalb des Kapitalismus: Sie will M
 
 ## Verbindungen zu anderen Denkern
 
+- **[[DenkerVita/Tim OReilly|Tim O'Reilly]]** — Mit dem Verleger und Ilan Strauss beschrieb sie 2024, wie Plattformen daran verdienen, dass sie unsere Aufmerksamkeit verteilen ([O'Reilly, Strauss & Mazzucato 2024](https://doi.org/10.1017/dap.2024.1), Theorie).
 - **[[DenkerVita/Tom Krebs|Tom Krebs]]** — Er sieht eine große Schnittmenge. Sie denke stärker über die Gestaltung von Märkten nach, er stärker darüber, wem etwas gehört, sagte er bei Jung & Naiv (→ [[Zeitgeist/Tom Krebs — Wege aus der Krise und neoliberale Maerchen|unsere Note]]).
 - **[[DenkerVita/Francesca Bria|Francesca Bria]]** — Auch sie ist in Rom geboren und Innovationsökonomin, dazu Honorarprofessorin an Mazzucatos Institut. Ihr EuroStack, eine öffentliche digitale Infrastruktur für Europa, lässt sich als Mission in Mazzucatos Sinn lesen, so unsere Einordnung.
 - **[[DenkerVita/Carsten Jung|Carsten Jung]]** — Der Ökonom will, dass der Staat über Investitionen und Einkauf mitbestimmt, wofür KI gebaut wird. Das ist nah an ihrer Idee der Missionen; die Nähe stellen wir fest.

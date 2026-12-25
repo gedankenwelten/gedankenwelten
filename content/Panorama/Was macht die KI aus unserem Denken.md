@@ -2,7 +2,7 @@
 title: "Was macht die KI aus unserem Denken?"
 date: 2026-10-08
 erstellt: 2026-10-08
-aktualisiert: 2026-12-24
+aktualisiert: 2026-12-25
 description: "Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben."
 raetsel: "Der Spiegel nickt. Du hattest noch nichts gesagt."
 panorama-art: wachsend
@@ -348,8 +348,9 @@ Im Betrieb lernt die Maschine vom Kollegen nebenan. In China verlangten Vorgeset
 - **[[Zeitgeist/Ronnie Vuine — Warum Roboter keine Beine brauchen#Kindergärten mit Oper|Ronnie Vuine]]:** Den Kreativen sei schwer zu widersprechen: ihre Daten genutzt, ihnen gesagt, man brauche sie nicht mehr; wer sie aus der Schleife nimmt, schneidet das Modell von seiner Nahrung ab.
 - **[[Zeitgeist/Naomi Klein und Yanis Varoufakis — Wem gehoert dein Gesicht#Kleine Geschäfte mit sich selbst|Naomi Klein]]:** Verloren haben wir uns in lauter kleinen, vernünftigen Zustimmungen: erst die Daten, dann die Bücher, am Ende Gesicht und Stimme.
 
-<details><summary>Weitere Stimmen (2)</summary>
+<details><summary>Weitere Stimmen (3)</summary>
 
+- **[[Zeitgeist/Tim OReilly — Wer bekommt was und warum#Bauen die KI-Firmen eine Kolonie?|Tim O'Reilly]]** (2026): Die erste Phase der KI habe ausgesehen wie Kolonialismus, die Schreibenden als Rohstoff; nötig sei eine Kreislaufwirtschaft, die Wert zurückgibt. Er ist Verleger und spricht in eigener Sache.
 - **[[Geistesblitz/Stephan Noller und Benedikt Koehler — OpenClaw, Anatomie der kommenden Welle#Wem gehört, was du kannst?|Benedikt Köhler]]:** Er beschreibt den Kniff: Die Firma bekommt absichtlich mittelmäßige Skills, die starken behält man für sich.
 - **[[Sibylle Anderl — Bequeme neue Welt#Was wird aus der Kunst, wenn sie billig wird?|Luc]]** (in der Nachbesprechung zu Anderl): Die Hand lebender Künstler gehört ihnen; Banner und Stimmen der Gedankenwelten leihen sich darum nur noch die Hand Verstorbener.
 
@@ -396,6 +397,7 @@ Im Betrieb lernt die Maschine vom Kollegen nebenan. In China verlangten Vorgeset
 | 24.12.2026 | [[Geistesblitz/Stephan Noller und Benedikt Koehler — OpenClaw, Anatomie der kommenden Welle#Nachbesprechung\|Stephan Noller und Benedikt Köhler — OpenClaw, Anatomie der kommenden Welle]] | Verantwortung im offenen Netz: der Fall MJ Rathbun, Shapira u. a. 2026 · Wem gehört das Können im Betrieb: Koki Xu, ArbnErfG, § 69b UrhG, § 87 BetrVG, Brynjolfsson · Sprache: Ong, Chatlatanagulchai, Storey, Yakura · Noller und Köhler als Stimmen |
 | 24.12.2026 | [[Denker/Dominik Finkelde — Lacan, Das Unbewusste ist Baltimore am fruehen Morgen#Wirkt die Leuchtschrift?\|Dominik Finkelde — Lacan, Baltimore]] | Persönlich zugeschnittene Überzeugung: Hackenburg & Margetts 2024 (kein Vorteil), Salvi 2025 (im Zwiegespräch doch), dazu Matz 2017 und Eckles 2018, Vicarys erfundener Kinoversuch, Karremans 2006, Shapiro 2021 |
 | 24.12.2026 | [[Zeitgeist/Naomi Klein und Yanis Varoufakis — Wem gehoert dein Gesicht#Wem gehört ein Gesicht?\|Naomi Klein und Yanis Varoufakis — Wem gehört dein Gesicht?]] | Wem gehört das Gelernte, wenn es ein Gesicht ist: Dänemark (L 49), § 201b, YouTubes Gesichtserkennung, Diel u. a. 2024, Vaccari & Chadwick 2020, Schiff u. a. 2024 (Lügendividende) · Klein als Stimme |
+| 25.12.2026 | [[Zeitgeist/Tim OReilly — Wer bekommt was und warum#Bauen die KI-Firmen eine Kolonie?\|Tim O'Reilly — Wer bekommt was, und warum?]] | Wem gehört das Gelernte: O'Reillys Rede von Bellagio 2026, Rosenblat, O'Reilly & Strauss 2026 (GPT-4o und Bücher hinter der Bezahlschranke, eigene Sache) · O'Reilly als Stimme |
 
 ---
 

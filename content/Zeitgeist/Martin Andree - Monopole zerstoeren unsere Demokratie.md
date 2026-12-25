@@ -378,6 +378,10 @@ Beide kommen unabhängig zum selben Motiv. Dittert erklärt so, warum sich Elon 
 
 Die Messung, mit der Katharina Dröge ihren Abschied von X begründet, passt zu Andrees „runterdimmen“. Der Unterschied liegt im Hebel: Sie geht und nimmt andere mit, er will den Plattformen per Gesetz die Vorrechte nehmen.
 
+### → [[Zeitgeist/Tim OReilly — Wer bekommt was und warum#Eine Niere, ein Taxi, eine Suchmaschine|Tim O'Reilly — Wer bekommt was, und warum?]]
+
+Auch O'Reilly hält den Markt für gemacht und also für änderbar. 2017 setzte er dabei auf die Einsicht der Unternehmer. Was seither geschah, spricht eher für Andrees Weg, das Gesetz, so unsere Lesart.
+
 ---
 
 ## Weiterdenken

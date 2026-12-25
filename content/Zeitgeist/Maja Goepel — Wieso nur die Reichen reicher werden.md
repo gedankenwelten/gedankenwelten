@@ -450,6 +450,10 @@ Dieselbe Schenkung, eine andere Frage. Göpel erzählt an Döpfners Aktienpaket,
 
 Das wachsende Panorama, in das die [[#Nachbesprechung|Nachbesprechung]] führt: Göpels „Jain“ steht dort bei der Frage, was eine Vermögensteuer bewirkt, ihr Verantwortungseigentum bei der Frage, wem gehört, was gemeinsam erarbeitet wird.
 
+### → [[Zeitgeist/Tim OReilly — Wer bekommt was und warum#Ist die Genossenschaft der bessere Konzern?|Tim O'Reilly — Wer bekommt was, und warum?]]
+
+O'Reilly stellt dem Aktionärswert die Genossenschaft REI gegenüber. Neun Jahre später gehört sie noch immer den Kunden, und die Beschäftigten kämpfen um einen Tarifvertrag. Wem ein Unternehmen gehört, entscheidet also nicht allein, wem es dient.
+
 ---
 
 ## Weiterdenken

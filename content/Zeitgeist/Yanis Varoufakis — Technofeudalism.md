@@ -295,6 +295,10 @@ Zwei Jahre später erlebt er seine These am eigenen Gesicht: Hunderte gefälscht
 
 Der Jenaer Soziologe widerspricht der These, ohne Varoufakis zu nennen: Es gehe weiter um lebendige Arbeit, auch bei Google. Für die KI schlägt er vor, nur den Profit zu verbieten.
 
+### → [[Zeitgeist/Tim OReilly — Wer bekommt was und warum#Eine Niere, ein Taxi, eine Suchmaschine|Tim O'Reilly — Wer bekommt was, und warum?]]
+
+Ein Verleger und Investor aus dem Silicon Valley beschrieb 2017 dieselbe Abgabe von innen, an Google. Er folgert anders: Für ihn ist es ein Markt mit schlechten Regeln, und die kann man ändern.
+
 ---
 
 ## Weiterdenken

@@ -2330,3 +2330,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Renate Aris
 **Status:** ✓ Vollanalyse → [[DenkerVita/Renate Aris]]
+
+## Tim O'Reilly
+**Status:** ✓ Vollanalyse → [[DenkerVita/Tim OReilly]]
