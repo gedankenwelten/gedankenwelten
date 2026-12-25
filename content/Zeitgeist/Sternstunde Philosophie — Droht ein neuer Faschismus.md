@@ -291,3 +291,6 @@ Benjamin Zachariah sieht zwischen Postlinker und neuer Rechter Familienähnlichk
 
 Klüver baut auf der These auf, die Skenderovic hier angreift: Die rechten Ansichten seien schon da gewesen, nur verschwiegen. Damit erklärt sie, warum eine Regierungsbeteiligung die radikale Rechte wählbarer macht.
 
+### → [[ARTE — Habermas, Philosoph und Europaeer#Er kommt aus dem Auto zurück|ARTE — Habermas, Philosoph und Europäer]]
+
+Die Szene, aus der das Wort „linker Faschismus“ stammt: Hannover 1967, Habermas kommt aus dem Auto zurück. Die Buchfassung enthält einen Vorbehalt, und in Briefen rückte er von dem Wort ab; geblieben ist das Schlagwort.

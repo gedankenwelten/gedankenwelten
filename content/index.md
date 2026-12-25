@@ -22,6 +22,54 @@ Die Gedankenwelten (luc)
 
 *Alles fließt — auch eine Gedankenwelt. Hier sammelt sich, was zuletzt entstanden ist.*
 
+### Denker
+
+> **25.12.** — [[Denker/ARTE — Habermas, Philosoph und Europaeer|ARTE — Habermas, Philosoph und Europäer]]
+>
+> Ein Junge, den die anderen auf dem Schulhof schlecht verstehen, macht aus der Verständigung eine Philosophie. Der ARTE-Film über Jürgen Habermas, und die Stimmen, die ihm fehlen.
+
+> **24.12.** — [[Denker/Dominik Finkelde — Lacan, Das Unbewusste ist Baltimore am fruehen Morgen|Dominik Finkelde — Lacan: Das Unbewusste ist Baltimore am frühen Morgen]]
+>
+> Ein Fenster, Neonlicht, Verkehr. Lacan sieht hinaus und findet draußen, was wir innen suchen. Dominik Finkelde erklärt, wie das Unbewusste auf die Straße kam.
+
+> **24.12.** — [[Denker/Walther Ziegler — Spinoza in 60 Minuten|Walther Ziegler — Spinoza in 60 Minuten]]
+>
+> Gott ist die Natur, und sie kümmert sich nicht um uns. Trotzdem sollen wir sie lieben. Walther Ziegler erklärt Spinoza und fragt, warum Einstein an dessen Gott glaubte.
+
+> **24.12.** — [[Denker/Benjamin Schramm — Das gesellschaftliche Unbewusste|Benjamin Schramm — Das gesellschaftliche Unbewusste]]
+>
+> Eine Rosenknospe im Morgenlicht, und niemand bemerkt sie. Benjamin Schramm erklärt mit Erich Fromm, wie eine Gesellschaft aussiebt, was ihre Menschen merken dürfen.
+
+> **24.12.** — [[Denker/Wendy Brown — Wenn Menschen Kapital werden|Wendy Brown — Wenn Menschen Kapital werden]]
+>
+> Eine Studentin übersetzt umsonst, für ihr Profil. Wendy Brown fragt, was einer Demokratie geschieht, wenn Bürger, Staat und Rede sich wie Kapital verhalten.
+
+> → *22 weitere in* [[Denker]]
+
+### Panorama
+
+> **25.12.** — [[Panorama/Wer bestimmt wie erinnert wird|Wer bestimmt, wie erinnert wird?]]
+>
+> Eine Gemeinde, ein Amt, eine Regierung, ein geteiltes Land: Fünf offene Fragen danach, wem ein Gedenken gehört, was Macht an der Erinnerung ändern kann, ob Erinnerung schützt, wessen Tote erinnert werden und ob die Wahrheit versöhnt.
+
+> **25.12.** — [[Panorama/Wie kann Demokratie funktionieren|Wie kann Demokratie funktionieren?]]
+>
+> Wer entscheidet — Gewählte, Geloste oder alle? Und was hält die Mehrheit in Schranken? Sieben offene Fragen zur Bauweise der Demokratie, und die Stimmen, die sich an ihnen reiben.
+
+> **24.12.** — [[Panorama/Wirkt Protest|Wirkt Protest?]]
+>
+> Wer laut wird, wird gehört, aber nicht unbedingt verstanden. Drei offene Fragen dazu, was Protest bewirkt: die Straße, die Störung und die Gewalt, mit dem Stand der Forschung und den Stimmen, die sich daran reiben.
+
+> **24.12.** — [[Panorama/Was macht Schule mit uns|Was macht Schule mit uns?]]
+>
+> Ein Schemel in der Ecke, eine Empfehlung nach der vierten Klasse, eine Ziffer unter der Klassenarbeit, ein Handy in der Tasche: Fünf offene Fragen dazu, was Schule aus Kindern macht, und die Stimmen, die sich an ihnen reiben.
+
+> **24.12.** — [[Panorama/Wie teilt man eine endliche Welt|Wie teilt man eine endliche Welt?]]
+>
+> Wer glaubt, es reiche nicht für alle, greift zu. Am Bodensee einigten sich Fischer jedes Jahr neu, beim Ozon die ganze Welt. Offene Fragen dazu, wie man teilt, was nicht mehr wächst.
+
+> → *31 weitere in* [[Panorama]]
+
 ### Zeitgeist
 
 > **24.12.** — [[Zeitgeist/Nils C. Kumkar — Polarisierung, Gefahr oder Motor|Nils C. Kumkar — Polarisierung: Gefahr oder Motor?]]
@@ -45,30 +93,6 @@ Die Gedankenwelten (luc)
 > Rund 630.000 Vereine gibt es im Land. 551 Fragen zu ein paar davon haben einen Verdacht groß gemacht, der jetzt an allen hängt. Was ist dran, und was geriet dabei alles in einen Topf?
 
 > → *48 weitere in* [[Zeitgeist]]
-
-### Denker
-
-> **24.12.** — [[Denker/Dominik Finkelde — Lacan, Das Unbewusste ist Baltimore am fruehen Morgen|Dominik Finkelde — Lacan: Das Unbewusste ist Baltimore am frühen Morgen]]
->
-> Ein Fenster, Neonlicht, Verkehr. Lacan sieht hinaus und findet draußen, was wir innen suchen. Dominik Finkelde erklärt, wie das Unbewusste auf die Straße kam.
-
-> **24.12.** — [[Denker/Walther Ziegler — Spinoza in 60 Minuten|Walther Ziegler — Spinoza in 60 Minuten]]
->
-> Gott ist die Natur, und sie kümmert sich nicht um uns. Trotzdem sollen wir sie lieben. Walther Ziegler erklärt Spinoza und fragt, warum Einstein an dessen Gott glaubte.
-
-> **24.12.** — [[Denker/Benjamin Schramm — Das gesellschaftliche Unbewusste|Benjamin Schramm — Das gesellschaftliche Unbewusste]]
->
-> Eine Rosenknospe im Morgenlicht, und niemand bemerkt sie. Benjamin Schramm erklärt mit Erich Fromm, wie eine Gesellschaft aussiebt, was ihre Menschen merken dürfen.
-
-> **24.12.** — [[Denker/Wendy Brown — Wenn Menschen Kapital werden|Wendy Brown — Wenn Menschen Kapital werden]]
->
-> Eine Studentin übersetzt umsonst, für ihr Profil. Wendy Brown fragt, was einer Demokratie geschieht, wenn Bürger, Staat und Rede sich wie Kapital verhalten.
-
-> **24.12.** — [[Denker/Hartmut Rosa — Warum uns die Energie ausgeht|Hartmut Rosa — Warum uns die Energie ausgeht]]
->
-> Eine Scheibe Wurst mehr, ein zugedrücktes Auge: Hartmut Rosa sucht die verlorene Energie nicht im Wellnessurlaub. Er findet sie dort, wo jemand noch entscheiden darf.
-
-> → *21 weitere in* [[Denker]]
 
 ### Geistesblitz
 
@@ -117,30 +141,6 @@ Die Gedankenwelten (luc)
 > In Frankfurt kochen Freiwillige aus gerettetem Gemüse für alle, die kommen, und bringen ihnen das Essen an den Tisch. Eine Reporterin hilft sieben Tage mit und lernt, wer hier wen satt macht.
 
 > → *5 weitere in* [[Kultur]]
-
-### Panorama
-
-> **24.12.** — [[Panorama/Wirkt Protest|Wirkt Protest?]]
->
-> Wer laut wird, wird gehört, aber nicht unbedingt verstanden. Drei offene Fragen dazu, was Protest bewirkt: die Straße, die Störung und die Gewalt, mit dem Stand der Forschung und den Stimmen, die sich daran reiben.
-
-> **24.12.** — [[Panorama/Was macht Schule mit uns|Was macht Schule mit uns?]]
->
-> Ein Schemel in der Ecke, eine Empfehlung nach der vierten Klasse, eine Ziffer unter der Klassenarbeit, ein Handy in der Tasche: Fünf offene Fragen dazu, was Schule aus Kindern macht, und die Stimmen, die sich an ihnen reiben.
-
-> **24.12.** — [[Panorama/Wie teilt man eine endliche Welt|Wie teilt man eine endliche Welt?]]
->
-> Wer glaubt, es reiche nicht für alle, greift zu. Am Bodensee einigten sich Fischer jedes Jahr neu, beim Ozon die ganze Welt. Offene Fragen dazu, wie man teilt, was nicht mehr wächst.
-
-> **24.12.** — [[Panorama/Wann soll der Staat Unternehmer sein|Wann soll der Staat Unternehmer sein?]]
->
-> Eigentum bindet, Wettbewerb bricht Macht, und wer entscheidet, wer führt? Fünf offene Fragen zum Staat als Eigentümer, Lenker und Teilhaber, von Ahlen 1947 bis zum Nvidia-Chef 2026.
-
-> **24.12.** — [[Panorama/Kann ein Fluss Rechte haben|Kann ein Fluss Rechte haben?]]
->
-> In Neuseeland ist ein Fluss eine Rechtsperson, in Spanien hat eine Lagune eine Steuernummer. Offene Fragen dazu, was das ändert, wer für das Wasser spricht und ob ein Verwandter Paragrafen braucht.
-
-> → *31 weitere in* [[Panorama]]
 
 ### Spuren
 

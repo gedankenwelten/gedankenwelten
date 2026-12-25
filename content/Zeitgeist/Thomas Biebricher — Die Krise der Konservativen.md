@@ -393,6 +393,9 @@ Sabine am Orde, seit Jahren mit der CDU befasst, sagt voraus, dass die AfD den P
 
 Der Vorläufer aus dem Sommer 2026. Dort sucht Biebricher den Rechtsruck bei den Unternehmern: beim Papierhändler Poujade, beim Politiker, der den Staat wie seine Firma führt, und bei Chefs, die an der Brandmauer rütteln.
 
+### → [[ARTE — Habermas, Philosoph und Europaeer#Der Streit mit Paris|ARTE — Habermas, Philosoph und Europäer]]
+
+Der Mann, der nach neun zurückrief, im Porträt. Zum Streit mit Foucault, über den Biebricher ihn damals befragte, steht dort auch das Pariser Essen, das der eine gemütlich nennt und der andere eisig.
 
 ---
 

@@ -2,7 +2,7 @@
 title: "Wer bestimmt, wie erinnert wird?"
 date: 2026-10-10
 erstellt: 2026-10-10
-aktualisiert: 2026-12-24
+aktualisiert: 2026-12-25
 description: "Eine Gemeinde, ein Amt, eine Regierung, ein geteiltes Land: Fünf offene Fragen danach, wem ein Gedenken gehört, was Macht an der Erinnerung ändern kann, ob Erinnerung schützt, wessen Tote erinnert werden und ob die Wahrheit versöhnt."
 raetsel: "Ein Kranz kostet wenig. Teuer ist, wer ihn niederlegen darf."
 panorama-art: wachsend
@@ -152,6 +152,8 @@ Für Deutschland selbst ist die Frage weniger eine nach Bürgerkriegslagern als 
 
 Eine Leerstelle anderer Art betrifft die Toten der Kolonialzeit. Den Völkermord an den Herero und Nama 1904 bis 1908 hat der Bundestag nie ausdrücklich anerkannt ([Frankfurter Rundschau](https://www.fr.de/politik/voelkermord-nachfahren-im-bundestag-deutschland-wehrt-reparationen-ab-94545146.html)); die Gemeinsame Erklärung mit Namibia von 2021, seither nachverhandelt, ist bis Dezember 2026 nicht unterzeichnet, und die Entschuldigung des Bundespräsidenten soll erst nach der Zustimmung des namibischen Parlaments folgen ([Namibian Sun, 03.12.2026](https://www.namibiansun.com/local-news/genocide-deal-enters-final-stretch-nmh022754-1-28013)). In Namibia ist der 28. Mai seit 2025 ein Feiertag. Die Gedenkstättenkonzeption des Bundes von 2025 gilt NS und SED ([Bundesregierung](https://www.bundesregierung.de/breg-de/aktuelles/bundeskabinett-beschliesst-neue-gedenkstaettenkonzeption-staatsminister-weimer-gedenkstaetten-und-erinnerungsorte-sind-zentrale-pfeiler-unseres-demokratischen-selbstverstaendnisses--2393362)); in der Anhörung wollte der Zentralrat der Juden den Kolonialismus in ein eigenes Konzept, der Historiker Michael Wildt nannte seine Auslassung ein „fatales Signal“ ([Bundestag, 17.12.2025](https://www.bundestag.de/dokumente/textarchiv/2025/kw51-pa-kultur-1129518)). Dass Erinnerungen einander anstoßen, statt sich zu verdrängen, wie Michael Rothberg es beschreibt, fanden Forschende in 124 Interviews mit Menschen aus der Erinnerungsarbeit selten; häufiger war Konkurrenz ([Arnold & Bischoff 2023](https://doi.org/10.1177/17506980231155562), qualitative Studie).
 
+Der deutsche Streit darüber hat eine Vorgeschichte. 1986 fragte der Historiker Ernst Nolte, ob die NS-Verbrechen eine Antwort auf die der Bolschewisten gewesen seien; Jürgen Habermas sah darin den Versuch, die Deutschen zu entlasten. 2021 nannte der Historiker Dirk Moses das Bestehen auf der Einzigartigkeit einen „Katechismus“, von dem man sich trennen solle ([Moses 2021](https://geschichtedergegenwart.ch/the-german-catechism/)). Habermas antwortete, vergleichen dürfe man, der Sinn des Vergleichs hänge aber vom Kontext ab ([*Philosophie Magazin* 2021](https://www.philomag.de/artikel/der-neue-historikerstreit), nur der Anfang ist frei lesbar). Rothberg hält das deutsche Gedenken für eine große Leistung, die in einer Einwanderungsgesellschaft an Grenzen stößt ([Rothberg 2022](https://doi.org/10.1177/17506980221133511), Essay).
+
 **Die Stimmen**
 
 - **[[Geistesblitz/Iason Chandrinos — Griechenland unter deutscher Besatzung#Warum der Anfang gefeiert wird und nicht das Ende|Iason Chandrinos]]:** Gefeiert wird der letzte Tag der Einigkeit, und es sei „ziemlich problematisch“, die Erinnerung eines ganzen Jahrzehnts an einem Tag zusammenzufassen.
@@ -165,7 +167,7 @@ Eine Leerstelle anderer Art betrifft die Toten der Kolonialzeit. Den Völkermord
 - **[[Stefan Creuzberger — Geschichtspolitik Deutschland und Russland#Was noch nicht angekommen ist|Stefan Creuzberger]]:** Das Bewusstsein für 27 Millionen sowjetische Tote soll auf Dauer dem für die sechs Millionen ermordeten Juden „vergleichbar“ werden; der Krieg gegen die Ukraine entbinde davon nicht.
 - **[[Georgine Kellermann — Der lange Weg zu mir selbst|Gwendolyn Ann Smith]]** (zitiert): Ein Gedenktag kann aus dem Vergessen entstehen. Drei Jahre nach dem Mord an Chanelle Pickett erinnerte sich kaum noch jemand an sie, „in so kurzer Zeit schon vergessen“; seit 1999 werden jeden 20. November die Namen der getöteten trans Menschen gelesen.
 
-<details><summary>Weitere Stimmen (7)</summary>
+<details><summary>Weitere Stimmen (8)</summary>
 
 - **[[Jens-Christian Wagner — Buchenwald und deutsche Erinnerung#Geschichtsrevisionismus Die Mechanik der Umdeutung|Sascha Schlösser]]** (zitiert): Am Tag der Befreiung Buchenwalds solle man lieber der „blutjungen“ Gefallenen von Gispersleben gedenken, die zum größten Teil der Waffen-SS angehörten.
 - **[[Jens-Christian Wagner — Buchenwald und deutsche Erinnerung#Die Entlastungserzählungen — Ost, West und der Mythos vom Befehlsnotstand|Jens-Christian Wagner]]:** Die Bundesrepublik erzählte von der „kleinen Clique“ und vom Befehlsnotstand und pflegte daneben ihren eigenen Opferdiskurs: Luftkrieg, Flucht, Vertreibung, Teilung.
@@ -175,6 +177,7 @@ Eine Leerstelle anderer Art betrifft die Toten der Kolonialzeit. Den Völkermord
 - **[[Götz Aly — Wie konnte das geschehen#Zu viel auf dem Kerbholz|Götz Aly]]:** Er zählt das erste halbe Jahr im Osten zusammen, ermordete Juden, verhungerte Kriegsgefangene, erschossene Zivilisten, „pro Tag 12.000 Nichtkombattanten“, nebeneinander statt gegeneinander.
 - **[[Irina Scherbakowa — Der lange Schatten des Stalinismus#Kruste und Schaum: die Geschichtspolitik|Irina Scherbakowa]]:** Auch Russland hat seine Lücke: Nach dem Preis des Sieges, nach Kriegsgefangenen, Zwangsarbeitern und deportierten Völkern wurde nicht gefragt.
 
+- **[[ARTE — Habermas, Philosoph und Europaeer#Wir waren das|Joschka Fischer]]** (im ARTE-Film über Habermas): „Wir waren das und wir tragen dafür die Verantwortung“; wer das relativiert, würde Deutschland einen extrem hohen Preis kosten.
 - **[[Benjamin Zachariah und Lutz Raphael — Das postkoloniale Volk#Wessen Tote werden erinnert?|Lutz Raphael]]** (über Benjamin Zachariahs Buch): Wo Zugehörigkeit am richtigen Passwort hängt, gibt es ein Opfervolk und ein Tätervolk; die Deutschen kennten das Wort. Ein Bekenntnis entscheidet, wer mitreden darf, auch im deutschen Erinnerungsstreit, so unsere Nachbesprechung.
 
 - **[[Denker/Benjamin Schramm — Das gesellschaftliche Unbewusste#Verdrängt oder nie gelernt?|Benjamin Schramm]]:** Er stieß erst als Erwachsener auf die 14 Millionen toten Zivilisten der Sowjetunion und sieht darin ein Stück gesellschaftliche Verdrängung im Sinne Erich Fromms. Ob es heute noch Verdrängung ist oder schon Nichtwissen, fragt unsere Nachbesprechung.
@@ -238,6 +241,7 @@ Beides zugleich, den Nutzen für die Gemeinschaft und die Last für die Einzelne
 | 23.12.2026 | [[Zeitgeist/Philipp Gassert — Die bipolare Nation#Wem gehört 1776?\|Philipp Gassert — Die bipolare Nation]] | Was kann eine Regierung ändern? Der erste US-Fall: Nationalparks (57 Stücke, Berufungsgericht Juli 2026), President's House in Philadelphia, Smithsonian-Bericht; 1619 Project (Harris); More in Common 2022 · neu Gassert, Clüver Ashbrook |
 | 24.12.2026 | [[Zeitgeist/Shida Bazyar und Ronen Steinke — Ist der Rechtsruck eine Entscheidung#Was macht die Karte mit einer Familie?\|Shida Bazyar und Ronen Steinke — Ist der Rechtsruck eine Entscheidung?]] | Schützt Erinnerung? Die NSDAP-Kartei am Familientisch: Anfragen beim Bundesarchiv 2026, Täter in der eigenen Familie (Rees u. a. 2021), gelungene Aufarbeitung als Entlastung (Kazarovytska u. a. 2022) |
 | 24.12.2026 | [[Denker/Benjamin Schramm — Das gesellschaftliche Unbewusste#Verdrängt oder nie gelernt?\|Benjamin Schramm — Das gesellschaftliche Unbewusste]] | Wessen Tote werden erinnert? Die sowjetischen Toten mit Fromm gelesen: Gaucks „Erinnerungsschatten“ (2015), MEMO IV 2021, und der Unterschied zwischen Verdrängen und Nichtwissen |
+| 25.12.2026 | [[ARTE — Habermas, Philosoph und Europaeer#Der Historikerstreit nach dem Historikerstreit\|ARTE — Habermas, Philosoph und Europäer]] | Wessen Tote werden erinnert? Vom Historikerstreit 1986 zum zweiten 2021 (Moses 2021, Habermas 2021, Rothberg 2022) · Stimme Fischer |
 
 ---
 

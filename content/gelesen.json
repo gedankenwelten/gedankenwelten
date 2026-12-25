@@ -209,11 +209,6 @@
    "aufrufe": 6
   },
   {
-   "pfad": "/Zeitgeist/Marcant-und-Maren-Kindheit-in-der-Neonazi-Szene",
-   "leser": 6,
-   "aufrufe": 6
-  },
-  {
    "pfad": "/DenkerVita/Dietmar-Dath",
    "leser": 5,
    "aufrufe": 7
@@ -255,6 +250,11 @@
   },
   {
    "pfad": "/Zeitgeist/Maja-Goepel-Wieso-nur-die-Reichen-reicher-werden",
+   "leser": 5,
+   "aufrufe": 5
+  },
+  {
+   "pfad": "/Zeitgeist/Marcant-und-Maren-Kindheit-in-der-Neonazi-Szene",
    "leser": 5,
    "aufrufe": 5
   },
@@ -519,6 +519,11 @@
      "aufrufe": 2
     },
     {
+     "pfad": "/DenkerVita/Petra-Gehring",
+     "leser": 2,
+     "aufrufe": 2
+    },
+    {
      "pfad": "/Geistesblitz/Mark-Benecke-und-Ines-Azrael-KI-Agenten-4,-Religioese-und-verliebte-KIs",
      "leser": 2,
      "aufrufe": 2
@@ -600,11 +605,6 @@
     },
     {
      "pfad": "/DenkerVita/Heino-Falcke",
-     "leser": 1,
-     "aufrufe": 2
-    },
-    {
-     "pfad": "/DenkerVita/Judith-Mangelsdorf",
      "leser": 1,
      "aufrufe": 2
     }
@@ -819,11 +819,6 @@
      "aufrufe": 6
     },
     {
-     "pfad": "/Zeitgeist/Marcant-und-Maren-Kindheit-in-der-Neonazi-Szene",
-     "leser": 6,
-     "aufrufe": 6
-    },
-    {
      "pfad": "/DenkerVita/Dietmar-Dath",
      "leser": 5,
      "aufrufe": 7
@@ -865,6 +860,11 @@
     },
     {
      "pfad": "/Zeitgeist/Maja-Goepel-Wieso-nur-die-Reichen-reicher-werden",
+     "leser": 5,
+     "aufrufe": 5
+    },
+    {
+     "pfad": "/Zeitgeist/Marcant-und-Maren-Kindheit-in-der-Neonazi-Szene",
      "leser": 5,
      "aufrufe": 5
     },

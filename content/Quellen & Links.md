@@ -6,6 +6,30 @@ tags:
   - links
 ---
 
+## Körber-Stiftung — Wenn Debatten nach rechts kippen (May, Hillje, Schneider, 2026)
+
+| | |
+|---|---|
+| **Podium / Video** | [Wenn Debatten nach rechts kippen](https://www.youtube.com/watch?v=-ZuoCsi7FaA) (02.06.2026, 93 Min.) |
+| **Mays Forschung** | [May 2025](https://doi.org/10.1111/pops.70005) · [May & Czymara 2024](https://doi.org/10.1111/nana.12985) · [Dissertation 2024](https://doi.org/10.20378/irb-105188) |
+| **Dazu** | [Kustov u. a. 2021](https://doi.org/10.1086/715061) · [Thesen 2025](https://doi.org/10.1177/13540688251366835) · [de Jonge 2020](https://doi.org/10.1017/gov.2020.8) · [ZDFheute zur KAS-Studie](https://www.zdfheute.de/politik/cdu-studie-bundestagswahl-afd-migration-linke-100.html) |
+| **Grafik** | eigene, Zahlen aus May 2025 |
+| **Notiz** | [[Zeitgeist/Koerber-Stiftung — Wenn Debatten nach rechts kippen]] |
+| **Viten** | [[DenkerVita/Antonia May]] · [[DenkerVita/Johannes Hillje]] · [[DenkerVita/Annika Schneider]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Koerber_DebattenRechts_Transkript.txt` |
+
+## ARTE — Habermas, Philosoph und Europäer (Christian Bettges, 2020/2022)
+
+| | |
+|---|---|
+| **Film / Video** | [Habermas — Philosoph und Europäer](https://www.youtube.com/watch?v=-LTpfcgRcg0) (52 Min., Vincent Productions für ZDF/ARTE; private Kopie vom 15.03.2026) · [Bettges über den Film](https://christianbettges.de/habermas-philosoph-und-europaeer.html) |
+| **Nachrufe** | [Nancy Fraser, LRB](https://www.lrb.co.uk/blog/2026/march/after-habermas) · [Axel Honneth, Soziopolis](https://www.soziopolis.de/juergen-habermas.html) · [Alex Demirović, nd](https://www.nd-aktuell.de/artikel/1198297.philosophie-juergen-habermas-ist-tot-ein-bundesdeutscher-weltgeist.html) · [Eva von Redecker, taz](https://taz.de/Eva-von-Redecker-ueber-Juergen-Habermas/!6161522/) |
+| **Israel und Gaza** | [Grundsätze der Solidarität](https://pzkb.de/grundsaetze-der-solidaritaet/) · [Antwort von Tooze, Moyn, Fraser u. a.](https://publicseminar.org/2023/11/a-response-to-principles-of-solidarity-a-statement/) |
+| **Forschung** | [Karpowitz u. a. 2012](https://doi.org/10.1017/s0003055412000329) · [Gerber u. a. 2016](https://doi.org/10.1017/s0007123416000144) · [Rothberg 2022](https://doi.org/10.1177/17506980221133511) |
+| **Notiz** | [[ARTE — Habermas, Philosoph und Europaeer]] |
+| **Vita** | [[DenkerVita/Juergen Habermas]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Habermas_ARTE_Philosoph_Europaeer_Transkript.txt` |
+
 ## re:publica — X, bleiben oder gehen (Katharina Dröge, Karl Lauterbach, 2026)
 
 | | |

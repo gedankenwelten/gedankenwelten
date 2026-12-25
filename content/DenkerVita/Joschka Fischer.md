@@ -124,11 +124,13 @@ Zu seiner Person gehört die Spannung zwischen Amt und Geschäft. Nach dem Amt b
 - [[DenkerVita/Kai Ambos|Kai Ambos]] — Der Völkerrechtler misst den Westen auch am Kosovo 1999, dem Krieg, den Fischer mitverantwortet.
 - [[DenkerVita/Roger de Weck|Roger de Weck]] — Der Schweizer Publizist nennt ihn seinen Freund und erzählt, Fischer singe heute das hohe Lied Adenauers. Auf der re:publica war Adenauer dann die Messlatte für Friedrich Merz.
 - [[DenkerVita/Nicole Deitelhoff|Nicole Deitelhoff]] — Mit der Konfliktforscherin sprach er im November 2026 in Frankfurt über Europa. Für sie stirbt das Völkerrecht, wenn niemand mehr den Bruch benennt; er vertraut eher der Stärke als dem Wort, so unsere Gegenüberstellung.
+- [[DenkerVita/Juergen Habermas|Jürgen Habermas]] — In dessen Seminar setzte er sich hinten rein und machte „mehr oder weniger Mäuschen“. Im Historikerstreit habe Habermas durchgesetzt, dass Deutschland in der Schuldfrage klar steht, sagt Fischer; als Außenminister habe er das erst ganz verstanden (→ [[ARTE — Habermas, Philosoph und Europaeer#Wir waren das|Wir waren das]]).
 
 ---
 
 ## Gedankenwelten-Notes
 
+- [[ARTE — Habermas, Philosoph und Europaeer|ARTE — Habermas, Philosoph und Europäer]] — als Gesprächspartner im Film: Frankfurt um 1968, Historikerstreit, die UN-Rede von 2005
 - [[Zeitgeist/Joschka Fischer — Europa und die Polykrise|Joschka Fischer — Europa und die Polykrise]]
 - [[Kai Ambos — Gaza, Sudan, Myanmar und der Genozid]] — erwähnt: Kosovo 1999 und das Auschwitz-Argument
 - [[MONITOR — Irankrieg und das Ende des Völkerrechts]] — erwähnt, derselbe Zusammenhang

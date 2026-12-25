@@ -330,6 +330,10 @@ Der Widerspruch zum Silberstreif. „Sobald wir anfangen, über Alternativlosigk
 
 Dort steht, was das Wort im Titel umfassen kann: Göpel spannt es vom Klima über die Digitalisierung bis zur Geoökonomie, Tooze erzählt, wie es überhaupt in die Politik kam. Bei Fischer schrumpft die Polykrise auf Geopolitik. Das Klima erwähnt der frühere hessische Umweltminister in 28 Minuten nicht, und gefragt wird er danach auch nicht.
 
+### → [[ARTE — Habermas, Philosoph und Europaeer#Wir waren das|ARTE — Habermas, Philosoph und Europäer]]
+
+Fischer über den Lehrer, in dessen Seminar er hinten saß, und über die schwerste Rede seines Amtes, im Januar 2005 vor den Vereinten Nationen.
+
 ---
 
 ## Weiterdenken

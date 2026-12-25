@@ -116,4 +116,5 @@ Wir ordnen Emcke einem linksliberalen Humanismus zu: Sie verteidigt den Rechtsst
 
 ## Gedankenwelten-Notes
 
+- [[ARTE — Habermas, Philosoph und Europaeer#Wo die Sprache versagt|ARTE — Habermas, Philosoph und Europäer]]: Sie erzählt, was seine Philosophie ihr in Krisenregionen half und wo sie an die Grenze kam
 - [[Carolin Emcke — Hoffnung in hoffnungslosen Zeiten]]: Streitraum an der Schaubühne Berlin (2026)

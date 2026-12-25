@@ -269,6 +269,10 @@ Der Denker, der an Lyotards Klippe nicht zerschellen will: Diagne teilt die Absa
 
 Scobels Geister-Folge zeigt das Performativitätskriterium an erfundenen Referenzen in der Medizinforschung — und endet doch mit einem Appell an die Wahrheit, den Lyotard so nicht mehr unterschreiben würde.
 
+### → [[ARTE — Habermas, Philosoph und Europaeer#Der Streit mit Paris|ARTE — Habermas, Philosoph und Europäer]]
+
+Derselbe Streit von der anderen Seite. Habermas hielt Lyotards Abschied von den großen Erzählungen für ein Ausweichen. Isabelle Aubert erklärt im Film, warum der Bruch des Krieges für Lyotard keinen Rückweg ließ.
+
 ---
 
 ## Weiterdenken

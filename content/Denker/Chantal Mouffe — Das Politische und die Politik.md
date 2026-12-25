@@ -192,6 +192,10 @@ Die Wahlen einer Oktoberwoche 2026 als Probe auf die Frage aus Abschnitt 5, was 
 
 Bogner zeigt, was geschieht, wenn Wertkonflikte als Wissenskonflikte geführt werden: Die wissenschaftlich begründete Alternativlosigkeit erzeugt Skepsis, wie bei Mouffe der Konsens den Populismus, und der Gegner wird zum „Feind der Vernunft“.
 
+### → [[ARTE — Habermas, Philosoph und Europaeer#Der Streit mit Paris|ARTE — Habermas, Philosoph und Europäer]]
+
+Der Philosoph, gegen den Mouffe anschreibt, als Mensch: einer, der den Konsens lehrte und dabei selbst streitlustig war. „Manchmal etwas fast Gewaltsames“ sieht Katia Genel in seinem Umgang mit Gegnern.
+
 ---
 
 ### → [[Angela Merkel — Trotz allem Hoffnung Europa]]
