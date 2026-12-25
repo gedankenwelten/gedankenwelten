@@ -1123,6 +1123,8 @@ tags:
 | **Notiz** | [[Innenausschuss — Reform des Nachrichtendienstrechts]] |
 | **Viten** | [[DenkerVita/Matthias Bäcker]] · [[DenkerVita/Jan-Hendrik Dietrich]] · [[DenkerVita/Franziska Goerlitz]] · [[DenkerVita/Markus Löffelmann]] · [[DenkerVita/Hans-Georg Maassen]] · [[DenkerVita/Luca Manns]] · [[DenkerVita/Ulrich Vosgerau]] · [[DenkerVita/Gunter Warg]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Innenausschuss_Nachrichtendienstrecht_WIyqWHO5mDU_Transkript.txt` |
+| **Nachtrag 25.12.2026** | [Drohnen, Spione, Aufrüstung — Wie sicher ist Deutschland?](https://www.youtube.com/watch?v=PnsouvSq3Xk) (taz-Podcast Bundestalk, 14.08.2026) · `Gedankenwelten/Transkripte/taz-Bundestalk_Drohnen-Spione-Aufruestung_PnsouvSq3Xk_Transkript.txt` |
+| **Gesetzesbeschluss** | [Bundesrats-Drucksache 694/26](https://dserver.bundestag.de/brd/2026/0694-26.pdf) |
 
 
 ## Raül Gallego Abellán / 3Cat — Wake up, Serbia! Pumpaj: The Student Uprising (Internationaler Studierendentag)
