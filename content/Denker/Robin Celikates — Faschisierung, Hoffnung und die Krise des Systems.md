@@ -402,6 +402,10 @@ Bei der Gewalt wird es eng für ihn. Omar Wasow hat für die Bürgerrechtsjahre 
 
 ## Verbindungen
 
+### → [[Zeitgeist/Maja Goepel — Wer darf auschecken#Der nette Auschecker|Maja Göpel — Wer darf auschecken?]]
+
+Hoffnungslosigkeit als Luxus derer, die nicht kämpfen müssen: Bei Hotel Matze beschreibt der Gastgeber diesen Luxus an sich selbst, so unsere Verbindung. Er gehe lieber in die Galerie als zum politischen Abend, sagt Matze Hielscher und nennt sich den „netten Auschecker“.
+
 ### → [[Denker/Martyna Linartas — Unverdiente Ungleichheit|Martyna Linartas — Unverdiente Ungleichheit]]
 
 Woher die Zahl kommt, die Celikates hier als Tatsache nimmt: Linartas hat die Erbengesellschaft zu ihrem Thema gemacht, und an ihr hängt der Streit um „über die Hälfte“ gegen „etwa ein Drittel“. Beide Notes führen ihn jetzt mit denselben Studien.

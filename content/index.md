@@ -44,7 +44,7 @@ Die Gedankenwelten (luc)
 >
 > 2021 hat Karlsruhe die Freiheit in die Zeit gestellt. Frauke Brosius-Gersdorf will den Gedanken auf Schulden und Rente anwenden. Wie weit trägt ein Satz, der für das Klima geschrieben wurde?
 
-> → *61 weitere in* [[Zeitgeist]]
+> → *62 weitere in* [[Zeitgeist]]
 
 ### Denker
 

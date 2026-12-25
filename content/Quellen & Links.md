@@ -6,6 +6,15 @@ tags:
   - links
 ---
 
+## Maja Göpel — Wer darf auschecken? (2025)
+
+| | |
+|---|---|
+| **Podcast / Video** | [Maja Göpel über Gewissenlosigkeit, konservative Politik und Vertrauen](https://www.youtube.com/watch?v=px_bauf8_AA) (Hotel Matze, 16.03.2025, 1:47 h) |
+| **Notiz** | [[Zeitgeist/Maja Goepel — Wer darf auschecken]] |
+| **DenkerVita** | [[DenkerVita/Maja Goepel]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Goepel_HotelMatze_Transkript.txt` (Sprecher: `Goepel_HotelMatze_Sprecher.txt`) |
+
 ## Frauke Brosius-Gersdorf — Generationengerechtigkeit im Grundgesetz (2026)
 
 | | |

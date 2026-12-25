@@ -2,7 +2,7 @@
 title: Maja Göpel — DenkerVita
 description: "„Wachstum hat nicht nur eine Höhe, sondern eine Richtung“: Maja Göpel fragt, wer festlegt, was in der Wirtschaft zählt, und wozu ihre Zahlen eigentlich da sind."
 date: 2026-04-21
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-25
 raetsel: "Die Zahl wuchs und wuchs. Niemand fragte, was dabei kleiner wurde."
 tags: [denker-vita, wirtschaft, kapitalismus, demokratie, philosophie, deutschland]
 ---
@@ -46,6 +46,8 @@ Am 1. September 2017 übernahm sie als Nachfolgerin von Inge Paulini das Amt der
 
 2023 gründete sie das Science-Society-Netzwerk Mission Wertvoll ([Über mich](https://www.maja-goepel.de/ueber-mich/)). Dessen Videopodcast *NEU DENKEN* führt sie seit Oktober 2025; die erste Folge, mit Achim Truger über das Wachstum, erschien am 14. Oktober 2025 ([[Zeitgeist/Maja Goepel und Achim Truger — Wachstum NEU DENKEN|Note]]). In Berlin moderiert sie die Reihe „Missverstehen Sie mich richtig!“, an der Leuphana war sie Gastgeberin der Utopie-Konferenzen 2024 (mit Jagoda Marinić) und 2026 (mit Aladin El-Mafaalani).
 
+Nach den Bestsellern kamen Einladungen in Unterhaltungsshows, die sie nach eigenen Worten alle absagte: „Aber ich will nicht die Kategorie Promi. Ich bin in der Kategorie Ideenträgerin angetreten“ ([[Zeitgeist/Maja Goepel — Wer darf auschecken#Die Kategorie Promi|Note]], ▶ 34:55).
+
 Sie ist Mitglied im Club of Rome, im World Future Council und in der Balaton Group und saß im Bioökonomierat der Bundesregierung. Auszeichnungen laut Lebenslauf: Adam-Smith-Preis (2019), ZEIT-WISSEN-Preis „Mut zur Nachhaltigkeit“ und B.A.U.M.-Umwelt- und Nachhaltigkeitspreis (2020), Erich-Fromm-Preis, WeQ Award, Theodor-Heuss-Preis und die Science-Communication-Medaille des Max-Planck-Instituts Göttingen (2021), Ehrenpreis des Deutschen Nachhaltigkeitspreises und myself Award (2025), Carlo-Schmid-Preis (2026).
 
 ---
@@ -81,6 +83,7 @@ Sie ist Mitglied im Club of Rome, im World Future Council und in der Balaton Gro
 - [Fortschritt NEU DENKEN mit Andreas Reckwitz](https://www.youtube.com/watch?v=bItN82KYMgo) (2026) — Fortschritt und Verlust, mit zwei harten Widersprüchen von ihr
 - [Gesellschaft NEU DENKEN mit Alena Buyx](https://www.youtube.com/watch?v=CCEMuEfUdSU) — Zusammenhalt und die Bruchstellen der westlichen Zivilisation
 - [Wieso nur die Reichen reicher werden](https://www.youtube.com/watch?v=58lkRWMq2Zo) (mit Zsolt Wilhelm, DER STANDARD *Thema des Tages*, Dezember 2026) — Geld als Beziehung, Finanzialisierung, gekaufte Demokratie und ein „Jain“ zur Reichensteuer
+- [Über Gewissenlosigkeit, konservative Politik und Vertrauen](https://www.youtube.com/watch?v=px_bauf8_AA) (bei Matze Hielscher, *Hotel Matze*, März 2025) — Ein- und Auschecken, Wahrhaftigkeit nach der Wahl und ein Abend im Moshpit
 - [Verhärten. Überall. Und nun?](https://www.youtube.com/watch?v=SA2L0tiWyig) (mit Barbara Bleisch, Aladin El-Mafaalani und Wolfgang M. Schmitt, Leuphana 2026) — Großzügigkeit, Backlash und Irreversibilität
 
 ---
@@ -94,6 +97,7 @@ Sie ist Mitglied im Club of Rome, im World Future Council und in der Balaton Gro
 5. **Agency gegen Ohnmacht.** Mit einem Auto, das bidirektional lädt, einem eigenen Speicher oder einer kommunalen Versorgung werden Menschen zu Hause Teil einer vernetzten Energie-Infrastruktur; das „könnte sowas wie Agency freisetzen in einem Moment, wo sich viele Menschen sehr ohnmächtig fühlen“ ([[Zeitgeist/Maja Goepel — Mut zur Zukunft#Agency gegen Ohnmacht|Note]], ▶ 20:41). Mut bindet sie nicht an die Zuversicht, dass es gut ausgeht, sondern mit Havel und Solnit daran, das Richtige zu tun; mutig sei heute, „stumpf ehrlich hinzugucken“ ([[Zeitgeist/Maja Goepel — Mut zur Zukunft#Mut, ehrlich hinzusehen|Note]], ▶ 32:33).
 6. **Was sich nicht zurückdrehen lässt, verdient Verbindlichkeit.** Auf die Frage, ob man es aushielte, wenn die Gegenseite gewinnt, antwortet sie mit Risikohierarchien: Finanzsysteme hatten wir viele, eine stabile Atmosphäre nur eine ([[Zeitgeist/Goepel, Bleisch, El-Mafaalani, Schmitt — Verhaerten ueberall, und nun#Halten wir das aus, wenn die Gegenseite gewinnt?|Note]], ▶ 28:12). Degrowth-Forschung heißt für sie nicht, den Kuchen schrumpfen zu lassen, sondern von den planetaren Grenzen her zu rechnen; Lebensqualität könne dabei wachsen ([[Zeitgeist/Goepel, Bleisch, El-Mafaalani, Schmitt — Verhaerten ueberall, und nun#Der Tisch, der Kuchen und wer davon redet|Note]]).
 7. **Geld ist eine Beziehung.** Das Finanzsystem ist für sie „eine soziale Technologie“, die Menschen erfunden haben und die auf Vertrauen und Vertrag beruht; *„Geld ist kein Ding, sondern Geld ist eine Beziehung“* ([[Zeitgeist/Maja Goepel — Wieso nur die Reichen reicher werden#Geld ist eine Beziehung|Note]], ▶ 12:56). Darum findet sie es eine „Arroganz“, dass Finanzmärkte, die ohne staatliche Garantien nicht bestünden, den Staaten sagen, was sie dürfen. Eine Reichensteuer würde die Dynamik nach ihren Worten nur abfedern; die Wurzel liege im Ziel des Finanzsystems und darin, dass Finanzgewinne günstiger besteuert werden als Arbeit ([[Zeitgeist/Maja Goepel — Wieso nur die Reichen reicher werden#Hebelpunkte Warum die Reichensteuer nur abfedert|Note]], ▶ 56:55).
+8. **Einchecken statt auschecken.** Das Bild stammt aus ihrem Buch *Werte*. „Also die, die können, checken aus“, sagt sie bei Matze Hielscher und meint Vermögen, die in Dubai oder Neuseeland liegen, ebenso wie Menschen, die sich allzu selbstverständlich krankmelden und ihr Team hängen lassen ([[Zeitgeist/Maja Goepel — Wer darf auschecken#Zwei Türen nach draußen|Note]], ▶ 1:13:08). Dagegen setzt sie ein Versprechen: Es lohnt sich, für etwas anzutreten, und alle machen mit. Eine Pause müsse trotzdem erlaubt sein, denn der Kraftakt habe kein Ende mehr ([[Zeitgeist/Maja Goepel — Wer darf auschecken#Ein Kraftakt ohne Ende|Note]], ▶ 1:25:20).
 
 ---
 
@@ -125,6 +129,7 @@ Parteipolitisch tritt sie in den Notes nicht auf. Wir ordnen sie der sozial-öko
 
 **Im Gespräch bei anderen:**
 
+- [[Zeitgeist/Maja Goepel — Wer darf auschecken|Maja Göpel — Wer darf auschecken?]] — bei Matze Hielscher im *Hotel Matze*, März 2025: wer sich herausnimmt und wer es sich leisten kann, der Bruch des Wortes nach der Wahl, und wie man auftankt, ohne zu verschwinden
 - [[Zeitgeist/Maja Goepel — Wieso nur die Reichen reicher werden|Maja Göpel — Wieso nur die Reichen reicher werden]] — bei Zsolt Wilhelm im *Standard*: Geld als Beziehung, Finanzialisierung und Asset Inflation, Superreiche und gekaufte Demokratie, Meadows' Hebelpunkte und ein „Jain“ zur Reichensteuer
 
 **Als Gastgeberin von NEU DENKEN:**

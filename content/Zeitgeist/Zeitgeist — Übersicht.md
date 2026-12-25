@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*476 Notes — automatisch generiert · nach Thema sortiert*
+*477 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -187,6 +187,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Levit, Hassoun, Volkmann — Reden wir noch oder canceln wir schon|Levit, Hassoun, Volkmann — Reden wir noch oder canceln wir schon?]] — Eine Palästinenserin, ein jüdischer Pianist und ein CDU-Abgeordneter reden über das Canceln, und mitten im Gespräch zeigt sich, wie schnell man selbst übereinander statt miteinander spricht.
 - [[Zeitgeist/Maja Goepel und Jagoda Marinic — Vertrauen, utopisch|Maja Göpel und Jagoda Marinić — Vertrauen, utopisch?]] — Vertrauen heißt, die Hand zu reichen, ohne zu wissen, ob man über den Tisch gezogen wird. Drei Runden fragen, woher es kommt, wer es verspielt und was die Angst daraus macht.
 - [[Zeitgeist/Maja Goepel — Mut zur Zukunft|Maja Göpel — Mut zur Zukunft]] — Kipppunkte entscheiden sich, solange offen ist, wohin es kippt. Maja Göpel liest den Kampf gegen „woke“ als Wunsch, wieder blind zu schalten, und nennt es mutig, ehrlich hinzusehen.
+- [[Zeitgeist/Maja Goepel — Wer darf auschecken|Maja Göpel — Wer darf auschecken?]] — Die einen parken ihr Vermögen in Dubai, andere lassen ihr Team hängen, und der Nette geht lieber in die Galerie. Maja Göpel fragt, was vom Versprechen bleibt, dass alle mitmachen.
 - [[Zeitgeist/Maja Goepel — Wieso nur die Reichen reicher werden|Maja Göpel — Wieso nur die Reichen reicher werden]] — Geld ist eine Beziehung, die wir selbst gestiftet haben. Maja Göpel fragt, wie aus der Erfindung, die der Wirtschaft dienen sollte, ein Herr wurde, der den Staaten sagt, was sie dürfen.
 - [[Zeitgeist/Maja Goepel, Astrid Deilmann und Siri Hummel — Zivilgesellschaft NEU DENKEN|Maja Göpel, Astrid Deilmann und Siri Hummel — Zivilgesellschaft NEU DENKEN]] — Rund 630.000 Vereine gibt es im Land. 551 Fragen zu ein paar davon haben einen Verdacht groß gemacht, der jetzt an allen hängt. Was ist dran, und was geriet dabei alles in einen Topf?
 - [[Zeitgeist/Inon und Abu Sarah - The Future is Peace|Maoz Inon & Aziz Abu Sarah — The Future is Peace]] — Einer verlor die Eltern am 7. Oktober, der andere den Bruder in israelischer Haft — und beide sagen: Die Naiven seid ihr, die an den Krieg glauben. Frieden ist eine Handlung.

@@ -398,6 +398,10 @@ Ob Kapital überhaupt besteuert werden soll, ist auch in der Theorie offen. Das 
 
 ## Verbindungen
 
+### → [[Zeitgeist/Maja Goepel — Wer darf auschecken#Zwei Türen nach draußen|Maja Göpel — Wer darf auschecken?]]
+
+Das Bild vom Auschecken hat sie im März 2025 ausführlich erzählt. Dort stehen neben den Vermögen in Dubai auch die, die sich allzu selbstverständlich krankmelden, und die Netten, die nur ihre Ruhe wollen.
+
 ### → [[Denker/Ulrike Herrmann — Technisch moeglich oekonomisch unbezahlbar|Ulrike Herrmann — Technisch möglich, ökonomisch unbezahlbar]]
 
 Fünf Monate vor Göpel saß Herrmann im selben Format, und Wilhelm bringt ihre Schrumpfthese in dieses Gespräch mit. Beide trennen, was im Alltag als eins gilt: Herrmann Markt, Geld und Kapital, Göpel Kapitalismus und Marktwirtschaft; beide ziehen das *Gilded Age* heran, Göpel als Vergleich für die heutige Verteilung, Herrmann für die Tech-Milliardäre, und Herrmann sagt voraus, man werde sie zerschlagen wie Rockefellers Ölkonzern. Am Ausgang reiben sie sich. Herrmanns letzte Hoffnung ist, dass die Reichen an Kinder und Enkel denken; Göpels Wall-Street-Kürzel „I'll be gone“ beschreibt Leute, die gar nicht vorhaben zu bleiben (so unsere Gegenüberstellung, Göpel bezieht es nicht auf Herrmann). Und weil Herrmann das Problem bei der Produktion statt beim Konsum sieht, ist der Streit um das Wort Verzicht kleiner, als er klingt.

@@ -237,6 +237,10 @@ Entschieden ist der Streit damit nicht. Hielscher hat am Garten immer wieder nac
 
 ## Verbindungen
 
+### → [[Zeitgeist/Maja Goepel — Wer darf auschecken#Im Moshpit|Maja Göpel — Wer darf auschecken?]]
+
+Am selben Mikrofon sagt Maja Göpel, man müsse zwischendurch auftanken, und erzählt von einem Konzert, auf dem alle springen. Das Wort gehört zum Speicher-Modell, das Rosa verwirft, das Beispiel zu seinem „Dazwischen“.
+
 ### → [[Geistesblitz/Giulia Enders — Koerper als Verbuendeter#Langsamkeit|Giulia Enders — Körper als Verbündeter]]
 
 Bei demselben Gastgeber erzählt die Ärztin von zwei Monaten in einem japanischen Krankenhaus. Sie arbeitete manchmal zehn Stunden und kam abends unerschöpft nach Hause, und sie erklärt es sich mit weniger Reibung zwischen den Menschen. Das ist fast das Gegenstück zu Rosa, bei dem die Kraft aus der Begegnung kommt, die man auch vermasseln kann. Vielleicht meinen beide dasselbe von zwei Seiten: Den einen erschöpft die Reibung, die nichts bewirkt, den anderen die Glätte, in der nichts mehr zu entscheiden ist.

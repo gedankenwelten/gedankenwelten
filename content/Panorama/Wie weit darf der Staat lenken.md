@@ -2,7 +2,7 @@
 title: "Wie weit darf der Staat lenken?"
 date: 2026-11-07
 erstellt: 2026-11-07
-aktualisiert: 2026-12-23
+aktualisiert: 2026-12-25
 description: "Jedes Regal ist schon gestaltet, fragt sich nur, von wem. Vier offene Fragen: Wo endet der Schubs, wer trägt die Verantwortung, was trägt die Mehrheit mit, und wen soll der Staat vor wem schützen?"
 raetsel: "Der Weg war frei. Nur das Gefälle hatte jemand gebaut."
 panorama-art: wachsend
@@ -117,6 +117,8 @@ Das Dilemma dahinter benennt ein systematisches Review über 200 Studien: Am mei
 
 Beim Klima kommt etwas hinzu: Die Mehrheit weiß nichts von sich. Weltweit wären 69 Prozent bereit, ein Prozent ihres Einkommens für den Klimaschutz abzugeben, geschätzt werden 43 ([Andre u. a. 2024](https://doi.org/10.1038/s41558-024-01925-3), Befragung in 125 Ländern). In Deutschland befürworten 59 Prozent Windräder im eigenen Wohnumfeld, vermutet wird ein Drittel ([Ariadne 2023](https://www.kopernikus-projekte.de/aktuelles/news/ariadne_nachhaltigkeitsbarometer2023)). Wer sich allein glaubt, schweigt eher ([Geiger & Swim 2016](https://doi.org/10.1016/j.jenvp.2016.05.002), Experimente). Wird es konkret und teuer, kippt eher das Vertrauen als die Zustimmung zum Ziel: Wer 2023 vom Heizungsgesetz hohe Kosten erwartete, wollte danach weniger zahlen und traute der Regierung weniger ([Kramer, Konc & Steckel 2026](https://doi.org/10.33774/apsa-2026-gpqmg), Preprint). Die Schweiz lehnte 2021 ein CO₂-Gesetz mit Abgaben ab und nahm 2023 dasselbe Ziel mit Förderung statt Abgaben an.
 
+Dass sich Menschen am Verhalten der anderen ausrichten, zeigt ein Versuch aus Göteborg. Dort durfte 1988 die Hälfte der Beschäftigten länger ohne Attest fehlen; wer viele solcher Kollegen hatte, fehlte bald selbst öfter, obwohl für ihn die alte Regel galt ([Hesselius, Johansson & Nilsson 2009](https://doi.org/10.1162/jeea.2009.7.2-3.583), Feldexperiment).
+
 Für die deutsche Zuckerabgabe hängt die Mehrheit an der Frage. Forsa fand im August 2026 55 Prozent für eine „Sonderabgabe auf zuckerhaltige Getränke“, unter Unionsanhängern 76 Prozent, bei den Grünen 87 ([n-tv, 01.09.2026](https://www.n-tv.de/politik/Mehrheit-der-Deutschen-fuer-Zuckersteuer-besonders-hohe-Zustimmung-bei-Gruenen-id31253572.html)). YouGov fand im selben Monat, mit Mehrfachantworten, 43 Prozent dafür und 44 Prozent, die grundsätzlich keine neue Steuer wollen ([Thieme, 28.08.2026](https://praxis.thieme.de/news/zuckersteuer-softdrinks-umfrage-deutschland-gespalten/)). Ein halbes Jahr zuvor hatte der CDU-Parteitag eine Herstellerabgabe abgelehnt.
 
 Für Fleisch liegt ein ausgearbeiteter Vorschlag bereit: Die Borchert-Kommission empfahl 2020 eine Tierwohlabgabe von 40 Cent je Kilo, sozial abgefedert, und löste sich 2023 auf, weil die Finanzierung ausblieb. In einem Abstimmungsexperiment fand nur die niedrigste getestete Steuerstufe eine Mehrheit, und Tierwohl überzeugte als Begründung eher als Klimaschutz ([Perino & Schwickert 2023](https://doi.org/10.1038/s43016-023-00696-y), Experiment; → [[Zeitgeist/MONITOR — Fleischindustrie Menschen als Ware#Was kostet billiges Fleisch?|MONITOR — Fleischindustrie]]).
@@ -125,6 +127,7 @@ Für Fleisch liegt ein ausgearbeiteter Vorschlag bereit: Die Borchert-Kommission
 
 - **[[Zeitgeist/Philipp Blom — Die strauchelnde Welt#Gewöhnen sich Menschen an das Verordnete?|Philipp Blom]]:** Erst das Geschrei, dann die Gewöhnung, dann will niemand zurück; die Nachbesprechung dort zeigt, unter welchen Bedingungen das gilt.
 - **[[Zeitgeist/Maja Goepel und Achim Truger — Wachstum NEU DENKEN#Planvoll, gemeinsam, schrittweise|Maja Göpel]]:** Etwa siebzig Prozent tun mehr, wenn sie wissen, dass die anderen mitmachen, und hören auf, sobald sich einige freikaufen.
+- **[[Zeitgeist/Maja Goepel — Wer darf auschecken#Zwei Türen nach draußen|Maja Göpel]]** (bei Matze Hielscher): Das Versprechen heiße „es machen auch alle mit“; es zerbreche an denen, die ihr Vermögen in Sicherheit bringen, und an denen, die ihr Team hängen lassen. Wie viele das wirklich tun, ist offen.
 - **[[Annette Kehnel — Vom Mittelalter für die Zukunft lernen#Völlerei und der gemeinsame Rhythmus|Annette Kehnel]]:** Bis zur Reformation hatte Europa in manchen Gegenden bis zu 130 fleischlose Tage im Jahr, und im Kollektiv fällt der Verzicht leichter; wer Veggie-Days fürchtet, verstoße gegen keine alte europäische Tradition.
 - **[[Zeitgeist/Maja Goepel und Achim Truger — Wachstum NEU DENKEN#Planvoll, gemeinsam, schrittweise|Achim Truger]]:** Das Heizungsgesetz scheiterte, weil die soziale Komponente fehlte; es muss im Erleben gerecht zugehen.
 - **[[Zeitgeist/Andreas Loeschel — Strom NEU DENKEN#Co-Benefits und die laute Minderheit — Akzeptanz neu gedacht|Andreas Löschel]]:** Die Mehrheit ist dafür und hält die anderen für dagegen; es bremst die laute Minderheit, nicht der Zweifel.
@@ -187,6 +190,7 @@ Saubere Luft ist der Fall, in dem ein Schutz alle meint und doch nicht alle glei
 | 02.12.2026 | [[Zeitgeist/MONITOR — Fleischindustrie Menschen als Ware#Hat das Gesetz von 2021 gewirkt?\|MONITOR — Fleischindustrie Menschen als Ware]] | Wer trägt die Verantwortung? Das Werkvertragsverbot von 2021 und wohin die Verantwortung wanderte (BMAS 2024, Erol & Schulten 2025, BVerfG 2026, Gottlieb 2026) |
 | 02.12.2026 | [[Zeitgeist/MONITOR — Fleischindustrie Menschen als Ware#Was kostet billiges Fleisch?\|MONITOR — Fleischindustrie Menschen als Ware]] | Wo endet der Schubs? und Was trägt die Mehrheit mit? Zahlungsbereitschaft gegen Kauf (Clark 2017, Schmidt & Bijmolt 2019), Borchert-Abgabe, Perino & Schwickert 2023, Verteilung (Roosen 2022) |
 | 23.12.2026 | [[Zeitgeist/ARTE — Im Sog der Sucht-Maschine#Wer haftet für die betrügerische Anzeige?\|ARTE — Im Sog der Sucht-Maschine]] | Wer trägt die Verantwortung? Prüfpflicht für Werbekunden in Taiwan und wohin die Anzeigen auswichen, die neue EU-Haftung der Plattformen gegenüber den Banken |
+| 25.12.2026 | [[Zeitgeist/Maja Goepel — Wer darf auschecken#Checken wirklich alle aus?\|Maja Göpel — Wer darf auschecken?]] | Was trägt die Mehrheit mit? Krankenstand zwischen Statistik, Infekten und Verhalten (Destatis, DAK 2025, DIW 2026), Fehlen steckt an (Hesselius 2009) |
 
 ---
 

@@ -262,6 +262,10 @@ Bei den Zwischenwahlen am 3. November gewannen die Demokraten beide Kammern des 
 
 ## Verbindungen
 
+### → [[Zeitgeist/Maja Goepel — Wer darf auschecken#Ein Kraftakt ohne Ende|Maja Göpel — Wer darf auschecken?]]
+
+Göpel beschreibt den Anfang dessen, wovor Temelkuran warnt: Der Kraftakt hat kein absehbares Ende mehr. Ihr Vorschlag ist, sich abzuwechseln und aufzutanken, bevor die Erschöpfung kommt.
+
 ### → [[Amlinger und Nachtwey — Zerstoerungslust demokratischer Faschismus|Amlinger & Nachtwey — Zerstörungslust]]
 
 Temelkurans Stufenmodell (7 Schritte zur Autokratie) und A/Ns demokratischer Faschismus ergänzen einander: Temelkuran beschreibt den *Prozess* der Unterwanderung durch Demokratiesprache, A/N die *emotionale Infrastruktur* dahinter. Zerstörungslust ist der Treibstoff, der Temelkurans Normalisierungs-Stufen beschleunigt.
