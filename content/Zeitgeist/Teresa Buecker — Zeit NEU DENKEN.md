@@ -243,7 +243,7 @@ KI-Diskussion über Bullshit-Jobs und Automatisierung als Befreiung führt direk
 
 ### → [[Petersdorff und Seydack — Wie wir unsere Leichtigkeit retten]]
 
-Verlust der Leichtigkeit als Zeitarmut: neoliberale Leistungsverdichtung zerstört zweckfreies Erleben.
+Seydack wünscht sich dort „lustvolles Zeitverschwenden“: Nicht jede Minute müsse produktiv sein. Bücker fragt dazu, wer sich das leisten kann.
 
 ### → [[Zeitgeist/NANO Talk — Arbeiten wir zu wenig oder voellig falsch]]
 

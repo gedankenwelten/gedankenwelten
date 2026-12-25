@@ -430,7 +430,7 @@ Yus Keynote liefert drei Ergänzungen: (1) den Hobbes-Rahmen — liberale System
 
 ### → [[Petersdorff und Seydack — Wie wir unsere Leichtigkeit retten]]
 
-Drei Andockpunkte: (1) Seydacks Appell für öffentliche Räume ohne Konsumzwang ist die Nachfrage-Seite von Yus Spatial-Awe-Prinzip — erst Räume schaffen, dann richtig gestalten; (2) Petersdorffs „kleine Wirs" beschreibt exakt die Architektur der Bausteine (Genossenschaften, Bürgerenergie, Follow This); (3) Petersdorffs Plädoyer, Kunst dürfe auch „gelingendes Leben" darstellen, mappt auf Hüthers Gelingen ≠ Erfolg.
+Drei Andockpunkte: (1) Seydacks Appell für öffentliche Räume ohne Konsumzwang ist die Nachfrage-Seite von Yus Spatial-Awe-Prinzip — erst Räume schaffen, dann richtig gestalten; (2) Petersdorffs „kleine Wirs“ sehen den Bausteinen hier ähnlich (Genossenschaften, Bürgerenergie), so unsere Lesart, er selbst denkt an Gruppen und Freundeskreise; (3) Petersdorffs Plädoyer, Kunst dürfe auch „gelingendes Leben" darstellen, mappt auf Hüthers Gelingen ≠ Erfolg.
 
 ### → [[Das unsichtbare Netzwerk — Die Macht in Dir]]
 

@@ -200,7 +200,7 @@ Frickes Analyse der wirtschaftlichen Stagnation liefert den materiellen Unterbau
 
 ### → [[Zeitgeist/Petersdorff und Seydack — Wie wir unsere Leichtigkeit retten]]
 
-Petersdorffs Kulturgeschichte der Leichtigkeit seit den 70ern ist das direkte kulturelle Gedächtnis zur Poschardt-Diagnose: Der neoliberale Freiheitsbegriff war für eine Generation zunächst als Befreiung von großen Erzählungen erlebt — bevor er sich in Selbstoptimierungsdruck umwandelte. Die Frage, wer die Kosten dieser Freiheit trägt (Judith Shklars Freiheit von Furcht), verbindet beide Stränge.
+Petersdorff erinnert sich, wie befreiend das Ende der großen Erzählungen war und dass sogar Thatchers Satz über die Gesellschaft damals etwas Befreiendes hatte. Für Seydack, eine Generation jünger, kam davon der Druck an, besser zu sein als der Nebenmann. Die Frage, wer die Kosten dieser Freiheit trägt (Judith Shklars Freiheit von Furcht), verbindet beide Stränge.
 
 ### → [[Denker/Liya Yu — Neuropolitik und die Grenzen der Moral]]
 

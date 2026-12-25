@@ -51,7 +51,7 @@ Die Folgen davon sind praktisch. Ein Kredit setzt voraus, dass er zurückgezahlt
 
 ### Die Bilanz ist gemischt, das Gefühl ist es nicht
 
-Der Wohlstand war nie größer, die Zuversicht selten kleiner. Beides lässt sich belegen, und beides gilt gleichzeitig. Bei Reallöhnen und Wohneigentum stagnieren jüngere Kohorten tatsächlich; bei Bildung, Gesundheit und Lebenserwartung laufen die Zugewinne weiter — [[Petersdorff und Seydack — Wie wir unsere Leichtigkeit retten|Petersdorff und Seydack]] mussten sich in ihrer eigenen Note dafür einen Faktencheck abholen, weil das verbreitete Millennial-Narrativ die eine Hälfte für die ganze nimmt.
+Der Wohlstand war nie größer, die Zuversicht selten kleiner. Beides lässt sich belegen, und beides gilt gleichzeitig. Bei Reallöhnen und Wohneigentum stagnieren jüngere Kohorten tatsächlich; bei Bildung, Gesundheit und Lebenserwartung laufen die Zugewinne weiter — [[Petersdorff und Seydack — Wie wir unsere Leichtigkeit retten|Petersdorff und Seydack]] haben in ihrer Note einen Faktencheck dazu: Vom Jahrgang 1962 erreichten 81 Prozent mindestens das Einkommen ihrer Eltern, vom Jahrgang 1988 noch 59 ([Bönke, Harnack-Eber & Lüthen 2024](https://d-nb.info/1322535361/34), Diskussionspapier). Schlechter wird es also, aber nicht für alle.
 
 Die Erwartung aber rechnet nicht in Bilanzen. Wo Fortschritt zur Norm wird, wird jedes Ausbleiben zur Kränkung. Und wo alles besser werden soll, gilt Bewahren als Rückschritt — auch dort, wo es das Klügste wäre.
 

@@ -24,6 +24,10 @@ Die Gedankenwelten (luc)
 
 ### Zeitgeist
 
+> **25.12.** — [[Zeitgeist/Petersdorff und Seydack — Wie wir unsere Leichtigkeit retten|Dirk von Petersdorff & Niclas Seydack — Wie wir unsere Leichtigkeit retten]]
+>
+> Der eine lief mit Luft in den Sohlen durch die Achtziger, der andere kam mit elf aus der Schule und sah zwei Türme fallen. Ein Abend über ein Gefühl, das der eine erinnert und der andere sucht.
+
 > **25.12.** — [[Zeitgeist/Susanne Baer und Robert Misik — Rote Linien|Susanne Baer und Robert Misik — Rote Linien]]
 >
 > Ein Verfassungsgericht hat keine Polizei und keinen Geldbeutel. Es lebt davon, dass man ihm folgt. Susanne Baer saß zwölf Jahre darin und nennt es einen Sicherheitsgurt.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Angenommen, die Linke gewinnt. Was tut sie am Tag, an dem die Geldautomaten leer sind? Vier Menschen auf einer Londoner Bühne suchen eine Antwort, und einer macht einen Witz.
 
-> **25.12.** — [[Zeitgeist/StreitClub — Medienkrise und das Lagerfeuer der Nation|StreitClub #18 — Medienkrise und das Lagerfeuer der Nation]]
->
-> Soll ein Journalist für etwas brennen oder jeden Tag zweifeln? Tilo Jung und Anne Hähnig streiten darüber, wem die Presse nah sein darf und wer sie bezahlt.
-
-> → *56 weitere in* [[Zeitgeist]]
+> → *57 weitere in* [[Zeitgeist]]
 
 ### Denker
 

@@ -316,7 +316,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Dirk Specht|Dirk Specht]]** — Unternehmer, Dozent; Merit Order, Batteriespeicher, Dekarbonisierungsstrategien, Datenjournalismus vs. Lobbying
 
-**[[DenkerVita/Dirk von Petersdorff|Dirk von Petersdorff]]** — Literaturwissenschaftler, Lyriker; Freiheitsgewinn durch Wahrheitsverlust, Ironie, Leichtigkeit als historisches Lebensgefühl der 70er-90er
+**[[DenkerVita/Dirk von Petersdorff|Dirk von Petersdorff]]** — Lyriker und Germanist in Jena; das Ende der großen Erzählungen als Befreiung, Ironie mit Überzeugungen, Gedichte als Zelte
 
 **[[DenkerVita/Dominik Finkelde|Dominik Finkelde]]** — Jesuit, Theaterautor und Philosophieprofessor in München; liest Lacan und Žižek als Philosophen und fragt, was vom Subjekt bleibt
 
@@ -928,7 +928,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Ninia LaGrande|Ninia LaGrande]]** — Moderatorin, Autorin, Slam-Poetin (geb. 1983 Hannover); Mitgründerin #ausnahmslos (2016), Clara-Zetkin-Frauenpreis; moderiert für Bundespräsidialamt und Bundesministerien; G7-Gleichstellungsbeirat 2022; Büro für Popkultur GmbH
 
-**[[DenkerVita/Niclas Seydack|Niclas Seydack]]** — Freier Reporter und Publizist, schreibt für Die Zeit, Spiegel, SZ Magazin; Autor von *Geile Zeit*; Scharnier-Generation zwischen Sorglosigkeit und Dauerkrise
+**[[DenkerVita/Niclas Seydack|Niclas Seydack]]** — Freier Reporter und Publizist, schreibt für Die Zeit, Spiegel, SZ-Magazin; Autor von *Geile Zeit*; die Millennials durch die Augen des Kindes, das er war
 
 **[[DenkerVita/Nicole Bendsen|Nicole Bendsen]]** — Partnership Manager bei Circular Berlin (Kreislaufwirtschaft); lineare Wirtschaft als gemeinsames Betriebssystem der Krisen, „Externalitäten“ verharmlost die realen Kosten, Zirkularität als Risikominimierung statt Moral (Circular Value Program)
 
