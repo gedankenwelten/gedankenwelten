@@ -2294,3 +2294,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Sina Haghiri
 **Status:** ✓ Vollanalyse → [[DenkerVita/Sina Haghiri]]
+
+## Susanne Baer
+**Status:** ✓ Vollanalyse → [[DenkerVita/Susanne Baer]]

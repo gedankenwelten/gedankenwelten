@@ -419,6 +419,10 @@ Der Journalist Justus Bender widerspricht Thieles Hoffnung: Mit guter Politik ho
 
 Thiele sagt, Homogenität lasse sich nicht herstellen, darum höre der Versuch nie auf. Dort steht, wer sie 1926 zur Bedingung der Demokratie erklärte, und was die Forschung dazu findet.
 
+### → [[Zeitgeist/Susanne Baer und Robert Misik — Rote Linien#Kein Schwert und kein Geldbeutel|Susanne Baer und Robert Misik — Rote Linien]]
+
+Auch Susanne Baer sieht zwei Gefahren: den exekutiven Ungehorsam, wenn ein Urteil einfach ignoriert wird, und den Tonfall, in dem es nur noch eine Meinung unter anderen ist. Sie setzt auf Leute, die aufstehen, im Amt und außerhalb.
+
 ---
 
 ## Weiterdenken

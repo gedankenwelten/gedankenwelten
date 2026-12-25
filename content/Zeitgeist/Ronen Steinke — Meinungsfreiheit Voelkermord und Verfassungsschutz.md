@@ -538,6 +538,10 @@ Ambos, auf den Steinke sich bei der hohen Hürde beruft, hält das Myanmar-Urtei
 
 Auch Goldmann erwartet, dass der hessische Entwurf zum Existenzrecht Israels in Karlsruhe scheitert. Er liest ihn als autoritären Reflex, Steinke sieht in dem Beharren dahinter trotzdem „schon was Wertvolles“.
 
+### → [[Zeitgeist/Susanne Baer und Robert Misik — Rote Linien#Das Signal und die blöde Aufgabe|Susanne Baer und Robert Misik — Rote Linien]]
+
+Die frühere Verfassungsrichterin Susanne Baer nennt den Antrag ein „fast unverzichtbares Signal“, unabhängig vom Ausgang. Dass Steinke das Urteil dem Gericht überlassen will, passt dazu; sie erinnert daran, was für eine Aufgabe das für die Richter ist.
+
 ---
 
 ## Weiterdenken

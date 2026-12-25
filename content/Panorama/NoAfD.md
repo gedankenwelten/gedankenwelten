@@ -207,6 +207,7 @@ Was das Feuer löscht, ist weniger umstritten, als die Debatte vermuten lässt. 
 - **[[Zeitgeist/Isabella Weber — Antifaschistische Wirtschaftspolitik#Der Gründungskonsens und Hayeks Antwort|Isabella Weber]]:** Antifaschistische Wirtschaftspolitik heißt, die Grundbedürfnisse nicht dem Markt zu überlassen.
 - **[[Zeitgeist/Martin Oetting — Faschismus stoppen mit der Wahrheit#Gewinnt man mit der Wahrheit?|Martin Oetting]]:** Die Wahrheit allein reicht nicht; sie braucht ein Gegenangebot, das so stark entlastet wie die Lüge, ohne zu lügen.
 - **[[Zeitgeist/Gesine Schwan — Macht NEU DENKEN#Die subversive Macht der Freundlichkeit|Gesine Schwan]]:** Freundlichkeit bricht die Eskalation; Konfrontation nährt die Autokraten.
+- **[[Zeitgeist/Susanne Baer und Robert Misik — Rote Linien#Das Signal und die blöde Aufgabe|Susanne Baer]]:** Den Antrag hält die frühere Verfassungsrichterin, soweit sie die Fakten kenne, für ein *„fast unverzichtbares Signal“*, unabhängig vom Ausgang. Für das Gericht wäre er *„echt eine blöde Aufgabe“*, und der wichtigere Baustein seien wir alle.
 - **[[Zeitgeist/Albrecht von Lucke und Jenny Guenther — Verbieten oder eintreten#Sollen wir warten, bis es passiert?|Jenny Günther gegen Albrecht von Lucke]]:** „Sollen wir warten, bis es passiert?“, fragt sie und will das Verfahren. Er hat nichts gegen das Prüfen, fürchtet aber die „ungeheure Erleichterung“ danach: Verlagere man alles auf das Gericht, sei das „eigentlich viel zu wenig“.
 
 <details><summary>Weitere Stimmen (8)</summary>
@@ -326,6 +327,7 @@ Was das Feuer löscht, ist weniger umstritten, als die Debatte vermuten lässt. 
 | [[Zeitgeist/Arnd Henze — Bonhoeffer und die Neue Rechte]] | Geschichte · Bonhoeffer als Verfügungsmasse |
 | [[Zeitgeist/Carsten Brosda — Naechste Demokratie]] | Gegenmittel · Bilder von morgen |
 | [[Zeitgeist/BissenBlaBla — AfD-Behauptungen zur Auslaenderkriminalitaet]] | Zahlen · fünf AfD-Behauptungen zur Kriminalität |
+| [[Zeitgeist/Susanne Baer und Robert Misik — Rote Linien\|Susanne Baer und Robert Misik — Rote Linien]] | Verbotsantrag als Signal · Was ein Verfassungsgericht kann |
 
 ---
 

@@ -274,6 +274,10 @@ Am 8. Dezember 2026 stellte der AfD-Fraktionschef in Sachsen-Anhalt Parlamentari
 
 Ein halbes Jahr nach dem Gutachten streiten Albrecht von Lucke und Jenny Günther über die Frage, die es offen ließ: ob man den Antrag stellen soll. Lucke sorgt sich um das, was am Tag nach einem Verbot kommt, Günther um das, was ohne Verbot geschieht.
 
+### → [[Zeitgeist/Susanne Baer und Robert Misik — Rote Linien#Das Signal und die blöde Aufgabe|Susanne Baer und Robert Misik — Rote Linien]]
+
+Eine frühere Verfassungsrichterin beruft sich auf dieses Gutachten: Die Anhaltspunkte seien da, man solle das Zeichen setzen. Den Ausgang sagt Susanne Baer nicht voraus, wie man mit der Strategie der Partei verfassungsrechtlich umgeht, nennt sie eine neue Frage.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

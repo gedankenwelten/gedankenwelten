@@ -322,6 +322,10 @@ Keller spricht über Menschen, die vor Gericht das Klima einklagen. Hier klagt d
 
 Derselbe Satz von Trump über die Zivilisation, die heute Nacht sterbe. Keller hört die Ankündigung eines Genozids, Fischer dachte in jener Nacht an den Atomkrieg.
 
+### → [[Zeitgeist/Susanne Baer und Robert Misik — Rote Linien#Freiheit, in die Zeit gestellt|Susanne Baer und Robert Misik — Rote Linien]]
+
+Dieselbe Frage aus Karlsruhe. Susanne Baer sagt, das Gericht habe keine Klimagesetze gemacht, es habe den Ball zurückgegeben, mit dem Auftrag, besser an die Jungen zu denken.
+
 ---
 
 ## Weiterdenken

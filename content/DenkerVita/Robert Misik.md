@@ -63,6 +63,7 @@ raetsel: "Er schreibt das Finsterste auf und bestellt noch eine Melange."
 
 ## Empfehlenswerte Videos & Vorträge
 
+- [Rote Linien – Was bedeutet „wehrhafte Demokratie“?](https://www.youtube.com/watch?v=avyvn2EqhNY) — Bruno Kreisky Forum Wien, online seit 07.12.2026 (1 Std. 12 Min.). Misik fragt die frühere Verfassungsrichterin Susanne Baer.
 - [Erziehung zur Grausamkeit – taz Talk mit Robert Misik in Kooperation mit der FES](https://www.youtube.com/watch?v=zyujcCS9h2k) — taz, 04.11.2026 (1 Std. 55 Min.). Mit Saskia Esken und Antonie Rietzschel, Moderation Jan Feddersen; am Morgen nach den US-Zwischenwahlen.
 - [Robert Misik - Erziehung zur Grausamkeit](https://www.youtube.com/watch?v=U1mQ_g-e-Ac) — Einmischen! Politik Podcast, 18.10.2026 (1 Std. 14 Min.). Im Gespräch mit Jenny Günther; ab [▶ 42:04](https://www.youtube.com/watch?v=U1mQ_g-e-Ac&t=2524) über die Verantwortung der Anhänger.
 - [Robert Misik u. a.: Erziehung zur Grausamkeit](https://www.youtube.com/watch?v=5VwihIfSiMI) — Bruno Kreisky Forum Wien, 07.10.2026 (59 Min.). Im Gespräch mit Ilkim Erdost, Markus Brunner, Eva Zeglovits und Wolfgang Schröder.
@@ -105,9 +106,11 @@ Misik beschreibt seine Herkunft selbst als linksradikal und seine spätere Haltu
 - [[DenkerVita/Carolin Amlinger|Carolin Amlinger]] und [[DenkerVita/Oliver Nachtwey|Oliver Nachtwey]] — die Zerstörungslust aus dem blockierten Leben; Misik fragt, was die Agitation danach daraus formt.
 - [[DenkerVita/Eva von Redecker|Eva von Redecker]] — der Drang nach Härte als Verteidigung eines Phantombesitzes, die andere Erklärung für den Kult der Härte, den Misik beschreibt.
 - [[DenkerVita/Jenny Guenther|Jenny Günther]] — sie war selbst in der AfD und fragt ihn bei *Einmischen!* nach der Verantwortung der Anhänger; „selber schuld“ will er so nicht sagen.
+- [[DenkerVita/Susanne Baer|Susanne Baer]] — er befragte sie in Wien zur wehrhaften Demokratie; beim Wort „wehrhaft“ sind sie sich nicht einig, es ist ihm zu defensiv, sie sagt lieber „streitbar“.
 
 ---
 
 ## Gedankenwelten-Notes
 
 - [[Robert Misik, Antonie Rietzschel, Saskia Esken — Erziehung zur Grausamkeit]] — taz Talk in Kooperation mit der Friedrich-Ebert-Stiftung, 04.11.2026
+- [[Zeitgeist/Susanne Baer und Robert Misik — Rote Linien|Susanne Baer und Robert Misik — Rote Linien]] — Bruno Kreisky Forum Wien, online seit 07.12.2026; hier ist er der Fragende

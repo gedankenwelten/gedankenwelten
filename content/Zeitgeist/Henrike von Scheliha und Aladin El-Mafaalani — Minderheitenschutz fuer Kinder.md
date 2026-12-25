@@ -339,6 +339,10 @@ Eine junge Anruferin bittet im Radio die Älteren, für die Jungen zu wählen, m
 ### → [[Zeitgeist/DIE ZEIT — Junge Menschen und die AfD|DIE ZEIT — Junge Menschen und die AfD]]
 Simon Schnetzer wünscht sich einen Jugend-Zukunftsrat im Kanzleramt, der die Politik herausfordert. Das Verfahren dazu, wer wann angehört wird und wer sich rechtfertigen muss, steht hier.
 
+### → [[Zeitgeist/Susanne Baer und Robert Misik — Rote Linien#Freiheit, in die Zeit gestellt|Susanne Baer und Robert Misik — Rote Linien]]
+
+Wenn ein Verfassungsgericht für jemanden da sei, dann für die, die politisch nichts zu sagen haben, sagt Susanne Baer über den Klimabeschluss. Von Scheliha will, dass die Jungen gehört werden, bevor es ein Gericht braucht.
+
 ---
 
 ## Weiterdenken

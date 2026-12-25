@@ -464,6 +464,10 @@ Am 8. Dezember 2026 wird der Mann, den Rietzschel im Wahlkampf begleitete, Minis
 
 Misiks Satz, das Parteiverbot sei, wenn überhaupt, *„genau für diese Partei“* geschaffen, bekommt im Dezember Widerspruch: Albrecht von Lucke sagt, eine Partei mit 44 Prozent hätten die Mütter und Väter des Grundgesetzes nicht im Kopf gehabt. Der Faktencheck dort hält das für zweifelhaft, denn sie hatten die NSDAP erlebt.
 
+### → [[Zeitgeist/Susanne Baer und Robert Misik — Rote Linien#Das Signal und die blöde Aufgabe|Susanne Baer und Robert Misik — Rote Linien]]
+
+In Wien stellt Misik die Verbotsfrage einer, die zwölf Jahre in Karlsruhe gerichtet hat. Susanne Baer hält den Antrag für ein fast unverzichtbares Signal. Er warnt dort Linke, die gern verbieten: *„Wenn wir da anfangen, wirst als nächstes du verboten.“*
+
 ---
 
 ## Weiterdenken

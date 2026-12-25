@@ -258,6 +258,10 @@ Zwei Monate vorher stritt Günther mit dem Journalisten Justus Bender über die 
 
 Luckes „Du schaltest einen Konkurrenten aus“ hat eine Vorgeschichte. Carl Schmitt fragte 1932, wer entscheidet, ob ein Gegner die gleiche Chance verdient, und hielt einen unparteiischen Dritten für unmöglich. Das Grundgesetz setzte ihn ein.
 
+### → [[Zeitgeist/Susanne Baer und Robert Misik — Rote Linien#Das Signal und die blöde Aufgabe|Susanne Baer und Robert Misik — Rote Linien]]
+
+Lucke fürchtet, nach dem Prüfauftrag lehnten sich alle zurück. Susanne Baer, zwölf Jahre Richterin in Karlsruhe, sorgt sich um das Umgekehrte: Dass niemand einen Antrag stellt, entmutige die, die sich engagieren.
+
 ---
 
 ## Weiterdenken

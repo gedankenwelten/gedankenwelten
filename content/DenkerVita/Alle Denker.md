@@ -108,6 +108,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## B
 
+**[[DenkerVita/Susanne Baer|Susanne Baer]]** — Rechtswissenschaftlerin (*1964), Richterin des Bundesverfassungsgerichts 2011 bis 2023, Präsidentin des Deutschen Juristinnenbundes; nennt das Verfassungsgericht den Sicherheitsgurt der Demokratie; *Rote Linien* (2025)
+
 **[[DenkerVita/Katrin Bennhold|Katrin Bennhold]]** — Journalistin der *New York Times* (*The World*); fragt, was aus politischer Macht wird, wenn Arbeit verschwindet
 
 **[[DenkerVita/Patrick Bernau|Patrick Bernau]]** — Wirtschaftsjournalist (FAS, *1981), *Bürokratische Republik Deutschland*; will KI erst nutzen und dann über das Verteilen reden

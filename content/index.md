@@ -24,6 +24,10 @@ Die Gedankenwelten (luc)
 
 ### Zeitgeist
 
+> **25.12.** — [[Zeitgeist/Susanne Baer und Robert Misik — Rote Linien|Susanne Baer und Robert Misik — Rote Linien]]
+>
+> Ein Verfassungsgericht hat keine Polizei und keinen Geldbeutel. Es lebt davon, dass man ihm folgt. Susanne Baer saß zwölf Jahre darin und nennt es einen Sicherheitsgurt.
+
 > **25.12.** — [[Zeitgeist/Lacina Kone — Afrikas digitale Souveraenitaet|Lacina Koné — Afrikas digitale Souveränität]]
 >
 > Digitale Souveränität ist das Recht, die Systeme zu gestalten, die uns gestalten. Lacina Koné baut dafür an Afrikas digitalem Markt und fragt Europa, ob es mitbauen will.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Vier von fünf Deutschen halten ihr Land für gespalten, in den Meinungen findet die Forschung die zwei Lager kaum. Nils Kumkar sucht die Spaltung dort, wo sie entsteht: im Gespräch.
 
-> **24.12.** — [[Zeitgeist/Anand Giridharadas — Der neue Feudalismus|Anand Giridharadas — Der neue Feudalismus]]
->
-> Wer spendet, entscheidet mit: welche Schule, welche Krankheit, welches Stipendium. Anand Giridharadas nennt das neuen Feudalismus. Was an dem Bild trägt, und was der echte Gutsherr nicht durfte.
-
-> → *51 weitere in* [[Zeitgeist]]
+> → *52 weitere in* [[Zeitgeist]]
 
 ### Denker
 

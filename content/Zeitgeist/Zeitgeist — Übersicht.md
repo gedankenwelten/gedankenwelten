@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*467 Notes — automatisch generiert · nach Thema sortiert*
+*468 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -249,6 +249,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/StreitClub — Extremismus und der Schutz der Demokratie|StreitClub #19 — Extremismus und der Schutz der Demokratie]] — Drei Instrumente sollen die Demokratie schützen — Verbot, Brandmauer, Entzauberung. An einem Abend nach der Wahl wird jedes einzelne geprüft, und keines hält.
 - [[Zeitgeist/Studio Bonn — Extremer Reichtum|Studio Bonn — Extremer Reichtum]] — Wer zehn Oldtimer besitzt, wird reicher, wer einen Gebrauchtwagen hat, ärmer. Vier Stimmen über Vermögen, das sich niemand mehr vorstellen kann, und die Frage, wem was gehört.
 - [[Zeitgeist/Susan Neiman — Nennen wir es boese|Susan Neiman — Nennen wir es böse]] — Wer Moral für etwas hält, das nur Idioten glauben, hat schon verloren, bevor er streitet — Susan Neiman über die Ideologie hinter Trump und eine Linke, die sich vor dem Wort Gerechtigkeit fürchtet.
+- [[Zeitgeist/Susanne Baer und Robert Misik — Rote Linien|Susanne Baer und Robert Misik — Rote Linien]] — Ein Verfassungsgericht hat keine Polizei und keinen Geldbeutel. Es lebt davon, dass man ihm folgt. Susanne Baer saß zwölf Jahre darin und nennt es einen Sicherheitsgurt.
 - [[Zeitgeist/Teresa Buecker — Zeit NEU DENKEN|Teresa Bücker — Zeit NEU DENKEN]] — Ohne Zeit keine Freiheit. Teresa Bücker hält dem Bild vom faulen Deutschland die unsichtbare Sorgearbeit entgegen und fragt, ob freie Zeit ein demokratisches Recht sein müsste.
 - [[Zeitgeist/Thomas Biebricher — Die Krise der Konservativen|Thomas Biebricher — Die Krise der Konservativen]] — Konservativ heißt bewahren. Thomas Biebricher fragt, warum ausgerechnet Konservative das disruptivste Wirtschaftssystem verteidigen, und zieht die Grenze nach rechts dort, wo jemand das Haus einreißen will.
 - [[Zeitgeist/Thomas Biebricher — Rechtspopulismus als Klassenprojekt|Thomas Biebricher — Rechtspopulismus als Klassenprojekt]] — Wenn alle nach unten schauen, wer rechts wählt, schaut einer nach oben. Thomas Biebricher fragt nach den Chefs, die den Staat für einen Sanierungsfall halten, und nach dem kleinen Laden, der ihnen glaubt.

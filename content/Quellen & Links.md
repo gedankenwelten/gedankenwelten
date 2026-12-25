@@ -6,6 +6,17 @@ tags:
   - links
 ---
 
+## Susanne Baer und Robert Misik — Rote Linien (2026)
+
+| | |
+|---|---|
+| **Video** | [ROTE LINIEN – Was bedeutet „wehrhafte Demokratie“?](https://www.youtube.com/watch?v=avyvn2EqhNY) (Bruno Kreisky Forum Wien, 07.12.2026, 1:12 Std.) |
+| **Buch** | Susanne Baer: [Rote Linien](https://www.genialokal.de/Suche/?q=baer+rote+linien) (Herder 2025), Besprechung [LTO](https://www.lto.de/recht/feuilleton/f/rezension-buch-rote-linien-susanne-baer-ex-richterin-bundesverfassungsgericht) |
+| **Forschung** | [Krehbiel 2020](https://doi.org/10.1177/0263395720935368) · [Krehbiel 2016](https://doi.org/10.1111/ajps.12229) · [Waldron 2006](https://doi.org/10.2307/20455656) · [Loewenstein 1937](https://doi.org/10.2307/1948164) · [Allensbach 2025](https://www.ifd-allensbach.de/fileadmin/kurzberichte_dokumentationen/FAZ_Dezember2025_Bundesverfassungsgericht.pdf) |
+| **Notiz** | [[Zeitgeist/Susanne Baer und Robert Misik — Rote Linien]] |
+| **Vita** | [[DenkerVita/Susanne Baer]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Baer_Rote_Linien_Transkript.txt` |
+
 ## Sina Haghiri — Was ist Nachsicht? (2026)
 
 | | |

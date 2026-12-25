@@ -401,6 +401,10 @@ Derselbe Streit eine Woche früher. Klüver warnt vor dem Rückschlag, Brosius-G
 
 Der Sommer, von dem Brosius-Gersdorf hier erzählt, von der anderen Seite: Julian Reichelts Aufruf, den Abgeordneten zu schreiben, seine Verteidigung im Interview und in der Nachbesprechung die Tage nebeneinander. NIUS war nach allem, was sich zeigen lässt, einer der lautesten Verstärker; dass es der Auslöser war, geben die Quellen nicht her.
 
+### → [[Zeitgeist/Susanne Baer und Robert Misik — Rote Linien#Das Signal und die blöde Aufgabe|Susanne Baer und Robert Misik — Rote Linien]]
+
+Susanne Baer trennt den Antrag vom Urteil: Das Signal zähle, unabhängig davon, was vor Gericht passiert. Brosius-Gersdorfs Sorge, ein Scheitern stärke die AfD, bleibt dort unbeantwortet.
+
 ---
 
 ## Weiterdenken

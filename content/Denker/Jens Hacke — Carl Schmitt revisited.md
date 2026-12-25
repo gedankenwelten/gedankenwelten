@@ -324,6 +324,10 @@ Schmitt sah in Mussolini den Mann, der einem Volk einen Mythos gibt. Goeschel ha
 
 Ladwig fällt eine Folge von Schmitts Formel auf: Streit zwischen demokratischen Parteien wäre dann weniger politisch als eine Feindschaft. Schmitt hat das 1932 selbst so gesehen; innerhalb des Staates gebe es nur „sekundäre“ Begriffe von politisch.
 
+### → [[Zeitgeist/Susanne Baer und Robert Misik — Rote Linien#Der Gurt und die Bremse|Susanne Baer und Robert Misik — Rote Linien]]
+
+Wie der „unparteiische Dritte“, den Schmitt für unmöglich hielt, von innen aussieht, erzählt Susanne Baer nach zwölf Jahren im Bundesverfassungsgericht. Ihr Bild dafür ist der Sicherheitsgurt; am Steuer sitze das Gericht nicht.
+
 ---
 
 ## Weiterdenken
