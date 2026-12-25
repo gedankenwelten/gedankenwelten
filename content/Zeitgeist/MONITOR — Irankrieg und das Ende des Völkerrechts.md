@@ -334,6 +334,10 @@ Der Nachfolgebeitrag zeigt, wer an der Präsidentschaft verdient, auch im Krieg:
 - [[Die Neuen Zwanziger — Salon Lektueren Maerz 2026]] — In der Nachrichtenlage der Folge heißt es, die Bundesregierung schweige zu Trumps Kriegsrhetorik und die EU widerspreche, Spanien ausgenommen, viel zu wenig.
 - [[Kai Ambos — Gaza, Sudan, Myanmar und der Genozid]] — Ambos neun Monate später, bei Jung & Naiv: Nach dem Myanmar-Urteil hält er die Wahrscheinlichkeit eines Genozid-Befunds zu Gaza für gestiegen, und zum Berliner Schweigen nimmt er den Sudan hinzu.
 
+### → [[Koshi Politik — Iran-Krieg: NATO verweigert, Trump steckt fest]]
+
+Wenige Tage nach der Sendung bittet Trump die Verbündeten um Hilfe in der Straße von Hormus. Ambos hatte festgestellt, dass es diesmal nicht einmal eine Koalition der Willigen gab.
+
 ---
 
 ## Weiterdenken

@@ -327,6 +327,10 @@ Militärisch überlegen heißt nicht strategisch gewonnen. Markus Reisner zieht 
 
 Was Reinicke im März ein Paradox nennt, ist rund zwei Monate später im auslandsjournal ein Befund. Elmar Theveßen sagt, der Iran sei jetzt mächtiger als vorher, und Katrin Eigendorf fügt hinzu, Israel und die USA hätten ihre stärkste Karte, die glaubhafte Kriegsdrohung, schon ausgespielt.
 
+### → [[Koshi Politik — Iran-Krieg: NATO verweigert, Trump steckt fest]]
+
+Acht Tage vor der Runde sammelt Koschi die ersten Absagen der Verbündeten. Dort steht auch, wie es mit dem Minenjagdboot „Fulda“ weiterging, das im Dezember ohne Einsatz nach Kiel zurückkehrte.
+
 ---
 
 ## Weiterdenken

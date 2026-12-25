@@ -209,6 +209,10 @@ Benjamin Biersky zeichnet im April dieselbe Bewegung als Pyramide: Unten gehen d
 
 Die Soziologin hat sieben Jahre lang in Kentucky zugehört, warum Menschen zu Trump halten, und findet Stolz und Scham. Koschi spricht vom Personenkult; Hochschild fragt, was die Menschen dort verloren haben. Die Brücke ist unsere, sie sprechen nicht übereinander.
 
+### → [[Koshi Politik — Iran-Krieg: NATO verweigert, Trump steckt fest]]
+
+Koschis Frage nach dem Ziel, sechs Tage später: Was gibt es überhaupt noch zu gewinnen?
+
 ---
 
 ## Weiterdenken

@@ -157,3 +157,7 @@ MONITOR stellt die völkerrechtliche Frage. Die TACO-Tuesday-Episode zeigt die o
 ### → [[Koshi Politik — Wer profitiert vom Iran-Krieg]]
 
 Während dort die Profiteure des Krieges analysiert wurden, zeigt sich hier die Kehrseite: Reuters belegt, dass der Krieg sein erklärtes Ziel (Atomzeitrahmen verlängern) verfehlt hat — die Frage „wer profitiert?" wird damit umso dringlicher.
+
+### → [[Koshi Politik — Iran-Krieg: NATO verweigert, Trump steckt fest]]
+
+Sieben Wochen vorher verlangt Trump den Geleitschutz noch von den Verbündeten und bekommt Absagen.

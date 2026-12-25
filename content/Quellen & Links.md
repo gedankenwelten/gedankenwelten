@@ -5092,7 +5092,7 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 
 | | |
 |---|---|
-| **Vortrag / Video** | [NATO sagt Nein — Was kann Trump jetzt noch gewinnen?](https://www.youtube.com/watch?v=Aq5iO6nDbuQ) |
+| **Vortrag / Video** | [Iran: Keine NATO Hilfe! Warum es für Trump nichts mehr zu gewinnen gibt!](https://www.youtube.com/watch?v=Aq5iO6nDbuQ) |
 | **Notiz** | [[Zeitgeist/Koshi Politik — Iran-Krieg: NATO verweigert, Trump steckt fest]] |
 | **Transkript** | `Gedankenwelten/Transkripte/KoshiPolitik_Iran_NATO_Transkript.txt` |
 
