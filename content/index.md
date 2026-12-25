@@ -48,6 +48,10 @@ Die Gedankenwelten (luc)
 
 ### Denker
 
+> **25.12.** — [[Denker/Shi Heng Yi — Aufloesung der Identitaet|Shi Heng Yi — Die Auflösung der Identität]]
+>
+> Ein Shaolin-Meister legt die eigene Identität ab, Rolle um Rolle, bis zu dem Lehrer, den er Vater nannte und gegen den heute wegen Missbrauchsverdachts ermittelt wird.
+
 > **25.12.** — [[Denker/ARTE — Habermas, Philosoph und Europaeer|ARTE — Habermas, Philosoph und Europäer]]
 >
 > Ein Junge, den die anderen auf dem Schulhof schlecht verstehen, macht aus der Verständigung eine Philosophie. Der ARTE-Film über Jürgen Habermas, und die Stimmen, die ihm fehlen.
@@ -64,11 +68,7 @@ Die Gedankenwelten (luc)
 >
 > Eine Rosenknospe im Morgenlicht, und niemand bemerkt sie. Benjamin Schramm erklärt mit Erich Fromm, wie eine Gesellschaft aussiebt, was ihre Menschen merken dürfen.
 
-> **24.12.** — [[Denker/Wendy Brown — Wenn Menschen Kapital werden|Wendy Brown — Wenn Menschen Kapital werden]]
->
-> Eine Studentin übersetzt umsonst, für ihr Profil. Wendy Brown fragt, was einer Demokratie geschieht, wenn Bürger, Staat und Rede sich wie Kapital verhalten.
-
-> → *22 weitere in* [[Denker]]
+> → *23 weitere in* [[Denker]]
 
 ### Geistesblitz
 

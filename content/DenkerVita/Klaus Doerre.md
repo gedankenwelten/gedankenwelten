@@ -4,6 +4,7 @@ description: "Klaus Dörre, Eisenbahnersohn aus Nordhessen, forscht in Werkshall
 raetsel: "Hinten auf dem Pritschenwagen hielt er sein Zeug fest. Vorn lag die Revolution."
 date: 2026-05-17
 aktualisiert: 2026-12-25
+modernisiert: 2026-12-25
 tags: [denker-vita, soziologie, kapitalismus, gewerkschaften, deutschland, wirtschaft]
 ---
 

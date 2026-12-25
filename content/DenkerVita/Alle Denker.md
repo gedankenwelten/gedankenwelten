@@ -1139,7 +1139,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Sham Jaff|Sham Jaff]]** — Freie Journalistin & Politikwissenschaftlerin (kurdisch-deutsch), Autorin des Newsletters *what happened last week?*, Grimme-Preis für den Hanau-Podcast *190220*; Nachrichten aus dem Globalen Süden, konstruktiver Journalismus, Krise des Völkerrechts aus globaler Perspektive; WDR Europaforum / re:publica 26 Panel „Out of order?"
 
-**[[DenkerVita/Shi Heng Yi|Shi Heng Yi]]** — Shaolin-Meister (bürgerlich Tien Sy Vuong), Gründer Shaolin Tempel Europe; Auflösung der Identität, Peripherie vs. Essenz, der Finger der auf den Mond zeigt, Selbstführung statt Guru; öffentlicher Bruch mit seinem missbrauchenden früheren Abt
+**[[DenkerVita/Shi Heng Yi|Shi Heng Yi]]** — Shaolin-Meister (bürgerlich Tien Sy Vuong), Leiter des Shaolin Temple Europe; Auflösung der Identität, Peripherie vs. Essenz, der Finger der auf den Mond zeigt, Selbstführung statt Guru; öffentlicher Bruch mit seinem früheren Abt, gegen den ermittelt wird
 
 **[[DenkerVita/Simon Schaupp|Simon Schaupp]]** — Arbeitsforscher und Soziologe (KU Leuven); kybernetische Proletarisierung, algorithmische Arbeitssteuerung, Gewerkschaften und digitale Transformation, Ökologie und Arbeitzeitverkürzung; Autor *Technopolitik von unten*
 

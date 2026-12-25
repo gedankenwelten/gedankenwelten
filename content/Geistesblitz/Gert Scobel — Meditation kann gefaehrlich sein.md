@@ -239,7 +239,7 @@ Ricard ist Mitautor der Gamma-Studie von 2004, mit der Scobels zweite Welle begi
 
 ### → [[Denker/Shi Heng Yi — Aufloesung der Identitaet]]
 
-Eine Gefahr, die Scobel nicht nennt: Er spricht über Nebenwirkungen der Übung selbst, Shi Heng Yi über die Struktur um sie herum. In seinem Tempel wurden nach der Schilderung im Gespräch „Gehorsam, Hierarchie, Loyalität, Geheimhaltung“ zu Werkzeugen des Missbrauchs. Zusammen zeigen beide Notes, dass Meditation an zwei Stellen schaden kann: in der Praxis und im Verhältnis zum Lehrer.
+Eine Gefahr, die Scobel nicht nennt: Er spricht über Nebenwirkungen der Übung selbst, das Gespräch mit Shi Heng Yi handelt von der Struktur um sie herum. Der Interviewer Tahir Chaudhry schildert dort, wie Gehorsam, Hierarchie, Loyalität und Geheimhaltung genutzt würden, um Menschen abhängig zu machen; gegen den früheren Abt wird ermittelt, es gilt die Unschuldsvermutung. Zusammen zeigen beide Notes, dass Meditation an zwei Stellen schaden kann: in der Praxis und im Verhältnis zum Lehrer.
 
 ### → [[Geistesblitz/Gert Scobel - Die gefaehrlichste Frage unseres Lebens]]
 

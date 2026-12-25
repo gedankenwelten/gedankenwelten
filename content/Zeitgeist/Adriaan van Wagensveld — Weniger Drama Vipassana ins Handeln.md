@@ -180,7 +180,7 @@ Ethik → Konzentration → Weisheit als Rahmenwerk für Adriaans Stufenmodell: 
 
 ### → [[Denker/Shi Heng Yi — Aufloesung der Identitaet]]
 
-Produktive Gegenposition. Adriaan plädiert für *engagierten* Buddhismus — Vipassana ins Handeln, „wie kannst du NICHT engagiert sein?". Shi Heng Yi hält dagegen „arbeite an dir, nicht an der Welt" für die tiefere Wahrheit. Doch sein eigener Fall stützt eher Adriaan: Erst das aktive interne Nachforschen brachte den missbrauchenden Abt zu Fall — Innenschau allein hätte ihn gedeckt.
+Produktive Gegenposition. Adriaan plädiert für *engagierten* Buddhismus — Vipassana ins Handeln, „wie kannst du NICHT engagiert sein?". Shi Heng Yi hält es für einfacher, an sich zu arbeiten als an der Welt. An der wichtigsten Stelle seiner Geschichte handelt er aber: Er ließ im eigenen Tempel nachforschen und trennte sich von seinem früheren Abt, gegen den wegen Missbrauchsverdachts ermittelt wird (es gilt die Unschuldsvermutung).
 
 ### → [[Das unsichtbare Netzwerk — Ubuntu]]
 

@@ -98,6 +98,17 @@ Gedankenwelten/
 >    **Warum:** Die Startseite ordnet nach `aktualisiert:`. Ältere Notes zum Tagesgeschehen sollen stimmen, ohne das Neue
 >    zu verdrängen, und wer sie liest, soll trotzdem sehen, wann zuletzt jemand geprüft hat.
 >
+> 10. **`modernisiert:` bei jeder Modernisierung** (seit 25.12.2026, Andreas' Ja), nicht nur bei der leisen: Am Ende kommt
+>    `modernisiert: <heute>` (ISO) ins Frontmatter, bei Note und Vita, im selben Commit wie die Arbeit. Bei einer
+>    Modernisierung mit Bump steht daneben das gleiche `aktualisiert:`; die Website zeigt „modernisiert“ nur, wenn es
+>    jünger ist, es stört also nicht. Erst setzen, wenn die Arbeit fertig ist, nicht beim Sichern der Fassung.
+>    **Warum:** Herodot markiert alles, was vor Oktober 2026 entstand und noch nicht modernisiert ist, als „zu
+>    modernisieren“. Das Fassungs-Register allein reicht dafür nicht: Es gibt es erst seit 13.11., es wird schon beim
+>    Sichern geschrieben (also auch für Abgebrochenes), und als geteilte Datei rutscht seine Zeile beim Commit
+>    paralleler Worker leicht durch (am 25.12. bei Koshi). Das Feld reist mit der Note. Prüfen:
+>    `python3 .claude/scripts/modernisierung_abgleich.py` (A: Git sagt modernisiert, keine Quelle weiß davon ·
+>    B: eingetragen, aber nichts committet).
+>
 > **Wann:** beim Modernisieren und Nachschärfen, bei Vertiefungen (heraklit), bei Panoramen und Vitas, also
 > überall, wo eigene Sätze umgeschrieben werden. **Nicht** bei reinen Korrekturen (aristarch, Tippfehler,
 > Namen). Er ersetzt weder Transkript noch Faktencheck: Einen Fehler, der vorher und nachher gleich dasteht,

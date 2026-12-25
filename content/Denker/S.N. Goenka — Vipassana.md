@@ -496,7 +496,7 @@ Hagemeyer zeigt, dass narzisstische Symptomatik aus einer fragilen inneren Leere
 
 ### → [[Denker/Shi Heng Yi — Aufloesung der Identitaet]]
 
-Dieselbe Kern-Haltung — Auflösung des Ich, „kein Guru sein" — mit gegensätzlichem institutionellem Ausgang. Goenka sicherte „die Technik, nicht der Lehrer" strukturell ab, mit aufgezeichneten Anweisungen und Lehrern ohne Honorar; Shi Heng Yis Shaolin-Tempel produzierte genau die Autorität, an deren Missbrauch er öffentlich zerbricht. Goenka über den Guru, den die Schüler erwarten, am sechsten Abend: einer mit großem G vorne.
+Dieselbe Kern-Haltung — Auflösung des Ich, „kein Guru sein" — mit gegensätzlichem institutionellem Ausgang. Goenka sicherte „die Technik, nicht der Lehrer" strukturell ab, mit aufgezeichneten Anweisungen und Lehrern ohne Honorar; Shi Heng Yi kommt aus einer Ordnung, in der der Lehrer Vater heißt, und will heute nicht mehr Meister genannt werden. Goenka über den Guru, den die Schüler erwarten, am sechsten Abend: einer mit großem G vorne.
 
 ### → [[Erich Fromm — Im Namen des Lebens]]
 
