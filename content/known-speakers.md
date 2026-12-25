@@ -3,6 +3,9 @@ title: Known Speakers — DenkerVita Index
 tags: [meta]
 ---
 
+## Florian Bieber
+**Status:** ✓ Vollanalyse → [[DenkerVita/Florian Bieber]]
+
 ## Jim Al-Khalili
 **Status:** ✓ Vollanalyse → [[DenkerVita/Jim Al-Khalili]]
 

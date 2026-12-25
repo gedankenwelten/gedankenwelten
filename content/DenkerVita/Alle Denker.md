@@ -1497,6 +1497,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 - [[DenkerVita/Emily Broad Leib|Emily Broad Leib]] — Juristin an der Harvard Law School, Gründerin der Food Law and Policy Clinic; Lebensmittelspenden statt Deponie, durch Gesetz oder Steueranreiz
 - [[DenkerVita/Lisa Moon|Lisa Moon]] — Präsidentin des Global FoodBanking Network (seit 2015); sieht Freiwillige als Teil der Lösung, wenn Staaten das Geld ausgeht
 - [[DenkerVita/Coluche|Coluche]] — Komiker und Schauspieler (1944–1986), gründete 1985 die Restos du Cœur als Winterhilfe, die es 40 Jahre später noch gibt
+- [[DenkerVita/Florian Bieber|Florian Bieber]] — Politikwissenschaftler und Zeithistoriker (geb. 1973), Universität Graz; liest den Balkan als Seismografen und erforscht, wie Autokraten Macht gewinnen und verlieren; *Was Autokraten fürchten* (2026)
 - [[DenkerVita/John van Hengel|John van Hengel]] — Begründer der Food Banks, eröffnete 1967 in Phoenix die erste und gründete 1976 Second Harvest, heute Feeding America
 - [[DenkerVita/Carl Schmitt|Carl Schmitt]] — Staatsrechtler (1888–1985); Ausnahmezustand, Freund und Feind, Demokratie ohne Liberalismus; ab 1933 Rechtfertiger des NS-Regimes; *Der Begriff des Politischen*, *Legalität und Legitimität*
 - [[DenkerVita/Jens Hacke|Jens Hacke]] — Historiker und Politikwissenschaftler (geb. 1973 in Bonn); Liberalismus der Zwischenkriegszeit, Herausgeber von Moritz Julius Bonn; *Existenzkrise der Demokratie* (2018)

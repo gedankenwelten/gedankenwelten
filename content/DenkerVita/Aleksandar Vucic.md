@@ -107,6 +107,7 @@ Ein eigenes Buch von ihm haben wir nicht gefunden. Seine öffentliche Arbeit sin
 ## Verbindungen zu anderen Denkern
 
 - [[DenkerVita/Filip Balunovic|Filip Balunović]] — Der Belgrader Bewegungsforscher beschreibt Vučićs Herrschaft als „autoritäre Reise“ über Patronage und Medien; nach der Wahl sah er nicht nur einen Regierungswechsel, sondern den Sieg der Idee einer neuen Gesellschaft.
+- [[DenkerVita/Florian Bieber|Florian Bieber]] — Der Grazer Politikwissenschaftler beschreibt Vučićs Herrschaft als Pyramide, die auf eine Person zuläuft, und hält seine Rückkehr nach der Niederlage für unwahrscheinlich.
 - [[DenkerVita/Alek Kavcic|Alek Kavčić]] — Der Ingenieur, dessen Stiftung Lehrkräften ohne Lohn half, vergleicht Vučićs Weg vom Informationsminister zum Präsidenten mit dem eines Propagandaministers, der nach dem Sturz seines Herrn an die Macht kommt.
 - [[DenkerVita/Ulf Roeller|Ulf Röller]] — Der ZDF-Korrespondent berichtete vom Wahlabend, an dem Vučić die Niederlage einräumte, und dämpfte zugleich die Freude über die Sieger.
 - [[DenkerVita/Wladimir Putin|Wladimir Putin]] — Moskau unterstützte Vučić; dessen Linie war der EU-Weg ohne Russland-Sanktionen und ohne Bruch mit dem Kreml.

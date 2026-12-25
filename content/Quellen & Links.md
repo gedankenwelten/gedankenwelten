@@ -6,6 +6,17 @@ tags:
   - links
 ---
 
+## Florian Bieber — Serbien vor und nach der Abwahl (2026)
+
+| | |
+|---|---|
+| **Gespräch / Podcast** | [Das Kapital in der Krise](https://www.youtube.com/watch?v=6vKxniRD-G8&t=9794) (Einmischen! Politik Podcast, Jenny Günther, geführt am 30.04.2026, veröffentlicht am 18.11.2026), Teil ab 2:43:14 |
+| **Interviews nach der Wahl** | [Die Presse, 16.12.2026](https://www.diepresse.com/41552623/die-explosionskatastrophe-erhoeht-den-druck-auf-serbiens-studenten) · [OBCT, 22.12.2026](https://www.balcanicaucaso.org/en/cp_article/florian-bieber-2027-begins-with-the-door-wide-open-to-a-more-democratic-region/) |
+| **Buch** | [*Was Autokraten fürchten*](https://www.aufbau-verlage.de/ch-links-verlag/was-autokraten-furchten/978-3-96289-253-1), Ch. Links 2026 |
+| **Notiz** | [[Spuren/Abgewaehlt-kehrt-die-Demokratie-zurueck]] (Eintrag 25.12.2026) |
+| **DenkerVita** | [[DenkerVita/Florian Bieber]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Wuttig_Einmischen_Transkript.txt` (ab 162:47) |
+
 ## Musa Deli — Kinder, die für ihre Eltern entscheiden (2026)
 
 | | |

@@ -17,7 +17,7 @@ status: offen
 konfidenz: 55%
 review-takt: 21-tage
 eroeffnet: 2026-10-28
-aktualisiert: 2026-12-22
+aktualisiert: 2026-12-25
 description: "Ungarn und Serbien haben ihre Autoritären abgewählt, Brasilien hat ihre Rückkehr knapp verhindert. Der leichtere Teil ist geschafft. Gelingt der Rückbau, ohne das Werkzeug des Vorgängers?"
 raetsel: "Der Schlüssel, der die Tür verschloss, passt auch, um sie zu öffnen. Wer ihn dreht, hält ihn danach in der Hand."
 ---
@@ -43,12 +43,76 @@ raetsel: "Der Schlüssel, der die Tür verschloss, passt auch, um sie zu öffnen
 > fragt, was danach kommt: ob die Gewinner den Staat zurückbauen können, ohne dabei das Werkzeug ihrer Vorgänger zu
 > benutzen, und ob die Abgewählten wiederkommen.
 
-*Stand 22.12.2026 · unsere Einschätzung: 55 %, unverändert seit der Eröffnung am 28.10. · Seit heute mit Israel als
+*Stand 25.12.2026 · unsere Einschätzung: 55 %, unverändert seit der Eröffnung am 28.10. · Seit dem 22.12. mit Israel als
 viertem Fall · Was wir vermuten und woran wir merken, ob wir falsch liegen, steht [[#Die These|unter dem Verlauf]].*
 
 ---
 
 ## Verlauf
+
+### 2026-12-25 — Serbien: Florian Bieber, vor und nach der Abwahl gehört (Konfidenz unverändert 55 %)
+
+**Befund:** *(1) Serbien heute.* Am 23.12. ernannte Interimspräsident Čupić den Ökonomen Dejan Šoškić zum designierten
+Ministerpräsidenten, vorgeschlagen von der Studentenliste. Das Parlament könnte die Regierung Mitte Januar wählen
+([AP, 23.12.](https://apnews.com/article/serbia-students-prime-minister-designate-24d6717f215ccd252fe9d23209a8ee08)), die
+Frist endet am 15. Februar ([Balkan Insight, 23.12.](https://balkaninsight.com/2026/12/23/serbias-student-list-nominates-ex-central-bank-governor-for-pm/bi/)).
+Šoškić leitete von 2010 bis 2012 die Nationalbank und trat zurück, nachdem ein Gesetz ihre Unabhängigkeit eingeschränkt
+hatte ([tagesschau, 23.12.](https://www.tagesschau.de/ausland/europa/serbien-ministerpraesident-100.html)). Vučićs Partei SNS
+boykottiert die Präsidentenwahl am 27.12. ([New Union Post, 22.12.](https://newunionpost.eu/2026/12/22/serbia-presidential-election-2026-guide/)).
+Vučić führt sie seit dem 17.12. wieder selbst ([B92, 17.12.](https://www.b92.net/info/politika/294477/vucic-ponovo-preuzeo-celo-sns-a-cast-mi-je-zajedno-cemo-se-boriti-za-bolju-srbiju/vest)).
+Am 21.12. wurde sein Parteivize Miloš Vučević, früher Ministerpräsident, mit acht weiteren festgenommen; der Verdacht lautet auf
+Amtsmissbrauch, Geldwäsche und Steuerhinterziehung. Vučić spricht von „politischer Verfolgung“
+([Al Jazeera, 21.12.](https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption)).
+
+*(2) Bieber vor der Wahl.* Der Politikwissenschaftler Florian Bieber von der Universität Graz
+(→ [[DenkerVita/Florian Bieber|DenkerVita]]) sprach mit Jenny Günther vom Podcast *Einmischen!* am 30. April 2026,
+knapp drei Wochen nach Orbáns Abwahl und ein halbes Jahr vor der Vučićs; veröffentlicht wurde das Gespräch erst am 18. November.
+Ob die Studierenden Erfolg haben würden, konnte er *„noch nicht beurteilen“* ([▶ 3:29:19](https://www.youtube.com/watch?v=6vKxniRD-G8&t=12559)). Drei Einschätzungen
+gab er ab. Gewählte Autokraten lassen sich abwählen, auch wenn ihre Wahlen weder fair noch frei sind, weil sie die demokratische
+Fassade brauchen ([▶ 3:27:48](https://www.youtube.com/watch?v=6vKxniRD-G8&t=12468)). Verliere Vučić die Macht, *„würde das gesamte System zusammenbrechen“*, denn es sei noch
+stärker auf eine Person ausgelegt als in Ungarn ([▶ 3:24:26](https://www.youtube.com/watch?v=6vKxniRD-G8&t=12266)). Und schwer werde, was danach kommt. *„Wie schafft man
+einen Machtwechsel ohne diese Leute?“* sei die große Frage, die sich gerade in Ungarn stelle ([▶ 3:25:23](https://www.youtube.com/watch?v=6vKxniRD-G8&t=12323)). Für Serbien
+nennt er die Größenordnung: Nach offiziellen Angaben gehörten zehn Prozent der Bevölkerung der Partei an, viele nur wegen einer Stelle, bis hinunter zum Schulleiter. Die Hoffnung der Abgewählten sei, dass die Menschen
+unzufrieden werden, die Sieger sich zerstreiten und ein Comeback möglich wird ([▶ 3:26:17](https://www.youtube.com/watch?v=6vKxniRD-G8&t=12377)). Bieber glaubte eher
+nicht daran und sah Vučić in Dubai. In fünf Jahren, schätzte er, sei Vučić nicht mehr an der Macht
+und Serbien *„keine scheinende Demokratie“*, aber ein Land, das in einem
+langsamen Prozess wieder zu sich finde; mit solchen Vorhersagen liege er allerdings *„sicherlich falsch“* ([▶ 3:44:26](https://www.youtube.com/watch?v=6vKxniRD-G8&t=13466)).
+
+*(3) Bieber nach der Wahl.* Am 16.12. nannte er die Wahrscheinlichkeit, dass Vučić sich erholt, „gering“; Serbiens Institutionen
+hätten seit der Niederlage „bereits erstaunlich viel getan“. Auf die Frage, ob man mit den Vollversammlungen der Studierenden auf Dauer regieren
+könne, sagte er: *„Nein, das kann man nicht“* ([Die Presse](https://www.diepresse.com/41552623/die-explosionskatastrophe-erhoeht-den-druck-auf-serbiens-studenten)).
+Am 22.12. sah er das größte Risiko in der Bewegung selbst. Ihre Versammlungen seien seit über einem Jahr zu klein, um
+repräsentativ zu sein, die Suche nach einem Ministerpräsidenten sei verworren und undurchsichtig gewesen. Gebe die Bewegung die Macht an
+Abgeordnete und Regierung ab, lasse sich viel vom alten Machtapparat abbauen, und auch eine Rückkehr Vučićs werde unwahrscheinlicher.
+Würden die Risse größer, drohe eine Krise zu einer Zeit, in der die Parteien äußerst schwach sind; außer der SNS sitzt keine im Parlament
+([OBCT, 22.12.](https://www.balcanicaucaso.org/en/cp_article/florian-bieber-2027-begins-with-the-door-wide-open-to-a-more-democratic-region/), unsere Übersetzung).
+
+**Deutung:** Dass sich ein gewählter Autokrat abwählen lässt, hat sich in Serbien bestätigt. Diese Wahl hatte Bieber nicht
+vorhergesagt, und sie fiel deutlicher aus, als nach seinen Worten irgendjemand ernsthaft erwartet hatte. Der Zusammenbruch des Systems ist bisher nur zur Hälfte eingetreten: Ehemalige Spitzenleute wurden festgenommen, aber
+Vučićs Bündnis bekam rund 40 Prozent der Stimmen, und er selbst ist in Serbien und führt seine Partei. Für unsere These heißt das
+zweierlei. Zwei der drei Stellen, an denen ein Rückbau hängen bleibt, nennt auch Bieber, die Ämter und die Rückkehr der Abgewählten; bei den Ämtern
+reicht sein Blick tiefer als unserer, bis in die Schulen. Und er nennt eine Stelle, die bei uns fehlt: die Sieger
+selbst, wenn eine Bewegung die Macht nicht aus der Hand geben kann. Wir halten das hier fest und ändern die These nicht nachträglich.
+Wie eine Rückkehr zustande kommt, hat er schon 2018 für den Westbalkan beschrieben: Die Reformregierungen der frühen 2000er
+Jahre brachen nicht entschieden mit den autoritären Praktiken, und das erleichterte den nächsten Autokraten den Weg
+([Bieber 2018](https://doi.org/10.1080/21599165.2018.1490272), Aufsatz, nur die Zusammenfassung gelesen).
+
+Die Konfidenz bleibt, wo sie war. Šoškić ist nominiert und noch nicht gewählt, und eine Stimme, so kundig sie ist, ersetzt keinen Befund.
+
+**Gegenbeobachtung (Pflicht):** **(1)** Bieber selbst spricht eher gegen unsere These. Er sieht für den Wandel weiter gute Chancen, bei
+erheblichen Risiken. An unserem Maßstab misst er dabei nicht, und ein Gelingen in Serbien allein würde die These noch nicht widerlegen. **(2)** Er steht der Bewegung nahe: An
+Schweigeminuten nahm er selbst teil ([▶ 3:05:38](https://www.youtube.com/watch?v=6vKxniRD-G8&t=11138)), und Vučićs Regierung ließ mehrere Mitglieder seiner Beratergruppe BiEPAG nicht
+einreisen (OBCT). Seine Warnungen an die Studierenden wiegen darum schwerer, seine Zuversicht leichter. **(3)** Šoškić hat schon
+einmal ein Amt aufgegeben, weil ihm die Unabhängigkeit der Institution wichtiger war. Das spricht dagegen, dass er sie als
+Regierungschef angreift, beweist es aber nicht. **(4)** Vučević ist Abgeordneter und zweiter Mann der größten Oppositionspartei.
+Hier gilt dieselbe Frage wie beim *Informer*-Chef am 03.12.: ob Gerichte das Verfahren tragen.
+
+**Zwischensignale bis zum Review:** Ergebnis und Beteiligung am 27.12. · ob Šoškić bis zum 15. Februar gewählt wird und wer
+seine Minister aussucht, Abgeordnete oder Versammlungen · die Ursache der Explosionen in der Sprengstofffabrik von Barič, bei denen im Dezember
+mindestens 20 Menschen starben; Sabotage ist nicht ausgeschlossen, Moskau bestreitet eine Beteiligung
+([Guardian, 23.12.](https://www.theguardian.com/world/2026/dec/23/serbia-student-movement-picks-new-pm-dejan-soskic)).
+
+*Nur Serbien geprüft. Der Review aller vier Länder folgt nach der Wahl am 27.12.*
 
 ### 2026-12-22 — Israel kommt als vierter Fall dazu (Konfidenz unverändert 55 %)
 
@@ -326,8 +390,8 @@ Ein Regierungswechsel ist an einem Wahlabend vorbei. Ein Regimewechsel dauert Ja
 steckenbleiben oder in sein Gegenteil kippen.
 
 Die drei Fälle stehen an verschiedenen Stellen desselben Weges. **Serbien** war bei der Eröffnung dieser Spur drei Tage
-alt, dort geht es um die Übergabe *(Stand 22.12.: Interimspräsident ist seit dem 19.11. Aleksandar Čupić, die
-Präsidentenwahl ist für den 27.12. angesetzt)*. **Brasilien** hat das 2022 abgewählte Lager ein zweites Mal geschlagen, diesmal bei seinem Versuch
+alt, dort geht es um die Übergabe *(Stand 25.12.: Interimspräsident ist seit dem 19.11. Aleksandar Čupić,
+designierter Ministerpräsident seit dem 23.12. Dejan Šoškić, die Präsidentenwahl ist für den 27.12. angesetzt)*. **Brasilien** hat das 2022 abgewählte Lager ein zweites Mal geschlagen, diesmal bei seinem Versuch
 zurückzukommen; dort geht es darum, ob die Verlierer das Ergebnis anerkennen. **Ungarn** ist ein halbes Jahr weiter und steckt mitten im Rückbau. **Polen** ist kein Fall der
 Spur, sondern ihr Vorläufer: Dort wurde die PiS 2023 abgewählt, und 2025 gewann ihr Kandidat Nawrocki die
 Präsidentschaft. Er blockiert seither die Justizreform per Veto.
@@ -438,6 +502,10 @@ brasilianische Wahlgericht (TSE) im Dezember · neue Vetos in Polen · die Umfra
 >   mit dem Vermerk, dass die Vorwürfe strafrechtlich sind und ein Gericht darüber entscheidet.
 > - **22.12.2026:** Israel ist jetzt dabei, weil die Regel es verlangt, und die Regel stand vor dem Ergebnis fest. Der
 >   Vorbehalt oben bleibt: Es ist der leichteste der vier Fälle. Gelingt er, soll er die Bilanz der anderen nicht schönen.
+> - **25.12.2026:** Bei Bieber greift das Auge zuerst nach den Warnungen, denn sie passen zu unserer These. Er selbst zieht aus
+>   ihnen den anderen Schluss und hält ein Gelingen für gut möglich. Darum steht seine Zuversicht in der Gegenbeobachtung an
+>   erster Stelle. Und die Probe aus „Abneigung“: Hätte Vučić den zweiten Mann der größten Oppositionspartei festnehmen lassen,
+>   stünde das hier als Warnsignal. Bei Vučević steht es genauso da, mit dem Verdacht der Staatsanwaltschaft daneben.
 
 ---
 
@@ -460,6 +528,16 @@ brasilianische Wahlgericht (TSE) im Dezember · neue Vetos in Polen · die Umfra
 | **Israel — Regierungslager** | Netanjahu: *„We must put an end to this madness“*, fordert eine „Zionist unity government“ ([Al Jazeera, 02.12.](https://www.aljazeera.com/news/2026/12/2/whats-behind-netanyahus-call-for-protests-against-eisenkots-coalition)) | eine Regierung ohne ihn als Gefahr | geschäftsführender Premier, Partei im Streit |
 | **Israel — arabische Minderheit** | Ofer Cassif (Gemeinsame Liste): Netanjahus Rhetorik sei „dangerous“ und erinnere an die Zeit vor dem Mord an Rabin (ebd.) | Warnung vor Gewalt | häufiges Ziel rechter Angriffe; seine Liste ist die, auf deren Enthaltung eine Mehrheit angewiesen wäre |
 | **Region** | Nour Odeh, Al-Jazeera-Korrespondentin in Ramallah: Bennetts *„manoeuvres have now backfired“* ([Al Jazeera, 03.12.](https://www.aljazeera.com/news/2026/12/3/six-israeli-mps-defect-from-bennetts-party-enter-talks-with-eisenkot)) | Bennett wollte eine Einheitsregierung mit Netanjahu erzwingen | Al Jazeera, katarisch |
+| **Globaler Süden** | noch nicht erhoben | — | der Ring fehlt weiter |
+
+**Nachtrag 25.12.2026 — Serbien, zwei Monate nach der Abwahl**
+
+| Ring | Stimme | Lesart | Provenienz |
+|---|---|---|---|
+| **Serbien — abgewähltes Lager** | Vučić: „revolutionärer Terror“, politische Verfolgung ([Al Jazeera, 21.12.](https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption)) | die Festnahmen als Rache der Sieger | Parteichef der SNS, selbst betroffen |
+| **Serbien — Wissenschaft** | Dejan Bursać, Fakultät für Politikwissenschaft Belgrad: Eine Lage mit einer so waagerechten, führerlosen Bewegung habe es in der neueren politischen Weltgeschichte noch nie gegeben ([RFE/RL, 11.12.](https://www.rferl.org/a/student-list-serbia-prime-minister/33917831.html)) | etwas Neues ohne Vorbild; die Regierungsbildung wirke wohl auch deshalb lang, weil viele sofort Ergebnisse erwarten | Professor in Belgrad, zitiert von einem US-Auslandssender |
+| **Region / Nachbarn** | Kosovos Premier Albin Kurti: Er wisse, wer in Serbien die Macht verloren habe, aber nicht, wer sie gewonnen habe (zitiert in einer Frage der [Presse, 16.12.](https://www.diepresse.com/41552623/die-explosionskatastrophe-erhoeht-den-druck-auf-serbiens-studenten)) | offen, wofür die neue Mehrheit steht | erbitterter Gegner Vučićs; nur aus zweiter Hand |
+| **EU** | Die Europäische Volkspartei setzt am 08.12. einstimmig die Mitgliedschaft der SNS aus und prüft nach zwölf Monaten neu ([EVP](https://www.epp.eu/news/epp-political-assembly-votes-to-suspend-sns-membership)) | Abstand zum früheren Partner, sechs Wochen nach dessen Niederlage | die Parteienfamilie, in der die SNS assoziiertes Mitglied ist |
 | **Globaler Süden** | noch nicht erhoben | — | der Ring fehlt weiter |
 
 ---
@@ -544,9 +622,11 @@ Die Studierenden selbst nach dem Sieg: Golub senkt die Erwartungen, Bogdan gibt 
 **Forschung**
 - Nord, Angiolillo, Lundstedt, Wiebrecht, Lindberg: *When autocratization is reversed: episodes of U-Turns since 1900.* Democratization 2025. [Marina Nord u. a. 2025](https://doi.org/10.1080/13510347.2024.2448742)
 - Bianchi, Cheeseman, Cyr: *The Myth of Democratic Resilience.* Journal of Democracy 2025. [Matías Bianchi u. a. 2025](https://doi.org/10.1353/jod.2025.a964563)
+- Bieber: *Patterns of competitive authoritarianism in the Western Balkans.* East European Politics 2018. [Florian Bieber 2018](https://doi.org/10.1080/21599165.2018.1490272)
 
 **Serbien**
 - [European Western Balkans, 25.10.2026](https://europeanwesternbalkans.com/2026/10/25/the-student-list-won-snap-parliamentary-elections-in-serbia/) · [Euronews, 25.10.2026](https://www.euronews.com/2026/10/25/vucic-concedes-defeat-in-pivotal-serbian-elections-says-student-movement-has-won) · [ZDFheute](https://www.zdfheute.de/politik/ausland/serbien-vucic-niederlage-wahl-100.html) · [Kyiv Independent](https://kyivindependent.com/russian-friendly-vucic-concedes-defeat-to-student-protest-movement-in-serbian-election/) · [N1 zu V-Dem 2026](https://n1info.rs/english/news/v-dem-institute-report-says-serbia-election-autocracy/)
+- Florian Bieber: [Gespräch mit Jenny Günther, *Einmischen!*, ab 2:43:14](https://www.youtube.com/watch?v=6vKxniRD-G8&t=9794) (geführt am 30.04.2026, veröffentlicht am 18.11.2026) · [Die Presse, 16.12.2026](https://www.diepresse.com/41552623/die-explosionskatastrophe-erhoeht-den-druck-auf-serbiens-studenten) · [OBCT, 22.12.2026](https://www.balcanicaucaso.org/en/cp_article/florian-bieber-2027-begins-with-the-door-wide-open-to-a-more-democratic-region/)
 
 **Brasilien**
 - [CBS, 25.10.2026](https://www.cbsnews.com/news/brazil-presidential-runoff-lula-flavio-bolsonaro/) · [Gazeta do Povo](https://www.gazetadopovo.com.br/republica/moraes-ordena-cancelamento-de-passaporte-de-flavio-bolsonaro-apos-eleicoes/) · [Brasil de Fato, 26.10.2026](https://www.brasildefato.com.br/2026/10/26/pf-apreende-passaporte-de-flavio-bolsonaro-que-volta-a-questionar-resultado-das-urnas/) · [NDMais](https://ndmais.com.br/politica/flavio-bolsonaro-sendor-eua-stf-moraes-lula/) · [Universität Göteborg zu V-Dem](https://www.gu.se/en/news/democratic-backslide-a-threat-to-free-elections-globally)

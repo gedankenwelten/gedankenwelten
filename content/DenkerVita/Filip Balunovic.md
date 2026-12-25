@@ -90,6 +90,7 @@ Wir ordnen Balunović der akademischen Linken zu: Er forscht über die Wiederbel
 
 ## Verbindungen zu anderen Denkern
 
+- [[DenkerVita/Florian Bieber|Florian Bieber]] — Balunović sieht hinter Vučić ein Netz globaler Interessen, Bieber eine Pyramide, die auf einen Mann zuläuft. Davon hängt ab, wie viel mit ihm fällt.
 - [[DenkerVita/Anton Jaeger|Anton Jäger]] — Jäger sieht Protest ohne Institution verpuffen, Balunović misst den Erfolg an einer widerstandsfähigeren Gesellschaft; Serbien, wo aus führerlosen Plenen erst eine Wahlliste wurde, ist der Fall, an dem sich beide prüfen lassen.
 - [[DenkerVita/Robin Celikates|Robin Celikates]] — Beide lesen Bewegungen als Orte, an denen gewöhnliche Menschen Kritik und Wissen selbst hervorbringen.
 - [[DenkerVita/Ernst Gelegs|Ernst Gelegs]] — Gelegs trennt Regierungswechsel und Regimewechsel, Balunović geht nach der Wahl weiter: gewonnen habe die Idee einer neuen Gesellschaft; wer recht behält, verfolgt die Spur „Abgewählt“.
