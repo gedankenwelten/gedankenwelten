@@ -107,6 +107,7 @@ Die Spur [[Spuren/Duldet-die-Linke-Antisemitismus|Duldet die Linke Antisemitismu
 - [[DenkerVita/Andreas Audretsch|Andreas Audretsch]] — Beide wollen unterschiedliche Ansprachen, die sich ergänzen, und kein Einheitsbündnis gegen die AfD.
 - [[DenkerVita/Jan van Aken|Jan van Aken]] — Ihr früherer Co-Vorsitzender, mit dem sie die Linke 2025 über Haustürgespräche und die Mietenfrage zurück in den Bundestag führte.
 - [[DenkerVita/Gregor Gysi|Gregor Gysi]] — Der dienstälteste Abgeordnete ihrer Fraktion zieht die Linie beim Existenzrecht Israels enger: Wer es bestreitet, soll notfalls aus der Partei ausgeschlossen werden.
+- [[DenkerVita/Der Dara|Der Dara]] — Der YouTuber berät ihre Partei und nimmt ihren Auftritt bei Lanz als Beispiel dafür, dass Seriosität im Netz Reichweite koste.
 
 ## Gedankenwelten-Notes
 

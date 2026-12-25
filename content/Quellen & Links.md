@@ -6,6 +6,15 @@ tags:
   - links
 ---
 
+## Der Dara — Vita, Stand Dezember 2026
+
+| | |
+|---|---|
+| **Interview** | [„Der Faschismus gewinnt, weil er unterhaltsamer ist“](https://taz.de/Linker-Influencer-packt-aus/!6216352/) (taz, 26.09.2026) |
+| **Videos** | [Weihnachtsansprache](https://www.youtube.com/watch?v=Bfzr1bfzV1o) (24.12.2026) · [Fragerunde Juli](https://www.youtube.com/watch?v=mebwWbiAAug) · [Fragerunde August](https://www.youtube.com/watch?v=jHYjXMP41jI) · [Stand der Verfahren](https://www.youtube.com/watch?v=NH4jEpfDsH0) (15.08.2026) |
+| **Berichte** | [WELT, 22.04.2025](https://www.welt.de/politik/deutschland/article255977150/Getoetete-Ann-Marie-Linken-Berater-Sasmaz-nach-Kommentar-ueber-trauernden-Vater-in-der-Kritik.html) · [Berliner Zeitung, 20.04.2025](https://www.berliner-zeitung.de/article/kommentar-zu-vater-von-messerattacken-opfer-von-brokstedt-linken-berater-in-der-kritik-2318096) |
+| **DenkerVita** | [[DenkerVita/Der Dara]] |
+
 ## Maja Göpel — Wer darf auschecken? (2025)
 
 | | |
