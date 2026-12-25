@@ -326,6 +326,10 @@ Teil 3 der Reihe. Tscharntke lehrt an derselben Göttinger Fakultät wie von Tie
 
 Fiedler zählt den Nahrungsverlust insektenfressender Vögel zu den Problemen vor unserer Haustür und warnt davor, alle Verluste auf die Sahara zu schieben.
 
+### → [[Geistesblitz/Lesch, Teichmann, Herrmann, Traidl-Hoffmann — Wie man Hitzetote zaehlt#Die Zahl, die wuchs|Hitzetote: Wie man zählt, was auf keinem Totenschein steht]]
+
+Noch eine Zahl, die aus einem Modell kommt und der man vorwirft, sie sei zurechtgerechnet. Bei den Hitzetoten von 2026 stieg die Schätzung mit jedem Bericht, und das Institut sagt offen, warum.
+
 ---
 
 ## Weiterdenken

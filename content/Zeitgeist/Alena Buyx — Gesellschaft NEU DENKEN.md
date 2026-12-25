@@ -445,6 +445,10 @@ Im Mai 2020, mitten in der ersten Welle, las Meier Camus' *Pest* als Roman über
 
 Zeigt Altersforschung, die um den Körper kämpft, statt ihn abzuschreiben, auch sie mit Milliarden von Investoren und der Frage, wer sich das Ergebnis leisten kann.
 
+### → [[Geistesblitz/Lesch, Teichmann, Herrmann, Traidl-Hoffmann — Wie man Hitzetote zaehlt#Samstag in Köln|Hitzetote: Wie man zählt, was auf keinem Totenschein steht]]
+
+Die Notaufnahmen im Kölner Raum, von denen Buyx' Kolleginnen schrieben, aus der Sicht eines Rettungssanitäters. Und die Frage, wie man die vielen Toten dieser Woche zählt.
+
 ---
 
 ## Weiterdenken

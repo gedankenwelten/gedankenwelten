@@ -118,6 +118,7 @@ Sie selbst sagt, sie sei „sehr blauäugig“ in den Beruf gegangen: Über Chem
 - [[DenkerVita/Torsten Wilholt|Torsten Wilholt]] — Beide halten Forschung nicht für wertfrei und verorten die Werte verschieden, so unsere Lesart. Nguyen-Kim sieht sie dort einfließen, wo der kleine messbare Punkt aufhört. Für den Philosophen Wilholt stecken sie schon in der Entscheidung, welchen Irrtum man eher in Kauf nimmt.
 - [[DenkerVita/Jacob Beautemps|Jacob Beautemps]] — Beide sind promoviert und mit Wissenschaft auf YouTube bekannt geworden. Bei der Verleihung seiner Made in Germany Awards 2026 stellte sie in einem Einspieler Medizinerinnen vor. Beautemps hat erforscht, wie Erklärvideos wirksamer werden; Nguyen-Kim kann nicht messen, ob ihre Arbeit über das eigene Publikum hinaus wirkt, ist davon aber überzeugt.
 - [[DenkerVita/Molly Crockett|Molly Crockett]] — Crockett erzählt in einem TED-Vortrag, wie aus einer ihrer Studien Schlagzeilen über Käsebrote wurden und dass ein Hirnbild einen Artikel überzeugender macht. Nguyen-Kim sagt über Bilder von Frauen- und Männergehirnen, in jeder Abbildung stecke eine Vereinfachung.
+- [[DenkerVita/Harald Lesch|Harald Lesch]] — Beide erklären im ZDF und auf YouTube die Wissenschaft. Lesch sagt beim Klima: „Wir haben ein Handlungsproblem.“ Nguyen-Kim sucht den Grund im Gefühl.
 
 ---
 

@@ -101,6 +101,7 @@ Kritik kommt von mehreren Seiten. Der marxistische Historiker Perry Anderson war
 
 ## Gedankenwelten-Notes
 
+- [[Geistesblitz/Lesch, Teichmann, Herrmann, Traidl-Hoffmann — Wie man Hitzetote zaehlt|Hitzetote: Wie man zählt, was auf keinem Totenschein steht]] — die Klassenfrage hinter der Klimaanlage und ein Lachen in Peking (Surplus 2026)
 - [[Zeitgeist/Adam Tooze und Maja Goepel — Die Polykrise|Adam Tooze und Maja Göpel — Die Polykrise]] — woher der Begriff kommt, und warum wir uns seit dreißig Jahren wiederholen (Surplus 2026)
 - [[Adam Tooze — Krise und demokratische Gelegenheit]] — Mehrheit statt Konsens, Freund und Feind von links, offener Streit mit Maja Göpel (Utopie-Konferenz, Leuphana 2024)
 - [[Adam Tooze — Pentagon vs. Anthropic]] — die Kontrolle über die KI als Machtfrage zwischen Staat und Konzern (Surplus 2026)

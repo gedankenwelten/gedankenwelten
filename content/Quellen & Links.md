@@ -16,6 +16,17 @@ tags:
 | **DenkerVita** | [[DenkerVita/Stefan Kuehl]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Einmischen_HirschhausenKuehl_Transkript.txt` (genauer: `Einmischen_HirschhausenKuehl_pTU723RE1ug.whisper.vtt`, Sprecher: `…_Sprecher_Teil2.txt`) |
 
+## Lesch, Teichmann, Herrmann, Traidl-Hoffmann — Hitzetote (2026)
+
+| | |
+|---|---|
+| **Video** | [Sorry, keine guten Nachrichten](https://www.youtube.com/watch?v=R3BtK1_z1UY) (Terra X Lesch & Co, 25.08.2026, 39 Min.) |
+| **Dazu** | [Jahrhunderthitze: Die stille Gefahr](https://www.youtube.com/watch?v=aBAv_Wuoo2E) (Terra X, 24.09.2026) · [Was extreme Sommer uns wirklich kosten](https://www.youtube.com/watch?v=0DfrrAoSXHc) (Surplus, Adam Tooze, 07.08.2026) |
+| **Daten** | [RKI, Wochenbericht KW 37/2026](https://www.rki.de/DE/Themen/Gesundheit-und-Gesellschaft/Gesundheitliche-Einflussfaktoren-A-Z/H/Hitze/Bericht_Hitzemortalitaet.html) · [Destatis, Hitze als Todesursache](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/07/PD26_N045_231.html) |
+| **Notiz** | [[Geistesblitz/Lesch, Teichmann, Herrmann, Traidl-Hoffmann — Wie man Hitzetote zaehlt]] |
+| **DenkerVita** | [[DenkerVita/Harald Lesch]] · [[DenkerVita/Luis Teichmann]] · [[DenkerVita/Martin Herrmann]] · [[DenkerVita/Claudia Traidl-Hoffmann]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Lesch_Hitzetote_Transkript.txt` · `Lesch_Jahrhunderthitze_Transkript.txt` · `Tooze_Extreme_Sommer_Transkript.txt` |
+
 ## Ulrike von Hirschhausen — Eingefrorene Konflikte (2026)
 
 | | |

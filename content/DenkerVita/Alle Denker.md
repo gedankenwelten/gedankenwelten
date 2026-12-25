@@ -534,6 +534,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Herfried Münkler|Herfried Münkler]]** — Politikwissenschaftler, bis 2018 Professor für Theorie der Politik an der HU Berlin; *Die neuen Kriege* (Entstaatlichung, Asymmetrisierung, Autonomisierung), postheroische Gesellschaft, Imperium vs. Hegemonie, Deutschland als ungewollte Zentralmacht; *Welt in Aufruhr* (2023), *Macht im Umbruch* (2025)
 
+**[[DenkerVita/Martin Herrmann|Martin Herrmann]]** — Arzt und Berater (*1957), Mitgründer und bis Herbst 2026 Vorsitzender der Allianz Klimawandel und Gesundheit (KLUG); Hitze ist für ihn ein Sterben in Zeitlupe und gehört ins Gesundheitswesen
+
 **[[DenkerVita/Ulrike Herrmann|Ulrike Herrmann]]** — Wirtschaftsjournalistin (*taz*), gelernte Bankkauffrau, Historikerin und Philosophin; grünes Schrumpfen statt grünem Wachstum, die britische Kriegswirtschaft 1940 als Modell einer privaten demokratischen Planwirtschaft, technisch machbar ≠ ökonomisch effizient; Keynesianerin gegen Marx *und* Neoliberale, die beide Ausbeutung für das Funktionsprinzip halten; *Das Ende des Kapitalismus* (2022), *Geld als Waffe* (2026)
 
 **[[DenkerVita/Hanna Notte|Hanna Notte]]** — Politikwissenschaftlerin, leitet das Eurasien-Programm des CNS (Berlin), Senior Associate am CSIS; Russlands Außenpolitik, Nahost, Rüstungskontrolle — *We Shall Outlast Them* (2026): wie Moskau nach 2022 den Globalen Süden mobilisierte und die sowjetische Dankbarkeit allein beerbte
@@ -733,6 +735,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Giacomo Lepri|Giacomo Lepri]]** — Anthropologe und Landwirt, Präsident der römischen Genossenschaft Coraggio; stritt mit anderen dafür, dass die Stadt brachliegendes Land an Junge ohne Hof verpachtet
 
 **[[DenkerVita/Martyna Linartas|Martyna Linartas]]** — Politikwissenschaftlerin und Ungleichheitsforscherin (Postdoc FU Berlin), Projektleiterin von ungleichheit.info; *Unverdiente Ungleichheit* (2025); Deutschland als Erbengesellschaft, Erbschaftsteuer als Bagatellsteuer, Grunderbe als ein Baustein; „Team Demokratin“, „Team Postwachstum“
+
+**[[DenkerVita/Harald Lesch|Harald Lesch]]** — Astrophysiker und Naturphilosoph (*1960, LMU München), Fernseherzähler von alpha-Centauri bis Terra X; vom Himmel zur Erde gewechselt: Beim Klima fehle das Handeln, das Wissen sei da
 
 **[[DenkerVita/Igor Levit|Igor Levit]]** — Pianist, mischt sich als Staatsbürger gegen die AfD und gegen Antisemitismus ein
 
@@ -1267,7 +1271,11 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Thich Nhat Hanh|Thich Nhat Hanh]]** — Zen-Meister, Engaged Buddhism, Plum Village; Vier Edle Wahrheiten als Interbeing-Verbund, Sahabhū, Vier Nährstoffe
 
+**[[DenkerVita/Claudia Traidl-Hoffmann|Claudia Traidl-Hoffmann]]** — Umweltmedizinerin und Allergologin (*1970, Universität Augsburg, Helmholtz Munich), Mitglied im WBGU; erforscht, was Pollen, Schadstoffe und Hitze mit dem Körper machen, und will Vorsorge statt Krankheitssystem
+
 **[[DenkerVita/Oliver Trapp|Oliver Trapp]]** — Organische Chemie/präbiotische Chemie, sucht im Labor den Übergang von Meteoritenstaub und CO₂ zu Katalysatoren, die sich selbst verändern.
+**[[DenkerVita/Luis Teichmann|Luis Teichmann]]** — Rettungssanitäter in Köln, Rettungsingenieur und Autor (*1996), im Netz 5_sprechwunsch; erzählt aus dem Rettungswagen, was im Land schiefläuft, und fordert gekühlte Krankenhäuser und Wachen
+
 **[[DenkerVita/Tiana Travels|Tiana (Where Tiana Travels)]]** — Amerikanische YouTuberin in Paris; analysiert US-Systemprobleme (Gesundheitsmarkt, Schulen, Wahlverhalten) aus europäischer Distanz; Political-Science-Absolventin; "Temporarily Embarrassed Millionaires" als Erklärung für paradoxes Wahlverhalten
 
 **[[DenkerVita/Tilman Reitz|Tilman Reitz]]** — Soziologe, Professor für Wissenssoziologie und Gesellschaftstheorie Universität Jena; kam aus der Philosophie; fragt, was Eigentum leistet, wenn Wissen sich kopieren lässt und Boden nicht; *Nach dem Privateigentum?* (2024, mit Silke van Dyk und Hartmut Rosa)

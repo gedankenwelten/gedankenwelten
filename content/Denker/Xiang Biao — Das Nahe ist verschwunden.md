@@ -340,6 +340,7 @@ Und das Kollektiv hat eine Kehrseite, die Xiang nicht erwähnt. In deutschen St�
 - [[Kultur/ARTE Fernweh — Der alte Arzt und sein Pferd|ARTE Fernweh — Der alte Arzt und sein Pferd]] — Ein Dorf, aus dem die Nachbarn wirklich weggezogen sind: Ein Arzt bleibt allein und ist über tausend Quadratkilometer für alle da, nur für den nächsten Menschen im Tal nicht (unsere Gegenüberstellung).
 - [[Zeitgeist/Kimberley Brownlee — Gibt es ein Recht auf Verbundenheit#Das Bedürfnis, gebraucht zu werden|Kimberley Brownlee — Gibt es ein Recht auf Verbundenheit?]] — „Niemand braucht mich“, berichten chronisch einsame Menschen auch bei der Philosophin Kimberley Brownlee. Xiang fragt, woher das Gefühl kommt, sie fragt, was wir einander darum schulden.
 - [[Denker/Ruediger Safranski — Wie bleiben wir menschlich#Der Nächste und der Fernste|Rüdiger Safranski — Wie bleiben wir menschlich?]] — Auch er beklagt, dass der Nahbereich verkümmert, während wir mit Fernen kommunizieren. Bei Xiang beginnt im Nahen der Weg in die Welt, bei Safranski klingt es eher nach Entlastung von ihr, so lesen wir die beiden.
+- [[Geistesblitz/Lesch, Teichmann, Herrmann, Traidl-Hoffmann — Wie man Hitzetote zaehlt#Sterben in Zeitlupe|Hitzetote: Wie man zählt, was auf keinem Totenschein steht]] — Wer allein unter dem Dach wohnt, den findet bei großer Hitze oft niemand rechtzeitig. Der Arzt Martin Herrmann empfiehlt, was Xiang vermisst: in der Nachbarschaft nachsehen. Die Verbindung ist unsere.
 
 ---
 

@@ -394,6 +394,10 @@ Dieselbe Stelle im Lebenslauf, in Zahlen: Mit Mitte zwanzig verdienen Frauen in 
 
 Eine Haushälterin pflegt eine Frau über dreißig Jahre, erbt 1907 wirklich und zahlt als Nichtverwandte zehn Prozent, die Kinder zahlen nichts. Uenos Frage, warum diese Arbeit so wenig gilt, bekommt hier ein Aktenzeichen; die Nachbesprechung rechnet nach, was die Pflegerin heute zahlte.
 
+### → [[Geistesblitz/Lesch, Teichmann, Herrmann, Traidl-Hoffmann — Wie man Hitzetote zaehlt#Sterben in Zeitlupe|Hitzetote: Wie man zählt, was auf keinem Totenschein steht]]
+
+In British Columbia hatte mehr als die Hälfte der Hitzetoten von 2021 allein gelebt. Uenos Unterscheidung hilft beim Lesen dieser Zahl: Gefährlich wird das Alleinsein dort, wo niemand kommt.
+
 ---
 
 ## Weiterdenken

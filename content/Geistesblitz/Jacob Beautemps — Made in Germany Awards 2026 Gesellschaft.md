@@ -329,6 +329,10 @@ In einem spanischen Dorf geht der Sozialarbeiter selbst los, wenn die alte Frau 
 
 Die Philosophin Kimberley Brownlee traut einem Chatbot vielleicht etwas zu, das Freundschaften der Lust oder des Nutzens ähnelt. Für die dritte Art, in der zwei einander um ihrer selbst willen schätzen, fehle der Zweite.
 
+### → [[Geistesblitz/Lesch, Teichmann, Herrmann, Traidl-Hoffmann — Wie man Hitzetote zaehlt#Sterben in Zeitlupe|Hitzetote: Wie man zählt, was auf keinem Totenschein steht]]
+
+Am meisten gefährdet sind bei Hitze die, die allein leben und bisher gerade noch zurechtkommen. Für sie ruft Helga an, und genau für den Notfall ist sie nach den Worten ihres Gründers nicht gemacht.
+
 ---
 
 ## Weiterdenken

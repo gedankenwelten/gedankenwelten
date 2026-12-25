@@ -101,6 +101,7 @@ Klein steht links und versteckt es nicht. 2019 unterstützte sie Jeremy Corbyn, 
 - **[[DenkerVita/Yanis Varoufakis|Yanis Varoufakis]]** — Verbündete seit den Jahren nach der Finanzkrise. Nach dem 7. Oktober gingen ihre Worte auseinander: Er weigerte sich, den Angriff zu verurteilen, nannte es aber falsch, Zivilisten auf einem Rave anzugreifen; sie warf Teilen der Linken vor, ihn kleinzureden. Die Gegenüberstellung ist unsere.
 - **[[DenkerVita/Isabella Weber|Isabella Weber]]** — Die Ökonomin benutzt Kleins und Taylors Wort „Endzeitfaschismus“ und setzt ihm eine Wirtschaftspolitik entgegen, die im Alltag spürbar ist.
 - **[[DenkerVita/Anand Giridharadas|Anand Giridharadas]]** — Er sieht den Reichen beim Geben zu, sie beim Nehmen nach der Katastrophe. Beide fragen, wer bestimmt, was Wandel heißt. Auch das ist unsere Brücke.
+- **[[DenkerVita/Martin Herrmann|Martin Herrmann]]** — Der Arzt las 2015 *This Changes Everything* und machte das Klima danach zur Priorität seines Lebens. Zwei Jahre später gründete er die Allianz Klimawandel und Gesundheit mit.
 
 ---
 

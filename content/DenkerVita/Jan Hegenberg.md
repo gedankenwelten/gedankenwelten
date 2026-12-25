@@ -76,6 +76,7 @@ Eine Parteibindung ist nicht bekannt. Wir ordnen ihn als Fürsprecher der Energi
 - [[DenkerVita/Veronika Grimm]] — Unerwartete Nähe von der marktliberalen Seite: Grimm zeigt, dass Deutschland seit 1990 gewachsen ist und zugleich weniger ausstößt, Hegenberg dasselbe für China. Der Weg dorthin trennt sie: Grimm setzt auf den CO₂-Preis als Signal, Hegenberg und Meyer sehen den Motor in staatlich gerahmter Industriepolitik.
 - [[DenkerVita/Mark Benecke]] — Beide behandeln Klimaleugnung wie eine Falschaussage, die man mit Daten widerlegt. Im Ausblick gehen sie auseinander: Benecke spricht vom Zeitfenster, das sich schließt, und hält fest, dass auch Chinas Fortschritte die globale Erwärmung nicht aufhalten; Hegenberg schreibt „Weltuntergang fällt aus“.
 - [[DenkerVita/Jacob Beautemps]] — Beide halten Panik für so falsch wie Verharmlosung und zeigen lieber, was schon funktioniert. Beautemps tut es mit offen benannter Unsicherheit, Hegenberg mit Spott über die Scheinargumente der „Diesel-Fans, Metzger und Ölmagnaten“.
+- [[DenkerVita/Harald Lesch|Harald Lesch]] — Hegenberg widersprach Leschs Rechnung mit der Million Elektroautos, die alle zugleich laden. 2022 änderte Lesch vor der Kamera seine Meinung zum E-Auto.
 
 ## Gedankenwelten-Notes
 

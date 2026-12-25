@@ -75,6 +75,7 @@ Mawick steht klar und engagiert auf der Seite der Ukraine. Er befürwortet die W
 - [[DenkerVita/Torsten Heinrich|Torsten Heinrich]] — Zwei, die auf derselben Seite stehen und von verschiedenen Orten sprechen: Heinrich fragt, ob die Ukraine bewusst geopfert werde, um Russland zu schwächen, und hält das eher für Zufall als für Kalkül; die Waffen kamen zu spät und zu wenige, aus Angst vor Eskalation. Mawick steht parteiisch für das Weiterkämpfen und nennt das Fliehen einen Luxus, den nicht jeder hat. Der eine erklärt aus der Ferne, warum die Hilfe nie reichte, der andere spricht von der Front.
 - [[DenkerVita/Herfried Münkler|Herfried Münkler]] — Münklers These der postheroischen Gesellschaft, die das Opfer nicht mehr denken kann, ist die soziologische Folie, vor der Mawicks Bereitschaft, für andere ins Feuer zu gehen, als Anachronismus *und* als Korrektiv erscheint.
 - [[DenkerVita/Irakli Khvedaguridze|Irakli Khvedaguridze]] — Der Bergarzt von Tuschetien geht wie Mawick dorthin, wo er sich gebraucht weiß. Beide nennen als Grenze den Augenblick, in dem die eigene Kraft für andere nicht mehr reicht
+- [[DenkerVita/Luis Teichmann|Luis Teichmann]] — Zwei Retter, zwei Arten von Katastrophe. Mawick lebt mit dem Unberechenbaren, Teichmann ärgert sich über eine Hitzewoche, die angekündigt war.
 
 ## Gedankenwelten-Notes
 

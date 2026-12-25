@@ -468,6 +468,10 @@ Rehm beruft sich auf Mazzucatos Gedanken vom Staat mit dem langen Atem. Die Note
 
 Rehms Lehrer Anwar Shaikh im Original. Bei ihm ist Gewinnstreben keine Gier, weil der Wettbewerb die Firmen dazu zwingt. Die Note fragt auch, was Kritiker dagegenhalten.
 
+### → [[Geistesblitz/Lesch, Teichmann, Herrmann, Traidl-Hoffmann — Wie man Hitzetote zaehlt#Sterben in Zeitlupe|Hitzetote: Wie man zählt, was auf keinem Totenschein steht]]
+
+Rehm erwähnt die Hitzeinseln, in denen Arme und Alte wohnen. Dort geht es darum, wer an der Hitze stirbt und wie man das überhaupt feststellt.
+
 ---
 
 ## Weiterdenken

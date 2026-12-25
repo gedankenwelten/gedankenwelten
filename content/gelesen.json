@@ -254,6 +254,11 @@
    "aufrufe": 5
   },
   {
+   "pfad": "/Kultur/Hans-Maggi-Aufbruch-und-Alpen",
+   "leser": 5,
+   "aufrufe": 5
+  },
+  {
    "pfad": "/Zeitgeist/Konstantin-Flemig-Reaktion-auf-Precht,-Russland-und-die-Grenzen-der-Expertise",
    "leser": 5,
    "aufrufe": 5
@@ -295,11 +300,6 @@
   },
   {
    "pfad": "/Zeitgeist/Energiesubventionen-Deutschland-Atomkraft-vs.-Erneuerbare-Energien",
-   "leser": 4,
-   "aufrufe": 5
-  },
-  {
-   "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
    "leser": 4,
    "aufrufe": 5
   }
@@ -419,6 +419,11 @@
      "aufrufe": 3
     },
     {
+     "pfad": "/Kultur/Hans-Maggi-Aufbruch-und-Alpen",
+     "leser": 3,
+     "aufrufe": 3
+    },
+    {
      "pfad": "/Zeitgeist/Dietmar-Dath-und-Wolfgang-M.-Schmitt-Verschwendung-als-Moeglichkeit",
      "leser": 3,
      "aufrufe": 3
@@ -520,11 +525,6 @@
     },
     {
      "pfad": "/Kultur/ARTE-Fernweh-Der-alte-Arzt-und-sein-Pferd",
-     "leser": 2,
-     "aufrufe": 2
-    },
-    {
-     "pfad": "/Kultur/Hans-Maggi-Aufbruch-und-Alpen",
      "leser": 2,
      "aufrufe": 2
     },
@@ -864,6 +864,11 @@
      "aufrufe": 5
     },
     {
+     "pfad": "/Kultur/Hans-Maggi-Aufbruch-und-Alpen",
+     "leser": 5,
+     "aufrufe": 5
+    },
+    {
      "pfad": "/Zeitgeist/Konstantin-Flemig-Reaktion-auf-Precht,-Russland-und-die-Grenzen-der-Expertise",
      "leser": 5,
      "aufrufe": 5
@@ -905,11 +910,6 @@
     },
     {
      "pfad": "/Zeitgeist/Energiesubventionen-Deutschland-Atomkraft-vs.-Erneuerbare-Energien",
-     "leser": 4,
-     "aufrufe": 5
-    },
-    {
-     "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
      "leser": 4,
      "aufrufe": 5
     }

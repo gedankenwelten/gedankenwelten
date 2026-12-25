@@ -99,6 +99,8 @@ Sie ist eine ihrer Träger Stimme Deutschlands für **evidenzbasierte, pragmatis
 
 **[[Barbara Schmitz und Giovanni Maio — Verletzlichkeit als Stärke|Giovanni Maio]]** — Der Medizinethiker, der neben ihr am selben Fundament rüttelt. Beide bestreiten, dass Autonomie allein trägt. Buyx stellt ihr die Solidarität zur Seite, Maio die Sorge: „Autonomie durch Sorge, nicht statt Sorge." Sie argumentiert von der Gemeinschaft her, die Gesundheit als geteiltes Gut trägt. Er argumentiert von der Verletzlichkeit des Einzelnen her, die erst durch Beziehung handlungsfähig wird.
 
+**[[DenkerVita/Claudia Traidl-Hoffmann|Claudia Traidl-Hoffmann]]** — Zwei Medizinprofessorinnen, die die Politik beraten. Buyx versteht Gesundheit als gemeinsames Gut, Traidl-Hoffmann will sie bei jeder politischen Entscheidung mitdenken.
+
 ## Gedankenwelten-Notes
 
 - [[Zeitgeist/NANO Talk - Eliten Machtmissbrauch und Verantwortung|NANO Talk — Eliten zwischen Machtmissbrauch und Verantwortung]] (3sat, 28. Mai 2026, Moderation und Beitrag Buyx)

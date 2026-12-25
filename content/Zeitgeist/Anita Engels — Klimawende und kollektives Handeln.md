@@ -448,6 +448,10 @@ Auf die Frage nach dem Boykott setzt Engels eher auf den Imageschaden als auf au
 
 Ulrike Herrmann und Lars Feld streiten darüber, was die Menschen mittragen würden. Engels erklärt, warum die Mehrheiten da und trotzdem leise sind.
 
+### → [[Geistesblitz/Lesch, Teichmann, Herrmann, Traidl-Hoffmann — Wie man Hitzetote zaehlt#Der Raum zwischen zwei Kurven|Hitzetote: Wie man zählt, was auf keinem Totenschein steht]]
+
+Engels nennt die Hitzetoten des Sommers 2026, über die kaum gesprochen werde. Dort steht, woher die Zahl kommt und wie sicher sie ist.
+
 ---
 
 ## Weiterdenken

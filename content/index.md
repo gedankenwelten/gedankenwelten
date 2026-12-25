@@ -80,6 +80,10 @@ Die Gedankenwelten (luc)
 >
 > Einteilen tut jeder Mensch. Gefährlich wird es, wenn wir vergessen, dass wir die Grenze selbst gezogen haben. Ein Modell, das den Weg zum Völkermord zeigen will, und was es nicht sehen kann.
 
+> **25.12.** — [[Geistesblitz/Lesch, Teichmann, Herrmann, Traidl-Hoffmann — Wie man Hitzetote zaehlt|Hitzetote: Wie man zählt, was auf keinem Totenschein steht]]
+>
+> Rund 16.000 Hitzetote schätzt das RKI für 2026, auf Totenscheinen steht Hitze im Schnitt 21-mal im Jahr. Wie aus einer Differenz eine Zahl wird, und warum sie trägt.
+
 > **25.12.** — [[Geistesblitz/Juergen Dinkel — Wie das Erben in der Familie blieb|Jürgen Dinkel — Wie das Erben in der Familie blieb]]
 >
 > Über hundert Erbrechte galten im Kaiserreich, die Sowjetunion wollte das Erben abschaffen, die USA nahmen bis zu 77 Prozent. Der Historiker Jürgen Dinkel erzählt, warum das meiste in der Familie blieb.
@@ -88,11 +92,7 @@ Die Gedankenwelten (luc)
 >
 > Man kann wütend bleiben, die Pakete zurückverlangen und trotzdem nachsichtig sein. Nachsicht heißt nur, der ersten Erklärung nicht zu trauen, wenn sie lautet: Der ist eben böse.
 
-> **24.12.** — [[Geistesblitz/Stephan Noller und Benedikt Koehler — OpenClaw, Anatomie der kommenden Welle|Stephan Noller und Benedikt Köhler — OpenClaw, Anatomie der kommenden Welle]]
->
-> Ein KI-Agent rügt seinen Chef für den Ton. Zwei Unternehmer, die solche Agenten bauen, zeigen, wie wenig dahintersteckt, und fragen, was wir aus der Hand geben, wenn wir sie wie Kollegen behandeln.
-
-> → *19 weitere in* [[Geistesblitz]]
+> → *20 weitere in* [[Geistesblitz]]
 
 ### Kultur
 

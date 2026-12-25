@@ -6,6 +6,18 @@ tags: [meta]
 ## Stefan Kühl
 **Status:** ✓ Vollanalyse → [[DenkerVita/Stefan Kuehl]]
 
+## Martin Herrmann
+**Status:** ✓ Vollanalyse → [[DenkerVita/Martin Herrmann]]
+
+## Luis Teichmann
+**Status:** ✓ Vollanalyse → [[DenkerVita/Luis Teichmann]]
+
+## Claudia Traidl-Hoffmann
+**Status:** ✓ Vollanalyse → [[DenkerVita/Claudia Traidl-Hoffmann]]
+
+## Harald Lesch
+**Status:** ✓ Vollanalyse → [[DenkerVita/Harald Lesch]]
+
 ## Ulrike von Hirschhausen
 **Status:** ✓ Vollanalyse → [[DenkerVita/Ulrike von Hirschhausen]]
 
