@@ -312,7 +312,7 @@ Leppins eigener Befund stützt Münklers Unterscheidung: Unter allen Themen fand
 
 ### → [[Denker/Rutger Bregman — Ist der Mensch wirklich gut|Rutger Bregman — Ist der Mensch wirklich gut?]]
 
-Beide stützen sich auf dieselbe niederländische Panelstudie zu harten und weichen Fernsehnachrichten (Boukes & Vliegenthart 2017), und beide trennen die Nachrichten vom einzelnen Journalisten. Bregmans Gegenmittel ist aber keine andere Hälfte. Er will einen Journalismus, der hilft, „to zoom out“, einen Abstand, aus dem man Strukturen sieht, und er sagt: *„the moral arc doesn't do anything. People do things.“* Das trifft Leppins Kurven, die nach oben gehen, und passt zu dem, was die Nachbesprechung an Südkorea zeigt: Dort hielten Menschen die Demokratie, keine Kurve.
+Leppin nennt eine niederländische Panelstudie zu harten und weichen Fernsehnachrichten (Boukes & Vliegenthart 2017), die wir auch in der Bregman-Note ergänzt haben; Bregman spricht nur von vielen Belegen aus der Psychologie. Beide trennen die Nachrichten vom einzelnen Journalisten. Bregmans Gegenmittel ist aber keine andere Hälfte. Er will einen Journalismus, der hilft, „to zoom out“, einen Abstand, aus dem man Strukturen sieht, und er sagt: *„the moral arc doesn't do anything. People do things.“* Das trifft Leppins Kurven, die nach oben gehen, und passt zu dem, was die Nachbesprechung an Südkorea zeigt: Dort hielten Menschen die Demokratie, keine Kurve.
 
 ### → [[Geistesblitz/Morpheus und Molly Crockett — Ragebait und moralische Empoerung|Morpheus und Molly Crockett — Ragebait und moralische Empörung]]
 

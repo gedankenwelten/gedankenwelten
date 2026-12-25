@@ -48,6 +48,10 @@ Die Gedankenwelten (luc)
 
 ### Denker
 
+> **25.12.** — [[Denker/Rutger Bregman — Ist der Mensch wirklich gut|Rutger Bregman — Ist der Mensch wirklich gut?]]
+>
+> Überlebt hat, wer Freunde hatte, sagt der Historiker Rutger Bregman. Und was wir einander zutrauen, das werden wir. Stimmt das, und reicht es für die Welt, wie sie ist?
+
 > **25.12.** — [[Denker/Shi Heng Yi — Aufloesung der Identitaet|Shi Heng Yi — Die Auflösung der Identität]]
 >
 > Ein Shaolin-Meister legt die eigene Identität ab, Rolle um Rolle, bis zu dem Lehrer, den er Vater nannte und gegen den heute wegen Missbrauchsverdachts ermittelt wird.
@@ -64,11 +68,7 @@ Die Gedankenwelten (luc)
 >
 > Gott ist die Natur, und sie kümmert sich nicht um uns. Trotzdem sollen wir sie lieben. Walther Ziegler erklärt Spinoza und fragt, warum Einstein an dessen Gott glaubte.
 
-> **24.12.** — [[Denker/Benjamin Schramm — Das gesellschaftliche Unbewusste|Benjamin Schramm — Das gesellschaftliche Unbewusste]]
->
-> Eine Rosenknospe im Morgenlicht, und niemand bemerkt sie. Benjamin Schramm erklärt mit Erich Fromm, wie eine Gesellschaft aussiebt, was ihre Menschen merken dürfen.
-
-> → *23 weitere in* [[Denker]]
+> → *24 weitere in* [[Denker]]
 
 ### Geistesblitz
 
@@ -100,6 +100,10 @@ Die Gedankenwelten (luc)
 >
 > Orwells Teleschirm brauchte einen Beobachter. Die Überwachung von heute braucht nur ein Archiv, das alles verknüpft. Vier offene Fragen: ob sie wirkt, was sie mit Menschen macht, wo sie kippt, und ob ein anderer Anbieter etwas ändert.
 
+> **25.12.** — [[Panorama/Was macht Schule mit uns|Was macht Schule mit uns?]]
+>
+> Ein Schemel in der Ecke, eine Empfehlung nach der vierten Klasse, eine Ziffer unter der Klassenarbeit, ein Handy in der Tasche: Fünf offene Fragen dazu, was Schule aus Kindern macht, und die Stimmen, die sich an ihnen reiben.
+
 > **25.12.** — [[Panorama/Wie werden gewoehnliche Menschen zu Taetern|Wie werden gewöhnliche Menschen zu Tätern?]]
 >
 > Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
@@ -111,10 +115,6 @@ Die Gedankenwelten (luc)
 > **25.12.** — [[Panorama/Wie viel Reichtum vertraegt eine Demokratie|Wie viel Reichtum verträgt eine Demokratie?]]
 >
 > Was bewirkt eine Vermögensteuer, was darf man erben, braucht Reichtum eine Grenze, wem gehört was, wem gehören die Emissionen, und ist Neid ein Argument? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
-
-> **25.12.** — [[Panorama/Wer macht die Meinung|Wer macht die Meinung?]]
->
-> Lenkt jemand die öffentliche Meinung, oder lenkt die Routine? Sechs offene Fragen zu Redaktionen, Besitzern, Plattformen, Staaten und Unterhaltung, und dazu, wann Misstrauen gegen Medien wach hält und wann es blind macht.
 
 > → *31 weitere in* [[Panorama]]
 

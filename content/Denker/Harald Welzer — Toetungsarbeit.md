@@ -281,7 +281,7 @@ Blom gibt dem „Nie wieder“ zwei bis drei Generationen. Welzer zeigt den Mech
 Marks und Welzer befragten in denselben Jahren Zeitzeugen und kamen mit entgegengesetzter Tiefe zurück. Marks liest unter der Begeisterung die Scham, Welzer verweigert die Tiefenpsychologie ausdrücklich: „Das Ding liegt in der Praxis.“ Im Ergebnis treffen sie sich bei einer Mehrheit, die kippt, ohne zu glauben.
 
 ### → [[Denker/Rutger Bregman — Ist der Mensch wirklich gut|Rutger Bregman — Ist der Mensch wirklich gut?]]
-Bregman sagt, Töten falle schwer und brauche eine Apparatur aus Drill, Distanz und Entmenschlichung. Welzers Kapitel über das Töten-Lernen zeigt, wie diese Apparatur gebaut wurde, Schritt für Schritt bis Auschwitz. Und Bregmans Welpe, dessen Geselligkeit das Einfallstor ist, steht in Józefów in der Reihe.
+Bregman sagt, Töten falle schwer und brauche Konditionierung und Distanz. Welzers Kapitel über das Töten-Lernen zeigt, wie so etwas gebaut wurde, Schritt für Schritt bis Auschwitz. Und Bregmans Welpe, dessen Geselligkeit das Einfallstor ist, steht in Józefów in der Reihe.
 
 ### → [[Gedanken/Der leere Turm - wie Macht herrenlos wird|Der leere Turm — wie Macht herrenlos wird]]
 Lucs Maschinen, deren eigentliches Produkt die Entlastung ist, haben bei Welzer ihren historischen Grundfall: Absperrung, Lastwagen, Essenswagen und der Controller, der „an der Vernichtung arbeitet“. Das Scharnier „Last abgeben, Urteil behalten“ ist eine mögliche Antwort auf Welzers offene Frage.

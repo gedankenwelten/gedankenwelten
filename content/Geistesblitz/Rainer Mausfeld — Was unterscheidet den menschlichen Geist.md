@@ -236,7 +236,7 @@ Die stärkste Gegenstimme, mit demselben Rahmen: ein Mensch, der für kleine Gru
 
 ### → [[Denker/Rutger Bregman — Ist der Mensch wirklich gut#Die Lust am Jagen — der Einwand, der offen bleibt|Rutger Bregman — Ist der Mensch wirklich gut?]]
 
-Bregmans *homo puppy*, domestiziert durch die eigene Geselligkeit, ist die Selbstdomestikation, die diese Note mit Wrangham und Hare als Hypothese ohne Konsens einführt, das Gegenbild zu Mausfelds Aggression ohne Bremse. Ganz glatt geht das nicht auf: Barbara Bleisch hält Bregman die appetitive Aggression entgegen, eine Lust an der Gewalt, die anspringt, wenn die Hemmung erst ausgeschaltet ist. Wie bei Wrangham bleibt eine Hemmung gegen den Ausbruch, und daneben eine Gewalt, die Planung braucht.
+Bregmans *homo puppy* liegt nahe an der Selbstdomestikation, die diese Note mit Wrangham und Hare als Hypothese ohne Konsens einführt, und ist das Gegenbild zu Mausfelds Aggression ohne Bremse. Ganz glatt geht das nicht auf: Barbara Bleisch hält Bregman die appetitive Aggression entgegen, eine Lust an der Gewalt, die anspringt, wenn die Hemmung erst ausgeschaltet ist. Wie bei Wrangham bleibt eine Hemmung gegen den Ausbruch, und daneben eine Gewalt, die Planung braucht.
 
 ### → [[Denker/Erich Fromm — Im Namen des Lebens#Biophilie und Nekrophilie — die Liebe zum Lebendigen|Erich Fromm — Im Namen des Lebens]]
 

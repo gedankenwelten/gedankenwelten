@@ -81,7 +81,7 @@ Taiwan hat erprobt, alle mitreden zu lassen, ohne sie gleich abstimmen zu lassen
 *Wer überhaupt zu „allen“ gehört, verhandelt die nächste Frage.*
 
 > [!question] Die Reibung
-> Bregman und Hartmann teilen die Diagnose: Die Gewählten sind eine Aristokratie, die sich selbst ähnlich sieht. Bregman folgert daraus das Los, Hartmann die Quote. Der Bürgerrat Ernährung zeigt, dass die beiden Kuren näher beieinanderliegen, als es klingt: Zum Abbild der Bevölkerung wurde das Los erst durch Quoten. *Wenn beide recht haben mit dem Befund — welche Kur heilt ihn, ohne Poppers Abwahl zu opfern?*
+> Bregman nennt die Gewählten eine Aristokratie, und Hartmann zeigt, dass sie einander in der Herkunft ähnlich sehen. Bregman folgert daraus das Los, Hartmann die Quote. Der Bürgerrat Ernährung zeigt, dass die beiden Kuren näher beieinanderliegen, als es klingt: Zum Abbild der Bevölkerung wurde das Los erst durch Quoten. *Wenn beide recht haben mit dem Befund — welche Kur heilt ihn, ohne Poppers Abwahl zu opfern?*
 
 ---
 
@@ -197,7 +197,7 @@ Bleibt Manows Einwand, dass niemand einen gelosten Rat abwählen kann. Die Forsc
 - **[[Herfried Muenkler — Die Sehnsucht nach Ordnung#Die Schule der Urteilsfähigkeit|Herfried Münkler]]:** Kommunale Gremien per Los besetzen, mit Amtszwang; wer über Kindergarten oder Altenheim entscheiden muss, fängt an zu denken, und die Großmäuler werden kleiner.
 - **[[Philip Manow — Autoritäre Zeiten: Die Macht der Wähler#Bürgerräte Skeptisch|Philip Manow]]:** Das Wichtigste an der Demokratie ist die Abwahl, und die fehlt beim gelosten Rat; dazu setzen sich dort die Eloquenten durch.
 - **[[Denker/Landemore und Van Reybrouck — Das Los und die Besten#Der Tag nach dem Bürgerrat|David Van Reybrouck]]:** Losen und Beraten beherrsche man inzwischen, schlecht geplant sei der Tag danach; darum ständige Räte neben dem Parlament und ein Präferendum, in dem alle die Vorschläge der Wenigen gewichten. Erprobt hat das bisher nur eine belgische Bank.
-- **[[Rutger Bregman — Ist der Mensch wirklich gut#Der Staat, der wie ein Anarchist denkt|Rutger Bregman]]:** Wahlen erzeugen eine gewählte Aristokratie; Los, Bürgerräte und Bürgerhaushalte sollen die Demokratie vertiefen.
+- **[[Rutger Bregman — Ist der Mensch wirklich gut#Der Staat, der wie ein Anarchist denkt|Rutger Bregman]]:** Wahlen erzeugen eine gewählte Aristokratie; das Los und der Bürgerhaushalt sollen die Demokratie vertiefen.
 - **[[Joerg Baberowski — Putin Herrschaft und liberale Demokratie#Liberalismus ist nicht Demokratie|Jörg Baberowski]]:** In der Demokratie gebe es „auch immer diese athenische Seite“ — direkt, gelost, imstande, Politiker zu verbannen.
 - **[[Albert Moukheiber — Mein Hirn und die anderen#Wann viele klüger sind als einer|Albert Moukheiber]]:** Kollektive Intelligenz funktioniert, wenn jeder sich erst allein vorbereitet, die Gruppe vielfältig ist und Unsicherheit ausgesprochen werden darf; Frankreichs Bürgerkonvente kamen so zu fundierten Empfehlungen.
 - **[[Gesine Schwan — Macht NEU DENKEN#Kommunale Entwicklungsbeiräte Demokratie erfahrbar machen|Gesine Schwan]]:** Sie setzt auf Beiräte aus Politik, Wirtschaft und Zivilgesellschaft statt Gelosten, beauftragt vom Stadtrat; alle zehn kamen zu einstimmigen Empfehlungen, alle zehn wurden umgesetzt.
@@ -226,6 +226,8 @@ Bleibt Manows Einwand, dass niemand einen gelosten Rat abwählen kann. Die Forsc
 ## Wie schützen Institutionen die Demokratie vor Willkür?
 
 Ein demokratischer Rechtsstaat hat zwei Hälften, sagt Münkler: den Willen der Mehrheit und die Leitplanken, die festlegen, was dieser Wille wollen darf. Gewaltenteilung, unabhängige Gerichte, Grundrechte, im deutschen Fall auch die „wehrhafte Demokratie“ mit Verfassungsschutz und Parteiverbot. Colin Crouch hat den Gedanken am schärfsten gefasst: Die Demokratie braucht Institutionen, die selbst nicht demokratisch sind, und sie schützen gerade deshalb, weil sie außerhalb des Mehrheitswillens stehen.
+
+Die alte Begründung dafür rechnet mit dem Schlechtesten. David Hume riet, beim Entwurf einer Verfassung jeden für einen Schurken zu halten, obwohl das als Beschreibung der Menschen falsch sei ([Hume](https://davidhume.org/texts/empl1/ip)), und *Federalist* Nr. 51 machte daraus die Gewaltenteilung: Wären Menschen Engel, bräuchte es keine Regierung ([Avalon Project](https://avalon.law.yale.edu/18th_century/fed51.asp)). Der Ökonom Bruno Frey hielt dagegen, eine Verfassung für Schurken verdränge den Bürgersinn, von dem sie lebt ([Frey 1997](https://doi.org/10.1111/j.1468-0297.1997.tb00006.x), theoretischer Aufsatz). Mehr dazu in der [[Denker/Rutger Bregman — Ist der Mensch wirklich gut#Muss man mit dem Schurken rechnen?|Nachbesprechung zu Bregman]].
 
 Dieselbe Bauweise lässt sich umdrehen. Viktor Orbán hat mit Zwei-Drittel-Gesetzen und loyal besetzten Kontrollorganen die Leitplanken so gezogen, dass sie die nächste Mehrheit fesseln. In den USA setzt ein Supreme Court Wahlkreiszuschnitte durch, die eine Partei begünstigen, und bremst an anderer Stelle den Präsidenten. Und in Deutschland warnt Manow vor einer westdeutschen *Demophobie*, einem Misstrauen gegen das eigene Volk, das sich als Schutz ausgibt. Die Frage dieses Abschnitts ist darum doppelt: Was schützt die Demokratie vor der Willkür einer Mehrheit, und wann wird der Schutz selbst zur Willkür?
 
@@ -425,6 +427,7 @@ Eine dritte Achse ist die Sperrklausel. Unter ihr zählt eine Stimme nichts. In 
 
 | Datum | Note | Vertieft |
 |---|---|---|
+| 25.12.2026 | [[Denker/Rutger Bregman — Ist der Mensch wirklich gut#Muss man mit dem Schurken rechnen?\|Rutger Bregman — Ist der Mensch wirklich gut?]] | Wie schützen Institutionen die Demokratie vor Willkür: Muss man mit dem Schurken rechnen? (Hume, *Federalist* Nr. 51, Frey 1997, Falk & Kosfeld 2006, Ziegelmeyer u. a. 2012) |
 | 25.12.2026 | [[ARTE — Habermas, Philosoph und Europaeer#Reden am Tisch alle gleich?\|ARTE — Habermas, Philosoph und Europäer]] | Was braucht Demokratie von ihren Bürgern: Reden am Tisch alle gleich? (Karpowitz u. a. 2012, Gerber u. a. 2016) · Stimme Habermas |
 | 24.12.2026 | [[Zeitgeist/Presseclub — Was wird aus unseren Jobs#Was wiegt eine Stimme, wenn niemand die Arbeit braucht?\|Presseclub — Was wird aus unseren Jobs?]] | Was braucht Demokratie von ihren Bürgern: Hängt politische Macht an der Arbeit? (Dahlum u. a. 2019, Ross 2015, Haber & Menaldo 2011) · Stimme Bennhold |
 | 24.12.2026 | [[Zeitgeist/Maja Goepel, Astrid Deilmann und Siri Hummel — Zivilgesellschaft NEU DENKEN#Wie politisch darf ein Verein sein?\|Göpel, Deilmann, Hummel — Zivilgesellschaft NEU DENKEN]] | Wie schützen Institutionen die Demokratie vor Willkür: Wie politisch darf ein Verein sein? (BFH 2019, Drs. 20/15101, ZiviZ 2023) |

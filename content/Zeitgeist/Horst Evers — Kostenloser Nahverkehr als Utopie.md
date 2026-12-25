@@ -203,7 +203,7 @@ Das ist mehr als ein Witz über Berlin. Es ist eine präzise Diagnose einer Ment
 
 ### → [[DenkerVita/Rutger Bregman|Rutger Bregman]]
 
-*Utopien für Realisten* ist die theoretische Blaupause dieser Folge: scheinbar „unmögliche" Ideen empirisch erden, bis sie realistisch werden. Bregmans Davos-Satz „Taxes, taxes, taxes" und seine De-Correspondent-Wurzel spiegeln das CORRECTIV-Format — und „eine bessere Welt ist machbar" ist sein Lebensprojekt wie Evers' Pointe.
+Die Folge erinnert uns an Bregmans *Utopien für Realisten*: eine Idee, die unmöglich klingt, so lange mit Zahlen durchrechnen, bis sie machbar wirkt. Genannt wird er dort nicht.
 
 ### → [[Maren Urner — Radikal hoffnungsvoll]]
 

@@ -207,7 +207,7 @@ Haidt erklärt, *welche* moralischen Intuitionen Liberale und Konservative trenn
 
 ### → [[Denker/Rutger Bregman — Ist der Mensch wirklich gut]]
 
-Der produktivste Widerspruch im Bestand: Bregman verteidigt das gute Menschenbild, das Yu als rationalistische Illusion seziert. Doch die Differenz ist kleiner als sie scheint — Bregmans „Homo puppy" ist freundlich zur Eigengruppe und gerade deshalb anfällig für Ausgrenzung; genau da beginnt Yus Dehumanisierungsforschung. Er sagt: Der Mensch ist gut. Sie sagt: Er ist weder gut noch böse, er kann beides — und die Politik muss für den zweiten Fall gebaut sein.
+Bregman hält die meisten Menschen im Grunde für anständig, Engel seien wir nicht. Yu hält den Menschen weder für gut noch für böse, er könne beides, und die Politik müsse damit rechnen. Bregmans „Homo puppy" ist freundlich zur eigenen Gruppe und darum anfällig für Ausgrenzung; dort setzt, so unsere Verbindung, Yus Forschung an.
 
 ### → [[Zeitgeist/Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft]]
 

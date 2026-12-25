@@ -214,7 +214,7 @@ Redecker stellt Fromm ausdrücklich neben Arendt und die Frankfurter Schule und 
 
 ### → [[Rutger Bregman — Ist der Mensch wirklich gut]]
 
-Bregman ist der empirische Gegenpol. Wo Fromm die Destruktivität als reale, erklärungsbedürftige Macht ernst nimmt, setzt Bregman auf *survival of the friendliest* und warnt, das düstere Menschenbild sei selbst die gefährlichste sich erfüllende Prophezeiung — eine produktive Reibung zwischen Biophilie als *Errungenschaft* und Güte als *Default*.
+Für Fromm ist Destruktivität kein Trieb, sie entsteht, wo die Kunst des Lebens misslingt. Bregman hält die meisten Menschen im Grunde für anständig und sagt zugleich, das Gute müsse wachsen. Näher beieinander, als die Titel klingen, so unsere Lesart.
 
 ### → [[Amlinger und Nachtwey — Zerstoerungslust demokratischer Faschismus]]
 

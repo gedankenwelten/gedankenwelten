@@ -167,7 +167,7 @@ Die produktive Gegenstimme. Wo van Schaik die kooperative erste Natur betont, er
 
 ### → [[Rutger Bregman — Ist der Mensch wirklich gut]]
 
-Bregman erzählt psychologisch-historisch, was Yu neuronal fundiert: Die Entmenschlichung, mit der Macht die Mächtigen vom „Spiegel der anderen" abschneidet. Yu bietet zugleich den dritten Weg jenseits von Bregmans Hobbes-Rousseau-Achse — weder „rein gut" noch „rein böse", sondern ein mentalisierendes Gehirn mit Grenzen.
+Bregman stellt Hobbes gegen Rousseau und gibt Rousseau eher recht, nennt dessen reine Lehre aber zu einfach. Yu verwirft beide Bilder: Der Mensch ist weder gut noch böse, er kann beides, und sein Gehirn hat Grenzen.
 
 ### → [[Jonathan Haidt — Die moralischen Wurzeln von Liberalen und Konservativen]]
 

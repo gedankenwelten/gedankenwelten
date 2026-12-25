@@ -359,7 +359,7 @@ Tilo Jung zieht die Parallele selbst. Beide erzählen die Wahl als Erfindung der
 
 ### → [[Rutger Bregman — Ist der Mensch wirklich gut]]
 
-„Gewählte Aristokratie“ ist Bregmans Wort für Ibrahims Kernthese, und beide leiten das Los aus derselben Beobachtung ab: Macht korrumpiert, nach oben kommen die Schamlosen. Bregman warnt, Anarchisten könnten keine Institutionen bauen. Ibrahim hat daraus für seine Partei den Schluss „top down“ gezogen und nennt sich ihren Fürsten.
+Beide kommen zum selben Schluss: Wahlen bringen eine Aristokratie hervor, demokratischer wäre das Los. Bregman begründet es damit, dass Macht korrumpiert, und warnt, Anarchisten könnten keine Institutionen bauen. Ibrahim führt seine Partei „top down“ und nennt sich ihren Fürsten.
 
 ### → [[Michael Hartmann — Herkunft schlaegt Parteibuch]]
 

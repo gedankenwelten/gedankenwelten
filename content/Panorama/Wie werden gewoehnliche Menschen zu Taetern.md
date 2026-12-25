@@ -96,7 +96,7 @@ Wie passt das zu einer Gesellschaft, die sich für gesittet hält? Der Soziologe
 **Die Stimmen**
 
 - **[[Hannah Arendt — Die Banalität des Bösen#Milgram — die moderne Bestätigung|Hannah Arendt]]:** Die Verantwortung wird delegiert, an den Mann im weißen Kittel oder an Greisers „offizielle Seele“ — und genau dieses Recht, sie abzugeben, gibt es nicht.
-- **[[Rutger Bregman — Ist der Mensch wirklich gut#Der Widerlegungsapparat — wenn berühmte Experimente Schwindel waren|Rutger Bregman]]:** Stanford war inszeniert, und Milgram trägt den Lehrbuchschluss vom gehorsamen Menschen nicht; Töten fällt schwer und braucht eine ganze Apparatur.
+- **[[Rutger Bregman — Ist der Mensch wirklich gut#Der Widerlegungsapparat — wenn berühmte Experimente Schwindel waren|Rutger Bregman]]:** Stanford war ein Schwindel, die Wärter wurden angeleitet; Töten fällt den meisten schwer, man muss sie erst konditionieren (die bekannte Zahl dazu, Marshalls Feuerquote, gilt als kaum belegt).
 - **[[Jens-Christian Wagner — Buchenwald und deutsche Erinnerung#Die Entlastungserzählungen — Ost, West und der Mythos vom Befehlsnotstand|Jens-Christian Wagner]]:** Der Befehlsnotstand ist ein Mythos der Nachkriegszeit; viele handelten aus eigenem Antrieb und arbeiteten dem Führer entgegen.
 - **[[Harald Welzer — Toetungsarbeit#Józefów die freie Wahl und die Gruppe|Harald Welzer]]:** Kein Befehl, sondern eine Erstmaligkeit ohne Skript: Man ließ den Kommandeur und den Kumpel nicht allein, und „je mehr stehen bleiben, desto mehr bleiben stehen“; das Töten selbst wurde als Arbeit erträglich, mit Arbeitsteilung, Spezialisten und Mittagspause.
 - **[[Götz Aly — Wie konnte das geschehen#Der Kochtopf und die Goethe-Ausgabe|Götz Aly]]:** Hunderttausende Hamburger ersteigerten Hausrat „aus nichtarischem Besitz“, und wer einmal genommen hat, wünscht sich die Besitzer nicht zurück.
@@ -126,7 +126,7 @@ Wie passt das zu einer Gesellschaft, die sich für gesittet hält? Der Soziologe
 </details>
 
 > [!question] Die Reibung
-> Bregman zweifelt an Milgram, Baberowski verallgemeinert Browning, Aly rechnet nach, wer was bekam. Wenn Gehorsam die Täter schlecht erklärt, Gruppe und Gelegenheit aber gut — *ist dann Arendts „Kein Mensch hat das Recht zu gehorchen“ die falsche Lehre, und die richtige hieße: Kein Mensch hat das Recht dazuzugehören, wenn die Gruppe tötet?*
+> Bregman zweifelt am Stanford-Experiment, Baberowski verallgemeinert Browning, Aly rechnet nach, wer was bekam. Wenn Gehorsam die Täter schlecht erklärt, Gruppe und Gelegenheit aber gut — *ist dann Arendts „Kein Mensch hat das Recht zu gehorchen“ die falsche Lehre, und die richtige hieße: Kein Mensch hat das Recht dazuzugehören, wenn die Gruppe tötet?*
 
 ---
 

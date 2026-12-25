@@ -101,7 +101,7 @@ Ihr Gegenspieler in Lüneburg. Schmitts Utopie nach Marx, „jedem nach seinen B
 
 ### → [[DenkerVita/Rutger Bregman|Rutger Bregman]]
 
-In der Sternstunde hielt sie seinem Optimismus Arendt und den Holocaust entgegen. Sein Befund, dass ein misstrauisches Menschenbild sich selbst erfüllt und Hierarchie rechtfertigt, ist das Fundament ihres späteren Gedankens. Großzügigkeit verstehen beide als Vertrauensvorschuss, und beide sehen, dass eine Gesellschaft, die alles vermisst, wenig Raum dafür lässt.
+In der Sternstunde hielt sie seinem Optimismus Arendt und den Holocaust entgegen. Seine These, dass ein misstrauisches Menschenbild sich selbst erfüllt und Hierarchie rechtfertigt, passt zu ihrem späteren Gedanken, Großzügigkeit sei ein Vertrauensvorschuss, für den eine Gesellschaft, die alles vermisst, wenig Raum lässt. Die Verbindung ziehen wir, sie selbst beruft sich dort nicht auf ihn.
 
 ### → [[DenkerVita/Simone Weil|Simone Weil]]
 Bleischs Lüneburger Gedanke, Aufmerksamkeit sei die reinste Form der Großzügigkeit, ist Weils Satz. Zugleich nimmt sie Weil als Mahnung: ein Leben überschäumender Großzügigkeit, das sich bis zur Entkräftung verausgabte. Für Bleisch die Frage nach der aristotelischen Mitte, an einer Person gestellt, die sie verfehlte.
