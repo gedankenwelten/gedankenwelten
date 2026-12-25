@@ -280,6 +280,10 @@ In dem brasilianischen Reservat, das nach Chico Mendes heißt, ist den Kautschuk
 
 Zwei junge Mütter nehmen ihre Kinder mit, die eine in den Unterricht, die andere in den Melkstand. Stefania in Ungarn bringt ihr Baby mit, weil sich in der Familie niemand darum kümmern kann, und fühlt sich schuldig, wenn es hustet. Jessica hat Julie, die von früh bis spät da ist, und trotzdem kommt eine Pause für sie nicht in Frage. Von außen sieht beides ähnlich aus. Was davon Not ist und was Wunsch, sieht man einem Kinderbett nicht an.
 
+### → [[Geistesblitz/Juergen Dinkel — Wie das Erben in der Familie blieb#Der Hof nur für Söhne|Jürgen Dinkel — Wie das Erben in der Familie blieb]]
+
+Wer den Hof bekommt, war auch Politik: 1933 schrieb ein deutsches Gesetz die Söhne vor, und viele Bauern fanden Wege, ihre Töchter trotzdem zu bedenken. Jean-Claude löst dieselbe Sorge um den Hof anders und nimmt den Nachfolger in die Familie auf.
+
 ---
 
 ## Weiterdenken

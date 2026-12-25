@@ -390,6 +390,10 @@ Auf Uenos Frage, warum diese Arbeit unter aller anderen steht, hatte die Ökonom
 
 Dieselbe Stelle im Lebenslauf, in Zahlen: Mit Mitte zwanzig verdienen Frauen in Deutschland fast so viel wie Männer, zehn Jahre später klafft es. Weber erklärt es mit Steuern, Erwartungen und fehlender Betreuung und sagt, viele richteten sich darin ein. Uenos „missliches Gleichgewicht“ beschreibt, so unsere Lesart, warum das so zäh ist.
 
+### → [[Geistesblitz/Juergen Dinkel — Wie das Erben in der Familie blieb#Maria W. geht zum Amtsgericht|Jürgen Dinkel — Wie das Erben in der Familie blieb]]
+
+Eine Haushälterin pflegt eine Frau über dreißig Jahre, erbt 1907 wirklich und zahlt als Nichtverwandte zehn Prozent, die Kinder zahlen nichts. Uenos Frage, warum diese Arbeit so wenig gilt, bekommt hier ein Aktenzeichen; die Nachbesprechung rechnet nach, was die Pflegerin heute zahlte.
+
 ---
 
 ## Weiterdenken

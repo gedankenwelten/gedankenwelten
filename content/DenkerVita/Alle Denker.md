@@ -277,6 +277,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 ## D
 
 
+**[[DenkerVita/Juergen Dinkel|Jürgen Dinkel]]** — Historiker (Universität Leipzig); wie das Erbe seit dem 19. Jahrhundert über alle Systeme hinweg meist in der Familie blieb, Erbengesellschaft statt reiner Leistungsgesellschaft, Geschichte der Bündnisfreien
+
 **[[DenkerVita/Katharina Droege|Katharina Dröge]]** — Volkswirtin, seit 2021 Fraktionsvorsitzende der Grünen im Bundestag; Regeln für Märkte und Plattformen, Schulden für Investitionen; ging im Mai 2026 von X
 **[[DenkerVita/Astrid Deilmann|Astrid Deilmann]]** — Historikerin, seit Oktober 2022 Geschäftsführende Vorständin von Campact, vorher WWF Deutschland; Druck auf die Zivilgesellschaft, Macht der Plattformen, eigene Themen setzen
 

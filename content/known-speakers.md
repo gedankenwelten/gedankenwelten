@@ -3,6 +3,9 @@ title: Known Speakers — DenkerVita Index
 tags: [meta]
 ---
 
+## Jürgen Dinkel
+**Status:** ✓ Vollanalyse → [[DenkerVita/Juergen Dinkel]]
+
 ## Katharina Dröge
 **Status:** ✓ Vollanalyse → [[DenkerVita/Katharina Droege]]
 

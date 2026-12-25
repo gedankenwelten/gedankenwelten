@@ -506,6 +506,9 @@ Wolfgang M. Schmitt spielt auf einer Bühne in Essen Hampes Satz vom „technisc
 
 Das Ranking, auf das Hampe die Hochschulen schauen sah, ist in den USA inzwischen Gesetz: Studiengänge, deren Absolventen zu wenig verdienen, verlieren die Bundeskredite. Brown hatte 2014 vor so etwas gewarnt.
 
+### → [[Geistesblitz/Juergen Dinkel — Wie das Erben in der Familie blieb#Der Hof nur für Söhne|Jürgen Dinkel — Wie das Erben in der Familie blieb]]
+
+Der größere Rahmen zu Hampes Familiengeschichte: was das Reichserbhofgesetz vorschrieb und wie viele Bauernfamilien es unterliefen.
 
 ---
 

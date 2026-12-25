@@ -76,6 +76,10 @@ Die Gedankenwelten (luc)
 >
 > Musik bringt Menschen in denselben Takt. Wohin sie dann gehen, bestimmt sie nicht. Elias Wald-Fuhrmann prüft einen alten Traum, von Orpheus bis zum Puls im Konzertsaal.
 
+> **25.12.** — [[Geistesblitz/Juergen Dinkel — Wie das Erben in der Familie blieb|Jürgen Dinkel — Wie das Erben in der Familie blieb]]
+>
+> Über hundert Erbrechte galten im Kaiserreich, die Sowjetunion wollte das Erben abschaffen, die USA nahmen bis zu 77 Prozent. Der Historiker Jürgen Dinkel erzählt, warum das meiste in der Familie blieb.
+
 > **25.12.** — [[Geistesblitz/Sina Haghiri — Nachsicht|Sina Haghiri — Was ist Nachsicht?]]
 >
 > Man kann wütend bleiben, die Pakete zurückverlangen und trotzdem nachsichtig sein. Nachsicht heißt nur, der ersten Erklärung nicht zu trauen, wenn sie lautet: Der ist eben böse.
@@ -88,11 +92,7 @@ Die Gedankenwelten (luc)
 >
 > Um 1900 besaß das reichste Prozent in Europa mehr als die Hälfte von allem, heute ein Viertel. Trotzdem sind die Allerreichsten reicher als je. Wer nach Ungleichheit fragt, muss sagen: wovon, wo und seit wann.
 
-> **24.12.** — [[Geistesblitz/Sheila Dow — Was Adam Smith im Studium lernte|Sheila Dow — Was Adam Smith im Studium lernte]]
->
-> Smith lernte erst Moralphilosophie, dann über Märkte nachzudenken. Die Ökonomin Sheila Dow fragt, was verloren geht, wenn Studierende nur noch die neueste Theorie bekommen.
-
-> → *17 weitere in* [[Geistesblitz]]
+> → *18 weitere in* [[Geistesblitz]]
 
 ### Panorama
 

@@ -364,6 +364,10 @@ Wo Linartas Erbschaft- und Vermögensteuer stärken will, antwortet Maja Göpel 
 
 In der ARTE-Dokumentation vertritt Linartas dieselbe These zum 20. Jahrhundert: Steuern hätten mehr ausgeglichen als die Zerstörung. Die Nachbesprechung dort stellt ihr die deutsche Zerlegung von 2026 (Kurseinbrüche und Steuern) und Daniel Waldenström gegenüber, der beides für zweitrangig hält.
 
+### → [[Geistesblitz/Juergen Dinkel — Wie das Erben in der Familie blieb#Familie, Bürger, Staat|Jürgen Dinkel — Wie das Erben in der Familie blieb]]
+
+Dinkel erzählt die lange Vorgeschichte ihres Streits: Familie, Einzelner und Staat ringen seit dem 19. Jahrhundert um das Erbe. Ihrer Talfahrt steht sein Befund entgegen, im Kern sei auch das 20. Jahrhundert eine Zeit der Erben- und Familiengesellschaften gewesen; auf sie bezieht er sich dabei nicht.
+
 ---
 
 ## Weiterdenken

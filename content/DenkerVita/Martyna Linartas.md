@@ -109,6 +109,7 @@ Sich selbst nennt sie „Team Demokratin“ und „Team Postwachstum“, keine �
 - [[DenkerVita/Achim Truger|Achim Truger]] — Seine Studie mit Fastenrath, Marx und Vitt erklärt, warum es so schwer ist, die Reichen zu besteuern; Linartas nennt sie als Beleg für die Macht der Lobby der Familienunternehmen.
 - [[DenkerVita/Rainer Mausfeld|Rainer Mausfeld]] — Mausfeld beschreibt, wie Eliten öffentliche Meinung lenken; Linartas zeigt an einem konkreten Fall, wie eine Erzählung („Omas Häuschen“, die bedrohten Arbeitsplätze) eine Steuer schwächen kann, für deren Schaden es keine Belege gibt.
 - [[DenkerVita/Christoph Butterwegge|Christoph Butterwegge]] — Er zeigt die Armutsseite, sie die Vermögensseite derselben Schere.
+- [[DenkerVita/Juergen Dinkel|Jürgen Dinkel]] — Beide sprechen von einer Erbengesellschaft. Sie sieht darin eine Rückkehr, der Historiker eine Beharrung über zweihundert Jahre. Er will den Kompromiss von 1900 nachstellen, sie das ganze Steuersystem und dazu ein Grunderbe.
 
 ---
 

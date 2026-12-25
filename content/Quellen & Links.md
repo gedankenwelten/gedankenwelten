@@ -6,6 +6,19 @@ tags:
   - links
 ---
 
+## Jürgen Dinkel — Wie das Erben in der Familie blieb (2026)
+
+| | |
+|---|---|
+| **Podcast / Video** | [Vererbte Ungleichheit – Alles Familiensache?](https://www.youtube.com/watch?v=YALxQ-6Oby0) (*Geschichte ist Gegenwart*, Körber-Stiftung, 08.12.2026, 50 Min.) |
+| **Dinkel** | [Geschichte des (Ver)Erbens, APuZ 10/2026](https://www.bpb.de/shop/zeitschriften/apuz/erben-2026/575741/geschichte-des-ver-erbens/) · *Alles bleibt in der Familie* (Böhlau 2023) · [Das Wissen vom Erben und Vererben](https://campus.de/wissenschaft/geschichte/das-wissen-vom-erben-und-vererben/CAM45951) (Campus 2026, PDF frei) · [L.I.S.A.-Interview](https://lisa.gerda-henkel-stiftung.de/interview_dinkel_erben) |
+| **Gesetze** | [Erbschaftssteuergesetz 1906](https://de.wikisource.org/wiki/Gesetz,_betreffend_die_Ordnung_des_Reichshaushalts_und_die_Tilgung_der_Reichsschuld_/_Anlage_4._Erbschaftssteuergesetz) · [ErbStG heute](https://www.gesetze-im-internet.de/erbstg_1974/) · [Reichserbhofgesetz 1933](https://www.verfassungen.de/de33-45/reichserbhof33.htm) · [Dekret vom 27. April 1918](https://soviethistory.msu.edu/1917/economic-apparatus/economic-apparatus-texts/abolition-of-inheritance/) |
+| **Forschung** | [Groneck 2017](https://doi.org/10.3368/jhr.52.2.1214-6839r1) · [Nekoei & Seim 2023](https://doi.org/10.1093/restud/rdac016) · [Scheve & Stasavage 2012](https://doi.org/10.1017/s0003055411000517) · [Münkel 1996](https://www.ifz-muenchen.de/heftarchiv/1996_4_3_muenkel.pdf) · [Rietzler 2026, IMK](https://www.imk-boeckler.de/fpdf/HBS-009520/p_imk_pb_227_2026.pdf) |
+| **Grafik** | eigene Berechnung nach den Steuertarifen von 1906 und heute, Kaufkraft nach [Bundesbank](https://www.bundesbank.de/de/statistiken/konjunktur-und-preise/-/kaufkraftaequivalente-historischer-betraege-in-deutschen-waehrungen-615162) |
+| **Notiz** | [[Geistesblitz/Juergen Dinkel — Wie das Erben in der Familie blieb]] |
+| **Vita** | [[DenkerVita/Juergen Dinkel]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Dinkel_Erben_Transkript.txt` |
+
 ## StreitClub #18 — Medienkrise, Tilo Jung und Anne Hähnig (2026)
 
 | | |

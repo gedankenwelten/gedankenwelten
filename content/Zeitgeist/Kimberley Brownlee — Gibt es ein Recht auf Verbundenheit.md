@@ -305,6 +305,10 @@ Brownlees kleine Verbindung, unbeabsichtigt gefilmt: Nach neunzig Kilometern Geg
 
 Elizabeth Brakes Einwand, die Last der Fürsorge träfe vor allem Frauen und Minderheiten, führt zur japanischen Soziologin Chizuko Ueno. Sie zeigt an drei Modellen, Staat, Markt und Familie, wer jeweils bezahlt; von Brownlee spricht sie nicht.
 
+### → [[Geistesblitz/Juergen Dinkel — Wie das Erben in der Familie blieb#Wo sind die Freunde?|Jürgen Dinkel — Wie das Erben in der Familie blieb]]
+
+Freunde sind sehr vielen wichtig und stehen doch selten im Testament; warum, weiß auch der Historiker nicht. Das Erbrecht fragt, ob jemand verwandt war. Brownlee würde vermutlich zuerst fragen, was die beiden füreinander empfanden, so unsere Lesart.
+
 ---
 
 ## Weiterdenken

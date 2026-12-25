@@ -356,6 +356,10 @@ Sauer liest aus der Angst der Reichen, arm zu sterben, ein stilles Eingeständni
 
 Eribon floh aus seiner Herkunft, bell hooks wollte ihr treu bleiben; Bärfuss' Zuwendung, um sich entfernen zu können, liegt zwischen beiden, so unsere Lesart.
 
+### → [[Geistesblitz/Juergen Dinkel — Wie das Erben in der Familie blieb#Die Uhr, das Haus, die Schulden|Jürgen Dinkel — Wie das Erben in der Familie blieb]]
+
+Der Historiker stellt neben die großen Vermögen die vielen, die Schulden erben, und sagt, über sie werde kaum geredet. Bärfuss' Kiste gehört dazu. Dinkels offene Frage, warum Freunde so selten im Testament stehen, liest sich neben Bärfuss' Satz über Fürsorge jenseits der Familie besonders gut.
+
 ---
 
 ## Weiterdenken

@@ -115,6 +115,9 @@ Zwei Philosophinnen, die das Fach aus dem Seminar holen. Callard will das Leben 
 ### → [[DenkerVita/Ruediger Safranski|Rüdiger Safranski]]
 Gast ihrer letzten Sternstunde im Fernsehen. Sie fragte ihn, wie tot sein kann, was nie gelebt hat, und was mit denen ist, denen es elend geht; er hält die Mitmenschlichkeit für zum Teil überfordert.
 
+### → [[DenkerVita/Juergen Dinkel|Jürgen Dinkel]]
+Der Historiker findet in Nachlassakten das Tauschgeschäft, das Bleisch als Modell ablehnt: Pflege gegen Erbe, mit ungewissem Ausgang. Zurzeit schreibt er an einer Geschichte der Dankbarkeit. Die Brücke ziehen wir.
+
 ---
 
 ## Gedankenwelten-Notes

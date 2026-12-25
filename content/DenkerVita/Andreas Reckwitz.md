@@ -126,6 +126,8 @@ Genau darin liegt aber auch seine Stärke: Er liefert Vokabular für Erfahrungen
 
 **[[DenkerVita/Wilhelm Heitmeyer|Wilhelm Heitmeyer]]** — Heitmeyer stützt seine Diagnose der Durchrohung auf die Singularisierung: Wo Einzigartigkeit erwartet wird, wird die Abwertung anderer zum Mittel der eigenen Geltung. Seine rohe Bürgerlichkeit, die Abwertung von Langzeitarbeitslosen und Obdachlosen durch die Mitte, ist die gemessene Seite dessen, was Reckwitz über die abgewertete neue Unterklasse schreibt.
 
+**[[DenkerVita/Juergen Dinkel|Jürgen Dinkel]]** — Der Historiker widerspricht: Für Erbrecht und Familie treffe die Rede von den „Gesellschaften der Singularitäten“ nicht zu, im Kern seien die Gesellschaften des 20. und 21. Jahrhunderts Erben- und Familiengesellschaften ([L.I.S.A.](https://lisa.gerda-henkel-stiftung.de/interview_dinkel_erben)).
+
 ---
 
 ## Gedankenwelten-Notes

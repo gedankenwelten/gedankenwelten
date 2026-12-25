@@ -389,6 +389,10 @@ Die Teilhabeforscherin Gudrun Wansing nennt die Gründung der Werkstätten vor d
 
 Alys Käufer wollen nicht, dass die Leute zurückkommen. In Shida Bazyars Roman kommt einer zurück: Emil Ackermann besucht seinen Geburtsort und findet den jüdischen Friedhof zugewachsen. Beides zusammen zu lesen ist unsere Idee. Bazyar lässt den Vorteil als Grund ihrer Nazi-Figuren bewusst weg.
 
+### → [[Geistesblitz/Juergen Dinkel — Wie das Erben in der Familie blieb#Der Hof nur für Söhne|Jürgen Dinkel — Wie das Erben in der Familie blieb]]
+
+Dieselben Jahre vom Hof aus gesehen. Gegen die Benachteiligung der eigenen Töchter wehrten sich viele Bauern; beim Ausschluss der Juden nennt Dinkel die Bilanz „gemischter“, mancher sah die Chance auf Land.
+
 ---
 
 ## Weiterdenken

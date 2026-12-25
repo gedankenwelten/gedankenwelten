@@ -100,6 +100,7 @@ Bis April 2023 wurden laut dem Marktforscher Beijing OpenBook über eine Million
 - [[DenkerVita/Yasuo Deguchi|Yasuo Deguchi]] — Der Philosoph aus Kyoto findet im Nichtkönnen den Grund, warum jeder unersetzlich ist, Ueno verlangt Achtung für Schwache, ohne sie zu begründen. Der Einwand seines Kollegen Takahiro Nakajima, ein geschlechtsloses Wir lasse die alten Verhältnisse leicht, wie sie sind, könnte auch von ihr kommen (so unsere Lesart).
 - [[DenkerVita/Daniel Markovits|Daniel Markovits]] — Beide sagten 2019 der Elite, zu der sie gehören, dass ihr Erfolg kein reines Verdienst ist, sie in Tokio, er als Jurist in Yale. Markovits beschreibt einen goldenen Käfig, der auch die Gewinner einschließt. Ueno bat die Erstsemester, ihre Mittel für Benachteiligte einzusetzen und die eigene Schwäche zuzugeben (unsere Gegenüberstellung).
 - [[DenkerVita/Nina Banks|Nina Banks]] — Beide fragen, warum unbezahlte Arbeit so wenig zählt, Ueno bei Pflege und Hausarbeit, Banks bei dem, was Schwarze Frauen für ihr Viertel tun. Unsere Brücke.
+- [[DenkerVita/Juergen Dinkel|Jürgen Dinkel]] — Der Historiker findet in Nachlassakten Frauen, die jahrzehntelang pflegten und vor dem Recht Fremde blieben. Ueno hat es selbst erlebt und wenige Stunden vor dem Tod des Mannes, dessen Pflege sie organisierte, die Ehe angemeldet. Unsere Brücke.
 
 ## Gedankenwelten-Notes
 
