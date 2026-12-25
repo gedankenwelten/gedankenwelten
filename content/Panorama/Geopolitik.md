@@ -2,7 +2,7 @@
 title: "Geopolitik"
 date: 2026-10-28
 erstellt: 2026-10-28
-aktualisiert: 2026-12-24
+aktualisiert: 2026-12-26
 description: "„Die Starken tun, was sie können, die Schwachen erleiden, was sie müssen“ — ein Satz von 416 v. Chr., der bis heute wie ein Naturgesetz klingt. Fünf offene Fragen dazu, ob er eins ist."
 raetsel: "Auf der Karte war die Insel klein. Auf der Insel war sie alles."
 panorama-art: wachsend
@@ -167,11 +167,14 @@ Schon das Wort sagt, dass Politik aus der Geografie folgt, also aus etwas, das e
 
 Ob Medien Weltpolitik tatsächlich häufiger als Spiel der Großen rahmen, ist erstaunlich schlecht untersucht; eine empirische Studie dazu fand sich nicht. Was sich zeigen lässt, ist das Muster der Sätze. Die NATO „erweitert sich“, als hätten die Länder, die um Aufnahme baten, nichts dazu getan. Ein Land „fällt“ in eine Einflusssphäre wie ein Stein. Der Satz von Melos klingt seit zweieinhalbtausend Jahren nach Einsicht, und Carney nennt in Davos genau diesen Ton das Problem: Die Logik werde *„presented as inevitable“*, und angesichts dessen neigten Staaten dazu, *„to go along to get along“*.
 
+Auch der „Westen“ selbst ist so ein Wort, das wie eine Himmelsrichtung klingt und eine Politik enthält. Wie alt es ist, darüber streiten die Fachleute. Christopher GoGwilt band es an die Sprache des britischen Imperialismus der 1890er Jahre. Georgios Varouxakis findet den ersten ausgearbeiteten Entwurf früher, bei Auguste Comte, und dort war er gegen die Kolonialreiche gerichtet ([Varouxakis 2017](https://doi.org/10.1017/S1479244317000415), begriffsgeschichtliche Studie, die auch GoGwilts These wiedergibt).
+
 **Die Stimmen**
 
 - **[[Torsten Heinrich — Die NATO-Luege und wie aus Funken Rechtfertigung wird#Erweitert oder beigetreten — die Richtung des Satzes|Torsten Heinrich]]:** Wer im Satz das Subjekt ist, entscheidet über die Schuld — „die NATO hat sich erweitert“ macht die Beitrittsländer unsichtbar.
 - **[[Vijay Prashad — Marxismus als Methode#Gegen die Multipolarität|Vijay Prashad]]:** „Polarität“ komme aus amerikanischen Politikwissenschaftsfakultäten und setze Macht als einzige Größe; wer mit „multipolar“ antworte, habe die Prämisse schon übernommen — *„Wir spielen nicht Risiko.“*
 - **[[Herfried Münkler — Europas Platz in der neuen Weltordnung#Die Sandwichposition|Herfried Münkler]]:** Er meidet das Wort „Einkreisung“, weil die letzte Generation, die sich eingekreist fühlte, in einen Weltkrieg marschierte — Wörter legen Handlungen nahe.
+- **[[Zeitgeist/Sebastian Conrad — Den Westen NEU DENKEN#Was tun Leute, wenn sie „Westen“ sagen?|Sebastian Conrad]]:** Was „der Westen“ ist, lasse sich, zugespitzt, nicht sagen; fragen lasse sich, was Leute tun, wenn sie das Wort benutzen; heute sei es häufig ein Versuch, sich abzugrenzen, in Delhi und Peking genauso wie in Washington.
 - **[[Elmar Thevessen - Die neue Weltunordnung#Herodot oder Thukydides — die Pflicht zum zweiten Satz|Elmar Theveßen]]:** Der erste Satz meldet, der zweite ordnet ein; ohne den zweiten wird die Lüge zur Normalität.
 - **[[Ivan Krastev — Wie zukunftsfaehig ist Europa#Zeithorizonte der Mächtigen — Trump, Putin, Xi|Ivan Krastev]]:** Putin holt sich Rat bei Peter dem Großen, Xi denkt in Jahrzehnten, Trump in Wochen — wer so verschiedene Uhren hat, verrechnet sich systematisch.
 
@@ -239,6 +242,7 @@ Und manchmal setzen sich die Kleinen wieder an den Tisch. Grönland und Dänemar
 | 11.12.2026 | [[PhoenixRunde — Machtpoker in Peking, Trump trifft Xi#Nachbesprechung\|PhoenixRunde — Machtpoker in Peking]] | Wer sitzt am Tisch: Chinas UN-Reformpapiere (2005, Fu Cong 2025), BRICS-Formel Rio 2025, IWF-Quoten (CRS), AIIB gegen NDB, Johnston 2019 · Stimmen Sieren und Jäger · Was können die Kleinen: Taiwan (Six Assurances, Trump 15.05.2026, Eldridge & Yamasaki 2026, TSMC Arizona, NCCU) · Stimme Sieren |
 | 12.12.2026 | [[UBS Center — Die Schweiz zwischen den Grossmaechten#Nachbesprechung\|UBS Center — Die Schweiz zwischen den Großmächten]] | Was können die Kleinen: Neutralität in den Weltkriegen (Kruizinga 2016, HLS Zweiter Weltkrieg: Réduit, Transitpfand, Erpressbarkeit), bewaffnete Neutralität im Kalten Krieg (Nilsson & Wyss 2016), Haager Abkommen V, Studie Sicherheit 2026 · NORDEFCO (Memorandum 2009, Saxi 2019), Sky Shield mit Rückzugsklausel, PESCO · Stimmen Häsler, Baumann, Jorio |
 | 24.12.2026 | [[Zeitgeist/Joschka Fischer — Europa und die Polykrise#Wie lange braucht Europa?\|Joschka Fischer — Europa und die Polykrise]] | Warum wollen sie Europa in Einzelteilen: Was hält es zusammen? (Humboldt-Rede 2000, Jones u. a. 2016, Kelemen & McNamara 2021, Roth u. a. 2016, Steiner u. a. 2022, Eurobarometer Herbst 2026, E5-Team) |
+| 26.12.2026 | [[Zeitgeist/Sebastian Conrad — Den Westen NEU DENKEN#Nachbesprechung\|Sebastian Conrad — Den Westen NEU DENKEN]] | Warum klingt Geopolitik wie Wetter: Alter und Herkunft des Worts „Westen“ (Varouxakis 2017, Trautsch 2013, GoGwilt), Winklers „normatives Projekt“ als Gegenstimme · Conrad als Stimme |
 
 ---
 

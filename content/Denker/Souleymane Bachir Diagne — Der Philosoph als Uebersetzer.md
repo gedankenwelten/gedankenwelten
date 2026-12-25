@@ -215,6 +215,10 @@ Diagne nennt sich Schüler Ricœurs und übernimmt von ihm die Übersetzung als 
 
 Was Diagne den strategischen Essentialismus nennt, der zum „Ferment aller Fundamentalismen“ wurde, macht der Historiker Benjamin Zachariah zur These seines Buches: Das postkoloniale Denken kehre zur alten Figur des Volkes zurück. Diagne antwortet mit einem lateralen Universalen, Zachariah mit dem abstrakten Menschen.
 
+### → [[Zeitgeist/Sebastian Conrad — Den Westen NEU DENKEN#Werte ohne Himmelsrichtung|Sebastian Conrad — Den Westen NEU DENKEN]]
+
+Der Historiker Sebastian Conrad kommt ohne Diagnes Begriff in dessen Nähe: Was Freiheit, Recht oder Individuum heißt, müsse man miteinander klären, und diese Gespräche seien „gar nicht zum Abschluss zu bringen“. Diagne nennt diese Arbeit Übersetzung.
+
 ---
 
 ## Weiterdenken

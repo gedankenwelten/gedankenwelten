@@ -287,6 +287,10 @@ Goldmanns Bumerang ist auch Jungs Schluss: Wer Doppelstandards im eigenen Land f
 
 Der Ökonom Joseph Stiglitz erzählt den Teil davor: Die Regeln der Globalisierung seien im Interesse der Konzerne geschrieben worden. Heute will er sie notfalls ohne die USA neu bauen, was Goldmanns Bündnis der Übrigen nahekommt, so unsere Lesart.
 
+### → [[Zeitgeist/Sebastian Conrad — Den Westen NEU DENKEN#Der Fahrer von Davos|Sebastian Conrad — Den Westen NEU DENKEN]]
+
+Conrad nennt die Rede vom Westen „ein Ablenkungsmanöver“ von der Ungleichheit und rät, bei der Sprache der Rechte zu bleiben. Mit Goldmann gelesen fehlt dann noch der zweite Schritt: eine Ordnung, die materielle Gleichheit wirklich anstrebt.
+
 ---
 
 ## Weiterdenken

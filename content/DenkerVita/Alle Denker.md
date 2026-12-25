@@ -224,6 +224,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## C
 
+**[[DenkerVita/Sebastian Conrad|Sebastian Conrad]]** — Historiker (*1966), Professor für Neuere Geschichte an der FU Berlin; Globalgeschichte, Kolonialismus, Japan; fragt, was Menschen tun, wenn sie „Westen“ sagen
+
 **[[DenkerVita/Jeremy Corbyn|Jeremy Corbyn]]** — Britischer Politiker (* 1949), Labour-Vorsitzender 2015 bis 2020, Mitgründer von Your Party; nach einem Wahlsieg beginnt für ihn die Mobilisierung erst
 
 **[[DenkerVita/Burak Caniperk|Burak Caniperk]]** — Sozialarbeiter und Streetworker (Outreach gGmbH, Berlin-Schöneberg), Autor von *Auf Augenhöhe* (2024); Armut statt Herkunft als Ursache der Wut, Beziehungsarbeit und Prävention

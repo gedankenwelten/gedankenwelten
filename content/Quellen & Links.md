@@ -6,6 +6,17 @@ tags:
   - links
 ---
 
+## Sebastian Conrad — Den Westen NEU DENKEN (2026)
+
+| | |
+|---|---|
+| **Gespräch / Podcast** | [Den Westen NEU DENKEN mit Sebastian Conrad](https://www.youtube.com/watch?v=x9PA8HM0F2M) (Mission Wertvoll, Maja Göpel, 15.09.2026) |
+| **Der Text von 1957** | [Robert Strausz-Hupé, Eine politische Konzeption für den Westen](https://www.bpb.de/shop/zeitschriften/apuz/archiv/525320/eine-politische-konzeption-fuer-den-westen/) (APuZ 12/1957) |
+| **Begriffsgeschichte** | [Varouxakis 2017](https://doi.org/10.1017/S1479244317000415) (Comte) · [Trautsch 2013](https://www.ghi-dc.org/fileadmin/publications/Bulletin/bu53.pdf) · [Varouxakis im Interview, 2025](https://delphiforum.gr/blog/opinions/george-varouxakis-western-europe-needs-the-west-more-than-americans-do) · [Winkler im Interview, 2022](https://transatlantika.substack.com/p/interview-mit-professor-heinrich) |
+| **Notiz** | [[Zeitgeist/Sebastian Conrad — Den Westen NEU DENKEN]] |
+| **DenkerVita** | [[DenkerVita/Sebastian Conrad]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Conrad_Westen_neu_denken_Transkript.txt` (Sprecher: `Conrad_Westen_neu_denken_Sprecher.txt`) |
+
 ## Jakob Zinsstag — Eine einzige Gesundheit (2026)
 
 | | |

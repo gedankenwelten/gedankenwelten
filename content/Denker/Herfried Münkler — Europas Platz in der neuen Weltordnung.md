@@ -388,6 +388,10 @@ Thumann datiert Putins Nationalismus auf die Proteste von 2011/12 und sieht dari
 
 Der Blick von einem Land, das nicht am Tisch sitzt: In Zürich sagt Strack-Zimmermann, in Brüssel spiele die Schweiz „eigentlich keine Rolle“, und die SP-Ständerätin Eva Herzog verteidigt das EU-Paket damit, dass man ohne Mitgliedschaft nicht mitbestimmen, aber mitreden könne; in einem Europa mit Münklers Führungsgruppe würde schon das Mitreden schwerer (unsere Einordnung).
 
+### → [[Zeitgeist/Sebastian Conrad — Den Westen NEU DENKEN#Was tun Leute, wenn sie „Westen“ sagen?|Sebastian Conrad — Den Westen NEU DENKEN]]
+
+Münkler nimmt Abschied von einem Westen, auf den er sich verlassen hatte. Der Historiker Sebastian Conrad würde vermutlich fragen, welcher gemeint war: Das Wort stand nacheinander für Christentum, Zivilisation, Nichtkommunismus und Demokratie. Das „vermutlich“ ist unseres, über Münkler spricht er nicht.
+
 ---
 
 ## Weiterführende Quellen

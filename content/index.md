@@ -28,6 +28,10 @@ Die Gedankenwelten (luc)
 >
 > Wer rechte Gewalt erlebt, wartet oft Jahre auf ein Urteil. Heike Kleffner erzählt von einem Jungen, einem zerschlagenen Bierglas und Menschen, die beim Warten dableiben.
 
+> **26.12.** — [[Zeitgeist/Sebastian Conrad — Den Westen NEU DENKEN|Sebastian Conrad — Den Westen NEU DENKEN]]
+>
+> Was der Westen ist, lässt sich nicht sagen, meint der Historiker Sebastian Conrad. Fragen lässt sich, was Menschen tun, wenn sie „Westen“ sagen: einladen, abgrenzen oder ablenken.
+
 > **25.12.** — [[Zeitgeist/Petersdorff und Seydack — Wie wir unsere Leichtigkeit retten|Dirk von Petersdorff & Niclas Seydack — Wie wir unsere Leichtigkeit retten]]
 >
 > Der eine lief mit Luft in den Sohlen durch die Achtziger, der andere kam mit elf aus der Schule und sah zwei Türme fallen. Ein Abend über ein Gefühl, das der eine erinnert und der andere sucht.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Eine Sinologin dreht die Kamera um und schaut von Peking aus auf uns — und was sie dort findet, ist eine Führung, deren größte Angst dem eigenen Land gilt.
 
-> **25.12.** — [[Zeitgeist/Naomi Klein — Die Liste vor der Krise|Naomi Klein — Die Liste vor der Krise]]
->
-> Im Juni 2017 sagt Naomi Klein, Trump habe eine giftige Liste, die auf die erste große Krise wartet. Neun Jahre später lässt sich Punkt für Punkt nachsehen, wo sie recht hatte und wo es anders kam.
-
-> → *73 weitere in* [[Zeitgeist]]
+> → *74 weitere in* [[Zeitgeist]]
 
 ### Geistesblitz
 
@@ -80,6 +80,10 @@ Die Gedankenwelten (luc)
 >
 > Härter oder weicher? Die Forschung fragt anders: wie sicher die Folge kommt, was die Haft aus dem Bestraften macht, und was die Strafe dem schuldet, dem Unrecht geschah.
 
+> **26.12.** — [[Panorama/Geopolitik|Geopolitik]]
+>
+> „Die Starken tun, was sie können, die Schwachen erleiden, was sie müssen“ — ein Satz von 416 v. Chr., der bis heute wie ein Naturgesetz klingt. Fünf offene Fragen dazu, ob er eins ist.
+
 > **25.12.** — [[Panorama/Wie viel Ueberwachung vertraegt die Freiheit|Wie viel Überwachung verträgt die Freiheit?]]
 >
 > Orwells Teleschirm brauchte einen Beobachter. Die Überwachung von heute braucht nur ein Archiv, das alles verknüpft. Vier offene Fragen: ob sie wirkt, was sie mit Menschen macht, wo sie kippt, und ob ein anderer Anbieter etwas ändert.
@@ -87,10 +91,6 @@ Die Gedankenwelten (luc)
 > **25.12.** — [[Panorama/Was macht Schule mit uns|Was macht Schule mit uns?]]
 >
 > Ein Schemel in der Ecke, eine Empfehlung nach der vierten Klasse, eine Ziffer unter der Klassenarbeit, ein Handy in der Tasche: Fünf offene Fragen dazu, was Schule aus Kindern macht, und die Stimmen, die sich an ihnen reiben.
-
-> **25.12.** — [[Panorama/Wie teilt man eine endliche Welt|Wie teilt man eine endliche Welt?]]
->
-> Wer glaubt, es reiche nicht für alle, greift zu. Am Bodensee einigten sich Fischer jedes Jahr neu, beim Ozon die ganze Welt. Offene Fragen dazu, wie man teilt, was nicht mehr wächst.
 
 > → *31 weitere in* [[Panorama]]
 

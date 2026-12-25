@@ -268,6 +268,10 @@ Heinz Bude beschreibt im Kleinen, was Mishra in der Weltgeschichte sieht: Das Ve
 
 Dort steht die Zahl, der Mishra misstraut, mit dem, was die Forschung zum Handel dazu sagt. Andrew Sheng erklärt den Zorn mit der Angst um den Arbeitsplatz, Mishra mit einem Versprechen, das viel älter ist als die jüngste Globalisierung.
 
+### → [[Zeitgeist/Sebastian Conrad — Den Westen NEU DENKEN#Die Räume kommen zurück|Sebastian Conrad — Den Westen NEU DENKEN]]
+
+Neun Jahre nach Mishras Vortrag beschreibt der Historiker Sebastian Conrad, wie Modi, Xi und der amerikanische Verteidigungsminister von der eigenen Zivilisation reden, und nennt das „nichts westlich Spezifisches“. Bei Mishra ähneln sich die Wütenden, bei Conrad die Mächtigen, so unsere Lesart.
+
 ---
 
 ## Weiterdenken

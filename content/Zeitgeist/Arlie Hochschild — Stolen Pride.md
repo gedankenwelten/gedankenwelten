@@ -273,6 +273,10 @@ De Wecks „Kumulierung der Kontrollverluste“ ist gestohlener Stolz im westlic
 
 Theveßen hält Trump für nicht erpressbar, weil er Regelbruch für normal hält, die „Teflonbeschichtung“. Hochschilds Scham-Ritual erklärt, warum Enthüllungen ihn bei seinen Wählern kaum treffen.
 
+### → [[Zeitgeist/Sebastian Conrad — Den Westen NEU DENKEN#Der Fahrer von Davos|Sebastian Conrad — Den Westen NEU DENKEN]]
+
+Für den Historiker Sebastian Conrad ist die Rede von Westen und Zivilisation „ein Mobilisierungsnarrativ im Zeichen der Ungleichheit“. Hochschilds Forschung lässt sich als Rückfrage lesen: Warum lassen sich Menschen damit mobilisieren, und was müsste man ihnen anbieten, das ihren Stolz ernst nimmt?
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

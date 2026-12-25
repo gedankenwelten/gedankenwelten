@@ -373,6 +373,10 @@ Am selben Tag, aus der Gegenrichtung. Graneß stellt relationale Ontologien aus 
 
 Der SPD-Politiker Michael Roth nennt bei Jan Schipmann eine „vulgäre“ Ideologie aus Identitätsdenken und Postkolonialismus, die Menschen nur noch als Unterdrücker und Unterdrückte sehe. Das ist Zachariahs Passwortsystem aus der Sicht eines Parteipolitikers. Und Roth stellt ins Zentrum, was Raphael im Buch vermisst: den religiösen Fundamentalismus. Die Gegenrede dieser Note gilt nach unserer Einordnung auch ihm; er spricht über einen Gebrauch der Theorie, nicht über ihre Texte.
 
+### → [[Zeitgeist/Sebastian Conrad — Den Westen NEU DENKEN#Werte ohne Himmelsrichtung|Sebastian Conrad — Den Westen NEU DENKEN]]
+
+Conrad trennt „zwischen dem Appell an universale Werte und dem Gerede“ vom Westen. Folgt man ihm, verlieren die Regierungen auf Zachariahs erster Bühne ihr Argument: Ein Recht, das niemandem gehört, lässt sich schwer als westlich zurückweisen (unsere Folgerung).
+
 ---
 
 ## Weiterdenken

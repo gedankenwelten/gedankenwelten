@@ -2411,3 +2411,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Jakob Zinsstag
 **Status:** ✓ Vollanalyse → [[DenkerVita/Jakob Zinsstag]]
+
+## Sebastian Conrad
+**Status:** ✓ Vollanalyse → [[DenkerVita/Sebastian Conrad]]
