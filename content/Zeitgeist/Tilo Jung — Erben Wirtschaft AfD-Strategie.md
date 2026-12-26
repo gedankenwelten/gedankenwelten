@@ -223,7 +223,7 @@ Das deutsche Mitbestimmungsmodell setzt genau dort an: Ab 500 MA ein Drittel, ab
 > [!warning] Nicht eindeutig belegt — Scholz habe die Warburg-Bank „geschützt“
 > Belegt ist, dass Scholz als Erster Bürgermeister den Warburg-Mitinhaber Christian Olearius traf, schon 2016 ([Business Insider](https://www.businessinsider.de/wirtschaft/cum-ex-affaere-scholz-traf-warburg-banker-olearius-schon-2016/)). Ob er Einfluss zugunsten der Bank nahm, untersuchte ein Ausschuss der Hamburgischen Bürgerschaft. Nach der Beweisaufnahme gab es Hinweise auf eine Nähe zwischen Politik und Privatbankiers, „Beweise für eine Einflussnahme kamen nicht zutage“ ([tagesschau, 05.12.2024](https://www.tagesschau.de/investigativ/ndr-wdr/cum-ex-scholz-untersuchungsausschuss-100.html)); Scholz bestreitet sie ([Deutschlandfunk](https://www.deutschlandfunk.de/cum-ex-prozess-gegen-ehemaligen-warburg-chef-olearius-102.html)). Dass die Politik den Banker geschützt habe, ist Jungs Deutung. *(Korrigiert am 18.11.2026: Hier stand „Bestätigt“ mit dem Satz, der Ausschuss habe das belegt.)*
 
-> [!success] Bestätigt — Katharina Reiche als Lobbyistin
+> [!success] Bestätigt — Katherina Reiche als Lobbyistin
 > Jung erwähnt Katarina Reiche als Ex-EON-Lobbyistin, die Wirtschaftsministerin wurde. Reiche war Parlamentarische Staatssekretärin, dann Hauptgeschäftsführerin des Verbands kommunaler Unternehmen und von 2020 bis Mai 2025 Vorstandsvorsitzende der Westenergie, einer E.ON-Tochter ([Lebenslauf, BMWE](https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Dossier/Visitenkarten/visitenkarte-reiche.html)). Die Interessenkonflikte hat MONITOR recherchiert. Quelle: [MONITOR, „Energiewende rückwärts?“](https://www1.wdr.de/daserste/monitor/sendungen/Katherina-Reiche-Energiewende-rueckwaerts-100.html) · [[MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus]]
 
 ---
@@ -238,7 +238,7 @@ Das deutsche Mitbestimmungsmodell setzt genau dort an: Ab 500 MA ein Drittel, ab
 *Im Gespräch erwähnte Konzepte und Referenzen:*
 
 - Antonio Gramsci — Gefängnishefte: Hegemonietheorie, von Jung als Referenz für rechte Metapolitik-Strategien zitiert
-- Katharina Reiche / E.ON — Drehtür zwischen Lobbyismus und Ministeramt, siehe [[MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus]]
+- Katherina Reiche / E.ON — Drehtür zwischen Lobbyismus und Ministeramt, siehe [[MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus]]
 - CumEx-Affäre — Scholz/Warburg/Olearius-Komplex
 - Bundespressekonferenz e.V. — Journalistenverein seit 1949, bei dem die Regierung zu Gast ist
 

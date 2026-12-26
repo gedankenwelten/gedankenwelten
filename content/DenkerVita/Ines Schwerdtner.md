@@ -112,7 +112,7 @@ Die Spur [[Spuren/Duldet-die-Linke-Antisemitismus|Duldet die Linke Antisemitismu
 ## Gedankenwelten-Notes
 
 - [[Isabella Weber — Antifaschistische Wirtschaftspolitik]] — Buchpremiere in der Berliner Urania (05.10.2026): Schwerdtner neben Audretsch und Klüssendorf über Preisdeckel, Schuldenbremse, Vergesellschaftung und progressive Bündnisse
-- [[Ines Schwerdtner — Energiepreiskrise und das Versagen der Bundesregierung]] — Rede auf dem Kanal der Linken (März 2026): Postpolitik, Übergewinnsteuer, Energiekrisengeld, Katharina Reiche als „sicherheitspolitisches Problem“
+- [[Ines Schwerdtner — Energiepreiskrise und das Versagen der Bundesregierung]] — Rede auf dem Kanal der Linken (März 2026): Postpolitik, Übergewinnsteuer, Energiekrisengeld, Katherina Reiche als „sicherheitspolitisches Problem“
 - [[Spuren/Duldet-die-Linke-Antisemitismus|Duldet die Linke Antisemitismus?]] — Spur: ihre Rolle als Vorsitzende zwischen Beschlüssen, Korrekturen und dem Kampagnen-Vorwurf
 - [[Spuren/Gen-Z-regelt-und-was-danach-geregelt-wird|Gen Z regelt — und was danach geregelt wird]] — ihre Stimme zu den Protesten: Bezahlbarkeitskrise und Sozialabbau verschwinden nicht durch Randale
 - [[Panorama/Wann darf der Staat Preise setzen|Wann darf der Staat Preise setzen?]] — als Stimme für Energiekrisengeld und Übergewinnsteuer

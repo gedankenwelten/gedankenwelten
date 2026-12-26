@@ -76,7 +76,7 @@ IEA-Chef **Fatih Birol**: Der Iran-Krieg sei *„die größte Bedrohung für die
 
 [▶ 35:35](local?t=2135)
 
-**Bundesregierung: Das Gegenteil davon.** Wirtschaftsministerin Katharina Reiche (CDU):
+**Bundesregierung: Das Gegenteil davon.** Wirtschaftsministerin Katherina Reiche (CDU):
 - Kein Tempolimit, keine autofreien Sonntage
 - Will Stromsteuer senken und Pendlerpauschale ausweiten (breite Maßnahmen, nicht gezielt)
 - Plant **Kernaufgaben ihres Ministeriums an externe Beratungsunternehmen auszulagern** — gegen den Rat ihrer eigenen Fachreferate, teuer und demokratisch unkontrollierbar
@@ -164,7 +164,7 @@ Entscheidend: Die Anträge richten sich **nicht gegen die Kernvorwürfe** (Über
 - [gishty.com: What Happened Last Week — Newsletter von Sham Jav](https://gishty.com/newsletters/what-happened-last-week) — globale Perspektive auf Länder abseits des Mainstreams
 - [Zeit: Steuerreformpläne Bundesregierung 2026](https://www.zeit.de/geld/2026-03/steuerplaene-bundesregierung-reform-einkommensteuer-erbschaftsteuer-ehegattensplitting)
 - [Deutsche Umwelthilfe: Tempolimit spart 4,7 Mrd. Liter Sprit](https://www.duh.de/presse/pressemitteilungen/pressemitteilung/deutsche-umwelthilfe-fordert-tempolimit-jetzt-mit-dem-bis-zu-47-milliarden-liter-sprit-gespart/)
-- [Spiegel: Katharina Reiche — Outsourcing ans Wirtschaftsministerium](https://www.spiegel.de/politik/katherina-reiche-kernaufgaben-des-wirtschaftsministeriums-sollen-an-externe-berater-ausgelagert-werden-a-edc3d846-ce45-4d8e-bbf6-6efa9286bc00)
+- [Spiegel: Katherina Reiche — Outsourcing ans Wirtschaftsministerium](https://www.spiegel.de/politik/katherina-reiche-kernaufgaben-des-wirtschaftsministeriums-sollen-an-externe-berater-ausgelagert-werden-a-edc3d846-ce45-4d8e-bbf6-6efa9286bc00)
 - [Spiegel: Karin Prien will Demokratieprojekten Geld streichen](https://www.spiegel.de/politik/deutschland/bildungsministerin-karin-prien-will-demokratieprojekten-geld-streichen-a-2d6d0346-4dce-46eb-a98a-77c62f72f967)
 - [FragDenStaat: Bundesregierung schwächt Demokratiearbeit](https://fragdenstaat.de/artikel/exklusiv/2026/03/bundesregierung-schwacht-demokratiearbeit/)
 - [taz: Karin Prien — Vielfalt kein staatliches Förderziel](https://taz.de/Familienministerin-Karin-Prien-Vielfalt-sehe-ich-nicht-als-staatliches-Foerderziel/!6165687/)
@@ -247,7 +247,7 @@ Chrupalla nutzt die Aktuelle Stunde als parlamentarischen Arm derselben AAS-Kamp
 
 ### → [[Staiy — News Reiche EXPOSED, Kerosinmangel und Haushaltskuerzungen (16.04.2026)]]
 
-Weitere Spiegel-Enthüllungen zu Katharina Reiche: EnBW/RWE-Lobbypapiere auf Initiative des Ministeriums
+Weitere Spiegel-Enthüllungen zu Katherina Reiche: EnBW/RWE-Lobbypapiere auf Initiative des Ministeriums
 
 ### → [[Nico Semsrott — Bruessel sehen und sterben]]
 

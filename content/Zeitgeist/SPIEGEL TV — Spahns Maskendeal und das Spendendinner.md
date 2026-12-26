@@ -180,7 +180,7 @@ Navidi beschreibt für die USA dieselbe Grundstruktur, die der Maskendeal für D
 
 ### → [[Zeitgeist/Staiy — News Reiche EXPOSED, Kerosinmangel und Haushaltskuerzungen (16.04.2026)|Staiy — Reiche EXPOSED]]
 
-Katharina Reiche und Jens Spahn: zwei Varianten desselben CDU-Drehtür-Musters. Dort EnBW und Gaskraftwerke, hier Maskenhersteller und Pandemieprofite. Das verbindende Prinzip: die systematische Privatisierung staatlicher Entscheidungsmacht durch Parteinetzwerke — reproduzierbar, nicht zufällig.
+Katherina Reiche und Jens Spahn: zwei Varianten desselben CDU-Drehtür-Musters. Dort EnBW und Gaskraftwerke, hier Maskenhersteller und Pandemieprofite. Das verbindende Prinzip: die systematische Privatisierung staatlicher Entscheidungsmacht durch Parteinetzwerke — reproduzierbar, nicht zufällig.
 
 ### → [[Zeitgeist/MONITOR — AfD-Erfolg trotz Skandalen|MONITOR — AfD-Erfolg trotz Skandalen]]
 

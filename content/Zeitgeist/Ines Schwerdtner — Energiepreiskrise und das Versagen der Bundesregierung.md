@@ -58,7 +58,7 @@ Schwerdtner benennt das Muster präzise als **Postpolitik**: Politiker so tun, a
 
 **Konkrete Beispiele:**
 - Wirtschaftsminister Klingbell ruft beim Kartellamt an — nach 2 Wochen steigender Spritpreise
-- Katharina Reiche stellt den Mineralölkonzernen Fragen — und wundert sich, dass diese keine Antworten geben
+- Katherina Reiche stellt den Mineralölkonzernen Fragen — und wundert sich, dass diese keine Antworten geben
 - Das "Österreich-Modell" (Preise nur einmal täglich erhöhen) wird als Lösung präsentiert — dabei hat Österreich *inzwischen* eine Spritpreisbremse beschlossen (temporäre Steuersenkung + Margenbremse), die deutlich weitergeht *(Faktencheck: kein klassischer Preisdeckel, aber ein stärkerer Eingriff)*
 
 Das **ideologische Gefängnis** von CDU und SPD: Beide Parteien leben nach dem TINA-Prinzip (*There Is No Alternative* — Margaret Thatchers Formel). Solange man nicht bereit ist, dieses Gerüst zu hinterfragen, kann man auf die Krise nicht wirklich reagieren.
@@ -95,14 +95,14 @@ Schwerdtner setzt dem Postpolitik-Muster konkrete staatliche Eingriffe entgegen:
 
 ---
 
-## Katharina Reiche als Sicherheitsproblem
+## Katherina Reiche als Sicherheitsproblem
 
 [▶ 19:04](https://www.youtube.com/watch?v=Pc4sHX1f1Fc&t=1144)
 
 
 Schwerdtner greift Wirtschaftsministerin Reiche frontal an: Als Staatssekretärin vor 14 Jahren hat Reiche maßgeblich dazu beigetragen, dass die Solarindustrie in Deutschland zugrunde gegangen ist. Als Gaslobbyistin hat sie die fossile Abhängigkeit strukturell verfestigt. Jetzt — in einer Krise, die genau diese Abhängigkeit schmerzhaft sichtbar macht — verstärkt Reiche durch neue Gesetze die fossile Bindung weiter, anstatt in Energiesouveränität zu investieren.
 
-> *„Katharina Reiche ist ein sicherheitspolitisches Problem für dieses Land."*
+> *„Katherina Reiche ist ein sicherheitspolitisches Problem für dieses Land."*
 
 ---
 
@@ -142,7 +142,7 @@ Aufgabe der Linken: Gesellschaftliche Mehrheiten (gegen den Krieg, für Marktein
 > [!success] Bestätigt — Pedro Sánchez verweigert NATO-Basen für den Iran-Krieg
 > Spanien hat den USA die Nutzung der Militärbasen Rota und Morón für Operationen gegen den Iran verweigert. Sánchez bezeichnete den Krieg als „kolossalen Fehler". Quellen: [The Guardian](https://www.theguardian.com/world/2026/mar/02/spain-denies-united-states-permission-military-bases-iran-pedro-sanchez) · [DW](https://www.dw.com/en/spains-firm-no-to-iran-war-a-new-voice-in-europe/video-76318326)
 
-> [!warning] Vereinfacht — Katharina Reiche „hat die Solarindustrie zugrunde gerichtet"
+> [!warning] Vereinfacht — Katherina Reiche „hat die Solarindustrie zugrunde gerichtet"
 > Reiche war 2012 als Parlamentarische Staatssekretärin an der EEG-Reform beteiligt, die die Solarförderung massiv kürzte — ein Mitfaktor der deutschen Solarindustriekrise. Als Gaslobbyistin (Vorstandsvorsitzende von Westenergie, E.ON-Tochter) belegt. Die Formulierung „maßgeblich zugrunde gerichtet" übervereinfacht: Die Solarbranche hatte mehrere Ursachen (v.a. chinesischer Preisdruck). *(Faktencheck: vereinfacht)*
 > Quellen: [Lobbypedia](https://lobbypedia.de/wiki/Katherina_Reiche) · [pv-magazine](https://www.pv-magazine.de/2026/01/09/um-das-41-fache-verschaetzt-warnung-vor-industriellem-einbruch-durch-katherina-reiches-kuenstliche-energieverknappung/)
 
@@ -183,7 +183,7 @@ Kemfert liefert den strukturellen Rahmen für Schwerdtners Argumente: fossile Ab
 TINA als Schließung des politischen Raums → Populismus als Reaktion. Manows Öffnung-Schließung-Achse erklärt genau den Mechanismus, den Schwerdtner beschreibt: wer keine Alternative anbietet, öffnet das Feld für Populisten.
 
 ### → [[Zeitgeist/Mario Buchinger — Es gibt keine Renaissance der Kernenergie]]
-Katharina Reiche und die Gaslobby als Kontinuität fossiler Blockade: Buchinger zeigt den Subventions- und Desinformationskontext. Reiche ist personeller Ausdruck dieser strukturellen Blockade.
+Katherina Reiche und die Gaslobby als Kontinuität fossiler Blockade: Buchinger zeigt den Subventions- und Desinformationskontext. Reiche ist personeller Ausdruck dieser strukturellen Blockade.
 
 ### → [[Zeitgeist/Staiy — News Machtmissbrauch CDU CSU (25.03.2026)]]
 Zeitlich unmittelbar benachbart: CDU/CSU und SPD als Blockierer progressiver Energiepolitik. Beide Notes dokumentieren denselben politischen Moment aus verschiedenen Blickwinkeln.

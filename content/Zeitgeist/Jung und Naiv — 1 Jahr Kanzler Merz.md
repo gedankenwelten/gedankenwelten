@@ -169,11 +169,11 @@ Einig sind sich die drei darin, dass KI reguliert und kontrolliert werden muss; 
 
 ---
 
-## Katharina Reiche: Die clevere Taktikerin
+## Katherina Reiche: Die clevere Taktikerin
 
 [▶ 82:21](https://www.youtube.com/watch?v=ENfbE-kdnNM&t=4941)
 
-Eine interessante Nebenanalyse widmet sich der Wirtschaftsministerin Katharina Reiche. Ulrike Herrmann hatte sie ein Jahr zuvor als gute Besetzung eingestuft — eine Einschätzung, die sie heute revidiert.
+Eine interessante Nebenanalyse widmet sich der Wirtschaftsministerin Katherina Reiche. Ulrike Herrmann hatte sie ein Jahr zuvor als gute Besetzung eingestuft — eine Einschätzung, die sie heute revidiert.
 
 Reiche kommt aus der fossilen Industrie und macht entsprechende Politik. Ihr Ministerium ist intern auf Krawall gebürstet — über alle Parteigrenzen hinweg. Sie kann nicht führen, misstraut allen und kommuniziert unter Druck lügend und unfreundlich. Und trotzdem: In der Welt bekommt sie eine Eins.
 

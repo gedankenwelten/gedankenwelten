@@ -225,7 +225,7 @@ Kupferzell ist ein konkreter Beweis für die Kernthese des Panoramas: Die Lösun
 
 ### → [[Zeitgeist/Presseclub — Reiches Energiewende]]
 
-Der Presseclub diskutiert, ob Katharina Reiches Energiepolitik wirtschaftlich rational ist. Kupferzell antwortet implizit: Unternehmen, die frühzeitig auf Erneuerbare gesetzt haben, zahlen 2,5 ct/kWh. Unternehmen, die auf Gas warten, zahlen das Siebenfache. Die Frage nach "Wirtschaftlichkeit" der Energiewende hat eine empirische Antwort — sie heißt Kupferzell.
+Der Presseclub diskutiert, ob Katherina Reiches Energiepolitik wirtschaftlich rational ist. Kupferzell antwortet implizit: Unternehmen, die frühzeitig auf Erneuerbare gesetzt haben, zahlen 2,5 ct/kWh. Unternehmen, die auf Gas warten, zahlen das Siebenfache. Die Frage nach "Wirtschaftlichkeit" der Energiewende hat eine empirische Antwort — sie heißt Kupferzell.
 
 ### → [[Good News - Gute Nachrichten Juni 2026]]
 

@@ -186,7 +186,7 @@ Goldbach analysiert Batteriespeicher als die unterschätzte Infrastruktur der En
 
 ### → [[Michael Sterner — Energiewende-Studie und Reiche-Blockade]]
 
-Sterner dokumentiert, wie regulatorische Blockaden die Energiewende in Deutschland bremsen. Meyer/Hegenberg liefern den internationalen Kontrast: Während Deutschland in Genehmigungsverfahren erstickt, exekutiert China mit „Gelinghaltung" — Probleme sind zum Lösen da, nicht zum Verhindern. Sterners Frustration über Katharina Reiche wird durch Meyers Beobachtung bestätigt: „Wir machen viel zu wenig Industriepolitik."
+Sterner dokumentiert, wie regulatorische Blockaden die Energiewende in Deutschland bremsen. Meyer/Hegenberg liefern den internationalen Kontrast: Während Deutschland in Genehmigungsverfahren erstickt, exekutiert China mit „Gelinghaltung" — Probleme sind zum Lösen da, nicht zum Verhindern. Sterners Frustration über Katherina Reiche wird durch Meyers Beobachtung bestätigt: „Wir machen viel zu wenig Industriepolitik."
 
 ### → [[Claudia Kemfert — Ist die Abhängigkeit vom Öl unser Untergang? (Der Standard)]]
 

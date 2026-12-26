@@ -80,7 +80,7 @@ Lieblingskommentar auf TikTok: *„Nachts scheint die Sonne nicht."*
 
 ### Frau Reiche und der blinde Fleck
 
-[▶ 23:41](https://www.youtube.com/watch?v=VlLWLXub7WU&t=1421) — Bundesnetzagentur-Bericht unter Wirtschaftsministerin Katharina Reiche listete stationäre Speicher mit **2 GW** installierter Leistung — tatsächlich: **16,6 GW**, Kapazität: **24,9 GWh**. Reiche fordert neue Gaskraftwerke als "flexible Lasten", obwohl Batteriespeicher genau das leisten — günstiger und ohne CO₂.
+[▶ 23:41](https://www.youtube.com/watch?v=VlLWLXub7WU&t=1421) — Bundesnetzagentur-Bericht unter Wirtschaftsministerin Katherina Reiche listete stationäre Speicher mit **2 GW** installierter Leistung — tatsächlich: **16,6 GW**, Kapazität: **24,9 GWh**. Reiche fordert neue Gaskraftwerke als "flexible Lasten", obwohl Batteriespeicher genau das leisten — günstiger und ohne CO₂.
 
 > Deutschland hat bereits 35 GW Gaskraftwerksleistung; Spitzenbedarf ~70 GW, Nachtbedarf ~35 GW — die Kapazität ist also vorhanden, das Argument für Neubau schwach.
 

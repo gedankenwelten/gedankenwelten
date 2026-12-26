@@ -69,7 +69,7 @@ Staiy kontert: Man könnte stattdessen Behörden auf Open Source umstellen — �
 
 ### 4. Reiche EXPOSED — Gaslobby schreibt Kraftwerkstrategie mit
 
-[▶ 19:53](https://www.youtube.com/watch?v=P_ttAvCK8HQ&t=1193) — Der Spiegel enthüllt: Das Bundeswirtschaftsministerium unter Katharina Reiche hat beim Energiekonzern EnBW aktiv Vorschläge angefordert, die Batteriespeicher gegenüber Gaskraftwerken benachteiligen. Die Anfrage erfolgte auf Initiative des Ministeriums — nicht umgekehrt.
+[▶ 19:53](https://www.youtube.com/watch?v=P_ttAvCK8HQ&t=1193) — Der Spiegel enthüllt: Das Bundeswirtschaftsministerium unter Katherina Reiche hat beim Energiekonzern EnBW aktiv Vorschläge angefordert, die Batteriespeicher gegenüber Gaskraftwerken benachteiligen. Die Anfrage erfolgte auf Initiative des Ministeriums — nicht umgekehrt.
 
 - EnBW, selbst an neuen Gaskraftwerken interessiert, lieferte Kriterien, die Gaskraftwerke begünstigen
 - Das Papier wurde zunächst nicht im Lobbyregister veröffentlicht — erst nach Nachfrage nachgetragen
@@ -107,7 +107,7 @@ Staiy kontert: Man könnte stattdessen Behörden auf Open Source umstellen — �
 > Laut IEA-Daten importiert Europa 30% seines Kerosinbedarfs, davon 75% aus dem Nahen Osten. Quelle: [EU plant Maßnahmen gegen drohenden Kerosinmangel](https://www.handelsblatt.com/politik/international/notfallplan-eu-plant-massnahmen-gegen-drohenden-kerosinmangel/100217424.html)
 
 > [!success] Bestätigt — Spiegel-Enthüllung: Ministerium forderte EnBW-Vorschläge an
-> Das Wirtschaftsministerium unter Katharina Reiche hat bei EnBW gezielt Vorschläge angefordert, die Batteriespeicher bei Auktionen benachteiligen. EnBW bestätigte dies. Quelle: [Reiches Ministerium bat EnBW um Argumente für Gaskraftwerke](https://www.spiegel.de/wirtschaft/katherina-reiches-ministerium-bat-enbw-um-argumente-fuer-gaskraftwerke-a-1ce69ada-8eff-444b-a7f9-4eaf4d6e5447)
+> Das Wirtschaftsministerium unter Katherina Reiche hat bei EnBW gezielt Vorschläge angefordert, die Batteriespeicher bei Auktionen benachteiligen. EnBW bestätigte dies. Quelle: [Reiches Ministerium bat EnBW um Argumente für Gaskraftwerke](https://www.spiegel.de/wirtschaft/katherina-reiches-ministerium-bat-enbw-um-argumente-fuer-gaskraftwerke-a-1ce69ada-8eff-444b-a7f9-4eaf4d6e5447)
 
 > [!success] Bestätigt — EnBW-Papier zunächst nicht im Lobbyregister
 > EnBW hätte das Papier (vom 13.1.2026) bis Ende März eintragen müssen. Der Eintrag erfolgte erst, nachdem der SPIEGEL am 9. April anfragte. Quelle: [EnBW hat Lobbyregister-Eintrag versäumt](https://www.swr.de/swraktuell/baden-wuerttemberg/energiekonzern-enbw-zu-lobby-vorwurf-wirtschaftsministerin-reiche-argumente-fuer-gaskraftwerke-102.html)
@@ -159,7 +159,7 @@ Schwerdtner kritisiert die gleiche Regierung, deren Sozialabbau-Papiere hier ent
 
 ### → [[Gilda con Arne 28 — Angriff auf kritische Zivilgesellschaft]]
 
-behandelt ebenfalls Katharina Reiche und Energiepolitik im Kontext der Iran-Krise
+behandelt ebenfalls Katherina Reiche und Energiepolitik im Kontext der Iran-Krise
 
 ### → [[Staiy — News Machtmissbrauch CDU CSU (25.03.2026)]]
 
@@ -179,7 +179,7 @@ Die laut Spiegel angeforderten Anti-Batterie-Argumente manifestieren sich im Str
 
 ### → [[Zeitgeist/SPIEGEL TV — Spahns Maskendeal und das Spendendinner|SPIEGEL TV — Spahns Maskendeal]]
 
-Katharina Reiche und Jens Spahn: zwei Varianten desselben CDU-Drehtür-Musters. Dort EnBW und Gaskraftwerke-Lobby, hier Maskenhersteller und Pandemieprofite. Das verbindende Prinzip: die systematische Privatisierung staatlicher Entscheidungsmacht durch Parteinetzwerke — reproduzierbar, nicht zufällig.
+Katherina Reiche und Jens Spahn: zwei Varianten desselben CDU-Drehtür-Musters. Dort EnBW und Gaskraftwerke-Lobby, hier Maskenhersteller und Pandemieprofite. Das verbindende Prinzip: die systematische Privatisierung staatlicher Entscheidungsmacht durch Parteinetzwerke — reproduzierbar, nicht zufällig.
 
 ### → [[Zeitgeist/Greenpeace — Katherina Reiche und die Gasindustrie|Greenpeace — Katherina Reiche und die Gasindustrie]]
 

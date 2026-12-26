@@ -65,7 +65,7 @@ Zwei Geschichten aus der Wochentaz: wie es nach einem Jahr Schwarz-Rot in den Mi
 
 ### Wirtschaftsministerium: Der Klimakonsens ist gekündigt
 
-[▶ 7:41](https://www.youtube.com/watch?v=gJ6QnRdtMGs&t=461) — Jakobs Quelle im Ministerium von Katharina Reiche, nach eigenen Worten ein langjähriger Beobachter des Felds von innen, beschreibt einen Konsens seit 1990: Klimaschutz ist wichtig, die Erneuerbaren müssen kommen, die Emissionen runter. Das Tempo war von Regierung zu Regierung verschieden, die Richtung nicht. Jetzt nicht mehr: „Die Mehrheit derer, die da jetzt die Entscheidung treffen, haben diesen Konsens aufgekündigt. Die sagen nicht, dass Klimaschutz das primäre Ziel ist, sondern dass Wirtschaftswachstum da jetzt das Primat heißt und der Klimaschutz dahinter zurückzutreten hat.“
+[▶ 7:41](https://www.youtube.com/watch?v=gJ6QnRdtMGs&t=461) — Jakobs Quelle im Ministerium von Katherina Reiche, nach eigenen Worten ein langjähriger Beobachter des Felds von innen, beschreibt einen Konsens seit 1990: Klimaschutz ist wichtig, die Erneuerbaren müssen kommen, die Emissionen runter. Das Tempo war von Regierung zu Regierung verschieden, die Richtung nicht. Jetzt nicht mehr: „Die Mehrheit derer, die da jetzt die Entscheidung treffen, haben diesen Konsens aufgekündigt. Die sagen nicht, dass Klimaschutz das primäre Ziel ist, sondern dass Wirtschaftswachstum da jetzt das Primat heißt und der Klimaschutz dahinter zurückzutreten hat.“
 
 Die hohen Energiepreise würden der Klimapolitik der vergangenen Jahre angelastet, berichtet Jakob, aber nach Einschätzung seiner Quelle lasse sich an keiner Stelle zeigen, dass die neue Politik die Preise senkt; eher würden sie weiter steigen. Währenddessen beschleunige sich der Ausbau der Erneuerbaren in vielen Teilen der Welt, und Deutschland bremse seinen eigenen Rückgang der Emissionen erheblich.
 
@@ -211,7 +211,7 @@ Ein deutscher Fall mit anderem Zuschnitt: MONITOR erzählt von einem Bäcker, de
 
 Knaus nennt die Alternative der Rechtspopulisten beim Namen: es wie Trump machen, das Asylrecht abschaffen, Soldaten an die Grenze stellen. Die Razzia in Georgia zeigt eine andere Seite derselben Politik, den Vollzug im Landesinneren. Christian Jakob hat mit Simone Schlindwein in *Diktatoren als Türsteher Europas* beschrieben, was geschieht, wenn die EU ihre Grenzkontrolle an afrikanische Regierungen auslagert; Knaus hält sein Modell mit dem UNHCR für etwas anderes.
 
-### → [[Jung und Naiv — 1 Jahr Kanzler Merz#Katharina Reiche Die clevere Taktikerin|Jung & Naiv — 1 Jahr Kanzler Merz]]
+### → [[Jung und Naiv — 1 Jahr Kanzler Merz#Katherina Reiche Die clevere Taktikerin|Jung & Naiv — 1 Jahr Kanzler Merz]]
 
 Dieselbe Jahresbilanz in der Runde des „Entscheidenden Punkts“ bei Jung & Naiv, mit Albrecht von Lucke und Ulrike Herrmann. Reiche kommt dort am Rand vor: Herrmann nimmt ihr früheres Lob zurück, von Lucke sieht in ihr das Sprachrohr der CDU-Hardliner. Hier spricht eine Quelle aus ihrem Ministerium davon, dass der Klimakonsens aufgekündigt sei.
 

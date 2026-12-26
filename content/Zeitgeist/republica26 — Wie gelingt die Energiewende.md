@@ -190,7 +190,7 @@ Die guten Nachrichten zum Schluss, auf Zuruf der Moderation: Mütze — 59 % wol
 
 ### → [[Zeitgeist/Michael Sterner — Energiewende ist gelebter Patriotismus]]
 
-Die Schwester-Note desselben Tages (Nikola-Tesla-Tag / Global Energy Independence Day) — und ein schönes Yin-Yang. Hier bringen Meinungsforscherin und Netzbetreiber das nüchterne Innenbild; dort ruft der Wissenschaftler zum Appell. Beide kreisen um Katharina Reiche, aber von entgegengesetzten Enden: Müller lobt ausdrücklich, dass sie „an einem echten Problem der Energiewende arbeitet", Sterner attackiert ihre Lösungen als selektive Marktwirtschaft. Zusammen zeigen sie, was „erwachsene Diskussion" heißt — Problem anerkennen, Lösung bestreiten.
+Die Schwester-Note desselben Tages (Nikola-Tesla-Tag / Global Energy Independence Day) — und ein schönes Yin-Yang. Hier bringen Meinungsforscherin und Netzbetreiber das nüchterne Innenbild; dort ruft der Wissenschaftler zum Appell. Beide kreisen um Katherina Reiche, aber von entgegengesetzten Enden: Müller lobt ausdrücklich, dass sie „an einem echten Problem der Energiewende arbeitet", Sterner attackiert ihre Lösungen als selektive Marktwirtschaft. Zusammen zeigen sie, was „erwachsene Diskussion" heißt — Problem anerkennen, Lösung bestreiten.
 
 ### → [[Zeitgeist/Laura Zoeckler — Buergerenergie und die Demokratisierung der Energiewende]]
 

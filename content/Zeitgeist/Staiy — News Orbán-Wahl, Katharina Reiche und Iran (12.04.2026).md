@@ -1,6 +1,6 @@
 ---
-title: "Staiy — News Orbán-Wahl, Katharina Reiche und Iran (12.04.2026)"
-description: "Orbán vor der Wahl, Verhandlungen in Islamabad gescheitert, der eigene Sozialflügel gegen Katharina Reiche – und die erste Cheftrainerin der Bundesliga. Staiys Nachrichten vom 12. April."
+title: "Staiy — News Orbán-Wahl, Katherina Reiche und Iran (12.04.2026)"
+description: "Orbán vor der Wahl, Verhandlungen in Islamabad gescheitert, der eigene Sozialflügel gegen Katherina Reiche – und die erste Cheftrainerin der Bundesliga. Staiys Nachrichten vom 12. April."
 aktualisiert: 2026-04-13
 date: 2026-04-12
 tags:
@@ -17,7 +17,7 @@ aliases:
   - Staiy News 12.04.2026
 ---
 
-# Staiy — News Orbán-Wahl, Katharina Reiche und Iran (12.04.2026)
+# Staiy — News Orbán-Wahl, Katherina Reiche und Iran (12.04.2026)
 
 Quelle: [🗞️ NEWS: Das Ende von Katharina Reiche?](https://www.youtube.com/watch?v=eTHOYQiJMjs)
 
@@ -54,9 +54,9 @@ Quelle: [🗞️ NEWS: Das Ende von Katharina Reiche?](https://www.youtube.com/w
 
 ---
 
-### 3. Katharina Reiche: CDU-Sozialflügel fordert Rücktritt
+### 3. Katherina Reiche: CDU-Sozialflügel fordert Rücktritt
 
-[▶ 16:05](https://www.youtube.com/watch?v=eTHOYQiJMjs&t=965) — Wirtschaftsministerin **Katharina Reiche** (CDU) attackierte öffentlich den Koalitionspartner SPD in der Spritpreisdebatte — und widersetzte sich damit dem "Machtwort" von Kanzler Friedrich Merz, der beide Seiten zur gemeinsamen Lösungsfindung aufgefordert hatte. Reiche bezeichnete SPD-Ideen wie eine Übergewinnsteuer als:
+[▶ 16:05](https://www.youtube.com/watch?v=eTHOYQiJMjs&t=965) — Wirtschaftsministerin **Katherina Reiche** (CDU) attackierte öffentlich den Koalitionspartner SPD in der Spritpreisdebatte — und widersetzte sich damit dem "Machtwort" von Kanzler Friedrich Merz, der beide Seiten zur gemeinsamen Lösungsfindung aufgefordert hatte. Reiche bezeichnete SPD-Ideen wie eine Übergewinnsteuer als:
 
 > *„Teuer, wirkungsschwach und verfassungsrechtlich fragwürdig."*
 

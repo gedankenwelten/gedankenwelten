@@ -316,7 +316,7 @@ Die europäische Hälfte desselben Befunds, aus demselben PARTEI-Umfeld, mit and
 
 Bülow benutzt Crouchs Begriff, und die beiden Notes verhalten sich wie Theorie und Protokoll. Crouch beschreibt, wie die demokratischen Formen bleiben, während die Entscheidungen woanders fallen; Bülow liefert den Alltag dazu: Podium, zugesteckter Entwurf, Bitte. Am Ende treffen sie sich bei der Justiz, die Crouch als Schutz der Demokratie nachträglich aufwertet und die Bülow gegen das große Geld verlieren sieht.
 
-### → [[MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus|MONITOR — Katharina Reiche und der E.ON-Lobbyismus]]
+### → [[MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus|MONITOR — Katherina Reiche und der E.ON-Lobbyismus]]
 
 Bülows Anfütterung geschah in der Energiepolitik, und MONITOR zeigt, wohin seine These führt, dass die Lobby auf die Ministerien zielt: Eine Energiemanagerin wird selbst Ministerin. Das ist die umgekehrte Drehtür, die Bülow am Finanzministerium beschreibt, als überprüfbarer Einzelfall.
 

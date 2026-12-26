@@ -49,7 +49,7 @@ Deutschland hat sich verpflichtet:
 - bis 2040: **−88 %**
 - bis 2045: **Treibhausgasneutralität**
 
-Stand 2025: −48 % vs. 1990 — das Tempo reicht laut Expertenrat **nicht aus**. Die Grünen nennen das Programm „dreiste Täuschung": Während Schneider Klimaschutz vorne demonstriere, untergrabe Wirtschaftsministerin Katharina Reiche es hinten.
+Stand 2025: −48 % vs. 1990 — das Tempo reicht laut Expertenrat **nicht aus**. Die Grünen nennen das Programm „dreiste Täuschung": Während Schneider Klimaschutz vorne demonstriere, untergrabe Wirtschaftsministerin Katherina Reiche es hinten.
 
 STAIY's Einordnung: *„8 Milliarden über 4 Jahre ist fast nichts. Peanuts."*
 
@@ -280,4 +280,4 @@ eine Woche später: Steuerpläne der Bundesregierung in Zahlen — dasselbe Must
 
 ### → [[Nico Semsrott — Bruessel sehen und sterben]]
 
-Semsrott dokumentiert CDU/CSU-Machtmissbrauch auf EU-Ebene aus fünf Jahren Innensicht: Die EVP kontrolliert seit 25 Jahren die Parlamentsregeln und blockiert systematisch Transparenzreformen. Der Lobbyismus-Drehtüreffekt (Wieland, Schwab, Voss als gleichzeitig aktive Anwälte und MEPs) ist die EU-Version des nationalen CDU-Machtmissbrauchs, den Staiy bei Katharina Reiche aufdeckt.
+Semsrott dokumentiert CDU/CSU-Machtmissbrauch auf EU-Ebene aus fünf Jahren Innensicht: Die EVP kontrolliert seit 25 Jahren die Parlamentsregeln und blockiert systematisch Transparenzreformen. Der Lobbyismus-Drehtüreffekt (Wieland, Schwab, Voss als gleichzeitig aktive Anwälte und MEPs) ist die EU-Version des nationalen CDU-Machtmissbrauchs, den Staiy bei Katherina Reiche aufdeckt.

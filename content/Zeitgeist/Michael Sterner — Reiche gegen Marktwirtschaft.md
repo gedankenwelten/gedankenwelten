@@ -30,7 +30,7 @@ aliases:
 Quelle: [Ministerin gegen Marktwirtschaft? Reiche schränkt Wettbewerb ein](https://www.youtube.com/watch?v=pyGt0Inl3TM)
 
 > [!info] Wer spricht?
-> **Michael Sterner** (*1974*) — Professor für Energiespeicher und Energiesysteme an der OTH Regensburg. Mitentwickler des Power-to-Gas-Konzepts, [nach eigenen Worten](https://www.youtube.com/watch?v=fSC6jE34If0&t=1103) Mitglied des Bayerischen Energiebeirats. Autor zweier Standardwerke zu Energiespeichern bei Springer. Ist persönlich mit Katharina Reiche aneinandergeraten, als sie Texte von ihm strich — erst die Androhung von Öffentlichkeit und Klage stellte seine wissenschaftliche Freiheit wieder her.
+> **Michael Sterner** (*1974*) — Professor für Energiespeicher und Energiesysteme an der OTH Regensburg. Mitentwickler des Power-to-Gas-Konzepts, [nach eigenen Worten](https://www.youtube.com/watch?v=fSC6jE34If0&t=1103) Mitglied des Bayerischen Energiebeirats. Autor zweier Standardwerke zu Energiespeichern bei Springer. Ist persönlich mit Katherina Reiche aneinandergeraten, als sie Texte von ihm strich — erst die Androhung von Öffentlichkeit und Klage stellte seine wissenschaftliche Freiheit wieder her.
 >
 > → [[DenkerVita/Michael Sterner|DenkerVita]]
 
@@ -38,7 +38,7 @@ Quelle: [Ministerin gegen Marktwirtschaft? Reiche schränkt Wettbewerb ein](http
 
 ## Das Mantra der Systemkosten — und was es verbirgt
 
-[▶ 3:47](https://www.youtube.com/watch?v=pyGt0Inl3TM&t=227) — Katharina Reiches Standardargument lautet: Wir müssen die Systemkosten im Blick behalten — Redispatch, Netzausbau, Speicher. Sterner nimmt sie beim Wort und präsentiert eine wissenschaftliche Studie, die genau das untersucht hat. Das Ergebnis widerlegt Reiches eigene Schlussfolgerung: Selbst wenn man Netz- und Speicherkosten anteilig auf Wind und Solar draufrechnet, kostet der Strom immer noch halb so viel wie bei neuen Gaskraftwerken.
+[▶ 3:47](https://www.youtube.com/watch?v=pyGt0Inl3TM&t=227) — Katherina Reiches Standardargument lautet: Wir müssen die Systemkosten im Blick behalten — Redispatch, Netzausbau, Speicher. Sterner nimmt sie beim Wort und präsentiert eine wissenschaftliche Studie, die genau das untersucht hat. Das Ergebnis widerlegt Reiches eigene Schlussfolgerung: Selbst wenn man Netz- und Speicherkosten anteilig auf Wind und Solar draufrechnet, kostet der Strom immer noch halb so viel wie bei neuen Gaskraftwerken.
 
 > *„Selbst wenn du Netze und Speicher anteilig bei Wind und Solar drauf rechnest, kostet der Strom immer noch halb so viel wie wenn du neue Gaskraftwerke installierst."*
 > — [▶ 4:33](https://www.youtube.com/watch?v=pyGt0Inl3TM&t=273)

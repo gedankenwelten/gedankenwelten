@@ -188,7 +188,7 @@ Mausfeld vergleicht demokratische Zugeständnisse mit einem Trojanischen Pferd: 
 
 ### → [[Staiy — News Machtmissbrauch CDU CSU (25.03.2026)]]
 
-Staiy dokumentiert CDU/CSU-Machtmissbrauch auf nationaler Ebene — Semsrott zeigt dasselbe Muster auf EU-Ebene. Die CDU kontrolliert seit 25 Jahren die EU-Parlamentsregeln und blockiert systematisch jede Transparenzreform. Der Lobbyismus-Drehtüreffekt (Abgeordnete als Anwälte buchbar) ist die EU-Version dessen, was Staiy bei Katharina Reiche (E.ON-Lobbyismus in Regierungsfunktion) aufdeckt. Beide zeigen: Es ist kein Einzelfall, sondern System.
+Staiy dokumentiert CDU/CSU-Machtmissbrauch auf nationaler Ebene — Semsrott zeigt dasselbe Muster auf EU-Ebene. Die CDU kontrolliert seit 25 Jahren die EU-Parlamentsregeln und blockiert systematisch jede Transparenzreform. Der Lobbyismus-Drehtüreffekt (Abgeordnete als Anwälte buchbar) ist die EU-Version dessen, was Staiy bei Katherina Reiche (E.ON-Lobbyismus in Regierungsfunktion) aufdeckt. Beide zeigen: Es ist kein Einzelfall, sondern System.
 
 ### → [[Gilda con Arne 28 — Angriff auf kritische Zivilgesellschaft]]
 

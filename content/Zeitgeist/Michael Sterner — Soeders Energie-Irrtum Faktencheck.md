@@ -20,7 +20,7 @@ aliases:
 Quelle: [Söders Energie-Irrtum? Der fundierte Faktencheck](https://www.youtube.com/watch?v=G530Iz7dHOg)
 
 > [!info] Wer spricht?
-> **Michael Sterner** (*1974*) — Professor für Energiespeicher und Energiesysteme an der OTH Regensburg. Mitentwickler des Power-to-Gas-Konzepts, [nach eigenen Worten](https://www.youtube.com/watch?v=fSC6jE34If0&t=1103) Mitglied des Bayerischen Energiebeirats. Autor zweier Standardwerke zu Energiespeichern bei Springer. Ist persönlich mit Katharina Reiche aneinandergeraten, als sie Texte von ihm strich — erst die Androhung von Öffentlichkeit und Klage stellte seine wissenschaftliche Freiheit wieder her.
+> **Michael Sterner** (*1974*) — Professor für Energiespeicher und Energiesysteme an der OTH Regensburg. Mitentwickler des Power-to-Gas-Konzepts, [nach eigenen Worten](https://www.youtube.com/watch?v=fSC6jE34If0&t=1103) Mitglied des Bayerischen Energiebeirats. Autor zweier Standardwerke zu Energiespeichern bei Springer. Ist persönlich mit Katherina Reiche aneinandergeraten, als sie Texte von ihm strich — erst die Androhung von Öffentlichkeit und Klage stellte seine wissenschaftliche Freiheit wieder her.
 >
 > → [[DenkerVita/Michael Sterner|DenkerVita]]
 
@@ -210,13 +210,13 @@ Direkte Vorläufer-Note: Sterner deckt auf, wie das BMWK eine eigene Studie zur 
 
 ### → [[Zeitgeist/Michael Sterner — Reiche gegen Marktwirtschaft|Sterner — Reiche gegen Marktwirtschaft]]
 
-Die Katharina-Reiche-Kritik zieht sich durch alle Sterner-Notes. Dort geht es um das StromVKG als Instrument gegen Batteriespeicher; hier um ihre Zustimmung zu Söders Energiepolitik als "mutig und richtig".
+Die Katherina-Reiche-Kritik zieht sich durch alle Sterner-Notes. Dort geht es um das StromVKG als Instrument gegen Batteriespeicher; hier um ihre Zustimmung zu Söders Energiepolitik als "mutig und richtig".
 
 ### → [[Zeitgeist/Mario Buchinger — Es gibt keine Renaissance der Kernenergie|Mario Buchinger — Es gibt keine Renaissance der Kernenergie]]
 
 Buchinger widerlegt das Kernenergie-Narrativ von der Leyens empirisch (Kosten, Bauzeiten, Sicherheit) — Sterner wendet dieselbe Logik auf Söders bayerische Variante an. Beide zeigen: Die Kernkraft-Forderung ist eine Verzögerungsstrategie, keine ernsthafte Alternative.
 
-### → [[Zeitgeist/MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus|MONITOR — Katharina Reiche und der E.ON-Lobbyismus]]
+### → [[Zeitgeist/MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus|MONITOR — Katherina Reiche und der E.ON-Lobbyismus]]
 
 Reiche erscheint in Sterners Faktencheck als konkrete Blockade des Netzpakets. Die MONITOR-Note zeigt, worum es beim Netzpaket ging und warum die Idee dafür aus dem E.ON-Konzern stammt.
 

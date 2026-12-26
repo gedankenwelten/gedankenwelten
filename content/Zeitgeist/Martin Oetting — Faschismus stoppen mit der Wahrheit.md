@@ -54,7 +54,7 @@ Aus dieser Diagnose leitet er ein nüchternes Dreierschema ab: Die Politik kann 
 
 ### Die Bundesregierung: der Besoffene unter der Laterne
 
-[▶ 0:46](https://www.youtube.com/watch?v=2gAesrpJ8yQ&t=46) — Die Regierung, so Oetting, hat sich für Option drei entschieden: „das eine sagen und das andere tun". Merz bekenne sich rhetorisch zur Klimakrise, Klingbeil zur sozialen Frage — aber gehandelt werde im Modus „weiter so", oft im Gegenteil zur eigenen Ankündigung. Am schärfsten trifft es Wirtschaftsministerin Katharina Reiche, deren Energiepolitik ihn „an ihrer geistigen Zurechnungsfähigkeit zweifeln" lässt. Das ist Polemik, kein Befund — aber sie zielt auf etwas Reales: die Lücke zwischen Wort und Tat, die das Publikum spürt.
+[▶ 0:46](https://www.youtube.com/watch?v=2gAesrpJ8yQ&t=46) — Die Regierung, so Oetting, hat sich für Option drei entschieden: „das eine sagen und das andere tun". Merz bekenne sich rhetorisch zur Klimakrise, Klingbeil zur sozialen Frage — aber gehandelt werde im Modus „weiter so", oft im Gegenteil zur eigenen Ankündigung. Am schärfsten trifft es Wirtschaftsministerin Katherina Reiche, deren Energiepolitik ihn „an ihrer geistigen Zurechnungsfähigkeit zweifeln" lässt. Das ist Polemik, kein Befund — aber sie zielt auf etwas Reales: die Lücke zwischen Wort und Tat, die das Publikum spürt.
 
 Das Bild, das er dafür wählt, ist alt und gut: der Betrunkene, der seinen Schlüssel nicht dort sucht, wo er ihn verlor, sondern unter der Laterne — „weil hier Licht ist".
 
@@ -169,7 +169,7 @@ Oettings Satz hält damit als Existenzbeweis, nicht als Regel. Und seine eigentl
 > [!success] Bestätigt — AfD bestreitet menschengemachten Klimawandel
 > Oettings „Typ-1-Antwort" (die Krise existiert nicht) bildet die AfD-Position korrekt ab. Das Grundsatzprogramm hält fest: „Kohlendioxid (CO2) ist kein Schadstoff, sondern unverzichtbarer Bestandteil allen Lebens" und ein „maßgeblicher Einfluss des menschengemachten CO2 […] auf das Klima" sei „weder erkennbar noch wissenschaftlich bewiesen". Die Partei fordert die Abschaffung aller CO2-Abgaben. Quelle: [klimafakten.de — Faktencheck AfD-Grundsatzprogramm (PDF)](https://www.klimafakten.de/sites/default/files/downloads/faktencheckafd-grundsatzprogramm.pdf) · [AfD — Klima, Energie, Technik](https://www.afd.de/wahlprogramm-klima-energie-technik-digitalisierung/)
 
-> [!warning] Meinung — Oetting über Katharina Reiche
+> [!warning] Meinung — Oetting über Katherina Reiche
 > Oettings Aussage, man könne „an ihrer geistigen Zurechnungsfähigkeit zweifeln", ist eine polemische Wertung des Sprechers, kein überprüfbarer Tatsachenanspruch. Sie wird als persönliche Meinung markiert und nicht als Faktum geprüft — eine zulässige (wenn scharfe) Form der Kritik an einer Politikerin des öffentlichen Lebens. Quelle: Werturteil — kein Faktencheck anwendbar
 
 ---
