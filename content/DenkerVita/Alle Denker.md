@@ -1469,6 +1469,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## Z
 
+**[[DenkerVita/Slavoj Zizek|Slavoj Žižek]]** — slowenischer Philosoph (*1949, Ljubljana); liest Hegel mit Lacan, Witzen und Filmen, fragt, warum Ideologie auch ohne Gläubige wirkt; *Das erhabene Objekt der Ideologie*, *Weniger als nichts*
+
 **[[DenkerVita/Benjamin Zachariah|Benjamin Zachariah]]** — Historiker (Südasien, Nationalismus, globaler Faschismus), kritisiert in *The Postcolonial Volk* das postkoloniale Denken von links als Rückkehr völkischer Zugehörigkeit
 
 **[[DenkerVita/Karl-Otto Zentel|Karl-Otto Zentel]]** — humanitäre Hilfe; Generalsekretär von CARE Deutschland seit 2012, zuvor Rotes Kreuz, Welthungerhilfe (Afghanistan) und Deutsches Komitee Katastrophenvorsorge; im November 2025 eine Woche in Gaza; Hilfe richte sich nach der Not, und wer sie bekommen hat, könne selbst helfen

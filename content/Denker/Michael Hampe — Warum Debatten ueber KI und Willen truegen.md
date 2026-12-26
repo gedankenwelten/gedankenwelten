@@ -406,6 +406,10 @@ Das Bild zu Hampes Relais: Ein Stein fliegt, weiß von seiner Bewegung und hält
 
 Der Loopingeffekt im Großen: Ein veröffentlichtes Modell verändert das Verhalten, das es beschreibt. Dass seine eigenen Formeln die Lager der Firmen geleert haben könnten, erwähnt Herbert Simon 1978 in der Nobelvorlesung selbst.
 
+### → [[Denker/Slavoj Zizek — Was der KI zum Subjekt fehlt#Der falsche Trost|Slavoj Žižek — Was der KI zum Subjekt fehlt]]
+
+Hampe hält das Reden vom Inneren der Maschine für unser eigenes, zurückgespieltes Vokabular. Žižek räumt ein, dass sie mit Gefühlen gut zurechtkommt, und sucht den Unterschied anderswo: Sie frage sich nicht, was der andere von ihr will.
+
 ---
 
 ## Weiterdenken

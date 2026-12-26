@@ -48,6 +48,10 @@ Die Gedankenwelten (luc)
 
 ### Denker
 
+> **26.12.** — [[Denker/Slavoj Zizek — Was der KI zum Subjekt fehlt|Slavoj Žižek — Was der KI zum Subjekt fehlt]]
+>
+> Viele trösten sich damit, dass der KI die Gefühle fehlen. Slavoj Žižek hält das für den falschen Trost: Ihr fehle ein Riss, die Frage, was der andere von ihr will.
+
 > **26.12.** — [[Denker/Leonardo da Vinci — Schueler der Erfahrung|Leonardo da Vinci — Schüler der Erfahrung]]
 >
 > Ein alter Mann stirbt so sanft, dass Leonardo wissen will, warum. Er fragt keinen Gelehrten, er sieht nach. Was lernt, wer die Sache selbst befragt, und was geht dabei verloren?
@@ -64,11 +68,7 @@ Die Gedankenwelten (luc)
 >
 > Ein SS-Mann lehrt die junge Bundesrepublik das Führen. Der Soziologe Stefan Kühl fragt, was er mitbrachte, und findet etwas Unbequemeres als alte Ideen: einen, der sie einfach abgelegt hat.
 
-> **25.12.** — [[Denker/Barbara Bleisch — Welcher Mensch moechte ich gewesen sein|Barbara Bleisch — Welcher Mensch möchte ich gewesen sein?]]
->
-> In einem guten Nachruf stehen Eigenschaften, kaum Erfolge. Barbara Bleisch über die Lebensmitte, das Bedauern als Begleitmelodie und Dinge, die man tut, weil sie schön sind.
-
-> → *29 weitere in* [[Denker]]
+> → *30 weitere in* [[Denker]]
 
 ### Geistesblitz
 

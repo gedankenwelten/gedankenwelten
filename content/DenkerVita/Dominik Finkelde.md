@@ -35,7 +35,7 @@ Finkelde kommt vom Theater und von der Literatur. Er studierte Literaturwissensc
 
 Promoviert wurde er 2003 in München mit einer Arbeit darüber, wie Walter Benjamin Proust las. Danach unterrichtete er zwei Jahre Philosophie an der Universidad Iberoamericana in Mexiko-Stadt und studierte Theologie in Paris. 2009 wurde er zum Priester geweiht. Es folgten Lehraufenthalte in den USA, an der Georgetown University und an der Loyola University in Maryland; in der Vorlesung über Lacan erwähnt er sein Semester in Baltimore und fügt hinzu, eine der schönsten Städte Amerikas sei das nicht ([▶ 42:11](https://www.youtube.com/watch?v=VmX5UzjvMJk&t=2531)). 2014 habilitierte er sich an der Goethe-Universität Frankfurt mit *Exzessive Subjektivität*, betreut von Christoph Menke. Seit 2015 ist er Professor an der Hochschule für Philosophie, die von den Jesuiten getragen wird ([Hochschule für Philosophie](https://hfph.de/hochschule/person/dominik-finkelde/), [Jesuiten in Zentraleuropa](https://www.jesuiten.org/personen/dominik-finkelde-sj/)).
 
-Auf Lacans Vortrag von Baltimore stieß er in einem Sammelband und merkte, dass es ihn auf Deutsch noch nicht gab. „Ein kleiner Glücksfall“, sagt er. Er sicherte sich die Rechte, übersetzte und kommentierte ihn; der Verlag, der sonst Lacans Schriften herausbringt, sei darüber *„ziemlich sauer“* gewesen ([▶ 3:58](https://www.youtube.com/watch?v=VmX5UzjvMJk&t=238)). Seine Vorlesungen stellt er auf YouTube. Im Mai 2026 richtete er in München eine Tagung zu Ehren von Slavoj Žižek aus, über den Geist nach Hegel im Zeitalter der KI.
+Auf Lacans Vortrag von Baltimore stieß er in einem Sammelband und merkte, dass es ihn auf Deutsch noch nicht gab. „Ein kleiner Glücksfall“, sagt er. Er sicherte sich die Rechte, übersetzte und kommentierte ihn; der Verlag, der sonst Lacans Schriften herausbringt, sei darüber *„ziemlich sauer“* gewesen ([▶ 3:58](https://www.youtube.com/watch?v=VmX5UzjvMJk&t=238)). Seine Vorlesungen stellt er auf YouTube. Im Mai 2026 richtete er in München eine Tagung zu Ehren von [[DenkerVita/Slavoj Zizek|Slavoj Žižek]] aus, über den Geist nach Hegel im Zeitalter der KI.
 
 ## Bücher & Publikationen
 
@@ -76,10 +76,15 @@ Finkelde hat ihn übersetzt, kommentiert und in eine eigene Einführung gebracht
 
 Beide vermitteln die Philosophie der Neuesten Zeit, Ziegler für alle in 60 Minuten, Finkelde in der Universitätsvorlesung. Sie ergänzen sich: Ziegler für den Überblick, Finkelde für die Tiefe.
 
+### → [[DenkerVita/Slavoj Zizek|Slavoj Žižek]]
+
+Finkelde gibt das *Žižek-Handbuch* heraus und lud ihn im Mai 2026 nach München ein. Dort fragte Žižek, was der KI zum Subjekt fehlt.
+
 ## Gedankenwelten-Notes
 
 - [[Denker/Dominik Finkelde — Nietzsche Ueber Wahrheit und Luege|Dominik Finkelde — Nietzsche: Über Wahrheit und Lüge]]
 - [[Dominik Finkelde — Lacan, Das Unbewusste ist Baltimore am fruehen Morgen|Dominik Finkelde — Lacan: Das Unbewusste ist Baltimore am frühen Morgen]]
+- [[Denker/Slavoj Zizek — Was der KI zum Subjekt fehlt|Slavoj Žižek — Was der KI zum Subjekt fehlt]] — Žižeks Vortrag auf Finkeldes Tagung
 
 > [!note] Korrigiert am 24.12.2026
 > Hier stand, Finkelde habe in München, Paris und Boston studiert und über Wittgenstein und Lacan promoviert. Richtig ist: Berlin und Paris, und die Doktorarbeit handelt von Walter Benjamin. Auch einige Buchjahre stimmten nicht.

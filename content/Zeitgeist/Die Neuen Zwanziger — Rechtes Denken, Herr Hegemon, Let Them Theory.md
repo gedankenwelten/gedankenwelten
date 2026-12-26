@@ -62,7 +62,7 @@ Stefan: Das müsste eigentlich auf den Wahlplakaten der AfD stehen.
 
 Stefan führt sein Konzept des **„Herrn Hegemon"** ein: die vorherrschende Meinung in einem Raum, die bestimmt, wer Rechtfertigungspflichten hat. Wer in einen Raum kommt und „niemanden kennt und feststellt, hier mag einen auch keiner", spürt den Hegemon.
 
-Als Analysewerkzeug dienen zwei Dummheits-Typen nach **Slavoj Žižek**: Der **Idiot** versteht die unausgesprochenen sozialen Regeln nicht (wie das Kind in „Des Kaisers neue Kleider"). Der **Debile** identifiziert sich vollständig mit dem „gesunden Menschenverstand" und folgt unreflektiert dem vorherrschenden Vibe. [▶ 31:25]
+Als Analysewerkzeug dienen zwei Dummheits-Typen nach **[[DenkerVita/Slavoj Zizek|Slavoj Žižek]]**: Der **Idiot** versteht die unausgesprochenen sozialen Regeln nicht (wie das Kind in „Des Kaisers neue Kleider"). Der **Debile** identifiziert sich vollständig mit dem „gesunden Menschenverstand" und folgt unreflektiert dem vorherrschenden Vibe. [▶ 31:25]
 
 ### Jens Jessen — Debilität im Feuilleton [▶ 33:42]
 

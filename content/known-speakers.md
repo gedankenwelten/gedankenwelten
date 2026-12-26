@@ -2450,3 +2450,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Jan Böhmermann
 **Status:** ✓ Vollanalyse → [[DenkerVita/Jan Boehmermann]]
+
+## Slavoj Žižek
+**Status:** ✓ Vollanalyse → [[DenkerVita/Slavoj Zizek]]

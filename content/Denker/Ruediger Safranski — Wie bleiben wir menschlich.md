@@ -284,6 +284,10 @@ Yu beschreibt die Gegenrichtung zum Trauermarsch. Safranski beseelt eine Pfeife,
 
 Arendts Satz über das Leben mit sich selbst hat eine politische Seite, die im Gespräch nicht vorkommt. Wo auch die innere Stimme verstummt, findet nach Arendt die totalitäre Bewegung ihre Leute. Als Regel ist der Gedanke umstritten: Wo es in der Weimarer Republik mehr Vereine gab, traten die Menschen laut einer Studie sogar schneller in die NSDAP ein, und auch deren Methode wird bestritten (→ [[Denker/Dietrich Bonhoeffer — Theorie der Dummheit#Schützt Alleinsein vor Dummheit?|Nachbesprechung zu Bonhoeffer]]).
 
+### → [[Denker/Slavoj Zizek — Was der KI zum Subjekt fehlt#Ich weiß es ja, und trotzdem|Slavoj Žižek — Was der KI zum Subjekt fehlt]]
+
+Safranski setzt auf das harte Wort *tot*, das uns erinnern soll. Žižek beschreibt, warum Erinnern womöglich nicht reicht: Wir wissen längst, dass da niemand sitzt, und reden trotzdem mit der Maschine, als wäre da einer.
+
 ---
 
 ## Weiterdenken

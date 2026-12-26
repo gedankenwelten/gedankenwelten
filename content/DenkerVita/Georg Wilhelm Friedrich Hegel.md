@@ -157,6 +157,10 @@ Nach seinem Tod spaltete sich seine Schule 1835 am *Leben Jesu* von David Friedr
 - [[DenkerVita/Erich Fromm]] — Fromms Entfremdungsbegriff wurzelt in der Linie von Hegel und Marx; die Unterscheidung von Haben und Sein berührt Hegels Selbstentfaltung des Geistes
 - [[DenkerVita/Niklas Luhmann]] — Systemtheorie als Alternative: funktionale Differenzierung statt dialektischer Einheit
 
+### → [[DenkerVita/Slavoj Zizek|Slavoj Žižek]]
+
+Er liest Hegel mit Lacan und lässt den Riss offen, den Hegel heilen sieht. Robert Pippin und Terry Pinkard haben ihm dafür widersprochen; beides steht in seiner Vita.
+
 ---
 
 ## Gedankenwelten-Notes

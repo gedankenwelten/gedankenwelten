@@ -105,6 +105,10 @@ Der Physiker Alan Sokal und sein Kollege Jean Bricmont warfen Lacan vor, mathema
 - [[DenkerVita/Erich Fromm|Erich Fromm]] — Beide widersprachen der Schule, aus der sie kamen, in entgegengesetzte Richtungen, so unsere Einordnung: Fromm ging von Freud zu Marx und zur Gesellschaft, Lacan zur Sprache.
 - [[DenkerVita/Dominik Finkelde|Dominik Finkelde]] — Der Münchner Jesuit hat Lacans Vortrag von Baltimore übersetzt und lehrt ihn.
 
+### → [[DenkerVita/Slavoj Zizek|Slavoj Žižek]]
+
+Er hat Lacans Begriffe mit Filmen und Witzen unter die Leute gebracht. Lacans Schwiegersohn Jacques-Alain Miller war sein Lehrer und Analytiker.
+
 ---
 
 ## Gedankenwelten-Notes

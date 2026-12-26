@@ -690,6 +690,17 @@ tags:
 
 ---
 
+## Slavoj Žižek — Was der KI zum Subjekt fehlt
+
+| | |
+|---|---|
+| **Vortrag** | [Should We Grasp AI Not Only as Substance But Also as Subject?](https://www.youtube.com/watch?v=PNU3YILDyYc) (Hochschule für Philosophie München, 22. Mai 2026, 1 Std. 19 Min., englisch) |
+| **Zum Nachprüfen** | [Zupančič, *Freud, the Unconscious and Artificial Intelligence*](https://tidsskrift.dk/lamella/article/view/166638) · [Pippin, *Back to Hegel?*](https://mediationsjournal.org/articles/back-to-hegel) · [Hegel, *Phänomenologie des Geistes*](https://www.gutenberg.org/ebooks/6698) |
+| **Notiz** | [[Denker/Slavoj Zizek — Was der KI zum Subjekt fehlt]] · [[DenkerVita/Slavoj Zizek]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Zizek_KI_Subjekt_Transkript.txt` · `Zizek_KI_Subjekt_Whisper.txt` |
+
+---
+
 ## Dominik Finkelde — Jacques Lacan: Das Unbewusste ist Baltimore am frühen Morgen
 
 | | |

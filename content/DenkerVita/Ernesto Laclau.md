@@ -87,7 +87,7 @@ Er war nie ein Kommunist, sondern intellectual leftist, der radikale demokratisc
 - **Kirchnerismus** (Argentinien) — Laclau galt als wichtigster Intellektueller des Kirchnerismus ([Panizza 2015](https://doi.org/10.1057/eps.2015.30), Nachruf); in *On Populist Reason* ist der leere Signifikant das Wort Peróns im Exil 1955–73, das zerstrittene Gruppen zusammenhielt
 - **Linke Bewegungen weltweit**, die sich vom klassischen Klassenkampf-Narrativ befreit haben und stattdessen komplexe hegemoniale Allianzen schmieden
 
-**Konflikte**: Laclaus Verhältnis zu **Slavoj Žižek** war anfangs kollegial, später feindselig. Žižek kritisierte ihn wegen zu großer Distanz von Marx, Laclau wiederum Žižeks "Kindergarten-Leninismus" (2014). Der Konflikt spiegelt einen tieferen Streit: Ist Kontingenz das Wesen der Politik oder ein liberales Zugeständnis an Unmöglichkeit revolutionärer Transformation? Laclau blieb dabei, dass die Annahme von Kontingenz das **einzig ehrliche Fundament** für emanzipative Politik ist.
+**Konflikte**: Laclaus Verhältnis zu **[[DenkerVita/Slavoj Zizek|Slavoj Žižek]]** war anfangs kollegial, später feindselig. Žižek kritisierte ihn wegen zu großer Distanz von Marx, Laclau wiederum Žižeks "Kindergarten-Leninismus" (2014). Der Konflikt spiegelt einen tieferen Streit: Ist Kontingenz das Wesen der Politik oder ein liberales Zugeständnis an Unmöglichkeit revolutionärer Transformation? Laclau blieb dabei, dass die Annahme von Kontingenz das **einzig ehrliche Fundament** für emanzipative Politik ist.
 
 ---
 

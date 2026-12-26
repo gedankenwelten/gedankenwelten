@@ -103,7 +103,7 @@ Etwas am Herd bleibt übrig, auch wenn man alles erklärt hat. Lacan nennt diese
 
 ### Spaghetti und ein schlechtes Versteck
 
-[▶ 31:32](https://www.youtube.com/watch?v=VmX5UzjvMJk&t=1892) — Ein Kind sitzt vor seinen Spaghetti. Es könnte sie sich auf den Kopf legen, das wäre lustiger. Stattdessen isst es, ordentlich sogar, und schaut dabei die Mutter an. Es hat Hunger, würde der eine sagen, es wird belohnt, der andere. Finkelde erzählt die Szene nach Slavoj Žižek: Das Kind isst, um das Kind zu sein, das die Mutter in ihm sieht ([▶ 32:17](https://www.youtube.com/watch?v=VmX5UzjvMJk&t=1937)). Es will satt werden, und es will gewollt werden, und das Zweite legt sich über das Erste. Daraus wird der Satz *„Mein Begehren ist das Begehren der anderen“* ([▶ 34:35](https://www.youtube.com/watch?v=VmX5UzjvMJk&t=2075)).
+[▶ 31:32](https://www.youtube.com/watch?v=VmX5UzjvMJk&t=1892) — Ein Kind sitzt vor seinen Spaghetti. Es könnte sie sich auf den Kopf legen, das wäre lustiger. Stattdessen isst es, ordentlich sogar, und schaut dabei die Mutter an. Es hat Hunger, würde der eine sagen, es wird belohnt, der andere. Finkelde erzählt die Szene nach [[DenkerVita/Slavoj Zizek|Slavoj Žižek]]: Das Kind isst, um das Kind zu sein, das die Mutter in ihm sieht ([▶ 32:17](https://www.youtube.com/watch?v=VmX5UzjvMJk&t=1937)). Es will satt werden, und es will gewollt werden, und das Zweite legt sich über das Erste. Daraus wird der Satz *„Mein Begehren ist das Begehren der anderen“* ([▶ 34:35](https://www.youtube.com/watch?v=VmX5UzjvMJk&t=2075)).
 
 Dann das Versteckspiel. Zweijährige verstecken sich miserabel. Sie stellen sich in die Ecke, drehen das Gesicht weg und halten sich für unsichtbar. *„Das ist wirklich eine Frechheit“*, sagt Finkelde ([▶ 34:35](https://www.youtube.com/watch?v=VmX5UzjvMJk&t=2075)). Lacanisch gesehen sei es ein winziger Akt, in dem jemand zum Subjekt wird: Das Kind versteckt sich, damit es gesucht wird. *„Ah, da bist du ja“* ist der Lohn ([▶ 35:21](https://www.youtube.com/watch?v=VmX5UzjvMJk&t=2121)).
 
@@ -285,6 +285,10 @@ Der politische Denker Laclau nimmt Lacans Mangel in die Gesellschaft mit. Weil k
 ### → [[Denker/Benjamin Schramm — Das gesellschaftliche Unbewusste#Das Unbewusste ist kein Keller|Benjamin Schramm — Das gesellschaftliche Unbewusste]]
 
 Auch Erich Fromm wollte keinen Keller. Bei ihm trennt die Gesellschaft das Bemerkte vom Unbemerkten, unter anderem durch die Sprache. Anders als Lacan denkt er sich darunter einen ganzen Menschen, der nur beschnitten wird, so unsere Gegenüberstellung.
+
+### → [[Denker/Slavoj Zizek — Was der KI zum Subjekt fehlt#Was will der andere von mir?|Slavoj Žižek — Was der KI zum Subjekt fehlt]]
+
+Im Mai 2026 sprach Žižek auf Finkeldes Tagung in München und stellte Lacans Frage an die KI. Das Kind vor den Spaghetti rätselt, was die anderen von ihm wollen. Die Maschine tue das nicht, sagt Žižek mit Alenka Zupančič, und eben das fehle ihr zum Subjekt.
 
 ---
 

@@ -334,6 +334,10 @@ Andrees Greenpeace-Interview führt die hier beschriebene Thiel-Ideologie auf di
 
 Die 3sat-Doku liefert die Ideengeschichte zu der hier rekonstruierten Machtakkumulation: Rand, Girard, Antichrist und Katechon als das *Warum* hinter Thiels *Wie* — mit Daub, Turner, Palaver und Weiß als Stimmen.
 
+### → [[Denker/Slavoj Zizek — Was der KI zum Subjekt fehlt#Der Ankläger und der Anwalt|Slavoj Žižek — Was der KI zum Subjekt fehlt]]
+
+Auch Žižek gibt Thiel den Antichrist zurück und erzählt dazu, was *Satan* und *Heiliger Geist* einmal hießen: der Ankläger und der Beistand.
+
 ---
 
 ### → [[Herfried Münkler — Europas Platz in der neuen Weltordnung]]

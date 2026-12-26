@@ -409,6 +409,10 @@ Ein Panorama stellt diese Frage bisher nicht. Mertons Befund, dass das Genie ein
 - [[Walther Ziegler — Wittgenstein in 60 Minuten]] — Ziegler nimmt dort Hegels „Die Geschichte wird angetrieben vom Weltgeist" als Beispiel für einen Satz, der nach dem *Tractatus* unsinnig ist: weder logisch sinnvoll noch überprüfbar. Hegel will das Absolute denken, der frühe Wittgenstein hält das für sprachlich unmöglich
 - [[Kojin Karatani — Tauschformen und die Ueberwindung der Triade]] — Karatani dreht Hegel um: Hegel habe erkannt, dass Staat, bürgerliche Gesellschaft und Nation je eigene Logiken haben, und diese Dreiheit zum Endpunkt der Geschichte erklärt. Für Karatani ist genau das der Fehler — die Triade ist nicht Vollendung, sondern das, was überwunden werden muss
 
+### → [[Denker/Slavoj Zizek — Was der KI zum Subjekt fehlt#Gehört uns, was wir gemacht haben?|Slavoj Žižek — Was der KI zum Subjekt fehlt]]
+
+Žižek liest Hegel gegen Zieglers dreifache Versöhnung: Das Subjekt finde sich nur in den Rissen dessen, was ihm fremd gegenübersteht. In der Note liegt Hegels Text daneben, mit der Stelle, die Žižek stützt, und dem Satz, den er weglässt.
+
 ---
 
 ## Weiterdenken

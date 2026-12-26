@@ -213,6 +213,10 @@ Wie aus verstreuten Forderungen erst durch einen Repräsentanten ein „Wir“ w
 
 Hier steht, woher der Mangel kommt, den Laclau in die Politik mitnimmt: Bei Lacan beginnt das Subjekt mit einer Leerstelle, und Finkelde nennt das sein Glück.
 
+### → [[Denker/Slavoj Zizek — Was der KI zum Subjekt fehlt#Der falsche Trost|Slavoj Žižek — Was der KI zum Subjekt fehlt]]
+
+Bei beiden entsteht das Subjekt daran, dass es sich nicht festlegen kann. Žižek treibt den Gedanken weiter: Vor dem Misslingen war niemand da. Er beruft sich 2026 in München auf Laclau und erinnert daran, dass sie zuletzt zerstritten waren.
+
 ---
 
 ## Weiterdenken

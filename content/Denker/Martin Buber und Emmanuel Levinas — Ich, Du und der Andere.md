@@ -281,6 +281,10 @@ So unsere Einordnung: Bubers zwei Pole, die Gewissheit im Eigenen und die Achtun
 
 Auch bei Jacques Lacan entsteht das Ich am anderen, nur kühler. Sein großer Anderer ist eine Instanz, deren Wunsch man erfüllen will; Bubers Du ist eine Begegnung.
 
+### → [[Denker/Slavoj Zizek — Was der KI zum Subjekt fehlt#Was will der andere von mir?|Slavoj Žižek — Was der KI zum Subjekt fehlt]]
+
+Auch bei Alenka Zupančič, die Žižek vorliest, wird man erst an einem anderen zum Subjekt. Bei Levinas fordert er, bei ihr gibt er Rätsel auf. Beides fehlt vor dem Bildschirm, so unsere Brücke.
+
 ---
 
 ## Weiterdenken
