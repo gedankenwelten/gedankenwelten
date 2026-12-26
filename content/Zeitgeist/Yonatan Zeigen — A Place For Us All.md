@@ -306,6 +306,10 @@ Kultur oder Lage, das fragt der Kanal an der deutschen Kriminalstatistik. Unsere
 
 Auch Anica Heinlein von CARE spricht über die Grenze dessen, was Hilfe erreicht. Der zeitweilige deutsche Stopp von Rüstungsexporten im Sommer 2025 habe in Israel gewirkt, sagten ihr Kontakte dort.
 
+### → [[Zeitgeist/Wielga-Skolimowska, Gorschlueter, Guggolz — Unter Druck#Was spricht für den Boykott?|Wielga-Skolimowska, Gorschlüter, Guggolz — Was spricht für den Boykott?]]
+
+Ob Zeigens gemeinsame Gedenkfeier unter die Regeln der Boykottbewegung fiele, steht nirgends. Dort haben wir nachgelesen, was für einen Kulturboykott spricht, was dagegen, und was man über die Wirkung weiß.
+
 ---
 
 ## Weiterdenken

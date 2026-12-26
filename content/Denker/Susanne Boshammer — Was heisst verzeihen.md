@@ -395,6 +395,10 @@ Benjamin Andrae treibt den Gedanken, dass wir andere werden, bis zum Äußersten
 
 Was vor dem Bekenntnis in einem vorgehen muss, beschreibt der Schamforscher Stephan Marks: Eine gelungene Entschuldigung brauche die Scham, das schnelle Sorry wolle sie nur loswerden.
 
+### → [[Denker/Bernhard Schlink und Michel Friedman — Schuld#Bis man sagen muss: Ich bin es|Bernhard Schlink und Michel Friedman — Schuld]]
+
+Friedman erzählt vom Versöhnungstag Jom Kippur: Wer einen Menschen gekränkt hat, muss zu ihm gehen, Gott kann ihm das nicht abnehmen. Auch dort führt der Weg über den, der verletzt wurde; ob er verzeiht, sei nicht das Erste, zuerst zähle der Ernst der Bitte. Schlinks Fall ist der schwierigere: eine Schuld, die sich keinem mehr bekennen lässt.
+
 ---
 
 ## Weiterdenken

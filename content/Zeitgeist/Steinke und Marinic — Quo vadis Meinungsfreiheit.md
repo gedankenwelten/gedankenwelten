@@ -299,6 +299,9 @@ Marinić mit Maja Göpel in den Vertrauens-Runden der Utopie-Konferenz: dieselbe
 
 Was Steinke Debattenschwäche nennt, heißt beim Pianisten Igor Levit „Hasenfüßigkeit“: Nach dem 7. Oktober hätten Museen und Galerien in alle Richtungen ausgeladen, weil der Wind sich drehte, nicht aus Haltung. Der CDU-Abgeordnete Johannes Volkmann wünscht sich auf demselben Panel, dass sich durchsetzt, was er bei *Jugend debattiert* gelernt hat.
 
+### → [[Zeitgeist/Wielga-Skolimowska, Gorschlueter, Guggolz — Unter Druck#„Am Ende trifft das Menschen“|Wielga-Skolimowska, Gorschlüter, Guggolz — „Am Ende trifft das Menschen“]]
+
+Was Steinke an Benny Morris in Leipzig und Nancy Fraser in Köln zeigt, erleben auch Museen und Festivals: der Dirigent Lahav Shani in Gent, der Kurator Anaïs Duplan in Essen.
 
 ---
 

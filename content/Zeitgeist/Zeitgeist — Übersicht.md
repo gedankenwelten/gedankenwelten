@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*494 Notes — automatisch generiert · nach Thema sortiert*
+*495 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -290,6 +290,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Wendy Brown - Wie Neoliberalismus die Demokratie bedroht|Wendy Brown — Wie Neoliberalismus die Demokratie bedroht]] — Wendy Brown über eine Revolution auf leisen Sohlen: Wer die Demokratie zum Markt macht, verliert ihre Gleichheit und das Volk, das sich selbst regiert.
 - [[Zeitgeist/Leonie Heims und Tim Stark — Who the fck is Agartha|Who the f#ck is Agartha? — Vom Vril-Roman zur rechtsextremen Meme-Welt]] — Ein Verschwörungsmythos reist 150 Jahre — vom viktorianischen Roman über Himmlers Pseudoforschung bis in den TikTok-Feed, wo der Witz die Tarnung der Ideologie ist.
 - [[Zeitgeist/taz Bundestalk — Wie viel Macht bleibt Trump nach den Midterms|Wie viel Macht bleibt Trump nach den Midterms?]] — Abgewählt ist nicht entmachtet: Am Tag nach dem demokratischen Erdrutsch fragt die taz-Runde, was ein Präsident noch kann, dem die Lust fehlt, aber nicht der Apparat.
+- [[Zeitgeist/Wielga-Skolimowska, Gorschlueter, Guggolz — Unter Druck|Wielga-Skolimowska, Gorschlüter, Guggolz — Unter Druck]] — Ein Kurator ruft zum Boykott auf, eine Partei verlangt ein Bekenntnis, ein Ministerium fragt den Geheimdienst. Drei aus dem Kulturbetrieb erzählen, wie es sich dazwischen arbeitet.
 - [[Zeitgeist/Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft|Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft]] — Wer Verrohung nur am Täter erklärt, schützt die Strukturen, die sie hervorbringen. Heitmeyer fragt, was Markt, Vereinzelung, Netz und Krisen aus uns machen.
 - [[Zeitgeist/Winnie Byanyima — Ungleichheit bedroht die Demokratie|Winnie Byanyima — Ungleichheit bedroht die Demokratie]] — Vier Dollar am Tag in Myanmar, 500 Milliarden Dollar in Steueroasen: Winnie Byanyima rechnet vor, was Afrika entgeht, und stellt die Politik vor eine Wahl. Was davon trägt, acht Jahre später.
 - [[Zeitgeist/re-publica — X, bleiben oder gehen|X: bleiben oder gehen?]] — Zwei Gegner von Elon Musk streiten eine halbe Stunde über seine Plattform. Sie sagt: Ihr werdet dort gar nicht mehr gezeigt. Er holt das Handy heraus und zeigt seine Zahl.

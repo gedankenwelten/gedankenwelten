@@ -543,6 +543,10 @@ Schliessers Linie bis zur Näherin in Bangladesch bekommt dort einen Ort: Flüss
 
 Billige Gnade steht dort als Beispiel für eine Großzügigkeit, die nichts kostet und nichts fordert.
 
+### → [[Denker/Bernhard Schlink und Michel Friedman — Schuld#Was bleibt, wenn man versagt|Bernhard Schlink und Michel Friedman — Schuld]]
+
+Schlink, Sohn eines Theologen der Bekennenden Kirche, widerspricht Bonhoeffer hier, ohne ihn zu nennen: Wer es sich mit einer Entscheidung so schwer macht, wie er kann, hat seiner Verantwortung genügt und ist nicht schuldig, auch wenn er sich irrt.
+
 ---
 
 ## Weiterdenken

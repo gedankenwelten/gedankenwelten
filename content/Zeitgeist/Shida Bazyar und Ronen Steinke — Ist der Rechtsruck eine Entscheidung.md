@@ -285,6 +285,10 @@ Bazyar fürchtet, dass die Suche in der Kartei der Entlastung dient. Welzers For
 
 Steinke erklärt sich das Ende der Regierung Sánchez auch mit einem Tag im Sommer. Der Film zeigt, was in den acht Jahren daneben lag, vor allem die Mieten. Und unsere Nachbesprechung dort hält fest, dass die Sozialisten in absoluten Zahlen Stimmen gewannen und das Lager links von ihnen einbrach.
 
+### → [[Denker/Bernhard Schlink und Michel Friedman — Schuld#Hat diese Generation gefragt?|Bernhard Schlink und Michel Friedman — Schuld]]
+
+Ob in den Familien gefragt wurde, als die Großväter noch lebten, bestreiten Schlink und Friedman miteinander. Was die Forschung dazu sagt, steht in der Nachbesprechung: eher selten, und oft aus Zuneigung.
+
 ---
 
 ## Weiterdenken

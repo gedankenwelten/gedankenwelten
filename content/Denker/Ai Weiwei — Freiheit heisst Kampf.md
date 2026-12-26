@@ -360,6 +360,10 @@ Hier trägt Pettits Freiheit als Nicht-Beherrschung, die Tilo Jung ins Gespräch
 
 Beide greifen beim Tod zur Grammatik. Tugendhat sagt, man könne sein Leben nicht verlieren, der richtige Satz sei schlicht „Ich werde aufhören“. Ai nennt den Tod das Ende eines Satzes, der nicht halb gesprochen bleiben soll. Reibung entsteht beim plötzlichen Tod, den Ai gut nennen kann: Er erspart das „Bald“, in dem Tugendhat die eigentliche Todesfurcht verortet, aber auch die knappe Zeit, die nach Tugendhat erst zur Frage zwingt, wie man leben will.
 
+### → [[Zeitgeist/Wielga-Skolimowska, Gorschlueter, Guggolz — Unter Druck#Ein Raum mit leeren Wänden|Wielga-Skolimowska, Gorschlüter, Guggolz — Ein Raum mit leeren Wänden]]
+
+Ai glaubt, die Häuser hätten aus Angst um ihr Geschäft abgesagt. Der Museumsdirektor Peter Gorschlüter erzählt eine solche Absage aus seiner Sicht.
+
 ---
 
 ## Weiterdenken

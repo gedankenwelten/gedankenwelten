@@ -351,6 +351,10 @@ Hübl deutet den Fall Thilo Mischke als Streit um Status und Codes und räumt sp
 ### → [[Zeitgeist/Musa Deli — Kinder die fuer ihre Eltern entscheiden#Wer das Problem braucht|Musa Deli — Kinder, die für ihre Eltern entscheiden]]
 Die Gegenthese zu Volkmann kommt aus einem Kölner Gesundheitszentrum: Die Politik brauche das Problem und nicht die Lösung, sagt Musa Deli, und die Rede vom importierten Antisemitismus grenze aus. Unsere Note geht dabei nur ein Stück mit, denn eine Absicht belegt er nicht.
 
+### → [[Zeitgeist/Wielga-Skolimowska, Gorschlueter, Guggolz — Unter Druck#Ein Raum mit leeren Wänden|Wielga-Skolimowska, Gorschlüter, Guggolz — Ein Raum mit leeren Wänden]]
+
+Levit nennt es „hasenfüßig“, wie Museen und Galerien nach dem 7. Oktober ausluden. Hier erzählt einer, der es getan hat. Peter Gorschlüter trennte sich im November 2023 von einem Kurator aus Haltung, wie er sagt, und schnell, „bevor uns die Entscheidung abgenommen worden wäre“.
+
 ---
 
 ## Weiterdenken

@@ -446,6 +446,10 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## G
 
+**[[DenkerVita/Peter Gorschlueter|Peter Gorschlüter]]** — Direktor des Museum Folkwang (*1974), trennte sich 2023 von einem Kurator wegen eines BDS-Aufrufs; gegen politische Kriterien in der Förderung
+
+**[[DenkerVita/Sebastian Guggolz|Sebastian Guggolz]]** — Verleger vergessener Klassiker aus Nord- und Osteuropa (*1982), Vorsteher des Börsenvereins; Streit um Buchhandlungspreis und Buchpreis-Jury 2026
+
 **[[DenkerVita/Michael Gazzaniga|Michael Gazzaniga]]** — Neurowissenschaftler (*1939), Emeritus der UC Santa Barbara; Split-Brain-Forschung mit Roger Sperry und Joseph Bogen, der „Interpreter“, der unser Tun nachträglich begründet
 
 **[[DenkerVita/Lea Gimpel|Lea Gimpel]]** — Director of Policy und AI Lead der Digital Public Goods Alliance, zuvor Co-Leiterin von FAIR Forward (GIZ); sucht Regeln, die offenes Wissen vor der Ausbeutung durch KI schützen
@@ -1210,6 +1214,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Irina Scherbakowa|Irina Scherbakowa]]** — Germanistin und Historikerin, Memorial-Mitgründerin; hält mit Oral History und Schülerwettbewerb die Erinnerung an den Stalinismus gegen Putins Geschichtspolitik, seit 2022 aus dem Exil
 
+**[[DenkerVita/Bernhard Schlink|Bernhard Schlink]]** — Jurist und Schriftsteller (*1944), Autor des *Vorlesers*; Professor an der Humboldt-Universität und Verfassungsrichter in Nordrhein-Westfalen; seine These: Wer Täter in der Solidarität hält, verstrickt sich in ihre Schuld
+
 **[[DenkerVita/Christine Schliesser|Christine Schliesser]]** — Theologie/Ethik, Zürcher Bonhoeffer-Forscherin („Wer verantwortlich handelt, wird schuldig“), die nach dem Genozid in Ruanda fragt, wie Versöhnung wächst
 
 **[[DenkerVita/Sandra Navidi|Sandra Navidi]]** — Juristin und Finanzexpertin in New York, CEO von BeyondGlobal; liest die Finanzelite über ihre Netzwerke und Knotenpunkte (*Super-hubs*); Trump-Kritik von der Juristin: „es gibt nichts, was nicht monetarisierbar ist“
@@ -1394,6 +1400,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/JD Vance|JD Vance]]** — US-Vizepräsident seit 2025, schrieb über die Arbeiterstädte, die der Freihandel zurückließ; erklärte am Vorabend von Doral die Ära des Globalismus für beendet
 
 ## W
+
+**[[DenkerVita/Katarzyna Wielga-Skolimowska|Katarzyna Wielga-Skolimowska]]** — Künstlerische Direktorin der Kulturstiftung des Bundes (*1976), 2016 von Polens Regierung in Berlin abberufen; gegen Kulturboykott und gegen Klauseln
 
 **[[DenkerVita/Ramona Wuttig|Ramona Wuttig]]** — Soziologin (* 1991) aus Thüringen, spricht als *klasse.gesellschaft* über Klassismus (*Aller Aufstieg ist schwer*); erzählt ihren Weg aus der Armut und will daraus kein Vorbild machen lassen
 

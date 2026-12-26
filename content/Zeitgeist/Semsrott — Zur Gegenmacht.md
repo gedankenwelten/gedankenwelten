@@ -326,6 +326,10 @@ Wolfgang M. Schmitt ist skeptisch gegen den Begriff Zivilgesellschaft in Semsrot
 
 Semsrott liest die 551 Fragen als Liste zum Einschüchtern. Hier liegt die Anfrage daneben, samt der Antwort der Regierung, und die Frage, die in ihr steckte, wird Schicht für Schicht beantwortet: Was darf ein Verein, mit Steuervorteil, mit Fördergeld, im Wahlkampf?
 
+### → [[Zeitgeist/Wielga-Skolimowska, Gorschlueter, Guggolz — Unter Druck#„Die Kultur, die uns passt“|Wielga-Skolimowska, Gorschlüter, Guggolz — „Die Kultur, die uns passt“]]
+
+Semsrott wurde nach einer AfD-Anfrage aus der Stadtbibliothek Magdeburg ausgeladen. In Essen half dem Museum Folkwang eine alte Satzung, rund fünfzig Terminanfragen der Partei abzulehnen, so erzählt es der Direktor.
+
 ---
 
 ## Weiterdenken

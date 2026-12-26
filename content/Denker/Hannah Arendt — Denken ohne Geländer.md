@@ -324,6 +324,10 @@ Emcke stützt ihre erste Quelle der Hoffnung auf Arendts Begabung zum Neuanfang 
 - [[Markus Gabriel — Was ist Realitaet]] — Gabriel liefert das ontologische Fundament für Arendts politische Forderung: „Denken ist genauso real wie das, wovon es handelt" — Denken ist keine neuronale Begleiterscheinung, sondern eine reale Kraft. Sein Anti-Neurozentrismus („Ich ist nicht Gehirn") stützt Arendts Bestehen darauf, dass eigenständiges Denken irreduzibler Schutz gegen das Böse ist
 - [[Walther Ziegler — Popper in 60 Minuten]] — Arendt und Popper analysieren denselben Befund — Moderne kippt in Totalitarismus —, aber mit verschiedenen Werkzeugen: Popper setzt auf Institutionen (abwählbare Regierungen, offene Gesellschaft), Arendt auf eigenständiges Urteilen. Popper ist Ingenieur, Arendt ist Denkerin
 
+### → [[Denker/Bernhard Schlink und Michel Friedman — Schuld#Macht Liebe schuldig?|Bernhard Schlink und Michel Friedman — Schuld]]
+
+Die Frankfurter Gesprächsreihe trägt ihr Bild im Namen. Ob eine ganze Generation schuldig sein kann, indem sie die Täter liebt, hätte Arendt verneint: Wo alle schuldig sind, sei es niemand. Schlink meint freilich etwas Persönliches, das eigene Bleiben.
+
 ### → [[Ivan Krastev — Wie zukunftsfaehig ist Europa]]
 
 Krastevs Hoffnungs-Begriff (via Havel) trifft Arendts *Denken ohne Geländer*: beide beschreiben politisches Handeln ohne Garantien des Gelingens. Arendt nach dem Totalitarismus, Krastev nach dem Ende der liberalen Weltordnung — dieselbe Geste, zwei historische Brüche.

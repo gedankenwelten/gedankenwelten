@@ -324,6 +324,10 @@ Ein Schafbauer im Aveyron gibt den Hof, der seit sechs Generationen in der Famil
 
 „Es ist immer der andere, der schuldig ist“, sagt Ricœur über die Empörung. Der Psychoanalytiker Erich Fromm beschreibt 1973, wie das im Kleinen aussieht: Wer auf ein verdrängtes Motiv hingewiesen wird, will den Zeugen loswerden. Die Brücke ist unsere.
 
+### → [[Denker/Bernhard Schlink und Michel Friedman — Schuld#Der geliebte Vater|Bernhard Schlink und Michel Friedman — Schuld]]
+
+Antigones Konflikt im Deutschland nach 1945: Die Kinder erfahren, was der Vater getan hat, und lieben ihn weiter. Schlink nennt das eine Verstrickung in seine Schuld, und zugleich kaum vermeidbar.
+
 ---
 
 ## Weiterdenken

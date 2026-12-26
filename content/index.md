@@ -32,6 +32,10 @@ Die Gedankenwelten (luc)
 >
 > Wer eine Infektion überstanden hatte, galt lange als gesund. Drei Forschende erklären, warum das nicht stimmt, was sie über Long Covid wissen und was sie nur empfehlen können.
 
+> **26.12.** — [[Zeitgeist/Wielga-Skolimowska, Gorschlueter, Guggolz — Unter Druck|Wielga-Skolimowska, Gorschlüter, Guggolz — Unter Druck]]
+>
+> Ein Kurator ruft zum Boykott auf, eine Partei verlangt ein Bekenntnis, ein Ministerium fragt den Geheimdienst. Drei aus dem Kulturbetrieb erzählen, wie es sich dazwischen arbeitet.
+
 > **26.12.** — [[Zeitgeist/Lindemann, Fay, Scheibenbogen — Existieren oder leben|Annette Lindemann, Evelyn Fay und Carmen Scheibenbogen — Existieren oder leben: Long Covid und ME/CFS]]
 >
 > Sie liegen im Dunkeln, manche seit Jahren, und müssen beweisen, dass sie krank sind. Zwei Mütter, eine Ärztin und ein Journalist über das, was von der Pandemie geblieben ist.
@@ -40,17 +44,17 @@ Die Gedankenwelten (luc)
 >
 > Wer rechte Gewalt erlebt, wartet oft Jahre auf ein Urteil. Heike Kleffner erzählt von einem Jungen, einem zerschlagenen Bierglas und Menschen, die beim Warten dableiben.
 
-> **26.12.** — [[Zeitgeist/Sebastian Conrad — Den Westen NEU DENKEN|Sebastian Conrad — Den Westen NEU DENKEN]]
->
-> Was der Westen ist, lässt sich nicht sagen, meint der Historiker Sebastian Conrad. Fragen lässt sich, was Menschen tun, wenn sie „Westen“ sagen: einladen, abgrenzen oder ablenken.
-
-> → *78 weitere in* [[Zeitgeist]]
+> → *79 weitere in* [[Zeitgeist]]
 
 ### Denker
 
 > **26.12.** — [[Denker/Slavoj Zizek — Was der KI zum Subjekt fehlt|Slavoj Žižek — Was der KI zum Subjekt fehlt]]
 >
 > Viele trösten sich damit, dass der KI die Gefühle fehlen. Slavoj Žižek hält das für den falschen Trost: Ihr fehle ein Riss, die Frage, was der andere von ihr will.
+
+> **26.12.** — [[Denker/Bernhard Schlink und Michel Friedman — Schuld|Bernhard Schlink und Michel Friedman — Schuld]]
+>
+> Wer einen Schuldigen weiter liebt, verstrickt sich in dessen Schuld, sagt Bernhard Schlink über seine Generation. Michel Friedman fragt nach einer anderen Schuld: der des Nichtstuns in den Jahrzehnten danach.
 
 > **26.12.** — [[Denker/Leonardo da Vinci — Schueler der Erfahrung|Leonardo da Vinci — Schüler der Erfahrung]]
 >
@@ -64,11 +68,7 @@ Die Gedankenwelten (luc)
 >
 > Wer eine Phantasie nachbessert, hat danach eine bessere Phantasie. Der Ökonom Anwar Shaikh fing darum bei dem an, was Firmen wirklich tun: Sie führen Krieg.
 
-> **25.12.** — [[Denker/Stefan Kuehl — Wie aus Nationalsozialisten Demokraten wurden|Stefan Kühl — Wie aus Nationalsozialisten Demokraten wurden]]
->
-> Ein SS-Mann lehrt die junge Bundesrepublik das Führen. Der Soziologe Stefan Kühl fragt, was er mitbrachte, und findet etwas Unbequemeres als alte Ideen: einen, der sie einfach abgelegt hat.
-
-> → *30 weitere in* [[Denker]]
+> → *31 weitere in* [[Denker]]
 
 ### Geistesblitz
 
@@ -96,6 +96,10 @@ Die Gedankenwelten (luc)
 
 ### Panorama
 
+> **26.12.** — [[Panorama/Wirkt Protest|Wirkt Protest?]]
+>
+> Wer laut wird, wird gehört, aber nicht unbedingt verstanden. Drei offene Fragen dazu, was Protest bewirkt: die Straße, die Störung und die Gewalt, mit dem Stand der Forschung und den Stimmen, die sich daran reiben.
+
 > **26.12.** — [[Panorama/Wie werden gewoehnliche Menschen zu Taetern|Wie werden gewöhnliche Menschen zu Tätern?]]
 >
 > Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
@@ -111,10 +115,6 @@ Die Gedankenwelten (luc)
 > **26.12.** — [[Panorama/Wie viel Reichtum vertraegt eine Demokratie|Wie viel Reichtum verträgt eine Demokratie?]]
 >
 > Was bewirkt eine Vermögensteuer, was darf man erben, braucht Reichtum eine Grenze, wem gehört was, wem gehören die Emissionen, und ist Neid ein Argument? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
-
-> **26.12.** — [[Panorama/Wer bestimmt wie erinnert wird|Wer bestimmt, wie erinnert wird?]]
->
-> Eine Gemeinde, ein Amt, eine Regierung, ein geteiltes Land: Fünf offene Fragen danach, wem ein Gedenken gehört, was Macht an der Erinnerung ändern kann, ob Erinnerung schützt, wessen Tote erinnert werden und ob die Wahrheit versöhnt.
 
 > → *31 weitere in* [[Panorama]]
 

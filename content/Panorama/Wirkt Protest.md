@@ -2,7 +2,7 @@
 title: "Wirkt Protest?"
 date: 2026-11-06
 erstellt: 2026-11-06
-aktualisiert: 2026-12-24
+aktualisiert: 2026-12-26
 panorama-art: wachsend
 description: "Wer laut wird, wird gehört, aber nicht unbedingt verstanden. Drei offene Fragen dazu, was Protest bewirkt: die Straße, die Störung und die Gewalt, mit dem Stand der Forschung und den Stimmen, die sich daran reiben."
 raetsel: "Das Denkmal ist höflicher, als der Mann es war."
@@ -80,6 +80,8 @@ Wer geht, steht nicht mehr auf der Straße. Weltweit senkt mehr Auswanderung pol
 
 Ob Repression eine Bewegung lähmt oder antreibt, hängt an Bedingungen. Gewalt gegen unbewaffnete Proteste geht eher nach hinten los, wo es schon eine Organisation und eigene Medien gibt ([Sutton u. a. 2014](https://doi.org/10.1177/0022343314531004), weltweite Daten 1989–2011). Angst senkt den Widerspruch, in einem Feldexperiment in Simbabwe schon eine leicht geweckte ([Young 2018](https://doi.org/10.1017/s000305541800076x), Experiment); Empörung über Polizeigewalt treibt dagegen Menschen auf die Straße ([Aytaç u. a. 2017](https://doi.org/10.1177/0022002716686828), Türkei). Gegen langfristige Bedrohungen wählen Staaten eher Verwaltung als Gewalt, weil Gewalt Legitimität kostet ([Chaudhry 2022](https://doi.org/10.1017/s0020818321000473), weltweite Daten zu NGOs), und wo vorbeugende Repression wirkt, wird sie in den Daten unsichtbar ([Ritter & Conrad 2016](https://doi.org/10.1017/s0003055415000623)). Georgien zeigt diese leise Form: zehnfache Geldstrafen, längere Haft, wiederholtes Blockieren einer Straße als Straftat ([Human Rights Watch, 04.12.2025](https://www.hrw.org/news/2025/12/04/georgia-repressive-laws-effectively-criminalize-peaceful-protests)). Der tägliche Protest in Tiflis ist danach kleiner geworden, verschwunden ist er nicht.
 
+Manche protestieren, indem sie wegbleiben. Ein Boykott wirkt vor allem über die Öffentlichkeit: Amerikanische Unternehmen gaben eher nach, wenn die Medien viel darüber berichteten, besonders wenn ihr Ruf vorher schon gelitten hatte ([King 2008](https://doi.org/10.2189/asqu.53.3.395), Auswertung von Firmenboykotten 1990–2005, nur die Zusammenfassung gelesen). Gegen ein ganzes Land kann derselbe Druck das Gegenteil bewirken. Nachdem die EU 2015 beschlossen hatte, Waren aus dem besetzten Westjordanland zu kennzeichnen, wuchs in Israel die Zustimmung zu harten Positionen ([Grossman u. a. 2018](https://doi.org/10.1177/0010414018774370), Umfrageexperiment, nur die Zusammenfassung gelesen). Ob ein Boykott von Kunst und Künstlern Politik verändert, ist unseres Wissens nicht gemessen. Wen er trifft, war im November 2026 Thema in Frankfurt (→ [[Zeitgeist/Wielga-Skolimowska, Gorschlueter, Guggolz — Unter Druck#Was spricht für den Boykott?|Nachbesprechung zu „Unter Druck“]]).
+
 **Die Stimmen**
 
 - **[[Denker/Rutger Bregman — Ist der Mensch wirklich gut#Held vs. Radikaler — moralische Ambition|Rutger Bregman]]:** Bewusstsein wecken reiche nicht; wer die Welt ändern wolle, müsse irgendwann ein Gesetz durchs Parlament bringen.
@@ -94,8 +96,9 @@ Ob Repression eine Bewegung lähmt oder antreibt, hängt an Bedingungen. Gewalt 
 - **[[Zeitgeist/3Cat — Wake up Serbia, der Studentenaufstand#Eine Bewegung ohne Anführer|Serbiens Studierende]]:** Ohne Anführer kann niemand sie kaufen, aber auch niemand für sie entscheiden: viereinhalb Stunden Plenum ohne Ergebnis, „wir sind zwanzig“, und gewonnen hat eine Liste, auf der kein Studierender stand.
 - **[[Denker/Philipp Huebl — Moral und Empoerung#Wozu man sich empört|Philipp Hübl]]:** Wer sich empört, spricht immer auch über sich; je weiter die Aufregung über den Schaden hinausgeht, desto eher geht es um Ansehen. Vom Nutzen der Empörung spricht er kaum.
 
-<details><summary>Weitere Stimmen (10)</summary>
+<details><summary>Weitere Stimmen (11)</summary>
 
+- **[[Zeitgeist/Wielga-Skolimowska, Gorschlueter, Guggolz — Unter Druck#„Am Ende trifft das Menschen“|Katarzyna Wielga-Skolimowska]]:** Zum Boykott aufrufen dürfe jeder; in der Kultur treffe er aber am Ende immer Menschen, auch wenn er der Institution gelten solle.
 - **[[Zeitgeist/Lindemann, Fay, Scheibenbogen — Existieren oder leben#„Dafür braucht es politischen Willen“|Martin Rücker]]:** In internen Unterlagen der Ministerien habe er gesehen, dass über ME/CFS gerade dann gesprochen wurde, wenn draußen protestiert wurde; ohne die Proteste und viele Gespräche mit Abgeordneten wären die 500 Millionen Euro für die Forschung wohl nicht gekommen.
 - **[[Yonatan Zeigen — A Place For Us All#Vom Kibbuz an der Grenze in die Knesset-Kandidatur|Yonatan Zeigen]]:** Zivilgesellschaft sei wichtig und nötig, habe aber „eine gläserne Decke“; darüber lägen die Gesetze, und darum wollte er ins Parlament.
 - **[[Zeitgeist/Michael Roth — Verharmlosen Linke Islamismus#Krawalle, Demos und wem das nützt|Michael Roth]]:** Er gehe auch auf die Demo, erreiche dort aber niemanden, der seit ein, zwei Jahren mit der AfD sympathisiert; ohne Selbstbefragung der eigenen Politik bleibe sie Selbstbespiegelung.
@@ -217,6 +220,7 @@ Wo die Grenze zwischen Kraft und Gewalt verläuft, ist auch in den Daten nicht e
 
 | Datum | Note | vertieft |
 |---|---|---|
+| 26.12.2026 | [[Zeitgeist/Wielga-Skolimowska, Gorschlueter, Guggolz — Unter Druck#Was spricht für den Boykott?\|Wielga-Skolimowska, Gorschlüter, Guggolz — Unter Druck]] | Was erreicht die Straße? Boykott als Protest: Firmen geben über die Medien nach (King 2008), Gegenwirkung in Israel (Grossman u. a. 2018), Kulturboykott ungemessen · Wielga-Skolimowska |
 | 24.12.2026 | [[Denker/Philipp Huebl — Moral und Empoerung#Wann nützt Empörung?\|Philipp Hübl — Moral und Empörung]] | Was erreicht die Straße? Empörung als Antrieb (Agostini & van Zomeren 2021), Streit Spring u. a. 2018 gegen Brady & Crockett 2019, Petitionen im Netz (Leach u. a. 2025) · Stimme Hübl |
 | 22.12.2026 | [[Zeitgeist/Yonatan Zeigen — A Place For Us All#Hat die Zivilgesellschaft eine gläserne Decke?\|Yonatan Zeigen — A Place For Us All]] | Was erreicht die Straße? Gesetze ohne Partei (Htun & Weldon 2012), Bewegungsparteien (Anria 2018, Dain & March 2026), Mindestlohn und Behindertenrente in Israel · Zeigen als Stimme |
 | 22.12.2026 | [[Denker/Landemore und Van Reybrouck — Das Los und die Besten#Geht es ohne Gewalt?\|Landemore und Van Reybrouck — Das Los und die Besten]] | Und wenn es brennt? Wie Bürgerräte entstanden: Gelbwesten und Klimakonvent, Island und Irland nach der Finanzkrise (Courant 2021), Ostbelgien ohne Unruhe (Niessen & Reuchamps 2020) |

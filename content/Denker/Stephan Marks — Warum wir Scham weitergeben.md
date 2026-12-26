@@ -268,6 +268,10 @@ Marks' Interviewte schwärmen von einem Blick, Lucie Kluge von einem Namen: „D
 ### → [[Zeitgeist/Musa Deli — Kinder die fuer ihre Eltern entscheiden#Das Butterbrot in der Tasche|Musa Deli — Kinder, die für ihre Eltern entscheiden]]
 Seine Mutter kochte ihm morgens Eier mit Gewürzen und Knoblauchwurst, und weil in der Pause alle hinsahen, ließ Musa Deli sein Brot in der Tasche. Neben Pecolas Löwenzahn gelegt, die Brücke ist unsere, sieht man noch einmal, wie schnell ein Kind lernt, sich für das Eigene zu schämen.
 
+### → [[Denker/Bernhard Schlink und Michel Friedman — Schuld#Bis man sagen muss: Ich bin es|Bernhard Schlink und Michel Friedman — Schuld]]
+
+„Schuldig wird man für das, was man tut. Schämen tut man sich für das, was man ist“, sagt Schlink, und das ist Marks' Kamera in einem Satz. Einen Ausgang aus der Scham nennt Schlink nicht. Für Marks ist sie ein Anfang.
+
 ---
 
 ## Weiterdenken

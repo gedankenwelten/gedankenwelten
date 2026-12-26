@@ -6,6 +6,29 @@ tags:
   - links
 ---
 
+## Bernhard Schlink und Michel Friedman — Schuld (2026)
+
+| | |
+|---|---|
+| **Gespräch** | [DENKEN OHNE GELÄNDER — „Schuld“](https://www.youtube.com/watch?v=Y2TZnstaJbM) (Jüdisches Museum Frankfurt, auf YouTube seit 12.05.2025) |
+| **Schlinks These** | [„Collective Guilt?“, in *Guilt About the Past*](https://www.barnesandnoble.com/w/guilt-about-the-past-bernhard-schlink/1117922894) (Leseprobe) · [II Edmund 1](https://constitution.org/1-History/sech/sech_009.htm) · [Lambert 2009](https://etheses.durham.ac.uk/id/eprint/2/1/Thesis_FINAL.pdf) · [Maihold 2000](https://forhistiur.net/2000-10-maihold/?l=de) · [Rezension von Bernd Rüthers](https://www.koeblergerhard.de/ZRG126Internetrezensionen2009/SchlinkBernhard-Vergangenheitsschuld.htm) |
+| **Einspruch** | [Arendt, *Collective Responsibility*](https://contemporarythinkers.org/hannah-arendt/essay/collective-responsibility/) · Karl Jaspers, *Die Schuldfrage* (1946) |
+| **Wurde gefragt?** | [Christina von Hodenberg, taz 2018](https://taz.de/Historikerin-ueber-ihr-Buch-zu-1968/!5490160/) · [MEMO II, 2019](https://www.stiftung-evz.de/assets/1_Was_wir_f%C3%B6rdern/Bilden/Bilden_fuer_lebendiges_Erinnern/MEMO_Studie/MEMO_2_2019/EVZ_Studie_MEMO_2019_dt.pdf) |
+| **Notiz** | [[Denker/Bernhard Schlink und Michel Friedman — Schuld]] |
+| **DenkerVita** | [[DenkerVita/Bernhard Schlink]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Schlink_Friedman_Schuld_Whisper_Transkript.txt` (Sprecher: `Schlink_Friedman_Schuld_Sprecher.txt`) |
+
+## Jüdisches Museum Frankfurt — Unter Druck (2026)
+
+| | |
+|---|---|
+| **Video** | [Unter Druck. Kulturinstitutionen zwischen Boykott und Kulturkampf](https://www.youtube.com/watch?v=OUki44pn_yQ) (Jüdisches Museum Frankfurt, 08.11.2026) |
+| **Boykott** | [PACBI-Richtlinien](https://bdsmovement.net/pacbi/cultural-boycott-guidelines) · [Lüth-Urteil 1958](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/1958/01/rs19580115_1bvr040051.html) · [ANC 1989](https://www.monabaker.org/2016/01/03/position-paper-on-the-cultural-and-academic-boycott-adopted-by-the-national-executive-committee-of-the-african-national-congress/) · [Grossman u. a. 2018](https://doi.org/10.1177/0010414018774370) |
+| **Förderung und Bekenntnis** | [Möllers 2022](https://kulturstaatsminister.de/fileadmin/user_upload/Downloads/2023-01-24-bkm-gutachten-moellers.pdf) · [Möllers 2024](https://media.frag-den-staat.de/files/foi/912623/gutachtenmllers-2024-bkm.pdf) · [LTO, 02.09.2026](https://www.lto.de/recht/hintergruende/h/afd-sachsen-anhalt-kultur-foerderung-antideutsch-bekenntnis) |
+| **Notiz** | [[Zeitgeist/Wielga-Skolimowska, Gorschlueter, Guggolz — Unter Druck]] |
+| **DenkerVita** | [[DenkerVita/Katarzyna Wielga-Skolimowska]] · [[DenkerVita/Peter Gorschlueter]] · [[DenkerVita/Sebastian Guggolz]] |
+| **Transkript** | `Gedankenwelten/Transkripte/JMF_UnterDruck_Boykott_Kulturkampf_Transkript.txt` (zweite Abschrift: `JMF_UnterDruck_Boykott_Kulturkampf_Whisper.vtt`) |
+
 ## NANO Talk — Wenn die KI bei sich selbst lernt (2026)
 
 | | |

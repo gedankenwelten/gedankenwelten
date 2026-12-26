@@ -413,6 +413,14 @@ Was sie hier „Zukunftsvergessenheit der Politik“ nennt, hatte sie fünf Woch
 
 Ein halbes Jahr zuvor sagt Friedman schon: „Ich finde mich nie ab.“ Dort widerspricht er einem Physiker, der eine verlorene Abstimmung hinnehmen will.
 
+### → [[Denker/Bernhard Schlink und Michel Friedman — Schuld#Wen man nicht fallen lässt|Bernhard Schlink und Michel Friedman — Schuld]]
+
+Derselbe Gastgeber in derselben Reihe, anderthalb Jahre früher. Schlink bricht den Kontakt zu Freunden, die AfD wählen, nicht ab, er fragt sie. Friedman hält dagegen, wer solchen Leuten Macht eröffne, könne damit Schuld auf sich laden.
+
+### → [[Zeitgeist/Igor Levit — Sucht euch eure eigenen Antworten#Lasst die Finger von toten Juden|Igor Levit — Lasst die Finger von toten Juden]]
+
+Auch der Pianist Igor Levit urteilt über den Tag im Landtag, mit einem eigenen Maß: Das Lied und der Zwischenruf waren richtig, weil da einer mit eigener Stimme sprach. Die Aufnahme Margot Friedländers hält er für falsch.
+
 ---
 
 ## Weiterdenken

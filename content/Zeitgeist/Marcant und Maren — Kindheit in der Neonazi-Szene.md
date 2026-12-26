@@ -336,6 +336,10 @@ Marens Zweifel begannen, so erzählt sie es, mit einem Schulbuch über einen jü
 
 Maren erzählt aus dem Inneren einer Neonazi-Familie auf dem Dorf. Kleffner erzählt von denen, die in solchen Dörfern nebenan wohnen, widersprechen und bleiben.
 
+### → [[Denker/Bernhard Schlink und Michel Friedman — Schuld#Der geliebte Vater|Bernhard Schlink und Michel Friedman — Schuld]]
+
+Bernhard Schlink erzählt dieselbe Zerrissenheit aus der Generation nach dem Krieg: der liebevolle Papa, der an Furchtbarem beteiligt war. Er meint, wer so einen Menschen in der Liebe hält, verstrickt sich. Maren hält beides nebeneinander aus.
+
 ---
 
 ## Weiterdenken

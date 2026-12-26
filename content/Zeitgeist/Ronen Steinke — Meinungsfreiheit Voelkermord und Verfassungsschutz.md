@@ -550,6 +550,10 @@ Drei Wochen nach diesem Gespräch hält Jung einen Vortrag über dieselbe Doppel
 
 Der Genozidforscher, den Jung hier anführt, mit seiner eigenen Begründung: Die Konvention verlange zu handeln, bevor Gerichte entschieden haben. Steinkes Rückfrage, warum Verbrechen gegen die Menschlichkeit nicht genauso empören, bleibt daneben stehen.
 
+### → [[Zeitgeist/Wielga-Skolimowska, Gorschlueter, Guggolz — Unter Druck#Drei Läden und ein Geheimdienst|Wielga-Skolimowska, Gorschlüter, Guggolz — Drei Läden und ein Geheimdienst]]
+
+Sebastian Guggolz, der Vorsteher des Börsenvereins, erzählt ein halbes Jahr später, was das Verfahren angerichtet hat: Künstler fragten ihn und Steinke in der Volksbühne, ob sie in ihren Förderanträgen noch gendern dürften.
+
 ---
 
 ## Weiterdenken

@@ -2453,3 +2453,15 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Slavoj Žižek
 **Status:** ✓ Vollanalyse → [[DenkerVita/Slavoj Zizek]]
+
+## Katarzyna Wielga-Skolimowska
+**Status:** ✓ Vollanalyse → [[DenkerVita/Katarzyna Wielga-Skolimowska]]
+
+## Peter Gorschlüter
+**Status:** ✓ Vollanalyse → [[DenkerVita/Peter Gorschlueter]]
+
+## Sebastian Guggolz
+**Status:** ✓ Vollanalyse → [[DenkerVita/Sebastian Guggolz]]
+
+## Bernhard Schlink
+**Status:** ✓ Vollanalyse → [[DenkerVita/Bernhard Schlink]]
