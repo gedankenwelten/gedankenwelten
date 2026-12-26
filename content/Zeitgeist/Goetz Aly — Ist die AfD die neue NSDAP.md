@@ -350,6 +350,10 @@ Bisky zieht dieselbe Grenze zwischen AfD und NSDAP und fragt dann, womit rechnen
 
 Eine Überlebende antwortet auf dieselbe Frage. „Absolut nicht“, sagt Renate Aris zum Vergleich von AfD und NSDAP, denn die Nazis wollten eine Menschengruppe vernichten. Beängstigend findet sie den Aufstieg der Partei trotzdem.
 
+### → [[Zeitgeist/Igor Levit — Sucht euch eure eigenen Antworten#Hat der Nazi-Vergleich versagt?|Igor Levit — Hat der Nazi-Vergleich versagt?]]
+
+Aly fürchtet, der Vergleich mache die AfD zum Mythos. Levit ist seiner aus einem anderen Grund müde: Er habe nicht gewirkt, und die toten Juden müssten für das Versagen der Parteien herhalten. In der Nachbesprechung steht, was die Forschung über das Ächten von Parteien weiß.
+
 ---
 
 ## Weiterdenken

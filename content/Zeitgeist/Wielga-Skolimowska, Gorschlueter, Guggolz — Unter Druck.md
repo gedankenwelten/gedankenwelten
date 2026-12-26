@@ -296,6 +296,10 @@ In Essen half gegen die AfD-Anfragen eine alte Satzung. In Magdeburg lud die Sta
 
 Wer wissen will, was hinter „nur eben mit anderen Inhalten“ steht: Die Vita zeichnet nach, wie der Islamwissenschaftler zu seinem Programm einer deutschen Nationalkultur kam.
 
+### → [[Zeitgeist/Igor Levit — Sucht euch eure eigenen Antworten#Angst vor Grippe|Igor Levit — Angst vor Grippe]]
+
+Der Popmusiker im Saal sagt, er habe wirklich Angst und segle unter dem Radar. Der Pianist Igor Levit sagt fünf Wochen später, er fürchte nur die Grippe. Der eine füllt die großen Säle, dem anderen fiele die Hälfte der Auftritte weg; vielleicht hängt Furchtlosigkeit auch daran (so unsere Einordnung).
+
 ---
 
 ## Weiterdenken

@@ -44,7 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Wer rechte Gewalt erlebt, wartet oft Jahre auf ein Urteil. Heike Kleffner erzählt von einem Jungen, einem zerschlagenen Bierglas und Menschen, die beim Warten dableiben.
 
-> → *79 weitere in* [[Zeitgeist]]
+> → *80 weitere in* [[Zeitgeist]]
 
 ### Denker
 

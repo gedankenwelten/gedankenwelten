@@ -6,6 +6,19 @@ tags:
   - links
 ---
 
+## Igor Levit — Sucht euch eure eigenen Antworten (2026)
+
+| | |
+|---|---|
+| **Gespräch** | [Judenhass, AfD und die Feigheit der Demokraten](https://www.youtube.com/watch?v=es8B8ax6Urg) (SPIEGEL-Spitzengespräch, Markus Feldenkirchen, 17.12.2026) |
+| **Der Tag im Landtag** | [Tagesspiegel](https://www.tagesspiegel.de/politik/storaktionen-bei-siegmund-wahl-in-sachsen-anhalt-schrei-nach-liebe-margot-friedlanders-stimme--und-dann-gibt-es-mehrfach-feueralarm-16381619.html) · [Philipp Ruch, taz](https://taz.de/Aktionskuenstler-ueber-Landtag-Feueralarm/!6237362/) · [Rede Sziborra-Seidlitz](https://sziborraseidlitz.de/rede-zur-wahl-eines-afd-ministerpraesidenten-durch-den-landtag-von-sachsen-anhalt/) |
+| **Margot Friedländer** | [BR-Klassik 2023](https://www.br-klassik.de/aktuell/news-kritik/konzert-berlin-solidaritaet-gegen-antisemitismus-levit-thalbach-mallwitz-widmann-100.html) · [tagesschau 2024](https://www.tagesschau.de/inland/gesellschaft/friedlaender-interview-100.html) |
+| **Zahlen** | [RIAS 2025](https://www.report-antisemitism.de/bundesverband-rias/pressrelease/jahresbericht-2025/) · [Mediendienst Integration](https://mediendienst-integration.de/rassismus-und-antisemitismus/antisemitismus/zahl-antisemitischer-straftaten/) |
+| **Studien** | [Daur 2025](https://doi.org/10.1017/s0003055424000996) · [van Spanje & Azrout 2018](https://doi.org/10.1093/ijpor/edy009) · [Menon u. a. 2025](https://doi.org/10.1080/09636412.2025.2537651) |
+| **Notiz** | [[Zeitgeist/Igor Levit — Sucht euch eure eigenen Antworten]] |
+| **DenkerVita** | [[DenkerVita/Igor Levit]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Levit_Spitzengespraech_es8B8ax6Urg_whisper.vtt` (Sprecher: `Levit_Spitzengespraech_es8B8ax6Urg_Sprecher.txt`) |
+
 ## Bernhard Schlink und Michel Friedman — Schuld (2026)
 
 | | |

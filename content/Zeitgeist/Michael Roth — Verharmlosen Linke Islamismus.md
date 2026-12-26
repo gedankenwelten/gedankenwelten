@@ -410,6 +410,10 @@ Roth sagt, der Begriff Genozid werde „einfach mal so rausgerotzt“. Der Straf
 
 Ofteringer erzählt, der „Islamische Staat“ habe Muslimen einreden wollen, sie könnten in Köln oder Paris nicht zu Hause sein. Es ist die andere Seite von Roths Satz über die „intoleranten Nationalisten“, so unsere Lesart.
 
+### → [[Zeitgeist/Igor Levit — Sucht euch eure eigenen Antworten#Zum Juden Igor|Igor Levit — Zum Juden Igor]]
+
+Roth hat sich nach dem 7. Oktober eingestanden, dass es Antisemitismus auch in der eigenen linken Familie gibt. Levit erzählt von der anderen Seite: von den Freunden aus diesem Milieu, die ihn damals nicht angerufen haben.
+
 ---
 
 ## Weiterdenken

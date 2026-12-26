@@ -405,6 +405,10 @@ Michael Roth ist SPD-Mitglied seit 1987, Neiman sitzt in der Grundwertekommissio
 
 Neiman verteidigt Smiths Metzger-Satz gegen den Schluss, alles Handeln sei Eigennutz. Die Ökonomin Sheila Dow setzt beim Metzger selbst an: Schon wer kauft, versetzt sich in den anderen und fragt, was der annehmbar fände.
 
+### → [[Zeitgeist/Igor Levit — Sucht euch eure eigenen Antworten#Das Wort, das alle benutzen|Igor Levit — Das Wort, das alle benutzen]]
+
+Zwei Juden in Berlin, denen der offizielle Schutz nicht geheuer ist. Alice Weidel nennt die AfD die „letzte Schutzmacht jüdischen Lebens“; Levit will diesen Schutz nicht, und auch nicht, dass die Gegner der AfD mit den Toten argumentieren. Den Hass sieht er anders als Neiman vor allem auf der Straße, in Hörsälen und im Netz.
+
 ---
 
 ## Weiterdenken

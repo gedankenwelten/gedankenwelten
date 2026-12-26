@@ -300,6 +300,10 @@ Seit 2026 lässt sich der Name des Großvaters in der Mitgliederkartei der NSDAP
 
 Derselbe Gastgeber, dieselbe Reihe, ein anderer Abend. Dort geht es um die Hand, die man der AfD gibt oder nicht. Brosius-Gersdorf unterscheidet die Person vom Amt: Als Mensch darf ich die Hand verweigern, als Vertreter des Staates muss ich gleich behandeln. Bei Schlink liegen Person und Amt näher beieinander: Er bricht den Kontakt zu Freunden nicht ab, und er gibt weiter, was ihm zwei Landtagspräsidentinnen sagten, dass es ein Fehler sei, der AfD parlamentarische Rechte zu verweigern.
 
+### → [[Zeitgeist/Igor Levit — Sucht euch eure eigenen Antworten#Angst vor Grippe|Igor Levit — Angst vor Grippe]]
+
+Friedman fragt nach der Schuld derer, die nach dem Krieg nichts taten. „Ihr wusstet, dass das passieren wird“, sagt Levit im Dezember 2026 den demokratischen Parteien nach der Wahl in Magdeburg. Es ist eine andere Zeit und eine andere Größenordnung; ähnlich ist nur die Frage, was man vorher hätte tun können (die Brücke ist unsere).
+
 ---
 
 ## Weiterdenken

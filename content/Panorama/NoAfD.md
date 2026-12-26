@@ -2,7 +2,7 @@
 title: "NoAfD"
 date: 2026-04-27
 erstellt: 2026-04-27
-aktualisiert: 2026-12-24
+aktualisiert: 2026-12-26
 description: "Was will die AfD, wenn sie vor vielen leise spricht? Fünf offene Fragen, gemessen an Wortlaut, Programm und Praxis, mit dem Mann, der seit Dezember 2026 in Sachsen-Anhalt ihr erster Ministerpräsident ist."
 raetsel: "Leise im Studio. Die Vorlage für die erste Unterschrift ist schon gedruckt."
 panorama-art: wachsend
@@ -196,11 +196,14 @@ Die Brandmauer hält in den Parlamenten, nicht immer im Wortschatz. Thiele hält
 
 Was die Brandmauer bewirkt, ist inzwischen auch gemessen, und die Befunde geben keiner Seite einfach recht. In Umfrageexperimenten in Deutschland, Flandern, Spanien und Österreich senkten Signale einer Mitte-rechts-Partei, mit der radikalen Rechten regieren zu wollen, die Abneigung zwischen diesen beiden Lagern, während die Mitte-links-Wähler sich von der Mitte-Rechten abwandten: Die Spaltung verschob sich, statt kleiner zu werden ([Vanagt u. a. 2025](https://doi.org/10.1080/13501763.2025.2558980), Experiment). Ausgrenzung hält umgekehrt die Abneigung gegen die Ausgegrenzten hoch ([Russo & Schulze Brock 2024](https://doi.org/10.1080/01402382.2024.2336436), Länderdaten und Panel). Als die Union im Januar 2025 Offenheit für AfD-Stimmen signalisierte, wanderten rund drei Prozentpunkte der SPD-Anhänger zur Linken ([Rath u. a. 2026](https://doi.org/10.1177/13540688261494377), natürliches Experiment), und für den Umgang der Landtage mit der AfD gibt es nach einem Vergleich der Länder „no magic formula“ ([Heinze 2022](https://doi.org/10.1017/s1755773922000108), Vergleich). Die Gegenposition zur „Kontaktschuld“ vertritt in Sachsen-Anhalt das BSW, das mit der AfD gemeinsam einen Russland-Antrag beschloss und im Oktober mit fünf Stimmen den ersten AfD-Landtagspräsidenten mitwählte. Mehr in der Nachbesprechung [[Claudia Wittig und Rainer Rothfuss — Frieden mit Russland ueber die Brandmauer#Kontaktschuld oder Türsteher?|Kontaktschuld oder Türsteher?]].
 
+Ob es hilft, die AfD zu ächten und mit den Nazis zu vergleichen, ist schwerer zu beantworten, als beide Seiten meinen. In Experimenten in Deutschland und Schweden folgten die Wähler bereitwillig, wenn Parteien der Mitte eine geächtete Partei für demokratisch erklärten; die spätere Rückkehr zur Ächtung bewirkte kaum noch etwas ([Daur 2025](https://doi.org/10.1017/s0003055424000996), Umfrageexperimente und Medienanalyse). In den Niederlanden machte brandmarkende Berichterstattung die PVV gerade unter Einwanderungsskeptikern weniger wählbar ([van Spanje & Azrout 2018](https://doi.org/10.1093/ijpor/edy009), Befragung und Medienanalyse, von uns nur in der Zusammenfassung gelesen). Den Vergleich mit dem Nationalsozialismus selbst hat keine der beiden Studien geprüft. Mehr in der Nachbesprechung [[Zeitgeist/Igor Levit — Sucht euch eure eigenen Antworten#Hat der Nazi-Vergleich versagt?|Hat der Nazi-Vergleich versagt?]]
+
 Was das Feuer löscht, ist weniger umstritten, als die Debatte vermuten lässt. Isabella Weber holt den Gründungskonsens von 1945 zurück: Wer die Grundbedürfnisse dem Markt überlässt, überlässt die Wut den Rechten. Martin Oetting verlangt die gut erzählte Wahrheit statt des „halbgaren Mix“, mit Willy Brandt als Beweis, dass Unbeliebtes gewinnen kann. Aladin El-Mafaalani und Gesine Schwan setzen auf Orte, an denen Menschen erleben, dass Demokratie für sie funktioniert. Und die Zivilgesellschaft, die nach der Potsdam-Recherche Millionen auf die Straße brachte, ist genau das, dem Siegmund als Erstes das Geld entziehen will. Dass gerade Bildung schützt, widerlegt der StreitClub: Unter AfD-Wählern sind die Hochgebildeten nicht seltener geworden.
 
 **Die Stimmen**
 
 - **[[Zeitgeist/StreitClub — Extremismus und der Schutz der Demokratie#Erstes Instrument das Parteiverbot|Michel Friedman]]:** „Natürlich wusste man 1934 nicht, dass Auschwitz kommt. Aber muss das Auschwitz kommen, um gegen Hitler zu sein?“
+- **[[Zeitgeist/Igor Levit — Sucht euch eure eigenen Antworten#Was ist eure Idee?|Igor Levit]]:** Den Vergleich mit 1933 will er nicht mehr hören, „es hat doch nicht funktioniert“. Die Demokraten sollen sagen, was sie selbst vorhaben: „Was ist Ihre Idee, Zukunftsidee von Deutschland 2030?“
 - **[[Zeitgeist/StreitClub — Extremismus und der Schutz der Demokratie#Zweites Instrument die Brandmauer|Hasnain Kazim]]:** „Es müsste doch viel mehr darum gehen, wie wir das Feuer auf der anderen Seite der Brandmauer löschen.“
 - **[[Zeitgeist/Kevin Kuehnert — Lobbyist fuer die Zivilgesellschaft#Das Verbotsverfahren — was es wirklich heißt|Kevin Kühnert]]:** Ein Verfahren lohnt nur bei realistischer Erfolgsaussicht, und auch ein Verbot nähme die Gedanken nicht aus der Gesellschaft.
 - **[[Denker/Robin Celikates — Faschisierung, Hoffnung und die Krise des Systems#Die Brandmauer, die es nie gab|Robin Celikates]]:** Die Mitte übernimmt die Sprache, und dann wählen die Leute das Original.
@@ -239,6 +242,7 @@ Was das Feuer löscht, ist weniger umstritten, als die Debatte vermuten lässt. 
 | 22.12.2026 | [[Zeitgeist/Albrecht von Lucke und Jenny Guenther — Verbieten oder eintreten#Kann man eine Partei verbieten, die 44 Prozent wählen?\|Lucke und Günther — Verbieten oder eintreten?]] | Was hilft? Die Größe einer Partei im Verbotsverfahren (BVerfG 2017, Meinel und Müller gegen Hecker), Merz' Absage an die Arbeitsgruppe |
 | 23.12.2026 | [[Zeitgeist/Justus Bender — Deutschland 2033#Wer darf einem Staatsanwalt sagen, was er tun soll?\|Justus Bender — Deutschland 2033]] | Was tut sie, wo sie Macht hat? Das Weisungsrecht gegenüber Staatsanwälten: AfD-Gesetzentwurf 2024 gegen die Antwort des Landesverbands 2026; Bergh & Kärnä 2026 zur Entzauberung |
 | 24.12.2026 | [[Zeitgeist/Thomas Biebricher — Rechtspopulismus als Klassenprojekt#Welche Unternehmer gehen nach rechts?\|Thomas Biebricher — Rechtspopulismus als Klassenprojekt]] | Woraus schöpft sie ihre Kraft? Unternehmensspenden 2024 und Großspenden 2025, Urteil zur Plakatspende, Verbände und Chefetagen (Kinderman 2020, Bergmann & Diermeier 2024) |
+| 26.12.2026 | [[Zeitgeist/Igor Levit — Sucht euch eure eigenen Antworten#Hat der Nazi-Vergleich versagt?\|Igor Levit — Sucht euch eure eigenen Antworten]] | Was hilft? Ächtung und Nazi-Vergleich: Daur 2025, van Spanje & Azrout 2018, Menon u. a. 2025; Aly, Aris und Friedman dazu |
 
 ---
 

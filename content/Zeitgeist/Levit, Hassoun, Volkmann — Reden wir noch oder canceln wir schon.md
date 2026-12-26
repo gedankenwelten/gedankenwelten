@@ -355,6 +355,10 @@ Die Gegenthese zu Volkmann kommt aus einem Kölner Gesundheitszentrum: Die Polit
 
 Levit nennt es „hasenfüßig“, wie Museen und Galerien nach dem 7. Oktober ausluden. Hier erzählt einer, der es getan hat. Peter Gorschlüter trennte sich im November 2023 von einem Kurator aus Haltung, wie er sagt, und schnell, „bevor uns die Entscheidung abgenommen worden wäre“.
 
+### → [[Zeitgeist/Igor Levit — Sucht euch eure eigenen Antworten#Zum Juden Igor|Igor Levit — Sucht euch eure eigenen Antworten]]
+
+Sieben Monate später sitzt Levit allein im Studio des SPIEGEL. Aus dem Satz „schlechter geworden. Punkt“ ist „kein Tabu mehr in Deutschland“ geworden, und „hasenfüßig“ nennt er jetzt die demokratischen Parteien.
+
 ---
 
 ## Weiterdenken
