@@ -13,7 +13,7 @@ aliases:
 # Die Gedankenwelten im Gespräch
 
 > [!abstract] Fragen statt suchen
-> Man kann die Gedankenwelten lesen. Man kann sie auch fragen. Wer sie an seinen KI-Assistenten anschließt, Claude zum Beispiel, spricht mit rund 700 Notes und über 400 Porträts wie mit jemandem, der sie alle gelesen hat. Er sucht die passenden Stellen, nennt die Quellen dahinter und liest auf Wunsch vor. Einmal einrichten, ohne Anmeldung, kostenlos.
+> Man kann die Gedankenwelten lesen. Man kann sie auch fragen. Wer sie an seinen KI-Assistenten anschließt, Claude zum Beispiel, spricht mit unseren Notes und Porträts wie mit jemandem, der sie alle gelesen hat. Er sucht die passenden Stellen, nennt die Quellen dahinter und liest auf Wunsch vor. Einmal einrichten, ohne Anmeldung, kostenlos.
 
 ## Was man damit kann
 
@@ -112,8 +112,8 @@ https://mcp.gedankenwelten.org/mcp
 
 | | |
 |---|---|
-| Inhalt | rund 700 Notes und über 400 Porträts (Stand November 2026), laufend ergänzt |
-| Suchindex | Qdrant, rund 44.000 Abschnitte; Quellenverzeichnis mit rund 17.000 Einträgen |
+| Inhalt | alle Notes und Porträts der Website, laufend ergänzt |
+| Suchindex | Qdrant, nach Abschnitten; dazu ein Verzeichnis der Quellen |
 | Einbettung | BAAI/bge-m3 (1024 Dimensionen), Vektorsuche |
 | Sprache | vor allem Deutsch; Fragen auf Englisch funktionieren auch |
 | Zugriff | nur lesend, ohne Anmeldung, keine Nutzerdaten (siehe oben) |
