@@ -359,6 +359,10 @@ Levit nennt es „hasenfüßig“, wie Museen und Galerien nach dem 7. Oktober a
 
 Sieben Monate später sitzt Levit allein im Studio des SPIEGEL. Aus dem Satz „schlechter geworden. Punkt“ ist „kein Tabu mehr in Deutschland“ geworden, und „hasenfüßig“ nennt er jetzt die demokratischen Parteien.
 
+### → [[Panorama/Was darf man in Deutschland sagen und zeigen#Wann wird aus Widerspruch Ausschluss?|Was darf man in Deutschland sagen und zeigen?]]
+
+Hassouns Bedingung „wenn es aber für alle gilt“ und Volkmanns Probe mit dem AfD-Parteitag ziehen sich dort durch alle fünf Fragen.
+
 ---
 
 ## Weiterdenken

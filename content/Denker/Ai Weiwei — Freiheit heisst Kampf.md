@@ -259,6 +259,8 @@ Ai Weiwei sagt, im Westen zensiere sich jeder selbst, und es sei in jeder Gesell
 
 Wo trägt sein „genau dasselbe“ also, und wo bricht es? Es trägt beim Befund, dass Menschen schweigen, obwohl sie reden dürften. Es bricht bei der Frage, wovor sie schweigen: hier vor dem Kopfschütteln am Küchentisch, dort vor einer Behörde, die einen 81 Tage festhalten kann. Was er mit dem Aquarium meint, das Schweigen aus Bequemlichkeit und weil ohnehin niemand zuhört, messen diese Umfragen nicht; das bleibt seine Beobachtung.
 
+→ Weiter im Panorama: **[[Panorama/Was darf man in Deutschland sagen und zeigen#Wer bringt uns zum Schweigen der Staat oder die anderen?|Wer bringt uns zum Schweigen: der Staat oder die anderen?]]**
+
 ### Freiheit als Nicht-Beherrschung oder als Kampf?
 
 Das Wort „non-domination“ bringt Tilo Jung ins Gespräch ([▶ 4:52](https://www.youtube.com/watch?v=WGItghwalyE&t=292)), nicht Ai. Es ist der Kern einer Freiheitslehre, die der Philosoph Philip Pettit in *Republicanism: A Theory of Freedom and Government* (1997) ausgearbeitet hat. Frei ist danach, wer nicht der willkürlichen Macht eines anderen unterworfen ist, auch wenn dieser andere gerade freundlich ist. Das Standardbeispiel ist der Sklave eines gutmütigen Herrn: Er wird nicht geschlagen und ist trotzdem unfrei, weil der Herr es jederzeit könnte. Ein Sklave, der mit den Jahren die Launen seines Herrn besser zu lesen lernt, wird dadurch nicht freier. Freiheit ist bei Pettit ein Status, den Institutionen sichern: Man ist frei, so zitiert ihn die Stanford Encyclopedia of Philosophy, „from the moment that the institutions are in place“ ([Lovett, „Republicanism“, SEP](https://plato.stanford.edu/entries/republicanism/), überarbeitet 2026).

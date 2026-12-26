@@ -310,6 +310,10 @@ Für Adorno und Horkheimer ist das Lachen im Vergnügungsbetrieb ein Betrug am G
 
 Ein Fall zur Frage, ob man den Mann treffen soll oder die Einrichtung. Böhmermann verspottet den Cheflobbyisten und erklärt den Paragrafen, in einer Sendung.
 
+### → [[Panorama/Was darf man in Deutschland sagen und zeigen#Was darf die Kunst?|Was darf man in Deutschland sagen und zeigen?]]
+
+Uthoffs Lob der Beleidigung und Krauß' Zweifel daran stehen dort neben zwei Urteilen, in denen die Satire verlor: Strauß 1987 und Böhmermann.
+
 ---
 
 ## Weiterdenken

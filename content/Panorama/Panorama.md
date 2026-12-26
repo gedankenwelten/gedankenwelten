@@ -73,6 +73,7 @@ Jedes Panorama folgt diesem Aufbau:
 | Wo dürfen Jugendliche sein? *(wachsend)* | [[Wo duerfen Jugendliche sein]] | ~15 |
 | Wer macht die Meinung? *(wachsend)* | [[Wer macht die Meinung]] | ~44 |
 | Wie viel Überwachung verträgt die Freiheit? *(wachsend)* | [[Wie viel Ueberwachung vertraegt die Freiheit]] | ~20 |
+| Was darf man in Deutschland sagen und zeigen? *(wachsend)* | [[Was darf man in Deutschland sagen und zeigen]] | ~40 |
 | Fortschritt | [[Fortschritt]] | 29 |
 | Neoliberalismus — Was zählt | [[Neoliberalismus — Was zaehlt]] | 13 |
 | Gekaperte Zeichen | [[Gekaperte Zeichen]] | 3 + Fälle aus der Welt |

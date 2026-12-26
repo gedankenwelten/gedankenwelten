@@ -154,6 +154,10 @@ Dort wird gefragt, wer die Öffentlichkeit lenkt und wem sie gehört. Hier inter
 
 Ob sich Streiten lernen lässt, steht dort ausführlicher, bei der Frage, was Demokratie von ihren Bürgern braucht.
 
+### → [[Panorama/Was darf man in Deutschland sagen und zeigen#Wann wird aus Widerspruch Ausschluss?|Was darf man in Deutschland sagen und zeigen?]]
+
+Streiten setzt voraus, dass beide im Raum sind. Dort geht es darum, wann aus Widerspruch ein Ausschluss wird.
+
 ---
 
 ## Weiterdenken

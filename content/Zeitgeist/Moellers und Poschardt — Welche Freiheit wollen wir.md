@@ -227,6 +227,10 @@ Camus' Roman stellt im Quarantänelager eines Stadions schon die Frage dieses Ab
 
 Möllers' Satz von der leeren Bürokratiekritik lässt sich an Rosa prüfen, dessen Buch er rezensiert hat. Die Nachbesprechung dort fragt mit Studien aus Ämtern und Schulen, wem der Spielraum nützt.
 
+### → [[Panorama/Was darf man in Deutschland sagen und zeigen#Wer bringt uns zum Schweigen der Staat oder die anderen?|Was darf man in Deutschland sagen und zeigen?]]
+
+Poschardts Klage über ein Milieu, das die Freiheit vergessen habe, trifft dort auf Umfragen: Je nach Frage fühlen sich 44 oder 20 Prozent eingeschränkt.
+
 ## Weiterdenken
 
 > [!question] Was Aristoteles vielleicht gefragt hätte

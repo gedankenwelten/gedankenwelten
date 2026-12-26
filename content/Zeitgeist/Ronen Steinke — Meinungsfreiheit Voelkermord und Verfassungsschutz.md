@@ -554,6 +554,10 @@ Der Genozidforscher, den Jung hier anführt, mit seiner eigenen Begründung: Die
 
 Sebastian Guggolz, der Vorsteher des Börsenvereins, erzählt ein halbes Jahr später, was das Verfahren angerichtet hat: Künstler fragten ihn und Steinke in der Volksbühne, ob sie in ihren Förderanträgen noch gendern dürften.
 
+### → [[Panorama/Was darf man in Deutschland sagen und zeigen#Wo endet die Meinung, und wo beginnt die Straftat?|Was darf man in Deutschland sagen und zeigen?]]
+
+Dort steht Steinkes weite Meinungsfreiheit neben Michel Friedmans Erfahrung, dass Verfahren wegen Judenhass eingestellt wurden, und neben der Begründung derer, die ein Gesetz zum Existenzrecht Israels wollen.
+
 ---
 
 ## Weiterdenken

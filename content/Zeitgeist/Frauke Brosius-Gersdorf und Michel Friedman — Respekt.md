@@ -421,6 +421,10 @@ Derselbe Gastgeber in derselben Reihe, anderthalb Jahre früher. Schlink bricht 
 
 Auch der Pianist Igor Levit urteilt über den Tag im Landtag, mit einem eigenen Maß: Das Lied und der Zwischenruf waren richtig, weil da einer mit eigener Stimme sprach. Die Aufnahme Margot Friedländers hält er für falsch.
 
+### → [[Panorama/Was darf man in Deutschland sagen und zeigen#Wo endet die Meinung, und wo beginnt die Straftat?|Was darf man in Deutschland sagen und zeigen?]]
+
+Friedmans Frage, was eine Freiheit wert ist, die immer dieselben aushalten müssen, führt dort zur Grenze des Strafrechts.
+
 ---
 
 ## Weiterdenken

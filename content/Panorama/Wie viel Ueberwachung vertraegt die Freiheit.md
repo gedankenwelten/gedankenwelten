@@ -221,6 +221,10 @@ Ein Gegenmodell zum Archiv, das alles verknüpft: Kratenas Straßendrohnen schw�
 
 Die Anhörung lässt die Sicherheitsseite zu Wort kommen, die hier bisher fehlte: drei Sicherheitsrechtler, die den Entwurf der Regierung verteidigen, und gegen sie Bürgerrechtler und Verfassungsrechtler. Neu ist eine Befugnis, die dieses Panorama noch nicht kannte: dauerhaft heimliche Eingriffe des Verfassungsschutzes, die den Betroffenen nie mitgeteilt werden. Der Bundestag hat sie am 13. November 2026 beschlossen, mit mehr Vorabkontrolle, aber weiter ohne Benachrichtigung; der Bundesrat ließ das Gesetz am 18. Dezember passieren, in Kraft treten soll es am 31. Dezember (→ [[Zeitgeist/Innenausschuss — Reform des Nachrichtendienstrechts#Was seither geschah|Was seither geschah]]).
 
+### → [[Panorama/Was darf man in Deutschland sagen und zeigen#Wo endet die Meinung, und wo beginnt die Straftat?|Was darf man in Deutschland sagen und zeigen?]]
+
+Dort steht, wo die Grenze zwischen Meinung und Straftat verläuft; hier, was es mit Menschen macht, wenn jemand nachsieht.
+
 ---
 
 ## Weiterdenken

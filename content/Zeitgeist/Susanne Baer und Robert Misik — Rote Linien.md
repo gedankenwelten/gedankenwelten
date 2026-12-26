@@ -318,6 +318,10 @@ Was ein Verbot bewirken kann und was nicht, steht dort mit Forschung und Gegenst
 
 Baer erzählt, warum das Gericht die Freiheit in die Zeit stellte. Frauke Brosius-Gersdorf will den Gedanken auf Schulden und Rente anwenden. Wie zurückhaltend eine Kammer desselben Senats im Januar 2026 bei der Rente war, steht dort daneben.
 
+### → [[Panorama/Was darf man in Deutschland sagen und zeigen#Wo endet die Meinung, und wo beginnt die Straftat?|Was darf man in Deutschland sagen und zeigen?]]
+
+Baers „aufstehen und dagegenhalten“ und Misiks Frage an die eigenen Leute stehen dort bei der Grenze zwischen Meinung und Straftat.
+
 ---
 
 ## Weiterdenken

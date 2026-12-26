@@ -206,6 +206,8 @@ Was darf der Staat dann? Er darf Projekte wählen, Schwerpunkte setzen, begründ
 
 → Wie es in Sachsen-Anhalt weitergeht, verfolgt die Spur **[[Spuren/AfD-an-der-Macht-die-Probe-auf-das-Gutachten|AfD an der Macht]]**.
 
+→ Weiter im Panorama: **[[Panorama/Was darf man in Deutschland sagen und zeigen#Darf der Geldgeber ein Bekenntnis verlangen?|Darf der Geldgeber ein Bekenntnis verlangen?]]**
+
 ---
 
 ## Was seither geschah

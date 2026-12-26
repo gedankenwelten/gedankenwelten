@@ -303,6 +303,10 @@ Was Steinke Debattenschwäche nennt, heißt beim Pianisten Igor Levit „Hasenf�
 
 Was Steinke an Benny Morris in Leipzig und Nancy Fraser in Köln zeigt, erleben auch Museen und Festivals: der Dirigent Lahav Shani in Gent, der Kurator Anaïs Duplan in Essen.
 
+### → [[Panorama/Was darf man in Deutschland sagen und zeigen#Wann wird aus Widerspruch Ausschluss?|Was darf man in Deutschland sagen und zeigen?]]
+
+Benny Morris in Leipzig, Nancy Fraser in Köln: Das Panorama legt beide Fälle an denselben Maßstab und fragt, wann ein Haus ausladen darf.
+
 ---
 
 ## Weiterdenken

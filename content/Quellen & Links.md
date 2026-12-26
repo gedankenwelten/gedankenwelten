@@ -184,6 +184,15 @@ tags:
 | **DenkerVita** | [[DenkerVita/Robert Habeck]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Habeck_Grauen_whisper.vtt` (eigene Abschrift; YouTube-Fassung: `Habeck_Grauen_Transkript.txt`; Sprecher: `Habeck_Grauen_Sprecher.txt`) |
 
+## Was darf man in Deutschland sagen und zeigen? (Panorama, 2026)
+
+| | |
+|---|---|
+| **Urteile** | [Soldaten sind Mörder, 1 BvR 1476/91](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/1995/10/rs19951010_1bvr147691.html) · [Wunsiedel, 1 BvR 2150/08](https://www.bundesverfassungsgericht.de/SharedDocs/Pressemitteilungen/DE/2009/bvg09-129.html) · [Strauß-Karikatur, 1 BvR 313/85](https://www.servat.unibe.ch/dfr/bv075369.html) · [Esra, 1 BvR 1783/05](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2007/06/rs20070613_1bvr178305.html) · [Saal für BDS-Diskussion, 8 C 35.20](https://www.bverwg.de/de/pm/2022/6) |
+| **Umfragen und Studien** | [Allensbach, Oktober 2025](https://www.ifd-allensbach.de/fileadmin/kurzberichte_dokumentationen/FAZ_Oktober2025_Freiheit.pdf) · [Menzner & Traunmüller 2022](https://doi.org/10.1007/s11615-022-00414-6) · [Revers & Traunmüller 2020](https://doi.org/10.1007/s11577-020-00713-z) · [FU Berlin 2025](https://www.interact.fu-berlin.de/_media/dw7o_Auswertung.pdf) |
+| **Berichte** | [UN-Sonderberichterstatterin Khan, A/HRC/62/67/Add.1](https://docs.un.org/en/A/HRC/62/67/Add.1) · [Existenzrecht Israels, WD 3-064/26](https://www.bundestag.de/resource/blob/1182798/WD-3-064-26.pdf) |
+| **Notiz** | [[Panorama/Was darf man in Deutschland sagen und zeigen]] |
+
 ## Was schuldet der Staat den Armen? (Panorama, 2026)
 
 | | |

@@ -148,6 +148,10 @@ Kaperung von oben: Eine Geste der Trauer, entstanden 2012 in Tomsk, wird vom Kre
 
 Der äußerste Fall eines Zeichens, das man anderen umhängt: das blau-weiße Tuch, das die Roten Khmer 1978 an Menschen aus dem Osten Kambodschas ausgaben. Wer es trug, wurde getötet.
 
+### → [[Panorama/Was darf man in Deutschland sagen und zeigen#Wo endet die Meinung, und wo beginnt die Straftat?|Was darf man in Deutschland sagen und zeigen?]]
+
+Wem ein Zeichen gehört, ist hier die Frage; ob seine Verwendung strafbar ist, steht dort, am Streit um „From the River to the Sea“.
+
 ---
 
 ## Weiterdenken

@@ -340,6 +340,10 @@ Ein Fall, in dem Absicht und Routine beide in den Akten stehen: beratende Zensur
 
 Was das Bild, das Medien und Plattformen zeichnen, mit unserem Blick aufeinander macht.
 
+### → [[Panorama/Was darf man in Deutschland sagen und zeigen#Wer bringt uns zum Schweigen der Staat oder die anderen?|Was darf man in Deutschland sagen und zeigen?]]
+
+Hier geht es darum, wer gehört wird, dort darum, was man sagen darf und wovor man schweigt.
+
 ---
 
 ## Weiterdenken

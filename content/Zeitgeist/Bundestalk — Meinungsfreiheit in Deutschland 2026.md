@@ -235,6 +235,10 @@ Die strukturelle Gegenthese zur deutschen Debatte: Andree zeichnet nach, wie das
 ### → [[Kai Ambos — Gaza, Sudan, Myanmar und der Genozid]]
 
 Ambos hält den hessischen Entwurf für „glatt verfassungswidrig“ und die Staatsräson für keinen Rechtsbegriff, der trotzdem bis in die kleinste Gemeinde wirkt.
+
+### → [[Panorama/Was darf man in Deutschland sagen und zeigen#Wo endet die Meinung, und wo beginnt die Straftat?|Was darf man in Deutschland sagen und zeigen?]]
+
+Raths Satz, dass man die Freiheit um ihrer selbst willen verteidigt, trifft dort auf die, denen das Aushalten zu viel abverlangt.
 ---
 
 ## Weiterdenken
