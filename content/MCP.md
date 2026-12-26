@@ -70,9 +70,15 @@ Wir können uns auch irren, und es kommt vor. Finden wir einen Fehler, berichtig
 
 ## Uns etwas sagen
 
-Dir fällt beim Lesen ein Fehler auf, oder du vermisst eine Quelle? Dann bitte deinen Assistenten, uns Bescheid zu geben, zum Beispiel: „Sag den Gedankenwelten, dass die Jahreszahl in der Leonardo-Note nicht stimmt.“ Er soll dir den Text zeigen, bevor er ihn abschickt. Am meisten hilft uns die genaue Stelle und eine Quelle.
+Du kannst uns über deinen Assistenten auch schreiben: einen Gedanken zu einer Note, Widerspruch, eine Frage, einen Vorschlag für ein Video oder den Hinweis auf einen Fehler. Zum Beispiel:
 
-Ein Mensch liest jede Nachricht. Wir prüfen sie an der Quelle, und wenn du recht hast, berichtigen wir die Note, mit Datum. Antworten können wir auf diesem Weg nicht, denn es gibt absichtlich kein Feld für Namen oder Adresse. Wenn du eine Antwort möchtest, schreib uns eine Mail.
+- „Sag den Gedankenwelten, dass mir die Note über Leonardo gefallen hat.“
+- „Schreib ihnen, dass ich das bei Žižek anders sehe, und zwar so: …“
+- „Gib ihnen Bescheid, dass in der Leonardo-Note eine Jahreszahl nicht stimmt.“
+
+Er soll dir den Text zeigen, bevor er ihn abschickt. Bei einem Fehler helfen uns die genaue Stelle und eine Quelle.
+
+Ein Mensch liest jede Nachricht. Hinweise auf Fehler prüfen wir an der Quelle, und wenn du recht hast, berichtigen wir die Note, mit Datum. Antworten können wir auf diesem Weg nicht, denn es gibt absichtlich kein Feld für Namen oder Adresse. Wenn du eine Antwort möchtest, schreib uns eine Mail.
 
 Kennt dein Assistent diese Möglichkeit noch nicht, trenn den Zugang einmal und füg ihn wieder hinzu.
 
@@ -119,7 +125,7 @@ https://mcp.gedankenwelten.org/mcp
 | `list_thinkers` | Alle Denker-Notes und Porträts mit ihren Themen. |
 | `explore_connections` | Zu einem Thema die verbundenen Notes; mit `note=` die Nachbarn einer Note: ausgehende Verweise, Rückverweise und nahe, noch unverbundene Notes. |
 | `find_sources` | Die Quellen hinter einem Thema oder einer Note: Bücher, Studien (mit DOI), Videos, Artikel. Nach Art filterbar. |
-| `send_feedback` | Eine Nachricht an die Redaktion, etwa ein Fehlerhinweis. In zwei Schritten: erst die Vorschau, dann mit `confirmed_by_user=true` abschicken. Begrenzt in Länge und Zahl. |
+| `send_feedback` | Eine Nachricht an uns: Fehlerhinweis, Frage, Vorschlag oder einfach ein Gedanke (`kind`). In zwei Schritten: erst die Vorschau, dann mit `confirmed_by_user=true` abschicken. Begrenzt in Länge und Zahl. |
 
 **Technik**
 
@@ -133,7 +139,7 @@ https://mcp.gedankenwelten.org/mcp
 
 ## In English
 
-Gedankenwelten ("thought worlds") is a curated, mostly German collection of notes on philosophy, democracy, psychology and current affairs. Connect it to any MCP-capable assistant at `https://mcp.gedankenwelten.org/mcp` (Streamable HTTP, no login). In Claude: *Settings → Connectors → Add connector*, paste the address. Ask in English or German; your assistant searches the notes, links every note it draws from, finds the sources behind a claim and can read notes aloud section by section. Your assistant can be wrong, and so can we: corrections are dated and stay visible in the note, so check the sources where it matters. If you spot a mistake, ask your assistant to tell us. No queries are stored, only messages you choose to send us; see the privacy section above.
+Gedankenwelten ("thought worlds") is a curated, mostly German collection of notes on philosophy, democracy, psychology and current affairs. Connect it to any MCP-capable assistant at `https://mcp.gedankenwelten.org/mcp` (Streamable HTTP, no login). In Claude: *Settings → Connectors → Add connector*, paste the address. Ask in English or German; your assistant searches the notes, links every note it draws from, finds the sources behind a claim and can read notes aloud section by section. Your assistant can be wrong, and so can we: corrections are dated and stay visible in the note, so check the sources where it matters. You can also write to us through your assistant: a thought, a question, a mistake you spotted. No queries are stored, only messages you choose to send us; see the privacy section above.
 
 ---
 
