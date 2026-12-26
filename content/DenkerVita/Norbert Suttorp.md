@@ -38,7 +38,7 @@ Er studiert mit einem Stipendium der Studienstiftung Medizin in Münster und Gie
 
 ---
 
-## Zentrale Arbeiten
+## Bücher & Publikationen
 
 - [**Vier Zeichen am Krankenbett**](https://doi.org/10.1111/j.1365-2796.2006.01657.x) (Bauer u. a. 2006, Beobachtungsstudie, 1.967 Patienten). Verwirrtheit, Atemfrequenz, Blutdruck, Alter: Der CRB-65-Wert schätzt ohne Labor ab, wie gefährlich eine Lungenentzündung ist, in der Klinik wie in der Praxis.
 - [**Was das Blut über die nächsten Monate verrät**](https://doi.org/10.1164/rccm.201003-0415oc) (Krüger u. a. 2010, Beobachtungsstudie, 728 Patienten). Stoffe, die mit Herz und Gefäßen zu tun haben, sagen den Tod im folgenden halben Jahr besser voraus als die üblichen Entzündungswerte.
@@ -52,7 +52,7 @@ Für ein breites Publikum hat er kein Buch geschrieben, das wir gefunden hätten
 
 ---
 
-## Empfehlenswerte Videos & Texte
+## Empfehlenswerte Videos & Vorträge
 
 - [Pressekonferenz zu Long Covid](https://www.youtube.com/watch?v=zJom1q5_d8s&t=140) (01.10.2026, ab 2:20 und ab 11:42). Er erklärt in Alltagssprache, was nach einer Infektion schiefgehen kann, vom Darmkeim bis zur Lähmung.
 - [Das große Gespräch vor dem Abschied aus der Klinikleitung](https://www.charite.de/forschung/themen_forschung/2022/interview_suttorp/) (Charité, 2022). Herkunft, Forschung, Pandemie. Der beste Weg, ihn kennenzulernen.

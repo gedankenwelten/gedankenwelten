@@ -117,7 +117,7 @@ Schmerzen, Schlafstörungen, Kreislaufprobleme könne jeder Arzt mit Mitteln beh
 
 Es scheitert oft schon am Weg in die Praxis. Viele dieser Kranken vertragen keine Belastung. Was andere Alltag nennen, kann sie für lange Zeit zurückwerfen, Fachleute sagen dazu post-exertionelle Malaise, kurz PEM [▶ 6:35](https://www.youtube.com/watch?v=zJom1q5_d8s&t=395). Untersuchungen, Klinikaufenthalt, Reha: Alles, was sonst hilft, setzt eine Kraft voraus, die ihnen fehlt. Am schlimmsten sei die Lage der Schwerkranken, die das Haus nicht mehr verlassen können. Das seien oft junge Menschen. Einen Hausarzt hätten sie nicht, bei vielen sei noch nie ein Arzt gewesen, und viele dächten inzwischen an Suizid [▶ 7:37](https://www.youtube.com/watch?v=zJom1q5_d8s&t=457). *(Wenn dir dieser Gedanke nahe ist: Die TelefonSeelsorge hört Tag und Nacht zu, kostenlos und anonym, unter [0800 111 0 111](tel:08001110111).)*
 
-Regeln gibt es durchaus. Der Gemeinsame Bundesausschuss, in dem Ärzte, Kliniken und Kassen festlegen, was gesetzlich Versicherten zusteht, beschloss Ende 2023 eine eigene Richtlinie für diese Kranken. Vom Hausarzt über den Facharzt bis zur Spezialambulanz ist darin jeder Schritt beschrieben. Sie sei *„bislang kaum umgesetzt“*, sagt Scheibenbogen [▶ 5:50](https://www.youtube.com/watch?v=zJom1q5_d8s&t=350). Die Stellungnahme sieht es ähnlich, umgesetzt sei die Zusammenarbeit *„nur ansatzweise“* (S. 18). Einige Ambulanzen haben demnach wieder geschlossen, und die übrigen kommen meist nicht ohne eingeworbenes Fördergeld aus (S. 20).
+Regeln gibt es durchaus. Der Gemeinsame Bundesausschuss, in dem Ärzte, Kliniken und Kassen festlegen, was gesetzlich Versicherten zusteht, beschloss Ende 2023 eine eigene Richtlinie für diese Kranken. Vom Hausarzt über den Facharzt bis zur Spezialambulanz sind darin die Aufgaben verteilt. Sie sei *„bislang kaum umgesetzt“*, sagt Scheibenbogen [▶ 5:50](https://www.youtube.com/watch?v=zJom1q5_d8s&t=350). Die Stellungnahme sieht es ähnlich, umgesetzt sei die Zusammenarbeit *„nur ansatzweise“* (S. 18). Einige Ambulanzen haben demnach wieder geschlossen, und die übrigen kommen meist nicht ohne eingeworbenes Fördergeld aus (S. 20).
 
 Suttorp hat sich sein Schlusswort für etwas aufgehoben, das keine Forschung braucht. Wer solche Patienten versorge, müsse lange reden, viele Fragen beantworten, Sorgen nehmen: *„sprechende Medizin ist verlangt“* [▶ 16:04](https://www.youtube.com/watch?v=zJom1q5_d8s&t=964). Und wenn im Gesundheitswesen gespart werde, falle sie als Erstes hinten runter. Sein letzter Satz bittet die Verantwortlichen, gerade das nicht zuzulassen.
 
@@ -135,7 +135,7 @@ Wie nötig das ist, führt die Stellungnahme an sich selbst vor. *„Nach jüngs
 Gleich danach stehen dort zwei Angaben zu den Kosten. Die Studie mit den 1,5 Millionen kommt für Long Covid und ME/CFS zusammen auf etwa 1,4 Prozent der deutschen Wirtschaftsleistung, die OECD erwartet für die kommenden Jahre 0,1 bis 0,2 Prozent, allerdings nur für Long Covid (S. 13). Beide messen Verschiedenes. Der Abstand bleibt trotzdem riesig, etwa das Zehnfache, und das Papier lässt ihn unkommentiert.
 
 > [!note] Eigene Einschätzung
-> Man kann das als Schwäche lesen: Eine Akademie fordert Geld für eine Krankheit und kann nicht sagen, wie viele sie haben. Wir lesen es eher als das beste Argument für Riphahns Liste. Solange niemand zählt, kann jeder die Zahl nehmen, die zu ihm passt. Wer viel fordert, nimmt die große, und wer nichts ändern will, die kleine.
+> Man kann das als Schwäche lesen: Eine Akademie fordert mehr Hilfe bei einer Krankheit und kann nicht genau sagen, wie viele sie haben. Wir lesen es eher als das beste Argument für Riphahns Liste. Solange niemand zählt, kann jeder die Zahl nehmen, die zu ihm passt. Wer viel fordert, nimmt die große, und wer nichts ändern will, die kleine.
 
 ### Vorbeugen, aber bei wem?
 
@@ -351,7 +351,7 @@ Der Soziologe Bogner warnt davor, politische Entscheidungen mit der Wissenschaft
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte
-> - Suttorp kann sagen, was er nicht weiß, und fordert trotzdem Geld. *Wie viel Ungewissheit verträgt eine Bitte, bevor man sie nicht mehr ernst nimmt?*
+> - Suttorp sagt offen, was er nicht weiß, und bittet um einen langen Atem. *Wie viel Ungewissheit verträgt eine Bitte, bevor man sie nicht mehr ernst nimmt?*
 > - Eine Akademie empfiehlt, ein Ausschuss beschließt, eine Vereinigung stellt sicher, eine Ambulanz darf. *Wo in dieser Kette würdest du anrufen, wenn dein Kind im dunklen Zimmer liegt?*
 > - Riphahn will Gesundheitsdaten mit Bildung, Familie und Herkunft verknüpfen, damit man Ungerechtigkeit sieht. *Welche dieser Angaben über dich dürfte die Forschung haben, und was müsste man dir dafür versprechen?*
 > - Was heute als seelisch gilt, kann morgen eine Infektion sein, und was heute als Virus gemeldet wird, morgen ein Laborfehler. *Woran hältst du dich in der Zwischenzeit, wenn du krank bist?*

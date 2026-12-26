@@ -36,7 +36,7 @@ Riphahn fängt 1984 in Köln mit Wirtschaftswissenschaften an, geht für ein Jah
 
 ---
 
-## Zentrale Arbeiten
+## Bücher & Publikationen
 
 - [**Wer sicher ist, fehlt öfter**](https://doi.org/10.1162/1542476053295296) (Ichino & Riphahn 2005, Beobachtungsstudie, 858 Angestellte einer italienischen Bank). Nach zwölf Wochen greift der Kündigungsschutz, und die Zahl der Fehltage steigt auf mehr als das Doppelte. Ob vorher zu wenig oder nachher zu viel gefehlt wurde, sagt die Zahl nicht.
 - [**Hilfe, die viele nicht abholen**](https://doi.org/10.1111/1475-4991.00023) (Riphahn 2001, Auswertung von Haushaltsdaten). Mehr als die Hälfte der Haushalte, denen Sozialhilfe zustand, beantragte sie nicht. Aufwand und Scham senken die Wahrscheinlichkeit.
@@ -50,7 +50,7 @@ Als Buch gibt es einen Sammelband, den sie mit herausgegeben hat: [*Wirtschaft v
 
 ---
 
-## Empfehlenswerte Videos & Texte
+## Empfehlenswerte Videos & Vorträge
 
 - [Pressekonferenz zu Long Covid](https://www.youtube.com/watch?v=zJom1q5_d8s&t=527) (01.10.2026, ab Minute 9). Drei Minuten darüber, welche Daten fehlen und warum.
 - [Subventionen für „kleine Jobs“](https://www.youtube.com/watch?v=guREntOSoJ8) (ZBW – Leibniz-Informationszentrum Wirtschaft). Ihr Tagungsbeitrag zu Minijobs.
