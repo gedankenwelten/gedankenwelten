@@ -915,7 +915,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Michel Foucault|Michel Foucault]]** — Macht, Diskurs, Disziplinargesellschaft, Aufklärung als Ethos
 
-**[[DenkerVita/Michel Friedman|Michel Friedman]]** — Jurist, Publizist, Fernsehmoderator; Kind polnisch-jüdischer Holocaust-Überlebender; Heuchelei als demokratischer Befund, Antisemitismus als Querspektrum-Phänomen
+**[[DenkerVita/Michel Friedman|Michel Friedman]]** — Jurist, Philosoph, Publizist und Moderator; Kind polnisch-jüdischer Holocaust-Überlebender; Solidarität von Bürger zu Bürger, Vertrauen im Misstrauen, die Schuld des Nichtstuns
 
 **[[DenkerVita/Catrin Misselhorn|Catrin Misselhorn]]** — Philosophin (Prof. Universität Göttingen, seit 12/2026 im Deutschen Ethikrat); Maschinen- und Roboterethik: Maschinen handeln moralisch, verantworten aber nicht; drei Grundsätze (Selbstbestimmung fördern, nicht über Leben/Tod entscheiden, menschliche Verantwortung), Empathie mit Robotern als Illusion, die indirekt zählt, Uncanny Valley, gemäßigter Naturalismus; *Grundfragen der Maschinenethik*, *Künstliche Intelligenz und Empathie*
 

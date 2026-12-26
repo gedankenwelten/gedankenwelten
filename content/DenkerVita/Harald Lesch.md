@@ -98,6 +98,8 @@ Wir ordnen Lesch dem ökologischen Lager zu. Die bayerischen Grünen schicken ih
 - [[DenkerVita/Mai Thi Nguyen-Kim|Mai Thi Nguyen-Kim]] — Beide erklären im ZDF und auf YouTube die Wissenschaft. Beim Klima fehle es kaum noch an Wissen, sagt sie, „es ist die Emotion“. Er sagt: „Wir haben ein Handlungsproblem.“ Sie sucht den Hebel im Gefühl, er im Mut. Forschende, die nicht in die Talkshow wollen, verteidigt sie; er schickt sie auf den Marktplatz.
 - [[DenkerVita/Jan Hegenberg|Jan Hegenberg]] — Der Blogger hielt gegen Leschs Rechnung mit der Million Elektroautos, auch an Tankstellen stehe nicht das ganze Land zugleich. 2022 änderte Lesch seine Meinung. Heute stehen sie bei der Energiewende auf derselben Seite.
 - [[DenkerVita/Volker Quaschning|Volker Quaschning]] — Der Ingenieur will alles elektrifizieren und das Tempo vervielfachen. Lesch erinnert daran, dass die größte Energiequelle das Sparen ist. Das eine schließt das andere nicht aus.
+- [[DenkerVita/Michel Friedman|Michel Friedman]] — In Würzburg (Juni 2026) sitzt ihm der Publizist gegenüber. Eine verlorene Abstimmung müsse er hinnehmen, sagt Lesch. „Ich finde mich nie ab“, sagt Friedman, und Lesch gehöre, glaube er, auch nicht zu denen, die sich abfinden.
+- [[DenkerVita/Jim Al-Khalili|Jim Al-Khalili]] — Zwei Physiker, die im Fernsehen und in Büchern erklären, wie Wissenschaft arbeitet. Beide halten den Zweifel für ihre Stärke. Lesch sorgt sich, dass die Leute nur den Streit am Rand sehen und den festen Block nicht (unsere Verbindung).
 
 ## Gedankenwelten-Notes
 
