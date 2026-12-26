@@ -100,6 +100,8 @@ Widerspruch kommt von mehreren Seiten. Dirk Oschmann und die Kränkungsdeutung s
 - [[DenkerVita/Irina Scherbakowa|Irina Scherbakowa]] — Historikerin der russischen Nachdiktatur: Auch ihre Neunziger kennen den Freiheitsschock, eine Freiheit, die man nie richtig erhalten hatte.
 - [[DenkerVita/Gregor Gysi|Gregor Gysi]] — sieht den Fehler von 1990 beim Westen, der sich für das Leben in der DDR nicht interessiert habe; Kowalczuk erinnert daran, wie die Ostdeutschen am 18. März 1990 gewählt haben.
 
+- [[DenkerVita/Carmen Scheibenbogen|Carmen Scheibenbogen]] — Kowalczuk lebt seit 2014 mit ME/CFS und setzt sich für die Erforschung ein. Scheibenbogen übernahm 2007 an der Charité eine Sprechstunde für diese Kranken und sucht seither nach Medikamenten.
+
 ## Gedankenwelten-Notes
 
 - [[Oschmann und Kowalczuk — Kraenkung oder Freiheitsschock]] — Doppelnote: Oschmanns Kränkungsthese und Kowalczuks Freiheitsschock, Halberstadt 2025

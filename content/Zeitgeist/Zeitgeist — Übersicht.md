@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*490 Notes — automatisch generiert · nach Thema sortiert*
+*491 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -547,6 +547,7 @@ Jede Note folgt einer eigenen Struktur:
 
 ### Weitere Stimmen
 
+- [[Zeitgeist/Lindemann, Fay, Scheibenbogen — Existieren oder leben|Annette Lindemann, Evelyn Fay und Carmen Scheibenbogen — Existieren oder leben: Long Covid und ME/CFS]] — Sie liegen im Dunkeln, manche seit Jahren, und müssen beweisen, dass sie krank sind. Zwei Mütter, eine Ärztin und ein Journalist über das, was von der Pandemie geblieben ist.
 - [[Zeitgeist/BR Unkraut — Wem gehoert unser Wasser|BR Unkraut — Wem gehört unser Wasser?]] — Unter Treuchtlingen liegt jahrtausendealtes Wasser. Ein Discounter füllt es ab, die Bürger trinken Fernwasser. Im Allgäu fassen andere nur, was der Berg von selbst hergibt.
 - [[Zeitgeist/Christina Clemm — Gegen Frauenhass|Christina Clemm — Gegen Frauenhass]] — Frauenhass ist kein plötzliches Gefühl, sagt die Anwältin Christina Clemm, sondern eine eingeübte Haltung. Von ihr führt eine Spirale vom Schimpfwort bis zum Femizid, und härtere Strafen beenden sie nicht.
 - [[Zeitgeist/Der Dara — Merz 72-Stunden-Arbeitswoche|Der Dara — Merz plant 72-Stunden-Arbeitswoche]] — Der Acht-Stunden-Tag ist nicht vom Himmel gefallen, sagt Der Dara, und kann darum wieder verschwinden. Über Merz beim DGB, eine Rechnung mit 73 Stunden und das, was daraus wurde.

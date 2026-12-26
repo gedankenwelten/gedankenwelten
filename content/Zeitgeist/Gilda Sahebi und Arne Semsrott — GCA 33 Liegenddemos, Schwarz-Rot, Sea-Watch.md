@@ -245,6 +245,10 @@ Was hier als Schüsse auf die Sea-Watch 5 erscheint, heißt bei Knaus nüchtern:
 
 Salvinis Forderung, Deutschland solle den NGO-Rettungsschiffen die Flagge entziehen, bevor auch nur eine Person rücküberstellt werde, bekommt hier ihren Gegenstand: die beschossene Sea-Watch 5, über 60 dokumentierte Angriffe der sogenannten libyschen Küstenwache, 35.000 Tote im Mittelmeer. Geteilt ist der Befund über Normalisierung — dort auf der Aufmerksamkeitsseite, in der neuen Note auf der Seite der Zuständigkeit.
 
+### → [[Zeitgeist/Lindemann, Fay, Scheibenbogen — Existieren oder leben#„Und jetzt hat er 100“|Existieren oder leben: Long Covid und ME/CFS]]
+
+Was Sahebi und Semsrott als Struktur beschreiben, erzählen in Frankfurt zwei Mütter an ihren eigenen Kindern. Evelyn Fay leitet die Liegenddemos mit, um die es hier geht.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

@@ -342,6 +342,10 @@ Zwei Milchgetränke, zwei Wege in den Körper. Bei der grünen Erdbeermilch hat 
 
 Lesch wirft seinen Kollegen vor, in der Kaffeerunde zu sitzen statt auf dem Marktplatz. Die Nachbesprechung hat nachgesehen, was sie abhält: vor allem die Zeit, viel seltener schlechte Erfahrungen. Das stützt eher Nguyen-Kims Vorschlag, die Regeln zu ändern.
 
+### → [[Zeitgeist/Lindemann, Fay, Scheibenbogen — Existieren oder leben#Vier Medikamente: Beweis oder Erfahrung|Existieren oder leben: Long Covid und ME/CFS]]
+
+Mehr als 40 Prozent fühlten sich nach einem Scheinmittel besser, berichtet der Journalist Martin Rücker aus einer Studie zu ME/CFS. Dort sieht man, was der Placeboeffekt für Schwerkranke bedeutet, die auf jedes Mittel hoffen.
+
 ---
 
 ## Weiterdenken

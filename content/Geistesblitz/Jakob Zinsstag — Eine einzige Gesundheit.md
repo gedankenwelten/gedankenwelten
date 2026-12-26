@@ -300,6 +300,10 @@ Fischer rechnet vor, was ein Auto kosten müsste, wenn die Natur für ihr Wasser
 
 Auch der Agrarökologe Tscharntke rechnet mit Tieren, die in keiner Bilanz stehen: Vögel und Fledermäuse, die den Kakaobauern die Schädlinge abnehmen. Seine Zahlen handeln vom Ertrag, Zinsstags Zahlen von der Gesundheit.
 
+### → [[Zeitgeist/Lindemann, Fay, Scheibenbogen — Existieren oder leben#Was seither geschah|Existieren oder leben: Long Covid und ME/CFS]]
+
+Zinsstag will eine Seuche finden, bevor sie beim Menschen ankommt. Die andere Note zu diesem Tag handelt vom Ende der Kurve: von Menschen, die krank geblieben sind, und von einer geschätzten Rechnung, die Jahr für Jahr weiterläuft.
+
 ---
 
 ## Weiterdenken

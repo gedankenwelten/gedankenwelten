@@ -1068,6 +1068,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## R
 
+**[[DenkerVita/Martin Rücker|Martin Rücker]]** — Investigativjournalist, früher Chef von foodwatch Deutschland; recherchiert seit 2022 zu Long Covid und ME/CFS (*Anna und das Biest*)
+
 **[[DenkerVita/Kevin Roberts|Kevin Roberts]]** — Historiker und Präsident der Heritage Foundation, Verfasser des Vorworts zu Project 2025; will Amerikas Rechte neu einen
 
 **[[DenkerVita/Edi Rama|Edi Rama]]** — Maler und albanischer Politiker, Bürgermeister von Tirana (2000–2011), seit 2013 Ministerpräsident; strich die Plattenbauten der Hauptstadt bunt an, will Albanien ohne Plan B in die EU führen und steht seit 2026 einer Protestbewegung gegenüber, die seinen Rücktritt fordert
@@ -1147,6 +1149,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/William Ruto|William Ruto]]** — Präsident Kenias seit 2022, promovierter Pflanzenökologe; wirbt für mehr Handel statt Hilfe und billigeres Kapital für Afrika, in seiner Amtszeit starben Dutzende Protestierende
 
 ## S
+
+**[[DenkerVita/Carmen Scheibenbogen|Carmen Scheibenbogen]]** — Immunologin, Charité-Professorin, die seit 2007 zu ME/CFS arbeitet und mit der Nationalen Klinischen Studiengruppe nach Medikamenten sucht
 
 **[[DenkerVita/Anwar Shaikh|Anwar Shaikh]]** — Ökonom (1945–2026, New School for Social Research); baute aus Smith, Ricardo, Marx und Keynes eine Theorie, in der Konkurrenz Krieg ist und der Gewinn alles antreibt
 

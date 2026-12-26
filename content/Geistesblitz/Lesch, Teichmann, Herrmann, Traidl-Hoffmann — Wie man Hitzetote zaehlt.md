@@ -311,6 +311,10 @@ Hier ist der kühle Saal nur für Sitzungen da, im Tschad ist der Gesundheitsmin
 
 Die Öffentlichkeit sieht den Rand, an dem gerechnet und berichtigt wird, und hält darum auch das Feste für unsicher. Dass Hitze tötet, gehört zum Block, wie viele es in einer Woche waren, zum Rand (unsere Lesart).
 
+### → [[Zeitgeist/Lindemann, Fay, Scheibenbogen — Existieren oder leben#Wenn Anstrengung krank macht|Existieren oder leben: Long Covid und ME/CFS]]
+
+Auch bei Long Covid stehen zwei Zahlen gegeneinander: rund 600.000 Diagnosen in den Praxen, rund 1,4 Millionen im Modell. Wieder zählt die eine, was aufgeschrieben wurde, und die andere schätzt, was fehlt.
+
 ---
 
 ## Weiterdenken

@@ -87,6 +87,8 @@ Sein Anti-Rechtsextremismus-Engagement (*Machtübernahme*, Gegenrechtsschutz) ze
 - [[DenkerVita/Leonhard Dobusch]] — Die Gegenstimme aus der Organisationsforschung: An der Wikimedia hat Dobusch gezeigt, dass ganz offene Strategieprozesse Menschen ausschließen können und manche Entscheidungen Schutzräume brauchen. Zugleich teilt er den Ansatz von *Machtübernahme*, dass gegen Faschismus Vorbereitung in den Institutionen hilft, nicht Empörung; Dobusch denkt sie für die Sender, Semsrott für die Zivilgesellschaft.
 - [[DenkerVita/Paul Dans|Paul Dans]] — Das Gegenstück auf der anderen Seite, so unsere Brücke: Dans bereitete einen Machtwechsel mit Buch, Personaldatenbank und Schulung vor, Semsrott den Widerstand gegen einen.
 
+- [[DenkerVita/Martin Rücker|Martin Rücker]] — Der Journalist unterstützt FragDenStaat und arbeitet mit demselben Recht auf Auskunft. Aus internen Papieren der Ministerien las er, wann dort über Long Covid gesprochen wurde: gerade dann, wenn draußen protestiert wurde.
+
 ## Gedankenwelten-Notes
 
 - [[Gilda con Arne — Rechte Milliardaere kaufen Medien]]

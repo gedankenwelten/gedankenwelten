@@ -120,6 +120,8 @@ Sie selbst sagt, sie sei „sehr blauäugig“ in den Beruf gegangen: Über Chem
 - [[DenkerVita/Molly Crockett|Molly Crockett]] — Crockett erzählt in einem TED-Vortrag, wie aus einer ihrer Studien Schlagzeilen über Käsebrote wurden und dass ein Hirnbild einen Artikel überzeugender macht. Nguyen-Kim sagt über Bilder von Frauen- und Männergehirnen, in jeder Abbildung stecke eine Vereinfachung.
 - [[DenkerVita/Harald Lesch|Harald Lesch]] — Beide erklären im ZDF und auf YouTube die Wissenschaft. Lesch sagt beim Klima: „Wir haben ein Handlungsproblem.“ Nguyen-Kim sucht den Grund im Gefühl.
 
+- [[DenkerVita/Martin Rücker|Martin Rücker]] — Zwei, die Wissenschaft erklären und viel von Belegen halten. Rücker fragt bei ME/CFS, was man tut, wenn die Studien jahrzehntelang niemand gefördert hat. Die Gegenüberstellung ist unsere.
+
 ---
 
 ## Gedankenwelten-Notes

@@ -286,6 +286,10 @@ Zwei Helfer von heute, die weitermachen und zu Hause merken, wie schwer sich dav
 
 In Oran sterben zuerst die Ratten. Neben Zinsstags Vortrag gelesen, beginnt der Roman genau dort: Ein Erreger, den man bei den Tieren bemerkt, ist noch keine Epidemie unter Menschen (unsere Lesart).
 
+### → [[Zeitgeist/Lindemann, Fay, Scheibenbogen — Existieren oder leben#„Dann haben Sie auch kein Long Covid mehr“|Existieren oder leben: Long Covid und ME/CFS]]
+
+In Oran scheuen die Ärzte den Namen der Krankheit. In Frankfurt erzählen Kranke nach der Pandemie von Ärzten, die den Namen nicht kennen oder nicht gelten lassen.
+
 ---
 
 ## Weiterdenken

@@ -339,6 +339,10 @@ Der Welt-AIDS-Tag ist ein Gedenktag, und Sepp erzählt, dass viele aus der Szene
 
 Friedman sagt, er brauche in einer Demokratie keinen geschützten Raum, er brauche einen offenen. Die Tür mit dem Schieberchen erzählt, wofür es den geschützten trotzdem gab (so unsere Lesart).
 
+### → [[Zeitgeist/Lindemann, Fay, Scheibenbogen — Existieren oder leben#„Einsamer geht es nicht“|Existieren oder leben: Long Covid und ME/CFS]]
+
+Wieder eine Krankheit ohne Heilung und Kranke, die sich nicht ernst genommen fühlen. Was Jägers kleines Untersuchungszimmer gab, vermissen viele mit ME/CFS bis heute, so unsere Einordnung.
+
 ---
 
 ## Weiterdenken

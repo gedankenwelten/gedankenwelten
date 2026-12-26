@@ -24,6 +24,10 @@ Die Gedankenwelten (luc)
 
 ### Zeitgeist
 
+> **26.12.** — [[Zeitgeist/Lindemann, Fay, Scheibenbogen — Existieren oder leben|Annette Lindemann, Evelyn Fay und Carmen Scheibenbogen — Existieren oder leben: Long Covid und ME/CFS]]
+>
+> Sie liegen im Dunkeln, manche seit Jahren, und müssen beweisen, dass sie krank sind. Zwei Mütter, eine Ärztin und ein Journalist über das, was von der Pandemie geblieben ist.
+
 > **26.12.** — [[Zeitgeist/Heike Kleffner — An der Seite der Angegriffenen|Heike Kleffner — An der Seite der Angegriffenen]]
 >
 > Wer rechte Gewalt erlebt, wartet oft Jahre auf ein Urteil. Heike Kleffner erzählt von einem Jungen, einem zerschlagenen Bierglas und Menschen, die beim Warten dableiben.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Ein Verfassungsgericht hat keine Polizei und keinen Geldbeutel. Es lebt davon, dass man ihm folgt. Susanne Baer saß zwölf Jahre darin und nennt es einen Sicherheitsgurt.
 
-> **25.12.** — [[Zeitgeist/Susanne Weigelin-Schwiedrzik — Chinas Neuordnung der Welt|Susanne Weigelin-Schwiedrzik — Chinas Neuordnung der Welt]]
->
-> Eine Sinologin dreht die Kamera um und schaut von Peking aus auf uns — und was sie dort findet, ist eine Führung, deren größte Angst dem eigenen Land gilt.
-
-> → *74 weitere in* [[Zeitgeist]]
+> → *75 weitere in* [[Zeitgeist]]
 
 ### Geistesblitz
 

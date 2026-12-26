@@ -2414,3 +2414,9 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Sebastian Conrad
 **Status:** ✓ Vollanalyse → [[DenkerVita/Sebastian Conrad]]
+
+## Carmen Scheibenbogen
+**Status:** ✓ Vollanalyse → [[DenkerVita/Carmen Scheibenbogen]]
+
+## Martin Rücker
+**Status:** ✓ Vollanalyse → [[DenkerVita/Martin Rücker]]

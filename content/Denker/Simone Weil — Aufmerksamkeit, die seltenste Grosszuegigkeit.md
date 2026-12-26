@@ -445,6 +445,10 @@ Bleischs Satz von der Stunde, die man verlangen kann, und dem Zuhören, das man 
 
 Weils *negative Anstrengung* hat, so unsere Brücke, ein chinesisches Gegenstück. Auch dort stellt sich die Frage, wie man sich anstrengt, sich nicht anzustrengen, und vom „Fasten des Herzens“ ist die Rede, das leer macht.
 
+### → [[Zeitgeist/Lindemann, Fay, Scheibenbogen — Existieren oder leben#„Einsamer geht es nicht“|Existieren oder leben: Long Covid und ME/CFS]]
+
+Joë Bousquet, an den Weil ihren Satz schrieb, war gelähmt und verließ sein Schlafzimmer seit 1925 nicht mehr. In Frankfurt sprechen Angehörige über Menschen, die heute so leben, viele davon jung.
+
 ---
 
 ## Weiterdenken

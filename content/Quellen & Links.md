@@ -6,6 +6,17 @@ tags:
   - links
 ---
 
+## Existieren oder leben — Long Covid und ME/CFS (2026)
+
+| | |
+|---|---|
+| **Podium** | [Existieren oder leben. Neue Entwicklungen zu ME/CFS, Post-Vac und Long Covid](https://www.youtube.com/watch?v=qDTpMhuUKgI) (Evangelische Akademie Frankfurt, 18.05.2026) · [Anlaufstellen (PDF)](https://www.evangelische-akademie.de/media/anlaufstellen_mecfs.pdf) |
+| **Überblicke** | [RKI 2026](https://doi.org/10.25646/13576) · [Leopoldina 2026](https://www.leopoldina.org/fileadmin/user_upload/Dokumente/2026_Leopoldina-Stellungnahme_Postinfekti%C3%B6se_Erkrankungen.pdf) · [Kostenbericht Risklayer / ME/CFS Research Foundation 2026](https://mecfs-research.org/costreport-long-covid-and-mecfs/) |
+| **Studien** | [Kedor Peters u. a. 2026](https://doi.org/10.1016/j.amjmed.2026.09.013) (Reha) · [Stein u. a. 2025](https://doi.org/10.1016/j.lanepe.2024.101161) und [Stortz u. a. 2026](https://doi.org/10.1016/j.lanepe.2026.101744) (Blutwäsche) · [Büchner u. a. 2025](https://doi.org/10.1186/s12916-025-04335-0) (Psychologisierung) |
+| **Notiz** | [[Zeitgeist/Lindemann, Fay, Scheibenbogen — Existieren oder leben]] |
+| **DenkerVita** | [[DenkerVita/Carmen Scheibenbogen]] · [[DenkerVita/Martin Rücker]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Akademie_Frankfurt_LongCovid_Transkript.txt` (Sprecher: `Akademie_Frankfurt_LongCovid_Sprecher.txt`) |
+
 ## Harald Lesch und Michel Friedman — Angst vor dem Wissen (2026)
 
 | | |

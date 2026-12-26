@@ -379,6 +379,10 @@ Eine Lehrerin aus Syrien konnte nicht akzeptieren, in der Schweiz eine Bittstell
 ### → [[Kultur/ARTE Re — Ein Gymnasium fuer Roma#Was seither geschah|ARTE Re — Ein Gymnasium für Roma]]
 Der Roma-Pädagoge János Orsós will seine Schule nicht allein auf das Gewissen der Gesellschaft bauen. Das liegt nah an Krauthausens Einwand gegen eine Großzügigkeit, die man zurücknehmen kann, so unsere Lesart; das Wort dafür wäre in Miskolc gleiche Finanzierung.
 
+### → [[Zeitgeist/Lindemann, Fay, Scheibenbogen — Existieren oder leben#„Und jetzt hat er 100“|Existieren oder leben: Long Covid und ME/CFS]]
+
+Evelyn Fay erzählt, wie viele Menschen nötig waren, damit ihr Sohn als schwerbehindert anerkannt wurde. Er braucht ein Medikament und einen Staat, der ihn nicht zusätzlich behindert. Beide Modelle gelten hier zugleich.
+
 ---
 
 ## Weiterdenken

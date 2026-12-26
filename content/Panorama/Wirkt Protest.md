@@ -94,8 +94,9 @@ Ob Repression eine Bewegung lähmt oder antreibt, hängt an Bedingungen. Gewalt 
 - **[[Zeitgeist/3Cat — Wake up Serbia, der Studentenaufstand#Eine Bewegung ohne Anführer|Serbiens Studierende]]:** Ohne Anführer kann niemand sie kaufen, aber auch niemand für sie entscheiden: viereinhalb Stunden Plenum ohne Ergebnis, „wir sind zwanzig“, und gewonnen hat eine Liste, auf der kein Studierender stand.
 - **[[Denker/Philipp Huebl — Moral und Empoerung#Wozu man sich empört|Philipp Hübl]]:** Wer sich empört, spricht immer auch über sich; je weiter die Aufregung über den Schaden hinausgeht, desto eher geht es um Ansehen. Vom Nutzen der Empörung spricht er kaum.
 
-<details><summary>Weitere Stimmen (9)</summary>
+<details><summary>Weitere Stimmen (10)</summary>
 
+- **[[Zeitgeist/Lindemann, Fay, Scheibenbogen — Existieren oder leben#„Dafür braucht es politischen Willen“|Martin Rücker]]:** In internen Unterlagen der Ministerien habe er gesehen, dass über ME/CFS gerade dann gesprochen wurde, wenn draußen protestiert wurde; ohne die Proteste und viele Gespräche mit Abgeordneten wären die 500 Millionen Euro für die Forschung wohl nicht gekommen.
 - **[[Yonatan Zeigen — A Place For Us All#Vom Kibbuz an der Grenze in die Knesset-Kandidatur|Yonatan Zeigen]]:** Zivilgesellschaft sei wichtig und nötig, habe aber „eine gläserne Decke“; darüber lägen die Gesetze, und darum wollte er ins Parlament.
 - **[[Zeitgeist/Michael Roth — Verharmlosen Linke Islamismus#Krawalle, Demos und wem das nützt|Michael Roth]]:** Er gehe auch auf die Demo, erreiche dort aber niemanden, der seit ein, zwei Jahren mit der AfD sympathisiert; ohne Selbstbefragung der eigenen Politik bleibe sie Selbstbespiegelung.
 

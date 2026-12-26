@@ -114,6 +114,10 @@ Was *Frag uns doch!* in Antworten auf Fragen tut, tat Sabiers in ihrer SZ-Kolumn
 ### → [[DenkerVita/Marina Klimchuk|Marina Klimchuk]]
 Beide kamen in den neunziger Jahren als Kinder jüdischer Familien aus der Ukraine. Klimchuk vermisst die Stimmen dieser Gruppe in den deutschen Debatten; Weisband ist, so unsere Einordnung, eine der wenigen, die dort oft zu hören sind.
 
+### → [[DenkerVita/Carmen Scheibenbogen|Carmen Scheibenbogen]]
+
+Die Berliner Immunologin forscht an ME/CFS, der Krankheit, mit der Weisband seit 2020 lebt. Auf die Frage, wie man eine Krankheit ernst nimmt, die man nicht sieht, antworten beide auf ihre Weise: die eine im Labor, die andere, indem sie öffentlich davon spricht.
+
 ---
 
 ## Gedankenwelten-Notes
