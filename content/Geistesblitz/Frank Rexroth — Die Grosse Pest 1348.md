@@ -263,6 +263,10 @@ Einige haben widersprochen. Papst Clemens VI. schrieb im September 1348 an alle 
 
 Die andere Note zu diesem Tag beginnt bei den Tieren. Rexroth fragt sich, warum kein Chronist tote Ratten erwähnt; der Basler Tierarzt Zinsstag hat daraus, so kann man es lesen, einen Beruf gemacht: Er sieht im Stall nach, bevor die Menschen krank werden. Seine schönste Rechnung geht nur auf, wenn alle am Tisch sitzen, die bezahlen und die leiden. In Nürnberg saßen 1349 nur die am Tisch, die etwas zu gewinnen hatten. Den Vergleich ziehen wir.
 
+### → [[Zeitgeist/Lindemann, Fay, Scheibenbogen — Existieren oder leben#„Dann haben Sie auch kein Long Covid mehr“|Existieren oder leben: Long Covid und ME/CFS]]
+
+Auch diese Note gehört zum Tag. In Frankfurt erzählt die Gründerin einer Selbsthilfegruppe von einem Neurologen, der gesagt habe, Long-Covid-Kranke seien die, die nicht arbeiten wollten. Der „starke Bettler“ von 1349 war gesund, die Menschen in Frankfurt sind krank. Gemeinsam ist beiden Fällen nach unserer Lesart der Verdacht: Wer nach einer Seuche nicht zur Arbeit kommt, dem fehlt es am Willen.
+
 ### → [[Zeitgeist/Annette Kehnel und Maja Goepel — Krise NEU DENKEN#Sündenböcke kosten mehr als Zeit|Annette Kehnel und Maja Göpel — Krise NEU DENKEN]]
 
 Auch die Mittelalterhistorikerin Annette Kehnel erzählt von den Morden der Pestzeit, am Beispiel Straßburg. Sie erklärt sie aus einer Ohnmacht, die sich in Wut entlädt, und sagt, das habe noch keine Krise besänftigt. Solche Entladungen kennt Rexroth auch. Daneben stellt er die geplanten Morde und nennt, was sich manche davon versprachen. In Straßburg wollte die Stadtspitze die Juden schützen und stürzte darüber, in Nürnberg ließ sich der neue Rat vorab zusichern, dass er für einen Angriff, der gegen seinen Willen geschähe, nicht büßen muss.
