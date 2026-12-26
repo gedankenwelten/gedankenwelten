@@ -406,6 +406,10 @@ Ein anderer Gast bei Daniel Jung, der Hirnforscher Henning Beck, sagt fast dasse
 ### → [[Geistesblitz/Gert Scobel — Wohin mit den Buechern#Die Millionen, die es wirklich waren|Gert Scobel — Wohin mit den Büchern?]]
 Die Bücher mit dem abgeschnittenen Rücken, von denen Körner spricht, noch einmal vom Papier her: was mit den Originalen geschah, und was das für den Wert des Gedruckten heißt.
 
+### → [[Geistesblitz/NANO Talk — Wenn die KI bei sich selbst lernt#Es kommt darauf an, ob man das Original wegwirft|NANO Talk — Wenn die KI bei sich selbst lernt]]
+
+Die Community fragt Körner, ob sich die KI am eigenen Müll dumm trainiere, und er antwortet mit der Mühe der Datenpflege. Die Note zum NANO Talk erzählt, wie der Verfall im Versuch aussieht und warum viel davon abhängt, dass die menschlichen Texte erhalten bleiben.
+
 ---
 
 ## Weiterdenken

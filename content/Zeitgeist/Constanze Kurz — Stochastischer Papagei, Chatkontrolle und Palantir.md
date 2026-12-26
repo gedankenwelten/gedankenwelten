@@ -435,6 +435,10 @@ Neitzel und Iltisberger beschreiben ein Dilemma: Nüchterne Stimmen veröffentli
 
 Kurz ärgert sich über *AI Slop* in Fehlerberichten und Werbevideos. Nocun zeigt, was derselbe billige Nachschub in der Propaganda anrichtet.
 
+### → [[Geistesblitz/NANO Talk — Wenn die KI bei sich selbst lernt#Steine, die zu Kieseln werden|NANO Talk — Wenn die KI bei sich selbst lernt]]
+
+Was wird aus dem Papagei, wenn er nur noch Papageien hört? Der Informatiker Andreas Butz antwortet mit einem Bild von Steinen, die sich zu Kieseln abschleifen, und die Forschung dazu steht daneben.
+
 ---
 
 ## Weiterdenken

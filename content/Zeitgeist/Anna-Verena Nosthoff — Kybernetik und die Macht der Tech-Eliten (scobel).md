@@ -319,6 +319,9 @@ Wo das Datensubjekt an seine Grenze kam, setzen Gehirn-Computer-Schnittstellen a
 
 Wieners Prädiktor hat an der Börse Nachfahren. Auf einem Podium von 2014 zitiert das Kollektiv RYBN Wieners späte Warnung, das ökonomische Spiel folge Regeln, die niemand ganz versteht, und Wolfgang Coy zeigt, warum Vorhersage aus Vergangenem an der Überraschung scheitert.
 
+### → [[Geistesblitz/NANO Talk — Wenn die KI bei sich selbst lernt#Ein Maß ohne Bedeutung|NANO Talk — Wenn die KI bei sich selbst lernt]]
+
+Drei Monate später sitzt Nosthoff auf der phil.cologne und führt ihre Linie zu Claude Shannon, der bei der Messung von Information die Bedeutung ausließ. Diese Gleichgültigkeit erkennt sie in den Plattformen von heute wieder.
 
 ---
 

@@ -339,6 +339,10 @@ Nach dem Filterkaffee der Rasenmäher: Rosa will den Roboter nicht, den ihm alle
 
 Anderls Vater nahm Dinge auseinander, um sie zu verstehen. Köhler wirbt aus demselben Grund für Software, die ihre Schritte zeigt, und nennt das „gelebte Reibung“. Nur ist dieser Widerstand gemacht, der von Anderls Wirklichkeit nicht.
 
+### → [[Geistesblitz/NANO Talk — Wenn die KI bei sich selbst lernt#Erarbeiten ist Schmerz|NANO Talk — Wenn die KI bei sich selbst lernt]]
+
+Anderl schreibt selbst, um herauszufinden, was sie denkt. Der Medienwissenschaftler Martin Andree sagt es im NANO Talk schärfer: Etwas zu erarbeiten sei immer Schmerz, und eine These, die man sich so erkämpft habe, vertrete man auch.
+
 ---
 
 ## Weiterdenken

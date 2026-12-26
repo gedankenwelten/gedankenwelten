@@ -302,6 +302,10 @@ Bogner baut auf Wilholts Unterscheidung eine Soziologie: Skepsis ist der Motor d
 
 Friedman nennt den Zweifel fast gleichbedeutend mit der Neugier, die Moderatorin hält dagegen, dass man manches doch akzeptieren müsse. Wilholts Fehlschluss ist die Antwort, die auf dem Podium fehlte (so unsere Lesart).
 
+### → [[Geistesblitz/NANO Talk — Wenn die KI bei sich selbst lernt#Wissen, das seine Wurzel verliert|NANO Talk — Wenn die KI bei sich selbst lernt]]
+
+Wilholt trennt Quellen, aus denen Wissen entspringt, von solchen, die es nur weitergeben. Ein Sprachmodell, das an den Texten anderer Modelle lernt, ist Weitergabe ohne Ursprung. Die Anwendung auf die KI ist unsere.
+
 ---
 
 ## Weiterdenken

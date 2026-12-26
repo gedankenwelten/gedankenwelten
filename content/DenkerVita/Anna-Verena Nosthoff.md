@@ -61,6 +61,7 @@ tags: [denker-vita, philosophie, ethik, kybernetik, ki, technologie, überwachun
 - [Critique of AI – Centre for Social Critique, Humboldt-Universität zu Berlin](https://www.youtube.com/watch?v=PKR-gAdk6mM) — englischsprachige Podiumsrunde vom 16.02.2026 mit Matteo Pasquinelli, Roland Meyer und Rainer Mühlhoff
 - [[mosse lecture] – Anna-Verena Nosthoff & Felix Maschewski: Mars, Musk und Metaverse](https://www.youtube.com/watch?v=i8BRu1JVg5s) — Mosse Lecture vom 06.07.2023 über Plattformkapitalismus und das All, Gespräch mit Joseph Vogl
 - [„Moon first!“ – Weltraumkolonisierung und Technofaschismus](https://www.youtube.com/watch?v=TvD3F33Yor4) — Domberg-Akademie, mit Felix Maschewski, aufgenommen am 08.07.2026
+- [Modellkollaps: Wenn KI-Systeme sich selbst zerstören](https://www.youtube.com/watch?v=eSts1PruBIg) — NANO Talk (3sat) auf der phil.cologne, Juni 2026, 59 Minuten, mit Andreas Butz und Martin Andree → [[Geistesblitz/NANO Talk — Wenn die KI bei sich selbst lernt|Note]]
 - [Tech Bro Topia (1/6): Die Stimmung kippt](https://www.youtube.com/watch?v=ZqfxF8arrBk) — Deutschlandfunk-Podcast, Oktober 2026, sie als Gesprächspartnerin
 - [Schöner leben im Metaverse? Der philosophische Stammtisch | Sternstunde Philosophie](https://www.youtube.com/watch?v=mdL28hhFK-g) — SRF, 2022, mit Barbara Bleisch, Wolfram Eilenberger und Dominik Erhard
 
@@ -73,6 +74,7 @@ tags: [denker-vita, philosophie, ethik, kybernetik, ki, technologie, überwachun
 5. **Die Kybernetisierung erfasst auch die Kritik.** Weil es den Ort jenseits des Systems kaum noch gibt, wandert die Kritik nach innen, zu Figuren der Störung und Unterbrechung; das sei „nicht das Ende der Kritik“, sondern ergebe neue Formen. Zugleich könne der kybernetische Kapitalismus Kritik am System „in sich einspeisen“, und bei Musk sieht sie eine „autoritäre Instrumentalisierung“ kybernetischer Dispositive *(Beleg: [▶ 52:28](https://www.youtube.com/watch?v=cvZW3TD2jNE&t=3148) · [▶ 53:59](https://www.youtube.com/watch?v=cvZW3TD2jNE&t=3239) · [▶ 57:49](https://www.youtube.com/watch?v=cvZW3TD2jNE&t=3469); Verlagstext zu* Kybernetik und Kritik*: „Die Kybernetisierung erfasst auch die Kritik – die sich daher neu erfinden muss, um zu überleben“, [Suhrkamp](https://www.suhrkamp.de/buch/anna-verena-nosthoff-kybernetik-und-kritik-t-9783518300794))*.
 6. **Die Antwort muss kollektiv und politisch sein.** Digital Detox bleibt für sie eine kurze Unterbrechung Einzelner, die an den Plattformabhängigkeiten nichts ändert; die Plattformen müssten „in irgendeiner Form“ demokratisiert werden. Wer Plattformen nutzt oder nutzen muss, solle man dafür nicht dämonisieren *(Beleg: [▶ 1:04:40](https://www.youtube.com/watch?v=cvZW3TD2jNE&t=3880) · [▶ 1:05:25](https://www.youtube.com/watch?v=cvZW3TD2jNE&t=3925) · [▶ 1:06:56](https://www.youtube.com/watch?v=cvZW3TD2jNE&t=4016))*.
 7. **Technikdeterminismus ist ein Narrativ, kein Naturgesetz.** Die Rede der KI-Firmen, man steuere unvermeidlich auf eine Superintelligenz zu, nennt sie eine „unfassbare Überhöhung“; sie suggeriere, Technik komme wie eine Naturgewalt über die Gesellschaften. „Wenn wir dieses Narrativ übernehmen, haben wir schon verloren.“ Regulierung bleibe möglich, auch gegen den Lobbyismus von Big Tech *(Beleg: [▶ 1:11:28](https://www.youtube.com/watch?v=cvZW3TD2jNE&t=4288) · [▶ 1:12:13](https://www.youtube.com/watch?v=cvZW3TD2jNE&t=4333))*.
+8. **Nicht jedes Modell muss alles gelesen haben.** Den Drang, so viel Text wie irgend möglich zu verwerten, nennt sie eine „Ideologie … der Skalierbarkeit“. Damit gelangten auch Gewalt und Vorurteile in die Systeme. Sie plädiert dafür, demokratischer zu entscheiden, welche KI eine Gesellschaft will, etwa Modelle für einen bestimmten Zweck mit eigens gewählten Daten *(Beleg: [▶ 22:52](https://www.youtube.com/watch?v=eSts1PruBIg&t=1372) · [▶ 23:37](https://www.youtube.com/watch?v=eSts1PruBIg&t=1417) im NANO Talk)*.
 
 ## Politische / ideologische Einordnung
 
@@ -90,6 +92,7 @@ Wir ordnen sie der kritischen Gesellschaftstheorie zu: Sie arbeitete im Projekt 
 
 **Mit ihr als Sprecherin:**
 - [[Zeitgeist/Anna-Verena Nosthoff — Kybernetik und die Macht der Tech-Eliten (scobel)]] — scobel im Gespräch, März 2026
+- [[Geistesblitz/NANO Talk — Wenn die KI bei sich selbst lernt|NANO Talk — Wenn die KI bei sich selbst lernt]] — phil.cologne, Juni 2026: Shannon, die Bedeutung und die Skalierbarkeit
 
 **Am Rand:**
 - [[Panorama/Autoritaerer Internationalismus]] — als Stimme für die kybernetische Logik der Tech-Eliten

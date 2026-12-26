@@ -351,6 +351,10 @@ Acht Jahre vor Koné verlangt Winnie Byanyima einen Sprung, von der Landwirtscha
 
 Gimpel erzählt von einer Lizenz, die aus der Sorge entstand, die Koné ausspricht. NOODL gibt afrikanische Sprachdaten frei und verlangt von Nutzern aus reichen Ländern eine Gegenleistung. Im April 2026 war sie auf einen einzigen Datensatz angewandt.
 
+### → [[Geistesblitz/NANO Talk — Wenn die KI bei sich selbst lernt#Wer verschwindet zuerst?|NANO Talk — Wenn die KI bei sich selbst lernt]]
+
+Koné fragt, was aus einem Kontinent wird, dessen Sprachen in der KI kaum vorkommen. Die Nachbesprechung zum NANO Talk erzählt an der grönländischen Wikipedia, wie schlechte Maschinenübersetzungen zum Lehrstoff für die nächsten werden.
+
 ---
 
 ## Weiterdenken

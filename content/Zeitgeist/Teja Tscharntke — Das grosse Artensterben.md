@@ -475,6 +475,10 @@ Wenn in Frankreich ein Hof aufhört, nimmt das Land oft der Nachbar, und für ih
 
 Tscharntke misst, was Vögel und Fledermäuse am Kakao verdienen, Zinsstag, was geimpfte Hunde und Schafe den Menschen an Krankheit ersparen. Beide rechnen mit Tieren, die sonst in keiner Bilanz stehen.
 
+### → [[Geistesblitz/NANO Talk — Wenn die KI bei sich selbst lernt#Wer verschwindet zuerst?|NANO Talk — Wenn die KI bei sich selbst lernt]]
+
+Vor dem Aussterben steht der Schwund, sagt Tscharntke. Bei Sprachmodellen, die an ihren eigenen Texten lernen, geht ebenfalls das Seltene zuerst, und unter den Betroffenen sind kleine Sprachen. Die Brücke ist unsere.
+
 ---
 
 ## Weiterdenken

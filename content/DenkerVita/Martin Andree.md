@@ -58,6 +58,7 @@ Seine Messung auf Englisch und frei zugänglich: [Andree 2025](https://doi.org/1
 - [Big Tech muss weg? Digitalkonzerne in der Kritik](https://www.youtube.com/watch?v=a5_Ejg6JCY8) — Evangelische Akademie Frankfurt, Dezember 2026 (1:56 Std.). **Startpunkt**, weil hier jemand widerspricht: der Medienrechtler Georgios Gounalakis.
 - [Ist Google wirklich die neue „Stasi“?](https://www.youtube.com/watch?v=AnAltmAH6wE) — im Loop, Dezember 2026 (1:29 Std.), mit kritischen Nachfragen zum Monopolbegriff.
 - [Monopole, Erpressung, Machtmissbrauch](https://www.youtube.com/watch?v=mmB_55xFnVQ) — Frankfurter Römerberggespräche, April 2026 (47 Min.)
+- [Modellkollaps: Wenn KI-Systeme sich selbst zerstören](https://www.youtube.com/watch?v=eSts1PruBIg) — NANO Talk (3sat) auf der phil.cologne, Juni 2026 (59 Min.), mit Anna-Verena Nosthoff und Andreas Butz.
 - [Monopole zerstören unsere Demokratie](https://www.youtube.com/watch?v=fpSBIaRokTE) — Greenpeace, Juni 2026 (30 Min.). Grundlage unserer Note.
 - [Digitale Sicherheit neu denken](https://www.youtube.com/watch?v=k302KsDbcPc) — mit Maja Göpel, Dezember 2025 (1:05 Std.)
 - [Krieg der Medien – Willkommen in der Digitalokratie](https://www.youtube.com/watch?v=etZTCAhwCX8) — TEDxFribourg, November 2025
@@ -109,6 +110,7 @@ Eine Parteizugehörigkeit haben wir nicht gefunden. Aufgetreten ist er bei den S
 ## Gedankenwelten-Notes
 
 - [[Zeitgeist/Martin Andree - Monopole zerstoeren unsere Demokratie|Monopole zerstören unsere Demokratie]] — das Greenpeace-Gespräch vom Juni 2026 mit Faktencheck, Nachbesprechung und dem, was seither geschah
+- [[Geistesblitz/NANO Talk — Wenn die KI bei sich selbst lernt|NANO Talk — Wenn die KI bei sich selbst lernt]] — phil.cologne, Juni 2026: warum Wissen ohne Absender „seine Wurzeln“ verliert und Erarbeiten Schmerz ist
 
 ---
 

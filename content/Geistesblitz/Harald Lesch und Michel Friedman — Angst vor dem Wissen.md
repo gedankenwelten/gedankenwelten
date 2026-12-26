@@ -296,6 +296,10 @@ Eine Kneipentür, die zu war, damit drinnen jemand frei sein konnte. Sabrina Ber
 
 Friedmans Autorität gilt nur, solange sie sich korrigieren lässt. Fromms rationale Autorität beruht auf Kompetenz und will den Abstand zum anderen verringern, bis der ihr gleich wird. Zusammengelesen ergibt das eine Prüffrage (so unsere Lesart): Sagt jemand nur „ich kann irren“, oder macht er mich fähig, es zu merken?
 
+### → [[Geistesblitz/NANO Talk — Wenn die KI bei sich selbst lernt#Ein Maß ohne Bedeutung|NANO Talk — Wenn die KI bei sich selbst lernt]]
+
+Lesch unterscheidet Information, die von außen kommt, von Wissen, das im Menschen entsteht. Im NANO Talk geht die Philosophin Nosthoff zu Claude Shannon zurück, der Information messbar machte, indem er die Bedeutung wegließ.
+
 ---
 
 ## Weiterdenken

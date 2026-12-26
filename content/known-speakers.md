@@ -479,6 +479,9 @@ Humboldt aktualisiert diesen Index automatisch nach jeder Tiefenanalyse.
 ## Andreas Löschel
 **Status:** ✓ Vollanalyse → [[DenkerVita/Andreas Loeschel]]
 
+## Andreas Butz
+**Status:** ✓ Vollanalyse → [[DenkerVita/Andreas Butz]]
+
 ## Andreas Kemper
 **Status:** ✓ Vollanalyse → [[DenkerVita/Andreas Kemper]]
 

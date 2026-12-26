@@ -321,6 +321,10 @@ Hier lässt sich der zweite Zaun an einem einzigen Ort beobachten. Ein Wiki aus 
 
 Das Gegenbeispiel. AlphaFold lernte aus einer öffentlichen Proteindatenbank, die Forschende über Jahrzehnte gefüllt hatten, und gab 200 Millionen Strukturen frei zurück. Offenheit ohne Schwelle hat sich hier gelohnt. Das US-Zentrum dieser Datenbank bezahlen allerdings öffentliche Stellen ([RCSB PDB](https://www.rcsb.org/pages/about-us/index)), sie ist also ungefähr das, was Gimpel mit den Schienen meint. Ob man sich auf solche Rückgaben verlassen kann, beantwortet der Fall nicht.
 
+### → [[Geistesblitz/NANO Talk — Wenn die KI bei sich selbst lernt#Es kommt darauf an, ob man das Original wegwirft|NANO Talk — Wenn die KI bei sich selbst lernt]]
+
+Gimpel zeigt, wie die Orte austrocknen, an denen menschliches Wissen entsteht. Die Versuche zum Modellkollaps zeigen, dass die Maschinen genau dieses Wissen brauchen, um nicht zu verfallen.
+
 ---
 
 ## Weiterdenken

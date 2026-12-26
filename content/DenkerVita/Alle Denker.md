@@ -136,6 +136,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Susan Benesch|Susan Benesch]]** — Menschenrechtsjuristin und Gründerin des Dangerous Speech Project, erforscht, welche Rede Gewalt zwischen Gruppen anstiftet und wie man ihr ohne Zensur begegnet
 
+**[[DenkerVita/Andreas Butz|Andreas Butz]]** — Informatiker (*1967), Lehrstuhl für Mensch-Maschine-Interaktion an der LMU München, Vorsitzender des wissenschaftlichen Beirats des DFKI; will Technik, die sich dem Menschen anpasst, und warnt vor blindem Vertrauen in KI; Lehrbuch *Mensch-Maschine-Interaktion* (3. Auflage 2022)
+
 **[[DenkerVita/Cathy Buerger|Cathy Buerger]]** — Anthropologin, erforscht Gegenrede im Netz und wen sie erreicht; früher Forschungsdirektorin des Dangerous Speech Project, heute am Center for the Study of Organized Hate
 
 **[[DenkerVita/Klaus Brinkbäumer|Klaus Brinkbäumer]]** — Autor und Moderator, 2015–2018 Chefredakteur des SPIEGEL, mit Rieke Havertz im ZEIT-Podcast *OK, America?*; *Der amerikanische Albtraum. Faschismus made in USA* (2026); das Pendel der amerikanischen Demokratie schwingt vielleicht nicht mehr zurück

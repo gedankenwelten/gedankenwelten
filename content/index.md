@@ -84,15 +84,15 @@ Die Gedankenwelten (luc)
 >
 > Am Tschadsee waren die Kühe geimpft und die Kinder nicht. Ein Tierarzt rechnet vor, was es kostet, wenn Mediziner und Tierärzte getrennt arbeiten.
 
+> **26.12.** — [[Geistesblitz/NANO Talk — Wenn die KI bei sich selbst lernt|Modellkollaps: Wenn die KI bei sich selbst in die Lehre geht]]
+>
+> Man fragt nach einem Kirchturm und bekommt eine Liste bunter Hasen. Was mit Wissen geschieht, wenn Maschinen von Maschinen lernen, und warum es auf das Original ankommt.
+
 > **25.12.** — [[Geistesblitz/Elias Wald-Fuhrmann — Musik fuer den Weltfrieden|Elias Wald-Fuhrmann — Musik für den Weltfrieden?]]
 >
 > Musik bringt Menschen in denselben Takt. Wohin sie dann gehen, bestimmt sie nicht. Elias Wald-Fuhrmann prüft einen alten Traum, von Orpheus bis zum Puls im Konzertsaal.
 
-> **25.12.** — [[Geistesblitz/Gregory Stanton — Die zehn Stufen des Voelkermords|Gregory Stanton — Die zehn Stufen des Völkermords]]
->
-> Einteilen tut jeder Mensch. Gefährlich wird es, wenn wir vergessen, dass wir die Grenze selbst gezogen haben. Ein Modell, das den Weg zum Völkermord zeigen will, und was es nicht sehen kann.
-
-> → *24 weitere in* [[Geistesblitz]]
+> → *25 weitere in* [[Geistesblitz]]
 
 ### Panorama
 

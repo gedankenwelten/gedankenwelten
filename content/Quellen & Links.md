@@ -6,6 +6,18 @@ tags:
   - links
 ---
 
+## NANO Talk — Wenn die KI bei sich selbst lernt (2026)
+
+| | |
+|---|---|
+| **Video** | [Modellkollaps: Wenn KI-Systeme sich selbst zerstören](https://www.youtube.com/watch?v=eSts1PruBIg) (3sat, phil.cologne, 10.06.2026) |
+| **Modellkollaps** | [Shumailov u. a. 2024](https://doi.org/10.1038/s41586-024-07566-y) · [Gerstgrasser u. a. 2024](https://doi.org/10.48550/arxiv.2404.01413) · [Dohmatob u. a. 2024](https://doi.org/10.48550/arxiv.2410.04840) · [Schaeffer u. a. 2025](https://doi.org/10.48550/arxiv.2503.03150) |
+| **KI-Text im Netz** | [Dolezal u. a. 2026](https://doi.org/10.48550/arxiv.2604.26965) · [Graphite 2026](https://graphite.io/research/ai-now-writes-as-many-online-articles-as-humans-do) |
+| **Kleine Sprachen** | [MIT Technology Review, 25.09.2025](https://www.technologyreview.com/2025/09/25/1124005/ai-wikipedia-vulnerable-languages-doom-spiral/) |
+| **Notiz** | [[Geistesblitz/NANO Talk — Wenn die KI bei sich selbst lernt]] |
+| **DenkerVita** | [[DenkerVita/Andreas Butz]] · [[DenkerVita/Anna-Verena Nosthoff]] · [[DenkerVita/Martin Andree]] |
+| **Transkript** | `Gedankenwelten/Transkripte/NANO_Modellkollaps_eSts1PruBIg_Transkript.txt` (Sprecher: `NANO_Modellkollaps_eSts1PruBIg_Sprecher.txt`) |
+
 ## Leonardo da Vinci — Schüler der Erfahrung (2024)
 
 | | |
