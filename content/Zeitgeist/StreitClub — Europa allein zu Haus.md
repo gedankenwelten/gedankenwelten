@@ -28,7 +28,7 @@ aliases:
 </details>
 
 > [!abstract] Worum es geht
-> Vier Stimmen streiten über ein verlassenes Haus: Ist die Gefahr der abgereiste Bruder, der Aggressor vor der Tür — oder die eigene Unfähigkeit, sie zu schließen? Strack-Zimmermann hält die schleichende Erosion in den USA für bedrohlicher als Putins offene Aggression, weil sie subtil kommt und ein Vorbild zerstört. Serrao hält beides für zweitrangig gegenüber Europas eigener Schwäche. Friedman schiebt den Faktor Zeit dazwischen: Wer so tut, als könne Europa sich bald verteidigen, belügt die Bevölkerung. Gegen Ende kippt der Abend von der Sicherheitsfrage in eine unbequemere — ob das liberale Europa sich selbst noch glaubt, wenn jüdisches Leben ausgerechnet in seinen tolerantesten Städten am stärksten bedroht ist.
+> Vier Stimmen streiten über ein verlassenes Haus: Ist die Gefahr der abgereiste Bruder, der Aggressor vor der Tür — oder die eigene Unfähigkeit, sie zu schließen? Strack-Zimmermann hält die schleichende Erosion in den USA für bedrohlicher als Putins offene Aggression, weil sie subtil kommt und ein Vorbild zerstört. Serrao hält beides für zweitrangig gegenüber Europas eigener Schwäche. Friedman schiebt den Faktor Zeit dazwischen: Wer so tut, als könne Europa sich bald verteidigen, belügt die Bevölkerung. Gegen Ende kippt der Abend von der Sicherheitsfrage in eine unbequemere: woher die größte Gefahr für jüdisches Leben in Europa kommt. Serrao und Friedman antworten darauf verschieden.
 
 Quelle: [StreitClub #17 "Europa allein zu Haus" mit Marie-Agnes Strack-Zimmermann & Marc Felix Serrao](https://www.youtube.com/watch?v=he1g_SxnCkM)
 
@@ -99,11 +99,11 @@ Deitelhoff präzisiert: Die EU selbst nach ihrer demokratischen Qualität zu beu
 
 Friedman widerspricht vehement: In der *Zwischenzeit* leiden reale Menschen. Ausländer, Minderheiten, LGBTQ — deren Menschenrechte werden nicht nur nicht respektiert, sondern diese Menschen werden gejagt und verjagt. Die theoretische Stabilität der Demokratie helfe den Betroffenen nicht.
 
-### Antisemitismus und die Lebenslüge des liberalen Europa
+### Woher die Gefahr für jüdisches Leben kommt
 
-[▶ 65:37](https://www.youtube.com/watch?v=he1g_SxnCkM&t=3937) — Friedman macht einen scharfen Einschnitt: Jüdisches Leben sei gerade in den *vermeintlich toleranten* liberalen europäischen Gesellschaften am stärksten bedroht. In den meisten Berliner Stadtteilen riskiere man als erkennbarer Jude seine Gesundheit. In Paris und London ebenso.
+[▶ 65:37](https://www.youtube.com/watch?v=he1g_SxnCkM&t=3937) — Serrao hält dagegen: Streit und Konfrontation, wie in Polen und Ungarn, seien Demokratie bei der Arbeit. Und jüdisches Leben sei gerade in den *vermeintlich vielfältigen, toleranten* liberalen Gesellschaften Europas mit am stärksten bedroht. In den meisten Stadtteilen Berlins, wo er herkomme, riskiere seine Gesundheit, wer als Jude erkennbar ist, in Frankreich und Großbritannien ebenso.
 
-Serrao versucht, das als Argument gegen importierten Antisemitismus zu wenden. Friedman kontert: Die größte strukturelle Gefahr für das Judentum sei der rechtsextremistische Antisemitismus mit christlicher Tradition — nicht der islamistische, der als reales Problem hinzukomme, aber die Grundstruktur nicht ändere.
+Friedman antwortet, ausdrücklich ohne Serrao damit zu meinen: Wenn ihm als Juden jemand beibringen wolle, Neonazis schützten ihn vor Islamisten, werde er dieser Logik nie folgen. Die größte strukturelle Gefahr für das Judentum sei der rechtsextremistische Antisemitismus mit christlicher Tradition. Von linksextremen und islamistischen Kräften komme seit dem 7. Oktober eine weitere Gefahr hinzu, die Grundstruktur ändere das nicht.
 
 ### Völkerrecht — Anspruch ohne Durchsetzung
 
@@ -263,7 +263,7 @@ Merkel liefert die institutionelle Antwort auf dieselbe Frage: europäisches Rec
 
 ### → [[Zeitgeist/StreitClub — Extremismus und der Schutz der Demokratie|StreitClub #19 — Extremismus und der Schutz der Demokratie]]
 
-Die Fortsetzung der Reihe mit demselben Moderationsduo, zwei Jahre später und mit engerem Fokus: Statt um Europas Verlassenheit geht es dort um die eigenen Schutzvorrichtungen — Parteiverbot, Brandmauer, Entzauberung, geprüft am Abend nach der Wahl in Sachsen-Anhalt. Der Widerhall liegt in Friedmans Rede von der Lebenslüge des liberalen Europa: Matthias Quent sagt dort, die Doppelmoral des westlichen Liberalismus sei nicht mehr durchzuhalten. Beide Abende kommen von verschiedenen Seiten zum selben Verdacht.
+Die Fortsetzung der Reihe mit demselben Moderationsduo, fünf Monate später und mit engerem Fokus: Statt um Europas Verlassenheit geht es dort um die eigenen Schutzvorrichtungen — Parteiverbot, Brandmauer, Entzauberung, geprüft am Abend nach der Wahl in Sachsen-Anhalt. Der Widerhall liegt in Friedmans Vorwurf, folgenlose Worte über Menschenrechte seien „Blabla“: Matthias Quent sagt dort, die Doppelmoral des westlichen Liberalismus sei nicht mehr durchzuhalten. Beide Abende kommen von verschiedenen Seiten zum selben Verdacht.
 
 ### → [[Zeitgeist/Bartunek — Tillschneider vor der Synagoge in Halle|Bartunek — Tillschneider vor der Synagoge in Halle]]
 
@@ -276,3 +276,6 @@ Strack-Zimmermann ein zweites Mal, diesmal als Außenstimme in Zürich: Die Schw
 ### → [[Zeitgeist/Joschka Fischer — Europa und die Polykrise#Was er unterschätzt hat|Joschka Fischer — Europa und die Polykrise]]
 
 Die Föderation, über die hier gestritten wird, schlug Fischer als Außenminister im Jahr 2000 vor. Sechsundzwanzig Jahre später sagt er, unterschätzt habe er die Zeit, die es braucht.
+
+> [!note] Korrigiert am 26.12.2026
+> Dass jüdisches Leben gerade in den toleranten Gesellschaften Europas mit am stärksten bedroht sei, sagte an diesem Abend Marc Felix Serrao. Bei uns stand es als Satz von Michel Friedman, der ihm darauf widersprach. Geprüft am Wortlaut und an den Stimmen. Auch das Wort „Lebenslüge“ war unseres, und der StreitClub #19 folgte nach fünf Monaten, nicht nach zwei Jahren.
