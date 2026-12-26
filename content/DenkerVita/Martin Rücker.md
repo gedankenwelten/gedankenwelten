@@ -97,6 +97,10 @@ Semsrott baute mit FragDenStaat das Werkzeug, mit dem jeder Akten vom Staat verl
 
 Beide erklären Wissenschaft und halten viel von Belegen. Nguyen-Kim will mit der stärksten Evidenz gehen, die da ist. Rücker fragt, was man tut, wenn jahrzehntelang niemand welche geschaffen hat. So stellen wir die beiden gegenüber, sie selbst nennen einander nicht.
 
+### → [[DenkerVita/Sibylle Dahrendorf|Sibylle Dahrendorf]]
+
+Sie erzählt dieselbe Geschichte von innen, als Kranke und Regisseurin. Rücker kommt mit dem Notizbuch dazu. Den Vergleich ziehen wir, die beiden nennen einander nicht.
+
 ---
 
 ## Gedankenwelten-Notes

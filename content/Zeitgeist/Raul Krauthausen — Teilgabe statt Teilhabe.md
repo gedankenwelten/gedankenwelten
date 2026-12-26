@@ -383,6 +383,10 @@ Der Roma-Pädagoge János Orsós will seine Schule nicht allein auf das Gewissen
 
 Evelyn Fay erzählt, wie viele Menschen nötig waren, damit ihr Sohn als schwerbehindert anerkannt wurde. Er braucht ein Medikament und einen Staat, der ihn nicht zusätzlich behindert. Beide Modelle gelten hier zugleich.
 
+### → [[Zeitgeist/ARTE — Chronisch krank, chronisch ignoriert#Dreißig|ARTE — Chronisch krank, chronisch ignoriert]]
+
+Was Krauthausen die Freiheit gab, bekam Mila nicht. Ihre Familie fragte bei einem Pflegedienst, und die Mitarbeiterinnen lehnten ab, so junge Schwerkranke seien zu belastend. Also pflegen die Eltern.
+
 ---
 
 ## Weiterdenken

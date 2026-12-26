@@ -255,7 +255,7 @@ Dass Frauen im Gesundheitssystem schlechter versorgt werden, ließe sich mit den
 
 ### → [[Zeitgeist/ARTE — Chronisch krank, chronisch ignoriert#Wie eine Krankheit ihren Namen verlor|ARTE — Chronisch krank, chronisch ignoriert]]
 
-Sahebi sagt, Frauenkrankheiten würden oft als Hysterie abgetan. Der Film zeigt, wo das in dieser Geschichte geschah: 1955 in London, wo fast nur Frauen erkrankten, und dreißig Jahre später am Lake Tahoe.
+Semsrott sagt, Krankheiten von Frauen würden seit Freuds Hysterie oft ins Seelische geschoben. Der Film zeigt, wo das in dieser Geschichte geschah: 1955 in London, wo fast nur Frauen erkrankten, und dreißig Jahre später am Lake Tahoe.
 
 ## Weiterdenken
 

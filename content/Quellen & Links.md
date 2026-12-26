@@ -31,6 +31,18 @@ tags:
 | **DenkerVita** | [[DenkerVita/Frank Rexroth]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Rexroth_Pest_1348_Whisper_Transkript.txt` (Lücken nach `Rexroth_Pest_1348_Transkript.txt`) |
 
+## ARTE — Chronisch krank, chronisch ignoriert (2024)
+
+| | |
+|---|---|
+| **Film** | [Chronisch krank, chronisch ignoriert](https://www.youtube.com/watch?v=YnnDSHPaAsY) (ARTE, Regie Sibylle Dahrendorf und Daniela Schmidt-Langels, 92 Min.) · [Mediathek](https://www.arte.tv/de/videos/108997-000-A/chronisch-krank-chronisch-ignoriert/) bis 11.03.2027 |
+| **Buch** | Hillary Johnson: [*Osler's Web*](https://www.genialokal.de/Suche/?q=hillary+johnson+osler's+web) (1996) |
+| **Zu Maeve Boothby O'Neill** | [Bericht der Untersuchungsrichterin](https://www.judiciary.uk/prevention-of-future-death-reports/maeve-boothby-oneill-prevention-of-future-deaths-report/) (2024) |
+| **Forschungsgeld** | [Gillum u. a. 2011](https://doi.org/10.1371/journal.pone.0016837) · [Mirin u. a. 2020](https://doi.org/10.3233/WOR-203173) · [Best 2012](https://doi.org/10.1177/0003122412458509) |
+| **Notiz** | [[Zeitgeist/ARTE — Chronisch krank, chronisch ignoriert]] |
+| **DenkerVita** | [[DenkerVita/Sibylle Dahrendorf]] · [[DenkerVita/Michael Stingl]] · [[DenkerVita/Amy Proal]] · [[DenkerVita/Hillary Johnson]] |
+| **Transkript** | `Gedankenwelten/Transkripte/ARTE_ChronischKrank_Transkript.txt` |
+
 ## Existieren oder leben — Long Covid und ME/CFS (2026)
 
 | | |

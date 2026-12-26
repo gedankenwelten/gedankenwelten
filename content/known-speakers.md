@@ -2429,3 +2429,15 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Martin Rücker
 **Status:** ✓ Vollanalyse → [[DenkerVita/Martin Rücker]]
+
+## Sibylle Dahrendorf
+**Status:** ✓ Vollanalyse → [[DenkerVita/Sibylle Dahrendorf]]
+
+## Michael Stingl
+**Status:** ✓ Vollanalyse → [[DenkerVita/Michael Stingl]]
+
+## Amy Proal
+**Status:** ✓ Vollanalyse → [[DenkerVita/Amy Proal]]
+
+## Hillary Johnson
+**Status:** ✓ Vollanalyse → [[DenkerVita/Hillary Johnson]]

@@ -24,6 +24,10 @@ Die Gedankenwelten (luc)
 
 ### Zeitgeist
 
+> **26.12.** — [[Zeitgeist/ARTE — Chronisch krank, chronisch ignoriert|ARTE — Chronisch krank, chronisch ignoriert: Wie eine Krankheit aus dem Blick geriet]]
+>
+> Eine Regisseurin, die nicht mehr stehen kann, macht im Liegen einen Film über Menschen wie sie. Er fragt, wie die Medizin eine Krankheit jahrzehntelang übersehen konnte.
+
 > **26.12.** — [[Zeitgeist/Leopoldina — Was nach der Infektion bleibt|Leopoldina — Was nach der Infektion bleibt]]
 >
 > Wer eine Infektion überstanden hatte, galt lange als gesund. Drei Forschende erklären, warum das nicht stimmt, was sie über Long Covid wissen und was sie nur empfehlen können.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Was der Westen ist, lässt sich nicht sagen, meint der Historiker Sebastian Conrad. Fragen lässt sich, was Menschen tun, wenn sie „Westen“ sagen: einladen, abgrenzen oder ablenken.
 
-> **25.12.** — [[Zeitgeist/Petersdorff und Seydack — Wie wir unsere Leichtigkeit retten|Dirk von Petersdorff & Niclas Seydack — Wie wir unsere Leichtigkeit retten]]
->
-> Der eine lief mit Luft in den Sohlen durch die Achtziger, der andere kam mit elf aus der Schule und sah zwei Türme fallen. Ein Abend über ein Gefühl, das der eine erinnert und der andere sucht.
-
-> → *76 weitere in* [[Zeitgeist]]
+> → *77 weitere in* [[Zeitgeist]]
 
 ### Geistesblitz
 

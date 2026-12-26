@@ -292,6 +292,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## D
 
+**[[DenkerVita/Sibylle Dahrendorf|Sibylle Dahrendorf]]** — Dokumentarfilm, begleitete Schlingensief nach Burkina Faso und machte später aus ihrer eigenen Krankheit einen Film über ME/CFS und Long Covid
+
 **[[DenkerVita/Robin Dunbar|Robin Dunbar]]** — Anthropologe und Evolutionspsychologe (*1947), emeritierter Professor in Oxford; das soziale Gehirn, die umstrittene Zahl 150, Klatsch als Fellpflege mit Worten
 
 
@@ -593,6 +595,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 ## J
 
 **[[DenkerVita/Nandini Jammi|Nandini Jammi]]** — Marketingfachfrau und Aktivistin (USA), Mitgründerin von Sleeping Giants und Check My Ads (bis 2025); wer online wirbt, soll wissen, wen er damit bezahlt
+
+**[[DenkerVita/Hillary Johnson|Hillary Johnson]]** — Journalismus, schrieb mit „Osler's Web“ die Chronik von ME/CFS und des Versagens der US-Behörden, wie sie es sieht
 
 **[[DenkerVita/Hans Jaeger|Hans Jäger]]** — Internist und HIV-Arzt der ersten Stunde, baute ab 1984 die Immunschwäche-Ambulanz in München-Schwabing auf; Begleitung statt Angst
 
@@ -1020,6 +1024,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## P
 
+**[[DenkerVita/Amy Proal|Amy Proal]]** — Mikrobiologie, sucht mit der Stiftung PolyBio nach Viren, die nach einer Infektion im Gewebe bleiben
+
 **[[DenkerVita/Bernhard Poerksen|Bernhard Pörksen]]** — Medienwissenschaftler (*1969 in Freiburg im Breisgau), Professor in Tübingen; Filterclash statt Filterblase, redaktionelle Gesellschaft, Zuhören mit Ich-Ohr und Du-Ohr; *Die große Gereiztheit* (2018), *Zuhören* (2025)
 
 **[[DenkerVita/Zack Polanski|Zack Polanski]]** — Vorsitzender der Grünen in England und Wales (* 1982), früher Schauspieler; verbindet Klima und Ungleichheit zum „Öko-Populismus“
@@ -1153,6 +1159,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/William Ruto|William Ruto]]** — Präsident Kenias seit 2022, promovierter Pflanzenökologe; wirbt für mehr Handel statt Hilfe und billigeres Kapital für Afrika, in seiner Amtszeit starben Dutzende Protestierende
 
 ## S
+
+**[[DenkerVita/Michael Stingl|Michael Stingl]]** — Neurologie, behandelt in Wien Menschen mit ME/CFS und Long Covid und fordert Anlaufstellen, die ihn entlasten
 
 **[[DenkerVita/Norbert Suttorp|Norbert Suttorp]]** — Infektiologe und Lungenarzt (*1953, Charité), Mitgründer des Lungenentzündungs-Netzwerks CAPNETZ; erforscht, warum die Abwehr bei Infektionen selbst Schaden anrichtet und was danach im Körper bleibt
 

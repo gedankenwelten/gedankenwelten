@@ -352,3 +352,6 @@ Neben den gesäten Zweifel tritt die zweite Antwort der Industrie aus demselben 
 
 Bogner nennt Exxon und *Merchants of Doubt* und zieht dieselbe Grenze wie die Doku: Lobbying, das Zweifel sät, ist belegt und alltäglich, aber noch keine Verschwörung, und wer der Forschung ihre Nähe zur Wirtschaft vorhält, hat oft Gründe.
 
+### → [[Zeitgeist/ARTE — Chronisch krank, chronisch ignoriert#Ohne Geld kein Wissen, ohne Wissen kein Geld|ARTE — Chronisch krank, chronisch ignoriert]]
+
+Ein verwaistes Feld aus der Nähe. Pharmafirmen warten bei ME/CFS auf klarere Daten, für klarere Daten fehlt das Geld. Niemand muss dafür etwas vertuschen. Die Brücke schlagen wir.

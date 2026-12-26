@@ -343,6 +343,10 @@ Friedman sagt, er brauche in einer Demokratie keinen geschützten Raum, er brauc
 
 Wieder eine Krankheit ohne Heilung und Kranke, die sich nicht ernst genommen fühlen. Was Jägers kleines Untersuchungszimmer gab, vermissen viele mit ME/CFS bis heute, so unsere Einordnung.
 
+### → [[Zeitgeist/ARTE — Chronisch krank, chronisch ignoriert#Dreißig|ARTE — Chronisch krank, chronisch ignoriert]]
+
+Noch ein Arzt, der fast allein dasteht. Der Wiener Neurologe Michael Stingl behandelt Menschen mit ME/CFS und sagt, polemisch, die Versorgung in Österreich sei er. Ein Medikament hat auch er nicht. Warum für die eine Krankheit irgendwann viel Geld da war und für die andere kaum, steht dort in der Nachbesprechung.
+
 ---
 
 ## Weiterdenken
