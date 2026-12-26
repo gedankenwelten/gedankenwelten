@@ -304,6 +304,10 @@ Auch der Agrarökologe Tscharntke rechnet mit Tieren, die in keiner Bilanz stehe
 
 Zinsstag will eine Seuche finden, bevor sie beim Menschen ankommt. Die andere Note zu diesem Tag handelt vom Ende der Kurve: von Menschen, die krank geblieben sind, und von einer geschätzten Rechnung, die Jahr für Jahr weiterläuft.
 
+### → [[Zeitgeist/Leopoldina — Was nach der Infektion bleibt#Ein Land, das seine Kranken nicht zählen kann|Leopoldina — Was nach der Infektion bleibt]]
+
+In Brabant war vieles bekannt, nur wussten es die nicht, die danach suchten. Bei Long Covid beschreibt die Ökonomin Regina Riphahn eine ähnliche Lage: Deutschland hat viele Stellen mit Forschungsdaten, und zusammenführen lassen sie sich nicht. Die Parallele ziehen wir.
+
 ---
 
 ## Weiterdenken

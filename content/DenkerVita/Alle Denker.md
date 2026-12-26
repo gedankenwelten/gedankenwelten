@@ -1068,6 +1068,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## R
 
+**[[DenkerVita/Regina Riphahn|Regina Riphahn]]** — Ökonomin (*1965, Universität Erlangen-Nürnberg), Vizepräsidentin der Leopoldina; rechnet nach, was Minijobs und Sozialleistungen bewirken, und streitet für besseren Zugang zu Forschungsdaten
+
 **[[DenkerVita/Frank Rexroth|Frank Rexroth]]** — Mittelalterhistoriker (Universität Göttingen), erforscht, wie Londons Obrigkeit sich ihre Außenseiter ausmalte und wie in den Schulen des 12. Jahrhunderts wissenschaftliches Denken entstand; Hörvortrag über die Große Pest 1348
 
 **[[DenkerVita/Martin Rücker|Martin Rücker]]** — Investigativjournalist, früher Chef von foodwatch Deutschland; recherchiert seit 2022 zu Long Covid und ME/CFS (*Anna und das Biest*)
@@ -1151,6 +1153,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/William Ruto|William Ruto]]** — Präsident Kenias seit 2022, promovierter Pflanzenökologe; wirbt für mehr Handel statt Hilfe und billigeres Kapital für Afrika, in seiner Amtszeit starben Dutzende Protestierende
 
 ## S
+
+**[[DenkerVita/Norbert Suttorp|Norbert Suttorp]]** — Infektiologe und Lungenarzt (*1953, Charité), Mitgründer des Lungenentzündungs-Netzwerks CAPNETZ; erforscht, warum die Abwehr bei Infektionen selbst Schaden anrichtet und was danach im Körper bleibt
 
 **[[DenkerVita/Carmen Scheibenbogen|Carmen Scheibenbogen]]** — Immunologin, Charité-Professorin, die seit 2007 zu ME/CFS arbeitet und mit der Nationalen Klinischen Studiengruppe nach Medikamenten sucht
 

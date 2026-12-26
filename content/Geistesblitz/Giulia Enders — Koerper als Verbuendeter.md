@@ -359,6 +359,10 @@ Enders erzählt die Hypothese, Menschen mit ADHS seien in schlafenden Gruppen di
 
 Beim selben Gastgeber sucht Rosa die Kraft im Dazwischen, zwischen uns und der Welt, und seine Beispiele spielen dort, wo Enders sie verlieren sieht: zwischen den Menschen. Sie kam in Japan nach zehn Stunden unerschöpft nach Hause und erklärt es mit weniger Reibung; bei ihm ermüdet die Glätte, in der niemand mehr etwas entscheiden darf.
 
+### → [[Zeitgeist/Leopoldina — Was nach der Infektion bleibt#Behandeln, bevor man versteht|Leopoldina — Was nach der Infektion bleibt]]
+
+Dass Enders am Nachmittag noch einmal ins Zimmer ging, steht vermutlich in keiner Abrechnung. Der Infektiologe Norbert Suttorp bittet vor der Bundespressekonferenz um diese Zeit, für Kranke mit Long Covid: Werde gespart, falle die sprechende Medizin als Erste weg.
+
 ---
 
 ## Weiterdenken

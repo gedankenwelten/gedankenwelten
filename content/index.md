@@ -24,6 +24,10 @@ Die Gedankenwelten (luc)
 
 ### Zeitgeist
 
+> **26.12.** — [[Zeitgeist/Leopoldina — Was nach der Infektion bleibt|Leopoldina — Was nach der Infektion bleibt]]
+>
+> Wer eine Infektion überstanden hatte, galt lange als gesund. Drei Forschende erklären, warum das nicht stimmt, was sie über Long Covid wissen und was sie nur empfehlen können.
+
 > **26.12.** — [[Zeitgeist/Lindemann, Fay, Scheibenbogen — Existieren oder leben|Annette Lindemann, Evelyn Fay und Carmen Scheibenbogen — Existieren oder leben: Long Covid und ME/CFS]]
 >
 > Sie liegen im Dunkeln, manche seit Jahren, und müssen beweisen, dass sie krank sind. Zwei Mütter, eine Ärztin und ein Journalist über das, was von der Pandemie geblieben ist.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Der eine lief mit Luft in den Sohlen durch die Achtziger, der andere kam mit elf aus der Schule und sah zwei Türme fallen. Ein Abend über ein Gefühl, das der eine erinnert und der andere sucht.
 
-> **25.12.** — [[Zeitgeist/Susanne Baer und Robert Misik — Rote Linien|Susanne Baer und Robert Misik — Rote Linien]]
->
-> Ein Verfassungsgericht hat keine Polizei und keinen Geldbeutel. Es lebt davon, dass man ihm folgt. Susanne Baer saß zwölf Jahre darin und nennt es einen Sicherheitsgurt.
-
-> → *75 weitere in* [[Zeitgeist]]
+> → *76 weitere in* [[Zeitgeist]]
 
 ### Geistesblitz
 
@@ -76,6 +76,10 @@ Die Gedankenwelten (luc)
 >
 > Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
 
+> **26.12.** — [[Panorama/Wie handelt eine Demokratie|Wie handelt eine Demokratie?]]
+>
+> Vom Willen zur Tat: Woran bleibt eine Demokratie hängen, wer berät und wer entscheidet, muss sie langsam sein, was kostet ein gebrochenes Versprechen, wer bewacht die Handelnden, und mit wem fängt sie nach einer Diktatur neu an? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
+
 > **26.12.** — [[Panorama/Wer bestimmt wie erinnert wird|Wer bestimmt, wie erinnert wird?]]
 >
 > Eine Gemeinde, ein Amt, eine Regierung, ein geteiltes Land: Fünf offene Fragen danach, wem ein Gedenken gehört, was Macht an der Erinnerung ändern kann, ob Erinnerung schützt, wessen Tote erinnert werden und ob die Wahrheit versöhnt.
@@ -87,10 +91,6 @@ Die Gedankenwelten (luc)
 > **26.12.** — [[Panorama/Was schuldet der Staat den Armen|Was schuldet der Staat den Armen?]]
 >
 > Wann ist jemand arm, wie viel braucht ein Mensch, hilft Arbeit heraus, wohin fließt das Geld, und warum holen so viele es nicht ab? Fünf offene Fragen an den Sozialstaat.
-
-> **26.12.** — [[Panorama/Forschung|Forschung]]
->
-> Wofür ist das Labor verantwortlich, wer bezahlt es, wie weit darf man ihm glauben, und was ändert die Maschine daran? Fünf offene Fragen an die Forschung und die Stimmen, die sich an ihnen reiben.
 
 > → *31 weitere in* [[Panorama]]
 

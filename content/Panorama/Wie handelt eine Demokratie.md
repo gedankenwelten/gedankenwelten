@@ -2,7 +2,7 @@
 title: "Wie handelt eine Demokratie?"
 date: 2026-09-27
 erstellt: 2026-09-27
-aktualisiert: 2026-12-25
+aktualisiert: 2026-12-26
 description: "Vom Willen zur Tat: Woran bleibt eine Demokratie hängen, wer berät und wer entscheidet, muss sie langsam sein, was kostet ein gebrochenes Versprechen, wer bewacht die Handelnden, und mit wem fängt sie nach einer Diktatur neu an? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben."
 panorama-art: wachsend
 tags:
@@ -51,6 +51,8 @@ Besser belegt ist, was Konsens mit den Verlierern macht. In Mehrheitsdemokratien
 
 > *Korrigiert am 24.12.2026: Hier stand, die Wähler seien zu „kleineren und radikaleren“ Parteien abgewandert. Gemessen wurde der Wechsel zu Parteien außerhalb der großen, darunter viele grüne.*
 
+Eine Reform kann auch stecken bleiben, ohne dass jemand sie verhindert. Der Bundestag beauftragte den Gemeinsamen Bundesausschuss, die Versorgung von Long-Covid-Kranken zu regeln ([§ 92 SGB V](https://www.gesetze-im-internet.de/sgb_5/__92.html), Absatz 6c). Die Richtlinie gilt seit Mai 2024. Umgesetzt ist sie laut Leopoldina *„nur ansatzweise“* ([Stellungnahme 2026](https://doi.org/10.26164/leopoldina_03_01433), S. 18). Schwerstkranke zu Hause aufzusuchen ist darin Sache der Hausärzte, und viele von ihnen haben keinen. Die Palliativteams halten sich mit guten Gründen für die falsche Adresse ([DGP 2026](https://www.dgpalliativmedizin.de/phocadownload/260223%20DGP-Stellungnahme%20ME_CFS.pdf)). So kann jede Stelle für ihren Teil recht haben, und zu den Schwerstkranken kommt trotzdem oft niemand. Das ist unsere Deutung.
+
 **Die Stimmen**
 
 - **[[Ardalan Ibrahim — Die Partei fuer Losdemokratie#Die Pyramide im Kreis|Ardalan Ibrahim]]:** Nach der Wahl ist vor der Wahl, im Dauerwahlkampf wird jede Sachfrage zur Machtfrage, und jeder Bürokratieabbau hat mehr Bürokratie erzeugt.
@@ -61,6 +63,7 @@ Besser belegt ist, was Konsens mit den Verlierern macht. In Mehrheitsdemokratien
 - **[[Chantal Mouffe — Das Politische und die Politik#6. Warum Konsens-Demokratien Populismus erzeugen|Chantal Mouffe]]:** Rücken die Volksparteien zur Mitte, verschwindet der Streit aus den Institutionen und entlädt sich anderswo.
 - **[[Norio — GICON Hoehenwindturm revolutioniert Windkraft#SPRIND Der institutionelle Ermöglicher — und was er über Bürokratie sagt|Norio]]:** Bei der Agentur für Sprunginnovationen reichen fünfzehn Fragen statt hundert Seiten; die Langsamkeit ist gemacht und lässt sich ändern.
 - **[[MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus#Der Drehtür-Effekt Von E.ON ins Ministerium|MONITOR]]:** Was ein Konzern vorschlägt, steht „eins zu eins im Gesetz“, und die Ministerin kommt aus diesem Konzern.
+- **[[Zeitgeist/Leopoldina — Was nach der Infektion bleibt#„Wer hat den Hebel?“|Carmen Scheibenbogen]]:** Gefragt, wer die bessere Versorgung bei Long Covid durchsetzen könne, antwortet sie, der Appell richte sich an das gesamte Gesundheitssystem; vorschreiben könne man es nicht, nur mit Fortbildung und besserer Bezahlung erleichtern.
 
 <details><summary>Weitere Stimmen (12)</summary>
 
@@ -397,6 +400,7 @@ Die umgekehrte Lage kennt Serbien seit Oktober 2026: Die Neuen bringen gar kein 
 
 | Datum | Note | Vertieft |
 |---|---|---|
+| 26.12.2026 | [[Zeitgeist/Leopoldina — Was nach der Infektion bleibt#Wo der Hebel liegt\|Leopoldina — Was nach der Infektion bleibt]] | Warum bleibt die Sachfrage stecken? Stecken bleiben ohne Veto: die Long-Covid-Richtlinie, das Sozialgesetzbuch und die Palliativteams · neu Carmen Scheibenbogen als Stimme |
 | 25.12.2026 | [[Geistesblitz/Lesch, Teichmann, Herrmann, Traidl-Hoffmann — Wie man Hitzetote zaehlt#Kann man die zählen, die nicht gestorben sind?\|Hitzetote: Wie man zählt, was auf keinem Totenschein steht]] | Gründlich oder schnell? Ein Fall, in dem eine Katastrophe zu Vorsorge führte (Frankreich 2003 und 2006) |
 | 25.12.2026 | [[Denker/Stefan Kuehl — Wie aus Nationalsozialisten Demokraten wurden#Wie schnell lernt ein Volk um?\|Stefan Kühl — Wie aus Nationalsozialisten Demokraten wurden]] | Mit wem fängt eine Demokratie neu an? Wie schnell umgelernt wurde (OMGUS 1946–48, Weil 1993) · Kühl als Stimme |
 | 25.12.2026 | [[Zeitgeist/Corbyn, Polanski, Blakeley, Varoufakis — Der Tag nach dem Sieg#Warum reicht beliebte Politik nicht?\|Corbyn, Polanski, Blakeley, Varoufakis — Der Tag nach dem Sieg]] | Was kostet ein Versprechen: beliebte Vorschläge, denen niemand glaubt (Labour Together 2019, Opinium 2019, YouGov und Ipsos 2026); Stimme Blakeley |

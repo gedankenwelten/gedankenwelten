@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*491 Notes — automatisch generiert · nach Thema sortiert*
+*492 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -554,6 +554,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Gilda con Arne 27 — Die alte Tante SPD will zurück zu Opa Schröder|Gilda con Arne #27 — Die alte Tante SPD will zurück zu Opa Schröder]] — Nach den Wahlschlappen sucht die SPD ihr Heil bei Schröder. Gilda Sahebi und Arne Semsrott über diese Sehnsucht, eine Honorarkürzung für Psychotherapie und eine Bundestagsrede von Merz.
 - [[Zeitgeist/Heinz Bude — Boomer-Soziologie|Heinz Bude — Brauchen wir eine Boomer-Soziologie?]] — Die Boomer wuchsen im Nachbeben des Weltkriegs auf, bei Eltern, die beschwiegen, was man voneinander wusste. Heinz Bude, selbst Boomer, über die Erfahrungen und Zäsuren seiner Generation.
 - [[Zeitgeist/Karl-Otto Zentel und Anica Heinlein — Nothilfe und Gaza|Karl-Otto Zentel und Anica Heinlein — Nothilfe und Gaza]] — Vor der Grenze liegen Zelte, dahinter stehen Menschen im Schlamm. Zwei von CARE erzählen, was sie in Gaza und im Westjordanland gesehen haben und was Hilfe kann, wenn man sie nicht hineinlässt.
+- [[Zeitgeist/Leopoldina — Was nach der Infektion bleibt|Leopoldina — Was nach der Infektion bleibt]] — Wer eine Infektion überstanden hatte, galt lange als gesund. Drei Forschende erklären, warum das nicht stimmt, was sie über Long Covid wissen und was sie nur empfehlen können.
 - [[Zeitgeist/Mark Benecke — Umwelt-Messungen Sommer 2026|Mark Benecke — Die neuen Umwelt-Messungen für Sommer 2026]] — Auf einem Berliner Friedhof fand Mark Benecke nur noch einen einzigen Käfer. Er zeigt, dass die Erwärmung seit 1975 vorausberechnet war – und was geschieht, wenn Messdaten unbequem werden.
 - [[Zeitgeist/Mark Benecke — Zu Besuch in der Drogenhilfe Halle|Mark Benecke — Zu Besuch in der Drogenhilfe Halle]] — Spritzentausch eins zu eins, ein Streetworker für eine ganze Großstadt: wie Schadensminderung aussieht, wenn das Geld jedes Jahr neu erkämpft werden muss.
 - [[Zeitgeist/Michael Roth — Verharmlosen Linke Islamismus|Michael Roth — Verharmlosen Linke Islamismus?]] — Ein schwuler Christ und Sozialdemokrat fragt seine eigene Familie, warum sie beim Islamismus leiser wird. Seine Antwort: ein alter Denkfehler in neuem Gewand. Was davon trägt, und wo er selbst vereinfacht.

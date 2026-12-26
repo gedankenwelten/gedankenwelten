@@ -112,6 +112,7 @@ Prainsack selbst bestreitet, dass Solidarität ein linker Begriff sei: Empirisch
 - [[DenkerVita/Timo Sedelmeier|Timo Sedelmeier]] — Sein „finanzieller Striptease“ an der Tafel ist ein Fall von Prainsacks Demütigung außerhalb des Staates (so unsere Lesart); er setzt der Gabe das Recht „ohne Ansehen der Person“ entgegen.
 - [[DenkerVita/Kimberley Brownlee|Kimberley Brownlee]] — Die Philosophin hält für einforderbar, was Prainsack nur erbitten würde: dass es den anderen nicht gleichgültig ist, ob einer dazugehört. Beide sagen, dass Menschen auch beitragen wollen (unsere Gegenüberstellung).
 - [[DenkerVita/Lea Gimpel|Lea Gimpel]] — Gimpel wendet Ostroms Regeln auf Daten an; Prainsack schrieb 2019, dass sich solche Regeln nicht einfach übertragen lassen. Einig sind sie darin, dass zurückfließen soll, was Konzerne am Gemeinsamen verdienen (unsere Gegenüberstellung).
+- [[DenkerVita/Regina Riphahn|Regina Riphahn]] — Sie rechnete 2001 nach, was Prainsack an Behörden beobachtet: Mehr als die Hälfte der berechtigten Haushalte holte die Sozialhilfe nicht ab, auch aus Scham.
 
 ## Gedankenwelten-Notes
 

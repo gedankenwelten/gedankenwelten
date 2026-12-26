@@ -315,6 +315,14 @@ Die Öffentlichkeit sieht den Rand, an dem gerechnet und berichtigt wird, und h�
 
 Auch bei Long Covid stehen zwei Zahlen gegeneinander: rund 600.000 Diagnosen in den Praxen, rund 1,4 Millionen im Modell. Wieder zählt die eine, was aufgeschrieben wurde, und die andere schätzt, was fehlt.
 
+### → [[Zeitgeist/Leopoldina — Was nach der Infektion bleibt#Ein Land, das seine Kranken nicht zählen kann|Leopoldina — Was nach der Infektion bleibt]]
+
+Den Weg von British Columbia, Fall für Fall, will die Ökonomin Regina Riphahn für Long Covid mit einem nationalen Register gehen, so lesen wir sie. Mit Angaben zu Bildung und Familie sähe man auch dort, wen es härter trifft.
+
+### → [[Zeitgeist/ARTE — Chronisch krank, chronisch ignoriert#Nach der Impfung|ARTE — Chronisch krank, chronisch ignoriert]]
+
+Die Frage nach dem einzelnen Fall, hier an einer Lebenden. Judith Schoßböck wurde nach der Covid-Impfung schwer krank und beantragte Entschädigung. Ob die Impfung der Auslöser war, kann bei ihr niemand sicher sagen, so wenig wie bei einem einzelnen Hitzetoten. Eine Behörde muss trotzdem entscheiden.
+
 ---
 
 ## Weiterdenken

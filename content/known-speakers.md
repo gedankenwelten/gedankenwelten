@@ -3,6 +3,12 @@ title: Known Speakers — DenkerVita Index
 tags: [meta]
 ---
 
+## Regina Riphahn
+**Status:** ✓ Vollanalyse → [[DenkerVita/Regina Riphahn]]
+
+## Norbert Suttorp
+**Status:** ✓ Vollanalyse → [[DenkerVita/Norbert Suttorp]]
+
 ## Frank Rexroth
 **Status:** ✓ Vollanalyse → [[DenkerVita/Frank Rexroth]]
 

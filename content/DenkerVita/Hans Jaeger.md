@@ -82,6 +82,9 @@ Jäger beschreibt die AIDS-Politik der Achtziger als Streit zweier Positionen: P
 
 ## Verbindungen zu anderen Denkern
 
+- [[DenkerVita/Norbert Suttorp|Norbert Suttorp]] — Vierzig Jahre nach Jägers kleinem Zimmer in Schwabing sagt der Berliner Infektiologe über Long Covid, was es ohne Heilmittel brauche, sei *„sprechende Medizin“*, und beim Sparen falle sie zuerst weg (unsere Verbindung).
+- [[DenkerVita/Michael Stingl|Michael Stingl]] — Der Wiener Neurologe behandelt Menschen mit ME/CFS, für die es noch kein Medikament gibt, wie Jäger in den Achtzigern seine Aids-Patienten (unsere Verbindung).
+
 ---
 
 ## Gedankenwelten-Notes

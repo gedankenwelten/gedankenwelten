@@ -343,6 +343,14 @@ Krauthausen kennt beide Blicke auf eine Behinderung: Der eine will den Körper r
 
 Weils berühmter Satz über die Aufmerksamkeit steht in einem Brief an den Dichter Joë Bousquet. Er war seit dem Ersten Weltkrieg gelähmt und hatte sein Schlafzimmer [seit 1925 nicht mehr verlassen](https://de.wikipedia.org/wiki/Jo%C3%AB_Bousquet). Sie schrieb ihn also an einen, den man leicht hätte vergessen können.
 
+### → [[Zeitgeist/Leopoldina — Was nach der Infektion bleibt#Flächenbrand und Lagerfeuer|Leopoldina — Was nach der Infektion bleibt]]
+
+In Frankfurt sagt Scheibenbogen, wer nach einer Impfung krank wurde, müsse genauso untersucht und versorgt werden wie alle anderen. Im Oktober fragt sie in Berlin ein Journalist, warum der Bericht der Leopoldina diese Menschen auslasse, und sie verweist auf die dünne Datenlage. Dass das Papier sie ausdrücklich mitrechnet, sagt auf dem Podium niemand.
+
+### → [[Zeitgeist/ARTE — Chronisch krank, chronisch ignoriert#Wie eine Krankheit ihren Namen verlor|ARTE — Chronisch krank, chronisch ignoriert]]
+
+Die Vorgeschichte zu diesem Abend. Der Film geht zurück bis 1934 und fragt, wie eine Krankheit so lange beschrieben sein kann, ohne dass Ärzte sie kennen. Gemacht hat ihn eine, die selbst nicht mehr stehen kann, vom Bett aus. An einigen Stellen behauptet er mehr, als sich belegen lässt.
+
 ---
 
 ## Weiterdenken

@@ -249,6 +249,14 @@ Salvinis Forderung, Deutschland solle den NGO-Rettungsschiffen die Flagge entzie
 
 Was Sahebi und Semsrott als Struktur beschreiben, erzählen in Frankfurt zwei Mütter an ihren eigenen Kindern. Evelyn Fay leitet die Liegenddemos mit, um die es hier geht.
 
+### → [[Zeitgeist/Leopoldina — Was nach der Infektion bleibt#Ein Land, das seine Kranken nicht zählen kann|Leopoldina — Was nach der Infektion bleibt]]
+
+Dass Frauen im Gesundheitssystem schlechter versorgt werden, ließe sich mit den richtigen Daten prüfen. Die Ökonomin Regina Riphahn fordert im Oktober 2026 solche Verknüpfungen, um zu sehen, wen die Krankheit trifft und wer schlechter behandelt wird. Das Geschlecht nennt sie dabei nicht eigens, den Bogen schlagen wir.
+
+### → [[Zeitgeist/ARTE — Chronisch krank, chronisch ignoriert#Wie eine Krankheit ihren Namen verlor|ARTE — Chronisch krank, chronisch ignoriert]]
+
+Sahebi sagt, Frauenkrankheiten würden oft als Hysterie abgetan. Der Film zeigt, wo das in dieser Geschichte geschah: 1955 in London, wo fast nur Frauen erkrankten, und dreißig Jahre später am Lake Tahoe.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

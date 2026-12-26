@@ -472,6 +472,10 @@ Rehms Lehrer Anwar Shaikh im Original. Bei ihm ist Gewinnstreben keine Gier, wei
 
 Rehm erwähnt die Hitzeinseln, in denen Arme und Alte wohnen. Dort geht es darum, wer an der Hitze stirbt und wie man das überhaupt feststellt.
 
+### → [[Zeitgeist/Leopoldina — Was nach der Infektion bleibt#Ein Land, das seine Kranken nicht zählen kann|Leopoldina — Was nach der Infektion bleibt]]
+
+Die Lücke gibt es auch bei Menschen, die gern gezählt würden, so unsere Zuspitzung. Wie viele in Deutschland Long Covid haben, weiß niemand genau, und die Ökonomin Regina Riphahn verlangt dafür, was Rehm bei den Erbschaften fehlt: Daten, die sich verknüpfen lassen.
+
 ---
 
 ## Weiterdenken

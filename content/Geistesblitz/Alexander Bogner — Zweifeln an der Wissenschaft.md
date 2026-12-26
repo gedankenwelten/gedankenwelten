@@ -313,6 +313,10 @@ Speit geht denselben Weg von Novalis zum Querdenken und fragt, was die Politik a
 
 Lesch erklärt das Misstrauen mit dem Blickwinkel: Die Öffentlichkeit sehe nur den Rand, an dem gestritten wird, und halte darum auch den festen Block für unsicher. Bogners Skeptiker sehen etwas anderes, die Nähe zu Macht und Geld. Die Nachbesprechung dort trägt die Umfrage von 2026 nach: 56 Prozent Vertrauen in Deutschland.
 
+### → [[Zeitgeist/Leopoldina — Was nach der Infektion bleibt#„Wer hat den Hebel?“|Leopoldina — Was nach der Infektion bleibt]]
+
+Bogner beschreibt ein Pult, an dem Wissenschaft und Regierung nebeneinanderstehen, bis man sie verwechselt. Im Oktober 2026 sitzt in Berlin die Wissenschaft allein auf dem Podium, sagt, dass sie nichts vorschreiben kann, und ein Journalist fragt, wer es denn könnte. Diesmal fehlt die Politik, das ist unsere Lesart.
+
 ---
 
 ## Weiterdenken

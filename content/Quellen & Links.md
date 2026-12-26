@@ -6,6 +6,18 @@ tags:
   - links
 ---
 
+## Leopoldina — Was nach der Infektion bleibt (2026)
+
+| | |
+|---|---|
+| **Pressekonferenz** | [Postinfektiöse Erkrankungen: Versorgung, Forschung und Prävention am Beispiel von Long Covid](https://www.youtube.com/watch?v=zJom1q5_d8s) (Bundespressekonferenz, phoenix, 01.10.2026) |
+| **Stellungnahme** | [Leopoldina 2026, 84 Seiten](https://doi.org/10.26164/leopoldina_03_01433) |
+| **Recht und Versorgung** | [Long-COVID-Richtlinie des G-BA](https://www.g-ba.de/downloads/62-492-3451/LongCOV-RL_2023-12-21_iK-2024-05-09.pdf) · [Deutsche Gesellschaft für Palliativmedizin 2026](https://www.dgpalliativmedizin.de/phocadownload/260223%20DGP-Stellungnahme%20ME_CFS.pdf) · [Enquete-Kommission, Wortprotokoll 10.11.2025](https://www.bundestag.de/resource/blob/1135554/2025-11-10_8-Sitzung.pdf) |
+| **Magengeschwür und XMRV** | [Nobelpreis 2005](https://www.nobelprize.org/prizes/medicine/2005/press-release/) · [Levenstein u. a. 2015](https://doi.org/10.1016/j.cgh.2014.07.052) · [Alter u. a. 2012](https://doi.org/10.1128/mBio.00266-12) |
+| **Notiz** | [[Zeitgeist/Leopoldina — Was nach der Infektion bleibt]] |
+| **DenkerVita** | [[DenkerVita/Regina Riphahn]] · [[DenkerVita/Norbert Suttorp]] · [[DenkerVita/Carmen Scheibenbogen]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Leopoldina_LongCovid_BPK_Whisper.vtt` (Sprecher: `Leopoldina_LongCovid_BPK_Sprecher.txt`) |
+
 ## Frank Rexroth — Die Große Pest 1348 (2026)
 
 | | |

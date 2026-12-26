@@ -92,6 +92,10 @@ Der Neurowissenschaftler Schultz fand an einzelnen Nervenzellen, dass Dopamin al
 ### → [[DenkerVita/Rebecca Boehme|Rebecca Böhme]]
 Die Neurowissenschaftlerin Böhme erforscht Berührung und die leibliche Selbstwahrnehmung, also wie der Körper sich selbst spürt und daraus Selbsterleben wird. Enders nennt die Haut „das Berührungsorgan, über das wir mit anderen in Kontakt treten“ ([alverde](https://www.dm.de/unternehmen/alverde-magazin/alverde-interviews/giulia-enders-im-interview-3018052)). Beide behandeln, so lesen wir sie, die Wahrnehmung des eigenen Körpers nicht als weiches Beiwerk, sondern als Bedingung von Gesundheit und seelischem Gleichgewicht.
 
+### → [[DenkerVita/Norbert Suttorp|Norbert Suttorp]]
+
+Suttorp erforscht, was die Abwehr in der Lunge anrichtet, wenn sie zu heftig antwortet. Enders erzählt vom selben Immunsystem als übervorsichtigem Beschützer. Beide Bilder braucht man, so lesen wir es: das eine auf der Intensivstation, das andere für die Jahre danach.
+
 ---
 
 ## Gedankenwelten-Notes

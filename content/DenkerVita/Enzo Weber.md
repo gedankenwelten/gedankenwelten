@@ -93,6 +93,7 @@ Seine Positionen lassen sich keinem Lager ganz zuschlagen. Mit den Gewerkschafte
 - [[DenkerVita/Teresa Bücker|Teresa Bücker]] — beide widersprechen dem Bild vom faulen Land. Ihr geht es um freie Zeit, ihm um die berufliche Entwicklung.
 - [[DenkerVita/Florian Butollo|Florian Butollo]] — sieht als Soziologe dasselbe Problem, die Menschen werden knapp. Weber will mehr Stunden und bessere Laufbahnen, Butollo fragt, welche Arbeit man bleiben lassen kann.
 - [[DenkerVita/Fabian Braesemann|Fabian Braesemann]] — auch er geht davon aus, dass niemand weiß, welche Fähigkeiten in ein paar Jahren gefragt sind. Weber will darum Weiterbildung auch ohne festes Ziel, Braesemann mit Ole Teutloff Grundfähigkeiten wie kritisches Denken. Weber sichert die Beweglichkeit über den Kündigungsschutz ab, die beiden über das Einkommen zwischen zwei Stellen.
+- [[DenkerVita/Regina Riphahn|Regina Riphahn]] — Sie liefert Zahlen zu seiner zweiten Geige: Mütter, die nach dem ersten Kind im Minijob anfangen, stehen zehn Jahre später schlechter da als vergleichbare, die regulär einsteigen.
 
 ---
 

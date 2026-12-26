@@ -295,6 +295,10 @@ In deutschen Orten, in denen es zur Pestzeit Pogrome gab, wurden Juden in den 19
 
 Dort geht es vor allem um vergessene Tote des 20. Jahrhunderts. Rexroth beschreibt eine ältere Lücke: Die Erinnerung an die Morde von 1349 blieb bis tief ins 20. Jahrhundert in jüdischen Schriften, die deutschen Lehrbücher schwiegen fast. Für die Pogrome von 1938 erzählt [[Geistesblitz/Wolfgang Niess — Der 9. November#Wie lange das Erinnern brauchte|Wolfgang Niess]] Ähnliches, das Gedenken überließ man in der Bundesrepublik lange den jüdischen Gemeinden.
 
+### → [[Zeitgeist/Leopoldina — Was nach der Infektion bleibt#„Der Patient hat es überlebt, alles gut“|Leopoldina — Was nach der Infektion bleibt]]
+
+Von den Überlebenden erzählt Rexroth, dass sie höhere Löhne fordern konnten und bei der nächsten Welle in gewissen Grenzen geschützt waren [▶ 21:57](https://www.youtube.com/watch?v=hn_d17sF3J8&t=1317). Ob manche krank blieben, kommt in seinem Vortrag nicht vor. Von dieser Lücke in unserer Zeit handelt die Note zur Leopoldina: Wer 2020 überlebt hatte, zählte in der Statistik meist als genesen.
+
 ---
 
 ## Weiterdenken

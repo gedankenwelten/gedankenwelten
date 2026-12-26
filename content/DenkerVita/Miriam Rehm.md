@@ -98,6 +98,7 @@ Mitzudenken ist, dass ihre eigene Zahl für den Anteil der reichsten zehn Prozen
 - [[DenkerVita/Tom Krebs|Tom Krebs]] — von ihm übernimmt sie den Begriff der geplanten Marktwirtschaft und den Einwand gegen die Aufrüstung als Wachstumsprogramm; wie er hält sie Staatseigentum für kein Allheilmittel.
 - [[DenkerVita/Martyna Linartas|Martyna Linartas]] — beide setzen beim Vermögen an statt beim Einkommen und nennen dynastisches Vermögen zentral; Rehm sagt aber, ob die Ungleichheit gestiegen sei, lasse sich mit den Daten nicht sagen.
 - [[DenkerVita/Sheila Dow|Sheila Dow]] — auch sie wird zu den Postkeynesianern gezählt und sprach vor dem Netzwerk Plurale Ökonomik; Dow fragt, wie das Fach zu seinem Wissen kommt, Rehm, was es über die Reichsten nicht weiß.
+- [[DenkerVita/Regina Riphahn|Regina Riphahn]] — Sie streitet seit Jahren dafür, dass Forschende an Daten kommen, die der Staat längst hat. Rehm hält die Lücke bei den Vermögen für politisch gewollt, Riphahn redet eher über Regeln und Datenschutz (unsere Gegenüberstellung).
 
 ## Gedankenwelten-Notes
 

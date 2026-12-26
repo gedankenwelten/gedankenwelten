@@ -255,6 +255,10 @@ Rita Leggetts Implantat wurde ihr gegen ihren Willen entnommen, als die Firma ke
 
 Hirokawa schließt von Mäusen mit Spielzeug auf den Menschen, und diese Note hält fest, dass das beim Menschen niemand gemessen hat. Spitzer argumentiert auf einer anderen Ebene, mit Synapsen und kognitiver Reserve, und folgert politisch, dass die Lernumwelt von Erwachsenen geschaffen wird. Das berührt die Frage nach den kargen Käfigen; der Weg vom Kinesin ins Klassenzimmer bleibt ungemessen.
 
+### → [[Zeitgeist/Leopoldina — Was nach der Infektion bleibt#Ein Land, das seine Kranken nicht zählen kann|Leopoldina — Was nach der Infektion bleibt]]
+
+Henrietta Lacks wurde etwas genommen, ohne dass man sie fragte. Die Leopoldina wünscht sich, dass Kranke mit Long Covid ihre Daten aus der Patientenakte spenden, und nennt im selben Absatz Einwilligung und Widerspruch. Welches von beiden gelten soll, bleibt offen.
+
 ---
 
 ## Weiterdenken

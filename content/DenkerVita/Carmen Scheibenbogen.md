@@ -113,8 +113,18 @@ Der Journalist begleitet das Feld seit 2022 und mit Sympathie für die Kranken. 
 
 Zwei, die mit ME/CFS leben und darüber öffentlich sprechen, die Publizistin seit 2020, der Historiker seit 2014, sechs Jahre vor der Pandemie. Beide haben in dieser Zeit weiter geschrieben und gesprochen. Wie viel Kraft das kostet, sieht man einem Buch nicht an.
 
+### → [[DenkerVita/Norbert Suttorp|Norbert Suttorp]]
+
+Mit dem Infektiologen saß sie im Oktober 2026 vor der Bundespressekonferenz, er für die Arbeitsgruppe der Leopoldina, sie als Gutachterin. Er sagt, bei den schon zugelassenen Medikamenten sei bisher kein Treffer dabei gewesen. Sie will mit solchen Mitteln weiter prüfen, wem sie helfen.
+
+### → [[DenkerVita/Amy Proal|Amy Proal]]
+
+Die Mikrobiologin folgt der anderen Spur: Vielleicht ist der Erreger bei manchen Kranken nie ganz verschwunden und sitzt noch im Gewebe. Auch ihr fehlt bisher die Studie mit Vergleichsgruppe, die das bestätigt.
+
 ---
 
 ## Gedankenwelten-Notes
 
 - [[Zeitgeist/Lindemann, Fay, Scheibenbogen — Existieren oder leben|Existieren oder leben: Long Covid und ME/CFS]] — in Frankfurt, neben zwei Müttern und einem Journalisten; dort nennt sie die 70 Prozent aus ihrer kleinen Studie und lässt das spätere Ergebnis mit Scheinbehandlung unerwähnt
+- [[Zeitgeist/Leopoldina — Was nach der Infektion bleibt|Leopoldina — Was nach der Infektion bleibt]] — in Berlin, als Gutachterin neben Riphahn und Suttorp; dort findet sie das Bild vom Flächenbrand und vom Lagerfeuer und fordert, mit der Versorgung nicht auf das Medikament zu warten
+- [[Zeitgeist/ARTE — Chronisch krank, chronisch ignoriert|ARTE — Chronisch krank, chronisch ignoriert]] — der Film von 2024, in dem sie erklärt, warum die PACE-Studie so umstritten ist und warum die Pharmafirmen warten
