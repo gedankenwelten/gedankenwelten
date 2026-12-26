@@ -49,7 +49,7 @@ https://mcp.gedankenwelten.org/mcp
 Du nutzt einen anderen Assistenten oder kommst mit den Menüs nicht zurecht? Dann kopier diesen Text in ein neues Gespräch mit deiner KI. Sie fragt nach, welche App du benutzt, und führt dich durch die Einrichtung.
 
 ```
-Ich möchte die Gedankenwelten (gedankenwelten.org) an dich anschließen. Das ist eine öffentliche Wissenssammlung mit Notes zu Philosophie, Demokratie, Psychologie und dem Zeitgeschehen, die über einen MCP-Server erreichbar ist.
+Ich möchte die Gedankenwelten (gedankenwelten.org) an dich anschließen. Das ist eine öffentliche Sammlung von Notes zu Philosophie, Demokratie, Psychologie und dem Zeitgeschehen, die über einen MCP-Server erreichbar ist.
 
 Adresse: https://mcp.gedankenwelten.org/mcp
 Transport: Streamable HTTP
@@ -64,9 +64,11 @@ Wer den Zugang schon vor dem 7. November 2026 eingerichtet hat, verbindet ihn am
 
 ## Was du dabei wissen solltest
 
-Die Antwort schreibt dein Assistent, nicht wir. Er arbeitet mit unseren Texten, aber er fasst zusammen, wählt aus und kann sich irren. Was in einer Note steht, gilt; die Links in seinen Antworten führen dorthin. Wo es dir auf eine Aussage ankommt, lies nach.
+Die Antwort schreibt dein Assistent, nicht wir. Er arbeitet mit unseren Texten, aber er fasst zusammen, wählt aus und kann sich irren.
 
-Du zahlst nichts an uns. Den Assistenten nutzt du mit deinem eigenen Konto, die Gedankenwelten stellen nur das Wissen bereit.
+Wir können uns auch irren, und es kommt vor. Finden wir einen Fehler, berichtigen wir ihn und schreiben mit Datum dazu, was falsch war. Nimm eine Note darum als Einladung zum Mitdenken und nicht als letztes Wort. Die Links in den Antworten führen zur Note, und dort stehen die Quellen. Wo es dir auf eine Aussage ankommt, lies bis dorthin zurück. Und wenn dir ein Fehler auffällt, schreib uns.
+
+Du zahlst nichts an uns. Den Assistenten nutzt du mit deinem eigenen Konto, die Gedankenwelten stellen nur die Texte bereit.
 
 Wenn dir beim Fragen oder Zuhören etwas fehlt oder stört: [luc@gedankenwelten.org](mailto:luc@gedankenwelten.org). Jeder Hörtest hat bisher etwas verändert.
 
@@ -120,7 +122,7 @@ https://mcp.gedankenwelten.org/mcp
 
 ## In English
 
-Gedankenwelten ("thought worlds") is a curated, mostly German knowledge base on philosophy, democracy, psychology and current affairs. Connect it to any MCP-capable assistant at `https://mcp.gedankenwelten.org/mcp` (Streamable HTTP, no login, read-only). In Claude: *Settings → Connectors → Add connector*, paste the address. Ask in English or German; your assistant searches the notes, links every note it draws from, finds the sources behind a claim and can read notes aloud section by section. No queries are stored; see the privacy section above.
+Gedankenwelten ("thought worlds") is a curated, mostly German collection of notes on philosophy, democracy, psychology and current affairs. Connect it to any MCP-capable assistant at `https://mcp.gedankenwelten.org/mcp` (Streamable HTTP, no login, read-only). In Claude: *Settings → Connectors → Add connector*, paste the address. Ask in English or German; your assistant searches the notes, links every note it draws from, finds the sources behind a claim and can read notes aloud section by section. Your assistant can be wrong, and so can we: corrections are dated and stay visible in the note, so check the sources where it matters. No queries are stored; see the privacy section above.
 
 ---
 
