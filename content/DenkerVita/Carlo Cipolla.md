@@ -179,6 +179,10 @@ Wie Menschen sich gegenseitig in dieselben Erzählungen ziehen, beschreibt Cipol
 
 Die Romanistin liest die Pest dort, wo Cipolla sie nicht sucht: bei Boccaccio, Thukydides und Camus. Seine Gesundheitsämter und Quarantänen sind für sie das formale Denken zum Schutz des Kollektivs, in das sich Camus' Arzt flüchtet, um das Massensterben auszuhalten. Cipolla zeigt, dass dieses Denken Leben rettete, Meier, was es den Einzelnen kostet.
 
+### → [[DenkerVita/Frank Rexroth|Frank Rexroth]]
+
+Rexroth beschreibt das Jahr 1348, als niemand Routinen gegen die Pest hatte, Cipolla die Gesundheitsämter, die danach in Italien entstanden. Was eine Obrigkeit gegen die Seuche konnte, steht bei Cipolla. Was sie danach gegen die Armen tat, steht bei Rexroth (unsere Lesart).
+
 ---
 
 ## Gedankenwelten-Notes

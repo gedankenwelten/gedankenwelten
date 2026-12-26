@@ -93,6 +93,7 @@ Sein Gegner ist Jürgen Habermas — der größte Streit der deutschen Soziologi
 - [[DenkerVita/Kolja Moeller|Kolja Möller]] — Möller spielt Luhmann nicht gegen die Kritische Theorie aus, er verbindet beide, etwa in *Niklas Luhmann and Critical Systems Theory* (2023). Den Populismus liest er als in der Struktur der modernen Demokratie selbst angelegt.
 - [[DenkerVita/Dirk von Petersdorff]] — Petersdorff baut auf Luhmanns Kontingenzbegriff eine Lebenshaltung: Wenn alles auch anders sein könnte, wird Ironie zur Fähigkeit, die eigene Position ernst zu nehmen, ohne sie zu verabsolutieren. Was bei Luhmann Beschreibung bleibt, wird bei ihm eine Haltung der Leichtigkeit.
 - [[DenkerVita/Dietrich Bonhoeffer]] — Beide halten das Denken des Einzelnen für sozial bestimmt, Luhmann als Kontingenz der Systeme, Bonhoeffer als Dummheit, in die Menschen unter einer starken Machtentfaltung gebracht werden. Bonhoeffer zieht daraus eine Forderung: Gegen diese Dummheit hilft keine Belehrung, nur ein Akt der Befreiung. Luhmann verzichtet auf jede Forderung.
+- [[DenkerVita/Frank Rexroth|Frank Rexroth]] — Der Mittelalterhistoriker nennt Luhmanns Theorie der Kommunikation einen „ganz wichtigen Anker“ für seine Geschichte des wissenschaftlichen Denkens. Mit seinen kleinen Gruppen, in denen Zuneigung und Neid zählen, sieht er sich näher bei Georg Simmel als bei Max Weber.
 
 ---
 

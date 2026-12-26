@@ -286,6 +286,10 @@ Zwei Helfer von heute, die weitermachen und zu Hause merken, wie schwer sich dav
 
 In Oran sterben zuerst die Ratten. Neben Zinsstags Vortrag gelesen, beginnt der Roman genau dort: Ein Erreger, den man bei den Tieren bemerkt, ist noch keine Epidemie unter Menschen (unsere Lesart).
 
+### → [[Geistesblitz/Frank Rexroth — Die Grosse Pest 1348#Januar 1349|Frank Rexroth — Die Große Pest 1348]]
+
+Der Göttinger Historiker sprach drei Wochen vor Meier über die Pest von 1348. Der Bazillus mit dem menschlichen Gesicht, den Pariser Intellektuelle bei Camus vermissten, hat bei ihm Orte und Daten: Vielerorts wurden die Juden ermordet, bevor die Seuche kam. So lesen wir beide nebeneinander.
+
 ### → [[Zeitgeist/Lindemann, Fay, Scheibenbogen — Existieren oder leben#„Dann haben Sie auch kein Long Covid mehr“|Existieren oder leben: Long Covid und ME/CFS]]
 
 In Oran scheuen die Ärzte den Namen der Krankheit. In Frankfurt erzählen Kranke nach der Pandemie von Ärzten, die den Namen nicht kennen oder nicht gelten lassen.

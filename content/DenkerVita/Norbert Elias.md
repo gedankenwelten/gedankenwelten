@@ -158,6 +158,7 @@ Er selbst wollte Wunsch und Analyse auseinanderhalten. Im Film sagt er, der Klas
 - [[DenkerVita/Harald Welzer|Harald Welzer]] — Leitete von 2012 bis 2022 das Norbert Elias Center in Flensburg. Seine Täterforschung stellt an Elias die härteste Frage, so unsere Lesart: Welzers Mörder waren unauffällige Männer, die ihr Tun für Arbeit hielten und sich moralisch im Recht sahen. Selbstbeherrschung schützt demnach nicht davor, wozu sie gebraucht wird.
 - [[DenkerVita/Steffen Mau|Steffen Mau]] — Nach einem Einstiegsbuch in die Soziologie gefragt, nennt er *Was ist Soziologie?* von Elias, das er „sehr gern gelesen“ habe. Gleich dazu die Warnung: Es habe eine „eliasartige Sprache“ und sei für manche vielleicht ein bisschen schwierig.
 - [[DenkerVita/Silke Leopold|Silke Leopold]] — Elias schrieb über Mozart im höfischen Dienst, die Musikwissenschaftlerin über dessen Vater Leopold und die Hofkapellen im Süden.
+- [[DenkerVita/Frank Rexroth|Frank Rexroth]] — Sein London des 14. und 15. Jahrhunderts liest sich wie ein älterer Verwandter von „Winston Parva“: Die Ehrbaren bestimmen sich im Gegensatz zu einer Gegenwelt, an die sie glauben. Dort hat die Obrigkeit die Strafen in der Hand. Der Vergleich ist unserer.
 
 ## Gedankenwelten-Notes
 

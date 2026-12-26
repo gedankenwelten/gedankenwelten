@@ -270,6 +270,10 @@ Der Film nennt Zahlen, Rehm erklärt, wie man zu ihnen kommt: durch Fragen an Ha
 
 Alfanis Medici zeigen im Kleinen, wovor Byanyima warnt. Sie sagt, Politiker müssten zwischen Demokratie und extremer Ungleichheit wählen. In Florenz war die Wahl getroffen, als eine Familie die Ämter kontrollierte.
 
+### → [[Geistesblitz/Frank Rexroth — Die Grosse Pest 1348#Wer die Zeche bezahlt|Frank Rexroth — Die Große Pest 1348]]
+
+Der Film misst, dass die Pest gleicher machte. Der Historiker Frank Rexroth erzählt, wie Englands König und Parlament dagegenhielten, mit Gesetzen gegen höhere Löhne und gegen das Betteln.
+
 ---
 
 ## Weiterdenken

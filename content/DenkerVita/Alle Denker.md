@@ -1068,6 +1068,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## R
 
+**[[DenkerVita/Frank Rexroth|Frank Rexroth]]** — Mittelalterhistoriker (Universität Göttingen), erforscht, wie Londons Obrigkeit sich ihre Außenseiter ausmalte und wie in den Schulen des 12. Jahrhunderts wissenschaftliches Denken entstand; Hörvortrag über die Große Pest 1348
+
 **[[DenkerVita/Martin Rücker|Martin Rücker]]** — Investigativjournalist, früher Chef von foodwatch Deutschland; recherchiert seit 2022 zu Long Covid und ME/CFS (*Anna und das Biest*)
 
 **[[DenkerVita/Kevin Roberts|Kevin Roberts]]** — Historiker und Präsident der Heritage Foundation, Verfasser des Vorworts zu Project 2025; will Amerikas Rechte neu einen

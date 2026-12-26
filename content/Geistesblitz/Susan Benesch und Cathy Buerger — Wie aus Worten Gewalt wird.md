@@ -380,6 +380,10 @@ Ein Fall, an dem sich Beneschs Bild von Benzin und Funke prüfen lässt: Trump n
 
 In Stantons Modell ist die entmenschlichende Rede die vierte von zehn Stufen. Ob sie dem Morden vorausgeht oder ihm folgt, ist umstritten; Beneschs Bild vom Benzin kommt ohne feste Reihenfolge aus.
 
+### → [[Geistesblitz/Frank Rexroth — Die Grosse Pest 1348#Drei der besten Häuser|Frank Rexroth — Die Große Pest 1348]]
+
+Ein Fall aus dem 14. Jahrhundert, als das Gerücht von den vergifteten Brunnen umlief. Nürnbergs Rat verbannte 1348 zwei Einwohner, die gegen die Juden geredet oder einen Auflauf gewollt hatten. Ein Jahr später regierten andere, und mehr als fünfhundert Menschen wurden ermordet.
+
 ---
 
 ## Weiterdenken

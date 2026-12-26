@@ -52,6 +52,10 @@ Die Gedankenwelten (luc)
 >
 > Die Wissenschaft steht auf einem Granitblock, und gesehen wird nur der Rand, an dem gestritten wird. Zwei Männer suchen, warum das Angst macht, und werden sich nicht überall einig.
 
+> **26.12.** — [[Geistesblitz/Frank Rexroth — Die Grosse Pest 1348|Frank Rexroth — Die Große Pest 1348]]
+>
+> In Nürnberg wurden 1349 mehr als fünfhundert Menschen ermordet, und die Pest war gar nicht in der Stadt. Was eine Seuche anrichtet, bevor sie da ist, und wem sie danach nützt.
+
 > **26.12.** — [[Geistesblitz/Jakob Zinsstag — Eine einzige Gesundheit|Eine einzige Gesundheit: Hunde impfen, um Menschen zu retten]]
 >
 > Am Tschadsee waren die Kühe geimpft und die Kinder nicht. Ein Tierarzt rechnet vor, was es kostet, wenn Mediziner und Tierärzte getrennt arbeiten.
@@ -64,13 +68,13 @@ Die Gedankenwelten (luc)
 >
 > Einteilen tut jeder Mensch. Gefährlich wird es, wenn wir vergessen, dass wir die Grenze selbst gezogen haben. Ein Modell, das den Weg zum Völkermord zeigen will, und was es nicht sehen kann.
 
-> **25.12.** — [[Geistesblitz/Jim Al-Khalili — Woher das Gehirn kommt|Jim Al-Khalili — Woher das Gehirn kommt]]
->
-> Ein Wurm schwimmt zum Licht, eine Kröte schnappt lieber rechts, ein Schimpanse wägt eine halbe Traube ab. 600 Millionen Jahre Gehirn, und nichts davon begann als Denken.
-
-> → *23 weitere in* [[Geistesblitz]]
+> → *24 weitere in* [[Geistesblitz]]
 
 ### Panorama
+
+> **26.12.** — [[Panorama/Wie werden gewoehnliche Menschen zu Taetern|Wie werden gewöhnliche Menschen zu Tätern?]]
+>
+> Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
 
 > **26.12.** — [[Panorama/Wer bestimmt wie erinnert wird|Wer bestimmt, wie erinnert wird?]]
 >
@@ -80,17 +84,13 @@ Die Gedankenwelten (luc)
 >
 > Härter oder weicher? Die Forschung fragt anders: wie sicher die Folge kommt, was die Haft aus dem Bestraften macht, und was die Strafe dem schuldet, dem Unrecht geschah.
 
+> **26.12.** — [[Panorama/Was schuldet der Staat den Armen|Was schuldet der Staat den Armen?]]
+>
+> Wann ist jemand arm, wie viel braucht ein Mensch, hilft Arbeit heraus, wohin fließt das Geld, und warum holen so viele es nicht ab? Fünf offene Fragen an den Sozialstaat.
+
 > **26.12.** — [[Panorama/Forschung|Forschung]]
 >
 > Wofür ist das Labor verantwortlich, wer bezahlt es, wie weit darf man ihm glauben, und was ändert die Maschine daran? Fünf offene Fragen an die Forschung und die Stimmen, die sich an ihnen reiben.
-
-> **26.12.** — [[Panorama/Geopolitik|Geopolitik]]
->
-> „Die Starken tun, was sie können, die Schwachen erleiden, was sie müssen“ — ein Satz von 416 v. Chr., der bis heute wie ein Naturgesetz klingt. Fünf offene Fragen dazu, ob er eins ist.
-
-> **25.12.** — [[Panorama/Wie viel Ueberwachung vertraegt die Freiheit|Wie viel Überwachung verträgt die Freiheit?]]
->
-> Orwells Teleschirm brauchte einen Beobachter. Die Überwachung von heute braucht nur ein Archiv, das alles verknüpft. Vier offene Fragen: ob sie wirkt, was sie mit Menschen macht, wo sie kippt, und ob ein anderer Anbieter etwas ändert.
 
 > → *31 weitere in* [[Panorama]]
 

@@ -2,7 +2,7 @@
 title: "Was schuldet der Staat den Armen?"
 date: 2026-12-25
 erstellt: 2026-12-25
-aktualisiert: 2026-12-25
+aktualisiert: 2026-12-26
 description: "Wann ist jemand arm, wie viel braucht ein Mensch, hilft Arbeit heraus, wohin fließt das Geld, und warum holen so viele es nicht ab? Fünf offene Fragen an den Sozialstaat."
 raetsel: "Blumen: gestrichen. Ein Glas Wein: gestrichen. Hunger: berücksichtigt."
 wiedervorlage: 2028-01-10
@@ -57,6 +57,8 @@ Der schärfste Einwand kommt von einem Mann der Wohlfahrt. Georg Cremer war Gene
 
 Dass es wirkt, lässt sich zeigen. Ohne Leistungen wie Grundsicherung, Kindergeld, Pflegegeld und Wohngeld hätten 2020 in Deutschland 23,4 Prozent unter der Schwelle gelegen, mit ihnen waren es 17,6. Der Abstand ist zuletzt kleiner geworden, auch weil die Einkommen am Markt stark stiegen ([Siebter Armuts- und Reichtumsbericht](https://dserver.bundestag.de/btd/21/032/2103250.pdf), S. 94 f.; andere Befragung als bei Destatis, die Werte sind nicht direkt vergleichbar).
 
+Neben der Frage, wer arm ist, steht seit Jahrhunderten eine zweite: Wer ist es mit Recht? Im Juni 1349, mitten in der großen Pest, befahl Edward III. in England allen Arbeitsfähigen ohne Land, Handwerk oder eigenes Auskommen, zum alten Lohn zu dienen, und verbot im selben Erlass, kräftigen Bettlern Almosen zu geben, auch nicht „unter dem Anschein von Mitleid“ ([Ordinance of Labourers](https://sourcebooks.fordham.edu/seth/ordinance-labourers.asp), unsere Übertragung). Hände waren gerade knapp und teuer. Der Verdacht gegen die Faulen kam also in einem Augenblick zu seinem Gesetz, in dem die Arbeitenden mehr verlangen konnten.
+
 **Die Stimmen**
 
 - **[[Christoph Butterwegge — Armut NEU DENKEN#Absolute vs. relative Armut — und warum die Grenze fließt|Christoph Butterwegge]]**, Armutsforscher: Arm ist hier meist, wer zurückbleibt, und das betrifft Wohnen, Gesundheit, Bildung und Freizeit zugleich; *„diese relative Einkommensarmut breitet sich immer mehr in die Mitte der Gesellschaft hinein aus“*.
@@ -64,6 +66,7 @@ Dass es wirkt, lässt sich zeigen. Ohne Leistungen wie Grundsicherung, Kindergel
 - **[[DenkerVita/Rutger Bregman|Rutger Bregman]]**, Historiker: Armut ist kein Charakterfehler, sie ist ein Mangel an Geld. Darum wirbt er für ein bedingungsloses Grundeinkommen, das Menschen als mündig behandelt.
 - **[[Isabella Weber — Antifaschistische Wirtschaftspolitik#Die Dramatik, die Freundel nicht sieht|Andreas Audretsch]]**, Fraktionsvize der Grünen: Kalorien zu zählen, ist für ein Land wie Deutschland kein Maß. Arm ist, wer sich den Kaffee um die Ecke nicht mehr leisten kann, den die anderen trinken.
 - **[[Andreas Speit — Autoritaere Rebellion#Zwanzig Minuten am Flaschenautomaten|Andreas Speit]]**, Journalist: In der Debatte wird Armut zur Charakterfrage, und übrig bleibt der Satz *„Ich leiste was, ich bring mich ein, die anderen sind faul.“*
+- **[[Frank Rexroth — Die Grosse Pest 1348#Wer die Zeche bezahlt|Frank Rexroth]]**, Mittelalterhistoriker: Die Pest von 1348 sei *„die Geburtsstunde des Klischees vom sogenannten starken Bettler“*, der arbeiten könnte und nicht will. In seinem Buch über London ist er vorsichtiger, dort reicht das Misstrauen bis 1277 zurück.
 - **[[Ramona Wuttig — Aller Aufstieg ist schwer#Wozu man die Armen braucht|Ramona Wuttig]]** noch einmal: Die ganz unten haben *„eine ganz wichtige Funktion“*, sie halten die anderen am Arbeiten. Für Ränge stimmt das, für den Wohlstand nicht, so unsere Einordnung dort.
 
 > [!question] Die Reibung
@@ -232,6 +235,7 @@ Dahinter liegt ein alter Streit: gezielt nur für die Armen, oder für alle? Wal
 | 25.12.2026 | [[Nina Banks — Sadie Alexander#Was geschieht, wenn ein Ort allen Arbeit gibt?\|Nina Banks — Sadie Alexander]] | *Führt Arbeit aus der Armut?*: die Jobgarantie von Gramatneusiedl |
 | 25.12.2026 | [[hr — Wir wollen mehr, Arbeit ohne Barrieren#Mindestlohn in der Werkstatt?\|hr — Wir wollen mehr, Arbeit ohne Barrieren]] | *Führt Arbeit aus der Armut?*: was ein Mindestlohn in der Werkstatt kosten würde |
 | 25.12.2026 | [[hr — Solidarisch kochen in der Ada-Kantine#Warum niemand etwas beweisen muss\|hr — Solidarisch kochen in der Ada-Kantine]] | *Warum holen so viele nicht ab, was ihnen zusteht?*: Grundsicherung im Alter, Buslei u. a. 2019, Scham im Labor |
+| 26.12.2026 | [[Frank Rexroth — Die Grosse Pest 1348#Erfand erst die Pest den faulen Armen?\|Frank Rexroth — Die Große Pest 1348]] | *Wann ist jemand arm?*: der starke Bettler, die Ordinance of Labourers von 1349 und was davor war |
 
 ---
 

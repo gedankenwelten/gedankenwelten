@@ -33,6 +33,14 @@ Ein Absatz, der ganz fett steht (`**Frohe Weihnachten**`), erscheint als Gruß u
 Die erste Note ist die große. Die Bestands-Notes werden über die Karte nach vorn geholt, nicht über ein
 hochgesetztes `aktualisiert:`.
 
+## 2026-12-27 · Internationaler Tag der Epidemie-Vorsorge
+
+Am 7. Dezember 2020, im ersten Corona-Jahr, rief die UN-Vollversammlung diesen Tag aus. Vietnam hatte ihn vorgeschlagen und den 27. Dezember gewählt, den Geburtstag von Louis Pasteur. Vorsorge heißt, die nächste Seuche früh zu erkennen, auch bei den Tieren, bevor sie den Menschen erreicht. Sie heißt auch, die nicht zu vergessen, die die letzte noch in sich tragen: Mehrere Hunderttausend Menschen in Deutschland leben mit Long Covid oder ME/CFS, viele im Liegen und kaum gesehen.
+
+- [[Lindemann, Fay, Scheibenbogen — Existieren oder leben]]
+- [[Jakob Zinsstag — Eine einzige Gesundheit]]
+- [[Franziska Meier — Camus Die Pest]] — was eine Stadt zusammenhält, wenn die Krankheit bleibt
+
 ## 2026-12-26 · Zweiter Weihnachtstag
 
 Am 26. Dezember 1734 erklang in Leipzig zum ersten Mal die zweite Kantate von Bachs Weihnachtsoratorium, früh in der Thomaskirche, nachmittags in der Nikolaikirche. Pauken und Trompeten schweigen darin, vier Oboen spielen eine Hirtenmusik. Sie gilt Leuten, die nachts draußen arbeiten und vor dem Licht erst einmal erschrecken. Die Musikwissenschaftlerin Silke Leopold erzählt, wie Bach sich an ihre Seite stellt. Wem gilt eine gute Nachricht zuerst?

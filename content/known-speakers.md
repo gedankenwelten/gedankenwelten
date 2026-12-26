@@ -3,6 +3,9 @@ title: Known Speakers — DenkerVita Index
 tags: [meta]
 ---
 
+## Frank Rexroth
+**Status:** ✓ Vollanalyse → [[DenkerVita/Frank Rexroth]]
+
 ## Heike Kleffner
 **Status:** ✓ Vollanalyse → [[DenkerVita/Heike Kleffner]]
 

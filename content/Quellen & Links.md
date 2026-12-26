@@ -6,6 +6,19 @@ tags:
   - links
 ---
 
+## Frank Rexroth — Die Große Pest 1348 (2026)
+
+| | |
+|---|---|
+| **Hörvortrag** | [Die Große Pest 1348 – Seuchen und Katastrophen in der Geschichte](https://www.youtube.com/watch?v=hn_d17sF3J8) (Universität Göttingen, 30.04.2020) |
+| **Nürnberg 1349** | [Weber 2022](https://www.nuernberg.de/imperia/md/nuernbergkultur/dokumente/veroeffentlichungen/schriftenreihe_band_6.pdf) (Stadt Nürnberg) · [Haverkamp 1981](https://www.mgh-bibliothek.de/dokumente/z/zsr10036849.pdf) · [Salfeld 1898](https://archive.org/details/bub_gb_D18pAAAAYAAJ) (Memorbuch, Namen der Ermordeten) |
+| **Judenmorde der Pestzeit** | [Cohn 2007](https://doi.org/10.1093/pastj/gtm005) · [Cohn 2012](https://doi.org/10.1111/j.1468-2281.2012.00603.x) · [Jedwab, Johnson & Koyama 2019](https://doi.org/10.1007/s10887-019-09167-1) · [Bulle Clemens' VI.](https://cojs.org/pope-clement-vi-1348-papal-document/) |
+| **Seuche und Folgen** | [Spyrou u. a. 2022](https://doi.org/10.1038/s41586-022-04800-3) (Erreger am Issyk-Kul) · [Izdebski u. a. 2022](https://doi.org/10.1038/s41559-021-01652-4) (Pollen) · [Ordinance of Labourers 1349](https://sourcebooks.fordham.edu/seth/ordinance-labourers.asp) |
+| **Grafik Sterberaten** | Zahlen aus dem Vortrag (▶ 17:41–20:46), abgeglichen mit [DeWitte & Kowaleski 2017](https://brewminate.com/black-death-bodies-a-bioarchaeological-and-historical-perspective/) und [Pearce 2009](https://greataytonhistory.co.uk/wp-content/uploads/2025/02/Black-Death.pdf) |
+| **Notiz** | [[Geistesblitz/Frank Rexroth — Die Grosse Pest 1348]] |
+| **DenkerVita** | [[DenkerVita/Frank Rexroth]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Rexroth_Pest_1348_Whisper_Transkript.txt` (Lücken nach `Rexroth_Pest_1348_Transkript.txt`) |
+
 ## Existieren oder leben — Long Covid und ME/CFS (2026)
 
 | | |

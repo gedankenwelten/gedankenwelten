@@ -2,7 +2,7 @@
 title: "Wie werden gewöhnliche Menschen zu Tätern?"
 date: 2026-10-10
 erstellt: 2026-10-10
-aktualisiert: 2026-12-25
+aktualisiert: 2026-12-26
 description: "Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren."
 raetsel: "Einer reicht das Blatt weiter. Einer behält die Hände leer."
 panorama-art: wachsend
@@ -153,6 +153,8 @@ Für Deutschland schätzt die Gedenkstätte Stille Helden, dass 10.000 bis 15.00
 
 Auch das kollektive Nein hat zwei Gesichter. Im März 1943 hielten Abgeordnete um Dimitar Peschew, die orthodoxe Kirche und Proteste die Deportation der Juden aus dem bulgarischen Kernland auf, rund 48.000 überlebten. Im selben Monat ließen dieselben Behörden 11.343 Juden aus dem besetzten Thrakien und Makedonien nach Treblinka bringen ([Ragaru 2023](https://doi.org/10.1515/9781805431053)).
 
+Wie sehr der Schutz an Macht und Nutzen hängt, zeigen schon die Judenmorde der Pestzeit. Im Oktober 1348 verbannte der Rat von Nürnberg zwei Einwohner, die gegen die Juden hetzten; vierzehn Monate später, unter einem anderen Rat, wurden dort mindestens 562 Menschen ermordet ([Weber 2022](https://www.nuernberg.de/imperia/md/nuernbergkultur/dokumente/veroeffentlichungen/schriftenreihe_band_6.pdf), S. 34–37). Herzog Albrecht II. konnte die Juden in Österreich weitgehend schützen, am Oberrhein nicht, dort fehlte ihm die Macht dazu ([Haverkamp 1981](https://www.mgh-bibliothek.de/dokumente/z/zsr10036849.pdf), S. 39 f., 86 f.). Von den westeuropäischen Städten mit einer jüdischen Gemeinde erlebte etwa die Hälfte eine Verfolgung, seltener dort, wo man die Juden als Händler und Geldgeber brauchte ([Jedwab, Johnson & Koyama 2019](https://doi.org/10.1007/s10887-019-09167-1), Städtevergleich, von uns im Arbeitspapier gelesen). Das ist kein Trost: Wer geschützt wird, weil er nützt, ist es nur, solange er nützt.
+
 Was heute vom Mitmachen abhält, ist auch eine Frage der Aufsicht. In Chicago senkten zwei Verschärfungen der Kontrolle, die ohne Skandal kamen, das gemeldete Fehlverhalten von Polizisten, ohne dass die Polizeiarbeit messbar litt ([Rivera & Ba 2023](https://doi.org/10.1162/rest_a_01377), quasi-experimentell). Ob Bodycams Gewalt senken, ist dagegen „substantially uncertain“ ([Lum u. a. 2020](https://doi.org/10.1002/cl2.1112), systematische Übersicht). Und wo Rechenschaft erst nach einem viralen Todesfall kommt, zieht sich die Polizei zurück, mit steigender Kriminalität als Preis ([Devi & Fryer 2020](https://doi.org/10.3386/w27324), Arbeitspapier).
 
 Das deutsche Recht macht den Widerspruch heute zur Dienstpflicht. Beamte haben Bedenken gegen eine rechtswidrige Anordnung vorzubringen; bestätigt sie auch der nächsthöhere Vorgesetzte, sind sie von der Verantwortung frei, außer sie verletzt die Menschenwürde oder ist erkennbar strafbar ([§ 36 Beamtenstatusgesetz](https://www.gesetze-im-internet.de/beamtstg/__36.html)). Wer Widerspruch als Teil seiner Aufgabe versteht, erhebt ihn auch eher: Das ergab eine Befragung von 653 Leitern der Innenrevision ([Miceli, Near & Schwenk 1991](https://doi.org/10.1177/001979399104500108), Selbstauskunft).
@@ -169,8 +171,9 @@ Das deutsche Recht macht den Widerspruch heute zur Dienstpflicht. Beamte haben B
 - **[[Goetz Aly — Teufelspakt zwischen Volk und Fuehrung#Integration durch Mitschuld — Das Schattenspiel|Götz Aly]]:** Freundliche Nachbarn hielten Juden länger am Ort und damit in der Falle; die besten sagten: „Geht, so schnell ihr könnt.“
 - **[[Zeitgeist/Renate Aris — Wir hatten keine Kindheit#Die Winteräpfel|Renate Aris]]:** Ein Bekannter versteckte die Neunjährige mit Mutter und Bruder hinter einer Tür voller Äpfel; andere warfen ein Brot über den Zaun oder ließen die Kinder schlafen. „Solche Menschen gab es auch, leider viel zu wenige.“
 
-<details><summary>Weitere Stimmen (11)</summary>
+<details><summary>Weitere Stimmen (12)</summary>
 
+- **[[Frank Rexroth — Die Grosse Pest 1348#Januar 1349|Frank Rexroth]]:** Viele Judenmorde von 1348 und 1349 beruhten auf „Planung und Beratung“ von Räten und Herren, nicht auf dem Pöbel; sie zeigen, dass sich Wut lenken lässt für Zwecke, von denen öffentlich keiner spricht.
 - **[[Immanuel Kant — Was ist Aufklärung?#Gehorchen im Amt, widersprechen als Mensch|Immanuel Kant]]:** Gebieten Menschen etwas, das in sich böse ist, darf und soll man ihnen nicht gehorchen; einen Aufstand verbietet er trotzdem, auch gegen Tyrannen.
 - **[[Al Jazeera — Stephen Millers Krieg#Obama hat auch abgeschoben|Janet Napolitano]]:** Die Heimatschutzministerin mit den Abschieberekorden unter Obama setzte Prioritäten; erst ohne sie werde der Vollzug zur Jagd auf alle, und das Ministerium verstand sich bei allen Problemen als regelgebunden, so Naureen Shah.
 - **[[Alexander Thiele — Rechtspopulismus und der demokratische Verfassungsstaat#Wer verteidigen will, muss aufstehen|Jenny Günther]]:** Beamte halten die Grundordnung nur, solange sie sehen, dass die oben sie auch halten; sonst heißt das Signal „ihr steht allein“.
@@ -257,6 +260,7 @@ Vor Gericht wird aus dem Dabeisein eine Schuldfrage. Im Frankfurter Auschwitz-Pr
 
 | Datum | Note | vertieft |
 |---|---|---|
+| 26.12.2026 | [[Frank Rexroth — Die Grosse Pest 1348#Muss eine Seuche Hass bringen?\|Frank Rexroth — Die Große Pest 1348]] | Was hält Menschen davon ab? Schutz in der Pestzeit: Nürnberger Rat 1348, Albrecht II., Städtevergleich (Jedwab u. a. 2019) · Rexroth als Stimme |
 | 25.12.2026 | [[Denker/Stefan Kuehl — Wie aus Nationalsozialisten Demokraten wurden#Macht Gemeinschaft blind?\|Stefan Kühl — Wie aus Nationalsozialisten Demokraten wurden]] | Gehorsam, Gruppe oder Gelegenheit? Lügen für die eigene Firma (Luan u. a. 2022, Dadaboyev u. a. 2023) · Kühl als Stimme |
 | 10.10.2026 | [[Hannah Arendt — Die Banalität des Bösen#Nachbesprechung|Hannah Arendt — Die Banalität des Bösen]] | Gründungsnote. Gedankenlos oder überzeugt: Stangneth, Cesarani, Lozowick, Wolin, Benhabib, Bernstein, Browning, Welzer, Kühl · Gehorsam oder Gruppe: Burger 2009, Doliński 2017, Meta-Milgram 2014, Haslam/Reicher, Perry, Caspar 2016 |
 | 10.10.2026 | [[Harald Welzer — Toetungsarbeit#Nachbesprechung|Harald Welzer — Tötungsarbeit]] | Gedankenlos oder überzeugt: Römer 2013, Mann 2000, Knox, Neitzel 2013, Browning 2025, Westermann 2016, Leader Maynard 2014 · Welzer als Kernstimme in „Gehorsam, Gruppe oder Gelegenheit?“ |

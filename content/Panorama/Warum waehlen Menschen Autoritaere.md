@@ -565,6 +565,10 @@ Wenn eine Demokratie keine gemeinsame Zukunft mehr beschreibt, bekommt Zulauf, w
 
 Dort geht es um das Verhältnis aller zueinander, hier um die Wähler einer Seite. Beide treffen sich am Graben um die AfD.
 
+### → [[Geistesblitz/Frank Rexroth — Die Grosse Pest 1348#Januar 1349|Frank Rexroth — Die Große Pest 1348]]
+
+Die Pogrome, mit denen Voigtländer und Voth rechnen, von nahem. Der Historiker Frank Rexroth unterscheidet spontane Gewalt von geplanter. Für die Studie heißt das nach unserer Lesart: Ein Pogrom zeigt den Hass am Ort und manchmal auch das Kalkül des Rates.
+
 ---
 
 ## Weiterdenken

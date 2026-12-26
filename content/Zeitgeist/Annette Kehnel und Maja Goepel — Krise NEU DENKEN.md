@@ -274,6 +274,10 @@ Kehnel führt die Ostindische Kompanie als Zeichen der Blüte. Bei Orain steht d
 
 Boccaccios junge Leute verlassen das sterbende Florenz; Kehnel hört darin den Satz „flieht, ihr Narren“ [▶ 40:30](https://www.youtube.com/watch?v=Mq12M0NquRk&t=2430). Die Romanistin Franziska Meier liest das *Decameron* gegen den Strich, als Infragestellen der Gewissheiten einer Gesellschaft.
 
+### → [[Geistesblitz/Frank Rexroth — Die Grosse Pest 1348#Drei der besten Häuser|Frank Rexroth — Die Große Pest 1348]]
+
+Kehnel erklärt die Pogrome der Pestzeit aus Ohnmacht, die zur Wut wird. Der Historiker Frank Rexroth legt eine Urkunde daneben, in der ein König Häuser verschenkt, deren Bewohner noch leben: Viele der Morde waren geplant.
+
 ---
 
 ## Weiterdenken

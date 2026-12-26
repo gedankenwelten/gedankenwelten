@@ -396,6 +396,9 @@ Die Gegenstimme zu Niess' 1918, eine Tagesnote zum 12. November. Die Historikeri
 
 Bajohrs Befund in einer Person: Kluge war gegen den Pogrom, „sehr dagegen“, und nennt im selben Interview als Goebbels’ Ziel, die Juden aus Ämtern und Banken „auszuschalten“.
 
+### → [[Geistesblitz/Frank Rexroth — Die Grosse Pest 1348#Januar 1349|Frank Rexroth — Die Große Pest 1348]]
+
+Unsere Nachbesprechung nennt eine Studie, nach der 1938 häufiger Synagogen beschädigt wurden, wo es zur Pestzeit Pogrome gegeben hatte. Rexroth erzählt von diesen Pogromen, davon, dass viele geplant waren, und davon, dass in den Berichten trotzdem gern der Pöbel schuld war.
 
 ---
 

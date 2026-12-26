@@ -295,6 +295,10 @@ Die angehende Rabbinerin Helene Braun will, dass Jüdinnen und Juden als lebendi
 
 Gedenken unter einem Staat, der es kleinhalten wollte: Beerdigung früh um acht, ein Freund den Tag über verhört, und eine Traueranzeige in der SED-Zeitung wurde zum Widerstand. 1999 wurde das Gefängnis in Gera abgerissen, nur das besetzte Torhaus blieb.
 
+### → [[Geistesblitz/Frank Rexroth — Die Grosse Pest 1348#Zwei Sätze an unverdächtiger Stelle|Frank Rexroth — Die Große Pest 1348]]
+
+Noch in der Auflage von 1973 widmete ein deutsches Standardwerk den Judenmorden der Pestzeit nur zwei Sätze, erzählt der Historiker Frank Rexroth. Die Namen der Nürnberger Toten kennen wir, weil ihre Gemeinde sie in ihr Memorbuch schrieb.
+
 ---
 
 ## Weiterdenken

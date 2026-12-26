@@ -75,6 +75,7 @@ tags: [denker-vita, literatur, literaturwissenschaft, frankreich, italien, gesun
 - [[DenkerVita/Carlo Cipolla|Carlo Cipolla]] — Zwei Kenner Italiens über die Pest. Cipolla las sie in den Akten toskanischer Gesundheitsämter des 17. Jahrhunderts und fand Verwaltung, die Leben rettete; Meier liest sie bei Boccaccio und Camus und findet, was dieselbe Ordnung dem Einzelnen nimmt.
 - [[DenkerVita/Emmanuel Levinas|Emmanuel Levinas]] — Die Szene, die Meier ins Zentrum stellt, das lange Sterben eines Kindes, liegt nahe an Levinas' *Das sinnlose Leiden*, das jede Rechtfertigung fremden Leidens die Quelle aller Unmoral nennt. Sein Dritter, mit dem aus der Ethik des einen Gesichts Recht und Institutionen werden, markiert den Übergang, an dem Rieux bei ihr den Einzelfall aus dem Blick verliert.
 - [[DenkerVita/Alice Kaplan|Alice Kaplan]] — Zwei Romanistinnen, die Camus von der Form und vom Weg seiner Bücher her lesen statt von der Lehre: Meier die Chronik der *Pest*, Kaplan die Übersetzung und Vermarktung des *Fremden*.
+- [[DenkerVita/Frank Rexroth|Frank Rexroth]] — Göttinger Kollege, der drei Wochen vor ihr über die Pest von 1348 sprach. Er befragt Boccaccio nach den Symptomen, sie danach, was die Seuche mit den Gewissheiten einer Gesellschaft macht.
 
 ## Gedankenwelten-Notes
 

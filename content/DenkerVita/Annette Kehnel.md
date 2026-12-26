@@ -134,6 +134,7 @@ Laut wurde Widerspruch aus der Geschichtsvermittlung. Der YouTube-Kanal Geschich
 - [[DenkerVita/Elinor Ostrom]] — Ostrom zählte in Feldstudien, was Kehnel am Bodensee erzählt: Nutzer, die sich ihre Regeln selbst geben. Ostrom selbst warnte vor Patentrezepten, auch vor dem Gemeinschaftseigentum.
 - [[DenkerVita/Garrett Hardin]] — Hardins Tragödie ist die These, gegen die Kehnel erzählt; 1998 nahm er selbst die geregelte Allmende aus ihr heraus.
 - [[DenkerVita/Silke Leopold|Silke Leopold]] — Die Musikwissenschaftlerin erzählt von der Krippe des Franziskus in Greccio und davon, wie die Idee in die Paläste wanderte. Kehnel hat über die Franziskaner geforscht; die Verbindung ist unsere.
+- [[DenkerVita/Frank Rexroth|Frank Rexroth]] — Auch er trägt Fragen der Gegenwart ins Mittelalter und zurück, um die eigene Zeit als eine von vielen Möglichkeiten zu sehen. Kehnel findet dort Vorbilder für gemeinsames Wirtschaften, er stößt in London auf eine Obrigkeit, die den Armen hilft und sie verfolgt (unsere Gegenüberstellung).
 
 ---
 
