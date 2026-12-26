@@ -8,7 +8,7 @@ aliases:
 
 # Datenschutzerklärung
 
-Stand: 6. November 2026
+Stand: 26. Dezember 2026
 
 ## 1. Verantwortlicher
 
@@ -108,6 +108,7 @@ Der MCP-Server (Model Context Protocol) ermöglicht die semantische Suche über 
 | **IP-Adressen** | Die Verbindung läuft über Cloudflare (Proxy). Damit niemand den Server überlastet, zählt er die Anfragen je IP-Adresse; die Adresse bleibt dafür **höchstens 60 Sekunden im Arbeitsspeicher** und wird **nicht gespeichert und nicht geloggt**. Wer über einen KI-Dienst wie Claude verbunden ist, erscheint dabei mit einer Adresse dieses Dienstes, nicht mit der eigenen. |
 | **Nutzungszählung** | Damit wir wissen, ob der Zugang gebraucht wird, zählt der Server **je Tag nur Summen**: wie viele Gespräche ihn benutzt haben, in wie vielen Gesprächen eine Note geöffnet wurde (nur ihr Titel; je Gespräch wird eine Note einmal gezählt) und wie oft jedes Werkzeug aufgerufen wurde (etwa „Suche“, „Suche mit Zeitraum“ oder „neueste Notes, letzte 7 Tage“; nur der Name des Werkzeugs, bei den neuesten Notes der gewählte Zeitraum). Ob zwei Aufrufe zum selben Gespräch gehören, erkennt er an der offenen Verbindung; das merkt er sich **nur im Arbeitsspeicher bis Mitternacht**. Gespeichert werden ausschließlich die Summen. **Keine Suchanfragen, keine Suchtreffer, keine Adressen, keine Uhrzeiten, keine Kennungen.** Ein Rückschluss auf Personen ist nicht möglich. |
 | **Server-Protokoll** | Es gibt **kein Zugriffsprotokoll**. Das technische Protokoll enthält nur Betriebsmeldungen des Servers (Start, interne Datenbankabfragen, Fehler), keine Adressen und keine Suchanfragen, und wird fortlaufend überschrieben. |
+| **Nachrichten an uns** | Nur wenn du deinen Assistenten ausdrücklich bittest, uns etwas zu schreiben. Gespeichert werden der **Text**, die **Note**, um die es geht, und der **Zeitpunkt**. Es gibt kein Feld für Namen oder E-Mail-Adresse; steht eine E-Mail-Adresse im Text, wird sie vor dem Speichern entfernt. Wir lesen die Nachricht, um den Hinweis zu prüfen, auch mit Hilfe eines KI-Dienstes. Rechtsgrundlage ist die mit dem Absenden erteilte Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Wer seine Nachricht gelöscht haben möchte, schreibt an [luc@gedankenwelten.org](mailto:luc@gedankenwelten.org) und nennt ungefähr Wortlaut und Zeitpunkt. |
 | **Inhalte der Gedankenwelten** | Alle durchsuchbaren Inhalte sind öffentlich auf [gedankenwelten.org](https://gedankenwelten.org) verfügbar. |
 
 ### Keine Nutzerverfolgung
@@ -116,7 +117,7 @@ Der MCP-Server:
 - speichert **keine Nutzerprofile**
 - verwendet **kein Tracking**
 - gibt **keine Daten an Dritte** weiter
-- verarbeitet **keine personenbezogenen Daten** über die technische Verbindung hinaus
+- verarbeitet **keine personenbezogenen Daten** über die technische Verbindung hinaus, außer du schreibst sie selbst in eine Nachricht an uns
 - zählt nur, **wie oft** er benutzt wird, **welche Notes** dabei geöffnet und **welche Werkzeuge** aufgerufen werden, als Tagessummen ohne Bezug zu Personen
 
 ### Datenweitergabe
@@ -133,7 +134,7 @@ Alle Inhalte auf gedankenwelten.org sind öffentlich zugänglich. Direkte Zitate
 
 ## 5. Ihre Rechte
 
-Abgesehen von freiwillig übermitteltem Feedback (siehe oben) speichern wir keine Daten, die einer Person zugeordnet werden können; die DSGVO-Betroffenenrechte (Auskunft, Löschung, Berichtigung, Widerruf, Widerspruch) gelten uneingeschränkt. Wenden Sie sich dafür oder bei sonstigen Fragen an: [luc@gedankenwelten.org](mailto:luc@gedankenwelten.org)
+Abgesehen von freiwillig übermitteltem Feedback und Nachrichten (siehe oben) speichern wir keine Daten, die einer Person zugeordnet werden können; die DSGVO-Betroffenenrechte (Auskunft, Löschung, Berichtigung, Widerruf, Widerspruch) gelten uneingeschränkt. Wenden Sie sich dafür oder bei sonstigen Fragen an: [luc@gedankenwelten.org](mailto:luc@gedankenwelten.org)
 
 ---
 

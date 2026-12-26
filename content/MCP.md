@@ -2,7 +2,7 @@
 title: Die Gedankenwelten im Gespräch
 description: Man kann die Gedankenwelten lesen. Man kann sie auch fragen und sich vorlesen lassen, mit dem eigenen KI-Assistenten, ohne Anmeldung.
 date: 2026-05-31
-aktualisiert: 2026-11-12
+aktualisiert: 2026-12-26
 tags: []
 aliases:
   - MCP Server
@@ -53,7 +53,7 @@ Ich möchte die Gedankenwelten (gedankenwelten.org) an dich anschließen. Das is
 
 Adresse: https://mcp.gedankenwelten.org/mcp
 Transport: Streamable HTTP
-Anmeldung: keine, der Zugang ist öffentlich und nur lesend
+Anmeldung: keine, der Zugang ist öffentlich
 
 Frag mich bitte zuerst, welche App ich benutze und auf welchem Gerät. Dann führ mich Schritt für Schritt durch die Einrichtung, immer nur einen Schritt auf einmal, und warte, bis ich ihn erledigt habe. Wenn du nicht sicher weißt, wo eine Einstellung in meiner App liegt, sag das ehrlich, statt zu raten. Falls meine App keine MCP-Server unterstützt, sag es mir.
 
@@ -66,7 +66,17 @@ Wer den Zugang schon vor dem 7. November 2026 eingerichtet hat, verbindet ihn am
 
 Die Antwort schreibt dein Assistent, nicht wir. Er arbeitet mit unseren Texten, aber er fasst zusammen, wählt aus und kann sich irren.
 
-Wir können uns auch irren, und es kommt vor. Finden wir einen Fehler, berichtigen wir ihn und schreiben mit Datum dazu, was falsch war. Nimm eine Note darum als Einladung zum Mitdenken und nicht als letztes Wort. Die Links in den Antworten führen zur Note, und dort stehen die Quellen. Wo es dir auf eine Aussage ankommt, lies bis dorthin zurück. Und wenn dir ein Fehler auffällt, schreib uns.
+Wir können uns auch irren, und es kommt vor. Finden wir einen Fehler, berichtigen wir ihn und schreiben mit Datum dazu, was falsch war. Nimm eine Note darum als Einladung zum Mitdenken und nicht als letztes Wort. Die Links in den Antworten führen zur Note, und dort stehen die Quellen. Wo es dir auf eine Aussage ankommt, lies bis dorthin zurück. Und wenn dir ein Fehler auffällt, sag es uns, auch über deinen Assistenten.
+
+## Uns etwas sagen
+
+Dir fällt beim Lesen ein Fehler auf, oder du vermisst eine Quelle? Dann bitte deinen Assistenten, uns Bescheid zu geben, zum Beispiel: „Sag den Gedankenwelten, dass die Jahreszahl in der Leonardo-Note nicht stimmt.“ Er soll dir den Text zeigen, bevor er ihn abschickt. Am meisten hilft uns die genaue Stelle und eine Quelle.
+
+Ein Mensch liest jede Nachricht. Wir prüfen sie an der Quelle, und wenn du recht hast, berichtigen wir die Note, mit Datum. Antworten können wir auf diesem Weg nicht, denn es gibt absichtlich kein Feld für Namen oder Adresse. Wenn du eine Antwort möchtest, schreib uns eine Mail.
+
+Kennt dein Assistent diese Möglichkeit noch nicht, trenn den Zugang einmal und füg ihn wieder hinzu.
+
+## Kosten und Kontakt
 
 Du zahlst nichts an uns. Den Assistenten nutzt du mit deinem eigenen Konto, die Gedankenwelten stellen nur den Stoff zum Nachdenken bereit.
 
@@ -74,13 +84,13 @@ Wenn dir beim Fragen oder Zuhören etwas fehlt oder stört: [luc@gedankenwelten.
 
 ## Datenschutz
 
-Der Zugang braucht keine Anmeldung und vergibt keine Kennungen. Fragen werden weder gespeichert noch protokolliert, es gibt kein Zugriffsprotokoll und keine Nachverfolgung. Zum Schutz vor Überlastung zählt der Server die Anfragen je IP-Adresse höchstens 60 Sekunden lang im Arbeitsspeicher; auf die Platte wird nichts geschrieben.
+Der Zugang braucht keine Anmeldung und vergibt keine Kennungen. Nur wenn du uns ausdrücklich eine Nachricht schickst, wird deren Text mit Zeitpunkt gespeichert. Fragen werden weder gespeichert noch protokolliert, es gibt kein Zugriffsprotokoll und keine Nachverfolgung. Zum Schutz vor Überlastung zählt der Server die Anfragen je IP-Adresse höchstens 60 Sekunden lang im Arbeitsspeicher; diese Adressen werden nicht auf die Platte geschrieben.
 
 Um zu wissen, ob der Dienst überhaupt genutzt wird, führt der Server Tagessummen und sonst nichts: in wie vielen Gesprächen er genutzt wurde, in wie vielen Gesprächen jede Note geöffnet wurde (nur der Titel, einmal je Gespräch) und wie oft jedes Werkzeug aufgerufen wurde (nur der Name, bei den neuesten Notes auch der gewählte Zeitraum). Ob zwei Anfragen zum selben Gespräch gehören, weiß der Server nur aus der offenen Verbindung, und das auch nur bis Mitternacht im Arbeitsspeicher. Keine Fragen, keine Suchergebnisse, keine Adressen, keine Uhrzeiten, keine Kennungen. Mehr in der [[Datenschutz|Datenschutzerklärung]].
 
 ## Für Entwickler
 
-Der Server spricht das Model Context Protocol (MCP) über **Streamable HTTP**, öffentlich und nur lesend.
+Der Server spricht das Model Context Protocol (MCP) über **Streamable HTTP**, öffentlich und ohne Anmeldung. An den Notes ändern kann darüber niemand etwas.
 
 ```
 https://mcp.gedankenwelten.org/mcp
@@ -109,6 +119,7 @@ https://mcp.gedankenwelten.org/mcp
 | `list_thinkers` | Alle Denker-Notes und Porträts mit ihren Themen. |
 | `explore_connections` | Zu einem Thema die verbundenen Notes; mit `note=` die Nachbarn einer Note: ausgehende Verweise, Rückverweise und nahe, noch unverbundene Notes. |
 | `find_sources` | Die Quellen hinter einem Thema oder einer Note: Bücher, Studien (mit DOI), Videos, Artikel. Nach Art filterbar. |
+| `send_feedback` | Eine Nachricht an die Redaktion, etwa ein Fehlerhinweis. In zwei Schritten: erst die Vorschau, dann mit `confirmed_by_user=true` abschicken. Begrenzt in Länge und Zahl. |
 
 **Technik**
 
@@ -118,11 +129,11 @@ https://mcp.gedankenwelten.org/mcp
 | Suchindex | Qdrant, nach Abschnitten; dazu ein Verzeichnis der Quellen |
 | Einbettung | BAAI/bge-m3 (1024 Dimensionen), Vektorsuche |
 | Sprache | vor allem Deutsch; Fragen auf Englisch funktionieren auch |
-| Zugriff | nur lesend, ohne Anmeldung, keine Nutzerdaten (siehe oben) |
+| Zugriff | ohne Anmeldung; lesend, dazu Nachrichten an die Redaktion (`send_feedback`) |
 
 ## In English
 
-Gedankenwelten ("thought worlds") is a curated, mostly German collection of notes on philosophy, democracy, psychology and current affairs. Connect it to any MCP-capable assistant at `https://mcp.gedankenwelten.org/mcp` (Streamable HTTP, no login, read-only). In Claude: *Settings → Connectors → Add connector*, paste the address. Ask in English or German; your assistant searches the notes, links every note it draws from, finds the sources behind a claim and can read notes aloud section by section. Your assistant can be wrong, and so can we: corrections are dated and stay visible in the note, so check the sources where it matters. No queries are stored; see the privacy section above.
+Gedankenwelten ("thought worlds") is a curated, mostly German collection of notes on philosophy, democracy, psychology and current affairs. Connect it to any MCP-capable assistant at `https://mcp.gedankenwelten.org/mcp` (Streamable HTTP, no login). In Claude: *Settings → Connectors → Add connector*, paste the address. Ask in English or German; your assistant searches the notes, links every note it draws from, finds the sources behind a claim and can read notes aloud section by section. Your assistant can be wrong, and so can we: corrections are dated and stay visible in the note, so check the sources where it matters. If you spot a mistake, ask your assistant to tell us. No queries are stored, only messages you choose to send us; see the privacy section above.
 
 ---
 
