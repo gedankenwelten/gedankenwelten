@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*493 Notes — automatisch generiert · nach Thema sortiert*
+*494 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -517,6 +517,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Veronika Grimm — Der Preis als Signal (Jung & Naiv 612)|Veronika Grimm — Der Preis als Signal (Jung & Naiv 612)]] — Eine Wirtschaftsweise verteidigt den Preis als das Signal, das eine Gesellschaft durch die Knappheit lenkt. Dreieinhalb Stunden lang will der Interviewer wissen, für wen es arbeitet.
 - [[Zeitgeist/WDR — Schmutzige Schokolade|WDR — Schmutzige Schokolade: Sie zahlen für unseren Genuss]] — Zwei Jungen mit eitrigen Machetenwunden, ein Bauer, der Kinder kauft, ein Fluss voller Glyphosat — und eine Insel, auf der Kakao ohne Kinder wächst. Eine Reise vom Osterhasen zurück zur Bohne.
 - [[Zeitgeist/Yanis Varoufakis — Technofeudalism|Yanis Varoufakis — Technofeudalism]] — Wer amazon.com betritt, verlässt den Markt, sagt Yanis Varoufakis. Profit werde zum Tribut, der Kapitalismus sei vorbei. Was an der These trägt und warum ihr gerade Linke widersprechen.
+- [[Zeitgeist/ZDF Magazin Royale — Wie Superreiche legal das Finanzamt dribbeln|ZDF Magazin Royale — Wie Superreiche legal das Finanzamt dribbeln]] — Wer eine Firma für Hunderte Millionen bekommt, wird geprüft wie ein Bedürftiger: Hat er genug auf dem Konto für die Steuer? Ein Kind hat meist nur Knete. Jan Böhmermann erklärt die Erbschaftsteuer als Mitleidsnummer.
 - [[Zeitgeist/Maurice Hoefgen — Marcel Fratzscher entlarvt 10 Wirtschaftsmythen|Zehn Wirtschaftsmythen, zwei Widerlegungen]] — Zwei progressive Ökonomen räumen dieselben Denkfehler ab — und geraten sich über die Bilder in die Haare, mit denen man sie abräumt.
 
 ### KI & Technologie

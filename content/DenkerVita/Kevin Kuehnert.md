@@ -142,8 +142,9 @@ Gegen die radikale Rechte zieht er eine klare Linie. Für den übrigen Streit sa
 - [[Panorama/NoAfD#Was hilft?|NoAfD — Was hilft?]] — ein Verfahren nur mit realistischer Erfolgsaussicht, und kein Verbot nimmt die Gedanken aus der Gesellschaft.
 - [[Panorama/Autoritaerer Internationalismus#Das Problem|Autoritärer Internationalismus — Das Problem]] — sein „Sondersystem“ als die Politikerfassung der Tech-Oligarchie, die das Panorama kartiert.
 
-<details><summary>Weitere Notes, die sich auf ihn beziehen (13)</summary>
+<details><summary>Weitere Notes, die sich auf ihn beziehen (14)</summary>
 
+- [[Zeitgeist/ZDF Magazin Royale — Wie Superreiche legal das Finanzamt dribbeln|ZDF Magazin Royale — Wie Superreiche legal das Finanzamt dribbeln]] — fragt ihn im Foyer des Bundesverfassungsgerichts, warum er nicht reich ist.
 - [[Zeitgeist/Martin Oetting — Erbschaftsteuer, Reiche und das ZDF|Martin Oetting — Erbschaftsteuer, Reiche und das ZDF]] — rechnet ein ähnliches Beispiel durch, ein Depot gegen eine Firma, am Fall eines klagenden Neffen; dort auch der Faktencheck zur Stundung.
 - [[Zeitgeist/Die Anstalt — Warum Wohnen unbezahlbar wird|Die Anstalt — Warum Wohnen unbezahlbar wird]] — führt seine Wohngeld-Rechnung als Szene vor, mit Wien als Gegenbild.
 - [[Zeitgeist/Valentiner und Moini - GFF-Gutachten AfD verfassungswidrig|Valentiner und Moini — GFF-Gutachten]] — sein „heiliger Schein“ gegen das juristische Gutachten.

@@ -276,6 +276,10 @@ Ein gutes halbes Jahr vor dem Film nannte die Runde die Reform ein Symbol dieser
 
 Was neben dem Regelsatz steht, wenn er nicht reicht: die Tafel. Die ARTE-Doku zeigt den Vordruck eines Sozialamts, auf dem die Tafel schon zum Ankreuzen steht, und in Magdeburg Bürgergeld-Bezieher, die unter Androhung von Kürzungen Gemüse für die Tafel anbauen. Der Satz des Erzählers, die Lebensmittelpreise stiegen schneller als die Leistungen, reibt sich mit der IW-Rechnung hier.
 
+### → [[Zeitgeist/ZDF Magazin Royale — Wie Superreiche legal das Finanzamt dribbeln#Der Schwenk nach unten|ZDF Magazin Royale — Wie Superreiche legal das Finanzamt dribbeln]]
+
+Das Gegenstück am anderen Ende der Vermögensleiter: eine Prüfung, bei der die geschenkte Firma nicht mitzählt. Die Sendung endet mit Politikersätzen zum Bürgergeld. Dass wir die beiden Prüfungen nebeneinanderlegen, ist unsere Einordnung.
+
 ---
 
 ## Weiterdenken

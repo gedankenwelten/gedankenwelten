@@ -6,6 +6,17 @@ tags:
   - links
 ---
 
+## ZDF Magazin Royale — Wie Superreiche legal das Finanzamt dribbeln (2026)
+
+| | |
+|---|---|
+| **Sendung** | [Wie $uperreiche komplett legal das Finanzamt dribbeln](https://www.youtube.com/watch?v=ZnrkxBiVO_E) (ZDF Magazin Royale, 13.11.2026) |
+| **Reaktion** | [Maurice Höfgen, Geld für die Welt](https://www.youtube.com/watch?v=Rxb6nrWV44g) (25.12.2026) |
+| **Zahlen** | [Destatis, Erlasse nach § 28a](https://www.destatis.de/DE/Themen/Staat/Steuern/Weitere-Steuern/Tabellen/erbschaftsteuer-steuererlasse-verschonungsbedarfspruefung.html) · [Jirmann 2022](https://www.netzwerk-steuergerechtigkeit.de/wp-content/uploads/2026/10/FES-FGZ__NetzwerkSteuergerechtigkeit__RZ-Web__22-11-29.pdf) · [Bundestagsdrucksache 21/4304](https://dserver.bundestag.de/btd/21/043/2104304.pdf) · [DIW für Karlsruhe](https://www.diw.de/documents/dokumentenarchiv/17/diw_01.c.1022950.de/stellungndiw_erbstuntverguenst_v261013_sbach_bf.pdf) |
+| **Lobby und Gegenrede** | [Greenpeace, Der Club der Superreichen](https://www.greenpeace.de/publikationen/Recherche_Stiftung_Familienunternehmen.pdf) · [Antwort der Stiftung](https://www.familienunternehmen.de/de/news/enthuellt-was-offen-da-liegt) |
+| **Notiz** | [[Zeitgeist/ZDF Magazin Royale — Wie Superreiche legal das Finanzamt dribbeln]] |
+| **Transkripte** | `Gedankenwelten/Transkripte/ZDFMagazinRoyale_Erbschaftsteuer_Transkript.txt` · `Gedankenwelten/Transkripte/Hoefgen_MagazinRoyale_Reaktion_Transkript.txt` |
+
 ## Leopoldina — Was nach der Infektion bleibt (2026)
 
 | | |

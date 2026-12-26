@@ -212,6 +212,9 @@ Dieselbe Lobby, dasselbe Kommentarformat, umgekehrtes Urteil: Oetting wirft eine
 
 Biebricher sieht in Familienunternehmen eine eigene Kapitalfraktion und erinnert daran, dass ihr Verband in der Eurokrise gegen die Hilfen für Griechenland stand. Die Nachbesprechung hält Spenden und Umfragen daneben, und die stützen das nur zum Teil.
 
+### → [[Zeitgeist/ZDF Magazin Royale — Wie Superreiche legal das Finanzamt dribbeln#Wer spricht, wenn die Familienunternehmen sprechen?|ZDF Magazin Royale — Wie Superreiche legal das Finanzamt dribbeln]]
+
+Höfgens Kommentar zu einem anderen Haus mit ähnlichem Namen, der Stiftung Familienunternehmen. Die Nachbesprechung dort fragt, was über deren Einfluss belegt ist und was nicht.
 
 ---
 

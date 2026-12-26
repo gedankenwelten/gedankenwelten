@@ -44,7 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Was der Westen ist, lässt sich nicht sagen, meint der Historiker Sebastian Conrad. Fragen lässt sich, was Menschen tun, wenn sie „Westen“ sagen: einladen, abgrenzen oder ablenken.
 
-> → *77 weitere in* [[Zeitgeist]]
+> → *78 weitere in* [[Zeitgeist]]
 
 ### Geistesblitz
 
@@ -80,6 +80,10 @@ Die Gedankenwelten (luc)
 >
 > Vom Willen zur Tat: Woran bleibt eine Demokratie hängen, wer berät und wer entscheidet, muss sie langsam sein, was kostet ein gebrochenes Versprechen, wer bewacht die Handelnden, und mit wem fängt sie nach einer Diktatur neu an? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
 
+> **26.12.** — [[Panorama/Wie viel Reichtum vertraegt eine Demokratie|Wie viel Reichtum verträgt eine Demokratie?]]
+>
+> Was bewirkt eine Vermögensteuer, was darf man erben, braucht Reichtum eine Grenze, wem gehört was, wem gehören die Emissionen, und ist Neid ein Argument? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
+
 > **26.12.** — [[Panorama/Wer bestimmt wie erinnert wird|Wer bestimmt, wie erinnert wird?]]
 >
 > Eine Gemeinde, ein Amt, eine Regierung, ein geteiltes Land: Fünf offene Fragen danach, wem ein Gedenken gehört, was Macht an der Erinnerung ändern kann, ob Erinnerung schützt, wessen Tote erinnert werden und ob die Wahrheit versöhnt.
@@ -87,10 +91,6 @@ Die Gedankenwelten (luc)
 > **26.12.** — [[Panorama/Was bewirkt Strafe|Was bewirkt Strafe?]]
 >
 > Härter oder weicher? Die Forschung fragt anders: wie sicher die Folge kommt, was die Haft aus dem Bestraften macht, und was die Strafe dem schuldet, dem Unrecht geschah.
-
-> **26.12.** — [[Panorama/Was schuldet der Staat den Armen|Was schuldet der Staat den Armen?]]
->
-> Wann ist jemand arm, wie viel braucht ein Mensch, hilft Arbeit heraus, wohin fließt das Geld, und warum holen so viele es nicht ab? Fünf offene Fragen an den Sozialstaat.
 
 > → *31 weitere in* [[Panorama]]
 

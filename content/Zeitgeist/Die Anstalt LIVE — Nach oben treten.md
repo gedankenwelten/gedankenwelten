@@ -306,6 +306,10 @@ Dort beschreibt ein Mitarbeiter das kurze Zusammenzucken bei der Themenverteilun
 
 Für Adorno und Horkheimer ist das Lachen im Vergnügungsbetrieb ein Betrug am Glück. Dass von Wagner mit zwölf Zeitung las, um einen Witz zu verstehen, ist kein Gegenbeweis, aber ein hübscher Einwand.
 
+### → [[Zeitgeist/ZDF Magazin Royale — Wie Superreiche legal das Finanzamt dribbeln#Wer sind die Familienunternehmer?|ZDF Magazin Royale — Wie Superreiche legal das Finanzamt dribbeln]]
+
+Ein Fall zur Frage, ob man den Mann treffen soll oder die Einrichtung. Böhmermann verspottet den Cheflobbyisten und erklärt den Paragrafen, in einer Sendung.
+
 ---
 
 ## Weiterdenken

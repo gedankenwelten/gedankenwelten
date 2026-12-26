@@ -312,6 +312,10 @@ Zwei Wochen später kehren die „Steuerlügen“ als Kurzform wieder, verbunden
 ### → [[Zeitgeist/Martin Oetting und Riwan Driouich — Braucht die Wirtschaft die Autoritaeren|Martin Oetting und Riwan Driouich — Braucht die Wirtschaft die Autoritären?]]
 Dieselbe Frage im größeren Rahmen: wessen Kapital arbeitet, und was passiert mit einer Gesellschaft, deren Kuchen nicht mehr wächst.
 
+### → [[Zeitgeist/ZDF Magazin Royale — Wie Superreiche legal das Finanzamt dribbeln#Justus hat am Stichtag nichts|ZDF Magazin Royale — Wie Superreiche legal das Finanzamt dribbeln]]
+
+Im November 2026 erklärte Jan Böhmermann dieselbe Prüfung als Mitleidsnummer, mit einem erfundenen Erben namens Justus. Dort steht auch, was die Statistik seit 2021 über die Erlasse sagt und warum die bekannteste Zahl, die 40 beschenkten Kinder, wohl zum großen Teil zum alten Recht gehört.
+
 ---
 
 ## Weiterdenken

@@ -2441,3 +2441,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Hillary Johnson
 **Status:** ✓ Vollanalyse → [[DenkerVita/Hillary Johnson]]
+
+## Jan Böhmermann
+**Status:** ✓ Vollanalyse → [[DenkerVita/Jan Boehmermann]]

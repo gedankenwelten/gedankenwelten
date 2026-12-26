@@ -368,6 +368,10 @@ In der ARTE-Dokumentation vertritt Linartas dieselbe These zum 20. Jahrhundert: 
 
 Dinkel erzählt die lange Vorgeschichte ihres Streits: Familie, Einzelner und Staat ringen seit dem 19. Jahrhundert um das Erbe. Ihrer Talfahrt steht sein Befund entgegen, im Kern sei auch das 20. Jahrhundert eine Zeit der Erben- und Familiengesellschaften gewesen; auf sie bezieht er sich dabei nicht.
 
+### → [[Zeitgeist/ZDF Magazin Royale — Wie Superreiche legal das Finanzamt dribbeln#Kinder haben Knete|ZDF Magazin Royale — Wie Superreiche legal das Finanzamt dribbeln]]
+
+Was Linartas über das Bedürftigrechnen sagt, führt die Satire am Kind mit der Knetmasse vor. Der Faktencheck dort trennt, welche Übertragungen an Kinder vor und welche nach der Reform von 2016 liegen können.
+
 ---
 
 ## Weiterdenken

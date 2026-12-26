@@ -476,6 +476,10 @@ Rehm erwähnt die Hitzeinseln, in denen Arme und Alte wohnen. Dort geht es darum
 
 Die Lücke gibt es auch bei Menschen, die gern gezählt würden, so unsere Zuspitzung. Wie viele in Deutschland Long Covid haben, weiß niemand genau, und die Ökonomin Regina Riphahn verlangt dafür, was Rehm bei den Erbschaften fehlt: Daten, die sich verknüpfen lassen.
 
+### → [[Zeitgeist/ZDF Magazin Royale — Wie Superreiche legal das Finanzamt dribbeln#Was wird da eigentlich geschützt?|ZDF Magazin Royale — Wie Superreiche legal das Finanzamt dribbeln]]
+
+Die Fortsetzung zur Verhandlung: was die Verschonungsbedarfsprüfung prüft, was sie nicht fragt und was das DIW dem Gericht dazu schrieb.
+
 ---
 
 ## Weiterdenken

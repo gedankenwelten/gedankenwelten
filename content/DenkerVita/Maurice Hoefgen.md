@@ -121,6 +121,7 @@ Kritiker werfen ihm Vereinfachung vor — was teilweise stimmt (YouTube-Format b
 
 ## Gedankenwelten-Notes
 
+- [[Zeitgeist/ZDF Magazin Royale — Wie Superreiche legal das Finanzamt dribbeln|ZDF Magazin Royale — Wie Superreiche legal das Finanzamt dribbeln]] — kommentiert die Folge zur Erbschaftsteuer
 - [[Maurice Hoefgen — Florian Bauer entlarvt Familienunternehmer-Lobby]]
 - [[Maurice Hoefgen — Heute Show entlarvt Kanzler Merz]]
 - [[Maurice Hoefgen — Marcel Fratzscher entlarvt 10 Wirtschaftsmythen]]

@@ -114,6 +114,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## B
 
+**[[DenkerVita/Jan Boehmermann|Jan Böhmermann]]** — Satiriker und Moderator (*1981), bis Dezember 2026 mit *Neo Magazin Royale* und *ZDF Magazin Royale* im ZDF; verband Satire mit Recherche, vom Erdoğan-Gedicht bis zu den NSU-Akten, und verlor im Fall Schönbohm vor Gericht
+
 **[[DenkerVita/Grace Blakeley|Grace Blakeley]]** — Britische Autorin (* 1993), nennt sich Marxistin; der Staat ist für sie ein soziales Verhältnis, kein Werkzeug; *Vulture Capitalism* (2024), deutsch *Die Geburt der Freiheit aus dem Geist des Sozialismus*
 
 **[[DenkerVita/Susanne Baer|Susanne Baer]]** — Rechtswissenschaftlerin (*1964), Richterin des Bundesverfassungsgerichts 2011 bis 2023, Präsidentin des Deutschen Juristinnenbundes; nennt das Verfassungsgericht den Sicherheitsgurt der Demokratie; *Rote Linien* (2025)

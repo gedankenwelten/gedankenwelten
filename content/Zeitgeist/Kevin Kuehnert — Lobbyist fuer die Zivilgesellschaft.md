@@ -245,3 +245,7 @@ Kühnerts Tante Susanne hat ein Gegenstück bekommen: Kühnert stellt Goldbarren
 ### → [[Zeitgeist/Maja Goepel, Astrid Deilmann und Siri Hummel — Zivilgesellschaft NEU DENKEN#Ein Verlust, der frei macht|Maja Göpel, Astrid Deilmann und Siri Hummel — Zivilgesellschaft NEU DENKEN]]
 
 Campact erzählt dieselbe Geschichte wie die Finanzwende, mit einem Unterschied: Die eine gab die Gemeinnützigkeit ab, der anderen wurde sie genommen. Beide sagen, es gehe ihnen seither besser. Auch der Gegner mit der Maske kommt dort vor.
+
+### → [[Zeitgeist/ZDF Magazin Royale — Wie Superreiche legal das Finanzamt dribbeln#Hart gewartet|ZDF Magazin Royale — Wie Superreiche legal das Finanzamt dribbeln]]
+
+Kühnert war im Oktober 2026 bei der Verhandlung in Karlsruhe, und das *Magazin Royale* fragte ihn im Foyer, warum einer wie er nicht reich sei. Das Argument, das er hier entwickelt, kommt dort als Witz an und als Zahl.
