@@ -264,7 +264,7 @@ Yu beruft sich auf die Studie von Harris und Fiske: Beim Anblick von Drogenkonsu
 
 ### → [[MONITOR — Sparhammer gegen Jugendliche]]
 
-Beide Notes zeigen dieselbe Kante: Hilfe hängt an einem Geburtstag. MONITOR begleitet den drohenden Wegfall des §41a für junge Volljährige, die *drobs* lebt mit der Folge — einem einzigen Streetworker für alle über 27. Beide machen dieselbe Rechnung auf: Wer an Prävention spart, zahlt später in Psychiatrie, Notaufnahme und Obdachlosenunterkunft.
+Beide Notes zeigen dieselbe Kante: Hilfe hängt an einem Geburtstag. MONITOR besucht junge Volljährige, deren Hilfe nach einem Vorschlag der kommunalen Spitzenverbände wieder im Ermessen des Jugendamts liegen sollte; die *drobs* hat nach eigenen Angaben für alle über 27 einen einzigen Streetworker. In beiden Notes steht die Vermutung, dass frühe Hilfe spätere Kosten spart. Für die Jugendhilfe ist sie plausibel, aber dünn belegt.
 
 ### → [[Heinz Bude — Gesellschaft der Angst]]
 

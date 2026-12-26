@@ -496,7 +496,7 @@ Maas stützt Roessner mit der erlernten Hilflosigkeit: Eltern, die Konflikte weg
 Han teilt Roessners Verdacht, dass eine Welt ohne Widerstand nicht glücklich macht; ohne die „Negativität des Anderen“ kreist das Ich in sich. Bei der Leistung warnt er aber vor dem Druck, den man sich selbst macht: Wir nehmen dem Herrn die Peitsche ab und schlagen uns selbst. So sieht Linns Schreibtisch aus, das ist unsere Lesart. „Mehr Widerstand“ kann also ein Gegenüber meinen oder einen noch strengeren Maßstab.
 
 ### → [[Zeitgeist/MONITOR — Sparhammer gegen Jugendliche|MONITOR — Sparhammer gegen Jugendliche]]
-Hier steht ein Stück der Politik, die dem MDR-Film fehlt: Im Juni 2026 berichtete MONITOR über geplante Kürzungen in der Kinder- und Jugendhilfe, bis hin zu den Übergangshilfen für junge Erwachsene. Lena, 14, zeigt, was hinter dem Wort Jugendhilfe steht, wenn ein Gespräch nicht reicht.
+Hier steht ein Stück der Politik, die dem MDR-Film fehlt: Im Juni 2026 berichtete MONITOR über geplante Kürzungen in der Kinder- und Jugendhilfe, bis hin zu den Hilfen für junge Erwachsene. Eine Sozialarbeiterin und ein 14-jähriges Mädchen zeigen, was hinter dem Wort Jugendhilfe steht, wenn ein Gespräch nicht reicht.
 
 ### → [[DenkerVita/Jonathan Haidt|Jonathan Haidt — DenkerVita]]
 Haidt hat die beiden Thesen des Films als Bücher geschrieben: *The Coddling of the American Mind* über eine Kultur der Sicherheit, die junge Menschen zerbrechlicher mache, Roessners „zu geschützt“, und *The Anxious Generation* über die Smartphone-Kindheit als Ursache der Angst, Kollecks „führen zu“. Die Vita hält den Streit um den Kausalschluss fest, den der Faktencheck hier an Kollecks Satz führt.

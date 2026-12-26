@@ -335,7 +335,7 @@ Was aus Trumps Antwort auf die alte Klage wurde: Die Zölle zahlten vor allem am
 
 ### → [[MONITOR — Sparhammer gegen Jugendliche]]
 
-Das Denken der schwäbischen Hausfrau im Kleinen: Bei der Jugendhilfe zählt die Ausgabe von heute, der Rückfluss von morgen kommt in der Rechnung nicht vor.
+Das Denken der schwäbischen Hausfrau im Kleinen, so unsere Lesart: Im Vorschlagsbuch zur Jugendhilfe steht, was eine Streichung heute spart, die möglichen Folgekosten stehen nicht darin. Den Kommunen, die sparen wollen, fehlt das Geld allerdings wirklich.
 
 ### → [[Panorama/NoAfD|NoAfD]]
 

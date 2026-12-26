@@ -306,7 +306,7 @@ Gabriel will ein Kinderwahlrecht, damit Erwachsene auf Kinder zugehen müssen, u
 
 ### → [[MONITOR — Sparhammer gegen Jugendliche]]
 
-Der Fall, an dem sich „Minderheitenschutz darf nicht von Großzügigkeit abhängen“ messen lassen muss: Die Jugendhilfe ist nach SGB VIII ein Rechtsanspruch und soll trotzdem um Milliarden gekürzt werden. Kathinka Beckmann warnt vor einer Lotterie nach Wohnort, sobald Systeminteressen vor den Anspruch des Einzelnen rücken. Ein Recht hält nur so weit wie das Verfahren, in dem über seinen Haushalt entschieden wird, und dort fehlen die Betroffenen.
+Der Fall, an dem sich „Minderheitenschutz darf nicht von Großzügigkeit abhängen“ messen lassen muss: Auf Hilfe zur Erziehung gibt es einen Rechtsanspruch, und trotzdem soll sie auf lange Sicht deutlich billiger werden. Kathinka Beckmann sieht den Kern des Gesetzes untergraben, wenn die Infrastruktur vor den Anspruch des einzelnen Kindes rückt; Menno Baumann fürchtet, dass dann der Wohnort entscheidet. Ein Recht hält nur so weit wie das Verfahren, in dem über sein Geld entschieden wird, so unsere Einordnung.
 
 ### → [[Herfried Muenkler — Die Sehnsucht nach Ordnung|Herfried Münkler — Die Sehnsucht nach Ordnung]]
 

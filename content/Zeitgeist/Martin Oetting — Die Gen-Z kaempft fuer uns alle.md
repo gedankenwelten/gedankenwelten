@@ -254,9 +254,9 @@ Was Oetting der Frau, die im Betrieb sauber macht, als „Lügengespinst“ vorh
 
 Die stärkste Gegenstimme. David Deißner von der Stiftung Familienunternehmen sagt, mit den Rentenansprüchen rutsche Deutschland ins europäische Mittelfeld, der Einwand der Bundesbank aus unserem Faktencheck. Und er nennt die Verwechslung von Privat- und Betriebsvermögen den Kernfehler der Debatte. Oetting wirft der Gegenseite dieselbe Verwechslung vor, mit umgekehrtem Vorzeichen.
 
-### → [[Zeitgeist/MONITOR — Sparhammer gegen Jugendliche#Der Plan — was Prien vorhat|MONITOR — Sparhammer gegen Jugendliche]]
+### → [[Zeitgeist/MONITOR — Sparhammer gegen Jugendliche#Was Karin Prien vorhat|MONITOR — Sparhammer gegen Jugendliche]]
 
-Oettings Kette, kein Wachstum, also wird bei den Jungen gespart, spricht im Juni die Bildungsministerin selbst aus: In einem Land ohne Wirtschaftswachstum könnten die Kosten der Kinder- und Jugendhilfe nicht so weiter steigen. Es war ein Plan; was daraus wurde, steht im Panorama.
+Oettings Kette, kein Wachstum, also wird bei den Jungen gespart, spricht die Familien- und Bildungsministerin im Frühjahr selbst aus: In einem Land, das seit Jahren kaum wächst, gingen 13 bis 15 Prozent mehr Kosten bei Kita und Jugendhilfe *„auf Dauer nicht mehr zusammen“*. Es war ein Plan; was daraus wurde, steht im Panorama.
 
 ### → [[Zeitgeist/Martin Oetting — Faschismus stoppen mit der Wahrheit#Wut statt Angst|Martin Oetting — Faschismus stoppen mit der Wahrheit]]
 

@@ -246,7 +246,7 @@ Michaela spricht von Scham und davon, dass es die Würde nehme, als Last dargest
 
 ### → [[MONITOR — Sparhammer gegen Jugendliche#Faktencheck|MONITOR — Sparhammer gegen Jugendliche]]
 
-Dieselbe Redaktion, ein halbes Jahr früher, und wieder fehlt einer richtigen Zahl ein Satz. Im Mai waren es 2,7 Milliarden Euro Kürzung bei der Jugendhilfe, laut unserem Faktencheck ein Jahresziel für frühestens etwa 2038, ab 2028 geht es um rund 200 Millionen. Im Dezember fehlt die Regel, nach der das erste Versäumnis nichts mehr kostet. Beide Recherchen bleiben wertvoll, und bei beiden lohnt die Frage, was neben der Zahl stehen müsste.
+Dieselbe Redaktion, ein halbes Jahr früher, und wieder fehlt einer richtigen Zahl ein Satz. Im Mai waren es 2,7 Milliarden Euro Einsparung bei der Jugendhilfe, laut unserem Faktencheck ein Jahresziel für frühestens 2036; ab 2028 ging es um 127 bis 200 Millionen, und der Gesetzentwurf vom Sommer kommt am Ende nur noch auf 1,34 Milliarden. Im Dezember fehlt die Regel, nach der das erste Versäumnis nichts mehr kostet. Beide Recherchen bleiben wertvoll, und bei beiden lohnt die Frage, was neben der Zahl stehen müsste.
 
 ### → [[Die Anstalt — Warum Wohnen unbezahlbar wird#Wer am Ende der Kette den Kopf hinhält|Die Anstalt — Warum Wohnen unbezahlbar wird]]
 

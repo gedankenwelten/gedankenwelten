@@ -400,6 +400,3 @@ Dass Firma und Privatvermögen „klar und bewusst getrennt“ seien, hält Oett
 > - Wenn 7 Millionen Menschen im Niedriglohnsektor arbeiten und trotzdem staatliche Unterstützung brauchen — *subventioniert der Sozialstaat dann nicht in Wahrheit die Löhne der Unternehmen?* Und wer profitiert davon, dass diese Frage nicht gestellt wird?
 > - Die Gesellschaft misst Leistung in Kapitalakkumulation, weil Kapital berechenbar ist. Kreativität, Pflege, Aufopferung sind es nicht. *Ist die „Leistungsgesellschaft" also nicht eine Gesellschaft, die Leistung belohnt — sondern eine, die nur belohnt, was sie messen kann?*
 
-### → [[MONITOR — Sparhammer gegen Jugendliche]]
-
-Die phoenixRunde stellt die Verteilungsfrage abstrakt — MONITOR macht sie mit Lena (14, ADHS) und Joline (20, hochsuizidal) konkret. Beckmanns Verteidigung des Rechtsanspruchs auf individuelle Hilfe nach SGB VIII entspricht strukturell dem Argument gegen Pauschalleistungen, das in der Runde geführt wurde.

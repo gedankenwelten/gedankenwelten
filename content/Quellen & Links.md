@@ -3366,7 +3366,8 @@ tags:
 |---|---|
 | **Vortrag / Video** | [Sparhammer gegen Jugendliche? – MONITOR](https://www.youtube.com/watch?v=84pjpBAJN8s) |
 | **Notiz** | [[Zeitgeist/MONITOR — Sparhammer gegen Jugendliche]] |
-| **Transkript** | `Gedankenwelten/Transkripte/MONITOR_Sparhammer_Jugendliche_Transkript.txt` |
+| **Transkript** | `Gedankenwelten/Transkripte/MONITOR_Sparhammer_Jugendliche_Transkript.txt` (vollständig seit 26.12.2026) |
+| **Papiere** | [Vorschlagsbuch, 25.03.2026](https://www.der-paritaetische.de/fileadmin/user_upload/Publikationen/doc/paritaetischer_drohender-kahlschlag-2026.pdf) · [Drucksache 21/8274](https://dserver.bundestag.de/btd/21/082/2108274.pdf) · [Bund-Länder-Beschluss, 25.06.2026](https://www.rlp.de/fileadmin/02/MPK_Vorsitz/Beschluesse_MPK_25Juni_Berlin/Neue_Dokumente_03072026/Anlage_TOP_3.1_BK-MPK_final.pdf) |
 
 ## Nachtsitzung (Benjamin Biersky) — TheTrumpWeek: Ölkrise, KI-Staatsfonds, Thiel
 

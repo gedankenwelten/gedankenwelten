@@ -246,7 +246,7 @@ Ein Teil der SPD sehnt sich nach der Zeit unter Schröder zurück, darum geht es
 
 ### → [[MONITOR — Sparhammer gegen Jugendliche]]
 
-Dieselbe Redaktion, eine verwandte Frage: was es später kostet, wenn heute an der Absicherung gespart wird.
+Dieselbe Redaktion, eine verwandte Frage: was es später kostet, wenn heute an der Absicherung gespart wird. Bei der Jugendhilfe ist das plausibel, gut belegt ist es bisher nicht.
 
 ### → [[MONITOR — Fleischindustrie Menschen als Ware]]
 
