@@ -49,7 +49,7 @@ https://mcp.gedankenwelten.org/mcp
 Du nutzt einen anderen Assistenten oder kommst mit den Menüs nicht zurecht? Dann kopier diesen Text in ein neues Gespräch mit deiner KI. Sie fragt nach, welche App du benutzt, und führt dich durch die Einrichtung.
 
 ```
-Ich möchte die Gedankenwelten (gedankenwelten.org) an dich anschließen. Das ist eine öffentliche Sammlung von Notes zu Philosophie, Demokratie, Psychologie und dem Zeitgeschehen, die über einen MCP-Server erreichbar ist.
+Ich möchte die Gedankenwelten (gedankenwelten.org) an dich anschließen. Das ist eine öffentliche Denksammlung mit Notes zu Philosophie, Demokratie, Psychologie und dem Zeitgeschehen, die über einen MCP-Server erreichbar ist.
 
 Adresse: https://mcp.gedankenwelten.org/mcp
 Transport: Streamable HTTP
@@ -68,7 +68,7 @@ Die Antwort schreibt dein Assistent, nicht wir. Er arbeitet mit unseren Texten, 
 
 Wir können uns auch irren, und es kommt vor. Finden wir einen Fehler, berichtigen wir ihn und schreiben mit Datum dazu, was falsch war. Nimm eine Note darum als Einladung zum Mitdenken und nicht als letztes Wort. Die Links in den Antworten führen zur Note, und dort stehen die Quellen. Wo es dir auf eine Aussage ankommt, lies bis dorthin zurück. Und wenn dir ein Fehler auffällt, schreib uns.
 
-Du zahlst nichts an uns. Den Assistenten nutzt du mit deinem eigenen Konto, die Gedankenwelten stellen nur die Texte bereit.
+Du zahlst nichts an uns. Den Assistenten nutzt du mit deinem eigenen Konto, die Gedankenwelten stellen nur den Stoff zum Denken bereit.
 
 Wenn dir beim Fragen oder Zuhören etwas fehlt oder stört: [luc@gedankenwelten.org](mailto:luc@gedankenwelten.org). Jeder Hörtest hat bisher etwas verändert.
 
