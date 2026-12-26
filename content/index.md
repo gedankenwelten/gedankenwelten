@@ -46,6 +46,30 @@ Die Gedankenwelten (luc)
 
 > → *78 weitere in* [[Zeitgeist]]
 
+### Denker
+
+> **26.12.** — [[Denker/Leonardo da Vinci — Schueler der Erfahrung|Leonardo da Vinci — Schüler der Erfahrung]]
+>
+> Ein alter Mann stirbt so sanft, dass Leonardo wissen will, warum. Er fragt keinen Gelehrten, er sieht nach. Was lernt, wer die Sache selbst befragt, und was geht dabei verloren?
+
+> **25.12.** — [[Denker/Rutger Bregman — Ist der Mensch wirklich gut|Rutger Bregman — Ist der Mensch wirklich gut?]]
+>
+> Überlebt hat, wer Freunde hatte, sagt der Historiker Rutger Bregman. Und was wir einander zutrauen, das werden wir. Stimmt das, und reicht es für die Welt, wie sie ist?
+
+> **25.12.** — [[Denker/Anwar Shaikh — Die Wirtschaft, die es nicht gibt|Anwar Shaikh — Die Wirtschaft, die es nicht gibt]]
+>
+> Wer eine Phantasie nachbessert, hat danach eine bessere Phantasie. Der Ökonom Anwar Shaikh fing darum bei dem an, was Firmen wirklich tun: Sie führen Krieg.
+
+> **25.12.** — [[Denker/Stefan Kuehl — Wie aus Nationalsozialisten Demokraten wurden|Stefan Kühl — Wie aus Nationalsozialisten Demokraten wurden]]
+>
+> Ein SS-Mann lehrt die junge Bundesrepublik das Führen. Der Soziologe Stefan Kühl fragt, was er mitbrachte, und findet etwas Unbequemeres als alte Ideen: einen, der sie einfach abgelegt hat.
+
+> **25.12.** — [[Denker/Barbara Bleisch — Welcher Mensch moechte ich gewesen sein|Barbara Bleisch — Welcher Mensch möchte ich gewesen sein?]]
+>
+> In einem guten Nachruf stehen Eigenschaften, kaum Erfolge. Barbara Bleisch über die Lebensmitte, das Bedauern als Begleitmelodie und Dinge, die man tut, weil sie schön sind.
+
+> → *29 weitere in* [[Denker]]
+
 ### Geistesblitz
 
 > **26.12.** — [[Geistesblitz/Harald Lesch und Michel Friedman — Angst vor dem Wissen|Harald Lesch und Michel Friedman — Angst vor dem Wissen]]
@@ -76,6 +100,10 @@ Die Gedankenwelten (luc)
 >
 > Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
 
+> **26.12.** — [[Panorama/Was macht die KI aus unserem Denken|Was macht die KI aus unserem Denken?]]
+>
+> Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben.
+
 > **26.12.** — [[Panorama/Wie handelt eine Demokratie|Wie handelt eine Demokratie?]]
 >
 > Vom Willen zur Tat: Woran bleibt eine Demokratie hängen, wer berät und wer entscheidet, muss sie langsam sein, was kostet ein gebrochenes Versprechen, wer bewacht die Handelnden, und mit wem fängt sie nach einer Diktatur neu an? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
@@ -88,35 +116,7 @@ Die Gedankenwelten (luc)
 >
 > Eine Gemeinde, ein Amt, eine Regierung, ein geteiltes Land: Fünf offene Fragen danach, wem ein Gedenken gehört, was Macht an der Erinnerung ändern kann, ob Erinnerung schützt, wessen Tote erinnert werden und ob die Wahrheit versöhnt.
 
-> **26.12.** — [[Panorama/Was bewirkt Strafe|Was bewirkt Strafe?]]
->
-> Härter oder weicher? Die Forschung fragt anders: wie sicher die Folge kommt, was die Haft aus dem Bestraften macht, und was die Strafe dem schuldet, dem Unrecht geschah.
-
 > → *31 weitere in* [[Panorama]]
-
-### Denker
-
-> **25.12.** — [[Denker/Rutger Bregman — Ist der Mensch wirklich gut|Rutger Bregman — Ist der Mensch wirklich gut?]]
->
-> Überlebt hat, wer Freunde hatte, sagt der Historiker Rutger Bregman. Und was wir einander zutrauen, das werden wir. Stimmt das, und reicht es für die Welt, wie sie ist?
-
-> **25.12.** — [[Denker/Anwar Shaikh — Die Wirtschaft, die es nicht gibt|Anwar Shaikh — Die Wirtschaft, die es nicht gibt]]
->
-> Wer eine Phantasie nachbessert, hat danach eine bessere Phantasie. Der Ökonom Anwar Shaikh fing darum bei dem an, was Firmen wirklich tun: Sie führen Krieg.
-
-> **25.12.** — [[Denker/Stefan Kuehl — Wie aus Nationalsozialisten Demokraten wurden|Stefan Kühl — Wie aus Nationalsozialisten Demokraten wurden]]
->
-> Ein SS-Mann lehrt die junge Bundesrepublik das Führen. Der Soziologe Stefan Kühl fragt, was er mitbrachte, und findet etwas Unbequemeres als alte Ideen: einen, der sie einfach abgelegt hat.
-
-> **25.12.** — [[Denker/Barbara Bleisch — Welcher Mensch moechte ich gewesen sein|Barbara Bleisch — Welcher Mensch möchte ich gewesen sein?]]
->
-> In einem guten Nachruf stehen Eigenschaften, kaum Erfolge. Barbara Bleisch über die Lebensmitte, das Bedauern als Begleitmelodie und Dinge, die man tut, weil sie schön sind.
-
-> **25.12.** — [[Denker/Shi Heng Yi — Aufloesung der Identitaet|Shi Heng Yi — Die Auflösung der Identität]]
->
-> Ein Shaolin-Meister legt die eigene Identität ab, Rolle um Rolle, bis zu dem Lehrer, den er Vater nannte und gegen den heute wegen Missbrauchsverdachts ermittelt wird.
-
-> → *28 weitere in* [[Denker]]
 
 ### Kultur
 

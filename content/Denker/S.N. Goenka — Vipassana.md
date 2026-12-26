@@ -439,6 +439,10 @@ Was ein Zehn-Tage-Kurs messbar bewirkt, ist noch wenig untersucht; die Befunde, 
 
 ## Verbindungen in der Gedankenwelt
 
+### → [[Denker/Leonardo da Vinci — Schueler der Erfahrung#Ein Mann ohne Buchstaben|Leonardo da Vinci — Schüler der Erfahrung]]
+
+Auch Leonardo wollte selbst erfahren statt glauben. Er suchte mit Messer und Stift in fremden Körpern, Goenka sucht still im eigenen. Der Vergleich ist unserer.
+
 ### → [[Yuval Noah Harari — Das biologische Drama unserer Spezies]]
 
 Der bekannteste Schüler dieser Tradition heute: Harari meditiert seit 2000 in Goenkas Kursen, *Homo Deus* ist Goenka gewidmet. Sein Verdacht, das Wesentliche am Menschen sitze dort, „wo die Sprache aufhört", ist Goenkas wortlose Beobachtung von *vedanā*.

@@ -90,6 +90,7 @@ Wir ordnen Morin der undogmatischen Linken zu, mit einer Wendung, die sein Leben
 
 ## Verbindungen zu anderen Denkern
 
+- [[DenkerVita/Leonardo da Vinci|Leonardo da Vinci]] — Morins erklärtes Modell gegen das Inselwissen, wie er in vielem Autodidakt. Nur blieb bei Leonardo in den Heften, was Morin in sechs Bänden *Méthode* öffentlich machte.
 - [[DenkerVita/Jean-Francois Lyotard]] — Dieselbe Biografie-Wurzel (Marxismus, dann Bruch mit jeder Großerzählung), entgegengesetzte Konsequenz: Lyotard verabschiedet die Metaerzählung ersatzlos, Morin sucht mit der *pensée complexe* das Ganze neu zu denken, ohne in die Totalität zurückzufallen.
 - [[DenkerVita/Zhao Tingyang]] — Terre-Patrie und Tianxia: zwei Entwürfe einer planetaren Schicksalsgemeinschaft ohne Außen — durch geteilte Probleme (Morin) gegen Ordnung durch Zentrum und Anziehung (Zhao).
 - [[DenkerVita/Gert Scobel]] — Der lebende Praktiker von Morins Programm: transdisziplinäres Denken mit epistemischer Demut, öffentlich vorgeführt.

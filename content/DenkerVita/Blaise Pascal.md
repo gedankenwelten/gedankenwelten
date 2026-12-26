@@ -105,6 +105,9 @@ Erkenntnistheoretisch bleibt Pascal der große Grenzgänger: der brillante Mathe
 
 ## Verbindungen zu anderen Denkern
 
+### → [[DenkerVita/Leonardo da Vinci|Leonardo da Vinci]]
+Leonardo stellte die Erfahrung über das Zitat, anderthalb Jahrhunderte vor Pascal, veröffentlichte seine Funde aber nie. Dem „einen Menschen“, der nach Pascal durch alle Zeiten weiterlernt, fehlten sie lange.
+
 ### → [[DenkerVita/Rene Descartes|René Descartes]]
 Die beiden großen Franzosen des 17. Jahrhunderts sind einander Zeitgenossen und Widerpart. Descartes gründet die Gewissheit auf den zweifelnden Verstand, das *cogito* — Pascal antwortet, dass der Verstand gerade dort scheitert, wo es um das Erste und Letzte geht: „Gott Abrahams, nicht der Philosophen und Gelehrten." Wo Descartes die Vernunft zum Fundament macht, zeigt Pascal ihre Grenze und setzt das Herz daneben.
 

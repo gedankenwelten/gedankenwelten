@@ -252,6 +252,10 @@ Pieper hätte an dieser Stelle wohl eingewandt, dass Denken zum Vergnügen etwas
 
 ## Verbindungen
 
+### → [[Denker/Leonardo da Vinci — Schueler der Erfahrung#Zeichnen heißt fragen|Leonardo da Vinci — Schüler der Erfahrung]]
+
+Bei Pieper schärft vielleicht erst die Liebe das Auge. Leonardo setzte an der anderen Seite an: Nichts könne man lieben, was man nicht vorher kenne. Er blieb an einer Kerzenflamme hängen und beschrieb sie zwei Seiten lang.
+
 ### → [[Byung-Chul Han — Das Glueck kommt durch die Haende#Der Garten als Protest|Byung-Chul Han — Das Glück kommt durch die Hände]]
 
 Auch bei Han geht es um einen Garten, und bei den Händen trennen sich die beiden. Für Han kommt das Glück in den Körper, wenn er gräbt und die schwere Wintererde Widerstand leistet. Beim Schauen treffen sie sich wieder: In derselben Vorlesung nennt Han das lange, absichtslose Verweilen bei den Dingen „die Formel des Glücks“, und 2022 hat er unter dem Titel *Vita contemplativa* ein Lob der Untätigkeit geschrieben. Verschieden ist der Weg dorthin. Bei Han hat erst die Arbeit im Garten den Blick verändert; seither, sagt er, komme die Schönheit der Blumen in den Körper.

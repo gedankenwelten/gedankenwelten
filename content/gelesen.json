@@ -169,11 +169,6 @@
    "aufrufe": 7
   },
   {
-   "pfad": "/Zeitgeist/Ardalan-Ibrahim-Die-Partei-fuer-Losdemokratie",
-   "leser": 6,
-   "aufrufe": 7
-  },
-  {
    "pfad": "/DenkerVita/Andreas-Schmitz",
    "leser": 6,
    "aufrufe": 6
@@ -210,6 +205,11 @@
   },
   {
    "pfad": "/DenkerVita/Joerg-Baberowski",
+   "leser": 5,
+   "aufrufe": 6
+  },
+  {
+   "pfad": "/Zeitgeist/Ardalan-Ibrahim-Die-Partei-fuer-Losdemokratie",
    "leser": 5,
    "aufrufe": 6
   },
@@ -779,11 +779,6 @@
      "aufrufe": 7
     },
     {
-     "pfad": "/Zeitgeist/Ardalan-Ibrahim-Die-Partei-fuer-Losdemokratie",
-     "leser": 6,
-     "aufrufe": 7
-    },
-    {
      "pfad": "/DenkerVita/Andreas-Schmitz",
      "leser": 6,
      "aufrufe": 6
@@ -820,6 +815,11 @@
     },
     {
      "pfad": "/DenkerVita/Joerg-Baberowski",
+     "leser": 5,
+     "aufrufe": 6
+    },
+    {
+     "pfad": "/Zeitgeist/Ardalan-Ibrahim-Die-Partei-fuer-Losdemokratie",
      "leser": 5,
      "aufrufe": 6
     },
@@ -1694,11 +1694,6 @@
      "aufrufe": 5
     },
     {
-     "pfad": "/Zeitgeist/Ardalan-Ibrahim-Die-Partei-fuer-Losdemokratie",
-     "leser": 5,
-     "aufrufe": 5
-    },
-    {
      "pfad": "/DenkerVita/Dietmar-Dath",
      "leser": 5,
      "aufrufe": 5
@@ -1740,6 +1735,11 @@
     },
     {
      "pfad": "/Zeitgeist/Marcant-und-Maren-Kindheit-in-der-Neonazi-Szene",
+     "leser": 4,
+     "aufrufe": 4
+    },
+    {
+     "pfad": "/Zeitgeist/Ardalan-Ibrahim-Die-Partei-fuer-Losdemokratie",
      "leser": 4,
      "aufrufe": 4
     },

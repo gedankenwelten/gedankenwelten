@@ -749,6 +749,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 ## L
 
 
+**[[DenkerVita/Leonardo da Vinci|Leonardo da Vinci]]** — Maler, Ingenieur und Naturforscher (1452–1519, Florenz, Mailand, Amboise); stellte die Erfahrung über das Zitat, malte, was in Menschen vorgeht, und wurde selten fertig; *Abendmahl*, *Mona Lisa*, über 4000 erhaltene Blätter
 **[[DenkerVita/Karl Lauterbach|Karl Lauterbach]]** — Mediziner, Gesundheitsökonom und SPD-Politiker, Gesundheitsminister 2021 bis 2025; Bürgerversicherung, Krankenhausreform, mehr Wissenschaft in der Politik; blieb auf X
 **[[DenkerVita/Jacques Lacan|Jacques Lacan]]** — französischer Psychiater und Psychoanalytiker (1901–1981); las Freud mit der Sprachwissenschaft und fand das Innerste draußen, bei den anderen: Spiegelstadium, der große Andere, das Reale
 

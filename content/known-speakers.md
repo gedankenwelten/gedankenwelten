@@ -3,6 +3,9 @@ title: Known Speakers — DenkerVita Index
 tags: [meta]
 ---
 
+## Leonardo da Vinci
+**Status:** ✓ Vollanalyse → [[DenkerVita/Leonardo da Vinci]]
+
 ## Regina Riphahn
 **Status:** ✓ Vollanalyse → [[DenkerVita/Regina Riphahn]]
 

@@ -6,6 +6,19 @@ tags:
   - links
 ---
 
+## Leonardo da Vinci — Schüler der Erfahrung (2024)
+
+| | |
+|---|---|
+| **Film** | *Leonardo da Vinci* von Ken Burns, Sarah Burns und David McMahon, bei ARTE: [Teil 1](https://www.youtube.com/watch?v=r1Y-14WmPhM) · [Teil 2](https://www.youtube.com/watch?v=q_qzmTxz4QQ), beide bis 26.02.2027 |
+| **Originalfassung** | [PBS, Part One](https://www.pbs.org/video/leonardo-da-vinci-part-one-the-disciple-of-experience/) · [Part Two](https://www.pbs.org/video/part-two-painter-god-6wqjeo/) |
+| **Leonardos Texte** | [Richter](https://www.gutenberg.org/ebooks/5000) (englisch) · [Solmi](https://it.wikisource.org/wiki/Frammenti_letterari_e_filosofici) · [*Trattato della pittura*](https://it.wikisource.org/wiki/Trattato_della_pittura_(Leonardo_da_Vinci)) · [Windsor, RCIN 919027](https://venivididavinci.com/codex/windsor-collection/402) |
+| **Herz und Gefäße** | [Keele 1973](https://doi.org/10.1017/s0025727300018780) · [Gharib u. a. 2002](https://doi.org/10.1007/s00348-002-0478-8) · [Bissell u. a. 2014](https://doi.org/10.1093/eurheartj/ehu011) |
+| **Milan und Geier** | [Freud 1910](https://nicofranz.art/kunsttheorie/sigmund-freud-eine-kindheitserinnerung-des-leonardo-da-vinci) · [Schapiro 1956](https://doi.org/10.2307/2707740) |
+| **Notiz** | [[Denker/Leonardo da Vinci — Schueler der Erfahrung]] |
+| **DenkerVita** | [[DenkerVita/Leonardo da Vinci]] |
+| **Transkript** | `Gedankenwelten/Transkripte/ARTE_Leonardo_1_Transkript.txt` · `ARTE_Leonardo_2_Transkript.txt` (Untertitel der Mediathek, Sprecher nach Farbe) |
+
 ## ZDF Magazin Royale — Wie Superreiche legal das Finanzamt dribbeln (2026)
 
 | | |

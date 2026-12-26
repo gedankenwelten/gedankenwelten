@@ -232,6 +232,10 @@ Mit der Graphik hat er angefangen, mit ihr hört er auf. Dazwischen lagen das We
 
 ## Verbindungen
 
+### → [[Denker/Leonardo da Vinci — Schueler der Erfahrung#Das Blut unter der Haut|Leonardo da Vinci — Schüler der Erfahrung]]
+
+Den Menschen mit Blutkreislauf und Nieren hat Leonardo um 1509 beinahe so gezeichnet, als durchsichtigen Körper einer Frau. In seinen Gemälden verschwindet dieses Wissen wieder unter der Haut. Die Verbindung ist unsere.
+
 ### → [[Hans Maggi — Das Knie und das Meer#Drei Bilder in Treviso|Hans Maggi — Das Knie und das Meer]]
 
 Klees kleine Reise zeichnet Linien, während man geht und schaut. Der Radreisende Hans Maggi kennt auch die andere Sorte: die Fahrbahnlinie auf der großen Straße, auf die er starren muss und die ihn müde macht, weil er nichts anderes mehr sehen darf.

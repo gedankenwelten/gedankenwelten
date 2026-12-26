@@ -228,6 +228,10 @@ Weitergedacht: Wer sich nie zeigt, kann auch nicht korrigiert werden, und der Re
 
 ## Verbindungen in der Gedankenwelt
 
+### → [[Denker/Leonardo da Vinci — Schueler der Erfahrung#Und wenn ich mich irre?|Leonardo da Vinci — Schüler der Erfahrung]]
+
+Selbst in Leonardos Zeichnung hat das Herz zuerst zwei Kammern, wie in den Büchern. Erst Jahre später zählt er am Ochsenherzen vier. Mit Carbon gelesen ein Beispiel dafür, wie lange es dauert, eine Kategorie aufzubrechen.
+
 ### → [[Rainer Mausfeld — Warum schweigen die Lämmer]]
 
 Mausfeld spricht von „Perception Management“, vom Versuch, die Wahrnehmung der Bevölkerung zu lenken, auch über Wörter wie „Sachzwang“. Carbon zeigt eine Mechanik, die das erleichtert: Einmal kategorisiert, sehen wir vor allem Bestätigung. Mausfeld erklärt die politische Architektur, Carbon eine kognitive Mechanik darunter.

@@ -235,6 +235,10 @@ Heute sei dieses Projekt [▶ 48:38](https://www.youtube.com/watch?v=2eZMhUVew0Q
 
 ## Verbindungen
 
+### → [[Denker/Leonardo da Vinci — Schueler der Erfahrung#Ein Mann ohne Buchstaben|Leonardo da Vinci — Schüler der Erfahrung]]
+
+Leonardo nannte sich Schüler der Erfahrung und besaß am Ende fast zweihundert Bücher. Auch er lebte von der Mitteilung anderer, nur ließ er ihr nicht das letzte Wort.
+
 ### → [[Geistesblitz/Laborfrisch — Wie das CERN ins Zeptoversum schaut|Laborfrisch — Wie das CERN ins Zeptoversum schaut]]
 
 Ein Beispiel dafür, dass die Fächer das evaluative Projekt wirklich weiterführen: Die Teilchenphysik hat aus verschwundenen Hinweisen eine eigene Schwelle gemacht, und ihr Handbuch hält fest, was ein p-Wert nicht ist.

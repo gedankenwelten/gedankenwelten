@@ -60,6 +60,7 @@ Als Hitler 1938 Österreich annektierte, wurden Freuds Bücher beschlagnahmt, se
 | *Zur Psychopathologie des Alltagslebens* | 1901 | Fehlleistungen (Freudscher Versprecher) |
 | *Der Witz und seine Beziehung zum Unbewussten* | 1905 | Humor als Ventil des Unbewussten |
 | *Drei Abhandlungen zur Sexualtheorie* | 1905 | Infantile Sexualität, Entwicklungsphasen |
+| *Eine Kindheitserinnerung des Leonardo da Vinci* | 1910 | Künstlerleben aus einer Erinnerung gedeutet, mit dem falschen Vogel |
 | *Totem und Tabu* | 1913 | Ursprung von Moral und Religion |
 | *Vorlesungen zur Einführung in die Psychoanalyse* | 1916/17 | Zugänglichste Gesamtdarstellung |
 | *Jenseits des Lustprinzips* | 1920 | Todestrieb (Thanatos), Wiederholungszwang |
@@ -108,6 +109,7 @@ Seine Kulturkritik in *Das Unbehagen in der Kultur* hat eine pessimistisch-konse
 
 ## Verbindungen zu anderen Denkern
 
+- [[DenkerVita/Leonardo da Vinci|Leonardo da Vinci]] — 1910 deutete Freud Leonardos Leben vor allem aus einer Kindheitserinnerung, in der durch einen Übersetzungsfehler ein Geier statt eines Milans vorkam. Für den Fall, dass man ihm einen „psychoanalytischen Roman“ vorwerfe, versicherte er, er überschätze die Sicherheit seiner Ergebnisse gewiss nicht.
 - [[DenkerVita/Erich Fromm|Erich Fromm]] — Der wichtigste Post-Freudianer im Bestand: Er übernimmt die Methode und bricht mit dem Menschenbild. Freuds Libidotheorie ist ihm zu mechanistisch; nicht Triebe, sondern Beziehungen und ein gesellschaftliches Unbewusstes formen den Charakter. In *Jenseits der Illusionen* (1962) liest er Marx und Freud nebeneinander neu.
 - [[DenkerVita/Jean-Paul Sartre|Jean-Paul Sartre]] — Der härteste theoretische Gegner. Sartre bestreitet nicht die Beobachtung, sondern die Instanz: Wer verdrängt, muss wissen, was er verdrängt, also gibt es kein Unbewusstes hinter dem Bewusstsein, nur ein Bewusstsein, das sich selbst belügt (*mauvaise foi*). Damit entfällt die Kindheit als Schicksal, auf das sich Verantwortung abwälzen ließe.
 - [[DenkerVita/Paul Ricoeur|Paul Ricœur]] — Ricœurs Freud-Buch von 1965 stellt Marx, Nietzsche und Freud als „Meister des Verdachts“ nebeneinander; daraus wurde die Formel, unter der Freud heute oft gelesen wird, die „Hermeneutik des Verdachts“. Ricœur nimmt die Entlarvung ganz ernst und fragt, was nach ihr kommt. Seine zweite Naivität hört dem Symbol wieder zu, das Freud als Wunsch durchschaut hatte; für Freuds Religionskritik ist das die verständnisvollste Gegenstimme.
