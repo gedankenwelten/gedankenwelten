@@ -38,6 +38,7 @@ hochgesetztes `aktualisiert:`.
 Am 7. Dezember 2020, im ersten Corona-Jahr, rief die UN-Vollversammlung diesen Tag aus. Vietnam hatte ihn vorgeschlagen und den 27. Dezember gewählt, den Geburtstag von Louis Pasteur. Vorsorge heißt, die nächste Seuche früh zu erkennen, auch bei den Tieren, bevor sie den Menschen erreicht. Sie heißt auch, die nicht zu vergessen, die die letzte noch in sich tragen: Mehrere Hunderttausend Menschen in Deutschland leben mit Long Covid oder ME/CFS, viele im Liegen und kaum gesehen.
 
 - [[Lindemann, Fay, Scheibenbogen — Existieren oder leben]]
+- [[Frank Rexroth — Die Grosse Pest 1348]]
 - [[Jakob Zinsstag — Eine einzige Gesundheit]]
 - [[Franziska Meier — Camus Die Pest]] — was eine Stadt zusammenhält, wenn die Krankheit bleibt
 
