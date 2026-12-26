@@ -131,8 +131,8 @@ Die Kommission zur Sozialstaatsreform hat im Januar 2026 beides zugleich vorgesc
 - **[[Tom Krebs — Kapital und Krise#Würde, Wahlen und das Grundgesetz|Tom Krebs]]**, Ökonom: Wer um seine Stelle bangt, dem sei der Sozialstaat ein schwacher Trost. Die meisten wollten keine Transfers, *„sondern sie wollen ein eigenes Einkommen, das zum Leben reicht“*.
 - **[[phoenixRunde — Arm und Reich in Deutschland#Das Aufstocken-Paradox Wenn Arbeit nicht reicht|Helena Steinhaus]]**, Mitgründerin von Sanktionsfrei: Lieber irgendein Job als keiner? Nein. Einer, von dem man so schlecht lebt, dass man weiter Bürgergeld braucht, ist *„langfristig nicht tragfähig“*.
 - **[[Maurice Hoefgen — Marcel Fratzscher entlarvt 10 Wirtschaftsmythen#Das Bürgergeld und die Richtung des Verdachts|Marcel Fratzscher]]**, Präsident des DIW: Dass 800.000 Menschen arbeiten und trotzdem Bürgergeld brauchen, *„das ist das eigentliche Armutszeugnis“*. Das IW liest dieselbe Zahl anders, siehe oben.
-- **[[MONITOR — Minijobs als Armutsfalle#Der Systemfehler — keine Sozialbeiträge, keine Absicherung|Lina Zink]]**, Arbeitsmarktforscherin: Der Minijob bringt heute mehr netto, weil kaum Beiträge fließen, und genau das hält sie für einen Fehler im System. Ein Anspruch auf Arbeitslosengeld entsteht so nicht.
-- **[[MONITOR — Minijobs als Armutsfalle#Der Konflikt in der CDU|Stefan Nacke]]**, CDU-Bundestagsabgeordneter: Auch Minijobs sollen vom ersten Euro an versichert sein, damit die Menschen mit ihren Beiträgen *„auch ihre soziale Sicherheit“* verdienen. In seiner Partei ist das umstritten.
+- **[[MONITOR — Minijobs als Armutsfalle#Der Systemfehler — keine Sozialbeiträge, keine Absicherung|Lina Zink]]**, Sozialwissenschaftlerin: Wer in der eigenen Stelle aufstockt, zahlt Steuern und Beiträge, wer dieselben Stunden als Minijob nebenher arbeitet, zahlt beides nicht. Das ist für sie *„eine der größeren Ungerechtigkeiten“*.
+- **[[MONITOR — Minijobs als Armutsfalle#Der Konflikt in der CDU|Stefan Nacke]]**, CDU-Bundestagsabgeordneter: Wer arbeitet, soll sich mit den Beiträgen auch die eigene Sicherheit verdienen, darum will er den Minijob als Dauerzustand beenden. Sein Antrag nimmt Schüler, Studierende, Rentner und begrenzte Nebenjobs aus, und in seiner Partei ist er umstritten.
 - **[[Heinz Bude — Gesellschaft der Angst#Das neue Dienstleistungsproletariat|Heinz Bude]]**, Soziologe: Wer 40 bis 50 Stunden Pakete trägt oder putzt und kaum davon lebt, mag die nicht, die Hartz IV beziehen, *„und die mögen sich beide überhaupt nicht“*.
 - **[[Sigl-Gloeckner und Kaczmarczyk — Geld ist genug da#Streit im eigenen Lager — Jobgarantie und der Staat als Monopolist|Philippa Sigl-Glöckner]]**, Ökonomin: Für die Staatskasse gebe es nichts Besseres, als dass jeder einen Job hat, von dem er leben kann. Eine Jobgarantie will sie trotzdem nicht, weil man dem Staat als einzigem Arbeitgeber ausgeliefert wäre.
 
@@ -141,7 +141,7 @@ Die Kommission zur Sozialstaatsreform hat im Januar 2026 beides zugleich vorgesc
 - **[[Nina Banks — Sadie Alexander#Was geschieht, wenn ein Ort allen Arbeit gibt?|Sadie Alexander]]** (bei Nina Banks): Die Ökonomin verlangte schon 1945 Arbeit für alle. In Gramatneusiedl bei Wien hat man es probiert, niemand lehnte ab. Der Chef des Arbeitsmarktservice hält das für ein ganzes Land für zu teuer.
 - **[[hr — Wir wollen mehr, Arbeit ohne Barrieren#Mindestlohn in der Werkstatt?|Dirk und Petra]]** (hr): Sie arbeiten in einer Werkstatt für Menschen mit Behinderung und fahren nach Berlin, weil das Geld nicht reicht. Ein Mindestlohn würde je nach Stunden 250 Millionen bis 1,6 Milliarden Euro mehr im Jahr kosten.
 - **[[phoenixRunde — Arm und Reich in Deutschland#Das Bürgergeld als demokratischer Puffer|Helena Steinhaus]]** zur Kehrseite: Wer weiß, dass er aufgefangen wird, kann zu einem schlechten Job Nein sagen; darum sei jeder Angriff auf das Bürgergeld auch einer auf die Löhne.
-- **[[MONITOR — Minijobs als Armutsfalle#Zuzana Tomesova — die Teilzeitfalle|Zuzana Tomesova]]**, 43, Mutter: Würde sie ihren Minijob gegen eine versicherte Stelle tauschen, hätte die Familie am Ende des Monats weniger.
+- **[[MONITOR — Minijobs als Armutsfalle#Zuzana Tomesova — drei Viertel Stelle und ein Putzjob|Zuzana Tomesova]]**, 43, Dreiviertelstelle in der Industrie und fünf Stunden Putzen im Minijob: Würde sie stattdessen Vollzeit arbeiten, hätte sie nach Darstellung von MONITOR am Monatsende weniger Geld.
 
 </details>
 
@@ -236,6 +236,7 @@ Dahinter liegt ein alter Streit: gezielt nur für die Armen, oder für alle? Wal
 | 25.12.2026 | [[hr — Wir wollen mehr, Arbeit ohne Barrieren#Mindestlohn in der Werkstatt?\|hr — Wir wollen mehr, Arbeit ohne Barrieren]] | *Führt Arbeit aus der Armut?*: was ein Mindestlohn in der Werkstatt kosten würde |
 | 25.12.2026 | [[hr — Solidarisch kochen in der Ada-Kantine#Warum niemand etwas beweisen muss\|hr — Solidarisch kochen in der Ada-Kantine]] | *Warum holen so viele nicht ab, was ihnen zusteht?*: Grundsicherung im Alter, Buslei u. a. 2019, Scham im Labor |
 | 26.12.2026 | [[Frank Rexroth — Die Grosse Pest 1348#Erfand erst die Pest den faulen Armen?\|Frank Rexroth — Die Große Pest 1348]] | *Wann ist jemand arm?*: der starke Bettler, die Ordinance of Labourers von 1349 und was davor war |
+| 26.12.2026 | [[MONITOR — Minijobs als Armutsfalle#Wem nützt der Minijob?\|MONITOR — Minijobs als Armutsfalle]] | *Führt Arbeit aus der Armut?*: wer beim Ende des Minijobs verlöre (IWH 2026), der Nebenjob als Mehrarbeit (Tazhitdinova 2022), Verdrängung und Übergänge |
 
 ---
 

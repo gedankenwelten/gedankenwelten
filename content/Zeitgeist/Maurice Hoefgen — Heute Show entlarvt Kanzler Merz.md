@@ -185,7 +185,7 @@ Direktes Nachfolgevideo — gleicher YouTuber, gleiches Format. Während die Heu
 
 ### → [[MONITOR — Minijobs als Armutsfalle]]
 
-Beide entlarven denselben CDU-Widerspruch: Merz fordert „mehr Arbeit", hält aber an Minijobs fest, die reguläre Beschäftigung verhindern — unterschiedliche Formate, identische systemische Analyse
+Auch MONITOR hält Merz' „Wir müssen mehr arbeiten“ an die Wirklichkeit: Die Union verlangt mehr Stunden und hält am Minijob fest, der zusätzliche Stunden für viele unattraktiv macht.
 
 ### → [[Heiner Flassbeck — Merz Rentenluege und globale Ungleichheit]]
 

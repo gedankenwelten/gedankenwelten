@@ -284,7 +284,7 @@ Zwei Ökonomen, die niedrigere Löhne für den falschen Weg halten, mit verschie
 
 ### → [[Zeitgeist/MONITOR — Minijobs als Armutsfalle|MONITOR — Minijobs als Armutsfalle]]
 
-Was bei Weber ein Halbsatz ist, der steuerfreie Minijob, hat hier Gesichter. Der Film nennt es Klebeeffekt: Aus der Brücke in reguläre Arbeit wurde ein Ort, an dem man hängen bleibt.
+Was bei Weber ein Halbsatz ist, der steuerfreie Minijob, hat hier Gesichter. Ingo Schäfer vom DGB nennt es im Film einen Klebeeffekt: Aus der Brücke in reguläre Arbeit wurde für viele ein Ort, an dem man hängen bleibt.
 
 ### → [[Zeitgeist/Maja Goepel und Achim Truger — Wachstum NEU DENKEN|Maja Göpel und Achim Truger — Wachstum NEU DENKEN]]
 

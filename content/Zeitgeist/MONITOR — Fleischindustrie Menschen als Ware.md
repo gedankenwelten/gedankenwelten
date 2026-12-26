@@ -206,7 +206,7 @@ Auch dort ein Vermittler, der Menschen über Grenzen bringt, und Abnehmer, die v
 
 ### → [[MONITOR — Minijobs als Armutsfalle]]
 
-Zwei MONITOR-Recherchen, ein Muster: Die Fleischindustrie-Reportage zeigt die globale Dimension dessen, was die Minijob-Recherche innerdeutsch belegt — *Arbeit als Ware statt als sittliche Leistung*. Dort der Minijobber, der trotz Arbeit in Altersarmut rutscht; hier der indische Arbeiter, der für 14,50 Euro die Stunde 10.000 Euro Schulden abstottert. Die Fleischindustrie ist der Extremfall, Minijobs sind die Normalisierung desselben Prinzips: Menschen als disponible Kostenfaktoren.
+Dieselbe Redaktion, eine andere Not. Hier Arbeiter, die mit 10.000 Euro Schulden kommen und ihre Stelle nicht verlieren dürfen, dort Menschen, die im Minijob kaum abgesichert sind. Gleichzusetzen ist das nicht. Gemeinsam ist beiden, dass Rechte wenig nützen, wenn man sie nicht kennt oder nicht einfordern kann.
 
 ### → [[MONITOR — Abschiebungen vs. Fachkräfte]]
 

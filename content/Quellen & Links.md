@@ -5956,7 +5956,7 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 
 | | |
 |---|---|
-| **Video** | [MIES für den Sozialstaat – Warum beharrt die Union auf Minijobs? – MONITOR](https://www.youtube.com/watch?v=aBMl4G-8mpY) |
+| **Video** | [Armutsfalle Minijobs: Schlecht für Rente, Krankenversicherung und Steuern – MONITOR](https://www.youtube.com/watch?v=aBMl4G-8mpY) (früherer Titel: „MIES für den Sozialstaat“) |
 | **Notiz** | [[MONITOR — Minijobs als Armutsfalle]] |
 | **Transkript** | `Gedankenwelten/Transkripte/MONITOR_Minijobs_Transkript.txt` |
 

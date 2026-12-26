@@ -194,7 +194,7 @@ Der schärfste Gegeneinwand zum Herzstück des Pakets: Flassbecks Sparparadoxon 
 Linartas liefert die Verteilungsklinge zur Kapitalrente: Kapitalgedeckte Vorsorge setzt Kapital voraus — wer keins hat, kann den neuen Baustein nicht füllen, die strukturelle Ungleichheit verdoppelt sich also im Alter. Damit unterläuft sie Vollaths Generationen-Gerechtigkeit von der Vermögensseite her: nicht Jung gegen Alt, sondern Erben gegen Erbenlose.
 
 ### → [[MONITOR — Minijobs als Armutsfalle]]
-Die empirische Unterfütterung der „Mensch-am-Rand"-Logik: Altersarmut ist kein Versehen, sondern by design — Minijobber zahlen kaum Beiträge und erwerben kaum Ansprüche. Während die Runde über das Ende der „Rente mit 63" streitet, zeigt MONITOR die andere Hälfte, die in keiner Renteneintritts-Debatte vorkommt: Wer nie regulär eingezahlt hat, für den ist das Renteneintrittsalter ohnehin eine Frage ohne Antwort.
+Die Runde streitet über das Ende der „Rente mit 63“. MONITOR zeigt Menschen, die im Minijob kaum eigene Ansprüche erwerben; für sie ist die Höhe der Rente die drängendere Frage als ihr Beginn.
 
 ### → [[Christoph Butterwegge — Armut NEU DENKEN]]
 Butterwegge beschreibt Armut als Folge politischer Weichenstellungen, nicht als persönliches Versagen, und kritisiert einen Leistungsbegriff, der die Pflegekraft und die Erzieherin nicht zählt. Von verdeckter Altersarmut und Scham spricht er dort nicht, das bringt Vollath hier ein. Zusammen führen beide auf unsere Frage, ob eine Reform, die Gerechtigkeit nur als Systemstabilität denkt, die Beschämten überhaupt noch sieht.

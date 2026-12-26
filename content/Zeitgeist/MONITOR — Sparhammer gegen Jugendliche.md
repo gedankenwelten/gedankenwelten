@@ -174,7 +174,7 @@ Die TelefonSeelsorge versteht sich als Brücke zu genau solcher Hilfe, und eine 
 
 ### → [[MONITOR — Minijobs als Armutsfalle]]
 
-Beide MONITOR-Episoden beschreiben dasselbe staatliche Sparparadox auf verschiedenen Zeitachsen: Minijobs erzeugen Altersarmut durch kurzfristige Beitragsvermeidung — die Jugendhilfekürzungen erzeugen Psychiatrie- und Obdachlosigkeitskosten durch kurzfristige Präventioneinsparungen. In beiden Fällen spart der Staat heute an Infrastruktur und zahlt morgen das Mehrfache. Die strukturelle Logik ist identisch.
+Dieselbe Redaktion, eine verwandte Frage: Beim Minijob fehlen heute Beiträge und später Rentenansprüche, bei der Jugendhilfe wird heute gekürzt, und die Folgen zeigen sich Jahre danach.
 
 ### → [[Christoph Butterwegge — Armut NEU DENKEN]]
 

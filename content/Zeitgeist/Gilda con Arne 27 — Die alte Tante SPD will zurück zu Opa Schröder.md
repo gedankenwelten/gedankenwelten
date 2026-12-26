@@ -218,7 +218,7 @@ Butterwegge liefert die sozialpolitische Analyse der Agenda-2010-Folgen, auf die
 
 ### → [[MONITOR — Minijobs als Armutsfalle]]
 
-Der „Klebeeffekt" der Minijobs ist das direkte Erbe der rot-grünen Hartz-Reformen, die GCA #27 als Schröders toxischstes Vermächtnis diskutiert
+Die Minijobs in ihrer heutigen Form stammen aus den rot-grünen Hartz-Reformen, also aus der Zeit, nach der sich ein Teil der SPD zurücksehnt
 
 ### → [[Hartmut Rosa — Resonanz und Unverfügbarkeit]]
 

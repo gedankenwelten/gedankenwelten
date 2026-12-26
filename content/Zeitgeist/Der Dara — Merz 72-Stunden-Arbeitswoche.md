@@ -235,7 +235,7 @@ Höfgen nimmt sich Merz' Satz „Wir müssen mehr arbeiten“ mit der Statistik 
 
 ### → [[MONITOR — Minijobs als Armutsfalle]]
 
-Die Union verlangt mehr Arbeit und streitet zugleich über ein System, das viele bei wenigen Stunden festhält. MONITOR zeigt, wie das für Menschen mit drei Jobs aussieht.
+Die Union verlangt mehr Arbeit und streitet zugleich über ein System, das viele bei wenigen Stunden festhält. MONITOR zeigt, wie das für Menschen aussieht, die einen Minijob neben ihrer Stelle oder als einzige Arbeit haben.
 
 ### → [[Zeitgeist/NANO Talk — Arbeiten wir zu wenig oder voellig falsch|NANO Talk — Arbeiten wir zu wenig oder völlig falsch?]]
 

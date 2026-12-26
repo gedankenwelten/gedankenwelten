@@ -209,7 +209,7 @@ Weidenfelds Forderung nach Subventionsabbau ist die Austeritätspolitik, die Fri
 
 ### → [[MONITOR — Minijobs als Armutsfalle]]
 
-Strukturell dasselbe CDU-Muster: ein System gegen den breiten Expertenkonsens verteidigen — bei Minijobs gegen IAB/ifo/OECD, bei der Energiewende gegen die Erneuerbaren-Branche
+Auch dort hält die Union an etwas fest, das viele Fachleute ändern wollen. Beim Minijob gibt es allerdings ernste Gründe auf beiden Seiten, die Note stellt sie nebeneinander.
 
 ### → [[Akkudoktor — Lanz und die Energiewende]]
 

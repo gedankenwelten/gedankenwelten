@@ -166,7 +166,7 @@ Die Denker-Note liefert die politische Konsequenzkette, die der „Lohn-Irrsinn"
 
 ### → [[Zeitgeist/MONITOR — Minijobs als Armutsfalle]]
 
-Empirisches Komplement: MONITOR zeigt den institutionellen Mechanismus, durch den Lohndumping im Klein-Klein der Arbeitsmarktpolitik organisiert wird — Minijobs als Hartz-Erbe, 500.000 verdrängte Sozialversicherungsjobs. Flassbeck analysiert dasselbe von der makroökonomischen Höhe: Nicht die Arbeitnehmer sind zu teuer, sondern das System produziert systematisch Prekarität. MONITOR liefert die Gesichter, Flassbeck die Logik dahinter.
+MONITOR zeigt Menschen in einem Teil des Arbeitsmarkts, den die Hartz-Reformen ausgebaut haben. In kleinen Betrieben haben Minijobs nach einer Hochrechnung rund 500.000 versicherte Stellen verdrängt. Flassbeck schaut auf die Löhne im ganzen Land, der Film auf drei Monatsabrechnungen.
 
 ### → [[Veronika Grimm — Der Preis als Signal (Jung & Naiv 612)]]
 Höfgen stellte Grimm genau Flassbecks Frage, ob der deutsche Lohndruck nach der Agenda 2010 die Nachbarn in die Krise getrieben habe. Sie sah Verschiebungen, aber keinen klar zu trennenden Effekt.

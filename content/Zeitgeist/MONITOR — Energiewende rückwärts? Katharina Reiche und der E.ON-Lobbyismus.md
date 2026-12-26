@@ -263,7 +263,7 @@ Spiegel-Enthüllung: Reiches Ministerium forderte bei EnBW/RWE aktiv Argumente g
 
 ### → [[MONITOR — Minijobs als Armutsfalle]]
 
-Strukturelles CDU-Muster: wirtschaftsfreundliche Positionen gegen wissenschaftlichen Konsens verteidigen (IAB/ifo/OECD bei Minijobs, Klimaforschung bei Energie) — identische Lobbyismus-Mechanik
+Dieselbe Redaktion fragt auch dort, warum die Union an einer Regel festhält, die viele Fachleute ändern wollen. Von Lobbyismus handelt jener Beitrag nicht.
 
 ### → [[Kai Schöneberg — Ölkrise lohnt sich für BP (taz)]]
 

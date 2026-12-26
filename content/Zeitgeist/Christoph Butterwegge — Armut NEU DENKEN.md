@@ -224,7 +224,7 @@ North Carolinas Medicaid-Modell (6,5 Mrd. $ Schulden gestrichen + strukturelle S
 
 ### → [[MONITOR — Minijobs als Armutsfalle]]
 
-Die MONITOR-Recherche liefert mit Minijobs den konkreten Mechanismus zu Butterwegges These: 2,6 Mrd. Sozialkassenverlust, Klebeeffekt statt Brücke — Armut als politisch konstruiertes System
+Butterwegge nennt den breiten Niedriglohnsektor politisch gewollt. MONITOR zeigt an drei Menschen, wie ein Stück davon im Alltag aussieht, und die Note fragt auch, wer beim Ende des Minijobs verlöre.
 
 ### → [[Florian Homm - Ich war eine Leistungsmaschine]]
 

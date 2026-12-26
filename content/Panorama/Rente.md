@@ -30,7 +30,7 @@ aliases:
 
 ## Warum dieses Thema?
 
-Das Rentensystem ist die größte Umverteilungsmaschine Deutschlands — und sie gerät unter Druck. 121 Milliarden Euro schießt der Bund 2025 zu, der Beitragssatz steigt, das Rentenniveau sinkt, und die politische Antwort ist bislang: Privatvorsorge. Die Riester-Rente hat gezeigt, wohin das führt. Der demografische Wandel ist keine ferne Bedrohung — er ist bereits eingepreist. Wer heute 40 ist, wird eine andere Rente bekommen als seine Eltern. Und wer heute im Minijob arbeitet, wird gar keine bekommen.
+Das Rentensystem ist die größte Umverteilungsmaschine Deutschlands — und sie gerät unter Druck. 121 Milliarden Euro schießt der Bund 2025 zu, der Beitragssatz steigt, das Rentenniveau sinkt, und die politische Antwort ist bislang: Privatvorsorge. Die Riester-Rente hat gezeigt, wohin das führt. Der demografische Wandel ist keine ferne Bedrohung — er ist bereits eingepreist. Wer heute 40 ist, wird eine andere Rente bekommen als seine Eltern. Und wer lange nur im Minijob arbeitet, wird aus dieser Zeit sehr wenig bekommen.
 
 ---
 
@@ -48,7 +48,7 @@ Die dominante politische Erzählung lautet: Die gesetzliche Rente ist zu teuer, 
 
 ### Minijobs produzieren Altersarmut — by design
 
-[[MONITOR — Minijobs als Armutsfalle]] legt den Mechanismus offen: Minijobber zahlen keine oder kaum Rentenversicherungsbeiträge. Das System ist so konstruiert, dass reguläre Beschäftigung sich für viele Betroffene *weniger* lohnt als der Minijob — wegen des Nettolohneffekts. Altersarmut ist kein Versehen, sie ist eingebaut. In der Corona-Pandemie verloren 900.000 Minijobber ihren Job — zwölfmal so viele wie regulär Beschäftigte.
+[[MONITOR — Minijobs als Armutsfalle]] legt den Mechanismus offen: Die meisten Minijobber lassen sich vom eigenen Rentenbeitrag befreien, und was der Arbeitgeber einzahlt, bringt nur kleine Ansprüche. Mehr zu arbeiten lohnt sich für viele erst einmal nicht, weil jenseits der Grenze Steuern und Beiträge abgehen. Das Risiko im Alter ist damit, so unsere Einordnung, in die Regel eingebaut. In der Corona-Pandemie gingen nach einer Studie für die Bertelsmann Stiftung 870.000 Minijobs verloren; die Gefahr, arbeitslos zu werden, war rund zwölfmal so hoch wie für versichert Beschäftigte ([Bertelsmann Stiftung 2021](https://www.bertelsmann-stiftung.de/de/themen/aktuelle-meldungen/2021/juni/raus-aus-der-minijobfalle-reform-bringt-165000-gute-jobs)).
 
 → [Lösungsansatz ↓](#sozialversicherungspflicht-ab-1-euro)
 
@@ -94,7 +94,7 @@ Verbundene Notes: [[Heiner Flassbeck — Merz Rentenluege und globale Ungleichhe
 
 ### Sozialversicherungspflicht ab 1 Euro
 
-✅ **Trägt bei** — Wenn jede Beschäftigung ab dem ersten Euro sozialversicherungspflichtig wird, fließen mehr Beiträge, entstehen mehr Rentenansprüche. DGB und Arbeitsmarktforscher fordern das seit Jahren. Die Koalition hat es bisher abgelehnt — auf Druck der Arbeitgeber, die an der günstigen Minijob-Lohnform festhalten wollen.
+✅ **Trägt bei** — Wenn jede Beschäftigung ab dem ersten Euro sozialversicherungspflichtig wird, fließen mehr Beiträge, entstehen mehr Rentenansprüche. DGB und Arbeitsmarktforscher fordern das seit Jahren. Beschlossen ist es nicht (Stand 26.12.2026): Ein Entwurf des Arbeitsministeriums will den Minijob behalten und nur die Befreiung von der Rentenversicherung weitgehend streichen; die Arbeitgeberverbände lehnen ein Ende der Minijobs ab. Die Wirkung auf die Rentenkasse schätzt das Ministerium für diesen kleineren Schritt als gering ein.
 
 Verbundene Notes: [[MONITOR — Minijobs als Armutsfalle]]
 

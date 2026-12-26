@@ -223,7 +223,7 @@ direkte inhaltliche Fortsetzung: MwSt-Debatte hier als offene Ankündigung, dort
 
 ### → [[MONITOR — Minijobs als Armutsfalle]]
 
-Direkte Konsequenzkette: Minijobs ohne Sozialversicherungspflicht → keine Renteneinzahlung → Altersarmut. Nackes Modell (SV ab 1. Euro) als logische Antwort auf die Altersvorsorge-Debatte
+Wer lange nur einen Minijob hat, erwirbt kaum eigene Rente, denn die meisten lassen sich vom Rentenbeitrag befreien. Für sie hilft ein Depot zum Selbstsparen wenig, so unsere Einordnung.
 
 ### → [[Heiner Flassbeck — Merz Rentenluege und globale Ungleichheit]]
 

@@ -85,7 +85,7 @@ Drei institutionelle Brüche zerlegen die Verhandlungsmacht der Lohnabhängigen:
 - **Hartz-Reformen (2003–05)**: Sie trugen zur „Öffnung der Lohnstruktur nach unten“ bei, wenn auch nicht allein ([Grabka & Göbler 2020, DIW für die Bertelsmann Stiftung](https://www.bertelsmann-stiftung.de/fileadmin/files/BSt/Publikationen/GrauePublikationen/200624_Studie_Niedriglohnsektor_DIW_final.pdf)); der Niedriglohnanteil erreichte 2007 mit 23,8 % seinen Höchststand. Der Niedriglohnsektor wurde institutionalisiert — und produziert heute die Altersarmut von morgen ([[Rente]]).
 - **Outsourcing & Leiharbeit**: Ausgelagerte Jobs verlieren langfristig rund 10 % Lohn, in der Reinigung 12 %, im Sicherheitsdienst 14 %, wer zu einer Leiharbeitsfirma wechselt, 16 % ([Goldschmidt & Schmieder 2017](https://doi.org/10.1093/qje/qjx008), Längsschnitt 1975–2008).
 
-[[MONITOR — Minijobs als Armutsfalle]] zeigt das Extrem dieser Logik: Die Minijob-Konstruktion produziert Armut *by design*.
+[[MONITOR — Minijobs als Armutsfalle]] zeigt, wohin das am unteren Rand führt: Wer nur einen Minijob hat, ist kaum abgesichert, und mehr Stunden lohnen sich für viele erst einmal nicht.
 
 → [Lösungsansatz ↓](#tarifbindung-wiederherstellen)
 

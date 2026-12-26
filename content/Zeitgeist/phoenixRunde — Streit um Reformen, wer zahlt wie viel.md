@@ -191,7 +191,7 @@ Direkte Schwester-Debatte: selbe Sendung, gleiches Thema, anderer Zeitpunkt. But
 
 ### → [[Zeitgeist/MONITOR — Minijobs als Armutsfalle]]
 
-MONITOR hat konkret untersucht, was passiert, wenn Sozialstaat-Architekturen scheitern: Minijobs als Instrument, das Armut produziert statt verhindert. Ergänzt Butterwegges Systemkritik mit empirischem Material.
+Ein Stück des Streits aus der Nähe: Menschen, die mit einem Minijob über die Runden kommen, und die Frage, ob man ihnen hilft oder schadet, wenn man ihn abschafft.
 
 ### → [[Panorama/Rente]]
 
