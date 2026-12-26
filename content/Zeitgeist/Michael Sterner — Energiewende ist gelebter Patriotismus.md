@@ -195,7 +195,7 @@ Sterners Refrain „alle Lösungen sind da, es ist wirtschaftlich" bekommt hier 
 
 ### → [[Zeitgeist/MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus]]
 
-Sterner fragt am Ende: „Was genau verdient an der Verzögerung?" — MONITOR liefert die Recherche zur Antwort. Wo Sterner die Bremse als Kulturkampf-Objekt beschreibt, zeigt MONITOR das materielle Interesse dahinter. Diagnose und Motiv gehören zusammen.
+Sterner fragt am Ende: „Was genau verdient an der Verzögerung?" — MONITOR nennt einen möglichen Nutznießer: die Netzbetreiber, allen voran E.ON. Lackmann, ein Windparkbetreiber, sagt dort über die fehlende Entschädigung fast dasselbe wie Sterner: Dafür leihe keine Bank mehr Geld.
 
 ### → [[Zeitgeist/Michael Sterner — Wie aus 20 Milliarden drei wurden#Wer hat das EEG gerettet?|Michael Sterner — Wie aus 20 Milliarden drei wurden]]
 

@@ -241,7 +241,7 @@ Mausfeld analysiert, wie Eliten Meinung formen; Agnotologie ist die industrielle
 
 ### → [[MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus]]
 
-konkretes deutsches Beispiel industrieller Einflussnahme auf Wissenschaft und Politik; Energielobby verwendet dieselben Techniken wie Tabak-Blueprint
+Ein deutsches Beispiel dafür, wie ein Vorschlag aus einem Konzern in einen Gesetzentwurf gelangt. Um gekaufte Forschung oder gesäten Zweifel wie bei der Tabakindustrie geht es dort nicht.
 
 ### → [[Jonathan Haidt — Kann ein gespaltenes Amerika heilen]]
 

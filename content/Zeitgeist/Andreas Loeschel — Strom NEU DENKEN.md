@@ -249,7 +249,7 @@ Zöckler operationalisiert genau den Co-Benefit-Mechanismus, den Löschel als wi
 
 ### → [[Zeitgeist/MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus|MONITOR — Energiewende rückwärts?]]
 
-Der konkrete Fallbeweis für Löschels abstraktere These, dass das Marktdesign „noch nicht passt": Was Löschel im Verhaltensökonomik-Vokabular analysiert (antizipierte Politik-Umkehr → keine Investitionen), dokumentiert MONITOR als Lobbyismus-Mechanismus — Reiches Politik erzwingt genau die fossile Pfadabhängigkeit, die Löschel als größtes Transformationsrisiko beschreibt.
+Löschel erklärt, wie Erwartungen über Investitionen entscheiden. Bei MONITOR sieht man das an einem Fall: Windparkbetreiber Lackmann fürchtet, dass ohne Entschädigung keine Bank mehr Geld leiht.
 
 ### → [[Zeitgeist/Ines Schwerdtner — Energiepreiskrise und das Versagen der Bundesregierung|Ines Schwerdtner — Energiepreiskrise]]
 

@@ -198,7 +198,7 @@ Müllers „Demokratisierung der Stromversorgung" — 5 Millionen Produzenten, d
 
 ### → [[Zeitgeist/MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus]]
 
-Dieselbe Reiche-Redispatch-Debatte, zwei Blickwinkel. Müller würdigt fair, dass sie an einem echten Problem arbeitet; MONITOR recherchiert das materielle Interesse dahinter. Wo das Panel für die „erwachsene Diskussion" wirbt — Sache statt Schützengraben —, liefert MONITOR die Erinnerung, dass hinter mancher Sach-Position auch ein Lobby-Motiv sitzt. Diagnose und Motiv gehören nebeneinander.
+Dieselbe Reiche-Redispatch-Debatte, zwei Blickwinkel. Müller würdigt fair, dass sie an einem echten Problem arbeitet; MONITOR fragt, wem ihre Lösung nützt, und zeigt, dass sie dieselbe Regel schon als Chefin einer E.ON-Tochter gefordert hatte. Beides gehört nebeneinander: das echte Problem und die Frage, wessen Lösung es ist.
 
 ### → [[Zeitgeist/Heizungshammer — wie ein erfundenes Wort ein Gesetz kippte]]
 

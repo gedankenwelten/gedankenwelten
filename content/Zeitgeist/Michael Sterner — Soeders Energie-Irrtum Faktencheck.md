@@ -218,7 +218,7 @@ Buchinger widerlegt das Kernenergie-Narrativ von der Leyens empirisch (Kosten, B
 
 ### → [[Zeitgeist/MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus|MONITOR — Katharina Reiche und der E.ON-Lobbyismus]]
 
-Reiche erscheint in Sterners Faktencheck als konkrete Blockade des Netzpakets. Die MONITOR-Note dokumentiert denselben Mechanismus von außen: eine Wirtschaftsministerin, die wissenschaftliche Expertise ignoriert. Söder und Reiche sind zwei Seiten desselben politischen Blocks.
+Reiche erscheint in Sterners Faktencheck als konkrete Blockade des Netzpakets. Die MONITOR-Note zeigt, worum es beim Netzpaket ging und warum die Idee dafür aus dem E.ON-Konzern stammt.
 
 ### → [[Zeitgeist/Energiesubventionen Deutschland — Atomkraft vs. Erneuerbare Energien|Energiesubventionen — Atomkraft vs. Erneuerbare Energien]]
 

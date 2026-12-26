@@ -39,7 +39,7 @@ Quelle: [Atomkraft-Comeback? Was hinter den neuen Mini-Reaktoren steckt – MONI
 > Im Film zu Wort kommen u.a.:
 > - **Horst Blume** — Anti-Atom-Aktivist, kämpfte vor 50 Jahren mit einer Bürgerinitiative gegen den THTR-300 in Hamm-Uentrop.
 > - **Markus Söder** (CSU) — bayerischer Ministerpräsident, will ein SMR-Versuchskraftwerk „made in Bavaria".
-> - **Katharina Reiche** (CDU) — Bundesenergieministerin, hält Mini-AKW für vielversprechend. → [[Zeitgeist/MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus|MONITOR-Recherche zu Reiche]]
+> - **Katherina Reiche** (CDU) — Bundesenergieministerin, hält Mini-AKW für vielversprechend. → [[Zeitgeist/MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus|MONITOR-Recherche zu Reiche]]
 > - **Alexander Wimmers** (TU Berlin) — Mitautor des World Nuclear Industry Status Report.
 > - **Friederike Fries** — Kernenergie-Expertin.
 
@@ -214,7 +214,7 @@ Sterner widerlegt Söders Energiepolitik mit denselben Zahlen, die MONITOR nennt
 
 ### → [[Zeitgeist/MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus]]
 
-Dieselbe Ministerin, dasselbe Magazin: Während Reiche dort die Erneuerbaren legislativ ausbremst, wirbt sie hier für Mini-AKW. Beide MONITOR-Recherchen zeichnen das Bild einer Energiepolitik, die teurere, zentralisierte Erzeugung bevorzugt und die billigere, dezentrale benachteiligt — der rote Faden ist die Interessenstruktur, nicht die Technik.
+Dieselbe Ministerin, dasselbe Magazin: Dort will Reiche neuen Wind- und Solaranlagen in überlasteten Netzen die Entschädigung streichen, hier wirbt sie für Mini-AKW. Zusammen ergibt das eine Energiepolitik, die zentrale Erzeugung bevorzugt; so lesen wir es, der Film sagt es nicht.
 
 ### → [[Zeitgeist/Claudia Kemfert — Ist die Abhängigkeit vom Öl unser Untergang? (Der Standard)]]
 

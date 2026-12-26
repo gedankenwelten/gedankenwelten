@@ -131,7 +131,7 @@ Pörksens Erregungsökonomie erklärt theoretisch, warum das Lanz-Format populis
 
 ### → [[MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus]]
 
-MONITOR dokumentiert die politische Pipeline (Drehtür CDU→E.ON), Akkudoktor die mediale: Lobby-Narrative werden durch Talkshows in öffentliche Meinung übersetzt. Zusammen zeigen beide Notes den vollständigen Kreislauf von Lobbyismus über Politik bis zur medialen Normalisierung.
+MONITOR verfolgt eine Forderung aus dem E.ON-Konzern bis in einen Gesetzentwurf, Akkudoktor prüft, wie in einer Talkshow über die Energiewende gesprochen wird. Dass beides zusammenhängt, behauptet keine der beiden Quellen.
 
 ### → [[Presseclub — Reiches Energiewende]]
 

@@ -254,7 +254,7 @@ Sterner belegt wissenschaftlich, dass 2/3 der Wertschöpfung in Windparkregionen
 Goldbach und Großmann beschreiben strukturell dasselbe Phänomen: Eine technologisch überlegene, wirtschaftlich stichhaltige Lösung scheitert nicht an Physik oder Ökonomie, sondern daran, dass sie etablierte Akteure (Netzbetreiber, Windturm-Hersteller) aus der Komfortzone drängt. Großmanns „Valley of Death" ist Goldbachs Batterie-Blockade in Stahl statt Silizium.
 
 ### → [[Zeitgeist/MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus]]
-MONITOR dokumentiert, wie fehlender Netzausbau politisch als Bremse für neue Windanlagen instrumentalisiert wird. Großmanns 365-Meter-Turm entzieht diesem Argument die Grundlage: Weniger Anlagen mit höheren Vollaststunden erzeugen stabilere Einspeisung — der Redispatch-Kostentreiber, den Reiche als Argument nutzt, verliert seinen Hebel.
+MONITOR zeigt den Streit, ob neue Windräder auf den Netzausbau warten sollen. Großmanns 365-Meter-Turm könnte den Engpass etwas entschärfen, weil er gleichmäßiger einspeisen soll; lösen würde er ihn nicht, so unsere Einordnung.
 
 ### → [[Zeitgeist/Norio — Kupferschiefer-Mine in der Lausitz]]
 Beide Notes kreisen um dasselbe ostdeutsche Paradox: Die Lausitz beherbergt ungehobene wirtschaftliche Potenziale — Kupfer unter der Erde, Höhenwind über dem Braunkohle-Abrissgebiet in Klettwitz — während Deutschland Rohstoff- und Energieabhängigkeiten beklagt. In beiden Fällen scheitert die Hebung nicht an der Technologie, sondern an Kapital und Bürokratie.

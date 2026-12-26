@@ -139,7 +139,7 @@ Die Kontrovers-Note liefert den konkreten Unternehmensfall, den das Panorama abs
 
 ### → [[Zeitgeist/MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus]]
 
-MONITOR dokumentiert denselben Strukturfehler aus der Windkraft-Perspektive: Netze können Strom nicht aufnehmen, Entschädigungen werden politisch zum Sparproblem umdefiniert, das Risiko wird auf Erzeuger abgewälzt. Der bayerische Mittelständler und der Windparkbetreiber stehen vor identischen regulatorischen Zumutungen — beide zahlen für ein Versagen, das die Politik zu verantworten hat.
+MONITOR zeigt denselben Engpass aus der Sicht eines Windparkbetreibers: Das Netz kann den Strom nicht aufnehmen, und gestritten wird, wer das bezahlt. Der Entwurf vom Februar 2026 wollte neuen Anlagen in solchen Gebieten die Entschädigung nehmen; der Bundestag hat das im Dezember verworfen.
 
 ### → [[Zeitgeist/Presseclub — Reiches Energiewende]]
 

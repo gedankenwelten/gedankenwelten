@@ -96,7 +96,7 @@ Quaschning dokumentiert den Mechanismus: Krise → Preissprung → Margenausweit
 
 ### → [[MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus]]
 
-Drehtür-Lobbyismus blockiert die Transformation, die BPs Geschäftsmodell gefährden würde. „Back to Black" ist politisch abgesichert.
+Zwei Konzerne, zwei Geschäfte: BP kehrt zum Öl zurück, E.ON verdient an Netzen und hätte von einem Vorbehalt gegen neue Windräder profitieren können.
 
 ### → [[Koshi Politik — Wer profitiert vom Iran-Krieg]]
 

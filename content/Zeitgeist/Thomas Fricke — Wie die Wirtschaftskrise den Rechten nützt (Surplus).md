@@ -209,7 +209,7 @@ El-Mafaalani ergänzt Frickes ökonomische Erklärung um die soziologische Dimen
 
 ### → [[MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus]]
 
-Wenn Lobby-Gesetzgebung die Energiewende bremst und Strompreise steigen, nährt das die Wirtschaftsfrustration, die Fricke als Rechtsruck-Beschleuniger identifiziert.
+Fachleute warnen bei MONITOR, eine verzögerte Energiewende könne den Strom teurer machen. Steigende Preise gehören zu dem Boden, auf dem nach Fricke der Rechtsruck wächst; die Brücke ist unsere.
 
 ### → [[taz Reingehen — Wer das Öl hat, hat das Sagen]]
 

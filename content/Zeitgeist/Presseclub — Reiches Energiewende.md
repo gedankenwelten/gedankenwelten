@@ -173,7 +173,7 @@ Weidenfeld merkt an, dass die Verdachtshaltung das eigentliche Problem sei: *„
 
 ### → [[MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus]]
 
-Hintergrund zur Person: Reiches Drehtür zwischen CDU-Politik und E.ON-Vorstand. Der Presseclub diskutiert genau die Lobbyismus-Vorwürfe, die MONITOR recherchiert hat
+Der Redispatch-Vorbehalt, über den hier gestritten wird, aus der Sicht eines Windparkbetreibers. MONITOR zeigt auch, dass Reiche ihn schon 2024 als Chefin der E.ON-Tochter Westenergie gefordert hatte.
 
 ### → [[Staiy — News Reiche EXPOSED, Kerosinmangel und Haushaltskuerzungen (16.04.2026)]]
 

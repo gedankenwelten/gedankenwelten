@@ -198,7 +198,7 @@ Heitmeyer beschreibt, wie Krisen, die die Politik nicht mehr bewältigt, Kontrol
 STAIYs MwSt-Debatte und Rentenanalyse zeigen dieselbe Logik wie Schwerdtners Energiepolitik-Kritik: Bundesregierung greift zu regressiven Instrumenten (MwSt statt Vermögenssteuer) statt zu strukturellen Eingriffen. Das Muster der Belastungsverschiebung nach unten ist das verbindende Element.
 
 ### → [[Zeitgeist/MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus]]
-Reiche nennt Strompreissenkung als Ziel und verfolgt eine Politik, die Experten als preistreibend einordnen — ein konkretes Beispiel des politischen Versagens, das Schwerdtner strukturell analysiert.
+Reiche nennt günstigen Strom als Ziel; Fachleute warnen bei MONITOR, ihr Netzpaket könne ihn verteuern. Der Bundestag hat den umstrittensten Teil im Dezember 2026 gestrichen.
 
 ### → [[Zeitgeist/ARTE — Woher bekommen wir saubere Energie? (Gute Nachrichten vom Planeten)]]
 Die Gegenerzählung zur politischen Kritik: Was Bundesregierung und Lobbyismus versäumen, wird von Bürgerinnen und Gemeinschaften selbst umgesetzt — Großbardorf, B Energy, Energiegarten Grensfeen

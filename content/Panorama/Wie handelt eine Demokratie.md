@@ -62,7 +62,7 @@ Eine Reform kann auch stecken bleiben, ohne dass jemand sie verhindert. Der Bund
 - **[[Adam Tooze — Krise und demokratische Gelegenheit#Therapie oder Politik — der Streit mit Göpel|Maja Göpel]]:** Grundgesetz und Nachhaltigkeitsziele sind ein Maßstab, an dem sich alle Lager messen lassen müssen; wer sie erreichen will, macht weder linke noch rechte Politik, nur wirkungsvolles Regieren.
 - **[[Chantal Mouffe — Das Politische und die Politik#6. Warum Konsens-Demokratien Populismus erzeugen|Chantal Mouffe]]:** Rücken die Volksparteien zur Mitte, verschwindet der Streit aus den Institutionen und entlädt sich anderswo.
 - **[[Norio — GICON Hoehenwindturm revolutioniert Windkraft#SPRIND Der institutionelle Ermöglicher — und was er über Bürokratie sagt|Norio]]:** Bei der Agentur für Sprunginnovationen reichen fünfzehn Fragen statt hundert Seiten; die Langsamkeit ist gemacht und lässt sich ändern.
-- **[[MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus#Der Drehtür-Effekt Von E.ON ins Ministerium|MONITOR]]:** Was ein Konzern vorschlägt, steht „eins zu eins im Gesetz“, und die Ministerin kommt aus diesem Konzern.
+- **[[MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus#Der Drehtür-Effekt Von E.ON ins Ministerium|Michael Kellner]]:** Bei MONITOR wirft der Grünen-Politiker der Wirtschaftsministerin vor, der Vorschlag ihres früheren Konzerns finde sich „eins zu eins im Gesetz“. Gemeint war der Entwurf; der Bundestag hat die Stelle später gestrichen.
 - **[[Zeitgeist/Leopoldina — Was nach der Infektion bleibt#„Wer hat den Hebel?“|Carmen Scheibenbogen]]:** Gefragt, wer die bessere Versorgung bei Long Covid durchsetzen könne, antwortet sie, der Appell richte sich an das gesamte Gesundheitssystem; vorschreiben könne man es nicht, nur mit Fortbildung und besserer Bezahlung erleichtern.
 
 <details><summary>Weitere Stimmen (12)</summary>
@@ -400,6 +400,7 @@ Die umgekehrte Lage kennt Serbien seit Oktober 2026: Die Neuen bringen gar kein 
 
 | Datum | Note | Vertieft |
 |---|---|---|
+| 26.12.2026 | [[Zeitgeist/MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus#Der Weg einer Idee\|MONITOR — Energiewende rückwärts?]] | Warum bleibt die Sachfrage stecken? Wie der Redispatch-Vorbehalt von einer E.ON-Tochter in einen Gesetzentwurf kam und im Bundestag wieder herausfiel · Kellner als Stimme |
 | 26.12.2026 | [[Zeitgeist/Leopoldina — Was nach der Infektion bleibt#Wo der Hebel liegt\|Leopoldina — Was nach der Infektion bleibt]] | Warum bleibt die Sachfrage stecken? Stecken bleiben ohne Veto: die Long-Covid-Richtlinie, das Sozialgesetzbuch und die Palliativteams · neu Carmen Scheibenbogen als Stimme |
 | 25.12.2026 | [[Geistesblitz/Lesch, Teichmann, Herrmann, Traidl-Hoffmann — Wie man Hitzetote zaehlt#Kann man die zählen, die nicht gestorben sind?\|Hitzetote: Wie man zählt, was auf keinem Totenschein steht]] | Gründlich oder schnell? Ein Fall, in dem eine Katastrophe zu Vorsorge führte (Frankreich 2003 und 2006) |
 | 25.12.2026 | [[Denker/Stefan Kuehl — Wie aus Nationalsozialisten Demokraten wurden#Wie schnell lernt ein Volk um?\|Stefan Kühl — Wie aus Nationalsozialisten Demokraten wurden]] | Mit wem fängt eine Demokratie neu an? Wie schnell umgelernt wurde (OMGUS 1946–48, Weil 1993) · Kühl als Stimme |

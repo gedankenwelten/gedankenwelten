@@ -241,7 +241,7 @@ Horowskis Analyse, wie exklusive Netzwerke (Adel, Hofgesellschaft) Macht weiterg
 
 ### → [[MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus]]
 
-Beide Notes zeigen Think Tanks und Verbände als Scharniere zwischen Interessen und politischer Agenda — einmal Energie, einmal Kulturkampf.
+Beide fragen, auf welchem Weg eine Idee in die Politik kommt: dort aus einem Energiekonzern, hier über ein Netz von Denkfabriken.
 
 ### → [[Ernst Gelegs — Ist das Regime Orbán am Ende]]
 

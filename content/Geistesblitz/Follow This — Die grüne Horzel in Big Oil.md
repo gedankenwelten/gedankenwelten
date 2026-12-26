@@ -192,7 +192,7 @@ Schwerdtner fordert staatliche Intervention (Übergewinnsteuer). Follow This zei
 
 ### → [[MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus]]
 
-Drehtür-Lobbyismus als Gegengewicht zu Follow This: Während Aktionäre von außen drängen, sichern Lobbyisten von innen den Status quo ab.
+Follow This drängt einen Konzern von außen, als Aktionär. MONITOR schaut in die andere Richtung und zeigt, wie eine Forderung aus einem Konzern in einen Gesetzentwurf kommt.
 
 ### → [[Erich Fromm — Haben oder Sein]]
 

@@ -191,7 +191,7 @@ Iran-Krieg Update und Rechtsstaat; bildet mit #28 einen Entwicklungsbogen
 
 ### → [[MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus]]
 
-Katharina Reiche als Hauptakteurin; MONITOR zeigt ihren Lobbyismus-Hintergrund, GCA #28 zeigt die Konsequenzen in der Krise
+Katherina Reiche kommt in beiden vor: MONITOR zeigt ihren Weg von einer E.ON-Tochter ins Ministerium, GCA #28 ihre Politik in der Krise.
 
 ### → [[Ines Schwerdtner — Energiepreiskrise und das Versagen der Bundesregierung]]
 

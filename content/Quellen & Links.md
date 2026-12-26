@@ -4940,7 +4940,7 @@ tags:
 
 ---
 
-## MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus
+## MONITOR — Energiewende rückwärts? Katherina Reiche und der E.ON-Lobbyismus
 
 | | |
 |---|---|

@@ -139,7 +139,7 @@ Fortsetzung der Reiche-Berichterstattung: dort erste Lobbyismus-Vorwürfe, hier 
 
 ### → [[MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus]]
 
-MONITOR dokumentierte bereits Reiches Drehtür-Karriere und E.ON-Nähe — die EnBW/RWE-Enthüllung bestätigt das Muster systematischer Gaslobby-Einflussnahme
+MONITOR hatte im März gezeigt, dass eine Forderung aus dem E.ON-Konzern in Reiches Netzpaket stand. Bei EnBW und RWE geht es um ein anderes Gesetz und um Gaskraftwerke; die Frage nach dem Einfluss ist dieselbe.
 
 ### → [[Felix Goldbach (MoneyForFuture) — Batteriespeicher und die ignorierte Lösung der Energiewende]]
 

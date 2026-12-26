@@ -155,7 +155,7 @@ Nebenwirkung: Wo Menschen keine Angst mehr haben müssen, sinkt auch der Jagddru
 
 ### → [[MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus]]
 
-Direkter Kontrast: dort politischer Rückschritt durch Lobbyismus, hier konkrete Fortschritte durch Bürger- und Gemeinschaftsinitiativen — beide Pole der Energiewende-Realität
+Dort der Streit, wer das Risiko trägt, wenn das Netz nicht mitkommt, hier Bürger und Gemeinden, die einfach anfangen.
 
 ### → [[Energiesubventionen Deutschland — Atomkraft vs. Erneuerbare Energien]]
 

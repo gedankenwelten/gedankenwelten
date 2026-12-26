@@ -251,7 +251,7 @@ Kupfer-Importabhängigkeit als dritte Rohstoff-Verwundbarkeit: gleiche Grundthes
 
 ### → [[MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus]]
 
-die Aushöhlung des Lieferkettengesetzes folgt dem gleichen Muster: Lobbyismus untergräbt Schutzgesetze
+Auch dort die Frage, wie Forderungen der Wirtschaft in Gesetze finden, am Beispiel der Stromnetze.
 
 ### → [[Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft]]
 

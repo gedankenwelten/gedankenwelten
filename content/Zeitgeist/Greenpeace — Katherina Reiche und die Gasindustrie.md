@@ -272,7 +272,7 @@ Und dann die andere Rechnung. 2010 stand Deutschland für 43,5 Prozent der weltw
 
 ### → [[Zeitgeist/MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus|MONITOR — Energiewende rückwärts?]]
 
-Der Anfang dessen, was hier bilanziert wird. MONITOR zeigte im Frühjahr 2026 den Gesetzentwurf, der den Netzausbau zum Taktgeber der Erneuerbaren machen sollte, und fragte, wem das nützt. Ein Jahr später kommt die Antwort aus den Akten des Ministeriums: Dort hinkt der Netzausbau selbst hinterher, mit 2 von 18 Meilensteinen. Die Erneuerbaren sind also nicht zu schnell, die Netze sind zu langsam, und an den Netzen hat Reiche fünf Jahre lang verdient.
+Der Anfang dessen, was hier bilanziert wird. MONITOR zeigte im Frühjahr 2026 den Gesetzentwurf, der den Netzausbau zum Taktgeber der Erneuerbaren machen sollte, und fragte, wem das nützt. Ein halbes Jahr später liest Greenpeace in den Akten des Ministeriums, dass auch die Arbeit an den Netzen hinterherhinkt: 2 von 18 Meilensteinen der Roadmap Systemstabilität waren erreicht (ob sie schon fällig waren, sagt Greenpeace nicht). Im Dezember 2026 hat der Bundestag den umstrittenen Vorbehalt aus dem Gesetz gestrichen.
 
 ### → [[Zeitgeist/Michael Sterner — Energiewende-Studie und Reiche-Blockade|Michael Sterner — Energiewende-Studie und Reiche-Blockade]]
 

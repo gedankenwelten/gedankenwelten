@@ -243,7 +243,7 @@ Geothermie ist in dieser ARTE-Überblicksnote präsent; die CPG-Note vertieft ei
 
 ### → [[MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus]]
 
-Regulatorische Blockaden sind in beiden Notes das Thema: CPG scheitert in Deutschland an CCS-Verboten, bei Reiche/MONITOR scheitert die Energiewende an Lobbyinteressen. Strukturelle Parallele: Technologie existiert, Politik bremst.
+In beiden Notes entscheiden Regeln darüber, ob eine vorhandene Technik gebaut wird: hier das lange CCS-Verbot, dort ein Gesetzentwurf, der neuen Windrädern in überlasteten Netzen die Entschädigung nehmen wollte. Der Bundestag hat diese Regel im Dezember 2026 gestrichen.
 
 ### → [[Energiesubventionen Deutschland — Atomkraft vs. Erneuerbare Energien]]
 

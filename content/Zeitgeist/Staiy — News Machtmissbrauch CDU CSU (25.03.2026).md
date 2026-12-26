@@ -266,7 +266,7 @@ Schwerdtner analysiert dieselbe Bundesregierung aus Sicht der Linken: Nicht-Hand
 
 ### → [[MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus]]
 
-Der Drehtür-Effekt Reiche/E.ON ist ein konkretes Fallbeispiel des von Staiy strukturell analysierten CDU/CSU-Machtmissbrauchs.
+MONITOR beschreibt am selben Personal einen Interessenkonflikt: Reiche plant als Ministerin, was sie als Chefin einer E.ON-Tochter gefordert hatte. Ein Machtmissbrauch ist damit nicht belegt.
 
 **Fortsetzung:**
 

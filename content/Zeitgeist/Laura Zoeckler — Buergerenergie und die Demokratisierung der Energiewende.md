@@ -173,7 +173,7 @@ Großbardorf (35-facher Eigenbedarf) und Energiegarten Grensfeen als internation
 
 ### → [[MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus]]
 
-Reiches Politik schützt Konzerne vor genau dem dezentralen Modell, das Zöckler beschreibt. Der Lobbyismus blockiert die Demokratisierung der Energieversorgung.
+Der Entwurf, um den es bei MONITOR geht, hätte das Risiko voller Netze auf neue Anlagen verlagert, also auch auf solche, die Bürger gemeinsam bauen. Im Dezember 2026 hat der Bundestag ihn an dieser Stelle geändert.
 
 ### → [[Ines Schwerdtner — Energiepreiskrise und das Versagen der Bundesregierung]]
 

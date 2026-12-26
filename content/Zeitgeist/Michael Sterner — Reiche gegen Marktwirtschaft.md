@@ -205,7 +205,7 @@ Goldbach liefert die Marktzahlen (50 % p.a. Wachstum, Lithium-Preisverfall), Ste
 
 ### → [[MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus]]
 
-MONITOR dokumentiert den Drehtür-Mechanismus (E.ON-Vorstand → Ministerin), Sterner die legislative Konsequenz: drei Paragraphen im StromVKG, die genau die Technologien ausschließen, die E.ONs Konkurrenten stärken würden. Derselbe Interessenkonflikt, aber jetzt in Gesetzesform gegossen.
+MONITOR nimmt sich Reiches Netzpaket vor, Sterner ihr Gesetz über neue Kraftwerke. Beide fragen, wer durch die Regeln besser dasteht: dort die Netzbetreiber, hier die Betreiber von Gaskraftwerken.
 
 ### → [[Staiy — News Reiche EXPOSED, Kerosinmangel und Haushaltskuerzungen (16.04.2026)]]
 

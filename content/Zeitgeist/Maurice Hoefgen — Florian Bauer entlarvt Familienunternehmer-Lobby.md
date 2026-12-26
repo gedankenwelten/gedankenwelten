@@ -192,7 +192,7 @@ Direkte Kontinuität: "Geld für die Welt" als Gegenöffentlichkeitsformat. Die 
 David Deißner von der Stiftung Familienunternehmen tritt in der phoenixRunde unwidersprochen auf — genau jener Lobbyverband, den Höfgen als AfD-nah und ökonomisch inkohärent entlarvt. Die phoenixRunde liefert den Gegenfall: kritische Einordnung fehlt dort systematisch, was Bauer im Phoenix-Interview ausnahmsweise anders macht.
 
 ### → [[MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus]]
-Beide Notes zeigen dasselbe Muster: Lobbyinteressen, die sich als wirtschaftspolitische Sachargumente tarnen. Bei MONITOR ist es der Drehtür-Effekt Konzern→Ministerium; hier ist es der Lobbyverband, der Subventionsabbau fordert und AfD-nah ist. In beiden Fällen wird die Interessenstruktur nur im kritischen Journalismus sichtbar.
+Beide fragen, wer hinter einem wirtschaftspolitischen Argument steht. Bei MONITOR ist es eine Ministerin, die dieselbe Regel schon als Managerin einer E.ON-Tochter verlangt hatte, hier ein Lobbyverband.
 
 ### → [[Gilda con Arne — Rechte Milliardaere kaufen Medien]]
 Höfgen lobt Bauer als seltene Ausnahme und kritisiert Illner/Maischberger. Gilda con Arne analysiert strukturell, wie Medienkonzentration und Milliardärsinteressen das journalistische Spektrum einengen — das erklärt, warum es so wenige Bauers gibt und so viele Maischberger-Formate.

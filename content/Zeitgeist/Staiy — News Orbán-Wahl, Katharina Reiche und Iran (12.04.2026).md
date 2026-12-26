@@ -107,7 +107,7 @@ Bäumler warf Reiche vor, eine Koalition mit der AfD anzustreben, und kritisiert
 
 ### → [[MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus]]
 
-Tiefenanalyse von Reiches Drehtür-Karriere (E.ON-Lobbyistin → Wirtschaftsministerin); erklärt warum die Kritik weit über die Spritpreisdebatte hinausgeht
+Reiches Weg von der E.ON-Tochter Westenergie ins Ministerium und ihr Netzpaket: ein Teil der Kritik an ihr, der mit Spritpreisen nichts zu tun hat.
 
 ### → [[phoenix — Orbán abgewählt]]
 

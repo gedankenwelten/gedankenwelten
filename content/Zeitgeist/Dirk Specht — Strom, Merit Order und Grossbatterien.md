@@ -240,7 +240,7 @@ Sterner und Specht bekämpfen denselben Feind: politisch instrumentalisierte Ene
 
 ### → [[Zeitgeist/MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus]]
 
-Spechts These — Gaskraftwerksbetreiber blockieren den Speicherausbau, weil Speicher ihr Geschäftsmodell bedrohen — findet in der Reiche/E.ON-Geschichte ein konkretes Fallbeispiel systemischer Lobbyarbeit gegen strukturellen Wandel.
+Spechts These — Gaskraftwerksbetreiber blockieren den Speicherausbau, weil Speicher ihr Geschäftsmodell bedrohen — hat bei MONITOR eine Schwester: Dort geht es um Netzbetreiber, die von einer Bremse für neue Wind- und Solaranlagen profitieren könnten.
 
 ### → [[Zeitgeist/Energiesubventionen Deutschland — Atomkraft vs. Erneuerbare Energien]]
 

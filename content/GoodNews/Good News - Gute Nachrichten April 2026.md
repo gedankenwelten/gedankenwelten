@@ -160,7 +160,7 @@ Schwesternote im Längsschnitt: Wer beide zusammen liest, erkennt ob "Good News"
 
 ### → [[MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus]]
 
-Direktes konzeptuelles Spannungsfeld: Auf europäischer Ebene beschleunigt sich die Energiewende strukturell (Nordsee-Netz, 100 GW, 10 Länder), auf nationaler Ebene sabotiert Lobbyismus exakt diese Infrastruktur. Fortschritt und Regression laufen parallel — auf verschiedenen politischen Ebenen.
+Direktes konzeptuelles Spannungsfeld: Auf europäischer Ebene beschleunigt sich die Energiewende strukturell (Nordsee-Netz, 100 GW, 10 Länder), in Deutschland stritt man zur selben Zeit darüber, ob neue Windräder auf den Netzausbau warten sollen.
 
 ### → [[Christoph Butterwegge — Armut NEU DENKEN]]
 

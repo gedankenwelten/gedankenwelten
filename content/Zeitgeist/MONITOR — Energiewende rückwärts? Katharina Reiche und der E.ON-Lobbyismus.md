@@ -1,9 +1,10 @@
 ---
 date: 2026-03-31
-title: "MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus"
-description: "Künftig soll der langsame Netzausbau das Tempo der Erneuerbaren bestimmen. MONITOR fragt, wem Katharina Reiches Gesetzentwurf nützt – und landet bei ihrem früheren Arbeitgeber E.ON."
+title: "MONITOR — Energiewende rückwärts? Katherina Reiche und der E.ON-Lobbyismus"
+description: "Im Paderborner Land drehen sich neue Windräder, und das Netz kommt nicht nach. Eine Ministerin will das Risiko den Erzeugern geben. Dieselbe Idee hatte sie schon als Managerin."
+raetsel: "Der Wind war da. Das Kabel war noch unterwegs."
 aktualisiert: 2026-04-05
-presseschau_aktualisiert: 2026-06-21
+modernisiert: 2026-12-26
 tags:
   - zeitgeist
   - energiepolitik
@@ -16,305 +17,257 @@ tags:
   - netzausbau
   - year-2026
 aliases:
+  - Katherina Reiche Energiewende
   - Katharina Reiche Energiewende
   - Monitor Energiewende Reiche
 ---
 
-# MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus
+# MONITOR — Energiewende rückwärts? Katherina Reiche und der E.ON-Lobbyismus
 
-Quelle: [Wirtschaftsministerin Reiche: Energiewende rückwärts? – MONITOR](https://www.youtube.com/watch?v=ZV0uy_le-Uk)
+![[assets/MONITOR-Energiewende-rueckwaerts-banner.jpg|Dunkelgrüner Abendhimmel über flachem Marschland: Links stehen fünf weiße Windräder, rechts hält ein Mann in Arbeitsjacke neben einem Strommast ein loses Kabelende in der Hand, dahinter wartet ein Dorf mit wenigen erleuchteten Fenstern.|1200]]
+
+<details><summary>🎨</summary>
+
+**Franz Radziwill** — Magischer Realismus aus Dangast an der Nordsee, 1920er und 1930er Jahre. Radziwill malte flaches Marschland, in dem die Technik fremd und genau unter einem unruhigen Himmel steht. Hier sind die Windräder fertig, das Kabel hängt lose, und ein einzelner Mann hält das Ende in der Hand.
+
+*Prompt:* Wide panoramic painting in the manner of Franz Radziwill, German magic realism of the 1930s, 1200x500. Oil on panel, smooth thin glazes, crisp hard edges, matte finish. A flat northern marshland at dusk with a narrow drainage canal and one small red brick house. On the left, five tall white wind turbines stand under a strange deep green-black sky torn open by a band of yellow light; their blades are motionless. From the turbines heavy black power cables run from pylon to pylon towards the right, but in the middle of the picture the last pylon is unfinished, only half built, and the loose cable ends hang down into the wet grass. Far on the right, across the gap, a dark town with a few lit windows waits. A tiny man in a work jacket, seen from behind, stands by the last pylon and holds a loose cable end in his hand. Eerie stillness, cool greens, slate blue, rust red, small accents of warm yellow. No text, no letters, no logos, no visible faces, no photorealism.
+
+</details>
+
+> [!abstract] Worum es geht
+> Im Paderborner Land drehen sich neue Windräder, und das Netz kommt nicht nach. Wer trägt das Risiko, wenn der Strom nicht wegkommt? Bisher bekommen die Betreiber eine Entschädigung. Wirtschaftsministerin Katherina Reiche wollte sie für neue Anlagen in überlasteten Gebieten streichen, bis zu zehn Jahre lang. MONITOR fragt, wem das nützt, und findet einen Beitrag, in dem Reiche dasselbe schon als Chefin einer E.ON-Tochter verlangt hatte. Seit dem Film ist viel geschehen: Der Bundestag hat die Regel im Dezember gestrichen und durch eine andere ersetzt.
+
+Quelle: [Wirtschaftsministerin Reiche: Energiewende rückwärts? – MONITOR](https://www.youtube.com/watch?v=ZV0uy_le-Uk) (Stand des Beitrags: 26.03.2026)
 
 > [!info] Wer spricht?
-> **MONITOR** (WDR/ARD) — investigatives Politmagazin, seit 1965, Grimme-Preis-Träger. Ausrichtung: linksliberal, kritisch gegenüber Lobbyismus und Konzerneinfluss. Autoren dieses Beitrags: **Lutz Polanz** und **Samira El Hattab**.
+> **MONITOR** ist das Politmagazin des WDR für die ARD. Den Beitrag haben **Lutz Polanz** und **Samira El Hattab** gemacht.
 >
-> **Steffen Lackmann** — Windparkbetreiber im Paderborner Land; investierte 20 Mio. € in neue Windräder.
+> **Steffen Lackmann** betreibt Windparks im Paderborner Land und hat 20 Millionen Euro in zwei neue Windräder gesteckt.
 >
-> **Katharina Reiche** (CDU) — Bundeswirtschaftsministerin im Kabinett Merz seit 6. Mai 2025. Zuvor: Vorstandsvorsitzende der E.ON-Tochter **Westenergie** (2020–2025); davor VKU-Hauptgeschäftsführerin (2015–2020); davor MdB 1998–2015. Ihre Amtsübernahme war von Anfang an von Drehtür-Debatten begleitet.
+> **Julia Bläsius** ist Deutschland-Direktorin der Denkfabrik Agora Energiewende. **Nina Scheer** ist energiepolitische Sprecherin der SPD, also des Koalitionspartners. **Michael Kellner** ist energiepolitischer Sprecher der Grünen, also der Opposition.
+>
+> **Katherina Reiche** (CDU) ist seit Mai 2025 Bundeswirtschaftsministerin. Von 2020 bis 2025 führte sie Westenergie, eine Tochter des Energiekonzerns E.ON. MONITOR zeigt sie mit zwei Sätzen aus dem Bundestag vom 18. März und einem aus einem kurzen Video; auf die Bitte um ein Gespräch kam laut Redaktion keine Antwort.
+> → [[DenkerVita/Katherina Reiche|DenkerVita]]
 
 > [!quote] Kernthese
-> *„Das wird zu einem verordneten Stillstand der Energiewende führen. Zwangsläufig."* — Windparkbetreiber Steffen Lackmann über Reiches Gesetzentwurf
+> *„Das wird zu einem verordneten Stillstand der Energiewende führen. Zwangsläufig.“* — Nina Scheer, energiepolitische Sprecherin der SPD, über die Pläne aus dem Ministerium ihrer eigenen Koalition ([▶ 3:37](https://www.youtube.com/watch?v=ZV0uy_le-Uk&t=217))
 
 ---
 
 ## Inhalt
 
-### Das Problem: Netzausbau hinkt hinterher
+### Das Netz ist langsamer als der Wind
 
 [▶ 0:01](https://www.youtube.com/watch?v=ZV0uy_le-Uk&t=1)
 
-Windkraftanlagen brauchen 3–4 Jahre von Antrag bis Inbetriebnahme. Netzbetreiber brauchen für den Netzausbau 10–15 Jahre. Das ergibt eine strukturelle Diskrepanz: In windreichen Regionen kommt zeitweise mehr Strom ins Netz als abtransportiert werden kann.
+Steffen Lackmann fährt durch das Paderborner Land zu seinen beiden neuen Windrädern. Sie sollen doppelt so viel Strom liefern wie die alten. Zwei weitere sind geplant, und die, sagt er, stünden vor dem Aus, wenn das Ministerium seine Pläne umsetzt.
 
-Wenn Netze überlastet sind, werden Anlagen vom Netz genommen — und Betreiber bekommen eine **Einspeisevergütung** als Entschädigung. Dieses Geld will Reiche einsparen.
+Das Problem dahinter bestreitet auch er nicht. Vom Antrag bis zur Inbetriebnahme brauche ein Windrad heute etwa drei bis vier Jahre, der Netzausbau zehn bis fünfzehn. *„Das heißt, wir haben eine massive Diskrepanz zwischen der Realisierung von Windparks und dem Netzausbau, der uns jetzt natürlich auf die Füße fällt“*, sagt Lackmann ([▶ 1:33](https://www.youtube.com/watch?v=ZV0uy_le-Uk&t=93)).
 
----
+An den meisten Tagen fließt der Strom einfach ins Netz. Reichen die Leitungen in Spitzenzeiten nicht aus, müssen Anlagen vom Netz. Für diesen Ausfall bekommen die Betreiber eine Entschädigung ([▶ 1:52](https://www.youtube.com/watch?v=ZV0uy_le-Uk&t=112)). *„Das können wir uns nicht mehr leisten“*, sagt Reiche dazu in einem kurzen Video, aus dem der Film diesen einen Satz zeigt.
 
-### Reiches Gesetzentwurf: Das Paradigma umkehren
+### Was im Entwurf stand
 
 [▶ 1:00](https://www.youtube.com/watch?v=ZV0uy_le-Uk&t=60)
 
-> *„Wir werden hier sozusagen die Entwicklung wieder vom Kopf auf die Füße stellen."* — Katharina Reiche
+> *„Wir werden hier sozusagen die Entwicklung wieder vom Kopf auf die Füße stellen.“* — Katherina Reiche
 
-Was bedeutet das konkret? Bislang gilt: **Der Netzausbau folgt dem Ausbau der Erneuerbaren.** Reiche will das umkehren: Künftig soll **der langsame Netzausbau das Tempo beim Ausbau der Erneuerbaren vorgeben.**
+Anfang Februar wurde ein Entwurf aus ihrem Haus bekannt. Neue Anlagen in Gebieten mit überlasteten Netzen sollten danach bis zu zehn Jahre lang keine Entschädigung mehr bekommen, wenn sie abgeregelt werden ([▶ 2:00](https://www.youtube.com/watch?v=ZV0uy_le-Uk&t=120)). Fachleute nennen das den **Redispatch-Vorbehalt**. Redispatch heißt der Eingriff, bei dem Kraftwerke vor einem Engpass gedrosselt und dahinter andere hochgefahren werden.
 
-Der Gesetzentwurf (Februar 2026) sieht vor:
-- Neue Windkraftanlagen in windreichen Gebieten erhalten **bis zu 10 Jahre lang keine Einspeisevergütung** bei Netzüberlastung
-- Betreiber tragen das volle Risiko — ohne Einfluss auf den Netzausbau zu haben
+Für Lackmann hängt daran der Kredit:
 
-Lackmann:
-> *„Das würde bedeuten, dass uns keine Bank mehr Geld leiht, um Vorhaben zu finanzieren, weil das ein unkalkulierbares Risiko ist. Das würde zum abrupten Ende des Ausbaus der Windenergie führen."*
+> *„Das würde bedeuten, dass uns keine Bank mehr Geld leiht, um Vorhaben zu finanzieren, weil das ein unkalkulierbares Risiko ist. Das würde zum abrupten Ende des Ausbaus der Windenergie führen.“* ([▶ 2:18](https://www.youtube.com/watch?v=ZV0uy_le-Uk&t=138))
 
-Besonders betroffen: Niedersachsen, Schleswig-Holstein, Mecklenburg-Vorpommern (Windkraft), Bayern (Photovoltaik).
+Besonders betroffen wären laut MONITOR die Küstenländer Niedersachsen, Schleswig-Holstein und Mecklenburg-Vorpommern, dazu Bayern mit seinen vielen Solaranlagen.
 
----
+Julia Bläsius von Agora Energiewende beschreibt, wohin das Risiko wandert. Die Betreiber trügen es ganz, hätten *„aber gleichzeitig überhaupt keinen Einfluss darauf, wie sehr das Netz ausgebaut wird“* ([▶ 3:06](https://www.youtube.com/watch?v=ZV0uy_le-Uk&t=186)). Bislang folgt das Netz den Windrädern. Künftig, so fasst der Film die Kritik zusammen, gäbe das langsame Netz das Tempo vor.
 
-### Wer profitiert?
+> [!question] Weitergedacht
+> Der Betreiber kann das Netz nicht bauen, der Netzbetreiber kann den Standort nicht wählen. *Wer von beiden sollte zahlen, wenn beides nicht zusammenpasst, und was würde er dann anders machen?*
 
-[▶ 4:41](https://www.youtube.com/watch?v=ZV0uy_le-Uk&t=281)
-
-Die Antwort ist eindeutig: **die Netzbetreiber** — denn der Druck, Netze auszubauen, wird von ihnen genommen. Aktuell drohen Netzbetreibern niedrigere Einnahmen, wenn ihre Netze zu schlecht ausgebaut sind. Mit Reiches Plänen: **Dieses Risiko entfällt.**
-
-Der größte Profiteur: **E.ON.** An den Netzen des Essener Konzerns hängt bereits ein Großteil der deutschen Windräder und Solaranlagen.
-
----
-
-### Der Drehtür-Effekt: Von E.ON ins Ministerium
-
-[▶ 5:14](https://www.youtube.com/watch?v=ZV0uy_le-Uk&t=314)
-
-Bevor Reiche Ministerin wurde, war sie Chefin der E.ON-Tochter **Westenergie**. Als E.ON-Managerin forderte sie **genau das**, was sie jetzt als Ministerin umsetzt: keine Netzanschlüsse bei Engpässen, kein finanzieller Ausgleich für neue Anlagen.
-
-Einen Post, in dem sie diese Forderungen formulierte, hat sie **inzwischen gelöscht.**
-
-> *„Mein Vorwurf ist, dass eine Wirtschaftsministerin, die bei einer E.ON-Tochter gearbeitet hat, auf einmal Politik zugunsten von E.ON macht. Es gibt ein Unternehmen, das hat einen Vorschlag — und der findet sich eins zu eins im Gesetz."*
-
-MONITOR bat Reiche um ein Interview. **Keine Antwort.**
-E.ON verweist auf „große Investitionen in seine Netze."
-
----
-
-### Reiches Ziel verfehlt sich selbst
-
-[▶ 3:56](https://www.youtube.com/watch?v=ZV0uy_le-Uk&t=236)
-
-Reiche begründet ihre Pläne mit dem Ziel günstiger Strompreise. Doch Fachleute sagen: Das Gegenteil wäre die Folge.
-
-> *„Wir sehen eindeutig: Erneuerbare Energien machen den Strompreis günstiger. Gaspreise haben die Tendenz, den Strompreis nach oben zu treiben."*
-
-Strom aus Wind und Sonne ist günstiger als aus Gas- oder Kohlekraftwerken. Eine verzögerte Energiewende würde bedeuten: mehr fossile Stromerzeugung, höhere Preise.
-
----
-
-### Koalitionsstreit mit der SPD
+### Der Streit in der Koalition
 
 [▶ 3:43](https://www.youtube.com/watch?v=ZV0uy_le-Uk&t=223)
 
-Der Koalitionspartner SPD ist offen verärgert:
+Nina Scheer von der SPD widerspricht der eigenen Regierung. Der Entwurf führe zu einem „verordneten Stillstand der Energiewende“, sagt sie, und:
 
-> *„Es ist nicht Bestandteil des Koalitionsvertrages zu sagen, wir warten mit den Erneuerbaren auf den Netzausbau. Das haben wir definitiv so nicht vereinbart. Wir haben dafür klare Zielvorgaben — die wir gerade drohen zu unterschreiten."*
+> *„Es ist nicht Bestandteil des Koalitionsvertrages, zu sagen, wir warten mit den Erneuerbaren auf den Netzausbau. Das haben wir definitiv so nicht vereinbart. Wir brauchen einen beschleunigten Ausbau der Erneuerbaren. Wir haben dafür auch klare Zielvorgaben, die wir zurzeit drohen zu unterschreiten.“*
 
-Reiche hält trotzdem an den Plänen fest.
+Reiche hielt an den Plänen fest. Ganz so klar, wie Scheer sagt, ist der Vertrag an dieser Stelle allerdings nicht (→ [[#Faktencheck|Faktencheck]]).
+
+### Wird der Strom dadurch billiger?
+
+[▶ 4:08](https://www.youtube.com/watch?v=ZV0uy_le-Uk&t=248)
+
+Reiches erklärtes Ziel sind günstige Strompreise. Der Film hält dagegen: Verzögert sich die Energiewende, könnte der Strom sogar teurer werden, „sagen Fachleute“. Denn Strom aus Sonne und Wind sei deutlich günstiger als der aus Gas- oder Kohlekraftwerken. Bläsius begründet das so:
+
+> *„Wir sehen eindeutig, erneuerbare Energien machen den Strompreis günstiger. Während Gaspreise im Moment vor allem, wenn wir da Spitzen sehen, die Tendenz haben, den Strompreis nach oben zu treiben.“* ([▶ 4:28](https://www.youtube.com/watch?v=ZV0uy_le-Uk&t=268))
+
+### Wem nützt es?
+
+[▶ 4:41](https://www.youtube.com/watch?v=ZV0uy_le-Uk&t=281)
+
+Zunächst den Netzbetreibern, antwortet Bläsius, *„weil sozusagen der Druck von ihnen genommen wird, die Netze auszubauen“*. Der Film erklärt, woher dieser Druck kommt: Wer sein Netz zu schlecht ausbaut, muss mit niedrigeren Einnahmen rechnen. Mit den neuen Plänen wäre das vom Tisch.
+
+*„Besonders davon profitieren könnte E.ON“*, heißt es weiter ([▶ 5:04](https://www.youtube.com/watch?v=ZV0uy_le-Uk&t=304)). An den Netzen des Essener Konzerns hängt ein großer Teil der deutschen Windräder und Solaranlagen.
+
+### Der Drehtür-Effekt: Von E.ON ins Ministerium
+
+[▶ 5:11](https://www.youtube.com/watch?v=ZV0uy_le-Uk&t=311)
+
+Bevor Reiche Ministerin wurde, war sie Chefin der E.ON-Tochter Westenergie. MONITOR blendet einen Beitrag ein, den sie damals auf LinkedIn veröffentlicht hatte. Inzwischen, sagt der Film, habe sie ihn gelöscht. Die Redaktion zeigt ihn aus einem Internetarchiv. Er trägt das Datum 13. November 2024 und den Titel „Energiewende auf Kurs bringen: Die Systemkosten sind der wichtigste Hebel“. Darin stehen nummerierte Vorschläge ([▶ 5:28](https://www.youtube.com/watch?v=ZV0uy_le-Uk&t=328)):
+
+- **Vorschlag 3**, „Keine Netzanschlüsse an Netzengpässen“: Eine Anlage soll erst ans Netz, wenn der Ausbau abgeschlossen ist.
+- **Vorschlag 4**, „Einführung eines Redispatch-Vorbehalts“: Wer sich an einem bekannten Engpass anschließen lässt, soll „keinen finanziellen Ausgleich“ bekommen, bis der Engpass beseitigt ist.
+
+Michael Kellner von den Grünen zieht daraus seinen Schluss:
+
+> *„Mein Vorwurf ist, dass eine Wirtschaftsministerin, die bei einer E.ON-Tochter auch noch gearbeitet hat, dass die auf einmal Politik zugunsten von E.ON macht. Es gibt ein Unternehmen, das hat einen Vorschlag, und der findet sich auf einmal eins zu eins im Gesetz.“* ([▶ 5:37](https://www.youtube.com/watch?v=ZV0uy_le-Uk&t=337))
+
+E.ON verweist auf Nachfrage vor allem auf große Investitionen in seine Netze.
+
+> [!note] Unsere Einordnung
+> Belegt ist die Nähe: dieselbe Forderung, derselbe Name dafür, erst im Konzern und dann im Ministerium. Dass Reiche ihrem früheren Arbeitgeber einen Gefallen tun wollte, ist damit nicht belegt. Sie hat ihre Meinung öffentlich vertreten, bevor sie Ministerin wurde, und man kann sie aus Überzeugung behalten. Der Interessenkonflikt besteht trotzdem, weil sie über Regeln für einen Konzern entscheidet, für den sie fünf Jahre gearbeitet hat. Warum der Beitrag verschwunden ist, sagt der Film nicht.
+
+> [!question] Weitergedacht
+> Wer aus einer Branche kommt, kennt ihre Probleme und sieht sie mit ihren Augen. *Woran könnte man von außen erkennen, wann Fachwissen aufhört und ein Interesse anfängt?*
 
 ---
 
-## Presseschau
+## Die andere Seite
 
-Laufende Berichterstattung, die diese Note weiterträgt:
+Der Film lässt Reiche nur in drei kurzen Sätzen sprechen. Ihr Argument ist stärker, als es dort klingt.
 
-- **20.06.2026 — Reiche in Ankara: „nicht über Nacht"** — Nach ihrem Türkei-Besuch besteht Reiche darauf, dass über die Türkei nach Europa geliefertes Gas nicht russisch sein dürfe — räumt zugleich ein, die russischen Mengen seien nicht über Nacht ersetzbar. Dieselbe fossile Kontinuität, die diese Note seziert (Bremse der Erneuerbaren = längere Gasabhängigkeit), zeigt sich hier auf der internationalen Bühne. *(Quellen-Gate bestanden:* [Berliner Zeitung](https://www.berliner-zeitung.de/article/deutschland-will-pipeline-gas-aus-der-tuerkei-aber-bitte-nicht-aus-russland-10115206) *neutral ·* [EU-Kommission](https://ec.europa.eu/commission/presscorner/detail/de/ip_25_2860) *Primärquelle · TASS, RU-staatsnah.)*
+Der Regierungsentwurf nennt es eine Frage des Ortes. Eine weitere Anlage an einer überlasteten Leitung bringt der Energiewende wenig, weil ihr Strom oft gar nicht ankommt. Bezahlt wird er trotzdem, von allen Verbrauchern über die Netzentgelte. Im bestehenden System fehlten systematische Anreize, dort zu bauen, wo der Strom gebraucht wird ([Drucksache 21/7866](https://dserver.bundestag.de/btd/21/078/2107866.pdf)). Das Netzengpassmanagement kostete 2025 rund 3,1 Milliarden Euro ([SMARD, Bundesnetzagentur](https://www.smard.de/page/home/topic-article/444/219906/massnahmenvolumen-im-gesamtjahr-stabil), vorläufig).
+
+Patrick Wittenberg ist beim ostdeutschen Netzbetreiber Edis, auch einer E.ON-Tochter, für die Technik verantwortlich. In seinem Netz sei schon heute siebenmal so viel Leistung zum Einspeisen angeschlossen, wie dort höchstens verbraucht werde. Dass Netzbetreiber die Kosten der Abregelung einfach an ihre Kunden weitergeben, funktioniere *„auf Dauer nicht“*, wenn fast aller Strom erneuerbar ist ([ZfK 2026](https://www.zfk.de/energie/strom/redispatch-vorbehalt-edis-netz-netzpaket)). Auch der Verband der Stadtwerke VKU begrüßte den Vorbehalt in der Anhörung des Bundestags. Er verlangte aber zugleich, den Ausbau der Verteilnetze zu beschleunigen, sonst werde der Engpass nur verschoben ([Bundestag, 07.10.2026](https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-energiepolitik-1243970)). Reiche hat den VKU bis 2019 geführt.
+
+Christoph Müller leitet Amprion, einen der vier Betreiber der großen Stromleitungen, und hat an der Frage also selbst ein Interesse. Er trennte die Lösung von dem Problem dahinter. *„Rein sachlich kann man sagen, dass Frau Reiche damit an einem echten Problem der Energiewende arbeitet“*, sagte er bei der [[Zeitgeist/republica26 — Wie gelingt die Energiewende|re:publica]].
+
+---
+
+## Nachbesprechung
+
+*Zwei Fragen lässt der Film offen: Woher kommt die Idee, und wofür werden die Milliarden eigentlich ausgegeben?*
+
+### Der Weg einer Idee
+
+Kellner sagt, ein Unternehmen habe einen Vorschlag, und der stehe im Gesetz. Diesen Weg hat der Bundesverband Neue Energiewirtschaft (bne) nachgezeichnet. Er vertritt Firmen, die vom Vorbehalt Nachteile gehabt hätten, stützt sich aber auf öffentliche Quellen. Danach schlug die E.ON-Tochter Edis den Redispatch-Vorbehalt 2021 vor. 2023 folgte ein Fachaufsatz, im Juli 2024 stand er als Forderung von E.ON im Lobbyregister, im November 2024 warb Reiche auf LinkedIn dafür. Im Juli 2025 griff Mecklenburg-Vorpommern die Idee im Bundesrat auf, im September der Monitoringbericht, den Reiche bestellt hatte. Auf beide beruft sich das Ministerium in seinem Entwurf ([pv magazine, 24.02.2026](https://www.pv-magazine.de/2026/02/24/wer-hat-den-redispatch-vorbehalt-erfunden-eon/), geschrieben vom bne-Sprecher).
+
+Der Verband hat auch gerechnet, wer etwas davon gehabt hätte. 73 Prozent der abgeregelten Mengen im Verteilnetz entfallen auf Netze von E.ON, bei gut einem Viertel der Anschlüsse ([bne, 29.09.2026](https://www.bne-online.de/redispatch-vorbehalt-bne-analyse-zeigt-fehlanreiz-e-on-netzgesellschaften-koennten-besonders-profitieren/)). Das passt zur Vermutung des Films. Es lässt sich auch umgekehrt lesen: Wer die meisten Engpässe hat, denkt als Erster über sie nach.
+
+Überraschend ist das nicht, und verboten ist es auch nicht. Vorschläge aus der Wirtschaft gehören zur Gesetzgebung. Man sollte nur sehen können, von wem sie kommen.
+
+→ Weiter im Panorama: **[[Panorama/Wie handelt eine Demokratie#Warum bleibt die Sachfrage stecken?|Wie handelt eine Demokratie]]**, mit der Frage, warum die Sachfrage so oft stecken bleibt.
+
+### Wofür die drei Milliarden ausgegeben werden
+
+„Das können wir uns nicht mehr leisten“, sagt Reiche über die Entschädigungen. Von den rund 3,1 Milliarden Euro des Jahres 2025 gingen 433 Millionen an Betreiber abgeregelter Wind- und Solaranlagen, etwa ein Siebtel. Der große Rest bezahlt vor allem Kraftwerke, die hinter dem Engpass hochgefahren werden, und die Reserve, die dafür bereitsteht. Abgeregelt wurden 3,5 Prozent des erneuerbaren Stroms. Die Engpässe dahinter lagen zu etwa 65 Prozent im Übertragungsnetz, also bei den großen Leitungen, die vier andere Unternehmen betreiben ([SMARD 2026](https://www.smard.de/page/home/topic-article/444/219906/massnahmenvolumen-im-gesamtjahr-stabil)).
+
+Unwichtig ist die Entschädigung damit nicht. Jede Anlage mehr vor dem Engpass kann auch den Aufwand dahinter erhöhen, und der ist der teure Teil. Agora Energiewende rechnet dagegen: Kurzfristig könnten die Kosten sinken, zugleich würden Kredite für neue Anlagen teurer, weil das Risiko steigt ([Agora 2026](https://www.agora-energiewende.de/aktuelles/warum-der-geplante-redispatch-vorbehalt-fuer-erneuerbare-die-energiewende-ausbremst)). Was am Ende überwogen hätte, hat unseres Wissens niemand durchgerechnet.
+
+Dass fehlende Leitungen teuer sind, ist nicht neu. In Deutschland stiegen die Kosten für das Engpassmanagement seit 2010 auf das Vierzehnfache, während die Kosten für den laufenden Ausgleich von Schwankungen um 72 Prozent fielen. Die Autoren einer älteren Übersicht erwarteten, dass die Kosten der Abregelung stark sinken, wenn die geplanten Leitungen fertig sind ([Joos & Staffell 2018](https://doi.org/10.1016/j.rser.2018.01.009), Übersichtsarbeit).
+
+→ Weiter im Panorama: **[[Panorama/Energie|Energie]]**
+
+---
+
+## Was seither geschah
+
+*Stand: 26. Dezember 2026*
+
+- **Sommer 2026:** Der Entwurf der Bundesregierung war milder als der vom Februar. Gebiete sollten höchstens sechs Jahre als überlastet gelten, und zwar ab fünf Prozent Abregelung. Ohne Entschädigung bleiben sollten bis zu 20 Prozent des Jahresertrags, in Windvorranggebieten 18 ([Drucksache 21/7866](https://dserver.bundestag.de/btd/21/078/2107866.pdf)).
+- **10. Dezember:** Der Bundestag beschloss das Gesetz ohne den Redispatch-Vorbehalt. An seine Stelle tritt eine Drossel am Anschluss. In stark überlasteten Gebieten, ab acht Prozent Abregelung im Mittel dreier Jahre, dürfen neue Solarparks nur die Hälfte ihrer Leistung einspeisen; Anlagen auf Hausdächern sind nicht gemeint. Für Windräder gilt eine Grenze, die nach Angaben des Ausschusses rund zehn Prozent der Jahresmenge kostet. Ein Gebiet darf bis zu sieben Jahre so eingestuft bleiben ([Drucksache 21/9679](https://dserver.bundestag.de/btd/21/096/2109679.pdf)).
+- **18. Dezember:** Der Bundesrat ließ das Gesetz passieren ([pv magazine](https://www.pv-magazine.de/2026/12/18/bundesrat-laesst-eeg-2027-und-netzanschlusspaket-passieren/)). Laut [Bundesregierung](https://www.bundesregierung.de/breg-de/aktuelles/eeg-novelle-netzpaket-strom-2448636) gelten die neuen Regeln überwiegend ab 1. Januar 2027.
+
+Die Kritik ist damit nicht verstummt. Die Grünen halten der Koalition vor, die Pflicht der Netzbetreiber, den Ausbau in Engpassgebieten nachzuholen, sei entfallen, und die Folgen müssten die Anlagenbetreiber zahlen. Die Linke stimmte im Ausschuss gegen das Gesetz, nannte die neue Regel aber „sehr viel praktikabler und vernünftiger“ als den Vorbehalt. Bis Mitte 2029 muss das Ministerium prüfen, ob sie wirkt.
 
 ---
 
 ## Faktencheck
 
-> [!success] Bestätigt — Reiche als Westenergie-Chefin
-> Katharina Reiche war von 2020 bis Mai 2025 Vorstandsvorsitzende der Westenergie AG (E.ON-Tochter) — bevor sie Bundeswirtschaftsministerin wurde. Quelle: [BMWE — Lebenslauf Katharina Reiche](https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Dossier/Visitenkarten/visitenkarte-reiche.html)
+> [!success] Bestätigt — Drei bis vier Jahre für ein Windrad
+> 2025 dauerte die Genehmigung im Schnitt 16,8 Monate. Von der Genehmigung bis zur Inbetriebnahme vergingen bei den 2025 fertig gewordenen Anlagen noch einmal 29 Monate. Zusammen sind das knapp vier Jahre, so wie Lackmann es sagt. Quelle: [Fachagentur Wind und Solar, Status 2025](https://www.fachagentur-wind-solar.de/fileadmin/Veroeffentlichungen/Wind/Analysen/FA_Wind_Solar_Status_des_Windenergieausbaus_an_Land_Jahr_2025.pdf)
 
-> [!warning] Vereinfacht — Windkraft-Genehmigungsdauer
-> Der im Video genannte Zeitraum „3–4 Jahre" war für 2019–2023 realistisch, ist aber für 2025 überholt: Die Genehmigungsdauer sank 2025 auf durchschnittlich **knapp 17 Monate** (Bayern: 9 Monate). Die Diskrepanz zum Netzausbau (10–15 Jahre) bleibt aber real. Quelle: [Fachagentur Wind und Solar — Status Windenergieausbau 2025](https://www.wind-energie.de/fileadmin/redaktion/dokumente/publikationen-oeffentlich/themen/06-zahlen-und-fakten/20260115_Status_des_Windenergieausbaus_an_Land_Jahr_2025.pdf)
+> [!warning] Etwas hoch gegriffen — Zehn bis fünfzehn Jahre für das Netz
+> Der Regierungsentwurf nennt für die Verteilnetze „häufig“ acht bis zwölf Jahre. Der Abstand zum Windrad bleibt groß. Quelle: [Drucksache 21/7866](https://dserver.bundestag.de/btd/21/078/2107866.pdf)
 
-> [!success] Bestätigt — 10-Jahres-Sperrfrist für neue Anlagen
-> Der Referentenentwurf sieht vor: In als „kapazitätslimitiert" eingestuften Netzgebieten (Abweichung >3 %) können neue Wind- und Solaranlagen bis zu 10 Jahre lang keine Einspeisevergütung bei Netzüberlastung bekommen. Quelle: [t-online, 10.02.2026 — Netzpaket: Reiche plant die Vollbremsung](https://www.t-online.de/heim-garten/aktuelles/id_101120730/netzpaket-reiche-plant-die-vollbremsung-fuer-wind-und-solaranlagen.html)
-> Seither (Stand 22.12.2026): Der Bundestag hat diesen Vorbehalt am 10. Dezember gestrichen. In stark überlasteten Netzgebieten wird stattdessen die Einspeisung neuer Anlagen begrenzt, bei Solar auf die Hälfte der installierten Leistung ([Drucksache 21/9679](https://dserver.bundestag.de/btd/21/096/2109679.pdf)).
+> [!success] Bestätigt — Bis zu zehn Jahre ohne Entschädigung
+> Im Entwurf vom Februar galt das für neue Wind- und Solaranlagen in Netzgebieten, in denen mehr als drei Prozent des Stroms abgeregelt wurden. Quelle: [t-online, 10.02.2026](https://www.t-online.de/heim-garten/aktuelles/id_101120730/netzpaket-reiche-plant-die-vollbremsung-fuer-wind-und-solaranlagen.html). Gesetz geworden ist es so nicht (→ [[#Was seither geschah|Was seither geschah]]).
 
-> [!success] Bestätigt — Merit-Order-Effekt
-> Der preissenkende Effekt erneuerbarer Energien (Merit-Order-Effekt) ist ökonomischer Konsens: Erneuerbare mit Grenzkosten nahe null verdrängen teurere fossile Kraftwerke aus der Preissetzung. Quelle: [EWI — Merit-Order-Effekt der Erneuerbaren (PDF)](https://www.ewi.uni-koeln.de/cms/wp-content/uploads/2019/03/EWI-WP-12-14-Merit-Order-Effekt-der-Erneuerbaren.pdf)
+> [!warning] Nur zum Teil richtig — „Nicht Bestandteil des Koalitionsvertrages“
+> Dass die Erneuerbaren auf das Netz warten sollen, steht dort tatsächlich nicht. Vereinbart ist aber, den Netzausbau mit dem Ausbau der Erneuerbaren zu „synchronisieren“, und für die Windkraft ein Prüfauftrag: ob sich das „durch die Ausweisung von befristeten Engpassgebieten“ verbessern lässt, „ohne dabei die Ausbauziele der Windkraft zu gefährden“. Reiche kann sich auf den ersten Teil des Satzes berufen, Scheer auf den zweiten. Quelle: [Koalitionsvertrag 2025](https://www.koalitionsvertrag2025.de/sites/www.koalitionsvertrag2025.de/files/koav_2025.pdf), Zeilen 982–985 und 1038–1040
 
-> [!success] Bestätigt — Westenergie als größter Verteilnetzbetreiber
-> Westnetz (Westenergie-Tochter) betreibt 196.000 km Stromnetz und ist damit Deutschlands größter Verteilnetzbetreiber. E.ON/Westenergie profitiert strukturell davon, wenn dezentrale Einspeisung erschwert wird. Quelle: [Westenergie — Verteilnetze](https://www.westenergie.de/de/ueber-westenergie/verteilnetze.html)
+> [!success] Bestätigt, mit einer Einschränkung — Erneuerbare machen den Strom günstiger
+> Für den Preis an der Strombörse stimmt es. Eine Modellrechnung für die Jahre 2008 bis 2015 fand im Ausbau der Erneuerbaren den stärksten einzelnen Grund für den Preisverfall. Der Atomausstieg trieb die Preise zugleich nach oben, sodass beides zusammen fast keine Wirkung hatte ([Hirth 2018](https://doi.org/10.5547/01956574.39.1.lhir), Einzelstudie). Auch der zweite Halbsatz trägt: In Europa bestimmten Gaskraftwerke den Preis zwischen 2015 und 2021 in rund 39 Prozent der Zeit, bei 18 Prozent der Erzeugung ([Zakeri u. a. 2023](https://doi.org/10.1016/j.egyr.2023.09.069), Einzelstudie). Auf der Stromrechnung stehen außerdem die Netzkosten, und um die geht es Reiche. Von beiden Studien haben wir die Zusammenfassung gelesen.
 
-> [!warning] Vereinfacht — Gelöschter Post
-> Der Claim, Reiche habe als E.ON-Managerin identische Forderungen in einem Post formuliert und diesen gelöscht, ist medial belegt (u.a. ARD Plusminus-Recherche), ließ sich aber nicht direkt nachprüfen. Die Position ist plausibel und konsistent mit ihrem Lebenslauf, aber die Formulierung „eins zu eins" ist möglicherweise zugespitzt.
+> [!success] Bestätigt — Der Druck auf die Netzbetreiber
+> Im nächsten Effizienzvergleich der Bundesnetzagentur zählen bei den Verteilnetzbetreibern Redispatchkosten erstmals mit und wirken damit auf die erlaubten Einnahmen. Die Beratung E-Bridge hält das für ungerecht, weil die Engpässe regional sehr ungleich verteilt sind. Sie arbeitet für Netzbetreiber und hat den Redispatch-Vorbehalt 2023 mit Edis zusammen vorgeschlagen. Quelle: [E-Bridge](https://e-bridge.de/portfolio-items/effizienz-nach-region-redispatchkosten-im-neuen-benchmark/)
+
+> [!success] Bestätigt — Der Beitrag auf LinkedIn
+> Titel, Datum und die Vorschläge 3 und 4 sind im Film lesbar. Auch [pv magazine](https://www.pv-magazine.de/2026/02/24/wer-hat-den-redispatch-vorbehalt-erfunden-eon/) nennt den 13. November 2024. Dass Reiche ihn gelöscht hat, sagt MONITOR; den Zeitpunkt und den Grund kennen wir nicht.
+
+> [!warning] Zugespitzt — „Eins zu eins im Gesetz“
+> Kern und Name stimmen überein. Der Entwurf war aber begrenzt auf höchstens zehn Jahre, während der Beitrag den Ausgleich aussetzen wollte, bis der Engpass beseitigt ist. Und im Gesetz steht der Vorbehalt am Ende nicht.
 
 ---
 
 ## Weiterführende Quellen
 
-- [BMWE — Lebenslauf Katharina Reiche](https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Dossier/Visitenkarten/visitenkarte-reiche.html) — Primärquelle für Amtszeiten
-- [t-online — Netzpaket: Reiche plant die Vollbremsung (10.02.2026)](https://www.t-online.de/heim-garten/aktuelles/id_101120730/netzpaket-reiche-plant-die-vollbremsung-fuer-wind-und-solaranlagen.html) — Detailanalyse des Referentenentwurfs
-- [Fachagentur Wind und Solar — Status Windenergieausbau 2025 (PDF)](https://www.wind-energie.de/fileadmin/redaktion/dokumente/publikationen-oeffentlich/themen/06-zahlen-und-fakten/20260115_Status_des_Windenergieausbaus_an_Land_Jahr_2025.pdf) — Aktuelle Daten zu Genehmigungsdauern und Zubau
-- [Westenergie — Verteilnetze](https://www.westenergie.de/de/ueber-westenergie/verteilnetze.html) — Eigenangaben zur Marktposition
-- [ZDF heute — EEG: Reiche will Einschnitte bei Förderung erneuerbarer Energien](https://www.zdfheute.de/politik/deutschland/foerderung-solaranlagen-strom-reiche-eeg-100.html) — Überblick zum Gesetzentwurf
-- [Berliner Zeitung — Deutschland will Pipeline-Gas aus der Türkei, aber nicht aus Russland (20.06.2026)](https://www.berliner-zeitung.de/article/deutschland-will-pipeline-gas-aus-der-tuerkei-aber-bitte-nicht-aus-russland-10115206) — Presseschau-Beleg (neutral)
-- [EU-Kommission — Endgültiges Aus für russisches Gas (Primärquelle)](https://ec.europa.eu/commission/presscorner/detail/de/ip_25_2860) — EU-Beschlusslage zum Gas-Ausstieg
+- [BMWE — Lebenslauf Katherina Reiche](https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Dossier/Visitenkarten/visitenkarte-reiche.html)
+- [ZDF heute — EEG: Reiche will Einschnitte bei Förderung erneuerbarer Energien](https://www.zdfheute.de/politik/deutschland/foerderung-solaranlagen-strom-reiche-eeg-100.html)
 
 ---
 
 ## Verbindungen
 
-### → [[Zeitgeist/republica26 — Wie gelingt die Energiewende]]
+### → [[Zeitgeist/republica26 — Wie gelingt die Energiewende|re:publica 26 — Wie gelingt die Energiewende?]]
 
-Dieselbe Reiche-Redispatch-Debatte aus dem Netzbetreiber-Blick: Müller würdigt fair, dass Reiche „an einem echten Problem arbeitet“, und wirbt für die sachliche statt der Schützengraben-Diskussion. MONITOR liefert das materielle Motiv, das die faire Würdigung nicht mitdenkt.
+Derselbe Streit, betrachtet von einem, der ein großes Netz betreibt. Amprion-Chef Christoph Müller wünscht sich, dass man ein Problem anerkennen und die Lösung ablehnen darf. MONITOR fragt, wessen Lösung es ist. Beides gehört zusammen.
 
-### → [[Zeitgeist/Michael Sterner — Energiewende ist gelebter Patriotismus]]
+### → [[Presseclub — Reiches Energiewende]]
 
-Das Motiv hinter der Bremse: Wo MONITOR den Lobbyismus recherchiert, fragt Sterner „was verdient an der Verzögerung?“ — Motiv und Diagnose ergänzen sich.
+Hier wird über den Vorbehalt gestritten, mit Stimmen auf beiden Seiten. Güßgen nennt ihn einen „Energiewende-Killer“, Weidenfeld einen „Energiewende-Retter“, weil endlich jemand die Kosten anfasse.
 
-### → [[Zeitgeist/Energiesubventionen Deutschland — Atomkraft vs. Erneuerbare Energien]]
+### → [[Zeitgeist/Michael Sterner — Energiewende ist gelebter Patriotismus|Michael Sterner — Energiewende ist gelebter Patriotismus]]
 
-Die Subventionsasymmetrie ist hier strukturell dieselbe: Wer Netzinfrastruktur kontrolliert und wessen Kosten unsichtbar gehalten werden, bestimmt das Narrativ. Reiche macht das Risiko der Erneuerbaren sichtbar und das Versagen der Netzbetreiber unsichtbar — Fortsetzung eines bekannten Musters.
+Sterner erzählt dieselbe Lage als Fabel: Die Erneuerbaren sind der Hase, das Netz ist die Schildkröte. Er will die Schildkröte schneller machen. Zur fehlenden Entschädigung sagt er fast dasselbe wie Lackmann: Dafür finde man keine Bank.
 
-### → [[Zeitgeist/Mario Buchinger — Lügen der Kernenergie (3▸6) Kernenergie ist wirtschaftlich]]
+### → [[Zeitgeist/Greenpeace — Katherina Reiche und die Gasindustrie|Greenpeace — Katherina Reiche und die Gasindustrie]]
 
-Buchinger beschreibt, wie Energiekonzerne ihre Kosten externalisieren und staatliche Förderung als selbstverständlich behandeln. Reiches Gesetzentwurf folgt derselben Logik: Risiken der dezentralen Erzeuger erhöhen, Risiken der zentralen Netzbetreiber senken.
+Ein halbes Jahr später, aus den Akten des Ministeriums. Dort geht es um den Monitoringbericht, auf den sich auch der Redispatch-Vorbehalt stützte, und um mindestens 28 Stellen, die zwischen Entwurf und Veröffentlichung geändert wurden.
 
-### → [[Zeitgeist/Ines Schwerdtner — Energiepreiskrise und das Versagen der Bundesregierung]]
+### → [[Michael Sterner — Reiche gegen Marktwirtschaft]]
 
-Schwerdtner analysiert das politische Versagen bei der Energiepreiskrise. Reiche führt dieses Versagen fort: Sie nennt Strompreissenkung als Ziel und verfolgt eine Politik, die Experten als preistreibend einordnen.
+Sterner nimmt sich ein anderes Gesetz aus demselben Haus vor, das über neue Kraftwerke. Auch er fragt, wer durch die Regeln besser dasteht, und kommt auf die Betreiber von Gaskraftwerken.
 
-### → [[Zeitgeist/Claudia Kemfert — Ist die Abhängigkeit vom Öl unser Untergang? (Der Standard)]]
+### → [[Zeitgeist/Kontrovers BR24 - Energiewende Solarabschaltung Mittelstand|Kontrovers BR24 — Energiewende mit Tücken]]
 
-Kemfert argumentiert für Energieunabhängigkeit durch Erneuerbare. Reiches Pläne wirken in die entgegengesetzte Richtung: Ein verlangsamter Ausbau verlängert die fossile Abhängigkeit — gerade im Kontext der Energiekrise durch den Iran-Krieg.
+Der Engpass im Kleinen: Ein Metallbetrieb in Mittelfranken hat fast eine halbe Million Euro in Solaranlage und Speicher gesteckt und wird trotzdem abgeregelt.
 
-### → [[Denker/Rainer Mausfeld — Warum schweigen die Lämmer]]
+### → [[Marco Buelow — Korrumpiert|Marco Bülow — Korrumpiert]]
 
-Der Drehtür-Effekt (Konzern → Ministerium) ist ein Lehrstück dafür, wie politische Entscheidungen von Lobbyinteressen geformt werden, ohne dass das öffentlich problematisiert wird. Reiche löschte den LinkedIn-Post — die Spur wurde verwischt, aber Monitor fand sie.
+Bülow erzählt, wie ihm ein Energielobbyist einen Gesetzentwurf zusteckte, den er als Abgeordneter noch gar nicht haben durfte. Dort sieht man den Einfluss von innen, hier an einem Beitrag, der öffentlich im Netz stand.
 
-### → [[Zeitgeist/Volker Quaschning — Sprit-Abzocke und Ölabhängigkeit]]
+### → [[Jung und Naiv — 1 Jahr Kanzler Merz|Jung & Naiv — 1 Jahr Kanzler Merz]]
 
-Quaschning zeigt, wie teure fossile Energie direkt auf Verbraucher durchschlägt. Reiches Energiewende-Bremse würde genau das verlängern: höhere Volatilität durch mehr Gasabhängigkeit im Strommix.
-
-### → [[Maurice Hoefgen — Florian Bauer entlarvt Familienunternehmer-Lobby]]
-
-Beide Notes zeigen Lobby-Interessen, die sich als wirtschaftspolitische Sachargumente tarnen. MONITOR: Drehtür-Effekt Konzern→Ministerium. Höfgen/Bauer: Lobbyverband, der Subventionsabbau fordert und AfD-nah ist. In beiden Fällen wird die Interessenstruktur nur durch kritischen Journalismus sichtbar.
-
-### → [[Zeitgeist/Staiy — News Machtmissbrauch CDU CSU (25.03.2026)]]
-
-Der Drehtür-Effekt Reiche/E.ON ist ein konkretes Fallbeispiel institutionellen Machtmissbrauchs, den Staiy strukturell analysiert.
-
-### → [[Zeitgeist/Thomas Fricke — Wie die Wirtschaftskrise den Rechten nützt (Surplus)]]
-
-Wenn die Energiewende durch Lobby-Gesetzgebung gebremst wird und Strompreise steigen, nährt das genau die Wirtschaftsfrustration, die Fricke als Rechtsruck-Beschleuniger identifiziert.
-
-### → [[Denker/Heiner Flassbeck — Krise und Rechtsruck]]
-
-Flassbeck und Reiche besetzen dasselbe Terrain von verschiedenen Seiten: wirtschaftspolitische Weichenstellungen, die unter dem Deckmantel von „Sachzwängen" politische Machtverhältnisse zementieren.
-
-### → [[Zeitgeist/Mario Buchinger — Lügen der Kernenergie (2▸6) Kernenergie und Erneuerbare]]
-
-Buchinger zeigt, dass Kernenergie und Erneuerbare strukturell inkompatibel sind; Reiches Gesetzentwurf könnte als politisches Werkzeug gelesen werden, genau diese Inkompatibilität durch Netzrestriktionen künstlich herzustellen.
-
-### → [[Denker/Hannah Arendt — Denken ohne Geländer]]
-
-Arendts Kern: wenn institutionelle Strukturen das Denken ersetzen, verschwindet politische Verantwortung. Reiche verkörpert das: Ministerin und Ex-Lobbyistin im selben Amt, ohne dass die Öffentlichkeit das als Skandal erkennt.
-
-### → [[Nachtsitzung — Die rechte Internationale: CPAC und sein Netzwerk bis nach Deutschland]]
-
-Das Prometheus Institut (FDP, Atlas-Netzwerk) und der E.ON-Lobbyismus sind strukturelle Geschwister: Think Tanks und NGOs als Scharniere zwischen Industrieinteressen und politischer Agenda — einmal Energie, einmal Kulturkampf
-
-### → [[ARTE — Woher bekommen wir saubere Energie? (Gute Nachrichten vom Planeten)]]
-
-Der direkte Gegenpol: während Reiche die Energiewende politisch bremst, zeigt diese Doku, dass Bürgerinnen und Gemeinschaften sie längst vorantreiben — Großbardorf, Energiegarten Grensfeen, B Energy
-
-### → [[Gilda con Arne 28 — Angriff auf kritische Zivilgesellschaft]]
-
-GCA #28 zeigt Reiche in der Krise: kein Tempolimit, Pendlerpauschale statt Strukturreform, Outsourcing ans Ministerium — die Lobbyismus-Prägung aus dem MONITOR-Bericht wird hier in politische Entscheidungen übersetzt
-
-### → [[Good News - Positive Nachrichten März 2026]]
-
-Trotz Reiches politischem Gegenwind: 2025 überholen Wind & Solar erstmals fossile Energie in der EU — die Energiewende läuft, nicht wegen der Politik, sondern trotz ihr
-
-### → [[Breaking Lab — CO2-Geothermie und Factor 2 Energy]]
-
-Strukturelle Parallele: Factor 2 Energy muss sein erstes Kraftwerk im Ausland bauen, weil CCS in Deutschland lange verboten war — derselbe regulatorische Rückstand, den MONITOR bei der Energiewende insgesamt diagnostiziert
-
-### → [[taz Reingehen — Wer das Öl hat, hat das Sagen]]
-
-Herrmann zeigt die geopolitischen Kosten von Reiches Energiewende-Bremse: Wer fossile Abhängigkeit verlängert, verlängert auch die Erpressbarkeit durch Iran und Russland — das ist nicht nur Klimapolitik, sondern Sicherheitspolitik
-
-### → [[Felix Goldbach (MoneyForFuture) — Batteriespeicher und die ignorierte Lösung der Energiewende]]
-
-Felix zeigt konkret, was Reiche als Wirtschaftsministerin ignoriert: Batteriespeicher-Kapazität um Faktor 8 unterschätzt (2 GW statt 16,6 GW), während sie Gaskraftwerke fordert — Monitor deckt die Lobby-Vergangenheit auf, Felix den technischen Irrsinn
-
-### → [[ARTE — Forschung Fake und faule Tricks]]
-
-Die Tabak-Blueprint-Strategie aus der ARTE-Doku ist das Playbook hinter Energielobbyismus: Gegenexpertise kaufen, Zweifel säen, Regulierung verzögern — Reiche ist ein konkretes deutsches Fallbeispiel für industrielle Agnotologie
-
-### → [[Staiy — News Orbán-Wahl, Katharina Reiche und Iran (12.04.2026)]]
-
-Staiy berichtet am 12.04.2026 über den CDU-Sozialflügel, der Reiches Entlassung fordert — Reaktion auf denselben Lobbyismus-Hintergrund, den Monitor dokumentiert
-
-### → [[Good News - Gute Nachrichten April 2026]]
-
-Das Nordsee-Netz (100 GW, 10 Länder, 11 Mrd. $) zeigt das konzeptuelle Spannungsfeld: Auf EU-Ebene beschleunigt sich die Energiewende strukturell, auf nationaler Ebene sabotiert Lobbypolitik (Reiche) exakt diese Infrastruktur — Fortschritt und Regression laufen parallel.
-
-### → [[Staiy — News Reiche EXPOSED, Kerosinmangel und Haushaltskuerzungen (16.04.2026)]]
-
-Spiegel-Enthüllung: Reiches Ministerium forderte bei EnBW/RWE aktiv Argumente gegen Batteriespeicher an
+In der Bilanz-Runde sagt Ulrike Herrmann, Reiche könne weder nach außen noch nach innen kommunizieren ([▶ 1:20:50](https://www.youtube.com/watch?v=ENfbE-kdnNM&t=4850)). Albrecht von Lucke sieht sie in eine Lücke springen, die Merz gelassen habe ([▶ 1:23:08](https://www.youtube.com/watch?v=ENfbE-kdnNM&t=4988)).
 
 ### → [[MONITOR — Minijobs als Armutsfalle]]
 
 Dieselbe Redaktion fragt auch dort, warum die Union an einer Regel festhält, die viele Fachleute ändern wollen. Von Lobbyismus handelt jener Beitrag nicht.
 
-### → [[Kai Schöneberg — Ölkrise lohnt sich für BP (taz)]]
+---
 
-BPs „Back to Black"-Strategie als Beispiel für fossilen Lobbyismus, der Transformation blockiert.
+## Weiterdenken
 
-### → [[Follow This — Die grüne Horzel in Big Oil]]
+> [!question] Was Sokrates vielleicht gefragt hätte
+> - Wenn eine Idee gut ist, *spielt es dann eine Rolle, dass sie aus einem Konzern kommt?* Und wenn sie schlecht ist, *hilft es ihr, dass sie öffentlich im Lobbyregister steht?*
+> - Lackmann sagt, ohne Entschädigung leihe keine Bank mehr Geld. *Ist es ein gutes Zeichen für eine Technik, wenn sie nur mit dieser Zusage gebaut wird, oder gilt das für jede Leitung und jedes Kraftwerk?*
+> - Der Film fragt, wem der Vorbehalt nützt. *Wem hätte es genützt, wenn alles geblieben wäre, wie es war?*
+> - Der Bundestag hat den Entwurf seiner eigenen Regierung an der umstrittensten Stelle umgeschrieben. *War das ein Beweis gegen den Einfluss der Konzerne oder nur dafür, dass genug Leute hingesehen haben?*
 
-Follow This als Gegenspieler zum fossilen Lobbyismus — Aktionärsdruck von außen vs. Drehtür von innen.
+---
 
-### → [[Laura Zoeckler — Buergerenergie und die Demokratisierung der Energiewende]]
-
-Bürgerenergie als das dezentrale Modell, das Reiches Konzern-Lobbyismus strukturell blockiert.
-
-### → [[Akkudoktor — Lanz und die Energiewende]]
-
-Mediale Verlängerung der Lobby-Pipeline: Was MONITOR als Politik-Lobbyismus dokumentiert, normalisiert Lanz im Talkshow-Format
-
-### → [[Michael Sterner — Reiche gegen Marktwirtschaft]]
-
-Sterner konkretisiert die MONITOR-Kritik in Gesetzesform: Das StromVKG schließt Batterien durch die 10+1-Stunden-Regel und Resilienz-Klausel gezielt aus — die legislative Umsetzung des Drehtür-Lobbyismus.
-
-### → [[Michael Sterner — Soeders Energie-Irrtum Faktencheck]]
-
-Sterner zeigt Reiche und Söder als zwei Seiten desselben politischen Blocks: Söder liefert das Narrativ (Erneuerbare sind ein Traum), Reiche blockiert legislativ — MONITOR dokumentiert den strukturellen Drehtür-Mechanismus dahinter.
-
-### → [[Zeitgeist/Dirk Specht — Strom, Merit Order und Grossbatterien|Dirk Specht — Merit Order und Großbatterien]]
-
-Specht liefert die marktwirtschaftliche Analyse des von MONITOR dokumentierten Lobbyismus: Kraftwerksbetreiber blockieren Batteriespeicher, weil das ihr Geschäftsmodell bedroht. MONITOR zeigt den politischen Mechanismus (Drehtür), Specht die ökonomische Logik dahinter.
-
-### → [[Jung und Naiv — 1 Jahr Kanzler Merz|Jung & Naiv — 1 Jahr Kanzler Merz]]
-
-In der Bilanz-Runde sagt Ulrike Herrmann, Reiche könne weder nach außen noch nach innen kommunizieren ([▶ 1:20:50](https://www.youtube.com/watch?v=ENfbE-kdnNM&t=4850)). Albrecht von Lucke sieht sie in eine Lücke springen, die Merz gelassen habe ([▶ 1:23:08](https://www.youtube.com/watch?v=ENfbE-kdnNM&t=4988)). Die MONITOR-Recherche zeigt daneben ihren Weg zwischen CDU-Politik und E.ON.
-
-
-### → [[Zeitgeist/Norio — GICON Hoehenwindturm revolutioniert Windkraft]]
-
-Großmanns GICON-Turm soll 55 Prozent Auslastung erreichen; der Messbericht kommt für eine Beispielturbine auf 43,8. Auch damit schwächt er das Netzengpass-Argument, das Reiche nutzt: Gleichmäßigere Einspeisung reduziert Redispatch-Kosten und den Netzausbau-Bedarf, auf den der Lobbyismus setzt.
-
-### → [[Zeitgeist/Kontrovers BR24 - Energiewende Solarabschaltung Mittelstand]]
-
-Der konkrete Unternehmensfall aus Burgbernheim zeigt, was Reiches Netzverschleppungspolitik für kleine Betriebe bedeutet: Ein Metallverarbeiter mit 500.000 € PV-Investition wird täglich abgeschaltet, während die Politik über Technologieoffenheit diskutiert.
-
-### → [[Zeitgeist/Andreas Loeschel — Strom NEU DENKEN]]
-
-Löschel liefert den theoretischen Rahmen zum MONITOR-Befund: Antizipierte Politik-Umkehr zerstört Investitionserwartungen und erzwingt fossile Pfadabhängigkeit — der Tankrabatt-Mechanismus, den Reiches Gas-Politik institutionalisiert.
-
-### → [[Marco Buelow — Korrumpiert|Marco Bülow — Korrumpiert]]
-
-Der Mechanismus hinter dem Fall, erzählt von einem, der jahrelang im Umweltausschuss mit der Energielobby zu tun hatte: Die Lobby sitze längst in den Ministerien, weil der Bundestag ohnehin abnicke.
-
-### → [[Zeitgeist/Greenpeace — Katherina Reiche und die Gasindustrie|Greenpeace — Katherina Reiche und die Gasindustrie]]
-
-Ein Jahr später, aus den Akten des Ministeriums: Aus dem Verdacht wird ein Muster. Ein bestellter Monitoringbericht wurde zwischen Entwurf und Veröffentlichung an 28 Stellen geändert, der Zehn-Punkte-Plan liest sich wie das Papier von RWE und E.ON, und intern hinkt ausgerechnet der Netzausbau hinterher.
-
+> [!note] Korrekturnotiz, 26.12.2026
+> Diese Note entstand aus einer Abschrift, der 31 Untertitelzeilen fehlten. Mit dem vollständigen Text haben wir sie neu geschrieben. Falsch oder schärfer als der Film war bei uns: Die Kernthese vom „verordneten Stillstand“ hatten wir Steffen Lackmann zugeschrieben, gesagt hat sie Nina Scheer. Drei weitere Zitate standen ohne Namen da, sie stammen von Julia Bläsius, Nina Scheer und Michael Kellner. „Der größte Profiteur: E.ON“ hatten wir geschrieben, der Film sagt „könnte“. Aus der Entschädigung war eine „Einspeisevergütung“ geworden. Lackmanns „drei bis vier Jahre“ hatten wir im Faktencheck für überholt erklärt, dabei hatten wir nur die Genehmigung gezählt; er hatte recht. Den gelöschten Beitrag hatten wir „nicht direkt nachprüfbar“ genannt, dabei ist er im Film zu lesen. Und die Ministerin heißt Katherina, mit e. Weggefallen sind ein Presseabschnitt über Gas aus der Türkei, der nicht hierher gehörte, und viele Verbindungen, die mehr behaupteten, als die verlinkten Notes hergeben.

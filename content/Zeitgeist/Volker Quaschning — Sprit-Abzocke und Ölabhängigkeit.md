@@ -238,7 +238,7 @@ Kemfert und Quaschning analysieren dasselbe Problem aus verschiedenen Winkeln: Q
 Schwerdtner liefert die politische Handlungsdimension zur selben Krise: Übergewinnsteuer, Energiekrisengeld, Vergesellschaftung — während Quaschning die wissenschaftliche Einordnung liefert. Zusammen: vollständiges Bild von Diagnose und Lösungsansatz.
 
 ### → [[Zeitgeist/MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus]]
-Reiches Energiewende-Bremse verlängert die fossile Gasabhängigkeit, die Quaschning als Hauptpreistreiber identifiziert — politische Entscheidung, die Quaschnings Warnung zur Selbsterfüllung macht.
+MONITOR zeigt einen Gesetzentwurf, der neue Wind- und Solaranlagen in überlasteten Netzen unattraktiver gemacht hätte. Ein langsamerer Ausbau hieße länger Gas und Öl, so unsere Einordnung.
 
 ### → [[Zeitgeist/ARTE — Woher bekommen wir saubere Energie? (Gute Nachrichten vom Planeten)]]
 Konkrete Beweise für Quaschnings These: Der Wechsel weg von fossilen Energien ist längst möglich und wird gelebt — Großbardorf produziert das 35-fache seines Bedarfs, Energiegarten Grensfeen versorgt drei Dörfer mit 1,5 MW Solar

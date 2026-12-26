@@ -130,7 +130,7 @@ Beide Notes behandeln erneuerbare Energien mit Fokus auf konkrete technologische
 
 ### → [[MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus]]
 
-Direkte inhaltliche Brücke: Reiche tritt in beiden Notes auf — Monitor deckt die Lobby-Vergangenheit auf, Felix den technischen Irrsinn (Speicherkapazität Faktor 8 unterschätzt, trotzdem Gaskraftwerke gefordert)
+Direkte inhaltliche Brücke: Reiche tritt in beiden Notes auf — MONITOR fragt nach ihrem früheren Arbeitgeber E.ON, Felix nach den Speicherzahlen, mit denen ihr Haus rechnet
 
 ### → [[Claudia Kemfert — Ist die Abhängigkeit vom Öl unser Untergang? (Der Standard)]]
 
