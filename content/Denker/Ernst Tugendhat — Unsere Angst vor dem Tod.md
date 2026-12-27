@@ -255,6 +255,10 @@ Benjamin Andrae traut dem Gefühl mehr zu: Dass wir den Tod als Schrecken spüre
 
 Auch der Schriftsteller Axel Hacke findet, das Ich nehme sich zu wichtig, und auf einer Bergwiese hat er seines eine Weile vergessen. Dass der Tod niemanden auslässt, tröstet ihn. Von Tugendhats Umweg durch die Angst spricht er nicht.
 
+### → [[Geistesblitz/Cornelia Mooslechner-Bruell — Gelassenheit mit der Stoa#Der Abschied am Morgen|Cornelia Mooslechner-Brüll — Gelassenheit üben mit der Stoa]]
+
+Die Stoiker übten den Gedanken an den Tod jeden Tag, um die Angst vor ihm zu verlieren. Tugendhat glaubt nicht, dass Einsicht sie zum Schweigen bringt. Die Gegenüberstellung ist unsere.
+
 ---
 
 ## Weiterdenken

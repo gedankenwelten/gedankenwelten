@@ -122,9 +122,9 @@ Gleichmut ist bei Goenka also kein Zustand, in dem man nichts mehr tut. Er ist d
 
 ## Verbindungen in der Gedankenwelt
 
-### → Epiktet und die Stoa *(noch keine Note)*
+### → [[Geistesblitz/Cornelia Mooslechner-Bruell — Gelassenheit mit der Stoa|Cornelia Mooslechner-Brüll — Gelassenheit üben mit der Stoa]]
 
-Epiktet beginnt sein Handbüchlein mit der Unterscheidung zwischen dem, was in unserer Macht steht, und dem, was nicht in ihr steht. Die Stoa beschreibt eine Haltung, Goenka gibt eine Übung dazu: nicht an der Meinung über die Dinge ansetzen, sondern an der Empfindung, auf der die Meinung reitet.
+Epiktet beginnt sein Handbüchlein mit der Unterscheidung zwischen dem, was in unserer Macht steht, und dem, was nicht in ihr steht. Auch die Stoiker üben, sie prüfen die Meinung, die sie sich über die Dinge machen. Goenka setzt früher an, bei der Empfindung im Körper. Den Vergleich ziehen wir.
 
 ### → Viktor Frankl *(noch keine Note)*
 

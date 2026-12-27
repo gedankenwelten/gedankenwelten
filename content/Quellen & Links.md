@@ -6,6 +6,19 @@ tags:
   - links
 ---
 
+## Cornelia Mooslechner-Brüll — Gelassenheit üben mit der Stoa (2026)
+
+| | |
+|---|---|
+| **Vortrag** | [Wege zu Gelassenheit und innerer Stärke](https://www.youtube.com/watch?v=TD-VGCzfRY4) (Netzwerk Ethik heute, gehalten am 19.01.2026, CC BY) · [Seite des Veranstalters](https://ethik-heute.org/mehr-gelassenheit-nach-der-stoa/) |
+| **Epiktet, Mark Aurel** | [*Handbüchlein*, übers. Conz 1864](http://www.zeno.org/Philosophie/M/Epiktet/Handb%C3%BCchlein+der+stoischen+Moral) · [*Meditationen*, übers. F. C. Schneider](http://www.zeno.org/Philosophie/M/Mark+Aurel/Meditationen) |
+| **Seneca** | [*De ira* II](https://www.thelatinlibrary.com/sen/sen.ira2.shtml) · [Brief 107](https://www.thelatinlibrary.com/sen/seneca.ep17-18.shtml) (lateinisch) |
+| **Nietzsche** | [FW 276, 306, 341](http://www.nietzschesource.org/#eKGWB/FW-341) · [JGB 9, 227](http://www.nietzschesource.org/#eKGWB/JGB-9) · [*Ecce homo*](http://www.nietzschesource.org/#eKGWB/EH-Klug-10) |
+| **Studien** | [Webb u. a. 2012](https://doi.org/10.1037/a0027600) · [Ford u. a. 2019](https://doi.org/10.1037/pspp0000200) · [Karl u. a. 2022](https://doi.org/10.1007/s10902-022-00563-w) |
+| **Notiz** | [[Geistesblitz/Cornelia Mooslechner-Bruell — Gelassenheit mit der Stoa]] |
+| **DenkerVita** | [[DenkerVita/Cornelia Mooslechner-Bruell]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Mooslechner_Stoa_Gelassenheit_Transkript.txt` |
+
 ## Günter Grzega — Ein Bankvorstand über Geld und Schulden (2026)
 
 | | |

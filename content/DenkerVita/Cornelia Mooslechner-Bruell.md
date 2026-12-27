@@ -60,6 +60,7 @@ raetsel: "Mit vier saß sie in der Wiese und fragte. Die Wiese schweigt bis heut
 
 ## Empfehlenswerte Videos & Vorträge
 
+- [Wege zu Gelassenheit und innerer Stärke](https://www.youtube.com/watch?v=TD-VGCzfRY4) — Netzwerk Ethik heute, Januar 2026 (26 Min.). Übungen der Stoa für den Alltag, mit Nietzsches Dämon und einer klaren Grenze: nicht zu allem nicken.
 - [Das Tier, das versprechen darf – Nietzsche und das Versprechen](https://www.youtube.com/watch?v=J4BRle9Li38) — Philo Pod, Dezember 2026 (35 Min.). Vergessen, Gedächtnis des Willens und Hannah Arendts Einspruch, erklärt an einem Umzug.
 - [Ernesto Laclau – Macht und Repräsentation](https://www.youtube.com/watch?v=ERmx28peZ98) — aus einem Masterseminar der Universität Wien, 2021 (40 Min.). Warum Vertretung den Willen, den sie vertritt, erst mitformt.
 - [Was schulden wir der Welt? Menschenrechte mit Hannah Arendt und Simone Weil](https://www.youtube.com/watch?v=NcXVFskgOLE) — Philo Pod (48 Min.).
@@ -71,7 +72,7 @@ raetsel: "Mit vier saß sie in der Wiese und fragte. Die Wiese schweigt bis heut
 
 ## Kernthesen
 
-1. **Philosophie ist zum Gebrauchen da.** „Hier geht's nicht um Theorie im Elfenbeinturm, sondern um Philosophie, die euer Leben wirklich berührt“ ([▶ 0:05](https://www.youtube.com/watch?v=J4BRle9Li38&t=5)). Ein alter Text muss sich am Alltag prüfen lassen, und der Alltag am Text.
+1. **Philosophie ist zum Gebrauchen da.** „Hier geht's nicht um Theorie im Elfenbeinturm, sondern um Philosophie, die euer Leben wirklich berührt“ ([▶ 0:05](https://www.youtube.com/watch?v=J4BRle9Li38&t=5)). Ein alter Text muss sich am Alltag prüfen lassen, und der Alltag am Text. Die Stoa nimmt sie als „Denkübungen und Denkmöglichkeiten“, ausdrücklich ohne den Anspruch einer Lehre, die alles gut macht ([▶ 1:44](https://www.youtube.com/watch?v=TD-VGCzfRY4&t=104)).
 2. **Wir könnten immer auch anders.** „Wir sind, was wir über uns denken“, schreibt sie in *Radikale Freiheit*; wie wir über uns denken, wirke auf unser Handeln, und wir dürften nie vergessen, „dass wir immer auch anders könnten“ ([Ö1](https://oe1.orf.at/programm/20261227/853018/Cornelia-Mooslechner-Bruell-Philosophin)).
 3. **Zum Versprechen gehört ein Gegenüber.** Mit Arendt gegen Nietzsche: Ein Versprechen macht uns verlässlich und die Zukunft „für jemand anderen auch bewohnbar“ ([▶ 29:53](https://www.youtube.com/watch?v=J4BRle9Li38&t=1793)). Bei aller Stärke fragt sie, wer dabei klein gemacht wird.
 4. **Ein Wir ist nie fertig.** Aus der Arbeit mit Laclau stammt der Gedanke, dass Identitäten und Interessen erst im politischen Streit entstehen. Repräsentation gibt keinen fertigen Willen weiter, sie formt ihn mit.
@@ -88,5 +89,6 @@ raetsel: "Mit vier saß sie in der Wiese und fragte. Die Wiese schweigt bis heut
 
 ## Gedankenwelten-Notes
 
+- [[Geistesblitz/Cornelia Mooslechner-Bruell — Gelassenheit mit der Stoa|Cornelia Mooslechner-Brüll — Gelassenheit üben mit der Stoa]]
 - [[Denker/Cornelia Mooslechner-Bruell — Das Tier, das versprechen darf|Cornelia Mooslechner-Brüll — Das Tier, das versprechen darf]]
 - [[Ernesto Laclau — Macht und Repraesentation|Ernesto Laclau — Macht und Repräsentation]]

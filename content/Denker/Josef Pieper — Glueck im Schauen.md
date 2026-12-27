@@ -287,6 +287,10 @@ Ein Jahr nach Piepers Vortrag erscheint Fromms Buch, und *haben* wird darin zum 
 
 Auch der Philosoph Benjamin Andrae muss sagen, wie man trotz des Leids Ja sagen kann. Er versucht es im Vortrag ohne Gott, mit der Annahme, dass jedes Leben in jedem Augenblick mehr Gutes als Schlechtes enthält, und nennt das selbst eine starke Annahme. Pieper stützt die Zustimmung auf die Schöpfung. Dass beide hier an derselben Stelle stehen, ist unsere Lesart.
 
+### → [[Geistesblitz/Cornelia Mooslechner-Bruell — Gelassenheit mit der Stoa|Cornelia Mooslechner-Brüll — Gelassenheit üben mit der Stoa]]
+
+Die Gegenseite zu Pieper. Epiktet zählt zum Eigenen nur, was ihm niemand nehmen kann. Gerade darin sieht Pieper den Irrtum: Der Mensch ist bedürftig und kann sich nicht selbst der Trank sein.
+
 ---
 
 ## Weiterdenken

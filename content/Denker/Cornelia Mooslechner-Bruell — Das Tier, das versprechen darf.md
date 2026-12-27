@@ -250,6 +250,10 @@ Mooslechner-Brülls erster Einwand ist eine Übung in dem, was in unserer Haghir
 
 Nietzsche meint, die Härte der alten Strafen habe den Menschen ein Gedächtnis gemacht. Die Kriminologie von heute misst etwas anderes, die Abschreckung, und findet, dass die Gewissheit, gefasst zu werden, viel mehr bewirkt als die Härte der Folge. Widerlegt ist seine Vorgeschichte damit nicht, nur weniger selbstverständlich.
 
+### → [[Geistesblitz/Cornelia Mooslechner-Bruell — Gelassenheit mit der Stoa#Der Dämon und das Murmeltier|Cornelia Mooslechner-Brüll — Gelassenheit üben mit der Stoa]]
+
+Ein paar Monate vorher, im Januar 2026, leiht sie sich in einem Vortrag über die Stoa Nietzsches Dämon der ewigen Wiederkehr und fragt, ob man diesen einen Tag noch einmal wollte.
+
 ---
 
 ## Weiterdenken

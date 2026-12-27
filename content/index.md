@@ -70,6 +70,30 @@ Die Gedankenwelten (luc)
 
 > → *32 weitere in* [[Denker]]
 
+### Geistesblitz
+
+> **27.12.** — [[Geistesblitz/Cornelia Mooslechner-Bruell — Gelassenheit mit der Stoa|Cornelia Mooslechner-Brüll — Gelassenheit üben mit der Stoa]]
+>
+> Zwischen dem, was uns zustößt, und dem, was wir daraus machen, liegt ein schmaler Streifen. Die Stoiker haben ihn vermessen, und Cornelia Mooslechner-Brüll zeigt, wie man ihn betritt.
+
+> **26.12.** — [[Geistesblitz/Harald Lesch und Michel Friedman — Angst vor dem Wissen|Harald Lesch und Michel Friedman — Angst vor dem Wissen]]
+>
+> Die Wissenschaft steht auf einem Granitblock, und gesehen wird nur der Rand, an dem gestritten wird. Zwei Männer suchen, warum das Angst macht, und werden sich nicht überall einig.
+
+> **26.12.** — [[Geistesblitz/Frank Rexroth — Die Grosse Pest 1348|Frank Rexroth — Die Große Pest 1348]]
+>
+> In Nürnberg wurden 1349 mehr als fünfhundert Menschen ermordet, und die Pest war gar nicht in der Stadt. Was eine Seuche anrichtet, bevor sie da ist, und wem sie danach nützt.
+
+> **26.12.** — [[Geistesblitz/Jakob Zinsstag — Eine einzige Gesundheit|Eine einzige Gesundheit: Hunde impfen, um Menschen zu retten]]
+>
+> Am Tschadsee waren die Kühe geimpft und die Kinder nicht. Ein Tierarzt rechnet vor, was es kostet, wenn Mediziner und Tierärzte getrennt arbeiten.
+
+> **26.12.** — [[Geistesblitz/NANO Talk — Wenn die KI bei sich selbst lernt|Modellkollaps: Wenn die KI bei sich selbst in die Lehre geht]]
+>
+> Man fragt nach einem Kirchturm und bekommt eine Liste bunter Hasen. Was mit Wissen geschieht, wenn Maschinen von Maschinen lernen, und warum es auf das Original ankommt.
+
+> → *26 weitere in* [[Geistesblitz]]
+
 ### Panorama
 
 > **27.12.** — [[Panorama/Was ist Wohlstand|Was ist Wohlstand?]]
@@ -93,30 +117,6 @@ Die Gedankenwelten (luc)
 > Wer laut wird, wird gehört, aber nicht unbedingt verstanden. Drei offene Fragen dazu, was Protest bewirkt: die Straße, die Störung und die Gewalt, mit dem Stand der Forschung und den Stimmen, die sich daran reiben.
 
 > → *32 weitere in* [[Panorama]]
-
-### Geistesblitz
-
-> **26.12.** — [[Geistesblitz/Harald Lesch und Michel Friedman — Angst vor dem Wissen|Harald Lesch und Michel Friedman — Angst vor dem Wissen]]
->
-> Die Wissenschaft steht auf einem Granitblock, und gesehen wird nur der Rand, an dem gestritten wird. Zwei Männer suchen, warum das Angst macht, und werden sich nicht überall einig.
-
-> **26.12.** — [[Geistesblitz/Frank Rexroth — Die Grosse Pest 1348|Frank Rexroth — Die Große Pest 1348]]
->
-> In Nürnberg wurden 1349 mehr als fünfhundert Menschen ermordet, und die Pest war gar nicht in der Stadt. Was eine Seuche anrichtet, bevor sie da ist, und wem sie danach nützt.
-
-> **26.12.** — [[Geistesblitz/Jakob Zinsstag — Eine einzige Gesundheit|Eine einzige Gesundheit: Hunde impfen, um Menschen zu retten]]
->
-> Am Tschadsee waren die Kühe geimpft und die Kinder nicht. Ein Tierarzt rechnet vor, was es kostet, wenn Mediziner und Tierärzte getrennt arbeiten.
-
-> **26.12.** — [[Geistesblitz/NANO Talk — Wenn die KI bei sich selbst lernt|Modellkollaps: Wenn die KI bei sich selbst in die Lehre geht]]
->
-> Man fragt nach einem Kirchturm und bekommt eine Liste bunter Hasen. Was mit Wissen geschieht, wenn Maschinen von Maschinen lernen, und warum es auf das Original ankommt.
-
-> **25.12.** — [[Geistesblitz/Elias Wald-Fuhrmann — Musik fuer den Weltfrieden|Elias Wald-Fuhrmann — Musik für den Weltfrieden?]]
->
-> Musik bringt Menschen in denselben Takt. Wohin sie dann gehen, bestimmt sie nicht. Elias Wald-Fuhrmann prüft einen alten Traum, von Orpheus bis zum Puls im Konzertsaal.
-
-> → *25 weitere in* [[Geistesblitz]]
 
 ### Kultur
 

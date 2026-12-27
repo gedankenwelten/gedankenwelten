@@ -242,6 +242,10 @@ Eine Gegenprobe zum Gleichnis vom Wasser und Tee, so unsere Lesart: Die Berliner
 
 Auch Ambedkar las die Ahimsa als Prinzip, das Freiheit zum Handeln lässt, nicht als absolute Regel, und auch er maß die Mittel daran, ob man danach mit dem Gegner zusammenleben kann. An Gandhi scheiden sich die beiden: Ambedkar und Dewey hielten, so Stroud, die Ablehnung jeder Kraft für einen Irrtum.
 
+### → [[Geistesblitz/Cornelia Mooslechner-Bruell — Gelassenheit mit der Stoa#Und das Unrecht?|Cornelia Mooslechner-Brüll — Gelassenheit üben mit der Stoa]]
+
+Beim selben Veranstalter fragt Mooslechner-Brüll, wo die stoische Gelassenheit endet. Zu allem, was geschieht, einfach zu nicken, das könne nicht sein. Mark Aurels Satz, dass oft auch Unrecht tut, wer nichts tut, passt zu dem, was Spitz hier vom Dalai Lama berichtet; zusammengestellt haben wir die beiden.
+
 ---
 
 ## Weiterdenken

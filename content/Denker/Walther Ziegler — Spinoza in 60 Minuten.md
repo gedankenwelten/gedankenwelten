@@ -321,6 +321,7 @@ Was geschieht mit Menschen, denen man den Glauben an den freien Willen nimmt? In
 - [[Walther Ziegler — Nietzsche in 60 Minuten]] — Nietzsche entdeckte Spinoza im Sommer 1881 und schrieb seinem Freund Overbeck: „Ich habe einen Vorgänger und was für einen!“ Gemeinsam sei ihnen, „die Erkenntniß zum mächtigsten Affekt zu machen“, und beide leugneten den freien Willen, die Zwecke und die sittliche Weltordnung ([Postkarte vom 30. Juli 1881](http://www.nietzschesource.org/#eKGWB/BVN-1881,135)). In keinem der beiden Vorträge kommt das vor.
 - [[Geistesblitz/Heino Falcke — Urknall, Schwarze Loecher und Gott|Heino Falcke — Urknall, Schwarze Löcher und Gott]] — Der Gegenentwurf zu Einstein, ebenfalls von einem Physiker. Falcke glaubt an einen Gott, mit dem man spricht. Auf den Einwand, das passe nicht zur Physik, antwortet er, wir sprächen ja auch miteinander, „und ich bin reine Physik“.
 - [[Vipassana — Upekkha]] — Zwei Wege zum Gleichmut. Bei Spinoza trägt die Einsicht, dass alles notwendig ist, in der Übung die Beobachtung der Empfindung, ohne zu reagieren. Die Gegenüberstellung ist unsere, sie steht oben ausführlicher.
+- [[Geistesblitz/Cornelia Mooslechner-Bruell — Gelassenheit mit der Stoa#Und das Unrecht?|Cornelia Mooslechner-Brüll — Gelassenheit üben mit der Stoa]] — Die Stoiker selbst, denen Spinoza hier widerspricht. Auch dort steht die Frage, ob aus Gleichmut Ergebung wird, und die Antwort sucht wie bei ihm zuerst das, was man tun kann.
 
 ---
 

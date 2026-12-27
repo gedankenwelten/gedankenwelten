@@ -274,3 +274,6 @@ Im selben Format erklärt der Meditationsforscher Ulrich Ott, warum sich das vor
 
 Mai Thi Nguyen-Kim erzählt das Gegenstück zum Milchshake: eine grün gefärbte Erdbeermilch, die der Körper nach einer Organtransplantation mit dem Medikament verknüpft hat.
 
+### → [[Geistesblitz/Cornelia Mooslechner-Bruell — Gelassenheit mit der Stoa#Die Lücke|Cornelia Mooslechner-Brüll — Gelassenheit üben mit der Stoa]]
+
+Der Raum zwischen Reiz und Reaktion ist eine alte Übung. Schon Epiktet und Seneca raten, das Urteil aufzuschieben, und Mooslechner-Brüll führt es an einem Auto vor, das dreißig fährt, wo fünfzig erlaubt sind.
