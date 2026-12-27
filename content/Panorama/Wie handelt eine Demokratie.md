@@ -403,8 +403,8 @@ Zu Hause fragte kaum jemand. Bei der Hälfte der Deutschen wurde in der Familie 
 
 | Datum | Note | Vertieft |
 |---|---|---|
-| 26.12.2026 | [[Denker/Bernhard Schlink und Michel Friedman — Schuld#Hat diese Generation gefragt?\|Bernhard Schlink und Michel Friedman — Schuld]] | Mit wem fängt eine Demokratie neu an? Ob in den Familien gefragt wurde (von Hodenberg 2018, MEMO II 2019) · Schlink als Stimme |
 | 26.12.2026 | [[Zeitgeist/MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus#Der Weg einer Idee\|MONITOR — Energiewende rückwärts?]] | Warum bleibt die Sachfrage stecken? Wie der Redispatch-Vorbehalt von einer E.ON-Tochter in einen Gesetzentwurf kam und im Bundestag wieder herausfiel · Kellner als Stimme |
+| 26.12.2026 | [[Denker/Bernhard Schlink und Michel Friedman — Schuld#Hat diese Generation gefragt?\|Bernhard Schlink und Michel Friedman — Schuld]] | Mit wem fängt eine Demokratie neu an? Ob in den Familien gefragt wurde (von Hodenberg 2018, MEMO II 2019) · Schlink als Stimme |
 | 26.12.2026 | [[Zeitgeist/Leopoldina — Was nach der Infektion bleibt#Wo der Hebel liegt\|Leopoldina — Was nach der Infektion bleibt]] | Warum bleibt die Sachfrage stecken? Stecken bleiben ohne Veto: die Long-Covid-Richtlinie, das Sozialgesetzbuch und die Palliativteams · neu Carmen Scheibenbogen als Stimme |
 | 25.12.2026 | [[Geistesblitz/Lesch, Teichmann, Herrmann, Traidl-Hoffmann — Wie man Hitzetote zaehlt#Kann man die zählen, die nicht gestorben sind?\|Hitzetote: Wie man zählt, was auf keinem Totenschein steht]] | Gründlich oder schnell? Ein Fall, in dem eine Katastrophe zu Vorsorge führte (Frankreich 2003 und 2006) |
 | 25.12.2026 | [[Denker/Stefan Kuehl — Wie aus Nationalsozialisten Demokraten wurden#Wie schnell lernt ein Volk um?\|Stefan Kühl — Wie aus Nationalsozialisten Demokraten wurden]] | Mit wem fängt eine Demokratie neu an? Wie schnell umgelernt wurde (OMGUS 1946–48, Weil 1993) · Kühl als Stimme |
