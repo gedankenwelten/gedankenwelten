@@ -2,7 +2,7 @@
 title: "Geopolitik"
 date: 2026-10-28
 erstellt: 2026-10-28
-aktualisiert: 2026-12-26
+aktualisiert: 2026-12-27
 description: "„Die Starken tun, was sie können, die Schwachen erleiden, was sie müssen“ — ein Satz von 416 v. Chr., der bis heute wie ein Naturgesetz klingt. Fünf offene Fragen dazu, ob er eins ist."
 raetsel: "Auf der Karte war die Insel klein. Auf der Insel war sie alles."
 panorama-art: wachsend
@@ -197,6 +197,8 @@ Ein Hebel, den auch Kleine halten können, ist der Engpass. Wer die zentralen Kn
 
 Taiwan ist der Fall, an dem sich Engpass und Anlehnung kreuzen. Die USA versprachen 1979 Waffen, aber keinen Beistand, und 1982, über Waffenverkäufe nicht mit Peking zu sprechen ([Kabel Eagleburger, AIT](https://www.ait.org.tw/declassified-cables-taiwan-arms-sales-six-assurances-1982/)); nach dem Gipfel im Mai 2026 sagte Trump, er habe mit Xi „in großer Ausführlichkeit“ darüber gesprochen ([Axios, 15.05.2026](https://www.axios.com/2026/05/15/trump-taiwan-arms-sale-xi-summit)). Den Chips, die Taiwan schützen sollen, trauen Forscher wenig zu, sie könnten eher anziehen als abschrecken ([Eldridge & Yamasaki 2026](https://doi.org/10.1080/13439006.2026.2702232), Übersicht), und TSMC verlegt einen Teil seiner Spitzenfertigung nach Arizona. Gefragt, was sie selbst wollen, antworten die Menschen auf der Insel zu knapp 88 Prozent: eine Spielart des Status quo ([NCCU, Juni 2026](https://esc.nccu.edu.tw/PageDoc/Detail?fid=7801&id=6963)). Ausführlich: [[PhoenixRunde — Machtpoker in Peking, Trump trifft Xi#Taiwan, das Tabu und die 23 Millionen|Taiwan, das Tabu und die 23 Millionen]]
 
+Am Golf liegen Anlehnung und Eigenständigkeit gerade nebeneinander. Die sechs Staaten des Golf-Kooperationsrats beherbergen amerikanische Truppen oder arbeiten eng mit ihnen zusammen und wurden 2026 trotzdem beschossen, von Iran gerade mit Verweis auf diese Stützpunkte. Eine eigene wirksame Verteidigungsgemeinschaft war der Rat nie: Niemand will Souveränität abgeben, und die Kleinen fürchten eine saudische Vorherrschaft ([Miller & Kardaş 2026](https://doi.org/10.1111/mepo.70111), Fachaufsatz, nach der Zusammenfassung). Ausführlich: [[Zeitgeist/Bader Al-Saif — Wir bleiben Nachbarn#Können Nachbarn einander Sicherheit geben?|Können Nachbarn einander Sicherheit geben?]]
+
 Und manchmal setzen sich die Kleinen wieder an den Tisch. Grönland und Dänemark unterschrieben am 22. September 2026 mit den USA ein Verteidigungsabkommen, das nach Frederiksens Worten *„acknowledges and respects the sovereignty and territorial integrity“* der Insel, acht Monate nach den Zolldrohungen ([Staatsministerium](http://english.stm.dk/press/press-releases/agreement-between-greenland-denmark-and-the-united-states/) · [House of Commons Library](https://commonslibrary.parliament.uk/research-briefings/cbp-12214/)). Seit Januar 2026 sitzt auch die Ukraine wieder mit am Tisch, dreiseitig in Abu Dhabi und Genf; im Oktober traf sie in Oslo den amerikanischen Gesandten mit den Europäern, der danach zu Putin reiste ([Al Jazeera](https://www.aljazeera.com/news/2026/10/21/witkoff-in-russia-for-putin-meeting-after-positive-talks-with-zelenskyy)). Wie fest dieser Platz ist, prüft die Spur.
 
 **Die Stimmen**
@@ -213,6 +215,7 @@ Und manchmal setzen sich die Kleinen wieder an den Tisch. Grönland und Dänemar
 - **[[PhoenixRunde — Machtpoker in Peking, Trump trifft Xi#Taiwan Das neue Verhandlungsmaterial|Frank Sieren]]:** Worauf sich Taiwan verlassen kann? „Am Ende wahrscheinlich auf niemanden“; das Beste sei, mit Washington immer enger und mit Peking im Gespräch zu bleiben.
 
 - **[[UBS Center — Die Schweiz zwischen den Grossmaechten#Herzkammer und Alpinunion|Georg Häsler]]:** Der dritte Weg als Kooperation im Alpenraum nach nordischem Vorbild, *„nicht in einem Bündnis, nicht in einer verbindlichen Allianz, sondern in einer Kooperation“*.
+- **[[Zeitgeist/Bader Al-Saif — Wir bleiben Nachbarn#Partnerschaft ist noch kein Versprechen|Bader Al-Saif]]:** Waffen und Ausbildung von Partnern annehmen, sich auf eine Schutzgarantie nicht verlassen und die Ordnung mit dem Nachbarn selbst entwerfen, auch wenn der gerade schießt.
 
 <details><summary>Weitere Stimmen (2)</summary>
 
@@ -243,6 +246,7 @@ Und manchmal setzen sich die Kleinen wieder an den Tisch. Grönland und Dänemar
 | 12.12.2026 | [[UBS Center — Die Schweiz zwischen den Grossmaechten#Nachbesprechung\|UBS Center — Die Schweiz zwischen den Großmächten]] | Was können die Kleinen: Neutralität in den Weltkriegen (Kruizinga 2016, HLS Zweiter Weltkrieg: Réduit, Transitpfand, Erpressbarkeit), bewaffnete Neutralität im Kalten Krieg (Nilsson & Wyss 2016), Haager Abkommen V, Studie Sicherheit 2026 · NORDEFCO (Memorandum 2009, Saxi 2019), Sky Shield mit Rückzugsklausel, PESCO · Stimmen Häsler, Baumann, Jorio |
 | 24.12.2026 | [[Zeitgeist/Joschka Fischer — Europa und die Polykrise#Wie lange braucht Europa?\|Joschka Fischer — Europa und die Polykrise]] | Warum wollen sie Europa in Einzelteilen: Was hält es zusammen? (Humboldt-Rede 2000, Jones u. a. 2016, Kelemen & McNamara 2021, Roth u. a. 2016, Steiner u. a. 2022, Eurobarometer Herbst 2026, E5-Team) |
 | 26.12.2026 | [[Zeitgeist/Sebastian Conrad — Den Westen NEU DENKEN#Nachbesprechung\|Sebastian Conrad — Den Westen NEU DENKEN]] | Warum klingt Geopolitik wie Wetter: Alter und Herkunft des Worts „Westen“ (Varouxakis 2017, Trautsch 2013, GoGwilt), Winklers „normatives Projekt“ als Gegenstimme · Conrad als Stimme |
+| 27.12.2026 | [[Zeitgeist/Bader Al-Saif — Wir bleiben Nachbarn#Nachbesprechung\|Bader Al-Saif — Wir bleiben Nachbarn]] | Was können die Kleinen: Sicherheit unter Nachbarn am Golf (Hormuz Peace Endeavor 2019, Vision des Kooperationsrats 2024, Helsinki im Plan Kuwait 2035, Miller & Kardaş 2026, Gargash) · Al-Saif als Stimme |
 
 ---
 
