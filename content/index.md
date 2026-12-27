@@ -44,7 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Er leitete eine Bank und hätte wahrscheinlich nicht ganz erklären können, wie Geld entsteht. Dann las Günter Grzega nach. Was er daraus über Schulden, Löhne und Gemeinwohl schließt, trägt verschieden weit.
 
-> → *87 weitere in* [[Zeitgeist]]
+> → *88 weitere in* [[Zeitgeist]]
 
 ### Denker
 

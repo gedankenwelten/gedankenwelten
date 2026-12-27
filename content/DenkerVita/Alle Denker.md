@@ -458,6 +458,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## G
 
+**[[DenkerVita/Nicole Grajewski|Nicole Grajewski]]** — Politikwissenschaftlerin (Sciences Po, Carnegie), „Russia and Iran“ (2026); erforscht die Partnerschaft von Moskau und Teheran, Atomwaffen und Raketen
+
 **[[DenkerVita/Guenter Grzega|Günter Grzega]]** — Eisenbahner, dann Banker (*1944), 2000–2006 Vorstandsvorsitzender der Sparda-Bank München; Botschafter der Gemeinwohl-Ökonomie, erklärt Geldschöpfung und Staatsschulden im Sinn der Modern Monetary Theory
 
 **[[DenkerVita/Peter Gorschlueter|Peter Gorschlüter]]** — Direktor des Museum Folkwang (*1974), trennte sich 2023 von einem Kurator wegen eines BDS-Aufrufs; gegen politische Kriterien in der Förderung
@@ -827,6 +829,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## M
 
+**[[DenkerVita/Marwan Muasher|Marwan Muasher]]** — Jordanischer Diplomat, eröffnete 1995 die erste Botschaft seines Landes in Israel, später Außenminister, heute Carnegie; hält zwei Staaten nicht mehr für erreichbar: erst gleiche Rechte, dann die Form
+
 **[[DenkerVita/Miriam Meckel|Miriam Meckel]]** — Publizistin und Kommunikationswissenschaftlerin (St. Gallen, *1967); sieht Bildung für das KI-Zeitalter als Aufgabe des Staates
 
 **[[DenkerVita/Davide Moro|Davide Moro]]** — Gemüsebauer bei Genua, Mitgründer von OrtoBee; holt mit seinem Freund verwilderte Hänge zurück und lernt aus den eigenen Fehlern
@@ -1187,6 +1191,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## S
 
+**[[DenkerVita/Karim Sadjadpour|Karim Sadjadpour]]** — Iran-Fachmann bei Carnegie, Autor von „Reading Khamenei“; nimmt Irans Führung beim Wort: Die Ideologie ruiniert das Land und hält das Regime zusammen
+
 **[[DenkerVita/Susan Sontag|Susan Sontag]]** — Essayistin und Romanautorin (1933–2004), misstraute den Bildern vom Leid und prüfte in „Das Leiden anderer betrachten“ ihr eigenes Misstrauen
 
 **[[DenkerVita/Michael Stingl|Michael Stingl]]** — Neurologie, behandelt in Wien Menschen mit ME/CFS und Long Covid und fordert Anlaufstellen, die ihn entlasten
@@ -1492,6 +1498,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Xiang Biao|Xiang Biao]]** — Sozialanthropologe aus Wenzhou, Direktor am MPI für ethnologische Forschung in Halle; seine Begriffe für das Schweben, die Involution und das verschwundene Nahe sind unter jungen Chinesen Alltagswörter geworden
 
 ## Y
+
+**[[DenkerVita/Sarah Yerkes|Sarah Yerkes]]** — Politikwissenschaftlerin bei Carnegie, früher US-Außenministerium und Pentagon; Tunesiens Aufbruch und Rückfall, Demokratie kommt nicht durch Krieg
 
 **[[DenkerVita/Omar M. Yaghi|Omar M. Yaghi]]** — Chemiker, Nobelpreis 2025 für die metallorganischen Gerüstverbindungen (MOFs), Sohn palästinensischer Flüchtlinge aus Amman, seit 2026 in Peking; Grundlagenforschung als zweckfreie Neugier, Wasser aus Wüstenluft, „Selektionswissenschaft“ im Zeitalter der KI
 

@@ -305,6 +305,10 @@ Der Satz von den Nachbarn, die bleiben, fällt auch dort, über ein anderes Land
 
 Al-Saif streift das Wasser in einem Halbsatz, am Golf hängt fast alles daran. Der Chemiker Omar Yaghi hat ein Material entwickelt, das Wasser aus trockener Luft zieht. Ein Ersatz ist das vorerst nicht: Die Firma peilt grob 20 bis 50 Dollar je Kubikmeter an, entsalztes Meerwasser kostet am Golf im günstigsten Fall 31 Cent. Das billige Wasser kommt aus Werken an der Küste, und die lassen sich treffen, so unsere Brücke.
 
+### → [[Zeitgeist/Carnegie-Panel — Bauen dauert Jahrzehnte#Der Schutz, der nicht kam|Carnegie-Panel — Bauen dauert Jahrzehnte, Zerstören Wochen]]
+
+Das Gegenstück aus denselben Wochen, gesprochen in Washington: Marwan Muasher erwartet, dass die Golfstaaten die amerikanischen Stützpunkte behalten und bessere Garantien verlangen, und hält eine Annäherung an Iran nach diesem Krieg für sehr schwierig. Al-Saif lädt Iran trotzdem an den Tisch ein.
+
 ---
 
 ## Weiterdenken

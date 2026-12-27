@@ -261,6 +261,10 @@ Einen Monat vor Amiri nennt der Historiker Cyrus Schayegh die Militärdiktatur �
 Noch dichter verschlossen ist Nordkorea. Dort bleiben vor allem die Aussagen derer, die gegangen sind, und bis 2016 kamen über drei Viertel von ihnen aus nur zwei Grenzprovinzen.
 
 
+### → [[Zeitgeist/Carnegie-Panel — Bauen dauert Jahrzehnte#Das Volk, auf das sich beide berufen|Carnegie-Panel — Bauen dauert Jahrzehnte, Zerstören Wochen]]
+
+Zur selben Zeit in Washington kommt der Iran-Kenner Karim Sadjadpour zu Amiris Eindruck: Wer gegen das Regime war, hat sich auch im Krieg nicht dahinter gestellt. Auch er sagt dazu, dass es keine verlässlichen Umfragen gibt.
+
 ---
 
 ## Weiterdenken

@@ -691,6 +691,10 @@ Das augenzwinkernde Schwester-Stück: Die hier ernst eingehegte „banale Obama-
 
 Eine Stimme vom Golf, die im Stimmenspektrum bisher fehlt: Bader Al-Saif, Historiker aus Kuwait, verurteilt den Krieg der USA und Israels und ebenso Irans Angriffe auf die Nachbarn. Im Dezember rechnete er mit einem Konflikt auf niedriger Flamme.
 
+### → [[Zeitgeist/Carnegie-Panel — Bauen dauert Jahrzehnte#Überleben genügt|Carnegie-Panel — Bauen dauert Jahrzehnte, Zerstören Wochen]]
+
+Fünfte Kriegswoche, vier Fachleute: Karim Sadjadpour nennt das Überleben den Sieg des Regimes, erwartet es danach brutaler und schließt sein Ende nicht aus. Im Dezember sieht er es eher wiederbelebt. Beides steht dort mit Datum nebeneinander.
+
 ## Quellen
 
 **Presseschau 12.09.2026 — Bab al-Mandab (Stimmenspektrum des Befunds):**

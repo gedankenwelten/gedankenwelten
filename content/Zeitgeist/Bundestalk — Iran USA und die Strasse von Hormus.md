@@ -224,3 +224,7 @@ Sieben Wochen später, am Vorabend von Trumps Peking-Besuch, ist die Meerenge no
 ### → [[Ray Dalio — Der grosse Zyklus und die Rechnung Amerikas|Ray Dalio — Der große Zyklus und die Rechnung Amerikas]]
 
 Dieselbe Suez-Analogie, unabhängig gezogen: Dalio erreicht sie über die Ökonomie und über das, was ihm asiatische Regierungschefs sagen, die taz-Runde über die Militärtechnik der asymmetrischen Kriegsführung. Zusammen ergeben beide Wege Dalios These, dass militärische Stärke zuerst eine Frage ökonomischer Substanz ist. Sein Taiwan-Beispiel ist der Hormus-Fall ohne einen einzigen Schuss.
+
+### → [[Zeitgeist/Carnegie-Panel — Bauen dauert Jahrzehnte#Der Schutz, der nicht kam|Carnegie-Panel — Bauen dauert Jahrzehnte, Zerstören Wochen]]
+
+El-Gawhary sieht die Golfstaaten auf dem Weg zu neuen Schutzmächten. In Washington sieht es Jordaniens früherer Außenminister Marwan Muasher anders: Ersatz für die USA gebe es nicht, also werde man bleiben und bessere Garantien verlangen.

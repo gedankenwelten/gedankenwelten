@@ -6,6 +6,17 @@ tags:
   - links
 ---
 
+## Carnegie-Panel — Bauen dauert Jahrzehnte, Zerstören Wochen (2026)
+
+| | |
+|---|---|
+| **Podium** | [Regional Shockwaves: Long-Term Implications of the U.S.-Israel-Iran War](https://www.youtube.com/watch?v=ncYlf5YnNeM) (Carnegie Endowment, 02.04.2026; Moderation Abigail Hauslohner) · [Veranstaltungsseite](https://carnegieendowment.org/china/events/2026/03/regional-shockwaves-long-term-implications-of-the-us-israel-iran-war) |
+| **Garantien und Stützpunkte** | [Reiter & Poast 2021](https://doi.org/10.26153/tsw/13989) · [Leiter & Gerstle 2026](https://doi.org/10.1080/01402390.2026.2708714) · [AJIL 2026](https://www.cambridge.org/core/journals/american-journal-of-international-law/article/president-trump-issues-executive-order-providing-qatar-with-a-us-security-guarantee/B2254234E4E702BA474C99EFE6CF8531) · [Carnegie, Twilight of Oil](https://carnegieendowment.org/research/2026/09/the-twilight-of-oil-in-an-age-of-uncertainty-from-a-vicious-to-a-virtuous-cycle) |
+| **Prüfung** | [National Security Strategy 2025](https://www.whitehouse.gov/wp-content/uploads/2025/12/2025-National-Security-Strategy.pdf) · [ACLED, Dezember 2024](https://acleddata.com/brief/syria-israeli-airstrikes-reach-all-time-high-after-assad-regime-falls) · [Washington Institute, Policy Note 160](https://www.washingtoninstitute.org/sites/default/files/pdf/PolicyNote160Cleveland.pdf) · [Office of the Historian, Madrid](https://history.state.gov/milestones/1989-1992/madrid-conference) |
+| **Notiz** | [[Zeitgeist/Carnegie-Panel — Bauen dauert Jahrzehnte]] |
+| **DenkerVita** | [[DenkerVita/Marwan Muasher]] · [[DenkerVita/Karim Sadjadpour]] · [[DenkerVita/Nicole Grajewski]] · [[DenkerVita/Sarah Yerkes]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Carnegie_Regional_Shockwaves_Transkript.txt` |
+
 ## Bader Al-Saif — Wir bleiben Nachbarn (2026)
 
 | | |

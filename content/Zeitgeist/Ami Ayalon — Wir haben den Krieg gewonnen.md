@@ -267,6 +267,10 @@ Zu einem Satz wie Ayalons „Kriegsverbrechen, aber kein Genozid“ nennt Ambos 
 
 Ronald Ofteringer, früher beim Roten Kreuz, legt den Fehler früher als Ayalon. Beim Krieg gegen den Terror war für ihn schon die erste Antwort falsch, und nach dem 7. Oktober fehlte ihm von Beginn an der Zusatz „im Rahmen des Rechts“. Ayalon gibt dem Krieg zwölf Monate, in denen er gerecht war.
 
+### → [[Zeitgeist/Carnegie-Panel — Bauen dauert Jahrzehnte#1991, nur ohne Madrid|Carnegie-Panel — Bauen dauert Jahrzehnte, Zerstören Wochen]]
+
+Die Arabische Friedensinitiative von der anderen Seite: Marwan Muasher hatte als jordanischer Außenminister eine zentrale Rolle dabei. Im April 2026 sagt er, weder Trump noch Netanjahu sei an einer Vereinbarung interessiert.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

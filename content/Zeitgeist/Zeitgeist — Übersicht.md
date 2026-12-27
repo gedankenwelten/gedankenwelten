@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*503 Notes — automatisch generiert · nach Thema sortiert*
+*504 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -90,6 +90,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/BissenBlaBla — AfD-Behauptungen zur Auslaenderkriminalitaet|BissenBlaBla — AfD-Behauptungen zur Ausländerkriminalität]] — Die 40 Prozent stimmen, und der Satz darüber täuscht trotzdem. Fünf Behauptungen über Ausländerkriminalität, gegen die Statistik gelesen, aus der sie stammen.
 - [[Zeitgeist/BissenBlaBla — Bilanz rechter Regierungen|BissenBlaBla — Bilanz rechter Regierungen]] — Zehn rechte Regierungen, gemessen nur an ihren eigenen Versprechen. Das Muster: Erst trifft es Justiz und Presse, dann tritt kulturelle Signalpolitik an die Stelle des versprochenen Aufschwungs.
 - [[Zeitgeist/Bundestalk — Meinungsfreiheit in Deutschland 2026|Bundestalk taz — Wird die Meinungsfreiheit zu sehr eingeschränkt?]] — Vom „Schwachkopf“-Post bis „From the River to the Sea“: Die taz-Runde fragt, wo Meinungsfreiheit eng wird, und hält Strafrecht für das falsche Mittel gegen einen Diskurs, den Algorithmen verwildern.
+- [[Zeitgeist/Carnegie-Panel — Bauen dauert Jahrzehnte|Carnegie-Panel — Bauen dauert Jahrzehnte, Zerstören Wochen]] — Bauen dauert Jahrzehnte, Zerstören Wochen. Vier Fachleute fragen mitten im Iran-Krieg, wem diese Rechnung nützt, was ein Schutzversprechen wert ist und wozu ein Sieg gut sein soll.
 - [[Zeitgeist/Carsten Brosda — Naechste Demokratie|Carsten Brosda — Nächste Demokratie?]] — Demokratien verlieren, wenn sie kein Bild mehr von morgen haben. Carsten Brosda sucht es in Siena, bei Cassirer und in der Lücke zwischen Versprechen und Erfüllung.
 - [[Zeitgeist/Cathryn Cluever Ashbrook - Der amerikanische Weckruf|Cathryn Clüver Ashbrook — Der amerikanische Weckruf]] — Am 250. Geburtstag der USA seziert eine, die beide Ufer kennt, den Umbau der Republik von innen — und was Jeffersons „ewige Wachsamkeit“ heute von uns verlangt.
 - [[Zeitgeist/Gerald Knaus — Ceuta und die Erpressbarkeit Europas|Ceuta und die Erpressbarkeit Europas]] — Fünfzigtausend Menschen an einem Tag, achtundachtzig Tote — und die Panik reist weiter als die Menschen selbst. Über eine Verwundbarkeit, die Europa sich gebaut hat.

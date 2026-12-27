@@ -436,6 +436,10 @@ Zu Leonhards Opfern, die den Krieg verlängern, stellt die Wirtschaftsjournalist
 
 Ronald Ofteringer, früher beim Roten Kreuz, will auch mit dschihadistischen Gruppen verhandeln. Leonhards Versuchsballon ist die Gegenfrage dazu, so unsere Brücke: Woran erkennt man, ob ein Angebot ernst gemeint ist?
 
+### → [[Zeitgeist/Carnegie-Panel — Bauen dauert Jahrzehnte#1991, nur ohne Madrid|Carnegie-Panel — Bauen dauert Jahrzehnte, Zerstören Wochen]]
+
+Leonhard fragt, wie Kriege enden, Marwan Muasher, was danach kommen muss. Nach dem Golfkrieg 1991 saßen Israelis, Palästinenser und arabische Nachbarn in Madrid an einem Tisch. Heute vermisst er jeden politischen Horizont.
+
 ---
 
 ## Weiterdenken

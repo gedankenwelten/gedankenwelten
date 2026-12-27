@@ -416,6 +416,10 @@ Kirby gibt für Nordkorea eine andere Antwort als Safiarian für den Iran: reden
 
 Das doppelte Urteil, das Schayegh fällt, spricht auch ein Historiker aus dem beschossenen Kuwait aus. Al-Saif sagt, seit den neunziger Jahren sei der Golf keine Bedrohung für Iran gewesen; Schayegh lässt die Spirale in einer späteren Kolumne schon 1980 beginnen, als die Golfstaaten Schutz in Washington suchten.
 
+### → [[Zeitgeist/Carnegie-Panel — Bauen dauert Jahrzehnte#Eine Bedrohung im Osten, eine im Westen|Carnegie-Panel — Bauen dauert Jahrzehnte, Zerstören Wochen]]
+
+Schayeghs Zwillingsbrüder, gesehen von denen, die dazwischen wohnen: Marwan Muasher beschreibt die arabische Welt zwischen Iran und Israel, ohne Antwort auf beide. Karim Sadjadpour erklärt daneben, warum für Teheran schon das Überleben ein Sieg ist.
+
 ---
 
 ## Weiterdenken

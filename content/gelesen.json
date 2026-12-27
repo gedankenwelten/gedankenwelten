@@ -140,8 +140,8 @@
   },
   {
    "pfad": "/Denker/Erich-Fromm-Psychoanalyse-des-Faschismus",
-   "leser": 8,
-   "aufrufe": 8
+   "leser": 7,
+   "aufrufe": 7
   },
   {
    "pfad": "/DenkerVita/Sascha-Chaimowicz",
@@ -750,8 +750,8 @@
     },
     {
      "pfad": "/Denker/Erich-Fromm-Psychoanalyse-des-Faschismus",
-     "leser": 8,
-     "aufrufe": 8
+     "leser": 7,
+     "aufrufe": 7
     },
     {
      "pfad": "/DenkerVita/Sascha-Chaimowicz",
@@ -1694,11 +1694,6 @@
      "aufrufe": 5
     },
     {
-     "pfad": "/Denker/Erich-Fromm-Psychoanalyse-des-Faschismus",
-     "leser": 5,
-     "aufrufe": 5
-    },
-    {
      "pfad": "/DenkerVita/Hans-Jessen",
      "leser": 5,
      "aufrufe": 5
@@ -1735,6 +1730,11 @@
     },
     {
      "pfad": "/DenkerVita/Patrick-Legun",
+     "leser": 4,
+     "aufrufe": 4
+    },
+    {
+     "pfad": "/Denker/Erich-Fromm-Psychoanalyse-des-Faschismus",
      "leser": 4,
      "aufrufe": 4
     },

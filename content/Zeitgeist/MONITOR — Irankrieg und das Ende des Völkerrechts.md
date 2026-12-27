@@ -346,6 +346,10 @@ Was im März „noch geprüft“ wurde, fragt Jung im April und im Mai wieder na
 
 Mirzaei vermisst einen Ort, an dem alle Staaten der Region miteinander reden. Der kuwaitische Historiker Al-Saif, dessen Land von Iran beschossen wird, lädt Teheran zu einem gemeinsamen Entwurf ein.
 
+### → [[Zeitgeist/Carnegie-Panel — Bauen dauert Jahrzehnte#Das Volk, auf das sich beide berufen|Carnegie-Panel — Bauen dauert Jahrzehnte, Zerstören Wochen]]
+
+Sarah Yerkes, die Tunesiens Weg seit Jahren verfolgt, beantwortet die Frage nach Bomben und Demokratie aus dem Arabischen Frühling: Man mache das nicht mit Gewalt und nicht mit Krieg. Die Forschung dazu steht hier in der Nachbesprechung.
+
 ---
 
 ## Weiterdenken

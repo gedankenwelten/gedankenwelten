@@ -2507,3 +2507,15 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Lena Ulbricht
 **Status:** ✓ Vollanalyse → [[DenkerVita/Lena Ulbricht]]
+
+## Marwan Muasher
+**Status:** ✓ Vollanalyse → [[DenkerVita/Marwan Muasher]]
+
+## Karim Sadjadpour
+**Status:** ✓ Vollanalyse → [[DenkerVita/Karim Sadjadpour]]
+
+## Nicole Grajewski
+**Status:** ✓ Vollanalyse → [[DenkerVita/Nicole Grajewski]]
+
+## Sarah Yerkes
+**Status:** ✓ Vollanalyse → [[DenkerVita/Sarah Yerkes]]
