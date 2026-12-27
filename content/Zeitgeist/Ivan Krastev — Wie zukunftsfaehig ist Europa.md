@@ -23,7 +23,7 @@ Quelle: [Ivan Krastev, wie zukunftsfähig ist Europa? | Sternstunde Philosophie 
 > [!info] Wer spricht?
 > **Ivan Krastev** (*1965, Bulgarien*) — Politikwissenschaftler und einer der einflussreichsten Analytiker der liberalen Demokratiekrise in Osteuropa und weltweit. Chairman des Centre for Liberal Strategies (Sofia), Albert Hirschman Permanent Fellow am Institut für die Wissenschaften vom Menschen (Wien), Gründungsmitglied des European Council on Foreign Relations. Krastevs zentrale These: Die illiberale Wende in Osteuropa und der globale Populismus sind nicht Rückfall in die Vormoderne, sondern Rebellion gegen das post-1989-Versprechen, westliche Modelle zu imitieren — eine Demütigung, deren Ressentiment sich nun gegen die Demokratie selbst richtet. Wichtigste Bücher: *After Europe* (2017), *The Light that Failed* (mit Stephen Holmes, 2019).
 >
-> **Moderator: Wolfram Eilenberger** — Deutscher Philosoph, Moderator der *Sternstunde Philosophie* (SRF), bekannt für seine narrative Philosophiegeschichte des 20. Jahrhunderts (*Zeit der Zauberer*, *Feuer der Freiheit*, *Geister der Gegenwart*). Das Gespräch fand am St. Gallen Symposium statt.
+> **Moderator: [[DenkerVita/Wolfram Eilenberger|Wolfram Eilenberger]]** — Deutscher Philosoph, Moderator der *Sternstunde Philosophie* (SRF), bekannt für seine narrative Philosophiegeschichte des 20. Jahrhunderts (*Zeit der Zauberer*, *Feuer der Freiheit*, *Geister der Gegenwart*). Das Gespräch fand am St. Gallen Symposium statt.
 >
 > → [[DenkerVita/Ivan Krastev|DenkerVita]]
 

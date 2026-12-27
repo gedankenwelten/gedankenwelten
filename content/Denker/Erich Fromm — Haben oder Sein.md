@@ -374,6 +374,10 @@ Vier Jahre vorher erklärt Fromm die Verdrängung im Radio am Einzelnen: ein Kol
 
 Wie die kollektive Verdrängung arbeitet, die Fromm hier nur an Beispielen zeigt: Sprache, Logik und Tabus sieben aus, was eine Gesellschaft bemerken darf. Schramm geht dafür zu Fromms Texten von 1960 und 1962 zurück.
 
+### → [[Wolfram Eilenberger — Die größte Lüge der Philosophie#Ein Fluss unter dem Sand|Wolfram Eilenberger — Die größte Lüge der Philosophie]]
+
+Eilenberger wünscht sich, dass die Philosophie ihre mystische Tradition wieder weckt, einen Fluss, der unter dem Sand weiterläuft. Fromm hatte aus Meister Eckhart schon geschöpft. Die Brücke ist unsere, Eilenberger nennt ihn nicht.
+
 ---
 
 ## Weiterdenken

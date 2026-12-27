@@ -39,7 +39,7 @@ aliases:
 > [!abstract] Worum es geht
 > Für die Historikerin Annette Kehnel ist das finstere Mittelalter eine Erfindung der Moderne, die eine dunkle Vorzeit brauchte, um selbst zu leuchten. Im Gespräch mit dem Philosophen Wolfram Eilenberger erzählt sie von Fischern, die den Bodensee gemeinsam schonten, von Beginenhöfen, in denen Frauen jenseits der Ehe lebten, von einem Fegefeuer, das die Sterbenden an die Nachkommen band, und von Fastentagen, die leichter fielen, weil alle fasteten. Zurück ins Mittelalter will sie nicht. Sie will zeigen, dass es anders ging, denn: „Die Geschichte schult den Möglichkeitssinn.“ Manches erzählt sie heller, als die Quellen es tragen; der Faktencheck sagt, wo.
 
-Quelle: [Verlorenes Wissen: War das Mittelalter wirklich rückständig?](https://www.youtube.com/watch?v=LrIOfHssI_k), *Sternstunde Philosophie*, SRF Kultur, ausgestrahlt am 22. März 2026, moderiert von Wolfram Eilenberger, 59 Min.
+Quelle: [Verlorenes Wissen: War das Mittelalter wirklich rückständig?](https://www.youtube.com/watch?v=LrIOfHssI_k), *Sternstunde Philosophie*, SRF Kultur, ausgestrahlt am 22. März 2026, moderiert von [[DenkerVita/Wolfram Eilenberger|Wolfram Eilenberger]], 59 Min.
 
 > [!info] Wer spricht?
 > **Annette Kehnel** (*1963*) — Historikerin, seit 2005 Inhaberin des Lehrstuhls für Mittelalterliche Geschichte an der Universität Mannheim, von 2021 bis 2024 dort Prorektorin für Studium und Lehre.
@@ -305,7 +305,7 @@ Reckwitz zeigt, wie ungewöhnlich der Fortschrittsglaube historisch ist: Vormode
 
 ### → [[Denker/Wolfram Eilenberger — Die größte Lüge der Philosophie|Wolfram Eilenberger — Die größte Lüge der Philosophie]]
 
-Der Moderator dieses Gesprächs mit eigener These. Eilenberger möchte die europäische Mystik von Meister Eckhart und Tauler bis Simone Weil wieder aktivieren, eine Tradition, die die akademische Moderne ausgesperrt habe; Kehnel sucht im selben Jahrtausend das ausgesperrte Alltagswissen. Beide holen aus der Zeit vor der Moderne zurück, was diese vergessen wollte.
+Der Moderator dieses Gesprächs mit eigener These. Eilenberger möchte die mystische Tradition Europas wieder wecken, die die Philosophie des 20. Jahrhunderts abgeschnitten habe. Kehnel sucht im Mittelalter das vergessene Alltagswissen. Beide holen zurück, was die Moderne liegen ließ.
 
 ### → [[Zeitgeist/Ivan Krastev — Wie zukunftsfaehig ist Europa#Zeithorizonte der Mächtigen — Trump, Putin, Xi|Ivan Krastev — Wie zukunftsfähig ist Europa?]]
 

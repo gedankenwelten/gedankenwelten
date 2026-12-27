@@ -156,7 +156,7 @@ Im Gespräch zieht er selbst heran (in der Reihenfolge, in der sie auftauchen):
 
 - [[Geistesblitz/Marquardt - Zeit als Schluessel zum guten Leben]] — das Gespräch mit Yves Bossart in der *Sternstunde Philosophie* (SRF, 17.05.2026)
 
-Als Stimme im Panorama: [[Panorama/Was ist Wohlstand]] (Genügsamkeit als gewonnene Zeit). Auf ihn verweisen außerdem die Notes zu [[Ernst Tugendhat — Unsere Angst vor dem Tod|Ernst Tugendhat]], [[Teresa Buecker — Zeit NEU DENKEN|Teresa Bücker]], [[Annette Kehnel — Vom Mittelalter für die Zukunft lernen|Annette Kehnel]], [[Matthieu Ricard — Glück, Mitgefühl und die Transformation des Geistes|Matthieu Ricard]], [[Erich Fromm — Haben oder Sein|Erich Fromm]] und [[Wolfram Eilenberger — Die größte Lüge der Philosophie|Wolfram Eilenberger]].
+Als Stimme im Panorama: [[Panorama/Was ist Wohlstand]] (Genügsamkeit als gewonnene Zeit). Auf ihn verweisen außerdem die Notes zu [[Ernst Tugendhat — Unsere Angst vor dem Tod|Ernst Tugendhat]], [[Teresa Buecker — Zeit NEU DENKEN|Teresa Bücker]], [[Annette Kehnel — Vom Mittelalter für die Zukunft lernen|Annette Kehnel]], [[Matthieu Ricard — Glück, Mitgefühl und die Transformation des Geistes|Matthieu Ricard]] und [[Erich Fromm — Haben oder Sein|Erich Fromm]].
 
 ---
 

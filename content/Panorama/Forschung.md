@@ -2,7 +2,7 @@
 title: "Forschung"
 date: 2026-09-28
 erstellt: 2026-09-28
-aktualisiert: 2026-12-26
+aktualisiert: 2026-12-27
 description: "Wofür ist das Labor verantwortlich, wer bezahlt es, wie weit darf man ihm glauben, und was ändert die Maschine daran? Fünf offene Fragen an die Forschung und die Stimmen, die sich an ihnen reiben."
 panorama-art: wachsend
 tags:
@@ -215,7 +215,7 @@ Neu ist seit dem Sommer 2026 ein Beweis, den nur noch Maschinen lesen. Ein Proto
 - **[[Gert Scobel — Die Geister in der Maschine#Wer exorziert die Exorzisten?|Gert Scobel]]:** KI rechnet mit Wahrscheinlichkeiten statt mit Wahrheiten; die Prüfung muss beim Menschen bleiben.
 - **[[Markus Gabriel — KI als Resonanzfeld und Mu (scobel)#MuZero — Technisches Mu als Realisierung von Kreativität|Markus Gabriel]]:** *„KI ist Kreativität“* — die Frage, ob Maschinen Neues schaffen können, ist für ihn erledigt.
 - **[[KI-Agenten — Vom Dorf zur Zivilisation#Glaubwürdiger als Menschen?|Joon Sung Park]]:** Simulierte KI-Agenten wirken glaubwürdiger als menschliche Antworten und werden so zum Werkzeug der Sozialforschung; ob der Eindruck stimmt, bleibt offen.
-- **[[Wolfram Eilenberger — Die größte Lüge der Philosophie#KI als unerwartete Befreiung|Wolfram Eilenberger]]:** Wenn KI Fachartikel in dreißig Sekunden schreibt, bricht das akademische Prüfsystem zusammen, und darin liegt eine Chance.
+- **[[Wolfram Eilenberger — Die größte Lüge der Philosophie#Wenn die Prüfungen wertlos werden|Wolfram Eilenberger]]:** Wenn ein Programm Fachartikel *„innerhalb von einer halben Sekunde“* ausspuckt, bricht das Prüfwesen der Universitäten zusammen, und für die Philosophie liegt darin eine Chance.
 - **[[Geistesblitz/Jacob Beautemps — Made in Germany Awards 2026 KI#Das Aber des Labors Riesen und der erste Beweis|Alexander Hammer]]** (Dunia, bei Breaking Lab): Mit dem Computer allein gelingt es nicht, ein Material muss in der Wirklichkeit geprüft werden; das autonome Labor IRIS soll die Brücke sein, der Beweis, ein erstes Material in der Industrie, steht noch aus.
 
 <details><summary>Weitere Stimmen (6)</summary>
@@ -242,6 +242,8 @@ Die Gegenrechnung ist ebenso solide. Die wirkungsstärksten unter 17,9 Millionen
 
 Dass der Teamgedanke trägt, aber nicht in jeder Größe, zeigt ein dritter Befund. Aufsätze und Patente sind über Jahrzehnte immer seltener umwälzend geworden, sie bauen das Bestehende öfter aus, als dass sie es ablösen ([Park, Leahey & Funk 2023](https://doi.org/10.1038/s41586-022-05543-x), *Nature*), und Umbrüche kommen eher aus kleinen Teams, große bauen eher aus ([Wu, Wang & Evans 2019](https://doi.org/10.1038/s41586-019-0941-9), *Nature*). Auch zwischen Ländern scheint die Mischung zu zählen: Stark in Branchen mit radikaler Innovation wurden die, die koordinierte und liberale Züge verbinden ([Witt & Jackson 2016](https://doi.org/10.1057/s41267-016-0001-8), 22 Länder). Ausgeführt in der [[Markus Gabriel — KI als Resonanzfeld und Mu (scobel)#Deep Innovation Tiefe aus der Mischung|Nachbesprechung zu Gabriel]].
 
+Wie dick die Mauern sind, hängt vom Gebiet ab, auch innerhalb eines Fachs. In der Philosophie kamen bei Sprache, Erkenntnis, Geist und Metaphysik über 90 Prozent der Zitate aus dem eigenen Fach, in der Wissenschaftsphilosophie weniger als 40 ([Chi & Conix 2022](https://doi.org/10.1007/s11192-022-04276-y), 2.369 Aufsätze). Über die Qualität der Arbeiten sagt das nichts. Ausgeführt in der [[Wolfram Eilenberger — Die größte Lüge der Philosophie#Dreht sich das Fach um sich selbst?|Nachbesprechung zu Eilenberger]].
+
 Dass das Genie ein Team ist, wusste schon die Wissenschaftssoziologie der 1960er. Merton zählte mit Elinor Barber 264 Entdeckungen, die unabhängig voneinander mehrfach gemacht wurden, ein Fünftel davon innerhalb eines Jahres, und sah zwischen Milieu und Genie „keinen notwendigen Gegensatz“: Der Geniale sei das funktionale Gegenstück einer ganzen Reihe anderer Forscher ([Merton 1961, *Proceedings of the American Philosophical Society*](https://www.jstor.org/stable/985546), historische Zählung). Wie es ausgeht, wenn einer forscht und nichts veröffentlicht, zeigt Leonardo da Vinci. Die Wirbel, die eine Herzklappe schließen, beschrieb er im Heft; im Modell nachgewiesen wurden sie 1969 ([Bellhouse & Talbot 1969](https://doi.org/10.1017/s0022112069001406)). Solange die Blätter nicht gedruckt waren, also bis kurz vor 1900 und zum Teil länger, konnte seine Einsicht kaum jemandem nützen, und kaum jemand konnte ihr widersprechen, siehe die [[Leonardo da Vinci — Schueler der Erfahrung#Was nützt eine Entdeckung, von der niemand erfährt?|Nachbesprechung zu Leonardo]].
 
 **Die Stimmen**
@@ -252,6 +254,8 @@ Dass das Genie ein Team ist, wusste schon die Wissenschaftssoziologie der 1960er
 - **[[Markus Gabriel — KI als Resonanzfeld und Mu (scobel)#Deep Innovation — Das Konzept|Markus Gabriel]]:** Deep Innovation, interdisziplinär, transsektoral, transkulturell — Philosophie mitten in der Technik.
 - **[[Maja Goepel und Achim Truger — Wachstum NEU DENKEN#Drei Stellschrauben|Achim Truger]]:** Kommissionen interdisziplinär besetzen, sonst sitzen „lauter Leute aus derselben Box“.
 - **[[Walther Ziegler — Smith in 60 Minuten#Die drei Aufgaben des Staates|Adam Smith]]:** Schon der Vater der Arbeitsteilung fürchtete die „Verdummung“ durch Spezialisierung und forderte Bildung für alle.
+- **[[Wolfram Eilenberger — Die größte Lüge der Philosophie#Mündigkeit ohne Person|Wolfram Eilenberger]]:** Sein eigenes Fach habe sich in *„Seitenfragen, die niemanden interessieren“* verlaufen. Es habe seine Karrierewege in vierzig Jahren den anderen Wissenschaften angeglichen, und genutzt habe das einer einzigen Strömung.
+- **[[Wolfram Eilenberger — Die größte Lüge der Philosophie#Was die Angegriffenen antworten|Hans Rott]]** (in der Nachbesprechung zu Eilenberger): Beim Auto und bei den Zähnen ist man froh über Fachleute, warum nicht in der Philosophie? Er steht der angegriffenen Gesellschaft für Analytische Philosophie mit vor.
 - **[[Konstantin Flemig — Reaktion auf Precht, Russland und die Grenzen der Expertise#Das eigentliche Thema die Grenzen der Expertise|Konstantin Flemig]]:** Die Gegenstimme: Wer in einem Fach glänzt, ist in einem anderen Laie, und Grenzgang ohne Fachwissen wird zur Anmaßung.
 
 > [!question] Die Reibung
@@ -263,6 +267,7 @@ Dass das Genie ein Team ist, wusste schon die Wissenschaftssoziologie der 1960er
 
 | Datum | Note | Vertieft |
 |---|---|---|
+| 27.12.2026 | [[Wolfram Eilenberger — Die größte Lüge der Philosophie#Dreht sich das Fach um sich selbst?\|Wolfram Eilenberger — Die größte Lüge der Philosophie]] | Braucht Wissen Grenzgänger? Wie abgeschieden die Philosophie zitiert (Chi & Conix 2022) · neu Wolfram Eilenberger und Hans Rott als Stimmen |
 | 26.12.2026 | [[Leonardo da Vinci — Schueler der Erfahrung#Was nützt eine Entdeckung, von der niemand erfährt?\|Leonardo da Vinci — Schüler der Erfahrung]] | Braucht Wissen Grenzgänger? Was aus Wissen wird, das im Heft bleibt: Faksimiles erst ab 1898, Vesalius 1543, Bellhouse & Talbot 1969, Merton 1961 |
 | 26.12.2026 | [[Zeitgeist/ARTE — Chronisch krank, chronisch ignoriert#Warum manche Krankheiten so wenig Geld bekommen\|ARTE — Chronisch krank, chronisch ignoriert]] | Wer bezahlt die Forschung? Geld und Krankheitslast (Gillum u. a. 2011, Mirin u. a. 2020, Mirin 2021), Patientengruppen als Treiber (Best 2012) · neu Afschin Gandjour als Stimme |
 | 26.12.2026 | [[Zeitgeist/Leopoldina — Was nach der Infektion bleibt#Was das Magengeschwür lehrt, und was nicht\|Leopoldina — Was nach der Infektion bleibt]] | Wie viel darf man der Wissenschaft glauben? Wenn ein ganzes Fach irrt: das Magengeschwür (Nobelpreis 2005, Levenstein 2015) und das Gegenstück XMRV (Alter 2012) · neu Norbert Suttorp als Stimme |

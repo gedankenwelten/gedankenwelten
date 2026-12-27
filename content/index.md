@@ -22,11 +22,39 @@ Die Gedankenwelten (luc)
 
 *Alles fließt — auch eine Gedankenwelt. Hier sammelt sich, was zuletzt entstanden ist.*
 
+### Denker
+
+> **27.12.** — [[Denker/Wolfram Eilenberger — Die größte Lüge der Philosophie|Wolfram Eilenberger — Die größte Lüge der Philosophie]]
+>
+> Philosophie beginnt, wo einem die Worte für die eigene Lage fehlen. Wolfram Eilenberger wirft seinem Fach vor, das vergessen zu haben, und bekommt Widerspruch.
+
+> **26.12.** — [[Denker/Slavoj Zizek — Was der KI zum Subjekt fehlt|Slavoj Žižek — Was der KI zum Subjekt fehlt]]
+>
+> Viele trösten sich damit, dass der KI die Gefühle fehlen. Slavoj Žižek hält das für den falschen Trost: Ihr fehle ein Riss, die Frage, was der andere von ihr will.
+
+> **26.12.** — [[Denker/Bernhard Schlink und Michel Friedman — Schuld|Bernhard Schlink und Michel Friedman — Schuld]]
+>
+> Wer einen Schuldigen weiter liebt, verstrickt sich in dessen Schuld, sagt Bernhard Schlink über seine Generation. Michel Friedman fragt nach einer anderen Schuld: der des Nichtstuns in den Jahrzehnten danach.
+
+> **26.12.** — [[Denker/Leonardo da Vinci — Schueler der Erfahrung|Leonardo da Vinci — Schüler der Erfahrung]]
+>
+> Ein alter Mann stirbt so sanft, dass Leonardo wissen will, warum. Er fragt keinen Gelehrten, er sieht nach. Was lernt, wer die Sache selbst befragt, und was geht dabei verloren?
+
+> **25.12.** — [[Denker/Rutger Bregman — Ist der Mensch wirklich gut|Rutger Bregman — Ist der Mensch wirklich gut?]]
+>
+> Überlebt hat, wer Freunde hatte, sagt der Historiker Rutger Bregman. Und was wir einander zutrauen, das werden wir. Stimmt das, und reicht es für die Welt, wie sie ist?
+
+> → *32 weitere in* [[Denker]]
+
 ### Panorama
 
 > **27.12.** — [[Panorama/Wer macht die Meinung|Wer macht die Meinung?]]
 >
 > Lenkt jemand die öffentliche Meinung, oder lenkt die Routine? Sechs offene Fragen zu Redaktionen, Besitzern, Plattformen, Staaten und Unterhaltung, und dazu, wann Misstrauen gegen Medien wach hält und wann es blind macht.
+
+> **27.12.** — [[Panorama/Forschung|Forschung]]
+>
+> Wofür ist das Labor verantwortlich, wer bezahlt es, wie weit darf man ihm glauben, und was ändert die Maschine daran? Fünf offene Fragen an die Forschung und die Stimmen, die sich an ihnen reiben.
 
 > **26.12.** — [[Panorama/Wirkt Protest|Wirkt Protest?]]
 >
@@ -39,10 +67,6 @@ Die Gedankenwelten (luc)
 > **26.12.** — [[Panorama/Was darf man in Deutschland sagen und zeigen|Was darf man in Deutschland sagen und zeigen?]]
 >
 > Fast die Hälfte der Deutschen redet lieber vorsichtig, dabei erlaubt das Recht mehr, als viele denken. Fünf offene Fragen zu Strafe, Schweigen, Absagen, Fördergeld und Kunst.
-
-> **26.12.** — [[Panorama/Was macht die KI aus unserem Denken|Was macht die KI aus unserem Denken?]]
->
-> Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben.
 
 > → *32 weitere in* [[Panorama]]
 
@@ -69,30 +93,6 @@ Die Gedankenwelten (luc)
 > Wer rechte Gewalt erlebt, wartet oft Jahre auf ein Urteil. Heike Kleffner erzählt von einem Jungen, einem zerschlagenen Bierglas und Menschen, die beim Warten dableiben.
 
 > → *80 weitere in* [[Zeitgeist]]
-
-### Denker
-
-> **26.12.** — [[Denker/Slavoj Zizek — Was der KI zum Subjekt fehlt|Slavoj Žižek — Was der KI zum Subjekt fehlt]]
->
-> Viele trösten sich damit, dass der KI die Gefühle fehlen. Slavoj Žižek hält das für den falschen Trost: Ihr fehle ein Riss, die Frage, was der andere von ihr will.
-
-> **26.12.** — [[Denker/Bernhard Schlink und Michel Friedman — Schuld|Bernhard Schlink und Michel Friedman — Schuld]]
->
-> Wer einen Schuldigen weiter liebt, verstrickt sich in dessen Schuld, sagt Bernhard Schlink über seine Generation. Michel Friedman fragt nach einer anderen Schuld: der des Nichtstuns in den Jahrzehnten danach.
-
-> **26.12.** — [[Denker/Leonardo da Vinci — Schueler der Erfahrung|Leonardo da Vinci — Schüler der Erfahrung]]
->
-> Ein alter Mann stirbt so sanft, dass Leonardo wissen will, warum. Er fragt keinen Gelehrten, er sieht nach. Was lernt, wer die Sache selbst befragt, und was geht dabei verloren?
-
-> **25.12.** — [[Denker/Rutger Bregman — Ist der Mensch wirklich gut|Rutger Bregman — Ist der Mensch wirklich gut?]]
->
-> Überlebt hat, wer Freunde hatte, sagt der Historiker Rutger Bregman. Und was wir einander zutrauen, das werden wir. Stimmt das, und reicht es für die Welt, wie sie ist?
-
-> **25.12.** — [[Denker/Anwar Shaikh — Die Wirtschaft, die es nicht gibt|Anwar Shaikh — Die Wirtschaft, die es nicht gibt]]
->
-> Wer eine Phantasie nachbessert, hat danach eine bessere Phantasie. Der Ökonom Anwar Shaikh fing darum bei dem an, was Firmen wirklich tun: Sie führen Krieg.
-
-> → *31 weitere in* [[Denker]]
 
 ### Geistesblitz
 

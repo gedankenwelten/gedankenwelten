@@ -322,7 +322,7 @@ Hier reibt es sich. Der Meditationslehrer Adriaan van Wagensveld fragt: Wenn du 
 
 ### → [[Denker/Wolfram Eilenberger — Die größte Lüge der Philosophie]]
 
-Der Philosoph Wolfram Eilenberger wirft dem akademischen Betrieb vor, über Karrieren und Artikel die Geistesgegenwart verloren zu haben, um die es der Philosophie ging. Shi Heng Yi sagt Ähnliches über Tempel: Man zündet das Räucherstäbchen an, und keiner fragt mehr, was es mit dem zu tun hat, was der Buddha erkannte. Beide halten die Frage für wichtiger als die Einrichtung, die sie bewahren soll.
+Der Philosoph [[DenkerVita/Wolfram Eilenberger|Wolfram Eilenberger]] wirft dem akademischen Betrieb vor, über Karrieren und Artikel die Geistesgegenwart verloren zu haben, um die es der Philosophie ging. Shi Heng Yi sagt Ähnliches über Tempel: Man zündet das Räucherstäbchen an, und keiner fragt mehr, was es mit dem zu tun hat, was der Buddha erkannte. Beide halten die Frage für wichtiger als die Einrichtung, die sie bewahren soll.
 
 ---
 

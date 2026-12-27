@@ -44,7 +44,7 @@ Quelle: [Ist die Rache der Ursprung der Moral? | Sternstunde Philosophie | SRF K
 > Wichtigstes Werk: *Rache. Über einen blinden Fleck der Moderne* (2021)
 > Kernkonzepte: Rache als reaktive Ursprungserfahrung der Moral · Kritik am Fantasma der „blinden" Rache · Spannungsfeld Rache–Recht–Vergebung
 >
-> Im Gespräch mit **Wolfram Eilenberger**.
+> Im Gespräch mit **[[DenkerVita/Wolfram Eilenberger|Wolfram Eilenberger]]**.
 >
 > → [[DenkerVita/Fabian Bernhardt|DenkerVita]]
 

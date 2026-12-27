@@ -1137,7 +1137,7 @@ Humboldt aktualisiert diesen Index automatisch nach jeder Tiefenanalyse.
 **Status:** ✓ Vollanalyse → [[DenkerVita/Wolfgang M. Schmitt]]
 
 ## Wolfram Eilenberger
-**Status:** Stub
+**Status:** ✓ Vollanalyse → [[DenkerVita/Wolfram Eilenberger]]
 
 ## Wolfram Schultz
 **Status:** ✓ Vollanalyse → [[DenkerVita/Wolfram Schultz]]

@@ -296,7 +296,7 @@ Gabriels „KI als Resonanzfeld" widerspricht Rosas Resonanztheorie produktiv: R
 
 ### → [[Wolfram Eilenberger — Die größte Lüge der Philosophie]]
 
-Eilenbergers „Mystik als Sandfluss" und Gabriels Mu-Konzept zielen auf dieselbe Schicht unterhalb des begrifflichen Dualismus. Eilenberger beschreibt es als abgekapptes Erbe der westlichen Philosophie, Gabriel als lebendige Ressource der Kyoto-Schule. Beide im Gespräch mit scobel, beide zur Frage: Was kann Philosophie leisten, was KI nicht kann?
+Vier Wochen vor diesem Gespräch erschien bei Scobel das mit Eilenberger. Auch er sucht eine Wachheit jenseits der Begriffe, aber in Europa, in der vergessenen Mystik, die er einen Sandfluss unter der Wüste nennt. Dass er damit etwas Ähnliches meint wie Gabriel mit dem Mu, ist unser Vergleich.
 
 ### → [[David Chalmers — Das Hard Problem des Bewusstseins]]
 

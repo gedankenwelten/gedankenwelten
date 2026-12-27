@@ -53,7 +53,7 @@ Dazu als Mitherausgeberin *Judith Butler: Krieg und Affekt* (Diaphanes 2009, mit
 - [Extremismus auf dem Vormarsch – Droht ein neuer Faschismus?](https://www.youtube.com/watch?v=jlbO-ckfIew) — SRF Sternstunde Philosophie mit Damir Skenderovic, 2026 → [[Zeitgeist/Sternstunde Philosophie — Droht ein neuer Faschismus|Note]]
 - [Wir müssen mehr arbeiten – stimmt das wirklich?](https://www.youtube.com/watch?v=PCPoI5vGb6s) — 3sat NANO Talk, Mai 2026 (in der Note unter dem früheren Titel „Arbeiten wir zu wenig – oder völlig falsch?“) → [[Zeitgeist/NANO Talk — Arbeiten wir zu wenig oder voellig falsch|Note]]
 - [Vertrauen – utopisch? Michel Friedman, Eva Redecker, Maja Göpel, Jagoda Marinić](https://www.youtube.com/watch?v=iMTJSv2D9gA) — Utopie-Konferenz der Leuphana Universität Lüneburg, 2024 → [[Zeitgeist/Maja Goepel und Jagoda Marinic — Vertrauen, utopisch|Note]]
-- [Eva von Redecker über Hannah Arendt: Wir müssen lernen zu streiten](https://www.youtube.com/watch?v=fkf1G46lZHQ) — SRF Sternstunde Philosophie mit Wolfram Eilenberger, 2018
+- [Eva von Redecker über Hannah Arendt: Wir müssen lernen zu streiten](https://www.youtube.com/watch?v=fkf1G46lZHQ) — SRF Sternstunde Philosophie mit [[DenkerVita/Wolfram Eilenberger|Wolfram Eilenberger]], 2018
 - [Philosophin Eva von Redecker über Revolution – Jung & Naiv, Folge 479](https://www.youtube.com/watch?v=MK90tOjI54U) — zu *Revolution für das Leben*, 2020
 - [Philosophin Eva von Redecker über Freiheit heute und in Zukunft – Jung & Naiv, Folge 649](https://www.youtube.com/watch?v=FkP--CozIkw) — zu *Bleibefreiheit*, 2023
 - [Über Phantomeigentum und öffentlichen Luxus](https://www.youtube.com/watch?v=DkAQbNeVcOA) — Vortrag auf der see-Conference 2026 (47 min)

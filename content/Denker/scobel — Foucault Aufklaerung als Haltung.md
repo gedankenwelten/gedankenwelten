@@ -210,3 +210,6 @@ Aufklärung als Haltung statt als Epoche — Tekkal macht dieselbe Bewegung mit 
 
 Neiman zählt Foucault zu den drei Vätern einer Ideologie, die Moral für naiv hält, und räumt selbst ein, ihn zu vereinfachen. Diese Note zeigt den späten Foucault als Erben Kants. Dann ginge der Streit um seine Rezeption, nicht um ihn.
 
+### → [[Wolfram Eilenberger — Die größte Lüge der Philosophie#Drei Angebote und ein viertes|Wolfram Eilenberger — Die größte Lüge der Philosophie]]
+
+Eilenberger macht aus Foucaults Unterscheidung einen Vorwurf: An den Universitäten habe die Analytik der Wahrheit die Frage nach der eigenen Gegenwart fast ganz verdrängt. Zwei Philosophen aus dem angegriffenen Lager widersprechen ihm.

@@ -53,7 +53,7 @@ Ihre Antrittsvorlesung „Denken in Beziehungen: Relationale Ontologien und Epis
 - [Anders Denken. Über Philosophie in Afrika](https://www.youtube.com/watch?v=ZfvNYPdavP0) — Gespräch auf der Phil Cologne, 07.06.2023 (YouTube, Kanal Identity Foundation)
 - [Philosophy in Africa: An Interview with Dr. Anke Graneß](https://www.youtube.com/watch?v=SDgrRzGq74A) — IPM Monthly, Interview mit Alexander Lamprakis, Juli 2023, englisch (YouTube)
 - [Philosophin Anke Graneß über Interkulturelle Philosophie und Philosophien in Afrika](https://www.youtube.com/watch?v=M0Cdh_NmUH8) — Narabo-Podcast, Folge 26 (YouTube)
-- [Globalgeschichte der Ideen: Philosophie in Afrika](https://www.deutschlandfunkkultur.de/globalgeschichte-der-ideen-philosophie-in-afrika-dlf-kultur-d073a290-100.html) — Deutschlandfunk Kultur, Gespräch mit Wolfram Eilenberger, 28.05.2023 (Audio)
+- [Globalgeschichte der Ideen: Philosophie in Afrika](https://www.deutschlandfunkkultur.de/globalgeschichte-der-ideen-philosophie-in-afrika-dlf-kultur-d073a290-100.html) — Deutschlandfunk Kultur, Gespräch mit [[DenkerVita/Wolfram Eilenberger|Wolfram Eilenberger]], 28.05.2023 (Audio)
 - [Dekolonialisierung des Denkens](https://www.derstandard.de/story/2000144860814/dekolonialisierung-des-denkens) — Interview mit Ruth Renée Reif, *Der Standard*, 25.03.2023 (Text)
 
 ## Kernthesen

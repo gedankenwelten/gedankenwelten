@@ -63,7 +63,7 @@ tags: [denker-vita, philosophie, ethik, kybernetik, ki, technologie, überwachun
 - [„Moon first!“ – Weltraumkolonisierung und Technofaschismus](https://www.youtube.com/watch?v=TvD3F33Yor4) — Domberg-Akademie, mit Felix Maschewski, aufgenommen am 08.07.2026
 - [Modellkollaps: Wenn KI-Systeme sich selbst zerstören](https://www.youtube.com/watch?v=eSts1PruBIg) — NANO Talk (3sat) auf der phil.cologne, Juni 2026, 59 Minuten, mit Andreas Butz und Martin Andree → [[Geistesblitz/NANO Talk — Wenn die KI bei sich selbst lernt|Note]]
 - [Tech Bro Topia (1/6): Die Stimmung kippt](https://www.youtube.com/watch?v=ZqfxF8arrBk) — Deutschlandfunk-Podcast, Oktober 2026, sie als Gesprächspartnerin
-- [Schöner leben im Metaverse? Der philosophische Stammtisch | Sternstunde Philosophie](https://www.youtube.com/watch?v=mdL28hhFK-g) — SRF, 2022, mit Barbara Bleisch, Wolfram Eilenberger und Dominik Erhard
+- [Schöner leben im Metaverse? Der philosophische Stammtisch | Sternstunde Philosophie](https://www.youtube.com/watch?v=mdL28hhFK-g) — SRF, 2022, mit Barbara Bleisch, [[DenkerVita/Wolfram Eilenberger|Wolfram Eilenberger]] und Dominik Erhard
 
 ## Kernthesen
 

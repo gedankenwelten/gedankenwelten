@@ -210,7 +210,7 @@ Vipassana ist die *praktische* Antwort auf Chalmers' theoretisches Problem: Stat
 
 ### → [[Wolfram Eilenberger — Die größte Lüge der Philosophie]]
 
-Eilenberger kritisiert die akademische Philosophie dafür, Geistesgegenwart durch Theorieproduktion ersetzt zu haben. Chalmers' Ansatz ist einerseits genau das — Theorie auf höchstem Niveau. Andererseits zielt er auf etwas, das die akademische Philosophie jahrzehntelang ignoriert hat: die irreduzible Realität des subjektiven Erlebens. Die Spannung zwischen Eilenbergers Praxis-Forderung und Chalmers' Theorie-Ambition ist produktiv.
+Eilenberger wirft der analytischen Philosophie vor, sich in Seitenfragen zu verlieren, die niemanden interessieren. Chalmers ist, so unsere Lesart, das Gegenbeispiel aus ihren eigenen Reihen: Seine Frage, warum es sich nach etwas anfühlt, ein Bewusstsein zu haben, wird weit über das Fach hinaus gestellt.
 
 ### → [[Geistesblitz/Gert Scobel — Meditation kann gefaehrlich sein]]
 

@@ -229,7 +229,7 @@ Beide Notes bringen das Ich aus seiner Mitte, auf entgegengesetzten Wegen. Bei T
 
 ### → [[Wolfram Eilenberger — Die größte Lüge der Philosophie]]
 
-Eilenberger beklagt, die analytische Philosophie habe den „Sandfluss der Mystik" abgeschnitten. Tugendhat ist das Gegenbeispiel: Der Mann, der die sprachanalytische Philosophie nach Deutschland zurückholte, kommt im Spätwerk bei *Egozentrizität und Mystik* an — mit den Mitteln der Grammatik, nicht gegen sie.
+Eilenberger beklagt, die Philosophie der letzten achtzig Jahre habe sich von der Mystik abgeschnitten, die er mit einem Sandfluss vergleicht. Tugendhat ist, so unsere Lesart, das Gegenbeispiel: Der Mann, der die sprachanalytische Philosophie nach Deutschland zurückholte, kommt im Spätwerk bei *Egozentrizität und Mystik* an — mit den Mitteln der Grammatik, nicht gegen sie.
 
 ### → [[Marquardt - Zeit als Schluessel zum guten Leben]]
 

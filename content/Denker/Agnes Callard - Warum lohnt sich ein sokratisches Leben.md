@@ -236,7 +236,7 @@ Einen Monat nach diesem Gespräch nimmt Bleisch Callards Gedanken vom Denken zu 
 
 ### → [[Wolfram Eilenberger — Die größte Lüge der Philosophie]]
 
-Zwei Diagnosen der Philosophie als *öffentlicher, gelebter* Praxis — beide Male aus der Sternstunde-/scobel-Welt heraus, beide gegen den Schulbetrieb. Eilenberger besteht darauf, dass Philosophie diagnostisch bleibt und keine Lösungen verkauft; Callard sagt aus demselben Grund, sie könne keine Missionarin sein — wer kein Wissen beansprucht, kann keines verkünden. Und wo Eilenberger die „Mystik als Sandfluss" als das abgekappte, nicht-begriffliche Erbe der Philosophie rehabilitiert, billigt Callard dem Zen-Mönch ausdrücklich zu, dass er vielleicht schon weiß, wie er leben soll: beide markieren die Grenze, an der das Medium des Arguments endet.
+Beide holen die Philosophie aus dem Schulbetrieb ins eigene Leben zurück und verkaufen keine Lösungen. Beim Wie gehen sie auseinander. Für Eilenberger ist der Weg zur Weisheit einer, den jeder selbst gehen muss, und am Ende verweist er auf eine Wachheit, die ohne Worte auskommt. Callard sagt, gerade zum Prüfen der eigenen Sicht brauche man andere Menschen. Ob der Mönch in seiner Zelle weiß, wie man lebt, könne sie nicht sehen.
 
 ### → [[Hannah Arendt — Denken ohne Geländer]]
 

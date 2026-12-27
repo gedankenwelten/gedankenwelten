@@ -310,10 +310,6 @@ Die Frage „Wer möchte ich gewesen sein?" und der Augustinus'sche Zeitbegriff 
 
 Marquardt hält es mit der pascalschen Wette, ohne zu wissen, ob es ein Leben nach dem Tod gibt; das nehme „ein bisschen Druck raus". Pascals *divertissement*, die Zerstreuung als Flucht vor der eigenen Lage, liegt nahe an dem, was Marquardt über das ständige Beschäftigtsein sagt, auch wenn er Pascal dafür nicht nennt.
 
-### → [[Denker/Wolfram Eilenberger — Die größte Lüge der Philosophie]]
-
-Eilenbergers „Geistesgegenwart" (Ontologie der Gegenwart — das Vermögen zu sagen, *was jetzt ist*) ist der erkenntnistheoretische Rahmen für das, was Marquardt phänomenologisch als „erfüllte Momente" beschreibt. Marquardt zeigt, wie man dorthin kommt (Rituale, Genügsamkeit, Sich-anrufen-lassen); Eilenberger benennt, was man dort tut (Diagnostizieren der eigenen Gegenwart ohne Flucht in Systeme). Beide gegen den Zeitfetisch der Moderne, aus verschiedenen Himmelsrichtungen.
-
 ### → [[Zeitgeist/Teresa Buecker — Zeit NEU DENKEN]]
 
 Bücker und Marquardt stellen dieselbe Grundfrage mit verschiedenem Gewicht: Marquardt fragt vor allem, *wie* man Zeit erfüllt erlebt, auch wenn er die Debatte um kürzere Arbeitszeit ausdrücklich verteidigt; Bücker fragt, *wer* überhaupt das Recht auf Zeit hat. Marquardts Kloster-Genügsamkeit setzt Wahlfreiheit voraus; Bückers Zeitpolitik macht sichtbar, dass diese Wahlfreiheit ungleich verteilt ist. Marquardt kennt die Grenze selbst (mit Kind und Wohneigentum reichte das halbe Gehalt für zwei nicht), Bücker macht daraus eine politische Frage.

@@ -394,7 +394,7 @@ Der chinesische Philosoph Zhao Tingyang hält Kants kategorischen Imperativ nich
 Fromm nennt Kants *sapere aude* im Gespräch selbst. Auf den Einwand, der Durchschnittsbürger sei dafür nicht klug genug, antwortet er: *„Wir werden dressiert zum Nichtdenken.“*
 
 ### → [[Wolfram Eilenberger — Die größte Lüge der Philosophie]]
-Der Philosoph Wolfram Eilenberger beruft sich auf den Aufsatz und will den Satz von der Unmündigkeit für das Jahr 2026 neu bestimmen. Unmündig ist für ihn, wer keine Worte für die eigene Lage findet.
+Der Philosoph [[DenkerVita/Wolfram Eilenberger|Wolfram Eilenberger]] beruft sich auf den Aufsatz und will den Satz von der Unmündigkeit für das Jahr 2026 neu bestimmen. Unmündig ist für ihn, wer keine Worte für die eigene Lage findet.
 
 ### → [[Sibylle Anderl — Bequeme neue Welt#Keine Faulheit, eine Selbstvergessenheit|Sibylle Anderl — Bequeme neue Welt]]
 „Es ist so bequem, unmündig zu sein“, gut 240 Jahre später: Die Smartwatch ist der Arzt, der für einen die Diät beurteilt. Die Ursache sieht Anderl eher in einer Selbstvergessenheit als in der Faulheit.

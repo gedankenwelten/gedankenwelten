@@ -193,6 +193,10 @@ Grundlagenthese zum moralischen Universalismus, die hier auf KI angewendet wird:
 
 Der Anthropic-Pentagon-Konflikt, den Gabriel hier als Beispiel für richtige KI-Ethik diskutiert, wird bei Tooze geopolitisch und machtpolitisch eingeordnet
 
+### → [[Wolfram Eilenberger — Die größte Lüge der Philosophie]]
+
+Vier Wochen nach diesem Gespräch saß Eilenberger bei Scobel, und Scobel erzählte ihm davon, wahrscheinlich von diesem: In Japan sei die analytische Philosophie nie so stark geworden, auch wegen der Sprache. Eilenberger sucht die Wachheit, die ohne Worte auskommt, in der europäischen Mystik.
+
 ### → [[Anna-Verena Nosthoff — Kybernetik und die Macht der Tech-Eliten (scobel)]]
 
 Nosthoffs Analyse der Tech-Konzerne als Machtapparate bildet die Gegenfolie zu Gabriels optimistischerem Bild von KI als Ko-Evolutionspartner. Beide bei scobel, beide zur Frage: Wer kontrolliert die Technik?

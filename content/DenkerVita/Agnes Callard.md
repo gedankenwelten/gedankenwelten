@@ -62,7 +62,7 @@ Callard ist keine politische Denkerin im Parteisinn — sie versteht sich als *p
 
 - **[[Denker/Hannah Arendt — Denken ohne Geländer|Hannah Arendt]]** — Callards dialogisches Denken ist Arendts Pluralität als Erkenntnistheorie: Das geteilte, ungesicherte Urteil ist kein Mangel, sondern die einzige Form, in der Denken stattfindet.
 - **[[Denker/Edgar Morin — Das komplexe Denken|Edgar Morin]]** — Beide halten Widersprüche zusammen, statt sie aufzulösen: Morins *dialogique* in einem Denker, Callards James/Clifford-Arbeitsteilung verteilt auf zwei Personen.
-- **[[Denker/Wolfram Eilenberger — Die größte Lüge der Philosophie|Wolfram Eilenberger]]** — Philosophie als öffentliche, gelebte Praxis gegen den Schulbetrieb; beide markieren die Grenze, an der das Medium des Arguments endet.
+- **[[DenkerVita/Wolfram Eilenberger|Wolfram Eilenberger]]** — holt wie sie die Philosophie aus dem Schulbetrieb ins Leben, sucht die Weisheit aber auf einem Weg, den jeder selbst geht; Callard braucht dafür ein Gegenüber (→ [[Denker/Wolfram Eilenberger — Die größte Lüge der Philosophie|Note]]).
 - **[[Denker/S.N. Goenka — Vipassana|S.N. Goenka]]** — das geprüfte Leben im anderen Medium: wortlose Beobachtung statt Begriff und Dialog. Callard billigt dem Kontemplativen ausdrücklich zu, dass er wissen könnte, wie er leben soll.
 - **[[Denker/Matthieu Ricard — Glück, Mitgefühl und die Transformation des Geistes|Matthieu Ricard]]** — prüfte seine Lehrer an ihrem Leben, nicht an ihren Worten; offener Streitpunkt bleibt, ob das Meister-Schüler-Verhältnis das prüfende Gegenüber ist, das Callard fordert.
 - **Platon & Sokrates** ([[Denker/Walther Ziegler — Platon in 60 Minuten|Walther Ziegler — Platon in 60 Minuten]]) — die Werkquelle: Anamnesis, Hebammenkunst, Symposion.

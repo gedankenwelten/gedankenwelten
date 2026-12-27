@@ -49,7 +49,7 @@ Nach dem Studium wirkte er als Kolumnist der *New York Times* und der *Financial
 
 ## Empfehlenswerte Videos & Vorträge
 
-- [Sternstunde Philosophie — Wie zukunftsfähig ist Europa?](https://www.youtube.com/watch?v=xHf0YIVfhKQ) (SRF, Mai 2026) — Am St. Gallen Symposium mit Wolfram Eilenberger; umfassendes Gespräch über Demokratie, Zeithorizonte, Orbán, Ost-West-Enttäuschung
+- [Sternstunde Philosophie — Wie zukunftsfähig ist Europa?](https://www.youtube.com/watch?v=xHf0YIVfhKQ) (SRF, Mai 2026) — Am St. Gallen Symposium mit [[DenkerVita/Wolfram Eilenberger|Wolfram Eilenberger]]; umfassendes Gespräch über Demokratie, Zeithorizonte, Orbán, Ost-West-Enttäuschung
 - [TED Talk — Can democracy exist without trust?](https://www.ted.com/speakers/ivan_krastev) — Kurzversion der Misstrauen-These
 
 ---

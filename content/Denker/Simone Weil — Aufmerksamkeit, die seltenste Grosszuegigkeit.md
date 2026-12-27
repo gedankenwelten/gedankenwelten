@@ -170,7 +170,7 @@ Das ist die wichtigste Klarstellung des Abends, und sie korrigiert eine verbreit
 
 ### Großzügig zu allen, nur nicht zu sich selbst
 
-[▶ 48:43](https://www.youtube.com/watch?v=dTb9OnPLyKg&t=2923) — Bleisch erzählt die Szene, die Simone de Beauvoir überliefert hat und die Wolfram Eilenberger in *Feuer der Freiheit* nacherzählt. Die beiden Frauen studieren gleichzeitig an der Sorbonne. Beauvoir erfährt, dass Weil über eine Hungersnot in China geweint hat, und versteht nicht, wie man über ein fernes Unglück weinen kann. [▶ 49:28](https://www.youtube.com/watch?v=dTb9OnPLyKg&t=2968) Weil fährt sie an, man sehe gut, dass sie nie Hunger gelitten habe. Warm werden die beiden nicht.
+[▶ 48:43](https://www.youtube.com/watch?v=dTb9OnPLyKg&t=2923) — Bleisch erzählt die Szene, die Simone de Beauvoir überliefert hat und die [[DenkerVita/Wolfram Eilenberger|Wolfram Eilenberger]] in *Feuer der Freiheit* nacherzählt. Die beiden Frauen studieren gleichzeitig an der Sorbonne. Beauvoir erfährt, dass Weil über eine Hungersnot in China geweint hat, und versteht nicht, wie man über ein fernes Unglück weinen kann. [▶ 49:28](https://www.youtube.com/watch?v=dTb9OnPLyKg&t=2968) Weil fährt sie an, man sehe gut, dass sie nie Hunger gelitten habe. Warm werden die beiden nicht.
 
 Bengert erzählt, wie weit Weil dieses Mitfühlen trieb. Sie dachte nicht nur über Hunger nach, sie hungerte. Schon als kleines Mädchen im Ersten Weltkrieg verzichtete sie auf Zucker und Schokolade, weil die Soldaten an der Front Hunger litten. Hunger, Schlafentzug, die Erschöpfung in der Fabrik, sie suchte die körperlichen Zustände, die sie verstehen wollte. Bengert betont, sie wolle Weil nicht pathologisieren, und benennt doch das schwierige Verhältnis zum Essen.
 
@@ -448,6 +448,10 @@ Weils *negative Anstrengung* hat, so unsere Brücke, ein chinesisches Gegenstüc
 ### → [[Zeitgeist/Lindemann, Fay, Scheibenbogen — Existieren oder leben#„Einsamer geht es nicht“|Existieren oder leben: Long Covid und ME/CFS]]
 
 Joë Bousquet, an den Weil ihren Satz schrieb, war gelähmt und verließ sein Schlafzimmer seit 1925 nicht mehr. In Frankfurt sprechen Angehörige über Menschen, die heute so leben, viele davon jung.
+
+### → [[Wolfram Eilenberger — Die größte Lüge der Philosophie#Ein Fluss unter dem Sand|Wolfram Eilenberger — Die größte Lüge der Philosophie]]
+
+Eilenberger, der Weils Leben in *Feuer der Freiheit* erzählt, nennt sie als Stimme einer Wachheit, die ohne Worte auskommt. Die Philosophie der letzten achtzig Jahre habe diese Tradition abgeschnitten.
 
 ---
 

@@ -212,7 +212,6 @@ Wer ihn liest, liest einen Kaufmann, der seinem eigenen Stand ins Gesicht sah, u
 - [[Denker/Shi Heng Yi — Aufloesung der Identitaet|Shi Heng Yi — Auflösung der Identität]] — „kein Guru sein“, einmal durch Regeln gesichert, einmal durch Scheitern gelernt
 - [[Zeitgeist/Adriaan van Wagensveld — Weniger Drama Vipassana ins Handeln|Adriaan van Wagensveld — Weniger Drama]] — Retreat als Transformationsraum gegen Alltag als direkten Weg
 - [[Denker/Adriaan van Wagensveld — Ksitigarbha die Wunden als Schatz|Adriaan van Wagensveld — Ksitigarbha]] — Goenkas Mettā und Upekkhā gegen das Bodhisattva-Gelübde
-- [[Denker/Wolfram Eilenberger — Die größte Lüge der Philosophie|Wolfram Eilenberger — Die größte Lüge der Philosophie]] — Vipassana als Geistesgegenwart jenseits des Begriffs
 - [[Denker/Dietrich Bonhoeffer — Theorie der Dummheit|Dietrich Bonhoeffer — Theorie der Dummheit]] — die Pause zwischen Reiz und Reaktion als innere Selbständigkeit
 - [[Denker/Erich Fromm — Haben oder Sein|Erich Fromm — Haben oder Sein]] — Nicht-Anhaften als Übungsweg zum Sein-Modus
 - [[Denker/Walther Ziegler — Buddha in 60 Minuten|Walther Ziegler — Buddha in 60 Minuten]] — Goenkas Zehn-Tage-Kurs als Brücke von Buddhas Lehre zur Praxis

@@ -34,7 +34,7 @@ tags: [denker-vita, philosophie, ethik, psychologie]
 - Lexikon-/Handbuchbeiträge zu **Vergebung** und **Rache** (u.a. im Umfeld phänomenologischer Affektforschung)
 
 ## Empfehlenswerte Videos & Vorträge
-- [Rache – der Ursprung der Moral? (Sternstunde Philosophie, SRF)](https://www.srf.ch/play/tv/sternstunde-philosophie/video/rache---der-ursprung-der-moral?urn=urn:srf:video:276e5ed5-65b0-4dcf-b952-7ae1bd7fb38d) — Gespräch mit Wolfram Eilenberger über die wahre Macht der Rache, Moral und Vergebung. Das zentrale Format zum Thema.
+- [Rache – der Ursprung der Moral? (Sternstunde Philosophie, SRF)](https://www.srf.ch/play/tv/sternstunde-philosophie/video/rache---der-ursprung-der-moral?urn=urn:srf:video:276e5ed5-65b0-4dcf-b952-7ae1bd7fb38d) — Gespräch mit [[DenkerVita/Wolfram Eilenberger|Wolfram Eilenberger]] über die wahre Macht der Rache, Moral und Vergebung. Das zentrale Format zum Thema.
 - [Ist die Rache der Ursprung der Moral? (SRF Kultur, YouTube)](https://www.youtube.com/watch?v=gcrUxwsoRGw) — YouTube-Fassung des Sternstunde-Gesprächs.
 - [Fabian Bernhardt im Gespräch mit Sebastian Schirrmeister über sein Buch „Rache" (YouTube)](https://www.youtube.com/watch?v=XxHTKTDL_dc) — ausführliches Buchgespräch.
 - [Liebe, Rache, Hass – Müssen wir alles verzeihen? (Philosophisches Forum, ORF 2)](https://tv.orf.at/program/orf2/philosophi124.html) — TV-Diskussion zu Vergebung und Versöhnung.
