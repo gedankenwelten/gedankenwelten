@@ -247,6 +247,10 @@ Für Diagne ist Übersetzung die Sprache aller Sprachen, eine Bewegung zwischen 
 ### → [[Eve Morisi — Camus gegen die Todesstrafe|Ève Morisi — Camus gegen die Todesstrafe]]
 Der zweite Teil des *Fremden* als Anklage gegen die Justiz, und die Forderung nach Abschaffung der Todesstrafe, die Camus 1946 an der Columbia erhob, als Teil eines lebenslangen Kampfes. Morisi zeigt, dass der Mann, den Amerika als Existenzialisten feierte, in denselben Jahren Gnadengesuche für Kollaborateure und spanische Gewerkschafter schrieb.
 
+### → [[Denker/Susan Sontag — Das Leiden anderer betrachten#Eine, die sich gern widerspricht|Susan Sontag — Das Leiden anderer betrachten]]
+
+Die Kritikerin hinter dem Camus-Verriss, nach dem Kaplan gefragt wird. Diese Note folgt Sontag bis zu dem Punkt, an dem sie ihr eigenes berühmtes Urteil über die Bilder prüft.
+
 ---
 
 ## Weiterdenken

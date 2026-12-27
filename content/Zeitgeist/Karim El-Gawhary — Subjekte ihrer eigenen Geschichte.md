@@ -353,6 +353,10 @@ Sophie von der Tann, von der El-Gawhary hier spricht, erzählt auf der re:public
 
 El-Gawhary will offen darüber reden, dass die zwei Lehren aus dem Holocaust kollidieren. Der Historiker Bartov schlägt eine Rangfolge vor: Staatsräson solle zuerst der Schutz von Völkerrecht und Menschenrechten sein, und die Verantwortung für Israel bestehe darin, dem Land zu einem Recht für alle zu helfen.
 
+### → [[Denker/Susan Sontag — Das Leiden anderer betrachten#Der Bruder am Telefon|Susan Sontag — Das Leiden anderer betrachten]]
+
+Wer nur den Berühmten ihren Namen lässt, macht alle anderen zu Beispielen, schreibt Sontag über die Fotografie des Elends. El-Gawhary arbeitet dagegen an, eine Geschichte nach der anderen. Die Verbindung ziehen wir.
+
 ---
 
 ## Weiterdenken

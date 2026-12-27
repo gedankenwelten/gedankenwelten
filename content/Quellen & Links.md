@@ -6,6 +6,19 @@ tags:
   - links
 ---
 
+## Susan Sontag — Das Leiden anderer betrachten (2022/2020)
+
+| | |
+|---|---|
+| **Gespräche** | [Philosophisches Gespräch: Susan Sontag – Leben, Schreiben, Denken](https://www.youtube.com/watch?v=_OjIdMcpetY) (Dieter und Felsch, Deutsches Hygiene-Museum Dresden, 13.09.2022) · [Ethik im Fotojournalismus](https://www.youtube.com/watch?v=j_9kFtI-vTI) (Christoph Bangert, Universität Gießen, 08.12.2020) |
+| **Sontags Texte** | [Photography, NYRB 1973](https://www.nybooks.com/articles/1973/10/18/photography/) · [Looking at War, New Yorker 2002](https://www.newyorker.com/magazine/2002/12/09/looking-at-war) |
+| **Kritik** | [Linfield, The Cruel Radiance, Auszug](https://press.uchicago.edu/Misc/Chicago/482507.html) |
+| **Bangert** | [eigene Seite](https://christophbangert.com/about/) · [Spiegel 2014](https://www.spiegel.de/kultur/gesellschaft/war-porn-von-christoph-bangert-fotograf-im-interview-a-973106.html) · [Qantara 2014](https://qantara.de/en/content/interview-with-war-photographer-christoph-bangert-the-naked-brutality-of-war) |
+| **Studien** | [Slovic u. a. 2017](https://doi.org/10.1073/pnas.1613977114) · [Thompson u. a. 2019](https://doi.org/10.1126/sciadv.aav3502) · [Krahé u. a. 2011](https://doi.org/10.1037/a0021711) · [Diehl u. a. 2016](https://doi.org/10.1037/pspa0000055) · [Henkel 2014](https://doi.org/10.1177/0956797613504438) · [Soares & Storm 2022](https://doi.org/10.3758/s13423-022-02149-2) · [McNally 2005](https://doi.org/10.1177/070674370505001302) (überwiegend nur Zusammenfassungen) |
+| **Notiz** | [[Denker/Susan Sontag — Das Leiden anderer betrachten]] |
+| **DenkerVita** | [[DenkerVita/Susan Sontag]] · [[DenkerVita/Christoph Bangert]] |
+| **Transkripte** | `Gedankenwelten/Transkripte/Dieter_Felsch_Sontag_Transkript.txt` · `Gedankenwelten/Transkripte/Bangert_Ethik_Fotojournalismus_Transkript.txt` |
+
 ## Rainer Maria Rilke — Dinge machen aus Angst (2026)
 
 | | |

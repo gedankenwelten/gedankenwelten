@@ -185,6 +185,10 @@ Arendts „Recht, Rechte zu haben“ meint die politische Gemeinschaft, Brownlee
 
 Er teilt ihren Gedanken, dass Denken ein Gespräch mit sich selbst ist, und macht daraus eine Aufgabe für den Einzelnen. Die politische Folgerung, die Arendt daraus zieht, spricht er in der Sternstunde vom Dezember 2026 nicht an.
 
+### → [[DenkerVita/Susan Sontag|Susan Sontag]]
+
+Deborah Nelson behandelt beide in *Denken ohne Trost*. Dass Sontag ihre bekannteste These nach Jahrzehnten selbst infrage stellte, passt, so unsere Lesart, zu Arendts Vertrauen in die Zweifler.
+
 ---
 
 ## Gedankenwelten-Notes

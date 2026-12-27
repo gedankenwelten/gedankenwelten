@@ -104,7 +104,7 @@ Scobel ergänzt die psychologische Evidenz: Kahneman und Tversky hätten „in v
 
 1. **Manifestation ist magisches Denken** — „Ich sage mir jeden Morgen: ich werde reich. Und dann bin ich plötzlich reich. Das ist natürlich Blödsinn."
 2. **Anatomische Grenzen** — Es gibt keine direkte neuronale Verbindung zwischen Präfrontalkortex und Krebszellen. Gedankenkraft braucht anatomische Pfade. Beim Schmerz existiert diese Verbindung; bei Krebs nicht.
-3. **Schuldzuweisung an Kranke** — Die Idee „du hast deinen Krebs gewollt" ist nicht nur falsch, sondern schädlich. Scobel erinnert an Susan Sontag (*Krankheit als Metapher*): Noch vor 30 Jahren haben Ärzte Magenkrebs als Folge von „alles in sich reinfressen" erklärt.
+3. **Schuldzuweisung an Kranke** — Die Idee „du hast deinen Krebs gewollt" ist nicht nur falsch, sondern schädlich. Scobel erinnert an [[DenkerVita/Susan Sontag|Susan Sontag]] (*Krankheit als Metapher*): Noch vor 30 Jahren haben Ärzte Magenkrebs als Folge von „alles in sich reinfressen" erklärt.
 
 > *„Durch meine reine Gedankenkraft kann ich nicht plötzlich Krebs hervorrufen — und genauso gut kann ich ihn nicht heilen."*
 

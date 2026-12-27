@@ -214,6 +214,10 @@ Das „Archiv folgenloser Taten“ hat eine Vorgeschichte: Memorial dokumentiert
 
 Dieselbe Lücke zwischen Tat und Person, sechzig Jahre früher: Im Frankfurter Auschwitz-Prozess wollten die Ankläger sie schließen, indem sie das ganze Lager als einen Tötungsapparat behandelten. Das Gericht folgte ihnen nicht.
 
+### → [[Denker/Susan Sontag — Das Leiden anderer betrachten#Was stumpf macht|Susan Sontag — Das Leiden anderer betrachten]]
+
+Das Bild allein erklärt nichts, sagt Susan Sontag, den Zusammenhang muss sich erarbeiten, wer hinsieht. Hier haben Journalisten und Juristen diese Arbeit zu Ende gemacht, bis zur Strafanzeige.
+
 ---
 
 ### → [[GfbV — Jesidische Familien in der Diaspora]]

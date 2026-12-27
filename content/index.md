@@ -60,15 +60,15 @@ Die Gedankenwelten (luc)
 >
 > An einem Donnerstag rät Rilke einem Fremden, die Fragen zu leben. Am Samstag gesteht er, wie sehr er sich fürchtet. Was aus Angst werden kann, hundert Jahre nach seinem Tod.
 
+> **27.12.** — [[Denker/Susan Sontag — Das Leiden anderer betrachten|Susan Sontag — Das Leiden anderer betrachten]]
+>
+> Bilder betäuben, schrieb Susan Sontag. Dreißig Jahre später fragte sie sich selbst: Stimmt das? Was wir tun, wenn wir fremdem Leid zusehen, und was uns dabei wirklich stumpf macht.
+
 > **26.12.** — [[Denker/Slavoj Zizek — Was der KI zum Subjekt fehlt|Slavoj Žižek — Was der KI zum Subjekt fehlt]]
 >
 > Viele trösten sich damit, dass der KI die Gefühle fehlen. Slavoj Žižek hält das für den falschen Trost: Ihr fehle ein Riss, die Frage, was der andere von ihr will.
 
-> **26.12.** — [[Denker/Bernhard Schlink und Michel Friedman — Schuld|Bernhard Schlink und Michel Friedman — Schuld]]
->
-> Wer einen Schuldigen weiter liebt, verstrickt sich in dessen Schuld, sagt Bernhard Schlink über seine Generation. Michel Friedman fragt nach einer anderen Schuld: der des Nichtstuns in den Jahrzehnten danach.
-
-> → *33 weitere in* [[Denker]]
+> → *34 weitere in* [[Denker]]
 
 ### Geistesblitz
 
@@ -96,6 +96,10 @@ Die Gedankenwelten (luc)
 
 ### Panorama
 
+> **27.12.** — [[Panorama/Was macht die KI aus unserem Denken|Was macht die KI aus unserem Denken?]]
+>
+> Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben.
+
 > **27.12.** — [[Panorama/Was ist Wohlstand|Was ist Wohlstand?]]
 >
 > Costa Rica ist ärmer als die USA und lebt länger; seit 1991 ist Deutschlands BIP doppelt so stark gewachsen wie sein Wohlfahrtsindex. Drei Fragen dazu, was Wohlstand ist: Geld, Zufriedenheit oder ein Maß, auf das man sich erst einigen muss.
@@ -104,17 +108,13 @@ Die Gedankenwelten (luc)
 >
 > Lenkt jemand die öffentliche Meinung, oder lenkt die Routine? Sechs offene Fragen zu Redaktionen, Besitzern, Plattformen, Staaten und Unterhaltung, und dazu, wann Misstrauen gegen Medien wach hält und wann es blind macht.
 
+> **27.12.** — [[Panorama/Wer bestimmt wie erinnert wird|Wer bestimmt, wie erinnert wird?]]
+>
+> Eine Gemeinde, ein Amt, eine Regierung, ein geteiltes Land: Fünf offene Fragen danach, wem ein Gedenken gehört, was Macht an der Erinnerung ändern kann, ob Erinnerung schützt, wessen Tote erinnert werden und ob die Wahrheit versöhnt.
+
 > **27.12.** — [[Panorama/Wie kann Demokratie funktionieren|Wie kann Demokratie funktionieren?]]
 >
 > Wer entscheidet — Gewählte, Geloste oder alle? Und was hält die Mehrheit in Schranken? Sieben offene Fragen zur Bauweise der Demokratie, und die Stimmen, die sich an ihnen reiben.
-
-> **27.12.** — [[Panorama/Forschung|Forschung]]
->
-> Wofür ist das Labor verantwortlich, wer bezahlt es, wie weit darf man ihm glauben, und was ändert die Maschine daran? Fünf offene Fragen an die Forschung und die Stimmen, die sich an ihnen reiben.
-
-> **27.12.** — [[Panorama/Wer zahlt fuer den Exportueberschuss|Wer zahlt für den Exportüberschuss?]]
->
-> Der Überschuss des einen ist das Defizit des anderen, das bestreitet niemand. Wer die Rechnung trägt, ist offen: die Nachbarn, die eigenen Beschäftigten oder die Sparer, deren Geld im Ausland schlecht angelegt wurde?
 
 > → *32 weitere in* [[Panorama]]
 

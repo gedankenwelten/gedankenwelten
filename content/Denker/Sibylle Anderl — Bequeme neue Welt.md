@@ -343,6 +343,10 @@ Anderls Vater nahm Dinge auseinander, um sie zu verstehen. Köhler wirbt aus dem
 
 Anderl schreibt selbst, um herauszufinden, was sie denkt. Der Medienwissenschaftler Martin Andree sagt es im NANO Talk schärfer: Etwas zu erarbeiten sei immer Schmerz, und eine These, die man sich so erkämpft habe, vertrete man auch.
 
+### → [[Denker/Susan Sontag — Das Leiden anderer betrachten#Stimmt das?|Susan Sontag — Das Leiden anderer betrachten]]
+
+Der Satz vom Schreiben, um herauszufinden, was man denkt, an Sontag selbst: Dreißig Jahre nach ihrer berühmten These über die Bilder fragt sie im nächsten Buch, ob sie überhaupt stimmt.
+
 ---
 
 ## Weiterdenken

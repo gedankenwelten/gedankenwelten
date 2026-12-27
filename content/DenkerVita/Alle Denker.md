@@ -114,6 +114,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## B
 
+**[[DenkerVita/Christoph Bangert|Christoph Bangert]]** — Fotograf und Professor in Hannover (*1978), dokumentierte die Kriege im Irak und in Afghanistan und fragt, wer entscheidet, was wir nicht sehen
+
 **[[DenkerVita/Jan Boehmermann|Jan Böhmermann]]** — Satiriker und Moderator (*1981), bis Dezember 2026 mit *Neo Magazin Royale* und *ZDF Magazin Royale* im ZDF; verband Satire mit Recherche, vom Erdoğan-Gedicht bis zu den NSU-Akten, und verlor im Fall Schönbohm vor Gericht
 
 **[[DenkerVita/Grace Blakeley|Grace Blakeley]]** — Britische Autorin (* 1993), nennt sich Marxistin; der Staat ist für sie ein soziales Verhältnis, kein Werkzeug; *Vulture Capitalism* (2024), deutsch *Die Geburt der Freiheit aus dem Geist des Sozialismus*
@@ -1176,6 +1178,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/William Ruto|William Ruto]]** — Präsident Kenias seit 2022, promovierter Pflanzenökologe; wirbt für mehr Handel statt Hilfe und billigeres Kapital für Afrika, in seiner Amtszeit starben Dutzende Protestierende
 
 ## S
+
+**[[DenkerVita/Susan Sontag|Susan Sontag]]** — Essayistin und Romanautorin (1933–2004), misstraute den Bildern vom Leid und prüfte in „Das Leiden anderer betrachten“ ihr eigenes Misstrauen
 
 **[[DenkerVita/Michael Stingl|Michael Stingl]]** — Neurologie, behandelt in Wien Menschen mit ME/CFS und Long Covid und fordert Anlaufstellen, die ihn entlasten
 

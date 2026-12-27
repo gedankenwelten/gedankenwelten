@@ -134,7 +134,7 @@ Eine Parteinähe ist nicht belegt. Ihre Haltung ist die einer Naturwissenschaftl
 - [[DenkerVita/Ken Ono|Ken Ono]] — Zwei Naturwissenschaftler vor der Frage, warum man selbst tut, was die Maschine besser kann; Ono wird an der KI „inspired“, Anderl hält Abstand zu ihrem Sog.
 - [[DenkerVita/Gabriel Yoran|Gabriel Yoran]] — Die schärfste Reibung: Für Yoran ist schlechte Technik das Problem, und den Rat zum besseren Einkauf, mit dem Anderl schließt, hält er für genau die Abschiebung, die sie am Fußabdruck kritisiert.
 - [[DenkerVita/Michael Hampe|Michael Hampe]] — Anderl verteidigt die Urteilskraft gegen das Metrisierbare, Hampe zeigt, dass niemand beschreiben kann, wie sie funktioniert.
-- [[DenkerVita/Roberto Simanowski|Roberto Simanowski]] — Beide berufen sich auf Sontags „Ich schreibe, um herauszufinden, was ich denke“; Simanowski lässt sich von der KI widersprechen, Anderl traut dem bestellten Widerspruch ohne Erfahrungshorizont wenig.*
+- [[DenkerVita/Roberto Simanowski|Roberto Simanowski]] — Beide berufen sich auf [[DenkerVita/Susan Sontag|Susan Sontags]] „Ich schreibe, um herauszufinden, was ich denke“; Simanowski lässt sich von der KI widersprechen, Anderl traut dem bestellten Widerspruch ohne Erfahrungshorizont wenig.*
 
 ---
 

@@ -42,6 +42,15 @@ Am 29. Dezember 1926 starb Rainer Maria Rilke im Sanatorium Val-Mont oberhalb vo
 - [[Ernst Tugendhat — Unsere Angst vor dem Tod]]
 - [[Simone Weil — Aufmerksamkeit, die seltenste Grosszuegigkeit]]
 
+## 2026-12-28 · Was tun wir, wenn wir zusehen?
+
+Am 28. Dezember 1895 zeigten die Brüder Lumière im Grand Café in Paris ihre Filme zum ersten Mal vor zahlendem Publikum, etwa dreißig Leuten. Am 28. Dezember 2004 starb in New York die Essayistin Susan Sontag. Sie hatte geschrieben, Bilder vom Leid machten uns stumpf, und sich dreißig Jahre später gefragt: Stimmt das? Die beiden Tage gehören nicht amtlich zusammen, wir legen sie nebeneinander.
+
+- [[Susan Sontag — Das Leiden anderer betrachten]]
+- [[Anat Saragusti — Zensur und Pressefreiheit in Israel]] — was eine Redaktion weglässt, bevor es jemand verlangt
+- [[Tania Singer — Das Training des sozialen Gehirns]] — was Mitleiden von Mitgefühl unterscheidet
+- [[Claus-Christian Carbon — Wahrnehmung und Wirklichkeit]] — das Auge liefert den Anstoß, das Bild baut das Gehirn
+
 ## 2026-12-27 · Internationaler Tag der Epidemie-Vorsorge
 
 Am 7. Dezember 2020, im ersten Corona-Jahr, rief die UN-Vollversammlung diesen Tag aus. Vietnam hatte ihn vorgeschlagen und den 27. Dezember gewählt, den Geburtstag von Louis Pasteur. Vorsorge heißt, die nächste Seuche früh zu erkennen, auch bei den Tieren, bevor sie den Menschen erreicht. Sie heißt auch, die nicht zu vergessen, die die letzte noch in sich tragen: Mehrere Hunderttausend Menschen in Deutschland leben mit Long Covid oder ME/CFS, viele im Liegen und kaum gesehen.

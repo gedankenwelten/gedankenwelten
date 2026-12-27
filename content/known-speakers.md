@@ -2480,3 +2480,9 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Rainer Maria Rilke
 **Status:** ✓ Vollanalyse → [[DenkerVita/Rainer Maria Rilke]]
+
+## Susan Sontag
+**Status:** ✓ Vollanalyse → [[DenkerVita/Susan Sontag]]
+
+## Christoph Bangert
+**Status:** ✓ Vollanalyse → [[DenkerVita/Christoph Bangert]]

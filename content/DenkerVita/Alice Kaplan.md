@@ -79,6 +79,7 @@ tags: [denker-vita, literatur, literaturwissenschaft, geschichte, frankreich, us
 - [[DenkerVita/Jean-Paul Sartre|Jean-Paul Sartre]] — In ihrer Geschichte ist er der Freund, der Camus 1945/46 in Amerika den Weg bereitet, ehe beide brechen. Sie hält es für Zeit, ihn wiederzuentdecken: Er sei zu Unrecht nur als politischer Schriftsteller abgetan worden.
 - [[DenkerVita/Hannah Arendt|Hannah Arendt]] — Arendts Artikel über den französischen Existenzialismus in *The Nation* (1946) fand Kaplan in Camus' FBI-Akte als Hauptquelle wieder. Beide arbeiten an der Frage, wie Gerichte über Schuld nach dem Krieg sprechen, Arendt im Eichmann-Prozess, Kaplan in *The Collaborator* über den Prozess gegen Brasillach.
 - [[DenkerVita/Franziska Meier|Franziska Meier]] — Zwei Romanistinnen, die Camus von der Form und vom Weg seiner Bücher her lesen statt von der Lehre: Meier die Chronik der *Pest*, Kaplan die Übersetzung und Vermarktung des *Fremden*.
+- [[DenkerVita/Susan Sontag|Susan Sontag]] — eine der drei Amerikanerinnen, deren Pariser Jahr Kaplan in *Dreaming in French* erzählt.
 
 ## Gedankenwelten-Notes
 

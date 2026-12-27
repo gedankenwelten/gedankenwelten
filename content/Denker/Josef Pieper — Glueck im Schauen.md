@@ -291,6 +291,10 @@ Auch der Philosoph Benjamin Andrae muss sagen, wie man trotz des Leids Ja sagen 
 
 Die Gegenseite zu Pieper. Epiktet zählt zum Eigenen nur, was ihm niemand nehmen kann. Gerade darin sieht Pieper den Irrtum: Der Mensch ist bedürftig und kann sich nicht selbst der Trank sein.
 
+### → [[Denker/Susan Sontag — Das Leiden anderer betrachten#Wer Zuschauer sein darf|Susan Sontag — Das Leiden anderer betrachten]]
+
+Pieper fragt sich selbst, was es heißt zu schauen, wenn die Welt schrecklich ist. Bei Sontag ist das der Anfang: Was schuldet, wer hinsieht, denen, die er sieht?
+
 ---
 
 ## Weiterdenken

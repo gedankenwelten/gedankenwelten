@@ -60,7 +60,7 @@ Ebenfalls seit 2018 moderiert er die *Sternstunde Philosophie* ([Lessing-Akademi
 |---|---|---|
 | [Die Gegenwart der Philosophie. Ein Wegweiser](https://www.genialokal.de/Suche/?q=eilenberger+gegenwart+der+philosophie) | 2026 | Streitschrift über den Zustand des Fachs und Plädoyer für eine Philosophie als „Praxis der Geistes-Gegenwärtigkeit“. Erschienen im März. (Cotta, 125 S.) |
 | [Die Explosion des Denkens. Philosophie im 20. Jahrhundert](https://www.genialokal.de/Suche/?q=eilenberger+explosion+des+denkens) | 2025 | Limitierte Sonderausgabe. (Klett-Cotta, 1.328 S.) |
-| [Geister der Gegenwart. Die letzten Jahre der Philosophie und der Beginn einer neuen Aufklärung 1948–1984](https://www.genialokal.de/Suche/?q=eilenberger+geister+der+gegenwart) | 2024 | Adorno, Sontag, Foucault und Feyerabend suchen nach dem Krieg einen Ausgang aus erstarrten Denkformen. Dritter Band der Trilogie. (Klett-Cotta) |
+| [Geister der Gegenwart. Die letzten Jahre der Philosophie und der Beginn einer neuen Aufklärung 1948–1984](https://www.genialokal.de/Suche/?q=eilenberger+geister+der+gegenwart) | 2024 | Adorno, [[DenkerVita/Susan Sontag\|Sontag]], Foucault und Feyerabend suchen nach dem Krieg einen Ausgang aus erstarrten Denkformen. Dritter Band der Trilogie. (Klett-Cotta) |
 | [Das Ruhrgebiet. Versuch einer Liebeserklärung](https://www.genialokal.de/Suche/?q=eilenberger+ruhrgebiet) | 2021 | Ergebnis eines Jahres in Mülheim an der Ruhr: Wie liebt man eine Region, die es amtlich gar nicht gibt? (Tropen) |
 | [Feuer der Freiheit. Die Rettung der Philosophie in finsteren Zeiten 1933–1943](https://www.genialokal.de/Suche/?q=eilenberger+feuer+der+freiheit) | 2020 | Arendt, Beauvoir, Rand und Weil, vier Frauen und vier Antworten auf die Frage, was der andere für mich ist. (Klett-Cotta) |
 | [Zeit der Zauberer. Das große Jahrzehnt der Philosophie 1919–1929](https://www.genialokal.de/Suche/?q=eilenberger+zeit+der+zauberer) | 2018 | Wittgenstein, Benjamin, Cassirer und Heidegger zwischen Kriegsende und Wirtschaftskrise. Bayerischer Buchpreis 2018, Prix du meilleur livre étranger 2019. (Klett-Cotta) |
@@ -130,6 +130,7 @@ Den Faschismusbegriff hält er für ungeeignet, um das Phänomen Trump hinreiche
 - [[DenkerVita/Eva von Redecker|Eva von Redecker]], [[DenkerVita/Markus Gabriel|Markus Gabriel]] und [[DenkerVita/Anna-Verena Nosthoff|Anna-Verena Nosthoff]] — die drei nennt er 2026 in der *Frankfurter Rundschau* als Beispiele für ein ernsthaftes Philosophieren über die Gegenwart.
 - [[DenkerVita/Barbara Bleisch|Barbara Bleisch]] — moderierte die *Sternstunde Philosophie* bis Ende 2026, jahrelang im Wechsel mit ihm.
 - [[DenkerVita/Agnes Callard|Agnes Callard]] — holt wie er die Philosophie ins eigene Leben zurück, hält aber das Gegenüber für unverzichtbar, wo er vom Weg spricht, den jeder selbst geht. Der Vergleich ist unserer.
+- [[DenkerVita/Susan Sontag|Susan Sontag]] — eine der vier Hauptfiguren von *Geister der Gegenwart*. Sie hat ihrer berühmtesten These über die Bilder später selbst widersprochen.
 
 ---
 

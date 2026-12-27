@@ -332,3 +332,7 @@ Der NS-Historiker Götz Aly wirbt dafür, auch der 17-Jährigen zu gedenken, die
 ### → [[Zeitgeist/Renate Aris — Wir hatten keine Kindheit#Der Zaun|Renate Aris — „Wir hatten keine Kindheit“]]
 
 Wagner sagt, die deutsche Gesellschaft sei wirksamer gewesen als die Zäune der SS. Renate Aris wuchs in Dresden als jüdisches Kind hinter einem Gartenzaun auf und erzählt, wer dort ein Brot herüberwarf und wer sie aus einem Hausflur auf die Straße warf, während Flugzeuge schossen. Beide waren bei Marcant zu Gast.
+
+### → [[Denker/Susan Sontag — Das Leiden anderer betrachten#Ein Buchladen in Santa Monica|Susan Sontag — Das Leiden anderer betrachten]]
+
+Die Weimarer standen vor den Toten selbst, und am Ende überwog die Abwehr. Drei Monate später sah ein zwölfjähriges Mädchen in Kalifornien nur Fotos und kam nie davon los. Was ein Bild vom Grauen mit dem macht, der es ansieht, hat Susan Sontag ihr Leben lang gefragt.

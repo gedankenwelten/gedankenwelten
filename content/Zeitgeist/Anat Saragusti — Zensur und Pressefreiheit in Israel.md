@@ -232,6 +232,10 @@ Am Tag nach der Knesset-Wahl traut Katrin Eigendorf den Institutionen zu, die Li
 
 Saragusti benennt ihre Neigung, an fehlende Absicht zu glauben, selbst; Maynard kennzeichnet die Gegenrichtung mit „I believe“, und dazwischen steht die Unterscheidung im Einzelfall, die sie verlangt.
 
+### → [[Denker/Susan Sontag — Das Leiden anderer betrachten#Zugeklebte Seiten|Susan Sontag — Das Leiden anderer betrachten]]
+
+Der Fotograf Christoph Bangert beschreibt drei Ebenen der Selbstzensur: wer fotografiert, wer veröffentlicht, wer hinsieht. Saragusti erzählt von der mittleren. In Bangerts Buch bekommt die dritte ein Messer in die Hand.
+
 ---
 
 ### → [[Panorama/Sieben Zeugen, kein Konsens|Sieben Zeugen, kein Konsens]]

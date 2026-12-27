@@ -370,6 +370,10 @@ Varoufakis hört seine Fälschung reden und glaubt sich zunächst selbst, weil j
 
 Auch der Tierarzt Zinsstag spricht vom Epistemizid. Sein Beispiel ist klein: Im arabischen Wort für Tollwut steckt der Hund, von dem sie kommt. Wer es bloß übersetzt, hat dieses Wissen verloren.
 
+### → [[Denker/Susan Sontag — Das Leiden anderer betrachten#Stimmt das?|Susan Sontag — Das Leiden anderer betrachten]]
+
+Simanowski verteidigt mit Sontags Satz das eigene Schreiben. Hier sieht man ihn am Werk: Sie schreibt ein zweites Buch über Bilder und findet dabei heraus, dass sie ihrer ersten These nicht mehr traut.
+
 ---
 
 ## Weiterdenken

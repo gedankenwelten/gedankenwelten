@@ -73,6 +73,7 @@ Was sie labelte, erzählt sie selbst: Straßen, Fahrzeuge, Markierungen und Mül
 - [[DenkerVita/Simon Schaupp|Simon Schaupp]] — Schaupp nennt es kybernetische Proletarisierung, wenn Arbeiter die Algorithmen trainieren, die sie steuern oder ersetzen. Kinyuas Arbeit für selbstfahrende Autos und Saugroboter ist ein Fall dieser Art; die Verbindung ziehen wir.
 - [[DenkerVita/Isabell Lorey|Isabell Lorey]] — Lorey liest Prekarität als Regierungstechnik, die Unsicherheit gezielt verteilt. Ein Konto, das ohne Erklärung gesperrt wird, ein Lohn, der nie kommt, Monatsverträge: Kinyuas Weg zeigt, wie das im Einzelnen aussieht.
 - [[DenkerVita/Achille Mbembe|Achille Mbembe]] — Mbembe fragt, wessen Leben zählt. Kinyua sagt, die Gesetze schützten meist den Globalen Norden; die Bilder von Toten, die sie ohne Vorbereitung sichten musste, liegen in derselben Frage. Die Verbindung ziehen wir.
+- [[DenkerVita/Christoph Bangert|Christoph Bangert]] — In seinem Buch über den Krieg sind einige Seiten verschlossen, und jeder entscheidet selbst, ob er sie öffnet. Kinyua hatte diese Wahl nicht. Die Verbindung ziehen wir.
 
 ## Gedankenwelten-Notes
 

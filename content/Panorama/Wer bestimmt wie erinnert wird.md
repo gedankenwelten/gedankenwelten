@@ -2,7 +2,7 @@
 title: "Wer bestimmt, wie erinnert wird?"
 date: 2026-10-10
 erstellt: 2026-10-10
-aktualisiert: 2026-12-26
+aktualisiert: 2026-12-27
 description: "Eine Gemeinde, ein Amt, eine Regierung, ein geteiltes Land: Fünf offene Fragen danach, wem ein Gedenken gehört, was Macht an der Erinnerung ändern kann, ob Erinnerung schützt, wessen Tote erinnert werden und ob die Wahrheit versöhnt."
 raetsel: "Ein Kranz kostet wenig. Teuer ist, wer ihn niederlegen darf."
 panorama-art: wachsend
@@ -127,6 +127,8 @@ Und der Zeitzeuge im Klassenzimmer? In 35 neunten Klassen sprach ein Teil der Ju
 
 Die Zeit dafür läuft ab. Im Januar 2026 lebten noch rund 196.600 jüdische Überlebende, ein Jahr zuvor waren es 220.000 ([Claims Conference](https://www.prnewswire.com/news-releases/new-claims-conference-data-shows-approximately-196-600-jewish-holocaust-survivors-alive-globally-302665682.html), Schätzung). In Dresden will ein Verein den Alten Leipziger Bahnhof, von dem die Transporte abgingen, zum Lern- und Begegnungsort machen. Der Stadtrat gab im Januar 2026 mit 36 zu 35 Stimmen Geld für das Konzept frei ([MDR](https://www.mdr.de/nachrichten/sachsen/dresden/dresden-radebeul/holocaust-gedenkort-alter-leipziger-bahnhof-streit-finanzierung-kultur-news-102.html)); im November war das Gelände noch nicht gekauft, und mehr als dreißig Nachkommen Dresdner Juden drängten in einem Appell ([MDR](https://www.mdr.de/nachrichten/sachsen/dresden/dresden-radebeul/gedenken-holocaust-schoa-kz-antisemitismus-,nachfahren-bahnhof-kultur-news-100.html)).
 
+Und die Bilder? Susan Sontag schrieb 1973, Fotos vom Grauen betäubten mit der Zeit, und fragte sich 2002 selbst, wo denn der Beweis dafür sei. Die Forschung gibt ihrem Zweifel eher recht: Das Foto des ertrunkenen Alan Kurdi weckte 2015 Anteilnahme, die Zahlen nicht geweckt hatten, und sie ließ bald wieder nach ([Slovic u. a. 2017](https://doi.org/10.1073/pnas.1613977114), Verhaltensdaten, von uns nur in der Zusammenfassung gelesen). Mehr in der [[Denker/Susan Sontag — Das Leiden anderer betrachten#Nutzen sich Bilder ab?|Nachbesprechung zu Sontag]].
+
 **Die Stimmen**
 
 - **[[Philipp Blom — Die Unterwerfung#„Nie wieder“ und seine Frist|Philipp Blom]]:** Vermeidungshaltungen halten zwei, drei Generationen; was danach trägt, entscheidet sich an Denkmal, Schule, Partei und Kampagne.
@@ -142,6 +144,7 @@ Die Zeit dafür läuft ab. Im Januar 2026 lebten noch rund 196.600 jüdische Üb
 - **[[Benneckenstein und Wichmann — Zwischen Hass und Ausstieg#Weckt der Rechtsstaat auf?|Wolfgang Benz]]** (zitiert): Junge Neonazis verlassen eine Gedenkstätte nach dem Pflichtbesuch „in der Regel nicht geläutert, sondern im Zorn der Selbstbestätigung“.
 - **[[Gerhard Wiese — Anklaeger im Auschwitz-Prozess#„Und keiner sollte mehr behaupten können“|Gerhard Wiese]]:** Der Ankläger im Auschwitz-Prozess setzt auf die Feststellung vor Gericht, nach der keiner mehr sagen könne, es sei nicht gewesen, und erzählt mit 98 Jahren in Schulen davon.
 - **[[Zeitgeist/Renate Aris — Wir hatten keine Kindheit#„Na und?“|Renate Aris]]:** Gedenktage voller Filme sieht sie sich selbst nicht an. Dosiert, das ganze Jahr und ab der vierten Klasse, sagt die Überlebende, denn Geschichte „legt sich mancher zurecht, wie er sie braucht“.
+- **[[Denker/Susan Sontag — Das Leiden anderer betrachten#Stimmt das?|Susan Sontag]]:** Stumpf mache nicht die Menge der schrecklichen Bilder, stumpf mache es, untätig davorzustehen. So sah sie es 2003; dreißig Jahre früher hatte sie noch den Bildern die Schuld gegeben.
 
 > [!question] Die Reibung
 > Hoerner findet Sättigung, Lüssenheide Schutz, Pepinsky nichts Messbares; Blom gibt dem „Nie wieder“ eine Frist, Tekkal kennt keine. *Wenn sich nicht zeigen lässt, ob Erinnerung schützt — erinnert ein Land dann um der Wirkung willen oder um der Toten willen, und genügt das zweite als Grund für Steuergeld?*
@@ -254,6 +257,7 @@ Beides zugleich, den Nutzen für die Gemeinschaft und die Last für die Einzelne
 | 25.12.2026 | [[Zeitgeist/Renate Aris — Wir hatten keine Kindheit#Wer erzählt, wenn niemand mehr da ist?\|Renate Aris — „Wir hatten keine Kindheit“]] | Schützt Erinnerung? Wie viele Überlebende noch erzählen können (Claims Conference 2026) und der Streit um den Alten Leipziger Bahnhof in Dresden · neu Aris |
 | 26.12.2026 | [[Heike Kleffner — An der Seite der Angegriffenen#Wann zählt ein Toter?\|Heike Kleffner — An der Seite der Angegriffenen]] | *Wessen Tote werden erinnert?* in der Gegenwart: Todesopfer rechter Gewalt, 117 (Bund) gegen 224 (Amadeu Antonio Stiftung), Prüfung der Altfälle in Brandenburg 2016 · neue Stimme Kleffner |
 | 26.12.2026 | [[Zeitgeist/Igor Levit — Sucht euch eure eigenen Antworten#Dürfen die Toten mitreden?\|Igor Levit — Sucht euch eure eigenen Antworten]] | Wem gehört ein Gedenken? Margot Friedländers Stimme im Magdeburger Landtag: ihr Auftrag (Filmpreis 2024, Berliner Ensemble 2023), Ruch, von Angern, Levits Einwand; Bodemanns „Gedächtnistheater“ |
+| 27.12.2026 | [[Denker/Susan Sontag — Das Leiden anderer betrachten#Nutzen sich Bilder ab?\|Susan Sontag — Das Leiden anderer betrachten]] | Schützt Erinnerung, oder nutzt sie sich ab? Für die Bilder: Slovic u. a. 2017 (Kurdi-Foto), Thompson u. a. 2019, Krahé u. a. 2011 · Stimme Sontag |
 
 ---
 

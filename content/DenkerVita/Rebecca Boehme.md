@@ -74,6 +74,7 @@ Böhme vertritt keine explizit politische Position, argumentiert aber klar für 
 - [[DenkerVita/Claus-Christian Carbon|Claus-Christian Carbon]] — Vertritt stärkeren Konstruktivismus; Böhme distanziert sich explizit von der „Halluzinations"-These
 - Karl Friston — Begründer des Predictive Processing / Free Energy Principle, auf dem Böhmes Arbeit aufbaut
 - Daniel Kahneman — psychologische Evidenz für kognitive Biases, die Böhmes neurowissenschaftliche Erklärungen ergänzen
+- [[DenkerVita/Susan Sontag|Susan Sontag]] — schrieb 1978 gegen die Vorstellung an, Kranke seien an ihrer Krankheit selbst schuld. Scobel erinnert im Gespräch an sie, als Böhme vor genau dieser Schuldzuweisung warnt.
 
 ---
 

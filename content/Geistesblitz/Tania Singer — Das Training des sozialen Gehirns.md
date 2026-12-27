@@ -282,6 +282,10 @@ Der tägliche Anruf, der hier zwischen zwei Menschen wirkt, wird bei halloHelga 
 
 Die Vorgeschichte zum sozialen Gehirn: Robin Dunbars These, dass Primaten ihre großen Gehirne füreinander brauchen, und der Streit darüber, ob es nicht doch das Obst war.
 
+### → [[Denker/Susan Sontag — Das Leiden anderer betrachten#Nutzen sich Bilder ab?|Susan Sontag — Das Leiden anderer betrachten]]
+
+Stumpfen uns die Bilder fremden Leids ab? Susan Sontag kam 2003 zu dem Schluss, die Untätigkeit mache das Gefühl stumpf, nicht die Menge der Bilder. Singer hat das nicht untersucht. Aber auch bei Sontag bleibt ein Mitfühlen, aus dem nichts folgt, bei sich, so unsere Brücke.
+
 ---
 
 ## Weiterdenken

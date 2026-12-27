@@ -384,6 +384,10 @@ Pfeifer erwähnt die Feuerpausen zu Weihnachten, bei Wald-Fuhrmann geht die Nach
 
 Stantons Modell setzt die Entmenschlichung vor das Morden. Interviews mit ruandischen Tätern, die Aliza Luft 2023 ausgewertet hat, sprechen eher für Weils Reihenfolge: Die Gewalt kommt zuerst, und sie macht den Menschen zum Ding.
 
+### → [[Denker/Susan Sontag — Das Leiden anderer betrachten#Wer Zuschauer sein darf|Susan Sontag — Das Leiden anderer betrachten]]
+
+Susan Sontag rühmt Weils Aufsatz und widerspricht ihm: Wer keinen anderen Weg sieht als den bewaffneten Kampf, dem kann die Gewalt aus dem Erleidenden auch einen Märtyrer machen. Ein Foto von Toten spricht darum nicht von selbst gegen den Krieg.
+
 ---
 
 ## Weiterdenken

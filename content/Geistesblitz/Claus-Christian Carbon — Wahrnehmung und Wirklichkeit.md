@@ -288,6 +288,10 @@ Böhme als Gegengewicht: Sie distanziert sich ausdrücklich von der These, Wahrn
 
 Tversky und Carbon teilen den Befund, dass das Gehirn Wirklichkeit mitkonstruiert. Tversky geht einen Schritt weiter: Die Konstruktion beginnt nicht erst im Cortex, sondern im Körper selbst. Gesten denken mit, räumliche Erfahrung ist das Fundament, nach ihr dient rund die Hälfte des Cortex räumlicher Verarbeitung. Bei beiden kommt der Input nicht roh an; Tversky verlegt das Modellieren in den Körper, Carbon in die Erwartung.
 
+### → [[Denker/Susan Sontag — Das Leiden anderer betrachten#Was stumpf macht|Susan Sontag — Das Leiden anderer betrachten]]
+
+Carbon zeigt, dass Worte verändern, was wir sehen. Susan Sontag hat dasselbe Misstrauen für das Kriegsfoto: Es warte darauf, durch seine Bildunterschrift erklärt oder verfälscht zu werden. Die Brücke ist unsere.
+
 ---
 
 ## Weiterdenken

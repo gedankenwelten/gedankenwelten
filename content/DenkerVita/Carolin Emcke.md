@@ -111,6 +111,7 @@ Wir ordnen Emcke einem linksliberalen Humanismus zu: Sie verteidigt den Rechtsst
 - [[DenkerVita/Eva von Redecker|Eva von Redecker]]: Auch sie war im *Streitraum* zu Gast. Beide nennen die autoritären Bewegungen der Gegenwart faschistisch. Redecker sucht den Antrieb im gekränkten Eigentum, Emcke in der Angst vor allem, was sich verändert.
 - [[DenkerVita/Marina Weisband|Marina Weisband]]: Sie verteidigte Emckes umstrittene Parteitagsrede 2021 als „das Gegenteil von Antisemitismus“.
 - [[DenkerVita/Ronen Steinke|Ronen Steinke]]: Das Vorwort zum Jahrbuch *Recht gegen rechts 2027*, das er mitherausgibt, stammt laut Verlag von ihr.
+- [[DenkerVita/Susan Sontag|Susan Sontag]]: Friedenspreisträgerin wie sie, dreizehn Jahre früher. Emcke hält Einfühlung für übbar; Sontag schließt ihren Aufsatz über Kriegsbilder damit, dass wir uns das Erlittene nicht vorstellen können. Die beiden nebeneinanderzustellen, ist unsere Idee.
 
 ---
 

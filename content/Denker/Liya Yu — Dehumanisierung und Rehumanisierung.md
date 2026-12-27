@@ -259,6 +259,10 @@ Rehumanisierung im Klassenzimmer: Ein früherer Obdachloser erzählt Jugendliche
 
 Zeigt Yus leise Entmenschlichung an einem historischen Fall: Die Zellen einer Schwarzen Patientin wurden zum Werkzeug der Zellbiologie, und die Frau dahinter verschwand für Jahrzehnte hinter zwei Silben.
 
+### → [[Denker/Susan Sontag — Das Leiden anderer betrachten#Was stumpf macht|Susan Sontag — Das Leiden anderer betrachten]]
+
+Sontag gab 2003 der Untätigkeit die Schuld am Abstumpfen, nicht der Menge der Bilder. Yu rechnet mit einem Vorrat, der sich am Tag verbraucht. Beides nebeneinanderzuhalten, ist unsere Idee.
+
 ---
 
 ### → [[GfbV — Jesidische Familien in der Diaspora]]

@@ -151,7 +151,8 @@ Man kann sagen, dass sie das ganze Alte Testament ihrer eigenen Kraft-Kritik unt
 - [[DenkerVita/Dietrich Bonhoeffer|Dietrich Bonhoeffer]] — der nächste Verwandte quer durch die Konfessionen. Sie geht 1942 aus dem sicheren New York nach London und will über Frankreich abgesetzt werden, er nimmt 1939 aus demselben New York das Schiff zurück nach Deutschland; beide weigern sich, das Schicksal ihrer Leute aus der Ferne zu kommentieren, und beide sterben daran, sie im August 1943, er im April 1945. Ihre *attention* — das Ich aussetzen, damit der andere in seiner nackten Wirklichkeit ankommt — heißt bei ihm in *Gemeinsames Leben* der Dienst des Zuhörens. Der Unterschied liegt an der Schwelle: Sie blieb vor der Kirchentür stehen und ließ sich nicht taufen, er trug den ganzen Streit ins Innere der Institution und machte ein illegales Predigerseminar daraus.
 - [[DenkerVita/Josef Pieper|Josef Pieper]] — für ihn ist Sehen die stärkste Form des Habens, für sie verlangt Aufmerksamkeit, leer zu werden.
 
-**Ohne Vita im Vault, darum unverlinkt:** Simone de Beauvoir (Kommilitoninnen an der Sorbonne — Hunger gegen Sinn) · Iris Murdoch und Susan Sontag (haben sie im Englischen durchgesetzt; Murdochs Begriff der Aufmerksamkeit stammt direkt von ihr).
+**Ohne Vita im Vault, darum unverlinkt:** Simone de Beauvoir (Kommilitoninnen an der Sorbonne — Hunger gegen Sinn) · Iris Murdoch (hat sie, wie Susan Sontag, im Englischen durchgesetzt; Murdochs Begriff der Aufmerksamkeit stammt direkt von ihr).
+- [[DenkerVita/Susan Sontag|Susan Sontag]] — Nennt den Ilias-Essay 2002 großartig und widerspricht: Wer nur noch den bewaffneten Kampf sieht, dem kann die Gewalt aus dem, der sie erleidet, auch einen Märtyrer oder Helden machen.
 - [[DenkerVita/Rainer Maria Rilke|Rainer Maria Rilke]] — Rilke übte an Tieren und Steinen, was Weil Aufmerksamkeit nennt. In der Politik ließ er sich 1926 von der Kraft begeistern, vor der sie warnte.
 
 ---
