@@ -6,6 +6,17 @@ tags:
   - links
 ---
 
+## Michael Kirby — Nordkorea und unser Dilemma (2016)
+
+| | |
+|---|---|
+| **Vortrag** | [North Korea and our Dilemma](https://www.youtube.com/watch?v=dDQAvO2AHiI) (University of Chicago Law School, 29.03.2016) |
+| **Berichte der UN** | [Kommission, Kurzfassung 2014](https://www.ncnk.org/sites/default/files/content/resources/publications/Commission_of_Inquiry_Report_DPRK.pdf) · [Kommission, Vollbericht 2014](https://www.ohchr.org/Documents/HRBodies/HRCouncil/CoIDPRK/Report/A.HRC.25.CRP.1_ENG.doc) · [OHCHR, September 2025](https://seoul.ohchr.org/sites/default/files/2025-09/Report_Eng_0.pdf) |
+| **Kritik und Antwort** | [Haggard mit Kirbys Text, PIIE 2015](https://www.piie.com/blogs/north-korea-witness-transformation/case-against-and-shin-dong-hyuk) · [Song, Guardian 2015](https://www.theguardian.com/world/2015/oct/13/why-do-north-korean-defector-testimonies-so-often-fall-apart) · [Hong 2014](https://doi.org/10.1017/s1557466014027600) · [Smith 2014](https://doi.org/10.1080/14672715.2014.863581) (nur Zusammenfassung) |
+| **Notiz** | [[Zeitgeist/Michael Kirby — Nordkorea und unser Dilemma]] |
+| **DenkerVita** | [[DenkerVita/Michael Kirby]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Kirby_NordKorea_Dilemma_Transkript.txt` |
+
 ## Cornelia Mooslechner-Brüll — Gelassenheit üben mit der Stoa (2026)
 
 | | |

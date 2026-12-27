@@ -98,6 +98,8 @@ Lee sprach am ersten Tag über Investitionen in Halbleiter, KI-Rechenzentren und
 - **[[DenkerVita/Donald Trump|Donald Trump]]** — Lee lobte in Miami Trumps Deregulierung und schloss mit dem Wunsch, die G20 „great again“ zu machen. Wir lesen das als Höflichkeit eines Gastes, dessen Land mit den USA verbündet und vom Handel abhängig ist, und als Anleihe bei der Sprache des Gastgebers; Lee selbst hat es nicht erklärt.
 - **[[DenkerVita/Sanae Takaichi|Sanae Takaichi]]** — Die Nachbarin sprach in derselben Sitzung vor ihm. In seiner Antrittsrede versprach Lee, die Zusammenarbeit mit den USA und Japan zu stärken; Takaichi verlangte in Miami, den Status quo nirgendwo mit Gewalt zu verschieben. Beide bauen auf das Bündnis mit Washington, Lee zugleich auf Gespräche mit dem Norden; die Gegenüberstellung ist unsere.
 - **[[DenkerVita/Helen Keller|Helen Keller]]** — Die Völkerrechtlerin setzt ihre Hoffnung auf die Zivilgesellschaft. Unsere Note zu ihr nennt dazu Südkorea, wo Yoons Kriegsrecht nach sechs Stunden scheiterte und ein Gericht ihn zu lebenslanger Haft verurteilte; diese Verbindung ist dort ausdrücklich unsere Einordnung, Keller selbst spricht nicht über Korea.
+- [[DenkerVita/Michael Kirby|Michael Kirby]] — Kirby leitete die UN-Untersuchung zu Nordkorea und besteht neben Gesprächen auf Rechenschaft. Lee setzt den Austausch an den Anfang. Die Gegenüberstellung ist unsere.
+
 
 ---
 

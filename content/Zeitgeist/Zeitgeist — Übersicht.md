@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*497 Notes — automatisch generiert · nach Thema sortiert*
+*498 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -415,6 +415,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Lars Wienand — Russentrolle und russische Desinformation|Lars Wienand — Привет, Russentrolle! Auf Tuchfühlung mit russischer Desinformation]] — Ein Reporter folgt Moskaus Fälscherwerkstatt seit 2022 und findet dabei sich selbst, samt einem ermordeten Bruder, den es nie gab. Vieles davon erreicht kaum jemanden. Gezählt wird trotzdem.
 - [[Zeitgeist/Mario Buchinger — Lügen der Kernenergie (5▸6) Alle Industrieländer setzen auf Kernenergie|Mario Buchinger — Lügen der Kernenergie (5/6): Alle Industrieländer setzen auf Kernenergie]] — Ist Deutschland der Geisterfahrer? Mario Buchinger zählt nach: 82 Prozent der Staaten haben keine Kernenergie, und selbst China baut vor allem Solar.
 - [[Zeitgeist/Martin Sonneborn — Endloser Krieg|Martin Sonneborn — Endloser Krieg]] — Ein Satiriker sieht im Ukraine-Krieg ein Geschäft, das nie enden soll. Seine Rechnung stimmt öfter, als man denkt — nur fehlt in ihr der, der angefangen hat.
+- [[Zeitgeist/Michael Kirby — Nordkorea und unser Dilemma|Michael Kirby — Nordkorea und unser Dilemma]] — Wie urteilt man über ein Land, in das man nicht hineindarf? Der Richter, der für die UN Nordkorea untersuchte, erzählt von offenen Anhörungen, einem Brief ohne Antwort und einem Wort, das er wegließ.
 - [[Zeitgeist/Michael Sterner — Energiewende ist gelebter Patriotismus|Michael Sterner — Energiewende ist gelebter Patriotismus]] — Ein Energieprofessor erobert ein Wort zurück: Wer sein Land liebt, macht es unabhängig — von Öl, Gas und den Kriegen, die an ihnen hängen.
 - [[Zeitgeist/MONITOR — Abschiebungen vs. Fachkräfte|MONITOR — Abschiebungen vs. Fachkräfte]] — Zehn Jahre Bäcker, dann abgeschoben: Die Theorieprüfung fehlte, dazu alte Bagatellstrafen. MONITOR zeigt Betriebe, die Leute verlieren, die sie suchen, und einen Spurwechsel, den es kaum gibt.
 - [[Zeitgeist/MONITOR — Fleischindustrie Menschen als Ware|MONITOR — Wie die Fleischindustrie Menschen zur Ware macht]] — „Drei bestellen, zwei bezahlen“ – ein Mengenrabatt auf Menschen. MONITOR zeigt, wie die Fleischindustrie Arbeiter aus Indien bis Vietnam über Schulden an sich bindet.

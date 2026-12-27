@@ -276,6 +276,11 @@ Ein Jahrzehnt früher dasselbe Muster: Gareth Jones berichtete vom Hunger in der
 
 Was folgt aus Wissen, wenn es angekommen ist? Ohne die Verbrechen gleichzusetzen, stellt sich die Frage auch hier: Anica Heinlein erzählt, wie gut Ministerien und Bundestag über Gaza Bescheid wussten und wie wenig nach ihrer Erfahrung geschah.
 
+### → [[Zeitgeist/Michael Kirby — Nordkorea und unser Dilemma#Was wurde aus den Empfehlungen?|Michael Kirby — Was wurde aus den Empfehlungen?]]
+
+2014 stellte eine UN-Kommission Verbrechen gegen die Menschlichkeit in Nordkorea fest. Gut elf Jahre später zählte das UN-Menschenrechtsbüro die Mehrheit ihrer Empfehlungen an das Land als nicht umgesetzt; ein Büro in Seoul sammelt Aussagen für ein mögliches späteres Verfahren.
+
+
 ---
 
 ## Weiterdenken

@@ -127,6 +127,11 @@ Die Frage, die die Schülerinnen und Schüler an diesem Abend kurz vorher gestel
 ### → [[Panorama/Kann die Mitte auf TikTok mithalten|Kann die Mitte auf TikTok mithalten?]]
 Folge 2 der Reihe: eine Schülerfrage aus dem StreitClub #19, über TikTok und die politische Mitte.
 
+### → [[Zeitgeist/Michael Kirby — Nordkorea und unser Dilemma#Beides zugleich|Michael Kirby — Beides zugleich]]
+
+Der Fall Nordkorea: Kirby wollte 2016 Sanktionen, Gespräche und Rechenschaft zugleich. Das UN-Menschenrechtsbüro schreibt 2025, dass die Sanktionen zu einem gewissen Grad zum Hunger beitragen.
+
+
 ---
 
 ## Quellen

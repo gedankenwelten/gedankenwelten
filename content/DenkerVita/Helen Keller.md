@@ -117,6 +117,8 @@ Sie verteidigt die regelbasierte Ordnung und will ihre Institutionen reformieren
 - [[DenkerVita/Marco Jorio|Marco Jorio]] — Im Mai 2023 war Keller angekündigt, das Neutralitätsbuch des Historikers mit ihm und André Holenstein im Landesmuseum Zürich vorzustellen. Das Diktum vom Eigeninteresse liest sich mit seiner Geschichte doppelt: Aus Eigeninteresse wurde die Schweizer Neutralität 1813 gebrochen und 1815 anerkannt (unsere Lesart).
 - [[DenkerVita/Gerald Knaus|Gerald Knaus]] — Knaus fragt bei jedem Recht zuerst, wer es durchsetzt; Keller kennt aus neun Jahren Straßburg die Lücke zwischen Norm und Vollzug, bis zu Beschwerden aus der besetzten Krim, wo die Post nicht mehr ging (so unsere Verbindung).
 - [[DenkerVita/Nicole Deitelhoff|Nicole Deitelhoff]] — Beide verlangen, dass Staaten Rechtsbrüche klar verurteilen. Keller fürchtet das Gerede vom Tod des Völkerrechts, die Frankfurter Friedensforscherin das Schweigen über seinen Bruch (so unsere Gegenüberstellung).
+- [[DenkerVita/Michael Kirby|Michael Kirby]] — Der australische Richter zog in einem Verfassungsfall das Völkerrecht heran und wurde dafür von einem Kollegen scharf kritisiert. Kellers Habilitationsschrift vergleicht, wie hohe Gerichte mit solchen Normen umgehen, allerdings nicht das australische. Die Brücke ist unsere.
+
 
 ## Gedankenwelten-Notes
 

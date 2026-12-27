@@ -124,6 +124,11 @@ Beide beschreiben ein Gedächtnis, das jede Erinnerung neu baut und dabei Erlebt
 
 Diese Brücke schlagen wir. Der Neurowissenschaftler Moukheiber sieht in kognitiven Verzerrungen das Funktionsprinzip des Denkens und hält den Zweifel an sich selbst für übbar. Oeberst sucht hinter vielen einzelnen Verzerrungen einen gemeinsamen Mechanismus und hofft, dass dann auch eine Gegenmaßnahme für viele reicht: gezielt nach dem zu fragen, was gegen die eigene Überzeugung spricht.
 
+### → [[DenkerVita/Michael Kirby|Michael Kirby]]
+
+Der Richter Kirby spricht offen über Fälle, in denen er selbst wohl falsch lag, und wirbt für eine Kommission, die Strafurteile überprüft. Oeberst untersucht im Experiment, wie Richterinnen und Richter sich irren.
+
+
 ---
 
 ## Gedankenwelten-Notes

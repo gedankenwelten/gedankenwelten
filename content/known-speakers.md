@@ -2468,3 +2468,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Günter Grzega
 **Status:** ✓ Vollanalyse → [[DenkerVita/Guenter Grzega]]
+
+## Michael Kirby
+**Status:** ✓ Vollanalyse → [[DenkerVita/Michael Kirby]]

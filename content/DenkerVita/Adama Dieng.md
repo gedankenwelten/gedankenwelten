@@ -78,6 +78,8 @@ Wir ordnen Dieng dem Völkerrecht der Nachkriegsordnung zu, dem Multilateralismu
 - [[DenkerVita/Michael Fleming|Michael Fleming]] — Der Historiker zeigt für 1942 bis 1944, dass die Nachrichten über den Holocaust im Westen ankamen und die Antwort ausblieb: „Das Problem war nicht der Mangel an Information, sondern der Mangel an Reaktion.“ Diengs Satz über Myanmar, man sehe heute alles in Echtzeit und es fehle das Handeln, beschreibt dieselbe Lücke achtzig Jahre später, mit einem eigens dafür geschaffenen UN-Amt dazwischen.
 - [[DenkerVita/Hanna Pfeifer|Hanna Pfeifer]] — Die Friedensforscherin liest Entmenschlichung in der Sprache als Frühwarnzeichen und verweist dafür auf Forschung zum Völkermord in Ruanda. Dieng beschreibt den Vorlauf praktisch: Gruppen werden über ihre Identität isoliert, ein „sie gegen uns“ wird gebaut, Hassrede verbreitet sich online. Pfeifer erklärt, warum das Zeichen trägt, Dieng zeigt, wie ein Amt darauf reagieren soll.
 - [[DenkerVita/Christoph Safferling|Christoph Safferling]] — Der Völkerstrafrechtler hält die Selektivität für das Glaubwürdigkeitsproblem des Völkerrechts und folgert, das Recht müsse gleichmäßiger angewandt werden. Dieng, über elf Jahre Kanzler des Ruanda-Tribunals, verlangt dasselbe vor dem Bundestag am Fall Irak: Rechenschaft auch für die Verbrechen der eigenen Seite.
+- [[DenkerVita/Michael Kirby|Michael Kirby]] — Kirby leitete die UN-Untersuchung zu Nordkorea und vermied das Wort Völkermord, das Dieng für Myanmar als Warnung aussprach. Der eine stellte im Nachhinein fest, der andere sollte vorher warnen.
+
 
 ## Gedankenwelten-Notes
 

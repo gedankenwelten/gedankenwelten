@@ -28,6 +28,10 @@ Die Gedankenwelten (luc)
 >
 > Er leitete eine Bank und hätte wahrscheinlich nicht ganz erklären können, wie Geld entsteht. Dann las Günter Grzega nach. Was er daraus über Schulden, Löhne und Gemeinwohl schließt, trägt verschieden weit.
 
+> **27.12.** — [[Zeitgeist/Michael Kirby — Nordkorea und unser Dilemma|Michael Kirby — Nordkorea und unser Dilemma]]
+>
+> Wie urteilt man über ein Land, in das man nicht hineindarf? Der Richter, der für die UN Nordkorea untersuchte, erzählt von offenen Anhörungen, einem Brief ohne Antwort und einem Wort, das er wegließ.
+
 > **26.12.** — [[Zeitgeist/ARTE — Chronisch krank, chronisch ignoriert|ARTE — Chronisch krank, chronisch ignoriert: Wie eine Krankheit aus dem Blick geriet]]
 >
 > Eine Regisseurin, die nicht mehr stehen kann, macht im Liegen einen Film über Menschen wie sie. Er fragt, wie die Medizin eine Krankheit jahrzehntelang übersehen konnte.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Ein Kurator ruft zum Boykott auf, eine Partei verlangt ein Bekenntnis, ein Ministerium fragt den Geheimdienst. Drei aus dem Kulturbetrieb erzählen, wie es sich dazwischen arbeitet.
 
-> **26.12.** — [[Zeitgeist/Lindemann, Fay, Scheibenbogen — Existieren oder leben|Annette Lindemann, Evelyn Fay und Carmen Scheibenbogen — Existieren oder leben: Long Covid und ME/CFS]]
->
-> Sie liegen im Dunkeln, manche seit Jahren, und müssen beweisen, dass sie krank sind. Zwei Mütter, eine Ärztin und ein Journalist über das, was von der Pandemie geblieben ist.
-
-> → *81 weitere in* [[Zeitgeist]]
+> → *82 weitere in* [[Zeitgeist]]
 
 ### Denker
 
@@ -112,9 +112,9 @@ Die Gedankenwelten (luc)
 >
 > Der Überschuss des einen ist das Defizit des anderen, das bestreitet niemand. Wer die Rechnung trägt, ist offen: die Nachbarn, die eigenen Beschäftigten oder die Sparer, deren Geld im Ausland schlecht angelegt wurde?
 
-> **26.12.** — [[Panorama/Wirkt Protest|Wirkt Protest?]]
+> **27.12.** — [[Panorama/Was kann das Voelkerrecht|Was kann das Völkerrecht?]]
 >
-> Wer laut wird, wird gehört, aber nicht unbedingt verstanden. Drei offene Fragen dazu, was Protest bewirkt: die Straße, die Störung und die Gewalt, mit dem Stand der Forschung und den Stimmen, die sich daran reiben.
+> Klare Normen, kaum Vollstreckung, ein Gericht, das seine eigenen Richter nicht schützen kann. Acht offene Fragen: Schreckt das Völkerrecht ab, ist es Siegerjustiz, wer setzt es durch, wann ist es Völkermord, lässt er sich verhüten, hilft es, den Bruch zu benennen, wann darf ein Staat zuerst schlagen, und worauf ruht es?
 
 > → *32 weitere in* [[Panorama]]
 

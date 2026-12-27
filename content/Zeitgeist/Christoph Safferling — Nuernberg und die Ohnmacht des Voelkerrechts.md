@@ -506,6 +506,11 @@ Die Carney-Rede, die Jung hier vorliest, ist dort sein Kronzeuge. Aus ihr macht 
 ### → [[Denker/Stefan Kuehl — Wie aus Nationalsozialisten Demokraten wurden|Stefan Kühl — Wie aus Nationalsozialisten Demokraten wurden]]
 Dieselben Jahre, von der Wirtschaft her erzählt. Reinhard Höhn, Jurist und SS-Oberführer, fand keinen Weg zurück an die Universität und lehrte dafür die westdeutschen Manager das Führen. Die Nachbesprechung dort fragt, wie schnell ein Volk umlernt.
 
+### → [[Zeitgeist/Michael Kirby — Nordkorea und unser Dilemma#Die rote Linie|Michael Kirby — Die rote Linie]]
+
+Ein Student fragt den Vorsitzenden der Nordkorea-Kommission, ob die Drohung mit Den Haag einen Herrscher nicht erst recht an die Macht klammert. Kirby hält die Frage für berechtigt. Seine Kommission habe anerkannt, was gut war, die Befunde abzumildern sei aber nicht ihre Sache gewesen; was aus ihnen folgt, entscheiden die Staaten.
+
+
 ---
 
 ## Weiterdenken

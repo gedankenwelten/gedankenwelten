@@ -282,6 +282,11 @@ Der Völkerstrafrechtler Alexander Schwarz nennt die Stelle, an der bis heute di
 
 Die Überlebenden hatten versucht, das Lager zu vergessen, und es ging nicht, erzählt Wiese. Die Gedächtnispsychologin Aileen Oeberst berichtet dasselbe aus der Forschung: Bei gesicherten Traumata sei das Problem, die Bilder nicht mehr loszuwerden.
 
+### → [[Zeitgeist/Michael Kirby — Nordkorea und unser Dilemma#Was kann man über ein verschlossenes Land wissen?|Michael Kirby — Was kann man über ein verschlossenes Land wissen?]]
+
+In Frankfurt konnte das Gericht nach Auschwitz fahren und nachmessen. Die UN-Kommission zu Nordkorea durfte nicht ins Land und musste mit Aussagen und Satellitenbildern urteilen.
+
+
 ---
 
 ## Weiterdenken

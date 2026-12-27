@@ -2,7 +2,7 @@
 title: "Was kann das Völkerrecht?"
 date: 2026-10-05
 erstellt: 2026-10-05
-aktualisiert: 2026-12-25
+aktualisiert: 2026-12-27
 description: "Klare Normen, kaum Vollstreckung, ein Gericht, das seine eigenen Richter nicht schützen kann. Acht offene Fragen: Schreckt das Völkerrecht ab, ist es Siegerjustiz, wer setzt es durch, wann ist es Völkermord, lässt er sich verhüten, hilft es, den Bruch zu benennen, wann darf ein Staat zuerst schlagen, und worauf ruht es?"
 raetsel: "Der Platz ist leer. Die Waage steht. Nur die Schatten bewegen sich."
 panorama-art: wachsend
@@ -119,6 +119,8 @@ Für Angriffe auf Krankenhäuser gibt es seit 1991 sogar ein ständiges, im Vert
 
 Für den Schutz von Menschen vor ihrem eigenen Staat gibt es seit 2005 die Schutzverantwortung, und ihr Prüfstein wurde Libyen. Die Resolution 1973 von 2011 erlaubte den Schutz der Zivilbevölkerung mit allen notwendigen Maßnahmen; der Einsatz endete mit Gaddafis Sturz. Alan Kuperman rechnet vor, die Intervention habe den Krieg verlängert und die Zahl der Toten vervielfacht, eine Gegenrechnung, die auf der Annahme steht, Gaddafi hätte Bengasi nicht massakriert ([Kuperman 2013](https://doi.org/10.1162/isec_a_00126), Fachaufsatz). Russland begründete schon sein erstes Syrien-Veto im Oktober 2011 mit der „libyschen Erfahrung“ ([UN-Sicherheitsrat, S/PV.6627](https://documents.un.org/api/symbol/access?s=S/PV.6627&l=en&t=pdf)); zugleich steht die Schutzverantwortung seit 2011 häufiger in Resolutionen als vorher ([Gifkins 2015](https://doi.org/10.1177/0010836715613365), Textanalyse). Einig wurde man sich beim Wort, beim Zwang nicht. Brasiliens Vorschlag, Mandate zu begrenzen und ihre Umsetzung zu überwachen („Responsibility while Protecting“, 2011), wurde nie zu Regeln ausgearbeitet ([Tourinho, Stuenkel & Brockmeier 2015](https://doi.org/10.1080/13600826.2015.1094452), Fachaufsatz) (→ [[Adama Dieng und Jens Stappenbeck — Wie ein Voelkermord verhindert werden kann#Was bleibt von der Schutzverantwortung nach Libyen?|Nachbesprechung]]).
 
+Wie weit ein Befund ohne Durchsetzung trägt, zeigt Nordkorea. 2014 stellte eine Untersuchungskommission der Vereinten Nationen Verbrechen gegen die Menschlichkeit fest und empfahl die Überweisung an den Strafgerichtshof. Elf Jahre später zählt das UN-Menschenrechtsbüro die Mehrheit ihrer 19 Empfehlungen an den Staat als nicht umgesetzt, eine Überweisung gab es nie; geblieben ist ein Büro in Seoul, das Aussagen für ein späteres Verfahren sammelt ([A/HRC/60/58](https://seoul.ohchr.org/sites/default/files/2025-09/Report_Eng_0.pdf), Bericht 2025). Am 16. Dezember 2026 verlangten die USA über die jährliche Resolution der Generalversammlung die erste Abstimmung seit 2015 und enthielten sich, weil der Text die Überweisung nach Den Haag anregt; angenommen wurde sie mit 95 zu 13 Stimmen bei 63 Enthaltungen ([Korea Times, 17.12.2026](https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261217/un-adopts-n-korean-human-rights-resolution-in-1st-vote-since-2015-us-abstains)) (→ [[Michael Kirby — Nordkorea und unser Dilemma#Was wurde aus den Empfehlungen?|Nachbesprechung]]).
+
 **Die Stimmen**
 
 - **[[Christoph Safferling — Nuernberg und die Ohnmacht des Voelkerrechts#Fiktion oder Recht Carney und der Sicherheitsrat|Christoph Safferling]]:** Großbritannien und Frankreich sollen ihre Sitze für einen EU-Sitz räumen, und die Generalversammlung soll schon handeln, wenn ein Veto blockiert.
@@ -129,6 +131,7 @@ Für den Schutz von Menschen vor ihrem eigenen Staat gibt es seit 2005 die Schut
 - **[[WDR Europaforum — Out of order Voelkerrecht#Hoffnung, konkret|Wolfgang Kaleck]]:** Durchgesetzt wird es von Menschen, nicht von Institutionen, von den Demonstranten in Buenos Aires bis zu den Anwälten der Opfer.
 - **[[Mithu Sanyal und Seyda Kurt — Entgegenkommen, wenn es feindlich wird#Den Gegner verstehen|Mithu Sanyal]]:** Mehr Recht statt mehr Militär: zurück zum Völkerrecht und dasselbe Verhalten bei Verbündeten verurteilen wie bei Gegnern.
 - **[[Mithu Sanyal und Seyda Kurt — Entgegenkommen, wenn es feindlich wird#Den Gegner verstehen|Maja Göpel]]:** Wenn eine Großmacht die Institutionen bewusst zerstört, zuletzt den Strafgerichtshof, bleibt die Frage „Wie setzen wir es durch?“ — und dafür sei die eigene Stärke nicht irrelevant.
+- **[[Michael Kirby — Nordkorea und unser Dilemma#Die rote Linie|Michael Kirby]]:** Der Vorsitzende der Nordkorea-Kommission trennt die Aufgaben: Eine Untersuchung stellt fest, was ist, und mildert nichts ab; was daraus folgt, müssen die Staaten entscheiden, und sagen, sie hätten es nicht gewusst, können sie dann nicht mehr (2016).
 - **[[Adama Dieng und Jens Stappenbeck — Wie ein Voelkermord verhindert werden kann#Wenn der Staat selbst Täter ist die Schutzverantwortung nach Libyen|Adama Dieng]]:** Libyen sei ohne Plan für danach geführt worden, aber die Schutzverantwortung meine Prävention, nicht Intervention; Gewalt nur als letztes Mittel (laut Verdolmetschung, 2019).
 
 <details><summary>Weitere Stimmen (9)</summary>
@@ -174,6 +177,7 @@ Neben dem Recht steht das Wort. Es wird benutzt, bevor ein Gericht urteilt, als 
 - **[[Sari Nusseibeh — Die Geduld des Philosophen#„Vergesst die Rechtsbegriffe"|Sari Nusseibeh]]:** Der Philosoph weist die juristische Frage zurück, das Etikett sei ihm gleich; zählen sollen die Tatsachen und der Plan, Gaza zu leeren.
 - **[[Kai Ambos — Gaza, Sudan, Myanmar und der Genozid#Die Taten sind selten strittig, die Absicht immer|Kai Ambos]]:** Am Völkermord seien die Taten fast nie strittig, nur die Absicht; wer eine Gruppe vertreiben will, will sie nicht zerstören, und ein Nein zum Genozid entlaste niemanden, weil das Urteil festhalte, was geschah.
 - **[[Helen Keller — Voelkerrecht zahnloser Tiger#Trump, Iran und die Grenze zum Genozid|Helen Keller]]:** Trumps „Eine ganze Zivilisation wird heute sterben“ sei völkerrechtlich die Ankündigung eines Genozids. Die Völkermordkonvention selbst stellt nicht die Ankündigung unter Strafe, sondern unter anderem die unmittelbare und öffentliche Aufreizung.
+- **[[Michael Kirby — Nordkorea und unser Dilemma#Das Wort, das fehlt|Michael Kirby]]:** Verfolgung aus politischen Gründen deckt die Konvention nicht; seine Kommission hielt eine Erweiterung für erwägenswert und stellte trotzdem nur Verbrechen gegen die Menschlichkeit fest, damit der Bericht dicht bleibt.
 
 <details><summary>Weitere Stimmen (4)</summary>
 
@@ -331,6 +335,7 @@ Die zweite Antwort sucht den Boden in der Wirtschaft. Sie hat Gewicht und Lücke
 | 25.12.2026 | [[Zeitgeist/Tilo Jung — Voelkerrecht Schmoelkerrecht#Nachbesprechung\|Tilo Jung — Völkerrecht, Schmölkerrecht]] | *Hilft es, den Bruch zu benennen?* Wo Berlin Verbündete benannte (Türkei 2019, Grönland 2026) und wo nicht (Irak 2003, Venezuela, Iran), an den Protokollen der Regierungspressekonferenz; Lewis, Modirzadeh & Blum 2019 zum Schweigen · Jung als Stimme |
 | 25.12.2026 | [[Zeitgeist/Omer Bartov — Voelkermord verhindern#Nachbesprechung\|Omer Bartov — Völkermord verhindern]] | *Lässt sich Völkermord verhüten?*: was die Pflicht von Deutschland verlangt (Bosnien 2007, Myanmar Abs. 487, Nicaragua gegen Deutschland, der Teilstopp von 2025), wie Massentötungen enden (Bellamy 2015, Conley-Zilkic 2016) · *Wann ist es Völkermord?*: der Rechtsstand zu Gaza am 25.12.2026, die Einwände von Cohen & Shany sowie Berenbaum & Rosensaft · Bartov als Stimme |
 | 25.12.2026 | [[Ronald Ofteringer — Die Welt in Truemmern#Nachbesprechung\|Ronald Ofteringer — Die Welt in Trümmern]] | *Hilft es, den Bruch zu benennen?*: der Halbsatz „im Rahmen des Rechts“, 2001 und 2023 · Ofteringer als Stimme |
+| 27.12.2026 | [[Michael Kirby — Nordkorea und unser Dilemma#Nachbesprechung\|Michael Kirby — Nordkorea und unser Dilemma]] | *Wer setzt es durch?*: was aus den Empfehlungen der Nordkorea-Kommission wurde (OHCHR 2025, Abstimmung 16.12.2026) · *Wann ist es Völkermord?*: Kirby als Stimme |
 ---
 
 ## Verbindungen

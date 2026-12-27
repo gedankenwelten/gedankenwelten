@@ -364,6 +364,11 @@ Zehntausende sollen 1917 in Fátima gesehen haben, wie die Sonne sich drehte. De
 
 Im Alltag braucht es niemanden, der einem etwas einredet, das besorgt man selbst. Wer einen Streit immer wieder durchgeht, sagt der Vipassana-Lehrer Adriaan van Wagensveld, bastelt die Erinnerung jedes Mal ein bisschen mehr zurecht, bis sie zur eigenen Überzeugung passt *(bei jedem einzelnen Abruf geschieht das laut Forschung nicht)*. Oeberst hält solche Verzerrungen meist für harmlos, auch wenn sich Partnerschaftskonflikte daran entzünden können. Van Wagensveld kennt aus seinen Retreats die Leute, die darin feststecken: zwei Menschen, jeder mit einer lückenlosen Beweisführung.
 
+### → [[Zeitgeist/Michael Kirby — Nordkorea und unser Dilemma#„Schaut selbst“|Michael Kirby — „Schaut selbst“]]
+
+Der Richter Michael Kirby stellte Aussagen Geflohener aus Nordkorea ins Netz, damit jeder selbst urteilen kann. Was ein Zuschauer daran erkennen kann, ist mit Oebersts Forschung gelesen eine offene Frage; sie selbst spricht nicht über diesen Fall.
+
+
 ---
 
 ## Weiterdenken

@@ -67,6 +67,8 @@ Ambos gilt als scharfer, überparteilicher Kritiker westlicher Doppelstandards, 
 - [[DenkerVita/Cyrus Schayegh|Cyrus Schayegh]] — Der Genfer Historiker hält den Angriff auf den Iran für völkerrechtswidrig und sagt: „Es gibt kein Dilemma.“ Ambos hatte kurz vor dem Krieg, bei der Frage nach einer humanitären Intervention, von einem Dilemma gesprochen, weil Gewaltverbot und Menschenrechte gegeneinander stehen.
 - [[DenkerVita/Nicole Deitelhoff|Nicole Deitelhoff]] — Auch die Friedensforscherin hält den Angriff auf den Iran für völkerrechtswidrig und misst den Westen an seinen eigenen Regeln. Sie fragt als Politikwissenschaftlerin weiter, was eine Norm am Leben hält, und fürchtet am meisten das Schweigen.
 - [[DenkerVita/Joschka Fischer|Joschka Fischer]] — Der Außenminister des Kosovo-Kriegs, an dem Ambos auch den Westen misst.
+- [[DenkerVita/Michael Kirby|Michael Kirby]] — Kirbys Kommission stellte in Nordkorea Verbrechen gegen die Menschlichkeit fest und keinen Völkermord. Das passt zu Ambos' Satz, ein Nein zum Genozid entlaste niemanden, so unsere Lesart.
+
 
 ## Gedankenwelten-Notes
 - [[WDR Europaforum — Out of order Voelkerrecht]]

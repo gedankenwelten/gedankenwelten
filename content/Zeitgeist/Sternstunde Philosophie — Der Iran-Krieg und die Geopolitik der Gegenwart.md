@@ -408,6 +408,11 @@ Schayeghs bester Fall ist ein Geistlicher, der einmal zum System gehörte. Der i
 
 Schayeghs Spirale heißt in der Forschung Sicherheitsdilemma. Das Panorama sammelt, was man darüber weiß, auch dies: Es lässt sich entschärfen.
 
+### → [[Zeitgeist/Michael Kirby — Nordkorea und unser Dilemma#Beides zugleich|Michael Kirby — Beides zugleich]]
+
+Kirby gibt für Nordkorea eine andere Antwort als Safiarian für den Iran: reden und auf Rechenschaft bestehen, auch wenn sich beides zu widersprechen scheint.
+
+
 ---
 
 ## Weiterdenken

@@ -256,6 +256,11 @@ Gilda con Arne sprechen über Fluchtgeschichten aus dem Iran. Amiri ist nicht ge
 
 Einen Monat vor Amiri nennt der Historiker Cyrus Schayegh die Militärdiktatur „absolut eine Möglichkeit“. Der Journalist Kamran Safiarian vermisst die Strukturen, an die ein Übergang anknüpfen könnte.
 
+### → [[Zeitgeist/Michael Kirby — Nordkorea und unser Dilemma#Was kann man über ein verschlossenes Land wissen?|Michael Kirby — Was kann man über ein verschlossenes Land wissen?]]
+
+Noch dichter verschlossen ist Nordkorea. Dort bleiben vor allem die Aussagen derer, die gegangen sind, und bis 2016 kamen über drei Viertel von ihnen aus nur zwei Grenzprovinzen.
+
+
 ---
 
 ## Weiterdenken
