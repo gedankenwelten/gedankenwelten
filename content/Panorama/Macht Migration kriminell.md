@@ -161,6 +161,7 @@ Der Hass, der aus solchen Verkürzungen wächst, trifft fast immer die Falschen:
 | 16.11.2026 | [[Zeitgeist/Levit, Hassoun, Volkmann — Reden wir noch oder canceln wir schon#Wo das Gespräch kippt|Levit, Hassoun, Volkmann — Reden wir noch oder canceln wir schon?]] | Stimmen in *Wird verschwiegen?*: Volkmann als erste Stimme der Seite, die ein Schweigen beklagt (das Etikett „rechts“, nicht verschwiegene Zahlen), Hassoun als Gegenstimme am selben Tisch; keine neue Forschung |
 | 25.11.2026 | [[ZDF — Weil du mir gehoerst#Herkunft der Täter, was die 36,5 Prozent sagen\|ZDF — Weil du mir gehörst]] | Kultur oder Lage? bei Partnertötungen: Täter 41,6 / Opfer 39,3 % nichtdeutsch (BKA 2025), Aktenstudie Rebmann u. a. 2025, Ehrenmorde (Oberwittler & Kasselt 2011), Norwegen (Vatnar u. a. 2017), Spanien 2024, § 31 AufenthG, Merz-Stadtbild und Brief „Wir sind die Töchter“; Tagesnote 25.11. |
 | 22.12.2026 | [[Denker/Norbert Elias — Lessons in Sociology#Wer zuerst da war\|Norbert Elias — Lessons in Sociology]] | Kultur oder Lage?: *Etablierte und Außenseiter* (Goodwin & Hughes 2016), Kritik Bloyce & Murphy 2007, Umkehrung durch Gentrifizierung (Keskiner & Waldring 2023) |
+| 27.12.2026 | [[Koshi Politik — Die drei Musketiere: Miller, Hegseth und Trump#Ein alter Satz\|Koschi Politik — Die drei Musketiere]] | Kultur oder Lage?: die ältere Antwort „Gene“, von Laughlin 1922 bis Trump 2024 und 2026; keine neue Forschung |
 
 ---
 

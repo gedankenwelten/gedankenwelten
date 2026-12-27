@@ -145,6 +145,7 @@ Manuel: Das klingt wie ein Drehbuch-Skript — nicht wie ein Verteidigungsminist
 - [[Ibram X. Kendi — Great Replacement Theory und der Weg zur Wahlautokratie]] — Kendi beschreibt dieselbe demographische Angst als Antrieb hinter Policies wie Hegseths Militär-Homogenisierung
 - [[Ece Temelkuran — So beginnt Faschismus in Amerika]] — Temelkuran: Institutionelle Unterwanderung beginnt mit Personal-Homogenisierung — Hegseth als Fallbeispiel
 - [[Koshi Politik — Iran-Krieg: NATO verweigert, Trump steckt fest]] — Zwei Wochen vorher hatten die Verbündeten Trumps Bitte um Hilfe in der Straße von Hormus abgelehnt; sein Post an Großbritannien antwortet darauf
+- [[Koshi Politik — Die drei Musketiere: Miller, Hegseth und Trump]] — Gut zwei Wochen vorher steht Hegseth schon einmal vor der Presse und erklärt, warum er zum Geleitschutz in Hormus keine Frist nennt
 - [[MONITOR — Irankrieg und das Ende des Völkerrechts]] — Völkerrechtsdimension des Iran-Kriegs; Hegseths Chaos-Kommunikation als innenpolitischer Spiegel
 - [[Hannah Arendt — Denken ohne Geländer]] — Arendts Begriff der Banalität des Bösen: Hegseth nicht als Ideologe, sondern als Apparatschik der religiösen Rechten
 - [[Rainer Mausfeld — Warum schweigen die Lämmer]] — Mausfelds Analyse der demokratischen Entleerung: Hegseth als Schritt zur militärischen Gleichschaltung

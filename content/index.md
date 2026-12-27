@@ -22,6 +22,30 @@ Die Gedankenwelten (luc)
 
 *Alles fließt — auch eine Gedankenwelt. Hier sammelt sich, was zuletzt entstanden ist.*
 
+### Panorama
+
+> **27.12.** — [[Panorama/Wer macht die Meinung|Wer macht die Meinung?]]
+>
+> Lenkt jemand die öffentliche Meinung, oder lenkt die Routine? Sechs offene Fragen zu Redaktionen, Besitzern, Plattformen, Staaten und Unterhaltung, und dazu, wann Misstrauen gegen Medien wach hält und wann es blind macht.
+
+> **26.12.** — [[Panorama/Wirkt Protest|Wirkt Protest?]]
+>
+> Wer laut wird, wird gehört, aber nicht unbedingt verstanden. Drei offene Fragen dazu, was Protest bewirkt: die Straße, die Störung und die Gewalt, mit dem Stand der Forschung und den Stimmen, die sich daran reiben.
+
+> **26.12.** — [[Panorama/Wie werden gewoehnliche Menschen zu Taetern|Wie werden gewöhnliche Menschen zu Tätern?]]
+>
+> Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
+
+> **26.12.** — [[Panorama/Was darf man in Deutschland sagen und zeigen|Was darf man in Deutschland sagen und zeigen?]]
+>
+> Fast die Hälfte der Deutschen redet lieber vorsichtig, dabei erlaubt das Recht mehr, als viele denken. Fünf offene Fragen zu Strafe, Schweigen, Absagen, Fördergeld und Kunst.
+
+> **26.12.** — [[Panorama/Was macht die KI aus unserem Denken|Was macht die KI aus unserem Denken?]]
+>
+> Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben.
+
+> → *32 weitere in* [[Panorama]]
+
 ### Zeitgeist
 
 > **26.12.** — [[Zeitgeist/ARTE — Chronisch krank, chronisch ignoriert|ARTE — Chronisch krank, chronisch ignoriert: Wie eine Krankheit aus dem Blick geriet]]
@@ -93,30 +117,6 @@ Die Gedankenwelten (luc)
 > Musik bringt Menschen in denselben Takt. Wohin sie dann gehen, bestimmt sie nicht. Elias Wald-Fuhrmann prüft einen alten Traum, von Orpheus bis zum Puls im Konzertsaal.
 
 > → *25 weitere in* [[Geistesblitz]]
-
-### Panorama
-
-> **26.12.** — [[Panorama/Wirkt Protest|Wirkt Protest?]]
->
-> Wer laut wird, wird gehört, aber nicht unbedingt verstanden. Drei offene Fragen dazu, was Protest bewirkt: die Straße, die Störung und die Gewalt, mit dem Stand der Forschung und den Stimmen, die sich daran reiben.
-
-> **26.12.** — [[Panorama/Wie werden gewoehnliche Menschen zu Taetern|Wie werden gewöhnliche Menschen zu Tätern?]]
->
-> Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
-
-> **26.12.** — [[Panorama/Was darf man in Deutschland sagen und zeigen|Was darf man in Deutschland sagen und zeigen?]]
->
-> Fast die Hälfte der Deutschen redet lieber vorsichtig, dabei erlaubt das Recht mehr, als viele denken. Fünf offene Fragen zu Strafe, Schweigen, Absagen, Fördergeld und Kunst.
-
-> **26.12.** — [[Panorama/Was macht die KI aus unserem Denken|Was macht die KI aus unserem Denken?]]
->
-> Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben.
-
-> **26.12.** — [[Panorama/Wie handelt eine Demokratie|Wie handelt eine Demokratie?]]
->
-> Vom Willen zur Tat: Woran bleibt eine Demokratie hängen, wer berät und wer entscheidet, muss sie langsam sein, was kostet ein gebrochenes Versprechen, wer bewacht die Handelnden, und mit wem fängt sie nach einer Diktatur neu an? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
-
-> → *32 weitere in* [[Panorama]]
 
 ### Kultur
 

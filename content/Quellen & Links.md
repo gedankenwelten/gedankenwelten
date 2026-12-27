@@ -5667,7 +5667,7 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 
 | | |
 |---|---|
-| **Vortrag / Video** | [Die drei Musketiere des Iran-Krieges](https://www.youtube.com/watch?v=fHcBSoruMow) |
+| **Vortrag / Video** | [Diese DISASTER Aussagen haben die KRIEGSTREIBER heute getätigt!](https://www.youtube.com/watch?v=fHcBSoruMow) (Koschi Politik, 14.03.2026) |
 | **Notiz** | [[Zeitgeist/Koshi Politik — Die drei Musketiere: Miller, Hegseth und Trump]] |
 | **Transkript** | `Gedankenwelten/Transkripte/KoshiPolitik_Iran_Kriegstreiber_Transkript.txt` |
 

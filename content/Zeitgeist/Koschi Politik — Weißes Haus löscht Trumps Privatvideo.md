@@ -121,7 +121,7 @@ NATO-Verweigerung und Trumps schlechte Beziehungen zu Verbündeten — direkte V
 
 ### → [[Koshi Politik — Die drei Musketiere: Miller, Hegseth und Trump]]
 
-Entscheidungsarchitektur des Iran-Kriegs, den dieses Video finanzierungsseitig beleuchtet
+Dort reden Trump, Miller und Hegseth vor Kameras und Mikrofonen über den Krieg, hier redet Trump vor geladenen Gästen.
 
 ### → [[Koshi Politik — Wer profitiert vom Iran-Krieg]]
 

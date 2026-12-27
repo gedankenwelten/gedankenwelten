@@ -221,6 +221,10 @@ GCA kartiert die externe Bedrohung (Milliardäre kaufen Redaktionen — Orbán/K
 
 Die konkurrierende Erklärung: Wo hier der Medien-Bias über Eigentumskonzentration erklärt wird, verortet Johnson ihn bewusst in der journalistischen Norm selbst — auch ein Medium ohne Milliardärs-Eigentümer setzt die Sicht der Mächtigen als neutrale Mitte.
 
+### → [[Koshi Politik — Die drei Musketiere: Miller, Hegseth und Trump#Wem CNN jetzt gehört|Koschi Politik — Die drei Musketiere]]
+
+Im März 2026 wünscht sich Pete Hegseth, dass David Ellison CNN bald übernimmt, im Oktober ist es so weit. Was sich seither geändert hat und was nicht, steht dort in der Nachbesprechung.
+
 ### → [[Kimberle Crenshaw — Intersektionalitaet und Critical Race Theory|Kimberlé Crenshaw — Intersektionalität und Critical Race Theory]]
 
 Crenshaw liefert die Theorie hinter den Medienkäufen: Wer eine Gesellschaft rückwärts umbauen will, muss den Konsent kaufen — nicht Rendite, sondern Reichweite ins Bewusstsein.

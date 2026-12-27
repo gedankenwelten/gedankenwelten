@@ -131,7 +131,7 @@ Hegseths ideologischer Hintergrund erklärt den sadistischen Ton: Krieg als Män
 
 ### → [[Koshi Politik — Die drei Musketiere: Miller, Hegseth und Trump]]
 
-Entscheidungsarchitektur des Iran-Kriegs: wer hat den Hochmut strukturell ermöglicht?
+Einen Monat vorher feiert Miller die einseitigste Vernichtung der Geschichte, und Trump will das Ende des Krieges in den Knochen spüren.
 
 ### → [[Koshi Politik — Iran-Krieg: MAGA-Risse und Russland im Hintergrund]]
 

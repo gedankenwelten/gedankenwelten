@@ -188,7 +188,7 @@ Zwei MONITOR-Beiträge, die sich wie zwei Seiten einer Medaille verhalten: Der f
 
 ### → [[Koshi Politik — Die drei Musketiere: Miller, Hegseth und Trump]]
 
-Hegseth erscheint bei MONITOR als Kriegsminister, der 1,1 Milliarden Dollar für Drohnen ausgibt — an Firmen, bei denen die Trump-Söhne investiert sind. Koschi analysiert Hegseths Rolle im Trio Miller-Hegseth-Trump als innenpolitischen Machtfaktor. MONITOR ergänzt die finanzielle Dimension: Hegseth ist nicht nur ideologischer Krieger, sondern — bewusst oder unbewusst — Türöffner für die Kriegsprofite der Trump-Familie.
+Hegseth erscheint bei MONITOR als Kriegsminister, der 1,1 Milliarden Dollar für Drohnen ausgibt — an Firmen, bei denen die Trump-Söhne investiert sind. Koschi zeigt ihn vor der Presse, wo er sich patriotischere Schlagzeilen und einen anderen Besitzer für CNN wünscht. Ob Hegseth von den Beteiligungen der Söhne wusste, sagt keiner der beiden Beiträge.
 
 ### → [[Ibram X. Kendi — Great Replacement Theory und der Weg zur Wahlautokratie]]
 

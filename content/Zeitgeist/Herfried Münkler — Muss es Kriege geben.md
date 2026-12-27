@@ -227,7 +227,7 @@ Flemigs Befund einer Armee jenseits ihrer Rekrutierungskapazität trifft Münkle
 
 **Sudan/El Fashir — Ressource und Völkermord:** [[Zeitgeist/Konstantin Flemig — Sudan Massaker el Fashir und die VAE]] — El Fashir zeigt, wie die RSF Münklers Logik des perpetuierten Krieges instrumentalisiert: ein Konflikt, der nicht enden soll, weil er Goldminen und Machtstrukturen konserviert — die VAE als externer Akteur, der an dieser Perpetuierung verdient.
 
-**Wer treibt den Krieg?:** [[Zeitgeist/Koshi Politik — Die drei Musketiere: Miller, Hegseth und Trump]] — Münkler: Einzelpersonen können trotz aller Strukturen Krieg erzwingen. Hier: Miller, Hegseth und Trump als konkretes Trio, das den Krieg gegen alle internen Warnungen durchsetzte. Hegseths Inkompetenz und Millers ideologische Triebfeder sind die menschliche Ebene von Münklers Strukturanalyse.
+**Wer treibt den Krieg?:** [[Zeitgeist/Koshi Politik — Die drei Musketiere: Miller, Hegseth und Trump]] — Münkler: Einzelpersonen können trotz aller Strukturen Krieg erzwingen. Koschi hört dreien zu, die über diesen Krieg reden, während er läuft: Trump, Miller und Hegseth. Wie die Entscheidung zum Krieg fiel, erzählt er dort nicht; dass man an ihren Sätzen sieht, wie viel an Einzelnen hängt, ist unsere Lesart.
 
 **Strategische Sackgasse:** [[Zeitgeist/Nico Lange — Hat Trump die Kontrolle über den Iran-Krieg verloren]] — Lange zeigt, wie der Ordnungshüter USA (Trump) selbst zum Unkalkulierbaren wird — und andere Akteure (Russland, Iran) das gezielt ausnutzen. Münklers Strukturanalyse findet hier ihren konkreten Ausdruck.
 

@@ -281,6 +281,10 @@ Kendis Reihe hat in Deutschland ein Glied, das eine Partei ausdrücklich aus ihr
 
 Rasse als politische Waffe statt als Vorurteil: Diese Linie zog Arendt 1951 vom Imperialismus zum Totalitarismus.
 
+### → [[Koshi Politik — Die drei Musketiere: Miller, Hegseth und Trump#„Not exactly your genetics“|Koschi Politik — Die drei Musketiere]]
+
+Trump sagt im März 2026 über Attentäter, ihre Gene seien nicht gerade die seines Gesprächspartners. Von einem Austausch spricht er dort nicht; die Grenze zwischen „ihr“ und „wir“ ist nach unserer Lesart dieselbe.
+
 ### → [[FRONTLINE — Bannons War]]
 
 An diesem Fall lässt sich Kendis Schema prüfen: Bannon nennt die Banker als Schuldige von 2008 und lenkt die Politik doch auf die Einwanderer. Seine Lohnthese prüft der Faktencheck dort an der Forschung.
