@@ -331,6 +331,10 @@ Was Reinicke im März ein Paradox nennt, ist rund zwei Monate später im ausland
 
 Acht Tage vor der Runde sammelt Koschi die ersten Absagen der Verbündeten. Dort steht auch, wie es mit dem Minenjagdboot „Fulda“ weiterging, das im Dezember ohne Einsatz nach Kiel zurückkehrte.
 
+### → [[Zeitgeist/Bader Al-Saif — Wir bleiben Nachbarn|Bader Al-Saif — Wir bleiben Nachbarn]]
+
+Reinicke und Fathollah-Nejad sprechen über die Golfstaaten, hier spricht einer von dort. Al-Saif teilt Reinickes Satz, dass Iran bleibt, wo es liegt, und will daraus eine gemeinsame Ordnung machen.
+
 ---
 
 ## Weiterdenken

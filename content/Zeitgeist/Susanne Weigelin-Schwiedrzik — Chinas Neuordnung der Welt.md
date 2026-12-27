@@ -359,6 +359,10 @@ Am Abend des Dreiergipfels widerspricht der Militärökonom Marcus Keupp der *m�
 
 Auch Thumann bestreitet das Bild von drei Gleichstarken: Neben den USA und China sei Russland eine Regionalmacht mit Atomraketen.
 
+### → [[Zeitgeist/Bader Al-Saif — Wir bleiben Nachbarn|Bader Al-Saif — Wir bleiben Nachbarn]]
+
+Wie Multialignment vom Golf aus klingt, erzählt Bader Al-Saif, so unsere Lesart. Er will mit allen zusammenarbeiten und hofft, dass die Pole, mit denen sie fest rechnet, selbst an Bedeutung verlieren.
+
 ---
 
 ## Weiterführende Quellen

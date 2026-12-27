@@ -412,6 +412,9 @@ Schayeghs Spirale heißt in der Forschung Sicherheitsdilemma. Das Panorama samme
 
 Kirby gibt für Nordkorea eine andere Antwort als Safiarian für den Iran: reden und auf Rechenschaft bestehen, auch wenn sich beides zu widersprechen scheint.
 
+### → [[Zeitgeist/Bader Al-Saif — Wir bleiben Nachbarn|Bader Al-Saif — Wir bleiben Nachbarn]]
+
+Das doppelte Urteil, das Schayegh fällt, spricht auch ein Historiker aus dem beschossenen Kuwait aus. Al-Saif sagt, seit den neunziger Jahren sei der Golf keine Bedrohung für Iran gewesen; Schayegh lässt die Spirale in einer späteren Kolumne schon 1980 beginnen, als die Golfstaaten Schutz in Washington suchten.
 
 ---
 

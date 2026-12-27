@@ -385,6 +385,10 @@ Die Frage nach dem hybriden Krieg in einem neutralen Land: Strack-Zimmermann fü
 
 Zur Frage „Warum hört der Globale Süden zu?“: Benjamin Zachariahs Buch beschreibt, so Lutz Raphaels Vorstellung am Einstein Forum, die Bühne, auf der Regierungen von Russland bis Indien die Sprache der Dekolonisierung gegen westliche Kritik und gegen eigene Kritiker wenden. Putin nennt Lutz Raphael ihren „rüdesten Vertreter“.
 
+### → [[Zeitgeist/Bader Al-Saif — Wir bleiben Nachbarn|Bader Al-Saif — Wir bleiben Nachbarn]]
+
+Van Akens Satz vom Nachbarn, der bleibt, sagt am Golf ein Historiker aus Kuwait über Iran, während sein Land beschossen wird. In der Nachbesprechung geht es darum, ob dort ein Verfahren wie in Helsinki denkbar wäre.
+
 ---
 
 ## Weiterdenken

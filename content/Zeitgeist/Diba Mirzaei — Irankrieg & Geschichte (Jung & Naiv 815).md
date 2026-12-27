@@ -361,3 +361,7 @@ Amiri liefert die aktuelle Innensicht zur Lage 2026: Internet-Blackout, Übergan
 ### → [[Yanis Varoufakis — Trump Has Lost Everything]]
 
 Varoufakis liefert die geopolitische Außenperspektive zu Mirzaeis iranischer Innensicht: Trump von Netanyahu in den Krieg gezogen, Europa als Komplize über Akrotiri und Ramstein, Griechenland als israelischer Satellit mit Fregatten vor Zypern. Mirzaei erklärt *warum* der Iran so reagiert; Varoufakis erklärt *wessen Interessen* der Krieg dient.
+
+### → [[Zeitgeist/Bader Al-Saif — Wir bleiben Nachbarn|Bader Al-Saif — Wir bleiben Nachbarn]]
+
+Aus Kuwait kommt ein verwandter Vorschlag. Der Historiker Bader Al-Saif will, dass der Golf und Iran gemeinsam eine Sicherheitsordnung entwerfen, und auch er sagt, dass eine Region ohne Atomwaffen Israels Arsenal einschließen muss.

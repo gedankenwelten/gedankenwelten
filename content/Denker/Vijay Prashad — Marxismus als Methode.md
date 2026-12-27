@@ -331,6 +331,10 @@ Die Kerala-Geschichte hat in Bangladesch ein Gegenstück: Das bloße Testen und 
 
 Auch Goldmann verteidigt das Völkerrecht von links, setzt aber auf ein Bündnis der Mittelmächte mit Europa. Prashad traut Europa diese Rolle nicht zu.
 
+### → [[Zeitgeist/Bader Al-Saif — Wir bleiben Nachbarn|Bader Al-Saif — Wir bleiben Nachbarn]]
+
+Auch Bader Al-Saif aus Kuwait will die Welt nicht mehr in Polen denken und schlägt eine „apolare“ Ordnung aus Handelswegen und gemeinsamen Vorhaben vor. Von den Blockfreien, deren Geschichte Prashad erzählt, grenzt er sie ab.
+
 ---
 
 ## Weiterdenken

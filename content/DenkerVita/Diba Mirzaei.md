@@ -72,6 +72,7 @@ Eine Parteinahme ist nicht belegt. Ihre Linie ordnen wir als völkerrechtlich-un
 - [[DenkerVita/Kai Ambos|Kai Ambos]] — saß mit ihr bei MONITOR. Ambos fordert gleiche Maßstäbe für alle Brüche, das Thema seines Buchs *Doppelmoral*; Mirzaei wünscht sich dasselbe, „egal von wem“, und erzählt, wie der doppelte Maßstab in der Region ankommt.
 - [[DenkerVita/Natalie Amiri|Natalie Amiri]] — sieht aus dem Gottesstaat eine Militärdiktatur der Revolutionsgarden werden. Mirzaei beschreibt bei der Bundeszentrale für politische Bildung eine verwandte Verschiebung: Die Macht wandere von der religiösen Legitimation zu einem Zirkel um die Revolutionsgarden. Ob man das Militärdiktatur nennt, ist der Unterschied zwischen beiden.
 - [[DenkerVita/Kamran Safiarian|Kamran Safiarian]] — Eine Demokratie lasse sich nicht herbeibomben, sagt Safiarian; Mirzaei hält eine demokratische Transition derzeit für „schwierig bis hin zu sehr unwahrscheinlich“ und schont dabei Teheran nicht: Der Iran habe „einen erheblichen Anteil daran zu tragen, dass es dazu gekommen ist“.
+- [[DenkerVita/Bader Al-Saif|Bader Al-Saif]] — Der kuwaitische Historiker will wie sie eine Sicherheitsordnung, die Iran einschließt. Er lädt zuerst den Golf und Iran ein, sie nennt ausdrücklich auch Israel.
 
 ## Gedankenwelten-Notes
 - [[Diba Mirzaei — Irankrieg & Geschichte (Jung & Naiv 815)]]

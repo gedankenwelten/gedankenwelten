@@ -20,6 +20,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Jim Al-Khalili|Jim Al-Khalili]]** — Theoretischer Physiker (*1962 in Bagdad), Emeritus der University of Surrey, seit 2011 Gastgeber von *The Life Scientific* (BBC Radio 4); sucht Quanteneffekte im Lebendigen und hält den Zweifel für die Stärke der Wissenschaft; *Im Haus der Weisheit* (2011), *Der Quantenbeat des Lebens* (2015)
 
+**[[DenkerVita/Bader Al-Saif|Bader Al-Saif]]** — Historiker aus Kuwait, lehrt an der Kuwait University; wirbt für eine Welt ohne Pole und für eine Sicherheitsordnung am Golf, die Iran einschließt
+
 **[[DenkerVita/Renate Aris|Renate Aris]]** — Holocaust-Überlebende und Zeitzeugin (Dresden/Chemnitz), früher Kostümchefin beim DDR-Fernsehen; entging 1945 der Deportation, erzählt ohne Bitterkeit und lässt nichts weg
 
 **[[DenkerVita/Tamara Anthony|Tamara Anthony]]** — leitete 2019–2024 das ARD-Studio Peking, heute NDR Investigation, Mitgründerin von Hostwriter; was man nicht zeigen darf, gehört in den Bericht

@@ -329,6 +329,10 @@ Auslese ohne jemanden, der auswählt: Bei Oliver Trapps präbiotischen Katalysat
 
 Yaghi will bezahlt und in Ruhe gelassen werden, Mazzucato will dem Geld eine Aufgabe geben. Bei der Grundlagenforschung sind sie sich näher, als es klingt: Dort will auch sie keine Anteile, das Wissen soll frei fließen.
 
+### → [[Zeitgeist/Bader Al-Saif — Wir bleiben Nachbarn|Bader Al-Saif — Wir bleiben Nachbarn]]
+
+Warum Wasser am Golf eine Frage der Sicherheit ist, steht in der Nachbesprechung zu Bader Al-Saif: Kuwait gewinnt rund 90 Prozent seines Trinkwassers aus Entsalzungsanlagen, und im Krieg wurden solche Werke getroffen.
+
 ---
 
 ## Weiterdenken

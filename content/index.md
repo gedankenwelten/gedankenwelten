@@ -32,6 +32,10 @@ Die Gedankenwelten (luc)
 >
 > Milch lässt nicht mit sich verhandeln. Ingolfur Blühdorn hält auch das grüne, emanzipatorische Projekt für abgelaufen und sucht dessen Spuren bei der AfD.
 
+> **27.12.** — [[Zeitgeist/Bader Al-Saif — Wir bleiben Nachbarn|Bader Al-Saif — Wir bleiben Nachbarn]]
+>
+> Kuwait steht unter Beschuss, und ein Historiker von dort spricht über Regen, Wasser und die Frage, wie man mit einem Nachbarn lebt, der gerade auf einen schießt.
+
 > **27.12.** — [[Zeitgeist/Ulrich Schneider — Arm, aber keine Loser|Ulrich Schneider — Arm, aber keine Loser]]
 >
 > Die Arbeiter in seiner Straße hatten wenig Geld und hielten sich nicht für Verlierer. Ulrich Schneider über eine Kindheit in Oberhausen und die Frage, was Armut heute so klein macht.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Er leitete eine Bank und hätte wahrscheinlich nicht ganz erklären können, wie Geld entsteht. Dann las Günter Grzega nach. Was er daraus über Schulden, Löhne und Gemeinwohl schließt, trägt verschieden weit.
 
-> **27.12.** — [[Zeitgeist/Michael Kirby — Nordkorea und unser Dilemma|Michael Kirby — Nordkorea und unser Dilemma]]
->
-> Wie urteilt man über ein Land, in das man nicht hineindarf? Der Richter, der für die UN Nordkorea untersuchte, erzählt von offenen Anhörungen, einem Brief ohne Antwort und einem Wort, das er wegließ.
-
-> → *86 weitere in* [[Zeitgeist]]
+> → *87 weitere in* [[Zeitgeist]]
 
 ### Denker
 

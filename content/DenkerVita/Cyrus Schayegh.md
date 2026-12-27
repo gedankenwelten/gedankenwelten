@@ -100,6 +100,7 @@ Eine eigene Einschätzung hat er eingeschränkt. Lukas Leuzinger vom *Schweizer 
 - [[DenkerVita/Dror Etkes|Dror Etkes]] — Der israelische Rechercheur dokumentiert seit über zwanzig Jahren den Siedlungsbau im Westjordanland. Wie Schayegh setzt er auf Druck von außen. Schayegh will daneben die linke Zivilgesellschaft in Israel stärken; Etkes, der selbst zu ihr gehört, erwartet „überhaupt keine politische Lösung“ mehr, die aus Israel kommt.
 - [[DenkerVita/Anat Saragusti|Anat Saragusti]] — Schayeghs Cousine in Israel mag ihre Zeitung nicht mehr lesen, alles sei voller Lügen. Die Journalistin Saragusti, bei der israelischen Journalistengewerkschaft für Pressefreiheit zuständig, beschreibt die andere Seite: Redaktionen, die vieles aus Gaza nicht zeigten. Sie kämpft um die Presse, von der sich die Cousine abwendet. Die Verbindung ziehen wir; welche Zeitung gemeint ist, erzählt Schayegh nicht.
 - [[DenkerVita/Jörn Leonhard|Jörn Leonhard]] — Zwei Historiker, die nach der Gegenwart gefragt werden und vorsichtig antworten. Leonhard sagt, die Geschichte liefere keine Blaupause, sucht in ihr aber nach wiederkehrenden Mustern und fasst sie in zehn Thesen über das Ende von Kriegen. Schayegh denkt lieber in Fragen als in Szenarien und verfolgt, welche sich mit der Zeit klären.
+- [[DenkerVita/Bader Al-Saif|Bader Al-Saif]] — Beide verurteilen den Angriff auf Iran und Irans Angriffe auf die Nachbarn. Al-Saif zählt vom Golf aus seit den neunziger Jahren, Schayegh lässt die Spirale 1980 mit dem Schutzgesuch der Golfstaaten in Washington beginnen.
 
 ---
 

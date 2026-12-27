@@ -357,6 +357,10 @@ El-Gawhary will offen darüber reden, dass die zwei Lehren aus dem Holocaust kol
 
 Wer nur den Berühmten ihren Namen lässt, macht alle anderen zu Beispielen, schreibt Sontag über die Fotografie des Elends. El-Gawhary arbeitet dagegen an, eine Geschichte nach der anderen. Die Verbindung ziehen wir.
 
+### → [[Zeitgeist/Bader Al-Saif — Wir bleiben Nachbarn|Bader Al-Saif — Wir bleiben Nachbarn]]
+
+El-Gawhary sieht den Handel „Öl gegen Schutz“ in Scherben. Al-Saif, ein Historiker aus Kuwait, urteilte im März vorsichtiger und nannte das Modell der amerikanischen Stützpunkte im Dezember „nicht so optimal, wie wir dachten“. Beide wollen, dass die Region ihre Sicherheit selbst aushandelt.
+
 ---
 
 ## Weiterdenken

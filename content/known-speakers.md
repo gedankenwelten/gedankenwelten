@@ -3,6 +3,9 @@ title: Known Speakers — DenkerVita Index
 tags: [meta]
 ---
 
+## Bader Al-Saif
+**Status:** ✓ Vollanalyse → [[DenkerVita/Bader Al-Saif]]
+
 ## Leonardo da Vinci
 **Status:** ✓ Vollanalyse → [[DenkerVita/Leonardo da Vinci]]
 

@@ -6,6 +6,18 @@ tags:
   - links
 ---
 
+## Bader Al-Saif — Wir bleiben Nachbarn (2026)
+
+| | |
+|---|---|
+| **Vortrag** | [Gulf Security and Regional Order in the Shadow of the Iran Conflict](https://www.youtube.com/watch?v=HIHMhNia_34) (IDDF, Neu-Delhi, online, veröffentlicht 28.03.2026, englisch) |
+| **Von Al-Saif** | [Apolar Arabia?, CIDOB 2026](https://www.cidob.org/ca/publicacions/apolar-arabia-gulf-states-and-remaking-new-order) · [Armless Visions?, PRISME 2024](https://prismeinitiative.org/publications/quest-security-gcc-bader-al-saif/) |
+| **Lage am Golf** | [US-Kongressdienst, 03.06.2026](https://www.congress.gov/crs_external_products/R/PDF/R48971/R48971.2.pdf) · [France 24 zu Raketenstarts aus Kuwait](https://www.france24.com/en/middle-east/20260404-us-missiles-kuwait-iran-himars-launches-gmlrs-france24-investigation) · [Miller & Kardaş 2026](https://doi.org/10.1111/mepo.70111) |
+| **Wasser und Klima** | [CSIS 2026](https://www.csis.org/analysis/could-iran-disrupt-gulf-countries-desalinated-water-supplies) · [Zittis u. a. 2022](https://doi.org/10.1029/2021RG000762) · [Pal & Eltahir 2016](https://doi.org/10.1038/nclimate2833) |
+| **Notiz** | [[Zeitgeist/Bader Al-Saif — Wir bleiben Nachbarn]] |
+| **DenkerVita** | [[DenkerVita/Bader Al-Saif]] |
+| **Transkript** | `Gedankenwelten/Transkripte/AlSaif_Gulf_Security_HIHMhNia_34_Transkript.txt` |
+
 ## Ingolfur Blühdorn und Heinz Bude — Was, wenn wir falsch lagen? (2025)
 
 | | |

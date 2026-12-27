@@ -687,6 +687,10 @@ Das Muster-Fundament: Der Schlag trägt sein Gegenteil in sich (Yin-Yang) — un
 
 Das augenzwinkernde Schwester-Stück: Die hier ernst eingehegte „banale Obama-Erasure-Lesart" wird dort satirisch auf die Spitze getrieben — die Spannung zwischen Strenge und Spott ist der Reiz.
 
+### → [[Zeitgeist/Bader Al-Saif — Wir bleiben Nachbarn|Bader Al-Saif — Wir bleiben Nachbarn]]
+
+Eine Stimme vom Golf, die im Stimmenspektrum bisher fehlt: Bader Al-Saif, Historiker aus Kuwait, verurteilt den Krieg der USA und Israels und ebenso Irans Angriffe auf die Nachbarn. Im Dezember rechnete er mit einem Konflikt auf niedriger Flamme.
+
 ## Quellen
 
 **Presseschau 12.09.2026 — Bab al-Mandab (Stimmenspektrum des Befunds):**

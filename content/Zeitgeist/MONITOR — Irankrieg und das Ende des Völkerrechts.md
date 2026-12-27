@@ -342,6 +342,10 @@ Wenige Tage nach der Sendung bittet Trump die Verbündeten um Hilfe in der Stra�
 
 Was im März „noch geprüft“ wurde, fragt Jung im April und im Mai wieder nach. Der Vortrag zeigt die Antworten hintereinander, unsere Note liest die Protokolle dazu.
 
+### → [[Zeitgeist/Bader Al-Saif — Wir bleiben Nachbarn|Bader Al-Saif — Wir bleiben Nachbarn]]
+
+Mirzaei vermisst einen Ort, an dem alle Staaten der Region miteinander reden. Der kuwaitische Historiker Al-Saif, dessen Land von Iran beschossen wird, lädt Teheran zu einem gemeinsamen Entwurf ein.
+
 ---
 
 ## Weiterdenken
