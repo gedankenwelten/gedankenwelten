@@ -177,6 +177,10 @@ Postdemokratie von innen erzählt: Ein Ex-Abgeordneter beschreibt, wie die Entle
 
 - [[Zeitgeist/Tom Ockers — Schattenmacht BlackRock|Schattenmacht BlackRock]] — Crouchs Goldman-Sachs-Muster hat eine deutsche Fassung: Jörg Kukies kam von Goldman ins Finanzministerium und ging 2026 zu Morgan Stanley, Friedrich Merz kam aus dem Aufsichtsrat von BlackRock Deutschland ins Kanzleramt. Die Drehtür-Forschung findet dabei vor allem eingekauften Zugang, für Gegengeschäfte kaum Belege.
 
+### → [[Zeitgeist/Ingolfur Bluehdorn und Heinz Bude — Was wenn wir falsch lagen#Befreiung von der Mündigkeit|Ingolfur Blühdorn und Heinz Bude — Was, wenn wir falsch lagen?]]
+
+Eine andere Antwort auf dieselbe Leere. Bei Crouch entziehen Eliten der Demokratie den Inhalt. Ingolfur Blühdorn sieht auch Bürger am Werk, denen die Pflicht zur Mündigkeit zu schwer geworden ist.
+
 ---
 
 ## Weiterdenken

@@ -338,6 +338,10 @@ Zwei Monate vor Speit sprach Heitmeyer bei derselben Stiftung. Speit leiht sich 
 
 Was Speit für den Familientisch rät, macht Marina Weisband dort vor. Mit ihrem Onkel, der die AfD wählt, spricht sie nie über Rassismus. Sie fragt, wie es seiner Frau ohne die Arbeit geht, und sucht dann, wofür man zusammen kämpfen könnte. Jagoda Marinić hält dagegen: Sie hat an einem Esstisch erlebt, wie erst das Gespräch aufhörte und dann ein Land zerfiel.
 
+### → [[Zeitgeist/Ingolfur Bluehdorn und Heinz Bude — Was wenn wir falsch lagen#„Das sind nicht andere“|Ingolfur Blühdorn und Heinz Bude — Was, wenn wir falsch lagen?]]
+
+Speit wirft dem alternativen Milieu vor, seine autoritären Seiten übersehen zu haben. Blühdorn gehört diesem Milieu an und geht weiter: Das Misstrauen gegen Eliten und Wissenschaft habe es selbst gezüchtet. Der Faktencheck dort hält fest, wie weit das trägt.
+
 ---
 
 ## Weiterdenken

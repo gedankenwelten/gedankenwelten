@@ -221,6 +221,10 @@ Brosda veranschaulicht Habermas’ kontrafaktische Unterstellung mit Reemtsmas S
 
 Eine Antwort auf die Frage am Ende dieser Note, ob eine KI kommunikativ handeln kann: Köhler, selbst Soziologe, sagt mit Habermas nein. Ihr fehle die Wahrhaftigkeit, sie handle instrumentell und tarne sich als Gespräch.
 
+### → [[Zeitgeist/Ingolfur Bluehdorn und Heinz Bude — Was wenn wir falsch lagen#Weltsicht oder Wahrheit|Ingolfur Blühdorn und Heinz Bude — Was, wenn wir falsch lagen?]]
+
+Der Geltungsanspruch als Bühnenszene. Heinz Bude beharrt mit Habermas darauf, dass man für richtig halten muss, was man sagt. Sein Gast findet, das führe nicht weiter.
+
 ---
 
 ## Weiterdenken

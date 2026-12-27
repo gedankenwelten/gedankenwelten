@@ -94,6 +94,7 @@ Sein Gegner ist Jürgen Habermas — der größte Streit der deutschen Soziologi
 - [[DenkerVita/Dirk von Petersdorff]] — Petersdorff baut auf Luhmanns Kontingenzbegriff eine Lebenshaltung: Wenn alles auch anders sein könnte, wird Ironie zur Fähigkeit, die eigene Position ernst zu nehmen, ohne sie zu verabsolutieren. Was bei Luhmann Beschreibung bleibt, wird bei ihm eine Haltung der Leichtigkeit.
 - [[DenkerVita/Dietrich Bonhoeffer]] — Beide halten das Denken des Einzelnen für sozial bestimmt, Luhmann als Kontingenz der Systeme, Bonhoeffer als Dummheit, in die Menschen unter einer starken Machtentfaltung gebracht werden. Bonhoeffer zieht daraus eine Forderung: Gegen diese Dummheit hilft keine Belehrung, nur ein Akt der Befreiung. Luhmann verzichtet auf jede Forderung.
 - [[DenkerVita/Frank Rexroth|Frank Rexroth]] — Der Mittelalterhistoriker nennt Luhmanns Theorie der Kommunikation einen „ganz wichtigen Anker“ für seine Geschichte des wissenschaftlichen Denkens. Mit seinen kleinen Gruppen, in denen Zuneigung und Neid zählen, sieht er sich näher bei Georg Simmel als bei Max Weber.
+- [[DenkerVita/Ingolfur Bluehdorn|Ingolfur Blühdorn]] — Der Nachhaltigkeitsforscher übernimmt von ihm die Haltung, erst nach den stillen Annahmen einer Diagnose zu fragen. *„An der Stelle bin ich Luhmannianer“*, sagte er 2025 an der Schaubühne und meinte die Frage: Könnte es so sein, dass …?
 
 ---
 

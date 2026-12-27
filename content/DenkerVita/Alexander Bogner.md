@@ -112,6 +112,7 @@ Was er dabei selbst erlebte, erzählt er im Vortrag: Als Projektleiter bekam er 
 - [[DenkerVita/Hélène Landemore|Hélène Landemore]] — Für Landemore ist Demokratie auch darum gut, weil viele eher richtig entscheiden als wenige. Bogners Warnung vor dem Politischen als Wissensfrage trifft diese Begründung, so unsere Lesart; dass Bürger beraten sollen, trennt beide nicht.
 - [[DenkerVita/Mai Thi Nguyen-Kim|Mai Thi Nguyen-Kim]] — Nguyen-Kim lässt los, wo Bogner das Gespräch sucht: Wer sie abgestempelt hat, den erreiche sie nicht mehr, vielleicht aber jemand, der ihm nahesteht.
 - [[DenkerVita/Karl Lauterbach|Karl Lauterbach]] — Lauterbach will der Wissenschaft mehr Einfluss auf die Politik geben und kämpfte für die deutsche Impfpflicht. Bogner nimmt die österreichische als Beispiel dafür, wie Politik durch Wissenschaft alternativlos erscheint. Die Gegenüberstellung ist unsere.
+- [[DenkerVita/Ingolfur Bluehdorn|Ingolfur Blühdorn]] — Beide warnen davor, politischen Streit als Streit um Wissen zu führen. Bogner hält am gesicherten Kern der Wissenschaft fest, Blühdorn nennt das ökologische Denken im Ganzen eine Weltsicht. Die Gegenüberstellung ist unsere.
 
 ---
 

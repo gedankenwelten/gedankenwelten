@@ -406,6 +406,12 @@ Wie sich ein Habitus fortpflanzt, zeigt der Film an Kindern, die auch den sinnlo
 
 Reckwitz sucht eine Verlustpolitik, die ohne Schuldige auskommt. Kehnel antwortet mit einem Vogel, der rechtzeitig Abschied nimmt, und Göpel mit dem Gedanken, das Alte in den Kohlerevieren „mit Ehre“ zu bestatten.
 
+### → [[Zeitgeist/Ingolfur Bluehdorn und Heinz Bude — Was wenn wir falsch lagen#Eine Korrektur, oder etwas Neues?|Ingolfur Blühdorn und Heinz Bude — Was, wenn wir falsch lagen?]]
+
+Reckwitz sucht nach einem Fortschritt, der mit Verlusten umgehen kann. Ingolfur Blühdorn glaubt nicht, dass sich das alte Projekt reparieren lässt, und sieht eine dritte Moderne kommen, in der die Stärkeren gewinnen.
+
+---
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

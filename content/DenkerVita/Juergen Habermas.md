@@ -128,6 +128,7 @@ Ob er am Ende der „Staatsphilosoph“ der Bundesrepublik war, darüber gehen d
 - [[DenkerVita/Joschka Fischer|Joschka Fischer]] — Saß um 1968 hinten in seinem Seminar. Als Außenminister, sagt er, habe er erst begriffen, was Habermas im Historikerstreit durchgesetzt hatte.
 - [[DenkerVita/John Dewey|John Dewey]] — der amerikanische Pragmatist, für den Demokratie vor allem eine Form gemeinsam geteilter und mitgeteilter Erfahrung war; die Nähe zur Verständigung als Grund der Demokratie ist unsere Einordnung (→ [[Scott Stroud — Ambedkar, Dewey und die soziale Demokratie]])
 - [[DenkerVita/Bernd Ladwig|Bernd Ladwig]] — Stützt auf ihn den Gedanken, dass man Gesetze aus Einsicht befolgen können muss, auch wenn man es aus anderen Gründen tut. Seinen Nachruf überschrieb er 2026 mit „Kein Freund von Harmlosigkeiten“.
+- [[DenkerVita/Ingolfur Bluehdorn|Ingolfur Blühdorn]] — Rechnet mit einer Hoffnung ab, die er mit Habermas geteilt hat: dass eine aktive Zivilgesellschaft leistet, was der Staat nicht schafft. An den Warnungen vor der Unregierbarkeit sei *„in gewisser Hinsicht was dran“* gewesen.
 
 ---
 

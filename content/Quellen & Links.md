@@ -6,6 +6,19 @@ tags:
   - links
 ---
 
+## Ingolfur Blühdorn und Heinz Bude — Was, wenn wir falsch lagen? (2025)
+
+| | |
+|---|---|
+| **Gespräch** | [Streit ums Politische: »Was, wenn wir falsch lagen?«](https://www.youtube.com/watch?v=G5Y0grkCsaE) (Schaubühne Berlin, 15.09.2025) · [Programmseite der Reihe](https://www.schaubuehne.de/de/seiten/streit-ums-politische-2025-26was-wenn-wir-falsch-lagen.html) |
+| **Blühdorn** | [Am Abgrund einer alten Welt](https://www.wu.ac.at/fileadmin/wu/d/i/ign/Philomag_SH31_2025-Edition_Bl%C3%BChdorn.pdf) · [taz, 03.05.2025](https://taz.de/Soziologe-ueber-Krise-der-Oeko-Bewegung/!6070968/) |
+| **Kritik** | [Wagner, Soziopolis 2024](https://www.soziopolis.de/zeitenwende-einmal-anders.html) · [Degele, Soziopolis 2026](https://www.soziopolis.de/widersprueche-organisieren.html) · [Nutt, Frankfurter Rundschau 2024](https://www.fr.de/kultur/literatur/ingolfur-bluehdorns-unhaltbarkeit-ueber-die-zukunft-der-gesellschaft-wenn-die-apokalypse-ausbleibt-93488136.html) |
+| **Klimapolitik und Wahl** | [Colantone u. a. 2024](https://doi.org/10.1017/s0003055423000308) · [Voeten 2024](https://doi.org/10.1177/00104140241237468) · [ZEW 2025](https://www.zew.de/fileadmin/FTP/policybrief/de/pb07-25.pdf) |
+| **Beteiligung** | [Theuwis u. a. 2025](https://doi.org/10.1111/1475-6765.12722) · [Lage u. a. 2023](https://doi.org/10.1016/j.erss.2023.103254) · [Pfeffer u. a. 2026](https://doi.org/10.1038/s41558-026-02755-1) · [Lindvall & Karlsson 2023](https://doi.org/10.1080/14693062.2023.2256697) |
+| **Notiz** | [[Zeitgeist/Ingolfur Bluehdorn und Heinz Bude — Was wenn wir falsch lagen]] |
+| **DenkerVita** | [[DenkerVita/Ingolfur Bluehdorn]] · [[DenkerVita/Heinz Bude]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Bude_Bluehdorn_Falsch_Lagen_G5Y0grkCsaE_Transkript.txt` |
+
 ## NANO Talk — Digitaler Kolonialismus (2026)
 
 | | |

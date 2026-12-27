@@ -411,6 +411,10 @@ Für Ziegler geht Nietzsche über die Aufklärung hinaus: Sie habe die Religion 
 ### → [[Walther Ziegler — Kant in 60 Minuten]]
 Der Rest des Hauses: was wir wissen können, was wir tun sollen, und warum Kant ein Recht auf Widerstand ablehnte.
 
+### → [[Zeitgeist/Ingolfur Bluehdorn und Heinz Bude — Was wenn wir falsch lagen#Befreiung von der Mündigkeit|Ingolfur Blühdorn und Heinz Bude — Was, wenn wir falsch lagen?]]
+
+Kant fordert den Mut, sich des eigenen Verstandes zu bedienen. Ingolfur Blühdorn beschreibt eine Gesellschaft, die den Mut hat und die Verantwortung loswerden will, das eigene Milieu eingeschlossen.
+
 ---
 
 ## Weiterdenken

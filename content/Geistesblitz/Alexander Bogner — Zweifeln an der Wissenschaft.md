@@ -317,6 +317,10 @@ Lesch erklärt das Misstrauen mit dem Blickwinkel: Die Öffentlichkeit sehe nur 
 
 Bogner beschreibt ein Pult, an dem Wissenschaft und Regierung nebeneinanderstehen, bis man sie verwechselt. Im Oktober 2026 sitzt in Berlin die Wissenschaft allein auf dem Podium, sagt, dass sie nichts vorschreiben kann, und ein Journalist fragt, wer es denn könnte. Diesmal fehlt die Politik, das ist unsere Lesart.
 
+### → [[Zeitgeist/Ingolfur Bluehdorn und Heinz Bude — Was wenn wir falsch lagen#Weltsicht oder Wahrheit|Ingolfur Blühdorn und Heinz Bude — Was, wenn wir falsch lagen?]]
+
+Ingolfur Blühdorn rät der Umweltbewegung, ihr Denken wieder als Weltsicht zu behandeln und nicht als Wahrheit. Das liegt nah bei Bogners Warnung, nur fehlt auf der Bühne die Trennung, auf die es Bogner ankommt: zwischen dem Befund und dem, was aus ihm folgen soll.
+
 ---
 
 ## Weiterdenken

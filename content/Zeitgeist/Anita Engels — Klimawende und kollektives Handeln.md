@@ -456,6 +456,10 @@ Engels nennt die Hitzetoten des Sommers 2026, über die kaum gesprochen werde. D
 
 Lesch beschreibt aus Erfahrung, was hier gemessen steht: Wer laut sagt, was er denkt, findet manchmal Verbündete, die Ähnliches dachten und sich nicht trauten.
 
+### → [[Zeitgeist/Ingolfur Bluehdorn und Heinz Bude — Was wenn wir falsch lagen#Hat die Klimapolitik die Rechten groß gemacht?|Ingolfur Blühdorn und Heinz Bude — Was, wenn wir falsch lagen?]]
+
+Engels will die Gründe des Scheiterns umdrehen, Ingolfur Blühdorn hält auch das Projekt dahinter für abgelaufen. Die Nachbesprechung dort fragt, was die Klimapolitik den Rechten wirklich eingebracht hat, von Mailand bis zum Heizungsstreit.
+
 ---
 
 ## Weiterdenken

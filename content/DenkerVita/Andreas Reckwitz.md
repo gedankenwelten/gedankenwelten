@@ -128,6 +128,8 @@ Genau darin liegt aber auch seine Stärke: Er liefert Vokabular für Erfahrungen
 
 **[[DenkerVita/Juergen Dinkel|Jürgen Dinkel]]** — Der Historiker widerspricht: Für Erbrecht und Familie treffe die Rede von den „Gesellschaften der Singularitäten“ nicht zu, im Kern seien die Gesellschaften des 20. und 21. Jahrhunderts Erben- und Familiengesellschaften ([L.I.S.A.](https://lisa.gerda-henkel-stiftung.de/interview_dinkel_erben)).
 
+**[[DenkerVita/Ingolfur Bluehdorn|Ingolfur Blühdorn]]** — Harry Nutt stellte die beiden 2024 in der [Frankfurter Rundschau](https://www.fr.de/kultur/literatur/ingolfur-bluehdorns-unhaltbarkeit-ueber-die-zukunft-der-gesellschaft-wenn-die-apokalypse-ausbleibt-93488136.html) nebeneinander: Reckwitz halte Reparaturen für möglich, Blühdorn räume solche Hoffnungen ab.
+
 ---
 
 ## Gedankenwelten-Notes

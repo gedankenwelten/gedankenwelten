@@ -327,6 +327,10 @@ Die umgekehrte Szene: Harry Pfau bekommt zehn Euro von einem Obdachlosen, und f�
 
 Der Gedanke, den Bleisch hier am Schaffner anführt, in Rosas eigenen Worten: Eine Regel ist Teil der Situation. Er nennt dort auch die Kehrseite, etwa Arbeitgeber, die sich auf sein Buch berufen und beim Arbeitsschutz mehr Spielraum wollen.
 
+### → [[Zeitgeist/Ingolfur Bluehdorn und Heinz Bude — Was wenn wir falsch lagen#„Ihr klaut uns die Zukunft“|Ingolfur Blühdorn und Heinz Bude — Was, wenn wir falsch lagen?]]
+
+Noch eine Selbstkritik aus der ökologischen Szene, mit anderem Befund. Welzer fehlen die benannten Gegner, Ingolfur Blühdorn stört das Entweder-oder: Wer nur Rettung oder Untergang anbot, bekam irgendwann zu hören, er klaue anderen die Zukunft.
+
 ---
 
 ## Weiterdenken

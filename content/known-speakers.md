@@ -761,6 +761,9 @@ Humboldt aktualisiert diesen Index automatisch nach jeder Tiefenanalyse.
 ## Herfried Münkler
 **Status:** ✓ Vollanalyse — [[DenkerVita/Herfried Münkler]]
 
+## Ingolfur Blühdorn
+**Status:** ✓ Vollanalyse → [[DenkerVita/Ingolfur Bluehdorn]]
+
 ## Ingrid Brodnig
 **Status:** ✓ Vollanalyse → [[DenkerVita/Ingrid Brodnig]]
 

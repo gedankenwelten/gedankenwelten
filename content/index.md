@@ -24,6 +24,10 @@ Die Gedankenwelten (luc)
 
 ### Zeitgeist
 
+> **27.12.** — [[Zeitgeist/Ingolfur Bluehdorn und Heinz Bude — Was wenn wir falsch lagen|Ingolfur Blühdorn und Heinz Bude — Was, wenn wir falsch lagen?]]
+>
+> Milch lässt nicht mit sich verhandeln. Ingolfur Blühdorn hält auch das grüne, emanzipatorische Projekt für abgelaufen und sucht dessen Spuren bei der AfD.
+
 > **27.12.** — [[Zeitgeist/Ulrich Schneider — Arm, aber keine Loser|Ulrich Schneider — Arm, aber keine Loser]]
 >
 > Die Arbeiter in seiner Straße hatten wenig Geld und hielten sich nicht für Verlierer. Ulrich Schneider über eine Kindheit in Oberhausen und die Frage, was Armut heute so klein macht.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Daten statt Gold, Kabel statt Schiffe, und keine Armee weit und breit. Ein Kolonialismusforscher, eine Politologin und ein KI-Philosoph prüfen ein großes Wort.
 
-> **26.12.** — [[Zeitgeist/ARTE — Chronisch krank, chronisch ignoriert|ARTE — Chronisch krank, chronisch ignoriert: Wie eine Krankheit aus dem Blick geriet]]
->
-> Eine Regisseurin, die nicht mehr stehen kann, macht im Liegen einen Film über Menschen wie sie. Er fragt, wie die Medizin eine Krankheit jahrzehntelang übersehen konnte.
-
-> → *84 weitere in* [[Zeitgeist]]
+> → *85 weitere in* [[Zeitgeist]]
 
 ### Denker
 

@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*500 Notes — automatisch generiert · nach Thema sortiert*
+*501 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -160,6 +160,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/ARTE — Hybrider Angriff Putins Krieg gegen Europas Osten|Hybrider Angriff — Wie Putin Europas Osten destabilisiert]] — Ein stiller Krieg ohne Panzer — Sabotage, Gift und Desinformation ziehen durch vier EU-Länder. Wo endet der Befund, wo beginnt die Erzählung, die selbst mit Angst arbeitet?
 - [[Zeitgeist/Ibram X. Kendi — Great Replacement Theory und der Weg zur Wahlautokratie|Ibram X. Kendi — Great Replacement Theory und der Weg zur Wahlautokratie]] — Wer Angst hat, ersetzt zu werden, fürchtet keine weißen Einwanderer. Für Ibram X. Kendi geht es bei der Great Replacement Theory um Rasse, und sie ebnet den Weg zur Wahlautokratie.
 - [[Zeitgeist/Igor Levit — Sucht euch eure eigenen Antworten|Igor Levit — Sucht euch eure eigenen Antworten]] — Im Landtag tönt die Stimme einer Toten aus einem Koffer, die AfD nennt sich Schutzmacht jüdischen Lebens. Der Pianist Igor Levit will weder das eine noch das andere. Er fragt: Was ist eure Idee?
+- [[Zeitgeist/Ingolfur Bluehdorn und Heinz Bude — Was wenn wir falsch lagen|Ingolfur Blühdorn und Heinz Bude — Was, wenn wir falsch lagen?]] — Milch lässt nicht mit sich verhandeln. Ingolfur Blühdorn hält auch das grüne, emanzipatorische Projekt für abgelaufen und sucht dessen Spuren bei der AfD.
 - [[Zeitgeist/Innenausschuss — Reform des Nachrichtendienstrechts|Innenausschuss — Reform des Nachrichtendienstrechts]] — Darf ein Dienst, der heimlich sammelt, auch heimlich handeln? Acht Sachverständige streiten vier Stunden lang über die größte Reform der deutschen Nachrichtendienste.
 - [[Zeitgeist/Irina Scherbakowa und Alice Bota — Erinnern ist Widerstand|Irina Scherbakowa und Alice Bota — Erinnern ist Widerstand]] — Wer weiß, dass draußen jemand an ihn denkt, übersteht die Einzelhaft anders: Die Memorial-Gründerin und die ZEIT-Reporterin über Gefangene, Briefe und ein Land, das seine Toten nicht nennen darf.
 - [[Zeitgeist/Irina Scherbakowa — Der lange Schatten des Stalinismus|Irina Scherbakowa — Der lange Schatten des Stalinismus]] — Der Terror hat Russland Angst, Misstrauen und Doppeldenken gelehrt, und weil niemand das Erbe aufarbeitete, konnte Putin es wieder benutzen: die Memorial-Historikerin über ein Land im Kreis.

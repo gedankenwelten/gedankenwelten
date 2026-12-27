@@ -290,6 +290,10 @@ Budes Kränkung und Hensels Konflikt stehen dort neben den anderen Antworten und
 
 Was aus Hensels Vorsprung wird, wenn die jungen Frauen gehen, erzählt Ramona Wuttig. Zurück blieben Männer, die sich eine Familie wünschen und niemanden dafür finden. Die Nachbesprechung dort zeigt, dass so große Lücken selten sind und die Frauen heute eher in ostdeutsche Städte ziehen als in den Westen.
 
+### → [[Zeitgeist/Ingolfur Bluehdorn und Heinz Bude — Was wenn wir falsch lagen|Ingolfur Blühdorn und Heinz Bude — Was, wenn wir falsch lagen?]]
+
+Ein Jahr vorher, dieselbe Bühne. Bude fragt dort nicht die Gekränkten, sondern das eigene Milieu, und Ingolfur Blühdorn antwortet: In der AfD stecke auch etwas von dem, was die Alternativbewegung eingeübt hat.
+
 ---
 
 ## Weiterdenken

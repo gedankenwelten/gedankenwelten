@@ -88,6 +88,7 @@ Wir ordnen sie einer sozialwissenschaftlichen Klimaforschung zu, die die fossile
 - [[DenkerVita/Thomas Biebricher]] — Engels vermisst eine konservative Klimapolitik, die Verantwortung übernimmt. Biebricher nennt das Klima ein ureigenstes Thema der Konservativen und hält es für einen Fehler, dass die Union es den Grünen überließ.
 - [[DenkerVita/Alexander Bogner]] — Zwei Soziologen an der Grenze zwischen Wissenschaft und Politik. Bogner warnt vor der Epistemisierung des Politischen, in der Studien den Streit über Werte ersetzen. Engels, die bei Peter Weingart zum Klimadiskurs zwischen Wissenschaft, Politik und Medien forschte, sagt aus der Politikberatung Ähnliches: Nach der naturwissenschaftlichen Mitteilung beginne die Aushandlung.
 - [[DenkerVita/Elinor Ostrom]] — Ostrom verlangte einen Staat, der die Selbstorganisation anerkennt; Engels' Nahwärmenetz scheiterte, als sich die Förderbedingungen dreimal änderten, so unsere Einordnung.
+- [[DenkerVita/Ingolfur Bluehdorn|Ingolfur Blühdorn]] — Zwei nüchterne Erklärungen, warum die Klimawende stockt. Engels will die Gründe umdrehen, Blühdorn hält das Projekt selbst für abgelaufen, so unsere Gegenüberstellung.
 
 ## Gedankenwelten-Notes
 
