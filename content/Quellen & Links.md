@@ -6,6 +6,19 @@ tags:
   - links
 ---
 
+## Günter Grzega — Ein Bankvorstand über Geld und Schulden (2026)
+
+| | |
+|---|---|
+| **Gespräch** | [Ex-Bankchef erklärt, was im System schiefläuft](https://www.youtube.com/watch?v=znD8SwMhu4E) (Mister Progressiv, 30.04.2026) · [gekürzter Text bei Makroskop](https://makroskop.eu/192026/gemeinwohlokonom-gunter-grzega-wir-hatten-ein-echtes-aha-erlebnis/) |
+| **Geldschöpfung** | [Bundesbank, Monatsbericht April 2017](https://www.bundesbank.de/resource/blob/614448/c0acb63e33120467bbb3615c63dc7e1a/mL/2017-04-geldschoepfungsprozess-data.pdf) · [Bundesbank-Lehrbuch, Abschnitt 3.4](https://publikationen.bundesbank.de/publikationen-de/schule-bildung/geld-und-geldpolitik-921580?article=3-banken-und-buchgeld-922604) · [Artikel 123 AEUV](https://dejure.org/gesetze/AEUV/123.html) |
+| **Löhne der Siebziger** | [Land 2008](https://sofi.uni-goettingen.de/fileadmin/Peter_Bartelheimer/SOEB/II/Abt1/soeb_arbeitspapier_2008_4_lohnentwicklung_und_internat_vergleich.pdf) · [IW-Trends 1/2024](https://www.iwkoeln.de/fileadmin/user_upload/Studien/IW-Trends/PDF/2024/IW-Trends_2024-01-08-Lesch-50-Jahre.pdf) |
+| **Schuldenregeln** | [Potrafke 2025](https://doi.org/10.1016/j.jimonfin.2025.103286) · [Heinemann u. a. 2018](https://doi.org/10.1016/j.ejpoleco.2017.03.008) · [Heimberger 2022](https://doi.org/10.1111/joes.12536) |
+| **Gemeinwohl-Bilanz** | [Bericht der Sparda-Bank München 2013](https://stephangrabmeier.de/wp-content/uploads/2015/05/sparda_muenchen_gemeinwohlbericht_062013.pdf) · [Wiefek & Heinitz 2021](https://doi.org/10.3390/su13031592) · [Meynhardt & Fröhlich 2017](https://doi.org/10.5771/0344-9777-2017-2-3-152) |
+| **Notiz** | [[Zeitgeist/Guenter Grzega — Ein Bankvorstand ueber Geld und Schulden]] |
+| **DenkerVita** | [[DenkerVita/Guenter Grzega]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Grzega_Bankchef_System_Whisper.vtt` |
+
 ## Igor Levit — Sucht euch eure eigenen Antworten (2026)
 
 | | |

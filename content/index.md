@@ -22,6 +22,30 @@ Die Gedankenwelten (luc)
 
 *Alles fließt — auch eine Gedankenwelt. Hier sammelt sich, was zuletzt entstanden ist.*
 
+### Zeitgeist
+
+> **27.12.** — [[Zeitgeist/Guenter Grzega — Ein Bankvorstand ueber Geld und Schulden|Günter Grzega — Ein Bankvorstand über Geld und Schulden]]
+>
+> Er leitete eine Bank und hätte wahrscheinlich nicht ganz erklären können, wie Geld entsteht. Dann las Günter Grzega nach. Was er daraus über Schulden, Löhne und Gemeinwohl schließt, trägt verschieden weit.
+
+> **26.12.** — [[Zeitgeist/ARTE — Chronisch krank, chronisch ignoriert|ARTE — Chronisch krank, chronisch ignoriert: Wie eine Krankheit aus dem Blick geriet]]
+>
+> Eine Regisseurin, die nicht mehr stehen kann, macht im Liegen einen Film über Menschen wie sie. Er fragt, wie die Medizin eine Krankheit jahrzehntelang übersehen konnte.
+
+> **26.12.** — [[Zeitgeist/Leopoldina — Was nach der Infektion bleibt|Leopoldina — Was nach der Infektion bleibt]]
+>
+> Wer eine Infektion überstanden hatte, galt lange als gesund. Drei Forschende erklären, warum das nicht stimmt, was sie über Long Covid wissen und was sie nur empfehlen können.
+
+> **26.12.** — [[Zeitgeist/Wielga-Skolimowska, Gorschlueter, Guggolz — Unter Druck|Wielga-Skolimowska, Gorschlüter, Guggolz — Unter Druck]]
+>
+> Ein Kurator ruft zum Boykott auf, eine Partei verlangt ein Bekenntnis, ein Ministerium fragt den Geheimdienst. Drei aus dem Kulturbetrieb erzählen, wie es sich dazwischen arbeitet.
+
+> **26.12.** — [[Zeitgeist/Lindemann, Fay, Scheibenbogen — Existieren oder leben|Annette Lindemann, Evelyn Fay und Carmen Scheibenbogen — Existieren oder leben: Long Covid und ME/CFS]]
+>
+> Sie liegen im Dunkeln, manche seit Jahren, und müssen beweisen, dass sie krank sind. Zwei Mütter, eine Ärztin und ein Journalist über das, was von der Pandemie geblieben ist.
+
+> → *81 weitere in* [[Zeitgeist]]
+
 ### Denker
 
 > **27.12.** — [[Denker/Wolfram Eilenberger — Die größte Lüge der Philosophie|Wolfram Eilenberger — Die größte Lüge der Philosophie]]
@@ -48,6 +72,10 @@ Die Gedankenwelten (luc)
 
 ### Panorama
 
+> **27.12.** — [[Panorama/Was ist Wohlstand|Was ist Wohlstand?]]
+>
+> Costa Rica ist ärmer als die USA und lebt länger; seit 1991 ist Deutschlands BIP doppelt so stark gewachsen wie sein Wohlfahrtsindex. Drei Fragen dazu, was Wohlstand ist: Geld, Zufriedenheit oder ein Maß, auf das man sich erst einigen muss.
+
 > **27.12.** — [[Panorama/Wer macht die Meinung|Wer macht die Meinung?]]
 >
 > Lenkt jemand die öffentliche Meinung, oder lenkt die Routine? Sechs offene Fragen zu Redaktionen, Besitzern, Plattformen, Staaten und Unterhaltung, und dazu, wann Misstrauen gegen Medien wach hält und wann es blind macht.
@@ -56,43 +84,15 @@ Die Gedankenwelten (luc)
 >
 > Wofür ist das Labor verantwortlich, wer bezahlt es, wie weit darf man ihm glauben, und was ändert die Maschine daran? Fünf offene Fragen an die Forschung und die Stimmen, die sich an ihnen reiben.
 
+> **27.12.** — [[Panorama/Wer zahlt fuer den Exportueberschuss|Wer zahlt für den Exportüberschuss?]]
+>
+> Der Überschuss des einen ist das Defizit des anderen, das bestreitet niemand. Wer die Rechnung trägt, ist offen: die Nachbarn, die eigenen Beschäftigten oder die Sparer, deren Geld im Ausland schlecht angelegt wurde?
+
 > **26.12.** — [[Panorama/Wirkt Protest|Wirkt Protest?]]
 >
 > Wer laut wird, wird gehört, aber nicht unbedingt verstanden. Drei offene Fragen dazu, was Protest bewirkt: die Straße, die Störung und die Gewalt, mit dem Stand der Forschung und den Stimmen, die sich daran reiben.
 
-> **26.12.** — [[Panorama/Wie werden gewoehnliche Menschen zu Taetern|Wie werden gewöhnliche Menschen zu Tätern?]]
->
-> Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
-
-> **26.12.** — [[Panorama/Was darf man in Deutschland sagen und zeigen|Was darf man in Deutschland sagen und zeigen?]]
->
-> Fast die Hälfte der Deutschen redet lieber vorsichtig, dabei erlaubt das Recht mehr, als viele denken. Fünf offene Fragen zu Strafe, Schweigen, Absagen, Fördergeld und Kunst.
-
 > → *32 weitere in* [[Panorama]]
-
-### Zeitgeist
-
-> **26.12.** — [[Zeitgeist/ARTE — Chronisch krank, chronisch ignoriert|ARTE — Chronisch krank, chronisch ignoriert: Wie eine Krankheit aus dem Blick geriet]]
->
-> Eine Regisseurin, die nicht mehr stehen kann, macht im Liegen einen Film über Menschen wie sie. Er fragt, wie die Medizin eine Krankheit jahrzehntelang übersehen konnte.
-
-> **26.12.** — [[Zeitgeist/Leopoldina — Was nach der Infektion bleibt|Leopoldina — Was nach der Infektion bleibt]]
->
-> Wer eine Infektion überstanden hatte, galt lange als gesund. Drei Forschende erklären, warum das nicht stimmt, was sie über Long Covid wissen und was sie nur empfehlen können.
-
-> **26.12.** — [[Zeitgeist/Wielga-Skolimowska, Gorschlueter, Guggolz — Unter Druck|Wielga-Skolimowska, Gorschlüter, Guggolz — Unter Druck]]
->
-> Ein Kurator ruft zum Boykott auf, eine Partei verlangt ein Bekenntnis, ein Ministerium fragt den Geheimdienst. Drei aus dem Kulturbetrieb erzählen, wie es sich dazwischen arbeitet.
-
-> **26.12.** — [[Zeitgeist/Lindemann, Fay, Scheibenbogen — Existieren oder leben|Annette Lindemann, Evelyn Fay und Carmen Scheibenbogen — Existieren oder leben: Long Covid und ME/CFS]]
->
-> Sie liegen im Dunkeln, manche seit Jahren, und müssen beweisen, dass sie krank sind. Zwei Mütter, eine Ärztin und ein Journalist über das, was von der Pandemie geblieben ist.
-
-> **26.12.** — [[Zeitgeist/Heike Kleffner — An der Seite der Angegriffenen|Heike Kleffner — An der Seite der Angegriffenen]]
->
-> Wer rechte Gewalt erlebt, wartet oft Jahre auf ein Urteil. Heike Kleffner erzählt von einem Jungen, einem zerschlagenen Bierglas und Menschen, die beim Warten dableiben.
-
-> → *80 weitere in* [[Zeitgeist]]
 
 ### Geistesblitz
 

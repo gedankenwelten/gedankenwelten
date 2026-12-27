@@ -85,6 +85,7 @@ Zwei Einwände gehören ebenfalls zum Bild. Das Dezernat Zukunft finanziert sich
 - [[DenkerVita/Clara Mattei|Clara Mattei]] — Ihr schärfster Gegenpol: Für Mattei ist Sparpolitik ein Werkzeug gegen die Arbeit, das keine bessere Begründung entkräftet; Sigl-Glöckner setzt auf Aufklärung und Unternehmer als Verbündete.
 - [[DenkerVita/Maja Goepel|Maja Göpel]] — Göpel las *Gutes Geld* auf der Leuphana-Bühne mit Pettit und Sen als Gerüst; beide denken vom Wozu des Geldes her und trennen sich an der Rüstung: für Göpel bedauerliche Ausgabe, für Sigl-Glöckner notwendig und schlecht eingekauft.
 - [[DenkerVita/Marcel Fratzscher|Marcel Fratzscher]] — Nächster Verwandter im Werkzeug (Ausgabenregel statt Schuldenquote); Fratzscher behält die Logik der Schuldentragfähigkeit, Sigl-Glöckner fordert mit Isabella Weber Vollbeschäftigung als gleichwertiges Verfassungsziel.
+- [[DenkerVita/Guenter Grzega|Günter Grzega]] — Hält die staatliche Jobgarantie, vor der sie warnt, für eine gute Aufgabe der Gemeinden.
 
 ## Gedankenwelten-Notes
 

@@ -2,7 +2,7 @@
 title: "Was ist Wohlstand?"
 date: 2026-10-15
 erstellt: 2026-10-15
-aktualisiert: 2026-12-25
+aktualisiert: 2026-12-27
 description: "Costa Rica ist ärmer als die USA und lebt länger; seit 1991 ist Deutschlands BIP doppelt so stark gewachsen wie sein Wohlfahrtsindex. Drei Fragen dazu, was Wohlstand ist: Geld, Zufriedenheit oder ein Maß, auf das man sich erst einigen muss."
 raetsel: "Drei liegen satt unter dem Baum und schauen weg. Drüben teilen zwei ein Brot."
 panorama-art: wachsend
@@ -90,6 +90,8 @@ Die Gegenrechnung kommt aus der Ökonomik selbst. Ein Wohlfahrtsmaß aus Konsum,
 
 Wie umkämpft schon das BIP selbst ist, zeigt der Streit um das, was fehlt. Wer Deutschlands Verlust seit 2019 beziffern will, muss einen Pfad wählen, an dem er misst: den Trend der guten Jahre, wie Tom Krebs, oder das amtlich geschätzte Potenzial, das selbst dem tatsächlichen Output hinterherläuft ([Coibion, Gorodnichenko & Ulate 2018](https://doi.org/10.1353/eca.2018.0020)). Je nach Wahl fehlen elf Prozent oder gut zwei. Das Maß entscheidet mit, wie groß eine Krise ist, und damit, wie viel Politik ihr antworten muss.
 
+Man kann auch den einzelnen Betrieb anders messen. Die Gemeinwohl-Bilanz vergibt Punkte für Menschenwürde, Solidarität, Umwelt und Mitsprache. In acht deutschen Unternehmen, die eine veröffentlicht haben, waren die Beschäftigten dort zufriedener, wo sie besser ausfiel ([Wiefek & Heinitz 2021](https://doi.org/10.3390/su13031592), Befragung von 332 Menschen; was Ursache ist, bleibt offen). Timo Meynhardt und Andreas Fröhlich fragen, wer die Maßstäbe eigentlich festgelegt hat, und sprechen von einem Legitimationsdefizit ([2017](https://doi.org/10.5771/0344-9777-2017-2-3-152)).
+
 **Die Stimmen**
 
 - **[[Maja Goepel und Achim Truger — Wachstum NEU DENKEN#Das Buch, das niemand aufschlägt|Achim Truger]]:** Die Indikatoren gibt es längst, der Sachverständigenrat hat sie gebaut und nicht benutzt, *„es bestimmt dann gar nicht das eigene Handeln“*.
@@ -101,8 +103,9 @@ Wie umkämpft schon das BIP selbst ist, zeigt der Streit um das, was fehlt. Wer 
 - **[[Isabella Weber — Antifaschistische Wirtschaftspolitik#Markt und Selbstwert|Isabella Weber]]:** *„Den Menschen wurde über Jahrzehnte erzählt, dass ihr Wert sich am Markt definiert“*; die Messlatte bestimmt, wer sich wertlos fühlt.
 - **[[Andreas Reckwitz — Fortschritt NEU DENKEN#Überfluss und Freiheit — und die Grenzen des Doppelhorizonts|Andreas Reckwitz]]:** Neue Kennzahlen und Lebensqualität statt Wachstum sind richtig und *„nicht genug“*; der blinde Fleck ist der Umgang mit Verlust.
 
-<details><summary>Weitere Stimmen (8)</summary>
+<details><summary>Weitere Stimmen (9)</summary>
 
+- **[[Zeitgeist/Guenter Grzega — Ein Bankvorstand ueber Geld und Schulden#Zweierlei Bilanz|Günter Grzega]]:** Neben die Finanzbilanz gehört eine zweite, die fragt, ob ein Unternehmen den Menschen, der Umwelt und dem Frieden dient; als die Zinsen ins Minus fielen, hatte bei seiner früheren Bank aber wieder die erste Vorrang.
 - **[[Zeitgeist/Stiglitz und Sheng — Wer schreibt die Regeln der Globalisierung#Wenn einer seine Haushälterin heiratet|Andrew Sheng]]:** *„Wenn ich meine Haushälterin heirate, sinkt das Bruttoinlandsprodukt“*, ein alter Witz, der schon bei Pigou steht; das Maß erfasse gut, was früher Wachstum war.
 - **[[Maja Goepel — Mut zur Zukunft#Die vier blinden Flecken des BIP|Maja Göpel]]:** Das BIP übersieht unbezahlte Arbeit, Verteilung, Umweltzerstörung und Wohlbefinden; *„Wirtschaft dient einer gesellschaftlichen Wohlstandsentwicklung.“*
 - **[[Martin Oetting — Happy Planet Index 2026#Was der Index sein will — und was nicht|Martin Oetting]]:** Der Happy Planet Index soll das BIP nicht ersetzen, er erinnert daran, was am Ende zählt.
@@ -168,6 +171,7 @@ Offen ist auch, ob eine Demokratie ohne Wachstum hält. Lange und Schmelzer halt
 
 | Datum | Note | Vertieft |
 |---|---|---|
+| 27.12.2026 | [[Zeitgeist/Guenter Grzega — Ein Bankvorstand ueber Geld und Schulden#Was bewirkt eine Gemeinwohl-Bilanz?\|Günter Grzega — Ein Bankvorstand über Geld und Schulden]] | Was soll man messen, im einzelnen Betrieb? Die Gemeinwohl-Bilanz: Wiefek & Heinitz 2021, Meynhardt & Fröhlich 2017, Meynhardt u. a. 2019 · Grzega als Stimme |
 | 25.12.2026 | [[Wolfram Schultz — Dopamin mehr als ein Glueckshormon#Kommt man aus dem Immer-mehr heraus?|Wolfram Schultz — Dopamin: Mehr als ein Glückshormon]] | Macht mehr Geld zufriedener? Die hedonische Tretmühle und ihre Revision (Diener u. a. 2006), Stimmung als Antwort auf Erwartung und Abweichung (Rutledge u. a. 2014) |
 | 15.10.2026 | [[Martin Oetting — Happy Planet Index 2026#Nachbesprechung|Martin Oetting — Happy Planet Index 2026]] | Gründungsnote: Macht mehr Geld zufriedener? Easterlin gegen Stevenson & Wolfers, Killingsworth 2021, Killingsworth/Kahneman/Mellers 2023, Röck et al. 2025, HPI-Schwelle bei ~4 gha, Fußabdruck-Streit (Blomqvist vs. Rees/Wackernagel) |
 | 15.10.2026 | [[Veronika Grimm — Der Preis als Signal (Jung & Naiv 612)#Grünes Wachstum oder Postwachstum?|Veronika Grimm — Der Preis als Signal]] | Geht Wohlstand ohne Wachstum? Entkopplung in Deutschland (OWID), Haberl 2020, Vogel & Hickel 2023, Savin & van den Bergh 2024 — die Frage, die das Panorama zuerst vorschlug |

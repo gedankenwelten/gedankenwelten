@@ -263,6 +263,10 @@ Noch ein Gutsherr. Bei Biebricher verschenkt er nichts, er zieht ins Ministerium
 
 Siri Hummel hat für eine Stiftung gearbeitet und leitet heute ein Institut, das zu einer gehört. Sie nennt Stiftungen „sehr undemokratisch“ und hält sie trotzdem für wichtig. Als Gegenmittel setzt sie auf viele kleine Gaben statt auf wenige große.
 
+### → [[Zeitgeist/Guenter Grzega — Ein Bankvorstand ueber Geld und Schulden#Fünfzig in der Ortschaft|Günter Grzega — Ein Bankvorstand über Geld und Schulden]]
+
+Auch Grzega spricht von Neofeudalismus, meint aber die Freiheit der Kapitaleigner und nicht ihre Spenden. Als früherer Bankchef nimmt er sich selbst nicht aus.
+
 ---
 
 ## Weiterdenken

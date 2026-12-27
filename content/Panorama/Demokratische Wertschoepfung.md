@@ -204,6 +204,10 @@ Die anthropologische Tiefe: Mitgliedschaft statt Besitz. Sein statt Haben als st
 
 Martin Oetting nennt das Entweder-oder von Markt und Staat ein Erbe von Hardins Tragödie der Allmende; die Note prüft, was daran trägt.
 
+### → [[Zeitgeist/Guenter Grzega — Ein Bankvorstand ueber Geld und Schulden#Eine Bank, die nicht spekulieren konnte|Günter Grzega — Ein Bankvorstand über Geld und Schulden]]
+
+Grzega beschreibt die Genossenschaft von innen: Ihr Anteil hat keinen Kurs, der steigen muss. Die Note zeigt auch die Grenze, denn mehrere Genossenschaftsbanken brauchten in den vergangenen Jahren Hilfe aus dem gemeinsamen Sicherungstopf.
+
 ---
 ### → [[Zeitgeist/Stremlau und Goepel — Investieren NEU DENKEN]]
 

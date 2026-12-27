@@ -119,6 +119,7 @@ Wir ordnen ihn der keynesianischen und gewerkschaftsnahen Ökonomie zu. Er selbs
 - [[DenkerVita/Ulrike Herrmann|Ulrike Herrmann]] — Sie sagt, für den Klimaschutz müsse die Wirtschaft schrumpfen. Er sagt, wie man geordnet schrumpft, wisse bisher niemand, und will über Maßnahmen reden statt über die Wachstumsrate. Die Gegenüberstellung ist unsere.
 - [[DenkerVita/Adam Tooze|Adam Tooze]] — Im Gespräch mit Göpel beruft sich Truger auf Keynes: Was wir wirklich tun können, können wir uns auch leisten. Tooze hat die Radiorede von 1942, aus der das stammt, ausführlich vorgestellt ([[Zeitgeist/Maja Goepel und Achim Truger — Wachstum NEU DENKEN#Faktencheck|Faktencheck]]).
 - [[DenkerVita/Stefan Kolev|Stefan Kolev]] — Den ersten Abend seiner Gesprächsreihe im Ludwig-Erhard-Forum gab Kolev 2023 einem Kritiker der Ordnungsökonomik. Truger eröffnete ihn mit dem Satz, ewiges Mahnen und Warnen sei zu simpel.
+- [[DenkerVita/Guenter Grzega|Günter Grzega]] — Geht weiter als er: Grzega will die Schuldenbremse streichen, Truger will sie umbauen.
 
 ## Weiterdenken
 

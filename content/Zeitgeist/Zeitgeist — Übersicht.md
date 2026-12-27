@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*496 Notes — automatisch generiert · nach Thema sortiert*
+*497 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -482,6 +482,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/erneuerbare tv — Sommerwaerme im Erdreich|erneuerbare tv — Sommerwärme im Erdreich]] — Sommerwärme im Boden einlagern und im Winter zurückholen: Ein Unternehmen in Kupferzell macht das ganze Gebäude zur Wärmebatterie, gesteuert vom Wetterbericht.
 - [[Zeitgeist/Florian Butollo — Das knappe Gut Arbeit|Florian Butollo — Das knappe Gut Arbeit]] — Forscher gingen in die Betriebe und suchten Maschinen, die Menschen ersetzen. Sie fanden vor allem Menschen, die fehlen. Der Soziologe Florian Butollo fragt, was wir mit der knappen Arbeit tun wollen.
 - [[Zeitgeist/Gabriel Yoran - Die Entkrempelung der Welt|Gabriel Yoran — Die Entkrempelung der Welt]] — Ein Herd, den man neu starten muss, ein Duschschlauch mit Premium-Funktion: Gabriel Yoran zeigt, warum die Dinge schlechter werden — und warum die Rettung des Planeten nicht am Einkaufskorb hängen darf.
+- [[Zeitgeist/Guenter Grzega — Ein Bankvorstand ueber Geld und Schulden|Günter Grzega — Ein Bankvorstand über Geld und Schulden]] — Er leitete eine Bank und hätte wahrscheinlich nicht ganz erklären können, wie Geld entsteht. Dann las Günter Grzega nach. Was er daraus über Schulden, Löhne und Gemeinwohl schließt, trägt verschieden weit.
 - [[Zeitgeist/Harry Pfau — Harry macht satt|Harry Pfau — Harry macht satt]] — Dreizehn Jahre lebte Harry Pfau auf der Straße. Heute verteilt er in Stuttgart gerettete Lebensmittel an alle, die kommen, und weiß, dass man nicht jeden retten kann.
 - [[Zeitgeist/Heiner Flassbeck — Deutschlands Lohn-Irrsinn|Heiner Flassbeck — Deutschlands Lohn-Irrsinn]] — Für Heiner Flassbeck zählen die Lohnstückkosten, und nach Jahren des Lohndumpings seit Schröder ist Deutschland nicht zu teuer. Wer die Arbeitskosten weiter drückt, öffnet die Tür zur Deflation.
 - [[Zeitgeist/Heiner Flassbeck — Die Wahrheit ueber Staatsschulden|Heiner Flassbeck — Die Wahrheit über Staatsschulden]] — Wohin gehen die Zinsen des Staates? Für Heiner Flassbeck zurück an die Sparer, die sie als Steuern zahlen. Gut die Hälfte der Schuld liegt allerdings im Ausland.

@@ -448,6 +448,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## G
 
+**[[DenkerVita/Guenter Grzega|Günter Grzega]]** — Eisenbahner, dann Banker (*1944), 2000–2006 Vorstandsvorsitzender der Sparda-Bank München; Botschafter der Gemeinwohl-Ökonomie, erklärt Geldschöpfung und Staatsschulden im Sinn der Modern Monetary Theory
+
 **[[DenkerVita/Peter Gorschlueter|Peter Gorschlüter]]** — Direktor des Museum Folkwang (*1974), trennte sich 2023 von einem Kurator wegen eines BDS-Aufrufs; gegen politische Kriterien in der Förderung
 
 **[[DenkerVita/Sebastian Guggolz|Sebastian Guggolz]]** — Verleger vergessener Klassiker aus Nord- und Osteuropa (*1982), Vorsteher des Börsenvereins; Streit um Buchhandlungspreis und Buchpreis-Jury 2026

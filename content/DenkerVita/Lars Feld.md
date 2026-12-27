@@ -110,6 +110,7 @@ Offen bleibt für uns eine Spannung. In der Studie für Union Investment sagt Fe
 - [[DenkerVita/Tom Krebs|Tom Krebs]] — Beide sitzen beratend in der Mindestlohnkommission. Krebs will planen und investieren, Feld will Grenzen setzen und den Rest den Preisen überlassen.
 - [[DenkerVita/Veronika Grimm|Veronika Grimm]] — Nahe bei ihm in den Mitteln: feste Fiskalregeln, ein Emissionshandel mit sinkender Menge, Skepsis gegen Verbote.
 - [[DenkerVita/Justus Haucap|Justus Haucap]] — Sein Partner im Podcast und im Kronberger Kreis; der eine kommt vom Wettbewerb her, der andere von den Staatsfinanzen.
+- [[DenkerVita/Guenter Grzega|Günter Grzega]] — Will die Schuldenbremse, die Feld verteidigt, aus dem Grundgesetz nehmen. Dass auch Mächtige auf den eigenen Vorteil schauen, sagen beide.
 
 ## Gedankenwelten-Notes
 

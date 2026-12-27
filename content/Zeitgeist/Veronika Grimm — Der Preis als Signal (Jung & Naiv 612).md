@@ -408,6 +408,10 @@ Die Gegenposition zu Grimms Satz, man müsse vereinfachen und das Modell dann au
 
 Lars Feld vertritt in Freiburg denselben Weg: eine sinkende Menge an CO₂-Rechten, den Preis macht der Markt. Ulrike Herrmann sagt ihm voraus, die Politik werde den Preis nie so hoch steigen lassen, dass er lenkt.
 
+### → [[Zeitgeist/Guenter Grzega — Ein Bankvorstand ueber Geld und Schulden#Was spricht für eine Schuldenregel?|Günter Grzega — Ein Bankvorstand über Geld und Schulden]]
+
+Grzega würde die Schuldenbremse abschaffen, die Grimm verteidigt. Die Nachbesprechung dort prüft an der Forschung, was für eine Schuldenregel spricht und was dagegen.
+
 ---
 
 ## Weiterdenken

@@ -395,6 +395,10 @@ Sigl-Glöckners Einwand gegen die Jobgarantie, daneben eine frühe Befürworteri
 
 Sigl-Glöckner stört, dass Generationengerechtigkeit immer mit Sparen gleichgesetzt wird. Dort steht die juristische Fassung des Sparens, samt der Frage, was die Enkel außer den Schulden noch erben.
 
+### → [[Zeitgeist/Guenter Grzega — Ein Bankvorstand ueber Geld und Schulden#Ein Geldschöpfer, der Schuldenmacher heißt|Günter Grzega — Ein Bankvorstand über Geld und Schulden]]
+
+Ein früherer Bankchef vergleicht das Geld mit einem Gesetz, das Menschen beschließen. Die Grenze von sechzig Prozent, deren Herkunft Sigl-Glöckner nachgegangen ist, will er ändern.
+
 ---
 
 ## Weiterdenken

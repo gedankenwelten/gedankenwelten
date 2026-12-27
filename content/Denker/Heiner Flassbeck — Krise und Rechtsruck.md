@@ -322,6 +322,10 @@ Krebs teilt die Diagnose, dass der Rechtsruck eine Reaktion auf realen Verlust i
 
 Flassbeck führt den Rechtsruck auf Löhne und Sparauflagen zurück, Weber auf die Preise der Dinge, ohne die niemand leben kann, und auf die Macht derer, die sie setzen. Beiden hält man denselben Einwand entgegen, auf Webers Podium mit Thomas Mann: Wahlen seien nie rein wirtschaftlich zu erklären. Weber antwortet, sie behaupte keine Monokausalität, nur eine Verantwortung ihres Fachs.
 
+### → [[Zeitgeist/Guenter Grzega — Ein Bankvorstand ueber Geld und Schulden#Die goldene Lohnregel und das falsche Jahrzehnt|Günter Grzega — Ein Bankvorstand über Geld und Schulden]]
+
+Ein früherer Bankchef übernimmt Flassbecks Lohnregel und will mit ihr die Ölkrise erklären. Nachgerechnet lagen die Löhne damals über der Linie. Die Regel misst eben auch in die andere Richtung, wie Flassbeck es hier verlangt.
+
 ---
 
 ## Weiterführend

@@ -400,6 +400,10 @@ Höfgens Rechnung, es gebe schlicht zu wenig Stellen, hat er Grimm schon 2022 be
 
 Ein halbes Jahr nach der Reform liegen erste Zahlen zu den Arbeitsunwilligen vor, um die sich die Debatte dreht. [[MONITOR — Die neue Grundsicherung#Die Verweigerer, nachgezählt|MONITOR]] hat sie nachgezählt, mit den Lücken, die die Statistik noch hat.
 
+### → [[Zeitgeist/Guenter Grzega — Ein Bankvorstand ueber Geld und Schulden#Ein Geldschöpfer, der Schuldenmacher heißt|Günter Grzega — Ein Bankvorstand über Geld und Schulden]]
+
+Auch Grzega denkt von der Modern Monetary Theory her und möchte das Wort Schulden durch „Staatsgeldschöpfung“ ersetzen. Die Note zeigt, wo das im Euroraum an den Verträgen endet.
+
 ---
 
 ## Weiterdenken

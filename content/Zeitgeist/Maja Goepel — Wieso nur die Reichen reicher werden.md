@@ -458,6 +458,10 @@ Hier spricht Stiglitz selbst. Auf Göpels Frage, wie man zu einem neuen Welthand
 
 O'Reilly stellt dem Aktionärswert die Genossenschaft REI gegenüber. Neun Jahre später gehört sie noch immer den Kunden, und die Beschäftigten kämpfen um einen Tarifvertrag. Wem ein Unternehmen gehört, entscheidet also nicht allein, wem es dient.
 
+### → [[Zeitgeist/Guenter Grzega — Ein Bankvorstand ueber Geld und Schulden#Zweierlei Bilanz|Günter Grzega — Ein Bankvorstand über Geld und Schulden]]
+
+Göpel erwähnt Banken in der Gemeinwohl-Ökonomie, hier erzählt der frühere Chef einer solchen Bank davon. Er sagt auch, dass die andere Bilanz wieder Vorrang bekam, als die Zinsen ins Minus fielen.
+
 ---
 
 ## Weiterdenken

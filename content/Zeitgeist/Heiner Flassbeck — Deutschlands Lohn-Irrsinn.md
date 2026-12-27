@@ -40,7 +40,7 @@ Flassbeck ist fassungslos — nicht weil Merz eine bekannte Position wiederholt,
 
 ### Die Zumutung der Koalitionsarithmetik
 
-[▶ 2:29](https://www.youtube.com/watch?v=Z_02tf3pSpw&t=149) Was Flassbeck besonders aufbringt: Merz sitzt nicht allein in der Regierung. Die SPD ist Koalitionspartner. Wenn Merz behauptet, Arbeitskosten seien zu hoch, dann müssten Hubertus Heil oder Andrea Nahles sofort widersprechen — mit Zahlen in der Hand. Stattdessen: Stille. Das deutet für Flassbeck auf einen tieferen Befund hin: Die SPD hat die Deutungshoheit über die Lohnfrage an den Arbeitgeberflügel der Koalition abgetreten — und tut so, als wäre das keine politische Kapitulation.
+[▶ 2:29](https://www.youtube.com/watch?v=Z_02tf3pSpw&t=149) Was Flassbeck besonders aufbringt: Merz sitzt nicht allein in der Regierung. Die SPD ist Koalitionspartner. Wenn Merz behauptet, Arbeitskosten seien zu hoch, dann müssten Klingbeil oder die Arbeitsministerin Bas sofort widersprechen — mit Zahlen in der Hand. Stattdessen: Stille. Das deutet für Flassbeck auf einen tieferen Befund hin: Die SPD hat die Deutungshoheit über die Lohnfrage an den Arbeitgeberflügel der Koalition abgetreten — und tut so, als wäre das keine politische Kapitulation.
 
 ---
 
@@ -174,6 +174,10 @@ Höfgen stellte Grimm genau Flassbecks Frage, ob der deutsche Lohndruck nach der
 ### → [[Zeitgeist/Maja Goepel und Enzo Weber — Fachkraefte NEU DENKEN|Maja Göpel und Enzo Weber — Fachkräfte NEU DENKEN]]
 
 Auch Weber nennt es falsch, auf Misserfolg mit niedrigeren Löhnen zu antworten, er spricht von einer Kapitulation. Sein Grund ist ein anderer: Flassbeck denkt an die Nachbarn, denen Deutschland Aufträge abnimmt, Weber an die eigene Leistungsfähigkeit. Deutschland solle die höchsten Lohnkosten Europas anstreben, und die Produktivität dazu.
+
+### → [[Zeitgeist/Guenter Grzega — Ein Bankvorstand ueber Geld und Schulden#Die goldene Lohnregel und das falsche Jahrzehnt|Günter Grzega — Ein Bankvorstand über Geld und Schulden]]
+
+Flassbeck sagt in diesem Video, in den Siebzigern habe man noch darüber reden können, ob die Löhne zu hoch seien ([▶ 3:14](https://www.youtube.com/watch?v=Z_02tf3pSpw&t=194)). Grzega beruft sich auf ihn und erzählt dieselben Jahre so, als seien sie zu niedrig gewesen.
 
 ---
 

@@ -2,7 +2,7 @@
 title: "Wer zahlt für den Exportüberschuss?"
 date: 2026-10-31
 erstellt: 2026-10-31
-aktualisiert: 2026-12-23
+aktualisiert: 2026-12-27
 description: "Der Überschuss des einen ist das Defizit des anderen, das bestreitet niemand. Wer die Rechnung trägt, ist offen: die Nachbarn, die eigenen Beschäftigten oder die Sparer, deren Geld im Ausland schlecht angelegt wurde?"
 raetsel: "Wir bauten die Autos. Das Geld, sie zu kaufen, liehen wir ihnen."
 panorama-art: wachsend
@@ -112,6 +112,8 @@ Die Regeln selbst sind weniger alt und weniger durchdacht, als sie klingen. Die 
 
 Ob Sparen in der Krise hilft, hat die Eurokrise selbst getestet. Der IWF fand, dass die Multiplikatoren *„substantially higher than implicitly assumed“* waren: Wo mehr gespart werden sollte, wuchs die Wirtschaft schwächer als vorhergesagt ([Blanchard & Leigh 2013](https://doi.org/10.1257/aer.103.3.117)). Über viele Länder kostet eine Konsolidierung von einem Prozent des BIP im Abschwung rund 3,5 Prozent Wachstum über fünf Jahre, im Aufschwung etwa halb so viel ([Jordà & Taylor 2016](https://doi.org/10.1111/ecoj.12332)). Die Gegenposition hält, dass Sparen über die Ausgaben *„much less“* kostet als über Steuererhöhungen, getragen von Vertrauen und Investitionen ([Alesina, Favero & Giavazzi 2015](https://doi.org/10.1016/j.jinteco.2014.11.003)). Dass Sparen sogar Wachstum bringe, hält einer Prüfung mit besser abgegrenzten Konsolidierungen aber nicht stand ([Guajardo, Leigh & Pescatori 2014](https://doi.org/10.1111/jeea.12083)).
 
+Was für feste Regeln spricht, ist ein Misstrauen gegen jede Regierung: In guten Jahren zurückzahlen will keine. Ein Überblick vom ifo Institut findet, dass Schuldenregeln Defizite und Zinskosten senken und das Wachstum eher heben ([Potrafke 2025](https://doi.org/10.1016/j.jimonfin.2025.103286), Literaturüberblick). Eine Auswertung von 30 Studien ist vorsichtiger. Nach Abzug von Publikations- und Auswahleffekten ist die Wirkung nicht mehr statistisch gesichert ([Heinemann u. a. 2018](https://doi.org/10.1016/j.ejpoleco.2017.03.008), Meta-Analyse). Und eine einheitliche Schwelle, ab der Schulden das Wachstum bremsen, fand eine dritte nicht ([Heimberger 2022](https://doi.org/10.1111/joes.12536), Meta-Analyse über 47 Studien).
+
 Was das politisch kostet, verhandelt ein anderes Panorama: Regionale Kürzungen hoben in Europa den Anteil extremer Parteien (→ [[Warum waehlen Menschen Autoritaere#Materieller Kern oder Einstellung?|Materieller Kern oder Einstellung?]]).
 
 **Die Stimmen**
@@ -124,8 +126,9 @@ Was das politisch kostet, verhandelt ein anderes Panorama: Regionale Kürzungen 
 - **[[Varoufakis — 2008 Crash, Populismus und Europa#EU-Strukturfehler: Eine Währungsunion ohne Fiskalunion|Yanis Varoufakis]]** — Europa hat eine Zentralbank ohne Schatzamt und zwanzig Schatzämter ohne Zentralbank: *„You do this if you want to destroy a continent.“*
 - **[[Thomas Fricke — Wie die Wirtschaftskrise den Rechten nützt (Surplus)#Austerität als Brandbeschleuniger|Thomas Fricke]]** — Kürzungen in Regionen, die der Wandel ohnehin traf, sind ein zweiter Kontrollverlust; einen Beweis für die Ursache nennt er das selbst nicht.
 
-<details><summary>Weitere Stimmen (4)</summary>
+<details><summary>Weitere Stimmen (5)</summary>
 
+- **[[Zeitgeist/Guenter Grzega — Ein Bankvorstand ueber Geld und Schulden#Zehn, zweihundert, zweitausendvierhundert|Günter Grzega]]** — Wenn ein Staat zulässt, dass Haushalte und Unternehmen sparen, müsse er dieses Sparen durch „Geldschöpfung“ abdecken. Das Wort Schulden mag er dafür nicht; seine Grenze sind Arbeitskräfte, Rohstoffe und Preise.
 - **[[Heiner Flassbeck — Deutschlands groesstes Tabu#Maastricht, die Schuldenbremse und die Demokratie|Heiner Flassbeck]]** (zu Maastricht) — Der Vertrag sei *„von den Deutschen erfunden, und der ist fundamental falsch“*, weil er übersehe, was Sparen und Schulden miteinander zu tun haben.
 - **[[Heiner Flassbeck — Krise und Rechtsruck#5. USA gegen Europa|Heiner Flassbeck]]** (zu den USA) — Weil dort Firmen und Ausland sparen, muss der amerikanische Staat Schulden machen, *„wenn er das nicht macht, bricht die Wirtschaft zusammen“*.
 - **[[Sigl-Gloeckner und Kaczmarczyk — Geld ist genug da#Die Fußnote von Maastricht|Philippa Sigl-Glöckner]]** — Die Grenze von 60 Prozent entstand in einer Unterarbeitsgruppe mit knapper Abstimmung und einer Fußnote; mit solchen Grenzen dürfe man nicht leichtfertig umgehen.
@@ -142,6 +145,7 @@ Was das politisch kostet, verhandelt ein anderes Panorama: Regionale Kürzungen 
 
 | Datum | Note | vertieft |
 |---|---|---|
+| 27.12.2026 | [[Zeitgeist/Guenter Grzega — Ein Bankvorstand ueber Geld und Schulden#Was spricht für eine Schuldenregel?\|Günter Grzega — Ein Bankvorstand über Geld und Schulden]] | Was für Schuldenregeln spricht: Potrafke 2025 gegen Heinemann u. a. 2018, keine Schwelle nach Heimberger 2022, Feld und Truger |
 | 23.12.2026 | [[Heiner Flassbeck — Deutschlands groesstes Tabu#Wer macht die Schulden, wenn alle sparen?\|Heiner Flassbeck — Deutschlands größtes Tabu]] | Wer 2025 in Deutschland zurücklegte und wer Schulden machte (Eurostat, Gemeinschaftsdiagnose Herbst 2026, mit Grafik); woher die Grenzen von Maastricht kommen (Priewe 2020, Abeille) |
 | 15.12.2026 | [[Zeitgeist/ARTE Mit offenen Karten — Trumps Wirtschaftspolitik#Wer zahlt die Zölle?\|ARTE Mit offenen Karten — Trumps Wirtschaftspolitik]] | Der Blick vom Defizitland aus: Wer Trumps Zölle zahlt (Gopinath & Neiman 2026, Cavallo u. a.), ob sie ein Defizit senken (Furceri u. a. 2018), die Gegenposition von Pettis |
 | 31.10.2026 | [[Heiner Flassbeck — Krise und Rechtsruck#War die deutsche Lohnzurückhaltung der Motor der Euro-Ungleichgewichte?\|Heiner Flassbeck — Krise und Rechtsruck]] | Gründungsnote: Lohn- und Kapitalkanal der Euro-Ungleichgewichte, Sparen in der Krise (Albu 2022, Chen 2013, Hale & Obstfeld 2016, Blanchard & Leigh 2013, Jordà & Taylor 2016, Alesina 2015, Guajardo 2014); dazu bei Anlage Verteilung und Firmenersparnis (Belabed 2016, Chen, Karabarbounis & Neiman 2017), Renditen (Hünnekes 2025) und Alterung (Schön & Stähler 2020) |

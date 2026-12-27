@@ -274,6 +274,10 @@ Bei Brown und Foucault steht Gary Becker für den Menschen, der sich selbst als 
 
 Der Film lässt den Homo oeconomicus exakt 0,83 Dosen Bohnen kaufen und setzt eine Händlerin daneben, die Gefühle hat. Shaikh geht einen Schritt weiter: Man braucht den Einzelnen gar nicht richtig zu beschreiben, solange die Menge sich an ihr Budget halten muss.
 
+### → [[Zeitgeist/Guenter Grzega — Ein Bankvorstand ueber Geld und Schulden#Die goldene Lohnregel und das falsche Jahrzehnt|Günter Grzega — Ein Bankvorstand über Geld und Schulden]]
+
+Für Grzega investieren Firmen, wenn die Kunden Geld haben, für Shaikh, wenn der Gewinn stimmt. An den Löhnen der siebziger Jahre gehen die beiden Erklärungen auseinander.
+
 ---
 
 ## Weiterdenken

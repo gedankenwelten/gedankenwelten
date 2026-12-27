@@ -2465,3 +2465,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Bernhard Schlink
 **Status:** ✓ Vollanalyse → [[DenkerVita/Bernhard Schlink]]
+
+## Günter Grzega
+**Status:** ✓ Vollanalyse → [[DenkerVita/Guenter Grzega]]
