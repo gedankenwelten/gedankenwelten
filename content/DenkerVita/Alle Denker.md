@@ -1557,3 +1557,5 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 - [[DenkerVita/Bernd Ladwig|Bernd Ladwig]] — Politischer Philosoph (geb. 1966 in Köln), FU Berlin; Gerechtigkeit, Menschenrechte, ziviler Ungehorsam und eine *Politische Philosophie der Tierrechte* (2020)
 - [[DenkerVita/Naomi Klein|Naomi Klein]] — Kanadische Autorin (geb. 1970 in Montreal); *No Logo!*, *Die Schock-Strategie*, *Doppelgänger*, mit Astra Taylor *Endzeitfaschismus* (2026); Marken, Krisen, Klima und die neue Rechte
 - [[DenkerVita/Sina Haghiri|Sina Haghiri]] — Psychotherapeut in München (geb. 1987), Podcast *Die Lösung*; *Mit Nachsicht* (2024), *Was dein Leben leichter macht* (2026); Nachsicht als zweite Erklärung
+- [[DenkerVita/Doris Schweitzer|Doris Schweitzer]] — Soziologin mit zwei juristischen Staatsexamina, Goethe-Universität Frankfurt; offene Rechtsbegriffe, Recht im Anthropozän, *Juridische Soziologien* (2021)
+- [[DenkerVita/Martin Saar|Martin Saar]] — Sozialphilosoph (geb. 1970 in Tübingen), Goethe-Universität Frankfurt; Macht als Wirkung, Spinoza, Foucault, Kritische Theorie; *Die Immanenz der Macht* (2013), *Was ist Sozialphilosophie?* (2025)

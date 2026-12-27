@@ -129,6 +129,7 @@ Sein Spätwerk interessierte sich für liberale Gouvernementalität und wurde �
 - [[Dietrich Bonhoeffer — Theorie der Dummheit]] — Foucault sucht die Unmündigkeit mit Kant in Faulheit, Feigheit und Angst, Bonhoeffer im Eindruck der Macht
 - [[DenkerVita/Norbert Elias|Norbert Elias]] — Beschreibt denselben Weg des Zwangs nach innen, über Jahrhunderte und ohne Planer. Anders als bei Foucault steht auf seiner Rechnung auch ein Gewinn, die geringere Furcht voreinander. Der Vergleich ist unserer.
 - [[DenkerVita/Juergen Habermas|Jürgen Habermas]] — Sein Kritiker aus Frankfurt. Im März 1983 trug er am Collège de France vor, warum er Foucaults Vernunftkritik für einen Relativismus hielt, der sich selbst den Boden entzieht. Zur Verständigung kam es nicht mehr, Foucault starb im Jahr darauf (→ [[ARTE — Habermas, Philosoph und Europaeer#Der Streit mit Paris|Der Streit mit Paris]]).
+- [[DenkerVita/Martin Saar|Martin Saar]] — Der Frankfurter Sozialphilosoph nimmt von ihm den Rat mit, Macht erst zu beschreiben und dann zu bewerten. Zum hundertsten Geburtstag schrieb er 2026 mit Frieder Vogelmann *Bedingungen unserer Existenz*.
 
 ---
 

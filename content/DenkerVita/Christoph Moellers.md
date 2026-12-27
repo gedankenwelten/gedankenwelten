@@ -97,6 +97,7 @@ Für die Gegenwart wird er deutlich: Wir erlebten einen „flächendeckenden Kol
 
 - [[DenkerVita/Valentina Chiofalo]] — Möllers bestätigte mit Sophie Schönberger die Ergebnisoffenheit des GFF-Gutachtens zur AfD, das Chiofalo mitschrieb. Möllers denkt Recht philosophisch-abstrakt (Freiheitsgrade, normative Ordnung), das Gutachten übersetzt es in konkrete Beweisarbeit (gut 3 Mio. Datenpunkte) — Theorie und Empirie in derselben Rechtstradition.
 - [[DenkerVita/Paul Dans|Paul Dans]] — Die Probe auf Möllers' Satz, so unsere Lesart: Das Personalkapitel von Project 2025, an dem Dans mitschrieb, will Aufgaben, Ebenen und Mittel streichen, nennt aber kaum etwas beim Namen. Deutlich wird es bei einer anderen Frage, nämlich wem die Verwaltung gehorchen soll.
+- [[DenkerVita/Doris Schweitzer|Doris Schweitzer]] — Beide sind juristisch ausgebildet, und beide fanden an Hartmut Rosas *Situation und Konstellation* die Begriffe zu ungenau. Schweitzer macht es am Recht fest, das seine Spielräume selbst einbaut.
 
 ---
 

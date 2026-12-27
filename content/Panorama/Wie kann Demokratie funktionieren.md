@@ -2,7 +2,7 @@
 title: "Wie kann Demokratie funktionieren?"
 date: 2026-09-26
 erstellt: 2026-09-26
-aktualisiert: 2026-12-25
+aktualisiert: 2026-12-27
 description: "Wer entscheidet — Gewählte, Geloste oder alle? Und was hält die Mehrheit in Schranken? Sieben offene Fragen zur Bauweise der Demokratie, und die Stimmen, die sich an ihnen reiben."
 panorama-art: wachsend
 tags:
@@ -276,6 +276,7 @@ Wie neutral müssen die sein, die zwischen Staat und Bürger stehen? Das Recht s
 - **[[Philip Manow — Autoritäre Zeiten: Die Macht der Wähler#Westdeutsche Demophobie vs. ostdeutsche Demokratieerfahrung|Philip Manow]]:** Der wehrhafte Demokratiediskurs behandelt den Demos als gefährlichen Gesellen; wer 1989 erlebt hat, dass das Volk etwas ausrichten kann, hört darin etwas anderes.
 - **[[Gesine Schwan — Macht NEU DENKEN#Demokratische Kultur als Fundament — nicht nur Institutionen|Gesine Schwan]]:** Jede institutionelle Vorkehrung lässt sich missbrauchen; es schützt am Ende nur der Geist, in dem man sie hält.
 - **[[Denker/Hartmut Rosa — Warum uns die Energie ausgeht#Regel ist nicht Regel|Hartmut Rosa]]:** Eine Regel ist Teil der Situation und nicht alles, was in ihr zählt; Spielräume brauchen Vertrauen, am Arbeitsplatz müssten sie demokratisch ausgehandelt werden. Eine Studentin hielt ihm entgegen, dass sich vielleicht nur die Mächtigen Spielraum wünschen.
+- **[[Denker/Hartmut Rosa — Warum uns die Energie ausgeht#Was die Kollegen einwenden|Doris Schweitzer]]:** Das Recht baut Spielräume mit Absicht ein, in Wörter wie „öffentliche Sicherheit und Ordnung“, und in Krisen haben Regierungen sie benutzt. Wer mehr Spielraum fordert, müsse darum sagen, welchen.
 - **[[Denker/Jens Hacke — Carl Schmitt revisited#Das Manual|Jens Hacke]]:** Schmitts Buch von 1932 zeigt, wie man eine Verfassung legal beseitigt, und damit auch, was eine wehrhafte bräuchte. Demokratie müsse aber mehr sein als ihre Institutionen: Sie müsse Hoffnung machen.
 - **[[Zeitgeist/Frauke Brosius-Gersdorf — Generationengerechtigkeit im Grundgesetz#Drei Gründe, und ein Wort, das fehlt|Frauke Brosius-Gersdorf]]:** Herrschaft der Mehrheit ist Herrschaft auf Zeit; ein Parlament darf dem nächsten nicht den Spielraum nehmen. Daraus und aus dem Klimabeschluss folgert sie ein Gebot der Generationengerechtigkeit auch für Schulden und Rente. Karlsruhe hat das für die Rente bisher nicht übernommen.
 
@@ -438,6 +439,7 @@ Eine dritte Achse ist die Sperrklausel. Unter ihr zählt eine Stimme nichts. In 
 
 | Datum | Note | Vertieft |
 |---|---|---|
+| 27.12.2026 | [[Denker/Hartmut Rosa — Warum uns die Energie ausgeht#Spielraum für wen?\|Hartmut Rosa — Warum uns die Energie ausgeht]] | Wie schützen Institutionen die Demokratie vor Willkür: offene Wörter im Gesetz (Art. 48 WRV, „drohende Gefahr“ in Bayern, Trump v. Illinois) · Stimme Doris Schweitzer |
 | 25.12.2026 | [[Zeitgeist/Robert Habeck — Dann beginnt das Grauen#Ein Wahlkreis ohne Landkarte\|Robert Habeck — Dann beginnt das Grauen]] | Wer soll entscheiden: Wahlkreise ohne Landkarte (Rehfeld 2005, Bayerischer Senat, Wüest & Pontusson 2022, O'Grady 2019) · Habeck als Stimme |
 | 25.12.2026 | [[Zeitgeist/Naomi Klein — Die Liste vor der Krise#Braucht der Notstand noch einen Schock?\|Naomi Klein — Die Liste vor der Krise]] | Wie schützen Institutionen die Demokratie vor Willkür: Wer ruft den Notstand aus? (Art. 115a GG, US-Gesetz von 1976, Goitein 2025, Bjørnskov & Voigt 2022) · Klein als Stimme |
 | 25.12.2026 | [[Zeitgeist/Frauke Brosius-Gersdorf — Generationengerechtigkeit im Grundgesetz#Ein Satz für die Enkel, oder eine Stimme?\|Frauke Brosius-Gersdorf — Steht Generationengerechtigkeit im Grundgesetz?]] | Wie schützen Institutionen die Demokratie vor Willkür: Ein Satz für die Enkel, oder eine Stimme? (Drs. 16/3399, Rath & Benner 2021, BVerfG 26.01.2026) · Stimme Brosius-Gersdorf |

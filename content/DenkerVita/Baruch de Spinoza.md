@@ -84,6 +84,7 @@ Seine Wirkung kam spät. Der Aufklärer Pierre Bayle nannte sein System die „m
 - [[DenkerVita/Michael Hampe|Michael Hampe]] — Der Zürcher Philosoph hat über Spinoza gearbeitet und nimmt von ihm zweierlei mit: Freiheit heißt, die Macht zu haben, das Gewollte zu verwirklichen, und Religion kann Herzensbildung sein, ohne dass ihre Geschichten Tatsachen sind.
 - [[DenkerVita/Rainer Mühlhoff|Rainer Mühlhoff]] — In seiner Dissertation *Immersive Macht* liest er Spinozas Lehre von den Affekten zusammen mit Foucault: Macht, die nicht von außen zwingt, sondern über Gefühle einbindet.
 - [[DenkerVita/Philipp Blom|Philipp Blom]] — Für den Historiker ist Spinoza der Gegengedanke zur Unterwerfung der Natur: Wenn es nichts außerhalb der Natur gibt, kann auch niemand von außen über sie herrschen.
+- [[DenkerVita/Martin Saar|Martin Saar]] — Er habilitierte sich über Spinozas politische Theorie (*Die Immanenz der Macht*, 2013) und zitiert von ihm den Satz über Menschen, die für ihre Unterwerfung kämpfen, als sei sie ihr Heil.
 
 ## Gedankenwelten-Notes
 

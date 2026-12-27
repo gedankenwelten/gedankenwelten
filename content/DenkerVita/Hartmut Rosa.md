@@ -76,6 +76,7 @@ Dazu Herausgaben und Gemeinschaftsbände, zuletzt *Nach dem Privateigentum?* (mi
 - [Resonanz, Unverfügbarkeit und das Mediopassiv](https://www.youtube.com/watch?v=4lAwdWchjz4) (Europa-Universität Flensburg, veröffentlicht 12.12.2019, 1 Std. 39 Min.) — Vortrag und Streit mit drei Kritikern; hier fällt der Satz von der radikalen Revolution. → [[Denker/Hartmut Rosa — Resonanz und Unverfügbarkeit|Note]]
 - [Wozu nützt eigentlich Religion, Hartmut Rosa?](https://www.youtube.com/watch?v=MPUW5GbnJcE) (Sternstunde Religion, SRF Kultur, veröffentlicht 06.01.2020, 59 Min.) — Religion als Resonanzquelle einer säkularen Gesellschaft, zwei Jahre vor dem Buch.
 - [Hartmut Rosa: Plädoyer für die Rückeroberung der Spielräume](https://www.youtube.com/watch?v=aRE2ZTovn-8) (Karl Popper-Lecture, Österreichische Akademie der Wissenschaften, veröffentlicht 19.11.2025, 1 Std. 11 Min.) — Handeln und Vollziehen, kurz vor *Situation und Konstellation*.
+- [Situation und Konstellation: Vom Verschwinden des Spielraums](https://www.youtube.com/watch?v=IW-wFRAFXN8) (Haus am Dom, Frankfurt, 22.01.2026, 1 Std. 58 Min.) — Rosa stellt das Buch vor, Doris Schweitzer und Martin Saar widersprechen. Hier sagt er auch, was ihm im Buch noch nicht gelungen ist. → [[Denker/Hartmut Rosa — Warum uns die Energie ausgeht#Was die Kollegen einwenden|Note]]
 - [Funktionierst du noch oder lebst du schon?](https://www.youtube.com/watch?v=nzcVZ993xGs) (Sternstunde Philosophie, SRF Kultur, veröffentlicht 07.09.2026, 59 Min.) — Navi, Thermomix, Videoschiedsrichter: was wir verlieren, wenn Systeme uns das Urteilen abnehmen.
 - [Burnout trotz Achtsamkeit – warum uns die Energie ausgeht](https://www.youtube.com/watch?v=fMKRQlalYGU) (Hotel Matze, veröffentlicht 20.05.2026, 2 Std. 35 Min.) — Das lange Gespräch zu *Situation und Konstellation*: Handeln und Vollziehen, soziale Energie, Hüllen. → [[Denker/Hartmut Rosa — Warum uns die Energie ausgeht|Note]]
 
@@ -95,7 +96,7 @@ Dazu Herausgaben und Gemeinschaftsbände, zuletzt *Nach dem Privateigentum?* (mi
 
 6. **Mediopassiv.** Resonanz liegt zwischen Aktiv und Passiv. Unsere Sprache kenne nur „ich werfe“ und „ich werde geworfen“, sagt Rosa 2019 in Flensburg; Sanskrit, Hebräisch und Altgriechisch hätten dazwischen das Medium, das Beteiligtsein an einer Sache. Wer so in der Welt steht, ist weder allmächtig noch ohnmächtig, sondern „teilmächtig“ ([▶ 14:29](https://www.youtube.com/watch?v=4lAwdWchjz4&t=869)).
 
-7. **Vom Handeln zum Vollziehen.** In *Situation und Konstellation* (2026) beschreibt Rosa, wie Richtlinien, Formulare, Algorithmen und Apps die Wege zur Entscheidung vorzeichnen. Wo das Urteilen in der Situation der Vollzugslogik einer Konstellation weicht, schwinden die Ermessensspielräume, das Gefühl der Ohnmacht wächst, und mit der Urteilskraft verkümmert die Handlungsenergie. Dagegen setzt er die Stärkung menschlicher Handlungsfähigkeit auf allen Ebenen ([Suhrkamp](https://www.suhrkamp.de/buch/hartmut-rosa-situation-und-konstellation-t-9783518588338)). Der Jurist Christoph Möllers hielt dem Buch in der FAZ ungenaue Begriffe und hinkende Beispiele vor ([Perlentaucher](https://www.perlentaucher.de/buch/hartmut-rosa/situation-und-konstellation.html)).
+7. **Vom Handeln zum Vollziehen.** In *Situation und Konstellation* (2026) beschreibt Rosa, wie Richtlinien, Formulare, Algorithmen und Apps die Wege zur Entscheidung vorzeichnen. Wo das Urteilen in der Situation der Vollzugslogik einer Konstellation weicht, schwinden die Ermessensspielräume, das Gefühl der Ohnmacht wächst, und mit der Urteilskraft verkümmert die Handlungsenergie. Dagegen setzt er die Stärkung menschlicher Handlungsfähigkeit auf allen Ebenen ([Suhrkamp](https://www.suhrkamp.de/buch/hartmut-rosa-situation-und-konstellation-t-9783518588338)). Der Jurist Christoph Möllers hielt dem Buch in der FAZ ungenaue Begriffe und hinkende Beispiele vor ([Perlentaucher](https://www.perlentaucher.de/buch/hartmut-rosa/situation-und-konstellation.html)). In Frankfurt fragten Doris Schweitzer und Martin Saar, ob die Spielräume in der Politik nicht gerade wachsen, und zwar für die Falschen. Rosa widersprach, Trump zerstöre Situationen, statt Spielräume zu nutzen. Gegen Ende grenzte er seine These ein: Das Problem beginne dort, wo man eine Situation „restlos“ in Konstellationen auflösen will ([▶ 1:55:20](https://www.youtube.com/watch?v=IW-wFRAFXN8&t=6920)).
 
    Daraus wächst sein nächstes Thema, die *soziale Energie*. Der Mensch sei keine Batterie; die Kraft entstehe im Handeln zwischen uns und der Welt. Ob es diese Energie gibt oder ob sie nur ein Bild ist, lässt er im Mai 2026 offen ([▶ 1:28:14](https://www.youtube.com/watch?v=fMKRQlalYGU&t=5294)).
 
@@ -135,6 +136,8 @@ Ein philosophischer Gesprächspartner für Rosas Grundfrage nach dem gelingenden
 - [[DenkerVita/Ruediger Safranski|Rüdiger Safranski]] — Sprach mit ihm im Oktober 2015 in der [Sternstunde Philosophie](https://www.youtube.com/watch?v=wk7k4hsE7ho) über Zeit und „rasenden Stillstand“. Safranski denkt vom Einzelnen her, Rosa von der Gesellschaft, so unsere Einordnung.
 - [[DenkerVita/Klaus Doerre|Klaus Dörre]] — Mitautor und Mitstreiter im Jenaer Kolleg. Wo Rosa die Steigerungslogik der Moderne beschreibt, fragt Dörre nach Klassen und Eigentum.
 - [[DenkerVita/Elias Wald-Fuhrmann|Elias Wald-Fuhrmann]] — Bei Rosa ist die Berührung durch die Welt „unverfügbar“, bei Wald-Fuhrmann, mit Schiller, die Freiheit durch Schönheit „unerzwingbar“. Beide misstrauen dem Plan, so unsere Verbindung.
+- [[DenkerVita/Doris Schweitzer|Doris Schweitzer]] — Die Rechtssoziologin hält ihm entgegen, dass das Recht seine Spielräume mit Absicht eingebaut hat und dass sie schon missbraucht wurden.
+- [[DenkerVita/Martin Saar|Martin Saar]] — Der Frankfurter Sozialphilosoph sieht zwischen Handeln und Vollziehen ein Spektrum, wo Rosa zwei Weisen des Tätigseins unterscheidet, die sich in der Praxis mischen.
 
 ---
 
@@ -142,7 +145,7 @@ Ein philosophischer Gesprächspartner für Rosas Grundfrage nach dem gelingenden
 
 **Rosa selbst spricht**
 - [[Denker/Hartmut Rosa — Resonanz und Unverfügbarkeit|Hartmut Rosa — Resonanz und Unverfügbarkeit]] — Flensburg 2019: Resonanz, Unverfügbarkeit, das Mediopassiv und der Streit mit drei Kritikern
-- [[Denker/Hartmut Rosa — Warum uns die Energie ausgeht|Hartmut Rosa — Warum uns die Energie ausgeht]] — Hotel Matze 2026: Handeln und Vollziehen, Burnout, die Hüllen und die Regel, die nicht Regel ist
+- [[Denker/Hartmut Rosa — Warum uns die Energie ausgeht|Hartmut Rosa — Warum uns die Energie ausgeht]] — Hotel Matze und Haus am Dom 2026: Handeln und Vollziehen, Burnout, die Hüllen, die Regel, die nicht Regel ist, und was zwei Kollegen dagegen sagen
 
 **Wo Rosa sonst vorkommt**
 - [[Denker/Sibylle Anderl — Bequeme neue Welt|Sibylle Anderl — Bequeme neue Welt]] — die Sternstunde blendet Rosa mit seinem Filterkaffee ein: Augenmaß gegen die Kapselmaschine

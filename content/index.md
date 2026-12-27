@@ -52,6 +52,10 @@ Die Gedankenwelten (luc)
 >
 > Philosophie beginnt, wo einem die Worte für die eigene Lage fehlen. Wolfram Eilenberger wirft seinem Fach vor, das vergessen zu haben, und bekommt Widerspruch.
 
+> **27.12.** — [[Denker/Hartmut Rosa — Warum uns die Energie ausgeht|Hartmut Rosa — Warum uns die Energie ausgeht]]
+>
+> Eine Scheibe Wurst mehr, ein zugedrücktes Auge: Hartmut Rosa sucht die verlorene Energie nicht im Wellnessurlaub. Er findet sie dort, wo jemand noch entscheiden darf.
+
 > **26.12.** — [[Denker/Slavoj Zizek — Was der KI zum Subjekt fehlt|Slavoj Žižek — Was der KI zum Subjekt fehlt]]
 >
 > Viele trösten sich damit, dass der KI die Gefühle fehlen. Slavoj Žižek hält das für den falschen Trost: Ihr fehle ein Riss, die Frage, was der andere von ihr will.
@@ -63,10 +67,6 @@ Die Gedankenwelten (luc)
 > **26.12.** — [[Denker/Leonardo da Vinci — Schueler der Erfahrung|Leonardo da Vinci — Schüler der Erfahrung]]
 >
 > Ein alter Mann stirbt so sanft, dass Leonardo wissen will, warum. Er fragt keinen Gelehrten, er sieht nach. Was lernt, wer die Sache selbst befragt, und was geht dabei verloren?
-
-> **25.12.** — [[Denker/Rutger Bregman — Ist der Mensch wirklich gut|Rutger Bregman — Ist der Mensch wirklich gut?]]
->
-> Überlebt hat, wer Freunde hatte, sagt der Historiker Rutger Bregman. Und was wir einander zutrauen, das werden wir. Stimmt das, und reicht es für die Welt, wie sie ist?
 
 > → *32 weitere in* [[Denker]]
 
@@ -104,6 +104,10 @@ Die Gedankenwelten (luc)
 >
 > Lenkt jemand die öffentliche Meinung, oder lenkt die Routine? Sechs offene Fragen zu Redaktionen, Besitzern, Plattformen, Staaten und Unterhaltung, und dazu, wann Misstrauen gegen Medien wach hält und wann es blind macht.
 
+> **27.12.** — [[Panorama/Wie kann Demokratie funktionieren|Wie kann Demokratie funktionieren?]]
+>
+> Wer entscheidet — Gewählte, Geloste oder alle? Und was hält die Mehrheit in Schranken? Sieben offene Fragen zur Bauweise der Demokratie, und die Stimmen, die sich an ihnen reiben.
+
 > **27.12.** — [[Panorama/Forschung|Forschung]]
 >
 > Wofür ist das Labor verantwortlich, wer bezahlt es, wie weit darf man ihm glauben, und was ändert die Maschine daran? Fünf offene Fragen an die Forschung und die Stimmen, die sich an ihnen reiben.
@@ -111,10 +115,6 @@ Die Gedankenwelten (luc)
 > **27.12.** — [[Panorama/Wer zahlt fuer den Exportueberschuss|Wer zahlt für den Exportüberschuss?]]
 >
 > Der Überschuss des einen ist das Defizit des anderen, das bestreitet niemand. Wer die Rechnung trägt, ist offen: die Nachbarn, die eigenen Beschäftigten oder die Sparer, deren Geld im Ausland schlecht angelegt wurde?
-
-> **27.12.** — [[Panorama/Was kann das Voelkerrecht|Was kann das Völkerrecht?]]
->
-> Klare Normen, kaum Vollstreckung, ein Gericht, das seine eigenen Richter nicht schützen kann. Acht offene Fragen: Schreckt das Völkerrecht ab, ist es Siegerjustiz, wer setzt es durch, wann ist es Völkermord, lässt er sich verhüten, hilft es, den Bruch zu benennen, wann darf ein Staat zuerst schlagen, und worauf ruht es?
 
 > → *32 weitere in* [[Panorama]]
 

@@ -5254,6 +5254,8 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Gespräch** | [Burnout trotz Achtsamkeit – warum uns die Energie ausgeht](https://www.youtube.com/watch?v=fMKRQlalYGU) (Hotel Matze, 20.05.2026) |
 | **Notiz** | [[Denker/Hartmut Rosa — Warum uns die Energie ausgeht]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Rosa_Burnout_Hotel_Matze_Transkript.txt` |
+| **Vortrag / Video 2** | [Situation und Konstellation: Vom Verschwinden des Spielraums](https://www.youtube.com/watch?v=IW-wFRAFXN8) (Haus am Dom, 22.01.2026, mit Doris Schweitzer und Martin Saar) |
+| **Transkript 2** | `Gedankenwelten/Transkripte/Rosa_SoireeAmDom_Situation_Konstellation_Transkript.txt` |
 
 ## Hartmut Rosa
 

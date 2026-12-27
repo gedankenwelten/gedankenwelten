@@ -498,6 +498,7 @@ Harari nennt KI einen Agenten, kein Werkzeug, und fragt, ob man ihr Rechte zuspr
 - [[Rainer Mausfeld — Warum schweigen die Lämmer]] — beide analysieren die Aushöhlung demokratischer Legitimation; Mausfeld über Meinungsmacht, Mühlhoff über den technokratischen Griff nach dem Staat
 - [[Manfred Spitzer — KI, Gehirn und Lernen]] — Spitzer kritisiert KI in der Schule neurowissenschaftlich; Mühlhoffs Fobizz-Befund liefert die politische Seite dazu
 - [[Hartmut Rosa — Resonanz und Unverfügbarkeit]] — Rosas Beschleunigungskritik als Parallele: ein System, das exponentiell wachsen muss, gerät mit Demokratie und Resonanz in Konflikt
+- [[Denker/Hartmut Rosa — Warum uns die Energie ausgeht#Was die Kollegen einwenden|Hartmut Rosa — Warum uns die Energie ausgeht]] — Rosa deutet DOGE als Protest gegen den fehlenden Spielraum, Doris Schweitzer warnt vor dem Ruf nach weniger Regeln; Mühlhoff zeigt, wer den frei gewordenen Raum füllt
 - [[Heiner Flassbeck — Krise und Rechtsruck]] — Flassbeck analysiert die ökonomische Basis des Rechtsrucks; Mühlhoff zeigt, wie Tech-Kapital in dieselbe Richtung zieht
 - [[rabbit hole — Ungarn-Wahl KI-Wahlkampf]] — KI als Werkzeug im Wahlkampf eines amtierenden EU-Regierungschefs, April 2026
 - [[Die Neuen Zwanziger — Salon Lektueren 06.03.2026]] — Vivian Wangs China-KI-Analyse im NZ-Salon: Staatsvertrauen als KI-Vertrauen, passend zu Mühlhoffs „anderen Valenzen"

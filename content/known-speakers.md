@@ -2469,5 +2469,11 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 ## Günter Grzega
 **Status:** ✓ Vollanalyse → [[DenkerVita/Guenter Grzega]]
 
+## Doris Schweitzer
+**Status:** ✓ Vollanalyse → [[DenkerVita/Doris Schweitzer]]
+
+## Martin Saar
+**Status:** ✓ Vollanalyse → [[DenkerVita/Martin Saar]]
+
 ## Michael Kirby
 **Status:** ✓ Vollanalyse → [[DenkerVita/Michael Kirby]]

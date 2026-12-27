@@ -5,8 +5,8 @@
  "pfade": [
   {
    "pfad": "/DenkerVita/Hans-Maggi",
-   "leser": 319,
-   "aufrufe": 355
+   "leser": 320,
+   "aufrufe": 356
   },
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
@@ -214,6 +214,11 @@
    "aufrufe": 7
   },
   {
+   "pfad": "/Geistesblitz/Rainer-Mausfeld-Was-unterscheidet-den-menschlichen-Geist",
+   "leser": 5,
+   "aufrufe": 7
+  },
+  {
    "pfad": "/Denker/Edgar-Morin-Das-komplexe-Denken",
    "leser": 5,
    "aufrufe": 6
@@ -279,11 +284,6 @@
    "aufrufe": 6
   },
   {
-   "pfad": "/Geistesblitz/Rainer-Mausfeld-Was-unterscheidet-den-menschlichen-Geist",
-   "leser": 4,
-   "aufrufe": 6
-  },
-  {
    "pfad": "/Zeitgeist/PhoenixRunde-Machtpoker-in-Peking,-Trump-trifft-Xi",
    "leser": 4,
    "aufrufe": 6
@@ -310,8 +310,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 196,
-     "aufrufe": 216
+     "leser": 197,
+     "aufrufe": 217
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -429,6 +429,11 @@
      "aufrufe": 3
     },
     {
+     "pfad": "/Geistesblitz/Rainer-Mausfeld-Was-unterscheidet-den-menschlichen-Geist",
+     "leser": 3,
+     "aufrufe": 3
+    },
+    {
      "pfad": "/Denker/Rainer-Mausfeld-Warum-schweigen-die-Lämmer",
      "leser": 2,
      "aufrufe": 5
@@ -539,11 +544,6 @@
      "aufrufe": 2
     },
     {
-     "pfad": "/Geistesblitz/Rainer-Mausfeld-Was-unterscheidet-den-menschlichen-Geist",
-     "leser": 2,
-     "aufrufe": 2
-    },
-    {
      "pfad": "/Kultur/ARTE-Fernweh-Der-alte-Arzt-und-sein-Pferd",
      "leser": 2,
      "aufrufe": 2
@@ -615,8 +615,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 319,
-     "aufrufe": 355
+     "leser": 320,
+     "aufrufe": 356
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -824,6 +824,11 @@
      "aufrufe": 7
     },
     {
+     "pfad": "/Geistesblitz/Rainer-Mausfeld-Was-unterscheidet-den-menschlichen-Geist",
+     "leser": 5,
+     "aufrufe": 7
+    },
+    {
      "pfad": "/Denker/Edgar-Morin-Das-komplexe-Denken",
      "leser": 5,
      "aufrufe": 6
@@ -889,11 +894,6 @@
      "aufrufe": 6
     },
     {
-     "pfad": "/Geistesblitz/Rainer-Mausfeld-Was-unterscheidet-den-menschlichen-Geist",
-     "leser": 4,
-     "aufrufe": 6
-    },
-    {
      "pfad": "/Zeitgeist/PhoenixRunde-Machtpoker-in-Peking,-Trump-trifft-Xi",
      "leser": 4,
      "aufrufe": 6
@@ -925,8 +925,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 441,
-     "aufrufe": 488
+     "leser": 442,
+     "aufrufe": 489
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1230,8 +1230,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 441,
-     "aufrufe": 488
+     "leser": 442,
+     "aufrufe": 489
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1530,8 +1530,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 262,
-     "aufrufe": 262
+     "leser": 263,
+     "aufrufe": 263
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
