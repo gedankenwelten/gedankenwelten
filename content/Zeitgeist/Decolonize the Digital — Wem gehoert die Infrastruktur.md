@@ -1,6 +1,6 @@
 ---
 title: "Decolonize the Digital — Wem gehört die Infrastruktur"
-description: "Vier Praktikerinnen fragen, was Souveränität heißt, wenn Kabel, Betriebssystem und Rechenzentrum anderen gehören — und wo das Kobalt herkommt."
+description: "Vier Praktikerinnen fragen, was Souveränität heißt, wenn Kabel, Betriebssystem und Rechenzentrum anderen gehören — und wo die Rohstoffe herkommen."
 date: 07.08.2026
 aktualisiert: 07.08.2026
 tags:
@@ -32,7 +32,7 @@ aliases:
 </details>
 
 > [!abstract] Worum es geht
-> Ein Panel auf der re:publica 26, das ausnahmsweise nicht bei der Diagnose stehen bleibt: Vier Menschen, die Organisationen leiten, sprechen darüber, was digitale Souveränität für eine Zivilgesellschaft konkret bedeutet, die auf Plattformen arbeitet, die ihr nicht gehören. Anlass ist ein Bauvorhaben — auf dem Dach des Berlin Global Village in Neukölln, dem größten NGO-Zentrum Deutschlands, entsteht bis 2028 ein Digital Hub. Das Gespräch bewegt sich von der Frage, warum Beteiligungsverfahren meist zu spät beginnen, über die vertikale Integration der großen Tech-Konzerne bis zu der Stelle, an der Kave Bulambo das Wort *dekolonisieren* wörtlich nimmt und beim Kobalt aus dem Kongo landet. Was die Runde trägt, ist ihre Bauleiter-Perspektive: Sie zählen auf, was schon funktioniert — und sagen ehrlich, was sie sich in Europa nur predigen hören.
+> Ein Panel auf der re:publica 26, das ausnahmsweise nicht bei der Diagnose stehen bleibt: Vier Menschen, die Organisationen leiten, sprechen darüber, was digitale Souveränität für eine Zivilgesellschaft konkret bedeutet, die auf Plattformen arbeitet, die ihr nicht gehören. Anlass ist ein Bauvorhaben — auf dem Dach des Berlin Global Village in Neukölln, dem größten NGO-Zentrum Deutschlands, entsteht bis 2028 ein Digital Hub. Das Gespräch bewegt sich von der Frage, warum Beteiligungsverfahren meist zu spät beginnen, über die vertikale Integration der großen Tech-Konzerne bis zu der Stelle, an der Kave Bulambo das Wort *dekolonisieren* wörtlich nimmt und bei den Rohstoffen aus dem Kongo landet. Was die Runde trägt, ist ihre Bauleiter-Perspektive: Sie zählen auf, was schon funktioniert — und sagen ehrlich, was sie sich in Europa nur predigen hören.
 
 > [!info] Anlass — 7. August: Boyacá, Swadeshi, Côte d'Ivoire
 > Der 7. August trägt ein dreifaches Gedächtnis der Loslösung vom Imperium. 1819 schlug Bolívars Armee bei Boyacá die spanischen Royalisten — Kolumbiens Staatsfeiertag. 1905 wurde in der Town Hall von Kalkutta die Swadeshi-Bewegung proklamiert, Boykott britischer Ware, das Spinnrad als politische Geste; Indien begeht das Datum seit 2015 als *National Handloom Day*. 1960 wurde die Côte d'Ivoire von Frankreich unabhängig. Drei Kontinente, ein Datum, dieselbe Frage: Was genau wird frei, wenn ein Land frei wird? Swadeshi war eine Antwort auf diese Frage im Register der Produktion — wer die Ware selbst webt, ist von ihrem Hersteller nicht mehr abhängig. Genau diese Frage stellt dieses Panel 121 Jahre später noch einmal, an einem Gegenstand, den man nicht am Spinnrad weben kann: Rechenzentrum, Betriebssystem, Seekabel.
@@ -239,7 +239,7 @@ Beide Notes stehen am selben Datum und stellen dieselbe Frage — was genau frei
 
 ### → [[Zeitgeist/Lacina Kone — Afrikas digitale Souveraenitaet|Lacina Koné — Afrikas digitale Souveränität]]
 
-Koné zieht die koloniale Linie bis zum Datensatz — Rohstoff raus, Wertschöpfung woanders, Produkt zurückverkauft — und hält dort an: Den Daten dürfe es nicht ergehen wie den Rohstoffen. Bulambo geht den Schritt zurück, den er auslässt, und meint das alte Kobalt, buchstäblich, aus der Demokratischen Republik Kongo, dem Land, das sie wegen des Konflikts verlassen hat. Damit steht die Metapher wieder auf dem Boden, aus dem sie gegraben wurde. Bemerkenswert ist auch die Differenz der Sprechposition: Koné redet als Chef einer Allianz von Staaten, Souveränität ist bei ihm *meaningful control over the terms*, verhandelt auf Ministerebene. Bulambo und de Bastion reden aus Organisationen ohne Verhandlungsmacht, für die dieselbe Souveränität heißt, ob man Nextcloud betreiben kann oder es doch nicht schafft. Dieselbe Diagnose, zwei Etagen — und die untere hat keinen Gesprächspartner.
+Koné zieht die koloniale Linie bis zum Datensatz — Rohstoff raus, Wertschöpfung woanders, Produkt zurückverkauft — und hält dort an: Den Daten dürfe es nicht ergehen wie den Rohstoffen. Bulambo geht den Schritt zurück, den er auslässt, und meint die alten Rohstoffe, buchstäblich, vor allem die aus der Demokratischen Republik Kongo, dem Land, das sie wegen des Konflikts verlassen hat. Damit steht die Metapher wieder auf dem Boden, aus dem sie gegraben wurde. Bemerkenswert ist auch die Differenz der Sprechposition: Koné redet als Chef einer Allianz von Staaten, Souveränität ist bei ihm *meaningful control over the terms*, verhandelt auf Ministerebene. Bulambo und de Bastion reden aus Organisationen ohne Verhandlungsmacht, für die dieselbe Souveränität heißt, ob man Nextcloud betreiben kann oder es doch nicht schafft. Dieselbe Diagnose, zwei Etagen — und die untere hat keinen Gesprächspartner.
 
 ### → [[Zeitgeist/rp26 — KIs unsichtbare Arbeitskraefte|rp26 — KIs unsichtbare Arbeitskräfte]]
 
@@ -283,3 +283,6 @@ Bulambo sagt, die Tech-Industrie arbeite auf kolonialen Rahmenwerken. Der Koloni
 > - Das Panel läuft auf Senatsmitteln, in einem Bau, den die Lotto-Stiftung finanziert. Wenn Souveränität heißt, nicht von den Großen abhängig zu sein — *was heißt es dann, vom Staat abhängig zu sein?*
 > - De Bastion sagt, Europa predige digitale Souveränität und liefere keine Alternativen. Woran läge das: am Geld, am Können, oder daran, dass die Predigt bequemer ist als der Umstieg?
 > - Swadeshi hieß 1905: Wir weben unseren Stoff selbst. Was wäre das Spinnrad der digitalen Souveränität — und warum benutzen wir es nicht?
+
+> [!note] Korrigiert am 27.12.2026
+> In der Einleitung und bei den Verbindungen klang es, als spreche Kave Bulambo vom Kobalt. Sie sagt „raw materials“, Rohstoffe, und nennt den Kongo. Das Kobalt ist unser Beispiel, die Zahlen dazu stehen im Faktencheck.

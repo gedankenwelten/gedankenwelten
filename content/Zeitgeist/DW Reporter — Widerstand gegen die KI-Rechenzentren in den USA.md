@@ -276,7 +276,7 @@ Bleibt die unangenehmste Erkenntnis, und sie steckt in Kristin Phillips' Antwort
 
 ### → [[Zeitgeist/Decolonize the Digital — Wem gehoert die Infrastruktur|Decolonize the Digital — Wem gehört die Infrastruktur]]
 
-Geraldine de Bastion sortiert die Machtkonzentration in Etagen — Seekabel, Betriebssystem, Zugang, Rechenzentrum —, und diese Reportage steigt in die eine Etage hinab, die dort nur als Wort vorkommt: Sie hat plötzlich acht Gasturbinen, 140 Meter Abstand und einen Dauerton. Vor allem dreht sie die Himmelsrichtung um. Bulambo nimmt *dekolonisieren* wörtlich und landet beim Kobalt im Kongo — Extraktion im Süden, Nutzen im Norden. Hier liegt beides in denselben Vereinigten Staaten, und die Grenze verläuft zwischen Coweta County und Atlanta. Das koloniale Muster ist damit eine Form, keine Himmelsrichtung — es funktioniert auch im eigenen Land.
+Geraldine de Bastion sortiert die Machtkonzentration in Etagen — Seekabel, Betriebssystem, Zugang, Rechenzentrum —, und diese Reportage steigt in die eine Etage hinab, die dort nur als Wort vorkommt: Sie hat plötzlich acht Gasturbinen, 140 Meter Abstand und einen Dauerton. Vor allem dreht sie die Himmelsrichtung um. Bulambo nimmt *dekolonisieren* wörtlich und landet bei den Rohstoffen aus dem Kongo — Extraktion im Süden, Nutzen im Norden. Hier liegt beides in denselben Vereinigten Staaten, und die Grenze verläuft zwischen Coweta County und Atlanta. Das koloniale Muster ist damit eine Form, keine Himmelsrichtung — es funktioniert auch im eigenen Land.
 
 ### → [[Panorama/Energie|Energie]]
 

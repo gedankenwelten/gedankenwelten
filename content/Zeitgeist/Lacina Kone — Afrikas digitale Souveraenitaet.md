@@ -325,7 +325,7 @@ Sarr will Afrika als Subjekt seiner eigenen Geschichte sehen, Koné nennt seinen
 
 ### → [[Zeitgeist/Decolonize the Digital — Wem gehoert die Infrastruktur|Decolonize the Digital — Wem gehört die Infrastruktur]]
 
-Koné warnt, Daten dürften nicht den Weg der Rohstoffe gehen. In diesem Panel erinnert Kave Bulambo, geboren in der DR Kongo, an den Rohstoff selbst, das Kobalt, und an die Arbeiter in Kenia und Indien, die Daten in die Modelle einspeisen und schädliche Inhalte wieder herausnehmen. Koné verhandelt für Staaten, das Panel spricht für Organisationen, die niemand an den Verhandlungstisch bittet.
+Koné warnt, Daten dürften nicht den Weg der Rohstoffe gehen. In diesem Panel erinnert Kave Bulambo, geboren in der DR Kongo, an die Rohstoffe selbst und an die Arbeiter in Kenia und Indien, die Daten in die Modelle einspeisen und schädliche Inhalte wieder herausnehmen. Koné verhandelt für Staaten, das Panel spricht für Organisationen, die niemand an den Verhandlungstisch bittet.
 
 ### → [[Roberto Simanowski — Sprachmaschinen|Roberto Simanowski — Sprachmaschinen]]
 
