@@ -280,6 +280,9 @@ Was folgt aus Wissen, wenn es angekommen ist? Ohne die Verbrechen gleichzusetzen
 
 2014 stellte eine UN-Kommission Verbrechen gegen die Menschlichkeit in Nordkorea fest. Gut elf Jahre später zählte das UN-Menschenrechtsbüro die Mehrheit ihrer Empfehlungen an das Land als nicht umgesetzt; ein Büro in Seoul sammelt Aussagen für ein mögliches späteres Verfahren.
 
+### → [[Zeitgeist/Tariq Ali — Churchill und das Empire#Wie man Geschichte fälscht, ohne zu lügen|Tariq Ali — Churchill und das Empire]]
+
+Am häufigsten werde Geschichte durch Verschweigen gefälscht, sagt Ali über die britischen Historiker und das Empire. Fleming beschreibt, wie das in London schon im Krieg ging, beim Mord an den Juden. Die Verbindung ist unsere.
 
 ---
 

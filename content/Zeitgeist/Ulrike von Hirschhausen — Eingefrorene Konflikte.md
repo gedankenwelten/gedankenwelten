@@ -281,6 +281,10 @@ Der armenische Ministerpräsident und der aserbaidschanische Präsident, die Geg
 
 In das erste Panorama führt die Nachbesprechung. Das zweite fragt, was ein Recht vermag, das Staaten kennt und an Gebieten vorbeisieht, die keiner anerkennt; so unsere Brücke.
 
+### → [[Zeitgeist/Tariq Ali — Churchill und das Empire#Der bequemste Weg|Tariq Ali — Churchill und das Empire]]
+
+Zu herrschen, indem man teilt, nennt Ali den leichtesten Weg des Empire. Von Hirschhausen fragt, was davon übrig bleibt, wenn das Reich nicht mehr da ist.
+
 ---
 
 ## Weiterdenken

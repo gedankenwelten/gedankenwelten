@@ -1075,6 +1075,12 @@ Humboldt aktualisiert diesen Index automatisch nach jeder Tiefenanalyse.
 ## Tahir Chaudhry
 **Status:** ✓ Vollanalyse → [[DenkerVita/Tahir Chaudhry]]
 
+## Tariq Ali
+**Status:** ✓ Vollanalyse → [[DenkerVita/Tariq Ali]]
+
+## Winston Churchill
+**Status:** ✓ Vollanalyse → [[DenkerVita/Winston Churchill]]
+
 ## Tariq Hübsch
 **Status:** ✓ Vollanalyse → [[DenkerVita/Tariq Hübsch]]
 

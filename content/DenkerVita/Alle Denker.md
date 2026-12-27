@@ -16,6 +16,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## A
 
+**[[DenkerVita/Tariq Ali|Tariq Ali]]** — Britisch-pakistanischer Schriftsteller und Aktivist (*1943 in Lahore), Redner gegen den Vietnamkrieg, Mitgründer der Stop the War Coalition, im Redaktionskomitee der *New Left Review*; fünf Romane über die Geschichte des Islam (*Im Schatten des Granatapfelbaums*), *Winston Churchill: His Times, His Crimes* (2022)
+
 **[[DenkerVita/Jim Al-Khalili|Jim Al-Khalili]]** — Theoretischer Physiker (*1962 in Bagdad), Emeritus der University of Surrey, seit 2011 Gastgeber von *The Life Scientific* (BBC Radio 4); sucht Quanteneffekte im Lebendigen und hält den Zweifel für die Stärke der Wissenschaft; *Im Haus der Weisheit* (2011), *Der Quantenbeat des Lebens* (2015)
 
 **[[DenkerVita/Renate Aris|Renate Aris]]** — Holocaust-Überlebende und Zeitzeugin (Dresden/Chemnitz), früher Kostümchefin beim DDR-Fernsehen; entging 1945 der Deportation, erzählt ohne Bitterkeit und lässt nichts weg
@@ -231,6 +233,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Dorothee Bucka|Dorothee Bucka]]** — Wasser-Aktivistin, Wassergruppe Treuchtlingen; will das Wasserrecht zurück in Bürgerhand
 
 ## C
+
+**[[DenkerVita/Winston Churchill|Winston Churchill]]** — Britischer Premierminister (1874–1965), 1940–45 und 1951–55; lehnte es 1940 ab, um Frieden mit Hitler zu bitten, und hielt am Empire fest; Nobelpreis für Literatur 1953
 
 **[[DenkerVita/Sebastian Conrad|Sebastian Conrad]]** — Historiker (*1966), Professor für Neuere Geschichte an der FU Berlin; Globalgeschichte, Kolonialismus, Japan; fragt, was Menschen tun, wenn sie „Westen“ sagen
 

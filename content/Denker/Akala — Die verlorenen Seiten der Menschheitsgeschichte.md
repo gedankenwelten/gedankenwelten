@@ -277,6 +277,10 @@ Akalas Samstagsschule ergänzte den gewöhnlichen Unterricht, die Dr.-Ámbédkar
 
 Der Historiker Philipp Gassert nennt Haiti im Vortrag nur kurz, als eine der Republiken, die in der Diktatur endeten, während die der USA hielt. Akala fragt nach etwas anderem: wer damals frei wurde. Die Gegenüberstellung ist unsere.
 
+### → [[Zeitgeist/Tariq Ali — Churchill und das Empire#Eine Ikone für die Wohnung|Tariq Ali — Churchill und das Empire]]
+
+„Ganz allein, Miss?“, fragt der kleine Akala vor dem Porträt von Wilberforce. Ali stellt dieselbe Frage an das Bild vom Mann, der Hitler besiegte, und schlägt für die Denkmäler eine zweite Tafel vor.
+
 ---
 ### → [[Denker/Lukas Baerfuss — Die Fesseln der eigenen Herkunft|Lukas Bärfuss — Die Fesseln der eigenen Herkunft]]
 

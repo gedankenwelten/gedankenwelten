@@ -69,6 +69,19 @@ tags:
 | **DenkerVita** | [[DenkerVita/Rainer Maria Rilke]] |
 | **Transkripte** | `Gedankenwelten/Transkripte/Rilke_Sternstunde_Radisch_Koch_Transkript.txt` · `Gedankenwelten/Transkripte/Rilke_Garhammer_Koch_Therapie_Transkript.txt` |
 
+## Tariq Ali — Churchill und das Empire (2024)
+
+| | |
+|---|---|
+| **Gespräch** | [The untold history of Winston Churchill and the British Empire](https://www.youtube.com/watch?v=rbsfynApnVg) (The Big Picture, Middle East Eye, 16.05.2024) |
+| **Bengalen** | [Ó Gráda 2010](https://www.econstor.eu/bitstream/10419/71391/1/741377675.pdf) · [Ó Gráda 2007](https://www.econstor.eu/bitstream/10419/72442/1/519630335.pdf) · [Masani 2020](https://winstonchurchill.hillsdale.edu/masani-bengal-famine/) · [Churchill an Roosevelt, 29.04.1944](https://history.state.gov/historicaldocuments/frus1944v05/d281) |
+| **Kenia** | [Erklärung der Regierung 2013](https://www.gov.uk/government/news/statement-to-parliament-on-settlement-of-mau-mau-claims) · [Toye, *Churchill's Empire*, Prolog](https://casade.org/development-security/savages-armed-with-ideas-more-difficult-to-deal-with-churchills-empire/) |
+| **Mai 1940** | [Museum of the Prime Minister](https://www.museumofpm.org/articles/the-cabinet-crisis-may-1940/) |
+| **Gegenrede** | [Andrew Roberts über Alis Buch](https://winstonchurchill.hillsdale.edu/ali-crimes/) |
+| **Notiz** | [[Zeitgeist/Tariq Ali — Churchill und das Empire]] |
+| **DenkerVitas** | [[DenkerVita/Tariq Ali]] · [[DenkerVita/Winston Churchill]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Ali_Churchill_Empire_Transkript.txt` |
+
 ## Michael Kirby — Nordkorea und unser Dilemma (2016)
 
 | | |

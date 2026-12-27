@@ -24,6 +24,10 @@ Die Gedankenwelten (luc)
 
 ### Zeitgeist
 
+> **27.12.** — [[Zeitgeist/Tariq Ali — Churchill und das Empire|Tariq Ali — Churchill und das Empire]]
+>
+> Ein Mann, der 1940 nicht verhandelte, und ein Empire, das Bengalen hungern ließ. Tariq Ali will das Heiligenbild abhängen. Wir haben nachgesehen, was darunter hält.
+
 > **27.12.** — [[Zeitgeist/Ingolfur Bluehdorn und Heinz Bude — Was wenn wir falsch lagen|Ingolfur Blühdorn und Heinz Bude — Was, wenn wir falsch lagen?]]
 >
 > Milch lässt nicht mit sich verhandeln. Ingolfur Blühdorn hält auch das grüne, emanzipatorische Projekt für abgelaufen und sucht dessen Spuren bei der AfD.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Wie urteilt man über ein Land, in das man nicht hineindarf? Der Richter, der für die UN Nordkorea untersuchte, erzählt von offenen Anhörungen, einem Brief ohne Antwort und einem Wort, das er wegließ.
 
-> **27.12.** — [[Zeitgeist/NANO Talk — Digitaler Kolonialismus|Digitaler Kolonialismus: Trägt der Vergleich?]]
->
-> Daten statt Gold, Kabel statt Schiffe, und keine Armee weit und breit. Ein Kolonialismusforscher, eine Politologin und ein KI-Philosoph prüfen ein großes Wort.
-
-> → *85 weitere in* [[Zeitgeist]]
+> → *86 weitere in* [[Zeitgeist]]
 
 ### Denker
 

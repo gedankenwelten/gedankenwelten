@@ -255,6 +255,10 @@ Ngũgĩs Passage über die Versklavten, die aus dem Sprachverbot neue Sprachen s
 
 Der positive Gegenzug zur Verlustgeschichte: Wo Ngũgĩ zeigt, was das Sprachverbot zerstörte, und beim Hip-Hop als Erbe der Plantagen endet, holt Akala die Abstammungslinie explizit ein — vom MC über Jamaikas Soundsysteme und Congo Square zurück zu den westafrikanischen Griots. Und er liefert die Fußnote zur Spracherhebung: Der größte Schriftsteller der englischen Sprache hat das, was als korrektes Englisch gelehrt wird, nie gesprochen.
 
+### → [[Zeitgeist/Tariq Ali — Churchill und das Empire#Kenia und ein Nachmittag in der Downing Street|Tariq Ali — Churchill und das Empire]]
+
+Der Krieg, in dem Ngũgĩ aufwuchs, von der anderen Seite gesehen: Im Dezember 1954 sitzt Churchill mit einem weißen Siedler beim Whisky, beklagt die Brutalität und die vielen Gefangenen in Kenia und sagt ihm am Ende doch seine Unterstützung zu.
+
 ---
 
 ## Weiterdenken

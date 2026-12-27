@@ -311,6 +311,10 @@ Dasselbe Vergessen, von Deutschland aus gesehen: Der Historiker Stefan Creuzberg
 
 Der Historiker Christian Goeschel erzählt denselben Morgen aus der Achse heraus. Am 28. Oktober 1940, genau achtzehn Jahre nach dem Marsch auf Rom, scheiterte Mussolinis „Parallelkrieg“ an der griechischen Armee; die Wehrmacht musste eingreifen, und von da an war Deutschland die dominante Macht. In italienischen Kreisen hieß Mussolini bald „der Gauleiter Italiens“.
 
+### → [[Zeitgeist/Tariq Ali — Churchill und das Empire#Bengalen|Tariq Ali — Churchill und das Empire]]
+
+Wer 1944 in Athen auf den Widerstand schießen ließ, erzählt Ali von London her: Churchill fürchtete, die Linke könne nach dem Krieg gewinnen. Die Note stellt eine zweite Verbindung daneben: Im September 1943 wog das britische Kabinett laut dem Tagebuch seines Indienministers hungernde Bengalen gegen hungernde Griechen ab, und die Bengalen kamen zuletzt.
+
 ---
 
 ## Weiterdenken

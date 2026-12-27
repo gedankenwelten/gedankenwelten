@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*501 Notes — automatisch generiert · nach Thema sortiert*
+*502 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -575,6 +575,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Renate Aris — Wir hatten keine Kindheit|Renate Aris — „Wir hatten keine Kindheit“]] — Ein Mann nagelt Bretter in eine Tür und legt Winteräpfel darauf. Dahinter stehen eine Mutter und zwei Kinder. Eines davon erzählt es, mit neunzig, jungen Leuten.
 - [[Zeitgeist/Staiy — News: Altersvorsorge 2.0, MwSt-Debatte & Demo Coline Fernandez (27.03.2026)|Staiy — News: Altersvorsorge 2.0, MwSt-Debatte & Demo Coline Fernandez (27.03.2026)]] — Die Riester-Rente geht, ein Depot ohne Garantie kommt. Staiy erklärt die Reform, die Debatte um 21 Prozent Mehrwertsteuer und eine Rede, die trotz Morddrohungen gehalten wurde.
 - [[Zeitgeist/Staiy — News: NATO-Drohung, No-Kings-Proteste & Iran-Bodenoffensive (29.03.2026)|Staiy — News: NATO-Drohung, No-Kings-Proteste & Iran-Bodenoffensive (29.03.2026)]] — Drei Wochen ohne Handy, und beim Einschalten warten 1.977 Nachrichten. Staiy beginnt mit einem Schulexperiment und kommt über die No-Kings-Proteste zu Trumps Drohung an die NATO.
+- [[Zeitgeist/Tariq Ali — Churchill und das Empire|Tariq Ali — Churchill und das Empire]] — Ein Mann, der 1940 nicht verhandelte, und ein Empire, das Bengalen hungern ließ. Tariq Ali will das Heiligenbild abhängen. Wir haben nachgesehen, was darunter hält.
 - [[Zeitgeist/Teja Tscharntke — Das grosse Artensterben|Teja Tscharntke — Das große Artensterben]] — Kleine Felder retten mehr Arten als das Biosiegel, sagt einer der meistzitierten Ökologen der Welt. Warum es trotzdem kaum jemand tut, ist für ihn eine Frage der Wahl, nicht des Wissens.
 - [[Zeitgeist/Xavier Abu Eid — Was vom Voelkerrecht uebrig ist|Xavier Abu Eid — Was vom Völkerrecht übrig ist]] — Er hat alle Instanzen durchlaufen — Den Haag, Sicherheitsrat, Generalversammlung — und fragt heute, was ihm das Recht gebracht hat. Aufgeben will er es trotzdem nicht.
 
