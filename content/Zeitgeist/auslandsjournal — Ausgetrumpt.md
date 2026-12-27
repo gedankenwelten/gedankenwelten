@@ -646,6 +646,10 @@ Fünfzehn Tage später, Folge 82: Putin, Xi und Trump sitzen in Shenzhen an eine
 
 Sánchez' „Y ocurrirá pronto en España“ vom Morgen nach den Midterms kehrte sich 25 Tage später um: PP und Vox gewannen die Mehrheit. Die Politikwissenschaftlerin Cristina Monge beantwortet dort die spanische Fassung von Eigendorfs Frage, Abrechnung oder Grundsatzentscheidung, mit Grundsatz; eine spanische Panelstudie in der Nachbesprechung findet, dass beides wirkt.
 
+### → [[Gerdes — Ukraine Zelensky wird staerker#Der Kurswert eines Präsidenten|Darin L. Gerdes — Ukraine: Selenskyj wird stärker]]
+
+Ein halbes Jahr vor der Wahl schrieb der *Moskowski Komsomolez*, Trumps Wert für Moskau werde bis zu den Zwischenwahlen fallen. Am Morgen danach findet Eigendorf in den russischen Staatsmedien davon nichts, dort erwartet man keine Änderung.
+
 ---
 
 ## Weiterdenken

@@ -329,12 +329,12 @@
      "aufrufe": 28
     },
     {
-     "pfad": "/DenkerVita/Kalayo",
-     "leser": 16,
-     "aufrufe": 16
+     "pfad": "/DenkerVita/Der-Dara",
+     "leser": 15,
+     "aufrufe": 15
     },
     {
-     "pfad": "/DenkerVita/Der-Dara",
+     "pfad": "/DenkerVita/Kalayo",
      "leser": 15,
      "aufrufe": 15
     },
@@ -564,11 +564,6 @@
      "aufrufe": 2
     },
     {
-     "pfad": "/Zeitgeist/Maja-Goepel-Wieso-nur-die-Reichen-reicher-werden",
-     "leser": 2,
-     "aufrufe": 2
-    },
-    {
      "pfad": "/Zeitgeist/Marcus-Keupp-Shenzhen,-viel-Symbolik-wenig-Substanz",
      "leser": 2,
      "aufrufe": 2
@@ -605,6 +600,11 @@
     },
     {
      "pfad": "/Denker/Rainer-Mühlhoff-Künstliche-Intelligenz-und-der-neue-Faschismus",
+     "leser": 1,
+     "aufrufe": 2
+    },
+    {
+     "pfad": "/DenkerVita/Bernhard-Poerksen",
      "leser": 1,
      "aufrufe": 2
     }

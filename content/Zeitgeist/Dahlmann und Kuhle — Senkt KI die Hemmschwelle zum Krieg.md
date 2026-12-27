@@ -256,6 +256,10 @@ Kuhles Satz, für jede staatliche Entscheidung müsse am Ende ein Minister zurü
 
 Suleyman vergleicht KI-Prüfer mit Waffeninspektoren und erwartet eine Einigung aus gemeinsamer Furcht; Harari hält dagegen, mit KI lasse sich anders als mit Atomwaffen viel Geld verdienen. Das ist Dahlmanns „bei KI anders“, ausgetragen zwischen einem Branchenchef und einem Historiker.
 
+### → [[Gerdes — Ukraine Zelensky wird staerker#Rote Linien und Maschinen, die selbst suchen|Darin L. Gerdes — Ukraine: Selenskyj wird stärker]]
+
+Im April 2026 kündigt Kyrylo Budanow, Leiter des ukrainischen Präsidialamts, Systeme an, die ihre Ziele selbst erkennen und schon existierten. Wer dann noch entscheidet, fragt im Video niemand; hier ist es Dahlmanns erste Frage, so unsere Lesart.
+
 ---
 
 ## Weiterdenken

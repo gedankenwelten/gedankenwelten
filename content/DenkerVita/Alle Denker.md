@@ -328,7 +328,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Der Dara|Der Dara (Dara Marc Sasmaz)]]** — politischer YouTuber und Social-Media-Berater der Linken; tägliche Reactions gegen AfD und rechte Influencer, „Bildzeitung von links“, Spendenaktion für Eichis AWO-Stelle
 
-**[[DenkerVita/Darin L. Gerdes|Darin L. Gerdes]]** — Leadership-Professor; Ukraine-Krieg aus Leadership-Perspektive, „Reagan-Republican who fully supports Ukraine", tägliche YouTube-Analysen
+**[[DenkerVita/Darin L. Gerdes|Darin L. Gerdes]]** — Professor für Führung in South Carolina; erklärt seit 2022 täglich den Ukraine-Krieg auf YouTube, Reagan-Konservativer gegen den MAGA-Kurs, Buch über Selenskyj
 
 **[[DenkerVita/David Chalmers|David Chalmers]]** — Philosoph des Geistes; Hard Problem of Consciousness, Panpsychismus, Extended Mind
 

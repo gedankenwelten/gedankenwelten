@@ -215,7 +215,6 @@ Suleyman setzt auf Staaten und Prüfinstitute als Eindämmer und auf eine Liste 
 - [[ARTE Mit offenen Karten — Die Sojabohne als geopolitische Waffe]] — Bayer/BASF als Saatgut-Oligopol ist die analoge Struktur zur KI-Machtkonzentration: wer Schlüsseltechnologien besitzt, besitzt geopolitischen Hebel.
 - [[Die Neuen Zwanziger — Salon Lektueren Februar 2026]] — Tooze wird direkt zitiert als Gegenposition zu Herrmanns „Überkapazitäten"-These: Seine Chartbook-Analysen zeigen, dass der Westen nicht passiv ist
 - [[Die Neuen Zwanziger — Salon Lektueren Januar 2026]] — Dario Amodeis „Adolescence of Technology" als Insider-Perspektive zu dem, was Tooze von außen analysiert
-- [[Gerdes — Ukraine Zelensky wird staerker]] — Budanows Briefing zum KI-Drohnenkrieg auf dem Kiewer Sicherheitsforum zeigt die *operative Realität*: Die Ukraine setzt bereits ein, worüber das Pentagon noch verhandelt — Tooze analysiert den institutionellen Kampf, Gerdes die Feldanwendung
 - [[StreitClub — Europa allein zu Haus]] — Europäische Perspektive auf Tech-Sicherheitsabhängigkeit und Regulierungsmacht
 - [[Markus Gabriel — Ethische Intelligenz (scobel)]] — Gabriel beurteilt denselben Anthropic-Pentagon-Konflikt aus philosophischer Perspektive: Anthropics Constitutional AI ist richtig, aber zu eng (kalifornisch). Was Tooze als geopolitischen Machtkampf beschreibt, sieht Gabriel als Symptom einer fehlenden europäischen KI-Vision
 

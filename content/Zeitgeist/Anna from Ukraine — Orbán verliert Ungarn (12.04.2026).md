@@ -170,7 +170,7 @@ Sahebi/Semsrott ordnen Orbáns Medienkontrolle (KESMA-Stiftung, 80% der Medien) 
 
 ### → [[Gerdes — Ukraine Zelensky wird staerker]]
 
-Gerdes zeigt den *externen* Druck auf Orbán (Tusk-Kritik, Szijjártós Isolation in der EU), Anna den *internen* Erosionsprozess — Orbáns pro-russische Brückenfunktion bricht gleichzeitig von innen und außen zusammen
+Zwölf Tage später: Orbán bleibt dem EU-Treffen fern, Tusk freut sich über einen Raum „ohne Russen“, und Szijjártó sagt, er bereue nichts.
 
 ### → [[StreitClub — Europa allein zu Haus]]
 

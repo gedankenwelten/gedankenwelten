@@ -71,6 +71,7 @@ Sein Buch *Freiheit unter Feuer* erscheint beim Heyne Verlag — ein Bericht üb
 
 - [[DenkerVita/Frederik Obermaier]] — Obermaier baut Recherchen aus Leaks, Geolokalisierung und Verifikation, Flemig stützt seine Sudan-Analyse auf genau solche Akten. Bei beiden kehrt dieselbe Einsicht wieder: Sichtbarkeit schafft noch keine Rechenschaft, und das Netz droht zum Archiv folgenloser Taten zu werden.
 - [[DenkerVita/Sham Jaff]] — Jaff sammelt Nachrichten jenseits des westlichen Blicks, Flemig macht Videos über Kriege, von denen er vorher weiß, dass sie keine Klicks bringen. Beide gehen davon aus, dass ein vergessener Krieg an der Aufmerksamkeit anderer hängt; Jaffs Erinnerung an den folgenlosen Chemiewaffeneinsatz im Irak verlängert Flemigs Linie von Syrien zum Sudan nach hinten.
+- [[DenkerVita/Darin L. Gerdes]] — Auch Gerdes erklärt den Ukraine-Krieg auf YouTube und steht offen auf der Seite der Ukraine, aber aus der Ferne: ein Professor für Führung in South Carolina, der vorliest und ordnet, was andere melden.
 
 ---
 

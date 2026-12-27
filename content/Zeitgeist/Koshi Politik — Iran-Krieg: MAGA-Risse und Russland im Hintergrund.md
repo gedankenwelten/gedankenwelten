@@ -149,4 +149,3 @@ Manuel zeigt am 13.04.2026 den nächsten MAGA-Riss: Komplettes Schweigen von Heg
 
 ### → [[Staiy — News Orbán-Wahl, Katharina Reiche und Iran (12.04.2026)]]
 Staiy kommentiert am 12.04.2026 das Ende der Islamabad-Verhandlungen: JD Vance reist ohne Deal ab — parallel zu den MAGA-Rissen, die hier analysiert werden.
-- [[Gerdes — Ukraine Zelensky wird staerker]] — Gerdes ergänzt die Gegenrichtung: Trumps sinkender Wert für Moskau und Chodorkowskis „System ohne Bremsen" zeigen, dass Russlands Manövrierspielraum schrumpft — während beide Notes Russland als Hintergrund-Akteur analysieren

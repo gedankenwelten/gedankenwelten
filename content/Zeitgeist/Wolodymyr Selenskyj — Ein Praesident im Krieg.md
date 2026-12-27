@@ -371,6 +371,10 @@ Bartlett vermutet, Trump sorge sich vor den Zwischenwahlen mehr um die Energiepr
 
 Selenskyj glaubte nicht an den großen Angriff, der Historiker Jürgen Angelow auch nicht: „So verrückt kann er doch gar nicht sein.“ Zur Ukraine selbst urteilt Angelow anders als er, er rechnet mit Gebietsverlusten und drängt auf Verhandlungen.
 
+### → [[Gerdes — Ukraine Zelensky wird staerker|Darin L. Gerdes — Ukraine: Selenskyj wird stärker]]
+
+Ein Professor für Führung in South Carolina, der sein Buch nach dem Satz mit der Munition benannt hat, liest im April 2026 aus Krediten und neuen Partnern, dass Selenskyj an Spielraum gewinnt. Die Note prüft im Dezember, was davon eintrat.
+
 ---
 
 ## Weiterdenken

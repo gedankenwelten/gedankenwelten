@@ -204,7 +204,7 @@ Dasselbe Instrument an zwei Schauplätzen: ökonomische Strangulation als Waffe.
 Produktive Spannung in der Deutung derselben Lage: Heinrich fragt, ob der Westen den Krieg bewusst verlängert, um Russland langsam zu schwächen. Flemigs Katastrophen-Monat erzählt dagegen von einer rapiden, womöglich kippenden Erosion — kein langsames Ausbluten, sondern ein sich beschleunigender Verfall. Wer hat recht über das Tempo?
 
 ### → [[Zeitgeist/Gerdes — Ukraine Zelensky wird staerker]]
-Zwei Stimmen, eine Diagnose, verschiedene Linsen: Gerdes liest aus Leadership-Perspektive einen erstarkenden Selenski gegen ein unnachgiebiges Russland; Flemig liefert die materielle Unterfütterung — und das von Russland abgelehnte Friedensangebot Selenskis verbindet beide Erzählstränge direkt.
+Zwei Stimmen auf der Seite der Ukraine: Gerdes liest im April die gute Lage aus einem EU-Kredit und neuen Partnern, Flemig im Juni aus Raffinerien, Tankstellen und der Front.
 
 ### → [[Zeitgeist/Herfried Münkler — Muss es Kriege geben]]
 Der theoretische Resonanzboden zur Kernthese: Münklers Begriff vom *postheroischen* Westen und seine Reflexion über Durchhaltefähigkeit treffen Flemigs Befund einer Armee, deren Verluste die Rekrutierung übersteigen. Wenn Größe im Drohnenkrieg zur Schwäche wird, stellt sich Münklers Grundfrage neu: Was entscheidet Kriege, wenn weder Masse noch Heroismus mehr tragen?

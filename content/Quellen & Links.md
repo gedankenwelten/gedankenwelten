@@ -4330,12 +4330,15 @@ tags:
 | **Notiz** | [[Markus Reisner — Strasse von Hormus fragil]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Reisner_Hormus_Transkript.txt` |
 
-## Gerdes — Ukraine: Zelensky wird stärker (April 2026)
+## Gerdes — Ukraine: Selenskyj wird stärker (April 2026)
 
 | | |
 |---|---|
 | **Video** | [Zelensky Gets Stronger—Russia Refuses to Back Down](https://www.youtube.com/watch?v=T8V0pnraFww) |
 | **Notiz** | [[Gerdes — Ukraine Zelensky wird staerker]] |
+| **DenkerVita** | [[DenkerVita/Darin L. Gerdes]] |
+| **Lebenslauf** | [Hochschulseite](https://www.charlestonsouthern.edu/directory/gerdes-darin/) · [PDF](https://www.charlestonsouthern.edu/wp-content/uploads/Gerdes-CV-Fall-23.pdf) |
+| **Nachbesprechung** | [Why Leadership Matters](https://www.youtube.com/watch?v=34TfvrKCQXI) (2022) · [Weeks 2012](https://doi.org/10.1017/S0003055412000111) · [Downes 2009](https://doi.org/10.1162/isec.2009.33.4.9) · [Henderson & Bayer 2013](https://doi.org/10.1111/isqu.12026) |
 | **Transkript** | `Gedankenwelten/Transkripte/Gerdes_Ukraine_Zelensky_Transkript.txt` |
 
 ## Die Neuen Zwanziger — Salon Lektüren März 2026

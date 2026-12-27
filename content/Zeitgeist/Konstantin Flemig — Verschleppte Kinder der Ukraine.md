@@ -271,6 +271,10 @@ Im früheren Video zeigt Flemig, wie Russland die eigenen Kinder erzieht: Neugeb
 
 Der russische Pass, den der Bericht bei den Kindern nennt, begegnet in Mariupol den Erwachsenen: Ohne ihn, erzählt eine Helferin, gibt es keinen Arzt und keine Rente.
 
+### → [[Gerdes — Ukraine Zelensky wird staerker#Zwanzigtausend Teddybären|Darin L. Gerdes — Ukraine: Selenskyj wird stärker]]
+
+Im April 2026 standen in Washington zwanzigtausend Teddybären, einer für jedes verschleppte Kind, und davor Demokraten und Republikaner nebeneinander.
+
 ---
 
 ## Weiterdenken

@@ -161,10 +161,6 @@ Kemper beschreibt "Faschisierung durch Krieg"; Putins Umbenennung von "Spezialop
 
 Flemigs zweites großes Video: gleicher Journalismus, andere vergessene Krisenregion — zeigt seine Reichweite über den Ukraine-Fokus hinaus, mit identischer Herangehensweise: Fakten, Kontext, keine Seite
 
-### → [[Gerdes — Ukraine Zelensky wird staerker]]
-
-Flemig dokumentiert die *militärische* Stärke der Ukraine (Gebietsgewinne, Drohnen), Gerdes die *diplomatisch-finanzielle* (EU-Kredit, Saudi-Diplomatie, Veterane trainieren Bundeswehr). Zusammen: die zwei Säulen der ukrainischen Verhandlungsposition 2026
-
 ### → [[Torsten Heinrich — Was die Tagesschau verschweigt]]
 
 Flemig als Feldreporter, Heinrich als militärhistorischer Analyst: beide analysieren Drohnenkrieg und Ukraine-Konflikt, aber Heinrich ergänzt den methodischen Rahmen (Quellenkritik, Jus ad bellum/in bello) und die Langzeitperspektive
