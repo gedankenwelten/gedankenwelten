@@ -316,6 +316,10 @@ Rosa sieht in Musks Sparprogramm DOGE einen Protest gegen den fehlenden Spielrau
 
 Gut sechs Jahre früher. Damals war die Gegnerin der Resonanz die Eile, jetzt ist es die Vorschrift. Und der Student in Flensburg, der wissen wollte, ob Rosa nicht zu viel vom Einzelnen und zu wenig von den Institutionen spricht, bekommt mit den Spielräumen eine späte Antwort, so lesen wir es.
 
+### → [[Denker/Rainer Maria Rilke — Dinge machen aus Angst#Februar 1922|Rainer Maria Rilke — Dinge machen aus Angst]]
+
+Das Herbstgedicht, an das Rosa denkt, hat einen, der das Fallen hält. Später steht bei ihm der Himmel leer: Niemand passt auf uns auf, so liest ihn Iris Radisch. Geworfen oder getragen, bei Rilke steht beides.
+
 ---
 
 ## Weiterdenken

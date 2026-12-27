@@ -2477,3 +2477,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Michael Kirby
 **Status:** ✓ Vollanalyse → [[DenkerVita/Michael Kirby]]
+
+## Rainer Maria Rilke
+**Status:** ✓ Vollanalyse → [[DenkerVita/Rainer Maria Rilke]]

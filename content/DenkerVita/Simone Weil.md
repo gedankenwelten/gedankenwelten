@@ -152,6 +152,7 @@ Man kann sagen, dass sie das ganze Alte Testament ihrer eigenen Kraft-Kritik unt
 - [[DenkerVita/Josef Pieper|Josef Pieper]] — für ihn ist Sehen die stärkste Form des Habens, für sie verlangt Aufmerksamkeit, leer zu werden.
 
 **Ohne Vita im Vault, darum unverlinkt:** Simone de Beauvoir (Kommilitoninnen an der Sorbonne — Hunger gegen Sinn) · Iris Murdoch und Susan Sontag (haben sie im Englischen durchgesetzt; Murdochs Begriff der Aufmerksamkeit stammt direkt von ihr).
+- [[DenkerVita/Rainer Maria Rilke|Rainer Maria Rilke]] — Rilke übte an Tieren und Steinen, was Weil Aufmerksamkeit nennt. In der Politik ließ er sich 1926 von der Kraft begeistern, vor der sie warnte.
 
 ---
 - [[DenkerVita/Mae Bengert|Mae Bengert]] — Literatur- und Religionswissenschaftlerin an der HU Berlin, Mitgründerin des Simone Weil denʞkollektiv. Sie liest Weil zuerst als Mystikerin und hält die Dekreation gegen ihre gefährlichste Lesart fest: porös werden, nicht verschwinden. Großzügigkeit wächst für sie aus Verwurzelung, nicht aus Mangel — Weils *L'Enracinement* als Antwort auf ihren Satz über die Aufmerksamkeit.

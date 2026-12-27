@@ -1089,6 +1089,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## R
 
+**[[DenkerVita/Rainer Maria Rilke|Rainer Maria Rilke]]** — Dichter aus Prag (1875–1926), *Malte*, *Duineser Elegien*, *Sonette an Orpheus*; wollte aus Ängsten Dinge machen und rühmte am Ende das Hiersein
+
 **[[DenkerVita/Regina Riphahn|Regina Riphahn]]** — Ökonomin (*1965, Universität Erlangen-Nürnberg), Vizepräsidentin der Leopoldina; rechnet nach, was Minijobs und Sozialleistungen bewirken, und streitet für besseren Zugang zu Forschungsdaten
 
 **[[DenkerVita/Frank Rexroth|Frank Rexroth]]** — Mittelalterhistoriker (Universität Göttingen), erforscht, wie Londons Obrigkeit sich ihre Außenseiter ausmalte und wie in den Schulen des 12. Jahrhunderts wissenschaftliches Denken entstand; Hörvortrag über die Große Pest 1348

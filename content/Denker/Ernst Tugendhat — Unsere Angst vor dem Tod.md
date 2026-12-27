@@ -255,6 +255,10 @@ Benjamin Andrae traut dem Gefühl mehr zu: Dass wir den Tod als Schrecken spüre
 
 Auch der Schriftsteller Axel Hacke findet, das Ich nehme sich zu wichtig, und auf einer Bergwiese hat er seines eine Weile vergessen. Dass der Tod niemanden auslässt, tröstet ihn. Von Tugendhats Umweg durch die Angst spricht er nicht.
 
+### → [[Denker/Rainer Maria Rilke — Dinge machen aus Angst#„In dieser Sache verliere ich“|Rainer Maria Rilke — Dinge machen aus Angst]]
+
+„Sei allem Abschied voran“ schrieb Rilke 1922. Keine fünf Jahre später liegt er im Sanatorium und schreibt, in dieser Sache verliere er. Der Trost, den Tugendhat dem Vers nicht abnimmt, hat auch den Dichter am Ende nicht getragen. So lesen wir es.
+
 ### → [[Geistesblitz/Cornelia Mooslechner-Bruell — Gelassenheit mit der Stoa#Der Abschied am Morgen|Cornelia Mooslechner-Brüll — Gelassenheit üben mit der Stoa]]
 
 Die Stoiker übten den Gedanken an den Tod jeden Tag, um die Angst vor ihm zu verlieren. Tugendhat glaubt nicht, dass Einsicht sie zum Schweigen bringt. Die Gegenüberstellung ist unsere.

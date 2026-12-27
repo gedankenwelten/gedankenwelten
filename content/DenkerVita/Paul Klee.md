@@ -93,6 +93,7 @@ Die Nationalsozialisten machten ihn zum Feind, ohne dass er sie angegriffen hät
 - [[DenkerVita/Semir Zeki|Semir Zeki]] — Der Hirnforscher hält Maler für unbewusste Erforscher der Gesetze, nach denen das Gehirn sieht. Klee suchte solche Gesetze im Wachsen der Natur.
 - [[DenkerVita/Robert Musil|Robert Musil]] — Ein Jahr jünger, wie Klee vor den Nationalsozialisten in die Schweiz gegangen und dort gestorben, 1942.
 - [[DenkerVita/Michel Foucault|Michel Foucault]] — Der Gegenpol, von uns daneben gestellt: Klee macht sichtbar, um zu erkennen. Foucault zeigt, wie Sichtbarkeit zum Mittel der Macht wird. In der Ausstellung von 1937 wurden Klees Bilder gezeigt, um ihn zu treffen.
+- [[DenkerVita/Rainer Maria Rilke|Rainer Maria Rilke]] — Im Entwurf der *Schöpferischen Konfession* stand Klees Angst, im Druck fehlt sie. Rilke schrieb seine in Briefe und in das Gedicht einen Panther. Der Vergleich ist unserer.
 
 ## Gedankenwelten-Notes
 

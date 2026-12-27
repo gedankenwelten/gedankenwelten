@@ -33,6 +33,15 @@ Ein Absatz, der ganz fett steht (`**Frohe Weihnachten**`), erscheint als Gruß u
 Die erste Note ist die große. Die Bestands-Notes werden über die Karte nach vorn geholt, nicht über ein
 hochgesetztes `aktualisiert:`.
 
+## 2026-12-29 · Rilkes 100. Todestag
+
+Am 29. Dezember 1926 starb Rainer Maria Rilke im Sanatorium Val-Mont oberhalb von Montreux, einundfünfzig Jahre alt. Begraben liegt er in Raron im Wallis, unter drei Zeilen über eine Rose. Berühmt ist sein Rat, die Fragen zu leben. Zwei Tage nachdem er ihn aufgeschrieben hatte, im Juli 1903, gestand er einer Freundin, wie sehr er sich fürchtete. Was wird aus einer Angst, wenn man lange genug mit ihr arbeitet?
+
+- [[Rainer Maria Rilke — Dinge machen aus Angst]]
+- [[Paul Klee — Schoepferische Konfession]] — auch hier stand die Angst im Entwurf und fehlt im Druck
+- [[Ernst Tugendhat — Unsere Angst vor dem Tod]]
+- [[Simone Weil — Aufmerksamkeit, die seltenste Grosszuegigkeit]]
+
 ## 2026-12-27 · Internationaler Tag der Epidemie-Vorsorge
 
 Am 7. Dezember 2020, im ersten Corona-Jahr, rief die UN-Vollversammlung diesen Tag aus. Vietnam hatte ihn vorgeschlagen und den 27. Dezember gewählt, den Geburtstag von Louis Pasteur. Vorsorge heißt, die nächste Seuche früh zu erkennen, auch bei den Tieren, bevor sie den Menschen erreicht. Sie heißt auch, die nicht zu vergessen, die die letzte noch in sich tragen: Mehrere Hunderttausend Menschen in Deutschland leben mit Long Covid oder ME/CFS, viele im Liegen und kaum gesehen.

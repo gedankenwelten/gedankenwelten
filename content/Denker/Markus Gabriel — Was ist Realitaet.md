@@ -248,6 +248,10 @@ Die empirische Sonde in Gabriels Streit mit dem Konstruktivismus. Kornmeier miss
 
 Deguchi beschreibt, wie Vergleiche zwischen West und Ost ihren Gegenstand verändern. Das ist eine Rückfrage an die Gleichsetzung von *basho* und Sinnfeld.
 
+### → [[Denker/Rainer Maria Rilke — Dinge machen aus Angst#Ein Tier geht im Kreis|Rainer Maria Rilke — Dinge machen aus Angst]]
+
+Die tausend Stäbe, hinter denen keine Welt mehr ist, stammen aus Rilkes *Panther*. Dort sind sie noch keine Theorie. Ein gefangenes Tier ist müde geworden, und Rilke, der in Paris Angst hatte, hat ihm lange zugesehen.
+
 ---
 
 ## Weiterdenken

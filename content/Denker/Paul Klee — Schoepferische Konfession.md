@@ -268,6 +268,10 @@ Am selben Tag entstanden wie diese Note. 1937 malte der Staat den Spott an die W
 
 Der Historiker Götz Aly fragt, womit sich das Regime die Zustimmung der Vielen sicherte, und findet handfeste Vorteile. Von der Ausstellung spricht er nicht. Wir stellen sie daneben, weil auch hier so viele kamen, bei freiem Eintritt, und weil man bis heute nicht weiß, was sie dabei dachten.
 
+### → [[Denker/Rainer Maria Rilke — Dinge machen aus Angst#Ein Tier geht im Kreis|Rainer Maria Rilke — Dinge machen aus Angst]]
+
+Bei Klee stand die Angst im Entwurf und fehlt im Druck. Rilke schrieb sie einer Freundin in den Brief, und im Gedicht aus derselben Pariser Zeit geht nur noch ein Panther im Kreis. Beide haben etwas gemacht, dem man die Angst ansieht, ohne dass sie dasteht. Der Vergleich ist unserer.
+
 ---
 
 ## Weiterdenken

@@ -56,6 +56,10 @@ Die Gedankenwelten (luc)
 >
 > Eine Scheibe Wurst mehr, ein zugedrücktes Auge: Hartmut Rosa sucht die verlorene Energie nicht im Wellnessurlaub. Er findet sie dort, wo jemand noch entscheiden darf.
 
+> **27.12.** — [[Denker/Rainer Maria Rilke — Dinge machen aus Angst|Rainer Maria Rilke — Dinge machen aus Angst]]
+>
+> An einem Donnerstag rät Rilke einem Fremden, die Fragen zu leben. Am Samstag gesteht er, wie sehr er sich fürchtet. Was aus Angst werden kann, hundert Jahre nach seinem Tod.
+
 > **26.12.** — [[Denker/Slavoj Zizek — Was der KI zum Subjekt fehlt|Slavoj Žižek — Was der KI zum Subjekt fehlt]]
 >
 > Viele trösten sich damit, dass der KI die Gefühle fehlen. Slavoj Žižek hält das für den falschen Trost: Ihr fehle ein Riss, die Frage, was der andere von ihr will.
@@ -64,11 +68,7 @@ Die Gedankenwelten (luc)
 >
 > Wer einen Schuldigen weiter liebt, verstrickt sich in dessen Schuld, sagt Bernhard Schlink über seine Generation. Michel Friedman fragt nach einer anderen Schuld: der des Nichtstuns in den Jahrzehnten danach.
 
-> **26.12.** — [[Denker/Leonardo da Vinci — Schueler der Erfahrung|Leonardo da Vinci — Schüler der Erfahrung]]
->
-> Ein alter Mann stirbt so sanft, dass Leonardo wissen will, warum. Er fragt keinen Gelehrten, er sieht nach. Was lernt, wer die Sache selbst befragt, und was geht dabei verloren?
-
-> → *32 weitere in* [[Denker]]
+> → *33 weitere in* [[Denker]]
 
 ### Geistesblitz
 

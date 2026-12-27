@@ -6,6 +6,19 @@ tags:
   - links
 ---
 
+## Rainer Maria Rilke — Dinge machen aus Angst (2026)
+
+| | |
+|---|---|
+| **Gespräche** | [Hypersensibel und hochbegabt: Was Rilkes Poesie zeitlos macht](https://www.youtube.com/watch?v=v6uzKkTrm7I) (Sternstunde Philosophie, SRF, 30.11.2025) · [Literatur als Therapie](https://www.youtube.com/watch?v=FyIxte_UDao) (Katholische Akademie in Bayern, 04.12.2025) |
+| **Briefe** | [an Kappus, 16.7.1903](http://www.rilke.de/briefe/160703.htm) · [an Lou Andreas-Salomé, 18.7.1903](http://www.rilke.de/briefe/180703.htm) · [an Gebsattel, 24.1.1912](http://www.rilke.de/briefe/240112.htm) |
+| **Werke** | [Malte](https://www.gutenberg.org/ebooks/2188) · [Neue Gedichte](https://www.gutenberg.org/ebooks/33863) · [Duineser Elegien](https://projekt-gutenberg.org/authors/rainer-maria-rilke/books/duineser-elegien) |
+| **Streit um 1926** | [Hoffmann und Koch 2026](https://www.rilke.ch/wordpress/wp-content/uploads/Hoffmann_Koch_Rilke-als-Salonfaschist.pdf) · [Der Spiegel 1957](https://www.spiegel.de/politik/nirgends-ein-fuehrer-a-93fd4c6f-0002-0001-0000-000041757535) · [Deutschlandfunk über Kunisch](https://bilder.deutschlandfunk.de/98/4d/bc/f0/984dbcf0-28e2-472e-8959-e8ab5928f114/hans-peter-kunisch-das-flimmern-der-raubtierfelle-100.pdf) |
+| **Studien** | [Kyaga u. a. 2013](https://doi.org/10.1016/j.jpsychires.2012.09.010) · [Schou 1979](https://doi.org/10.1192/bjp.135.2.97) · [Guo 2022](https://doi.org/10.1111/bjc.12408) · [Reinhold u. a. 2018](https://doi.org/10.1111/cpsp.12224) |
+| **Notiz** | [[Denker/Rainer Maria Rilke — Dinge machen aus Angst]] |
+| **DenkerVita** | [[DenkerVita/Rainer Maria Rilke]] |
+| **Transkripte** | `Gedankenwelten/Transkripte/Rilke_Sternstunde_Radisch_Koch_Transkript.txt` · `Gedankenwelten/Transkripte/Rilke_Garhammer_Koch_Therapie_Transkript.txt` |
+
 ## Michael Kirby — Nordkorea und unser Dilemma (2016)
 
 | | |

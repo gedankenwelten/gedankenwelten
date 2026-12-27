@@ -453,6 +453,10 @@ Joë Bousquet, an den Weil ihren Satz schrieb, war gelähmt und verließ sein Sc
 
 Eilenberger, der Weils Leben in *Feuer der Freiheit* erzählt, nennt sie als Stimme einer Wachheit, die ohne Worte auskommt. Die Philosophie der letzten achtzig Jahre habe diese Tradition abgeschnitten.
 
+### → [[Denker/Rainer Maria Rilke — Dinge machen aus Angst#Wo er die Frage nicht aushielt|Rainer Maria Rilke — Dinge machen aus Angst]]
+
+Rilke hat das Hinsehen geübt wie wenige, am Panther, am Stein. Vier Jahre nach den Elegien ließ er sich von einer Rede Mussolinis begeistern. Ob ein durchlässiger Geist auch der Propaganda offensteht, haben wir hier gefragt. Sein Beispiel macht die Frage dringlicher.
+
 ---
 
 ## Weiterdenken

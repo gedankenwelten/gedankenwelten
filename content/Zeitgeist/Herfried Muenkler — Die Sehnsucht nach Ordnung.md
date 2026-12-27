@@ -455,6 +455,10 @@ Gysi will, was Münkler für riskant hält: Mit jeder Bundestagswahl soll das Vo
 
 Van Reybrouck nennt das Los einen Löffel, mit dem man viel mehr von der Suppe schmeckt. Weil viele Geloste absagen, kostet er trotzdem nur einen Teil; Münklers Amtszwang wäre eine Antwort darauf, so unsere Lesart.
 
+### → [[Denker/Rainer Maria Rilke — Dinge machen aus Angst#Wo er die Frage nicht aushielt|Rainer Maria Rilke — Dinge machen aus Angst]]
+
+Angst sucht sich ihre Gegenstände, sagt Münkler, und sie sucht den Starken. Im Januar 1926 lobt Rilke Mussolini und schreibt von seinem Verlangen nach Ordnung. Zwei Forscher sehen dahinter die Angst vor einem neuen Krieg. Dass beides zusammengehört, ist unsere Lesart.
+
 ---
 
 ## Weiterdenken
