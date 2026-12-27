@@ -2489,3 +2489,9 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Ulrich Schneider
 **Status:** ✓ Vollanalyse → [[DenkerVita/Ulrich Schneider]]
+
+## Aram Ziai
+**Status:** ✓ Vollanalyse → [[DenkerVita/Aram Ziai]]
+
+## Lena Ulbricht
+**Status:** ✓ Vollanalyse → [[DenkerVita/Lena Ulbricht]]

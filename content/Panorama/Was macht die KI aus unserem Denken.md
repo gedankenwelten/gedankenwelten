@@ -338,6 +338,8 @@ Am nächsten kommt einem die Frage, wenn die Maschine das eigene Gesicht gelernt
 
 Im Betrieb lernt die Maschine vom Kollegen nebenan. In China verlangten Vorgesetzte von Beschäftigten, ihre Arbeitsweise für Agenten aufzuschreiben; die Produktmanagerin Koki Xu veröffentlichte daraufhin im April 2026 ein Werkzeug, das solche Anleitungen unbrauchbar vage macht ([MIT Technology Review, 20.04.2026](https://www.technologyreview.com/2026/04/20/1136149/chinese-tech-workers-ai-colleagues/)). In Deutschland darf ein im Auftrag geschriebenes Computerprogramm allein der Arbeitgeber verwerten, wenn nichts anderes vereinbart ist ([§ 69b UrhG](https://www.gesetze-im-internet.de/urhg/__69b.html)); ob das auch für eine Anleitung in Alltagssprache gilt, die ein Agent ausführt, steht dort nicht (→ [[Geistesblitz/Stephan Noller und Benedikt Koehler — OpenClaw, Anatomie der kommenden Welle#Wem gehört, was du kannst?|Nachbesprechung zu Noller und Köhler]]).
 
+Ob man dieses Einsammeln Kolonialismus nennen soll, ist umstritten. Nick Couldry und Ulises Mejias meinen das Wort als Beschreibung einer neuen Form der Aneignung, ausdrücklich ohne Vergleich mit der Gewalt der alten ([Couldry & Mejias 2018](https://doi.org/10.1177/1527476418796632), Theorie). Eve Tuck und K. Wayne Yang hielten schon 2012 dagegen, Entkolonisierung sei keine Metapher ([Tuck & Yang 2012](https://jps.library.utoronto.ca/index.php/des/article/view/18630), Essay). Ausgeführt in der [[Zeitgeist/NANO Talk — Digitaler Kolonialismus#Wie weit trägt das Wort Kolonialismus?|Nachbesprechung zum NANO Talk]].
+
 **Die Stimmen**
 
 - **[[Isabella Weber — Antifaschistische Wirtschaftspolitik#Publikumsfragen|Isabella Weber]]:** Das Training der großen Sprachmodelle ist ein Raubbau an der geistigen Produktion der Menschheit; Wissensproduktion gehört öffentlich und dekommodifiziert organisiert.
@@ -358,8 +360,9 @@ Im Betrieb lernt die Maschine vom Kollegen nebenan. In China verlangten Vorgeset
 - **[[Zeitgeist/Ronnie Vuine — Warum Roboter keine Beine brauchen#Kindergärten mit Oper|Ronnie Vuine]]:** Den Kreativen sei schwer zu widersprechen: ihre Daten genutzt, ihnen gesagt, man brauche sie nicht mehr; wer sie aus der Schleife nimmt, schneidet das Modell von seiner Nahrung ab.
 - **[[Zeitgeist/Naomi Klein und Yanis Varoufakis — Wem gehoert dein Gesicht#Kleine Geschäfte mit sich selbst|Naomi Klein]]:** Verloren haben wir uns in lauter kleinen, vernünftigen Zustimmungen: erst die Daten, dann die Bücher, am Ende Gesicht und Stimme.
 
-<details><summary>Weitere Stimmen (3)</summary>
+<details><summary>Weitere Stimmen (4)</summary>
 
+- **[[Zeitgeist/NANO Talk — Digitaler Kolonialismus#Was zu einer Kolonie gehört|Aram Ziai]]** (Kolonialismusforscher): Zum Kolonialismus gehörte ganz zentral, anderen das Recht auf Selbstregierung abzusprechen, und dieser Kampf sei gewonnen; die Schieflage bei Daten und Klickarbeit habe trotzdem System, er nennt es Kapitalismus.
 - **[[Zeitgeist/Tim OReilly — Wer bekommt was und warum#Bauen die KI-Firmen eine Kolonie?|Tim O'Reilly]]** (2026): Die erste Phase der KI habe ausgesehen wie Kolonialismus, die Schreibenden als Rohstoff; nötig sei eine Kreislaufwirtschaft, die Wert zurückgibt. Er ist Verleger und spricht in eigener Sache.
 - **[[Geistesblitz/Stephan Noller und Benedikt Koehler — OpenClaw, Anatomie der kommenden Welle#Wem gehört, was du kannst?|Benedikt Köhler]]:** Er beschreibt den Kniff: Die Firma bekommt absichtlich mittelmäßige Skills, die starken behält man für sich.
 - **[[Sibylle Anderl — Bequeme neue Welt#Was wird aus der Kunst, wenn sie billig wird?|Luc]]** (in der Nachbesprechung zu Anderl): Die Hand lebender Künstler gehört ihnen; Banner und Stimmen der Gedankenwelten leihen sich darum nur noch die Hand Verstorbener.
@@ -413,6 +416,7 @@ Im Betrieb lernt die Maschine vom Kollegen nebenan. In China verlangten Vorgeset
 | 26.12.2026 | [[Geistesblitz/NANO Talk — Wenn die KI bei sich selbst lernt#Wer verschwindet zuerst?\|NANO Talk — Wenn die KI bei sich selbst lernt]] | Wessen Werte trägt die Maschine: Modellkollaps und das Seltene (Shumailov u. a. 2024, Jarvis u. a. 2026), grönländische Wikipedia · Nosthoff als Stimme |
 | 26.12.2026 | [[Denker/Slavoj Zizek — Was der KI zum Subjekt fehlt#Nachbesprechung\|Slavoj Žižek — Was der KI zum Subjekt fehlt]] | Fragt sich die Maschine, was wir von ihr wollen: Nachfragen (Shaikh u. a. 2025), Prüfungen erkennen (Needham u. a. 2025), sich dumm stellen (Meinke u. a. 2024), seltener verdeckt handeln unter Beobachtung (Schoen u. a. 2025) |
 | 27.12.2026 | [[Denker/Susan Sontag — Das Leiden anderer betrachten#Stiehlt die Kamera den Augenblick?\|Susan Sontag — Das Leiden anderer betrachten]] | Verlernen wir das Denken: Auslagern an die Kamera (Henkel 2014, Soares & Storm 2022, Yu u. a. 2026, Ali & Mair 2026 als Preprint), Vergnügen beim Fotografieren (Diehl u. a. 2016) |
+| 27.12.2026 | [[Zeitgeist/NANO Talk — Digitaler Kolonialismus#Wie weit trägt das Wort Kolonialismus?\|NANO Talk — Digitaler Kolonialismus]] | Wem gehört, was die Maschine von uns gelernt hat: Trägt das Wort Kolonialismus? Couldry & Mejias 2018, Kwet 2019, Tuck & Yang 2012, Calzati 2020 · Ziai |
 
 ---
 

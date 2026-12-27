@@ -322,6 +322,10 @@ Der Mann hinter Palantir. Beide stützen sich auf dieselbe netzpolitik-Recherche
 
 Varoufakis erzählt, Algorithmen für britische Krankenhäuser seien in Gaza trainiert worden. Belegt ist das nicht, und Palantir arbeitete schon seit 2020 für den Gesundheitsdienst.
 
+### → [[Zeitgeist/NANO Talk — Digitaler Kolonialismus#Was sich machen lässt|NANO Talk — Digitaler Kolonialismus]]
+
+Auch Lena Ulbricht sagt, solche Software sei oft keine „Raketenwissenschaft“, und setzt auf europäische Konsortien und den Willen bei der Vergabe. Kurz' Einwand, dass der Anbieter an der Methode nichts ändert, gilt auch dafür (unsere Übertragung).
+
 ---
 
 ## Weiterdenken

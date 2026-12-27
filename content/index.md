@@ -36,15 +36,15 @@ Die Gedankenwelten (luc)
 >
 > Wie urteilt man über ein Land, in das man nicht hineindarf? Der Richter, der für die UN Nordkorea untersuchte, erzählt von offenen Anhörungen, einem Brief ohne Antwort und einem Wort, das er wegließ.
 
+> **27.12.** — [[Zeitgeist/NANO Talk — Digitaler Kolonialismus|Digitaler Kolonialismus: Trägt der Vergleich?]]
+>
+> Daten statt Gold, Kabel statt Schiffe, und keine Armee weit und breit. Ein Kolonialismusforscher, eine Politologin und ein KI-Philosoph prüfen ein großes Wort.
+
 > **26.12.** — [[Zeitgeist/ARTE — Chronisch krank, chronisch ignoriert|ARTE — Chronisch krank, chronisch ignoriert: Wie eine Krankheit aus dem Blick geriet]]
 >
 > Eine Regisseurin, die nicht mehr stehen kann, macht im Liegen einen Film über Menschen wie sie. Er fragt, wie die Medizin eine Krankheit jahrzehntelang übersehen konnte.
 
-> **26.12.** — [[Zeitgeist/Leopoldina — Was nach der Infektion bleibt|Leopoldina — Was nach der Infektion bleibt]]
->
-> Wer eine Infektion überstanden hatte, galt lange als gesund. Drei Forschende erklären, warum das nicht stimmt, was sie über Long Covid wissen und was sie nur empfehlen können.
-
-> → *83 weitere in* [[Zeitgeist]]
+> → *84 weitere in* [[Zeitgeist]]
 
 ### Denker
 
@@ -96,6 +96,10 @@ Die Gedankenwelten (luc)
 
 ### Panorama
 
+> **27.12.** — [[Panorama/Wann soll der Staat Unternehmer sein|Wann soll der Staat Unternehmer sein?]]
+>
+> Eigentum bindet, Wettbewerb bricht Macht, und wer entscheidet, wer führt? Fünf offene Fragen zum Staat als Eigentümer, Lenker und Teilhaber, von Ahlen 1947 bis zum Nvidia-Chef 2026.
+
 > **27.12.** — [[Panorama/Was macht die KI aus unserem Denken|Was macht die KI aus unserem Denken?]]
 >
 > Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben.
@@ -111,10 +115,6 @@ Die Gedankenwelten (luc)
 > **27.12.** — [[Panorama/Was ist Grosszuegigkeit|Was ist Großzügigkeit?]]
 >
 > Beginnt Großzügigkeit, wo der Anspruch endet, und wer kann sie sich leisten? Vier offene Fragen nach der Lüneburger Utopie-Konferenz 2026, und die Stimmen, die sich an ihnen reiben.
-
-> **27.12.** — [[Panorama/Wer bestimmt wie erinnert wird|Wer bestimmt, wie erinnert wird?]]
->
-> Eine Gemeinde, ein Amt, eine Regierung, ein geteiltes Land: Fünf offene Fragen danach, wem ein Gedenken gehört, was Macht an der Erinnerung ändern kann, ob Erinnerung schützt, wessen Tote erinnert werden und ob die Wahrheit versöhnt.
 
 > → *32 weitere in* [[Panorama]]
 

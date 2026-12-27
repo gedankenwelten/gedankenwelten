@@ -93,6 +93,7 @@ Sarr ist **postkolonialer Denker mit konstruktivem, nicht ressentimentgeladenem 
 - **[[DenkerVita/Achille Mbembe|Achille Mbembe]]** — Weggefährte und Mitgründer der Ateliers de la Pensée in Dakar; beide arbeiten an einem afrikanischen Denken, das der Welt Zukunftsentwürfe gibt statt „Entwicklung" nachzuholen.
 - **[[DenkerVita/Winnie Byanyima|Winnie Byanyima]]** — er misstraut dem Wort „Entwicklung“, sie arbeitete in Institutionen, die es im Namen tragen; beide wollen, dass Afrika seinen Weg selbst bestimmt.
 - **[[DenkerVita/Carlotta Voss|Carlotta Voß]]** — die Historikerin, aufgewachsen in Deutschland und Tansania, empfiehlt *Afrotopia* als eines von drei Büchern, die den Blick für künftige Entwicklungen schärfen ([pro zukunft, Dezember 2026](https://www.pressreader.com/austria/prozukunft/20261214/281500758368747)).
+- **[[DenkerVita/Aram Ziai|Aram Ziai]]** — Der Kasseler Politikwissenschaftler will den Begriff „Entwicklung“ aufgeben, warnt aber vor Kritik, die Dorf und Tradition verklärt.
 
 ---
 

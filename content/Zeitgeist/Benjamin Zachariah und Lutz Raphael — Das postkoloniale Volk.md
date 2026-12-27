@@ -377,6 +377,14 @@ Der SPD-Politiker Michael Roth nennt bei Jan Schipmann eine „vulgäre“ Ideol
 
 Conrad trennt „zwischen dem Appell an universale Werte und dem Gerede“ vom Westen. Folgt man ihm, verlieren die Regierungen auf Zachariahs erster Bühne ihr Argument: Ein Recht, das niemandem gehört, lässt sich schwer als westlich zurückweisen (unsere Folgerung).
 
+### → [[Zeitgeist/Tariq Ali — Churchill und das Empire#Das nächste Empire|Tariq Ali — Churchill und das Empire]]
+
+Ein Kritiker des Empire, auf den Zachariahs Warnung nur halb passt, so sehen wir es: Ali fragt nach Klassen und nennt den Labour-Führer Attlee ebenso wie Churchill. Wo er vom „Westen“ im Ganzen spricht, wird auch er grob.
+
+### → [[Zeitgeist/NANO Talk — Digitaler Kolonialismus#Die Weißen und die Gründer|NANO Talk — Digitaler Kolonialismus]]
+
+Aram Ziai schlägt „Kolonialität“ als Wort für das vor, was vom Kolonialismus bleibt, ohne die erkämpfte Selbstregierung kleinzureden. Raphaels Frage, wie lange das Gift wirkt, beantwortet das nicht, es grenzt sie ein (unsere Einordnung).
+
 ---
 
 ## Weiterdenken

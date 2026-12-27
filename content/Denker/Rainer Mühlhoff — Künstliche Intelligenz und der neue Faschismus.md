@@ -583,6 +583,10 @@ Hampe nennt das Heilsversprechen der KI-Szene einen „technischen Aberglauben�
 
 Der Markt zu Mühlhoffs Gedankenexperiment: Für die Duke University schrieb Joanne Kim 37 Datenhändler an, elf wollten Daten zur psychischen Gesundheit verkaufen. Ob solche Angaben erhoben oder errechnet sind, bleibt dort offen.
 
+### → [[Zeitgeist/NANO Talk — Digitaler Kolonialismus#„Europa ist keine Kolonie“|NANO Talk — Digitaler Kolonialismus]]
+
+In einer Fernsehrunde vom Januar 2026 prüft Mühlhoff mit Aram Ziai und Lena Ulbricht den Kolonialvergleich: Europa sei keine Kolonie, und ohne Armee und Landnahme scheitere die direkte Analogie „so ein bisschen“.
+
 ---
 
 ## Weiterdenken

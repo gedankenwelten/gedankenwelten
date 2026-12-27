@@ -109,6 +109,7 @@ Wir ordnen ihn der linken Mitte der amerikanischen Politik zu. Er beriet einen d
 - [[DenkerVita/Heiner Flassbeck|Heiner Flassbeck]] — der eine arbeitete bei der Weltbank, der andere bei der UN-Organisation für Handel und Entwicklung, und beide werfen dem Währungsfonds vor, armen Ländern die falsche Politik verordnet zu haben. Beim amerikanischen Defizit setzen sie verschieden an: Flassbeck sieht die Überschussländer in der Pflicht, Stiglitz schrieb 2018, das Problem liege zu Hause, Amerika spare zu wenig.
 - [[DenkerVita/Adam Tooze|Adam Tooze]] — 2021 warnten sie gemeinsam vor einem Finanzminister Christian Lindner; ohne das Finanzministerium gebe es keine ernsthafte Klimapolitik. Für die Polykrise sieht der Historiker keine einzelne Lösung, Stiglitz legt für den Welthandel einen Plan vor. Die Gegenüberstellung ist unsere.
 - [[DenkerVita/Naomi Klein|Naomi Klein]] — er lobte ihre *Schock-Strategie* in der *New York Times* als „reiche Beschreibung“ der politischen Manöver, so zitiert es ihr Kritiker Johan Norberg. Er will die Institutionen der Weltwirtschaft umbauen; sie setzt, so unsere Lesart, mehr auf Bewegungen.
+- [[DenkerVita/Aram Ziai|Aram Ziai]] — Beide setzen bei den Regeln des Welthandels an; Stiglitz will sie umschreiben, Ziai sieht dahinter das Wirtschaftssystem selbst (unsere Gegenüberstellung).
 
 ## Gedankenwelten-Notes
 

@@ -448,6 +448,10 @@ Zeigt am menschlichen Gewebe, wie ein Recht festlegt, wer als Eigentümer zählt
 
 Ein Kollege aus demselben Sonderforschungsbereich setzt beim Boden an: Er lässt sich nicht vermehren, also nimmt jeder Zaun dem Nachbarn etwas. Reitz fragt nach der Macht, die daran hängt, Wesche nach dem Recht der Natur, sich selbst zu gehören.
 
+### → [[Zeitgeist/NANO Talk — Digitaler Kolonialismus#Niemandsland|NANO Talk — Digitaler Kolonialismus]]
+
+Im NANO Talk geht es um dieselbe Behauptung, diesmal im All: *terra nullius*, das leere Land. Aram Ziai sagt, dort oben nähme man niemandem etwas weg; Lena Ulbricht findet auch in der Umlaufbahn Nachbarn.
+
 ---
 
 ### → [[Vandana Shiva — Erd-Demokratie und die Freiheit des Saatguts]]

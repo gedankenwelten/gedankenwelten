@@ -362,6 +362,10 @@ Orain liest den Zugriff als Zeichen von Schwäche. Mazzucato wirft Trumps Firmen
 
 Joseph Stiglitz und der frühere Hongkonger Finanzaufseher Andrew Sheng erklären das Ende derselben offenen Phase anders: der eine mit Konzernen, für die die Regeln geschrieben wurden, der andere mit einer Theorie, die den Menschen zur Maschine machte. Knappe Rohstoffe als Ursache nennt in den beiden Filmen keiner.
 
+### → [[Zeitgeist/NANO Talk — Digitaler Kolonialismus#Grönland und der Staat als Firma|NANO Talk — Digitaler Kolonialismus]]
+
+Dieselben Zeichen, Kompanien, Grönland, Praxis, in einer deutschen Runde vom Januar 2026. Dort steht auch, was aus Praxis wurde: Im September 2026 kündigte die Firma eine Siedlung in Uruguay an.
+
 ---
 
 ## Weiterdenken

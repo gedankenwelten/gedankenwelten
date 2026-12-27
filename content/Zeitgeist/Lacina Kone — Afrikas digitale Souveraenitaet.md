@@ -355,6 +355,10 @@ Gimpel erzählt von einer Lizenz, die aus der Sorge entstand, die Koné ausspric
 
 Koné fragt, was aus einem Kontinent wird, dessen Sprachen in der KI kaum vorkommen. Die Nachbesprechung zum NANO Talk erzählt an der grönländischen Wikipedia, wie schlechte Maschinenübersetzungen zum Lehrstoff für die nächsten werden.
 
+### → [[Zeitgeist/NANO Talk — Digitaler Kolonialismus#Was sich machen lässt|NANO Talk — Digitaler Kolonialismus]]
+
+Koné wirbt um gemeinsame Investitionen. Aram Ziai nennt das Versprechen, sie nützten dem Investor und zugleich den Armen, die „Lebenslüge der Entwicklungszusammenarbeit“; was für und gegen ihn spricht, steht dort im Faktencheck.
+
 ---
 
 ## Weiterdenken

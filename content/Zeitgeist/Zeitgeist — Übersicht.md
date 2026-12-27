@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*499 Notes — automatisch generiert · nach Thema sortiert*
+*500 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -116,6 +116,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Nachtsitzung — Die rechte Internationale: CPAC und sein Netzwerk bis nach Deutschland|Die rechte Internationale: CPAC und sein Netzwerk bis nach Deutschland]] — Eine Konferenz als Heiratsmarkt der Rechten: Biersky folgt dem CPAC-Netz von Washington über Budapest bis Berlin und schöpft daraus Hoffnung. Was davon hielt, steht hier mit.
 - [[Zeitgeist/DIE ZEIT — Junge Menschen und die AfD|DIE ZEIT — Junge Menschen und die AfD]] — Die Jugend rückt nach rechts, heißt es. Fünf Landtagswahlen später sieht man etwas anderes: Sie wählt die AfD etwa so oft wie ihr Land und die Linke viel öfter. Und jeder Fünfte sagt, er plane zu gehen.
 - [[Zeitgeist/Dietmar Dath und Wolfgang M. Schmitt — Verschwendung als Moeglichkeit|Dietmar Dath und Wolfgang M. Schmitt — Verschwendung als Möglichkeit?]] — Was sich nicht rechnet, wird gestrichen: der lange Artikel, der ungeprüfte Beweis, die Gabe ohne Gegengabe. Dietmar Dath verteidigt die Verschwendung und fragt, welche Ordnung Großzügigkeit wirklich macht.
+- [[Zeitgeist/NANO Talk — Digitaler Kolonialismus|Digitaler Kolonialismus: Trägt der Vergleich?]] — Daten statt Gold, Kabel statt Schiffe, und keine Armee weit und breit. Ein Kolonialismusforscher, eine Politologin und ein KI-Philosoph prüfen ein großes Wort.
 - [[Zeitgeist/Dobusch und Zaboura — Ganz normale Medien und Faschismus|Dobusch und Zaboura — Ganz normale Medien und ihr Beitrag zum Comeback des Faschismus]] — Wie Brownings „ganz normale Männer“ wirken ganz normale Medien mit: Leonhard Dobusch und Nadia Zaboura zeigen an Qualitätsblättern, wie „umstritten“ und falsche Balance der extremen Rechten helfen.
 - [[Zeitgeist/Dror Etkes — Die Landkarte der Besatzung|Dror Etkes — Die Landkarte der Besatzung]] — Er wuchs in einer Siedlung auf und kartiert heute jede neue. Sein Befund über die Zweistaatenlösung ist der unbequemste dieser Reihe: Sie ist vorbei — und er weiß nicht, was danach kommt.
 - [[Zeitgeist/DW Reporter — Widerstand gegen die KI-Rechenzentren in den USA|DW Reporter — Widerstand gegen die KI-Rechenzentren in den USA]] — Die Cloud ist ein Bauwerk aus Beton, Strom und Wasser, und sie wird dort gebaut, wo am wenigsten zurückgefragt wird. Was der KI-Boom kostet, zahlt eine andere Adresse als die, die ihn bucht.

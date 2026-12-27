@@ -189,6 +189,10 @@ Er teilt ihren Gedanken, dass Denken ein Gespräch mit sich selbst ist, und mach
 
 Deborah Nelson behandelt beide in *Denken ohne Trost*. Dass Sontag ihre bekannteste These nach Jahrzehnten selbst infrage stellte, passt, so unsere Lesart, zu Arendts Vertrauen in die Zweifler.
 
+### → [[DenkerVita/Lena Ulbricht|Lena Ulbricht]]
+
+Die Politologin beruft sich in der Debatte über KI auf Arendts Macht, die im Miteinander entsteht, und stellt sie neben die Macht über andere.
+
 ---
 
 ## Gedankenwelten-Notes

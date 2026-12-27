@@ -84,6 +84,7 @@ Ihre ganze Vortragsliste: [juliakloiber.com](https://juliakloiber.com/).
 - [[DenkerVita/Dietmar Dath]] — Dath nennt die KI ein „Massengrab der Arbeit", dessen Namen niemand kennt. Kloibers Arbeit ist die Antwort darauf: Die Unsichtbarkeit ist gemacht, also lässt sie sich rückgängig machen, und die Datenarbeiterinnen in Nairobi treten mit Namen auf. Daths Pessimismus wird dadurch kleiner, widerlegt ist er nicht.
 - [[DenkerVita/Pascal Kaufmann]] — Die Gegenstimme von derselben re:publica: Für Kaufmann ist KI eine normale Technologie, „wie ein Mixer oder ein Hammer", und der EU AI Act der Versuch von Staaten, ein Rennen zu bremsen, das sie nicht gewinnen können. Kloiber will das Gegenteil, Regeln, die greifen: Lieferkettengesetze dürften nicht abgeschwächt werden, und auf ihrem Podium verlangte Joan Kinyua, die Regeln für die großen Tech-Firmen nicht aufzuweichen. Er will weniger Regulierung, sie will, dass die bestehende durchgesetzt wird.
 - [[DenkerVita/Lea Gimpel|Lea Gimpel]] — Gimpel sitzt im Vorstand der Open Knowledge Foundation Deutschland, bei der Kloiber Code for Germany mitgründete. Sie fragt nach den Menschen, deren offenes Wissen in der KI steckt, Kloiber nach denen, die sie trainieren.
+- [[DenkerVita/Lena Ulbricht|Lena Ulbricht]] — Auch sie blickt feministisch auf digitale Technik, im Podcast *Purple Code*, und verlangt Lieferkettengesetze.
 
 ## Gedankenwelten-Notes
 

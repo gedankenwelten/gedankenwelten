@@ -60,7 +60,7 @@ raetsel: "Als Kind lötete er Platinen. Später fragte er, wem der Strom gehört
 - [Künstliche Intelligenz und die Alt-Right. Droht uns ein neuer Faschismus?](https://www.youtube.com/watch?v=i16UbjAOYGQ) — Einstein Forum Potsdam, Januar 2026
 - [39C3 – Denkangebot: KI und autoritäre Sehnsüchte im Silicon Valley](https://www.youtube.com/watch?v=BlVaBgu6Iy8) — Chaos Communication Congress, Ende 2025
 - [Von Datenmacht zu Staatsmacht. KI & autoritäre Politik](https://www.youtube.com/watch?v=BmXJ1UFk7NQ) — Gautinger Internettreffen, März 2026
-- [Digitaler Kolonialismus: Wie Big Tech unsere Demokratie übernimmt](https://www.youtube.com/watch?v=VbN-5XWVl4k) — 3sat NANO Talk, Januar 2026
+- [Digitaler Kolonialismus: Wie Big Tech unsere Demokratie übernimmt](https://www.youtube.com/watch?v=VbN-5XWVl4k) — 3sat NANO Talk, Januar 2026 → [[Zeitgeist/NANO Talk — Digitaler Kolonialismus|Note]]
 - [NANO Talk: Neuer Faschismus – Freie Wahlen in die Unfreiheit?](https://www.3sat.de/wissen/nano-talk/260409-sendung-nano-talk-mit-alena-buyx-neuer-faschismus-freie-wahlen-in-die-unfreiheit-ntk-100.html) — 3sat, Moderation Alena Buyx, 09.04.2026 (Mediathek bis 2031)
 - [Preisverleihung „Das politische Buch 2026“](https://www.youtube.com/watch?v=10Nd6ym7-k8) — Friedrich-Ebert-Stiftung, Mai 2026
 - [37C3 – KI – Macht – Ungleichheit](https://www.youtube.com/watch?v=iFV05xa7OCE) — Chaos Communication Congress, Dezember 2023 (40 min)
@@ -101,11 +101,14 @@ Wir ordnen Rainer Mühlhoff einer machtkritischen, kapitalismuskritischen Philos
 - [[DenkerVita/Daron Acemoglu|Daron Acemoglu]] — sieht wie Mühlhoff in KI ohne Gegenmacht eine Umverteilung nach oben und rechnet durch, wann Kapitaleigner der Demokratie Repression vorziehen
 - [[DenkerVita/Baruch de Spinoza|Baruch de Spinoza]] — In der Dissertation *Immersive Macht* liest Mühlhoff Spinozas Lehre von den Affekten mit Foucault zusammen: Macht zwingt nicht nur von außen, sie bindet über Gefühle ein.
 - [[DenkerVita/Martin Saar|Martin Saar]] — Er betreute mit Jan Slaby die Dissertation *Immersive Macht*. Auch er denkt Macht von Spinoza und Foucault her.
+- [[DenkerVita/Lena Ulbricht|Lena Ulbricht]] — Im NANO Talk stritten sie über das Wort Kolonialismus. Ulbricht hielt ihm entgegen, Überlegenheitsfantasien blieben heute nicht unwidersprochen.
+- [[DenkerVita/Aram Ziai|Aram Ziai]] — Dritter in derselben Runde. Wo Mühlhoff die Konzerne wachsen sieht, sagt er, der Staat habe sich selbst entmachtet.
 
 ## Gedankenwelten-Notes
 
 **Mit ihm als Sprecher:**
 - [[Denker/Rainer Mühlhoff — Künstliche Intelligenz und der neue Faschismus]] — Jung & Naiv, Folge 818
+- [[Zeitgeist/NANO Talk — Digitaler Kolonialismus|NANO Talk — Digitaler Kolonialismus]] — mit Aram Ziai und Lena Ulbricht
 
 **Am Rand:**
 - [[Zeitgeist/Sternstunde Philosophie — Droht ein neuer Faschismus]] — Barbara Bleisch legt seine drei Faschismus-Merkmale als zweite Referenzdefinition vor

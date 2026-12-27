@@ -2,7 +2,7 @@
 title: "Wann soll der Staat Unternehmer sein?"
 date: 2026-11-25
 erstellt: 2026-11-25
-aktualisiert: 2026-12-24
+aktualisiert: 2026-12-27
 description: "Eigentum bindet, Wettbewerb bricht Macht, und wer entscheidet, wer führt? Fünf offene Fragen zum Staat als Eigentümer, Lenker und Teilhaber, von Ahlen 1947 bis zum Nvidia-Chef 2026."
 raetsel: "Zwei Hände greifen nach einem Schlüssel. Wo die Tür ist, fragt keiner."
 panorama-art: wachsend
@@ -101,12 +101,16 @@ Die deutschen Rückkäufe ergeben ein gemischtes Bild. Berlin kaufte 2021 sein S
 
 Wie der Eigentümer verdient, bestimmt die Regulierung. Ein Netz verdient nicht am Strom, der durchfließt, sondern am Kapital, das in ihm steckt; die Bundesnetzagentur gesteht für neue Anlagen seit 2024 rund sieben Prozent Eigenkapitalrendite vor Steuern zu ([BNetzA](https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2024/20240124_EKZins.html)). Eine große Studie über amerikanische Tarifverfahren fand, dass genehmigte Renditen systematisch über den tatsächlichen Kapitalkosten liegen und jeder Prozentpunkt mehr drei bis vier Prozent mehr Kapital in die Bücher bringt, auf Kosten der Kunden ([Dunkle Werner & Jarvis 2026](https://doi.org/10.1016/j.jpubeco.2026.105654), Primärstudie). Beim Gas wird daraus eine Verteilungsfrage: Über neunzig Prozent der Gasverteilnetze werden nach 2045 nicht mehr gebraucht, und wer nicht umsteigen kann, trägt am Ende steigende Entgelte ([Agora Energiewende 2023](https://www.agora-energiewende.de/fileadmin/Projekte/2022/2022-06_DE_Gasverteilnetze/2023-04-18_PM_Gasverteilnetze_AgoraEW.pdf)). Bei den Übertragungsnetzen kauft sich der Bund inzwischen zurück, seit Juli 2026 mit 25,1 Prozent an TenneT Germany ([BMWE](https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/07/20260703-bundeseinstieg-bei-tennet-germany.html)); die Abgabe des E.ON-Netzes 2009 war eine Auflage im EU-Kartellverfahren (→ [[Zeitgeist/Greenpeace — Katherina Reiche und die Gasindustrie#Wem dient das Netz?|Greenpeace — Katherina Reiche und die Gasindustrie]]).
 
+Unter dem Meer gibt es den Wettbewerb, der dem Stromnetz fehlt. Seekabel gehören mehrheitlich privaten Firmen, und jede Verdopplung ihrer Kapazität geht mit bis zu 14 bis 21 Prozent niedrigeren Internetpreisen einher. Der Vorteil schwindet, wo sich der Markt im Land auf wenige Anbieter verengt, und wächst mit einer unabhängigen Aufsicht ([Cariolle u. a. 2024](https://doi.org/10.1596/1813-9450-10840), Arbeitspapier der Weltbank, nur die Zusammenfassung gelesen; ausgeführt in der [[Zeitgeist/NANO Talk — Digitaler Kolonialismus#Haben die Kabel geholfen?|Nachbesprechung zum NANO Talk]]).
+
 **Die Stimmen**
 
 - **[[Tom Krebs — Wege aus der Krise und neoliberale Maerchen#Wo kein Wettbewerb ist, kostet das Kapital nur|Tom Krebs]]:** Im natürlichen Monopol bringt privates Kapital nur Kosten, keinen Wettbewerb; der Eigentümer muss aber auch wollen.
 - **[[Dirk Specht — Strom, Merit Order und Grossbatterien#Netzausbau ist nie zu teuer — er ist nur falsch berechnet|Dirk Specht]]:** Private Betreiber melken alte Netze; Netzausbau sei nie zu teuer, nur falsch gerechnet.
 - **[[Laura Zoeckler — Buergerenergie und die Demokratisierung der Energiewende#Die Genossenschaft — Demokratie als Rechtsform|Laura Zöckler]]:** Zwischen Staat und Konzern liegt die Genossenschaft als dritter Weg, Eigentum der Bürger mit einer Stimme je Mitglied.
 - **[[Geistesblitz/Johannes Euler — Commons jenseits von Markt und Staat#Wasser, das man selbst gebohrt hat|Johannes Euler]]** (Ökonom und Commons-Forscher): In Cochabamba legten Nachbarn eigene Wassernetze, wo der städtische Versorger nicht hinkam, und hielten ihm entgegen, als er sein Netz ausbauen wollte: *„Wir haben da jetzt so viel Arbeit reingesteckt, dass das unser ist.“* Ein Eigentümer neben Staat und Konzern, der vom Staat zugleich bedroht wird und auf ihn angewiesen ist.
+
+- **[[Zeitgeist/NANO Talk — Digitaler Kolonialismus#Haben die Kabel geholfen?|Lena Ulbricht]]** (Politologin): Bei Seekabeln sichern sich Staaten weniger durch eigene Leitungen ab als dadurch, dass viele verschiedene Betreiber da sind; verkracht man sich mit dem einen, mietet man beim anderen.
 
 *Eine Stimme, die gegen öffentliche Netze argumentiert, fehlt im Bestand noch. Bis dahin steht ihr Einwand nur im Sachstand: die Niederlande, Helm, die Monopolkommission.*
 
@@ -167,6 +171,7 @@ Mit Anteilen gehen die jüngsten Erfahrungen in beide Richtungen. Washington hä
 | 23.12.2026 | [[Zeitgeist/Martin Andree - Monopole zerstoeren unsere Demokratie#Kann man Monopole zerlegen?\|Martin Andree — Monopole zerstören unsere Demokratie]] | Wer soll wirtschaftliche Macht brechen? AT&T 1956 und 1984 (Watzinger u. a. 2020, Watzinger & Schnitzer 2022), Entbündelung in Großbritannien (Nardotto u. a. 2015), Interoperabilität (Scott Morton & Kades 2021, Bourreau & Krämer 2026); Stimme Andree berichtigt (Telekom geöffnet, nicht getrennt) |
 | 24.12.2026 | [[Geistesblitz/Mariana Mazzucato — Der Staat als Unternehmer#Wer mitzahlt, soll der mitverdienen?\|Mariana Mazzucato — Der Staat als Unternehmer]] | Soll der Staat am Gewinn beteiligt sein? (neue Frage) Zinsen, Lizenzen, Steuern, Preise, Anteile: US-Kreditprogramm, Moderna, BioNTech und Mainz, CureVac, Intel; Wennberg & Sandström 2022, Batbaatar u. a. 2024 |
 | 24.12.2026 | [[Zeitgeist/Anand Giridharadas — Der neue Feudalismus#Durfte der Gutsherr nehmen, was er wollte?\|Anand Giridharadas — Der neue Feudalismus]] | Wer soll wirtschaftliche Macht brechen? Was am Bild vom Lehnsherrn trägt und was hinkt (Bailey 2019, Kanzaka 2002) |
+| 27.12.2026 | [[Zeitgeist/NANO Talk — Digitaler Kolonialismus#Haben die Kabel geholfen?\|NANO Talk — Digitaler Kolonialismus]] | Wem sollen die Netze gehören? Seekabel: Hjort & Poulsen 2019 gegen Roodman 2024, Cariolle u. a. 2024, Mwema & Birhane 2024 · Ulbricht |
 
 ---
 

@@ -125,6 +125,7 @@ Zum Krieg in Gaza hält er zwei Seiten fest. Der Hamas sei die eigene Bevölkeru
 - [[DenkerVita/Maria Furtwaengler|Maria Furtwängler]] — Zentel ist Imker, hört seinen Bienen zu und fragt sich, warum Menschen es nicht so gut hinbekommen. Die Schauspielerin und Ärztin sagt, den Honigbienen gehe es gut, weil Imker sich um sie kümmern, den wilden Insekten fehle diese Fürsorge.
 - [[DenkerVita/Ece Temelkuran|Ece Temelkuran]] — Zentel fragt, ob man Wut als Zerstörung nimmt oder als Ansporn, weiterzumachen. Die Schriftstellerin Temelkuran warnt, viele verwechselten Handeln mit Wut. Zentel würde ihr wohl mit seiner Arbeit antworten, so unsere Lesart.
 - [[DenkerVita/Ronald Ofteringer|Ronald Ofteringer]] — Wie Zentel lernte er Türkisch und traf am Anfang auf das Leid der Kurden, erst bei medico international, ab 2000 beim Roten Kreuz. Schon 1994 schrieb er mit Ralf Bäcker, auch humanitär begründete Militäreinsätze spiegelten nur die strategischen Interessen der Mächtigen.
+- [[DenkerVita/Aram Ziai|Aram Ziai]] — Der schärfere Kritiker der Entwicklungspolitik: Das Problem liege im Norden, bei Handelsregeln und Schulden. Sie allein abzuschaffen hält auch er für falsch.
 
 ---
 

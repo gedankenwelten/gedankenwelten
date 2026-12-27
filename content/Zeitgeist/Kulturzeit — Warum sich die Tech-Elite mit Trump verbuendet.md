@@ -234,6 +234,10 @@ Varoufakis beantwortet die Frage, die diese Note aufwirft: Wenn die Rand-Helden 
 
 Redecker liefert die Theorie zu Daubs Diagnose („jetzt zeigt er sich eben sehr offen"): Was macht diesen Faschismus *neu*? Ihr Begriff des Phantombesitzes gibt dem, was die Doku am Silicon Valley beobachtet, den begrifflichen Unterbau — die Doku zeigt die Fraktion, Redecker das Muster.
 
+### → [[Zeitgeist/NANO Talk — Digitaler Kolonialismus#Grönland und der Staat als Firma|NANO Talk — Digitaler Kolonialismus]]
+
+Rainer Mühlhoff erzählt dort von den Firmenstaaten, von denen Teile der Tech-Elite träumen, und sagt, koloniales Streben könne auch von Unternehmen ausgehen. Próspera ist der Fall, an dem man das prüfen kann (unsere Lesart).
+
 ---
 
 ### → [[Carlotta Voss und Moritz Rudolph — Die Geister hinter MAGA|Voß & Rudolph — Die Geister hinter MAGA]]

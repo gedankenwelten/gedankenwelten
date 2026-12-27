@@ -125,6 +125,7 @@ Links und rechts verlieren für ihn als Beschreibung an Sinn, „jeder verwendet
 - [[DenkerVita/Pankaj Mishra|Pankaj Mishra]] — dieselbe Herkunftsgeschichte, entgegengesetzter Schluss. Auch Mishra führt das Ressentiment über die deutsche Romantik bis zu Modi. Den Westen hält er aber für „provinziell, nicht universell“, und diese Lesart der Aufklärung weist Zachariah zurück. Ob er Mishra meint, sagt er nicht.
 - [[DenkerVita/Achille Mbembe|Achille Mbembe]] — einer der Autoren, die eine Zuschauerin am Einstein Forum gegen Zachariahs Buch anführte. Mbembe warnte 2015 mit Blick auf Südafrika selbst vor dekolonialem „National-Chauvinismus“ ([WISER](https://wiser.wits.ac.za/system/files/Achille%20Mbembe%20-%20Decolonizing%20Knowledge%20and%20the%20Question%20of%20the%20Archive.pdf)); den klassischen westlichen Universalismus hält er aber für imperialistisch. Der Streit zwischen beiden geht darum, wie das Allgemeine aussehen soll, so unsere Einordnung.
 - [[DenkerVita/Souleymane Bachir Diagne|Souleymane Bachir Diagne]] — die nächste Stimme aus dem Feld. Er nennt die Behauptung radikaler Andersheit heute das „Ferment aller Fundamentalismen“ und sucht als Universalist ein Universales, das aus der Übersetzung wächst, nicht aus dem abstrakten Menschen.
+- [[DenkerVita/Aram Ziai|Aram Ziai]] — Er übt im eigenen Feld eine Kritik, die Zachariahs nahekommt: Neopopulistisches Post-Development habe reaktionäre Folgen. Das Feld im Ganzen verteidigt er (unsere Gegenüberstellung).
 
 ---
 

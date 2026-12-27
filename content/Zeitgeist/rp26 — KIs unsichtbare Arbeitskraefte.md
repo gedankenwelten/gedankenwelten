@@ -259,6 +259,10 @@ Die Kehrseite: Beim Europäischen Erfinderpreis 2024 wurde Cordelia Schmid für 
 
 Am selben Tag sagte Gimpel auf derselben Konferenz, verlässliches Wissen sei von Menschen gemacht, „kein Maschinenwunder“. Sie meint die, von deren Texten die KI lebt; Joan Kinyua spricht von denen, die ihr das Sehen beibringen.
 
+### → [[Zeitgeist/NANO Talk — Digitaler Kolonialismus#Wer die Maschine füttert|NANO Talk — Digitaler Kolonialismus]]
+
+Lena Ulbricht zählt diese Arbeit zu dem, was am digitalen Kolonialismus wirklich ist, und zieht trotzdem eine Grenze: „Wir sprechen nicht von Sklaverei.“ Dort steht auch, wie es um die Klagen gegen Meta in Kenia steht.
+
 
 ---
 

@@ -271,6 +271,10 @@ Sie fragt, warum der Staat das Risiko trägt und andere den Gewinn. Mit ihr und 
 
 Achteinhalb Jahre später steht Gimpel vor demselben Tagebau, jetzt mit Zahlen von Wikipedia. „Offenheit ohne gemeinsame Regeln ist nur ein Rohstoff zum Abbauen“, sagt sie, und gibt den Hütern der Allmende einen Werkzeugkasten in die Hand.
 
+### → [[Zeitgeist/NANO Talk — Digitaler Kolonialismus#Wie weit trägt das Wort Kolonialismus?|NANO Talk — Digitaler Kolonialismus]]
+
+O'Reilly sagt, die erste Phase der KI habe sehr nach Kolonialismus ausgesehen. Im NANO Talk prüft ein Kolonialismusforscher das Wort, und die Nachbesprechung erzählt, wie die Forschung darüber streitet.
+
 ---
 
 ## Weiterdenken

@@ -1379,6 +1379,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## U
 
+**[[DenkerVita/Lena Ulbricht|Lena Ulbricht]]** — Politikwissenschaftlerin (Universität Hildesheim), erforscht die Macht digitaler Plattformen, ihre Regulierung und was Druck von unten ausrichtet
+
 **[[DenkerVita/Max Uthoff|Max Uthoff]]** — Kabarettist und Jurist (*1967), seit 2014 Gastgeber der *Anstalt*; nach oben treten, „fertig!“, und das Lob der satten Beleidigung
 
 **[[DenkerVita/Chizuko Ueno|Chizuko Ueno]]** — Soziologin und Feministin (geb. 1948, Toyama), emeritiert an der Universität Tokio; fragt, warum Sorgearbeit so wenig zählt, und verteidigt das Sterben allein zu Hause gegen das Wort vom „einsamen Tod“
@@ -1490,6 +1492,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Yonatan Zeigen|Yonatan Zeigen]]** — israelischer Friedensaktivist, Sozialarbeiter & Mediator; Sohn der am 7.10.2023 ermordeten Vivian Silver; 2026 Kandidat der jüdisch-arabischen Partei *Makom Lekulanu*, die sich vor der Wahl zurückzog; der 7. Oktober habe die Geschichte nicht begonnen, er sei „ein Ergebnis“ gewesen
 
 ## Z
+
+**[[DenkerVita/Aram Ziai|Aram Ziai]]** — Politikwissenschaftler (Universität Kassel), kritisiert den Begriff „Entwicklung“ und sucht die Ursachen globaler Ungleichheit im Norden
 
 **[[DenkerVita/Slavoj Zizek|Slavoj Žižek]]** — slowenischer Philosoph (*1949, Ljubljana); liest Hegel mit Lacan, Witzen und Filmen, fragt, warum Ideologie auch ohne Gläubige wirkt; *Das erhabene Objekt der Ideologie*, *Weniger als nichts*
 

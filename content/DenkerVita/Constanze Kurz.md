@@ -105,6 +105,7 @@ Ein Parteibuch haben wir nicht gefunden. Die Linke hat sie benannt, die Grünen 
 - [[DenkerVita/Francesca Bria|Francesca Bria]] — Der Streit unter Verbündeten, so unsere Lesart. Bria antwortet auf die Macht der US-Konzerne mit öffentlicher europäischer Infrastruktur. Kurz fragt zuerst, ob die Daten überhaupt zusammengeführt werden dürfen, gleich bei wem.
 - [[DenkerVita/Konstantin Kuhle|Konstantin Kuhle]] — Der FDP-Politiker setzt auf Vergaberecht und europäische Alternativen: Wer von vornherein nur Palantir wolle, bekomme natürlich auch nur Palantir. Kurz' Wiener Vortrag klingt wie die Gegenrede: Die Länder wollten jetzt „auf keinen Fall“ Palantir, „aber sie wollen die automatisierte Datenanalyse“.
 - [[DenkerVita/Peter Thiel|Peter Thiel]] — Der Gegenpol, so unsere Lesart. Der Mitgründer von Palantir schrieb 2009, er halte Freiheit und Demokratie nicht mehr für vereinbar, und hofft auf Technik, die der Politik entkommt. Kurz ruft den Gesetzgeber.
+- [[DenkerVita/Lena Ulbricht|Lena Ulbricht]] — Die Politologin hat die hessische Polizeisoftware untersucht: Der Staat ist Kunde und Aufseher zugleich. Sie rät von Palantir ab und setzt auf europäische Konsortien, Kurz fragt zuerst nach der Methode.
 
 ## Gedankenwelten-Notes
 

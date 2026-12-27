@@ -325,6 +325,10 @@ Das Gegenbeispiel. AlphaFold lernte aus einer öffentlichen Proteindatenbank, di
 
 Gimpel zeigt, wie die Orte austrocknen, an denen menschliches Wissen entsteht. Die Versuche zum Modellkollaps zeigen, dass die Maschinen genau dieses Wissen brauchen, um nicht zu verfallen.
 
+### → [[Zeitgeist/NANO Talk — Digitaler Kolonialismus#Das Handy in der eigenen Tasche|NANO Talk — Digitaler Kolonialismus]]
+
+Aram Ziai nennt digitale Gemeingüter als Gegenbewegung zum Eigentum der Tech-Konzerne. Gimpel zeigt, was diese Gegenbewegung braucht, damit sie den Konzernen nicht den Rohstoff liefert (unsere Verbindung).
+
 ---
 
 ## Weiterdenken

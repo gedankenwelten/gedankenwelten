@@ -98,6 +98,7 @@ Sie wird emerita an der UMSA, arbeitet aber weiter — eine Figur der Hartnäcki
 
 - [[DenkerVita/Anke Graness|Anke Graneß]] — Die Hildesheimer Philosophin sucht eine Philosophiegeschichte, die mündliche Traditionen ohne Autor aufnehmen kann, und nimmt den Vorwurf vorweg, sie in einen europäischen Rahmen zu zwingen; der symbolische Mehrwert ist die Lesart, mit der man diesen Vorwurf prüfen kann (unsere Einordnung).
 - [[DenkerVita/Micere Mugo|Mĩcere Gĩthae Mũgo]] — Auch sie holte einen Befreiungskampf aus der mündlichen Erinnerung zurück, als sie frühere Mau-Mau-Kämpferinnen befragte, weil die Geschichtsschreibung die Frauen ausließ, und verstand mündliche Dichtung als eigenen Ort des Wissens.
+- [[DenkerVita/Aram Ziai|Aram Ziai]] — Er fasst Neokolonialismus als Steuerung der Wirtschaft von außen, sie den Kolonialismus als Kette im Inneren (unsere Gegenüberstellung).
 
 ## Gedankenwelten-Notes
 

@@ -6,6 +6,18 @@ tags:
   - links
 ---
 
+## NANO Talk — Digitaler Kolonialismus (2026)
+
+| | |
+|---|---|
+| **Gespräch** | [Digitaler Kolonialismus: Wie Big Tech unsere Demokratie übernimmt](https://www.youtube.com/watch?v=VbN-5XWVl4k) (3sat NANO Talk, gesendet 22.01.2026, YouTube 27.01.2026; Moderation Stephanie Rohde) |
+| **Zum Begriff** | [Couldry & Mejias 2018](https://doi.org/10.1177/1527476418796632) · [Kwet 2019](https://doi.org/10.1177/0306396818823172) · [Tuck & Yang 2012](https://jps.library.utoronto.ca/index.php/des/article/view/18630) · [Calzati 2020](https://doi.org/10.1177/1527476420957267) · [Nothias 2025](https://doi.org/10.1093/joc/jqaf003) · [Ziai 2020](https://doi.org/10.15203/momentumquarterly.vol9.no3.p128-140) · [Srivastava 2022](https://doi.org/10.1017/s002081832200008x) |
+| **Seekabel** | [Hjort & Poulsen 2019](https://doi.org/10.1257/aer.20161385) · [Roodman 2024](https://doi.org/10.48550/arxiv.2401.13694) · [Cariolle u. a. 2024](https://doi.org/10.1596/1813-9450-10840) · [Mwema & Birhane 2024](https://doi.org/10.5210/fm.v29i4.13637) · [Atlantic Council 2021](https://www.atlanticcouncil.org/in-depth-research-reports/report/cyber-defense-across-the-ocean-floor-the-geopolitics-of-submarine-cable-security/) |
+| **Nachrichtensperren** | [Parker u. a. 2024](https://doi.org/10.66536/meta-news-ban_2024) · [Guardian, 13.12.2026](https://www.theguardian.com/media/2026/dec/13/meta-refuses-news-media-bargaining-deals-australian-publishers-advertising-levy-labor) |
+| **Notiz** | [[Zeitgeist/NANO Talk — Digitaler Kolonialismus]] |
+| **DenkerVita** | [[DenkerVita/Aram Ziai]] · [[DenkerVita/Lena Ulbricht]] · [[DenkerVita/Rainer Mühlhoff]] |
+| **Transkript** | `Gedankenwelten/Transkripte/NANO_DigitalerKolonialismus_VbN-5XWVl4k_Transkript.txt` |
+
 ## Susan Sontag — Das Leiden anderer betrachten (2022/2020)
 
 | | |

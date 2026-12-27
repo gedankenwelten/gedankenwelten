@@ -269,6 +269,10 @@ Bulambo sagt, die Tech-Industrie operiere auf kolonialen Rahmenwerken; Mbembe ha
 
 Die Etage *Rechenzentrum* von innen — und mit umgedrehter Himmelsrichtung. Wo Bulambo die Extraktion im Süden und den Nutzen im Norden verortet, liegt in dieser Reportage beides in denselben Vereinigten Staaten: Die Lohngewinne bleiben in der Metropolregion, Lärm, Wasser und Flächenverbrauch bleiben draußen. Das koloniale Muster ist damit kein Verhältnis zwischen Kontinenten, sondern eine Form, die auch zwischen Coweta County und Atlanta funktioniert.
 
+### → [[Zeitgeist/NANO Talk — Digitaler Kolonialismus#Was zu einer Kolonie gehört|NANO Talk — Digitaler Kolonialismus]]
+
+Bulambo sagt, die Tech-Industrie arbeite auf kolonialen Rahmenwerken. Der Kolonialismusforscher Aram Ziai mahnt im NANO Talk zur Vorsicht mit dem Wort: Zum Kolonialismus gehörte die Verweigerung des Rechts, sich selbst zu regieren, und dieser Kampf sei gewonnen.
+
 ---
 
 ## Weiterdenken
