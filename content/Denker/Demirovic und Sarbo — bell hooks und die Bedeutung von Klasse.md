@@ -302,6 +302,10 @@ Weiße und Schwarze Arme in einem gemeinsamen Kampf, das schlug schon 1930 die �
 
 Aus einem Dorf in Thüringen kommt ein verwandter Befund: Auch progressive Menschen hätten oft ein Klassismusproblem, sagt die Soziologin Ramona Wuttig. Wie hooks geht sie von der eigenen Kindheit aus. Und wie Sarbo bei hooks die Ausbeutung vermisst, vermisst bei Wuttig ein Kritiker von links die Frage nach dem Eigentum.
 
+### → [[Zeitgeist/Ulrich Schneider — Arm, aber keine Loser#War der Stolz wirklich größer?|Ulrich Schneider — Arm, aber keine Loser]]
+
+Auch Schneiders Mutter verdiente dazu, abends und heimlich, die Nachbarn durften nichts wissen. In beiden Familien sieht man an der Mutter, was der Stolz des Vaters verschweigt, so unsere Lesart.
+
 ---
 
 ## Weiterdenken

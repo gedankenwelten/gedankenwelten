@@ -24,6 +24,10 @@ Die Gedankenwelten (luc)
 
 ### Zeitgeist
 
+> **27.12.** — [[Zeitgeist/Ulrich Schneider — Arm, aber keine Loser|Ulrich Schneider — Arm, aber keine Loser]]
+>
+> Die Arbeiter in seiner Straße hatten wenig Geld und hielten sich nicht für Verlierer. Ulrich Schneider über eine Kindheit in Oberhausen und die Frage, was Armut heute so klein macht.
+
 > **27.12.** — [[Zeitgeist/Guenter Grzega — Ein Bankvorstand ueber Geld und Schulden|Günter Grzega — Ein Bankvorstand über Geld und Schulden]]
 >
 > Er leitete eine Bank und hätte wahrscheinlich nicht ganz erklären können, wie Geld entsteht. Dann las Günter Grzega nach. Was er daraus über Schulden, Löhne und Gemeinwohl schließt, trägt verschieden weit.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Wer eine Infektion überstanden hatte, galt lange als gesund. Drei Forschende erklären, warum das nicht stimmt, was sie über Long Covid wissen und was sie nur empfehlen können.
 
-> **26.12.** — [[Zeitgeist/Wielga-Skolimowska, Gorschlueter, Guggolz — Unter Druck|Wielga-Skolimowska, Gorschlüter, Guggolz — Unter Druck]]
->
-> Ein Kurator ruft zum Boykott auf, eine Partei verlangt ein Bekenntnis, ein Ministerium fragt den Geheimdienst. Drei aus dem Kulturbetrieb erzählen, wie es sich dazwischen arbeitet.
-
-> → *82 weitere in* [[Zeitgeist]]
+> → *83 weitere in* [[Zeitgeist]]
 
 ### Denker
 
@@ -108,13 +108,13 @@ Die Gedankenwelten (luc)
 >
 > Lenkt jemand die öffentliche Meinung, oder lenkt die Routine? Sechs offene Fragen zu Redaktionen, Besitzern, Plattformen, Staaten und Unterhaltung, und dazu, wann Misstrauen gegen Medien wach hält und wann es blind macht.
 
+> **27.12.** — [[Panorama/Was ist Grosszuegigkeit|Was ist Großzügigkeit?]]
+>
+> Beginnt Großzügigkeit, wo der Anspruch endet, und wer kann sie sich leisten? Vier offene Fragen nach der Lüneburger Utopie-Konferenz 2026, und die Stimmen, die sich an ihnen reiben.
+
 > **27.12.** — [[Panorama/Wer bestimmt wie erinnert wird|Wer bestimmt, wie erinnert wird?]]
 >
 > Eine Gemeinde, ein Amt, eine Regierung, ein geteiltes Land: Fünf offene Fragen danach, wem ein Gedenken gehört, was Macht an der Erinnerung ändern kann, ob Erinnerung schützt, wessen Tote erinnert werden und ob die Wahrheit versöhnt.
-
-> **27.12.** — [[Panorama/Wie kann Demokratie funktionieren|Wie kann Demokratie funktionieren?]]
->
-> Wer entscheidet — Gewählte, Geloste oder alle? Und was hält die Mehrheit in Schranken? Sieben offene Fragen zur Bauweise der Demokratie, und die Stimmen, die sich an ihnen reiben.
 
 > → *32 weitere in* [[Panorama]]
 

@@ -2,7 +2,7 @@
 title: "Was schuldet der Staat den Armen?"
 date: 2026-12-25
 erstellt: 2026-12-25
-aktualisiert: 2026-12-26
+aktualisiert: 2026-12-27
 description: "Wann ist jemand arm, wie viel braucht ein Mensch, hilft Arbeit heraus, wohin fließt das Geld, und warum holen so viele es nicht ab? Fünf offene Fragen an den Sozialstaat."
 raetsel: "Blumen: gestrichen. Ein Glas Wein: gestrichen. Hunger: berücksichtigt."
 wiedervorlage: 2028-01-10
@@ -51,7 +51,7 @@ Zwischen diesen beiden Hemden liegt die ganze Frage. Wenn Armut heißt, zu wenig
 
 Die amtliche Antwort ist eine Zahl. Als armutsgefährdet gilt, wer weniger als 60 Prozent des mittleren Einkommens hat, 2025 waren das 1.446 Euro netto im Monat für eine Person, die allein lebt, und 3.036 Euro für zwei Erwachsene mit zwei kleinen Kindern. Darunter lagen 13,3 Millionen Menschen oder 16,1 Prozent, im Jahr davor 15,5 ([Destatis 2026](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/02/PD26_039_63.html), Erstergebnisse). Am häufigsten trifft es Arbeitslose (64,9 Prozent), Alleinlebende (30,9) und Haushalte von Alleinerziehenden (28,7).
 
-Die Zahl misst Abstand, und das ist gewollt. Sie sagt, wer so weit hinter der Mitte zurückbleibt, dass er wahrscheinlich nicht mithalten kann. Ob in der Wohnung geheizt wird, sagt sie nicht. Steigen alle Einkommen um ein Zehntel, bleibt die Quote, wo sie ist, obwohl jeder mehr hat. Und eine Studentin mit wohlhabenden Eltern zählt mit, die Familie mit eigenem Haus, in das es hineinregnet, unter Umständen nicht (das Beispiel ist unseres).
+Die Zahl misst Abstand, und das ist gewollt. Sie sagt, wer so weit hinter der Mitte zurückbleibt, dass er wahrscheinlich nicht mithalten kann. Ob in der Wohnung geheizt wird, sagt sie nicht. Steigen alle Einkommen um ein Zehntel, bleibt die Quote, wo sie ist, obwohl jeder mehr hat. Und eine Studentin mit wohlhabenden Eltern zählt mit, die Familie mit eigenem Haus, in das es hineinregnet, unter Umständen nicht (das Beispiel ist unseres). 1948, als es *„allen gleichermaßen dreckig“* ging, wäre nach dieser Rechnung fast niemand arm gewesen, halten Statistiker dem Maß entgegen ([Unstatistik 2015](https://www.rwi-essen.de/presse/wissenschaftskommunikation/unstatistik/archiv/2015/detail/deutschland-das-armenhaus-europas)). Ulrich Schneider, der die Quote als Chef des Paritätischen jahrelang verteidigte, kennt das Paradoxe daran: Misst man eine arme Stadt nur an sich selbst, findet man keine Armut, *„im Armenhaus gibt es relativ keine Armut“*. Er will darum einen Maßstab für das ganze Land, und ob Ungleichheit schon Armut ist, müsse man an den Beträgen in Euro prüfen ([Deutschlandradio Kultur 2015](https://www.deutschlandfunkkultur.de/ulrich-schneider-vom-paritaetischen-wohlfahrtsverband-wir-100.html)).
 
 Der schärfste Einwand kommt von einem Mann der Wohlfahrt. Georg Cremer war Generalsekretär der Caritas. Er schreibt, die Quote werde wie eine sozialpolitische Norm gelesen, und an dieser Norm scheitere jede Politik. Nimmt man die Zahl der Menschen in der Grundsicherung als Maß, werde es sogar verkehrt: Je mehr der Sozialstaat gegen Armut leistet, desto verbreiteter erscheint sie ([Cremer 2024](https://sozialerfortschritt.de/wp-content/uploads/2024/04/01-Cremer.pdf), von uns nur in der Zusammenfassung gelesen). Wer immer nur hört, dass alles schlimmer wird, so lässt sich der Gedanke weiterführen, glaubt am Ende nicht mehr, dass sich Helfen lohnt.
 
@@ -63,6 +63,7 @@ Neben der Frage, wer arm ist, steht seit Jahrhunderten eine zweite: Wer ist es m
 
 - **[[Christoph Butterwegge — Armut NEU DENKEN#Absolute vs. relative Armut — und warum die Grenze fließt|Christoph Butterwegge]]**, Armutsforscher: Arm ist hier meist, wer zurückbleibt, und das betrifft Wohnen, Gesundheit, Bildung und Freizeit zugleich; *„diese relative Einkommensarmut breitet sich immer mehr in die Mitte der Gesellschaft hinein aus“*.
 - **[[Ramona Wuttig — Aller Aufstieg ist schwer#Ein Wasserhahn|Ramona Wuttig]]**, Soziologin, bei den Großeltern in Armut aufgewachsen: Gehungert haben sie nie, es gab Garten und Tiere, aber kein warmes Wasser aus der Leitung, und durch die Fenster regnete es. Die Interviewerin Jenny Günther ergänzt, dass man auch im eigenen Haus arm sein kann.
+- **[[Ulrich Schneider — Arm, aber keine Loser#Keine Loser|Ulrich Schneider]]**, Arbeiterkind aus Oberhausen und bis 2024 Chef des Paritätischen: In seiner Straße hatten alle wenig, und keiner kam sich arm vor, bis er mit zehn aufs Gymnasium ging und ein Rennrad sah. *„Die Arbeiter hatten auch kein Geld, die Arbeiter waren aber keine Loser.“*
 - **[[DenkerVita/Rutger Bregman|Rutger Bregman]]**, Historiker: Armut ist kein Charakterfehler, sie ist ein Mangel an Geld. Darum wirbt er für ein bedingungsloses Grundeinkommen, das Menschen als mündig behandelt.
 - **[[Isabella Weber — Antifaschistische Wirtschaftspolitik#Die Dramatik, die Freundel nicht sieht|Andreas Audretsch]]**, Fraktionsvize der Grünen: Kalorien zu zählen, ist für ein Land wie Deutschland kein Maß. Arm ist, wer sich den Kaffee um die Ecke nicht mehr leisten kann, den die anderen trinken.
 - **[[Andreas Speit — Autoritaere Rebellion#Zwanzig Minuten am Flaschenautomaten|Andreas Speit]]**, Journalist: In der Debatte wird Armut zur Charakterfrage, und übrig bleibt der Satz *„Ich leiste was, ich bring mich ein, die anderen sind faul.“*
@@ -237,6 +238,7 @@ Dahinter liegt ein alter Streit: gezielt nur für die Armen, oder für alle? Wal
 | 25.12.2026 | [[hr — Solidarisch kochen in der Ada-Kantine#Warum niemand etwas beweisen muss\|hr — Solidarisch kochen in der Ada-Kantine]] | *Warum holen so viele nicht ab, was ihnen zusteht?*: Grundsicherung im Alter, Buslei u. a. 2019, Scham im Labor |
 | 26.12.2026 | [[Frank Rexroth — Die Grosse Pest 1348#Erfand erst die Pest den faulen Armen?\|Frank Rexroth — Die Große Pest 1348]] | *Wann ist jemand arm?*: der starke Bettler, die Ordinance of Labourers von 1349 und was davor war |
 | 26.12.2026 | [[MONITOR — Minijobs als Armutsfalle#Wem nützt der Minijob?\|MONITOR — Minijobs als Armutsfalle]] | *Führt Arbeit aus der Armut?*: wer beim Ende des Minijobs verlöre (IWH 2026), der Nebenjob als Mehrarbeit (Tazhitdinova 2022), Verdrängung und Übergänge |
+| 27.12.2026 | [[Ulrich Schneider — Arm, aber keine Loser#War der Stolz wirklich größer?\|Ulrich Schneider — Arm, aber keine Loser]] | *Wann ist jemand arm?*: das Argument mit 1948, und wo sich Arbeiter seit 1980 selbst einordnen (Nolan & Weisstanner 2022) |
 
 ---
 

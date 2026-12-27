@@ -457,6 +457,10 @@ Eilenberger, der Weils Leben in *Feuer der Freiheit* erzählt, nennt sie als Sti
 
 Rilke hat das Hinsehen geübt wie wenige, am Panther, am Stein. Vier Jahre nach den Elegien ließ er sich von einer Rede Mussolinis begeistern. Ob ein durchlässiger Geist auch der Propaganda offensteht, haben wir hier gefragt. Sein Beispiel macht die Frage dringlicher.
 
+### → [[Zeitgeist/Ulrich Schneider — Arm, aber keine Loser#Was vom Zeichnen blieb|Ulrich Schneider — Arm, aber keine Loser]]
+
+Schneiders Vater konnte zeichnen und schippte in Wechselschicht Schlamm. Was Weil an der Maschine erlebte, erzählt der Sohn an ein paar Blättern, die er aufbewahrt hat (unsere Verbindung).
+
 ---
 
 ## Weiterdenken

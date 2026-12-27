@@ -1318,6 +1318,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Benedikt Scharpf|Benedikt Scharpf]]** — Quellbauer, fasst im Allgäu oberflächennahes Quellwasser und will das tiefe Grundwasser für kommende Generationen schonen
 
+**[[DenkerVita/Ulrich Schneider|Ulrich Schneider]]** — Erziehungswissenschaftler (*1958), 1999–2024 Hauptgeschäftsführer des Paritätischen Gesamtverbands, seit 2026 im Parteivorstand der Linken; stritt darum, wann ein Mensch in Deutschland arm ist, und erzählt in *„Mutti, komma ans Fenster!“* (2026) von seiner Arbeiterkindheit in Oberhausen
+
 ## T
 
 **[[DenkerVita/Sophie von der Tann|Sophie von der Tann]]** — ARD-Korrespondentin in Tel Aviv 2021–2026, Hanns-Joachim-Friedrichs-Preis 2025; über Gaza ohne Zugang, Militärzensur und die Ortskräfte ohne Namen

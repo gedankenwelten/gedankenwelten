@@ -137,6 +137,7 @@ Für Sachsen-Anhalt erwartete er 2025, dass man je nach Wahlausgang etwas wie ei
 - [[DenkerVita/Ernesto Laclau|Ernesto Laclau]] — Ein Gegensatz, den wir ziehen: Dörre hält am Klasseninteresse fest, wo Laclau mit dem Marxismus bricht. Und doch erinnert ein Stolz, der erst noch besetzt werden muss, an Laclaus leere Signifikanten.
 - [[DenkerVita/Sven Beckert|Sven Beckert]] — Der Historiker beschreibt mit dem Kriegskapitalismus, wie Land und Menschen mit Gewalt angeeignet wurden. Dörres Landnahme fragt, was heute angeeignet wird; die Linie dazwischen ist unsere.
 - [[DenkerVita/Jana Hensel|Jana Hensel]] — Beide sehen im Osten einen materiellen Kern des Rechtsrucks. Hensel datiert den Bruch auf Hartz IV, Dörre hört in den Werken, wie das Wort Transformation sofort an die Deindustrialisierung nach der Wende erinnert ([▶ 56:47](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=3407)).
+- [[DenkerVita/Ulrich Schneider|Ulrich Schneider]] — Schneider erzählt aus Oberhausen, wie ein Arbeitermilieu ausfranste. Ein politisches Klassenbewusstsein habe er schon als Kind nicht wahrgenommen. Das passt zu Dörres Befund, dass aus einer Lage noch keine Politik wird, so unsere Lesart.
 
 ---
 

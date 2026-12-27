@@ -84,6 +84,7 @@ Das Buch erschien am [18. September 2026](https://www.rowohlt.de/buch/ramona-wut
 - [[DenkerVita/Arlie Russell Hochschild|Arlie Russell Hochschild]] — Wer den Erfolg sich selbst zuschreibt, nimmt auch das Scheitern auf sich, das nennt Hochschild das Stolz-Paradox. Wuttigs Geschichte passt dazu, so unsere Lesart: Lange dachte sie, sie sei weniger klug als andere und müsse sich mehr anstrengen ([Ethik im Dialog, ▶ 51:28](https://www.youtube.com/watch?v=9PRQJveOLPI&t=3088)). Im Soziologiestudium merkte sie, dass es dazu Forschung gibt.
 - [[DenkerVita/Lukas Baerfuss|Lukas Bärfuss]] — Beide erklären ihren Aufstieg mit Glück, und beide denken dabei mit Pierre Bourdieu. Bärfuss sagt, an ihm sei vieles vom Habitus der Klasse geprägt, aus der er kommt, und fragt, was dann von der Freiheit bleibt. Wuttig nennt Armut selbst einen Mangel an Freiheit.
 - [[DenkerVita/Jenny Guenther|Jenny Günther]] — Gastgeberin des Gesprächs vom November 2026. Auch ihr Schulweg hing an einer Frau, die eingriff: Eine Lehrerin hielt sie für zu dumm fürs Gymnasium, die Direktorin der Grundschule fing die Familie auf dem Weg nach draußen ab.
+- [[DenkerVita/Ulrich Schneider|Ulrich Schneider]] — Auf seiner Straße war er der Einzige mit Abitur. Er erklärt es mit dem Zutrauen der Eltern und dem Schüler-BAföG, und auch in Wuttigs Aufzählung derer, die ihr halfen, kommt „die Frau von BAföG“ vor.
 
 ## Gedankenwelten-Notes
 - [[Zeitgeist/Ramona Wuttig — Aller Aufstieg ist schwer|Ramona Wuttig — Aller Aufstieg ist schwer]]

@@ -19,6 +19,18 @@ tags:
 | **DenkerVita** | [[DenkerVita/Susan Sontag]] · [[DenkerVita/Christoph Bangert]] |
 | **Transkripte** | `Gedankenwelten/Transkripte/Dieter_Felsch_Sontag_Transkript.txt` · `Gedankenwelten/Transkripte/Bangert_Ethik_Fotojournalismus_Transkript.txt` |
 
+## Ulrich Schneider — Arm, aber keine Loser (2026)
+
+| | |
+|---|---|
+| **Gespräch** | [Deutschland hat seine Arbeiterklasse verloren – und was jetzt?](https://www.youtube.com/watch?v=abDETvwuw0g) (Westend Verlag, Markus J. Karsten, 27.12.2026) · [Leseprobe des Buches](https://westendverlag.de/media/c9/97/5e/1783591269/Leseprobe_Schneider_Mutti,_komma_ans_Fenster.pdf) |
+| **Armut messen** | [Unstatistik 2015](https://www.rwi-essen.de/presse/wissenschaftskommunikation/unstatistik/archiv/2015/detail/deutschland-das-armenhaus-europas) · [Schneider, Deutschlandradio Kultur 2015](https://www.deutschlandfunkkultur.de/ulrich-schneider-vom-paritaetischen-wohlfahrtsverband-wir-100.html) · [Statistisches Landesamt NRW 2026](https://www.it.nrw/nrw-32-millionen-menschen-waren-2025-armutsgefaehrdet-128368) |
+| **Status und Stigma** | [Nolan & Weisstanner 2022](https://doi.org/10.1080/01402382.2022.2038892) · [Oesch & Vigna 2021](https://doi.org/10.1177/00104140211047400) · [Layte & Whelan 2014](https://doi.org/10.1093/esr/jcu057) |
+| **Lohnfortzahlung** | [Bundestag, 24. Mai 1957](https://dserver.bundestag.de/btp/02/02212.pdf) · [IG Metall](https://www.igmetall.de/politik-und-gesellschaft/sozialpolitik/vor-60-jahren-endlich-anspruch-auf-lohn-bei-krankheit) · [van Oorschot, Arts & Halman 2005](https://doi.org/10.1332/0305573052708474) |
+| **Notiz** | [[Zeitgeist/Ulrich Schneider — Arm, aber keine Loser]] |
+| **DenkerVita** | [[DenkerVita/Ulrich Schneider]] |
+| **Transkript** | `Gedankenwelten/Transkripte/SchneiderU_Arbeiterklasse_Transkript.txt` |
+
 ## Rainer Maria Rilke — Dinge machen aus Angst (2026)
 
 | | |

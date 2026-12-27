@@ -277,6 +277,10 @@ Theveßen hält Trump für nicht erpressbar, weil er Regelbruch für normal häl
 
 Für den Historiker Sebastian Conrad ist die Rede von Westen und Zivilisation „ein Mobilisierungsnarrativ im Zeichen der Ungleichheit“. Hochschilds Forschung lässt sich als Rückfrage lesen: Warum lassen sich Menschen damit mobilisieren, und was müsste man ihnen anbieten, das ihren Stolz ernst nimmt?
 
+### → [[Zeitgeist/Ulrich Schneider — Arm, aber keine Loser#Keine Loser|Ulrich Schneider — Arm, aber keine Loser]]
+
+In Oberhausen hieß der Stolz „wir“: *„Wir sind die, die anpacken können.“* Schneider erzählt, wie dieses Wir ausfranste, und legt damit eine Frage neben das Stolz-Paradox: Was geschieht mit einem Stolz, der einer Gruppe gehörte, wenn es die Gruppe nicht mehr gibt?
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

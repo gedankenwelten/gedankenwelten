@@ -286,6 +286,9 @@ Wuttig fordert für Obdachlose eine Wohnung ohne Bedingungen und nennt das Stich
 ### → [[Zeitgeist/Musa Deli — Kinder die fuer ihre Eltern entscheiden#Gäste haben sich zu benehmen|Musa Deli — Kinder, die für ihre Eltern entscheiden]]
 Auch in dieser Kindheit gab es einen einzigen Wasserplatz und eine Lehrerin, nur schlug sie. Das Jugendamt, zu dem Wuttig begleitet wurde, war für viele Familien um Musa Deli das Amt, das einem die Kinder nimmt, wenn man sich beschwert.
 
+### → [[Zeitgeist/Ulrich Schneider — Arm, aber keine Loser#Keine Loser|Ulrich Schneider — Arm, aber keine Loser]]
+In Schneiders Straße hatten alle wenig Geld, und keiner hielt sich für einen Verlierer. Geschämt hat sich seine Mutter trotzdem, für die Putzstelle, von der niemand wissen durfte.
+
 ---
 
 ## Weiterdenken

@@ -2486,3 +2486,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Christoph Bangert
 **Status:** ✓ Vollanalyse → [[DenkerVita/Christoph Bangert]]
+
+## Ulrich Schneider
+**Status:** ✓ Vollanalyse → [[DenkerVita/Ulrich Schneider]]

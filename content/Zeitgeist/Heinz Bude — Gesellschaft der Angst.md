@@ -388,6 +388,10 @@ Zwölf Jahre später heißt Hartz IV wieder Grundsicherung, und die Politik vers
 
 Zwölf Jahre später nimmt Bude den Vergleich unter Gleichen wieder auf und nennt das Gefühl nun Kränkung. Jana Hensel widerspricht ihm schon beim Wort.
 
+### → [[Zeitgeist/Ulrich Schneider — Arm, aber keine Loser#Ein Rennrad|Ulrich Schneider — Arm, aber keine Loser]]
+
+Ulrich Schneider stritt als Chef des Paritätischen für das relative Maß, das Bude weniger wichtig findet. Was es misst, zeigt er an einem Rennrad: Der Junge war so arm wie am Tag zuvor, nur stand jetzt etwas neben seinem Roller.
+
 ---
 
 ## Weiterdenken

@@ -274,6 +274,9 @@ Hier steht die stärkste Gegenstimme. Der CDU-Abgeordnete Johannes Volkmann dreh
 ### → [[Zeitgeist/Roger de Weck — Was ist konservativ#Gegen den Deliverism|Roger de Weck — Was ist konservativ, was reaktionär?]]
 Probleme bringen Zustimmung, sagt Deli. Aber wem? Beim Schweizer Publizisten Roger de Weck geht die Rechnung für die Konservativen nicht auf: Sie greifen das Thema unter dem Druck ihrer Wähler auf, hoffen, sich mit einer Lösung zu stabilisieren, und verlieren am Ende *(Johnson und Kurz haben mit diesem Kurs zunächst gewonnen, der Absturz kam später)*. Das spricht gegen eine kühle Absicht und eher für eine Hoffnung, die sich nicht erfüllt, so unsere Lesart. Auch Deli warnt die Mitte am Schluss davor, die Illusion der AfD zu übernehmen.
 
+### → [[Zeitgeist/Ulrich Schneider — Arm, aber keine Loser#Nachbarschaft war ein Tun|Ulrich Schneider — Arm, aber keine Loser]]
+Eine Arbeiterkindheit in Oberhausen, gut zwanzig Jahre früher: Wurde ein Vater lange krank, sammelte die Straße für ihn. Ob auch für die, die als Gäste galten, erzählt Schneider nicht, wir fragen es.
+
 ---
 
 ## Weiterdenken

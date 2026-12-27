@@ -49,13 +49,13 @@
    "aufrufe": 39
   },
   {
-   "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
+   "pfad": "/DenkerVita/Kalayo",
    "leser": 31,
-   "aufrufe": 36
+   "aufrufe": 37
   },
   {
-   "pfad": "/DenkerVita/Kalayo",
-   "leser": 30,
+   "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
+   "leser": 31,
    "aufrufe": 36
   },
   {
@@ -99,6 +99,11 @@
    "aufrufe": 12
   },
   {
+   "pfad": "/DenkerVita/Albert-Moukheiber",
+   "leser": 11,
+   "aufrufe": 11
+  },
+  {
    "pfad": "/DenkerVita/Byung-Chul-Han",
    "leser": 11,
    "aufrufe": 11
@@ -112,11 +117,6 @@
    "pfad": "/DenkerVita/Giulia-Enders",
    "leser": 10,
    "aufrufe": 14
-  },
-  {
-   "pfad": "/DenkerVita/Albert-Moukheiber",
-   "leser": 10,
-   "aufrufe": 10
   },
   {
    "pfad": "/DenkerVita/Christian-Bauckhage",
@@ -320,8 +320,8 @@
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 31,
-     "aufrufe": 45
+     "leser": 30,
+     "aufrufe": 44
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -335,8 +335,8 @@
     },
     {
      "pfad": "/DenkerVita/Kalayo",
-     "leser": 15,
-     "aufrufe": 15
+     "leser": 16,
+     "aufrufe": 16
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
@@ -355,8 +355,8 @@
     },
     {
      "pfad": "/DenkerVita/Albert-Moukheiber",
-     "leser": 9,
-     "aufrufe": 9
+     "leser": 10,
+     "aufrufe": 10
     },
     {
      "pfad": "/Zeitgeist/G20-Miami-Die-Reden-im-Wortlaut",
@@ -659,13 +659,13 @@
      "aufrufe": 39
     },
     {
-     "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
+     "pfad": "/DenkerVita/Kalayo",
      "leser": 31,
-     "aufrufe": 36
+     "aufrufe": 37
     },
     {
-     "pfad": "/DenkerVita/Kalayo",
-     "leser": 30,
+     "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
+     "leser": 31,
      "aufrufe": 36
     },
     {
@@ -709,6 +709,11 @@
      "aufrufe": 12
     },
     {
+     "pfad": "/DenkerVita/Albert-Moukheiber",
+     "leser": 11,
+     "aufrufe": 11
+    },
+    {
      "pfad": "/DenkerVita/Byung-Chul-Han",
      "leser": 11,
      "aufrufe": 11
@@ -722,11 +727,6 @@
      "pfad": "/DenkerVita/Giulia-Enders",
      "leser": 10,
      "aufrufe": 14
-    },
-    {
-     "pfad": "/DenkerVita/Albert-Moukheiber",
-     "leser": 10,
-     "aufrufe": 10
     },
     {
      "pfad": "/DenkerVita/Christian-Bauckhage",
@@ -980,8 +980,8 @@
     },
     {
      "pfad": "/DenkerVita/Kalayo",
-     "leser": 65,
-     "aufrufe": 74
+     "leser": 66,
+     "aufrufe": 75
     },
     {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
@@ -1179,6 +1179,11 @@
      "aufrufe": 14
     },
     {
+     "pfad": "/DenkerVita/Albert-Moukheiber",
+     "leser": 12,
+     "aufrufe": 12
+    },
+    {
      "pfad": "/DenkerVita/Hans-Jürgen-Völz",
      "leser": 12,
      "aufrufe": 12
@@ -1212,11 +1217,6 @@
      "pfad": "/Zeitgeist/G20-Miami-Die-Reden-im-Wortlaut",
      "leser": 11,
      "aufrufe": 13
-    },
-    {
-     "pfad": "/Zeitgeist/Energiesubventionen-Deutschland-Atomkraft-vs.-Erneuerbare-Energien",
-     "leser": 11,
-     "aufrufe": 12
     }
    ]
   },
@@ -1285,8 +1285,8 @@
     },
     {
      "pfad": "/DenkerVita/Kalayo",
-     "leser": 65,
-     "aufrufe": 74
+     "leser": 66,
+     "aufrufe": 75
     },
     {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
@@ -1484,6 +1484,11 @@
      "aufrufe": 14
     },
     {
+     "pfad": "/DenkerVita/Albert-Moukheiber",
+     "leser": 12,
+     "aufrufe": 12
+    },
+    {
      "pfad": "/DenkerVita/Hans-Jürgen-Völz",
      "leser": 12,
      "aufrufe": 12
@@ -1517,11 +1522,6 @@
      "pfad": "/Zeitgeist/G20-Miami-Die-Reden-im-Wortlaut",
      "leser": 11,
      "aufrufe": 13
-    },
-    {
-     "pfad": "/Zeitgeist/Energiesubventionen-Deutschland-Atomkraft-vs.-Erneuerbare-Energien",
-     "leser": 11,
-     "aufrufe": 12
     }
    ]
   },
@@ -1565,8 +1565,8 @@
     },
     {
      "pfad": "/DenkerVita/Kalayo",
-     "leser": 25,
-     "aufrufe": 25
+     "leser": 26,
+     "aufrufe": 26
     },
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
@@ -1614,6 +1614,11 @@
      "aufrufe": 9
     },
     {
+     "pfad": "/DenkerVita/Albert-Moukheiber",
+     "leser": 9,
+     "aufrufe": 9
+    },
+    {
      "pfad": "/DenkerVita/Valentina-Chiofalo",
      "leser": 9,
      "aufrufe": 9
@@ -1625,11 +1630,6 @@
     },
     {
      "pfad": "/DenkerVita/Marina-Kormbaki",
-     "leser": 8,
-     "aufrufe": 8
-    },
-    {
-     "pfad": "/DenkerVita/Albert-Moukheiber",
      "leser": 8,
      "aufrufe": 8
     },
