@@ -76,7 +76,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Aladin El-Mafaalani|Aladin El-Mafaalani]]** — Migrations- und Bildungssoziologe (TU Dortmund); Integrationsparadox, Misstrauensgemeinschaften, Adultismus, Bildung als Sortiermaschine; «Integrationsparadox» (2018), «Mythos Bildung» (2020), «Wozu Rassismus?» (2021), «Kinder — Minderheit ohne Schutz» (2025), «Misstrauensgemeinschaften» (2025)
 
-**[[DenkerVita/Anat Saragusti|Anat Saragusti]]** — Israelische Journalistin, Publizistin & Juristin; Israels erste Kriegsfotografin (Arafat-Interview 1982, belagertes Beirut), heute Pressefreiheits-Beauftragte der Union of Journalists in Israel; dokumentiert die systematische Aushöhlung der freien Presse unter Netanjahu
+**[[DenkerVita/Anat Saragusti|Anat Saragusti]]** — Israelische Journalistin & Juristin; 1982 als Fotografin mit Uri Avnery und Sarit Yishai bei Arafat im belagerten Beirut, später Gaza-Reporterin von Channel 2, seit 2020 zuständig für Pressefreiheit bei der Journalistengewerkschaft
 
 **[[DenkerVita/Anton Jaeger|Anton Jäger]]** — Belgischer Historiker der politischen Ideen (KU Leuven / Oxford, Promotion Cambridge); prägte den Begriff „Hyperpolitik" — totale Politisierung ohne Organisation; *Hyperpolitik* (2023), *The Populist Moment* (mit Borriello), *Welfare for Markets* (mit Zamora)
 
@@ -752,7 +752,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Paul Klee|Paul Klee]]** — Maler, Grafiker und Kunsttheoretiker der klassischen Moderne, Bauhaus-Meister (Weimar/Dessau); „Kunst gibt nicht das Sichtbare wieder, sondern macht sichtbar“, Bewegung als Grund allen Werdens, das Werk als Gleichnis der Schöpfung; 1933 von den Nazis entlassen, 1937 als „entartet“ verfemt (134 Werke beschlagnahmt, ältere Zählung 102), gestorben 1940 bei Locarno, sechs Tage bevor Bern über seine Einbürgerung entscheiden sollte
 
-**[[DenkerVita/Kristian Kunow|Kristian Kunow]]** — Stellvertretender Direktor der MABB; Regulierungspragmatiker für digitalen Jugendschutz; Mitglied Expertenkommission Bund 2026; smarte Lösungen statt Totalverbot; EU-weite Durchsetzung als Schlüssel
+**[[DenkerVita/Kristian Kunow|Kristian Kunow]]** — stellvertretender Direktor der Medienanstalt Berlin-Brandenburg, leitet Förderung und Projekte; promovierte über Plattenfirmen, die von ihrem Hit-Rezept nicht loskamen; auf der re:publica 26 gegen ein Social-Media-Verbot und für altersgerechte Versionen der Plattformen
 
 **[[DenkerVita/Katharina Nocun|Katharina Nocun]]** — Deutsch-polnische Netzaktivistin, Autorin, Konspirationsmythologen-Forscherin; Digitale Bürgerrechte, Verschwörungstheorien, esoterische Vorfeld-Organisationen der extremen Rechten, KI-generierte Desinformation; 2013 politische Geschäftsführerin der Piratenpartei, Kampagnen für Campact
 
