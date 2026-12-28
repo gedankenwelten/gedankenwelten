@@ -66,9 +66,9 @@ Das Lieferketten-Prinzip: Wenige Wochen Verzögerung wirken sich auf **Monate un
 
 **Gelegenheitsfenster** (Window of Opportunity): Krisen ermöglichen politische Veränderungen, die sonst nicht möglich wären. Historische Beispiele: Atomausstieg nach Fukushima, Bundeswehr-Sondervermögen nach Ukraine-Invasion, Gründung der Internationalen Energieagentur (IEA) nach der Ölpreiskrise 1973. Gramscis Diagnose dazu:
 
-> *„The crisis consists precisely in the fact that the old is dying and the new cannot be born. In this interregnum, a great variety of morbid symptoms appear."* — Antonio Gramsci
+> *„The crisis consists precisely in the fact that the old is dying and the new cannot be born. In this interregnum, a great variety of morbid symptoms appear."* — [[DenkerVita/Antonio Gramsci|Antonio Gramsci]]
 
-Die **Zeit der Monster**. Die Frage ist: Welche Kräfte nutzen das Fenster?
+Im Gespräch heißt das die **Zeit der Monster** *(von Monstern schrieb Gramsci nichts → [[#Faktencheck|Faktencheck]])*. Die Frage ist: Welche Kräfte nutzen das Fenster?
 
 [▶ 27:59](local?t=1679)
 
@@ -151,7 +151,10 @@ Entscheidend: Die Anträge richten sich **nicht gegen die Kernvorwürfe** (Über
 > Sahebi bezieht sich auf den Maskenskandal unter Jens Spahn (~4 Mrd. Euro). 200 Mio. / 4 Mrd. = ein Zwanzigstel — die Rechnung stimmt. Die Aussage ist politisch zugespitzt (Vergleich Demokratieförderung mit Skandalausgaben), aber mathematisch korrekt.
 
 > [!warning] Vereinfacht — Gramsci-Zitat „Zeit der Monster"
-> Das Zitat stammt aus den Gefängnisheften (Prison Notebooks) und wird häufig in dieser Form zitiert. Die exakte Formulierung „time of monsters" ist eine verbreitete, aber nicht wortgetreue Übersetzung — das Original lautet: *„Il vecchio mondo sta morendo, quello nuovo tarda a comparire e in questo chiaroscuro nascono i mostri."* Sinngemäß stimmt die Verwendung.
+> Der im Gespräch vorgelesene Satz stimmt. Die Monster stehen nicht bei Gramsci. Im Original (Heft 3, § 34, geschrieben 1930) heißt es: *„il vecchio muore e il nuovo non può nascere: in questo interregno si verificano i fenomeni morbosi più svariati“*, also „die verschiedensten Krankheitserscheinungen“. Quelle: [Gefängnishefte, kritische Ausgabe](https://it.wikisource.org/wiki/Pagina:Gramsci_-_Quaderni_del_carcere,_Einaudi,_I.djvu/318). Die Monster kamen später in Frankreich hinzu ([Spurensuche bei Wikiquote](https://en.wikiquote.org/wiki/Antonio_Gramsci)).
+
+> [!note] Korrigiert am 28.12.2026
+> Hier stand als Gramscis Original ein italienischer Satz mit Monstern. Das war die Rückübersetzung der späteren Fassung, nicht sein Text.
 
 ---
 

@@ -2525,3 +2525,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Melissa Williams
 **Status:** ✓ Vollanalyse → [[DenkerVita/Melissa Williams]]
+
+## Antonio Gramsci
+**Status:** ✓ Vollanalyse → [[DenkerVita/Antonio Gramsci]]

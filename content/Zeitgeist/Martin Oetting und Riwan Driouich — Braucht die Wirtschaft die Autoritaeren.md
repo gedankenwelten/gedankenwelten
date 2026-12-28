@@ -114,7 +114,7 @@ Der Satz ist wichtiger, als er im Vortrag klingt. Wenn die gefühlte Unsicherhei
 
 ### Wer die Rechte braucht
 
-[▶ 25:16](https://www.youtube.com/watch?v=7NWPrUiYuwQ&t=1516) — Auf der Angebotsseite stehen die Eliten. Wer drei Jahrzehnte gegen die Interessen der Vielen regiert, kann sich, in Gramscis Begriffen, immer weniger auf Zustimmung stützen und braucht mehr Zwang und mehr Spaltung, um dieselbe Politik fortzusetzen. Politische Unternehmer rücken nach rechts, weil die Nachfrage dort ist. Und die Kapitaleigner? Driouich zeigt dazu eine Folie mit einem Satz des französischen Historikers Johann Chapoutot, „Bosses want to boss around“, und legt ihn auffallend vorsichtig aus:
+[▶ 25:16](https://www.youtube.com/watch?v=7NWPrUiYuwQ&t=1516) — Auf der Angebotsseite stehen die Eliten. Wer drei Jahrzehnte gegen die Interessen der Vielen regiert, kann sich, in [[DenkerVita/Antonio Gramsci|Gramscis]] Begriffen, immer weniger auf Zustimmung stützen und braucht mehr Zwang und mehr Spaltung, um dieselbe Politik fortzusetzen. Politische Unternehmer rücken nach rechts, weil die Nachfrage dort ist. Und die Kapitaleigner? Driouich zeigt dazu eine Folie mit einem Satz des französischen Historikers Johann Chapoutot, „Bosses want to boss around“, und legt ihn auffallend vorsichtig aus:
 
 > *„Capitalists are mostly agnostic, right, as long as they can perpetrate their business interest. Most capital owners, most economic elites would prefer, you know, liberal democracies for sure.“* [▶ 26:49](https://www.youtube.com/watch?v=7NWPrUiYuwQ&t=1609)
 

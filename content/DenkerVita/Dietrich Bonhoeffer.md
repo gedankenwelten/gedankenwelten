@@ -188,6 +188,10 @@ Zwei Männer im Widerstand, die ein Doppelleben führen mussten und fragten, was
 
 Trumps Haushaltschef erzählte, er habe im letzten Studienjahr aus Bonhoeffer gelernt, dass Christen sich nicht auf Kritik vom Lehnstuhl beschränken dürfen (nach *Mother Jones*). Er schloss das Studium 1998 ab, las ihn also vor Eric Metaxas' Biografie von 2010.
 
+### → [[DenkerVita/Antonio Gramsci|Antonio Gramsci]]
+
+Auch er schrieb in Haft, was viele heute von ihm lesen, in Briefen und Bruchstücken, die andere nach seinem Tod ordneten. Der Kommunist und der Theologe haben sich nie gekannt; die Nähe ist unsere Beobachtung.
+
 ---
 
 ## Gedankenwelten-Notes

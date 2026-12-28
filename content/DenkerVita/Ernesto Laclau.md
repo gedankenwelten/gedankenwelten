@@ -102,6 +102,7 @@ Er war nie ein Kommunist, sondern intellectual leftist, der radikale demokratisc
 - [[DenkerVita/Michel Foucault]] — Verwandt und grundverschieden. Foucault beschreibt Diskurse als Machtnetze, die Subjekte hervorbringen und normalisieren. Laclau beharrt darauf, dass kein Diskurs sich je schließt: Die Leerstelle verhindert die totale Normalisierung und hält jede Ordnung anfechtbar. Macht als diffuses Netz gegen Macht als umkämpfte, vorläufige Fixierung.
 - [[DenkerVita/Jok Madut Jok]] — Jok zeigt Laclaus Theorie im Südsudan. Die Führer schmieden ihre ethnische Basis erst zum Kampfkollektiv, Ethnizität ist ihr Werkzeug und nicht die Ursache des Krieges. Auch Joks Gegenentwurf, ein „Wir jenseits der Stammeslinie", wäre in Laclaus Begriffen ein hegemonialer Akt: ein anderes Volk konstruieren.
 - [[DenkerVita/Jacques Lacan|Jacques Lacan]] — Von ihm hat Laclau den Mangel: Weil sich weder ein Mensch noch eine Gesellschaft ganz fixieren lässt, bleibt Raum zum Handeln.
+- [[DenkerVita/Antonio Gramsci|Antonio Gramsci]] — Von ihm kommt der Begriff der Hegemonie. Gramsci dachte sie als Führung durch eine Klasse, Laclau und Mouffe lösten sie davon.
 
 ---
 

@@ -105,6 +105,7 @@ Marx ist der Begründer des wissenschaftlichen Sozialismus und des Kommunismus a
 - [[DenkerVita/Daron Acemoglu|Daron Acemoglu]] — zitiert Marx über den Kampf gegen die Maschine und rechnet mit neoklassischem Werkzeug durch, wie Kapitaleigner der Revolte mit Repression zuvorkommen
 - [[DenkerVita/William Forster Lloyd]] — Zehn Jahre vor Marx' Artikeln über das Holzdiebstahlsgesetz beschrieb Lloyd in Oxford, wie die Klasse derer wächst, die nur ihre Arbeit zu verkaufen haben, und nannte die Einhegungen als eine Ursache. Er wollte das Eigentum breiter streuen, nicht abschaffen.
 - [[DenkerVita/Norbert Elias|Norbert Elias]] — Schrieb sein Hauptwerk aus den Beständen derselben Bibliothek im British Museum. Marx' Klassenkampf nannte er grundlegend für sein Denken und ergänzte, was er dort vermisste: das Monopol auf körperliche Gewalt.
+- [[DenkerVita/Antonio Gramsci|Antonio Gramsci]] — Er las Marx gegen die Marxisten, die auf die Gesetze der Wirtschaft warteten, und fragte, warum Menschen einer Ordnung zustimmen, die ihnen schadet.
 
 ---
 

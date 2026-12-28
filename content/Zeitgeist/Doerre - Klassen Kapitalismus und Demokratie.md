@@ -174,7 +174,7 @@ Faschismus will er das „noch nicht“ nennen ([▶ 2:34:34](https://www.youtub
 
 Seit die radikale Rechte, beginnend mit Pegida, im Osten die Straße gewonnen habe und mit der AfD auch im Bundestag sitze, sei daraus *„eine faschistische Gefahr neuen Typs“* geworden, die innerhalb der liberalen Demokratie entsteht. Dass in Deutschland wieder Faschisten an die Macht kommen, hält er für möglich, „wenn sich nicht Grundlegendes ändert“ ([▶ 2:36:49](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=9409)). Für Sachsen-Anhalt rechnete er mit dem Versuch einer CDU-Minderheitsregierung, die sich von der AfD dulden lässt, je nach Wahlausgang (→ [[#Was seither geschah|Was seither geschah]]).
 
-Und die Revolution, mit der er in Marburg groß geworden ist? Unausweichlich, sagt er, schon weil die Wirtschaft ohne fossile Energie ein stofflicher Umbau von Grund auf ist. Nur müsse sie nicht fortschrittlich ausfallen. Wahrscheinlicher sei, Stand heute, was Antonio Gramsci die passive Revolution nannte: Alles wird umgestülpt, damit der Kern bleibt ([▶ 1:58:40](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=7120)).
+Und die Revolution, mit der er in Marburg groß geworden ist? Unausweichlich, sagt er, schon weil die Wirtschaft ohne fossile Energie ein stofflicher Umbau von Grund auf ist. Nur müsse sie nicht fortschrittlich ausfallen. Wahrscheinlicher sei, Stand heute, was [[DenkerVita/Antonio Gramsci|Antonio Gramsci]] die passive Revolution nannte: Alles wird umgestülpt, damit der Kern bleibt ([▶ 1:58:40](https://www.youtube.com/watch?v=E0vTcXBKIFw&t=7120)).
 
 ---
 

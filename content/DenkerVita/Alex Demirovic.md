@@ -89,6 +89,7 @@ Linkssozialistische, marxistische Position — hält an der Vision einer Gesells
 
 - [[DenkerVita/Michel Foucault]] — Demirovićs Podcast behandelt Foucaults Gouvernementalität; er liest Foucault als kompatibel mit materialistischer Staatstheorie
 - [[DenkerVita/Isabell Lorey]] — Gemeinsamer Podcast-Auftritt; Lorey bringt queer-feministische Prekaritätsanalyse ein, Demirović die staatstheoretische Rahmung
+- [[DenkerVita/Antonio Gramsci|Antonio Gramsci]] — Seine Hegemonie ergänzt bei Demirović die Kritische Theorie; die Turiner Fabrikräte von 1919/20 stehen, so unsere Einordnung, seiner Demokratie in der Wirtschaft nahe.
 
 ---
 

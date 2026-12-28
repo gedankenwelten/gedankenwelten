@@ -107,6 +107,7 @@ Mattei bezeichnet sich als *antikapitalistisch* — nicht als kommunistisch oder
 - [[DenkerVita/Daron Acemoglu|Daron Acemoglu]] — sein Modell sieht Repression statt Umverteilung erst ab einem Kipppunkt; für Mattei gehört sie zum Kern des Kapitalismus
 - [[DenkerVita/William Forster Lloyd]] — Für Mattei beginnt der Kapitalismus mit der Einhegung der Allmende. Lloyd zählte die Einhegungen 1832 zu den Ursachen dafür, dass immer mehr Menschen nur noch vom Verkauf ihrer Arbeit lebten, und zog trotzdem das Privateigentum der offenen Weide vor.
 - [[DenkerVita/Russell Vought|Russell Vought]] — ein verwandter Einwand gegen ungewählte Fachleute, von rechts: Vought will unabhängige Behörden dem Präsidenten unterstellen, Mattei die Wirtschaftspolitik den Bürgern. Aufeinander beziehen sie sich in unseren Texten nicht
+- [[DenkerVita/Antonio Gramsci|Antonio Gramsci]] — Seine Zeitschrift *L’Ordine Nuovo* war die Stimme der Turiner Fabrikräte, auf die sich Mattei beruft.
 
 ---
 

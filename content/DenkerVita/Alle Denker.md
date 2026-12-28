@@ -462,6 +462,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Nicole Grajewski|Nicole Grajewski]]** — Politikwissenschaftlerin (Sciences Po, Carnegie), „Russia and Iran“ (2026); erforscht die Partnerschaft von Moskau und Teheran, Atomwaffen und Raketen
 
+**[[DenkerVita/Antonio Gramsci|Antonio Gramsci]]** — Italienischer Marxist (1891–1937), Mitgründer der KP Italiens; schrieb in faschistischer Haft die „Gefängnishefte“ über Hegemonie, Zustimmung und Zwang
+
 **[[DenkerVita/Guenter Grzega|Günter Grzega]]** — Eisenbahner, dann Banker (*1944), 2000–2006 Vorstandsvorsitzender der Sparda-Bank München; Botschafter der Gemeinwohl-Ökonomie, erklärt Geldschöpfung und Staatsschulden im Sinn der Modern Monetary Theory
 
 **[[DenkerVita/Peter Gorschlueter|Peter Gorschlüter]]** — Direktor des Museum Folkwang (*1974), trennte sich 2023 von einem Kurator wegen eines BDS-Aufrufs; gegen politische Kriterien in der Förderung

@@ -42,7 +42,7 @@ Ein 3,5-stündiger Dialog, der selten für YouTube-Verhältnisse eine echte Kont
 
 ### Warum rechte Intellektuelle massiv unterschätzt werden
 
-[▶ 25:56](https://www.youtube.com/watch?v=fIPc1Ody4iE&t=1556) — Jungs zentrale Warnung: Zu viele Linke und Liberale halten AfD-Akteure für dumm. Kubitschek, Krah, Höcke sind rechte Intellektuelle, die sich über Jahrzehnte mit linken Vordenkern wie Gramsci beschäftigt haben und deren Strategien für rechte Zwecke adaptieren.
+[▶ 25:56](https://www.youtube.com/watch?v=fIPc1Ody4iE&t=1556) — Jungs zentrale Warnung: Zu viele Linke und Liberale halten AfD-Akteure für dumm. Kubitschek, Krah, Höcke sind rechte Intellektuelle, die sich über Jahrzehnte mit linken Vordenkern wie [[DenkerVita/Antonio Gramsci|Gramsci]] beschäftigt haben und deren Strategien für rechte Zwecke adaptieren.
 
 > *„Da sind richtig schlaue Menschen. Das sind rechte Intellektuelle, die sich genau über Jahrzehnte Gedanken gemacht haben, wie sie diese Demokratie von innen zerstören können."*
 

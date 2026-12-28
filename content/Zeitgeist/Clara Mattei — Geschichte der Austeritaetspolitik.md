@@ -113,7 +113,7 @@ In Tulsa ergänzt Mattei die zweite Hälfte dieser Erfahrung [▶ 22:15](https:/
 
 ### Fabrikräte und Arbeiterselbstverwaltung
 
-[▶ 76:32](https://www.youtube.com/watch?v=TDFzziArmEs&t=4592) — In Italien ging die Bewegung besonders weit: Im Sommer 1920 besetzten Arbeiter über einen Monat lang alle Fabriken. Antonio Gramsci und die Turiner Rätebewegung (*L'Ordine Nuovo*) entwickelten ein radikal-demokratisches Modell: konzentrische Rätestrukturen mit ständig abwählbaren Vertretern — das Gegenteil der bürokratisierten Gewerkschaften.
+[▶ 76:32](https://www.youtube.com/watch?v=TDFzziArmEs&t=4592) — In Italien ging die Bewegung besonders weit: Im Sommer 1920 besetzten Arbeiter über einen Monat lang alle Fabriken. [[DenkerVita/Antonio Gramsci|Antonio Gramsci]] und die Turiner Rätebewegung (*L'Ordine Nuovo*) entwickelten ein radikal-demokratisches Modell: konzentrische Rätestrukturen mit ständig abwählbaren Vertretern — das Gegenteil der bürokratisierten Gewerkschaften.
 
 Die Fabrikräte waren demokratischer als Gewerkschaften: Jeder konnte teilnehmen, nicht nur Gewerkschaftsmitglieder. Vertreter waren jederzeit abberufbar. Das Modell inspirierte sich an den russischen Sowjets und wurde von Frauen und ungelernten Arbeitern getragen, die von den Gewerkschaften ausgeschlossen waren.
 
