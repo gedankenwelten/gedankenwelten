@@ -35,7 +35,7 @@ aliases:
 Quelle: [The Islamic Political Tradition: Can It Be Saved?](https://www.youtube.com/watch?v=_RmJIs6kNVM) (Berkley Center for Religion, Peace and World Affairs, Georgetown University, 9. März 2008, ~98 Min.)
 
 > [!info] Wer spricht?
-> **Abdolkarim Soroush** (*1945, Teheran*) — iranischer Religionsphilosoph, Reformdenker, Exil-Intellektueller. Erst Pharmazeut, dann Wissenschaftsphilosoph in London, dann Revolutionär: Khomeini selbst berief ihn in den Cultural Revolution Council — bis Soroush zum schärfsten inneren Kritiker der Islamischen Republik wurde. Lehrverbot, Angriffe durch Schlägertrupps, seit 2000 im Exil. Erasmus-Preis 2004, Time-100-Liste 2005. Zur Zeit dieses Gesprächs Scholar in Residence am Berkley Center.
+> **Abdolkarim Soroush** (*1945, Teheran*) — iranischer Religionsphilosoph und einer der bekanntesten Reformdenker des Islam. Er studierte Pharmazie in Teheran, Chemie und Wissenschaftsphilosophie in London. 1980 berief ihn Khomeini in den Stab der Kulturrevolution, der die Universitäten umbaute; über seine Rolle dort wird bis heute gestritten. In den Neunzigern wurde er zum Kritiker der Geistlichenherrschaft, wurde bei Vorträgen angegriffen und durfte ab 1995 nicht mehr lehren. Seit 2000 lehrte er vor allem im Westen. Erasmus-Preis 2004, geteilt mit zwei anderen, *Time*-Liste der 100 Einflussreichsten 2005. Zur Zeit dieses Gesprächs Scholar in Residence am Berkley Center.
 > → [[DenkerVita/Abdolkarim Soroush|DenkerVita]]
 >
 > **Paul L. Heck** (*USA*) — Professor für Islamwissenschaft am Theologie-Department der Georgetown University, PhD University of Chicago. Römisch-katholisch — und einer der profiliertesten westlichen Kenner islamischer politischer Theologie, des Skeptizismus im Islam und des religiösen Humanismus. Autor von *Common Ground: Islam, Christianity and Religious Pluralism* (2009).
@@ -229,3 +229,6 @@ Soroush schließt aus dem Bleiben der Frauen auf ihre Zustimmung; Jahre später 
 > - Wenn Häresie erst entsteht, wo Deutung sich mit Macht verbindet — was ist dann mit der Macht der Gelehrten-Gemeinschaft selbst, die in Soroushs „darwinischer" Auslese über Leben und Tod der Interpretationen entscheidet?
 > - Die Frau im Publikum fragte nach Platz für ihre vielfachen Identitäten und bekam zur Antwort, die Daheimgebliebenen seien „mehr oder weniger glücklich" — wo endet die legitime Verteidigung gewachsener Normen und beginnt die Rationalisierung von Ausreiselosigkeit?
 > - Hecks „Epistemologie der Freundschaft" verlangt acht Stunden Gespräch statt eines Interviews — was hieße das für unsere eigene Wissensarbeit: Wie viel von dem, was wir „Wissen über andere" nennen, ist Kontrollwissen ohne Beziehung?
+
+> [!note] Korrekturnotiz, 28.12.2026
+> Der Kasten zu Abdolkarim Soroush ist an die neu geschriebene Vita angeglichen. Hier fehlte, dass über seine Rolle in der Kulturrevolution gestritten wird, und dass er der „schärfste“ innere Kritiker der Islamischen Republik gewesen sei, konnten wir nicht belegen.
