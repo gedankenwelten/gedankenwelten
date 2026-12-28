@@ -64,11 +64,11 @@ Die Gedankenwelten (luc)
 >
 > Keine Sprache steht über den anderen. Was allen gemeinsam ist, muss zwischen ihnen entstehen, sagt der Philosoph Souleymane Bachir Diagne, und nennt diese Arbeit Übersetzung.
 
-> **28.12.** — [[Denker/Walther Ziegler — Heidegger in 60 Minuten|Walther Ziegler — Heidegger in 60 Minuten]]
+> **28.12.** — [[Denker/Abdolkarim Soroush — Reformation des Glaubens von innen|Abdolkarim Soroush — Reformation des Glaubens von innen]]
 >
-> Wir sind uns immer schon voraus, und am Ende der Voraussicht steht der Tod. Walther Ziegler erklärt Heidegger: die Stimmung, das Man, die Angst und den rechnenden Blick der Technik.
+> Der Glaube mag vom Himmel fallen wie Regen, getrunken wird er auf der Erde. Abdolkarim Soroush erklärt, warum es keine letzte Deutung des Korans gibt und Muslime demokratisch leben können.
 
-> → *41 weitere in* [[Denker]]
+> → *42 weitere in* [[Denker]]
 
 ### Panorama
 

@@ -273,7 +273,7 @@ Mbembe und Rivera Cusicanqui teilen die Diagnose, dass Kolonialität alle erfass
 
 ### → [[Denker/Abdolkarim Soroush — Reformation des Glaubens von innen|Abdolkarim Soroush — Reformation des Glaubens von innen]]
 
-Dieselbe Grundbewegung in verschiedenen Welten: Reform nicht als Import von außen, sondern als Arbeit am Eigenen von innen. Soroush dekolonisiert den Glauben durch seine eigene Tradition, Rivera Cusicanqui die Subjektivität durch die Aymara-Episteme — beide gegen die doppelte Front aus Orthodoxie und westlicher Bevormundung.
+Zwei, die am Eigenen arbeiten, statt etwas von außen zu übernehmen, so unsere Einordnung: Soroush deutet den Islam aus dem Glauben heraus neu, Rivera Cusicanqui denkt aus der Welt der Aymara.
 
 ### → [[Ambedkar - Kaste als Ontologie]]
 

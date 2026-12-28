@@ -60,7 +60,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Adam Johnson|Adam Johnson]]** — US-Medienkritiker & Journalist, Co-Host des Podcasts *Citations Needed*, FAIR-Analyst; Kritik der journalistischen Norm in der Tradition von *Manufacturing Consent*; *How to Sell a Genocide* (2026) über die mediale Komplizenschaft im Gaza-Krieg
 
-**[[DenkerVita/Abdolkarim Soroush|Abdolkarim Soroush]]** — Iranischer Religionsphilosoph, pro-Demokratie-Aktivist; Qabz va Bast (Kontraktion/Expansion religiösen Wissens), religiöser Pluralismus, Kritik am velayat-e faqih, Reformislam; Erasmus-Preis 2004, Time 100 2005
+**[[DenkerVita/Abdolkarim Soroush|Abdolkarim Soroush]]** — Iranischer Religionsphilosoph: Religion ist das eine, unser Wissen über sie das andere (*Qabz va Bast*); Kritik an der Herrschaft der Rechtsgelehrten, Streit um seine Rolle in der Kulturrevolution; Erasmus-Preis 2004
 
 **[[DenkerVita/Ardalan Ibrahim|Ardalan Ibrahim]]** — Philosoph, früher Coach und Organisationsberater (München), Gründer und Bundesvorsitzender der Partei „Losdemokratie" (2025); hält die repräsentative Demokratie für eine verschleierte Aristokratie und will geloste Bürgerversammlungen verbindlich ins Grundgesetz bringen, danach soll sich die Partei auflösen; auf YouTube als „Nut Los"
 
