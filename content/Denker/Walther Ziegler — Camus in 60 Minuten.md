@@ -200,7 +200,7 @@ Die engste und spannungsreichste Verbindung. Sartre und Camus teilen die Ausgang
 
 ### → [[Walther Ziegler — Heidegger in 60 Minuten]]
 
-Heideggers „Sein-zum-Tode" und Camus' Absurdität angesichts des Todes beschreiben dasselbe Phänomen — aber in völlig verschiedener Sprache. Heidegger philosophiert in der Sprache der Ontologie (Dasein, Geworfenheit, Eigentlichkeit); Camus in der Sprache des Erlebens (der 30-Jährige vor dem Spiegel, die blutige Zugfahrkarte). Heideggers Angst führt zur Eigentlichkeit — Camus' Absurdes führt zur Revolte. Beide fordern ein *bewusstes* Leben, aber auf ganz verschiedenen Wegen.
+Heideggers „Sein-zum-Tode" und Camus' Absurdität angesichts des Todes gehen beide davon aus, dass wir sterben und es wissen. Der Vergleich ist unserer. Heidegger philosophiert in der Sprache der Ontologie (Dasein, Geworfenheit, Eigentlichkeit); Camus in der Sprache des Erlebens (der 30-Jährige vor dem Spiegel, die blutige Zugfahrkarte). Heideggers Angst führt zur Eigentlichkeit — Camus' Absurdes führt zur Revolte. Beide fordern ein *bewusstes* Leben, aber auf ganz verschiedenen Wegen.
 
 ### → [[Walther Ziegler — Schopenhauer in 60 Minuten]]
 

@@ -200,7 +200,7 @@ Und über die zerstörerische Dynamik:
 
 - [[Walther Ziegler — Sartre in 60 Minuten]] — Sartres *Für-andere-Sein* und der *Seinszuspruch im Blick des Anderen* sind das existenzialistische Pendant zu Kafkas Seil-Metapher. Sartre fragt: Wie befreit man sich vom Urteil der Anderen? Kafka fragt: Was passiert, wenn es ausbleibt?
 - [[Walther Ziegler — Schopenhauer in 60 Minuten]] — Schopenhauer sieht den Menschen als getrieben vom blinden *Willen zum Leben*; Kafka zeigt, dass dieses Leben ohne Seinszuspruch nicht funktioniert — der Wille allein reicht nicht
-- [[Walther Ziegler — Heidegger in 60 Minuten]] — Heideggers *Sein-zum-Tode* und das *Man* als uneigentliches Dasein resonieren mit Kafkas Josef K., der im anonymen System verschwindet. Beide beschreiben die Entfremdung des modernen Menschen — Heidegger ontologisch, Kafka literarisch
+- [[Walther Ziegler — Heidegger in 60 Minuten]] — Auch Heideggers „Man“ ist eine Macht, für die niemand einsteht. Josef K. steht einem Gericht gegenüber, das „Man“ sind wir selbst. Den Vergleich ziehen wir.
 - [[Walther Ziegler — Adorno in 60 Minuten]] — Adornos Kulturindustrie als System, das den Einzelnen zum Konsumenten degradiert, spiegelt Kafkas Prozess-Welt: Beide zeigen Systeme, gegen die der Einzelne nicht ankommt
 - [[Walther Ziegler — Foucault in 60 Minuten]] — Foucaults Panoptikum als Gesellschaftsmodell der Überwachung und Disziplinierung ist die soziologische Analyse dessen, was Kafka im *Prozess* literarisch vorwegnimmt
 - [[Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft]] — Heitmeyer sieht mit Helmut Thome, dass soziale Normen ihre Bindungskraft verlieren, je mehr der Markt in alle Lebensbereiche ragt. Kafkas Seile sind das ältere Bild dafür, so unsere Lesart

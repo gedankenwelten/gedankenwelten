@@ -64,11 +64,11 @@ Die Gedankenwelten (luc)
 >
 > Keine Sprache steht über den anderen. Was allen gemeinsam ist, muss zwischen ihnen entstehen, sagt der Philosoph Souleymane Bachir Diagne, und nennt diese Arbeit Übersetzung.
 
-> **28.12.** — [[Denker/Carlo Cipolla — Die fünf Gesetze der Dummheit|Carlo Cipolla — Die fünf Gesetze der Dummheit]]
+> **28.12.** — [[Denker/Walther Ziegler — Heidegger in 60 Minuten|Walther Ziegler — Heidegger in 60 Minuten]]
 >
-> Ein Wirtschaftshistoriker schreibt als Scherz die Gesetze der Dummheit auf: Wer anderen schadet, ohne selbst etwas davon zu haben, ist gefährlicher als jeder Bandit.
+> Wir sind uns immer schon voraus, und am Ende der Voraussicht steht der Tod. Walther Ziegler erklärt Heidegger: die Stimmung, das Man, die Angst und den rechnenden Blick der Technik.
 
-> → *40 weitere in* [[Denker]]
+> → *41 weitere in* [[Denker]]
 
 ### Panorama
 

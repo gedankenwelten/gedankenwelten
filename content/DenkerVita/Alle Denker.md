@@ -742,7 +742,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Konstantin Flemig|Konstantin Flemig]]** — Kriegsreporter, Dokumentarfilmer, Buchautor; Faktenjournalismus über Ukraine-Krieg, Zeitenwende-Industrialisierung, vergessene Kriege
 
-**[[DenkerVita/Marina Kormbaki|Marina Kormbaki]]** — Journalistin, stellvertretende Leiterin des SPIEGEL-Hauptstadtbüros (zuvor HAZ, RND, The Pioneer); berichtet über Kanzler, Außen- und Verteidigungspolitik; These: An den blauen Balken darf man sich nicht gewöhnen — und Aufrüstung gegen ein aggressives Russland ist nötig, ihr Preis beim Sozialstaat aber offen zu verhandeln
+**[[DenkerVita/Marina Kormbaki|Marina Kormbaki]]** — Journalistin, leitet ab Januar 2027 gemeinsam mit Roland Nelles das SPIEGEL-Hauptstadtbüro (zuvor HAZ, RND, The Pioneer); berichtet über Kanzler, Außen- und Verteidigungspolitik; These: An den blauen Balken will sie sich nicht gewöhnen — und Aufrüstung gegen ein aggressives Russland ist nötig, ihr Preis beim Sozialstaat aber offen zu verhandeln
 
 **[[DenkerVita/Konstantin Kuhle|Konstantin Kuhle]]** — Rechtsanwalt, FDP-Politiker, MdB 2017–2025 (stellv. Fraktionsvorsitz, Innen-/Rechtspolitik); sozialliberaler Bürgerrechtsliberalismus, wehrhafte Demokratie, parlamentarische Geheimdienstkontrolle, Pro-Europäer; re:publica 26 zu KI und Kriegs-Hemmschwelle
 
