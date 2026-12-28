@@ -4002,6 +4002,8 @@ tags:
 | | |
 |---|---|
 | **Vortrag / Video** | [Verbal Thinking and Neo-Enlightenment (Berggruen, 2025)](https://www.youtube.com/watch?v=8_gea_85sK0) |
+| **Aufsatz zum Vortrag** | [Zhao Tingyang: 想象一种新启蒙 (2025, chinesisch)](https://www.aisixiang.com/data/159409.html) |
+| **Zusammenfassung** | [Berggruen-Institut, 11.04.2025 (chinesisch)](https://news.qq.com/rain/a/20250411A083RN00) |
 | **Notiz** | [[Denker/Zhao Tingyang — Verbales Denken und Neo-Aufklaerung]] |
 | **DenkerVita** | [[DenkerVita/Zhao Tingyang]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Zhao_VerbalThinking_Transkript.txt` |

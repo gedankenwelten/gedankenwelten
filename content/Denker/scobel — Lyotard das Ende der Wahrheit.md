@@ -287,4 +287,4 @@ Derselbe Streit von der anderen Seite. Habermas hielt Lyotards Abschied von den 
 ---
 
 ### → [[Denker/Zhao Tingyang — Verbales Denken und Neo-Aufklaerung|Zhao Tingyang — Verbales Denken und Neo-Aufklärung]]
-Zhaos „Neue Enzyklopädie" und sein Verb-Denken-Programm sind der optimistische Gegenentwurf zu Lyotards Diagnose. Wo Lyotard auf der radikalen Inkommensurabilität der Sprachspiele besteht, sucht Zhao nach „focal points" — epistemologisch robusten Punkten, die alle Wissensbestände überleben. Lyotard würde einwenden: Schon die Infrastruktur dieser Suche ist ungleich verteilt. Die Verb-Logik ist Zhaos Antwort auf die postmoderne Paralyse — aber auch sie ist eine Art Meta-Sprache.
+Lyotard sagt, eine Sprache über allen Sprachen gebe es nicht mehr. Zhao stimmt ihm auf Umwegen zu: Für die Umgangssprache gibt es keine höhere, sie erklärt am Ende alle anderen. Statt aufzugeben, teilt er sie in sich und lässt die Verben über die Nomen Auskunft geben. Ob das schon wieder eine Metasprache im Kleinen ist, würde Lyotard wohl fragen. Die Verbindung ist unsere.

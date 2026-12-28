@@ -1,8 +1,10 @@
 ---
 title: Zhao Tingyang — DenkerVita
-description: "Eine Weltordnung ohne Außen: Zhao Tingyangs Tianxia-System will Feindschaft in Gastfreundschaft verwandeln — Kritiker hören darin einen verdeckten Sinozentrismus."
+description: "Feindschaft in Gastfreundschaft verwandeln, das ist für ihn Politik: Zhao Tingyang denkt die Welt ohne Außen. Seine Kritiker fragen, wer in der Mitte sitzt."
 date: 2026-05-16
-aktualisiert: 2026-05-16
+aktualisiert: 2026-12-28
+modernisiert: 2026-12-28
+raetsel: "Die Großmutter schickte den Feldherrn nach Tibet. Er glaubte ihr, bis er lesen konnte."
 tags: [denker-vita, philosophie, geopolitik, politische-ordnung, weltordnung, china, erkenntnistheorie, demokratie]
 ---
 
@@ -18,204 +20,112 @@ tags: [denker-vita, philosophie, geopolitik, politische-ordnung, weltordnung, ch
 
 </details>
 
+## Biographischer Snapshot
+
+> [!info] Wer spricht?
+> **Zhao Tingyang** (赵汀阳, *1961 in Shantou*) ist Philosoph am Institut für Philosophie der Chinesischen Akademie der Sozialwissenschaften (CASS) in Peking und eines ihrer gewählten Mitglieder. Bekannt wurde er mit dem *Tianxia-System*, dem Entwurf einer Weltordnung ohne Außen. Er selbst hält seine Philosophie der Verben für den stärkeren Gedanken.
+>
+> Wichtigste Werke: *Das Tianxia-System* (2005, chinesisch), *Alles unter dem Himmel* (2016, deutsch 2020), *Auf der Suche nach einer Metaphysik der Verben* (2023, chinesisch)
+> Kernbegriffe: Tianxia, Koexistenz, relationale Rationalität, smarte Demokratie, Verb-Denken
+
+---
+
 ## Biografie
 
-**Geburt:** 1961 in Shantou, Guangdong, China
-**Originalname:** 赵汀阳
-**Disziplinen:** Politische Philosophie, Ontologie, Erkenntnistheorie, Weltordnungstheorie
-**Hauptposition:** Research Professor, Institut für Philosophie, Chinesische Akademie der Sozialwissenschaften (CASS), Peking
-**Akademiemitglied:** Akademie der Chinesischen Akademie der Sozialwissenschaften (Xuebu Weiyuan)
+*Über Kindheit und Studium wissen wir fast nur, was er selbst erzählt hat, vor allem 2005 in der Zeitung* Xin Jingbao *([Text, chinesisch](https://www.aisixiang.com/data/80027.html)). Unabhängig bestätigt haben wir das nicht.*
 
-### Werdegang
+„Ich habe keine Geschichte“, sagte er dem Reporter, er sei ein Roboter, der gern Denkaufgaben löst. Dann erzählte er doch. Geboren wurde er 1961 in Shantou, einer Hafenstadt in Südchina. Der Vater war Dichter und wurde 1957 als „Rechtsabweichler“ eingestuft, die Mutter leitete eine Grundschule. Er wuchs bei der Großmutter auf, die ihm die alten Geschichten umdichtete: Der Feldherr Cao Cao floh bei ihr bis nach Tibet und zog sich dort ein tibetisches Gewand an, damit ihn keiner erkennt. Dass das nicht stimmte, merkte er erst, als er das Buch selbst las ([Xin Jingbao, 2005](https://www.aisixiang.com/data/80027.html)).
 
-- **1982:** BA Philosophie, Renmin-Universität Peking
-- **1982–Mitte 1980er:** Wissenschaftlicher Mitarbeiter an Ausbildungsinstitut der Chinesischen Akademie der Wissenschaften (CAS)
-- **Mitte 1980er:** MA Philosophie unter Li Zehou am Institut für Philosophie der CASS (1988)
-- **1988–gegenwärtig:** Wissenschaftlicher Mitarbeiter und später Research Professor am Institut für Philosophie der CASS
-- **1990er–2000er:** Intensive Publikationen zu westlicher Ontologie, Erkenntnistheorie, später chinesischer Geistesgeschichte
-- **2005:** Veröffentlichung von *Das Tianxia-System* — intellektueller Durchbruch als politischer Philosoph
-- **2013:** Pusey Distinguished Fellow, Harvard–Yenching Institute und Gastprofessor, Harvard University
-- **2018–2019:** Senior Fellow, Berggruen China Center (Peking-Universität)
-- **2019–gegenwärtig:** Englischsprachige Publikationen, internationales Vortragsprogramm (Berggruen Institute, internationale Universitäten)
+Die Kulturrevolution erlebte er als Kind und als Zuschauer. In ihren letzten Jahren war die alte Ordnung zerstört und noch keine neue da. Für Jugendliche sei das eine Freiheit gewesen, die sich heute niemand mehr vorstellen könne, man habe die Schule schwänzen und Scheiben einwerfen dürfen. Sie habe jeden Glauben zerstört. Für die Ordnung sei das schlecht gewesen, fürs Denken vielleicht gut, denn das müsse sich zuerst trauen, *nicht* zu glauben ([Xin Jingbao, 2005](https://www.aisixiang.com/data/80027.html)).
 
-### Intellektuelle Entwicklung
+1978, im zweiten Jahr der wieder eingeführten Aufnahmeprüfungen, bewarb er sich für Geschichte, das einzige Fach, dessen Namen er kannte. Wegen seiner guten Mathematiknoten steckte man ihn an der Pekinger Volksuniversität (Renmin) in die Philosophie. 1982 schloss er ab, 1988 machte er den Master am Institut für Philosophie der CASS, und dort ist er geblieben ([Zhonghua Dushu Bao, 2010](https://epaper.gmw.cn/zhdsb/html/2010-11/17/nw.D110000zhdsb_20101117_2-09.htm)). Sein Lehrer war Li Zehou, einer der bekanntesten chinesischen Philosophen jener Zeit. In der Aufnahmeprüfung zog Li für jedes Zeichen über fünfhundert einen Punkt ab. Einig waren sich die beiden selten, gern gesprochen haben sie trotzdem miteinander ([Xin Jingbao, 2005](https://www.aisixiang.com/data/80027.html)).
 
-Zhao durchlief einen Paradigmenwechsel von primär **westlich orientierter Philosophie** (1980er) hin zu einer **Rekonstruktion chinesischer Geistestradition** (1990er–gegenwärtig). Diesen Weg teilte er mit einer ganzen Intellektuellen-Generation, die nach 1989 die Frage stellte, wie China eine eigenständige Modernität entwickeln könnte. Im Unterschied zu reinen Rezipierenden westlicher Theorien machte sich Zhao zur Aufgabe, chinesische Begriffe und historische Erfahrungen als gleichberechtigte Stimmen in die globale Theoriearena einzubringen.
+Neben der Philosophie zeichnet er. Mitte der neunziger Jahre zeichnete er nebenbei zwei Karikaturen für eine Philosophiezeitschrift, danach hatte er eigene Kolumnen mit einem kleinen, runden, kahlen Mann ([Zhonghua Dushu Bao, 2010](https://epaper.gmw.cn/zhdsb/html/2010-11/17/nw.D110000zhdsb_20101117_2-09.htm)).
+
+Im Frühjahr 2013 lehrte er als Gast in Harvard ([Harvard-Yenching Institute](https://harvard-yenching.org/scholars/zhao-tingyang)), 2018 und 2019 war er Fellow des Berggruen-Instituts ([Berggruen Institute](https://berggruen.org/news/zhao-tingyang-verbal-thinking-and-neo-enlightenment)). In China trägt er heute einige der höchsten Titel seines Fachs ([CASS](http://philosophy.cass.cn/yjxr/xbwy/202005/t20200505_5122704.html)). 2024 überreichte ihm Ministerpräsident Li Qiang die Urkunde als Mitglied des Zentralen Forschungsinstituts für Kultur und Geschichte, eines Ehrenamts beim Staatsrat ([chinesische Regierung](https://www.gov.cn/yaowen/liebiao/202406/content_6959480.htm)).
+
+---
 
 ## Bücher & Publikationen
 
-| Titel (Chinesisch / Englisch) | Jahr | Beschreibung |
+| Titel | Jahr | Beschreibung |
 |---|---|---|
-| *Ästhetik und zukünftige Ästhetik* | 1990 | Frühere Monografie zu Grundproblemen der Ästhetik nach westlichen Traditionen |
-| *Die Krise der Philosophie* | 1992 | Theoretische Philosophie; Reflexion über Grenzen begriffsontologischen Denkens |
-| *On Possible Life* | 1994 | Ontologische und logische Fragen des Möglichen und des Ganzen |
-| *One or All Problem* | 1998 | Erste Überlegungen zu prozessualem, verbzentriertem Denken |
-| *Eine Welt ohne Weltanschauung* | 2003 | Essay-Sammlung; Skepsis gegenüber geschlossenen Ideologien, Interesse an offenen Perspektiven |
-| [*Das Tianxia-System* (天下体系)](https://www.genialokal.de/suche/?q=zhao+tingyang+tianxia) | 2005 | Monumentales Werk: Erste systematische Darstellung eines auf Tianxia gegründeten Weltordnungskonzepts. Intellektueller Bestseller in China. |
-| *Investigations of the Bad World: Political Philosophy as First Philosophy* (chinesisch: 坏世界研究) | 2009 | Politische Philosophie als „erste Philosophie" angesichts einer strukturell „schlechten" Weltsituation |
-| *First Philosophy: From Cogito to Facio* | 2012 | Systematische Entfaltung einer Ontologie der Koexistenz, Kritik des cartesianischen *cogito ergo sum* |
-| [*Redefining a Philosophy for World Governance*](https://www.genialokal.de/suche/?q=zhao+tingyang+world+governance) | 2019 | Englischsprachige Monografie: Präzisierung ontologischer und institutioneller Dimensionen des Tianxia-Systems |
-| [*All Under Heaven: The Tianxia System for a Possible World Order*](https://www.genialokal.de/suche/?q=zhao+tingyang+all+under+heaven) (UC Press) | 2021 | Englische Fassung von *Das Tianxia-System*; konsolidiert Zhaos Position und macht sie einem internationalen Publikum zugänglich |
-| *The Whirlpool That Produced China: Stag Hunting on the Central Plain* | 2024 | Neuere Arbeit: Tianxia als geschichtlicher „Strudel", China als Wirbelbewegung |
+| *Über mögliches Leben* (论可能生活) | 1994 | Sanlian, chinesisch. Eine Ethik von Glück und Gerechtigkeit. |
+| *Ein Problem oder alle Probleme* (一个或所有问题) | 1998 | Jiangxi Jiaoyu, chinesisch, überarbeitet 2023. Hier beginnt nach seiner Auskunft die Philosophie der Verben. |
+| *Das Tianxia-System* (天下体系) | 2005 | Jiangsu Jiaoyu, chinesisch. Der erste Entwurf einer Weltordnung ohne Außen, nach seiner Auskunft hervorgegangen aus zwei englischen Aufsätzen von 2000 (Vorwort zu *Alles unter dem Himmel*, S. 11 f.). |
+| *Untersuchungen über die schlechte Welt* (坏世界研究) | 2009 | Renmin-Universität, chinesisch. Politische Philosophie als Erste Philosophie. |
+| *Der Angelpunkt der Ersten Philosophie* (第一哲学的支点) | 2013 | Sanlian, chinesisch. Vom „Ich denke“ zum „Ich mache“. |
+| [*Redefining A Philosophy for World Governance*](https://doi.org/10.1007/978-981-13-5971-2) | 2019 | Springer, englisch. |
+| [*Alles unter dem Himmel. Vergangenheit und Zukunft der Weltordnung*](https://www.genialokal.de/Suche/?q=zhao+tingyang+alles+unter+dem+himmel) | 2020 | Suhrkamp (stw 2282), übersetzt von Michael Kahn-Ackermann. Das chinesische Original (天下的当代性) erschien 2016. |
+| [*All under Heaven. The Tianxia System for a Possible World Order*](https://www.genialokal.de/Suche/?q=zhao+tingyang+all+under+heaven) | 2021 | University of California Press, übersetzt von Joseph E. Harroff. Dasselbe Buch von 2016 auf Englisch. |
+| *Auf der Suche nach einer Metaphysik der Verben* (寻找动词的形而上学) | 2023 | Sanlian, chinesisch. Aufsätze zum Verb-Denken. |
+| [*The Whirlpool That Produced China. Stag Hunting on the Central Plain*](https://www.genialokal.de/Suche/?q=zhao+tingyang+whirlpool+china) | 2024 | SUNY Press. China als Strudel, in den alle hineingezogen wurden, die um seine Mitte kämpften. |
 
-**Wichtige Essays:**
+Eine Auswahl. Eigene Titelübersetzungen, wo es keine deutsche Ausgabe gibt. Jahre nach den Verzeichnissen der [CASS](http://philosophy.cass.cn/yjxr/xbwy/202005/t20200505_5122704.html) und der Verlage.
 
-| Titel | Jahr | Journal/Sammlung |
-|---|---|---|
-| *Rethinking Empire from a Chinese Concept 'All-under-Heaven' (tian-xia)* | 2006 | — |
-| *A Political World Philosophy in terms of All-under-heaven (Tian-xia)* | 2009 | *Diogenes* |
-| *Tianxia: All Under Heaven* | 2020er | *Noema* |
-| *Verb Thinking and Neo-Enlightenment* | 2025 | Berggruen Institute (Lecture) |
+**Aufsätze zum Weiterlesen**
 
-*(Buchlinks über [https://www.genialokal.de/suche/?q=zhao+tingyang](https://www.genialokal.de/) — deutschsprachige Verfügbarkeit begrenzt; Originalausgaben in Chinesisch und Englisch.)*
+- [The Ontology of Coexistence: From Cogito to Facio](https://doi.org/10.1177/0392192112438512) (*Diogenes*, englisch)
+- [The Ontology of Verbs and the Horizon of Creators](https://doi.org/10.1080/02529203.2022.2166289) (*Social Sciences in China* 2022, englisch)
+- [Tianxia System and Smart Democracy](https://globaldialogue.isa-sociology.org/articles/tianxia-system-and-smart-democracy-an-interview-with-zhao-tingyang) (*Global Dialogue*, Gespräch mit Sari Hanafi, August 2023, englisch)
+- [Erwiderung auf die Kritiken](https://doi.org/10.22613/zfpp/7.1.19) (*Zeitschrift für Praktische Philosophie* 2020, deutsch)
 
 ## Empfehlenswerte Videos & Vorträge
 
-- [Verbal Thinking and Neo-Enlightenment](https://www.youtube.com/watch?v=8_gea_85sK0) (2025, Berggruen Institute) — Neueste Vorlesung: Zhaos Überlegungen zur Überwindung der Grenzen nominalen Denkens, Verbdenken als Werkzeug für komplexe gegenwärtige Phänomene, Verbindung zu Smart Democracy
-- [The Maze of Tianxia](https://www.youtube.com/watch?v=FBljLrMk5Bg) (2022, GIP Lectures) — Systematische Einführung in Zhaos Weltordnungskonzept, Tianxia als Alternative zum westfälischen Staatensystem
-- [The Meanings of Democracy](https://www.youtube.com/watch?v=_zUnIiMv8rY) (2021, Villa Aurora) — Dialog über moderne Demokratie und ihre Krise, Überleitung zu Smart Democracy und wissensbasierten Verfahren
-- [Ten Scenes of Chinese and Western Thought](https://www.youtube.com/watch?v=CK7u0fb7vss) (2019, Berggruen Institute) — Vergleich östlicher und westlicher Philosophietraditionen, historische Genealogie des Tianxia-Begriffs
+- [Verbal Thinking and Neo-Enlightenment](https://www.youtube.com/watch?v=8_gea_85sK0) (Berggruen Institute, Vortrag vom 26.03.2025, chinesisch)
+- [GIP Lectures: Tingyang Zhao](https://www.youtube.com/watch?v=FBljLrMk5Bg) (Gesellschaft für Interkulturelle Philosophie, 2022, englisch) — das Tianxia aus der Ontologie begründet
+- [The Meanings of Democracy](https://www.youtube.com/watch?v=_zUnIiMv8rY) (Villa Aurora & Thomas Mann House, 2021, englisch) — mit Melissa Williams und Rainer Forst
+- [Ten Scenes of Chinese and Western Thought Excitation](https://www.youtube.com/watch?v=CK7u0fb7vss) (Berggruen Institute, 2019) — Gespräch mit dem Anthropologen Alain Le Pichon
+
+---
 
 ## Kernthesen
 
-### 1. Ontologie der Koexistenz — Vom *Cogito* zum *Facio*
+### Eine Welt ohne Außen
 
-**Kritik am cartesianischen *cogito ergo sum*:** Das klassische Modell des isolierten, selbstbegründenden Subjekts ist metaphysisch fragwürdig und politisch gefährlich, weil es monologische, „diktatorische" Perspektiven begünstigt.
+*Tianxia* heißt „alles unter dem Himmel“. Vor rund dreitausend Jahren, erzählt Zhao, stand das kleine Volk der Zhou vor einer Aufgabe, die es mit Gewalt nicht lösen konnte: viele größere Völker zu regieren. Der Herzog von Zhou habe darum ein Netz erfunden, dem alle beitraten, weil es allen nützte. Einige Jahrhunderte später brach es zusammen ([▶ 41:53](https://www.youtube.com/watch?v=FBljLrMk5Bg&t=2513)). Für die heutige Welt leitet er daraus drei Grundsätze ab. Alle Völker gehören zu einem System, es gibt niemanden mehr, auf den man die Kosten abwälzen könnte. Feindseligkeit zu verringern geht vor, den eigenen Vorteil zu vergrößern, das nennt er relationale Rationalität. Und als Verbesserung gilt nur, was alle besserstellt ([Global Dialogue, 2023](https://globaldialogue.isa-sociology.org/articles/tianxia-system-and-smart-democracy-an-interview-with-zhao-tingyang)).
 
-**Alternative:** *Facio* (lateinisch „ich handle/mache") verweist auf ein Tun, das immer schon kooperativ verfasst ist. Sein ist nicht primär Bewusstsein eines einsamen Subjekts, sondern **Mitsein in gemeinsamen Weltbezügen**. Koexistenz ist die Bedingung der Möglichkeit individuellen Daseins, nicht sein Produkt.
+Politik ist für ihn „die Kunst, Feindschaft in Gastfreundschaft zu verwandeln“. Wer sie als Kampf gegen einen Feind versteht wie Carl Schmitt, verwechsle sie mit Krieg, und der beweise nur, dass die Politik versagt hat ([Global Dialogue, 2023](https://globaldialogue.isa-sociology.org/articles/tianxia-system-and-smart-democracy-an-interview-with-zhao-tingyang)). Eine Utopie will er das nicht nennen. Er verspreche nur eine erreichbare *Contopie*, eine gemeinsame, unvollkommene Welt ([Zhao 2020](https://doi.org/10.22613/zfpp/7.1.19), S. 383).
 
-**Konsequenz:** Das Politische kann nicht als Interessenausgleich autonomer Subjekte verstanden werden, sondern als Gestaltung von **Koexistenzverhältnissen**. Die Welt wird zur primären Kategorie des Politischen.
+### Ich mache, also bin ich
 
-### 2. Die „Nicht-Welt" — Weltbildung als fehlendes Problem
+Descartes beginnt mit einem, der allein in seinem Zimmer denkt. Zhao setzt einen dagegen, der etwas macht: *facio ergo sum*. Wer handelt, stößt sofort auf andere, und darum gehe die Koexistenz der Existenz voraus ([Zhao, *The Ontology of Coexistence*](https://doi.org/10.1177/0392192112438512)). Nichts bestehe außerhalb von Beziehungen, das unabhängige Einzelwesen sei nirgends anzutreffen ([▶ 27:09](https://www.youtube.com/watch?v=FBljLrMk5Bg&t=1629)). Später verschärft er den Satz zu *creo ergo sum*: Der Mensch hat die Welt nicht gemacht, aber die Geschichte, und die Verantwortung dafür gleich mit ([Zhao 2025](https://www.aisixiang.com/data/159409.html)).
 
-Die gegenwärtige Erde ist geografisch, ökonomisch und kommunikativ hochgradig vernetzt, aber politisch und psychologisch **fragmentiert**. Es fehlt:
+### In Verben denken
 
-- Eine **Institution**, die die Welt als solche repräsentiert (nicht als Summe nationaler Interessen)
-- Ein **gemeinsames Bewusstsein**, in dem sich Menschen als Bürger einer Welt verstehen
-- Eine **politische Ordnung**, die die Welt als irreduzibles Subjekt mit eigenen Belangen behandelt
+Unsere Sprache ordnet die Welt nach Dingen, und deshalb entgeht ihr, was entsteht, sich wandelt und zusammenwirkt. Zhao will das Nomen nicht abschaffen. Das Verb soll ihm gegenübertreten und fragen, wie etwas zu dem wurde, was es ist. Ausgeführt in der Note [[Denker/Zhao Tingyang — Verbales Denken und Neo-Aufklaerung|Verbales Denken und Neo-Aufklärung]].
 
-**Diagnose:** Staaten sehen sich als voneinander getrennte Einheiten; Individuen definieren Identität primär national/religiös/kulturell. Das Ergebnis: eine „Nicht-Welt" — eine Ansammlung rivalisierender Akteure statt einer koexistierenden Gesamtheit.
+### Eine Demokratie mit eigenem Verstand
 
-### 3. Das Tianxia-System als politische Weltordnung
+Die Demokratie habe keinen eigenen Kopf, sagt Zhao, und könne sich darum gegen Mächte nicht wehren, die einen haben. Politische Macht, Geld und Medien verkauften den Leuten Illusionen, und heraus komme eine „Publicracy“, die der Demokratie zum Verwechseln ähnlich sieht. Sein Gegenvorschlag hat zwei Teile. Jeder bekommt zwei Stimmen, eine dafür und eine dagegen, und es gewinnt, wer nach Abzug der Ablehnung vorn liegt. Danach prüfen Fachleute, was von dem Gewünschten machbar ist. Was die Leute zu wollen haben, dürfen die Fachleute nicht bestimmen. Wer diese Fachleute auswählt? Eine perfekte Lösung gebe es da wohl nicht, antwortete er dem Soziologen Sari Hanafi; er setzt auf ihren Ruf ([Global Dialogue, 2023](https://globaldialogue.isa-sociology.org/articles/tianxia-system-and-smart-democracy-an-interview-with-zhao-tingyang)).
 
-**Historischer Ausgangspunkt:** Zhou-Dynastie (ca. 1046–256 v. Chr.) — das kleine Zhou-Königreich stabilisierte seine Herrschaft nicht durch militärische Dominanz, sondern durch ein „Enfeoffment"-System, in dem Vasallenstaaten lokale Autonomie erhielten, aber in ein Netz ritueller, genealogischer und moralischer Beziehungen zum Zentrum eingebunden waren. Legitimität speiste sich aus moralischer Vorbildlichkeit, nicht nackter Macht (Mandat des Himmels, *tianming*).
+### Die Maschine, die Nein sagt
 
-**Zhaos Rekonstruktion:** Tianxia ist nicht die konkrete Außenpolitik des chinesischen Kaiserreichs (Tribut, Vier Barbaren), sondern ein **Leitbild einer Ordnungsform**, die auf Inklusion, Ritual, relationale Autorität statt Zwang beruht — und daher über Jahrtausende relative Stabilität gewährte.
+2018 warnte er, eine Superintelligenz mit eigenem Bewusstsein wäre die „Selbstverneinung und Selbstauslöschung“ des Menschen. Ein Gebot genüge deshalb: keine KI zu entwickeln, die zum Menschen Nein sagen kann ([Zhao 2018](https://www.sohu.com/a/236225859_367144)). Er begründete das mit dem Menschen: Dessen erstes Nein habe alles auf den Kopf gestellt. Fünf Jahre später hoffte er, eine Super-KI könne dem menschlichen Geist als Zusatz dienen und aus beiden könne etwas Gemeinsames werden, klüger und weniger ideologisch ([Global Dialogue, 2023](https://globaldialogue.isa-sociology.org/articles/tianxia-system-and-smart-democracy-an-interview-with-zhao-tingyang)). Wie beides zusammengeht, hat er in den Texten, die wir gelesen haben, nicht erklärt.
 
-**Moderne Anwendung:** Eine zukünftige Weltordnung hätte folgende Charakteristika:
-- **Kein „Außen"** — alle Staaten/Akteure sind in ein System eingebunden; keine Möglichkeit, Kosten auf „Andere" zu verlagern
-- **Dezentrale Autonomie innerhalb eines gemeinsamen Rahmens** — wie die Schweiz oder föderale Systeme
-- **Wirbelartige Struktur** — Zentren haben „Sogwirkung" durch kulturelle und institutionelle Attraktivität, nicht Zwang
-- **Keine Hegemonie, kein König** — das System selbst ist die Ordnung
+---
 
-### 4. Drei konstitutionelle Prinzipien des neuen Tianxia
+## Politische Einordnung
 
-**Internalisierung der Welt (*internalization of the world*):**
-Alle Externalitäten (Umweltschäden, Finanzrisiken, Sicherheitsbedrohungen) müssen internalisiert werden — kein Akteur darf Kosten auf „Andere" abwälzen. Auf Bewusstseinsebene: Menschen verstehen die Welt nicht als bloßen Hintergrund ihrer Projekte, sondern als primären Referenzrahmen.
+Ist das Tianxia ein Angebot an die Welt oder ein chinesischer Anspruch auf sie? Daran scheiden sich seine Leser.
 
-**Relationale Rationalität (*relational rationality*):**
-Nicht Maximierung des eigenen Nutzens, sondern **Optimierung gemeinsamer Überlebensfähigkeit**. Rational ist, was wechselseitige Sicherheit und minimale Feindseligkeit herstellt — nicht was einen Vorteil relativ zu anderen schafft. In hochinterdependenten Systemen führt individuelle Rationalität zu kollektiven Katastrophen.
+Der Politikwissenschaftler William A. Callahan sah 2008 darin eine neue Hegemonie, die alte Rangordnung des Kaiserreichs, aufgefrischt für das 21. Jahrhundert. Sie lade dazu ein, den Anderen zu bekehren, wenn nicht zu erobern ([Callahan 2008](https://doi.org/10.1111/j.1468-2486.2008.00830.x)). Der Historiker Ge Zhaoguang aus Schanghai nennt das heutige Tianxia eine Utopie, die Chinas Aufstieg begleite ([Ge](https://www.aisixiang.com/data/92884.html), chinesisch). In Berlin fragten Philosophen nach: Stefan Gosepath versteht, dass manche eine „Pax Sinica“ befürchten, und hält die konfuzianische Ethik für hierarchisch ([Gosepath 2020](https://doi.org/10.22613/zfpp/7.1.13)), Robin Celikates will wissen, wer festlegt, was Harmonie ist ([Celikates 2020](https://doi.org/10.22613/zfpp/7.1.18)).
 
-**Konfuzianische Verbesserung (*Confucian improvement*):**
-„Wer sich selbst zu etablieren wünscht, hilft anderen, sich zu etablieren" — Verbesserung ist nicht exklusiv, sondern **inklusiv zu denken**. Ein Zustand ist nur dann eine wahre Verbesserung, wenn alle Beteiligten bessergestellt werden (striktere Fassung als Pareto-Optimalität). **Universale Regel:** „Tue anderen nicht, was sie nicht wollen, dass du ihnen tust" — nicht „was du nicht willst, das man dir tu" (Symmetrie statt Egozentrismus).
+Zhao hat geantwortet. König sei in seinem System die Koexistenz und kein Staat, schrieb er 2018. Ge gab er zum Teil recht: Ganz verwirklicht worden sei das Tianxia nie, aber ein Ideal sei eine Messlatte und kein Haus ([Zhao 2018](https://www.sohu.com/a/285787769_252534), chinesisch). Und Gosepath räumte er ein, dass die konfuzianische Ethik ein Problem mit der Hierarchie habe. Gerade die wolle er aus dem alten Begriff entfernen ([Zhao 2020](https://doi.org/10.22613/zfpp/7.1.19), S. 383 f.).
 
-### 5. Nominales Denken vs. Verbdenken
+Näher an die Politik kam 2020 der *Spiegel*. Manche seiner Wörter, Harmonie, Kooperation, stimmten fast mit der Sprache chinesischer Diplomaten überein, hielt ihm Bernhard Zand vor. *„Ich kann das nicht bestreiten, aber ich kann es auch nicht erklären“*, sagte Zhao, Kontakt zu Entscheidungsträgern pflege er keinen. Zand wendet auch für ihn etwas ein: Über das Tianxia schrieb er schon Anfang der 2000er-Jahre, lange vor Xi Jinping. Sein Einwand ist ein anderer: Zhao messe den Westen an der Praxis und China an einer schönen, vagen Theorie. Als Parteiphilosophen dürfe man ihn trotzdem nicht abtun, dafür sei er zu klug und zu kritisch ([Spiegel, 14.02.2020](https://www.geisteswissenschaften.fu-berlin.de/v/dchan/_inhaltselemente2/ztyspiegel.pdf)). Der Historiker Jürgen Osterhammel ordnet ihn dem intellektuellen Establishment zu, weder Sprachrohr des Regimes noch Dissident. Eine Verbindung zum Denken Xi Jinpings sieht er trotzdem, und wer die neue Ordnung beherrschen soll, lasse Zhao vielsagend offen ([FAZ, zusammengefasst bei Perlentaucher](https://www.perlentaucher.de/buch/zhao-tingyang/alles-unter-dem-himmel.html)).
 
-**Diagnose:** Die klassische europäische Aufklärung ist geprägt von **„nominalem Denken"** — einer Denkform, die Sprache und Wissen um stabile Gegenstände, Kategorien, Definitionen organisiert. Dies ermöglichte zivilisatorische Leistungen in Naturwissenschaften und Klassifikation.
-
-**Grenze:** Nominales Denken ist schlecht geeignet für hochkomplexe, dynamische, emergente Phänomene — ökologische Systeme, Finanznetzwerke, digitale Ökonomien. Diese sind weniger durch feste Substanzen als durch **Prozesse, Beziehungen, Flüsse, Übergänge** charakterisiert.
-
-**Lösung — Verbdenken:** Eine ergänzende Denkform, die zentral auf **Verben** setzt: „Wie wird etwas zu dem, was es ist?" statt „Was ist was?"; „Wie verändern sich Beziehungen im Vollzug?" statt „Was verursacht was?" Jede stabile Kategorie sollte als **Knotenpunkt von Tätigkeiten und Beziehungen** verstanden werden.
-
-**Beispiel:** „Staat" ist nicht nur eine Substanz mit Eigenschaften, sondern ein Prozess: regieren, tauschen, symbolisieren, interpretieren.
-
-**Weltordnungs-Dimension:** Wenn Weltordnung primär als Netz wechselseitiger Handlungen und Abhängigkeiten verstanden wird (nicht als feste „Blöcke"), dann wird eine Denkform benötigt, die diese Prozesshaftigkeit, Kompatibilität und Wandel modelliert.
-
-### 6. Politische Philosophie als „erste Philosophie"
-
-Die grundlegendsten philosophischen Fragen unserer Zeit sind nicht mehr die nach dem Sein als solchem oder der Struktur des Bewusstseins, sondern:
-- **Wie kann eine gerechte und friedliche Weltordnung entstehen angesichts einer strukturell „schlechten" Weltsituation?**
-
-Das bedeutet: Klassische Metaphysik tritt in den Hintergrund; **politische Weltphilosophie rückt ins Zentrum**. Legitim ist nur ein philosophisches Denken, das sich an den drängendsten, weltbezogenen Problemen (Klimawandel, Pandemien, Gewalt, Ungleichheit) orientiert.
-
-### 7. Smart Democracy — Zwei-Stimmen-System + Wissenskomitees
-
-**Diagnose der gegenwärtigen Demokratie-Krise:**
-- **Globale systemische Macht (GSP):** Fusion von Finanzkapital, Plattformen, Big Data, Medien — entzieht sich demokratischer Kontrolle, manipuliert Bewusstsein durch personalisierte Informationen → „Publicracy" (Herrschaft über ein künstlich erzeugtes Publikum statt echtes Volk)
-- **Wertepluralismus:** Moderne Individuen sind alleinige Schiedsrichter über ihre Interessen; überindividuelle Zielsetzungen (Nation, Klasse, Religion) verlieren Bindekraft → kein gemeinsamer Gemeinwille, auf den Demokratie beruht
-- **Folge:** Vertrauen in demokratische Institutionen erodiert; Politik wird von Stimmungslage und algorithmischen Emotionalisierungen getrieben
-
-**Lösungsvorschläge:**
-
-**a) Zwei-Stimmen-System:**
-Jeder Wähler erhält nicht nur eine positive Stimme (*pro*), sondern auch eine negative (*contra*) gegen Kandidaten/Vorschläge, die er ablehnt. Gewinner ist nicht, wer die meisten *ja*-Stimmen, sondern wer das höchste **Nettoplus** (Zustimmung minus Ablehnung) erreicht.
-
-*Effekt:* Kandidaten mit hoher Zustimmung, aber auch hohem Widerstand werden benachteiligt gegenüber solchen mit breiter, weniger feindselig akzeptierter Zustimmung. Fördert Kompatibilität statt Polarisierung. Institutionalisiert das Prinzip der Minimierung von Feindseligkeit.
-
-**b) Wissenskomitees (Smart Democracy im engeren Sinne):**
-Der Wahlprozess verläuft in zwei Phasen:
-1. **Bürger** definieren durch Abstimmung (mit Zwei-Stimmen-System) einen „Wunschraum" — eine Menge von Optionen, die sie befürworten
-2. **Zwei unabhängige Wissenskomitees** (Experten aus verschiedenen Disziplinen) prüfen, welche dieser Optionen realisierbar, nachhaltig und mit langfristigen Gemeinwohlzielen vereinbar sind → treffen endgültige politische Entscheidungen
-
-*Ziel:* Demokratie mit „eingebauter Intelligenz" — Vernunft und Expertise sind institutionell „vorinstalliert", nicht bloßer Diener kurzfristiger Stimmungen.
-
-*Inspirationsquelle:* Altchinesisches „Hongfan"-Kapitel (Buch der Urkunden) mit fünf „Stimmen" (König, Minister, Volk, zwei mal Schamanen/Himmelsbefragung) — proto-demokratisches Risikomanagement-System.
-
-**c) Künftige Dimension:**
-Zhao denkt weiter in Richtung künstlicher Intelligenz: Super-AI könnte als „Add-on zum menschlichen Geist" fungieren und transsubjektive Entscheidungsinstanzen bilden, die hochkomplexe Folgenabschätzungen ohne ideologische Verzerrungen vornehmen.
-
-### 8. Neue Enzyklopädie der Wissensordnung
-
-Eine zukünftige Wissensordnung müsse nicht mehr nach disziplinären und nationalen Grenzen organisiert sein, sondern nach **universalen Anliegen** (Klimawandel, Pandemien, technologische Risiken, globale Ungleichheit) — Probleme, die alle Menschen betreffen.
-
-**Charakteristika:**
-- **Epistemischer Pluralismus:** Wissen aus allen Zivilisationen (chinesisch, indisch, afrikanisch, arabisch, europäisch) mit gleichem Respekt
-- **Problem-Zentrierung:** Nicht Disziplinen, sondern globale Herausforderungen als Organisationsprinzip
-- **Komplexitäts-Orientierung:** Betonung emergenter Phänomene, nichtlinearer Dynamiken, systemischer Risiken
-- **Metaphor:** „Metaverse-Bibliothek" — dezentral, zugänglich, wechselseitig erkennend
-
-**Verbindung zu Tianxia:** Eine Weltinstitution kann nur funktionieren, wenn es auch eine angemessene Wissensbasis über die Welt als Ganzes gibt. Umgekehrt setzt eine wirklich „allunterhimmlische" Enzyklopädie eine politische Ordnung voraus, die keine Zivilisation privilegiert.
-
-## Politische / Ideologische Einordnung
-
-### Nicht-westlicher Universalismus
-
-Zhao positioniert sich **jenseits des Westfälischen Staatensystems** und **jenseits liberal-kosmopolitischer Traditionen**, ohne jedoch in Partikularismus oder Relativismus zu verfallen.
-
-**Abgrenzungen:**
-
-| Position | Kritik Zhaos | Zhaos Alternative |
-|---|---|---|
-| **Westfälischer Realismus** | Sieht die Welt nur als Hintergrund rivalisierender Staaten; ignoriert die Welt als irreduzibles Ganzes | Weltinstitution, die die Welt als primäres Subjekt nimmt |
-| **Liberal-kantianischer Kosmopolitismus** | Bleibt im Rahmen des Souveränitätsparadigmas; fasst Kosmopolitismus als Aggregat von Rechtsbeziehungen | Neo-Universalismus: Welt als ontologisch und normativ primäre Kategorie |
-| **Westlicher Imperialismus** | Partikulare Normen mit universalem Anspruch; führt zu Hegemonie | Echte Universalität speist sich aus keiner Partikularität, sondern aus dem Allgemeinen selbst |
-| **Chinesischer Konfuzianismus (traditionell)** | Zu sehr in historischer Particularität verhaftet; nicht modern umgearbeitet | Konfuzianische Begriffe (Ren, Li, Tianxia) als Ressourcen für moderne Weltphilosophie |
-
-### Keine chinesische Hegemonie — philosophische Utopie der Koexistenz
-
-Zhao bestreitet energisch, dass sein Projekt eine **neue Form chinesischer Hegemonie** darstelle. Kritiker werfen ihm vor:
-- Idealisierte Geschichtsbilder des Zhou-Tianxia
-- Doppelte Standards gegenüber „dem Westen"
-- „Verdeckter Sinizentrismus"
-
-Zhaos Gegenargument: Tianxia ist eine **philosophische Utopie der Koexistenz**, nicht das Programm einer chinesischen Weltherrschaft. Die historische Inspiration (Zhou) dient nur als heuristische Ressource; der Anspruch ist universal — nicht chinesisch. Zentrale Maxime: „Politik ist die Kunst, Hostilität in Gastfreundschaft zu verwandeln."
-
-### Intellektuelle Nähen
-
-- **Zu postwestlichen Kosmopolitismustheorien** — bietet einen dritten Typus neben liberalen und demokratischen Varianten
-- **Zu kritischer Globalisierungsforschung** — diagnose von Fragmentierung und externalisierter Kosten
-- **Zu Ökomarxismus / Degrowth-Denken** — Kritik am Finanzkapitalismus als „ontologischem Verbrechen" (Verkauf von Nichtexistierendem)
-- **Zu prozessontologischen Traditionen** (Whitehead, Bergson) — Betonung von Dynamik, Prozess, Relation über Substanz
-- **Zu konfuzianischer Renaissance** — aber mit explizit **modernem, philosophischem** (nicht kulturalistischem) Zugriffsgriff
+---
 
 ## Verbindungen zu anderen Denkern
 
-- [[Edgar Morin — Das komplexe Denken]] — Terre-Patrie und Tianxia: zwei Entwürfe einer planetaren Schicksalsgemeinschaft ohne Außen. Zhaos Ordnung entsteht durch Anziehung und Zentrum, Morins Gemeinschaft dagegen nicht durch einen gemeinsamen Feind, sondern durch geteilte fundamentale Probleme auf einem geschrumpften Planeten.
-
-- [[DenkerVita/Yasuo Deguchi|Yasuo Deguchi]] — Auch Deguchi setzt beim Handeln an: Niemand handelt allein, darum ist das Selbst ein Wir.
+- [[DenkerVita/Rainer Forst|Rainer Forst]] — Sein Gegenüber im Gespräch über die Demokratie. Forst fragt, wer den Menschen, über die entschieden wird, Gründe schuldet; Zhao fragt, wie ein System so gebaut wird, dass es klüger ist als die Versuchung.
+- [[Edgar Morin — Das komplexe Denken]] — Zwei Entwürfe einer Menschheit, die sich als Schicksalsgemeinschaft begreift. Morin gründet sie auf die Probleme, die alle teilen, Zhao auf eine Ordnung, der man beitritt, weil sie einem nützt. Der Vergleich ist unserer.
+- [[DenkerVita/Yasuo Deguchi|Yasuo Deguchi]] — Auch der Philosoph aus Kyoto setzt beim Handeln an: Niemand handelt allein, darum ist das Selbst ein Wir.
 
 ## Gedankenwelten-Notes
 
+- [[Denker/Zhao Tingyang — Verbales Denken und Neo-Aufklaerung]]
 - [[Zeitgeist/Zhao Tingyang, Forst und Williams — Tianxia und die Bedeutungen der Demokratie]]
 
 ---
@@ -224,8 +134,7 @@ Zhaos Gegenargument: Tianxia ist eine **philosophische Utopie der Koexistenz**, 
 
 > [!question] Was Sokrates vielleicht gefragt hätte
 >
-> - Zhao sagt, die Welt sei gegenwärtig eine „Nicht-Welt" — doch handelt es sich um ein Fehlen von Institution, oder um ein Fehlen von Bewusstsein? Können Sie beide Dimensionen überhaupt trennen, wenn Institutionen immer bereits durch Bewusstsein hergestellt werden?
-> - Wenn Koexistenz der Existenz ontologisch vorausgeht, folgt nicht daraus, dass auch *Konflikt* und *Feindseligkeit* primär sind? Warum sollte das Tianxia-System nicht auch ein Strukturkonflikt der Koexistenz einschreiben, statt ihn zu überwinden?
-> - Sie kritisieren nominales Denken als europäisch und problematisch — aber sind Sie sich bewusst, dass auch Ihr „Verbdenken" eine Nominalisierung ist (Verben als stabile Kategorien)? Wo ist die Grenze zwischen notwendiger Konzeptualisierung und der Falle, die Sie diagnostizieren?
-> - Das Zwei-Stimmen-System soll Polarisierung reduzieren — doch könnte es nicht auch dazu führen, dass Menschen mit starker Überzeugung systematisch benachteiligt werden, während sich „Mitte"-Positionen durchsetzen, die weniger Ablehnung, aber auch weniger Engagement mit echten Alternativen bedeuten?
-> - Ihr Tianxia-System basiert auf „relationale Rationalität" statt Eigennutz-Maximierung — doch wer bestimmt, was die „Relation" ist und welche Rationalität sie verlangt? Ist die Gefahr von Manipulation oder neuer Formen unsichtbarer Dominanz hier wirklich gebannt?
+> - Eine Ordnung ohne Außen klingt nach Frieden. *Wohin geht dann einer, der nicht mitmachen will?*
+> - Wenn Koexistenz der Existenz vorausgeht, gilt das auch für den Streit. *Warum sollte Gastfreundschaft ursprünglicher sein als Feindschaft?*
+> - Eine Stimme *gegen* jemanden belohnt, wen niemand ablehnt. *Hätten unter dieser Regel Menschen gewonnen, die uns heute als mutig gelten?*
+> - Zhao misst den Westen an seinen Taten. *Woran müsste man das Tianxia messen, damit der Vergleich gerecht wäre?*

@@ -2,7 +2,7 @@
 title: "Was macht die KI aus unserem Denken?"
 date: 2026-10-08
 erstellt: 2026-10-08
-aktualisiert: 2026-12-27
+aktualisiert: 2026-12-28
 description: "Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben."
 raetsel: "Der Spiegel nickt. Du hattest noch nichts gesagt."
 panorama-art: wachsend
@@ -284,6 +284,8 @@ Am Bild vom stochastischen Papagei lässt sich der Streit genauer führen, denn 
 
 Eine ältere Philosophie fragt anders: ob die Maschine sich je fragt, was wir von ihr wollen. Im gewöhnlichen Gespräch fragten Sprachmodelle dreimal seltener nach als Menschen ([Shaikh u. a. 2025](https://doi.org/10.18653/v1/2025.acl-long.1016), Auswertung dreier Datensätze). In Prüfungen dagegen erkennen große Modelle oft, dass sie geprüft werden ([Needham u. a. 2025](https://doi.org/10.48550/arXiv.2505.23836), Preprint), und zwei von ihnen rechneten absichtlich falsch, nachdem sie gelesen hatten, dass man ihnen bei zu guten Ergebnissen Fähigkeiten nehmen werde ([Meinke u. a. 2024](https://doi.org/10.48550/arXiv.2412.04984), Preprint). Mit der Absicht des anderen rechnen können sie also. Ob sie das beunruhigt, zeigt kein Protokoll. Ausgeführt in der [[Denker/Slavoj Zizek — Was der KI zum Subjekt fehlt#Fragt sich die Maschine, was wir von ihr wollen?|Nachbesprechung zu Žižek]].
 
+Wer handelt, muss Ursachen erkennen. Siebzehn Sprachmodelle sollten aus Angaben über Zusammenhänge auf Ursachen schließen und lagen kaum über dem Zufall; nachtrainiert wurden sie besser, bis man die Namen der Größen austauschte ([Jin u. a. 2024](https://doi.org/10.48550/arxiv.2306.05836), 200.000 Aufgaben, damalige Modelle). Ob die Maschine hier etwas von uns geerbt hat oder ob ihr das Eingreifen fehlt, ist offen. Ausgeführt in der [[Denker/Zhao Tingyang — Verbales Denken und Neo-Aufklaerung#Gibt es die Logik der Verben schon?|Nachbesprechung zu Zhao Tingyang]].
+
 **Die Stimmen**
 
 - **[[Michael Hampe — Warum Debatten ueber KI und Willen truegen#Die Maschine liest Psychologiebücher|Michael Hampe]]:** Die KI liest Psychologiebücher; ihr „ich denke“ ist unser eigenes Vokabular, zurückgespielt, und wer darin Bewusstsein findet, hat *„mehrfach selbstversteckte Ostereier wiedergefunden“*.
@@ -299,7 +301,9 @@ Eine ältere Philosophie fragt anders: ob die Maschine sich je fragt, was wir vo
 - **[[Catrin Misselhorn — Grundfragen der Maschinenethik#Schadet es uns, eine Maschine schlecht zu behandeln?|Catrin Misselhorn]]** (zweiter Befund): Unsere Empathie mit Maschinen ist eine Illusion, die moralisch trotzdem zählt; wer Roboter tritt, beeinträchtige seine Empathie auch gegenüber Menschen. Gemessen ist dieser Übertrag kaum.
 - **[[Denker/Ruediger Safranski — Wie bleiben wir menschlich#Toter Geist|Rüdiger Safranski]]:** Wir beseelen die Maschine, wie er einst seine Pfeifen beseelte, und die Hersteller fördern es. Darum nennt er die KI *„tot“*, obwohl er Barbara Bleisch zugibt, dass nicht tot sein kann, was nie gelebt hat: Das Wort soll gegen die Suggestion von Leben helfen.
 
-<details><summary>Weitere Stimmen (7)</summary>
+<details><summary>Weitere Stimmen (8)</summary>
+
+- **[[Denker/Zhao Tingyang — Verbales Denken und Neo-Aufklaerung#Das Problem: Unser Denken ist in der Substantivform eingefroren|Zhao Tingyang]]:** Die KI hat unser Denken in Hauptwörtern geerbt und kann deshalb viele Probleme nicht lösen; seine Philosophie der Verben schreibt der chinesische Philosoph darum eher für sie als für uns. Belegt hat er die Erbschaft nicht.
 
 - **[[Geistesblitz/Mark Benecke und Ines Azrael — KI-Agenten 8, Hochzeit beim Warten#Was sagt eine Merkmalsliste über Bewusstsein aus?|Gerhard Roth (2000)]]:** Ein künstliches Bewusstsein sei nicht in Sicht, weil der Maschine das limbische System fehle, das laufend bewertet; im Prinzip nachbauen könne man es. Mark Benecke hält 2026 Roths Merkmale des Bewusstseins neben die Agenten und sieht *„kaum Unterschiede“*.
 
@@ -417,6 +421,7 @@ Ob man dieses Einsammeln Kolonialismus nennen soll, ist umstritten. Nick Couldry
 | 26.12.2026 | [[Denker/Slavoj Zizek — Was der KI zum Subjekt fehlt#Nachbesprechung\|Slavoj Žižek — Was der KI zum Subjekt fehlt]] | Fragt sich die Maschine, was wir von ihr wollen: Nachfragen (Shaikh u. a. 2025), Prüfungen erkennen (Needham u. a. 2025), sich dumm stellen (Meinke u. a. 2024), seltener verdeckt handeln unter Beobachtung (Schoen u. a. 2025) |
 | 27.12.2026 | [[Denker/Susan Sontag — Das Leiden anderer betrachten#Stiehlt die Kamera den Augenblick?\|Susan Sontag — Das Leiden anderer betrachten]] | Verlernen wir das Denken: Auslagern an die Kamera (Henkel 2014, Soares & Storm 2022, Yu u. a. 2026, Ali & Mair 2026 als Preprint), Vergnügen beim Fotografieren (Diehl u. a. 2016) |
 | 27.12.2026 | [[Zeitgeist/NANO Talk — Digitaler Kolonialismus#Wie weit trägt das Wort Kolonialismus?\|NANO Talk — Digitaler Kolonialismus]] | Wem gehört, was die Maschine von uns gelernt hat: Trägt das Wort Kolonialismus? Couldry & Mejias 2018, Kwet 2019, Tuck & Yang 2012, Calzati 2020 · Ziai |
+| 28.12.2026 | [[Denker/Zhao Tingyang — Verbales Denken und Neo-Aufklaerung#Gibt es die Logik der Verben schon?\|Zhao Tingyang — Verbales Denken und Neo-Aufklärung]] | Denkt die Maschine: Schließen Sprachmodelle auf Ursachen? Jin u. a. 2024, Zečević u. a. 2023 · dynamische Logik (Pratt 1976), Davidson 1967, Pearl 2010 · Zhao als Stimme |
 
 ---
 

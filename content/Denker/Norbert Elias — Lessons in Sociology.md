@@ -292,7 +292,7 @@ Elias hätte das womöglich weniger überrascht, als es klingt. Für ihn war der
 
 ### → [[Denker/Zhao Tingyang — Verbales Denken und Neo-Aufklaerung#Das Problem Unser Denken ist in der Substantivform eingefroren|Zhao Tingyang — Verbales Denken und Neo-Aufklärung]]
 
-„Der Wind weht“, schrieb Elias, als gäbe es einen Wind, der nicht weht. Der chinesische Philosoph Zhao Tingyang kommt ohne ihn zum selben Verdacht: Unsere Sprache ist um Hauptwörter gebaut und wird blind, sobald etwas entsteht oder sich verwandelt. Beim Grund gehen sie auseinander. Zhao vermutet ihn in der Altsteinzeit, als es ums Überleben ging, ob da ein Löwe steht oder eine Antilope. Elias findet ihn in einem Wunsch, der Sehnsucht nach Dauer.
+„Der Wind weht“, schrieb Elias, als gäbe es einen Wind, der nicht weht. Der chinesische Philosoph Zhao Tingyang kommt ohne ihn zum selben Verdacht: Unsere Sprache ist um Hauptwörter gebaut und wird blind, sobald etwas entsteht oder sich verwandelt. Beim Grund gehen sie auseinander. Zhao vermutet ihn in der Altsteinzeit, als es ums Überleben ging, ob da ein Tiger sitzt oder ein Affe. Elias findet ihn in einem Wunsch, der Sehnsucht nach Dauer.
 
 ### → [[Vipassana/Vipassana — Anicca#Die Kerze und die Stromrechnung|Vipassana — Anicca]]
 

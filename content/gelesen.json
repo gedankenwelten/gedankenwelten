@@ -459,6 +459,11 @@
      "aufrufe": 3
     },
     {
+     "pfad": "/Denker/Adorno-und-Becker-Erziehung-zur-Muendigkeit",
+     "leser": 2,
+     "aufrufe": 2
+    },
+    {
      "pfad": "/Denker/Edgar-Morin-Das-komplexe-Denken",
      "leser": 2,
      "aufrufe": 2
@@ -572,11 +577,6 @@
      "pfad": "/Zeitgeist/ARTE-Im-Sog-der-Sucht-Maschine",
      "leser": 1,
      "aufrufe": 3
-    },
-    {
-     "pfad": "/Denker/Erich-Fromm-Im-Namen-des-Lebens",
-     "leser": 1,
-     "aufrufe": 2
     },
     {
      "pfad": "/Denker/Matthieu-Ricard-Glück,-Mitgefühl-und-die-Transformation-des-Geistes",

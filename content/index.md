@@ -22,6 +22,54 @@ Die Gedankenwelten (luc)
 
 *Alles fließt — auch eine Gedankenwelt. Hier sammelt sich, was zuletzt entstanden ist.*
 
+### Denker
+
+> **28.12.** — [[Denker/Zhao Tingyang — Verbales Denken und Neo-Aufklaerung|Zhao Tingyang — Verbales Denken und Neo-Aufklärung]]
+>
+> Unsere Sprache denkt in Dingen, die Welt geschieht in Vorgängen. Zhao Tingyang sucht ein Denken in Verben und findet am Anfang der Sprache ein einziges Wort: nicht.
+
+> **27.12.** — [[Denker/Wolfram Eilenberger — Die größte Lüge der Philosophie|Wolfram Eilenberger — Die größte Lüge der Philosophie]]
+>
+> Philosophie beginnt, wo einem die Worte für die eigene Lage fehlen. Wolfram Eilenberger wirft seinem Fach vor, das vergessen zu haben, und bekommt Widerspruch.
+
+> **27.12.** — [[Denker/Hartmut Rosa — Warum uns die Energie ausgeht|Hartmut Rosa — Warum uns die Energie ausgeht]]
+>
+> Eine Scheibe Wurst mehr, ein zugedrücktes Auge: Hartmut Rosa sucht die verlorene Energie nicht im Wellnessurlaub. Er findet sie dort, wo jemand noch entscheiden darf.
+
+> **27.12.** — [[Denker/Rainer Maria Rilke — Dinge machen aus Angst|Rainer Maria Rilke — Dinge machen aus Angst]]
+>
+> An einem Donnerstag rät Rilke einem Fremden, die Fragen zu leben. Am Samstag gesteht er, wie sehr er sich fürchtet. Was aus Angst werden kann, hundert Jahre nach seinem Tod.
+
+> **27.12.** — [[Denker/Susan Sontag — Das Leiden anderer betrachten|Susan Sontag — Das Leiden anderer betrachten]]
+>
+> Bilder betäuben, schrieb Susan Sontag. Dreißig Jahre später fragte sie sich selbst: Stimmt das? Was wir tun, wenn wir fremdem Leid zusehen, und was uns dabei wirklich stumpf macht.
+
+> → *35 weitere in* [[Denker]]
+
+### Panorama
+
+> **28.12.** — [[Panorama/Was macht die KI aus unserem Denken|Was macht die KI aus unserem Denken?]]
+>
+> Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben.
+
+> **27.12.** — [[Panorama/Wann soll der Staat Unternehmer sein|Wann soll der Staat Unternehmer sein?]]
+>
+> Eigentum bindet, Wettbewerb bricht Macht, und wer entscheidet, wer führt? Fünf offene Fragen zum Staat als Eigentümer, Lenker und Teilhaber, von Ahlen 1947 bis zum Nvidia-Chef 2026.
+
+> **27.12.** — [[Panorama/Was ist Wohlstand|Was ist Wohlstand?]]
+>
+> Costa Rica ist ärmer als die USA und lebt länger; seit 1991 ist Deutschlands BIP doppelt so stark gewachsen wie sein Wohlfahrtsindex. Drei Fragen dazu, was Wohlstand ist: Geld, Zufriedenheit oder ein Maß, auf das man sich erst einigen muss.
+
+> **27.12.** — [[Panorama/Wer macht die Meinung|Wer macht die Meinung?]]
+>
+> Lenkt jemand die öffentliche Meinung, oder lenkt die Routine? Sechs offene Fragen zu Redaktionen, Besitzern, Plattformen, Staaten und Unterhaltung, und dazu, wann Misstrauen gegen Medien wach hält und wann es blind macht.
+
+> **27.12.** — [[Panorama/Was ist Grosszuegigkeit|Was ist Großzügigkeit?]]
+>
+> Beginnt Großzügigkeit, wo der Anspruch endet, und wer kann sie sich leisten? Vier offene Fragen nach der Lüneburger Utopie-Konferenz 2026, und die Stimmen, die sich an ihnen reiben.
+
+> → *31 weitere in* [[Panorama]]
+
 ### Zeitgeist
 
 > **27.12.** — [[Zeitgeist/Tariq Ali — Churchill und das Empire|Tariq Ali — Churchill und das Empire]]
@@ -46,30 +94,6 @@ Die Gedankenwelten (luc)
 
 > → *84 weitere in* [[Zeitgeist]]
 
-### Denker
-
-> **27.12.** — [[Denker/Wolfram Eilenberger — Die größte Lüge der Philosophie|Wolfram Eilenberger — Die größte Lüge der Philosophie]]
->
-> Philosophie beginnt, wo einem die Worte für die eigene Lage fehlen. Wolfram Eilenberger wirft seinem Fach vor, das vergessen zu haben, und bekommt Widerspruch.
-
-> **27.12.** — [[Denker/Hartmut Rosa — Warum uns die Energie ausgeht|Hartmut Rosa — Warum uns die Energie ausgeht]]
->
-> Eine Scheibe Wurst mehr, ein zugedrücktes Auge: Hartmut Rosa sucht die verlorene Energie nicht im Wellnessurlaub. Er findet sie dort, wo jemand noch entscheiden darf.
-
-> **27.12.** — [[Denker/Rainer Maria Rilke — Dinge machen aus Angst|Rainer Maria Rilke — Dinge machen aus Angst]]
->
-> An einem Donnerstag rät Rilke einem Fremden, die Fragen zu leben. Am Samstag gesteht er, wie sehr er sich fürchtet. Was aus Angst werden kann, hundert Jahre nach seinem Tod.
-
-> **27.12.** — [[Denker/Susan Sontag — Das Leiden anderer betrachten|Susan Sontag — Das Leiden anderer betrachten]]
->
-> Bilder betäuben, schrieb Susan Sontag. Dreißig Jahre später fragte sie sich selbst: Stimmt das? Was wir tun, wenn wir fremdem Leid zusehen, und was uns dabei wirklich stumpf macht.
-
-> **26.12.** — [[Denker/Slavoj Zizek — Was der KI zum Subjekt fehlt|Slavoj Žižek — Was der KI zum Subjekt fehlt]]
->
-> Viele trösten sich damit, dass der KI die Gefühle fehlen. Slavoj Žižek hält das für den falschen Trost: Ihr fehle ein Riss, die Frage, was der andere von ihr will.
-
-> → *34 weitere in* [[Denker]]
-
 ### Geistesblitz
 
 > **27.12.** — [[Geistesblitz/Cornelia Mooslechner-Bruell — Gelassenheit mit der Stoa|Cornelia Mooslechner-Brüll — Gelassenheit üben mit der Stoa]]
@@ -93,30 +117,6 @@ Die Gedankenwelten (luc)
 > Man fragt nach einem Kirchturm und bekommt eine Liste bunter Hasen. Was mit Wissen geschieht, wenn Maschinen von Maschinen lernen, und warum es auf das Original ankommt.
 
 > → *23 weitere in* [[Geistesblitz]]
-
-### Panorama
-
-> **27.12.** — [[Panorama/Wann soll der Staat Unternehmer sein|Wann soll der Staat Unternehmer sein?]]
->
-> Eigentum bindet, Wettbewerb bricht Macht, und wer entscheidet, wer führt? Fünf offene Fragen zum Staat als Eigentümer, Lenker und Teilhaber, von Ahlen 1947 bis zum Nvidia-Chef 2026.
-
-> **27.12.** — [[Panorama/Was macht die KI aus unserem Denken|Was macht die KI aus unserem Denken?]]
->
-> Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben.
-
-> **27.12.** — [[Panorama/Was ist Wohlstand|Was ist Wohlstand?]]
->
-> Costa Rica ist ärmer als die USA und lebt länger; seit 1991 ist Deutschlands BIP doppelt so stark gewachsen wie sein Wohlfahrtsindex. Drei Fragen dazu, was Wohlstand ist: Geld, Zufriedenheit oder ein Maß, auf das man sich erst einigen muss.
-
-> **27.12.** — [[Panorama/Wer macht die Meinung|Wer macht die Meinung?]]
->
-> Lenkt jemand die öffentliche Meinung, oder lenkt die Routine? Sechs offene Fragen zu Redaktionen, Besitzern, Plattformen, Staaten und Unterhaltung, und dazu, wann Misstrauen gegen Medien wach hält und wann es blind macht.
-
-> **27.12.** — [[Panorama/Was ist Grosszuegigkeit|Was ist Großzügigkeit?]]
->
-> Beginnt Großzügigkeit, wo der Anspruch endet, und wer kann sie sich leisten? Vier offene Fragen nach der Lüneburger Utopie-Konferenz 2026, und die Stimmen, die sich an ihnen reiben.
-
-> → *31 weitere in* [[Panorama]]
 
 ### Kultur
 

@@ -1525,7 +1525,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Zhuangzi|Zhuangzi]]** — Daoistischer Denker (2. Hälfte des 4. Jahrhunderts v. Chr.) und Titel eines Buches in 33 Kapiteln; Wu Wei, der Koch mit dem scharfen Messer, der Schmetterlingstraum, die Schildkröte im Schlamm
 
-**[[DenkerVita/Zhao Tingyang|Zhao Tingyang]]** — Politischer Philosoph (CASS Peking); Tianxia-System als Weltordnung, Ontologie der Koexistenz, Verbdenken, Smart Democracy, Neo-Universalismus jenseits westfälischem Staatensystem
+**[[DenkerVita/Zhao Tingyang|Zhao Tingyang]]** — Philosoph an der Chinesischen Akademie der Sozialwissenschaften in Peking; Tianxia als Weltordnung ohne Außen, Koexistenz vor Existenz („Ich mache, also bin ich“), Denken in Verben, smarte Demokratie
 
 **[[DenkerVita/Juli Zeh|Juli Zeh]]** — Schriftstellerin und Brandenburger Verfassungsrichterin, erzählt das Dorf zwischen Stadt und Land und verteidigt Demokratie als Verfahren, nicht als Gesinnung
 

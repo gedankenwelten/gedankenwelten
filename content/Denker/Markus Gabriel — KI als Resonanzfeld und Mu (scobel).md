@@ -340,7 +340,7 @@ Deguchi, hier Gabriels Mitdenker in der Nondualität, erzählt dort selbst, wie 
 ---
 
 ### → [[Denker/Zhao Tingyang — Verbales Denken und Neo-Aufklaerung|Zhao Tingyang — Verbales Denken und Neo-Aufklärung]]
-Gabriel entwickelt über Mu (無) eine fast deckungsgleiche Diagnose: Westliches Denken ist substanzfixiert, während Mu — wie Zhaos Verb-Denken — Relationen und Prozesse als primär setzt. Gabriels Schlüsselsatz „KI ist nicht im Gerät, sondern im Resonanzfeld" ist eine angewandte Verb-Ontologie. Gleichzeitig zeigt sich ein produktiver Widerspruch: Gabriel operiert weiterhin mit Hegelscher Begrifflichkeit — also mit einer hochentwickelten *Nomen*-Logik, die Bewegung nur dialektisch denkt. Zhao würde fragen: Ist Hegels Werden schon Verb-Denken, oder noch Übersetzung ins Nomen?
+Auch Zhao wendet sich gegen das Denken in Dingen mit Eigenschaften. Gabriel setzt an ihre Stelle die Beziehung. Zhao will sie mit dem Verb erst zu fassen bekommen, er möchte zu jedem Hauptwort wissen, wie es zustande kommt. Dass beide denselben Gegner haben, ist unser Vergleich. Einen Unterschied zwischen Ost und West macht Zhao daraus nicht, für ihn hängt jede Sprache am Nomen, auch die chinesische.
 
 ### → [[Morpheus — Warum alle chinesische KI nutzen]]
 

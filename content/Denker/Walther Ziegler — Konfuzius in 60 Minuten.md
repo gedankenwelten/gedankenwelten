@@ -254,7 +254,7 @@ Zhao Tingyang ist der zeitgenössische Denker, der Konfuzius' *Ren*-Prinzip (Men
 - [[Walther Ziegler — Buddha in 60 Minuten]] — Buddhas Achsenzeit-Genosse mit gegensätzlicher Strategie: Konfuzius kultiviert Tugend in der Gesellschaft, Buddha zieht sich in die Meditation zurück. Derselbe Befund (Leiden an der menschlichen Kondition), aber Rückzug vs. Engagement als Grundentscheidung
 
 ### → [[Denker/Zhao Tingyang — Verbales Denken und Neo-Aufklaerung|Zhao Tingyang — Verbales Denken und Neo-Aufklärung]]
-Zhao entwickelt das konfuzianische relationale Denken sprachphilosophisch weiter: Das Schriftzeichen 仁 (Ren) — Mensch plus Zwei — ist selbst kein Substantiv-Konzept, sondern ein Beziehungsverb. Verb-Denken als philosophisches Programm reaktiviert diese Intuition mit modernen Mitteln: nicht Substanzen, sondern Prozesse und Relationen als Grundkategorien des Denkens.
+Stimmen die Namen nicht, dann stimmt auch das Reden nicht: Mit diesem Satz des Konfuzius belegt Zhao, wie alt das Vertrauen in die Hauptwörter ist, auch in China. In einem Aufsatz liest er ihn dann andersherum. Vielleicht habe Konfuzius als Erster gemerkt, dass auf Hauptwörter kein Verlass ist: Vater ist, wer sich als Vater verhält ([Zhao 2025](https://www.aisixiang.com/data/159409.html), chinesisch).
 
 ### → [[Kultur/Hans Maggi — Aufbruch und Alpen|Hans Maggi — Aufbruch und Alpen]]
 

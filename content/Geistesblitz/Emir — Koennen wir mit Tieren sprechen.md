@@ -284,6 +284,10 @@ Chalmers trennt die „leichten“ Probleme, Verhalten und Informationsverarbeit
 
 Eine Schimpansin wählt die sichere halbe Traube, Gorillas streifen Brennnesseln ab, ohne sich zu stechen. Auch hier die Frage, wie viel wir einem Tier zutrauen dürfen, und wo die Erzählung schneller ist als der Versuch.
 
+### → [[Denker/Zhao Tingyang — Verbales Denken und Neo-Aufklaerung#Das erste Wort, das kein Etikett war|Zhao Tingyang — Verbales Denken und Neo-Aufklärung]]
+
+Für den chinesischen Philosophen Zhao Tingyang sind Tiersignale Etiketten, und Sprache beginnt erst mit dem Wort „nicht“. Ein Name wäre dann noch keine. Er sagt es als Vermutung, und Paviane haben im Labor immerhin gelernt, ein Zeichen für „nicht blau“ zu verstehen.
+
 ---
 
 ## Weiterdenken

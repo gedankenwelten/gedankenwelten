@@ -399,6 +399,10 @@ Gegen das Verschwinden eines Handwerks baut ein Forschungsteam aus dem KIT einen
 
 Fragen ist langsam, Nehmen geht schnell, sagt der Film. Gimpel will die Langsamkeit als Schutz zurück: eine Schwelle, an der man anhalten und verhandeln muss.
 
+### → [[Denker/Zhao Tingyang — Verbales Denken und Neo-Aufklaerung#Tiger oder Affe|Zhao Tingyang — Verbales Denken und Neo-Aufklärung]]
+
+Zhao erklärt aus dem Handwerk, warum die Verben in der Sprache unreif geblieben sind: Wie man etwas tut, zeigte einer dem anderen mit der Hand, das Wort war nur Erinnerung. Was hier als dunkles Wissen erscheint, ist für ihn eine Lücke, die eine Logik der Verben schließen soll.
+
 ---
 
 ## Weiterdenken

@@ -166,7 +166,7 @@ Soroush ist Diagnes islamisches Spiegelbild: Sein *religiöser Pluralismus* und 
 
 ### → [[Zhao Tingyang — Verbales Denken und Neo-Aufklaerung]]
 
-Beide machen Grammatik zur heimlichen Metaphysik: Zhaos Diagnose, unser Denken sei „in der Substantivform eingefroren", trifft Diagnes Nietzsche-/Sapir-Argument, dass Sprachen mit schwachem Subjektbegriff „anders in die Welt blicken" (das Cogito, unübersetzbar ins Kinyarwanda). Wo Zhao die Verb-Bewegung sucht, sucht Diagne die Übersetzungs-Bewegung — dasselbe Misstrauen gegen die erstarrte Kategorie.
+Beide machen Grammatik zur heimlichen Metaphysik: Zhaos Diagnose, unser Denken sei „in der Substantivform eingefroren", trifft Diagnes Nietzsche-/Sapir-Argument, dass Sprachen mit schwachem Subjektbegriff „anders in die Welt blicken" (das Cogito, unübersetzbar ins Kinyarwanda). Wo Zhao die Verb-Bewegung sucht, sucht Diagne die Übersetzungs-Bewegung — dasselbe Misstrauen gegen die erstarrte Kategorie. Einen Ausweg in eine andere Sprache sieht Zhao allerdings nicht: Für ihn hängt jede am Hauptwort, auch das Chinesische.
 
 ### → [[Markus Gabriel — Universelle Moral]]
 
