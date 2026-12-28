@@ -239,11 +239,6 @@
    "aufrufe": 5
   },
   {
-   "pfad": "/Denker/Erich-Fromm-Psychoanalyse-des-Faschismus",
-   "leser": 5,
-   "aufrufe": 5
-  },
-  {
    "pfad": "/Denker/Paul-Klee-Schoepferische-Konfession",
    "leser": 5,
    "aufrufe": 5
@@ -300,6 +295,11 @@
   },
   {
    "pfad": "/DenkerVita/Rainer-Rothfuss",
+   "leser": 4,
+   "aufrufe": 5
+  },
+  {
+   "pfad": "/DenkerVita/Udo-Marquardt",
    "leser": 4,
    "aufrufe": 5
   }
@@ -514,6 +514,11 @@
      "aufrufe": 2
     },
     {
+     "pfad": "/DenkerVita/Marie-Kristin-Boese",
+     "leser": 2,
+     "aufrufe": 2
+    },
+    {
      "pfad": "/DenkerVita/Patrick-Legun",
      "leser": 2,
      "aufrufe": 2
@@ -600,11 +605,6 @@
     },
     {
      "pfad": "/DenkerVita/Simone-Weil",
-     "leser": 1,
-     "aufrufe": 2
-    },
-    {
-     "pfad": "/Geistesblitz/Anke-Graness-Denken-in-Beziehungen",
      "leser": 1,
      "aufrufe": 2
     }
@@ -849,11 +849,6 @@
      "aufrufe": 5
     },
     {
-     "pfad": "/Denker/Erich-Fromm-Psychoanalyse-des-Faschismus",
-     "leser": 5,
-     "aufrufe": 5
-    },
-    {
      "pfad": "/Denker/Paul-Klee-Schoepferische-Konfession",
      "leser": 5,
      "aufrufe": 5
@@ -910,6 +905,11 @@
     },
     {
      "pfad": "/DenkerVita/Rainer-Rothfuss",
+     "leser": 4,
+     "aufrufe": 5
+    },
+    {
+     "pfad": "/DenkerVita/Udo-Marquardt",
      "leser": 4,
      "aufrufe": 5
     }
