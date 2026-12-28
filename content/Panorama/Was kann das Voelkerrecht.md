@@ -312,6 +312,7 @@ Die zweite Antwort sucht den Boden in der Wirtschaft. Sie hat Gewicht und Lücke
 - **[[WDR Europaforum — Out of order Voelkerrecht#Reform Wer soll anfangen, wenn nicht Europa?|Wolfgang Kaleck]]:** Auf der Bereitschaft zum Verzicht. Wer mit Afrika, Asien und Lateinamerika ernsthaft reden will, muss Vorrechte abgeben, auch in der Weltwirtschaft.
 - **[[Vijay Prashad — Marxismus als Methode#„Eine großartige Idee" — das Völkerrecht|Vijay Prashad]]:** Auf der Charta selbst, weil sie ein Vertrag ist. Gebrochen werde sie ständig, nur nicht von Sambia, Simbabwe oder Jamaika.
 - **[[Arnaud Orain — Kapitalismus der Endlichkeit#Fünf Jahrhunderte Pendel|Arnaud Orain]]:** Auf einer Phase. Offene Märkte unter einer Vormacht und geschlossene Reiche wechseln sich seit Jahrhunderten ab, der jüngste Bruch liege in den 2010er Jahren.
+- **[[Souleymane Bachir Diagne — Der Philosoph als Uebersetzer#Ein Recht, drei Wörter|Souleymane Bachir Diagne]]:** Auf einer Verhandlung, die er sich nach dem Modell der Übersetzung denkt. Die Menschenrechtserklärung von 1948 sei universal, weil Menschen mit ihren Unterschieden um einen gemeinsamen Text gestritten hätten; der größte Teil Afrikas, das räumt er ein, war damals noch nicht entkolonisiert.
 
 > [!question] Die Reibung
 > Goldmann sagt, ohne Gleichheit trägt es nicht. Ambos sagt, die Schwächeren brauchen es und müssen es darum schützen. Safferling besteht darauf, dass es gilt, gleich wer es trägt. *Wenn morgen ein kleiner Staat überfallen wird, welcher dieser drei Sätze bringt ihm Hilfe? Und wenn erst die Gleichheit kommen muss: Was gilt bis dahin?*
@@ -340,6 +341,7 @@ Die zweite Antwort sucht den Boden in der Wirtschaft. Sie hat Gewicht und Lücke
 | 25.12.2026 | [[Ronald Ofteringer — Die Welt in Truemmern#Nachbesprechung\|Ronald Ofteringer — Die Welt in Trümmern]] | *Hilft es, den Bruch zu benennen?*: der Halbsatz „im Rahmen des Rechts“, 2001 und 2023 · Ofteringer als Stimme |
 | 27.12.2026 | [[Michael Kirby — Nordkorea und unser Dilemma#Nachbesprechung\|Michael Kirby — Nordkorea und unser Dilemma]] | *Wer setzt es durch?*: was aus den Empfehlungen der Nordkorea-Kommission wurde (OHCHR 2025, Abstimmung 16.12.2026) · *Wann ist es Völkermord?*: Kirby als Stimme |
 | 28.12.2026 | [[Zeitgeist/Ines Schwerdtner — Woran wir uns gewoehnt haben#Stumpft Wiederholung ab?\|Ines Schwerdtner — Woran wir uns gewöhnt haben]] | *Hilft es, den Bruch zu benennen?*: Wiederholung mildert das moralische Urteil (Effron 2022, Pillai u. a. 2023), Aussprechen beugt vor (Mattavelli & Effron 2026) · Schwerdtner als Stimme |
+| 28.12.2026 | [[Souleymane Bachir Diagne — Der Philosoph als Uebersetzer#Ein Recht, drei Wörter\|Souleymane Bachir Diagne — Der Philosoph als Übersetzer]] | *Worauf ruht es?*: das Wort „Recht“ auf Wolof, drei Wörter mit drei Bedeutungen, und die Erklärung von 1948 als Verhandlung · Diagne als Stimme |
 
 ---
 

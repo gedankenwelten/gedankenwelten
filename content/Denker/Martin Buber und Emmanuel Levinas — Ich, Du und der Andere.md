@@ -232,7 +232,7 @@ Ricœur hält in einer Formel zusammen, was Buber und Levinas trennt: das Selbst
 
 ### → [[Souleymane Bachir Diagne — Der Philosoph als Uebersetzer]]
 
-Diagne legt den blinden Fleck frei, den die Soirée nur streift: Levinas kann den Anderen im Singular denken, die Anderen im Plural kaum, und fremde Kulturen erklärt er herablassend zu „Tänzerkulturen". Diagnes Gegenmittel ist ausgerechnet Bubers Kategorie — *„Universalität nur, wenn Reziprozität und Gleichwertigkeit im Spiel sind."* Die Asymmetrie mag vor einem einzelnen Gesicht tragen; zwischen Kulturen braucht sie die Augenhöhe, die Levinas Buber vorwarf.
+Diagne legt den blinden Fleck frei, den die Soirée nur streift: Levinas kann den Anderen im Singular denken, die Anderen im Plural kaum, und über Südafrikaner, die auf Beerdigungen tanzen, sprach er herablassend von einer „tanzenden Zivilisation“. Diagnes Gegenmittel ist ausgerechnet Bubers Kategorie — Universal ist für ihn nur, worin „Gegenseitigkeit und Gleichwertigkeit im Spiel sind“. Die Asymmetrie mag vor einem einzelnen Gesicht tragen; zwischen Kulturen braucht sie die Augenhöhe, die Levinas Buber vorwarf.
 
 ### → [[Ernst Tugendhat — Unsere Angst vor dem Tod]]
 

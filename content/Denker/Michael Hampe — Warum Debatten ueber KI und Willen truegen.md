@@ -318,7 +318,7 @@ Hier steht die These, gegen die Hampe den ganzen Abend argumentiert, in Lucs eig
 
 ### → [[Souleymane Bachir Diagne — Der Philosoph als Uebersetzer|Diagne — Der Philosoph als Übersetzer]]
 
-Hampes Test aus Taipeh hat einen afrikanischen Zwilling. Alexis Kagame erklärte das Cogito für unübersetzbar ins Kinyarwanda, Marchal und Wenzel finden im klassischen Chinesisch kein Problem der Willensfreiheit. Beide Male zeigt die Übersetzung, dass ein Grundbegriff ein Stück Grammatik ist. Die Folgerungen gehen auseinander. Hampe nennt den abstrakten Gegenstand mit Roy Wagner ein „Produkt einer Übersetzungsnot“ und misstraut ihm. Diagne nennt dieselbe Not das laterale Universale und will es ausdrücklich: Die Übersetzung ist für ihn die Arbeit, in der das Gemeinsame entsteht.
+Hampes Test aus Taipeh hat einen afrikanischen Zwilling. Alexis Kagame hielt fest, dass „sein“ im Kinyarwanda immer eine Ergänzung braucht, und Diagne zeigt daran, wie schwer Descartes' „Ich denke, also bin ich“ dort wiederzugeben ist. Marchal und Wenzel finden in der klassischen chinesischen Philosophie kein Problem der Willensfreiheit. Beide Male zeigt die Übersetzung, wie viel an einem Grundbegriff aus der eigenen Sprache und Tradition kommt. Und beide Male kann aus der Not etwas Gemeinsames werden, so unsere Einordnung: bei Hampe mit Roy Wagner der abstrakte Gegenstand, das „Produkt einer Übersetzungsnot“, bei Diagne das laterale Universale, das für ihn Übersetzung heißt.
 
 ### → [[Zhao Tingyang — Verbales Denken und Neo-Aufklaerung|Zhao Tingyang — Verbales Denken]]
 

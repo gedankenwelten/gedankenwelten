@@ -327,7 +327,7 @@ Zwei Ideenhistoriker aus Indien, eine Urszene. Mishra findet das Ressentiment de
 
 ### → [[Souleymane Bachir Diagne — Der Philosoph als Uebersetzer|Souleymane Bachir Diagne — Der Philosoph als Übersetzer]]
 
-Die Stimme aus dem Feld, die Zachariahs Befund am nächsten kommt und seinen Schluss nicht teilt. Diagne hält den strategischen Essentialismus in der Zeit der Dekolonisierung für legitim; heute aber sei die Behauptung radikaler Andersheit „zum Ferment aller Fundamentalismen“ geworden („Der Streit unter Freunden“). Mit Césaires Austrittsbrief von 1956 erinnert er zugleich daran, warum der antikoloniale Verdacht gegen den Universalismus berechtigt war. Sein „laterales Universales“ liegt, so unsere Einordnung, zwischen Zachariahs abstraktem Menschen und dem Volk, das er angreift.
+Die Stimme aus dem Feld, die Zachariahs Befund am nächsten kommt und seinen Schluss nicht teilt. Diagne liest den Anthropologen Jean-Loup Amselle vor: In der Zeit der Dekolonisierung sei der Angriff auf den Universalismus berechtigt gewesen, heute lasse sich die Behauptung radikaler Andersheit als „Ferment aller Fundamentalismen“ lesen. Er stimme Amselle mehr zu, als der wisse, sagt Diagne dazu („Der Streit unter Freunden“). Mit Césaires Austrittsbrief von 1956 erinnert er zugleich daran, warum der antikoloniale Verdacht gegen den Universalismus berechtigt war. Sein „laterales Universales“ liegt, so unsere Einordnung, zwischen Zachariahs abstraktem Menschen und dem Volk, das er angreift.
 
 ### → [[Silvia Rivera Cusicanqui — Dekolonisierung und lo Chixi|Silvia Rivera Cusicanqui — Dekolonisierung und lo Ch'ixi]]
 

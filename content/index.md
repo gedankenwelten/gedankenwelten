@@ -60,15 +60,15 @@ Die Gedankenwelten (luc)
 >
 > Warum halten Menschen eine Ordnung aufrecht, die ihnen schadet? Gramsci fand in arbeitenden Menschen zwei Auffassungen der Welt, eine geliehene und eine eigene. Die eigene bleibt oft stumm.
 
+> **28.12.** — [[Denker/Souleymane Bachir Diagne — Der Philosoph als Uebersetzer|Souleymane Bachir Diagne — Der Philosoph als Übersetzer]]
+>
+> Keine Sprache steht über den anderen. Was allen gemeinsam ist, muss zwischen ihnen entstehen, sagt der Philosoph Souleymane Bachir Diagne, und nennt diese Arbeit Übersetzung.
+
 > **28.12.** — [[Denker/Carlo Cipolla — Die fünf Gesetze der Dummheit|Carlo Cipolla — Die fünf Gesetze der Dummheit]]
 >
 > Ein Wirtschaftshistoriker schreibt als Scherz die Gesetze der Dummheit auf: Wer anderen schadet, ohne selbst etwas davon zu haben, ist gefährlicher als jeder Bandit.
 
-> **28.12.** — [[Denker/Zhao Tingyang — Verbales Denken und Neo-Aufklaerung|Zhao Tingyang — Verbales Denken und Neo-Aufklärung]]
->
-> Unsere Sprache denkt in Dingen, die Welt geschieht in Vorgängen. Zhao Tingyang sucht ein Denken in Verben und findet am Anfang der Sprache ein einziges Wort: nicht.
-
-> → *39 weitere in* [[Denker]]
+> → *40 weitere in* [[Denker]]
 
 ### Panorama
 

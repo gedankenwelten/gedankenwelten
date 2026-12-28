@@ -3130,7 +3130,11 @@ tags:
 |---|---|
 | **Vortrag / Video** | [Souleymane Bachir Diagne: "The Philosopher as Translator"](https://www.youtube.com/watch?v=5yQdiZ9t3Yo) |
 | **Notiz** | [[Souleymane Bachir Diagne — Der Philosoph als Uebersetzer]] |
-| **Transkript** | `Gedankenwelten/Transkripte/Diagne_Philosopher_Translator_Transkript.txt` |
+| **Transkript** | `Gedankenwelten/Transkripte/Diagne_Philosopher_Translator_Transkript.txt` (seit 28.12.2026 aus eigener Whisper-Abschrift) |
+| **Levinas** | [Humanisme de l'autre homme, „Avant la culture“ (PDF)](https://monoskop.org/images/d/d3/Levinas_Emmanuel_Humanisme_de_l_autre_homme_1987.pdf) · [Interviewstelle bei Moten](https://api.pageplace.de/preview/DT0400.9780822371977_A35679661/preview-9780822371977_A35679661.pdf) |
+| **Husserl** | [Wiener Vortrag 1935](https://www.hs-augsburg.de/~Harsch/germanica/Chronologie/20Jh/Husserl/hus_kris.html) · [Moran & Steinacher zum Brief an Lévy-Bruhl](https://dermotmoran.com/wp-content/uploads/2015/03/A_2008_Husserls-Letter-to-Levy-Bruhl-Introduction1.pdf) |
+| **Kagame** | [La philosophie bantu-rwandaise de l'Être, 1956](https://www.kaowarsom.be/en/memoir_155) |
+| **Weitere** | [Césaire an Thorez](https://lmsi.net/Lettre-a-Maurice-Thorez) · [Amselle 2015](https://doi.org/10.3917/rpre.195.0035) · [Menschenrechtserklärung auf Wolof](http://efele.net/udhr/d/udhr_wol.txt) · [Diagne und Delecroix, Esprit](https://esprit.presse.fr/actualites/vincent-delecroix-et-souleymane-bachir-diagne/la-traduction-et-les-tensions-de-l-universel-45774) |
 
 ## Suraj Yengde — Annihilation of Caste (Radical Books Collective 2021)
 

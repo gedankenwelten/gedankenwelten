@@ -344,7 +344,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/David Chalmers|David Chalmers]]** — Philosoph des Geistes; Hard Problem of Consciousness, Panpsychismus, Extended Mind
 
-**[[DenkerVita/Souleymane Bachir Diagne|Souleymane Bachir Diagne]]** — Senegalesischer Philosoph, Columbia University; Übersetzung als ethische Gastfreundschaft, lateraler Universalismus „von unten", Philosophie im Islam, afrikanische Kunst als Denkform, Ubuntu
+**[[DenkerVita/Souleymane Bachir Diagne|Souleymane Bachir Diagne]]** — Senegalesischer Philosoph, emeritiert an der Columbia University; Übersetzen als Gastfreundschaft, ein Universales zwischen gleichrangigen Sprachen, Philosophie im Islam
 
 **[[DenkerVita/Klaus Doerre|Klaus Dörre]]** — Industriesoziologe, Professor Jena (2005–2025); Kapitalistische Landnahme, Prekarisierung, Konfliktpartnerschaft, arbeitende Klassen; Mitbegründer DFG-Kollegforschungsgruppe „Postwachstumsgesellschaften" mit Hartmut Rosa; Klassenkritik aus Betriebsrealität
 

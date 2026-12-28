@@ -243,7 +243,7 @@ Wer sagt am Dienstag zu, und wer kommt am Samstag? Ricœurs *ipse*, die Selbsthe
 Ricœurs ungelöster Zwiespalt zwischen Pazifismus und Verteidigung durch das Recht lebt in der ZDF-Reportage in vier Menschen weiter, am deutlichsten bei einem Achtzehnjährigen, dessen „Idealistenherz“ sagt, Militär sei nie wieder notwendig, und dessen „realistischer Gedanke“ eine freiwillige Armee für den Notfall.
 
 ### → [[Souleymane Bachir Diagne — Der Philosoph als Uebersetzer]]
-Diagne nennt sich „Schüler von Ricœur" und übernimmt von ihm die Übersetzung als *Trauerarbeit*: Man beginnt mit dem Wissen, dass es nicht geht, und übersetzt trotzdem. In unserer Lesart ist das Ricœurs zweite Naivität, auf die Sprache angewandt.
+Der senegalesische Philosoph Souleymane Bachir Diagne übernimmt von Ricœur die Übersetzung als *Trauerarbeit*: Man beginnt mit dem Wissen, dass es nicht geht, und übersetzt trotzdem. In unserer Lesart ist das Ricœurs zweite Naivität, auf die Sprache angewandt.
 
 ### → [[Fabian Bernhardt - Ist die Rache der Ursprung der Moral]]
 Bernhardt zitiert Ricœur: „Die Gerechtigkeit ist häufiger das, was fehlt — und das Unrecht das, was herrscht." Dasselbe sagt Ricœur 1994 selbst — der erste Zugang zur Gerechtigkeit ist die Empörung über das Ungerechte, nicht die Theorie des Gerechten.
