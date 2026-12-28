@@ -184,7 +184,7 @@ Mausfeld beschreibt, wie Meinung gelenkt wird, und die Spanne der Tschernobyl-Za
 
 ### → [[Carlo Cipolla — Die fünf Gesetze der Dummheit]]
 
-Wem nützt die Metrik? Die Frage gilt, so unsere Lesart, beiden Seiten: der Rechnung Tote je Kilowattstunde ebenso wie der höchsten Opferzahl. Wer eine Zahl wählt, weil sie der eigenen Sache dient, handelt in Cipollas Raster als Bandit. Dumm im Sinne Cipollas wäre erst, wer die Rechnung ohne jeden eigenen Vorteil weiterträgt, und das kann jedem passieren, der eine Zahl teilt, ohne sie zu prüfen.
+Wem nützt die Metrik? Die Frage gilt, so unsere Lesart, beiden Seiten: der Rechnung Tote je Kilowattstunde ebenso wie der höchsten Opferzahl. Wer eine Zahl wählt, weil sie der eigenen Sache dient, handelt in Cipollas Raster als Bandit. Dumm im Sinne Cipollas wäre erst, wer die Rechnung ohne jeden eigenen Vorteil weiterträgt, und das kann jedem passieren, der eine Zahl teilt, ohne sie zu prüfen (unsere Lesart, bei Cipolla ist man dumm geboren).
 
 ---
 

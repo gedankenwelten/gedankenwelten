@@ -24,6 +24,10 @@ Die Gedankenwelten (luc)
 
 ### Denker
 
+> **28.12.** — [[Denker/Carlo Cipolla — Die fünf Gesetze der Dummheit|Carlo Cipolla — Die fünf Gesetze der Dummheit]]
+>
+> Ein Wirtschaftshistoriker schreibt als Scherz die Gesetze der Dummheit auf: Wer anderen schadet, ohne selbst etwas davon zu haben, ist gefährlicher als jeder Bandit.
+
 > **28.12.** — [[Denker/Zhao Tingyang — Verbales Denken und Neo-Aufklaerung|Zhao Tingyang — Verbales Denken und Neo-Aufklärung]]
 >
 > Unsere Sprache denkt in Dingen, die Welt geschieht in Vorgängen. Zhao Tingyang sucht ein Denken in Verben und findet am Anfang der Sprache ein einziges Wort: nicht.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > An einem Donnerstag rät Rilke einem Fremden, die Fragen zu leben. Am Samstag gesteht er, wie sehr er sich fürchtet. Was aus Angst werden kann, hundert Jahre nach seinem Tod.
 
-> **27.12.** — [[Denker/Susan Sontag — Das Leiden anderer betrachten|Susan Sontag — Das Leiden anderer betrachten]]
->
-> Bilder betäuben, schrieb Susan Sontag. Dreißig Jahre später fragte sie sich selbst: Stimmt das? Was wir tun, wenn wir fremdem Leid zusehen, und was uns dabei wirklich stumpf macht.
-
-> → *35 weitere in* [[Denker]]
+> → *36 weitere in* [[Denker]]
 
 ### Panorama
 

@@ -311,7 +311,7 @@ Landemore verlangt für Bürgerräte einklagbare Macht, sonst hänge alles am Wi
 
 ### → [[Denker/Carlo Cipolla — Die fünf Gesetze der Dummheit#Gesetz 2 — Dummheit ist unabhängig von anderen Eigenschaften|Carlo Cipolla — Die fünf Gesetze der Dummheit]]
 
-Ein Scherz als Gegenprobe. Nach Cipollas zweitem Gesetz ist der Anteil der Dummen in jeder Gruppe gleich, bei den Angestellten einer Universität wie bei den Nobelpreisträgern. Dann holt die Gabel so viele heraus wie der Löffel. Wichtiger als die Auswahl wäre, wie schnell man jemanden wieder loswird, denn Macht vergrößert bei ihm den Schaden. Den Schluss auf Los und Wahl ziehen wir, Cipolla hat nichts gemessen, und die Forschung stützt sein Gesetz nur zum Teil.
+Ein Scherz als Gegenprobe. Nach Cipollas zweitem Gesetz ist der Anteil der Dummen in jeder Gruppe gleich, bei den Angestellten einer Universität wie bei den Nobelpreisträgern. Dann holt die Gabel so viele heraus wie der Löffel. Wichtiger als die Auswahl wäre, wie schnell man jemanden wieder loswird, denn Macht vergrößert bei ihm den Schaden. Über die Wahl sagt Cipolla es selbst: Sie halte den Anteil der Dummen unter den Mächtigen stabil, wie früher Klasse und Kaste. Den Schluss auf das Los ziehen wir. Gemessen hat er nichts, und die Forschung stützt sein Gesetz nur zum Teil.
 
 ---
 

@@ -216,11 +216,11 @@ El-Mafaalani beschreibt eine Gesellschaft, die strukturell die Natalität verwei
 
 ### → [[Dietrich Bonhoeffer — Theorie der Dummheit]]
 
-Beide suchen das Böse nicht zuerst in der Bosheit. Bonhoeffer fragt, wie Macht einem Menschen die innere Selbständigkeit raubt, und nennt das Dummheit. Arendt spricht bei Eichmann von Gedankenlosigkeit und trennt sie ausdrücklich von der Dummheit. In der Sache liegen sie trotzdem nah beieinander, denn auch Bonhoeffer meint keinen Mangel an Verstand.
+Beide suchen das Böse nicht zuerst in der Bosheit. Bonhoeffer fragt, wie Macht einem Menschen die innere Selbständigkeit raubt, und nennt das Dummheit. Arendt spricht bei Eichmann von Gedankenlosigkeit und trennt sie in ihrem Buch von der Dummheit. In der Sache liegen sie nah beieinander, denn auch Bonhoeffer meint keinen Mangel an Verstand.
 
 ### → [[Carlo Cipolla — Die fünf Gesetze der Dummheit]]
 
-Cipolla klassifiziert Dummheit als strukturelle Eigenschaft — unabhängig von Bildung, Klasse, Absicht. Arendt liefert die politische Tiefendimension: Dummheit im Sinne von Gedankenlosigkeit ist nicht nur ärgerlich, sie ist gefährlich. Cipollas Dummling tut Schaden ohne Eigennutz — Arendts Eichmann tut Schaden ohne Nachdenken. Die Schnittmenge ist erschreckend groß.
+Für Cipolla ist Dummheit im Scherz angeboren und in jeder Gruppe gleich häufig; dumm ist, wer anderen schadet, ohne selbst etwas davon zu haben. Arendt meinte eine andere: „Eichmann war ganz intelligent, aber diese Dummheit hatte er“, sagte sie 1964 [im Gespräch mit Joachim Fest](https://www.hannaharendt.net/index.php/han/article/view/114/194), den Unwillen, sich vorzustellen, was mit dem anderen ist. Cipolla fragt nach dem Schaden, Arendt nach dem ausgebliebenen Denken.
 
 ### → [[Vipassana — Zehn Tage]]
 

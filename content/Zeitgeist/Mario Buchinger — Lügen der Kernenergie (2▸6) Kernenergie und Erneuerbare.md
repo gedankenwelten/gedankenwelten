@@ -184,7 +184,7 @@ Bonhoeffer beschreibt eine Dummheit, die mit dem Verstand wenig zu tun hat: Tats
 
 ### → [[Carlo Cipolla — Die fünf Gesetze der Dummheit]]
 
-Wer bewusst einen irreführenden Ausschnitt verbreitet, um eine Position zu stützen, handelt nach Cipolla als Bandit: Er will damit etwas gewinnen. Gefährlicher ist nach Cipollas Logik, wer dieselbe Grafik ohne jeden Vorteil weiterteilt und damit auch sich selbst schadet. Das ist keine Gruppe, sondern eine Handlung, die jedem unterlaufen kann, auch auf der Seite, die gerade recht hat.
+Wer bewusst einen irreführenden Ausschnitt verbreitet, um eine Position zu stützen, handelt nach Cipolla als Bandit: Er will damit etwas gewinnen. Gefährlicher ist nach Cipollas Logik, wer dieselbe Grafik ohne jeden Vorteil weiterteilt. Cipolla hielte ihn für dumm geboren. Wir sehen darin eine Handlung, die jedem unterlaufen kann, auch auf der Seite, die gerade recht hat.
 
 ### → [[Rainer Mausfeld — Warum schweigen die Lämmer]]
 

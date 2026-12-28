@@ -3,7 +3,9 @@ title: Carlo Cipolla — Die fünf Gesetze der Dummheit
 description: "Ein Wirtschaftshistoriker schreibt als Scherz die Gesetze der Dummheit auf: Wer anderen schadet, ohne selbst etwas davon zu haben, ist gefährlicher als jeder Bandit."
 raetsel: "Er sägt am eigenen Ast. Der Dieb hätte wenigstens das Holz mitgenommen."
 date: 2026-03-22
-aktualisiert: 2026-10-14
+aktualisiert: 2026-12-28
+modernisiert: 2026-12-28
+originalsprache: en
 tags:
   - denker
   - philosophie
@@ -36,30 +38,25 @@ aliases:
 </details>
 
 > [!abstract] Worum es geht
-> 1976 verschickt ein angesehener Wirtschaftshistoriker an Freunde einen Scherz: fünf Gesetze der menschlichen Dummheit, samt Koordinatensystem. Dumm ist darin, wer anderen schadet, ohne selbst etwas davon zu haben, und genau das macht ihn gefährlicher als jeden Banditen, denn mit dem kann man wenigstens rechnen. Die Note zeigt das Modell, die fünf Gesetze in Cipollas Wortlaut, und wo der Witz trägt und wo er aufhört.
+> 1976 verschickt ein angesehener Wirtschaftshistoriker an Freunde einen Scherz: fünf Gesetze der menschlichen Dummheit, samt Koordinatensystem. Dumm ist darin, wer anderen schadet, ohne selbst etwas davon zu haben, und genau das macht ihn gefährlicher als jeden Banditen, denn mit dem kann man wenigstens rechnen. Die Note zeigt das Modell, die fünf Gesetze, und wo der Witz trägt und wo er kippt.
 >
-> Gut dreißig Jahre früher hatte **[[Dietrich Bonhoeffer — Theorie der Dummheit|Dietrich Bonhoeffer]]** dieselbe Warnung aufgeschrieben: Dummheit sei gefährlicher als Bosheit. Er stellte aber die andere Frage, nicht *was* Dummheit anrichtet, sondern *wie* ein Mensch dumm wird. Wer beide liest, hat das ganze Bild.
+> Gut dreißig Jahre früher hatte **[[Dietrich Bonhoeffer — Theorie der Dummheit|Dietrich Bonhoeffer]]** dieselbe Warnung aufgeschrieben: Dummheit sei gefährlicher als Bosheit. Cipolla fragt, was sie anrichtet, Bonhoeffer, wie ein Mensch dumm wird. Am besten liest man beide.
 
-Quelle: *The Basic Laws of Human Stupidity* (Essay, 1976; italienisch in *Allegro ma non troppo*, Il Mulino 1988; deutsch als „Die Prinzipien der menschlichen Dummheit“ in *Allegro ma non troppo*, Wagenbach) · [englischer Text, frei zugänglich](https://web.archive.org/web/20130216132858/http://www.cantrip.org/stupidity.html)
+Quelle: Carlo M. Cipolla, *The Basic Laws of Human Stupidity*, 1976 als Privatdruck, vollständig bei Il Mulino, Bologna 2011 (ISBN 978-88-15-23381-3); die Seitenzahlen folgen dieser Ausgabe · deutsch als „Die Prinzipien der menschlichen Dummheit“ in [*Allegro ma non troppo*](https://www.genialokal.de/Suche/?q=9783803111975), Wagenbach
+Frei zugänglich, aber gekürzt: [englische Netzfassung](https://web.archive.org/web/20130216132858/http://www.cantrip.org/stupidity.html). Es fehlen Vorwort, Einleitung, zwei Kapitel, die Fußnoten und der Anhang.
 Erklärvideo: [Cipollas 5 Gesetze der Dummheit — Sprouts](https://www.youtube.com/watch?v=Yw04lEddNUY) (5 Min., CC BY)
 Forschung: [Marcelo Kuperman — The destructive effect of human stupidity](https://www.youtube.com/watch?v=XB48CH7fxNs) (Kolloquium, IFT São Paulo 2022, englisch) → Abschnitt „Was passiert, wenn man Cipolla durchrechnet“
 
-*Eine frühere Fassung folgte einem längeren Erklärvideo eines namenlosen Kanals. Was davon nicht von Cipolla stammt, ist jetzt als solches gekennzeichnet oder entfallen; die Zitate sind am Essay geprüft.*
+*Im Original auf Englisch. Die Zitate haben wir übersetzt.*
+
+*Am 28.12.2026 am vollständigen Essay neu geschrieben. In der alten Fassung standen falsche Zitate und falsche Aussagen über Cipolla; welche, steht unter [[#Was hier falsch stand]].*
 
 > [!info] Wer spricht?
-> **Carlo Maria Cipolla** (*15. August 1922, Pavia — 5. September 2000, Pavia*) — Wirtschaftshistoriker von internationalem Rang, dessen ernsthaftestes Werk über Dummheit als privater Witz begann.
+> **Carlo M. Cipolla** (*15. August 1922, Pavia — 5. September 2000, Pavia*) war Wirtschaftshistoriker. Eigentlich wollte er Geschichte und Philosophie am Gymnasium unterrichten, dann schickte ihn ein Lehrer in die Archive von Pavia. Er lehrte in Catania, Venedig, Turin und Pavia, dazu von 1959 bis 1991 als Professor in Berkeley, später auch in Florenz und Pisa. 1995 bekam er den Balzan-Preis für Wirtschaftsgeschichte.
 >
-> Aufgewachsen in Norditalien, wollte er zunächst Philosophie und Geschichte in einer Schule unterrichten. Stattdessen entdeckte er in Pavia die Wirtschaftsgeschichte — und verließ Italien nach dem Abschluss (1944) für Studienaufenthalte in Paris und an der LSE. Seine Prägung: Wirtschaft nie ohne Menschen zu denken; Zahlen immer als Ausdruck menschlichen Handelns zu lesen. Dieser Blick sollte seine gesamte Karriere bestimmen.
+> Geschrieben hat er über Schießpulver und Segelschiffe (*Guns and Sails*, 1965), über die mechanische Uhr (*Clocks and Culture*, 1967) und über die Pest in Prato (*Cristofano and the Plague*, 1973). Dahinter stand oft dieselbe Frage: Woran wachsen Gesellschaften, und woran verfallen sie?
 >
-> Von Catania über Venedig und Turin landete er 1957 als Gastprofessor an der UC Berkeley — und blieb für Jahrzehnte: Sommer in Pavia, Herbst in Berkeley, die gesamte westliche Welt als sein Territorium. Er wurde Mitglied der American Academy of Arts and Sciences, erhielt 1995 den renommierten Balzan-Preis für Wirtschaftsgeschichte.
->
-> Sein ernsthaftes Werk umfasst Bücher über Schießpulver und Segelschiffe als Triebkräfte europäischer Expansion (*Guns, Sails, and Empires*, 1965), über mechanische Uhren als kulturelle Revolution (*Clocks and Culture*, 1967) und über Pest als Prüfung öffentlicher Institutionen (*Cristofano and the Plague*, 1973). Kurzum: ein Denker, dem es immer darum ging, wie Gesellschaften aufsteigen — und warum sie fallen.
->
-> 1976 ließ sein Verlag Il Mulino ein Bändchen in wenigen hundert Exemplaren für Freunde drucken, auf Englisch und unter dem scherzhaften Impressum „The Mad Millers“ (*il mulino* ist die Mühle). Titel: *The Basic Laws of Human Stupidity*. Gedacht als Witz. Erschienen in der Wirklichkeit als das schärfste Modell, das je über menschliches Versagen geschrieben wurde.
->
-> Die erste autorisierte Veröffentlichung in Buchform erfolgte 1988 im Rahmen von *Allegro ma non troppo* — ein Bestseller, laut Verlag über eine halbe Million Exemplare in mehr als zehn Sprachen. 2019 schrieb Nassim Nicholas Taleb das Vorwort zur neuen englischen Ausgabe: *„Ein meisterhaftes Buch.“*
->
-> Kernkonzepte: Vier-Quadranten-Modell, Fünf Gesetze der Dummheit, Asymmetrie-Problem, Zivilisationsverfall durch Kompositionsverschiebung
+> 1976 druckte ihm sein Verlag Il Mulino ein Bändchen in wenigen hundert Exemplaren für Freunde, auf Englisch, unter dem Scherznamen „The Mad Millers“ (*il mulino* ist die Mühle). Übersetzen lassen wollte Cipolla es lange nicht. Erst 1988 erschien es auf Italienisch in *Allegro ma non troppo* und wurde ein Bestseller, laut Verlag mit einer halben Million verkaufter Exemplare. Zur amerikanischen Ausgabe von 2021 schrieb Nassim Nicholas Taleb das Vorwort; mit seinem Urteil „a masterly book“ wirbt der Verlag.
 >
 > → [[DenkerVita/Carlo Cipolla|DenkerVita]]
 
@@ -67,98 +64,65 @@ Forschung: [Marcelo Kuperman — The destructive effect of human stupidity](http
 
 ## Inhalt
 
-### Ausgangspunkt: Dummheit als analytische Kategorie, nicht als Schimpfwort
+### Ein Scherz mit Vorwort
 
-Cipolla beginnt mit einem Akt der Begriffsklärung, der den gesamten Essay trägt: Er benutzt das Wort *dumm* nicht moralisch, nicht emotional, nicht als Beleidigung. Er definiert es *funktional* — durch die Wirkungsstruktur einer Handlung, nicht durch den IQ oder die Bildung einer Person.
+Das Buch wende sich nicht an Dumme, steht im Vorwort, das Cipolla im Namen der verrückten Müller schrieb, sondern an Leute, die gelegentlich mit Dummen zu tun haben. Dass keiner der Beschenkten selbst zu ihnen gehöre, müsse man eigentlich nicht erwähnen. Aber besser, man tue es (S. 9).
 
-Diese Verschiebung ist der entscheidende Schritt. Sie erlaubt ihm, ein analytisches Werkzeug zu bauen, das auf jeden Menschen anwendbar ist — unabhängig von Status, Intelligenz oder Absicht. Was zählt, ist nicht wer jemand ist, sondern was seine Handlungen bewirken.
+So geht es weiter. Würmer und Elefanten hätten ihr tägliches Maß an Leid zu tragen, nur der Mensch bekomme eine Extraportion, und zwar von einer Gruppe innerhalb der eigenen Art. Sie sei mächtiger als die Mafia, der militärisch-industrielle Komplex oder der internationale Kommunismus. Mit Zynismus habe sein Büchlein nichts zu tun, versichert er, nicht mehr als ein Buch über Mikrobiologie (S. 15 f.).
 
-> [!note] Eigene Einschätzung
-> Das ist Cipollas wichtigstes methodisches Geschenk: Er nimmt einem das Werkzeug weg, mit dem man sich selbst immer herausnimmt. Dummheit ist kein Merkmal der anderen Leute. Sie ist eine Verhaltensstruktur, in die jeder geraten kann — unter Druck, Angst, Erschöpfung, Groupthink. Die funktionale Definition zwingt zur Selbstreflexion: *Welche meiner Handlungen fallen in welchen Quadranten?*
+Wer Cipolla zitiert, sollte diesen Ton im Ohr haben. Ein Gelehrter spielt hier den Gelehrten, mit Gesetzen, griechischem Buchstaben und Kurven. Manches meint er trotzdem ernst, und er sagt nicht immer, was.
 
----
-
-### Das Koordinatensystem — das eigentliche Werkzeug
+### Das Koordinatenkreuz
 
 [▶ 1:31](https://www.youtube.com/watch?v=Yw04lEddNUY&t=91)
 
-Bevor die fünf Gesetze Sinn ergeben, braucht es Cipollas Grundmodell: ein Koordinatensystem mit zwei Achsen.
+Tom tut etwas, das Dick betrifft. Was hat Tom davon, was hat Dick davon? Mehr braucht Cipolla nicht. Auf der waagerechten Achse steht Toms Gewinn oder Verlust, auf der senkrechten der von Dick, und jede Handlung wird ein Punkt.
 
-**X-Achse:** Nutzen oder Schaden, den eine Handlung dem Handelnden *selbst* bringt
-**Y-Achse:** Nutzen oder Schaden, den sie *anderen* bringt
+![[assets/Carlo-Cipolla-Die-fuenf-Gesetze-der-Dummheit-koordinatenkreuz.png|Schaubild eines Achsenkreuzes. Waagerecht: Verlust oder Gewinn für mich. Senkrecht: Gewinn oder Verlust für die anderen. Oben rechts steht Intelligent, beide gewinnen. Oben links Hilflos, andere gewinnen, ich verliere. Unten rechts Bandit, ich gewinne, andere verlieren. Unten links Super-dumm, alle verlieren, auch ich. Auf der unteren Hälfte der senkrechten Achse liegt ein dicker Balken, Dumm: andere verlieren, ich habe nichts davon, hier sitzen die meisten. Eine gestrichelte Diagonale von oben links nach unten rechts trennt Gewinn und Verlust in der Summe. Auf ihr liegt der perfekte Bandit, der 100 Pfund gewinnt, die ein anderer verliert. Dicht neben dem Balken der Dummen liegt der General, der für einen Orden alles verwüstet.|700]]
 
-Das ergibt vier Quadranten und vier Grundtypen menschlichen Handelns:
+*Cipollas drei Abbildungen in einer. Es ist ein Denkbild, gemessen ist darin nichts: Wo genau der General liegt, haben wir geschätzt. Nach Cipolla 1976, Abb. 1 bis 3. Grafik: Gedankenwelten, CC BY-SA 4.0.*
 
-| | **Anderen nützen** | **Anderen schaden** |
-|---|---|---|
-| **Sich selbst nützen** | **Intelligent** | **Bandit** |
-| **Sich selbst schaden** | **Hilflos** | **Dumm** |
+Zwei Regeln gehören dazu, und beide fehlen in der gekürzten Netzfassung. Auch Unterlassen zählt: Was ich für jemanden hätte tun können und nicht tat, steht in seiner Rechnung als entgangener Gewinn oder Verlust (S. 30). Und was etwas wert ist, bestimmt jeder für sich selbst. Tom schlägt Dick auf den Kopf und hat Freude daran. Er mag behaupten, Dick sei entzückt gewesen.
 
-Jeder Mensch bewegt sich in diesem Koordinatensystem — und wechselt im Laufe des Lebens die Position. Niemand ist rein einem Typ zuzuordnen. Mit einer Ausnahme: Der Dumme.
+> *„Ob der Schlag auf Dicks Kopf für Dick ein Gewinn oder ein Verlust war, hat Dick zu entscheiden und nicht Tom.“* (S. 32)
 
-> *„Die einzige wichtige Ausnahme von der Regel sind die Dummen: Sie zeigen gewöhnlich einen starken Hang zu vollkommener Beständigkeit, auf allen Feldern menschlichen Tuns.“*
+Viel Ärger komme daher, dass diese Regel der Fairness vergessen werde. Der Satz steht in einem Kapitel, das „Technisches Zwischenspiel“ heißt.
 
----
+### Vier Figuren
 
-### Die vier Typen in der Tiefe
+**Die Intelligenten** handeln so, dass beide Seiten gewinnen. Mit dem Schulzeugnis hat das nichts zu tun.
 
-#### Der Intelligente — seltener als man denkt
+**Die Banditen** gewinnen auf Kosten anderer. Der *perfekte* Bandit nimmt dir hundert Pfund und hat danach hundert Pfund mehr. Die meisten sind aber nicht perfekt. Sie richten mehr Schaden an, als ihnen die Beute einbringt. Wer dich für fünfzig Pfund umbringt, oder um mit deiner Frau ein Wochenende in Monte Carlo zu verbringen, steht für Cipolla dicht an der Grenze zur reinen Dummheit. Im selben Feld findet er *„Generäle, die gewaltige Zerstörung und unzählige Opfer verursachen und dafür eine Beförderung oder einen Orden bekommen“* (S. 43).
 
-Der Intelligente schafft Wert für sich *und* andere. Er ist der Motor einer funktionierenden Gesellschaft. Nicht wegen Altruismus, sondern weil sein Handeln so strukturiert ist, dass es Summen erhöht statt sie zu verringern.
+**Die Hilflosen** handeln so, dass andere gewinnen und sie selbst verlieren. Wichtig ist Cipolla, dass sie es selbst tun, eine Fußnote besteht darauf: Nehme *ich* dem anderen etwas weg, macht ihn das nicht hilflos, sondern mich zum Banditen (S. 36). Bringt ihr Handeln den anderen mehr, als es sie selbst kostet, vermehren sie sogar den Wohlstand aller (S. 61).
 
-Wichtige Nuance: Intelligent meint hier nicht Hochbegabt. Es meint: In dieser Situation so handeln, dass beide Seiten gewinnen.
+**Die Dummen** stehen im dritten Gesetz:
 
-#### Der Bandit — kalkulierbar und deshalb handhabbar
+> *„Ein dummer Mensch ist einer, der einem anderen oder einer Gruppe Verluste zufügt, ohne selbst etwas davon zu haben, und der dabei womöglich selbst noch verliert.“* (S. 36)
 
-Der Bandit nützt sich selbst auf Kosten anderer. Er ist der rationale Egoist der Ökonomie-Lehrbücher: berechnend, strategisch, vorhersehbar. Man kennt sein Motiv, kann Gegenmaßnahmen entwickeln, kann seine Logik nachvollziehen.
-
-> Cipolla betont: Der Bandit ist nicht das Schlimmste. Er ist *berechenbar*. Das ist sein entscheidender Unterschied zum Dummen.
-
-Man kann Cipollas Modell so lesen, dass der Homo oeconomicus — die Grundfigur des liberalen Wirtschaftsdenkens — als Bandit erscheint, sobald sein Gewinn auf Kosten anderer geht. Das ist zumindest noch eine strukturierte Schadensform.
-
-#### Der Hilflose — der unterschätzte vierte Typ
-
-Der Hilflose ist die philosophisch interessanteste und am wenigsten diskutierte Kategorie: Er nützt anderen, schadet sich selbst. Er ist nicht bösartig, nicht irrational im pathologischen Sinn. Aber er leidet unter einer Rationalität, die von Selbsterhaltung abgekoppelt ist.
-
-Wer fällt in diesen Quadranten?
-- Menschen, die ihre Zeit und Ressourcen geben, ohne Gegenseitigkeit einzufordern
-- Ausgebeutete, die mit ihrer eigenen Ausbeutung kooperieren — aus Loyalität, Gewohnheit oder Angst
-- Idealisten, die sich für Prinzipien opfern, die niemand sonst teilt
-- Institutionell in Positionen Platzierte, die strukturell Selbstschaden leisten müssen, um das System am Laufen zu halten
-
-Der Hilflose ist für Cipolla *systemisch gefährlich* — nicht weil er selbst Schaden anrichtet, sondern weil er durch seine Verluste den Banditen und Dummen ihren Spielraum verschafft. Wo Hilflose sich häufen, können Parasiten gedeihen.
-
-> [!note] Eigene Einschätzung
-> Der Hilflose ist die Kategorie, über die man am längsten nachdenken sollte — weil sie die unbequemste ist. Der Bandit und der Dumme sind die anderen. Der Hilflose bin ich, wenn ich aus Loyalität, Angst oder Nettigkeit Situationen toleriere, die mir und meinen Werten systematisch schaden. Cipolla sagt nicht, man solle aufhören zu helfen. Er sagt: *Hör auf, dir dabei selbst zu schaden.* Das ist eine andere Aussage.
+Die große Mehrheit sitzt nach Cipolla genau auf der senkrechten Achse. Diese Dummen schaden anderen, und für sie selbst springt nichts heraus, im Guten wie im Schlechten. Wer sich dabei auch noch selbst schadet, ist für ihn eine Steigerungsform, *super-stupid* (S. 44).
 
 > [!question] Weitergedacht
-> Wenn der Hilflose den Banditen Spielraum verschafft — *ist Großzügigkeit ohne Selbstschutz dann noch eine Tugend, oder schon ein Beitrag zum Schaden?*
-
-#### Der Dumme — das Unvorhersehbare
-
-Der Dumme schadet anderen *und* sich selbst — oder schadet anderen, ohne sich selbst zu nutzen. Es gibt kein erkennbares Motiv, keinen Plan, keine Absicht. Das ist Cipollas präzise Definition:
-
-> *„Ein dummer Mensch ist jemand, der anderen Schaden zufügt, ohne sich selbst dabei zu nutzen — oder der sich selbst schadet, während er anderen schadet.“*
-
-Der Dumme ist nicht böse. Er ist nicht opportunistisch. Er schafft Schaden wie ein strukturelles Naturphänomen: ohne Ziel, ohne Kalkulation, ohne die Möglichkeit, durch Gegenanreize gestoppt zu werden.
+> Dick entscheidet, was ihm schadet. *Wie viele, die wir hilflos nennen, würden ihren Verlust selbst gar nicht so verbuchen: Eltern, Pflegende, Überzeugte?*
 
 ---
 
-### Das Asymmetrie-Problem — warum Intelligente verlieren
+### Blutgruppe oder schlechter Tag?
 
-Das ist Cipollas provokanteste These, und die, die am nachhaltigsten stört:
+Die meisten Menschen, schreibt Cipolla, handeln einmal klug und einmal hilflos, je nach den Umständen.
 
-> *„Vernünftige Menschen finden es schwer, unvernünftiges Verhalten zu verstehen. Dumme Menschen sind gefährlich, weil normale Menschen sich ihr Handeln nicht vorstellen können.“*
+> *„Die einzige wichtige Ausnahme von der Regel sind die Dummen: Sie zeigen gewöhnlich einen starken Hang zu vollkommener Beständigkeit, auf allen Feldern menschlichen Tuns.“* (S. 41)
 
-Wenn ein intelligenter Mensch einem Banditen begegnet, versteht er dessen Logik — er sucht das Motiv, findet es, kalkuliert die Gegenstrategie. Das kostet Zeit und Energie, aber es funktioniert.
+Dumm ist man bei ihm also nicht für einen Nachmittag. Man wird so geboren, *„durch einen Akt der Vorsehung“*, und bleibt es:
 
-Wenn ein intelligenter Mensch einem Dummen begegnet, sucht er das Motiv — und findet keines. Er fragt: *Was will er damit erreichen? Was ist sein Interesse?* Die Fragen sind die falschen, weil die Prämisse fehlt. Der Dumme handelt ohne rationale Motivation. Die Intelligenz wird zum Handicap: Sie sucht Muster, wo keine sind.
+> *„Man ist dumm, wie man rothaarig ist; man gehört zu den Dummen wie zu einer Blutgruppe.“* (S. 23)
 
-Es gibt auch den umgekehrten Ausweg. Wer den sinnlosen Schaden nicht aushält, setzt einen Banditen dahinter: Irgendwer muss das gewollt haben, irgendwer zieht die Fäden. Das beruhigt, denn gegen einen Plan kann man kämpfen. Cipolla nimmt einem auch diesen Trost. Oft hat niemand etwas geplant.
+Er spielt dabei den Reaktionär, so lesen wir es. Die Gleichheitslehre seiner Zeit sei Mode, die Menschen seien eben nicht gleich. Dann kippt der Satz um: Eine Klassen- oder Rassenunterscheidung wolle er nicht einschmuggeln, denn die Dummheit sei *„ein unterschiedsloses Privileg aller menschlichen Gruppen“* (S. 23 f.).
 
-> *„Wenn du es mit einem Dummen zu tun hast, bist du vollständig seiner Gnade ausgeliefert. Er wird dich aus keinem Grund belästigen, zu den unwahrscheinlichsten Zeiten und Orten, ohne Plan und ohne Ziel.“*
-
-Das erzeugt eine fundamentale Asymmetrie: Der intelligente Mensch verliert Ressourcen — Zeit, Geld, Nerven, Energie — beim Versuch, die Dummheit zu verstehen oder zu managen. Der Dumme verliert nichts, weil er nichts eingesetzt hat.
+> [!note] Eigene Einschätzung
+> Hier trennen wir uns von ihm. Wer aus der Dummheit eine Blutgruppe macht, hat zwei Sorten Menschen, und fast jeder Leser weiß sofort, zu welcher er gehört. Vielleicht lässt sich der Essay darum so leicht als Knüppel benutzen, obwohl das zweite Gesetz es verbietet.
+>
+> Dabei gibt sein eigenes Kreuz mehr her. Es verzeichnet zuerst Handlungen. Einen Punkt unten auf der Achse kann jeder setzen, müde, in Eile, in der Gruppe, im Ärger. Cipolla lässt die Übrigen zwar schwanken, zwischen klug, hilflos und Bandit; dass einer von ihnen auch einmal dumm handelt, erwähnt er nicht. Der Gedanke ist unserer, und das zweite Rechenmodell weiter unten ist genau so gebaut.
 
 ---
 
@@ -168,106 +132,125 @@ Das erzeugt eine fundamentale Asymmetrie: Der intelligente Mensch verliert Resso
 
 [▶ 0:45](https://www.youtube.com/watch?v=Yw04lEddNUY&t=45)
 
-Dummheit existiert in *jeder* Gesellschaftsschicht, in *jeder* Berufsgruppe, auf *jeder* Machtebene — unabhängig von Bildung, Status oder Intelligenz. Der erste Fehler, den normale Menschen machen: Sie schreiben anderen eine Grundvernunft zu, die nicht garantiert ist.
+> *„Immer und unvermeidlich unterschätzt jeder die Zahl der dummen Individuen, die im Umlauf sind.“* (S. 19)
 
-Das wahre Ausmaß der Dummheit im eigenen Umfeld wird systematisch unterschätzt — und erst dann erkannt, wenn es zu spät ist.
-
-> [!note] Eigene Einschätzung
-> Dieses Gesetz verlangt eine Art permanente Bescheidenheit: Die Welt ist chaotischer, unvernünftiger und schwerer zu navigieren, als mein Modell von ihr annimmt. Das ist keine pessimistische Aussage — es ist eine Schutzimpfung gegen Naivität. Wer das erste Gesetz ernst nimmt, wird überraschter, wenn Dinge gut gehen, als wenn sie schief gehen.
+Leute, die man für vernünftig hielt, erweisen sich als *„schamlos dumm“*. Und Tag für Tag wird man von Dummen gestört, an den unpassendsten Orten, in den unwahrscheinlichsten Augenblicken. Eine Zahl will Cipolla nicht nennen, jede wäre nach seinem Gesetz zu niedrig. Er schreibt für den Anteil ein σ (Sigma). Schon die Bibel habe das Gesetz geahnt, *stultorum infinitus est numerus*, die Zahl der Dummen ist unendlich. Das sei dichterische Übertreibung, merkt er an: Auch die Zahl der Lebenden ist endlich.
 
 #### Gesetz 2 — Dummheit ist unabhängig von anderen Eigenschaften
 
-Bildung, Intelligenz, Status, Reichtum — nichts davon schützt vor Dummheit. Es gibt hochgebildete Menschen, die in bestimmten Kontexten vollständig irrational handeln. Es gibt einfache Menschen, die mit gesundem Menschenverstand durchs Leben navigieren.
+> *„Die Wahrscheinlichkeit, dass ein bestimmter Mensch dumm ist, ist unabhängig von jeder anderen Eigenschaft dieses Menschen.“* (S. 24)
 
-Dummheit ist nicht prognostizierbar aus äußeren Merkmalen. Das macht Cipollas zweites Gesetz so wichtig: Es verbietet das mentale Modell, in dem bestimmte Gruppen — politisch, religiös, sozial — per Definition dumm oder per Definition klug sind.
+Bewiesen wird das mit gespielter Feldforschung. An Universitäten in aller Welt habe er gezählt. Bei den Arbeitern fand er den Anteil σ (Sigma) und schob es zunächst, der Mode zuliebe, auf Armut und fehlende Bildung. Dann stieg er die Leiter hinauf: Angestellte, Studenten, überall derselbe Anteil. Bei den Professoren auch. Verwirrt nahm er sich eine *„wirkliche Elite“* vor, die Nobelpreisträger. Derselbe Anteil von ihnen ist dumm (S. 25).
 
-Wie ernst Cipolla das meint, zeigt seine gespielte Feldforschung. Er habe an Universitäten in aller Welt gezählt: bei den Arbeitern, den Angestellten, den Studenten, der Verwaltung. Überall derselbe Anteil σ (Sigma, der griechische Buchstabe, mit dem Cipolla den Anteil der Dummen bezeichnet; eine Zahl nennt er nicht, denn nach dem ersten Gesetz wäre jede zu niedrig). Bei den Professoren auch. Schließlich prüfte er eine „echte Elite“, die Nobelpreisträger, und fand: Auch unter ihnen ist der Anteil σ (Sigma) dumm. Und er lässt keine Gruppe aus, die sich gern ausnehmen würde: Die Frauenbewegung werde das Gesetz begrüßen, weil es die Dummen unter Männern und Frauen gleich verteilt, die Dritte Welt, weil es zeigt, dass die Entwickelten so entwickelt nicht sind.
+Ausnehmen darf sich niemand. Die Frauenbewegung werde das Gesetz begrüßen, weil es die Dummen auf Männer und Frauen gleich verteilt, die Dritte Welt wohl Trost darin finden, dass die Entwickelten am Ende so entwickelt nicht sind. Und ob man in feinen Kreisen verkehrt, zu den Kopfjägern Polynesiens flieht oder sich im Kloster einschließt, es sind immer gleich viele, und immer mehr, als man erwartet hat (S. 26).
 
-[▶ 3:04](https://www.youtube.com/watch?v=Yw04lEddNUY&t=184) Dabei spielt er bewusst den Reaktionär. Die Gleichheitslehre seiner Zeit sei ihm fremd, die Menschen seien nicht gleich: *„Man ist dumm, wie man rothaarig ist; man gehört zu den Dummen wie zu einer Blutgruppe.“* Im nächsten Satz kippt er es um. Er wolle keine Klassen- oder Rassenunterscheidung einschmuggeln, denn die Dummheit sei *„ein unterschiedsloses Privileg aller menschlichen Gruppen“*, in gleichem Anteil. Der Witz hat eine Spitze: Wer sich auf Cipolla beruft, um eine Gruppe für dumm zu erklären, hat das zweite Gesetz schon gebrochen.
+Wer sich auf Cipolla beruft, um eine Gruppe für dumm zu erklären, eine Partei, eine Schicht, ein Land, hat das zweite Gesetz schon gebrochen.
 
 > [!question] Weitergedacht
 > Wenn Dummheit von Bildung und Herkunft unabhängig ist — *warum finden wir sie dann so leicht bei den anderen und fast nie in der eigenen Gruppe?*
 
 #### Gesetz 3 — Der Dumme schadet ohne Nutzen (das Kerngesetz)
 
-Die präzise Definition. Der Dumme zerstört Wert ohne Vorteil für sich selbst. Das unterscheidet ihn fundamental vom Banditen: Der Bandit zieht einen Gewinn aus dem Schaden anderer. Der Dumme zieht gar nichts — er ist ein reiner Wert-Vernichter.
+Banditen, Hilflose und Kluge kennt jeder. Aber der Alltag, schreibt Cipolla, besteht meist aus etwas anderem: Wir verlieren Geld, Zeit, Kraft, Appetit und gute Laune durch *„irgendein absurdes Geschöpf“*, das nichts davon hat, uns zu stören.
 
-> *„Unser Alltag besteht zum großen Teil aus Fällen, in denen wir Geld, Zeit und Energie verlieren durch die unwahrscheinlichen Handlungen irgendeines absurden Wesens, das nichts zu gewinnen hat und tatsächlich nichts gewinnt, indem es uns Probleme, Schwierigkeiten oder Schaden bereitet.“*
+> *„Niemand weiß, versteht oder kann auch nur erklären, warum dieses absurde Geschöpf tut, was es tut. Es gibt keine Erklärung, oder besser, es gibt nur eine: Der Betreffende ist dumm.“* (S. 37)
+
+Darin liegt für ihn die Macht der Dummheit. Vernünftige Leute können sich unvernünftiges Verhalten schlecht vorstellen. Den Banditen verstehen sie, er will ein Plus auf seinem Konto, *„garstige Vernunft, wenn man so will, aber immer noch Vernunft“*, und oft kann man sich gegen ihn wappnen (S. 51). Beim Dummen suchen sie das Motiv und finden keines. Der Angriff kommt überraschend, und selbst wer ihn bemerkt, kann keine vernünftige Abwehr aufbauen, weil der Angriff selbst keine Vernunft hat. Man sei ihm *„vollständig ausgeliefert“*, heißt es an einer Stelle; ein paar Zeilen weiter ist die Verteidigung nur noch schwierig und der Gegenangriff äußerst schwierig (S. 52).
+
+Dafür ruft er zwei Zeugen auf. Schiller hat wirklich geschrieben: *„Mit der Dummheit kämpfen Götter selbst vergebens“* ([*Die Jungfrau von Orleans*, III, 6](https://www.gutenberg.org/ebooks/6383)). Der andere Satz, mit Dummheit und gesunder Verdauung könne der Mensch vielem die Stirn bieten, soll von Dickens sein. Wir haben ihn bei Thomas Carlyle gefunden *(→ [[#Faktencheck|Faktencheck]])*. Zitate wandern eben leicht zum Falschen, diese Note hat es auch schon vorgeführt.
+
+Aus der Ratlosigkeit gibt es noch einen Ausweg, den er nicht erwähnt. Wer den sinnlosen Schaden nicht aushält, setzt einen Banditen dahinter: Irgendwer muss das gewollt haben, irgendwer zieht die Fäden. Das beruhigt, denn gegen einen Plan kann man kämpfen. Mit Cipolla gelesen, bleibt manchmal nur die kränkendere Auskunft, dass niemand etwas geplant hat.
 
 #### Gesetz 4 — Die Nicht-Dummen unterschätzen immer die Schadenskraft der Dummen
 
-> *„Die Nicht-Dummen unterschätzen stets die Schadenskraft der Dummen. Insbesondere vergessen sie ständig, dass es zu jeder Zeit, an jedem Ort und unter allen Umständen ein kostspieliger Fehler ist, mit Dummen zu tun zu haben oder sich mit ihnen zusammenzutun.“*
+> *„Insbesondere vergessen die Nicht-Dummen ständig, dass es sich zu jeder Zeit, an jedem Ort und unter allen Umständen unfehlbar als kostspieliger Fehler erweist, mit Dummen zu tun zu haben oder sich mit ihnen einzulassen.“* (S. 56)
 
-Das ist die praktische Seite der Asymmetrie: Man lässt sich ein, weil man annimmt, das Gegenüber wisse, was es will. Cipollas einziger Rat steckt in diesem Gesetz, und er ist kurz: Man soll es gar nicht erst versuchen.
+Dass die Hilflosen die Gefahr verkennen, wundert Cipolla nicht. Erstaunlich findet er, dass auch Kluge und Banditen sie oft nicht sehen. Erklären könne er es kaum. Er beobachte nur, dass sie sich beim Anblick eines Dummen oft *„Gefühlen der Selbstgefälligkeit und Verachtung“* hingeben, *„statt sofort ausreichende Mengen Adrenalin auszuschütten und die Abwehr aufzubauen“* (S. 55).
 
-Aufschlussreich ist, welchen Fehler er den Nicht-Dummen dabei vorwirft. Dass die Hilflosen die Gefahr verkennen, wundert ihn nicht. Erstaunlich findet er, dass auch Kluge und Banditen sie verkennen, und zwar, weil sie sich, wenn sie Dummen begegnen, *„Gefühlen der Selbstgefälligkeit und Verachtung hingeben“*, statt Abwehr aufzubauen. Der zweite Fehler ist der Versuch, sich einen Dummen für die eigenen Pläne zunutze zu machen; das gibt ihm nur mehr Raum, und bald wird man von seinen unvorhersehbaren Zügen *„pulverisiert“*. Die Verachtung für die Dummen ist bei Cipolla also kein Schutz vor ihnen. Sie ist der Fehler, der sie gefährlich macht.
+Der zweite Fehler hat nach Cipolla verheerende Folgen. Man meint, einen Dummen für die eigenen Pläne einspannen zu können. Bis zu einem gewissen Punkt kann das gutgehen, dann wird man von den unvorhersehbaren Zügen des Partners *„pulverisiert“* (S. 56).
 
-Der Rat schneidet in beide Richtungen. Wer ihn auf jeden anwendet, der anders denkt, spricht am Ende nur noch mit denen, die ihm recht geben. Dort wächst, was viele Nacherzählungen die kollektive Kraft der Dummen nennen (→ weiter unten).
+Verachtung schützt also nicht vor den Dummen, sie macht unvorsichtig. Und der Rat, Dumme zu meiden, hat eine Rückseite: Wer ihn auf jeden anwendet, der anders denkt, spricht am Ende nur noch mit denen, die ihm recht geben.
 
 #### Gesetz 5 — Der Dumme ist der gefährlichste Mensch
 
 [▶ 1:31](https://www.youtube.com/watch?v=Yw04lEddNUY&t=91)
 
-Dazu Cipollas Folgesatz: *Der Dumme ist gefährlicher als der Bandit.* Ein Bandit handelt nach Eigeninteresse — berechenbar, strategisch, auf eine Art und Weise, die Gegenstrategien erlaubt. Dummheit hingegen ist unberechenbar: Sie folgt keiner Logik, zerstört ohne Absicht, kann eine Organisation ins Chaos stürzen, eine Regierung destabilisieren, eine Wirtschaftsblase erzeugen — ohne dass irgendjemand einen Vorteil daraus zieht.
+> *„Ein dummer Mensch ist der gefährlichste Typ Mensch. […] Ein dummer Mensch ist gefährlicher als ein Bandit.“* (S. 59)
 
-Genau das macht sie unkontrollierbar: Gegen den Banditen gibt es eine Strategie. Gegen den Dummen nicht.
+Einen Grund kennen wir schon aus dem dritten Gesetz: Mit dem Banditen kann man rechnen, mit dem Dummen nicht. Der zweite geht beim Zitieren leicht verloren, und uns scheint er der stärkere. Cipolla zählt zusammen. Raubt der perfekte Bandit hundert Pfund, hat danach ein anderer hundert Pfund mehr. Die Gesellschaft ist weder reicher noch ärmer, Vermögen hat den Besitzer gewechselt. Bestünde ein Land nur aus perfekten Banditen, es stünde still, ohne große Katastrophe. Und beraubten sich alle reihum, bliebe überhaupt alles, wie es war (S. 60).
 
-Wie groß der Schaden wird, hängt bei Cipolla an der Stellung. Soziale, politische und institutionelle Macht vergrößere das Schadenspotenzial eines Dummen, und Beispiele fänden sich ohne Mühe unter Bürokraten, Generälen und Politikern [▶ 3:50](https://www.youtube.com/watch?v=Yw04lEddNUY&t=230). Den Banditen rechnet er übrigens genau so: Wer für fünfzig Pfund tötet, ist kein perfekter Bandit mehr, sondern steht nah an der Grenze zur Dummheit, und ebenso *„Generäle, die gewaltige Zerstörung und unzählige Tote verursachen, um eine Beförderung oder einen Orden zu bekommen“*.
+Der Dumme nimmt hundert Pfund, und niemand hat sie. Auf der anderen Seite der Rechnung steht nichts. *„So verarmt die Gesellschaft als Ganze.“* (S. 60)
 
-An der Jahreswende 1942/43 hatte Dietrich Bonhoeffer denselben Satz für seine Mitverschwörer aufgeschrieben: *„Dummheit ist ein gefährlicherer Feind des Guten als Bosheit.“* Wo Cipolla sie wie eine Konstante behandelt, gleich verteilt in jeder Gruppe, fragt Bonhoeffer, wie sie entsteht. Seine Antwort: unter dem Eindruck der Macht, wenn Menschen ihr eigenes Urteil abgeben. → **[[Dietrich Bonhoeffer — Theorie der Dummheit|Bonhoeffers Theorie der Dummheit]]**
+Dieselbe Rechnung trifft jeden, dessen Beute kleiner ist als der Schaden. In der Grafik liegen sie alle links unter der gestrichelten Linie: die Dummen, die meisten Banditen und auch die Hilflosen, die mehr verlieren, als sie anderen bringen.
 
-#### Was Cipolla nicht sagt — die Masse der Dummen
-
-Viele Nacherzählungen, auch das Erklärvideo, dem diese Note früher folgte, hängen ein Gesetz an, das bei Cipolla nicht steht: Intelligente Menschen handelten vereinzelt und kooperierten selten koordiniert, Dumme verstärkten sich *unbewusst gegenseitig*, folgten denselben einfachen Erzählungen und wüchsen durch pure Masse. Bei Cipolla wächst gar nichts. Der Anteil σ (Sigma) bleibt in jeder Gruppe und zu jeder Zeit gleich; was sich ändert, ist, wie viel die anderen den Dummen durchgehen lassen. Dass Menschen sich gegenseitig in dieselben Parolen ziehen, beschreibt eher [[Dietrich Bonhoeffer — Theorie der Dummheit#2. Dummheit als soziales Phänomen — das eigentliche Zentrum|Bonhoeffer]], für den Dummheit ein soziales Phänomen ist, und heute [[Aladin El-Mafaalani — Misstrauensgemeinschaften und was die AfD wirklich stoppt (taz FUTURZWEI-Talk)|Aladin El-Mafaalani]] mit seinen Misstrauensgemeinschaften.
-
-Das Bild hat eine Falle. Wer es liest, stellt sich fast immer zu den Vereinzelten, die es durchschauen, und sieht die Masse draußen. Genau so fühlt es sich auch von innen an, wenn man selbst einer einfachen Erzählung folgt: Man glaubt, das Richtige zu tun, und hält die anderen für die Herde. Die Probe, die diese Nacherzählungen auslassen, ist, die Masse der Dummen auch dort zu suchen, wo man selbst dazugehört.
+An der Jahreswende 1942/43 schrieb Dietrich Bonhoeffer denselben Satz für seine Mitverschwörer auf: *„Dummheit ist ein gefährlicherer Feind des Guten als Bosheit.“* Ihm ging es um den Menschen, der sein Urteil abgibt, Cipolla um die Bilanz. → **[[Dietrich Bonhoeffer — Theorie der Dummheit|Bonhoeffers Theorie der Dummheit]]**
 
 ---
 
-### Der gesellschaftliche Niedergang — Cipollas historische These
+### Wie kommen Dumme an die Macht?
 
-Das ist die Dimension, die den meisten Zitatsammlungen über Cipolla fehlt, und die sein Modell von einem witzigen Essay zu einer ernsthaften Geschichtstheorie macht.
+[▶ 3:50](https://www.youtube.com/watch?v=Yw04lEddNUY&t=230)
 
-Cipolla stellt eine scheinbar paradoxe Frage: Wenn Dummheit in allen Gesellschaften gleich häufig vorkommt — warum florieren manche und verfallen andere?
+Wie viel Schaden ein Dummer anrichtet, hängt bei Cipolla an zweierlei. Manche hätten vom Gen der Dummheit eine außergewöhnliche Dosis geerbt und gehörten *„von Geburt an zur Elite ihrer Gruppe“*. Und dann zählt die Stellung. Unter Bürokraten, Generälen, Politikern und Staatsoberhäuptern finde man leicht Beispiele, *„religiöse Würdenträger sollten nicht übersehen werden“* (S. 47).
 
-Seine Antwort: *Nicht die absolute Zahl der Dummen entscheidet, sondern die Komposition der Nicht-Dummen.*
+Wie sie dorthin kommen? In der vorindustriellen Welt sorgten Klasse, Kaste und Religion für beständigen Nachschub. Heute, sagt er, tun es Parteien, Bürokratie und Wahlen. Der Anteil σ (Sigma) der Wähler sei dumm, und die Wahl biete ihnen allen auf einmal *„eine großartige Gelegenheit“*, allen anderen zu schaden, ohne selbst etwas davon zu haben (S. 48).
 
-In aufsteigenden Gesellschaften gibt es eine ungewöhnlich hohe Dichte an *Intelligenten*, die den Anteil σ (Sigma) *„in Schach halten“* und dabei genug für sich und die anderen erwirtschaften, dass der Fortschritt sicher ist.
+Wer das als Argument gegen die Demokratie zitiert, sollte die Sätze davor mitlesen. Klasse, Kaste und Religion lieferten bei Cipolla genauso zuverlässig. Nach seinem zweiten Gesetz hilft dagegen kein Verfahren, weder Geburt noch Prüfung noch Abstimmung. Ein Unterschied bleibt, den er nicht nennt: Gewählte kann man wieder abwählen.
 
-In verfallenden Gesellschaften ändert sich zweierlei:
-1. **Die Dummen dürfen mehr.** Sie werden *„von den anderen Mitgliedern“* gelassen, aktiver zu werden und mehr zu tun.
-2. **Die Mischung der Nicht-Dummen verschiebt sich.** *Unter denen, die Macht haben*, vermehren sich die Banditen mit dummen Zügen, die für einen kleinen Gewinn großen Schaden anrichten. *Unter denen, die keine Macht haben*, wachsen die Hilflosen, die ausgebeutet werden und keine Gegenwehr entwickeln.
+### Die unsichtbare Hand — was Cipolla über die Masse der Dummen sagt
 
-Daraus folgt eine dritte Bewegung, die Cipolla nur andeutet: **Intelligente erschöpfen sich** — sie verlieren Ressourcen im ständigen Kampf gegen Dummheit und werden selbst zu Hilflosen *(Zuspitzung dieser Note)*.
+Im Netz kursiert Cipolla oft mit einem Zusatz: Die Klugen seien vereinzelt, die Dummen eine Masse, die sich gegenseitig bestärke und durch pure Menge siege. Wir haben an dieser Stelle lange geschrieben, davon stehe bei ihm nichts. Zur Hälfte war das falsch. Wir kannten nur die gekürzte Netzfassung, und der fehlt die Einleitung. Dort schreibt er über die Dummen:
 
-> *„Verfallende Gesellschaften haben denselben Prozentsatz an Dummen wie erfolgreiche. Aber sie haben auch hohe Prozentsätze an Hilflosen — und eine beunruhigende Vermehrung von Banditen mit Anklängen von Dummheit.“*
+> *„Es ist eine unorganisierte Gruppe ohne Satzung, ohne Chef, ohne Präsidenten, ohne Statuten, und doch gelingt es ihr, in vollkommenem Einklang zu handeln, wie von einer unsichtbaren Hand geführt, so dass das Tun jedes Mitglieds kräftig dazu beiträgt, die Wirkung des Tuns aller anderen Mitglieder zu stärken und zu steigern.“* (S. 15 f.)
 
-Cipolla kannte den Stoff wie kaum ein anderer: 1970 hatte er *The Economic Decline of Empires* herausgegeben, über den Niedergang Roms, Spaniens, Venedigs. Im Essay bleibt die Übertragung eine augenzwinkernde Andeutung; eine durchgerechnete Geschichtstheorie ist sie nicht.
+Die unsichtbare Hand ist eine Anspielung. Bei dem Ökonomen Adam Smith lenkt sie den Eigennutz der Einzelnen so, dass er ungeplant dem Ganzen dient. Cipolla dreht das Bild um: Hier hat keiner einen Nutzen, und ungeplant ist am Ende allen geschadet.
+
+**Gegenseitige Verstärkung gehört also zu Cipolla.** Wie sie zustande kommt, erklärt er nirgends, und nach der Einleitung kommt er, soweit wir sehen, nicht darauf zurück.
+
+**Dass die Dummen mehr werden, gehört nicht zu ihm.** Der Anteil σ (Sigma) hängt weder an der Zeit noch am Ort, nicht an Rasse, Klasse oder Geschichte. Es wäre *„ein tiefer Irrtum“* zu glauben, in einer niedergehenden Gesellschaft gebe es mehr Dumme als in einer aufsteigenden (S. 62). Auch eine Masse mit gemeinsamer Parole beschreibt er nicht, kein Milieu und kein Lager, das man an seinen Meinungen erkennt. Nach dem zweiten Gesetz sitzen die Dummen überall gleich dicht.
+
+Wer wissen will, wie Menschen sich gegenseitig in dieselbe Parole ziehen, ist anderswo besser aufgehoben: bei [[Dietrich Bonhoeffer — Theorie der Dummheit#2. Dummheit als soziales Phänomen — das eigentliche Zentrum|Bonhoeffer]], für den Dummheit unter dem Eindruck der Macht entsteht, oder bei [[Aladin El-Mafaalani — Misstrauensgemeinschaften und was die AfD wirklich stoppt (taz FUTURZWEI-Talk)|Aladin El-Mafaalani]], der beschreibt, wie Misstrauische einander finden.
+
+Das Bild von der Masse hat eine Falle. Wer es liest, stellt sich fast immer zu den wenigen, die es durchschauen, und sieht die Masse draußen. So fühlt es sich aber auch von innen an, wenn man selbst einer einfachen Erzählung folgt: Man glaubt, das Richtige zu tun, und hält die anderen für die Herde. Die Probe wäre, die Masse der Dummen auch dort zu suchen, wo man selbst dazugehört.
+
+---
+
+### Wie ein Land zum Teufel geht
+
+Wenn es überall gleich viele Dumme gibt, warum blühen manche Gesellschaften, und andere verfallen?
+
+Weil es auf die Übrigen ankommt. In einem Land, das aufsteigt, gibt es ungewöhnlich viele Intelligente. Sie halten den Anteil σ (Sigma) *„in Schach“* und erwirtschaften genug für sich und die anderen (S. 62 f.). In einem Land, das absteigt, geschieht zweierlei: Die anderen lassen die Dummen aktiver werden. Und unter den Übrigen verschiebt sich die Mischung.
+
+> *„[Man bemerkt] unter denen, die an der Macht sind, eine alarmierende Vermehrung der Banditen mit einem Einschlag von Dummheit und unter denen, die nicht an der Macht sind, ein ebenso alarmierendes Anwachsen der Hilflosen.“* (S. 63)
+
+Das stärke die zerstörerische Kraft der Dummen und mache den Niedergang gewiss. *„Und das Land geht zum Teufel.“* Mit diesem Satz endet das letzte Kapitel.
+
+Bestätigt werde das durch eine *„erschöpfende Untersuchung historischer Fälle“*. Sie folgt nicht. Der Witz sitzt, denn 1970 hatte Cipolla einen Band über den wirtschaftlichen Niedergang großer Reiche herausgegeben. Er wusste, wie viel Arbeit in dem Satz steckt, den er sich hier spart.
 
 > [!note] Eigene Einschätzung
-> Das ist Cipollas tiefste Einsicht — und die politisch unbequemste. Der Verfall einer Gesellschaft beginnt nicht damit, dass die Dummen mehr werden. Er beginnt damit, dass die Klugen aufhören, klug zu handeln — weil die Erschöpfung durch Dummheit sie in den Hilflos-Quadranten treibt. Das kennt jede Organisation, jede Gemeinschaft, jede Beziehung: Irgendwann kämpft man nicht mehr, sondern absorbiert nur noch Verluste. Cipolla deutet das nur an. Zu Ende gedacht ist es der gefährlichste Moment, gefährlicher als der Aufstieg der Dummen selbst.
+> Cipollas Blick wandert am Ende weg von den Dummen, hin zu denen, die sie gewähren lassen. Wie aus Klugen Hilflose werden, sagt er nicht. Wir vermuten: durch Erschöpfung. Man kennt es aus Vereinen, Firmen, Familien. Irgendwann kämpft man nicht mehr, man räumt nur noch auf.
 >
-> Die Erschöpfung kann noch in eine zweite Richtung kippen. Wer irgendwann auf den großen Zusammenbruch hofft, damit es endlich anders wird, wünscht sich einen Schaden für alle, den eigenen eingeschlossen. In Cipollas Koordinatensystem hat dieser Wunsch einen genauen Ort.
+> Müdigkeit kann auch anders kippen. Wer auf den großen Zusammenbruch hofft, damit es endlich anders wird, wünscht sich einen Schaden für alle, den eigenen eingeschlossen. In Cipollas Kreuz liegt dieser Wunsch unten links.
 
 > [!question] Weitergedacht
-> Wer den Hilflosen-Quadranten verlässt, um sich zu schützen — *bleibt er dabei klug, oder wird er zum Banditen?*
+> Wer aufhört, hilflos zu sein, um sich zu schützen — *bleibt er dabei klug, oder wird er zum Banditen?*
 
 ---
 
 ### Was passiert, wenn man Cipolla durchrechnet
 
-Cipolla schrieb seine Gesetze *in humorous mood*, mit einem Koordinatensystem, das nach Mathematik aussieht und keine ist. Drei Physiker aus Argentinien haben den Scherz beim Wort genommen: Marcelo Kuperman vom Centro Atómico Bariloche, sein Kollege Donny Bárcenas und Joel Kuperman aus Córdoba. Sie übersetzten die vier Quadranten in ein Spiel, wie man es aus der Evolutionsforschung zur Kooperation kennt. Jede Begegnung bringt einem Spieler, was seine eigene Strategie ihm selbst einträgt, plus was die Strategie des anderen ihm antut. Die Spieler sitzen in einem Netz, spielen mit ihren Nachbarn und übernehmen nach jeder Runde die Strategie dessen, der am besten abgeschnitten hat. Zwischen Intelligenten und Banditen ergibt das ein Gefangenendilemma: Für den Einzelnen lohnt der Bandit immer, in einer gut durchmischten Bevölkerung setzt er sich vollständig durch. Nur im Netz, wo Kluge in Gruppen beieinandersitzen, können sie sich halten.
+Drei Forscher aus Argentinien haben den Scherz beim Wort genommen: Marcelo Kuperman und Donny Bárcenas aus Bariloche und Joel Kuperman von der Universität Córdoba. Sie übersetzten die vier Figuren in ein Spiel, wie man es aus der Evolutionsforschung zur Kooperation kennt. Jede Begegnung bringt einem Spieler, was seine eigene Strategie ihm selbst einträgt, plus was die Strategie des anderen ihm antut. Die Spieler sitzen in einem Netz, spielen mit ihren Nachbarn und übernehmen nach jeder Runde die Strategie dessen, der am besten abgeschnitten hat. Zwischen Intelligenten und Banditen ergibt das ein Gefangenendilemma: Für den Einzelnen lohnt der Bandit immer, in einer gut durchmischten Bevölkerung setzt er sich vollständig durch. Nur im Netz, wo Kluge in Gruppen beieinandersitzen, können sie sich halten.
 
-Im ersten Modell ist ein fester Teil der Spieler dumm, wie bei Cipolla. Schon der kleinste Anteil zeigte eine deutliche Wirkung; wo die Dummen dauerhaft blieben, sank der gemeinsame Wohlstand, und die kooperativen Strategien, die Intelligenten wie die Hilflosen, wurden zurückgedrängt ([Kuperman, Bárcenas & Kuperman 2020, *Evolutionary game inspired by Cipolla's basic laws of human stupidity*, Physical Review E](https://doi.org/10.1103/PhysRevE.101.052307)). Eine Überraschung gab es: Für eine Weile können Dumme die Klugen sogar schützen. Sie stehen zwischen ihnen und den Banditen, und wer keinen erfolgreichen Banditen neben sich hat, wird nicht verführt, einer zu werden.
+Im ersten Modell gibt es die Dummen als eigene Spieler, wie bei Cipolla. Schon der kleinste Anteil zeigte eine deutliche Wirkung, und wo sie dauerhaft blieben, sank der gemeinsame Wohlstand ([Kuperman, Bárcenas & Kuperman 2020](https://doi.org/10.1103/PhysRevE.101.052307), Physical Review E). Eine Überraschung gab es: Für eine Weile können Dumme die Klugen sogar schützen. Sie stehen zwischen ihnen und den Banditen, und wer keinen erfolgreichen Banditen neben sich hat, wird nicht verführt, einer zu werden.
 
-Das zweite Modell liegt näher an Bonhoeffer als an Cipolla. Hier gibt es keine Dummen mehr, nur dumme Momente: Jeder Spieler kann in jeder Runde mit einer gewissen Wahrscheinlichkeit dumm handeln und danach wieder er selbst sein. Diese Wahrscheinlichkeit entscheidet alles, das Netz kaum. Unterhalb eines Kipppunkts, im Modell bei etwa einem Drittel, behaupten sich die Intelligenten. Darüber kippt die Bevölkerung, ziemlich plötzlich, zu den Banditen, und der mittlere Gewinn bricht ein ([Bárcenas, Kuperman & Kuperman 2020, *The destructive effect of human stupidity: a revision of Cipolla's fundamental laws*, European Physical Journal B](https://doi.org/10.1140/epjb/e2020-10339-3)). Die Dummheit regiert also nicht selbst. Sie macht das Rauben lohnend, weil die anderen nachahmen, was gerade gewinnt. Das ist Cipollas Niedergang, im Rechner nachgestellt: gleich viel Dummheit, und unter den Übrigen setzen sich die Banditen durch.
+Das zweite Modell verlässt Cipolla an der Stelle, an der auch wir ihn verlassen. Hier gibt es keine Dummen mehr, nur dumme Momente: Jeder Spieler kann in jeder Runde mit einer gewissen Wahrscheinlichkeit dumm handeln und danach wieder er selbst sein. Diese Wahrscheinlichkeit entscheidet viel mehr als die Form des Netzes. Unterhalb eines Kipppunkts, im Modell bei etwa einem Drittel, behaupten sich die Intelligenten. Darüber kippt die Bevölkerung, in geordneten Netzen ziemlich plötzlich, zu den Banditen, und der mittlere Gewinn bricht ein ([Bárcenas, Kuperman & Kuperman 2020](https://doi.org/10.1140/epjb/e2020-10339-3), European Physical Journal B). Die Dummheit regiert also nicht selbst. Sie macht das Rauben lohnend, weil die anderen nachahmen, was gerade gewinnt. Das ähnelt Cipollas Niedergang: Unter den Übrigen breiten sich die Banditen aus.
 
-Zwei verwandte Versuche kommen auf ihre Weise zu ähnlichen Bildern. Andrea Tettamanzi und Célia da Costa Pereira bauten Cipollas Typen in eine Simulation mit natürlicher Auslese ein und fanden Einstellungen, unter denen seine Befunde von selbst entstehen ([Tettamanzi & Pereira 2014](https://doi.org/10.1109/WI-IAT.2014.174)). Ilaria Perissi und Ugo Bardi lasen ihn als Räuber-Beute-Modell und schlugen ein sechstes Gesetz vor: Der Mensch sei die dümmste Art im Ökosystem, weil er die Ressourcen übernutzt, von denen er lebt ([Perissi & Bardi 2021, *The Sixth Law of Stupidity*, Systems](https://doi.org/10.3390/systems9030057)).
+Zwei verwandte Versuche kommen zu ähnlichen Bildern. Andrea Tettamanzi und Célia da Costa Pereira bauten Cipollas Figuren in eine Simulation mit natürlicher Auslese ein und fanden Einstellungen, unter denen seine Befunde von selbst entstehen ([Tettamanzi & Pereira 2014](https://doi.org/10.1109/WI-IAT.2014.174)). Ilaria Perissi und Ugo Bardi lasen ihn als Räuber-Beute-Modell und schlugen ein sechstes Gesetz vor: Der Mensch sei die dümmste Art im Ökosystem, weil er die Ressourcen übernutzt, von denen er lebt ([Perissi & Bardi 2021](https://doi.org/10.3390/systems9030057)).
 
-Was diese Arbeiten tragen und was nicht: Es sind Spielmodelle, keine Messungen an Menschen. Die Gewinne sind gesetzt, der Kipppunkt hängt an diesen Zahlen, und keine der Arbeiten ist viel zitiert (je eine Handvoll). Die Autoren schreiben selbst, Cipolla sei *„karikaturhaft“* zu verstehen. Was sie zeigen, ist die innere Logik: Wenn man Cipollas Annahmen ernst nimmt, folgt daraus, was er behauptet, und dazu etwas, das er nicht gesagt hat.
+Es sind Spielmodelle, keine Messungen an Menschen. Die Gewinne sind gesetzt, der Kipppunkt hängt an diesen Zahlen, und keine der Arbeiten ist viel zitiert (je eine Handvoll). Kuperman und seine Mitautoren schreiben selbst, man müsse Cipolla als Karikatur verstehen (*„in a cartoonish way“*), nehmen aber an, dass etwas daran ist. Zeigen können sie, was aus seinen Annahmen folgt, wenn man sie ernst nimmt.
 
 > [!note] Eigene Einschätzung
-> Das zweite Modell verschiebt die Frage. Der Dumme ist dort kein anderer Mensch, sondern ein Moment, der jedem passieren kann, und sein Schaden entsteht erst durch die Reaktion der anderen: Sie schauen, wer gewinnt, und machen es nach. Die Frage „Wer sind die Dummen?“ führt dann ins Leere. Ergiebiger ist die Frage, was wir nachahmen, wenn ringsum der Ellbogen gewinnt.
+> Im zweiten Modell führt die Frage „Wer sind die Dummen?“ ins Leere. Der Schaden wächst durch die Reaktion der anderen, sie schauen, wer gewinnt, und machen es nach. Ergiebiger ist dann die Frage, was wir nachahmen, wenn ringsum der Ellbogen gewinnt.
 
 > [!question] Weitergedacht
 > Wenn ein Drittel dummer Momente reicht, um eine kooperative Gemeinschaft kippen zu lassen — *wie viele davon gehen in einer gewöhnlichen Woche auf das eigene Konto?*
@@ -276,23 +259,23 @@ Was diese Arbeiten tragen und was nicht: Es sind Spielmodelle, keine Messungen a
 
 ### Was hilft
 
-Cipolla gibt nur einen Rat, und er steckt im vierten Gesetz: Abwehr aufbauen statt Verachtung, und sich nie mit einem Dummen verbünden, um ihn zu benutzen. Der Rest folgt aus seiner Rechnung. Den Anteil σ (Sigma) kann niemand ändern. Ändern lässt sich der Rest der Gesellschaft: ob die Klugen klug handeln, ob die Hilflosen alles hinnehmen, ob die Mächtigen zu Banditen werden. Die Simulationen zeigen dasselbe von der anderen Seite: Entscheidend ist, was die Übrigen nachahmen.
+Cipolla nennt sein Büchlein *„das Ergebnis eines konstruktiven Bemühens“*, die Dummheit zu erkennen und so vielleicht unschädlich zu machen (S. 16). Der Rat für den Einzelnen steckt im vierten Gesetz: Dumme meiden, auf der Hut sein, sie nicht einspannen und nicht verachten. Für die Gesellschaft lässt sich einer herauslesen: Es müssen genug Kluge da sein, die sie in Schach halten. Ihren Anteil ändert man nicht.
 
-Und weil jeder Mensch in jedem Quadranten handeln kann (→ Ausgangspunkt), beginnt der Schutz bei der eigenen Handlung. Unter Druck, Angst oder Gruppenzwang rutscht man am leichtesten in den unteren linken Quadranten. Die Pause zwischen Reiz und Handlung ist der Moment, in dem man noch wählen kann. *(Eigene Folgerung; bei Cipolla steht sie nicht.)*
+Dann kommt der Anhang. Zwei leere Koordinatenkreuze zum Ausfüllen, damit der Leser die Leute einträgt, mit denen er gerade zu tun hat. Über jedem steht vorgedruckt: *„X = …………“* und *„Y = (Der Leser)“* (S. 67–69). Für den Handelnden ist eine Zeile frei. Der Leser ist immer der, dem etwas geschieht.
+
+Ein drittes Blatt fehlt, und wir legen es dazu: X = ich. Was hat meine letzte Woche den anderen gebracht, und was mir? Den Wert der senkrechten Achse trägt dann allerdings nicht der Leser ein, das müssten die anderen tun. So hat es Cipolla bei Tom und Dick selbst festgelegt.
 
 ---
 
 ### Grenzen des Modells
 
-Cipolla hat das Pamphlet selbst *in humorous mood* geschrieben — und diese Ehrlichkeit verdient eine ernsthafte Gegenkritik:
+**Es kennt keine Anreize.** Was ist, wenn vernünftige Leute durch Regeln und Anreize zu Ergebnissen gedrängt werden, von denen niemand etwas hat? Eine Behörde oder ein Finanzmarkt kann dumm handeln, ohne dass jemand darin dumm ist. Verwandt ist die Tragik der Allmende: Jeder nutzt das gemeinsame Gut zu seinem Vorteil, und am Ende ist es zerstört.
 
-**Systemische Dummheit fehlt:** Das Modell beschreibt Individuen, nicht Strukturen. Was aber, wenn rationale Individuen durch institutionelle Anreize systematisch in den dummen Quadranten gedrängt werden? Bürokratien, Finanzsysteme und politische Strukturen können vernünftige Menschen zu dummen Entscheidungen zwingen — ohne dass irgendjemand "dumm" ist.
+**Es misst nicht.** Cipolla räumt das ein: Freude und Kummer ließen sich schwer verrechnen, ein Rest Ungenauigkeit bleibe, am Kern der Sache ändere das nichts (S. 32). Formal nachbauen lässt sich sein Kreuz, an echten Menschen gemessen hat es, soweit wir sehen, niemand.
 
-**Operationalisierung ist schwierig:** Wie misst man „Schaden für andere“ und „Nutzen für sich selbst“ in komplexen sozialen Systemen, wo Kausalitäten selten klar sind? Das Modell ist intuitiv stark. Formal nachbauen lässt es sich (→ „Was passiert, wenn man Cipolla durchrechnet“), an echten Menschen gemessen hat es niemand.
+**Es hält die Zeit an.** Ob eine Handlung nützt oder schadet, zeigt sich oft erst später. Wer heute verliert, kann in zehn Jahren gewonnen haben.
 
-**Das Modell kann missbraucht werden:** Wer die Kontrolle hat, Handlungen als „dumm“ zu klassifizieren, hat eine mächtige Waffe. Das Modell schützt nicht davor, als Werkzeug zur Abwertung von Gegnern verwendet zu werden — was seiner eigenen Logik widerspricht (Wer andere pauschal als dumm einordnet, könnte selbst in den dummen Quadranten fallen).
-
-**Tragik der Allmende fehlt:** Commons-Dilemmata sind Situationen, in denen individuell rationales Handeln kollektiv destruktiv ist. Das ist keine Dummheit per Definition, aber führt zu denselben Ergebnissen. Cipolla trennt hier nicht scharf genug.
+**Es lässt sich als Waffe benutzen.** Der Essay sortiert Menschen, und jeder Leser hält den Stift. Mit einem Augenzwinkern unter Freunden ist das ein Vergnügen. Als Urteil über Gegner hört es auf, eines zu sein.
 
 ---
 
@@ -302,21 +285,21 @@ Cipolla hat das Pamphlet selbst *in humorous mood* geschrieben — und diese Ehr
 
 ### Wann wird Helfen zum Selbstschaden?
 
-Cipollas Hilfloser nützt anderen und schadet sich selbst. Das allein wäre seine Privatsache; gefährlich wird er bei Cipolla erst dadurch, dass er den Banditen Spielraum verschafft. Genau diesen zweiten Teil kann man im Labor beobachten. In öffentlichen Gütern, bei denen alle einzahlen und alle profitieren, finden sich immer Trittbrettfahrer. Dürfen die Kooperierenden sie auf eigene Kosten bestrafen, blüht die Zusammenarbeit auf; ist das ausgeschlossen, bricht sie Runde um Runde zusammen ([Fehr & Gächter 2002, *Altruistic punishment in humans*, Nature](https://doi.org/10.1038/415137a), vielfach repliziert). Wer alles hinnimmt, nimmt der Gruppe also ihre Korrektur. Und es geht nicht ewig gut: Wer merkt, dass andere auf seine Kosten mitfahren, lässt in der eigenen Anstrengung nach ([Kerr 1983](https://doi.org/10.1037/0022-3514.45.4.819)). Der Hilflose bleibt nicht hilflos, er hört irgendwann auf zu geben.
+Cipollas Hilfloser nützt anderen und schadet sich selbst. Einen Vorwurf macht er ihm nicht, er rechnet: Verliert der Hilflose mehr, als die anderen gewinnen, wird die Gesellschaft auch durch ihn ärmer. Und wo die Hilflosen unter den Machtlosen zunehmen, stärkt das die zerstörerische Kraft der Dummen. Ob er den Banditen damit Spielraum verschafft, ist unsere Frage. Im Labor lässt sich etwas davon beobachten. In Spielen um ein gemeinsames Gut, in das alle einzahlen und von dem alle profitieren, gibt es fast immer Trittbrettfahrer. Dürfen die Kooperierenden sie auf eigene Kosten bestrafen, blüht die Zusammenarbeit auf; ist das ausgeschlossen, bricht sie Runde um Runde zusammen ([Fehr & Gächter 2002](https://doi.org/10.1038/415137a), Laborexperiment). Überall gilt das nicht. Bei sechzehn Versuchsgruppen rund um die Welt traf die Strafe mancherorts auch die, die viel gaben, und in einigen verschwand der Gewinn für die Zusammenarbeit ganz. Das Strafen half nur, wo starke Normen der Zusammenarbeit dahinterstanden ([Herrmann, Thöni & Gächter 2008](https://doi.org/10.1126/science.1153808), Zusammenfassung gelesen). Wer alles hinnimmt, nimmt einer Gruppe also womöglich ihre Korrektur, und wer straft, rettet sie noch nicht. Ewig geht es ohnehin nicht gut: Wer merkt, dass andere auf seine Kosten mitfahren, lässt in der eigenen Anstrengung nach ([Kerr 1983](https://doi.org/10.1037/0022-3514.45.4.819)).
 
-Auch der Preis für den Helfer selbst ist gemessen. In einer Tagebuchstudie zehrte Helfen am Arbeitsplatz über den Tag an der Selbststeuerung, und am stärksten bei den besonders prosozial Motivierten; wieder aufgefüllt wurde der Vorrat dort, wo die Helfenden sahen, dass ihre Hilfe etwas bewirkte ([Lanaj, Johnson & Wang 2016](https://doi.org/10.1037/apl0000118), Einzelstudie). Tierpfleger, die ihre Arbeit als Berufung erleben, nehmen geringeren Lohn und weniger Freizeit als moralische Pflicht hin, und ihr Arbeitgeber profitiert davon ([Bunderson & Thompson 2009](https://doi.org/10.2189/asqu.2009.54.1.32)) — Cipollas Idealist, „der sich für Prinzipien opfert“, in einer Zoo-Verwaltung.
+Auch der Preis für den Helfer selbst ist gemessen. In einer Tagebuchstudie zehrte Helfen am Arbeitsplatz über den Tag an der Selbststeuerung, und am stärksten bei den besonders prosozial Motivierten; wieder aufgefüllt wurde der Vorrat dort, wo die Helfenden sahen, dass ihre Hilfe etwas bewirkte, bei den prosozial Motivierten allerdings weniger ([Lanaj, Johnson & Wang 2016](https://doi.org/10.1037/apl0000118), Einzelstudie). Tierpfleger, die ihre Arbeit als Berufung erleben, sehen ihre Arbeit eher als moralische Pflicht, opfern dafür Lohn und Freizeit und stellen zugleich höhere Ansprüche an ihren Zoo ([Bunderson & Thompson 2009](https://doi.org/10.2189/asqu.2009.54.1.32)). In Cipollas Kreuz stünden sie oben links, wenn sie selbst es als Verlust verbuchten.
 
-Wo die Forschung ihm nicht folgt: Sie findet keinen *Typ* des Hilflosen, sondern Lagen, in die man gerät, durch Überlast, fehlende Gegenseitigkeit, unsichtbare Wirkung. Und das Mitfühlen selbst ist nicht der Feind; in einer Übersicht über zehn Studien an medizinischem Personal ging mehr Empathie eher mit *weniger* Burnout einher ([Wilkinson u. a. 2017](https://doi.org/10.1016/j.burn.2017.06.003), systematisches Review, korrelativ). Was erschöpft, ist das Geben ohne Grenze und ohne Antwort. Der Dalai Lama zieht daraus den Schluss, den Cipolla nicht zieht: Mitgefühl heißt nicht Hinnehmen, wer Unrecht akzeptiert, macht sich [[Dalai Lama — Die saekulare Ethik#Ist Mitgefühl naiv?|ein Stück weit mitschuldig]]. Rutger Bregman sieht dieselbe Mechanik eine Ebene höher: Die meisten Menschen sind anständig, aber [[Rutger Bregman — Ist der Mensch wirklich gut#Macht korrumpiert — warum die Schamlosen nach oben fallen|die Schamlosen fallen nach oben]], solange die Anständigen sie lassen.
+Cipolla kennt Menschen, die im Grunde hilflos sind. Diese Studien beschreiben auch Lagen, in die man gerät: Andere fahren mit, oder man sieht nicht, was die Hilfe bewirkt. Und das Mitfühlen selbst ist nicht der Feind; in einer Übersicht über zehn Studien an medizinischem Personal ging mehr Empathie eher mit *weniger* Burnout einher ([Wilkinson u. a. 2017](https://doi.org/10.1016/j.burn.2017.06.003), systematisches Review, korrelativ). Zusammengenommen sieht es so aus, als erschöpfe vor allem das Geben ohne Grenze und ohne Antwort. Mitgefühl verlangt das auch nicht. Es heiße nicht Hinnehmen, so gibt Christof Spitz den Dalai Lama wieder, den er übersetzt; wer Unrecht akzeptiert, macht sich [[Dalai Lama — Die saekulare Ethik#Ist Mitgefühl naiv?|ein Stück weit mitschuldig]]. Und Rutger Bregman hält die meisten Menschen für anständig, nach oben kämen heute trotzdem oft [[Rutger Bregman — Ist der Mensch wirklich gut#Macht korrumpiert — warum die Schamlosen nach oben fallen|die Schamlosen]]. Nomadische Jäger und Sammler hätten ihre Anführer noch mit Scham im Zaum gehalten.
 
 → Weiter im Panorama: **[[Was ist Grosszuegigkeit#Wann wird Großzügigkeit zu viel?|Wann wird Großzügigkeit zu viel?]]**, mit Aristoteles, Simone Weil, Susanne Boshammer, Christine Brähler und Ruben Mawick, und mit der Forschung zur Fürsorge, die sich selbst vergisst.
 
 ### Dumm oder gedankenlos?
 
-Cipolla behandelt Dummheit wie eine Naturkonstante: ein fester Anteil in jeder Gruppe, zu jeder Zeit. Bonhoeffer hält dagegen, [[Dietrich Bonhoeffer — Theorie der Dummheit#2. Dummheit als soziales Phänomen — das eigentliche Zentrum|Dummheit sei kein intellektueller, sondern ein menschlicher Defekt]], der unter dem Eindruck der Macht entsteht, wenn jemand sein Urteil abgibt. Und Arendt fand in Eichmann weder Dummheit noch Bosheit, sondern [[Hannah Arendt — Die Banalität des Bösen#Die Banalität des Bösen — das Kernkonzept|die Unfähigkeit, vom Standpunkt eines anderen aus zu denken]].
+Cipolla behandelt Dummheit wie eine Naturkonstante: ein fester Anteil in jeder Gruppe, zu jeder Zeit. Bonhoeffer hält dagegen, [[Dietrich Bonhoeffer — Theorie der Dummheit#2. Dummheit als soziales Phänomen — das eigentliche Zentrum|Dummheit sei nicht wesentlich ein intellektueller, sondern ein menschlicher Defekt]], der unter dem Eindruck der Macht entsteht, wenn jemand sein Urteil abgibt. Arendt fand in Eichmann [[Hannah Arendt — Die Banalität des Bösen#Die Banalität des Bösen — das Kernkonzept|die Unfähigkeit, vom Standpunkt eines anderen aus zu denken]]. In ihrem Buch heißt es, dumm sei er nicht gewesen. Ein Jahr nach der englischen Ausgabe, [im Gespräch mit Joachim Fest](https://www.hannaharendt.net/index.php/han/article/view/114/194), nimmt sie das Wort doch in den Mund: *„Eichmann war ganz intelligent, aber diese Dummheit hatte er. […] Und das habe ich eigentlich gemeint mit der Banalität.“* Über Eichmann hat sie sich nach heutigem Stand geirrt, er war auch ein überzeugter Täter; [[Hannah Arendt — Die Banalität des Bösen#War Eichmann wirklich gedankenlos?|über den Begriff wird weiter gestritten]].
 
-Für Cipollas Seite spricht, dass Intelligenz tatsächlich wenig schützt. Viele klassische Denkfehler hängen nicht mit der kognitiven Fähigkeit zusammen (→ Faktencheck), und den blinden Fleck für die eigenen Fehler — die anderen sind voreingenommen, ich nicht — haben die kognitiv Versierten genauso, eher noch etwas stärker ([West, Meserve & Stanovich 2012](https://doi.org/10.1037/a0028857)). Für Bonhoeffer und Arendt zugleich spricht ein Befund, der beide verbindet: Menschen, die man sich mächtig fühlen ließ, übernahmen seltener die Sicht eines anderen. Sie bedachten weniger, dass andere ihr Wissen nicht teilen, und lasen Gesichter schlechter ([Galinsky u. a. 2006, *Power and Perspectives Not Taken*](https://doi.org/10.1111/j.1467-9280.2006.01824.x), vier Experimente; das bekannteste davon ließ sich in einer großen Wiederholung an zwanzig Universitäten nicht bestätigen, [Ebersole et al. 2016, Many Labs 3](https://doi.org/10.1016/j.jesp.2015.10.012)). Macht macht demnach nicht dumm im Sinne des IQ, aber blind auf genau dem Auge, das Arendt meinte. Ana Guinote liest dieselben Daten milder: Macht verstärke vor allem das Streben nach dem eigenen Ziel, sie mache entschlossener und dabei enger ([Guinote 2017](https://doi.org/10.1146/annurev-psych-010416-044153), Übersichtsarbeit).
+Für Cipollas Seite spricht, dass Intelligenz tatsächlich wenig schützt. Viele klassische Denkfehler hängen nicht mit der kognitiven Fähigkeit zusammen (→ Faktencheck), und den blinden Fleck für die eigenen Fehler — die anderen sind voreingenommen, ich nicht — haben die kognitiv Versierten genauso, eher noch etwas stärker ([West, Meserve & Stanovich 2012](https://doi.org/10.1037/a0028857)). Für Bonhoeffer und Arendt spricht ein Befund, der beide verbinden könnte: Menschen, die man sich mächtig fühlen ließ, übernahmen seltener die Sicht eines anderen. Sie bedachten weniger, dass andere ihr Wissen nicht teilen, und lasen Gesichter schlechter ([Galinsky u. a. 2006, *Power and Perspectives Not Taken*](https://doi.org/10.1111/j.1467-9280.2006.01824.x), vier Experimente; das zum Wissen der anderen ließ sich in einer großen Wiederholung mit zwanzig Versuchsgruppen nicht bestätigen, [Ebersole et al. 2016, Many Labs 3](https://doi.org/10.1016/j.jesp.2015.10.012)). Hält der Befund, dann macht Macht blind auf genau dem Auge, das Arendt meinte. Ana Guinote sieht es ähnlich und setzt anders an: Macht verstärke vor allem das Streben nach dem gerade wichtigen Ziel, und Mächtige seien beweglicher, als man meist annimmt ([Guinote 2017](https://doi.org/10.1146/annurev-psych-010416-044153), Übersichtsarbeit).
 
-Gegen Cipollas Pessimismus spricht, dass sich der Denkstil verändern lässt, der vor solchen Fehlern schützt. Intellektuelle Bescheidenheit, das Wissen, dass die eigene Überzeugung falsch sein könnte, ist messbar, und wer sie hat, lässt sich stärker von der Güte eines Arguments leiten als von seiner Herkunft ([Leary u. a. 2017](https://doi.org/10.1177/0146167217697695)). Das ist näher an Bonhoeffers „Befreiung“ als an einer Konstante. Und auch die kollektive Kraft der Dummen, die viele Nacherzählungen beschwören, ist kein Naturgesetz: Albert Moukheiber erinnert an Francis Galton, der wissen wollte, wie verlässlich das Urteil einer Menge ist, und fand, dass [[Albert Moukheiber — Mein Hirn und die anderen#Wann viele klüger sind als einer|ihre mittlere Schätzung das Gewicht des Ochsen fast genau traf]]. Ob „dumm“, „gedankenlos“ und „urteilslos unter Macht“ am Ende drei Namen für dasselbe sind oder drei verschiedene Dinge, hat bisher niemand sauber getrennt.
+Menschen unterscheiden sich auch darin, wie gut sie wissen, dass sie sich irren könnten. Diese intellektuelle Bescheidenheit ist messbar, und wer mehr davon hat, unterscheidet starke und schwache Argumente deutlicher ([Leary u. a. 2017](https://doi.org/10.1177/0146167217697695), vier Studien). Ob man sie üben kann, zeigen diese Studien nicht. Wir hoffen es, mit Bonhoeffer und gegen die Blutgruppe. Und auch die unsichtbare Hand muss nicht in die dumme Richtung führen: Albert Moukheiber erinnert an Francis Galton, der wissen wollte, wie verlässlich das Urteil einer Menge ist, und fand, dass [[Albert Moukheiber — Mein Hirn und die anderen#Wann viele klüger sind als einer|ihre mittlere Schätzung das Gewicht des Ochsen fast genau traf]]. Geraten hatte dort allerdings jeder für sich. Ob „dumm“, „gedankenlos“ und „urteilslos unter Macht“ am Ende drei Namen für dasselbe sind oder drei verschiedene Dinge, ist unter ihnen nicht entschieden.
 
 → Weiter im Panorama: **[[Wie werden gewoehnliche Menschen zu Taetern#Gedankenlos oder überzeugt?|Gedankenlos oder überzeugt?]]**, mit Arendt, Bonhoeffer, Welzer, Fromm und der Täterforschung von Browning bis Stangneth.
 
@@ -325,50 +308,77 @@ Gegen Cipollas Pessimismus spricht, dass sich der Denkstil verändern lässt, de
 ## Faktencheck
 
 > [!warning] Teilweise gestützt — Dummheit ist unabhängig von Intelligenz (2. Gesetz)
-> Cipollas 2. Gesetz ist als Denkprinzip gemeint, nicht als Messung. Die Forschung gibt ihm zum Teil recht: In sieben Studien fanden Stanovich und West, dass viele klassische Denkfehler (Framing, Ankereffekt, Sunk Cost, Myside Bias u. a.) **nicht** mit der kognitiven Fähigkeit zusammenhängen. Einige andere aber schon — kluge Menschen meiden sie etwas häufiger. Intelligenz schützt also nicht vor allem, aber vor manchem. — Keith E. Stanovich, Richard F. West, *On the relative independence of thinking biases and cognitive ability*, Journal of Personality and Social Psychology 94 (2008), [Stanovich & West 2008](https://doi.org/10.1037/0022-3514.94.4.672) (Studienserie, gut zitiert; eine der Studien ließ sich im großen Reproduzierbarkeitsprojekt nicht wiederholen, [Open Science Collaboration 2015](https://doi.org/10.1126/science.aac4716))
+> Cipolla hat nichts gemessen, sein zweites Gesetz ist Teil des Scherzes. Die Forschung gibt ihm trotzdem ein Stück weit recht: In sieben Studien fanden Stanovich und West, dass viele klassische Denkfehler (Framing, Ankereffekt, Sunk Cost, Myside Bias u. a.) **nicht** mit der kognitiven Fähigkeit zusammenhängen. Einige andere aber schon, kluge Menschen meiden sie etwas häufiger. Intelligenz schützt also nicht vor allem, aber vor manchem. Gemessen wurden dabei Denkfehler, nicht der Schaden für andere, um den es Cipolla geht. — [Stanovich & West 2008](https://doi.org/10.1037/0022-3514.94.4.672), Journal of Personality and Social Psychology (Studienserie, gut zitiert; eine der Studien ließ sich im großen Reproduzierbarkeitsprojekt nicht wiederholen, [Open Science Collaboration 2015](https://doi.org/10.1126/science.aac4716))
 
-> [!warning] Vereinfacht — Kausal-historische These
-> Cipollas These über den Zusammenhang von Zivilisationsverfall und Kompositionsverschiebung ist intellektuell brillant, aber historisch schwer zu belegen. Die Kausalität zwischen „Anstieg der Hilflosen“ und „gesellschaftlichem Niedergang“ ist nicht klar abgrenzbar von anderen Faktoren (Klimawandel, externe Bedrohungen, technologische Rückstände). Als heuristisches Modell ist sie wertvoll. Als historische Erklärung ist sie vereinfachend — was Cipolla, der Historiker des Niedergangs, selbst am besten wusste.
+> [!warning] Nicht belegt — Warum Gesellschaften verfallen
+> Cipolla beruft sich auf eine „erschöpfende Untersuchung historischer Fälle“ und legt keine vor. Ob in untergehenden Reichen wirklich die Hilflosen und die dummen Banditen zunahmen, lässt sich so nicht prüfen, und andere Ursachen (Kriege, Klima, Seuchen, neue Handelswege) kommen nicht vor. Als Denkbild taugt die These, als historische Erklärung bleibt sie eine Behauptung.
 
-> [!warning] Nicht experimentell belegt — Das Asymmetrie-Problem
-> Eine frühere Fassung dieser Note stützte die Asymmetrie auf Axelrods Turniere (*The Evolution of Cooperation*, 1984). Die zeigen eher das Gegenteil: Dort gewinnt eine einfache, für andere gut lesbare Strategie. Für Cipollas Satz, dass vernünftige Menschen sich unvernünftiges Verhalten schwer vorstellen können, gibt es keinen direkten Experimentbeleg; er bleibt eine kluge Beobachtung.
-> Was die Forschung dazu beitragen kann: Aczel, Pálfi und Kekecs ließen echte Alltagsgeschichten einordnen, in denen jemand eine Handlung „dumm“ nannte. Gemeint waren drei Arten von Situationen — Selbstüberschätzung (die Zuversicht übersteigt das Können), Unaufmerksamkeit und fehlende Selbstkontrolle. Und das Urteil fiel umso härter aus, je mehr Verantwortung man dem Handelnden zuschrieb und je schwerer die Folgen waren. Das passt zu Cipollas funktionaler Definition: Gemessen wird Dummheit am Schaden, nicht am IQ. — Balazs Aczel, Bence Pálfi, Zoltan Kekecs, *What is stupid? People's conception of unintelligent behavior*, Intelligence 53 (2015), [Aczel u. a. 2015](https://doi.org/10.1016/j.intell.2015.08.010) (Einzelstudie)
+> [!warning] Ohne direkten Beleg — Vernünftige können sich Unvernunft nicht vorstellen
+> Aus diesem Satz leitet Cipolla ab, warum Dumme so gefährlich sind (S. 51). Wir kennen kein Experiment, das ihn unmittelbar prüft; er bleibt eine kluge Beobachtung. (Eine frühere Fassung dieser Note stützte ihn auf die Computerturniere von Robert Axelrod. Die zeigen eher das Gegenteil: Dort gewinnt eine einfache Strategie, die der andere gut lesen kann.) Was die Forschung beitragen kann: Aczel, Pálfi und Kekecs ließen echte Alltagsgeschichten einordnen, in denen jemand eine Handlung „dumm“ nannte. Gemeint waren drei Arten von Situationen: Selbstüberschätzung (die Zuversicht übersteigt das Können), Unaufmerksamkeit und fehlende Selbstkontrolle. Das Urteil fiel umso härter aus, je mehr Verantwortung man dem Handelnden zuschrieb und je schwerer die Folgen waren. Dass die Folgen mitzählen, passt zu Cipolla; Unaufmerksamkeit und Selbstkontrolle sind aber Zustände und keine Blutgruppen. — [Aczel, Pálfi & Kekecs 2015](https://doi.org/10.1016/j.intell.2015.08.010), Intelligence (Einzelstudie)
+
+> [!warning] Falsch zugeordnet — das Dickens-Zitat
+> „With stupidity and sound digestion man may front much“ schreibt Cipolla Dickens zu (S. 52). Der Satz steht fast wortgleich bei Thomas Carlyle, in [*Sartor Resartus*](https://www.gutenberg.org/ebooks/1051), Buch II, Kapitel 7 („The Everlasting No“): „With Stupidity and sound Digestion man may front much.“ Carlyle spottet dort über ein Glück, das nur aus Wohlbefinden besteht.
+
+---
+
+## Was hier falsch stand
+
+> [!note] Korrigiert am 28.12.2026
+> Diese Note stützte sich bis heute auf eine gekürzte Netzfassung des Essays und an einigen Stellen auf Nacherzählungen, anfangs auf das Erklärvideo eines namenlosen Kanals. Seit Oktober stand hier, die Zitate seien am Essay geprüft. Für mehrere stimmte das nicht. Am vollständigen Text geprüft, war Folgendes falsch:
+> - **Ein Satz über Cipolla:** Wir schrieben, dass die Dummen sich gegenseitig verstärken, stehe nicht bei ihm. Es steht in der Einleitung, S. 15 f. Dass sie *mehr* werden, steht weiterhin nirgends.
+> - **Ein Zitat, das nicht von ihm ist:** „Verfallende Gesellschaften haben denselben Prozentsatz an Dummen wie erfolgreiche …“ stammt von der Journalistin Corinne Purtill ([Quartz, 2017](https://web.archive.org/web/20221127014345/https://qz.com/967554)), nur ein Halbsatz darin war von Cipolla.
+> - **Zwei umgebaute Zitate:** Die Definition des Dummen und der Satz über das unvernünftige Verhalten standen nicht im Wortlaut da.
+> - **Eine Verwechslung:** Wir legten Cipolla in den Mund, Dummheit sei ein Verhalten, in das jeder geraten könne. Er schreibt das Gegenteil. Der Gedanke ist unserer und steht jetzt auch so da.
+> - **Der Hilflose:** Wir ließen Cipolla sagen, er sei „systemisch gefährlich“, weil er den Banditen Spielraum gebe. Cipolla schreibt, dass eine wachsende Zahl Hilfloser die Kraft der Dummen stärkt und dass andere Hilflose den Wohlstand sogar mehren. Den Rat „Hör auf, dir dabei selbst zu schaden“ gibt er nicht.
+> - **Studien:** Bei drei Arbeiten in der Nachbesprechung sagten wir mehr, als sie hergeben (Fehr und Gächter 2002, die Wiederholung zu Galinsky u. a. 2006, Leary u. a. 2017).
+> - **Kleineres:** Talebs Vorwort gehört zur amerikanischen Ausgabe von 2021, nicht zu einer von 2019. In der Tabelle und im Text lag der Dumme an verschiedenen Stellen.
 
 ---
 
 ## Verbindungen
 
-- [[Dietrich Bonhoeffer — Theorie der Dummheit]] — Bonhoeffer fragt, wie Dummheit entsteht: unter dem Eindruck der Macht, wenn Menschen ihr Urteil abgeben. Cipolla fragt, was sie anrichtet: Schaden für andere, ohne eigenen Nutzen. Beide halten sie für gefährlicher als die Bosheit. Für Bonhoeffer lässt sie sich aber überwinden, für Cipolla ist sie gleich verteilt und bleibt.
+### → [[Dietrich Bonhoeffer — Theorie der Dummheit]]
 
-- [[Jonathan Haidt — Die moralischen Wurzeln von Liberalen und Konservativen]] — Haidt warnt davor, sich die andere Hälfte des Landes mit Dummheit zu erklären: Dort gälten oft nur andere moralische Fundamente mehr. Cipolla nimmt einem denselben Trost auf seine Weise, denn nach seinem zweiten Gesetz ist der Anteil der Dummen in jeder Gruppe gleich groß, auch in der eigenen.
+Bonhoeffer fragt, wie Dummheit entsteht: unter dem Eindruck der Macht, wenn Menschen ihr Urteil abgeben. Cipolla fragt, was sie anrichtet: Schaden für andere, ohne eigenen Nutzen. Beide halten sie für gefährlicher als die Bosheit. Für Bonhoeffer kann ein Mensch davon wieder frei werden, für Cipolla ist sie angeboren.
 
-- [[Aladin El-Mafaalani — Misstrauensgemeinschaften und was die AfD wirklich stoppt (taz FUTURZWEI-Talk)]] — El-Mafaalanis Misstrauensgemeinschaften zeigen, was Cipollas Modell offenlässt: wie Menschen sich gegenseitig in dieselben Erzählungen ziehen, ohne Plan und ohne Absicht. Cipolla zählt Einzelne; dass Dummheit in Gruppen wächst, sagt eher Bonhoeffer. El-Mafaalani liefert die Soziologie dazu.
+### → [[Aladin El-Mafaalani — Misstrauensgemeinschaften und was die AfD wirklich stoppt (taz FUTURZWEI-Talk)]]
 
-- [[Hartmut Rosa — Resonanz und Unverfügbarkeit]] — Rosas beschleunigungsgetriebene Gesellschaft ist eine strukturelle Bedingung für Cipolla-Dummheit: Unter extremem Zeitdruck und bei Verfügbarkeitsoptimierung handeln Menschen systematisch kurzfristiger und reaktiver — was die Wahrscheinlichkeit erhöht, in den dummen Quadranten zu rutschen. Beschleunigung macht Innehalten strukturell teurer.
+Der Anteil bleibt gleich, und trotzdem kippt das Ganze: So rechnet Cipolla im Scherz, und so ähnlich argumentiert El-Mafaalani im Ernst. Es seien nicht mehr Leute „bekloppter als vorher“, sagt er, die Einstellungen hätten sich kaum bewegt. Neu ist, dass Misstrauische einander finden. Damit beschreibt er einen Weg, wie aus Einzelnen etwas Gemeinsames wird; Cipolla lässt es bei der unsichtbaren Hand. Misstrauen ist allerdings etwas anderes als Dummheit, die Brücke ist unsere.
 
-- [[Rainer Mausfeld — Warum schweigen die Lämmer]] — Mausfeld erklärt die Architektur, mit der Eliten die Masse in Passivität halten. Cipolla würde ergänzen: Das funktioniert so gut, weil sein Verfallsmodell greift — wo die Hilflosen zunehmen, bekommen die Banditen Spielraum. Mausfeld erklärt das System von oben, Cipolla erklärt warum es von unten so leicht funktioniert.
+### → [[Jonathan Haidt — Die moralischen Wurzeln von Liberalen und Konservativen]]
 
-- [[S.N. Goenka — Vipassana]] — Goenka: Die tiefste Ursache menschlichen Leidens ist das Reagieren aus Konditionierung heraus, ohne innezuhalten. Cipolla: Der Dumme handelt ohne Plan und ohne Grund. Der Schutz, den diese Note aus Cipolla folgert — die Pause vor dem Handeln, das Heraustreten aus der Situation —, ist genau das, was Vipassana trainiert. Goenka liefert die Praxis zu Cipollas Diagnose.
+Haidt warnt davor, sich die andere Hälfte des Landes mit Dummheit zu erklären: Dort gälten oft nur andere moralische Fundamente mehr. Cipolla nimmt einem denselben Trost auf seine Weise, denn nach seinem zweiten Gesetz ist der Anteil der Dummen in jeder Gruppe gleich groß, auch in der eigenen.
 
-- [[Hannah Arendt — Die Banalität des Bösen]] — Cipolla klassifiziert Dummheit als strukturelle Handlungslogik — unabhängig von Bildung und Absicht. Arendt liefert die politische Tiefendimension: Gedankenlosigkeit ist nicht nur ärgerlich, sie ist das Fundament des Bösen. Cipollas Dummling schadet ohne Eigennutz; Arendts Eichmann schadet ohne Nachdenken. Die Schnittmenge ist erschreckend groß — und sie zeigt: Die Gefahr kommt nicht von den Monstern, sondern von der Mitte.
-- [[Daniel - Lena Kotré plant private Abschiebeindustrie]] — Kotrés Privatarmeeplan ist Cipolla'sches Lehrmaterial: Sie schadet dem Rechtsstaat, den Betroffenen und langfristig auch der AfD selbst — ohne erkennbaren rationalen Eigennutz. Ein Paradefall des 3. Gesetzes.
-- [[Die Neuen Zwanziger — Rechtes Denken, Herr Hegemon, Let Them Theory]] — Žižeks Idiot/Debiler ergänzt Cipollas Dummheits-Taxonomie: nicht nach Nutzen/Schaden, sondern nach Verhältnis zum „gesunden Menschenverstand“
-- [[Gedanken/Der Stein in der Luft — was wir werfen, faellt zurueck|Der Stein in der Luft — was wir werfen, fällt zurück]] — Lucs Gedanke nimmt Cipollas Matrix die Momentaufnahme: Rechnet man die Flugbahn des Steins dazu, der später zurückfällt, rutscht der Bandit in den Quadranten der Dummen. Er schadet anderen und auf lange Sicht sich selbst, er weiß es nur noch nicht.
+### → [[Hannah Arendt — Die Banalität des Bösen#Gedankenlosigkeit|Hannah Arendt — Die Banalität des Bösen]]
 
+Gedankenlosigkeit könne „mehr Unheil anrichten […] als alle die dem Menschen vielleicht innewohnenden bösen Triebe zusammengenommen“, schreibt Arendt über Eichmann. Das klingt wie Cipollas fünftes Gesetz. Dumm nennt sie Eichmann dabei nur in einem eigenen Sinn: ganz intelligent, aber unwillig, sich den anderen vorzustellen. Einen Vorteil hatte er durchaus, er wollte vorankommen und dazugehören, und überzeugt war er nach heutigem Stand auch. In Cipollas Kreuz stünde er damit bei den Banditen (unsere Einordnung), dicht neben dem General mit dem Orden.
 
-### → [[Geistesblitz/Tania Singer — Das Training des sozialen Gehirns#Mitleiden ist nicht Mitgefühl|Tania Singer — Das Training des sozialen Gehirns]]
+### → [[Rainer Mausfeld — Warum schweigen die Lämmer]]
 
-Tania Singer erklärt das Burnout in Pflege und Schule mit zwei Ursachen, dem empathischen Stress, bei dem das Leid des anderen zum eigenen wird, und Institutionen, die nur Leistung belohnen. Die Studien hier widersprechen ihr im ersten Punkt und stützen sie im zweiten.
+Mausfeld zitiert Ingeborg Maus: Die Geschichte habe keine politische Dummheit des Volkes zutage gefördert, die an die der politischen Funktionseliten heranreiche. Cipolla käme mit seinem zweiten Gesetz auf Gleichstand, oben derselbe Anteil wie unten, nur richtet er oben mehr Schaden an.
 
 ### → [[Denker/Landemore und Van Reybrouck — Das Los und die Besten#Die falsche Frage|Landemore und Van Reybrouck — Das Los und die Besten]]
 
-Warum bekommen wir nicht die besten Anführer? Beide Gäste halten die Frage für falsch gestellt. Mit Cipollas zweitem Gesetz käme man zum selben Schluss: Unter den Ausgelesenen sind so viele Dumme wie unter allen anderen (unsere Folgerung).
+Warum bekommen wir nicht die besten Anführer? Beide Gäste halten die Frage für falsch gestellt. Cipolla würde zustimmen, aus einem unfreundlicheren Grund: Wahlen hielten den Anteil der Dummen unter den Mächtigen stabil. Vom Los spricht er nicht. Nach seinem Gesetz brächte es ebenso viele nach oben, nicht mehr und nicht weniger (unsere Folgerung).
+
+### → [[Gedanken/Der Stein in der Luft — was wir werfen, faellt zurueck|Der Stein in der Luft — was wir werfen, fällt zurück]]
+
+Lucs Gedanke nimmt Cipollas Kreuz die Momentaufnahme. Rechnet man die Flugbahn des Steins dazu, der später zurückfällt, rutscht der Bandit zu den Dummen. Er schadet anderen und auf lange Sicht sich selbst, er weiß es nur noch nicht.
+
+### → [[Geistesblitz/Tania Singer — Das Training des sozialen Gehirns#Mitleiden ist nicht Mitgefühl|Tania Singer — Das Training des sozialen Gehirns]]
+
+Tania Singer erklärt das Burnout in Pflege und Schule mit zwei Ursachen, dem empathischen Stress, bei dem das Leid des anderen zum eigenen wird, und Institutionen, die nur Leistung belohnen. In der Übersicht, die hier zitiert ist, geht mehr Empathie eher mit weniger Burnout einher. Den empathischen Stress, den Singer davon trennt, misst sie nicht, darum widerlegt sie Singer auch nicht.
+
+### → [[Die Neuen Zwanziger — Rechtes Denken, Herr Hegemon, Let Them Theory]]
+
+Eine zweite Ordnung der Dummheit, nach Slavoj Žižek: Der Idiot versteht die unausgesprochenen Regeln nicht, der Debile hält den gesunden Menschenverstand für die ganze Welt. Nach Nutzen und Schaden fragt Žižek dabei nicht.
+
 ---
 
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte
-> - Cipolla schrieb einen Scherz, und gelesen wird er wie ein Lehrbuch. *Was sagt es über uns, dass ein Witz über Dummheit überzeugender wirkt als jede Studie?*
-> - Das Modell rechnet Nutzen und Schaden einer Handlung. *Wie viele Handlungen sehen nur deshalb dumm aus, weil wir den Nutzen nicht sehen, den sie jemand anderem bringen?* ([[Jonathan Haidt — Die moralischen Wurzeln von Liberalen und Konservativen|Haidt]])
-> - Für Cipolla ist Dummheit eine Konstante, für [[Dietrich Bonhoeffer — Theorie der Dummheit|Bonhoeffer]] ein Zustand, in den man unter Macht gerät. *Wenn Bonhoeffer recht hat, ist sie heilbar; wenn Cipolla recht hat, kann man ihr nur ausweichen. Welche Annahme macht uns menschlicher?*
-> - Das stärkste Gegenargument: Wer einen anderen als dumm einordnet, hört auf, nach seinem Grund zu fragen. *Ist Cipollas Kategorie ein Werkzeug der Klarheit oder eine Erlaubnis, nicht mehr zuzuhören?*
+> - Cipolla schrieb einen Scherz, und viele lesen ihn wie ein Lehrbuch. *Was macht einen Witz über Dummheit so überzeugend, und warum lacht man dabei selten über sich?*
+> - Das Kreuz verzeichnet Nutzen und Schaden. *Wie viele Handlungen sehen nur deshalb dumm aus, weil wir den Nutzen nicht sehen, den sie jemandem bringen?*
+> - Für Cipolla ist Dummheit angeboren, für [[Dietrich Bonhoeffer — Theorie der Dummheit|Bonhoeffer]] ein Zustand, in den man unter Macht gerät. *Wenn Bonhoeffer recht hat, kann man helfen; wenn Cipolla recht hat, nur ausweichen. Wie gehen wir miteinander um, solange wir es nicht wissen?*
+> - Wer einen anderen als dumm einordnet, hört auf, nach seinem Grund zu fragen. *Schärft Cipollas Wort den Blick, oder erlaubt es uns, nicht mehr hinzusehen?*

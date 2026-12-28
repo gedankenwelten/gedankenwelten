@@ -352,7 +352,7 @@ Bonhoeffer beschreibt, wie Menschen ihr Urteil an Gruppe und Parole abgeben und 
 
 ### → [[Carlo Cipolla — Die fünf Gesetze der Dummheit]]
 
-Cipolla misst Handlungen, nicht Menschen. Ein Satz wie „ich bin dann tot, kann strahlen, solange es will" beschreibt eine Haltung, die künftigen Generationen schadet, ohne dem Sprechenden etwas zu bringen außer Gleichgültigkeit. Nach Cipolla ist das die gefährlichste Form, weil man mit ihr nicht rechnen kann. Sein viertes Gesetz warnt zugleich die, die darüber den Kopf schütteln: Der Fehler der Klugen ist die Verachtung.
+Cipolla misst eine Handlung an dem, was sie anderen und einem selbst bringt. Ein Satz wie „ich bin dann tot, kann strahlen, solange es will" beschreibt eine Haltung, die künftigen Generationen schadet, ohne dem Sprechenden etwas zu bringen außer Gleichgültigkeit. Nach Cipolla ist das die gefährlichste Form, weil man mit ihr nicht rechnen kann. Sein viertes Gesetz warnt zugleich die, die darüber den Kopf schütteln: Der Fehler der Klugen ist die Verachtung.
 
 ---
 
