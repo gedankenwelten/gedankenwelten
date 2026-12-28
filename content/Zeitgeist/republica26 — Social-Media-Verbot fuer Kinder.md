@@ -22,7 +22,7 @@ aliases:
 
 <details><summary>🎨</summary>
 
-**Winslow Homer** — Aquarell aufs Meer, lose Lasuren, das Weiß des Papiers als Licht auf dem Wasser, ein einziges grelles Orange. Homer hat ein Leben lang kleine Boote gegen große See gemalt. Hier ist es Kerstin Paschkes Bild aus dem Gespräch: ein Kind im Ruderboot, in Schwimmweste, ein Erwachsener stützt es, und daneben die Stahlwand des Containerschiffs, des Digital Services Act. Oben an der Reling sucht die Crew mit Laternen nach den Gefahren, und unten schlägt schon die Bugwelle ins Boot.
+**Winslow Homer** — Aquarell aufs Meer, lose Lasuren, das Weiß des Papiers als Licht auf dem Wasser, ein einziges grelles Orange. Homer hat ein Leben lang kleine Boote gegen große See gemalt. Hier ist es Kerstin Paschkes Bild aus dem Gespräch: ein Kind im Ruderboot, in Schwimmweste, ein Erwachsener stützt es, und daneben die Stahlwand des Containerschiffs, der großen Plattformen. Oben an der Reling sucht die Crew mit Laternen nach den Gefahren, und unten schlägt schon die Bugwelle ins Boot.
 
 *Prompt:* Wide panoramic watercolor in the manner of Winslow Homer, transparent washes, white paper left bare as light on the water, loose confident brushwork, sea greens, slate greys and one bright orange. A small wooden rowboat on choppy grey-green water in the lower left, a child of about twelve sitting in it in a bright orange life vest gripping the oars, an adult in the stern leaning forward to steady the boat. Towering over the right half of the picture, the dark rusted steel hull of an enormous container ship with stacks of colored containers, its bow wave throwing spray toward the little boat. High up at the railing, tiny figures of a crew with lanterns peer down over the side, searching the water. Overcast sky, wind, spray. No realistic faces, no text, no letters, no logos, no signature.
 
@@ -34,7 +34,7 @@ Quelle: [Offline per Gesetz – Brauchen wir ein Social-Media-Verbot für Kinder
 > **Dr. Kerstin Paschke** — Privatdozentin und Fachärztin für Kinder- und Jugendpsychiatrie; seit Juni 2025 ärztliche Leiterin des Deutschen Zentrums für Suchtfragen des Kindes- und Jugendalters (DZSKJ) am UKE Hamburg. 50+ Publikationen zur Medienabhängigkeit bei Jugendlichen. Klinische Stimme in der Debatte.
 > → [[DenkerVita/Kerstin Paschke|DenkerVita]]
 >
-> **Dr. Kristian Kunow** — Stellvertretender Direktor der Medienanstalt Berlin-Brandenburg (MABB), leitet Förderung, Projektbeteiligungen und digitalen Jugendschutz. Regulierungspragmatiker, der zwischen politischen Forderungen und Umsetzbarkeit vermittelt.
+> **Dr. Kristian Kunow** — Stellvertretender Direktor der Medienanstalt Berlin-Brandenburg (MABB), leitet dort Förderung, Projekte und Beteiligungen. Er vertritt auf dem Podium die Haltung seines Hauses: kein Verbot, aber deutlich mehr Schutz.
 > → [[DenkerVita/Kristian Kunow|DenkerVita]]
 >
 > **Sanya Lehmann** — seit Anfang 2025 im Jugendrat der Medienanstalt Berlin-Brandenburg, den die mabb 2023 als erste Landesmedienanstalt gegründet hat. Bringt die Perspektive junger Nutzer in politische Prozesse ein; der Jugendrat wurde auch von der Expertenkommission des Bundesbildungsministeriums angehört.
@@ -141,13 +141,13 @@ Social Media ist für viele Jugendliche nicht Suchtgefahr, sondern auch Informat
 
 [▶ 9:08](https://www.youtube.com/watch?v=CBON-RRXx9Y&t=548)
 
-Paschkes stärkstes Bild ist eine Metapher über Regulierungsgeschwindigkeit. Ein Kind sitzt in einem kleinen Boot im Fahrwasser der großen Tech-Plattformen. Man kann das Kind mit einer Rettungsweste ausstatten, ihm einen Außenborder geben, die Eltern an Bord holen. Gleichzeitig sucht auf dem riesigen Containerschiff — dem DSA (Digital Services Act), der gute Grundlagen bietet — eine Crew nach gefährlichen Mechanismen.
+Paschkes stärkstes Bild ist eine Metapher über Regulierungsgeschwindigkeit. Ein Kind sitzt in einem kleinen Boot im Fahrwasser der großen Tech-Plattformen. Man kann das Kind mit einer Rettungsweste ausstatten, ihm einen Außenborder geben, die Eltern an Bord holen. Gleichzeitig sucht man auf dem riesigen Containerschiff, der Plattform, nach den gefährdenden Mechanismen und versucht, sie zu entfernen. Der Digital Services Act der EU sei dafür „eine wunderbare rechtliche Grundlage“.
 
 > *„So ein modernes Containerschiff fasst ungefähr 20.000 Container. Das heißt, das dauert. Der Abstand zwischen dem kleinen Boot und dem Containerschiff wird immer geringer — und letztendlich kann es nicht mehr ausweichen."*
 
 Was ist also naheliegend? Das kleine Boot aus diesem Fahrwasser nehmen — also: eine zeitlich befristete Herausnahme der Kinder aus den Plattformen, während die Regulierung aufholt. Das ist Paschkes pragmatisches Argument für zumindest temporäre Schutzmaßnahmen.
 
-Die Schwäche des Bildes ist, dass es verschweigt: Wohin geht das kleine Boot dann? Welches ruhige Fahrwasser? Die Offline-Welt hat ihre eigenen Gefahren — und Jugendliche ohne digitale Kompetenz sind nicht geschützt, sondern nur verzögert exponiert.
+Paschke will das Boot in ein ruhiges Fahrwasser bringen, wo sich bei „kalkulierbaren Risiken“ Kompetenz lernen lässt. Wo das liegt, bleibt in dem Bild offen, und hier setzt unser Einwand an: Die Offline-Welt hat ihre eigenen Gefahren — und Jugendliche ohne digitale Kompetenz sind nicht geschützt, sondern nur verzögert exponiert.
 
 ---
 
@@ -155,14 +155,14 @@ Die Schwäche des Bildes ist, dass es verschweigt: Wohin geht das kleine Boot da
 
 [▶ 16:00](https://www.youtube.com/watch?v=CBON-RRXx9Y&t=960)
 
-Kristian Kunow fasst die MABB-Position pragmatisch zusammen: kein Verbot, aber **massiv erhöhtes Schutzniveau** bei gleichzeitiger Wahrung der Teilhabe. Er nennt konkrete Ansätze:
+Kristian Kunow fasst die MABB-Position pragmatisch zusammen: kein Verbot, aber **ein maßgeblich höheres Schutzniveau** bei gleichzeitiger Wahrung der Teilhabe. Er nennt konkrete Ansätze:
 
-- **Teen-Konten** (Instagram): Möglicherweise ein Teil der Lösung — mit Ruhemodus-Funktion nachts, eingeschränkten Empfehlungs-Algorithmen
+- **Teen-Konten** (Instagram): Möglicherweise ein Teil der Lösung — mit einer Art Ruhemodus in der Nacht
 - **US-Bundesstaaten**: Einzelne Staaten untersagen Plattformen bereits, Pushnachrichten nachts an Minderjährige zu senden — kleine Maßnahme, direkte Wirkung auf Schlafstörungen
 - **KI-gestützte Inhaltsmoderation**: MABB nutzt ein KI-System, das fortlaufend Inhalte scannt — aber jede KI-Markierung geht danach durch menschliche Prüfung
-- **Mediennutzungsvertrag für Familien**: Ein Instrument, das Eltern Orientierung gibt und Kommunikation innerhalb der Familie erzwingt
+- **Mediennutzungsvertrag für Familien**: Eltern können ihn mit ihren Kindern schließen; interessant findet er, welchen Austausch schon der Weg dorthin bringt
 
-Das Ziel ist das, was Kunow "altersgerechte Versionen der Plattformen" nennt — und er sagt mit einer gewissen Ironie, er würde sie am Ende selbst nutzen wollen.
+Paschkes Gedanken, für eine Weile die „Pausetaste“ zu drücken, findet er „durchaus charmant“, wenn die Plattformen zugleich zügig in die Pflicht genommen werden ([▶ 25:11](https://www.youtube.com/watch?v=CBON-RRXx9Y&t=1511)). Das Ziel ist das, was Kunow "altersgerechte Versionen der Plattformen" nennt — und er sagt mit einer gewissen Ironie, er würde sie am Ende selbst nutzen wollen.
 
 > [!question] Weitergedacht
 > Teen-Konten werden von denselben Unternehmen entwickelt, die das Problem verursacht haben. Ist das strukturell ähnlich wie Tabakkonzerne, die "Raucherentwöhnung" finanzieren — ein PR-Move ohne echten Wandel?
@@ -275,3 +275,6 @@ Paschke nennt das Binden von Aufmerksamkeit das Geschäftsmodell. Der Film folgt
 > - Das australische Verbot wird umgangen. Wenn Verbote nicht funktionieren und Selbstregulierung nicht funktioniert — welche dritte Option gibt es, die weder naiv noch autoritär ist?
 > - "Schutz ist die Voraussetzung für Befähigung" — stimmt das auch politisch? Schränkt zu viel Schutz die Fähigkeit zur Selbstregulation nicht langfristig ein, weil sie nie eingeübt wird?
 > - Sind wir als Gesellschaft bereit, Tech-Konzerne wirklich in die Pflicht zu nehmen — oder wählen wir den Weg des geringsten Widerstands und schulen stattdessen Kinder, mit Produkten umzugehen, die auf ihre Sucht optimiert sind?
+
+> [!note] Korrekturnotiz, 28.12.2026
+> Am Transkript berichtigt: Das Containerschiff in Kerstin Paschkes Bild ist die Plattform, nicht das EU-Gesetz. Kristian Kunow leitet nicht den Jugendschutz seines Hauses, von eingeschränkten Algorithmen in Teen-Konten sprach er nicht, und der Mediennutzungsvertrag „erzwingt“ bei ihm nichts. Nachgetragen ist, dass er Paschkes Pause etwas abgewinnt und dass sie sagt, wohin das Boot soll.

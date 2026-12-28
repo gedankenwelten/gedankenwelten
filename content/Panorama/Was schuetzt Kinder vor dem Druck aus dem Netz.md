@@ -197,7 +197,7 @@ erhebt.
 
 **Die Stimmen**
 
-- **[[republica26 — Social-Media-Verbot fuer Kinder#Das Containerschiff-Bild Regulierung auf Zeit|Kerstin Paschke]]:** Das Kind sitzt im Ruderboot vor einem Containerschiff, das nicht rechtzeitig ausweichen kann. Also nimmt man das Boot aus dem Fahrwasser, auf Zeit, bis die Regulierung aufgeholt hat.
+- **[[republica26 — Social-Media-Verbot fuer Kinder#Das Containerschiff-Bild Regulierung auf Zeit|Kerstin Paschke]]:** Das Kind sitzt in einem kleinen Boot, das Containerschiff der Plattformen kommt näher, und am Ende kann es nicht mehr ausweichen. Also nimmt man das Boot aus dem Fahrwasser, auf Zeit, bis die Regulierung aufgeholt hat.
 - **[[republica26 — Social-Media-Verbot fuer Kinder#Smarte Lösungen statt Verbots-Debatte|Kristian Kunow]]:** Kein Verbot, aber ein viel höheres Schutzniveau, etwa nachts keine Push-Nachrichten an Minderjährige. Das Ziel sind altersgerechte Fassungen der Plattformen.
 - **[[republica26 — Social-Media-Verbot fuer Kinder#Die Jugend-Perspektive Auf Augenhöhe einbinden|Sanya Lehmann]]:** Die meisten Jugendlichen sind gegen ein Verbot. Das Mindestalter von 13 setzt heute schon niemand durch, und in Australien seien trotz Verbot noch siebzig Prozent auf den Plattformen.
 - **[[Hartwin Maas — Bildung NEU DENKEN#Social Media-Falle Algorithmus, Mainstream & Empathieverlust|Hartwin Maas]]:** Siebzig bis achtzig Prozent der Befragten unter 18 wollen ein Verbot für Minderjährige. *„Helft uns doch, Schutzräume zu gestalten“*, sei kein Unwissen, sondern Einsicht in die eigene Überforderung.
@@ -208,7 +208,7 @@ erhebt.
 > [!question] Die Reibung
 > Lehmann sagt, die Jugendlichen wollen kein Verbot, Maas sagt, sie wünschen es sich; das ifo misst ein Patt.
 > Paschke will das Boot aus dem Fahrwasser nehmen, Kunow will das Schiff umbauen, bis Kinder darin fahren
-> dürfen. *Wer spricht für die Jugendlichen, wenn sie sich selbst nicht einig sind? Und schützt man sie besser
+> dürfen, und findet ihre Pause trotzdem „durchaus charmant“. *Wer spricht für die Jugendlichen, wenn sie sich selbst nicht einig sind? Und schützt man sie besser
 > vor dem Netz oder im Netz, wenn der Schutz vor dem Netz verlangt, dass sich jeder ausweist?*
 
 ---
@@ -238,7 +238,7 @@ Familien, die unterschreiben, ohnehin anders leben, kann die Studie nicht ganz a
 
 - **[[DenkerVita/Jonathan Haidt#Biografie|Jonathan Haidt]]:** Kein Smartphone vor der High School, also vor etwa 14 ([Anxious Generation](https://www.anxiousgeneration.com/resources/four-norms)).
 - **[[Zeitgeist/MDR exactly — Kinder im Burnout#Arnstadt Was Kinder sich wünschen, und was eine Schule tun kann|Ein Kind aus Arnstadt]]:** Mit zwölf bekommt es ein Handy, so ist es ausgemacht.
-- **[[republica26 — Social-Media-Verbot fuer Kinder#Smarte Lösungen statt Verbots-Debatte|Kristian Kunow]]:** Ein Mediennutzungsvertrag gibt Eltern Orientierung und zwingt die Familie, miteinander zu reden.
+- **[[republica26 — Social-Media-Verbot fuer Kinder#Smarte Lösungen statt Verbots-Debatte|Kristian Kunow]]:** Eltern können mit ihren Kindern einen Mediennutzungsvertrag schließen; schon das Aushandeln bringt die Familie ins Gespräch.
 - **[[Manfred Spitzer — Hirnforscher Feldbach#12. Die echte Welt für Kinder|Manfred Spitzer]]:** Über einen Bildschirm zu wischen ist das Dümmste, was ein Zweijähriger mit seiner Hand tun kann, denn sie soll greifen lernen.
 - **[[Zeitgeist/MDR exactly — Kinder im Burnout#Arnstadt Was Kinder sich wünschen, und was eine Schule tun kann|Ullrich Noske]]:** Kinder lernen nur am Vorbild.
 
