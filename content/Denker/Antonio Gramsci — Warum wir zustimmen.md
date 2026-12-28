@@ -162,7 +162,7 @@ Was man mit der Unruhe unten anfängt, hat Gramsci selbst erprobt. In Turin, sch
 
 Den Kampf gegen Rassismus oder um Geschlecht gegen die Klassenfrage auszuspielen, sei mit Gramsci *„nicht zu machen“* ([▶ 28:48](https://www.youtube.com/watch?v=Y7QZPHpF7Sk&t=1728)). Becker zeigt es an sich selbst. *„Ich bin eine Transperson“*, sagt sie, und das könne sie als etwas ganz Eigenes sehen, es gehe um ihren Körper und ihr Leben. Sie könne es aber auch als Teil einer langen Geschichte sehen, in der sich Familie und zwei Geschlechter so verfestigt haben ([▶ 29:06](https://www.youtube.com/watch?v=Y7QZPHpF7Sk&t=1746)). Dahinter steht ein Satz aus Heft 11: Erkenne dich selbst als Ergebnis der bisherigen Geschichte. Sie hat unzählige Spuren in dir hinterlassen, und du hast sie angenommen wie ein Erbe ohne Verzeichnis. Mit dem Verzeichnis solle man anfangen ([S. 1376](https://it.wikisource.org/wiki/Pagina:Gramsci_-_Quaderni_del_carcere,_Einaudi,_II.djvu/701)).
 
-[▶ 35:31](https://www.youtube.com/watch?v=Y7QZPHpF7Sk&t=2131) Demirović hat noch einen Zweifel, und er ist der unruhigste im ganzen Gespräch: Vielleicht will oben gar keiner mehr führen. Konzerne, die immer weniger an einen Staat gebunden sind, Gewinne aus Spekulation, jeder für sich. *„Wollen die noch hegemonial sein?“* Das ist seine Vermutung. Träfe sie zu, dann fiele auch das Eis weg.
+[▶ 35:31](https://www.youtube.com/watch?v=Y7QZPHpF7Sk&t=2131) Demirović hat noch einen Zweifel: Vielleicht will oben gar keiner mehr führen. Konzerne, die immer weniger an einen Staat gebunden sind, Gewinne aus Spekulation, jeder für sich. *„Wollen die noch hegemonial sein?“* Das ist seine Vermutung. Träfe sie zu, dann fiele auch das Eis weg.
 
 Auch die Rechte liest Gramsci. [▶ 51:03](https://www.youtube.com/watch?v=N9IUhfwxahs&t=3063) Bellermann erzählt, wie der Franzose Alain de Benoist ihn nach 1968 entdeckte, als Anleitung, die Kultur zu besetzen. Um Klasse, Herrschaft und eine gerechte Gesellschaft gehe es dort nicht, sagt Bellermann, es gehe um *„strategische Deutungshoheit“*. Wie gründlich diese Lektüre ist, darüber streitet die Forschung (→ [[#Faktencheck|Faktencheck]]); mehr dazu bei [[Herfried Muenkler — Die Sehnsucht nach Ordnung#Sagbar, denkbar, machbar|Herfried Münkler]].
 
@@ -251,7 +251,7 @@ Das macht Mut, und es hat eine Kehrseite. Was sich versteckt, muss nicht gesund 
 - [*Quaderni del carcere*, Gesamtausgabe](https://it.wikisource.org/wiki/File:Gramsci_-_Quaderni_del_carcere,_Einaudi,_II.djvu) — die kritische Ausgabe von Valentino Gerratana (Einaudi 1975) als Scan, italienisch
 - *Gramsci lesen. Einstiege in die Gefängnishefte* ([Argument Verlag](https://argument.de/produkt/gramsci-lesen-einstiege-in-die-gefaengnishefte/)) — herausgegeben von Lia Becker, Mario Candeias, Janek Niggemann und Anne Steckner
 - James C. Scott: *Weapons of the Weak* (Yale 1985), Kapitel 8 — der Einwand aus dem Dorf
-- [Stanford Encyclopedia of Philosophy: Antonio Gramsci](https://plato.stanford.edu/entries/gramsci/) — der verlässlichste Überblick, englisch
+- [Stanford Encyclopedia of Philosophy: Antonio Gramsci](https://plato.stanford.edu/entries/gramsci/) — ein gründlicher Überblick, englisch
 
 ---
 
