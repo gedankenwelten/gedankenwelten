@@ -331,6 +331,9 @@ In Berlin nennt Emcke die Proteste für die geräumte Rentnerin aus Madrid als B
 
 Ronen Steinke erklärt sich das Ende der Regierung Sánchez auch mit dem Tag von Ceuta. Der Faktencheck dort stellt die Umfragen daneben: Beim Institut CIS verloren die Sozialisten zwei Punkte und hatten sie im November wieder, bei der Wahl lagen sie dann darunter.
 
+### → [[Zeitgeist/Ines Schwerdtner — Woran wir uns gewoehnt haben#Madrid|Ines Schwerdtner — Woran wir uns gewöhnt haben]]
+
+Die Vorsitzende der deutschen Linken zieht aus dieser Wahl eine Lehre für die eigene Partei: Ein Generalstreik ersetzt keine Antwort auf die Mieten, und eine zersplitterte Linke verliert.
 
 ---
 

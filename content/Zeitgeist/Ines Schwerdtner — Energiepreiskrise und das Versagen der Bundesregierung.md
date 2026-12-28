@@ -226,3 +226,8 @@ Auf Webers Buchpremiere erzählt Schwerdtner, woher diese Forderungen kommen: We
 
 ### → [[Veronika Grimm — Der Preis als Signal (Jung & Naiv 612)]]
 Die ökonomische Gegenrede zu dieser Liste, Jahre früher gehalten: Grimm will Zufallsgewinne nicht abschöpfen, weil die Branche, die jetzt schnell sein soll, sonst abwartet, und sie hält einen Staat, der Mengen zuteilt, für unkontrollierbar.
+
+### → [[Zeitgeist/Ines Schwerdtner — Woran wir uns gewoehnt haben#Zwei Seiten derselben Medaille|Ines Schwerdtner — Woran wir uns gewöhnt haben]]
+
+Neun Monate später zieht sie Bilanz. Der Tankrabatt ist inzwischen gekommen und wieder ausgelaufen; der Vorwurf an die Regierung ist derselbe, dazu kommt eine lange Selbstkritik der Linken.
+

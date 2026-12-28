@@ -2,7 +2,7 @@
 title: "Wirkt Protest?"
 date: 2026-11-06
 erstellt: 2026-11-06
-aktualisiert: 2026-12-26
+aktualisiert: 2026-12-28
 panorama-art: wachsend
 description: "Wer laut wird, wird gehört, aber nicht unbedingt verstanden. Drei offene Fragen dazu, was Protest bewirkt: die Straße, die Störung und die Gewalt, mit dem Stand der Forschung und den Stimmen, die sich daran reiben."
 raetsel: "Das Denkmal ist höflicher, als der Mann es war."
@@ -82,6 +82,8 @@ Ob Repression eine Bewegung lähmt oder antreibt, hängt an Bedingungen. Gewalt 
 
 Manche protestieren, indem sie wegbleiben. Ein Boykott wirkt vor allem über die Öffentlichkeit: Amerikanische Unternehmen gaben eher nach, wenn die Medien viel darüber berichteten, besonders wenn ihr Ruf vorher schon gelitten hatte ([King 2008](https://doi.org/10.2189/asqu.53.3.395), Auswertung von Firmenboykotten 1990–2005, nur die Zusammenfassung gelesen). Gegen ein ganzes Land kann derselbe Druck das Gegenteil bewirken. Nachdem die EU 2015 beschlossen hatte, Waren aus dem besetzten Westjordanland zu kennzeichnen, wuchs in Israel die Zustimmung zu harten Positionen ([Grossman u. a. 2018](https://doi.org/10.1177/0010414018774370), Umfrageexperiment, nur die Zusammenfassung gelesen). Ob ein Boykott von Kunst und Künstlern Politik verändert, ist unseres Wissens nicht gemessen. Wen er trifft, war im November 2026 Thema in Frankfurt (→ [[Zeitgeist/Wielga-Skolimowska, Gorschlueter, Guggolz — Unter Druck#Was spricht für den Boykott?|Nachbesprechung zu „Unter Druck“]]).
 
+Ein Generalstreik trifft den, der gerade regiert. In sechzehn westeuropäischen Ländern verloren Regierungen, die beim Sozialen kürzten, bei der nächsten Wahl mehr, wenn es vorher einen Generalstreik gab, am meisten kurz vor dem Wahltag ([Hamann, Johnston & Kelly 2016](https://doi.org/10.5129/001041516819582900), Ländervergleich 1980–2012, nur die Zusammenfassung gelesen). In der Sache gaben Regierungen bei 75 Generalstreiks in über vierzig Prozent der Fälle nach ([Hamann, Johnston & Kelly 2013](https://doi.org/10.2139/ssrn.2313413), Arbeitspapier, nur die Zusammenfassung gelesen). Spanien passt 2026 nur halb dazu: Achtzehn Tage nach dem Generalstreik für Wohnen, Löhne und Preise verlor eine Regierung die Mehrheit, die das Soziale eher ausgebaut hatte, und bekam doch mehr Stimmen als zuvor (→ [[Zeitgeist/Ines Schwerdtner — Woran wir uns gewoehnt haben#Was macht ein Generalstreik mit einer Wahl?|Nachbesprechung zu Schwerdtner]]).
+
 **Die Stimmen**
 
 - **[[Denker/Rutger Bregman — Ist der Mensch wirklich gut#Held vs. Radikaler — moralische Ambition|Rutger Bregman]]:** Bewusstsein wecken reiche nicht; wer die Welt ändern wolle, müsse irgendwann ein Gesetz durchs Parlament bringen.
@@ -96,8 +98,9 @@ Manche protestieren, indem sie wegbleiben. Ein Boykott wirkt vor allem über die
 - **[[Zeitgeist/3Cat — Wake up Serbia, der Studentenaufstand#Eine Bewegung ohne Anführer|Serbiens Studierende]]:** Ohne Anführer kann niemand sie kaufen, aber auch niemand für sie entscheiden: viereinhalb Stunden Plenum ohne Ergebnis, „wir sind zwanzig“, und gewonnen hat eine Liste, auf der kein Studierender stand.
 - **[[Denker/Philipp Huebl — Moral und Empoerung#Wozu man sich empört|Philipp Hübl]]:** Wer sich empört, spricht immer auch über sich; je weiter die Aufregung über den Schaden hinausgeht, desto eher geht es um Ansehen. Vom Nutzen der Empörung spricht er kaum.
 
-<details><summary>Weitere Stimmen (11)</summary>
+<details><summary>Weitere Stimmen (12)</summary>
 
+- **[[Zeitgeist/Ines Schwerdtner — Woran wir uns gewoehnt haben#Haustüren|Ines Schwerdtner]]:** Die Vorsitzende der Linken nimmt aus Madrid mit, dass die Dynamik auf der Straße allein nicht reicht; man müsse sich organisieren, und ein Generalstreik sei trotzdem nicht umsonst.
 - **[[Zeitgeist/Wielga-Skolimowska, Gorschlueter, Guggolz — Unter Druck#„Am Ende trifft das Menschen“|Katarzyna Wielga-Skolimowska]]:** Zum Boykott aufrufen dürfe jeder; in der Kultur treffe er aber am Ende immer Menschen, auch wenn er der Institution gelten solle.
 - **[[Zeitgeist/Lindemann, Fay, Scheibenbogen — Existieren oder leben#„Dafür braucht es politischen Willen“|Martin Rücker]]:** In internen Unterlagen der Ministerien habe er gesehen, dass über ME/CFS gerade dann gesprochen wurde, wenn draußen protestiert wurde; ohne die Proteste und viele Gespräche mit Abgeordneten wären die 500 Millionen Euro für die Forschung wohl nicht gekommen.
 - **[[Yonatan Zeigen — A Place For Us All#Vom Kibbuz an der Grenze in die Knesset-Kandidatur|Yonatan Zeigen]]:** Zivilgesellschaft sei wichtig und nötig, habe aber „eine gläserne Decke“; darüber lägen die Gesetze, und darum wollte er ins Parlament.
@@ -220,6 +223,7 @@ Wo die Grenze zwischen Kraft und Gewalt verläuft, ist auch in den Daten nicht e
 
 | Datum | Note | vertieft |
 |---|---|---|
+| 28.12.2026 | [[Zeitgeist/Ines Schwerdtner — Woran wir uns gewoehnt haben#Was macht ein Generalstreik mit einer Wahl?\|Ines Schwerdtner — Woran wir uns gewöhnt haben]] | Was erreicht die Straße? Generalstreik und Wahl (Hamann, Johnston & Kelly 2013, 2016), Spanien im November 2026 als halber Gegenfall · Schwerdtner als Stimme |
 | 26.12.2026 | [[Zeitgeist/Wielga-Skolimowska, Gorschlueter, Guggolz — Unter Druck#Was spricht für den Boykott?\|Wielga-Skolimowska, Gorschlüter, Guggolz — Unter Druck]] | Was erreicht die Straße? Boykott als Protest: Firmen geben über die Medien nach (King 2008), Gegenwirkung in Israel (Grossman u. a. 2018), Kulturboykott ungemessen · Wielga-Skolimowska |
 | 24.12.2026 | [[Denker/Philipp Huebl — Moral und Empoerung#Wann nützt Empörung?\|Philipp Hübl — Moral und Empörung]] | Was erreicht die Straße? Empörung als Antrieb (Agostini & van Zomeren 2021), Streit Spring u. a. 2018 gegen Brady & Crockett 2019, Petitionen im Netz (Leach u. a. 2025) · Stimme Hübl |
 | 22.12.2026 | [[Zeitgeist/Yonatan Zeigen — A Place For Us All#Hat die Zivilgesellschaft eine gläserne Decke?\|Yonatan Zeigen — A Place For Us All]] | Was erreicht die Straße? Gesetze ohne Partei (Htun & Weldon 2012), Bewegungsparteien (Anria 2018, Dain & March 2026), Mindestlohn und Behindertenrente in Israel · Zeigen als Stimme |

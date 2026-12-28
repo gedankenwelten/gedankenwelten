@@ -241,8 +241,9 @@ widersprechen sich die Quellen, bleibt es draußen und wird Andreas vorgelegt.
 - Jeder Absatz der Biografie nennt seine Quelle, als Weblink oder als Zeitmarke ins Gespräch. Was sich nicht belegen lässt, fällt weg.
 - Stammt fast alles von der Person selbst, steht das als kursive Zeile am Anfang: woher es kommt und dass wir es nicht
   unabhängig bestätigt haben. Vorbild: [[content/DenkerVita/Ardalan Ibrahim]].
-- Vor dem Deploy: `python3 .claude/scripts/vita_quellen.py --note "<pfad>"`. Im Sync läuft das Skript mit und warnt.
-- Der Altbestand (209 von 810 am 28.12.2026) kommt beim Modernisieren dran, nicht in einem eigenen Durchgang. Liste: `--bestand`.
+- Vor dem Deploy: `python3 .claude/scripts/vita_quellen.py --note "<pfad>"`. Es prüft
+  jeden Absatz und zeigt die unbelegten. Im Sync läuft es mit und warnt.
+- Der Altbestand (am 28.12.2026: 208 von 812 ganz ohne Quelle, 239 mit einzelnen unbelegten Absätzen) kommt beim Modernisieren dran, nicht in einem eigenen Durchgang. Liste: `--bestand`.
 
 **Warum:** Wer eine Biografie liest, soll sehen können, woher wir das wissen, und ob nur einer es über sich selbst erzählt.
 Andreas fragte es bei der Ibrahim-Vita, und in der alten Fassung stand keine einzige Quelle.

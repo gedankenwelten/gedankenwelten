@@ -375,6 +375,10 @@ Die Spur hält fest, was die Regierung Siegmund tut. Ob die CDU im Landtag bei A
 
 Reinecke und Pickert stehen dort mit ihrem Streit: Hat sich nur das Selbstbild verdüstert, oder zählt, was an der Urne geschieht?
 
+### → [[Zeitgeist/Ines Schwerdtner — Woran wir uns gewoehnt haben#In tausend Teile|Ines Schwerdtner — Woran wir uns gewöhnt haben]]
+
+Derselbe Jahreswechsel, von der Parteivorsitzenden aus gesehen: Schwerdtner klagt, dass sich die Linke seit dem Berliner Sieg aneinander abarbeite, und sagt nicht, worüber. Die taz-Runde spricht es aus.
+
 ---
 
 ## Weiterdenken

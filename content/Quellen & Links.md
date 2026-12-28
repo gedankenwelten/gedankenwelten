@@ -1022,6 +1022,16 @@ tags:
 | **Notiz** | [[Denker/Chizuko Ueno — Was Frauen im Weg steht]] · [[DenkerVita/Chizuko Ueno]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Ueno_Frauen_im_Weg_Transkript.txt` |
 
+## Ines Schwerdtner — Jahresrückblick 2026 (28.12.2026)
+
+| | |
+|---|---|
+| **Podcast** | [Hyperpolitik S02E13: Jahresrückblick 2026](https://www.youtube.com/watch?v=WRaY0j7HhdA) (Kanal DieLinke, 28.12.2026, 29 Min.) |
+| **Vorgelesen** | Antonio Gramsci, „Ich hasse Neujahr“, *Avanti!*, 1.1.1916: [deutsch von Thomas Sablowski](https://ifg.rosalux.de/2015/12/31/antonio-gramsci-zum-1-1/) · [Original](https://www.infoaut.org/storia/antonio-gramsci-odio-il-capodanno-1916-comunismo-e-comunita) |
+| **Studien** | [Effron 2022](https://doi.org/10.1037/xge0001214) · [Pillai, Fazio & Effron 2023](https://doi.org/10.1177/09567976231180578) · [Mattavelli & Effron 2026](https://doi.org/10.1016/j.jesp.2026.104990) · [Hamann, Johnston & Kelly 2016](https://doi.org/10.5129/001041516819582900) und [2013](https://doi.org/10.2139/ssrn.2313413) |
+| **Notiz** | [[Zeitgeist/Ines Schwerdtner — Woran wir uns gewoehnt haben]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Schwerdtner_Jahresrueckblick_2026_Transkript.txt` |
+
 ## taz Bundestalk — 2026 in vier Thesen (23.12.2026)
 
 | | |

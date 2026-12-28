@@ -24,6 +24,10 @@ Die Gedankenwelten (luc)
 
 ### Zeitgeist
 
+> **28.12.** — [[Zeitgeist/Ines Schwerdtner — Woran wir uns gewoehnt haben|Ines Schwerdtner — Woran wir uns gewöhnt haben]]
+>
+> Ines Schwerdtner sucht im Jahr 2026 nach Brüchen und findet Gewöhnung. Zum Schluss liest sie einen Text vor, der Bilanzen zum Jahreswechsel hasst: Antonio Gramsci über Neujahr.
+
 > **28.12.** — [[Zeitgeist/Zhao Tingyang, Forst und Williams — Tianxia und die Bedeutungen der Demokratie|Zhao Tingyang, Forst und Williams — Tianxia und die Bedeutungen der Demokratie]]
 >
 > Zhao Tingyang will die Politik bei der Welt beginnen lassen statt beim Einzelnen. Rainer Forst fragt, wer dann entscheidet und wem diese Welt Rechenschaft schuldet.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Kuwait steht unter Beschuss, und ein Historiker von dort spricht über Regen, Wasser und die Frage, wie man mit einem Nachbarn lebt, der gerade auf einen schießt.
 
-> **27.12.** — [[Zeitgeist/Ulrich Schneider — Arm, aber keine Loser|Ulrich Schneider — Arm, aber keine Loser]]
->
-> Die Arbeiter in seiner Straße hatten wenig Geld und hielten sich nicht für Verlierer. Ulrich Schneider über eine Kindheit in Oberhausen und die Frage, was Armut heute so klein macht.
-
-> → *85 weitere in* [[Zeitgeist]]
+> → *86 weitere in* [[Zeitgeist]]
 
 ### Denker
 
@@ -72,6 +72,10 @@ Die Gedankenwelten (luc)
 
 ### Panorama
 
+> **28.12.** — [[Panorama/Wirkt Protest|Wirkt Protest?]]
+>
+> Wer laut wird, wird gehört, aber nicht unbedingt verstanden. Drei offene Fragen dazu, was Protest bewirkt: die Straße, die Störung und die Gewalt, mit dem Stand der Forschung und den Stimmen, die sich daran reiben.
+
 > **28.12.** — [[Panorama/Wie teilt man eine endliche Welt|Wie teilt man eine endliche Welt?]]
 >
 > Wer glaubt, es reiche nicht für alle, greift zu. Am Bodensee einigten sich Fischer jedes Jahr neu, beim Ozon die ganze Welt. Offene Fragen dazu, wie man teilt, was nicht mehr wächst.
@@ -84,13 +88,9 @@ Die Gedankenwelten (luc)
 >
 > Wer entscheidet — Gewählte, Geloste oder alle? Und was hält die Mehrheit in Schranken? Sieben offene Fragen zur Bauweise der Demokratie, und die Stimmen, die sich an ihnen reiben.
 
-> **27.12.** — [[Panorama/Wann soll der Staat Unternehmer sein|Wann soll der Staat Unternehmer sein?]]
+> **28.12.** — [[Panorama/Was kann das Voelkerrecht|Was kann das Völkerrecht?]]
 >
-> Eigentum bindet, Wettbewerb bricht Macht, und wer entscheidet, wer führt? Fünf offene Fragen zum Staat als Eigentümer, Lenker und Teilhaber, von Ahlen 1947 bis zum Nvidia-Chef 2026.
-
-> **27.12.** — [[Panorama/Was ist Wohlstand|Was ist Wohlstand?]]
->
-> Costa Rica ist ärmer als die USA und lebt länger; seit 1991 ist Deutschlands BIP doppelt so stark gewachsen wie sein Wohlfahrtsindex. Drei Fragen dazu, was Wohlstand ist: Geld, Zufriedenheit oder ein Maß, auf das man sich erst einigen muss.
+> Klare Normen, kaum Vollstreckung, ein Gericht, das seine eigenen Richter nicht schützen kann. Acht offene Fragen: Schreckt das Völkerrecht ab, ist es Siegerjustiz, wer setzt es durch, wann ist es Völkermord, lässt er sich verhüten, hilft es, den Bruch zu benennen, wann darf ein Staat zuerst schlagen, und worauf ruht es?
 
 > → *31 weitere in* [[Panorama]]
 

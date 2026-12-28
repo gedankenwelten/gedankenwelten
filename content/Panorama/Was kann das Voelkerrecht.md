@@ -2,7 +2,7 @@
 title: "Was kann das Völkerrecht?"
 date: 2026-10-05
 erstellt: 2026-10-05
-aktualisiert: 2026-12-27
+aktualisiert: 2026-12-28
 description: "Klare Normen, kaum Vollstreckung, ein Gericht, das seine eigenen Richter nicht schützen kann. Acht offene Fragen: Schreckt das Völkerrecht ab, ist es Siegerjustiz, wer setzt es durch, wann ist es Völkermord, lässt er sich verhüten, hilft es, den Bruch zu benennen, wann darf ein Staat zuerst schlagen, und worauf ruht es?"
 raetsel: "Der Platz ist leer. Die Waage steht. Nur die Schatten bewegen sich."
 panorama-art: wachsend
@@ -244,6 +244,8 @@ Ob Schweigen eine Norm schwächt, ist offen. Wird nur über die Anwendung einer 
 
 Am Bündnis allein liegt es offenbar nicht, ob Berlin spricht. Als der NATO-Partner Türkei im Oktober 2019 in Nordsyrien einmarschierte, verurteilte das Auswärtige Amt die Offensive nach zwei Tagen und sah sie nach fünf Tagen völkerrechtlich nicht legitimiert ([Protokoll, 14.10.2019](https://fragdenstaat.de/pressekonferenzen/regierungspressekonferenz-vom-14-10-2019/)). Zur Entführung Maduros sagte die Regierung im Januar 2026, die USA hätten die Rechtmäßigkeit „nicht überzeugend dargelegt“, ein eigenes Urteil gab sie nicht ab ([Protokoll, 07.01.2026](https://fragdenstaat.de/pressekonferenzen/regierungspressekonferenz-vom-07-01-2026/)). Was Schweigen rechtlich bedeutet, ist unklar: Ein Team der Harvard Law School findet keine Menge an Schweigen mit eindeutiger Wirkung; allenfalls ein „qualifiziertes“ könne zählen, und bloßes Schweigen gelte eher nicht als Zustimmung ([Lewis, Modirzadeh & Blum 2019](https://doi.org/10.2139/ssrn.3420959), Forschungsbericht).
 
+Vielleicht ändert das offene Wort auch etwas bei denen, die es sagen. Wer wiederholt von demselben Vergehen liest, findet es weniger schlimm ([Effron 2022](https://doi.org/10.1037/xge0001214), sieben Experimente). Wer sein Urteil dabei jedes Mal ausspricht, bei dem bleibt dieser Effekt aus ([Mattavelli & Effron 2026](https://doi.org/10.1016/j.jesp.2026.104990), Meta-Analyse und drei Experimente, von beiden nur die Zusammenfassung gelesen). Untersucht sind einzelne Menschen und immer dasselbe Vergehen, nicht Regierungen und nicht eine Reihe neuer Kriege; die Brücke zum Völkerrecht ist unsere (→ [[Zeitgeist/Ines Schwerdtner — Woran wir uns gewoehnt haben#Stumpft Wiederholung ab?|Nachbesprechung zu Schwerdtner]]).
+
 Für Hilfsorganisationen stellt sich dieselbe Frage mit einem eigenen Preis: Wer den Täter nennt, könnte den Zugang zu den Opfern verlieren. Gut belegt ist das nicht; ein Jahresbericht zur Sicherheit von Helfern hält weder die Risiken noch den Nutzen öffentlicher Kritik für gut verstanden und Ausweisungen für selten ([Humanitarian Outcomes 2024](https://humanitarianoutcomes.org/sites/default/files/publications/awsr_2024.pdf), Interviews und Literatur, nicht begutachtet). Das Rote Kreuz, das 1942 einen Aufruf verwarf, darf heute öffentlich verurteilen, wenn die Verstöße schwer und wiederholt sind, wenn sie verlässlich belegt sind, wenn vertrauliche Schritte gescheitert sind und wenn es den Betroffenen nützt ([IRRC 2005](https://www.icrc.org/sites/default/files/external/doc/en/assets/files/other/irrc_858_violations_ihl.pdf)). Fälle dazu, von Äthiopien bis Gaza, stehen in der [[Karl-Otto Zentel und Anica Heinlein — Nothilfe und Gaza#Reden oder schweigen|Nachbesprechung zu Zentel und Heinlein]].
 
 **Die Stimmen**
@@ -259,8 +261,9 @@ Für Hilfsorganisationen stellt sich dieselbe Frage mit einem eigenen Preis: Wer
 - **[[Karl-Otto Zentel und Anica Heinlein — Nothilfe und Gaza#Neutral bleiben, und was es kostet|Anica Heinlein]]:** CARE spricht in Kriegen über die Lage der Zivilbevölkerung, ohne die Beteiligten zu nennen, weil der Zugang das oberste Gut ist; den Akteur zu nennen ist für sie eine Stufe der Eskalation, die CARE bei Israel genommen habe, öffentlich, in Pressemeldungen aber eher nicht.
 - **[[Torsten Heinrich — Die NATO-Luege und wie aus Funken Rechtfertigung wird#Whataboutism, die alte sowjetische Taktik|Torsten Heinrich]]:** Der Doppelmoral-Vorwurf als Technik, dem Gegenüber das Recht zur Kritik zu nehmen; seriös sei: Bei uns läuft einiges falsch, und es ändert nichts an der anderen Seite.
 
-<details><summary>Weitere Stimmen (3)</summary>
+<details><summary>Weitere Stimmen (4)</summary>
 
+- **[[Zeitgeist/Ines Schwerdtner — Woran wir uns gewoehnt haben#Was nicht mehr überrascht|Ines Schwerdtner]]:** Weil die Regierungen gleichgültig reagierten, habe man sich fast daran gewöhnt, dass Trump Länder angreift.
 - **[[Jung und Naiv — Bombardierte Krankenhaeuser in Gaza#Die Diplomatin, die lieber schweigt|Catherine Royle]]:** Laute Verurteilungen ändern nach 28 Jahren Diplomatie für die Menschen in Gaza nichts und kosten womöglich den Platz am Tisch; sie weiß selbst, wie zynisch das klingt.
 - **[[Mithu Sanyal und Seyda Kurt — Entgegenkommen, wenn es feindlich wird#Den Gegner verstehen|Mithu Sanyal]]:** Mehr Recht statt mehr Militär, und dasselbe Verhalten bei Verbündeten verurteilen wie bei Gegnern.
 - **[[WDR Europaforum — Out of order Voelkerrecht#Der Testfall das Schweigen der Bundesregierung zum Irankrieg|Kai Ambos]]:** Auf die Bewertung der Trump-Regierung zu warten, sei inakzeptabel: „Wir sind doch keine Bananenrepublik.“
@@ -336,6 +339,8 @@ Die zweite Antwort sucht den Boden in der Wirtschaft. Sie hat Gewicht und Lücke
 | 25.12.2026 | [[Zeitgeist/Omer Bartov — Voelkermord verhindern#Nachbesprechung\|Omer Bartov — Völkermord verhindern]] | *Lässt sich Völkermord verhüten?*: was die Pflicht von Deutschland verlangt (Bosnien 2007, Myanmar Abs. 487, Nicaragua gegen Deutschland, der Teilstopp von 2025), wie Massentötungen enden (Bellamy 2015, Conley-Zilkic 2016) · *Wann ist es Völkermord?*: der Rechtsstand zu Gaza am 25.12.2026, die Einwände von Cohen & Shany sowie Berenbaum & Rosensaft · Bartov als Stimme |
 | 25.12.2026 | [[Ronald Ofteringer — Die Welt in Truemmern#Nachbesprechung\|Ronald Ofteringer — Die Welt in Trümmern]] | *Hilft es, den Bruch zu benennen?*: der Halbsatz „im Rahmen des Rechts“, 2001 und 2023 · Ofteringer als Stimme |
 | 27.12.2026 | [[Michael Kirby — Nordkorea und unser Dilemma#Nachbesprechung\|Michael Kirby — Nordkorea und unser Dilemma]] | *Wer setzt es durch?*: was aus den Empfehlungen der Nordkorea-Kommission wurde (OHCHR 2025, Abstimmung 16.12.2026) · *Wann ist es Völkermord?*: Kirby als Stimme |
+| 28.12.2026 | [[Zeitgeist/Ines Schwerdtner — Woran wir uns gewoehnt haben#Stumpft Wiederholung ab?\|Ines Schwerdtner — Woran wir uns gewöhnt haben]] | *Hilft es, den Bruch zu benennen?*: Wiederholung mildert das moralische Urteil (Effron 2022, Pillai u. a. 2023), Aussprechen beugt vor (Mattavelli & Effron 2026) · Schwerdtner als Stimme |
+
 ---
 
 ## Verbindungen

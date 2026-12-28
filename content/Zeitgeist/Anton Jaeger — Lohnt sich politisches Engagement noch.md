@@ -225,4 +225,7 @@ Ein Gegenfall zur Hyperpolitik und zugleich ihre Bestätigung: fast ein Jahr org
 
 Der Rat zur Diagnose: Albrecht von Lucke beklagt, dass nach den großen Demonstrationen zur Potsdam-Recherche keiner in die Parteien gegangen sei, und fordert zum Eintritt auf. Die Nachbesprechung zeigt, dass 2024 durchaus mehr Menschen eintraten als im Jahr davor.
 
+### → [[Zeitgeist/Ines Schwerdtner — Woran wir uns gewoehnt haben#Haustüren|Ines Schwerdtner — Woran wir uns gewöhnt haben]]
+
+Schwerdtners Podcast heißt nach Jägers Begriff. In ihrem Rückblick auf 2026 sagt sie, Protest allein reiche nicht, und setzt auf Haustüren und Gewerkschaften, also auf das, was der Hyperpolitik nach Jäger fehlt.
 
