@@ -60,7 +60,7 @@ Es gibt hier niemanden, den man ungeprüft zitieren kann. Das ist kein Mangel de
 
 | Wer | Position | Der Satz, der bleibt |
 |---|---|---|
-| **[[Anat Saragusti — Zensur und Pressefreiheit in Israel\|Anat Saragusti]]** (836) | Israels erste Kriegsfotografin, heute Pressefreiheit bei der Journalistengewerkschaft | „Selbstzensur ist eine Art, sich zu schützen." |
+| **[[Anat Saragusti — Zensur und Pressefreiheit in Israel\|Anat Saragusti]]** (836) | Journalistin, 1982 als Fotografin im belagerten Beirut, heute Pressefreiheit bei der Journalistengewerkschaft | „Selbstzensur ist eine Art, sich zu schützen." |
 | **[[Yonatan Zeigen — A Place For Us All\|Yonatan Zeigen]]** (837) | Sohn der am 7.10. ermordeten Vivian Silver, zur Zeit des Gesprächs Kandidat einer jüdisch-arabischen Partei, die sich am 08.09.2026 zurückzog | Sicherheit gibt es nur durch Gleichheit — wer unterdrückt, erntet Widerstand. |
 | **[[Ami Ayalon — Wir haben den Krieg gewonnen\|Ami Ayalon]]** (839) | Marinechef, danach Chef des Schin Bet 1996–2000 | „Wir haben den Krieg gewonnen. Und wir weigern uns, unseren Sieg anzuerkennen." |
 | **[[Yisrael Medad — Der Siedler und sein Recht\|Yisrael Medad]]** (840) | Siedler in Schilo seit 1981, zwölf Jahre Knesset-Mitarbeiter | Auf die Frage, ob Freiheit auf fremder Unfreiheit ruhen dürfe: „Klar." |

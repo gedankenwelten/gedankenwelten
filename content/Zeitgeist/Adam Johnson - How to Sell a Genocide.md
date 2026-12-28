@@ -213,7 +213,7 @@ Die justizielle Seite von Johnsons Medienbefund: Beweise, die zum „Archiv folg
 
 ### → [[Anat Saragusti — Zensur und Pressefreiheit in Israel]]
 
-Die israelische Innenansicht zu Johnsons US-Befund: Israels erste Kriegsfotografin, heute Pressefreiheits-Ressort der Journalistengewerkschaft, beschreibt dieselbe Unsichtbarmachung Gazas von der anderen Seite — Selbstzensur, IDF-Embedding, kein ausländischer Presse-Zugang. Zwei Länder, ein Mechanismus.
+Die israelische Innenansicht zu Johnsons US-Befund: Saragusti leitet bei der Journalistengewerkschaft den Bereich Pressefreiheit und beschreibt, warum die großen Sender Gaza kaum zeigten: Selbstzensur, Zugang nur mit der Armee, keine ausländische Presse. Johnson sucht die Mitschuld, sie sieht Trauma, Fahnentreue und Angst.
 
 ### → [[Spuren/Israel-Gaza-Voelkerrecht-im-Schatten-der-Aufmerksamkeit|Israel und Gaza — Völkerrecht im Schatten der Aufmerksamkeit]]
 

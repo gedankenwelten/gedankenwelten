@@ -32,6 +32,10 @@ Die Gedankenwelten (luc)
 >
 > Der Buchenwald-Direktor über Verbrechen vor der eigenen Haustür, die Mythen der Entlastung — und warum Geschichtsrevisionismus ein Angriff auf die Demokratie selbst ist.
 
+> **28.12.** — [[Zeitgeist/Anat Saragusti — Zensur und Pressefreiheit in Israel|Anat Saragusti — Zensur und Pressefreiheit in Israel]]
+>
+> Israels große Sender zeigten das Leid in Gaza kaum, auch ohne Verbot. Die Journalistin Anat Saragusti nennt es Selbstzensur und erzählt, wovor die Redaktionen sich schützen.
+
 > **28.12.** — [[Zeitgeist/Zhao Tingyang, Forst und Williams — Tianxia und die Bedeutungen der Demokratie|Zhao Tingyang, Forst und Williams — Tianxia und die Bedeutungen der Demokratie]]
 >
 > Zhao Tingyang will die Politik bei der Welt beginnen lassen statt beim Einzelnen. Rainer Forst fragt, wer dann entscheidet und wem diese Welt Rechenschaft schuldet.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Ein Mann, der 1940 nicht verhandelte, und ein Empire, das Bengalen hungern ließ. Tariq Ali will das Heiligenbild abhängen. Wir haben nachgesehen, was darunter hält.
 
-> **27.12.** — [[Zeitgeist/Ingolfur Bluehdorn und Heinz Bude — Was wenn wir falsch lagen|Ingolfur Blühdorn und Heinz Bude — Was, wenn wir falsch lagen?]]
->
-> Milch lässt nicht mit sich verhandeln. Ingolfur Blühdorn hält auch das grüne, emanzipatorische Projekt für abgelaufen und sucht dessen Spuren bei der AfD.
-
-> → *87 weitere in* [[Zeitgeist]]
+> → *88 weitere in* [[Zeitgeist]]
 
 ### Denker
 

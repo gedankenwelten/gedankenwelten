@@ -2898,7 +2898,9 @@ tags:
 | **Video** | [Legendary reporter Anat Saragusti on censorship & press freedom in Israel](https://www.youtube.com/watch?v=w9RyY7z503M) |
 | **Notiz** | [[Anat Saragusti — Zensur und Pressefreiheit in Israel]] |
 | **DenkerVita** | [[DenkerVita/Anat Saragusti]] |
-| **Schlüsselquelle** | [CPJ: Israel-Gaza War — getötete Journalisten](https://cpj.org/issue/israel-gaza-war/) |
+| **Schlüsselquellen** | [CPJ: getötete Journalisten, laufend berichtigt](https://cpj.org/2023/10/journalist-casualties-in-the-israel-gaza-war/) · [CPJ: Abschluss der Überprüfung, September 2026](https://cpj.org/2026/09/cpj-completes-review-of-journalists-killed-in-israel-and-the-occupied-palestinian-territory/) · [+972: Militärzensur 2025 in Zahlen](https://www.972mag.com/15-articles-israeli-army-media-interference/) |
+| **Forschung** | [Nets-Zehngut u. a. 2015](https://doi.org/10.1037/pac0000094) · [Hameiri u. a. 2017](https://doi.org/10.1111/pops.12346) · [Fliss-Isakov u. a. 2025](https://doi.org/10.1186/s13584-025-00668-6) |
+| **Zur Person** | [TheMarker, Porträt 2008](https://www.themarker.com/advertising/2008-06-27/ty-article/0000017f-e1e9-df7c-a5ff-e3fb38040000) · [Webinar, Canadian Friends of Peace Now, Januar 2026](https://www.youtube.com/watch?v=JvFYtdiVr9U) |
 | **Transkript** | `Gedankenwelten/Transkripte/Saragusti_Pressefreiheit_Transkript.txt` |
 
 ## Yonatan Zeigen — A Place For Us All (Jung & Naiv 837, 2026)
