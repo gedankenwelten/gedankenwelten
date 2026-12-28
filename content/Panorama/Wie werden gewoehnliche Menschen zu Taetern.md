@@ -2,7 +2,7 @@
 title: "Wie werden gewöhnliche Menschen zu Tätern?"
 date: 2026-10-10
 erstellt: 2026-10-10
-aktualisiert: 2026-12-26
+aktualisiert: 2026-12-28
 description: "Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren."
 raetsel: "Einer reicht das Blatt weiter. Einer behält die Hände leer."
 panorama-art: wachsend
@@ -201,10 +201,12 @@ Aber die Mehrheit widerspricht. *„The majority of abused and neglected childre
 
 Auch die Gegenwart kann wecken, was in der Kindheit angelegt ist. Wo Bedrohung objektiv steigt, gemessen an Arbeitslosigkeit und Mordraten, steigt über 91 Länder hinweg auch der Autoritarismus ([Onraet, Van Hiel & Cornelis 2013](https://doi.org/10.1111/pops.12014), Ländervergleich), und im Längsschnitt kommt die Bedrohung zuerst ([Onraet, Dhont & Van Hiel 2014](https://doi.org/10.1177/0146167214524256)). Was Fromm als eine Charakterstruktur beschrieb, misst die Forschung dabei als zwei verwandte Haltungen: den Wunsch nach Ordnung und Unterwerfung, genährt vom Bild einer gefährlichen Welt, und den Wunsch, über anderen zu stehen, genährt vom Bild einer Welt als Wettkampf ([Osborne u. a. 2023](https://doi.org/10.1038/s44159-023-00161-4), Übersichtsarbeit).
 
+Fromm hatte noch einen zweiten Verdacht, das ungelebte Leben: Wer keinen Sinn aus seinem Leben machen könne, wolle es lieber zerstören. Im Labor lässt sich davon ein kleines Stück prüfen, die Langeweile. Sie machte Versuchspersonen in einer Reihe von neun Studien etwas grausamer; konnten sie dem anderen stattdessen etwas Gutes tun, galt das nur noch für die, die ohnehin sadistische Züge hatten ([Pfattheicher u. a. 2021](https://doi.org/10.1037/pspi0000335)). Ein neuerer Versuch stützt den Zusammenhang nicht ([Lee, Drody & Danckert 2025](https://doi.org/10.1108/jcp-01-2025-0005)). Vom Labor zur Mittäterschaft ist es ohnehin ein weiter Weg.
+
 **Die Stimmen**
 
 - **[[Andreas Kemper — Faschismen im 21. Jahrhundert#Machiavelli vom Gefolterten zum Fürstenberater|Andreas Kemper]]:** Faschisten werden durch Gewalt gemacht; Machiavelli schrieb nach der Folter das Handbuch für seine Folterer, Identifikation mit dem Aggressor.
-- **[[Erich Fromm — Psychoanalyse des Faschismus#Der autoritäre Charakter Sadismus und Masochismus|Erich Fromm]]:** Herrschen- und Sich-unterwerfen-Wollen sind zwei Seiten einer Charakterstruktur, die aus Ohnmacht entsteht und die soziale Umstände verstärken.
+- **[[Erich Fromm — Psychoanalyse des Faschismus#Der autoritäre Charakter Sadismus und Masochismus|Erich Fromm]]:** Herrschen- und Sich-unterwerfen-Wollen sind zwei Seiten einer Charakterstruktur, die aus Ohnmacht entsteht und die soziale Umstände verstärken. Die Lust am Zerstören erklärte er zwei Jahre vorher aus dem [[Erich Fromm — Im Namen des Lebens#Wenn das Leben misslingt|misslungenen Leben]].
 - **[[Philip Schlaffer — Kann man sich aendern#„Da lag keine braune Bananenschale“|Philip Schlaffer]]:** Aus eigenem Leben: der Hass auf den Vater, die Suche nach väterlichen Figuren in einer hypermännlichen Szene.
 - **[[Stephan Marks und Aladin El-Mafaalani — Unter der Wut die Scham#Hitlers Blick|Stephan Marks]]:** Beschämende Säuglingserziehung vor 1933 habe einen Hunger erzeugt, gesehen zu werden, den der Führer stillte.
 - **[[Gefangene des Systems — Elitenerziehung und die Verrohung der Macht#Die Formung|Luc]]:** Formung bestimmt nicht, *was* einer glaubt, eher *wie hart*.
@@ -260,6 +262,7 @@ Vor Gericht wird aus dem Dabeisein eine Schuldfrage. Im Frankfurter Auschwitz-Pr
 
 | Datum | Note | vertieft |
 |---|---|---|
+| 28.12.2026 | [[Erich Fromm — Im Namen des Lebens#Macht Langeweile grausam?\|Erich Fromm — Im Namen des Lebens]] | Wird man zum Täter gemacht? Langeweile und Sadismus (Pfattheicher 2021, Gegenbefund Lee 2025) · Fromm-Stimme ergänzt |
 | 26.12.2026 | [[Frank Rexroth — Die Grosse Pest 1348#Muss eine Seuche Hass bringen?\|Frank Rexroth — Die Große Pest 1348]] | Was hält Menschen davon ab? Schutz in der Pestzeit: Nürnberger Rat 1348, Albrecht II., Städtevergleich (Jedwab u. a. 2019) · Rexroth als Stimme |
 | 25.12.2026 | [[Denker/Stefan Kuehl — Wie aus Nationalsozialisten Demokraten wurden#Macht Gemeinschaft blind?\|Stefan Kühl — Wie aus Nationalsozialisten Demokraten wurden]] | Gehorsam, Gruppe oder Gelegenheit? Lügen für die eigene Firma (Luan u. a. 2022, Dadaboyev u. a. 2023) · Kühl als Stimme |
 | 10.10.2026 | [[Hannah Arendt — Die Banalität des Bösen#Nachbesprechung|Hannah Arendt — Die Banalität des Bösen]] | Gründungsnote. Gedankenlos oder überzeugt: Stangneth, Cesarani, Lozowick, Wolin, Benhabib, Bernstein, Browning, Welzer, Kühl · Gehorsam oder Gruppe: Burger 2009, Doliński 2017, Meta-Milgram 2014, Haslam/Reicher, Perry, Caspar 2016 |

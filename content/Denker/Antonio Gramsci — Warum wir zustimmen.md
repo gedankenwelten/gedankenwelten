@@ -293,6 +293,10 @@ Crenshaw erklärt, warum Milliardäre Sender kaufen, obwohl sie die Macht schon 
 
 In derselben Podcast-Reihe stellt Demirović bell hooks neben Marx und Gramsci. Die beiden hätten große Begriffe, sie interessiere, was man am eigenen Leib erlebt. Zu Gramscis Satz vom Volk, das fühlt, und dem Gelehrten, der weiß, ist sie die Probe: eine, die beides in einer Person war.
 
+### → [[Erich Fromm — Im Namen des Lebens#Im Namen des Lebens|Erich Fromm — Im Namen des Lebens]]
+
+Fromm verlangt vom Intellektuellen, nur der Wahrheit zu dienen und keinem Programm. Bei Gramsci schweben die Gebildeten nicht frei, er nennt sie Angestellte der herrschenden Gruppe. Den Streit zwischen beiden haben wir uns ausgedacht.
+
 ---
 
 ## Weiterdenken

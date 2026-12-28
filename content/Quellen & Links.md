@@ -4690,7 +4690,8 @@ tags:
 |---|---|
 | **Gespräch / Video** | [Erich Fromm: Im Namen des Lebens (1973)](https://www.youtube.com/watch?v=N9rdSkGvVxA) |
 | **Notiz** | [[Erich Fromm — Im Namen des Lebens]] |
-| **Transkript** | `Gedankenwelten/Transkripte/Fromm_Im_Namen_des_Lebens_Transkript.txt` |
+| **Transkript** | `Gedankenwelten/Transkripte/Fromm_Im_Namen_des_Lebens_Whisper_Transkript.txt` (vollständig, 28.12.2026), ältere Automatik-Untertitel `Fromm_Im_Namen_des_Lebens_Transkript.txt` |
+| **Druckfassung** | [*Im Namen des Lebens* (1974, E-Book mit Leseprobe)](https://books.openpublishing.com/document/303765) |
 
 ---
 

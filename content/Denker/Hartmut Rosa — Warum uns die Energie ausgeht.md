@@ -320,6 +320,10 @@ Gut sechs Jahre früher. Damals war die Gegnerin der Resonanz die Eile, jetzt is
 
 Das Herbstgedicht, an das Rosa denkt, hat einen, der das Fallen hält. Später steht bei ihm der Himmel leer: Niemand passt auf uns auf, so liest ihn Iris Radisch. Geworfen oder getragen, bei Rilke steht beides.
 
+### → [[Erich Fromm — Im Namen des Lebens#Die Langeweile des Analytikers|Erich Fromm — Im Namen des Lebens]]
+
+1973 erzählt Fromm, wie ihn die Analysestunden erschöpften, solange er tat, was die Lehre vorsah, und wie die Müdigkeit verschwand, als er auf den Menschen vor sich achtete. Rosas Vollziehen, so unsere Lesart, an einem einzelnen Arbeitstag beobachtet.
+
 ---
 
 ## Weiterdenken

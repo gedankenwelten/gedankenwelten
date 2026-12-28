@@ -48,6 +48,10 @@ Die Gedankenwelten (luc)
 
 ### Denker
 
+> **28.12.** — [[Denker/Erich Fromm — Im Namen des Lebens|Erich Fromm — Im Namen des Lebens]]
+>
+> Ein gescheiter Mensch kann tot sein und ein einfacher lebendig. Erich Fromm 1973 über fünf Quellen, die für ihn eine sind, und über die Rache für ein ungelebtes Leben.
+
 > **28.12.** — [[Denker/Thich Nhat Hanh — Die Vier Edlen Wahrheiten|Thich Nhat Hanh — Die Vier Edlen Wahrheiten]]
 >
 > Was soll am Leiden edel sein? Thich Nhat Hanh stellt die Frage selbst, und der Saal lacht. Dann zeigt er, dass in der ersten Wahrheit des Buddha die drei anderen schon stehen.
@@ -64,11 +68,7 @@ Die Gedankenwelten (luc)
 >
 > Unsere Sprache denkt in Dingen, die Welt geschieht in Vorgängen. Zhao Tingyang sucht ein Denken in Verben und findet am Anfang der Sprache ein einziges Wort: nicht.
 
-> **27.12.** — [[Denker/Wolfram Eilenberger — Die größte Lüge der Philosophie|Wolfram Eilenberger — Die größte Lüge der Philosophie]]
->
-> Philosophie beginnt, wo einem die Worte für die eigene Lage fehlen. Wolfram Eilenberger wirft seinem Fach vor, das vergessen zu haben, und bekommt Widerspruch.
-
-> → *38 weitere in* [[Denker]]
+> → *39 weitere in* [[Denker]]
 
 ### Panorama
 
@@ -80,6 +80,10 @@ Die Gedankenwelten (luc)
 >
 > Wer glaubt, es reiche nicht für alle, greift zu. Am Bodensee einigten sich Fischer jedes Jahr neu, beim Ozon die ganze Welt. Offene Fragen dazu, wie man teilt, was nicht mehr wächst.
 
+> **28.12.** — [[Panorama/Wie werden gewoehnliche Menschen zu Taetern|Wie werden gewöhnliche Menschen zu Tätern?]]
+>
+> Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
+
 > **28.12.** — [[Panorama/Was macht die KI aus unserem Denken|Was macht die KI aus unserem Denken?]]
 >
 > Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben.
@@ -87,10 +91,6 @@ Die Gedankenwelten (luc)
 > **28.12.** — [[Panorama/Wer macht die Meinung|Wer macht die Meinung?]]
 >
 > Lenkt jemand die öffentliche Meinung, oder lenkt die Routine? Sechs offene Fragen zu Redaktionen, Besitzern, Plattformen, Staaten und Unterhaltung, und dazu, wann Misstrauen gegen Medien wach hält und wann es blind macht.
-
-> **28.12.** — [[Panorama/Was ist Grosszuegigkeit|Was ist Großzügigkeit?]]
->
-> Beginnt Großzügigkeit, wo der Anspruch endet, und wer kann sie sich leisten? Vier offene Fragen nach der Lüneburger Utopie-Konferenz 2026, und die Stimmen, die sich an ihnen reiben.
 
 > → *31 weitere in* [[Panorama]]
 

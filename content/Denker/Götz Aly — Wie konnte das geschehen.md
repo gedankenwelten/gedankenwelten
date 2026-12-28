@@ -345,7 +345,7 @@ Fromm erklärt den psychologischen Mechanismus hinter Alys historischem Befund: 
 
 ### → [[Erich Fromm — Im Namen des Lebens]]
 
-Fromms Urfrage angesichts des Ersten Weltkriegs — „Wie ist das möglich?" — ist wortgleich mit Alys Leitfrage, nur eine Generation früher gestellt. Beide suchen die Destruktivität nicht im Monster, sondern im Normalen: Aly in der materiellen Teilhabe, Fromm im „Versagen der Kunst des Lebens", das den Hass auf das Lebendige gebiert.
+Fromm fragte sich nach 1914, wie es möglich ist, dass Millionen töten und sich töten lassen. Alys Leitfrage klingt ähnlich, eine Generation später. Die Antworten liegen weit auseinander: Aly findet Vorteile, Gefälligkeiten und Mitwissen, Fromm bei Hitler einen Hass auf das Lebendige, der aus einem „Versagen der Kunst des Lebens“ entsteht. Den Vergleich ziehen wir.
 
 ### → [[Irina Scherbakowa und Alice Bota — Erinnern ist Widerstand]]
 
