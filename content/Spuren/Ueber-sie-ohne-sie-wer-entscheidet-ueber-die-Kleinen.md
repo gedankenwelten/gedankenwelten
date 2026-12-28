@@ -17,6 +17,7 @@ konfidenz: 45%
 review-takt: 21-tage
 eroeffnet: 2026-10-28
 aktualisiert: 2026-12-22
+presseschau_aktualisiert: 2026-12-28
 description: "1938 hieß es in Prag „über uns ohne uns“. Diese Spur prüft an den Verhandlungen über die Ukraine, Venezuela und Taiwan, ob die Großen wieder den Rahmen ziehen, bevor die Betroffenen am Tisch sitzen."
 raetsel: "Alle Stühle waren besetzt. Das Land wartete im Flur und hörte durch die Tür."
 ---
@@ -36,12 +37,48 @@ raetsel: "Alle Stühle waren besetzt. Das Land wartete im Flur und hörte durch 
 > [!abstract] Worum es geht
 > Am 30. September 1938 wurde in München die Tschechoslowakei zerteilt, ohne dass ein Tscheche mit am Tisch saß. In Prag kam damals die Losung *„O nás bez nás“* auf, über uns ohne uns. Seit 2025 sind Treffen wieder häufiger geworden, auf denen Großmächte über ein drittes Land sprechen, das nicht eingeladen ist: Riad, Alaska, Miami. Zugleich sitzt die Ukraine seit Januar 2026 wieder mit am Tisch, und Grönland hat sein Abkommen mit den USA selbst unterschrieben. Diese **Spur** verfolgt, welche der beiden Bewegungen sich durchsetzt — mit vorab festgelegten Bedingungen, wann die These fällt. Sie ist die Zeitachse zum Panorama [[Panorama/Geopolitik|Geopolitik]].
 
-*Stand 22.12.2026 · unsere Einschätzung: 45 %, unverändert seit der Eröffnung am 28.10. · Was wir vermuten und woran wir
+*Stand 28.12.2026 · unsere Einschätzung: 45 %, unverändert seit der Eröffnung am 28.10. · Was wir vermuten und woran wir
 merken, ob wir falsch liegen, steht [[#Die These|unter dem Verlauf]].*
 
 ---
 
 ## Verlauf
+
+### 2026-12-28 — „China (Taiwan!)“: Diesmal schreibt Trump es selbst (Konfidenz 45 % → 45 %)
+
+**Befund:** *Taiwan.* Am 27.12. begründete Trump, warum er das Chipgesetz nicht unterschreibt: *„Remember, almost all Chips are made in
+China (Taiwan!)“*. Laut Axios warnte er republikanische Abgeordnete, ein Angriff auf Taiwan sei nun *„inevitable“*
+([The Hindu, 28.12.](https://www.thehindu.com/news/international/taiwan-rejects-reported-trump-remarks-on-inevitable-chinese-invasion/article71864302.ece)).
+Taipehs Außenministerium antwortete am 28.12.: *„Taiwan is Taiwan“*. Pekings Sprecherin nannte Taiwan *„China's internal affair“*
+([Al Jazeera, 28.12.](https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china)).
+Das Weiße Haus und das State Department äußerten sich zunächst nicht
+([Quartz, 28.12.](https://qz.com/taiwan-rejects-trump-remark-island-part-china-122826)).
+
+**Deutung:** Die Bedingung ist nicht erfüllt, denn es gibt keine amerikanisch-chinesische Erklärung. Neu ist, wer spricht. Am 18.12.
+konnte das State Department die chinesische Fassung eines Gesprächs noch *„an inaccurate quote“* nennen. Jetzt stehen die Worte in
+Trumps eigenem Beitrag.
+
+**Gegenbeobachtung (Pflicht):** **(1)** Es ist ein Nebensatz über Chips und keine Erklärung zum Status. Ähnlich hatte Trump sich schon
+früher im Dezember geäußert (Al Jazeera). **(2)** Mit dem Angriff argumentiert er gegen ein Gesetz. Die Nachricht an die Abgeordneten
+kennen wir nur über Axios. **(3)** Das Repräsentantenhaus nahm das Gesetz mit 331 zu 0 an
+([Al Jazeera, 28.12.](https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china)).
+Washington ist mehr als sein Präsident. **(4)** Taipeh widersprach binnen eines Tages öffentlich.
+
+*Neben den drei Fällen, ohne Wirkung auf die Auflösung:* Am 28.12. griffen die USA Ziele in Havanna an. Trump sagte dem Wall Street
+Journal, man habe vorher mit den kubanischen Behörden gesprochen: *„we told them we were going to take out all of their weapon
+accumulation“*
+([The Hindu, 28.12.](https://www.thehindu.com/news/international/us-attacks-cuba-donald-trump-december-28-2026-live-updates/article71864419.ece)).
+Das war eine Ankündigung, keine Verhandlung. Am Nachmittag kündigte er Gespräche von Außenminister Rubio mit hohen kubanischen
+Vertretern an, *„for a short period of time“*
+([Al Jazeera, 28.12.](https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba)), und fügte
+hinzu: *„If they don’t come up with the right answers, we’re not finished.“* Man gehe vor wie in Venezuela
+([Politico, 28.12.](https://www.politico.com/news/2026/12/28/donald-trump-cuba-strikes-goals-01228326)). Kubas Außenminister Rodríguez
+bestreitet, dass es Gespräche gibt
+([NBC, 28.12.](https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709)), und erklärte
+den Abbruch der diplomatischen Beziehungen
+([tagesschau, 28.12.](https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html)). In unser Muster passt der Fall trotzdem nur
+halb, denn hier einigen sich nicht zwei Große über einen Dritten. Die Karibikstaaten hatten am Tag davor angeboten zu vermitteln
+([Al Jazeera, 27.12.](https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions)).
 
 ### 2026-12-22 — Eine Feiertagsruhe über zwei Telefonate, eine Frist aus Washington (Konfidenz 45 % → 45 %)
 
