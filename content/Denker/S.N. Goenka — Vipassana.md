@@ -557,7 +557,7 @@ Der Meditationsforscher Ulrich Ott warnt davor, ohne Vorbereitung gleich in ein 
 - [[Autoritaerer Internationalismus]] — Sankhāra als genauer Mechanismus für das, was autoritäre Systeme installieren: konditionierte Angstreaktionen. Vedanā als der Punkt, an dem die Kette zwischen Reiz und blindem Gehorsam reißen kann
 
 **Weitere Wege:**
-- [[Thich Nhat Hanh — Die Vier Edlen Wahrheiten]] — Thay, Zeitgenosse aus verwandter Wurzel, nähert sich Dukkha über das Intersein statt über die Körperempfindung — zwei Zugänge zur selben Frage
+- [[Thich Nhat Hanh — Die Vier Edlen Wahrheiten]] — Thich Nhat Hanh, Zeitgenosse aus dem vietnamesischen Zen, kommt zum Leiden über das Intersein statt über die Körperempfindung: Wo Leiden ist, ist auch Wohlsein möglich
 - [[Walther Ziegler — Schopenhauer in 60 Minuten]] — Schopenhauer zeichnet die Karte, die Goenka als Weg lehrt: Überwindung des Willens durch Erkenntnis. Schopenhauer kam über den Intellekt dorthin, Goenka über den Körper
 - [[Adriaan van Wagensveld — Weniger Drama Vipassana ins Handeln]] — Kontrastperspektive: Alltagspraxis statt Retreat, beide berufen sich auf das Satipaṭṭhāna
 - [[Walther Ziegler — Buddha in 60 Minuten]] — der philosophische Rahmen: Vier Edle Wahrheiten, bedingtes Entstehen, Ichlosigkeit, systematisch hergeleitet statt erfahren

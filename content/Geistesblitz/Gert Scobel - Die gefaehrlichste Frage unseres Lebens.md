@@ -194,9 +194,9 @@ Gabriels *Mu* — der leere weiße Kreis, das Ent-Fragen einer falsch gestellten
 
 Zwei „gefährliche Fragen" in Spannung: Callards Sokrates *sucht* die eine Frage, die unser Leben prüft — Scobels Hampe/Wittgenstein *entlässt* uns aus der Wozu-Frage. Prüfen oder Loslassen? Beide teilen die Einsicht, dass das entscheidende Fragen nicht im isolierten Ich geschieht.
 
-### → [[Thich Nhat Hanh — Die Vier Edlen Wahrheiten]]
+### → [[DenkerVita/Thich Nhat Hanh#Der Krieg und der engagierte Buddhismus|Thich Nhat Hanh]]
 
-Der engagierte Buddhismus liefert die Praxis-Grundlage für Matsumotos „inneres Mönchtum": in der Welt sein, aber nicht von der Welt — die Rolle tragen wie ein Schauspieler, ohne der Mantel zu sein. Beide widersprechen der Weltflucht und verankern die Befreiung im gewöhnlichen Tun, nicht im Rückzug.
+Matsumotos „inneres Mönchtum" will in der Welt bleiben. Der vietnamesische Zen-Mönch hat das im Krieg gelebt: meditieren und in den zerbombten Dörfern helfen, beides. Dass wir die beiden nebeneinanderstellen, ist unsere Idee.
 
 ### → [[Matthieu Ricard — Glück, Mitgefühl und die Transformation des Geistes]]
 

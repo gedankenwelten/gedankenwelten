@@ -1,9 +1,11 @@
 ---
 title: Thich Nhat Hanh — DenkerVita
-description: "Meditieren, während draußen Dörfer brennen? Thich Nhat Hanh antwortete: beides. Der Zen-Mönch, den beide Kriegsparteien ins Exil schickten, lehrte, dass nichts für sich allein existiert."
+description: "Meditieren, während draußen Dörfer brennen? Thich Nhat Hanh antwortete: beides. Der Zen-Mönch, den beide Kriegsparteien nicht mehr ins Land ließen, lehrte, dass nichts für sich allein existiert."
+raetsel: "Ohne den Salat, sagte er, kämen auch die Gedichte nicht."
 date: 2026-04-20
-aktualisiert: 2026-04-20
-tags: [denker-vita, buddhismus, vipassana, meditation, interbeing, engaged-buddhism]
+aktualisiert: 2026-12-28
+modernisiert: 2026-12-28
+tags: [denker-vita, buddhismus, zen, meditation, interbeing, engaged-buddhism, vietnam]
 ---
 
 # Thich Nhat Hanh — DenkerVita
@@ -18,96 +20,114 @@ tags: [denker-vita, buddhismus, vipassana, meditation, interbeing, engaged-buddh
 
 </details>
 
-→ Gedankenwelten-Notes: [[Thich Nhat Hanh — Die Vier Edlen Wahrheiten]]
-
----
-
-## Biographischer Snapshot
-
 > [!info] Wer spricht?
-> **Thich Nhat Hanh** (*11. Oktober 1926, Thua Thien, Vietnam — 22. Januar 2022*) — Zen-Meister, Dichter, Friedensaktivist; einer der bedeutendsten buddhistischen Lehrer des 20. Jahrhunderts.
->
-> Mit 16 Jahren Novize, mit 25 voll ordiniert. Im Vietnam-Krieg weigerte er sich, zwischen innerer Praxis und politischem Leid zu wählen — er nannte das "Engaged Buddhism". 1966 begann sein 39-jähriges Exil: Beide Seiten des Krieges wiesen ihn aus, nachdem er in den USA für Frieden warb. 1982 gründete er gemeinsam mit Chân Không das Plum Village in der Dordogne — heute Europas größtes buddhistisches Kloster. 2018 Rückkehr nach Vietnam. Er starb 2022 in seinem Heimatkloster Tu Hieu, im Alter von 95 Jahren.
->
-> Wichtigste Werke: *Das Wunder der Achtsamkeit* (1975), *Interbeing* (1987), *Das Herz-Sutra* (1988), *Wie Siddhartha zum Buddha wurde* (1997)
-> Kernkonzepte: Interbeing (Interabhängigkeit), Engaged Buddhism, Achtsamkeit als Lebensform, Vier Edle Wahrheiten als Verbund
+> **Thich Nhat Hanh** (*\*11. Oktober 1926 in Huế, Vietnam, †22. Januar 2022 ebendort*) war Zen-Meister, Dichter und Friedensaktivist. Er prägte das Wort *Interbeing* und den engagierten Buddhismus, der Meditation und Hilfe nicht trennt. 1966 brach er zu einer Friedensreise auf und durfte erst 2005 wieder nach Vietnam einreisen. Seine Schüler nannten ihn *Thầy*, Lehrer.
 
 ---
 
 ## Biografie
 
-### Kindheit und Ordination im zerrissenen Vietnam
+*Quelle: Das meiste stammt aus der ausführlichen Biografie, die seine Gemeinschaft Plum Village 2020 veröffentlicht hat, also von Menschen, die ihn verehren; sie stützt sich oft auf seine eigenen Vorträge und Bücher. Exil, Rückkehr, Nominierung und Tod haben wir in den Nachrufen von NPR und Tricycle gegengelesen. Übersetzungen von uns.*
 
-Thich Nhat Hanh wurde 1926 in der zentralvietnamesischen Provinz Thua Thien geboren, in einer Zeit, als Vietnam noch französische Kolonie war. Mit 16 Jahren trat er 1942 in das Kloster Tu Hieu ein — einen Ort, zu dem er 2018 zurückkehrte und an dem er 2022 starb, 80 Jahre nach dem Eintritt. Die Novizengelübde folgten 1945, die vollständige Ordination als Mönch der Zen-Tradition (Thiền) 1951, mit 25 Jahren ([Plum Village, Extended Biography](https://plumvillage.org/wp-content/uploads/2022/01/TNH-Extended-Biography-with-footnotes.pdf)).
+### Kindheit und Kloster
 
-Die 1950er Jahre waren geprägt von einem tiefen Widerspruch: Der Buddhismus in Vietnam war in konservativem Rückzug erstarrt, während das Land sich in einem fundamentalen politischen Umbruch befand. Thich Nhat Hanh gehörte zu den Mönchen, die auf Erneuerung drängten — nicht durch Aufgabe der Praxis, sondern durch ihre Ausweitung in die Welt.
+Er kam als zweitjüngstes von sechs Kindern in der alten Kaiserstadt Huế zur Welt, Vietnam war damals französische Kolonie. Mit etwa neun sah er auf dem Titelblatt einer Zeitschrift einen Buddha im Gras sitzen, gelassen und lächelnd, und wollte so werden wie er. Auf einem Schulausflug suchte er in den Bergen heimlich nach einem Einsiedler. Den fand er nicht, aber eine Quelle, aus der er sich satt trank, bevor er auf den Felsen einschlief. Ihm kam ein Satz auf Französisch in den Sinn: *„Ich habe das köstlichste Wasser der Welt gekostet“* ([Plum Village, S. 4–5](https://plumvillage.org/wp-content/uploads/2022/01/TNH-Extended-Biography-with-footnotes.pdf)).
 
-### Der Vietnam-Krieg und die Geburt des Engaged Buddhism
+1942, mit sechzehn, ging er seinem älteren Bruder nach ins Kloster Từ Hiếu. Strom und fließendes Wasser gab es dort nicht. Er hackte Holz, hütete die Kühe und las dabei. Die Novizengelübde legte er 1945 ab, im Jahr der großen Hungersnot, als er auf den Straßen die Toten liegen sah. Voll ordiniert wurde er 1951 ([Plum Village, S. 5–10](https://plumvillage.org/wp-content/uploads/2022/01/TNH-Extended-Biography-with-footnotes.pdf)).
 
-Als der Krieg eskalierte, stellte sich für ihn die Frage mit existenzieller Schärfe: Soll man in der Stille des Klosters meditieren, während draußen Dörfer brennen? Seine Antwort: Beides. Der Begriff *Engaged Buddhism* — engagierter Buddhismus — beschreibt nicht Aktivismus statt Kontemplation, sondern beides als unteilbare Einheit. Er gründete 1964 die School of Youth for Social Service: Tausende junger Menschen bauten Schulen und Kliniken in kriegszerstörten Dörfern wieder auf, pflegten Verwundete auf allen Seiten.
+### Erneuerung gegen Widerstand
 
-1966 reiste er in die USA, traf Martin Luther King und sprach öffentlich für Frieden. King nominierte ihn noch im selben Jahr für den Friedensnobelpreis — das erste Mal, dass King jemanden anderen nominierte. Die Konsequenz: Beide Seiten des Vietnam-Krieges verwiesen ihn aus dem Land. Sein Exil dauerte 39 Jahre.
+In den 1950ern wollte er den Buddhismus seines Landes modernisieren. Er unterrichtete junge Mönche in Naturwissenschaft und Philosophie, schrieb unter einem Dutzend Pseudonymen und leitete die Zeitschrift des buddhistischen Dachverbands. Die Hierarchie bremste, 1958 wurde das Blatt eingestellt ([Plum Village, S. 11–17](https://plumvillage.org/wp-content/uploads/2022/01/TNH-Extended-Biography-with-footnotes.pdf)).
 
-### Plum Village und der Weg nach Europa
+Zwei Jahre vorher war seine Mutter gestorben. Im Oktober 1958 lag er fast einen Monat in einem Krankenhaus in Saigon, schlaflos und so krank, dass er beinahe starb. Später nannte er diese Zeit eine Depression. Die Ärzte hätten ihm nicht helfen können, erzählte er 2014, geheilt habe ihn das achtsame Gehen und Atmen, das er sich damals selbst beibrachte ([Plum Village, S. 14–17](https://plumvillage.org/wp-content/uploads/2022/01/TNH-Extended-Biography-with-footnotes.pdf)). (→ [[Thich Nhat Hanh — Die Vier Edlen Wahrheiten#Wie lange braucht eine Depression, bis sie geht?|mehr dazu in der Note]])
 
-1982 gründete Thich Nhat Hanh gemeinsam mit seiner langjährigen Weggefährtin Chân Không das Plum Village in der Dordogne, Frankreich. Was als kleiner Hof begann, wurde zu Europas größtem buddhistischen Kloster — mit Tausenden Besuchern jährlich und einer weltweiten Gemeinschaft von Praktizierenden (der "Sangha").
+### Der Krieg und der engagierte Buddhismus
 
-Sein Ansatz war dabei immer zugänglich und nicht-doktrinär: Die Vier Edlen Wahrheiten nicht als historische Dogmen, sondern als lebendige Beziehungsgeflechte. Achtsamkeit nicht als Technik für mehr Produktivität, sondern als fundamentale Haltung gegenüber dem gegenwärtigen Moment. Er schrieb über 100 Bücher — in Vietnamesisch, Englisch und Französisch.
+1961 ging er zum Studium nach Princeton, danach an die Columbia University. Im Januar 1964 war er wieder in Vietnam, man hatte ihn dringend gebeten ([Plum Village, S. 18–22](https://plumvillage.org/wp-content/uploads/2022/01/TNH-Extended-Biography-with-footnotes.pdf)). Daheim stellte sich die Frage, ob Mönche im Kloster weitermeditieren oder den Menschen unter den Bomben helfen sollten. Er war einer von denen, die beides wollten ([Plum Village, Kurzbiografie](https://plumvillage.org/about/thich-nhat-hanh/biography)). Für einen solchen *engagierten Buddhismus* hatte er schon in den Fünfzigern geschrieben ([Plum Village, S. 13](https://plumvillage.org/wp-content/uploads/2022/01/TNH-Extended-Biography-with-footnotes.pdf)).
 
-2014 erlitt er einen schweren Schlaganfall und verlor die Sprache. 2018, nach vier Jahren Rehabilitation, kehrte er auf eigenen Wunsch nach Vietnam zurück — in das Kloster Tu Hieu, in dem er als 16-Jähriger Mönch geworden war. Er starb dort am 22. Januar 2022.
+Unter seinen Schülern war die Biologiestudentin Cao Ngọc Phượng, die in den Armenvierteln von Saigon half und ihn drängte, eine Praxis für solche Arbeit zu finden. Als Schwester Chân Không blieb sie sechs Jahrzehnte lang seine engste Mitarbeiterin ([Plum Village, S. 18](https://plumvillage.org/wp-content/uploads/2022/01/TNH-Extended-Biography-with-footnotes.pdf)).
+
+Im September 1965 gründete er mit Freunden die Schule der Jugend für soziale Dienste. Tausende Freiwillige gingen in zerbombte Dörfer, bauten Schulhäuser aus Bambus und richteten Krankenstationen ein. Sie nahmen für keine Seite Partei, und gerade das machte sie beiden verdächtig ([Plum Village, S. 25](https://plumvillage.org/wp-content/uploads/2022/01/TNH-Extended-Biography-with-footnotes.pdf)).
+
+Im Mai 1966 reiste er in die USA, um für einen Waffenstillstand zu werben. In Chicago trat er mit Martin Luther King vor die Presse. Einen Tag später legte er in Washington einen Friedensplan vor, und noch am selben Tag nannte ihn die Regierung in Saigon einen Verräter ([Plum Village, S. 27–28](https://plumvillage.org/wp-content/uploads/2022/01/TNH-Extended-Biography-with-footnotes.pdf)). Nach Hause ließen ihn weder der Süden noch der Norden. Er sei, sagte er, *„wie eine Biene ohne Bienenstock“* ([NPR](https://www.npr.org/2022/01/21/1074977884/thich-nhat-hanh-dead)).
+
+Am 25. Januar 1967 schlug King ihn für den Friedensnobelpreis vor. Er kenne persönlich niemanden, der ihn mehr verdiene als *„dieser sanfte buddhistische Mönch aus Vietnam“* ([Brief im Wortlaut](https://plumvillage.org/letter-from-dr-martin-luther-king-jr-nominating-thich-nhat-hanh-for-the-nobel-peace-prize-in-1967)). Weil King den Vorschlag öffentlich machte, verstieß er gegen die Regeln des Komitees ([Tricycle](https://tricycle.org/article/thich-nhat-hanh-dies/)). Vergeben wurde der Preis in jenem Jahr [an niemanden](https://www.nobelprize.org/prizes/peace/1967/summary/).
+
+Im Sommer 1967 wurden fünf seiner jungen Sozialarbeiter an einen Fluss geführt und niedergeschossen, vier starben. Er war in Paris, als er es erfuhr, und weinte. Ein Freund wollte ihn trösten, er sei doch ein General der Gewaltlosen, da gebe es Verluste. *„Nein, ich bin kein General. Ich bin nur ein Mensch“*, antwortete er. Er habe sie zu diesem Dienst gerufen, und nun hätten sie ihr Leben verloren ([Plum Village, S. 30](https://plumvillage.org/wp-content/uploads/2022/01/TNH-Extended-Biography-with-footnotes.pdf)).
+
+### Salat und Pflaumenbäume
+
+1971 zog ihm Südvietnam den Pass ein, er beantragte Asyl in Frankreich ([Plum Village, S. 34](https://plumvillage.org/wp-content/uploads/2022/01/TNH-Extended-Biography-with-footnotes.pdf)). Auf einem verfallenen Hof zwei Stunden von Paris legte er mit Freunden einen Gemüsegarten an. Ob er seine Zeit nicht besser mit Gedichten verbringe als mit Salat, fragte jemand. Wenn er keinen Salat ziehe, sagte er, könne er auch keine Gedichte schreiben ([Plum Village, S. 35–36](https://plumvillage.org/wp-content/uploads/2022/01/TNH-Extended-Biography-with-footnotes.pdf)). In dieser Zeit entstand *Das Wunder der Achtsamkeit*, zuerst als Anleitung für die jungen Helfer in Vietnam, damit sie nicht ausbrannten ([Plum Village, S. 35](https://plumvillage.org/wp-content/uploads/2022/01/TNH-Extended-Biography-with-footnotes.pdf)).
+
+1982 fanden er, Chân Không und die anderen einen alten Hof im Südwesten Frankreichs und pflanzten 1.250 Pflaumenbäume ([Plum Village, S. 38](https://plumvillage.org/wp-content/uploads/2022/01/TNH-Extended-Biography-with-footnotes.pdf)). Aus Plum Village wurde nach eigener Angabe das größte buddhistische Kloster des Westens, mit über zweihundert Mönchen und Nonnen und mehr als zehntausend Besuchern im Jahr ([Plum Village, Kurzbiografie](https://plumvillage.org/about/thich-nhat-hanh/biography)). In Deutschland gehört das Europäische Institut für Angewandten Buddhismus in Waldbröl dazu ([EIAB](https://www.eiab.eu/)).
+
+### Heimkehr
+
+2005 durfte er zum ersten Mal wieder nach Vietnam, 2007 und 2008 kam er noch einmal ([Plum Village, S. 46](https://plumvillage.org/wp-content/uploads/2022/01/TNH-Extended-Biography-with-footnotes.pdf)). Tausende hörten ihm zu. Frühere Weggefährten aus der Vereinigten Buddhistischen Kirche Vietnams warfen ihm vor, er verleihe einem Unterdrückungsregime Ansehen. Er selbst drängte die Regierung, die Religion freizugeben ([Tricycle](https://tricycle.org/article/thich-nhat-hanh-dies/)). Im September 2009 wurden seine rund vierhundert jungen Mönche und Nonnen aus dem Kloster Bát Nhã vertrieben, nach monatelanger Schikane ([Plum Village, S. 46](https://plumvillage.org/wp-content/uploads/2022/01/TNH-Extended-Biography-with-footnotes.pdf)).
+
+Im November 2014 nahm ihm ein Schlaganfall die Sprache. Im Herbst 2018 entschied er, seine letzten Tage in Từ Hiếu zu verbringen, im Kloster seiner Jugend ([Plum Village, S. 50](https://plumvillage.org/wp-content/uploads/2022/01/TNH-Extended-Biography-with-footnotes.pdf)). Dort führte er im Rollstuhl noch Gehmeditationen an, um die Teiche und die Gräber der alten Meister. Am 22. Januar 2022 starb er dort, 95 Jahre alt ([Plum Village, Kurzbiografie](https://plumvillage.org/about/thich-nhat-hanh/biography)).
 
 ---
 
 ## Bücher & Publikationen
 
-- [Das Wunder der Achtsamkeit (genialokal)](https://www.genialokal.de/Suche/?q=thich+nhat+hanh+wunder+achtsamkeit) — Grundlagenwerk (1975); Achtsamkeit im Alltag als Praxis
-- [Interbeing (genialokal)](https://www.genialokal.de/Suche/?q=thich+nhat+hanh+interbeing) — Das Kernkonzept der Interabhängigkeit als Lebensphilosophie (1987)
-- [Das Herz-Sutra (genialokal)](https://www.genialokal.de/Suche/?q=thich+nhat+hanh+herz+sutra) — Kommentar zum wichtigsten Mahayana-Text (1988)
-- [Kein Tod und keine Angst (genialokal)](https://www.genialokal.de/Suche/?q=thich+nhat+hanh+kein+tod+keine+angst) — Mahayana-Sicht auf Sterben, Kontinuität und Nicht-Selbst
-- [Wie Siddhartha zum Buddha wurde (genialokal)](https://www.genialokal.de/Suche/?q=thich+nhat+hanh+siddhartha+buddha) — Erzählende Biografie des Buddha (1997)
-- [Anger: Wisdom for Cooling the Flames (genialokal)](https://www.genialokal.de/Suche/?q=thich+nhat+hanh+anger+cooling+flames) — Praktischer Umgang mit Wut als buddhistische Praxis
+*Er schrieb rund hundert Bücher. Deutsche Titel nach dem Katalog der Deutschen Nationalbibliothek.*
+
+- [*Das Wunder der Achtsamkeit*](https://www.genialokal.de/Suche/?q=thich+nhat+hanh+wunder+der+achtsamkeit) (*The Miracle of Mindfulness*, 1975; deutsch 1988) — Achtsamkeit beim Abwaschen, Gehen, Teetrinken. Der einfachste Einstieg.
+- [*Mit dem Herzen verstehen*](https://www.genialokal.de/Suche/?q=thich+nhat+hanh+mit+dem+herzen+verstehen) (*The Heart of Understanding*) — Kommentar zum Herz-Sutra
+- [*Wie Siddhartha zum Buddha wurde*](https://www.genialokal.de/Suche/?q=thich+nhat+hanh+siddhartha+buddha) (vietnamesisch 1988, englisch *Old Path White Clouds* 1991) — das Leben des Buddha, erzählt als das eines Menschen
+- [*Das Herz von Buddhas Lehre*](https://www.genialokal.de/Suche/?q=thich+nhat+hanh+herz+von+buddhas+lehre) (deutsch 1999) — die Vier Edlen Wahrheiten ausführlich
+- [*Ärger. Befreiung aus dem Teufelskreis destruktiver Emotionen*](https://www.genialokal.de/Suche/?q=thich+nhat+hanh+aerger) (*Anger*, deutsch 2002)
+- [*Kein Werden, kein Vergehen*](https://www.genialokal.de/Suche/?q=thich+nhat+hanh+kein+werden+kein+vergehen) (deutsch 2003) — ein Leben ohne Angst vor dem Tod
+- [*Mein Leben ist meine Lehre*](https://www.genialokal.de/Suche/?q=thich+nhat+hanh+mein+leben+ist+meine+lehre) (*At Home in the World*, deutsch 2017) — kurze Geschichten aus seinem Leben
 
 ---
 
 ## Empfehlenswerte Videos & Vorträge
 
-- [The Four Noble Truths — Art of Suffering Retreat (YouTube)](https://www.youtube.com/watch?v=dy-RI3FrdGA) — 18 Min.; Vier Edle Wahrheiten als Interbeing-Verbund, nicht als lineare Schritte; Blue Cliff Monastery 2013
-- [The Art of Suffering — Vollständiger Dharma-Talk (YouTube)](https://www.youtube.com/watch?v=bAbTMS-WEgM) — Vollständiger Retreat-Talk, aus dem der Vier-Wahrheiten-Vortrag stammt
-- [Plum Village YouTube-Kanal](https://www.youtube.com/@PlumVillage) — Dharma-Talks, Gesangsübungen, Meditation-Anleitungen
+- [The Four Noble Truths](https://www.youtube.com/watch?v=dy-RI3FrdGA) — 18 Minuten vor der weißen Tafel, 2013 (→ [[Thich Nhat Hanh — Die Vier Edlen Wahrheiten|unsere Note]])
+- [Der ganze Vortrag vom 27.08.2013](https://www.youtube.com/watch?v=bAbTMS-WEgM) — 108 Minuten: der Umgang mit starken Gefühlen, Schlamm und Lotus, die Wolke, die nicht stirbt
+- [Plum Village auf YouTube](https://www.youtube.com/@plumvillageonline) — Vorträge, Lieder, angeleitete Meditationen
 
 ---
 
 ## Kernthesen
 
-### 1. Interbeing — nichts existiert allein
-Das zentrale Konzept: Kein Phänomen existiert unabhängig von allem anderen. Leiden kann nicht ohne Wohlbefinden existieren, wie links nicht ohne rechts. Wer das Leiden bestätigt, bestätigt gleichzeitig die Möglichkeit der Befreiung. Das ist keine Dialektik — es ist eine Einladung, Gegensätze nicht als Feinde, sondern als koabhängige Wirklichkeiten zu erkennen. Sanskrit: *Sahabhū* — gemeinsam entstehen.
+**Sein heißt Mitsein.** Auf einem Retreat in Kalifornien fand er ein englisches Wort für einen alten Gedanken, *interbeing* ([Plum Village, S. 40](https://plumvillage.org/wp-content/uploads/2022/01/TNH-Extended-Biography-with-footnotes.pdf)). Am liebsten zeigte er es an einem Blatt Papier. Man müsse kein Dichter sein, um darin die Wolke schweben zu sehen: Ohne Wolke wächst kein Baum, und ohne Baum gibt es kein Papier ([▶ 1:26:03](https://www.youtube.com/watch?v=bAbTMS-WEgM&t=5163)). Beim Menschen sei es nicht anders. Wer auf seinen Vater zornig ist, sei es auf sich selbst, denn er setze ihn fort ([▶ 1:26:55](https://www.youtube.com/watch?v=bAbTMS-WEgM&t=5215)).
 
-### 2. Die Vier Edlen Wahrheiten als Verbund
-Die westliche Rezeption behandelt die Vier Edlen Wahrheiten als Schritte: Problem → Ursache → Ziel → Weg. Thich Nhat Hanh zeigt: Sie sind ein Interbeing-Verbund. Wer tief in die Erste (Leiden) schaut, sieht darin die Zweite (Ursache), die Dritte (Aufhören) und die Vierte (Weg). Jede enthält die anderen drei.
+**Schmerz will gehalten werden.** Vor dem Leiden davonzulaufen hielt er für unklug. Wer Zorn in sich findet, soll ihn erkennen, anlächeln ([▶ 46:13](https://www.youtube.com/watch?v=bAbTMS-WEgM&t=2773)) und halten wie eine Mutter ihr Kind ([▶ 47:11](https://www.youtube.com/watch?v=bAbTMS-WEgM&t=2831)). Das nannte er die Kunst des Leidens: *„Wenn du weißt, wie man leidet, leidest du viel weniger“* ([▶ 51:36](https://www.youtube.com/watch?v=bAbTMS-WEgM&t=3096)).
 
-### 3. Leiden nähren oder verhungern lassen
-Der Buddha lehrte: Nichts überlebt ohne Nahrung. Leiden ist keine Eigenschaft — es ist etwas, das man füttert. Die vier Nährstoffe: essbare Nahrung, Sinneseindrücke, Volition, Bewusstsein. Wer aufhört, seiner Depression Nahrung zu geben, erlebt, dass sie stirbt. Achtsames Konsumieren (*mindful consumption*) ist für Thich Nhat Hanh die kollektive Antwort auf die Krise der Gegenwart.
+**Glück braucht, woraus es wächst.** Ohne Schlamm kein Lotus, ohne Leiden kein Mitgefühl. Auch im Reich Gottes gebe es darum Leiden, sagte er, es sei der Ort, an dem Menschen damit umzugehen wüssten ([▶ 54:07](https://www.youtube.com/watch?v=bAbTMS-WEgM&t=3247)). In den Vier Edlen Wahrheiten sah er denselben Zusammenhang, eine enthält die anderen ([▶ 18:13](https://www.youtube.com/watch?v=dy-RI3FrdGA&t=1093)). Beides, Leiden wie Liebe, lebt nach seiner Lehre von dem, womit wir es füttern.
 
-### 4. Engaged Buddhism — Praxis und Welt sind untrennbar
-Spirituelle Praxis darf sich nicht in den Rückzug flüchten, während die Welt brennt. Der Buddha blieb 45 Jahre nach seiner Erleuchtung. Die Frage ist nicht: Kontemplation oder Engagement — sondern: Wie wird Praxis zur Brücke zwischen dem inneren und dem äußeren Leiden?
+**Meditation ist keine Flucht.** *„Wo gesehen wird, muss gehandelt werden“*, schrieb er ([Plum Village, Kurzbiografie](https://plumvillage.org/about/thich-nhat-hanh/biography)). Und umgekehrt: Wer hilft, ohne zu üben, verliere sich und brenne aus, das sei dann kein engagierter Buddhismus ([Plum Village, S. 35](https://plumvillage.org/wp-content/uploads/2022/01/TNH-Extended-Biography-with-footnotes.pdf)).
 
-### 5. Der gegenwärtige Moment hat eine Richtung
-Jeder Atemzug, jeder Schritt kann in Richtung Wohlbefinden oder in Richtung Leiden gehen. Himmel und Hölle sind in jedem Schritt verfügbar. Das macht den gegenwärtigen Moment nicht neutral — sondern zum eigentlichen Handlungsort.
+**Der Feind ist nicht der Mensch.** Mit King erklärte er 1966, die wahren Feinde seien Diskriminierung, Diktatur, Gier, Hass und Gewalt, und die säßen im Herzen der Menschen ([Plum Village, S. 28](https://plumvillage.org/wp-content/uploads/2022/01/TNH-Extended-Biography-with-footnotes.pdf)). Seinen Orden gründete er im selben Jahr mit dem Grundsatz, sich an keine Ansicht und keine Ideologie zu klammern: eine Antwort auf einen Krieg, in dem man für Überzeugungen tötete ([Plum Village, S. 26](https://plumvillage.org/wp-content/uploads/2022/01/TNH-Extended-Biography-with-footnotes.pdf)).
+
+---
+
+## Politische Einordnung
+
+Er gehörte zu den Buddhisten in Vietnam, die man die dritte Kraft nannte, weil sie weder die Kommunisten noch die von den USA gestützte Regierung wollten. Beide Lager misstrauten ihnen deshalb, in Saigon galten sie als Neutralisten, die den Kommunisten halfen ([Plum Village, S. 25 und 27](https://plumvillage.org/wp-content/uploads/2022/01/TNH-Extended-Biography-with-footnotes.pdf)). In den USA wurde er zu einer Stimme der Friedensbewegung, sah in ihr aber auch viel Zorn ([Plum Village, S. 38](https://plumvillage.org/wp-content/uploads/2022/01/TNH-Extended-Biography-with-footnotes.pdf)). Später weitete er den Gedanken auf die Erde aus, 2007 lebte seine ganze Gemeinschaft vegan ([Plum Village, S. 45](https://plumvillage.org/wp-content/uploads/2022/01/TNH-Extended-Biography-with-footnotes.pdf)).
+
+Was ist Unparteilichkeit wert, wo einer den anderen unterdrückt? An seinen Reisen nach Vietnam entzündete sich dieser Streit. Wir lesen ihn so: Er schwieg nicht, er weigerte sich nur, jemanden zum Feind zu erklären. Wie weit das trägt, wenn eine Regierung Klöster räumen lässt, hat er selbst erlebt.
 
 ---
 
 ## Verbindungen zu anderen Denkern
 
-- [[Adriaan van Wagensveld — Ksitigarbha die Wunden als Schatz]] — Van Wagensveld ist direkter Schüler in der Plum Village-Linie; was Thay "deep looking into ill-being" nennt, ist bei van Wagensveld die Praxis, die Wunde als Schatz zu begreifen
-- [[S.N. Goenka — Vipassana]] — Goenka und Thay sind Zeitgenossen aus verschiedenen Zweigen des Buddhismus, Goenka aus der Theravada-, Thay aus der vietnamesischen Zen-Tradition; Goenka analysiert Dukkha über Körperempfindungen (Vedanā), Thay über die Interbeing-Natur der Gegensätze
-- [[Vipassana — Dukkha]] — Die Erste Edle Wahrheit als gemeinsamer Ausgangspunkt beider Traditionen
-- [[Erich Fromm — Die Welt lieben, SRF 1979]] — Fromms Biophilie und Thays Engaged Buddhism beschreiben denselben Grundimpuls: Welt lieben als Praxis, nicht als Gefühl
-- [[Hartmut Rosa — Resonanz und Unverfügbarkeit]] — Rosas "stumme Welt" entspricht Thays unedlem Weg; Resonanz ist die soziologische Beschreibung dessen, was Thay als Frucht des Edlen Weges beschreibt
-
+- [[DenkerVita/bell hooks|bell hooks]] — fand bei ihm eine Welt, in der Spiritualität und Politik sich treffen konnten, und nannte ihn einen ihrer Lehrer.
+- [[DenkerVita/Adriaan van Wagensveld|Adriaan van Wagensveld]] — war Novize in Plum Village und lehrt heute Vipassana auf eigene Weise.
+- [[DenkerVita/S.N. Goenka|S.N. Goenka]] — ein Zeitgenosse aus einem anderen Zweig des Buddhismus. Goenka führte die Menschen für zehn Tage in die Stille, Thich Nhat Hanh wollte die Achtsamkeit beim Abwaschen.
+- [[DenkerVita/Dalai Lama|Der Dalai Lama]] — auch er ein buddhistischer Mönch, der ins Exil musste und auf Gewaltlosigkeit bestand.
 - [[DenkerVita/Yasuo Deguchi|Yasuo Deguchi]] — Deguchi argumentiert, wo Thich Nhat Hanh zum Hinsehen einlädt: Nichts und niemand handelt für sich allein (unsere Einordnung).
+- [[DenkerVita/Matthieu Ricard|Matthieu Ricard]] — ein Franzose, der buddhistischer Mönch wurde. Er übersetzt den tibetischen Buddhismus in die Sprache der Wissenschaft und lässt sich dabei messen.
 
 ---
 
 ## Gedankenwelten-Notes
 
-- [[Thich Nhat Hanh — Die Vier Edlen Wahrheiten]] — Art of Suffering Retreat 2013: Interbeing, Vier Nährstoffe, Sahabhū; die Vier Edlen Wahrheiten als untrennbarer Verbund
+- [[Thich Nhat Hanh — Die Vier Edlen Wahrheiten]] — ein Vortrag von 2013: warum das Leiden edel ist, und womit wir es füttern
+- [[Panorama/Was mit 17 geschah|Was mit 17 geschah]] — der sechzehnjährige Novize und der Mönch, der einfach nur dasaß
+
+> [!note] Korrekturnotiz, 28.12.2026
+> Wir haben diese Vita an der Biografie seiner Gemeinschaft, an Kings Brief und an zwei Nachrufen neu geprüft. Falsch war: King nominierte ihn im Januar 1967, nicht 1966; der Hilfsdienst wurde 1965 gegründet, nicht 1964; das Exil endete 2005 mit der ersten Einreise. Dass King nie zuvor jemanden vorgeschlagen habe und dass die Helfer Verwundete auf allen Seiten pflegten, konnten wir nicht belegen, es ist gestrichen. Für „Europas größtes buddhistisches Kloster“ fanden wir nur die Gemeinschaft selbst als Quelle. Einige Buchtitel gab es auf Deutsch so nicht. Neu sind die Quellen in jedem Absatz, seine Depression von 1958 und die Kritik an seinen Reisen.

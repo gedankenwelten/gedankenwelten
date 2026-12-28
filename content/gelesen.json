@@ -25,8 +25,8 @@
   },
   {
    "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-   "leser": 64,
-   "aufrufe": 73
+   "leser": 65,
+   "aufrufe": 74
   },
   {
    "pfad": "/DenkerVita/Mark-Reicher",
@@ -75,8 +75,8 @@
   },
   {
    "pfad": "/DenkerVita/Albert-Moukheiber",
-   "leser": 15,
-   "aufrufe": 16
+   "leser": 16,
+   "aufrufe": 17
   },
   {
    "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
@@ -330,8 +330,8 @@
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 17,
-     "aufrufe": 18
+     "leser": 18,
+     "aufrufe": 19
     },
     {
      "pfad": "/DenkerVita/Kalayo",
@@ -345,8 +345,8 @@
     },
     {
      "pfad": "/DenkerVita/Albert-Moukheiber",
-     "leser": 14,
-     "aufrufe": 15
+     "leser": 15,
+     "aufrufe": 16
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
@@ -385,6 +385,11 @@
     },
     {
      "pfad": "/DenkerVita/Freddy-Leppin",
+     "leser": 3,
+     "aufrufe": 4
+    },
+    {
+     "pfad": "/DenkerVita/Marie-Kristin-Boese",
      "leser": 3,
      "aufrufe": 4
     },
@@ -514,11 +519,6 @@
      "aufrufe": 2
     },
     {
-     "pfad": "/DenkerVita/Marie-Kristin-Boese",
-     "leser": 2,
-     "aufrufe": 2
-    },
-    {
      "pfad": "/DenkerVita/Patrick-Legun",
      "leser": 2,
      "aufrufe": 2
@@ -635,8 +635,8 @@
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 64,
-     "aufrufe": 73
+     "leser": 65,
+     "aufrufe": 74
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -685,8 +685,8 @@
     },
     {
      "pfad": "/DenkerVita/Albert-Moukheiber",
-     "leser": 15,
-     "aufrufe": 16
+     "leser": 16,
+     "aufrufe": 17
     },
     {
      "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
@@ -920,8 +920,8 @@
    "pfade": [
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 1099,
-     "aufrufe": 1319
+     "leser": 1100,
+     "aufrufe": 1320
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
@@ -1119,6 +1119,11 @@
      "aufrufe": 19
     },
     {
+     "pfad": "/DenkerVita/Albert-Moukheiber",
+     "leser": 17,
+     "aufrufe": 18
+    },
+    {
      "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
      "leser": 17,
      "aufrufe": 17
@@ -1127,11 +1132,6 @@
      "pfad": "/DenkerVita/Udo-Marquardt",
      "leser": 16,
      "aufrufe": 21
-    },
-    {
-     "pfad": "/DenkerVita/Albert-Moukheiber",
-     "leser": 16,
-     "aufrufe": 17
     },
     {
      "pfad": "/Geistesblitz/Christian-Bauckhage-Schon-wieder-Dekaden-vergangen",
@@ -1225,8 +1225,8 @@
    "pfade": [
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 1099,
-     "aufrufe": 1319
+     "leser": 1100,
+     "aufrufe": 1320
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
@@ -1424,6 +1424,11 @@
      "aufrufe": 19
     },
     {
+     "pfad": "/DenkerVita/Albert-Moukheiber",
+     "leser": 17,
+     "aufrufe": 18
+    },
+    {
      "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
      "leser": 17,
      "aufrufe": 17
@@ -1432,11 +1437,6 @@
      "pfad": "/DenkerVita/Udo-Marquardt",
      "leser": 16,
      "aufrufe": 21
-    },
-    {
-     "pfad": "/DenkerVita/Albert-Moukheiber",
-     "leser": 16,
-     "aufrufe": 17
     },
     {
      "pfad": "/Geistesblitz/Christian-Bauckhage-Schon-wieder-Dekaden-vergangen",
@@ -1595,8 +1595,8 @@
     },
     {
      "pfad": "/DenkerVita/Albert-Moukheiber",
-     "leser": 13,
-     "aufrufe": 13
+     "leser": 14,
+     "aufrufe": 14
     },
     {
      "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
@@ -1840,8 +1840,8 @@
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 206,
-     "aufrufe": 206
+     "leser": 207,
+     "aufrufe": 207
     },
     {
      "pfad": "/Zeitgeist/Irina-Scherbakowa-und-Alice-Bota-Erinnern-ist-Widerstand",

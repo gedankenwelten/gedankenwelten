@@ -286,9 +286,9 @@ hooks las als Teenager Fromms *Die Kunst des Liebens* (→ ihre Vita). Ihre Krit
 
 Im selben Podcast sagt Demirović später mit Foucault, Befreiung heiße, „die Bindung an sich selbst zu überwinden“. Das steht quer zu dem, was er an hooks lobt, dem Stolz auf die Herkunft und der Treue zu ihren Werten. Ob das ein Widerspruch ist oder zwei Seiten desselben Wegs, sagt er nicht; die Spannung ist unsere Lesart. Loreys Gedanke, Gesellschaft von den Sorgebeziehungen her zu denken, liegt nah bei hooks' Gemeinschaft der gegenseitigen Hilfe.
 
-### → [[Denker/Thich Nhat Hanh — Die Vier Edlen Wahrheiten#Leiden als Nahrung — und die vier Nährstoffe|Thich Nhat Hanh — Die Vier Edlen Wahrheiten]]
+### → [[Denker/Thich Nhat Hanh — Die Vier Edlen Wahrheiten#Nichts überlebt ohne Nahrung|Thich Nhat Hanh — Die Vier Edlen Wahrheiten]]
 
-hooks nannte Thích Nhất Hạnh einen ihrer Lehrer (→ ihre Vita). Sein achtsamer Konsum und ein Buddhismus, der innere Praxis und Politik nicht trennt, sprechen gegen Demirovićs Vermutung, hooks' Buddhismus lasse sie die Konsequenzen meiden. Ihr Haushaltsbuch und seine vier Nährstoffe fragen beide, was man in sich hineinlässt.
+hooks nannte Thích Nhất Hạnh einen ihrer Lehrer (→ ihre Vita). Sein achtsamer Konsum und ein Buddhismus, der innere Praxis und Politik nicht trennt, sprechen gegen Demirovićs Vermutung, hooks' Buddhismus lasse sie die Konsequenzen meiden. Ihr Haushaltsbuch und seine vier Arten von Nahrung fragen beide, was man in sich hineinlässt.
 
 ### → [[Kultur/ARTE Re — Ein Gymnasium fuer Roma#„Das klingt unfair“|ARTE Re — Ein Gymnasium für Roma]]
 

@@ -372,9 +372,9 @@ Goenka sucht das Ich im eigenen Körper, findet nur Entstehen und Vergehen und s
 
 Auch hier sitzt Scobel einem Zen-Menschen gegenüber. Bei Shukman stehen beide Sätze beisammen: Das Ich, für das man sich hielt, sei „eine Art Erfindung“, und was man finde, sei ein größeres Selbst, das alles einschließt. Das stützt Deguchis Gleichung als Bericht eines Übenden. Shukman fragt sich aber auch, ob die Skandale in manchen Übungsgemeinschaften damit zu tun hatten, dass man dort allein auf das Erwachen setzte. Von dort ist es nicht weit zu Ichikawas Frage.
 
-### → [[DenkerVita/Thich Nhat Hanh#Der Vietnam-Krieg und die Geburt des Engaged Buddhism|Thich Nhat Hanh]]
+### → [[DenkerVita/Thich Nhat Hanh#Der Krieg und der engagierte Buddhismus|Thich Nhat Hanh]]
 
-Ichikawa meint, wer mit den Dingen eins werde, verliere den Boden für die Kritik. Der vietnamesische Zen-Mönch lebte das Gegenbeispiel. Er gründete 1964 einen Hilfsdienst für zerstörte Dörfer, warb in den USA für den Frieden, und beide Kriegsseiten verwiesen ihn des Landes. Ein Einzelner widerlegt Ichikawa nicht. Er zeigt, dass dieselbe Übung auch in den Widerspruch führen kann.
+Ichikawa meint, wer mit den Dingen eins werde, verliere den Boden für die Kritik. Der vietnamesische Zen-Mönch lebte das Gegenbeispiel. Er gründete 1965 einen Hilfsdienst für zerstörte Dörfer, warb in den USA für den Frieden, und beide Kriegsseiten ließen ihn danach nicht mehr ins Land. Ein Einzelner widerlegt Ichikawa nicht. Er zeigt, dass dieselbe Übung auch in den Widerspruch führen kann.
 
 ### → [[Erich Fromm — Psychoanalyse des Faschismus#Der autoritäre Charakter Sadismus und Masochismus|Erich Fromm — Psychoanalyse des Faschismus]]
 

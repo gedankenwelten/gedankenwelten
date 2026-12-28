@@ -231,10 +231,6 @@ Sokrates und Konfuzius als Zeitgenossen der Achsenzeit: beide schreiben selbst n
 
 Schopenhauer baut die Brücke zwischen westlicher und östlicher Philosophie — sein Denken ist tief vom Buddhismus beeinflusst. Konfuzius' Achsenzeit-Genosse Buddha und Schopenhauers pessimistische Willensphilosophie bilden Parallelen: Beide sehen im Begehren die Wurzel des Leidens, beide betonen Mitgefühl. Konfuzius ist der aktivere Gegenpart — er zieht nicht in den Wald, sondern in die Gesellschaft.
 
-### → [[Thich Nhat Hanh — Die Vier Edlen Wahrheiten]]
-
-Konfuzius und Buddha als Achsenzeit-Zeitgenossen: Beide lehren ethische Selbstkultivierung, beide betonen Mitgefühl (Ren/Karuna). Der zentrale Unterschied: Buddha strebt nach Befreiung vom Leiden durch Loslassen, Konfuzius nach Harmonie in der Gesellschaft durch aktives Handeln. Ergänzende, nicht widersprüchliche Wege.
-
 ### → [[Erich Fromm — Haben oder Sein]]
 
 Fromms Seins-Orientierung — Liebe als aktive Praxis, nicht als Besitz — spiegelt Konfuzius' Ren-Konzept. Beide sehen Mitmenschlichkeit als Tätigkeit, nicht als Zustand. Fromms Analyse des Konsumismus als Entfremdung ergänzt Konfuzius' 2.500 Jahre ältere Warnung: Nicht Besitz, sondern Charakter macht den Menschen.

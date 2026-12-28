@@ -179,7 +179,7 @@ Goenka hat Buddhas Lehre in einen 10-Tage-Retreat systematisiert — die Brücke
 
 ### → [[Thich Nhat Hanh — Die Vier Edlen Wahrheiten]]
 
-Thich Nhat Hanh reformuliert exakt die Lehre, die Ziegler vorstellt — aber mit einer entscheidenden Erweiterung: Wo Buddha Leiden diagnostiziert, betont Thay, dass die Bestätigung des Leidens gleichzeitig die Bestätigung des Wohlbefindens ist. Das Interbeing-Konzept ergänzt Buddhas Ichlosigkeit um eine soziale Dimension.
+Dieselben vier Wahrheiten, von einem Zen-Meister an die Tafel geschrieben. Ziegler geht sie der Reihe nach durch und nennt als Wurzel das Begehren. Thich Nhat Hanh liest sie als eine: Wer sagt, dass es Leiden gibt, sagt zugleich, dass es Wohlsein gibt. Und er fragt, womit wir beides füttern.
 
 ### → [[Walther Ziegler — Descartes in 60 Minuten]]
 

@@ -48,6 +48,10 @@ Die Gedankenwelten (luc)
 
 ### Denker
 
+> **28.12.** — [[Denker/Thich Nhat Hanh — Die Vier Edlen Wahrheiten|Thich Nhat Hanh — Die Vier Edlen Wahrheiten]]
+>
+> Was soll am Leiden edel sein? Thich Nhat Hanh stellt die Frage selbst, und der Saal lacht. Dann zeigt er, dass in der ersten Wahrheit des Buddha die drei anderen schon stehen.
+
 > **28.12.** — [[Denker/Antonio Gramsci — Warum wir zustimmen|Antonio Gramsci — Warum wir zustimmen]]
 >
 > Warum halten Menschen eine Ordnung aufrecht, die ihnen schadet? Gramsci fand in arbeitenden Menschen zwei Auffassungen der Welt, eine geliehene und eine eigene. Die eigene bleibt oft stumm.
@@ -64,11 +68,7 @@ Die Gedankenwelten (luc)
 >
 > Philosophie beginnt, wo einem die Worte für die eigene Lage fehlen. Wolfram Eilenberger wirft seinem Fach vor, das vergessen zu haben, und bekommt Widerspruch.
 
-> **27.12.** — [[Denker/Hartmut Rosa — Warum uns die Energie ausgeht|Hartmut Rosa — Warum uns die Energie ausgeht]]
->
-> Eine Scheibe Wurst mehr, ein zugedrücktes Auge: Hartmut Rosa sucht die verlorene Energie nicht im Wellnessurlaub. Er findet sie dort, wo jemand noch entscheiden darf.
-
-> → *37 weitere in* [[Denker]]
+> → *38 weitere in* [[Denker]]
 
 ### Panorama
 

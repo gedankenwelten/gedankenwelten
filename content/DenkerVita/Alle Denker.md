@@ -1358,7 +1358,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Michael Thumann|Michael Thumann]]** — Moskau-Korrespondent der *Zeit*, Jahrgang 1962; *Revanche* (2023), erklärt Putins Politik aus dem Inneren Russlands, nicht als Antwort auf den Westen
 
-**[[DenkerVita/Thich Nhat Hanh|Thich Nhat Hanh]]** — Zen-Meister, Engaged Buddhism, Plum Village; Vier Edle Wahrheiten als Interbeing-Verbund, Sahabhū, Vier Nährstoffe
+**[[DenkerVita/Thich Nhat Hanh|Thich Nhat Hanh]]** — Zen-Meister, Dichter, engagierter Buddhismus, Plum Village; nichts existiert für sich allein, und Schmerz will gehalten werden
 
 **[[DenkerVita/Claudia Traidl-Hoffmann|Claudia Traidl-Hoffmann]]** — Umweltmedizinerin und Allergologin (*1970, Universität Augsburg, Helmholtz Munich), Mitglied im WBGU; erforscht, was Pollen, Schadstoffe und Hitze mit dem Körper machen, und will Vorsorge statt Krankheitssystem
 

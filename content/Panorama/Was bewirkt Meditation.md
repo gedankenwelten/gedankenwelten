@@ -2,7 +2,7 @@
 title: "Was bewirkt Meditation, und woran messen wir das?"
 date: 2026-11-03
 erstellt: 2026-11-03
-aktualisiert: 2026-12-24
+aktualisiert: 2026-12-28
 description: "Der Scanner fand weniger, als versprochen wurde, das Verhalten mehr, als man dachte, und die Nebenwirkungen kamen spät zur Sprache. Drei offene Fragen zur Meditation und zu dem, was sich an ihr messen lässt."
 raetsel: "Der Scanner fand nichts. Die Nachbarn sagen, er sei freundlicher geworden."
 panorama-art: wachsend
@@ -110,6 +110,7 @@ Hilft es schon, ein Gefühl zu erkennen? Das Benennen dämpft im Hirnscanner die
 - **[[Denker/Erich Fromm — Psychologie fuer Nichtpsychologen#Jeden Morgen, bis zum letzten Tag|Erich Fromm]]** (1973): Am besten verbindet man Atem- und Konzentrationsübungen mit der Selbstanalyse, jeden Morgen, bis zum letzten Tag; es gehe darum, sich zu erkennen und von Angst und Gier frei zu werden.
 - **[[Denker/Hartmut Rosa — Warum uns die Energie ausgeht#Was er zur Achtsamkeit sagt|Hartmut Rosa]]:** Der Mensch ist keine Batterie, die man in der Wellnessoase auflädt; wer die Woche über nur Vorgaben ausführt, dem fehle das Handeln unter Menschen. Über Meditation selbst sagt er dort nichts.
 - **[[Denker/Walther Ziegler — Spinoza in 60 Minuten#Verschwindet ein Gefühl, wenn man es versteht?|Baruch de Spinoza]]** (1677): Ein Affekt hört auf, Leidenschaft zu sein, sobald wir ihn klar verstehen. Von Meditation spricht er nicht; sein Weg führt über den Begriff, nicht über die Empfindung.
+- **[[Thich Nhat Hanh — Die Vier Edlen Wahrheiten#Wie lange braucht eine Depression, bis sie geht?|Thich Nhat Hanh]]:** Gehen und Atmen im selben Takt hätten ihn um 1958 aus einer Depression geholt, als die Ärzte nicht weiterwussten. Das ist sein eigener Bericht, und die Erholung dauerte lange.
 
 > [!question] Die Reibung
 > Gegen Angst wirkt der Kurs so gut wie die Tablette, und das ist gut gemessen. Beim Mitgefühl, um das es Ricard und dem Dalai Lama eigentlich geht, zeigt sich die Wirkung vor allem dort, wo der Lehrer mitschreibt und die Vergleichsgruppe nichts tut. *Wirkt Meditation dort am sichersten, wo sie am wenigsten von dem will, wofür die Traditionen sie erfunden haben?*
@@ -163,6 +164,7 @@ Und es gibt einen zweiten Schaden, den keine Studie misst: den an der Absicht. W
 | 24.12.2026 | [[Denker/Erich Fromm — Psychologie fuer Nichtpsychologen#Kann man sich selbst auf die Schliche kommen?\|Erich Fromm — Psychologie für Nichtpsychologen]] | Was sich ändert: Selbsterkenntnis als These (Carlson 2013), Gedächtnis ja, Wahrnehmung nein (Baird 2014), Körperbeobachtung und Selbsturteil (Schmidt 2019) · nur hier im Panorama: Entfremdung nach kurzer Übung (Thakur & Baumann 2024) · Fromm als Stimme |
 | 24.12.2026 | [[Denker/Hartmut Rosa — Warum uns die Energie ausgeht#Hilft Achtsamkeit gegen Burnout?\|Hartmut Rosa — Warum uns die Energie ausgeht]] | Was sich ändert: Achtsamkeit gegen Burnout (Lin 2026, Esperança 2026, Panagioti 2017, Fleming 2024); Rosa als Stimme |
 | 24.12.2026 | [[Denker/Walther Ziegler — Spinoza in 60 Minuten#Verschwindet ein Gefühl, wenn man es versteht?\|Walther Ziegler — Spinoza in 60 Minuten]] | Was sich ändert: Gefühle benennen (Lieberman 2007, Torre & Lieberman 2018, Widerspruch Nook 2021), umdeuten (Webb 2012); Spinoza als Stimme |
+| 28.12.2026 | [[Thich Nhat Hanh — Die Vier Edlen Wahrheiten#Wie lange braucht eine Depression, bis sie geht?\|Thich Nhat Hanh — Die Vier Edlen Wahrheiten]] | Was sich ändert: wie lange eine Depression dauert (Spijker 2002, ten Have 2017), nur dort in der Note; Thich Nhat Hanh als Stimme |
 
 Beim Anlegen am 03.11.2026 kamen hinzu: Fox 2014, Valk 2017, Goyal 2014, Galante 2021, Hoge 2022, Kuyken 2016, Kreplin 2018, Goldberg 2021, Britton 2021, Schlosser 2019, Lindahl 2017.
 

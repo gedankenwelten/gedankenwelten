@@ -4644,6 +4644,10 @@ tags:
 | **Vortrag / Video** | [The Four Noble Truths — Teaching by Thich Nhat Hanh](https://www.youtube.com/watch?v=dy-RI3FrdGA) |
 | **Notiz** | [[Thich Nhat Hanh — Die Vier Edlen Wahrheiten]] |
 | **Transkript** | `Gedankenwelten/Transkripte/ThichNhatHanh_FourNobleTruths_Transkript.txt` |
+| **Ganzer Vortrag** | [The Art of Suffering Retreat, zweiter Vortrag, 27.08.2013](https://www.youtube.com/watch?v=bAbTMS-WEgM) |
+| **Biografie** | [Plum Village, Extended Biography (2020)](https://plumvillage.org/wp-content/uploads/2022/01/TNH-Extended-Biography-with-footnotes.pdf) · [Kings Brief vom 25.01.1967](https://plumvillage.org/letter-from-dr-martin-luther-king-jr-nominating-thich-nhat-hanh-for-the-nobel-peace-prize-in-1967) · Nachrufe: [NPR](https://www.npr.org/2022/01/21/1074977884/thich-nhat-hanh-dead), [Tricycle](https://tricycle.org/article/thich-nhat-hanh-dies/) |
+| **Lehrrede** | [Saṃyutta Nikāya 12.63 (SuttaCentral)](https://suttacentral.net/sn12.63/en/sujato) |
+| **Studien** | [Spijker u. a. 2002](https://doi.org/10.1192/bjp.181.3.208) · [ten Have u. a. 2017](https://doi.org/10.1111/acps.12753) (Dauer von Depressionen) |
 
 ---
 
