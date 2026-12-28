@@ -147,7 +147,7 @@ Dazwischen liegt ein Drittes, die Sehnsucht nach einem, der es richtet. Bei wirt
 **Die Stimmen**
 
 - **[[Der Entscheidende Punkt — Nach den Landtagswahlen#Denkzettel ist ein zu blasses Wort|Hans Jessen]]:** „Denkzettel“ ist ihm zu blass; es sei tiefsitzende Frustration, der Wunsch, es denen zu zeigen, egal wie destruktiv. Die Zahl, auf die er sich stützt, ist im Faktencheck korrigiert.
-- **[[Der Entscheidende Punkt — Nach den Landtagswahlen#Die Hoffnungspartei|Marina Kormbaki]]:** Die AfD ist zur Hoffnungspartei geworden; „das ist nicht nur Affekt, die Leute machen sich schon auch Gedanken“.
+- **[[Der Entscheidende Punkt — Nach den Landtagswahlen#Die Hoffnungspartei|Marina Kormbaki]]:** In Schwerin nannten ihr AfD-Wähler Gründe, von der Ukraine-Hilfe bis zum russischen Gas. „Das ist nicht nur Affekt. Die Leute machen sich schon auch Gedanken.“
 - **[[StreitClub — Extremismus und der Schutz der Demokratie#Der Streit über die Wähler|Michel Friedman]]:** Wähler sind mündig; wer eine Partei wählt, will ihr Macht geben, und die AfD sagt offen, was sie vorhat.
 - **[[Philip Manow — Autoritäre Zeiten: Die Macht der Wähler#Souveränitätsverlust → Protestwahl Die strukturelle Diagnose|Philip Manow]]:** Protestwahl ist ein rationales Signal an eine Mitte, die keine Alternativen mehr anbietet, weil die Entscheidungen nach Brüssel und Straßburg abgewandert sind.
 - **[[Amlinger und Nachtwey — Zerstoerungslust demokratischer Faschismus#Das blockierte Leben|Amlinger & Nachtwey]]:** Wer sein Leben als blockiert erlebt, holt nach dem Erdrutsch den Bagger, auch wenn dabei noch mehr kaputtgeht.
@@ -372,7 +372,7 @@ Müssen die Demokraten die Zukunft zurückholen? So sagt es Robert Habeck: Das W
 - **[[Susan Neiman — Nennen wir es boese#Gerechtigkeit ist das Gegenteil von böse|Ulrike Winkelmann]]:** Moralisches Reden ist meist konservative Ermahnung des Einzelnen; links gehe es um Verhältnisse und Gesetze.
 - **[[Carsten Brosda — Naechste Demokratie#Concordia mit dem Hobel|Carsten Brosda]]** (zum Wort): Gerechtigkeit hat etwas Transaktionales; er setzt auf Solidarität, „manche Dinge gehören sich“.
 - **[[Gilda Sahebi und Arne Semsrott — GCA 35 Selbstzerstörung der Sozialdemokratie#Das Erbe des Dritten Weges Ideologie als Schimpfwort|Tarik Abou-Chadi]]:** Seit Blair und Schröder betreiben Sozialdemokraten Valenzpolitik statt Vision; die Sprache der Klasse haben die Rechten übernommen.
-- **[[Der Entscheidende Punkt — Nach den Landtagswahlen#Die Hoffnungspartei|Marina Kormbaki]]:** Die AfD ist zur „Hoffnungspartei“ geworden; bei Siegmunds „Zukunft“ jubelt der Platz, die Regierenden klingen verzagt.
+- **[[Der Entscheidende Punkt — Nach den Landtagswahlen#Die Hoffnungspartei|Marina Kormbaki]]:** Bei Siegmunds „Zukunft“ jubelt der Platz, die Regierenden klingen verzagt. Hans Jessen zitiert dazu Thomas de Maizière: Die AfD sei zu einer „Hoffnungspartei“ geworden.
 - **[[Martin Oetting — Faschismus stoppen mit der Wahrheit#Gewinnt man mit der Wahrheit?|Martin Oetting]]:** Mit Ehrlichkeit und Mut kann man Wahlen gewinnen, wie Brandt 1972; Habeck habe nur schlecht vermittelt, und für die, die Wahrheit suchen, gründet er System Delta.
 
 - **[[Zeitgeist/taz Bundestalk — Wie viel Macht bleibt Trump nach den Midterms#Die Spaltung bleibt|Barbara Junge]]** (Midterms 2026): Glaubwürdigkeit vor Ort, an Themen wie den Rechenzentren, sei wichtiger als eine gemeinsame Vision. Sebastian Moll will mit Quinn Slobodian über das Nein hinaus, Bernd Pickert setzt auf populäre Gesetze statt Untersuchungsausschüsse.
@@ -586,3 +586,6 @@ Die Pogrome, mit denen Voigtländer und Voth rechnen, von nahem. Der Historiker 
 > - Aly zeigt, dass die Zustimmung 1933 mit Sozialpolitik gekauft war, Hensel fordert heute mehr Sozialpolitik gegen die AfD. *Wie unterscheidet sich Fürsorge, die eine Demokratie stärkt, von Fürsorge, die Gefolgschaft kauft?*
 > - Die Forschung findet Einstellungen, die sechs Jahrhunderte überdauern, und Wählerschaften, die in zehn Jahren von Protest zu Überzeugung wandern. *Was davon ist Schicksal, was ist Entscheidung — und wer entscheidet, was man Menschen noch zutrauen darf?*
 > - Wer nach dem Warum fragt, riskiert zu entschuldigen, wer es nicht tut, riskiert, nicht zu verstehen. *Wo verläuft für mich die Grenze zwischen Verstehen und Verständnis?*
+
+> [!note] Korrekturnotiz, 28.12.2026
+> Das Wort „Hoffnungspartei“ stand hier zweimal bei Marina Kormbaki. Es kommt von Thomas de Maizière, und zitiert hat es Hans Jessen.

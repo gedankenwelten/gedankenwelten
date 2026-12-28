@@ -3,6 +3,15 @@ title: Known Speakers — DenkerVita Index
 tags: [meta]
 ---
 
+## Marlene Engelhorn
+**Status:** ✓ Vollanalyse → [[DenkerVita/Marlene Engelhorn]]
+
+## Daniel Markovits
+**Status:** ✓ Vollanalyse → [[DenkerVita/Daniel Markovits]]
+
+## Hans-Jürgen Völz
+**Status:** ✓ Vollanalyse → [[DenkerVita/Hans-Jürgen Völz]]
+
 ## Lia Becker
 **Status:** ✓ Vollanalyse → [[DenkerVita/Lia Becker]]
 

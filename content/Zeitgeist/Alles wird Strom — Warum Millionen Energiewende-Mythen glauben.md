@@ -331,7 +331,7 @@ Was Robin „die fiese Umgebung“ nennt, hat eine Oxford-Studie an einem einzig
 
 ### → [[Akkudoktor — Lanz und die Energiewende]]
 
-Hier steht Felix' Talkshow-Bild als konkreter Fall: Altmaier sagt bei Lanz „8 Prozent“, und niemand am Tisch widerspricht. Andreas Schmitz' Primärenergie-Falle ist die Rückseite der Wirkungsgrad-Leiter von der Kerze bis zur Wärmepumpe: Je effizienter die neue Technik arbeitet, desto kleiner wird ihr Anteil in der Statistik. Beide Notes zusammen zeigen, wie sich ein Effizienzgewinn als Stillstand erzählen lässt.
+Hier steht Felix' Talkshow-Bild als konkreter Fall: Markus Lanz nennt in seiner Sendung „8 Prozent“ und meint nur Wind und Sonne, gemessen am gesamten Energiebedarf. Andreas Schmitz' Primärenergie-Falle ist die Rückseite der Wirkungsgrad-Leiter von der Kerze bis zur Wärmepumpe: Je effizienter die neue Technik arbeitet, desto kleiner wird ihr Anteil in der Statistik. Beide Notes zusammen zeigen, wie sich ein Effizienzgewinn als Stillstand erzählen lässt.
 
 ### → [[Felix Goldbach (MoneyForFuture) — Batteriespeicher und die ignorierte Lösung der Energiewende|Felix Goldbach — Batteriespeicher]]
 

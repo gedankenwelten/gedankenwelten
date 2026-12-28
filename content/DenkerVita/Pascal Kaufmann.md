@@ -44,8 +44,6 @@ Im Juli 2023 wurde AlpineAI in Davos ins Handelsregister eingetragen ([Zefix, Al
 
 Im Mai 2026 saß er auf der re:publica in Berlin neben Nicole Büttner, Unternehmerin und, wie die Moderation sie vorstellte, Generalsekretärin der FDP, im Panel „Europas KI-Zukunft: Gefangen im Lock-in oder souverän dank Wettbewerb?“; Partner der Session war die Friedrich-Naumann-Stiftung für die Freiheit ([Video und Beschreibung](https://www.youtube.com/watch?v=Vp9rtv5cWgw)). Büttner erwähnte dort, er sei im AI House, das während des Weltwirtschaftsforums in Davos stattfindet, schon Gast und Referent gewesen ([▶ 3:50](https://www.youtube.com/watch?v=Vp9rtv5cWgw&t=230)).
 
-Er tritt als Unternehmer und Redner auf; Privates gehört nicht hierher.
-
 ---
 
 ## Öffentliche Arbeit, Kanäle & Engagement

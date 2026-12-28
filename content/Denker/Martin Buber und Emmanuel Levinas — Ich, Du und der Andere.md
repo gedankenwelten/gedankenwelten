@@ -87,7 +87,7 @@ Daraus wächst über Jahrzehnte eine kleine Lehre vom Gespräch. In *Zwiesprache
 
 Man liest das 1932 geschrieben und denkt an jede Talkshow, jeden Kommentarstrang, an die eigenen Gespräche, in denen man schon die Antwort formuliert, während der andere noch spricht.
 
-[▶ 16:27](https://www.youtube.com/watch?v=BYqyNSC7gl8&t=987) — Wichtig ist, was Buber *nicht* verlangt. Das echte Gespräch ist keine Harmonie. Wer den anderen als Partner annimmt, bestätigt ihn in seinem Anderssein — und dieses Bestätigen, zitiert Wiese aus den *Elementen des Zwischenmenschlichen*, *„bedeutet keineswegs schon ein Billigen"*. Wo immer ich gegen den anderen stehe: Indem ich ihn als Partner echten Gesprächs annehme, habe ich zu ihm als Person Ja gesagt.
+[▶ 16:27](https://www.youtube.com/watch?v=BYqyNSC7gl8&t=987) — Wichtig ist, was Buber *nicht* verlangt. Das echte Gespräch ist keine Harmonie. Wer den anderen als Partner annimmt, bestätigt ihn in seinem Anderssein — und dieses Bestätigen, zitiert Wiese aus den *Elementen des Zwischenmenschlichen*, *„bedeutet keineswegs schon eine Billigung"*. Wo immer ich gegen den anderen stehe: Indem ich ihn als Partner echten Gesprächs annehme, habe ich zu ihm als Person Ja gesagt.
 
 > [!question] Weitergedacht
 > Buber trennt das Ja zur Person vom Ja zur Meinung. *Aber hält diese Trennung, wenn die Meinung des anderen meine Existenz bestreitet?* Wo endet das Bestätigen, und wo beginnt der Verrat an denen, über die gesprochen wird?
@@ -177,7 +177,7 @@ Am Ende bedauern beide, dass die zwei Männer den Dialog nicht geführt haben, d
 > Quelle: [Wikipedia, mit Dekret JO 19.04.1931](https://de.wikipedia.org/wiki/Emmanuel_Levinas) · [Pallottiner — Emmanuel Lévinas (Silvia Richter)](https://www.pallottiner.org/emmanuel-levinas/) · [Heidelberger Jahrbücher 27 (1983)](https://link.springer.com/book/10.1007/978-3-642-82084-7)
 
 > [!success] Bestätigt — Bubers Zitate und der Friedenspreis
-> Die Zitate aus *Ich und Du* (1923) stimmen wörtlich, ebenso die drei Gesprächsformen aus *Zwiesprache* samt dem „dialogisch verkleideten Monolog" und das Bestätigen, das „keineswegs schon ein Billigen" ist (*Elemente des Zwischenmenschlichen*). Der Friedenspreis des Deutschen Buchhandels wurde am 27. September 1953 in der Paulskirche verliehen, die Rede hieß „Das echte Gespräch und die Möglichkeiten des Friedens". Jüdische Zeitungen im Ausland kritisierten die Annahme scharf.
+> Die Zitate aus *Ich und Du* (1923) stimmen wörtlich, ebenso die drei Gesprächsformen aus *Zwiesprache* samt dem „dialogisch verkleideten Monolog" und das Bestätigen, das „keineswegs schon eine Billigung" ist (*Elemente des Zwischenmenschlichen*). Der Friedenspreis des Deutschen Buchhandels wurde am 27. September 1953 in der Paulskirche verliehen, die Rede hieß „Das echte Gespräch und die Möglichkeiten des Friedens". Jüdische Zeitungen im Ausland kritisierten die Annahme scharf.
 > Quelle: [Buber, Ich und Du (Volltext, PDF)](https://jochenteuffel.com/wp-content/uploads/2022/10/buber-ich-und-du.pdf) · [Friedenspreis — Martin Buber 1953](https://www.friedenspreis-des-deutschen-buchhandels.de/alle-preistraeger-seit-1950/1950-1959/martin-buber)
 
 > [!success] Bestätigt — Rosenzweigs „Krüppel"
@@ -191,6 +191,9 @@ Am Ende bedauern beide, dass die zwei Männer den Dialog nicht geführt haben, d
 > [!success] Bestätigt — Celan zwischen Buber und Levinas
 > *„ich bin du, wenn ich ich bin"* steht in *Lob der Ferne* (zuerst 1948, dann *Mohn und Gedächtnis*, 1952). Am 13. September 1960 besuchte Celan Buber in dessen Pariser Hotel und ging enttäuscht — *„Celan's vital need, to hear some echo of his plight, Buber could not or would not grasp"* (Felstiner). Die *Meridian*-Stelle stimmt wörtlich (Darmstadt, 22. Oktober 1960). Levinas' „Paul Celan. De l'être à l'autre" erschien 1972, 1976 in *Noms propres*. Und 1974 setzte Levinas genau Celans Zeile als Motto über das Kapitel „La substitution" von *Autrement qu'être*.
 > Quelle: [J. M. Coetzee über Felstiner, NYRB 2001](https://www.nybooks.com/articles/2001/07/05/in-the-midst-of-losses/) · [Celan, Büchnerpreis-Rede 1960 — Deutsche Akademie](https://www.deutscheakademie.de/de/auszeichnungen/georg-buechner-preis/paul-celan/dankrede) · [„Le poème va vers l'autre". Levinas lecteur de Paul Celan (Poésie 2020)](https://shs.cairn.info/revue-poesie-2020-4-page-163?lang=fr)
+
+> [!note] Korrekturnotiz, 28.12.2026
+> Bubers Satz endet mit „eine Billigung“, nicht mit „ein Billigen“, wie es hier zweimal stand ([▶ 16:27](https://www.youtube.com/watch?v=BYqyNSC7gl8&t=987)).
 
 ---
 

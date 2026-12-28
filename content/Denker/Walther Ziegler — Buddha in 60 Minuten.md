@@ -65,7 +65,7 @@ Was folgt, ist die konsequenteste Lebensumkehr der Philosophiegeschichte. Sechs 
 Die Pointe ist nicht pessimistisch, sondern diagnostisch: Verdrängen ändert nichts. „Diese edle Wahrheit vom Leiden muss *erkannt* werden" — das ist die Voraussetzung, nicht schon die Lösung. Ziegler macht die Allgegenwart des Dukkha am Beispiel unerfüllter Lebenswünsche greifbar: Schauspielschüler ohne Engagement, unerfüllte Kinderwünsche, nie gefundene Traumpartner. Leiden besteht nicht nur im Verlust, sondern auch im Nicht-Erreichen.
 
 > [!note] Eigene Einschätzung
-> Die Diagnose „Leben heißt Leiden" klingt für westliche Ohren zunächst wie blanker Pessimismus — tatsächlich ist sie das Gegenteil von Resignation. Wer das Leiden als Daseinsfaktor *anerkennt*, hört auf, gegen Windmühlen zu kämpfen. Das erinnert an die stoische *amor fati*, geht aber weiter: Die Stoiker akzeptieren das Schicksal, Buddha will über den Mechanismus *hinaus*.
+> Die Diagnose „Leben heißt Leiden" klingt für westliche Ohren zunächst wie blanker Pessimismus — tatsächlich ist sie das Gegenteil von Resignation. Wer das Leiden als Daseinsfaktor *anerkennt*, hört auf, gegen Windmühlen zu kämpfen. Das erinnert an die Stoiker, die rieten, das Schicksal zu wollen, wie es kommt (*amor fati* hat das erst Nietzsche genannt), geht aber weiter: Die Stoiker akzeptieren das Schicksal, Buddha will über den Mechanismus *hinaus*.
 
 ---
 

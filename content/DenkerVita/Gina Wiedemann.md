@@ -42,8 +42,6 @@ Auch außerhalb der eigenen Kanäle spricht sie über diese Arbeit. Beim Museums
 
 Im Mai 2026 stand sie mit Lilith Roska auf der re:publica in Berlin. Die beiden stellten sich als „das Social-Media-Team der Arolsen Archives“ vor ([Session-Seite](https://re-publica.com/de/session/zahlen-memes-emojis-wie-rechtsextreme-geschichte-auf-social-media-umdeuten)). Wiedemann begrüßte das Publikum, Roska erklärte die Codes. Ab der Folie „Ja, und was jetzt?“ übernahm Wiedemann: was jeder Einzelne tun kann, was die Plattformen tun müssen. In der Fragerunde beantwortete sie die meisten Fragen, darunter eine nach dem einsamen Pinguin aus einem Film von Werner Herzog, den Rechte gerade zum Bild für den Ausstieg aus dem Mainstream umdeuten. „Mir tut es ein bisschen leid um den Pinguin, muss ich ganz ehrlich sagen“ ([▶ 20:12](https://www.youtube.com/watch?v=DwCDRlstETI&t=1212)).
 
-Sie tritt als Fachstimme ihres Hauses auf; Privates gehört nicht hierher.
-
 ---
 
 ## Öffentliche Arbeit, Kanäle & Engagement

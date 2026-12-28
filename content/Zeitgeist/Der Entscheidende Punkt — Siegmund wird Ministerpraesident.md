@@ -46,7 +46,7 @@ Quelle: [DER ENTSCHEIDENDE PUNKT: Siegmund (AfD) neuer Ministerpräsident in Sac
 > **Albrecht von Lucke** (*1967, Ingelheim am Rhein*) — Publizist, Volljurist und Politologe, seit 2003 Redakteur der *Blätter für deutsche und internationale Politik*. An diesem Tag war er schon im ZDF und in der Phoenix-Runde.
 > → [[DenkerVita/Albrecht von Lucke|DenkerVita]]
 >
-> **Hans Jessen** (*1949, Barsinghausen*) — Fernsehjournalist, lange ARD-Hauptstadtkorrespondent, zuletzt Chef vom Dienst des *Berichts aus Berlin*. Seit 2014 der „Alterspräsident“ bei Jung & Naiv.
+> **Hans Jessen** (*1949, Barsinghausen*) — Fernsehjournalist, lange ARD-Hauptstadtkorrespondent, zuletzt Chef vom Dienst des *Berichts aus Berlin*. Seit 2014 im Ruhestand, heute der „Alterspräsident“ bei Jung & Naiv.
 > → [[DenkerVita/Hans Jessen|DenkerVita]]
 >
 > **Tilo Jung** (*1985, Malchin*) — Gründer von *Jung & Naiv*, moderiert die Runde und legt seine linke Haltung offen.

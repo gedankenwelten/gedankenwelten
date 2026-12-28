@@ -273,7 +273,7 @@ Einer der Indikatoren neben dem BIP, für 134 Länder berechnet: Deutschland err
 
 ### → [[Denker/Heiner Flassbeck — Nachfragekrise und Schuldenlogik]]
 
-Flassbeck zeigt keynesianisch präzise die Unmöglichkeit, in Nachfragekrisen sparen zu können — exakt das, was Trugers Schuldenbremsen-Kritik ökonomisch verlangt. Die mathematische Logik der sektoralen Finanzierungssalden bestätigt: Die „Schwarze Null" ist nicht nur falsch, sondern mathematisch unmöglich.
+Flassbeck rechnet mit den Salden der Sektoren: Einer spart nur, wenn sich ein anderer verschuldet. Wollen Haushalte und Unternehmen zugleich sparen, bleibt nach seiner Rechnung der Staat, sofern nicht das Ausland die Schulden macht.
 
 
 ### → [[Zeitgeist/Heiner Flassbeck — Deutschlands groesstes Tabu]]
@@ -283,19 +283,19 @@ Das Tabu-Gespräch ergänzt Trugers institutionelle Schuldenbremsen-Analyse um d
 
 ### → [[Denker/Heiner Flassbeck — Merz Rentenluege und globale Ungleichheit]]
 
-Konkrete Policy-Versagen (Sparparadoxon bei Renten): Wenn die Schwarze Null heilig ist, scheitert auch Rentenreform an der Dogmatik. Göpel/Truger: Das ist das Paradoxon des Spardogmas.
+Flassbeck wendet denselben Gedanken auf die Rente an: Wer für das Alter Kapital ansparen soll, braucht jemanden, der sich das Geld leiht. Dass das auch gegen starre Schuldengrenzen spricht, ist unsere Verbindung.
 
 **Soziale Folgen & Ungleichheit:**
 
 
 ### → [[Zeitgeist/Christoph Butterwegge — Armut NEU DENKEN]]
 
-Butterwegge dokumentiert die *sozialen Folgen* der Austeritätspolitik (Armutsgefährdung, Lebenserwartungslücke); Göpel/Truger analysieren die *ökonomische Logik* dahinter. Wer nicht investiert, produziert strukturell Armut.
+Butterwegge fragt, wer in einem reichen Land arm ist und was das mit den Menschen macht. Göpel und Truger fragen, warum die übliche Kennzahl davon so wenig zeigt.
 
 
 ### → [[Denker/Martyna Linartas — Unverdiente Ungleichheit]]
 
-Linartas belegt: Mit der Normalisierung des Neoliberalismus stieg der Erbschaftsanteil am Vermögen wieder über 50%. Das ist das Ergebnis von Jahrzehnten Nichtinvestition — genau die Politik, die Truger kritisiert. Vermögenstheoretisch + Einkommensperspektive + Fiskalkritik = Anatomie der Ungleichheit.
+Linartas verfolgt, wie viel vom Vermögen geerbt und wie viel erarbeitet ist, und führt die Verschiebung auf gesunkene Steuern zurück. Truger kommt am Ende auf denselben Hebel: Wenn Lenkungssteuern wirken und darum weniger einbringen, müsse der Staat sich anders finanzieren, vor allem über die Erbschaftsteuer.
 
 **Philosophie des Wirtschaftens:**
 
@@ -326,7 +326,7 @@ Ebenfalls NEU-DENKEN-Serie, fokussiert auf Macht und institutionelle Transformat
 
 ### → [[Zeitgeist/Adam Tooze — Pentagon vs. Anthropic]]
 
-Tooze zeigt die geopolitische Doppelmoral: Massive Staatsausgaben für Militär und KI-Monopole, während Sozialausgaben an die dogmatische Schuldenbremse scheitern. Das ist Goepels Transformationsproblem konkretisiert: Wachstum wofür?
+Tooze beschreibt, wohin Staatsgeld gerade fließt, in Militär und KI. Göpels Frage „Wachstum wofür?“ lässt sich daneben gut stellen, die Verbindung ist unsere.
 
 **Vertiefung:**
 
@@ -374,7 +374,7 @@ Truger und Fratzscher stehen dicht beieinander: heterodox in der Sache, reformer
 
 ### → [[Heiner Flassbeck — Die Wahrheit ueber Staatsschulden]]
 
-Flassbeck liefert die makroökonomische Grundlage für Trugers Position: Wenn der private Sektor spart, muss der Staat die Zinslast tragen — das ist kein Problem, sondern logische Notwendigkeit.
+Zehn Minuten über die Frage, wer die Zinsen bezahlt, von denen Sparer leben. Für Flassbeck bleibt am Ende nur der Staat; die Note zeigt auch, wo diese Logik an Grenzen stößt.
 
 
 ### → [[Michael Sterner — Energiewende-Studie und Reiche-Blockade]]
@@ -446,3 +446,5 @@ Hier stehen sich die beiden Lager gegenüber, zwischen denen Truger nicht wähle
 
 ---
 
+> [!note] Korrekturnotiz, 28.12.2026
+> Sechs Sätze in den Verbindungen waren zugespitzt. Dass eine „Schwarze Null“ mathematisch unmöglich sei, hat hier niemand gezeigt. Und dass heute mehr Vermögen geerbt wird, führt Martyna Linartas auf gesunkene Steuern zurück, nicht auf fehlende Investitionen, wie wir geschrieben hatten.

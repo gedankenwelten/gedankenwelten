@@ -108,7 +108,7 @@ Ben fragt bei [▶ 57:49](https://www.youtube.com/watch?v=Tlj7LbR_c6g&t=3469), w
 
 Das ist die einzige nukleare Stelle in 66 Minuten. Die Wörter „Atomschlag" oder „Atomwaffen" fallen nirgends. Was fällt, ist die Bauform: noch nicht bereit — es gibt Doktrinen dafür — unsere Geduld ist endlich, unmittelbar hinter dem Satz, der deutsches Gebiet zum legitimen Ziel erklärt. Jedes Glied für sich ist bestreitbar, die Kette ist es nicht.
 
-Kormbakis Wiedergabe stimmt in der Sache und übertreibt in einem Wort. „Unverhohlen" ist die Drohung gerade nicht — sie ist verhohlen konstruiert, jedes Wort einzeln dementierbar. Genau darin liegt das diplomatische Handwerk: unmissverständlich adressiert und wörtlich nie gesagt.
+Kormbakis Wiedergabe stimmt in der Sache und ist in einem Wort zu scharf. „Ziemlich unverhohlen“, wie sie sagt, ist die Drohung gerade nicht — sie ist verhohlen konstruiert, jedes Wort einzeln dementierbar. Genau darin liegt das diplomatische Handwerk: unmissverständlich adressiert und wörtlich nie gesagt.
 
 Zwei Dinge fehlen der Runde dabei. Die härtere Stelle liegt woanders, näher am Sendungsthema: Zum Leipziger Vorfall sagt Netschajew bei [▶ 17:39](https://www.youtube.com/watch?v=Tlj7LbR_c6g&t=1059) *„Hätten wir wirklich gewollt, in Leipzig etwas anzurichten — das könnte, wie Sie ganz bestimmt wissen, ganz anders aussehen."* Ein Satz, der bestreitet und droht in derselben Bewegung. Und das Framing stammt nicht erst aus dem Presseclub: Der Kanal selbst schneidet den Nuklearsatz in die ersten fünfzehn Sekunden.
 
@@ -249,7 +249,7 @@ Im „Presseclub nachgefragt" verschiebt sich der Ton merklich — die Sorge kom
 > Quelle: [ZEIT — Medwedew: Deutschland verdient direkte Angriffe](https://www.zeit.de/news/2026-09/02/medwedew-deutschland-verdient-direkte-angriffe) · [Medwedews Post auf Telegram](https://t.me/medvedev_telegram/659)
 
 > [!success] Bestätigt — KRITIS-Dachgesetz, mit Präzisierung
-> Der Bundestag verabschiedete das KRITIS-Dachgesetz am 29. Januar 2026, der Bundesrat stimmte am 6. März zu; verkündet wurde es im März 2026. Kormbakis erste Formulierung („wesentliche Teile noch nicht in Kraft getreten") ist unscharf, ihre Selbstkorrektur zwei Sätze später trifft es: Das Gesetz gilt, aber die entscheidenden Konkretisierungen — wer überhaupt Betreiber kritischer Infrastruktur ist — wurden auf noch ausstehende Rechtsverordnungen vertagt. Ihre Pointe gegen Dobrindts „Masterplan" steht damit.
+> Der Bundestag verabschiedete das KRITIS-Dachgesetz am 29. Januar 2026, der Bundesrat stimmte am 6. März zu; verkündet wurde es im März 2026. Kormbakis erste Formulierung („wesentliche Teile noch nicht in Kraft getreten") ist unscharf, was sie gleich danach erklärt, trifft es: Das Gesetz gilt, aber die entscheidenden Konkretisierungen — wer überhaupt Betreiber kritischer Infrastruktur ist — wurden auf noch ausstehende Rechtsverordnungen vertagt. Ihre Pointe gegen Dobrindts „Masterplan" steht damit.
 > Quelle: [Bundesgesetzblatt I 2026 Nr. 66 (16.03.2026)](https://www.recht.bund.de/bgbl/1/2026/66/regelungstext.pdf) · [GÖRG — KRITIS-Dachgesetz tritt in Kraft](https://www.goerg.de/de/aktuelles/veroeffentlichungen/09-03-2026/kritis-dachgesetz-neuer-bundeseinheitlicher-rechtsrahmen-fuer-den-physischen-schutz-kritischer-infrastrukturen-tritt-in-kraft)
 
 > [!success] Bestätigt — Prozess in Vilnius
@@ -278,6 +278,9 @@ Im „Presseclub nachgefragt" verschiebt sich der Ton merklich — die Sorge kom
 
 > [!note] Korrigiert am 03.11.2026
 > Beim Nachprüfen am Transkript und an den Quellen haben wir eigene Fehler berichtigt: Die „Selbstfessel" der Regierung benennt Diehl, nicht Kormbaki. Zuschauer Gornik hält den Krieg für ein *singuläres* Ereignis — hier stand das Gegenteil. Die „Eigene Einschätzung" zu Nord Stream sprach Gurkov dieselbe Waage für beide Fälle zu; er legt zwei an. Im Faktencheck stand, eine DNA-Spur verbinde einen Verdächtigen mit einem Brandanschlag in Łódź; die DNA-Treffer lagen in Litauen und Finnland, die Spur nach Łódź kam erst im Oktober und nicht über DNA. Dazu kleinere Korrekturen (Anklagedatum Nord Stream, Wortlaut der Anklage, Goethe-Standorte, Uniper-Zeitraum, Gates-Zitat, Quellen zum Vilnius-Prozess).
+
+> [!note] Korrekturnotiz, 28.12.2026
+> Im Text fehlte das „ziemlich“ vor Marina Kormbakis „unverhohlen“. Und im Faktencheck stand, sie korrigiere sich beim KRITIS-Dachgesetz selbst; sie erläutert dort nur, was sie meint.
 
 ---
 

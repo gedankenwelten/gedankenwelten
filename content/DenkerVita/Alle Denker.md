@@ -16,6 +16,14 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## A
 
+**[[DenkerVita/Ami Ayalon|Ami Ayalon]]** — früher Marinechef und Direktor des Schin Bet (geb. 1945); Israel habe seinen Krieg 2002 gewonnen und weigere sich, den Sieg zu sehen
+
+**[[DenkerVita/Carolin Amlinger|Carolin Amlinger]]** — Soziologin und Literaturwissenschaftlerin (geb. 1984), Universität Basel; mit Oliver Nachtwey über die Lust an der Zerstörung und einen gekränkten Freiheitsbegriff
+
+**[[DenkerVita/Theodor W. Adorno|Theodor W. Adorno]]** — Philosoph, Soziologe und Musiktheoretiker (1903–1969), Mitbegründer der Kritischen Theorie; „Es gibt kein richtiges Leben im falschen“
+
+**[[DenkerVita/Xavier Abu Eid|Xavier Abu Eid]]** — palästinensischer Politikwissenschaftler (geb. 1985 in Santiago de Chile), früher Berater der PLO; verlangt Rechenschaft von Netanjahu wie von der Hamas-Führung
+
 **[[DenkerVita/Tariq Ali|Tariq Ali]]** — Britisch-pakistanischer Schriftsteller und Aktivist (*1943 in Lahore), Redner gegen den Vietnamkrieg, Mitgründer der Stop the War Coalition, im Redaktionskomitee der *New Left Review*; fünf Romane über die Geschichte des Islam (*Im Schatten des Granatapfelbaums*), *Winston Churchill: His Times, His Crimes* (2022)
 
 **[[DenkerVita/Jim Al-Khalili|Jim Al-Khalili]]** — Theoretischer Physiker (*1962 in Bagdad), Emeritus der University of Surrey, seit 2011 Gastgeber von *The Life Scientific* (BBC Radio 4); sucht Quanteneffekte im Lebendigen und hält den Zweifel für die Stärke der Wissenschaft; *Im Haus der Weisheit* (2011), *Der Quantenbeat des Lebens* (2015)
@@ -117,6 +125,10 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Ilham Alijew|Ilham Alijew]]** — Aserbaidschans Präsident seit 2003, Nachfolger seines Vaters; nennt Öl ein Geschenk Gottes und unterschrieb mit Armenien die Washingtoner Friedenserklärung
 
 ## B
+
+**[[DenkerVita/Alena Buyx|Alena Buyx]]** — Ärztin und Philosophin, bis 2024 Vorsitzende des Deutschen Ethikrats; stellt der Autonomie die Solidarität zur Seite
+
+**[[DenkerVita/Bennet Brämer|Bennet Brämer]]** — Rechtsanwalt (geb. 1987 in Hennigsdorf), seit dem 8. Dezember 2026 Justizminister der AfD-Regierung in Sachsen-Anhalt
 
 **[[DenkerVita/Christoph Bangert|Christoph Bangert]]** — Fotograf und Professor in Hannover (*1978), dokumentierte die Kriege im Irak und in Afghanistan und fragt, wer entscheidet, was wir nicht sehen
 
@@ -237,6 +249,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Dorothee Bucka|Dorothee Bucka]]** — Wasser-Aktivistin, Wassergruppe Treuchtlingen; will das Wasserrecht zurück in Bürgerhand
 
 ## C
+
+**[[DenkerVita/Valentina Chiofalo|Valentina Chiofalo]]** — Juristin in Berlin, Mitautorin des GFF-Gutachtens zur AfD; forscht zu reproduktiven Rechten
 
 **[[DenkerVita/Winston Churchill|Winston Churchill]]** — Britischer Premierminister (1874–1965), 1940–45 und 1951–55; lehnte es 1940 ab, um Frieden mit Hitler zu bitten, und hielt am Empire fest; Nobelpreis für Literatur 1953
 
@@ -370,6 +384,10 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## E
 
+**[[DenkerVita/Dror Etkes|Dror Etkes]]** — Israeli aus Jerusalem (geb. 1968), dokumentiert seit über zwanzig Jahren den Siedlungsbau im Westjordanland
+
+**[[DenkerVita/Marlene Engelhorn|Marlene Engelhorn]]** — Erbin (geb. 1992 in Wien), ließ rund 25 Millionen Euro von einem gelosten Bürgerrat verteilen; Mitgründerin von „taxmenow“
+
 **[[DenkerVita/Gudrun Engel|Gudrun Engel]]** — Leiterin des ARD-Studios Washington seit 2022; über schwindenden Zugang zum Weißen Haus und die Flut, in der das Wichtige untergeht
 
 **[[DenkerVita/Carolin Emcke|Carolin Emcke]]** — Philosophin und Publizistin (Berlin), früher Reporterin in Kriegsgebieten für *Spiegel* und *Zeit*, Friedenspreis 2016; Zeugenschaft und Gewalt, universelle Menschenrechte, Hoffnung als Übung; *Gegen den Hass* (2016), *Was zählt ein Mensch?* (2026)
@@ -461,6 +479,10 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Faisal bin Farhan|Faisal bin Farhan]]** — Saudi-Arabiens Außenminister, in Frankfurt geboren; misst Energiesicherheit daran, ob die Energie bei den Bedürftigsten ankommt
 
 ## G
+
+**[[DenkerVita/Jochen Grossmann|Jochen Großmann]]** — Ingenieur und Gründer aus Dresden; fragt, woran gute Ideen hierzulande scheitern
+
+**[[DenkerVita/Markus Gabriel|Markus Gabriel]]** — Philosoph (geb. 1980 in Remagen), Universität Bonn; Neuer Realismus und der Glaube an moralischen Fortschritt
 
 **[[DenkerVita/Nicole Grajewski|Nicole Grajewski]]** — Politikwissenschaftlerin (Sciences Po, Carnegie), „Russia and Iran“ (2026); erforscht die Partnerschaft von Moskau und Teheran, Atomwaffen und Raketen
 
@@ -678,6 +700,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## K
 
+**[[DenkerVita/Lena Kotre|Lena Kotré]]** — innen- und „remigrationspolitische“ Sprecherin der AfD in Brandenburg; ein Profil aus ihren eigenen, datierten Sätzen
+
 **[[DenkerVita/Michael Kirby|Michael Kirby]]** — Jurist, bis 2009 Richter am High Court of Australia, leitete 2013/14 die UN-Untersuchungskommission zu Nordkorea und ließ die Zeugen öffentlich aussagen
 
 **[[DenkerVita/Heike Kleffner|Heike Kleffner]]** — Freie Journalistin; recherchiert seit den 1990er Jahren rechte Gewalt und mit Frank Jansen u. a. deren Todesopfer, leitete die Mobile Opferberatung Sachsen-Anhalt (2004–2009) und war ab 2018 Geschäftsführerin des VBRG; wer rechte Gewalt zählen will, muss für sie die Betroffenen fragen.
@@ -837,6 +861,12 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## M
 
+**[[DenkerVita/Daniel Markovits|Daniel Markovits]]** — Jurist an der Yale Law School; nennt die Meritokratie einen goldenen Käfig, der fast alle ausschließt und seine Gewinner in endloser Arbeit festhält
+
+**[[DenkerVita/Kolja Moeller|Kolja Möller]]** — Politikwissenschaftler aus Frankfurt; liest den Populismus als Dauerproblem der Verfassung, das zur modernen Demokratie gehört
+
+**[[DenkerVita/Yisrael Medad|Yisrael Medad]]** — Publizist der Siedlerbewegung (geb. 1947 in New York), lebt seit 1981 in Schilo im besetzten Westjordanland; lehnt einen Palästinenserstaat ab
+
 **[[DenkerVita/Marwan Muasher|Marwan Muasher]]** — Jordanischer Diplomat, eröffnete 1995 die erste Botschaft seines Landes in Israel, später Außenminister, heute Carnegie; hält zwei Staaten nicht mehr für erreichbar: erst gleiche Rechte, dann die Form
 
 **[[DenkerVita/Miriam Meckel|Miriam Meckel]]** — Publizistin und Kommunikationswissenschaftlerin (St. Gallen, *1967); sieht Bildung für das KI-Zeitalter als Aufgabe des Staates
@@ -995,6 +1025,10 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## N
 
+**[[DenkerVita/Oliver Nachtwey|Oliver Nachtwey]]** — Soziologe (geb. 1975 in Unna), Universität Basel; *Die Abstiegsgesellschaft*, mit Carolin Amlinger *Zerstörungslust*
+
+**[[DenkerVita/Sari Nusseibeh|Sari Nusseibeh]]** — palästinensischer Philosoph (geb. 1949 in Damaskus), früher Präsident der Al-Quds-Universität; gewaltfreier Widerstand, unbequem für beide Seiten
+
 **[[DenkerVita/Mai Thi Nguyen-Kim|Mai Thi Nguyen-Kim]]** — Chemikerin und Wissenschaftsjournalistin (geb. 1987 in Heppenheim), maiLab, seit 2021 „MAITHINK X“ bei ZDFneo; fragt bei jeder Studie zuerst, wie gemessen wurde; *Die kleinste gemeinsame Wirklichkeit* (2021)
 
 **[[DenkerVita/Paul Ninus Naujoks|Paul Ninus Naujoks]]** — Autor, Speaker und trans Aktivist aus Hamburg (*1995), erzählt in Kurzgeschichten vom Weg eines trans Mannes in die Männlichkeit
@@ -1061,6 +1095,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## P
 
+**[[DenkerVita/Ulf Poschardt|Ulf Poschardt]]** — Publizist (geb. 1967 in Nürnberg), lange Chefredakteur der *Welt*-Gruppe; hält ein linksliberales, staatsnahes Milieu für den Gegner der Freiheit
+
 **[[DenkerVita/Amy Proal|Amy Proal]]** — Mikrobiologie, sucht mit der Stiftung PolyBio nach Viren, die nach einer Infektion im Gewebe bleiben
 
 **[[DenkerVita/Bernhard Poerksen|Bernhard Pörksen]]** — Medienwissenschaftler (*1969 in Freiburg im Breisgau), Professor in Tübingen; Filterclash statt Filterblase, redaktionelle Gesellschaft, Zuhören mit Ich-Ohr und Du-Ohr; *Die große Gereiztheit* (2018), *Zuhören* (2025)
@@ -1107,9 +1143,13 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## Q
 
+**[[DenkerVita/Matthias Quent|Matthias Quent]]** — Soziologe (geb. 1986 in Arnstadt), gründete das Institut für Demokratie und Zivilgesellschaft in Jena; „Hoffnung kommt vom Machen“
+
 **[[DenkerVita/Volker Quaschning|Volker Quaschning]]** — Ingenieur und Professor für Regenerative Energiesysteme (HTW Berlin, seit 2004); Autor des Standardwerks *Regenerative Energiesysteme*, Mitinitiator von Scientists for Future, Podcast *Das ist eine gute Frage* — bewusst aktivistischer Wissenschaftskommunikator der Energiewende
 
 ## R
+
+**[[DenkerVita/Markus Reisner|Markus Reisner]]** — Oberst und Historiker (geb. 1978), Theresianische Militärakademie; erklärt, wie billige Drohnen das Kalkül des Krieges verschieben
 
 **[[DenkerVita/Rainer Maria Rilke|Rainer Maria Rilke]]** — Dichter aus Prag (1875–1926), *Malte*, *Duineser Elegien*, *Sonette an Orpheus*; wollte aus Ängsten Dinge machen und rühmte am Ende das Hiersein
 
@@ -1198,6 +1238,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/William Ruto|William Ruto]]** — Präsident Kenias seit 2022, promovierter Pflanzenökologe; wirbt für mehr Handel statt Hilfe und billigeres Kapital für Afrika, in seiner Amtszeit starben Dutzende Protestierende
 
 ## S
+
+**[[DenkerVita/Martin Sonneborn|Martin Sonneborn]]** — Satiriker (geb. 1965 in Göttingen), Ex-Chefredakteur der *Titanic*, Gründer von Die PARTEI, seit 2014 im EU-Parlament
 
 **[[DenkerVita/Karim Sadjadpour|Karim Sadjadpour]]** — Iran-Fachmann bei Carnegie, Autor von „Reading Khamenei“; nimmt Irans Führung beim Wort: Die Ideologie ruiniert das Land und hält das Regime zusammen
 
@@ -1409,6 +1451,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## V
 
+**[[DenkerVita/Hans-Jürgen Völz|Hans-Jürgen Völz]]** — Chefvolkswirt des Mittelstandsverbands BVMW; hält den Sozialstaat für teuer und ineffizient und setzt auf Wachstum
+
 **[[DenkerVita/Russell Vought|Russell Vought]]** — Trumps Haushaltsdirektor (OMB), Autor von Kapitel 2 im Handbuch von Project 2025; der Präsident müsse nicht alles ausgeben, was der Kongress bewilligt
 
 **[[DenkerVita/David Van Reybrouck|David Van Reybrouck]]** — belgischer Historiker, Archäologe und Schriftsteller (*Kongo*, *Revolusi*, *Gegen Wahlen*), Mitgründer des G1000; will ausgeloste Bürgerräte dauerhaft neben die gewählten Parlamente stellen
@@ -1518,6 +1562,10 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Yonatan Zeigen|Yonatan Zeigen]]** — israelischer Friedensaktivist, Sozialarbeiter & Mediator; Sohn der am 7.10.2023 ermordeten Vivian Silver; 2026 Kandidat der jüdisch-arabischen Partei *Makom Lekulanu*, die sich vor der Wahl zurückzog; der 7. Oktober habe die Geschichte nicht begonnen, er sei „ein Ergebnis“ gewesen
 
 ## Z
+
+**[[DenkerVita/André Zimpel|André Zimpel]]** — Psychologe und Erziehungswissenschaftler (geb. 1960 in Magdeburg), Universität Hamburg; fragt, wie viel Begabung eine Schule übersieht, die nur Sprach-Denken misst
+
+**[[DenkerVita/Nadia Zaboura|Nadia Zaboura]]** — Kommunikationswissenschaftlerin; zeigt an falscher Balance und doppelten Standards, wie gewöhnlicher Journalismus dem Neofaschismus den Weg ebnet
 
 **[[DenkerVita/Aram Ziai|Aram Ziai]]** — Politikwissenschaftler (Universität Kassel), kritisiert den Begriff „Entwicklung“ und sucht die Ursachen globaler Ungleichheit im Norden
 

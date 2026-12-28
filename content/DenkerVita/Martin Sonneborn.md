@@ -1,6 +1,6 @@
 ---
 title: Martin Sonneborn — DenkerVita
-description: "Martin Sonneborn, Ex-Chef der Titanic und Gründer von Die PARTEI, saß zehn Jahre im EU-Parlament. Seine Satire zielt auf Rüstungslobby und Waffenlieferungen an die Ukraine."
+description: "Martin Sonneborn, Ex-Chef der Titanic und Gründer von Die PARTEI, sitzt seit 2014 im EU-Parlament. Seine Satire zielt auf Rüstungslobby und Waffenlieferungen an die Ukraine."
 date: 2026-05-03
 aktualisiert: 2026-05-03
 tags: [denker-vita, satire, eu, geopolitik]
@@ -83,3 +83,6 @@ Sein Stil — Satire mit ernstem Kern — macht es Kritikern leicht, ihn nicht e
 - [[Martin Sonneborn — Endloser Krieg]] — Kritik an EU-Ukraine-Finanzierung als Kriegsgewinngeschäft (Mai 2026)
 - [[Marco Buelow — Korrumpiert]] — Buchvorstellung „Korrumpiert“ (Westend, März 2025) und Volksbühne „Krieg & Frieden“ (Nov. 2025): Sonneborn als Fragesteller, mit eigenem Brüssel-Stoff (Kaili, Sikorski, Aserbaidschan, Huawei)
 - [[Horst Evers — Kostenloser Nahverkehr als Utopie]] — Kontrast zweier Satire-Modi: Sonneborn setzt sie *demaskierend/destruktiv* ein, Evers (*Fun Facts Utopia*) *konstruktiv* — als Vehikel, eine ernste Utopie überhaupt sagbar zu machen.
+
+> [!note] Korrekturnotiz, 28.12.2026
+> In der Kurzbeschreibung stand, Sonneborn „saß zehn Jahre“ im EU-Parlament. Er ist weiter Abgeordneter, 2024 wurde er wiedergewählt ([Europäisches Parlament](https://www.europarl.europa.eu/meps/de/124834/MARTIN_SONNEBORN/home)).

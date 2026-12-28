@@ -43,7 +43,7 @@ Nach Chile kehrte er immer wieder zurück. In einer deutsch-chilenischen Experte
 | [Colonia Dignidad. Auseinandersetzungen um eine Gedenkstätte](https://www.genialokal.de/Suche/?q=9783835357280) | 2024 | Herausgegeben mit Elke Gryglewski, Evelyn Hevia Jordán und Jan Stehle. |
 | [Rechter Geschichtsrevisionismus in Deutschland. Formen, Felder, Ideologie](https://www.genialokal.de/Suche/?q=9783835358416) | 2025 | Herausgegeben mit Sybille Steinbacher. Von Wagner darin ein Aufsatz über Schuldabwehr und Schuldumkehr. |
 
-*(Weitere Herausgeberschaften u. a. zu Todesmärschen, Bergen-Belsen, dem Strafgefängnis Wolfenbüttel und der Justiz im Nationalsozialismus. Buchlinks auf [genialokal.de](https://www.genialokal.de/), regionaler Buchhandel statt Amazon.)*
+*(Weitere Herausgeberschaften u. a. zu Todesmärschen, Bergen-Belsen, dem Strafgefängnis Wolfenbüttel und der Justiz im Nationalsozialismus.)*
 
 ## Empfehlenswerte Videos & Vorträge
 

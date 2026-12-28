@@ -40,8 +40,6 @@ Ihr eigenes Format ist *Verbrechen Vergessen – Was nach 1945 geschah*, eine Tr
 
 Im Mai 2026 stand sie mit Gina Wiedemann auf der re:publica in Berlin. Der Talk „Zahlen, Memes, Emojis: Wie Rechtsextreme Geschichte auf Social Media umdeuten“ lief am 20.05.2026 in der Lightning Box 1. Die beiden stellten sich darin als „das Social-Media-Team der Arolsen Archives“ vor und zeigten Beispiele „aus den eigenen Kommentarspalten“ ([Session-Seite](https://re-publica.com/de/session/zahlen-memes-emojis-wie-rechtsextreme-geschichte-auf-social-media-umdeuten)). Roska übernahm den Anfang: was rechte Codes sind, warum sie im Netz so gut funktionieren und wie Accounts Kommentarspalten fluten. In der Fragerunde erzählte sie, wie die Empörung der eigenen Seite einem Hetzer Reichweite verschafft.
 
-Sie tritt als Fachstimme ihres Hauses auf; Privates gehört nicht hierher.
-
 ---
 
 ## Öffentliche Arbeit, Kanäle & Engagement

@@ -29,9 +29,9 @@ Quelle: [Das geht zu WEIT! Wir gehen offiziell gegen Markus Lanz vor!](https://w
 
 ### Der 8%-Trick — Wie Lanz die Erneuerbaren kleinrechnet
 
-[▶ 2:19](https://www.youtube.com/watch?v=jCOR5aM0OKU&t=139) — In der Sendung behauptet Peter Altmaier, Deutschland erzeuge nur 8 % seines Energiebedarfs mit Wind und Sonne. Markus Lanz lässt die Aussage unkommentiert stehen. Schmitz zerlegt den Trick in drei Fehler:
+[▶ 2:19](https://www.youtube.com/watch?v=jCOR5aM0OKU&t=139) — In der Sendung sagt Markus Lanz zu Peter Altmaier: *„Aber wir erzeugen gerade 8 % des deutschen Energiebedarfs mit Wind und Sonne.“* Beim Strom seien es 60 Prozent, wird am Tisch eingewandt; er rede vom gesamten Energiebedarf, antwortet Lanz. Schmitz findet darin drei Fehler:
 
-**Fehler 1 — Begriffschaos:** Altmaier wirft „Energiebedarf" in den Raum, ohne zwischen Primärenergie und Endenergie zu unterscheiden. Primärenergie ist das Rohöl im Boden, Endenergie das Benzin im Tank. Ohne diese Differenzierung ist jede Prozentangabe bedeutungslos.
+**Fehler 1 — Begriffschaos:** Lanz wirft „Energiebedarf" in den Raum, ohne zwischen Primärenergie und Endenergie zu unterscheiden. Primärenergie ist das Rohöl im Boden, Endenergie das Benzin im Tank. Ohne diese Differenzierung ist jede Prozentangabe bedeutungslos.
 
 **Fehler 2 — Cherry-Picking:** Die 8 % beziehen sich nur auf Wind und Sonne. Biomasse, Wasserkraft und andere Erneuerbare werden komplett ignoriert. Der tatsächliche Anteil erneuerbarer Energien am Primärenergiebedarf liegt bei rund 20 %.
 
@@ -79,7 +79,7 @@ Wichtig: Schmitz betont, dass dies kein genereller Angriff auf den öffentlich-r
 ## Faktencheck
 
 > [!success] Bestätigt — EE-Anteil am Primärenergieverbrauch ~20%
-> Der Anteil erneuerbarer Energien am Primärenergieverbrauch lag 2024 bei 20 % (gestiegen von 1 % in 1990). Die 20%-Zahl ist korrekt. Die manchmal zitierte niedrigere Zahl (z.B. 8 %) bezieht sich auf den EE-Anteil im Verkehrssektor, nicht auf den Gesamt-PEV. Quelle: [UBA — Primärenergieverbrauch](https://www.umweltbundesamt.de/daten/energie/primaerenergieverbrauch)
+> Der Anteil erneuerbarer Energien am Primärenergieverbrauch lag 2024 bei 20 % (gestiegen von 1 % in 1990). Die 20%-Zahl ist korrekt. Die 8 % aus der Sendung meinen etwas anderes, nur Wind und Sonne, gemessen am gesamten Energiebedarf; Biomasse und Wasserkraft fehlen darin. Quelle: [UBA — Primärenergieverbrauch](https://www.umweltbundesamt.de/daten/energie/primaerenergieverbrauch)
 
 > [!success] Bestätigt — Primärenergie-Falle bei Wärmepumpen
 > Das UBA beschreibt dieses statistische Problem explizit: Für Wind, Solar und Wasserkraft wird ein Wirkungsgrad von 100 % angesetzt, für Kernenergie 33 %, für fossile Brennstoffe der Heizwert. Im Ergebnis steigt der Anteil erneuerbarer Energien am PEV unterproportional — effiziente Technologien wie Wärmepumpen erscheinen in der Primärenergiestatistik systematisch kleiner als ihr realer Beitrag. Quelle: [UBA — Primärenergieverbrauch](https://www.umweltbundesamt.de/daten/energie/primaerenergieverbrauch)
@@ -98,6 +98,9 @@ Wichtig: Schmitz betont, dass dies kein genereller Angriff auf den öffentlich-r
 
 > [!success] Bestätigt — Altmaier-Delle mit massivem Jobverlust
 > Der PV-Zubau fiel von 7,6 GW (2012) auf 1,4 GW (2015) — ein Rückgang um über 80 %. Die Beschäftigtenzahl sank von 156.700 (2011) auf 42.800 (2017) — ein Verlust von rund 114.000 Arbeitsplätzen. „100.000e Jobs" ist korrekt. Quelle: [Wikipedia — Photovoltaik in Deutschland](https://de.wikipedia.org/wiki/Photovoltaik_in_Deutschland)
+
+> [!note] Korrekturnotiz, 28.12.2026
+> Die 8 Prozent hatten wir Peter Altmaier zugeschrieben. Gesagt hat sie Markus Lanz; so zeigt es der Ausschnitt, und so sagt es Schmitz auch in seinem [Video vom Juli](https://www.youtube.com/watch?v=wuDckpZsddQ&t=411). Im Faktencheck hatten wir die Zahl falsch mit dem Verkehr erklärt. Und in den Verbindungen stand, Altmaier vertrete „rassifizierende“ Erzählungen. Dafür gibt es keinerlei Beleg, der Satz war falsch und ist gestrichen.
 
 ---
 
@@ -165,7 +168,7 @@ Die Altmaier-Delle hat den PV-Ausbau politisch verlangsamt — die Kontrovers-No
 Strukturell parallele Mythen-Dekonstruktion: Fichtner widerlegt Batterie-Mythen im Wissenschafts-Podcast, Akkudoktor widerlegt Energiewende-Mythen im ZDF-Talkshow-Format — beide zeigen denselben Mechanismus (statistische Verzerrung, Cherry-Picking, Interessenlage), nur auf verschiedenen Bühnen.
 
 ### → [[Zeitgeist/Dobusch und Zaboura — Ganz normale Medien und Faschismus]]
-D/Z liefern den akademischen Rahmen für das, was Akkudoktor mit seiner Programmbeschwerde konkret belegt: Bewertungsverlagerung im Qualitätsjournalismus. Lanz lässt Altmaiers rassifizierende Energie-Narrative stehen, weil er sich als neutraler Moderator versteht — das ist D/Zs „Performing balance by practicing bias" in Reinform. Aus Sicht von D/Z ist Lanz kein böser Mensch, sondern ein ganz normaler Journalist, der ganz normal falsch liegt.
+D/Z liefern den akademischen Rahmen für das, was Akkudoktor mit seiner Programmbeschwerde konkret angreift: wie eine Einordnung im Gewand der bloßen Zahl daherkommt. Die 8 Prozent bringt Lanz selbst ein, und Schmitz hält ihm vor, dass ein Moderator damit den Rahmen der ganzen Sendung setzt. Die Verbindung zu D/Z ziehen wir.
 
 ### → [[Akkudoktor — SMR und drei Versprechen]]
 

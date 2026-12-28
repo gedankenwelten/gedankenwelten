@@ -310,7 +310,7 @@ Dass Zugehörigkeit gut tut, ist dagegen gut belegt, und hier liegt Misiks stär
 
 Was Rietzschel in Sachsen-Anhalt sah, die Euphorie und die Chemotherapie, ist also gut denkbar, aber anders gebaut, als Misik sagt. Glücklicher macht wohl weniger die Bewegung als der Sieg und der Verein, und der Sieg verfliegt. Ob AfD-Anhänger nach dem Wahlabend im September zufriedener wurden, hat niemand gemessen. Eine Studie, die Menschen über den ganzen Weg begleitet und das Wir-Gefühl als Bindeglied misst, gibt es nicht. Die Philosophin [[Susan Neiman — Nennen wir es boese#Die deutsche Angst vor Charisma|Susan Neiman]] hält dazu einen Gedanken bereit, der beiden Seiten unbequem ist: Wer den Demokraten Begeisterung und Wir-Gefühl verbietet, überlässt sie den anderen.
 
-→ Weiter im Panorama: **[[Panorama/Warum waehlen Menschen Autoritaere#Protest oder Überzeugung?|Protest oder Überzeugung?]]**, mit Kormbakis „Hoffnungspartei“, Amlinger & Nachtweys Zerstörungslust und Quents emotionaler Identität.
+→ Weiter im Panorama: **[[Panorama/Warum waehlen Menschen Autoritaere#Protest oder Überzeugung?|Protest oder Überzeugung?]]**, mit Kormbakis Gesprächen in Schwerin, Amlinger & Nachtweys Zerstörungslust und Quents emotionaler Identität.
 
 ### Faschist nennen oder zuhören?
 
@@ -450,7 +450,7 @@ Misik zählt Schritte, „nicht am zehnten, möglicherweise am zweiten oder drit
 
 ### → [[Der Entscheidende Punkt — Nach den Landtagswahlen]]
 
-Die Wahlnachlese zu Sachsen-Anhalt und Mecklenburg-Vorpommern findet das Wort, das Rietzschel an diesem Abend beschreibt: Hoffnung. Marina Kormbaki nennt die AfD eine Hoffnungspartei, Rietzschel erlebt bei Siegmunds Anhängern eine „missionarische Mission“. Misik deutet beides als dritte Stufe von Löwenthals Dreisprung.
+Die Wahlnachlese zu Sachsen-Anhalt und Mecklenburg-Vorpommern findet das Wort, das Rietzschel an diesem Abend beschreibt: Hoffnung. Hans Jessen nennt die AfD mit Thomas de Maizière eine Hoffnungspartei, Rietzschel erlebt bei Siegmunds Anhängern eine „missionarische Mission“. Misik deutet beides als dritte Stufe von Löwenthals Dreisprung.
 
 ### → [[Spuren/AfD-an-der-Macht-die-Probe-auf-das-Gutachten|AfD an der Macht — die Probe auf das Gutachten]]
 

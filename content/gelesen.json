@@ -10,13 +10,13 @@
   },
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
-   "leser": 214,
-   "aufrufe": 230
+   "leser": 215,
+   "aufrufe": 231
   },
   {
    "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-   "leser": 202,
-   "aufrufe": 246
+   "leser": 203,
+   "aufrufe": 247
   },
   {
    "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -50,8 +50,8 @@
   },
   {
    "pfad": "/DenkerVita/Manuel-Koschi-Politik",
-   "leser": 33,
-   "aufrufe": 38
+   "leser": 32,
+   "aufrufe": 37
   },
   {
    "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
@@ -164,6 +164,11 @@
    "aufrufe": 7
   },
   {
+   "pfad": "/Denker/Paul-Klee-Schoepferische-Konfession",
+   "leser": 6,
+   "aufrufe": 6
+  },
+  {
    "pfad": "/DenkerVita/Andreas-Schmitz",
    "leser": 6,
    "aufrufe": 6
@@ -225,11 +230,6 @@
   },
   {
    "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
-   "leser": 5,
-   "aufrufe": 5
-  },
-  {
-   "pfad": "/Denker/Paul-Klee-Schoepferische-Konfession",
    "leser": 5,
    "aufrufe": 5
   },
@@ -315,8 +315,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 37,
-     "aufrufe": 38
+     "leser": 38,
+     "aufrufe": 39
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -390,11 +390,6 @@
     },
     {
      "pfad": "/DenkerVita/Marie-Kristin-Boese",
-     "leser": 3,
-     "aufrufe": 4
-    },
-    {
-     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
      "leser": 3,
      "aufrufe": 4
     },
@@ -479,6 +474,11 @@
      "aufrufe": 2
     },
     {
+     "pfad": "/Denker/Paul-Klee-Schoepferische-Konfession",
+     "leser": 2,
+     "aufrufe": 2
+    },
+    {
      "pfad": "/Denker/Paul-Ricoeur-Die-zweite-Naivitaet",
      "leser": 2,
      "aufrufe": 2
@@ -525,6 +525,11 @@
     },
     {
      "pfad": "/Geistesblitz/Rainer-Mausfeld-Was-unterscheidet-den-menschlichen-Geist",
+     "leser": 2,
+     "aufrufe": 2
+    },
+    {
+     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
      "leser": 2,
      "aufrufe": 2
     },
@@ -602,11 +607,6 @@
      "pfad": "/DenkerVita/Simone-Weil",
      "leser": 1,
      "aufrufe": 2
-    },
-    {
-     "pfad": "/Geistesblitz/Anke-Graness-Denken-in-Beziehungen",
-     "leser": 1,
-     "aufrufe": 2
     }
    ]
   },
@@ -620,13 +620,13 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 214,
-     "aufrufe": 230
+     "leser": 215,
+     "aufrufe": 231
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 202,
-     "aufrufe": 246
+     "leser": 203,
+     "aufrufe": 247
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -660,8 +660,8 @@
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
-     "leser": 33,
-     "aufrufe": 38
+     "leser": 32,
+     "aufrufe": 37
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
@@ -774,6 +774,11 @@
      "aufrufe": 7
     },
     {
+     "pfad": "/Denker/Paul-Klee-Schoepferische-Konfession",
+     "leser": 6,
+     "aufrufe": 6
+    },
+    {
      "pfad": "/DenkerVita/Andreas-Schmitz",
      "leser": 6,
      "aufrufe": 6
@@ -835,11 +840,6 @@
     },
     {
      "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
-     "leser": 5,
-     "aufrufe": 5
-    },
-    {
-     "pfad": "/Denker/Paul-Klee-Schoepferische-Konfession",
      "leser": 5,
      "aufrufe": 5
     },
@@ -935,8 +935,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 214,
-     "aufrufe": 230
+     "leser": 215,
+     "aufrufe": 231
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -945,8 +945,8 @@
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 202,
-     "aufrufe": 246
+     "leser": 203,
+     "aufrufe": 247
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
@@ -1240,8 +1240,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 214,
-     "aufrufe": 230
+     "leser": 215,
+     "aufrufe": 231
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -1250,8 +1250,8 @@
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 202,
-     "aufrufe": 246
+     "leser": 203,
+     "aufrufe": 247
     },
     {
      "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
@@ -1540,8 +1540,8 @@
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 160,
-     "aufrufe": 160
+     "leser": 161,
+     "aufrufe": 161
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -1565,8 +1565,8 @@
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
-     "leser": 29,
-     "aufrufe": 29
+     "leser": 28,
+     "aufrufe": 28
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
@@ -1644,6 +1644,11 @@
      "aufrufe": 6
     },
     {
+     "pfad": "/Denker/Paul-Klee-Schoepferische-Konfession",
+     "leser": 6,
+     "aufrufe": 6
+    },
+    {
      "pfad": "/DenkerVita/Andreas-Schmitz",
      "leser": 6,
      "aufrufe": 6
@@ -1670,11 +1675,6 @@
     },
     {
      "pfad": "/Denker/Paul-Ricoeur-Die-zweite-Naivitaet",
-     "leser": 5,
-     "aufrufe": 5
-    },
-    {
-     "pfad": "/Denker/Paul-Klee-Schoepferische-Konfession",
      "leser": 5,
      "aufrufe": 5
     },
