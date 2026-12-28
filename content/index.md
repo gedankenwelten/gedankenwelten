@@ -44,7 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Er leitete eine Bank und hätte wahrscheinlich nicht ganz erklären können, wie Geld entsteht. Dann las Günter Grzega nach. Was er daraus über Schulden, Löhne und Gemeinwohl schließt, trägt verschieden weit.
 
-> → *88 weitere in* [[Zeitgeist]]
+> → *84 weitere in* [[Zeitgeist]]
 
 ### Denker
 
@@ -92,7 +92,7 @@ Die Gedankenwelten (luc)
 >
 > Man fragt nach einem Kirchturm und bekommt eine Liste bunter Hasen. Was mit Wissen geschieht, wenn Maschinen von Maschinen lernen, und warum es auf das Original ankommt.
 
-> → *26 weitere in* [[Geistesblitz]]
+> → *23 weitere in* [[Geistesblitz]]
 
 ### Panorama
 
@@ -116,7 +116,7 @@ Die Gedankenwelten (luc)
 >
 > Beginnt Großzügigkeit, wo der Anspruch endet, und wer kann sie sich leisten? Vier offene Fragen nach der Lüneburger Utopie-Konferenz 2026, und die Stimmen, die sich an ihnen reiben.
 
-> → *32 weitere in* [[Panorama]]
+> → *31 weitere in* [[Panorama]]
 
 ### Kultur
 
@@ -164,7 +164,7 @@ Die Gedankenwelten (luc)
 >
 > Recht wird nicht verweigert, sondern vertagt — bis niemand mehr hinsieht. Eine Spur über das Versanden der Rechenschaft, wenn die Kameras weiterziehen.
 
-> → *3 weitere in* [[Spuren]]
+> → *1 weitere in* [[Spuren]]
 
 ### Gedanken
 
