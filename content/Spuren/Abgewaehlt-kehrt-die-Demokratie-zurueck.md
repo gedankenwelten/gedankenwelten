@@ -18,6 +18,7 @@ konfidenz: 55%
 review-takt: 21-tage
 eroeffnet: 2026-10-28
 aktualisiert: 2026-12-25
+presseschau_aktualisiert: 2026-12-28
 description: "Ungarn und Serbien haben ihre Autoritären abgewählt, Brasilien hat ihre Rückkehr knapp verhindert. Der leichtere Teil ist geschafft. Gelingt der Rückbau, ohne das Werkzeug des Vorgängers?"
 raetsel: "Der Schlüssel, der die Tür verschloss, passt auch, um sie zu öffnen. Wer ihn dreht, hält ihn danach in der Hand."
 ---
@@ -43,12 +44,39 @@ raetsel: "Der Schlüssel, der die Tür verschloss, passt auch, um sie zu öffnen
 > fragt, was danach kommt: ob die Gewinner den Staat zurückbauen können, ohne dabei das Werkzeug ihrer Vorgänger zu
 > benutzen, und ob die Abgewählten wiederkommen.
 
-*Stand 25.12.2026 · unsere Einschätzung: 55 %, unverändert seit der Eröffnung am 28.10. · Seit dem 22.12. mit Israel als
+*Stand 28.12.2026 · unsere Einschätzung: 55 %, unverändert seit der Eröffnung am 28.10. · Seit dem 22.12. mit Israel als
 viertem Fall · Was wir vermuten und woran wir merken, ob wir falsch liegen, steht [[#Die These|unter dem Verlauf]].*
 
 ---
 
 ## Verlauf
+
+### 2026-12-28 — Serbien: Saičić gewinnt, ein Drittel geht wählen (Konfidenz unverändert 55 %)
+
+**Befund:** Radomir Saičić, Kandidat der Studentenliste, gewann am 27.12. die Präsidentenwahl mit 84,75 Prozent, die
+Beteiligung lag bei 33 Prozent ([N1, 28.12.](https://n1info.rs/vesti/rezultati-predsednickih-izbora-2026-saicic-pobedio-izlaznost-33-odsto-najnovije-vesti-blog/),
+vorläufig). Im Oktober hatten mehr als 69 Prozent gewählt. Vučićs SNS boykottierte die Wahl. Er selbst nennt sie rechtmäßig, über
+ihre Legitimität sollten sich die Bürger ein Urteil bilden
+([tagesschau, 28.12.](https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-saicic-100.html)). Saičić will sich
+streng an die Befugnisse des Amts halten, die Vučić überschritten hatte
+([FAZ, 27.12.](https://www.faz.net/aktuell/politik/ausland/radomir-saii-gewinnt-praesidentenwahl-in-serbien-triumphal-accg-201808132.html)).
+Mit der Amtseinführung wird Mitte Januar gerechnet, auch Dejan Šoškić, der designierte Ministerpräsident, will bis dahin sein
+Kabinett vorstellen ([taz/dpa, 28.12.](https://taz.de/Praesidentenwahl-in-Serbien/!6241154/)).
+
+**Deutung:** Unser Maßstab verlangt, dass weder Brnabić noch der Sieger dieser Wahl eine Regierung der Studentenliste auf Dauer
+blockiert. Brnabić ist seit November nicht mehr im Amt, und Saičić kommt aus derselben Bewegung. Damit ist ein Teil der serbischen
+Bedingung so gut wie erfüllt. Es fehlen die Regierung selbst und das Urteil von V-Dem.
+
+**Gegenbeobachtung (Pflicht):** **(1)** Parlament, Präsident und bald wohl auch die Regierung kommen aus einer Bewegung. Das
+erleichtert den Rückbau und nimmt ihm zugleich ein Gegengewicht. **(2)** Die niedrige Beteiligung hat mehrere Erklärungen: den
+Boykott, die Feiertage und einen Sieger, der vorher feststand
+([Guardian, 27.12.](https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest)).
+Vučić macht daraus trotzdem eine Frage der Legitimität. **(3)** Saičić will illegal erworbene Vermögen von Günstlingen des alten
+Regimes beschlagnahmen
+([NZZ, 28.12.](https://www.nzz.ch/international/ein-politischer-neuling-und-chemieprofessor-wird-praesident-serbiens-wer-ist-radomir-saicic-ld.10102131)).
+Ob Gerichte das tragen, ist die Werkzeugfrage dieser Spur.
+
+*Nur Serbien geprüft. Der Review aller vier Länder steht noch aus.*
 
 ### 2026-12-25 — Serbien: Florian Bieber, vor und nach der Abwahl gehört (Konfidenz unverändert 55 %)
 
@@ -391,7 +419,7 @@ steckenbleiben oder in sein Gegenteil kippen.
 
 Die drei Fälle stehen an verschiedenen Stellen desselben Weges. **Serbien** war bei der Eröffnung dieser Spur drei Tage
 alt, dort geht es um die Übergabe *(Stand 25.12.: Interimspräsident ist seit dem 19.11. Aleksandar Čupić,
-designierter Ministerpräsident seit dem 23.12. Dejan Šoškić, die Präsidentenwahl ist für den 27.12. angesetzt)*. **Brasilien** hat das 2022 abgewählte Lager ein zweites Mal geschlagen, diesmal bei seinem Versuch
+designierter Ministerpräsident seit dem 23.12. Dejan Šoškić; Stand 28.12.: Die Präsidentenwahl am 27.12. gewann Radomir Saičić)*. **Brasilien** hat das 2022 abgewählte Lager ein zweites Mal geschlagen, diesmal bei seinem Versuch
 zurückzukommen; dort geht es darum, ob die Verlierer das Ergebnis anerkennen. **Ungarn** ist ein halbes Jahr weiter und steckt mitten im Rückbau. **Polen** ist kein Fall der
 Spur, sondern ihr Vorläufer: Dort wurde die PiS 2023 abgewählt, und 2025 gewann ihr Kandidat Nawrocki die
 Präsidentschaft. Er blockiert seither die Justizreform per Veto.
@@ -627,6 +655,7 @@ Die Studierenden selbst nach dem Sieg: Golub senkt die Erwartungen, Bogdan gibt 
 **Serbien**
 - [European Western Balkans, 25.10.2026](https://europeanwesternbalkans.com/2026/10/25/the-student-list-won-snap-parliamentary-elections-in-serbia/) · [Euronews, 25.10.2026](https://www.euronews.com/2026/10/25/vucic-concedes-defeat-in-pivotal-serbian-elections-says-student-movement-has-won) · [ZDFheute](https://www.zdfheute.de/politik/ausland/serbien-vucic-niederlage-wahl-100.html) · [Kyiv Independent](https://kyivindependent.com/russian-friendly-vucic-concedes-defeat-to-student-protest-movement-in-serbian-election/) · [N1 zu V-Dem 2026](https://n1info.rs/english/news/v-dem-institute-report-says-serbia-election-autocracy/)
 - Florian Bieber: [Gespräch mit Jenny Günther, *Einmischen!*, ab 2:43:14](https://www.youtube.com/watch?v=6vKxniRD-G8&t=9794) (geführt am 30.04.2026, veröffentlicht am 18.11.2026) · [Die Presse, 16.12.2026](https://www.diepresse.com/41552623/die-explosionskatastrophe-erhoeht-den-druck-auf-serbiens-studenten) · [OBCT, 22.12.2026](https://www.balcanicaucaso.org/en/cp_article/florian-bieber-2027-begins-with-the-door-wide-open-to-a-more-democratic-region/)
+- Präsidentenwahl am 27.12.2026: [N1](https://n1info.rs/vesti/rezultati-predsednickih-izbora-2026-saicic-pobedio-izlaznost-33-odsto-najnovije-vesti-blog/) · [tagesschau](https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-saicic-100.html) · [FAZ](https://www.faz.net/aktuell/politik/ausland/radomir-saii-gewinnt-praesidentenwahl-in-serbien-triumphal-accg-201808132.html) · [taz/dpa](https://taz.de/Praesidentenwahl-in-Serbien/!6241154/) · [Guardian](https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest) · [NZZ](https://www.nzz.ch/international/ein-politischer-neuling-und-chemieprofessor-wird-praesident-serbiens-wer-ist-radomir-saicic-ld.10102131)
 
 **Brasilien**
 - [CBS, 25.10.2026](https://www.cbsnews.com/news/brazil-presidential-runoff-lula-flavio-bolsonaro/) · [Gazeta do Povo](https://www.gazetadopovo.com.br/republica/moraes-ordena-cancelamento-de-passaporte-de-flavio-bolsonaro-apos-eleicoes/) · [Brasil de Fato, 26.10.2026](https://www.brasildefato.com.br/2026/10/26/pf-apreende-passaporte-de-flavio-bolsonaro-que-volta-a-questionar-resultado-das-urnas/) · [NDMais](https://ndmais.com.br/politica/flavio-bolsonaro-sendor-eua-stf-moraes-lula/) · [Universität Göteborg zu V-Dem](https://www.gu.se/en/news/democratic-backslide-a-threat-to-free-elections-globally)

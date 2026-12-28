@@ -54,7 +54,8 @@ def history(key: str, von: str, bis: str) -> list[dict]:
 
 
 def bild_url(rec: dict) -> str | None:
-    imgs = (rec.get("json_output") or {}).get("images") or []
+    # Historie: Bilder unter json_output; Einzelabruf: direkt unter images
+    imgs = (rec.get("json_output") or {}).get("images") or rec.get("images") or []
     return imgs[0]["url"] if imgs else None
 
 

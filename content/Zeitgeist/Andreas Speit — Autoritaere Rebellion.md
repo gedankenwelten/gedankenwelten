@@ -221,7 +221,7 @@ Damit schließt sich der Weg vom Märchenwald her. Wer sich nach Wald und Mond s
 
 ### Führt vom Biomarkt ein Weg nach rechts?
 
-Speit sagt, das alternative Milieu habe seine autoritären Seiten lange nicht sehen wollen. Dieselbe Basler Forschungsgruppe, auf die er sich beruft, hat ein Jahr später in Baden-Württemberg genauer nachgesehen. Sie fand zwei wichtige Quellen der Querdenker-Proteste, das Alternativmilieu und das anthroposophische. Ganzheitlichkeit, Selbstbestimmung, Naturnähe und das Misstrauen gegen Impfungen verbanden beide ([Frei, Schäfer, Nachtwey, Böll-Stiftung Baden-Württemberg 2021](https://www.boell-bw.de/de/2021/11/04/zusammenfassung-der-studie), Interviews und Beobachtungen).
+Speit sagt, das alternative Milieu habe seine autoritären Seiten lange nicht sehen wollen. Dieselbe Basler Forschungsgruppe, auf die er sich beruft, hat ein Jahr später in Baden-Württemberg genauer nachgesehen. Sie fand zwei wichtige Quellen der Querdenker-Proteste, das Alternativmilieu und das anthroposophische. Ganzheitlichkeit, Selbstbestimmung, Naturnähe und das Misstrauen gegen Impfungen verbanden beide ([Frei & Nachtwey, Böll-Stiftung Baden-Württemberg 2021](https://www.boell-bw.de/de/2021/11/04/zusammenfassung-der-studie), Interviews und Beobachtungen).
 
 Zugleich ziehen die Autoren die Grenze, die im Vortrag fehlt. *„Es führt aber kein direkter Weg vom (ehemaligen) linksalternativen Milieu zum ‚Querdenkertum‘ im 21. Jahrhundert“*, schreiben sie. Das Milieu habe sich verwandelt. Geblieben seien die Sorge um den eigenen Körper und die Selbstverwirklichung, verloren gegangen seien Solidarität und Gleichheit. So gelesen kippt das Alternative dort, wo ihm das Gemeinsame abhandenkommt.
 
@@ -352,3 +352,6 @@ Speit wirft dem alternativen Milieu vor, seine autoritären Seiten übersehen zu
 > - Wenn wirklich ein Drittel „teils/teils“ antwortet, *ist das eine Gefahr oder das letzte offene Gespräch?*
 > - Wem nützt es, wenn Wald, Heimat und Sehnsucht als rechte Wörter gelten?
 > - Was wäre das stärkste Argument gegen Speit: dass er zu viel Romantik in der AfD sieht, oder zu viel AfD in der Romantik?
+
+> [!note] Korrekturnotiz, 28.12.2026
+> Die Studie der Böll-Stiftung Baden-Württemberg von 2021 haben Nadine Frei und Oliver Nachtwey geschrieben ([SocArXiv](https://doi.org/10.31235/osf.io/8f4pb)). Wir hatten Robert Schäfer mitgenannt, der an der Umfrage von 2020 beteiligt war.

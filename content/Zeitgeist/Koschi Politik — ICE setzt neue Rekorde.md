@@ -133,9 +133,9 @@ für die er dasselbe hofft — Renée Good, Lorenzo Salgado Araujo, Johan Sebast
 *„und all die anderen."*
 
 > [!question] Weitergedacht
-> Eine Familie bittet nach sieben Monaten nicht um Wiedergutmachung, sondern um die Löschung eines
-> Posts. Was sagt es über einen Staat, wenn die Beschädigung, die am längsten schmerzt, aus Sprache
-> besteht?
+> Die Familie will, dass die Täter zur Verantwortung gezogen werden, und nach sieben Monaten immer
+> noch eine Entschuldigung für das, was die Regierung über ihren Sohn gesagt hat. Was sagt es über
+> einen Staat, wenn auch seine Worte so lange schmerzen?
 
 ### Der Datensatz: was 43.000 und 49.000 bedeuten
 
@@ -539,5 +539,8 @@ Vier Monate nach dem Interview der Familie Pretti kam die Rechenschaft, die sie 
 > - Manuels stärkstes Argument ist eine Quotenlogik: Die erfundene Zahl erzwingt die falschen
 >   Festnahmen. Was wäre das beste Gegenargument — und würde es die Zahlen weniger schlimm machen
 >   oder nur anders erklären?
-> - Die Familie Pretti bittet um eine Entschuldigung, nicht um Strafe. Warum fällt es Institutionen
->   leichter, Verfahren zu ertragen als Reue?
+> - Die Familie Pretti will, dass die Täter zur Verantwortung gezogen werden, und dazu eine
+>   Entschuldigung der Regierung. Kann ein Urteil die Entschuldigung ersetzen, oder umgekehrt?
+
+> [!note] Korrekturnotiz, 28.12.2026
+> Zwei unserer Fragen sagten, die Familie Pretti wolle keine Strafe. Das war falsch: Im Video heißt es, sie wolle, dass die Täter zur Verantwortung gezogen werden, und dazu eine Entschuldigung ([▶ 6:26](https://www.youtube.com/watch?v=ti2RpgVaFSo&t=386)).

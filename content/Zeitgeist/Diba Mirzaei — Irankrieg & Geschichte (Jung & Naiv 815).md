@@ -97,7 +97,7 @@ Mirzaei: Das Narrativ war nicht erfunden — die westliche Unterstützung für d
 
 **Nuklearfreie Zone:** Mirzaei hält eine nuklearfreie Zone am Persischen Golf / Nahen Osten für das langfristig richtige Ziel — war auch deutsche Haltung. Aber: Das erfordert, Israels Atombewaffnung (das offene Geheimnis) anzusprechen. Die Bundesregierung drückt sich darum.
 
-**Doppelstandards:** Sicherheit darf nicht nur für einen Staat gedacht werden. Langfristige Sicherheit — auch für Israel — entsteht durch regionale Kooperationsstrukturen, nicht durch Hegemonie. Vorstellung: eine Sicherheitsorganisation wie die KSZE/OSZE für den Nahen Osten, an der auch Iran und Israel teilnähmen.
+**Doppelstandards:** Sicherheit darf nicht nur für einen Staat gedacht werden. Langfristige Sicherheit — auch für Israel — entsteht durch regionale Kooperationsstrukturen, nicht durch Hegemonie. Als Beispiel nennt sie eine Sicherheitsorganisation, zu der Israel, Iran und alle anderen Staaten der Region gehören ([▶ 86:57](https://www.youtube.com/watch?v=RgL4bAh8YoM&t=5217)).
 
 ---
 
@@ -365,3 +365,6 @@ Varoufakis liefert die geopolitische Außenperspektive zu Mirzaeis iranischer In
 ### → [[Zeitgeist/Bader Al-Saif — Wir bleiben Nachbarn|Bader Al-Saif — Wir bleiben Nachbarn]]
 
 Aus Kuwait kommt ein verwandter Vorschlag. Der Historiker Bader Al-Saif will, dass der Golf und Iran gemeinsam eine Sicherheitsordnung entwerfen, und auch er sagt, dass eine Region ohne Atomwaffen Israels Arsenal einschließen muss.
+
+> [!note] Korrekturnotiz, 28.12.2026
+> Mirzaei nennt als Beispiel eine Sicherheitsorganisation für die ganze Region. Der Vergleich mit KSZE und OSZE stammte von uns, nicht von ihr; wir haben ihn gestrichen.
