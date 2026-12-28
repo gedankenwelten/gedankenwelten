@@ -307,7 +307,7 @@ Ihre Empfehlungen laufen auseinander. Münkler will eine Führungsgruppe, einen 
 
 ### → [[Zhao Tingyang, Forst und Williams — Tianxia und die Bedeutungen der Demokratie]]
 
-Kaiser in der Mitte, konzentrische Kreise darum, befreundete Reiche mit eigenen Königen: Weigelin-Schwiedrziks Bild für Chinas Bündnisse erinnert an Zhaos Tianxia, auch wenn sie ihn nicht nennt (die Brücke ist unsere). Bei Zhao trägt die Idee ein Versprechen, eine Welt ohne Außen, auf die kein Staat mehr seine Kosten abwälzt. Bei ihr ist es Machtpraxis: Belarus aufgenommen, die Türkei hingehalten, eine Bank geplant. An der Shanghaier Organisation ließe sich prüfen, ob Tianxia eine Alternative zur Hegemonie ist oder ihre höflichere Grammatik. Auf die Frage, wer die Kontrolleure kontrolliert, hat Zhao selbst noch keine Antwort.
+Kaiser in der Mitte, konzentrische Kreise darum, befreundete Reiche mit eigenen Königen: Weigelin-Schwiedrziks Bild für Chinas Bündnisse erinnert an Zhaos Tianxia, auch wenn sie ihn nicht nennt (die Brücke ist unsere). Bei Zhao trägt die Idee ein Versprechen, eine Welt ohne Außen, auf die kein Staat mehr seine Kosten abwälzt. Bei ihr ist es Machtpraxis: Belarus aufgenommen, die Türkei hingehalten, eine Bank geplant. An der Shanghaier Organisation ließe sich prüfen, ob Tianxia eine Alternative zur Hegemonie ist oder ihre höflichere Grammatik. Zhao selbst sagt, sein neues Tianxia habe keine Mitte, und eine Weltregierung ist ihm nicht geheuer, weil Macht gefährlich sei.
 
 ### → [[PhoenixRunde — Machtpoker in Peking, Trump trifft Xi]]
 

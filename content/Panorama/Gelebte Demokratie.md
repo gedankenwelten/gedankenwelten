@@ -47,7 +47,7 @@ Bevor man verstehen kann, warum gelebte Demokratie nötig ist, muss man verstehe
 
 Und die Inhalte? Tempolimit: Zwei-Drittel-Mehrheit. Vermögenssteuer: steigende Mehrheit. Legalisierung von Schwangerschaftsabbrüchen: sehr große Mehrheit. **Deutsche Wohnen & Co enteignen**: 59,1% in Berlin, gut eine Million Ja-Stimmen und damit mehr, als CDU und SPD zusammen bei der Abgeordnetenhauswahl am selben Tag bekamen. Umgesetzt wurde davon bis zum Frühjahr 2026 wenig. *(Seither hat sich beim Volksentscheid etwas bewegt → [[#Was seither geschah|Was seither geschah]])*
 
-[[Zeitgeist/Zhao Tingyang, Forst und Williams — Tianxia und die Bedeutungen der Demokratie|Zhao Tingyang, Forst und Williams]] liefern den theoretischen Rahmen: Demokratie kann majoritär oder deliberativ verstanden werden. Semsrott liest einen Satz der Familienministerin Karin Prien als Zeichen der Zeit: *„Vielfalt sehe ich nicht als staatliches Förderziel.“* Wir lesen darin, mit diesem Rahmen, eine Verschiebung vom pluralistischen zum majoritären Verständnis: als dürfe die Mehrheit über Minderheiten hinweg entscheiden, weil sie die Mehrheit ist.
+[[Zeitgeist/Zhao Tingyang, Forst und Williams — Tianxia und die Bedeutungen der Demokratie#Drei Kontinente, eine Krise|Rainer Forst]] gibt uns dafür einen Rahmen: Wer einer Ordnung unterworfen ist, soll über sie mitberaten und mitentscheiden, und jede Regel braucht Gründe, die man ihm nennen kann. Semsrott liest einen Satz der Familienministerin Karin Prien als Zeichen der Zeit: *„Vielfalt sehe ich nicht als staatliches Förderziel.“* Wir lesen darin, mit diesem Rahmen, eine Verschiebung: als dürfe die Mehrheit über Minderheiten hinweg entscheiden, weil sie die Mehrheit ist.
 
 Gelebte Demokratie ist die Antwort darauf: *Wenn die Repräsentation versagt, muss die Praxis einspringen.*
 
@@ -189,7 +189,7 @@ Demokratische Räume von unten, auf dem Land: Vier Orte in Niedersachsen retten 
 | [[Zeitgeist/Matthias Quent und Maja Goepel — Extremismus NEU DENKEN\|Quent & Goepel — Extremismus NEU DENKEN]] | 16% als demokratische Infrastruktur; Hoffnung kommt vom Machen |
 | [[Gilda con Arne 28 — Angriff auf kritische Zivilgesellschaft\|Gilda con Arne 28 — Angriff auf Zivilgesellschaft]] | Was gelebte Demokratie bekämpft: Förderstopps, Einschüchterung |
 | [[Zeitgeist/Moini und Chiofalo — GFF AfD-Verbotsgutachten\|Moini & Chiofalo — GFF AfD-Verbotsgutachten]] | Rechtsstaat als demokratisches Instrument; GFF als Gegenrechtsschutz |
-| [[Zeitgeist/Zhao Tingyang, Forst und Williams — Tianxia und die Bedeutungen der Demokratie\|Zhao, Forst & Williams — Bedeutungen der Demokratie]] | Majoritäre vs. deliberative Demokratie; philosophischer Rahmen |
+| [[Zeitgeist/Zhao Tingyang, Forst und Williams — Tianxia und die Bedeutungen der Demokratie\|Zhao, Forst & Williams — Bedeutungen der Demokratie]] | Forst: Wer einer Ordnung unterworfen ist, entscheidet über sie mit; philosophischer Rahmen |
 | [[Zeitgeist/Christoph Butterwegge — Armut NEU DENKEN\|Butterwegge — Armut NEU DENKEN]] | Strukturelle Einordnung: Armut als politisch produziertes Problem |
 | [[Denker/Liya Yu — Der neuropolitische Gesellschaftsvertrag\|Liya Yu — Neuropolitischer Gesellschaftsvertrag]] | Humanisierende Räume, Ehrfurcht: demokratische Räume neuropolitisch gelesen |
 | [[Gedanken/Architekten des Lebendigen — Systeme die dem Leben dienen\|Architekten des Lebendigen]] | Theoretisches Fundament: Systeme, die dem Leben dienen |

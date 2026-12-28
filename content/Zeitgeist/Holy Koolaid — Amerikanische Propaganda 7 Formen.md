@@ -237,7 +237,7 @@ Brückenbegriff: **Kapitalismus und Demokratie als struktureller Widerspruch**. 
 
 ### → [[Zeitgeist/Zhao Tingyang, Forst und Williams — Tianxia und die Bedeutungen der Demokratie]]
 
-Brückenbegriff: **Amerikanischer Exzeptionalismus als Sonderfall westlicher Universalismus-Anmaßung**. Zhao analysiert, wie westliche politische Philosophie sich als universell ausgibt, während sie partikular ist; Holy Koolaid macht dasselbe für die US-Alltagsideologie — die Behauptung, das freieste Land zu sein, bei Platz 57 Pressefreiheit, ist genau Zhaos Kritik am Boden gebracht.
+Brückenbegriff: **Amerikanischer Exzeptionalismus als Sonderfall westlicher Universalismus-Anmaßung**. Rainer Forst sagt dort, viele Ansprüche auf Universalität seien in Wahrheit Herrschaftsansprüche gewesen, und Zhao Tingyang teilt diese Kritik. Holy Koolaid zeigt das im Alltag der USA: die Behauptung, das freieste Land zu sein, bei Platz 57 der Pressefreiheit. Die Brücke ist unsere.
 
 ### → [[Zeitgeist/Paul Lance — Amerikaner fragt Deutsche ueber Trump]]
 

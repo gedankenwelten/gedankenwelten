@@ -232,7 +232,7 @@ Die kulturelle Grundlage von Deep Innovation: Gabriel zeigt, warum Japan Philoso
 
 ### → [[Zeitgeist/Zhao Tingyang, Forst und Williams — Tianxia und die Bedeutungen der Demokratie|Zhao Tingyang & Forst — Tianxia und die Bedeutungen der Demokratie]]
 
-Beide diagnostizieren finanziellen Kapitalismus als Bedrohung der Demokratie — Zhao nennt ihn «ontologisches Verbrechen» und «neue Despotie». Gabriels Lösung (Ethikpflichten im Unternehmen, «true profit») bleibt innerhalb des bestehenden Rahmens; Zhao hält das für strukturell unzureichend und entwirft eine neue Weltordnung. Zhaos Individualismus-Kritik (Individualismus als politische Fiktion) fordert Gabriels Moraluniversalismus heraus, der vom einzelnen Akteur ausgeht.
+Zhao Tingyang nennt es, aus der Sicht des Mittelalters gesprochen, ein „ontologisches Verbrechen“, wie der Finanzkapitalismus Zeit und Zukunft verkauft, und fürchtet eine neue Despotie. Gabriel will den Kapitalismus von innen bessern, mit Ethikpflichten im Unternehmen und „true profit“; Zhao entwirft eine andere Weltordnung und gesteht, gegen das globale Kapital keine gute Idee zu haben. Zhaos Individualismus-Kritik (Individualismus als politische Fiktion) fordert Gabriels Moraluniversalismus heraus, der vom einzelnen Akteur ausgeht.
 
 ### → [[Yanis Varoufakis — Technofeudalism]]
 

@@ -128,6 +128,10 @@ Beide lehren in Yale, und beide fragen, wie eine Elite entsteht. Landemore sieht
 
 Der Gründer der Partei Losdemokratie beruft sich auf sie: *civic love* nenne Landemore die Bindung, die zwischen Bürgern entsteht, wenn sie gemeinsam beraten. Er will, dass Geloste entscheiden und das Los die Parlamentswahl ablöst. Dort stand 2022 auch Landemore, mit dem letzten Wort der Bevölkerung bei den großen Fragen. 2026 hält sie den Ersatz zumindest auf kurze Sicht nicht für machbar und spricht von einem „harmonischen Zusammenleben“ beider Kammern.
 
+### → [[DenkerVita/Melissa Williams|Melissa Williams]]
+
+Landemore setzt auf das Los, weil viele verschiedene Köpfe zusammen klüger sind. Williams will, dass lange Ausgeschlossene sich selbst vertreten, weil sie ihre Lage besser kennen und anderen oft mit gutem Grund misstrauen. Ein Los, das alle gleich behandelt, sichert ihnen den Platz nicht von selbst. Der Vergleich ist unserer.
+
 ---
 
 ## Gedankenwelten-Notes

@@ -249,7 +249,7 @@ Der Disput Konfuzius vs. Daoismus bildet die Trennlinie zwischen Rosas Resonanzt
 
 ### → [[Zeitgeist/Zhao Tingyang, Forst und Williams — Tianxia und die Bedeutungen der Demokratie|Zhao Tingyang & Forst — Tianxia und die Bedeutungen der Demokratie]]
 
-Zhao Tingyang ist der zeitgenössische Denker, der Konfuzius' *Ren*-Prinzip (Mensch als relationales Wesen) in eine vollständige Weltordnungstheorie übersetzt. Seine «konfuzianische Verbesserung» als kooperationstheoretisches Prinzip und die ontologische Kritik am Individualismus als «politische Fiktion» sind direkt aus der konfuzianischen Grundlage entwickelt. Diese Note zeigt die Tradition; die Zhao-Note zeigt, was daraus als globaler Designvorschlag werden kann.
+Zhao Tingyang nimmt einen Satz des Konfuzius, wer selbst stehen will, hilft anderen zu stehen, und macht daraus eine Regel für die Weltordnung: Besser geht es einem nur, wenn es allen besser geht. Eine konfuzianische Theorie will er damit nicht geschrieben haben. Tianxia sei Jahrhunderte älter als Konfuzius, und die Rangordnungen von dessen Ethik möchte er loswerden.
 
 - [[Walther Ziegler — Buddha in 60 Minuten]] — Buddhas Achsenzeit-Genosse mit gegensätzlicher Strategie: Konfuzius kultiviert Tugend in der Gesellschaft, Buddha zieht sich in die Meditation zurück. Derselbe Befund (Leiden an der menschlichen Kondition), aber Rückzug vs. Engagement als Grundentscheidung
 

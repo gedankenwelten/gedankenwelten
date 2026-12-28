@@ -4012,12 +4012,14 @@ tags:
 
 | | |
 |---|---|
-| **Vortrag / Video A** | [The Meanings of Democracy — Beijing Forum (Nov 2021)](https://www.youtube.com/watch?v=_zUnIiMv8rY) |
-| **Vortrag / Video B** | [GIP Lectures: A New Understanding of Tianxia (2022)](https://www.youtube.com/watch?v=FBljLrMk5Bg) |
+| **Vortrag / Video A** | [The Meanings of Democracy (Thomas Mann House und Goethe-Institut China, 10.01.2021)](https://www.youtube.com/watch?v=_zUnIiMv8rY) |
+| **Vortrag / Video B** | [GIP Lectures: Tingyang ZHAO — The Maze of Tianxia (Gesellschaft für interkulturelle Philosophie, 2022)](https://www.youtube.com/watch?v=FBljLrMk5Bg) |
 | **Notiz** | [[Zeitgeist/Zhao Tingyang, Forst und Williams — Tianxia und die Bedeutungen der Demokratie]] |
-| **DenkerVita** | [[DenkerVita/Zhao Tingyang]] |
+| **DenkerVitas** | [[DenkerVita/Zhao Tingyang]] · [[DenkerVita/Rainer Forst]] · [[DenkerVita/Melissa Williams]] |
 | **Transkript A** | `Gedankenwelten/Transkripte/ZhaoForst_Democracy_Transkript.txt` |
 | **Transkript B** | `Gedankenwelten/Transkripte/Zhao_GIP_Tianxia_Transkript.txt` |
+| **Kritik und Antwort** | [Buchsymposium zu *Alles unter dem Himmel*, ZfPP 7/1, 2020](https://doi.org/10.22613/zfpp/7.1.12) · [Callahan 2008](https://doi.org/10.1111/j.1468-2486.2008.00830.x) · [Ge Zhaoguang, „Imagining ‚All Under Heaven‘“](https://www.readingthechinadream.com/ge-zhaoguang-tianxia-and-utopia.html) |
+| **Interview 2023** | [Tianxia System and Smart Democracy (Global Dialogue)](https://globaldialogue.isa-sociology.org/articles/tianxia-system-and-smart-democracy-an-interview-with-zhao-tingyang) |
 
 ## Arnd Henze — Bonhoeffer und die Neue Rechte
 
@@ -5191,7 +5193,7 @@ tags:
 
 | | |
 |---|---|
-| **Primärquelle** | *The Basic Laws of Human Stupidity* (1976, in: *Allegro ma non troppo*, Il Mulino 1988) · [englischer Text](https://web.archive.org/web/20130216132858/http://www.cantrip.org/stupidity.html) |
+| **Primärquelle** | *The Basic Laws of Human Stupidity* (1976, vollständig Il Mulino, Bologna 2011, ISBN 978-88-15-23381-3) · [englische Netzfassung, gekürzt](https://web.archive.org/web/20130216132858/http://www.cantrip.org/stupidity.html) |
 | **Erklärvideo** | [Cipollas 5 Gesetze der Dummheit — Sprouts](https://www.youtube.com/watch?v=Yw04lEddNUY) (CC BY; ersetzt seit 14.10.2026 „Wahre Worte“, 5VNHIxbAz6Q — namenloser Content-Kanal) |
 | **Forschung** | [Marcelo Kuperman — The destructive effect of human stupidity (Kolloquium IFT 2022)](https://www.youtube.com/watch?v=XB48CH7fxNs) · [PRE 2020](https://doi.org/10.1103/PhysRevE.101.052307) · [EPJ B 2020](https://doi.org/10.1140/epjb/e2020-10339-3) |
 | **Notiz** | [[Carlo Cipolla — Die fünf Gesetze der Dummheit]] |

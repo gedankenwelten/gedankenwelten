@@ -91,6 +91,7 @@ Darity ist heterodoxer Ökonom mit klar linkem Politikprofil — Arbeitsplatzgar
 - [[DenkerVita/Akala|Akala]] — Akala zeigt, dass Rassenwissenschaft produziert wurde, weil eine Ökonomie sie brauchte. Darity sieht 2016 dieselbe Bewegung zurückkehren, durch die Hintertür der Genomik, über rassenspezifische Krankheiten und Medikamente. Bei beiden entlastet die Biologisierung, statt zu erklären — die Opferbeschuldigung eine Ebene tiefer: nicht mehr „ihr strengt euch nicht an“, sondern „ihr seid so“.
 - [[DenkerVita/Henrietta Lacks|Henrietta Lacks]] — keine Versicherung, kein Vermögen, und ein Vergleich erst nach Jahrzehnten, privat und vertraulich
 - [[DenkerVita/Sadie Alexander|Sadie Alexander]] — Auf ihre Rede von 1945 berufen sich Darity und Darrick Hamilton, wenn sie für eine staatliche Jobgarantie werben ([Darity & Hamilton 2018](https://doi.org/10.1007/978-3-319-66376-0_9)). Alexander hoffte auf den gemeinsamen Vorteil weißer und Schwarzer Arbeiter, Darity erklärt, warum eine Gruppe ihren Vorsprung verteidigt.
+- [[DenkerVita/Melissa Williams|Melissa Williams]] — Sie liest bei W. E. B. Du Bois, wie arme Weiße nach dem Bürgerkrieg aus Angst um ihren Platz gegen den eigenen Geldbeutel handelten. Darity erklärt dieselbe Haltung als Kalkül einer Gruppe, die ihren Vorsprung verteidigt. Nebeneinandergestellt haben wir das.
 
 ## Gedankenwelten-Notes
 

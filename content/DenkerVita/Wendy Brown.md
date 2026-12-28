@@ -95,6 +95,7 @@ tags: [denker-vita, demokratie, kapitalismus, neoliberalismus, usa, philosophie,
 
 ## Verbindungen zu anderen Denkern
 
+- [[DenkerVita/Rainer Forst|Rainer Forst]] — Mit ihm stritt sie 2008 in Berlin über Toleranz. Beide sehen darin eine Form der Macht. Er will die achtende von der demütigenden trennen, sie zweifelt, ob das gelingt: Wer geduldet wird, bleibt der andere.
 - [[DenkerVita/Michel Foucault]] — Ihr wichtigstes Werkzeug. Aus Foucaults Vorlesungen zur *Geburt der Biopolitik* nimmt Brown die Gouvernementalität, eine Macht, die nicht zwingt, sondern die Selbstführung der Subjekte formt. Ihr eigener Schritt ist die Frage, was aus dem *demos* wird, wenn sich alle Bürger als Humankapital verstehen.
 - [[DenkerVita/Isabell Lorey]] — Mit Alex Demirović liest Lorey Foucaults Gouvernementalität von der Seite des Subjekts: Prekarisierung als Regierungstechnik, die Unsicherheit gezielt verteilt. Brown fragt nach dem Gemeinwesen, das daraus entsteht. Lorey setzt dagegen Sorgebeziehungen und eine Demokratie, die im Präsens geübt wird; Brown bleibt hier bei der Diagnose, eine radikaldemokratische Vision skizziert sie erst in *Nihilistic Times*.
 - [[DenkerVita/Byung-Chul Han]] — Beide kommen über Foucault zum unternehmerischen Selbst, bei Han zum Leistungssubjekt, das sich freiwillig ausbeutet und das Selbstverwirklichung nennt. Han zieht die Linie nach innen, zu Erschöpfung und Depression, Brown nach außen, zu einer Demokratie, der das Volk abhandenkommt.

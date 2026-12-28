@@ -2,7 +2,7 @@
 title: "Wie teilt man eine endliche Welt?"
 date: 2026-12-05
 erstellt: 2026-12-05
-aktualisiert: 2026-12-25
+aktualisiert: 2026-12-28
 description: "Wer glaubt, es reiche nicht für alle, greift zu. Am Bodensee einigten sich Fischer jedes Jahr neu, beim Ozon die ganze Welt. Offene Fragen dazu, wie man teilt, was nicht mehr wächst."
 raetsel: "Ein Brot, rund wie die Welt. Einer kommt mit dem Schwert, die anderen mit einem Seil."
 panorama-art: wachsend
@@ -153,8 +153,8 @@ Unter allem liegt die Frage nach dem Hegemon. Orain beschreibt die liberalen Pha
 
 **Die Stimmen**
 
-- **[[Zeitgeist/Zhao Tingyang, Forst und Williams — Tianxia und die Bedeutungen der Demokratie#Drei konstitutionelle Konzepte — und warum sie besser als Kant sind|Zhao Tingyang]]** (Philosoph, Chinesische Akademie der Sozialwissenschaften): Politik müsse von der ganzen Welt ausgehen, ohne ein Außen, auf das man Kosten abwälzen kann, und Feindseligkeit verringern, statt Eigennutz zu mehren. Kritiker sehen darin einen verdeckten chinesischen Mittelpunkt.
-- **[[Zeitgeist/Zhao Tingyang, Forst und Williams — Tianxia und die Bedeutungen der Demokratie#Der Dialog der Universalismen: Forst contra Zhao|Rainer Forst]]** (Philosoph, Frankfurt): *„We have learned that many claims to universalism have been false claims — claims to domination.“* Sein Gegenmittel ist das Gespräch der Universalismen, gegründet auf sein Recht auf Rechtfertigung.
+- **[[Zeitgeist/Zhao Tingyang, Forst und Williams — Tianxia und die Bedeutungen der Demokratie#Drei Grundsätze und ein Streit mit Kant|Zhao Tingyang]]** (Philosoph, Chinesische Akademie der Sozialwissenschaften): Politik müsse von der ganzen Welt ausgehen, ohne ein Außen, auf das man Kosten abwälzen kann, und Feindseligkeit verringern, statt Eigennutz zu mehren. Kritiker sehen darin einen verdeckten chinesischen Mittelpunkt; er antwortet, Hierarchie und Hegemonie gerade entfernen zu wollen.
+- **[[Zeitgeist/Zhao Tingyang, Forst und Williams — Tianxia und die Bedeutungen der Demokratie#Falscher und wahrer Universalismus|Rainer Forst]]** (Philosoph, Frankfurt): Viele Ansprüche auf Universalität seien *„claims to domination“* gewesen, Ansprüche auf Herrschaft. Wer sie falsch nennt, setze aber einen wahren voraus. Gegen das globale Kapital reiche kein Netzwerk, es brauche eine Institution, die Rechenschaft schuldet.
 - **[[Denker/Kojin Karatani — Tauschformen und die Ueberwindung der Triade#Kant gegen Hegel: Weltrepublik als regulative Idee|Kojin Karatani]]** (Philosoph): Hegel nannte Kants Weltrepublik einen kindlichen Traum, ohne Vormacht gebe es kein Völkerrecht. Karatani gibt Hegel empirisch recht und hält Kants Idee trotzdem für notwendig.
 - **[[Denker/Arnaud Orain — Kapitalismus der Endlichkeit#Die Meere werden wieder militarisiert|Arnaud Orain]]:** Wo kein Hegemon die Meere freihält, werden Handelsschiffe wieder bewaffnet, *„dieselbe Verwischung der Grenzen zwischen Handels- und Kriegsmarine wie im 17. Jahrhundert“*.
 - **[[Zeitgeist/WDR Europaforum — Out of order Voelkerrecht#Ambos: Völkerrecht ist Eigeninteresse, kein Idealismus|Kai Ambos]]** (Völkerrechtler, Göttingen): Das Völkerrecht müsse man *„aus eigenen Interessen heraus schützen“*; Seerecht und Grenzverkehr funktionieren täglich.
@@ -193,6 +193,7 @@ Unter allem liegt die Frage nach dem Hegemon. Orain beschreibt die liberalen Pha
 | 24.12.2026 | [[Zeitgeist/Die Neuen Zwanziger — Was haelt hundert Jahre#Was tun Menschen, wenn es wirklich zusammenbricht?\|Die Neuen Zwanziger — Was hält hundert Jahre?]] | Können Menschen Knappes teilen: Hilfe nach Katastrophen (Tierney u. a. 2006, Drury u. a. 2019), wie lange sie hält (Ntontis u. a. 2020), Lebensdauer von Kommunen (Sosis & Bressler 2003) · Schulz als Stimme |
 | 23.12.2026 | [[Zeitgeist/Martin Andree - Monopole zerstoeren unsere Demokratie#War es beim Ozonloch die Öffentlichkeit?\|Martin Andree — Monopole zerstören unsere Demokratie]] | Trägt das Teilen vom Dorf bis zur Welt: Ozon, Öffentlichkeit und Industrie (Sunstein 2007, Maxwell & Briscoe 1997, Dugoua 2025), der erste FCKW-freie Kühlschrank von Foron und Greenpeace 1993 |
 | 25.12.2026 | [[Zeitgeist/Lea Gimpel — Die grosse Einhegung#Ist Wissen eine Weide?\|Lea Gimpel — Die große Einhegung]] | Können Menschen Knappes teilen: Wissen als Gemeingut mit endlicher Einrichtung (Hess & Ostrom 2003, Boyle 2003), Last der Bots bei Wikimedia |
+| 28.12.2026 | [[Zeitgeist/Zhao Tingyang, Forst und Williams — Tianxia und die Bedeutungen der Demokratie#Wer sitzt in der Mitte?\|Zhao Tingyang, Forst und Williams — Tianxia und die Bedeutungen der Demokratie]] | Trägt das Teilen vom Dorf bis zur Welt: Hat eine Welt ohne Außen doch eine Mitte? (Callahan 2008, Ge Zhaoguang, Gosepath 2020, Celikates 2020, Zhaos Erwiderung 2020) |
 
 ---
 

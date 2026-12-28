@@ -98,6 +98,7 @@ Die Gegenstimmen sind gewichtig. Von Lewis Mumford über Max Horkheimer und Herb
 - [[DenkerVita/Michael Hampe|Michael Hampe]] — ein Philosoph in Deweys Linie: Mit Dewey hält er die großen Theorien für essentialistisch, von ihm übernimmt er den Gedanken, dass eine Gesellschaft sich über ihre Schulen erneuert; sein Satz „Das Problem sind halt die Gewohnheiten“ klingt, so unsere Lesart, nach Deweys Psychologie der Gewohnheit.
 - [[DenkerVita/Hannah Arendt|Hannah Arendt]] — verlässlich seien die, die gewohnt sind, Dinge zu prüfen und selbst zu urteilen; Arendts Lehre aus der Diktatur steht, so unsere Einordnung, Deweys Unterscheidung nahe, nach der Regeln gewohnte Arten des Handelns sind und Prinzipien Methoden des Urteilens.
 - [[DenkerVita/Juergen Habermas|Jürgen Habermas]] — beide gründen die Demokratie auf Kommunikation, Dewey auf die „gemeinsam geteilte und mitgeteilte Erfahrung“, Habermas auf die Verständigung, die in jeder Sprechhandlung angelegt sei; die Nähe ist unsere Einordnung.
+- [[DenkerVita/Melissa Williams|Melissa Williams]] — Mit seinem Buch *Reconstruction in Philosophy* eröffnete sie 2021 ein Gespräch über Demokratie und Weltordnung: Eine Philosophie für die Gegenwart müsse bei den Veränderungen beginnen, die immer schneller in das Leben greifen ([▶ 5:16](https://www.youtube.com/watch?v=_zUnIiMv8rY&t=316)).
 
 ## Gedankenwelten-Notes
 

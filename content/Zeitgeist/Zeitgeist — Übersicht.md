@@ -302,7 +302,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Yonatan Zeigen — A Place For Us All|Yonatan Zeigen — A Place For Us All]] — Die Hamas ermordete am 7. Oktober seine Mutter. Yonatan Zeigen will danach mit einer jüdisch-arabischen Partei in die Knesset und sagt vorher, wann sie aufgeben würde. So kommt es.
 - [[Zeitgeist/ZAPP — Wie gross ist NIUS wirklich|ZAPP — Wie groß ist NIUS wirklich?]] — Julian Reichelt sagt, seine Sätze stünden in den Reden des Bundestags. Ein Reporter hat nachgesehen, und wir haben nachgezählt.
 - [[Zeitgeist/ZDFinfo — Feindbild Queer nach dem CSD-Anschlag|ZDFinfo — Feindbild Queer nach dem CSD-Anschlag]] — Nach dem tödlichen Anschlag auf den Berliner CSD fragt eine Dokumentation, woher der Hass auf queere Menschen kommt. Die Antworten führen nach rechts, zum Islamismus und in die Mitte.
-- [[Zeitgeist/Zhao Tingyang, Forst und Williams — Tianxia und die Bedeutungen der Demokratie|Zhao Tingyang, Forst und Williams — Tianxia und die Bedeutungen der Demokratie]] — Das Individuum ist für Zhao Tingyang eine Fiktion, der Ausgangspunkt der Politik muss die Welt sein. Rainer Forst hält mit einem anderen Universalismus dagegen.
+- [[Zeitgeist/Zhao Tingyang, Forst und Williams — Tianxia und die Bedeutungen der Demokratie|Zhao Tingyang, Forst und Williams — Tianxia und die Bedeutungen der Demokratie]] — Zhao Tingyang will die Politik bei der Welt beginnen lassen statt beim Einzelnen. Rainer Forst fragt, wer dann entscheidet und wem diese Welt Rechenschaft schuldet.
 
 ### USA & Trump
 

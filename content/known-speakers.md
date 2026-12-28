@@ -2519,3 +2519,9 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Sarah Yerkes
 **Status:** ✓ Vollanalyse → [[DenkerVita/Sarah Yerkes]]
+
+## Rainer Forst
+**Status:** ✓ Vollanalyse → [[DenkerVita/Rainer Forst]]
+
+## Melissa Williams
+**Status:** ✓ Vollanalyse → [[DenkerVita/Melissa Williams]]

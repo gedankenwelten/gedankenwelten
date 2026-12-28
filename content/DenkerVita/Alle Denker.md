@@ -414,6 +414,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## F
 
+**[[DenkerVita/Rainer Forst|Rainer Forst]]** — Politischer Philosoph (*1964, Goethe-Universität Frankfurt, Forschungszentrum Normative Ordnungen); Recht auf Rechtfertigung, Gerechtigkeit als Frage der Herrschaft, Toleranz aus Respekt, noumenale Macht
+
 **[[DenkerVita/Gillian Forrester|Gillian Forrester]]** — Professorin für vergleichende Kognition (University of Sussex); Händigkeit, Hirnhälften und der Ursprung der Sprache in den Händen, bei Menschenaffen und Kleinkindern
 
 **[[DenkerVita/Andrew Fraser|Andrew Fraser]]** — Reise- und Reportage-YouTuber, filmt seit 2023 Lebensweisen und Umweltschäden in Süd- und Südostasien, zuvor Co-Host der Best Ever Food Review Show
@@ -1462,6 +1464,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Susanne Weigelin-Schwiedrzik|Susanne Weigelin-Schwiedrzik]]** — Sinologin und Japanologin (Uni Wien, 2011–2015 Vizerektorin); chinesische Geschichtsschreibung, Kulturrevolution, Hungersnot-Diskurs; außenpolitische Realistin: „Balance of Power“ statt Moral, Europa als versteckter Akteur im Dreieck China–USA–Russland; *China und die Neuordnung der Welt* (2023)
 
 **[[DenkerVita/Wendy Brown|Wendy Brown]]** — Politische Theoretikerin und Kritikerin des Neoliberalismus (bis 2026 UPS Foundation Professor, heute emeritiert, Institute for Advanced Study in Princeton); Foucault-Gelehrte; Analyse: Neoliberalismus als Regierungsrationalität, nicht nur Wirtschaftspolitik; Demokratie-Aushöhlung von innen; Kernwerk *Undoing the Demos* (2015, Spitz Prize 2017); *In the Ruins of Neoliberalism* (2019); aktive akademische Widerstandspraxis gegen UC-Privatisierung
+
+**[[DenkerVita/Melissa Williams|Melissa Williams]]** — Politikwissenschaftlerin (University of Toronto), Gründungsdirektorin des Centre for Ethics; *Voice, Trust, and Memory* (1998): Wer lange ausgeschlossen war, muss selbst vertreten sein; Bürgerschaft als geteiltes Schicksal
 
 **[[DenkerVita/Torsten Wilholt|Torsten Wilholt]]** — Wissenschaftsphilosoph (Leibniz Universität Hannover), Erkenntnistheorie und soziale Erkenntnistheorie; fragt, wann Vertrauen in die Wissenschaft berechtigt ist, und zeigt, dass es geteilte Werturteile über induktive Risiken voraussetzt; *Die Freiheit der Forschung* (2012), Ko-Direktor der DFG-Gruppe SOCRATES
 

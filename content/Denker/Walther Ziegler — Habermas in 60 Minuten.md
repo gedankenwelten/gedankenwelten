@@ -206,7 +206,7 @@ Zieglers Theorie, in ein Leben gestellt: die Sporthalle in Hannover, der Histori
 
 ---
 
-- [[Zeitgeist/Zhao Tingyang, Forst und Williams — Tianxia und die Bedeutungen der Demokratie|Zhao Tingyang & Forst — Tianxia und die Bedeutungen der Demokratie]] — Forst (Habermas-Schüler) trifft auf Zhao Tingyang im direkten Clash: Habermas' kommunikative Vernunft als Gegenmittel zur Kolonisierung der Lebenswelt vs. Zhaos Diagnose der «neuen Despotie», die institutionelles Redesign erfordert. Die Kolonialisierungs-These und die Tianxia-Demokratiekritik überschneiden sich — die Konsequenzen könnten verschiedener nicht sein.
+- [[Zeitgeist/Zhao Tingyang, Forst und Williams — Tianxia und die Bedeutungen der Demokratie|Zhao Tingyang & Forst — Tianxia und die Bedeutungen der Demokratie]] — Rainer Forst, bei Habermas promoviert, im Gespräch mit Zhao Tingyang. Zhao hält kommunikative Vernunft für ein Werkzeug kleiner Runden und würde Habermas darum in seine Wissenschaftskomitees einladen. Forst vertraut darauf, dass im Raum der Gründe alle gleich sind.
 
 ---
 

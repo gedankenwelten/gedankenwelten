@@ -22,6 +22,30 @@ Die Gedankenwelten (luc)
 
 *Alles fließt — auch eine Gedankenwelt. Hier sammelt sich, was zuletzt entstanden ist.*
 
+### Zeitgeist
+
+> **28.12.** — [[Zeitgeist/Zhao Tingyang, Forst und Williams — Tianxia und die Bedeutungen der Demokratie|Zhao Tingyang, Forst und Williams — Tianxia und die Bedeutungen der Demokratie]]
+>
+> Zhao Tingyang will die Politik bei der Welt beginnen lassen statt beim Einzelnen. Rainer Forst fragt, wer dann entscheidet und wem diese Welt Rechenschaft schuldet.
+
+> **27.12.** — [[Zeitgeist/Tariq Ali — Churchill und das Empire|Tariq Ali — Churchill und das Empire]]
+>
+> Ein Mann, der 1940 nicht verhandelte, und ein Empire, das Bengalen hungern ließ. Tariq Ali will das Heiligenbild abhängen. Wir haben nachgesehen, was darunter hält.
+
+> **27.12.** — [[Zeitgeist/Ingolfur Bluehdorn und Heinz Bude — Was wenn wir falsch lagen|Ingolfur Blühdorn und Heinz Bude — Was, wenn wir falsch lagen?]]
+>
+> Milch lässt nicht mit sich verhandeln. Ingolfur Blühdorn hält auch das grüne, emanzipatorische Projekt für abgelaufen und sucht dessen Spuren bei der AfD.
+
+> **27.12.** — [[Zeitgeist/Bader Al-Saif — Wir bleiben Nachbarn|Bader Al-Saif — Wir bleiben Nachbarn]]
+>
+> Kuwait steht unter Beschuss, und ein Historiker von dort spricht über Regen, Wasser und die Frage, wie man mit einem Nachbarn lebt, der gerade auf einen schießt.
+
+> **27.12.** — [[Zeitgeist/Ulrich Schneider — Arm, aber keine Loser|Ulrich Schneider — Arm, aber keine Loser]]
+>
+> Die Arbeiter in seiner Straße hatten wenig Geld und hielten sich nicht für Verlierer. Ulrich Schneider über eine Kindheit in Oberhausen und die Frage, was Armut heute so klein macht.
+
+> → *85 weitere in* [[Zeitgeist]]
+
 ### Denker
 
 > **28.12.** — [[Denker/Carlo Cipolla — Die fünf Gesetze der Dummheit|Carlo Cipolla — Die fünf Gesetze der Dummheit]]
@@ -48,9 +72,17 @@ Die Gedankenwelten (luc)
 
 ### Panorama
 
+> **28.12.** — [[Panorama/Wie teilt man eine endliche Welt|Wie teilt man eine endliche Welt?]]
+>
+> Wer glaubt, es reiche nicht für alle, greift zu. Am Bodensee einigten sich Fischer jedes Jahr neu, beim Ozon die ganze Welt. Offene Fragen dazu, wie man teilt, was nicht mehr wächst.
+
 > **28.12.** — [[Panorama/Was macht die KI aus unserem Denken|Was macht die KI aus unserem Denken?]]
 >
 > Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben.
+
+> **28.12.** — [[Panorama/Wie kann Demokratie funktionieren|Wie kann Demokratie funktionieren?]]
+>
+> Wer entscheidet — Gewählte, Geloste oder alle? Und was hält die Mehrheit in Schranken? Sieben offene Fragen zur Bauweise der Demokratie, und die Stimmen, die sich an ihnen reiben.
 
 > **27.12.** — [[Panorama/Wann soll der Staat Unternehmer sein|Wann soll der Staat Unternehmer sein?]]
 >
@@ -60,39 +92,7 @@ Die Gedankenwelten (luc)
 >
 > Costa Rica ist ärmer als die USA und lebt länger; seit 1991 ist Deutschlands BIP doppelt so stark gewachsen wie sein Wohlfahrtsindex. Drei Fragen dazu, was Wohlstand ist: Geld, Zufriedenheit oder ein Maß, auf das man sich erst einigen muss.
 
-> **27.12.** — [[Panorama/Wer macht die Meinung|Wer macht die Meinung?]]
->
-> Lenkt jemand die öffentliche Meinung, oder lenkt die Routine? Sechs offene Fragen zu Redaktionen, Besitzern, Plattformen, Staaten und Unterhaltung, und dazu, wann Misstrauen gegen Medien wach hält und wann es blind macht.
-
-> **27.12.** — [[Panorama/Was ist Grosszuegigkeit|Was ist Großzügigkeit?]]
->
-> Beginnt Großzügigkeit, wo der Anspruch endet, und wer kann sie sich leisten? Vier offene Fragen nach der Lüneburger Utopie-Konferenz 2026, und die Stimmen, die sich an ihnen reiben.
-
 > → *31 weitere in* [[Panorama]]
-
-### Zeitgeist
-
-> **27.12.** — [[Zeitgeist/Tariq Ali — Churchill und das Empire|Tariq Ali — Churchill und das Empire]]
->
-> Ein Mann, der 1940 nicht verhandelte, und ein Empire, das Bengalen hungern ließ. Tariq Ali will das Heiligenbild abhängen. Wir haben nachgesehen, was darunter hält.
-
-> **27.12.** — [[Zeitgeist/Ingolfur Bluehdorn und Heinz Bude — Was wenn wir falsch lagen|Ingolfur Blühdorn und Heinz Bude — Was, wenn wir falsch lagen?]]
->
-> Milch lässt nicht mit sich verhandeln. Ingolfur Blühdorn hält auch das grüne, emanzipatorische Projekt für abgelaufen und sucht dessen Spuren bei der AfD.
-
-> **27.12.** — [[Zeitgeist/Bader Al-Saif — Wir bleiben Nachbarn|Bader Al-Saif — Wir bleiben Nachbarn]]
->
-> Kuwait steht unter Beschuss, und ein Historiker von dort spricht über Regen, Wasser und die Frage, wie man mit einem Nachbarn lebt, der gerade auf einen schießt.
-
-> **27.12.** — [[Zeitgeist/Ulrich Schneider — Arm, aber keine Loser|Ulrich Schneider — Arm, aber keine Loser]]
->
-> Die Arbeiter in seiner Straße hatten wenig Geld und hielten sich nicht für Verlierer. Ulrich Schneider über eine Kindheit in Oberhausen und die Frage, was Armut heute so klein macht.
-
-> **27.12.** — [[Zeitgeist/Guenter Grzega — Ein Bankvorstand ueber Geld und Schulden|Günter Grzega — Ein Bankvorstand über Geld und Schulden]]
->
-> Er leitete eine Bank und hätte wahrscheinlich nicht ganz erklären können, wie Geld entsteht. Dann las Günter Grzega nach. Was er daraus über Schulden, Löhne und Gemeinwohl schließt, trägt verschieden weit.
-
-> → *84 weitere in* [[Zeitgeist]]
 
 ### Geistesblitz
 
