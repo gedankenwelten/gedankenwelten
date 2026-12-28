@@ -357,7 +357,7 @@ Zwei Vorträge vor europäischem Publikum, beide kreisen um die Erde als gemeins
 
 ### → [[Denker/Philipp Blom — Die Unterwerfung#Wir sind Natur|Philipp Blom — Die Unterwerfung]]
 
-Der Historiker erzählt die Geschichte, deren Ende Krenak erlebt: wie der Satz „Macht euch die Erde untertan“ aus der Bronzezeit in die Gleichungen der Ökonomen kam. Beide sehen im Traum vom Mars dieselbe Logik weiterlaufen. Blom findet am Ende drei Wörter, „Wir sind Natur“, und braucht dafür die Mikroben im Darm. Krenak braucht nur eines, Humus.
+Der Historiker erzählt die Geschichte, deren Ende Krenak erlebt: wie der Gedanke hinter „Macht euch die Erde untertan“ vom Zedernwald des Gilgamesch in die Gleichungen der Ökonomen kam. Beide sehen im Traum vom Mars dieselbe Logik weiterlaufen. Blom findet am Ende drei Wörter, „Wir sind Natur“, und braucht dafür die Mikroben im Darm. Krenak braucht nur eines, Humus.
 
 ---
 

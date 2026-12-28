@@ -384,7 +384,7 @@ Münkler nennt den Fortschrittsglauben, den Reckwitz seziert, die Angstblockade 
 
 ### → [[Philipp Blom — Die Unterwerfung]]
 
-Blom kommt unabhängig zur selben Genealogie: Fortschritt als umetikettierte Heilsgeschichte, der Kredit über 100, der mit 110 zurückgezahlt werden muss, als eingebauter Wachstumszwang. Er verlängert die Linie bis zum Bibelsatz „Macht euch die Erde untertan“, und sein „Siegen macht dumm“ ist Reckwitz' blinder Fleck Verlust, erzählt aus der Sicht des Siegers.
+Blom kommt unabhängig zur selben Genealogie: Fortschritt als umetikettierte Heilsgeschichte, der Kredit über 100, der mit 110 zurückgezahlt werden muss, als eingebauter Wachstumszwang. Er verlängert die Linie bis zum Bibelsatz „Macht euch die Erde untertan“, und mit „Siegen macht dumm“ erzählt er aus der Sicht des Siegers, was Reckwitz als fehlende Sprache für den Verlust beschreibt (unsere Brücke).
 
 ### → [[Goepel, Bleisch, El-Mafaalani, Schmitt — Verhaerten ueberall, und nun|Göpel, Bleisch, El-Mafaalani, Schmitt — Verhärten. Überall. Und nun?]]
 

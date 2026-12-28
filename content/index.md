@@ -68,7 +68,7 @@ Die Gedankenwelten (luc)
 >
 > Der Glaube mag vom Himmel fallen wie Regen, getrunken wird er auf der Erde. Abdolkarim Soroush erklärt, warum es keine letzte Deutung des Korans gibt und Muslime demokratisch leben können.
 
-> → *42 weitere in* [[Denker]]
+> → *43 weitere in* [[Denker]]
 
 ### Panorama
 

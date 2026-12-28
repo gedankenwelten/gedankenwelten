@@ -370,7 +370,7 @@ Wagners Gedenkstätten müssen zunehmend ohne die auskommen, die dabei waren. Ji
 
 ### → [[Philipp Blom — Die Unterwerfung]]
 
-Blom liefert das historische Muster zu Wagners Arbeit: Vermeidungshaltungen wie das „Nie wieder“ halten zwei bis drei Generationen, dann wird die Lehre für die Nachgeborenen „eine Möglichkeit unter vielen“. Was Blom konstatiert, versucht die Gedenkstätte aufzuhalten, wenn keine Zeugen mehr sprechen.
+Blom liefert das historische Muster zu Wagners Arbeit: Vermeidungshaltungen wie das „Nie wieder“ halten zwei bis drei Generationen, dann ist das Vermiedene für die Nachgeborenen wieder „eine Möglichkeit unter vielen“. Was Blom konstatiert, versucht die Gedenkstätte aufzuhalten, wenn keine Zeugen mehr sprechen.
 
 ### → [[Christoph Safferling — Nuernberg und die Ohnmacht des Voelkerrechts]]
 

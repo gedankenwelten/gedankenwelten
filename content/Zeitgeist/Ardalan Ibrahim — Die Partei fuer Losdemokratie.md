@@ -377,7 +377,7 @@ Ibrahim beschimpft Habermas und baut zugleich eine Maschine für dessen herrscha
 
 ### → [[Philipp Blom — Die Unterwerfung]]
 
-Das Gespräch, das Ibrahim einen „kleinen Baustein“ auf dem Weg zu seiner Partei nennt: In Jung & Naiv 670 (Oktober 2023) wirbt Blom für geloste Bürgerversammlungen als *Ergänzung* des Parlaments, beratend wie Geschworene, begleitet von gelosten Expertinnen. Das ist die gemäßigte Fassung der Idee, Ibrahims entscheidende Losgremien gehen weit darüber hinaus. Bloms „neuer Adel“, der weniger Steuern zahlt und sich Staatsbürgerschaften kauft, ist die ökonomische Hälfte dessen, was Ibrahim Aristokratie nennt.
+Das Gespräch, das Ibrahim einen „kleinen Baustein“ auf dem Weg zu seiner Partei nennt: In Jung & Naiv 670 (Oktober 2023) wirbt Blom für geloste Bürgerversammlungen als *Ergänzung* des Parlaments. Wie Geschworene sollen sie sich mehrere Tage beraten und dann „über Sachen entscheiden können“; wie verbindlich, sagt er nicht. Ibrahims Ideal geht weiter, es kommt ohne gewählten Bundestag aus. Bloms „neuer Adel“, der weniger Steuern zahlt und sich Staatsbürgerschaften kauft, ist die ökonomische Hälfte dessen, was Ibrahim Aristokratie nennt.
 
 ### → [[Marco Buelow — Korrumpiert|Marco Bülow — Korrumpiert]]
 

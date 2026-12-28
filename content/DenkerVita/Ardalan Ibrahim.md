@@ -82,7 +82,7 @@ Auf der Achse zwischen links und rechts will Ibrahim nicht stehen. Die Achse sel
 
 ## Verbindungen zu anderen Denkern
 
-- [[DenkerVita/Philipp Blom|Philipp Blom]] — Sein Gespräch bei Jung & Naiv war ein Baustein auf dem Weg zur Parteigründung. Blom wollte geloste Versammlungen als Ergänzung des Parlaments, Ibrahim will, dass sie entscheiden.
+- [[DenkerVita/Philipp Blom|Philipp Blom]] — Sein Gespräch bei Jung & Naiv war ein Baustein auf dem Weg zur Parteigründung. Beide wollen, dass Geloste entscheiden. Blom stellt sie neben das Parlament, Ibrahims Ideal kommt ohne gewählten Bundestag aus.
 - [[DenkerVita/David Van Reybrouck|David Van Reybrouck]] — *Gegen Wahlen* sei für die Losdemokraten „so ein Meilenstein“ ([▶ 60:46](https://www.youtube.com/watch?v=HVojqYBttw0&t=3646)), und das Präferendum hält Ibrahim als „Notausschalter“ bereit, falls die Leute den Gelosten nicht trauen ([▶ 191:26](https://www.youtube.com/watch?v=HVojqYBttw0&t=11486)). Eine geloste Kammer neben der gewählten, wie Van Reybrouck sie vorschlägt, lehnt er ab ([▶ 237:09](https://www.youtube.com/watch?v=HVojqYBttw0&t=14229)).
 - [[DenkerVita/Hélène Landemore|Hélène Landemore]] — Auf sie beruft er sich beim Wort *civic love*, der Bindung zwischen Bürgern, die gemeinsam entscheiden ([▶ 231:51](https://www.youtube.com/watch?v=HVojqYBttw0&t=13911)). Gewählte Kammern ganz durch geloste zu ersetzen, wie er es sich wünscht, hält sie 2026 zumindest auf kurze Sicht nicht für machbar.
 - [[DenkerVita/Marco Buelow|Marco Bülow]] — Die Partei schrieb ihm nach seinem Tod einen Nachruf: Man habe intensive Gespräche geführt und hätte ihn gern dabeigehabt ([Pressemeldung vom 30.01.2026](https://losdemokratie.de/docs/presse)). Bülow wollte Bürgerräte als Ergänzung des Parlaments.
