@@ -1275,7 +1275,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Silvia Rivera Cusicanqui|Silvia Rivera Cusicanqui]]** — Bolivianische Soziologin und Aktivistin Aymara-Abstammung; Gründerin THOA (Taller de Historia Oral Andina) 1983; Kernkonzept ch'ixi (nicht-harmonische Koexistenz); Kritik an akademischem Dekolonialitäts-Chic und an Evo Morales; Anarchistische Epistemologie, Oral History als Praxis, Sociología de la imagen
 
-**[[DenkerVita/Silke Stremlau|Silke Stremlau]]** — Geschäftsführerin Finance for Transition (F4T gGmbH, seit 2026); Vorsitzende Sustainable Finance-Beirat der Bundesregierung (2019–2025); Pionierin institutioneller ESG-Bewertung seit 2000; Transformationsfinanzierung, Kapitalallokation als strategisches Instrument, Langfristkapital vs. Renditekapital; Leser- und Vordenkerinnenpreis 2024
+**[[DenkerVita/Silke Stremlau|Silke Stremlau]]** — Sozialwissenschaftlerin und Bankbetriebswirtin, leitet seit 2026 den Thinktank Finance for Transition (F4T); im Sustainable-Finance-Beirat der Bundesregierung ab 2019, Vorsitz 2022–2025; davor imug und Vorständin der Hannoverschen Kassen; „Geld ist niemals neutral“, langfristiges Kapital für den Umbau, Klimasparen, Rüstung notwendig, aber nicht nachhaltig
 
 **[[DenkerVita/Damir Skenderovic|Damir Skenderovic]]** — Schweizer Historiker (Prof. Zeitgeschichte, Univ. Freiburg), Erforscher der radikalen Rechten; Standardwerk *The Radical Right in Switzerland*; Kontinuität statt Ausbruch, verdrängte rechtsextreme Vergangenheit der Schweiz, Rechtspopulismus als Diskursverschieber
 

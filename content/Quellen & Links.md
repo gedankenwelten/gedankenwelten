@@ -3733,12 +3733,11 @@ tags:
 
 | | |
 |---|---|
-| **Website** | [silke-stremlau.de](https://www.silke-stremlau.de/) |
-| **Offizielle Bio** | Geschäftsführerin Finance for Transition (F4T gGmbH), Vorsitzende Sustainable Finance-Beirat der Bundesregierung (2019–2025) |
+| **Website** | [silke-stremlau.de](https://www.silke-stremlau.de/) · [Finance for Transition](https://www.finance4transition.de/) |
 | **DenkerVita** | [[DenkerVita/Silke Stremlau]] |
-| **Interviews** | [Finanzfluss: Ist ESG-Investing am Ende?](https://megaphone.link/FGH8096957738) · [Investieren NEU DENKEN mit Maja Göpel](https://www.youtube.com/watch?v=f9L5eHdfniM) · [Grad Global: Finanzmarkt nachhaltig aufstellen](https://open.spotify.com/episode/2Y7p4RqlrTFRX2xsVQzFMo) |
-| **Publikationen** | ZEIT Academy Kurs "Nachhaltig Investieren" (2024) · FAZ-Porträt "Raus aus der Nische" (2024) · BaFin-Journal "Nachhaltigkeit als Chance" (2019) |
-| **Kernthesen** | Geld ist niemals neutral · Kapitalallokation als politisches Problem · Langfristkapital schlägt Renditekapital · Transformationsfinanzierung erfordert Mut, Haltung, Zuversicht |
+| **Videos** | [Was bringen nachhaltige Investments? (Finanzfluss, 2025)](https://www.youtube.com/watch?v=x0HkjjilfwM) · [Investieren NEU DENKEN mit Maja Göpel (2026)](https://www.youtube.com/watch?v=f9L5eHdfniM) · [Geld ist niemals neutral! (Vortrag, 2021)](https://www.youtube.com/watch?v=MQkpfLHOytY) · [Was Banken jetzt wirklich verändern müssen (Netfonds, 2026)](https://www.youtube.com/watch?v=w7BfFFJBnjY) |
+| **Presse** | [Was bleibt vom Sustainable-Finance-Beirat? (Börsen-Zeitung, 10.07.2025)](https://www.boersen-zeitung.de/esg-pro/was-bleibt-vom-sustainable-finance-beirat) · [Selbstauskunft bei Futurewoman](https://www.futurewoman.de/de/futurewoman/stremlau-silke.php) · [Interview portfolio institutionell (20.03.2024)](https://www.portfolio-institutionell.de/nachhaltigkeit-muss-als-risiko-und-chancenthema-verstanden-werden/) |
+| **Gegenseite** | [Streitgespräch mit Achim Dercks, DIHK (FAZ, 27.02.2025, Bezahlschranke)](https://www.faz.net/aktuell/wirtschaft/jeder-verbindet-nachhaltigkeit-mit-buerokratie-110317128.html) · [Hartzmark & Shue 2026 (NBER-Arbeitspapier)](https://doi.org/10.3386/w35519) |
 
 
 ## NANO Talk — Eliten: Zwischen Machtmissbrauch und Verantwortung (3sat, 2026)
