@@ -342,6 +342,10 @@ Urner teilt Leppins Diagnose bis ins Bild der Savanne. Ihr Gegenmittel ist aber 
 
 Zwei Fälle für die Frage, ob eine gute Nachricht die Falschen beruhigt: der Rückgang der Brände, hinter dem vor allem umgepflügte Savanne steht, und ein deutscher Fahrplan, dessen Programm der Expertenrat für ungenügend hält.
 
+### → [[GoodNews/Mats Schoenauer — Zehn gute Nachrichten 2026|Mats Schönauer — Zehn gute Nachrichten 2026]]
+
+Schönauer macht zum Jahresende, was Leppin hier begründet: Er stellt den schlechten Schlagzeilen zehn gute gegenüber. An der Quelle nachgelesen, brauchen die meisten einen zweiten Satz.
+
 ---
 
 ## Weiterdenken

@@ -297,6 +297,10 @@ Eine Folge ihres Podcasts vom März. Vieles, was sie im Rückblick über Reiche,
 
 Elias fragt im Zug, ob die Zeit vergeht oder wir. Gramsci ärgert sich im selben Geist über den Kalender, der so tut, als habe die Zeit Türen. Dass beide zusammengehören, ist unsere Brücke, keiner nennt den anderen.
 
+### → [[GoodNews/Mats Schoenauer — Zehn gute Nachrichten 2026|Mats Schönauer — Zehn gute Nachrichten 2026]]
+
+Der andere Rückblick, einen Tag früher erschienen: Der Medienkritiker Mats Schönauer zählt auf, was 2026 gelungen ist, und lässt das Schlimme mit Absicht weg.
+
 ---
 
 ## Weiterdenken

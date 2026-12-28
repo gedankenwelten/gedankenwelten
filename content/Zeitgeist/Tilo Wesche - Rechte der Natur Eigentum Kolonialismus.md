@@ -502,6 +502,10 @@ Wem gehört Grundwasser? Rechtlich niemandem; ein Allgäuer Quellbauer sagt, das
 
 Das Panorama geht seinen Beispielen nach: Los Cedros, wo der Bergbau aufhörte, und das Mar Menor, dem das Gesetz bisher nicht anzusehen ist. Dazu die Frage, ob ein Recht etwas ändert, solange niemand es durchsetzt.
 
+### → [[GoodNews/Mats Schoenauer — Zehn gute Nachrichten 2026#Der Hambi bleibt|Mats Schönauer — Zehn gute Nachrichten 2026]]
+
+Wie es mit dem Hambacher Wald weiterging: Im Juni 2026 unterschrieben Land, RWE und BUND, dass er spätestens 2035 in öffentliches Eigentum übergeht und zur Wildnis werden darf.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

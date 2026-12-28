@@ -26,13 +26,13 @@ tags: [denker-vita, medien, desinformation, deutschland, medienkritik]
 
 ## Biografie
 
-Mats Schönauer, geboren 1989, studierte in Dortmund Journalistik und volontierte bei der *Westfälischen Rundschau*. Im April 2013 eröffnete er mit Moritz Tschermak das Watchblog **Topf voll Gold** über die Regenbogenpresse, hervorgegangen aus ihrer gemeinsamen Bachelorarbeit. Das Blog gehört seit 2016 zu Übermedien. 2017 erhielt er dafür den Sonderpreis Medienkritik beim Alternativen Medienpreis.
+Mats Schönauer, geboren 1989, studierte in Dortmund Journalistik ([Übermedien](https://uebermedien.de/author/mats-schoenauer/), [Kiepenheuer & Witsch](https://www.kiwi-verlag.de/autor/mats-schoenauer-4003202)). Aus dem Studium heraus gründete er 2013 mit Moritz Tschermak das Watchblog **Topf voll Gold** über die Regenbogenpresse. Es war schwer zu finanzieren, ruhte ab September 2015 und kam im Oktober 2016 als eigene Rubrik bei Übermedien zurück ([DWDL](https://www.dwdl.de/nachrichten/58079/der_topfvollgold_kehrt_bei_uebermedien_zurueck/)). 2017 bekam er dafür den Alternativen Medienpreis in der Kategorie Medienkritik ([Preisträger 2017](https://www.alternativer-medienpreis.de/preistraeger-2017/)).
 
-Parallel arbeitete er beim **BILDblog**, das er bis 2016 leitete, dann übernahm Tschermak. Den Beginn der Leitung gibt der Verlag mit 2013 an, das Impressum spricht eher für Anfang 2014. Im Mai 2021 erschien das gemeinsame Buch über die BILD-Zeitung, mit einem Nachwort von Kevin Kühnert.
+Parallel arbeitete er beim **BILDblog**, das er bis 2016 leitete. Sein Verlag lässt die Leitung 2013 beginnen ([Kiepenheuer & Witsch](https://www.kiwi-verlag.de/autor/mats-schoenauer-4003202)), das Blog selbst stellte ihn im Juni 2014 als „neuen Chef“ vor ([BILDblog](https://bildblog.de/58026/happy-birthday-bildblog/)). Im Mai 2021 erschien das gemeinsame Buch mit Tschermak über die BILD-Zeitung ([Deutschlandfunk Kultur](https://www.deutschlandfunkkultur.de/neues-buch-vom-bildblog-wie-die-bild-die-gesellschaft-100.html)).
 
-Seit 2024 betreibt er den YouTube-Kanal **Topfvollgold**, Stand heute 189.000 Abonnenten. Eine Zeile steht über allem: „Einer muss es ja machen.“ Sein Handwerk ist das Nachfragen. Für den Fall aus Dortmund fuhr er nach eigenen Worten zweimal quer durch Deutschland, und bei Clownswelt ordnete er alle 500 Videos nach ihrem Hauptthema ein.
+Seit 2024 betreibt er den YouTube-Kanal **Topfvollgold** ([Über mich](https://topfvollgold.de/ueber-mich/)). Über dem Kanal steht: „Einer muss es ja machen“ ([Kanalseite](https://www.youtube.com/@topfvollgold)). Sein Handwerk ist das Nachfragen. Für den Fall aus Dortmund fuhr er nach eigenen Worten zweimal quer durch Deutschland ([▶ 0:46](https://www.youtube.com/watch?v=XiC0qsyka0M&t=46)), und bei Clownswelt sah er sich nach eigener Angabe zu allen 500 Videos das Hauptthema an ([▶ 9:51](https://www.youtube.com/watch?v=x9VdiCpj3aQ&t=591)). Weil es auf dem Hauptkanal „vor allem um schlimme Sachen“ geht, zeigt er auf dem Zweitkanal *Mats Appreciated* das Gegenteil, zum Jahresende 2026 etwa zehn gute Nachrichten ([▶ 0:00](https://www.youtube.com/watch?v=I0dJuk8gOEU&t=0)).
 
-Das hat seinen Preis. Im Sommer 2025 bekam er nach seinem kritischen Video zu Böhmermann ein Drohschreiben, das er „allem Anschein nach von links“ verortet, und schaltete die Polizei ein. Im Oktober 2025 berichtete er von Drohungen von rechts, von der Kriminalpolizei und zusätzlichen Schlössern. Er gibt seine Adresse nicht öffentlich an. Dass die Gruppe hinter dem ersten Schreiben Strafanzeige gegen ihn erstattet habe, sagt er selbst; den Ausgang kennen wir nicht. All das ist seine eigene Darstellung ([Video]((https://www.youtube.com/watch?v=HDxRPRBe4YY)), [Video](https://www.youtube.com/watch?v=EN7cSwZXRFI), [Jahresrückblick](https://www.youtube.com/watch?v=vWpKE19Q3NA)).
+Das hat seinen Preis. Im Sommer 2025 bekam er nach seinem kritischen Video zu Böhmermann ein Drohschreiben, das er „allem Anschein nach von links“ verortet, und schaltete die Polizei ein. Im Oktober 2025 berichtete er von Drohungen von rechts, von der Kriminalpolizei und zusätzlichen Schlössern. Er gibt seine Adresse nicht öffentlich an. Dass die Gruppe hinter dem ersten Schreiben Strafanzeige gegen ihn erstattet habe, sagt er selbst; den Ausgang kennen wir nicht. All das ist seine eigene Darstellung ([Video](https://www.youtube.com/watch?v=HDxRPRBe4YY), [Video](https://www.youtube.com/watch?v=EN7cSwZXRFI), [Jahresrückblick](https://www.youtube.com/watch?v=vWpKE19Q3NA)).
 
 ---
 
@@ -55,6 +55,7 @@ Das hat seinen Preis. Im Sommer 2025 bekam er nach seinem kritischen Video zu B�
 
 ## Empfehlenswerte Videos & Vorträge
 
+- [10 gute Nachrichten, die Hoffnung machen](https://www.youtube.com/watch?v=I0dJuk8gOEU) (27.12.2026, Zweitkanal) — Wisente, Wälder und ein obdachloser Stifter; → [[GoodNews/Mats Schoenauer — Zehn gute Nachrichten 2026|Note]]
 - [Wie BILD und AfD einen Mob aufhetzten – Der Fall Marko M.](https://www.youtube.com/watch?v=9OTxOJYdPaY) (15.10.2026) — neun BILD-Artikel in drei Tagen über einen geduldeten Vater, mit dem Anwalt, der dagegen vor Gericht ging
 - [Mordfall Stade: Das Versagen von NiUS](https://www.youtube.com/watch?v=k3b07MhUt1U) (13.07.2026) — eine Verwechslung und ihre Folgen; → [[Zeitgeist/Topfvollgold — Mordfall Stade und das Versagen von NiUS|Note]]
 - [Die Wahrheit über die Öffentlich-Rechtlichen](https://www.youtube.com/watch?v=lufzkMU1BkQ) (12.06.2026) — anonyme Zuschriften von innen; → [[Zeitgeist/Topfvollgold — Die Wahrheit ueber die Oeffentlich-Rechtlichen|Note]]
@@ -124,6 +125,7 @@ Unabhängige Fehlerkritik an seinen Recherchen ist selten, die schärfsten Einw�
 
 ## Gedankenwelten-Notes
 
+- [[GoodNews/Mats Schoenauer — Zehn gute Nachrichten 2026|Mats Schönauer — Zehn gute Nachrichten 2026]] — der Medienkritiker zählt auf, was gelungen ist; jede Meldung an der Quelle nachgelesen
 - [[Zeitgeist/Topfvollgold — Mordfall Stade und das Versagen von NiUS]]
 - [[Zeitgeist/Topfvollgold — Die Wahrheit ueber die Oeffentlich-Rechtlichen|Topfvollgold — Die Wahrheit über die Öffentlich-Rechtlichen]]
 - [[Zeitgeist/Topfvollgold — NiUS erfindet Islam-Skandal]]

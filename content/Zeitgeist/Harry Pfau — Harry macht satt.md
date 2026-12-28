@@ -287,6 +287,10 @@ In Frankfurt wird aus dem, was der Markt übrig lässt, ein Menü, und Freiwilli
 
 In Erfurt setzt sich die Stadträtin Ramona Wuttig für bessere Schlafplätze im Winter ein und für einen Ort, an den Obdachlose ihren Hund mitnehmen dürfen. Damit könne man keinen Wahlkampf gewinnen, sagt sie. Eine Wohnung will sie ihnen ohne Bedingungen geben.
 
+### → [[GoodNews/Mats Schoenauer — Zehn gute Nachrichten 2026#Der gefundene Umschlag|Mats Schönauer — Zehn gute Nachrichten 2026]]
+
+Die andere Seite der zehn Euro: Ein Mann, der in Stuttgart auf der Straße lebt, verschenkt 200 Euro Flaschenpfand, und ein Jahr später gibt es eine Stiftung für wohnungslose Frauen. Für sich selbst wollte er nichts annehmen.
+
 ---
 
 ## Weiterdenken

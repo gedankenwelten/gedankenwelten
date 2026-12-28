@@ -6,6 +6,16 @@ tags:
   - links
 ---
 
+## Mats Schönauer — Zehn gute Nachrichten 2026
+
+| | |
+|---|---|
+| **Video** | [10 gute Nachrichten, die Hoffnung machen](https://www.youtube.com/watch?v=I0dJuk8gOEU) (Mats Appreciated, 27.12.2026) |
+| **Forschung** | [Metz u. a. 2026](https://doi.org/10.1038/s41586-026-10365-2) · [Prieto Melo u. a. 2026](https://doi.org/10.1016/j.eneco.2026.109282) · [Long u. a. 2026](https://doi.org/10.1056/NEJMoa2609762) · [Jung u. a. 2020](https://doi.org/10.1037/bul0000235) · [Tsvetkova & Macy 2014](https://doi.org/10.1371/journal.pone.0087275) |
+| **Notiz** | [[GoodNews/Mats Schoenauer — Zehn gute Nachrichten 2026]] |
+| **DenkerVita** | [[DenkerVita/Mats Schoenauer]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Schoenauer_10_gute_Nachrichten_Transkript.txt` |
+
 ## Antonio Gramsci — Warum wir zustimmen (2026)
 
 | | |

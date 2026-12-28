@@ -2,7 +2,7 @@
 title: "Was ist Großzügigkeit?"
 date: 2026-10-08
 erstellt: 2026-10-08
-aktualisiert: 2026-12-27
+aktualisiert: 2026-12-28
 description: "Beginnt Großzügigkeit, wo der Anspruch endet, und wer kann sie sich leisten? Vier offene Fragen nach der Lüneburger Utopie-Konferenz 2026, und die Stimmen, die sich an ihnen reiben."
 panorama-art: wachsend
 raetsel: "Den Rand des Feldes mähte keiner. Verschenkt hat ihn auch keiner."
@@ -96,6 +96,8 @@ Welzers ungedeckter Vorschuss lässt sich messen. Im Vertrauensspiel gibt einer 
 
 Wie gut der Vorschuss unter Fremden aufgehoben ist, hat ein Feldexperiment mit über 17.000 Geldbörsen in 40 Ländern gemessen: Je mehr Geld darin steckte, desto häufiger meldeten sich die Empfänger beim Besitzer ([Cohn u. a. 2019](https://doi.org/10.1126/science.aau8712), Feldexperiment). Mit sozialer Nähe steigen Vertrauen und Vertrauenswürdigkeit zugleich ([Glaeser u. a. 2000](https://doi.org/10.1162/003355300554926), Experiment mit Befragung). Was den Vorschuss verdirbt, ist das Misstrauen vorab. Strafdrohungen, die eigennützig wirken, zerstören die Gegenleistung im Vertrauensspiel fast völlig, faire nicht ([Fehr & Rockenbach 2003](https://doi.org/10.1038/nature01474), Laborexperiment). Wer kontrolliert wird, leistet oft weniger, weil er die Kontrolle als Misstrauen liest ([Falk & Kosfeld 2006](https://doi.org/10.1257/aer.96.5.1611), Laborexperiment). Vier Wiederholungen fanden das wieder, aber schwächer: Meist wog der Nutzen der Kontrolle ihre versteckten Kosten auf ([Ziegelmeyer u. a. 2012](https://doi.org/10.1007/s10683-011-9302-8), Laborexperimente). Die Strafe unter Gleichen für den, der betrogen hat, und das Misstrauen zur Begrüßung sind zwei verschiedene Dinge.
 
+Geben kann anstecken. Über 88 Studien halfen Menschen eher, wenn sie zuvor einen anderen helfen sahen ([Jung u. a. 2020](https://doi.org/10.1037/bul0000235), Meta-Analyse). Selbstverständlich ist das nicht: In einem Online-Experiment gab eher weiter, wer selbst etwas bekommen hatte, während das bloße Zusehen die Bereitschaft auch senken konnte ([Tsvetkova & Macy 2014](https://doi.org/10.1371/journal.pone.0087275), Experiment). Beide haben wir in der Zusammenfassung gelesen. Ein Fall, der dazu passt, ohne es zu beweisen: Ein obdachloser Mann in Stuttgart verschenkte 200 Euro Flaschenpfand, und in einem Jahr wurden daraus über 200.000 und eine Stiftung für wohnungslose Frauen. Deren Tagestreff hatte die Stadt gerade die Mittel gekürzt (→ [[GoodNews/Mats Schoenauer — Zehn gute Nachrichten 2026#Nachbesprechung|Mats Schönauer — Zehn gute Nachrichten 2026]]).
+
 **Die Stimmen**
 
 - **[[Harald Welzer und Barbara Bleisch — Grosszuegigkeit und Gegenwaertigkeit#Der großzügige Staat|Harald Welzer]]:** Der Kern einer freiheitlichen Gesellschaft ist Großzügigkeit, weil sie nur funktioniert, wenn sie Menschen Chancen einräumt; am Ende findet er dafür das Wort vom ungedeckten Vorschuss, der sich nicht auszahlen muss.
@@ -157,6 +159,7 @@ Wo Menschen wenig haben und viel teilen, hängt das oft an Bindungen, die sich v
 - **[[Barbara Prainsack — Solidaritaet NEU DENKEN#Großzügigkeit als Überschuss|Barbara Prainsack]]:** Großzügigkeit ist ein Überschuss der Solidarität und wird möglich, wo man darauf vertrauen kann, selbst aufgefangen zu werden; sie wäre dann weniger eine Tugend der Einzelnen als ein Ertrag guter Institutionen.
 - **[[Harald Welzer und Barbara Bleisch — Grosszuegigkeit und Gegenwaertigkeit#„Wo genau lebst du Großzügigkeit?“|Harald Welzer und Barbara Bleisch]]:** Welzer findet seinen Euro für den Bettler nicht großzügig, weil er ihn nicht braucht; Bleisch hält die arme Familie dagegen, die sich den Urlaub spart, damit das Kind eine Ausbildung bekommt.
 - **[[Harry Pfau — Harry macht satt#Zehn Euro von einem, der auf der Straße lebt|Harry Pfau]]:** Ein Mann, der auf der Straße lebt, spendet ihm zehn Euro, und Harry nimmt sie an, weil das Nein eine Beleidigung wäre; wer ihm 200 Euro gibt, „dem tut's nicht weh“.
+- **[[GoodNews/Mats Schoenauer — Zehn gute Nachrichten 2026#Der gefundene Umschlag|Schwalbe]]** (obdachlos in Stuttgart, so nennt er sich): Er verschenkt 200 Euro Flaschenpfand und lehnt ab, was man ihm dafür geben will. „Ich habe, was ich brauche. Ich lebe bloß anders.“
 - **[[Hans Maggi — Kurdistan im Nordirak#Zwischen den Zeilen|Hans Maggi]]:** Menschen mit wenig Geld schenken zwei Radfahrern zwei Wochen lang mehr, als sie annehmen können; bei uns hat Großzügigkeit einen Anlass, dort keinen, außer dass jemand vorbeikommt.
 - **[[Vipassana — Metta#Zwei Hände voll Erde|S.N. Goenka]]:** Anāthapiṇḍika bedeckt einen Park mit Gold, und als er verarmt ist, bringt er zwei Hände voll Erde aus seinem Garten; „der gute Wille, die Motivation ist es, die zählt“, zwischen beiden Gaben sei kein Unterschied.
 - **[[Fred von Allmen — Dana, der innere Reichtum der Grosszuegigkeit#Warum Geben froh macht|Fred von Allmen]]:** Im Moment des Gebens fühlt man sich reich und verbunden, im nächsten Moment, beim Blick auf das, was man noch kriegen könnte, arm, und man hat doch in beiden Momenten gleich viel; „die Essenz des Gebens ist Loslassen“.
@@ -256,6 +259,7 @@ Zu viel kann es auch für die Gruppe werden: Wo Kooperierende Trittbrettfahrer n
 | 25.12.2026 | [[Geistesblitz/Sina Haghiri — Nachsicht#Wer bekommt Nachsicht, und wer soll sie aufbringen?\|Sina Haghiri — Was ist Nachsicht?]] | Wann wird Großzügigkeit zu viel: wem Nachsicht zugemutet wird (McNulty & Russell 2016, Zheng 2017, Quinney 2025), wer sie bekommt (Goff 2014, Hewstone 1990, Okonofua 2016 und 2022), Strawsons objektive Haltung · Haghiri und Şeyda Kurt als Stimmen |
 | 25.12.2026 | [[Denker/Rutger Bregman — Ist der Mensch wirklich gut#Wird man besser, wenn einem Gutes zugetraut wird?\|Rutger Bregman — Ist der Mensch wirklich gut?]] | Kann eine Gesellschaft großzügig sein: Was der Vorschuss bewirkt; versteckte Kosten der Kontrolle, in Wiederholungen kleiner (Ziegelmeyer u. a. 2012) |
 | 27.12.2026 | [[Ulrich Schneider — Arm, aber keine Loser#Von der Sammlung zum Gesetz\|Ulrich Schneider — Arm, aber keine Loser]] | Kann eine Gesellschaft großzügig sein: was das Gesetz mit der Nachbarschaftshilfe macht; Lohnfortzahlung 1957 bis 1970, der Tausch zwischen Pflichtgefühl und Vertrauen (van Oorschot, Arts & Halman 2005), Karenztage |
+| 28.12.2026 | [[GoodNews/Mats Schoenauer — Zehn gute Nachrichten 2026#Nachbesprechung\|Mats Schönauer — Zehn gute Nachrichten 2026]] | Kann eine Gesellschaft großzügig sein: ob Geben ansteckt (Jung u. a. 2020, Tsvetkova & Macy 2014), eine Stiftung für wohnungslose Frauen neben städtischen Kürzungen · Schwalbe als Stimme |
 
 ---
 

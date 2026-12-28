@@ -357,6 +357,10 @@ Recht oder Almosen, im großen Maßstab: In Kalifornien schloss 2026 eine Schule
 
 Wie sich der Blick der anderen von innen anfühlt, erzählt Ramona Wuttig aus ihrer Kindheit in Thüringen. An der Kleiderkammer achteten die Großeltern darauf, dass sie niemand sah. Heute kauft sie freiwillig gebraucht, und es gilt als vernünftig.
 
+### → [[GoodNews/Mats Schoenauer — Zehn gute Nachrichten 2026#Wer fehlt im Bild?|Mats Schönauer — Zehn gute Nachrichten 2026]]
+
+Ein Tagestreff für wohnungslose Frauen in Stuttgart hat wegen städtischer Kürzungen einen Tag weniger auf. Helfen soll nun eine Stiftung, die mit dem Flaschenpfand eines Obdachlosen begann.
+
 ---
 
 ## Weiterdenken

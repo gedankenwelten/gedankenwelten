@@ -88,11 +88,17 @@ Die Gedankenwelten (luc)
 >
 > Lenkt jemand die öffentliche Meinung, oder lenkt die Routine? Sechs offene Fragen zu Redaktionen, Besitzern, Plattformen, Staaten und Unterhaltung, und dazu, wann Misstrauen gegen Medien wach hält und wann es blind macht.
 
-> **28.12.** — [[Panorama/Warum waehlen Menschen Autoritaere|Warum wählen Menschen Autoritäre?]]
+> **28.12.** — [[Panorama/Was ist Grosszuegigkeit|Was ist Großzügigkeit?]]
 >
-> Aus Not oder aus Überzeugung, aus Kränkung oder aus Kalkül? Sechs offene Fragen dazu, warum Menschen autoritär wählen, von Weimar bis Schwerin, und die Stimmen, die sich an ihnen reiben.
+> Beginnt Großzügigkeit, wo der Anspruch endet, und wer kann sie sich leisten? Vier offene Fragen nach der Lüneburger Utopie-Konferenz 2026, und die Stimmen, die sich an ihnen reiben.
 
 > → *31 weitere in* [[Panorama]]
+
+### GoodNews
+
+> **28.12.** — [[GoodNews/Mats Schoenauer — Zehn gute Nachrichten 2026|Mats Schönauer — Zehn gute Nachrichten 2026]]
+>
+> Zweihundert Euro in einem gefundenen Umschlag, neun Wisente am Seil, ein Wald, der bleiben darf: zehn gute Nachrichten aus 2026, und was jeweils noch offen ist.
 
 ### Geistesblitz
 
@@ -179,12 +185,6 @@ Die Gedankenwelten (luc)
 > **22.10.** — [[Gedanken/Gefangene des Systems — Elitenerziehung und die Verrohung der Macht|Gefangene des Systems — Elitenerziehung und die Verrohung der Macht]]
 >
 > Verstehen ist nicht entschuldigen. Wo Macht verroht, greifen drei Kräfte ineinander: eine Kindheit, die Härte lehrt, Systeme, die sie belohnen, und Macht, die sie verstärkt.
-
-### GoodNews
-
-> **01.12.** — [[GoodNews/Good News - Gute Nachrichten November 2026 Teil 2|Good News — Gute Nachrichten November 2026 Teil 2]]
->
-> Zehn gute Meldungen, einige davon Urkunden für längst Erreichtes. Was offen bleibt, steht in den Quellen des Kanals selbst: Restminen, ein verfehltes Klimaziel, Savanne unter dem Pflug.
 
 <!-- JOURNAL:END -->
 
