@@ -210,7 +210,7 @@ Wenn man das Kernmerkmal des Faschismus auf einen Satz bringen müsste: Es ist f
 > Das Zitat über den Unterschied zwischen klassischem Autoritären und Destruktivem stammt aus Adornos Auseinandersetzung mit dem autoritären Charakter und seinen Schriften zum Faschismus. Die Charakterisierung des Faschismus als "Rebellion gegen die Zivilisation" findet sich in *Elemente des Antisemitismus* (Horkheimer/Adorno, *Dialektik der Aufklärung*) sowie in Adornos Schrift zu faschistischer Propaganda. Quelle: [Theodor W. Adorno: Studien zum autoritären Charakter (Suhrkamp)](https://www.genialokal.de/Suche/?q=Adorno+Studien+autoritaeren+Charakter)
 
 > [!success] Bestätigt — Fromm: "Destruktivität ist das Ergebnis ungelebten Lebens"
-> Zitat aus Erich Fromm, *Anatomie der menschlichen Destruktivität* (1973). Die expansive Lebens-Theorie und die Unterscheidung maligner von reaktiver Destruktivität sind Kernthesen des Buches. Quelle: [Erich Fromm: Anatomie der menschlichen Destruktivität (genialokal)](https://www.genialokal.de/Suche/?q=Fromm+Anatomie+menschlichen+Destruktivitaet)
+> Der Satz steht in *Escape from Freedom* von 1941, deutsch *Die Furcht vor der Freiheit*, wie im Vortrag gesagt: „Destructiveness is the outcome of unlived life.“ Unmittelbar davor schreibt Fromm, der Drang zur Zerstörung werde umso stärker, je mehr der Drang zum Leben durchkreuzt wird. Die Unterscheidung von reaktiver und maligner Aggression führt er in der *Anatomie der menschlichen Destruktivität* von 1973 aus. Quelle: [Fromm, *The Fear of Freedom*, britische Ausgabe (Volltext)](https://archive.org/details/in.ernet.dli.2015.505258) (Primärtext)
 
 > [!warning] Vereinfacht — "einer von fünf Amerikanern befürwortet Gewalt" (April 2024)
 > Der Wert taucht in mehreren Umfragen auf, variiert aber je nach Fragestellung und Erhebungszeitraum erheblich (10–23%). Die genaue Quelle wird im Vortrag nicht genannt. Vergleichbare Zahlen finden sich z.B. beim PRRI (Public Religion Research Institute). Die Tendenz ist real, der genaue Prozentwert nicht eindeutig verifizierbar. *(Keine spezifische Umfrage vom April 2024 identifiziert)*
@@ -239,6 +239,7 @@ Wenn man das Kernmerkmal des Faschismus auf einen Satz bringen müsste: Es ist f
 - Carolin Amlinger & Oliver Nachtwey: [*Zerstörungslust. Elemente des demokratischen Faschismus*](https://www.genialokal.de/Suche/?q=Amlinger+Nachtwey+Zerstoerungslust) (2025) — Geschwister-Scholl-Preis 2025
 - Carolin Amlinger & Oliver Nachtwey: [*Gekränkte Freiheit*](https://www.genialokal.de/Suche/?q=Amlinger+Nachtwey+Gekraenkte+Freiheit) (2022)
 - Theodor W. Adorno et al.: [*Studien zum autoritären Charakter*](https://www.genialokal.de/Suche/?q=Adorno+Studien+autoritaeren+Charakter) (1950)
+- Erich Fromm: [*Die Furcht vor der Freiheit*](https://www.genialokal.de/Suche/?q=9783959120005) (1941)
 - Erich Fromm: [*Anatomie der menschlichen Destruktivität*](https://www.genialokal.de/Suche/?q=Fromm+Anatomie+Destruktivitaet) (1973)
 - Klaus Theweleit: [*Männerfantasien*](https://www.genialokal.de/Suche/?q=Theweleit+Maennerfantasien) (1977/1978)
 - Oliver Nachtwey: [*Die Abstiegsgesellschaft*](https://www.genialokal.de/Suche/?q=Nachtwey+Abstiegsgesellschaft) (2016)
@@ -330,3 +331,6 @@ Speit übernimmt von beiden den libertären Autoritären und stellt ihm die ält
 > - Das Nullsummendenken sagt: Dein Gewinn ist mein Verlust. Was wäre nötig, damit Menschen wieder an Positivsummen-Gesellschaft glauben? Ist das eine Frage der Politik, der Wirtschaft — oder der Psychologie?
 > - Wenn 60% nicht destruktiv sind: Warum ist die destruktive Minderheit politisch so effektiv? Liegt es an Institutionen, an Medien — oder daran, dass die stille Mehrheit zu passiv ist?
 > - Der demokratische Faschismus benutzt die Sprache der Demokratie gegen die Demokratie. Kann man eine Bewegung mit ihren eigenen Mitteln schlagen — oder muss man eine ganz andere Sprache finden?
+
+> [!note] Korrekturnotiz, 28.12.2026
+> Im Faktencheck hatten wir Fromms Satz vom ungelebten Leben der *Anatomie der menschlichen Destruktivität* von 1973 zugeschrieben. Er steht in *Escape from Freedom* von 1941, wie Amlinger im Vortrag sagt.

@@ -57,7 +57,7 @@ Adriaan van Wagensveld hat (Stand 2026) keine Bücher veröffentlicht. Sein prim
 **Empfohlene Texte aus seiner Tradition:**
 
 - [Thich Nhat Hanh: Das Wunder der Achtsamkeit (genialokal)](https://www.genialokal.de/Suche/?q=thich+nhat+hanh+wunder+achtsamkeit) — der wichtigste Text seiner Lehrertradition
-- [Thich Nhat Hanh: Kein Tod und keine Angst (genialokal)](https://www.genialokal.de/Suche/?q=thich+nhat+hanh+kein+tod+keine+angst) — Mahayana-Sicht auf Sterben und Kontinuität
+- [Thich Nhat Hanh: Kein Werden, kein Vergehen (genialokal)](https://www.genialokal.de/Suche/?q=thich+nhat+hanh+kein+werden+kein+vergehen) — Mahayana-Sicht auf Sterben und Kontinuität
 - [Satipatthana Sutta — Die vier Grundlagen der Achtsamkeit (genialokal)](https://www.genialokal.de/Suche/?q=satipatthana+sutta+achtsamkeit) — die kanonische Grundlage seiner Methodik
 
 ---
@@ -111,3 +111,6 @@ Du musst nicht fertig sein, um zu helfen. Adriaan beschreibt seine eigene Überf
 - [[Adriaan van Wagensveld — Ksitigarbha die Wunden als Schatz]] — Retreat-Vortrag: Bodhisattva-Ideal, Ksitigarbha, Wunden als Schatz, Befreiungspragmatismus
 - [[Adriaan van Wagensveld — Weniger Drama Vipassana ins Handeln]] — Impuls-Vortrag: Engagierter Buddhismus, Vipassana als Laienpraxis, Alltagspraxis statt Kissenpraxis
 - [[Adriaan van Wagensveld — Fuer dich sorgen heisst fuer andere sorgen]] — Vortrag: Selbstfürsorge als Bedingung der Fürsorge, das Recht-Haben-Spiel in Familien, der Körper als Kommunikationskanal
+
+> [!note] Korrekturnotiz, 28.12.2026
+> Das Buch von Thich Nhat Hanh über Sterben und Kontinuität hatten wir unter einem falschen Titel genannt. Auf Deutsch heißt es *Kein Werden, kein Vergehen*.
