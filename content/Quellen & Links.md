@@ -6,6 +6,18 @@ tags:
   - links
 ---
 
+## Antonio Gramsci — Warum wir zustimmen (2026)
+
+| | |
+|---|---|
+| **Gespräche** | [tl;dr #3: «Gefängnishefte» mit Lia Becker](https://www.youtube.com/watch?v=Y7QZPHpF7Sk) · [Rosalux History, Folge 16](https://www.youtube.com/watch?v=N9IUhfwxahs) (beide Rosa-Luxemburg-Stiftung) |
+| **Original** | [*Quaderni del carcere*, Ausgabe Gerratana 1975](https://it.wikisource.org/wiki/File:Gramsci_-_Quaderni_del_carcere,_Einaudi,_II.djvu) (Scan, italienisch) |
+| **Kritik** | [Anderson 1976](https://newleftreview.org/issues/i100/articles/perry-anderson-the-antinomies-of-antonio-gramsci) · James C. Scott, *Weapons of the Weak* (Yale 1985) |
+| **Forschung** | [Jost u. a. 2003](https://doi.org/10.1002/ejsp.127) · [Brandt 2013](https://doi.org/10.1037/a0031751) · [Buchel u. a. 2021](https://doi.org/10.1111/pops.12707) · [Owuamalam u. a. 2025](https://doi.org/10.1002/ejsp.3173) · [Bursztyn u. a. 2020](https://doi.org/10.1257/aer.20180975) |
+| **Notiz** | [[Denker/Antonio Gramsci — Warum wir zustimmen]] |
+| **DenkerVita** | [[DenkerVita/Antonio Gramsci]] · [[DenkerVita/Alex Demirovic]] · [[DenkerVita/Lia Becker]] |
+| **Transkripte** | `Gedankenwelten/Transkripte/Gramsci_tldr3_Becker_Demirovic_Transkript.txt` · `Gedankenwelten/Transkripte/Gramsci_RosaluxHistory16_Transkript.txt` |
+
 ## Carnegie-Panel — Bauen dauert Jahrzehnte, Zerstören Wochen (2026)
 
 | | |

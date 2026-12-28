@@ -340,6 +340,10 @@ Scott misstraut den frühen Kornstaaten. Teotihuacan ist der Fall, der nicht ins
 
 Scott zeigt, was Regeln kaputtmachen, Kühl, wen sie schützen. Wo Vorschriften nur auf dem Papier stehen, sagt er, laden sie zu Übergriffen und Korruption ein.
 
+### → [[Denker/Antonio Gramsci — Warum wir zustimmen|Antonio Gramsci — Warum wir zustimmen]]
+
+Gramsci fragte, warum die Vielen einer Ordnung zustimmen, die ihnen schadet. Scott hat ihm in *Weapons of the Weak* widersprochen: Im Denken seien die Untergeordneten am freiesten, gebunden seien sie im Tun. Dort steht der Einwand ausführlicher, neben einem Satz Manzonis, den Gramsci sich zweimal abschrieb und der Scott fast recht gibt.
+
 ---
 
 ## Weiterdenken

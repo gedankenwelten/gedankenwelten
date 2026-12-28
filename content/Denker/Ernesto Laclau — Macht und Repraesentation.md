@@ -217,6 +217,10 @@ Hier steht, woher der Mangel kommt, den Laclau in die Politik mitnimmt: Bei Laca
 
 Bei beiden entsteht das Subjekt daran, dass es sich nicht festlegen kann. Žižek treibt den Gedanken weiter: Vor dem Misslingen war niemand da. Er beruft sich 2026 in München auf Laclau und erinnert daran, dass sie zuletzt zerstritten waren.
 
+### → [[Denker/Antonio Gramsci — Warum wir zustimmen|Antonio Gramsci — Warum wir zustimmen]]
+
+Hier steht der Gramsci, von dem Laclau ausgeht, mit den Fundstellen in den *Gefängnisheften*. Alex Demirović und Lia Becker bedauern dort, was Laclau mit Absicht getan hat: Hegemonie ohne die Klasse als festen Boden zu denken.
+
 ---
 
 ## Weiterdenken

@@ -266,6 +266,10 @@ Der Fall zur These. Heinrichs wirksamster Einwand gegen das russische Narrativ i
 ### → [[Zeitgeist/Presseclub — Drohnen, Sprengstoff, Sabotage|Presseclub — Drohnen, Sprengstoff, Sabotage]]
 Höckes Regel, angewandt auf die, die schon regieren — sein eigener Nachsatz sagt es ja: „egal, ob er in der Opposition ist oder in der Regierung". Anna Sauerbreys Beobachtung im Presseclub — wer „Terroranschlag" sagt, muss entsprechend handeln, also bleibt die Regierung im Weichen — ist derselbe Satz ohne den Triumph des Herausforderers. Das ist die unbequemere Fassung: Begriffsmacht ist kein Angriffswerkzeug von außen, sondern der Normalzustand jeder Regierung, die abwägt, welche Folgen sie sich vom eigenen Vokabular leisten will.
 
+### → [[Denker/Antonio Gramsci — Warum wir zustimmen|Antonio Gramsci — Warum wir zustimmen]]
+
+Oben heißt es, Gramsci habe die Macht über die Wörter Hegemonie genannt. In den Heften ist das Wort weiter: Es braucht echte Zugeständnisse, Schulen, Vereine, sogar die Namen der Straßen. Und wer lehrt, muss bei ihm auch lernen wollen.
+
 ---
 
 ## Weiterdenken

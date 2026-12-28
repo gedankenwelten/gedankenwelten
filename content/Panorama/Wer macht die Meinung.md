@@ -2,7 +2,7 @@
 title: "Wer macht die Meinung?"
 date: 2026-10-15
 erstellt: 2026-10-15
-aktualisiert: 2026-12-27
+aktualisiert: 2026-12-28
 description: "Lenkt jemand die öffentliche Meinung, oder lenkt die Routine? Sechs offene Fragen zu Redaktionen, Besitzern, Plattformen, Staaten und Unterhaltung, und dazu, wann Misstrauen gegen Medien wach hält und wann es blind macht."
 raetsel: "Das Band läuft aus der Presse in tausend Hände. Wo fängt der Satz an?"
 panorama-art: wachsend
@@ -60,6 +60,8 @@ Woran man den Einfluss eines einzelnen Mediums erkennt, ist schwerer zu sagen, a
 
 Eine Routine lässt sich auch absichtlich ändern, das zeigt Belgien. Der französischsprachige Rundfunk lässt Rechtsextreme seit den Neunzigern nicht live auftreten, in Flandern gab es keine feste Regel. In der Wallonie blieb die radikale Rechte bedeutungslos, obwohl die Haltungen zu Einwanderern in beiden Landesteilen fast gleich sind ([de Jonge 2020](https://doi.org/10.1017/gov.2020.8), Fallvergleich). An den Medien allein liegt das kaum: Auch die Parteien hielten dort früh zusammen, und eine nationalistische Bewegung wie im Norden fehlte ([[Zeitgeist/Koerber-Stiftung — Wenn Debatten nach rechts kippen#Und wenn niemand sie eingeladen hätte?|Nachbesprechung Körber-Stiftung]]).
 
+Manche Meinung hält sich, weil jeder glaubt, die anderen dächten so. In Saudi-Arabien fanden die meisten jungen Ehemänner im Vertrauen, Frauen sollten außer Haus arbeiten dürfen, und unterschätzten, wie viele andere das auch fanden. Als sie die wahre Zahl erfuhren, halfen sie ihren Frauen eher bei der Arbeitssuche ([Bursztyn, González & Yanagizawa-Drott 2020](https://doi.org/10.1257/aer.20180975), Experiment, gelesen haben wir die Zusammenfassung). Lenken muss da niemand, es genügt, dass keiner anfängt. Was so ans Licht kommt, muss allerdings nicht menschenfreundlich sein (→ [[Denker/Antonio Gramsci — Warum wir zustimmen#Wie viele halten sich für den Einzigen?|Nachbesprechung Gramsci]]).
+
 **Die Stimmen**
 
 - **[[Rainer Mausfeld — Warum schweigen die Lämmer#Wo trägt die Medienkritik?|Rainer Mausfeld]]:** Medien sind Teil des Meinungsmanagements, das die Wut auf Ablenkziele lenkt; seine Leitfrage: „Wer will mich eigentlich mit welchem Zweck zu was verpflichten?“
@@ -73,8 +75,9 @@ Eine Routine lässt sich auch absichtlich ändern, das zeigt Belgien. Der franz�
 
 - **[[Zeitgeist/ZAPP — Wie gross ist NIUS wirklich#Zahllose, sagt Reichelt|Julian Reichelt und Nils Altland]]:** Reichelt sagt, Sätze aus seinen Sendungen stünden „teilweise absatzweise“ in Bundestagsreden; der NDR-Reporter hat gesucht und einen einzigen Fall gefunden, der mit viel gutem Willen passt.
 
-<details><summary>Weitere Stimmen (10)</summary>
+<details><summary>Weitere Stimmen (11)</summary>
 
+- **[[Denker/Antonio Gramsci — Warum wir zustimmen#Bis zu den Namen der Straßen|Antonio Gramsci]]** (*Gefängnishefte*, 1930): Zustimmung entsteht in Zeitungen und Verlagen, aber auch in Schulen, Vereinen und in der Anlage der Straßen bis zu deren Namen; wer führen will, muss dafür etwas hergeben.
 - **[[Zeitgeist/Koerber-Stiftung — Wenn Debatten nach rechts kippen#Der Chor des Verderbens|Annika Schneider]]:** Auch wer die AfD nicht einlädt, lässt sich von ihr die Themen setzen; schuld sei die Routine, vom Pro und Contra bis zur Untergangsstimmung. Besser als Vorschriften fände sie Regeln, die sich die Häuser selbst geben und offenlegen.
 - **[[Zeitgeist/ARD-Korrespondentinnen — Schrumpfende Spielraeume#Zu wenig und zu viel|Gudrun Engel]]:** Im Hintergrund geschehe „unfassbar viel mehr“, als man berichten könne, weil die Aktualität treibt; welche Meldung vorn steht, entscheide sie nicht, und die Nachfrage nach den USA sei riesig.
 - **[[Good News - Wenn du glaubst die Welt geht unter#Wenn es blutet, kommt es nach vorn|Freddy Leppin]]:** *„This isn't a conspiracy. It's an incentive.“* Redaktionen unter Geldnot setzten stärker auf das Negative, weil es das Publikum hält; Nachrichten seien nicht der Schurke, schief sei das Verhältnis.
@@ -279,6 +282,7 @@ Und Satire? Wer sie sieht, lernt etwa so viel wie aus gewöhnlichen Nachrichten;
 
 | Datum | Note | Vertieft |
 |---|---|---|
+| 28.12.2026 | [[Denker/Antonio Gramsci — Warum wir zustimmen#Wie viele halten sich für den Einzigen?\|Antonio Gramsci — Warum wir zustimmen]] | Lenkt jemand, oder lenkt die Routine? Pluralistische Ignoranz (Bursztyn u. a. 2020, Andre u. a. 2024) · Gramsci als Stimme |
 | 25.12.2026 | [[Zeitgeist/Koerber-Stiftung — Wenn Debatten nach rechts kippen#Und wenn niemand sie eingeladen hätte?\|Körber-Stiftung — Wenn Debatten nach rechts kippen]] | Lenkt jemand, oder lenkt die Routine? Der belgische *cordon sanitaire médiatique* (de Jonge 2020) · neue Stimme Schneider |
 | 15.10.2026 | [[Rainer Mausfeld — Warum schweigen die Lämmer#Nachbesprechung|Rainer Mausfeld — Warum schweigen die Lämmer?]] | Gründungsnote: Wo trägt die Medienkritik? Krüger 2013, Bennett 1990, Hayes & Guardino 2010, Maurer et al. 2021, Fengler et al. 2018, Imhoff & Bruder 2014, Sunstein & Vermeule 2009, Butter 2018, Mainzer Langzeitstudie 2024 · beim Anlegen ergänzt: Reese 2001, DellaVigna & Kaplan 2007, Kalla & Broockman 2018, Guess et al. 2023, Huszár et al. 2022, Medienvielfaltsmonitor 2024, Eady et al. 2023, Peisakhin & Rozenas 2018, Enikolopov et al. 2011, Uscinski et al. 2022, Hansen & Kim 2011, Curry & Stroud 2021, Freitag et al. 2023 |
 | 16.10.2026 | [[Uwe Krueger — Mainstream und kritische Journalistik#Nachbesprechung|Uwe Krüger — Mainstream und die Aufgaben einer kritischen Journalistik]] | Sachverhalt oder Deutung (Maidan-Urteil 2023, EGMR Odessa 2025, Khan 2022, Fengler et al. 2018, Maurer/Haßler/Jost 2023) → *Wann wird Misstrauen blind?* · Fischschwarm und Klimawandel-Mainstream → *Lenkt jemand, oder lenkt die Routine?* |

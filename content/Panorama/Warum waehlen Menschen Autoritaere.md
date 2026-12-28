@@ -2,7 +2,7 @@
 title: "Warum wählen Menschen Autoritäre?"
 date: 2026-09-27
 erstellt: 2026-09-27
-aktualisiert: 2026-12-27
+aktualisiert: 2026-12-28
 description: "Aus Not oder aus Überzeugung, aus Kränkung oder aus Kalkül? Sechs offene Fragen dazu, warum Menschen autoritär wählen, von Weimar bis Schwerin, und die Stimmen, die sich an ihnen reiben."
 panorama-art: wachsend
 tags:
@@ -73,6 +73,8 @@ Sind die Einstellungen selbst nach rechts gerückt? In Westeuropa stieg vor alle
 
 Ein Milieu kommt in der Debatte selten vor, die Inhaber kleiner Firmen. In vielen Ländern stehen sie häufiger rechts der Mitte, auch weil der Alltag als Inhaber skeptischer gegen staatliche Vorschriften macht ([Malhotra, Margalit & Shi 2025](https://doi.org/10.1017/s0007123425000274), Befragungen und Registerdaten). Wo Fusionen die Großen einer Branche noch größer machen, verlieren die Kleinen das Vertrauen in die Institutionen, und die radikale Rechte gewinnt ([Crescioli & Van Overbeke 2026](https://doi.org/10.1093/ser/mwag056), 14 EU-Länder). In Deutschland wählten Selbständige die AfD 2025 mit 21 Prozent so oft wie der Durchschnitt, Arbeiter mit 38 weit öfter ([infratest dimap](https://www.tagesschau.de/wahl/archiv/2025-02-23-BT-DE/umfrage-job.shtml)). Mehr dazu in der [[Zeitgeist/Thomas Biebricher — Rechtspopulismus als Klassenprojekt#Warum rückt der kleine Laden nach rechts?|Biebricher-Nachbesprechung]].
 
+Verteidigen gerade die Benachteiligten eine Ordnung, die ihnen schadet? Ein Team um John Jost fand 2003 in US-Umfragen Hinweise darauf ([Jost u. a. 2003](https://doi.org/10.1002/ejsp.127), Umfragedaten). Als Regel hat sich das nicht gehalten: In drei großen Datensätzen zeigte sich im Schnitt nichts oder das Gegenteil ([Brandt 2013](https://doi.org/10.1037/a0031751)). Der jüngste Streit geht um dieselben 28 Länder, zweimal gerechnet, mit entgegengesetztem Ergebnis ([Buchel u. a. 2021](https://doi.org/10.1111/pops.12707); [Owuamalam u. a. 2025](https://doi.org/10.1002/ejsp.3173)). Gelesen haben wir die Zusammenfassungen. Über die Wahl autoritärer Parteien sagen diese Studien nichts, nur über den Glauben, das System sei gerecht (→ [[Denker/Antonio Gramsci — Warum wir zustimmen#Verteidigen die unten die Ordnung, die ihnen schadet?|Nachbesprechung Gramsci]]).
+
 **Die Stimmen**
 
 - **[[Der Entscheidende Punkt — Nach den Landtagswahlen#Der materielle Kern|Jana Hensel]]:** Der Rechtsruck im Osten hat einen materiellen Kern, den die Öffentlichkeit über dem Reden von Einstellungen vernachlässigt hat; die soziale Frage wird inzwischen rechts beantwortet.
@@ -86,8 +88,9 @@ Ein Milieu kommt in der Debatte selten vor, die Inhaber kleiner Firmen. In viele
 - **[[DW Reporter — AfD und rechte Influencer in Sachsen-Anhalt#Was fehlt, ist nicht das Brot|Querfurt]]:** Die Clique hat Arbeit, die Arbeitslosigkeit hat sich mehr als halbiert; was fehlt, sind Jugendclub, Arzt und Anerkennung.
 - **[[Zeitgeist/Justus Bender — Deutschland 2033#Warum gute Politik nichts nützen soll|Justus Bender]]:** Geld ist es nicht. Die AfD sammle Menschen, die Ordnung lieben und zur Angst neigen, und sie wollten gesehen werden und sich rächen; ob sie wirklich ängstlicher sind als andere, darin widersprechen sich die Studien.
 
-<details><summary>Weitere Stimmen (28)</summary>
+<details><summary>Weitere Stimmen (29)</summary>
 
+- **[[Denker/Antonio Gramsci — Warum wir zustimmen#Zwei in einem Kopf|Antonio Gramsci]]** (*Gefängnishefte*, um 1932): Wer sich lange untergeordnet hat, spricht mit einer geliehenen Weltsicht und widerspricht ihr im eigenen Tun. Die Leute seien darum weder dumm noch verloren; James C. Scott hält dagegen, sie dächten längst freier, als sie reden.
 - **[[Zeitgeist/Stiglitz und Sheng — Wer schreibt die Regeln der Globalisierung#Ein Flugzeug, das nie landet|Andrew Sheng]]** (2018): *„Es ist die Unsicherheit um den Arbeitsplatz, die den Populismus geschaffen hat“*; die alte Theorie habe die Ungleichheit übersehen, und der Rückstoß kam in der Wahlkabine.
 - **[[Zeitgeist/Andreas Speit — Autoritaere Rebellion#Sie rebellieren, und mehr nicht|Andreas Speit]]:** Viele seien *„unglaublich antiautoritär“* und wendeten sich doch *„autoritären Optionen“* zu; die einen suchten eine neue Autorität, die anderen erkennten nur noch sich selbst an.
 - **[[Zeitgeist/Thomas Biebricher — Rechtspopulismus als Klassenprojekt#Nach Gutsherrenart|Thomas Biebricher]]** (Jacobin): Man müsse auch auf die Angebotsseite schauen. Mancher Inhaber eines kleinen Betriebs erkenne sich vielleicht im Unternehmer-Politiker wieder, der gegen Vorschriften wettert und durchregieren will.
@@ -454,6 +457,7 @@ Auf der großen Bühne sieht der Gegenschlag so aus. Der Anteil der Menschen, di
 
 | Datum | Note | Vertieft |
 |---|---|---|
+| 28.12.2026 | [[Denker/Antonio Gramsci — Warum wir zustimmen#Verteidigen die unten die Ordnung, die ihnen schadet?\|Antonio Gramsci — Warum wir zustimmen]] | Materieller Kern oder Einstellung? Rechtfertigen Benachteiligte das System? Jost u. a. 2003 gegen Brandt 2013, Buchel u. a. 2021 gegen Owuamalam u. a. 2025 · Gramsci als Stimme |
 | 27.12.2026 | [[Zeitgeist/Ingolfur Bluehdorn und Heinz Bude — Was wenn wir falsch lagen#Hat die Klimapolitik die Rechten groß gemacht?\|Ingolfur Blühdorn und Heinz Bude — Was, wenn wir falsch lagen?]] | Ist der Backlash der Preis des Fortschritts? Klimapolitik und Rechtswahl: Mailand (Colantone u. a. 2024), Gassteuer in den Niederlanden (Voeten 2024), Heizungsstreit (ZEW 2025) |
 | 25.12.2026 | [[Zeitgeist/Robert Habeck — Dann beginnt das Grauen#Wem gehört die Zukunft?\|Robert Habeck — Dann beginnt das Grauen]] | Was holt Wähler zurück? Zukunft versprechen, wo Verfall erwartet wird (Steenvoorden & Harteveld 2018, Grosche & Rothmund 2025) · Habeck als Stimme |
 | 25.12.2026 | [[Zeitgeist/Ramona Wuttig — Aller Aufstieg ist schwer#Was geschieht, wenn die jungen Frauen gehen?\|Ramona Wuttig — Aller Aufstieg ist schwer]] | Warum im Osten doppelt so viel? Abwanderung junger Frauen (BiB 2024, Stawarz u. a. 2024), demografische Lage und Haltungen in Thüringen (Salomo 2019), Partnermarkt und Gewalt gegen Geflüchtete (Dancygier u. a. 2021) · Wuttig als Stimme |

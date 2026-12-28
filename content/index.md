@@ -48,6 +48,10 @@ Die Gedankenwelten (luc)
 
 ### Denker
 
+> **28.12.** — [[Denker/Antonio Gramsci — Warum wir zustimmen|Antonio Gramsci — Warum wir zustimmen]]
+>
+> Warum halten Menschen eine Ordnung aufrecht, die ihnen schadet? Gramsci fand in arbeitenden Menschen zwei Auffassungen der Welt, eine geliehene und eine eigene. Die eigene bleibt oft stumm.
+
 > **28.12.** — [[Denker/Carlo Cipolla — Die fünf Gesetze der Dummheit|Carlo Cipolla — Die fünf Gesetze der Dummheit]]
 >
 > Ein Wirtschaftshistoriker schreibt als Scherz die Gesetze der Dummheit auf: Wer anderen schadet, ohne selbst etwas davon zu haben, ist gefährlicher als jeder Bandit.
@@ -64,11 +68,7 @@ Die Gedankenwelten (luc)
 >
 > Eine Scheibe Wurst mehr, ein zugedrücktes Auge: Hartmut Rosa sucht die verlorene Energie nicht im Wellnessurlaub. Er findet sie dort, wo jemand noch entscheiden darf.
 
-> **27.12.** — [[Denker/Rainer Maria Rilke — Dinge machen aus Angst|Rainer Maria Rilke — Dinge machen aus Angst]]
->
-> An einem Donnerstag rät Rilke einem Fremden, die Fragen zu leben. Am Samstag gesteht er, wie sehr er sich fürchtet. Was aus Angst werden kann, hundert Jahre nach seinem Tod.
-
-> → *36 weitere in* [[Denker]]
+> → *37 weitere in* [[Denker]]
 
 ### Panorama
 
@@ -84,13 +84,13 @@ Die Gedankenwelten (luc)
 >
 > Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben.
 
-> **28.12.** — [[Panorama/Wie kann Demokratie funktionieren|Wie kann Demokratie funktionieren?]]
+> **28.12.** — [[Panorama/Wer macht die Meinung|Wer macht die Meinung?]]
 >
-> Wer entscheidet — Gewählte, Geloste oder alle? Und was hält die Mehrheit in Schranken? Sieben offene Fragen zur Bauweise der Demokratie, und die Stimmen, die sich an ihnen reiben.
+> Lenkt jemand die öffentliche Meinung, oder lenkt die Routine? Sechs offene Fragen zu Redaktionen, Besitzern, Plattformen, Staaten und Unterhaltung, und dazu, wann Misstrauen gegen Medien wach hält und wann es blind macht.
 
-> **28.12.** — [[Panorama/Was kann das Voelkerrecht|Was kann das Völkerrecht?]]
+> **28.12.** — [[Panorama/Warum waehlen Menschen Autoritaere|Warum wählen Menschen Autoritäre?]]
 >
-> Klare Normen, kaum Vollstreckung, ein Gericht, das seine eigenen Richter nicht schützen kann. Acht offene Fragen: Schreckt das Völkerrecht ab, ist es Siegerjustiz, wer setzt es durch, wann ist es Völkermord, lässt er sich verhüten, hilft es, den Bruch zu benennen, wann darf ein Staat zuerst schlagen, und worauf ruht es?
+> Aus Not oder aus Überzeugung, aus Kränkung oder aus Kalkül? Sechs offene Fragen dazu, warum Menschen autoritär wählen, von Weimar bis Schwerin, und die Stimmen, die sich an ihnen reiben.
 
 > → *31 weitere in* [[Panorama]]
 

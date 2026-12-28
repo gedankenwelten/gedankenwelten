@@ -260,6 +260,10 @@ Was Schramm in drei Minuten antippt, hat der Historiker Creuzberger für Jahrzeh
 
 Schramm zeigt am Atem, was Gewahrsein von Nachdenken unterscheidet. Der Vipassana-Lehrer S. N. Goenka lässt genau das tagelang üben. Eine Theorie der Gesellschaft folgt bei ihm daraus nicht, diese Brücke schlägt Fromm, der seinen Aufsatz über die Filter einem Buch über Zen beigab.
 
+### → [[Denker/Antonio Gramsci — Warum wir zustimmen|Antonio Gramsci — Warum wir zustimmen]]
+
+Bei Fromm merken Menschen lieber nicht, was sie aus der Gruppe fallen ließe. Gramsci erklärt Ähnliches ohne Tiefenpsychologie: Man übernimmt die Weltsicht der anderen und widerspricht ihr im eigenen Tun, ohne es zu sagen. Der Vergleich ist unserer.
+
 ---
 
 ## Weiterdenken

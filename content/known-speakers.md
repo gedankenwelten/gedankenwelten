@@ -3,6 +3,9 @@ title: Known Speakers — DenkerVita Index
 tags: [meta]
 ---
 
+## Lia Becker
+**Status:** ✓ Vollanalyse → [[DenkerVita/Lia Becker]]
+
 ## Bader Al-Saif
 **Status:** ✓ Vollanalyse → [[DenkerVita/Bader Al-Saif]]
 

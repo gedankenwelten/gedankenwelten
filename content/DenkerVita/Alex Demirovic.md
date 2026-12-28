@@ -18,7 +18,7 @@ tags: [denker-vita, philosophie, macht, kritische-theorie, demokratie]
 
 </details>
 
-→ Gedankenwelten-Notes: [[Demirovic und Lorey — Foucaults Gouvernementalitaet]] · [[Denker/Demirovic und Sarbo — bell hooks und die Bedeutung von Klasse|bell hooks und die Bedeutung von Klasse]]
+→ Gedankenwelten-Notes: [[Demirovic und Lorey — Foucaults Gouvernementalitaet]] · [[Denker/Demirovic und Sarbo — bell hooks und die Bedeutung von Klasse|bell hooks und die Bedeutung von Klasse]] · [[Denker/Antonio Gramsci — Warum wir zustimmen|Antonio Gramsci — Warum wir zustimmen]]
 
 ---
 
@@ -97,3 +97,4 @@ Linkssozialistische, marxistische Position — hält an der Vision einer Gesells
 
 - [[Demirovic und Lorey — Foucaults Gouvernementalitaet]] — Foucaults Gouvernementalitäts-Vorlesung: Neoliberalismus als Regierungskunst, Staat als Effekt, fehlende sozialistische Gouvernementalität, Sorgebeziehungen als Ausweg
 - [[Denker/Demirovic und Sarbo — bell hooks und die Bedeutung von Klasse|Demirović und Sarbo — bell hooks und die Bedeutung von Klasse]] — tl;dr #19 mit Bafta Sarbo: hooks' Klassenbegriff aus der Erfahrung, neben Eribons *Rückkehr nach Reims* gelegt
+- [[Denker/Antonio Gramsci — Warum wir zustimmen|Antonio Gramsci — Warum wir zustimmen]] — tl;dr #3 mit Lia Becker und Rosalux History, Folge 16: Alltagsverstand, Hegemonie und die Frage, ob oben noch jemand führen will

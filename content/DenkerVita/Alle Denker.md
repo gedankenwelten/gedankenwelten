@@ -150,6 +150,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Shida Bazyar|Shida Bazyar]]** — Schriftstellerin (*1988 in Hermeskeil), Deutscher Buchpreis 2026 für *Die Lücken*; erzählt die NS-Täter ihres Geburtsorts als gewöhnliche Menschen, die es so wollten, und das Schweigen, in das später auch Geflüchtete hineinziehen
 
+**[[DenkerVita/Lia Becker|Lia Becker]]** — Sozialwissenschaftlerin bei der Rosa-Luxemburg-Stiftung, lange Strategieberaterin der Partei Die Linke, Mitherausgeberin von *Gramsci lesen*; hält „Klasse oder Identität“ für die falsche Frage
+
 **[[DenkerVita/Hellmut Becker|Hellmut Becker]]** — Jurist und Bildungspolitiker (1913–1993), Gründungsdirektor des Max-Planck-Instituts für Bildungsforschung, Gesprächspartner Adornos in *Erziehung zur Mündigkeit*; kritisierte die „verwaltete Schule“ und die Dreigliederung, verschwieg öffentlich seine NSDAP-Mitgliedschaft und förderte Gerold Becker weiter, nachdem er von einem Übergriff wusste
 
 **[[DenkerVita/Alisa Braho|Alisa Braho]]** — Aktivistin in der albanischen Protestbewegung 2026, früher Journalistin; über das Bleiben als Freiheit der Kinder ausgewanderter Eltern, Korruption und Polizeigewalt

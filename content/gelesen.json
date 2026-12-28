@@ -5,8 +5,8 @@
  "pfade": [
   {
    "pfad": "/DenkerVita/Hans-Maggi",
-   "leser": 365,
-   "aufrufe": 409
+   "leser": 366,
+   "aufrufe": 410
   },
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
@@ -310,8 +310,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 234,
-     "aufrufe": 260
+     "leser": 235,
+     "aufrufe": 261
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -424,11 +424,6 @@
      "aufrufe": 3
     },
     {
-     "pfad": "/Geistesblitz/Rainer-Mausfeld-Was-unterscheidet-den-menschlichen-Geist",
-     "leser": 3,
-     "aufrufe": 3
-    },
-    {
      "pfad": "/Kultur/Hans-Maggi-Aufbruch-und-Alpen",
      "leser": 3,
      "aufrufe": 3
@@ -529,6 +524,11 @@
      "aufrufe": 2
     },
     {
+     "pfad": "/Geistesblitz/Rainer-Mausfeld-Was-unterscheidet-den-menschlichen-Geist",
+     "leser": 2,
+     "aufrufe": 2
+    },
+    {
      "pfad": "/Kultur/ARTE-Fernweh-Der-alte-Arzt-und-sein-Pferd",
      "leser": 2,
      "aufrufe": 2
@@ -615,8 +615,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 365,
-     "aufrufe": 409
+     "leser": 366,
+     "aufrufe": 410
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -925,8 +925,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 489,
-     "aufrufe": 544
+     "leser": 490,
+     "aufrufe": 545
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1230,8 +1230,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 489,
-     "aufrufe": 544
+     "leser": 490,
+     "aufrufe": 545
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1530,8 +1530,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 301,
-     "aufrufe": 301
+     "leser": 302,
+     "aufrufe": 302
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",

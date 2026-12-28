@@ -306,6 +306,10 @@ Aus einem Dorf in Thüringen kommt ein verwandter Befund: Auch progressive Mensc
 
 Auch Schneiders Mutter verdiente dazu, abends und heimlich, die Nachbarn durften nichts wissen. In beiden Familien sieht man an der Mutter, was der Stolz des Vaters verschweigt, so unsere Lesart.
 
+### → [[Denker/Antonio Gramsci — Warum wir zustimmen|Antonio Gramsci — Warum wir zustimmen]]
+
+Eine frühere Folge derselben Podcast-Reihe. Gramsci schrieb, das Volk fühle, ohne immer zu wissen, und die Gelehrten wüssten, ohne immer zu fühlen. hooks kannte beide Seiten aus dem eigenen Leben.
+
 ---
 
 ## Weiterdenken
