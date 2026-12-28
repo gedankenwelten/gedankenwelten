@@ -81,7 +81,9 @@ Der Staatsanwalt schilderte ein Ungeheuer. Sie sah etwas anderes:
 
 [▶ 27:41](https://www.youtube.com/watch?v=_22F0gfZz30&t=1661) — Eichmann redete in Amtsdeutsch und Klischees, in Argentinien wie in Jerusalem, und Arendt hielt das für den Schlüssel. Seine Unfähigkeit, sich auszudrücken, sei „aufs engste mit einer Unfähigkeit zu denken verknüpft“ gewesen. Was sie damit meint, steht im nächsten Satz: Er war außerstande, „vom Gesichtspunkt eines anderen Menschen aus sich irgend etwas vorzustellen“ (S. 78).
 
-Dumm sei er nicht gewesen, betont sie in der Vorrede. Es war „gewissermaßen schiere Gedankenlosigkeit“, und die könne „mehr Unheil anrichten […] als alle die dem Menschen vielleicht innewohnenden bösen Triebe zusammengenommen“ (S. 16). Bei Fest beschreibt sie es noch einfacher: „Das ist einfach der Unwille, sich je vorzustellen, was eigentlich mit dem anderen ist.“
+Dumm sei er nicht gewesen, betont sie in der Vorrede. Es war „gewissermaßen schiere Gedankenlosigkeit“. Dass „eine solche Realitätsferne und Gedankenlosigkeit in einem mehr Unheil anrichten können als alle die dem Menschen vielleicht innewohnenden bösen Triebe zusammengenommen“, das sei die Lektion von Jerusalem gewesen (S. 16).
+
+Bei Fest nimmt sie das Wort Dummheit dann doch, in ihrem eigenen Sinn: „Eichmann war ganz intelligent, aber diese Dummheit hatte er. […] Und das habe ich eigentlich gemeint mit der Banalität.“ Und gleich darauf: „Das ist einfach der Unwille, sich je vorzustellen, was eigentlich mit dem anderen ist“ ([Fest-Gespräch, 1964](https://www.hannaharendt.net/index.php/han/article/view/114/194)).
 
 In diesem Gespräch fällt auch ein Satz, der oft übersehen wird:
 
@@ -319,6 +321,8 @@ Bei Robodebt lag das warnende Gutachten vor, in den Niederlanden nannte der Beri
 > **Umgebaut:** Der Einwand der Forschung steht jetzt direkt hinter Arendts Bild von Eichmann. Das Kapitel über die Judenräte ist neu geschrieben, und unsere Einschätzung darin hat sich verschoben: Früher verteidigten wir vor allem Arendts Kernpunkt, jetzt wiegt der Zwang schwerer, unter dem die Räte standen. Die Zitatsammlung und zwölf Verbindungen, die nicht oder zu wenig trugen, sind entfallen.
 >
 > Schon im Oktober waren vier Sätze ersetzt worden, die nicht von Arendt stammen, darunter eine Umschreibung Goethes („Die gefährlichste Knechtschaft …“).
+>
+> **Nachtrag, 28.12.2026:** Den Satz über das Unheil (S. 16) hatten wir verkürzt. Arendt spricht dort von „Realitätsferne und Gedankenlosigkeit“, bei uns stand nur die Gedankenlosigkeit.
 
 ---
 

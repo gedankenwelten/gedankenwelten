@@ -351,7 +351,7 @@ Haidt warnt davor, sich die andere Hälfte des Landes mit Dummheit zu erklären:
 
 ### → [[Hannah Arendt — Die Banalität des Bösen#Gedankenlosigkeit|Hannah Arendt — Die Banalität des Bösen]]
 
-Gedankenlosigkeit könne „mehr Unheil anrichten […] als alle die dem Menschen vielleicht innewohnenden bösen Triebe zusammengenommen“, schreibt Arendt über Eichmann. Das klingt wie Cipollas fünftes Gesetz. Dumm nennt sie Eichmann dabei nur in einem eigenen Sinn: ganz intelligent, aber unwillig, sich den anderen vorzustellen. Einen Vorteil hatte er durchaus, er wollte vorankommen und dazugehören, und überzeugt war er nach heutigem Stand auch. In Cipollas Kreuz stünde er damit bei den Banditen (unsere Einordnung), dicht neben dem General mit dem Orden.
+„Realitätsferne und Gedankenlosigkeit“ könnten zusammen „mehr Unheil anrichten […] als alle die dem Menschen vielleicht innewohnenden bösen Triebe zusammengenommen“, schreibt Arendt über Eichmann. Das klingt wie Cipollas fünftes Gesetz. Dumm nennt sie Eichmann dabei nur in einem eigenen Sinn: ganz intelligent, aber unwillig, sich den anderen vorzustellen. Einen Vorteil hatte er durchaus, er wollte vorankommen und dazugehören, und überzeugt war er nach heutigem Stand auch. In Cipollas Kreuz stünde er damit bei den Banditen (unsere Einordnung), dicht neben dem General mit dem Orden.
 
 ### → [[Rainer Mausfeld — Warum schweigen die Lämmer]]
 
