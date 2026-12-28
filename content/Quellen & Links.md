@@ -2683,7 +2683,7 @@ tags:
 | **Podcast** | [Das weiß fast niemand über BUCHENWALD…](https://www.youtube.com/watch?v=cj3_gPxifPk) |
 | **Notiz** | [[Jens-Christian Wagner — Buchenwald und deutsche Erinnerung]] |
 | **DenkerVita** | [[DenkerVita/Jens-Christian Wagner]] |
-| **Transkript** | `Gedankenwelten/Transkripte/Wagner_Buchenwald_Transkript.txt` |
+| **Transkript** | `Gedankenwelten/Transkripte/Wagner_Buchenwald_Transkript.txt` · `Gedankenwelten/Transkripte/Wagner_Buchenwald_Whisper_Transkript.txt` |
 | **Projekt** | [Geschichte statt Mythen](https://www.geschichte-statt-mythen.de/) |
 
 ## Paul Klee — Schöpferische Konfession (Primärtext)

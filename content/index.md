@@ -28,6 +28,10 @@ Die Gedankenwelten (luc)
 >
 > Ines Schwerdtner sucht im Jahr 2026 nach Brüchen und findet Gewöhnung. Zum Schluss liest sie einen Text vor, der Bilanzen zum Jahreswechsel hasst: Antonio Gramsci über Neujahr.
 
+> **28.12.** — [[Zeitgeist/Jens-Christian Wagner — Buchenwald und deutsche Erinnerung|Jens-Christian Wagner — Buchenwald und deutsche Erinnerung]]
+>
+> Der Buchenwald-Direktor über Verbrechen vor der eigenen Haustür, die Mythen der Entlastung — und warum Geschichtsrevisionismus ein Angriff auf die Demokratie selbst ist.
+
 > **28.12.** — [[Zeitgeist/Zhao Tingyang, Forst und Williams — Tianxia und die Bedeutungen der Demokratie|Zhao Tingyang, Forst und Williams — Tianxia und die Bedeutungen der Demokratie]]
 >
 > Zhao Tingyang will die Politik bei der Welt beginnen lassen statt beim Einzelnen. Rainer Forst fragt, wer dann entscheidet und wem diese Welt Rechenschaft schuldet.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Milch lässt nicht mit sich verhandeln. Ingolfur Blühdorn hält auch das grüne, emanzipatorische Projekt für abgelaufen und sucht dessen Spuren bei der AfD.
 
-> **27.12.** — [[Zeitgeist/Bader Al-Saif — Wir bleiben Nachbarn|Bader Al-Saif — Wir bleiben Nachbarn]]
->
-> Kuwait steht unter Beschuss, und ein Historiker von dort spricht über Regen, Wasser und die Frage, wie man mit einem Nachbarn lebt, der gerade auf einen schießt.
-
-> → *86 weitere in* [[Zeitgeist]]
+> → *87 weitere in* [[Zeitgeist]]
 
 ### Denker
 

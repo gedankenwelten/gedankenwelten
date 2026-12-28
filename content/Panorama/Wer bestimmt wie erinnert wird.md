@@ -2,7 +2,7 @@
 title: "Wer bestimmt, wie erinnert wird?"
 date: 2026-10-10
 erstellt: 2026-10-10
-aktualisiert: 2026-12-27
+aktualisiert: 2026-12-28
 description: "Eine Gemeinde, ein Amt, eine Regierung, ein geteiltes Land: Fünf offene Fragen danach, wem ein Gedenken gehört, was Macht an der Erinnerung ändern kann, ob Erinnerung schützt, wessen Tote erinnert werden und ob die Wahrheit versöhnt."
 raetsel: "Ein Kranz kostet wenig. Teuer ist, wer ihn niederlegen darf."
 panorama-art: wachsend
@@ -85,7 +85,7 @@ Großbritannien hat den Streit um seine Denkmäler mit einer Anleitung beantwort
 **Die Stimmen**
 
 - **[[Bartunek — Tillschneider vor der Synagoge in Halle#Die Drohung|Fabian Keubel]]:** Wer die AfD nicht hereinlässt, verliert die Förderung, und über die Gedenkkultur entscheidet dann die neue Regierung.
-- **[[Jens-Christian Wagner — Buchenwald und deutsche Erinnerung#Geschichtsrevisionismus Die Mechanik der Umdeutung|Jens-Christian Wagner]]:** Keine Schließung über Nacht, sondern die leisere Variante — Direktor entlassen, Etat kürzen, Bildungsarbeit entkernen; „die Gräber dürfen weiter gepflegt werden“.
+- **[[Jens-Christian Wagner — Buchenwald und deutsche Erinnerung#Geschichtsrevisionismus Die Mechanik der Umdeutung|Jens-Christian Wagner]]:** Keine Schließung über Nacht, sondern die leisere Variante, so erwartet er es für Thüringen: Direktor entlassen, Etat kürzen, Bildungsarbeit zurückfahren; „die Gräber dürfen weiter gepflegt werden“. Seine Stiftung fordert seit September 2026, Unabhängigkeit und Geld der Gedenkstätten rechtlich abzusichern ([Stiftung](https://www.stiftung-gedenkstaetten.de/newsroom/aktuelle-news/Historische-Verantwortung-ist-nicht-abwaehlbar)).
 - **[[Carsten Brosda — Naechste Demokratie#Weitermachen, wo die anderen aufgehört haben|Carsten Brosda]]:** Gute Tradition war, über Regierungswechsel hinweg an den Konsensen der Vorgänger weiterzubauen — nur sieht Kontinuität für den, der anders gewählt hat, wie eine folgenlose Wahl aus.
 - **[[Isabel Wilkerson — Race Caste and Social Justice#Berlin ohne Beschilderung|Isabel Wilkerson]]:** Das Mahnmal ohne Beschilderung funktioniert, weil jedes Kind die Geschichte in der Schule lernt; wer den Lehrplan schreibt, schreibt am Mahnmal mit.
 - **[[Zeitgeist/Tariq Ali — Churchill und das Empire#Eine zweite Tafel|Tariq Ali]]:** Die Statuen der Männer, die das Empire bauten, könne man nicht alle niederreißen, und eine Minderheit könne nicht bestimmen, was Geschichte sein soll; daneben gehöre eine zweite Tafel mit der anderen Sicht. Sklavenhalter dürfe man abräumen, wenn die Menschen am Ort sie nicht wollen.
@@ -184,7 +184,7 @@ Auch in der Gegenwart ist strittig, wer zu den Toten zählt. Als Todesopfer rech
 <details><summary>Weitere Stimmen (9)</summary>
 
 - **[[Heike Kleffner — An der Seite der Angegriffenen#Über den Täter wird nicht geredet|Heike Kleffner]]:** Die Überlebenden von Halle hätten im Prozess durchgesetzt, selbst zu bestimmen, wie über den Anschlag geredet wird, „und über den Täter wird nicht geredet“.
-- **[[Jens-Christian Wagner — Buchenwald und deutsche Erinnerung#Geschichtsrevisionismus Die Mechanik der Umdeutung|Sascha Schlösser]]** (zitiert): Am Tag der Befreiung Buchenwalds solle man lieber der „blutjungen“ Gefallenen von Gispersleben gedenken, die zum größten Teil der Waffen-SS angehörten.
+- **[[Jens-Christian Wagner — Buchenwald und deutsche Erinnerung#Geschichtsrevisionismus Die Mechanik der Umdeutung|Sascha Schlösser]]** (zitiert): Im Landtag empfahl er, nach Gispersleben zu gehen, wo am 11. April 1945, dem Tag der Befreiung Buchenwalds, amerikanische Soldaten „50 blut junge Soldaten erschossen“ hätten; nach der Stiftung vermischt er die im Gefecht Gefallenen mit etwa einem Dutzend erschossener SS-Gefangener.
 - **[[Jens-Christian Wagner — Buchenwald und deutsche Erinnerung#Die Entlastungserzählungen — Ost, West und der Mythos vom Befehlsnotstand|Jens-Christian Wagner]]:** Die Bundesrepublik erzählte von der „kleinen Clique“ und vom Befehlsnotstand und pflegte daneben ihren eigenen Opferdiskurs: Luftkrieg, Flucht, Vertreibung, Teilung.
 
 - **[[Denker/Silvia Rivera Cusicanqui — Dekolonisierung und lo Chixi#Die Toten am Altar|Silvia Rivera Cusicanqui]]:** Den anarchistischen Großonkel, den ihr Zweig der Familie verstoßen hätte, setzt sie jedes Jahr auf den Ehrenplatz ihres Allerheiligen-Altars; die verleugnete Linie bekommt ihren Platz, ohne dass die andere verschwindet.
