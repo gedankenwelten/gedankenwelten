@@ -64,7 +64,7 @@ Quelle: [Philosoph & Historiker Philipp Blom – Jung & Naiv: Folge 670](https:/
 > Wichtigste Werke: *Der taumelnde Kontinent* (2009), *Böse Philosophen* (2011), *Die Welt aus den Angeln* (2017), *Was auf dem Spiel steht* (2017), *Die Unterwerfung* (2022), *Hoffnung* (2024), *Die strauchelnde Welt* (2026)
 > Kernkonzepte: Unterwerfung der Natur, Aufklärung als umetikettierte Theologie, Rauchende-Trümmer-Theorie, neuer Adel, *Wir sind Natur*
 >
-> Dieses Gespräch nennt der Losdemokratie-Gründer [[Ardalan Ibrahim — Die Partei fuer Losdemokratie|Ardalan Ibrahim]] drei Jahre später als einen der Anstöße für seine Parteigründung. Blom war nur dieses eine Mal bei Jung & Naiv.
+> Dieses Gespräch nennt der Losdemokratie-Gründer [[Ardalan Ibrahim — Die Partei fuer Losdemokratie|Ardalan Ibrahim]] knapp drei Jahre später einen „kleinen Baustein“ auf dem Weg zu seiner Parteigründung. Blom war nur dieses eine Mal bei Jung & Naiv.
 >
 > → [[DenkerVita/Philipp Blom|DenkerVita]]
 
@@ -277,7 +277,7 @@ Die Rhetorik bleibt, weil niemand im öffentlichen Leben ohne sie auskommt. Aber
 
 ### Das Los: Was aus den guten Entscheidungen wird
 
-Bloms Antwort auf die Frage nach mehr Volkssouveränität dauert keine drei Minuten, und sie hat eine Partei hervorgebracht. Er wollte ausgeloste Bürgerversammlungen, beratend wie Geschworene, als Ergänzung des Parlaments. Drei Jahre später gründete [[Ardalan Ibrahim — Die Partei fuer Losdemokratie|Ardalan Ibrahim]] die Losdemokratie und nannte dieses Gespräch als Anstoß. Da wollte er schon geloste Gremien, die *entscheiden*. Wie trägt Bloms ursprüngliche, bescheidenere Fassung?
+Bloms Antwort auf die Frage nach mehr Volkssouveränität dauert keine drei Minuten, und sie hat jemanden beschäftigt, der später eine Partei gründete. Er wollte ausgeloste Bürgerversammlungen, beratend wie Geschworene, als Ergänzung des Parlaments. Knapp zwei Jahre später gründete [[Ardalan Ibrahim — Die Partei fuer Losdemokratie|Ardalan Ibrahim]] die Losdemokratie; dieses Gespräch nennt er einen „kleinen Baustein“ auf dem Weg dahin. Er will geloste Gremien, die *entscheiden*. Wie trägt Bloms ursprüngliche, bescheidenere Fassung?
 
 Was er über die Beratung selbst sagt, deckt die Forschung weitgehend. Zwanzig führende Deliberationsforscher halten in *Science* fest, dass gut gebaute Beratung Menschen weniger anfällig für Polarisierung und Manipulation macht ([Dryzek et al. 2019](https://doi.org/10.1126/science.aaw2694), eine Positionsbestimmung des Feldes, keine Meta-Analyse). Im Feldexperiment „America in One Room“ rückten über 500 Wähler nach einem Wochenende inhaltlich und emotional aufeinander zu ([Fishkin et al. 2021](https://doi.org/10.1017/S0003055421000642)). Ein Review über mehrere Fächer bremst allerdings: Unter ungünstigen Bedingungen findet die Sozialpsychologie auch Gruppendenken und Verschärfung ([Caluwaerts et al. 2023](https://doi.org/10.3389/fpos.2023.1127372)). Die Qualität ist also eine Frage des Designs. Auch Blom selbst verlangt Tage der Beratung und Begleitung durch Experten, keinen Stammtisch mit Losnummern. In einem Detail irrt er: In der Praxis wählen die Veranstalter die Expertinnen nach Ausgewogenheit aus, ausgelost werden sie nicht, und genau dort sitzt der Hebel für das Framing ([Roberts et al. 2020](https://doi.org/10.1007/s11077-019-09367-x)).
 
@@ -417,7 +417,7 @@ Welzer zeigt, warum das „Nie wieder“ nicht nur ausläuft, sondern sich verbi
 
 ### → [[Ardalan Ibrahim — Die Partei fuer Losdemokratie]]
 
-Ibrahim nennt dieses Gespräch als letzten Anstoß zu seiner Partei, und wer die Linie zurückverfolgt, sieht, wie weit die Idee in drei Jahren gewandert ist. Blom wollte geloste Bürgerversammlungen, die wie Geschworene beraten und das Parlament *ergänzen*. Ibrahim will geheim tagende Losgremien, die entscheiden, und nennt die gewählte Ordnung im Ganzen eine Aristokratie. Bloms „neuer Adel“ sitzt im Vermögen und im Steuerrecht, Ibrahims Aristokratie im Wahlverfahren selbst. Aus einem Reformvorschlag ist eine Systemfrage geworden.
+Ibrahim nennt dieses Gespräch einen „kleinen Baustein“ auf dem Weg zu seiner Partei. Wer beide nebeneinanderlegt, sieht, wie weit dieselbe Idee reichen kann. Blom wollte geloste Bürgerversammlungen, die wie Geschworene beraten und das Parlament *ergänzen*. Ibrahim will geheim tagende Losgremien, die entscheiden, und nennt die gewählte Ordnung im Ganzen eine Aristokratie. Bloms „neuer Adel“ sitzt im Vermögen und im Steuerrecht, Ibrahims Aristokratie im Wahlverfahren selbst. Bei dem einen ist das Los ein Reformvorschlag, bei dem anderen eine Systemfrage.
 
 ### → [[Panorama/Wie kann Demokratie funktionieren|Wie kann Demokratie funktionieren?]]
 
@@ -495,3 +495,6 @@ Am Sonntag hat auch der Milliardär nur eine Stimme, sagt Blom, vorher hatte er 
 > - Die Animisten hatten recht, sagt Blom, nur ohne Wissenschaft. *Wenn die Einsicht „Wir sind Natur“ ohne Ehrfurcht vor Waldgeistern auskommen muss: Reicht Systemwissen, um uns zu bremsen, oder braucht es wieder etwas, das uns heilig ist?*
 > - Degrowth klinge sympathisch, sagt er, aber nach Putins Überfall brauche man Geld für Verteidigung. *Ist die Rückkehr der Geschichte das stärkste Argument für Wachstum, oder das stärkste gegen eine Welt, die sich auf Wachstum verlassen hat?*
 > - Wenn Vermeidungshaltungen zwei bis drei Generationen halten: *Was wäre heute eine Vermeidungshaltung, die unsere Enkel vor dem schützt, was wir noch nicht erlebt haben?*
+
+> [!note] Korrekturnotiz, 28.12.2026
+> Wir hatten geschrieben, dieses Gespräch habe den letzten Anstoß zur Partei Losdemokratie gegeben und sie „hervorgebracht“. Ihr Gründer Ardalan Ibrahim nennt es bescheidener einen „kleinen Baustein“. Gegründet wurde sie knapp zwei Jahre nach dem Gespräch, nicht drei.

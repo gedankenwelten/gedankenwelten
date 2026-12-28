@@ -237,6 +237,16 @@ knapp, ohne Wertung, mit gelesenem Beleg. Trägt es nichts bei, bleibt es weg, a
 widersprechen sich die Quellen, bleibt es draußen und wird Andreas vorgelegt.
 **Warum:** Wir decken nichts auf. Aber Weglassen kann auch schönen oder so klingen, als müsste man etwas verschweigen.
 
+**Quellen in der Biografie** (seit 28.12.2026, Andreas' Ja). Gilt für neue Viten und für jede, die wir modernisieren:
+- Jeder Absatz der Biografie nennt seine Quelle, als Weblink oder als Zeitmarke ins Gespräch. Was sich nicht belegen lässt, fällt weg.
+- Stammt fast alles von der Person selbst, steht das als kursive Zeile am Anfang: woher es kommt und dass wir es nicht
+  unabhängig bestätigt haben. Vorbild: [[content/DenkerVita/Ardalan Ibrahim]].
+- Vor dem Deploy: `python3 .claude/scripts/vita_quellen.py --note "<pfad>"`. Im Sync läuft das Skript mit und warnt.
+- Der Altbestand (209 von 810 am 28.12.2026) kommt beim Modernisieren dran, nicht in einem eigenen Durchgang. Liste: `--bestand`.
+
+**Warum:** Wer eine Biografie liest, soll sehen können, woher wir das wissen, und ob nur einer es über sich selbst erzählt.
+Andreas fragte es bei der Ibrahim-Vita, und in der alten Fassung stand keine einzige Quelle.
+
 **Link in Notes:** Jede Note die eine Person behandelt, bekommt am Ende des Speaker-Abschnitts:
 ```
 → [[DenkerVita/<Name>|DenkerVita]]

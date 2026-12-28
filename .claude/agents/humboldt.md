@@ -74,6 +74,7 @@ tags: [denker-vita, <thema>, ...]
 # <Name> — DenkerVita
 
 ## Biografie
+*Quelle: …* (nur wenn fast alles von der Person selbst stammt, → „Belege“ unten)
 - Beruf, Fachgebiet, Institution
 - Ausbildung / Werdegang (wenn relevant)
 - Geburtsjahr / Nationalität
@@ -147,6 +148,9 @@ Kompakte Stichpunkte, **max. 300 Wörter**:
 > - **Jede Tatsache in der Biografie braucht eine Primärquelle:** eigene Website, Verlag, DNB, Institution
 >   (Hochschule, Verein, Behörde) oder seriöse Presse. Was nur bei Wikipedia steht, kommt **nicht** hinein
 >   — auch kein Tagesdatum, kein Sender, kein Jahr. Wikipedia zeigt, wo man nachschauen kann; sie ist nie der Beleg.
+> - **Die Quelle steht im Text, nicht nur im Briefing** (seit 28.12.2026): Weblink oder Zeitmarke in jedem Absatz der
+>   Biografie. Stammt fast alles aus einer Selbstauskunft, sagt eine kursive Zeile am Anfang, woher und dass wir es
+>   nicht unabhängig bestätigt haben. Prüfen: `python3 .claude/scripts/vita_quellen.py --note "<pfad>"`.
 > - **Gesundheit, Parteizugehörigkeit und Privates über lebende Menschen** nur mit Beleg, sonst gar nicht.
 >   Eine Einordnung (politisch, weltanschaulich) ist als unsere erkennbar („ordnen wir … zu“), nie als Tatsache.
 > - **Zitate** nur mit Ort: Wo hat er/sie das gesagt? Ein Satz aus der einen Quelle wird nicht in den

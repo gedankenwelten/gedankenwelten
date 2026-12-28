@@ -101,7 +101,7 @@ Die Kritik an *Die Unterwerfung* ([Perlentaucher](https://www.perlentaucher.de/b
 
 ## Verbindungen zu anderen Denkern
 
-- **[[DenkerVita/Ardalan Ibrahim|Ardalan Ibrahim]]** — nennt Bloms Jung-&-Naiv-Gespräch als Anstoß zur Losdemokratie-Partei. Blom wollte geloste Bürgerversammlungen als Ergänzung, Ibrahim macht daraus eine Systemfrage.
+- **[[DenkerVita/Ardalan Ibrahim|Ardalan Ibrahim]]** — nennt Bloms Jung-&-Naiv-Gespräch einen „kleinen Baustein“ auf dem Weg zu seiner Partei Losdemokratie. Blom wollte geloste Bürgerversammlungen als Ergänzung, für Ibrahim ist das Los eine Systemfrage.
 - **[[DenkerVita/Andreas Reckwitz|Andreas Reckwitz]]** — dieselbe Genealogie des Fortschritts als säkularisierte Heilsgeschichte; Reckwitz will lernen, Verlust zu tragen, Blom hofft auf einen neuen „Metabolismus“.
 - **[[DenkerVita/Hartmut Rosa|Hartmut Rosa]]** — Blom schätzt dessen Resonanzbegriff und gibt dem Verfügbarmachen der Welt eine Vorgeschichte bis zum Gilgamesch.
 - **Theodor W. Adorno & Max Horkheimer** — die *Dialektik der Aufklärung* als Vorläuferin; Blom erzählt dieselbe Herrschaft über Natur als Kontinuität der Theologie → [[Walther Ziegler — Adorno in 60 Minuten]]
@@ -117,4 +117,4 @@ Die Kritik an *Die Unterwerfung* ([Perlentaucher](https://www.perlentaucher.de/b
 
 - [[Philipp Blom — Die Unterwerfung]]
 - [[Philipp Blom — Die strauchelnde Welt]] — STANDARD-Podcast *Thema des Tages* (2026) zum Buch *Die strauchelnde Welt*: Entwürdigung, gesichtslose Gegner, der falsche Liberalismus, Europas Lehre, wie Diktaturen anfangen
-- [[Ardalan Ibrahim — Die Partei fuer Losdemokratie]] — Ibrahim nennt das Jung-&-Naiv-Gespräch mit Blom als Anstoß zur Parteigründung
+- [[Ardalan Ibrahim — Die Partei fuer Losdemokratie]] — Ibrahim nennt das Jung-&-Naiv-Gespräch mit Blom einen „kleinen Baustein“ auf dem Weg zur Parteigründung
