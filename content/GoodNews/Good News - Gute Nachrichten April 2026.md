@@ -103,6 +103,8 @@ Quelle: [Your Monthly Dose of Good News | April](https://www.youtube.com/watch?v
 
 [▶ 16:49](https://www.youtube.com/watch?v=o-HCL_toDGc&t=1009) — Treiber war das Carter Center: Jimmy Carter sammelte 500 Millionen Dollar, besuchte persönlich betroffene Dörfer, trainierte Gemeinschaftsnetzwerke. Der Guineawurm steht kurz davor, die zweite menschliche Krankheit nach den Pocken zu werden, die vollständig ausgerottet ist.
 
+Ein Stück fehlt noch: Derselbe Wurm befällt auch Tiere. 2025 waren es 683, etwas mehr als im Jahr davor, die meisten davon in Kamerun. Ausgerottet ist die Krankheit erst, wenn sie auch dort verschwunden ist ([Carter Center](https://www.cartercenter.org/news/guinea-worm-announcement/)).
+
 > [!note] Eigene Einschätzung
 > Eine der lautlosesten Erfolgsgeschichten der modernen Geschichte. Keine Pharmakonzerne, keine Hightech-Impfstoffe — nur Wasserfilter und informierte Gemeinschaften. Das zeigt, was bottom-up Aufklärung leistet, wenn sie konsequent umgesetzt wird. Und: dass ein ehemaliger US-Präsident jahrzehntelang anonym an einem afrikanischen Gesundheitsproblem arbeitet, das keine Wähler in den USA interessiert, ist eine eigene Geschichte über Charakter.
 
@@ -123,7 +125,7 @@ Quelle: [Your Monthly Dose of Good News | April](https://www.youtube.com/watch?v
 > Das Programm der NC Medicaid-Behörde wurde von mehreren US-Medien (NPR, CBS, AP) dokumentiert. Die Zahlen (2,5 Mio. Betroffene, alle 99 Krankenhäuser) sind durch offizielle Staatspressemitteilungen belegt.
 
 > [!success] Bestätigt — Guineawurm 10 Fälle 2025
-> Das Carter Center veröffentlicht jährliche Fallzahlen. 2025: 10 bestätigte Fälle in 3 Ländern (Tschad, Kamerun, Äthiopien). Unabhängig verifiziert durch WHO-Berichte.
+> Das Carter Center zählt für 2025 vorläufig zehn Fälle beim Menschen: je vier im Tschad und in Äthiopien, zwei im Südsudan. Dazu kommen 683 infizierte Tiere, 445 davon in Kamerun, wo es beim Menschen das zweite Jahr in Folge keinen Fall gab. Quelle: [Carter Center](https://www.cartercenter.org/news/guinea-worm-announcement/)
 
 > [!warning] Vereinfacht — Bleibelastung „100-facher Rückgang"
 > Die University-of-Utah-Studie ist real, aber der Faktor 100 bezieht sich auf eine spezifische Stichprobe lokaler Familien. Globale Zahlen variieren stark je nach Region. Die Größenordnung ist plausibel, die Präzision des Faktors ist vereinfacht. Quelle: Keine unabhängige Quelle für den exakten Faktor 100 in der Gesamtbevölkerung gefunden.
@@ -193,3 +195,6 @@ Zweiter Teil der Mai-Ausgabe: Solar-Langzeitstudie (0,5% Degradation statt 1%/Ja
 ### → [[Good News - Gute Nachrichten August 2026]]
 
 Dasselbe Muster, vier Monate später: Auch im August tilgt Undue Medical Debt Medizinschulden (97.000 Menschen in Connecticut, ~315 Mio. $). Die Wiederholung ist der eigentliche Befund — die Charity skaliert, das Systemproblem bleibt.
+
+> [!note] Korrekturnotiz, 28.12.2026
+> Beim Guineawurm hatten wir Kamerun unter die Länder gezählt, in denen 2025 noch Menschen erkrankten. Es waren der Tschad, Äthiopien und der Südsudan. In Kamerun gab es keinen Fall beim Menschen, dort lebt der Wurm vor allem in Tieren; dass er auch sie befällt, fehlte in der Note ganz.

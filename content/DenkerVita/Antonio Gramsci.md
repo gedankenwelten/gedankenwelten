@@ -132,6 +132,8 @@ Einen zweiten Einwand erhob 1976 der marxistische Historiker Perry Anderson. So 
 
 ## Gedankenwelten-Notes
 
+- [[Denker/Antonio Gramsci — Warum wir zustimmen|Antonio Gramsci — Warum wir zustimmen]] — Hegemonie, Alltagsverstand und die Frage, warum Menschen einer Ordnung folgen, die ihnen wenig nützt
+
 **Er kommt außerdem vor in:**
 
 - [[Ines Schwerdtner — Woran wir uns gewoehnt haben#Ein Text gegen Neujahr|Ines Schwerdtner — Woran wir uns gewöhnt haben]] — sie liest „Ich hasse Neujahr“ vor
