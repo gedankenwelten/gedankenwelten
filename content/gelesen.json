@@ -444,6 +444,11 @@
      "aufrufe": 4
     },
     {
+     "pfad": "/DenkerVita/Dagmar-Simonsen",
+     "leser": 2,
+     "aufrufe": 3
+    },
+    {
      "pfad": "/DenkerVita/Udo-Marquardt",
      "leser": 2,
      "aufrufe": 3
@@ -590,11 +595,6 @@
     },
     {
      "pfad": "/DenkerVita/Bernhard-Poerksen",
-     "leser": 1,
-     "aufrufe": 2
-    },
-    {
-     "pfad": "/DenkerVita/Dagmar-Simonsen",
      "leser": 1,
      "aufrufe": 2
     },

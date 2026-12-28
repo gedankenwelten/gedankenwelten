@@ -120,6 +120,7 @@ Näher an die Politik kam 2020 der *Spiegel*. Manche seiner Wörter, Harmonie, K
 ## Verbindungen zu anderen Denkern
 
 - [[DenkerVita/Rainer Forst|Rainer Forst]] — Sein Gegenüber im Gespräch über die Demokratie. Forst fragt, wer den Menschen, über die entschieden wird, Gründe schuldet; Zhao fragt, wie ein System so gebaut wird, dass es klüger ist als die Versuchung.
+- [[DenkerVita/Melissa Williams|Melissa Williams]] — Sie leitete das Gespräch mit Forst. Ihr war aufgefallen, dass die Mitte des alten Tianxia allen anderen militärisch überlegen war, und sie fragte, ob auch die Welt von heute eine Macht über den Staaten brauche ([▶ 51:10](https://www.youtube.com/watch?v=_zUnIiMv8rY&t=3070)).
 - [[Edgar Morin — Das komplexe Denken]] — Zwei Entwürfe einer Menschheit, die sich als Schicksalsgemeinschaft begreift. Morin gründet sie auf die Probleme, die alle teilen, Zhao auf eine Ordnung, der man beitritt, weil sie einem nützt. Der Vergleich ist unserer.
 - [[DenkerVita/Yasuo Deguchi|Yasuo Deguchi]] — Auch der Philosoph aus Kyoto setzt beim Handeln an: Niemand handelt allein, darum ist das Selbst ein Wir.
 
