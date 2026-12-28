@@ -55,8 +55,8 @@
   },
   {
    "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-   "leser": 32,
-   "aufrufe": 37
+   "leser": 31,
+   "aufrufe": 36
   },
   {
    "pfad": "/Denker/Platon-Das-Höhlengleichnis",
@@ -409,6 +409,11 @@
      "aufrufe": 3
     },
     {
+     "pfad": "/DenkerVita/Anat-Saragusti",
+     "leser": 3,
+     "aufrufe": 3
+    },
+    {
      "pfad": "/DenkerVita/Bennet-Brämer",
      "leser": 3,
      "aufrufe": 3
@@ -485,11 +490,6 @@
     },
     {
      "pfad": "/Denker/Simone-Weil-Aufmerksamkeit,-die-seltenste-Grosszuegigkeit",
-     "leser": 2,
-     "aufrufe": 2
-    },
-    {
-     "pfad": "/DenkerVita/Anat-Saragusti",
      "leser": 2,
      "aufrufe": 2
     },
@@ -665,8 +665,8 @@
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-     "leser": 32,
-     "aufrufe": 37
+     "leser": 31,
+     "aufrufe": 36
     },
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
@@ -1569,12 +1569,12 @@
      "aufrufe": 29
     },
     {
-     "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-     "leser": 24,
-     "aufrufe": 24
+     "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
+     "leser": 23,
+     "aufrufe": 23
     },
     {
-     "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
+     "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
      "leser": 23,
      "aufrufe": 23
     },
@@ -1734,11 +1734,6 @@
      "aufrufe": 4
     },
     {
-     "pfad": "/DenkerVita/Patrick-Legun",
-     "leser": 4,
-     "aufrufe": 4
-    },
-    {
      "pfad": "/DenkerVita/Hartmut-Rosa",
      "leser": 3,
      "aufrufe": 3
@@ -1795,6 +1790,11 @@
     },
     {
      "pfad": "/Zeitgeist/Martin-Andree-Monopole-zerstoeren-unsere-Demokratie",
+     "leser": 3,
+     "aufrufe": 3
+    },
+    {
+     "pfad": "/DenkerVita/Patrick-Legun",
      "leser": 3,
      "aufrufe": 3
     },
