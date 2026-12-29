@@ -284,6 +284,10 @@ Die japanische Soziologin Chizuko Ueno fragt seit 1990, warum die Arbeit an Kind
 
 Schaupps Beschleunigungsmaschine aus der Nähe: Butollo fragt eine Podcasterin, ob sie mit KI weniger arbeitet. Tut sie nicht. In der Note haben wir nachgerechnet, dass die Arbeitszeit je Kopf in Deutschland von 1960 an trotzdem über Jahrzehnte sank.
 
+### → [[Geistesblitz/ARTE — Was ist Arbeit wert#Verdient weniger, wer mehr nützt?|ARTE — Was ist Arbeit wert?]]
+
+Redecker sagt, je notwendiger etwas sei, desto mehr versuche man, es unten zu halten. Der Anthropologe David Graeber sagt fast dasselbe über Löhne. In der Nachbesprechung dort steht, was Studien dazu finden, auch dazu, wie viele Menschen ihre Arbeit wirklich für nutzlos halten.
+
 ---
 
 ## Weiterdenken

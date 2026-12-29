@@ -19,6 +19,19 @@ tags:
 | **Vita** | [[DenkerVita/John Maynard Keynes]] |
 | **Transkript** | `Gedankenwelten/Transkripte/ARTE_Keynes_Transkript.txt`, Sprecher in `ARTE_Keynes_Sprecher.txt` |
 
+## ARTE — Was ist Arbeit wert?
+
+| | |
+|---|---|
+| **Doku** | [Verdienst und Vergütung](https://www.youtube.com/watch?v=UeQmdYqN6uk) (ARTE, Reihe *Arbeit, Lohn, Profit*, Gérard Mordillat und Bertrand Rothé, 2019, 54 Min.) · [Mediathek](https://www.arte.tv/de/videos/083305-003-A/arbeit-lohn-profit/) |
+| **Mindestlohn und Gewerkschaft** | [Henninger 2017](https://duepublico2.uni-due.de/servlets/MCRFileNodeServlet/duepublico_derivate_00072068/IndBez_24_02_S135.pdf) · [Kozák, Picot & Starke 2024](https://doi.org/10.1111/bjir.12809) · [Clemens & Strain 2023](https://doi.org/10.1080/13504851.2023.2188162) · [Dustmann u. a. 2022](https://doi.org/10.1093/qje/qjab028) |
+| **Wer nützt, verdient weniger?** | [Lockwood, Nathanson & Weyl 2017](https://doi.org/10.1086/693393) · [Dur & van Lent 2019](https://doi.org/10.1111/irel.12227) · [Soffia, Wood & Burchell 2021](https://doi.org/10.1177/09500170211015067) · [Walo 2023](https://doi.org/10.1177/09500170231175771) |
+| **Hotelzimmer** | [Krause u. a. 2005](https://doi.org/10.1002/ajim.20221) |
+| **Löhne seit 2019** | [Destatis 2025](https://www.presseportal.de/pm/32102/6172895) · [EPI 2026](https://www.epi.org/blog/low-wage-workers-faced-worsening-affordability-in-2025/) |
+| **Notiz** | [[Geistesblitz/ARTE — Was ist Arbeit wert]] |
+| **Viten** | [[DenkerVita/Philippe Askenazy]] · [[DenkerVita/David Graeber]] · [[DenkerVita/Alain Supiot]] |
+| **Transkript** | `Gedankenwelten/Transkripte/ARTE_Lohn_UeQmdYqN6uk_Transkript.txt`, Sprecher in `ARTE_Lohn_UeQmdYqN6uk_Sprecher.txt` |
+
 ## ARTE — Wer hat den Markt gemacht?
 
 | | |
@@ -6911,6 +6924,8 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Vortrag / Video** | [Time is up: Die neuen Umwelt-Messungen für Sommer 2026](https://www.youtube.com/watch?v=W27dbdQlyNA) |
 | **Notiz** | [[Mark Benecke — Umwelt-Messungen Sommer 2026]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Benecke_Umwelt_Messungen_2026_Transkript.txt` |
+| **Grafik** | El-Niño-Jahre und die Täler danach, Daten: [NOAA NCEI, Climate at a Glance](https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/global/time-series) |
+| **Wichtigste Studien** | [Foster & Rahmstorf 2026](https://doi.org/10.1029/2025GL118804) · [Seeger & Minderhoud 2026](https://doi.org/10.1038/s41586-026-10196-1) · [Broecker 1975](https://doi.org/10.1126/science.189.4201.460) |
 
 ## Mark Benecke — Fragerunde Time Is Up 2026
 

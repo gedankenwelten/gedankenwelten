@@ -260,6 +260,10 @@ Hier geht es um zu wenige abgesicherte Stunden, dort um zu viele an einem Tag. D
 
 „Oben wird gegeben, unten wird genommen“, sagt Ulrike Herrmann dort ([▶ 7:59](https://www.youtube.com/watch?v=ENfbE-kdnNM&t=479)) über das erste Jahr der Regierung. Beim Minijob lässt er sich in zwei Richtungen lesen, so unsere Einordnung: Unten fehlt die Absicherung, und wer ihn abschafft, nimmt dort zuerst Geld weg.
 
+### → [[Geistesblitz/ARTE — Was ist Arbeit wert#Die Angst im Rücken|ARTE — Was ist Arbeit wert?]]
+
+Der Wirtschaftshistoriker Arnaud Orain zählt die deutschen Minijobs zu einer versteckten Reserve von Arbeitskräften, die in keiner Arbeitslosenstatistik auftaucht. Das ist die Vogelsicht auf Zuzana und Tuğba.
+
 ---
 
 ## Weiterdenken

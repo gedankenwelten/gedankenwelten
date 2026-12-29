@@ -97,3 +97,4 @@ Ouattara, früher selbst Gouverneur der Zentralbank, sagt es kürzer: Es sei „
 ## Gedankenwelten-Notes
 
 - [[Geistesblitz/ARTE — Wer hat den Markt gemacht|ARTE — Wer hat den Markt gemacht?]] — ARTE-Folge „Der Markt“ aus der Reihe „Arbeit, Lohn, Profit“ (2019): Nubukpo eröffnet sie mit dem Heiligen Wald seines Dorfes
+- [[Geistesblitz/ARTE — Was ist Arbeit wert|ARTE — Was ist Arbeit wert?]] — ARTE-Folge „Verdienst und Vergütung“ aus derselben Reihe (2019): Nubukpo erinnert daran, dass viele Menschen dank der Lohnarbeit das Elend überwunden haben, und fürchtet um das, was sie erreicht hat

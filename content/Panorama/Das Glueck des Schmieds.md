@@ -145,6 +145,8 @@ Und wer glaubt daran, dass man es schmiedet? Mit 25 Jahren Umfragedaten fand Jon
 
 Für Europa bestätigt das der Soziologe David Bartram: Stieg die Ungleichheit 2008 bis 2016, lehnten mehr Menschen ab, dass große Unterschiede nötig seien, um Talent und Fleiß zu belohnen ([Bartram 2023](https://doi.org/10.1111/1468-4446.13042), 17 Länder). In Deutschland stimmte 2021 die Hälfte voll zu, dass mehr bekommen soll, wer mehr leistet, und nur etwa ein Fünftel hielt die Einkommensverteilung für gerecht ([bpb, Sozialbericht 2024](https://www.bpb.de/kurz-knapp/zahlen-und-fakten/sozialbericht-2024/553269/gerechtigkeitsbewertung-der-einkommensverteilung/)).
 
+Und was wird belohnt, wenn Leistung belohnt wird? Drei Ökonomen haben zusammengetragen, was Berufe der Allgemeinheit über den Lohn hinaus bringen oder kosten. Gut bezahlte schaden danach eher, schlecht bezahlte nützen eher, weit vorn die Lehre; die Schätzungen nennen sie selbst sehr unsicher ([Lockwood, Nathanson & Weyl 2017](https://doi.org/10.1086/693393), Modellrechnung).
+
 Wo zur Herkunft die Hautfarbe kommt, hält auch der Aufstieg nicht. In den USA kommen von den Kindern aus dem untersten Einkommensfünftel 2,5 Prozent der schwarzen ins oberste, 10,6 Prozent der weißen; schwarze Kinder aus dem obersten Fünftel fallen fast so oft ganz nach unten, wie sie oben bleiben, und die Lücke betrifft fast nur die Jungen ([Chetty, Hendren, Jones & Porter 2020](https://doi.org/10.1093/qje/qjz042), Verwaltungsdaten). Und wer es schafft, zahlt mit dem Körper: Schwarze Jugendliche, die unter schweren Bedingungen als besonders tüchtig galten, waren mit neunzehn seelisch gesund und körperlich stärker verschlissen, die Forscher nennen das *skin-deep resilience* ([Brody u. a. 2013](https://doi.org/10.1177/0956797612471954), Längsschnitt; Übersicht bei [Chen, Brody & Miller 2022](https://doi.org/10.1146/annurev-psych-033020-122814)). Fast alles stammt aus einer Forschergruppe und einer Kohorte in Georgia.
 
 **Die Stimmen**
@@ -161,8 +163,9 @@ Wo zur Herkunft die Hautfarbe kommt, hält auch der Aufstieg nicht. In den USA k
 
 - **[[Steffen Mau — Spaltung der Gesellschaft#Meritokratie und ideologische Verwirrung|Steffen Mau]]:** Am festesten glauben heute die mit kleinem Einkommen an Leistungsgerechtigkeit, in den Siebzigern waren es die oberen Schichten. Als möglichen Grund nennt der Soziologe Kämpfe, die nicht mehr nach oben gehen, sondern zur Seite: gegen das Bürgergeld, gegen Leute, die angeblich „leistungslos“ kommen.
 
-<details><summary>Weitere Stimmen (6)</summary>
+<details><summary>Weitere Stimmen (7)</summary>
 
+- **[[Geistesblitz/ARTE — Was ist Arbeit wert#Wer nützt, verdient weniger|David Graeber]]**, Anthropologe: Wer anderen sichtbar hilft, bekommt meist weniger, und das gilt auch noch als gerecht, weil das gute Gewissen schon ein Teil der Bezahlung sei.
 - **[[Goetz Aly — Teufelspakt zwischen Volk und Fuehrung#Die junge Generation — Aufstieg ohne Zukunft|Götz Aly]]:** Weimar verdreifachte die Zahl der Abiturienten, dann brach die Wirtschaft zusammen; aus der enttäuschten Aufsteigergeneration kamen die Funktionäre der NSDAP.
 - **[[Tiana Travels — Das amerikanische Betriebssystem#Temporarily Embarrassed Millionaires|Tiana Travels]]:** Wer sich als vorübergehend zurückgefallen sieht, als *temporarily embarrassed millionaire*, schützt die Reichen vorsorglich.
 - **[[Studio Bonn — Extremer Reichtum#Woher es kommt Erbe und Dynastie|Fabian Pfeffer]]:** Selbstgemachte Milliardäre gibt es nicht, jedes große Vermögen ruht auf Schulen, Gerichten und ausgebildeten Menschen; *„ich kenne keinen Millionär“*, der mit der Alleinerziehenden mit zwei Jobs tauschen will.
@@ -198,6 +201,7 @@ Wo zur Herkunft die Hautfarbe kommt, hält auch der Aufstieg nicht. In den USA k
 | 23.10.2026 | [[Studio Bonn — Extremer Reichtum#Nachbesprechung|Studio Bonn — Extremer Reichtum]] | Wessen Glück: Engelhorns „das Glück abschaffen“ zwischen Glücks- und Beziehungsgleichheit (Cohen 1989, Anderson 1999), Vermögen über Generationen (Tisch & Ischinsky 2023, Clark & Cummins 2015, Barone & Mocetti 2021, Adermon et al. 2018), Salienz des Erbes (Bastani & Waldenström 2021) |
 | 10.11.2026 | [[Annette Kehnel — Vom Mittelalter für die Zukunft lernen#Arbeiteten die Menschen früher weniger?\|Annette Kehnel — Vom Mittelalter für die Zukunft lernen]] | Arbeiteten die Menschen früher weniger? Industrious Revolution (de Vries), Not statt Konsum (Allen & Weisdorf), London 1760–1800 (Voth), wessen Jahr man zählt (Clark & van der Werf gegen Humphries & Weisdorf), Reformen und Wohlstand als Zeit (Rasmussen, Bick u. a.) |
 | 13.11.2026 | [[Steffen Mau — Spaltung der Gesellschaft#Nachbesprechung|Steffen Mau — Die (gefühlte) Spaltung der Gesellschaft]] | Wessen Glück: der Leistungsglaube von unten, Mijs' Paradox der Ungleichheit (2018) gegen Ehmes & Gangl (2026) |
+| 29.12.2026 | [[Geistesblitz/ARTE — Was ist Arbeit wert#Verdient weniger, wer mehr nützt?\|ARTE — Was ist Arbeit wert?]] | Wessen Glück: Nutzen und Lohn der Berufe (Lockwood u. a. 2017), wie viele ihre Arbeit für nutzlos halten (Dur & van Lent 2019, Soffia u. a. 2021, Walo 2023) |
 
 ---
 

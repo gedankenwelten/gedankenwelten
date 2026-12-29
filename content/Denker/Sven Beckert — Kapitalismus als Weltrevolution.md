@@ -353,6 +353,10 @@ Was Beckert als Geschichte des Kapitalismus erzählt, taucht dort als Geschichte
 
 Was geschah, als aus Versklavten freie Vertragspartner ohne Land wurden? Der Ökonom Arthur MacEwan erzählt es an den vierzig Acres: Etwas dem Markt zu überlassen heiße, alles so zu lassen, wie es sich aus der Geschichte ergeben hat.
 
+### → [[Geistesblitz/ARTE — Was ist Arbeit wert#Wer die Kanäle grub|ARTE — Was ist Arbeit wert?]]
+
+Beckert besteht darauf, dass ein Vertrag kategorisch etwas anderes ist als Sklaverei. In der ARTE-Doku erzählt der Ökonom Arthur MacEwan, warum man im Süden der USA für gefährliche Arbeit lieber Einwanderer anheuerte: Ihr Tod kostete den Unternehmer nichts. Frei waren sie, geschützt waren sie nicht. So lesen wir beide zusammen.
+
 ---
 
 ## Weiterdenken

@@ -310,6 +310,10 @@ Zwei Tage vor Webers Gespräch saßen vier Journalisten über derselben Frage. D
 
 Dieselbe Diagnose, eine andere Kur: Auch der Soziologe Florian Butollo sieht, dass die Menschen knapp werden. Weber sucht die fehlenden Stunden dort, wo Laufbahnen abknicken. Butollo fragt, welche Arbeit wir bleiben lassen könnten.
 
+### → [[Geistesblitz/ARTE — Was ist Arbeit wert#Was einer bringt|ARTE — Was ist Arbeit wert?]]
+
+„Löhne resultieren aus Produktivität“, sagt Weber über ein ganzes Land. Die ARTE-Doku fragt, ob das auch für den einzelnen Menschen gilt, der Schrauben anzieht oder Betten macht.
+
 ---
 
 ## Weiterdenken

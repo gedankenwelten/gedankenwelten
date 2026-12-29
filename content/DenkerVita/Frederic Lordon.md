@@ -108,3 +108,4 @@ Der Philosoph Franck Fischbach bewundert, wie Lordon Spinoza für die Gegenwart 
 ## Gedankenwelten-Notes
 
 - [[Geistesblitz/ARTE — Wer hat den Markt gemacht|ARTE — Wer hat den Markt gemacht?]] — Folge 4 der Reihe *Arbeit, Lohn, Profit*: Forschende aus mehreren Ländern über Markt, Staat und Macht
+- [[Geistesblitz/ARTE — Was ist Arbeit wert|ARTE — Was ist Arbeit wert?]] — ARTE-Folge „Verdienst und Vergütung“ aus derselben Reihe (2019): Lordon über die Lohnarbeit als „Geiselnahme“, die Sozialversicherung und die Frage, wann das alles endet

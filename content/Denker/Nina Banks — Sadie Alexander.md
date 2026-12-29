@@ -264,6 +264,10 @@ Hier steht der Einwand gegen die Jobgarantie, von einer, die Vollbeschäftigung 
 
 Mattei stützt sich auf Michał Kalecki, der 1943 schrieb, Vollbeschäftigung sei technisch machbar und politisch unerwünscht, weil die Angst vor der Entlassung die Betriebe diszipliniert. Zwei Jahre später sprach Alexander von derselben Angst und davon, was sie zwischen den Arbeitern anrichtet.
 
+### → [[Geistesblitz/ARTE — Was ist Arbeit wert#Acht Kissen|ARTE — Was ist Arbeit wert?]]
+
+Alexander rechnete vor, was man dem Dienstmädchen übrig lässt. Der Ökonom Philippe Askenazy zählt im Hotelzimmer die Kissen und findet eine Arbeit, die schwerer wird, ohne dass eine Kennzahl es merkt. Den Vergleich ziehen wir.
+
 ---
 
 ## Weiterdenken

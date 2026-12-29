@@ -355,6 +355,10 @@ Keynes prüfte in Versailles die Rechnung, der Historiker Leonhard sieht sich de
 
 Noch ein Streit unter Erben. Die Ökonomin Joan Robinson, die in Cambridge zu seinem Kreis gehörte, nannte die Kollegen, die ihn mit der alten Lehre versöhnen wollten, „Bastard Keynesians“. Rehm zitiert das und stellt Klasse und Verteilung in die Mitte. Ann Pettifor ärgert sich über einen ähnlich zahmen Keynes und spricht von der Macht der Finanzwelt.
 
+### → [[Geistesblitz/ARTE — Was ist Arbeit wert#Verdient weniger, wer mehr nützt?|ARTE — Was ist Arbeit wert?]]
+
+Der Anthropologe David Graeber fragte, wo Keynes' Fünfzehn-Stunden-Woche geblieben ist, und antwortete mit einem Wort für überflüssige Stellen, *Bullshit Jobs*. In der Note steht, wie viele Menschen ihre eigene Arbeit wirklich für nutzlos halten.
+
 ---
 
 ## Weiterdenken

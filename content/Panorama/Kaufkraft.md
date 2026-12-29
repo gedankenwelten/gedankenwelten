@@ -190,4 +190,5 @@ Verbundene Notes: [[Heiner Flassbeck — Deutschlands Lohn-Irrsinn]] · [[Heiner
 | [[Gilda con Arne 27 — Die alte Tante SPD will zurück zu Opa Schröder]] | Ursache |
 | [[Rente]] | Verbundenes Panorama |
 | [[Die Anstalt — Warum Wohnen unbezahlbar wird]] | Problem · Lösung |
+| [[Geistesblitz/ARTE — Was ist Arbeit wert\|ARTE — Was ist Arbeit wert?]] | Problem · Ursache |
 | [[Demokratische Wertschoepfung]] | Verbundenes Panorama |

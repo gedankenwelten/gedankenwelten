@@ -279,6 +279,10 @@ In der Pandemie, erinnert Bregman, fehlten auf den Listen der unverzichtbaren Be
 
 Der Mangel als Verkaufsargument. Auf der re:publica begründet Madlen Nicolaus vom Hersteller Hexagon humanoide Roboter unter anderem damit, dass repetitive Arbeit niemand mehr machen wolle. Butollos Befund aus den Betrieben gibt ihnen beim Motiv recht. Bei der Wirkung ist er skeptisch: Dass man dadurch wirklich weniger Leute braucht, gelinge selten.
 
+### → [[Geistesblitz/ARTE — Was ist Arbeit wert#Was seither geschah|ARTE — Was ist Arbeit wert?]]
+
+2019 erklärte der Ökonom Philippe Askenazy, Knappheit hebe die Löhne kaum noch, der Arbeitgeber zahle, was er zu zahlen bereit sei. Dann wurden Leute knapp. Die Note verfolgt, was mit den unteren Löhnen in Deutschland und den USA geschah.
+
 ---
 
 ## Weiterdenken

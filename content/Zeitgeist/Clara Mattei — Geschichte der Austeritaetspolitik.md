@@ -501,6 +501,10 @@ Der Philosoph Frédéric Lordon nennt Markt und Staat gleich weit ausgedehnt und
 
 Der Mann, von dem Mattei sagt, er habe den Kapitalismus retten wollen. Dort steht, wie er sich die Heilung dachte, und auch der Einwand, dass sie voraussetzt, dass die Richtigen regieren.
 
+### → [[Geistesblitz/ARTE — Was ist Arbeit wert#Die Angst im Rücken|ARTE — Was ist Arbeit wert?]]
+
+Dieselbe These in einer ARTE-Doku von 2019: Arbeitslosigkeit hält die Löhne niedrig, weil sie Angst macht. Dort kommen Alan Budd und Alan Greenspan als Zeugen vor, und wir haben nachgelesen, was die beiden wirklich gesagt haben.
+
 ---
 
 ## Weiterdenken

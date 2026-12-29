@@ -16,6 +16,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## A
 
+**[[DenkerVita/Philippe Askenazy|Philippe Askenazy]]** — Arbeitsökonom, CNRS Paris; hält viele „unproduktive“ Jobs für falsch gemessen und fragt, wer sich die Renten sichert
+
 **[[DenkerVita/Benedict Anderson|Benedict Anderson]]** — Politikwissenschaftler und Südostasien-Forscher (Cornell, 1936–2015), deutete Nationen als vorgestellte Gemeinschaften (*Imagined Communities*) und las Rizal als Kind einer neuen, gemeinsamen Weltzeit
 
 **[[DenkerVita/Ami Ayalon|Ami Ayalon]]** — früher Marinechef und Direktor des Schin Bet (geb. 1945); Israel habe seinen Krieg 2002 gewonnen und weigere sich, den Sieg zu sehen
@@ -483,6 +485,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Faisal bin Farhan|Faisal bin Farhan]]** — Saudi-Arabiens Außenminister, in Frankfurt geboren; misst Energiesicherheit daran, ob die Energie bei den Bedürftigsten ankommt
 
 ## G
+
+**[[DenkerVita/David Graeber|David Graeber]]** — Anthropologe (1961–2020), fragte, warum hilfreiche Arbeit schlecht bezahlt wird, woher Schulden ihre Macht haben und ob Herrschaft unvermeidlich war
 
 **[[DenkerVita/Malik Yannick|Malik Yannick]]** — Content-Creator aus Ostdeutschland, erzählt auf Instagram vom Aufwachsen in Armut und vom Studieren unter Menschen mit mehr Geld
 
@@ -1258,6 +1262,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/William Ruto|William Ruto]]** — Präsident Kenias seit 2022, promovierter Pflanzenökologe; wirbt für mehr Handel statt Hilfe und billigeres Kapital für Afrika, in seiner Amtszeit starben Dutzende Protestierende
 
 ## S
+
+**[[DenkerVita/Alain Supiot|Alain Supiot]]** — Jurist (Arbeitsrecht, Rechtstheorie), emeritierter Professor am Collège de France; fragt, was Arbeit wert ist und was verloren geht, wenn Zahlen statt Gesetzen regieren
 
 **[[DenkerVita/Helena Steinhaus|Helena Steinhaus]]** — Aktivistin (* 1987 in Bochum), Mitgründerin des Vereins Sanktionsfrei (*Es braucht nicht viel*, mit Claudia Cornelsen); veröffentlicht Bescheide vom Jobcenter fast im Wortlaut
 

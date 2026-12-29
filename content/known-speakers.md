@@ -2579,3 +2579,12 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## John Maynard Keynes
 **Status:** ✓ Vollanalyse → [[DenkerVita/John Maynard Keynes]]
+
+## Philippe Askenazy
+**Status:** ✓ Vollanalyse → [[DenkerVita/Philippe Askenazy]]
+
+## David Graeber
+**Status:** ✓ Vollanalyse → [[DenkerVita/David Graeber]]
+
+## Alain Supiot
+**Status:** ✓ Vollanalyse → [[DenkerVita/Alain Supiot]]

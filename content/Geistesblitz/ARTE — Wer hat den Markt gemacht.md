@@ -297,6 +297,10 @@ Auch das Gemeinsame muss man machen. Der Ökonom Johannes Euler versteht darunte
 
 Hayeks Satz vom verstreuten Wissen trifft dort seinen berühmtesten Gegenspieler. Für Zinn und Fisch genügt der Preis oft. Bei Millionen ohne Arbeit traute Keynes ihm das nicht mehr zu.
 
+### → [[Geistesblitz/ARTE — Was ist Arbeit wert|ARTE — Was ist Arbeit wert?]]
+
+Die Folge davor aus derselben Reihe. Hier wird gefragt, was man verkaufen darf, dort, was die Stunde eines Menschen kostet und wer das festlegt. Lordon, Nubukpo, Orain und Supiot sprechen in beiden Filmen.
+
 ---
 
 ## Weiterdenken

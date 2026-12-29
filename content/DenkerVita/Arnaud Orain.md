@@ -88,3 +88,4 @@ Hinzu kommt die Frage, die jede Zyklentheorie einholt: Wie viel erklärt ein Mus
 
 - [[Arnaud Orain — Kapitalismus der Endlichkeit]] — ARTE „Offene Ideen" (05.08.2026): die Zwei-Zustände-These, fünf Jahrhunderte Pendel, Thiels merkantilistische Wiederkehr, die Militarisierung der Meere — mit dem Widerspruch von Milanović und Mulder
 - [[Geistesblitz/ARTE — Wer hat den Markt gemacht|ARTE — Wer hat den Markt gemacht?]] — ARTE-Reihe „Arbeit, Lohn, Profit“ (2019), eine von elf Stimmen: *„Mir scheint, der Staat kehrt ganz groß zurück“*, Handel als Krieg, sechs Jahre vor seinem Buch
+- [[Geistesblitz/ARTE — Was ist Arbeit wert|ARTE — Was ist Arbeit wert?]] — ARTE-Folge „Verdienst und Vergütung“ aus derselben Reihe (2019): Orain über die Armut auf der Bühne von 1720, den Effizienzlohn und die Reservearmee

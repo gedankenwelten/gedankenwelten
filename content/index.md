@@ -76,6 +76,10 @@ Die Gedankenwelten (luc)
 >
 > Am Tag des Parteitags schreibt ein Buchbinder in sein Tagebuch, dass es Kuchen gab. Katja Hoyer folgt ihm und seinen Nachbarn durch zwanzig Jahre und fragt, ab wann es sich nicht mehr umkehren ließ.
 
+> **29.12.** — [[Geistesblitz/ARTE — Was ist Arbeit wert|Was ist Arbeit wert?]]
+>
+> Acht Kissen statt vier, die Matratze schwerer, der Lohn gleich. Eine ARTE-Doku fragt, wer festlegt, was Arbeit wert ist, und warum oft schlechter verdient, wer anderen nützt.
+
 > **29.12.** — [[Geistesblitz/ARTE — Wer hat den Markt gemacht|Wer hat den Markt gemacht?]]
 >
 > Einen Python verkauft man nicht, sagt ein Ökonom aus Togo über sein Dorf. Aus Togo wurden Hunderttausende verkauft. Eine ARTE-Doku fragt, wer den Markt gemacht hat und wo er enden soll.
@@ -88,11 +92,7 @@ Die Gedankenwelten (luc)
 >
 > Ein Förderschüler rechnet falsch und sieht dabei sechs Männer am Tisch. André Zimpel fragt, was Schule übersieht, wenn sie nur auf die Antwort schaut.
 
-> **27.12.** — [[Geistesblitz/Cornelia Mooslechner-Bruell — Gelassenheit mit der Stoa|Cornelia Mooslechner-Brüll — Gelassenheit üben mit der Stoa]]
->
-> Zwischen dem, was uns zustößt, und dem, was wir daraus machen, liegt ein schmaler Streifen. Die Stoiker haben ihn vermessen, und Cornelia Mooslechner-Brüll zeigt, wie man ihn betritt.
-
-> → *27 weitere in* [[Geistesblitz]]
+> → *28 weitere in* [[Geistesblitz]]
 
 ### Panorama
 

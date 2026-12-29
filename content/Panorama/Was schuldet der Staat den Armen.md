@@ -2,7 +2,7 @@
 title: "Was schuldet der Staat den Armen?"
 date: 2026-12-25
 erstellt: 2026-12-25
-aktualisiert: 2026-12-27
+aktualisiert: 2026-12-29
 description: "Wann ist jemand arm, wie viel braucht ein Mensch, hilft Arbeit heraus, wohin fließt das Geld, und warum holen so viele es nicht ab? Fünf offene Fragen an den Sozialstaat."
 raetsel: "Blumen: gestrichen. Ein Glas Wein: gestrichen. Hunger: berücksichtigt."
 wiedervorlage: 2028-01-10
@@ -121,6 +121,8 @@ Darum sind Aufstocker selten, was man sich unter ihnen vorstellt. Von rund 800.0
 
 Der Mindestlohn hilft vielen, den Armen aber nur begrenzt. Nach 2015 sank die Zahl der Aufstocker ([Schmitz 2019](https://doi.org/10.1111/geer.12196)), auch die der Minijobs. Doch wer ihn bekommt, lebt nicht unbedingt in einem armen Haushalt, die Betroffenen verteilen sich über alle Einkommen ([Backhaus & Müller 2022](https://doi.org/10.1177/09589287221144233), Befragungsdaten und Simulation).
 
+Manche fürchten, dass ein Mindestlohn die Gewerkschaften überflüssig macht, die für mehr sorgen könnten. In 19 reichen Ländern fand sich dafür über fast sechs Jahrzehnte kein Hinweis ([Kozák, Picot & Starke 2024](https://doi.org/10.1111/bjir.12809), Ländervergleich, Zusammenfassung gelesen). In den USA ging die Mitgliedschaft bei gering Qualifizierten in den am stärksten betroffenen Branchen zurück ([Clemens & Strain 2023](https://doi.org/10.1080/13504851.2023.2188162), Zusammenfassung gelesen).
+
 Und wenn man Geld ohne jede Bedingung gibt? In den USA bekamen 1.000 Menschen mit niedrigem Einkommen drei Jahre lang 1.000 Dollar im Monat. Sie arbeiteten ein bis zwei Stunden weniger in der Woche, der Anteil der Erwerbstätigen sank um 4,2 Punkte, bessere Stellen fanden sie nicht, und die gewonnene Zeit war vor allem Freizeit ([Vivalt u. a. 2024](https://doi.org/10.3386/w32719), Experiment, Arbeitspapier). Das spricht gegen die Hoffnung, Geld allein öffne den Weg nach oben. Dass Pflichten es besser können, ist damit nicht gezeigt; was Sanktionen und das finnische Grundeinkommen bewirkten, steht im [[Das Glueck des Schmieds#Macht Sicherheit träge?|Glück des Schmieds]].
 
 Die Kommission zur Sozialstaatsreform hat im Januar 2026 beides zugleich vorgeschlagen: vom kleinen Zuverdienst weniger übrig lassen, vom größeren mehr, und die volle Anrechnung oberhalb von 1.200 Euro, mit Kindern 1.500, abschaffen ([Abschlussbericht](https://www.sozialpolitik-aktuell.de/files/sozialpolitik-aktuell/_Politikfelder/Sozialstaat/Dokumente/2026-01_abschlussbericht-sozialstaatskommission.pdf), S. 20 f.). Arbeitsministerin Bas will die Gesetze dafür möglichst bis Ende 2027 schaffen ([MDR 2026](https://www.mdr.de/nachrichten/deutschland/politik/sozialstaat-reform-kindergeld-wohngeld-kinderzuschlag-jobcenter-100.html)).
@@ -137,8 +139,9 @@ Die Kommission zur Sozialstaatsreform hat im Januar 2026 beides zugleich vorgesc
 - **[[Heinz Bude — Gesellschaft der Angst#Das neue Dienstleistungsproletariat|Heinz Bude]]**, Soziologe: Wer 40 bis 50 Stunden Pakete trägt oder putzt und kaum davon lebt, mag die nicht, die Hartz IV beziehen, *„und die mögen sich beide überhaupt nicht“*.
 - **[[Sigl-Gloeckner und Kaczmarczyk — Geld ist genug da#Streit im eigenen Lager — Jobgarantie und der Staat als Monopolist|Philippa Sigl-Glöckner]]**, Ökonomin: Für die Staatskasse gebe es nichts Besseres, als dass jeder einen Job hat, von dem er leben kann. Eine Jobgarantie will sie trotzdem nicht, weil man dem Staat als einzigem Arbeitgeber ausgeliefert wäre.
 
-<details><summary>Weitere Stimmen (4)</summary>
+<details><summary>Weitere Stimmen (5)</summary>
 
+- **[[Geistesblitz/ARTE — Was ist Arbeit wert#Hilft der Mindestlohn den Falschen?|Philippe Askenazy]]**, Arbeitsökonom: Konservative Regierungen könnten mit dem Mindestlohn sagen, ihr braucht keine Gewerkschaft, darum sei er *„das beste Mittel gegen eine Vereinigung der Arbeitnehmer“*. Abschaffen will er ihn nicht.
 - **[[Nina Banks — Sadie Alexander#Was geschieht, wenn ein Ort allen Arbeit gibt?|Sadie Alexander]]** (bei Nina Banks): Die Ökonomin verlangte schon 1945 Arbeit für alle. In Gramatneusiedl bei Wien hat man es probiert, niemand lehnte ab. Der Chef des Arbeitsmarktservice hält das für ein ganzes Land für zu teuer.
 - **[[hr — Wir wollen mehr, Arbeit ohne Barrieren#Mindestlohn in der Werkstatt?|Dirk und Petra]]** (hr): Sie arbeiten in einer Werkstatt für Menschen mit Behinderung und fahren nach Berlin, weil das Geld nicht reicht. Ein Mindestlohn würde je nach Stunden 250 Millionen bis 1,6 Milliarden Euro mehr im Jahr kosten.
 - **[[phoenixRunde — Arm und Reich in Deutschland#Das Bürgergeld als demokratischer Puffer|Helena Steinhaus]]** zur Kehrseite: Wer weiß, dass er aufgefangen wird, kann zu einem schlechten Job Nein sagen; darum sei jeder Angriff auf das Bürgergeld auch einer auf die Löhne.
@@ -239,6 +242,7 @@ Dahinter liegt ein alter Streit: gezielt nur für die Armen, oder für alle? Wal
 | 26.12.2026 | [[Frank Rexroth — Die Grosse Pest 1348#Erfand erst die Pest den faulen Armen?\|Frank Rexroth — Die Große Pest 1348]] | *Wann ist jemand arm?*: der starke Bettler, die Ordinance of Labourers von 1349 und was davor war |
 | 26.12.2026 | [[MONITOR — Minijobs als Armutsfalle#Wem nützt der Minijob?\|MONITOR — Minijobs als Armutsfalle]] | *Führt Arbeit aus der Armut?*: wer beim Ende des Minijobs verlöre (IWH 2026), der Nebenjob als Mehrarbeit (Tazhitdinova 2022), Verdrängung und Übergänge |
 | 27.12.2026 | [[Ulrich Schneider — Arm, aber keine Loser#War der Stolz wirklich größer?\|Ulrich Schneider — Arm, aber keine Loser]] | *Wann ist jemand arm?*: das Argument mit 1948, und wo sich Arbeiter seit 1980 selbst einordnen (Nolan & Weisstanner 2022) |
+| 29.12.2026 | [[Geistesblitz/ARTE — Was ist Arbeit wert#Verdrängt der Mindestlohn die Gewerkschaft?\|ARTE — Was ist Arbeit wert?]] | *Führt Arbeit aus der Armut?*: der Streit im DGB bis 2006, Mitgliederzahlen nach dem Mindestlohn (Kozák u. a. 2024, Ress & Spohr 2021, Clemens & Strain 2023) |
 
 ---
 

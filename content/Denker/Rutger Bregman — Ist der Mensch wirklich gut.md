@@ -420,6 +420,10 @@ Zwei Wochen lang werden zwei Radreisende so beharrlich beschenkt, dass sie am Ta
 - [[Panorama/Was ist Grosszuegigkeit|Was ist Großzügigkeit?]]
 - [[Panorama/Wirkt Protest|Wirkt Protest?]]
 
+### → [[Geistesblitz/ARTE — Was ist Arbeit wert#Wer nützt, verdient weniger|ARTE — Was ist Arbeit wert?]]
+
+Bregman beruft sich auf David Graeber und dessen *Bullshit Jobs*. In dieser ARTE-Doku spricht Graeber selbst, ein Jahr vor seinem Tod, über Busfahrer, Lehrer und darüber, dass ein gutes Gewissen als Teil des Lohns gilt.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

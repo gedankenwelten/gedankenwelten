@@ -279,6 +279,10 @@ Auch die Bauern der römischen Genossenschaft Coraggio gehören sich selbst, und
 
 Im Aveyron übernehmen zwei junge Leute einen Hof mit Milchschafen. Zwei Banken sagten nein, die dritte ja, und im letzten Augenblick fehlte das Geld für die Felder. Auch hier geht ein Betrieb an die, die in ihm arbeiten.
 
+### → [[Geistesblitz/ARTE — Was ist Arbeit wert#Und wenn der Lohn verschwindet?|ARTE — Was ist Arbeit wert?]]
+
+Der Jurist Alain Supiot hofft auf eine Arbeit, bei der Menschen wieder über Sinn und Inhalt mitreden. Bei Marilyn und Valentine kann man sehen, was das bringt und was es kostet.
+
 ---
 
 ## Weiterdenken
