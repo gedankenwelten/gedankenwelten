@@ -80,6 +80,10 @@ Die Gedankenwelten (luc)
 >
 > Acht Kissen statt vier, die Matratze schwerer, der Lohn gleich. Eine ARTE-Doku fragt, wer festlegt, was Arbeit wert ist, und warum oft schlechter verdient, wer anderen nützt.
 
+> **29.12.** — [[Geistesblitz/Jacob Beautemps — Der Super-El-Nino 2026 und die Kunst der Zurueckhaltung|Der Super-El-Niño 2026 — und die Kunst der Zurückhaltung]]
+>
+> Im Juli 2026 war der Super-El-Niño eine Zahl: 81 Prozent. Jacob Beautemps erklärt, wie man sie liest. Inzwischen ist er da, und man sieht, wer rechtzeitig gehandelt hat.
+
 > **29.12.** — [[Geistesblitz/ARTE — Wer hat den Markt gemacht|Wer hat den Markt gemacht?]]
 >
 > Einen Python verkauft man nicht, sagt ein Ökonom aus Togo über sein Dorf. Aus Togo wurden Hunderttausende verkauft. Eine ARTE-Doku fragt, wer den Markt gemacht hat und wo er enden soll.
@@ -88,11 +92,7 @@ Die Gedankenwelten (luc)
 >
 > Eine Auszubildende mit Tourette, ein autistischer IT-Berater, ein Forscher, der Zahlen in Farben sieht: ARTE fragt, wann Anderssein zur Stärke wird. Und wenn es niemandem nützt?
 
-> **29.12.** — [[Geistesblitz/André Zimpel — Neurodiversität|André Zimpel — Neurodiversität]]
->
-> Ein Förderschüler rechnet falsch und sieht dabei sechs Männer am Tisch. André Zimpel fragt, was Schule übersieht, wenn sie nur auf die Antwort schaut.
-
-> → *28 weitere in* [[Geistesblitz]]
+> → *29 weitere in* [[Geistesblitz]]
 
 ### Panorama
 

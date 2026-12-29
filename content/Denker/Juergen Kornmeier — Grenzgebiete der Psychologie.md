@@ -396,7 +396,7 @@ Kornmeiers Satz ist Morins *principe dialogique* in sieben Wörtern: zwei Logike
 
 ### → [[Jacob Beautemps — Der Super-El-Nino 2026 und die Kunst der Zurueckhaltung|Der Super-El-Niño 2026 — und die Kunst der Zurückhaltung]]
 
-Dieselbe Tugend, aus entgegengesetzten Richtungen. Beautemps hat eine Prognose, die wahrscheinlich zutrifft, und dämpft sie — sein „großes Aber" schützt die Aussage davor, zur Gewissheit zu werden. Kornmeier hat Phänomene, die wahrscheinlich nicht überzeugen, und dämpft ebenfalls — er erklärt, warum sein EEG nur das Rauschen hinter der Mauer hört. Beide sagen den Satz, den man in populärer Wissenschaft fast nie hört: Jedes Ergebnis gehört ins Licht der Frage, was das Messgerät überhaupt erfassen kann. Bei Beautemps kostet die Zurückhaltung Reichweite, bei Kornmeier kostet sie den Befund selbst.
+Dieselbe Tugend, aus entgegengesetzten Richtungen. Beautemps hat eine Prognose, die wahrscheinlich zutrifft, und dämpft sie — sein „großes Aber" schützt die Aussage davor, zur Gewissheit zu werden. Kornmeier hat Phänomene, die wahrscheinlich nicht überzeugen, und dämpft ebenfalls — er erklärt, warum sein EEG nur das Rauschen hinter der Mauer hört. Beide sagen den Satz, den man in populärer Wissenschaft fast nie hört: Jedes Ergebnis gehört ins Licht der Frage, was das Messgerät überhaupt erfassen kann.
 
 ### → [[Torsten Wilholt — Wahrheit und Wissen]]
 

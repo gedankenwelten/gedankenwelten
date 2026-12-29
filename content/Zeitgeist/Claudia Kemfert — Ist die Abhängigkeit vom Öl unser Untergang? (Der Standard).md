@@ -391,7 +391,7 @@ Am Fall der Mini-Reaktoren zeigt MONITOR, was Kemfert über Atomkraft sagt: sehr
 
 ### → [[Jacob Beautemps — Der Super-El-Nino 2026 und die Kunst der Zurueckhaltung|Der Super-El-Niño 2026 — und die Kunst der Zurückhaltung]]
 
-Die ökonomische Fernwirkung als Brücke: Beautemps' Callahan-&-Mankin-Befund (El Niño = Billionen-Schock mit jahrelangem Nachhall, Brandbeschleuniger bestehender Krisen) trifft Kemferts Analyse fossiler Abhängigkeit als systemische ökonomische Verwundbarkeit — Klima nicht als Wetter, sondern als Kraft auf Märkte und Preise.
+Dort geht es um eine andere Verwundbarkeit, die über Preise kommt: Nach einem starken El Niño bleiben viele Länder noch Jahre später ärmer, als sie es sonst wären. Die Verbindung zu Kemferts Ölabhängigkeit ziehen wir.
 
 ### → [[GoodNews/Good News - Gute Nachrichten August 2026 Teil 2|Good News — Gute Nachrichten August 2026 Teil 2]]
 

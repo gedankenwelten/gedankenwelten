@@ -353,6 +353,10 @@ Bartov verlangt 2026, Deutschlands Staatsräson müsse der Schutz des Völkerrec
 
 Stappenbeck sagt, Früherkennung aus mehreren Quellen sei treffsicherer als jede für sich. In den Niederlanden zeigte sich an einer Tierkrankheit, was geschieht, wenn die Quellen einander nicht kennen: Die Befunde lagen vor, nur nicht bei denen, die danach suchten. Die Parallele ziehen wir.
 
+### → [[Geistesblitz/Jacob Beautemps — Der Super-El-Nino 2026 und die Kunst der Zurueckhaltung#Wer handelt, bevor es sicher ist?|Jacob Beautemps — Der Super-El-Niño 2026]]
+
+Bei Dürren und Fluten gibt es inzwischen, was hier fehlt: Der Nothilfefonds der Vereinten Nationen vereinbart vorher, bei welcher Prognose Geld fließt. Ob sich das auf Verbrechen übertragen ließe, ist unsere Frage; Menschen sind schwerer vorherzusagen als der Pazifik.
+
 ---
 
 ## Weiterdenken

@@ -2975,6 +2975,9 @@ tags:
 | **Notiz** | [[Jacob Beautemps — Der Super-El-Nino 2026 und die Kunst der Zurueckhaltung]] |
 | **DenkerVita** | [[DenkerVita/Jacob Beautemps]] |
 | **Schlüsselquelle** | [Callahan & Mankin — Persistent effect of El Niño on global economic growth (Science 2023)](https://doi.org/10.1126/science.adf2983) |
+| **Woher die 0,37 Grad kommen** | [Latif u. a. 2015, *Climatic Change*](https://doi.org/10.1007/s10584-015-1439-6) (Kieler Modellstudie) |
+| **Stand Dezember 2026** | [NOAA, 10.12.2026](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml) · [WMO, 03.12.2026](https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027) · [Copernicus, November 2026](https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels) · [World Weather Attribution, Indonesien](https://www.worldweatherattribution.org/climate-change-is-increasing-the-severity-of-el-nino-driven-fire-weather-across-rapidly-degrading-peatlands-and-forests-in-indonesia/) |
+| **Vorausschauende Hilfe** | [OCHA, Lagebericht November 2026](https://www.unocha.org/publications/report/world/global-update-november-2026-inter-agency-report-global-enso-analysis-cell-el-nino-status-humanitarian-outlook) · [Pople u. a. 2026](https://doi.org/10.1093/wber/lhag016) |
 | **Transkript** | `Gedankenwelten/Transkripte/Beautemps_ElNino2026_Transkript.txt` |
 
 ## Ami Ayalon — Wir haben den Krieg gewonnen (Jung & Naiv 839, 2026)

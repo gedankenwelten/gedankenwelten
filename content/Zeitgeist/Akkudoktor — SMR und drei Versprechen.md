@@ -269,7 +269,7 @@ Das erste Merkmal von Hype ist nach Neitzel und Iltisberger die Vision, die als 
 
 ### → [[Jacob Beautemps — Der Super-El-Nino 2026 und die Kunst der Zurueckhaltung|Jacob Beautemps — Der Super-El-Niño und die Kunst der Zurückhaltung]]
 
-Zwei promovierte Wissenschaftler, die auf YouTube erklären und an der entscheidenden Stelle sagen, dass sie es nicht wissen: Beautemps bei den Europa-Folgen des El Niño, der Akkudoktor beim Atommüll der SMR. Beide trennen, was heute feststeht, von der Wette auf die Zukunft. Der Unterschied liegt in der Verpackung: Beautemps zahlt für die Zurückhaltung mit Reichweite, der Akkudoktor holt sie sich über einen Titel zurück, der die Zurückhaltung des Videos nicht teilt.
+Zwei promovierte Wissenschaftler, die auf YouTube erklären und an der entscheidenden Stelle sagen, dass sie es nicht wissen: Beautemps bei den Europa-Folgen des El Niño, der Akkudoktor beim Atommüll der SMR. Beide trennen, was heute feststeht, von der Wette auf die Zukunft. Und bei beiden ist der Titel lauter als das Video.
 
 ### → [[Akkudoktor — Lanz und die Energiewende]]
 

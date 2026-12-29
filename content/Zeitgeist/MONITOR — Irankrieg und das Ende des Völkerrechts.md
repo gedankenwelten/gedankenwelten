@@ -239,7 +239,7 @@ Unter allem liegt das Öl. Ölexporte gehen eng mit autoritärer Herrschaft einh
 > Quelle: [ISW/CTP, 28.02.2026](https://understandingwar.org/research/middle-east/iran-update-evening-special-report-february-28-2026/) · [Al Jazeera, 09.03.2026](https://www.aljazeera.com/news/2026/3/9/iran-says-1255-killed-in-us-israeli-attacks-mostly-civilians) · [NPR, 09.03.2026](https://www.npr.org/2026/03/09/nx-s1-5742375/mojtaba-khamenei-iran-supreme-leader) · [CNBC, 11.03.2026](https://www.cnbc.com/2026/03/11/five-things-to-know-about-irans-new-supreme-leader-mojtaba-khamenei.html)
 
 > [!success] Bestätigt — Tausende Tote bei den Januarprotesten
-> Iran Human Rights hat 4.219 Getötete namentlich verifiziert, darunter 281 Minderjährige; selbst die Regierung nennt 3.117.
+> Iran Human Rights hat 4.219 Getötete erfasst und geprüft, 4.188 davon mit vollem Namen, und nennt das ein Minimum; mindestens 281 waren minderjährig. Selbst die Regierung nennt 3.117, auch das steht im Bericht.
 > Quelle: [Iran Human Rights, September 2026](https://www.iranhr.net/media/files/EN-The_January_2026_Protest_Killings_in_Iran-.pdf)
 
 ---
