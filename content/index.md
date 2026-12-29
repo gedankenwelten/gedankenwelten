@@ -70,6 +70,30 @@ Die Gedankenwelten (luc)
 
 > → *44 weitere in* [[Denker]]
 
+### Geistesblitz
+
+> **29.12.** — [[Geistesblitz/André Zimpel — Neurodiversität|André Zimpel — Neurodiversität]]
+>
+> Ein Förderschüler rechnet falsch und sieht dabei sechs Männer am Tisch. André Zimpel fragt, was Schule übersieht, wenn sie nur auf die Antwort schaut.
+
+> **27.12.** — [[Geistesblitz/Cornelia Mooslechner-Bruell — Gelassenheit mit der Stoa|Cornelia Mooslechner-Brüll — Gelassenheit üben mit der Stoa]]
+>
+> Zwischen dem, was uns zustößt, und dem, was wir daraus machen, liegt ein schmaler Streifen. Die Stoiker haben ihn vermessen, und Cornelia Mooslechner-Brüll zeigt, wie man ihn betritt.
+
+> **26.12.** — [[Geistesblitz/Harald Lesch und Michel Friedman — Angst vor dem Wissen|Harald Lesch und Michel Friedman — Angst vor dem Wissen]]
+>
+> Die Wissenschaft steht auf einem Granitblock, und gesehen wird nur der Rand, an dem gestritten wird. Zwei Männer suchen, warum das Angst macht, und werden sich nicht überall einig.
+
+> **26.12.** — [[Geistesblitz/Frank Rexroth — Die Grosse Pest 1348|Frank Rexroth — Die Große Pest 1348]]
+>
+> In Nürnberg wurden 1349 mehr als fünfhundert Menschen ermordet, und die Pest war gar nicht in der Stadt. Was eine Seuche anrichtet, bevor sie da ist, und wem sie danach nützt.
+
+> **26.12.** — [[Geistesblitz/Jakob Zinsstag — Eine einzige Gesundheit|Eine einzige Gesundheit: Hunde impfen, um Menschen zu retten]]
+>
+> Am Tschadsee waren die Kühe geimpft und die Kinder nicht. Ein Tierarzt rechnet vor, was es kostet, wenn Mediziner und Tierärzte getrennt arbeiten.
+
+> → *24 weitere in* [[Geistesblitz]]
+
 ### Panorama
 
 > **29.12.** — [[Panorama/Wie handelt eine Demokratie|Wie handelt eine Demokratie?]]
@@ -123,30 +147,6 @@ Die Gedankenwelten (luc)
 > **28.12.** — [[GoodNews/Mats Schoenauer — Zehn gute Nachrichten 2026|Mats Schönauer — Zehn gute Nachrichten 2026]]
 >
 > Zweihundert Euro in einem gefundenen Umschlag, neun Wisente am Seil, ein Wald, der bleiben darf: zehn gute Nachrichten aus 2026, und was jeweils noch offen ist.
-
-### Geistesblitz
-
-> **27.12.** — [[Geistesblitz/Cornelia Mooslechner-Bruell — Gelassenheit mit der Stoa|Cornelia Mooslechner-Brüll — Gelassenheit üben mit der Stoa]]
->
-> Zwischen dem, was uns zustößt, und dem, was wir daraus machen, liegt ein schmaler Streifen. Die Stoiker haben ihn vermessen, und Cornelia Mooslechner-Brüll zeigt, wie man ihn betritt.
-
-> **26.12.** — [[Geistesblitz/Harald Lesch und Michel Friedman — Angst vor dem Wissen|Harald Lesch und Michel Friedman — Angst vor dem Wissen]]
->
-> Die Wissenschaft steht auf einem Granitblock, und gesehen wird nur der Rand, an dem gestritten wird. Zwei Männer suchen, warum das Angst macht, und werden sich nicht überall einig.
-
-> **26.12.** — [[Geistesblitz/Frank Rexroth — Die Grosse Pest 1348|Frank Rexroth — Die Große Pest 1348]]
->
-> In Nürnberg wurden 1349 mehr als fünfhundert Menschen ermordet, und die Pest war gar nicht in der Stadt. Was eine Seuche anrichtet, bevor sie da ist, und wem sie danach nützt.
-
-> **26.12.** — [[Geistesblitz/Jakob Zinsstag — Eine einzige Gesundheit|Eine einzige Gesundheit: Hunde impfen, um Menschen zu retten]]
->
-> Am Tschadsee waren die Kühe geimpft und die Kinder nicht. Ein Tierarzt rechnet vor, was es kostet, wenn Mediziner und Tierärzte getrennt arbeiten.
-
-> **26.12.** — [[Geistesblitz/NANO Talk — Wenn die KI bei sich selbst lernt|Modellkollaps: Wenn die KI bei sich selbst in die Lehre geht]]
->
-> Man fragt nach einem Kirchturm und bekommt eine Liste bunter Hasen. Was mit Wissen geschieht, wenn Maschinen von Maschinen lernen, und warum es auf das Original ankommt.
-
-> → *23 weitere in* [[Geistesblitz]]
 
 ### Kultur
 

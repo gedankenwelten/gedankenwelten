@@ -151,7 +151,7 @@ auticon beschäftigt weltweit 440 autistische Mitarbeiter:innen. Coach Christian
 
 - André Zimpel: *Tanz der Neuronen* — Grundlagenwerk zur Neurodiversitätsforschung
 - André Zimpel: *Lasst unsere Kinder spielen* (Vandenhoeck & Ruprecht) — Spielen und kognitive Entwicklung
-- [Zentrum für Neurodiversitätsforschung Hamburg](https://www.neurodiversitaet.org/) — Zimpels Forschungseinrichtung auf dem UKE-Gelände
+- [Zentrum für Neurodiversitätsforschung Hamburg](https://www.lern-schwierigkeiten.de/) — Zimpels Forschungseinrichtung auf dem Gelände der Anscharhöhe in Eppendorf
 
 ---
 

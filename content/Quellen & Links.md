@@ -5452,7 +5452,7 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 |---|---|
 | **Vortrag** | [Neurodiversität – anders, aber völlig richtig im Kopf](https://www.youtube.com/watch?v=XkbjEvkuKvM) — André Frank Zimpel, Universität Hamburg |
 | **Notiz** | [[Geistesblitz/André Zimpel — Neurodiversität]] |
-| **Transkript** | `Gedankenwelten/Transkripte/Neurodiversitaet_Transkript.txt` |
+| **Transkript** | `Gedankenwelten/Transkripte/Zimpel_Neurodiversitaet_whisper_Transkript.txt` (neu, 29.12.2026; die alten YouTube-Untertitel `Neurodiversitaet_Transkript.txt` haben Hörfehler) |
 
 ---
 

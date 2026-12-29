@@ -1,8 +1,10 @@
 ---
 title: André Zimpel — DenkerVita
 description: "Ein Förderschüler rechnete 60 durch 4 als sechs Männer mit zehn Fingern. Seither fragt André Zimpel, wie viel Begabung eine Schule übersieht, die nur Sprach-Denken misst."
+raetsel: "Die Fünf ist blau. Vierzig Jahre lang dachte er, so sähen alle: in Farbe."
 date: 2026-04-29
-aktualisiert: 2026-04-29
+aktualisiert: 2026-12-29
+modernisiert: 2026-12-29
 tags:
   - denker-vita
   - neurodiversität
@@ -30,30 +32,31 @@ aliases:
 ## Biographischer Snapshot
 
 > [!info] Wer ist André Zimpel?
-> **André Frank Zimpel** (*1960, Magdeburg*) — Psychologe, Erziehungswissenschaftler und Professor für Pädagogik bei Beeinträchtigungen der geistigen Entwicklung an der Universität Hamburg. Wissenschaftlicher Leiter des Zentrums für Neurodiversitätsforschung (ZNDF) in Hamburg-Eppendorf. Selbst Synästhet.
+> **André Frank Zimpel** (*1960 in Magdeburg*) ist Psychologe, Sonderpädagoge und seit 1994 Professor an der Universität Hamburg, heute mit dem Schwerpunkt „Lernen und Entwicklung“. Er leitet das Zentrum für Neurodiversitätsforschung (ZNDF) in Hamburg-Eppendorf und ist selbst Synästhetiker.
 >
-> Aus einer Orgelbauerfamilie — *Zimpel* leitet sich von *Zimbal* (= ital. *Cembalo*) ab. Studierte Mathematik, Malerei, Sonderpädagogik, Psychologie und Neurologie. Während seiner Dissertation über geometrische Wahrnehmung begegnete er einem Förderschüler, der 60÷4 als „6 Männer mit 10 Fingern" berechnete — eine vom Schulsystem übersehene Hochbegabung, die sein gesamtes Forschungsprogramm prägte. Bis zum 40. Lebensjahr wusste er nicht, dass seine eigene Wahrnehmung — Zahlen in Farben, Melodien mit Geschmack — Synästhesie ist.
+> Als Doktorand vertrat er eine kranke Lehrerin an einer Förderschule. Ein Junge rechnete dort 60 durch 4, kam auf 14 und hatte dabei sechs Männer mit zehn Fingern vor Augen. Seither fragt Zimpel nach dem Weg und nicht zuerst nach dem Ergebnis.
 >
-> Wichtigste Werke: *Wahnsinnig intelligent* (2025, Goldmann), *Lasst unsere Kinder spielen!* (V&R), *Trisomie 21 — Was wir von Menschen mit Down-Syndrom lernen können* (V&R), *Der zählende Mensch* (V&R)
-> Kernkonzepte: Neurodiversität, Bild-Denken vs. Sprach-Denken, Aufmerksamkeitssysteme, Chunking, Selbsteinschätzung als Bildungsfaktor
+> Wichtigste Werke: *Wahnsinnig intelligent* (2025), *Trisomie 21* (2016), *Lasst unsere Kinder spielen!* (2011), *Der zählende Mensch* (2008)
 
 ---
 
 ## Biografie
 
-André Frank Zimpel wird 1960 in Magdeburg geboren, in eine Orgelbauerfamilie, deren Name sich von *Zimbal* herleitet — dem Klangkörper, der im italienischen zum *Cembalo* wurde. Er wächst in der DDR auf und studiert ein ungewöhnlich breites Fächerspektrum: Mathematik, Malerei und Graphik, Sonderpädagogik, Psychologie und Neurologie — verteilt auf die Universitäten in Magdeburg, Leipzig und Berlin. Diese Kombination aus Kunst, exakter Wissenschaft und Pädagogik wird sein späteres Denken in allen Dimensionen prägen.
+*Fast alles hier stammt von Zimpel selbst: aus dem [Lebenslauf auf der Seite seines Zentrums](https://www.lern-schwierigkeiten.de/), aus der Hamburger Vorlesung von 2023 und aus einer ARTE-Reportage von 2025. Unabhängig bestätigt haben wir es nicht.*
 
-**1985** promoviert er an der Otto-von-Guericke-Universität Magdeburg in Psychologie und erhält die Facultas Docendi für Rehabilitationspsychologie. In seiner Dissertationsarbeit über geometrische Wahrnehmung von Kindern mit Lernschwierigkeiten macht er eine Schlüsselerfahrung: Ein Förderschüler, aufgefordert 60 durch 4 zu teilen, stellt sich sechs Männer mit je zehn Fingern vor und kommt zum richtigen Ergebnis — über ein visuell-räumliches Denken, das kein Lehrer je erkannt hatte. Diese Begegnung lässt ihn nie wieder los und wird zum Ursprung seines gesamten Forschungsprogramms.
+André Frank Zimpel wird 1960 in Magdeburg geboren. Er studiert Mathematik, Malerei und Graphik, Sonderpädagogik, Psychologie und Neurologie in Magdeburg, Leipzig und Berlin ([Lebenslauf](https://www.lern-schwierigkeiten.de/)). Er stammt aus einer Familie von Orgelbauern. Den Namen erklärt er so: Zimbal und Zimpel seien Klanginstrumente, auf Italienisch heiße es Cembalo, und der Zimbelstern sitze in der Orgel bei den hohen Tönen ([▶ 0:00](https://www.youtube.com/watch?v=XkbjEvkuKvM&t=0)). Die Nähe zu „simpel“ gefalle ihm auch.
 
-**1991–1992** ist er Gastprofessor an der Johann Wolfgang Goethe-Universität Frankfurt am Main. **1993** habilitiert er an der Universität Bremen mit der Venia legendi für Sonderpädagogik und Diagnostik. Seit **1994** hat er die Professur für Erziehungswissenschaft (Pädagogik bei Behinderung und Benachteiligung) an der Universität Hamburg inne. **2004–2005** vertritt er zusätzlich die Professur für Geistigbehinderten- und Schwerstbehindertenpädagogik an der Christian-Albrechts-Universität zu Kiel.
+1985 wird er in Psychologie promoviert ([Lebenslauf](https://www.lern-schwierigkeiten.de/)). In der Doktorarbeit geht es um die geometrische Wahrnehmung von Kindern in Förderschulen ([▶ 5:31](https://www.youtube.com/watch?v=XkbjEvkuKvM&t=331)). In dieser Zeit springt er in einer Klasse ein und stellt die Aufgabe 60 durch 4. Ein Schüler antwortet 14, und statt ihn zu verbessern, fragt Zimpel, was er beim Rechnen sieht: sechs Männer, die ihre Hände auf den Tisch legen. Bis auf den letzten Schritt war alles richtig. Für Zimpel war das ein Zeichen mathematischer Hochbegabung ([▶ 9:41](https://www.youtube.com/watch?v=XkbjEvkuKvM&t=581), [▶ 11:15](https://www.youtube.com/watch?v=XkbjEvkuKvM&t=675)).
 
-Ab **2008** leitet er eine groß angelegte neuropsychologische Studie mit über 2.000 Personen mit Trisomie 21, finanziell unterstützt durch die Hermann Reemtsma Stiftung. Die Ergebnisse münden in das Buch *Trisomie 21* (2016) und verändern das wissenschaftliche Verständnis der Lernfähigkeit von Menschen mit Down-Syndrom grundlegend.
+1991 und 1992 ist er Gastprofessor in Frankfurt am Main. 1993 folgen die Lehrbefähigung für Rehabilitationspsychologie in Magdeburg und die Habilitation für Sonderpädagogik und Diagnostik in Bremen, 1994 die Professur in Hamburg. 2004 und 2005 vertritt er zusätzlich eine Professur für Geistigbehinderten- und Schwerstbehindertenpädagogik in Kiel ([Lebenslauf](https://www.lern-schwierigkeiten.de/)).
 
-Zimpel gründet und leitet das **Zentrum für Neurodiversitätsforschung (ZNDF)** in Hamburg-Eppendorf — ein freier Träger der Jugendhilfe auf dem Gelände des Universitätsklinikums, der sich aus eigener Forschungsarbeit finanziert und nicht zur Universität gehört. Dort führt er mit seinem Team — darunter seine Frau **Angela Kalmutzke** (Dipl.-Sozialpädagogin), Dr. Alfred Christoph Röhm und Dipl.-Psych. Raschwan Rasyani — kognitive Testverfahren mit neurodiversen Klient:innen durch (u.a. Tower of London, Aufmerksamkeitstests).
+Seit 2008 leitet er eine Studie zum Lernen von Menschen mit Trisomie 21, gefördert von der Hermann Reemtsma Stiftung ([Lebenslauf](https://www.lern-schwierigkeiten.de/)). Daraus wird 2016 das Buch *Trisomie 21*, dessen Untertitel von 2.000 Personen spricht. 2020 veröffentlicht er mit Torben Rieckmann eine Teiluntersuchung: Alle 194 Teilnehmenden mit Trisomie 21 konnten weniger als vier Dinge auf einmal erfassen ([Zimpel & Rieckmann 2020](https://doi.org/10.1080/1034912x.2020.1737317)).
 
-### Synästhesie — die persönliche Dimension
+Das Zentrum für Neurodiversitätsforschung sitzt in einem gemieteten Haus auf dem Gelände der Anscharhöhe in Eppendorf. Es ist zugleich freier Träger der Jugendhilfe und zahlt die Miete nach Zimpels Worten auch aus der eigenen Forschung. Anfragen gebe es mehr, als sie schaffen ([▶ 16:12](https://www.youtube.com/watch?v=XkbjEvkuKvM&t=972)). Zum Team gehören Alfred Christoph Röhm, Raschwan Rasyani und Angela Kalmutzke ([ZNDF](https://www.lern-schwierigkeiten.de/)).
 
-Zimpel ist selbst Synästhet: Buchstaben und Zahlen haben für ihn Farben, Melodien haben Geschmack. Was er sein Leben lang für selbstverständlich hielt — *„das haben doch alle"* — erkannte er erst mit ca. 40 Jahren als Synästhesie, als er zufällig einen Fachartikel darüber las. Als Kind fühlte er sich einsam, weil er seine Wahrnehmung mit niemandem teilen konnte. In der Mathematik löste er Gleichungen manchmal anders, weil sein Ergebnis „farblich besser passte". Jahrzehntelang verschwieg er diese Wahrnehmungsform. Diese persönliche Betroffenheit macht seine Forschung nicht nur wissenschaftlich, sondern phänomenologisch glaubwürdig — er spricht über Neurodiversität nicht nur als Wissenschaftler, sondern als jemand, der sie am eigenen Leib trägt.
+### Farben, die keiner sah
+
+Buchstaben und Zahlen haben für Zimpel feste Farben, Melodien einen Geschmack ([▶ 17:30](https://www.youtube.com/watch?v=4boIwAIW0Ms&t=1050)). Als Kind löste er manche Gleichung anders, „weil mein Ergebnis farblich besser passte“, und fühlte sich oft einsam und missverstanden ([▶ 18:16](https://www.youtube.com/watch?v=4boIwAIW0Ms&t=1096)). Er behielt es für sich. Erst mit vierzig las er zufällig einen Artikel über Synästhesie, und vieles rückte an seinen Platz ([▶ 19:03](https://www.youtube.com/watch?v=4boIwAIW0Ms&t=1143)). Bis dahin hatte er gedacht, „das haben alle Menschen so“ ([▶ 4:42](https://www.youtube.com/watch?v=XkbjEvkuKvM&t=282)).
 
 ---
 
@@ -61,12 +64,12 @@ Zimpel ist selbst Synästhet: Buchstaben und Zahlen haben für ihn Farben, Melod
 
 ### Monographien
 
-- [Wahnsinnig intelligent — Die verborgenen Potenziale neurodivergenter Menschen (2025)](https://www.genialokal.de/Suche/?q=zimpel+wahnsinnig+intelligent) — Goldmann. Sein zugänglichstes Buch: Warum neurodivergente Menschen für Gesellschaft und KI-Zeitalter unverzichtbar sind.
-- [Trisomie 21 — Was wir von Menschen mit Down-Syndrom lernen können (2016)](https://www.genialokal.de/Suche/?q=zimpel+trisomie+21) — V&R. Ergebnisse der großen neuropsychologischen Studie mit über 2.000 Personen. Auch auf Englisch erschienen.
+- [Wahnsinnig intelligent — Die verborgenen Potenziale neurodivergenter Menschen (2025)](https://www.genialokal.de/Suche/?q=zimpel+wahnsinnig+intelligent) — Goldmann. Sein jüngstes Buch, für ein breites Publikum.
+- [Trisomie 21 — Was wir von Menschen mit Down-Syndrom lernen können (2016)](https://www.genialokal.de/Suche/?q=zimpel+trisomie+21) — V&R. Weiterer Untertitel: *2000 Personen und ihre neuropsychologischen Befunde*. Auch auf Englisch erschienen.
 - [Lasst unsere Kinder spielen! Der Schlüssel zum Erfolg (2011, 4. Aufl. 2016)](https://www.genialokal.de/Suche/?q=zimpel+lasst+unsere+kinder+spielen) — V&R. Neuropsychologische Begründung des freien Spiels als Entwicklungsmotor.
 - [Spielen macht schlau! (2014, 2. Aufl. 2016)](https://www.genialokal.de/Suche/?q=zimpel+spielen+macht+schlau) — Gräfe & Unzer. Elternratgeber: Vertrauen in Kinderstärken statt Überförderung.
 - [Einander helfen — Der Weg zur inklusiven Lernkultur (2012, 2. Aufl. 2014)](https://www.genialokal.de/Suche/?q=zimpel+einander+helfen) — V&R. Kooperatives Lernen als Grundlage gelingender Inklusion.
-- [Zwischen Neurobiologie und Bildung (2010, 2. Aufl. 2013)](https://www.genialokal.de/Suche/?q=zimpel+zwischen+neurobiologie+und+bildung) — V&R. Individuelle Förderung über biologische Grenzen hinaus.
+- [Zwischen Neurobiologie und Bildung (2010, 2. Aufl. 2013)](https://www.genialokal.de/Suche/?q=zimpel+zwischen+neurobiologie+und+bildung) — V&R, als Herausgeber. Individuelle Förderung über biologische Grenzen hinaus.
 - [Der zählende Mensch — Was Emotionen mit Mathematik zu tun haben (2008, 2. Aufl. 2012)](https://www.genialokal.de/Suche/?q=zimpel+der+z%C3%A4hlende+mensch) — V&R. Emotionale und neuropsychologische Grundlagen des Zahlverständnisses.
 - [Mia, Max und Mathix — Auf dem Weg zum Zahlbegriff (2009)](https://www.genialokal.de/Suche/?q=zimpel+mia+max+mathix) — V&R. Kinderbuch/Lehrmaterial zur Zahlbegriffsentwicklung.
 
@@ -82,54 +85,59 @@ Zimpel ist selbst Synästhet: Buchstaben und Zahlen haben für ihn Farben, Melod
 
 ## Empfehlenswerte Videos & Vorträge
 
-- [Neurodiversität — Vorlesung für alle](https://www.youtube.com/watch?v=XkbjEvkuKvM) — Umfassender Vortrag (Uni Hamburg): Bild-Denken, Chunking, Aufmerksamkeitssysteme, Synästhesie. Grundlagenvortrag zu seinen Kernkonzepten.
-- [Neurodivers — Anders denken, besser arbeiten? (ARTE Re:, 2025)](https://www.youtube.com/watch?v=4boIwAIW0Ms) — Reportage mit Zimpel als einem von drei Protagonist:innen. Zeigt seine Arbeit am ZNDF, persönliche Synästhesie-Geschichte und kognitive Tests mit Klient:innen.
+- [Neurodiversität — Vorlesung für alle](https://www.youtube.com/watch?v=XkbjEvkuKvM) (Universität Hamburg, 2023): sein Grundlagenvortrag zu Bilddenken, Aufmerksamkeit und Normalverteilung → [[André Zimpel — Neurodiversität]]
+- [ADHS — Vorlesung für alle](https://www.youtube.com/watch?v=DKtDUWcyOeg) (Universität Hamburg), aus derselben Reihe
+- [Neurodivers — Anders denken, besser arbeiten?](https://www.youtube.com/watch?v=4boIwAIW0Ms) (ARTE Re:, 2025): Reportage mit Zimpel als einem von drei Menschen, die sie begleitet
+- [KI und Neurodiversität](https://www.youtube.com/watch?v=jPbi0ktPOmA) (re:publica 2024)
+- [Doppelkopf mit André Frank Zimpel](https://www.hr2.de/programm/doppelkopf/doppelkopf-mit-andre-frank-zimpel-psychologe-neurodiversitaetsforschung,epg-doppelkopf-3430.html) (hr2-kultur, 2026), Gespräch zum Hören
 
 ---
 
 ## Kernthesen
 
-1. **Neurodiversität ist die Norm, nicht die Ausnahme** — Menschliche Gehirne sind so verschieden wie Schneeflocken. 10.000 Gene steuern das Nervensystem (vs. 5 für Hautfarbe), 473 Billionen Synapsen pro Gehirn — es ist biologisch unmöglich, dass zwei Menschen gleich denken. Neurodiversität ist kein Sonderfall, sondern die Grundbedingung menschlicher Kognition.
+1. **Kein Gehirn gleicht dem anderen.** Bei so vielen beteiligten Genen, Nervenzellen und Erfahrungen gebe es nicht einmal unter Zwillingen zwei gleiche Gehirne. Verschiedenheit ist für ihn der Normalfall und keine Abweichung davon. *(Seine Genzahlen sind vereinfacht → [[André Zimpel — Neurodiversität#Faktencheck|Faktencheck der Note]])*
 
-2. **Bild-Denken ist kein Defizit** — Ein wesentlicher Anteil der Menschen denkt primär in Bildern statt in Sprache. Menschen mit LRS, Autismus, ADHS oder Trisomie 21 zeigen höhere Anteile an Bild-Denken. Das Bildungssystem ist auf Sprach-Denken gebaut und bewertet Bild-Denker systematisch als defizitär — eine kulturelle Verzerrung, kein neurologisches Faktum.
+2. **Manche denken eher in Bildern, manche eher in Sprache, die meisten gemischt.** Bilddenken häufe sich bei Lese-Rechtschreib-Schwäche, ADHS, Autismus und Trisomie 21, und auch bei Hochbegabten. Viele autistische Menschen seien dagegen stark sprachdenkend. Die Schule sei auf Sprache gebaut und übersehe darum Begabung.
 
-3. **Selbsteinschätzung ist der stärkste Bildungsfaktor** — Nicht Intelligenz, Herkunft oder Schulform entscheiden über Lernerfolg, sondern die Fähigkeit, den eigenen Denkstil zu kennen und einzusetzen. Wer weiß, wie er denkt, kann seine Stärken nutzen.
+3. **Selbsteinschätzung statt Noten.** Wer seine eigene Art zu lernen kennt, lerne besser, und herausfinden lasse sie sich nur im Dialog. Zimpel beruft sich dafür auf die Hattie-Studie. Die misst allerdings, wie gut Lernende ihre Leistung voraussagen, und belegt seine These nicht ([[André Zimpel — Neurodiversität#3. Selbsteinschätzung statt Noten|mehr dazu]]).
 
-4. **Chunking bestimmt Aufmerksamkeitsumfang** — Die Fähigkeit, Informationseinheiten zu bündeln (Chunking), erklärt Leistungsunterschiede besser als IQ. Menschen mit Trisomie 21 chunken typischerweise in Dreiergruppen statt Vierergruppen — das ist kein Mangel an Intelligenz, sondern ein anderer Aufmerksamkeitsumfang.
+4. **Der Aufmerksamkeitsumfang entscheidet mit.** Etwa vier Dinge erfasse man gleichzeitig, mit Trisomie 21 nur zwei, sagt er in der Vorlesung; seine Studie von 2020 spricht von weniger als vier. Durch Bündeln, das *Chunking*, komme auch ein kleiner Umfang zu großem Wissen, wenn der Unterricht dazu passt. Dass viele autistische Menschen mehr als vier erfassen, hat er gemessen, andere fanden das nicht.
 
-5. **Spielen ist die höchste Form des Lernens** — Freies Spiel ist neuropsychologisch die effektivste Lernform, weil es alle Aufmerksamkeitssysteme gleichzeitig aktiviert. Formale Förderung kann Spiel ergänzen, aber nicht ersetzen.
+5. **Kinder brauchen freies Spiel.** Davon handeln *Lasst unsere Kinder spielen!* und *Spielen macht schlau!*, dessen Untertitel es zusammenfasst: „Warum Fördern gut ist, Vertrauen in die Stärken Ihres Kindes aber besser“.
 
-6. **Neurodivergente Menschen sind für die KI-Ära unverzichtbar** — Mustererkennungsfähigkeiten, divergentes Denken und die Fähigkeit, Systeme auf andere Weise zu sehen, machen neurodivergente Menschen zu natürlichen Partnern für KI-gestützte Arbeit.
+6. **Neurodivergente Menschen werden gebraucht, auch für die Arbeit mit KI.** Diese Einsicht aus seinen Studien nennt [hr2-kultur](https://www.hr2.de/programm/doppelkopf/doppelkopf-mit-andre-frank-zimpel-psychologe-neurodiversitaetsforschung,epg-doppelkopf-3430.html) in der Ankündigung eines Gesprächs mit ihm. In der Hamburger Vorlesung mahnt er zugleich, der wirtschaftliche Nutzen solle „nicht das erste Argument“ sein ([▶ 72:32](https://www.youtube.com/watch?v=XkbjEvkuKvM&t=4352)).
 
 ---
 
 ## Politische Einordnung
 
-Zimpel ist kein parteipolitischer Akteur, aber ein dezidiert bildungspolitischer. Seine Positionen:
+Parteipolitisch äußert sich Zimpel in den Quellen, die wir kennen, nicht. Bildungspolitisch schon:
 
-- **Inklusion als Strukturfrage:** Inklusion scheitert nicht an Kindern, sondern an Systemen, die Differenz als Defizit codieren. Lehrkräfte sind überfordert, weil Neurodiversität in der Lehrerbildung kaum vorkommt.
-- **Gegen Normierungsdruck:** Das Schulsystem produziert systematisch Potenzialverlust, indem es alle Gehirne nach einem Modell (Sprach-Denken, Stillsitzen, sequentielles Lernen) bewertet.
-- **Neurodiversitätsbewegung:** Zimpel sieht die Neurodiversitätsbewegung als potentiell so wirkmächtig wie „Black is beautiful" oder „Gay is good" in den 1960er/70er-Jahren — eine Bürgerrechtsbewegung für neurologische Vielfalt.
-- **Forschung im Interesse der Betroffenen:** Wissenschaft über Neurodiversität muss *mit* den Betroffenen geschehen, nicht *über* sie. Das ZNDF praktiziert dies als freier Träger außerhalb universitärer Hierarchien.
+- **Schule und Autismus:** Die Seite des Zentrums zitiert eine Umfrage des Verbands autismus Deutschland mit 621 Fragebögen. Annähernd jedes fünfte Kind mit einer Autismus-Diagnose war danach schon einmal vom Unterricht ausgeschlossen ([ZNDF](https://www.lern-schwierigkeiten.de/)).
+- **Neurodiversität als Bewegung:** Dort steht auch die „berechtigte Hoffnung“, die Bewegung könne eine Kraft entwickeln wie „Black is beautiful“ oder „Gay is good“ in den sechziger und siebziger Jahren ([ZNDF](https://www.lern-schwierigkeiten.de/)).
+- **Inklusion ohne Zwang:** Sie bedeute nicht, dass alle immer überall dabei sein müssen; Rückzug gehöre dazu, Brücken müsse es trotzdem geben ([▶ 79:08](https://www.youtube.com/watch?v=XkbjEvkuKvM&t=4748)).
 
 ---
 
 ## Verbindungen zu anderen Denkern
 
-- **Gerald Hüther** — Beide betonen neuroplastizitätsbasierte Pädagogik und die Bedeutung von Beziehung für Lernen. Hüther liefert die neurobiologische Grundlagentheorie, Zimpel die pädagogische Anwendung bei Neurodiversität. → siehe [[Gerald Huether — Lebendigkeit und das Ende der Hierarchien]]
-- **Aladin El-Mafaalani** — El-Mafaalani zeigt Kinder als strukturell diskriminierte Gruppe; Zimpel zeigt, dass sich dieses Muster innerhalb der Kindergruppe fortsetzt: neurodiverse Kinder werden als *falsch denkend* behandelt. → siehe [[Aladin El-Mafaalani — Kinder als diskriminierte Minderheit (taz lab 2025)]]
-- **Claus-Christian Carbon** — Carbon: Wahrnehmung ist immer konstruiert. Zimpel: Verschiedene Gehirne konstruieren sie auf fundamental verschiedene Weisen. Zusammen: Die Annahme einer geteilten objektiven Wahrnehmungswelt ist eine Fiktion. → siehe [[Claus-Christian Carbon — Wahrnehmung und Wirklichkeit]]
-- **Manfred Spitzer** — Beide diagnostizieren Potenzialverlust durch das Bildungssystem. Spitzer warnt vor Technologie, Zimpel zeigt, dass der Verlust systemimmanent ist — lange vor der KI. → siehe [[Manfred Spitzer — KI, Gehirn und Lernen]]
-- **Albert Moukheiber** — Moukheiber beschreibt universelle kognitive Verzerrungen; Zimpel ergänzt die individuelle Variation: Wie sich Bias in verschiedenen Gehirnen unterschiedlich manifestiert. → siehe [[Albert Moukheiber — Mein Hirn und ich]]
-- **Barbara Schmitz / Giovanni Maio** — Schmitz' Capability-Approach und das „Behinderungsparadox" liefern das philosophisch-ethische Fundament für Zimpels pädagogische Praxis. Beide kritisieren das Autonomie- und Normierungsideal. → siehe [[Barbara Schmitz und Giovanni Maio — Verletzlichkeit als Stärke]]
-- **Judy Singer** — Soziologin (Australien), prägte den Begriff *Neurodiversität* in ihrer Bachelorarbeit (Ende 1990er). Singer als Begriffsgeberin, Zimpel als neuropsychologischer Unterbau.
-- **Henry & Kamila Markram** — *Intense World Theory*: Autismus nicht als Empathiemangel, sondern als Reizüberflutung. Zimpel teilt diesen Paradigmenwechsel und stützt ihn mit seinen Aufmerksamkeitsstudien.
+- [[DenkerVita/Barbara Tversky|Barbara Tversky]] — Sie hält räumliches Denken für das Fundament des abstrakten. Der Junge mit den sechs Männern am Tisch wäre ein Beispiel dafür; die Brücke schlagen wir.
 - [[DenkerVita/Swantje Matthies|Swantje Matthies]] — Auch die Freiburger Psychiaterin hält „Aufmerksamkeitsdefizit“ für das ungenaue Wort und spricht von einem Fokussierungsproblem; die Diagnose bindet sie aber an die vollen Kriterien und an den Leidensdruck.
+- [[DenkerVita/Raul Krauthausen|Raúl Krauthausen]] — Zimpel nimmt der Inklusion den Zwang, immer dabei sein zu müssen, Krauthausen die Schonung: Er fordert ein Recht auf Niederlagen.
+- [[DenkerVita/Gerald Hüther|Gerald Hüther]] — Wer bewertet, macht den anderen zum Objekt, sagt Hüther. Zimpel fragt im selben Geist den Jungen nach dem Weg, bevor er das Ergebnis beurteilt; so lesen wir die beiden nebeneinander.
+- [[DenkerVita/Manfred Spitzer|Manfred Spitzer]] — Beide sehen, wie Begabung verloren geht: Spitzer bei Kindern, denen nie vorgelesen wurde, Zimpel bei Gehirnen, für die Schule nicht gebaut ist.
+- **Claus-Christian Carbon** — Für Carbon konstruiert jeder seine Außenwelt selbst. Zimpels blaue Fünf ist ein kleiner Fall davon. → [[Claus-Christian Carbon — Wahrnehmung und Wirklichkeit]]
+- **Albert Moukheiber** — Er erzählt, was allen Gehirnen gemeinsam ist, Zimpel, worin sie sich unterscheiden. → [[Albert Moukheiber — Mein Hirn und ich]]
+- **Judy Singer** — Die Australierin machte das Wort *Neurodiversität* Ende der 1990er Jahre zum Thema ihrer Bachelorarbeit; so erzählt es die [Seite des ZNDF](https://www.lern-schwierigkeiten.de/).
+- **Kamila und Henry Markram** — Ihre *Intense World Theory* deutet Autismus als Überfülle der Wahrnehmung ([Markram & Markram 2010](https://doi.org/10.3389/fnhum.2010.00224), Theoriearbeit). Zimpels Erklärung des Rückzugs liegt nah daran; in der Vorlesung nennt er sie nicht.
 
 ---
 
 ## Gedankenwelten-Notes
 
-- [[André Zimpel — Neurodiversität]] — Vorlesung (2024): Bild-Denken, Chunking, Aufmerksamkeit, Synästhesie, Mandelbrot, Tower of Hanoi
-- [[ARTE — Neurodivers Anders denken besser arbeiten]] — ARTE-Reportage (2025): Zimpel als einer von drei Protagonist:innen, persönliche Synästhesie-Geschichte, ZNDF-Arbeit
-- [[Geistesblitz/Ken Ono — Wenn das Wissen billig wird|Ken Ono — Wenn das Wissen billig wird]] — Onos „unentdeckte Ramanujans" und seine Bildungskritik decken sich mit Zimpels Befund: Begabung ist verteilt und anders geformt, das Schulsystem misst sie am falschen Maß. Was Zimpel neurodivers begründet, erzählt Ono am durchgefallenen Genie.
+- [[André Zimpel — Neurodiversität]] — die Hamburger Vorlesung von 2023: sechs Männer am Tisch, „Dienstag, Donnerstag“, die Clowns und die Normalverteilung, drei Aufmerksamkeitssysteme
+- [[ARTE — Neurodivers Anders denken besser arbeiten]] — ARTE-Reportage (2025): Zimpel in seinem Zentrum und seine eigene Synästhesie
+- [[Geistesblitz/Ken Ono — Wenn das Wissen billig wird|Ken Ono — Wenn das Wissen billig wird]] — Der Mathematiker sucht „unentdeckte Ramanujans“. Zimpels Schüler mit den sechs Männern könnte einer gewesen sein, so unsere Brücke.
+
+> [!note] Korrektur, 29. Dezember 2026
+> In der ersten Fassung stand, der Schüler sei zum richtigen Ergebnis gekommen; er sagte 14, richtig wäre 15. Das Zentrum liegt auf dem Gelände der Anscharhöhe, nicht des Universitätsklinikums. Die Lehrbefähigung in Magdeburg erhielt Zimpel 1993 und nicht mit der Promotion. Die Vorlesung war 2023, nicht 2024. Und der Satz, nicht Intelligenz oder Herkunft entschieden über den Lernerfolg, war unserer, nicht seiner.
