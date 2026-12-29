@@ -212,10 +212,6 @@ Gleiche Podcast-Serie (NEU DENKEN / Mission Wertvoll), gleiche Gesprächspartner
 
 Gleiche Podcast-Serie. Bücker zeigt, wie Kinder in eine Zeitkultur sozialisiert werden, die Schnelligkeit als Tugend bewertet — genau diese Sozialisation beschreibt Maas als strukturelle Ursache für Cognitive Offloading und Hilflosigkeit. Bücker (Zeitsozialisierung) + Maas (Bildungskonsequenzen) = zwei Seiten derselben Erziehungskultur.
 
-### → [[ARTE — Neurodivers Anders denken besser arbeiten]]
-
-Die Reportage zeigt Maas' Befund am Arbeitsmarkt: Leonie hört Vorlesungen in doppelter Geschwindigkeit, weil das reguläre Tempo ihren kognitiven Stil nicht bedient. Ein System, das nur auf sprachlicher Kognition aufbaut, produziert bei Bilddenkern nicht Versagen, sondern erlernte Hilflosigkeit
-
 ### → [[Walther Ziegler — Kafka in 60 Minuten]]
 
 Kafkas Einsicht zur Kindererziehung (*„er zerhämmert dabei das Kind"*) resoniert mit Maas' Kritik: statt Potenziale zu erkennen, wird geformt und zugerichtet — ob durch autoritäre Väter oder durch ein Bildungssystem, das Standardisierung über Entfaltung stellt

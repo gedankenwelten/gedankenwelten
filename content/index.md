@@ -76,6 +76,10 @@ Die Gedankenwelten (luc)
 >
 > Am Tag des Parteitags schreibt ein Buchbinder in sein Tagebuch, dass es Kuchen gab. Katja Hoyer folgt ihm und seinen Nachbarn durch zwanzig Jahre und fragt, ab wann es sich nicht mehr umkehren ließ.
 
+> **29.12.** — [[Geistesblitz/ARTE — Neurodivers Anders denken besser arbeiten|ARTE Re: — Neurodivers: Anders denken, besser arbeiten?]]
+>
+> Eine Auszubildende mit Tourette, ein autistischer IT-Berater, ein Forscher, der Zahlen in Farben sieht: ARTE fragt, wann Anderssein zur Stärke wird. Und wenn es niemandem nützt?
+
 > **29.12.** — [[Geistesblitz/André Zimpel — Neurodiversität|André Zimpel — Neurodiversität]]
 >
 > Ein Förderschüler rechnet falsch und sieht dabei sechs Männer am Tisch. André Zimpel fragt, was Schule übersieht, wenn sie nur auf die Antwort schaut.
@@ -88,11 +92,7 @@ Die Gedankenwelten (luc)
 >
 > Die Wissenschaft steht auf einem Granitblock, und gesehen wird nur der Rand, an dem gestritten wird. Zwei Männer suchen, warum das Angst macht, und werden sich nicht überall einig.
 
-> **26.12.** — [[Geistesblitz/Frank Rexroth — Die Grosse Pest 1348|Frank Rexroth — Die Große Pest 1348]]
->
-> In Nürnberg wurden 1349 mehr als fünfhundert Menschen ermordet, und die Pest war gar nicht in der Stadt. Was eine Seuche anrichtet, bevor sie da ist, und wem sie danach nützt.
-
-> → *25 weitere in* [[Geistesblitz]]
+> → *26 weitere in* [[Geistesblitz]]
 
 ### Panorama
 

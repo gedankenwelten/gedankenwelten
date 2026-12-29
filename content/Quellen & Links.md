@@ -4463,7 +4463,7 @@ tags:
 |---|---|
 | **Vortrag / Video** | [Neurodivers – Anders denken, besser arbeiten? \| ARTE Re:](https://www.youtube.com/watch?v=4boIwAIW0Ms) |
 | **Notiz** | [[ARTE — Neurodivers Anders denken besser arbeiten]] |
-| **Transkript** | `Gedankenwelten/Transkripte/ARTE_Neurodivers_Transkript.txt` |
+| **Transkript** | `Gedankenwelten/Transkripte/ARTE_Neurodivers_whisper_Transkript.txt` (29.12.2026, ersetzt die automatischen Untertitel) |
 
 ## Renée DiResta — AISSR Panel From Posts to Policy
 

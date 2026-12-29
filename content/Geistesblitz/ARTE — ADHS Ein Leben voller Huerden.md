@@ -192,7 +192,7 @@ Die Forschung zum Maskieren ist jünger als das Wort, das man inzwischen überal
 
 Dass die stillen Mädchen weniger gefährdet wären, folgt daraus nur zum Teil. In einer kalifornischen Langzeitstudie mit 140 Mädchen mit ADHS waren die Beeinträchtigungen zehn Jahre später bei beiden Typen ähnlich, beim unaufmerksamen wie beim impulsiven. Selbstverletzung und Suizidversuche aber ballten sich bei den impulsiven ([Hinshaw u. a. 2012](https://doi.org/10.1037/a0029451), Längsschnittstudie). Wer nicht auffällt, trägt also oft weniger Lebensgefahr, aber nicht weniger Last.
 
-*Für diese Frage gibt es noch kein Panorama.* Im Bestand berührt sie [[Geistesblitz/ARTE — Neurodivers Anders denken besser arbeiten#Leonie Land — Leben mit Tourette|Leonie Land]], die ihr Tourette monatelang verbarg; das Unterdrücken der Tics koste „enorme Kraft“. Das ist Maskieren in einer Nachbarstörung, keine Aussage über ADHS.
+*Für diese Frage gibt es noch kein Panorama.* Im Bestand berührt sie [[Geistesblitz/ARTE — Neurodivers Anders denken besser arbeiten#Sascha ist nichts aufgefallen|Leonie]], die ihr Tourette monatelang verbarg; die Tics zu unterdrücken, koste sie „viel Kraft“, sagt der Film. Das ist Maskieren in einer Nachbarstörung, keine Aussage über ADHS.
 
 ---
 
@@ -283,9 +283,9 @@ Dass die stillen Mädchen weniger gefährdet wären, folgt daraus nur zum Teil. 
 
 ## Verbindungen
 
-### → [[Geistesblitz/ARTE — Neurodivers Anders denken besser arbeiten#Leonie Land — Leben mit Tourette|ARTE Re: — Neurodivers: Anders denken, besser arbeiten?]]
+### → [[Geistesblitz/ARTE — Neurodivers Anders denken besser arbeiten#Sascha ist nichts aufgefallen|ARTE Re: — Neurodivers: Anders denken, besser arbeiten?]]
 
-Die Schwesterreportage von ARTE gebraucht dasselbe Wort mit anderem Sinn. Leonie, die mit Tourette lebt, sagt dort, Behinderung bedeute „eigentlich nur, dass es im Außen Barrieren gibt“; Lucile empfindet ihre ADHS selbst „als eine Behinderung“. Beide Filme treffen sich beim Großraumbüro: André Zimpel nennt dort den Lärm im Großraumbüro als eine der Hürden neurodivergenter Menschen, Prunier nennt es hier „die Hölle“. Leonie verheimlichte ihr Tourette monatelang, und das Unterdrücken der Tics kostet sie viel Kraft; darin sehen wir ein Gegenstück zu Maries Maskieren, so unsere Einordnung. Die Reportage fragt, wann Anderssein zur Stärke wird, dieser Film setzt mit Maries Satz gegen die „Superpower“ den Gegenakzent.
+Die Schwesterreportage von ARTE gebraucht dasselbe Wort mit anderem Sinn. Leonie, die mit Tourette lebt, sagt dort, Behinderung bedeute „eigentlich nur, dass es im Außen Barrieren gibt“; Lucile empfindet ihre ADHS selbst „als eine Behinderung“. Beide Filme treffen sich beim Großraumbüro: Tilmann, ein autistischer IT-Berater, konnte dort den Lärm nicht ausblenden, Prunier nennt es hier „die Hölle“. Leonie verheimlichte ihr Tourette monatelang, und das Unterdrücken der Tics kostet sie viel Kraft; darin sehen wir ein Gegenstück zu Maries Maskieren, so unsere Einordnung. Die Reportage fragt, wann Anderssein zur Stärke wird, dieser Film setzt mit Maries Satz gegen die „Superpower“ den Gegenakzent.
 
 ### → [[Geistesblitz/André Zimpel — Neurodiversität#3. Selbsteinschätzung statt Noten|André Zimpel — Neurodiversität]]
 
