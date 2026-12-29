@@ -349,6 +349,10 @@ Interessanter ist, wohin die beiden auseinandergehen. Beide trennen sauber zwisc
 
 Was Beckert als Geschichte des Kapitalismus erzählt, taucht dort als Geschichte der Ungleichheit zwischen Ländern auf, bis zu Haiti, das seine früheren Sklavenhalter entschädigen musste.
 
+### → [[Geistesblitz/ARTE — Wer hat den Markt gemacht#Vierzig Acres|ARTE — Wer hat den Markt gemacht?]]
+
+Was geschah, als aus Versklavten freie Vertragspartner ohne Land wurden? Der Ökonom Arthur MacEwan erzählt es an den vierzig Acres: Etwas dem Markt zu überlassen heiße, alles so zu lassen, wie es sich aus der Geschichte ergeben hat.
+
 ---
 
 ## Weiterdenken

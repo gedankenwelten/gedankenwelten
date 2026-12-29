@@ -309,6 +309,10 @@ Für die Juristin Sandra Navidi beginnt mit *Citizens United* alles, was sie an 
 
 Gary Becker von einer anderen Seite. Sein Schüler Anwar Shaikh erzählt, wie Becker im Hörsaal bewies, dass man den rechnenden Menschen für die Marktgesetze gar nicht braucht.
 
+### → [[Geistesblitz/ARTE — Wer hat den Markt gemacht#Der kleine Unternehmer seines Lebens|ARTE — Wer hat den Markt gemacht?]]
+
+Der Philosoph Frédéric Lordon vergleicht den Unternehmer seiner selbst mit dem neuen Menschen der Sowjetunion. Die Note sagt, wo der Vergleich hinkt und was an ihm trotzdem trifft.
+
 ---
 
 ## Weiterdenken

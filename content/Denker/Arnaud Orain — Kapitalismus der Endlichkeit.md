@@ -366,6 +366,10 @@ Joseph Stiglitz und der frühere Hongkonger Finanzaufseher Andrew Sheng erkläre
 
 Dieselben Zeichen, Kompanien, Grönland, Praxis, in einer deutschen Runde vom Januar 2026. Dort steht auch, was aus Praxis wurde: Im September 2026 kündigte die Firma eine Siedlung in Uruguay an.
 
+### → [[Geistesblitz/ARTE — Wer hat den Markt gemacht#Was seither geschah|ARTE — Wer hat den Markt gemacht?]]
+
+Orain in einem Film von 2019: Er sieht den Staat zurückkehren und die Flotten wachsen, vom Kapitalismus der Endlichkeit spricht er dort noch nicht. Die Note prüft, was von seiner Voraussage eingetreten ist.
+
 ---
 
 ## Weiterdenken

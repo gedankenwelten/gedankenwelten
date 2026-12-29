@@ -278,6 +278,10 @@ Der Film lässt den Homo oeconomicus exakt 0,83 Dosen Bohnen kaufen und setzt ei
 
 Für Grzega investieren Firmen, wenn die Kunden Geld haben, für Shaikh, wenn der Gewinn stimmt. An den Löhnen der siebziger Jahre gehen die beiden Erklärungen auseinander.
 
+### → [[Geistesblitz/ARTE — Wer hat den Markt gemacht#Der Staat kommt zurück, aber wie?|ARTE — Wer hat den Markt gemacht?]]
+
+„Handel ist Krieg“, sagt dort der Wirtschaftshistoriker Arnaud Orain und meint Staaten mit Flotten. Bei Shaikh führen ihn die Firmen, und zwar von Anfang an.
+
 ---
 
 ## Weiterdenken

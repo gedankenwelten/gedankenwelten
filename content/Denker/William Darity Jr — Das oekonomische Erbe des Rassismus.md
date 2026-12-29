@@ -252,6 +252,10 @@ Wie eng hing die Unabhängigkeit an der Sklaverei? Die Gassert-Note erzählt den
 
 Die Ökonomin Sadie Alexander hoffte 1945, die Feindschaft weißer Arbeiter vergehe, sobald genug Arbeit für alle da ist. Daritys Vergleichsgruppe lässt daran zweifeln: Wer seinen Abstand verteidigt, verliert ihn gerade dann. Den Zweifel melden wir an, nicht er. Darity fordert die Jobgarantie selbst und beruft sich dabei auf Alexander ([Darity & Hamilton 2018](https://doi.org/10.1007/978-3-319-66376-0_9)).
 
+### → [[Geistesblitz/ARTE — Wer hat den Markt gemacht#Vierzig Acres|ARTE — Wer hat den Markt gemacht?]]
+
+Der Ökonom Arthur MacEwan erzählt dort vom Land, das die Befreiten verlangten. Die Note prüft nach: Rund 40.000 Menschen waren schon angesiedelt, dann gab Präsident Johnson das meiste Land den Pflanzern zurück.
+
 ---
 
 ## Weiterdenken

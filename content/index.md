@@ -76,6 +76,10 @@ Die Gedankenwelten (luc)
 >
 > Am Tag des Parteitags schreibt ein Buchbinder in sein Tagebuch, dass es Kuchen gab. Katja Hoyer folgt ihm und seinen Nachbarn durch zwanzig Jahre und fragt, ab wann es sich nicht mehr umkehren ließ.
 
+> **29.12.** — [[Geistesblitz/ARTE — Wer hat den Markt gemacht|Wer hat den Markt gemacht?]]
+>
+> Einen Python verkauft man nicht, sagt ein Ökonom aus Togo über sein Dorf. Aus Togo wurden Hunderttausende verkauft. Eine ARTE-Doku fragt, wer den Markt gemacht hat und wo er enden soll.
+
 > **29.12.** — [[Geistesblitz/ARTE — Neurodivers Anders denken besser arbeiten|ARTE Re: — Neurodivers: Anders denken, besser arbeiten?]]
 >
 > Eine Auszubildende mit Tourette, ein autistischer IT-Berater, ein Forscher, der Zahlen in Farben sieht: ARTE fragt, wann Anderssein zur Stärke wird. Und wenn es niemandem nützt?
@@ -88,17 +92,21 @@ Die Gedankenwelten (luc)
 >
 > Zwischen dem, was uns zustößt, und dem, was wir daraus machen, liegt ein schmaler Streifen. Die Stoiker haben ihn vermessen, und Cornelia Mooslechner-Brüll zeigt, wie man ihn betritt.
 
-> **26.12.** — [[Geistesblitz/Harald Lesch und Michel Friedman — Angst vor dem Wissen|Harald Lesch und Michel Friedman — Angst vor dem Wissen]]
->
-> Die Wissenschaft steht auf einem Granitblock, und gesehen wird nur der Rand, an dem gestritten wird. Zwei Männer suchen, warum das Angst macht, und werden sich nicht überall einig.
-
-> → *26 weitere in* [[Geistesblitz]]
+> → *27 weitere in* [[Geistesblitz]]
 
 ### Panorama
+
+> **29.12.** — [[Panorama/Wie teilt man eine endliche Welt|Wie teilt man eine endliche Welt?]]
+>
+> Wer glaubt, es reiche nicht für alle, greift zu. Am Bodensee einigten sich Fischer jedes Jahr neu, beim Ozon die ganze Welt. Offene Fragen dazu, wie man teilt, was nicht mehr wächst.
 
 > **29.12.** — [[Panorama/Wie werden gewoehnliche Menschen zu Taetern|Wie werden gewöhnliche Menschen zu Tätern?]]
 >
 > Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
+
+> **29.12.** — [[Panorama/Wann darf der Staat Preise setzen|Wann darf der Staat Preise setzen?]]
+>
+> Zwei Ökonominnen bauten 2022 dieselbe Gaspreisbremse und erzählen sie verschieden, als Signal und als Schutz. Drei offene Fragen: Muss der Preis in der Knappheit sprechen, wer bekommt die Entlastung, und wer verdient am Deckel?
 
 > **29.12.** — [[Panorama/Was macht die KI aus unserem Denken|Was macht die KI aus unserem Denken?]]
 >
@@ -108,15 +116,7 @@ Die Gedankenwelten (luc)
 >
 > Vom Willen zur Tat: Woran bleibt eine Demokratie hängen, wer berät und wer entscheidet, muss sie langsam sein, was kostet ein gebrochenes Versprechen, wer bewacht die Handelnden, und mit wem fängt sie nach einer Diktatur neu an? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
 
-> **29.12.** — [[Panorama/Wie viel Reichtum vertraegt eine Demokratie|Wie viel Reichtum verträgt eine Demokratie?]]
->
-> Was bewirkt eine Vermögensteuer, was darf man erben, braucht Reichtum eine Grenze, wem gehört was, wem gehören die Emissionen, und ist Neid ein Argument? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
-
-> **29.12.** — [[Panorama/Wer macht die Meinung|Wer macht die Meinung?]]
->
-> Lenkt jemand die öffentliche Meinung, oder lenkt die Routine? Sechs offene Fragen zu Redaktionen, Besitzern, Plattformen, Staaten und Unterhaltung, und dazu, wann Misstrauen gegen Medien wach hält und wann es blind macht.
-
-> → *31 weitere in* [[Panorama]]
+> → *32 weitere in* [[Panorama]]
 
 ### Spuren
 

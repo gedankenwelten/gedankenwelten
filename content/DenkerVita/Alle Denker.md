@@ -867,6 +867,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Utz Löffler|Utz Löffler]]** — Wassergruppe Treuchtlingen; hält den bayerischen Wassercent wegen seiner Ausnahmen für wirkungslos
 
+**[[DenkerVita/Frederic Lordon|Frédéric Lordon]]** — Ökonom und Philosoph am CNRS, liest Marx mit Spinoza und fragt, warum Menschen für die Ziele anderer arbeiten
+
 ## M
 
 **[[DenkerVita/Maja Malik|Maja Malik]]** — Kommunikationswissenschaftlerin (* 1974 in Berlin), Universität Münster; untersuchte 2009, wie Nachrichtenmedien über Armut berichten, und fand sachliche Texte, in denen die Betroffenen fehlen
@@ -1076,6 +1078,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Evariste Ndayishimiye|Évariste Ndayishimiye]]** — Präsident Burundis seit 2020 und 2026 Vorsitzender der Afrikanischen Union, früher Rebell und General; bedauerte in Miami Südafrikas Fehlen, Human Rights Watch beschreibt Wahlen ohne Opposition
 
 **[[DenkerVita/Michael Neher|Michael Neher]]** — Hauptverantwortlicher der Wassergemeinschaft Huttenwang (Ostallgäu); würde das Dorfwasser „mit Zähnen und Klauen“ verteidigen
+
+**[[DenkerVita/Kako Nubukpo|Kako Nubukpo]]** — Ökonom aus Togo, Ex-Minister und früherer UEMOA-Kommissar; Kritiker des CFA-Francs, wirbt für Schutz der eigenen Märkte und Gemeingüter
 
 ## O
 

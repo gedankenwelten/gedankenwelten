@@ -412,6 +412,10 @@ Lars Feld vertritt in Freiburg denselben Weg: eine sinkende Menge an CO₂-Recht
 
 Grzega würde die Schuldenbremse abschaffen, die Grimm verteidigt. Die Nachbesprechung dort prüft an der Forschung, was für eine Schuldenregel spricht und was dagegen.
 
+### → [[Geistesblitz/ARTE — Wer hat den Markt gemacht#Was weiß ein Preis?|ARTE — Wer hat den Markt gemacht?]]
+
+Elf Forschende, fast alle skeptisch gegen den Markt. Die Nachbesprechung legt das beste Argument der Gegenseite daneben, Hayeks Zinn und die Fischer von Kerala, die vom Boot aus nach dem Preis fragten.
+
 ---
 
 ## Weiterdenken

@@ -493,6 +493,10 @@ Grace Blakeley nennt die Bank von England dort „angeblich unabhängig“ und w
 
 Shaikh holte Mattei an die New School. Auch er führt Deutschland unter Hitler als Fall an, in dem ein Aufschwung die Gewinne nicht drückte. Die Note prüft seine Zahlen, und nicht alle halten.
 
+### → [[Geistesblitz/ARTE — Wer hat den Markt gemacht#Zwei, die ohne einander nicht können|ARTE — Wer hat den Markt gemacht?]]
+
+Der Philosoph Frédéric Lordon nennt Markt und Staat gleich weit ausgedehnt und kommt Mattei damit sehr nahe. Der Ökonom Dirk Ehnts zieht aus derselben Beobachtung einen freundlicheren Schluss: Ohne den Rahmen des Staates wären wir lange nicht so reich.
+
 ---
 
 ## Weiterdenken

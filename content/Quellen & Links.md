@@ -6,6 +6,18 @@ tags:
   - links
 ---
 
+## ARTE — Wer hat den Markt gemacht?
+
+| | |
+|---|---|
+| **Doku** | [Der Markt als zentraler Regulator der Wirtschaft?](https://www.youtube.com/watch?v=T6Mv8uTFmBs) (ARTE, Reihe *Arbeit, Lohn, Profit*, Gérard Mordillat und Bertrand Rothé, 2019, 52 Min.) · [Mediathek](https://www.arte.tv/de/videos/083305-004-A/arbeit-lohn-profit/) |
+| **Python und Wald** | [D’Cruze u. a. 2020, Ausfuhr](https://doi.org/10.3897/natureconservation.40.48046) · [D’Cruze u. a. 2020, Interviews](https://doi.org/10.3897/natureconservation.38.47864) · [CITES 2025](https://cites.org/sites/default/files/documents/E-SC79-07-01.pdf) · [Sullivan u. a. 2023](https://doi.org/10.1111/csp2.13055) |
+| **Der Preis als Wissen** | [Hayek 1945](https://www.econlib.org/library/Essays/hykKnw.html) · [Jensen 2007](https://doi.org/10.1162/qjec.122.3.879) · [Steyn 2016](https://doi.org/10.1002/j.1681-4835.2016.tb00537.x) |
+| **Turgot** | [Réflexions, § XXXIII](https://fr.wikisource.org/wiki/R%C3%A9flexions_sur_la_formation_et_la_distribution_des_richesses) (1766, französisch) |
+| **Notiz** | [[Geistesblitz/ARTE — Wer hat den Markt gemacht]] |
+| **Viten** | [[DenkerVita/Frederic Lordon]] · [[DenkerVita/Kako Nubukpo]] |
+| **Transkript** | `Gedankenwelten/Transkripte/ARTE_Markt_T6Mv8uTFmBs_Transkript.txt`, Sprecher in `ARTE_Markt_T6Mv8uTFmBs_Sprecher.txt` |
+
 ## Jörg Wimalasena — Die Undemokraten
 
 | | |
@@ -8762,3 +8774,13 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Quellenliste der Redaktion** | [Google Doc](https://docs.google.com/document/d/1BHW3MM7g6_FS0f36bJgLuljaze56Jd8ZDWxpwhinKB4/edit) |
 | **Zahlen der Grafik** | [World Inequality Database über Our World in Data](https://ourworldindata.org/grapher/wealth-share-richest-1-percent) |
 | **Transkript** | `Gedankenwelten/Transkripte/ARTE_Ungleichheit_frueher_Transkript.txt` |
+
+## Benedict Anderson / José Rizal — Rizal: Cutting History Off the Pass (Tagesnote 30.12.)
+
+| | |
+|---|---|
+| **Vortrag / Video** | [Rizal: Cutting History Off the Pass — A Public Lecture by Benedict Anderson](https://www.youtube.com/watch?v=SJwV3X1ENrk) (UP Third World Studies Center, Upload 05.05.2011, 87 Min., Englisch) |
+| **Notiz** | [[Denker/Benedict Anderson — Rizal und die Abkuerzung durch die Zeit]] |
+| **DenkerVita** | [[DenkerVita/Benedict Anderson]] · [[DenkerVita/Jose Rizal]] |
+| **Über Rizal** | [Dietrich Harth: Hero of the Nation and Citizen of the World (heiBOOKS 2025)](https://doi.org/10.11588/heibooks.1635) · [Digitale Rizal-Ausstellung des Nationalmuseums der Philippinen](https://rizal.nationalmuseum.gov.ph/jose-rizal/) |
+| **Transkript** | `Gedankenwelten/Transkripte/Anderson_Rizal_SJwV3X1ENrk_Transkript.txt` (YouTube) · `…_Whisper_Transkript.txt` (Whisper) |

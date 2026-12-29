@@ -403,6 +403,10 @@ Eulers Wikipedia-Artikel, den zwei zugleich lesen können, ohne dass er weniger 
 
 Der Tierarzt Zinsstag nennt die ungebremste Ausbreitung einer Seuche eine Tragödie der Allmende in Hardins Sinn und beruft sich für den Ausweg auf Ostrom. Am Tschadsee sieht das so aus: Hirten, Behörden und Forscher sitzen unter einem Zeltdach und handeln aus, wer wen impft.
 
+### → [[Geistesblitz/ARTE — Wer hat den Markt gemacht#Was schützt ein heiliger Wald?|ARTE — Wer hat den Markt gemacht?]]
+
+Ein Wald in Togo, den niemand verkauft, weil er heilig ist und Priester über ihn wachen. Auf Augenhöhe im Sinne Eulers geht es dort wohl nicht zu, und die Note fragt, was ein solches Tabu wirklich schützt.
+
 ---
 
 ## Weiterdenken

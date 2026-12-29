@@ -212,6 +212,10 @@ Joseph Stiglitz erhebt einen verwandten Vorwurf für die Gegenwart: Die Ökonomi
 
 Beim selben Institut gibt Anwar Shaikh Studierenden den umgekehrten Rat: ein einziges Gerüst für alles statt vieler Denkweisen nebeneinander. Auch er beruft sich auf Smith.
 
+### → [[Geistesblitz/ARTE — Wer hat den Markt gemacht#Das Brot und der Stein|ARTE — Wer hat den Markt gemacht?]]
+
+Der Philosoph Frédéric Lordon sieht im Herzen des Tauschs einen Konflikt, weil jeder wenig geben und viel bekommen will. Dow setzt mit Smith auf Normen und Rücksicht, und die Note findet bei Turgot beides.
+
 ---
 
 ## Weiterdenken
