@@ -1,7 +1,7 @@
 ---
 date: 2026-03-23
 title: "Koschi Politik — Truth Social 10: Super Bowl und Bad Bunny"
-description: "Trump sagt, niemand verstehe Bad Bunny – in einem Land mit 50 Millionen Spanisch-Muttersprachlern. Eine Halftime Show für einen deportierten Fünfjährigen, eine Gegensendung, die scheitert."
+description: "Trump sagt, niemand verstehe Bad Bunny, in einem Land mit 50 Millionen Spanisch-Muttersprachlern. Eine Halftime Show, eine Gegensendung und ein Gerücht über einen Fünfjährigen."
 aktualisiert: 2026-04-05
 tags:
   - zeitgeist
@@ -43,9 +43,9 @@ Die NFL ist längst **internationales Geschäft**: Spiele in Mexico City, Brasil
 - Allein in den USA: 50 Millionen Erstsprachler Spanisch
 - Bad Bunny: 25 Milliarden Spotify-Streams im Vorjahr
 
-Bad Bunny trägt **zwei Botschaften** in die Show:
-1. *„The only thing more powerful than hate is love."* — Statement bei Grammy-Rede, auf Großanzeigetafel wiederholt
-2. **Liam Ramos gewidmet** — der Fünfjährige aus Minnesota, den ICE zusammen mit seinem Vater nach Mexiko deportiert hatte
+Bad Bunny bringt eine Botschaft in die Show: *„The only thing more powerful than hate is love."* Er hatte es in seiner Grammy-Rede gesagt, jetzt steht es auf der großen Anzeigetafel.
+
+Eine zweite Botschaft liest Koschi hinein [▶ 2:17](https://www.youtube.com/watch?v=YsQ31mFgM_g&t=137). In der Show überreicht Bad Bunny einem kleinen Jungen einen Grammy. Koschi hält das für eine Widmung an Liam, den Fünfjährigen aus Minnesota, den ICE im Januar mit seinem Vater festgenommen hatte; ein Kinderschauspieler habe ihn dargestellt *(der Junge sollte Bad Bunny selbst als Kind zeigen → [[#Faktencheck|Faktencheck]])*.
 
 ### Trump's Post
 
@@ -59,9 +59,9 @@ Koschi: Trump sagt, **kein Mensch** versteht Bad Bunny — in einem Land mit 50 
 
 ### Turning Point USA — die Gegensendung
 
-Charlie Kirkes Organisation organisierte eine **alternative Super Bowl Halftime Show** mit Kid Rock und anderen — live auf X/Twitter.
+Charlie Kirkes Organisation organisierte eine **alternative Super Bowl Halftime Show** mit Kid Rock und anderen, geplant für X und YouTube.
 
-- Musste auf X abbrechen wegen **Lizenzproblemen** für die verwendete Musik
+- Lief nicht wie geplant auf X, wegen **Lizenzproblemen** für die Musik, sondern nur auf YouTube *(dort sahen in der Spitze 6,1 Millionen gleichzeitig zu → [[#Faktencheck|Faktencheck]])*
 - Vor ca. 50 geladenen Gästen
 - Koschi: „Die kriegen nicht mal das vernünftig hin."
 
@@ -72,21 +72,27 @@ Charlie Kirkes Organisation organisierte eine **alternative Super Bowl Halftime 
 > [!success] Bestätigt
 > **Bad Bunny Spotify-Zahlen** — ca. 25 Milliarden Streams 2025, einer der meistgestreamten Künstler weltweit. Quelle: Spotify Year in Review
 
-> [!success] Bestätigt
-> **Liam Ramos** — der Fünfjährige aus Minnesota, von ICE deportiert. Koschi hatte darüber berichtet. Bad Bunnys Widmung an Liam ist von mehreren Medien dokumentiert worden.
+> [!danger] Falsch — der Junge in der Show stehe für Liam
+> [▶ 2:17](https://www.youtube.com/watch?v=YsQ31mFgM_g&t=137) Das Gerücht ging noch am selben Abend um die Welt. Auf der Bühne stand der Kinderschauspieler Lincoln Fox. Er sollte Bad Bunny als Kind zeigen, den „jungen Benito“, wie es auf seinem Instagram-Konto heißt. Die NFL und Bad Bunnys Presseteam bestätigten, dass es nicht Liam war.
+> Quelle: [AFP Faktencheck](https://factcheck.afp.com/doc.afp.com.96VJ2G3) · [PolitiFact, 09.02.2026](https://www.politifact.com/factchecks/2026/feb/09/social-media/Bad-Bunny-Liam-Conejo-Ramos-Super-Bowl-halftime/)
+
+> [!warning] Vereinfacht — „nach Mexiko ins Detention Center“
+> [▶ 2:17](https://www.youtube.com/watch?v=YsQ31mFgM_g&t=137) Liam und sein Vater wurden am 20. Januar 2026 in einem Vorort von Minneapolis festgenommen und in ein Haftzentrum in Dilley gebracht. Das liegt in Texas. Die Familie stammt aus Ecuador. Ein Bundesrichter ordnete die Freilassung an, seit dem 1. Februar waren beide wieder in Minnesota, also eine Woche vor der Show. Im März lehnte ein Einwanderungsrichter den Asylantrag der Familie ab; ihre Anwältin legte Berufung ein. Eine Entscheidung darüber haben wir nicht gefunden (Stand 29.12.2026).
+> Quelle: [PBS/AP, 01.02.2026](https://www.pbs.org/newshour/nation/5-year-old-liam-conejo-ramos-and-his-father-released-from-texas-detention-facility-following-judges-order) · [Star Tribune](https://www.startribune.com/liam-conejo-ramos-asylum-case-deportation-ice-operation-metro-surge-columbia-heights-5-year-old/601610917)
 
 > [!success] Bestätigt
 > **Bad Bunny hat amerikanische Staatsbürgerschaft** — Er ist Puerto-Ricaner, Puerto Rico ist US-Territorium.
 
 > [!warning] Vereinfacht
-> **Turning Point USA-Event auf X abgebrochen** — Koschi sagt Lizenzprobleme. Die genaue Ursache wurde offiziell nicht bestätigt.
+> **Die Gegensendung, „die kriegen nicht mal das vernünftig hin“** — Die Lizenzprobleme stimmen: Turning Point USA kündigte am selben Tag selbst an, die Show wegen „licensing restrictions“ nicht auf X zu zeigen. Ein Misserfolg war sie trotzdem nicht. Auf YouTube sahen in der Spitze 6,1 Millionen Menschen gleichzeitig zu.
+> Quelle: [The Athletic, 08.02.2026](https://www.nytimes.com/athletic/7031946/2026/02/08/turning-point-usa-halftime-show-pete-hegseth/) · [TheWrap](https://www.thewrap.com/media-platforms/tv/turning-point-usa-halftime-show-not-on-x-licensing-restrictions/)
 
 ---
 
 ## Verbindungen
 
-### → [[Zeitgeist/Koshi Politik — ICE-Anhörung im Kongress]]
-Liam Ramos — der Fünfjährige — erscheint hier in der Super Bowl Show als Symbol. Die ICE-Deportation ist in der früheren Note dokumentiert.
+### → [[Spuren/ICE-ist-die-Wuerde-des-Menschen-antastbar|Spur: ICE — ist die Würde des Menschen antastbar?]]
+Dort steht, was in Dilley geschieht, dem Haftzentrum für Familien, in das Liam und sein Vater gebracht wurden.
 
 ### → [[Denker/Eva von Redecker — Dieser Drang nach Härte]]
 Redecker: Härte als politisches Versprechen. Bad Bunnys Botschaft — Liebe ist stärker als Hass — ist die direkte Gegenbotschaft.
@@ -106,3 +112,8 @@ Manow: Kulturelle Abgrenzung als Machtinstrument. Trumps Post zeigt genau das: S
 | 13 | Supreme Court und Zölle | 23.02.2026 | [[Koshi Politik — Truth Social 13: Supreme Court und Zölle]] |
 | 14 | Ilhan Omar und State of the Union | 26.02.2026 | [[Koshi Politik — Truth Social 14: Ilhan Omar und State of the Union]] |
 | 15 | Töten als Ehrensache | 13.03.2026 | [[Koshi Politik — Truth Social 15: Töten als Ehrensache]] |
+
+---
+
+> [!note] Korrekturnotiz, 29.12.2026
+> Wir hatten geschrieben, Liam sei nach Mexiko deportiert worden und Bad Bunny habe ihm die Show gewidmet, beides unter „Bestätigt“. Beides stimmt nicht: Er war in Texas in Haft und kam nach elf Tagen frei, und der Junge auf der Bühne stand für Bad Bunny selbst. Auch die Gegensendung ist nicht gescheitert, wie es hier hieß.
