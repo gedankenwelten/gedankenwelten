@@ -90,7 +90,7 @@ Beide stehen vor demselben Rätsel, stabile Einstellungen und eine aufgewühlte 
 
 ### → [[DenkerVita/Gilda Sahebi|Gilda Sahebi]]
 
-Sahebi hält Polarisierung für ein Instrument der Macht und das Verbinden für die Antwort. Kumkar hält sie für ein Muster, das bleibt, und fragt, worum gestritten werden sollte.
+Sahebi hält Polarisierung für ein Instrument der Macht und das Verbinden für die Antwort. Kumkar hält sie für ein Muster, das bleibt, und will der rechten Zuspitzung eine andere entgegensetzen, die wirkliche Konflikte austrägt.
 
 ### → [[DenkerVita/Philipp Hübl|Philipp Hübl]]
 

@@ -536,7 +536,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Gesine Schwan|Gesine Schwan]]** — Politikwissenschaftlerin; Gestaltungsmacht vs. Herrschaftsmacht, demokratische Kultur, kommunale Entwicklungsbeiräte, zweifache Bundespräsidentschaftskandidatin
 
-**[[DenkerVita/Gilda Sahebi|Gilda Sahebi]]** — Deutsch-iranische Journalistin, Autorin; Expertise: autoritäre Systeme, Rassismus, Iran; Politikjournalistin des Jahres 2022
+**[[DenkerVita/Gilda Sahebi|Gilda Sahebi]]** — Journalistin und Autorin, in Teheran geboren; schreibt darüber, wie Herrschaft spaltet, über gelernten Rassismus und den Iran; Politikjournalistin des Jahres 2022
 
 **[[DenkerVita/Gina Wiedemann|Gina Wiedemann]]** — Social-Media-Officerin der Arolsen Archives; digitale Erinnerungskultur auf TikTok/Instagram, Kampf gegen Geschichtsrevisionismus und Holocaust-Relativierung im Netz (#everynamecounts)
 
