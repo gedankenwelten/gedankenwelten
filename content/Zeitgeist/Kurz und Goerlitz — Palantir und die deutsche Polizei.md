@@ -105,7 +105,7 @@ Besonders aufschlussreich ist **Baden-Württemberg**: Dort wurde der Palantir-Ve
 
 Das zeigt das fundamentale Problem der Vendor-Abhängigkeit: Wenn Millionen Steuergelder ausgegeben sind, ändert sich das Polizeigesetz *von alleine*. Das Geld erzeugt den politischen Willen — nicht umgekehrt.
 
-**NRW** geht einen überraschenden anderen Weg: Eine europaweite Ausschreibung für einen neuen Anbieter, der Palantir-Vertrag nur für ein halbes Jahr verlängert. Ob daraus etwas wird, ist offen.
+**NRW** geht einen überraschenden anderen Weg: Eine europaweite Ausschreibung für einen neuen Anbieter, der Palantir-Vertrag nur für ein halbes Jahr verlängert. Ob daraus etwas wird, war beim Gespräch offen *(im November 2026 bekam die Münchner Firma Celonis den Zuschlag → [[#Faktencheck|Faktencheck]])*.
 
 > [!question] Weitergedacht
 > Wenn der Vertrag der Politik vorauseilt — wer regiert eigentlich? Der Gesetzgeber, oder das Preisbindungsmodell eines US-Konzerns?
@@ -153,7 +153,7 @@ Die Eskalationsspirale ist nicht theoretisch — sie läuft gerade.
 > Der Rahmenvertrag mit Palantir wurde vor der parlamentarischen Abstimmung über das Polizeigesetz abgeschlossen; Kosten ca. 25 Millionen Euro über fünf Jahre, ohne Ausstiegsklausel. Quelle: [Palantir im Südwesten — Staatsanzeiger BW](https://www.staatsanzeiger.de/nachrichten/politik-und-verwaltung/palantir-im-suedwesten-was-die-polizei-software-bedeutet/)
 
 > [!success] Bestätigt — NRW schreibt europaweiten Nachfolger aus
-> NRW hat eine europaweite Ausschreibung für einen Palantir-Nachfolger gestartet, Vertrag bis Oktober 2026 verlängert. *(Nachtrag 16.11.2026: Inzwischen um ein weiteres Jahr verlängert, laut [netzpolitik.org — Palantirs Geschäfte in Europa](https://netzpolitik.org/2026/laenderuebergreifende-recherche-palantirs-geschaefte-in-europa/).)* Quelle: [NRW sucht Nachfolger für Palantir — Tagesspiegel Background](https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/datenrecherche-software-nrw-sucht-neues-palantir)
+> NRW hat eine europaweite Ausschreibung für einen Palantir-Nachfolger gestartet, Vertrag bis Oktober 2026 verlängert. *(Nachtrag 16.11.2026: Inzwischen um ein weiteres Jahr verlängert, laut [netzpolitik.org — Palantirs Geschäfte in Europa](https://netzpolitik.org/2026/laenderuebergreifende-recherche-palantirs-geschaefte-in-europa/).)* *(Nachtrag 29.12.2026: Den Zuschlag für die Nachfolge bekam im November die Münchner Firma Celonis, [Land NRW, 24.11.2026](https://www.land.nrw/pressemitteilung/europaweites-vergabeverfahren-erfolgreich-abgeschlossen-mehr-digitale).)* Quelle: [NRW sucht Nachfolger für Palantir — Tagesspiegel Background](https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/datenrecherche-software-nrw-sucht-neues-palantir)
 
 > [!success] Bestätigt — Dobrindt-Referentenentwurf zur Bundespolizei-Datenanalyse
 > Ein Referentenentwurf des Bundesinnenministeriums gibt BKA und Bundespolizei Befugnisse zur automatisierten Datenanalyse — und schließt nicht-europäische Anbieter nicht aus. Quelle: [Bundesregierung will KI-Einsatz der Polizei — digitalrechte.de](https://digitalrechte.de/news/bundesregierung-will-ki-einsatz-der-polizei-kommt-jetzt-palantir)

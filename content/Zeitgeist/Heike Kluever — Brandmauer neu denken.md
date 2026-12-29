@@ -305,6 +305,10 @@ Klüver holt die Brandmauer aus dem Bauchgefühl und macht aus ihr eine Frage an
 
 Die Lücke zwischen „uns“ und „mir“ kennt die Forschung auch unter einem anderen Namen. Im Osten wirke ein Gefühl *kollektiver* Benachteiligung, das mit der eigenen Lage wenig zu tun haben muss. Wer es hat, urteilt über die Lage der Gruppe und muss sich dabei nicht irren. Allensbach fragte, wie die anderen sich *fühlen*. Ob die Leute beides auseinanderhielten, wissen wir nicht. Beides kann zugleich stimmen, denn Klüvers kleine Grafik hat das Vertrauen ja gehoben.
 
+### → [[Panorama/Kann die Mitte auf TikTok mithalten#Liegen die Ränder auf TikTok vorn?|Panorama: Kann die Mitte auf TikTok mithalten?]]
+
+Ein Schüler stellt die Frage, zu der Klüver die Experimente hat. Dort steht sie neben den anderen Messungen, mit den Einschränkungen aus dem Faktencheck hier.
+
 ### → [[Zeitgeist/DW Reporter — AfD und rechte Influencer in Sachsen-Anhalt#Bürger zweiter Klasse, mit Job|DW Reporter — AfD und rechte Influencer in Sachsen-Anhalt]]
 
 Die jungen Leute aus dem Stadtbad von Querfurt würden wohl auch auf Klüvers zweite Frage mit Ja antworten. Alle haben Arbeit, und trotzdem fühlen sie sich als Bürger zweiter Klasse. Was ihnen fehlt, ist ein Jugendclub, der seit Jahren nicht kommt. Eine Grafik mit den wahren Zahlen hätte ihnen vermutlich wenig zu sagen. Aber auch Klüver will am Ende, dass es in solchen Orten wieder Angebote gibt.

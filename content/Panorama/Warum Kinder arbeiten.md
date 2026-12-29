@@ -102,7 +102,7 @@ Arbeit und Schule schließen sich darum oft nicht aus. Viele Kinder machen beide
 
 In den Ziegeleien von Punjab und Sindh arbeiten ganze Familien, und die Kinder fangen mit vier oder fünf Jahren an. Kein Arbeiter, den Pakistans staatliche Kinderrechtskommission im Sommer 2026 befragte, hatte einen schriftlichen Vertrag. Jeder war beim Ofenbesitzer verschuldet, über den Vorschuss, den sie *peshgi* nennen. Familien mit acht bis elf Köpfen verdienen zusammen weniger als den Mindestlohn eines einzigen Erwachsenen. Zwei junge Schwestern: *„Wir bleiben den ganzen Tag an der Arbeitsstelle, mehr als acht Stunden, bei hartem Wetter."* Die Kommission schreibt selbst: *„Das Problem ist kein Fehlen von Gesetzen. Was fehlt, ist die Umsetzung."* ([NCRC 2026](https://ncrc.gov.pk/wp-content/uploads/2026/10/Brick-Kiln-Workers-Report_2026.pdf))
 
-Wie diese Rechnung im Einzelnen aufgeht, zeigt die Reportage aus Lahore: Der Tageslohn ist ein Familienlohn im Stücklohn, das Soll schafft nur, wer die Kinder mitzählt → [[Patrick Legun — Die Ziegelsklaven von Lahore]].
+Wie diese Rechnung im Einzelnen aufgeht, zeigt die Reportage aus Lahore: Der Tageslohn ist ein Familienlohn im Stücklohn. Viele Familien schaffen das Soll nur mit den Kindern; junge Paare schafften es laut einer Feldstudie der ILO auch allein → [[Patrick Legun — Die Ziegelsklaven von Lahore]].
 
 ### Die Gewohnheit
 

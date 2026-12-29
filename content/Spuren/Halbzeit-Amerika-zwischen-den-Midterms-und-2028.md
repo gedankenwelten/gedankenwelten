@@ -52,8 +52,9 @@ Im Senat halten sie 56 von 100 Sitzen, die beiden Unabhängigen mitgezählt, die
 die Zertifizierung am Ende verweigert hätte, haben wir nicht gefunden. In sechs Counties in Colorado haben einzelne
 Republikaner im Zählausschuss ihre Unterschrift verweigert, ohne Folgen.
 
-Trump nennt die Niederlage inzwischen in eigenen Grafiken, mit 48 verlorenen Sitzen im Haus. Zugleich schreibt er, er hätte die
-Wahl gewonnen, wenn er selbst auf dem Stimmzettel gestanden hätte.
+Trump nennt die Niederlage inzwischen in eigenen Grafiken, mit 48 verlorenen Sitzen im Haus (netto sind es 45). Zugleich schreibt er, er hätte die
+Wahl gewonnen, wenn er selbst auf dem Stimmzettel gestanden hätte. Am 9. November hatte er gefragt, ob irgendjemand glaube, diese „Wahl“ sei
+ehrlich gewesen; zurückgenommen hat er das nicht (→ Verlauf 15.11.).
 
 Bis zum 3. Januar regieren die alten Mehrheiten. Das Geld für die Regierung reicht jetzt bis zum **19. März**, ohne Auflagen
 für den Iran-Krieg und ohne das zusätzliche Geld, das die Regierung für das Pentagon wollte. Das Verteidigungsgesetz steckt
@@ -346,8 +347,8 @@ In Louisiana führten am 12.12. beide Republikaner klar, Gabe Firment mit 58 zu 
 recent Midterms, also, but wasn’t on the Ballot!“* ([Archiv](https://www.trumpstruth.org/statuses/43868)). Er teilte einen fremden
 Beitrag, der fragt, ob die blaue Welle *„actually a purge operation“* gewesen sei ([Archiv](https://www.trumpstruth.org/statuses/43858)),
 und kurz darauf Balkendiagramme, in denen er 48 verlorene Sitze im Haus und 8 im Senat neben die Verluste von Obama und Clinton
-stellt ([Haus](https://www.trumpstruth.org/statuses/43910) · [Senat](https://www.trumpstruth.org/statuses/43911); wir zählen neun
-im Senat). Einen neuen eigenen Betrugsvorwurf haben wir nicht gefunden. In Mississippi, wo die Republikaner einen sicher geglaubten
+stellt ([Haus](https://www.trumpstruth.org/statuses/43910) · [Senat](https://www.trumpstruth.org/statuses/43911); netto waren es
+45 im Haus und neun im Senat, [HuffPost nach AP, 28.12.](https://www.huffpost.com/entry/trump-senate-seats-lost-midterms-graphic-obama_n_6b32b5b8e4b08783e277ffdd)). Einen neuen eigenen Betrugsvorwurf nach dem vom 09.11. haben wir nicht gefunden. In Mississippi, wo die Republikaner einen sicher geglaubten
 Senatssitz verloren, beschlossen sie in Sondersitzungen neue Wahlkreise für das Staatsparlament und für das oberste Gericht.
 Gouverneur Tate Reeves nennt das wegen laufender Klagen *„TOTALLY NECESSARY“*
 ([Democracy Docket, 15.12.](https://www.democracydocket.com/news-alerts/after-stunning-senate-upset-mississippi-gop-learns-all-the-wrong-lessons/),
@@ -437,7 +438,7 @@ unterstützt, dazu mehrere neu gewählte Senatoren ([Guardian, 01.12.](https://w
 
 **Deutung:** Die Phase bis zur Übergabe verläuft bisher ohne Bruch, und der alte Kongress beschließt sogar mit großer
 Mehrheit gegen den Wunsch des Ministeriums. Die Begnadigung betrifft einen Fall von historischer Symbolik; von den am
-09.11. angekündigten *„tremendous numbers of pardons“* ist im Fenster noch nichts zu sehen.
+08.11. angekündigten *„tremendous numbers of pardons“* ist im Fenster noch nichts zu sehen.
 
 **Gegenbeobachtung:** Ein Gesetz wirkt erst mit der Unterschrift; ein Veto oder Schweigen des Weißen Hauses ist hier
 der eigentliche Test. Und die Wahl Schumers mit 38 zu 12 zeigt, dass die neue Mehrheit nicht geschlossen ist; das kann
@@ -485,7 +486,7 @@ Trump sagte der New York Post, der Krieg sei *„up until really the end of Janu
 eine kriegsgegnerische Seite, die die Post zitiert). Gary Lawkowski wurde am 18.11. im Geheimdienstausschuss
 angehört, seine Rolle bei den Begnadigungen nannte er „very limited“; abgestimmt wird am 01.12.
 ([Legis1, 25.11.](https://legis1.com/news/gary-lawkowski-pressed-on-pardons-ahead-of-dec-1)). Neue Begnadigungen gab
-es im Fenster nicht. Am 09.11. hatte Trump in „60 Minutes“ *„tremendous numbers of pardons“* angekündigt
+es im Fenster nicht. Am 08.11. hatte Trump in „60 Minutes“ *„tremendous numbers of pardons“* angekündigt
 ([ABC](https://abcnews.com/Politics/trump-plans-tremendous-numbers-pardons-2nd-half-term/story?id=137968247)).
 Zur Amtsenthebung Hegseths gab es keine Bewegung.
 
@@ -554,6 +555,10 @@ hatte sich für ihn ausgesprochen. Die Demokraten stellen damit 30 der 50 Gouver
 ([Deutschlandfunk, 15.11.](https://www.deutschlandfunk.de/demokrat-gewinnt-gouverneurswahl-in-alaska-100.html)).
 NBC zählt im Senat jetzt 55 zu 44 ([NBC, 15.11.](https://www.nbcnews.com/politics/2026-elections/senate-results)).
 Von verweigerten Zertifizierungen haben wir nichts gefunden.
+
+*Bei der Anerkennung* (nachgetragen am 29.12.2026). Am 09.11. schrieb Trump auf Truth Social: *„Does anybody really believe that this ‘Election’ was
+honest“*. Manche Zahlen aus der Frühwahl hätten einen Sieg der Republikaner unmöglich gemacht; Belege nannte er nicht. In der Woche davor hatte er der New York Times
+gesagt, er nehme das Ergebnis „absolutely“ an ([Al Jazeera, 09.11.](https://www.aljazeera.com/news/2026/11/9/trump-reverses-stance-alleges-fraud-in-recent-us-midterm-elections)).
 
 *Bis zur Übergabe.* Am 10.11. verwies das Repräsentantenhaus die Amtsenthebungsartikel gegen Kriegsminister Hegseth
 mit 211 zu 204 Stimmen an den Justizausschuss, wo sie bis zum Ende der Legislatur liegen können. Eingebracht hatte
@@ -672,11 +677,12 @@ then all at once“*. Sein Risiko Michigan ist nicht eingetreten, Ohio fiel wie 
 McLaughlins *„the blue wave hasn't swept them out to sea just yet“* hat die Nacht nicht überstanden. Levin
 (*„at least one chamber“*) und Theveßen (beide Kammern möglich, nie zwei Drittel) lagen richtig,
 Clüver Ashbrooks *„hauchdünne Mehrheiten“* nicht. Herrmanns Ölschock-Desaster bestätigt Trump selbst, wenn er
-den Iran-Krieg und die Energiepreise nennt. Prop 40 lag Ende September mit 48 zu 38 vorn und scheitert.
+den Iran-Krieg und die Energiepreise nennt. Prop 40 lag Ende September mit 48 zu 38 vorn und scheitert *(Nachtrag 29.12.: amtlich mit 52,0 zu 48,0 Prozent, knapper als in der Wahlnacht →
+[[Panorama/Wie viel Reichtum vertraegt eine Demokratie|Wie viel Reichtum verträgt eine Demokratie?]])*.
 *Ob die Wahl hält:* Ausgesetzt wurde nichts (Navidi), eine belegte Einschüchterung durch Bundespersonal fanden
 wir nicht (Staiy, Theveßen), und die Gerichte haben dreimal gegen die Regierung entschieden: zu den
 Wahlbeobachtern, zu Alaska und, im Supreme Court, zu Los Angeles. Navidis Satz, Trump
-werde *auch nach einem demokratischen Sieg* Wahlbetrug behaupten, hat sich bisher nicht bestätigt, aber die
+werde *auch nach einem demokratischen Sieg* Wahlbetrug behaupten, hat sich bisher nicht bestätigt *(Nachtrag 29.12.: am 09.11. dann doch)*, aber die
 Durchsicht auf „Unregelmäßigkeiten“, Mullins angekündigte Auswertung der Wählerlisten und die Berufung in
 Alaska stehen noch. Für den Wahltag behält McLaughlin
 recht, der die Warnungen für übertrieben hielt.

@@ -21,7 +21,7 @@ raetsel: "Sie stellte die Frage. Die anderen stritten, wem die Antwort gehört."
 
 <details><summary>🎨</summary>
 
-**Ben Shahn** — Eitempera, eine nervöse, feine Tuschelinie über flachen, gedämpften Farbflächen. Shahn hat sein Leben lang Menschen im Gefüge der Macht gemalt, Arbeiter, Angeklagte, Zuhörer. Hier steht eine Oberstufenschülerin am Mikrofon und fragt. Vor ihr streiten vier Erwachsene miteinander, die Gesichter von ihr abgewandt. Dahinter der Hafen, Kräne, Container, ein Frachtschiff: das, worum es geht. Ein erster Versuch zeigte ein kleines Kind und ein reines Männerpodium; beides hätte die Note verfehlt.
+**Ben Shahn** — Eitempera, eine nervöse, feine Tuschelinie über flachen, gedämpften Farbflächen. Shahn hat sein Leben lang Menschen im Gefüge der Macht gemalt, Arbeiter, Angeklagte, Zuhörer. Hier steht eine Oberstufenschülerin am Mikrofon und fragt. Vor ihr streiten drei Erwachsene miteinander, die Gesichter von ihr abgewandt. Dahinter der Hafen, Kräne, Container, ein Frachtschiff: das, worum es geht. Ein erster Versuch zeigte ein kleines Kind und ein reines Männerpodium; beides hätte die Note verfehlt.
 
 *Prompt:* Wide panoramic painting in the manner of Ben Shahn, egg tempera on board, nervous expressive ink line over flat muted color areas, ochre, slate blue, rust red and off-white. On the left a teenage high school student of about seventeen, tall, in jeans and a hoodie, stands upright at a simple standing microphone and asks a question, seen from behind and slightly to the side. In front of her, at a long panel table, four adults, two women and two men, lean towards each other and argue with large gesturing hands, simplified faces turned away from her. Behind them a harbor with tall cargo cranes, stacked shipping containers and a large cargo ship, drawn with spidery linear detail. No text, no letters, no signature, no monogram.
 
@@ -63,7 +63,7 @@ Das war die Hoffnung hinter dem deutschen Satz *„Wandel durch Handel“*. Die 
 
 Das ist genau Serraos Argument, die Mittelschicht. Und China ist zugleich der Fall, der zeigt, wie lange „eher“ dauern kann und dass es nicht kommen muss: Die Mittelschicht ist entstanden, die Herrschaft der Partei ist geblieben.
 
-Es gibt die Fälle, in denen es nicht geschah. Christoph Hein nennt die drei Annahmen, auf denen das deutsche Geschäftsmodell ruhte: Russland liefert zuverlässig, China kauft unbegrenzt, Amerika schützt umsonst. Alle drei sind gleichzeitig weggebrochen. Und er weist auf etwas hin, das man leicht überhört: Die Formel war immer einseitig gemeint. *Wir* wollten uns nicht wandeln, *die anderen* sollten es ([[Zeitgeist/Christoph Hein — Geooekonomie NEU DENKEN#Das Ende von „Wandel durch Handel"|Hein]]). Beim Gas aus Russland kam dazu, dass aus dem Handel eine Abhängigkeit wurde. Wer abhängig ist, lässt sich erpressen.
+Es gibt die Fälle, in denen es nicht geschah. Christoph Hein zählt auf, was Deutschland gleichzeitig weggebrochen ist: die Energie aus Russland, der Markt in China, der Schutz durch die USA. Dahinter standen, so lesen wir es, drei Annahmen: Russland liefert zuverlässig, China kauft unbegrenzt, Amerika schützt umsonst. Und er weist auf etwas hin, das man leicht überhört: Die Formel war immer einseitig gemeint. *Wir* wollten uns nicht wandeln, *die anderen* sollten es ([[Zeitgeist/Christoph Hein — Geooekonomie NEU DENKEN#Das Ende von „Wandel durch Handel"|Hein]]). Beim Gas aus Russland kam dazu, dass aus dem Handel eine Abhängigkeit wurde. Wer abhängig ist, lässt sich erpressen.
 
 ### Helfen Bedingungen im Vertrag?
 

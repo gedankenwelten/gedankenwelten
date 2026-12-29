@@ -28,7 +28,7 @@ tags:
 </details>
 
 > [!abstract] Worum es geht
-> Am 31. Oktober 2026 gingen nach Angaben der Veranstalter 120.000 junge Menschen in 34 Städten auf die Straße,
+> Am 31. Oktober 2026 gingen nach Angaben der Veranstalter 120.000 junge Menschen in mehr als 30 Städten auf die Straße,
 > danach wurde vor allem über eine Nacht gesprochen. Zwei Tage später sagte eine Schülervertreterin im Radio,
 > gehört werde man erst, wenn es laut wird. Stimmt das? Dieses Panorama sammelt, was man darüber weiß, und teilt die
 > Frage in drei: ob die Straße überhaupt etwas erreicht, ob es hilft, wenn Protest stört, und was geschieht, wenn

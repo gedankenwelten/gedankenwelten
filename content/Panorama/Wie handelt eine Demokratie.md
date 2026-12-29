@@ -78,7 +78,7 @@ Eine Reform kann auch stecken bleiben, ohne dass jemand sie verhindert. Der Bund
 - **[[Gehring und Giessmann — Digitale Unabhaengigkeit und monetaere Souveraenitaet#Die Lobbying-Asymmetrie 58 zu 1|Sebastian Gießmann]]:** „Finanzlobby 58, Zivilgesellschaft 1“, so zählt ein Bericht von Finanzwende die Treffen der EU-Kommission zum digitalen Euro. Im Parlament sieht er den Berichterstatter im Mittelpunkt der Lobby, und „drei Jahre später“ gab es am Tag seines Vortrags noch keinen Beschluss (im Juli 2026 stimmte das Parlament für Verhandlungen).
 - **[[Aladin El-Mafaalani — Misstrauensgemeinschaften und was die AfD wirklich stoppt (taz FUTURZWEI-Talk)#Was helfen könnte|Aladin El-Mafaalani]]:** Was der Staat tun müsste, bekommt er nicht hin, und was er lassen könnte, tut er; Vertrauen braucht spürbare Bewegung, keine Perfektion.
 - **[[Elif Eralp — Berlin-Wahl 2026 bei Jung und Naiv#Das Amt ohne Machtwort|Elif Eralp]]:** Ohne Richtlinienkompetenz bleibt der Regierenden nur ein Koalitionsvertrag, der „auf Vertrauen“ beruht.
-- **[[Heizungshammer — wie ein erfundenes Wort ein Gesetz kippte#Die Schande|Heizungshammer]]:** Ein erfundenes Wort der BILD endet als Änderung im Bundesgesetzblatt.
+- **[[Heizungshammer — wie ein erfundenes Wort ein Gesetz kippte#Die Schande|Heizungshammer]]:** Erst ein erfundenes Wort der BILD, dann eine Änderung im Bundesgesetzblatt; dass das eine das andere verursachte, ist eine Deutung.
 - **[[Norio — Kupferschiefer-Mine in der Lausitz#Bürokratie als Standortnachteil|Norio]]:** Eine Mine braucht in Europa zehn bis fünfzehn Jahre, in Chile sieben, in Australien vier. Auch Demokratien können schnell sein.
 
 </details>

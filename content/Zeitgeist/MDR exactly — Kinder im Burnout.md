@@ -375,9 +375,11 @@ später. An englischen Schulen, an denen mindestens ein Fünftel der Eltern vers
 Smartphone zu geben, sank der Förderbedarf in sozial-emotionaler Gesundheit um etwa acht Prozent
 ([Veramendi 2026](https://doi.org/10.1920/wp.ifs.2026.4526), noch nicht
 begutachtet). Australien hat unter 16 seit Dezember 2025 die Konten verboten; nach den ersten Monaten sank der
-Anteil der Kinder mit eigenem Konto laut einer Elternbefragung von gut der Hälfte auf ein Drittel, viele behielten
+Anteil der 8- bis 15-Jährigen mit eigenem Konto laut einer Elternbefragung von der Hälfte auf knapp ein Drittel, viele behielten
 ihres, weil die Plattform nie nach dem Alter gefragt hatte
 ([eSafety, März 2026](https://www.esafety.gov.au/sites/default/files/2026-03/SocialMediaMinimumAgeComplianceUpdateMarch2026.pdf)).
+In der Langzeitstudie derselben Behörde ist der Rückgang kleiner, von 52 auf 42 Prozent der 10- bis 15-Jährigen
+([Drei-Monats-Bericht](https://www.esafety.gov.au/research/social-media-age-restrictions-evaluation/early-days-early-insights-three-months-report)).
 Zur psychischen Wirkung gibt es noch keine Daten. Die Bundesregierung will soziale Netzwerke grundsätzlich erst ab
 13 Jahren erlauben ([Eckpunkte vom 14.10.2026](https://www.bundesregierung.de/breg-de/aktuelles/kabinett-eckpunkte-jugendmedienschutz-2456960)).
 Medienbildung wirkt nachweislich, auf das Wissen stärker als auf das Verhalten

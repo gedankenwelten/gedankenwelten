@@ -56,9 +56,9 @@ der Jugendlichen ab 14 für ein Mindestalter von 16 Jahren und 42 Prozent dagege
 Dass es Kindern und Jugendlichen in Deutschland psychisch schlechter geht als vor fünfzehn Jahren, ist gut
 belegt. Psychosomatische Beschwerden nehmen laut der WHO-Studie HBSC seit 2009/10 zu, bei Mädchen am stärksten
 ([Reiß et al. 2024](https://doi.org/10.25646/11868)). Mehr als jedes vierte Kind zwischen
-10 und 17 nutzt soziale Medien problematisch, hochgerechnet über 1,3 Millionen; 2024 waren es erstmals seit der
-Pandemie etwas weniger als in der Welle davor
-([DAK-Mediensucht-Studie 2024](https://www.dak.de/dak/unternehmen/reporte-forschung/dak-studie-mediensucht-2024_91442)).
+10 und 17 nutzt soziale Medien problematisch, hochgerechnet über 1,4 Millionen. 6,6 Prozent nutzen sie krankhaft,
+der höchste Wert seit 2022, auch wenn der Anstieg statistisch nicht gesichert ist
+([DAK-Mediensucht-Studie 2026](https://www.dak.de/dak/unternehmen/reporte-forschung/dak-studie-mediensucht-2026_164552), Befragung im Herbst 2025).
 
 Wie viel von der Belastung auf das Netz zurückgeht, ist dagegen offen, und der Streit darüber hat sich
 verschoben. Für die Nutzung im Allgemeinen bleibt der Zusammenhang klein. In drei großen Datensätzen erklärt
@@ -188,6 +188,10 @@ Nach drei Monaten hatten 42 statt 52 Prozent der 10- bis 15-Jährigen ein eigene
 Plattformen aber weiter von mehr als 81 Prozent, vorher waren es 86. Wer sein Konto behielt, sagte meist, die
 Plattform habe sein Alter noch nicht geprüft. Danach wussten mehr Eltern nicht, was ihr Kind im Netz tut
 ([eSafety, Drei-Monats-Bericht](https://www.esafety.gov.au/research/social-media-age-restrictions-evaluation/early-days-early-insights-three-months-report)).
+In einer Umfrage derselben Behörde unter 898 Eltern von 8- bis 15-Jährigen fiel der Rückgang größer aus, von 50 auf 31 Prozent
+([eSafety, März 2026](https://www.esafety.gov.au/sites/default/files/2026-03/SocialMediaMinimumAgeComplianceUpdateMarch2026.pdf)).
+Die Langzeitstudie fragt über 4.000 Kinder und je ein Elternteil, die Umfrage nur Eltern, und viele von ihnen wissen
+nicht, was ihr Kind nutzt.
 Zur psychischen Wirkung gibt es noch keine Daten. In Frankreich hat der Verfassungsrat im August 2026 ein Verbot
 unter 15 gekippt. Es schränke die Meinungs- und Kommunikationsfreiheit unverhältnismäßig ein, und weil jeder,
 der einen Dienst nutzen will, sein Alter nachweisen müsste, auch jeder Erwachsene, verletze es die Privatsphäre

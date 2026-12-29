@@ -33,12 +33,12 @@ description: "Ein Kind als Köder an der Haustür, ein Mann im Käfig, Menschen 
 
 > [!abstract] Worum es geht
 > Im Januar 2026 führten Beamte in Minneapolis einen fünfjährigen Jungen mit Spider-Man-Rucksack an die Haustür
-> seiner Familie, damit sie öffnet. Im April 2025 flogen sie einen Vierjährigen mit Nierenkrebs im Endstadium nach
+> seiner Familie, damit sie öffnet. Im April 2025 flogen sie einen Vierjährigen mit fortgeschrittenem Nierenkrebs nach
 > Honduras, ohne seine Medikamente, bevor seine Anwälte eine Klage einreichen konnten. In den Everglades saßen
 > Menschen in Metallkäfigen von 1,7 Quadratmetern. In Malabo, Äquatorialguinea, schlug man zwei Männer mit Säcken
 > über dem Kopf, die vorher in den USA gelebt hatten und dort vor genau dieser Gefahr geschützt worden waren. In
-> El Paso starb ein Mann, nachdem er „I can't breathe“ gesagt hatte; die Rechtsmedizin nennt es Tötung. Sechzig
-> Menschen sind in zwanzig Monaten im Gewahrsam der US-Einwanderungsbehörde gestorben.
+> El Paso starb ein Mann, nachdem er „I can't breathe“ gesagt hatte; die Rechtsmedizin nennt es Tötung. Von
+> Januar 2025 bis Oktober 2026 starben 62 Menschen in der Haft der US-Einwanderungsbehörde, zwei weitere bei der Festnahme.
 >
 > Diese **Spur** führt darüber Buch, Mensch für Mensch und Zahl für Zahl. Sie bezieht Stellung: Was hier geschieht,
 > ist unmenschlich, weil es Menschen zum bloßen Mittel macht. Das ist ihr Ausgangspunkt, kein Ergebnis, das sie
@@ -207,8 +207,8 @@ werden **469 Haftorte**, die Website von ICE nennt 208 ([Vera](https://www.vera.
 
 **Tote in Haft:** ICE meldete für 2025 33 Todesfälle, 31 in Haft und zwei bei Festnahmen, dann 26 von Januar bis September 2026 und vier im Oktober,
 dazu mindestens ein Mensch, den ICE im Koma „entließ“ und darum nicht zählt. Das Haushaltsjahr 2026 ist mit 38 Toten
-das tödlichste seit Beginn der Zählung (Stand 28.11.2026; die Tabelle von ICE führt 39, einer davon starb laut eigenem
-Bericht erst im Oktober). Eine begutachtete Studie im JAMA zeigt die Kurve: Die Sterberate fiel von 127,7 je 100.000
+das tödlichste seit Beginn der Zählung (Stand 28.11.2026; die Tabelle von ICE führte bis Ende November 39, einer davon starb laut eigenem
+Bericht erst im Oktober und steht seit dem 02.12. dort richtig). Eine begutachtete Studie im JAMA zeigt die Kurve: Die Sterberate fiel von 127,7 je 100.000
 Personenjahre (2004) auf 23,6 (2013–16) und liegt im angebrochenen Haushaltsjahr 2026 wieder bei **88,9**
 ([Basu et al., JAMA 2026](https://doi.org/10.1001/jama.2026.3719); die Zahlen stammen aus
 Berichten über die Studie, der Volltext ist noch unter Embargo). Die Namen stehen im Register.
@@ -232,8 +232,11 @@ Berichten über die Studie, der Volltext ist noch unter Embargo). Die Namen steh
 
 ### 4. Die Abschiebung
 
-**356.389** Abschiebungen im Haushaltsjahr 2026 bis zum 11.07., rund 1.200 am Tag, seit Mai flach trotz
-Rekordfestnahmen. Die Maschine greift zu, aber sie räumt nicht ab; der Druck staut sich in den Lagern.
+**483.200** Abschiebungen durch ICE im Haushaltsjahr 2026 (Oktober 2025 bis September 2026), nach Angaben des Ministeriums der höchste Wert in der
+Geschichte der Behörde ([Al Jazeera, 13.11.](https://www.aljazeera.com/news/2026/11/13/us-reports-record-number-of-deportations-and-arrests-in-2026)).
+Bis zum 11.07. waren es 356.389; von Mai bis August blieb die Zahl trotz Rekordfestnahmen flach bei rund 1.200 am Tag. Das Ministerium sagt nicht,
+wie viele aus dem Landesinneren kamen. Nach der Rechnung seines früheren Chefstatistikers Marc Rosenblum waren 69 Prozent der Menschen, die von
+Januar 2025 bis Juli 2026 abgeschoben wurden, an der Grenze aufgegriffen worden ([MPI](https://www.migrationpolicy.org/publication/us-deportations-second-trump)). *(Neu gefasst am 29.12.2026.)*
 
 **In Länder, die nicht die eigenen sind:** über **25.000 Menschen** in mindestens 29 Länder, Abkommen mit 35 Staaten,
 viele davon geheim, zugesagt mindestens 410 Mio. $ ([Third Country Deportation Watch](https://www.thirdcountrydeportationwatch.org/) ·
@@ -302,7 +305,7 @@ Willowbrook, CA (21.01.2026) · Roxbury, NJ (10.02.2026) · Patterson, CA (07.04
 nach einem Notruf der Mutter wegen Suizidgefahr, erschossen von einem HSI-Agenten einer Taskforce gegen Kriminalität, laut Autopsie am Schuss gestorben (20.05.2026) · Stafford, NJ (15.06.2026). Einzelheiten:
 Schwester-Spur, Abschnitt „Muster“.
 
-**Der achte Fahrzeug-Fall.** Am 8. Oktober 2026 schoss ein ICE-Beamter in Marble Hill, New York, auf offener Straße
+**Noch ein Schuss in ein Auto.** Am 8. Oktober 2026 schoss ein ICE-Beamter in Marble Hill, New York, auf offener Straße
 in ein Auto. Oscar Belgal traf die Kugel in den Hals, sein fünfjähriger Sohn saß auf der Rückbank. Heimatschutzminister
 Mullin bestätigte selbst, dass die Westenkameras der Beamten liefen. Herausgegeben ist bis heute kein Bild; die
 Ermittlung führt ICE selbst. Gouverneurin **Kathy Hochul** stellte den Unterschied in einem Satz dar: *„They don't
@@ -321,7 +324,7 @@ Er fordert nicht Reform, sondern Abschaffung; Tausende standen am Freitag darauf
 | 14.08.2025 | Monrovia, CA | **Roberto Carlos Montoya Valdez**, 52, Guatemala | flieht vor einer Razzia auf den Freeway, von einem Auto getötet ([LA Times](https://www.latimes.com/california/story/2025-08-14/man-running-from-ice-raid-hit-killed-by-car-on-210-freeway)) |
 | 23.10.2025 | Norfolk, VA | **Josué Castro-Rivera**, 24 | auf der Flucht auf dem Interstate erfasst |
 | 24.02.2026 | Buffalo, NY | **Nurul Amin Shah Alam**, 56, fast blinder Rohingya-Flüchtling | nach der Entlassung an einem Imbiss acht Kilometer von zu Hause abgesetzt, ohne Familie oder Anwalt zu informieren; tot aufgefunden; die Rechtsmedizin stuft den Tod im April als Tötung ein (*homicide*, umfasst auch fahrlässiges Unterlassen) ([Guardian](https://www.theguardian.com/us-news/2026/feb/25/border-patrol-refugee-buffalo), [Guardian, 06.04.](https://www.theguardian.com/us-news/2026/apr/04/buffalo-rohingya-refugee-death-homicide-border-agents)) |
-| 15.07.2026 | St. Augustine, FL | unbekannt | auf der Flucht von einem Sattelzug erfasst |
+| 14.07.2026 | St. Augustine, FL | Mann, 28, Name nicht bekannt | auf der Flucht von einem Sattelzug erfasst ([CNN, 14.07.](https://www.cnn.com/2026/07/14/us/ice-agents-florida-death)) |
 
 ### Gestorben in Haft
 
@@ -501,7 +504,7 @@ Heute haben schätzungsweise **145.000 Kinder mit US-Pass** einen Elternteil in 
 
 ### Sterben in Haft
 
-Die Sterberate in ICE-Haft ist politisch gestaltbar. Sie fiel bis 2013–16 auf ein Viertel und liegt im angebrochenen
+Die Sterberate in ICE-Haft ist politisch gestaltbar. Sie fiel bis 2013–16 auf weniger als ein Fünftel und liegt im angebrochenen
 Haushaltsjahr 2026 wieder fast viermal so hoch ([Basu et al., JAMA 2026](https://doi.org/10.1001/jama.2026.3719);
 die Zahlen aus Berichten über die Studie, Volltext unter Embargo). ICE-interne Todesfallprüfungen zeigen *„Grossly
 Substandard Care“*, ignorierte Warnzeichen und fehlende externe Kontrolle ([Parmar et al., Lancet Reg Health Am 2021](https://doi.org/10.1016/j.lana.2021.100040)). Schwer psychisch Kranke blieben im
@@ -580,7 +583,10 @@ sein muss. Niemand in dieser Regierung sagt: Das haben wir mit erzeugt.
 
 **Der Stein von heute.** Nach den Schüssen von Dallas nannte das Weiße Haus die Kritik an ICE einen *„battle cry for
 violence“* und meldete, die Angriffe auf Beamte seien um *„1,000 %“* gestiegen. Gerichtsakten zeigen einen Anstieg der
-Anklagen um 25 %; die Richtung stimmt, die Größenordnung nicht. Damit werden Masken, mehr Härte und Terrorverfahren
+Anklagen um rund 25 %, bis Mitte September 2025 gegenüber dem Vorjahreszeitraum und für alle Bundesbeamten zusammen
+([NPR, 10.10.2025](https://www.npr.org/2025/10/10/nx-s1-5565146/white-house-claims-more-than-1-000-rise-in-assaults-on-ice-agents-data-says-otherwise));
+die Richtung stimmt, die Größenordnung nicht. Inzwischen nennt das Ministerium 647 Angriffe in 20 Monaten gegenüber 37 unter Biden, unabhängig geprüft ist das nicht
+([DHS, 24.09.2026](https://www.dhs.gov/news/2026/09/24/dhs-calls-sanctuary-politicians-stop-violent-rhetoric-against-ice-assaults-increase)). Damit werden Masken, mehr Härte und Terrorverfahren
 gegen Protestgruppen begründet. Dass die Härte selbst Teil dessen ist, was die Wut erzeugt, kommt in der Rechnung
 nicht vor.
 
@@ -870,7 +876,7 @@ wirkt, und der Grund für die Beförderung.
 ### 2026-10-11 — Anlage: der Maßstab, die Namen, die Folgen (Konfidenz — → 70 %)
 
 **Befund:** Anlass war die Schwester-Spur. Ihr Abschnitt „Muster“ hatte seit Juli angekündigt, ausgegründet zu werden,
-sobald er eine eigene These trägt; mit dem achten Fahrzeug-Fall in Marble Hill war es so weit. Luc wollte
+sobald er eine eigene These trägt; mit dem achten Fall ihrer Reihe, in Marble Hill, war es so weit. Luc wollte
 dokumentieren, was der Vollzug den Menschen antut. Die Spur wurde zuerst als *„ICE — legalisiertes Verbrechen gegen die
 Menschlichkeit?“* eröffnet, gemessen an Art. 7 des Römischen Statuts, mit 40 %. Noch am selben Tag stellte Luc sie
 um: weniger der juristische Teil des Völkerrechts, mehr ein humanistischer Blick auf das, was hier geschieht, und auf

@@ -1,7 +1,7 @@
 ---
 date: 2026-03-23
 title: "Koschi Politik — ICE-Anhörung im Kongress"
-description: "1.400 Prozent mehr Angriffe auf ICE, sagt die Regierung, rund 25 Prozent zeigen die Daten. Koschi fasst eine Kongressanhörung zusammen, in der „gezielte Operationen“ nach Racial Profiling aussehen."
+description: "1.400 Prozent mehr Angriffe auf ICE, sagt die Regierung, rund 25 Prozent mehr Anklagen zeigen Gerichtsakten. Koschi fasst eine Kongressanhörung zusammen, in der „gezielte Operationen“ nach Racial Profiling aussehen."
 aktualisiert: 2026-04-05
 tags:
   - zeitgeist
@@ -57,7 +57,7 @@ Koschi weist darauf hin: Als Green-Card-Inhaber stehen ihm dieselben Verfassungs
 
 ICE und die Trump-Administration behaupten: Angriffe auf ICE-Agents seien um **1.400%** gestiegen.
 
-Ein Kongressmitglied hält dagegen mit dem tatsächlichen Datensatz: Dokumentierte tägliche Angriffe stiegen um **~25%** — bei gleichzeitiger **Verdoppelung** der Agentenzahl. Statistisch wäre bei gleichem Verhältnis eine Verdoppelung zu erwarten; das Gegenteil ist der Fall.
+Ein Kongressmitglied hält dagegen mit dem tatsächlichen Datensatz: Die Angriffe seien um **rund 25%** gestiegen — bei gleichzeitiger **Verdoppelung** der Agentenzahl, fügt Koschi hinzu *(gemessen sind Anklagen, nicht Angriffe → [[#Faktencheck|Faktencheck]])*. Statistisch wäre bei gleichem Verhältnis eine Verdoppelung zu erwarten; das Gegenteil ist der Fall.
 
 ### Pfefferspray gegen gefesselten Mann
 
@@ -81,7 +81,7 @@ Ein Kongressmitglied fordert Lyons auf zurückzutreten: Er habe eine ehrenvolle 
 > **5th Amendment / Aussageverweigerungsrecht** — Korrekt. Das 5th Amendment gilt auch für nicht-Staatsbürger auf US-Territorium. Greencard-Inhaber genießen weitgehend dieselben verfassungsmäßigen Rechte. Quelle: ACLU
 
 > [!warning] Vereinfacht
-> **Angriffe auf ICE +1.400% vs. tatsächlich +25%** — Koschi referenziert diese Zahlen aus der Anhörung. Die 1.400%-Zahl ist offiziell nicht verifiziert und stammt aus internen ICE-Berichten. Die Gegenzahl des Kongressmitglieds bezieht sich auf dokumentierte tägliche Angriffe. Methodisch sind beide Zahlen nicht direkt vergleichbar — unterschiedliche Zeiträume, unterschiedliche Definitionen von "Angriff".
+> **Angriffe auf ICE +1.400% vs. tatsächlich +25%** — Koschi referenziert diese Zahlen aus der Anhörung. Die 1.400%-Zahl ist offiziell nicht verifiziert und stammt aus internen ICE-Berichten. Die 25 Prozent stammen vermutlich aus einer Auswertung von Gerichtsakten durch Colorado Public Radio: So stark stiegen bis Mitte September 2025 die *Anklagen* wegen Angriffen auf Bundesbeamte, alle Behörden zusammen ([NPR, 10.10.2025](https://www.npr.org/2025/10/10/nx-s1-5565146/white-house-claims-more-than-1-000-rise-in-assaults-on-ice-agents-data-says-otherwise)). Koschi macht daraus „tägliche Angriffe“. *(Berichtigt am 29.12.2026.)* Methodisch sind beide Zahlen nicht direkt vergleichbar — unterschiedliche Zeiträume, unterschiedliche Definitionen von "Angriff".
 
 > [!success] Bestätigt — zwei US-Bürger in Minneapolis erschossen
 > **Renée Good** (37) wurde am 7. Januar 2026 von dem ICE-Agenten Jonathan Ross erschossen, **Alex Pretti** (37, Intensivpfleger der Veteranenbehörde) am 24. Januar 2026 von zwei Beamten der Grenzschutzbehörde CBP. Beide Fälle fielen in die Operation Metro Surge. *(Korrigiert am 17.10.2026: Die Namen standen hier zuvor in Transkript-Schreibweise und als „nicht verifizierbar“.)* Quellen: [Wikipedia — Killing of Renée Good](https://en.wikipedia.org/wiki/Killing_of_Ren%C3%A9e_Good) · [Wikipedia — Killing of Alex Pretti](https://en.wikipedia.org/wiki/Killing_of_Alex_Pretti)

@@ -389,7 +389,7 @@ erkennen; die taz bezieht das *„vor allem auf die Jugendproteste“* ([taz, 02
 342 Personenkontrollen, 52 Platzverweise und 16 Strafanzeigen bei 2.900 Einsatzkräften im Stadtgebiet. Poseck sagte,
 durch die Kontrollen habe *„offensichtlich ein weiterer Täter des 31. Oktobers dingfest gemacht werden“* können
 ([FAZ, 22.11.](https://www.faz.net/aktuell/rhein-main/frankfurt/gen-z-proteste-zehn-festnahmen-am-demo-freitag-in-frankfurt-accg-201706132.html)).
-Das ist seine Aussage, kein Ermittlungsergebnis. Amtliche Angaben zu den Tatverdächtigen vom 31.10. haben wir weiter
+Das ist seine Aussage, kein Ermittlungsergebnis. Neue amtliche Angaben zu den Tatverdächtigen vom 31.10. haben wir weiter
 nicht gefunden.
 
 *Zählung* (Stand 03.12., 11:21 Uhr): In der Woche 22.–28.11. stehen 7 Meldungen, 4 mit Gewalt, keine mit Forderung,
@@ -453,7 +453,7 @@ Den Bildungsgipfel, den die SPD-Fraktion verlangt hatte, haben wir weiter nicht 
 Selo verlangt *„Zusicherungen“* statt *„leere Versprechen“* (rbb24, 20.11.).
 
 *Faden 1.* Neue amtliche Angaben zu den Tatverdächtigen vom 31.10. haben wir seit dem 10.11. nicht gefunden, aus keiner
-Stadt. Vor dem 20.11. begründete Poseck das Großaufgebot damit, dass aus dem *„linksextremistischen Spektrum“* diesmal
+Stadt. *(Berichtigt am 29.12.: Die hessische Landesregierung nannte kurz vor dem 20.11. 99 Tatverdächtige, siehe Lagebild.)* Vor dem 20.11. begründete Poseck das Großaufgebot damit, dass aus dem *„linksextremistischen Spektrum“* diesmal
 noch stärker zu Gewalt mobilisiert worden sei (hessenschau, 21.11.).
 
 *Zählung* (Stand 21.11., 11:40 Uhr, der Samstag erst angebrochen): In der Woche 15.–21.11. stehen 65 Meldungen, 18 mit

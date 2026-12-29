@@ -33,7 +33,7 @@ tags:
 </details>
 
 > [!abstract] Worum es geht
-> Am 31. Oktober 2026 gingen nach Angaben der Veranstalter 120.000 junge Menschen in 34 Städten auf die Straße.
+> Am 31. Oktober 2026 gingen nach Angaben der Veranstalter 120.000 junge Menschen in mehr als 30 Städten auf die Straße.
 > Über ihre Forderungen wurde danach kaum noch gesprochen, nur noch über die Nacht. Dieses Panorama tut das
 > Gegenteil. Es nimmt die sechs Forderungen der Initiative „Gen Z regelt“ beim Wort, so wie sie auf ihrer
 > Website stehen, und schaut bei jeder nach: Was ist gemeint, wie steht es darum, und was hat die Politik
@@ -244,7 +244,7 @@ gehen auf unseren Rücken, während Großunternehmen weiter profitieren und Mill
 In dem Satz stecken zwei Fragen: die zwischen Arm und Reich und die zwischen Alt und Jung.
 
 **Wie es steht, zwischen Arm und Reich.** Die Vermögen in Deutschland sind ungleich verteilt wie seit Jahren
-(Gini 0,72), und das mittlere Vermögen ist zwischen 2021 und 2023 real gesunken
+(Gini 0,72 nach der Haushaltsbefragung, gut 0,76 nach den Verteilungsdaten der EZB), und das mittlere Vermögen ist zwischen 2021 und 2023 real gesunken
 ([Bundesbank](https://www.bundesbank.de/de/aufgaben/themen/bundesbank-studie-vermoegen-in-deutschland-steigen-nominal-gehen-aber-real-zurueck-ungleichheit-bleibt-unveraendert-954622)).
 2025 brachte die Erbschaft- und Schenkungsteuer den Rekord von 21,4 Milliarden Euro, getrieben von Übertragungen
 ab 20 Millionen Euro ([Destatis](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/08/PD26_306_736.html)).
@@ -427,7 +427,7 @@ Was gerade gebaut wird, ist aber konkret.
 
 | Vorhaben | Stand | Quelle |
 |---|---|---|
-| **IP-Adressen** drei Monate speichern, dazu „Quick Freeze“ | Gesetzentwurf, Anhörung am 07.10.2026 | [BT-Drs. 21/6581](https://dserver.bundestag.de/btd/21/065/2106581.pdf), [Bundestag](https://www.bundestag.de/dokumente/textarchiv/2026/kw41-pa-recht-ip-adressspeicherung-1221516) |
+| **IP-Adressen** drei Monate speichern, dazu „Quick Freeze“ | vom Bundestag beschlossen am 18.12.2026 | [Bundestag](https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328), [BT-Drs. 21/6581](https://dserver.bundestag.de/btd/21/065/2106581.pdf) |
 | **Gesichtsabgleich** mit Bildern aus dem Internet; Rechtsgrundlage für Analyseplattformen wie Palantir | Gesetzentwurf | [BT-Drs. 21/6806](https://dserver.bundestag.de/btd/21/068/2106806.pdf), [netzpolitik](https://netzpolitik.org/2026/rechtlich-fragwuerdig-bundesregierung-will-biometrische-fotofahndung-im-netz/) |
 | **Chatkontrolle** der EU: freiwilliges Scannen verlängert bis April 2028; Pflicht-Scannen privater Chats | Übergangsregel beschlossen, Dauerregel umstritten | [Euronews](https://de.euronews.com/2026/07/28/eu-verlaengert-chatkontrolle-streit), [netzpolitik](https://netzpolitik.org/2026/chatkontrolle-verhandlungen-eu-staaten-und-parlament-weiter-uneins/) |
 | **Social Media unter 13** grundsätzlich untersagt, abgestufte Regeln bis 18 | Eckpunkte des Kabinetts vom 14.10.2026, Gesetz soll folgen | [dpa/Volksstimme](https://www.volksstimme.de/panorama/social-media-unter-13-tabu-kabinett-plant-ubergangsregeln-4338836) |
@@ -540,9 +540,10 @@ werden weder im Programm noch in der Pressemitteilung genannt. Nach Arnsteins Le
 Wie es mit den Protesten weitergeht, verfolgt die
 [[Spuren/Gen-Z-regelt-und-was-danach-geregelt-wird|Spur]].
 
-Die Bundesschüler\*innenkonferenz, die sich vom Aufruf der Initiative ferngehalten hatte, ruft für den 20. November
+Die Bundesschüler\*innenkonferenz, die sich vom Aufruf der Initiative ferngehalten hatte, rief für den 20. November
 selbst zu einem Bildungsprotest in Berlin auf, mit zehn Forderungen und gemeinsam mit Fridays for Future Berlin, dem
 Bundeselternrat und der GEW ([BSK, 06.11.2026](https://bsk-bund.de/bundesschuelerinnenkonferenz-plant-bildungsprotest-in-berlin-gemeinsam-fuer-eine-bessere-schule/)).
+Es kamen rund 80 Menschen, angemeldet waren 5.000 ([rbb24, 20.11.](https://www.rbb24.de/panorama/beitrag/2026/11/berlin-jugend-demonstrationen-gen-z-regelt-schulstreik-gegen-wehrpflicht.html)).
 Rechte für Jugendgremien gibt es in einem Land schon: In Baden-Württemberg muss die Gemeinde Jugendliche beteiligen,
 eine Jugendvertretung hat Rede-, Anhörungs- und Antragsrecht ([§ 41a GemO BW](https://dejure.org/gesetze/GemO/41a.html)).
 Wie sie wirkt, ist kaum untersucht.

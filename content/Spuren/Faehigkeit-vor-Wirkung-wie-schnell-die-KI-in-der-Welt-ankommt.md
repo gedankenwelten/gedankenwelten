@@ -300,7 +300,7 @@ In der Cybersicherheit zwei ähnliche Kurven, gefundene gegen ausgenutzte Lücke
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte
-> - Wenn die Maschine 17 Stunden am Stück arbeiten kann, aber nur ein Fünftel echter Aufträge erledigt — *was genau
+> - Wenn die Maschine 17 Stunden am Stück arbeiten kann, aber nur gut zwei Fünftel echter Aufträge erledigt — *was genau
 >   misst dann die Zahl, die wir „Fähigkeit“ nennen?*
 > - Ein großer Teil der Nutzung ist privat und taucht in keiner Produktivitätsstatistik auf. *Ist eine Wirkung, die
 >   man nicht messen kann, eine kleinere Wirkung — oder nur eine andere?*

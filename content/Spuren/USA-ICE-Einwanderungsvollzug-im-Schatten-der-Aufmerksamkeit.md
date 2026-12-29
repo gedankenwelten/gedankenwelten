@@ -84,7 +84,7 @@ dem Schützen; die Zeile ist berichtigt.
 
 *Korrektur (18.12.):* Im Eintrag vom 17.09. und in der Fortschreibung vom 26.09. hieß es, Castro sei am 16.09. als erster Beamter aus Metro Surge in Haft gekommen. Das stimmt nicht: Agenten des Generalinspekteurs im Heimatschutzministerium hatten ihn schon am 29.05. in Texas festgenommen, dort saß er bis zum 27.08., und Gregory Morgan hatte sich am 21.05. im Hennepin County Jail gestellt ([MPR, 29.05.](https://www.mprnews.org/story/2026/05/29/ice-agent-charged-shooting-wounding-man-minneapolis-arrested-texas), [MPR, 17.09.](https://www.mprnews.org/story/2026/09/17/ice-agent-christian-castro-charged-shooting-operation-metro-surge-arrested-minneapolis), [FOX 9, 21.05.](https://www.fox9.com/news/ice-agent-charged-highway-62-gun-incident-surrenders-hennepin-county)). Beide Stellen sind berichtigt.
 
-**Deutung:** Der Befund „bisher null strafrechtliche Konsequenz“ hat seinen ersten Gegenfall bei einem Toten, elf Monate
+**Deutung:** Der Befund, dass kein tödlicher Schuss strafrechtliche Folgen hatte, hat seinen ersten Gegenfall, elf Monate
 danach. Die Konsequenz kommt von einem Bundesstaat, nicht aus Washington, und sie stützt sich
 neben Passantenvideos auf die Kameras der eigenen Kollegen, die der Bund erst nach einer Klage Minnesotas herausgab. Das ist eine Bremse, die greift, und sie greift genau an der Stelle, die die These offen ließ: Sie
 trifft einen Einzelnen, nicht die Richtung des Vollzugs. An den Bedingungen der Spur (Haftzahlen, Profiling vor Gericht,
@@ -421,7 +421,8 @@ Daten nicht prüfen, und der neue Kongress zählt erst, wenn er etwas tut, nicht
 
 ### 2026-10-11 — Marble Hill: die Kamera lief, der Film bleibt im Haus (Konfidenz unverändert 84 %)
 
-**Befund:** *(1) Der achte Fahrzeug-Fall, der erste in New York, der erste mit einem Kind im Wagen.* Am
+**Befund:** *(1) Der achte Fahrzeug-Fall, der erste in New York, der erste mit einem Kind im Wagen.* *(Berichtigt am 29.12.2026: Es ist der achte Fall unserer
+Reihe, die eine Auswahl ist, und der zweite mit einem Kind im Wagen. Auch Guerreros dreijährige Tochter saß im Juli auf der Rückbank.)* Am
 **Donnerstag, 08.10.**, kurz nach 16 Uhr, in **Marble Hill** (verwaltet von Manhattan, auf Bronx-Boden)
 schoss ein ICE-Beamter siebenmal auf den Wagen von **Oscar Belgal**, 28, aus der Dominikanischen Republik.
 Ein Schuss traf ihn unterhalb des linken Ohrs am Hals. Hinten im Auto saß sein **fünfjähriger Sohn**, er
@@ -531,7 +532,8 @@ erscheint, und was die Oktoberzahlen zeigen.
 Öffentlichkeit haben!"*), das drei Meldungen der Woche zusammenlegt. Nachgeprüft trägt jede davon für
 sich — und eine vierte, die im Video nur als Anekdote vorkommt.
 
-*(1) Der siebte Fahrzeug-Fall, der erste mit einem Überlebenden.* Am **Sonntag, 20.09.**, kurz vor 13 Uhr,
+*(1) Der siebte Fahrzeug-Fall, der erste mit einem Überlebenden.* *(Berichtigt am 29.12.2026: der erste Überlebende in unserer Reihe. Das Register der
+[[Spuren/ICE-ist-die-Wuerde-des-Menschen-antastbar|Schwester-Spur]] führt schon vorher sechs Fälle, in denen Menschen Schüsse auf ihr Auto überlebten.)* Am **Sonntag, 20.09.**, kurz vor 13 Uhr,
 schoss ein ICE-Beamter im Norden von **Austin** auf **Wilber Rafael Garces Perez**, 28, Venezolaner,
 unterwegs mit einer DoorDash-Lieferung. Nach Darstellung seiner Anwältin Kate Lincoln-Goldfinch hatte ein
 nicht gekennzeichneter ICE-Pick-up seinen Wagen zweimal seitlich gerammt; Stadtrat Mike Siegel spricht von
@@ -629,7 +631,8 @@ Verbergen. Die Regierung zeigt ihre Zahlen, wo sie ihrem Publikum gefallen, und 
 Rechenschaft kosten würden — Unsichtbarkeit ist hier kein Zustand, sondern eine Wahl des Publikums.
 **(6)** Zum Anlass selbst: Das Video vermischt Festnahmen und Abschiebungen. *„Die Abschiebungen sind
 aktuell auf Rekordniveau"* stimmt nicht — Rekord sind die Festnahmen, die Abschiebungen liegen seit Mai
-flach bei rund 1.200 pro Tag (Eintrag 17.09.). Der eingespielte CBS-Clip ist von Anfang August: Die
+flach bei rund 1.200 pro Tag (Eintrag 17.09.). *(Nachtrag 29.12.: Das galt bis August. Für das ganze Haushaltsjahr meldete das Ministerium im
+November auch bei den Abschiebungen einen Rekord → Eintrag 15.11.)* Der eingespielte CBS-Clip ist von Anfang August: Die
 „46.000" sind die Einbuchungen in Haft im **Juli**, in Haft saßen damals rund **68.000**, unter dem
 Januar-Rekord von über 70.000. Und Koschis Satz, ein illegaler Grenzübertritt sei nur eine
 Ordnungswidrigkeit, ist falsch: Die erste unerlaubte Einreise ist nach 8 U.S.C. § 1325 ein Bundesvergehen.
@@ -990,7 +993,7 @@ eine *Bewertung*, kein Verfahrensausfall.
 ### 2026-07-15 — Der Fall Guerrero: der vierte Fahrzeug-Fall, sechs Tage nach dem dritten (Konfidenz 72 % → 74 %)
 
 **Befund:** Am 13.7.2026 gegen 7 Uhr morgens erschoss ein ICE-Agent in **Biddeford, Maine**, den
-26-jährigen **Joan Sebastian Guerrero** — laut Maine Immigrant Rights Coalition arbeitsberechtigt mit
+25-jährigen **Joan Sebastian Guerrero** — laut Maine Immigrant Rights Coalition arbeitsberechtigt mit
 Social Security Number, auf dem Weg zur Arbeit, seine **dreijährige Tochter auf der Rückbank**. ICE
 rammte sein Auto; verfügbare Aufnahmen und Zeugen sprechen für einen Schuss auf ein *stehendes*
 Fahrzeug. **Wieder keine Bodycams, wieder nicht die Zielperson** — das DHS-Statement räumt selbst ein,
@@ -1026,7 +1029,8 @@ das Gegenteil eines rechtsfreien Raums — ob sie Konsequenzen erzeugen, ist der
 Arbeitserlaubnis). DHS erklärte binnen Stunden, er habe sein Fahrzeug „als Waffe" eingesetzt —
 Notwehr. Es ist die **dritte identische Begründung binnen sechs Monaten** nach Renée Good (7.1.,
 Minneapolis, US-Bürgerin) und Alex Pretti (24.1., Minneapolis, US-Bürger), jeweils gegen Video-/
-Zeugenlage. Belastende Details: Schuss in die *rechte* Bauchseite (schwer vereinbar mit
+Zeugenlage. *(Berichtigt am 29.12.2026: Pretti war zu Fuß, bei ihm berief sich die Regierung auf seine Pistole. „Fahrzeug als Waffe“ hieß es
+bis dahin bei Good und Salgado.)* Belastende Details: Schuss in die *rechte* Bauchseite (schwer vereinbar mit
 „frontal überfahren"), **keine Bodycams** im Einsatz, kein offizielles Video veröffentlicht, ein
 unabhängiger Analyst liest aus der Überwachungskamera eher ein Rammen *durch* den ICE-SUV; laut
 CNN/NYT war Salgado **nicht einmal das Ziel** (Van-Verwechslung mit zwei Gesuchten), die Familie
@@ -1109,6 +1113,9 @@ Trägt er irgendwann eine eigene These mit eigener Falsifikation, wird er zur ei
 
 **Das Fahrzeug-Muster — sechs Tote, zwei Überlebende, ein Drehbuch** *(erweitert 15.07.2026 nach Tiefen-Sweep; Austin nachgetragen 26.09.2026, Marble Hill 11.10.2026)*:
 
+*Zusatz vom 29.12.2026: Diese Reihe ist eine Auswahl, keine Zählung. Pretti gehört als tödlicher Schuss dazu, saß aber nicht im Auto; Schüsse auf
+Autos, die niemanden töteten, fehlen vor Austin ganz. Vollständiger ist das Register der [[Spuren/ICE-ist-die-Wuerde-des-Menschen-antastbar|Schwester-Spur]].*
+
 | Datum | Ort | Opfer | Status | Zielperson? | Bodycam | Behörden-Formel |
 |---|---|---|---|---|---|---|
 | 15.03.2025 | South Padre Island, TX | Ruben Ray Martinez | **US-Bürger** | — (Polizei-Assist) | **ja — widerlegt Version** | „wollte Agenten überfahren" / Notwehr |
@@ -1139,7 +1146,10 @@ Trägt er irgendwann eine eigene These mit eigener Falsifikation, wird er zur ei
    *(Fortgeschrieben 11.10.2026: Marble Hill bringt eine dritte Form. Die Kamera lief, Mullin bestätigt es
    selbst, aber die Aufnahme liegt bei der Behörde, die über HSI gegen sich selbst ermittelt. Nach
    Martinez' elf Monaten ist der Prüfpunkt jetzt, wann sie erscheint.)*
-5. **Bisher null strafrechtliche Konsequenz** (Stand 28.08.2026) — im einzigen abgeschlossenen
+   *(Berichtigt 29.12.2026: Nach der Anklageschrift im Fall Pretti trugen dort alle Beamten außer dem Schützen eine Kamera. Bis Juli
+   sind es also drei Fälle mit und drei ohne Kamera, und die Mordanklage stützt sich auf diese Aufnahmen und Videos von Passanten.)*
+5. **Bis dahin keine Anklage in einem Todesfall** (Stand 28.08.2026; wegen nicht tödlicher Gewalt waren seit April und Mai zwei Beamte
+   angeklagt, hier stand bis zum 29.12.2026 „null strafrechtliche Konsequenz“) — im einzigen abgeschlossenen
    Verfahren (Martinez) lehnte die Grand Jury die Anklage ab, *trotz* widersprechender Bodycam. Sieben
    Monate nach Pretti sagt seine Familie, sie erfahre bis heute nichts über den Ermittlungsstand; das
    DOJ verweist auf Standardprotokoll.
@@ -1257,7 +1267,7 @@ sich wieder schließt.
 >   Anwalts-Version; das Laborergebnis entscheidet, und ein Drogen-Befund würde hier prominent
 >   nachgetragen. Konfidenz nur +1, weil beide Entwicklungen die *sichtbarste* Zone der Spur
 >   betreffen — der Unsichtbarkeits-Kern bekommt diese Woche keinen neuen Beleg.
-> - **17.09.2026:** Der Wachpunkt dieser Spur — *„Wenn Gerichte tatsächlich wirksam bremsen, muss das hier so prominent stehen wie die Übergriffe"* — ist heute zum ersten Mal fällig geworden, und zwar dreifach in zehn Tagen: die Verfügung vom 16.09., die neunte Appellate-Niederlage am 10.09., die erste tatsächliche Inhaftierung eines Beamten am 16.09. Beim Lesen war der erste Impuls, sie als Einzelfälle einzusortieren und weiterzuziehen — jede der drei lässt sich relativieren, und die Relativierungen stimmen sogar. Genau darin liegt die Gefahr: Eine These, für die jede Bremse ein Einzelfall und jede Festnahme ein Muster ist, prüft nichts mehr. Deshalb stehen die drei in der Deutung und nicht in einer Fußnote, und deshalb bewegt sich die Konfidenz nicht nach oben, obwohl die Eskalationsseite so gut belegt ist wie nie. **Der Teilsatz, der ab jetzt auf dem Prüfstand steht, ist nicht „es eskaliert", sondern „die Gerichte verlangsamen nur".** Was ihn entscheidet, ist der Circuit Split beim Supreme Court — und dessen Ausgang darf nicht vorweggenommen werden, in keine Richtung. *Zweiter Punkt:* Die Zahlen, auf denen diese Spur ruht, kommen für August und September ausschließlich vom DHS selbst; die unabhängige Datenfreigabe endet am 06.08. Eine Spur über Unsichtbarkeit, die sich auf die Selbstauskunft der beobachteten Behörde stützt, hat ein Problem, auch wenn die Richtung stimmt. Das gehört benannt, bevor es jemand anderes tut.
+> - **17.09.2026:** Der Wachpunkt dieser Spur — *„Wenn Gerichte tatsächlich wirksam bremsen, muss das hier so prominent stehen wie die Übergriffe"* — ist heute zum ersten Mal fällig geworden, und zwar dreifach in zehn Tagen: die Verfügung vom 16.09., die neunte Appellate-Niederlage am 10.09., die erste tatsächliche Inhaftierung eines Beamten am 16.09. *(berichtigt 18. und 29.12.: Castro saß schon seit dem 29.05. in Haft, Morgan stellte sich am 21.05.)* Beim Lesen war der erste Impuls, sie als Einzelfälle einzusortieren und weiterzuziehen — jede der drei lässt sich relativieren, und die Relativierungen stimmen sogar. Genau darin liegt die Gefahr: Eine These, für die jede Bremse ein Einzelfall und jede Festnahme ein Muster ist, prüft nichts mehr. Deshalb stehen die drei in der Deutung und nicht in einer Fußnote, und deshalb bewegt sich die Konfidenz nicht nach oben, obwohl die Eskalationsseite so gut belegt ist wie nie. **Der Teilsatz, der ab jetzt auf dem Prüfstand steht, ist nicht „es eskaliert", sondern „die Gerichte verlangsamen nur".** Was ihn entscheidet, ist der Circuit Split beim Supreme Court — und dessen Ausgang darf nicht vorweggenommen werden, in keine Richtung. *Zweiter Punkt:* Die Zahlen, auf denen diese Spur ruht, kommen für August und September ausschließlich vom DHS selbst; die unabhängige Datenfreigabe endet am 06.08. Eine Spur über Unsichtbarkeit, die sich auf die Selbstauskunft der beobachteten Behörde stützt, hat ein Problem, auch wenn die Richtung stimmt. Das gehört benannt, bevor es jemand anderes tut.
 > - **26.09.2026:** Der Anlass war diesmal ein Video, das auf meiner Seite steht — ein Einwanderer, der
 >   seinem deutschen Publikum zeigt, worauf man sich mit einem solchen System einlässt. Genau deshalb zuerst
 >   gegen die Quelle geprüft, nicht mit ihr: Drei ihrer Sätze halten nicht (Abschiebungs-„Rekord", ein

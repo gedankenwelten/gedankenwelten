@@ -233,7 +233,7 @@ Das Register der Spur hielt fest, dass in keinem Todesfall ein Beamter angeklagt
 
 ### → [[Spuren/USA-ICE-Einwanderungsvollzug-im-Schatten-der-Aufmerksamkeit|Spur: USA und ICE — Einwanderungsvollzug im Schatten der Aufmerksamkeit]]
 
-Die Spur beschreibt das Muster, nach dem die Rechtfertigung von der Situation zur Person wandert, wenn die Notwehr-Version zerfällt; das Video vom 13. Januar ist der nächste Schritt dieser Bewegung. Und ihr Befund „bisher null strafrechtliche Konsequenz“ hat mit Ochoa seinen ersten Gegenfall bei einem Toten. Bemerkenswert ist, woher ein Teil der Beweise kommt: aus den Kameras der Kollegen, die der Bund erst im Juli herausgab, nachdem Minnesota im März auf die Beweise geklagt hatte.
+Die Spur beschreibt das Muster, nach dem die Rechtfertigung von der Situation zur Person wandert, wenn die Notwehr-Version zerfällt; das Video vom 13. Januar ist der nächste Schritt dieser Bewegung. Und ihr Befund, dass kein tödlicher Schuss strafrechtliche Folgen hatte, hat mit Ochoa seinen ersten Gegenfall. Bemerkenswert ist, woher ein Teil der Beweise kommt: aus den Kameras der Kollegen, die der Bund erst im Juli herausgab, nachdem Minnesota im März auf die Beweise geklagt hatte.
 
 ### → [[Zeitgeist/Al Jazeera — Stephen Millers Krieg#Quote, Befehl, Immunität was ein Apparat aus gewöhnlichen Beamten macht|Al Jazeera — Stephen Millers Krieg]]
 

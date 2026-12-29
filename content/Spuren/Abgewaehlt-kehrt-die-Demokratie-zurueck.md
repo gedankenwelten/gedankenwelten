@@ -19,7 +19,7 @@ review-takt: 21-tage
 eroeffnet: 2026-10-28
 aktualisiert: 2026-12-25
 presseschau_aktualisiert: 2026-12-28
-description: "Ungarn und Serbien haben ihre Autoritären abgewählt, Brasilien hat ihre Rückkehr knapp verhindert. Der leichtere Teil ist geschafft. Gelingt der Rückbau, ohne das Werkzeug des Vorgängers?"
+description: "Ungarn und Serbien haben ihre Autoritären abgewählt, Brasilien hat ihre Rückkehr knapp verhindert, in Israel ist Netanjahu abgelöst. Der leichtere Teil ist geschafft. Gelingt der Rückbau, ohne das Werkzeug des Vorgängers?"
 raetsel: "Der Schlüssel, der die Tür verschloss, passt auch, um sie zu öffnen. Wer ihn dreht, hält ihn danach in der Hand."
 ---
 
@@ -40,7 +40,8 @@ raetsel: "Der Schlüssel, der die Tür verschloss, passt auch, um sie zu öffnen
 > Jahren, am 25. Oktober räumte Vučić die Niederlage gegen eine Liste ein, die aus Studentenprotesten entstand, am
 > selben Tag schlug Lula Flávio Bolsonaro in der Stichwahl. In Ungarn und Serbien hatten die Amtsinhaber Medien,
 > Justiz und Verwaltung weitgehend auf ihrer Seite und verloren trotzdem. In Brasilien scheiterte das 2022 abgewählte
-> Lager mit dem Versuch zurückzukommen, um gut drei Prozentpunkte. Die Wahl funktioniert also noch. Diese Spur
+> Lager mit dem Versuch zurückzukommen, um gut drei Prozentpunkte. Im Dezember kam Israel dazu, dort ist Netanjahu seit
+> dem 10. Dezember abgelöst. Die Wahl funktioniert also noch. Diese Spur
 > fragt, was danach kommt: ob die Gewinner den Staat zurückbauen können, ohne dabei das Werkzeug ihrer Vorgänger zu
 > benutzen, und ob die Abgewählten wiederkommen.
 
@@ -412,6 +413,10 @@ die erste Runde gewonnen. Abgewählt ist nicht verschwunden.
 > **höchstens einer** einen Rückbau, der hält und dabei die Regeln achtet, an denen er den Vorgänger gemessen hat.
 > Gemessen wird am Bericht des Demokratie-Instituts V-Dem in Göteborg, der im Frühjahr 2029 erscheint.
 
+*Zusatz vom 29.12.2026: So steht die These seit der Eröffnung am 28.10. Seit dem 22.12. ist Israel der vierte Fall. Damit gilt der
+Maßstab, den wir am 28.10. für diesen Fall festgelegt haben: Wir lägen richtig, wenn höchstens zwei der vier Länder es schaffen,
+und falsch, wenn drei oder alle vier es schaffen.*
+
 Ernst Gelegs hat den Unterschied vor der Ungarn-Wahl auf zwei Wörter gebracht: Regierungswechsel und Regimewechsel
 (→ [[Zeitgeist/Ernst Gelegs — Ist das Regime Orbán am Ende#Ausblick: Regimewechsel oder Lame Duck?|Gelegs]]).
 Ein Regierungswechsel ist an einem Wahlabend vorbei. Ein Regimewechsel dauert Jahre, und unterwegs kann er
@@ -481,13 +486,13 @@ Bolsonaros gerichtlich gedeckt bleiben und nicht zum Werkzeug gegen die Oppositi
 
 **Wir lägen richtig**, wenn bis zum Frühjahr 2029 höchstens eines der drei Länder alles erfüllt, was hier für es steht.
 Stillstand zählt als nicht gelungen.
-**Wir lägen falsch**, wenn zwei oder alle drei es schaffen. Dann hätten Nord und Kollegen recht, und die Abwahl wäre
+**Wir lägen falsch**, wenn zwei oder alle drei es schaffen *(seit dem 22.12. mit Israel: drei oder alle vier)*. Dann hätten Nord und Kollegen recht, und die Abwahl wäre
 mehr gewesen als der leichtere Teil.
 **Die Frage erledigt sich**, wenn ein Ereignis von außen sie überholt, etwa ein Krieg, ein Staatsstreich oder ein
 Bruch der Koalition aus Gründen, die mit dem Rückbau nichts zu tun haben, oder wenn V-Dem seine Einteilung so ändert,
 dass sich nicht mehr vergleichen lässt. Dann setzen wir die Spur auf „kalt“.
 
-**Israel könnte ein vierter Fall werden.** Es kommt dazu, wenn nach dem amtlichen Ergebnis (erwartet am 04.11.2026)
+**Israel könnte ein vierter Fall werden.** *(Stand 22.12.: Die Bedingung ist erfüllt, Israel ist dazugekommen, siehe Verlauf.)* Es kommt dazu, wenn nach dem amtlichen Ergebnis (erwartet am 04.11.2026)
 eine Regierung ohne Netanjahu gebildet wird. Geschafft hat Israel den Rückbau, wenn die neue Regierung die
 Justizreform zurücknimmt, ohne ihrerseits das Gremium zu besetzen, das die Richter wählt. Mit Israel gälte: Wir lägen
 richtig, wenn höchstens zwei der vier Länder es schaffen. Ob Israel überhaupt in diese Reihe gehört, ist strittig
@@ -575,7 +580,7 @@ brasilianische Wahlgericht (TSE) im Dezember · neue Vetos in Polen · die Umfra
 Aus den Fällen zeichnet sich eine Abfolge ab, die man prüfen kann: **Abwahl → Anerkennung → Übergabe → Rückbau →
 Rückkehr?** Serbien steht bei der Übergabe, Ungarn im Rückbau. Brasilien hat eine Rückkehr knapp abgewehrt und streitet nun um die
 Anerkennung, Polen steht bei der
-Frage der Rückkehr. Wenn die Spur trägt, wird sie zeigen, an welcher Stufe die Fälle hängen bleiben, und ob es immer
+Frage der Rückkehr. Israel, seit dem 22.12. dabei, steht am Anfang des Rückbaus. Wenn die Spur trägt, wird sie zeigen, an welcher Stufe die Fälle hängen bleiben, und ob es immer
 dieselbe ist.
 
 ---

@@ -337,7 +337,7 @@ In **Venezuela** nahm eine US-Razzia am 03.01.2026 Präsident Maduro fest; Inter
 
 ## Die These
 
-> **Was wir vermuten** (unsere Einschätzung: 45 %, zuletzt geprüft 22.12.2026): In den großen Konflikten dieser Jahre ziehen die Großmächte den Rahmen
+> **Was wir vermuten** (unsere Einschätzung: 45 %, zuletzt geprüft 28.12.2026): In den großen Konflikten dieser Jahre ziehen die Großmächte den Rahmen
 > wieder untereinander. Die Betroffenen sitzen inzwischen oft am Tisch, aber sie verhandeln über ein Gerüst, das andere
 > vorher gesetzt haben, und ihr Platz hängt davon ab, ob sie den Großen gerade nützen.
 >

@@ -41,7 +41,7 @@ Im März 2026 berichtet NIUS empört über ein „luxuriöses", steuerfinanziert
 
 Im Juli 2026, nach dem Sechsfachmord von Stade, präsentiert NIUS „exklusive Recherchen" über die angebliche Mitbewohnerin des Tatverdächtigen — mit verpixeltem Foto und so vielen identifizierenden Details, dass Nutzer auf X unverpixelte Bilder posten und sich Folter ausmalen. Die Frau hat mit dem Fall nichts zu tun; NIUS hatte zwei Namensgleiche verwechselt. Die „Richtigstellung": ein Absatz am Artikelende mit einer Entschuldigung, den der Anwalt der Frau für unzureichend hält ([[Topfvollgold — Mordfall Stade und das Versagen von NiUS]]).
 
-Und schon 2023 hatte BILD vorgemacht, was ein einzelnes erfundenes Wort vermag: Der „Heizungshammer" — eine Kampagne aus Falschbehauptungen und Angstszenarien — beschädigte ein Bundesgesetz so nachhaltig, dass am Ende auch seine 65-Prozent-Pflicht fällt ([[Heizungshammer — wie ein erfundenes Wort ein Gesetz kippte]]).
+Und schon 2023 hatte BILD vorgemacht, wie weit ein einzelnes erfundenes Wort kommt: Der „Heizungshammer" — eine Kampagne aus Falschbehauptungen und Angstszenarien — begleitete ein Bundesgesetz, bis am Ende auch seine 65-Prozent-Pflicht fällt; wie viel daran die Kampagne hat und wie viel Lobbyarbeit und Koalitionsstreit, lässt sich nicht trennen ([[Heizungshammer — wie ein erfundenes Wort ein Gesetz kippte]]).
 
 Drei Fälle, ein Bauplan: Ein empörender Verdacht wird als Gewissheit erzählt, die Zielscheibe hat meist Migrationsgeschichte oder ein grünes Parteibuch, die Empörung läuft mit voller Reichweite durch das Verstärkernetz aus Portalen, Influencern und AfD-Accounts — und wenn die Geschichte platzt, kommt die Korrektur spät oder leise und erreicht viele nicht mehr, die das Geschrei erreicht hat.
 

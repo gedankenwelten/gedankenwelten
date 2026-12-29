@@ -138,7 +138,7 @@ Jede Ebene verstärkt die nächste. Unersetzlichkeit ist das Endziel: Wenn Palan
 Bria dokumentiert, wie das Modell bereits nach Europa exportiert wird:
 
 - **UK**: NHS Palantir Federated Data Platform (£330M, 50+ Mio. Patientendaten); £1,5Mrd MoD-Partnerschaft
-- **Deutschland**: Bundeswehr nutzt Palantir Gotham; Anduril+Rheinmetall JV für autonome Drohnen (Barracuda, Fury); Stark Defense (finanziert von Thiel, 8VC, In-Q-Tel/CIA) — €269M Bundeswehr-Vertrag
+- **Deutschland**: Bundeswehr nutzt Palantir Gotham *(nach neueren Berichten national nicht, über die NATO aber Palantirs Maven → [[#Faktencheck|Faktencheck]])*; Anduril+Rheinmetall JV für autonome Drohnen (Barracuda, Fury); Stark Defense (finanziert von Thiel, 8VC, In-Q-Tel/CIA) — €269M Bundeswehr-Vertrag
 - **Frankreich**: Palantir im Innenministerium für Anti-Terror-Analytik
 - **Italien**: Starlink-Vertrag (€1,5Mrd für Militär/Regierung) — nach parlamentarischem Druck gestoppt, Abhängigkeit bleibt
 - **Ukraine**: Palantir MetaConstellation für Zielerfassung; Starlink als Schlachtfeld-Kommunikation
@@ -157,6 +157,10 @@ Bria dokumentiert, wie das Modell bereits nach Europa exportiert wird:
 
 > [!success] Bestätigt
 > Finanzielle Größenordnungen: \$22.45B/yr Staatsausgaben an diese Unternehmen, \$1.58T Gesamtbewertungen, \$120.4B VC-Assets — aus öffentlichen Quellen aggregiert.
+
+> [!warning] Überholt oder zu weit — „Bundeswehr nutzt Palantir Gotham“
+> Einen Beleg dafür haben wir nicht gefunden. Für ihre eigene Datencloud lehnt die Bundeswehr Palantir ab: „Das sehe ich momentan überhaupt nicht“, sagte Vizeadmiral Thomas Daum, der Inspekteur des Cyber- und Informationsraums, im April 2026. Unvorstellbar sei, Mitarbeiter der Firma an den nationalen Datenbestand zu lassen. In der NATO ist Palantirs Maven im Einsatz, „und das nutzen wir auch“. *(Ergänzt am 29.12.2026.)*
+> Quelle: [CIO](https://www.cio.de/article/4164117/veto-gegen-palantir-bundeswehr-verbannt-us-software-aus-ki-cloud.html) · [Correctiv, 19.05.2026](https://correctiv.org/aktuelles/gesellschaft-2/2026/05/19/die-abkehr-von-palantir-hat-begonnen/)
 
 > [!warning] Vereinfacht / Nicht eindeutig belegt
 > Die Darstellung Thiels als zentraler „Architect" des gesamten Netzwerks: Thiel ist zweifellos zentral, aber das Netzwerk hat mehrere unabhängige Machtzentren. Die radiale Visualisierung unterschätzt die Eigendynamik der Akteure.

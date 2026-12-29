@@ -69,6 +69,7 @@ Der Bundesrat hat am 18.12. eine Entschließung angenommen, die eine Bund-Lände
 Verbotsverfahrens fordert; Sachsen-Anhalt und Bayern stimmten dagegen, Hessen und Sachsen enthielten sich.
 Bundesinnenminister Dobrindt schlägt laut *Bild* stattdessen ein Gremium aus sechs Richtern vor
 ([DerWesten, Liveblog 18.12.](https://www.derwesten.de/politik/bundesrat-liveticker-18-dezember-2026-afd-verbot-pflegereform-id302219772.html)).
+*(Nachtrag 29.12.: Kanzler Merz lehnte die Arbeitsgruppe am 22.12. ab, [ZDFheute](https://www.zdfheute.de/politik/deutschland/bund-laender-arbeitsgruppe-afd-verbotsverfahren-merz-100.html).)*
 Eingesetzt ist bisher keines von beiden; ob die Mails dort herangezogen werden, wie Justizministerin Hubig es im November
 wollte (→ 08.11.), ist offen. Neue Fälschungen angeblicher Leak-Mails sind nicht bekannt geworden.
 

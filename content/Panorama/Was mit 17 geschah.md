@@ -101,7 +101,7 @@ Und Baberowski, der Schüler mit der Kreide, sitzt Jahre später in Göttingen i
 
 [[DenkerVita/Götz Aly|Götz Aly]] verfolgt als Schüler die NS-Prozesse der sechziger Jahre, kauft die Gutachten des Instituts für Zeitgeschichte und geht in München zu den Vorträgen von Fritz Bauer: *„Also das war mir alles nah.“* Was er werden will, steht schon fest: *„Historiker. Das habe ich auch in alle Fragebögen … in der Schule reingeschrieben“* ([Gespräch, ▶ 3:50](https://www.youtube.com/watch?v=86Ljg_-KeIo&t=230)).
 
-[[DenkerVita/Sergey Lagodinsky|Sergey Lagodinsky]] wächst in Astrachan an der Wolga auf und kommt um 1990 als Austauschschüler in die USA. Was ihn dort umwirft, sind nicht die vollen Regale: *„Als ich in die USA gegangen bin, da war ich 16-jährig, für mich war das wirklich eine Offenbarung, nicht so sehr, wie viele Lebensmittel in den Geschäften da waren, sondern als ich erfahren habe über die Theorien von Freud“* ([Körber-Gespräch, ▶ 13:22](https://www.youtube.com/watch?v=0RhHezPZ3PQ&t=802)). Dass eine Gesellschaft über sich selbst nachdenkt, hielt er danach für den Unterschied ums Ganze.
+[[DenkerVita/Sergey Lagodinsky|Sergey Lagodinsky]] wächst in Astrachan an der Wolga auf und geht um 1992 für einen Aufenthalt in die USA. Was ihn dort umwirft, sind nicht die vollen Regale: *„Als ich in die USA gegangen bin, da war ich 16-jährig, für mich war das wirklich eine Offenbarung, nicht so sehr, wie viele Lebensmittel in den Geschäften da waren, sondern als ich erfahren habe über die Theorien von Freud“* ([Körber-Gespräch, ▶ 13:22](https://www.youtube.com/watch?v=0RhHezPZ3PQ&t=802)). Dass eine Gesellschaft über sich selbst nachdenkt, hielt er danach für den Unterschied ums Ganze.
 
 > [!question] Weitergedacht
 > Ein Bild, ein Vortrag, eine Schulstunde über Freud. *Was ruft, kommt selten laut. Wie hört man es, wenn ringsum alles lauter ist?*
@@ -146,7 +146,7 @@ Keiner von ihnen wusste mit 17, wohin er geht. Einige haben es geglaubt, Tilo Ju
 | Tilo Jung | 16/17 | Pakete für Soldaten, Scham, Seitenwechsel | [[DenkerVita/Tilo Jung\|Vita]] |
 | Thich Nhat Hanh | 16 | Eintritt ins Kloster | [[DenkerVita/Thich Nhat Hanh\|Vita]] |
 | Götz Aly | Schüler | Fritz Bauers Vorträge, „Historiker“ in jedem Fragebogen | [[DenkerVita/Götz Aly\|Vita]] |
-| Sergey Lagodinsky | ~16 | Austausch in die USA, Freud | [[DenkerVita/Sergey Lagodinsky\|Vita]] |
+| Sergey Lagodinsky | ~16 | Aufenthalt in den USA, Freud | [[DenkerVita/Sergey Lagodinsky\|Vita]] |
 | Immanuel Kant | 13 | Tod der Mutter | [[DenkerVita/Immanuel Kant\|Vita]] |
 | Niklas Luhmann | 16 | Luftwaffenhelfer, Gefangenschaft | [[DenkerVita/Niklas Luhmann\|Vita]] |
 | Malala Yousafzai | 11–17 | Blog, Anschlag, Rede, Nobelpreis | [[DenkerVita/Malala Yousafzai\|Vita]] |
