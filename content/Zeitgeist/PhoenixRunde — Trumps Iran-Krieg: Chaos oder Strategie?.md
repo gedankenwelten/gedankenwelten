@@ -301,7 +301,7 @@ Reinhard Heinisch sieht Trumps eigentliches Problem in zwei gebrochenen Versprec
 
 ### → [[KoshiPolitik — Das perfide Spiel: Schuldzuweisungen in Trumps Amerika]]
 
-Was Kormbaki in der Runde nur anreißt, zeigt Koschi in Bildern: Trump sucht in Hegseth schon den Schuldigen, und Hegseth sagt, man verhandle mit Bomben. Für Kormbaki ist das der Widerspruch eines Präsidenten, der keine Spielzüge mehr im Kopf hat.
+Was Kormbaki in der Runde nur anreißt, zeigt Koschi in Bildern: Trump erinnert daran, dass Hegseth den Krieg als Erster gewollt habe, was Koschi als Schuldzuweisung versteht, und Hegseth sagt, man verhandle mit Bomben. Für Kormbaki ist das der Widerspruch eines Präsidenten, der keine Spielzüge mehr im Kopf hat.
 
 ### → [[Claudia Kemfert — Ist die Abhängigkeit vom Öl unser Untergang? (Der Standard)]]
 

@@ -6087,6 +6087,7 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Vortrag / Video** | [Das perfide Spiel! Wer schiebt die Schuld wem in die Schuhe?](https://www.youtube.com/watch?v=qcXEpzzsjy4) |
 | **Notiz** | [[Zeitgeist/KoshiPolitik — Das perfide Spiel: Schuldzuweisungen in Trumps Amerika]] |
 | **Transkript** | `Gedankenwelten/Transkripte/KoshiPolitik_PerfideSpiel_Transkript.txt` |
+| **Dazu** | [Tara Palmeri](https://www.tarapalmeri.com/p/exclusive-theres-zero-confidence) · [The Atlantic](https://www.theatlantic.com/national-security/2026/11/trump-advisers-iran-war/689247/) · [Dewan & Dowding 2005](https://doi.org/10.1111/j.0092-5853.2005.00109.x) · [González-Bustamante 2026](https://doi.org/10.1093/poq/nfaf061) |
 
 ---
 

@@ -200,7 +200,7 @@ Die Vorlage-Anhörung: Bondi vor dem House Judiciary als Bühne statt Prüfung �
 
 ### → [[KoshiPolitik — Das perfide Spiel: Schuldzuweisungen in Trumps Amerika]]
 
-Der begriffliche Zwilling zur „Massenvernichtungswaffe der Ablenkung": mehrere Krisen gleichzeitig, Verantwortung im Sekundentakt verschoben — dieselbe Mechanik, die Schiff hier benennt, dort am Fallmaterial durchgespielt.
+Ein Tag im März, an dem Börsenwetten, Flughafenchaos und Krieg gleichzeitig Schlagzeilen machen. Koschi geht sie der Reihe nach durch und fragt jedes Mal, wer die Schuld hat und wem sie zugeschoben wird.
 
 ### → [[MONITOR — Trumps Milliarden mit der Praesidentschaft]]
 

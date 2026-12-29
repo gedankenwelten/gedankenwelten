@@ -93,7 +93,7 @@ Die Logik dahinter ist so schlicht wie unbequem: Ein Regenschirm ist eine sinnvo
 
 Bis hierhin ist das eine Aussage über Vermögen. Rassisch wird sie dadurch, dass schwarze Familien im Durchschnitt erheblich weniger zu vererben haben. Die Lücke reproduziert sich damit über Substanz, nicht über Verhalten. Sie braucht keinen Rassisten mehr, um weiterzubestehen — nur die Vergangenheit und die Zeit.
 
-Genau darum ist der Emancipation Day für Daritys Argument mehr als ein Datum. 1834 endete in den britischen Kolonien das Eigentumsrecht an Menschen; entschädigt wurden die Eigentümer. In den USA endete die Sklaverei 1865 ohne jede Entschädigung an die Befreiten — die versprochenen vierzig Acres kamen nie. Der Startpunkt der Vermögensakkumulation war für die einen ein Vermögen und für die anderen die Null. Alles, was danach kommt, rechnet mit diesen Anfangswerten weiter.
+Genau darum ist der Emancipation Day für Daritys Argument mehr als ein Datum. 1834 endete in den britischen Kolonien das Eigentumsrecht an Menschen; entschädigt wurden die Eigentümer. In den USA bekamen die Befreiten 1865 keine Entschädigung. Rund 40.000 von ihnen hatte die Armee schon auf Land angesiedelt, bis zu vierzig Acres je Familie; noch im selben Jahr gab Präsident Andrew Johnson das meiste davon den Pflanzern zurück ([New Georgia Encyclopedia](https://www.georgiaencyclopedia.org/articles/history-archaeology/shermans-field-order-no-15/)). Der Startpunkt der Vermögensakkumulation war für die einen ein Vermögen und für die meisten anderen die Null. Alles, was danach kommt, rechnet mit diesen Anfangswerten weiter.
 
 > [!note] Eigene Einschätzung
 > Das ist der Punkt, an dem Daritys Ökonomie unbequemer wird als jede moralische Anklage. Eine moralische Anklage kann man mit gutem Willen beantworten. Eine Vermögensrechnung nicht — sie läuft weiter, auch wenn alle Beteiligten es gut meinen. Deshalb landet Darity bei Reparationen, und deshalb ist das bei ihm die Korrektur einer Anfangsbedingung und keine Geste der Wiedergutmachung. Was mich daran überzeugt, ist die Kälte des Arguments; was mich zögern lässt, ist die Frage, ob eine Gesellschaft eine solche Korrektur je beschließen kann, solange die Mehrheit sich als Erbin und nicht als Nutznießerin versteht.
@@ -266,3 +266,6 @@ Der Ökonom Arthur MacEwan erzählt dort vom Land, das die Befreiten verlangten.
 > - Wenn die Lücke sich über Vererbung fortschreibt und keinen Rassisten mehr braucht — *wer trägt dann die Verantwortung: die Gegenwart, die nichts tut, oder die Vergangenheit, die es anlegte?*
 > - Die weiße Arbeiterklasse bleibt, weil es eine Vergleichsgruppe gibt. *Welche Vergleichsgruppe brauche ich selbst, damit meine eigene Lage erträglich aussieht?*
 > - Der Emancipation Day feiert ein Datum, an dem die Entschädigung an die Halter ging. *Was feiert man eigentlich, wenn man eine Befreiung feiert, die ihre Rechnung an die Falschen schickte?*
+
+> [!note] Korrekturnotiz, 29.12.2026
+> Hier stand, die versprochenen vierzig Acres seien nie gekommen. Ein Teil war schon verteilt: Rund 40.000 Befreite lebten auf dem zugesagten Land, bis das meiste davon im Herbst 1865 an die Pflanzer zurückging.

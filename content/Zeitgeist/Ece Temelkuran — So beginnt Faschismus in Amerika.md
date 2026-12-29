@@ -291,7 +291,7 @@ Hasans Hinweis im Gespräch, dass Figuren wie Musk und Vance die AfD fördern, s
 
 ### → [[Zeitgeist/KoshiPolitik — Das perfide Spiel: Schuldzuweisungen in Trumps Amerika]]
 
-ähnliche Beobachtung: Ablenkungsmanöver und Kulisse vs. Bühne
+Temelkuran rät, auf die Hinterbühne zu achten. Koschi hat drei Schauplätze eines einzigen Tages nebeneinandergelegt, und der stillste, die Wetten vor Trumps Post, beschäftigt die Aufsicht noch im Dezember.
 
 ### → [[Zeitgeist/BissenBlaBla — Bilanz rechter Regierungen|BissenBlaBla — Bilanz rechter Regierungen]]
 

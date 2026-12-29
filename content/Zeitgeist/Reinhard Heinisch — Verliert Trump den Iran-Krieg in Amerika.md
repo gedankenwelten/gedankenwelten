@@ -199,7 +199,7 @@ Cyrus Schayegh (Historiker, Genf) und Kamran Safiarian (ZDF-Journalist) — beid
 - [[Diba Mirzaei — Irankrieg & Geschichte (Jung & Naiv 815)]] — Iran-Forscherin mit historischer Tiefe; Perspektive auf Revolutionsgeschichte, IRGC, Golfstaaten-Dilemma und westliche Doppelstandards
 
 ### → [[KoshiPolitik — Das perfide Spiel: Schuldzuweisungen in Trumps Amerika]]
-Koschi bestätigt Heinischs These in Echtzeit: Hegseth als gezielter Sündenbock (Heinisch: "er wird zur Verantwortung gezogen, Trump sagt: der Plan war gut, Umsetzung schlecht"), DHS-Chaos, Insider Trading-Vorwürfe — Trump verliert auch innenpolitisch die Narrative-Kontrolle.
+Heinisch hält ein Bauernopfer Hegseth für einen möglichen Ausweg. Koschi sieht es in Memphis schon beginnen, als Trump sagt, Pete habe als Erster „let's do it“ gesagt. Die Note prüft auch die andere Lesart und hält fest, was bis Dezember daraus wurde.
 
 ### → [[Koschi Politik — Weißes Haus löscht Trumps Privatvideo]]
 Trumps Privatvideo ist die stärkste empirische Bestätigung von Heinischs These: Trump gibt offen zu, dass Krieg Sozialabbau bedeutet — Childcare, Medicaid, Medicare. Die 180°-Kehrtwende gegenüber den Wahlkampfversprechen ist nun dokumentiert.

@@ -141,7 +141,7 @@ Manuel: Das klingt wie ein Drehbuch-Skript — nicht wie ein Verteidigungsminist
 
 ## Verbindungen
 
-- [[KoshiPolitik — Das perfide Spiel: Schuldzuweisungen in Trumps Amerika]] — Gleicher Kanal; dort Schuldzuweisungsmechanismus in Trumps Amerika analysiert, hier dessen institutionelle Umsetzung im Militär
+- [[KoshiPolitik — Das perfide Spiel: Schuldzuweisungen in Trumps Amerika]] — Eine Woche vorher sagt Trump vor Publikum, Hegseth habe den Krieg als Erster gewollt; Koschi hört darin eine Schuldzuweisung
 - [[Ibram X. Kendi — Great Replacement Theory und der Weg zur Wahlautokratie]] — Kendi beschreibt dieselbe demographische Angst als Antrieb hinter Policies wie Hegseths Militär-Homogenisierung
 - [[Ece Temelkuran — So beginnt Faschismus in Amerika]] — Temelkuran: Institutionelle Unterwanderung beginnt mit Personal-Homogenisierung — Hegseth als Fallbeispiel
 - [[Koshi Politik — Iran-Krieg: NATO verweigert, Trump steckt fest]] — Zwei Wochen vorher hatten die Verbündeten Trumps Bitte um Hilfe in der Straße von Hormus abgelehnt; sein Post an Großbritannien antwortet darauf
