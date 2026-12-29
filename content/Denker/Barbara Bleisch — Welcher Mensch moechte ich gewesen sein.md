@@ -307,6 +307,10 @@ Mit Welzer, von dem sie die Titelfrage hat, sprach Bleisch 2026 in Lüneburg üb
 
 Die Soziologin nennt den ständigen Appell an den Einzelnen eine „Ersatzgeschichte“ und sucht den Hebel bei den Strukturen. Bleisch glaubt, dass jeder Beitrag zählt. Ihr stärkeres Argument kommt aber ohne die Wirkung aus: Fair bleibt der eigene Anteil auch, wenn man nicht sieht, was er bewegt.
 
+### → [[GoodNews/Good News - Gute Nachrichten Dezember 2026 Teil 2#Wer gräbt, wer verbrennt|Good News — Gute Nachrichten Dezember 2026 Teil 2]]
+
+Bleischs Satz vom fairen Anteil trifft auf ein Argument aus dem Gerichtssaal: Wenn wir die Kohle nicht liefern, liefert ein anderer. Die Note geht dem nach und erzählt daneben von der finnischen Gemeinde Eurajoki, die den Atommüll des Landes nimmt. Ob sie damit eine gute Vorfahrin wird, weiß in hunderttausend Jahren vielleicht jemand; die Übertragung ist unsere.
+
 ---
 
 ## Weiterdenken

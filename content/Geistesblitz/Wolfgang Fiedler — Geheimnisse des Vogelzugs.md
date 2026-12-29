@@ -307,6 +307,10 @@ Ein Zugvogel sammelt alle Probleme ein, die auf seiner Strecke liegen. Im März 
 
 „Da müssen wir uns an die eigene Nase fassen“, sagt Fiedler über Arten, die sich bei uns nicht erholen, obwohl im Sahel wieder mehr Regen fällt. In dieser Note stehen Zahlen dazu: Die Brutvögel der EU haben seit 1980 um etwa ein Sechstel abgenommen, am stärksten in der Agrarlandschaft, und eine große Auswertung nennt die intensivere Landwirtschaft als wichtigsten Treiber. Für Deutschland ist das Bild gemischter, als Fiedlers Satz vom krassen Nahrungsverlust der Insektenfresser klingt. Im Mittel sind sie hier stabil, die der Agrarlandschaft aber nicht.
 
+### → [[GoodNews/Good News - Gute Nachrichten Dezember 2026 Teil 2#Die Eier von Omadal|Good News — Gute Nachrichten Dezember 2026 Teil 2]]
+
+Auch Meeresschildkröten ziehen durch die Gewässer vieler Staaten. Was beim Vogel der Ring und der Sender leisten, hilft dort das Erbgut zu klären: woher ein Tier stammt. So weiß man, dass Schildkröten, die in Teilen Malaysias fressen, aus Mikronesien kommen.
+
 ---
 
 ## Weiterdenken

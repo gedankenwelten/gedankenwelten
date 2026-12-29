@@ -104,6 +104,10 @@ Die Gedankenwelten (luc)
 >
 > Vom Willen zur Tat: Woran bleibt eine Demokratie hängen, wer berät und wer entscheidet, muss sie langsam sein, was kostet ein gebrochenes Versprechen, wer bewacht die Handelnden, und mit wem fängt sie nach einer Diktatur neu an? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
 
+> **29.12.** — [[Panorama/Wie viel Reichtum vertraegt eine Demokratie|Wie viel Reichtum verträgt eine Demokratie?]]
+>
+> Was bewirkt eine Vermögensteuer, was darf man erben, braucht Reichtum eine Grenze, wem gehört was, wem gehören die Emissionen, und ist Neid ein Argument? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
+
 > **29.12.** — [[Panorama/Was ist Grosszuegigkeit|Was ist Großzügigkeit?]]
 >
 > Beginnt Großzügigkeit, wo der Anspruch endet, und wer kann sie sich leisten? Vier offene Fragen nach der Lüneburger Utopie-Konferenz 2026, und die Stimmen, die sich an ihnen reiben.
@@ -111,10 +115,6 @@ Die Gedankenwelten (luc)
 > **29.12.** — [[Panorama/Was bewirkt Meditation|Was bewirkt Meditation, und woran messen wir das?]]
 >
 > Der Scanner fand weniger, als versprochen wurde, das Verhalten mehr, als man dachte, und die Nebenwirkungen kamen spät zur Sprache. Drei offene Fragen zur Meditation und zu dem, was sich an ihr messen lässt.
-
-> **29.12.** — [[Panorama/Was kann das Voelkerrecht|Was kann das Völkerrecht?]]
->
-> Klare Normen, kaum Vollstreckung, ein Gericht, das seine eigenen Richter nicht schützen kann. Acht offene Fragen: Schreckt das Völkerrecht ab, ist es Siegerjustiz, wer setzt es durch, wann ist es Völkermord, lässt er sich verhüten, hilft es, den Bruch zu benennen, wann darf ein Staat zuerst schlagen, und worauf ruht es?
 
 > → *31 weitere in* [[Panorama]]
 
@@ -144,9 +144,9 @@ Die Gedankenwelten (luc)
 
 ### GoodNews
 
-> **28.12.** — [[GoodNews/Mats Schoenauer — Zehn gute Nachrichten 2026|Mats Schönauer — Zehn gute Nachrichten 2026]]
+> **29.12.** — [[GoodNews/Good News - Gute Nachrichten Dezember 2026 Teil 2|Good News — Gute Nachrichten Dezember 2026 Teil 2]]
 >
-> Zweihundert Euro in einem gefundenen Umschlag, neun Wisente am Seil, ein Wald, der bleiben darf: zehn gute Nachrichten aus 2026, und was jeweils noch offen ist.
+> Kohle wird verschifft, Schildkröten schwimmen durch fremde Meere, Atommüll überdauert jeden Staat. Acht gute Meldungen, und bei den besten fühlt sich jemand zuständig.
 
 ### Kultur
 

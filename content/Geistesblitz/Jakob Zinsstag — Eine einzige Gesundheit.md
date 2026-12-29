@@ -308,6 +308,10 @@ Zinsstag will eine Seuche finden, bevor sie beim Menschen ankommt. Die andere No
 
 In Brabant war vieles bekannt, nur wussten es die nicht, die danach suchten. Bei Long Covid beschreibt die Ökonomin Regina Riphahn eine ähnliche Lage: Deutschland hat viele Stellen mit Forschungsdaten, und zusammenführen lassen sie sich nicht. Die Parallele ziehen wir.
 
+### → [[GoodNews/Good News - Gute Nachrichten Dezember 2026 Teil 2#Der Fall Mount Pleasant|Good News — Gute Nachrichten Dezember 2026 Teil 2]]
+
+Zinsstags Gesundheitsminister war für die Menschen zuständig und nicht für die Hunde. In New South Wales genehmigte eine Kommission eine Kohlemine und verwies für 98 Prozent der Emissionen auf die Länder, in denen die Kohle verbrannt wird. Das höchste Gericht Australiens ließ das nicht gelten. Die Parallele ziehen wir.
+
 ---
 
 ## Weiterdenken

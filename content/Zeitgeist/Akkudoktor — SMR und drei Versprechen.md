@@ -287,6 +287,10 @@ Schmitz’ Unterscheidung zwischen Skaleneffekten der Größe und der Stückzahl
 
 Liebreich, nach eigener Angabe mit Hintergrund in Kerntechnik, begrüßt neue Kernkraftwerke und rechnet im selben Atemzug vor, dass kleine Reaktoren zu Tausenden gebaut werden müssten, um Wind und Sonne einzuholen. Seine Zählung zielt auf die Menge, die des Akkudoktors auf die Kostengleichheit; beide führen weit über das heute größte Projekt mit vier Reaktoren hinaus.
 
+### → [[GoodNews/Good News - Gute Nachrichten Dezember 2026 Teil 2#Die Gemeinde, die ja gesagt hat|Good News — Gute Nachrichten Dezember 2026 Teil 2]]
+
+Dass man trotz allem ein Endlager braucht, rechnet der Akkudoktor vor. Finnland hat im Oktober 2026 das erste der Welt für abgebrannte Brennelemente genehmigt. Die Note erzählt, wie der Gemeinderat von Eurajoki darüber abstimmte, dreimal, erst knapp dagegen und am Ende dafür.
+
 ---
 
 ## Weiterdenken

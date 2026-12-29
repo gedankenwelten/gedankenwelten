@@ -326,6 +326,10 @@ Derselbe Satz von Trump über die Zivilisation, die heute Nacht sterbe. Keller h
 
 Dieselbe Frage aus Karlsruhe. Susanne Baer sagt, das Gericht habe keine Klimagesetze gemacht, es habe den Ball zurückgegeben, mit dem Auftrag, besser an die Jungen zu denken.
 
+### → [[GoodNews/Good News - Gute Nachrichten Dezember 2026 Teil 2#Wer gräbt, wer verbrennt|Good News — Gute Nachrichten Dezember 2026 Teil 2]]
+
+Kellers Frage, ob Gerichte zu Aktivisten werden, stellte sich 2026 in Australien: Der High Court entschied mit drei zu zwei Stimmen, eine Behörde müsse Auflagen auch für die Emissionen prüfen, die beim Verbrennen exportierter Kohle entstehen. Sechs Wochen später beschloss das Parlament von New South Wales ein eigenes Gesetz für die Mine.
+
 ---
 
 ## Weiterdenken

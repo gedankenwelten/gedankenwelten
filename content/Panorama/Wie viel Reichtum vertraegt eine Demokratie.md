@@ -2,7 +2,7 @@
 title: "Wie viel Reichtum verträgt eine Demokratie?"
 date: 2026-10-23
 erstellt: 2026-10-23
-aktualisiert: 2026-12-26
+aktualisiert: 2026-12-29
 description: "Was bewirkt eine Vermögensteuer, was darf man erben, braucht Reichtum eine Grenze, wem gehört was, wem gehören die Emissionen, und ist Neid ein Argument? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben."
 raetsel: "Ein Münzstapel wächst auch, während sein Besitzer schläft."
 panorama-art: wachsend
@@ -242,6 +242,8 @@ Emissionen lassen sich auf drei Arten verteilen: auf die, die produzieren, auf d
 
 Was daraus folgt, ist offen. Bei den 500 reichsten Milliardären bestimmt fast allein die Wahl der Anlagen, wie viel CO₂ an einer Million hängt; die Autoren rechnen eine progressive CO₂-Vermögensteuer durch ([Bua u. a. 2026](https://doi.org/10.1111/1475-5890.70035), Einzelstudie). Wer die schmutzigen Anteile verkauft, ändert die Kapitalkosten der Firmen zu wenig, um ihre Investitionen zu verändern; wirksamer ist, wer Eigentümer bleibt und seine Stimmrechte nutzt ([Berk & van Binsbergen 2025](https://doi.org/10.1016/j.jfineco.2024.103972), Modell und Empirie). Nachhaltigkeitsfonds wählen saubere Firmen aus, ohne deren Verhalten zu ändern ([Heath u. a. 2023](https://doi.org/10.1093/rof/rfad002), Einzelstudie). Und wer Produktion, Konsum und Eigentum addiert, zählt dieselbe Tonne dreimal; vorgeschlagen wurde schon 2007, die Verantwortung zu teilen ([Lenzen u. a. 2007](https://doi.org/10.1016/j.ecolecon.2006.05.018), Konzeptpapier). Ob der Einzelne oder das System verantwortlich ist, fragt das Panorama [[Wie weit darf der Staat lenken#Wer trägt die Verantwortung, der Einzelne oder das System?|Wie weit darf der Staat lenken?]].
 
+Beim Produzieren steckt noch eine Grenze: Wer Kohle oder Öl fördert, führt oft nur wenig davon in den eigenen Büchern, denn nach den Regeln des Pariser Abkommens zählt eine Tonne dort, wo sie verbrannt wird. Zwei höchste Gerichte verlangen inzwischen, dass Behörden beim Genehmigen trotzdem hinsehen, das britische 2024 bei einer Ölbohrung, das australische 2026 bei der Kohlemine Mount Pleasant, beide mit drei zu zwei Stimmen. Die Gegenrede lautet, dann liefere eben ein anderer. Als China von Ende 2020 bis Anfang 2023 keine australische Kohle mehr wollte, sank sein Verbrauch kurzfristig tatsächlich nicht ([Close u. a. 2026](https://doi.org/10.1071/ep25160), Fallstudie aus einem Zentrum für Gasforschung). Mehr dazu in [[GoodNews/Good News - Gute Nachrichten Dezember 2026 Teil 2#Wer gräbt, wer verbrennt|Good News, Dezember 2026]].
+
 **Die Stimmen**
 
 - **[[Miriam Rehm — Was der Staat ueber Reiche nicht wissen will#Wem die Emissionen der Fabriken gehören|Miriam Rehm]]:** Fast zwei Drittel der Emissionen, die an deutschen Unternehmen hängen, gehören den reichsten zehn Prozent; die Rechnung brauche starke Annahmen, das Ergebnis sei trotzdem wahrscheinlich.
@@ -292,6 +294,7 @@ Die Philosophie trennt Neid, der haben will, was der andere hat, von Groll über
 
 | Datum | Note | Vertieft |
 |---|---|---|
+| 29.12.2026 | [[GoodNews/Good News - Gute Nachrichten Dezember 2026 Teil 2#Nachbesprechung\|Good News — Gute Nachrichten Dezember 2026 Teil 2]] | *Wem gehören die Emissionen?*: Wer gräbt, wer verbrennt (High Court 2026, UK Supreme Court 2024, IGH-Gutachten 2025, Marktsubstitution nach Close u. a. 2026) |
 | 24.12.2026 | [[Denker/Wendy Brown — Wenn Menschen Kapital werden#Kauft Geld die Politik?\|Wendy Brown — Wenn Menschen Kapital werden]] | *Braucht Reichtum eine Grenze?*: Kauft Geld die Politik? (Klumpp u. a. 2016, Slattery u. a. 2022, Kalla & Broockman 2016) · Brown als Stimme |
 | 24.12.2026 | [[Geistesblitz/ARTE — Gibt es heute mehr soziale Ungleichheit als frueher#Nachbesprechung\|ARTE — Gibt es heute mehr soziale Ungleichheit als früher?]] | *Braucht Reichtum eine Grenze?*: Muss es eine Katastrophe sein? (Waldenström 2024, Schweden, Lustig u. a. 2013, Alfani 2022) · *Wem gehört was?*: Wer misst, und was kommt heraus? (Auten & Splinter 2024 gegen Piketty, Saez & Zucman, Rentenvermögen nach Bönke u. a. 2019) · Alfani als Stimme |
 | 24.12.2026 | [[Zeitgeist/Die Neuen Zwanziger — Was haelt hundert Jahre#Kann sich ein Unternehmen selbst gehören, und hält es dann länger?\|Die Neuen Zwanziger — Was hält hundert Jahre?]] | *Wem gehört was?*: Alnatura und dm, zwei Gründer mit Stiftungen und ein Prozess (OLG Frankfurt 2019); Dauer von Stiftungsunternehmen (Thomsen u. a. 2018) · Schmitt als Stimme |

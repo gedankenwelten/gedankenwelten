@@ -6,6 +6,17 @@ tags:
   - links
 ---
 
+## Freddy Leppin — Your Monthly Dose of Good News, Dezember 2026 (Teil 2)
+
+| | |
+|---|---|
+| **Video** | [Your Monthly Dose of Good News, December](https://www.youtube.com/watch?v=KovFuHObA5M) (Good News, 27.12.2026, 15:25 Min., Englisch) |
+| **Quellenliste** | [Good News auf Notion](https://good-news.notion.site/43f60ebea8a38198b5faf59584733fc2) |
+| **Mount Pleasant** | [High Court, Zusammenfassung HCA 35](https://www.hcourt.gov.au/sites/default/files/judgment-summaries/2026-10/hca-35-2026-10-07.pdf) · [Mount Pleasant Mine Act 2026](https://www.nsw.gov.au/ministerial-releases/labor-delivers-legislation-to-secure-hundreds-of-jobs-at-mount-pleasant-mine) |
+| **Eurajoki** | [OECD-Kernenergieagentur 2002 (PDF)](https://www.oecd-nea.org/upload/docs/application/pdf/2020-11/3616-stepwise-decision-making.pdf) |
+| **Notiz** | [[GoodNews/Good News - Gute Nachrichten Dezember 2026 Teil 2]] · [[DenkerVita/Freddy Leppin]] |
+| **Transkript** | `Gedankenwelten/Transkripte/GoodNews_Dezember2026_Teil2_Transkript.txt` (automatische englische Untertitel) |
+
 ## Yuval Noah Harari und Simon Whitesman — Was ist wirklich?
 
 | | |

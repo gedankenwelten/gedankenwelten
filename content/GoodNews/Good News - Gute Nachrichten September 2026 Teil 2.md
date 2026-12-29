@@ -285,6 +285,10 @@ Das Spiegelbild zur US-Mordrate. Heitmeyer hat für Deutschland siebzehn Bereich
 
 „Wer hinausgeht, braucht ein Gehalt“ kehrt im November an fast jeder Meldung wieder, bei Portugals 2012 aufgelöstem Drogeninstitut wie beim Meeresschutzgebiet um Rapa Nui, das erst jetzt Geld für Patrouillen hat. Und das Nachsehen findet dort sein schönstes Beispiel in einer Stelle, die nur die Quelle erzählt: Kamerafallen in Südbrasilien filmten nach rund 130 Jahren wieder einen Großen Ameisenbären.
 
+### → [[GoodNews/Good News - Gute Nachrichten Dezember 2026 Teil 2#Die Eier von Omadal|Good News — Gute Nachrichten Dezember 2026 Teil 2]]
+
+Zwei Fäden laufen weiter. Die Grüne Meeresschildkröte gilt seit Oktober 2025 als nicht gefährdet, doch vier von elf Teilbeständen schrumpfen noch. Und nach den Anwohnern in der Türkei gewann in Australien eine Gruppe aus dem Hunter Valley gegen eine Kohlemine, bis das Parlament ein Gesetz für die Mine beschloss.
+
 ---
 
 ## Weiterdenken

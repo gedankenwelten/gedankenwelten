@@ -273,6 +273,10 @@ Lyotard misstraut jeder Erzählung, die alle anderen umfassen will, und hält ve
 
 Orain beschreibt Mächte, die glauben, es reiche nicht für alle, und sich darum nehmen, was draußen liegt. Zhao will das Draußen abschaffen. Ob sich Knappheit so entschärfen lässt, prüfen beide nicht.
 
+### → [[GoodNews/Good News - Gute Nachrichten Dezember 2026 Teil 2|Good News — Gute Nachrichten Dezember 2026 Teil 2]]
+
+Zhao denkt eine Welt, in der kein Staat seine Kosten bei den anderen ablädt. Die Note erzählt zwei Fälle dazu, so unsere Lesart: australische Kohle, deren CO₂ in fremden Büchern steht, und eine finnische Gemeinde, die ihr Nein zum Atommüll in dem Jahr strich, in dem er nicht mehr ins Ausland durfte.
+
 ---
 
 ## Weiterdenken

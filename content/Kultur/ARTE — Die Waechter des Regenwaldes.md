@@ -281,6 +281,10 @@ In Rom bestellt eine Genossenschaft 22 Hektar, die der Stadt gehören, wie die D
 
 Auch im Süden Frankreichs hängt die Zukunft eines Landstrichs daran, wem der Boden gehört und ob man von ihm leben kann. Zwei junge Leute haben einen Hof gefunden, die Felder pachten sie vorerst.
 
+### → [[GoodNews/Good News - Gute Nachrichten Dezember 2026 Teil 2#Die Eier von Omadal|Good News — Gute Nachrichten Dezember 2026 Teil 2]]
+
+Auf der malaysischen Insel Omadal schützt eine Frauenkooperative seit 2012 die Gelege der Meeresschildkröten und bezahlt das mit zehn Prozent ihrer Einnahmen. In Guatemala ernährt der Wald seine Hüter, auf Omadal ernähren die Hüterinnen den Schutz.
+
 ---
 
 ## Weiterdenken
