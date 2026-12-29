@@ -44,6 +44,18 @@ tags:
 | **DenkerVita** | [[DenkerVita/Katja Hoyer]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Hoyer_Weimar_ROiMfNvUU9Y_Transkript.txt` (automatische englische Untertitel) |
 
+## Freddy Leppin — Your Monthly Dose of Good News, Dezember 2026 (Teil 1)
+
+| | |
+|---|---|
+| **Video** | [Your Monthly Dose of Good News, December](https://www.youtube.com/watch?v=PwTFqI02DGc) (Good News, 06.12.2026, 20:58 Min., Englisch) |
+| **Quellenliste** | [Good News auf Notion](https://good-news.notion.site/Your-Monthly-Dose-of-Good-News-December-42e60ebea8a380129009e6a1b69b6806) |
+| **Brasilien** | [Arbeitsministerium, Ende der Woche 6x1](https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/fim-da-escala-6-x-1) · [BBC News Brasil über Rick Azevedo](https://www.bbc.com/portuguese/articles/cn9p48qvdjeo) |
+| **Indonesien** | [Auriga Nusantara, Entwaldung 2025](https://auriga.or.id/press_release/detail/65/status-of-deforestation-in-indonesia-2025) · [Mongabay zur Zusage](https://news.mongabay.com/2026/10/indonesia-says-it-no-longer-needs-forests-for-rice-what-happens-to-projects-underway/) |
+| **Ungarn** | [Index zur Folienpflicht](https://index.hu/kultur/2026/10/29/magyar-peter-tisza-konyv-nyary-krisztian-lira-libri-folia-tarr-zoltan/) |
+| **Notiz** | [[GoodNews/Good News - Gute Nachrichten Dezember 2026]] · [[DenkerVita/Freddy Leppin]] |
+| **Transkript** | `Gedankenwelten/Transkripte/GoodNews_Dezember2026_Teil1_Transkript.txt` (automatische englische Untertitel) |
+
 ## Freddy Leppin — Your Monthly Dose of Good News, Dezember 2026 (Teil 2)
 
 | | |

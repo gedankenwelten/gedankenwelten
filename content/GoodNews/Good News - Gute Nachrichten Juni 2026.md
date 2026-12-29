@@ -342,3 +342,7 @@ Drei Monate später wird der Ecosia-Maßstab, nämlich prüfen, ob die Bäume ü
 ### → [[GoodNews/Good News - Gute Nachrichten November 2026|Good News — Gute Nachrichten November 2026]]
 
 Dieselbe Seenland-Meldung fünf Monate später, und sie ist noch nicht fertig: Den Sedlitzer See kalkt die LMBV seit 2020 gegen saures Kippenwasser, von dreizehn geplanten Kanälen waren im April vier gebaut, und nach rund sieben Milliarden Euro bisher rechnet die Sanierungsgesellschaft für die kommenden 25 Jahre mit weiteren 4,8 Milliarden (Euronews). Die Frage dieser Note, ob die Renaturierung eine beglichene Rechnung ist, bekommt dort ihre Antwort: Die Rechnung läuft weiter.
+
+### → [[GoodNews/Good News - Gute Nachrichten Dezember 2026#Zweiundfünfzig oder zehntausend|Good News — Gute Nachrichten Dezember 2026]]
+
+Ein halbes Jahr später geht es um Ghana. Auch dort sinken die gemeldeten Malariatoten stark, und auch dort war es die Impfung nicht allein.

@@ -118,7 +118,7 @@ Und darunter, sagt sie, liegt nicht primär Wut, sondern **Verzweiflung**: *„B
 
 ### Q&A — Gewerkschaften, Klasse, und Empathie als Stärke
 
-[▶ 42:43] — Auf die Frage „Wo sind die Gewerkschaften?" liefert Hochschild eine strukturelle Miniatur: Die Gewerkschaften waren der **Mittelsmann zwischen Arbeiterklasse und Demokratischer Partei**. Offshoring und Union-Busting zerstörten sie — *„and we have not yet found another vehicle for connecting the working class with the Democratic Party."* Die Klage der Zurückgebliebenen: Die Demokraten haben die soziale Klasse vergessen — „identity wars" übersetzen sich nicht nach Pike County.
+[▶ 42:43] — Auf die Frage „Wo sind die Gewerkschaften?" liefert Hochschild eine strukturelle Miniatur: Die Gewerkschaften waren der **Mittelsmann zwischen Arbeiterklasse und Demokratischer Partei**. Offshoring und Union-Busting zerstörten sie — *„and we have not yet found another vehicle for connecting the working class with the Democratic Party."* Die Klage der Zurückgebliebenen kam schon vorher zur Sprache [▶ 34:55]: Die Demokraten haben die soziale Klasse vergessen, ein Refrain, sagt Hochschild. Dass sich „identity wars" nicht nach Pike County übersetzen, sagt ein früherer Bergmann, ein Demokrat, den der Moderator Scott Tong wiedergibt [▶ 34:36].
 
 [▶ 47:48] — Ein Fragesteller spitzt zu, und Hochschild adelt es als besser, als sie es selbst sagen könnte: Das Problem sei die Dominanz der professionellen Mittelklasse, deren Vorurteil gegen die abgehängte weiße Arbeiterklasse akut gefühlt werde — *„It's not that they hate Blacks. It's: they hate* you*."*
 

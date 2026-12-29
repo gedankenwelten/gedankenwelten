@@ -64,10 +64,10 @@ Das zweite Beispiel ist plastischer: die **Personal Independence Payments (PIP)*
 
 [▶ 35:48](https://www.youtube.com/watch?v=6cWjWknFoic&t=2148)
 
-Reform UK unter Nigel Farage gewinnt bei den Regionalwahlen rund **1.400 Sitze** in Gemeinderäten — Labour verliert etwa dieselbe Anzahl. Der naheliegende Schluss: Labour-Wähler:innen wandern zu Reform UK. Dieser Schluss ist falsch, und hier zitieren Sahebi und Semsrott ausführlich den Oxford-Professor **Tarik Abu-Chadi**:
+Reform UK unter Nigel Farage gewinnt bei den Regionalwahlen rund **1.400 Sitze** in Gemeinderäten — Labour verliert etwa dieselbe Anzahl. Der naheliegende Schluss: Labour-Wähler:innen wandern zu Reform UK. Dieser Schluss ist falsch, und hier zitieren Sahebi und Semsrott ausführlich den Oxford-Professor **Tarik Abou-Chadi**:
 
 > *„Es ist eben diese spezifische, was wir eine Ecological Fallacy nennen. Man sieht, dass diese Sitze, diese Regionen jetzt an Reform gehen, aber es ist eben nicht so, dass die Wähler wirklich gewechselt sind von Labour zu Reform. Aber aufgrund dieses Narrativs hat man ganz massiv Rhetorik und Politik gegen Migrantinnen und Geflüchtete verschärft."*
-> — Tarik Abu-Chadi (O-Ton), [▶ 36:33](https://www.youtube.com/watch?v=6cWjWknFoic&t=2193)
+> — Tarik Abou-Chadi (O-Ton), [▶ 36:33](https://www.youtube.com/watch?v=6cWjWknFoic&t=2193)
 
 Die Wählerwanderungen gehen in verschiedene Richtungen: Reform gewinnt vor allem von den **Tories**. Viele frühere Labour-Wähler:innen gehen zu den **Grünen** oder **Lib Dems**. Und Labour gewinnt keine neuen Wähler:innen — insbesondere keine jungen Menschen, die erstmals wählen.
 
@@ -82,12 +82,12 @@ Das Paradox: Die Fehlerdiagnose (wir haben an Reform verloren, also müssen wir 
 
 [▶ 30:28](https://www.youtube.com/watch?v=6cWjWknFoic&t=1828)
 
-Den strukturellen Hintergrund liefert Tarik Abu-Chadi in einem längeren O-Ton: Die Krise der Sozialdemokratie beginnt nicht mit Starmer oder Scholz, sondern in den **1990er Jahren mit Blair und Schröder**, mit "Third Way" und "Neue Mitte". Seitdem haben sich Sozialdemokratien von zwei Grundideen verabschiedet:
+Den strukturellen Hintergrund liefert Tarik Abou-Chadi in einem längeren O-Ton: Die Krise der Sozialdemokratie beginnt nicht mit Starmer oder Scholz, sondern in den **1990er Jahren mit Blair und Schröder**, mit "Third Way" und "Neue Mitte". Seitdem haben sich Sozialdemokratien von zwei Grundideen verabschiedet:
 
-**Erstens: Ideologie.** Sozialdemokratische Parteien haben sich aktiv entschieden, sich zu entideologisieren. Ideologie wurde zum Schimpfwort. Statt einer Vision von einem anderen System wurden Parteien zu Verwaltern des Status quo — was Abu-Chadi *Valenzpolitik* nennt: Wettbewerb darum, wer im vorhandenen System Dinge besser managed.
+**Erstens: Ideologie.** Sozialdemokratische Parteien haben sich aktiv entschieden, sich zu entideologisieren. Ideologie wurde zum Schimpfwort. Statt einer Vision von einem anderen System wurden Parteien zu Verwaltern des Status quo — was Abou-Chadi *Valenzpolitik* nennt: Wettbewerb darum, wer im vorhandenen System Dinge besser managed.
 
 > *„Man hat sich jetzt entschieden damals, man ist jetzt eine Partei, Parteien, die Probleme lösen, die Dinge managen. Also es gab so eine Hinkehr zu dem, was wir in der Politikwissenschaft Valenzpolitik nennen — Wettbewerb darum, wer im System Dinge besser macht und nicht darum, wer eine Vision von einem anderen System hat."*
-> — Tarik Abu-Chadi, [▶ 31:13](https://www.youtube.com/watch?v=6cWjWknFoic&t=1873)
+> — Tarik Abou-Chadi, [▶ 31:13](https://www.youtube.com/watch?v=6cWjWknFoic&t=1873)
 
 **Zweitens: Klasse.** Sozialdemokratische Parteien haben aufgehört, Klassenparteien zu sein — ohne neu zu denken, was die Arbeiterklasse im 21. Jahrhundert bedeutet. Diese Leerstelle besetzt heute die radikale Rechte. Nigel Farage, Marine Le Pen, die AfD — sie alle inszenieren sich als Stimme der "kleinen Leute" gegen ein korruptes Establishment. Sozialdemokraten haben die Sprache der Klasse aufgegeben; die Rechten haben sie übernommen.
 
@@ -229,11 +229,11 @@ Semsrott re:publica 2026-Vortrag: Zivilgesellschaft als Gegenmacht. Hier zeigt s
 
 ### → [[Gilda con Arne 27 — Die alte Tante SPD will zurück zu Opa Schröder]]
 
-Direkter Vorgänger derselben Analyse im deutschen Kontext: GCA #27 seziert dieselbe Mechanik — die SPD erklärt ihre Niederlagen mit zu viel Minderheitenpolitik und ruft nach Schröder-Rückkehr, statt den Sozialstaatsabbau als eigentliche Ursache zu benennen. GCA #35 ergänzt die internationale Dimension durch Labour und Dänemark und benennt mit Tarik Abu-Chadi den akademischen Erklärungsrahmen.
+Direkter Vorgänger derselben Analyse im deutschen Kontext: GCA #27 seziert dieselbe Mechanik — die SPD erklärt ihre Niederlagen mit zu viel Minderheitenpolitik und ruft nach Schröder-Rückkehr, statt den Sozialstaatsabbau als eigentliche Ursache zu benennen. GCA #35 ergänzt die internationale Dimension durch Labour und Dänemark und benennt mit Tarik Abou-Chadi den akademischen Erklärungsrahmen.
 
 ### → [[Philip Manow — Autoritäre Zeiten: Die Macht der Wähler]]
 
-Manows Kernthese — Sozialdemokraten verloren die Arbeiterklasse an Rechtspopulisten, die heute 55% der Arbeiter repräsentieren — ist die strukturelle Außenperspektive auf das, was Sahebi/Semsrott von innen beschreiben. Abu-Chadis "Valenzpolitik"-Kritik (fehlende Klassenidentität) spiegelt Manows Diagnose des zerbrochenen Bildungs-Arbeiter-Bündnisses der 70er direkt wider.
+Manows Kernthese — Sozialdemokraten verloren die Arbeiterklasse an Rechtspopulisten, die heute 55% der Arbeiter repräsentieren — ist die strukturelle Außenperspektive auf das, was Sahebi/Semsrott von innen beschreiben. Abou-Chadis "Valenzpolitik"-Kritik (fehlende Klassenidentität) spiegelt Manows Diagnose des zerbrochenen Bildungs-Arbeiter-Bündnisses der 70er direkt wider.
 
 ### → [[MONITOR — AfD-Erfolg trotz Skandalen]]
 
@@ -265,7 +265,7 @@ Wie viele es von denen gibt, über die so geredet wird, zählt [[MONITOR — Die
 
 > [!question] Was Sokrates vielleicht gefragt hätte
 > - Die Sozialdemokratie macht sich selbst überflüssig, wenn sie die Narrative der Rechten übernimmt — *aber was wäre die Alternative? Gibt es Beispiele, wo der Gegenweg erfolgreich war?*
-> - Abu-Chadi sagt, der "dritte Weg" war der Anfang vom Ende — *war er unvermeidbar angesichts der wirtschaftlichen Sachzwänge der 1990er, oder war er eine freie politische Entscheidung?*
+> - Abou-Chadi sagt, der "dritte Weg" war der Anfang vom Ende — *war er unvermeidbar angesichts der wirtschaftlichen Sachzwänge der 1990er, oder war er eine freie politische Entscheidung?*
 > - Wenn die Ecological Fallacy so gut dokumentiert ist, aber trotzdem immer wieder die Parteistrategie prägt — *welches Interesse haben Parteiapparate daran, sie zu glauben?*
 > - Die Missbrauchserzählung wird von konservativen UND sozialdemokratischen Parteien gestreut — *was sagt das über die Funktion von Parteien in kapitalistischen Demokratien? Sind sie letztlich alle Verwaltungsinstanzen derselben Grundordnung?*
 > - Söder klingt plötzlich vernünftiger — *ist das der Beginn eines echten Umdenkens, oder ist es das Vorgeplänkel für eine Strategie, die 2027 wieder ins Gegenteil kippt?*

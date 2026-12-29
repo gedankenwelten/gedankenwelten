@@ -144,9 +144,9 @@ Die Gedankenwelten (luc)
 
 ### GoodNews
 
-> **29.12.** — [[GoodNews/Good News - Gute Nachrichten Dezember 2026 Teil 2|Good News — Gute Nachrichten Dezember 2026 Teil 2]]
+> **29.12.** — [[GoodNews/Good News - Gute Nachrichten Dezember 2026|Good News — Gute Nachrichten Dezember 2026]]
 >
-> Kohle wird verschifft, Schildkröten schwimmen durch fremde Meere, Atommüll überdauert jeden Staat. Acht gute Meldungen, und bei den besten fühlt sich jemand zuständig.
+> Jeder Pinguin muss zweimal gefangen werden, in Brasilien gibt es einen zweiten freien Tag. Elf gute Meldungen, und fast immer entscheidet das zweite Mal, ob sie halten.
 
 ### Kultur
 

@@ -230,7 +230,7 @@ GCA #27 erklärt, warum Kühnerts Forderungen aus Studio Bonn politisch folgenlo
 
 ### → [[Gilda Sahebi und Arne Semsrott — GCA 35 Selbstzerstörung der Sozialdemokratie]]
 
-GCA #35 erweitert die GCA #27-Analyse auf die internationale Ebene: Dasselbe Muster (Sozialstaatskürzungen, fehlende Ideologie, Übernahme rechter Erzählungen) zeigt sich bei Labour UK und der dänischen Sozialdemokratie. Oxford-Professor Tarik Abu-Chadi liefert den akademischen Erklärungsrahmen: Valenzpolitik statt Vision seit Blair/Schröder.
+GCA #35 erweitert die GCA #27-Analyse auf die internationale Ebene: Dasselbe Muster (Sozialstaatskürzungen, fehlende Ideologie, Übernahme rechter Erzählungen) zeigt sich bei Labour UK und der dänischen Sozialdemokratie. Oxford-Professor Tarik Abou-Chadi liefert den akademischen Erklärungsrahmen: Valenzpolitik statt Vision seit Blair/Schröder.
 
 ### → [[BissenBlaBla — AfD-Behauptungen zur Auslaenderkriminalitaet|BissenBlaBla — AfD-Behauptungen zur Ausländerkriminalität]]
 

@@ -250,6 +250,10 @@ Zugvögel sammeln wie die Schildkröten die Probleme der ganzen Strecke ein, so 
 
 Dieselben zwei Motive, drei Monate früher. Auch in Mexiko bewachte man die Nester einer Meeresschildkröte, der Atlantik-Bastardschildkröte, und ihre Zahl wuchs, bis der Anstieg 2010 abbrach; seither schwankt sie. Und in der Türkei stoppten Anwohner vor Gericht den Ausbau des größten Kohlekraftwerks, weil er Menschen und Land in der Umgebung gefährde. Vor dem australischen High Court drangen die Kläger mit den Folgen vor Ort nicht durch. Dort gewannen sie, weil die Behörde die Emissionen im Ausland bei den Auflagen ausgelassen hatte.
 
+### → [[GoodNews/Good News - Gute Nachrichten Dezember 2026|Good News — Gute Nachrichten Dezember 2026]]
+
+Die erste Dezember-Ausgabe, drei Wochen früher: Pinguine, die zweimal gefangen werden müssen, Brasiliens zweiter freier Tag, Ungarns Bücher in Folie. Dort entscheidet das zweite Mal, hier die Frage, wer zuständig ist.
+
 ---
 
 ## Weiterdenken

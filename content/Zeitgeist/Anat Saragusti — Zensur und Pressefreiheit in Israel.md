@@ -289,6 +289,10 @@ Das Panorama legt alle sieben Gespräche dieser Reise nebeneinander. Beim Wort G
 - [[Panorama/Autoritaerer Internationalismus|Autoritärer Internationalismus]]: Israel als ein Fall unter mehreren
 - [[Zeitgeist/auslandsjournal — Siegen um jeden Preis#Zweifel säen die verschleierte Frau, zweimal|auslandsjournal — Siegen um jeden Preis]]: der Tag nach der Knesset-Wahl
 
+### → [[GoodNews/Good News - Gute Nachrichten Dezember 2026#Das Buch in der Folie|Good News — Gute Nachrichten Dezember 2026]]
+
+Auch in Ungarns Buchläden schützt man sich, bevor jemand kontrolliert. Krisztián Nyáry von der Buchhandelskette Líra erzählt, dass man queere Jugendbücher aus Angst vor Strafen oft gar nicht erst auslegt. Dort steht allerdings eine Vorschrift dahinter.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

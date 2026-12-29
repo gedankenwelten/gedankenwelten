@@ -65,8 +65,8 @@
   },
   {
    "pfad": "/DenkerVita/Albert-Moukheiber",
-   "leser": 22,
-   "aufrufe": 26
+   "leser": 23,
+   "aufrufe": 27
   },
   {
    "pfad": "/DenkerVita/Jan-Keno-Janssen",
@@ -330,8 +330,8 @@
     },
     {
      "pfad": "/DenkerVita/Albert-Moukheiber",
-     "leser": 21,
-     "aufrufe": 25
+     "leser": 22,
+     "aufrufe": 26
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
@@ -675,8 +675,8 @@
     },
     {
      "pfad": "/DenkerVita/Albert-Moukheiber",
-     "leser": 22,
-     "aufrufe": 26
+     "leser": 23,
+     "aufrufe": 27
     },
     {
      "pfad": "/DenkerVita/Jan-Keno-Janssen",
@@ -1055,8 +1055,8 @@
     },
     {
      "pfad": "/DenkerVita/Albert-Moukheiber",
-     "leser": 23,
-     "aufrufe": 27
+     "leser": 24,
+     "aufrufe": 28
     },
     {
      "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
@@ -1360,8 +1360,8 @@
     },
     {
      "pfad": "/DenkerVita/Albert-Moukheiber",
-     "leser": 23,
-     "aufrufe": 27
+     "leser": 24,
+     "aufrufe": 28
     },
     {
      "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
@@ -1870,6 +1870,11 @@
     },
     {
      "pfad": "/Zeitgeist/Claudia-Wittig-und-Rainer-Rothfuss-Frieden-mit-Russland-ueber-die-Brandmauer",
+     "leser": 1,
+     "aufrufe": 1
+    },
+    {
+     "pfad": "/DenkerVita/Albert-Moukheiber",
      "leser": 1,
      "aufrufe": 1
     }

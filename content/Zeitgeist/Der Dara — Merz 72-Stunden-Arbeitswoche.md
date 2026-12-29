@@ -257,6 +257,10 @@ Butterwegge beschreibt, wie politische Entscheidungen, etwa die Hartz-Gesetze, e
 
 Sahebi und Semsrott fragen, warum sozialdemokratische Parteien ihre eigenen Wähler verlieren. Beim Acht-Stunden-Tag steht die SPD zwischen dem Koalitionsvertrag, den sie unterschrieben hat, und Teilen der eigenen Partei.
 
+### → [[GoodNews/Good News - Gute Nachrichten Dezember 2026#Der zweite freie Tag|Good News — Gute Nachrichten Dezember 2026]]
+
+Brasilien geht in die andere Richtung: Seit Dezember 2026 gelten dort zwei freie Tage und höchstens 42 Stunden in der Woche, ein Jahr später sollen es 40 sein. Die Nachbesprechung fragt, ob das Arbeitsplätze kostet.
+
 ---
 
 ## Weiterdenken

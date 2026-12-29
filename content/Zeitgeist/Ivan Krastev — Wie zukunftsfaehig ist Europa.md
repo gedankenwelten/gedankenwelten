@@ -346,6 +346,10 @@ Kowalczuk sieht den Fehler darin, dass Kohl den Osten nach München statt nach K
 
 Röller zieht nach den US-Midterms 2026 dieselbe Lehre für Le Pen und Weidel, die Krastev aus Ungarn zog: Wer einen Rechtspopulisten abwählt, wendet sich nicht automatisch der Mitte zu.
 
+### → [[GoodNews/Good News - Gute Nachrichten Dezember 2026#Das Buch in der Folie|Good News — Gute Nachrichten Dezember 2026]]
+
+Ein halbes Jahr nach der Wahl strich Ungarns neues Parlament den Kern von Orbáns Gesetz gegen queere Inhalte. Die Vorschrift, solche Jugendbücher nur in Folie zu verkaufen, galt Ende Oktober weiter. Das passt zu Krastevs Warnung vor zu großen Erwartungen.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

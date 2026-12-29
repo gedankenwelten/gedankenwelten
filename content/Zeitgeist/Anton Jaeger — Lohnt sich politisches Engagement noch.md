@@ -229,3 +229,6 @@ Der Rat zur Diagnose: Albrecht von Lucke beklagt, dass nach den großen Demonstr
 
 Schwerdtners Podcast heißt nach Jägers Begriff. In ihrem Rückblick auf 2026 sagt sie, Protest allein reiche nicht, und setzt auf Haustüren und Gewerkschaften, also auf das, was der Hyperpolitik nach Jäger fehlt.
 
+### → [[GoodNews/Good News - Gute Nachrichten Dezember 2026#Der zweite freie Tag|Good News — Gute Nachrichten Dezember 2026]]
+
+Der Apothekenverkäufer Rick Azevedo schimpfte 2023 in ein Video über die Sechs-Tage-Woche. Drei Jahre später steht der zweite freie Tag in Brasiliens Verfassung. Dazwischen lagen eine Petition, eine eigene Bewegung und eine Partei, also das, was der Hyperpolitik nach Jäger fehlt.

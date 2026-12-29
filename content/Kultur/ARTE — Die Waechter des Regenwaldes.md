@@ -285,6 +285,10 @@ Auch im Süden Frankreichs hängt die Zukunft eines Landstrichs daran, wem der B
 
 Auf der malaysischen Insel Omadal schützt eine Frauenkooperative seit 2012 die Gelege der Meeresschildkröten und bezahlt das mit zehn Prozent ihrer Einnahmen. In Guatemala ernährt der Wald seine Hüter, auf Omadal ernähren die Hüterinnen den Schutz.
 
+### → [[GoodNews/Good News - Gute Nachrichten Dezember 2026#Der Satz und der Bagger|Good News — Gute Nachrichten Dezember 2026]]
+
+In Südpapua klagten fünf Malind gegen eine Straße durch ihren Wald und verloren. Drei Wochen später kündigte Indonesiens Regierung an, für Reis keinen Wald mehr zu brauchen, und gerodet wurde trotzdem weiter.
+
 ---
 
 ## Weiterdenken

@@ -447,6 +447,10 @@ Zeigens Mutter Vivian Silver fuhr kranke Menschen aus Gaza in israelische Kranke
 
 Die Helfer in Camus' Roman haben keine großen Pläne für die Welt, sie tun die Arbeit; die Romanistin Franziska Meier nennt das eine „illusionslose Ethik des Handelns“. Am Ende des Romans lässt sich das Erlebte Außenstehenden kaum vermitteln. Zentel erzählt zu Hause weniger, als er könnte, und Heinlein kennt den Abend mit Freunden, an dem die Stimmung kippt.
 
+### → [[GoodNews/Good News - Gute Nachrichten Dezember 2026#Zweiundfünfzig oder zehntausend|Good News — Gute Nachrichten Dezember 2026]]
+
+Ghana meldet 98 Prozent weniger Malariatote als 2011, die WHO schätzt viel höhere Zahlen, und für die Impfungen fehlt in den nächsten Jahren Geld. Ein Beispiel dafür, wie schwer sich Erfolg messen lässt.
+
 ---
 
 ## Weiterdenken

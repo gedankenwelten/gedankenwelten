@@ -648,6 +648,10 @@ Der Historiker Christian Goeschel nennt Orbáns Abwahl als Beleg, dass auch fest
 
 Die Studierenden selbst nach dem Sieg: Golub senkt die Erwartungen, Bogdan gibt der ersten Regierung sieben, acht Monate. Die Nachbesprechung trägt den Stand vom 11.12. nach (noch kein offiziell benannter Ministerpräsident, Frist bis 15. Februar) und stellt die Forschung zu kurzlebigen neuen Parteien daneben.
 
+### → [[GoodNews/Good News - Gute Nachrichten Dezember 2026#Das Buch in der Folie|Good News — Gute Nachrichten Dezember 2026]]
+
+Ein Ausschnitt aus Ungarns Rückbau: Im Oktober 2026 fiel der Kern des Gesetzes gegen LGBTQ-Inhalte, die Folienpflicht für Bücher galt Ende Oktober weiter.
+
 ---
 
 ## Quellen
