@@ -22,6 +22,30 @@ Die Gedankenwelten (luc)
 
 *Alles fließt — auch eine Gedankenwelt. Hier sammelt sich, was zuletzt entstanden ist.*
 
+### Spuren
+
+> **29.12.** — [[Spuren/Iran-hat-der-Krieg-das-Regime-gestaerkt|Iran — hat der Krieg das Regime gestärkt, das er zerschlagen wollte?]]
+>
+> Man wollte eine atomar strebende Terror-Macht zerschlagen, nicht den Menschen helfen — die Spur prüft, ob der Krieg sein Ziel verfehlte und das Regime als Nebenwirkung sogar festigte.
+
+> **25.12.** — [[Spuren/AfD-an-der-Macht-die-Probe-auf-das-Gutachten|AfD an der Macht — die Probe auf das Gutachten]]
+>
+> Das GFF-Gutachten weist der AfD verfassungswidrige Ziele nach. Diese Spur beobachtet über Jahre, ob ihre Praxis das Urteil einlöst — dort, wo sie wirklich Macht hat.
+
+> **23.12.** — [[Spuren/Was-bleibt-von-Project-2025|Was bleibt von Project 2025?]]
+>
+> Seit zwei Jahren wird ein Plan abgearbeitet, jetzt reden Kongress und Gerichte wieder mit. Eine Beobachtung ohne These: was versucht wurde, was zurückgedreht ist, was noch steht.
+
+> **22.12.** — [[Spuren/Duldet-die-Linke-Antisemitismus|Duldet die Linke Antisemitismus?]]
+>
+> Die Linke ist keine antisemitische Partei. Offen ist, ob sie duldet, was in ihrem Namen gesagt wird, und diese Frage entscheidet sich in Berlin.
+
+> **22.12.** — [[Spuren/Israel-Gaza-Voelkerrecht-im-Schatten-der-Aufmerksamkeit|Israel und Gaza — Völkerrecht im Schatten der Aufmerksamkeit]]
+>
+> Recht wird nicht verweigert, sondern vertagt — bis niemand mehr hinsieht. Eine Spur über das Versanden der Rechenschaft, wenn die Kameras weiterziehen.
+
+> → *2 weitere in* [[Spuren]]
+
 ### Zeitgeist
 
 > **28.12.** — [[Zeitgeist/Ines Schwerdtner — Woran wir uns gewoehnt haben|Ines Schwerdtner — Woran wir uns gewöhnt haben]]
@@ -44,7 +68,7 @@ Die Gedankenwelten (luc)
 >
 > Ein Mann, der 1940 nicht verhandelte, und ein Empire, das Bengalen hungern ließ. Tariq Ali will das Heiligenbild abhängen. Wir haben nachgesehen, was darunter hält.
 
-> → *88 weitere in* [[Zeitgeist]]
+> → *85 weitere in* [[Zeitgeist]]
 
 ### Denker
 
@@ -147,30 +171,6 @@ Die Gedankenwelten (luc)
 > Herminia ist 84 und hat keine Zeit. In Pescueza, einem Dorf mit rund 150 Leuten, sollen die Alten bleiben können, solange es irgend geht. Was es braucht, damit am Tisch niemand fehlt.
 
 > → *7 weitere in* [[Kultur]]
-
-### Spuren
-
-> **25.12.** — [[Spuren/AfD-an-der-Macht-die-Probe-auf-das-Gutachten|AfD an der Macht — die Probe auf das Gutachten]]
->
-> Das GFF-Gutachten weist der AfD verfassungswidrige Ziele nach. Diese Spur beobachtet über Jahre, ob ihre Praxis das Urteil einlöst — dort, wo sie wirklich Macht hat.
-
-> **23.12.** — [[Spuren/Was-bleibt-von-Project-2025|Was bleibt von Project 2025?]]
->
-> Seit zwei Jahren wird ein Plan abgearbeitet, jetzt reden Kongress und Gerichte wieder mit. Eine Beobachtung ohne These: was versucht wurde, was zurückgedreht ist, was noch steht.
-
-> **22.12.** — [[Spuren/Duldet-die-Linke-Antisemitismus|Duldet die Linke Antisemitismus?]]
->
-> Die Linke ist keine antisemitische Partei. Offen ist, ob sie duldet, was in ihrem Namen gesagt wird, und diese Frage entscheidet sich in Berlin.
-
-> **22.12.** — [[Spuren/Israel-Gaza-Voelkerrecht-im-Schatten-der-Aufmerksamkeit|Israel und Gaza — Völkerrecht im Schatten der Aufmerksamkeit]]
->
-> Recht wird nicht verweigert, sondern vertagt — bis niemand mehr hinsieht. Eine Spur über das Versanden der Rechenschaft, wenn die Kameras weiterziehen.
-
-> **28.12.** — [[Spuren/Abgewaehlt-kehrt-die-Demokratie-zurueck|Abgewählt — kehrt die Demokratie zurück, wenn die Autoritären gehen?]]
->
-> Ungarn und Serbien haben ihre Autoritären abgewählt, Brasilien hat ihre Rückkehr knapp verhindert. Der leichtere Teil ist geschafft. Gelingt der Rückbau, ohne das Werkzeug des Vorgängers?
-
-> → *1 weitere in* [[Spuren]]
 
 ### Gedanken
 

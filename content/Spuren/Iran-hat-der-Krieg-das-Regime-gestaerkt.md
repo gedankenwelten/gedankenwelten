@@ -16,7 +16,7 @@ status: offen
 konfidenz: 60%
 review-takt: 21-tage
 eroeffnet: 2026-06-19
-aktualisiert: 2026-12-08
+aktualisiert: 2026-12-29
 presseschau_aktualisiert: 2026-09-12
 description: "Man wollte eine atomar strebende Terror-Macht zerschlagen, nicht den Menschen helfen — die Spur prüft, ob der Krieg sein Ziel verfehlte und das Regime als Nebenwirkung sogar festigte."
 raetsel: "Einer schlug auf den Riss im Krug. Hält er seitdem, oder klingt er nur härter?"
@@ -43,12 +43,129 @@ raetsel: "Einer schlug auf den Riss im Krug. Hält er seitdem, oder klingt er nu
 > sondern eine **These über die Wirkung**: Hat der Krieg sein *eigenes* Ziel verfehlt — und als Nebenwirkung
 > das innerlich wankende Regime **gefestigt** statt zerschlagen? Ein Schlag, der schweißt statt zu brechen.
 
-*Stand 08.12.2026 · unsere Einschätzung: 60 %, unverändert seit dem 08.11. · Was wir vermuten und woran wir merken, ob
+*Stand 29.12.2026 · unsere Einschätzung: 60 %, unverändert seit dem 08.11. · Was wir vermuten und woran wir merken, ob
 wir falsch liegen, steht [[#Die These|unter dem Verlauf]].*
 
 ---
 
 ## Verlauf
+
+### 2026-12-29 — Ein ausgeschlagener Rang, kaum noch Öl, ein Jahr danach (Konfidenz 60 % → 60 %)
+
+**Befund:** *(1) Führung.* Mojtaba Khamenei nimmt den Rang eines *Marja* nicht an. In einer schriftlichen Erklärung vom
+12.12. verweist er auf dienstältere Geistliche und auf „andere Probleme“, die er nicht erläutert
+([The Hindu, 12.12.](https://www.thehindu.com/news/international/iran-supreme-leader-declines-leading-religious-rank/article71808813.ece) ·
+[Al Jazeera, 14.12.](https://www.aljazeera.com/news/2026/12/14/irans-supreme-leader-rejects-top-clerical-rank-amid-power-consolidation)).
+Öffentlich gesehen oder gehört wurde er seit März nicht. Mohsen Rezaei, Sekretär des Obersten Nationalen Sicherheitsrats,
+kündigte am 14.12. einen eigenen Rat für wirtschaftliche Sicherheit an. Am selben Tag sagte der frühere Präsident Mohammad
+Khatami, Iran müsse den Krieg beenden und die Regeln für das Amt des Obersten Führers ändern; einen Sturz lehnte er ab. Zur
+Wirtschaftslage sagte er: *„The people are exhausted, and we ourselves are exhausted“* ([Al Jazeera,
+15.12.](https://www.aljazeera.com/news/2026/12/15/iran-hardliners-upset-after-sidelined-reformist-khatami-calls-for-change)).
+
+*(2) Atomprogramm.* Rafael Grossi, Chef der Internationalen Atomenergiebehörde (IAEO), sagte nach der New York Times, die Angriffe vom Juni 2025
+seien militärisch ein Erfolg gewesen: *„The rest has been a waste of time and a mistake.“* Er sehe keinen Beleg, dass der
+Krieg seit Februar das Programm nennenswert getroffen habe; die drei Hauptanlagen seien in diesem Krieg weitgehend
+unberührt geblieben ([Ynet nach NYT](https://www.ynetnews.com/article/bk8hapolqg)). Die IAEO bestreitet das Wort
+„waste of time“, die Zeitung bleibt dabei und beruft sich auf ihr Transkript
+([Newsweek](https://www.newsweek.com/un-nuclear-watchdog-denies-chief-said-iran-war-a-waste-of-time-12815942)). Irans
+Atomchef Eslami sagte am 27.12., die Arbeit gehe *„stronger than before“* weiter, und über eine Ausfuhr des angereicherten
+Urans werde mit niemandem verhandelt. Wo der Bestand ist, legt Teheran nicht offen
+([The Hindu, 27.12.](https://www.thehindu.com/news/international/iran-says-it-will-continue-nuclear-activities-stronger-than-before/article71862352.ece)).
+Am unterirdischen Komplex Pickaxe bei Natans zeigen Satellitenbilder so viel Verkehr wie nie seit Baubeginn. Für eine Anreicherung ist er nach
+Einschätzung der Fachleute wohl noch nicht bereit ([CSIS, 22.12.](https://www.csis.org/analysis/satellite-imagery-pickaxe-mountain)).
+Außenminister Araghchi nahm seine Aussage zur Fatwa gegen Atomwaffen zurück: *„Our leader has not changed this fatwa to
+date“* ([Iran International, 26.12.](https://www.iranintl.com/en/202612266000)).
+
+*(3) Verhandlungen.* Vizepräsident Vance und Finanzminister Bessent boten Teheran in einem Schreiben vom 05.12. direkte Gespräche ohne
+Vermittler an. Nach Teherans Darstellung soll es anfangs nicht um die Sanktionen gehen. Irans Außenamt bestätigte am 28.12. eine
+„Botschaft“, verwies auf die bekannten Bedingungen und nannte das Durchstechen Propaganda, die einen neuen Angriff vorbereite
+([Guardian, 28.12.](https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks)). Trump
+sagte am 22.12. nach dem Treffen mit Israels neuem Ministerpräsidenten Eisenkot, unmittelbar sei nichts geplant. Am 28.12. sagte er,
+ein Angriff auf Pickaxe werde erwogen ([Jewish Insider](https://jewishinsider.com/2026/12/trump-were-looking-at-doing-strikes-on-pickaxe-mountain/)). Eisenkot
+nannte es einen *„strategic mistake“*, dass ein Regimewechsel Kriegsziel gewesen sei
+([BBC](https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o)).
+
+*(4) Wirtschaft.* Ende Dezember sollte Iran nach Ratcliffes Vorhersage keine Öleinnahmen mehr haben. Ganz so ist es nicht gekommen. Die Rohölausfuhr
+über See ist nach dem Internationalen Währungsfonds praktisch zum Erliegen gekommen. Letzte Zahlungen erwartet das
+Analysehaus Kpler bis spätestens Mitte Januar, und Ölprodukte bringen noch rund 300 Mio. Dollar im Monat ([Fortune,
+26.12.](https://fortune.com/2026/12/26/iran-economy-zero-oil-revenue-2027-budget-us-naval-blockade/)). Fachleute in Iran sagen, es werde weiter ausgeführt ([Al Jazeera,
+25.12.](https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade)). Präsident
+Pezeshkian sagte, der fünfte Monat ohne Ölausfuhr beginne ([Iran International](https://www.iranintl.com/en/202612275000)). Sein
+Haushaltsentwurf vom 27.12. gibt knapp 13 % für die Verteidigung aus, damit Raketen und Drohnen *„24 hours a day“* gebaut
+werden. Die Gehälter sollen im Schnitt um 60 % steigen, bei zuletzt 91 % Inflation und einer Wirtschaft,
+die im Sommer um 11,3 % schrumpfte ([Al Jazeera, 27.12.](https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation)).
+Ob die Lkw-Fahrer noch streiken, ist unklar: Bessent sprach am 21.12. vom 30. Tag
+([Fox News](https://www.foxnews.com/world/irans-regime-under-pressure-bessent-backs-striking-truckers-amid-trumps-economic-crackdown)),
+Iran International schreibt am 27.12. von einem Streik Ende November und Anfang Dezember.
+
+*(5) Der Jahrestag.* Am 28.12.2025 schlossen Händler im Teheraner Basar ihre Läden, daraus wurde der Aufstand. Ein Jahr
+später ist er nicht zurückgekehrt; Berichte über große Proteste am 28.12. haben wir bis heute nicht gefunden, bei
+gefiltertem Netz ein schwacher Befund. Still war es im Dezember nicht. An mehreren Universitäten protestierten Studierende
+gegen die Räumung ihrer Wohnheime ([Euronews, 16.12.](https://www.euronews.com/2026/12/16/protests-spread-across-iranian-universities-over-dormitory-eviction-orders)),
+in drei Städten Schülerinnen und Schüler gegen Prüfungen in ungeheizten Klassen ([Iran International,
+27.12.](https://www.iranintl.com/en/202612279073)). Warum daraus kein Aufstand wurde, erklärte Shirvin Zeinalzadeh von der Arizona
+State University schon vor dem Jahrestag mit drei Gründen: die Kontrolle durch die Garden, die Sammlung gegen den äußeren Feind und das Risiko, das
+den meisten zu hoch sei ([The Conversation](https://theconversation.com/a-year-ago-protests-rocked-iran-despite-a-turbulent-12-months-islamic-republic-exudes-control-299067)).
+Die Ermittlungsmission der Vereinten Nationen sagt, die Repression habe angehalten und sich verschärft, mit den Kämpfen als
+Vorwand; über 130 Menschen säßen wegen der Proteste in der Todeszelle ([UN-Menschenrechtsbüro](https://www.ohchr.org/en/press-releases/2026/12/iran-one-year-after-brutal-protest-crackdown-repression-intensifying-un-fact)).
+Iran Human Rights zählt mindestens 136 Todesurteile gegen Protestierende, einige davon inzwischen aufgehoben; fünf der
+Verurteilten waren zur Tatzeit minderjährig ([IHR](https://iranhr.net/en/articles/9255/)). Hingerichtet wurden nach der Organisation Human
+Rights Activists in Iran bis zum 20.12. 1.303 Menschen, 32,2 % weniger als im gleichen Zeitraum 2025 und doch die zweithöchste Zahl in
+elf Jahren; die Todesurteile stiegen um 53,6 % ([HRANA](https://www.en-hrana.org/category/news/), [Iran
+International](https://www.iranintl.com/en/202612251706)). Iran Human Rights kam bis Ende November auf
+747 bestätigte Fälle (Eintrag vom 08.12.); warum die Zählungen so auseinandergehen, haben wir nicht geprüft.
+
+*(6) Die Verbündeten.* Im Irak lief am 18.12. das Ultimatum an die Iran-nahe Miliz Kataib Hisbollah ab.
+Ministerpräsident al-Zaidi besuchte ihre Hochburg Dschurf al-Sachar; die Miliz weigert sich, die Waffen abzugeben
+([Reuters bei Al-Monitor](https://www.al-monitor.com/originals/2026/12/iraq-militia-rejects-weapons-confiscations-defying-prime-minister)).
+Am 21.12. tötete ein Drohnenangriff im Südirak drei Iraner und einen Kommandeur der Miliz; US-Beamte sagten
+Axios anonym, es seien die USA gewesen, Teheran drohte mit *„painful revenge“* ([Al Jazeera,
+22.12.](https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi)). Die
+Miliz griff nach eigenen Angaben als Antwort eine US-Basis in Kuwait an und drohte nach Festnahmen in ihren Reihen der US-Botschaft. Die irakische
+Armee ging in höchste Bereitschaft, die Miliz hielt ihre Leute danach zurück ([ISW, 28.12.](https://understandingwar.org/research/middle-east/iran-update-december-28-2026/)).
+Rezaeis Bitte, die Festgenommenen freizulassen, lehnte Bagdad ab ([Asharq
+Al-Awsat](https://english.aawsat.com/arab-world/5358052-baghdad-rejects-rezaeis-request-release-kataib-hezbollah-shura-council-members),
+saudisch).
+Im Libanon tötete Israel am 26.12. den Generalstabschef der Hisbollah ([Al Jazeera,
+27.12.](https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut)).
+Im Jemen nahmen die Huthis am 23.12. einen Gipfel über der belagerten Stadt Taiz ein ([Le Monde,
+24.12.](https://www.lemonde.fr/international/article/2026/12/24/au-yemen-les-houthistes-s-emparent-du-mont-al-arous-surplombant-la-ville-cle-de-taez_6825118_3210.html)),
+kurz darauf fiel dort der General, der die Truppen der Regierung führte ([Al Jazeera,
+28.12.](https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz)).
+Außenminister Araghchi warb in Libyen, Niger und Ghana um neue Partner ([Premium
+Times](https://allafrica.com/stories/202612170164.html), Nigeria).
+
+*(7) Korrekturen.* Der Eintrag vom 08.12. zählte die Fatwa als weggefallenes Hindernis auf dem Weg zur Bombe. Nach Araghchis
+Rücknahme steht das nicht mehr fest; ein eigenes Wort Mojtabas dazu gibt es öffentlich nicht. Derselbe Eintrag datiert die Abstimmung über das Geheimdienstgesetz auf den 30.11.; nach den meisten
+Berichten war sie am 29.11. In Kraft ist es nicht, es braucht noch den Wächterrat ([Arab Center
+Washington](https://arabcenterdc.org/resource/irans-security-reforms-a-wartime-measure-or-permanent-redistribution-of-power/)).
+
+**Deutung:** Eingetreten ist keine der festgelegten Bedingungen. Beim ersten Kriegsziel, der Bombe, geht Grossis Einschätzung in zwei
+Richtungen: Die Schläge von 2025 warfen das Programm zurück, der Krieg seit Februar kaum. Einen Wiederaufbau belegt weder Eslamis Satz
+noch der Verkehr am Pickaxe-Komplex. Der religiöse Rang, den der letzte Eintrag noch als Zeichen gefestigter Macht zählte,
+fällt weg. Was wächst, ist der Sicherheitsapparat um Rezaei. Ob Mojtaba ihn führt oder von ihm abhängt, ist offen; Al Jazeera
+sieht seine Stellung gefestigt. Dass der landesweite Aufstand nicht wiederkam, passt zur Vermutung vom festeren Regime. Die
+Not, an der die Sammlung hinter der Führung zerbrechen könnte, ist größer als vor einem Jahr; zerbrochen ist sie bisher nicht sichtbar. Beim zweiten Ziel, dem
+Netz der Verbündeten, bewegt sich das meiste gegen uns. Im Irak gerät Teherans Einfluss unter Druck, die Hisbollah hat ihren
+Militärchef verloren, nur die Huthis rücken vor. Zusammen mit der fast versiegten Rohölausfuhr spricht das für die Bedingung,
+an der wir falsch lägen: dass Iran langfristig schwächer und stärker eingehegt hervorgeht. Ob es langfristig so bleibt, weiß noch
+niemand. Ein Regime kann im Inneren die Kontrolle behalten und nach außen schwächer werden, und danach sieht es derzeit aus. Darum bleibt die
+Einschätzung, wo sie war.
+
+**Gegenbeobachtung (Pflicht):** **(1)** Grossis Wortlaut ist umstritten, seine Behörde kommt an die getroffenen Anlagen nicht
+heran, und er warb damals um das Amt des UN-Generalsekretärs. **(2)** Ob der große Protest aus Zustimmung ausbleibt oder aus
+Angst, lässt sich von außen nicht trennen. Zeinalzadeh stützt sich auch auf Zahlen der Regierung. **(3)** Der Verzicht auf den Rang
+lässt sich verschieden lesen. Der Politikwissenschaftler Mehran Kamrava nennt ihn bei einem eher jungen Geistlichen *„perfectly logical“*,
+rechnet aber auch mit erheblichem Widerstand, dem Mojtaba zuvorgekommen sei (Al Jazeera, 14.12.). **(4)** Im Irak ist nichts entschieden. Der Analyst Muhanad Seloom sagt, wenn Bagdad sich
+durchsetze, werde Iran *„from shareholder in the Iraqi state to neighbour“*; jeder amerikanische Angriff auf irakischem Boden
+helfe aber den Milizen ([Al Jazeera,
+24.12.](https://www.aljazeera.com/features/2026/12/24/from-shareholder-to-mere-neighbour-why-iran-is-lashing-out-at-iraq)).
+**(5)** Ratcliffe hatte auch erwartet, dass der Druck Teheran irgendwann zum Einlenken zwingt. Das ist bisher nicht geschehen. **(6)** Weniger
+Hinrichtungen als 2025 sprechen gegen eine Repression, die in allem zunimmt.
+
+**Nächste Station:** der 8. und 9.01., ein Jahr nach den Nächten mit den meisten Toten; Reza Pahlavi, Sohn des 1979 gestürzten Schahs, ruft aus
+dem Exil zu Streiks und Protest auf ([Iran International](https://www.iranintl.com/en/202612286405)) · der Haushalt im Parlament · Bagdad
+und Kataib Hisbollah · Review 19.01.
 
 ### 2026-12-08 — Ein religiöser Rang, ein Streik, ein Bericht aus Genf (Konfidenz 60 % → 60 %)
 
@@ -56,7 +173,7 @@ wir falsch liegen, steht [[#Die These|unter dem Verlauf]].*
 religiöse Instanz, der Gläubige folgen können ([Mehr,
 06.12.](https://en.mehrnews.com/news/249945/41-senior-clerics-endorse-Ayatollah-Khamenei-as-Marja)). Einer der Genannten,
 Hassan Javaheri, nennt seine Unterstützung *„an outright lie“* ([Iran International,
-04.12.](https://www.iranintl.com/en/202612049637)). Am 30.11. billigte das Parlament im Grundsatz, die Abteilung für innere
+04.12.](https://www.iranintl.com/en/202612049637)). Am 30.11. *(nach den meisten Berichten am 29.11., korrigiert 29.12.2026)* billigte das Parlament im Grundsatz, die Abteilung für innere
 Sicherheit aus dem Geheimdienstministerium zu lösen; ihren Leiter soll der Vertreter des Obersten Führers ernennen.
 Hamidreza Azizi liest das als Versuch Mojtabas, seine Macht zu festigen. Kamran Bokhari sieht die Revolutionsgarden als
 Gewinner und den Führer als weitgehend zeremonielle Figur ([Iran International,
@@ -122,7 +239,7 @@ IAEO-Kontrolle“ ist zu pauschal: In Bushehr wird geprüft, an allen anderen Or
 Ernennungen vom Herbst ein religiöser Rang und ein Gesetzentwurf hinzu. Ob das Mojtaba stärkt oder die Garden, ist unter
 Fachleuten strittig. Dass die Regierung die Kämpfe nach Einschätzung der UN-Mission als Vorwand benutzte, passt zur Deutung
 vom 19.06., der Angriff habe dem Regime eine Rechtfertigung für die Härte geliefert. Beim Atomprogramm fällt mit der Fatwa
-ein erklärtes Hindernis weg, und das Thema ist von Gesprächen ausgenommen; das berührt die Bedingung vom schnelleren Weg zur
+ein erklärtes Hindernis weg *(Araghchi nahm das am 26.12. zurück, ergänzt 29.12.2026)*, und das Thema ist von Gesprächen ausgenommen; das berührt die Bedingung vom schnelleren Weg zur
 Waffe, erfüllt sie aber nicht, denn ein Wiederaufbau ist nicht belegt. Auf der Gegenseite steht die Bedingung, dass die
 Sammlung hinter der Führung an der Wirtschaftsnot zerbricht. Einzelne Streiks und Proteste gab es schon im Oktober; der
 Ausstand der Fahrer ist größer und dauert länger. Die Rufe an den Universitäten galten den Toten und der Regierung, nicht
@@ -619,6 +736,15 @@ oder wenn Iran seine regionalen Allianzen rekonstituiert.
 > Eskalation auslöste. Sie passte zur Vermutung, darum fiel sie nicht auf. Aus Afrika und Lateinamerika fehlt weiter jede
 > Stimme.
 
+> [!question] Sweep 29.12.2026 — der Satz, der zu gut passte
+> *„Zeitverschwendung und ein Fehler“*, gesagt vom Chef der Atombehörde: Einen besseren Satz hätte sich diese Spur nicht
+> wünschen können. Darum haben wir nach dem Original gesucht und das Dementi der IAEO gefunden. Beides steht jetzt im
+> Befund. Die zweite Prüfung gilt dem letzten Eintrag. Er zählte den religiösen Rang als Zeichen gefestigter Macht, gestützt auf
+> eine halbamtliche Agentur, und vier Tage später war er vom Tisch. Auch Araghchis Satz zur Fatwa hielt keine drei Wochen. Beides
+> hatte zur Vermutung gepasst. Drittens der Irak: Er ist die deutlichste Bewegung gegen unsere
+> Vermutung und darf nicht hinter dem ruhigen Jahrestag verschwinden, der sie stützt. Aus Afrika kommt diesmal eine Stimme, aus
+> Lateinamerika nach einer kurzen Suche wieder keine.
+
 ## Stimmenspektrum
 
 *Wie blickt die Welt gleichzeitig aus verschiedenen Winkeln auf den 17.06.2026 — nicht nur die Default-Quellen. Jede Stimme mit Provenienz, keine Diskreditierung.*
@@ -656,6 +782,17 @@ oder wenn Iran seine regionalen Allianzen rekonstituiert.
 | **Iran — unabhängig** | Mostafa Tajzadeh aus der Haft: *„do not play with fire“* ([Guardian](https://www.theguardian.com/world/2026/dec/02/iran-leaders-us-naval-blockade-hormuz-anniversary-protests)) | die Wunden vom Januar sind offen | inhaftierter Reformer, Wiedergabe über seine Frau |
 | **Region — Katar** | setzt die Vermittlung trotz Trumps Satz fort ([Al Jazeera](https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal)) | Gespräche statt Bruch | Al Jazeera, katarisch; Katar ist selbst Vermittler |
 | **Globaler Süden** | The Hindu nach ANI und Al Arabiya: die Gespräche hängen an der Anreicherung ([The Hindu](https://www.thehindu.com/news/international/iran-us-negotiations-stalled-over-uranium-enrichment-dispute-mediators-warn-of-renewed-conflict-says-reports/article71727934.ece)) | Stillstand an der ersten Säule | indische Agentur, die eine saudische Quelle wiedergibt |
+
+**Sweep 29.12.2026** — zu Führung, Irak und Afrika:
+
+| Ring | Stimme | Lesart | Provenienz |
+|---|---|---|---|
+| **Iran — staatsnah** | *Keyhan* über Khatami: Amerika habe den Führer getötet, Khatami solle nun das Amt aus der Verfassung tilgen ([Al Jazeera](https://www.aljazeera.com/news/2026/12/15/iran-hardliners-upset-after-sidelined-reformist-khatami-calls-for-change)) | Reform als Verrat im Krieg | ultrakonservativ, Chefredakteur vom früheren Führer eingesetzt |
+| **Iran — Reformlager** | Mohammad Khatami: *„The people are exhausted“*, zur Wirtschaftslage (ebenda) | den Krieg beenden, das System ändern, nicht stürzen | früherer Präsident, an den Rand gedrängt |
+| **Region — Irak** | Ministerpräsident al-Zaidi: *„No more factions after today“* ([Al Jazeera](https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff)) | der Staat holt sich die Waffen zurück | mit amerikanischer Unterstützung im Amt |
+| **Region — Israel** | Gadi Eisenkot: Regimewechsel als Kriegsziel war ein *„strategic mistake“* ([BBC](https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o)) | die Bombe verhindern, nicht das Regime stürzen | Kriegspartei, seit 10.12. im Amt, Nachfolger Netanjahus |
+| **Globaler Süden — Westafrika** | *Premium Times*: Die Militärregierungen im Sahel seien für Teheran attraktive Partner, weil ihr Verhältnis zum Westen gespannt ist ([allAfrica](https://allafrica.com/stories/202612170164.html)) | Iran sucht einen Weg aus der Isolation | nigerianische Zeitung |
+| **Globaler Süden — Indien** | Das Außenministerium verurteilt *„in the strongest terms“* den Angriff auf ein Frachtschiff in der Straße von Hormus, bei dem ein indischer Seemann starb ([Al Jazeera, 29.12.](https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz)) | freie Durchfahrt, ohne einen Täter zu nennen | hat seit November eine Ausnahme für die Durchfahrt (Tiefen-Sweep 08.11.) |
 
 ## Verbindungen
 
