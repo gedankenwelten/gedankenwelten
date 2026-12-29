@@ -154,6 +154,7 @@ Man kann sagen, dass sie das ganze Alte Testament ihrer eigenen Kraft-Kritik unt
 **Ohne Vita im Vault, darum unverlinkt:** Simone de Beauvoir (Kommilitoninnen an der Sorbonne — Hunger gegen Sinn) · Iris Murdoch (hat sie, wie Susan Sontag, im Englischen durchgesetzt; Murdochs Begriff der Aufmerksamkeit stammt direkt von ihr).
 - [[DenkerVita/Susan Sontag|Susan Sontag]] — Nennt den Ilias-Essay 2002 großartig und widerspricht: Wer nur noch den bewaffneten Kampf sieht, dem kann die Gewalt aus dem, der sie erleidet, auch einen Märtyrer oder Helden machen.
 - [[DenkerVita/Rainer Maria Rilke|Rainer Maria Rilke]] — Rilke übte an Tieren und Steinen, was Weil Aufmerksamkeit nennt. In der Politik ließ er sich 1926 von der Kraft begeistern, vor der sie warnte.
+- [[DenkerVita/Clare Carlisle|Clare Carlisle]] — Weil blieb als Gläubige vor der Kirchentür. Carlisle wurde nicht religiös erzogen und mag auf die Frage nach Gott weder Ja noch Nein sagen. Indisches Denken zog beide an, die Verbindung ist unsere.
 
 ---
 - [[DenkerVita/Mae Bengert|Mae Bengert]] — Literatur- und Religionswissenschaftlerin an der HU Berlin, Mitgründerin des Simone Weil denʞkollektiv. Sie liest Weil zuerst als Mystikerin und hält die Dekreation gegen ihre gefährlichste Lesart fest: porös werden, nicht verschwinden. Großzügigkeit wächst für sie aus Verwurzelung, nicht aus Mangel — Weils *L'Enracinement* als Antwort auf ihren Satz über die Aufmerksamkeit.

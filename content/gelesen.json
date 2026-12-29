@@ -310,8 +310,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 243,
-     "aufrufe": 269
+     "leser": 242,
+     "aufrufe": 268
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -325,8 +325,8 @@
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
-     "leser": 27,
-     "aufrufe": 28
+     "leser": 26,
+     "aufrufe": 27
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
@@ -464,11 +464,6 @@
      "aufrufe": 3
     },
     {
-     "pfad": "/DenkerVita/Udo-Marquardt",
-     "leser": 2,
-     "aufrufe": 3
-    },
-    {
      "pfad": "/Geistesblitz/ARTE-Unsere-Zellen-2,-Altern,-Schweineniere-und-die-letzten-Nashoerner",
      "leser": 2,
      "aufrufe": 3
@@ -529,17 +524,17 @@
      "aufrufe": 2
     },
     {
+     "pfad": "/DenkerVita/Udo-Marquardt",
+     "leser": 2,
+     "aufrufe": 2
+    },
+    {
      "pfad": "/GoodNews/Good-News-Gute-Nachrichten-April-2026",
      "leser": 2,
      "aufrufe": 2
     },
     {
      "pfad": "/Kultur/ARTE-Fernweh-Der-alte-Arzt-und-sein-Pferd",
-     "leser": 2,
-     "aufrufe": 2
-    },
-    {
-     "pfad": "/Kultur/Hans-Maggi-Das-Knie-und-das-Meer",
      "leser": 2,
      "aufrufe": 2
     },
@@ -605,6 +600,11 @@
     },
     {
      "pfad": "/DenkerVita/Simone-Weil",
+     "leser": 1,
+     "aufrufe": 2
+    },
+    {
+     "pfad": "/Geistesblitz/Anke-Graness-Denken-in-Beziehungen",
      "leser": 1,
      "aufrufe": 2
     }

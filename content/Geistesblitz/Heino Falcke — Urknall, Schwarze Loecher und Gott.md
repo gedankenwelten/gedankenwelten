@@ -408,6 +408,10 @@ Benjamin Andrae macht aus dem Licht, das Zeit braucht, ein Argument: Gäbe es nu
 
 Zwei Physiker, zwei Götter. Einstein glaubte an Spinozas Gott, der sich in der Harmonie des Seienden zeigt und sich nicht um Menschen kümmert. Falckes Gott hört zu. Beide verbinden ihren Glauben mit dem Staunen über die Naturgesetze, so unsere Gegenüberstellung.
 
+### → [[Denker/Clare Carlisle — Spinozas Religion#Und die Schoah?|Clare Carlisle — Spinozas Religion]]
+
+Falcke antwortet auf das Leid mit der Freiheit und einem Gott, der mitleidet. Carlisle erklärt mit Spinoza, warum sich die Frage nach dem guten Gott dort gar nicht stellt. Tröstlich, sagt sie, sei diese Philosophie nicht.
+
 ---
 
 ## Weiterdenken

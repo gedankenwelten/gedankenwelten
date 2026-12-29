@@ -80,6 +80,7 @@ Ebenfalls seit 2018 moderiert er die *Sternstunde Philosophie* ([Lessing-Akademi
 ## Empfehlenswerte Videos & Vorträge
 
 - [Die größte Lüge der Philosophie](https://www.youtube.com/watch?v=tVJomcbPalg) — Gespräch mit Gert Scobel, April 2026 (76 Min.). Das neue Buch in Rede und Gegenrede, vom Labyrinth bis zur Mystik.
+- [Spinoza – Atheist oder Religionsgründer?](https://www.youtube.com/watch?v=pIZQfdrC0t4) — *Sternstunde Philosophie*, Dezember 2026 (59 Min.). Eilenberger als Gastgeber, zu Gast ist die Philosophin Clare Carlisle.
 - [100 Jahre Michel Foucault: Der Wahnsinn der Freiheit](https://www.youtube.com/watch?v=liUyOK8W2eM) — *Sternstunde Philosophie*, Oktober 2026 (60 Min.). Eilenberger als Gastgeber, zu Gast ist der Kulturwissenschaftler Philipp Felsch.
 - [Aufklärung im Wandel](https://www.youtube.com/watch?v=ZXoKf7dZJwE) — mit dem Journalisten Hanno Rauterberg bei der Lessing-Akademie, aufgenommen im September 2026 (92 Min.). Welche Verantwortung aus der Freiheit folgt, selbst zu denken.
 - [„Der Tod ist auch eine Erlösung“](https://www.youtube.com/watch?v=hraIXzcxP6Y) — *Über das Ende*, Podcast von chrismon, Juni 2025 (51 Min.). Ein persönliches Gespräch über Endlichkeit und Sinn.
@@ -131,6 +132,7 @@ Den Faschismusbegriff hält er für ungeeignet, um das Phänomen Trump hinreiche
 - [[DenkerVita/Barbara Bleisch|Barbara Bleisch]] — moderierte die *Sternstunde Philosophie* bis Ende 2026, jahrelang im Wechsel mit ihm.
 - [[DenkerVita/Agnes Callard|Agnes Callard]] — holt wie er die Philosophie ins eigene Leben zurück, hält aber das Gegenüber für unverzichtbar, wo er vom Weg spricht, den jeder selbst geht. Der Vergleich ist unserer.
 - [[DenkerVita/Susan Sontag|Susan Sontag]] — eine der vier Hauptfiguren von *Geister der Gegenwart*. Sie hat ihrer berühmtesten These über die Bilder später selbst widersprochen.
+- [[DenkerVita/Clare Carlisle|Clare Carlisle]] — Ende 2026 sein Gast in der *Sternstunde Philosophie*, zu Spinoza, über den er selbst an einem Buch arbeitete. Wie er erzählt sie Philosophie an Lebensgeschichten.
 
 ---
 
@@ -140,3 +142,4 @@ Den Faschismusbegriff hält er für ungeeignet, um das Phänomen Trump hinreiche
 - [[Denker/Fabian Bernhardt - Ist die Rache der Ursprung der Moral]] — als Moderator der *Sternstunde Philosophie*
 - [[Zeitgeist/Annette Kehnel — Vom Mittelalter für die Zukunft lernen]] — als Moderator der *Sternstunde Philosophie*
 - [[Zeitgeist/Ivan Krastev — Wie zukunftsfaehig ist Europa]] — als Moderator, aufgezeichnet am St. Gallen Symposium
+- [[Denker/Clare Carlisle — Spinozas Religion]] — als Moderator der *Sternstunde Philosophie*

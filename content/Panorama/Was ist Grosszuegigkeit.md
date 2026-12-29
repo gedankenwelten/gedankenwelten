@@ -2,7 +2,7 @@
 title: "Was ist Großzügigkeit?"
 date: 2026-10-08
 erstellt: 2026-10-08
-aktualisiert: 2026-12-28
+aktualisiert: 2026-12-29
 description: "Beginnt Großzügigkeit, wo der Anspruch endet, und wer kann sie sich leisten? Vier offene Fragen nach der Lüneburger Utopie-Konferenz 2026, und die Stimmen, die sich an ihnen reiben."
 panorama-art: wachsend
 raetsel: "Den Rand des Feldes mähte keiner. Verschenkt hat ihn auch keiner."
@@ -165,13 +165,14 @@ Wo Menschen wenig haben und viel teilen, hängt das oft an Bindungen, die sich v
 - **[[Fred von Allmen — Dana, der innere Reichtum der Grosszuegigkeit#Warum Geben froh macht|Fred von Allmen]]:** Im Moment des Gebens fühlt man sich reich und verbunden, im nächsten Moment, beim Blick auf das, was man noch kriegen könnte, arm, und man hat doch in beiden Momenten gleich viel; „die Essenz des Gebens ist Loslassen“.
 - **[[Karl-Otto Zentel und Anica Heinlein — Nothilfe und Gaza#Vom Paket zum Sparverein|Karl-Otto Zentel]]:** In Somaliland legen Spargruppen ein Zehntel ihrer kleinen Beträge zurück, und in der Dürre halfen sie damit als Erste den Betroffenen; „diese Leute haben wirklich nicht viel“.
 
-<details><summary>Weitere Stimmen (5)</summary>
+<details><summary>Weitere Stimmen (6)</summary>
 
 - **[[Raul Krauthausen — Teilgabe statt Teilhabe#Teilhabe, Teilgabe und die Rampe aus anderem Holz|Raúl Krauthausen]]:** Großzügig sein kann nur, wer etwas zu geben hat und in der Position ist, es zu geben; darum braucht es Teilgabe, die Bühne statt des Rollstuhlplatzes im Publikum.
 - **[[Dietmar Dath und Wolfgang M. Schmitt — Verschwendung als Moeglichkeit#Von Mauss über Bataille zum Punk|Dietmar Dath]]:** Wer nach einem furchtbaren Job abends nur noch ins Kissen sabbert, haut dem, der ihm „verausgabt euch“ rät, eine runter, wenn er die Kraft dazu noch hat.
 
 - **[[Carsten Brosda — Naechste Demokratie#Concordia mit dem Hobel|Carsten Brosda]]:** Wer die Hälfte seines Einkommens fürs Wohnen ausgibt, hat keine Zeit mehr, als Bürger die allgemeinen Belange zu bedenken; der Staat muss dafür sorgen, dass alle überhaupt Spielraum zum Geben haben.
 - **[[Sigl-Gloeckner und Kaczmarczyk — Geld ist genug da#Geld ist ein Vertrag — kann es großzügig sein?|Patrick Kaczmarczyk]]:** Er habe immer nur mit Knappheit zu tun gehabt und rede lieber über Funktionalität als über Großzügigkeit.
+- **[[Denker/Clare Carlisle — Spinozas Religion#Gibt es ein Gut, das alle haben können?|Clare Carlisle]]** (über Spinoza): Verständnis, Weisheit und Wissen sind unbegrenzt vorhanden, und wer das wahrhaft Gute erlebt, will es teilen; „diese Erfahrung macht einen großzügig“.
 - **[[Die geteilte Fuelle — eine Utopie der Maschinen-Aera#Die Basis steht: genug für alle|Luc]]:** Die Knappheit, auf der unsere Ordnung ruht, ist zu weiten Teilen technisch lösbar; bleibt unsere Härte gegeneinander dann eine Notwendigkeit, oder entlarvt sie sich als Gewohnheit?
 
 </details>
@@ -260,6 +261,7 @@ Zu viel kann es auch für die Gruppe werden: Wo Kooperierende Trittbrettfahrer n
 | 25.12.2026 | [[Denker/Rutger Bregman — Ist der Mensch wirklich gut#Wird man besser, wenn einem Gutes zugetraut wird?\|Rutger Bregman — Ist der Mensch wirklich gut?]] | Kann eine Gesellschaft großzügig sein: Was der Vorschuss bewirkt; versteckte Kosten der Kontrolle, in Wiederholungen kleiner (Ziegelmeyer u. a. 2012) |
 | 27.12.2026 | [[Ulrich Schneider — Arm, aber keine Loser#Von der Sammlung zum Gesetz\|Ulrich Schneider — Arm, aber keine Loser]] | Kann eine Gesellschaft großzügig sein: was das Gesetz mit der Nachbarschaftshilfe macht; Lohnfortzahlung 1957 bis 1970, der Tausch zwischen Pflichtgefühl und Vertrauen (van Oorschot, Arts & Halman 2005), Karenztage |
 | 28.12.2026 | [[GoodNews/Mats Schoenauer — Zehn gute Nachrichten 2026#Nachbesprechung\|Mats Schönauer — Zehn gute Nachrichten 2026]] | Kann eine Gesellschaft großzügig sein: ob Geben ansteckt (Jung u. a. 2020, Tsvetkova & Macy 2014), eine Stiftung für wohnungslose Frauen neben städtischen Kürzungen · Schwalbe als Stimme |
+| 29.12.2026 | [[Denker/Clare Carlisle — Spinozas Religion#Gibt es ein Gut, das alle haben können?\|Clare Carlisle — Spinozas Religion]] | Muss man sich Großzügigkeit leisten können: ein Gut, das beim Teilen nicht kleiner wird (Spinoza, *Ethik* IV, Lehrsätze 36 und 37), Geben und Zufriedenheit (Aknin u. a. 2022), und wer den Zugang bezahlt · Carlisle als Stimme |
 
 ---
 

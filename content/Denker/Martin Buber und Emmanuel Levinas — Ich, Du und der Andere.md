@@ -288,6 +288,10 @@ Auch bei Jacques Lacan entsteht das Ich am anderen, nur kühler. Sein großer An
 
 Auch bei Alenka Zupančič, die Žižek vorliest, wird man erst an einem anderen zum Subjekt. Bei Levinas fordert er, bei ihr gibt er Rätsel auf. Beides fehlt vor dem Bildschirm, so unsere Brücke.
 
+### → [[Denker/Clare Carlisle — Spinozas Religion#In Gott sein wie die Welle im Meer|Clare Carlisle — Spinozas Religion]]
+
+Bubers Gott ist ein Du, das den Menschen braucht. Bei Spinoza, wie Carlisle ihn liest, sind wir in Gott wie die Welle im Meer, und ein Gegenüber gibt es nicht. Die Gegenüberstellung ist unsere.
+
 ---
 
 ## Weiterdenken

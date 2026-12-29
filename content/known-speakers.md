@@ -2540,3 +2540,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Antonio Gramsci
 **Status:** ✓ Vollanalyse → [[DenkerVita/Antonio Gramsci]]
+
+## Clare Carlisle
+**Status:** ✓ Vollanalyse → [[DenkerVita/Clare Carlisle]]

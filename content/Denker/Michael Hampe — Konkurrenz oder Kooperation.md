@@ -510,6 +510,10 @@ Das Ranking, auf das Hampe die Hochschulen schauen sah, ist in den USA inzwische
 
 Der größere Rahmen zu Hampes Familiengeschichte: was das Reichserbhofgesetz vorschrieb und wie viele Bauernfamilien es unterliefen.
 
+### → [[Denker/Clare Carlisle — Spinozas Religion#Eine Tugend, keine Mitgliedschaft|Clare Carlisle — Spinozas Religion]]
+
+Auch Carlisle liest Spinoza als religiösen Denker. Bei Hampe bilden die biblischen Geschichten das Herz, bei ihr ist Religion eine Tugend: Man ehrt Gott, indem man die Welt und sich selbst besser versteht.
+
 ---
 
 ## Weiterdenken

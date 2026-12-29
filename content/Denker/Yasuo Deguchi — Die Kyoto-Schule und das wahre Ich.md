@@ -400,6 +400,10 @@ Zwei Antworten auf dieselbe Leere. Zieglers Camus überwindet das Schicksal durc
 
 Graneß zeigt an afrikanischen und indigenen Philosophien ein Denken, in dem der Mensch erst durch Beziehungen entsteht, und nennt den Einwand gleich selbst: Solche Ethiken könnten das Individuum der Gemeinschaft unterordnen. Nakajima hält Deguchis „Self-as-We“ etwas Verwandtes vor. Zu Asien schwieg Graneß an jenem Abend, weil die Fachleute im Saal saßen. Hier ist eine Stimme dazu.
 
+### → [[Denker/Clare Carlisle — Spinozas Religion#Ein Buch aus Leiden|Clare Carlisle — Spinozas Religion]]
+
+Eine ähnliche Frage, zweihundertfünfzig Jahre früher: Wer lernte von wem? Spinoza könnte ein Buch über die Brahmanen gelesen haben, das 1651 in Leiden erschien. Beweisen lässt es sich nicht, sagt Carlisle.
+
 ---
 
 ## Weiterdenken

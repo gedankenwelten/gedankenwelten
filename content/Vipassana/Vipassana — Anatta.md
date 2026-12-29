@@ -181,6 +181,10 @@ Auch Jacques Lacan fand kein festes Ich, auf dem Weg über das Sprechen statt ü
 
 Scobel hält einen Unterschied fest: Buddhistische Lehrtexte argumentieren oft, dass hinter dem Ich kein Träger steckt, das *Zhuangzi* erzählt, dass es weg ist. Und die Wörter wanderten: Für die ersten Übersetzungen buddhistischer Texte lieh man sich daoistische Begriffe.
 
+### → [[Denker/Clare Carlisle — Spinozas Religion#In Gott sein wie die Welle im Meer|Clare Carlisle — Spinozas Religion]]
+
+Bei Spinoza, wie Carlisle ihn erklärt, ist jeder von uns eine Welle, und das Meer ist Gott. Goenka spricht hier nur von Bläschen und Wellen, die entstehen und vergehen. Den Vergleich ziehen wir.
+
 ---
 
 ## Weiterdenken

@@ -246,6 +246,10 @@ Auch Ambedkar las die Ahimsa als Prinzip, das Freiheit zum Handeln lässt, nicht
 
 Beim selben Veranstalter fragt Mooslechner-Brüll, wo die stoische Gelassenheit endet. Zu allem, was geschieht, einfach zu nicken, das könne nicht sein. Mark Aurels Satz, dass oft auch Unrecht tut, wer nichts tut, passt zu dem, was Spitz hier vom Dalai Lama berichtet; zusammengestellt haben wir die beiden.
 
+### → [[Denker/Clare Carlisle — Spinozas Religion#Eine Tugend, keine Mitgliedschaft|Clare Carlisle — Spinozas Religion]]
+
+Der umgekehrte Weg, so unsere Lesart. Der Dalai Lama sucht eine Ethik, die ohne Religion auskommt. Carlisle erinnert daran, dass Religion einmal selbst eine Tugend war, die man übt, bevor daraus Bekenntnis und Zugehörigkeit wurde.
+
 ---
 
 ## Weiterdenken

@@ -6,6 +6,18 @@ tags:
   - links
 ---
 
+## Clare Carlisle — Spinozas Religion
+
+| | |
+|---|---|
+| **Gespräch** | [Spinoza – Atheist oder Religionsgründer?](https://www.youtube.com/watch?v=pIZQfdrC0t4) (Sternstunde Philosophie, SRF Kultur, 27.12.2026) |
+| **Texte** | [Spinoza, *Ethik*, übers. von Auerbach](https://projekt-gutenberg.org/authors/baruch-de-spinoza/books/ethik) · [Rogerius, *De Open-Deure*, 1651](https://archive.org/details/deopendeuretothe00rogeuoft) |
+| **Forschung** | [Carlisle 2025](https://doi.org/10.1080/09608788.2025.2553310) · [King u. a. 2013](https://doi.org/10.1192/bjp.bp.112.112003) · [Vittengl 2018](https://doi.org/10.1097/nmd.0000000000000815) · [Aggarwal u. a. 2023](https://doi.org/10.1186/s12888-023-05091-2) · [Aknin u. a. 2022](https://doi.org/10.1177/09637214221121100) |
+| **Gegenseite** | Steven Nadler: [Gespräch zu *Spinoza, Atheist*](https://press.princeton.edu/ideas/steven-nadler-on-spinoza-atheist) · [Rezension zu *Spinoza’s Religion*](https://literaryreview.co.uk/letting-go-of-god) |
+| **Notiz** | [[Denker/Clare Carlisle — Spinozas Religion]] |
+| **DenkerVita** | [[DenkerVita/Clare Carlisle]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Carlisle_Spinoza_pIZQfdrC0t4_Synchronton_Transkript.txt` |
+
 ## Mats Schönauer — Zehn gute Nachrichten 2026
 
 | | |

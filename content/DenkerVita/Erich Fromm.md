@@ -117,6 +117,7 @@ Politisch tätig ist er vor allem in der Friedensbewegung: SANE 1957, der Kampf 
 - [[DenkerVita/Wilhelm Heitmeyer|Wilhelm Heitmeyer]] — Fromms Befragung von Arbeitern und Angestellten 1930 ist ein Vorläufer von Heitmeyers zehnjähriger Messung der gruppenbezogenen Menschenfeindlichkeit. Der Gesellschafts-Charakter, den eine Gesellschaft hervorbringt, weil sie ihn braucht, kehrt bei Heitmeyer als Frage nach Strukturen wieder, die rohes Verhalten ermöglichen oder sogar stimulieren.
 - [[DenkerVita/Norbert Elias|Norbert Elias]] — Kam wie Fromm von Alfred Weber in Heidelberg nach Frankfurt, wo sie sich kennenlernten. Fromm stellte Beziehungen an die Stelle der Triebe, Elias untersuchte, wie Beziehungen die Triebe zähmen; so lesen wir den Unterschied.
 - [[DenkerVita/Rainer Maria Rilke|Rainer Maria Rilke]] — Rilke schrieb 1926, die Freiheit lasse uns auf halbem Weg zurück, und lobte die „wahren Diktatoren“. Fünfzehn Jahre später erklärt Fromm, warum jemand das wünschen kann. Die Brücke ist unsere.
+- [[DenkerVita/Clare Carlisle|Clare Carlisle]] — Fromm empfahl Spinoza als Therapie. Carlisle liest die *Ethik* als einen Weg, den man übt. Die Verbindung ziehen wir.
 
 ## Gedankenwelten-Notes
 

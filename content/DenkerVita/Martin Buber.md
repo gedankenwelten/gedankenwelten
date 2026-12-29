@@ -238,6 +238,7 @@ Und es gibt den Abstand zwischen Buch und Leben. Der Denker des Du ließ sich nu
 - [[DenkerVita/Albert Camus|Albert Camus]] — zwei Gegner der Todesstrafe dort, wo es am schwersten fällt. Camus trat 1945 für den Kollaborateur Brasillach ein, Buber 1962 für Eichmann. → [[Denker/Eve Morisi — Camus gegen die Todesstrafe|Ève Morisi über Camus' Kampf]]
 - [[DenkerVita/Helene Braun|Helene Braun]] — Die angehende liberale Rabbinerin arbeitet für das House of One, wo Synagoge, Kirche und Moschee unter ein Dach kommen sollen. Bubers Gespräch „von Gewissheit zu Gewissheit“ beschreibt diese Arbeit, so unsere Brücke.
 - [[DenkerVita/Yasuo Deguchi|Yasuo Deguchi]] — Wo Buber vom Du ausgeht, geht Deguchi vom Wir aus (unsere Einordnung).
+- [[DenkerVita/Clare Carlisle|Clare Carlisle]] — Sie schrieb eine Biografie Kierkegaards, dem Buber 1936 widersprach. Ihr Spinoza kennt keinen Gott, der den Menschen anredet; so steht sie für uns Buber gegenüber.
 
 ---
 

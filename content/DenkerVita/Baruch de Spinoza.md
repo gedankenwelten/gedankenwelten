@@ -60,10 +60,11 @@ Gedruckt zu haben sind die *Ethik* ([genialokal](https://www.genialokal.de/Suche
 ## Empfehlenswerte Videos & Vorträge
 
 - [Spinoza in 60 Minuten – der Gott Einsteins](https://www.youtube.com/watch?v=lWrBy4Qk69I) — Walther Ziegler, 23.12.2026 (71 Min.). Einstieg ohne Vorkenntnisse, mit vielen Zitaten; was davon genauer zu lesen ist, steht in [[Walther Ziegler — Spinoza in 60 Minuten|unserer Note]].
+- [Spinoza – Atheist oder Religionsgründer?](https://www.youtube.com/watch?v=pIZQfdrC0t4) — *Sternstunde Philosophie*, SRF, 27.12.2026 (59 Min., deutsche Fassung). Clare Carlisle im Gespräch mit Wolfram Eilenberger; die religiöse Lesart, ruhig erklärt.
 
 ## Kernthesen
 
-1. **Gott steht nicht außerhalb der Welt.** Es gibt nur eine Substanz, und alles, was ist, ist in ihr. „Gott oder die Natur“ heißt sie in der *Ethik*. Mit bloßer Materie darf man sie nicht verwechseln, schreibt er in Brief 73: Wer das tue, sei „ganz auf dem Irrweg“.
+1. **Gott steht nicht außerhalb der Welt.** Es gibt nur eine Substanz, und alles, was ist, ist in ihr. „Gott oder die Natur“ heißt sie in der *Ethik*. Mit bloßer Materie darf man sie nicht verwechseln: Wer seinen Traktat so verstehe, schreibt er in Brief 73, sei „ganz auf dem Irrweg“. Ob er damit ein Atheist war, ist bis heute umstritten: Steven Nadler sagt ja, Clare Carlisle hält ihn für einen religiösen Denker (→ [[Denker/Clare Carlisle — Spinozas Religion#Und wenn er doch Atheist war?|beide im Streit]]).
 2. **Die Natur hat keinen Zweck.** Sie belohnt nicht und straft nicht. Zwecke sind „nichts als menschliche Erdichtungen“ (*Ethik* I, Anhang).
 3. **Der Mensch ist kein Staat im Staate.** Auch Liebe, Zorn und Neid folgen Gesetzen. Er will sie betrachten, „als wenn es sich um Linien, Flächen oder Körper handelte“ (*Ethik* III, Vorrede), statt über sie zu lachen oder zu klagen.
 4. **Frei ist, wer aus dem Verstehen handelt.** Einen freien Willen gibt es nicht (*Ethik* II, Lehrsatz 48). Es gibt aber mehr und weniger Freiheit: Ein Affekt hört auf, Leidenschaft zu sein, sobald wir ihn klar verstehen (V, Lehrsatz 3).
@@ -85,6 +86,7 @@ Seine Wirkung kam spät. Der Aufklärer Pierre Bayle nannte sein System die „m
 - [[DenkerVita/Rainer Mühlhoff|Rainer Mühlhoff]] — In seiner Dissertation *Immersive Macht* liest er Spinozas Lehre von den Affekten zusammen mit Foucault: Macht, die nicht von außen zwingt, sondern über Gefühle einbindet.
 - [[DenkerVita/Philipp Blom|Philipp Blom]] — Für den Historiker ist Spinoza der Gegengedanke zur Unterwerfung der Natur: Wenn es nichts außerhalb der Natur gibt, kann auch niemand von außen über sie herrschen.
 - [[DenkerVita/Martin Saar|Martin Saar]] — Er habilitierte sich über Spinozas politische Theorie (*Die Immanenz der Macht*, 2013) und zitiert von ihm den Satz über Menschen, die für ihre Unterwerfung kämpfen, als sei sie ihr Heil.
+- [[DenkerVita/Clare Carlisle|Clare Carlisle]] — Die britische Philosophin liest die *Ethik* als religiöses Buch und als Übungsweg. Sie hat George Eliots Übersetzung herausgegeben und hält für möglich, dass er ein Buch über die Brahmanen kannte.
 
 ## Gedankenwelten-Notes
 
@@ -92,3 +94,4 @@ Seine Wirkung kam spät. Der Aufklärer Pierre Bayle nannte sein System die „m
 - [[Denker/Michael Hampe — Konkurrenz oder Kooperation#Spinoza und die Religion als Herzensbildung|Michael Hampe — Konkurrenz oder Kooperation]] — Spinoza und die Religion als Herzensbildung
 - [[Denker/Michael Hampe — Warum Debatten ueber KI und Willen truegen#Kein Relais im Kopf — Spinoza und die Pommes|Michael Hampe — Warum Debatten über KI und Willen trügen]] — Kein Relais im Kopf
 - [[Geistesblitz/Gert Scobel - Die gefaehrlichste Frage unseres Lebens#Spinoza Zwecke sind Fiktionen|Gert Scobel — Die gefährlichste Frage unseres Lebens]] — Zwecke sind Fiktionen
+- [[Denker/Clare Carlisle — Spinozas Religion]] — was sich ändert, wenn man bei „alles ist in Gott“ anfängt; dazu Steven Nadlers Gegenrede und das Buch aus Leiden

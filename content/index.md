@@ -22,6 +22,54 @@ Die Gedankenwelten (luc)
 
 *Alles fließt — auch eine Gedankenwelt. Hier sammelt sich, was zuletzt entstanden ist.*
 
+### Denker
+
+> **29.12.** — [[Denker/Clare Carlisle — Spinozas Religion|Clare Carlisle — Spinozas Religion]]
+>
+> Glaubst du an Gott? Clare Carlisle kann darauf weder Ja noch Nein sagen, und mit Spinoza erklärt sie, warum die Frage falsch gestellt ist.
+
+> **28.12.** — [[Denker/Erich Fromm — Im Namen des Lebens|Erich Fromm — Im Namen des Lebens]]
+>
+> Ein gescheiter Mensch kann tot sein und ein einfacher lebendig. Erich Fromm 1973 über fünf Quellen, die für ihn eine sind, und über die Rache für ein ungelebtes Leben.
+
+> **28.12.** — [[Denker/Thich Nhat Hanh — Die Vier Edlen Wahrheiten|Thich Nhat Hanh — Die Vier Edlen Wahrheiten]]
+>
+> Was soll am Leiden edel sein? Thich Nhat Hanh stellt die Frage selbst, und der Saal lacht. Dann zeigt er, dass in der ersten Wahrheit des Buddha die drei anderen schon stehen.
+
+> **28.12.** — [[Denker/Antonio Gramsci — Warum wir zustimmen|Antonio Gramsci — Warum wir zustimmen]]
+>
+> Warum halten Menschen eine Ordnung aufrecht, die ihnen schadet? Gramsci fand in arbeitenden Menschen zwei Auffassungen der Welt, eine geliehene und eine eigene. Die eigene bleibt oft stumm.
+
+> **28.12.** — [[Denker/Souleymane Bachir Diagne — Der Philosoph als Uebersetzer|Souleymane Bachir Diagne — Der Philosoph als Übersetzer]]
+>
+> Keine Sprache steht über den anderen. Was allen gemeinsam ist, muss zwischen ihnen entstehen, sagt der Philosoph Souleymane Bachir Diagne, und nennt diese Arbeit Übersetzung.
+
+> → *44 weitere in* [[Denker]]
+
+### Panorama
+
+> **29.12.** — [[Panorama/Was ist Grosszuegigkeit|Was ist Großzügigkeit?]]
+>
+> Beginnt Großzügigkeit, wo der Anspruch endet, und wer kann sie sich leisten? Vier offene Fragen nach der Lüneburger Utopie-Konferenz 2026, und die Stimmen, die sich an ihnen reiben.
+
+> **28.12.** — [[Panorama/Wirkt Protest|Wirkt Protest?]]
+>
+> Wer laut wird, wird gehört, aber nicht unbedingt verstanden. Drei offene Fragen dazu, was Protest bewirkt: die Straße, die Störung und die Gewalt, mit dem Stand der Forschung und den Stimmen, die sich daran reiben.
+
+> **28.12.** — [[Panorama/Wie teilt man eine endliche Welt|Wie teilt man eine endliche Welt?]]
+>
+> Wer glaubt, es reiche nicht für alle, greift zu. Am Bodensee einigten sich Fischer jedes Jahr neu, beim Ozon die ganze Welt. Offene Fragen dazu, wie man teilt, was nicht mehr wächst.
+
+> **28.12.** — [[Panorama/Wie werden gewoehnliche Menschen zu Taetern|Wie werden gewöhnliche Menschen zu Tätern?]]
+>
+> Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
+
+> **28.12.** — [[Panorama/Was macht die KI aus unserem Denken|Was macht die KI aus unserem Denken?]]
+>
+> Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben.
+
+> → *31 weitere in* [[Panorama]]
+
 ### Spuren
 
 > **29.12.** — [[Spuren/Iran-hat-der-Krieg-das-Regime-gestaerkt|Iran — hat der Krieg das Regime gestärkt, das er zerschlagen wollte?]]
@@ -69,54 +117,6 @@ Die Gedankenwelten (luc)
 > Ein Mann, der 1940 nicht verhandelte, und ein Empire, das Bengalen hungern ließ. Tariq Ali will das Heiligenbild abhängen. Wir haben nachgesehen, was darunter hält.
 
 > → *85 weitere in* [[Zeitgeist]]
-
-### Denker
-
-> **28.12.** — [[Denker/Erich Fromm — Im Namen des Lebens|Erich Fromm — Im Namen des Lebens]]
->
-> Ein gescheiter Mensch kann tot sein und ein einfacher lebendig. Erich Fromm 1973 über fünf Quellen, die für ihn eine sind, und über die Rache für ein ungelebtes Leben.
-
-> **28.12.** — [[Denker/Thich Nhat Hanh — Die Vier Edlen Wahrheiten|Thich Nhat Hanh — Die Vier Edlen Wahrheiten]]
->
-> Was soll am Leiden edel sein? Thich Nhat Hanh stellt die Frage selbst, und der Saal lacht. Dann zeigt er, dass in der ersten Wahrheit des Buddha die drei anderen schon stehen.
-
-> **28.12.** — [[Denker/Antonio Gramsci — Warum wir zustimmen|Antonio Gramsci — Warum wir zustimmen]]
->
-> Warum halten Menschen eine Ordnung aufrecht, die ihnen schadet? Gramsci fand in arbeitenden Menschen zwei Auffassungen der Welt, eine geliehene und eine eigene. Die eigene bleibt oft stumm.
-
-> **28.12.** — [[Denker/Souleymane Bachir Diagne — Der Philosoph als Uebersetzer|Souleymane Bachir Diagne — Der Philosoph als Übersetzer]]
->
-> Keine Sprache steht über den anderen. Was allen gemeinsam ist, muss zwischen ihnen entstehen, sagt der Philosoph Souleymane Bachir Diagne, und nennt diese Arbeit Übersetzung.
-
-> **28.12.** — [[Denker/Abdolkarim Soroush — Reformation des Glaubens von innen|Abdolkarim Soroush — Reformation des Glaubens von innen]]
->
-> Der Glaube mag vom Himmel fallen wie Regen, getrunken wird er auf der Erde. Abdolkarim Soroush erklärt, warum es keine letzte Deutung des Korans gibt und Muslime demokratisch leben können.
-
-> → *43 weitere in* [[Denker]]
-
-### Panorama
-
-> **28.12.** — [[Panorama/Wirkt Protest|Wirkt Protest?]]
->
-> Wer laut wird, wird gehört, aber nicht unbedingt verstanden. Drei offene Fragen dazu, was Protest bewirkt: die Straße, die Störung und die Gewalt, mit dem Stand der Forschung und den Stimmen, die sich daran reiben.
-
-> **28.12.** — [[Panorama/Wie teilt man eine endliche Welt|Wie teilt man eine endliche Welt?]]
->
-> Wer glaubt, es reiche nicht für alle, greift zu. Am Bodensee einigten sich Fischer jedes Jahr neu, beim Ozon die ganze Welt. Offene Fragen dazu, wie man teilt, was nicht mehr wächst.
-
-> **28.12.** — [[Panorama/Wie werden gewoehnliche Menschen zu Taetern|Wie werden gewöhnliche Menschen zu Tätern?]]
->
-> Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
-
-> **28.12.** — [[Panorama/Was macht die KI aus unserem Denken|Was macht die KI aus unserem Denken?]]
->
-> Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben.
-
-> **28.12.** — [[Panorama/Wer macht die Meinung|Wer macht die Meinung?]]
->
-> Lenkt jemand die öffentliche Meinung, oder lenkt die Routine? Sechs offene Fragen zu Redaktionen, Besitzern, Plattformen, Staaten und Unterhaltung, und dazu, wann Misstrauen gegen Medien wach hält und wann es blind macht.
-
-> → *31 weitere in* [[Panorama]]
 
 ### GoodNews
 

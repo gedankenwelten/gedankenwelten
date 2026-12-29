@@ -300,6 +300,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Mariana Mazzucato|Mariana Mazzucato]]** — Ökonomin (geb. 1968 in Rom), University College London, Gründungsdirektorin des Institute for Innovation and Public Purpose; *Das Kapital des Staates*, *Mission*, *Ein Kapitalismus, der allen nützt*; wer bei neuer Technik das Risiko trägt und wer den Gewinn bekommt
 
+**[[DenkerVita/Clare Carlisle|Clare Carlisle]]** — Philosophin und Biografin (*1977), King's College London; liest Spinozas *Ethik* als Übungsweg und Religion als Tugend; *Spinoza's Religion* (2021), *Der Philosoph des Herzens* (über Kierkegaard)
+
 **[[DenkerVita/Clara Mattei|Clara Mattei]]** — Ökonomin; Austerität als Kern des Kapitalismus, Liberalismus-Faschismus-Konvergenz, *The Capital Order*
 
 **[[DenkerVita/Cornelia Mooslechner-Bruell|Cornelia Mooslechner-Brüll]]** — österreichische Politikwissenschaftlerin und philosophische Praktikerin (PHILOSKOP, Baden bei Wien); von der radikalen Demokratietheorie zur Philosophie für den Alltag; *Radikale Freiheit*

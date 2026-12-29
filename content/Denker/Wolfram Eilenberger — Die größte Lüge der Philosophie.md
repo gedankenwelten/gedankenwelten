@@ -280,6 +280,10 @@ Eilenberger auf der anderen Seite des Tisches, als Moderator der *Sternstunde Ph
 
 Das wachsende Panorama führt Eilenberger als Stimme unter „Verlernen wir das Denken, wenn wir es auslagern?“.
 
+### → [[Denker/Clare Carlisle — Spinozas Religion#Neid, betrachtet wie ein Dreieck|Clare Carlisle — Spinozas Religion]]
+
+Eilenberger als Gastgeber, und zu Gast ist eine Universitätsphilosophin, die ihr Fach mit ihrem Leben verbindet. Carlisle liest seit dreißig Jahren dasselbe Buch und erzählt, wie es ihr hilft, wenn sie sich ärgert.
+
 ---
 
 ## Weiterdenken
