@@ -354,14 +354,14 @@
      "aufrufe": 11
     },
     {
-     "pfad": "/Zeitgeist/G20-Miami-Die-Reden-im-Wortlaut",
-     "leser": 9,
-     "aufrufe": 11
-    },
-    {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
      "leser": 8,
      "aufrufe": 11
+    },
+    {
+     "pfad": "/Zeitgeist/G20-Miami-Die-Reden-im-Wortlaut",
+     "leser": 8,
+     "aufrufe": 10
     },
     {
      "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
@@ -372,6 +372,11 @@
      "pfad": "/DenkerVita/Marie-Kristin-Boese",
      "leser": 6,
      "aufrufe": 7
+    },
+    {
+     "pfad": "/DenkerVita/Mark-Reicher",
+     "leser": 6,
+     "aufrufe": 6
     },
     {
      "pfad": "/Geistesblitz/Albert-Moukheiber-Mein-Hirn-und-ich",
@@ -390,11 +395,6 @@
     },
     {
      "pfad": "/DenkerVita/Jan-Keno-Janssen",
-     "leser": 5,
-     "aufrufe": 5
-    },
-    {
-     "pfad": "/DenkerVita/Mark-Reicher",
      "leser": 5,
      "aufrufe": 5
     },
@@ -559,11 +559,6 @@
      "aufrufe": 2
     },
     {
-     "pfad": "/Zeitgeist/Martin-Oetting-Erbschaftsteuer,-Reiche-und-das-ZDF",
-     "leser": 2,
-     "aufrufe": 2
-    },
-    {
      "pfad": "/Zeitgeist/Torsten-Heinrich-Was-die-Tagesschau-verschweigt",
      "leser": 2,
      "aufrufe": 2
@@ -605,6 +600,11 @@
     },
     {
      "pfad": "/Geistesblitz/Mark-Benecke-und-Ines-Azrael-KI-Agenten-2,-Ab-wann-Bewusstsein",
+     "leser": 1,
+     "aufrufe": 2
+    },
+    {
+     "pfad": "/Zeitgeist/Akkudoktor-Lanz-und-die-Energiewende",
      "leser": 1,
      "aufrufe": 2
     }
@@ -940,8 +940,8 @@
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 207,
-     "aufrufe": 222
+     "leser": 208,
+     "aufrufe": 223
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -1245,8 +1245,8 @@
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
-     "leser": 207,
-     "aufrufe": 222
+     "leser": 208,
+     "aufrufe": 223
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
