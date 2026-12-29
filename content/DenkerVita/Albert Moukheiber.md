@@ -2,7 +2,7 @@
 title: Albert Moukheiber — DenkerVita
 description: "Hirnforscher, Psychologe, Amateurzauberer: Albert Moukheiber erklärt mit Vergnügen das Gehirn und warnt zugleich davor, alles mit dem Gehirn zu erklären."
 date: 2026-07-07
-aktualisiert: 2026-12-23
+aktualisiert: 2026-12-29
 raetsel: "Er maß, wohin Ängstliche nicht schauen. Heute geht er neben ihnen her."
 tags: [denker-vita, neurowissenschaft, psychologie, kognition, frankreich, libanon]
 ---
@@ -40,7 +40,7 @@ Zum Master ging er nach Frankreich. Seine erste Forschung galt Brillen für virt
 
 Er tritt auf, er schreibt Kolumnen, er zaubert ein wenig, und im Porträt seines Kollektivs steht, er tue das unter dem Vorwand, die Aufmerksamkeit zu erforschen ([Chiasma](https://www.chiasma.co/)). Seine Sprechstunde hält er seit der Pandemie im Gehen, am Canal Saint-Martin in Paris; den Körper mitzunehmen, scheine dem Denken gutzutun. Per Video behandelt er auch Menschen im Libanon ([L'Orient Today 2024](https://today.lorientlejour.com/article/1426125/albert-moukheiber-its-not-the-people-who-are-leaving-lebanon-its-lebanon-that-is-abandoning-its-people.html)).
 
-Das Land hat ihn nicht losgelassen. Seit 2002 ging er dort, so erzählt er im selben Gespräch, bei allen Demonstrationen mit, und vor zwei Wahlen half er, Gesprächsgruppen und gemeinsame Listen auf die Beine zu stellen. Was er dort sieht, beschreibt er mit den Begriffen seines Fachs: Ein Gesetz gebe den Menschen einen Rahmen, in dem sie voraussehen können, was geschieht. Falle er weg, werde das Leben unplanbar, die Angst wachse, die Geduld schwinde. Über die Auswanderer, die zu ihm kommen, sagt er: Nicht die Menschen verließen den Libanon, der Libanon verlasse seine Menschen.
+Das Land hat ihn nicht losgelassen. Seit 2002 ging er dort, so erzählt er im selben Gespräch, bei allen Demonstrationen mit, und vor zwei Wahlen half er, Gesprächsgruppen und gemeinsame Listen auf die Beine zu stellen. Was er dort sieht, beschreibt er mit den Begriffen seines Fachs: Ein Gesetz gebe den Menschen einen Rahmen, in dem sie voraussehen können, was geschieht. Falle er weg, werde das Leben unplanbar, die Angst wachse, die Geduld schwinde. Über die Auswanderer, die zu ihm kommen, sagt er: Nicht die Menschen verließen den Libanon, der Libanon verlasse seine Menschen ([L'Orient Today 2024](https://today.lorientlejour.com/article/1426125/albert-moukheiber-its-not-the-people-who-are-leaving-lebanon-its-lebanon-that-is-abandoning-its-people.html)).
 
 2025 bekam er für *Neuromania* den Preis „Sciences et société“ der [Académie littéraire de Bretagne](https://academiedebretagne.com/2025/12/prix-sciences-et-societe-2025/). Im April 2026 lief auf ARTE der Zweiteiler *Wie unser Gehirn uns austrickst*, frei nach seinem ersten Buch, mit ihm als Gastgeber.
 
@@ -64,6 +64,8 @@ Das Land hat ihn nicht losgelassen. Seit 2002 ging er dort, so erzählt er im se
 - [Votre cerveau vous joue des tours](https://www.youtube.com/watch?v=DgtbyX68N0c) — Vortrag über den Zweifel beim Entscheiden, französisch.
 - *Wie unser Gehirn uns austrickst* — ARTE, zwei Teile, 2026. Auf Deutsch nicht mehr zu sehen; die französische Fassung verleiht [ARTE für 4,99 Euro](https://vod.arte.tv/detail/notre-cerveau-nous-joue-des-tours) (Stand 23.12.2026).
 
+Zum Lesen: [„Ist es am Ende besser, ein Pessimist zu sein?“](https://www.sueddeutsche.de/leben/albert-moukheiber-neurowissenschaft-meditation-psychologie-interview-li.3566418), ein Interview von Johanna Adorján, Süddeutsche Zeitung, 23. Dezember 2026, mit Abo.
+
 ---
 
 ## Kernthesen
@@ -80,8 +82,18 @@ Das Land hat ihn nicht losgelassen. Seit 2002 ging er dort, so erzählt er im se
 
 6. **Misstrauen haben wir für Menschen gelernt, für Maschinen nicht.** Dass andere lügen können, wissen wir seit der Kindheit. Bei Thermometer und Metermaß brauchten wir diese Vorsicht nie. [▶ 4:05](https://www.youtube.com/watch?v=IDpdBH3xWgs&t=245) Nun müssten wir sie auf die KI übertragen, *„das Problem ist, dass man so etwas nicht verordnen kann“*. [▶ 8:12](https://www.youtube.com/watch?v=IDpdBH3xWgs&t=492) Aufklärung allein hält er für *„sehr, sehr weit davon entfernt, auszureichen“*; sie schiebe die Last wieder auf den Einzelnen. [▶ 51:54](https://www.youtube.com/watch?v=IDpdBH3xWgs&t=3114) (unsere Übersetzung) Das sagt einer, der selbst ein Kollektiv zur Aufklärung mitgegründet hat. Für die Lösungen, sagt er offen, sei er nicht der Fachmann. [▶ 33:40](https://www.youtube.com/watch?v=IDpdBH3xWgs&t=2020)
 
+*Was Moukheiber in den nächsten drei Punkten sagt, stammt aus dem Interview der Süddeutschen Zeitung. Wir kennen es aus einer Lesung auf YouTube, nicht aus dem gedruckten Text, und geben es darum in eigenen Worten wieder.*
+
+7. **Um sich selbst zu sehen, braucht man die anderen.** Wer überheblich ist, hält sich selten dafür. Gibt es Ärger, liegt es für ihn an den anderen, die nichts begreifen. Recht hat aus der eigenen Sicht jeder, sagt Moukheiber, und darum brauche es ein Gegenüber, um die eigenen schwierigen Seiten zu bemerken ([SZ 2026](https://www.sueddeutsche.de/leben/albert-moukheiber-neurowissenschaft-meditation-psychologie-interview-li.3566418)). In der [[Albert Moukheiber — Mein Hirn und die anderen|zweiten Folge]] seines Films verunsichern uns die anderen und machen uns manchmal klüger. Hier halten sie uns den Spiegel hin.
+
+8. **Meditieren, wenn man es gern tut.** Dann unbedingt, sagt er. Wer sich um fünf Uhr aus dem Bett zwingt, um vor dem Frühsport noch eine Stunde Meditation unterzubringen, mache daraus ein Stück Selbstoptimierung, und der Druck helfe nicht. Manchen liege es einfach nicht, ihnen tue vielleicht Sport besser. Eine Regel für alle will er daraus nicht machen: Hier und da sei es gut, sich zu überwinden, nur eben nicht immer. Dass die Gehirne buddhistischer Mönche anders arbeiten, erklärt er nicht allein mit dem Meditieren, sondern mit ihrem ganzen Leben. Und er habe Mönche getroffen, die depressiv waren ([SZ 2026](https://www.sueddeutsche.de/leben/albert-moukheiber-neurowissenschaft-meditation-psychologie-interview-li.3566418)). Eine verwandte Frage stellt der Philosoph Gert Scobel: ob solche Unterschiede vom Üben kommen oder von den Menschen, die sich dafür entscheiden (→ [[Gert Scobel — Meditation kann gefaehrlich sein|Meditation kann gefährlich sein]]).
+
+9. **Beim Verhalten anzufangen, ist oft leichter.** Gedanken und Verhalten wirken aufeinander, sagt er, und irgendwo müsse man in den Kreis hinein. Die Angst lasse sich schwer abstellen. Aber man könne aufhören, ihr auszuweichen, und trotzdem hingehen. Geschieht dabei oft genug nichts Schlimmes, änderten sich auch die Gedanken ([SZ 2026](https://www.sueddeutsche.de/leben/albert-moukheiber-neurowissenschaft-meditation-psychologie-interview-li.3566418)). Dass es auch besser wirkt, sagt er damit nicht. Für Depressionen bei Erwachsenen fand eine Auswertung von 45 Studien keinen Beleg, dass es einen Unterschied macht, ob die Therapie beim Verhalten ansetzt, bei den Gedanken oder bei beidem ([Čihařová u. a. 2021](https://doi.org/10.1037/ccp0000654), Netzwerk-Meta-Analyse).
+
 > [!question] Weitergedacht
 > Er warnt davor, menschliche Schwierigkeiten dem Gehirn zuzuschreiben, und wird mit Filmen und Büchern bekannt, in denen *das Gehirn* uns austrickst. *Lässt sich ein Bild bekämpfen, das man selbst so gern benutzt, oder ist gerade das die ehrlichste Stelle, um es zu tun?*
+>
+> Und Punkt 8 neben Punkt 9: Zum Meditieren soll man sich nicht zwingen, der Angst nicht ausweichen, und manchmal muss man sich eben überwinden. *Woran merkt man, welches von beidem gerade dran ist?*
 
 ---
 

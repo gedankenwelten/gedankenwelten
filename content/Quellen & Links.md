@@ -4891,6 +4891,7 @@ tags:
 | **Film heute** | [*Notre cerveau nous joue des tours*, ARTE VOD, französisch, 4,99 €](https://vod.arte.tv/detail/notre-cerveau-nous-joue-des-tours) |
 | **Buch** | *Fake Brain* (Goldmann, 2021) |
 | **Weitere Videos** | [Bin ich mein Hirn? (ARTE, 2022)](https://www.youtube.com/watch?v=jR-aoAsrAmg) · [Trench Tech, September 2026, französisch](https://www.youtube.com/watch?v=IDpdBH3xWgs) |
+| **Interview** | [„Ist es am Ende besser, ein Pessimist zu sein?“, Johanna Adorján, *Süddeutsche Zeitung*, 23.12.2026, mit Abo](https://www.sueddeutsche.de/leben/albert-moukheiber-neurowissenschaft-meditation-psychologie-interview-li.3566418) |
 | **Notiz** | [[Albert Moukheiber — Mein Hirn und ich]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Moukheiber_Gehirn_Transkript.txt` |
 
