@@ -75,7 +75,7 @@ Und das Trinkwasser? Der Begleiter zeigt auf einen Tank über dem Fluss: Von hie
 
 [▶ 7:40](https://www.youtube.com/watch?v=A4Sy335uL-E&t=460) — Hier wird das Video historisch, und es erzählt die bitterste Geschichte des Abends. Um die Menschen vom verseuchten Oberflächenwasser wegzubringen, wurden in Bangladesch ab den 1970er Jahren Millionen billiger Rohrbrunnen gebohrt. Viele davon trafen auf Grundwasser mit natürlichem Arsen. *„Das Problem mit arsenhaltigem Wasser ist, dass man es nicht sieht, nicht schmeckt und nicht riecht"*, heißt es im eingeschnittenen Al-Jazeera-Bericht. Wasser, das sauber aussah und die Lösung sein sollte, vergiftete die Leute.
 
-Eine Frau, Salma Begum, wusste lange nicht, was ihr fehlte. Es war das Wasser. Arsen verursacht Hautläsionen und Krebs, und Abkochen hilft nicht, im Gegenteil: Es dickt das Gift ein. [▶ 8:25](https://www.youtube.com/watch?v=A4Sy335uL-E&t=505) Aus einem Bericht von Somoy TV kommt die Antwort, die man gefunden hat: Belastete Brunnen werden rot angestrichen, sichere grün. Nur werden rote Pumpen nicht unbedingt abgestellt. Man badet und spült weiter mit dem Wasser, und manche Haushalte trinken es weiter, weil das nächste sichere Wasser zu weit ist.
+Eine Frau, Salma, wusste lange nicht, was ihr fehlte. Es war das Wasser. Arsen verursacht Hautläsionen und Krebs, und Abkochen hilft nicht, im Gegenteil: Es dickt das Gift ein. [▶ 8:25](https://www.youtube.com/watch?v=A4Sy335uL-E&t=505) Aus einem Bericht von Somoy TV kommt die Antwort, die man gefunden hat: Belastete Brunnen werden rot angestrichen, sichere grün. Nur werden rote Pumpen nicht unbedingt abgestellt. Man badet und spült weiter mit dem Wasser, und manche Haushalte trinken es weiter, weil das nächste sichere Wasser zu weit ist.
 
 Derselbe Begleiter fasst es in einen Satz über Klasse: Die Reichen und Gebildeten wüssten, dass man dieses Wasser nicht trinkt, aber die Ärmsten, *„so 80 Prozent"*, wüssten es nicht und würden krank. [▶ 9:11](https://www.youtube.com/watch?v=A4Sy335uL-E&t=551) Die Zahl ist eine Schätzung im Gespräch, keine Statistik. Der Gedanke dahinter trägt weiter als sie: Ein Gift, das man nicht wahrnimmt, trifft zuerst die, die auf Wissen angewiesen sind, das man ihnen nicht gegeben hat.
 
@@ -278,7 +278,7 @@ Zwei Reise-YouTuber, zwei entgegengesetzte Schieflagen des Blicks. Maggi sieht a
 
 ### → [[Karim El-Gawhary — Subjekte ihrer eigenen Geschichte]]
 
-El-Gawharys Leitfaden ist, Menschen zu Subjekten ihrer eigenen Geschichte zu machen. Frasers Titel spricht von „Millionen“, die vergiftet werden, also von einer Masse; im Film reden dann der Mann am Ufer, die Begleiter und Salma Begum, und das wichtigste Argument entsteht im Streit auf dem Markt. Liest man Fraser mit El-Gawhary, liegt der Weg vom Elendsblick zur Aufklärung genau in diesem Übergang von der Zahl zur Stimme. El-Gawhary selbst nennt Fraser nicht.
+El-Gawharys Leitfaden ist, Menschen zu Subjekten ihrer eigenen Geschichte zu machen. Frasers Titel spricht von „Millionen“, die vergiftet werden, also von einer Masse; im Film reden dann der Mann am Ufer, die Begleiter und Salma, und das wichtigste Argument entsteht im Streit auf dem Markt. Liest man Fraser mit El-Gawhary, liegt der Weg vom Elendsblick zur Aufklärung genau in diesem Übergang von der Zahl zur Stimme. El-Gawhary selbst nennt Fraser nicht.
 
 ### → [[Nicole Bendsen - Zirkulaerer Wert statt lineares Risiko]]
 

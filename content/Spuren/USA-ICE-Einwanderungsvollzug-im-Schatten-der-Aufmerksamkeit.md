@@ -111,7 +111,7 @@ Präsenzkurses ein virtuelles Programm mit beliebig vielen Prüfungsversuchen; e
 zwei Stunden durch. *„We found no evidence that ICE conducted analysis prior to reducing training
 requirements.“* ICE stimmte allen vier Empfehlungen zu ([OIG-27-04](https://www.oig.dhs.gov/sites/default/files/assets/2026-12/OIG-27-04-Dec26.pdf)).
 
-*(2) Ein Fall.* Am 24.11. nahm ICE Boston Ariel Velasquez-Morales fest, wenige Tage nach einem Lottogewinn von 1 Mio.
+*(2) Ein Fall.* Am 24.11. nahm ICE Boston einen Mann fest, wenige Tage nach einem Lottogewinn von 1 Mio.
 Dollar; ICE schreibt selbst, das Los habe *„ultimately led to his arrest“*. Gegen ihn besteht seit 2014 eine
 Abschiebungsanordnung ([ICE](https://www.ice.gov/news/releases/illegal-alien-lottery-winners-luck-runs-out-ice-boston-arrest)).
 Sein Anwalt spricht von einem wahrscheinlich gebrochenen Schlüsselbein bei der Festnahme; ein Richter hat Abschiebung und
@@ -131,12 +131,12 @@ das Gegenteil: *„ICE's Poor Tracking of Dismissed Alien Removal Cases May Have
 States Illegally“* (OIG-27-02, [Übersicht](https://www.oig.dhs.gov/reports/audits-inspections-and-evaluations)). Er
 kritisiert also auch zu wenig Vollzug. **(3)** Laut demselben Bericht kündigte Heimatschutzminister Mullin schon im Juni
 2026 die Rückkehr zu den Ausbildungsstandards von vor August 2025 an; die Kürzung ist also zurückgenommen, die
-ausgebildeten Jahrgänge sind im Dienst. **(4)** Gegen Velasquez-Morales bestand eine rechtskräftige
+ausgebildeten Jahrgänge sind im Dienst. **(4)** Gegen den Lottogewinner aus Boston bestand eine rechtskräftige
 Abschiebungsanordnung; das spricht gegen eine Festnahme ohne Grund, auch wenn ihr Anlass irritiert.
 
 **Für den nächsten Sweep:** Am 09.12. verhandelt der Supreme Court *DHS v. D.V.D.* (Abschiebungen in Drittstaaten,
 [Docket](https://www.supremecourt.gov/docket/docketfiles/html/public/26-426.html)); am 14.12. antwortet die Regierung
-im Fall Velasquez-Morales; und ob ICE die Haftstatistik wieder veröffentlicht.
+im Fall des Lottogewinners aus Boston; und ob ICE die Haftstatistik wieder veröffentlicht.
 
 ### 2026-11-28 — Zwei Drittel an der Grenze, und die Zahlen gehen aus (Konfidenz 82 % → 78 %)
 

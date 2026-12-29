@@ -1,14 +1,14 @@
 ---
-title: Malik Yannick Gannouchi — DenkerVita
+title: Malik Yannick — DenkerVita
 description: "Malik Yannick erzählt auf Instagram vom Aufwachsen in Armut und vom Studieren unter Menschen, die erben werden. Er will, dass es irgendwann niemand mehr erzählen muss."
 date: 2026-12-29
 raetsel: "Die Gitarre im Jugendclub kostete nichts. Darum konnte er spielen."
 tags: [denker-vita, klassismus, armut, soziale-ungleichheit, ostdeutschland, deutschland]
 ---
 
-# Malik Yannick Gannouchi — DenkerVita
+# Malik Yannick — DenkerVita
 
-![[assets/Malik-Yannick-Gannouchi-vita-banner.jpg|Expressionistisches Ölbild in Orange und Violett: Im Jugendclub lehnt eine abgespielte Gitarre an einem Sofa, daneben steht ein leuchtendes Telefon auf einem Bücherstapel. Durch das große Fenster sieht man Plattenbauten mit vielen hellen Fenstern.|1200]]
+![[assets/Malik-Yannick-vita-banner.jpg|Expressionistisches Ölbild in Orange und Violett: Im Jugendclub lehnt eine abgespielte Gitarre an einem Sofa, daneben steht ein leuchtendes Telefon auf einem Bücherstapel. Durch das große Fenster sieht man Plattenbauten mit vielen hellen Fenstern.|1200]]
 
 <details><summary>🎨</summary>
 
@@ -21,7 +21,7 @@ tags: [denker-vita, klassismus, armut, soziale-ungleichheit, ostdeutschland, deu
 ## Biographischer Snapshot
 
 > [!info] Wer spricht?
-> **Malik Yannick Gannouchi**, öffentlich meist **Malik Yannick**, macht auf Instagram Videos über Klasse: über das Aufwachsen in einem ostdeutschen Plattenbauviertel, über Hartz IV und über das Studium unter Leuten, die er „Bürgis“ nennt. Er hat mehrere zehntausend Follower. Im Mai 2026 saß er auf einem Podium der re:publica.
+> **Malik Yannick** macht auf Instagram Videos über Klasse: über das Aufwachsen in einem ostdeutschen Plattenbauviertel, über Hartz IV und über das Studium unter Leuten, die er „Bürgis“ nennt. Er hat mehrere zehntausend Follower. Im Mai 2026 saß er auf einem Podium der re:publica.
 
 ## Biografie
 

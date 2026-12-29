@@ -63,7 +63,7 @@ Quelle: [Gibt es ewiges Leben im Mikrokosmos? | Unser Körper – Unsere Zellen 
 > - **Ron Vale**, Zellbiologe am Janelia Research Campus, und **Nobutaka Hirokawa**, emeritierter Professor in Tokio, zwei der Pioniere in der Erforschung des Kinesins
 > - **Frances Brodsky**, Zellbiologin am University College London
 > - **Sitaram Emani**, Herzchirurg und Mitochondrienforscher am Boston Children's Hospital
-> - **Sergi Samper**, Profifußballer mit Typ-1-Diabetes, und die Familie Bowen aus Duxbury bei Boston
+> - **Sergi Samper**, Profifußballer mit Typ-1-Diabetes, und Georgia mit ihren Eltern aus Duxbury bei Boston
 >
 > → [[DenkerVita/Henrietta Lacks|DenkerVita Henrietta Lacks]]
 
@@ -130,7 +130,7 @@ Der Film nennt auch den Preis [▶ 38:23](https://www.youtube.com/watch?v=j3Gr7P
 
 ### Georgia
 
-[▶ 39:55](https://www.youtube.com/watch?v=j3Gr7PRSTZk&t=2395) — In Duxbury bei Boston isst ein siebenjähriges Mädchen allein, und ihre Eltern nennen das ein Wunder. Vor sieben Jahren, in der 36. Schwangerschaftswoche, merkte Kate Bowen beim Spazierengehen, dass etwas nicht stimmte; im Krankenhaus zeigte der Monitor über 300 Herzschläge pro Minute. Georgia wurde vier Wochen zu früh geholt, ihr Herzmuskel arbeitete kaum. Emani [▶ 41:27](https://www.youtube.com/watch?v=j3Gr7PRSTZk&t=2487): *„Als uns klar wurde, dass der Herzmuskel nicht richtig arbeitete, entschieden wir uns für einen Mitochondrien-Transfer, um den Herzmuskel zu stärken.“* Man entnahm gesunde Zellen, laut dem Film aus dem Halsbereich, laut der *New York Times* aus einem Bauchmuskel, isolierte die Mitochondrien und spritzte sie ins geschädigte Herzgewebe. Nach zwei Tagen, erzählt der Film, sei es ihr deutlich besser gegangen. Wie die Mitochondrien wirken, wisse man noch nicht genau; aus Experimenten wisse man, dass sie *„ungefähr innerhalb von 10 Minuten“* in die Zellen gelangen [▶ 39:08](https://www.youtube.com/watch?v=j3Gr7PRSTZk&t=2348).
+[▶ 39:55](https://www.youtube.com/watch?v=j3Gr7PRSTZk&t=2395) — In Duxbury bei Boston isst ein siebenjähriges Mädchen allein, und ihre Eltern nennen das ein Wunder. Vor sieben Jahren, in der 36. Schwangerschaftswoche, merkte ihre Mutter Kate beim Spazierengehen, dass etwas nicht stimmte; im Krankenhaus zeigte der Monitor über 300 Herzschläge pro Minute. Georgia wurde vier Wochen zu früh geholt, ihr Herzmuskel arbeitete kaum. Emani [▶ 41:27](https://www.youtube.com/watch?v=j3Gr7PRSTZk&t=2487): *„Als uns klar wurde, dass der Herzmuskel nicht richtig arbeitete, entschieden wir uns für einen Mitochondrien-Transfer, um den Herzmuskel zu stärken.“* Man entnahm gesunde Zellen, laut dem Film aus dem Halsbereich, laut der *New York Times* aus einem Bauchmuskel, isolierte die Mitochondrien und spritzte sie ins geschädigte Herzgewebe. Nach zwei Tagen, erzählt der Film, sei es ihr deutlich besser gegangen. Wie die Mitochondrien wirken, wisse man noch nicht genau; aus Experimenten wisse man, dass sie *„ungefähr innerhalb von 10 Minuten“* in die Zellen gelangen [▶ 39:08](https://www.youtube.com/watch?v=j3Gr7PRSTZk&t=2348).
 
 Der Film sagt auch, was die Heldengeschichte trübt [▶ 46:13](https://www.youtube.com/watch?v=j3Gr7PRSTZk&t=2773): Die Behandlung ist bis heute experimentell, und weil Georgias Herz schon zu stark geschädigt war, brauchte sie später trotzdem eine Herztransplantation. Der Bericht der *New York Times* aus dem Sommer 2018 ist noch nüchterner: Für den Teil des Herzmuskels, den der Infarkt getroffen hatte, kam der Eingriff zu spät. Am Leben hielt sie zunächst eine Herz-Lungen-Maschine, dann ein Gerät, das die Pumparbeit übernahm ([Kolata 2018, via WRAL](https://www.wral.com/dying-organs-restored-to-life-in-novel-experiments/17685654/)). Auch „die erste Patientin“ war sie nicht: Das erste Kind wurde dort im März 2015 behandelt, bis Juli 2018 waren es elf. Neu war bei Georgia, dass man es nach einem Herzinfarkt versuchte (→ [[#Faktencheck|Faktencheck]]).
 
@@ -172,7 +172,7 @@ Der Rahmen verschiebt sich gerade weiter. Der Europäische Gesundheitsdatenraum,
 ## Faktencheck
 
 > [!danger] Falsch — Georgia als erste Patientin
-> Der Film nennt Georgia Bowen die erste Patientin, die eine Mitochondrien-Transplantation bekam. Das Team am Boston Children's Hospital hatte das Verfahren schon im Februar 2017 an Kindern beschrieben, über ein Jahr vor Georgias Geburt im Mai 2018. Der erste Patient war laut der *New York Times* im März 2015 ein Neugeborenes aus Maine, bis Juli 2018 waren elf Babys behandelt. Neu war bei Georgia etwas anderes: Zum ersten Mal wurde das Verfahren nach einem Herzinfarkt versucht, nicht nach einer Durchblutungsstörung während einer Operation.
+> Der Film nennt Georgia die erste Patientin, die eine Mitochondrien-Transplantation bekam. Das Team am Boston Children's Hospital hatte das Verfahren schon im Februar 2017 an Kindern beschrieben, über ein Jahr vor Georgias Geburt im Mai 2018. Der erste Patient war laut der *New York Times* im März 2015 ein Neugeborenes aus Maine, bis Juli 2018 waren elf Babys behandelt. Neu war bei Georgia etwas anderes: Zum ersten Mal wurde das Verfahren nach einem Herzinfarkt versucht, nicht nach einer Durchblutungsstörung während einer Operation.
 > Quelle: [Emani u. a. 2017, *J Thorac Cardiovasc Surg*](https://doi.org/10.1016/j.jtcvs.2017.02.018) (Kurzbericht über die ersten Fälle) · [Kolata, *New York Times* 2018, via WRAL](https://www.wral.com/dying-organs-restored-to-life-in-novel-experiments/17685654/)
 
 > [!warning] Vereinfacht — Georgias Rettung durch die Mitochondrien
@@ -217,7 +217,7 @@ Der Rahmen verschiebt sich gerade weiter. Der Europäische Gesundheitsdatenraum,
 
 *Weitere Quellen (Faktencheck):*
 
-- [Kolata, „Dying Organs Restored to Life in Novel Experiments“, *New York Times* 2018, via WRAL](https://www.wral.com/dying-organs-restored-to-life-in-novel-experiments/17685654/) — die ausführlichste öffentliche Schilderung von Georgia Bowens Behandlung und der ersten Fälle am Boston Children's Hospital
+- [Kolata, „Dying Organs Restored to Life in Novel Experiments“, *New York Times* 2018, via WRAL](https://www.wral.com/dying-organs-restored-to-life-in-novel-experiments/17685654/) — die ausführlichste öffentliche Schilderung von Georgias Behandlung und der ersten Fälle am Boston Children's Hospital
 - [Guariento u. a. 2021, *J Thorac Cardiovasc Surg*](https://doi.org/10.1016/j.jtcvs.2020.10.151) — die bisher größte Auswertung der Mitochondrien-Transplantation bei Kindern, mit Vergleichsgruppe
 - [Hirokawa 1982, *J Cell Biol*](https://doi.org/10.1083/jcb.94.1.129) — die elektronenmikroskopischen Querbrücken, von denen Hirokawa im Film erzählt
 - Rebecca Skloot: [*Die Unsterblichkeit der Henrietta Lacks*](https://www.genialokal.de/Suche/?q=skloot+henrietta+lacks) (2010) — das Buch, das ihre Geschichte bekannt machte

@@ -186,7 +186,7 @@ Asad Khan, Lungenarzt in England, steckte sich auf der Station an. Mehrere neue 
 
 ### Zwei Tabletten
 
-[▶ 64:43](https://www.youtube.com/watch?v=YnnDSHPaAsY&t=3883) — Bei ihrer eigenen Suche stößt Dahrendorf auf eine Gruppe von Antibiotika, die Fluorchinolone. Auch sie hat solche Mittel bekommen und zählt sie zu den Schlägen, die sie krank gemacht haben [▶ 14:06](https://www.youtube.com/watch?v=YnnDSHPaAsY&t=846). Sven Forstmann nahm sie 2016 wegen des Verdachts auf eine Prostataentzündung. *„Jetzt bin ich ein totales Wrack“*, sagt er. Seine Eltern, beide bald achtzig, pflegen ihn [▶ 68:42](https://www.youtube.com/watch?v=YnnDSHPaAsY&t=4122).
+[▶ 64:43](https://www.youtube.com/watch?v=YnnDSHPaAsY&t=3883) — Bei ihrer eigenen Suche stößt Dahrendorf auf eine Gruppe von Antibiotika, die Fluorchinolone. Auch sie hat solche Mittel bekommen und zählt sie zu den Schlägen, die sie krank gemacht haben [▶ 14:06](https://www.youtube.com/watch?v=YnnDSHPaAsY&t=846). Sven nahm sie 2016 wegen des Verdachts auf eine Prostataentzündung. *„Jetzt bin ich ein totales Wrack“*, sagt er. Seine Eltern, beide bald achtzig, pflegen ihn [▶ 68:42](https://www.youtube.com/watch?v=YnnDSHPaAsY&t=4122).
 
 Dass diese Mittel in sehr seltenen Fällen Sehnen, Nerven und die Hauptschlagader schwer und auf Dauer schädigen können, erkennen die Arzneimittelbehörden an. In den USA warnt die Behörde seit 2008 in der schärfsten Form, zuerst vor Schäden an den Sehnen, seit 2016 auch vor solchen an Nerven und Gehirn. Europa schränkte die Anwendung im Frühjahr 2019 ein. Schmidt-Langels fragt Karl Broich, den Präsidenten der deutschen Arzneimittelbehörde BfArM, ob er ein solches Mittel selbst nehmen würde.
 

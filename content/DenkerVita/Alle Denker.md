@@ -482,7 +482,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## G
 
-**[[DenkerVita/Malik Yannick Gannouchi|Malik Yannick Gannouchi]]** — Content-Creator aus Ostdeutschland, erzählt auf Instagram vom Aufwachsen in Armut und vom Studieren unter Menschen mit mehr Geld
+**[[DenkerVita/Malik Yannick|Malik Yannick]]** — Content-Creator aus Ostdeutschland, erzählt auf Instagram vom Aufwachsen in Armut und vom Studieren unter Menschen mit mehr Geld
 
 **[[DenkerVita/Jochen Grossmann|Jochen Großmann]]** — Ingenieur und Gründer aus Dresden; fragt, woran gute Ideen hierzulande scheitern
 

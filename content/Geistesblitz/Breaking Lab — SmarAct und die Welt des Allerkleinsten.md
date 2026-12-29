@@ -288,7 +288,7 @@ Die Gegenstimme zu „in Lösungen sprechen“: Crockett zeigt, dass Empörung �
 
 Urner hat den lösungsorientierten Journalismus in Deutschland mitbegründet, um den es in der Nachbesprechung geht, und trennt Hoffnung scharf vom Optimismus. Das reibt sich mit Beautemps' Schlusssatz „Wir wollen Optimismus verbreiten“ und passt eher zu Weigel-Jechs „gemischten, positiven Gefühlen“, die den offenen Weg mitdenken. An ihrem Maßstab lässt sich prüfen, ob ein bezahltes Lösungsgespräch Hoffnung stiftet oder gute Stimmung.
 
-### → [[Zeitgeist/MONITOR — Abschiebungen vs. Fachkräfte#Abduhli Saidi — 6 Monate im Wartezimmer der Deutschen Botschaft|MONITOR — Abschiebungen vs. Fachkräfte]]
+### → [[Zeitgeist/MONITOR — Abschiebungen vs. Fachkräfte#Abdoulie wartet in Gambia|MONITOR — Abschiebungen vs. Fachkräfte]]
 
 Dasselbe Nadelöhr von der anderen Seite. Weigel-Jech wartete im Schnellverfahren knapp ein Dreivierteljahr auf einen Ingenieur; MONITOR zeigt einen Dachdecker, der seit Monaten auf einen Termin bei der Botschaft wartet, und einen Bäcker, der nach zehn Jahren abgeschoben wird. Beautemps' Satz, Innovation made in Germany heiße auch, dass Leute aus aller Welt herkommen, wird für den Ingenieur hörbarer gesagt als für den Handwerker, obwohl beide am selben Verfahren hängen.
 

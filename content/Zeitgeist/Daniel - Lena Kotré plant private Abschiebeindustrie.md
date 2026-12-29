@@ -212,7 +212,7 @@ Die Replacement-Ideologie treibt Kotrés Remigrationspläne direkt an; die dreis
 
 ### → [[MONITOR — Abschiebungen vs. Fachkräfte]]
 
-Die menschliche Seite: was Kotrés Politik in der Praxis bedeutet — Francis Emeka (10 Jahre Bäcker) und Abduhli Saidi (Dachdecker, 6 Monate Wartezimmer Botschaft) zeigen, wen die Abschiebe-Offensive konkret trifft
+Die menschliche Seite: was Kotrés Politik in der Praxis bedeutet — Francis (10 Jahre Bäcker) und Abdoulie (Dachdecker, 6 Monate Wartezimmer Botschaft) zeigen, wen die Abschiebe-Offensive konkret trifft
 
 ### → [[Daniel - AfD Bundestag-Propaganda Schulvorfall Schleife]]
 

@@ -243,7 +243,7 @@ Und die Geschichte selbst? Ehemalige, die in Schulen erzählen, wirkten in einem
 > Quelle: [GoFundMe — Dara Marc Sasmaz für AWO Uecker-Randow](https://www.gofundme.com/f/dieser-held-und-sein-einsatz-mussen-belohnt-werden)
 
 > [!success] Bestätigt — Kontext Abschiebungen
-> 2025 schob Deutschland 22.787 Menschen ab, zum fünften Mal in Folge mehr als im Vorjahr, aus Mecklenburg-Vorpommern 321. Zum 31.12.2025 waren 232.067 Menschen ausreisepflichtig ([Recht & Politik nach BMI-Angaben](https://www.rechtundpolitik.com/politik/bundesregierung-meldet-22-787-abschiebungen-im-jahr-2025/)). Der Spieler aus Sierra Leone, Thomas Bundu, lebte laut Film mit einer Duldung, die alle drei Monate verlängert werden musste ([vorwärts](https://www.vorwaerts.de/kultur/im-osten-was-neues-warum-ein-ex-nazi-gefluechtete-im-fussball-trainiert)).
+> 2025 schob Deutschland 22.787 Menschen ab, zum fünften Mal in Folge mehr als im Vorjahr, aus Mecklenburg-Vorpommern 321. Zum 31.12.2025 waren 232.067 Menschen ausreisepflichtig ([Recht & Politik nach BMI-Angaben](https://www.rechtundpolitik.com/politik/bundesregierung-meldet-22-787-abschiebungen-im-jahr-2025/)). Der Spieler aus Sierra Leone, Thomas, lebte laut Film mit einer Duldung, die alle drei Monate verlängert werden musste ([vorwärts](https://www.vorwaerts.de/kultur/im-osten-was-neues-warum-ein-ex-nazi-gefluechtete-im-fussball-trainiert)).
 > Quelle: [Bundesregierung meldet 22.787 Abschiebungen im Jahr 2025](https://www.rechtundpolitik.com/politik/bundesregierung-meldet-22-787-abschiebungen-im-jahr-2025/)
 
 ---

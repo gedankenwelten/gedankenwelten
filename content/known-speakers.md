@@ -63,8 +63,8 @@ tags: [meta]
 ## Maja Malik
 **Status:** ✓ Vollanalyse → [[DenkerVita/Maja Malik]]
 
-## Malik Yannick Gannouchi
-**Status:** ✓ Vollanalyse → [[DenkerVita/Malik Yannick Gannouchi]]
+## Malik Yannick
+**Status:** ✓ Vollanalyse → [[DenkerVita/Malik Yannick]]
 
 ## Florian Butollo
 **Status:** ✓ Vollanalyse → [[DenkerVita/Florian Butollo]]

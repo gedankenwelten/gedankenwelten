@@ -37,7 +37,7 @@ Quelle: [Armutsfalle Minijobs: Schlecht für Rente, Krankenversicherung und Steu
 > [!info] Wer spricht?
 > **MONITOR** ist das Politikmagazin des WDR in der ARD. Den Beitrag haben Herbert Kordes, Jan Schmitt und Elias Hamann gemacht.
 >
-> Zu Wort kommen drei Menschen mit Minijob: **Goran Gasic**, **Zuzana Tomesova** und **Tuğba Çelebi**. Dazu die Sozialwissenschaftlerin **Lina Zink** vom Institut Arbeit und Qualifikation der Universität Duisburg-Essen, **Ingo Schäfer** vom Deutschen Gewerkschaftsbund, der Volkswirt **Martin Scheffel**, der Gebäudereinigungs-Unternehmer **Jens Breer** und der CDU-Bundestagsabgeordnete **Stefan Nacke** vom Arbeitnehmerflügel seiner Partei. Der Arbeitgeberverband BDA wird erwähnt, spricht aber nicht.
+> Zu Wort kommen drei Menschen mit Minijob: **Goran**, **Zuzana** und **Tuğba**. Dazu die Sozialwissenschaftlerin **Lina Zink** vom Institut Arbeit und Qualifikation der Universität Duisburg-Essen, **Ingo Schäfer** vom Deutschen Gewerkschaftsbund, der Volkswirt **Martin Scheffel**, der Gebäudereinigungs-Unternehmer **Jens Breer** und der CDU-Bundestagsabgeordnete **Stefan Nacke** vom Arbeitnehmerflügel seiner Partei. Der Arbeitgeberverband BDA wird erwähnt, spricht aber nicht.
 
 ---
 
@@ -47,13 +47,13 @@ Quelle: [Armutsfalle Minijobs: Schlecht für Rente, Krankenversicherung und Steu
 
 [▶ 0:00](https://www.youtube.com/watch?v=aBMl4G-8mpY&t=0) — Der Film beginnt mit Ausschnitten aus Reden. Mit Vier-Tage-Woche und Work-Life-Balance sei der Wohlstand nicht zu halten, sagt Friedrich Merz. Markus Söder nimmt den Fußball: *„Wer mehr läuft, gewinnt eher.“* An einer Form der Teilzeit wolle die Union aber *„unbedingt festhalten“*, sagt der Film dann [▶ 0:20](https://www.youtube.com/watch?v=aBMl4G-8mpY&t=20), am Minijob. Fachleute warnten, er werde häufig zur Falle. Den Beschäftigten drohe Altersarmut, dem Staat entgingen Milliarden an Steuern und Beiträgen.
 
-Goran Gasic fasst sich an den Kopf. Er ist 58, hat drei Kinder und einen Vollzeitjob, und zusätzlich steht er zehn Stunden pro Woche in einem Lokal in Münster, zusammen fünfzig Stunden [▶ 0:56](https://www.youtube.com/watch?v=aBMl4G-8mpY&t=56). Das brauche er, so der Film, um über die Runden zu kommen. In seinem Umfeld kennt er Leute, die 60 bis 100 Überstunden angehäuft haben. Die Debatte über faule Deutsche, sagt er, könne er *„nicht wirklich nachvollziehen“* [▶ 1:14](https://www.youtube.com/watch?v=aBMl4G-8mpY&t=74).
+Goran fasst sich an den Kopf. Er ist 58, hat drei Kinder und einen Vollzeitjob, und zusätzlich steht er zehn Stunden pro Woche in einem Lokal in Münster, zusammen fünfzig Stunden [▶ 0:56](https://www.youtube.com/watch?v=aBMl4G-8mpY&t=56). Das brauche er, so der Film, um über die Runden zu kommen. In seinem Umfeld kennt er Leute, die 60 bis 100 Überstunden angehäuft haben. Die Debatte über faule Deutsche, sagt er, könne er *„nicht wirklich nachvollziehen“* [▶ 1:14](https://www.youtube.com/watch?v=aBMl4G-8mpY&t=74).
 
 Bis zu 603 Euro im Monat darf man 2026 in einem Minijob verdienen, meist ohne dass dem Beschäftigten etwas abgezogen wird. Rund acht Millionen Menschen tun das laut MONITOR *(die Arbeitsagentur zählt rund 7,6 Millionen → [[#Faktencheck|Faktencheck]])*.
 
-### Zuzana Tomesova — drei Viertel Stelle und ein Putzjob
+### Zuzana — drei Viertel Stelle und ein Putzjob
 
-[▶ 1:53](https://www.youtube.com/watch?v=aBMl4G-8mpY&t=113) — Zuzana Tomesova ist 43 und verheiratet, ihr Mann arbeitet Vollzeit. Sie hat eine Dreiviertelstelle in der Industrie und geht außerdem fünf Stunden pro Woche putzen. In der Statistik, sagt der Film, taucht sie damit nur als eine der Teilzeitkräfte auf, *„über die der Kanzler gerne schimpft“* [▶ 2:02](https://www.youtube.com/watch?v=aBMl4G-8mpY&t=122).
+[▶ 1:53](https://www.youtube.com/watch?v=aBMl4G-8mpY&t=113) — Zuzana ist 43 und verheiratet, ihr Mann arbeitet Vollzeit. Sie hat eine Dreiviertelstelle in der Industrie und geht außerdem fünf Stunden pro Woche putzen. In der Statistik, sagt der Film, taucht sie damit nur als eine der Teilzeitkräfte auf, *„über die der Kanzler gerne schimpft“* [▶ 2:02](https://www.youtube.com/watch?v=aBMl4G-8mpY&t=122).
 
 Warum stockt sie nicht einfach auf? Weil es sich für sie nicht lohne, sagt der Film. Würde sie den Minijob aufgeben und Vollzeit arbeiten, gingen von den zusätzlichen Stunden Steuern und Beiträge ab, und am Monatsende hätte sie weniger Geld als jetzt.
 
@@ -62,7 +62,7 @@ Warum stockt sie nicht einfach auf? Weil es sich für sie nicht lohne, sagt der 
 Das Wort Vollzeitjob ist ihr Wort, und für ihre Woche stimmt es ungefähr. Nur sind es zwei Arbeitgeber und zwei Sorten Geld, eine mit Abzügen und eine ohne.
 
 > [!question] Weitergedacht
-> Der Kanzler will, dass Zuzana Tomesova mehr arbeitet, und sie arbeitet mehr. *Was genau fehlt ihm noch, ihre Stunden oder ihre Beiträge?*
+> Der Kanzler will, dass Zuzana mehr arbeitet, und sie arbeitet mehr. *Was genau fehlt ihm noch, ihre Stunden oder ihre Beiträge?*
 
 ### Der Systemfehler — keine Sozialbeiträge, keine Absicherung
 
@@ -84,9 +84,9 @@ Die Antwort darauf gibt Ingo Schäfer vom DGB. Die Leute blieben in den Minijobs
 
 In der Wissenschaft herrsche darüber seit Langem *„weitgehend Einigkeit“*, sagt der Film und nennt drei Beispiele [▶ 5:52](https://www.youtube.com/watch?v=aBMl4G-8mpY&t=352). Das Institut für Arbeitsmarkt- und Berufsforschung (IAB) hat hochgerechnet, dass Minijobs rund 500.000 versicherte Stellen verdrängt haben *(gerechnet für Betriebe mit weniger als zehn Beschäftigten → [[#Faktencheck|Faktencheck]])*. Das Münchner ifo Institut warb schon 2021 dafür, sie in versicherte Beschäftigung umzuwandeln. Die OECD empfahl 2025, sie auf Schüler und Studierende zu beschränken. Alle drei Angaben stimmen. Ob daraus Einigkeit folgt, ist eine andere Frage *(→ [[#Brücke oder Falle, was weiß die Forschung?|Nachbesprechung]])*.
 
-### Tuğba Çelebi — der Preis zeigt sich später
+### Tuğba — der Preis zeigt sich später
 
-[▶ 6:26](https://www.youtube.com/watch?v=aBMl4G-8mpY&t=386) — Zur Armutsfalle, sagt MONITOR, werde der Minijob vor allem dort, wo er die einzige Arbeit ist und das übrige Geld vom Partner kommt. Tuğba Çelebi ist 44 und eine Kollegin von Zuzana Tomesova. Ihr Mann arbeitet Vollzeit, sie kümmert sich vor allem um die Tochter, die viel Unterstützung braucht, und putzt daneben knapp acht Stunden pro Woche.
+[▶ 6:26](https://www.youtube.com/watch?v=aBMl4G-8mpY&t=386) — Zur Armutsfalle, sagt MONITOR, werde der Minijob vor allem dort, wo er die einzige Arbeit ist und das übrige Geld vom Partner kommt. Tuğba ist 44 und eine Kollegin von Zuzana. Ihr Mann arbeitet Vollzeit, sie kümmert sich vor allem um die Tochter, die viel Unterstützung braucht, und putzt daneben knapp acht Stunden pro Woche.
 
 > *„Ich kann nicht mehr Stunden. Meine Tochter, ich muss bisschen Zeit lassen. Für mich, Minijob reicht.“* [▶ 7:05](https://www.youtube.com/watch?v=aBMl4G-8mpY&t=425)
 
@@ -95,7 +95,7 @@ Der Film setzt hinzu: jedenfalls im Moment, bis die Tochter aus dem Gröbsten he
 In der Pandemie merkten es viele sofort. Allein 2020 hätten 900.000 Minijobber ihre Arbeit verloren, sagt der Film und beruft sich auf Martin Scheffel [▶ 7:55](https://www.youtube.com/watch?v=aBMl4G-8mpY&t=475) *(870.000, und das „12-mal“ des Films meint etwas anderes → [[#Faktencheck|Faktencheck]])*. Der spricht von einer *„Hire and Fire“-Mentalität*: Minijobbern werde leichter gekündigt, auch weil viele ihre Rechte und ihren Kündigungsschutz nicht genau kennen. Die Rechte haben sie nämlich. Im Arbeitsrecht ist der Minijob eine Stelle wie jede andere. Auch Scheffel ist dafür, die Minijobs in der jetzigen Form abzuschaffen [▶ 8:27](https://www.youtube.com/watch?v=aBMl4G-8mpY&t=507).
 
 > [!question] Weitergedacht
-> Tuğba Çelebi sagt, der Minijob reiche ihr, und meint es für jetzt. Der Film denkt an das, was ihr später fehlen könnte. *Wie spricht man über die spätere Not eines Menschen, ohne ihm seine jetzige Entscheidung abzunehmen?*
+> Tuğba sagt, der Minijob reiche ihr, und meint es für jetzt. Der Film denkt an das, was ihr später fehlen könnte. *Wie spricht man über die spätere Not eines Menschen, ohne ihm seine jetzige Entscheidung abzunehmen?*
 
 ### Der Arbeitgeber, der sie loswerden will
 
@@ -111,7 +111,7 @@ In der Pandemie merkten es viele sofort. Allein 2020 hätten 900.000 Minijobber 
 
 Für den Bundesparteitag hat er einen Antrag eingereicht. Viel Zuspruch habe er bekommen, aus anderen Fraktionen. In der eigenen Partei sei es *„schon umstritten“* [▶ 10:24](https://www.youtube.com/watch?v=aBMl4G-8mpY&t=624).
 
-Eines erwähnt der Film nicht. Der Antrag, eingereicht vom Arbeitnehmerflügel CDA ([Antragsbuch](https://www.cdu.de/app/uploads/2026/02/2026_02_25_Sammlung-der-Antraege-und-Empfehlungen-der-Antragskommission.pdf), E09, Seite 162), nimmt Schüler, Studierende und Rentner aus, und ebenso *„sozialversicherungspflichtig Beschäftigte mit klar abgegrenzten Nebentätigkeiten“*. Goran Gasic und Zuzana Tomesova hätten ihren Minijob danach wohl behalten können. Und die Ungerechtigkeit, von der Lina Zink spricht, bliebe bestehen.
+Eines erwähnt der Film nicht. Der Antrag, eingereicht vom Arbeitnehmerflügel CDA ([Antragsbuch](https://www.cdu.de/app/uploads/2026/02/2026_02_25_Sammlung-der-Antraege-und-Empfehlungen-der-Antragskommission.pdf), E09, Seite 162), nimmt Schüler, Studierende und Rentner aus, und ebenso *„sozialversicherungspflichtig Beschäftigte mit klar abgegrenzten Nebentätigkeiten“*. Goran und Zuzana hätten ihren Minijob danach wohl behalten können. Und die Ungerechtigkeit, von der Lina Zink spricht, bliebe bestehen.
 
 ### Was würde sich ändern? Die Rechnung
 
@@ -135,7 +135,7 @@ Der erste ist das Geld in der Tasche. Das Leibniz-Institut für Wirtschaftsforsc
 
 Der zweite Grund sind die, für die eine reguläre Stelle gar nicht die Alternative ist. Unter den abhängig Beschäftigten ab 65 haben drei von fünf ausschließlich einen Minijob ([Bundesagentur für Arbeit 2026](https://statistik.arbeitsagentur.de/DE/Statischer-Content/Statistiken/Fachstatistiken/Beschaeftigung/Generische-Publikationen/Geringfuegige-Beschaeftigung-in-Deutschland.pdf)). Wer studiert oder schon Rente bekommt, sucht meist keine Vollzeitstelle.
 
-Der dritte ist, dass der Nebenjob zusätzliche Arbeit hervorbringt. *„Minijobs verdrängen keine Vollzeitstellen, sondern aktivieren Arbeitspotential“*, sagte Arbeitgeberpräsident Rainer Dulger im Juni 2026 ([dpa-AFX](https://www.finanznachrichten.de/nachrichten-2026-06/68829471-arbeitgeber-gegen-kapitalrente-und-ende-der-minijobs-016.htm)). Der ersten Hälfte widerspricht eine Studie für kleine Betriebe, die allerdings nicht zwischen Voll- und Teilzeit trennt; dazu gleich mehr. Für die zweite gibt es einen guten Beleg. Als Nebenjobs 2003 abgabenfrei wurden, nahmen sie stark zu, und in ihrer Hauptstelle verdienten die Leute deshalb nicht weniger ([Tazhitdinova 2022](https://doi.org/10.1257/pol.20190786), deutsche Verwaltungsdaten). Sie arbeiteten insgesamt mehr, so wie Goran Gasic und Zuzana Tomesova.
+Der dritte ist, dass der Nebenjob zusätzliche Arbeit hervorbringt. *„Minijobs verdrängen keine Vollzeitstellen, sondern aktivieren Arbeitspotential“*, sagte Arbeitgeberpräsident Rainer Dulger im Juni 2026 ([dpa-AFX](https://www.finanznachrichten.de/nachrichten-2026-06/68829471-arbeitgeber-gegen-kapitalrente-und-ende-der-minijobs-016.htm)). Der ersten Hälfte widerspricht eine Studie für kleine Betriebe, die allerdings nicht zwischen Voll- und Teilzeit trennt; dazu gleich mehr. Für die zweite gibt es einen guten Beleg. Als Nebenjobs 2003 abgabenfrei wurden, nahmen sie stark zu, und in ihrer Hauptstelle verdienten die Leute deshalb nicht weniger ([Tazhitdinova 2022](https://doi.org/10.1257/pol.20190786), deutsche Verwaltungsdaten). Sie arbeiteten insgesamt mehr, so wie Goran und Zuzana.
 
 Auch Breers Branche redet inzwischen anders. Ihr Verband nannte die Abschaffung in der Corona-Zeit *„die konsequenteste Lösung“* ([Handwerksblatt](https://www.handwerksblatt.de/handwerkspolitik/gebaeudereinigerhandwerk-fordert-abschaffung-von-minijobs)). Im Herbst 2026 waren 76 Prozent der befragten Betriebe dagegen, und der Innungsmeister warnte davor, *„ein bewährtes Modell“* aufs Spiel zu setzen ([Umfrage des Verbands, 01.10.2026](https://www.die-gebaeudedienstleister.de/wp-content/uploads/2026/10/261001-PM_Herbstumfrage.pdf)). Er ist Partei. Aber er kennt die Betriebe.
 
@@ -184,7 +184,7 @@ Für das Alter kommt es darauf an, wie lange jemand bleibt. Ganz ohne Rente ist 
 > Für die meisten stimmt es im Ergebnis. Minijobs sind aber grundsätzlich rentenversicherungspflichtig, die Beschäftigten tragen 3,6 Prozent selbst und können sich auf Antrag befreien lassen. Quelle: [§ 6 SGB VI](https://www.gesetze-im-internet.de/sgb_6/__6.html), [Vorwärts](https://www.vorwaerts.de/inland/streit-um-minijobs-was-sich-aendert-und-was-nur-geplant-ist)
 
 > [!warning] Hängt am Einzelfall — mit Vollzeit hätte sie weniger Geld
-> Den Vergleich für Zuzana Tomesova können wir nicht nachrechnen, der Film nennt ihren Lohn nicht. Der Mechanismus ist gut beschrieben: Für Zweitverdienende in Ehen steigen die Abzüge jenseits der Minijob-Grenze steil an. Quelle: [OECD 2025](https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/06/oecd-economic-surveys-germany-2025_b395dc9b/39d62aed-en.pdf). Ein Teil davon ist Vorauszahlung. Steuerklasse V zieht im Monat viel ab, über das Jahr gerechnet ist die Steuer des Paares dieselbe, darauf verweist die [CDU](https://www.cdu.de/app/uploads/2026/02/38.-Parteitag_Vollzugsbericht_2026.pdf).
+> Den Vergleich für Zuzana können wir nicht nachrechnen, der Film nennt ihren Lohn nicht. Der Mechanismus ist gut beschrieben: Für Zweitverdienende in Ehen steigen die Abzüge jenseits der Minijob-Grenze steil an. Quelle: [OECD 2025](https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/06/oecd-economic-surveys-germany-2025_b395dc9b/39d62aed-en.pdf). Ein Teil davon ist Vorauszahlung. Steuerklasse V zieht im Monat viel ab, über das Jahr gerechnet ist die Steuer des Paares dieselbe, darauf verweist die [CDU](https://www.cdu.de/app/uploads/2026/02/38.-Parteitag_Vollzugsbericht_2026.pdf).
 
 > [!warning] Nicht unabhängig geprüft — 2,6 Milliarden Euro
 > Die Zahl hat Lina Zink für MONITOR berechnet, eine Veröffentlichung der Rechnung haben wir nicht gefunden. Die Größenordnung passt: Für 2014 kam das [IAB](https://www.iab-forum.de/minijobs-in-kleinbetrieben-sozialversicherungspflichtige-beschaeftigung-wird-verdraengt/) auf bis zu 3,02 Milliarden für alle Minijobs, das [IWH](https://idw-online.de/de/news866229) mit anderer Gruppe und anderer Rechnung auf 4,5 Milliarden für 2026. Ein reiner Verlust ist es nicht, denn höhere Beiträge zur Rente führen später zu höheren Renten.
@@ -265,13 +265,13 @@ Hier geht es um zu wenige abgesicherte Stunden, dort um zu viele an einem Tag. D
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte
-> - Lina Zink nennt den abgabenfreien Nebenjob ungerecht, Goran Gasic kommt mit ihm über die Runden. *Kann eine Regel ungerecht sein und trotzdem denen helfen, die sie trifft?*
+> - Lina Zink nennt den abgabenfreien Nebenjob ungerecht, Goran kommt mit ihm über die Runden. *Kann eine Regel ungerecht sein und trotzdem denen helfen, die sie trifft?*
 > - Wenn eine Brücke seit zwanzig Jahren bewohnt wird, *baut man dann das andere Ufer aus oder reißt man die Brücke ab?*
 > - Nach der Rechnung aus Halle hätten rund vier Millionen Menschen netto weniger. Dafür wären sie versichert. *Wer darf entscheiden, was davon für einen anderen mehr zählt?*
 > - Was wäre das stärkste Argument der Seite, die mir in diesem Streit ferner liegt, *und habe ich es im Film gehört?*
 
 > [!note] Korrekturnotiz, 26.12.2026
-> Diese Note entstand im April aus einer lückenhaften Abschrift, in der von jedem zweizeiligen Untertitel nur die erste Zeile stand. Wir haben sie am vollständigen Wortlaut geprüft und in weiten Teilen neu geschrieben. Falsch war unter anderem: Goran Gasic habe drei Jobs und 100 Überstunden im Monat (er hat zwei und spricht bei den Überstunden von anderen). Zuzana Tomesova habe nur einen Minijob und sei Mutter (sie hat dazu eine Dreiviertelstelle, von Kindern sagt der Film bei ihr nichts), und ihr Zitat war entstellt. Über die Tochter von Tuğba Çelebi stand eine Behauptung zur Gesundheit, die der Film nicht macht. Aus rund acht Millionen Minijobs waren sieben geworden. Der „Klebeeffekt“ stand als Befund der Wissenschaft da, gesagt hat ihn Ingo Schäfer vom DGB. Und die Modellrechnung vergleicht bei 800 Euro mit dem heutigen Abzug bei gleichem Verdienst, die Note hatte daraus einen Vergleich mit dem Minijob gemacht.
+> Diese Note entstand im April aus einer lückenhaften Abschrift, in der von jedem zweizeiligen Untertitel nur die erste Zeile stand. Wir haben sie am vollständigen Wortlaut geprüft und in weiten Teilen neu geschrieben. Falsch war unter anderem: Goran habe drei Jobs und 100 Überstunden im Monat (er hat zwei und spricht bei den Überstunden von anderen). Zuzana habe nur einen Minijob und sei Mutter (sie hat dazu eine Dreiviertelstelle, von Kindern sagt der Film bei ihr nichts), und ihr Zitat war entstellt. Über die Tochter von Tuğba stand eine Behauptung zur Gesundheit, die der Film nicht macht. Aus rund acht Millionen Minijobs waren sieben geworden. Der „Klebeeffekt“ stand als Befund der Wissenschaft da, gesagt hat ihn Ingo Schäfer vom DGB. Und die Modellrechnung vergleicht bei 800 Euro mit dem heutigen Abzug bei gleichem Verdienst, die Note hatte daraus einen Vergleich mit dem Minijob gemacht.
 >
 > Auch unser eigenes Urteil ist vorsichtiger geworden. In der ersten Fassung stand, die Hoffnungen von damals seien gescheitert und die Wissenschaft sei sich einig. Bei der Verdrängung in kleinen Betrieben trägt das, bei der Brücke und bei der Frage, was zu tun wäre, ist das Bild gemischter. Fünf Verbindungen zu anderen Notes, die mehr behaupteten, als beide Seiten hergeben, haben wir herausgenommen.
 >

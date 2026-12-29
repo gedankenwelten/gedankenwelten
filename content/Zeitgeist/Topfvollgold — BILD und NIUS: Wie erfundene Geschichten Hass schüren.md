@@ -215,7 +215,7 @@ Das Tabak-Blueprint-Muster (Zweifel säen statt widerlegen) ist das Industriemod
 
 ### → [[MONITOR — Abschiebungen vs. Fachkräfte]]
 
-Gegenüberstellung: BILD konstruiert die Feindbilder (shoppende Afghanen), MONITOR zeigt die realen Menschen dahinter — Francis Emeka (Bäcker, 10 Jahre Deutschland) und Abduhli Saidi (Dachdecker, wartet auf Visum in Gambia)
+Gegenüberstellung: BILD konstruiert die Feindbilder (shoppende Afghanen), MONITOR zeigt die realen Menschen dahinter — Francis (Bäcker, 10 Jahre Deutschland) und Abdoulie (Dachdecker, wartet auf Visum in Gambia)
 
 ### → [[rabbit hole — Ungarn-Wahl KI-Wahlkampf]]
 

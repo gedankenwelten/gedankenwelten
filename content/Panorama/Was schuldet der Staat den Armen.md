@@ -142,7 +142,7 @@ Die Kommission zur Sozialstaatsreform hat im Januar 2026 beides zugleich vorgesc
 - **[[Nina Banks — Sadie Alexander#Was geschieht, wenn ein Ort allen Arbeit gibt?|Sadie Alexander]]** (bei Nina Banks): Die Ökonomin verlangte schon 1945 Arbeit für alle. In Gramatneusiedl bei Wien hat man es probiert, niemand lehnte ab. Der Chef des Arbeitsmarktservice hält das für ein ganzes Land für zu teuer.
 - **[[hr — Wir wollen mehr, Arbeit ohne Barrieren#Mindestlohn in der Werkstatt?|Dirk und Petra]]** (hr): Sie arbeiten in einer Werkstatt für Menschen mit Behinderung und fahren nach Berlin, weil das Geld nicht reicht. Ein Mindestlohn würde je nach Stunden 250 Millionen bis 1,6 Milliarden Euro mehr im Jahr kosten.
 - **[[phoenixRunde — Arm und Reich in Deutschland#Das Bürgergeld als demokratischer Puffer|Helena Steinhaus]]** zur Kehrseite: Wer weiß, dass er aufgefangen wird, kann zu einem schlechten Job Nein sagen; darum sei jeder Angriff auf das Bürgergeld auch einer auf die Löhne.
-- **[[MONITOR — Minijobs als Armutsfalle#Zuzana Tomesova — drei Viertel Stelle und ein Putzjob|Zuzana Tomesova]]**, 43, Dreiviertelstelle in der Industrie und fünf Stunden Putzen im Minijob: Würde sie stattdessen Vollzeit arbeiten, hätte sie nach Darstellung von MONITOR am Monatsende weniger Geld.
+- **[[MONITOR — Minijobs als Armutsfalle#Zuzana — drei Viertel Stelle und ein Putzjob|Zuzana]]**, 43, Dreiviertelstelle in der Industrie und fünf Stunden Putzen im Minijob: Würde sie stattdessen Vollzeit arbeiten, hätte sie nach Darstellung von MONITOR am Monatsende weniger Geld.
 
 </details>
 

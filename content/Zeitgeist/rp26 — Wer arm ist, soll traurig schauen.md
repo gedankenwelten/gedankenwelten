@@ -56,7 +56,7 @@ Quelle: [re:publica 26: Klassismus im digitalen Raum – Zwischen Selbstermächt
 >
 > **Maja Malik** ist Kommunikationswissenschaftlerin an der Universität Münster. 2009 untersuchte sie für das Bundesarbeitsministerium, wie Medien mit Armut umgehen. → [[DenkerVita/Maja Malik|DenkerVita]]
 >
-> **Malik Yannick** (Gannouchi) erzählt auf Instagram vom Aufwachsen in Armut und vom Studieren unter Menschen mit mehr Geld. → [[DenkerVita/Malik Yannick Gannouchi|DenkerVita]]
+> **Malik Yannick** erzählt auf Instagram vom Aufwachsen in Armut und vom Studieren unter Menschen mit mehr Geld. → [[DenkerVita/Malik Yannick|DenkerVita]]
 >
 > **Manuel Biallas** moderiert. Er ist Journalist, und sein Film [*Die Lüge vom sozialen Aufstieg?*](https://www.ndr.de/fernsehen/sendungen/ndrstory/ndr-story-die-luege-vom-sozialen-aufstieg,sendung-66430.html) lief drei Wochen vorher im NDR. Steinhaus kommt darin vor.
 >

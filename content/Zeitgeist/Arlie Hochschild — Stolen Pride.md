@@ -108,7 +108,7 @@ Und darunter, sagt sie, liegt nicht primär Wut, sondern **Verzweiflung**: *„B
 
 ### Das Kastensystem — die Scham der Armut
 
-[▶ 29:29] — Die zweite Hälfte des Gesprächs gehört den Porträtierten des Buchs. James Browning: sexuell missbraucht von acht bis zwölf, zwölf Jahre heroinabhängig, obdachlos — heute, vier Jahre später, stabil. [▶ 31:53] Beim Interviewen fiel Hochschild auf: Wenn jemand auf den Ausschalter des Aufnahmegeräts zeigte, ging es **nie um eigene Scham — immer um die eines Verwandten**, der den Drogen erlegen war. Eine „community protectiveness", die Menschen vor Beschämung schützt: Die Gemeinschaft verwaltet kollektiv eine Scham, die der Rest des Landes ihr täglich zufügt.
+[▶ 29:29] — Die zweite Hälfte des Gesprächs gehört den Porträtierten des Buchs. James: sexuell missbraucht von acht bis zwölf, zwölf Jahre heroinabhängig, obdachlos — heute, vier Jahre später, stabil. [▶ 31:53] Beim Interviewen fiel Hochschild auf: Wenn jemand auf den Ausschalter des Aufnahmegeräts zeigte, ging es **nie um eigene Scham — immer um die eines Verwandten**, der den Drogen erlegen war. Eine „community protectiveness", die Menschen vor Beschämung schützt: Die Gemeinschaft verwaltet kollektiv eine Scham, die der Rest des Landes ihr täglich zufügt.
 
 [▶ 38:05] — David Maynard erzählt die Geschichte seines Vaters: Schlaganfall, der Krankenwagen kommt — und die Sanitäterin wartet 30 Minuten, plaudert über Hunde. Später erzählt sie Freunden, sie habe angenommen, *„another addict who's gone and killed himself"*. Der Vater stirbt. Davids Bilanz:
 

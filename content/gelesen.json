@@ -449,11 +449,6 @@
      "aufrufe": 3
     },
     {
-     "pfad": "/DenkerVita/Dagmar-Simonsen",
-     "leser": 2,
-     "aufrufe": 3
-    },
-    {
      "pfad": "/Geistesblitz/ARTE-Unsere-Zellen-2,-Altern,-Schweineniere-und-die-letzten-Nashoerner",
      "leser": 2,
      "aufrufe": 3
@@ -584,21 +579,6 @@
      "aufrufe": 2
     },
     {
-     "pfad": "/DenkerVita/Bernhard-Poerksen",
-     "leser": 1,
-     "aufrufe": 2
-    },
-    {
-     "pfad": "/DenkerVita/Judith-Mangelsdorf",
-     "leser": 1,
-     "aufrufe": 2
-    },
-    {
-     "pfad": "/DenkerVita/Simone-Weil",
-     "leser": 1,
-     "aufrufe": 2
-    },
-    {
      "pfad": "/Geistesblitz/Mark-Benecke-und-Ines-Azrael-KI-Agenten-2,-Ab-wann-Bewusstsein",
      "leser": 1,
      "aufrufe": 2
@@ -607,6 +587,26 @@
      "pfad": "/Zeitgeist/Akkudoktor-Lanz-und-die-Energiewende",
      "leser": 1,
      "aufrufe": 2
+    },
+    {
+     "pfad": "/Zeitgeist/Marcant-und-Maren-Kindheit-in-der-Neonazi-Szene",
+     "leser": 1,
+     "aufrufe": 2
+    },
+    {
+     "pfad": "/Zeitgeist/Markus-Gabriel-Ethische-Intelligenz-(scobel)",
+     "leser": 1,
+     "aufrufe": 2
+    },
+    {
+     "pfad": "/Zeitgeist/Nico-Semsrott-Bruessel-sehen-und-sterben",
+     "leser": 1,
+     "aufrufe": 2
+    },
+    {
+     "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
+     "leser": 1,
+     "aufrufe": 1
     }
    ]
   },
