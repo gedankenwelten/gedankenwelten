@@ -754,7 +754,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Katrin Eigendorf|Katrin Eigendorf]]** — ZDF-Sonderkorrespondentin für Krisenregionen (*1962); seit den 1990ern aus Kriegsgebieten — Tschetschenien, Afghanistan, Nahost, Ukraine; zweimal Moskau-Korrespondentin (1993–96 RTL, 2015–18 ZDF); Hanns-Joachim-Friedrichs-Preis 2021, Grimme-Preis 2022, zweimal Journalistin des Jahres; *Putins Krieg* (2022), *Erzählen, was ist* (2026); These: Empathie ist ein Erkenntnisinstrument, keine Parteinahme — und Ausgewogenheit ist keine Symmetrie zwischen Angreifer und Angegriffenem
 
-**[[DenkerVita/Kai Ambos|Kai Ambos]]** — Völker- und Strafrechtler (Uni Göttingen), Richter am Kosovo-Sondertribunal in Den Haag; Standardwerke zum Völkerstrafrecht (*Treatise on International Criminal Law*); These: Nicht das Völkerrecht ist das Problem, sondern seine selektive Durchsetzung — westliche Doppelmoral (*Doppelmoral — Der Westen und die Ukraine*, 2022)
+**[[DenkerVita/Kai Ambos|Kai Ambos]]** — Straf- und Völkerrechtler (Uni Göttingen), Berufungsrichter am Kosovo-Sondertribunal in Den Haag. „Das Völkerrecht ist unteilbar“: Er misst den Westen an den Regeln, die dieser Russland vorhält (*Doppelmoral*, 2022), und die deutsche Staatsräson am Völkerrecht (*Staatsräson nach Gaza*, 2026)
 
 **[[DenkerVita/Anja Krüger|Anja Krüger]]** — Parlamentskorrespondentin der taz für Wirtschafts- und Energiepolitik; fragt bei Energiegesetzen und Tankrabatten, wem sie helfen
 

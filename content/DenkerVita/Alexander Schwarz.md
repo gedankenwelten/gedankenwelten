@@ -77,7 +77,7 @@ Beide tragen die Gaza-Frage nach Berlin, aber an verschiedene Stellen des Rechts
 
 ### → [[DenkerVita/Kai Ambos|Kai Ambos]]
 
-„Die Regel gilt für alle oder für niemanden“, sagt Ambos, „There must be no double standards“, steht in Schwarz' Pressemitteilung zur Gaza-Anzeige. Ambos misst in *Doppelmoral* (2022) den Westen an Irak und Kosovo, Schwarz die Bundesanwaltschaft an Ukraine und Gaza, und beide verteidigen den Internationalen Strafgerichtshof gerade dort, wo er unter Druck steht (Schwarz' IPG-Essay „Gegenhalten“ gegen die US-Sanktionen). Ambos legt Wert darauf, die Rechtslage von der politischen Bewertung zu trennen; Schwarz leitet aus ihr direkt Forderungen an die Regierung ab, die Haftbefehle zu vollstrecken und die Waffenlieferungen an Israel einzustellen.
+„Das Völkerrecht ist unteilbar“, sagt Ambos ([▶ 3:49](https://www.youtube.com/watch?v=38PZM6TCHHI&t=229)), „There must be no double standards“, steht in Schwarz' Pressemitteilung zur Gaza-Anzeige. Ambos misst in *Doppelmoral* (2022) den Westen an Irak und Kosovo, Schwarz die Bundesanwaltschaft an Ukraine und Gaza, und beide verteidigen den Internationalen Strafgerichtshof gerade dort, wo er unter Druck steht (Schwarz' IPG-Essay „Gegenhalten“ gegen die US-Sanktionen). Ambos legt Wert darauf, die Rechtslage von der politischen Bewertung zu trennen; Schwarz leitet aus ihr direkt Forderungen an die Regierung ab, die Haftbefehle zu vollstrecken und die Waffenlieferungen an Israel einzustellen.
 
 ### → [[DenkerVita/Ronen Steinke|Ronen Steinke]]
 

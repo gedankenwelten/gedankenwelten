@@ -59,7 +59,7 @@ Quelle: [Völkerrechtler Kai Ambos über Gaza, Sudan, Myanmar, Genozid & Staatsr
 > *Jung & Naiv* ist spendenfinanziert und werbefrei, und zwei Stunden mit einem Richter, der die Urteile selbst gelesen hat, bekommt man sonst kaum. Unterstützenswert: [jungundnaiv.de](https://www.jungundnaiv.de/)
 
 > [!info] Wer spricht?
-> **Kai Ambos** (*1965 in Heidelberg*), Lehrstuhlinhaber für Strafrecht, Strafprozessrecht, Rechtsvergleichung, internationales Strafrecht und Völkerrecht an der Universität Göttingen (seit 2003) und seit Februar 2017 Richter an den Kosovo Specialist Chambers in Den Haag. Er ist einer der meistübersetzten deutschen Strafrechtler und schrieb unter anderem *Doppelmoral — Der Westen und die Ukraine* (2022). Anlass des Gesprächs ist sein Buch *Staatsräson nach Gaza*, das 2026 bei Campus erschienen ist.
+> **Kai Ambos** (*1965 in Heidelberg*), Lehrstuhlinhaber für Strafrecht, Strafprozessrecht, Rechtsvergleichung, internationales Strafrecht und Völkerrecht an der Universität Göttingen (seit 2003) und seit Februar 2017 Richter an den Kosovo Specialist Chambers in Den Haag, dort in der Berufung. Er schrieb unter anderem *Doppelmoral — Der Westen und die Ukraine* (2022). Anlass des Gesprächs ist sein Buch *Staatsräson nach Gaza*, das 2026 bei Campus erschienen ist.
 >
 > Es ist sein zweiter Besuch bei Tilo Jung nach Folge 720. Die Zuschauerfragen bringt am Ende Kira ein.
 >
@@ -71,7 +71,7 @@ Quelle: [Völkerrechtler Kai Ambos über Gaza, Sudan, Myanmar, Genozid & Staatsr
 
 ### Freund oder Feind: das Kosovo-Urteil
 
-[▶ 0:00](https://www.youtube.com/watch?v=38PZM6TCHHI&t=0) Das Verfahren ist jetzt in der Berufung. Ambos' Kammer am Kosovo-Sondertribunal hat in erster Instanz Hashim Thaçi und drei weitere Führer der UÇK verurteilt, wegen willkürlicher Festnahmen, Folter und Tötungen in Gefangenenlagern. Die Opfer waren, sagt er, überwiegend Kosovo-Albaner, die die UÇK als Verräter und Kollaborateure der Serben ansah, Anhänger der gewaltfreien Linie Ibrahim Rugovas. Mehr darf er nicht sagen, das Verfahren läuft.
+[▶ 0:00](https://www.youtube.com/watch?v=38PZM6TCHHI&t=0) Das Verfahren ist jetzt in der Berufung, und in der Kammer, die darüber entscheidet, sitzt Ambos selbst ([Fallseite](https://www.scp-ks.org/en/cases/hashim-thaci-et-al)). Das Kosovo-Sondertribunal hat in erster Instanz Hashim Thaçi und drei weitere Führer der UÇK verurteilt, wegen willkürlicher Festnahmen, Folter und Tötungen in Gefangenenlagern. Die Opfer waren, sagt er, überwiegend Kosovo-Albaner, die die UÇK als Verräter und Kollaborateure der Serben ansah, Anhänger der gewaltfreien Linie Ibrahim Rugovas. Mehr darf er nicht sagen, das Verfahren läuft.
 
 [▶ 0:46](https://www.youtube.com/watch?v=38PZM6TCHHI&t=46) Es war der Krieg, in den 1999 die NATO eingriff, ohne Mandat des Sicherheitsrats, und Joschka Fischer begründete es auf dem Parteitag der Grünen mit Auschwitz. [▶ 1:54](https://www.youtube.com/watch?v=38PZM6TCHHI&t=114) Waren wir auf der Seite der UÇK, fragt Tilo Jung, und [▶ 3:49](https://www.youtube.com/watch?v=38PZM6TCHHI&t=229) sollte es uns zu denken geben, dass jetzt die Verbündeten von damals verurteilt werden? Ambos antwortet mit dem Satz, der durch das ganze Gespräch trägt:
 
@@ -419,3 +419,8 @@ Bartov, den Ambos als Genozidforscher mit einem prozesshaften Begriff nennt, bes
 > - Ein Staat hat keinen Kopf, also liest das Gericht seine Absicht an Worten und Taten ab. *Welche Verantwortung trägt dann der einzelne Minister, der „nur redet“, wenn seine Worte später als Beweis gelten?*
 > - Die Staatsräson, sagt Ambos, sei kein Recht und wirke doch wie eines. *Wie viele Regeln unseres Zusammenlebens funktionieren genauso, und woran merkt man, wann eine davon mehr verschließt, als sie schützt?*
 > - Das stärkste Gegenargument gegen Ambos' Linie beim Existenzrecht nennt er selbst: Kein anderer Staat wird so bedroht. *Kann ein Recht, das man nicht bestreiten muss, trotzdem eines sein, das man schützen sollte?*
+
+---
+
+> [!note] Korrekturnotiz, 29.12.2026
+> Hier stand, Ambos' Kammer habe Hashim Thaçi in erster Instanz verurteilt. Das war eine andere Kammer, Ambos sitzt in der Berufung, die das Urteil jetzt überprüft. Das Wort „meistübersetzt“ ist gestrichen, dafür gab es keinen Beleg.

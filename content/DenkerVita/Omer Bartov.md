@@ -104,6 +104,7 @@ Bartov kommt aus einem zionistischen Elternhaus, und wir ordnen ihn der israelis
 - [[DenkerVita/Franziska Davies|Franziska Davies]] — Die Osteuropahistorikerin empfiehlt *Anatomie eines Genozids*, wenn man über den Holocaust in der Westukraine lesen will. Beide widersprechen der Erzählung von der sauberen Wehrmacht, und beide beschreiben die einheimischen Helfer neben den deutschen Tätern.
 - [[DenkerVita/Maoz Inon|Maoz Inon]] — Bartov lässt in seinem Essay von 2024 einen alten Freund zu Wort kommen, Zeev Smilansky: Er höre Inon zu, der am 7. Oktober beide Eltern verlor und für den Frieden spricht, er gebe ihm recht und finde in seinem Herzen doch nicht die Kraft dazu ([Guardian 2024](https://www.theguardian.com/world/article/2024/aug/13/israel-gaza-historian-omer-bartov)). Bartov schreibt, das habe ihn erschüttert, gerade weil es von diesem Mann kam.
 - [[DenkerVita/Gregory Stanton|Gregory Stanton]] — Beide nennen das Geschehen in Gaza einen Völkermord. Beim 7. Oktober gehen sie auseinander: Stantons Organisation Genocide Watch sprach schon im selben Monat von Akten des Völkermords durch die Hamas, Bartov spricht von einem Kriegsverbrechen und einem Verbrechen gegen die Menschlichkeit.
+- [[DenkerVita/Kai Ambos|Kai Ambos]] — Der Völkerstrafrechtler nennt Bartov als Beispiel für Genozidforscher, die den Begriff als Prozess verstehen. Vor Gericht zählt für ihn die nachgewiesene Absicht, und die sei „nicht so einfach“ festzustellen.
 
 ## Gedankenwelten-Notes
 - [[Omer Bartov — Voelkermord verhindern]]
