@@ -321,6 +321,9 @@ Auch die Philosophin Eva von Redecker misstraut der Frage, ob es wieder so ist w
 
 Was die Forschung über die Wähler, die Eliten und die Mitte weiß, mit den Stimmen, die sich darüber streiten.
 
+### → [[Geistesblitz/Katja Hoyer — Weimar, eine Stadt gewoehnt sich#Das Versuchsfeld|Katja Hoyer — Weimar, eine Stadt gewöhnt sich]]
+Dieselben Jahre aus einer kleinen Stadt. Hoyer folgt Nachbarn und ihren Tagebüchern und fragt bei jedem Schritt der Nationalsozialisten, wer Nein gesagt hat. In Thüringen begann das Einknicken schon 1924, als den Konservativen zwei Sitze fehlten.
+
 ---
 
 ## Weiterdenken

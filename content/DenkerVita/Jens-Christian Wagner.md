@@ -82,6 +82,7 @@ Gedenkstättenarbeit versteht Wagner auch als politische Arbeit. Das war einer v
 - [[DenkerVita/Arnd Henze|Arnd Henze]] — Henze wehrt sich dagegen, dass die Rechte Dietrich Bonhoeffer für sich beansprucht. Wagner verantwortet das Projekt [Geschichte statt Mythen](https://www.geschichte-statt-mythen.de/), das Legenden über die NS-Zeit widerlegt. Beide streiten darum, wem die Geschichte gehört, so unsere Lesart.
 - [[DenkerVita/Irina Scherbakowa|Irina Scherbakowa]] — Sie gehört dem wissenschaftlichen Kuratorium seiner Stiftung an und verteidigt das Gedächtnis des Gulag gegen politische Umdeutung. Wagner sorgt sich, was aus seiner Stiftung unter einer AfD-Regierung würde; Scherbakowa hat erlebt, wie Memorial in Russland aufgelöst wurde. Die Parallele ziehen wir, gleich sind die Fälle nicht.
 - [[DenkerVita/Iason Chandrinos|Iason Chandrinos]] — Zwei Historiker der Zwangsarbeit. Chandrinos erzählt, wie die Goldene Morgenröte ein Gedenken in Meligalas zu einem großen Fest machte. Wagner erzählt von einem AfD-Abgeordneten, der für den Tag der Befreiung Buchenwalds auf eine Grabplatte für deutsche Soldaten verwies. Das Muster dahinter sehen wir.
+- [[DenkerVita/Katja Hoyer|Katja Hoyer]] — Er leitet die Gedenkstätte auf dem Ettersberg, sie erzählt aus dem Weimar darunter, von einem Mann, der oben wandern ging. Die Brücke ist unsere.
 
 ## Gedankenwelten-Notes
 

@@ -417,3 +417,7 @@ Wagner sagt, die deutsche Gesellschaft sei wirksamer gewesen als die Zäune der 
 ### → [[Denker/Susan Sontag — Das Leiden anderer betrachten#Ein Buchladen in Santa Monica|Susan Sontag — Das Leiden anderer betrachten]]
 
 Die Weimarer standen vor den Toten selbst, und am Ende überwog die Abwehr. Drei Monate später sah ein zwölfjähriges Mädchen in Kalifornien nur Fotos und kam nie davon los. Was ein Bild vom Grauen mit dem macht, der es ansieht, hat Susan Sontag ihr Leben lang gefragt.
+
+### → [[Geistesblitz/Katja Hoyer — Weimar, eine Stadt gewoehnt sich#Das eigene Haus|Katja Hoyer — Weimar, eine Stadt gewöhnt sich]]
+Derselbe Berg, von der Stadt aus gesehen. Der Buchbinder Carl Weirich ärgert sich im Tagebuch über gesperrte Wanderwege am Ettersberg, über das Lager klagt er nicht. Über Franz Ehrlich will Hoyer so wenig richten wie Wagner, sie meint aber, er habe sich bei der SS neu beworben; einen Beleg dafür haben wir nicht gefunden.
+

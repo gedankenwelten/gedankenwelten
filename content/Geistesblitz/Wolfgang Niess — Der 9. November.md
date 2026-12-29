@@ -400,6 +400,9 @@ Bajohrs Befund in einer Person: Kluge war gegen den Pogrom, „sehr dagegen“, 
 
 Unsere Nachbesprechung nennt eine Studie, nach der 1938 häufiger Synagogen beschädigt wurden, wo es zur Pestzeit Pogrome gegeben hatte. Rexroth erzählt von diesen Pogromen, davon, dass viele geplant waren, und davon, dass in den Berichten trotzdem gern der Pöbel schuld war.
 
+### → [[Geistesblitz/Katja Hoyer — Weimar, eine Stadt gewoehnt sich#Das eigene Haus|Katja Hoyer — Weimar, eine Stadt gewöhnt sich]]
+Die ablehnende Mehrheit, von der Niess spricht, in einer Person. Carl Weirich schrieb nach dem Pogrom, dadurch werde „Gott selbst gelästert“. Getan hat er nichts.
+
 ---
 
 ## Weiterdenken

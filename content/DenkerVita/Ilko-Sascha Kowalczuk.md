@@ -102,6 +102,7 @@ Widerspruch kommt von mehreren Seiten. Dirk Oschmann und die Kränkungsdeutung s
 
 - [[DenkerVita/Carmen Scheibenbogen|Carmen Scheibenbogen]] — Kowalczuk lebt seit 2014 mit ME/CFS und setzt sich für die Erforschung ein. Scheibenbogen übernahm 2007 an der Charité eine Sprechstunde für diese Kranken und sucht seither nach Medikamenten.
 - [[DenkerVita/Bert Hoffmann|Bert Hoffmann]] — Der Lateinamerika-Forscher verglich 2005 die DDR mit Kuba: In der DDR half die Ausreise, das Regime zu stürzen, auf Kuba wirkte sie eher stabilisierend. Zu Kowalczuks Satz, Revolutionen seien Sache von Minderheiten, passt das als Gegenprobe, so unsere Lesart.
+- [[DenkerVita/Katja Hoyer|Katja Hoyer]] — Ihre Geschichte der DDR nannte er 2023 „Sozialismus in Pastell“: Sie löse die Diktatur vom Alltag ab, dabei zeige sie sich gerade dort.
 
 ## Gedankenwelten-Notes
 

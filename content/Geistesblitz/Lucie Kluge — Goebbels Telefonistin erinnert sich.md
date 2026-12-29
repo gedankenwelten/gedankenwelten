@@ -298,6 +298,9 @@ Marks' Interviewte erzählten mit leuchtenden Augen, Hitler habe sie angesehen; 
 
 Kluge meinte, „jüdische Augen“ zu erkennen, und sah sie bei Goebbels. Renate Aris musste als Kind für die Kennkarte das linke Ohr zeigen, weil die Nazis glaubten, daran erkenne man Juden, so erinnert sie sich. „Das war keine Ideologie, das war eine Idiotie“, sagt sie.
 
+### → [[Geistesblitz/Katja Hoyer — Weimar, eine Stadt gewoehnt sich#Das eigene Haus|Katja Hoyer — Weimar, eine Stadt gewöhnt sich]]
+Kluge wollte nach ein paar Versuchen nicht mehr mithören, der Weimarer Buchbinder Carl Weirich sah hin und schrieb es auf. Eingegriffen hat keiner von beiden.
+
 ---
 
 ## Weiterdenken

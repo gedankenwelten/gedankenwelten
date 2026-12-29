@@ -124,6 +124,7 @@ Bisky spricht als Verteidiger der liberalen Republik. „Rechtsstaatlichkeit und
 - **[[DenkerVita/Christian Goeschel|Christian Goeschel]]** — „Vergleichen ist nicht dasselbe wie Gleichsetzung“, sagt der eine, „Vergleichen kann man alles, aber die AfD ist nicht die NSDAP“ der andere. Goeschel schaut auf die Bühne der Diktatoren, Bisky auf die Zeitungsleser davor.
 - **[[DenkerVita/Jens Hacke|Jens Hacke]]** — Hacke erforscht die Liberalen, die in den Weimarer Jahren über die Krise ihrer Demokratie nachdachten, Bisky erzählt, wie die Republikaner den Kampf verloren. Beide arbeiteten am Hamburger Institut für Sozialforschung, Hacke bis 2016, Bisky seit 2021. Hacke liest Carl Schmitt, den Denker des Ausnahmezustands, gründlich. Von Bisky stammt ein Satz, den man danebenlegen kann: Liberal sei, wer sich weigert, Ausnahmezustände zu akzeptieren.
 - **[[DenkerVita/Heinz Bude|Heinz Bude]]** — Der Soziologe war lange am selben Hamburger Institut. Bisky hat sein Buch *Das Gefühl der Welt* für die *Süddeutsche* besprochen; was er einwandte, steht in Budes Vita.
+- **[[DenkerVita/Katja Hoyer|Katja Hoyer]]** — Auch sie schreibt über das Ende der Weimarer Republik, aus der Stadt, nach der sie heißt. Beide misstrauen schnellen Vergleichen mit heute. Bezug aufeinander nehmen sie in unseren Quellen nicht.
 
 ---
 

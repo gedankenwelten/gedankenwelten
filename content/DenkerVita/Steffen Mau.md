@@ -88,6 +88,8 @@ Mau versteht sich als empirischer Soziologe, nicht als politischer Aktivist. Er 
 
 Beide finden in den Einstellungen der Deutschen keine Spaltung durch die Mitte. Mau fragt, wer die Erregung schürt, Kumkar, warum die Zwei-Lager-Form so gut funktioniert, auch wo niemand sie schürt.
 
+- [[DenkerVita/Katja Hoyer|Katja Hoyer]] — Mit ihrem DDR-Buch war er „nicht so richtig glücklich“, den Erfolg nahm er ernst: Viele Ostdeutsche wollten „das andere miterzählt wissen“.
+
 ---
 
 ## Gedankenwelten-Notes

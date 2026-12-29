@@ -105,6 +105,7 @@ Ein Widerspruch steckt im Potsdamer Gespräch selbst. Wo Kowalczuk Wahlverhalten
 - [[DenkerVita/Ivan Krastev|Ivan Krastev]] — „Imitation als Demütigung“, die europäische Fassung des westlichen Blicks auf den Osten.
 - [[DenkerVita/Juergen Angelow|Jürgen Angelow]] — Der Historiker nennt den Wechsel der ostdeutschen Funktionseliten nach 1990 einen historischen Fehler; so unsere Lesart: die Vorgeschichte zu dem westdeutsch besetzten Diskurs, den Oschmann beschreibt.
 - [[DenkerVita/Ramona Wuttig|Ramona Wuttig]] — Auch sie kommt aus einer Arbeiterfamilie in Thüringen, eine Generation jünger. Auch sie will mehr Ostdeutsche dort sehen, wo entschieden wird; die Quote, für die er inzwischen ist, lehnt sie ab.
+- [[DenkerVita/Katja Hoyer|Katja Hoyer]] — *Diesseits der Mauer* und seine Streitschrift erschienen beide 2023 und wurden oft zusammen verhandelt. Er schreibt über den Blick des Westens, sie über das Land, auf das er fällt.
 
 ## Gedankenwelten-Notes
 

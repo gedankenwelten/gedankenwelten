@@ -72,6 +72,10 @@ Die Gedankenwelten (luc)
 
 ### Geistesblitz
 
+> **29.12.** — [[Geistesblitz/Katja Hoyer — Weimar, eine Stadt gewoehnt sich|Katja Hoyer — Weimar, eine Stadt gewöhnt sich]]
+>
+> Am Tag des Parteitags schreibt ein Buchbinder in sein Tagebuch, dass es Kuchen gab. Katja Hoyer folgt ihm und seinen Nachbarn durch zwanzig Jahre und fragt, ab wann es sich nicht mehr umkehren ließ.
+
 > **29.12.** — [[Geistesblitz/André Zimpel — Neurodiversität|André Zimpel — Neurodiversität]]
 >
 > Ein Förderschüler rechnet falsch und sieht dabei sechs Männer am Tisch. André Zimpel fragt, was Schule übersieht, wenn sie nur auf die Antwort schaut.
@@ -88,13 +92,13 @@ Die Gedankenwelten (luc)
 >
 > In Nürnberg wurden 1349 mehr als fünfhundert Menschen ermordet, und die Pest war gar nicht in der Stadt. Was eine Seuche anrichtet, bevor sie da ist, und wem sie danach nützt.
 
-> **26.12.** — [[Geistesblitz/Jakob Zinsstag — Eine einzige Gesundheit|Eine einzige Gesundheit: Hunde impfen, um Menschen zu retten]]
->
-> Am Tschadsee waren die Kühe geimpft und die Kinder nicht. Ein Tierarzt rechnet vor, was es kostet, wenn Mediziner und Tierärzte getrennt arbeiten.
-
-> → *24 weitere in* [[Geistesblitz]]
+> → *25 weitere in* [[Geistesblitz]]
 
 ### Panorama
+
+> **29.12.** — [[Panorama/Wie werden gewoehnliche Menschen zu Taetern|Wie werden gewöhnliche Menschen zu Tätern?]]
+>
+> Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
 
 > **29.12.** — [[Panorama/Was macht die KI aus unserem Denken|Was macht die KI aus unserem Denken?]]
 >
@@ -111,10 +115,6 @@ Die Gedankenwelten (luc)
 > **29.12.** — [[Panorama/Was ist Grosszuegigkeit|Was ist Großzügigkeit?]]
 >
 > Beginnt Großzügigkeit, wo der Anspruch endet, und wer kann sie sich leisten? Vier offene Fragen nach der Lüneburger Utopie-Konferenz 2026, und die Stimmen, die sich an ihnen reiben.
-
-> **29.12.** — [[Panorama/Was bewirkt Meditation|Was bewirkt Meditation, und woran messen wir das?]]
->
-> Der Scanner fand weniger, als versprochen wurde, das Verhalten mehr, als man dachte, und die Nebenwirkungen kamen spät zur Sprache. Drei offene Fragen zur Meditation und zu dem, was sich an ihr messen lässt.
 
 > → *31 weitere in* [[Panorama]]
 

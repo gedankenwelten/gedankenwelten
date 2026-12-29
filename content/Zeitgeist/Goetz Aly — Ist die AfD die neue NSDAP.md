@@ -354,6 +354,9 @@ Eine Überlebende antwortet auf dieselbe Frage. „Absolut nicht“, sagt Renate
 
 Aly fürchtet, der Vergleich mache die AfD zum Mythos. Levit ist seiner aus einem anderen Grund müde: Er habe nicht gewirkt, und die toten Juden müssten für das Versagen der Parteien herhalten. In der Nachbesprechung steht, was die Forschung über das Ächten von Parteien weiß.
 
+### → [[Geistesblitz/Katja Hoyer — Weimar, eine Stadt gewoehnt sich#Das Versuchsfeld|Katja Hoyer — Weimar, eine Stadt gewöhnt sich]]
+Alys Frage nach der versagenden Mitte hat in Thüringen einen frühen Fall, so unsere Lesart: 1924 ließen sich die Bürgerlichen von Völkischen dulden und gaben dafür das Verbot der NSDAP her.
+
 ---
 
 ## Weiterdenken

@@ -270,3 +270,7 @@ Alys „milder“ Antisemitismus aus der Nähe: Eine Parteigenossin der Kampfzei
 ### → [[Adama Dieng und Jens Stappenbeck — Wie ein Voelkermord verhindert werden kann#Massenverbrechen sind keine Bürgerkriege|Dieng und Stappenbeck — Massenverbrechen sind keine Bürgerkriege]]
 
 Jens Stappenbeck sagt im Bundestag, den Holocaust hätte keine Konfliktprävention verhindert; die Abgeordnete Kathrin Vogler hält dagegen, der Massenmord sei erst mit dem Krieg gekommen. Alys These vom Krieg als Voraussetzung steht auf ihrer Seite, so unsere Einordnung.
+
+### → [[Geistesblitz/Katja Hoyer — Weimar, eine Stadt gewoehnt sich#Das eigene Haus|Katja Hoyer — Weimar, eine Stadt gewöhnt sich]]
+Bei Aly werden die Leute durch Vorteile gebunden, bei Hoyer gewöhnen sie sich. Der Buchbinder Carl Weirich nannte die Pogrome von 1938 eine Gotteslästerung und half der jüdischen Nachbarin nicht.
+

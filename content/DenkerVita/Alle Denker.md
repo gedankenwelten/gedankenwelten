@@ -548,6 +548,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## H
 
+**[[DenkerVita/Katja Hoyer|Katja Hoyer]]** — Deutsch-britische Historikerin (* 1985, Guben), King’s College London; erzählt Kaiserreich, DDR und Weimar vom Alltag her, *Diesseits der Mauer* löste 2023 in Deutschland heftigen Streit aus
+
 **[[DenkerVita/Bert Hoffmann|Bert Hoffmann]]** — Politikwissenschaftler (* 1966, Berlin), GIGA Hamburg und Honorarprofessor der FU Berlin; erforscht seit den Neunzigern Kuba: warum die Revolution Fidel überlebte und wie die Ungleichheit nach Hautfarbe zurückkehrt
 
 **[[DenkerVita/Martin Heidegger|Martin Heidegger]]** — Philosoph (1889–1976) aus Meßkirch, Assistent Husserls, Lehrer von Arendt, Gadamer, Jonas und Marcuse; die Frage nach dem Sein, Dasein, das Man, die Technik als Ge-stell; 1933 Rektor in Freiburg und Eintritt in die NSDAP; *Sein und Zeit* (1927)

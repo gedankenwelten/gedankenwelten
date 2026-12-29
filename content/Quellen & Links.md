@@ -6,6 +6,21 @@ tags:
   - links
 ---
 
+## Katja Hoyer — Weimar, eine Stadt gewöhnt sich
+
+| | |
+|---|---|
+| **Vortrag** | [Weimar: Life on the Edge of Catastrophe](https://www.youtube.com/watch?v=ROiMfNvUU9Y) (Hamilton School, University of Florida, 22.12.2026, 55 Min., Englisch) |
+| **Buch** | Katja Hoyer: [*Weimar. Glanz und Grauen der deutschen Geschichte*](https://www.genialokal.de/Suche/?q=hoyer+weimar+glanz+und+grauen) (Hoffmann und Campe 2026) |
+| **Gespräch** | [der Freitag, 19.05.2026](https://www.freitag.de/autoren/der-freitag/katja-hoyer-zu-weimar-waehrend-der-ns-zeit-und-heute-ein-erschreckendes-muster) |
+| **Vor Ort** | [Weimar im Nationalsozialismus](https://www.weimar-im-ns.de/) · [Rosa Schmidt](https://stolperstein-geschichten.de/geschichten/rosa-schmidt/) · [Emil Fischer, Lernort Weimar](http://www.lernort-weimar.de/download/Ausstellung.pdf) |
+| **Parteitag 1926** | [Wissenschaftlicher Dienst des Bundestags](https://www.bundestag.de/resource/blob/1193722/WD-1-017-26.pdf) |
+| **Kritik** | [Clark, LRB](https://www.lrb.co.uk/the-paper/v48/n21/christopher-clark/shouldered-umbrellas) · [Guardian](https://www.theguardian.com/books/2026/may/14/weimar-by-katja-hoyer-review-the-town-that-changed-germany) · [Counterfire](https://www.counterfire.org/article/weimar-life-on-the-edge-of-catastrophe-book-review/) · [History Today](https://www.historytoday.com/archive/review/weimar-katja-hoyer-review) |
+| **Studien** | [King u. a. 2008](https://doi.org/10.1017/s0022050708000788) · [Adena u. a. 2015](https://doi.org/10.1093/qje/qjv030) |
+| **Notiz** | [[Geistesblitz/Katja Hoyer — Weimar, eine Stadt gewoehnt sich]] |
+| **DenkerVita** | [[DenkerVita/Katja Hoyer]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Hoyer_Weimar_ROiMfNvUU9Y_Transkript.txt` (automatische englische Untertitel) |
+
 ## Freddy Leppin — Your Monthly Dose of Good News, Dezember 2026 (Teil 2)
 
 | | |

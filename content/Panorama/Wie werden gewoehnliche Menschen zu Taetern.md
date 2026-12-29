@@ -2,7 +2,7 @@
 title: "Wie werden gewöhnliche Menschen zu Tätern?"
 date: 2026-10-10
 erstellt: 2026-10-10
-aktualisiert: 2026-12-28
+aktualisiert: 2026-12-29
 description: "Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren."
 raetsel: "Einer reicht das Blatt weiter. Einer behält die Hände leer."
 panorama-art: wachsend
@@ -155,6 +155,8 @@ Geflohenen KZ-Häftlingen half man in Deutschland selten. Rund um Mittelbau-Dora
 
 Auch das kollektive Nein hat zwei Gesichter. Im März 1943 hielten Abgeordnete um Dimitar Peschew, die orthodoxe Kirche und Proteste die Deportation der Juden aus dem bulgarischen Kernland auf, rund 48.000 überlebten. Im selben Monat ließen dieselben Behörden 11.343 Juden aus dem besetzten Thrakien und Makedonien nach Treblinka bringen ([Ragaru 2023](https://doi.org/10.1515/9781805431053)).
 
+Selbst das NS-Regime wich manchmal zurück. Im November 1936 nahm der Gauleiter von Weser-Ems den Erlass zurück, der die Kreuze aus den Schulen entfernte, vor einer aufgebrachten Menge in Cloppenburg ([NDR](https://www.ndr.de/geschichte/Kampf-um-das-Kreuz-und-gegen-die-Nazis,kreuzkampf112.html)). Nach der Predigt des Bischofs von Galen wurde der Krankenmord 1941 offiziell eingestellt und im Verborgenen fortgesetzt ([bpb](https://www.bpb.de/kurz-knapp/hintergrund-aktuell/295244/1939-beginn-der-ns-euthanasie-programme/)). Solcher Widerspruch kam meist, wo die Politik gewohnte Bräuche oder das Private traf (so der [Verlag](https://yalebooks.yale.edu/book/9780300217506/hitlers-compromises/) über Nathan Stoltzfus, *Hitler’s Compromises*). Den Verfolgten half das selten: Protestiert wurde für das Eigene. Mehr in der Nachbesprechung [[Geistesblitz/Katja Hoyer — Weimar, eine Stadt gewoehnt sich#Gewöhnt man sich an jeden Schritt?|Gewöhnt man sich an jeden Schritt?]]
+
 Wie sehr der Schutz an Macht und Nutzen hängt, zeigen schon die Judenmorde der Pestzeit. Im Oktober 1348 verbannte der Rat von Nürnberg zwei Einwohner, die gegen die Juden hetzten; vierzehn Monate später, unter einem anderen Rat, wurden dort mindestens 562 Menschen ermordet ([Weber 2022](https://www.nuernberg.de/imperia/md/nuernbergkultur/dokumente/veroeffentlichungen/schriftenreihe_band_6.pdf), S. 34–37). Herzog Albrecht II. konnte die Juden in Österreich weitgehend schützen, am Oberrhein nicht, dort fehlte ihm die Macht dazu ([Haverkamp 1981](https://www.mgh-bibliothek.de/dokumente/z/zsr10036849.pdf), S. 39 f., 86 f.). Von den westeuropäischen Städten mit einer jüdischen Gemeinde erlebte etwa die Hälfte eine Verfolgung, seltener dort, wo man die Juden als Händler und Geldgeber brauchte ([Jedwab, Johnson & Koyama 2019](https://doi.org/10.1007/s10887-019-09167-1), Städtevergleich, von uns im Arbeitspapier gelesen). Das ist kein Trost: Wer geschützt wird, weil er nützt, ist es nur, solange er nützt.
 
 Was heute vom Mitmachen abhält, ist auch eine Frage der Aufsicht. In Chicago senkten zwei Verschärfungen der Kontrolle, die ohne Skandal kamen, das gemeldete Fehlverhalten von Polizisten, ohne dass die Polizeiarbeit messbar litt ([Rivera & Ba 2023](https://doi.org/10.1162/rest_a_01377), quasi-experimentell). Ob Bodycams Gewalt senken, ist dagegen „substantially uncertain“ ([Lum u. a. 2020](https://doi.org/10.1002/cl2.1112), systematische Übersicht). Und wo Rechenschaft erst nach einem viralen Todesfall kommt, zieht sich die Polizei zurück, mit steigender Kriminalität als Preis ([Devi & Fryer 2020](https://doi.org/10.3386/w27324), Arbeitspapier).
@@ -173,8 +175,9 @@ Das deutsche Recht macht den Widerspruch heute zur Dienstpflicht. Beamte haben B
 - **[[Goetz Aly — Teufelspakt zwischen Volk und Fuehrung#Integration durch Mitschuld — Das Schattenspiel|Götz Aly]]:** Freundliche Nachbarn hielten Juden länger am Ort und damit in der Falle; die besten sagten: „Geht, so schnell ihr könnt.“
 - **[[Zeitgeist/Renate Aris — Wir hatten keine Kindheit#Die Winteräpfel|Renate Aris]]:** Ein Bekannter versteckte die Neunjährige mit Mutter und Bruder hinter einer Tür voller Äpfel; andere warfen ein Brot über den Zaun oder ließen die Kinder schlafen. „Solche Menschen gab es auch, leider viel zu wenige.“
 
-<details><summary>Weitere Stimmen (12)</summary>
+<details><summary>Weitere Stimmen (13)</summary>
 
+- **[[Geistesblitz/Katja Hoyer — Weimar, eine Stadt gewoehnt sich#Das eigene Haus|Katja Hoyer]]:** Der Buchbinder Carl Weirich ging erst zum Anwalt, als sein eigenes Haus abgerissen werden sollte. Hätte er 1938 die jüdische Nachbarin gefragt, ob er helfen könne, und viele andere auch, hätte das einen großen Unterschied gemacht, meint sie.
 - **[[Frank Rexroth — Die Grosse Pest 1348#Januar 1349|Frank Rexroth]]:** Viele Judenmorde von 1348 und 1349 beruhten auf „Planung und Beratung“ von Räten und Herren, nicht auf dem Pöbel; sie zeigen, dass sich Wut lenken lässt für Zwecke, von denen öffentlich keiner spricht.
 - **[[Immanuel Kant — Was ist Aufklärung?#Gehorchen im Amt, widersprechen als Mensch|Immanuel Kant]]:** Gebieten Menschen etwas, das in sich böse ist, darf und soll man ihnen nicht gehorchen; einen Aufstand verbietet er trotzdem, auch gegen Tyrannen.
 - **[[Al Jazeera — Stephen Millers Krieg#Obama hat auch abgeschoben|Janet Napolitano]]:** Die Heimatschutzministerin mit den Abschieberekorden unter Obama setzte Prioritäten; erst ohne sie werde der Vollzug zur Jagd auf alle, und das Ministerium verstand sich bei allen Problemen als regelgebunden, so Naureen Shah.
@@ -244,8 +247,9 @@ Vor Gericht wird aus dem Dabeisein eine Schuldfrage. Im Frankfurter Auschwitz-Pr
 - **[[Franziska Davies — Der Holodomor#Man konnte es wissen|Franziska Davies]]:** Über den Hunger in der Ukraine 1932/33 gilt dasselbe in anderem Land: Man konnte es wissen, wenn man es wissen wollte.
 - **[[Gerhard Wiese — Anklaeger im Auschwitz-Prozess#„Schlicht gesagt, sauer“|Gerhard Wiese]]:** Der Ankläger im Auschwitz-Prozess stellte 1965 den Antrag, jeden, der dort tätig war, wenigstens wegen Beihilfe zu bestrafen; die Höhe der Strafe solle sich nach dem richten, was er tat. Das Gericht folgte ihm nicht.
 
-<details><summary>Weitere Stimmen (6)</summary>
+<details><summary>Weitere Stimmen (7)</summary>
 
+- **[[Geistesblitz/Katja Hoyer — Weimar, eine Stadt gewoehnt sich#Das eigene Haus|Katja Hoyer]]:** Weirich wusste vom Lager auf dem Ettersberg und ärgerte sich über die gesperrten Wanderwege; im November 1938 schrieb er, durch das Geschehen werde „Gott selbst gelästert“, und half niemandem.
 - **[[Götz Aly — Wie konnte das geschehen#Der Kochtopf und die Goethe-Ausgabe|Götz Aly]]:** Der Staat entlastete die Gewissen, während die Nachbarn ersteigerten, was den Deportierten gehört hatte; man sah es wie in einem Schattenspiel.
 - **[[Goetz Aly — Teufelspakt zwischen Volk und Fuehrung#Die Geschichte des Vaters — und die Grenzen des Erzählens|Götz Aly]]:** Der eigene Vater hatte jahrzehntelang „von nichts gewusst“ und wurde erst im Alter gesprächiger.
 - **[[Harald Welzer — Toetungsarbeit#Opa war kein Nazi — die Erfindung der Großeltern|Harald Welzer]]:** Nach dem Krieg machen die Enkel die Großeltern besser, als sie waren; das Nichtwissen wandert ins Familiengedächtnis.
@@ -287,6 +291,7 @@ Vor Gericht wird aus dem Dabeisein eine Schuldfrage. Im Frankfurter Auschwitz-Pr
 | 22.12.2026 | [[Denker/Immanuel Kant — Was ist Aufklärung?#Gehorchen im Amt, widersprechen als Mensch\|Immanuel Kant — Was ist Aufklärung?]] | Was hält Menschen davon ab, vom Amt her: Remonstration (§ 36 BeamtStG), Miceli u. a. 1991, Kants Grenze des Gehorsams, Eichmanns Kant (Sitzung 105) · neu Kant |
 | 25.12.2026 | [[Geistesblitz/Elias Wald-Fuhrmann — Musik fuer den Weltfrieden#Nachbesprechung\|Elias Wald-Fuhrmann — Musik für den Weltfrieden?]] | Gehorsam, Gruppe oder Gelegenheit, vom gemeinsamen Takt her: Wiltermuth 2012 (zwei Experimente) · Was hält Menschen davon ab: der Weihnachtsfrieden 1914, was das Singen bewirkte und warum es nicht hielt (Jones 2015, IWM) |
 | 25.12.2026 | [[Zeitgeist/Renate Aris — Wir hatten keine Kindheit#Wie viele halfen?\|Renate Aris — „Wir hatten keine Kindheit“]] | Was hält Menschen davon ab, von den Helfern her: wie viele untertauchten und wie viele halfen (Gedenkstätte Stille Helden 2018), die Kette kleiner Hilfen · neu Aris |
+| 29.12.2026 | [[Geistesblitz/Katja Hoyer — Weimar, eine Stadt gewoehnt sich#Gewöhnt man sich an jeden Schritt?\|Katja Hoyer — Weimar, eine Stadt gewöhnt sich]] | Was hält Menschen davon ab: wann das Regime zurückwich (Cloppenburg 1936, Galen 1941, Stoltzfus) und für wen protestiert wurde · Was weiß, wer nur dabei ist: das Tagebuch des Carl Weirich · neu Hoyer |
 
 ---
 

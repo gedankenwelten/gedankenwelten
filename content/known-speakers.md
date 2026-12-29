@@ -2549,3 +2549,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Simon Whitesman
 **Status:** ✓ Vollanalyse → [[DenkerVita/Simon Whitesman]]
+
+## Katja Hoyer
+**Status:** ✓ Vollanalyse → [[DenkerVita/Katja Hoyer]]
