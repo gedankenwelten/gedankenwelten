@@ -172,6 +172,7 @@ Bei der künstlichen Intelligenz ist die Lage noch offener. In Experimenten vor 
 
 ## Verbindungen
 
+- [[Zeitgeist/Joerg Wimalasena — Die Undemokraten#Sechzig Stimmen|Jörg Wimalasena — Die Undemokraten]] — Obamacare als Fall: Die Zahl der Unversicherten sank um rund zwanzig Millionen, und Wimalasena erzählt das Gesetz trotzdem als Enttäuschung.
 - [[Panorama/Wie handelt eine Demokratie#Was kostet ein Versprechen, das nicht gehalten wird?|Wie handelt eine Demokratie? — Was kostet ein Versprechen]] — Die Rückseite dieser Frage: Regierungen halten die meisten Versprechen, die Bürger glauben das Gegenteil, und der Dank für eine Gabe verfällt.
 - [[Panorama/Warum waehlen Menschen Autoritaere#Materieller Kern oder Einstellung?|Warum wählen Menschen Autoritäre? — Materieller Kern oder Einstellung]] — Dort die Frage nach den Wählenden der radikalen Rechten; hier die nach der Bilanz der Regierenden.
 - [[Panorama/Schoener Wohnen|Schöner Wohnen]] — Warum Wohnen so teuer wurde und was dagegen hilft; hier, was die Miete aus einem Wachstum macht.

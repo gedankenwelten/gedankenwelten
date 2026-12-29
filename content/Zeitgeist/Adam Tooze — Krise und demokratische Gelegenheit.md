@@ -320,6 +320,10 @@ Versöhnt sind die beiden damit nicht, aber der Streit verschiebt sich. Konsensd
 
 ## Verbindungen
 
+### → [[Zeitgeist/Joerg Wimalasena — Die Undemokraten#Der Präsident, der viermal gewann|Jörg Wimalasena — Die Undemokraten]]
+
+Wimalasena erzählt die Geschichte der US-Demokraten als Abstieg seit Roosevelt. An ihm lässt sich Toozes Warnung vor der sozialdemokratischen Idylle prüfen, so unsere Lesart: Der New Deal hielt seine Mehrheit auch, weil er an die Rassentrennung im Süden nicht rührte.
+
 ### → [[Tom Krebs — Kapital und Krise#Zwei Bedingungen für den Rechtsruck|Tom Krebs — Kapital und Krise]]
 
 Krebs verspricht, eine geplante Marktwirtschaft hätte die AfD bei zehn Prozent gehalten, und schränkt das im selben Gespräch ein: Es brauche zwei Bedingungen, Verunsicherung und das Gefühl, dass die Politik nicht reagiert. Was die Nachbesprechung hier über Zeit, Sichtbarkeit und den Absender materieller Politik findet, ist der Prüfstein für diese Wette.

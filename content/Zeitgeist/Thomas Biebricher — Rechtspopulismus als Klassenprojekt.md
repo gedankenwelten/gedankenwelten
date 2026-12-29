@@ -255,6 +255,10 @@ Ein altes Muster ist es trotzdem. Auch unter den Wählern der NSDAP war der selb
 
 ## Verbindungen
 
+### → [[Zeitgeist/Joerg Wimalasena — Die Undemokraten#Klasse wird Modernisierung|Jörg Wimalasena — Die Undemokraten]]
+
+Die Hälfte der Erzählung, die Biebricher allein zu wenig ist, führt Wimalasena bei demselben Fragesteller an einem Fall aus: wie die US-Demokraten sich von den Gewerkschaften lösten und das Geld der Unternehmen suchten.
+
 ### → [[Thomas Biebricher — Die Krise der Konservativen]]
 
 Die Fortsetzung aus dem November, drei Stunden bei Jung & Naiv. Dort sind die konservativen Parteien das Tor, durch das die radikale Rechte an die Macht kommt oder nicht. Hier geht es um die, die vor dem Tor stehen und klingeln, mit eigenem Unternehmen und eigenem Fernsehsender.

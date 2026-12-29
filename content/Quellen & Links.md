@@ -6,6 +6,18 @@ tags:
   - links
 ---
 
+## Jörg Wimalasena — Die Undemokraten
+
+| | |
+|---|---|
+| **Gespräch** | [US-Demokraten: Partei der Milliardäre?](https://www.youtube.com/watch?v=H4kzI105cvc) (Jacobin Talks, 16.10.2026, 62 Min., Fragen: Matthias Ubl) |
+| **Buch** | Jörg Wimalasena: [*Die Undemokraten*](https://brumaireverlag.de/products/die-undemokraten) (Brumaire Verlag 2026) |
+| **Dazu** | [IPG-Journal, 20.10.2026](https://www.ipg-journal.de/interviews/artikel/die-leute-wollen-mehr-als-trump-ist-gefaehrlich-9373/) · [Rezension hpd](https://hpd.de/index.php/artikel/demokratische-partei-trump-grossmachte-24532) |
+| **Nach der Wahl** | [Jeffries' Agenda, AP bei PBS](https://www.pbs.org/newshour/politics/house-democratic-leader-jeffries-unveils-agenda-for-first-100-hours-of-the-new-congress) · [CWCP, 10.11.2026](https://cwcp.substack.com/p/ideological-endorsements-mostly-didnt) |
+| **Studien** | [Kuziemko u. a. 2026](https://doi.org/10.1093/qje/qjag019) · [Choi u. a. 2024](https://doi.org/10.1257/aer.20220425) · [Bouton u. a. 2022](https://doi.org/10.3386/w30050) |
+| **Notiz** | [[Zeitgeist/Joerg Wimalasena — Die Undemokraten]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Wimalasena_Undemokraten_H4kzI105cvc_Transkript.txt` |
+
 ## re:publica 26 — Wer arm ist, soll traurig schauen
 
 | | |

@@ -236,6 +236,10 @@ Die Einwände kommen aus dem Haus, das den Versuch bezahlt hat. Johannes Kopf, d
 
 ## Verbindungen
 
+### → [[Zeitgeist/Joerg Wimalasena — Die Undemokraten#Der Präsident, der viermal gewann|Jörg Wimalasena — Die Undemokraten]]
+
+Für Wimalasena ist Roosevelt der einzige wirklich sozialdemokratische Präsident der USA. Das Dienstmädchen aus Alexanders Rechnung kommt in seiner Erzählung nicht vor, und mit ihm fehlt die Frage, wessen Arbeit der New Deal schützte.
+
 ### → [[Denker/William Darity Jr — Das oekonomische Erbe des Rassismus#Warum die weiße Arbeiterklasse bleibt|William Darity Jr. — Das ökonomische Erbe des Rassismus]]
 
 Alexander hofft auf den gemeinsamen Vorteil. Darity erklärt, warum er so selten zieht: Wer unten steht und doch messbar über jemand anderem, hat etwas zu verlieren, das nicht in Geld ausgedrückt ist. Daraus könnte man folgern, dass Arbeit für alle die Feindschaft nicht löst; das ist unsere Frage, nicht seine Position. Darity fordert die Jobgarantie wie sie und zitiert Alexanders Rede von 1945 als eine ihrer Quellen ([Darity & Hamilton 2018](https://doi.org/10.1007/978-3-319-66376-0_9)).

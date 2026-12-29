@@ -1495,6 +1495,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## W
 
+**[[DenkerVita/Joerg Wimalasena|Jörg Wimalasena]]** — Journalist, 2019–2021 US-Korrespondent von Zeit Online in New York; sucht die Ursachen von Trumps Erfolg bei den Demokraten, die sich von der Arbeiterschaft abgewandt hätten (*Die Undemokraten*)
+
 **[[DenkerVita/Katarzyna Wielga-Skolimowska|Katarzyna Wielga-Skolimowska]]** — Künstlerische Direktorin der Kulturstiftung des Bundes (*1976), 2016 von Polens Regierung in Berlin abberufen; gegen Kulturboykott und gegen Klauseln
 
 **[[DenkerVita/Ramona Wuttig|Ramona Wuttig]]** — Soziologin (* 1991) aus Thüringen, spricht als *klasse.gesellschaft* über Klassismus (*Aller Aufstieg ist schwer*); erzählt ihren Weg aus der Armut und will daraus kein Vorbild machen lassen

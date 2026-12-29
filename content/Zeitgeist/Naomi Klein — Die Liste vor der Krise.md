@@ -265,6 +265,10 @@ Was hält dagegen? Bei den Zöllen war es ein Gericht, und es brauchte fast ein 
 
 ## Verbindungen
 
+### → [[Zeitgeist/Joerg Wimalasena — Die Undemokraten#Was passiert, nachdem sie gewinnen|Jörg Wimalasena — Die Undemokraten]]
+
+Neun Jahre nach Klein steht Wimalasena in Michigan und fragt, was nach dem Wahlsieg kommt. Er wünscht sich Gesetze, die man 2028 wählen kann, also eine Liste, wo Klein eine Geschichte verlangte.
+
 ### → [[Naomi Klein und Yanis Varoufakis — Wem gehoert dein Gesicht#Welche Ideen dann herumliegen|Naomi Klein und Yanis Varoufakis — Wem gehört dein Gesicht?]]
 
 Neun Jahre später sitzt Klein wieder in einem Gespräch und rät, für den nächsten Krach die eigenen Ideen bereitzulegen. Welche das sein könnten, sagt dort vor allem Varoufakis: Er verlangt Anteile an den großen Digitalkonzernen für die Allgemeinheit.

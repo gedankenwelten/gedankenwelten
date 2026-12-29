@@ -254,6 +254,10 @@ hooks wählt einen dritten Weg zwischen Flucht und Verrat, die Treue zur Herkunf
 
 ## Verbindungen
 
+### → [[Zeitgeist/Joerg Wimalasena — Die Undemokraten#„Würde das den Rassismus beenden?“|Jörg Wimalasena — Die Undemokraten]]
+
+Wimalasena sagt über das Geschlecht etwas Ähnliches wie Sarbo über die Hautfarbe: Dass eine Präsidentin allen Frauen nützt, glaubt er so wenig wie die Lehre, der Reichtum sickere von oben nach unten durch.
+
 ### → [[Denker/Kimberle Crenshaw — Intersektionalitaet und Critical Race Theory#Thorn Rosa — woher Theorie wirklich kommt|Kimberlé Crenshaw — Intersektionalität und Critical Race Theory]]
 
 Crenshaw erzählt ihre Theorie von der Erfahrung her und beginnt mit ihrer Kindheit in Canton, Ohio, wo die weißen Nachbarskinder verschwanden, als ihre Familie einzog, und Makler die Viertel getrennt hielten. hooks' Makler, die Klasse sagen und Hautfarbe meinen, gehören zur selben Mechanik. Crenshaw wehrt sich gegen die Lesart ihrer Theorie als Identitätspolitik; beim Kapitalismus hält sie die Achsen getrennt und sieht „very little evidence“, dass Rassismus und Patriarchat mit ihm verschwänden. Das steht gegen jede Lesart, die Klasse vorordnet; die Gegenüberstellung mit Sarbo ist unsere.

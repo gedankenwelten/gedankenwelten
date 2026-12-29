@@ -185,6 +185,10 @@ Und darunter, sagt sie, liegt nicht primär Wut, sondern **Verzweiflung**: *„B
 
 ## Verbindungen
 
+### → [[Zeitgeist/Joerg Wimalasena — Die Undemokraten#Wann gingen die Arbeiter?|Jörg Wimalasena — Die Undemokraten]]
+
+Wimalasena erklärt Trumps Wahl aus dem Abstieg der Arbeiterschaft und hält vom Statusverlust als Erklärung wenig. Die Nachbesprechung dort zeigt, was die Forschung dem Geld zuschreibt und was der Kränkung.
+
 ### → [[Denker/Fabian Bernhardt - Ist die Rache der Ursprung der Moral|Fabian Bernhardt — Ist die Rache der Ursprung der Moral?]]
 
 Der gestohlene Stolz ist Bernhardts thymotischer Affektherd im konkreten Feld: gekränkte Verlierer-Regionen, deren Scham ein Demagoge in Wut umwandelt — genau die „Ich räche mich für euch"-Mechanik, die Bernhardt als populistische Anknüpfung an reale Kränkung beschreibt. Wo Hochschild die Soziologie der Demütigung liefert, liefert Bernhardt die Affektphilosophie darunter.

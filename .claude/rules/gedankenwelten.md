@@ -237,6 +237,15 @@ knapp, ohne Wertung, mit gelesenem Beleg. Trägt es nichts bei, bleibt es weg, a
 widersprechen sich die Quellen, bleibt es draußen und wird Andreas vorgelegt.
 **Warum:** Wir decken nichts auf. Aber Weglassen kann auch schönen oder so klingen, als müsste man etwas verschweigen.
 
+**Menschen aus Reportagen** (seit 29.12.2026, Andreas' Ja). Wer in einer Reportage oder Doku mit Krankheit, Diagnose, Sucht, Armut,
+Gewalterfahrung oder einer anderen Notlage gezeigt wird und **nicht selbst öffentlich auftritt**, steht bei uns nur mit Vornamen, ohne
+Vita, auch wenn der Film den vollen Namen nennt. Das gilt überall, wo der Name stehen kann: Text, Titel, `description`, Zwischenüberschrift,
+Bildbeschreibung, Katalog, `Quellen & Links.md`, öffentlicher Satz im Fehler-Register. Mit vollem Namen steht, wer mit dem Thema selbst an
+die Öffentlichkeit geht (Buch, eigener Kanal, Amt, Verein, Kampagne) oder wessen Fall unter diesem Namen allgemein bekannt ist; Fachleute
+und Verantwortliche ohnehin. Todesopfer von Gewalt behalten ihren Namen, wo Angehörige oder das Gedenken ihn nennen. Im Zweifel Vorname.
+**Warum:** Ein Film läuft einmal, unsere Seite bleibt und wird gefunden. Bei einer Note stand unser Eintrag weit oben, wenn jemand den vollen
+Namen einer Frau suchte, und verriet ihre Diagnose. Wer sich einmal filmen ließ, hat nicht zugestimmt, dass künftige Arbeitgeber das bei uns lesen.
+
 **Quellen in der Biografie** (seit 28.12.2026, Andreas' Ja). Gilt für neue Viten und für jede, die wir modernisieren:
 - Jeder Absatz der Biografie nennt seine Quelle, als Weblink oder als Zeitmarke ins Gespräch. Was sich nicht belegen lässt, fällt weg.
 - Stammt fast alles von der Person selbst, steht das als kursive Zeile am Anfang: woher es kommt und dass wir es nicht

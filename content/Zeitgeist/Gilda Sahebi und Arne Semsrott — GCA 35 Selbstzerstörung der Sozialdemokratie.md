@@ -215,6 +215,10 @@ Sahebi und Semsrott geben dem eine bedingte Chance — aber sie vertrauen nicht 
 
 ## Verbindungen
 
+### → [[Zeitgeist/Joerg Wimalasena — Die Undemokraten#Klasse wird Modernisierung|Jörg Wimalasena — Die Undemokraten]]
+
+Die amerikanische Fassung des Dritten Weges: Bill Clinton und Al Gore lösten die Demokraten von den Gewerkschaften und setzten auf Modernisierung. Wimalasena zieht die Linie selbst bis zur SPD.
+
 ### → [[Gilda Sahebi und Arne Semsrott — GCA 33 Liegenddemos, Schwarz-Rot, Sea-Watch]]
 
 Direkte Vorläuferfolge: GCA 33 diskutiert denselben Grundtenor — Schwarz-Rot und die strukturelle Unfähigkeit der SPD, ihre Kernwählerschaft zu halten. Die Migrationspolitik der Ampel als Vorbote dieser Analyse.

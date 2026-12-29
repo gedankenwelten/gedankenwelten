@@ -575,6 +575,10 @@ Redaktion Marie Frank, dazu der Hinweis auf [taz zahl ich](https://taz.de/zahlic
 
 ## Verbindungen
 
+### → [[Zeitgeist/Joerg Wimalasena — Die Undemokraten#Die Liste|Jörg Wimalasena — Die Undemokraten]]
+
+Knapp drei Wochen vor der Wahl wünschte sich Wimalasena, was Moll hier eine Blaupause für 2028 nennt. In der Note steht, was Jeffries am 18. Dezember davon vorgelegt hat und was fehlt.
+
 ### → [[Spuren/Was-bleibt-von-Project-2025|Was bleibt von Project 2025?]]
 
 Die Runde erwartet, dass der Apparat weiterarbeitet. Die Spur sieht an 33 festen Zielen nach, was davon Gerichten und Kongress standhält.

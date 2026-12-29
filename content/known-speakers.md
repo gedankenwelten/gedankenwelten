@@ -2561,3 +2561,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Katja Hoyer
 **Status:** ✓ Vollanalyse → [[DenkerVita/Katja Hoyer]]
+
+## Jörg Wimalasena
+**Status:** ✓ Vollanalyse → [[DenkerVita/Joerg Wimalasena]]
