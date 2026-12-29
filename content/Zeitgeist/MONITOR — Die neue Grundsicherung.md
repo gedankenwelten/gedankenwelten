@@ -280,6 +280,10 @@ Was neben dem Regelsatz steht, wenn er nicht reicht: die Tafel. Die ARTE-Doku ze
 
 Das Gegenstück am anderen Ende der Vermögensleiter: eine Prüfung, bei der die geschenkte Firma nicht mitzählt. Die Sendung endet mit Politikersätzen zum Bürgergeld. Dass wir die beiden Prüfungen nebeneinanderlegen, ist unsere Einordnung.
 
+### → [[Zeitgeist/rp26 — Wer arm ist, soll traurig schauen#Der gute Arbeitslose|re:publica 26 — Wer arm ist, soll traurig schauen]]
+
+Helena Steinhaus von Sanktionsfrei erklärt dort, warum sie Redaktionen kaum noch Betroffene vermittelt: Gesucht werde immer ein guter Arbeitsloser. MONITOR zeigt eine Mutter, der niemand etwas vorwerfen kann.
+
 ---
 
 ## Weiterdenken

@@ -24,6 +24,10 @@ Die Gedankenwelten (luc)
 
 ### Zeitgeist
 
+> **29.12.** — [[Zeitgeist/rp26 — Wer arm ist, soll traurig schauen|re:publica 26 — Wer arm ist, soll traurig schauen]]
+>
+> Wer von Armut erzählt, soll sich traurig auf eine Schaukel setzen. Ein Panel über Klassismus fragt, was Menschen preisgeben müssen, damit man ihnen glaubt.
+
 > **29.12.** — [[Zeitgeist/Nico Semsrott — Bruessel sehen und sterben|Nico Semsrott — Brüssel sehen und sterben]]
 >
 > Regeln, die niemand kontrolliert, ändern wenig. Nico Semsrott erzählt nach fünf Jahren im EU-Parlament, warum, und führt sich am Ende selbst als Beweis vor.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Ines Schwerdtner sucht im Jahr 2026 nach Brüchen und findet Gewöhnung. Zum Schluss liest sie einen Text vor, der Bilanzen zum Jahreswechsel hasst: Antonio Gramsci über Neujahr.
 
-> **28.12.** — [[Zeitgeist/Jens-Christian Wagner — Buchenwald und deutsche Erinnerung|Jens-Christian Wagner — Buchenwald und deutsche Erinnerung]]
->
-> Der Buchenwald-Direktor über Verbrechen vor der eigenen Haustür, die Mythen der Entlastung — und warum Geschichtsrevisionismus ein Angriff auf die Demokratie selbst ist.
-
-> → *88 weitere in* [[Zeitgeist]]
+> → *89 weitere in* [[Zeitgeist]]
 
 ### Denker
 
@@ -112,9 +112,9 @@ Die Gedankenwelten (luc)
 >
 > Was bewirkt eine Vermögensteuer, was darf man erben, braucht Reichtum eine Grenze, wem gehört was, wem gehören die Emissionen, und ist Neid ein Argument? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
 
-> **29.12.** — [[Panorama/Was ist Grosszuegigkeit|Was ist Großzügigkeit?]]
+> **29.12.** — [[Panorama/Wer macht die Meinung|Wer macht die Meinung?]]
 >
-> Beginnt Großzügigkeit, wo der Anspruch endet, und wer kann sie sich leisten? Vier offene Fragen nach der Lüneburger Utopie-Konferenz 2026, und die Stimmen, die sich an ihnen reiben.
+> Lenkt jemand die öffentliche Meinung, oder lenkt die Routine? Sechs offene Fragen zu Redaktionen, Besitzern, Plattformen, Staaten und Unterhaltung, und dazu, wann Misstrauen gegen Medien wach hält und wann es blind macht.
 
 > → *31 weitere in* [[Panorama]]
 

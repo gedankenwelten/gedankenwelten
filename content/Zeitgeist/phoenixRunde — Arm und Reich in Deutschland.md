@@ -30,7 +30,7 @@ Quelle: [phoenixRunde — Arm und Reich in Deutschland — Die große Ungerechti
 > Diplom-Kaufmann, Banker. Seit 2017 im Bundestag, Wahlkreis Herne (NRW). Vertritt Flat-Tax-Position (25% auf alle Einkommen), lehnt Substanzsteuern ab und verbindet Verteilungsfragen konsequent mit Migration und Staatsverschuldung.
 >
 > **Helena Steinhaus** (*1987, Bochum*) — Mitgründerin und Geschäftsführerin, Sanktionsfrei e.V.
-> Kulturwissenschaftlerin, selbst zeitweise von Hartz IV betroffen. Gründete 2015 Sanktionsfrei e.V. — heute führende Expertin für Bürgergeld und Sanktionskritik. Buch: *Es braucht nicht viel* (2023, mit Claudia Cornelsen). Marburger Leuchtfeuer 2025.
+> Kulturwissenschaftlerin, selbst zeitweise von Hartz IV betroffen. Gründete 2015 Sanktionsfrei e.V. — heute führende Expertin für Bürgergeld und Sanktionskritik. Buch: *Es braucht nicht viel* (2023, mit Claudia Cornelsen). Marburger Leuchtfeuer 2025. → [[DenkerVita/Helena Steinhaus|DenkerVita]]
 >
 > **David Deißner** — Geschäftsführer, Stiftung Familienunternehmen (seit 2023)
 > Dr. Geisteswissenschaften, Journalist. Vorher Atlantik-Brücke, HelloFresh, Vodafone Institute. Vertritt über 600 große inhabergeführte Unternehmen. Unterscheidet analytisch scharf zwischen gebundenem Betriebsvermögen und privatem Finanzkapital.
@@ -386,6 +386,10 @@ Deißners „Verwischung dieser Grenze“ zwischen Betriebs- und Privatvermögen
 ### → [[Zeitgeist/Martin Oetting — Die Gen-Z kaempft fuer uns alle|Martin Oetting — Die Gen-Z kämpft für uns alle]]
 
 Dass Firma und Privatvermögen „klar und bewusst getrennt“ seien, hält Oetting gegen die „Steuerlügen“; bei Deißner ist dieselbe Trennung das Argument der anderen Seite.
+
+### → [[Zeitgeist/rp26 — Wer arm ist, soll traurig schauen#Absicht oder Gewohnheit|re:publica 26 — Wer arm ist, soll traurig schauen]]
+
+Helena Steinhaus ein anderes Mal, unter Gleichgesinnten. Sie sieht Absicht hinter dem schlechten Bild der Armen, die Forscherin Maja Malik neben ihr erklärt es mit den Gewohnheiten der Redaktionen.
 
 ---
 

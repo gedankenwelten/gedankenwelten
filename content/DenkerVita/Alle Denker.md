@@ -482,6 +482,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## G
 
+**[[DenkerVita/Malik Yannick Gannouchi|Malik Yannick Gannouchi]]** — Content-Creator aus Ostdeutschland, erzählt auf Instagram vom Aufwachsen in Armut und vom Studieren unter Menschen mit mehr Geld
+
 **[[DenkerVita/Jochen Grossmann|Jochen Großmann]]** — Ingenieur und Gründer aus Dresden; fragt, woran gute Ideen hierzulande scheitern
 
 **[[DenkerVita/Markus Gabriel|Markus Gabriel]]** — Philosoph (geb. 1980 in Remagen), Universität Bonn; Neuer Realismus und der Glaube an moralischen Fortschritt
@@ -867,6 +869,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## M
 
+**[[DenkerVita/Maja Malik|Maja Malik]]** — Kommunikationswissenschaftlerin (* 1974 in Berlin), Universität Münster; untersuchte 2009, wie Nachrichtenmedien über Armut berichten, und fand sachliche Texte, in denen die Betroffenen fehlen
+
 **[[DenkerVita/Daniel Markovits|Daniel Markovits]]** — Jurist an der Yale Law School; nennt die Meritokratie einen goldenen Käfig, der fast alle ausschließt und seine Gewinner in endloser Arbeit festhält
 
 **[[DenkerVita/Kolja Moeller|Kolja Möller]]** — Politikwissenschaftler aus Frankfurt; liest den Populismus als Dauerproblem der Verfassung, das zur modernen Demokratie gehört
@@ -1244,6 +1248,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/William Ruto|William Ruto]]** — Präsident Kenias seit 2022, promovierter Pflanzenökologe; wirbt für mehr Handel statt Hilfe und billigeres Kapital für Afrika, in seiner Amtszeit starben Dutzende Protestierende
 
 ## S
+
+**[[DenkerVita/Helena Steinhaus|Helena Steinhaus]]** — Aktivistin (* 1987 in Bochum), Mitgründerin des Vereins Sanktionsfrei (*Es braucht nicht viel*, mit Claudia Cornelsen); veröffentlicht Bescheide vom Jobcenter fast im Wortlaut
 
 **[[DenkerVita/Martin Sonneborn|Martin Sonneborn]]** — Satiriker (geb. 1965 in Göttingen), Ex-Chefredakteur der *Titanic*, Gründer von Die PARTEI, seit 2014 im EU-Parlament
 

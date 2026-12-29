@@ -2,7 +2,7 @@
 title: "Wer macht die Meinung?"
 date: 2026-10-15
 erstellt: 2026-10-15
-aktualisiert: 2026-12-28
+aktualisiert: 2026-12-29
 description: "Lenkt jemand die öffentliche Meinung, oder lenkt die Routine? Sechs offene Fragen zu Redaktionen, Besitzern, Plattformen, Staaten und Unterhaltung, und dazu, wann Misstrauen gegen Medien wach hält und wann es blind macht."
 raetsel: "Das Band läuft aus der Presse in tausend Hände. Wo fängt der Satz an?"
 panorama-art: wachsend
@@ -77,8 +77,9 @@ Und manches bleibt ungesagt, ohne dass es jemand verlangt. Drei staatliche Einri
 
 - **[[Zeitgeist/ZAPP — Wie gross ist NIUS wirklich#Zahllose, sagt Reichelt|Julian Reichelt und Nils Altland]]:** Reichelt sagt, Sätze aus seinen Sendungen stünden „teilweise absatzweise“ in Bundestagsreden; der NDR-Reporter hat gesucht und einen einzigen Fall gefunden, der mit viel gutem Willen passt.
 
-<details><summary>Weitere Stimmen (12)</summary>
+<details><summary>Weitere Stimmen (13)</summary>
 
+- **[[Zeitgeist/rp26 — Wer arm ist, soll traurig schauen#Absicht oder Gewohnheit|Helena Steinhaus und Maja Malik]]:** Zwei Erklärungen auf einem Podium. Hinter dem schlechten Bild der Armen „steckt Absicht“, sagt Steinhaus vom Verein Sanktionsfrei; die Journalismusforscherin Malik sieht Redaktionen, die auf einen Anlass warten, und Armut ist immer da.
 - **[[Anat Saragusti — Zensur und Pressefreiheit in Israel#Warum schweigt, wer reden dürfte?|Anat Saragusti]]:** Israels große Sender zeigten Gaza kaum, auch wo es niemand verbot; Journalisten schützten sich vor der Wut des Publikums und einer feindseligen Regierung.
 - **[[Denker/Antonio Gramsci — Warum wir zustimmen#Bis zu den Namen der Straßen|Antonio Gramsci]]** (*Gefängnishefte*, 1930): Zustimmung entsteht in Zeitungen und Verlagen, aber auch in Schulen, Vereinen und in der Anlage der Straßen bis zu deren Namen; wer führen will, muss dafür etwas hergeben.
 - **[[Zeitgeist/Koerber-Stiftung — Wenn Debatten nach rechts kippen#Der Chor des Verderbens|Annika Schneider]]:** Auch wer die AfD nicht einlädt, lässt sich von ihr die Themen setzen; schuld sei die Routine, vom Pro und Contra bis zur Untergangsstimmung. Besser als Vorschriften fände sie Regeln, die sich die Häuser selbst geben und offenlegen.
@@ -112,6 +113,8 @@ Und an der Urne? Hier ist die Forschung genauer, als man denkt, und bescheidener
 
 Hilft es dem Leser, wenn das Medium sagt, wo es steht? Ein wenig. Eine Wahlempfehlung wirkt schwächer, wenn sie zur bekannten Richtung des Blattes passt ([Chiang & Knight 2011](https://doi.org/10.1093/restud/rdq037)). Was ein Sender weglässt, merkt man dagegen erst beim anderen: Fox-Zuschauer, die einen Monat lang für das Einschalten von CNN bezahlt wurden, dachten danach in manchen Fragen gemäßigter und trauten Fox weniger zu, über Fehler Trumps zu berichten; zwei Monate später war das meiste davon verflogen ([Broockman & Kalla 2025](https://doi.org/10.1086/730725), Feldexperiment). Beliebt macht Offenheit nicht. Redaktionen, die sichtbar überwiegend aus einem Lager kommen, wird weniger vertraut ([DuBosar u. a. 2025](https://doi.org/10.1177/00936502251341081), drei Experimente, USA). Aktivistischer Klimajournalismus verlor in zwei Experimenten an Glaubwürdigkeit, mit offengelegter Haltung noch mehr, und zum Handeln bewegte er die Leser nicht ([Keilmann 2026](https://doi.org/10.1080/1461670X.2026.2767148), von uns nur in der Zusammenfassung gelesen). In Deutschland wollen vier von fünf Journalisten distanzierte Beobachter sein, gut jeder fünfte will für Wandel eintreten ([Worlds of Journalism 2022/23](https://worldsofjournalism.org/wp-content/uploads/WJS3-Report-Country-Reports-Germany.pdf), Selbstauskunft).
 
+Auch die freundlich gemeinte Geschichte hat eine Richtung. Wer Armut als Einzelschicksal gezeigt bekommt, sucht die Verantwortung eher beim Einzelnen, wer sie als Zusammenhang gezeigt bekommt, eher bei Staat und Gesellschaft ([Feezell, Glazier & Boydstun 2019](https://doi.org/10.1080/21565503.2019.1584751), Experiment, USA, nur die Zusammenfassung gelesen). Einheitlich ist der Befund nicht: In den Niederlanden schrieben Menschen, die viel Personalisiertes über die Wirtschaftskrise gelesen hatten, den Einzelnen weniger Schuld zu, der Politik allerdings auch ([Boukes 2021](https://doi.org/10.1177/1940161220985241), Befragung und Inhaltsanalyse, nur die Zusammenfassung gelesen; → [[Zeitgeist/rp26 — Wer arm ist, soll traurig schauen#Hilft die einzelne Geschichte?|Nachbesprechung re:publica]]).
+
 **Die Stimmen**
 
 - **[[Zeitgeist/Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen#Groß gedruckt, klein gedruckt|Mats Schönauer]]:** Der Medienjournalist zeigt an BILD-Titelseiten vor der Wahl in Sachsen-Anhalt, wie Beunruhigendes groß und Beruhigendes klein gedruckt wird; wie viele Stimmen das brachte, lasse sich nicht messen.
@@ -125,6 +128,7 @@ Hilft es dem Leser, wenn das Medium sagt, wo es steht? Ein wenig. Eine Wahlempfe
 - **[[Zeitgeist/ZAPP — Wie gross ist NIUS wirklich#Kein politisches Ziel|Julian Reichelt]]:** Er verfolge „kein politisches Ziel“ und sieht sein Portal zugleich „klar positioniert“ an der Schnittstelle zwischen CDU und AfD; offene Parteinahme und behauptete Agendafreiheit in einem Gespräch.
 - **[[Zeitgeist/StreitClub — Medienkrise und das Lagerfeuer der Nation#Aktivist oder Zweiflerin|Tilo Jung]]:** „Journalismus und Aktivismus schließen sich nicht aus“; er sei Aktivist für Wahrheit, Demokratie und Menschenwürde, das solle für Journalisten selbstverständlich sein.
 - **[[Zeitgeist/StreitClub — Medienkrise und das Lagerfeuer der Nation#Aktivist oder Zweiflerin|Anne Hähnig]]:** Man wähle mit dem Beruf auch eine Rolle; sie will Journalisten, „die täglich mit Zweifeln durch die Welt gehen“, statt mit dem Impuls, sie zu verändern.
+- **[[Zeitgeist/rp26 — Wer arm ist, soll traurig schauen#Was es kostet, geglaubt zu werden|Malik Yannick]]:** Dass es Armut gibt, solle als Satz genügen, es genüge aber nicht; verstanden werde sie erst an der Person, und die zahlt dafür mit Privatem.
 
 > [!question] Die Reibung
 > Leppin und Urner wollen der Angst etwas entgegenstellen, damit Menschen handeln. Das Klima-Experiment zeigt, dass die gute Nachricht gerade die beruhigen kann, die handeln sollten, und Reckwitz erinnert daran, dass manche Verluste keine Gegenkurve haben. *Soll eine Nachricht den Leser stärken oder ihn beunruhigen, und wer darf das für ihn entscheiden?*
@@ -287,6 +291,7 @@ Und Satire? Wer sie sieht, lernt etwa so viel wie aus gewöhnlichen Nachrichten;
 
 | Datum | Note | Vertieft |
 |---|---|---|
+| 29.12.2026 | [[Zeitgeist/rp26 — Wer arm ist, soll traurig schauen#Hilft die einzelne Geschichte?\|re:publica 26 — Wer arm ist, soll traurig schauen]] | Was macht die Schlagseite mit dem Leser? Einzelfall oder Zusammenhang (Feezell u. a. 2019, Gross 2008, Boukes 2021) · Lenkt jemand, oder lenkt die Routine? Steinhaus und Maja Malik als Stimmen |
 | 28.12.2026 | [[Anat Saragusti — Zensur und Pressefreiheit in Israel#Nachbesprechung\|Anat Saragusti — Zensur und Pressefreiheit in Israel]] | Lenkt jemand, oder lenkt die Routine? Selbstzensur (Nets-Zehngut u. a. 2015, Hameiri u. a. 2017) · Was richtet staatliche Propaganda aus? Israels Militärzensur 2024/2025 |
 | 28.12.2026 | [[Denker/Antonio Gramsci — Warum wir zustimmen#Wie viele halten sich für den Einzigen?\|Antonio Gramsci — Warum wir zustimmen]] | Lenkt jemand, oder lenkt die Routine? Pluralistische Ignoranz (Bursztyn u. a. 2020, Andre u. a. 2024) · Gramsci als Stimme |
 | 25.12.2026 | [[Zeitgeist/Koerber-Stiftung — Wenn Debatten nach rechts kippen#Und wenn niemand sie eingeladen hätte?\|Körber-Stiftung — Wenn Debatten nach rechts kippen]] | Lenkt jemand, oder lenkt die Routine? Der belgische *cordon sanitaire médiatique* (de Jonge 2020) · neue Stimme Schneider |

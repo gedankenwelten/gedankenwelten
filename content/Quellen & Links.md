@@ -6,6 +6,17 @@ tags:
   - links
 ---
 
+## re:publica 26 — Wer arm ist, soll traurig schauen
+
+| | |
+|---|---|
+| **Video** | [re:publica 26: Klassismus im digitalen Raum](https://www.youtube.com/watch?v=wdeGjU2Exz8) (Panel vom 19.05.2026, 61 Min., CC BY-SA 4.0) |
+| **Es sprechen** | Helena Steinhaus, Maja Malik, Malik Yannick Gannouchi, Moderation Manuel Biallas |
+| **Studien** | [Malik 2010](https://www.uni-muenster.de/imperia/md/content/kowi/personen/armut_in_den_medien_bmas_abschlussbericht.pdf) · [Pernegger 2025, Österreich](https://www.armutskonferenz.at/media/pernegger_armutsdiskurse_2025.pdf) · [Gäbler 2020, *Armutszeugnis*](https://archiv.otto-brenner-stiftung.de/armutszeugnis-wie-das-fernsehen-die-unterschichten-vorfuehrt/) · [Köhler & Lönnendonker 2026](https://www.otto-brenner-stiftung.de/was-wir-tun/publikationen/klassismus-im-journalismus/) |
+| **Grafik** | Zahlen: [Bertelsmann Stiftung, 04.12.2025](https://www.bertelsmann-stiftung.de/fileadmin/files/BSt/Presse/20251204_Pressemitteilung_Buergergeldempfaenger.pdf) |
+| **Notiz** | [[Zeitgeist/rp26 — Wer arm ist, soll traurig schauen]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Klassismus_rp26_wdeGjU2Exz8_Transkript.txt` |
+
 ## Katja Hoyer — Weimar, eine Stadt gewöhnt sich
 
 | | |

@@ -310,6 +310,10 @@ Auch Schneiders Mutter verdiente dazu, abends und heimlich, die Nachbarn durften
 
 Eine frühere Folge derselben Podcast-Reihe. Gramsci schrieb, das Volk fühle, ohne immer zu wissen, und die Gelehrten wüssten, ohne immer zu fühlen. hooks kannte beide Seiten aus dem eigenen Leben.
 
+### → [[Zeitgeist/rp26 — Wer arm ist, soll traurig schauen#Das Wort, das fast gefehlt hätte|re:publica 26 — Wer arm ist, soll traurig schauen]]
+
+Der Creator Malik Yannick hat seine Sprache im Studium verändert und wird seither ernster genommen. Dass auf dem Podium lange niemand Kapitalismus sagte, nennt er ein Versäumnis; das passt zu Sarbos Einwand, dass bei hooks die Ausbeutung zu kurz kommt.
+
 ---
 
 ## Weiterdenken

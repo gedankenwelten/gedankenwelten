@@ -57,6 +57,15 @@ tags: [meta]
 ## Ramona Wuttig
 **Status:** ✓ Vollanalyse → [[DenkerVita/Ramona Wuttig]]
 
+## Helena Steinhaus
+**Status:** ✓ Vollanalyse → [[DenkerVita/Helena Steinhaus]]
+
+## Maja Malik
+**Status:** ✓ Vollanalyse → [[DenkerVita/Maja Malik]]
+
+## Malik Yannick Gannouchi
+**Status:** ✓ Vollanalyse → [[DenkerVita/Malik Yannick Gannouchi]]
+
 ## Florian Butollo
 **Status:** ✓ Vollanalyse → [[DenkerVita/Florian Butollo]]
 

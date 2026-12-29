@@ -274,6 +274,10 @@ Maren zog als Kind mit ihrem Stiefvater, einem Neonazi, in ein sächsisches Dorf
 
 Die Spur zählt politisch motivierte Gewalt aller Richtungen mit demselben Maß und hält fest, dass nur für rechte Gewalt eine zweite, unabhängige Zählung besteht. Sie stammt von den Beratungsstellen. Fiele die in Sachsen-Anhalt weg, fehlte dort auch die zweite Zahl.
 
+### → [[Zeitgeist/rp26 — Wer arm ist, soll traurig schauen#Drei Menschen von achtzehn|re:publica 26 — Wer arm ist, soll traurig schauen]]
+
+Wer kommt zu Wort? In Berichten über Armut war 2009 nur ein Sechstel der Zitierten selbst arm. Auch dort sprachen vor allem andere.
+
 ---
 
 ## Weiterdenken

@@ -352,6 +352,10 @@ Der Jugendliche, von dem Sedik erzählt, meidet die Gespräche, in denen es nur 
 ### → [[Zeitgeist/Musa Deli — Kinder die fuer ihre Eltern entscheiden#Ja oder nein|Musa Deli — Kinder, die für ihre Eltern entscheiden]]
 Mit zwölf übersetzte Musa Deli seinem Vater, was der Arzt über eine Herzoperation sagte, und sollte dann auch entscheiden. Heute leitet er in Köln ein Gesundheitszentrum für Zugewanderte und sagt über diese Jahre, man habe „keine Kindheit so richtig“.
 
+### → [[Zeitgeist/rp26 — Wer arm ist, soll traurig schauen#Was es kostet, geglaubt zu werden|re:publica 26 — Wer arm ist, soll traurig schauen]]
+
+Derselbe Wunsch in einem anderen Leben: Auf der re:publica sagt Malik Yannick, er müsse nichts Privates über seine Armut erzählen, nur damit andere sie verstehen. Er tut es trotzdem, weil es sonst nicht reicht. Das Leid ist nicht vergleichbar, die Zumutung ist verwandt.
+
 ---
 
 ## Weiterdenken

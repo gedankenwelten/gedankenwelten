@@ -271,6 +271,10 @@ Noch ein stolzer Vater, noch eine Mutter, die dazuverdient. In der schwarzen Arb
 
 Die Großeltern der Soziologin Ramona Wuttig achteten darauf, dass niemand ihr Auto vor der Kleiderkammer sah. Schneiders Mutter fürchtete die Blicke wegen der Putzstelle, in einer Straße, in der alle wenig hatten. Bei der Erklärung trennen sie sich. Schneider vermisst ein Milieu, das den Menschen Stolz gab. Für Wuttig haben die ganz unten eine Funktion, ihr Anblick hält die anderen am Arbeiten.
 
+### → [[Zeitgeist/rp26 — Wer arm ist, soll traurig schauen#Was es kostet, geglaubt zu werden|re:publica 26 — Wer arm ist, soll traurig schauen]]
+
+Was aus dem Stolz wurde: Wer Malik Yannicks Videos über Armut aus eigener Erfahrung kennt, schreibt ihm privat, weil andere den Kommentar sehen könnten.
+
 ---
 
 ## Weiterdenken

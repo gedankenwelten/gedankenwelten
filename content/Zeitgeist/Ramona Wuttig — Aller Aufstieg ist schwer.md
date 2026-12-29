@@ -289,6 +289,10 @@ Auch in dieser Kindheit gab es einen einzigen Wasserplatz und eine Lehrerin, nur
 ### → [[Zeitgeist/Ulrich Schneider — Arm, aber keine Loser#Keine Loser|Ulrich Schneider — Arm, aber keine Loser]]
 In Schneiders Straße hatten alle wenig Geld, und keiner hielt sich für einen Verlierer. Geschämt hat sich seine Mutter trotzdem, für die Putzstelle, von der niemand wissen durfte.
 
+### → [[Zeitgeist/rp26 — Wer arm ist, soll traurig schauen#Publikumsfragen|re:publica 26 — Wer arm ist, soll traurig schauen]]
+
+Der NDR-Journalist Manuel Biallas erzählt dort, wie er vorarbeitete, um sich unbezahlte Praktika leisten zu können. Eine Chefredakteurin habe ihm danach geraten, es beim Privatfernsehen zu versuchen, „Menschen wie er“.
+
 ---
 
 ## Weiterdenken
