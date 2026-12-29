@@ -22,6 +22,30 @@ Die Gedankenwelten (luc)
 
 *Alles fließt — auch eine Gedankenwelt. Hier sammelt sich, was zuletzt entstanden ist.*
 
+### Zeitgeist
+
+> **29.12.** — [[Zeitgeist/Ardalan Ibrahim — Die Partei fuer Losdemokratie|Ardalan Ibrahim — Die Partei für Losdemokratie]]
+>
+> Ein Parteigründer will die Macht dem Los anvertrauen. Dass sich auch Reichtum gerechter verteilen lässt, glaubt er nicht. Vier Stunden Jung & Naiv über Aristokratie, Hinterzimmer und eine Demokratie, die es seiner Meinung nach nie gab.
+
+> **28.12.** — [[Zeitgeist/Ines Schwerdtner — Woran wir uns gewoehnt haben|Ines Schwerdtner — Woran wir uns gewöhnt haben]]
+>
+> Ines Schwerdtner sucht im Jahr 2026 nach Brüchen und findet Gewöhnung. Zum Schluss liest sie einen Text vor, der Bilanzen zum Jahreswechsel hasst: Antonio Gramsci über Neujahr.
+
+> **28.12.** — [[Zeitgeist/Jens-Christian Wagner — Buchenwald und deutsche Erinnerung|Jens-Christian Wagner — Buchenwald und deutsche Erinnerung]]
+>
+> Der Buchenwald-Direktor über Verbrechen vor der eigenen Haustür, die Mythen der Entlastung — und warum Geschichtsrevisionismus ein Angriff auf die Demokratie selbst ist.
+
+> **28.12.** — [[Zeitgeist/Anat Saragusti — Zensur und Pressefreiheit in Israel|Anat Saragusti — Zensur und Pressefreiheit in Israel]]
+>
+> Israels große Sender zeigten das Leid in Gaza kaum, auch ohne Verbot. Die Journalistin Anat Saragusti nennt es Selbstzensur und erzählt, wovor die Redaktionen sich schützen.
+
+> **28.12.** — [[Zeitgeist/Zhao Tingyang, Forst und Williams — Tianxia und die Bedeutungen der Demokratie|Zhao Tingyang, Forst und Williams — Tianxia und die Bedeutungen der Demokratie]]
+>
+> Zhao Tingyang will die Politik bei der Welt beginnen lassen statt beim Einzelnen. Rainer Forst fragt, wer dann entscheidet und wem diese Welt Rechenschaft schuldet.
+
+> → *86 weitere in* [[Zeitgeist]]
+
 ### Denker
 
 > **29.12.** — [[Denker/Clare Carlisle — Spinozas Religion|Clare Carlisle — Spinozas Religion]]
@@ -93,30 +117,6 @@ Die Gedankenwelten (luc)
 > Recht wird nicht verweigert, sondern vertagt — bis niemand mehr hinsieht. Eine Spur über das Versanden der Rechenschaft, wenn die Kameras weiterziehen.
 
 > → *2 weitere in* [[Spuren]]
-
-### Zeitgeist
-
-> **28.12.** — [[Zeitgeist/Ines Schwerdtner — Woran wir uns gewoehnt haben|Ines Schwerdtner — Woran wir uns gewöhnt haben]]
->
-> Ines Schwerdtner sucht im Jahr 2026 nach Brüchen und findet Gewöhnung. Zum Schluss liest sie einen Text vor, der Bilanzen zum Jahreswechsel hasst: Antonio Gramsci über Neujahr.
-
-> **28.12.** — [[Zeitgeist/Jens-Christian Wagner — Buchenwald und deutsche Erinnerung|Jens-Christian Wagner — Buchenwald und deutsche Erinnerung]]
->
-> Der Buchenwald-Direktor über Verbrechen vor der eigenen Haustür, die Mythen der Entlastung — und warum Geschichtsrevisionismus ein Angriff auf die Demokratie selbst ist.
-
-> **28.12.** — [[Zeitgeist/Anat Saragusti — Zensur und Pressefreiheit in Israel|Anat Saragusti — Zensur und Pressefreiheit in Israel]]
->
-> Israels große Sender zeigten das Leid in Gaza kaum, auch ohne Verbot. Die Journalistin Anat Saragusti nennt es Selbstzensur und erzählt, wovor die Redaktionen sich schützen.
-
-> **28.12.** — [[Zeitgeist/Zhao Tingyang, Forst und Williams — Tianxia und die Bedeutungen der Demokratie|Zhao Tingyang, Forst und Williams — Tianxia und die Bedeutungen der Demokratie]]
->
-> Zhao Tingyang will die Politik bei der Welt beginnen lassen statt beim Einzelnen. Rainer Forst fragt, wer dann entscheidet und wem diese Welt Rechenschaft schuldet.
-
-> **27.12.** — [[Zeitgeist/Tariq Ali — Churchill und das Empire|Tariq Ali — Churchill und das Empire]]
->
-> Ein Mann, der 1940 nicht verhandelte, und ein Empire, das Bengalen hungern ließ. Tariq Ali will das Heiligenbild abhängen. Wir haben nachgesehen, was darunter hält.
-
-> → *85 weitere in* [[Zeitgeist]]
 
 ### GoodNews
 
