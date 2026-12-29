@@ -6,6 +6,19 @@ tags:
   - links
 ---
 
+## John Maynard Keynes — Das Alte loswerden
+
+| | |
+|---|---|
+| **Doku** | [John Maynard Keynes: die Wirtschaft neu denken](https://www.youtube.com/watch?v=8GVT6WZSfA4) (ARTE, Regie Adrian Munsey, 60 Min.) · [Mediathek](https://www.arte.tv/de/videos/133830-000-A/john-maynard-keynes-die-wirtschaft-neu-denken/) |
+| **Keynes im Original** | [*Economic Consequences of the Peace*](https://www.gutenberg.org/ebooks/15776) · [*Tract on Monetary Reform*](https://www.gutenberg.org/ebooks/65278) · [*General Theory*](https://www.marxists.org/reference/subject/economics/keynes/general-theory/index.htm) · [*Economic Possibilities*](https://www.marxists.org/reference/subject/economics/keynes/1930/our-grandchildren.htm) · [Clearing Union](http://imsreform.org/reserve/pdf/keynesplan.pdf) |
+| **Biografie** | [Harrod 1951](https://archive.org/details/dli.ernet.5553) |
+| **Gegenstimmen** | [Hayek 1945](https://www.econlib.org/library/Essays/hykKnw.html) · [Friedman 1968](http://www.aeaweb.org/aer/top20/58.1.1-17.pdf) |
+| **Wirkt es?** | [Gechert 2015](https://doi.org/10.1093/oep/gpv027) · [Ramey 2019](https://doi.org/10.1257/jep.33.2.89) · [Bernanke & Blanchard 2025](https://doi.org/10.1257/mac.20230195) |
+| **Notiz** | [[Denker/John Maynard Keynes — Das Alte loswerden]] |
+| **Vita** | [[DenkerVita/John Maynard Keynes]] |
+| **Transkript** | `Gedankenwelten/Transkripte/ARTE_Keynes_Transkript.txt`, Sprecher in `ARTE_Keynes_Sprecher.txt` |
+
 ## ARTE — Wer hat den Markt gemacht?
 
 | | |

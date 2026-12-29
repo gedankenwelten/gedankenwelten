@@ -440,6 +440,10 @@ Ronald Ofteringer, früher beim Roten Kreuz, will auch mit dschihadistischen Gru
 
 Leonhard fragt, wie Kriege enden, Marwan Muasher, was danach kommen muss. Nach dem Golfkrieg 1991 saßen Israelis, Palästinenser und arabische Nachbarn in Madrid an einem Tisch. Heute vermisst er jeden politischen Horizont.
 
+### → [[Denker/John Maynard Keynes — Das Alte loswerden#Die Rechnung von Versailles|John Maynard Keynes — Das Alte loswerden]]
+
+Einer, der 1919 dabei war und aus Protest ging. Keynes sah die Gefahr vor allem in der Summe, Leonhard sieht sie in der Demütigung und in den Erwartungen. Heute meinen viele Historiker, Deutschland hätte mehr zahlen können, als Keynes glaubte.
+
 ---
 
 ## Weiterdenken

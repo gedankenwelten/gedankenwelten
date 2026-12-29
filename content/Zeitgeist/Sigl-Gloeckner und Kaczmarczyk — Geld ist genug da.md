@@ -399,6 +399,10 @@ Sigl-Glöckner stört, dass Generationengerechtigkeit immer mit Sparen gleichges
 
 Ein früherer Bankchef vergleicht das Geld mit einem Gesetz, das Menschen beschließen. Die Grenze von sechzig Prozent, deren Herkunft Sigl-Glöckner nachgegangen ist, will er ändern.
 
+### → [[Denker/John Maynard Keynes — Das Alte loswerden#Sklaven eines toten Ökonomen|John Maynard Keynes — Das Alte loswerden]]
+
+Ideen oder Interessen, fragt Göpel mit Keynes und Marx. Hier steht der Absatz, aus dem die Frage stammt, und die Geschichte von Bretton Woods, wo sich das Land mit dem Geld durchsetzte.
+
 ---
 
 ## Weiterdenken

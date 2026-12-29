@@ -143,7 +143,7 @@ Die „andere Richtung" war ein Ausbruch aus dem Kapitalismus. Norman, sagt Matt
 
 **2. Industrielle Austerität** — Privatisierungen, Streikverbote, Lohnkürzungen per Dekret (Mussolini), Deregulierung von Arbeit, Non-Compete-Klauseln (USA heute). Alles, was Arbeiter schwächt und Kapital stärkt.
 
-**3. Monetäre Austerität** — Zinserhöhungen erzeugen in der Regel Arbeitslosigkeit, und die bricht Streikbewegungen. Die Bank of England erhöhte im April 1920 den Leitzins auf 7 % *(bei Jung & Naiv sagt Mattei „April 1921, um sieben oder acht Prozent“, in Tulsa selbst „1920, auf 7 %“ → [[#Faktencheck|Faktencheck]])*. Selbst Keynes riet dem Schatzkanzler Anfang 1920 zu einem Zins von „vielleicht 10 %“, für drei Jahre. Das werde in der Keynes-Rezeption gerne vergessen, sagt Mattei.
+**3. Monetäre Austerität** — Zinserhöhungen erzeugen in der Regel Arbeitslosigkeit, und die bricht Streikbewegungen. Die Bank of England erhöhte im April 1920 den Leitzins auf 7 % *(bei Jung & Naiv sagt Mattei „April 1921, um sieben oder acht Prozent“, in Tulsa selbst „1920, auf 7 %“ → [[#Faktencheck|Faktencheck]])*. Selbst [[DenkerVita/John Maynard Keynes|Keynes]] riet dem Schatzkanzler Anfang 1920 zu einem Zins von „vielleicht 10 %“, für drei Jahre. Das werde in der Keynes-Rezeption gerne vergessen, sagt Mattei.
 
 In Tulsa zeigt sie dazu eine Kurve aus Großbritannien [▶ 39:56](https://www.youtube.com/watch?v=4C6qXS7ptdk&t=2396): Wenige Monate nach der Zinserhöhung steigt die Arbeitslosigkeit steil, die Streiks der roten Jahre brechen ein, es bleibt nur noch der Generalstreik von 1926, der letzte große Ausschlag *(die Zahl der Streiks fiel ab 1921, die verlorenen Streiktage erst ab 1922; 1921 trieb eine Aussperrung im Bergbau sie noch einmal hoch → [[#Faktencheck|Faktencheck]])*. Höhere Zinsen verteuern Kredite, Unternehmen investieren weniger, es entstehen weniger Stellen; die Arbeitenden verlieren weniger als Verbraucher denn als Produzenten, weil sie ihre Arbeit verlieren.
 
@@ -496,6 +496,10 @@ Shaikh holte Mattei an die New School. Auch er führt Deutschland unter Hitler a
 ### → [[Geistesblitz/ARTE — Wer hat den Markt gemacht#Zwei, die ohne einander nicht können|ARTE — Wer hat den Markt gemacht?]]
 
 Der Philosoph Frédéric Lordon nennt Markt und Staat gleich weit ausgedehnt und kommt Mattei damit sehr nahe. Der Ökonom Dirk Ehnts zieht aus derselben Beobachtung einen freundlicheren Schluss: Ohne den Rahmen des Staates wären wir lange nicht so reich.
+
+### → [[Denker/John Maynard Keynes — Das Alte loswerden#Warum niemand zurückkam|John Maynard Keynes — Das Alte loswerden]]
+
+Der Mann, von dem Mattei sagt, er habe den Kapitalismus retten wollen. Dort steht, wie er sich die Heilung dachte, und auch der Einwand, dass sie voraussetzt, dass die Richtigen regieren.
 
 ---
 

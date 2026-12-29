@@ -293,6 +293,10 @@ Steckt im Tausch ein Streit? Die schottische Ökonomin Sheila Dow liest Adam Smi
 
 Auch das Gemeinsame muss man machen. Der Ökonom Johannes Euler versteht darunter Menschen, die sich freiwillig und auf Augenhöhe selbst versorgen. Der Heilige Wald in Nubukpos Dorf fügt sich da schlecht ein. Dort haben Priester das Sagen, und verkauft wird er trotzdem nicht. Muss Schutz gerecht zustande kommen, damit er hält? Die Frage stellen wir, keiner von beiden.
 
+### → [[Denker/John Maynard Keynes — Das Alte loswerden#Wem gehört Keynes?|John Maynard Keynes — Das Alte loswerden]]
+
+Hayeks Satz vom verstreuten Wissen trifft dort seinen berühmtesten Gegenspieler. Für Zinn und Fisch genügt der Preis oft. Bei Millionen ohne Arbeit traute Keynes ihm das nicht mehr zu.
+
 ---
 
 ## Weiterdenken

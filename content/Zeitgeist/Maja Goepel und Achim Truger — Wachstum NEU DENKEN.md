@@ -140,7 +140,7 @@ Was das Bruttoinlandsprodukt nicht zeigt, zählt er in einem Zug auf. [▶ 12:30
 
 [▶ 36:53](https://www.youtube.com/watch?v=v62JYY4GKEo&t=2213) Daraus folgt für ihn etwas, das in keiner Krisenerzählung vorkommt: Wenn sich alle einigermaßen einig sind, und in Großkrisen ist das der Fall, ist diese Gesellschaft zu unglaublichen Steuerungsleistungen fähig.
 
-[▶ 37:15](https://www.youtube.com/watch?v=v62JYY4GKEo&t=2235) Dazu passt Keynes, den er im Radio verortet — eine Einlassung über die öffentlichen Finanzen aus dem Jahr 1942: Alles, was wir tatsächlich tun und herstellen können, können wir uns auch leisten; es ist dann da, und wegnehmen kann es uns niemand mehr. [▶ 38:05](https://www.youtube.com/watch?v=v62JYY4GKEo&t=2285) Truger hält den Zeitpunkt dagegen. Vieles war zerstört, der Krieg nicht vorüber, die Opfer waren ungeheuer, und dieser Mann stellte sich hin und sprach von Naherholungsgebieten und neuen Stadtzentren. Es hat funktioniert.
+[▶ 37:15](https://www.youtube.com/watch?v=v62JYY4GKEo&t=2235) Dazu passt [[DenkerVita/John Maynard Keynes|Keynes]], den er im Radio verortet — eine Einlassung über die öffentlichen Finanzen aus dem Jahr 1942: Alles, was wir tatsächlich tun und herstellen können, können wir uns auch leisten; es ist dann da, und wegnehmen kann es uns niemand mehr. [▶ 38:05](https://www.youtube.com/watch?v=v62JYY4GKEo&t=2285) Truger hält den Zeitpunkt dagegen. Vieles war zerstört, der Krieg nicht vorüber, die Opfer waren ungeheuer, und dieser Mann stellte sich hin und sprach von Naherholungsgebieten und neuen Stadtzentren. Es hat funktioniert.
 
 [▶ 39:14](https://www.youtube.com/watch?v=v62JYY4GKEo&t=2354) Gemessen daran sei die Gegenwartsaufgabe bescheiden: *„Das sind echt keine Rocket Science, über viele Jahre schrittweise den Häuserbestand zu sanieren und die Heizungssysteme vernünftig zu machen."*
 
@@ -432,6 +432,10 @@ Acht Monate später im selben Podcast. Wo Truger planvoll und schrittweise umbau
 ### → [[Zeitgeist/Ulrike Herrmann und Lars Feld — Das Ende des Kapitalismus#Ein Segen, der wachsen muss|Ulrike Herrmann und Lars Feld — Das Ende des Kapitalismus?]]
 
 Hier stehen sich die beiden Lager gegenüber, zwischen denen Truger nicht wählen will: Ulrike Herrmann hält Schrumpfen für unvermeidlich, Lars Feld hält es für eine Folge falscher Annahmen.
+
+### → [[Denker/John Maynard Keynes — Das Alte loswerden#Wenn alle Arbeit haben|John Maynard Keynes — Das Alte loswerden]]
+
+Zwei Jahre vor der Radiorede, auf die sich Truger beruft, wollte Keynes den Leuten Geld wegnehmen, weil es im Krieg nichts zu kaufen gab. Beides zusammen ergibt erst seine Regel, so lesen wir es: Es kommt darauf an, was ein Land gerade leisten kann.
 
 ---
 

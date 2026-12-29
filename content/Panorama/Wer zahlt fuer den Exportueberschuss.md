@@ -2,7 +2,7 @@
 title: "Wer zahlt für den Exportüberschuss?"
 date: 2026-10-31
 erstellt: 2026-10-31
-aktualisiert: 2026-12-27
+aktualisiert: 2026-12-29
 description: "Der Überschuss des einen ist das Defizit des anderen, das bestreitet niemand. Wer die Rechnung trägt, ist offen: die Nachbarn, die eigenen Beschäftigten oder die Sparer, deren Geld im Ausland schlecht angelegt wurde?"
 raetsel: "Wir bauten die Autos. Das Geld, sie zu kaufen, liehen wir ihnen."
 panorama-art: wachsend
@@ -114,6 +114,8 @@ Ob Sparen in der Krise hilft, hat die Eurokrise selbst getestet. Der IWF fand, d
 
 Was für feste Regeln spricht, ist ein Misstrauen gegen jede Regierung: In guten Jahren zurückzahlen will keine. Ein Überblick vom ifo Institut findet, dass Schuldenregeln Defizite und Zinskosten senken und das Wachstum eher heben ([Potrafke 2025](https://doi.org/10.1016/j.jimonfin.2025.103286), Literaturüberblick). Eine Auswertung von 30 Studien ist vorsichtiger. Nach Abzug von Publikations- und Auswahleffekten ist die Wirkung nicht mehr statistisch gesichert ([Heinemann u. a. 2018](https://doi.org/10.1016/j.ejpoleco.2017.03.008), Meta-Analyse). Und eine einheitliche Schwelle, ab der Schulden das Wachstum bremsen, fand eine dritte nicht ([Heimberger 2022](https://doi.org/10.1111/joes.12536), Meta-Analyse über 47 Studien).
 
+Älter als alle diese Regeln ist die Idee, den Gläubiger mithaften zu lassen. Keynes schlug 1943 eine Verrechnungsbank der Staaten vor, bei der auch dauerhafte Überschüsse etwas kosten sollten, ein bis zwei Prozent im Jahr ([Clearing Union](http://imsreform.org/reserve/pdf/keynesplan.pdf)). Die USA, damals der größte Gläubiger, lehnten ab. 2009 griffen der chinesische Notenbankchef Zhou Xiaochuan und eine Kommission der Vereinten Nationen unter Joseph Stiglitz den Gedanken wieder auf ([Zhou](https://www.bis.org/speeches/20090402-reform-international-monetary-system.pdf) · [UN-Kommission](https://www.un.org/en/ga/econcrisissummit/docs/FinalReport_CoE.pdf)), umgesetzt ist er nicht.
+
 Was das politisch kostet, verhandelt ein anderes Panorama: Regionale Kürzungen hoben in Europa den Anteil extremer Parteien (→ [[Warum waehlen Menschen Autoritaere#Materieller Kern oder Einstellung?|Materieller Kern oder Einstellung?]]).
 
 **Die Stimmen**
@@ -121,6 +123,7 @@ Was das politisch kostet, verhandelt ein anderes Panorama: Regionale Kürzungen 
 - **[[Heiner Flassbeck — Krise und Rechtsruck#4. Was den anderen bleibt: der Staat|Heiner Flassbeck]]** — Wenn in Italien Haushalte und Firmen sparen und der Platz des Gläubigers schon besetzt ist, *„gibt es nur noch einen einzigen, der Schulden machen kann“*, den Staat, und genau das verbieten die Regeln.
 - **[[Heiner Flassbeck — Krise und Rechtsruck#4. Was den anderen bleibt: der Staat|Maurice Höfgen]]** — Das Sparparadoxon ist die Achillesferse der Marktwirtschaft: Wollen alle zugleich sparen, brechen die Einkommen weg.
 - **[[Heiner Flassbeck — Nachfragekrise und Schuldenlogik#Gemeinschaftsdiagnose und Finanzierungssalden|Heiner Flassbeck]]** (zur Prognose) — Wenn der Exportüberschuss schrumpft, muss der Staat die Schulden übernehmen, die das Ausland nicht mehr macht; die Institute rechnen das selbst vor, ohne es auszusprechen.
+- **[[Denker/John Maynard Keynes — Das Alte loswerden#Der Gläubiger soll nicht stillsitzen|John Maynard Keynes]]** — In seinem Entwurf von 1943 zahlen Schuldner und Gläubiger dieselbe Abgabe auf große Salden, denn *„der Gläubiger soll nicht völlig untätig bleiben dürfen“*; sonst liege die Last allein auf dem Schwächeren.
 - **[[Veronika Grimm — Der Preis als Signal (Jung & Naiv 612)#Publikumsfragen|Veronika Grimm]]** — Sie bleibt Verfechterin von Fiskalregeln, misstraut einer gelockerten Schuldenbremse, weil das Geld zuerst zu den älteren Wählern fließe, und sorgt sich mehr um Italien und Frankreich als um Deutschland.
 - **[[Clara Mattei — Geschichte der Austeritaetspolitik#Die Trinität der Austerität|Clara Mattei]]** — Fiskalregeln, Lohndruck und hohe Zinsen gehören zusammen; Austerität ist für sie ein Paket, das die Arbeit schwächt und das Kapital stärkt.
 - **[[Varoufakis — 2008 Crash, Populismus und Europa#EU-Strukturfehler: Eine Währungsunion ohne Fiskalunion|Yanis Varoufakis]]** — Europa hat eine Zentralbank ohne Schatzamt und zwanzig Schatzämter ohne Zentralbank: *„You do this if you want to destroy a continent.“*
@@ -145,6 +148,7 @@ Was das politisch kostet, verhandelt ein anderes Panorama: Regionale Kürzungen 
 
 | Datum | Note | vertieft |
 |---|---|---|
+| 29.12.2026 | [[Denker/John Maynard Keynes — Das Alte loswerden#Müsste auch der Gläubiger zahlen?\|John Maynard Keynes — Das Alte loswerden]] | Keynes' Clearing Union von 1943, die ungleichen Schwellen der EU, Zhou und die Stiglitz-Kommission 2009; dazu, was Konjunkturprogramme bewirken (Gechert 2015, Gechert & Rannenberg 2018, Ramey 2019, House u. a. 2020, Pandemie) |
 | 27.12.2026 | [[Zeitgeist/Guenter Grzega — Ein Bankvorstand ueber Geld und Schulden#Was spricht für eine Schuldenregel?\|Günter Grzega — Ein Bankvorstand über Geld und Schulden]] | Was für Schuldenregeln spricht: Potrafke 2025 gegen Heinemann u. a. 2018, keine Schwelle nach Heimberger 2022, Feld und Truger |
 | 23.12.2026 | [[Heiner Flassbeck — Deutschlands groesstes Tabu#Wer macht die Schulden, wenn alle sparen?\|Heiner Flassbeck — Deutschlands größtes Tabu]] | Wer 2025 in Deutschland zurücklegte und wer Schulden machte (Eurostat, Gemeinschaftsdiagnose Herbst 2026, mit Grafik); woher die Grenzen von Maastricht kommen (Priewe 2020, Abeille) |
 | 15.12.2026 | [[Zeitgeist/ARTE Mit offenen Karten — Trumps Wirtschaftspolitik#Wer zahlt die Zölle?\|ARTE Mit offenen Karten — Trumps Wirtschaftspolitik]] | Der Blick vom Defizitland aus: Wer Trumps Zölle zahlt (Gopinath & Neiman 2026, Cavallo u. a.), ob sie ein Defizit senken (Furceri u. a. 2018), die Gegenposition von Pettis |

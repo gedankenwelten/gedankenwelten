@@ -710,6 +710,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## K
 
+**[[DenkerVita/John Maynard Keynes|John Maynard Keynes]]** — Ökonom (1883–1946, King's College, Cambridge); erklärte, warum eine Wirtschaft in Arbeitslosigkeit stecken bleibt, und wollte den Kapitalismus durch Steuerung retten; Liberaler, Versailles-Kritiker, Unterhändler in Bretton Woods; mit den Schatten Eugenik und antisemitische Sätze
+
 **[[DenkerVita/Lena Kotre|Lena Kotré]]** — innen- und „remigrationspolitische“ Sprecherin der AfD in Brandenburg; ein Profil aus ihren eigenen, datierten Sätzen
 
 **[[DenkerVita/Michael Kirby|Michael Kirby]]** — Jurist, bis 2009 Richter am High Court of Australia, leitete 2013/14 die UN-Untersuchungskommission zu Nordkorea und ließ die Zeugen öffentlich aussagen

@@ -2576,3 +2576,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## José Rizal
 **Status:** ✓ Vollanalyse → [[DenkerVita/Jose Rizal]]
+
+## John Maynard Keynes
+**Status:** ✓ Vollanalyse → [[DenkerVita/John Maynard Keynes]]

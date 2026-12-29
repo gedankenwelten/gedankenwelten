@@ -282,6 +282,10 @@ Für Grzega investieren Firmen, wenn die Kunden Geld haben, für Shaikh, wenn de
 
 „Handel ist Krieg“, sagt dort der Wirtschaftshistoriker Arnaud Orain und meint Staaten mit Flotten. Bei Shaikh führen ihn die Firmen, und zwar von Anfang an.
 
+### → [[Denker/John Maynard Keynes — Das Alte loswerden#Wirkt es denn?|John Maynard Keynes — Das Alte loswerden]]
+
+Einer von Shaikhs vier Großen. Die Nachbesprechung dort fragt die Forschung, was staatliches Geld in der Krise bewirkt. Shaikhs Einwand mit den fallenden Gewinnen kommt darin nicht vor und gehört daneben.
+
 ---
 
 ## Weiterdenken

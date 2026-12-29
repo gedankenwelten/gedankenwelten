@@ -60,15 +60,15 @@ Die Gedankenwelten (luc)
 >
 > Zehn Sekunden hielt er es beim eigenen Atem aus. 26 Jahre später fragt Yuval Noah Harari, ob uns das Meditieren eine Maschine lehren kann, die nicht weiß, was Leiden ist.
 
+> **29.12.** — [[Denker/John Maynard Keynes — Das Alte loswerden|John Maynard Keynes — Das Alte loswerden]]
+>
+> Das Neue sei leicht, schrieb John Maynard Keynes, schwer sei es, das Alte loszuwerden. Über einen Ökonomen, der die Arbeitslosigkeit erklärte und selbst zu einer alten Idee wurde.
+
 > **28.12.** — [[Denker/Erich Fromm — Im Namen des Lebens|Erich Fromm — Im Namen des Lebens]]
 >
 > Ein gescheiter Mensch kann tot sein und ein einfacher lebendig. Erich Fromm 1973 über fünf Quellen, die für ihn eine sind, und über die Rache für ein ungelebtes Leben.
 
-> **28.12.** — [[Denker/Thich Nhat Hanh — Die Vier Edlen Wahrheiten|Thich Nhat Hanh — Die Vier Edlen Wahrheiten]]
->
-> Was soll am Leiden edel sein? Thich Nhat Hanh stellt die Frage selbst, und der Saal lacht. Dann zeigt er, dass in der ersten Wahrheit des Buddha die drei anderen schon stehen.
-
-> → *46 weitere in* [[Denker]]
+> → *47 weitere in* [[Denker]]
 
 ### Geistesblitz
 

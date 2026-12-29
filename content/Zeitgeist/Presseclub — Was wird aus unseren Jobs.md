@@ -107,7 +107,7 @@ Bernaus eigentlicher Punkt bleibt trotzdem stehen. Ein Eintrag im Lehrplan nütz
 
 ### Der Hebel
 
-[▶ 26:57](https://www.youtube.com/watch?v=ewnJH16bExc&t=1617) — Über Gewerkschaften kommt die Runde auf den Sinn der Arbeit. Der Ökonom John Maynard Keynes hatte 1930 für seine Enkel eine Woche von fünfzehn Stunden vorausgesagt. *„Ich weiß nicht, wer hier 15 Stunden arbeitet, ich nicht“*, sagt Meckel, denn Arbeit sei eben auch Identität und Dazugehören [▶ 27:23](https://www.youtube.com/watch?v=ewnJH16bExc&t=1643). Ehni wendet ein, dass hier Leute reden, denen ihre Arbeit Spaß macht. Andere könnten *„auf der Strecke bleiben“*. Sie fragt nach der *permanent underclass*, der Unterschicht, die dauerhaft zurückbleibt.
+[▶ 26:57](https://www.youtube.com/watch?v=ewnJH16bExc&t=1617) — Über Gewerkschaften kommt die Runde auf den Sinn der Arbeit. Der Ökonom [[DenkerVita/John Maynard Keynes|John Maynard Keynes]] hatte 1930 für seine Enkel eine Woche von fünfzehn Stunden vorausgesagt. *„Ich weiß nicht, wer hier 15 Stunden arbeitet, ich nicht“*, sagt Meckel, denn Arbeit sei eben auch Identität und Dazugehören [▶ 27:23](https://www.youtube.com/watch?v=ewnJH16bExc&t=1643). Ehni wendet ein, dass hier Leute reden, denen ihre Arbeit Spaß macht. Andere könnten *„auf der Strecke bleiben“*. Sie fragt nach der *permanent underclass*, der Unterschicht, die dauerhaft zurückbleibt.
 
 Bennholds Antwort ist die stärkste Stelle der Sendung. Die Frage nach dem Sinn hält sie für lösbar. Wir hingen an der Arbeit, weil wir es so gewohnt seien, man könne sich anders beschäftigen. Das größere Problem liege woanders. Selbst wenn es ein Grundeinkommen gebe, und sie sei nicht sicher, dass es käme:
 

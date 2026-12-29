@@ -157,7 +157,7 @@ Daraus folgt der allgemeine Satz [▶ 61:44](https://www.youtube.com/watch?v=IAI
 
 > *„Marx und die Neoliberalen machen genau den gleichen Fehler. Beide Schulen denken, dass die Wirtschaft am besten läuft, wenn es Ausbeutung gibt. Der Unterschied ist nur, die Neoliberalen finden Ausbeutung gut, Marx findet sie schlecht."*
 
-Recht gehabt habe Keynes: Löhne müssen steigen, damit es Nachfrage gibt. Dass Unternehmer wie Peter Thiel das nicht begreifen, sei tragisch — *„es ist wirklich erstaunlich, dass Kapitalisten den Kapitalismus nicht verstehen."*
+Recht gehabt habe [[DenkerVita/John Maynard Keynes|Keynes]]: Löhne müssen steigen, damit es Nachfrage gibt. Dass Unternehmer wie Peter Thiel das nicht begreifen, sei tragisch — *„es ist wirklich erstaunlich, dass Kapitalisten den Kapitalismus nicht verstehen."*
 
 Für die Gedankenwelten ist das eine echte Kollision. [[Yanis Varoufakis — Technofeudalism]] beschreibt eine Ordnung, in der Renten aus Plattformbesitz den Profit aus Produktion ablösen. Herrmann bestreitet nicht die Machtkonzentration — die nennt sie ausdrücklich eine extreme Gefahr, gerade weil man in den USA über Wahlkampfspenden Macht kaufen kann [▶ 47:14](https://www.youtube.com/watch?v=IAIRwBmvJ_0&t=2834). Sie bestreitet, dass sie sich stabilisieren kann. Ein System, das seine eigene Nachfrage auffrisst, ist in ihrer Lesart kein neuer Feudalismus, sondern ein Kapitalismus, der sich selbst falsch versteht.
 

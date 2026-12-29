@@ -480,6 +480,10 @@ Die Lücke gibt es auch bei Menschen, die gern gezählt würden, so unsere Zuspi
 
 Die Fortsetzung zur Verhandlung: was die Verschonungsbedarfsprüfung prüft, was sie nicht fragt und was das DIW dem Gericht dazu schrieb.
 
+### → [[Denker/John Maynard Keynes — Das Alte loswerden#Wem gehört Keynes?|John Maynard Keynes — Das Alte loswerden]]
+
+Woher der Postkeynesianismus kommt, in dem Rehm sich verortet. Auch dort streiten die Erben, was er gemeint hat, und es kommen die Einwände von Hayek und Friedman dazu.
+
 ---
 
 ## Weiterdenken

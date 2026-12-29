@@ -326,6 +326,10 @@ Flassbeck führt den Rechtsruck auf Löhne und Sparauflagen zurück, Weber auf d
 
 Ein früherer Bankchef übernimmt Flassbecks Lohnregel und will mit ihr die Ölkrise erklären. Nachgerechnet lagen die Löhne damals über der Linie. Die Regel misst eben auch in die andere Richtung, wie Flassbeck es hier verlangt.
 
+### → [[Denker/John Maynard Keynes — Das Alte loswerden#Der Gläubiger soll nicht stillsitzen|John Maynard Keynes — Das Alte loswerden]]
+
+Achtzig Jahre vor diesem Vortrag wollte Keynes auch die Gläubigerländer in die Pflicht nehmen, mit einer Abgabe auf Guthaben. Die Vereinigten Staaten, damals selbst der größte Gläubiger, lehnten ab.
+
 ---
 
 ## Weiterführend

@@ -122,7 +122,7 @@ Dafür müsse man die amerikanische Geschichte kennen. Sie nennt den 11. Septemb
 
 Der erste Halbsatz ihrer These ist inzwischen gut erforscht: Sparpolitik stärkt die Ränder. Der zweite ist es kaum, und ihre beiden Beispiele tragen ihn schlecht (→ [[#Faktencheck|Faktencheck]]). Aus dem einen folgt das andere nicht von selbst. Dass Hunger krank macht, heißt noch nicht, dass jede Mahlzeit heilt.
 
-Einen Skandal nennt sie den Internationalen Währungsfonds: gegründet auch, damit sich Weimarer Zustände nicht wiederholen, und nun damit beschäftigt, sie überall herzustellen. Johnson ergänzt, eine Ökonomie, die sich für reine Fachsache halte, mache Grausamkeit möglich ([▶ 3:24](https://www.youtube.com/watch?v=yg7kgSwHd-0&t=204)). Klein nimmt den Faden auf. Die Ökonomie gehöre in die Politikwissenschaft, und John Maynard Keynes habe nach Versailles gewusst, was wirtschaftliche Strafen anrichten: Die Rache werde nicht hinken ([▶ 3:55](https://www.youtube.com/watch?v=yg7kgSwHd-0&t=235)).
+Einen Skandal nennt sie den Internationalen Währungsfonds: gegründet auch, damit sich Weimarer Zustände nicht wiederholen, und nun damit beschäftigt, sie überall herzustellen. Johnson ergänzt, eine Ökonomie, die sich für reine Fachsache halte, mache Grausamkeit möglich ([▶ 3:24](https://www.youtube.com/watch?v=yg7kgSwHd-0&t=204)). Klein nimmt den Faden auf. Die Ökonomie gehöre in die Politikwissenschaft, und [[DenkerVita/John Maynard Keynes|John Maynard Keynes]] habe nach Versailles gewusst, was wirtschaftliche Strafen anrichten: Die Rache werde nicht hinken ([▶ 3:55](https://www.youtube.com/watch?v=yg7kgSwHd-0&t=235)).
 
 ### Eine Geschichte, keine Liste
 
