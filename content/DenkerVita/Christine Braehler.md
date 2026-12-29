@@ -106,6 +106,7 @@ Sie beschreibt einen „inneren Kümmerer, der sich fast schon so aufopfert für
 - [[DenkerVita/Gert Scobel|Gert Scobel]] — warnt vor den Nebenwirkungen der Meditation. Brähler teilt die Vorsicht: tiefe Übung bei Bindungsverletzungen nur in Begleitung.
 - [[DenkerVita/Matthieu Ricard|Matthieu Ricard]] — Mitgefühl als trainierbare Fähigkeit, aus dem tibetischen Buddhismus statt aus der Psychotherapie.
 - [[DenkerVita/Adriaan van Wagensveld|Adriaan van Wagensveld]] — beschreibt aus der Meditationspraxis das Geben aus Erschöpfung, sie aus der Therapie das Geben aus Angst.
+- [[DenkerVita/Simon Whitesman|Simon Whitesman]] — Psychotherapeut und Achtsamkeitslehrer in Kapstadt. Auch er rechnet beim Üben mit alten Verletzungen und beginnt mit einem haltenden Rahmen und der Beziehung (unsere Lesart).
 
 ---
 

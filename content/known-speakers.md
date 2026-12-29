@@ -2546,3 +2546,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Clare Carlisle
 **Status:** ✓ Vollanalyse → [[DenkerVita/Clare Carlisle]]
+
+## Simon Whitesman
+**Status:** ✓ Vollanalyse → [[DenkerVita/Simon Whitesman]]

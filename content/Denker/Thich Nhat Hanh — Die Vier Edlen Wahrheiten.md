@@ -168,6 +168,10 @@ Fromm zählte 1971 auf, was wir alles schlucken, auch Bücher, Zeitungen und Fer
 
 bell hooks nannte Thich Nhat Hanh einen ihrer Lehrer. Alex Demirović vermutet, ihre christliche und buddhistische Haltung lasse sie weitergehende Konsequenzen meiden. Das Leben ihres Lehrers spricht eher dagegen.
 
+### → [[Denker/Yuval Noah Harari und Simon Whitesman — Was ist wirklich#Die Antwort lautet 42|Yuval Noah Harari und Simon Whitesman — Was ist wirklich?]]
+
+Für Harari steht das Leiden mit Grund an erster Stelle, denn ohne diese Wahrheit komme man nicht zu den anderen. Thich Nhat Hanh hört in der ersten die dritte schon mit. Den Vergleich ziehen wir.
+
 ---
 
 ## Weiterdenken

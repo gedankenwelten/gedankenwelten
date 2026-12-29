@@ -411,6 +411,10 @@ Hier spricht Reichelt selbst über das bürgerliche Lager, nach dem Schmitt de W
 ### → [[Zeitgeist/Musa Deli — Kinder die fuer ihre Eltern entscheiden#Wer das Problem braucht|Musa Deli — Kinder, die für ihre Eltern entscheiden]]
 Für Musa Deli ist das Migrationsproblem eine „Riesenressource“, weil Probleme mehr Zustimmung bringen als Lösungen. De Wecks verlierende Konservative sind ein Einwand dagegen, den wir hier danebenstellen; die beiden sprechen nicht miteinander.
 
+### → [[Denker/Yuval Noah Harari und Simon Whitesman — Was ist wirklich#Am Schmerz scheitert keiner|Yuval Noah Harari und Simon Whitesman — Was ist wirklich?]]
+
+De Weck trennt die Aufregung von der Aufmerksamkeit, der Historiker Yuval Noah Harari trennt sie vom Glück. In Meditationskursen sieht er die Leute an der Langeweile scheitern, die de Weck liebt. Zusammengestellt haben wir die beiden.
+
 ---
 
 ## Weiterdenken

@@ -60,6 +60,13 @@ Jahren Vipassana-Praxis gewonnen habe." Meditation ist für ihn nicht nur Lebens
 Erkenntnismethode — eine Art zu forschen: der geschulte Blick auf das, *was ist*, bevor der Verstand es
 in Geschichten übersetzt.
 
+Wie es dazu kam, erzählt er im Herbst 2026 dem Arzt und Achtsamkeitslehrer Simon Whitesman. „Verzweifelt“ sei er
+in Oxford gewesen, weil weder Bücher noch philosophische Vorlesungen ihm sagten, woher das Leiden kommt
+([▶ 31:36](https://www.youtube.com/watch?v=5snuZNHUkDw&t=1896)). Der Freund musste ihm ein Jahr zureden; angezogen habe ihn am Ende die Regel, zehn Tage zu
+schweigen ([▶ 32:05](https://www.youtube.com/watch?v=5snuZNHUkDw&t=1925)). Beim eigenen Atem hielt er es zuerst keine zehn Sekunden aus
+([▶ 32:51](https://www.youtube.com/watch?v=5snuZNHUkDw&t=1971)). Heute nennt er ein bis zwei Monate Retreat im Jahr und meist wenigstens zwei Stunden am Tag
+([▶ 33:38](https://www.youtube.com/watch?v=5snuZNHUkDw&t=2018)).
+
 Der Durchbruch kam 2011 mit **Sapiens**, hervorgegangen aus seiner Einführungsvorlesung zur
 Weltgeschichte. Was als Lehrbuch begann, wurde nach der englischen Ausgabe 2014 zum globalen Phänomen —
 empfohlen von Obama, Bill Gates und Mark Zuckerberg, ein Fixstern des Silicon Valley. Es folgten *Homo
@@ -87,6 +94,7 @@ Israels sieht.
 
 ## Empfehlenswerte Videos & Vorträge
 
+- [Meditation, reality & AI (23.12.2026)](https://www.youtube.com/watch?v=5snuZNHUkDw) — mit Simon Whitesman, 68 Minuten, Englisch. Ab [▶ 31:19](https://www.youtube.com/watch?v=5snuZNHUkDw&t=1879) erzählt er ausführlich von seiner Meditation.
 - [Das Buch meines Lebens: Yuval Noah Harari über das biologische Drama unserer Spezies](https://www.youtube.com/watch?v=3DL3gmapVDY) — ARTE-Porträt: Harari erzählt vom evolutionären Drama des Menschen und den Fiktionen, die ihn zur beherrschenden Spezies machten.
 - [An Honest Conversation on AI and Humanity (World Economic Forum)](https://www.youtube.com/watch?v=QiT2yK-5-yg) — WEF-Gespräch über KI als erste Technologie, die selbst Entscheidungen trifft und Geschichten erzählt — und was das für Vertrauen, Macht und Demokratie bedeutet.
 - [Yuval Noah Harari: Why the World Won't End (Lex Fridman Podcast)](https://www.youtube.com/results?search_query=yuval+noah+harari+lex+fridman) — Langgespräch über KI, Israel, freien Willen und Meditation.
@@ -165,10 +173,12 @@ verteidigt, damit die Ideen des Buches überhaupt russische Leser erreichten.
 - [[DenkerVita/Jean-Francois Lyotard|Jean-François Lyotard]] — Lyotard diagnostizierte das Ende der großen legitimierenden Erzählungen; Harari erklärt, warum die Lücke nicht leer bleibt. Weil nur eine Geschichte eine Geschichte schlägt und die Bürokratie kein Drama hat, strömt irgendein Mythos zurück. Die Postmoderne hat die Metaerzählung verabschiedet, das geschichtenerzählende Tier nicht.
 - [[DenkerVita/Roberto Simanowski|Roberto Simanowski]] — Beide setzen bei der Sprache an. Harari warnt vor KIs, die wie Einwanderer ohne Visum kommen, „meist einem Konzern jenseits des Ozeans treu“; Simanowski fragt, welche Werte diese Sprachmaschinen exportieren, und zeigt, dass derselbe Export in Indien Wahrheit bringen und anderswo Vielfalt tilgen kann.
 - [[Denker/Rainer Mühlhoff — Künstliche Intelligenz und der neue Faschismus|Rainer Mühlhoff]] (Note, keine DenkerVita) — Harari fragt, ob wir der KI einmal Rechtspersönlichkeit *zusprechen*; Mühlhoff zeigt, dass sich die Macht faktisch längst an autonome Systeme und die Konzerne dahinter verschiebt. Die politökonomische Erdung für Hararis These von der KI als Agent statt Werkzeug.
+- [[DenkerVita/Simon Whitesman|Simon Whitesman]] — Arzt und Achtsamkeitslehrer in Kapstadt, sein Gesprächspartner über Meditation und KI (2026). Whitesmans Firma entwickelt einen Achtsamkeitsbegleiter mit KI; Harari fragt, was Anweisungen von einem Wesen bedeuten, das nicht leiden kann.
 
 ## Gedankenwelten-Notes
 
 - [[Yuval Noah Harari — Das biologische Drama unserer Spezies]] — Denker-Note aus dem ARTE-Gespräch „Das Buch meines Lebens" + dem WEF-Davos-Vortrag 2026 (Mensch als geschichtenerzählendes Tier, KI als Agent und neuer Meister der Worte)
 - [[Mustafa Suleyman und Yuval Noah Harari — Am Vorabend des Ueberflusses]] — Gespräch mit dem Chef von Microsoft AI (London, August 2026): Götter als Sklaven, das Paradox des Überflusses, ob Denken Fühlen braucht; ein Dollar fürs Bewusstsein auf zehn für die KI
+- [[Denker/Yuval Noah Harari und Simon Whitesman — Was ist wirklich|Yuval Noah Harari und Simon Whitesman — Was ist wirklich?]] — über seine Übung, die Langeweile, und ob eine Maschine das Meditieren lehren kann (Dezember 2026)
 - [[S.N. Goenka]] — sein Vipassana-Lehrer; Harari widmete ihm *Homo Deus*
 - [[Carel van Schaik und Kai Michel — Die drei Naturen des Menschen]] — expliziter Gegenentwurf zu Hararis „Homo Deus"-Menschenbild

@@ -1549,6 +1549,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Lawrence Wong|Lawrence Wong]]** — Singapurs Premier und Finanzminister seit 2024, Ökonom; Stimme der kleinen Staaten nach dem Ende des Freihandels
 
+**[[DenkerVita/Simon Whitesman|Simon Whitesman]]** — Arzt und Psychotherapeut in Kapstadt, Mitgründer des Institute for Mindfulness South Africa; lehrt Achtsamkeit für Orte, an denen viele ein Trauma tragen: erst der sichere Raum, dann die Übung
+
 ## X
 
 **[[DenkerVita/Xi Jinping|Xi Jinping]]** — Generalsekretär der KP Chinas seit 2012; Kaderkind, Kulturrevolution, Liangjiahe; der Partei treu, die den Vater verstieß; Machtkonzentration ohne Amtszeitgrenze

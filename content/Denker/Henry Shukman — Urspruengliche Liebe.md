@@ -278,6 +278,10 @@ Deguchi erzählt Scobel, woher die Rede vom wahren Ich in Japans Philosophie kom
 
 Auch der Meditationsforscher Ulrich Ott stellt die Entwicklung vor das Nicht-Duale, in drei Stufen statt vier Herbergen. Er warnt vor dem, was hochkommt, wenn man unvorbereitet ist, und das liest sich wie ein Kommentar zum Badezimmer in Oxford, so unsere Lesart. Psilocybin-Studien zieht er heran, um die Auflösung des Ich im Gehirn zu zeigen.
 
+### → [[Denker/Yuval Noah Harari und Simon Whitesman — Was ist wirklich#Das Band rauschte nur|Yuval Noah Harari und Simon Whitesman — Was ist wirklich?]]
+
+Shukman lässt die KI aus den Inhalten seiner App vorerst heraus, weil es etwas wert sei zu wissen, dass da ein Mensch ist. Harari fragt grundsätzlicher, was Anweisungen von einem Wesen bedeuten, das nicht leiden kann. Die Verbindung ziehen wir.
+
 ---
 
 ## Weiterdenken

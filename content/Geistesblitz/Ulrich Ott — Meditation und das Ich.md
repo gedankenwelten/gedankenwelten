@@ -293,6 +293,10 @@ Was in der Stille auftaucht, kann erlebt sein oder ein Bild. Das Gegenmittel der
 
 Der Psychoanalytiker Erich Fromm empfahl 1973, sich nach einer nicht zu langen Analyse jeden Morgen selbst zu analysieren, verbunden mit Atem- und Konzentrationsübungen. Scobels Einwand, wer allein übt, habe niemanden, der etwas bemerkt, trifft auch ihn, so unsere Lesart.
 
+### → [[Denker/Yuval Noah Harari und Simon Whitesman — Was ist wirklich#Nichts tun, mit aller Kraft|Yuval Noah Harari und Simon Whitesman — Was ist wirklich?]]
+
+Harari merkt erst nach Jahren, wie sehr er sich beim bloßen Beobachten des Atems anstrengt. Das passt zu Otts „ich muss es schaffen“-Film, so unsere Lesart. Sein erster Kurs waren zehn Tage Vipassana ohne Vorwissen, also das, wovor Ott warnt; Harari nennt es die beste Art hinzugehen.
+
 ---
 
 ## Weiterdenken

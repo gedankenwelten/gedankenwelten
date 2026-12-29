@@ -410,6 +410,10 @@ Der Loopingeffekt im Großen: Ein veröffentlichtes Modell verändert das Verhal
 
 Hampe hält das Reden vom Inneren der Maschine für unser eigenes, zurückgespieltes Vokabular. Žižek räumt ein, dass sie mit Gefühlen gut zurechtkommt, und sucht den Unterschied anderswo: Sie frage sich nicht, was der andere von ihr will.
 
+### → [[Denker/Yuval Noah Harari und Simon Whitesman — Was ist wirklich#Das nächste Wort|Yuval Noah Harari und Simon Whitesman — Was ist wirklich?]]
+
+Harari kommen seine eigenen Gedanken zunehmend vor wie ein Sprachmodell, und das schaffe Abstand zu ihnen. Mit Hampe gelesen, ist auch das eine Selbstbeschreibung, die den verändert, der sie gebraucht. Die Anwendung auf Harari ist unsere.
+
 ---
 
 ## Weiterdenken

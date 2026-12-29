@@ -2,7 +2,7 @@
 title: "Was bewirkt Meditation, und woran messen wir das?"
 date: 2026-11-03
 erstellt: 2026-11-03
-aktualisiert: 2026-12-28
+aktualisiert: 2026-12-29
 description: "Der Scanner fand weniger, als versprochen wurde, das Verhalten mehr, als man dachte, und die Nebenwirkungen kamen spät zur Sprache. Drei offene Fragen zur Meditation und zu dem, was sich an ihr messen lässt."
 raetsel: "Der Scanner fand nichts. Die Nachbarn sagen, er sei freundlicher geworden."
 panorama-art: wachsend
@@ -90,6 +90,10 @@ Am Arbeitsplatz, wo Achtsamkeit oft als Mittel gegen Erschöpfung angeboten wird
 
 Bescheidener ist die Frage, ob man es überhaupt mit sich aushält, wenn nichts zu tun ist. In elf Ländern mit 2.557 Teilnehmenden hatten die, die allein etwas tun sollten, mehr Freude als die, die sich angenehmen Gedanken überlassen sollten; wer Meditationserfahrung hatte, hatte an den Gedanken mehr Freude, wer viel am Telefon war, weniger ([Buttrick u. a. 2019](https://doi.org/10.1037/pspp0000198), Zusammenhang, keine Ursache).
 
+Auch das Üben selbst kann langweilen. In zehn Studien zu Yoga, Meditation, Schweigeretreat, Predigt und Pilgern war die Langeweile im Mittel gering, aber wer sich langweilte, war weniger motiviert zu üben. Langeweile ging mit Unterforderung einher und ebenso mit Überforderung ([Goetz u. a. 2025](https://doi.org/10.1038/s44271-025-00216-7)).
+
+Macht das Annehmen träge? Eine kurze Atemmeditation dämpfte in acht Experimenten mit über 1.400 Menschen das Schuldgefühl und mit ihm die Bereitschaft, einen Schaden wiedergutzumachen; nach einer Übung in liebender Güte war sie größer als nach der Atemübung ([Hafenbrack, LaPalme & Solal 2022](https://doi.org/10.1037/pspa0000298)). Es kommt offenbar darauf an, was man übt. Ausgeführt in der [[Denker/Yuval Noah Harari und Simon Whitesman — Was ist wirklich#Macht Annehmen träge?|Nachbesprechung zu Harari und Whitesman]].
+
 Und das Ich, das leiser werden soll? Hier widerspricht die Messung einer Erwartung. In zwei Experimenten mit Yogaübenden und Meditierenden war die Neigung, sich selbst in besonders gutem Licht zu sehen, nach der Übung höher als ohne ([Gebauer u. a. 2018](https://doi.org/10.1177/0956797618764621)), und eine präregistrierte Wiederholung in Kanada bestätigte das; die Erklärung, dass man stolz auf das wird, was man übt, zeigte sich erst in der gemeinsamen Auswertung beider Studien ([Vaughan-Johnston u. a. 2021](https://doi.org/10.1177/0956797621997366)). Über 26 Stichproben hinweg hängt Achtsamkeit dagegen schwach mit weniger Narzissmus zusammen, wobei selbst die Richtung unsicher bleibt ([Ganster u. a. 2025](https://doi.org/10.1016/j.paid.2025.113299), Meta-Analyse).
 
 Ob man sich durch Meditation besser kennenlernt, ist eine alte Hoffnung und kaum geprüft. Als möglichen Weg zur Selbsterkenntnis beschreibt sie [Carlson 2013](https://doi.org/10.1177/1745691612462584) (Theorie und Übersicht). Nach zwei Wochen Übung schätzten Teilnehmende ihr eigenes Gedächtnis treffender ein, ihre Wahrnehmung nicht ([Baird u. a. 2014](https://doi.org/10.1037/a0036882), randomisierte Studie). In einem anderen Versuch wurde das Urteil über die eigenen Urteile nach Übungen zur Körperbeobachtung sogar ungenauer ([Schmidt u. a. 2019](https://doi.org/10.1016/j.concog.2019.03.001), Trainingsstudie). Und wer seine Gefühle schlecht regulieren kann, war nach fünf Minuten Achtsamkeit eher weiter von den eigenen Vorlieben entfernt ([Thakur & Baumann 2024](https://doi.org/10.1371/journal.pone.0303505), zwei Experimente).
@@ -111,6 +115,7 @@ Hilft es schon, ein Gefühl zu erkennen? Das Benennen dämpft im Hirnscanner die
 - **[[Denker/Hartmut Rosa — Warum uns die Energie ausgeht#Was er zur Achtsamkeit sagt|Hartmut Rosa]]:** Der Mensch ist keine Batterie, die man in der Wellnessoase auflädt; wer die Woche über nur Vorgaben ausführt, dem fehle das Handeln unter Menschen. Über Meditation selbst sagt er dort nichts.
 - **[[Denker/Walther Ziegler — Spinoza in 60 Minuten#Verschwindet ein Gefühl, wenn man es versteht?|Baruch de Spinoza]]** (1677): Ein Affekt hört auf, Leidenschaft zu sein, sobald wir ihn klar verstehen. Von Meditation spricht er nicht; sein Weg führt über den Begriff, nicht über die Empfindung.
 - **[[Thich Nhat Hanh — Die Vier Edlen Wahrheiten#Wie lange braucht eine Depression, bis sie geht?|Thich Nhat Hanh]]:** Gehen und Atmen im selben Takt hätten ihn um 1958 aus einer Depression geholt, als die Ärzte nicht weiterwussten. Das ist sein eigener Bericht, und die Erholung dauerte lange.
+- **[[Denker/Yuval Noah Harari und Simon Whitesman — Was ist wirklich#Am Schmerz scheitert keiner|Yuval Noah Harari]]:** An der Langeweile kommen die Leute nicht vorbei, den Schmerz halten sie aus und fühlen sich heldenhaft dabei. Das ist seine Beobachtung nach 26 Jahren Übung, eine Studie dazu haben wir nicht gefunden.
 
 > [!question] Die Reibung
 > Gegen Angst half der Kurs in einer guten Studie nicht schlechter als die Tablette. Beim Mitgefühl, um das es Ricard und dem Dalai Lama eigentlich geht, widersprechen sich die Übersichten: Eine findet die Wirkung nur, wo die Vergleichsgruppe bloß wartete und der Lehrer die Studie mitschrieb, eine andere auch gegenüber Gruppen, die selbst etwas übten. *Was müsste eine Studie messen, damit man ihr glaubt, dass jemand mitfühlender geworden ist und es nicht nur von sich sagt?*
@@ -165,6 +170,7 @@ Und es gibt einen zweiten Schaden, den keine Studie misst: den an der Absicht. W
 | 24.12.2026 | [[Denker/Hartmut Rosa — Warum uns die Energie ausgeht#Hilft Achtsamkeit gegen Burnout?\|Hartmut Rosa — Warum uns die Energie ausgeht]] | Was sich ändert: Achtsamkeit gegen Burnout (Lin 2026, Esperança 2026, Panagioti 2017, Fleming 2024); Rosa als Stimme |
 | 24.12.2026 | [[Denker/Walther Ziegler — Spinoza in 60 Minuten#Verschwindet ein Gefühl, wenn man es versteht?\|Walther Ziegler — Spinoza in 60 Minuten]] | Was sich ändert: Gefühle benennen (Lieberman 2007, Torre & Lieberman 2018, Widerspruch Nook 2021), umdeuten (Webb 2012); Spinoza als Stimme |
 | 28.12.2026 | [[Thich Nhat Hanh — Die Vier Edlen Wahrheiten#Wie lange braucht eine Depression, bis sie geht?\|Thich Nhat Hanh — Die Vier Edlen Wahrheiten]] | Was sich ändert: wie lange eine Depression dauert (Spijker 2002, ten Have 2017), nur dort in der Note; Thich Nhat Hanh als Stimme |
+| 29.12.2026 | [[Denker/Yuval Noah Harari und Simon Whitesman — Was ist wirklich#Macht Annehmen träge?\|Yuval Noah Harari und Simon Whitesman — Was ist wirklich?]] | Was sich ändert: Atemmeditation dämpft Schuld und Wiedergutmachung, liebende Güte stärkt sie im Vergleich (Hafenbrack 2022), Lust und Leistung (Hafenbrack & Vohs 2018), Langeweile beim Üben (Goetz 2025) · Harari als Stimme |
 
 Beim Anlegen am 03.11.2026 kamen hinzu: Fox 2014, Valk 2017, Goyal 2014, Galante 2021, Hoge 2022, Kuyken 2016, Kreplin 2018, Goldberg 2021, Britton 2021, Schlosser 2019, Lindahl 2017.
 

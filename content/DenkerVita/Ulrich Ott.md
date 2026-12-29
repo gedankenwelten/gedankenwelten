@@ -74,6 +74,7 @@ Zwei Fachartikel, auf die seine Forschungsseite verweist: das Achtsamkeitsmodell
 - [[DenkerVita/Henry Shukman]] — Beide ordnen die Meditation in Stationen, Ott in drei Stufen, Shukman in vier Herbergen, und beide stellen die menschliche Entwicklung vor das Erwachen. Shukman widerspricht an einer Stelle: Das Erwachen lasse sich nicht entwickeln, es sei immer schon da.
 - [[DenkerVita/Rebecca Boehme]] — Beide erklären das Gehirn als Vorhersagemaschine und den Raum zwischen Reiz und Reaktion als das, was Übung schaffen kann. Böhme widerspricht aber der Lesart, Wahrnehmung sei eine Halluzination; Otts Bild von der Höhle, die man mit sich trägt (nach Metzinger), steht jener Lesart näher, so unsere Einordnung.
 - [[DenkerVita/Christine Braehler]] — Was beim Üben hochkommt, gehört für beide zum Mechanismus. Brähler rät bei tiefen Verletzungen ausdrücklich zu therapeutischer Begleitung; Ott nennt Meditation Selbsttherapie und setzt auf Vorbereitung, Werkzeuge und in seinem Programm auf Psychologen und sich selbst als Notfallanker.
+- [[DenkerVita/Simon Whitesman|Simon Whitesman]] — Beide wollen, dass Übende sich beruhigen können, bevor es schwierig wird. Whitesman nennt zuerst die Beziehung und den haltenden Rahmen, Ott die Werkzeuge der ersten Stufe; so unsere Einordnung.
 
 ## Gedankenwelten-Notes
 

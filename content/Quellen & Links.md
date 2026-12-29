@@ -6,6 +6,20 @@ tags:
   - links
 ---
 
+## Yuval Noah Harari und Simon Whitesman — Was ist wirklich?
+
+| | |
+|---|---|
+| **Gespräch** | [Meditation, reality & AI](https://www.youtube.com/watch?v=5snuZNHUkDw) (Kanal Yuval Noah Harari, 23.12.2026, 68 Min., Englisch) |
+| **Anlass** | [Mindfulness & AI Festival, eamba](https://www.eamba.net/community/eamba-festival/), 07.11.2026 |
+| **Tonband** | [Recording the Teaching, Vipassana Research Institute](https://www.vridhamma.org/Recording-the-Teaching) |
+| **Ledi Sayadaw** | [Erik Braun, Meditation en Masse](https://tricycle.org/magazine/meditation-en-masse/) · [Lebensbild](https://mutta.dhamma.org/en/about-vipassana/the-tradition/ledi-sayadaw/) |
+| **Zhuangzi** | [The Joy of Fish, übersetzt von David K. Jordan](https://pages.ucsd.edu/~dkjordan/chin/LaoJuang/JoyOfFishe.html) |
+| **Studien** | [Mengyuan Wu u. a. 2026](https://doi.org/10.1145/3772318.3791817) · [Rubin u. a. 2025](https://doi.org/10.1038/s41562-025-02247-w) · [Canby u. a. 2025](https://doi.org/10.1080/14639947.2025.2485677) · [Hong & Lee 2026](https://doi.org/10.3390/rel17030286) · [Goetz u. a. 2025](https://doi.org/10.1038/s44271-025-00216-7) · [McManus u. a. 2024](https://doi.org/10.1007/s11031-024-10062-5) · [Hafenbrack u. a. 2022](https://doi.org/10.1037/pspa0000298) |
+| **Notiz** | [[Denker/Yuval Noah Harari und Simon Whitesman — Was ist wirklich]] |
+| **DenkerVita** | [[DenkerVita/Simon Whitesman]] · [[DenkerVita/Yuval Noah Harari]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Harari_Meditation_5snuZNHUkDw_Transkript.txt` (automatische englische Untertitel) |
+
 ## Bert Hoffmann — Kuba unter dem Druck der USA
 
 | | |

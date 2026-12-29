@@ -324,6 +324,10 @@ Hier reibt es sich. Der Meditationslehrer Adriaan van Wagensveld fragt: Wenn du 
 
 Der Philosoph [[DenkerVita/Wolfram Eilenberger|Wolfram Eilenberger]] wirft dem akademischen Betrieb vor, über Karrieren und Artikel die Geistesgegenwart verloren zu haben, um die es der Philosophie ging. Shi Heng Yi sagt Ähnliches über Tempel: Man zündet das Räucherstäbchen an, und keiner fragt mehr, was es mit dem zu tun hat, was der Buddha erkannte. Beide halten die Frage für wichtiger als die Einrichtung, die sie bewahren soll.
 
+### → [[Denker/Yuval Noah Harari und Simon Whitesman — Was ist wirklich#Das nächste Wort|Yuval Noah Harari und Simon Whitesman — Was ist wirklich?]]
+
+Beide sagen, dass man nicht seine Gedanken ist. Harari fällt das leichter, seit er mit KIs zu tun hat. Shi Heng Yi sieht bei der KI vor allem den Prozess, der übersprungen wird.
+
 ---
 
 ## Weiterdenken

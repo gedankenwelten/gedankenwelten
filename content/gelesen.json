@@ -51,7 +51,7 @@
   {
    "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
    "leser": 33,
-   "aufrufe": 38
+   "aufrufe": 37
   },
   {
    "pfad": "/DenkerVita/Manuel-Koschi-Politik",
@@ -310,18 +310,18 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 242,
-     "aufrufe": 269
+     "leser": 241,
+     "aufrufe": 268
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 36,
-     "aufrufe": 37
+     "leser": 35,
+     "aufrufe": 36
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 28,
-     "aufrufe": 36
+     "leser": 27,
+     "aufrufe": 35
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -409,11 +409,6 @@
      "aufrufe": 4
     },
     {
-     "pfad": "/Denker/Landemore-und-Van-Reybrouck-Das-Los-und-die-Besten",
-     "leser": 3,
-     "aufrufe": 3
-    },
-    {
      "pfad": "/Denker/Philipp-Blom-Die-Unterwerfung",
      "leser": 3,
      "aufrufe": 3
@@ -479,6 +474,11 @@
      "aufrufe": 2
     },
     {
+     "pfad": "/Denker/Landemore-und-Van-Reybrouck-Das-Los-und-die-Besten",
+     "leser": 2,
+     "aufrufe": 2
+    },
+    {
      "pfad": "/Denker/Paul-Klee-Schoepferische-Konfession",
      "leser": 2,
      "aufrufe": 2
@@ -515,11 +515,6 @@
     },
     {
      "pfad": "/DenkerVita/Jens-Christian-Wagner",
-     "leser": 2,
-     "aufrufe": 2
-    },
-    {
-     "pfad": "/DenkerVita/Udo-Marquardt",
      "leser": 2,
      "aufrufe": 2
     },
@@ -607,6 +602,11 @@
      "pfad": "/Geistesblitz/Mark-Benecke-und-Ines-Azrael-KI-Agenten-2,-Ab-wann-Bewusstsein",
      "leser": 1,
      "aufrufe": 2
+    },
+    {
+     "pfad": "/Zeitgeist/Akkudoktor-Lanz-und-die-Energiewende",
+     "leser": 1,
+     "aufrufe": 2
     }
    ]
   },
@@ -661,7 +661,7 @@
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
      "leser": 33,
-     "aufrufe": 38
+     "aufrufe": 37
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
@@ -1575,8 +1575,8 @@
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-     "leser": 24,
-     "aufrufe": 24
+     "leser": 23,
+     "aufrufe": 23
     },
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",

@@ -250,6 +250,10 @@ Beim selben Veranstalter fragt Mooslechner-Brüll, wo die stoische Gelassenheit 
 
 Der umgekehrte Weg, so unsere Lesart. Der Dalai Lama sucht eine Ethik, die ohne Religion auskommt. Carlisle erinnert daran, dass Religion einmal selbst eine Tugend war, die man übt, bevor daraus Bekenntnis und Zugehörigkeit wurde.
 
+### → [[Denker/Yuval Noah Harari und Simon Whitesman — Was ist wirklich#Der Mönch und die Druckerpresse|Yuval Noah Harari und Simon Whitesman — Was ist wirklich?]]
+
+Leiden sei die Zurückweisung der Wirklichkeit, sagt Harari und rät, die KI anzunehmen. Was Christof Spitz vom Dalai Lama über das Akzeptieren von Unrecht berichtet, zeigt, wo das Annehmen eine Grenze braucht. So unsere Verbindung.
+
 ---
 
 ## Weiterdenken

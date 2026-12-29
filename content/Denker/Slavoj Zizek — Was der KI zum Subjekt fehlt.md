@@ -329,6 +329,10 @@ Bei Levinas stellt der Andere eine Forderung, der ich nie genüge, und erst dara
 
 Die anderen Stimmen zur selben Frage, mit dem Stand der Forschung.
 
+### → [[Denker/Yuval Noah Harari und Simon Whitesman — Was ist wirklich#Das Band rauschte nur|Yuval Noah Harari und Simon Whitesman — Was ist wirklich?]]
+
+Der Historiker Yuval Noah Harari macht den Unterschied am Leiden fest: Die KI kenne die Wörter, habe aber keine Erfahrung. Žižek hält die Fülle der Erfahrung gerade nicht für den Punkt, der ihr entgeht. Gegenübergestellt haben wir sie.
+
 ---
 
 ## Weiterdenken
