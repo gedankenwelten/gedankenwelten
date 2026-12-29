@@ -268,7 +268,7 @@ Fischer erklärt die Rechnung, die nie gestellt wird, ausdrücklich an der Mangr
 
 ### → [[Zeitgeist/Mark Benecke — Umwelt-Messungen Sommer 2026|Mark Benecke — Umwelt-Messungen Sommer 2026]]
 
-Benecke sagt, keine Aufforstung wirke schnell genug, sie brauche zwanzig bis dreißig Jahre. Die Große Grüne Mauer bestätigt beide Hälften des Satzes: Sie wirkt, und sie hat dafür fünfzig Jahre gebraucht. Seine Vorhersage von 1975 ist das dunkle Gegenstück zu den langen Kurven dieser Ausgabe, denn auch das Schlechte war Jahrzehnte vorher sichtbar. Sein Baseline Shift trifft die Arran-Zahl: Die Artenzahl hat sich im Vergleich zu den weiter geschleppten Nachbargebieten verdoppelt; wie der Meeresboden vor dem Schleppen aussah, sagt die Meldung nicht.
+Benecke sagt, keine Aufforstung wirke schnell genug, sie brauche zwanzig bis dreißig Jahre. Die Große Grüne Mauer bestätigt beide Hälften des Satzes: Sie wirkt, und sie hat dafür fünfzig Jahre gebraucht. Die Vorhersage von 1975, die er zeigt, ist das dunkle Gegenstück zu den langen Kurven dieser Ausgabe, denn auch das Schlechte war Jahrzehnte vorher sichtbar. Sein Baseline Shift trifft die Arran-Zahl: Die Artenzahl hat sich im Vergleich zu den weiter geschleppten Nachbargebieten verdoppelt; wie der Meeresboden vor dem Schleppen aussah, sagt die Meldung nicht.
 
 ### → [[Geistesblitz/Tobias Ruether — Wie Sucht im Gehirn entsteht|Tobias Rüther — Wie Sucht im Gehirn entsteht]]
 

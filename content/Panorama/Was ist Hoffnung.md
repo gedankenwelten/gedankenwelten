@@ -2,7 +2,7 @@
 title: "Was ist Hoffnung?"
 date: 2026-12-24
 erstellt: 2026-12-24
-aktualisiert: 2026-12-25
+aktualisiert: 2026-12-29
 description: "Ernst Bloch nannte sie enttäuschbar, Václav Havel löste sie vom Ausgang, Mark Benecke stellt sie jedem frei. Drei offene Fragen und die Stimmen, die sich daran reiben."
 panorama-art: wachsend
 raetsel: "Das Eis liegt noch. Sie teeren schon das Boot."
@@ -75,6 +75,8 @@ Die meisten Reden über Hoffnung setzen voraus, dass sie Menschen in Bewegung br
 
 Dazu passt eine Reihe von Experimenten, in denen Menschen hoffnungsvoller wurden, ohne eher handeln zu wollen; die Hoffnung half ihnen offenbar, mit ihren Gefühlen zurechtzukommen ([van Zomeren u. a. 2019](https://doi.org/10.1016/j.gloenvcha.2019.04.003), Experimente). Manche Hoffnung geht sogar mit weniger Einsatz einher: Benachteiligte, die auf Harmonie mit der anderen Gruppe hofften, wollten seltener gemeinsam für sich eintreten ([Hasan-Aslih u. a. 2018](https://doi.org/10.1177/0146167218783190), vier Studien). Ganz überflüssig ist sie trotzdem nicht. Der Glaube „Gemeinsam können wir das ändern“ trieb in anderen Versuchen nur dort an, wo noch Hoffnung war ([Cohen-Chen & van Zomeren 2018](https://doi.org/10.1016/j.jesp.2018.03.016), Experimente). Sie wäre dann weniger der Motor als der Boden, auf dem der Motor greift.
 
+Und der Schrecken, das Gegenstück? Er verbreitet sich gut und bewegt wenig. In einem Versuch mit fast 60.000 Menschen in 63 Ländern teilten viele düstere Klimanachrichten weiter, doch keine der elf geprüften Botschaften brachte sie dazu, mehr mühsame Arbeit für das Klima zu tun ([Vlasceanu u. a. 2024](https://doi.org/10.1126/sciadv.adj5778), Großversuch). Am zuverlässigsten half in den USA die Aussicht, gemeinsam etwas zu erreichen, verbunden mit dem guten Gefühl dabei ([Goldwert u. a. 2026](https://doi.org/10.1093/pnasnexus/pgaf400), Großversuch).
+
 Gut untersucht sind andere Antriebe: das Gefühl von Ungerechtigkeit, besonders als Zorn, der Glaube an die eigene Wirksamkeit und die Zugehörigkeit zu einer Gruppe ([van Zomeren, Postmes & Spears 2008](https://doi.org/10.1037/0033-2909.134.4.504), Meta-Analyse). Und umgekehrt könnte gemeinsames Handeln die Hoffnung erst hervorbringen ([Ojala 2022](https://doi.org/10.1016/j.copsyc.2022.101514), Übersichtsarbeit).
 
 Auch das Beruhigen hat seinen Preis. Politik belastet viele Menschen im Alltag, und gerade das schlechte Gefühl drängt sie zum Handeln; wer sich ablenkt oder die Sache umdeutet, dem geht es besser, aber er will weniger tun ([Ford u. a. 2023](https://doi.org/10.1037/pspa0000335), Tagebuchstudien und Experimente, USA). Gemeinsam Erlebtes scheint beides zu verbinden: Nach Volksmärschen und Demonstrationen fühlten sich Teilnehmende einander näher und trauten sich mehr zu ([Páez u. a. 2015](https://doi.org/10.1037/pspi0000014), vier Studien).
@@ -130,6 +132,7 @@ Bewirkt das Ausmalen einer besseren Gesellschaft etwas? Ein wenig. Wer sich eine
 | 24.12.2026 | [[Denker/Carolin Emcke — Hoffnung in hoffnungslosen Zeiten#Nachbesprechung\|Carolin Emcke — Hoffnung in hoffnungslosen Zeiten]] | Gründungsnote. Hilft Hoffnung beim Handeln (Geiger 2023, van Zomeren 2019, Hasan-Aslih 2018) · Lässt sich das Unmögliche üben (Shtulman 2017 und 2023, Garcia Jimenez 2023, Eckerle 2026) · Bloch 1961 |
 | 25.12.2026 | [[Zeitgeist/Maja Goepel — Wer darf auschecken#Beruhigt oder gelähmt?\|Maja Göpel — Wer darf auschecken?]] | Hilft Hoffnung beim Handeln? Was Rückzug und Ablenkung kosten (Ford 2019 und 2023), was gemeinsames Erleben kann und was nicht (Páez 2015, Tarr 2016) |
 | 25.12.2026 | [[Denker/Barbara Bleisch — Welcher Mensch moechte ich gewesen sein#Zählt mein Beitrag, wenn er nichts ändert?\|Barbara Bleisch — Welcher Mensch möchte ich gewesen sein?]] | Hilft Hoffnung beim Handeln? Der faire Beitrag ohne Aussicht auf Wirkung (Nefsky 2019), unterschätzte Bereitschaft der anderen (Andre 2024) · Bleisch als Stimme |
+| 29.12.2026 | [[Zeitgeist/Mark Benecke — Umwelt-Messungen Sommer 2026#Hilft es, die Leute zu erschrecken?\|Mark Benecke — Umwelt-Messungen Sommer 2026]] | Hilft Hoffnung beim Handeln? Was Schrecken bewirkt und was gemeinsame Wirksamkeit (Vlasceanu 2024, Goldwert 2026) |
 
 ---
 

@@ -36,15 +36,15 @@ Die Gedankenwelten (luc)
 >
 > Ein Parteigründer will die Macht dem Los anvertrauen. Dass sich auch Reichtum gerechter verteilen lässt, glaubt er nicht. Vier Stunden Jung & Naiv über Aristokratie, Hinterzimmer und eine Demokratie, die es seiner Meinung nach nie gab.
 
+> **29.12.** — [[Zeitgeist/Mark Benecke — Umwelt-Messungen Sommer 2026|Mark Benecke — Die neuen Umwelt-Messungen für Sommer 2026]]
+>
+> Eine Kurve von 1975, ein einzelner Käfer in Berlin und ein Sommer, der vieles bestätigte: was Mark Benecke im Mai 2026 zeigte, was daran trägt und wo er zu weit geht.
+
 > **29.12.** — [[Zeitgeist/Joerg Wimalasena — Die Undemokraten|Jörg Wimalasena — Die Undemokraten]]
 >
 > Eine Partei der Arbeiter lernt, bei den Reichen zu Abend zu essen. Jörg Wimalasena erzählt Trumps Aufstieg als Geschichte seiner Gegner.
 
-> **29.12.** — [[Zeitgeist/Bert Hoffmann — Kuba unter dem Druck der USA|Bert Hoffmann — Kuba unter dem Druck der USA]]
->
-> Zwei Stunden Strom am Tag, und der Diesel kommt aus Houston. Bert Hoffmann erzählt, wie der Druck der USA Kuba die Luft nimmt und es zugleich von ihnen abhängig macht, und warum daraus bisher keine Revolte wurde.
-
-> → *90 weitere in* [[Zeitgeist]]
+> → *91 weitere in* [[Zeitgeist]]
 
 ### Denker
 

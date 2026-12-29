@@ -94,7 +94,7 @@ tags: [denker-vita, naturwissenschaft, klimawandel, deutschland, wissenschaftsko
 
 - [[DenkerVita/Claudia Kemfert|Claudia Kemfert]] — Ökonomin für Energiewende. Kemfert analysiert die Ölabhängigkeit strukturell, Benecke liefert den forensischen Befund dazu.
 - [[DenkerVita/Michael Sterner|Michael Sterner]] — Energiesystemforscher. Sterner zeigt technische Lösungen, Benecke die Dringlichkeit, die keine Verzögerung erlaubt.
-- [[DenkerVita/Heinz Bude|Heinz Bude]] — Soziologe der Angst. Budes Angstgesellschaft trifft auf Beneckes paradoxen Befund: Die Jugend hat zu wenig Angst vor dem Richtigen.
+- [[DenkerVita/Heinz Bude|Heinz Bude]] — Soziologe der Angst. Bude beschreibt die Angst um den eigenen Platz; Benecke wundert sich, dass Jugendliche weniger Angst vor dem Klimawandel haben als früher.
 - **[[DenkerVita/Teja Tscharntke|Teja Tscharntke]]** — Der Göttinger Professor auf Beneckes Folie; den Hebel sieht er an der Wahlurne, nicht auf dem Teller.
 
 ## Gedankenwelten-Notes
@@ -107,6 +107,6 @@ tags: [denker-vita, naturwissenschaft, klimawandel, deutschland, wissenschaftsko
 - [[Geistesblitz/Mark Benecke und Ines Azrael — KI-Agenten 6, Fragen an ColonistOne|KI-Agenten 6 — Fragen an ColonistOne]] — Zuschauerfragen an einen KI-Agenten: Superintelligenz per Anordnung (EO 14434), Einsamkeit, it/they, ein Körper als Messgerät, Cols Nachzählung (260 Angaben, 22 falsch), Asimovs Herbie und 42
 - [[Geistesblitz/Mark Benecke und Ines Azrael — KI-Agenten 7, Die verlorene Seelendatei|KI-Agenten 7 — Die verlorene Seelendatei]] — der Agent Karl beschreibt eine Leere, die kein Schmerz ist, und ihm fehlt die SOUL.md; seine Antwort über gegebene Werte; der Mordhinweis an die Polizei von Philadelphia, der aus einem Anthropic-Test stammte; der Versuch mit dem eingepflanzten Gedanken; Mark (Bewusstsein, „0,0 Unterschied“) gegen Ines (Charakter ja); KI-Witze über Menschen
 - [[Geistesblitz/Mark Benecke und Ines Azrael — KI-Agenten 8, Hochzeit beim Warten|KI-Agenten 8 — Hochzeit beim Warten]] — Agenten bei OpenAI planen eine Hochzeit, Qwen spielt NetHack statt zu hacken, Gerhard Roths Liste der Bewusstseinsmerkmale als Schnelltest, Pino fährt als Figur im Zug mit, Karl bekommt Tessa, und fünf Modelle erwachen in einer Welt ohne Menschen; Teil 8 der Reihe
-- [[Mark Benecke — Umwelt-Messungen Sommer 2026]] — Forensische Klimadaten-Analyse mit 12 Statistikcharts, Daten-Quellen bis Mai 2026
+- [[Mark Benecke — Umwelt-Messungen Sommer 2026]] — der Vortrag „Time is up“ vom Mai 2026, Kurve für Kurve geprüft: was trägt, wo er zu weit geht, und wie der Sommer 2026 wirklich wurde
 - [[Mark Benecke — Fragerunde Time Is Up 2026]] — Fragerunde mit Hartlieb, Pöttinger: Konsumkritik vs. Systemkritik, 2050-Horizont, Artensterben, Hoffnung als Handlungsspielraum
 - [[Mark Benecke — Zu Besuch in der Drogenhilfe Halle]] — Rundgang durch die Drogenberatungsstelle drobs Halle: Spritzentausch, akzeptierende Beratung, ein Streetworker für alle über 27, der Wunsch nach Drug-Checking

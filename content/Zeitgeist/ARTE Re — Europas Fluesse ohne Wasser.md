@@ -184,7 +184,7 @@ Was sich nachweislich ändert, ist der Boden. Eine Schnellstudie von World Weath
 
 Die Sorge, die Zöller am Schluss äußert, trifft dagegen den Kern der Projektionen. Noch speisen Schnee und Gletscher den Rhein im Sommer; 2018 profitierten Rhein und Donau sogar von überdurchschnittlicher Schmelze. Spielt man das Wetter der Dürrejahre 1976, 2003 und 2018 unter künftigen Bedingungen durch, sinkt der Sommerabfluss weit flussab um 5 bis 25 Prozent und flussauf um 30 bis 70 Prozent, und extreme Niedrigwasser könnten doppelt so lange dauern ([van Tiel u. a. 2023](https://doi.org/10.1029/2022ef003408), Szenario hoher Emissionen). Für die Donau ist das Bild gemischt; die Anpassungsstrategie der Donau-Kommission erwartet für die Zuflüsse im Süden und Osten häufigere Dürren, für die Donau selbst weiter flussab bis Ende des Jahrhunderts keine kritische Verschärfung ([IKSD 2019](https://mzp.gov.cz/system/files/2024-10/OOV-stategie_pro_prizp%C5%AFsoben%C3%AD_zmene_klimatu-20190318.pdf), Strategiepapier). So gelesen ist der Satz des Films für die zweite Jahrhunderthälfte gut begründet und für das Jetzt zu früh (unsere Einordnung).
 
-Ein Panorama zu dieser Frage gibt es bei uns noch nicht. Wie die Hitze den Sommer 2026 geprägt hat, steht auch in [[Mark Benecke — Umwelt-Messungen Sommer 2026#Dürre, Extremwetter und der Treppenstufensprung|Beneckes Umweltmessungen]].
+Ein Panorama zu dieser Frage gibt es bei uns noch nicht. Wie die Hitze den Sommer 2026 geprägt hat, steht auch in [[Mark Benecke — Umwelt-Messungen Sommer 2026#Was seither geschah|unserer Note zu Beneckes Umweltmessungen]].
 
 ### Fluss, Schiene oder Straße?
 

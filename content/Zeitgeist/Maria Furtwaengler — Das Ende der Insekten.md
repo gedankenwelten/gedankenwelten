@@ -247,7 +247,7 @@ Teil 1 der Reihe. Krefeld und das Randecker Maar sind zwei Zeitreihen derselben 
 
 ### → [[Mark Benecke — Umwelt-Messungen Sommer 2026|Mark Benecke — Die neuen Umwelt-Messungen für Sommer 2026]]
 
-Furtwänglers verschmierte Scheibe aus der Kindheit ist Beneckes *Baseline Shift*, erzählt von denen, die den alten Maßstab noch im Gedächtnis haben. Beneckes Göttinger Professor, auf seiner Folie als Teja Tscharntke genannt, sagt „Die Landwirtschaft ist die Stellschraube“, kleinere und vielfältigere Felder würden helfen, im Kern der Satz, mit dem der Film am klügsten wird. Reibung entsteht beim Schluss: Beneckes „Essen ist Politik“ und Furtwänglers „mehr Bio kaufen“ legen den Hebel in den Einkaufswagen; diese Note hält ihn dort für zu klein.
+Furtwänglers verschmierte Scheibe aus der Kindheit ist Beneckes *Baseline Shift*, erzählt von denen, die den alten Maßstab noch im Gedächtnis haben. Beneckes Göttinger Professor, auf seiner Folie als Teja Tscharntke genannt, sieht in der Landwirtschaft die größte Stellschraube, kleinere und vielfältigere Felder würden helfen, im Kern der Satz, mit dem der Film am klügsten wird. Reibung entsteht beim Schluss: Beneckes „Essen ist Politik“ und Furtwänglers „mehr Bio kaufen“ legen den Hebel in den Einkaufswagen; diese Note hält ihn dort für zu klein.
 
 ### → [[Ulrike Herrmann — Technisch moeglich oekonomisch unbezahlbar|Ulrike Herrmann — Technisch möglich, ökonomisch unbezahlbar]]
 

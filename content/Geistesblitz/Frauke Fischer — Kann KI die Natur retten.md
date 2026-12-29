@@ -338,7 +338,7 @@ Die schärfste Gegenposition zu Fischers ganzem Verfahren. Fischer nennt es ein 
 
 ### → [[Mark Benecke — Umwelt-Messungen Sommer 2026]]
 
-Beneckes *Baseline Shift* und Fischers genetische Varianz beschreiben denselben Verlust von zwei Seiten. Bei Benecke verschiebt sich der Maßstab im Betrachter: Wer nie eine Wiese voller Insekten erlebt hat, weiß nicht, was fehlt. Bei Fischer entzieht sich das Verlorene selbst dem Blick: Was ausdünnt, ist die Reaktionsfähigkeit einer Population auf das Unerwartete — man kann eine Art zählen, ihre Resilienz nicht fotografieren. Zusammengelesen ergibt das die unbequemste Form des Aussterbens: eines, das stattgefunden hat, bevor es zählbar wird. Beneckes leerer Friedhof mit einem einzigen Käfer ist das Bild dazu, Fischers Eimer Sand die Antwort auf die Frage, ob sich das nachbauen ließe.
+Beneckes *Baseline Shift* und Fischers genetische Varianz beschreiben denselben Verlust von zwei Seiten. Bei Benecke verschiebt sich der Maßstab im Betrachter: Wer nie eine Wiese voller Insekten erlebt hat, weiß nicht, was fehlt. Bei Fischer entzieht sich das Verlorene selbst dem Blick: Was ausdünnt, ist die Reaktionsfähigkeit einer Population auf das Unerwartete — man kann eine Art zählen, ihre Resilienz nicht fotografieren. Zusammengelesen ergibt das die unbequemste Form des Aussterbens: eines, das stattgefunden hat, bevor es zählbar wird. Der einzelne Käfer, den Benecke an einer Stelle in Berlin noch fand, ist das Bild dazu, Fischers Eimer Sand die Antwort auf die Frage, ob sich das nachbauen ließe.
 
 ### → [[Mark Benecke — Fragerunde Time Is Up 2026]]
 

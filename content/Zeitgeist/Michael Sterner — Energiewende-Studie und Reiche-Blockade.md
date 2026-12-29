@@ -185,7 +185,7 @@ Kupferzell ist die lebendige Empirie zu Sterners politischer These: Ein Mittelst
 
 ### → [[Mark Benecke — Umwelt-Messungen Sommer 2026]]
 
-Benecke zeigt die ökologischen Konsequenzen der Blockade: Die Zeitfenster für wirksame Maßnahmen sind geschlossen, während die Policies verschleppt oder rückgängig gemacht werden.
+Benecke klagt, Klimagesetze würden verschleppt oder rückgängig gemacht, und zeigt die Messkurven dazu. Geschlossen ist das Fenster nicht: Jedes vermiedene Zehntelgrad zählt.
 
 ### → [[Mark Benecke — Fragerunde Time Is Up 2026]]
 

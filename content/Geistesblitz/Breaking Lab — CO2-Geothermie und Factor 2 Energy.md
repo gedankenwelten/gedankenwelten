@@ -267,7 +267,7 @@ Thoma denkt in biologischen Systemen und Kreislauflogik; der Thermosyphon-Effekt
 
 ### → [[Mark Benecke — Umwelt-Messungen Sommer 2026]]
 
-Benecke kontextualisiert die CO₂-Technologien: Net Zero hätte vor zwei Jahren erreicht werden müssen, die Treppenstufen der Erwärmung lassen sich technologisch nicht rückgängig machen.
+Benecke sagt, keine Technik hole das Kohlendioxid schnell genug aus der Luft. Das spricht für das bescheidenere Ziel dieser Anlage, die es gar nicht erst zurückholen, sondern beim Fördern von Erdwärme im Gestein lassen will.
 
 ### → [[Good News - Gute Nachrichten Juni 2026]]
 

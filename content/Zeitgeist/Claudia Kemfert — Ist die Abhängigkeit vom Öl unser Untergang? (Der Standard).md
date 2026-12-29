@@ -371,7 +371,7 @@ China hält Gas im Strommix bei 3–4 % und elektrifiziert den Verkehr, auch wei
 
 ### → [[Mark Benecke — Umwelt-Messungen Sommer 2026]]
 
-Benecke zeigt eine Vorhersage von 1975, die die Erwärmung mit verblüffender Genauigkeit traf, und zitiert die Ölstaaten mit dem Satz, man werde „jeden Tropfen Öl fördern bis zum letzten Tropfen“.
+Benecke zeigt eine Vorhersage von 1975, die die Erwärmung mit verblüffender Genauigkeit traf, und legt den Ölstaaten den Satz in den Mund, man werde „jeden Tropfen Öl fördern bis zum letzten Tropfen“; belegt ist so etwas nur für den saudischen Energieminister, und auch das aus zweiter Hand.
 
 ### → [[Zeitgeist/erneuerbare tv — Bidirektionales Laden Vehicle-to-Grid]]
 

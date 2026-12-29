@@ -84,7 +84,7 @@ Und dann die Frage, wie viel naturnahe Fläche genug ist. Zwanzig Prozent werden
 - **[[Maria Furtwaengler — Das Ende der Insekten#Verhungern oder vergiften|Angelika Hilbeck]]** (bei Furtwängler): Die Zeit ist reif für eine Landwirtschaft ohne Pestizide; die Wahl zwischen Verhungern und Vergiften sei eine falsche.
 - **[[Maria Furtwaengler — Das Ende der Insekten#110 Prozent|Roland Koböck]]** (bei Furtwängler): Ein konventioneller Landwirt, der sagt, es gehe nicht weiter so, man sei „bei 110 Prozent“; verbieten allein helfe nicht, es brauche eine Alternative.
 - **[[Maria Furtwaengler — Das Ende der Insekten#Viertausend Sorten, keine zehn|Eckart Brandt]]** (bei Furtwängler): Hecken mit siebzehn Arten, drei Bienenvölker statt dreißig: Wer etwas zu stark betont, sprengt das Gleichgewicht.
-- **[[Mark Benecke — Umwelt-Messungen Sommer 2026#Landwirtschaft als letzter Stellhebel|Mark Benecke]]:** „Essen ist Politik“; pflanzliche Ernährung ist der Hebel, den jeder sofort umlegen kann.
+- **[[Mark Benecke — Umwelt-Messungen Sommer 2026#Essen ist Politik|Mark Benecke]]:** „Essen ist Politik“; pflanzliche Ernährung ist der Hebel, den jeder sofort umlegen kann.
 - **[[Mark Benecke — Fragerunde Time Is Up 2026#30×30 — Naturschutz zwischen Hoffnung und Neokolonialismus|Lisa Pöttinger]]:** Dreißig Prozent Totalschutz sind ökologisch sinnvoll und wiederholen in der Umsetzung doch oft die Vertreibung der Menschen, die dort leben.
 - **[[Frauke Fischer — Kann KI die Natur retten#Die Rechnung, die nie gestellt wird|Frauke Fischer]]:** Was die Natur leistet, ist nach Schätzungen mehr wert als alles, was die Welt im Jahr erwirtschaftet, und niemand bezahlt es; jedes Geschäft rechnet sich, weil eine Position auf null steht.
 

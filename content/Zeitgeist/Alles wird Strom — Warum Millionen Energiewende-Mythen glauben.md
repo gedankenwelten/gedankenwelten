@@ -347,7 +347,7 @@ Reiches drei Milliarden für „weggeworfenen Strom“ sind gebaut wie das Syste
 
 ### → [[Mark Benecke — Umwelt-Messungen Sommer 2026]]
 
-Benecke ergänzt den Podcast um etwas Unbequemes: Die Erwärmung stand 1975 in *Science*, und „eure Eltern wussten das auch“. Robin sagt, niemand sei doof, die Umgebung sei fies; Benecke hält dagegen, dass die Wahrheit trotzdem offen lag. Exxons eigene Projektionen seit 1977 belegen beides: einen gesäten Zweifel und eine Gesellschaft, die ihn bereitwillig annahm.
+Benecke ergänzt den Podcast um etwas Unbequemes: Die Erwärmung stand 1975 in *Science*, und „eure Eltern und Großeltern“ hätten es auch gewusst. Robin sagt, niemand sei doof, die Umgebung sei fies; Benecke hält dagegen, dass die Wahrheit trotzdem offen lag. Exxons eigene Projektionen seit 1977 belegen beides: einen gesäten Zweifel und eine Gesellschaft, die ihn bereitwillig annahm.
 
 ### → [[Tim Meyer und Jan Hegenberg — China Energiewende]]
 

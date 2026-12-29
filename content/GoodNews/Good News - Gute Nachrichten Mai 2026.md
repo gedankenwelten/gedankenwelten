@@ -217,7 +217,7 @@ Amsterdams Werbeverbot für fossile Brennstoffe ist die regulatorische Seite des
 
 ### → [[Mark Benecke — Umwelt-Messungen Sommer 2026]]
 
-Benecke liefert die forensische Datengrundlage — CO₂-Vorhersagen der 1970er exakt eingetroffen, Worst-Case bestätigt. Diese Note zeigt die Gegenseite: Trotz der Daten passiert *auch* Positives (Luftqualität, Plastikhandel, Artenschutz). Zusammen ergeben beide Notes ein vollständigeres Bild als jede für sich.
+Benecke zeigt die Messkurven: Die Vorhersagen der 1970er lagen nah am später Gemessenen, und es wird schneller wärmer. Diese Note zeigt die Gegenseite: Trotz der Daten passiert *auch* Positives (Luftqualität, Plastikhandel, Artenschutz). Zusammen ergeben beide Notes ein vollständigeres Bild als jede für sich.
 
 ### → [[GoodNews/Good News - Gute Nachrichten Mai 2026 Teil 2]]
 
