@@ -6742,6 +6742,9 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Vortrag / Video** | [Nico Semsrott: Brüssel sehen und sterben - Die Show](https://www.youtube.com/watch?v=l1muuLA_Egc) |
 | **Notiz** | [[Nico Semsrott — Bruessel sehen und sterben]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Semsrott_Bruessel_Transkript.txt` |
+| **Seine Offenlegung** | [Budget](https://nicosemsrott.eu/de/budget) · [Allgemeine Kostenvergütung](https://nicosemsrott.eu/de/my-work/allgemeine-kostenvergutung) |
+| **Forschung** | [Neisser & Wehrhöfer 2026](https://doi.org/10.1162/rest.a.1834) · [Olken 2007](https://doi.org/10.1086/517935) · [Avis, Ferraz & Finan 2018](https://doi.org/10.1086/699209) · [Djankov u. a. 2010](https://doi.org/10.1257/app.2.2.179) · [Szakonyi 2021](https://doi.org/10.1111/ajps.12646) |
+| **PRÜF** | [Forderung und Stand](https://pruef-demos.de/ueber-uns/) |
 
 ## Julie Pagis — Psychologie der charismatischen Kontrolle (ARTE)
 

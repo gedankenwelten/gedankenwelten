@@ -25,7 +25,7 @@ tags: [denker-vita, pressefreiheit, transparenz, demokratie]
 
 ## Biografie
 
-Arne Semsrott wächst in Hamburg auf, und schon als Schüler zeigt sich, was ihn antreiben wird: der Drang, Institutionen herauszufordern. Zusammen mit seinem Bruder Nico gründet er die Gegenzeitung **„Sophies Unterwelt"** — ein Blatt, das der Schulleitung so unbequem wird, dass sie es verbietet. Trotzdem wird es zur zweitbesten Schülerzeitung Deutschlands gekürt. Der *Spiegel* listet den jungen Semsrott 2007 unter **„21 unter 21"** — die Karriere als institutioneller Querulant beginnt früh.
+Arne Semsrott wächst in Hamburg auf, und schon als Schüler zeigt sich, was ihn antreiben wird: der Drang, Institutionen herauszufordern. Mit seinem Bruder Nico und der übrigen Redaktion gründet er 2004 die Gegenzeitung **„Sophies Unterwelt"**, nachdem es bei der offiziellen Schülerzeitung Streit gab, wer das letzte Wort hat ([Spiegel](https://www.spiegel.de/lebenundlernen/schule/rebellische-schuelerzeitung-pressekrieg-um-sophies-unterwelt-a-362828.html)). Die Schulleitung verbietet sie. Trotzdem wird es zur zweitbesten Schülerzeitung Deutschlands gekürt. Der *Spiegel* listet den jungen Semsrott 2007 unter **„21 unter 21"** — die Karriere als institutioneller Querulant beginnt früh.
 
 Das Studium der Politikwissenschaft führt ihn nach Berlin und Istanbul (2010–2015) — zwei Städte, die unterschiedlicher nicht sein könnten, aber beide lehren ihn dasselbe: wie fragil Transparenz in Demokratien ist und wie schnell Staaten Informationen als Machtmittel nutzen.
 
@@ -78,7 +78,7 @@ Sein Anti-Rechtsextremismus-Engagement (*Machtübernahme*, Gegenrechtsschutz) ze
 
 ## Verbindungen zu anderen Denkern
 
-- [[DenkerVita/Nico Semsrott]] — Der Bruder führt dasselbe Experiment eine Ebene höher. Arne zwingt Behörden über das Informationsfreiheitsgesetz zur Auskunft, Nico legte als EU-Abgeordneter seine Budgets offen und reichte eine Mallorca-Reise ein, um zu zeigen, dass in Brüssel niemand prüft. Beide gehen davon aus, dass Institutionen sich anders verhalten, wenn jemand hinsieht.
+- [[DenkerVita/Nico Semsrott]] — Der Bruder führt dasselbe Experiment eine Ebene höher. Arne zwingt Behörden über das Informationsfreiheitsgesetz zur Auskunft, Nico legte als EU-Abgeordneter seine Bürokosten offen, bis er nach zwei Jahren damit aufhörte, weil nur er dafür Ärger bekam, und reichte eine Mallorca-Reise ein, um zu zeigen, dass das Parlament sie bezahlt. Beide gehen davon aus, dass Institutionen sich anders verhalten, wenn jemand hinsieht.
 - [[DenkerVita/Gilda Sahebi]] — Mit ihr spricht er seit September 2025 in *Gilda con Arne*, und sie bringt den Einwand mit, an dem seine Methode sich messen lassen muss: Für Sahebi schlagen Erzählungen Fakten, autoritäre Systeme arbeiten über durchgesetzte Narrative. Ein veröffentlichtes Dokument wirkt dann nur, wenn jemand die Geschichte dazu erzählt.
 - [[DenkerVita/Constanze Kurz]] — Beide schrieben für netzpolitik.org. Semsrott will den Staat durchsichtig machen, Kurz den Bürger vor ihm schützen; zusammen ergibt das die Regel, dass Sichtbarkeit mit der Macht wachsen soll, die einer hat.
 - [[DenkerVita/Ronen Steinke]] — Steinke nennt es Klassenjustiz, dass Menschen in Haft sitzen, weil sie eine Geldstrafe fürs Schwarzfahren nicht zahlen können; Semsrotts Freiheitsfonds kauft genau diese Menschen frei. Und wo Steinke die Meinungsfreiheit eher von Polizei und Justiz bedroht sieht als von der Gesellschaft, liefert der §353d-Fall das Anschauungsstück.

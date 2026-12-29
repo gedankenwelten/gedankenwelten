@@ -254,7 +254,7 @@ Weitere Spiegel-Enthüllungen zu Katherina Reiche: EnBW/RWE-Lobbypapiere auf Ini
 
 ### → [[Nico Semsrott — Bruessel sehen und sterben]]
 
-Nicos Bruder Arne kämpft national gegen Intransparenz (FragDenStaat, §353d), Nico zeigt die EU-Dimension: Selbst die Anti-Betrugsbehörde OLAF bekommt keinen Zugang zu Parlamentsakten. Wenn institutionelle Kontrolle versagt, bleibt die Zivilgesellschaft die letzte Instanz — und genau deshalb unter Beschuss, wie GCA #28 auf nationaler Ebene dokumentiert.
+Nicos Bruder Arne kämpft national gegen Intransparenz (FragDenStaat, §353d), Nico zeigt die EU-Dimension: Anträge der Anti-Betrugsbehörde OLAF, Büros und Geräte von Abgeordneten zu prüfen, hat das EU-Parlament nach eigenen Worten „systematisch“ abgelehnt ([Entschließung zum Haushalt 2022, Ziffer 135](https://www.europarl.europa.eu/doceo/document/TA-9-2024-0229_EN.html)). Wenn institutionelle Kontrolle versagt, bleibt die Zivilgesellschaft die letzte Instanz — und genau deshalb unter Beschuss, wie GCA #28 auf nationaler Ebene dokumentiert.
 
 ### → [[Gilda con Arne — Rechte Milliardaere kaufen Medien]]
 

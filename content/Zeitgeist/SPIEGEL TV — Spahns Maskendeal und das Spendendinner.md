@@ -172,7 +172,7 @@ Die Geste des Interviews — das Umlenkung auf die Treppe, das Weglächeln, die 
 
 ### → [[Zeitgeist/Nico Semsrott — Bruessel sehen und sterben|Nico Semsrott — Brüssel sehen und sterben]]
 
-Beide Notes beschreiben dasselbe strukturelle Muster: Kontrollorgane, die absichtlich zahnlos konstruiert sind, damit Machtmissbrauch im Verborgenen bleibt. Semsrott nennt es „Transparenz-Attrappen" — Deklarationen ohne Belege, Kommissionen ohne Durchgriffsrechte. Spahns Maskendeal funktioniert nach derselben Logik: Das 9.999-Euro-Limit ist kein Zufall, sondern ein bewusst offengelassenes Schlupfloch. Wer die Regeln macht, kontrolliert das Spiel — auf EU-Ebene wie auf Bundesebene.
+Beide Notes zeigen Regeln, die eingehalten werden und trotzdem wenig sichtbar machen. Semsrott nennt die Erklärungen der EU-Abgeordneten über ihre Nebeneinkünfte „Transparenz-Attrappen“, weil niemand Belege verlangt. Beim Spendendinner blieb jeder Gast mit 9.999 Euro einen Euro unter der Grenze, ab der sein Name im Rechenschaftsbericht steht. Den Vergleich ziehen wir.
 
 ### → [[Zeitgeist/Sandra Navidi — Verbrecher getarnt als Regierung: Wie Trump die USA ausraubt (Der Standard)|Sandra Navidi — Verbrecher getarnt als Regierung]]
 

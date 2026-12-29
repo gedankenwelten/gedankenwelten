@@ -289,7 +289,7 @@ Steinke/Marinić analysieren, wie Staat und Justiz in den Meinungsraum eingreife
 
 ### → [[Zeitgeist/Nico Semsrott — Bruessel sehen und sterben]]
 
-Geschwister-Perspektive: Nico zeigt die EU als demokratisch entleerte Bürokratie, Arne die Bundesrepublik als Ort, wo demokratische Mehrheiten aktiv ignoriert werden. Beide kommen zur selben Diagnose von unterschiedlichen Ebenen — Arne national (IFG, FragDenStaat), Nico europäisch (Bürokostenpauschale, Reisekosten).
+Der Bruder, eine Ebene höher. Nico ist ausdrücklich für die EU und erzählt aus ihrem Parlament, wo die Kontrolle fehlt: bei der Bürokostenpauschale, den Reisekosten, den Nebeneinkünften. Arne beschreibt die Bundesrepublik als Ort, an dem Mehrheiten übergangen werden, und holt sich die Akten über das Informationsfreiheitsgesetz.
 
 ### → [[Panorama/Was ist Grosszuegigkeit|Was ist Großzügigkeit?]]
 

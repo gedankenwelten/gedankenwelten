@@ -288,7 +288,7 @@ Navidi macht sichtbar, was Sonneborn behauptet, aber nicht belegt: konkretes Kri
 
 ### → [[Nico Semsrott — Bruessel sehen und sterben]]
 
-Semsrotts „Abschlussreferat" über seine 5 Jahre als MEP ist das Gegenstück zu Sonneborns satirischer Performance. Wo Sonneborn die Absurdität des Parlaments feiert (abwechselnd Ja und Nein), liefert Semsrott die systemische Analyse: Bürokostenpauschale, Reisekostenerschleichung, CDU-Verwaltungsmacht. Semsrott zog 2019 an Sonneborns Seite für Die PARTEI ins Parlament; 2021 trat er aus der Partei aus. Zusammen zeigen sie zwei Strategien gegen institutionelle Intransparenz — Satire vs. Transparenz-Aktivismus — und die Grenzen beider.
+Semsrotts „Abschlussreferat" über seine 5 Jahre als MEP ist das Gegenstück zu Sonneborns satirischer Performance. Wo Sonneborn die Absurdität des Parlaments vorführt (abwechselnd Ja und Nein), geht Semsrott die Regeln einzeln durch: die Bürokostenpauschale, die niemand prüft, die Reisekosten, die Nebentätigkeiten. Semsrott zog 2019 an Sonneborns Seite für Die PARTEI ins Parlament; 2021 trat er aus der Partei aus. Zusammen zeigen sie zwei Strategien gegen institutionelle Intransparenz — Satire vs. Transparenz-Aktivismus — und die Grenzen beider.
 
 ### → [[Helen Keller — Voelkerrecht zahnloser Tiger]]
 

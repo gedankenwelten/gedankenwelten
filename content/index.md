@@ -24,6 +24,10 @@ Die Gedankenwelten (luc)
 
 ### Zeitgeist
 
+> **29.12.** — [[Zeitgeist/Nico Semsrott — Bruessel sehen und sterben|Nico Semsrott — Brüssel sehen und sterben]]
+>
+> Regeln, die niemand kontrolliert, ändern wenig. Nico Semsrott erzählt nach fünf Jahren im EU-Parlament, warum, und führt sich am Ende selbst als Beweis vor.
+
 > **29.12.** — [[Zeitgeist/Ardalan Ibrahim — Die Partei fuer Losdemokratie|Ardalan Ibrahim — Die Partei für Losdemokratie]]
 >
 > Ein Parteigründer will die Macht dem Los anvertrauen. Dass sich auch Reichtum gerechter verteilen lässt, glaubt er nicht. Vier Stunden Jung & Naiv über Aristokratie, Hinterzimmer und eine Demokratie, die es seiner Meinung nach nie gab.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Der Buchenwald-Direktor über Verbrechen vor der eigenen Haustür, die Mythen der Entlastung — und warum Geschichtsrevisionismus ein Angriff auf die Demokratie selbst ist.
 
-> **28.12.** — [[Zeitgeist/Anat Saragusti — Zensur und Pressefreiheit in Israel|Anat Saragusti — Zensur und Pressefreiheit in Israel]]
->
-> Israels große Sender zeigten das Leid in Gaza kaum, auch ohne Verbot. Die Journalistin Anat Saragusti nennt es Selbstzensur und erzählt, wovor die Redaktionen sich schützen.
-
-> → *87 weitere in* [[Zeitgeist]]
+> → *88 weitere in* [[Zeitgeist]]
 
 ### Denker
 
@@ -72,6 +72,10 @@ Die Gedankenwelten (luc)
 
 ### Panorama
 
+> **29.12.** — [[Panorama/Wie handelt eine Demokratie|Wie handelt eine Demokratie?]]
+>
+> Vom Willen zur Tat: Woran bleibt eine Demokratie hängen, wer berät und wer entscheidet, muss sie langsam sein, was kostet ein gebrochenes Versprechen, wer bewacht die Handelnden, und mit wem fängt sie nach einer Diktatur neu an? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
+
 > **29.12.** — [[Panorama/Was ist Grosszuegigkeit|Was ist Großzügigkeit?]]
 >
 > Beginnt Großzügigkeit, wo der Anspruch endet, und wer kann sie sich leisten? Vier offene Fragen nach der Lüneburger Utopie-Konferenz 2026, und die Stimmen, die sich an ihnen reiben.
@@ -87,10 +91,6 @@ Die Gedankenwelten (luc)
 > **28.12.** — [[Panorama/Wie teilt man eine endliche Welt|Wie teilt man eine endliche Welt?]]
 >
 > Wer glaubt, es reiche nicht für alle, greift zu. Am Bodensee einigten sich Fischer jedes Jahr neu, beim Ozon die ganze Welt. Offene Fragen dazu, wie man teilt, was nicht mehr wächst.
-
-> **28.12.** — [[Panorama/Wie werden gewoehnliche Menschen zu Taetern|Wie werden gewöhnliche Menschen zu Tätern?]]
->
-> Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
 
 > → *31 weitere in* [[Panorama]]
 

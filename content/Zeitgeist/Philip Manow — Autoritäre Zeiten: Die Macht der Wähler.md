@@ -417,7 +417,7 @@ Wolfgang M. Schmitt nimmt Manows Vorrang der Abwahl am Tag nach den US-Zwischenw
 - [[MONITOR — Minijobs als Armutsfalle]] — Menschen mit wenig Absicherung und kaum eigener Rente; ob sie zu denen gehören, von denen Manow spricht, sagt der Film nicht, die Verbindung ist unsere
 - [[Steffen Mau — Spaltung der Gesellschaft]] — Maus Triggerpunkte-Studie ergänzt Manows Wähleranalyse soziologisch: nicht die Gesellschaft ist gespalten, sondern gezielte Triggerpunkte erzeugen Erregungszustände, die Polarisierungsunternehmer in Wahlstimmen übersetzen
 - [[Steffen Mau — Triggerpunkte Konsens und Konflikt]] — Mau liefert mit der Triggerpunkte-Theorie den Mikromechanismus zu Manows Makroanalyse des Rechtspopulismus: Wie genau Verunsicherung in Wählerverhalten übersetzt wird
-- [[Nico Semsrott — Bruessel sehen und sterben]] — Semsrotts EU-Parlamentsbericht ist ein Fallbeispiel für Manows „autoritären Drift im Gewand parlamentarischer Normalität": Die CDU/CSU nutzt ihre Mehrheitsposition nicht, um Regeln abzuschaffen, sondern um sie wirkungslos zu machen — schleichende Erosion der Kontrollmechanismen von innen
+- [[Nico Semsrott — Bruessel sehen und sterben]] — Manow beschreibt, wie viel Entscheidungsmacht seit den Neunzigern nach Brüssel gewandert ist, Semsrott, wie wenig sich dort die Abgeordneten kontrollieren lassen. Die Brücke ist unsere; Semsrott zieht aus seinem Befund den Schluss, die EU brauche mehr Demokratie, nicht weniger
 
 ### → [[Zeitgeist/Gilda Sahebi und Arne Semsrott — GCA 33 Liegenddemos, Schwarz-Rot, Sea-Watch]]
 

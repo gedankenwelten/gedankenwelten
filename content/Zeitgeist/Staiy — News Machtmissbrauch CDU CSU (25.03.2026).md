@@ -280,4 +280,4 @@ eine Woche später: Steuerpläne der Bundesregierung in Zahlen — dasselbe Must
 
 ### → [[Nico Semsrott — Bruessel sehen und sterben]]
 
-Semsrott dokumentiert CDU/CSU-Machtmissbrauch auf EU-Ebene aus fünf Jahren Innensicht: Die EVP kontrolliert seit 25 Jahren die Parlamentsregeln und blockiert systematisch Transparenzreformen. Der Lobbyismus-Drehtüreffekt (Wieland, Schwab, Voss als gleichzeitig aktive Anwälte und MEPs) ist die EU-Version des nationalen CDU-Machtmissbrauchs, den Staiy bei Katherina Reiche aufdeckt.
+Semsrott richtet denselben Vorwurf an CDU und CSU, nach fünf Jahren im EU-Parlament: Seit 1999 stellen die Konservativen dort die größte Fraktion, und bei den Regeln für die Abgeordneten hätten sie zuerst das Sagen. Strenge Kontrolle, so seine Wahrnehmung, wollten sie nicht. Dass jemand bestochen sei, sagt er ausdrücklich nicht.
