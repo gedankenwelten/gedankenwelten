@@ -722,6 +722,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Heike Kleffner|Heike Kleffner]]** — Freie Journalistin; recherchiert seit den 1990er Jahren rechte Gewalt und mit Frank Jansen u. a. deren Todesopfer, leitete die Mobile Opferberatung Sachsen-Anhalt (2004–2009) und war ab 2018 Geschäftsführerin des VBRG; wer rechte Gewalt zählen will, muss für sie die Betroffenen fragen.
 
+**[[DenkerVita/Jean-Philippe Kindler|Jean-Philippe Kindler]]** — Satiriker und Autor (*1996), vom Poetry Slam zum Kabarett, zeitweise Redenschreiber für Heidi Reichinnek; Klasse als Hauptwiderspruch, Kritik an Selbstliebe und an der eigenen Rolle als wütender Erklärer
+
 **[[DenkerVita/Stefan Kuehl|Stefan Kühl]]** — Organisationssoziologe (*1966), Universität Bielefeld und Berater bei Metaplan; fragt, was Menschen tun, weil sie einer Organisation angehören, vom Regelbruch im Betrieb bis zum Polizeibataillon 101
 
 **[[DenkerVita/Maike Kühl|Maike Kühl]]** — Schauspielerin und Kabarettistin (*1976), Kom(m)ödchen und seit 2024 *Die Anstalt*; nach unten treten sei einfach, weil es keine Information braucht

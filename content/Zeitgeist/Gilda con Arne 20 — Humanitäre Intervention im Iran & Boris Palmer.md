@@ -42,7 +42,7 @@ Quelle: [GCA #20: Humanitäre Intervention im Iran, Boris Palmer spielt Sheriff]
 > [!info] Wer spricht?
 > **Gilda Sahebi** — Journalistin und Autorin, in Teheran geboren als Tochter eines geflohenen Regimegegners; führt durch die Folge und hat kurz vorher mit Menschen im Iran gesprochen. → [[DenkerVita/Gilda Sahebi|DenkerVita]]
 > **Kai Ambos** — Jurist und Völkerrechtler, Lehrstuhl für Strafrecht und Strafprozessrecht an der Universität Göttingen. → [[DenkerVita/Kai Ambos|DenkerVita]]
-> **Jean-Philippe Kindler** — Autor und Satiriker, Podcast *Studio Kindler*; vertritt in dieser Folge Arne Semsrott, der krank ist.
+> **Jean-Philippe Kindler** — Autor und Satiriker, Podcast *Studio Kindler*; vertritt in dieser Folge Arne Semsrott, der krank ist. → [[DenkerVita/Jean-Philippe Kindler|DenkerVita]]
 >
 > Das Format: unabhängiger, wöchentlicher Politikpodcast ohne Werbung, finanziert über Spenden. Aufgenommen vor dem Angriff auf den Iran vom 28. Februar 2026; die Intervention war damals noch eine Möglichkeit.
 

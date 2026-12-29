@@ -1343,6 +1343,9 @@ Humboldt aktualisiert diesen Index automatisch nach jeder Tiefenanalyse.
 ## Carlotta Voß
 **Status:** ✓ Vollanalyse — [[DenkerVita/Carlotta Voss]]
 
+## Jean-Philippe Kindler
+**Status:** ✓ Vollanalyse — [[DenkerVita/Jean-Philippe Kindler]]
+
 ## Jean-Paul Sartre
 **Status:** ✓ Vollanalyse — [[DenkerVita/Jean-Paul Sartre]]
 

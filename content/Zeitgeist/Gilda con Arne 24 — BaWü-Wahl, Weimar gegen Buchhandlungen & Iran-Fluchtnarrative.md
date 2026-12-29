@@ -211,7 +211,7 @@ Die mediale Frage *„Kommt eine Fluchtwelle?"* behandelt 90 Millionen Menschen 
 GCA23 beschreibt den Iran-Krieg von Tag 4. GCA24 beschreibt, wie Deutschland auf den Iran-Krieg reagiert — mit einer Fluchtwellen-Panik statt mit echter Auseinandersetzung.
 
 ### → [[Zeitgeist/Gilda con Arne 20 — Humanitäre Intervention im Iran & Boris Palmer|Gilda con Arne 20 — Humanitäre Intervention im Iran & Boris Palmer]]
-Boris Palmer ist in #20 Thema (Jean-Philippe Kindler) und in #24 wieder — nun als potentieller Minister unter Özdemir. Ein roter Faden durch die Folgen.
+Boris Palmer ist in #20 Thema (mit [[DenkerVita/Jean-Philippe Kindler|Jean-Philippe Kindler]]) und in #24 wieder — nun als potentieller Minister unter Özdemir. Ein roter Faden durch die Folgen.
 
 ### → [[Gedanken/Polarisierung als Ideologisierungsfalle]]
 Gildas Özdemir-Analyse ist ein Lehrstück: Sobald eine Partei „Mitte" als Erkennungszeichen benutzt und Gegner nach links und rechts definiert, betreibt sie Stammeslogik — unabhängig davon, wie fortschrittlich die Partei sich selbst sieht.

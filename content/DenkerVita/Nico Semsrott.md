@@ -89,6 +89,7 @@ Geändert hat sich nach fünf Jahren Brüssel sein Blick auf kleine Parteien. Er
 
 - [[DenkerVita/Martin Sonneborn]] — 2019 zusammen für Die PARTEI gewählt, seit 2021 getrennt. Sonneborn blieb ohne Fraktion und sitzt bis heute im Parlament, Semsrott ging zu den Grünen und in den Ausschuss, der den Haushalt prüft.
 - [[DenkerVita/Arne Semsrott]] — Der jüngere Bruder. Mit FragDenStaat verlangt er von Behörden Einblick, den Nico im Parlament mit den eigenen Zahlen gab. Angefangen haben beide in derselben Schülerzeitung.
+- [[DenkerVita/Jean-Philippe Kindler|Jean-Philippe Kindler]] — Auch er kam vom Poetry Slam zur Satire und von dort in die Nähe der Politik, als Redenschreiber im Bundestag. Satiriker und Politiker zugleich zu sein, hielt er 2022 für unvereinbar.
 - [[DenkerVita/Marco Buelow|Marco Bülow]] — Auch er legte im Parlament mehr offen, als er musste, seine Lobbytermine nämlich, und saß später für Die PARTEI im Bundestag. Korrumpiert wird man nach seiner Erfahrung selten mit Geld, meist mit Zugang, Aufstieg und Gefallen.
 - [[DenkerVita/Rainer Mausfeld]] — Mausfeld vergleicht demokratische Zugeständnisse mit einem Trojanischen Pferd, das vorn „Demokratie“ trägt und innen Macht sichert. Was Semsrott über die Kontrolle im EU-Parlament erzählt, liest sich daneben wie ein Fallbeispiel; den Vergleich ziehen wir.
 
