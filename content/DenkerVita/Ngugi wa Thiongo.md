@@ -127,6 +127,7 @@ viele Zentren gleichberechtigt nebeneinander bestehen.
 
 - [[DenkerVita/Davi Kopenawa|Davi Kopenawa]] — Auch er trägt einen christlichen Namen, Davi, von Missionaren gegeben, und daneben den, den ihm nach seiner Erzählung die Geister der kopena-Wespen gaben; wo Ngũgĩ die Sprache die Gedächtnisbank eines Volkes nennt, verankert Kopenawa die Worte der Vorfahren im Gedächtnis und ließ sie doch aufschreiben, um gehört zu werden.
 - [[DenkerVita/Micere Mugo|Mĩcere Gĩthae Mũgo]] — Mit ihr schrieb er das Stück *The Trial of Dedan Kimathi* (1976); auch sie musste Kenia verlassen, nach dem Putschversuch von 1982, und lehrte in Simbabwe und den USA mündliche Dichtung als eigenen Ort des Wissens.
+- [[DenkerVita/Jose Rizal|José Rizal]] — Rizal schrieb seine Romane auf Spanisch und übertrug Schillers *Tell* ins Tagalog; seine Ausgabe der Morga-Chronik sollte zeigen, dass die Philippinen vor den Spaniern eine eigene Geschichte hatten. Die Nähe zu Ngũgĩs Erinnerung als Widerstand ist unsere Lesart.
 
 ## Gedankenwelten-Notes
 

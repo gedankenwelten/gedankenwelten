@@ -16,6 +16,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## A
 
+**[[DenkerVita/Benedict Anderson|Benedict Anderson]]** — Politikwissenschaftler und Südostasien-Forscher (Cornell, 1936–2015), deutete Nationen als vorgestellte Gemeinschaften (*Imagined Communities*) und las Rizal als Kind einer neuen, gemeinsamen Weltzeit
+
 **[[DenkerVita/Ami Ayalon|Ami Ayalon]]** — früher Marinechef und Direktor des Schin Bet (geb. 1945); Israel habe seinen Krieg 2002 gewonnen und weigere sich, den Sieg zu sehen
 
 **[[DenkerVita/Carolin Amlinger|Carolin Amlinger]]** — Soziologin und Literaturwissenschaftlerin (geb. 1984), Universität Basel; mit Oliver Nachtwey über die Lust an der Zerstörung und einen gekränkten Freiheitsbegriff
@@ -1162,6 +1164,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Volker Quaschning|Volker Quaschning]]** — Ingenieur und Professor für Regenerative Energiesysteme (HTW Berlin, seit 2004); Autor des Standardwerks *Regenerative Energiesysteme*, Mitinitiator von Scientists for Future, Podcast *Das ist eine gute Frage* — bewusst aktivistischer Wissenschaftskommunikator der Energiewende
 
 ## R
+
+**[[DenkerVita/Jose Rizal|José Rizal]]** — Schriftsteller und Augenarzt (1861–1896), philippinischer Kolonialismuskritiker, ließ seine Romane in Berlin und Gent drucken und wurde 1896 von der spanischen Kolonialmacht in Manila erschossen
 
 **[[DenkerVita/Markus Reisner|Markus Reisner]]** — Oberst und Historiker (geb. 1978), Theresianische Militärakademie; erklärt, wie billige Drohnen das Kalkül des Krieges verschieben
 

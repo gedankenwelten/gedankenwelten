@@ -117,6 +117,7 @@ Beide Seiten haben ein Recht auf ihren Punkt. Die Kritik trifft die Begriffe und
 - [[DenkerVita/Philipp Gassert|Philipp Gassert]] — Auch er setzt auf „behutsame Reformen“, erforscht aber die Straße: Protest zeige an, wo eine Gesellschaft Probleme hat, und darin liege seine demokratische Qualität.
 
 ---
+- [[DenkerVita/Jose Rizal|José Rizal]] — Er forderte genau die Bedingungen, an die Richter den Weg der Reformen knüpft, Parlamentssitze und Pressefreiheit, bekam sie nicht, und nach ihm kam der Aufstand. Eine Probe auf ihre These, so unsere Lesart.
 
 ## Gedankenwelten-Notes
 

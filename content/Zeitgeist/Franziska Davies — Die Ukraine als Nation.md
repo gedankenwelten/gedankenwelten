@@ -235,6 +235,10 @@ Was im 19. Jahrhundert eine Sprache traf, trifft nach dem Yale-Bericht seit 2022
 
 Für den Politikwissenschaftler James C. Scott sind die Kosaken das Muster dafür, wie aus Entlaufenen mit der Zeit ein Volk wird. Er spricht pauschal von russischen Leibeigenen; Davies' Kosaken am Dnipro standen zunächst dem polnischen König gegenüber.
 
+### → [[Denker/Benedict Anderson — Rizal und die Abkuerzung durch die Zeit|Benedict Anderson — Rizal und die Abkürzung durch die Zeit]]
+
+Benedict Anderson beschreibt die Zeitordnung, in der Nationen „früh“ oder „spät“ heißen, und ein Rennen, in dem die Philippinen das „weitere“ Kuba überholten. Die Verbindung zu Davies' Gegenfrage ist unsere.
+
 ---
 
 ## Weiterdenken

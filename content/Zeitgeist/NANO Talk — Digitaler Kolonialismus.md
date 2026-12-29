@@ -297,6 +297,10 @@ Ziai nennt freie Software und digitale Gemeingüter als Gegenbewegung zum Eigent
 
 „Überhaupt keine Raketenwissenschaft“ sei, was die hessische Polizei mit Palantir auf dem Bildschirm hat, sagt Constanze Kurz in Wien; auch Ulbricht sagt, vergleichbare Software sei oft keine, und verweist auf europäische Konsortien. Kurz zieht daraus den unbequemeren Schluss: Die Länder, die jetzt nachziehen, wollen Palantir „auf keinen Fall“, die automatische Datenanalyse aber schon, und an der ändert ein anderer Anbieter nichts. Die Ausschreibung, bei der der Abend endet, klärt also, wer liefert. Ob es das Werkzeug geben soll, müsste vorher jemand fragen (unsere Folgerung).
 
+### → [[Denker/Benedict Anderson — Rizal und die Abkuerzung durch die Zeit|Benedict Anderson — Rizal und die Abkürzung durch die Zeit]]
+
+Für Benedict Anderson lief die erste Telegrafenverbindung Manila–Madrid in den 1870er Jahren über private, meist britische Gesellschaften, und das Seekabel war für die frühe Globalisierung wichtiger als das Dampfschiff. Die Verbindung zu den Kabeln von heute ist unsere.
+
 ---
 
 ## Weiterdenken

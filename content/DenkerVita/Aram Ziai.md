@@ -91,6 +91,7 @@ Im Streit um Antisemitismus auf der documenta 15 hat er Stellung bezogen. Das Ex
 - [[DenkerVita/Silvia Rivera Cusicanqui|Silvia Rivera Cusicanqui]] — Neokolonialismus heißt für Ziai, mit Nkrumah, dass die Wirtschaft von außen gesteuert wird. Die bolivianische Soziologin schaut nach innen, auf eine Kette der Verachtung, die alle Schichten durchzieht; „Kolonialität“, das Wort, das Ziai anbietet, beschreibt ihr einen zu abstrakten Zustand (unsere Gegenüberstellung).
 - [[DenkerVita/Karl-Otto Zentel|Karl-Otto Zentel]] — Die Gegenstimme aus der Praxis. Auf den Vorwurf, Hilfe setze koloniale Ausbeutung fort, antwortet der Generalsekretär von CARE Deutschland mit der halbierten Kindersterblichkeit (wie viel davon an der Hilfe liegt, ist umstritten). Dass sie sank, hält auch Ziai fest, gegen die eigene Denkrichtung, und die Entwicklungspolitik abzuschaffen, solange die Weltwirtschaft bleibt, wie sie ist, hält er für falsch: Dann „wäre nur das Trostpflaster weg“.
 - [[DenkerVita/Joseph Stiglitz|Joseph Stiglitz]] — Beide suchen die Ursache bei den Regeln des Welthandels. Der frühere Chefökonom der Weltbank will sie umschreiben, hält Zölle gerade für arme Länder für brauchbar und möchte den Kapitalismus umbauen und behalten; für Ziai ist er das System hinter der Schieflage (unsere Gegenüberstellung).
+- [[DenkerVita/Benedict Anderson|Benedict Anderson]] — Er beschreibt für das 19. Jahrhundert den Wechsel von der Verschiedenheit zur Rückständigkeit, den Ziai im Entwicklungsdiskurs wiederfindet. Die Linie ist unsere Lesart.
 
 ## Gedankenwelten-Notes
 

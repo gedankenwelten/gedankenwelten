@@ -33,6 +33,15 @@ Ein Absatz, der ganz fett steht (`**Frohe Weihnachten**`), erscheint als Gruß u
 Die erste Note ist die große. Die Bestands-Notes werden über die Karte nach vorn geholt, nicht über ein
 hochgesetztes `aktualisiert:`.
 
+## 2026-12-30 · 130. Todestag von José Rizal
+
+Am 30. Dezember 1896 ließ die spanische Kolonialregierung José Rizal vor den Toren Manilas erschießen, einen Augenarzt und Schriftsteller. Ein Kriegsgericht hatte ihn wegen Anstiftung zur Rebellion verurteilt, obwohl er jede Gewalt abgelehnt hatte. Seinen Roman *Noli me tangere* über die Willkür der Kolonialherren ließ er 1887 in Berlin drucken, in Leipzig übertrug er Schillers *Wilhelm Tell* ins Tagalog. Was kann ein Buch gegen ein Reich?
+
+- [[Benedict Anderson — Rizal und die Abkuerzung durch die Zeit]]
+- [[Ngugi wa Thiongo — Decolonizing the American University]] — in welcher Sprache die Kolonisierten von sich erzählen
+- [[Eve Morisi — Camus gegen die Todesstrafe]] — ein Schriftsteller zwischen Kolonialmacht und Aufstand, und das Gnadengesuch gegen das Schafott
+- [[Benjamin Zachariah und Lutz Raphael — Das postkoloniale Volk]] — was aus dem Volk wird, wenn die Kolonie geht
+
 ## 2026-12-29 · Rilkes 100. Todestag
 
 Am 29. Dezember 1926 starb Rainer Maria Rilke im Sanatorium Val-Mont oberhalb von Montreux, einundfünfzig Jahre alt. Begraben liegt er in Raron im Wallis, unter drei Zeilen über eine Rose. Berühmt ist sein Rat, die Fragen zu leben. Zwei Tage nachdem er ihn aufgeschrieben hatte, im Juli 1903, gestand er einer Freundin, wie sehr er sich fürchtete. Was wird aus einer Angst, wenn man lange genug mit ihr arbeitet?

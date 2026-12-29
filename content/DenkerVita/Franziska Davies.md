@@ -111,6 +111,7 @@ Sie hat sich mit Namen an deutschen Stimmen gerieben: in Aufsätzen über Gabrie
 - [[DenkerVita/Omer Bartov|Omer Bartov]] — Sein Buch über Buczacz empfiehlt sie zum Holocaust in der Westukraine.
 
 ---
+- [[DenkerVita/Benedict Anderson|Benedict Anderson]] — Nationen als vorgestellte Gemeinschaften, getragen von gedruckter Sprache, und eine Zeitordnung, in der Nationen „früh“ oder „spät“ heißen. Die Brücke zu Davies' Gegenfrage ist unsere.
 
 ## Gedankenwelten-Notes
 

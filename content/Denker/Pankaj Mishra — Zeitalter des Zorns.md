@@ -272,6 +272,10 @@ Dort steht die Zahl, der Mishra misstraut, mit dem, was die Forschung zum Handel
 
 Neun Jahre nach Mishras Vortrag beschreibt der Historiker Sebastian Conrad, wie Modi, Xi und der amerikanische Verteidigungsminister von der eigenen Zivilisation reden, und nennt das „nichts westlich Spezifisches“. Bei Mishra ähneln sich die Wütenden, bei Conrad die Mächtigen, so unsere Lesart.
 
+### → [[Denker/Benedict Anderson — Rizal und die Abkuerzung durch die Zeit|Benedict Anderson — Rizal und die Abkürzung durch die Zeit]]
+
+Benedict Anderson liest bei José Rizal denselben Vergleichszwang als „Dämon der Vergleiche“, sieht in der Lage des Nachzüglers aber auch einen Vorteil, die Abkürzung. Eine Gegenlinie zu Mishras Ressentiment, so unsere Einordnung.
+
 ---
 
 ## Weiterdenken

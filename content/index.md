@@ -52,6 +52,10 @@ Die Gedankenwelten (luc)
 >
 > Glaubst du an Gott? Clare Carlisle kann darauf weder Ja noch Nein sagen, und mit Spinoza erklärt sie, warum die Frage falsch gestellt ist.
 
+> **29.12.** — [[Denker/Benedict Anderson — Rizal und die Abkuerzung durch die Zeit|Benedict Anderson — Rizal und die Abkürzung durch die Zeit]]
+>
+> Im 19. Jahrhundert wurde aus dem Fremden der Zurückgebliebene, und der Telegraf zwang die Welt in eine einzige Zeit. Benedict Anderson liest José Rizal als einen, der die Abkürzung suchte, und zeigt, wie seine Romane die Zukunft in der Vergangenheitsform erzählen.
+
 > **29.12.** — [[Denker/Yuval Noah Harari und Simon Whitesman — Was ist wirklich|Yuval Noah Harari und Simon Whitesman — Was ist wirklich?]]
 >
 > Zehn Sekunden hielt er es beim eigenen Atem aus. 26 Jahre später fragt Yuval Noah Harari, ob uns das Meditieren eine Maschine lehren kann, die nicht weiß, was Leiden ist.
@@ -64,11 +68,7 @@ Die Gedankenwelten (luc)
 >
 > Was soll am Leiden edel sein? Thich Nhat Hanh stellt die Frage selbst, und der Saal lacht. Dann zeigt er, dass in der ersten Wahrheit des Buddha die drei anderen schon stehen.
 
-> **28.12.** — [[Denker/Antonio Gramsci — Warum wir zustimmen|Antonio Gramsci — Warum wir zustimmen]]
->
-> Warum halten Menschen eine Ordnung aufrecht, die ihnen schadet? Gramsci fand in arbeitenden Menschen zwei Auffassungen der Welt, eine geliehene und eine eigene. Die eigene bleibt oft stumm.
-
-> → *45 weitere in* [[Denker]]
+> → *46 weitere in* [[Denker]]
 
 ### Geistesblitz
 

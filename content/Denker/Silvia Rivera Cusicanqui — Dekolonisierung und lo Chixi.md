@@ -347,6 +347,10 @@ Flüsse, die mit einem sprechen, und Gerichte, die über sie urteilen: Das Panor
 
 Die japanische Soziologin Chizuko Ueno hofft, dass Sorge Gewaltlosigkeit einübt. Rivera Cusicanquis Nana Rosita zeigt die andere Seite: was ein Kind lernt, dem man sagt, dass es die nicht liebhaben muss, die es trägt (unsere Brücke).
 
+### → [[Denker/Benedict Anderson — Rizal und die Abkuerzung durch die Zeit|Benedict Anderson — Rizal und die Abkürzung durch die Zeit]]
+
+Bei Benedict Anderson schämen sich die gebildeten Filipinos um 1900 für die in Europa und Amerika ausgestellten Menschen aus den Bergen, und Rizal, nach Anderson selbst chinesischer Mestize, schreibt antichinesische Passagen. Unsere Lesart: die Kette der Scharniere, in Manila.
+
 ---
 
 ## Weiterdenken

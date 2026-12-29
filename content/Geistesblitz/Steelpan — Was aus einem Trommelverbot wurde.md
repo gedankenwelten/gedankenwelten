@@ -329,6 +329,10 @@ Auch der Dudelsack der Hirten aus den Abruzzen wanderte nach oben, durch Corelli
 
 Warum fürchtet eine Verwaltung Trommeln? Wald-Fuhrmann hat eine Antwort, die nicht von Trinidad handelt: Gemeinsamer Takt bindet Menschen aneinander, zu jedem Zweck. Wer das weiß, spannt ihn ein oder verbietet ihn. Die Verbindung ist unsere.
 
+### → [[Denker/Benedict Anderson — Rizal und die Abkuerzung durch die Zeit|Benedict Anderson — Rizal und die Abkürzung durch die Zeit]]
+
+Benedict Anderson meint, die kolonisierte Peripherie sei durch ihre Lage zu kühneren Romanen gezwungen worden, und der Hintere kenne die Zukunft der Vorderen. Diese Note zeigt, wie glatt solche Geschichten werden können, so unsere Einordnung.
+
 ---
 
 ## Weiterdenken

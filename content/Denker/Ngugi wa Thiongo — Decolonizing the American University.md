@@ -259,6 +259,10 @@ Der positive Gegenzug zur Verlustgeschichte: Wo Ngũgĩ zeigt, was das Sprachver
 
 Der Krieg, in dem Ngũgĩ aufwuchs, von der anderen Seite gesehen: Im Dezember 1954 sitzt Churchill mit einem weißen Siedler beim Whisky, beklagt die Brutalität und die vielen Gefangenen in Kenia und sagt ihm am Ende doch seine Unterstützung zu.
 
+### → [[Denker/Benedict Anderson — Rizal und die Abkuerzung durch die Zeit|Benedict Anderson — Rizal und die Abkürzung durch die Zeit]]
+
+Benedict Anderson findet im Peru von 1821 und im Japan nach 1868 dieselbe Einladung, „werdet wie wir“, nennt sie aber zugleich emanzipatorisch. Eine Reibung mit Ngũgĩs Eroberung des Geistes, so unsere Gegenüberstellung.
+
 ---
 
 ## Weiterdenken

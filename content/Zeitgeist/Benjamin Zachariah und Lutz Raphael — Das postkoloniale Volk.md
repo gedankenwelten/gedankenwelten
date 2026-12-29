@@ -385,6 +385,10 @@ Ein Kritiker des Empire, auf den Zachariahs Warnung nur halb passt, so sehen wir
 
 Aram Ziai schlägt „Kolonialität“ als Wort für das vor, was vom Kolonialismus bleibt, ohne die erkämpfte Selbstregierung kleinzureden. Raphaels Frage, wie lange das Gift wirkt, beantwortet das nicht, es grenzt sie ein (unsere Einordnung).
 
+### → [[Denker/Benedict Anderson — Rizal und die Abkuerzung durch die Zeit|Benedict Anderson — Rizal und die Abkürzung durch die Zeit]]
+
+In Benedict Andersons Lesart lässt José Rizal seinen Simoun sagen, ein Volk brauche seine eine Sprache, und stellt eine glückliche Mischsprache daneben. Der Roman widerspricht, so unsere Lesart, der Herder-Figur schon selbst.
+
 ---
 
 ## Weiterdenken

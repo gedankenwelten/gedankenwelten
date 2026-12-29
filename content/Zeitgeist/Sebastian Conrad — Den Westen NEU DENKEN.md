@@ -266,6 +266,10 @@ Conrad sagt, was der Westen sei, lasse sich gar nicht sagen. Der Politikwissensc
 
 Der stärkste Einwand gegen das „Ablenkungsmanöver“ kommt für uns aus Kentucky. Die Soziologin Arlie Hochschild hat dort Menschen zugehört, die Arbeit und Ansehen verloren haben. Der Verlust war wirtschaftlich, insofern passt er zu Conrad. Gefühlt wurde er aber als Scham, und Trump spreche genau diese Sprache von Scham und Stolz, die seine Gegner für wirres Gerede hielten. Dass man diese Wähler für dumm und leicht zu täuschen hält, will sie mit ihrem Buch ändern. Liest man Conrad mit ihr, ist der Stolz mehr als ein Vorhang vor der Ungleichheit. Er ist selbst etwas, das ungleich verteilt ist.
 
+### → [[Denker/Benedict Anderson — Rizal und die Abkuerzung durch die Zeit|Benedict Anderson — Rizal und die Abkürzung durch die Zeit]]
+
+Der Politikwissenschaftler Benedict Anderson erzählt die Wende, mit der Conrads Zeitstrahl begann: Im 19. Jahrhundert wurde aus dem Fremden, der weit weg lebt, der Zurückgebliebene, mit Japans Ainu und San Martíns Dekret als Beispielen, „teils emanzipatorisch und teils genozidal“. Dass Conrads heutige Rückkehr der Räume Andersons Wende umkehrt, ist unsere Lesart.
+
 ---
 
 ## Weiterdenken

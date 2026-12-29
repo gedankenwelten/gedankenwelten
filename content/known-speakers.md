@@ -2564,9 +2564,15 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Jörg Wimalasena
 **Status:** ✓ Vollanalyse → [[DenkerVita/Joerg Wimalasena]]
+
 ## Frédéric Lordon
 **Status:** ✓ Vollanalyse → [[DenkerVita/Frederic Lordon]]
 
 ## Kako Nubukpo
 **Status:** ✓ Vollanalyse → [[DenkerVita/Kako Nubukpo]]
 
+## Benedict Anderson
+**Status:** ✓ Vollanalyse → [[DenkerVita/Benedict Anderson]]
+
+## José Rizal
+**Status:** ✓ Vollanalyse → [[DenkerVita/Jose Rizal]]

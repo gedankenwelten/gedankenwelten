@@ -90,6 +90,8 @@ Zugleich ist er kein bequemer Parteigänger: Er kritisiert den Hindu-Nationalism
 ### → [[DenkerVita/Jörn Leonhard|Jörn Leonhard]]
 
 Leonhards 1919, Wilsons Selbstbestimmung als Weltvokabular und die Enttäuschung von Ho Chi Minh bis zur Bewegung des 4. Mai, ist die Vorgeschichte des Ressentiments, das Mishra beschreibt.
+- [[DenkerVita/Benedict Anderson|Benedict Anderson]] — Sein „Dämon der Vergleiche“, nach Rizals Roman, beschreibt den Zwang, sich am Vorderen zu messen; anders als Mishra sieht er darin auch eine Kühnheit des Randes. So unsere Gegenüberstellung.
+- [[DenkerVita/Jose Rizal|José Rizal]] — Rizal sah sein Land im Vergleich mit anderen von einem „sozialen Krebs“ gezeichnet und schrieb einen Bombenleger, den er scheitern lässt. Die Nähe zu Mishras Nachzüglern und Anarchisten ist unsere Lesart.
 
 ## Gedankenwelten-Notes
 

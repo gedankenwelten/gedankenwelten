@@ -128,6 +128,7 @@ Links und rechts verlieren für ihn als Beschreibung an Sinn, „jeder verwendet
 - [[DenkerVita/Aram Ziai|Aram Ziai]] — Er übt im eigenen Feld eine Kritik, die Zachariahs nahekommt: Neopopulistisches Post-Development habe reaktionäre Folgen. Das Feld im Ganzen verteidigt er (unsere Gegenüberstellung).
 
 ---
+- [[DenkerVita/Benedict Anderson|Benedict Anderson]] — Er nennt die nationale Einladung des 19. Jahrhunderts „teils emanzipatorisch, teils genozidal“. Ob Zachariah ihn zu den Kritisierten zählen würde, sagt keiner der beiden; die Gegenüberstellung ist unsere.
 
 ## Gedankenwelten-Notes
 
