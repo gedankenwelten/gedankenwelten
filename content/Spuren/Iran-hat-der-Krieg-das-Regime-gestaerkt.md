@@ -832,6 +832,10 @@ Eine Stimme vom Golf, die im Stimmenspektrum bisher fehlt: Bader Al-Saif, Histor
 
 Fünfte Kriegswoche, vier Fachleute: Karim Sadjadpour nennt das Überleben den Sieg des Regimes, erwartet es danach brutaler und schließt sein Ende nicht aus. Im Dezember sieht er es eher wiederbelebt. Beides steht dort mit Datum nebeneinander.
 
+### → [[Zeitgeist/Bert Hoffmann — Kuba unter dem Druck der USA#Was seither geschah|Bert Hoffmann — Kuba unter dem Druck der USA]]
+
+Dieselbe Frage an einem kleineren Fall: Nach den Bomben auf den Hafen von Havanna am 28. Dezember 2026 sagte der Kuba-Forscher Bert Hoffmann, der Schlag schweiße die Elite zusammen. Es ist die Einschätzung eines Fachmanns am ersten Tag und bewegt unsere Konfidenz für den Iran nicht.
+
 ## Quellen
 
 **Presseschau 12.09.2026 — Bab al-Mandab (Stimmenspektrum des Befunds):**

@@ -118,6 +118,7 @@ Prashad macht keinen Hehl aus seiner Position: **„Ich bin Marxist. Ich bin Kom
 - [[DenkerVita/Susanne Weigelin-Schwiedrzik]] — Beide stehen quer zum westlichen China-Diskurs, aus entgegengesetzten Gründen. Prashad meidet das Wort Multipolarität, weil es über den Klassencharakter der Pole nichts sagt, und muss sich für seine Aussagen zu Xinjiang den Vorwurf der Beschönigung gefallen lassen. Die Wiener Sinologin denkt als Realistin ausdrücklich in Polen und Machtgleichgewicht, versteht Peking ohne Sympathie, und ihr Fach ist gerade die Repression und die Geschichtsschreibung der Partei. Sein eigener Maßstab, die konkrete Analyse konkreter Bedingungen, ließe sich an ihrem China prüfen.
 - [[DenkerVita/Juergen Dinkel|Jürgen Dinkel]] — Zwei Historiker der Blockfreien. Prashad erzählt sie als politisches Projekt, das besiegt wurde und an eigenen Widersprüchen litt; Dinkel fragt, warum die Organisation das Ende des Ost-West-Konflikts überlebte.
 - [[DenkerVita/Bader Al-Saif|Bader Al-Saif]] — Der Historiker aus Kuwait will die Welt nicht mehr in Polen denken, darin trifft er sich mit Prashad. Von den Blockfreien grenzt er seine „apolare“ Idee ab.
+- [[DenkerVita/Bert Hoffmann|Bert Hoffmann]] — Prashad schrieb mit Chomsky über Kuba, Hoffmann erforscht die Insel seit den Neunzigern. Beide kritisieren die Politik der USA; Hoffmann nennt an der langen Krise auch „vieles hausgemacht“. Unsere Gegenüberstellung.
 
 ---
 

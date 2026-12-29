@@ -2,7 +2,7 @@
 title: "Was kann das Völkerrecht?"
 date: 2026-10-05
 erstellt: 2026-10-05
-aktualisiert: 2026-12-28
+aktualisiert: 2026-12-29
 description: "Klare Normen, kaum Vollstreckung, ein Gericht, das seine eigenen Richter nicht schützen kann. Acht offene Fragen: Schreckt das Völkerrecht ab, ist es Siegerjustiz, wer setzt es durch, wann ist es Völkermord, lässt er sich verhüten, hilft es, den Bruch zu benennen, wann darf ein Staat zuerst schlagen, und worauf ruht es?"
 raetsel: "Der Platz ist leer. Die Waage steht. Nur die Schatten bewegen sich."
 panorama-art: wachsend
@@ -283,12 +283,15 @@ Das Gewaltverbot der UN-Charta kennt eine Ausnahme, die Selbstverteidigung gegen
 
 Im Fall Iran 2026 beriefen sich die USA am Ende nicht auf die Unmittelbarkeit. Ihr Brief nach Art. 51 vom 10. März spricht von der jüngsten Phase eines seit Juni 2025 andauernden Konflikts ([S/2026/161](https://www.justsecurity.org/wp-content/uploads/2026/03/US-Article-51-letter-Iran-11-March-2026.pdf)), ein Memo des State Department vom April sagt ausdrücklich, man stütze sich „nicht auf eine Theorie der Unmittelbarkeit“ ([State Department](https://www.state.gov/releases/office-of-the-legal-adviser/2026/04/operation-epic-fury-and-international-law/)). Kritiker halten dem entgegen, Trump selbst habe den Zwölftagekrieg im Juni 2025 für beendet erklärt ([Just Security](https://www.justsecurity.org/137097/state-department-epic-fury-international-law/)).
 
+Am 28. Dezember 2026 bombardierten die USA Lagerhallen im Hafen von Havanna, in denen nach ihren Angaben Drohnen gebaut wurden. Eine unmittelbare Bedrohung habe es nicht gegeben, sagten Regierungsvertreter laut zwei Quellen der CNN dem Kongress; schon der Besitz rechtfertige den Schlag ([CNN](https://lite.cnn.com/2026/12/28/politics/democrats-trump-cuba-strikes-congress)). Das geht über die Lehre von der Unmittelbarkeit hinaus, die Webster formuliert hatte. Das *Wall Street Journal* verteidigt den Schritt: Ein Präsident müsse nicht warten, „bis ein Feind den Finger am Abzug hat“ ([Focus, Pressestimmen](https://www.focus.de/politik/ausland/trump-muss-nicht-warten-bis-feind-den-finger-am-abzug-hat_177687a7-7eda-409b-b689-9d41823382c3.html)). UN-Generalsekretär Guterres nennt den Angriff einen Verstoß gegen das Völkerrecht. *(Stand 29. Dezember 2026, vor der Sitzung des Sicherheitsrats.)*
+
 **Die Stimmen**
 
 - **[[MONITOR — Irankrieg und das Ende des Völkerrechts#Ist der Angriff völkerrechtswidrig?|Kai Ambos]]:** Wer Gewalt anwendet, muss die Beweise liefern; für einen bevorstehenden Atomangriff gebe es keinen. Das Argument vom andauernden Konflikt sei das einzig halbwegs konstruierbare, und es trage nicht.
 - **[[Gilda con Arne 20 — Humanitäre Intervention im Iran & Boris Palmer#Was erlaubt das Völkerrecht?|Kai Ambos]]:** Anerkannt sind nur Selbstverteidigung gegen einen bewaffneten Angriff und ein Mandat des Sicherheitsrats; die humanitäre Intervention deckt die Staatenpraxis nicht.
 - **[[Herfried Münkler — Muss es Kriege geben#Frieden als Ursache des Krieges|Herfried Münkler]]:** Verschieben sich die Gewichte zwischen Mächten, entsteht die Logik des Präventivkriegs: jetzt handeln, sonst ist die Auseinandersetzung verloren; aber Kriege sind Entscheidungen, Gorbatschow wählte ihn nicht.
 - **[[Sternstunde Philosophie — Der Iran-Krieg und die Geopolitik der Gegenwart#Zwei Zwillingsbrüder|Cyrus Schayegh]]:** Seit 2003 eine Spirale: Was Teheran nach seiner Lesart im Prinzip defensiv meinte, kam in Israel als Bedrohung an; den Einstieg markiert der Faktencheck der Note als vereinfacht.
+- **[[Bert Hoffmann — Kuba unter dem Druck der USA#Darf man einen Schuppen voller Drohnen bombardieren?|Bert Hoffmann]]:** Dass Kuba die USA bedrohe, könne man konstruieren wie eine Bedrohung Russlands durch Litauen; die Drohnen nannte er nach dem Angriff einen Vorwand.
 
 > [!question] Die Reibung
 > Merz und das State Department sagen, es könne einen Zeitpunkt geben, an dem es zu spät ist. Chatham House sagt, genau deshalb lasse sich ein Präventivschlag nie im Nachhinein prüfen, und Osirak zeigt, dass der Schlag den Willen zur Bombe erst wecken kann. Münkler erinnert daran, dass die Logik des „jetzt oder nie“ eine Entscheidung bleibt. *Wer entscheidet, wann „zu spät“ ist, und woran erkennt man hinterher eine Gefahr, die durch den Schlag nie eintreten konnte?*
@@ -342,6 +345,7 @@ Die zweite Antwort sucht den Boden in der Wirtschaft. Sie hat Gewicht und Lücke
 | 27.12.2026 | [[Michael Kirby — Nordkorea und unser Dilemma#Nachbesprechung\|Michael Kirby — Nordkorea und unser Dilemma]] | *Wer setzt es durch?*: was aus den Empfehlungen der Nordkorea-Kommission wurde (OHCHR 2025, Abstimmung 16.12.2026) · *Wann ist es Völkermord?*: Kirby als Stimme |
 | 28.12.2026 | [[Zeitgeist/Ines Schwerdtner — Woran wir uns gewoehnt haben#Stumpft Wiederholung ab?\|Ines Schwerdtner — Woran wir uns gewöhnt haben]] | *Hilft es, den Bruch zu benennen?*: Wiederholung mildert das moralische Urteil (Effron 2022, Pillai u. a. 2023), Aussprechen beugt vor (Mattavelli & Effron 2026) · Schwerdtner als Stimme |
 | 28.12.2026 | [[Souleymane Bachir Diagne — Der Philosoph als Uebersetzer#Ein Recht, drei Wörter\|Souleymane Bachir Diagne — Der Philosoph als Übersetzer]] | *Worauf ruht es?*: das Wort „Recht“ auf Wolof, drei Wörter mit drei Bedeutungen, und die Erklärung von 1948 als Verhandlung · Diagne als Stimme |
+| 29.12.2026 | [[Bert Hoffmann — Kuba unter dem Druck der USA#Darf man einen Schuppen voller Drohnen bombardieren?\|Bert Hoffmann — Kuba unter dem Druck der USA]] | *Wann darf ein Staat zuerst schlagen?*: der US-Angriff auf Havanna vom 28.12.2026, Besitz statt Unmittelbarkeit (CNN), Finucane zur bisherigen US-Linie, das *Wall Street Journal* als Gegenstimme |
 
 ---
 

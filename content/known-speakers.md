@@ -162,6 +162,9 @@ tags: [meta]
 ## Nandini Jammi
 **Status:** ✓ Vollanalyse → [[DenkerVita/Nandini Jammi]]
 
+## Bert Hoffmann
+**Status:** ✓ Vollanalyse → [[DenkerVita/Bert Hoffmann]]
+
 ## Benjamin Andrae
 **Status:** ✓ Vollanalyse — [[DenkerVita/Benjamin Andrae]]
 

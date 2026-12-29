@@ -248,6 +248,10 @@ Gudrun Engel, Theveßens Kollegin von der ARD in Washington, erzählt vom Alltag
 
 Theveßen zählt auf, was per Notstand geschah. Die Nachbesprechung dort fragt, warum in den USA eine Unterschrift genügt, wo in Deutschland zwei Drittel des Bundestags nötig wären.
 
+### → [[Zeitgeist/Bert Hoffmann — Kuba unter dem Druck der USA#Um den Sieg gebracht|Bert Hoffmann — Kuba unter dem Druck der USA]]
+
+McKinleys Krieg gegen Spanien, von der anderen Küste erzählt: Nach der Darstellung des Politikwissenschaftlers Bert Hoffmann standen die Kubaner 1898 kurz vor dem eigenen Sieg, als die USA eingriffen und sich als Befreier feierten.
+
 ---
 
 ## Weiterdenken

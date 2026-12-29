@@ -718,6 +718,10 @@ Vance sagt, die Ära des Globalismus sei vorbei. Orain würde zustimmen und den 
 
 Putin und Lawrow beriefen sich in Doral auf die Erklärung, die Xi, Putin und Trump im November in Shenzhen unterzeichnet hatten. Keupp nannte Shenzhen eine Farce, viel Symbolik, wenig Substanz. Doral hatte mehr Widerspruch als Shenzhen und eine Erklärung, die über den Krieg schweigt; ob es mehr Substanz hatte, lässt sich an ihr nicht ablesen.
 
+### → [[Zeitgeist/Bert Hoffmann — Kuba unter dem Druck der USA#Für Sheraton, Hilton und Marriott|Bert Hoffmann — Kuba unter dem Druck der USA]]
+
+Sheinbaum und Lula sprachen beim Arbeitsessen die Lage auf Kuba an ([[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Claudia Sheinbaum|im Wortlaut]]). Der Politikwissenschaftler Bert Hoffmann beschreibt, wie die Ölsperre den Alltag trifft und warum kaum ein Land hilft. Dreizehn Tage nach dem Gipfel bombardierten die USA den Hafen von Havanna.
+
 ---
 
 ## Weiterdenken

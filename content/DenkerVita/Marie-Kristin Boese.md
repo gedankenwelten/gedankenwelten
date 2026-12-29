@@ -55,6 +55,7 @@ Für Venezuela hatte sie bis zum Mai 2026 in vier Jahren ein einziges Visum beko
 
 - [[DenkerVita/Gudrun Engel|Gudrun Engel]] — die beiden hängen an derselben Leitung. Boese sagt, sie reagiere derzeit viel auf das, was Trump macht ([▶ 43:25](https://www.youtube.com/watch?v=pW--yGuzszk&t=2605)); Engel rief sie einmal aus Washington an, weil sie glaubte, Haiti komme als Nächstes ([▶ 42:39](https://www.youtube.com/watch?v=pW--yGuzszk&t=2559)).
 - [[DenkerVita/Karim El-Gawhary|Karim El-Gawhary]] — er will Menschen ihre Geschichte erzählen lassen, statt sie nur als Masse zu zeigen. Boeses Film über Susy geht einen ähnlichen Weg; die Nähe ist unsere Beobachtung.
+- [[DenkerVita/Bert Hoffmann|Bert Hoffmann]] — Im November 2026 kamen beide im [Weltspiegel-Podcast](https://www.youtube.com/watch?v=kXm_hQjDBJU) über Kuba zu Wort. Der Forscher war in jenem Monat selbst auf der Insel, ihr hatte Havanna 2026 zwei Anträge abgelehnt.
 
 ## Gedankenwelten-Notes
 

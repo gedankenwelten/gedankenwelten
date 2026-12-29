@@ -286,6 +286,10 @@ Die Gegenstimme: Der Journalist Kamran Safiarian nennt Verhandlungen mit dem ira
 
 Kirby befürwortete 2016 die verschärften Sanktionen gegen Nordkorea. Das Panorama führt eine Studie an, nach der Sanktionen die Lage der Menschenrechte im betroffenen Land eher verschlechtern, breite mehr als gezielte ([Peksen 2009](https://doi.org/10.1177/0022343308098404), Daten bis 2000). Über Nordkorea sagt es dabei nichts; das UN-Menschenrechtsbüro sieht dort 2025 einen Anteil der Sanktionen am Hunger.
 
+### → [[Zeitgeist/Bert Hoffmann — Kuba unter dem Druck der USA#Um den Sieg gebracht|Bert Hoffmann — Kuba unter dem Druck der USA]]
+
+Ginsburg fragt, wie man einem Regime glaubhaft zusagt, dass niemand es stürzen will. Kuba bekam 1962 die Zusage, dass die USA nicht angreifen, sie wurde nie als Vertrag unterschrieben. Im Dezember 2026 fielen amerikanische Bomben auf Havanna. Was Pjöngjang daraus liest, wissen wir nicht.
+
 ---
 
 ## Weiterdenken

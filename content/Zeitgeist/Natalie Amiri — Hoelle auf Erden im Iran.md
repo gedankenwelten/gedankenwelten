@@ -265,6 +265,10 @@ Noch dichter verschlossen ist Nordkorea. Dort bleiben vor allem die Aussagen der
 
 Zur selben Zeit in Washington kommt der Iran-Kenner Karim Sadjadpour zu Amiris Eindruck: Wer gegen das Regime war, hat sich auch im Krieg nicht dahinter gestellt. Auch er sagt dazu, dass es keine verlässlichen Umfragen gibt.
 
+### → [[Zeitgeist/Bert Hoffmann — Kuba unter dem Druck der USA#Prag und Panama|Bert Hoffmann — Kuba unter dem Druck der USA]]
+
+Amiri will den wirtschaftlichen Druck aufrechterhalten. Der Politikwissenschaftler Bert Hoffmann beschreibt auf Kuba, was ein solcher Druck bisher bewirkt hat: Not, eine neue Abhängigkeit von den USA und „ein resigniertes Abwarten“. Es sind verschiedene Länder, die Gegenüberstellung ist unsere.
+
 ---
 
 ## Weiterdenken

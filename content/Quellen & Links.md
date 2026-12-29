@@ -6,6 +6,17 @@ tags:
   - links
 ---
 
+## Bert Hoffmann — Kuba unter dem Druck der USA
+
+| | |
+|---|---|
+| **Gespräch** | [Jung & Naiv, Folge 848](https://www.youtube.com/watch?v=caDZqRVOzV8) (01.09.2026, 3:02 Std.) |
+| **Am Tag des Angriffs** | [Deutschlandfunk](https://www.deutschlandfunk.de/kuba-usa-greifen-ziele-an-interview-mit-prof-bert-hoffmann-giga-institut-100.html) · [NDR Info](https://www.ndr.de/nachrichten/info/kuba-experte-hoffmann-militaerschlaege-schweissen-elite-zusammen,audio-3681642.html) (28.12.2026) · [Torsten Heinrich, Militär & Geschichte](https://www.youtube.com/watch?v=LH28o4HeJrM) (28.12.2026) |
+| **Forschung** | [Hansing & Hoffmann 2020](https://doi.org/10.1017/lap.2019.59) · [Escribà-Folch & Wright 2010](https://doi.org/10.1111/j.1468-2478.2010.00590.x) · [Grauvogel & von Soest 2014](https://doi.org/10.1111/1475-6765.12065) · [Rodríguez u. a. 2025](https://doi.org/10.1016/s2214-109x(25)00189-5) · [CEPR 2026](https://cepr.net/publications/us-sanctions-and-the-sharp-rise-in-infant-mortality-in-cuba/) |
+| **Notiz** | [[Zeitgeist/Bert Hoffmann — Kuba unter dem Druck der USA]] |
+| **DenkerVita** | [[DenkerVita/Bert Hoffmann]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Hoffmann_Kuba_JungNaiv848_Transkript.txt` |
+
 ## Clare Carlisle — Spinozas Religion
 
 | | |

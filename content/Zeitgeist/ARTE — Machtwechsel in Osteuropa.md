@@ -321,6 +321,10 @@ Die stärkste Gegenstimme zu Brahos Satz vom Bleiben. Blom spricht von Ländern 
 
 Peikrishvili rechnet als alleinerziehende Mutter aus, was der Protest sie kosten könnte, und sieht keinen anderen Weg als zu gehen. Kalesnikava zerriss 2020 an der Grenze ihren Pass, um in Belarus zu bleiben, und saß mehr als fünf Jahre in Haft. Beide stehen für die Rechnung, die ein Regime jedem Einzelnen aufmacht; gleichsetzen wollen wir die Lagen damit nicht, „Diktatur“ ist Peikrishvilis Wort für Georgien.
 
+### → [[Zeitgeist/Bert Hoffmann — Kuba unter dem Druck der USA#Ein Apparat ohne Gesicht|Bert Hoffmann — Kuba unter dem Druck der USA]]
+
+Auf Kuba war das Auswandern für sehr viele das Ventil, sagt der Politikwissenschaftler Bert Hoffmann. Nach den Protesten von 2021 gingen die meisten Prominenten ins Ausland, ins Gefängnis kamen die Namenlosen.
+
 ---
 
 ## Weiterdenken

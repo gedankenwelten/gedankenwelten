@@ -548,6 +548,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## H
 
+**[[DenkerVita/Bert Hoffmann|Bert Hoffmann]]** — Politikwissenschaftler (* 1966, Berlin), GIGA Hamburg und Honorarprofessor der FU Berlin; erforscht seit den Neunzigern Kuba: warum die Revolution Fidel überlebte und wie die Ungleichheit nach Hautfarbe zurückkehrt
+
 **[[DenkerVita/Martin Heidegger|Martin Heidegger]]** — Philosoph (1889–1976) aus Meßkirch, Assistent Husserls, Lehrer von Arendt, Gadamer, Jonas und Marcuse; die Frage nach dem Sein, Dasein, das Man, die Technik als Ge-stell; 1933 Rektor in Freiburg und Eintritt in die NSDAP; *Sein und Zeit* (1927)
 
 **[[DenkerVita/Robert Habeck|Robert Habeck]]** — Schriftsteller und Politiker der Grünen (* 1969), Vizekanzler von 2021 bis 2025, heute an der Copenhagen Business School; meint, eine Demokratie ohne Begriff von Zukunft könne nicht überleben

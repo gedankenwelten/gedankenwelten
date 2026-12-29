@@ -100,6 +100,7 @@ Heinrich nennt sich „liberal bzw. libertär“ und sagt, er denke offen „pro
 - [[Torsten Heinrich — Ukraine bewusst geopfert]] — Kurzanalyse (Mai 2026): Eskalationsmanagement statt Strategie, Biden-Dilemma, Bundeswehr-Grenzen, Scholz' Rolle
 - [[Torsten Heinrich — Die NATO-Luege und wie aus Funken Rechtfertigung wird]] — Ausschnitt aus dem {ungeskriptet}-Gespräch vom April, veröffentlicht im August 2026: das prorussische Argumentset durchgeprüft — NATO-Osterweiterung ohne Vertrag, Kosovo als eingeräumtes Gegenargument, Halbwahrheit und Whataboutism als Verfahren, Maidan als Revolution mit folgendem Staatsstreich
 - [[Wertewesten — Eiserner Besen oder bessere Argumente]] — Methodenstreit mit Co-Host Mark Reicher (Juni 2026): Reicher will Kreml-nahe Stimmen „mit eisernem Besen" aus dem öffentlich finanzierten Raum kehren, Heinrich hält dagegen
+- [[Bert Hoffmann — Kuba unter dem Druck der USA#Stürzt Hunger ein Regime?|Bert Hoffmann — Kuba unter dem Druck der USA]] — Heinrich als zweite Stimme (Dezember 2026): warum in Havanna niemand bereitsteht, der übernehmen könnte, und was der Präzedenzfall für China und Russland bedeutet
 
 **Er kommt außerdem vor in:** [[Panorama/Wie umgehen mit Russland|Wie umgehen mit Russland?]] — als Stimme an mehreren Fragen.
 

@@ -290,6 +290,10 @@ Heinrich warnt, der Verweis auf eigene Verfehlungen diene oft dazu, dem Gegenüb
 
 Beide Nachbesprechungen führen dorthin, zur Frage, ob es hilft, den Bruch zu benennen.
 
+### → [[Zeitgeist/Bert Hoffmann — Kuba unter dem Druck der USA#Für Sheraton, Hilton und Marriott|Bert Hoffmann — Kuba unter dem Druck der USA]]
+
+Ein Fall, der in Jungs Sammlung passt, von ihm selbst erfragt. Außenminister Wadephul sah vor Kuba „keine Blockade dieser Art“. Der Kuba-Forscher Bert Hoffmann versteht die Rücksicht auf Washington, das Leugnen versteht er nicht.
+
 ---
 
 ## Weiterdenken

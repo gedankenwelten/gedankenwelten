@@ -28,6 +28,10 @@ Die Gedankenwelten (luc)
 >
 > Ein Parteigründer will die Macht dem Los anvertrauen. Dass sich auch Reichtum gerechter verteilen lässt, glaubt er nicht. Vier Stunden Jung & Naiv über Aristokratie, Hinterzimmer und eine Demokratie, die es seiner Meinung nach nie gab.
 
+> **29.12.** — [[Zeitgeist/Bert Hoffmann — Kuba unter dem Druck der USA|Bert Hoffmann — Kuba unter dem Druck der USA]]
+>
+> Zwei Stunden Strom am Tag, und der Diesel kommt aus Houston. Bert Hoffmann erzählt, wie der Druck der USA Kuba die Luft nimmt und es zugleich von ihnen abhängig macht, und warum daraus bisher keine Revolte wurde.
+
 > **28.12.** — [[Zeitgeist/Ines Schwerdtner — Woran wir uns gewoehnt haben|Ines Schwerdtner — Woran wir uns gewöhnt haben]]
 >
 > Ines Schwerdtner sucht im Jahr 2026 nach Brüchen und findet Gewöhnung. Zum Schluss liest sie einen Text vor, der Bilanzen zum Jahreswechsel hasst: Antonio Gramsci über Neujahr.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Israels große Sender zeigten das Leid in Gaza kaum, auch ohne Verbot. Die Journalistin Anat Saragusti nennt es Selbstzensur und erzählt, wovor die Redaktionen sich schützen.
 
-> **28.12.** — [[Zeitgeist/Zhao Tingyang, Forst und Williams — Tianxia und die Bedeutungen der Demokratie|Zhao Tingyang, Forst und Williams — Tianxia und die Bedeutungen der Demokratie]]
->
-> Zhao Tingyang will die Politik bei der Welt beginnen lassen statt beim Einzelnen. Rainer Forst fragt, wer dann entscheidet und wem diese Welt Rechenschaft schuldet.
-
-> → *86 weitere in* [[Zeitgeist]]
+> → *87 weitere in* [[Zeitgeist]]
 
 ### Denker
 
@@ -76,6 +76,10 @@ Die Gedankenwelten (luc)
 >
 > Beginnt Großzügigkeit, wo der Anspruch endet, und wer kann sie sich leisten? Vier offene Fragen nach der Lüneburger Utopie-Konferenz 2026, und die Stimmen, die sich an ihnen reiben.
 
+> **29.12.** — [[Panorama/Was kann das Voelkerrecht|Was kann das Völkerrecht?]]
+>
+> Klare Normen, kaum Vollstreckung, ein Gericht, das seine eigenen Richter nicht schützen kann. Acht offene Fragen: Schreckt das Völkerrecht ab, ist es Siegerjustiz, wer setzt es durch, wann ist es Völkermord, lässt er sich verhüten, hilft es, den Bruch zu benennen, wann darf ein Staat zuerst schlagen, und worauf ruht es?
+
 > **28.12.** — [[Panorama/Wirkt Protest|Wirkt Protest?]]
 >
 > Wer laut wird, wird gehört, aber nicht unbedingt verstanden. Drei offene Fragen dazu, was Protest bewirkt: die Straße, die Störung und die Gewalt, mit dem Stand der Forschung und den Stimmen, die sich daran reiben.
@@ -87,10 +91,6 @@ Die Gedankenwelten (luc)
 > **28.12.** — [[Panorama/Wie werden gewoehnliche Menschen zu Taetern|Wie werden gewöhnliche Menschen zu Tätern?]]
 >
 > Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
-
-> **28.12.** — [[Panorama/Was macht die KI aus unserem Denken|Was macht die KI aus unserem Denken?]]
->
-> Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben.
 
 > → *31 weitere in* [[Panorama]]
 

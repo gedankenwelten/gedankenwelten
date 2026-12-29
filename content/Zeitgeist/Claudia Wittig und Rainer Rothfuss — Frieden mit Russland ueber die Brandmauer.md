@@ -453,6 +453,10 @@ Theveßen nennt die Forderung, Rüstungsausgaben zu streichen, „Selbstmord aus
 
 Die Gegenrichtung: Drei ZDF-Korrespondenten halten Stärke für die Voraussetzung jeder Verhandlung und streiten nur über die Reihenfolge. Röller beschreibt Oppositionen in vielen Ländern, die „verhandelt doch mit Putin“ fordern.
 
+### → [[Zeitgeist/Bert Hoffmann — Kuba unter dem Druck der USA#Stürzt Hunger ein Regime?|Bert Hoffmann — Kuba unter dem Druck der USA]]
+
+Der Kuba-Forscher Bert Hoffmann nennt die Politik der USA gegen Kuba verbrecherisch und zugleich vieles an der Krise hausgemacht. Er stellt die Ölsperre neben Russlands Angriffe auf die ukrainische Energieversorgung, ein Vergleich, den an diesem Abend niemand zog. Die Nachbesprechung dort ordnet auch die Studie ein, auf die Rothfuß sich beruft.
+
 ---
 
 ## Weiterdenken
