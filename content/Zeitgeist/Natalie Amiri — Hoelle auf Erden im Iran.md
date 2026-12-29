@@ -220,6 +220,10 @@ Beide Lager haben ein Argument: Das Telefon erreicht eine Zufallsauswahl, aber d
 
 Die Spur verfolgt, was Amiri im April als offene Frage stehen ließ: ob der Krieg das Regime bricht oder härtet.
 
+### → [[Gilda con Arne 20 — Humanitäre Intervention im Iran & Boris Palmer#Was Gilda aus dem Iran hört|Gilda con Arne 20 — Was Gilda aus dem Iran hört]]
+
+Gilda Sahebi gibt wieder, was Menschen im Iran ihr vor dem Krieg sagten. Der Völkerrechtler Kai Ambos hält dagegen, solche Stimmen ließen sich kaum überprüfen. Das ist die Frage, mit der sich hier die Nachbesprechung beschäftigt.
+
 ### → [[Diba Mirzaei — Irankrieg & Geschichte (Jung & Naiv 815)]]
 
 Mirzaei liefert den historischen Unterbau (Schah, Revolution, Interventionsgeschichte), Amiri die Innensicht ihrer Kontakte. Beide sprechen aus der Nähe von außen: Mirzaei aus der Diaspora, Amiri als Reporterin, die nicht mehr einreisen darf.

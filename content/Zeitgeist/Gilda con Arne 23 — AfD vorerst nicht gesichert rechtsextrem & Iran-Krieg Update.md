@@ -135,7 +135,7 @@ Ein neues Fundament soll das Gutachten der GFF legen, ein unabhängiges, wissens
 ## Teil 2: Iran-Krieg — Tag 4 Update
 
 > [!warning] Zeitkontext
-> Aufgenommen am **Dienstag, 3. März 2026**, am späten Nachmittag, dem vierten Kriegstag; die Angriffe begannen am Samstag, dem 28. Februar. Zur Vorgeschichte: In [[Zeitgeist/Gilda con Arne 20 — Humanitäre Intervention im Iran & Boris Palmer|GCA #20]], vor Kriegsbeginn, sprachen die beiden mit Kai Ambos über Völkerrecht und humanitäre Intervention, damals noch hypothetisch. Was danach kam, steht unter [[#Was seither geschah|Was seither geschah]].
+> Aufgenommen am **Dienstag, 3. März 2026**, am späten Nachmittag, dem vierten Kriegstag; die Angriffe begannen am Samstag, dem 28. Februar. Zur Vorgeschichte: In [[Zeitgeist/Gilda con Arne 20 — Humanitäre Intervention im Iran & Boris Palmer|GCA #20]], vor Kriegsbeginn, sprach Gilda mit Kai Ambos über Völkerrecht und humanitäre Intervention, damals noch hypothetisch. Was danach kam, steht unter [[#Was seither geschah|Was seither geschah]].
 
 ### Was in den ersten Tagen passierte
 

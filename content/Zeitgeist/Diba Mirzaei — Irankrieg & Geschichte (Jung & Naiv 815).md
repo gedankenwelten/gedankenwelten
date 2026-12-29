@@ -298,7 +298,7 @@ Mirzaeis Kriegsanalyse berührt Münklers Fragen nach Kriegslogik und postherois
 
 ### → [[Gilda con Arne 20 — Humanitäre Intervention im Iran & Boris Palmer]]
 
-Iran-Krieg und Völkerrechtsfragen
+Vor dem Krieg fragte der Völkerrechtler Kai Ambos, wer die iranische Opposition vertritt, und nannte den Sohn des Schahs. Mirzaeis drei Fragen an Pahlavi setzen an derselben Stelle an.
 
 - [[Gilda con Arne 23 — AfD vorerst nicht gesichert rechtsextrem & Iran-Krieg Update]]
 

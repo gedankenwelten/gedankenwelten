@@ -208,7 +208,7 @@ Ergänzt den Testfall des Panels — den Irankrieg — um die geopolitische Tief
 
 ### → [[Gilda con Arne 20 — Humanitäre Intervention im Iran & Boris Palmer]]
 
-Direkte Fortsetzung der Frage nach der Rechtfertigung des Iran-Angriffs: Gilda con Arne verhandelt die „humanitäre Intervention" als Legitimationsfigur, die Ambos hier präzise zerlegt — *dass* der Krieg begonnen wurde, ist Tatsache, *ob* gerechtfertigt, die zweite Frage. Beide entlarven das Vermengen dieser Ebenen.
+Derselbe Kai Ambos, bevor der Krieg begann. Dort erklärt er, warum das Recht eine „humanitäre Intervention“ im Iran nicht deckt, und nennt das Land trotzdem einen Grenzfall. Hier, nach dem Angriff, geht es ihm um das Schweigen der Bundesregierung.
 
 ### → [[Diba Mirzaei — Irankrieg & Geschichte (Jung & Naiv 815)]]
 

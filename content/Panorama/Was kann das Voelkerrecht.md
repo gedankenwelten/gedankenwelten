@@ -145,7 +145,7 @@ Wie weit ein Befund ohne Durchsetzung trägt, zeigt Nordkorea. 2014 stellte eine
 - **[[Helen Keller — Voelkerrecht zahnloser Tiger#Der UN-Sicherheitsrat Machtarchitektur von 1945|Helen Keller]]:** Die Vetomächte blockieren jede Reform; die afrikanischen Staaten gehören an den Tisch, das große Problem sind aber nicht sie, sondern die Vetomächte.
 - **[[Elmar Thevessen - Die neue Weltunordnung#Die Chance der Mittelmächte|Elmar Theveßen]]:** Renovieren statt zerstören, mit Europa und den Mittelmächten von Südafrika bis Indien.
 
-- **[[Gilda con Arne 20 — Humanitäre Intervention im Iran & Boris Palmer#Ist der UN-Sicherheitsrat noch etwas wert?|Kai Ambos]]:** Der Weg über die Generalversammlung existiert, ist aber durch die Polarisierung über Gaza selbst blockiert.
+- **[[Gilda con Arne 20 — Humanitäre Intervention im Iran & Boris Palmer#Ist der UN-Sicherheitsrat noch etwas wert?|Kai Ambos]]:** Ist der Rat blockiert, bleibt der Weg über die Generalversammlung; die Polarisierung über Gaza mache ihn schwer, und seine Gesprächspartnerin Gilda Sahebi glaubt an keine Mehrheit.
 - **[[MONITOR — Irankrieg und das Ende des Völkerrechts#Ist das Völkerrecht am Ende?|Kai Ambos]]:** Neu sei eine Regierung, die sich gar nicht mehr rechtfertigen will; diese Art von Missachtung können sich nur die USA und China leisten, und am Ende sei das Völkerrecht darum nicht.
 - **[[Helen Keller — Voelkerrecht zahnloser Tiger#Zivilgesellschaft als Hoffnungsträger und Angriffsziel|Helen Keller]]:** Teilt die Hoffnung des Strafrechtlers Christoph Safferling, ohne die Forderungen vieler NGOs wäre der Strafgerichtshof wohl nicht möglich gewesen: Die Zivilgesellschaft sei seit dem Zweiten Weltkrieg enorm gewachsen.
 
@@ -346,6 +346,7 @@ Die zweite Antwort sucht den Boden in der Wirtschaft. Sie hat Gewicht und Lücke
 | 28.12.2026 | [[Zeitgeist/Ines Schwerdtner — Woran wir uns gewoehnt haben#Stumpft Wiederholung ab?\|Ines Schwerdtner — Woran wir uns gewöhnt haben]] | *Hilft es, den Bruch zu benennen?*: Wiederholung mildert das moralische Urteil (Effron 2022, Pillai u. a. 2023), Aussprechen beugt vor (Mattavelli & Effron 2026) · Schwerdtner als Stimme |
 | 28.12.2026 | [[Souleymane Bachir Diagne — Der Philosoph als Uebersetzer#Ein Recht, drei Wörter\|Souleymane Bachir Diagne — Der Philosoph als Übersetzer]] | *Worauf ruht es?*: das Wort „Recht“ auf Wolof, drei Wörter mit drei Bedeutungen, und die Erklärung von 1948 als Verhandlung · Diagne als Stimme |
 | 29.12.2026 | [[Bert Hoffmann — Kuba unter dem Druck der USA#Darf man einen Schuppen voller Drohnen bombardieren?\|Bert Hoffmann — Kuba unter dem Druck der USA]] | *Wann darf ein Staat zuerst schlagen?*: der US-Angriff auf Havanna vom 28.12.2026, Besitz statt Unmittelbarkeit (CNN), Finucane zur bisherigen US-Linie, das *Wall Street Journal* als Gegenstimme |
+| 29.12.2026 | [[Gilda con Arne 20 — Humanitäre Intervention im Iran & Boris Palmer#Wie oft gehorchen Staaten einem Gericht ohne Polizei?\|Gilda con Arne 20 — Humanitäre Intervention im Iran]] | *Wer setzt es durch?*: wie oft Urteile des IGH befolgt werden (Ginsburg & McAdams 2004: 68 Prozent, bei Grenzen 18 von 21, bei Gewalt 2 von 5; Posner & Yoo 2005), Eilanordnungen (Alexianu 2023), Nicaragua 1986 |
 
 ---
 

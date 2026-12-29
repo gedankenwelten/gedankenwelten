@@ -277,7 +277,7 @@ Heinisch analysiert Trumps innenpolitischen Verlust durch den Iran-Krieg; Lange 
 Münkler: Kriege entstehen, wenn kein Ordnungshüter funktioniert. Lange zeigt, wie der Ordnungshüter USA (Trump) selbst zum Unkalkulierbaren wird — und andere Akteure (Russland, Iran) das gezielt ausnutzen.
 
 ### → [[Zeitgeist/Gilda con Arne 20 — Humanitäre Intervention im Iran & Boris Palmer|Gilda con Arne 20 — Humanitäre Intervention im Iran & Boris Palmer]]
-GCA 20 behandelt dieselbe frühe Phase des Iran-Kriegs. Langes tiefere militärische Analyse (Area Denial, Kish-Insel) ergänzt die politische Rahmung von GCA 20.
+GCA 20 entstand gut zwei Wochen vor dem Krieg und fragt, ob das Völkerrecht ein Eingreifen erlauben würde. Lange beschreibt, was daraus militärisch wurde.
 
 ### → [[Zeitgeist/Gilda con Arne 23 — AfD vorerst nicht gesichert rechtsextrem & Iran-Krieg Update|Gilda con Arne 23 — AfD vorerst nicht gesichert rechtsextrem & Iran-Krieg Update]]
 Aktueller Iran-Status im GCA-Podcast — thematische Verbindung. GCA 23 liefert politisch-medialen Kontext, Lange die strategische Tiefenanalyse.
