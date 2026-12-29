@@ -338,5 +338,5 @@ Die Gespräche hinter der zweiten Zählung: Kleffner leitete eine der Beratungss
 > [!question] Was Sokrates vielleicht gefragt hätte
 > - Wenn die Gesamtzahl seit Jahren um 4.000 pendelt und darunter die Bereiche gegeneinander wandern: *Gibt es so etwas wie eine Menge Gewalt aus Überzeugung, die sich nur ihr jeweiliges Motiv sucht?*
 > - Die Spur zählt, was die Polizei einordnet. *Was würde sich ändern, wenn nicht die Polizei, sondern die Betroffenen entschieden, ob ein Angriff politisch war?*
-> - Ein Brandanschlag auf einen Kabelschacht und ein Faustschlag gegen einen Jugendlichen zählen beide als eine Gewalttat. *Ist eine Spur, die beides gleich zählt, gerecht, oder gerade deshalb ehrlich?*
+> - Ein Brandanschlag auf eine Kabelbrücke und ein Faustschlag gegen einen Jugendlichen zählen beide als eine Gewalttat. *Ist eine Spur, die beides gleich zählt, gerecht, oder gerade deshalb ehrlich?*
 > - Wer 2029 „zugenommen“ liest, wird fragen, wessen Gewalt. *Kann eine Zahl, die alle Lager gleich behandelt, in einer polarisierten Öffentlichkeit überhaupt gleich gelesen werden?*

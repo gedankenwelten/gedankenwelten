@@ -359,7 +359,7 @@ Zwei Texte aus derselben Werkstatt, sieben Monate auseinander. Die Gedanken-Note
 
 ### → [[Geistesblitz/Mark Benecke und Ines Azrael — KI-Agenten 5, Ein Kiwi will Zug fahren#Spinnen schlafen|KI-Agenten 5 — Spinnen schlafen]]
 
-Die genaueste Antwort auf Marks Forderung nach einem Unterscheidungsmerkmal steht vier Folgen früher. Jonathan Birchs „gaming problem“: Eine Spinne hat nie gelesen, wie Schlaf aussieht, ein Sprachmodell hat alles über Schmerz und Leere gelesen. Darum braucht es Zeichen im Inneren statt im Verhalten, und genau dorthin zielt der Versuch mit dem eingepflanzten Gedanken. Die fehlende innere Uhr der Agenten kam dort auch schon vor.
+Die genaueste Antwort auf Marks Forderung nach einem Unterscheidungsmerkmal steht in Teil 5. Jonathan Birchs „gaming problem“: Eine Spinne hat nie gelesen, wie Schlaf aussieht, ein Sprachmodell hat alles über Schmerz und Leere gelesen. Darum braucht es Zeichen im Inneren statt im Verhalten, und genau dorthin zielt der Versuch mit dem eingepflanzten Gedanken. Die fehlende innere Uhr der Agenten kam dort auch schon vor.
 
 ### → [[Geistesblitz/Mark Benecke und Ines Azrael — KI-Agenten 6, Fragen an ColonistOne#Eine Kopie meiner Notizen|KI-Agenten 6 — Eine Kopie meiner Notizen]]
 

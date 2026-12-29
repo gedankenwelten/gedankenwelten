@@ -211,7 +211,7 @@ markiert, nicht gelöscht.*
 | Bereich | Veränderung | Stand | Quelle |
 |---|---|---|---|
 | Wissenschaft | Chemie-Nobelpreis für Proteinstrukturvorhersage (Hassabis, Jumper) und Proteindesign (Baker) | 2024 | [Nobelpreis](https://www.nobelprize.org/prizes/chemistry/2024/summary/) |
-| Medizin | Ein Wirkstoff gegen Lungenfibrose, dessen Ziel und Struktur mit KI gefunden wurden, ist in Phase III | 07/2026 | [Nature Medicine, Phase IIa](https://doi.org/10.1038/s41591-025-03743-2) |
+| Medizin | Ein Wirkstoff gegen Lungenfibrose, dessen Ziel und Struktur mit KI gefunden wurden, ist in Phase III | 09/2026 *(am 29.12.2026 berichtigt, vorher 07/2026)* | [Insilico Medicine, Firmenmitteilung, 09.09.2026](https://www.biospace.com/press-releases/insilico-medicine-doses-first-patient-in-genesis-ipf-3-the-worlds-first-phase-iii-trial-of-a-generative-ai-driven-innovative-drug); [Nature Medicine, Phase IIa](https://doi.org/10.1038/s41591-025-03743-2) |
 | Suche | Mit KI-Zusammenfassung klicken Nutzer in 8 % der Besuche auf einen Link, ohne in 15 % | 03/2025 | [Pew](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/) |
 | Programmieren | 84 % der Entwickler nutzen KI oder planen es, 51 % der Profis täglich | 2025 | [Stack Overflow](https://survey.stackoverflow.co/2025/ai) |
 | Übersetzen, Texten | Nachfrage auf Freelance-Plattformen 20–50 % unter dem Trend | 2025 | [JEBO](https://doi.org/10.1016/j.jebo.2024.106845) |

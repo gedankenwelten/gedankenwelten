@@ -280,7 +280,7 @@ Prainsacks Opa-Argument, warum Asylsuchende zum Arzt dürfen, wenn der Opa so la
 
 ### → [[Denker/Ulrike Herrmann — Technisch moeglich oekonomisch unbezahlbar|Ulrike Herrmann — Technisch möglich, ökonomisch unbezahlbar]]
 
-Die stärkste Gegenstimme zu „Wie wird der Kuchen größer?". Für Herrmann ist das Schrumpfen Thermodynamik in Euro, keine Frage der Rahmung. Ihr Vorbild ist die britische Kriegswirtschaft, deren Akzeptanz aus der Gleichheit der Rationierung kam: Arm und Reich bekamen dasselbe. Prainsack und Göpel antworten, indem sie den Kuchen umdefinieren, Zeit und Sicherheit statt Besitz; Herrmann erwartet einen Kuchen, der materiell kleiner wird, und ihr Modell zeigt, worauf Solidarität dann ruht: auf der gleichen Ration.
+Die stärkste Gegenstimme zu „Wie wird der Kuchen größer?". Für Herrmann ist das Schrumpfen Thermodynamik in Euro, keine Frage der Rahmung. Ihr Vorbild ist die britische Kriegswirtschaft, in der Arm und Reich bei den Gütern auf Marken dasselbe bekamen; sie sei von der Gesellschaft getragen worden. Prainsack und Göpel antworten, indem sie den Kuchen umdefinieren, Zeit und Sicherheit statt Besitz; Herrmann erwartet einen Kuchen, der materiell kleiner wird, und ihr Modell zeigt, worauf Solidarität dann ruht: auf der gleichen Ration.
 
 ### → [[Zeitgeist/Henrike von Scheliha und Aladin El-Mafaalani — Minderheitenschutz fuer Kinder|Henrike von Scheliha und Aladin El-Mafaalani — Minderheitenschutz für Kinder?]]
 

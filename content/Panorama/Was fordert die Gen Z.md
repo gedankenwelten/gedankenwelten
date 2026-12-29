@@ -482,7 +482,7 @@ und hält das Klimaschutzprogramm 2026 für ungeeignet
 | **CO₂-Preis** 2027 eingefroren (55–65 €/t), weil der EU-Emissionshandel für Gebäude und Verkehr auf 2028 verschoben ist | beschlossen | [Bundestag](https://www.bundestag.de/dokumente/textarchiv/2026/kw42-de-brennstoffemissionshandelsgesetz-1223608) |
 | **Klimageld** | abgelehnt (März 2026) | [Bundestag](https://www.bundestag.de/dokumente/textarchiv/2026/kw12-de-klimageld-1151818) |
 | **Klima- und Transformationsfonds** 2027: 38,9 Mrd. €, ein großer Teil für Strompreishilfen der Industrie | Entwurf | [hib 646/2026](https://www.bundestag.de/presse/hib/kurzmeldungen-1205230) |
-| **Verbrenner-Aus** der EU wird gelockert (minus 90 bis 95 % statt 100 % bis 2035) | Der Umweltausschuss des EU-Parlaments stimmte Anfang November für minus 87,5 %, mit Gutschriften für kohlenstoffarmen Stahl aus der EU bis minus 95 % (48 zu 30 Stimmen). Im Dezember stimmt das Plenum über das Verhandlungsmandat ab, danach verhandeln Parlament und Mitgliedstaaten | [autohaus.de](https://www.autohaus.de/nachrichten/autohersteller/verbrenner-aus-erste-abstimmungen-im-parlament-3924941), [EU-Parlament](https://www.europarl.europa.eu/news/en/press-room/20261103IPR48613/co2-emissions-adjusted-targets-more-incentives-for-clean-vehicles) |
+| **Verbrenner-Aus** der EU soll gelockert werden (minus 90 bis 95 % statt 100 % bis 2035) | Das EU-Parlament stimmte am 15. Dezember für minus 95 %, davon bis zu 7,5 Punkte über Gutschriften für kohlenstoffarmen Stahl aus der EU (363 zu 189 Stimmen). Die Mitgliedstaaten konnten sich vor Weihnachten nicht einigen und verhandeln 2027 weiter; bis dahin gelten die 100 % (Stand 29.12.2026) | [EU-Parlament](https://www.europarl.europa.eu/news/en/press-room/20261210IPR49328/revised-co2-emission-targets-and-more-incentives-for-cleaner-cars), [Handelsblatt](https://www.handelsblatt.com/politik/international/verbrenner-aus-eu-vertagt-einigung-zum-autopaket-ins-naechste-jahr/100279432.html) |
 
 **Die Einwände.** Hier reibt sich die Forderung an einer anderen. Energie ist ohnehin 12 Prozent teurer als vor
 einem Jahr, und ein steigender CO₂-Preis träfe ohne Ausgleich gerade die jungen und ärmeren Haushalte, die
@@ -584,7 +584,7 @@ Wie sie wirkt, ist kaum untersucht.
 | Keine Wehrpflicht | Dienst bleibt freiwillig | Fragebogen und Musterung Pflicht | Bedarfswehrpflicht, falls Ziele verfehlt (Ziel 2026 im Oktober übertroffen) |
 | Stopp der Aufrüstung | — | Verteidigungsetat auf Höchststand (139,4 Mrd. €, beschlossen) | — |
 | Grundrechte | — | — | IP-Speicherung, Gesichtsabgleich, Analyseplattformen, Chatkontrolle (Dauerregel), Altersgrenze für soziale Medien (alle ohne Beschluss seit 02.11.) |
-| Klimaschutz | Klimaschutzprogramm (als ungenügend bewertet) | Klimageld abgelehnt, Heizungsgesetz zurückgebaut, CO₂-Preis eingefroren | Verbrenner-Aus (Ausschuss: minus 87,5 %, Plenum im Dezember), Nachsteuern nach dem Klimaschutzgesetz |
+| Klimaschutz | Klimaschutzprogramm (als ungenügend bewertet) | Klimageld abgelehnt, Heizungsgesetz zurückgebaut, CO₂-Preis eingefroren | Verbrenner-Aus (Parlament für minus 95 % samt Stahl-Gutschriften, Mitgliedstaaten uneins), Nachsteuern nach dem Klimaschutzgesetz |
 | Mitbestimmen | Dialogangebot, Kinder- und Jugendgipfel (beratend, 03.–05.12.) | — | Mitentscheiden, Beteiligung der Protestinitiativen |
 
 ---

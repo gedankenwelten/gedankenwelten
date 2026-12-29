@@ -58,8 +58,8 @@ Um die pathologischen Größenordnungen begreifbar zu machen, stapelt man Euro-M
 **Politische Konsequenz**: Wenn unsere kognitiven Grenzen überschritten sind, verliert die Demokratie die Kontrolle. Wir rechnen unbewusst nach dem "Man-ist-ja-selbst-die-Norm"-Prinzip und unterschätzen Ungleichheit systematisch.
 
 ### 3. Erbschaft schlägt Leistung — dynastische Persistenz über 100+ Jahre
-- 75% der deutschen Milliardärsvermögen gehen auf Erbschaften zurück (weltweit einzigartig hoch)
-- Studie von Daria Tisch: Von Personen auf deutschen Reichenlisten vor 100 Jahren sind **mindestens 1/3, wahrscheinlich eher 1/2** heute noch vertreten — trotz zwei Weltkriegen, Hyperinflation, politischen Umwälzungen
+- Rund 75 % der deutschen Milliardärsvermögen gehen auf Erbschaften zurück, schätzt er; auch da sei Deutschland „absolute Weltspitze“ *(die Größenordnung trägt, die genaue Zahl nicht → [[Zeitgeist/Studio Bonn — Extremer Reichtum#Faktencheck|Faktencheck der Note]])*
+- Vermögen halten sich über Generationen. Aus dem Kopf nennt er „mindestens ein Drittel, wahrscheinlich sogar eher die Hälfte“ der Familien, die schon vor hundert Jahren auf den Reichenlisten standen; in der Studie von Daria Tisch und Emma Ischinsky sind es fünf bis zehn Prozent ([Tisch & Ischinsky 2023](https://doi.org/10.1177/23780231231192774)). Über zwei Weltkriege und drei Währungsreformen hinweg bleibt auch das bemerkenswert
 - Der Begriff "Self-Made-Millionär" ist Mythos: Jedes Vermögen steht auf öffentlichem Fundament (ausgebildete Arbeitskräfte, Patentrecht, Infrastruktur, Gerichte)
 - Deutschland verteilt jährlich ca. 400 Milliarden Euro durch Erbschaften/Schenkungen bei effektiver Steuerbelastung unter 3%
 
@@ -129,7 +129,7 @@ Er nutzt **marxistische Relationsanalyse** (Brecht), ohne sich ideologisch zu ve
 - [[DenkerVita/Julia Friedrichs]] — Friedrichs greift Pfeffers Befund zum schwindenden Engagement auf und ergänzt ihn von oben: Die Überreichen leben in einer sozialen Abschottung, in der ihnen niemand mehr widerspricht. Zusammen ergibt das eine doppelte Abkopplung, die Spitze von der Gesellschaft und die Breite vom Gemeinsinn.
 - [[DenkerVita/Michael Hartmann]] — Hartmann zeigt, dass sich die deutsche Elite überwiegend aus den oberen drei bis fünf Prozent rekrutiert und dass Großbürgerkinder in der Wirtschaftselite neun zu zwei gegen höhere Steuern auf Vermögen und Erbschaften stimmten. Das ist die Seite der Entscheider zu Pfeffers Befund, dass wir Ungleichheit von der eigenen Lage aus unterschätzen: Wer oben aufwächst, hält sie für weniger problematisch.
 - [[DenkerVita/Veronika Grimm]] — Die marktliberale Gegenstimme. Grimm interessiert, wofür Kapital eingesetzt wird, nicht wo es liegt, und ihre Einwände gegen Vermögen- und Erbschaftsteuer haben Gewicht: Abwanderung, gefährdete Unternehmensnachfolge. Pfeffers Dynastien stellen ihr die Gegenfrage, denn wer erbt, entscheidet mit, ob ein Vermögen weiter wächst. Lässt sich das eine vom anderen trennen?
-- [[DenkerVita/Daniel Markovits]] — Beide nehmen der Leistungsgesellschaft ihr Versprechen. Markovits beschreibt eine amerikanische Elite, die ihren Vorsprung über teure Bildung an die Kinder weitergibt und sich dabei selbst zu Tode arbeitet. Pfeffers deutsche Zahlen erzählen die ältere Geschichte: Drei Viertel der Milliardärsvermögen sind geerbt. Ob die neue Ungleichheit eher in Arbeit oder in Besitz steckt, bleibt zwischen beiden offen.
+- [[DenkerVita/Daniel Markovits]] — Beide nehmen der Leistungsgesellschaft ihr Versprechen. Markovits beschreibt eine amerikanische Elite, die ihren Vorsprung über teure Bildung an die Kinder weitergibt und sich dabei selbst zu Tode arbeitet. Pfeffers deutsche Zahlen erzählen die ältere Geschichte: Rund drei Viertel der Milliardärsvermögen sind nach seiner Schätzung geerbt. Ob die neue Ungleichheit eher in Arbeit oder in Besitz steckt, bleibt zwischen beiden offen.
 
 ---
 
@@ -145,7 +145,7 @@ Er nutzt **marxistische Relationsanalyse** (Brecht), ohne sich ideologisch zu ve
 ## Weiterdenken
 
 > [!question] Was Aristoteles vielleicht gefragt hätte
-> - Wenn Vermögen zu 75% geerbt und nur zu 25% erarbeitet ist — auf welcher Grundlage legitimieren wir dann noch unbegrenztes Privateigentum?
+> - Wenn drei Viertel der Milliardärsvermögen auf Erbe zurückgehen, wie Pfeffer schätzt — auf welcher Grundlage legitimieren wir dann noch unbegrenztes Privateigentum?
 > - Pfeffer zeigt, dass hohe Vermögenskonzentration sogar das *Vertrauen* in den sozialen Vertrag senkt. Kann eine Demokratie überleben, wenn ihre eigene Basis (gegenseitiges Vertrauen, Regelbefolgung) durch strukturelle Ungleichheit erodiert?
 > - Ist die Münzstapel-Visualisierung eine Lösung für die kognitive Lücke — oder zeigt sie nur, dass menschliche Vorstellung eine Grenze hat, die die Demokratie institutionell überbrücken muss?
 > - Wenn Großvermögen "von selbst arbeitet" während Einkommen besteuert wird — widersprechen wir nicht unseren eigenen Grundsätzen über Leistungsgerechtigkeit?

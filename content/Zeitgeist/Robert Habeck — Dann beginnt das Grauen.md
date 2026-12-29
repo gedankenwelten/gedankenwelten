@@ -288,6 +288,10 @@ Habecks Wahlkreise nach Beruf und Einkommen und Hartmanns Quote nach sozialer He
 
 Die Transformationsforscherin fand Habecks Wahlkampf am Küchentisch daneben, weil er gar nicht die Zeit gehabt habe zuzuhören. Das war im März 2025, gut ein Jahr vor diesem Abend. Zum Küchentisch sagt er in Hamburg nichts, wohl aber zu seinen Jahren als Minister, in denen er in die Heizungskeller nur mit Begleitung kam. Es ist ein verwandter Mangel, so sehen wir es, sie beschreibt ihn von außen, er von innen.
 
+### → [[Panorama/Wer bekommt die knappen Molekuele#Wer verteilt?|Wer bekommt die knappen Moleküle?]]
+
+Habecks Halbsatz über die Biotreppe steht dort neben denen, die Quoten brauchen, und denen, die den Preis verteilen lassen wollen.
+
 ---
 
 ## Weiterdenken

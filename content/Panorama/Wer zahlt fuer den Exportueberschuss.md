@@ -60,7 +60,7 @@ Die Gegenerklärung setzt beim Kapital an, und dabei nähern sich die beiden Lag
 
 - **[[Heiner Flassbeck — Deutschlands groesstes Tabu#Deutschlands Export-Wahn — Merkantilismus als Systemfehler|Heiner Flassbeck]]** (zur Agenda 2010) — *„Wir haben Deutschland abgewertet, obwohl wir keine Währung mehr hatten“*; Merkantilismus sei „das Primitivste“, was man machen kann.
 - **[[Heiner Flassbeck — Krise und Rechtsruck#3. Die Unternehmen sparen — und das Ausland wird Schuldner|Maurice Höfgen]]** — Nach der Agenda 2010 seien deutsche Produkte über zehn Jahre rund 20 Prozent günstiger geworden als französische und 30 Prozent als italienische.
-- **[[Carsten Brosda — Naechste Demokratie#Deliverism, oder wann kommt das Paket?|Carsten Brosda]]** — Die rot-grünen Reformen wirkten erst nach 2005 und trugen Merkels Wiederwahlen; man müsse so etwas trotzdem tun, *„weil es für die Sache richtig ist“*.
+- **[[Carsten Brosda — Naechste Demokratie#Deliverism, oder wann kommt das Paket?|Carsten Brosda]]** — Die rot-grünen Reformen hätten erst nach 2005 gewirkt und Merkel die Ernte gebracht (wie viel davon den Reformen zu verdanken ist, ist umstritten); man müsse so etwas trotzdem tun, *„weil es für die Sache richtig ist“*.
 
 </details>
 

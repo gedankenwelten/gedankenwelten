@@ -348,7 +348,7 @@ Dass die Bilderkennung die Lücke allein nicht schließt, sagt 2024 die Informat
 
 ### → [[Geistesblitz/Jacob Beautemps — Made in Germany Awards 2026 KI#Exia ein Rucksack, der mithebt|Made in Germany Awards 2026 — KI]]
 
-KI für die „blöden, dreckigen, langweiligen Jobs“, die Misselhorn bei der KI vermisst: Ein Exoskelett soll sich dem Menschen anpassen „und nicht umgekehrt“. Die Jury fragt dort, ob sich der Betrieb dann nicht doch auf das Gerät einstellt.
+KI für die „blöden, dreckigen, langweiligen Jobs“, die Misselhorn bei der KI vermisst: Ein Exoskelett soll sich dem Menschen anpassen „und nicht umgekehrt“. Die Jury fragt dort, ob dadurch vielleicht der Druck wächst, in harten Jobs noch länger oder noch effizienter zu funktionieren.
 
 ### → [[Geistesblitz/Coy, Kurz, Hunger, RYBN — Algorithmen die zocken|Algorithmen, die zocken]]
 

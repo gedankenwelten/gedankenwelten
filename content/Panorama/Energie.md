@@ -240,7 +240,7 @@ Die Bürgerwerke bündeln inzwischen über 150 lokale Energiegenossenschaften ([
 
 ### Technologische Innovation: Geothermie und Rohstoff-Souveränität
 
-⚠️ **Potenzial, aber noch früh** — [[Breaking Lab — CO2-Geothermie und Factor 2 Energy]] zeigt CO₂-basierte Geothermie als Grundlast-Lösung: Strom erzeugen *und* CO₂ permanent speichern. [[Norio — Kupferschiefer-Mine in der Lausitz]] dokumentiert Deutschlands Kupfer-Potenzial (7,5–13 % des Bedarfs), blockiert durch 10–15 Jahre Genehmigungsdauer. Beide zeigen: Deutschland hat heimische Ressourcen und Technologien, nutzt sie aber nicht.
+⚠️ **Potenzial, aber noch früh** — [[Breaking Lab — CO2-Geothermie und Factor 2 Energy]] zeigt CO₂-basierte Geothermie als mögliche Grundlast-Lösung: Strom erzeugen *und* CO₂ permanent speichern. Gebaut ist noch keine solche Anlage. [[Norio — Kupferschiefer-Mine in der Lausitz]] dokumentiert Deutschlands Kupfer-Potenzial (7,5–13 % des Bedarfs), blockiert durch 10–15 Jahre Genehmigungsdauer. Das eine liegt im Boden und wird nicht gehoben, das andere ist erst ein Plan.
 
 Verbundene Notes: [[Breaking Lab — CO2-Geothermie und Factor 2 Energy]] · [[Norio — Kupferschiefer-Mine in der Lausitz]]
 

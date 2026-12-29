@@ -89,8 +89,6 @@ Im Anschluss an ihre erfolgreiche Zusammenarbeit mit Jochen Breyer gründet Frie
 
 5. **Vermögenskonzentration und Erosion des sozialen Vertrauens**: Forschung zeigt (Pfeffer et al.), dass in Regionen mit besonders konzentriertem Vermögen das soziale Engagement der breiten Bevölkerung messbar abnimmt. Weniger Nachbarschaftshilfe, weniger Vereinsarbeit, weniger Bürgerengagement. Der Grund: *"Warum muss ich mich an die Regeln halten, wenn es oben auch nicht mehr getan wird?"* Vermögenskonzentration ist nicht nur ein Verteilungsproblem, sondern eine **Erosion der Rechtsstaatlichkeit** im Bewusstsein der Vielen.
 
-6. **Erbschaften als Dynastiemaschine**: 75% der deutschen Milliardäre sind Erben. Deutschland ist "Weltspitze" bei der Persistenz von Vermögensdynastien über hundert Jahre — trotz zwei Weltkriegen, Hyperinflation, politischen Umwälzungen. Das Versprechen, dass Verdienst zählt, ist für extreme Vermögen ein Versprechen **an die Falschen**.
-
 ---
 
 ## Politische / ideologische Einordnung
@@ -110,7 +108,7 @@ Ihre zentrale Kritik ist **nicht anti-kapitalistisch**, sondern **kapitalismusko
 - [[DenkerVita/Kevin Kuehnert]] — Beide sehen, dass die Debatte Einkommen und Vermögen verwechselt, und Kühnert will Großvermögen eine Rendite unterstellen und sie wie Einkommen besteuern. Die Reibung liegt im Optimismus: Kühnert meint, es fehle nur der politische Wille, Friedrichs hat erlebt, wie fest Reiche in ihrer Weltsicht der Alternativlosigkeit sitzen.
 - [[DenkerVita/Martyna Linartas]] — Linartas liefert die politikwissenschaftliche Grundlage zu dem, was Friedrichs als Reporterin sieht: Vermögen statt Einkommen als eigentliche Ungleichheit, Erbschaften als Hauptquelle großer Vermögen, Dynastien als Demokratieproblem. Wo Friedrichs beschreibt, schlägt Linartas mit dem Grunderbe eine Antwort vor.
 - [[DenkerVita/Michael Hartmann]] — Hartmann dämpft die Hoffnung auf die Einsicht der Vermögenden mit einer Zahl: In der Wirtschaftselite lehnten Großbürgerkinder höhere Steuern auf Vermögen und Erbschaften im Verhältnis neun zu zwei ab. Das stützt Friedrichs' Bild einer abgeschotteten Welt und spricht gegen die Erwartung, Engelhorns Weg könne Schule machen.
-- [[DenkerVita/Daniel Markovits]] — Markovits' „Income Defense Industry" aus Kanzleien und Beratern ist die Maschine, die Friedrichs auf Konferenzen für 900 Dollar die Stunde arbeiten sah. Er beschreibt aber eine amerikanische Elite, die ihr Privileg über teure Bildung weitergibt; in Deutschland, wo drei Viertel der Milliardäre Erben sind, genügt das Erbe. Im Salon der Neuen Zwanziger stand ihr frühes Buch *Gestatten: Elite* als deutsche Perspektive neben seinem.
+- [[DenkerVita/Daniel Markovits]] — Markovits' „Income Defense Industry" aus Kanzleien und Beratern ist die Maschine, die Friedrichs auf Konferenzen für 900 Dollar die Stunde arbeiten sah. Er beschreibt aber eine amerikanische Elite, die ihr Privileg über teure Bildung weitergibt; in Deutschland, wo nach Auswertungen der Reichenlisten rund drei Viertel der Milliardäre Erben sind, genügt oft das Erbe. Im Salon der Neuen Zwanziger stand ihr frühes Buch *Gestatten: Elite* als deutsche Perspektive neben seinem.
 - [[DenkerVita/Evan Osnos]] — Osnos beschreibt bei den amerikanischen Ultrareichen die „principal"-Struktur, ein Umfeld, das jeden Stein aus dem Weg räumt und nur noch bestätigt. Friedrichs findet dieselbe Dynamik in Deutschland und besteht darauf, dass sie aus der Lage folgt und nicht aus dem Charakter.
 
 ---

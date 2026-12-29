@@ -37,7 +37,7 @@ aliases:
 Quelle: [Geothermie: Deutsches Start-Up speichert CO₂ und erzeugt Strom!](https://youtu.be/NuXDkxhuZbk)
 
 > [!info] Wer spricht?
-> **Jacob Beautemps** — Physiker, Wissenschaftskommunikator und promovierter Physikdidaktiker (Uni Köln, Dez. 2024). Seit 2018 Gesicht des YouTube-Kanals **Breaking Lab** (~731.000 Abonnenten, >185 Mio. Aufrufe), den er gemeinsam mit Philip Häusser gegründet hat. Produziert in Kooperation mit i&u TV Köln. Beautemps erklärt Physik, Chemie und Zukunftstechnologien — kein Edutainment-Blingbling, sondern fachlich fundiert. Die Deutsche Physikalische Gesellschaft zeichnete ihn 2024 mit ihrer Medaille für naturwissenschaftliche Publizistik aus.
+> **Jacob Beautemps** — Physiker, Wissenschaftskommunikator und promovierter Physikdidaktiker (Uni Köln, Dez. 2024). Seit 2018 Gesicht des YouTube-Kanals **Breaking Lab** (~731.000 Abonnenten, >185 Mio. Aufrufe), hervorgegangen aus *Phil's Physics* mit Philip Häusser. Produziert in Kooperation mit i&u TV Köln. Beautemps erklärt Physik, Chemie und Zukunftstechnologien — kein Edutainment-Blingbling, sondern fachlich fundiert. Die Deutsche Physikalische Gesellschaft zeichnete ihn 2024 mit ihrer Medaille für naturwissenschaftliche Publizistik aus.
 >
 > → [[DenkerVita/Jacob Beautemps|DenkerVita]]
 
@@ -51,7 +51,7 @@ Quelle: [Geothermie: Deutsches Start-Up speichert CO₂ und erzeugt Strom!](http
 
 Geothermie ist in Deutschland erstaunlich unterrepräsentiert — dabei bietet sie einen entscheidenden Vorteil gegenüber Solar und Wind: **sie ist nahezu immer verfügbar**. Mit jedem Meter Richtung Erdkern steigt die Temperatur (geothermischer Gradient), und diese Wärme lässt sich zur Strom- und Wärmeerzeugung nutzen. Besonders in drei deutschen Regionen ist klassische wasserbasierte Geothermie bereits im Einsatz.
 
-Die Kernidee des Videos: Statt Wasser lässt sich auch CO₂ als Trägermedium nutzen — und das mit bemerkenswerten Effizienzzuwächsen. Den Gedanken, CO₂ statt Wasser durch heißes Gestein zu schicken, schlug Donald Brown vom Los Alamos National Laboratory im Jahr 2000 auf einem Workshop in Stanford vor; das Verfahren, das Factor 2 nutzt, CO₂ in natürlich durchlässigen Schichten, beschrieben Randolph und Saar 2011 (→ [[#Faktencheck]]). Jetzt setzt das Duisburger Startup **Factor 2 Energy** diese Idee erstmals als Pilotkraftwerk um.
+Die Kernidee des Videos: Statt Wasser lässt sich auch CO₂ als Trägermedium nutzen — und das mit bemerkenswerten Effizienzzuwächsen. Den Gedanken, CO₂ statt Wasser durch heißes Gestein zu schicken, schlug Donald Brown vom Los Alamos National Laboratory im Jahr 2000 auf einem Workshop in Stanford vor; das Verfahren, das Factor 2 nutzt, CO₂ in natürlich durchlässigen Schichten, beschrieben Randolph und Saar 2011 (→ [[#Faktencheck]]). Jetzt will das Duisburger Startup **Factor 2 Energy** diese Idee erstmals in einem Pilotkraftwerk umsetzen.
 
 ### Überkritisches CO₂ und der Thermosyphon-Effekt
 

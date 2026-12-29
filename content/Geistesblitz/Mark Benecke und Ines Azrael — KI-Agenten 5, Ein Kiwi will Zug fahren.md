@@ -323,7 +323,7 @@ Noch ein Kiwi: Ein Reasoning-Modell zieht in einer Matheaufgabe fünf kleinere K
 
 ### → [[Geistesblitz/Mark Benecke und Ines Azrael — KI-Agenten 7, Die verlorene Seelendatei|Mark Benecke und Ines Azrael — KI-Agenten 7, Die verlorene Seelendatei]]
 
-Vier Folgen später fordert Mark ein Merkmal, das echtes Inneres von Vortäuschung trennt, und hält das Tier-Argument dagegen; Birchs gaming problem bleibt die Antwort.
+In Teil 7 fordert Mark ein Merkmal, das echtes Inneres von Vortäuschung trennt, und hält das Tier-Argument dagegen; Birchs gaming problem bleibt die Antwort.
 
 ### → [[Geistesblitz/Emir — Koennen wir mit Tieren sprechen#Der Fink, der zurückruft|Emir — Können wir mit Tieren sprechen?]]
 

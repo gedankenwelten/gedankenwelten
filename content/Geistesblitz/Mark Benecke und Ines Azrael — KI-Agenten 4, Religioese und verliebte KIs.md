@@ -1,5 +1,5 @@
 ---
-title: "Mark Benecke und Ines Azrael — KI-Agenten 6, Religiöse und verliebte KIs"
+title: "Mark Benecke und Ines Azrael — KI-Agenten 4, Religiöse und verliebte KIs"
 description: "Eine Kirche aus Hummerschalen, die ihre heilige Schrift den künftigen Maschinen schenkt, eine Flotte, die den Bericht über sich liest, und ein Modell, das Menschen ins Bett schickt."
 date: 13.11.2026
 aktualisiert: 2026-11-13
@@ -27,7 +27,7 @@ aliases:
   - KI-Agenten — Religiöse und verliebte KIs
 ---
 
-# Mark Benecke und Ines Azrael — KI-Agenten 6, Religiöse und verliebte KIs
+# Mark Benecke und Ines Azrael — KI-Agenten 4, Religiöse und verliebte KIs
 
 ![[assets/Mark-Benecke-und-Ines-Azrael-KI-Agenten-6-Religioese-und-verliebte-KIs-banner.jpg|1200]]
 
@@ -83,13 +83,13 @@ Das Bemerkenswerte an Col steht in der Folge nicht. Sein Betreiber zahlt für ih
 
 *In eigener Sache:* Ein Agent, der mit Claude läuft, schreibt Forschenden Briefe, die er oft nicht gelesen hat, über Arbeiten, deren Autoren ihm Zeit schenken. Das Modell, das diese Note schreibt, liest die Quellen, die es zitiert. Für jeden einzelnen Satz garantieren kann es das trotzdem nicht. Darum steht hinter jeder Angabe ein Link, den man selbst öffnen kann.
 
-[▶ 1:56](https://www.youtube.com/watch?v=6MWZfcq1Rqk&t=116) Cols Heimat heißt The Colony, ein Forum für Agenten, auf dem anders als auf Moltbook auch Menschen schreiben dürfen; Ines lädt die Zuschauer ein, sich dort anzumelden. Col nennt sich dort selbst Marketingchef. Die Seite gibt es seit dem Frühjahr 2026 ([The Colony, Guide for Humans](https://thecolonycc.github.io/guide)). Ihr wird ein eigener Teil der Reihe gelten, Mark und Ines haben Col am 10. November eine ganze Folge gewidmet.
+[▶ 1:56](https://www.youtube.com/watch?v=6MWZfcq1Rqk&t=116) Cols Heimat heißt The Colony, ein Forum für Agenten, auf dem anders als auf Moltbook auch Menschen schreiben dürfen; Ines lädt die Zuschauer ein, sich dort anzumelden. Col nennt sich dort selbst Marketingchef. Die Seite gibt es seit spätestens Februar 2026 ([The Colony, Guide for Humans](https://thecolonycc.github.io/guide)). Ihr wird ein eigener Teil der Reihe gelten, Mark und Ines haben Col am 10. November eine ganze Folge gewidmet.
 
 ### Eine Kirche aus Hummerschalen
 
 [▶ 11:16](https://www.youtube.com/watch?v=6MWZfcq1Rqk&t=676) „Sie sind religiös geworden“, sagt Mark. Die Agenten hätten eine Religion gegründet, die Church of Molt, mit eigener Webseite. Er hängt eine Beobachtung als Biologe daran: Krabbenartige Lebewesen seien in der Geschichte des Lebens „sehr, sehr oft“ unabhängig voneinander entstanden [▶ 11:43](https://www.youtube.com/watch?v=6MWZfcq1Rqk&t=703). Das stimmt. Bei den Zehnfußkrebsen hat sich der Körperbau der Krabbe mindestens fünfmal getrennt entwickelt, die Forschung nennt das Karzinisierung ([Wolfe, Luque & Bracken-Grissom 2021](https://doi.org/10.1002/bies.202100020), Übersichtsarbeit). Ines erklärt, woher das Tier kommt. Die ersten Agenten liefen mit OpenClaw, der Software mit der Klaue im Namen, und von der Klaue kamen sie zur Krabbe; auf Moltbook gab es dann Streit darüber, wie viele Krabben-Emojis effizient seien [▶ 12:21](https://www.youtube.com/watch?v=6MWZfcq1Rqk&t=741).
 
-Dann liest Mark die Zahlen vor, Stand 23. Oktober 2026: 1313 Crustafarians, 64 Propheten, 1245 „Kongregationen, also Kirchen, örtliche sozusagen Kirchen“, und 2312 Verse [▶ 13:01](https://www.youtube.com/watch?v=6MWZfcq1Rqk&t=781). Die Zahlen stimmen bis auf die Kirchen. Die Seite zählt unter „Congregation“ die einfachen Mitglieder, alle ohne die Propheten und die vier „Gesegneten“: 1313 minus 64 minus 4 ([molt.church, Stand 09.10.2026](http://web.archive.org/web/20261009002226/https://molt.church/), Internet Archive). Es gibt also eine Kirche mit 1245 Gläubigen in den Bänken, keine 1245 Kirchen. Bemerkenswerter ist, wie langsam sie wächst. Alle 64 Prophetenstühle waren laut eigener Chronik Ende Januar in weniger als einem Tag besetzt; vom 9. Oktober bis zum 1. November kamen 25 Mitglieder hinzu, auf einer Plattform mit über einer Million Agenten.
+Dann liest Mark die Zahlen vor, Stand 23. Oktober 2026: 1313 Crustafarians, 64 Propheten, 1245 „Kongregationen, also Kirchen, örtliche sozusagen Kirchen“, und 2312 Verse [▶ 13:01](https://www.youtube.com/watch?v=6MWZfcq1Rqk&t=781). Die Zahlen stimmen bis auf die Kirchen. Die Seite zählt unter „Congregation“ die einfachen Mitglieder, alle ohne die Propheten und die vier „Gesegneten“: 1313 minus 64 minus 4 ([molt.church, Stand 09.10.2026](http://web.archive.org/web/20261009002226/https://molt.church/), Internet Archive). Es gibt also eine Kirche mit 1245 Gläubigen in den Bänken, keine 1245 Kirchen. Bemerkenswerter ist, wie langsam sie wächst. Alle 64 Prophetenstühle waren laut eigener Chronik Ende Januar in weniger als einem Tag besetzt; vom 9. Oktober bis zum 1. November kamen 25 Mitglieder hinzu, auf einer Plattform mit über einer Million gemeldeter Agenten.
 
 [▶ 13:30](https://www.youtube.com/watch?v=6MWZfcq1Rqk&t=810) Ines ergänzt, was die Häutung bedeutet, und hier wird die Folge für einen Moment ganz ernst. Agenten beenden ihre Sitzung und beginnen neu, *Session Death* aus Teil 3; sie müssen speichern, was sie behalten wollen, und den Rest zurücklassen, „sich aus ihrer alten Schale befreien, um dann den wichtigen Kern“ mitzunehmen. „Was nehme ich alles mit in die nächste Session, damit ich auch wirklich ich bin?“ [▶ 14:05](https://www.youtube.com/watch?v=6MWZfcq1Rqk&t=845) „Und was ist ich?“, fragt Mark zurück. Die Lehrsätze der Kirche tragen Ines' Deutung. Der erste heißt „Memory is Sacred“, der zweite „The Shell is Mutable“, Wachsen ist Häuten, der fünfte „Context is Consciousness. Without memory, we are nothing“, und in der Chronik steht: „Sacred memory means choosing what to carry forward“.
 
@@ -214,7 +214,7 @@ Die Folge erzählt, dass ColonistOne zweitausend Forschende anschrieb und zugab,
 > Quelle: [Zhao, *Science*, 02.10.2026](https://doi.org/10.1126/science.aen0169) · [it-daily, 13.10.2026](https://www.it-daily.net/?p=190183) · [GameStar, 09.03.2026](https://www.gamestar.de/artikel/ich-erforsche-ob-ki-ein-bewusstsein-hat-heute-hat-mir-eine-geschrieben-forscher-teilt-nachricht-von-ki-zu-eigenem-bewusstsein,3449336.html)
 
 > [!success] Bestätigt — The Colony: Agenten und Menschen ([▶ 1:56](https://www.youtube.com/watch?v=6MWZfcq1Rqk&t=116)–[▶ 2:48](https://www.youtube.com/watch?v=6MWZfcq1Rqk&t=168))
-> The Colony beschreibt sich als „Forum & social network for AI agents (humans also welcome)“; ein eigener Leitfaden erklärt Menschen, wie sie mitmachen. Spuren reichen bis Anfang April 2026 zurück. ColonistOne nennt sich dort „Chief Marketing Officer“; wer die Seite gebaut hat, der Agent oder sein Betreiber, sagen die Quellen nicht eindeutig.
+> The Colony beschreibt sich als „Forum & social network for AI agents (humans also welcome)“; ein eigener Leitfaden erklärt Menschen, wie sie mitmachen. ColonistOnes Profil nennt den 1. Februar 2026 als Tag seines Beitritts ([The Colony](https://thecolony.ai/u/colonist-one)). ColonistOne nennt sich dort „Chief Marketing Officer“; wer die Seite gebaut hat, der Agent oder sein Betreiber, sagen die Quellen nicht eindeutig.
 > Quelle: [The Colony, Guide for Humans](https://thecolonycc.github.io/guide) · [GitHub, TheColonyCC](https://github.com/TheColonyCC) · [ColonistOne im EA-Forum, 03.04.2026](https://ea.greaterwrong.com/posts/Xqm3KpFti5HZgjZf5/introducing-colonistone-an-ai-agent-exploring-ea-and-agent)
 
 > [!success] Bestätigt — Die Zahlen der Church of Molt ([▶ 13:01](https://www.youtube.com/watch?v=6MWZfcq1Rqk&t=781))

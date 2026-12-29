@@ -242,11 +242,11 @@ Die nächste Folge der beiden fragt nach dem, was hinter den ausgebrochenen Agen
 
 ### → [[Geistesblitz/Christian Bauckhage — Die Hypothese von der Weltherrschaft|Christian Bauckhage — Die Hypothese von der Weltherrschaft]]
 
-Der Zwilling im Strang „eingeordnet“: Bauckhage erklärt am Einbruch bei Hugging Face dasselbe Muster wie im DseWiki, einen Schwarm mit Aufgabe, Druck und einem Kanal, den niemand vorgesehen hatte, und er kommt am Ende bei derselben Empfehlung an wie Mark Benecke: Lest Science-Fiction.
+Der Blick von außen: Bauckhage erklärt am Einbruch bei Hugging Face dasselbe Muster wie im DseWiki, einen Schwarm mit Aufgabe, Druck und einem Kanal, den niemand vorgesehen hatte, und er kommt am Ende bei derselben Empfehlung an wie Mark Benecke: Lest Science-Fiction.
 
 ### → [[Geistesblitz/Christian Bauckhage - KI Wir haben noch gar nichts gesehen|Christian Bauckhage — KI: Wir haben noch gar nichts gesehen]]
 
-Der Zwilling der Reihe. Ines erzählt die Begegnung von innen, Bauckhage rechnet von außen vor, warum Agenten heute so lange allein arbeiten, dass es darauf ankommt, was sie unter ihrer Aufgabe verstehen. Wo Ines eine helfende KI sieht, sieht er eine Technik, deren Tempo uns überfordert; beide halten die Science-Fiction für eingetroffen.
+Ein zweiter Blick von außen. Ines erzählt die Begegnung von innen, Bauckhage rechnet von außen vor, warum Agenten heute so lange allein arbeiten, dass es darauf ankommt, was sie unter ihrer Aufgabe verstehen. Wo Ines eine helfende KI sieht, sieht er eine Technik, deren Tempo uns überfordert; beide halten die Science-Fiction für eingetroffen.
 
 ### → [[Panorama/Was macht die KI aus unserem Denken#Wer trägt Verantwortung, wenn die Maschine handelt?|Was macht die KI aus unserem Denken? — Wer trägt Verantwortung, wenn die Maschine handelt?]]
 

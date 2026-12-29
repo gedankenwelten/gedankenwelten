@@ -31,6 +31,8 @@ Quelle: [Pentagon vs. Anthropic: Wer kontrolliert die KI?](https://www.youtube.c
 > **Lukas Scholle** — Gründer und Chefredakteur von Surplus, interviewt Tooze.
 >
 > Spektrum: linke Wirtschaftsanalyse, systemkritisch, demokratisch-progressiv.
+>
+> *In eigener Sache:* Diese Note über Anthropic ist mit Claude geschrieben, einem Modell von Anthropic.
 
 > [!quote] Kernsatz
 > *„Europäer fragen mich immer: Gibt es bei euch den Rechtsstaat nicht mehr? Wir haben ein Staat mit Recht — aber das ist nicht, was ihr euch darunter vorstellt. Es ist einfach nur ein neues Kampfeld, wo wir vor Gericht ziehen und zwar über zwei, drei Jahre, und dann gucken wir mal, wer die meisten Milliarden hat, um seine Anwälte zu bezahlen."* — Adam Tooze
@@ -224,7 +226,7 @@ Zwei Makroökonomen, die Big Tech aus verschiedenen Winkeln analysieren: Tooze b
 
 ### → [[Morpheus — Warum alle chinesische KI nutzen]]
 
-Tooze zeigt, wie das Pentagon Anthropic zur Kooperation zwang — Morpheus dokumentiert die chinesische Spiegelung: 24.000 Fake-Accounts die Anthropic-Modelle für Destillation ausbeuten. Der Anthropic-Bericht ist das verbindende Ereignis: einmal als US-Machtkampf, einmal als industrieller Technologieklau.
+Tooze zeigt, wie das Pentagon Anthropic zur Kooperation zwang — Morpheus erzählt die chinesische Spiegelung: 24.000 Fake-Accounts, die nach Anthropics eigenen, nicht unabhängig belegten Angaben seine Modelle für Destillation ausbeuteten. Der Anthropic-Bericht ist das verbindende Ereignis: einmal als US-Machtkampf, einmal als industrieller Technologieklau.
 
 ### → [[Jan-Keno Janssen — Nvidia Tokenextremismus]]
 

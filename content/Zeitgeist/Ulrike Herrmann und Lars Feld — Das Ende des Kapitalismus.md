@@ -348,6 +348,10 @@ Herrmann und Feld streiten darüber, was die Menschen mittragen würden, und kei
 
 Herrmanns letzte Frage ist Poppers Frage. Eine Theorie taugt so viel wie das Ereignis, das sie widerlegen könnte. Dass Feld die Antwort vertagt und Herrmann nicht selbst danach gefragt wird, zeigt, wie schwer das außerhalb des Labors ist. Den Namen Popper nennt an diesem Abend niemand, die Brücke ist unsere.
 
+### → [[Panorama/Wer bekommt die knappen Molekuele#Wer verteilt?|Wer bekommt die knappen Moleküle?]]
+
+Ob synthetische Kraftstoffe je billig genug werden, ist dort die Frage dahinter, mit Feld als Stimme für den Preis und derselben Potsdamer Studie als Maßstab.
+
 ### → [[Panorama/Was ist Wohlstand#Geht Wohlstand ohne Wachstum?|Was ist Wohlstand?]]
 
 Dort steht der Forschungsstand zur Kernfrage: Wirtschaft und Emissionen entkoppeln sich, aber zu langsam, und das Schrumpfen hat keine Mehrheit.

@@ -114,7 +114,7 @@ Das Recht fragt auch danach, wer erbt. Ein Kind hat 400.000 Euro frei, eine Freu
 - **[[Kevin Kuehnert — Lobbyist fuer die Zivilgesellschaft#Erbschaft, das günstigste Einkommen — und warum Geld Macht ist|Kevin Kühnert]]:** Das große Erbe ist das am günstigsten besteuerte Einkommen im Land.
 - **[[Angela Merkel — Trotz allem Hoffnung Europa#Gegen den Fatalismus|Angela Merkel]]:** *„Manche Familien vererben ihren Kindern so viel, dass die Kinder fast gar nicht mehr arbeiten müssen“*; darüber sei zu reden.
 - **[[phoenixRunde — Arm und Reich in Deutschland#Erbschaftssteuer und Vermögenssteuer Konkrete Reformvorschläge|Annika Klose]]:** Eine Million frei, fünf Millionen für Betriebe, zwanzig Jahre Stundung bei Erhalt der Arbeitsplätze; das heutige Recht sei *„maximal ungerecht“*.
-- **[[Studio Bonn — Extremer Reichtum#Woher es kommt Erbe und Dynastie|Fabian Pfeffer]]:** Reichenlisten, die ein Jahrhundert überdauern; Deutschland sei beim ererbten Reichtum Weltspitze.
+- **[[Studio Bonn — Extremer Reichtum#Woher es kommt Erbe und Dynastie|Fabian Pfeffer]]:** Manche Familien stehen seit einem Jahrhundert auf den Reichenlisten; Deutschland sei beim ererbten Reichtum Weltspitze *(bei Forbes unter Ländern mit vielen Milliardären ja, bei der UBS liegt Dänemark davor)*.
 - **[[Staiy — News Briefwahl, Femizid und Erbschaftssteuer (28.08.2026)#Wem die Entlastung nützt|Staiy]]:** Lars Felds Wort von der „Dummensteuer“, die nur zahlt, wer sich nicht beraten lässt.
 - **[[Thomas Laschyk — Vermoegenssteuer gegen Fake News#Steuerkrater|Thomas Laschyk]]:** Großerben wird die Steuer fast vollständig erlassen.
 - **[[Philipp Blom — Die Unterwerfung#Siegen macht dumm — Wachstum, Kapital und ein neuer Adel|Philipp Blom]]:** Man habe sich *„eine neue Aristokratie gebastelt“*.
@@ -144,7 +144,7 @@ Dass spürbare Steuern auf große Erbschaften in zwei Jahrhunderten vor allem mi
 **Die Stimmen**
 
 - **[[Philipp Blom — Die strauchelnde Welt#Die Demokratie umbauen, bevor andere es tun|Philipp Blom]]:** Überreichtum zersetzt die Demokratie wie die sozialen Medien; *„100 Millionen sind wahrscheinlich genug pro Nase“*.
-- **[[Studio Bonn — Extremer Reichtum#Einkommen ist nicht Vermögen|Marlene Engelhorn]]:** Die Grenze beginnt früher als bei 100 Millionen; mit Robeyns' Umfrage ab zehn Millionen sollte man über Obergrenzen reden, damit Armut und Überreichtum beide verschwinden.
+- **[[Studio Bonn — Extremer Reichtum#Einkommen ist nicht Vermögen|Marlene Engelhorn]]:** Die Grenze beginnt früher als bei 100 Millionen; mit Ingrid Robeyns, die ihre politische Grenze bei zehn Millionen zieht, sollte man über Obergrenzen reden, damit Armut und Überreichtum beide verschwinden.
 - **[[Studio Bonn — Extremer Reichtum#Größen, die der Kopf nicht fasst|Julia Friedrichs]]:** Ob die Grenze bei 50 oder 100 Millionen liegt, sei *„wurscht“*; die Frage sei, ob man einzelnen Personen Hebel gibt, die größer sind, als man sich vorstellen kann.
 - **[[Studio Bonn — Extremer Reichtum#Einkommen ist nicht Vermögen|Kevin Kühnert]]:** Zum Problem wird Reichtum, wo er für politische Einflussnahme reicht, und das beginnt schon bei einem zweistelligen Millionenbetrag.
 - **[[Martyna Linartas — Unverdiente Ungleichheit#Zuschauerfragen (Kira-Runde)|Martyna Linartas]]:** Mit Robeyns: Wenn die Ansammlung Einzelner die Freiheit aller einschränkt, muss es ein Limit geben.

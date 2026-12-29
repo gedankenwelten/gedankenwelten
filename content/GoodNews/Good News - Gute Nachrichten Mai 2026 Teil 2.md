@@ -210,7 +210,7 @@ Die Solar-Degradationsstudie (0,5–0,6%/Jahr statt 1%) liefert ein starkes empi
 
 ### → [[Geistesblitz/Breaking Lab — CO2-Geothermie und Factor 2 Energy]]
 
-Beide Notes revidieren pessimistische Annahmen über Erneuerbare nach oben: CPG-Geothermie erzeugt doppelt so viel Wärme wie klassische Systeme, Solarpanele degradieren nur halb so schnell wie angenommen. Dasselbe Muster — Technologie performt besser als die Modelle — macht die Energiewende wirtschaftlich attraktiver als die öffentliche Debatte suggeriert.
+Zwei gute Nachrichten für die Erneuerbaren, verschieden weit gediehen. Dass Solarpanele nur halb so schnell altern wie angenommen, ist gemessen. Dass Geothermie mit CO₂ je nach Standort bis zu doppelt so viel Wärme liefert wie mit Wasser, ist bisher gerechnet; gebaut ist noch keine Anlage.
 
 ### → [[GoodNews/Good News - Gute Nachrichten November 2026 Teil 2|Good News — Gute Nachrichten November 2026 Teil 2]]
 

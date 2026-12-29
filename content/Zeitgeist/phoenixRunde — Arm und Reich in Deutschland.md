@@ -92,7 +92,7 @@ Helena Steinhaus liefert den analytisch schärfsten Satz der gesamten Sendung:
 
 > *„Deutschland ist keine Leistungsgesellschaft, sondern eine Erbengesellschaft. Der Großteil der Vermögen in Deutschland wird vererbt."* — Steinhaus [▶ 23:34](https://www.youtube.com/watch?v=btys1SgMuUg&t=1414)
 
-Das ist nicht nur eine politische Aussage, sondern eine empirisch gut belegte These. Studien des DIW zeigen: Mehr als zwei Drittel der privaten Vermögen werden in Deutschland durch Erbschaft oder Schenkung übertragen, nicht durch eigene Erwerbsarbeit aufgebaut. Die rhetorische Figur der „Leistungsgesellschaft" — die alle Parteien bemühen — beschreibt also eher eine Norm als eine Realität.
+Wie groß der Anteil wirklich ist, hängt an der Methode. Für Europa kommen Schätzungen auf fünfzig bis sechzig Prozent ([Alvaredo, Garbinti & Piketty 2017](https://doi.org/10.1111/ecca.12233)), für Deutschland eine Auswertung von Umfragedaten auf etwa ein Drittel; das reichste Prozent erfasst sie allerdings nicht ([Bönke, Corneo & Westermeier 2016](https://doi.org/10.1515/pwp-2016-0003)). Steinhaus hat also eine von zwei Lesarten auf ihrer Seite. Unstrittig ist, dass vor allem die erben, die schon viel haben. Die rhetorische Figur der „Leistungsgesellschaft" — die alle Parteien bemühen — beschreibt also eher eine Norm als eine Realität.
 
 Gottschalk hingegen betont den Arbeitseinsatz des Erben am Familienunternehmen: *„Der hat das Unternehmen geerbt und daraus etwas gemacht."* Deißner stützt das mit einem konkreten Beispiel:
 
@@ -107,7 +107,7 @@ Deißner ergänzt eine Bedingung, die die Note verdient:
 Die eigentliche Spannung liegt zwischen zwei Gerechtigkeitsbegriffen: **Verdienstgerechtigkeit** (wer hart arbeitet, soll mehr haben) vs. **Chancengerechtigkeit** (alle sollen mit gleichen Startbedingungen beginnen). Erbschaft privilegiert die Startbedingung, unabhängig vom späteren Verdienst. Deißners Haltefristen mildern die Liquiditätsvorteile — aber nicht den Startvorsprung.
 
 > [!question] Weitergedacht
-> Wenn der Großteil des deutschen Vermögens vererbt wird — *kann* die Gesellschaft dann überhaupt eine Leistungsgesellschaft sein? Oder ist „Leistungsgesellschaft" eine ideologische Erzählung, die Erbschaft nachträglich legitimiert?
+> Wenn ein Drittel des Vermögens geerbt ist, vielleicht auch mehr als die Hälfte — *kann* die Gesellschaft dann überhaupt eine Leistungsgesellschaft sein? Oder ist „Leistungsgesellschaft" eine ideologische Erzählung, die Erbschaft nachträglich legitimiert?
 
 ### Gottschalks Spitzensteuersatz-Paradox
 

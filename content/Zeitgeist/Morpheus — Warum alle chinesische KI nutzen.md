@@ -136,7 +136,7 @@ Achse 3: **Abkupfern**. GLM 5 läuft als Inferenz auf sieben verschiedenen chine
 
 [▶ 28:52](https://www.youtube.com/watch?v=LyqaUUs0o-M&t=1732)
 
-Am 23. Februar 2026 veröffentlichte Anthropic einen brisanten Bericht: 24.000 betrügerische Accounts wurden identifiziert, die zusammen über 16 Millionen Austausche mit Claude generiert hatten — in drei Gruppen mit klaren Verhaltensmustern:
+Am 23. Februar 2026 veröffentlichte Anthropic einen brisanten Bericht: Man habe rund 24.000 betrügerische Accounts gefunden, die zusammen über 16 Millionen Austausche mit Claude erzeugt hätten, in drei Gruppen mit klaren Verhaltensmustern *(Anthropics eigene Angaben, nicht unabhängig belegt → [[#Faktencheck|Faktencheck]])*:
 
 - **MiniMax**: 13+ Millionen Anfragen, Schwerpunkt agentisches Coding und Tool Use
 - **Moonshot**: 3,4+ Millionen Anfragen, Schwerpunkt Computer Use und Computer Vision
@@ -144,7 +144,7 @@ Am 23. Februar 2026 veröffentlichte Anthropic einen brisanten Bericht: 24.000 b
 
 [▶ 29:37](https://www.youtube.com/watch?v=LyqaUUs0o-M&t=1777)
 
-Das ist Destillation — ein schwächeres Modell lernt von den Antworten eines stärkeren. An sich eine legitime Trainingstechnik. 24.000 Fake-Accounts und Proxy-Strukturen sind es nicht. Zwei Monate später, am 23. April 2026, veröffentlichte das Weiße Haus ein National Security Technical Memorandum mit dem Befund: *"Deliberate Industrial Scale Campaigns [...] hauptsächlich aus China mit dem Ziel, US Frontier AI Systeme abzugreifen."*
+Das ist Destillation — ein schwächeres Modell lernt von den Antworten eines stärkeren. An sich eine legitime Trainingstechnik. 24.000 Fake-Accounts und Proxy-Strukturen wären es nicht. Zwei Monate später, am 23. April 2026, veröffentlichte das Weiße Haus ein National Security Technical Memorandum mit dem Befund: *"Deliberate Industrial Scale Campaigns [...] hauptsächlich aus China mit dem Ziel, US Frontier AI Systeme abzugreifen."*
 
 > [!note] Eigene Einschätzung
 > Hier zeigt sich das eigentliche Paradox: Westliche Modelle sind durch ihre Offenheit — Zugänglichkeit via API, niedrige Barrieren — anfällig für genau diesen Ansatz. Geschlossenheit schützt, kostet aber auch Innovations-Ökosphäre. Das ist keine technische Frage, sondern eine politische Abwägung, für die es keine neutrale Antwort gibt.
@@ -206,6 +206,9 @@ KI-Modelle lesen täglich Verträge in Anwaltskanzleien, Patientenakten in Krank
 > [!success] Bestätigt — Berliner Datenschutzbeauftragte meldet DeepSeek
 > Am 27. Juni 2025 meldete die Berliner Datenschutzbeauftragte die DeepSeek-App bei Apple und Google als rechtswidrigen Inhalt nach Art. 16 DSA. Quelle: [Berliner Datenschutzbeauftragte — Pressemitteilung](https://www.datenschutz-berlin.de/pressemitteilung/berliner-datenschutzbeauftragte-meldet-ki-app-deepseek-in-deutschland-bei-apple-und-google-als-rechtswidrigen-inhalt/)
 
+> [!warning] Nicht unabhängig belegt — 24.000 Fake-Accounts, 16 Millionen Dialoge
+> Die Zahlen stammen aus Anthropics eigenem Bericht vom Februar 2026, und Anthropic ist Konkurrent der Beschuldigten. Dass chinesische Firmen im großen Stil destillieren, werfen ihnen auch US-Behörden vor, und Google meldet Ähnliches bei Gemini; die Zahlen selbst hat niemand unabhängig geprüft (→ [[Geistesblitz/Emergence — Das dunkle Wissen der KI#Faktencheck|Emergence, Faktencheck]]). *In eigener Sache:* Diese Note ist mit Claude geschrieben, einem Modell von Anthropic. *(Nachgetragen am 29.12.2026.)* Quelle: [Anthropic — Detecting and preventing distillation attacks](https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks)
+
 > [!warning] Vereinfacht — Doubao 150 Millionen wöchentliche Nutzer
 > Die Zahl liegt nah an verfügbaren Daten, aber ohne Zeitstempel und Metrik-Angabe vereinfacht: Doubao hatte laut Dezember 2025 rund 100 Millionen DAU (Daily Active Users). "150 Millionen wöchentlich" ist grob plausibel, aber nicht präzise belegt. Quelle: [TechNode — ByteDance's Doubao reaches 100M DAU](https://technode.com/2025/12/25/bytedances-doubao-reaches-100m-dau-with-minimal-marketing-spend/)
 
@@ -257,7 +260,7 @@ Morpheus zeigt empirisch, was Kaltheuner theoretisch fordert: China setzt staatl
 
 ### → [[Adam Tooze — Pentagon vs. Anthropic]]
 
-Tooze zeigt, wie das Pentagon Anthropic zur bedingungslosen Kooperation zwang. Morpheus dokumentiert parallel, dass chinesische Firmen 24.000 Fake-Accounts nutzten, um genau diese Anthropic-Modelle auszubeuten. Der Anthropic-Bericht ist das verbindende Ereignis: einmal als US-Machtkampf, einmal als Technologieklau.
+Tooze zeigt, wie das Pentagon Anthropic zur bedingungslosen Kooperation zwang. Morpheus erzählt parallel, was Anthropic chinesischen Firmen vorwirft: Sie hätten genau diese Modelle über 24.000 Fake-Accounts ausgebeutet. Der Anthropic-Bericht ist das verbindende Ereignis: einmal als US-Machtkampf, einmal als Technologieklau.
 
 ### → [[PhoenixRunde — Machtpoker in Peking, Trump trifft Xi]]
 

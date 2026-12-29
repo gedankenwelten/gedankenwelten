@@ -119,7 +119,7 @@ Die neun Jahre am EGMR waren persönlich belastend: praktisch jede Woche jemand,
 
 [▶ 53:37](https://www.youtube.com/watch?v=6tkqelfT218&t=3217) — Auf den Vorwurf, Gerichte würden zu Aktivisten, antwortet Keller „zuerst als Richterin“: Gerichte suchen sich ihre Fälle nicht aus. Wenn jemand klagt und eine Regierung das Pariser Klimaabkommen anders auslegt, muss ein Gericht entscheiden. Sie wäre, sagt sie, manchmal froh gewesen, eine solche Frage nicht beantworten zu müssen, aber das Nichtentscheiden wäre Rechtsverweigerung.
 
-[▶ 55:10](https://www.youtube.com/watch?v=6tkqelfT218&t=3310) — Ob ein Urteil als "aktivistisch" gilt, ist ein Wertungsurteil, das sich mit der Zeit ändert. War das Urteil des Bundesgerichts zum Frauenstimmrecht im Kanton Appenzell Innerrhoden von 1991 aktivistisch? „Ich glaube nicht, es war überfällig.“ Das Klimaseniorinnen-Urteil wurde international gefeiert, in der Schweiz fragte man: „Warum ausgerechnet wir?“
+[▶ 55:10](https://www.youtube.com/watch?v=6tkqelfT218&t=3310) — Ob ein Urteil als "aktivistisch" gilt, ist ein Wertungsurteil, das sich mit der Zeit ändert. War das Urteil des Bundesgerichts zum Frauenstimmrecht im Kanton Appenzell Innerrhoden von 1990 aktivistisch? „Ich glaube nicht, es war überfällig.“ Das Klimaseniorinnen-Urteil wurde international gefeiert, in der Schweiz fragte man: „Warum ausgerechnet wir?“
 
 > [!question] Weitergedacht
 > Keller misst „aktivistisch“ an der Zeit: Was gestern übergriffig schien, gilt heute als überfällig. *Gilt das auch umgekehrt, und woran erkennt man im Moment selbst, welches Urteil später als überfällig gelten wird?*

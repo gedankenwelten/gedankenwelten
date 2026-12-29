@@ -32,9 +32,10 @@ tags: [denker-vita, wissenschaft, klima, deutschland]
 Beautemps wuchs in Essen auf und studierte nach dem Abitur **Physik und Sozialwissenschaften** an der
 Universität zu Köln. Schon während des Studiums jobbte er bei der Kölner Produktionsfirma **i&u TV**
 (gegründet von Günther Jauch) und setzte dort hinter der Kamera den Kanal *Phil's Physics* mit dem
-Physiker **Philip Häusser** um. Als Häusser Mitte 2018 ausstieg, führte die Produktionsfirma den Kanal
-im November 2018 unter neuem Namen und Konzept fort — **Breaking Lab**, mit Beautemps als Gesicht vor
-der Kamera. Im Dezember 2019 überschritt der Kanal 100.000 Abonnenten, im Juni 2022 die halbe Million.
+Physiker **Philip Häusser** um. Im November 2018 führte die Produktionsfirma den Kanal unter neuem Namen
+und Konzept fort, als **Breaking Lab** und mit Beautemps als Gesicht vor der Kamera. Wann Häusser ausstieg,
+sagt Wikipedia verschieden, Mitte 2018 ([Artikel Beautemps](https://de.wikipedia.org/wiki/Jacob_Beautemps))
+oder erst 2019 ([Artikel Häusser](https://de.wikipedia.org/wiki/Philip_H%C3%A4usser)). Im Dezember 2019 überschritt der Kanal 100.000 Abonnenten, im Juni 2022 die halbe Million.
 
 Beautemps ist über YouTube hinaus präsent: Zu Beginn der Corona-Pandemie moderierte er den mehrstündigen
 Livestream *Wir gegen Corona* mit Gästen wie Jens Spahn und Armin Laschet. Seit 2020 ist er Gastgeber

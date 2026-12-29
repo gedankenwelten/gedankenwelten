@@ -79,14 +79,14 @@ Und dann die Frage, wie viel naturnahe Fläche genug ist. Zwanzig Prozent werden
 
 **Die Stimmen**
 
-- **[[Teja Tscharntke — Das grosse Artensterben#Sechsmal mehr Arten|Teja Tscharntke]]:** Kleine Felder, lange Fruchtfolgen, Hecken und ein Fünftel naturnahe Fläche bringen mehr als das Biosiegel, das nichts davon prüft.
+- **[[Teja Tscharntke — Das grosse Artensterben#Sechsmal mehr Arten|Teja Tscharntke]]:** Kleine Felder, lange Fruchtfolgen, Hecken und ein Fünftel naturnahe Fläche bringen für die Vielfalt einer ganzen Landschaft mehr als das Biosiegel, das weder Feldgrößen noch Hecken prüft.
 - **[[Maria Furtwaengler — Das Ende der Insekten#Mosaik statt Ökoinsel|Martin von Mackensen]]** (bei Furtwängler): Ist der Boden belebt genug, braucht es weder Dünger noch Gift; das Ertragsargument sei „blödsinnig“, solange wir so viel wegwerfen.
 - **[[Maria Furtwaengler — Das Ende der Insekten#Verhungern oder vergiften|Angelika Hilbeck]]** (bei Furtwängler): Die Zeit ist reif für eine Landwirtschaft ohne Pestizide; die Wahl zwischen Verhungern und Vergiften sei eine falsche.
 - **[[Maria Furtwaengler — Das Ende der Insekten#110 Prozent|Roland Koböck]]** (bei Furtwängler): Ein konventioneller Landwirt, der sagt, es gehe nicht weiter so, man sei „bei 110 Prozent“; verbieten allein helfe nicht, es brauche eine Alternative.
 - **[[Maria Furtwaengler — Das Ende der Insekten#Viertausend Sorten, keine zehn|Eckart Brandt]]** (bei Furtwängler): Hecken mit siebzehn Arten, drei Bienenvölker statt dreißig: Wer etwas zu stark betont, sprengt das Gleichgewicht.
 - **[[Mark Benecke — Umwelt-Messungen Sommer 2026#Landwirtschaft als letzter Stellhebel|Mark Benecke]]:** „Essen ist Politik“; pflanzliche Ernährung ist der Hebel, den jeder sofort umlegen kann.
 - **[[Mark Benecke — Fragerunde Time Is Up 2026#30×30 — Naturschutz zwischen Hoffnung und Neokolonialismus|Lisa Pöttinger]]:** Dreißig Prozent Totalschutz sind ökologisch sinnvoll und wiederholen in der Umsetzung doch oft die Vertreibung der Menschen, die dort leben.
-- **[[Frauke Fischer — Kann KI die Natur retten#Die Rechnung, die nie gestellt wird|Frauke Fischer]]:** Natur ist der größte Wirtschaftssektor der Welt, den niemand bezahlt; jedes Geschäft rechnet sich, weil eine Position auf null steht.
+- **[[Frauke Fischer — Kann KI die Natur retten#Die Rechnung, die nie gestellt wird|Frauke Fischer]]:** Was die Natur leistet, ist nach Schätzungen mehr wert als alles, was die Welt im Jahr erwirtschaftet, und niemand bezahlt es; jedes Geschäft rechnet sich, weil eine Position auf null steht.
 
 <details><summary>Weitere Stimmen (4)</summary>
 
@@ -118,7 +118,7 @@ Und ein dritter Teil ist unbequem für alle, die auf die Wähler hoffen. Wähler
 - **[[Harald Welzer und Barbara Bleisch — Grosszuegigkeit und Gegenwaertigkeit#Das Sedativ|Harald Welzer]]:** Die Frage „Wir wissen doch alles, warum handeln wir nicht?“ sei selbst das Problem; sie wirke wie ein Beruhigungsmittel, weil sie die Akteure verschweigt, die es aus Interesse nicht wollen.
 - **[[Erich Fromm — Haben oder Sein#7. Kollektive Verdrängung — das gesellschaftliche Unbewusste|Erich Fromm]]:** Gesellschaften wissen mehr, als sie sich eingestehen, und verwenden viel Kraft darauf, ihre Einsichten zu verdrängen; die ökologische Krise ist sein Beispiel.
 - **[[Mark Benecke — Fragerunde Time Is Up 2026#Konsumkritik vs. Systemkritik — Der Streit um den richtigen Hebel|Lisa Pöttinger]]:** Konsumverzicht erzeugt Scham und Rückzug, kollektive politische Aktion dagegen Wut, und die bewegt etwas. Benecke hält mit der Glaubwürdigkeit des eigenen Handelns dagegen.
-- **[[Ulrike Herrmann — Technisch moeglich oekonomisch unbezahlbar#Was sie stattdessen will|Ulrike Herrmann]]:** Umsteuern geht nur über die Produktion, mit einer demokratisch getragenen Planung nach dem britischen Vorbild von 1940, deren Akzeptanz aus gleicher Rationierung kam.
+- **[[Ulrike Herrmann — Technisch moeglich oekonomisch unbezahlbar#Was sie stattdessen will|Ulrike Herrmann]]:** Umsteuern geht nur über die Produktion, mit einer demokratisch getragenen Planung nach dem britischen Vorbild von 1940, das die Gesellschaft mitgetragen habe; bei den Gütern auf Marken bekamen Arm und Reich das Gleiche.
 - **[[Maria Furtwaengler — Das Ende der Insekten#Was der Film nicht fragt|Maria Furtwängler]]:** Ihre Stiftung hat gezählt, wie selten das Thema im Fernsehen vorkommt; ihr Film ist der Versuch, die eigene Zahl zu verschieben.
 - **[[Maria Furtwaengler — Das Ende der Insekten#110 Prozent|Roland Koböck]]:** Das Volksbegehren hat die Bauern gekränkt, weil es hieß, sie seien schuld, und gerade die Kränkung brachte ihn dazu, Blühflächen anzulegen.
 - **[[Hoerren und Sorg — Die Insekten verschwinden#Kritik oder Agitation|Martin Sorg]]:** Kritik hat einen Datenbezug; was ohne ihn ein Thema in eine Richtung drehen will, ist Agitation.
@@ -149,7 +149,7 @@ Und ein dritter Teil ist unbequem für alle, die auf die Wähler hoffen. Wähler
 
 ### → [[Wie kann Demokratie funktionieren#Was kann direkte Demokratie — und was nicht?|Wie kann Demokratie funktionieren?]]
 
-Das bayerische Volksbegehren ist ein Lehrstück für die Frage, was ein Beschluss des Volkes bindet: 1,7 Millionen Unterschriften, ein Gesetz, und sieben Jahre später eine Novelle, die eines seiner Kernstücke streicht.
+Das bayerische Volksbegehren ist ein Lehrstück für die Frage, was ein Beschluss des Volkes bindet: 1,7 Millionen Unterschriften, ein Gesetz, und sieben Jahre später eine Novelle, die eines seiner Kernstücke streichen will.
 
 ### → [[Warum waehlen Menschen Autoritaere|Warum wählen Menschen Autoritäre?]]
 

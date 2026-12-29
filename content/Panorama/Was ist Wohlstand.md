@@ -71,7 +71,7 @@ Anders sieht es aus, wenn man nicht das Geld zählt, sondern den Verbrauch. Der 
 - **[[Zeitgeist/Mustafa Suleyman und Yuval Noah Harari — Am Vorabend des Ueberflusses#Das Paradox des Überflusses|Yuval Noah Harari]]:** Menschen können Macht anhäufen, aber schlecht in Glück verwandeln; Überfluss löst alte Probleme und erfindet neue, die vorher niemand kannte.
 - **[[Zeitgeist/Mustafa Suleyman und Yuval Noah Harari — Am Vorabend des Ueberflusses#Das Paradox des Überflusses|Mustafa Suleyman]]:** Befreit vom Mangel fragt man nach dem Sinn; unterm Strich, über ein Jahrhundert, mehr Glück, weniger Mangel, mehr Frieden.
 - **[[Carel van Schaik und Kai Michel — Die drei Naturen des Menschen#War das Paradies eines?|Carel van Schaik und Kai Michel]]** (Evolutionsbiologe und Historiker): Für sie erzählt die Vertreibung aus Eden vom Übergang zum Ackerbau, und dass das neue Leben ein Fluch war, zeigten die Skelette: Die Menschen wurden kleiner, hungerten und starben früher.
-- **[[Annette Kehnel — Vom Mittelalter für die Zukunft lernen#Arbeitszeit und Erholung|Annette Kehnel]]:** Der große Anstieg der Arbeitszeit kam mit der Industrialisierung; früher hatten die Menschen mehr freie Tage.
+- **[[Annette Kehnel — Vom Mittelalter für die Zukunft lernen#Arbeitszeit und Erholung|Annette Kehnel]]:** Den großen Anstieg der Arbeitszeit setzt sie ins 19. Jahrhundert (die Forschung sieht ihn früher beginnen); davor hätten die Menschen mehr freie Tage gehabt.
 
 </details>
 
@@ -110,7 +110,7 @@ Man kann auch den einzelnen Betrieb anders messen. Die Gemeinwohl-Bilanz vergibt
 - **[[Maja Goepel — Mut zur Zukunft#Die vier blinden Flecken des BIP|Maja Göpel]]:** Das BIP übersieht unbezahlte Arbeit, Verteilung, Umweltzerstörung und Wohlbefinden; *„Wirtschaft dient einer gesellschaftlichen Wohlstandsentwicklung.“*
 - **[[Martin Oetting — Happy Planet Index 2026#Was der Index sein will — und was nicht|Martin Oetting]]:** Der Happy Planet Index soll das BIP nicht ersetzen, er erinnert daran, was am Ende zählt.
 - **[[Alena Buyx — Gesellschaft NEU DENKEN#Die falschen Zahlen und das gute Leben|Alena Buyx]]:** Wir vergleichen uns mit den USA und fühlen uns schlechter, weil wir mit deren Zahlen messen.
-- **[[Frauke Fischer — Kann KI die Natur retten#Die Rechnung, die nie gestellt wird|Frauke Fischer]]:** Wer gehört werden will, muss die Rechnung stellen; die Biodiversität ist der größte Wirtschaftszweig, den niemand bezahlt.
+- **[[Frauke Fischer — Kann KI die Natur retten#Die Rechnung, die nie gestellt wird|Frauke Fischer]]:** Wer gehört werden will, muss die Rechnung stellen; was die Natur leistet, ist nach Schätzungen mehr wert als alles, was die Welt im Jahr erwirtschaftet, und niemand bezahlt es.
 - **[[Christoph Butterwegge — Armut NEU DENKEN#Der verschleierte Reichtum — Kritik am Armuts- und Reichtumsbericht|Christoph Butterwegge]]:** Wer die Messlatte setzt, bestimmt, wer als reich zählt; im Armuts- und Reichtumsbericht fehlen die Milliardäre.
 - **[[Tom Krebs — Kapital und Krise#Die Rechnung mit den zwölftausend Euro|Tom Krebs]]:** Gegen den Trend vor der Krise fehlen elf Prozent der Wirtschaftsleistung, *„genau umgerechnet die 12.000 € Einkommen für jede Durchschnittsfamilie“*; wer den Pfad wählt, wählt die Größe der Krise.
 - **[[Wuerde im Alltag — wenn der Markt den Wert misst#Der Osten|Luc]]:** *„Die Rangfolge bleibt. Nur die Achse wechselt. So wächst das Autoritäre aus dem Messen.“*
@@ -134,7 +134,7 @@ Offen ist auch, ob eine Demokratie ohne Wachstum hält. Lange und Schmelzer halt
 
 **Die Stimmen**
 
-- **[[Ulrike Herrmann — Technisch moeglich oekonomisch unbezahlbar#Was sie stattdessen will|Ulrike Herrmann]]:** Grüne Energie wird teurer, sinkende Effizienz heißt Schrumpfen; als Modell dient ihr die britische Kriegswirtschaft: *„Arm und Reich bekamen das gleiche.“*
+- **[[Ulrike Herrmann — Technisch moeglich oekonomisch unbezahlbar#Was sie stattdessen will|Ulrike Herrmann]]:** Grüne Energie wird teurer, sinkende Effizienz heißt Schrumpfen; als Modell dient ihr die britische Kriegswirtschaft: *„Arm und Reich bekamen das gleiche“* (bei den Gütern auf Marken).
 - **[[Zeitgeist/Ulrike Herrmann und Lars Feld — Das Ende des Kapitalismus#Reicht der Ökostrom?|Lars Feld]]:** *„Wachstum entsteht vor allen Dingen durch Wissensteilung“*; macht man die Rechte auf CO₂ knapp, finden Menschen Wege, die heute noch keiner kennt.
 - **[[Veronika Grimm — Der Preis als Signal (Jung & Naiv 612)#Wachstum auf fossilem Grund|Veronika Grimm]]:** Das Problem ist Wachstum auf fossiler Basis, nicht Wachstum; unter einem sinkenden Emissionsdeckel holt Wachstum die Emissionen nicht zurück.
 - **[[Maurice Hoefgen — Marcel Fratzscher entlarvt 10 Wirtschaftsmythen#Wachstum — und eine Warnung nach links|Maurice Höfgen]]:** Wer in der Degrowth-Community glaubt, weniger BIP schütze das Klima: *„Vorsicht.“*

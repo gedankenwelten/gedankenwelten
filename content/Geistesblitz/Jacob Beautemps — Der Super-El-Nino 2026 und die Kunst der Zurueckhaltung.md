@@ -37,7 +37,7 @@ aliases:
 Quelle: [Neue Zahlen: Stärkster El Niño seit 70 Jahren kommt 2026!](https://youtu.be/MPnheVZ_4KQ)
 
 > [!info] Wer spricht?
-> **Jacob Beautemps** — Physiker, promovierter Wissenschaftsdidaktiker (Uni Köln, 2024) und seit 2018 das Gesicht des YouTube-Kanals **Breaking Lab** (~730.000 Abonnenten), gegründet mit Philip Häusser. Seine Doktorarbeit fragt, *was ein gutes Lernvideo ausmacht* — er erklärt also nicht nur Naturwissenschaft, er erforscht das Erklären selbst. Die Deutsche Physikalische Gesellschaft zeichnete ihn 2024 mit ihrer Medaille für naturwissenschaftliche Publizistik aus. Kein Edutainment-Blingbling, sondern fachlich fundierte, quellenbelegte Aufklärung.
+> **Jacob Beautemps** — Physiker, promovierter Wissenschaftsdidaktiker (Uni Köln, 2024) und seit 2018 das Gesicht des YouTube-Kanals **Breaking Lab** (~730.000 Abonnenten), der aus *Phil's Physics* mit Philip Häusser hervorging. Seine Doktorarbeit fragt, *was ein gutes Lernvideo ausmacht* — er erklärt also nicht nur Naturwissenschaft, er erforscht das Erklären selbst. Die Deutsche Physikalische Gesellschaft zeichnete ihn 2024 mit ihrer Medaille für naturwissenschaftliche Publizistik aus. Kein Edutainment-Blingbling, sondern fachlich fundierte, quellenbelegte Aufklärung.
 >
 > → [[DenkerVita/Jacob Beautemps|DenkerVita]]
 
