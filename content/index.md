@@ -24,6 +24,10 @@ Die Gedankenwelten (luc)
 
 ### Zeitgeist
 
+> **30.12.** — [[Zeitgeist/Wolff Heintschel von Heinegg — Was im Krieg erlaubt ist|Wolff Heintschel von Heinegg — Was im Krieg erlaubt ist]]
+>
+> Ein Völkerrechtler soll sagen, was im Krieg erlaubt ist. Fast jede Antwort hängt an einem kleinen Wort: solange, hinreichend, praktisch möglich.
+
 > **30.12.** — [[Zeitgeist/Stimmen aus Kuba — Die Nacht und der Tag danach|Stimmen aus Kuba — Die Nacht und der Tag danach]]
 >
 > Drei Uhr nachts fallen Bomben auf den Hafen von Havanna, am Vormittag steht man wieder nach Brot an. Was Menschen auf Kuba erzählen, was sie nur in Bildern sagen und wen wir nicht hören.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Wer von Armut erzählt, soll sich traurig auf eine Schaukel setzen. Ein Panel über Klassismus fragt, was Menschen preisgeben müssen, damit man ihnen glaubt.
 
-> **29.12.** — [[Zeitgeist/Nico Semsrott — Bruessel sehen und sterben|Nico Semsrott — Brüssel sehen und sterben]]
->
-> Regeln, die niemand kontrolliert, ändern wenig. Nico Semsrott erzählt nach fünf Jahren im EU-Parlament, warum, und führt sich am Ende selbst als Beweis vor.
-
-> → *86 weitere in* [[Zeitgeist]]
+> → *87 weitere in* [[Zeitgeist]]
 
 ### Denker
 

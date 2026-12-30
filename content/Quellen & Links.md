@@ -6,6 +6,18 @@ tags:
   - links
 ---
 
+## Wolff Heintschel von Heinegg — Was im Krieg erlaubt ist
+
+| | |
+|---|---|
+| **Gespräch** | [Völkerrecht: Angriffe auf Züge, Invasion Transnistriens, Kapern von Schiffen](https://www.youtube.com/watch?v=U5tx2WAI8P8) (Militär & Geschichte Extras, 29.12.2026, 51 Min.) |
+| **Verträge und Kommentar** | [Zusatzprotokoll I, Artikel 41](https://ihl-databases.icrc.org/en/ihl-treaties/api-1977/article-41) · [IKRK-Kommentar 1987](https://ihl-databases.icrc.org/en/ihl-treaties/api-1977/article-41/commentary/1987) |
+| **Vereinte Nationen** | [A/HRC/63/61 zu Minab](https://www.ecoi.net/en/file/local/2145088/a-hrc-63-61-auv-ffmi.pdf) · [Untersuchungskommission zu Cherson](https://ukraine.un.org/en/304119-russian-authorities-committed-crimes-against-humanity-targeting-civilian-population-through) |
+| **Nachbesprechung** | [Buchan 2018](https://doi.org/10.1017/s0021223717000279) · [Biggerstaff und Chiaramonte 2023](https://lieber.westpoint.edu/legal-practical-challenges-surrender-drones/) · [ICTY-Gremium zu Grdelica](https://www.icty.org/en/press/final-report-prosecutor-committee-established-review-nato-bombing-campaign-against-federal) · [Clancy 2023](https://doi.org/10.1017/S0020589323000064) · [Heintschel von Heinegg 2022](https://lieber.westpoint.edu/neutrality-in-the-war-against-ukraine/) |
+| **Notiz** | [[Zeitgeist/Wolff Heintschel von Heinegg — Was im Krieg erlaubt ist]] |
+| **Vita** | [[DenkerVita/Wolff Heintschel von Heinegg]] |
+| **Transkript** | `Gedankenwelten/Transkripte/HeintschelvonHeinegg_Kriegsrecht_U5tx2WAI8P8_Transkript.txt` (Sprecher daneben) |
+
 ## Stimmen aus Kuba — Die Nacht und der Tag danach
 
 | | |

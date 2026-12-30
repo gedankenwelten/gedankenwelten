@@ -419,6 +419,10 @@ Ein alter Arzt im Kaukasus geht wie Mawick dorthin, wo er sich gebraucht weiß, 
 
 Auch Kristina hält es nicht aus, zu Hause zu sitzen. Sie ist Russin und fährt jeden Monat in das besetzte Mariupol, mit Hilfsgütern hin und mit Menschen zurück.
 
+### → [[Zeitgeist/Wolff Heintschel von Heinegg — Was im Krieg erlaubt ist#Die erhobenen Hände|Wolff Heintschel von Heinegg — Was im Krieg erlaubt ist]]
+
+Was gilt für den, der sich ergibt, wenn über ihm nur eine Drohne fliegt? Der Völkerrechtler hält eine solche Ergebung für nicht wirksam, der Kommentar des Roten Kreuzes sieht es anders. Mawick steht neben dem Verwundeten und muss die Frage nicht aus der Ferne beantworten.
+
 ---
 
 ## Weiterdenken

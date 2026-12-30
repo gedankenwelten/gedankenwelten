@@ -63,6 +63,7 @@ Torsten Heinrich kam mit neun Jahren zur Militärgeschichte, über ein Kriegshef
 - [Was dir die Tagesschau verschweigt](https://www.youtube.com/watch?v=sTOcI1G7wgg) ({ungeskriptet}, April 2026, 4:23 Std.) — Methode, Ukraine, Israel, Drohnen, Lebensweg
 - [Wird die Ukraine bewusst geopfert, um Russland zu schwächen?](https://www.youtube.com/watch?v=WjiLGsZruRE) (Militär & Geschichte Clips, Mai 2026, 8 Min.)
 - [#32 Kampf gegen Russenpropaganda?](https://www.youtube.com/watch?v=sIM_03kJI5A) (Wertewesten, Juni 2026) — Streit mit Mark Reicher
+- [Völkerrecht: Angriffe auf Züge, Invasion Transnistriens, Kapern von Schiffen](https://www.youtube.com/watch?v=U5tx2WAI8P8) (Militär & Geschichte Extras, Dezember 2026) — im Gespräch mit Wolff Heintschel von Heinegg
 - [Meine Geschichte in der AfD](https://www.youtube.com/watch?v=_fSG0EzZW-o) (2022) und [AfD: Bitte verzeihen Sie mir!](https://www.youtube.com/watch?v=2UERHfcPOso) (2026, ironischer Titel) — seine eigene Darstellung der AfD-Zeit
 - [Militär & Geschichte — Hauptkanal](https://www.youtube.com/@milgeschichte) — Lageberichte zum Ukrainekrieg
 - [„Ich versuche mich vor allem an meinem Spiegelbild zu messen"](https://erfolg-magazin.de/story/torsten-heinrich-ich-versuche-mich-vor-allem-an-meinem-spiegelbild-zu-messen.html) — Interview im Erfolg Magazin (Text, Juni 2024)
@@ -91,6 +92,7 @@ Heinrich nennt sich „liberal bzw. libertär“ und sagt, er denke offen „pro
 ## Verbindungen zu anderen Denkern
 
 - [[DenkerVita/Ruben Mawick|Ruben Mawick]] — zwei, die auf derselben Seite stehen und von verschiedenen Orten sprechen: Heinrich analysiert aus der Ferne, warum die Ukraine nie genug bekam (Eskalationsangst, eher Zufall als Kalkül, wie er sagt), und lässt am Aggressor keinen Zweifel; Mawick spricht von der Front als Augenzeuge.
+- [[DenkerVita/Wolff Heintschel von Heinegg|Wolff Heintschel von Heinegg]] — Heinrich trennt selbst zwischen dem Recht zum Krieg und dem Recht im Krieg. Mit dem Völkerrechtler geht er die zweite Hälfte durch, Fall für Fall.
 
 ---
 
@@ -101,6 +103,7 @@ Heinrich nennt sich „liberal bzw. libertär“ und sagt, er denke offen „pro
 - [[Torsten Heinrich — Die NATO-Luege und wie aus Funken Rechtfertigung wird]] — Ausschnitt aus dem {ungeskriptet}-Gespräch vom April, veröffentlicht im August 2026: das prorussische Argumentset durchgeprüft — NATO-Osterweiterung ohne Vertrag, Kosovo als eingeräumtes Gegenargument, Halbwahrheit und Whataboutism als Verfahren, Maidan als Revolution mit folgendem Staatsstreich
 - [[Wertewesten — Eiserner Besen oder bessere Argumente]] — Methodenstreit mit Co-Host Mark Reicher (Juni 2026): Reicher will Kreml-nahe Stimmen „mit eisernem Besen" aus dem öffentlich finanzierten Raum kehren, Heinrich hält dagegen
 - [[Bert Hoffmann — Kuba unter dem Druck der USA#Stürzt Hunger ein Regime?|Bert Hoffmann — Kuba unter dem Druck der USA]] — Heinrich als zweite Stimme (Dezember 2026): warum in Havanna niemand bereitsteht, der übernehmen könnte, und was der Präzedenzfall für China und Russland bedeutet
+- [[Wolff Heintschel von Heinegg — Was im Krieg erlaubt ist]] — Heinrich als Fragender (Dezember 2026): Züge, zivile Autos, die Schule von Minab und die erhobenen Hände vor einer Drohne; der Völkerrechtler widerspricht ihm bei Transnistrien
 
 **Er kommt außerdem vor in:** [[Panorama/Wie umgehen mit Russland|Wie umgehen mit Russland?]] — als Stimme an mehreren Fragen.
 

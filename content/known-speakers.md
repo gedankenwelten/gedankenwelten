@@ -2612,3 +2612,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Yoani Sánchez
 **Status:** ✓ Vollanalyse → [[DenkerVita/Yoani Sánchez]]
+
+## Wolff Heintschel von Heinegg
+**Status:** ✓ Vollanalyse → [[DenkerVita/Wolff Heintschel von Heinegg]]

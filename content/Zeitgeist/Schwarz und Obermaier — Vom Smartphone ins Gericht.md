@@ -218,6 +218,10 @@ Dieselbe Lücke zwischen Tat und Person, sechzig Jahre früher: Im Frankfurter A
 
 Das Bild allein erklärt nichts, sagt Susan Sontag, den Zusammenhang muss sich erarbeiten, wer hinsieht. Hier haben Journalisten und Juristen diese Arbeit zu Ende gemacht, bis zur Strafanzeige.
 
+### → [[Zeitgeist/Wolff Heintschel von Heinegg — Was im Krieg erlaubt ist#Zwanzig Autos in Cherson|Wolff Heintschel von Heinegg — Was im Krieg erlaubt ist]]
+
+Der Völkerrechtler lehnt es ab, bei Cherson alle zivilen Autos für militärisch zu erklären, nur weil einige es sind. Das ist die Regel, an der Schwarz die gedachte Linie misst: Es zählt, wer jemand ist, und das muss der Schütze wissen.
+
 ---
 
 ### → [[GfbV — Jesidische Familien in der Diaspora]]

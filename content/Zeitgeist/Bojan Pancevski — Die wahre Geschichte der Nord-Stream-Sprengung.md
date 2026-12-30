@@ -376,6 +376,10 @@ Pancevskis Prognose ruht auf einer Annahme über den Bedarf: Deutschland plane n
 
 Der Anfang der Leitung, erinnert vom damaligen Außenminister. Fischer legt die Verträge in die Zeit nach Rot-Grün; unterschrieben wurde die Grundsatzvereinbarung zehn Tage vor der Wahl 2005.
 
+### → [[Zeitgeist/Wolff Heintschel von Heinegg — Was im Krieg erlaubt ist#Wer ein Ziel ist, und wie lange|Wolff Heintschel von Heinegg — Was im Krieg erlaubt ist]]
+
+Das Kriegsrecht verbietet Agenten die Sabotage nicht, es schützt sie nur nicht. „Sie sollten sich nur nicht erwischen lassen“, sagt der Völkerrechtler.
+
 ---
 
 ## Weiterdenken

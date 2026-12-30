@@ -616,6 +616,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Heiner Flassbeck|Heiner Flassbeck]]** — Ökonom, 1998/99 Staatssekretär im Finanzministerium unter Lafontaine, bis 2012 Direktor bei der UNCTAD; kein Sparen ohne Schulden, Lohnregel für den Euro, Kritik am Exportüberschuss
 
+**[[DenkerVita/Wolff Heintschel von Heinegg|Wolff Heintschel von Heinegg]]** — Völkerrechtler (Jahrgang 1957), Emeritus der Europa-Universität Viadrina, Präsident der International Society for Military Law and the Law of War; Mitautor von Handbüchern zum See- und Cyberkrieg, misst alle Kriegsparteien am selben Recht
+
 **[[DenkerVita/Wilhelm Heitmeyer|Wilhelm Heitmeyer]]** — Soziologe und Gewaltforscher (Bielefeld, Gründungsdirektor IKG); prägte die gruppenbezogene Menschenfeindlichkeit (*Deutsche Zustände*), den autoritären Nationalradikalismus und die „Durchrohung“ als strukturelle Verrohung
 
 **[[DenkerVita/Helen Fisher|Helen Fisher]]** — Biologische Anthropologin (Rutgers, Kinsey Institute, 1945–2024); Neurobiologie der romantischen Liebe, Drei-Systeme-Modell (Lust / Anziehung / Bindung), Verliebtheit als Antrieb und „natürliche Sucht“; Hirnscans mit Aron & Brown, wissenschaftliche Beraterin von Match.com

@@ -109,6 +109,7 @@ Russlands Überfall auf die Ukraine verurteilt Ambos ohne Einschränkung, seine 
 - [[DenkerVita/Nicole Deitelhoff|Nicole Deitelhoff]] — Auch die Friedensforscherin hält den Angriff auf den Iran für völkerrechtswidrig. Sie fragt als Politikwissenschaftlerin weiter, was eine Norm am Leben hält. Zugrunde gehe sie erst, wenn niemand mehr den Bruch kritisiert.
 - [[DenkerVita/Joschka Fischer|Joschka Fischer]] — Der Außenminister des Kosovo-Kriegs, den Ambos zu den westlichen Verstößen gegen das Gewaltverbot zählt.
 - [[DenkerVita/Michael Kirby|Michael Kirby]] — Kirbys Kommission stellte in Nordkorea Verbrechen gegen die Menschlichkeit fest und keinen Völkermord. Das passt zu Ambos' Satz, ein Nein zum Genozid entlaste niemanden, so unsere Lesart.
+- [[DenkerVita/Wolff Heintschel von Heinegg|Wolff Heintschel von Heinegg]] — Zwei Völkerrechtler, zwei Antworten auf den Angriff auf den Iran: Ambos hält ihn für rechtswidrig. Heintschel von Heinegg hält ihn für rechtmäßig, weil der Krieg aus seiner Sicht schon bestand.
 
 ## Gedankenwelten-Notes
 

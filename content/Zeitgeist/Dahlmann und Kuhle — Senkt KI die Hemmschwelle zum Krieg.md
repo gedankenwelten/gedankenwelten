@@ -260,6 +260,10 @@ Suleyman vergleicht KI-Prüfer mit Waffeninspektoren und erwartet eine Einigung 
 
 Im April 2026 kündigt Kyrylo Budanow, Leiter des ukrainischen Präsidialamts, Systeme an, die ihre Ziele selbst erkennen und schon existierten. Wer dann noch entscheidet, fragt im Video niemand; hier ist es Dahlmanns erste Frage, so unsere Lesart.
 
+### → [[Zeitgeist/Wolff Heintschel von Heinegg — Was im Krieg erlaubt ist#Wann wird aus einem Fehler ein Verbrechen?|Wolff Heintschel von Heinegg — Was im Krieg erlaubt ist]]
+
+Kuhle erzählt von Kundus und dem Minister, der gehen musste. Dort steht, was aus dem Strafverfahren wurde: eingestellt, und das Bundesverfassungsgericht ließ es dabei. Daneben die Schule von Minab, bei der auch ein KI-System eine Rolle gespielt haben könnte.
+
 ---
 
 ## Weiterdenken

@@ -3,7 +3,7 @@ title: "Was kann das Völkerrecht?"
 date: 2026-10-05
 erstellt: 2026-10-05
 aktualisiert: 2026-12-30
-description: "Klare Normen, kaum Vollstreckung, ein Gericht, das seine eigenen Richter nicht schützen kann. Acht offene Fragen: Schreckt das Völkerrecht ab, ist es Siegerjustiz, wer setzt es durch, wann ist es Völkermord, lässt er sich verhüten, hilft es, den Bruch zu benennen, wann darf ein Staat zuerst schlagen, und worauf ruht es?"
+description: "Klare Normen, kaum Vollstreckung, ein Gericht, das seine eigenen Richter nicht schützen kann. Neun offene Fragen: Schreckt das Völkerrecht ab, ist es Siegerjustiz, wer setzt es durch, wann ist es Völkermord, lässt er sich verhüten, hilft es, den Bruch zu benennen, wann darf ein Staat zuerst schlagen, was ist im Krieg erlaubt, und worauf ruht es?"
 raetsel: "Der Platz ist leer. Die Waage steht. Nur die Schatten bewegen sich."
 panorama-art: wachsend
 tags:
@@ -30,7 +30,7 @@ tags:
 </details>
 
 > [!abstract] Worum es geht
-> Klare Normen, kaum Vollstreckung, ein Gericht, das seine eigenen Richter nicht vor Sanktionen schützen kann. Seit Russland die Ukraine überfiel, die USA und Israel den Iran bombardieren und in Den Haag über Gaza verhandelt wird, heißt es oft, das Völkerrecht sei am Ende. Die einen halten es für ein Werkzeug der Starken, die anderen für das Einzige, was zwischen uns und dem Recht des Stärkeren steht. Dieses Panorama stellt acht Fragen, an denen sich die Stimmen der Gedankenwelten reiben: ob das Völkerrecht überhaupt etwas bewirkt, ob es nur die Verlierer trifft, wer es durchsetzen soll, wenn die Mächtigsten es nicht wollen, wann ein Verbrechen Völkermord heißen darf, ob es sich verhüten lässt, bevor es geschieht, ob es hilft, einen Bruch beim Namen zu nennen, wann ein Staat zuerst schlagen darf, und worauf dieses Recht ruht, wenn die Macht, die es trug, nicht mehr will. Zu jeder Frage der Stand der Forschung, wo es einen gibt.
+> Klare Normen, kaum Vollstreckung, ein Gericht, das seine eigenen Richter nicht vor Sanktionen schützen kann. Seit Russland die Ukraine überfiel, die USA und Israel den Iran bombardieren und in Den Haag über Gaza verhandelt wird, heißt es oft, das Völkerrecht sei am Ende. Die einen halten es für ein Werkzeug der Starken, die anderen für das Einzige, was zwischen uns und dem Recht des Stärkeren steht. Dieses Panorama stellt neun Fragen, an denen sich die Stimmen der Gedankenwelten reiben: ob das Völkerrecht überhaupt etwas bewirkt, ob es nur die Verlierer trifft, wer es durchsetzen soll, wenn die Mächtigsten es nicht wollen, wann ein Verbrechen Völkermord heißen darf, ob es sich verhüten lässt, bevor es geschieht, ob es hilft, einen Bruch beim Namen zu nennen, wann ein Staat zuerst schlagen darf, was erlaubt ist, wenn der Krieg begonnen hat, und worauf dieses Recht ruht, wenn die Macht, die es trug, nicht mehr will. Zu jeder Frage der Stand der Forschung, wo es einen gibt.
 
 > [!info] Ein wachsendes Panorama
 > Die meisten Panoramen sind Momentaufnahmen. Dieses wächst: Wenn eine Note in ihrer *Nachbesprechung* eine dieser Fragen vertieft, kommt ihre Stimme hierher, und was sie an Forschung mitbringt, auch. Die erste war [[Christoph Safferling — Nuernberg und die Ohnmacht des Voelkerrechts|Christoph Safferling bei Jung & Naiv]] im Oktober 2026. Unten steht, welche Notes seither dazukamen.
@@ -304,6 +304,29 @@ Am 28. Dezember 2026 bombardierten die USA Lagerhallen im Hafen von Havanna, in 
 
 ---
 
+## Was ist im Krieg erlaubt?
+
+Hat ein Krieg begonnen, fragt das Recht nicht mehr, wer ihn begonnen hat. Die Regeln für das Kämpfen gelten für beide Seiten gleich. Die wichtigste: Angegriffen werden dürfen Soldaten und militärische Ziele, Zivilpersonen nicht, solange sie nicht selbst unmittelbar mitkämpfen ([Zusatzprotokoll I, Artikel 51](https://ihl-databases.icrc.org/en/ihl-treaties/api-1977/article-51)). Wer angreift, muss alles praktisch Mögliche tun, um sein Ziel zu prüfen ([Artikel 57](https://ihl-databases.icrc.org/en/ihl-treaties/api-1977/article-57)), und im Zweifel gilt ein ziviles Gebäude als zivil. Ob auch Staaten an diese Zweifelsregel gebunden sind, die dem Protokoll nicht beigetreten sind, ist umstritten (→ [[Jung und Naiv — Bombardierte Krankenhaeuser in Gaza#Wer beweist den Schutz?|Nachbesprechung]]). Nicht jedes zivile Opfer ist damit ein Rechtsbruch. Verboten ist es, Zivilpersonen absichtlich oder wahllos anzugreifen, bei der Prüfung nachlässig zu sein und Schäden in Kauf zu nehmen, die in keinem Verhältnis zum militärischen Vorteil stehen.
+
+Nicht jeder Verstoß ist auch strafbar. Dafür braucht es Vorsatz, und wie viel davon, hängt am Gericht: Das Jugoslawien-Tribunal ließ bewusstes Inkaufnehmen genügen ([Galić](https://www.icty.org/x/file/Legal%20Library/jud_supplement/supp46-e/galic.htm)), der Strafgerichtshof verlangt in der Regel Wissen und Wollen ([Artikel 30](https://ihl-databases.icrc.org/en/ihl-treaties/icc-statute-1998/article-30)). An der Schule von Minab, wo am 28. Februar 2026 nach Angaben der Staatsanwaltschaft 156 Menschen starben, unter ihnen 120 Kinder, scheiden sich daran die Ansichten. Eine UN-Mission sieht hinreichende Gründe für ein Kriegsverbrechen der USA ([A/HRC/63/61](https://www.ecoi.net/en/file/local/2145088/a-hrc-63-61-auv-ffmi.pdf)); ein Gericht hat nicht entschieden (→ [[Wolff Heintschel von Heinegg — Was im Krieg erlaubt ist#Wann wird aus einem Fehler ein Verbrechen?|Nachbesprechung]]).
+
+Die Drohne stellt eine alte Regel neu. Wer sich ergibt, darf nicht mehr angegriffen werden. Der Kommentar des Roten Kreuzes verlangt dafür eine klar gezeigte Absicht, keine Festnahme ([Rn. 1612 und 1619](https://ihl-databases.icrc.org/en/ihl-treaties/api-1977/article-41/commentary/1987)). Andere halten eine Ergebung gegenüber Luftfahrzeugen für unwirksam, weil dort niemand Gefangene machen kann. Ein Überblick über die Lehre nennt die Beurteilung im Einzelfall vorherrschend ([Biggerstaff und Chiaramonte 2023](https://lieber.westpoint.edu/legal-practical-challenges-surrender-drones/), Fachbeitrag).
+
+**Die Stimmen**
+
+- **[[Wolff Heintschel von Heinegg — Was im Krieg erlaubt ist#Der Zug|Wolff Heintschel von Heinegg]]:** Vermuten reicht nicht; wer angreift, braucht für dieses eine Ziel hinreichende Sicherheit. Vor einer Drohne, meint er persönlich, könne man sich aber nicht wirksam ergeben.
+- **[[Schwarz und Obermaier — Vom Smartphone ins Gericht#Die juristische Einordnung die imaginäre Linie|Alexander Schwarz]]:** Es zählt, wer jemand ist, und nicht, wo er steht; ein Gebiet lasse sich nicht pauschal zur rechtsfreien Zone erklären.
+- **[[Jung und Naiv — Bombardierte Krankenhaeuser in Gaza#Ein Krankenhaus muss beweisen, dass es keine Waffe ist|Tankred Stöbe]]:** In der Praxis habe sich die Regel umgedreht. Das Krankenhaus müsse beweisen, dass es keine Waffe ist.
+- **[[WDR Europaforum — Out of order Voelkerrecht#Der Testfall das Schweigen der Bundesregierung zum Irankrieg|Kai Ambos]]:** Zur Schule in Minab fragt er, was man den Eltern sagen solle. Dass eben Späne fallen, wo gehobelt wird, lässt er nicht gelten.
+- **[[Dahlmann und Kuhle — Senkt KI die Hemmschwelle zum Krieg#Macht KI den Krieg humaner? Das Gegenteil ist dokumentiert|Anja Dahlmann]]:** Schnellere Zielauswahl macht den Krieg nicht sauberer; weniger Soldaten auf der einen Seite heißt nicht, dass weniger Zivilpersonen betroffen sind.
+- **[[Dahlmann und Kuhle — Senkt KI die Hemmschwelle zum Krieg#Kundus, oder Wer tritt zurück, wenn niemand entschieden hat?|Konstantin Kuhle]]:** Geht eine Entscheidung schief, muss am Ende ein Minister zurücktreten können; sonst löst sich der Krieg von menschlicher Verantwortung.
+- **[[Ruben Mawick — Als Sanitaeter an der Ukraine-Front#Der Verwundete von der anderen Seite|Ruben Mawick]]:** Gefangen nehmen, sonst verwunden, und wer sich dann noch nicht ergibt, töten, das sei nun mal Krieg. Für einen verwundeten Russen würde er trotzdem sein Leben riskieren.
+
+> [!question] Die Reibung
+> Heintschel von Heinegg sagt: Wo dich niemand gefangen nehmen kann, kannst du dich nicht wirksam ergeben. Der Kommentar des Roten Kreuzes sagt: Wer sich klar ergibt, ist geschützt, auch wenn ihn niemand abführen kann. *Schützt ein Recht mehr Menschen, wenn es nur verlangt, was im Kampf leicht zu leisten ist, oder wenn es mehr verlangt und öfter gebrochen wird?*
+
+---
+
 ## Worauf ruht es?
 
 Im Januar 2026 verfügte Washington den Rückzug aus 66 internationalen Organisationen und Verträgen ([Weißes Haus](https://www.whitehouse.gov/presidential-actions/2026/01/withdrawing-the-united-states-from-international-organizations-conventions-and-treaties-that-are-contrary-to-the-interests-of-the-united-states/)). Die Sicherheitsstrategie vom Vorjahr sagt, die Zeit sei vorbei, in der die USA die Weltordnung „like Atlas“ stützten ([NSS 2025, S. 12](https://www.whitehouse.gov/wp-content/uploads/2025/12/2025-National-Security-Strategy.pdf)). Bricht das Recht zusammen, wenn sein stärkster Träger geht? Die Theorie der hegemonialen Stabilität legt es nahe. Duncan Snidal hielt schon 1985 dagegen, dass der Niedergang einer Vormacht zu einem besseren und gerechteren Ergebnis führen kann ([Snidal 1985](https://doi.org/10.1017/s002081830002703x), Modellrechnung). Normen überstehen viel Nichtbefolgung ([Percy & Sandholtz 2022](https://doi.org/10.1177/13540661221126018), vier Fälle).
@@ -356,6 +379,7 @@ Gehört die Souveränität, auf die sich alle berufen, der Regierung oder dem Vo
 | 29.12.2026 | [[Bert Hoffmann — Kuba unter dem Druck der USA#Darf man einen Schuppen voller Drohnen bombardieren?\|Bert Hoffmann — Kuba unter dem Druck der USA]] | *Wann darf ein Staat zuerst schlagen?*: der US-Angriff auf Havanna vom 28.12.2026, Besitz statt Unmittelbarkeit (CNN), Finucane zur bisherigen US-Linie, das *Wall Street Journal* als Gegenstimme |
 | 29.12.2026 | [[Gilda con Arne 20 — Humanitäre Intervention im Iran & Boris Palmer#Wie oft gehorchen Staaten einem Gericht ohne Polizei?\|Gilda con Arne 20 — Humanitäre Intervention im Iran]] | *Wer setzt es durch?*: wie oft Urteile des IGH befolgt werden (Ginsburg & McAdams 2004: 68 Prozent, bei Grenzen 18 von 21, bei Gewalt 2 von 5; Posner & Yoo 2005), Eilanordnungen (Alexianu 2023), Nicaragua 1986 |
 | 30.12.2026 | [[Zeitgeist/Kuba im UN-Sicherheitsrat — Wer es beim Namen nennt#Nachbesprechung\|Kuba im UN-Sicherheitsrat — Wer es beim Namen nennt]] | *Hilft es, den Bruch zu benennen?*: Zählung 12/1/3/10/3 im Rat, Berlins zwei Schritte · *Wer setzt es durch?*: Grenada 1983, Panama 1989, Suez 1956 · *Worauf ruht es?*: Volkssouveränität und das Nicaragua-Urteil (Abs. 263, 268) · Sachs und Ferrer als Stimmen |
+| 30.12.2026 | [[Wolff Heintschel von Heinegg — Was im Krieg erlaubt ist#Nachbesprechung\|Wolff Heintschel von Heinegg — Was im Krieg erlaubt ist]] | Neue Frage *Was ist im Krieg erlaubt?*: Ergeben vor der Drohne (Faylaka 1991, Buchan 2018, Artikel 41 mit Kommentar), Fehler und Vorsatz (Grdelica 1999, Kundus 2009, Minab) · Neutralität und Hilfe (Jackson 1941, Clancy 2023, Schweiz 2026) → Waise |
 
 ---
 

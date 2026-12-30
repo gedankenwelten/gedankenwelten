@@ -343,6 +343,10 @@ Auch CARE gab Israel die Daten seiner palästinensischen Mitarbeiter nicht und d
 
 Ein halbes Jahr vor Oxford trägt Jung in Berlin vor, was er Royle hier entgegenhält: wie eine Regierung spricht, wenn der Täter ein Freund ist.
 
+### → [[Zeitgeist/Wolff Heintschel von Heinegg — Was im Krieg erlaubt ist#Der Zug|Wolff Heintschel von Heinegg — Was im Krieg erlaubt ist]]
+
+Dieselbe Zweifelsregel an einem anderen Ort: Wer einen Personenzug angreift, muss wissen, dass er militärisch genutzt wird; vermuten reicht nicht. Und ab wann ein Irrtum über das Ziel ein Verbrechen ist, fragt dort die Nachbesprechung.
+
 ---
 
 ## Weiterdenken

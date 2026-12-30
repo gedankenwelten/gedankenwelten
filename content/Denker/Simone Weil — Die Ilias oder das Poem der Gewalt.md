@@ -388,6 +388,10 @@ Stantons Modell setzt die Entmenschlichung vor das Morden. Interviews mit ruandi
 
 Susan Sontag rühmt Weils Aufsatz und widerspricht ihm: Wer keinen anderen Weg sieht als den bewaffneten Kampf, dem kann die Gewalt aus dem Erleidenden auch einen Märtyrer machen. Ein Foto von Toten spricht darum nicht von selbst gegen den Krieg.
 
+### → [[Zeitgeist/Wolff Heintschel von Heinegg — Was im Krieg erlaubt ist#Die erhobenen Hände|Wolff Heintschel von Heinegg — Was im Krieg erlaubt ist]]
+
+Ein Pilot sieht auf dem Bildschirm einen Menschen, der sich ergibt. Ob er ihn verschonen muss, ist unter Juristen umstritten. Der kleine Abstand zwischen Impuls und Tat, von dem hier die Rede ist, hätte dort Platz, so unsere Brücke.
+
 ---
 
 ## Weiterdenken
