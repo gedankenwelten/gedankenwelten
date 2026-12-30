@@ -242,7 +242,7 @@ Der Weggefährte: Sarr ist Mbembes Mitgründer der *Ateliers de la Pensée* in D
 
 ### → [[Ngugi wa Thiongo — Decolonizing the American University]]
 
-Ngũgĩ trägt Mbembes Kernthese als Yale-Vorlesung vor: Kapitalismus und Rassismus „voneinander geboren", belegt mit Smith, Marx und Eric Williams. Sein „großes Zelt", unter dem Sprachen via Übersetzung gleichberechtigt sprechen, ist die sprachpolitische Fassung von Mbembes planetarer Erdgemeinschaft.
+Auch Ngũgĩ denkt Kapitalismus und Rassismus zusammen: Sie seien „voneinander geboren“, sagt er in Yale und ruft Smith, Marx und Eric Williams als Zeugen auf. Sein „großes Zelt", unter dem Sprachen via Übersetzung gleichberechtigt sprechen, lässt sich neben Mbembes Erdgemeinschaft lesen, so unsere Zusammenstellung.
 
 ---
 

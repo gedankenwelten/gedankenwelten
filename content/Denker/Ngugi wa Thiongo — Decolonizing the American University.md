@@ -1,8 +1,11 @@
 ---
 title: "Ngũgĩ wa Thiong'o — Decolonizing the American University"
-description: "Sprache vollendet, was das Schwert beginnt — Ngũgĩs letzte große Vorlesung über Amerikas drei Gründungsströme und die Frage, wem eine Universität gehört."
+description: "Sprache vollendet, was das Schwert beginnt: Ngũgĩ wa Thiong'o über Amerikas drei Gründungsströme und die Frage, wem eine Universität gehört."
 date: 05.07.2026
-aktualisiert: 11.08.2026
+aktualisiert: 30.12.2026
+modernisiert: 2026-12-30
+originalsprache: en
+raetsel: "Man nähte ihm den neuen Namen auf den Rücken. Lesen konnten ihn nur die anderen."
 tags:
   - denker
   - kalender
@@ -46,15 +49,17 @@ Keine Nachahmung, nur eine Anlehnung — die Gedanken sind die von Ngũgĩ wa Th
 </details>
 
 > [!abstract] Worum es geht
-> Sprache vollendet, was das Schwert beginnt — das ist der Kern von Ngũgĩ wa Thiong'os Yale-Vorlesung über die Dekolonisierung der amerikanischen Universität. Der kenianische Schriftsteller, der 1977 dem Englischen als Literatursprache den Rücken kehrte, erzählt Amerikas Geschichte als Geschichte dreier Gründungsströme — des indigenen, des afroamerikanischen, des europäischen — von denen zwei bis heute nicht gleichberechtigt im Fundament der Wissensinstitutionen liegen. Kein Wut-Vortrag: eine ruhige, anekdotenreiche Beweisführung, die von Shakespeares Caliban über irische Sprachverbote bis zu den Internatsschulen für indigene Kinder reicht — und in einem Bild endet, das man nicht mehr vergisst: Sprachen als Instrumente eines Orchesters, von denen keines das andere zum Verstummen bringen darf.
+> Was das Schwert am Körper beginnt, vollendet die Sprache am Geist: Das ist der Kern von Ngũgĩ wa Thiong'os Yale-Vorlesung über die Dekolonisierung der amerikanischen Universität. Der kenianische Schriftsteller, der dem Englischen als Sprache seiner Romane den Rücken kehrte, erzählt Amerikas Geschichte als Geschichte dreier Gründungsströme, des indigenen, des afroamerikanischen, des europäischen. Zwei davon liegen bis heute nicht gleichberechtigt im Fundament der Universitäten. Er spricht ruhig und in Anekdoten, von Shakespeares Caliban über irische Sprachverbote bis zu den Internatsschulen für indigene Kinder. Und er endet bei einem Bild: Sprachen als Instrumente eines Orchesters, von denen keines das andere zum Verstummen bringen darf.
 
 > [!info] Anlass — der 5. Juli, der stille Dekolonisierungstag
-> Der 5. Juli hat keinen Namen im UN-Kalender, aber ein Gedächtnis. Am 5. Juli 1830 nahmen französische Truppen Algier ein — der Beginn von 132 Jahren Kolonialherrschaft. Am 5. Juli 1962 erklärte Algerien seine Unabhängigkeit und wählte das Datum mit Bedacht: Der Tag der Eroberung sollte fortan der Tag der Befreiung sein. Derselbe Tag trägt zwei weitere Befreiungen: 1811 erklärte Venezuela als erstes Land Spanisch-Amerikas seine Unabhängigkeit, 1975 wurde Kap Verde von Portugal frei — erkämpft von der Bewegung Amílcar Cabrals, der die Freiheit selbst nicht mehr sah. Drei Kontinente, drei Wellen der Entkolonialisierung, ein Datum. Und darunter die Frage, die Ngũgĩs Lebensfrage war: Was wird eigentlich frei, wenn ein Land frei wird — das Territorium, oder auch die Sprache, das Denken, die Erzählung?
+> Der 5. Juli hat keinen Namen im UN-Kalender, aber ein Gedächtnis. Am 5. Juli 1830 nahmen französische Truppen Algier ein — der Beginn von 132 Jahren Kolonialherrschaft. Am 5. Juli 1962 erklärte Algerien seine Unabhängigkeit und wählte das Datum mit Bedacht: Der Tag der Eroberung sollte fortan der Tag der Befreiung sein. Derselbe Tag trägt zwei weitere Unabhängigkeiten: 1811 erklärte sich Venezuela als erstes Land Spanisch-Amerikas für frei, 1975 wurde Kap Verde von Portugal unabhängig, erkämpft von der Bewegung Amílcar Cabrals, der die Freiheit selbst nicht mehr sah. Darunter liegt eine Frage, die durch Ngũgĩs ganze Vorlesung geht: Was wird eigentlich frei, wenn ein Land frei wird — das Territorium, oder auch die Sprache, das Denken, die Erzählung?
 
-Quelle: [Decolonizing the American University — Yale Council on African Studies](https://www.youtube.com/watch?v=kn4C69pJvd0) (Vorlesung, März 2021)
+Quelle: [Decolonizing the American University — Yale Council on African Studies](https://www.youtube.com/watch?v=kn4C69pJvd0) (Vorlesung, veröffentlicht am 18. März 2021)
+
+*Im Original auf Englisch. Die Zitate haben wir übersetzt.*
 
 > [!info] Wer spricht?
-> **Ngũgĩ wa Thiong'o** (1938–2025) — kenianischer Schriftsteller, Literaturwissenschaftler und einer der einflussreichsten Denker der Dekolonisierung. Aufgewachsen zur Zeit des Mau-Mau-Aufstands, 1977/78 wegen eines regimekritischen Theaterstücks ohne Prozess inhaftiert — im Gefängnis beschloss er, nie wieder Romane auf Englisch zu schreiben, sondern in seiner Muttersprache Gĩkũyũ. Jahrzehntelanges Exil, Professuren in Yale, New York und zuletzt UC Irvine. Sein Essayband *Decolonising the Mind* (1986) wurde zum Grundlagentext einer ganzen Denkrichtung.
+> **Ngũgĩ wa Thiong'o** (1938–2025) — kenianischer Schriftsteller, Literaturwissenschaftler und einer der einflussreichsten Denker der Dekolonisierung. Aufgewachsen zur Zeit des Mau-Mau-Aufstands, 1977/78 nach einem regimekritischen Theaterstück ohne Prozess inhaftiert. In der Zelle schrieb er seinen ersten Roman auf Gĩkũyũ, seiner Muttersprache. Es folgten Jahrzehnte im Exil und Professuren in Yale, New York und an der UC Irvine. Sein Essayband *Decolonising the Mind* (1986) wurde zum Grundlagentext einer ganzen Denkrichtung.
 >
 > → [[DenkerVita/Ngugi wa Thiongo|DenkerVita]]
 
@@ -64,121 +69,188 @@ Quelle: [Decolonizing the American University — Yale Council on African Studie
 
 ### Der Exilant, dem Yale einen Brief schrieb
 
-[▶ 9:13](https://www.youtube.com/watch?v=kn4C69pJvd0&t=553) — Ngũgĩ beginnt mit sich selbst. London, 1988: Ein Mann geht durch eine Stadt, die nicht seine ist, vertrieben aus dem Land, das seines war, und ihn erreicht ein Brief aus Yale — eine Einladung ans English Department. Wenig später sitzt er in der Bibliothek von New Haven, schlägt eine kenianische Zeitung auf und liest, was sein Staat über ihn zu erzählen weiß: Man habe ihn in Ostafrika gesichtet, konspirierend mit Revolutionären.
+[▶ 8:23](https://www.youtube.com/watch?v=kn4C69pJvd0&t=503) — Ngũgĩ beginnt mit sich selbst. London, 1988: Ein Mann geht durch eine Stadt, die nicht seine ist, vertrieben aus dem Land, das seines war, und ihn erreicht ein Brief aus Yale, eine Einladung ans English Department. Später sitzt er in der Bibliothek von New Haven, schlägt eine kenianische Zeitung auf und findet sich in den Schlagzeilen: Man habe ihn im Sudan gesichtet, im Gespräch mit anderen Revolutionären, über einem Plan für die kommunistische Übernahme Ostafrikas.
 
-> *„Ich wusste nicht, wie ich gleichzeitig in Yale sein konnte — ich hatte dieses Ostafrika nie betreten."*
+> *„Ich wusste nicht, wie ich gleichzeitig in Yale und im Sudan sein konnte. Tatsächlich hatte ich dieses Land nie betreten.“* [▶ 10:40](https://www.youtube.com/watch?v=kn4C69pJvd0&t=640)
 
-Man sollte diese Anekdote ernster nehmen, als ihr Charme erlaubt. Ein Staat, der einen Mann fürchtet, erfindet ihn neu; er schreibt ihm ein Leben, das seiner Furcht die Form gibt. Und sie erklärt, von wo aus Ngũgĩ spricht: Die amerikanische Universität war sein Zufluchtsort — *„dafür sage ich immer: danke, Yale"* —, und sie ist der Gegenstand seiner Kritik. Er spricht als Bewohner, der die Baupläne kennt. [▶ 6:54](https://www.youtube.com/watch?v=kn4C69pJvd0&t=414) — Er gesteht sogar, die Aufgabe sei ihm schwergefallen, denn die amerikanische Akademie ist diverser als die meisten westlichen: Black Studies, Ethnic Studies, Women's Studies wurden hier erkämpft, von der Bürgerrechtsbewegung, gegen Widerstand — und das vergisst er keinen Moment.
+Man sollte diese Anekdote ernster nehmen, als ihr Charme erlaubt. Ein Staat, der einen Mann fürchtet, erfindet ihn neu; er schreibt ihm ein Leben, das seiner Furcht die Form gibt.
+
+[▶ 11:29](https://www.youtube.com/watch?v=kn4C69pJvd0&t=689) — Dann eine zweite Geschichte. In London, bei einer Veranstaltung der BBC und der English-Speaking Union unter dem Titel „Englisch, eine Sprache für die Welt“, hatte er seinen Vortrag auf Gĩkũyũ geschrieben, die Übersetzung vorgelesen, Anfang und Schluss aber im Original, und Kiswahili als Weltsprache empfohlen, weil es keine imperiale Vergangenheit habe *(ganz so ist es nicht → [[#Wem gehört das Zelt?|Nachbesprechung]])*. Kaum war er fertig, öffnete sich ein Vorhang, und heraus trat der Herzog von Edinburgh, der Schirmherr des Vereins. Er hatte alles mitgehört, war sehr höflich und sagte, er sei griechischer Herkunft und könne diese Haltung verstehen. Den Text auf Gĩkũyũ wollte niemand drucken, bis das *Yale Journal of Criticism* es 1991 tat. *„Dafür sage ich immer: danke, Yale.“*
+
+Er spricht also als einer, der im Haus gewohnt hat und ihm etwas schuldet. [▶ 6:51](https://www.youtube.com/watch?v=kn4C69pJvd0&t=411) — Und er gesteht, die Aufgabe sei ihm schwergefallen, denn die amerikanische Akademie ist vielfältiger als die meisten westlichen: Black Studies, Ethnic Studies, Women's Studies kamen aus den Kämpfen der Bürgerrechtsbewegung, und das vergisst er keinen Moment.
 
 ### Kapitalismus, Sklaverei, Kolonie — eine Geburtsurkunde
 
-[▶ 16:23](https://www.youtube.com/watch?v=kn4C69pJvd0&t=983) — Dann die historische Grundierung, und Ngũgĩ wählt seine Zeugen mit Bedacht: nicht Fanon, nicht Césaire — Adam Smith und Karl Marx, zwei Männer, die einander in fast allem widersprachen und in diesem einen Punkt einig waren. Smith nannte die Entdeckung Amerikas und die Passage um das Kap der Guten Hoffnung *„die zwei größten Ereignisse in der Geschichte der Menschheit"*; Marx beschrieb, wie die Ausplünderung beider Indien und die Verwandlung Afrikas in ein *„Geheg zur Handelsjagd auf Schwarzhäute"* die *„Morgenröte der kapitalistischen Ära"* ankündigten. Wer den Wohlstand des Westens verstehen will, sagen beide, muss dorthin schauen, wo er herkam.
+[▶ 16:13](https://www.youtube.com/watch?v=kn4C69pJvd0&t=973) — Dann die historische Grundierung, und als Zeugen ruft Ngũgĩ zwei Männer auf, die einander in fast allem widersprochen hätten: Adam Smith und Karl Marx. Smith nannte die Entdeckung Amerikas und die Passage um das Kap der Guten Hoffnung die zwei größten Ereignisse in der Geschichte der Menschheit. Das *Kommunistische Manifest* nimmt den Gedanken auf: Beide Fahrten schufen „der aufkommenden Bourgeoisie ein neues Terrain“. Und im *Kapital* legt Marx nach, was auf diesem Terrain geschah: die Ausrottung und Versklavung der Bevölkerung Amerikas, die Plünderung Ostindiens, die Verwandlung Afrikas „in ein Geheg zur Handelsjagd auf Schwarzhäute“, das alles sei „die Morgenröte der kapitalistischen Produktionsära“. Der Ausdruck ist Marx' eigener, und er meint ihn als Anklage. Wer dazu mehr wissen will, dem empfiehlt Ngũgĩ den Historiker Eric Williams.
 
-> *„Der moderne Kapitalismus und der Rassismus wurden voneinander geboren. Die Hierarchie des Kapitalismus spiegelt sich in allen Systemen, die aus ihm hervorgehen — auch in den Wissenssystemen."*
+> *„Der moderne Kapitalismus und der Rassismus wurden voneinander geboren. Die Hierarchie des Kapitalismus spiegelt sich in allen Systemen, die aus ihm hervorgehen, auch in denen, die Wissen hervorbringen.“* [▶ 17:41](https://www.youtube.com/watch?v=kn4C69pJvd0&t=1061)
 
-[▶ 18:47](https://www.youtube.com/watch?v=kn4C69pJvd0&t=1127) — Daraus folgt seine wichtigste Unterscheidung: **Protektorat** und **Siedlerkolonie**. Im Protektorat — Nigeria, Ghana, Uganda — setzt der Eroberer eine Regierung ein, übernimmt Minen und Handel und lässt den Menschen ihr Land. In der Siedlerkolonie nimmt er das Land selbst; Kenia weiß das, Südafrika weiß es, Simbabwe auch. Und dann der Satz, den man zweimal lesen muss, weil er am Selbstbild ganzer Nationen rührt: Amerika, Kanada, Australien und Neuseeland waren Siedlerkolonien, *die souverän wurden* — ihre Freiheit stand auf dem Land und dem Rücken derer, die sie unterworfen hatten.
+[▶ 18:28](https://www.youtube.com/watch?v=kn4C69pJvd0&t=1108) — Daraus folgt eine Unterscheidung, die den Rest trägt: **Protektorat** und **Siedlerkolonie**. Im Protektorat — er nennt Nigeria, Ghana, Uganda — setzt der Eroberer eine Regierung ein, übernimmt den Bergbau und lässt den Menschen ihr Land. In der Siedlerkolonie nimmt er auch das Land; Kenia weiß das, Südafrika weiß es, Simbabwe auch. Und dann der Satz, den man zweimal lesen muss, weil er am Selbstbild ganzer Nationen rührt: Amerika, Kanada, Australien und Neuseeland waren Siedlerkolonien, *die souverän wurden*, auf dem Rücken der Menschen und auf dem Land, das sie kolonisiert hatten.
 
-> *„Ihre Unabhängigkeit von den imperialen Zentren galt im Kern der weißen Bevölkerung — nicht den indigenen und schwarzen Menschen. Souveränität der Niederlage für die Kolonisierten, Souveränität der Eroberung für die Eroberer."* [▶ 20:20](https://www.youtube.com/watch?v=kn4C69pJvd0&t=1220)
+> *„Ihre Unabhängigkeit von den imperialen Zentren galt im Kern der weißen Bevölkerung und nicht den indigenen und schwarzen Menschen. […] Souveränität der Niederlage für die Kolonisierten, Souveränität der Eroberung für den Kolonisator.“* [▶ 19:55](https://www.youtube.com/watch?v=kn4C69pJvd0&t=1195)
 
-[▶ 21:58](https://www.youtube.com/watch?v=kn4C69pJvd0&t=1318) — Für dieselbe Spaltung des Gedächtnisses zitiert er Frederick Douglass' Rede von 1852: *„What to the American slave is your Fourth of July?"* — Was ist dem amerikanischen Sklaven euer Vierter Juli? Dieselbe Nationalfeier weckt drei verschiedene Erinnerungen: die der Nachfahren der Versklavten, die der Enteigneten, die der Eroberer.
+[▶ 21:20](https://www.youtube.com/watch?v=kn4C69pJvd0&t=1280) — Für dieselbe Spaltung des Gedächtnisses zitiert er die Rede von Frederick Douglass, dem einst versklavten Abolitionisten, aus dem Jahr 1852, gehalten am 5. Juli: *„What, to the American slave, is your Fourth of July?“* — Was ist dem amerikanischen Sklaven euer Vierter Juli? Derselbe Feiertag weckt verschiedene Erinnerungen: bei denen, deren Vorfahren in Ketten kamen, bei denen, deren Land genommen wurde, und bei denen, deren Vorfahren als Eroberer kamen.
 
 > [!question] Weitergedacht
-> Ngũgĩ sagt: Die Unabhängigkeit der Siedlerkolonien war eine Unabhängigkeit *für die Eroberer*. Der 5. Juli erzählt die Gegengeschichte — Algerien, Kap Verde, Venezuela: Kolonisierte erklären sich frei. Aber Ngũgĩs Frage wandert mit: *Wie viel Siedler-Souveränität steckt in jeder Unabhängigkeit, die Sprache und Institutionen des Eroberers behält?*
+> Der 5. Juli stellt Ngũgĩs Unterscheidung auf die Probe. In Algerien und auf Kap Verde löste sich ein kolonisiertes Volk von seiner Kolonialmacht. In Venezuela trugen die Unabhängigkeit von 1811 vor allem die Kreolen, die im Land geborenen Nachfahren der Spanier. *Wessen Freiheit wurde da gefeiert — und wie viel Siedler-Souveränität steckt in jeder Unabhängigkeit, die Sprache und Institutionen des Eroberers behält?*
 
 ### Prosperisch — die Eroberung des Geistes
 
-[▶ 22:44](https://www.youtube.com/watch?v=kn4C69pJvd0&t=1364) — Nun das Herzstück, Ngũgĩs Lebensthema: Was das Schwert am Körper beginnt, vollendet die Sprache am Geist. Sein erstes Beispiel steht bei Shakespeare. Caliban, dem sie das Land genommen haben und den Leib dazu, muss sich sagen lassen, er habe vor Prospero *keine Sprache* besessen — er, der eine Mutter hatte, die mit ihm gesprochen haben muss, in ihrer Sprache, an die sich niemand mehr erinnern will. Ngũgĩ tauft die geschenkte Sprache mit beißendem Witz **„Prosperisch"**: die Sprache, in der Caliban sich fortan nur noch so kennen kann, wie der Herr ihn sieht.
+[▶ 22:09](https://www.youtube.com/watch?v=kn4C69pJvd0&t=1329) — Nun das Herzstück, Ngũgĩs Lebensthema: Was das Schwert am Körper beginnt, vollendet die Sprache am Geist. Sein erstes Beispiel steht bei Shakespeare, im *Sturm*. Caliban, dem sie das Land genommen haben und den Leib dazu, muss sich sagen lassen, er habe vor Prospero *keine Sprache* besessen — er, der eine Mutter hatte, die mit ihm gesprochen haben muss. Ngũgĩ tauft die geschenkte Sprache **„Prosperisch“**, auf Englisch *Prosperish*, und hört das *perish* darin: Geh und geh zugrunde, mit Prosperisch. Hätte Caliban seine eigene Sprache behalten dürfen, besäße er jetzt zwei, seine und die der Macht.
 
-[▶ 25:48](https://www.youtube.com/watch?v=kn4C69pJvd0&t=1548) — Das zweite Beispiel ist historisch, und es sitzt: Die Engländer erprobten die Spracheroberung zuerst in Europa. In Irland. Als das Schwert die Iren nicht brach, empfahl der Dichter Edmund Spenser — Verfasser der *Faerie Queene* und zugleich Plantagenbesitzer in Munster, man halte beides nebeneinander aus — die Auslöschung des Gedächtnisses durch Sprache und Namen: Gäben die Iren ihre O's und Mac's auf, *„würden sie bald vergessen, wer sie waren."* Schon die Statuten von Kilkenny (1366) hatten das Irische im Umkreis englischer Siedlungen verboten, und zwar auch den englischen Siedlern selbst — die hatten nämlich begonnen, Irisch zu lernen, weil dort die lebendigere Schriftkultur zu Hause war. Spensers Nachbar und Freund in Irland hieß Walter Raleigh; er gründete Virginia, die erste englische Kolonie in Amerika. Ngũgĩ behauptet keine Kausalität. Er hängt nur die Karte auf, auf der man die Route sieht.
+[▶ 25:09](https://www.youtube.com/watch?v=kn4C69pJvd0&t=1509) — Das zweite Beispiel ist historisch: Die Engländer erprobten die Spracheroberung zuerst in Europa. In Irland. Als das Schwert die Iren nicht bezwang, kam der Dichter Edmund Spenser, Verfasser der *Faerie Queene* und zugleich Siedler in Munster (man halte beides nebeneinander aus), und empfahl in seinem Dialog über Irland, das Gedächtnis durch Sprache und Namen zu löschen. Gäben die Iren ihre O's und Mac's auf, so fasst Ngũgĩ ihn zusammen, *„würden sie bald vergessen, wer sie waren“*. Schon die Statuten von Kilkenny [▶ 46:05](https://www.youtube.com/watch?v=kn4C69pJvd0&t=2765) hatten 1366 das Irische auch den englischen Siedlern verboten. Die hatten nämlich angefangen, es zu lernen; es war damals lebendiger als das Englische, sagt Ngũgĩ, in der Schrift und in allem anderen. So macht man es ja, wenn man irgendwohin kommt: Man lernt die Sprache der Leute, die schon da sind.
 
-[▶ 28:59](https://www.youtube.com/watch?v=kn4C69pJvd0&t=1739) — In Amerika wurden afrikanische Sprachen auf den Plantagen verboten. Der Satz, der daraus folgt, ist von schlichter Wucht:
+Spensers Nachbar und Freund in Irland war Walter Raleigh, für Ngũgĩ der Gründer Virginias *(Raleighs Siedlungsversuche auf Roanoke scheiterten → [[#Faktencheck|Faktencheck]])*. Eine direkte Folge will er daraus ausdrücklich nicht machen. Er hängt nur die Karte auf, auf der man die Route sieht.
 
-> *„Alle versklavten Afrikaner wurden gewaltsam von den Sprachen ihrer Heimat getrennt. Die europäischen Siedler wurden nie von den Sprachen ihrer europäischen Heimat getrennt."*
+[▶ 28:12](https://www.youtube.com/watch?v=kn4C69pJvd0&t=1692) — Auf den amerikanischen Plantagen seien später die afrikanischen Sprachen verboten worden *(ein allgemeines Verbot haben wir nicht belegt gefunden → [[#Faktencheck|Faktencheck]])*. Der Satz, der daraus folgt, ist von schlichter Wucht:
+
+> *„So wurden alle versklavten Afrikaner gewaltsam von den Sprachen ihrer Heimat getrennt. Die europäischen Siedler aber wurden nie von den Sprachen ihrer europäischen Heimat getrennt.“*
 
 ### Was die Versklavten aus dem Verbot schufen
 
-[▶ 29:45](https://www.youtube.com/watch?v=kn4C69pJvd0&t=1785) — Und dann dreht der Vortrag ins Erstaunliche. Was taten Menschen, denen die Sprache verboten war und die Schrift dazu, die geprügelt wurden, wenn man sie mit einer Bibel erwischte? Sie taten, was Menschen tun, seit es sie gibt: Sie *schufen neue Sprachen*, aus den Resten der verbotenen und den englischen Lauten ringsum. Und aus diesem Signifikationssystem — man nenne es Black English oder wie man will — kamen die Spirituals, kam der Blues, der Jazz, der Hip-Hop: das, woran die Welt denkt, wenn sie an amerikanische Kultur jenseits von Hollywood denkt. Die Enterbten haben dem Land seine Stimme gegeben.
+[▶ 28:57](https://www.youtube.com/watch?v=kn4C69pJvd0&t=1737) — Und dann dreht der Vortrag ins Erstaunliche. Was taten Menschen, denen man die eigene Sprache nahm und die Schrift der anderen verwehrte? Sie taten, was Menschen tun, seit es sie gibt: Sie *schufen neue Sprachen*, aus den Sprechrhythmen der verbotenen und den englischen Lauten ringsum. Man nenne es Black English oder wie man will, sagt Ngũgĩ, es ist ein Sprachsystem. Aus ihm kamen die Spirituals, der Blues, der Jazz, der Hip-Hop: das, woran die meisten denken, wenn sie an amerikanische Kultur jenseits von Hollywood und Sport denken.
 
-[▶ 31:20](https://www.youtube.com/watch?v=kn4C69pJvd0&t=1880) — Hier wagt Ngũgĩ seine kühnste These: Der Traum der Unabhängigkeit, der in der amerikanischen Unabhängigkeitserklärung kulminierte, sei *zuerst in einem Spiritual der Versklavten* laut geworden, nicht in den Häusern der weißen Pflanzerklasse: *„Oh Freedom — and before I be a slave, I'll be buried in my grave."* Der Gesang setzt Gleichheit vor Gott voraus — die Unabhängigkeitserklärung wird sie behaupten.
+[▶ 31:10](https://www.youtube.com/watch?v=kn4C69pJvd0&t=1870) — Hier wagt er seine kühnste These, und er sagt selbst, dass er sie wagt: Der Traum, der in der amerikanischen Unabhängigkeitserklärung gipfelte, sei *zuerst in den Spirituals der Versklavten* laut geworden, nicht in den Schlössern der weißen Pflanzer. *„Oh Freedom — and before I'd be a slave, I'll be buried in my grave.“* *(Das Lied ist erst nach dem Bürgerkrieg belegt → [[#Faktencheck|Faktencheck]].)* Wer so singt, sagt Ngũgĩ, setzt die Gleichheit vor Gott schon voraus.
 
-[▶ 32:55](https://www.youtube.com/watch?v=kn4C69pJvd0&t=1975) — Wie die Pflanzerklasse mit dieser Freiheitssehnsucht umging, fasst Ngũgĩ in einen psychologischen Begriff: **Introjektion**, das Gegenteil der Projektion — sich die Ängste und Sehnsüchte eines anderen zu eigen machen, bis man sie für die eigenen hält. Sein Beispiel ist John Newton, Sklavenhändler mit eigenem Schiff, der an Deck *Amazing Grace* dichtete: *„Er verwandelte das Stöhnen der Versklavten unter Deck"* in die Hymne seiner eigenen Erlösung. Man kann das Lied seither nicht mehr hören, ohne beide Decks zu hören. Und die Gegenwart kennt die Figur gut — Weiße, die auf Black Lives Matter antworten, *sie* seien die eigentlich Unterdrückten; Ngũgĩ hat dieselbe Geste bei den Siedlerminderheiten in Kenia und Südafrika gesehen, die auf dem Höhepunkt der antikolonialen Kämpfe die Sprache der Befreiungsbewegungen kaperten und Freiheit riefen, während sie sie verweigerten.
+[▶ 31:58](https://www.youtube.com/watch?v=kn4C69pJvd0&t=1918) — Was die Pflanzer mit dieser Sehnsucht machten, fasst er in einen psychologischen Begriff: **Introjektion**, das Gegenteil der Projektion. Man nimmt die Ängste oder Wünsche eines anderen als die eigenen. Sein Beispiel ist John Newton, der Sklavenhändler. Er habe sogar eigene Schiffe besessen, eines hieß *The African*, und an Deck habe er zum Zeitvertreib *Amazing Grace* gedichtet, während unter ihm die Gefangenen lagen. Er habe *„das Stöhnen der Versklavten unter Deck“* in seine eigenen geistlichen Wunden verwandelt *(Newton schrieb das Lied erst als Pfarrer, achtzehn Jahre nach seiner letzten Fahrt → [[#Faktencheck|Faktencheck]])*. [▶ 34:14](https://www.youtube.com/watch?v=kn4C69pJvd0&t=2054) — Die Geste, um die es ihm geht, kennt er aus eigener Anschauung: Auf dem Höhepunkt der antikolonialen Kämpfe erklärten sich in Kenia und Südafrika weiße Siedler, eine kleine Minderheit, zu den eigentlich Unterdrückten und verlangten Freiheit in den Worten der Befreiungsbewegungen. Dasselbe hört er in manchen weißen Antworten auf Black Lives Matter.
 
 > [!note] Eigene Einschätzung
-> Die Introjektions-Passage ist das analytisch Schärfste am Vortrag — und das Aktuellste. Sie beschreibt präzise den Mechanismus, der hier schon einen Namen hat: [[Panorama/Gekaperte Zeichen]] — die Aneignung der Opferrolle und der Befreiungssprache durch die Mächtigeren. Dass Ngũgĩ dafür ein Kirchenlied nimmt, das bis heute als Inbegriff der Läuterung gilt, ist bewusste Provokation — und hält doch der Prüfung stand: Newton schrieb die Verse Jahre bevor er die Sklaverei bereute, und *Amazing Grace* wurde später ausgerechnet zur Hymne der Bürgerrechtsbewegung. Das Zeichen wurde zweimal gekapert — einmal nach oben, einmal zurück.
+> Für uns ist das die schärfste Stelle des Vortrags. Sie beschreibt einen Mechanismus, dem wir an anderer Stelle nachgegangen sind: [[Panorama/Gekaperte Zeichen|Gekaperte Zeichen]], das Übernehmen der Opferrolle durch die, die mächtiger sind. Nur das Beispiel trägt nicht so, wie Ngũgĩ es erzählt. *Amazing Grace* entstand nicht über den Köpfen der Gefangenen, sondern Ende 1772 in einem englischen Pfarrhaus.
+>
+> Wahr bleibt etwas Leiseres, und vielleicht ist es das Schwerere. Der Mann, der sich in diesem Lied einen Verlorenen nennt, hatte Menschen als Fracht gefahren. Öffentlich verurteilt hat er den Sklavenhandel erst 1788, und er nannte es selbst ein Bekenntnis, das zu spät kommt. Fünfzehn Jahre lang stand die Gnade schon im Lied, und von den Menschen unter Deck war noch keine Rede. Später sangen es die Marschierenden der Bürgerrechtsbewegung.
 
-### „Kill the Indian, save the man"
+### „Kill the Indian, save the man“
 
-[▶ 36:00](https://www.youtube.com/watch?v=kn4C69pJvd0&t=2160) — Für die indigenen Sprachen Amerikas reichte das Verbot nicht einmal aus: *„Die meisten traf ein Schicksal, das schlimmer war als ein Bann — der Genozid an den Sprechern, der auch der Tod der Sprache ist."* Er erzählt von Captain Thomas Hunt, der 1614 entführte Angehörige der Küstenvölker Neuenglands nach Spanien verkaufte. Als Überlebende den Weg zurück fanden, gab es die Gemeinschaften, deren Sprache sie sprachen, nicht mehr — eingeschleppte Seuchen hatten sie ausgelöscht, und mit ihnen jedes Wort.
+[▶ 35:43](https://www.youtube.com/watch?v=kn4C69pJvd0&t=2143) — Die indigenen Sprachen Amerikas, sagt Ngũgĩ, wurden vielleicht nicht auf dieselbe Weise verboten: *„Die meisten traf ein Schicksal, das schlimmer war als ein Verbot: der Genozid an den Sprechern, in einigen Fällen, und das heißt auch der Tod der Sprache.“* Er erzählt von Captain Thomas Hunt, der 1614 Wampanoag von der Küste Neuenglands als Sklaven nach Spanien verkaufte. Als einige der Überlebenden den Weg zurück fanden, waren ihre Gemeinschaften nicht mehr da, höchstwahrscheinlich von Seuchen ausgelöscht.
 
-[▶ 40:44](https://www.youtube.com/watch?v=kn4C69pJvd0&t=2444) — Dann die Internatsschulen. Luther Standing Bear beschreibt in *My People the Sioux* seinen ersten Schultag in Carlisle: eine Tafel voller Zeichen, die die Kinder nicht lesen können. Jedes Kind muss mit einem Zeigestock auf eines der Zeichen deuten, und der gewählte *Name eines weißen Mannes* wird auf Stoff geschrieben und dem Kind auf den Rücken genäht. Man lese das noch einmal: auf den Rücken, wo man ihn selbst nicht sehen kann, aber jeder andere. Dann kam die Sprache dran. Schulgründer Captain Pratt fasste das Programm in einem Satz zusammen, der keine Deutung mehr braucht: **„Kill the Indian and save the man."** Ngũgĩ stellt ihn neben Lord Macaulays Indien-Denkschrift von 1835 — Ziel sei eine Klasse von Menschen, *„indisch in Blut und Farbe, aber englisch in Geschmack, Meinungen und Moral"*. Ein Muster, kein Einzelfall.
+Und doch endet gerade diese Geschichte nicht dort. [▶ 14:36](https://www.youtube.com/watch?v=kn4C69pJvd0&t=876) — Als Yale ihm 2017 die Ehrendoktorwürde verlieh, saß neben ihm Jessie Little Doe Baird, geehrt für ihre Arbeit an der Rückgewinnung des Wôpanâak, der Sprache der Wampanoag. In ihr fand er, sagt er, eine verwandte Seele. Dekolonisieren und zurückgewinnen gehören für ihn zusammen.
 
-[▶ 37:36](https://www.youtube.com/watch?v=kn4C69pJvd0&t=2256) — Dazwischen die persönlichste Passage. Ngũgĩ liebte seine Gastprofessur in Amherst — die Herbstblätter gegen die untergehende Sonne, die Kollegen, das Gasthaus *Lord Jeff Inn*, in dem er zu Abend aß. Jahre später erfuhr er, wessen Namen er all die Zeit mitgegessen hatte: Lord Jeffery Amherst, der empfahl, den indigenen Völkern pockenverseuchte Decken zu schenken, *„und jede andere Methode zu versuchen, diese verabscheuungswürdige Rasse auszurotten."*
+[▶ 40:11](https://www.youtube.com/watch?v=kn4C69pJvd0&t=2411) — Dann die Internatsschulen. Luther Standing Bear, ein Lakota, beschreibt in *My People the Sioux*, wie er in Carlisle zu seinem Namen kam: Auf der Tafel stehen Zeichen, die die Kinder nicht lesen können. Jedes ist der *Name eines weißen Mannes*. Jedes Kind muss mit einem Zeigestock auf eines deuten, und was es trifft, wird auf Stoff geschrieben und ihm hinten aufs Hemd genäht. Man lese das noch einmal: auf den Rücken, wo man ihn selbst nicht sehen kann, aber jeder andere. Dann kam die Sprache dran.
 
-> *„Kein Denkmal des Genozids sollte je in einer hohen Stätte des Lernens gepflanzt sein — und die stehenden sollten in Museen, damit niemand vergisst."* [▶ 39:57](https://www.youtube.com/watch?v=kn4C69pJvd0&t=2397)
+Der Gründer der Schule, Captain Pratt, gab dem Programm seinen Satz: **„Kill the Indian and save the man.“** Ngũgĩ stellt ihn neben Lord Macaulays Denkschrift zur Bildung in Indien. Sie wollte eine Klasse von Menschen, *„indisch in Blut und Farbe, aber englisch in Geschmack, Meinungen, Moral und Verstand“*. Ähnliche Geschichten höre man aus Kanada, Neuseeland, Australien. Überall wurden die Sprachen der Kolonisierten mit Demütigung und Schmerz verbunden und die des Kolonisators mit Würde und Gelehrsamkeit.
 
-Und man höre genau hin, was er *nicht* fordert: die Auslöschung der Geschichte. Er übernimmt die Formel des Yale-Präsidenten zur Umbenennung des Calhoun College — **Geschichte konfrontieren, nicht tilgen.** Erinnern, um zu korrigieren. Das Denkmal gehört ins Museum, damit niemand vergisst; nur auf den Sockel der Lernenden gehört es nicht.
+[▶ 37:10](https://www.youtube.com/watch?v=kn4C69pJvd0&t=2230) — Dazwischen die persönlichste Passage. Ngũgĩ liebte seine Gastprofessur in Amherst 1991, das bunte Laub gegen die untergehende Sonne, die Kollegen, das Gasthaus *Lord Jeff Inn*, in dem er zu Abend aß. Jahre später erfuhr er, wessen Namen er all die Zeit mitgegessen hatte. Das College, sagt er, heiße nach Lord Jeffery Amherst, und der habe sich das Land verschafft, indem er den Bewohnern Decken mit Pocken gab. Er riet auch anderen, die Indianer so anzustecken und *„jede andere Methode zu versuchen, die dazu dienen kann, diese abscheuliche Rasse auszurotten“* *(der Rat ist belegt, der Landerwerb nicht → [[#Faktencheck|Faktencheck]])*.
+
+> *„Kein Denkmal für einen Genozid sollte je an einer hohen Stätte des Lernens gepflanzt werden. Und die, die stehen, sollten in Museen, damit die Menschen nicht vergessen.“* [▶ 39:21](https://www.youtube.com/watch?v=kn4C69pJvd0&t=2361)
+
+Man höre genau hin, was er *nicht* fordert: die Auslöschung der Geschichte. Er übernimmt die Formel, mit der Yales Präsident die Umbenennung des Calhoun College begründete: **Geschichte konfrontieren, nicht tilgen.**
 
 ### Die Architektur des Geistes
 
-[▶ 48:31](https://www.youtube.com/watch?v=kn4C69pJvd0&t=2911) — Die feinste Beobachtung des Vortrags ist eine architektonische. Als Ngũgĩ 1989 zum ersten Mal über den Yale-Campus ging, kam ihm alles seltsam vertraut vor, und er brauchte eine Weile, bis er wusste, woher: Er hatte diese Gotik in Oxford und Cambridge gesehen. Blieb die Frage, warum die Steine so alt aussahen. *Man hatte sie mit Säure künstlich altern lassen.* Eine junge Nation, die sich ihre Ehrwürdigkeit in den Stein ätzt — Jahre später, in Sydney, dieselbe Empfindung: als liefe er durch London.
+[▶ 47:38](https://www.youtube.com/watch?v=kn4C69pJvd0&t=2858) — Die feinste Beobachtung des Vortrags ist eine architektonische. Als Ngũgĩ 1989 zum ersten Mal über den Campus von Yale ging, kam ihm alles seltsam vertraut vor, und er wusste erst nicht, woher. Dann fiel es ihm ein: Er hatte diese Gotik in Oxford und Cambridge gesehen. Blieb die Frage, warum die Steine so alt aussahen. Man habe sie mit einer besonderen Säure altern lassen, *„wurde mir gesagt“*. Eine junge Nation, die sich ihre Ehrwürdigkeit in den Stein ätzt. In Sydney hatte er dieselbe Empfindung, als liefe er durch London.
 
-> *„Dasselbe kann mit der Architektur des Geistes geschehen — sie kann vererbt und von Generation zu Generation weitergegeben werden."*
+> *„Dasselbe kann mit der Architektur des Geistes geschehen. Sie kann vererbt und von Generation zu Generation weitergegeben werden, […] wenn man sich ihr nicht stellt.“* [▶ 49:06](https://www.youtube.com/watch?v=kn4C69pJvd0&t=2946)
 
-[▶ 50:04](https://www.youtube.com/watch?v=kn4C69pJvd0&t=3004) — Der Beleg: T. S. Eliot, geboren in Missouri, Absolvent von Harvard, der in *Tradition and the Individual Talent* unter „Tradition" wie selbstverständlich die englische verstand und sich als *„Anglo-Katholik in der Religion, Royalist in der Politik, Klassizist in der Literatur"* beschrieb — als hätte das Land, das ihn hervorbrachte, ihm nichts zu vererben gehabt. Die amerikanischen Schriftsteller der 1920er, für die ein Paris-Aufenthalt beinahe Pflicht war, schauten nach Europa als der Quelle alles Gültigen — ausgerechnet auf ein Europa, das in denselben Jahren Afrika, die Karibik und Indien beherrschte. Und bis heute, sagt Ngũgĩ, ist das „English Department" vieler amerikanischer Universitäten im Kern das Studium der *britischen Nationalliteratur*, um die herum alles andere angebaut wird.
+[▶ 49:55](https://www.youtube.com/watch?v=kn4C69pJvd0&t=2995) — Sein Beispiel ist T. S. Eliot, dessen Gedichte er liebt und von dem er vergessen hatte, dass er Amerikaner war: Familie in Missouri, Studium in Harvard. In *Tradition and the Individual Talent* meinte Eliot mit Tradition die englische, und er beschrieb sich später als Anglo-Katholik in der Religion, Royalist in der Politik und Klassizist in der Literatur. Als hätte das Land, das ihn hervorbrachte, ihm nichts zu vererben gehabt. [▶ 52:13](https://www.youtube.com/watch?v=kn4C69pJvd0&t=3133) — Auch für viele andere war ein Aufenthalt in Paris beinahe Pflicht, von Hemingway bis Richard Wright und James Baldwin. Man schaute nach Europa, ausgerechnet auf ein Europa, das zur selben Zeit Afrika, die Karibik und Indien beherrschte. Bis heute, sagt Ngũgĩ, ohne verallgemeinern zu wollen, ist das „English Department“ im Kern das Studium der *britischen Nationalliteratur*, und alles andere wird darum herum gebaut. Man müsse sich nur ansehen, für welche Fächer eingestellt wird.
 
 ### Die drei Ströme — und Englisch als großes Zelt
 
-[▶ 55:40](https://www.youtube.com/watch?v=kn4C69pJvd0&t=3340) — Ngũgĩs Gegenentwurf klingt bescheiden und verlangt doch alles. Amerikanische Literatur solle *gleichberechtigt auf drei Säulen* ruhen: der indigenen samt ihrer Mythologie (*„sie haben auch die griechischen Götter hierher gebracht"*), der afroamerikanischen — der einzigen Literatur, die *aus Notwendigkeit auf diesem Boden geboren* wurde, weil man ihre Schöpfer von jeder anderen Herkunft abgeschnitten hatte — und der euroamerikanischen. Dazu alle weiteren Ströme, die das Land tragen.
+[▶ 55:43](https://www.youtube.com/watch?v=kn4C69pJvd0&t=3343) — Ngũgĩs Gegenentwurf klingt bescheiden und verlangt doch viel. Die Literatur Amerikas solle *gleichberechtigt auf drei Säulen* ruhen: der indigenen samt ihrer mündlichen Überlieferung, die ihre eigenen Götter hat wie die der Griechen, der afroamerikanischen und der euroamerikanischen. Dazu kommen weitere Ströme, der asiatisch-amerikanische etwa. Die afroamerikanische Literatur hat für ihn einen besonderen Platz. [▶ 86:45](https://www.youtube.com/watch?v=kn4C69pJvd0&t=5205) — Sie sei die einzige, die auf diesem Boden entstand, *„weil sie es musste“*, denn ihre Schöpfer waren von den Sprachen ihrer Herkunft abgeschnitten.
 
-[▶ 56:26](https://www.youtube.com/watch?v=kn4C69pJvd0&t=3386) — Und das Englische? Hier zeigt sich der späte Ngũgĩ versöhnlicher als sein Ruf. Die Sprache, die im Dienst des Imperiums so viele Sprachen erstickte, *„kann nun als großes Zelt dienen, unter dem die Erzeugnisse der anderen Sprachen einander begegnen — via Englisch, in Übersetzung."* Er gönnt dem Englischen sogar die Erlösung: Irgendwo sitze es in seinem Gefängnis aus Herrschaft und weine danach, endlich von allen genossen zu werden. Aber der Nachsatz ist die eigentliche Pointe — *jede* Sprache kann dieses Zelt sein, Kiswahili, Mandarin, Französisch. Ein Gespräch, keine Hierarchie:
+[▶ 56:26](https://www.youtube.com/watch?v=kn4C69pJvd0&t=3386) — Und das Englische? Hier klingt er versöhnlicher als sein Ruf. Die Sprache, die im Gewand des Imperiums so viele Sprachen erstickte, könne nun *„ein großes Zelt sein, unter dem die Erzeugnisse anderer Sprachen miteinander ins Gespräch kommen“*, auf Englisch, in Übersetzung. Jede Sprache kann dieses Zelt sein, Kiswahili, Mandarin, Französisch. Ein Gespräch, keine Hierarchie:
 
-> *„Ein Gespräch setzt immer die Gleichheit der Sprechenden voraus."* [▶ 57:59](https://www.youtube.com/watch?v=kn4C69pJvd0&t=3479)
+> *„Ein Gespräch setzt immer die Gleichheit der Sprechenden voraus.“* [▶ 57:10](https://www.youtube.com/watch?v=kn4C69pJvd0&t=3430)
+
+Später, auf eine Frage aus dem Publikum, dreht er das Bild noch einmal. [▶ 77:58](https://www.youtube.com/watch?v=kn4C69pJvd0&t=4678) — Je mehr Sprachen man lerne, desto eher komme auch das Englische aus dem Gefängnis frei. Manchmal sei nämlich Shakespeare im Englischen eingesperrt und wolle heraus, damit alle auf der Welt etwas von ihm haben. In Kenia hat Jane Obuchi *Romeo und Julia* ins Ekegusi übersetzt. Sehr gut, sagt Ngũgĩ: Das Englische habe viel zu geben, und die anderen Sprachen auch.
 
 ### Globalectics — von hier nach dort nach hier
 
-[▶ 58:47](https://www.youtube.com/watch?v=kn4C69pJvd0&t=3527) — Wer das für Utopie hält, dem hält Ngũgĩ zwei eigene Experimente hin. 1968 erkämpfte er mit Kollegen an der Universität Nairobi die Abschaffung des English Department und seine Neugründung als Department of Literature — afrikanische Literatur im Zentrum, von dort ausstrahlend zu allen anderen; das Haus steht bis heute und hat Weltklasse-Gelehrte hervorgebracht. Und ab 2002 leitete er in Irvine das International Center for Writing and Translation nach der einfachen Formel **„from here to there to here"**: Man beginnt, wo man steht. Irvine liegt auf dem Land der Acjachemen und Tongva — also begann man mit indigenen Sprachen, holte indigene Autoren auf den Campus, für manche von ihnen das erste Mal, und weitete das Gespräch zu einer globalen Konversation der marginalisierten Sprachen: Hawaiianisch, Samoanisch, Māori, Isländisch, afrikanische Sprachen. Aus dieser Erfahrung entstand sein Theoriebuch *Globalectics: Theory and the Politics of Knowing*.
+[▶ 58:38](https://www.youtube.com/watch?v=kn4C69pJvd0&t=3518) — Wer das für Utopie hält, dem hält Ngũgĩ zwei eigene Versuche hin. An der Universität Nairobi forderte er 1968 mit zwei Kollegen, das English Department abzuschaffen und die afrikanische Literatur ins Zentrum zu rücken. Daraus wurde ein Department of Literature, und das habe Gelehrte von Weltrang hervorgebracht, sagt er und nennt Simon Gikandi in Princeton. Und ab 2002 leitete er in Irvine das International Center for Writing and Translation nach einer einfachen Formel: **„from here to there to here“**. Man beginnt, wo man steht. Irvine liegt auf dem Land der Acjachemen und Tongva, also begann man mit den indigenen Sprachen und holte ihre Autorinnen und Autoren auf den Campus, manche zum ersten Mal. Von dort weitete sich das Gespräch auf Hawaiianisch, Samoanisch, Māori, Isländisch, auf afrikanische und asiatische Sprachen. Aus dieser Erfahrung entstand sein Buch *Globalectics*.
 
-[▶ 69:42](https://www.youtube.com/watch?v=kn4C69pJvd0&t=4182) — Das Schlusswort leiht er sich vom Philosophen Lewis Gordon: Wir müssen bereit sein, *„die Geographie der Vernunft zu verschieben"* — heraus aus ihrem angenommenen Sitz in einer eurozentrisch verpuppten Aufklärung.
+[▶ 69:08](https://www.youtube.com/watch?v=kn4C69pJvd0&t=4148) — Das Schlusswort leiht er sich vom Philosophen Lewis Gordon: Wir müssten bereit sein, *„die Geographie der Vernunft zu verschieben“*, weg von ihrem angenommenen Sitz in einer westlichen Aufklärung, die sich in Eurozentrismus und Rassismus eingesponnen habe.
 
 > [!note] Eigene Einschätzung
-> Man kann dem Vortrag vorhalten, dass er die Machtfrage elegant umschifft: Umbenannte Departments und Ehrendoktorate kosten die Institution wenig; Landrückgabe, Reparationen, Berufungspolitik kämen teurer — und tauchen nur in einer Publikumsfrage auf, die Ngũgĩ eher pastoral beantwortet („konfrontieren, anerkennen"). Aber der Vorwurf verfehlt, was dieser Denker *ist*: Ngũgĩ war nie der Stratege der Institutionen, sondern der Kartograph des kolonisierten Geistes. Seine Währung ist der Nachweis, dass die Hierarchie der Sprachen kein Naturzustand ist, sondern ein Herrschaftsinstrument mit Geburtsdatum und Erfinder — Kilkenny 1366, Spenser 1596, Macaulay 1835, Carlisle 1879. Wer das einmal gesehen hat, hört „English only" anders.
+> Man kann dem Vortrag vorhalten, dass er an der Machtfrage vorbeigeht, wo sie teuer wird. Über Lehrpläne, Stellen und Namen spricht er. Auf die Publikumsfrage, wie man bei geraubtem Land über Gesten hinauskommt, antwortet er mit Anerkennen und Konfrontieren; von Rückgabe spricht er nicht. Vielleicht verlangt man damit das Falsche von ihm. Ngũgĩ war Schriftsteller, und was er zeigen kann, ist dies: Dass eine Sprache höher steht als eine andere, ist nicht von Natur so. Es wurde gemacht, und an manchen Stellen kennt man den Text, mit dem es gemacht wurde, Kilkenny, Spenser, Macaulay, Pratt. Wer sie einmal nebeneinander gelesen hat, hört „English only“ anders.
 
 ### Aus dem Publikumsgespräch: das Orchester der Sprachen
 
-[▶ 71:15](https://www.youtube.com/watch?v=kn4C69pJvd0&t=4275) — Die vorab eingereichten Fragen holen das schönste Bild des Abends hervor. Gefragt, wie es war, als Kind in der eigenen Sprache lesen zu lernen und in den Wörtern Musik zu entdecken, antwortet Ngũgĩ: Sprachen und Musik haben dieselbe Wurzel — organisierter Klang. Und dann:
+[▶ 71:15](https://www.youtube.com/watch?v=kn4C69pJvd0&t=4275) — Die vorab eingereichten Fragen holen das schönste Bild des Abends hervor. Gefragt, wie es war, als Kind in der eigenen Sprache lesen zu lernen und in den Wörtern Musik zu entdecken, antwortet Ngũgĩ: Sprachen und Musik haben dieselbe Wurzel, organisierten Klang. Und dann:
 
-> *„Sprachen sind wie Musikinstrumente. Man sagt doch nicht: Ich will, dass alle anderen Instrumente zerschlagen werden und nur das Klavier bleibt. Klavier und Gitarre können dieselbe Melodie spielen — aber die Textur ist verschieden. Zusammen, wenn man sie nicht in eine Hierarchie zwingt, ergeben sie ein Orchester."*
+> *„Sprachen sind wie Musikinstrumente. […] Du sagst doch nicht, du möchtest alle anderen Instrumente zerschlagen sehen und nur das Klavier behalten. Gitarre und Klavier können dasselbe Lied spielen, aber die Textur ist verschieden. […] Zusammen, wenn man sie nicht in eine Hierarchie stellt, ergeben sie ein Orchester.“*
 
-Jede Sprache trage zudem Erinnerung: *„Sprachen zu töten ist wie Bibliotheken zu verbrennen."* [▶ 73:31](https://www.youtube.com/watch?v=kn4C69pJvd0&t=4411) — Und auf die Frage nach dem Sprachenlernen die Formel seines Lebens:
+[▶ 73:31](https://www.youtube.com/watch?v=kn4C69pJvd0&t=4411) — Jede Sprache trage außerdem Erinnerung und Wissen. Sie zu töten, das sei, als verbrenne man Bibliotheken. Und auf die Frage nach dem Sprachenlernen sagt er den Satz, den er oft gesagt hat:
 
-> *„Wenn du alle Sprachen der Welt kennst und deine Muttersprache nicht — das ist Selbstversklavung. Kennst du deine Muttersprache und fügst alle anderen hinzu — das ist Ermächtigung."* [▶ 77:24](https://www.youtube.com/watch?v=kn4C69pJvd0&t=4644)
+> *„Wenn du alle Sprachen der Welt kennst und deine Muttersprache nicht, nenne ich das Selbstversklavung. Kennst du aber deine Muttersprache und fügst alle anderen hinzu, dann ist das Ermächtigung.“* [▶ 77:24](https://www.youtube.com/watch?v=kn4C69pJvd0&t=4644)
 
-Afrikanischen Studierenden in Amerika gibt er auf: Lernt afroamerikanische Geschichte — *„es ist unsere Literatur"* — und seid neugierig auf die indigenen Völker, auf deren Land eure Universität steht. *„Ihr kennt alle griechischen Götter — kennt wenigstens die, die um eure Universität herum zu Hause sind."* [▶ 88:15](https://www.youtube.com/watch?v=kn4C69pJvd0&t=5295)
+[▶ 83:37](https://www.youtube.com/watch?v=kn4C69pJvd0&t=5017) — Afrikanischen Studierenden in Amerika gibt er auf: Lernt afroamerikanische Geschichte, lest die Literatur, *„es ist unsere Literatur“*. Und seid neugierig auf die Völker, auf deren Land eure Universität steht. Wer alle griechischen Götter lerne, könne sich wenigstens mit denen bekannt machen, die um die eigene Universität herum zu Hause sind. [▶ 88:15](https://www.youtube.com/watch?v=kn4C69pJvd0&t=5295)
+
+---
+
+## Nachbesprechung
+
+*Drei Themen, die Ngũgĩ anreißt, und was man heute darüber hinaus weiß. Recherche vom 30. Dezember 2026.*
+
+### Hilft es Kindern, zuerst in ihrer Muttersprache zu lernen?
+
+Die Muttersprache zuerst, dann alle anderen dazu: So lautet Ngũgĩs Rat. Ausgerechnet in Kenia hat man 2013 und 2014 in einem Versuch mit zufällig zugeteilten Gruppen geprüft, was das in der Schule bringt. Eine Gruppe lernte mit neuem Material auf Englisch und Kiswahili lesen, eine zweite zusätzlich in der eigenen Muttersprache. In dieser Sprache lasen die Kinder der zweiten Gruppe danach deutlich besser ([Piper u. a. 2016](https://doi.org/10.1086/688493), kontrollierter Versuch, im Abstract gelesen). Leicht war es nicht: Viele Lehrkräfte sprachen die Sprache der Kinder nicht, und manche Gemeinden wollten den Unterricht gar nicht.
+
+Die Hoffnung, davon hätten auch die anderen Fächer etwas, erfüllte sich nicht. In Englisch und Kiswahili waren die Kinder nicht besser als die der ersten Gruppe, in Mathematik etwas schlechter ([Piper u. a. 2018](https://doi.org/10.1016/j.ijedudev.2017.10.002), derselbe Versuch, im Abstract gelesen). In den anderen Fächern wurde die Muttersprache auch kaum mehr gesprochen als zuvor.
+
+Anderswo sieht es anders aus. Ein Vergleich von Viertklässlern in Botswana und Südafrika findet, dass früher und langer Unterricht in der Muttersprache dem Lesen hilft ([Shepherd 2018](https://eric.ed.gov/?id=EJ1167447), Vergleichsstudie, im Abstract gelesen). In Äthiopien wiederum verkürzte die Umstellung auf Muttersprachen die Schulzeit und änderte am Lesen nichts, am stärksten dort, wo die Sprache in einer kaum gebräuchlichen Schrift eingeführt wurde ([Chicoine 2019](https://doi.org/10.1016/j.econedurev.2019.01.002), Reformvergleich, im Abstract gelesen).
+
+Einen einfachen Beweis für Ngũgĩ gibt es also nicht, und eine Widerlegung auch nicht. Es kommt darauf an, ob es Lehrkräfte, Bücher und eine geübte Schrift in dieser Sprache gibt. Dass sie so oft fehlen, ist, mit Ngũgĩ gelesen, selbst ein Erbe der alten Rangordnung. Und er hatte ohnehin nach etwas anderem gefragt als nach Mathematiknoten: ob ein Kind lernt, dass seine Sprache etwas wert ist. Danach fragen diese Studien nicht.
+
+> [!question] Weitergedacht
+> *Wenn Eltern sich Englisch für ihr Kind wünschen, weil Englisch Arbeit bringt: Ist das der kolonisierte Geist oder ein klarer Blick auf die Welt, wie sie ist?*
+
+### Was wurde aus der Reform in Nairobi?
+
+In der Vorlesung klingt es nach einem glatten Sieg. Das Papier, mit dem alles begann, trägt das Datum des 24. Oktober 1968. Unterschrieben hatten der Dozent James Ngugi, wie er damals noch hieß, und die beiden Forscher Henry Owuor Anyumba und Taban lo Liyong. Ihre Frage war einfach: Wenn man schon die Geschichte einer einzigen Kultur durchgehend studiere, warum könne das nicht die afrikanische sein? Andere Kulturen, auch die westliche, wollten sie ausdrücklich nicht ausschließen ([Mail & Guardian 2018](https://mg.co.za/news/education/2018-11-02-transformation-began-50-years-ago/)).
+
+Sie setzten sich weitgehend durch. Es entstanden zwei Institute, eines für Sprachen und eines für Literatur, und mit ihnen zog die mündliche Dichtung in den Lehrplan ein. Ngũgĩ selbst hat den Anfang später nüchterner beschrieben als vor dem Yale-Publikum: Der Lehrplan sei zunächst ein Kompromiss gewesen. Erst 1973, als die meisten Lehrenden Afrikaner waren, habe man ihn ohne entschuldigenden Zusatz umgestellt. So steht es in *Decolonising the Mind*, zitiert im selben Artikel.
+
+Den klügsten Einwand erhob ausgerechnet Simon Gikandi, den Ngũgĩ als Beispiel für den Erfolg nennt. Die Reformer hätten die Vorherrschaft der englischen Literatur zurückgewiesen, schrieb er 1996, aber nicht die Art, Literatur zu studieren, die sie vom Kolonialismus geerbt hatten. Das Zentrum war ausgetauscht, das Gebäude stand noch. Man kann das gegen die Reform lesen. Man kann darin auch Ngũgĩs eigenen Gedanken wiederfinden, von der Architektur des Geistes, die sich vererbt, wenn man sich ihr nicht stellt (so unsere Lesart).
+
+> [!question] Weitergedacht
+> *Woran würde man merken, dass eine Universität nicht nur andere Bücher liest, sondern anders fragt?*
+
+### Wem gehört das Zelt?
+
+Ngũgĩs Bild vom großen Zelt hat eine Bedingung, die leicht überhört wird: Unter dem Dach sind alle gleich. Wo alle Englisch sprechen, sind sie es zunächst nicht. In einer Befragung von 908 Forschenden aus den Umweltwissenschaften brauchten jene, die Englisch erst lernen mussten, für fast alles mehr Kraft, fürs Lesen, fürs Schreiben, für den Vortrag. Manche fuhren der Sprache wegen gar nicht erst zu Tagungen ([Amano u. a. 2023](https://doi.org/10.1371/journal.pbio.3002184), Befragung in einem Fach, im Abstract gelesen). Die einen wohnen im Zelt, die anderen zahlen Eintritt.
+
+Hilft eine andere Sprache? In London hatte Ngũgĩ Kiswahili vorgeschlagen, weil es keine imperiale Vergangenheit habe. Ein Reich, das von Kiswahili aus andere Völker unterwarf wie das britische vom Englischen aus, hat es tatsächlich nicht gegeben. Aber unschuldig ist auch diese Sprache nicht geblieben: Die deutsche Kolonialmacht machte sie in Ostafrika zur Sprache der Schulen, und die Briten führten das weiter ([Überblick](https://en.wikipedia.org/wiki/Swahili_language)). Eine Sprache, die viele verbindet, wird offenbar früher oder später auch von denen gebraucht, die herrschen.
+
+Vielleicht liegt die Antwort darum weniger in der Wahl der Sprache als darin, ob in beide Richtungen übersetzt wird. Ngũgĩ hat es so gehalten. Er schrieb auf Gĩkũyũ, übersetzte sich selbst und las in London den Anfang und den Schluss im Original vor, damit man hörte, woher der Text kam. Diese Vorlesung hielt er auf Englisch, und wir erzählen sie auf Deutsch. Unterwegs geht leicht etwas verloren. In der alten Fassung dieser Note stand, das *Englische* sitze im Gefängnis und weine nach Befreiung. Gemeint war Shakespeare, der im Englischen eingesperrt ist und hinauswill, ins Ekegusi zum Beispiel. Wir hatten die mächtige Sprache zur Gefangenen gemacht und den Dichter überhört, der eine kleinere Sprache brauchte, um freizukommen.
+
+> [!question] Weitergedacht
+> *Wann hast du zuletzt etwas gelesen, das zuerst weder auf Deutsch noch auf Englisch gedacht war?*
 
 ---
 
 ## Faktencheck
 
-> [!success] Bestätigt — Frederick Douglass, „What to the Slave is the Fourth of July?" (1852)
-> Douglass hielt die Rede am 5. Juli 1852 in der Corinthian Hall, Rochester — er sprach bewusst *nicht* am 4. Juli. Quelle: [Frederick Douglass Papers Project (wiss. Edition)](https://frederickdouglasspapersproject.com/s/digitaledition/item/16068)
+> [!danger] Falsch — *Amazing Grace* sei an Deck eines Sklavenschiffs entstanden
+> John Newton war Kapitän von Sklavenschiffen, der *Duke of Argyle* und der *African*, die Ngũgĩ nennt ([Christian History Institute](https://christianhistoryinstitute.org/magazine/article/amazingly-graced-john-newton/)). 1754 gab er die Seefahrt auf. Das Lied schrieb er sehr wahrscheinlich in den Wochen vor dem 1. Januar 1773, für seine Neujahrspredigt als Pfarrer in Olney; gedruckt wurde es 1779 ([Cowper and Newton Museum](https://cowperandnewtonmuseum.org.uk/amazing-grace/)). Dass ihm ein Schiff gehörte, haben wir nicht belegt gefunden. Später legte er Geld im Sklavenhandel an, und erst 1788 schrieb er öffentlich dagegen ([Überblick mit Belegen](https://en.wikipedia.org/wiki/John_Newton)). Ngũgĩs Begriff der Introjektion hängt nicht an diesem Beispiel.
 
-> [!success] Bestätigt — Jeffery Amherst und die Pockendecken
-> Amhersts Briefwechsel von 1763 (mit Colonel Bouquet, Belagerung von Fort Pitt) enthält den Vorschlag, Pocken über Decken zu verbreiten, samt der Formulierung „to extirpate this execrable race"; die Briefe sind archivalisch belegt. Amherst College entfernte 2016 den „Lord Jeff" als Maskottchen. Quelle: [University of Massachusetts — Amherst and Smallpox (Peter d'Errico, Dokumente)](https://people.umass.edu/derrico/amherst/lord_jeff.html)
+> [!warning] Vereinfacht — Jeffery Amherst, die Pockendecken und das Land
+> Belegt ist der Briefwechsel vom Juli 1763: Oberst Bouquet schlug am 13. Juli vor, die Indianer mit Decken anzustecken, Amherst stimmte drei Tage später zu und wollte jede Methode versucht sehen, „to extirpate this execrable race“. Ein früheres Postskript, in dem Amherst selbst die Pocken ins Spiel gebracht haben soll, ist nur durch einen Historiker des 19. Jahrhunderts überliefert. Belegt ist auch, dass man in Fort Pitt tatsächlich zwei Decken und ein Taschentuch aus dem Pockenspital übergab. Das geschah aber schon vor diesen Briefen und auf Entscheidung der Leute im Fort. Dass Amherst das Land, auf dem das College steht, auf diese Weise erworben hätte, geben die Dokumente nicht her. Der Name kam 1759 zuerst an die Stadt, das College heißt nach ihr. 2016 trennte es sich von „Lord Jeff“ als Symbolfigur. Quelle: [Peter d'Errico, University of Massachusetts, mit den Briefen](https://people.umass.edu/derrico/amherst/lord_jeff.html)
 
-> [!success] Bestätigt — Statuten von Kilkenny: Sprachverbot auch für englische Siedler
-> Die Statuten (1366) verboten den englischen Siedlern in Irland u.a. irische Sprache, Namen und Bräuche — gerade weil die Assimilation *ins Irische* lief. Ngũgĩs Kernpunkt (Spracherlass gegen die Kolonisierten *und* die eigenen Leute) trifft zu. Quelle: [CELT/University College Cork — A Statute of the Fortieth Year of King Edward III.](https://celt.ucc.ie/published/T300001-001.html) *(Im Vortrag als „1966" transkribiert — Sprech-/Transkriptionsfehler, hier korrigiert.)*
+> [!warning] Vereinfacht — „Der Unabhängigkeitstraum wurde zuerst in den Spirituals laut“
+> „Oh Freedom“ ist erst nach dem Bürgerkrieg belegt, also lange nach 1776 ([Überblick](https://en.wikipedia.org/wiki/Oh_Freedom)). Ngũgĩ sagt selbst, er *wage* diese These. Sein tieferer Punkt bleibt davon unberührt: Die Versklavten besangen eine Freiheit, die die Erklärung ihnen verweigerte.
 
-> [!success] Bestätigt — Carlisle Indian Industrial School / „Kill the Indian, save the man"
-> Richard Henry Pratt gründete die Schule 1879 in Carlisle, Pennsylvania; die Formel „Kill the Indian in him, and save the man" stammt aus seiner Rede von 1892. Luther Standing Bears Bericht über die Namensvergabe steht in *My People the Sioux* (1928). Quelle: [Carlisle Indian School Digital Resource Center](https://carlisleindian.dickinson.edu/) *(Ngũgĩs Jahreszahl „1823" ist ein Versprecher — korrekt 1879; Ort ist Carlisle, nicht Philadelphia.)*
+> [!warning] Nicht eindeutig belegt — afrikanische Sprachen seien auf den Plantagen verboten worden
+> Ein allgemeines Verbot haben wir nicht gefunden. Gut beschrieben ist, wie die Sprachen verloren gingen: Menschen gleicher Sprache wurden schon an der afrikanischen Küste und auf den Schiffen voneinander getrennt und danach einzeln verkauft, Lesen und Schreiben wurden ihnen untersagt. Quelle: [*Talking Black in America*, Begleitheft, Pulitzer Center](https://pulitzercenter.org/sites/default/files/2024-11/4.%20Talking%20Black%20in%20America%20Ch.%204.pdf). An der gewaltsamen Trennung, auf die es Ngũgĩ ankommt, ändert das nichts.
 
-> [!success] Bestätigt — Macaulays „Minute on Indian Education" (1835)
-> Thomas Babington Macaulay forderte darin eine Klasse „Indian in blood and colour, but English in taste, in opinions, in morals, and in intellect". Quelle: [Columbia University — Macaulay, Minute on Education (1835), Volltext](http://www.columbia.edu/itc/mealac/pritchett/00generallinks/macaulay/txt_minute_education_1835.html)
+> [!warning] Vereinfacht — Raleigh als Gründer Virginias
+> Raleigh hatte das königliche Patent und schickte 1585 und 1587 Siedler nach Roanoke; beide Versuche scheiterten ([Überblick](https://en.wikipedia.org/wiki/Walter_Raleigh)). Mit Spenser war er in Munster tatsächlich bekannt.
 
-> [!warning] Vereinfacht — „Der Unabhängigkeitstraum wurde zuerst in einem Spiritual laut"
-> Rhetorisch stark, historisch nicht belegbar: „Oh Freedom" ist erst nach dem Bürgerkrieg dokumentiert, also *nach* 1776. Ngũgĩs tieferer Punkt — dass die Versklavten Freiheit und Gleichheit vor Gott besangen, während die Erklärung sie nur für Weiße einlöste — bleibt davon unberührt; die zeitliche Erstheit („zuerst") ist Zuspitzung. Quelle: [Library of Congress — African American Spirituals](https://www.loc.gov/item/ihas.200197495/)
+> [!success] Bestätigt — Spenser über Sprache und Namen
+> In *A View of the Present State of Ireland*, einem Dialog von 1596, heißt es, es sei immer Brauch des Eroberers gewesen, über die Sprache der Besiegten zu verfügen und sie mit allen Mitteln die eigene lernen zu lassen. (In dieser Ausgabe steht „dispose“; Ngũgĩ zitiert „despises“, verachtet.) Und Spenser wünscht, „all the Oes and the Mackes“ in den Namen würden verboten und ausgelöscht; jeder solle einen eigenen Nachnamen tragen und so „diese irische Nation“ bald ganz vergessen. „Wer sie waren“ ist Ngũgĩs Verdichtung. Quelle: [CELT, University College Cork, Volltext](https://celt.ucc.ie/published/E500000-001.html)
 
-> [!success] Bestätigt — Adam Smith und Marx über Amerika/Kap-Passage
-> Smith: „the two greatest and most important events recorded in the history of mankind" (*Wealth of Nations*, IV.7). Marx: „Morgenröte der kapitalistischen Produktionsära" (*Kapital* I, Kap. 24, „ursprüngliche Akkumulation"); ähnlich das *Manifest*. Eric Williams' *Capitalism and Slavery* (1944) ist das Standardwerk der These. Quellen: [Wealth of Nations, Buch IV Kap. 7 (econlib)](https://www.econlib.org/library/Smith/smWN.html) · [MEW 23, Kap. 24](http://www.mlwerke.de/me/me23/me23_741.htm)
+> [!success] Bestätigt — die Statuten von Kilkenny verboten auch den Siedlern das Irische
+> Die Präambel von 1366 klagt, viele Engländer in Irland hätten ihre Sprache, Sitten und Gesetze aufgegeben und lebten nach Art der „irischen Feinde“. Artikel III verpflichtet jeden Engländer auf die englische Sprache und einen englischen Namen. Sprachen Engländer, oder Iren, die unter ihnen lebten, untereinander Irisch, konnte man ihnen das Land nehmen, bis sie Englisch annahmen. Quelle: [CELT, A Statute of the Fortieth Year of King Edward III.](https://celt.ucc.ie/published/T300001-001.html)
+
+> [!success] Bestätigt — Smith und Marx
+> Smith schreibt „the two greatest and most important events recorded in the history of mankind“ ([*Wealth of Nations*, Volltext](https://www.gutenberg.org/ebooks/3300)). Der Satz vom neuen Terrain steht im [*Manifest*](https://www.marxists.org/deutsch/archiv/marx-engels/1848/manifest/1-bourprol.htm), der vom „Geheg“ im ersten Band des *Kapital* (MEW 23, S. 779, zitiert in [dieser Leseprobe, PDF](https://www.mandelbaum.at/extracts/leseprobe_me_rassismus.pdf)).
+
+> [!success] Bestätigt — Douglass und der Fünfte Juli
+> Frederick Douglass hielt „What to the Slave is the Fourth of July?“ am 5. Juli 1852 in Rochester, New York, am Tag nach dem Feiertag. Quelle: [Frederick Douglass Papers Project](https://frederickdouglasspapersproject.com/s/digitaledition/item/16068)
+
+> [!success] Bestätigt — Carlisle und Macaulay
+> Richard Henry Pratts Formel lautet vollständig „Kill the Indian in him, and save the man“ ([Carlisle Indian School Digital Resource Center](https://carlisleindian.dickinson.edu/teach/kill-indian-him-and-save-man-r-h-pratt-education-native-americans)). Die Schule öffnete 1879 in Carlisle, Pennsylvania. Macaulays Satz steht in seiner Denkschrift von 1835 ([Volltext](https://franpritchett.com/00generallinks/macaulay/txt_minute_education_1835.html)).
+
+> [!note] Korrigiert am 30.12.2026
+> Diese Note trug eigene Fehler. Die Geschichte vom Lied an Deck stand als Tatsache da, und wir hatten sie sogar ausdrücklich bekräftigt. Ein Zitat über griechische Götter hat Ngũgĩ so nicht gesagt, und im Gefängnis saß bei ihm nicht das Englische, sondern Shakespeare. Dass man ihn im *Sudan* gesehen haben wollte, fehlte; stattdessen stand da, er habe Ostafrika nie betreten, wo er doch geboren ist. Venezuela zählten wir zu den Kolonisierten, die sich befreiten, und die Pockendecken galten als voll bestätigt. Die Note ist jetzt an einer neuen Abschrift geprüft und um eine Nachbesprechung ergänzt.
 
 ---
 
@@ -186,80 +258,79 @@ Afrikanischen Studierenden in Amerika gibt er auf: Lernt afroamerikanische Gesch
 
 *Im Vortrag erwähnte Werke:*
 
-- Ngũgĩ wa Thiong'o: *Decolonising the Mind* (1986) — sein Grundlagentext, im Vortrag als „kindred spirit" der Yale-Ehrung genannt
-- Ngũgĩ wa Thiong'o: *Globalectics: Theory and the Politics of Knowing* (2012) — die Theorie hinter „from here to there to here"
-- Eric Williams: *Capitalism and Slavery* (1944) — „ein Muss für das Verständnis der Verbindung von Kapitalismus und Sklaverei"
-- Luther Standing Bear: *My People the Sioux* (1928) — der Carlisle-Bericht
-- Edmund Spenser: *A View of the Present State of Ireland* (verf. um 1596) — das Kolonial-Manifest des Dichters
-- Frederick Douglass: [„What to the Slave is the Fourth of July?" (1852)](https://nmaahc.si.edu/explore/stories/nations-story-what-slave-fourth-july)
-- Lewis Gordon — der Begriff „shifting the geography of reason" (Caribbean Philosophical Association)
+- Ngũgĩ wa Thiong'o: *Decolonising the Mind* (1986) — sein Grundlagentext, in der Begründung der Yale-Ehrung genannt
+- Ngũgĩ wa Thiong'o: *Globalectics: Theory and the Politics of Knowing* (2012) — die Theorie hinter „from here to there to here“
+- Eric Williams: *Capitalism and Slavery* (1944) — für Ngũgĩ unverzichtbar, um die Verbindung von Kapitalismus und Sklaverei zu verstehen
+- Luther Standing Bear: *My People the Sioux* (1928) — der Bericht aus Carlisle
+- Edmund Spenser: *A View of the Present State of Ireland* (verfasst um 1596)
+- Frederick Douglass: [„What to the Slave is the Fourth of July?“ (1852)](https://nmaahc.si.edu/explore/stories/nations-story-what-slave-fourth-july)
+- Lewis Gordon — „shifting the geography of reason“
 
 ---
 
 ## Verbindungen
 
-### → [[Jok Madut Jok — Elitenpakt ist kein Frieden]]
-Jok ist die bittere empirische Antwort auf Ngũgĩs Frage, was frei wird, wenn ein Land frei wird: Der Südsudan gewann 2011 das Territorium, doch der neue Staat reproduziert die Herrschaftslogik — Dekolonisierung, die rückwärts läuft.
+### → [[Denker/Souleymane Bachir Diagne — Der Philosoph als Uebersetzer#Merleau-Ponty: das laterale Universale|Souleymane Bachir Diagne — Der Philosoph als Übersetzer]]
 
-### → [[Souleymane Bachir Diagne — Der Philosoph als Uebersetzer]]
+Diagne schließt seine Vorlesung mit einem Satz von Ngũgĩ: Die Sprache aller Sprachen ist die Übersetzung. Ngũgĩ erzählt, wie Sprachen in eine Rangordnung gebracht wurden, Diagne denkt mit Merleau-Ponty darüber nach, wie sie seitlich miteinander reden könnten, ohne ein Oben.
 
-Das Schwester-Stück dieser Note, am selben Tag verarbeitet: Diagne zitiert Ngũgĩ wörtlich — *„die Sprache aller Sprachen ist die Übersetzung"* — und gibt dem „großen Zelt" die philosophische Tiefenstruktur: Merleau-Pontys laterales Universales statt vertikaler Sprachhierarchie. Ngũgĩ liefert die Geschichte der Spracheroberung, Diagne die Theorie der Sprachversöhnung.
+### → [[Denker/Tsitsi Dangarembga - Feministische Stimme Afrikas#„Zimbabwe ist kein armes Land" — Armut als Waffe|Tsitsi Dangarembga — Feministische Stimme Afrikas]]
 
-### → [[Tsitsi Dangarembga - Feministische Stimme Afrikas]]
+Dangarembga kommt aus einem der Länder, die Ngũgĩ Siedlerkolonien nennt. Bei ihr sitzt der Kolonialismus in der Wirtschaft, in den Familien und in den Köpfen. Wo Ngũgĩ zur eigenen Sprache zurückkehrt, setzt sie auf das Erzählen, das die Wunde reinigt. Beide nebeneinanderzustellen ist unsere Idee.
 
-Dangarembga liefert den lebenden Beleg für Ngũgĩs Kategorie der *Siedlerkolonie* (sie nennt selbst Kenia, Südafrika, Simbabwe) — und für seinen „kolonisierten Geist": Ihre These der *hergestellten Armut* und der *kolonialen Wunde in den Köpfen* ist Ngũgĩs „Architektur des Geistes" von der ökonomischen Seite gedacht. Wo Ngũgĩ Sprache als Reparaturort sieht, setzt sie das Erzählen als Wundreinigung.
+### → [[Denker/Silvia Rivera Cusicanqui — Dekolonisierung und lo Chixi#Der Aguayo-Komplex — die koloniale Wunde der Kindheit|Silvia Rivera Cusicanqui — Dekolonisierung und lo Ch'ixi]]
 
-### → [[Silvia Rivera Cusicanqui — Dekolonisierung und lo Chixi]]
+Auch die bolivianische Soziologin beschreibt Herrschaft, die im Selbstbild weiterlebt. Aber ihr *ch'ixi*, das Grau aus schwarzen und weißen Punkten, reibt sich an Ngũgĩs drei Strömen: Bei ihr lässt sich nicht mehr säuberlich sortieren, was woher kam.
 
-Cusicanquis *internalisierter Kolonialismus* und ihr „Aguayo-Komplex" sind das lateinamerikanische Gegenstück zu Ngũgĩs Caliban und seinem „Prosperisch" — beide beschreiben Herrschaft, die im eigenen Selbstbild weiterlebt. Ihr Denken der Kontradiktion *ohne Synthese* schärft aber auch einen Einwand: Ngũgĩs saubere „drei Ströme" setzen eine Trennbarkeit voraus, die ihr Ch'ixi gerade verweigert.
+### → [[Denker/Mbembe — The Earthly Community#Kritik der Schwarzen Vernunft Kapitalismus als einzige Religion ohne Tabus|Achille Mbembe — The Earthly Community]]
 
-### → [[Mbembe — The Earthly Community]]
+Auch Mbembe denkt Kapitalismus und Rassismus von der Versklavung her: Dort wurden Menschen zuerst zu Dingen gemacht. Er sucht von da aus eine Gemeinschaft der ganzen Erde, Ngũgĩ ein Gespräch aller Sprachen. Verwandt sind die beiden Entwürfe in unseren Augen darin, dass keiner oben sitzt.
 
-Mbembe teilt Ngũgĩs Kernthese wörtlich — Kapitalismus und Rassismus wurden „voneinander geboren" (*Critique of Black Reason*) — und führt sie zur planetaren *Erdgemeinschaft* weiter. Damit ist er die philosophische Vergrößerung von Ngũgĩs „großem Zelt": Beide suchen ein Universales der Verflechtung statt der Hierarchie, Mbembe ontologisch, Ngũgĩ sprachpolitisch.
+### → [[Denker/Suraj Yengde — Annihilation of Caste#Die Rede, die nie gehört werden durfte|Suraj Yengde — Annihilation of Caste]]
 
-### → [[Suraj Yengde — Annihilation of Caste]]
+Ngũgĩ bittet afrikanische Studierende, afroamerikanische Literatur als ihre eigene zu lesen. Yengde verbindet in seiner Forschung Dalits und Schwarze, Kaste und Rasse. Und auch bei ihm steht am Anfang ein Wort, das nicht gehört werden durfte: Ambedkars Rede von 1936.
 
-Yengde baut exakt die Brücke, die Ngũgĩ afrikanischen Studierenden aufträgt („afroamerikanische Geschichte ist unsere Literatur"): Seine *Dalit-Black Worlds* verbinden Kaste und Rasse als parallele Ontologien der Erniedrigung. Beide arbeiten zudem am Motiv des *zensierten Wortes* — Ambedkars unterdrückte Rede bei Yengde, das Sprachverbot auf den Plantagen bei Ngũgĩ.
+### → [[Denker/Felwine Sarr - Gehoert Afrika die Zukunft|Felwine Sarr — Gehört Afrika die Zukunft?]]
 
-### → [[Felwine Sarr - Gehoert Afrika die Zukunft]]
-
-Sarrs *Afrotopia* — Zukunft aus endogenen Quellen statt westlicher Nachahmung — ist die konstruktive Schwester von Ngũgĩs Universitätsreform in Nairobi („from here to there to here"). Beide Entwürfe wollen kein Zurück, sondern ein neues Zentrum: Ubuntu bzw. das Orchester der Sprachen als Alternative zum vertikalen Modell.
+Sarr will eine Zukunft aus Afrikas eigenen Quellen statt aus der Nachahmung des Westens. Das liegt nah an Ngũgĩs Formel, bei dem zu beginnen, was hier ist, und von dort in die Welt zu gehen.
 
 ### → [[Panorama/Gekaperte Zeichen|Panorama: Gekaperte Zeichen]]
 
-Direkte Fortführung von Ngũgĩs *Introjektions*-Passage (John Newton, *Amazing Grace*, „Weiße als die eigentlich Unterdrückten"): Das Panorama sammelt genau diesen Mechanismus der Zeichen-Kaperung nach oben und zurück. Ngũgĩ liefert den historischen Tiefenfall der gekaperten Befreiungssprache.
+Weiße Siedler, die in Kenia Freiheit riefen, in den Worten derer, denen sie sie verweigerten: Das Panorama sammelt solche Fälle, in denen Zeichen und Rollen den Besitzer wechseln.
 
-### → [[Wer die Begriffe praegt — Sprache, Macht und die Haltung des Lernenden]]
+### → [[Gedanken/Wer die Begriffe praegt — Sprache, Macht und die Haltung des Lernenden|Wer die Begriffe prägt — Sprache, Macht und die Haltung des Lernenden]]
 
-Höckes Satz „Wer die Begriffe prägt, prägt das Denken" ist Ngũgĩs „Prosperisch" in der Sprache der Neuen Rechten — dieselbe Einsicht, dass Sprache den Geist erobert, einmal als Herrschaftswerkzeug beklagt, einmal als Programm bekannt. Beide Notes teilen den Wittgenstein-Kern (Grenzen der Sprache = Grenzen der Welt) und stellen die Machtfrage der Begriffe.
+Dass Sprache das Denken formt, sagt Ngũgĩ als Anklage. Björn Höcke hat denselben Mechanismus als politisches Programm ausgesprochen. Die Note prüft, wie weit er überhaupt trägt. Mehr als das Werkzeug verbindet die beiden nicht.
 
-### → [[Akala — Die verlorenen Seiten der Menschheitsgeschichte]]
+### → [[Denker/Akala — Die verlorenen Seiten der Menschheitsgeschichte|Akala — Die verlorenen Seiten der Menschheitsgeschichte]]
 
-Akalas Oxford-Union-Vortrag ist die Vorgeschichte zu Ngũgĩs Universitätskritik: die konkreten verlorenen Seiten (Ägypten, Mali, Great Zimbabwe, Haiti), die ein dekolonisierter Lehrplan zurückholen müsste. Sein „Take two sets of notes" ist die Überlebenstechnik im noch unreformierten Bildungssystem.
+Ngũgĩ fragt, wem die Universität gehört, der britische Rapper Akala, wem der Lehrplan. Sein Rat an Studierende: zwei Mitschriften führen, eine für die Prüfung und eine für sich selbst.
 
-### → [[Sven Beckert — Kapitalismus als Weltrevolution]]
+### → [[Denker/Akala — Warum Shakespeare gerappt gehoert#Der MC und der Griot|Akala — Warum Shakespeare gerappt gehört]]
 
-Ngũgĩs Satz, moderner Kapitalismus und Rassismus seien voneinander geboren worden, ist Beckerts These in ihrer knappsten Form — bei Beckert ist Barbados 1670 eine der ersten kapitalistischen Gesellschaften, bei Ngũgĩ die Kolonie die Geburtsurkunde. Beide fragen zudem, wem die Eliteuniversität gehört: Beckert bestätigt von innen, dass Harvard Eliten reproduziert; Ngũgĩ argumentiert, dass die Hierarchie sich in den Wissenssystemen selbst fortschreibt.
+Ngũgĩ zieht die Linie von den Plantagen zum Hip-Hop. Akala zieht sie weiter zurück, bis zu den Griots Westafrikas.
 
-### → [[Vijay Prashad — Marxismus als Methode]]
+### → [[Geistesblitz/Steelpan — Was aus einem Trommelverbot wurde#Das Verbot, das die Erfindung erzwang|Steelpan — Was aus einem Trommelverbot wurde]]
 
-Prashad hat für Ngũgĩs Leitfrage ein Wort und eine Rechnung: *Fahnenunabhängigkeit* — das Territorium wird frei, die Bilanz nicht, und 1991 muss Indien sein Gold nach London fliegen, um sich eigenes Geld leihen zu dürfen. Beide berufen sich auf dieselben Zeugen (Smith und Marx bei Ngũgĩ, Naoroji und Ambedkar bei Prashad, überall derselbe *drain of wealth*), stehen aber im Zentrum gegeneinander: Prashads Satz, unfrei mache „nicht der eigene Geist, sondern die Strukturen da draußen", ist die glatte Verneinung von *Decolonising the Mind*.
+Dieselbe Bewegung an einem anderen Material: In Trinidad schränkte die Kolonialverwaltung in den 1880er Jahren das Trommeln ein, und am Ende des Weges über Bambus und Blech stand das gestimmte Ölfass.
 
+### → [[Denker/Sven Beckert — Kapitalismus als Weltrevolution#Barbados 1670 — der Kapitalismus vor der Fabrik|Sven Beckert — Kapitalismus als Weltrevolution]]
 
-### → [[Steelpan — Was aus einem Trommelverbot wurde]]
+Der Historiker beschreibt Barbados im Jahr 1670 als eine der ersten kapitalistischen Gesellschaften, gebaut auf Sklaverei. Das ist die ausführliche Geschichte zu Ngũgĩs knappem Satz, Kapitalismus und Rassismus seien voneinander geboren.
 
-Ngũgĩs Passage über die Versklavten, die aus dem Sprachverbot neue Sprachen schufen, hat hier ihr materielles Gegenstück: Trinidad kriminalisiert ab den 1880ern die afrikanische Trommel — und der Weg über Bambus und Blech endet beim gestimmten Ölfass. Sein Bild der Sprachen als gleichrangige Instrumente unter einem Zelt wird dort zum Ernstfall.
+### → [[Denker/Vijay Prashad — Marxismus als Methode#Die Brille und der Hafen|Vijay Prashad — Marxismus als Methode]]
 
+Hier steht der deutlichste Widerspruch. Was den Menschen unfrei mache, sagt Prashad, sei nicht der eigene Geist, es seien die Strukturen draußen. Ngũgĩs bekanntestes Buch heißt *Decolonising the Mind*. Gemeinsam ist beiden die Frage, was nach der Unabhängigkeit noch unfrei bleibt.
 
-### → [[Akala — Warum Shakespeare gerappt gehoert|Akala — Warum Shakespeare gerappt gehört]]
+### → [[Denker/Jok Madut Jok — Elitenpakt ist kein Frieden|Jok Madut Jok — Elitenpakt ist kein Frieden]]
 
-Der positive Gegenzug zur Verlustgeschichte: Wo Ngũgĩ zeigt, was das Sprachverbot zerstörte, und beim Hip-Hop als Erbe der Plantagen endet, holt Akala die Abstammungslinie explizit ein — vom MC über Jamaikas Soundsysteme und Congo Square zurück zu den westafrikanischen Griots. Und er liefert die Fußnote zur Spracherhebung: Der größte Schriftsteller der englischen Sprache hat das, was als korrektes Englisch gelehrt wird, nie gesprochen.
+Der Südsudan gewann 2011 das Territorium und fiel zurück in den Krieg. Jok fragt nach den Eliten und den Waffen, Ngũgĩ nach Sprache und Denken. Zusammen gelesen zeigen sie, wie wenig mit einer Flagge schon entschieden ist.
 
 ### → [[Zeitgeist/Tariq Ali — Churchill und das Empire#Kenia und ein Nachmittag in der Downing Street|Tariq Ali — Churchill und das Empire]]
 
 Der Krieg, in dem Ngũgĩ aufwuchs, von der anderen Seite gesehen: Im Dezember 1954 sitzt Churchill mit einem weißen Siedler beim Whisky, beklagt die Brutalität und die vielen Gefangenen in Kenia und sagt ihm am Ende doch seine Unterstützung zu.
 
-### → [[Denker/Benedict Anderson — Rizal und die Abkuerzung durch die Zeit|Benedict Anderson — Rizal und die Abkürzung durch die Zeit]]
+### → [[Denker/Benedict Anderson — Rizal und die Abkuerzung durch die Zeit#Befreiung mit doppeltem Gesicht|Benedict Anderson — Rizal und die Abkürzung durch die Zeit]]
 
 Benedict Anderson findet im Peru von 1821 und im Japan nach 1868 dieselbe Einladung, „werdet wie wir“, nennt sie aber zugleich emanzipatorisch. Eine Reibung mit Ngũgĩs Eroberung des Geistes, so unsere Gegenüberstellung.
 
@@ -268,8 +339,8 @@ Benedict Anderson findet im Peru von 1821 und im Japan nach 1868 dieselbe Einlad
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte
-> - Ngũgĩ nennt Selbstversklavung, alle Sprachen zu kennen außer der eigenen. Was ist dann ein Land, das seine Amtsgeschäfte, seine Wissenschaft und seine Träume in der Sprache des einstigen Eroberers führt — und wäre Deutsch im globalen Wissenschaftsbetrieb nicht längst selbst ein Fall für diese Frage?
-> - Wenn Englisch das „große Zelt" sein kann, unter dem alle Sprachen einander begegnen — wer besitzt das Zelt? Kann das Medium der Begegnung je machtneutral sein, oder wiederholt jede Lingua franca leise die Hierarchie, die sie überwinden soll?
-> - Die Universität soll Geschichte „konfrontieren, nicht tilgen". Aber wo endet Konfrontation und beginnt Ablasshandel — ist ein umbenanntes College Erinnerungsarbeit oder ihr billigster Ersatz?
-> - Ngũgĩs drei Gründungsströme setzen voraus, dass Kulturen sich als „Ströme" getrennt erzählen lassen. Was geht verloren, wenn man Amerika so sortiert — und was sagt [[Denker/Silvia Rivera Cusicanqui — Dekolonisierung und lo Chixi|Cusicanquis Ch'ixi]] zu Strömen, die einander längst durchqueren und sich nicht mehr entflechten lassen?
-> - Er selbst kehrte zum Gĩkũyĩ zurück und wurde doch auf Englisch weltberühmt. Widerlegt seine Wirkungsgeschichte seine These — oder beweist sie Calibans zweite Möglichkeit: beide Sprachen zu besitzen?
+> - Ngũgĩ nennt es Selbstversklavung, alle Sprachen zu kennen außer der eigenen. Was ist dann ein Land, das seine Amtsgeschäfte und seine Wissenschaft in der Sprache des einstigen Eroberers führt — und wäre Deutsch in der Forschung nicht längst selbst ein Fall für diese Frage?
+> - Wenn Englisch das „große Zelt“ sein kann, unter dem alle Sprachen einander begegnen: Wem gehört das Zelt? Kann das Mittel der Begegnung je neutral sein, oder wiederholt jede Weltsprache leise die Rangordnung, die sie überwinden soll?
+> - Die Universität soll Geschichte konfrontieren, nicht tilgen. Aber wo endet Konfrontation und beginnt Ablasshandel? Ist ein umbenanntes College Erinnerungsarbeit oder ihr billigster Ersatz?
+> - Verliert eine Einsicht an Wert, wenn das Beispiel falsch ist, an dem sie erzählt wird? Was hieße das für *Amazing Grace* — und für die Geschichten, die wir selbst gern weitererzählen?
+> - Er selbst kehrte zum Gĩkũyũ zurück und wurde doch vor allem auf Englisch weltberühmt. Widerlegt seine Wirkung seine These, oder zeigt sie Calibans zweite Möglichkeit: beide Sprachen zu besitzen?

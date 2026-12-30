@@ -3348,7 +3348,7 @@ tags:
 |---|---|
 | **Vortrag / Video** | [Decolonizing the American University — Yale Council on African Studies](https://www.youtube.com/watch?v=kn4C69pJvd0) |
 | **Notiz** | [[Ngugi wa Thiongo — Decolonizing the American University]] |
-| **Transkript** | `Gedankenwelten/Transkripte/Ngugi_Decolonizing_University_Transkript.txt` |
+| **Transkript** | `Gedankenwelten/Transkripte/Ngugi_Decolonizing_University_Transkript.txt` · neu: `Gedankenwelten/Transkripte/Ngugi_Decolonizing_University_Whisper_Transkript.txt` |
 
 ## Souleymane Bachir Diagne — The Philosopher as Translator (Cornell SCT 2015)
 

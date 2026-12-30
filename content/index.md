@@ -56,6 +56,10 @@ Die Gedankenwelten (luc)
 >
 > Kapital, Nation und Staat halten einander wie drei Ringe. 2007 suchte Kojin Karatani einen Ausweg, auf den man zugehen kann. Heute sagt er: Herbeiführen lässt er sich nicht.
 
+> **30.12.** — [[Denker/Ngugi wa Thiongo — Decolonizing the American University|Ngũgĩ wa Thiong'o — Decolonizing the American University]]
+>
+> Sprache vollendet, was das Schwert beginnt: Ngũgĩ wa Thiong'o über Amerikas drei Gründungsströme und die Frage, wem eine Universität gehört.
+
 > **29.12.** — [[Denker/Clare Carlisle — Spinozas Religion|Clare Carlisle — Spinozas Religion]]
 >
 > Glaubst du an Gott? Clare Carlisle kann darauf weder Ja noch Nein sagen, und mit Spinoza erklärt sie, warum die Frage falsch gestellt ist.
@@ -64,11 +68,7 @@ Die Gedankenwelten (luc)
 >
 > Im 19. Jahrhundert wurde aus dem Fremden der Zurückgebliebene, und der Telegraf zwang die Welt in eine einzige Zeit. Benedict Anderson liest José Rizal als einen, der die Abkürzung suchte, und zeigt, wie seine Romane die Zukunft in der Vergangenheitsform erzählen.
 
-> **29.12.** — [[Denker/Yuval Noah Harari und Simon Whitesman — Was ist wirklich|Yuval Noah Harari und Simon Whitesman — Was ist wirklich?]]
->
-> Zehn Sekunden hielt er es beim eigenen Atem aus. 26 Jahre später fragt Yuval Noah Harari, ob uns das Meditieren eine Maschine lehren kann, die nicht weiß, was Leiden ist.
-
-> → *40 weitere in* [[Denker]]
+> → *41 weitere in* [[Denker]]
 
 ### Geistesblitz
 

@@ -2,6 +2,9 @@
 title: "Ngũgĩ wa Thiong'o — DenkerVita"
 description: "Ngũgĩ wa Thiong'o schrieb im Gefängnis einen Roman auf Klopapier, auf Gĩkũyũ statt Englisch. Wer die Sprache eines Volkes tötet, lehrte er, tötet sein Gedächtnis."
 tags: [denker-vita, dekolonisierung, literatur, kenia, sprache]
+aktualisiert: 30.12.2026
+modernisiert: 2026-12-30
+raetsel: "Sie nahmen ihm das Papier. Er schrieb auf dem, was jede Zelle hat."
 ---
 
 # Ngũgĩ wa Thiong'o — DenkerVita
@@ -19,112 +22,67 @@ tags: [denker-vita, dekolonisierung, literatur, kenia, sprache]
 ## Biographischer Snapshot
 
 > [!info] Wer spricht?
-> **Ngũgĩ wa Thiong'o** (1938–2025) war Kenias bedeutendster Romancier und einer der einflussreichsten
-> Denker der afrikanischen Dekolonisierung. Als junger Autor schrieb er unter dem Namen James Ngugi auf
-> Englisch — bis er den Bruch vollzog: Ab 1970 verwarf er die Sprache der Kolonisatoren und schrieb seine
-> Romane, Stücke und Essays in seiner Muttersprache Gĩkũyũ. Ein Theaterstück auf Gĩkũyũ brachte ihn 1977
-> ohne Anklage in ein Hochsicherheitsgefängnis; dort schrieb er einen Roman auf Klopapier. Nach der
-> Freilassung floh er ins Exil, lehrte an Yale, der NYU und zuletzt als Distinguished Professor in
-> Kalifornien (UC Irvine). Sein Essayband *Decolonising the Mind* (1986) wurde zum Grundtext einer ganzen
-> Generation: Sprache, argumentierte er, ist nicht nur Kommunikationsmittel, sondern der „Träger der
-> Kultur" — wer eine Sprache tötet, tötet ein Gedächtnis.
+> **Ngũgĩ wa Thiong'o** (1938–2025) war Kenias bekanntester Romancier und einer der einflussreichsten Denker der afrikanischen Dekolonisierung. Seine ersten vier Romane schrieb er auf Englisch, die frühen noch unter dem Namen James Ngugi. Ende 1977 brachte ihn ein Theaterstück auf Gĩkũyũ ohne Anklage ins Hochsicherheitsgefängnis. Dort beschloss er, seine Romane künftig in seiner Muttersprache zu schreiben, und schrieb den ersten auf Toilettenpapier. Es folgten 22 Jahre im Exil, Professuren in Yale, New York und Irvine. Sein Essayband *Decolonising the Mind* (1986) wurde zum Grundtext einer ganzen Generation: Eine Sprache ist mehr als ein Mittel zur Verständigung, sie trägt eine Kultur und ihr Gedächtnis.
 
 ## Biografie
 
-Ngũgĩ wa Thiong'o wird am 5. Januar 1938 als James Ngugi in Kamĩrĩĩthũ nahe Limuru geboren, in eine große
-Bauernfamilie im britischen Kenia. Seine Kindheit fällt in die Jahre des **Mau-Mau-Aufstands** (1952–1960) —
-und dieser Krieg zerreißt seine Familie unmittelbar: Ein Halbbruder kämpft in der Land and Freedom Army und
-wird getötet, ein weiterer Bruder wird während des Ausnahmezustands erschossen, seine Mutter im Wachposten
-des Dorfes gefoltert. Der Kolonialkrieg ist für ihn nie abstrakt — er hat ihn im eigenen Haus erlebt. Diese
-Erfahrung grundiert sein gesamtes Werk.
+*Vieles über Haft und Exil stammt aus der Biografie seiner Stiftung und aus seinen eigenen Erzählungen. Wo Quellen einander widersprechen, steht es dabei.*
 
-Er studiert am Makerere University College in Uganda und an der University of Leeds in England. Sein früher
-Roman *Weep Not, Child* (1964) ist der erste bedeutende englischsprachige Roman eines ostafrikanischen
-Autors und gewinnt 1966 den UNESCO-Preis in Dakar. Doch je tiefer er sich mit Frantz Fanon und dem
-Marxismus auseinandersetzt — spürbar ab *A Grain of Wheat* (1967) —, desto unhaltbarer wird ihm die eigene
-Position: ein afrikanischer Schriftsteller, der auf Englisch für eine schmale, englischgebildete Elite
-schreibt, während sein Volk ihn nicht lesen kann.
+**Kindheit im Krieg.** Ngũgĩ wa Thiong'o wird am 5. Januar 1938 bei Limuru in Kenia geboren ([Britannica](https://www.britannica.com/biography/Ngugi-wa-Thiongo)), als James Ngugi, in eine große Bauernfamilie. Er ist vierzehn, als der **Mau-Mau-Aufstand** beginnt. Sein Bruder Gitogo wird von einem britischen Soldaten erschossen, von hinten, weil er auf einen Befehl nicht reagiert. Er hatte ihn nicht gehört, er war taub. Als Ngũgĩ einmal aus dem Internat nach Hause kommt, steht sein Dorf nicht mehr, die Kolonialmacht hat es niedergerissen ([BBC](https://www.bbc.com/news/articles/ce999kwxn1ro)). Ein weiterer Bruder schließt sich den Aufständischen an, seine Mutter wird gefoltert ([The Star](https://www.the-star.co.ke/news/infographics/2025-05-29-ngugi-wa-thiongo-a-life-in-literature-and-activism)).
 
-**Der Bruch.** Um 1970 legt er den christlich-kolonialen Namen James Ngugi ab und nennt sich Ngũgĩ wa
-Thiong'o. Als Professor an der University of Nairobi wird er zum Motor der Debatte, das English Department
-abzuschaffen — nicht aus Ressentiment, sondern um afrikanische Literatur, auch die mündliche, ins Zentrum
-zu rücken. Die Reform gelingt: Nairobi ersetzt das English-Literature-Studium durch ein Curriculum, das
-afrikanische Literatur zuerst nimmt.
+**Der englische Schriftsteller.** Er studiert in Makerere in Uganda und in Leeds. *Weep Not, Child* (1964) gilt als der erste bedeutende englischsprachige Roman eines ostafrikanischen Autors ([Britannica](https://www.britannica.com/biography/Ngugi-wa-Thiongo)). Es folgen *The River Between* (1965) und *A Grain of Wheat* (1967), ein Wendepunkt in Form und Denken: An die Stelle des Einzelnen tritt das Kollektiv ([Foundation](https://www.ngugiwathiongofoundation.org/bio)). In den Siebzigerjahren legt er den Namen James ab, weil er einen Namen ohne koloniale Spur will. Die BBC nennt dafür das Jahr 1977 ([BBC](https://www.bbc.com/news/articles/ce999kwxn1ro)), andere setzen es um 1970 an ([Wikipedia](https://en.wikipedia.org/wiki/Ng%C5%A9g%C4%A9_wa_Thiong%27o)).
 
-**Gefängnis 1977.** Den entscheidenden Konflikt löst kein Buch aus, sondern ein Theaterstück:
-*Ngaahika Ndeenda* („I Will Marry When I Want"), auf Gĩkũyũ geschrieben und mit Bäuerinnen und Arbeitern des
-Dorfes Kamĩrĩĩthũ aufgeführt. Dass gewöhnliche Kenianer ihre eigene Ausbeutung in ihrer eigenen Sprache auf
-die Bühne bringen, ist dem Regime gefährlicher als jede englische Anklageschrift. Ngũgĩ wird ohne Prozess in
-das Hochsicherheitsgefängnis Kamĩtĩ gesteckt und über ein Jahr festgehalten. Amnesty International erklärt
-ihn zum gewaltlosen politischen Gefangenen. Im Gefängnis fasst er den Entschluss, fortan **ausschließlich auf
-Gĩkũyũ** zu schreiben — und verfasst seinen Roman *Caitaani mũtharaba-Inĩ* (*Devil on the Cross*) auf
-Toilettenpapier.
+**Nairobi 1968.** Als Dozent an der Universität Nairobi verlangt er mit Henry Owuor Anyumba und Taban lo Liyong, das English Department abzuschaffen und die afrikanische Literatur ins Zentrum zu stellen, die mündliche eingeschlossen. Sie setzen sich weitgehend durch, wenn auch zunächst mit einem Kompromiss ([Mail & Guardian](https://mg.co.za/news/education/2018-11-02-transformation-began-50-years-ago/)).
 
-**Exil.** Nach der Freilassung im Dezember 1978 wird er nicht wieder in sein Amt eingesetzt, die Familie
-wird schikaniert. Ngũgĩ geht ins Exil — erst nach London, dann in die USA. Er lehrt in Bayreuth, an Yale,
-an der NYU (Erich-Maria-Remarque-Lehrstuhl) und wird schließlich Distinguished Professor of Comparative
-Literature and English an der **University of California, Irvine**, wo er das International Center for Writing
-and Translation gründet. Erst 2002, nach dem Rücktritt des langjährigen Präsidenten Daniel arap Moi, kann er
-sicher nach Kenia zurückkehren. Bei diesem Besuch 2004 wird er in seiner Wohnung überfallen, seine Frau
-sexuell missbraucht — eine Rückkehr, die die Wunde des Exils grausam bestätigt.
+**1977.** Im Juli erscheint *Petals of Blood*, eine harte Abrechnung mit dem unabhängigen Kenia und sein letzter Roman auf Englisch. Im selben Jahr spielen Arbeiter und Bäuerinnen in Kamĩrĩĩthũ unter freiem Himmel *Ngaahika Ndeenda* („I Will Marry When I Want“), das er mit Ngũgĩ wa Mĩriĩ auf Gĩkũyũ geschrieben hat. Am 31. Dezember wird er verhaftet und ohne Anklage in das Hochsicherheitsgefängnis Kamĩtĩ gebracht ([Ngũgĩ wa Thiong'o Foundation](https://www.ngugiwathiongofoundation.org/bio)). Frühere, englische Kritik hatte man ihm durchgehen lassen; das Stück in der Sprache des Dorfes nicht ([NPR](https://www.npr.org/2025/05/29/nx-s1-5415596/ngugi-wa-thiongo-kenyan-writer-dead)).
 
-Er bleibt bis zuletzt produktiv: *Wizard of the Crow* (2006, aus dem Gĩkũyũ selbst übersetzt), autobiografische
-Bände, und mit *The Perfect Nine* (2020) wird er der erste Autor, der in einer indigenen afrikanischen Sprache
-für den International Booker Prize nominiert wird — zugleich als Autor und Übersetzer. Jahrzehntelang gilt er
-als Anwärter auf den Literaturnobelpreis, den er nie erhält. Ngũgĩ wa Thiong'o stirbt am **28. Mai 2025** im
-Alter von 87 Jahren in Buford, Georgia (USA), wo er zuletzt eine Dialysebehandlung erhielt.
+**Die Zelle.** In Kamĩtĩ fällt der Entschluss, Romane nur noch auf Gĩkũyũ zu schreiben. Er beginnt sofort, auf Toilettenpapier: *Caitaani mũtharaba-Inĩ*, auf Englisch *Devil on the Cross*. Amnesty International erklärt ihn zum gewaltlosen politischen Gefangenen. Im Dezember 1978 kommt er frei, eine Stelle an einer Universität seines Landes bekommt er nicht mehr ([Foundation](https://www.ngugiwathiongofoundation.org/bio)).
+
+**Exil.** 1982 ist er in London, um *Devil on the Cross* vorzustellen, und erfährt von einem Plan, ihn bei der Rückkehr zu töten. Er bleibt. Als 1986 der Roman *Matigari* erscheint, hält Präsident Daniel arap Moi die Titelfigur für einen wirklichen Aufrührer und lässt nach ihr fahnden. Als sich der Irrtum aufklärt, wird das Buch verhaftet: Die Polizei räumt es aus Läden und Lager. So erzählt es seine Stiftung ([Foundation](https://www.ngugiwathiongofoundation.org/bio)). Die ersten Kapitel von *Decolonising the Mind* schreibt er im Sommer 1984 als Gastprofessor in Bayreuth ([Universität Bayreuth](https://www.africamultiple.uni-bayreuth.de/en/news/2025/2025-06-24-tribute/index.html)).
+
+**Amerika.** 1989 kommt er nach Yale [▶ 47:38](https://www.youtube.com/watch?v=kn4C69pJvd0&t=2858). Von 1992 bis 2002 lehrt er an der New York University, danach an der University of California in Irvine ([Foundation](https://www.ngugiwathiongofoundation.org/bio)). Dort leitet er als Gründungsdirektor das International Center for Writing and Translation und bringt Autorinnen und Autoren kleiner Sprachen ins Gespräch, angefangen bei den indigenen Amerikas [▶ 60:09](https://www.youtube.com/watch?v=kn4C69pJvd0&t=3609).
+
+**Die Rückkehr.** Im August 2004, nach 22 Jahren, reist er mit seiner Frau Njeeri wa Ngũgĩ nach Kenia, um seinen neuen Roman vorzustellen. Tausende empfangen sie. Wenige Tage später überfallen Bewaffnete die beiden in Nairobi und misshandeln sie schwer. Njeeri sprach danach selbst öffentlich über die Vergewaltigung, weil Schweigen für sie eine zweite Tat gewesen wäre. Noch auf derselben Reise traten beide wieder auf, und sie kehrte später zurück, um gegen die Täter auszusagen ([UC Irvine](https://news.uci.edu/2005/06/07/breaking-the-silence/)).
+
+**Die späten Jahre.** *Wizard of the Crow* (2006) übersetzt er selbst aus dem Gĩkũyũ. 2021 steht *The Perfect Nine* auf der Longlist des International Booker Prize, als erstes Werk in einer indigenen afrikanischen Sprache und mit ihm als Autor und Übersetzer zugleich ([UC Irvine](https://www.humanities.uci.edu/news/ngugi-wa-thiongo-nominated-author-and-translator-first-international-booker-0)). Für den Literaturnobelpreis wird er immer wieder gehandelt, er bekommt ihn nie. Schön sei der „Nobelpreis des Herzens“, sagt er 2020: wenn jemand sein Buch liest und ihm erzählt, was es ausgelöst hat. Am 28. Mai 2025 stirbt Ngũgĩ wa Thiong'o mit 87 Jahren in einem Krankenhaus in Buford, Georgia ([NPR](https://www.npr.org/2025/05/29/nx-s1-5415596/ngugi-wa-thiongo-kenyan-writer-dead)).
 
 ## Bücher & Publikationen
 
 | Titel | Jahr | Beschreibung |
 |---|---|---|
-| [Der Fluss dazwischen (The River Between)](https://www.genialokal.de/Suche/?q=Ngugi+Fluss+dazwischen) | 1965 | Zwei durch einen Fluss getrennte Dörfer, zerrissen zwischen christlicher Mission und Gĩkũyũ-Tradition — sein früher, oft gelesener Roman über koloniale Entzweiung. |
-| [Decolonising the Mind](https://www.genialokal.de/Suche/?q=Ngugi+Decolonising+the+Mind) | 1986 | Der Grundtext: Sprache als „Träger der Kultur". Ngũgĩs Abschied vom Englischen als Literatursprache und sein Plädoyer für afrikanische Sprachen. |
-| [Herr der Krähen (Wizard of the Crow)](https://www.genialokal.de/Suche/?q=Ngugi+Herr+der+Kraehen) | 2006 | Satirisches Mammutwerk über einen fiktiven afrikanischen Diktator — auf Gĩkũyũ geschrieben, vom Autor selbst ins Englische übertragen. |
-| [Träume in Zeiten des Krieges (Dreams in a Time of War)](https://www.genialokal.de/Suche/?q=Ngugi+Traeume+in+Zeiten+des+Krieges) | 2010 | Kindheitsmemoir: Aufwachsen im Schatten des Mau-Mau-Aufstands, die Familie im Krieg, die Entdeckung des Lesens. |
-| [Devil on the Cross (Caitaani mũtharaba-Inĩ)](https://www.genialokal.de/Suche/?q=Ngugi+Devil+on+the+Cross) | 1980 | Im Gefängnis auf Toilettenpapier geschriebener Roman — der erste moderne Roman auf Gĩkũyũ. |
-| [Something Torn and New: An African Renaissance](https://www.genialokal.de/Suche/?q=Ngugi+Something+Torn+and+New) | 2009 | Essays über die Wiederauferstehung des afrikanischen Gedächtnisses durch die eigenen Sprachen. |
+| [Der Fluss dazwischen (The River Between)](https://www.genialokal.de/Suche/?q=Ngugi+Fluss+dazwischen) | 1965 | Zwei durch einen Fluss getrennte Dörfer, zerrissen zwischen christlicher Mission und Gĩkũyũ-Tradition. |
+| [Petals of Blood](https://www.genialokal.de/Suche/?q=Ngugi+Petals+of+Blood) | 1977 | Sein letzter Roman auf Englisch: Was aus den Versprechen der Unabhängigkeit wurde. |
+| [Devil on the Cross (Caitaani mũtharaba-Inĩ)](https://www.genialokal.de/Suche/?q=Ngugi+Devil+on+the+Cross) | 1980 | Im Gefängnis auf Toilettenpapier geschrieben, sein erster Roman auf Gĩkũyũ. |
+| [Decolonising the Mind](https://www.genialokal.de/Suche/?q=Ngugi+Decolonising+the+Mind) | 1986 | Der Grundtext: Sprache trägt Kultur. Ngũgĩs Begründung, warum er seine Romane nicht mehr auf Englisch schreibt. |
+| [Herr der Krähen (Wizard of the Crow)](https://www.genialokal.de/Suche/?q=Ngugi+Herr+der+Kraehen) | 2006 | Große Satire über einen erfundenen afrikanischen Diktator, auf Gĩkũyũ geschrieben und vom Autor selbst ins Englische übertragen. |
+| [Something Torn and New: An African Renaissance](https://www.genialokal.de/Suche/?q=Ngugi+Something+Torn+and+New) | 2009 | Vorlesungen über das afrikanische Gedächtnis und die Sprachen, die es tragen. |
+| [Träume in Zeiten des Krieges (Dreams in a Time of War)](https://www.genialokal.de/Suche/?q=Ngugi+Traeume+in+Zeiten+des+Krieges) | 2010 | Die Kindheit im Schatten des Aufstands und die Entdeckung des Lesens. |
 
 ## Empfehlenswerte Videos & Vorträge
 
-- [Decolonizing the American University | Ngũgĩ wa Thiong'o](https://www.youtube.com/watch?v=kn4C69pJvd0) — Der Vortrag (Yale MacMillan Center, African Writers in Conversation, März 2021): über 1.200 Angemeldete, virtuell gehalten. Ngũgĩ fordert die US-Universität auf, die Native-American-, African-American- und Euro-American-Kulturen als gleichrangige Gründungskräfte Amerikas anzuerkennen — Dekolonisierung als Frage, wessen Wissen im Zentrum steht.
+- [Decolonizing the American University](https://www.youtube.com/watch?v=kn4C69pJvd0) — Vorlesung für die Yale University, März 2021, vor fast 1.200 Zuhörenden aus aller Welt. Ngũgĩ fragt, wessen Wissen in der amerikanischen Universität im Zentrum steht.
 
 ## Kernthesen
 
-- **Sprache ist der Träger der Kultur, nicht bloß ihr Werkzeug.** Wer die Sprache eines Volkes ersetzt,
-  greift dessen kollektives Gedächtnis, seine Werte und sein Selbstbild an. „Eine Sprache zu verhungern oder
-  zu töten, heißt, das Gedächtnisbank eines Volkes zu verhungern und zu töten."
-- **Die eigentliche Kolonisierung findet im Geist statt.** Politische Unabhängigkeit bleibt unvollständig,
-  solange die Kolonisierten die Maßstäbe, Sprache und Selbstverachtung der Kolonisatoren verinnerlicht haben.
-  Die „mentale Bombe" der kolonialen Erziehung wirkt fort.
-- **Literatur muss in afrikanischen Sprachen entstehen.** Nur so erreicht sie die Bauern und Arbeiter, über
-  die sie erzählt — nicht nur die anglophone Elite. Der Wechsel zu Gĩkũyũ ist für Ngũgĩ kein Rückzug, sondern
-  ein demokratischer Akt.
-- **Dekolonisierung der Universität heißt: das Zentrum verschieben.** Nicht das westliche Curriculum um
-  „andere" Stimmen ergänzen, sondern fragen, wessen Wissen als selbstverständliches Zentrum gesetzt wird —
-  und dieses Zentrum vervielfachen.
-- **Erinnerung als Widerstand.** Die „afrikanische Renaissance" beginnt mit der Wiederaneignung der eigenen
-  Sprachen als Speicher des Gedächtnisses — gegen das koloniale Vergessen.
+- **Sprache trägt Kultur.** Wer die Sprache eines Volkes ersetzt, greift nach seinem Gedächtnis, seinen Werten und seinem Selbstbild. „Eine Sprache auszuhungern oder zu töten heißt, die Gedächtnisbank eines Volkes auszuhungern und zu töten“, schreibt er in *Something Torn and New* ([zitiert bei Publishers Weekly](https://www.publishersweekly.com/9780465009466), unsere Übersetzung).
+- **Kolonisiert wird auch der Geist.** In *Decolonising the Mind* nennt er das die „kulturelle Bombe“: Sie bringt Menschen dazu, sich ihrer Namen, Sprachen und Geschichten zu schämen. Politische Unabhängigkeit allein entschärft sie nicht.
+- **Afrikanische Literatur gehört in afrikanische Sprachen.** Nur so erreicht sie die Bauern und Arbeiter, von denen sie erzählt.
+- **Erinnerung als Widerstand.** Eine afrikanische Renaissance beginnt für ihn mit den eigenen Sprachen, weil in ihnen das Gedächtnis liegt ([Publishers Weekly](https://www.publishersweekly.com/9780465009466) über *Something Torn and New*).
+- **Muttersprache zuerst, dann alle anderen dazu.** Alle Sprachen der Welt zu kennen und die eigene nicht, nennt er Selbstversklavung, die eigene zu kennen und andere hinzuzufügen Ermächtigung [▶ 77:24](https://www.youtube.com/watch?v=kn4C69pJvd0&t=4644).
+- **Von hier nach dort nach hier.** Eine Universität beginnt, wo sie steht, und geht von dort in die Welt. Kein Zentrum steht über dem anderen.
 
 ## Politische Einordnung
 
-Ngũgĩ war ein dezidiert **antikolonialer, marxistisch geprägter** Denker in der Tradition von Frantz Fanon.
-Seine Kritik richtete sich nicht nur gegen den europäischen Kolonialismus, sondern ebenso scharf gegen die
-postkolonialen afrikanischen Eliten, die Ausbeutung und Repression unter neuer Flagge fortsetzten — dafür
-zahlte er mit Gefängnis und Exil. Sein Anliegen war nie akademisch abgehoben: Es ging ihm um die Bäuerin und
-den Arbeiter, um Sprache als Machtfrage, um die Rückgabe von Würde und Gedächtnis. Zugleich blieb er ein
-Brückenbauer — sein Ruf nach Dekolonisierung war kein Ruf nach Abschottung, sondern nach einer Welt, in der
-viele Zentren gleichberechtigt nebeneinander bestehen.
+Ngũgĩ war ein antikolonialer, marxistisch geprägter Denker in der Nähe von Frantz Fanon. Seine Kritik traf den europäischen Kolonialismus und ebenso die Eliten des unabhängigen Kenia, und für die zweite Kritik ging er ins Gefängnis und ins Exil. Er wollte keine Abschottung. Gegen das Englische hatte er nichts, solange es nicht über den anderen Sprachen steht.
 
 ## Verbindungen zu anderen Denkern
 
-- [[DenkerVita/Souleymane Bachir Diagne|Souleymane Bachir Diagne]] — Schwester-Vortrag am selben Tag verarbeitet; Diagne zitiert Ngũgĩ („die Sprache aller Sprachen ist die Übersetzung") und gibt dem „großen Zelt" seine philosophische Statik.
-- [[DenkerVita/Achille Mbembe|Achille Mbembe]] — teilt die These vom gemeinsamen Ursprung von Kapitalismus und Rassismus; Ngũgĩs Sprach-Orchester entspricht Mbembes planetarer Erdgemeinschaft.
-- [[DenkerVita/Tsitsi Dangarembga|Tsitsi Dangarembga]] — die koloniale Wunde „in den Köpfen" und die Siedlerkolonie Simbabwe konkretisieren Ngũgĩs Kategorien am gelebten Fall.
-- [[DenkerVita/Felwine Sarr|Felwine Sarr]] — endogene Zukunft (Afrotopia) als konstruktive Schwester von Ngũgĩs „from here to there to here".
-- [[DenkerVita/Suraj Yengde|Suraj Yengde]] — Dalit-Black-Brücke; verbindet Kaste und Rasse und erfüllt Ngũgĩs Auftrag, afroamerikanische Geschichte als „unsere" zu lesen.
+- [[DenkerVita/Souleymane Bachir Diagne|Souleymane Bachir Diagne]] — Diagne zitiert ihn mit dem Satz, die Sprache aller Sprachen sei die Übersetzung, und denkt darüber nach, wie Sprachen ohne Rangordnung miteinander reden können.
+- [[DenkerVita/Achille Mbembe|Achille Mbembe]] — Auch der Historiker aus Kamerun denkt Kapitalismus und Rassismus zusammen. Er sucht eine Ethik für die ganze Erde, Ngũgĩ ein Gespräch aller Sprachen.
+- [[DenkerVita/Tsitsi Dangarembga|Tsitsi Dangarembga]] — Sie erzählt in ihren Romanen aus Simbabwe vom Kolonialismus, der in den Köpfen weiterlebt, und schreibt auf Englisch. Die Gegenüberstellung ist unsere.
+- [[DenkerVita/Felwine Sarr|Felwine Sarr]] — Sarr will, dass Afrika sich nicht länger am Westen vermisst. Bei Ngũgĩ beginnt dasselbe mit der Sprache.
+- [[DenkerVita/Suraj Yengde|Suraj Yengde]] — Er liest Kaste und Rassismus gegen Schwarze nebeneinander. Ngũgĩ bat afrikanische Studierende, die afroamerikanische Literatur als ihre eigene zu lesen.
 - [[DenkerVita/Maria Kalesnikava|Maria Kalesnikava]] — Er schrieb im Gefängnis auf Toilettenpapier, sie sang in der Zelle die Habanera, als sie nicht Flöte spielen durfte: zwei, die erfahren haben, dass ein Regime die Kunst fürchtet, weil sie im Gedächtnis weiterlebt.
-
 - [[DenkerVita/Davi Kopenawa|Davi Kopenawa]] — Auch er trägt einen christlichen Namen, Davi, von Missionaren gegeben, und daneben den, den ihm nach seiner Erzählung die Geister der kopena-Wespen gaben; wo Ngũgĩ die Sprache die Gedächtnisbank eines Volkes nennt, verankert Kopenawa die Worte der Vorfahren im Gedächtnis und ließ sie doch aufschreiben, um gehört zu werden.
 - [[DenkerVita/Micere Mugo|Mĩcere Gĩthae Mũgo]] — Mit ihr schrieb er das Stück *The Trial of Dedan Kimathi* (1976); auch sie musste Kenia verlassen, nach dem Putschversuch von 1982, und lehrte in Simbabwe und den USA mündliche Dichtung als eigenen Ort des Wissens.
 - [[DenkerVita/Jose Rizal|José Rizal]] — Rizal schrieb seine Romane auf Spanisch und übertrug Schillers *Tell* ins Tagalog; seine Ausgabe der Morga-Chronik sollte zeigen, dass die Philippinen vor den Spaniern eine eigene Geschichte hatten. Die Nähe zu Ngũgĩs Erinnerung als Widerstand ist unsere Lesart.

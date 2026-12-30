@@ -1069,7 +1069,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Ole Nymoen|Ole Nymoen]]** — Journalist und Podcaster (*Wohlstand für Alle*), Jahrgang 1998; *Warum ich niemals für mein Land kämpfen würde* (2025) — Antimilitarist, der die Wehrpflicht vom Verhältnis zwischen Staat und Bürger her kritisiert
 
-**[[DenkerVita/Ngugi wa Thiongo|Ngũgĩ wa Thiong'o]]** — Kenianischer Schriftsteller und Literaturwissenschaftler (1938–2025); Kenias bedeutendster Romancier, Vordenker der Dekolonisierung; verwarf 1970 das Englische für seine Muttersprache Gĩkũyũ, 1977/78 ohne Anklage inhaftiert, Exil bis 2002, zuletzt Distinguished Professor UC Irvine; *Decolonising the Mind* — Sprache als Träger von Kultur und Gedächtnis
+**[[DenkerVita/Ngugi wa Thiongo|Ngũgĩ wa Thiong'o]]** — Kenianischer Schriftsteller und Literaturwissenschaftler (1938–2025); Kenias bedeutendster Romancier, Vordenker der Dekolonisierung; 1977/78 ohne Anklage inhaftiert, entschied sich im Gefängnis, seine Romane auf Gĩkũyũ statt auf Englisch zu schreiben, ab 1982 im Exil, zuletzt Distinguished Professor UC Irvine; *Decolonising the Mind* — Sprache als Träger von Kultur und Gedächtnis
 
 **[[DenkerVita/Ninia LaGrande|Ninia LaGrande]]** — Moderatorin, Autorin, Slam-Poetin (geb. 1983 Hannover); Mitgründerin #ausnahmslos (2016), Clara-Zetkin-Frauenpreis; moderiert für Bundespräsidialamt und Bundesministerien; G7-Gleichstellungsbeirat 2022; Büro für Popkultur GmbH
 

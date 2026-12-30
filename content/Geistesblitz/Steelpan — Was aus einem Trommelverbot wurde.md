@@ -283,7 +283,7 @@ Wer die Belege danebenlegt, sieht allerdings, dass auch diese ehrliche Fassung n
 
 ### → [[Ngugi wa Thiongo — Decolonizing the American University]]
 
-Ngũgĩ erzählt dieselbe Bewegung im sprachlichen Material: Menschen, denen ihre Sprache verboten war, schufen neue aus den Resten der verbotenen und den Lauten der Herren — das Verbot als Abstraktionszwang, wie hier vom Fell zum Bambus zum Blech. Sein Bild von den Sprachen als Musikinstrumenten unter einem großen Zelt, von denen keines das andere zum Verstummen bringen darf, hat hier seinen materiellen Ernstfall.
+Ngũgĩ erzählt dieselbe Bewegung im sprachlichen Material: Menschen, denen ihre Sprache verboten war, schufen neue aus den Sprechrhythmen der verbotenen und den Lauten der Herren — das Verbot als Abstraktionszwang, wie hier vom Fell zum Bambus zum Blech. Sein Bild von den Sprachen als Musikinstrumenten unter einem großen Zelt, von denen keines das andere zum Verstummen bringen darf, hat hier seinen materiellen Ernstfall.
 
 ### → [[Akala — Die verlorenen Seiten der Menschheitsgeschichte]]
 
