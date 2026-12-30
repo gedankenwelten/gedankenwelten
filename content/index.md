@@ -120,6 +120,10 @@ Die Gedankenwelten (luc)
 
 ### Panorama
 
+> **30.12.** — [[Panorama/Wie handelt man, wenn man nicht weiss, was kommt|Wie handelt man, wenn man nicht weiß, was kommt?]]
+>
+> Man muss los, bevor man sicher ist. Wann trägt das Gefühl, wann reicht das Wissen, und woran merkt man, dass man falschliegt? Fünf offene Fragen für alle, die entscheiden müssen.
+
 > **30.12.** — [[Panorama/Was macht die KI aus unserem Denken|Was macht die KI aus unserem Denken?]]
 >
 > Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben.
@@ -136,11 +140,7 @@ Die Gedankenwelten (luc)
 >
 > Aus Not oder aus Überzeugung, aus Kränkung oder aus Kalkül? Sechs offene Fragen dazu, warum Menschen autoritär wählen, von Weimar bis Schwerin, und die Stimmen, die sich an ihnen reiben.
 
-> **30.12.** — [[Panorama/Wie kann Demokratie funktionieren|Wie kann Demokratie funktionieren?]]
->
-> Wer entscheidet — Gewählte, Geloste oder alle? Und was hält die Mehrheit in Schranken? Sieben offene Fragen zur Bauweise der Demokratie, und die Stimmen, die sich an ihnen reiben.
-
-> → *30 weitere in* [[Panorama]]
+> → *31 weitere in* [[Panorama]]
 
 ### GoodNews
 

@@ -300,6 +300,10 @@ Friedmans Autorität gilt nur, solange sie sich korrigieren lässt. Fromms ratio
 
 Lesch unterscheidet Information, die von außen kommt, von Wissen, das im Menschen entsteht. Im NANO Talk geht die Philosophin Nosthoff zu Claude Shannon zurück, der Information messbar machte, indem er die Bedeutung wegließ.
 
+### → [[Panorama/Wie handelt man, wenn man nicht weiss, was kommt#Macht das Offene Angst oder neugierig?|Wie handelt man, wenn man nicht weiß, was kommt?]]
+
+Friedman hält Zweifel für fast dasselbe wie Neugier, Lesch erklärt, wann Menschen starr werden. Dort treffen die beiden auf Leonardo, Goenka und die antiken Skeptiker.
+
 ---
 
 ## Weiterdenken

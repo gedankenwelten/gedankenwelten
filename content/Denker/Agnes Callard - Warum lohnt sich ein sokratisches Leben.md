@@ -299,6 +299,10 @@ Ein halbes Jahr später spielt Barbara Bleisch ihrem Gast eine Stelle aus diesem
 
 Der Widerspruch aus Platons eigener Schule. Callard hört im Nichtwissen des Sokrates einen Antrieb, Arkesilaos hörte darin die Aufforderung, sich des Urteils zu enthalten. Beide berufen sich auf denselben Mann.
 
+### → [[Panorama/Wie handelt man, wenn man nicht weiss, was kommt#Wann hilft Zweifel, und wann lähmt er?|Wie handelt man, wenn man nicht weiß, was kommt?]]
+
+Callards Nagelprobe steht dort neben denen, die ihr Urteil lieber zurückhalten, und neben einem, der mit seinem Zweifel nie fertig wurde und trotzdem handelte.
+
 ---
 
 ## Weiterdenken

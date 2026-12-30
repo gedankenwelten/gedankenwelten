@@ -5,8 +5,8 @@
  "pfade": [
   {
    "pfad": "/DenkerVita/Hans-Maggi",
-   "leser": 413,
-   "aufrufe": 461
+   "leser": 412,
+   "aufrufe": 460
   },
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
@@ -344,14 +344,14 @@
      "aufrufe": 20
     },
     {
-     "pfad": "/DenkerVita/Der-Dara",
-     "leser": 15,
-     "aufrufe": 18
-    },
-    {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
      "leser": 14,
      "aufrufe": 18
+    },
+    {
+     "pfad": "/DenkerVita/Der-Dara",
+     "leser": 14,
+     "aufrufe": 17
     },
     {
      "pfad": "/DenkerVita/Marie-Kristin-Boese",
@@ -615,8 +615,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 413,
-     "aufrufe": 461
+     "leser": 412,
+     "aufrufe": 460
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -1530,8 +1530,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 346,
-     "aufrufe": 346
+     "leser": 345,
+     "aufrufe": 345
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",

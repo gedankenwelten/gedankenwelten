@@ -139,6 +139,8 @@ Auch die Kehrseite gehört dazu. Für Süd- und Zentralsomalia lag die Chance au
 
 Vielleicht ist das die praktische Seite der Zurückhaltung. Sie verlangt, vorher auszumachen, ab welcher Zahl man losgeht. Im Augenblick der Gefahr ist es dafür zu spät.
 
+→ Weiter im Panorama: **[[Panorama/Wie handelt man, wenn man nicht weiss, was kommt#Wann reicht es, um zu handeln?|Wann reicht es, um zu handeln?]]**, mit Karneades, Annette Kehnel und Florence Gaub.
+
 > [!question] Weitergedacht
 > *Ab welcher Wahrscheinlichkeit würdest du handeln, wenn es dich etwas kostet? Und wer trägt die Kosten, wenn du wartest?*
 

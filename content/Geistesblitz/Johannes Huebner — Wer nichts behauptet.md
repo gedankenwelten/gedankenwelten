@@ -202,6 +202,8 @@ Hilfreich ist dabei, die eigene Unsicherheit genau zu benennen. Bei fast 900.000
 
 → Weiter im Panorama: **[[Panorama/Wie handelt eine Demokratie#Gründlich oder schnell?|Gründlich oder schnell?]]**, mit Karl Popper, Annette Kehnel und Maja Göpel.
 
+→ Und für den Einzelnen, der entscheiden muss: **[[Panorama/Wie handelt man, wenn man nicht weiss, was kommt#Wann reicht es, um zu handeln?|Wann reicht es, um zu handeln?]]**, mit Annette Kehnel, Florence Gaub und Barbara Bleisch.
+
 ### Zweifel, der sucht, und Zweifel, der verkauft wird
 
 1969 schrieb jemand beim Zigarettenhersteller Brown & Williamson auf, womit die Firma eigentlich handelt: *„Doubt is our product“*. Zweifel sei das beste Mittel gegen die Fakten, die sich in den Köpfen der Leute festgesetzt hätten, und mit ihm lasse sich eine Kontroverse schaffen ([„Smoking and Health Proposal“](https://www.industrydocuments.ucsf.edu/docs/psdw0147), Archiv der Industriedokumente, San Francisco).
@@ -211,6 +213,8 @@ Mit Arkesilaos hat das äußerlich viel gemein. Auch er stellte jedem Grund eine
 Drei Fragen helfen vielleicht im Alltag. Sie sind von uns, die erste lehnt sich an Hübners „Bringschuld“ an. Was genau spricht dagegen? Welcher Befund würde den Zweifel beenden? Und wer verdient daran, dass er bleibt? Bleiben die ersten beiden ohne Antwort, ist es Zeit, dem Zweifel selbst zu misstrauen. Die dritte zeigt nur, wo man genauer hinsehen sollte, denn auch wer ein Interesse hat, kann recht haben.
 
 → Weiter im Panorama: **[[Panorama/Forschung#Wie viel darf man der Wissenschaft glauben?|Wie viel darf man der Wissenschaft glauben?]]**, mit Torsten Wilholt, Naomi Oreskes und Aladin El-Mafaalani.
+
+→ Und wann der eigene Zweifel hilft oder lähmt: **[[Panorama/Wie handelt man, wenn man nicht weiss, was kommt#Wann hilft Zweifel, und wann lähmt er?|Wann hilft Zweifel, und wann lähmt er?]]**, mit Agnes Callard, Hannah Arendt und Alexander Bogner.
 
 ### Pyrrhon und die Weisen in Indien
 
@@ -229,6 +233,8 @@ Pyrrhons Nachfolger versprachen etwas, das im Vortrag nur anklingt: Wer das Urte
 Die Psychologie scheint zunächst das Gegenteil zu finden. In einem Experiment mussten 45 Menschen raten, ob unter einem Stein eine Schlange liegt, und bei jeder Schlange gab es einen Stromschlag. Ihr Stress stieg mit der Ungewissheit, und am höchsten ist die bei fünfzig zu fünfzig ([de Berker u. a. 2016](https://doi.org/10.1038/ncomms10996), Laborstudie). Und wer Ungewissheit allgemein schlecht erträgt, berichtet öfter von Angst und Niedergeschlagenheit ([McEvoy u. a. 2019](https://doi.org/10.1016/j.cpr.2019.101778), Meta-Analyse über 181 Studien). Was davon Ursache ist und was Folge, sagt so ein Zusammenhang nicht.
 
 Vielleicht reden beide von Verschiedenem. Ob gleich der Strom kommt, kann man nicht offenlassen, der Körper wartet darauf. Offenlassen kann man, ob es ungerecht ist, ob es das Schlimmste ist, was es über einen sagt. So ähnlich schränkt schon Sextus ein: Auch der Skeptiker friert und hat Durst. Ihm fehlt nur die zweite Last, die Überzeugung, dass Frieren von Natur aus ein Übel sei (I 29–30). Die Unterscheidung zwischen dem Warten und dem Urteilen ist unsere. Eine Studie, die geprüft hätte, ob das Zurückhalten von Urteilen auf Dauer ruhiger macht, haben wir nicht gefunden. Nachsehen kann man es bei sich selbst.
+
+→ Weiter im Panorama: **[[Panorama/Wie handelt man, wenn man nicht weiss, was kommt#Macht das Offene Angst oder neugierig?|Macht das Offene Angst oder neugierig?]]**, mit Leonardo da Vinci, Michel Friedman und S. N. Goenka.
 
 > [!question] Weitergedacht
 > *Welche Frage hältst du offen, weil du noch suchst, und welche, weil die Antwort dich etwas kosten würde?*

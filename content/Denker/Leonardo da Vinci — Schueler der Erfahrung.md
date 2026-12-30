@@ -304,6 +304,10 @@ Haben wir jemanden erst eingeordnet, sagt der Wahrnehmungspsychologe Claus-Chris
 
 Wo Liebe ist, da ist ein Auge, zitiert der Philosoph Josef Pieper einen alten Satz: Vielleicht schärfe erst die Liebe den Blick. Leonardo setzt an der anderen Seite an. Nichts könne man lieben oder hassen, notierte er, wenn man es nicht vorher kenne ([Richter Nr. 1172](https://www.gutenberg.org/ebooks/5000)). Erst hinsehen also, dann lieben. Wer lange genug vor einer Kerzenflamme sitzt, weiß vermutlich nicht mehr, was zuerst da war. Pieper spricht in diesem Vortrag nicht über Leonardo, das Gespräch führen wir.
 
+### → [[Panorama/Wie handelt man, wenn man nicht weiss, was kommt#Macht das Offene Angst oder neugierig?|Wie handelt man, wenn man nicht weiß, was kommt?]]
+
+Leonardo vor der Höhle eröffnet dort die Frage. Daneben steht, was die Psychologie über Furcht und Neugier im Ungewissen gemessen hat.
+
 ---
 
 ## Weiterdenken

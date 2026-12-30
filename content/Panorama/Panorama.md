@@ -33,6 +33,7 @@ Jedes Panorama folgt diesem Aufbau:
 
 | Thema | Datei | Notes |
 |---|---|---|
+| Wie handelt man, wenn man nicht weiß, was kommt? *(wachsend)* | [[Wie handelt man, wenn man nicht weiss, was kommt]] | ~25 |
 | Wie gespalten sind wir? *(wachsend)* | [[Wie gespalten sind wir]] | ~15 |
 | Was ist Hoffnung? *(wachsend)* | [[Was ist Hoffnung]] | ~20 |
 | Kann ein Fluss Rechte haben? *(wachsend)* | [[Kann ein Fluss Rechte haben]] | ~15 |

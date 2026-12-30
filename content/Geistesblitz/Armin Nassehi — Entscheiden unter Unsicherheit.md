@@ -200,6 +200,8 @@ Der Ökonom Steven Levitt hat Unentschlossene eine Münze werfen lassen. Soll ic
 
 Vielleicht hilft die Münze, weil sie tut, was Nassehi der Perücke zuschreibt: Sie weiß es nicht besser, aber sie gibt einem einen Anlass, mit dem Abwägen aufzuhören. Das ist unsere Deutung, nicht die von Levitt.
 
+→ Weiter im Panorama: **[[Panorama/Wie handelt man, wenn man nicht weiss, was kommt#Wie merkt man, dass man falschliegt?|Wie merkt man, dass man falschliegt?]]**, mit Konfuzius, Karl Popper und Daniel Kahneman.
+
 > [!question] Weitergedacht
 > Stell dir vor, die Münze liegt noch in der Luft. *Merkst du, auf welche Seite du hoffst?*
 

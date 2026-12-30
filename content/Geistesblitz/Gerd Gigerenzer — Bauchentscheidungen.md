@@ -213,6 +213,8 @@ Was hilft? Beim Einstellen ist es recht gut untersucht: Gespräche mit festgeleg
 
 Wie sich dieselbe Frage bei Lehrern und Noten stellt, steht im Panorama **[[Panorama/Was macht Schule mit uns#Sortiert die Schule nach Herkunft?|Sortiert die Schule nach Herkunft?]]**.
 
+→ Weiter im Panorama: **[[Panorama/Wie handelt man, wenn man nicht weiss, was kommt#Wann darf man seinem Gefühl trauen?|Wann darf man seinem Gefühl trauen?]]**, mit Michael Hampe, Kathy Lien und Thomas Bauer.
+
 ### Wie lernt man, sich zu irren?
 
 Im Oktober 1974 versteht eine Crew von United Airlines beim Anflug auf Washington eine Freigabe falsch und sinkt viel zu früh auf 1.800 Fuß. Sie landet heil und erzählt es im eigenen Haus, dort gibt es dafür ein anonymes Programm. Die Firma warnt ihre eigenen Piloten. Nach draußen dringt nichts. Sechs Wochen später sinkt eine Maschine von TWA auf demselben Anflug auf dieselbe Höhe und prallt gegen einen Berg. Alle 92 Menschen an Bord sterben. Die Ermittler nannten es [„höchst bedauerlich“](https://www.faa.gov/sites/faa.gov/files/2022-10/mtweather_accident_report.pdf), dass der erste Vorfall nicht offen gemeldet und untersucht worden war ([US-Luftfahrtbehörde](https://www.faa.gov/lessons_learned/transport_airplane/accidents/N54328)).
@@ -228,6 +230,8 @@ Am schwersten hat es wohl die Politik, denn dort sitzt der Gegner im Saal und h�
 So schließt sich der Kreis zur ersten Frage, das ist unsere Lesart: Der abgelehnte Bewerber ist die Rückmeldung, die nie kommt. Der gemeldete Fehler ist die, die man sich holen kann. Beides kostet etwas, und ohne beides wird aus vielen Jahren nur Sicherheit.
 
 → Weiter im Panorama: **[[Panorama/Wie handelt eine Demokratie#Wer bewacht die Handelnden?|Wer bewacht die Handelnden?]]**, mit Bernhard Schlink, Nico Semsrott und Elif Eralp.
+
+→ Und im eigenen Leben: **[[Panorama/Wie handelt man, wenn man nicht weiss, was kommt#Wie merkt man, dass man falschliegt?|Wie merkt man, dass man falschliegt?]]**, mit Armin Nassehi, Konfuzius und Herfried Münkler.
 
 ### Hat eine KI ein Bauchgefühl?
 

@@ -310,6 +310,10 @@ Wilholt trennt Quellen, aus denen Wissen entspringt, von solchen, die es nur wei
 
 Hier sieht man, was geschieht, wenn eine Schule Wissen nur als Gewissheit gelten lässt. Die Stoiker hängten das Maß so hoch, dass Arkesilaos ihnen vorrechnen konnte, niemand erreiche es. Dass Wilholts Unterscheidung den Streit entschärft, ist unsere Lesart.
 
+### → [[Panorama/Wie handelt man, wenn man nicht weiss, was kommt#Wann hilft Zweifel, und wann lähmt er?|Wie handelt man, wenn man nicht weiß, was kommt?]]
+
+Man kann etwas wissen, ohne sich ganz sicher zu sein. Dort geht es darum, was das für jemanden heißt, der gleich entscheiden muss.
+
 ---
 
 ## Weiterdenken

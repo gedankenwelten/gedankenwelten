@@ -254,6 +254,8 @@ Zwei Versuche passen dazu. Stand in einer Stellenanzeige nicht, dass man über d
 > [!note] Eigene Einschätzung
 > Vielleicht entscheidet sich die Frage daran, wer am Ende festlegt, was gemeint war. Bei einem Vers legt es niemand fest, und das macht ihn schön. Wo aber einer es festlegt und der andere die Folgen trägt, wird aus der Tugend ein Vorrecht. Eine Studentin hat den Soziologen Hartmut Rosa dasselbe gefragt, als er mehr Spielraum statt starrer Regeln wollte ([[Denker/Hartmut Rosa — Warum uns die Energie ausgeht#Spielraum für wen?|Spielraum für wen?]]).
 
+→ Weiter im Panorama: **[[Panorama/Wie handelt man, wenn man nicht weiss, was kommt#Wann hilft Zweifel, und wann lähmt er?|Wann hilft Zweifel, und wann lähmt er?]]**, mit Agnes Callard, Torsten Wilholt und Michael Hampe.
+
 > [!question] Weitergedacht
 > *Wo in deinem Leben hältst du etwas in der Schwebe, und wer wartet darauf, dass du es aussprichst?*
 

@@ -296,6 +296,10 @@ Dieselbe Frage von der anderen Seite. Dort war es das „Wozu?“, das alles zum
 
 Beide stützen sich auf Herbert Simon und seine begrenzte Vernunft. Scobel fragt, was sie für den Einzelnen heißt, Nassehi, wie eine ganze Gesellschaft damit umgeht.
 
+### → [[Panorama/Wie handelt man, wenn man nicht weiss, was kommt#Wann reicht es, um zu handeln?|Wie handelt man, wenn man nicht weiß, was kommt?]]
+
+Herbert Simons „gut genug“ ist eine von mehreren Antworten darauf, wann man aufhören darf zu suchen. Dort stehen auch die, die lieber früh losgehen.
+
 ---
 
 ## Weiterdenken
