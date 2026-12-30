@@ -222,7 +222,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Joerg Baberowski|Jörg Baberowski]]** — Historiker (HU Berlin), Gewalt- und Stalinismusforscher; Gewalt als eigene Logik (jenseits der Ideologie), staatliche Herrschaft lässt sich nur zähmen, nicht abschaffen, Liberalismus ≠ Demokratie; renommiert und polarisierend zugleich
 
-**[[DenkerVita/Jacob Beautemps|Jacob Beautemps]]** — Physiker und Wissenschaftskommunikator (Dr., Physikdidaktik Köln 2024); Gesicht von *Breaking Lab* (~731k Abos); Technologie-Optimismus mit Bodenhaftung, epistemische Zurückhaltung gegen Klima-Panikmache, Erklärvideos als erforschbares Handwerk
+**[[DenkerVita/Jacob Beautemps|Jacob Beautemps]]** — Physikdidaktiker und Gesicht des YouTube-Kanals *Breaking Lab* (rund 750.000 Abos); neue Technik mit dem „großen Aber“; hat in seiner Doktorarbeit untersucht, was Erklärvideos gut macht; Mitgründer der Made in Germany Awards
 
 **[[DenkerVita/Barbara Tversky|Barbara Tversky]]** — Kognitionspsychologin (Stanford, Columbia Teachers College); räumliches Denken als Fundament des Denkens, Mind in Motion, Embodied Thinking, Gesten als externe Kognition
 

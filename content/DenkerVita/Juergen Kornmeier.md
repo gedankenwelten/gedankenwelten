@@ -82,7 +82,7 @@ Vollständige Publikationsliste: [igpp.de — Jürgen Kornmeier](https://igpp.de
 
 **[[DenkerVita/Edgar Morin|Edgar Morin]]** — „Ich glaube nichts, halte aber alles für möglich" ist Morins *principe dialogique* in sieben Wörtern: zwei widersprüchliche, beide nötige Logiken ohne Synthese. Morin baut daraus eine Methode für ein Jahrhundert, Kornmeier eine Selbstbindung für den Laboralltag.
 
-**[[DenkerVita/Jacob Beautemps|Jacob Beautemps]]** — Dieselbe Tugend der Zurückhaltung aus entgegengesetzten Richtungen: Beautemps dämpft eine Prognose, die wahrscheinlich zutrifft, Kornmeier einen Befund, der wahrscheinlich nicht überzeugt.
+**[[DenkerVita/Jacob Beautemps|Jacob Beautemps]]** — Beide sagen dazu, was ihr Befund nicht hergibt: Beautemps im „großen Aber“ am Ende seiner Videos, Kornmeier, wenn er die Grenzen der Erkenntnis offen mit ausweist. Die Gegenüberstellung ist unsere.
 
 **Harald Atmanspacher · Hartmann Römer · Michael Bach** — die drei Männer, die seinen Weg bestimmten: der theoretische Physiker, der ihm die Kippfiguren gab und freie Hand ließ; der Universalgelehrte, der die *verallgemeinerte Quantentheorie* aus dem Pauli-Jung-Dialog formalisierte; und der Sehforscher aus der Augenklinik, der die Ko-Betreuung übernahm, weil Kornmeier jemanden für die Praxis brauchte. „Meine Chefs waren meistens schlauer als ich, was ich immer toll fand."
 

@@ -2967,6 +2967,15 @@ tags:
 | **Was seither geschah (21.11.2026), Wegweiser** | [Konstantin Flemig — Russland wollte Angriff auf Polen faken (19.11.2026)](https://www.youtube.com/watch?v=mDRTcCGl4bA) · [Das Protokoll, Folge 88, KI-gestützt (21.11.2026)](https://www.youtube.com/watch?v=yOiDacQz-vk) |
 | **Was seither geschah, Primärquellen** | [Tusk-Pressekonferenz 20.11.2026](https://www.youtube.com/watch?v=iRiaMDaXbFE) · [Fox News, Hasnie 19.11.2026](https://www.youtube.com/watch?v=6pAGdOlBcXs) · [MON-Pressekonferenz 20.11.2026](https://www.youtube.com/watch?v=5BmQR_hUNhs) · [OSW zu Koalicja 26.2](https://www.osw.waw.pl/en/publikacje/analyses/2026-11-17/exercise-koalicja-262-a-test-readiness-to-deploy-multinational-force) · [Rzeczpospolita 18.11.2026](https://www.rp.pl/konflikty-zbrojne/art45490041-prowokacja-z-duza-liczba-ofiar-i-zrzuceniem-winy-na-ukraine-ustalilismy-co-powstrzymalo-rosje) |
 
+## Jacob Beautemps — Quellen der Vita
+
+| | |
+|---|---|
+| **Dissertation** | [How to Make Educational Videos More Effective](https://d-nb.info/1351536117/34) — Universität zu Köln, 2024 |
+| **Gespräche** | [Tim Gabel, Dezember 2026](https://www.youtube.com/watch?v=8Xq2ucdHcgU) · [SPRIND, März 2026](https://www.youtube.com/watch?v=xho73leAIFo) · [DPG-Dankesvortrag, November 2024](https://www.youtube.com/watch?v=FdPe0pNpGCI) · [2023](https://www.youtube.com/watch?v=I4gSnohpRfM) |
+| **Interviews** | [wissenschaftskommunikation.de 2021](https://www.wissenschaftskommunikation.de/das-authentische-ist-super-wichtig-49059/) · [GDNÄ 2025](https://www.gdnae.de/jacob-beautemps-schoen-ist-es-andere-zu-inspirieren/) · [Elemente, KölnAlumni](https://alumni.uni-koeln.de/magazin/elemente/beautemps) |
+| **DenkerVita** | [[DenkerVita/Jacob Beautemps]] |
+
 ## Jacob Beautemps (Breaking Lab) — Der Super-El-Niño 2026 (2026)
 
 | | |

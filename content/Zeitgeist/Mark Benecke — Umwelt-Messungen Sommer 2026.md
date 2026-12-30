@@ -331,7 +331,7 @@ Die Fortsetzung gleich im Anschluss. Dort widerspricht ihm die Klimaaktivistin L
 
 ### → [[Jacob Beautemps — Der Super-El-Nino 2026 und die Kunst der Zurueckhaltung|Jacob Beautemps — Der Super-El-Niño 2026 und die Kunst der Zurückhaltung]]
 
-Dasselbe Thema, derselbe Sommer, der andere Ton. Beautemps sagt, was er nicht weiß, und erklärt, dass ein Rekordjahr den Trend noch nicht verändert. Das ist die Vorsicht, die Beneckes Treppe fehlt.
+Dasselbe Thema, derselbe Sommer, der andere Ton. Beautemps sagt, was er nicht weiß: Die Folgen werden wahrscheinlicher, sicher sind sie nicht. Das ist die Vorsicht, die Beneckes Treppe fehlt. Sein Titel hat sie allerdings auch nicht.
 
 ### → [[Hoerren und Sorg — Die Insekten verschwinden|Hörren und Sorg — Die Insekten verschwinden]]
 

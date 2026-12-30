@@ -114,7 +114,7 @@ Vollständige Liste: [ORCID 0000-0001-6406-2778](https://orcid.org/0000-0001-640
 - [[DenkerVita/Martin Winistoerfer|Martin Winistörfer]] — Sein LiDAR-Querschnitt zeigt, dass die Draufsicht eine Plantage als Renaturierung verbucht. Sorgs Standardisierung zeigt dasselbe für Insektenfallen: Ungleich gebaute Instrumente erzeugen Unterschiede, die mit der Natur nichts zu tun haben.
 - [[DenkerVita/Harald Welzer|Harald Welzer]] — Für Welzer baut das Gedächtnis jede Erinnerung neu, und mit den *Shifting Baselines* wandert der Maßstab mit. Sorgs Alkoholflaschen sind das Gegenstück, ein Archiv, das nicht umerzählt, was 1989 im Zelt war.
 - [[DenkerVita/Mark Benecke|Mark Benecke]] — Der forensische Entomologe behandelt Insekten als stumme Zeugen im Kriminalfall. Sorg macht sie zu Zeugen in einem Verfahren über Jahrzehnte, das sich mit neuen Methoden wie dem Metabarcoding neu verhandeln lässt.
-- [[DenkerVita/Jacob Beautemps|Jacob Beautemps]] — Beautemps warnt, ein Rekordjahr nicht mit dem Trend zu verwechseln. Sorg hat die statistische Antwort darauf gegen die Unstatistik verteidigt: ein Trendmodell über alle Jahre statt einer Differenz zwischen zwei Zeitpunkten.
+- [[DenkerVita/Jacob Beautemps|Jacob Beautemps]] — Beautemps fragt am Ende jedes Videos, was ein Befund nicht hergibt. Sorg hat so eine Grenze gegen die Unstatistik verteidigt: Wer einen Trend sehen will, braucht ein Modell über alle Jahre, nicht die Differenz zwischen zwei Zeitpunkten. Die Brücke schlagen wir.
 
 ---
 - **[[DenkerVita/Teja Tscharntke|Teja Tscharntke]]** — Der Göttinger Agrarökologe stützt sich auf die Krefelder Reihen, bis zu Sorgs Schwebfliegen; der Kritiker von Tiedemann ist sein Fakultätskollege.

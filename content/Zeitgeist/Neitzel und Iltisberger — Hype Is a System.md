@@ -231,7 +231,7 @@ Diese Note thematisiert ein Paradox, das Neitzel/Iltisberger beschreiben, ohne e
 
 ### → [[Jacob Beautemps — Der Super-El-Nino 2026 und die Kunst der Zurueckhaltung|Der Super-El-Niño 2026 — und die Kunst der Zurückhaltung]]
 
-Der epistemische Zwilling im Klimafeld: Beide handeln vom Lesen von Zukunftsaussagen. Hier der Hyperloop als „grand vision", die nie einlöst, dort die 81-%-Prognose, aus der die Schlagzeile „der Monster-El-Niño kommt" wird. Hype-Immunität und Beautemps' saubere Trennung von „100 % läuft" und „81 % könnte" sind dieselbe Disziplin gegen die Verwechslung von Narrativ mit Fakt.
+Der epistemische Zwilling im Klimafeld: Beide handeln vom Lesen von Zukunftsaussagen. Hier der Hyperloop als „grand vision", die nie einlöst, dort die 81-%-Prognose, aus der im Titel desselben Videos „Stärkster El Niño seit 70 Jahren kommt 2026!“ wird. Im Video trennt Beautemps „100 % läuft“ von „81 % könnte“. Der Weg vom einen zum anderen ist kurz, und er führt durch die Überschrift.
 
 ### → [[Zeitgeist/Ronnie Vuine — Warum Roboter keine Beine brauchen|Ronnie Vuine — Warum Roboter keine Beine brauchen]]
 

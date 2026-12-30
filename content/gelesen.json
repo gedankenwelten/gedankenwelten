@@ -5,8 +5,8 @@
  "pfade": [
   {
    "pfad": "/DenkerVita/Hans-Maggi",
-   "leser": 410,
-   "aufrufe": 458
+   "leser": 411,
+   "aufrufe": 459
   },
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
@@ -80,8 +80,8 @@
   },
   {
    "pfad": "/Zeitgeist/G20-Miami-Die-Reden-im-Wortlaut",
-   "leser": 14,
-   "aufrufe": 16
+   "leser": 15,
+   "aufrufe": 17
   },
   {
    "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
@@ -159,6 +159,11 @@
    "aufrufe": 8
   },
   {
+   "pfad": "/Zeitgeist/Ardalan-Ibrahim-Die-Partei-fuer-Losdemokratie",
+   "leser": 7,
+   "aufrufe": 8
+  },
+  {
    "pfad": "/DenkerVita/Christian-Bauckhage",
    "leser": 7,
    "aufrufe": 7
@@ -175,11 +180,6 @@
   },
   {
    "pfad": "/DenkerVita/Hartmut-Rosa",
-   "leser": 6,
-   "aufrufe": 7
-  },
-  {
-   "pfad": "/Zeitgeist/Ardalan-Ibrahim-Die-Partei-fuer-Losdemokratie",
    "leser": 6,
    "aufrufe": 7
   },
@@ -310,8 +310,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 236,
-     "aufrufe": 261
+     "leser": 237,
+     "aufrufe": 262
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -394,6 +394,11 @@
      "aufrufe": 5
     },
     {
+     "pfad": "/Zeitgeist/G20-Miami-Die-Reden-im-Wortlaut",
+     "leser": 5,
+     "aufrufe": 5
+    },
+    {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
      "leser": 4,
      "aufrufe": 5
@@ -401,16 +406,6 @@
     {
      "pfad": "/Denker/Philipp-Blom-Die-Unterwerfung",
      "leser": 4,
-     "aufrufe": 4
-    },
-    {
-     "pfad": "/Zeitgeist/G20-Miami-Die-Reden-im-Wortlaut",
-     "leser": 4,
-     "aufrufe": 4
-    },
-    {
-     "pfad": "/DenkerVita/Freddy-Leppin",
-     "leser": 3,
      "aufrufe": 4
     },
     {
@@ -465,6 +460,11 @@
     },
     {
      "pfad": "/DenkerVita/Anica-Heinlein",
+     "leser": 2,
+     "aufrufe": 3
+    },
+    {
+     "pfad": "/DenkerVita/Freddy-Leppin",
      "leser": 2,
      "aufrufe": 3
     },
@@ -549,6 +549,11 @@
      "aufrufe": 2
     },
     {
+     "pfad": "/Zeitgeist/Ardalan-Ibrahim-Die-Partei-fuer-Losdemokratie",
+     "leser": 2,
+     "aufrufe": 2
+    },
+    {
      "pfad": "/Zeitgeist/Kimberley-Brownlee-Gibt-es-ein-Recht-auf-Verbundenheit",
      "leser": 2,
      "aufrufe": 2
@@ -562,6 +567,11 @@
      "pfad": "/Zeitgeist/ARTE-Im-Sog-der-Sucht-Maschine",
      "leser": 1,
      "aufrufe": 3
+    },
+    {
+     "pfad": "/Denker/Barbara-Bleisch-Welcher-Mensch-moechte-ich-gewesen-sein",
+     "leser": 1,
+     "aufrufe": 2
     },
     {
      "pfad": "/DenkerVita/Anat-Saragusti",
@@ -597,16 +607,6 @@
      "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
      "leser": 1,
      "aufrufe": 1
-    },
-    {
-     "pfad": "/Denker/Antonio-Gramsci-Warum-wir-zustimmen",
-     "leser": 1,
-     "aufrufe": 1
-    },
-    {
-     "pfad": "/Denker/Carolin-Emcke-Hoffnung-in-hoffnungslosen-Zeiten",
-     "leser": 1,
-     "aufrufe": 1
     }
    ]
   },
@@ -615,8 +615,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 410,
-     "aufrufe": 458
+     "leser": 411,
+     "aufrufe": 459
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -690,8 +690,8 @@
     },
     {
      "pfad": "/Zeitgeist/G20-Miami-Die-Reden-im-Wortlaut",
-     "leser": 14,
-     "aufrufe": 16
+     "leser": 15,
+     "aufrufe": 17
     },
     {
      "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
@@ -769,6 +769,11 @@
      "aufrufe": 8
     },
     {
+     "pfad": "/Zeitgeist/Ardalan-Ibrahim-Die-Partei-fuer-Losdemokratie",
+     "leser": 7,
+     "aufrufe": 8
+    },
+    {
      "pfad": "/DenkerVita/Christian-Bauckhage",
      "leser": 7,
      "aufrufe": 7
@@ -785,11 +790,6 @@
     },
     {
      "pfad": "/DenkerVita/Hartmut-Rosa",
-     "leser": 6,
-     "aufrufe": 7
-    },
-    {
-     "pfad": "/Zeitgeist/Ardalan-Ibrahim-Die-Partei-fuer-Losdemokratie",
      "leser": 6,
      "aufrufe": 7
     },
@@ -925,8 +925,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 542,
-     "aufrufe": 602
+     "leser": 543,
+     "aufrufe": 603
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1099,14 +1099,14 @@
      "aufrufe": 20
     },
     {
+     "pfad": "/Zeitgeist/Ardalan-Ibrahim-Die-Partei-fuer-Losdemokratie",
+     "leser": 19,
+     "aufrufe": 23
+    },
+    {
      "pfad": "/Zeitgeist/Koshi-Politik-MAGA-2.0:-Die-Geburt-der-desillusionisierten-Basis",
      "leser": 19,
      "aufrufe": 21
-    },
-    {
-     "pfad": "/Zeitgeist/Ardalan-Ibrahim-Die-Partei-fuer-Losdemokratie",
-     "leser": 18,
-     "aufrufe": 22
     },
     {
      "pfad": "/DenkerVita/Christian-Bauckhage",
@@ -1149,14 +1149,14 @@
      "aufrufe": 17
     },
     {
-     "pfad": "/DenkerVita/Freddy-Leppin",
-     "leser": 14,
+     "pfad": "/Zeitgeist/G20-Miami-Die-Reden-im-Wortlaut",
+     "leser": 15,
      "aufrufe": 17
     },
     {
-     "pfad": "/Zeitgeist/G20-Miami-Die-Reden-im-Wortlaut",
+     "pfad": "/DenkerVita/Freddy-Leppin",
      "leser": 14,
-     "aufrufe": 16
+     "aufrufe": 17
     },
     {
      "pfad": "/Zeitgeist/Die-Neuen-Zwanziger-Rechtes-Denken,-Herr-Hegemon,-Let-Them-Theory",
@@ -1230,8 +1230,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 542,
-     "aufrufe": 602
+     "leser": 543,
+     "aufrufe": 603
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1404,14 +1404,14 @@
      "aufrufe": 20
     },
     {
+     "pfad": "/Zeitgeist/Ardalan-Ibrahim-Die-Partei-fuer-Losdemokratie",
+     "leser": 19,
+     "aufrufe": 23
+    },
+    {
      "pfad": "/Zeitgeist/Koshi-Politik-MAGA-2.0:-Die-Geburt-der-desillusionisierten-Basis",
      "leser": 19,
      "aufrufe": 21
-    },
-    {
-     "pfad": "/Zeitgeist/Ardalan-Ibrahim-Die-Partei-fuer-Losdemokratie",
-     "leser": 18,
-     "aufrufe": 22
     },
     {
      "pfad": "/DenkerVita/Christian-Bauckhage",
@@ -1454,14 +1454,14 @@
      "aufrufe": 17
     },
     {
-     "pfad": "/DenkerVita/Freddy-Leppin",
-     "leser": 14,
+     "pfad": "/Zeitgeist/G20-Miami-Die-Reden-im-Wortlaut",
+     "leser": 15,
      "aufrufe": 17
     },
     {
-     "pfad": "/Zeitgeist/G20-Miami-Die-Reden-im-Wortlaut",
+     "pfad": "/DenkerVita/Freddy-Leppin",
      "leser": 14,
-     "aufrufe": 16
+     "aufrufe": 17
     },
     {
      "pfad": "/Zeitgeist/Die-Neuen-Zwanziger-Rechtes-Denken,-Herr-Hegemon,-Let-Them-Theory",
@@ -1530,8 +1530,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 343,
-     "aufrufe": 343
+     "leser": 344,
+     "aufrufe": 344
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -1659,6 +1659,11 @@
      "aufrufe": 6
     },
     {
+     "pfad": "/Zeitgeist/Ardalan-Ibrahim-Die-Partei-fuer-Losdemokratie",
+     "leser": 6,
+     "aufrufe": 6
+    },
+    {
      "pfad": "/DenkerVita/Andreas-Schmitz",
      "leser": 6,
      "aufrufe": 6
@@ -1679,7 +1684,7 @@
      "aufrufe": 5
     },
     {
-     "pfad": "/Zeitgeist/Ardalan-Ibrahim-Die-Partei-fuer-Losdemokratie",
+     "pfad": "/Zeitgeist/G20-Miami-Die-Reden-im-Wortlaut",
      "leser": 5,
      "aufrufe": 5
     },
@@ -1725,11 +1730,6 @@
     },
     {
      "pfad": "/DenkerVita/Martin-Oetting",
-     "leser": 4,
-     "aufrufe": 4
-    },
-    {
-     "pfad": "/Zeitgeist/G20-Miami-Die-Reden-im-Wortlaut",
      "leser": 4,
      "aufrufe": 4
     },

@@ -282,7 +282,7 @@ Benecke beschreibt den *Baseline Shift* als Problem des Betrachters: Wer nie ein
 
 ### → [[Jacob Beautemps — Der Super-El-Nino 2026 und die Kunst der Zurueckhaltung|Jacob Beautemps — Der Super-El-Niño 2026]]
 
-„Ein Rekordjahr heißt nicht, dass sich der Trend geändert hat“ ist dieselbe Leseregel wie die Frage, ob der Hitzesommer 2026 die Stille erklärt. Um genau diese Trennung dreht sich der Streit zwischen Müller und Hallmann; Duchenne und Fontaine fassen ihn so: Das Wetter treibt die Schwankung von Jahr zu Jahr, den Abstieg über Jahrzehnte erklärt es nicht. Am selben Punkt scheitert das Startjahr-Argument der Unstatistik.
+Ein einzelnes Rekordjahr ist noch kein geänderter Trend: Diese Leseregel gilt beim El Niño wie bei der Frage, ob der Hitzesommer 2026 die Stille erklärt. Um genau diese Trennung dreht sich der Streit zwischen Müller und Hallmann; Duchenne und Fontaine fassen ihn so: Das Wetter treibt die Schwankung von Jahr zu Jahr, den Abstieg über Jahrzehnte erklärt es nicht. Am selben Punkt scheitert das Startjahr-Argument der Unstatistik.
 
 ### → [[Frauke Fischer — Kann KI die Natur retten|Frauke Fischer — Kann KI die Natur retten?]]
 
