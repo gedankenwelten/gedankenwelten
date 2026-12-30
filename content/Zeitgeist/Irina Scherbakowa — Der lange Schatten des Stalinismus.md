@@ -527,6 +527,10 @@ Woher Putins Geschichtsstoff kommt: Die „Wiedervereinigung“ von Perejaslaw i
 
 Wie die Angst vor der Allmacht des Staates heute entsteht, erzählt eine russische Helferin von einem Checkpoint bei Mariupol: Ein Grenzer fragt eine alte Frau, warum sie sich vor Uniformen fürchte. Der Vergleich ist unserer.
 
+### → [[Zeitgeist/Stimmen aus Kuba — Die Nacht und der Tag danach#Warum redet eine Stadt in Bildern?|Stimmen aus Kuba — Warum redet eine Stadt in Bildern?]]
+
+Scherbakowa beschreibt die Heuchelei, die man zum Überleben brauchte, und das Doppeldenken, das daraus wurde. In Havanna reden die Leute in Bildern, wenn sie Bomben meinen; dort geht es darum, was so eine Sprache schützt und was sie kostet.
+
 ---
 
 ## Weiterdenken

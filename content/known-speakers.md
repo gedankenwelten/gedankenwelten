@@ -2609,3 +2609,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## José Daniel Ferrer
 **Status:** ✓ Vollanalyse → [[DenkerVita/Jose Daniel Ferrer]]
+
+## Yoani Sánchez
+**Status:** ✓ Vollanalyse → [[DenkerVita/Yoani Sánchez]]

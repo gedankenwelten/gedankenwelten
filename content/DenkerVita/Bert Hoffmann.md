@@ -99,6 +99,7 @@ Festhalten will er sich an der Gesellschaft. Als er im März zurückkam, habe er
 - [[DenkerVita/Vijay Prashad|Vijay Prashad]] — Der marxistische Historiker hat 2024 mit Noam Chomsky ein [Gesprächsbuch über Kuba](https://thenewpress.org/books/on-cuba/) veröffentlicht, das der Revolution und der Macht der USA nachgeht. Hoffmann spricht neben dem Druck von außen auch vom Versagen der Regierung in Havanna. Das Buch haben wir nicht gelesen, die Gegenüberstellung ist unsere.
 - [[DenkerVita/Ilko-Sascha Kowalczuk|Ilko-Sascha Kowalczuk]] — Revolutionen seien Sache von Minderheiten, sagt der Historiker der DDR. Hoffmann hat untersucht, warum das Weggehen die DDR stürzen half und Kuba eher stützte: Es kommt darauf an, ob der Staat das Tor selbst bewacht. Die beiden nebeneinanderzustellen ist unsere Idee.
 - [[DenkerVita/Jose Daniel Ferrer|José Daniel Ferrer]] — Der Oppositionelle im Exil hält den US-Schlag gegen Havanna für den Anfang vom Ende des Regimes, Hoffmann meint, er schweiße dessen Elite zusammen.
+- [[DenkerVita/Yoani Sánchez|Yoani Sánchez]] — Im September nannte er die Journalistin als Beispiel dafür, dass jemand auf der Insel offen oppositionell arbeiten kann, wenn auch nicht unbehelligt ([▶ 130:57](https://www.youtube.com/watch?v=caDZqRVOzV8&t=7857)). Im November wurde sie auf dem Weg zum Markt festgenommen und kam nach Stunden frei. Was sie am Tag nach dem US-Angriff in der Stadt hörte, steht in [[Zeitgeist/Stimmen aus Kuba — Die Nacht und der Tag danach|Stimmen aus Kuba]].
 
 ## Gedankenwelten-Notes
 

@@ -6,6 +6,18 @@ tags:
   - links
 ---
 
+## Stimmen aus Kuba — Die Nacht und der Tag danach
+
+| | |
+|---|---|
+| **Aus Havanna** | [14ymedio, 28.12.2026](https://www.14ymedio.com/cuba/despues-bombardeo-ee-uu-sonrisas_1_1135070.html) · [Yoani Sánchez, 29.12.](https://www.14ymedio.com/cuba/habana-dia-despues-metaforas-miedo_1_1135118.html) · [Amado Viera, Havana Times, 29.12.](https://havanatimes.org/features/life-in-cuba-beyond-the-drones/) |
+| **Staatsmedien** | [Cubadebate, 28.12.](http://www.cubadebate.cu/especiales/2026/12/28/desde-casablanca-las-bombas-no-tienen-nombre/) · [Juventud Rebelde, 28.12.](https://www.juventudrebelde.cu/cuba/2026-12-28/voces-a-puro-nervio) |
+| **Agenturen und Presse** | [AFP](https://www.france24.com/es/minuto-a-minuto/20261228-ataques-de-eeuu-en-cuba-lo-que-se-ve-y-se-escucha-en-las-calles-de-la-habana) · [AP](https://apnews.com/article/cuba-eeuu-ataque-trump-astillero-casablanca-01d86b376e2913e6ca139ace47fffd0d) · [EFE](https://efe.com/mundo/2026-12-30/reaccion-temor-vecinos-zona-atacada-estados-unidos-puerto-la-habana/) · [El País](https://elpais.com/america/2026-12-29/miles-de-personas-en-la-habana-se-manifiestan-en-contra-del-ataque-de-ee-uu-este-suceso-confirma-que-no-desean-ningun-bien-a-la-nacion-cubana.html) · [Euronews](https://es.euronews.com/2026/12/28/testimonios-desde-cuba-tras-el-ataque-de-eeuu-no-vemos-otra-salida) |
+| **Umfragen** | [LAPOP, Kuba 2026](https://cdn.vanderbilt.edu/vu-wpfsx/wp-content/uploads/sites/157/2026/12/cuba-en-crisis-lo-que-revela-el-barometro-de-las-americas.pdf) · [Kritik von Drop Site und Belly of the Beast](https://www.dropsitenews.com/p/cuba-poll-invasion-trump-us-government-funding) |
+| **Nachbesprechung** | [Jorge Mañach, Indagación del choteo, 1928](https://archive.org/details/indagaciondelcho00mana) · [ICISS 2001](https://www.globalr2p.org/wp-content/uploads/2019/10/2001-ICISS-Report.pdf) · [Moss 2016](https://doi.org/10.1080/15562948.2016.1177152) · [Kaltenthaler u. a. 2020](https://doi.org/10.1080/09636412.2020.1763451) |
+| **Notiz** | [[Zeitgeist/Stimmen aus Kuba — Die Nacht und der Tag danach]] |
+| **DenkerVita** | [[DenkerVita/Yoani Sánchez]] |
+
 ## Gerd Gigerenzer — Bauchentscheidungen
 
 | | |

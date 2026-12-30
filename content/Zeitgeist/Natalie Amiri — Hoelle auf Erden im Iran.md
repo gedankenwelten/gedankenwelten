@@ -273,6 +273,10 @@ Zur selben Zeit in Washington kommt der Iran-Kenner Karim Sadjadpour zu Amiris E
 
 Amiri will den wirtschaftlichen Druck aufrechterhalten. Der Politikwissenschaftler Bert Hoffmann beschreibt auf Kuba, was ein solcher Druck bisher bewirkt hat: Not, eine neue Abhängigkeit von den USA und „ein resigniertes Abwarten“. Es sind verschiedene Länder, die Gegenüberstellung ist unsere.
 
+### → [[Zeitgeist/Stimmen aus Kuba — Die Nacht und der Tag danach#Was denken „die Kubaner“, und kann man das messen?|Stimmen aus Kuba — Was denken „die Kubaner“?]]
+
+Dieselbe Frage an einem anderen Land: Auch auf Kuba gibt es Gespräche und eine Umfrage, die nicht alle erreicht. Gefragt wurde dort, was die anderen über eine Intervention denken, und nicht, was man selbst will.
+
 ---
 
 ## Weiterdenken

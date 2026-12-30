@@ -280,6 +280,10 @@ Der Politikwissenschaftler Bert Hoffmann sagt über Kuba, mit dem Völkerrecht z
 
 Einige Wochen später fragt der Sicherheitsexperte Nico Lange, wie dieser Krieg militärisch enden soll. Das Völkerrecht kommt bei ihm nicht vor.
 
+### → [[Zeitgeist/Stimmen aus Kuba — Die Nacht und der Tag danach#Wer darf eine Befreiung von außen wünschen?|Stimmen aus Kuba — Wer darf eine Befreiung von außen wünschen?]]
+
+Ambos nennt Bedingungen für einen Eingriff. Nach dem US-Angriff auf Havanna geht es dort um eine, die schwer zu prüfen ist: ob die Menschen ihn wollen, denen er helfen soll.
+
 ---
 
 ## Weiterdenken

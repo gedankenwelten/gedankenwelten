@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*509 Notes — automatisch generiert · nach Thema sortiert*
+*510 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -260,6 +260,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Staiy — News Machtmissbrauch CDU CSU (25.03.2026)|Staiy — News: Krasser Machtmissbrauch von CDU/CSU (25.03.2026)]] — Fachlich förderungswürdig, dann per Weisung ohne Begründung gestoppt: Staiy zeigt, wie ein Projekt gegen Extremismus sein Geld verlor, nachdem die Gründerin Merz kritisiert hatte.
 - [[Zeitgeist/Steinke und Marinic — Quo vadis Meinungsfreiheit|Steinke und Marinić — Quo vadis Meinungsfreiheit?]] — Ermittlungen wegen Äußerungen haben sich vervielfacht. Ronen Steinke und Jagoda Marinić fragen, wo die Meinungsfreiheit wirklich bedroht ist – und wie Autoritäre das Wort für sich kapern.
 - [[Zeitgeist/Sternstunde Philosophie — Droht ein neuer Faschismus|Sternstunde Philosophie — Droht ein neuer Faschismus?]] — Faschismus als entfesselte Eigentumslogik oder als Prozess der Faschisierung? Eva von Redecker und Damir Skenderovic vermessen, wo der Rechtsruck endet und das Kippen beginnt.
+- [[Zeitgeist/Stimmen aus Kuba — Die Nacht und der Tag danach|Stimmen aus Kuba — Die Nacht und der Tag danach]] — Drei Uhr nachts fallen Bomben auf den Hafen von Havanna, am Vormittag steht man wieder nach Brot an. Was Menschen auf Kuba erzählen, was sie nur in Bildern sagen und wen wir nicht hören.
 - [[Zeitgeist/StreitClub — Europa allein zu Haus|StreitClub #17 — Europa allein zu Haus]] — Vier Stimmen streiten über ein verlassenes Haus: Ist die Gefahr der abgereiste Bruder, der Aggressor vor der Tür — oder die eigene Unfähigkeit, sie zu schließen?
 - [[Zeitgeist/StreitClub — Medienkrise und das Lagerfeuer der Nation|StreitClub #18 — Medienkrise und das Lagerfeuer der Nation]] — Soll ein Journalist für etwas brennen oder jeden Tag zweifeln? Tilo Jung und Anne Hähnig streiten darüber, wem die Presse nah sein darf und wer sie bezahlt.
 - [[Zeitgeist/StreitClub — Extremismus und der Schutz der Demokratie|StreitClub #19 — Extremismus und der Schutz der Demokratie]] — Drei Instrumente sollen die Demokratie schützen — Verbot, Brandmauer, Entzauberung. An einem Abend nach der Wahl wird jedes einzelne geprüft, und keines hält.

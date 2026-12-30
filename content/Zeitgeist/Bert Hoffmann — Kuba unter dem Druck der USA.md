@@ -342,6 +342,10 @@ Wie sagt man einem Regime glaubhaft zu, dass niemand es stürzen will? Der austr
 
 Die Sitzung vom 29. Dezember 2026 in den Worten derer, die dort sprachen: 29 Staatenvertreter, dazu Jeffrey Sachs und der Oppositionelle José Daniel Ferrer. Wer die USA beim Namen nannte, wer es umging, und was Berlin am 30. Dezember nachreichte.
 
+### → [[Zeitgeist/Stimmen aus Kuba — Die Nacht und der Tag danach|Stimmen aus Kuba — Die Nacht und der Tag danach]]
+
+Hoffmann erklärt die Lage, dort erzählen Menschen von der Insel, wie sie die Nacht des Angriffs und den Tag danach erlebt haben: unter dem Bett, in der Brotschlange, auf der Kundgebung.
+
 ---
 
 ## Weiterdenken

@@ -353,6 +353,9 @@ Sarah Yerkes, die Tunesiens Weg seit Jahren verfolgt, beantwortet die Frage nach
 ### → [[Zeitgeist/Kuba im UN-Sicherheitsrat — Wer es beim Namen nennt#Was Berlin sagt|Kuba im UN-Sicherheitsrat — Was Berlin sagt]]
 Zehn Monate nach dem Angriff auf den Iran stand Berlin wieder vor der Frage, ob es den Verbündeten beim Namen nennt. Diesmal brauchte es zwei Tage.
 
+### → [[Zeitgeist/Stimmen aus Kuba — Die Nacht und der Tag danach#Wer darf eine Befreiung von außen wünschen?|Stimmen aus Kuba — Wer darf eine Befreiung von außen wünschen?]]
+Mirzaei will die Opposition im Ausland nicht mit der im Land gleichsetzen. In Venezuela hat man den Abstand gemessen: Kurz vor dem Zugriff auf Maduro waren im Ausland 64 Prozent für einen US-Einsatz, im Land 34.
+
 ---
 
 ## Weiterdenken

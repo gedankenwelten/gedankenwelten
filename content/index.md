@@ -24,6 +24,10 @@ Die Gedankenwelten (luc)
 
 ### Zeitgeist
 
+> **30.12.** — [[Zeitgeist/Stimmen aus Kuba — Die Nacht und der Tag danach|Stimmen aus Kuba — Die Nacht und der Tag danach]]
+>
+> Drei Uhr nachts fallen Bomben auf den Hafen von Havanna, am Vormittag steht man wieder nach Brot an. Was Menschen auf Kuba erzählen, was sie nur in Bildern sagen und wen wir nicht hören.
+
 > **30.12.** — [[Zeitgeist/Kuba im UN-Sicherheitsrat — Wer es beim Namen nennt|Kuba im UN-Sicherheitsrat — Wer es beim Namen nennt]]
 >
 > Einen Tag nach den Bomben auf Havanna sprechen 29 Staaten im Sicherheitsrat. Zwölf nennen die USA und den Rechtsbruch beim Namen, zehn keines von beiden. Ein Protokoll der lauten und der leisen Sätze.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Regeln, die niemand kontrolliert, ändern wenig. Nico Semsrott erzählt nach fünf Jahren im EU-Parlament, warum, und führt sich am Ende selbst als Beweis vor.
 
-> **29.12.** — [[Zeitgeist/Ardalan Ibrahim — Die Partei fuer Losdemokratie|Ardalan Ibrahim — Die Partei für Losdemokratie]]
->
-> Ein Parteigründer will die Macht dem Los anvertrauen. Dass sich auch Reichtum gerechter verteilen lässt, glaubt er nicht. Vier Stunden Jung & Naiv über Aristokratie, Hinterzimmer und eine Demokratie, die es seiner Meinung nach nie gab.
-
-> → *85 weitere in* [[Zeitgeist]]
+> → *86 weitere in* [[Zeitgeist]]
 
 ### Denker
 

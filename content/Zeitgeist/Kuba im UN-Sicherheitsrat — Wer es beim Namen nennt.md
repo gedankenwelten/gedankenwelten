@@ -395,6 +395,10 @@ Warum die Sitzung ohne Beschluss enden musste: Keller erklärt das Veto als Eint
 
 Zwei Wochen zuvor, dieselbe Übung mit anderer Besetzung. In Doral widersprachen die Europäer Putin einer nach dem anderen und nannten den Angreifer beim Namen. Wer beide Notes liest, kann vergleichen, wie dieselben Länder sprechen, wenn der Angreifer ein Gegner ist und wenn er der Verbündete ist.
 
+### → [[Zeitgeist/Stimmen aus Kuba — Die Nacht und der Tag danach|Stimmen aus Kuba — Die Nacht und der Tag danach]]
+
+Im Saal sprechen Staaten über Kuba, dort sprechen Menschen von der Insel. Eine Frau zieht für ein paar Tage zu ihrer Tochter, ein Rentner schimpft in der Brotschlange auf die eigene Regierung, und eine alte Frau trägt auf der Kundgebung Fidel Castros Fahne.
+
 ---
 
 ## Weiterdenken
