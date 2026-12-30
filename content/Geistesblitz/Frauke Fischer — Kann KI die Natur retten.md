@@ -362,7 +362,7 @@ Die unheimlichste Illustration des Satzes, der größte Wirtschaftssektor der We
 
 ### → [[GoodNews/Good News - Gute Nachrichten September 2026|Good News — Gute Nachrichten September 2026]]
 
-Die Mangrove, an der Fischer die nie gestellte Rechnung erklärt, wächst laut einer Science-Studie seit etwa 2010 wieder, vor allem weil weniger gerodet wurde. Am Viktoriasee zeigt der Sponsorenteil dieser Ausgabe ihren Eimer Sand im Gelände: Hänge, auf denen nach der Rodung nur Fels blieb.
+Die Mangrove, an der wir oben Fischers Rechnung erklären, breitet sich laut einer Science-Studie seit etwa 2010 weltweit wieder aus: Es wird weniger gerodet, und sie erholt sich gut von selbst. Am Viktoriasee zeigt der Sponsorenteil dieser Ausgabe ihren Eimer Sand im Gelände: Hänge, auf denen nach der Rodung nur Fels blieb.
 
 ### → [[Hoerren und Sorg — Die Insekten verschwinden]]
 

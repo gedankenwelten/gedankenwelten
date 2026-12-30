@@ -383,7 +383,7 @@ Der Aufmacher dieser Ausgabe ist die gute Nachricht zu Beneckes Worst Case: Das 
 
 ### → [[GoodNews/Good News - Gute Nachrichten September 2026|Good News — Gute Nachrichten September 2026]]
 
-Aufforstung brauche zwanzig bis dreißig Jahre, sagt Benecke. Chinas Große Grüne Mauer zeigt den langen Atem, den das verlangt: Sie wächst seit fünfzig Jahren, gegen die Wüste und nicht für das Klima, und wie gut sie wirkt, ist in der Forschung umstritten.
+Aufforstung brauche zwanzig bis dreißig Jahre, sagt Benecke. Chinas Große Grüne Mauer zeigt den langen Atem, den das verlangt: Sie wächst seit fast fünfzig Jahren, gegen die Wüste und nicht für das Klima. Wie viel davon noch steht und wie viel der Regen dazutat, ist in der Forschung umstritten.
 
 ---
 

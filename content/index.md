@@ -72,9 +72,9 @@ Die Gedankenwelten (luc)
 
 ### GoodNews
 
-> **30.12.** — [[GoodNews/Good News - Gute Nachrichten September 2026 Teil 2|Good News — Gute Nachrichten September 2026 Teil 2]]
+> **30.12.** — [[GoodNews/Good News - Gute Nachrichten September 2026|Good News — Gute Nachrichten September 2026]]
 >
-> Ein Riff galt sechzig Jahre als tot, und in Kambodscha ging jemand von Haus zu Haus. Dreizehn Kapitel, an der Quelle nachgesehen. Bei der Schildkröte hatte Leppin mehr recht als wir.
+> Milliarden gepflanzte Bäume, und wie viele stehen noch? Elf gute Meldungen, die meisten davon langsame Kurven, und eine Frage, die ausgerechnet die Werbung stellt.
 
 ### Zeitgeist
 

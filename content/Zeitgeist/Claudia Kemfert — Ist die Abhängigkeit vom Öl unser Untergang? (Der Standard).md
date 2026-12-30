@@ -399,7 +399,7 @@ Die Buchungszeile zum Sicherheitsargument: Die EU sparte 2025 rund 51 Milliarden
 
 ### → [[GoodNews/Good News - Gute Nachrichten September 2026|Good News — Gute Nachrichten September 2026]]
 
-Ein halbes Jahr nach dem Gespräch zeigt Spanien Kemferts Friedenstechnologie in Euro: In der Gaspreiskrise nach dem Iran-Krieg blieb der Strompreis stabil, weil Wind und Sonne ihn vom Gas gelöst haben, rund zehn Euro pro Haushalt und Monat.
+Spanien zeigt Kemferts Friedenstechnologie in Euro: Im März und April 2026 zog der Strompreis dort kaum mit dem Gas mit, weil Wind und Sonne ihn davon gelöst hatten. Ein typischer Haushalt im staatlich geregelten Tarif sparte rund zehn Euro im Monat, schätzt Ember. Im November wurde es trotzdem teuer, weil abends Gas gebraucht wird.
 
 ### → [[Zeitgeist/Dirk Specht — Das Ende des Erdoels beginnt jetzt|Dirk Specht — Das Ende des Erdöls beginnt jetzt]]
 

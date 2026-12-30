@@ -265,7 +265,7 @@ Zöckler nennt zwei Grenzen der Bürgerenergie: das Ehrenamt als Flaschenhals un
 
 ### → [[GoodNews/Good News - Gute Nachrichten September 2026|Good News — Gute Nachrichten September 2026]]
 
-Die Monatsausgabe desselben Monats erzählt dasselbe Maß in elf Meldungen: das Gute als lange Kurve, und die Frage, ob man Erfolg an dem misst, was getan wurde, oder an dem, was geblieben ist.
+Die Monatsausgabe desselben Monats erzählt in elf Meldungen vom Guten als langer Kurve und stellt dieselbe Frage, ob man Erfolg an dem misst, was getan wurde, oder an dem, was geblieben ist.
 
 ### → [[Zeitgeist/NDR — Gemeinsam fuer unser Dorf|NDR — Gemeinsam für unser Dorf]]
 

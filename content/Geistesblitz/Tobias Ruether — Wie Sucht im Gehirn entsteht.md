@@ -289,7 +289,7 @@ Die helle Schwester: Auch Verliebte antworten beim Bild des geliebten Menschen m
 
 ### → [[GoodNews/Good News - Gute Nachrichten September 2026|Good News — Gute Nachrichten September 2026]]
 
-In den USA ist das Rauchen auf den tiefsten je gemessenen Stand gefallen, nach sechzig Jahren aus Steuern, Warnhinweisen und einem gedrehten Bild. Rüthers Befund zu den Drohbildern und seine Warnung vor Nikotin im Jugendgehirn zeigen, wo diese Kurve an ihre Grenze stößt: bei der E-Zigarette, die vor allem junge Menschen bindet.
+In den USA ist das Rauchen auf den tiefsten je gemessenen Stand gefallen, nach sechzig Jahren aus Steuern, Warnhinweisen und einem gedrehten Bild. Rüthers Befund zu den Drohbildern und seine Warnung vor Nikotin im Jugendgehirn zeigen, wo diese Kurve an ihre Grenze stößt: bei der E-Zigarette. Unter US-Schülern geht sie zurück, von den 18- bis 24-Jährigen nutzten sie 2025 12,8 Prozent, und die meisten von ihnen haben nie geraucht.
 
 ### → [[Mark Benecke — Zu Besuch in der Drogenhilfe Halle]]
 
