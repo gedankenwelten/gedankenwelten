@@ -510,6 +510,8 @@ Dieselben Jahre, von der Wirtschaft her erzählt. Reinhard Höhn, Jurist und SS-
 
 Ein Student fragt den Vorsitzenden der Nordkorea-Kommission, ob die Drohung mit Den Haag einen Herrscher nicht erst recht an die Macht klammert. Kirby hält die Frage für berechtigt. Seine Kommission habe anerkannt, was gut war, die Befunde abzumildern sei aber nicht ihre Sache gewesen; was aus ihnen folgt, entscheiden die Staaten.
 
+### → [[Zeitgeist/Kuba im UN-Sicherheitsrat — Wer es beim Namen nennt#Laut und leise|Kuba im UN-Sicherheitsrat — Laut und leise]]
+Safferling hofft auf die Staaten, die am Recht festhalten, wenn seine Gründer sich verabschieden. Am 29. Dezember 2026 sprachen im Sicherheitsrat 29 von ihnen über den US-Schlag gegen Havanna; zwölf nannten den Bruch und den, der ihn beging.
 
 ---
 

@@ -722,6 +722,10 @@ Putin und Lawrow beriefen sich in Doral auf die Erklärung, die Xi, Putin und Tr
 
 Sheinbaum und Lula sprachen beim Arbeitsessen die Lage auf Kuba an ([[Zeitgeist/G20 Miami — Die Reden im Wortlaut#Claudia Sheinbaum|im Wortlaut]]). Der Politikwissenschaftler Bert Hoffmann beschreibt, wie die Ölsperre den Alltag trifft und warum kaum ein Land hilft. Dreizehn Tage nach dem Gipfel bombardierten die USA den Hafen von Havanna.
 
+### → [[Zeitgeist/Kuba im UN-Sicherheitsrat — Wer es beim Namen nennt|Kuba im UN-Sicherheitsrat — Wer es beim Namen nennt]]
+
+Zwei Wochen später sprechen viele derselben Länder wieder nacheinander, diesmal über einen Angriff der USA. Beide Notes zusammen zeigen, wie sich die Sätze ändern, wenn der Angreifer ein Verbündeter ist.
+
 ---
 
 ## Weiterdenken

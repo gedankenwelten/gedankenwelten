@@ -350,6 +350,9 @@ Mirzaei vermisst einen Ort, an dem alle Staaten der Region miteinander reden. De
 
 Sarah Yerkes, die Tunesiens Weg seit Jahren verfolgt, beantwortet die Frage nach Bomben und Demokratie aus dem Arabischen Frühling: Man mache das nicht mit Gewalt und nicht mit Krieg. Die Forschung dazu steht hier in der Nachbesprechung.
 
+### → [[Zeitgeist/Kuba im UN-Sicherheitsrat — Wer es beim Namen nennt#Was Berlin sagt|Kuba im UN-Sicherheitsrat — Was Berlin sagt]]
+Zehn Monate nach dem Angriff auf den Iran stand Berlin wieder vor der Frage, ob es den Verbündeten beim Namen nennt. Diesmal brauchte es zwei Tage.
+
 ---
 
 ## Weiterdenken

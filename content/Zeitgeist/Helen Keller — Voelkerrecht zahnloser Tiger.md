@@ -330,6 +330,9 @@ Dieselbe Frage aus Karlsruhe. Susanne Baer sagt, das Gericht habe keine Klimages
 
 Kellers Frage, ob Gerichte zu Aktivisten werden, stellte sich 2026 in Australien: Der High Court entschied mit drei zu zwei Stimmen, eine Behörde müsse Auflagen auch für die Emissionen prüfen, die beim Verbrennen exportierter Kohle entstehen. Sechs Wochen später beschloss das Parlament von New South Wales ein eigenes Gesetz für die Mine.
 
+### → [[Zeitgeist/Kuba im UN-Sicherheitsrat — Wer es beim Namen nennt#Kann die Generalversammlung, was der Rat nicht kann?|Kuba im UN-Sicherheitsrat — Kann die Generalversammlung, was der Rat nicht kann?]]
+Keller erklärt, warum das Veto bleibt. Die Nachbesprechung geht dem Umweg nach, den es seit 1950 gibt: Suez, Grenada, Panama, und was er jeweils brachte.
+
 ---
 
 ## Weiterdenken

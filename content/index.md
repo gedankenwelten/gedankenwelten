@@ -24,6 +24,10 @@ Die Gedankenwelten (luc)
 
 ### Zeitgeist
 
+> **30.12.** — [[Zeitgeist/Kuba im UN-Sicherheitsrat — Wer es beim Namen nennt|Kuba im UN-Sicherheitsrat — Wer es beim Namen nennt]]
+>
+> Einen Tag nach den Bomben auf Havanna sprechen 29 Staatenvertreter im Sicherheitsrat. Zwölf sagen, wer das Recht gebrochen hat. Zehn sagen weder wer noch dass. Ein Protokoll der lauten und der leisen Sätze.
+
 > **30.12.** — [[Zeitgeist/Konstantin Flemig — Reaktion auf Precht, Russland und die Grenzen der Expertise|Flemig reagiert auf Precht — Russland, „nichts zu holen“ und die Grenzen der Expertise]]
 >
 > „Es gibt hier nichts zu holen“, sagt der Philosoph über Deutschland und Russland. Der Kriegsreporter antwortet: Kriege werden um mehr geführt als um Beute. Wer hat die Forschung auf seiner Seite?
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Ein Parteigründer will die Macht dem Los anvertrauen. Dass sich auch Reichtum gerechter verteilen lässt, glaubt er nicht. Vier Stunden Jung & Naiv über Aristokratie, Hinterzimmer und eine Demokratie, die es seiner Meinung nach nie gab.
 
-> **29.12.** — [[Zeitgeist/Mark Benecke — Umwelt-Messungen Sommer 2026|Mark Benecke — Die neuen Umwelt-Messungen für Sommer 2026]]
->
-> Eine Kurve von 1975, ein einzelner Käfer in Berlin und ein Sommer, der vieles bestätigte: was Mark Benecke im Mai 2026 zeigte, was daran trägt und wo er zu weit geht.
-
-> → *84 weitere in* [[Zeitgeist]]
+> → *85 weitere in* [[Zeitgeist]]
 
 ### Denker
 

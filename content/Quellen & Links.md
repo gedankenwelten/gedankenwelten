@@ -170,6 +170,18 @@ tags:
 | **DenkerVita** | [[DenkerVita/Simon Whitesman]] · [[DenkerVita/Yuval Noah Harari]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Harari_Meditation_5snuZNHUkDw_Transkript.txt` (automatische englische Untertitel) |
 
+## Kuba im UN-Sicherheitsrat — Wer es beim Namen nennt
+
+| | |
+|---|---|
+| **Sitzung** | [UN Web TV, 10.314. Sitzung, 29.12.2026](https://webtv.un.org/en/asset/k1d/k1dkmbjo9l) (3:18 Std.) · [Transkript der UN](https://transcripts.un.org/en/sc/10314) · [SC/16560](https://press.un.org/en/2026/sc16560.doc.htm) |
+| **Reden** | [USA, erste Rede](https://usun.usmission.gov/remarks-at-a-un-security-council-meeting-on-cuba/) · [USA, Erwiderung](https://usun.usmission.gov/additional-remarks-at-a-un-security-council-meeting-on-cuba/) · [Barbados und Belize](https://nowgrenada.com/2026/12/barbados-and-belize-urge-un-to-accept-caricoms-offer-to-mediate-in-us-cuba-military-conflict/) |
+| **Berlin** | [Bundesregierung, 28.12.2026](https://www.bundesregierung.de/breg-de/aktuelles/zu-dem-luftschlag-der-usa-gegen-kuba-2467748) · [epd, 30.12.2026](https://www.evangelisch.de/inhalte/262410/30-12-2026/bundesregierung-angriff-auf-kuba-nicht-im-einklang-mit-voelkerrecht) |
+| **Vergleichsfälle** | [Grenada 1983](https://assemblyforpeace.unu.edu/cases/grenada-1983/) · [Panama 1989](https://assemblyforpeace.unu.edu/cases/panama-1989/) · [Nicaragua-Urteil 1986](https://www.icj-cij.org/node/103143) |
+| **Forschung** | [Terman & Voeten 2017](https://doi.org/10.1007/s11558-016-9264-x) · [Zhao & Pöchhacker 2025](https://doi.org/10.26034/cm.jostrans.2025.8472) |
+| **Notiz** | [[Zeitgeist/Kuba im UN-Sicherheitsrat — Wer es beim Namen nennt]] |
+| **Transkript** | `Gedankenwelten/Transkripte/UN_Sicherheitsrat_Kuba_10314_UN-Transkript_en.txt` · `…_Originalton_es_fr.txt` |
+
 ## Bert Hoffmann — Kuba unter dem Druck der USA
 
 | | |

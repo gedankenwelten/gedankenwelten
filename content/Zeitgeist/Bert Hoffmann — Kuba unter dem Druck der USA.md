@@ -338,6 +338,10 @@ Für sehr viele Kubaner sei das Auswandern das Ventil gewesen, sagt Hoffmann [�
 
 Wie sagt man einem Regime glaubhaft zu, dass niemand es stürzen will? Der australische Richter Michael Kirby sieht für Nordkorea keinen Weg. Kuba hat seit 1962 eine solche Zusage, die nie als Vertrag unterschrieben wurde. Einmarschiert sind die USA seither nicht, bombardiert haben sie jetzt doch. Bei den Sanktionen stehen die beiden auseinander: Kirby befürwortete 2016 die des Sicherheitsrats gegen Nordkorea, Hoffmann nennt die Politik der USA auf dem Rücken der Bevölkerung verbrecherisch.
 
+### → [[Zeitgeist/Kuba im UN-Sicherheitsrat — Wer es beim Namen nennt|Kuba im UN-Sicherheitsrat — Wer es beim Namen nennt]]
+
+Die Sitzung vom 29. Dezember 2026 in den Worten derer, die dort sprachen: 29 Staatenvertreter, dazu Jeffrey Sachs und der Oppositionelle José Daniel Ferrer. Wer die USA beim Namen nannte, wer es umging, und was Berlin am 30. Dezember nachreichte.
+
 ---
 
 ## Weiterdenken

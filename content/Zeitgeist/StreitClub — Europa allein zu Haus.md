@@ -279,3 +279,6 @@ Die Föderation, über die hier gestritten wird, schlug Fischer als Außenminist
 
 > [!note] Korrigiert am 26.12.2026
 > Dass jüdisches Leben gerade in den toleranten Gesellschaften Europas mit am stärksten bedroht sei, sagte an diesem Abend Marc Felix Serrao. Bei uns stand es als Satz von Michel Friedman, der ihm darauf widersprach. Geprüft am Wortlaut und an den Stimmen. Auch das Wort „Lebenslüge“ war unseres, und der StreitClub #19 folgte nach fünf Monaten, nicht nach zwei Jahren.
+
+### → [[Zeitgeist/Kuba im UN-Sicherheitsrat — Wer es beim Namen nennt#Laut und leise|Kuba im UN-Sicherheitsrat — Laut und leise]]
+Deitelhoffs Sorge, dass selbst Mittelmächte offene Brüche nicht mehr benennen, an einem einzigen Tag nachgezählt: die Sitzung zum US-Schlag gegen Havanna.

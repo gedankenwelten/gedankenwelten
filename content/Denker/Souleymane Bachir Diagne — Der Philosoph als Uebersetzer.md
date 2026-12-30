@@ -318,6 +318,10 @@ Ein Lehrstück darüber, was beim Übersetzen verloren gehen kann. Stuart Gilber
 
 </details>
 
+### → [[Zeitgeist/Kuba im UN-Sicherheitsrat — Wer es beim Namen nennt#Was geht beim Dolmetschen verloren?|Kuba im UN-Sicherheitsrat — Was geht beim Dolmetschen verloren?]]
+
+Diagne setzt auf das Übersetzen als Weg zu einem gemeinsamen Recht. Im Sicherheitsrat kam am 29. Dezember 2026 aus dem Spanischen ein Vorwurf als Geständnis an; die Brücke zwischen beidem ist unsere.
+
 ---
 
 ## Weiterdenken
