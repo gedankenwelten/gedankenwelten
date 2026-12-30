@@ -68,6 +68,7 @@ Den *Streitraum* förderte seit 2006 die Bundeszentrale für politische Bildung.
 - [Streitraum: »Hoffnung in hoffnungslosen Zeiten«](https://www.youtube.com/watch?v=LnfVrm8lHEQ) (Schaubühne, 25.10.2026, 50 Min.): ihre Rede mit Bloch, Fleury und Arendt, und mit zwanzig Fabelwesen.
 - [Der Sprung ins kalte Wasser: „Menschen zeigen, dass sie zählen!“](https://www.youtube.com/watch?v=E5aVq5E86mo) (16.10.2026, 52 Min.): bei Jutta Allmendinger und Katja Kipping über das neue Buch, Be'eri und Ramallah.
 - [Streitraum: »AfD-Verbot – was nötig und was möglich ist«](https://www.youtube.com/watch?v=RuCe7m8tcbY) (Schaubühne, 2026, 1:43 Std.): Emcke als Gastgeberin, mit dem Juristen Bijan Moini.
+- [Streitraum: »Der neue Faschismus«](https://www.youtube.com/watch?v=I-V_kbPBoHA) (Schaubühne, 03.05.2026, 1:51 Std.): Gespräch mit Eva von Redecker, ab [▶ 47:56](https://www.youtube.com/watch?v=I-V_kbPBoHA&t=2876) → [[Carolin Emcke und Eva von Redecker — Was hat man vom Hassen|Note]]
 - [re:publica 24: Was wahr ist](https://www.youtube.com/watch?v=IEbWnXIexNk) (2024, 58 Min.): mit der Energieökonomin Claudia Kemfert. Hier fällt der umstrittene Satz über Pro und Contra.
 - [re:publica 24: Queer Leben – Eine Intervention](https://www.youtube.com/watch?v=bMCoIE6mAao) (2024, 45 Min.)
 - [Sternstunde Philosophie: Miriam Cahn & Carolin Emcke geben dem Leid eine Stimme](https://www.youtube.com/watch?v=oCcvLtuQNPQ) (SRF, 2024, 57 Min.)
@@ -119,3 +120,4 @@ Wir ordnen Emcke einem linksliberalen Humanismus zu: Sie verteidigt den Rechtsst
 
 - [[ARTE — Habermas, Philosoph und Europaeer#Wo die Sprache versagt|ARTE — Habermas, Philosoph und Europäer]]: Sie erzählt, was seine Philosophie ihr in Krisenregionen half und wo sie an die Grenze kam
 - [[Carolin Emcke — Hoffnung in hoffnungslosen Zeiten]]: Streitraum an der Schaubühne Berlin (2026)
+- [[Carolin Emcke und Eva von Redecker — Was hat man vom Hassen|Carolin Emcke und Eva von Redecker — Was hat man vom Hassen?]]: Streitraum an der Schaubühne Berlin (2026)

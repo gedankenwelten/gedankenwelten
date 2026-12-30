@@ -2,7 +2,7 @@
 title: "Was darf man in Deutschland sagen und zeigen?"
 date: 2026-12-26
 erstellt: 2026-12-26
-aktualisiert: 2026-12-26
+aktualisiert: 2026-12-30
 description: "Fast die Hälfte der Deutschen redet lieber vorsichtig, dabei erlaubt das Recht mehr, als viele denken. Fünf offene Fragen zu Strafe, Schweigen, Absagen, Fördergeld und Kunst."
 raetsel: "Ein Nagel in der Wand. Jeder weiß, was hier nicht hängt."
 panorama-art: wachsend
@@ -102,6 +102,8 @@ Zusammengenommen passt das zu einem Befund der Politikwissenschaftlerin Pippa No
 
 Wovor schweigt man? Meist vor denen, die einem nah sind. Über 66 Studien hinweg ist der Zusammenhang zwischen Meinungsklima und Schweigen klein, aber beständig, am stärksten bei Familie, Freunden und Nachbarn ([Matthes, Knoll & von Sikorski 2018](https://doi.org/10.1177/0093650217745429), Meta-Analyse). Der Staat ist damit nicht aus dem Spiel. Eine UN-Berichterstatterin rügte 2026, Deutschland setze das Strafrecht bei Äußerungen zu weit ein ([Irene Khan, A/HRC/62/67/Add.1](https://docs.un.org/en/A/HRC/62/67/Add.1)). Aber die meisten, die schweigen, haben nie Post von der Polizei bekommen.
 
+Und manche werden zum Schweigen gebracht, mit Absicht. Rund um die Bundestagswahl 2017 verabredeten sich rechte Trollgruppen zu Uhrzeiten und Zielen. In den Facebook-Kommentarspalten, die derselbe Bericht für den Januar 2018 untersuchte, kam die Hälfte der Likes für Hasskommentare von fünf Prozent der beteiligten Konten ([Kreißel u. a. 2018](https://www.isdglobal.org/wp-content/uploads/2018/07/ISD_Ich_Bin_Hier_2.pdf), Bericht des Institute for Strategic Dialogue). Mehr als die Hälfte der befragten Internetnutzer gibt an, sich deshalb im Internet seltener politisch zu bekennen oder mitzudiskutieren ([Lauter Hass – leiser Rückzug 2024](https://hateaid.org/wp-content/uploads/2024/04/Studie_Lauter-Hass-leiser-Rueckzug.pdf), Umfrage eines Netzwerks von Beratungs- und Fachstellen).
+
 **Die Stimmen**
 
 - **[[DenkerVita/Richard David Precht#Kernthesen|Richard David Precht]]**, Philosoph: Die Freiheit schwinde nicht durch den Staat, sie schwinde in einer Kultur, die sich ständig gekränkt fühlt.
@@ -112,6 +114,8 @@ Wovor schweigt man? Meist vor denen, die einem nah sind. Über 66 Studien hinweg
 - **[[Steinke und Marinic — Quo vadis Meinungsfreiheit#Das Ohnmachtsgefühl und sein demokratischer Kern|Jagoda Marinić]]**, Schriftstellerin: Hinter der Klage übers Sagen steckt oft die Frage, ob man noch mitentscheiden darf, wie der eigene Alltag aussieht.
 - **[[Denker/Philipp Huebl — Moral und Empoerung#Was wir von den anderen glauben|Philipp Hübl]]**, Philosoph: Wir halten die eigenen Leute für strenger, als sie sind, und behalten Zweifel deshalb für uns.
 - **[[Wielga-Skolimowska, Gorschlueter, Guggolz — Unter Druck#Publikumsfragen|Ein Popmusiker aus Frankfurt]]**: Zeigte er offen, dass er jüdische Musik spielt, verlöre er nach eigener Schätzung mehr als die Hälfte seiner Auftritte.
+
+- **[[Carolin Emcke und Eva von Redecker — Was hat man vom Hassen#Nicht mehr im gleichen Hemd|Carolin Emcke]]**, Philosophin: Fragt man bei den Paramilitärs von einst nach der Wirkung, nach Angst und Rückzug in die Unsichtbarkeit, dann denkt sie heute an Trolle.
 
 <details><summary>Weitere Stimmen (2)</summary>
 
@@ -228,6 +232,7 @@ Zwischen „strafbar“ und „gut so“ liegt also ein weites Feld, und dort en
 | 27.09.2026 | [[Elif Eralp — Berlin-Wahl 2026 bei Jung und Naiv#Was der Empfängerhorizont im Recht bedeutet\|Elif Eralp — Berlin-Wahl 2026]] | Wo endet die Meinung? Wie Gerichte mehrdeutige Sätze lesen: Soldaten-Beschluss 1995, Stolpe 2005, OVG NRW 2025 zu „Yalla, yalla, Intifada“ |
 | 04.12.2026 | [[Denker/Ai Weiwei — Freiheit heisst Kampf#Schweigen wir aus Angst?\|Ai Weiwei — Freiheit heißt Kampf]] | Wer bringt uns zum Schweigen? Allensbach 1971 und 2021, Gibson & Sutherland 2023, Matthes u. a. 2018; der Vergleich mit China (Robinson & Tannenberg 2019, King u. a. 2013) |
 | 26.12.2026 | [[Wielga-Skolimowska, Gorschlueter, Guggolz — Unter Druck#Darf der Geldgeber ein Bekenntnis verlangen?\|Wielga-Skolimowska, Gorschlüter, Guggolz — Unter Druck]] | Gründungsnote: Darf der Geldgeber ein Bekenntnis verlangen? (AfD-Regierungsprogramm, Berliner Klausel, Möllers 2022 und 2024) · Wann wird aus Widerspruch Ausschluss? (Lüth 1958, Blinkfüer 1969, PACBI, ANC 1989) |
+| 30.12.2026 | [[Carolin Emcke und Eva von Redecker — Was hat man vom Hassen#Sind Trolle die Paramilitärs von heute?\|Carolin Emcke und Eva von Redecker — Was hat man vom Hassen?]] | Wer bringt uns zum Schweigen? Organisierte Trollgruppen 2017 (Kreißel u. a. 2018), Rückzug der Betroffenen (Lauter Hass – leiser Rückzug 2024, Håkansson & Josefsson 2026), vom Netz zur Tat (Müller & Schwarz 2021) |
 
 ---
 

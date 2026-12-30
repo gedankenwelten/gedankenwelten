@@ -444,6 +444,10 @@ Beide analysieren denselben neuen Faschismus: Redecker philosophisch über Eigen
 
 ## Verbindungen
 
+### → [[Carolin Emcke und Eva von Redecker — Was hat man vom Hassen|Carolin Emcke und Eva von Redecker — Was hat man vom Hassen?]]
+
+Im Gespräch mit Carolin Emcke geht es um die Frage, was der Hass denen gibt, die hassen, und wo der neue Faschismus schwach ist.
+
 ### → [[Ingrid Brodnig — Gegenstrategien zum Frauenhass]]
 
 Konkretisiert Redeckers „Zugriff auf die Frauenkörper als notwendiges Dekor“ der Macht am digitalen Fall: Grok, Meta und die Trump-Allianz. Die „Playboy-Verbrüderung“ selbst bezieht Redecker auf das Epstein-Milieu.

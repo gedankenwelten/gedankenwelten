@@ -268,6 +268,10 @@ Besser sieht es aus, wenn man sich gleich die andere Gesellschaft ausmalt. Vierz
 
 ## Verbindungen
 
+### → [[Carolin Emcke und Eva von Redecker — Was hat man vom Hassen|Carolin Emcke und Eva von Redecker — Was hat man vom Hassen?]]
+
+Ein knappes halbes Jahr vorher, auf derselben Bühne: Emcke bittet Eva von Redecker um „Nachhilfe“ darin, was Hass den Hassenden gibt, und fragt nach den Schwächen des Faschismus.
+
 ### → [[Denker/Hannah Arendt — Denken ohne Geländer#4. Natalität — der Einbruch des Neuen|Hannah Arendt — Natalität, der Einbruch des Neuen]]
 
 Der Gedanke, auf den Emcke ihre erste Quelle der Hoffnung stützt, im eigenen Zusammenhang: Mit jedem geborenen Menschen kommt etwas in die Welt, das sich aus dem Vorherigen nicht ableiten lässt. Emcke holt ihn in den Alltag, zu den Fehlern und Umwegen.

@@ -60,15 +60,15 @@ Die Gedankenwelten (luc)
 >
 > Sprache vollendet, was das Schwert beginnt: Ngũgĩ wa Thiong'o über Amerikas drei Gründungsströme und die Frage, wem eine Universität gehört.
 
+> **30.12.** — [[Denker/Carolin Emcke und Eva von Redecker — Was hat man vom Hassen|Carolin Emcke und Eva von Redecker — Was hat man vom Hassen?]]
+>
+> „Richtig befriedigt sehen die auch nicht aus“, sagt Carolin Emcke. Eva von Redecker sieht trotzdem einen Gewinn: Wer keine Zukunft hat, will seinen Anteil an der Zerstörung.
+
 > **29.12.** — [[Denker/Clare Carlisle — Spinozas Religion|Clare Carlisle — Spinozas Religion]]
 >
 > Glaubst du an Gott? Clare Carlisle kann darauf weder Ja noch Nein sagen, und mit Spinoza erklärt sie, warum die Frage falsch gestellt ist.
 
-> **29.12.** — [[Denker/Benedict Anderson — Rizal und die Abkuerzung durch die Zeit|Benedict Anderson — Rizal und die Abkürzung durch die Zeit]]
->
-> Im 19. Jahrhundert wurde aus dem Fremden der Zurückgebliebene, und der Telegraf zwang die Welt in eine einzige Zeit. Benedict Anderson liest José Rizal als einen, der die Abkürzung suchte, und zeigt, wie seine Romane die Zukunft in der Vergangenheitsform erzählen.
-
-> → *41 weitere in* [[Denker]]
+> → *42 weitere in* [[Denker]]
 
 ### Geistesblitz
 
@@ -124,6 +124,10 @@ Die Gedankenwelten (luc)
 >
 > Man muss los, bevor man sicher ist. Wann trägt das Gefühl, wann reicht das Wissen, und woran merkt man, dass man falschliegt? Fünf offene Fragen für alle, die entscheiden müssen.
 
+> **30.12.** — [[Panorama/Was darf man in Deutschland sagen und zeigen|Was darf man in Deutschland sagen und zeigen?]]
+>
+> Fast die Hälfte der Deutschen redet lieber vorsichtig, dabei erlaubt das Recht mehr, als viele denken. Fünf offene Fragen zu Strafe, Schweigen, Absagen, Fördergeld und Kunst.
+
 > **30.12.** — [[Panorama/Was macht die KI aus unserem Denken|Was macht die KI aus unserem Denken?]]
 >
 > Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben.
@@ -135,10 +139,6 @@ Die Gedankenwelten (luc)
 > **30.12.** — [[Panorama/Wer macht die Meinung|Wer macht die Meinung?]]
 >
 > Lenkt jemand die öffentliche Meinung, oder lenkt die Routine? Sechs offene Fragen zu Redaktionen, Besitzern, Plattformen, Staaten und Unterhaltung, und dazu, wann Misstrauen gegen Medien wach hält und wann es blind macht.
-
-> **30.12.** — [[Panorama/Warum waehlen Menschen Autoritaere|Warum wählen Menschen Autoritäre?]]
->
-> Aus Not oder aus Überzeugung, aus Kränkung oder aus Kalkül? Sechs offene Fragen dazu, warum Menschen autoritär wählen, von Weimar bis Schwerin, und die Stimmen, die sich an ihnen reiben.
 
 > → *31 weitere in* [[Panorama]]
 

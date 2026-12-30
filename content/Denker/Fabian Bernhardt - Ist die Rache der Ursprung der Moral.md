@@ -191,6 +191,10 @@ In einer Welt, die global alles andere als gerecht eingerichtet ist, simuliert d
 
 ## Verbindungen
 
+### → [[Carolin Emcke und Eva von Redecker — Was hat man vom Hassen|Carolin Emcke und Eva von Redecker — Was hat man vom Hassen?]]
+
+Dort geht die Nachbesprechung der Frage nach, ob Vergeltung befriedigt. In kleinen Versuchen fühlten sich die, die gestraft hatten, schlechter, und glaubten doch, es habe ihnen geholfen.
+
 
 ### → [[Yonatan Zeigen — A Place For Us All]]
 

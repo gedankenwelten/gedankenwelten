@@ -320,6 +320,10 @@ Im Bestand stehen dazu Münkler selbst ([[Herfried Münkler — Muss es Kriege g
 
 ## Verbindungen
 
+### → [[Carolin Emcke und Eva von Redecker — Was hat man vom Hassen|Carolin Emcke und Eva von Redecker — Was hat man vom Hassen?]]
+
+Emcke besteht darauf, dass Menschen erst zu Sachen gemacht werden müssen, bevor man sie wie Sachen behandelt. Bei Weil macht die Gewalt selbst das Ding aus ihnen.
+
 ### → [[Simone Weil — Aufmerksamkeit, die seltenste Grosszuegigkeit#Die Kraft, die Menschen zu Dingen macht|Simone Weil — Aufmerksamkeit, die seltenste Großzügigkeit]]
 
 Derselbe Essay, gelesen von Weil-Kennerinnen statt von einer Gewaltforscherin. Die Einschätzung dort verteidigt Weil gegen den Vorwurf, sie verwische Täter und Opfer: gemeint sei eine Symmetrie der *Wirkung*, nicht der *Schuld*. Pfeifers Einwand zur Sklaverei geht tiefer, denn sie bestreitet gerade die Wirkung. Mae Bengerts Ausweg, im Feind den leidenden Menschen zu erkennen, dazu Butlers Betrauerbarkeit, ist das Mitleiden, das Pfeifer an diesem Abend „unterbetont“ fand.

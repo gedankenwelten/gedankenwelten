@@ -1246,6 +1246,15 @@ tags:
 | **Notiz** | [[Zeitgeist/Nils C. Kumkar — Polarisierung, Gefahr oder Motor]] · [[DenkerVita/Nils C. Kumkar]] · [[Panorama/Wie gespalten sind wir]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Kumkar_Polarisierung_rp26_Transkript.txt` |
 
+## Carolin Emcke und Eva von Redecker — Was hat man vom Hassen (Streitraum, 2026)
+
+| | |
+|---|---|
+| **Gespräch** | [Streitraum: »Der neue Faschismus«](https://www.youtube.com/watch?v=I-V_kbPBoHA), Schaubühne Berlin, 03.05.2026 |
+| **Forschung** | [Carlsmith u. a. 2008](https://doi.org/10.1037/a0012165) · [Elnakouri u. a. 2022](https://doi.org/10.1016/j.jesp.2021.104227) · [Müller & Schwarz 2021](https://doi.org/10.1093/jeea/jvaa045) · [Hass auf Knopfdruck, ISD 2018](https://www.isdglobal.org/wp-content/uploads/2018/07/ISD_Ich_Bin_Hier_2.pdf) |
+| **Notiz** | [[Denker/Carolin Emcke und Eva von Redecker — Was hat man vom Hassen]] · [[DenkerVita/Carolin Emcke]] · [[DenkerVita/Eva von Redecker]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Emcke_Redecker_Streitraum_Whisper_Transkript.txt` (Gespräch), `Emcke_Redecker_Streitraum_Untertitel.txt` (ganz), `Emcke_Redecker_Streitraum_Sprecher.txt` |
+
 ## Carolin Emcke — Hoffnung in hoffnungslosen Zeiten (Streitraum, 2026)
 
 | | |

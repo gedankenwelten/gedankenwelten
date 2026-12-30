@@ -50,6 +50,7 @@ Dazu als Mitherausgeberin *Judith Butler: Krieg und Affekt* (Diaphanes 2009, mit
 
 - [Dieser Drang nach Härte – taz Talk meets Buchmesse Leipzig](https://www.youtube.com/watch?v=WiPIygZ8-FI) — Buchvorstellung mit Ulrike Winkelmann, März 2026 → [[Denker/Eva von Redecker — Dieser Drang nach Härte|Note]]
 - [Philosophin Eva von Redecker über den neuen Faschismus – Jung & Naiv, Folge 811](https://www.youtube.com/watch?v=5J13r4WxCDw) — 2:38 h mit Tilo Jung, 2026 → [[Zeitgeist/Eva von Redecker — Über den neuen Faschismus (Jung & Naiv 811)|Note]]
+- [Streitraum: »Der neue Faschismus«](https://www.youtube.com/watch?v=I-V_kbPBoHA) — Schaubühne Berlin, Mai 2026, Vortrag und Gespräch mit [[DenkerVita/Carolin Emcke|Carolin Emcke]] (1:51 h) → [[Carolin Emcke und Eva von Redecker — Was hat man vom Hassen|Note]]
 - [Extremismus auf dem Vormarsch – Droht ein neuer Faschismus?](https://www.youtube.com/watch?v=jlbO-ckfIew) — SRF Sternstunde Philosophie mit Damir Skenderovic, 2026 → [[Zeitgeist/Sternstunde Philosophie — Droht ein neuer Faschismus|Note]]
 - [Wir müssen mehr arbeiten – stimmt das wirklich?](https://www.youtube.com/watch?v=PCPoI5vGb6s) — 3sat NANO Talk, Mai 2026 (in der Note unter dem früheren Titel „Arbeiten wir zu wenig – oder völlig falsch?“) → [[Zeitgeist/NANO Talk — Arbeiten wir zu wenig oder voellig falsch|Note]]
 - [Vertrauen – utopisch? Michel Friedman, Eva Redecker, Maja Göpel, Jagoda Marinić](https://www.youtube.com/watch?v=iMTJSv2D9gA) — Utopie-Konferenz der Leuphana Universität Lüneburg, 2024 → [[Zeitgeist/Maja Goepel und Jagoda Marinic — Vertrauen, utopisch|Note]]
@@ -97,6 +98,7 @@ Wir ordnen Eva von Redecker einer linken, feministischen und ökologischen Kriti
 **Mit ihr als Sprecherin:**
 - [[Denker/Eva von Redecker — Dieser Drang nach Härte]] — taz Talk auf der Leipziger Buchmesse 2026
 - [[Zeitgeist/Eva von Redecker — Über den neuen Faschismus (Jung & Naiv 811)]]
+- [[Carolin Emcke und Eva von Redecker — Was hat man vom Hassen|Carolin Emcke und Eva von Redecker — Was hat man vom Hassen?]] — Streitraum an der Schaubühne, Mai 2026
 - [[Zeitgeist/Sternstunde Philosophie — Droht ein neuer Faschismus]] — mit Damir Skenderovic
 - [[Zeitgeist/NANO Talk — Arbeiten wir zu wenig oder voellig falsch]] — mit Simon Schaupp und Fabian Braesemann
 - [[Zeitgeist/Maja Goepel und Jagoda Marinic — Vertrauen, utopisch|Maja Göpel und Jagoda Marinić — Vertrauen, utopisch?]] — Leuphana 2024, erste Runde mit Michel Friedman: Vertrauen als Kooperationserwartung, „neue höhere Gewalt“, Zwischenräume

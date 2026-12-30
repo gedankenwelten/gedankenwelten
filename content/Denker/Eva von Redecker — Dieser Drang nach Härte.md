@@ -235,6 +235,7 @@ Im Bestand ist die Frage umstritten. Robin Celikates setzt wie Redecker auf Konk
 
 ## Verwandte Notes
 
+- [[Carolin Emcke und Eva von Redecker — Was hat man vom Hassen|Carolin Emcke und Eva von Redecker — Was hat man vom Hassen?]] — Zwei Monate später fragt Emcke an der Schaubühne nach, was diese Verteidigung dem Einzelnen bringt. Sie zweifelt, dass Hass befriedigt; Redecker hält ihn für ein Versprechen, wo die Zukunft fehlt.
 - [[Amlinger und Nachtwey — Zerstoerungslust demokratischer Faschismus|Amlinger & Nachtwey — Zerstörungslust]] — Beide Analysen kreisen um das Zerstörungsprinzip, aber Redecker fragt: *Was wird verteidigt?* (Phantombesitz), A/N fragen: *Was wird genossen?* (Zerstörungslust als Gefühlsstruktur). Redeckers Zerstörung als Eigentumserweis und A/Ns Allianz der Destruktiven beschreiben dieselbe Praxis — aus Eigentumslogik und aus Affektlogik.
 - [[Denker/Fabian Bernhardt - Ist die Rache der Ursprung der Moral|Fabian Bernhardt — Ist die Rache der Ursprung der Moral?]] — Phantombesitz und Rache spiegeln sich: Beide deuten faschistoide Gewalt nicht als Affekt-Überschuss, sondern als Verteidigung eines verletzten Anspruchs auf Ordnung. Wo Bernhardt die enttäuschte Hoffnung auf gerechte Balance sieht, sieht Redecker den nie erfüllbaren Verfügungsanspruch, der „vorsorglich" zerstört.
 - [[Zeitgeist/Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft]] — strukturelle gegen individuelle Erklärung von Gewalt und Verrohung

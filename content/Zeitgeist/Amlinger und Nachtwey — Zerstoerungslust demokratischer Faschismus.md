@@ -250,6 +250,10 @@ Wenn man das Kernmerkmal des Faschismus auf einen Satz bringen müsste: Es ist f
 
 ## Verbindungen
 
+### → [[Carolin Emcke und Eva von Redecker — Was hat man vom Hassen|Carolin Emcke und Eva von Redecker — Was hat man vom Hassen?]]
+
+Carolin Emcke leuchtet nicht ein, dass Hass und Vernichtung jemanden befriedigen. Redecker argumentiert näher an Amlinger und Nachtwey: Wo die Zukunft fehlt, bleibt der eigene Anteil an der Zerstörung.
+
 ### → [[Sigl-Gloeckner und Kaczmarczyk — Geld ist genug da]]
 
 Dasselbe Nullsummendenken, vom Haushalt her gelesen: Wolfgang M. Schmitt nennt es auf der Leuphana-Konferenz „Austerität in den Köpfen“ — Engherzigkeit gegenüber dem Nachbarn bei realer Verknappung. Diese Note hält dagegen, dass nicht jeder empfundene Verlust aus dem Haushalt stammt und darum auch nicht jeder mit Geld zu heilen ist.
