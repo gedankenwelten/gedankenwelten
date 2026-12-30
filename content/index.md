@@ -48,6 +48,10 @@ Die Gedankenwelten (luc)
 
 ### Panorama
 
+> **30.12.** — [[Panorama/Wer macht die Meinung|Wer macht die Meinung?]]
+>
+> Lenkt jemand die öffentliche Meinung, oder lenkt die Routine? Sechs offene Fragen zu Redaktionen, Besitzern, Plattformen, Staaten und Unterhaltung, und dazu, wann Misstrauen gegen Medien wach hält und wann es blind macht.
+
 > **30.12.** — [[Panorama/Was ist Hoffnung|Was ist Hoffnung?]]
 >
 > Ernst Bloch nannte sie enttäuschbar, Václav Havel löste sie vom Ausgang, Mark Benecke stellt sie jedem frei. Drei offene Fragen und die Stimmen, die sich daran reiben.
@@ -64,11 +68,13 @@ Die Gedankenwelten (luc)
 >
 > Zwei Ökonominnen bauten 2022 dieselbe Gaspreisbremse und erzählen sie verschieden, als Signal und als Schutz. Drei offene Fragen: Muss der Preis in der Knappheit sprechen, wer bekommt die Entlastung, und wer verdient am Deckel?
 
-> **29.12.** — [[Panorama/Was macht die KI aus unserem Denken|Was macht die KI aus unserem Denken?]]
->
-> Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben.
-
 > → *30 weitere in* [[Panorama]]
+
+### GoodNews
+
+> **30.12.** — [[GoodNews/Good News - Gute Nachrichten September 2026 Teil 2|Good News — Gute Nachrichten September 2026 Teil 2]]
+>
+> Ein Riff galt sechzig Jahre als tot, und in Kambodscha ging jemand von Haus zu Haus. Dreizehn Kapitel, an der Quelle nachgesehen. Bei der Schildkröte hatte Leppin mehr recht als wir.
 
 ### Zeitgeist
 
@@ -139,12 +145,6 @@ Die Gedankenwelten (luc)
 > **28.12.** — [[Spuren/Ueber-sie-ohne-sie-wer-entscheidet-ueber-die-Kleinen|Über sie, ohne sie — wer entscheidet über die Kleinen?]]
 >
 > 1938 hieß es in Prag „über uns ohne uns“. Diese Spur prüft an den Verhandlungen über die Ukraine, Venezuela und Taiwan, ob die Großen wieder den Rahmen ziehen, bevor die Betroffenen am Tisch sitzen.
-
-### GoodNews
-
-> **29.12.** — [[GoodNews/Good News - Gute Nachrichten Dezember 2026|Good News — Gute Nachrichten Dezember 2026]]
->
-> Jeder Pinguin muss zweimal gefangen werden, in Brasilien gibt es einen zweiten freien Tag. Elf gute Meldungen, und fast immer entscheidet das zweite Mal, ob sie halten.
 
 ### Kultur
 

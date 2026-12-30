@@ -421,7 +421,7 @@ Das Panorama, in das die Nachbesprechung dieser Note führt. Dort stehen Münkle
 
 ### → [[GoodNews/Good News - Gute Nachrichten September 2026 Teil 2|Good News — Gute Nachrichten September 2026 Teil 2]]
 
-Die Probe auf seine Angst-These: Die US-Mordrate steuert auf den tiefsten Stand seit Jahrzehnten zu, und das Gefühl allgegenwärtiger Kriminalität bleibt. Das Format der guten Nachrichten ist auch der Versuch, den Fortschrittsglauben gegen die „Angstblockade" mit Meldungen wiederaufzubauen.
+Die Probe auf seine Angst-These, und sie geht unentschieden aus: Die US-Mordrate sinkt auf den tiefsten Stand seit Jahrzehnten, und noch immer glaubt fast die Hälfte der Amerikaner, die Kriminalität nehme zu. Vor drei Jahren waren es allerdings 77 Prozent. Das Format der guten Nachrichten ist auch der Versuch, den Fortschrittsglauben gegen die „Angstblockade" mit Meldungen wiederaufzubauen.
 
 ### → [[Ardalan Ibrahim — Die Partei fuer Losdemokratie]]
 

@@ -248,7 +248,7 @@ Zugvögel sammeln wie die Schildkröten die Probleme der ganzen Strecke ein, so 
 
 ### → [[GoodNews/Good News - Gute Nachrichten September 2026 Teil 2#Die seltenste Meeresschildkröte|Good News — Gute Nachrichten September 2026 Teil 2]]
 
-Dieselben zwei Motive, drei Monate früher. Auch in Mexiko bewachte man die Nester einer Meeresschildkröte, der Atlantik-Bastardschildkröte, und ihre Zahl wuchs, bis der Anstieg 2010 abbrach; seither schwankt sie. Und in der Türkei stoppten Anwohner vor Gericht den Ausbau des größten Kohlekraftwerks, weil er Menschen und Land in der Umgebung gefährde. Vor dem australischen High Court drangen die Kläger mit den Folgen vor Ort nicht durch. Dort gewannen sie, weil die Behörde die Emissionen im Ausland bei den Auflagen ausgelassen hatte.
+Dieselben zwei Motive, drei Monate früher. Auch in Mexiko bewachte man die Nester einer Meeresschildkröte, der Atlantik-Bastardschildkröte, und ihre Zahl wuchs, bis der Anstieg 2010 abbrach; seither schwankt sie, weit über dem Tiefpunkt von 1985. Und in der Türkei stoppten Anwohner vor Gericht den Ausbau eines großen Kohlekraftwerks, vorerst, weil die Folgen für Menschen, Wasser und Land nicht ordentlich geprüft waren. Vor dem australischen High Court drangen die Kläger mit den Folgen vor Ort nicht durch. Dort gewannen sie, weil die Behörde die Emissionen im Ausland bei den Auflagen ausgelassen hatte.
 
 ### → [[GoodNews/Good News - Gute Nachrichten Dezember 2026|Good News — Gute Nachrichten Dezember 2026]]
 

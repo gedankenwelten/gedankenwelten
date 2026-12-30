@@ -2,7 +2,7 @@
 title: "Wer macht die Meinung?"
 date: 2026-10-15
 erstellt: 2026-10-15
-aktualisiert: 2026-12-29
+aktualisiert: 2026-12-30
 description: "Lenkt jemand die öffentliche Meinung, oder lenkt die Routine? Sechs offene Fragen zu Redaktionen, Besitzern, Plattformen, Staaten und Unterhaltung, und dazu, wann Misstrauen gegen Medien wach hält und wann es blind macht."
 raetsel: "Das Band läuft aus der Presse in tausend Hände. Wo fängt der Satz an?"
 panorama-art: wachsend
@@ -115,6 +115,8 @@ Hilft es dem Leser, wenn das Medium sagt, wo es steht? Ein wenig. Eine Wahlempfe
 
 Auch die freundlich gemeinte Geschichte hat eine Richtung. Wer Armut als Einzelschicksal gezeigt bekommt, sucht die Verantwortung eher beim Einzelnen, wer sie als Zusammenhang gezeigt bekommt, eher bei Staat und Gesellschaft ([Feezell, Glazier & Boydstun 2019](https://doi.org/10.1080/21565503.2019.1584751), Experiment, USA, nur die Zusammenfassung gelesen). Einheitlich ist der Befund nicht: In den Niederlanden schrieben Menschen, die viel Personalisiertes über die Wirtschaftskrise gelesen hatten, den Einzelnen weniger Schuld zu, der Politik allerdings auch ([Boukes 2021](https://doi.org/10.1177/1940161220985241), Befragung und Inhaltsanalyse, nur die Zusammenfassung gelesen; → [[Zeitgeist/rp26 — Wer arm ist, soll traurig schauen#Hilft die einzelne Geschichte?|Nachbesprechung re:publica]]).
 
+An der Kriminalität lässt sich der Abstand zwischen Bericht und Lage gut beobachten. Als in Italien durch das digitale Fernsehen die Sender mit den meisten Verbrechensmeldungen Zuschauer verloren, zählten Menschen ab fünfzig Kriminalität um 5 bis 8 Prozent seltener zu den drei wichtigsten Problemen des Landes ([Mastrorocco & Minale 2018](https://doi.org/10.1016/j.jpubeco.2018.07.002), natürliches Experiment, im Arbeitspapier gelesen). In der anderen Richtung wirkt es auch: Wer sich schon vorher fürchtete, nahm in einer deutschen Panelstudie später eher einen Anstieg wahr. Und das Gefühl kann nachkommen. In den USA glaubten 2023 noch 77 Prozent, die Kriminalität im Land steige, im Oktober 2026 waren es 46, für die eigene Gegend 33 ([Gallup 2026](https://news.gallup.com/poll/716657/views-crime-remain-positive-years.aspx), Umfrage; → [[GoodNews/Good News - Gute Nachrichten September 2026 Teil 2#Warum fühlt sich Kriminalität schlimmer an, als sie ist?|Nachbesprechung Good News September]]).
+
 **Die Stimmen**
 
 - **[[Zeitgeist/Topfvollgold — Hat BILD der AfD zum Wahlsieg verholfen#Groß gedruckt, klein gedruckt|Mats Schönauer]]:** Der Medienjournalist zeigt an BILD-Titelseiten vor der Wahl in Sachsen-Anhalt, wie Beunruhigendes groß und Beruhigendes klein gedruckt wird; wie viele Stimmen das brachte, lasse sich nicht messen.
@@ -124,7 +126,7 @@ Auch die freundlich gemeinte Geschichte hat eine Richtung. Wer Armut als Einzels
 - **[[Poerksen und Goepel — Debatte neu denken#Fünf Mythen der Debattenkultur — Techniken der Abkühlung|Bernhard Pörksen]]:** Der „Untergangsmythos“: Das Negative ist medial überrepräsentiert, wir leben in einer Gesellschaft der Gleichzeitigkeiten.
 - **[[Breaking Lab — SmarAct und die Welt des Allerkleinsten#Warum reden wir nur über Probleme?|Michael Weigel-Jech]]:** Die Neigung zum Problemreden sitze weniger in den Medien als in einer Erziehung zum „nie genug“; er will „in Lösungen sprechen“, gesagt in einem Werbegespräch für seine eigene Firma.
 - **[[Andreas Reckwitz — Fortschritt NEU DENKEN#Der blinde Fleck Verlust|Andreas Reckwitz]]:** Die Fortschrittskultur hat keine guten Werkzeuge für Verlust; wer nur Kurven zeigt, die steigen, lässt die Erfahrung des Verlierens sprachlos.
-
+- **[[Geistesblitz/Christian Walburg — Migration, Flucht und Kriminalitaet#Ein Thema, das nie tabu war|Christian Walburg]]:** Der Kriminologe trennt zwei Ängste: die Furcht, selbst Opfer zu werden, die in Deutschland in den Neunzigern höher lag, und die Sorge um Kriminalität als Problem des Landes; auch diese Sorge war laut unserem Faktencheck um 2000 schon einmal höher.
 - **[[Zeitgeist/ZAPP — Wie gross ist NIUS wirklich#Kein politisches Ziel|Julian Reichelt]]:** Er verfolge „kein politisches Ziel“ und sieht sein Portal zugleich „klar positioniert“ an der Schnittstelle zwischen CDU und AfD; offene Parteinahme und behauptete Agendafreiheit in einem Gespräch.
 - **[[Zeitgeist/StreitClub — Medienkrise und das Lagerfeuer der Nation#Aktivist oder Zweiflerin|Tilo Jung]]:** „Journalismus und Aktivismus schließen sich nicht aus“; er sei Aktivist für Wahrheit, Demokratie und Menschenwürde, das solle für Journalisten selbstverständlich sein.
 - **[[Zeitgeist/StreitClub — Medienkrise und das Lagerfeuer der Nation#Aktivist oder Zweiflerin|Anne Hähnig]]:** Man wähle mit dem Beruf auch eine Rolle; sie will Journalisten, „die täglich mit Zweifeln durch die Welt gehen“, statt mit dem Impuls, sie zu verändern.
@@ -291,6 +293,7 @@ Und Satire? Wer sie sieht, lernt etwa so viel wie aus gewöhnlichen Nachrichten;
 
 | Datum | Note | Vertieft |
 |---|---|---|
+| 30.12.2026 | [[GoodNews/Good News - Gute Nachrichten September 2026 Teil 2#Warum fühlt sich Kriminalität schlimmer an, als sie ist?\|Good News — Gute Nachrichten September 2026 Teil 2]] | Was macht die Schlagseite mit dem Leser? Nachrichten und Kriminalitätsfurcht (Mastrorocco & Minale 2018, Velásquez u. a. 2020, Bolesta u. a. 2023, Gallup 2026) · Walburg als Stimme |
 | 29.12.2026 | [[Zeitgeist/rp26 — Wer arm ist, soll traurig schauen#Hilft die einzelne Geschichte?\|re:publica 26 — Wer arm ist, soll traurig schauen]] | Was macht die Schlagseite mit dem Leser? Einzelfall oder Zusammenhang (Feezell u. a. 2019, Gross 2008, Boukes 2021) · Lenkt jemand, oder lenkt die Routine? Steinhaus und Maja Malik als Stimmen |
 | 28.12.2026 | [[Anat Saragusti — Zensur und Pressefreiheit in Israel#Nachbesprechung\|Anat Saragusti — Zensur und Pressefreiheit in Israel]] | Lenkt jemand, oder lenkt die Routine? Selbstzensur (Nets-Zehngut u. a. 2015, Hameiri u. a. 2017) · Was richtet staatliche Propaganda aus? Israels Militärzensur 2024/2025 |
 | 28.12.2026 | [[Denker/Antonio Gramsci — Warum wir zustimmen#Wie viele halten sich für den Einzigen?\|Antonio Gramsci — Warum wir zustimmen]] | Lenkt jemand, oder lenkt die Routine? Pluralistische Ignoranz (Bursztyn u. a. 2020, Andre u. a. 2024) · Gramsci als Stimme |

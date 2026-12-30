@@ -492,7 +492,7 @@ Wut vergeht, Abscheu bleibt, sagt Haidt: Wer den Gegner widerlich findet, statt 
 
 ### → [[GoodNews/Good News - Gute Nachrichten September 2026 Teil 2|Good News — Gute Nachrichten September 2026 Teil 2]]
 
-Das Gegenbild aus den USA: Dort fallen Morde, Raub und Einbruch fast überall, während häusliche Gewalt und Drogendelikte steigen, und das Gefühl sagt trotzdem das Gegenteil. Neben Heitmeyers steigenden Kurven stellt sich dieselbe Frage von der anderen Seite, ob eine Zahl die Welt misst oder das Zählen.
+Das Gegenbild aus den USA: In den Großstädten dort sinken Morde, Raub und Einbruch, Drogendelikte und häusliche Gewalt steigen, und fast die Hälfte der Amerikaner glaubt trotzdem, die Kriminalität nehme insgesamt zu. Neben Heitmeyers steigenden Kurven stellt sich dieselbe Frage von der anderen Seite, ob eine Zahl die Welt misst oder das Zählen.
 
 ### → [[BissenBlaBla — AfD-Behauptungen zur Auslaenderkriminalitaet|BissenBlaBla — AfD-Behauptungen zur Ausländerkriminalität]]
 

@@ -292,7 +292,7 @@ Beneckes dritte Note in den Gedankenwelten, nach den Umwelt-Messungen und der Fr
 
 ### → [[GoodNews/Good News - Gute Nachrichten September 2026 Teil 2|Good News — Gute Nachrichten September 2026 Teil 2]]
 
-Kambodscha hat das HIV-Ziel 95-95-95 erreicht, und die erste Stufe waren Gesundheitsarbeiterinnen, die hinausgingen und Person für Person testeten. Es ist die Arbeit, für die Halle einen einzigen Streetworker hat, dort im großen Maßstab und über zwei Jahrzehnte finanziert, vor allem aus einem US-Programm, das sich gerade zurückzieht.
+Kambodscha hat das HIV-Ziel 95-95-95 erreicht, auch weil Menschen aus den Gemeinden von Haus zu Haus gingen und für den Test warben, manche von ihnen selbst HIV-positiv. Es ist die Arbeit, für die Halle einen einzigen Streetworker hat, dort über zwei Jahrzehnte zum großen Teil mit Geld aus dem Ausland bezahlt, das gerade knapper wird.
 
 ### → [[Elif Eralp — Berlin-Wahl 2026 bei Jung und Naiv]]
 
