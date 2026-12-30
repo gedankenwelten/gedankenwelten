@@ -1,6 +1,6 @@
 ---
 title: "Kuba im UN-Sicherheitsrat — Wer es beim Namen nennt"
-description: "Einen Tag nach den Bomben auf Havanna sprechen 29 Staatenvertreter im Sicherheitsrat. Zwölf sagen, wer das Recht gebrochen hat. Zehn sagen weder wer noch dass. Ein Protokoll der lauten und der leisen Sätze."
+description: "Einen Tag nach den Bomben auf Havanna sprechen 29 Staaten im Sicherheitsrat. Zwölf nennen die USA und den Rechtsbruch beim Namen, zehn keines von beiden. Ein Protokoll der lauten und der leisen Sätze."
 date: 30.12.2026
 aktualisiert: 30.12.2026
 originalsprache: [en, es, fr, ru, zh, ar]

@@ -26,7 +26,7 @@ Die Gedankenwelten (luc)
 
 > **30.12.** — [[Zeitgeist/Kuba im UN-Sicherheitsrat — Wer es beim Namen nennt|Kuba im UN-Sicherheitsrat — Wer es beim Namen nennt]]
 >
-> Einen Tag nach den Bomben auf Havanna sprechen 29 Staatenvertreter im Sicherheitsrat. Zwölf sagen, wer das Recht gebrochen hat. Zehn sagen weder wer noch dass. Ein Protokoll der lauten und der leisen Sätze.
+> Einen Tag nach den Bomben auf Havanna sprechen 29 Staaten im Sicherheitsrat. Zwölf nennen die USA und den Rechtsbruch beim Namen, zehn keines von beiden. Ein Protokoll der lauten und der leisen Sätze.
 
 > **30.12.** — [[Zeitgeist/Konstantin Flemig — Reaktion auf Precht, Russland und die Grenzen der Expertise|Flemig reagiert auf Precht — Russland, „nichts zu holen“ und die Grenzen der Expertise]]
 >
