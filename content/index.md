@@ -72,6 +72,10 @@ Die Gedankenwelten (luc)
 
 ### Geistesblitz
 
+> **30.12.** — [[Geistesblitz/Armin Nassehi — Entscheiden unter Unsicherheit|Armin Nassehi — Entscheiden unter Unsicherheit]]
+>
+> Wer den Weg kennt, muss nicht entscheiden. Der Soziologe Armin Nassehi zeigt, wie eine Gesellschaft handelt, obwohl niemand weiß, was kommt, und warum sie das meist nicht merkt.
+
 > **30.12.** — [[Geistesblitz/Johannes Huebner — Wer nichts behauptet|Johannes Hübner — Wer nichts behauptet]]
 >
 > Nimm die Stoiker beim Wort, und du darfst kein Urteil mehr fällen. Wie Arkesilaos vor 2.300 Jahren aus der strengsten Lehre vom Wissen die Skepsis machte und trotzdem zu leben verstand.
@@ -88,11 +92,7 @@ Die Gedankenwelten (luc)
 >
 > Am Tag des Parteitags schreibt ein Buchbinder in sein Tagebuch, dass es Kuchen gab. Katja Hoyer folgt ihm und seinen Nachbarn durch zwanzig Jahre und fragt, ab wann es sich nicht mehr umkehren ließ.
 
-> **29.12.** — [[Geistesblitz/ARTE — Was ist Arbeit wert|Was ist Arbeit wert?]]
->
-> Acht Kissen statt vier, die Matratze schwerer, der Lohn gleich. Eine ARTE-Doku fragt, wer festlegt, was Arbeit wert ist, und warum oft schlechter verdient, wer anderen nützt.
-
-> → *27 weitere in* [[Geistesblitz]]
+> → *28 weitere in* [[Geistesblitz]]
 
 ### Kultur
 
@@ -128,6 +128,10 @@ Die Gedankenwelten (luc)
 >
 > Lenkt jemand die öffentliche Meinung, oder lenkt die Routine? Sechs offene Fragen zu Redaktionen, Besitzern, Plattformen, Staaten und Unterhaltung, und dazu, wann Misstrauen gegen Medien wach hält und wann es blind macht.
 
+> **30.12.** — [[Panorama/Wie kann Demokratie funktionieren|Wie kann Demokratie funktionieren?]]
+>
+> Wer entscheidet — Gewählte, Geloste oder alle? Und was hält die Mehrheit in Schranken? Sieben offene Fragen zur Bauweise der Demokratie, und die Stimmen, die sich an ihnen reiben.
+
 > **30.12.** — [[Panorama/Was ist Hoffnung|Was ist Hoffnung?]]
 >
 > Ernst Bloch nannte sie enttäuschbar, Václav Havel löste sie vom Ausgang, Mark Benecke stellt sie jedem frei. Drei offene Fragen und die Stimmen, die sich daran reiben.
@@ -135,10 +139,6 @@ Die Gedankenwelten (luc)
 > **30.12.** — [[Panorama/Forschung|Forschung]]
 >
 > Wofür ist das Labor verantwortlich, wer bezahlt es, wie weit darf man ihm glauben, und was ändert die Maschine daran? Fünf offene Fragen an die Forschung und die Stimmen, die sich an ihnen reiben.
-
-> **29.12.** — [[Panorama/Wie teilt man eine endliche Welt|Wie teilt man eine endliche Welt?]]
->
-> Wer glaubt, es reiche nicht für alle, greift zu. Am Bodensee einigten sich Fischer jedes Jahr neu, beim Ozon die ganze Welt. Offene Fragen dazu, wie man teilt, was nicht mehr wächst.
 
 > → *30 weitere in* [[Panorama]]
 

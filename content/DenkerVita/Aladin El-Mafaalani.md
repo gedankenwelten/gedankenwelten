@@ -125,6 +125,10 @@ Dasselbe Rätsel, stabile Einstellungen in einer aufgewühlten Gesellschaft. El-
 
 Das Gegenstück zu seinem Schulweg, so unsere Gegenüberstellung: Sie hatte gute Noten und kam trotzdem auf die Regelschule, ihn meldete der Vater trotz Hauptschulempfehlung am Gymnasium an.
 
+### → [[DenkerVita/Armin Nassehi|Armin Nassehi]]
+
+Die beiden sind gut befreundet, sagt Nassehi. Von El-Mafaalani übernimmt er den Gedanken, dass sich die Einwanderungsgesellschaft entwickelt hat, ohne dass jemand sie an einem Tag beschloss.
+
 ## Gedankenwelten-Notes
 
 **Wo er spricht**

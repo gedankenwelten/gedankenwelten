@@ -366,7 +366,9 @@ Beide beschreiben die AfD-Anhängerschaft als Gemeinschaft, die sich über etwas
 
 ### → [[Steffen Mau — Triggerpunkte Konsens und Konflikt|Steffen Mau — Triggerpunkte: Konsens und Konflikt]]
 
-Mau beschreibt das Dilemma, das de Wecks Plädoyer übergeht. In einer extrem dynamisierten Gesellschaft bleibt dem Konservatismus mit Armin Nassehi nur die Wahl zwischen dem Ewiggestrigen, das die AfD besetzt, und Merkels defensiver Modernisierung, die alles abräumt. Eine positive konservative Gesellschaftsvision fehlt dazwischen. De Weck setzt auf die zweite Spur und lobt Merkel; Schmitts Frage nach Biebricher zielte genau auf diese Lücke. Beide sind sich einig, dass die Wähler lieber das Original als die Kopie nehmen.
+Mau beschreibt das Dilemma, das de Wecks Plädoyer übergeht. In einer extrem dynamisierten Gesellschaft bleibt dem Konservatismus nach Mau nur die Wahl zwischen dem Ewiggestrigen, das die AfD besetzt, und Merkels defensiver Modernisierung, die alles abräumt. Eine positive konservative Gesellschaftsvision fehlt dazwischen. De Weck setzt auf die zweite Spur und lobt Merkel; Schmitts Frage nach Biebricher zielte genau auf diese Lücke. Beide sind sich einig, dass die Wähler lieber das Original als die Kopie nehmen.
+
+> *Korrigiert am 30.12.2026: Hier stand das Dilemma als Gedanke von Armin Nassehi. Mau verweist auf einen Aufsatz von ihm, beschreibt das Dilemma aber in eigenen Worten.*
 
 ### → [[Arlie Hochschild — Stolen Pride|Arlie Hochschild — Stolen Pride: Scham, Verlust und der Aufstieg der Rechten]]
 

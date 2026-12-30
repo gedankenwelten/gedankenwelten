@@ -215,6 +215,10 @@ Im selben Sommer fiel der Rhein auf Rekordtiefe. Die Note geht der Frage nach, w
 
 Was ist Schwankung, was ist Trend? Beim Pazifik wie bei den Insekten entscheidet die Länge der Messreihe.
 
+### → [[Geistesblitz/Armin Nassehi — Entscheiden unter Unsicherheit#Perücken, Fristen, Mehrheiten|Armin Nassehi — Entscheiden unter Unsicherheit]]
+
+Der Nothilfefonds legt vorher fest, bei welcher Prognose Geld fließt. Solche Wenn-dann-Regeln gehören für Armin Nassehi zu den Werkzeugen, mit denen man entscheidet, obwohl niemand sicher weiß, was kommt. Den Fonds nennt er nicht, die Verbindung ist unsere.
+
 ---
 
 ## Weiterdenken

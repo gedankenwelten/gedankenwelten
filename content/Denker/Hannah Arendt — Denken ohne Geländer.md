@@ -274,6 +274,10 @@ In *Vita activa* fand Arendt ihre Hoffnung für die Welt am schönsten in den We
 
 Emcke stützt ihre erste Quelle der Hoffnung auf Arendts Begabung zum Neuanfang und holt sie in den Alltag, zu Fehlern, Zufällen und Umwegen. In *Vita activa* steht das Wort, um das es ihr geht, schon da: Was nicht zu erwarten ist, darf doch erhofft werden.
 
+### → [[Geistesblitz/Armin Nassehi — Entscheiden unter Unsicherheit#Das „oder“ steht schon da|Armin Nassehi — Entscheiden unter Unsicherheit]]
+
+Arendt vertraut in finsteren Zeiten den Zweiflern. Armin Nassehi schaut auf den Alltag und findet, dass eine Ordnung davon lebt, dass kaum jemand nachfragt. Wir lesen beides zusammen: Der Zweifel stört, und manchmal ist er das Einzige, was hilft.
+
 ---
 
 ## Weiterdenken

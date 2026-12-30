@@ -2,7 +2,7 @@
 title: "Wie kann Demokratie funktionieren?"
 date: 2026-09-26
 erstellt: 2026-09-26
-aktualisiert: 2026-12-29
+aktualisiert: 2026-12-30
 description: "Wer entscheidet — Gewählte, Geloste oder alle? Und was hält die Mehrheit in Schranken? Sieben offene Fragen zur Bauweise der Demokratie, und die Stimmen, die sich an ihnen reiben."
 panorama-art: wachsend
 tags:
@@ -147,6 +147,8 @@ Was ein Volk durch Abstimmen lernt, lässt sich trennen. Zur einzelnen Vorlage l
 In Deutschland gibt es direkte Demokratie nur unterhalb des Bundes. Von 423 Volksinitiativen auf Landesebene seit 1946 endeten 28 in einem Volksentscheid, neun davon in Hamburg ([Volksbegehrensbericht 2026](https://www.mehr-demokratie.de/publikationen/volksbegehrensberichte/volksbegehrensbericht-2026)). Der Hamburger „Zukunftsentscheid“ zur Klimaneutralität 2040 gewann im Oktober 2025 mit 53,2 Prozent — getragen von 23,2 Prozent der Stimmberechtigten, knapp über dem Quorum. Die Bundesrepublik hat nie bundesweit über eine Sache abgestimmt. Die meisten Volksabstimmungen der deutschen Geschichte fielen in die NS-Zeit, mit Ergebnissen zwischen 90 und 99 Prozent.
 
 Wer abstimmt, hängt auch am Tag. 68 Bürgerentscheide in 35 deutschen Kommunen hatten mehr und sozial breiter gemischte Teilnehmer, wenn sie auf den Termin einer großen Wahl fielen ([Velimsky, Vetter & Bächtiger 2024](https://doi.org/10.1177/10659129241230901), Vergleichsstudie).
+
+**Mehr als zwei Kästchen.** Ob eine Mehrheit für eine Veränderung sichtbar wird, hängt auch am Stimmzettel. Stellte das Schweizer Parlament einer Volksinitiative einen Gegenentwurf zur Seite, durfte man lange nur zu einem von beiden Ja sagen. Wer jede Reform besser fand als keine, konnte das nicht ausdrücken. In den siebziger Jahren scheiterten so drei Reformen in drei Jahren. Seit dem 5. April 1987 (63,3 Prozent Ja) darf man beides annehmen und sagt in einer Stichfrage, was man vorzieht ([Swissvotes](https://swissvotes.ch/vote/347.00/kurzbeschreibung-de.pdf)). Mehr dazu in der [[Geistesblitz/Armin Nassehi — Entscheiden unter Unsicherheit#Muss es immer A oder B sein?|Nachbesprechung zu Armin Nassehi]].
 
 **Ein Entscheid, sechs Lesarten.** Am 26. September 2021 stimmten in Berlin 59,1 Prozent der gültigen Stimmen für „Deutsche Wohnen & Co enteignen“. Abgestimmt wurde über eine Aufforderung an den Senat, nicht über ein Gesetz; bindend war das Ergebnis rechtlich nicht. Fünf Jahre später ist keine Wohnung vergesellschaftet. Ein Rahmengesetz vom März 2026 gilt erst ab 2028 ([entwicklungsstadt, 09/2026](https://www.entwicklungsstadt.de/deutsche-wohnen-enteignen-was-aus-dem-berliner-volksentscheid-wurde/)). Am 20. September 2026 gewann die Linke die Berliner Wahl mit dem Thema, am 21. bekräftigte Kanzler Merz ein Bundesgesetz, das Enteignungen großer Wohnungsunternehmen verbieten soll und das der Koalitionsausschuss schon am 2. Juli beschlossen hatte ([rbb24, 02.07.2026](https://www.rbb24.de/politik/beitrag/2026/07/bund-koalition-verstaatlichung-mietwohnungen-enteignung-verbot.html)); die Justizministerin äußerte Bedenken ([tagesschau, 21.09.2026](https://www.tagesschau.de/inland/innenpolitik/enteignung-vergesellschaftung-wohnungen-berlin-100.html)). Im Bestand steht dieser eine Entscheid für sechs verschiedene Dinge: Mangelverwaltung (Münkler), einen versandeten Beschluss (Wesche), eine von einer Minderheit blockierte Mehrheit (Semsrott, [[Panorama/Gelebte Demokratie|Gelebte Demokratie]]), eine Politiksimulation (Schmitt), eine Vertrauensfrage (Jung) und einen Auftrag, der mit der Mehrheit wandert (Jessen). Und die Frage, die er offenlässt, ist die schärfste dieses Abschnitts: Wie bindend ist eine Abstimmung, die nicht bindet?
 
@@ -450,6 +452,7 @@ Eine dritte Achse ist die Sperrklausel. Unter ihr zählt eine Stimme nichts. In 
 
 | Datum | Note | Vertieft |
 |---|---|---|
+| 30.12.2026 | [[Geistesblitz/Armin Nassehi — Entscheiden unter Unsicherheit#Muss es immer A oder B sein?\|Armin Nassehi — Entscheiden unter Unsicherheit]] | Was kann direkte Demokratie: Mehr als zwei Kästchen, das doppelte Ja der Schweiz (Swissvotes, 1987) |
 | 29.12.2026 | [[Zeitgeist/Joerg Wimalasena — Die Undemokraten#Macht kleines Geld frei?\|Jörg Wimalasena — Die Undemokraten]] | Wiegt jede Stimme gleich? Kleinspenden als Gegenmittel (Bouton u. a. 2022, Lochner u. a. 2026, Barber u. a. 2025) · Wimalasena als Stimme |
 | 28.12.2026 | [[Denker/Abdolkarim Soroush — Reformation des Glaubens von innen#Können Muslime demokratisch leben?\|Abdolkarim Soroush — Reformation des Glaubens von innen]] | Was braucht Demokratie von ihren Bürgern: Können Muslime demokratisch leben? (Fish 2002, Stepan & Robertson 2003, Çiftçi u. a. 2018) · Stimme Soroush |
 | 27.12.2026 | [[Zeitgeist/Ingolfur Bluehdorn und Heinz Bude — Was wenn wir falsch lagen#Macht mehr Beteiligung unregierbar?\|Ingolfur Blühdorn und Heinz Bude — Was, wenn wir falsch lagen?]] | Das Los: Klimaräte fordern mehr als ihre Regierungen (Lage u. a. 2023, Pfeffer u. a. 2026); Demokratien und Klima (Lindvall & Karlsson 2023). Dazu die Stimme Blühdorns unter „Was braucht Demokratie von ihren Bürgern?“ |

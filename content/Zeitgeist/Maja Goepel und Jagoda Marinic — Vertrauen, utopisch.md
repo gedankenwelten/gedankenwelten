@@ -514,6 +514,10 @@ Ob sich so ein Mensch organisieren lässt, hat eine Studie in Bonn und Köln gep
 
 Zwei Jahre später erzählt Friedman in Würzburg dieselbe Geschichte vom Pinsel und der Lehrerin. Neben ihm sitzt der Arbeitersohn Lesch, der seine Professur einen Vertrag mit der Gesellschaft nennt, wo Bude sich „alimentiert“ nennt.
 
+### → [[Geistesblitz/Armin Nassehi — Entscheiden unter Unsicherheit#Als alle zusahen|Armin Nassehi — Entscheiden unter Unsicherheit]]
+
+Heinz Bude erzählt, wie man in der Pandemie Sicherheit herstellte. Auch Armin Nassehi saß damals in Beratungsrunden, und er erklärt, warum Entscheider mehr Gewissheit zeigen, als sie haben. Nebeneinandergestellt haben wir die beiden.
+
 ---
 
 ## Weiterdenken

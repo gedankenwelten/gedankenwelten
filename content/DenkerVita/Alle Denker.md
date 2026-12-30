@@ -1049,6 +1049,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## N
 
+**[[DenkerVita/Armin Nassehi|Armin Nassehi]]** — Soziologe (geb. 1960 in Tübingen), Vizepräsident der LMU München, Mitherausgeber des *Kursbuch*; Systemtheorie, Politikberatung und kleine Schritte statt großer Gesten; *Muster* (2019), *Kritik der großen Geste* (2024)
+
 **[[DenkerVita/Oliver Nachtwey|Oliver Nachtwey]]** — Soziologe (geb. 1975 in Unna), Universität Basel; *Die Abstiegsgesellschaft*, mit Carolin Amlinger *Zerstörungslust*
 
 **[[DenkerVita/Sari Nusseibeh|Sari Nusseibeh]]** — palästinensischer Philosoph (geb. 1949 in Damaskus), früher Präsident der Al-Quds-Universität; gewaltfreier Widerstand, unbequem für beide Seiten

@@ -6,6 +6,19 @@ tags:
   - links
 ---
 
+## Armin Nassehi — Entscheiden unter Unsicherheit
+
+| | |
+|---|---|
+| **Vortrag** | [Entscheidungen unter Unsicherheitsbedingungen](https://www.youtube.com/watch?v=noxBtszujUE) (Universität Bielefeld, Center for Uncertainty Studies, 19.12.2022, 73 Min.) |
+| **Gespräch** | [Jung & Naiv, Folge 659](https://www.youtube.com/watch?v=NakfRRv2TtY) (September 2023) |
+| **Rezension** | [Deutschmann, Soziopolis 2024](https://www.ssoar.info/ssoar/bitstream/handle/document/95798/sopolis-grosse-gesten-oder-kleine-schritte.pdf?sequence=-1) |
+| **Alternativen und ihr Fehlen** | [Nutt 1999](https://doi.org/10.5465/ame.1999.2570556) · [Nutt 1992](https://doi.org/10.1111/j.1540-5915.1992.tb00404.x) · [Swissvotes, doppeltes Ja 1987](https://swissvotes.ch/vote/347.00/kurzbeschreibung-de.pdf) · [Hurley, Gary und US Steel](https://scholarworks.iu.edu/journals/index.php/imh/article/download/11259/16228/0) · [Debnam 1975](https://doi.org/10.2307/1958397) |
+| **Ritual und Rückblick** | [Stollberg-Rilinger 2013](https://www.uni-muenster.de/imperia/md/content/sfb1150/publikationen/stollberg-rilinger_2013_-_von_der_schwierigkeit_des_entscheidens.pdf) · [Aiyer u. a. 2023](https://doi.org/10.5334/irsp.751) · [Levitt 2021](https://doi.org/10.1093/restud/rdaa016) |
+| **Notiz** | [[Geistesblitz/Armin Nassehi — Entscheiden unter Unsicherheit]] |
+| **Vita** | [[DenkerVita/Armin Nassehi]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Nassehi_Unsicherheit_noxBtszujUE_Transkript.txt` |
+
 ## Johannes Hübner — Wissen und Zweifel
 
 | | |

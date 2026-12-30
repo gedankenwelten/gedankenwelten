@@ -302,6 +302,10 @@ Der Zwilling kommt wieder, als Traum und als böser Geist. Descartes zweifelt, b
 
 Goenka setzt zwei Menschen ans Ufer. Beide bleiben ruhig, doch der eine ist blind und sieht den Fluss gar nicht. So lässt sich auch die Enthaltung prüfen, das ist unsere Brücke: Hat einer beide Seiten angesehen und hält sein Urteil zurück, oder hat er nie hingeschaut? Sagen würden beide denselben Satz.
 
+### → [[Geistesblitz/Armin Nassehi — Entscheiden unter Unsicherheit#Wer den Weg kennt, muss nicht entscheiden|Armin Nassehi — Entscheiden unter Unsicherheit]]
+
+Nassehis Studierende fragten Leute auf der Straße, warum sie rechts aneinander vorbeifahren. Die hatten gute Gründe parat, dabei entscheidet das fast niemand. Wer fürchtet, ein Mensch ohne Urteile müsse verhungern, kann sich also an der nächsten Kreuzung selbst zusehen. Den Skeptiker erwähnt Nassehi nicht, die Brücke ist unsere.
+
 ---
 
 ## Weiterdenken

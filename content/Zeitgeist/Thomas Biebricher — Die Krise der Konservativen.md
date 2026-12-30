@@ -349,7 +349,7 @@ Püttmann erzählt von innen, was Biebricher von außen beschreibt. Er warnt jun
 
 ### → [[Steffen Mau — Triggerpunkte Konsens und Konflikt|Steffen Mau — Triggerpunkte: Konsens und Konflikt]]
 
-Mau beschreibt mit Nassehis „Bezugsproblem des Konservatismus“ die Lücke, die bei Biebricher entsteht, wenn man Positionen räumt, ohne neue zu besetzen: Merkels defensive Modernisierung hat abgeräumt, eine positive konservative Vision fehlt. Maus veränderungserschöpfte Bürger bekommen bei Biebricher eine Ursache, die Konservative ungern nennen, das disruptive Wirtschaftssystem, das sie selbst verteidigen. In der Strategie sind sich beide einig: Wer den Themen der radikalen Rechten nachläuft, wird vom Original überholt.
+Mau verweist auf Armin Nassehis Aufsatz über das „Bezugsproblem des Konservatismus“ und beschreibt in eigenen Worten die Lücke, die bei Biebricher entsteht, wenn man Positionen räumt, ohne neue zu besetzen: Merkels defensive Modernisierung hat abgeräumt, eine positive konservative Vision fehlt. Maus veränderungserschöpfte Bürger bekommen bei Biebricher eine Ursache, die Konservative ungern nennen, das disruptive Wirtschaftssystem, das sie selbst verteidigen. In der Strategie sind sich beide einig: Wer den Themen der radikalen Rechten nachläuft, wird vom Original überholt.
 
 ### → [[Annette Dittert — Dear Britain|Annette Dittert — Dear Britain]]
 

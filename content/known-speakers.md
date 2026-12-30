@@ -2594,3 +2594,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Johannes Hübner
 **Status:** ✓ Vollanalyse → [[DenkerVita/Johannes Hübner]]
+
+## Armin Nassehi
+**Status:** ✓ Vollanalyse → [[DenkerVita/Armin Nassehi]]

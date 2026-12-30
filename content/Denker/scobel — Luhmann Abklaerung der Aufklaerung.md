@@ -185,8 +185,12 @@ Luhmanns Formel für produktive Aufklärung lautet deshalb: **Doppelcharakter**.
 
 ### → [[Zeitgeist/Anita Engels — Klimawende und kollektives Handeln|Anita Engels — Klimawende und kollektives Handeln]]
 
-Die Bielefelder Soziologin Anita Engels, die Luhmann noch erlebt hat, nimmt die Grundregel beim Wort: Wer das Scheitern der Klimawende nur erfasst, bleibt gelähmt, darum dreht sie jeden Grund des Stillstands in einen Ansatzpunkt um.
+Die Soziologin Anita Engels hat Luhmann in Bielefeld noch erlebt. Das Scheitern der Klimawende nur zu erklären, reicht ihr nicht, sie will die Gründe des Stillstands in Ansatzpunkte umdrehen. Mit der Grundregel verbinden wir das.
 
 ### → [[Geistesblitz/Gert Scobel — Die Illusion der Kontrolle|Gert Scobel — Die Illusion der Kontrolle]]
 
 Wenige Monate später gibt Scobel auf dieselbe Not eine andere Antwort. Bei Luhmann muss Komplexität reduziert werden, damit man handeln kann. Bei Zhuangzi wird der kleiner, der handeln will.
+
+### → [[Geistesblitz/Armin Nassehi — Entscheiden unter Unsicherheit#Perücken, Fristen, Mehrheiten|Armin Nassehi — Entscheiden unter Unsicherheit]]
+
+Erfassen und reduzieren, das bekommt bei Armin Nassehi Gegenstände: eine Frist, eine Abstimmung, eine Richterperücke. Sie machen eine Entscheidung nicht klüger, aber sie sorgen dafür, dass sie fällt.

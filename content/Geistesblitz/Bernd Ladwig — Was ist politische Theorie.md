@@ -273,6 +273,10 @@ Ziegler erzählt von einer Freundin, die hinter Rawls' Schleier nicht weiß, ob 
 
 Zwei Philosophen derselben Universität, beide mit eigener Demonstrationserfahrung. Für Ladwig ist Ungehorsam nur zivil, wenn er die körperliche und seelische Unversehrtheit der Gegner achtet (so 2006). Celikates hält die Gleichung „zivil = strikt gewaltfrei“ für zu schnell, weil sie die Frage überspringt, was Gewalt überhaupt ist.
 
+### → [[Geistesblitz/Armin Nassehi — Entscheiden unter Unsicherheit#Wie ein Problem politisch wird|Armin Nassehi — Entscheiden unter Unsicherheit]]
+
+Für Ladwig beginnt Politik dort, wo eine Gesellschaft auf sich selbst einwirkt. Nassehi hält Veränderungen, die niemand beschlossen hat, womöglich für die haltbareren. Zwischen beiden liegt die Frage, wer zuständig ist, wenn es schiefgeht.
+
 ---
 
 ## Weiterdenken

@@ -135,7 +135,7 @@ Die drei anderen Arenen — Migration, Identität, Klima — sind dagegen *unges
 
 Mau sieht den entscheidenden Unterschied: Brandt operierte vor dem Hintergrund einer stagnierenden Gesellschaft, in der *Öffnung* gewollt war. Heute leben wir in einer Gesellschaft des Turbowandels, in der Teile der Bevölkerung *veränderungserschöpft* sind. Wer heute auf die Bremse treten will, findet in der AfD das beste Angebot.
 
-[▶ 75:45](https://www.youtube.com/watch?v=Zu3oHHZR-8Y&t=4545) — Die CDU steckt in einem Dilemma, das Mau mit einem Aufsatz von Amin Nassehi über das „Bezugsproblem des Konservatismus" fasst: In einer extrem dynamisierten Gesellschaft hat Konservatismus nur die Wahl zwischen ewig-gestrig (das macht die AfD) und defensiver Modernisierung (Merkels Linie: Atomausstieg, Homoehe, Wehrpflicht — alles abgeräumt). Dazwischen fehlt eine positive konservative Gesellschaftsvision.
+[▶ 75:45](https://www.youtube.com/watch?v=Zu3oHHZR-8Y&t=4545) — Die CDU steckt in einem Dilemma. Mau verweist auf einen Aufsatz von Armin Nassehi über das „Bezugsproblem des Konservatismus" und beschreibt es dann in eigenen Worten: In einer extrem dynamisierten Gesellschaft hat Konservatismus nur die Wahl zwischen ewig-gestrig (das macht die AfD) und defensiver Modernisierung (Merkels Linie: Atomausstieg, Homoehe, Wehrpflicht — alles abgeräumt). Dazwischen fehlt eine positive konservative Gesellschaftsvision.
 
 [▶ 77:17](https://www.youtube.com/watch?v=Zu3oHHZR-8Y&t=4637) — Wenn die CDU stattdessen in *Affektpolitik* verfällt — dog whistling, Zahnarzt-Rhetorik — wird sie vom „Original" AfD überholt. Wer veränderungserschöpft ist und eine Partei sucht, die auf die Bremse tritt, wählt lieber das Original als die Kopie.
 
@@ -150,7 +150,7 @@ Mau sieht den entscheidenden Unterschied: Brandt operierte vor dem Hintergrund e
 
 - Steffen Mau, Thomas Lux, Linus Westheuser: [*Triggerpunkte. Konsens und Konflikt in der Gegenwartsgesellschaft* (Suhrkamp, 2023)](https://www.genialokal.de/Suche/?q=mau+triggerpunkte)
 - Klaus Dörre: *Demobilisierte Klassengesellschaft* — Klassenerfahrung ohne Klassenkonflikt
-- Amin Nassehi: Aufsatz über das *Bezugsproblem des Konservatismus*
+- Armin Nassehi: Aufsatz über das *Bezugsproblem des Konservatismus*
 - Gordon Allport: Kontakttheorie — Vorurteile sinken mit positivem Kontakt über Gruppengrenzen
 - Robert Putnam: *Bowling Alone* — Abnahme sozialer Kontaktchancen
 - Émile Durkheim: Normverletzung als Sichtbarmachung des gesellschaftlich Üblichen
@@ -208,7 +208,9 @@ Der Streit um Tisch und Kuchen spielt in Maus Arenen: El-Mafaalani setzt auf Obe
 
 ### → [[Roger de Weck — Was ist konservativ|Roger de Weck — Was ist konservativ, was reaktionär?]]
 
-De Weck wählt in Nassehis Dilemma die defensive Modernisierung und lobt Merkel; die positive Vision bleibt auch bei ihm offen.
+De Weck wählt in dem Dilemma, das Mau beschreibt, die defensive Modernisierung und lobt Merkel; die positive Vision bleibt auch bei ihm offen.
+
+> *Korrigiert am 30.12.2026: Hier stand „Nassehis Dilemma“. Mau nennt Nassehis Aufsatz, das Dilemma beschreibt er in eigenen Worten; ob er damit Nassehi wiedergibt, sagt er nicht.*
 
 ### → [[Teja Tscharntke — Das grosse Artensterben|Teja Tscharntke — Das große Artensterben]]
 

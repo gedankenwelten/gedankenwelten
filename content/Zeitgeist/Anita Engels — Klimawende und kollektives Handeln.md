@@ -460,6 +460,10 @@ Lesch beschreibt aus Erfahrung, was hier gemessen steht: Wer laut sagt, was er d
 
 Engels will die Gründe des Scheiterns umdrehen, Ingolfur Blühdorn hält auch das Projekt dahinter für abgelaufen. Die Nachbesprechung dort fragt, was die Klimapolitik den Rechten wirklich eingebracht hat, von Mailand bis zum Heizungsstreit.
 
+### → [[Geistesblitz/Armin Nassehi — Entscheiden unter Unsicherheit#Wie ein Problem politisch wird|Armin Nassehi — Entscheiden unter Unsicherheit]]
+
+Engels dreht die Gründe des Scheiterns um. Nassehi fragt eine Stufe früher, wie aus einem Problem eine Frage wird, über die sich abstimmen lässt, und was dabei verloren geht. Er nennt die Klimapolitik als Beispiel; dass die beiden einander ergänzen, sagen wir.
+
 ---
 
 ## Weiterdenken

@@ -292,6 +292,10 @@ Scobel hält buddhistische Texte für argumentierend und Zhuangzi für erzählen
 
 Dieselbe Frage von der anderen Seite. Dort war es das „Wozu?“, das alles zum Mittel macht, hier ist es die Methode. In beiden Folgen, so lesen wir sie, fragt Scobel, was bleibt, wenn man das Zweckdenken einmal ruhen lässt, und beide Male schaut er dafür auch nach Ostasien.
 
+### → [[Geistesblitz/Armin Nassehi — Entscheiden unter Unsicherheit#Wer den Weg kennt, muss nicht entscheiden|Armin Nassehi — Entscheiden unter Unsicherheit]]
+
+Beide stützen sich auf Herbert Simon und seine begrenzte Vernunft. Scobel fragt, was sie für den Einzelnen heißt, Nassehi, wie eine ganze Gesellschaft damit umgeht.
+
 ---
 
 ## Weiterdenken
