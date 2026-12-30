@@ -44,7 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Eine Partei der Arbeiter lernt, bei den Reichen zu Abend zu essen. Jörg Wimalasena erzählt Trumps Aufstieg als Geschichte seiner Gegner.
 
-> → *91 weitere in* [[Zeitgeist]]
+> → *83 weitere in* [[Zeitgeist]]
 
 ### Denker
 
@@ -68,7 +68,7 @@ Die Gedankenwelten (luc)
 >
 > Ein gescheiter Mensch kann tot sein und ein einfacher lebendig. Erich Fromm 1973 über fünf Quellen, die für ihn eine sind, und über die Rache für ein ungelebtes Leben.
 
-> → *47 weitere in* [[Denker]]
+> → *38 weitere in* [[Denker]]
 
 ### Geistesblitz
 
@@ -92,7 +92,7 @@ Die Gedankenwelten (luc)
 >
 > Eine Auszubildende mit Tourette, ein autistischer IT-Berater, ein Forscher, der Zahlen in Farben sieht: ARTE fragt, wann Anderssein zur Stärke wird. Und wenn es niemandem nützt?
 
-> → *29 weitere in* [[Geistesblitz]]
+> → *24 weitere in* [[Geistesblitz]]
 
 ### Panorama
 
@@ -116,7 +116,7 @@ Die Gedankenwelten (luc)
 >
 > Vom Willen zur Tat: Woran bleibt eine Demokratie hängen, wer berät und wer entscheidet, muss sie langsam sein, was kostet ein gebrochenes Versprechen, wer bewacht die Handelnden, und mit wem fängt sie nach einer Diktatur neu an? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
 
-> → *32 weitere in* [[Panorama]]
+> → *30 weitere in* [[Panorama]]
 
 ### Spuren
 
@@ -132,15 +132,13 @@ Die Gedankenwelten (luc)
 >
 > Seit zwei Jahren wird ein Plan abgearbeitet, jetzt reden Kongress und Gerichte wieder mit. Eine Beobachtung ohne These: was versucht wurde, was zurückgedreht ist, was noch steht.
 
-> **22.12.** — [[Spuren/Duldet-die-Linke-Antisemitismus|Duldet die Linke Antisemitismus?]]
+> **28.12.** — [[Spuren/Abgewaehlt-kehrt-die-Demokratie-zurueck|Abgewählt — kehrt die Demokratie zurück, wenn die Autoritären gehen?]]
 >
-> Die Linke ist keine antisemitische Partei. Offen ist, ob sie duldet, was in ihrem Namen gesagt wird, und diese Frage entscheidet sich in Berlin.
+> Ungarn und Serbien haben ihre Autoritären abgewählt, Brasilien hat ihre Rückkehr knapp verhindert, in Israel ist Netanjahu abgelöst. Der leichtere Teil ist geschafft. Gelingt der Rückbau, ohne das Werkzeug des Vorgängers?
 
-> **22.12.** — [[Spuren/Israel-Gaza-Voelkerrecht-im-Schatten-der-Aufmerksamkeit|Israel und Gaza — Völkerrecht im Schatten der Aufmerksamkeit]]
+> **28.12.** — [[Spuren/Ueber-sie-ohne-sie-wer-entscheidet-ueber-die-Kleinen|Über sie, ohne sie — wer entscheidet über die Kleinen?]]
 >
-> Recht wird nicht verweigert, sondern vertagt — bis niemand mehr hinsieht. Eine Spur über das Versanden der Rechenschaft, wenn die Kameras weiterziehen.
-
-> → *2 weitere in* [[Spuren]]
+> 1938 hieß es in Prag „über uns ohne uns“. Diese Spur prüft an den Verhandlungen über die Ukraine, Venezuela und Taiwan, ob die Großen wieder den Rahmen ziehen, bevor die Betroffenen am Tisch sitzen.
 
 ### GoodNews
 
@@ -170,7 +168,7 @@ Die Gedankenwelten (luc)
 >
 > Herminia ist 84 und hat keine Zeit. In Pescueza, einem Dorf mit rund 150 Leuten, sollen die Alten bleiben können, solange es irgend geht. Was es braucht, damit am Tisch niemand fehlt.
 
-> → *7 weitere in* [[Kultur]]
+> → *3 weitere in* [[Kultur]]
 
 ### Gedanken
 

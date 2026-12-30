@@ -64,7 +64,7 @@ Maucourt ist Verbandsfunktionärin, keine Parteipolitikerin; eine Parteizugehör
 ## Verbindungen zu anderen Denkern
 
 - [[DenkerVita/Valentine Fanjeaux|Valentine Fanjeaux]] — Die Produktionsleiterin, die Maucourts Plan in Bar-le-Duc trägt. Maucourt baut den Rahmen und die Finanzierung, Valentine füllt ihn mit dem Alltag einer Vorsitzenden, die bei Bedarf selbst an die Spinnmaschine geht.
-- [[Denker/Kojin Karatani — Tauschformen und die Ueberwindung der Triade|Kojin Karatani]] — Maucourts Solidarfonds, in den die geretteten Genossenschaften für die nächsten einzahlen, ist Karatanis Reziprozität (Mode D) in der Praxis. Am Fall Sitek zeigt sich, wie sehr sie an Staat und Markt gebunden bleibt.
+- [[Denker/Kojin Karatani — Tauschformen und die Ueberwindung der Triade|Kojin Karatani]] — Maucourts Solidarfonds, in den die geretteten Genossenschaften für die nächsten einzahlen, erinnert an die Gegenseitigkeit, die der Philosoph Karatani im Kleinen üben will (seine Tauschweise A, unsere Brücke). Am Fall Sitek zeigt sich, wie sehr sie an Staat und Markt gebunden bleibt.
 - [[Zeitgeist/Laura Zoeckler — Buergerenergie und die Demokratisierung der Energiewende|Laura Zöckler]] — Dieselbe Antwort auf die Schwäche des Einzelbetriebs aus der Energiewende: Dachgenossenschaften wie die Bürgerwerke tun für Bürgerenergie, was Maucourts Verband für übernommene Industriebetriebe tut.
 - [[Panorama/Demokratische Wertschoepfung|Demokratische Wertschöpfung]] — Das Panorama liefert den Rahmen von Raiffeisen bis Mondragón, Maucourts Arbeit den Alltag in einer Region, deren Scop sich in zehn Jahren verdoppelt haben.
 

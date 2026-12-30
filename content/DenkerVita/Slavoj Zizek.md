@@ -202,6 +202,10 @@ Zwei, die von Lacan herkommen und sich über Marx zerstritten. Laclau warf ihm v
 
 2009 veröffentlichten die beiden ein gemeinsames Buch über das Subjekt im deutschen Idealismus, *Mythology, Madness, and Laughter*.
 
+### → [[DenkerVita/Kojin Karatani|Kojin Karatani]]
+
+Von dem japanischen Philosophen übernahm Žižek den Begriff der Parallaxe. 2004 besprach er dessen *Transcritique* ([New Left Review](https://newleftreview.org/issues/ii25/articles/slavoj-zizek-the-parallax-view)), zwei Jahre später erschien sein eigenes Buch *Parallaxe*.
+
 ### → [[DenkerVita/Yanis Varoufakis|Yanis Varoufakis]]
 
 Der griechische Ökonom ist wie er ein Linker mit großem Publikum. Im [Gespräch von 2024](https://www.youtube.com/watch?v=dd4VnL81wI0) kann man beide zusammen hören.

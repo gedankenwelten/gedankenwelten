@@ -53,7 +53,7 @@ Der zentrale Begriff seines Werks ist die **Capital-Nation-State-Triade** — ei
 - **Nation** — die emotionale Gemeinschaft, Identität, Solidarität jenseits des Marktes
 - **Staat** — die Monopolisierung von Gewalt, Regulation, Umverteilung
 
-> *„Kapitalist economy, nation state and state are based on different principles but here they are conjugated in such a way that they complement each other."*
+> *„Capitalist economy, nation and state are based on different principles but here they are conjugated in such a way that they complement each other."*
 [▶ 11:45](https://www.youtube.com/watch?v=X8suZQGC-tk&t=705)
 
 Der Schlüssel: Diese drei sind wie Borromäische Ringe verschlungen — kein Ring hält allein, aber zusammen halten sie sich gegenseitig. Das ist warum alle bisherigen Überwindungsversuche scheiterten: **Man kann den Kapitalismus nicht überwinden, ohne gleichzeitig Nation und Staat zu überwinden.** Marxisten bekämpften das Kapital — und stärkten dabei den Staat. Nationalisten bekämpften den Kosmopolitismus — und landeten im Faschismus. Sozialdemokraten regulieren den Markt — und konservieren die Triade.
@@ -78,7 +78,7 @@ Das Besondere an D: Es existierte nie dauerhaft in der Geschichte. Es ist das, w
 
 [▶ 22:37](https://www.youtube.com/watch?v=X8suZQGC-tk&t=1357) — Was geschah nach 1968? Der Staatssozialismus (A) kollabierte. Und damit verlor auch der libertäre Sozialismus (D) seinen Feind — und seine Energie. Das Vakuum füllte der Postmodernismus: die Auflösung aller Metanarrative. Was als Kritik begann, endete als Zynismus — als intellektuelle Legitimation des ungezügelten Kapitalismus.
 
-> *„The decline of the socialist idea became a decline in the power to think or imagine beyond the capitalist nation-state."*
+> *„The decline of D constitutes a decline in the power to think or imagine beyond the capitalist nation-state."*
 [▶ 24:09](https://www.youtube.com/watch?v=X8suZQGC-tk&t=1449)
 
 > [!question] Weitergedacht
@@ -108,7 +108,7 @@ Besonders scharf: Die 1848er-Revolution scheiterte nicht daran, dass sie unterdr
 
 Geschichte bewies das Gegenteil: In jedem marxistisch geführten Staat wuchs die Staatsmacht ins Gigantische. Die Nation verschwand nicht — sie wurde instrumentalisiert oder als Reaktion verstärkt.
 
-> *„Marx made too little of state and nation. That is why the history of Marxism is one of the history — Martin saw the state and nation became the biggest stumbling blocks."*
+> *„He made too little of state and nation. That is why, [as] the history [of] Marxism shows, the state and nation became the biggest stumbling blocks."*
 [▶ 48:52](https://www.youtube.com/watch?v=X8suZQGC-tk&t=2932)
 
 Karatani präzisiert: Marx verstand Hegels *Zivilgesellschaft* als Kapitalismus — richtig. Aber er sah Staat und Nation als bloße Ableitung davon. Hegel war tatsächlich weitsichtiger: Er erkannte, dass alle drei Elemente eigenständige Logiken haben. Nur zog er daraus den falschen Schluss — dass die Triade deshalb das Ende der Geschichte sei.
@@ -125,8 +125,8 @@ Karatani präzisiert: Marx verstand Hegels *Zivilgesellschaft* als Kapitalismus 
 **Mode A — Reziprozität und Gabe**
 [▶ 56:02](https://www.youtube.com/watch?v=X8suZQGC-tk&t=3362) — Tausch zwischen Gemeinschaften als Gabe und Gegengabe. Das Prinzip der Gleichwertigkeit, aber nicht der Kalkulation. Mauss' *Essai sur le don* beschreibt es ethnographisch. Karatani erweitert: dieses Prinzip lebt fort — in der Familie, in Gemeinschaftsgefühlen, in dem, was die Nation *emotional* zusammenhält.
 
-> *„Our nation is an emergency recovery of the agrarian community that wasn't dissolved by the market economy. This is why the nation first and foremost appears as a matter of emotions rather than political or economic interest."*
-[▶ 57:35](https://www.youtube.com/watch?v=X8suZQGC-tk&t=3455)
+> *„A nation is an imaginary recovery of the agrarian community that was dissolved by the market economy. This is why the nation first and foremost appears as a matter of emotions rather than of political or economic interests."*
+[▶ 57:23](https://www.youtube.com/watch?v=X8suZQGC-tk&t=3443)
 
 **Mode B — Plünderung und Redistribution**
 [▶ 58:24](https://www.youtube.com/watch?v=X8suZQGC-tk&t=3504) — Ursprung des Staates: Ein Herrscher plündert, muss aber redistribuieren, um zu regieren. Weber sah den Kern des Staates im Gewaltmonopol — Karatani sieht ihn im Tausch: Gewalt gegen Schutz und öffentliche Güter. Das Asymmetrische ist entscheidend: kein Einverständnis, aber eine Reziprozitätspflicht.
@@ -135,7 +135,7 @@ Karatani präzisiert: Marx verstand Hegels *Zivilgesellschaft* als Kapitalismus 
 [▶ 59:57](https://www.youtube.com/watch?v=X8suZQGC-tk&t=3597) — Scheinbar freier, gleicher Tausch — tatsächlich durch Geldbesitz strukturell ungleich. Geld hat ein Recht auf Einlösung, Ware nicht. Kapital entsteht, wenn dieser Tausch systematisch Mehrwert erzeugt. Marxens Kapital-Analyse gilt hier vollständig.
 
 Karatani fügt den entscheidenden Punkt hinzu ([▶ 1:34](https://www.youtube.com/watch?v=dSdfmqZK3rc&t=94)):
-> *„Marx took a different perspective in Capital than the private theory of the material — he tried to see the force that comes not from production but from communion. The power of capital is a fetish that arises from the communion of things."*
+> *„Er versuchte im* Kapital*, eine Kraft zu sehen, die nicht aus der Produktion, sondern aus dem Tausch entsteht: Die Macht des Geldes und des Kapitals ist ein Fetisch, der aus dem Tausch der Dinge kommt.“* (aus dem Japanischen, sinngemäß)
 
 **Mode D — Assoziation**
 [▶ 61:28](https://www.youtube.com/watch?v=X8suZQGC-tk&t=3688) — Die Wiederkehr von A auf höherer Ebene. Frei und reziprok zugleich — ohne die Asymmetrie von B und ohne die strukturelle Ungleichheit von C. Karatani nennt es Kommunismus, Sozialismus, Assoziationism — die Bezeichnung ist gleichgültig. Entscheidend: D existiert nie dauerhaft in der Realität. Es ist Kants *regulative Idee* — ein Horizont, der wirksam ist, gerade weil er nie vollständig realisiert wird.
@@ -149,7 +149,7 @@ Karatani fügt den entscheidenden Punkt hinzu ([▶ 1:34](https://www.youtube.co
 
 [▶ 44:07](https://www.youtube.com/watch?v=X8suZQGC-tk&t=2647) — Karatani verortet sich explizit auf Kants Seite gegen Hegel. Kant publizierte 1795 — mitten in der Französischen Revolution — seinen *Ewigen Frieden*: eine Weltrepublik als Föderierung souveräner Staaten. Hegel verhöhnte das als *kindlichen Traum*: Ohne Hegemonialmacht gibt es kein internationales Recht.
 
-Karatani dreht es um: Hegel hat empirisch recht — ohne Macht kein Recht. Aber Kants regulative Idee ist deshalb nicht falsch, sondern *notwendig*. Gerade weil sie nie vollständig existiert, wirkt sie als Antrieb. Freiheit, Gleichheit, Brüderlichkeit — diese Ideen wurden in der Französischen Revolution in Capital, Nation, State übersetzt. Aber sie können auch anders übersetzt werden.
+Karatani widerspricht. Kants Bund ruhe auf einer anderen Kraft als Waffen und Geld, auf der Kraft der Gabe, sagt er später in einem [Interview von 2014](https://archive.org/details/platypusreview_issue71_111814). Gerade weil sie nie vollständig existiert, wirkt sie als Antrieb. Freiheit, Gleichheit, Brüderlichkeit — diese Ideen wurden in der Französischen Revolution in Capital, Nation, State übersetzt. Aber sie können auch anders übersetzt werden.
 
 > [!question] Weitergedacht
 > Karatani setzt auf Kant als Korrektiv zu Marx. Aber ist Kants Universalismus nicht selbst eurozentristisch — die Idee der Weltrepublik als Expansion eines bestimmten Vernunftbegriffs? Karatani, als japanischer Denker, muss sich diese Frage selbst stellen.
@@ -189,7 +189,7 @@ Das Transkript enthält keinen separaten Q&A-Abschnitt — Lecture 1 endet mit d
 - [Isonomia and the Origins of Philosophy](https://www.genialokal.de/Suche/?q=karatani+isonomia+origins+philosophy) — Duke UP, 2017
 
 *Weiterführende Videos:*
-- [Lecture 2: New Social Formations after Nation-States](https://www.youtube.com/watch?v=X8suZQGC-tk) (Fortsetzung des Vortrags)
+- [Lecture 2](https://www.youtube.com/playlist?list=PLDAA32E2B6851CF57) (Fortsetzung des Vortrags, neun Teile)
 - [New Directions in Philosophy and Marxism — Conversation on Karatani](https://www.youtube.com/watch?v=JLgB4r9SC-Y) — 2:48 Std. Diskussion über sein Werk
 
 *Kontext:*
@@ -202,7 +202,7 @@ Das Transkript enthält keinen separaten Q&A-Abschnitt — Lecture 1 endet mit d
 
 ### → [[Carel van Schaik und Kai Michel — Die drei Naturen des Menschen]]
 
-Dieselbe Sündenfall-Erzählung, nur anthropologisch statt ökonomisch. Van Schaiks egalitäre Jäger-Sammler-Welt ist Karatanis *Mode A* (Reziprozität, Gabe in staatenlosen Banden); der Staat entsteht bei beiden aus Plünderung und Herrschaft, im Bruch mit der Gegenseitigkeit. Van Schaik erzählt, was Karatani theoretisiert.
+Beide sehen den Bruch in der Sesshaftigkeit. Vorher wurde geteilt, sagt auch Karatani; der Tausch, und mit ihm *Mode A*, beginnt für ihn erst danach ([Gespräch, 2025](https://book.asahi.com/jinbun/article/15889756)). Den Staat erklären sie verschieden, van Schaik aus dem Eigentum, Karatani aus der Plünderung. Die Gegenüberstellung ist unsere.
 
 ### → [[Immanuel Kant — Was ist Aufklärung?]]
 
@@ -286,3 +286,6 @@ Auch der Politikwissenschaftler James C. Scott lässt den frühen Staat nahe bei
 > - Karatani baut auf Kants Universalismus. Aber kann ein japanischer Denker wirklich so einfach Kants Begriff der Vernunft übernehmen — oder reproduziert er damit die eurozentrische Philosophie, die er zu überwinden vorgibt?
 > - Mode D heißt: Assoziation, frei und reziprok. Das klingt nach Genossenschaftsbewegung. *Warum scheitern Genossenschaften immer wieder an den Zwängen des Marktes?* Fehlt Karatani eine Theorie der Übergänge?
 > - Wenn Nation eine emotionale Rückkehr von Mode A ist — *was ist dann Heimatliebe?* Emanzipatorisch oder reaktionär?
+
+> [!note] Korrigiert am 30.12.2026
+> Vier englische Zitate stammten aus fehlerhaften automatischen Untertiteln und sind nachgehört. Karatani nennt die Nation eine „imaginäre“ Wiederherstellung der Dorfgemeinschaft, die der Markt aufgelöst hat; bei uns stand „Notfall“ und „nicht aufgelöst“. Dass er Hegel gegen Kant „empirisch recht“ gebe, war falsch, er widerspricht ihm. Und mit den Jägern und Sammlern van Schaiks lässt sich seine Tauschweise A nicht gleichsetzen: Der Tausch beginnt für ihn erst mit der Sesshaftigkeit.

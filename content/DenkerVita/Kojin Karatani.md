@@ -1,8 +1,10 @@
 ---
 title: Kojin Karatani — DenkerVita
-description: "Nicht die Produktion treibt die Geschichte, sagt Kojin Karatani, sondern die Art, wie Menschen tauschen. Der Japaner sucht einen Weg über Kapital, Nation und Staat hinaus."
+description: "Wie Menschen tauschen, prägt ihre Geschichte, sagt der japanische Philosoph Kojin Karatani. Er gründete eine Bewegung gegen Kapital und Staat und lernte aus ihrem Scheitern zu warten."
 date: 2026-05-15
-aktualisiert: 2026-05-15
+aktualisiert: 2026-12-30
+modernisiert: 2026-12-30
+raetsel: "An der Haltestelle wartete er auf den Bus. Es kam etwas anderes."
 tags: [denker-vita, philosophie, marxismus, japan, politische-oekonomie, literaturtheorie]
 ---
 
@@ -20,136 +22,128 @@ tags: [denker-vita, philosophie, marxismus, japan, politische-oekonomie, literat
 
 ## Biografie
 
-**Kojin Karatani** (*1941 in Amagasaki) ist Philosoph und Literaturkritiker und 2022 der erste asiatische Träger des Berggruen Prize for Philosophy & Culture. Sein Denken verbindet Philosophie, Literaturtheorie, Ästhetik, Linguistik, Ökonomie und Politiktheorie.
+*Quelle: Vieles hier erzählt Karatani selbst, in seinen [Erinnerungen](https://book.asahi.com/jinbun/series/11034787), 29 Gesprächen mit dem Journalisten Bunna Takizawa, von 2023 bis 2025 auf einem Portal der Zeitung Asahi Shimbun erschienen. Es sind also vor allem seine eigenen Angaben, unabhängig bestätigt haben wir sie nicht. Er spricht dort Japanisch, die Vorträge hielt er auf Englisch; auch die Preisrede liegt auf Englisch vor. Das Deutsch ist überall unsere Übersetzung.*
 
-Er studierte Ökonomie und englische Literatur an der Universität Tokio. Bekannt wurde er als Literaturkritiker, 1969 mit dem Gunzō-Preis für einen Essay über Natsume Sōseki. Er lehrte an der Hōsei-Universität in Tokio und später an der Kinki-Universität in Osaka, ab 1975 als Gastprofessor in Yale und seit 1990 regelmäßig an der Columbia University; 2006 zog er sich aus der Lehre in Japan zurück. In den 1990er Jahren wandte er sich zunehmend philosophischen und politisch-ökonomischen Fragen zu; auf Englisch erschien 2003 *Transcritique: On Kant and Marx*, eine wechselseitige Lektüre beider Denker mit dem Ziel, die Triade aus Kapital, Nation und Staat allmählich zu überwinden.
+Kojin Karatani, 1941 in Amagasaki bei Osaka geboren ([Leipziger Universitätsverlag](https://www.univerlag-leipzig.de/catalog/bookstore/article/1374-Auf_der_Suche_nach_der_Weltrepublik)), sprach nach der Einschulung zwei Jahre lang im Klassenzimmer kein Wort ([Folge 29](https://book.asahi.com/jinbun/article/15962003)). Im April 1960 kam er zum Studium an die Universität Tokio, mitten in die Proteste gegen den Sicherheitsvertrag mit den USA. Noch vor der Aufnahmefeier der Universität stand er in einer Demonstration vor dem Parlament, zur Feier ging er dann nicht. Oft wird er dem „Bund“ zugerechnet, dem Kommunistischen Bund, der die Studentenproteste damals prägte. Förmlich eingetreten sei er nie, sagt er, er sei einfach auf die Demos gegangen. 1961 gründete er an der Universität eine Studentengruppe mit und stellte sie sich als lockeren Zusammenschluss vor, als Assoziation ([Folge 4](https://book.asahi.com/jinbun/article/14910807)). Das Wort wird ihn sein Leben lang begleiten.
 
-2000 gründete er mit Mitstreitern das **New Associationist Movement** (NAM), eine Bewegung gegen Kapital und Staat, die auf Konsumentenmacht, Genossenschaften und lokale Tauschringe (LETS) setzte. Nach der Katastrophe von Fukushima ging er im Juni 2011 in Tokio mit auf die Straße, nach eigenen Worten zum ersten Mal seit den Protesten gegen den Sicherheitsvertrag von 1960, — aus Verantwortung dafür, wie er sagte, dass er nichts getan hatte, obwohl er wusste, wie gefährlich Atomkraftwerke sind.
+Er studierte Ökonomie. Marx lernte er durch die Bücher des Ökonomen Kozo Uno kennen, und durch sie begriff er, dass es auf *Das Kapital* ankommt ([Folge 5](https://book.asahi.com/jinbun/article/14933308)). Den Master machte er in englischer Literatur. 1969 gewann er mit einem Essay über den Romancier Natsume Soseki den Nachwuchspreis der Zeitschrift *Gunzo* und war Literaturkritiker ([Kurzbiografie](https://book.asahi.com/jinbun/article/15708811)). Von 1970 an lehrte er an der Hosei-Universität in Tokio ([Folge 7](https://book.asahi.com/jinbun/article/14987588)).
+
+Nach Amerika brachte ihn ein Los. 1974 fragte ihn ein Kollege am Tor der Hosei-Universität, ob er nicht zur Verlosung der Auslandsaufenthalte mitkomme. Er ging mit und gewann. So wurde er 1975 mit 34 Jahren Gastprofessor in Yale und lernte dort den Literaturtheoretiker Paul de Man kennen, vor dem man ihn gewarnt hatte ([Folge 10](https://book.asahi.com/jinbun/article/15067627)). De Man drängte ihn, auf Englisch zu schreiben, für die ganze Welt ([Folge 29](https://book.asahi.com/jinbun/article/15962003)). Seit 1990 lehrte er etwa alle zwei Jahre ein Semester an der Columbia University in New York ([Folge 22](https://book.asahi.com/jinbun/article/15578437)), und von 1991 bis 2002 gab er mit dem Kritiker Akira Asada die Zeitschrift *Hihyo Kukan* heraus, „Raum der Kritik“ ([Kurzbiografie](https://book.asahi.com/jinbun/article/15708811)). Im März 2006 verließ er seine letzte Professur in Japan, an der Kinki-Universität bei Osaka, einige Jahre vor der Altersgrenze, um nur noch zu schreiben ([Folge 27](https://book.asahi.com/jinbun/article/15829940)).
+
+Der Gedanke, für den man ihn heute kennt, kam im Bus. Es war etwa im September 1998 in Amagasaki, auf dem Heimweg vom Krankenhaus, wo er seine Mutter besucht hatte. *Transcritique*, sein Buch über Kant und Marx, war im Entwurf fertig, aber es endete bei der Einsicht, dass man Kapital und Staat eben immer weiter kritisieren müsse. Das war ihm plötzlich zu wenig, da stand er noch an der Haltestelle. Im Bus fielen ihm die Tauschweisen ein, und kaum ausgestiegen, zeichnete er eine Tafel mit vier Feldern. *„Das kam wirklich von anderswo“*, sagt er ([Folge 23](https://book.asahi.com/jinbun/article/15617747)).
+
+Zwei Jahre später machte er Ernst. Im Juni 2000 gründete er mit anderen das **New Associationist Movement** (NAM), nach seinen Worten die praktische Fassung von *Transcritique*. Das Ziel nannte er Assoziationismus: freie Zusammenschlüsse, die ohne Kapital und Staat auskommen. Zeitweise gehörten ihm 700 Menschen an, im Dezember 2002 löste es sich auf. Den Anlass gab ein Streit um die eigene Tauschwährung, aber Karatani nennt noch etwas anderes: Auf der Mailingliste kämpften wenige so erbittert, dass die meisten verstummten. Darunter waren Leute, die seit Jahrzehnten ökologische Genossenschaften betrieben oder Obdachlosen halfen. Dass er sie übersehen hat, bedauert er bis heute. Zum Organisator habe er nicht getaugt ([Folge 25](https://book.asahi.com/jinbun/article/15708811)).
+
+Nach dem Reaktorunglück von Fukushima ging er im April 2011 in Tokio auf die Straße, in Japan zum ersten Mal seit rund fünfzig Jahren. Man müsse die Verantwortlichen zur Rechenschaft ziehen, sagte er damals, aber auch fragen, warum man selbst nicht genug widersprochen habe: *„Aus diesem Gefühl der Verantwortung gehe ich jetzt auf die Demos“* ([Interview, Juni 2011](http://www.kojinkaratani.com/jp/essay/post-64.html)). Zur selben Zeit schrieb er an seinem Buch über die Anfänge der Philosophie und dachte beim Mitlaufen an Sokrates, der die Volksversammlung mied und auf dem Marktplatz mit den Leuten sprach ([Folge 28](https://book.asahi.com/jinbun/article/15889756)).
+
+2022 bekam er als Erster aus Asien den mit einer Million Dollar dotierten Berggruen-Preis für Philosophie und Kultur ([Berggruen Institute](https://berggruen.org/laureates/2022-laureate-kojin-karatani), [Noema](https://www.noemamag.com/japanese-philosopher-kojin-karatani-awarded-the-2022-berggruen-prize/)). In Japan, sagte er bei der Verleihung, hätten ihn die Leser unterstützt, die Wissenschaft aber habe ihn nicht ernst genommen ([Preisrede](https://berggruen.org/news/kojin-karatani-berggruen-prize-remarks)). 2026 hat er sein jüngstes großes Buch noch einmal umgeschrieben. Die Kriege der letzten Jahre hätten ihn verzweifeln lassen und ihm die Kraft genommen, erzählt er mit 84, aufgegeben habe er nicht ([Interview, 25.05.2026](https://book.asahi.com/jinbun/article/16562765)).
 
 ## Bücher & Publikationen
 
-| Titel | Jahr | Beschreibung |
-|---|---|---|
-| [Origins of Modern Japanese Literature](https://www.genialokal.de/suche/?q=Origins+Modern+Japanese+Literature+Karatani) | 1980 | Frühes Hauptwerk zur literarischen Moderne Japans (englisch 1993): wie „Literatur“ und das moderne Ich in Japan erst hergestellt wurden |
-| [Architecture as Metaphor: Language, Number, Money](https://www.genialokal.de/suche/?q=Architecture+Metaphor+Karatani) | 1995 | Formalisierung als Grundzug der Moderne: Sprache, Zahl und Geld als Systeme, die sich selbst begründen wollen |
-| [Transcritique: On Kant and Marx](https://www.genialokal.de/suche/?q=Transcritique+Kant+Marx+Karatani) | 2003 | Kernwerk: Kant durch Marx lesen, Marx durch Kant lesen; Kritik der Capital-Nation-State-Triade |
-| [History and Repetition](https://www.genialokal.de/suche/?q=History+Repetition+Karatani) | 2011 | Philosophie der Geschichte als Wiederholung und strukturelle Verwandlung |
-| [The Structure of World History: From Modes of Production to Modes of Exchange](https://www.dukeupress.edu/the-structure-of-world-history) | 2014 | Magnum opus: Umkehrung von Marx' Basis-Überbau-Modell; Geschichte als Bewegung zwischen vier Tauschformen |
-| [Isonomia and the Origins of Philosophy](https://www.dukeupress.edu/isonomia-and-the-origins-of-philosophy) | 2017 | Rückt Athen als einzige Quelle von Philosophie und Demokratie aus der Mitte: die Ursprünge liegen in Ionien und seiner *isonomia* |
-| [Nation and Aesthetics: On Kant and Freud](https://www.genialokal.de/suche/?q=Nation+Aesthetics+Kant+Freud+Karatani) | 2017 | Kant und Freud zur Analyse von Nation, Begehren und ästhetischer Formung |
-| [Marx: Towards the Centre of Possibility](https://www.genialokal.de/suche/?q=Marx+Centre+Possibility+Karatani) | 2020 | Englische Ausgabe des frühen Marx-Buchs (entstanden 1974, japanisch 1978): Marx von der Wertform her gelesen |
-| [Powers and Modes of Exchange](https://www.genialokal.de/suche/?q=Powers+Modes+Exchange+Karatani) | 2022 | Fortsetzung von *The Structure of World History*; weitere Ausarbeitung der vier Tauschformen und ihrer Macht-Mechanismen |
+*Das erste Jahr ist das der japanischen Buchausgabe, das zweite das der Übersetzung. Auf Deutsch gibt es, soweit wir sehen, zwei Bücher (Stand 30.12.2026).*
 
-## Tauschformen-Theorie (Modes of Exchange)
+| Titel | Japanisch | Übersetzt | Worum es geht |
+|---|---|---|---|
+| [Auf der Suche nach der Weltrepublik](https://www.univerlag-leipzig.de/catalog/bookstore/article/1374-Auf_der_Suche_nach_der_Weltrepublik) | [2006](https://karatani-b.world.coocan.jp/books/books-2.html) | deutsch 2012 | Der Einstieg auf Deutsch, für das hiesige Publikum bearbeitet: verbindet laut Verlag die Hauptgedanken von *Transcritique* und *The Structure of World History*. Leipziger Universitätsverlag |
+| [Ursprünge der modernen japanischen Literatur](https://www.klostermann.de/Kojin-Karatani-Urspruenge-der-modernen-japanischen-Literatur) | 1980 | [englisch 1993](https://www.dukeupress.edu/origins-of-modern-japanese-literature), deutsch 1996 | Wie „Landschaft“, „Innerlichkeit“ und „Literatur“ in Japan erst hergestellt wurden |
+| [Marx: Towards the Centre of Possibility](https://www.versobooks.com/products/358-marx-towards-the-centre-of-possibility) | 1978 | englisch 2020 | Das frühe Marx-Buch, entstanden 1974: Marx von der Wertform her gelesen |
+| [Architecture as Metaphor: Language, Number, Money](https://mitpress.mit.edu/9780262611138/architecture-as-metaphor/) | 1983 | englisch 1995 | Der „Wille zur Architektur“: Sprache, Zahl und Geld als Systeme, die sich selbst begründen wollen |
+| [Transcritique: On Kant and Marx](https://mitpress.mit.edu/9780262612074/transcritique/) | 2001 | englisch 2003 | Kant durch Marx gelesen und Marx durch Kant |
+| [History and Repetition](https://cup.columbia.edu/book/history-and-repetition/9780231157292) | 2004 | englisch 2011 | Warum sich Krisen und Herrschaftsformen wiederholen |
+| [Nation and Aesthetics: On Kant and Freud](https://global.oup.com/academic/product/nation-and-aesthetics-9780190622978) | 2004 | englisch 2017 | Was Ästhetik mit der Nation zu tun hat, gefragt mit Kant und Freud |
+| [The Structure of World History](https://www.dukeupress.edu/the-structure-of-world-history) | 2010 | englisch 2014 | Die Weltgeschichte, erzählt über vier Tauschweisen |
+| [Isonomia and the Origins of Philosophy](https://www.dukeupress.edu/isonomia-and-the-origins-of-philosophy) | 2012 | englisch 2017 | Sucht den Ursprung von Philosophie und Demokratie in Ionien statt allein in Athen |
+| [力と交換様式](https://www.iwanami.co.jp/book/b612116.html) („Kräfte und Tauschweisen“) | 2022, [überarbeitet 2026](https://www.iwanami.co.jp/book/b10159289.html) | noch nicht | Woher die Macht kommt, die Geld, Staat und Gabe über uns haben. Die englische Ausgabe *Powers and Modes of Exchange* war für 2025 angekündigt und lag im November 2026 noch nicht vor ([Antipode](https://antipodeonline.org/wp-content/uploads/2026/11/Book-review_Wainwright-and-Hurtado-on-Kojin-Karatani.pdf)) |
+| [The End of Modern Literature](https://www.versobooks.com/products/3476-the-end-of-modern-literature) | 2005 | englisch 2026 | Sein Essay über den Bedeutungsverlust des Romans, mit Antworten von Fredric Jameson, Bruce Robbins und anderen |
 
-Karatanis radikalste Intervention betrifft die Grundstruktur der Geschichtschreibung. Während Marx die Frage nach der Produktionsweise (*mode of production*) zum Schlüssel der Geschichte machte — wonach Basis (Ökonomie) den Überbau (Kultur, Staat, Ideologie) bestimmt — kehrt Karatani die Priorität um:
+## Wie Menschen tauschen
 
-**Es sind nicht die Produktionsmittel, sondern die Tauschformen, die Geschichte treiben.**
+Der Marxismus sucht den Schlüssel zur Geschichte darin, wie Menschen produzieren. Staat, Nation und Religion bauen sich darüber auf. Karatani behält den Gedanken bei, dass alles auf einem wirtschaftlichen Grund steht, und legt darunter etwas anderes frei: wie Menschen miteinander tauschen. Auch Gehorsam gegen Schutz ist für ihn ein Tausch, auch das Geschenk, das ein Gegengeschenk erwartet, wie es der Ethnologe Marcel Mauss beschrieb ([Preisrede](https://berggruen.org/news/kojin-karatani-berggruen-prize-remarks)).
 
-Die vier Tauschweisen sind:
+| Tauschweise | Was getauscht wird | Was daraus entsteht | Im Alltag (unsere Beispiele) |
+|---|---|---|---|
+| **A** | Gabe gegen Gegengabe | die Sippe, das Dorf; heute Familie und Nation | Die Nachbarin hilft beim Umzug, im Herbst hilfst du ihr. |
+| **B** | Gehorsam gegen Schutz | der Staat | Steuern gegen Straßen, Gerichte und Polizei |
+| **C** | Geld gegen Ware | der Markt, das Kapital | Brötchen beim Bäcker, Lohn für Arbeit |
+| **D** | A kehrt wieder, ohne Zwang | bisher nie von Dauer | Noch keines. Am nächsten kommt vielleicht, wer einem Fremden hilft und selbst nur Nachteile davon hat. |
 
-### Mode A: Reziprozität und Gabe (Reciprocity)
-- Gabe und Gegengabe zwischen Gemeinschaften als soziales Band (Mauss' *Essai sur le don*)
-- Herrschend in den sesshaft gewordenen Clan- und Agrargemeinschaften, noch ohne Staat
-- Lebt in der Moderne fort: in der Familie, in Gemeinschaftsgefühlen und in der **Nation**, die er eine Notfall-Wiederherstellung der vom Markt nicht aufgelösten Agrargemeinschaft nennt; darum zeigt sich die Nation zuerst als Gefühl
+Keine der ersten drei ist harmlos. Die Gabe bindet und verpflichtet. Der Staat beginnt mit der Plünderung und wird erst zum Staat, wenn der Plünderer schützt und verteilt ([▶ 57:35](https://www.youtube.com/watch?v=X8suZQGC-tk&t=3455)). Und wer Geld hat, kann andere für sich arbeiten lassen, ohne je Gewalt anzuwenden; so entstehen Klassen ([▶ 59:57](https://www.youtube.com/watch?v=X8suZQGC-tk&t=3597)). In jeder Gesellschaft gibt es alle drei zugleich, es fragt sich nur, welche vorherrscht ([Interview, Oktober 2022](https://book.asahi.com/jinbun/article/14748689)). Älter als alle drei ist das Teilen: Solange Menschen umherzogen, konnten sie nichts horten und gaben weiter, was sie hatten. Der Tausch beginnt für Karatani erst mit der Sesshaftigkeit ([Folge 28](https://book.asahi.com/jinbun/article/15889756)).
 
-### Mode B: Herrschaft und Umverteilung (Plunder/Redistribution)
-- Ursprung des Staates: Wer plündert, muss umverteilen und schützen, um dauerhaft herrschen zu können
-- Ein Tausch von Unterwerfung gegen Schutz und öffentliche Güter, ohne Einverständnis, aber mit Gegenleistung
-- Strukturelle Ungleichheit: Herrscher und Beherrschte
-- Beispiele: antike Reiche, europäischer Feudalismus
+## Drei Ringe, die sich halten
 
-### Mode C: Warentausch und Kapitalismus (Commodity Exchange)
-- Äquivalenter Austausch (wenn auch unter Bedingungen von Ausbeutung)
-- Geld als universales Medium
-- Preisbildung durch Marktlogik
-- Kapitalakkumulation ohne Grenzen
-- Beispiele: moderner Kapitalismus, globale Finanzmarktwirtschaft
+Kapital, Nation und Staat sind für ihn getrennt entstanden und heute verschlungen wie Borromäische Ringe. *„Sie beruhen auf verschiedenen Prinzipien, aber hier sind sie so verbunden, dass sie einander ergänzen“* ([▶ 12:02](https://www.youtube.com/watch?v=X8suZQGC-tk&t=722)). Der Markt macht ungleich, die Nation ruft nach Gemeinschaft, der Staat verteilt um, und alles läuft weiter.
 
-### Mode D: Assoziation (Association/Post-Capitalist Reciprocity)
-- **Die Wiederkehr von Mode A auf höherer Ebene:** frei und gegenseitig zugleich, ohne die Herrschaft von B und ohne die Ungleichheit von C
-- Nicht Rückkehr zur Archaik, sondern bewusste Wiederherstellung von Gegenseitigkeit unter modernen Bedingungen
-- Existiert nie dauerhaft; wirkt als regulative Idee im Sinne Kants, politisch als Weltrepublik
-- Praktisch dachte er sie in Genossenschaften und lokalen Tauschringen und in Wahlverfahren mit einem letzten Losentscheid
+Darum scheitert in seinen Augen, wer nur einen Ring angreift. Überwinden ließen sie sich nur alle zusammen. Die Marxisten wollten das Kapital mit Hilfe des Staates abschaffen und rechneten damit, dass er danach von selbst verschwindet. Er wurde stärker denn je ([▶ 41:03](https://www.youtube.com/watch?v=X8suZQGC-tk&t=2463)). Mit der Nation kamen sie noch schlechter zurecht, weil sie sie für bloße Ideologie hielten. Karatani nennt sie die imaginäre Wiederherstellung der Dorfgemeinschaft, die der Markt aufgelöst hat. Deshalb zeige sie sich *„zuerst und vor allem als Gefühl“* ([▶ 57:23](https://www.youtube.com/watch?v=X8suZQGC-tk&t=3443)).
 
-**Das zentrale Argument:** 
+> [!question] Weitergedacht
+> Wenn die Nation das Heimweh nach einem Dorf ist, das es nicht mehr gibt: *Warum wurden in ihrem Namen so schreckliche Verbrechen begangen, und womit ließe sich dieses Heimweh stillen, ohne dass jemand draußen bleiben muss?*
 
-Kapital, Nation und Staat bilden eine **Triade**, einen Borromäischen Ring. Sie beruhen auf verschiedenen Prinzipien und sind getrennt entstanden, aber in der Moderne so verschränkt, dass sie einander ergänzen:
-- Das Kapital (C) erzeugt Ungleichheit
-- Die Nation (A) fordert Gleichheit und Gemeinschaft
-- Der Staat (B) gleicht über Steuern und Umverteilung aus
+## Tauschweise D: vom Machen zum Warten
 
-Wer nur einen Ring angreift, wird von den beiden anderen aufgefangen. Darum muss die Triade als Ganze überwunden werden, nicht nur der Kapitalismus (Marx), sondern auch Staat und Nation.
+Über die vierte spricht Karatani heute anders als früher. 2000 klang es, als könne man sie bauen. Das Programm von NAM setzte auf Genossenschaften, eine eigene Tauschwährung und Boykott, denn Arbeiter sind auch Kunden, und das Kapital braucht beide. Gewalt und den Griff nach der Staatsmacht lehnte die Bewegung ab: Man werde den Kapitalismus nicht zerstören, nur versuchen, ihn „leise sterben“ zu lassen. Über Posten sollte am Ende das Los entscheiden, damit sich keine Macht festsetzt ([Harootunian 2001](https://www.radicalphilosophy.com/commentary/out-of-japan)).
 
-## Isonomia vs. Platonismus: Eine andere Genealogie der Philosophie
+In Stanford beschreibt er D 2007 mit einem Begriff von Kant als regulative Idee: Sie hat nie Bestand gehabt und hört doch nicht auf zu wirken ([▶ 21:10](https://www.youtube.com/watch?v=X8suZQGC-tk&t=1270)). Es wäre ein Tausch, der *„frei und gegenseitig zugleich“* ist ([▶ 61:45](https://www.youtube.com/watch?v=X8suZQGC-tk&t=3705)). In *The Structure of World History* denkt er sie bis zur Weltrepublik weiter, mit Kant ([Folge 29](https://book.asahi.com/jinbun/article/15962003)).
 
-Eine der provozierendsten Thesen Karatanis betrifft die Ursprünge der Philosophie:
+Viele Leser verstanden das als Ziel, auf das man hinarbeiten kann. In seiner Preisrede von 2023 nimmt er das auf sich:
 
-**Die Philosophie beginnt für Karatani nicht in Athen, sondern in Ionien.**
+> „D lässt sich nicht durch unseren Willen verwirklichen. Damit sage ich nicht, dass die Leser meine Bücher falsch lesen. Die Art, wie ich schreibe, oder eher, wie ich denke, ist fehlerhaft. Dieses Problem hat mich die letzten zehn Jahre geplagt.“
+> — Kojin Karatani, [Preisrede in Tokio, April 2023](https://berggruen.org/news/kojin-karatani-berggruen-prize-remarks)
 
-- In den ionischen Kolonien herrschte *isonomia*, Nicht-Herrschaft: Gleichheit ohne Herrscher und ohne Klassenspaltung, getragen von der Freiheit, fortzuziehen. Sie steht der Tauschweise D näher als die athenische Demokratie mit ihrem Imperialismus, ihrer Sklaverei und ihren Ausschlüssen.
-- Die ionische Naturphilosophie dachte eine Welt, deren Materie sich selbst bewegt, ohne göttliche Herrschaft über sie. Die frühen Denker von Heraklit bis Pythagoras liest er als untrennbar mit dieser *isonomia* verbunden, Sokrates als den letzten, der ihr utopisches Potenzial philosophisch zu leben versuchte.
-- **Platon** wandte sich gegen diese Tradition: Nach der Hinrichtung des Sokrates (399 v. Chr.) verwarf er die Demokratie Athens und setzte an ihre Stelle die Herrschaft der Philosophen und eine Metaphysik, in der die Seele über die Materie herrscht.
+Sein Buch von 2022 ist die Antwort darauf: D komme „von anderswo“, ungerufen, so wie ihn der Preis überrascht habe. Zwei Jahre später sagt er, dass D nicht machbar sei, habe er immer vertreten. Nur wie stark Staat und Kapital sind, habe er früher unterschätzt. Einen wissenschaftlichen Beleg, dass D kommt, könne es nicht geben, räumt er ein, aber bloßes Wunschdenken sei es auch nicht ([Folge 29](https://book.asahi.com/jinbun/article/15962003)). Tun kann man trotzdem etwas: die Gabe pflegen, im Kleinen, zum Beispiel in Genossenschaften. Nur dürfe man nicht glauben, A bringe D hervor ([Interview, Oktober 2022](https://book.asahi.com/jinbun/article/14748689)).
 
-Karatani liest Platons *Politeia* darum als antidemokratische Antwort auf die Hinrichtung des Sokrates.
+2026 verschiebt er das Gewicht noch einmal, von D zu A, der alten Gegenseitigkeit. In Zeiten der Weltkriege seien Staat und Kapital so stark, dass sie jeden zerdrücken, der sich ihnen frontal entgegenstellt. D als Banner gegen die Macht zu tragen könne manchmal wirken, jetzt aber sei A an der Reihe. Und wer sich für den Vertreter von D halte, neige dazu, andere zu zwingen. A kann beides, sich Staat und Markt unterordnen oder über sie hinausweisen. Dass Menschen anderen helfen, auch wenn sie dabei verlieren, sei gar nicht selten, sagt er. Dahinter vermutet er die Kraft von D, die alle berührt und unter Kapital und Staat nur kaum zu sehen ist ([Interview, 25.05.2026](https://book.asahi.com/jinbun/article/16562765)).
 
-## Transkritik: Eine neue Lese-Methode
+> [!question] Weitergedacht
+> Eine Hoffnung, die man nicht herbeiführen kann, schützt vor Fanatismus. *Schützt sie auch die, die von der Welt, wie sie ist, am besten leben?*
 
-Karatani entwickelt eine Methode namens **"Transcritique"**, die Kant und Marx nicht als Gegner, sondern als gegenseitige Erklärer behandelt:
+## Ionien: Gleichheit, weil man gehen konnte
 
-- **Die starke Parallaxe:** Kant blickt weder vom eigenen Standpunkt noch von dem der anderen, sondern auf die Wirklichkeit, die sich in der Differenz der Standpunkte zeigt. Seine Kritik nimmt die Form der Antinomie an.
-- **Marx durch Kant:** Dieselbe Bewegung findet Karatani im *Kapital*: Der Wert muss in der Produktion entstehen und zugleich in der Zirkulation, eine Antinomie im Kantischen Sinn. Aus ihr gewinnt er den Ausgang zu einer neuen Tauschweise.
+Die Philosophie beginnt für Karatani an der Küste der heutigen Türkei, in den griechischen Städten Ioniens. Wer dorthin gezogen war, hatte Sippe und Herkunft hinter sich gelassen. Wem es nicht passte, der konnte weiterziehen, und solange Land da war, musste niemand für einen Großgrundbesitzer arbeiten ([Andersen 2023](https://doi.org/10.7202/1108419ar), Rezension). So entstand nach seiner Lesart *isonomia*, die er mit „Nicht-Herrschaft“ übersetzt: Gleichheit, die aus der Freiheit kommt. Athens Demokratie dagegen ist für ihn Herrschaft der Mehrheit, die von Sklaven und Ausgeschlossenen lebte ([Antipode](https://antipodeonline.org/wp-content/uploads/2026/11/Book-review_Wainwright-and-Hurtado-on-Kojin-Karatani.pdf)).
 
-Diese Methode ist nicht Synthese, sondern **wechselseitige Kritik**: Jeder Denker relativiert den anderen, ohne einen Sieger zu erklären.
+Dazu gehört eine Naturphilosophie, in der sich die Materie selbst bewegt und kein Gott sie lenkt. Heraklit, Parmenides und Sokrates zählt Karatani zu den Erben dieses Denkens, Pythagoras, Platon und Aristoteles zu denen, die sich davon abwandten ([Andersen 2023](https://doi.org/10.7202/1108419ar)). Sokrates sei der Letzte gewesen, der ionisches Denken in die Politik zurückholen wollte; Platon habe nach dessen Hinrichtung die Herrschaft der Philosophen entworfen ([Noema](https://www.noemamag.com/japanese-philosopher-kojin-karatani-awarded-the-2022-berggruen-prize/)).
 
-## Praktische Philosophie: Associationism
+Hier geraten zwei seiner Sätze aneinander. In *Isonomia and the Origins of Philosophy* (japanisch 2012) nennt er Ionien selbst Tauschweise D, also etwas, das es gab. 2023 sagt er, D sei noch nie verwirklicht worden ([Crisis & Critique](https://www.crisiscritique.org/storage/app/media/2023-05-18/interview-with-kojin-karatani.pdf)). Vielleicht hilft ein Satz von 2026, in dem Ionien allerdings nicht vorkommt: Bewegungen, die D ahnen lassen, habe es immer wieder gegeben, im frühen Christentum, im Sozialismus, nur hätten sie nicht gehalten ([Interview](https://book.asahi.com/jinbun/article/16562765)).
 
-Im Jahr 2000 versuchte Karatani, seine Theorie zu konkretisieren, und gründete mit anderen das **New Associationist Movement** (NAM). Seine Grundsätze:
+## Transkritik: sehen, was zwischen zwei Blicken liegt
 
-- **Konsumentenmacht:** Arbeiter sind zugleich Konsumenten; als solche können sie über Kauf und Boykott dort ansetzen, wo das Kapital seinen Mehrwert erst realisiert
-- **Genossenschaften und lokale Tauschringe** (LETS) mit eigener, nicht marktgängiger Währung
-- **Gewaltfrei und ohne Griff nach der Staatsmacht:** das Kapital nicht zerschlagen, sondern „leise sterben lassen“
-- **Wahl mit Losentscheid am Ende**, damit sich keine Macht verfestigt
+Wer sich im Spiegel kennt, erschrickt vor dem eigenen Foto, und die Stimme auf dem Band klingt fremd. An solchen Erfahrungen erklärt Karatani, was er bei Kant findet: Wirklichkeit zeigt sich im Abstand zwischen dem eigenen Blick und dem der anderen. Er nennt das Parallaxe, nach den zwei Augen, die erst gemeinsam Tiefe sehen ([Folge 24](https://book.asahi.com/jinbun/article/15662508)).
 
-Dies nennt er **„Associationism“**, mit Methoden, die weder dem Sozialismus noch dem Anarchismus allein gehören, aber aus beiden stammen.
+So liest er Kant und Marx aneinander, ohne einen Sieger zu bestimmen. Auch im *Kapital* entdeckt er einen Widerspruch, den man aushalten muss: Der Wert einer Ware entsteht in der Produktion, und er entsteht erst, wenn jemand sie kauft ([Žižek 2004](https://newleftreview.org/issues/ii25/articles/slavoj-zizek-the-parallax-view)).
 
-## Kernthesen (Zusammenfassung)
+## Wer ihn liest, und wer widerspricht
 
-1. **Tauschformen, nicht Produktionsweisen** bestimmen die Geschichte
-2. **Kapital, Nation und Staat sind verschlungen** — nur zusammen zu überwinden
-3. **Isonomia ist das politische Ideal**, nicht die athenische Demokratie
-4. **Sokrates als letzter Erbe der ionischen Linie**, Platon sein Gegner
-5. **Transkritik** als Methode: Kant und Marx gegenseitig lesen
-6. **Mode D (Assoziation)** ist der Horizont, regulative Idee statt Endzustand
+Der slowenische Philosoph Slavoj Žižek nannte *Transcritique* 2004 einen der originellsten Versuche dieser Zeit, der Opposition gegen das Kapital neue Grundlagen zu geben ([Žižek 2004](https://newleftreview.org/issues/ii25/articles/slavoj-zizek-the-parallax-view)). Karatani glaubt, dass das Buch erst durch diese Besprechung viele Leser fand ([Folge 24](https://book.asahi.com/jinbun/article/15662508)).
 
-## Politische / ideologische Einordnung
+**Der Einwand der Marxisten.** Elena Louisa Lange vom Asien-Orient-Institut der Universität Zürich hält Karatanis Marx-Lektüre für ein schweres Missverständnis. Wer den Kapitalismus vom Tausch her erklärt, verliere aus dem Blick, wo der Gewinn herkommt, nämlich aus der Arbeit, und damit die Ausbeutung. Karatani setzt auf die Macht der Käufer: Das Kapital könne Menschen zur Arbeit zwingen, zum Kaufen nicht. Als ob niemand essen müsste, entgegnet sie ([Lange 2015](https://doi.org/10.1163/1569206X-12341425), Rezensionsaufsatz).
 
-Karatani ist **kein konventioneller Marxist**, obgleich Marx zentral für sein Denken ist. Stattdessen:
+**Der Einwand der Historiker.** Der Philosoph Grant Andersen, der das Buch über Ionien empfiehlt, rechnet damit, dass Althistoriker viele Schlüsse über die ionische Gesellschaft für zu spekulativ halten ([Andersen 2023](https://doi.org/10.7202/1108419ar)). Bei Herodot kommt das Wort *isonomia* in Ionien zweimal vor, beide Male aus dem Mund oder der Hand eines Machthabers, und beide Male hält es nicht ([Schlosser 2016](https://research-bulletin.chs.harvard.edu/2017/04/17/herodotean-democracies/)). Aristagoras von Milet gab seine Herrschaft nur zum Schein ab, um die Bürger für den Aufstand gegen Persien zu gewinnen ([Herodot 5,37](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0126%3Abook%3D5%3Achapter%3D37)). Eine lange gelebte Ordnung belegt das nicht, es schließt sie auch nicht aus (unsere Einschätzung).
 
-- **Anti-Staatssozialist:** Der Marxismus wollte das Kapital mit Staatsmacht brechen und wurde selbst zur Staatsmacht; der Realsozialismus stärkte die Tauschweise B
-- **Post-Marxist:** Verwendet Marx, um Marx zu überwinden
-- **Anti-nationalistisch:** Die Nation ist für ihn ein Teil der Triade, nicht ihr Gegenmittel
-- **Philosophisch parteiisch:** Seine Philosophiegeschichte ist eine **Parteinahme für die ionische Linie und Sokrates gegen Platon**
+**Und die Größe.** Brendan Harvey fragt, was die ionische Freiheit, fortzugehen, in einer so eng verflochtenen Welt noch heißen kann, und erinnert daran, dass Ionien aus Kolonien bestand ([Harvey 2019](https://marxandphilosophy.org.uk/reviews/17019_isonomia-and-the-origins-of-philosophy-by-kojin-karatani-reviewed-by-brendan-harvey/), Rezension).
+
+## Wo er politisch steht
+
+Karatani denkt mit Marx und sagt zugleich: *„Ein Marxist im üblichen Sinn bin ich nicht.“* Die Lehre von den Produktionsweisen habe er nie vertreten, ihm gehe es um *Das Kapital* ([Folge 26](https://book.asahi.com/jinbun/article/15756518)). Die Russische Revolution und Mao habe er nie gut gefunden ([Folge 23](https://book.asahi.com/jinbun/article/15617747)). Vom Anarchismus trennt ihn, dass der die Verflechtung von Kapital, Nation und Staat unterschätze ([Folge 25](https://book.asahi.com/jinbun/article/15708811)). Der Sozialdemokratie hält er vor, Staat und Kapital gar nicht mehr infrage zu stellen und in der Krise in Nationalismus und Ausgrenzung zu kippen ([Folge 26](https://book.asahi.com/jinbun/article/15756518)). Den Artikel 9 der japanischen Verfassung, der dem Land den Krieg verbietet, liest er seit dem Golfkrieg mit Kants Entwurf *Zum ewigen Frieden* ([▶ 8:12](https://www.youtube.com/watch?v=X8suZQGC-tk&t=492)).
 
 ## Verbindungen zu anderen Denkern
 
-- [[DenkerVita/Karl Marx]] — Sein Hauptgesprächspartner, gegen sich selbst gelesen. Marx hielt Staat und Nation für Überbau, der mit dem Kapital verschwinden werde; Karatani zeigt sie als eigene Tauschweisen, Plünderung und Umverteilung (B) und Gegenseitigkeit (A), und erklärt damit, warum Revolutionen, die nur das Kapital angriffen, den Staat stärkten.
-- [[DenkerVita/Immanuel Kant]] — Der Pate der *Transkritik* und der Weltrepublik. Karatani liest Kant und Marx wechselseitig, ohne einen Sieger zu erklären, und übernimmt den *Ewigen Frieden* als regulative Idee: Tauschweise D existiert nie dauerhaft und wirkt gerade deshalb als Horizont.
-- [[DenkerVita/Georg Wilhelm Friedrich Hegel]] — Der Gegenspieler. Hegel erfasste in der Rechtsphilosophie bürgerliche Gesellschaft (das Kapital), Nation und Staat als aufeinander verwiesene Sphären mit eigener Logik und erklärte ihre Verbindung zum Ziel der Geschichte; Karatani sieht darin den Borromäischen Ring aus Kapital, Nation und Staat, den es zu lösen gilt. Recht gibt er Hegel nur empirisch: Ohne Macht gibt es kein internationales Recht.
-- [[DenkerVita/Carel van Schaik]] — Fast dieselbe Sündenfall-Erzählung, anthropologisch statt ökonomisch: Bei van Schaik bringt die Sesshaftigkeit Herrschaft und Ungleichheit, bei Karatani entsteht der Staat aus Plünderung. An einer Stelle verschieben sie sich. Van Schaiks Gleichheit reicht noch bis zu den allerfrühesten Landwirten mit gemeinsamen Vorräten und zerbricht erst mit dem Besitz, Karatanis Gegenseitigkeit lebt gerade in der Agrargemeinschaft fort und kehrt als Gefühl der Nation zurück.
-- [[DenkerVita/Tilo Wesche]] — Wesche zeigt, wie das Kolonialrecht gemeinschaftliches, nicht kodifiziertes Eigentum als herrenlos las und es sich aneignete. Karatanis Tauschweisen geben dem eine Struktur: Eine Ordnung des Warentauschs erklärt ihren eigenen Rahmen für universal und macht andere Tauschweisen unsichtbar.
-- [[DenkerVita/Clara Mattei]] — Mattei belegt an der Austeritätspolitik nach 1920, was Karatani strukturell behauptet: Staat und Kapital stützen einander, sobald eine Arbeiterbewegung eine andere Ordnung verlangt. Ihr Ausweg sind Räte und partizipative Haushalte; Karatanis Tauschweise D bleibt ein Horizont.
-- [[DenkerVita/Ardalan Ibrahim]] — Beide lesen Platon als Beginn des antidemokratischen Rückschlags. In *Transcritique* sieht Karatani das Herz der attischen Demokratie im Los, weil es Kontingenz in das Machtzentrum bringt; alle Ämter zu losen hält er aber für unrealistisch und schlägt nur vor, das wichtigste Amt unter drei Gewählten auszulosen ([Auszug](https://equalitybylot.com/2011/06/30/karatani-on-sortition/)). Ibrahim geht den ganzen Weg.
-- [[DenkerVita/Silvia Rivera Cusicanqui]] — Ihre Gemeinschaften aus Aymara-Gegenseitigkeit und ihr Misstrauen gegen jeden Staat, auch einen indigenen, sind ein gelebter Versuch dessen, was Karatani Assoziation nennt. Offen bleibt, ob das über die Größe einer Versammlung hinaus trägt.
-
+- [[DenkerVita/Karl Marx]] — Sein Hauptgesprächspartner. Marx habe Staat und Nation für einen Überbau gehalten, der mit dem Kapital verschwindet, so liest ihn Karatani ([▶ 52:11](https://www.youtube.com/watch?v=X8suZQGC-tk&t=3131)). Er gibt beiden eine eigene Tauschweise und erklärt damit, warum Revolutionen, die nur das Kapital angriffen, den Staat stärkten.
+- [[DenkerVita/Immanuel Kant]] — Von ihm hat Karatani die Parallaxe, die regulative Idee und die Weltrepublik. In Kants Friedensschrift liest er einen Plan, die Staaten zu überwinden: Feindschaft zwischen ihnen endet erst, wenn es sie nicht mehr gibt ([Interview, November 2014](https://archive.org/details/platypusreview_issue71_111814)).
+- [[DenkerVita/Georg Wilhelm Friedrich Hegel]] — Hegel sah Markt, Nation und Staat schon als Dreiheit, und Karatani rechnet ihm das hoch an. Er widerspricht ihm, wo Hegel darin das Ziel der Geschichte sieht und Kants Friedensbund einen kindlichen Traum nennt, weil das Recht zwischen Staaten eine Vormacht brauche ([▶ 45:46](https://www.youtube.com/watch?v=X8suZQGC-tk&t=2746)). Kants Bund stütze sich auf eine andere Kraft, hält er dagegen, auf die der Gabe ([Interview, November 2014](https://archive.org/details/platypusreview_issue71_111814)).
+- [[DenkerVita/Slavoj Zizek|Slavoj Žižek]] — Er übernahm von Karatani den Begriff der Parallaxe und machte 2006 ein eigenes Buch daraus.
+- [[DenkerVita/David Graeber|David Graeber]] — 2003 schrieb der noch wenig bekannte Anthropologe eine Mail, weil *Transcritique* ihn begeistert hatte, und daraus wurde eine Freundschaft. Beide seien von Marx gekommen und hätten eine Schwäche für den Anarchismus gehabt, erzählt Karatani. Als Yale Graeber nicht behalten wollte, unterschrieb er die Petition für ihn ([Folge 27](https://book.asahi.com/jinbun/article/15829940)).
+- [[DenkerVita/Carel van Schaik]] — Auch der Anthropologe sieht den Bruch in der Sesshaftigkeit: Vorher wurde geteilt, danach kamen Besitz, Ungleichheit und Herrschaft. Bei Karatani beginnt an derselben Stelle der Tausch. Den Staat erklären sie verschieden, van Schaik aus dem Eigentum, Karatani aus der Plünderung. Die Gegenüberstellung ist unsere.
+- [[DenkerVita/Ardalan Ibrahim]] — Beide sehen in Platon einen Gegner der Demokratie. In *Transcritique* hält Karatani das Los für den Kern der athenischen, weil es den Zufall ins Zentrum der Macht holt. Alle Ämter zu losen sei unrealistisch, er schlägt vor, das wichtigste unter drei Gewählten auszulosen ([Auszug](https://equalitybylot.com/2011/06/30/karatani-on-sortition/)). Ibrahim geht viel weiter.
+- [[DenkerVita/Clara Mattei]] — Sie zeigt an der Austeritätspolitik nach dem Ersten Weltkrieg, wie Staat und Kapital zusammenrücken, sobald Arbeiter eine andere Ordnung verlangen. Mit Karatani gelesen, sieht man zwei Ringe, die sich halten (unsere Brücke). Mattei setzt auf Räte und Bürgerhaushalte, Karatani auf das Kleine und das Warten.
+- [[DenkerVita/Tilo Wesche]] — Das Kolonialrecht erklärte gemeinschaftliches Eigentum für herrenlos und nahm es sich, zeigt Wesche. Mit Karatani lässt sich fragen, ob hier eine Tauschweise die anderen nicht mehr sehen konnte (unsere Brücke).
+- [[DenkerVita/Silvia Rivera Cusicanqui]] — Sie sucht Gemeinschaften aus der Gegenseitigkeit der Aymara und misstraut jedem Staat, auch dem, der sich indigen nennt. Das kommt dem nahe, was Karatani heute über A sagt (unsere Einordnung).
 - [[DenkerVita/Yasuo Deguchi|Yasuo Deguchi]] — Deguchi sucht das Selbst im Wir; mit Karatani lässt sich fragen, wem ein Wir dient (unsere Einordnung).
 
 ## Empfehlenswerte Videos & Vorträge
 
-- [Kojin Karatani, Lecture 1.1 — Beyond the Trinity](https://www.youtube.com/watch?v=OqPCs416b7E) — Vortrag an der Stanford University (Oktober 2007); Einführung in die Triade aus Kapital, Nation und Staat
-- [Kojin Karatani, Lecture Series Playlist](https://www.youtube.com/playlist?list=PLDAA32E2B6851CF57) — die ganze Stanford-Vortragsreihe
-- [Berggruen Prize Announcement Video](https://www.youtube.com/watch?v=dSdfmqZK3rc) — Offizielle Ankündigung des Berggruen Prize (2022)
-- [NOEMA Magazine zum Berggruen Prize](https://www.noemamag.com/japanese-philosopher-kojin-karatani-awarded-the-2022-berggruen-prize/) — Schriftliches Porträt mit ausführlicher Kontextualisierung seiner Theorie
+- [Beyond the Trinity of Capital, Nation and State, Lecture 1](https://www.youtube.com/watch?v=X8suZQGC-tk) — Stanford, Oktober 2007, Englisch, 63 Minuten am Stück. Alle Zeitmarken auf dieser Seite führen in diesen Vortrag, er spricht ab [▶ 3:59](https://www.youtube.com/watch?v=X8suZQGC-tk&t=239), die vier Tauschweisen erklärt er ab [▶ 54:30](https://www.youtube.com/watch?v=X8suZQGC-tk&t=3270).
+- [Lecture 2](https://www.youtube.com/playlist?list=PLDAA32E2B6851CF57) — die Fortsetzung, in neun kurzen Teilen.
+- [Kojin Karatani: 2022 Berggruen Prize Laureate](https://www.youtube.com/watch?v=dSdfmqZK3rc) — drei Minuten, Japanisch, über die Kraft, die vom Tausch ausgeht.
+- [Preisrede in Tokio, April 2023](https://berggruen.org/news/kojin-karatani-berggruen-prize-remarks) — zum Lesen, Englisch, der kürzeste Einstieg in sein Denken aus erster Hand.
 
 ## Gedankenwelten-Notes
 
@@ -160,10 +154,13 @@ Karatani ist **kein konventioneller Marxist**, obgleich Marx zentral für sein D
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte
-> - Wenn die Tauschformen (nicht Produktionsweisen) Geschichte treiben — was sind dann die Bedingungen, unter denen Menschen kollektiv von Mode C zu Mode D übergehen können, ohne in Mode B (Herrschaft) zu verfallen?
-> - Karatani sagt, dass "Nation" eine mythische Einheit schafft, die den Kapitalismus "bändigt" — aber hat diese mythische Einheit nicht selbst die schlimmsten Grausamkeiten der Moderne (Imperialismus, Genozid, Faschismus) ermöglicht?
-> - Die ionischen Städte waren klein. Ist Mode D überhaupt für Gesellschaften von 100 Millionen Menschen machbar, oder ist es ein unbewusster utopischer Traum?
-> - Karatani kritisiert Platon, weil er hierarchische Metaphysik (Seele herrscht über Materie) propagierte — aber liest er damit nicht selbst eine moderne, sozialistische Philosophie in die Antike hinein?
+> - Karatani sagt, man könne D nicht herbeiführen, nur die Gabe pflegen und warten. *Woran würde man merken, dass sie gekommen ist?*
+> - Die Gabe bindet, und wer nicht mithält, gehört bald nicht mehr dazu. *Wie viel Gegenseitigkeit verträgt die Freiheit?*
+> - Ionien war frei, solange Land da war, auf das man ausweichen konnte. *Was könnte heute das Weggehen ersetzen, wo es kein leeres Land mehr gibt?*
+> - Seine Bewegung zerbrach an wenigen, die laut stritten, während die Stillen weiterarbeiteten. *Wer fehlt in den Runden, in denen du gerade mitredest?*
+
+> [!note] Korrigiert am 30.12.2026
+> Tauschweise D stand hier als „bewusste Wiederherstellung“ der Gegenseitigkeit; Karatani sagt ausdrücklich, sie lasse sich nicht durch Willen herstellen. NAM war beschrieben, als bestünde es noch, es löste sich Ende 2002 auf. Zur Demonstration gegen die Atomkraft ging er schon im April 2011, nicht erst im Juni. Pythagoras zählt er nicht zu den Erben Ioniens. Und dass die Nation eine „mythische Einheit“ schaffe, die den Markt zügelt, schrieb Nathan Gardels, der Chefredakteur von *Noema*, über ihn; wir hatten es Karatani in den Mund gelegt. Beim Nachhören zeigte sich außerdem, dass uns die automatischen Untertitel getäuscht hatten: Die Nation nennt er eine „imaginäre“ Wiederherstellung der vom Markt aufgelösten Dorfgemeinschaft, nicht eine „Notfall-Wiederherstellung“ der nicht aufgelösten. Aus Hegels Einwand gegen Kant, ohne Vormacht gebe es kein Völkerrecht, hatten wir eine Zustimmung Karatanis gemacht. Neu sind die Biografie mit Quellen, seine eigenen Worte und die Gegenstimmen.
 
 > [!note] Korrigiert am 29.10.2026
 > Hier stand, Karatani habe nach Fukushima (2011) seine Assoziations-Bewegung gegründet; das New Associationist Movement entstand schon 2000, nach Fukushima ging er mit gegen die Atomkraft auf die Straße. Tauschweise A war mit nomadischen Gesellschaften, der *isonomia* und den ionischen Städten verbunden; bei Karatani gehört A zur Agrargemeinschaft und lebt in der Nation fort, die *isonomia* steht D näher. Auch die Triade war falsch beschrieben (Kapital, Nation und Staat sind für ihn getrennt entstanden und erst in der Moderne verschränkt). Gestrichen sind unbelegte Zuspitzungen (2.400 Jahre Platon als Krise der Demokratie, Nähe zu Daoismus und Buddhismus, „Japan und der Westen strukturell verwandt“).

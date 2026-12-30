@@ -247,7 +247,7 @@ Dieselbe Frage im Fernsehstudio, ohne Philosophie. Frank Sieren hört in Chinas 
 
 ### → [[Denker/Kojin Karatani — Tauschformen und die Ueberwindung der Triade#Kant gegen Hegel: Weltrepublik als regulative Idee|Kojin Karatani — Kant gegen Hegel]]
 
-Der japanische Philosoph geht dieselbe Schwierigkeit von der anderen Seite an. Hegel habe recht, ohne Macht kein Recht zwischen Staaten, und Kants Weltrepublik bleibe trotzdem nötig, gerade weil es sie nie ganz geben wird. Zhao besteht dagegen darauf, dass seine Ordnung erreichbar sei; einen Ort zwischen Utopie und Wirklichkeit nennt er im Vortrag *contopia*.
+Der japanische Philosoph geht dieselbe Schwierigkeit von der anderen Seite an. Gegen Hegels Einwand, ohne Vormacht gebe es kein Recht zwischen Staaten, hält er an Kants Weltrepublik fest, als leitende Idee, die es nie ganz geben wird. Zhao besteht dagegen darauf, dass seine Ordnung erreichbar sei; einen Ort zwischen Utopie und Wirklichkeit nennt er im Vortrag *contopia*.
 
 ### → [[Denker/Walther Ziegler — Habermas in 60 Minuten|Habermas in 60 Minuten]]
 
