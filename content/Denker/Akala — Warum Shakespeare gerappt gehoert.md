@@ -278,7 +278,7 @@ Onos „unentdeckte Ramanujans" und Akalas Vierzehnjähriger, der nie jemanden w
 
 ### → [[Lukas Baerfuss — Die Fesseln der eigenen Herkunft]]
 
-Bärfuss sagt, wer keine Ahnengalerie habe, besitze dafür lebendige Erinnerung — Akala führt die Berufsgruppe vor, die genau das war: die Griots. Und wo Bärfuss beim Ehrendoktor nicht weiß, ob man das auf die Visitenkarte druckt, beschreibt Akala dieselbe Habitus-Grenze eine Etage früher: den Dreizehnjährigen, dem niemand die Rolle zeigt, die Bärfuss später nicht zu tragen weiß.
+Bärfuss sagt, wer keine Ahnengalerie habe, besitze dafür lebendige Erinnerung — Akala führt die Berufsgruppe vor, die genau das war: die Griots. Und wo Bärfuss beim Ehrendoktor nicht weiß, ob man das auf die Visitenkarte druckt, beschreibt Akala eine verwandte Grenze eine Etage früher, so unsere Lesart: den Jugendlichen, der nie jemanden wie sich als Hüter von Wissen sieht.
 
 ### → [[Arlie Hochschild — Stolen Pride]]
 

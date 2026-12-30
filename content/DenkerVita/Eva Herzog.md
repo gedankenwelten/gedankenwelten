@@ -97,7 +97,7 @@ Eva Herzog ist Mitglied der Sozialdemokratischen Partei der Schweiz und gehört 
 
 - [[DenkerVita/Angela Merkel|Angela Merkel]] — Herzog stellt sich das Verhandeln mit jedem Land einzeln „viel komplizierter“ vor und will einen geregelten Streit statt Willkür; Merkel sagt in [[Angela Merkel — Trotz allem Hoffnung Europa]] über ihr eigenes Absetzen von den Partnern 2003: „Das macht man nicht … weil morgen ist man selber dran“ (die Verbindung zu Herzog ist unsere; Merkel spricht über die EU-Staaten).
 - [[DenkerVita/Herfried Münkler|Herfried Münkler]] — Herzogs Formel, ohne Mitgliedschaft nicht mitbestimmen, aber mitreden, trifft auf Münklers Europa mit Führungsgruppe und Mitgliedern ohne Vetorecht, in dem auch manche Mitglieder nur noch mitreden würden (unsere Einordnung).
-- [[DenkerVita/Lukas Baerfuss|Lukas Bärfuss]] — Herzogs Satz, man tue so, als habe die Schweiz ihren Wohlstand allein geschaffen, liegt nahe bei Bärfuss' Befund, die Schweiz lebe von einer Erzählung, in der Wohlstand und Neutralität als Alibi dienen; Bärfuss meint vor allem die verdrängte Mitschuld, Herzog die Abhängigkeit von Europa (unsere Lesart).
+- [[DenkerVita/Lukas Baerfuss|Lukas Bärfuss]] — Herzogs Satz, man tue so, als habe die Schweiz ihren Wohlstand allein geschaffen, liegt nahe bei Bärfuss' Essay von 2025, wonach das Land wirtschaftlich auf Gedeih und Verderb von den USA abhänge ([SRF](https://www.srf.ch/kultur/gesellschaft-religion/kritik-an-schweizer-politik-lukas-baerfuss-die-schweiz-ist-ein-vasallenstaat-der-usa)); Herzog meint die Verflechtung mit Europa (unsere Lesart).
 
 ---
 

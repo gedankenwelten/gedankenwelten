@@ -46,6 +46,30 @@ Die Gedankenwelten (luc)
 
 > → *84 weitere in* [[Zeitgeist]]
 
+### Denker
+
+> **30.12.** — [[Denker/Lukas Baerfuss — Die Fesseln der eigenen Herkunft|Lukas Bärfuss — Die Fesseln der eigenen Herkunft]]
+>
+> Mit 16 lebte Lukas Bärfuss auf der Straße, 2019 bekam er den Büchner-Preis. Ein Beweis will er nicht sein: Er habe viel Glück gehabt, und einen Schweizer Pass.
+
+> **29.12.** — [[Denker/Clare Carlisle — Spinozas Religion|Clare Carlisle — Spinozas Religion]]
+>
+> Glaubst du an Gott? Clare Carlisle kann darauf weder Ja noch Nein sagen, und mit Spinoza erklärt sie, warum die Frage falsch gestellt ist.
+
+> **29.12.** — [[Denker/Benedict Anderson — Rizal und die Abkuerzung durch die Zeit|Benedict Anderson — Rizal und die Abkürzung durch die Zeit]]
+>
+> Im 19. Jahrhundert wurde aus dem Fremden der Zurückgebliebene, und der Telegraf zwang die Welt in eine einzige Zeit. Benedict Anderson liest José Rizal als einen, der die Abkürzung suchte, und zeigt, wie seine Romane die Zukunft in der Vergangenheitsform erzählen.
+
+> **29.12.** — [[Denker/Yuval Noah Harari und Simon Whitesman — Was ist wirklich|Yuval Noah Harari und Simon Whitesman — Was ist wirklich?]]
+>
+> Zehn Sekunden hielt er es beim eigenen Atem aus. 26 Jahre später fragt Yuval Noah Harari, ob uns das Meditieren eine Maschine lehren kann, die nicht weiß, was Leiden ist.
+
+> **29.12.** — [[Denker/John Maynard Keynes — Das Alte loswerden|John Maynard Keynes — Das Alte loswerden]]
+>
+> Das Neue sei leicht, schrieb John Maynard Keynes, schwer sei es, das Alte loszuwerden. Über einen Ökonomen, der die Arbeitslosigkeit erklärte und selbst zu einer alten Idee wurde.
+
+> → *39 weitere in* [[Denker]]
+
 ### Geistesblitz
 
 > **30.12.** — [[Geistesblitz/Maren Urner — Radikal hoffnungsvoll|Maren Urner — Radikal hoffnungsvoll: Denn unser Hirn gibt niemals auf]]
@@ -123,30 +147,6 @@ Die Gedankenwelten (luc)
 > **30.12.** — [[GoodNews/Good News - Gute Nachrichten September 2026|Good News — Gute Nachrichten September 2026]]
 >
 > Milliarden gepflanzte Bäume, und wie viele stehen noch? Elf gute Meldungen, die meisten davon langsame Kurven, und eine Frage, die ausgerechnet die Werbung stellt.
-
-### Denker
-
-> **29.12.** — [[Denker/Clare Carlisle — Spinozas Religion|Clare Carlisle — Spinozas Religion]]
->
-> Glaubst du an Gott? Clare Carlisle kann darauf weder Ja noch Nein sagen, und mit Spinoza erklärt sie, warum die Frage falsch gestellt ist.
-
-> **29.12.** — [[Denker/Benedict Anderson — Rizal und die Abkuerzung durch die Zeit|Benedict Anderson — Rizal und die Abkürzung durch die Zeit]]
->
-> Im 19. Jahrhundert wurde aus dem Fremden der Zurückgebliebene, und der Telegraf zwang die Welt in eine einzige Zeit. Benedict Anderson liest José Rizal als einen, der die Abkürzung suchte, und zeigt, wie seine Romane die Zukunft in der Vergangenheitsform erzählen.
-
-> **29.12.** — [[Denker/Yuval Noah Harari und Simon Whitesman — Was ist wirklich|Yuval Noah Harari und Simon Whitesman — Was ist wirklich?]]
->
-> Zehn Sekunden hielt er es beim eigenen Atem aus. 26 Jahre später fragt Yuval Noah Harari, ob uns das Meditieren eine Maschine lehren kann, die nicht weiß, was Leiden ist.
-
-> **29.12.** — [[Denker/John Maynard Keynes — Das Alte loswerden|John Maynard Keynes — Das Alte loswerden]]
->
-> Das Neue sei leicht, schrieb John Maynard Keynes, schwer sei es, das Alte loszuwerden. Über einen Ökonomen, der die Arbeitslosigkeit erklärte und selbst zu einer alten Idee wurde.
-
-> **28.12.** — [[Denker/Erich Fromm — Im Namen des Lebens|Erich Fromm — Im Namen des Lebens]]
->
-> Ein gescheiter Mensch kann tot sein und ein einfacher lebendig. Erich Fromm 1973 über fünf Quellen, die für ihn eine sind, und über die Rache für ein ungelebtes Leben.
-
-> → *38 weitere in* [[Denker]]
 
 ### Spuren
 

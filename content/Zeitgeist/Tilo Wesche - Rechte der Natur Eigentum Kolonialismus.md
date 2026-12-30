@@ -468,7 +468,7 @@ Die technische Gegenwart von Wesches historischem Befund. Ein Messtechnik-Konzer
 
 ### → [[Denker/Lukas Baerfuss — Die Fesseln der eigenen Herkunft|Lukas Bärfuss — Die Fesseln der eigenen Herkunft]]
 
-Bärfuss benennt genau die Lücke, die Wesche schließen will: Das Erbrecht kennt keinen Eintrag für die Atmosphäre, das CO₂ bleibt herrenloses Gut. Er bleibt dort stehen, wo Wesche weitergeht — Natur als Rechtssubjekt. Umgekehrt zeigt Wesches Eigentumskritik die Rückseite, die Bärfuss übersieht: Wer alles zuordnet, öffnet auch den Handel damit.
+Bärfuss benennt eine Lücke, für die Wesche einen Vorschlag hat: Das Erbrecht kennt keinen Eintrag für die Atmosphäre, das CO₂ nennt Bärfuss herrenloses Gut. Wie man es rechtlich fassen soll, lässt er offen; Wesche will der Natur eigene Rechte geben.
 
 ### → [[Zeitgeist/DW Reporter — Widerstand gegen die KI-Rechenzentren in den USA|DW Reporter — Widerstand gegen die KI-Rechenzentren in den USA]]
 

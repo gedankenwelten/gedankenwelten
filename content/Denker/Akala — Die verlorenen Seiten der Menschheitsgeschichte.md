@@ -284,7 +284,7 @@ Der Historiker Philipp Gassert nennt Haiti im Vortrag nur kurz, als eine der Rep
 ---
 ### → [[Denker/Lukas Baerfuss — Die Fesseln der eigenen Herkunft|Lukas Bärfuss — Die Fesseln der eigenen Herkunft]]
 
-Zwei Autodidakten ohne Abschluss, die sich das Recht auf die eigene Erzählung nehmen — mit entgegengesetzten Schlüssen. Für Bärfuss ist die fehlende Überlieferung Armut, die zum Werkzeug wird („die Wahrheit hat etwas Totalitäres“); für Akala ist sie produzierte Auslöschung, gegen die er mit Herodot und Grabungsbefunden eine belegbare Wahrheit zurückerobert.
+Zwei, die nie studiert haben, fragen, wer in der großen Erzählung fehlt. Für Bärfuss wird die fehlende Überlieferung zum Werkzeug, er muss erfinden, und er warnt vor jedem, der endgültig festlegt, wo die Wahrheit ist. Für Akala ist sie produzierte Auslöschung, gegen die er mit Herodot und Grabungsbefunden eine belegbare Wahrheit zurückerobert.
 
 
 ### → [[Steelpan — Was aus einem Trommelverbot wurde]]

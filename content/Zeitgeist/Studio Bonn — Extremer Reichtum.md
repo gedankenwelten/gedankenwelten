@@ -341,7 +341,7 @@ Wie lange das Glück der Geburt trägt, hat die Forschung über erstaunliche Zei
 
 Dass so wenige darüber reden, mag mit dem zusammenhängen, was man weiß. In einem schwedischen Experiment stieg die Zustimmung zur Erbschaftsteuer, sobald die Befragten erfuhren, wie viel des Vermögens im Land ererbt ist; sie hielten danach auch den Zufall für wichtiger als die Anstrengung ([Bastani & Waldenström 2021](https://doi.org/10.1111/ecca.12359)). In Deutschland ist nach Befragungen des MPIfG die Mehrheit gegen eine Erbschaftsteuer, aber für eine höhere Steuer auf große Vermögen, solange es sie selbst nicht trifft ([MPIfG 2025](https://www.mpifg.de/1476347/2025-12-forsch-bericht-tisch)).
 
-→ Weiter im Panorama: **[[Das Glueck des Schmieds#Wessen Glück schmiedet der Schmied?|Wessen Glück schmiedet der Schmied?]]**, mit Bärfuss, der viermal sagt, er habe Glück gehabt, Yaghi, der es der harten Arbeit zuschreibt, und Hartmann, für den die Herkunft schwerer wiegt als das Parteibuch. Die Steuerfrage dahinter stellt **[[Wie viel Reichtum vertraegt eine Demokratie#Was darf man erben?|Was darf man erben?]]**.
+→ Weiter im Panorama: **[[Das Glueck des Schmieds#Wessen Glück schmiedet der Schmied?|Wessen Glück schmiedet der Schmied?]]**, mit Bärfuss, der sagt, er habe sehr viel Glück gehabt, Yaghi, der es der harten Arbeit zuschreibt, und Hartmann, für den die Herkunft schwerer wiegt als das Parteibuch. Die Steuerfrage dahinter stellt **[[Wie viel Reichtum vertraegt eine Demokratie#Was darf man erben?|Was darf man erben?]]**.
 
 ### Wer hilft, wo sich Vermögen ballt
 

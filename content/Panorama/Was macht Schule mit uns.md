@@ -164,7 +164,7 @@ Manchmal trennt die Schule Kinder ganz. In Ungarn besuchen 62 Prozent der Roma-K
 **Die Stimmen**
 
 - **[[Hartwin Maas — Bildung NEU DENKEN#Bildungsstruktur Selektion, Chancengerechtigkeit & Systemreform|Hartwin Maas]]:** Aufteilung nach Klasse sechs statt vier; Gesamtschulen scheitern am Bildungsbürgertum, das das exklusive System für sich nutzt.
-- **[[Lukas Baerfuss — Die Fesseln der eigenen Herkunft#Das Glück, das kein Verdienst ist|Lukas Bärfuss]]:** Kein Gymnasium, Obdachlosigkeit, Büchner-Preis — und er verweigert die Aufstiegsmoral: Gesundheit und Glück entschieden, nicht der Wille.
+- **[[Lukas Baerfuss — Die Fesseln der eigenen Herkunft#Das Glück, das kein Verdienst ist|Lukas Bärfuss]]:** Kein Gymnasium, Obdachlosigkeit, Büchner-Preis — und er verweigert die Aufstiegsmoral: Gesundheit und Glück hätten mehr entschieden als der Wille.
 - **[[Herfried Muenkler — Die Sehnsucht nach Ordnung#Der Aufzug und der Schmied|Herfried Münkler]]:** Aufstieg ist kein Aufzug mehr, man muss seines Glückes Schmied sein, und die Bereitschaft dazu laufe auseinander.
 - **[[Akala — Warum Shakespeare gerappt gehoert#Wer das Recht hat, klug zu sein|Akala]]:** Wer nie jemanden wie sich als Hüter von Wissen sieht, wird nicht vom Ort ausgeschlossen, sondern von der Rolle.
 - **[[Liya Yu — Der neuropolitische Gesellschaftsvertrag#Blatante Dehumanisierung — Bruneau und die Zivilisationshierarchie|Liya Yu]]:** In einem kleinen Experiment empfahlen angehende ungarische Lehrkräfte Roma-Schülern bei gleicher Leistung häufiger die niedrigere Schulform, am stärksten die, die Roma entmenschlichten. Eine Wiederholung in Deutschland fand dieselbe Benachteiligung, dort hing sie mit Abneigung zusammen ([Civitillo u. a. 2022](https://doi.org/10.1037/pac0000609)).

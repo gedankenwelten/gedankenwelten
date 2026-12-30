@@ -239,7 +239,7 @@ Die Bürgerstiftung kündigte zugleich eine gemeinnützige GmbH mit dem Namen �
 Der Faden, der angeboten wird und seinen Absender verliert, hat hier ein Gesicht. Harry kann nicht sagen, wer ihm damals half, und die Rentnerin, die erst Kundin war und dann Helferin wurde, gibt weiter, was sie empfing, ohne dass jemand es verbucht.
 
 ### → [[Lukas Baerfuss — Die Fesseln der eigenen Herkunft]]
-Zwei, die auf der Straße lebten und sich weigern, ihre Geschichte als Heldenreise zu erzählen. Bärfuss fragt, wem die Aufstiegserzählung nützt; Harry nennt neben dem Willen das Glück, dass ihm jemand half.
+Zwei, die auf der Straße lebten und sich weigern, ihre Geschichte als Heldenreise zu erzählen. Bärfuss nennt vor allem seine Gesundheit und viel Glück, Harry neben dem Willen das Glück, dass ihm jemand half.
 
 ### → [[Tobias Ruether — Wie Sucht im Gehirn entsteht]]
 Harry hörte von einem Tag auf den anderen auf zu trinken, und gerade darum ist Rüthers Befund wichtig: Sucht ist kein Willensdefekt. Harrys „Du willst es nicht, du brauchst es nicht“, jeden Tag neu, ist die Innenseite dessen, was Rüther über den Rückfall sagt.

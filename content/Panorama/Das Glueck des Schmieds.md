@@ -152,7 +152,7 @@ Wo zur Herkunft die Hautfarbe kommt, hält auch der Aufstieg nicht. In den USA k
 **Die Stimmen**
 
 - **Luc**, im Gespräch: Handlungsmacht ist kein Ort, sondern eine Abfolge. Zuerst kommt der eigene Entschluss, zu wissen, was man will; für die Umsetzung zählen dann Netzwerk, Geld, Staat und Zufall. *„Zufall wird Wahrscheinlichkeit mit Ziel und Handlung.“*
-- **[[Lukas Baerfuss — Die Fesseln der eigenen Herkunft#Das Glück, das kein Verdienst ist|Lukas Bärfuss]]:** Vom Obdachlosen zum Büchner-Preisträger, und doch: *„Ich würde nicht behaupten, dass das alles durch meinen Willen und durch meine Kraft geschehen ist. Überhaupt nicht.“*
+- **[[Lukas Baerfuss — Die Fesseln der eigenen Herkunft#Das Glück, das kein Verdienst ist|Lukas Bärfuss]]:** Vom Obdachlosen zum Büchner-Preisträger, und doch: *„Ich würde nicht behaupten, dass das jetzt alles irgendwie durch meinen Willen und durch meine Kraft geschehen ist, überhaupt nicht.“*
 - **[[Zeitgeist/Ramona Wuttig — Aller Aufstieg ist schwer#Die Galionsfigur, die nicht will|Ramona Wuttig]]:** Aus der Armut in einem thüringischen Dorf zum Soziologiestudium, und gerade darum will sie kein Beweis sein: Anstrengung sei *„maximal die Basis von allem“*, ihr Großvater habe sich auch angestrengt.
 - **[[Omar Yaghi — Die Welt retten mit Chemie#Trauben und Käse am Zoll|Omar Yaghi]]:** Vom Flüchtlingsraum in Amman zum Nobelpreis, und seine Lehre ist die Gegenrede zu Bärfuss: *„Man kriegt nichts geschenkt, aber das stärkt die Resilienz und letztlich zahlt sich die harte Arbeit aus.“* In seiner Erzählung treten dann doch auffallend viele Helfer auf.
 - **[[Studio Bonn — Extremer Reichtum#Das Glück abschaffen|Marlene Engelhorn]]:** Als Erbin will sie *„das Glück abschaffen“*, weil man damit auch das Pech abschafft; heute belohne man die, die Glück haben, und bestrafe die, die Pech haben.
@@ -176,7 +176,7 @@ Wo zur Herkunft die Hautfarbe kommt, hält auch der Aufstieg nicht. In den USA k
 </details>
 
 > [!question] Die Reibung
-> Bärfuss sagt viermal, er habe Glück gehabt. Die Forschung sagt, dass der Glaube, sein Leben in der Hand zu haben, den Erfolg vorhersagt, und dass dieser Glaube selbst am Einkommen der Eltern hängt. *Wenn schon der Entschluss, seines Glückes Schmied zu sein, ungleich verteilt ist — was müsste eine Gesellschaft tun, damit mehr Menschen ihn überhaupt fassen können?*
+> Bärfuss sagt, er habe sehr viel Glück gehabt. Die Forschung sagt, dass der Glaube, sein Leben in der Hand zu haben, den Erfolg vorhersagt, und dass dieser Glaube selbst am Einkommen der Eltern hängt. *Wenn schon der Entschluss, seines Glückes Schmied zu sein, ungleich verteilt ist — was müsste eine Gesellschaft tun, damit mehr Menschen ihn überhaupt fassen können?*
 
 ---
 

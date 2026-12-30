@@ -1,8 +1,10 @@
 ---
 title: "Lukas Bärfuss — Die Fesseln der eigenen Herkunft"
-description: "Ein Büchner-Preisträger, der mit 16 auf der Straße lebte, weigert sich, seine eigene Geschichte als Heldenreise zu erzählen — und fragt, wem die Herkunft nützt."
-date: 07.08.2026
-aktualisiert: 07.08.2026
+description: "Mit 16 lebte Lukas Bärfuss auf der Straße, 2019 bekam er den Büchner-Preis. Ein Beweis will er nicht sein: Er habe viel Glück gehabt, und einen Schweizer Pass."
+date: 2026-08-07
+aktualisiert: 2026-12-30
+modernisiert: 2026-12-30
+raetsel: "Er rief die ganze Liste an und fragte, ob der Vater bei ihnen steht."
 tags:
   - denker
   - philosophie
@@ -34,263 +36,265 @@ aliases:
 </details>
 
 > [!abstract] Worum es geht
-> Lukas Bärfuss hat das Erbe seines Vaters ausgeschlagen — es bestand aus Schulden und einer Bananenschachtel, die er jahrelang von Wohnung zu Wohnung schleppte, ohne sie zu öffnen. Im Gespräch mit Barbara Bleisch geht er der Frage nach, was Herkunft überhaupt ist: ein biologisches Schicksal, eine soziale Fessel oder eine Erzählung, über die gestritten werden muss. Dabei weigert er sich hartnäckig, seine eigene Geschichte — Obdachlosigkeit mit 16, Büchner-Preis mit 48 — als Beweis für die Macht des Willens zu erzählen. Und er verschiebt die Frage dorthin, wo sie wehtut: zum Pass, der über Leben und Tod entscheidet.
+> Mit 16 lebte Lukas Bärfuss auf der Straße, mit 47 bekam er den Büchner-Preis. Einen Beweis dafür, dass man es mit Willen schafft, macht er daraus nicht: Er sei gesund geblieben und habe viel Glück gehabt. Vom Vater blieb ihm eine Bananenschachtel, das Erbe schlug er aus, es bestand aus Schulden. Im Gespräch mit Barbara Bleisch fragt er, was Herkunft überhaupt ist, wie viel Freiheit sie uns lässt und warum für ihn der Schweizer Pass den Ausschlag gab.
 
-Quelle: [Lukas Bärfuss: Die Fesseln der eigenen Herkunft sprengen — Sternstunde Philosophie, SRF Kultur (27.11.2022)](https://www.youtube.com/watch?v=EaMtTYfrO1w)
+Quelle: [Lukas Bärfuss: Die Fesseln der eigenen Herkunft sprengen, Sternstunde Philosophie, SRF Kultur (27.11.2022)](https://www.youtube.com/watch?v=EaMtTYfrO1w)
 
 > [!info] Wer spricht?
-> **Lukas Bärfuss** (*30. Dezember 1971, Thun*) — Schweizer Schriftsteller, Dramatiker, Essayist und Theaterregisseur. Georg-Büchner-Preis 2019, Schweizer Buchpreis 2014. Lebt in Zürich.
+> **Lukas Bärfuss** (*30. Dezember 1971 in Thun*) ist Schweizer Schriftsteller, Dramatiker und Essayist. Schweizer Buchpreis 2014, Georg-Büchner-Preis 2019. Er lebt in Zürich.
 >
-> Neun Jahre Primarschule, kein Gymnasium, kein Abschluss: Bärfuss arbeitete als Tabakbauer, Eisenleger, Gabelstaplerfahrer und Gärtner und war zwischen dem 16. und 20. Lebensjahr mehrfach obdachlos. Sein Vater, kleinkriminell und verschuldet, starb als Obdachloser; das Erbe schlug Bärfuss aus, geblieben ist eine Bananenkiste mit Schuldscheinen. Über eine Buchhandlung in Bern, das nachgeholte Buchhändler-Diplom und die Lektüre fand er den Weg heraus — ein Autodidakt, der heute an drei Hochschulen lehrt und dessen Archiv das Schweizerische Literaturarchiv verwahrt.
+> Nach neun Schuljahren schlug er sich als Tabakbauer, Eisenleger, Gabelstaplerfahrer und Gärtner durch und lebte von 15 oder 16 an bis etwa 20 auf der Straße. In einer Berner Buchhandlung fand er Arbeit, 1997 machte er das Buchhändler-Diplom, seither schreibt er. Studiert hat er nie. Vom Vater, der wegen Vermögensdelikten im Gefängnis gesessen hatte, blieb ihm eine Bananenschachtel voller Mahnungen; das Erbe schlug er aus.
 >
-> Wichtigste Werke: *Die sexuellen Neurosen unserer Eltern* (2003), *Hundert Tage* (2008), *Koala* (2014), *Vaters Kiste* (2022), *Königin der Nacht* (2026)
-> Kernkonzepte: Herkunft als Fessel, Erbe und Klassismus, Literatur als politische Handlung, Schweiz-Kritik
+> Wichtige Werke: *Die sexuellen Neurosen unserer Eltern* (2003), *Hundert Tage* (2008), *Koala* (2014), *Vaters Kiste* (2022), *Königin der Nacht* (2026)
+> Themen: Herkunft und Freiheit, Erbe und Müll, Armut in einem reichen Land, die Schweiz
 >
 > → [[DenkerVita/Lukas Baerfuss|DenkerVita]]
 
 ---
 
-## Die Kiste, in der nichts war
+## Die Kiste, die zu blieb
 
-[▶ 0:45](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=45) Der Vater starb auf der Straße. Er brach zusammen, kam ins Krankenhaus, und weil niemand die Überreste haben wollte, bekam der Sohn eine Liste von Bestattern und musste sie alle abtelefonieren, um herauszufinden, wo die Urne stand. Bärfuss erzählt das ohne Anklage, fast beiläufig, und fügt dann einen Satz an, der die ganze Szene kippt:
+Die letzten Wochen seines Lebens verbrachte der Vater auf der Straße [▶ 0:45](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=45). Dort brach er zusammen und kam ins Krankenhaus. Um das, was von ihm übrig war, wollte sich niemand kümmern. Dem Sohn gab man eine Liste von Bestattern, und er rief sie alle an und fragte, ob die Urne irgendwo stehe [▶ 3:04](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=184). Bärfuss erzählt das ohne Anklage und fügt an:
 
-> *„Das hat mich irgendwo auch zum Schriftsteller gemacht."*
+> *„Das hat mich irgendwo auch zu einem Schriftsteller gemacht.“*
 
-[▶ 3:04](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=184) Was er dort lernte, in sehr kurzer Zeit: worüber eine Familie redet und worüber nicht, was Scham bedeutet, wie schnell ein Mensch verschwinden kann. Der Vater saß mehrfach wegen Vermögensdelikten und Urkundenfälschung, war das schwarze Schaf einer ansonsten unauffälligen Familie. Der Kontakt war längst abgerissen — die letzte Begegnung: der Vater erscheint an Bärfuss' Arbeitsplatz in der Buchhandlung, er habe sein Portemonnaie liegen lassen, er brauche Geld. Fünfzig Franken konnte der Sohn entbehren.
+Es sei ein Lehrstück gewesen, mit sehr vielen Lektionen in sehr kurzer Zeit: worüber eine Familie redet und worüber nicht, und was Scham in ihr bedeutet [▶ 3:44](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=224). Der Vater hatte wegen Vermögensdelikten und Urkundenfälschung mehrmals im Gefängnis gesessen. Die Mutter trennte sich, als der Sohn vier war, und hielt ihn von diesem Mann fern, was er berechtigt findet. Nur werde einer, der fehlt, leicht zu einem sehr anwesenden Gespenst [▶ 2:11](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=131). Später gab es kaum noch Kontakt. Bärfuss erinnert sich, dass der Vater einmal in der Buchhandlung erschien, in der er arbeitete. Er habe sein Portemonnaie liegen lassen und brauche Geld. Fünfzig Franken habe er wohl entbehren können [▶ 1:31](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=91).
 
-Geblieben ist eine Bananenschachtel. Bärfuss zog jahrelang mit ihr um, ohne sie zu öffnen. Als er es schließlich tat, fand er Rechnungen, Betreibungsurkunden, Pfändungsankündigungen und einen Sanyo-Kassettenrekorder. Auf die Frage, was er sich erhofft habe, antwortet er, Hoffnung habe dabei keine Rolle gespielt — eher Neugier, und ein Verantwortungsgefühl seinen Kindern gegenüber: Irgendwann würde die Kiste in ihre Hände fallen, und dann sollten sie wenigstens das Handbuch dazu haben.
+Geblieben ist eine Bananenschachtel. Sie zog jahrelang mit ihm um, und er öffnete sie nicht, weil er zu wissen glaubte, was darin war. Als er es doch tat, fand er Rechnungen, Betreibungen, Pfändungsankündigungen und einen Sanyo-Kassettenrekorder, der ihm in der Küche noch gute Dienste leistete [▶ 5:23](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=323). Hoffnung habe er keine gehabt, eher Neugier, und eine Verantwortung gegenüber seinen Kindern. Irgendwann würde die Kiste in ihre Hände fallen, und dann sollten sie wenigstens das Handbuch dazu haben. Und dass er aus ihr nichts mehr lernen könne, das habe sich *„nicht unbedingt bewahrheitet“* [▶ 6:08](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=368). Im Buch steht, was er fand: Der Vater hatte sein Leben den Gläubigern immer wieder anders erzählt ([taz 2022](https://taz.de/Essay-von-Lukas-Baerfuss/!5893647/)).
 
 ## Die Leerstelle als Werkzeug
 
-[▶ 7:39](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=459) Es gibt keine Fotos. Keine Zeugnisse des kleinen Jungen, keine Erinnerungsstücke aus besseren Zeiten. Bärfuss nennt drei Gründe, und sie liegen alle in derselben sozialen Schicht: Wer etwas dokumentiert, macht sich haftbar — und im Leben seiner Familie gab es viel, wofür man nicht haften wollte. Seine Mutter schaute nach vorn und schaffte alles weg, was Nostalgie brachte. Und dann war da die Straße: Man trägt nur das Allernötigste mit sich.
+Kein Foto, kein Zeugnis des kleinen Jungen, der der Vater einmal war? Das erstaunt Bleisch, er stammte doch aus einer unauffälligen Familie. Bei der Verwandtschaft gebe es wohl noch Erinnerungen, vermutet Bärfuss [▶ 6:54](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=414). In seiner eigenen Familie nicht, und dafür nennt er drei Gründe. Wer etwas dokumentiert, erinnert sich und macht sich haftbar, und das war in seiner Familie mit viel Leid verbunden. Die Mutter schaute nach vorn und schaffte alles weg, was beschwerte. Und dann kam die Straße: Man trägt nur das Allernotwendigste mit sich [▶ 7:39](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=459).
 
-> *„Wenn es keine Dokumente gibt und keine Zeugnisse — die Möglichkeit, die Erfindungsgabe als erkenntnistheoretisches Instrument zu benutzen, das war für mich das Schreiben immer."*
+> *„Wenn es keine Dokumente gibt und keine Zeugnisse, hat man dann die Möglichkeit, die Erfindungsgabe als erkenntnistheoretisches Instrument zu benutzen. Das war für mich das Schreiben immer.“*
 
-[▶ 8:25](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=505) Das ist die zentrale Wendung, und sie steht früh im Gespräch. Der Mangel an Überlieferung wird zur Voraussetzung der Literatur. Wo die bürgerliche Familie ein Archiv hat, hat die arme Familie ein Loch — und wer das Loch füllen will, muss erfinden. Es sei ihm nie um eine nette Geschichte gegangen, sagt Bärfuss ausdrücklich, sondern um das Recht, die Leerstelle selbst zu deuten. Schreiben als Orientierung, nicht als Kunstgewerbe: *„Orientierung ist etwas Existenzielles"*, sagt er an anderer Stelle [▶ 19:07](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=1147), und meint damit die Fähigkeit, sich überhaupt in einer Welt zu verorten, in der niemand einem den Platz zuweist.
+Es sei ihm dabei *„nicht nur“* um eine nette Geschichte gegangen. Er spricht von einer Notwendigkeit, die Leerstelle mit der eigenen Deutung zu füllen [▶ 8:25](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=505). Wo andere Familien ein Archiv haben, war bei ihm ein Loch, und wer darüber etwas wissen will, muss erfinden. Schreiben heißt für ihn, sich in der Welt zu orientieren, und das nennt er *„etwas Existenzielles“* [▶ 18:21](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=1101).
 
-Dazu gehört auch der Name. Bärfuss trug den Namen seines Stiefvaters; den des leiblichen Vaters nahm er mit 15 oder 16 selbst an — in der Zeit, in der er alleine auf der Straße lebte. Er beschreibt das als Entscheidung, nicht als Schicksal.
+Bequem ist das nicht. *Koala*, sein Buch von 2014 über die Selbsttötung des Bruders, nennt er im Gespräch einen *„äußerst grausamen Versuch“*, etwas zu verstehen:
+
+> *„Verstehen bedeutet auch immer, dass man etwas aushalten muss, dass die Selbsttäuschung an ein Ende kommt.“* [▶ 19:07](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=1147)
+
+Zur Leerstelle gehört auch der Name. Bärfuss trug als Kind den seines Stiefvaters. Mit 15 oder 16, allein auf sich gestellt, wollte er *„nicht mehr einen falschen Namen tragen“* und nahm den des Vaters an, den er kaum kannte [▶ 8:25](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=505).
 
 ## Kein Groll
 
-[▶ 11:30](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=690) Bleisch bohrt hier am beharrlichsten. Sie sagt, ihr sei die Geschichte der Mutter fast noch näher gegangen — eine Barfrau, eine Wäscherin, eine Frau auf abschüssigem Gelände, die ihren Sohn mit 15 verließ, um dem Stiefvater zu folgen. Sie spüre keine Bitterkeit bei ihm, obwohl sie finde: furchtbar, was man ihm angetan habe.
+Barbara Bleisch lässt hier nicht locker. Ihr sei die Geschichte der Mutter fast noch näher gegangen, sagt sie: eine Barfrau, eine Wäscherin, eine Arbeiterin in der Fabrik, eine Frau, die *„immer auf abschüssigem Gelände gestanden“* habe. Als der Sohn 15 oder 16 war, zog sie zum Stiefvater. Bleisch findet es furchtbar, was ihm angetan wurde, und spürt bei ihm doch keine Bitterkeit [▶ 10:45](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=645).
 
-Bärfuss widerspricht der Prämisse. Er habe es nie persönlich genommen, nie das Gefühl gehabt, im Zentrum dieser Missachtung zu stehen. Was er sah, war Überforderung — und die Lage einer geschiedenen Frau ohne Ausbildung im Schweizer Eherecht der 1980er Jahre.
+Er habe es nie persönlich genommen, antwortet Bärfuss, und nie gedacht, dass es dabei um ihn gehe oder dass er etwas falsch gemacht habe. Gesehen habe er vor allem eine Überforderung und den ständigen Kampf ums Dasein einer geschiedenen, alleinerziehenden Frau ohne Ausbildung, in der Schweiz der Achtzigerjahre, unter dem alten Eherecht [▶ 11:30](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=690). Bis Ende 1987 war dort der Mann von Gesetzes wegen das *„Haupt der Familie“*, und nach einer Scheidung gab es Unterhalt nur, wenn er der überwiegend Schuldige war ([Eidgenössische Kommission für Frauenfragen](https://www.ekf.admin.ch/dam/de/sd-web/N0HF7bd27Zwx/2001_AM_FMG-Recht-5-1848-2000_de.pdf)).
 
-> *„Ich war da eigentlich ein Kollateralschaden, wenn man so will."*
+> *„Ich war da eigentlich ein Kollateralschaden, wenn man so will.“* [▶ 12:15](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=735)
 
-[▶ 12:15](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=735) Das ist ein hartes Wort für die eigene Kindheit, und er sagt es ohne Selbstmitleid. Es verschiebt die Schuld weg von der Mutter, hin zu einer Rechtslage und einer Zeit. Was blieb, war die Großmutter — dort erfuhr er Zuneigung und Pflege *„auf eine ganz besondere und einzigartige Weise"*. Und was er von der Mutter lernte, zählt er auf, ohne es aufzulisten: Er bewundere vieles an ihr.
+Mit einem Groll sei er nie durch die Welt gegangen. Von der Großmutter bekam er Liebe, Zuneigung und Pflege, *„auf eine ganz besondere und einzigartige Weise“*. Und an der Mutter habe er *„viele Dinge“* sehr bewundert und von ihr viele gelernt. Welche, sagt er nicht.
+
+Woher er die Kraft nahm, hatte er da schon gesagt, und es erklärt den fehlenden Groll vielleicht besser als jede Deutung:
+
+> *„Meine Kraft kommt wirklich aus der Freude am Leben. Dass ich ein Herz habe, das schlägt. Und dass ich meine Freunde liebe. Und überhaupt, ich weiß nicht, der Wind im Gesicht und ein schöner Gedanke, das hat mich immer angetrieben.“* [▶ 4:37](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=277)
+
+2026 hat er über die Mutter ein eigenes Buch geschrieben (→ [[#Was seither geschah|Was seither geschah]]).
 
 > [!question] Weitergedacht
-> Bärfuss entlastet seine Mutter, indem er ihre Lage erklärt — das alte Eherecht, die fehlende Ausbildung, die Schweiz der Achtziger. *Wo endet die Erklärung und wo beginnt die Entschuldigung? Und wem gegenüber wäre die Unterscheidung überhaupt schuldig?*
-
-> [!quote] Nachtrag 2026 — die Fassung hält nicht
-> Vier Jahre nach diesem Gespräch erschien *Königin der Nacht. Ein kurzes Buch über meine Mutter* (Rowohlt, 2026), das erklärte Gegenstück zu *Vaters Kiste*. Der SRF kündigte es an mit dem Satz, Bärfuss schreibe über „seine Mutter, die ihn nie liebte" — ein deutlich schrofferer Ton als die Gelassenheit von 2022. Was 2022 als soziale Erklärung stand, hat sich offenbar noch einmal bewegt. Wer diese Note liest, sollte den Gleichmut hier als Momentaufnahme lesen, nicht als Endstand.
+> Bärfuss erklärt die Lage seiner Mutter: das alte Eherecht, die fehlende Ausbildung, die Schweiz der Achtziger. *Wo endet die Erklärung und wo beginnt die Entschuldigung? Und wem gegenüber wäre die Unterscheidung überhaupt schuldig?*
 
 ## Das Glück, das kein Verdienst ist
 
-Hier liegt der Punkt, an dem sich diese Note von hundert anderen Aufsteigergeschichten unterscheidet. Bleisch fragt, wie er nach so früh erschüttertem Vertrauen so gut vertrauen könne. Bärfuss antwortet nicht mit Charakterstärke.
+Wie kann einer so gut vertrauen, dem das Vertrauen als Kind so früh erschüttert wurde? Er wisse nicht, ob er sich das ans Revers heften könne, sagt Bärfuss [▶ 14:34](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=874).
 
-> *„Ein wesentlicher Grund, warum ich heute hier sitze, ist ganz einfach die Gesundheit. Ich bin in all dieser Zeit gesund geblieben, auch psychisch gesund geblieben, und ich habe nie an einer schweren Suchterkrankung gelitten — was überhaupt nicht selbstverständlich ist."*
+> *„Ein wesentlicher Grund, warum ich heute hier sitze, ist ganz einfach die Gesundheit. Ich bin in all dieser Zeit gesund geblieben und auch psychisch gesund geblieben. Und ich habe nie an einer schweren Suchterkrankung gelitten.“*
 
-[▶ 14:34](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=874) Und dann der Satz, der die ganze Gattung „Vom Obdachlosen zum Büchner-Preisträger" demontiert: *„Ich würde nicht behaupten, dass das alles durch meinen Willen und durch meine Kraft geschehen ist. Überhaupt nicht."* Er nennt das entscheidende Parameter — als spräche er über eine fremde Statistik, in der er zufällig auf der günstigen Seite gelandet ist. Vier Mal in diesem Gespräch sagt er, er habe Glück gehabt.
+Das sei überhaupt nicht selbstverständlich, und es seien *„sehr, sehr entscheidende Parameter“*. Dann kommt der Satz, der aus der Geschichte von der Straße bis zum Büchner-Preis die Moral herausnimmt: *„Also ich würde nicht behaupten, dass das jetzt alles irgendwie durch meinen Willen und durch meine Kraft geschehen ist, überhaupt nicht.“* Früher im Gespräch hatte er es kürzer gesagt: *„Ich habe viel Glück gehabt in meinem Leben. Sehr viel Glück.“* [▶ 4:37](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=277)
 
-Was er sich zuschreibt, ist etwas anderes, und es klingt fast banal: eine früh getroffene strategische Entscheidung.
-
-> *„Ich habe früh begriffen, dass Konkurrenz keine Möglichkeit war für mich, sondern Kooperation."*
-
-[▶ 9:58](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=598) Wer nichts hat, kann im Wettbewerb nichts gewinnen — also die eigene Theatergruppe, die selbstverwalteten Betriebe, das Teilen von Geschichten in der Öffentlichkeit. Sicherheit, sagt er, habe ihm nie Eigentum gegeben, immer nur die lebendige Beziehung zu anderen Menschen. Bei jemandem, der zwischen 16 und 20 auf der Straße lebte, ist das eine Kalkulation, die aufging — keine Lebensweisheit.
+Eine Sache schreibt er sich doch zu, eine Einsicht: Er habe früh begriffen, *„dass Konkurrenz keine Möglichkeit war für mich, sondern Kooperation“* [▶ 9:58](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=598). Er arbeitete in selbstverwalteten Betrieben und hatte bald eine eigene Theatergruppe. An seinen Büchern hängt er. Sicherheit aber hätten ihm nie Eigentum oder Geld gegeben, *„sondern wirklich nur die lebendige Beziehung zu anderen Menschen“*. Wer mit leeren Händen anfängt, kann im Wettbewerb schlecht gewinnen, so lesen wir das.
 
 > [!note] Eigene Einschätzung
-> Die Verweigerung ist das Bemerkenswerte an diesem Gespräch. Aufstiegsgeschichten werden gebraucht — sie beweisen, dass das System durchlässig ist, und entlasten damit alle, die drinnen sitzen. Bärfuss liefert die Geschichte, aber nicht die Moral. Indem er auf Gesundheit, Nicht-Sucht und Zufall zeigt, nimmt er dem Beispiel seine Beweiskraft: Wer es nicht schafft, hat dann eben nicht zu wenig gewollt, sondern weniger Glück gehabt. Das ist eine ungewöhnlich disziplinierte Form der Ehrlichkeit — sie kostet ihn die Heldenrolle, die man ihm gerne gäbe.
+> Aufstiegsgeschichten werden gern gehört, weil sie zu beweisen scheinen, dass der Weg offen ist. Bärfuss erzählt die Geschichte und lässt den Beweis weg. Wenn Gesundheit und Glück den Ausschlag gaben, dann hat, wer es nicht schafft, vielleicht nicht zu wenig gewollt, sondern weniger Glück gehabt. Ganz ohne eigenes Zutun erzählt er es auch nicht. Er sei fleißig gewesen, sagte er ein Jahr später, *„der größere Teil aber war reines Glück“* ([Abendzeitung 2023](https://www.abendzeitung-muenchen.de/kultur/buch/lukas-baerfuss-was-sonst-verschwiegen-wird-art-897400)).
 
 ## Der Onkel, der auftaucht
 
-[▶ 20:42](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=1242) Bleisch spielt ein Lied ein: Mani Matters *Bärnhard Matter*, über einen Aargauer Dieb und notorischen Ausbrecher, der 1854 in Lenzburg vor über zweitausend Zuschauern öffentlich enthauptet wurde — die letzte öffentliche Hinrichtung des Kantons. Matter hatte nie jemanden getötet. Das Lied beginnt mit der Zeile, die Bärfuss sofort aufgreift: *Um mich mir selbst zu erklären, ging ich meinem Stammbaum hinterher.* Und es endet mit der Pointe, für die der Liedermacher nicht garantieren kann — die Vererbung spiele schließlich eine Rolle, es könne immer ein solcher Onkel auftauchen.
+Bleisch spielt ein Lied von Mani Matter ein. Der Berner Liedermacher erforscht darin seinen Stammbaum und stößt auf Bernhard Matter, einen Dieb und Ausbrecher, der 1854 in Lenzburg enthauptet wurde *(ob die beiden wirklich verwandt sind, lässt das Lied im Scherz → [[#Faktencheck|Faktencheck]])*. Am Ende kann der Sänger für nichts garantieren, schließlich spiele die Vererbung eine Rolle, und plötzlich taucht ein Onkel auf, von dem man nichts wusste [▶ 19:52](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=1192).
 
-Bärfuss dreht die Pointe um. Entscheidend ist für ihn das Auftauchen, nicht der Onkel:
+Bärfuss hört in dem Lied, wie schön es beginnt, mit einem Menschen, der sich selbst verstehen will. Entscheidend ist für ihn das Auftauchen: dass wir *„plötzlich einen Bezugspunkt haben“* zu etwas, das hinter dem Horizont lag. Nur fehle uns immer das Gegenmodell:
 
-> *„Wir würden nicht wissen, welches Leben wir führen würden, wenn wir irgendeine Kenntnis hätten über unsere Ahnen … Die Zusammenhänge sind nicht gegeben, die muss man herstellen."*
+> *„Wir wüssten nicht, was passieren oder welches Leben wir führen würden, wenn wir keine Kenntnis oder eben wenn wir eine Kenntnis hätten über unsere Ahnen. Und ich glaube, das ist das Entscheidende, dass wir unsere Bezüge suchen.“* [▶ 21:28](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=1288)
 
-[▶ 22:13](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=1333) Was hat ein Schwerkrimineller des 19. Jahrhunderts mit dem Leben eines Menschen von heute zu tun? Nichts — bis jemand die Verbindung zieht. Herkunft ist für Bärfuss eine Konstruktionsleistung, kein Fund. Das ist die These, an der sich das restliche Gespräch reibt, denn Bleisch hält dagegen: Wir wissen heute viel über Vererbung, auch über die von Traumata; bei der Geburt ist manches längst entschieden, wir sind kein unbeschriebenes Blatt.
+Was hat ein Verbrecher des 19. Jahrhunderts mit dem Leben des Liedermachers zu tun? Das müsse man herstellen, sagt er: *„Die Zusammenhänge sind nicht gegeben.“* [▶ 22:13](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=1333) Bleisch bleibt skeptisch. Wir wüssten heute viel über Vererbung, auch über die von Traumata, und bei der Geburt sei manches schon klar. Jeder Mensch sei ein Anfang, das kenne sie von Hannah Arendt, aber einer, der seinen Faden in eine Geschichte webt, die schon begonnen hat [▶ 23:44](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=1424).
 
 ## Der Habitus und der Ehrendoktor
 
-[▶ 24:30](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=1470) Bleisch bringt Bourdieu ins Spiel: Der Habitus stecke uns in Blut und Knochen, die soziale Herkunft lasse sich nicht abstreifen, man erkenne einen Menschen daran, aus welchem Stall er komme. Bärfuss widerspricht nicht. Er bestätigt und wird dabei konkret bis zur Schmerzgrenze: *„Nicht alleine meine Zahnstellung gehört zu dieser Sache."*
+Mit Pierre Bourdieu wird sie grundsätzlicher. Die soziale Herkunft stecke uns in Blut und Knochen, der Habitus lasse sich nicht einfach abstreifen, man erkenne, aus welchem Stall einer komme [▶ 24:30](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=1470). Das will Bärfuss *„überhaupt nicht abstreiten“*. An ihm sei sehr vieles von der Klasse geprägt, aus der er kommt, bis hin zur Zahnstellung. Er fragt nur, was dann aus der Freiheit wird:
 
-Aber er zieht daraus nicht den fatalistischen Schluss:
+> *„Wenn wir vollständig determiniert wären durch unsere Herkunft, dann wird der Freiheitsbegriff unnötig, unnütz, absurd eigentlich. Freiheit bedeutet auch Befreiung von der eigenen Herkunft.“* [▶ 25:17](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=1517)
 
-> *„Wenn wir vollständig determiniert werden durch unsere Herkunft, dann wird der Freiheitsbegriff unnütz, absurd."*
+Etwas zieht uns zurück auf das, was einmal war, und zugleich gibt es das Ideal, sich davon zu lösen. Ein dialektisches Verhältnis nennt er das. Schon vorher, beim Schreiben über die eigene Familie, hatte er es so gesagt: In der Kunst und im Leben sei nichts ohne sein Gegenteil wahr, *„deshalb stimmt eben beides“*. Um uns zu entfernen, müssten wir uns zuerst zuwenden und die Dinge anerkennen, die uns belasten [▶ 16:50](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=1010).
 
-[▶ 25:17](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=1517) Freiheit heiße auch Befreiung von der eigenen Herkunft; er beschreibt das als dialektisches Verhältnis — die Kräfte, die uns zurückführen auf das, was einmal war, und das Ideal, sich davon zu lösen, bestehen gleichzeitig. Beides stimmt. Er nennt es später einen *produktiven Widerspruch* und formuliert die Pointe so, dass man sich zuerst zuwenden muss, um sich entfernen zu können.
+Gegen Ende bekommt das eine Szene. Die Universität Freiburg in der Schweiz hat ihm gerade den Ehrendoktor verliehen. Ob er sich vorbehaltlos freuen könne, fragt Bleisch, Universitäten seien ja auch verschlossene Orte. Na klar, sagt er. Er selbst habe nie Zugang gefunden und es sich immer gewünscht [▶ 50:23](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=3023). Und dann:
 
-Wie das aussieht, zeigt eine Szene am Ende des Gesprächs. Bärfuss hat 2022 einen Ehrendoktor der Universität Freiburg erhalten. Bleisch fragt, ob er sich vorbehaltlos freuen könne — Universitäten seien Aufstiegsorte und geschlossene Orte zugleich. Er sagt: Ja, er freue sich, und er habe selbst nie Zugang gefunden, obwohl er es immer gewollt habe. Und dann:
+> *„Ich weiß zum Beispiel nicht, drucke ich das auf die Visitenkarte oder wirkt das irgendwie blöd? Darf ich das in den Pass hineinschreiben? Ist das irgendwie etwas, was ich ausstelle oder eben gerade nicht? Und da merke ich, da fehlt mir die Übung.“* [▶ 51:08](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=3068)
 
-> *„Ich muss mir einen Zugang zu diesem Ehrendoktortitel noch ein bisschen erarbeiten. Ich kann das noch nicht wirklich kontextualisieren. Ich weiß zum Beispiel nicht: Drucke ich das auf die Visitenkarte, oder wirkt das blöd? Darf ich das in den Pass hineinschreiben? … Da merke ich, da fehlt mir die Übung."*
-
-[▶ 51:08](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=3068) Das ist Habitus in Reinkultur, vorgeführt am eigenen Körper. Die höchste akademische Ehre liegt in seiner Hand, und ihm fehlt das Wissen, wie man sie trägt — weil in seiner Familie niemand je einen Doktortitel hatte. Der Aufstieg ist vollzogen und trotzdem unvollständig. Er fügt versöhnlich hinzu, eine schlimme Belastung sei das nicht.
+In seiner Familie habe noch niemand einen Doktortitel gehabt. Er hoffe, er tue niemandem Unrecht, *„dem Onkel, den ich nicht kenne“*. Eine schlimme Belastung sei es nicht.
 
 > [!note] Eigene Einschätzung
-> Diese Passage ist ehrlicher als jede Klassismus-Theorie, weil sie nichts behauptet — sie führt etwas vor. Was Bourdieu abstrakt beschreibt — dass die einverleibte Herkunft im Körper und in den Selbstverständlichkeiten sitzt —, wird hier zu einer praktischen Frage: Visitenkarte, ja oder nein? Wer im Bildungsbürgertum aufwuchs, kennt die Antwort, ohne je darüber nachgedacht zu haben. Das ist der eigentliche Vorsprung, und er lässt sich nicht durch Leistung einholen, nur durch Übung — die Zeit braucht, die man vorher nicht hatte.
+> Was Bourdieu als Begriff fasst, wird hier zu einer Frage am Schreibtisch: Visitenkarte, ja oder nein? Wer mit solchen Titeln aufwuchs, wird darüber selten nachdenken müssen. Dieser Vorsprung lässt sich mit einer Urkunde nicht verleihen. Man bekommt ihn, wie Bärfuss sagt, durch Übung.
 
 ## Woher die Herkunftsneurose kommt
 
-[▶ 26:02](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=1562) Warum leiden wir überhaupt an der Herkunft? Bärfuss nennt drei Achsen, und keine davon ist psychologisch.
+Warum leiden wir dann an einer *„Herkunftsneurose“*, wenn wir doch frei sein wollen? So fragt Bleisch. Den Grund kenne er nicht, sagt Bärfuss, er könne beschreiben, wie es begonnen habe, und nennt unter vielen Achsen drei [▶ 26:02](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=1562).
 
-Erstens die positivistische Wissenschaft. Darwin sei im Kern eine Analyse der Herkunft gewesen — der biologischen —, und diese Methode war ungeheuer erfolgreich. Wer Herkunft klärt, erklärt die Welt: Das Verfahren strahlte weit über die Biologie hinaus.
+Die erste ist die positivistische Wissenschaft. Sie habe in der Klärung der Herkunft ein ungeheuer mächtiges Werkzeug gefunden, Darwin sei im Grunde eine Analyse der biologischen Herkunft. Die zweite ist das Bürgertum. Anders als der Adlige habe der bürgerliche Mensch immer einen Zweifel an der eigenen Herkunft, und den müsse er ausräumen; die gute Familie werde zur *„Standesnotwendigkeit“* [▶ 26:47](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=1607). Die dritte ist der Nationalstaat, eine Gemeinschaft, die sich über Herkunft bestimmt.
 
-Zweitens der bürgerliche Zweifel. Anders als der Aristokrat, dessen Herkunft feststeht, zweifelt der bürgerliche Mensch an der eigenen, und dieser Zweifel muss ausgeräumt werden. Die Fixierung auf die gute Herkunft wird zur Standesnotwendigkeit — eine Anstrengung, die nur nötig ist, wenn die Sache unsicher ist.
-
-Drittens der Nationalstaat. Nationen sind Gemeinschaften, die sich über Herkunft definieren; die Nationalstaatsbildung hat die Frage von der Familie auf ganze Bevölkerungen ausgeweitet.
-
-Bleisch hält dagegen, dass es neben der Neurose auch eine Herkunftsbegeisterung gebe: das Begräbnis der Queen, *The Crown*, *Young Royals*. Millionen schauen fasziniert zu, wie Dynastien funktionieren, wie die Krone etwas verlangt. Bärfuss winkt ab. An einer Monarchie interessiere ihn die Verteilung, nicht der Atavismus. Großbritannien sei beim Grundbesitz unglaublich ungerecht, die Kumulierung von Vermögen in wenigen Clans schade der Gesellschaft, und darunter litten sehr viele Menschen.
+Neben der Neurose sieht Bleisch auch eine Begeisterung: das Begräbnis der Queen, *The Crown*, *Young Royals*, Millionen, die gern zusehen, wie eine Dynastie ihre Kinder in die Pflicht nimmt. Dass wir Orientierung suchen und eine Figur wie die Queen sie biete, sei *„ganz eindeutig“*, sagt Bärfuss [▶ 29:03](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=1743). Wichtiger ist ihm, was daneben steht. Der Grundbesitz sei in Großbritannien ungeheuer ungleich verteilt, die Vermögen lägen bei wenigen Familien, und darunter litten viele. Die meisten Menschen möchten ihrer Herkunft lieber entkommen, sagt er; wer sich gern in ihr einrichte, sei eine Ausnahme [▶ 31:20](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=1880).
 
 ## Die Herkunft, die wirklich entscheidet
 
-Und dann verschiebt er die ganze Diskussion.
+Was wird uns bei der Geburt mitgegeben? Vor allem eine Nationalität, hatte Bärfuss geantwortet, als Bleisch von der Vererbung sprach.
 
-> *„Der wirklich entscheidende Faktor in meinem Leben war meine schweizerische Nationalität. Fern von allen biologischen und familiären Zusammenhängen hat mich das definiert, weil es mir die Möglichkeit gab, an einer äußerst erfolgreichen Volkswirtschaft zu partizipieren."*
+> *„Der wirklich entscheidende Faktor in meinem Leben war meine schweizerische Nationalität. Fern von allen biologischen und von allen familiären Zusammenhängen hat mich das definiert, weil es gab mir die Möglichkeit zu partizipieren an einer äußerst erfolgreichen Volkswirtschaft.“* [▶ 22:59](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=1379)
 
-[▶ 22:59](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=1379) Der Mann, der auf der Straße lebte, sagt: Der Pass hat mehr über mein Leben entschieden als mein Vater. Und er zieht die Konsequenz dort, wo sie tödlich wird:
+Bei den Königshäusern kommt er darauf zurück. Auch an den Grenzen Europas litten Menschen unter ihrer Herkunft:
 
-> *„In den letzten sieben Jahren sind 20.000 Menschen im Mittelmeer ertrunken aufgrund ihrer Herkunft. Das ist der einzige Grund — sie hatten die falschen Papiere. Es gibt keinen anderen."*
+> *„In den letzten sieben Jahren sind 20.000 Menschen im Mittelmeer ertrunken aufgrund ihrer Herkunft. Der einzige Grund ist, sie hatten die falschen Papiere. Es gibt keinen anderen.“* [▶ 30:34](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=1834) *(die Zählung liegt etwas niedriger, gilt aber als Mindestzahl → [[#Faktencheck|Faktencheck]])*
 
-[▶ 30:34](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=1834) Das ist der politische Kern des Gesprächs, und er kommt fast nebenbei, als Antwort auf eine Frage über Netflix-Serien. Herkunft als Salongespräch — welche Familie, welcher Stammbaum, welches Erbe — ist ein Luxus der Menschen, deren Papiere stimmen. Für alle anderen ist Herkunft eine Grenze mit einem Meer davor.
+Das seien die wesentlichen Fragen, und nicht, ob ein *„Atavismus“* wie das englische Königshaus noch zur Identifikation tauge. Der Pass hat über dieses Leben mehr entschieden als der Vater, so würden wir es zuspitzen. Über den Stammbaum zu grübeln ist leichter, wenn die Papiere stimmen.
 
-Was setzt er dagegen? Bleisch bringt Donna Haraway und ihren Slogan *Make Kin, not Babies* ins Spiel: aufhören, in genealogischen Linien zu denken, in Verbünden über die biologischen Grenzen hinweg denken. Bärfuss greift das auf und macht daraus eine sozialpolitische Aussage:
+Was hält er dagegen? Bleisch erinnert an die Philosophin Donna Haraway und ihren Slogan *Make kin, not babies*: Verwandtschaft stiften, statt in Abstammungslinien zu denken. Für Bärfuss liegt in der Freundschaft *„ein ungeheures Maß an Freiheit“*, weil uns niemand zu ihr zwingt. Und die Sorge füreinander gehöre keiner Familie und keinem Geschlecht:
 
-> *„Fürsorge für andere Menschen ist nichts Familiäres, nichts Weibliches oder Männliches — das ist etwas Existenzielles. Wir alle brauchen Geborgenheit, und es ist eine Illusion zu glauben, dass wir das nur in diesen bürgerlichen kleinen Familien finden sollten."*
+> *„Wir alle brauchen Geborgenheit. Und es ist eine Illusion zu glauben, dass wir das nur in diesen bürgerlichen Kleinfamilien finden sollten.“* [▶ 32:51](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=1971)
 
-[▶ 32:51](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=1971) Es komme darauf an, eine fürsorgekompetente Gesellschaft zu haben — eine, die möglichst viele Menschen in diese Geborgenheit einschließt. Was er stattdessen sieht: *„Geborgenheit und Sicherheit drohen ein exklusives Recht zu werden."* Das schaffe Spannungen. Wer die Familie zum einzigen Ort der Fürsorge erklärt, überlässt alle, die keine haben, sich selbst.
+Es brauche eine Gesellschaft, die sich kümmert und möglichst viele in diese Geborgenheit einschließt. Im Augenblick drohten Geborgenheit und Sicherheit ein *„exklusives Recht“* zu werden, und das schaffe Spannungen [▶ 33:37](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=2017).
 
 > [!question] Weitergedacht
-> Wenn der Pass mehr über ein Leben entscheidet als die Eltern — *warum wird über Herkunft fast ausschließlich als Familiengeschichte gesprochen und fast nie als Staatsangehörigkeitsrecht?* Wem nützt es, dass die eine Frage privat verhandelt wird und die andere kaum?
+> Wenn der Pass mehr über ein Leben entscheiden kann als die Eltern: *Warum sprechen wir über Herkunft so oft als Familiengeschichte und so selten als Staatsangehörigkeitsrecht?*
 
 ## Die Krone gehört dem Leben
 
-[▶ 34:23](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=2063) Bärfuss' Essayband heißt *Die Krone der Schöpfung*, und Bleisch spielt ihm eine Passage aus *Hamlet* vor, gelesen von Sandra Hüller — jene Stelle, an der Hamlet die Erde ein unfruchtbares Vorgebirge nennt, das Firmament eine bloße Ansammlung von Dünsten, und dann den Menschen preist: Welch ein Meisterwerk, wie edel durch Vernunft, im Handeln wie ein Engel, im Denken wie ein Gott. Und doch — was ist er?
+Bärfuss' Essayband heißt *Die Krone der Schöpfung*, und das ist ironisch gemeint. Bleisch lässt dazu eine Stelle aus *Hamlet* lesen, gesprochen von der Schauspielerin Sandra Hüller [▶ 36:38](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=2198). Hamlet hat alle Fröhlichkeit verloren. Die Erde kommt ihm vor wie *„ein unfruchtbares Vorgebirge“*, das Firmament wie eine *„Ansammlung von fauligen, giftigen Gasen“*. Dann preist er den Menschen: *„Wie ausgezeichnet sein Verstand, wie unbegrenzt seine Fähigkeiten.“* Und doch, was bedeutet ihm *„diese Quintessenz aus Staub“*?
 
-Bärfuss hört darin eine Beschreibung der Einsamkeit.
+Bärfuss hört darin die Einsamkeit eines Menschen, der sich nicht verbinden kann. Auch als Spezies würden wir immer einsamer, *„man nennt das das Artensterben“*. Wer sich weiter im Kampf und in Konkurrenz mit dem übrigen Lebendigen sehe, werde nicht überleben [▶ 38:14](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=2294).
 
-> *„Die Krone der Schöpfung, müsste man sagen, ist das Leben an und für sich, nicht einfach das menschliche Leben."*
+> *„Weil die Krone der Schöpfung, müsste man sagen, ist das Leben an und für sich, nicht einfach das menschliche Leben.“*
 
-[▶ 38:14](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=2294) Das Artensterben, das Verschwinden der Bienen und Insekten — als Spezies überlebe man das nicht, wenn man sich weiterhin in Konkurrenz zum übrigen Lebendigen begreife. Es ist dieselbe Bewegung wie zu Beginn, nur eine Ebene höher: Kooperation statt Konkurrenz, diesmal als Überlebensstrategie einer Gattung statt eines Obdachlosen.
+Kooperation statt Konkurrenz: Was dem Sechzehnjährigen half, empfiehlt er nun der ganzen Gattung, so hören wir das. *„Das ist, glaube ich, zuerst ein Gefühl zur Welt, das man entwickeln muss. Das ist nicht zuerst ein Gedanke.“* [▶ 38:14](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=2294) Bleisch kennt die Frage aus der Umweltethik: Bringt uns die Pflicht zum Handeln oder die Schönheit des Aletschgletschers? Menschen handeln, meint Bärfuss, wenn sie empfinden, dass man so nicht mehr weiterleben kann. Unsere Gesellschaft neige dazu, diese Empfindung klein zu halten; wir begeben uns in Simulationen und werden von der Wirklichkeit getrennt. Die *„Plexiglaswände“* dazwischen niederzureißen, sei eine Überlebensnotwendigkeit [▶ 39:45](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=2385).
 
-Wie kommt man dahin? Hier wird er überraschend unmoralisch.
+Und wenn der Mensch seine Krone behielte, aber ein guter König wäre, einer, der sich fragt, was nach ihm kommt? Diesen Ausweg lässt Bärfuss nicht zu. Dass uns jemand die Verantwortung für unser Wohl abnehmen könne, sei ein Irrglaube, das habe Shakespeare sehr deutlich gemacht. Es gebe keine guten Könige:
 
-> *„Das ist zuerst ein Gefühl zur Welt, das man entwickeln muss — das ist nicht zuerst ein Gedanke."*
-
-[▶ 39:00](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=2340) Bleisch erkennt darin eine laufende Debatte der Umweltethik: ob moralische Gebote uns überhaupt zum Handeln bringen oder ob es die ästhetische Erfahrung ist — die Schönheit eines Gletschers, die einen angeht. Bärfuss geht weiter. Menschen handeln, wenn sie empfinden, dass es so nicht weitergehen kann; dann verlangen sie Handlungshoheit über ihr Leben. Unsere Gesellschaft aber minimiere diese Empfindung: Man begebe sich in so vielen Bereichen in Simulationen und werde von der Wirklichkeit getrennt. Das Niederreißen dieser Plexiglaswände nennt er eine Überlebensnotwendigkeit.
+> *„Und der Grund für diese Macht ist immer Gewalt.“* [▶ 42:03](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=2523)
 
 ## Das herrenlose Gut
 
-[▶ 43:33](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=2613) Bleisch verteidigt die Bilanz der Gegenwart, als Bärfuss sagt, was seine Generation den Nachgeborenen hinterlasse, sei vor allem Müll. Sie hält dagegen: das Internet, der Zugang zu Wissen, Krebsmedikamente, historisch niedrige Tötungsraten. Nicht alles sei schlechter geworden.
+Was seine Generation den Nachgeborenen hinterlasse, sei vor allem Müll, sagt Bärfuss [▶ 27:33](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=1653). Bleisch findet das unfair. Wir hinterließen doch auch das Internet, Medikamente gegen Krebs und eine *„rekordtiefe“* Zahl an Morden [▶ 42:48](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=2568) *(soweit die Zahlen reichen, trägt das → [[#Faktencheck|Faktencheck]])*. Er gibt ihr recht, und darin liegt für ihn die Falle, *„fast teuflisch“*. Den Fortschritt gebe es tatsächlich.
 
-Bärfuss gibt ihr recht — und genau darin liegt für ihn das Problem:
+> *„Aber die Bedingungen für diesen Fortschritt sind leider suizidal.“* [▶ 43:33](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=2613)
 
-> *„Es gibt eine Aporie in unserer Gesellschaft. Diesen Fortschritt gibt es tatsächlich, aber die Bedingungen für diesen Fortschritt sind leider suizidal."*
+Was den Westen in 150 Jahren so erfolgreich gemacht habe, sei das leicht verfügbare Erdöl. Es steckt im Tisch, in der Schminke, in den Kleidern und Farben, *„in unseren Gedanken“*, sagt er, und es zerstöre uns gleichzeitig [▶ 44:18](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=2658). Gewinne privatisieren und vererben wir, den Müll nicht, fasst Bleisch sein Buch zusammen, und schränkt gleich ein: In der Schweiz zahlt man immerhin eine Gebühr für den Abfallsack [▶ 45:19](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=2719). Die decke die Kosten nicht annähernd, sagt Bärfuss, und kommt auf das Recht:
 
-[▶ 43:33](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=2613) Was die westlichen Gesellschaften in 150 Jahren erfolgreich gemacht habe, sei die leichte Verfügbarkeit des Erdöls gewesen — und das Erdöl ist überall: im Tisch, in der Schminke, in den Kleidern, in den Farben. *„In unseren Gedanken"*, fügt er an. Beides stimmt gleichzeitig, und die Ressourcen sind endlich.
+> *„Aber das herrenlose Gut, so heißt es nämlich in der erbrechtlichen Definition, das herrenlose Gut, die Dinge, die keinen Besitzer haben, keine Besitzerin, das ist das, worum wir uns kümmern sollten. Und das CO₂ gehört leider auch dazu.“* [▶ 46:34](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=2794) *(der Begriff steht im Sachenrecht, und Gesetze zum CO₂ gab es 2022 schon → [[#Faktencheck|Faktencheck]])*
 
-Daraus wird eine juristische Beobachtung, die man so selten hört. Das Erbrecht verteilt Vermögen und Schulden. Aber es gibt eine dritte Kategorie:
-
-> *„Das herrenlose Gut — so heißt es in der erbrechtlichen Definition —, die Dinge, die keinen Besitzer haben. Das ist das, worum wir uns kümmern sollten. Und das CO₂ gehört leider auch dazu."*
-
-[▶ 46:34](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=2794) *(Faktencheck: vereinfacht — die „herrenlose Sache" steht im Sachenrecht, nicht im Erbrecht; siehe unten.)* Profite werden privatisiert und vererbt; für den Müll gibt es keine Erben. Bärfuss verweist auf Eugen Huber und die Väter des Schweizerischen Zivilgesetzbuchs — es waren nur Väter — und darauf, dass man vor über hundert Jahren ein exponentiell wachsendes Abfallproblem nicht in die Perspektive nehmen konnte. Vernünftig wäre, diese neue Wirklichkeit rechtlich zu fassen. Sonst lasse man einen wesentlichen Teil einfach aus.
+Einen Markt habe diese Ware nicht und auch *„keine rechtliche Abdeckung“*. Eugen Huber und die Väter des Zivilgesetzbuchs, es waren nur Väter, hätten das vor hundert Jahren nicht sehen können. Inzwischen wachse der Müll exponentiell, und vernünftig wäre es, diese neue Wirklichkeit auch rechtlich zu fassen [▶ 47:20](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=2840).
 
 > [!note] Eigene Einschätzung
-> Das Bild vom herrenlosen Gut trägt weiter als die übliche Generationengerechtigkeits-Rhetorik, weil es eine konkrete Lücke benennt statt eines moralischen Versäumnisses. Ein Rechtssystem, das jedes Grundstück und jede Schuld einem Namen zuordnet, kennt für die Atmosphäre keinen Eintrag. Wer sich fragt, warum Klimapolitik so schwer durchsetzbar ist, findet hier eine unspektakuläre Teilantwort: Es fehlt nicht nur der Wille, es fehlt die Rechtsfigur. Die Schwäche des Gedankens ist seine Rückseite — wer alles zu Eigentum macht, öffnet auch den Handel damit, und Emissionszertifikate haben gezeigt, wohin das führen kann. Bärfuss geht diesen Schritt im Gespräch nicht.
+> Das Bild trägt, auch wenn der Fachbegriff verrutscht ist. Es fragt nach einer Lücke statt nach einer Schuld: Für ein Haus und für eine Rechnung findet sich nach einem Todesfall jemand, der zuständig ist. Wer ist es für das, was in der Luft bleibt? Ob mehr Eigentum die Antwort wäre oder eigene Rechte für die Natur, sagt Bärfuss hier nicht.
 
 ## Wer keine Ahnengalerie hat, hat Geschichten
 
-[▶ 52:42](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=3162) Zum Schluss dreht Bleisch die Frage um: Vielleicht habe er das Erzählen doch von seinem Vater geerbt — der habe sich seine Geschichte schließlich auch immer selbst zurechtgelegt. Bärfuss nimmt das an und baut daraus die härteste These des Gesprächs.
+Am Schluss kommt Bleisch auf eine Stelle im Buch, die sie berührt: Das Erzählen habe er dann vielleicht doch vom Vater geerbt, der sich seine Geschichte auch immer selbst zurechtgelegt habe. Na klar, sagt Bärfuss, absolut [▶ 51:55](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=3115). Und er findet daran etwas sehr Erstaunliches: Die Armen, die an den Rand Gedrängten, hätten nichts, um zu beweisen, woher sie kommen.
 
-> *„Die Armen, die Marginalisierten haben nichts, um zu beweisen, woher sie kommen. Sie haben keine Stammbäume, keine Dokumente, keine Liegenschaften, keine Familienporträts, keine Ahnengalerie — und gleichzeitig haben sie eine lebendige Erinnerung."*
+> *„Sie haben keine Stammbäume, sie haben keine Dokumente, sie haben keine Liegenschaften, sie haben keine Familienporträts, sie haben keine Ahnengalerie. Und gleichzeitig haben sie natürlich eine Erinnerung und eine Erfahrung.“* [▶ 52:42](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=3162)
 
-Und dann: Der erste Kampf der bürgerlichen Gesellschaft habe den Fahrenden und den Armen gegolten. Warum? Weil sie gegen eine Ahnengalerie, die etwas versteinert, was es so nie gegeben hat, eine gelebte Erfahrung mitbringen. Was Schriftstellerinnen und Schriftsteller tun, sei genau das: eine Geschichte erzählen, die sich in dem Augenblick, in dem man sie erzählt, wieder ereignet.
+Darum habe der erste Kampf der bürgerlichen Gesellschaft den Fahrenden und den Armen gegolten *(verfolgt wurden sie schon Jahrhunderte vorher → [[#Faktencheck|Faktencheck]])*. Was er hier nicht dazusagt: Der Vater seiner Mutter war ein Kind von Fahrenden, so steht es in *Vaters Kiste* ([WOZ 2022](https://www.woz.ch/2245/lukas-baerfuss/lukas-baerfuss-auf-abschuessigem-gelaende/!PTRHH99YKEYZ)). Die lebendige Erfahrung der Übergangenen stehe gegen die Ahnengalerie, die etwas versteinert, was es so nie gegeben habe. Schriftstellerinnen und Schriftsteller täten dasselbe: Sie erzählen etwas Vergangenes so, dass es sich im Erzählen wieder ereignet. Einen *„sehr schönen, produktiven Widerspruch“* nennt er das [▶ 53:29](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=3209).
 
-Von dort ist es ein kurzer Weg zur Wahrheit. In *Vaters Kiste* steht ein Essay über das Erzählen, und Bärfuss' Position darin ist unbequem: Jede Erzählung schafft eine Deutung; man könnte auch andere Details betonen, und dann wäre die Geschichte anders gefärbt. Das gelte für Biografien wie für ganze Gesellschaften — welche Denkmäler sie errichten, welche Bücher sie nachdrucken, worauf sie sich beziehen. Es gebe starke Interessen, immer dasselbe zu favorisieren, und man merke erst, wie eng diese Geschichten sind, wenn bisher Marginalisierte auftauchen und sagen: Wir kommen darin auch vor, nur in euren nicht.
+Und erzählen sie die Wahrheit? In *Vaters Kiste* gebe es dazu einen Essay, sagt Bleisch, und fasst ihn zusammen: *Die* Wahrheit gebe es gar nicht, eine Geschichte schaffe immer eine Deutung, und mit anderen Details wäre sie anders gefärbt [▶ 54:14](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=3254). Bärfuss stimmt zu und weitet es aus. Auch eine Gesellschaft müsse aushandeln, in welches Erbe sie sich stellt, welche Denkmäler sie errichtet, welche Bücher sie nachdruckt. Starke Interessen hielten dabei am Immergleichen fest. Erst wenn bisher Übergangene kommen und sagen, wir kommen in diesen Geschichten auch vor, nur in euren nicht, merke man, wie eng sie sind.
 
-> *„Die Wahrheit hat etwas Totalitäres."*
-
-[▶ 55:45](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=3345) Er meint damit nicht, dass alles gleich gültig sei — die Wahrheit bleibe ein Ideal, um das gerungen werde. Aber zu einer demokratisch verfassten Gesellschaft gehöre die Einsicht, dass es nicht *die eine* gibt; das Gegenmodell wäre eine politische Theologie, die endgültig definiert, wo die Wahrheit liegt.
+Dann geht es ihm um die Wahrheit selbst. Sie sei ein Ideal, um das wir ringen. Zu einer demokratischen Gesellschaft gehöre die Einsicht, dass es nicht *eine* gibt und dass wir nicht in einer politischen Theologie oder einer Theokratie leben, *„die das endgültig definiert, wo die Wahrheit ist, weil die Wahrheit hat etwas Totalitäres“*. Zu ihr gehöre aber ebenso *„die Möglichkeit und der Willen, uns anzunähern“* und miteinander auszuhandeln, was hier und jetzt die Wahrheit ist [▶ 54:59](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=3299).
 
 > [!question] Weitergedacht
-> „Die Wahrheit hat etwas Totalitäres" ist ein gefährlicher Satz in einer Zeit, in der jede Desinformationskampagne mit demselben Argument arbeitet. *Wie unterscheidet man das demokratische Aushandeln von Deutungen vom strategischen Zerlegen der gemeinsamen Faktenbasis?* Bärfuss zieht die Grenze im Gespräch nicht.
+> Bärfuss warnt vor jedem, der endgültig festlegt, was wahr ist, und hält zugleich daran fest, dass wir uns der Wahrheit nähern können. *Woran erkennt man, ob jemand um Deutungen ringt oder die gemeinsamen Tatsachen zerlegt?* Danach wird in dem Gespräch nicht mehr gefragt.
 
-Die letzte Figur des Gesprächs ist kein Verwandter. Christian Stauffacher, Berner Buchhändler, kürzlich verstorben, stellte Bärfuss praktisch von der Straße weg an — und mit ihm andere ohne Diplome, die für eine Anstellung nicht qualifiziert gewesen wären. Stauffacher hatte die Buchhandlung selbst geerbt, gegen seinen Willen; eigentlich wollte er singen. [▶ 48:52](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=2932)
+## Ein Erbe, das man annimmt
 
-> *„Er hat sein Erbe überwunden, indem er es angenommen hat."*
+Der Mensch, der sein Leben mit am stärksten verändert hat, war kein Verwandter. Christian Stauffacher, Buchhändler in Bern, stellte ihn *„fast schon von der Straße aus“* an, erzählt Bleisch nach dem Buch [▶ 48:06](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=2886). Er war nicht der Einzige: In der Buchhandlung arbeiteten noch andere, die wohl keine Diplome hatten und eigentlich nicht qualifiziert gewesen wären. Stauffacher war wenige Wochen vor der Sendung gestorben ([Börsenblatt, 03.11.2022](https://www.boersenblatt.net/news/christian-stauffacher-ist-tot-262211)). Den Laden hatte er selbst geerbt, eigentlich wollte er singen. Er fühlte sich verantwortlich und führte ihn weiter, aber auf seine Weise.
 
-Er führte den Laden weiter, aber auf seine Weise, und machte ihn zu einer Koordinate im geistigen Leben der Stadt. Bärfuss nennt das die Pointe seines eigenen Buches: Man brauche Aufmerksamkeit und Anerkennung, um zu verstehen, woher man kommt — damit man weiß, wohin man will, damit man nicht dort bleibt, wo man war. [▶ 49:37](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=2977)
+> *„Er hat sein Erbe überwunden, indem er es angenommen hat.“* [▶ 48:52](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=2932)
 
-Auf die Schlussfrage, was er seinen drei Kindern hinterlassen wolle, antwortet der Mann, der eine Bananenschachtel geerbt hat:
+Das finde sich wohl auch in seinem eigenen Buch, sagt Bärfuss. Es brauche Aufmerksamkeit und Anerkennung, um zu verstehen, woher man kommt, *„damit man weiß, wohin man will, damit man nicht dort bleibt, wo man war“* [▶ 49:37](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=2977).
 
-> *„Ich möchte, dass die Beziehung, die ich zu meinen Kindern habe, etwas ist, das bleibt. Und ich kann mir nichts vorstellen, das ich ihnen geben könnte als meine bedingungslose und vorbehaltlose Liebe."*
+Und was will er, selbst Vater, einmal vererben? *„Liebe“*, sagt er sofort.
 
-[▶ 56:31](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=3391)
+> *„Ich möchte, dass die Beziehung, die ich zu meinen Kindern habe, dass das etwas ist, das bleibt. Und ich kann mir nichts vorstellen, das ich ihnen geben könnte als meine bedingungslose und vorbehaltlose Liebe.“* [▶ 55:45](https://www.youtube.com/watch?v=EaMtTYfrO1w&t=3345)
+
+---
+
+## Was seither geschah
+
+*Stand: 30.12.2026*
+
+**Das Buch über die Mutter.** Im Mai 2026 erschien [*Königin der Nacht. Ein kurzes Buch über meine Mutter*](https://www.rowohlt.de/buch/lukas-baerfuss-koenigin-der-nacht-9783498003210), das Gegenstück zu *Vaters Kiste*. SRF überschrieb die Besprechung mit [„seine Mutter, die ihn nie liebte“](https://www.srf.ch/kultur/literatur/neues-buch-koenigin-der-nacht-lukas-baerfuss-ueber-seine-mutter-die-ihn-nie-liebte), und das Buch ist hart: *„ihre Liebe, ihre Zärtlichkeit, ihr Interesse hatte ich nie gespürt“*, liest ihm der Moderator daraus vor. In den Interviews klingt Bärfuss trotzdem fast wie 2022: *„Aber ich nahm die Lieblosigkeit meiner Mutter nicht persönlich“*, und wenn es in dem Buch eine Kritik gebe, *„dann trifft sie zuerst mich“* ([annabelle 2026](https://www.annabelle.ch/kultur/lukas-baerfuss-ich-habe-nicht-verstanden-wie-schwach-meine-mutter-war/)). Neu ist, dass er von seiner Trauer spricht. Die Mutter war 2022 vermutlich schon einige Jahre tot: Im Mai 2026 datiert der Moderator ihren Tod auf *„etwa vor acht Jahren“*. Sie hatte noch sechzig Franken auf dem Konto. Er hätte sie unterstützen können, sagt Bärfuss, *„und ich habe es nicht getan“* ([▶ 11:51](https://www.youtube.com/watch?v=uW6cE0eSoIQ&t=711)). Ob das Schreiben eine Befreiung gewesen sei?
+
+> *„Nein, nein, nein, davon kann und will ich mich nicht befreien. Ich will mich nicht von meiner Mutter befreien. (…) Ich will in eine Beziehung treten, in eine Beziehung mit der toten Mutter.“* ([SRF Literaturclub, Mai 2026, ▶ 9:23](https://www.youtube.com/watch?v=uW6cE0eSoIQ&t=563))
+
+**Erben in der Schweiz.** Seit 2023 darf man über einen größeren Teil seines Nachlasses frei verfügen, weil die Pflichtteile kleiner geworden sind ([ZGB, Art. 470 und 471](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de)). Dass überhaupt so viel in der Familie bleibt, stand am 30. November 2025 zur Abstimmung. Die Jungsozialisten wollten den Teil eines Erbes über 50 Millionen Franken zur Hälfte besteuern und das Geld für den Klimaschutz verwenden. 78,3 Prozent sagten Nein ([Swissvotes](https://swissvotes.ch/vote/681.00)). Ein Wort von Bärfuss zu dieser Abstimmung haben wir nicht gefunden. Beim herrenlosen Gut ist er geblieben: Schulden könne man ausschlagen, der Müll werde *„von keinem Erbrecht erfasst“* ([Münchner Feuilleton, 2023](https://www.muenchner-feuilleton.de/2023/11/04/lukas-baerfuss-interview-zum-literaturfest-muenchen/)).
+
+**Recht und Klima.** Die Lücke, von der er sprach, beschäftigt inzwischen die Gerichte. Am 9. April 2024 gab der Europäische Gerichtshof für Menschenrechte den Schweizer KlimaSeniorinnen recht: Menschen haben einen Anspruch darauf, dass der Staat sie wirksam vor schweren Folgen des Klimawandels schützt ([Urteil](https://hudoc.echr.coe.int/?i=001-233206)). Der Bundesrat hält die Forderungen des Urteils für erfüllt ([28.08.2024](https://www.admin.ch/de/nsb?id=102244)), das Ministerkomitee des Europarats sah das am 3. Dezember 2026 anders ([Climate Case Chart](https://www.climatecasechart.com/document/verein-klimaseniorinnen-schweiz-and-others-v-switzerland_6852)). Und im Juli 2025 erklärte der [Internationale Gerichtshof](https://www.icj-cij.org/case/187) in einem Gutachten, dass Staaten für die Verletzung ihrer Klimapflichten haften können, bis hin zur Wiedergutmachung, wenn sich der Zusammenhang mit dem Schaden nachweisen lässt. Die UN-Vollversammlung hat das im Mai 2026 aufgegriffen ([Resolution 80/263](https://digitallibrary.un.org/record/4118331/files/A_RES_80_263-EN.pdf)). Einen Erben hat das CO₂ damit noch nicht, aber eine Adresse, an die sich Betroffene wenden können.
+
+**Das Mittelmeer.** Seit 2014 hat die Internationale Organisation für Migration dort 35.954 Tote und Vermisste gezählt, 2.333 davon in diesem Jahr ([Datensatz](https://missingmigrants.iom.int/downloads), Einträge bis 18.12.2026).
 
 ---
 
 ## Faktencheck
 
-> [!success] Bestätigt — 20.000 Ertrunkene im Mittelmeer
-> Bärfuss nennt für die sieben Jahre bis 2022 rund 20.000 Menschen, die im Mittelmeer ertranken, weil sie die falschen Papiere hatten. Die Zahl ist eher zu niedrig gegriffen als zu hoch: Das Missing Migrants Project der IOM zählt seit Beginn der Erhebung 2014 über 25.000 Tote und Vermisste allein im Mittelmeer, für den Zeitraum 2015–2022 rund 22.000. Wer das Elend übertreiben wollte, hätte eine größere Zahl zur Hand gehabt.
-> Quelle: [IOM Missing Migrants Project — Mediterranean](https://missingmigrants.iom.int/region/mediterranean) · [Mediendienst Integration: Todesfälle auf den Fluchtrouten](https://mediendienst-integration.de/fluechtlinge/fluechtlinge-in-der-eu-und-eu-asylpolitik/wie-viele-todesfaelle-gibt-es-auf-den-fluchtrouten-in-die-eu/)
+> [!success] In der Größenordnung bestätigt: 20.000 Ertrunkene in sieben Jahren
+> Für die sieben Jahre bis zur Sendung zählt die Internationale Organisation für Migration (IOM) im Mittelmeer 18.456 Tote und Vermisste, bei rund 17.000 davon ist Ertrinken als Ursache eingetragen. Bärfuss hat also aufgerundet. Die IOM nennt ihre Zahlen ausdrücklich zu niedrig, weil viele Boote spurlos verschwinden.
+> Quelle: [IOM Missing Migrants Project, Datensatz Mittelmeer](https://missingmigrants.iom.int/downloads) (eigene Auszählung, Abruf 30.12.2026)
 
-> [!success] Bestätigt — Bernhard Matter, geköpft 1854
-> Der Aargauer Dieb und Ausbrecher Bernhard Matter (1821–1854) wurde am 24. Mai 1854 in Lenzburg vor über 2.000 Zuschauern öffentlich enthauptet — die letzte öffentliche Hinrichtung in der Geschichte des Kantons Aargau. Auch der Rest hält: Matter brach mehrfach aus (Baden, Lenzburg 1851, drei gescheiterte Versuche in der Festung Aarburg), und er hatte nie jemanden verletzt oder getötet. Seine Hinrichtung löste eine Debatte aus, die 1857 in ein neues Strafprozessrecht mündete; bundesweit verbot erst die Verfassung von 1874 die Todesstrafe. „Eines der letzten Justizopfer" ist damit keine Legende, sondern die historische Lage.
+> [!success] Bestätigt: Bernhard Matter, geköpft 1854
+> Der Dieb, Schmuggler und Ausbrecher Bernhard Matter (1821–1854) wurde in Lenzburg als letzter Mensch im Kanton Aargau öffentlich enthauptet, wegen Diebstahls. „Eines der letzten Justizopfer“, wie Bärfuss sagt, ist darum eine vertretbare Deutung. Ob er ein Vorfahr des Liedermachers war, lässt das Lied halb im Scherz offen; SRF nennt ihn einen „nicht-verwandten Vorfahren“.
 > Quelle: [Historisches Lexikon der Schweiz: Matter, Bernhard](https://hls-dhs-dss.ch/de/articles/042091/) · [SRF: Letzter öffentlich geköpfter Aargauer](https://www.srf.ch/news/schweiz/enthauptung-mit-folgen-letzter-oeffentlich-gekoepfter-aargauer-volksheld-und-buehnenstoff)
 
-> [!success] Bestätigt — Ehrendoktor der Universität Freiburg
-> Bärfuss erhielt am 15. November 2022 die Ehrendoktorwürde der Philosophischen Fakultät der Universität Freiburg (Schweiz), verliehen für sein literarisches und essayistisches Werk. Seine Dankesvorlesung trug den Titel „Wie wollen wir leben?" — die Sendung vom 27.11.2022 lag also nur zwei Wochen danach; „kürzlich" trifft es genau.
-> Quelle: [Universität Freiburg: Der Titel des Doktors Honoris Causa geht an Lukas Bärfuss](https://www.unifr.ch/lettres/de/news/news/28010/der-titel-des-doktors-honoris-causa-geht-an-lukas-barfuss)
+> [!success] Bestätigt: Ehrendoktor der Universität Freiburg
+> Bärfuss erhielt am 15. November 2022 die Ehrendoktorwürde der Philosophischen Fakultät der Universität Freiburg (Schweiz), zwölf Tage vor der Sendung.
+> Quelle: [Universität Freiburg](https://www.unifr.ch/lettres/de/news/news/28010/der-titel-des-doktors-honoris-causa-geht-an-lukas-barfuss)
 
-> [!success] Bestätigt — Haraways „Make Kin, not Babies"
-> Der Slogan stammt von Donna Haraway und steht in *Staying with the Trouble: Making Kin in the Chthulucene* (Duke University Press, 2016), wo ihn in den „Camille Stories" die fiktiven „Communities of Compost" tragen. Haraway entwickelte ihn 2018 im Band *Making Kin Not Population* (mit Adele Clarke) weiter.
-> Quelle: [Staying with the Trouble (Verlagsnachweis via Wikipedia)](https://en.wikipedia.org/wiki/Staying_with_the_Trouble)
+> [!warning] Verrutscht: „herrenloses Gut“ als erbrechtlicher Begriff
+> Im Erbrecht des Schweizerischen Zivilgesetzbuchs kommt das Wort nicht vor. Die „herrenlose Sache“ steht im Sachenrecht (Art. 664 und 718). Das Erbrecht sorgt gerade dafür, dass nichts ohne Zuständigen bleibt. Fehlen Erben, fällt der Nachlass an Kanton oder Gemeinde (Art. 466). Schlagen ihn alle aus, wie es bei Schulden geschieht, wickelt das Konkursamt ihn ab (Art. 573). Für die Atmosphäre gibt es nichts Vergleichbares, und darauf will Bärfuss hinaus.
+> Quelle: [Schweizerisches Zivilgesetzbuch](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de)
 
-> [!warning] Vereinfacht — „Herrenloses Gut" im Erbrecht
-> Das Zivilgesetzbuch nach Eugen Huber trat 1912 in Kraft — 2022 also 110 statt 100 Jahre; die Zuschreibung an Huber stimmt. Der Rechtsbegriff „herrenlose Sache" existiert, aber im **Sachenrecht** (Art. 664 und Art. 718 ZGB, Aneignung), nicht im Erbrecht. Dort gilt sogar das Gegenteil: Nach Art. 466 ZGB erbt bei fehlenden Erben das Gemeinwesen — der Kanton des letzten Wohnsitzes. Ein Nachlass wird nach Schweizer Recht gerade *nicht* herrenlos; der Gesetzgeber hat das bewusst verhindert. Bärfuss' Sache trifft zu (Vermögen ohne Erben fällt an die Allgemeinheit, für CO₂ gibt es keine solche Zuordnung), der Begriff ist verrutscht.
-> Quelle: [HLS: Zivilgesetzbuch (ZGB)](https://hls-dhs-dss.ch/de/articles/030734/2014-11-18/) · [caselaw.ch: Gesetzliche Erbfolge, Art. 466 ZGB](https://www.caselaw.ch/?p=1609) · [Art. 718 ZGB — Aneignung](https://www.swissrights.ch/gesetze/Artikel-718-ZGB-2025-DE.php)
+> [!warning] Vereinfacht: CO₂ habe „keinen Markt“ und „keine rechtliche Abdeckung“
+> Ein CO₂-Gesetz hat die Schweiz seit dem Jahr 2000, eine Abgabe auf Brennstoffe seit 2008 und den heutigen Emissionshandel seit 2013. Sie erfassen allerdings nur einen Teil der Emissionen und regeln nicht, wer für das haftet, was schon in der Luft ist.
+> Quelle: [CO₂-Gesetz von 1999](https://www.fedlex.admin.ch/eli/cc/2000/148/de) · [CO₂-Gesetz von 2011](https://www.fedlex.admin.ch/eli/cc/2012/855/de) · [Bundesamt für Umwelt: Emissionshandel](https://www.bafu.admin.ch/de/ehs-anlagen)
 
-> [!warning] Vereinfacht — „Rekordtiefe Zahl an Mord und Totschlag weltweit"
-> Bleischs Einwand gegen Bärfuss' Müll-Bilanz stützt sich auf einen Befund, der für Westeuropa massiv belegt ist: Manuel Eisners historische Reihen zeigen einen Rückgang von 30–40 Tötungsdelikten je 100.000 Einwohner im Spätmittelalter auf rund eines heute. *Weltweit* fehlt für „Rekordtief" die Datengrundlage — belastbare globale Zeitreihen reichen nur bis in die 1990er zurück. Und der jüngste Trend ist gebrochen: Die UNODC misst zwar einen Rückgang von 2,7 (2010) auf 2,3 je 100.000 (2021), doch 2021 stieg die Rate wieder auf ein Niveau, das es seit 2016 nicht gab — bei etwa 458.000 Getöteten.
-> Quelle: [UNODC Global Study on Homicide 2023, Kapitel 2 (PDF)](https://www.unodc.org/documents/data-and-analysis/gsh/2023/GSH23_Chapter_2.pdf) · Eisner, *Long-Term Historical Trends in Violent Crime*, Crime and Justice 2003 — doi:[10.1086/652229](https://doi.org/10.1086/652229) (Review-Arbeit, Grundlage der Pinker-Debatte)
+> [!warning] Zugespitzt: „der erste Kampf der bürgerlichen Gesellschaft“
+> Verfolgt wurden Arme und Fahrende lange vorher. Bettelverbote gibt es seit dem Spätmittelalter, Betteljagden und Abschiebungen prägten die Zeit vor 1800. Richtig ist, dass der moderne Staat etwas Neues tat: Er wollte die fahrende Lebensweise zum Verschwinden bringen. Das Heimatlosengesetz von 1850 bürgerte rund 30.000 Menschen zwangsweise ein. Zwischen 1926 und 1973 nahm das „Hilfswerk für die Kinder der Landstrasse“ rund 600 jenische Kinder ihren Eltern weg. Der Bundesrat erkennt das inzwischen als Verbrechen gegen die Menschlichkeit an.
+> Quelle: Historisches Lexikon der Schweiz: [Bettelwesen](https://hls-dhs-dss.ch/de/articles/016095/), [Heimatlose](https://hls-dhs-dss.ch/de/articles/016093/), [Fahrende](https://hls-dhs-dss.ch/de/articles/025616/) · [Schweizerischer Bundesrat](https://www.admin.ch/gov/de/start/dokumentation/medienmitteilungen/bundesrat.msg-id-104226.html)
 
-> [!warning] Vereinfacht — Die Kleinfamilie „begann in den 1950ern"
-> Bleischs Kernpunkt stimmt: Die bürgerliche Kleinfamilie ist ein historisches Konstrukt, keine Naturform. Die Datierung stimmt nicht. Das Modell entsteht im 18. Jahrhundert mit der Trennung von Wohn- und Arbeitsstätte und dem Auseinandertreten von männlicher Erwerbs- und weiblicher Haussphäre; im 19. Jahrhundert wird es zum bürgerlichen Leitbild. Die 1950er sind der *Höhepunkt* seiner Verallgemeinerung über alle Schichten hinweg. Die Verkürzung schwächt das eigene Argument eher: Ein 250 Jahre altes Konstrukt ist nicht weniger kontingent als ein 70 Jahre altes.
-> Quelle: [Uni Wuppertal — Kuster: Die bürgerliche Familie im Wandel (PDF)](https://philosophie.uni-wuppertal.de/fileadmin/philosophie/PDFs_allg/Kuster/Kuster_Familie_im_Wandel.pdf) · [socialnet Lexikon: Familie](https://www.socialnet.de/lexikon/Familie)
+> [!success] Im Kern bestätigt: eine „rekordtiefe“ Zahl an Tötungsdelikten
+> Bleischs Einwand trägt, soweit die weltweite Reihe reicht, und die beginnt erst mit dem Jahr 2000. Die Rate sank von 5,9 vorsätzlichen Tötungen je 100.000 Menschen (2015) auf 5,2 (2023), mit einem Ausreißer nach oben 2021. Kriegstote sind darin nicht enthalten.
+> Quelle: [Vereinte Nationen, SDG-Bericht 2025, Ziel 16](https://unstats.un.org/sdgs/report/2025/extended-report/Extended-Report-2025_Goal-16.pdf) · [Our World in Data, Reihe der UNODC seit 2000](https://ourworldindata.org/grapher/homicide-rate-unodc)
+
+> [!note] Korrigiert am 30.12.2026
+> Diese Note stand seit August 2026 auf einer lückenhaften automatischen Abschrift. Wir haben den Ton neu abgeschrieben und sie an ihm geprüft. Berichtigt ist vor allem dies: Bärfuss sagt nicht „viermal“, dass er Glück gehabt habe. Das Zitat über die Ahnen war falsch zusammengezogen, die *Hamlet*-Stelle stammte aus einer anderen Übersetzung. Mehrere Sätze gehörten Barbara Bleisch und nicht ihm. Der „produktive Widerspruch“ gilt dem Erzählen, nicht der Herkunft. Die Zahl der Ertrunkenen ist aufgerundet; wir hatten sie „eher zu niedrig“ genannt. Und zurückgenommen ist unser Nachtrag, sein Gleichmut gegenüber der Mutter habe nicht gehalten: Er stützte sich auf eine Schlagzeile, nicht auf seine Worte.
 
 ---
 
 ## Weiterführende Quellen
 
-*Aus der Video-Beschreibung:*
+*Zum Gespräch:*
 
-- [Sternstunde Philosophie vom 27.11.2022 — SRF Kultur](https://www.youtube.com/watch?v=EaMtTYfrO1w) — das vollständige Gespräch, Moderation Barbara Bleisch
-- Lukas Bärfuss: *Vaters Kiste. Eine Geschichte über das Erbe* (Rowohlt, 2022) — das Buch, aus dem das Gespräch hervorgeht → [genialokal](https://www.genialokal.de/Suche/?q=baerfuss+vaters+kiste)
+- [Sternstunde Philosophie vom 27.11.2022, SRF Kultur](https://www.youtube.com/watch?v=EaMtTYfrO1w), Moderation Barbara Bleisch
+- Lukas Bärfuss: *Vaters Kiste. Eine Geschichte über das Erben* (Rowohlt, 2022) → [genialokal](https://www.genialokal.de/Suche/?q=baerfuss+vaters+kiste)
 - Lukas Bärfuss: *Die Krone der Schöpfung. Essays* (Wallstein, 2020) → [genialokal](https://www.genialokal.de/Suche/?q=baerfuss+krone+der+schoepfung)
-- Lukas Bärfuss: *Koala* (Wallstein, 2014) — die im Gespräch erwähnte Auseinandersetzung mit dem Suizid seines Bruders → [genialokal](https://www.genialokal.de/Suche/?q=baerfuss+koala)
+- Lukas Bärfuss: *Koala* (Wallstein, 2014), Roman über die Selbsttötung des Bruders → [genialokal](https://www.genialokal.de/Suche/?q=baerfuss+koala)
+
+*Seither:*
+
+- Lukas Bärfuss: *Königin der Nacht. Ein kurzes Buch über meine Mutter* (Rowohlt, 2026) → [genialokal](https://www.genialokal.de/Suche/?q=baerfuss+koenigin+der+nacht)
+- [Lukas Bärfuss über *Königin der Nacht*](https://www.youtube.com/watch?v=uW6cE0eSoIQ), Gespräch mit Felix Münger, SRF Literaturclub, Mai 2026
 
 *Im Gespräch erwähnt:*
 
-- Mani Matter: *Bärnhard Matter* — das Lied über den hingerichteten Vorfahren, mit der Zeile „Um mich mir selbst z'erkläre, gieng i mym Stammbaum hindenache"
-- Donna Haraway: *Staying with the Trouble* (2016) — Herkunft des Slogans „Make Kin, not Babies" → [genialokal](https://www.genialokal.de/Suche/?q=haraway+staying+with+the+trouble)
-- Pierre Bourdieu — der Habitus-Begriff, von Bleisch eingebracht
-- Peter Weiss: *Abschied von den Eltern* · Franz Kafka: *Brief an den Vater* — von Bleisch als Gegenbeispiele genannt
-- William Shakespeare: *Hamlet*, II/2 („Welch ein Meisterwerk ist der Mensch") — gelesen von Sandra Hüller
-- Hannah Arendt — der Begriff der Natalität, von Bleisch eingebracht
-
-*Belege zum Faktencheck:*
-
-- [IOM Missing Migrants Project — Mediterranean](https://missingmigrants.iom.int/region/mediterranean) — laufend aktualisierte Datenbank der Toten und Vermissten, Basis fast aller Medienzahlen
-- [Mediendienst Integration: Wie viele Todesfälle gibt es auf den Fluchtrouten in die EU?](https://mediendienst-integration.de/fluechtlinge/fluechtlinge-in-der-eu-und-eu-asylpolitik/wie-viele-todesfaelle-gibt-es-auf-den-fluchtrouten-in-die-eu/) — deutschsprachige Aufbereitung mit Dunkelfeld-Einordnung
-- [Historisches Lexikon der Schweiz: Bernhard Matter](https://hls-dhs-dss.ch/de/articles/042091/) — biografischer Standardeintrag zur Figur aus Mani Matters Lied
-- [HLS: Todesstrafe in der Schweiz](https://hls-dhs-dss.ch/de/articles/009617/2022-09-29/) — Chronologie von den kantonalen Abschaffungen 1848 bis zur letzten zivilen Hinrichtung 1940
-- [UNODC Global Study on Homicide 2023](https://www.unodc.org/documents/data-and-analysis/gsh/2023/Global_study_on_homicide_2023_web.pdf) — maßgebliche globale Erhebung, inklusive der Grenzen ihrer eigenen Datenlage
-- Eisner, *Long-Term Historical Trends in Violent Crime* — doi:[10.1086/652229](https://doi.org/10.1086/652229) — die Referenzarbeit zum europäischen Jahrhunderte-Rückgang
-- [Universität Freiburg — Ehrendoktorwürde für Lukas Bärfuss](https://www.unifr.ch/lettres/de/news/news/28010/der-titel-des-doktors-honoris-causa-geht-an-lukas-barfuss) — Primärquelle der Fakultät, mit Begründung und Vorlesungstitel
-- [Zitatforschung (Gerald Krieghofer): Watzlawick](https://falschzitate.blogspot.com/search/label/Watzlawick) — zum Zitat „Man kann in der Wahl seiner Eltern nicht vorsichtig genug sein", das Bleisch im Gespräch Paul Watzlawick zuschreibt: durchgängig so überliefert, aber ohne Fundstelle in seinen Werken
+- Mani Matter: *Bärnhard Matter (1821–54)*, gedruckt in *Us emene lääre Gygechaschte* (1969)
+- Donna Haraway: *Staying with the Trouble* (2016), der Slogan „Make Kin Not Babies“ → [genialokal](https://www.genialokal.de/Suche/?q=haraway+staying+with+the+trouble)
+- Pierre Bourdieu, der Begriff des Habitus; Hannah Arendt, die Natalität; beide von Bleisch eingebracht
+- Peter Weiss: *Abschied von den Eltern* · Franz Kafka: *Brief an den Vater*, Bleischs Beispiele für Eltern, die man nicht wählen kann
+- William Shakespeare: *Hamlet*, II. Akt, 2. Szene, gelesen von Sandra Hüller
+- [Zitatforschung (Gerald Krieghofer): Watzlawick](https://falschzitate.blogspot.com/search/label/Watzlawick) zu dem Satz „Man kann in der Wahl seiner Eltern nicht vorsichtig genug sein“, den Bleisch Paul Watzlawick zuschreibt: oft so überliefert, aber ohne Fundstelle in seinen Werken
 
 ---
 
@@ -298,51 +302,51 @@ Auf die Schlussfrage, was er seinen drei Kindern hinterlassen wolle, antwortet d
 
 ### → [[Steffen Mau — Spaltung der Gesellschaft]]
 
-Maus *Sortiermaschinen* geben Bärfuss' Pass-These den soziologischen Namen: Grenzen verschwinden nicht, sie filtern — wer den richtigen Pass hat, gehört zum globalen Mobilitätsadel, wer in Burkina Faso geboren wird, bleibt an seinen Ort gebunden. Maus zweiter Befund dreht sich gegen Bärfuss' Umfeld: Die stärkste Zustimmung zur Meritokratie findet sich in der Arbeiterklasse, nicht oben. Bärfuss ist die lebende Gegenprobe — der Aufsteiger, der die Erzählung verweigert, die ihn erklären soll.
+Ob man in Burkina Faso oder in der Schweiz geboren wird, mache einen riesigen Unterschied, sagt der Soziologe Steffen Mau, und Grenzen nennt er Sortiermaschinen. Bärfuss ist der, den sie auf die gute Seite sortiert haben, und er sagt es selbst. Mau sagt auch, dass der Glaube an die Leistung in Deutschland heute in der Arbeiterklasse am stärksten ist. Bärfuss kommt von dort und hält sich an diesen Glauben nicht. Beide sprechen nicht übereinander, die Brücke ist unsere.
 
 ### → [[Arlie Hochschild — Stolen Pride]]
 
-Hochschilds Stolz-Paradox ist die Kehrseite von Bärfuss' Ehrlichkeit. Wer seinen Stolz auf Individualismus gründet, schreibt sich den Erfolg zu — und das Scheitern gleich mit; die am härtesten Getroffenen sind kulturell am stärksten auf Selbstbeschuldigung programmiert. Bärfuss zerschneidet diesen Mechanismus an der Wurzel, indem er sich schon den Erfolg nicht zuschreibt. Wo Pikeville seine Scham an einen Demagogen verkauft, der sie in Fremdschuld verwandelt, kommt er ohne beides aus. Warum das so selten gelingt, hängt zwischen den beiden Notes.
+Wer seinen Stolz auf die eigene Leistung gründet, verbucht auch das Scheitern bei sich, so beschreibt die Soziologin Arlie Hochschild das Stolz-Paradox in Kentucky. Bärfuss schreibt sich schon den Erfolg nur zum kleineren Teil zu. Vielleicht muss er sich darum auch für das andere nicht schämen, so unsere Lesart.
 
 ### → [[Martyna Linartas — Unverdiente Ungleichheit]]
 
-Linartas beziffert, was Bärfuss erzählt: ein großer Teil der Vermögen ist ererbt (nach Piketty-Lesart über die Hälfte, nach den Bundesbank-Daten eher ein Drittel), sechs Generationen dauert ein Aufstieg aus der Armut in die Mitte. Sein ausgeschlagenes Erbe — Schulden und eine Bananenkiste — ist der Negativabdruck der Erbengesellschaft. In der Konsequenz gehen beide auseinander: Linartas will das Erbe fiskalisch umverteilen (Grunderbe), Bärfuss verschiebt die Frage auf das, was niemandem gehört und darum von keiner Erbschaftsteuer erfasst wird.
+Die Politikwissenschaftlerin Martyna Linartas rechnet vor, wie viel Vermögen ererbt ist (über die Hälfte, nach den Daten der Bundesbank eher ein Drittel) und wie lange ein Aufstieg dauert, nach einer Modellrechnung der OECD in Deutschland sechs Generationen. Bärfuss erbte Schulden und eine Kiste. Sie will besteuern und mit einem Grunderbe verteilen. Auch er will ein anderes Erbrecht, und in diesem Gespräch fragt er vor allem nach dem, was niemand erben will.
 
 ### → [[Tilo Wesche - Rechte der Natur Eigentum Kolonialismus]]
 
-Bärfuss benennt die Lücke und bleibt stehen: Für das CO₂ fehlt die Rechtsfigur. Wesche geht den Schritt weiter — Natur als Rechtssubjekt statt als Eigentumsobjekt, und zwar als Fortschreibung des bestehenden Rechts. Auch Bärfuss' Satz, die Krone der Schöpfung sei das Leben selbst, bleibt bei ihm ein Gefühl zur Welt und bekommt bei Wesche eine juristische Form. Umgekehrt zeigt Wesches Eigentumskritik die Rückseite, die Bärfuss übersieht: Wer alles zuordnet, öffnet auch den Handel damit.
+Bärfuss sagt, die neue Wirklichkeit müsse rechtlich gefasst werden, und lässt offen, wie. Der Philosoph Tilo Wesche hat einen Vorschlag: der Natur eigene Rechte geben, Eigentumsrechte eingeschlossen. Der Satz von der Krone, die dem Leben gehört, bekäme damit eine juristische Form.
 
 ### → [[Akala — Die verlorenen Seiten der Menschheitsgeschichte]]
 
-Zwei Autodidakten ohne Abschluss, die sich das Recht auf die eigene Erzählung nehmen — und dabei entgegengesetzt argumentieren. Bärfuss sagt, wer keine Ahnengalerie hat, habe dafür lebendige Erinnerung, und die Wahrheit habe etwas Totalitäres. Akala kämpft in der Oxford Union mit Herodot, Diodor und Grabungsbefunden darum, dass es sehr wohl eine belegbare Wahrheit gibt, die man ihm gestohlen hat. Für Bärfuss ist die fehlende Überlieferung Armut und wird zum Werkzeug; für Akala ist sie produzierte Auslöschung und muss zurückerobert werden. Dieselbe Leerstelle, zwei unvereinbare Antworten.
+Zwei, die nie studiert haben, und beide fragen, wer in der großen Erzählung fehlt. Der Rapper Akala antwortet mit Belegen, mit Herodot, Diodor und Grabungen: Diese Geschichte gab es, sie wurde verschwiegen. Bärfuss traut eher der lebendigen Erinnerung derer, die keine Belege haben, und warnt vor jedem, der endgültig festlegt, wo die Wahrheit ist. Ausschließen muss sich das nicht, denn um die Wahrheit ringen will auch er.
 
 ### → [[Dominik Finkelde — Nietzsche Ueber Wahrheit und Luege]]
 
-„Die Wahrheit hat etwas Totalitäres" ist die praktische Kurzfassung dessen, was Finkelde an Nietzsche entfaltet: Wahrheit als gesellschaftlicher Friedensschluss, als erstarrte Metapher, als Konvention, die wir mit Erkenntnis verwechseln. Finkelde markiert auch die Gabelung, an der Bärfuss stehenbleibt — der Habermas-Weg, nach dem jedes Sprechen Geltungsansprüche erhebt, oder der Nietzsche-Weg, nach dem genau das die raffiniertere Täuschung ist. Die offene Frage dieser Note ist wörtlich diese Gabelung.
+Nietzsche nennt Wahrheit einen Friedensschluss, der ein Zusammenleben möglich macht. Der Philosoph Dominik Finkelde stellt ihm Jürgen Habermas gegenüber: Wer spricht, erhebt schon den Anspruch, Wahres zu sagen. Bärfuss' Satz, die Wahrheit habe *„etwas Totalitäres“*, klingt für sich genommen nach Nietzsche. Im Zusammenhang steht er näher bei Habermas, weil Bärfuss das Annähern und Verhandeln zur Demokratie zählt. Die Einordnung ist unsere.
 
 ### → [[Das verwobene Denken — im Geiste Edgar Morins]]
 
-Bärfuss' produktiver Widerspruch — durch die Herkunft determiniert und trotzdem frei, beides gleichzeitig, ohne Auflösung — ist Morins *dialogique* am eigenen Leib. Beide sagen dasselbe von zwei Seiten: Wenn zwei Wahrheiten kollidieren, liegt der Fehler im zu engen Rahmen. Bärfuss liefert dazu die konkrete Formel, die dem Morin-Gedanken fehlt: Man muss sich zuerst zuwenden, um sich entfernen zu können.
+Nichts sei ohne sein Gegenteil wahr, *„deshalb stimmt eben beides“*: Damit ist Bärfuss nah an dem, was Edgar Morin *dialogique* nennt, zwei gegensätzliche Logiken, die man beide braucht. Geprägt durch die Herkunft und trotzdem frei. Und um sich zu entfernen, muss man sich zuerst zuwenden.
 
 ### → [[Gefangene des Systems — Elitenerziehung und die Verrohung der Macht]]
 
-Beide arbeiten mit Bourdieus Habitus, von entgegengesetzten Enden der Leiter. Dort lernen junge Menschen an Eliteschulen, ihre Privilegien als natürlich zu *erleben*; hier führt Bärfuss vor, wie sich das Fehlen dieser Natürlichkeit anfühlt — der Ehrendoktor liegt in der Hand, und es fehlt das Wissen, wie man ihn trägt. Zusammengelesen: Der Vorsprung liegt nicht im Titel, sondern in der Selbstverständlichkeit, mit der man ihn führt.
-
+Bourdieus Habitus vom anderen Ende der Leiter. An Eliteschulen lernen Jugendliche, sich überall zu Hause zu fühlen. Bärfuss beschreibt, wie es ist, wenn einem diese Leichtigkeit fehlt: Der Titel ist verliehen, aber wie trägt man ihn?
 
 ### → [[Akala — Warum Shakespeare gerappt gehoert|Akala — Warum Shakespeare gerappt gehört]]
 
-Bärfuss sagt, wer keine Ahnengalerie hat, habe dafür lebendige Erinnerung — Akala führt die Berufsgruppe vor, die genau das war: die Griots, Dichter, Historiker und Genealogen in einer Person. Und wo Bärfuss beim Ehrendoktor nicht weiß, ob man das auf die Visitenkarte druckt, beschreibt Akala dieselbe Habitus-Grenze eine Etage früher: den Dreizehnjährigen, dem niemand die Rolle des Wissenshüters zeigt.
+Wer keine Ahnengalerie hat, trägt seine Erinnerung in Geschichten mit sich, sagt Bärfuss. Akala erzählt von den Griots in Westafrika, Dichtern, Historikern und Genealogen in einer Person, bei denen das Beruf war.
 
 ### → [[Paul Ricoeur — Die zweite Naivitaet]]
 
-Ricœur benutzt lieber das Wort *Erbe* als *Tradition*, weil ein Erbe eine Schuld erzeugt, die man nur bezahlt, indem man es fruchtbar macht. Die Bananenschachtel ist der Grenzfall dazu: Was tut man mit einem Erbe, das nur aus Schulden besteht? Und Bärfuss' Weigerung, das eigene Leben als Heldenreise zu erzählen, ist narrative Identität in ihrer schärfsten Form — dieselbe Geschichte immer wieder neu fassen dürfen, gerade gegen die Fassung, die andere für einen bereithalten.
+Der Philosoph Paul Ricœur sagt lieber *Erbe* als *Tradition*, weil ein Erbe eine Schuld erzeugt, die man bezahlt, indem man es fruchtbar macht. Was aber, wenn das Erbe nur aus Schulden besteht? Bärfuss hat es ausgeschlagen und dann ein Buch daraus gemacht. Mit Ricœurs Wort könnte man sagen, er habe es doch noch fruchtbar gemacht.
 
 ### → [[Geistesblitz/Omar Yaghi — Die Welt retten mit Chemie|Omar Yaghi — Die Welt retten mit Chemie?]]
 
 Ein zweiter Aufsteiger bei Barbara Bleisch, der die schöne Deutung ablehnt (Kindheit an der Wasserstelle, darum Wasser aus der Luft). Anders als Bärfuss erzählt er seinen Weg dann aber doch als Lohn harter Arbeit.
 
 ### → [[Harry Pfau — Harry macht satt]]
-Harry Pfau lebte dreizehn Jahre auf der Straße und erzählt seine Rückkehr ebenfalls nicht als Heldenreise: Neben der eigenen Entscheidung nennt er das Glück, dass ihm jemand half.
+
+Harry Pfau lebte dreizehn Jahre auf der Straße. Auch er nennt, neben der eigenen Verantwortung, das Glück, dass ihm jemand half.
 
 ### → [[Marcant und Maren — Kindheit in der Neonazi-Szene]]
 
@@ -350,7 +354,7 @@ Eine verwandte Konstellation aus der Sicht eines Mädchens: Marens Mutter folgte
 
 ### → [[Denker/Hanno Sauer — Klasse#Die Angst der Reichen|Hanno Sauer — Klasse]]
 
-Sauer liest aus der Angst der Reichen, arm zu sterben, ein stilles Eingeständnis, dass Glück und Zufall beim Aufstieg mitspielten; Bärfuss sagt dasselbe offen über sich. Und Sauers versteckte Signale sind genau das, wofür Bärfuss beim Ehrendoktor die Übung fehlt.
+Der Philosoph Hanno Sauer hört aus der Angst der Reichen, arm zu sterben, ein stilles Eingeständnis: dass Glück und Zufall dabei waren. Bärfuss sagt das offen über sich. Und um Signale, die nicht nach Signalen aussehen dürfen, geht es auch bei der Frage nach der Visitenkarte.
 
 ### → [[Denker/Demirovic und Sarbo — bell hooks und die Bedeutung von Klasse#Zwei Wege aus der Arbeiterfamilie|Demirović und Sarbo — bell hooks und die Bedeutung von Klasse]]
 
@@ -358,19 +362,19 @@ Eribon floh aus seiner Herkunft, bell hooks wollte ihr treu bleiben; Bärfuss' Z
 
 ### → [[Geistesblitz/Juergen Dinkel — Wie das Erben in der Familie blieb#Die Uhr, das Haus, die Schulden|Jürgen Dinkel — Wie das Erben in der Familie blieb]]
 
-Der Historiker stellt neben die großen Vermögen die vielen, die Schulden erben, und sagt, über sie werde kaum geredet. Bärfuss' Kiste gehört dazu. Dinkels offene Frage, warum Freunde so selten im Testament stehen, liest sich neben Bärfuss' Satz über Fürsorge jenseits der Familie besonders gut.
+Der Historiker stellt neben die großen Vermögen die vielen, die Schulden erben, und sagt, über sie werde kaum geredet. Bärfuss' Kiste gehört dazu. Dinkels offene Frage, warum Freunde so selten im Testament stehen, liest sich gut neben Bärfuss' Satz über die Freiheit in der Freundschaft.
 
 ### → [[Zeitgeist/Ramona Wuttig — Aller Aufstieg ist schwer#Die Galionsfigur, die nicht will|Ramona Wuttig — Aller Aufstieg ist schwer]]
 
-Auch die Soziologin Ramona Wuttig kam aus der Armut und will kein Beweis dafür sein, dass es jeder schafft. Wo Bärfuss seine Gesundheit nennt, nennt sie eine Lehrerin, eine Frau vom Jugendamt, eine vom BAföG und eine Professorin.
+Auch die Soziologin Ramona Wuttig kam aus der Armut und will kein Beweis dafür sein, dass es jeder schafft. Wo Bärfuss zuerst seine Gesundheit nennt, nennt sie eine Lehrerin, eine Frau vom Jugendamt, eine vom BAföG und eine Professorin.
 
 ---
 
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte
-> - Bärfuss führt sein Ankommen auf Gesundheit und Glück zurück statt auf Willen. *Was ändert sich an einer Gesellschaft, die Aufstiegsgeschichten als Glücksfälle liest statt als Beweise?* Und was verliert sie dabei?
-> - Er sagt, Freiheit bedeute auch Befreiung von der eigenen Herkunft — und gibt zugleich zu, dass ihn der Habitus bis in die Zahnstellung prägt. *Wenn beides gleichzeitig wahr ist: Woran erkennt man, wann man sich befreit hat, und wann man sich das nur erzählt?*
-> - Die 20.000 Ertrunkenen sind für Bärfuss der eigentliche Herkunftsskandal. *Warum empört uns eine ererbte Villa mehr als ein ererbter Pass, obwohl der Pass ungleich mehr entscheidet?*
-> - Wer keine Ahnengalerie hat, hat Geschichten — und Geschichten lassen sich nicht vererben wie Grundbesitz. *Was bedeutet das für ein Land, dessen Erinnerungskultur überwiegend aus Dokumenten besteht?*
-> - Bärfuss nennt das herrenlose Gut die eigentliche Erblast. *Welche anderen Dinge, die uns alle betreffen, haben in unserem Recht bis heute keinen Namen?*
+> - Bärfuss führt sein Ankommen eher auf Gesundheit und Glück zurück als auf seinen Willen. *Was ändert sich an einer Gesellschaft, die Aufstiegsgeschichten als Glücksfälle liest? Und was verliert sie dabei?*
+> - Freiheit bedeutet für ihn auch Befreiung von der eigenen Herkunft, und zugleich sieht er sich von ihr geprägt. *Woran erkennt man, dass man sich befreit hat, und wann erzählt man es sich nur?*
+> - *Warum empört uns eine geerbte Villa leichter als ein geerbter Pass?*
+> - Wer keine Ahnengalerie hat, hat Geschichten. *Und wer prüft sie, wenn es keine Dokumente gibt?*
+> - Bärfuss will sich um das kümmern, was niemandem gehört. *Was fällt dir ein, das alle betrifft und für das keiner zuständig ist?*

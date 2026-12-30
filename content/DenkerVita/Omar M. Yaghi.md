@@ -71,7 +71,7 @@ Keine parteipolitische Haltung erkennbar; zu Palästina äußert er sich öffent
 ## Verbindungen zu anderen Denkern
 
 - **[[DenkerVita/Ken Ono|Ken Ono]]** — dieselbe Wende von zwei Seiten: bei Ono wird das Wissen billig, bei Yaghi das Herstellen; bei beiden wird das Auswählen zur eigentlichen Arbeit. Und Yaghi ist einer der „unentdeckten Ramanujans“, die jemand entdeckt hat.
-- **[[DenkerVita/Lukas Baerfuss|Lukas Bärfuss]]** — zwei Aufsteiger bei Barbara Bleisch, die sich ihre Herkunft nicht als Heldenreise erzählen lassen; Bärfuss dankt dem Zufall, Yaghi der harten Arbeit.
+- **[[DenkerVita/Lukas Baerfuss|Lukas Bärfuss]]** — zwei Aufsteiger bei Barbara Bleisch, die sich ihre Herkunft nicht als Heldenreise erzählen lassen; Bärfuss dankt vor allem dem Glück, Yaghi der harten Arbeit.
 - **[[DenkerVita/Ulrike Herrmann|Ulrike Herrmann]]** — „technisch möglich, ökonomisch unbezahlbar“: die Rechnung, die Yaghis „nicht mein Bereich“ beim CO₂-Fang offenlässt.
 - **[[DenkerVita/Torsten Wilholt|Torsten Wilholt]]** — Erkenntnistheorie für Yaghis Laborregel (wiederholen, bevor man es Fakt nennt) und für die Frage, was Firmeninteressen mit der Verlässlichkeit von Zahlen machen.
 - **[[DenkerVita/Maren Urner|Maren Urner]]** — was Yaghi „eine Übung in Optimismus“ nennt, heißt bei Urner Hoffnung: Willenskraft und Wegkraft nach dem Rückschlag.

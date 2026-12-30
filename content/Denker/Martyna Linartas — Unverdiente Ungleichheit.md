@@ -321,7 +321,7 @@ Der transatlantische Zwilling. Dieselbe methodische Weichenstellung — Vermöge
 
 ### → [[Denker/Lukas Baerfuss — Die Fesseln der eigenen Herkunft|Lukas Bärfuss — Die Fesseln der eigenen Herkunft]]
 
-Bärfuss' ausgeschlagenes Erbe — Schulden und eine Bananenkiste — ist der Negativabdruck der Erbengesellschaft, die Linartas beziffert. In der Konsequenz gehen beide auseinander: Sie will das Erbe fiskalisch umverteilen, er verschiebt die Frage auf das, was niemandem gehört und darum von keiner Erbschaftsteuer erfasst wird — das CO₂ als herrenloses Gut.
+Bärfuss' ausgeschlagenes Erbe — Schulden und eine Bananenkiste — ist der Negativabdruck der Erbengesellschaft, die Linartas beziffert. Beide wollen, dass sich am Erben etwas ändert: Sie will es besteuern und umverteilen, er fordert ein neues Erbrecht und fragt in unserem Gespräch vor allem nach dem, was niemand erben will — das CO₂ als herrenloses Gut.
 
 ### → [[Ray Dalio — Der grosse Zyklus und die Rechnung Amerikas|Ray Dalio — Der große Zyklus und die Rechnung Amerikas]]
 
