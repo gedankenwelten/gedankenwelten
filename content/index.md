@@ -46,6 +46,30 @@ Die Gedankenwelten (luc)
 
 > → *25 weitere in* [[Geistesblitz]]
 
+### Kultur
+
+> **30.12.** — [[Kultur/Hans Maggi — Kurdistan im Nordirak|Hans Maggi — Kurdistan im Nordirak]]
+>
+> Zwei Wochen mit dem Fahrrad durch eine Region, die man hier meist nur aus den Nachrichten kennt. Sie beschenkt ihre Gäste, bis das Ablehnen unmöglich wird.
+
+> **25.12.** — [[Kultur/Hans Maggi — Liberia und Sierra Leone|Hans Maggi — Liberia und Sierra Leone]]
+>
+> Zwei Dörfer im Regenwald, zwei kaputte Brunnen, eine halbe Stunde Tanz. Gut eine Woche später fährt derselbe Mann neun Stunden lang an allen Menschen vorbei.
+
+> **25.12.** — [[Kultur/Hans Maggi — Sokotra|Hans Maggi — Sokotra]]
+>
+> Allein mit dem Rad über eine Insel am Rand des Krieges: Kinder, die rennen, ein Berg ohne Wasser, eine Ziege im Arm und ein Mann von vierundsechzig Jahren, der in seiner Höhle den ganzen Tag singt.
+
+> **24.12.** — [[Kultur/DW — Mariupol, neue Fassaden, alte Angst|DW — Mariupol: Neue Fassaden, alte Angst]]
+>
+> Von weitem sehen die Häuser gewöhnlich aus, von nahem scheint der Himmel hindurch. Eine Russin fährt Monat für Monat in das besetzte Mariupol und erzählt, wen sie dort im Auto hat.
+
+> **23.12.** — [[Kultur/ARTE Re — Junge Franzosen uebernehmen alte Hoefe|ARTE Re — Junge Franzosen übernehmen alte Höfe]]
+>
+> Ein Bauer hat keine Kinder, die den Hof wollen, zwei junge Leute haben keinen Hof. Im Aveyron finden sie zusammen, und dann kommt die Bank. Wem gehört das Land, von dem alle essen?
+
+> → *4 weitere in* [[Kultur]]
+
 ### Panorama
 
 > **30.12.** — [[Panorama/Wer macht die Meinung|Wer macht die Meinung?]]
@@ -145,30 +169,6 @@ Die Gedankenwelten (luc)
 > **28.12.** — [[Spuren/Ueber-sie-ohne-sie-wer-entscheidet-ueber-die-Kleinen|Über sie, ohne sie — wer entscheidet über die Kleinen?]]
 >
 > 1938 hieß es in Prag „über uns ohne uns“. Diese Spur prüft an den Verhandlungen über die Ukraine, Venezuela und Taiwan, ob die Großen wieder den Rahmen ziehen, bevor die Betroffenen am Tisch sitzen.
-
-### Kultur
-
-> **25.12.** — [[Kultur/Hans Maggi — Liberia und Sierra Leone|Hans Maggi — Liberia und Sierra Leone]]
->
-> Zwei Dörfer im Regenwald, zwei kaputte Brunnen, eine halbe Stunde Tanz. Gut eine Woche später fährt derselbe Mann neun Stunden lang an allen Menschen vorbei.
-
-> **25.12.** — [[Kultur/Hans Maggi — Sokotra|Hans Maggi — Sokotra]]
->
-> Allein mit dem Rad über eine Insel am Rand des Krieges: Kinder, die rennen, ein Berg ohne Wasser, eine Ziege im Arm und ein Mann von vierundsechzig Jahren, der in seiner Höhle den ganzen Tag singt.
-
-> **24.12.** — [[Kultur/DW — Mariupol, neue Fassaden, alte Angst|DW — Mariupol: Neue Fassaden, alte Angst]]
->
-> Von weitem sehen die Häuser gewöhnlich aus, von nahem scheint der Himmel hindurch. Eine Russin fährt Monat für Monat in das besetzte Mariupol und erzählt, wen sie dort im Auto hat.
-
-> **23.12.** — [[Kultur/ARTE Re — Junge Franzosen uebernehmen alte Hoefe|ARTE Re — Junge Franzosen übernehmen alte Höfe]]
->
-> Ein Bauer hat keine Kinder, die den Hof wollen, zwei junge Leute haben keinen Hof. Im Aveyron finden sie zusammen, und dann kommt die Bank. Wem gehört das Land, von dem alle essen?
-
-> **23.12.** — [[Kultur/ARTE Re — Ein Dorf laesst seine Alten nicht im Stich|ARTE Re — Ein Dorf lässt seine Alten nicht im Stich]]
->
-> Herminia ist 84 und hat keine Zeit. In Pescueza, einem Dorf mit rund 150 Leuten, sollen die Alten bleiben können, solange es irgend geht. Was es braucht, damit am Tisch niemand fehlt.
-
-> → *3 weitere in* [[Kultur]]
 
 ### Gedanken
 

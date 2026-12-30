@@ -3589,12 +3589,13 @@ tags:
 
 | | |
 |---|---|
-| **Video** | [Kampf gegen die Hitze im Irak / Kurdistan — Fahrrad-Weltreise im Nordirak [#12]](https://www.youtube.com/watch?v=u1JrMDld6L4) (58:54, Aufnahmen Juni 2023) |
+| **Video** | [Kampf mit der Hitze im Irak / Kurdistan · Fahrradweltreise im Nordirak [#12]](https://www.youtube.com/watch?v=u1JrMDld6L4) (58:54, Aufnahmen Juni 2023, veröffentlicht 11.11.2023) |
 | **Notiz** | [[Hans Maggi — Kurdistan im Nordirak]] |
 | **DenkerVita** | [[DenkerVita/Hans Maggi]] |
 | **Kanal** | [Hans Maggi (YouTube)](https://www.youtube.com/channel/UCPR1tzTGQV2Unxsrr4XuLQg) — Etappe #12 der Fahrrad-Weltreise „Rückenwind" |
 | **Route** | [Gefahrene Strecke (Google Maps)](https://www.google.com/maps/d/u/0/viewer?mid=1JvK9M9g4CJroo4ahOONxLwOM5Zv3fX8) |
-| **Transkript** | `Gedankenwelten/Transkripte/Maggi_Irak_Kurdistan_Transkript.txt` (mlx-whisper large-v3-turbo — die YouTube-Auto-Untertitel sind unbrauchbar, weil YouTube die Sprache als Chinesisch erkennt) |
+| **Transkript** | `Gedankenwelten/Transkripte/Maggi_Irak_Kurdistan_Untertitel.vtt` (vom Kanal beigegebene Untertitel, die beste Fassung) · `…_Sprecher.txt` (wer spricht) · `…_Transkript.txt` (Whisper) |
+| **Zur Einordnung** | [House of Commons Library 2025](https://researchbriefings.files.parliament.uk/documents/CBP-10398/CBP-10398.pdf) · [End Cross-Border Bombing 2022](https://cpt.org/wp-content/uploads/ECBB-Report-en.pdf) · [Community Peacemaker Teams](https://cptik.org/reports-1) · [Attiya & Jones 2020](https://doi.org/10.1007/s42452-020-2669-4) · [UK Home Office, Dezember 2026](https://www.gov.uk/government/publications/turkey-country-policy-and-information-notes/country-bulletin-pkk-peace-process-turkey-december-2026-accessible) |
 
 ## Horst Evers / Fun Facts Utopia — Kostenloser ÖPNV
 

@@ -160,7 +160,7 @@ Wo Menschen wenig haben und viel teilen, hängt das oft an Bindungen, die sich v
 - **[[Harald Welzer und Barbara Bleisch — Grosszuegigkeit und Gegenwaertigkeit#„Wo genau lebst du Großzügigkeit?“|Harald Welzer und Barbara Bleisch]]:** Welzer findet seinen Euro für den Bettler nicht großzügig, weil er ihn nicht braucht; Bleisch hält die arme Familie dagegen, die sich den Urlaub spart, damit das Kind eine Ausbildung bekommt.
 - **[[Harry Pfau — Harry macht satt#Zehn Euro von einem, der auf der Straße lebt|Harry Pfau]]:** Ein Mann, der auf der Straße lebt, spendet ihm zehn Euro, und Harry nimmt sie an, weil das Nein eine Beleidigung wäre; wer ihm 200 Euro gibt, „dem tut's nicht weh“.
 - **[[GoodNews/Mats Schoenauer — Zehn gute Nachrichten 2026#Der gefundene Umschlag|Schwalbe]]** (obdachlos in Stuttgart, so nennt er sich): Er verschenkt 200 Euro Flaschenpfand und lehnt ab, was man ihm dafür geben will. „Ich habe, was ich brauche. Ich lebe bloß anders.“
-- **[[Hans Maggi — Kurdistan im Nordirak#Zwischen den Zeilen|Hans Maggi]]:** Menschen mit wenig Geld schenken zwei Radfahrern zwei Wochen lang mehr, als sie annehmen können; bei uns hat Großzügigkeit einen Anlass, dort keinen, außer dass jemand vorbeikommt.
+- **[[Hans Maggi — Kurdistan im Nordirak#Zwischen den Zeilen|Hans Maggi]]:** Ein Schuldirektor, ein Soldat, Müllmänner und eine Familie, die zu zwanzig in einem Haus lebt, schenken zwei Radfahrern im Nordirak zwei Wochen lang mehr, als sie annehmen können; „wie kann man denn so sein?“, fragt Hans.
 - **[[Vipassana — Metta#Zwei Hände voll Erde|S.N. Goenka]]:** Anāthapiṇḍika bedeckt einen Park mit Gold, und als er verarmt ist, bringt er zwei Hände voll Erde aus seinem Garten; „der gute Wille, die Motivation ist es, die zählt“, zwischen beiden Gaben sei kein Unterschied.
 - **[[Fred von Allmen — Dana, der innere Reichtum der Grosszuegigkeit#Warum Geben froh macht|Fred von Allmen]]:** Im Moment des Gebens fühlt man sich reich und verbunden, im nächsten Moment, beim Blick auf das, was man noch kriegen könnte, arm, und man hat doch in beiden Momenten gleich viel; „die Essenz des Gebens ist Loslassen“.
 - **[[Karl-Otto Zentel und Anica Heinlein — Nothilfe und Gaza#Vom Paket zum Sparverein|Karl-Otto Zentel]]:** In Somaliland legen Spargruppen ein Zehntel ihrer kleinen Beträge zurück, und in der Dürre halfen sie damit als Erste den Betroffenen; „diese Leute haben wirklich nicht viel“.
@@ -178,7 +178,7 @@ Wo Menschen wenig haben und viel teilen, hängt das oft an Bindungen, die sich v
 </details>
 
 > [!question] Die Reibung
-> Bengert sagt, Großzügigkeit komme nur aus der Fülle; Boshammer, für das Verzeihen habe jeder das Kapital; im Nordirak geben die, die wenig haben, mehr, als die Reisenden annehmen können, in Korndörfers Daten geben die Wohlhabenden mehr, und Goenkas verarmter Kaufmann bringt zwei Hände voll Erde und hält sie für keine kleinere Gabe als den Park voll Gold. *Wenn beides stimmt: Ist Fülle eine Frage des Geldes oder des Gefühls, genug zu haben, und lässt sich das zweite politisch herstellen?*
+> Bengert sagt, Großzügigkeit komme nur aus der Fülle; Boshammer, für das Verzeihen habe jeder das Kapital; im Nordirak geben Leute von der Straße und aus vollen Häusern mehr, als zwei Reisende annehmen können, in Korndörfers Daten geben die Wohlhabenden mehr, und Goenkas verarmter Kaufmann bringt zwei Hände voll Erde und hält sie für keine kleinere Gabe als den Park voll Gold. *Wenn beides stimmt: Ist Fülle eine Frage des Geldes oder des Gefühls, genug zu haben, und lässt sich das zweite politisch herstellen?*
 
 ---
 
@@ -212,7 +212,7 @@ Zu viel kann es auch für die Gruppe werden: Wo Kooperierende Trittbrettfahrer n
 - **[[Dietmar Dath und Wolfgang M. Schmitt — Verschwendung als Moeglichkeit#Von Mauss über Bataille zum Punk|Dietmar Dath]]:** Beim Potlatch demütigt den anderen, wer die größten Geschenke macht, „hier ist dein Schiff, schäm dich tot“; trotzdem ist ihm die [[Dietmar Dath und Wolfgang M. Schmitt — Verschwendung als Moeglichkeit#It takes a lot of money to look this cheap|Mitte]] kein Schwungrad, und „Verschwendung“ der Name, den die Knausrigen dem Überschuss geben.
 - **[[Goepel, Bleisch, El-Mafaalani, Schmitt — Verhaerten ueberall, und nun#Der Tisch, der Kuchen und wer davon redet|Maja Göpel]]:** Mit dem Politologen Andreas Püttmann: Wer narzisstischen Strukturen immer weiter gibt, lädt nicht ein, er kapituliert.
 - **[[Fabian Bernhardt - Ist die Rache der Ursprung der Moral#Vergeben, Verzeihen, Versöhnen — und die unendliche Kränkbarkeit|Wolfram Eilenberger]]** (im Gespräch mit Fabian Bernhardt): Eine Gesellschaft, in der jeder jedem alles verziehe, wäre fast taub für Gerechtigkeit.
-- **[[Hans Maggi — Kurdistan im Nordirak#Das Geschenk, das man nicht ablehnen kann|Hans Maggi]]:** Die Gastfreundschaft ist so unbedingt, dass Ablehnen unmöglich wird; nach Wochen voller geschenkter Chips, Kekse und Baklava nimmt er sich vor, wieder selbst zu kochen.
+- **[[Hans Maggi — Kurdistan im Nordirak#Das Geschenk, das man nicht ablehnen kann|Hans Maggi]]:** Die Gastfreundschaft ist so unbedingt, dass Ablehnen unmöglich wird; „Man hat einfach echt kein Mitspracherecht“, hört man die beiden Reisenden, und von geschenkten Chips, Keksen und Baklava haben sie irgendwann genug.
 
 <details><summary>Weitere Stimmen (12)</summary>
 

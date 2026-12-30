@@ -196,7 +196,7 @@ Die Frage endet mit der Reibung, ob Fülle eine Sache des Geldes ist oder des Ge
 
 ### → [[Kultur/Hans Maggi — Kurdistan im Nordirak#Das Geschenk, das man nicht ablehnen kann|Hans Maggi — Kurdistan im Nordirak]]
 
-In Kurdistan geschieht, was von Allmen „Großzügigkeit als Verbundenheit“ nennt: Menschen mit wenig Geld beschenken zwei Radfahrer ohne Anlass, und Müllmänner suchen etwas zum Verschenken und reichen am Ende einen Müllsack. Die Reisenden suchen einen Grund, den es nicht gibt, wie bei Zhuangzi, wo die Menschen einander lieben „und wissen nicht, dass es Nächstenliebe ist“.
+In Kurdistan sieht es aus wie das, was von Allmen „Großzügigkeit als Verbundenheit“ nennt: Zwei Radfahrer werden zwei Wochen lang beschenkt, und Müllmänner suchen etwas zum Verschenken und reichen am Ende einen Müllsack. „Wie kann man denn so sein?“, fragt Hans und findet keinen Grund. Vielleicht wüssten auch die Gebenden keinen zu nennen, wie bei Zhuangzi, wo die Menschen einander lieben „und wissen nicht, dass es Nächstenliebe ist“.
 
 ### → [[Zeitgeist/Annette Kehnel — Vom Mittelalter für die Zukunft lernen#Das Fegefeuer als Generationenvertrag|Annette Kehnel — Vom Mittelalter für die Zukunft lernen]]
 
