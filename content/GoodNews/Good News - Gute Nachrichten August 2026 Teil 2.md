@@ -302,7 +302,7 @@ Die Juni-Ausgabe hatte die Brücke als Leitmotiv — die Lösung, die einfacher 
 
 ### → [[Geistesblitz/Maren Urner — Radikal hoffnungsvoll|Maren Urner — Radikal hoffnungsvoll]]
 
-Das neurokognitive Fundament des Formats: Negativitätsbias, Angst-Journalismus, konstruktiver Journalismus als Gegenentwurf. Die Weiterdenken-Frage dieser Ausgabe — ob ein Kanal, der nur Gutes bringt, dasselbe Auswahlproblem hat wie einer, der nur Schlechtes bringt — ist genau die Frage, an der Urners Position sich beweisen muss. Und der HPV-Abschnitt ist ihr Kernbeispiel in Reinform: Ein Erfolg, der aus einem Nicht-Ereignis besteht, hat im Nachrichtensystem keine Form, in der er auftauchen könnte.
+Urner hat den konstruktiven Journalismus in Deutschland mit aufgebaut, dem dieses Format nahesteht. Die Weiterdenken-Frage dieser Ausgabe — ob ein Kanal, der nur Gutes bringt, dasselbe Auswahlproblem hat wie einer, der nur Schlechtes bringt — ist genau die Frage, an der Urners Position sich beweisen muss. Der HPV-Abschnitt passt dazu, das Beispiel ist unseres: Ein Erfolg, der aus einem Nicht-Ereignis besteht, hat im Nachrichtensystem keine Form, in der er auftauchen könnte.
 
 ### → [[Zeitgeist/Nicolaus und Winistoerfer — Warum wir die Welt vermessen|Madlen Nicolaus und Martin Winistörfer — Warum wir die Welt vermessen]]
 

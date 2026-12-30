@@ -207,7 +207,7 @@ Die Folge erinnert uns an Bregmans *Utopien für Realisten*: eine Idee, die unm�
 
 ### → [[Maren Urner — Radikal hoffnungsvoll]]
 
-Urner liefert das neurokognitive Fundament für die „Angst vor dem Gelingen": konstruktiver Journalismus gegen den Empörungsmodus, das Gehirn als lösungssuchendes Organ. Wo Evers *fragt*, warum wir uns Erfolg nicht zutrauen, erklärt Urner die mentale Mechanik dahinter.
+Urner gehört selbst zu den Hosts von *Fun Facts* und zeigt das Projekt in ihrem Vortrag als Beispiel gelebter Hoffnung: Fakten so erzählen, dass Menschen aus der Lähmung herauskommen, mit Humor als „Riesenanker“. Evers' Folge ist eine Probe darauf.
 
 ### → [[Maurice Hoefgen — Heute Show entlarvt Kanzler Merz]]
 

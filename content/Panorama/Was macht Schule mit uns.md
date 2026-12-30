@@ -76,7 +76,7 @@ Was geschieht mit dem Kind, das in der Schule keine Anerkennung findet? Es sucht
 - **[[Stephan Marks und Aladin El-Mafaalani — Unter der Wut die Scham#Publikumsfragen|Stephan Marks]]** (Publikumsfragen): Aus der Schwarzen Pädagogik ist man ins Gegenteil gesprungen, „du brauchst dich nicht zu schämen“, und beides hilft nicht.
 - **[[Goepel, Bleisch, El-Mafaalani, Schmitt — Verhaerten ueberall, und nun#Scham, Recht und das Nötigste|El-Mafaalani über Marks]]:** Ein großzügig gebautes Bildungssystem sagt: „Egal was du machst, du gehörst immer dazu.“
 - **[[Christine Braehler — Selbstmitgefuehl, Scham und reife Liebe#Der innere Kritiker Ein alter Freund in falscher Gestalt|Christine Brähler]]:** Der innere Kritiker ist verinnerlichte Schelte, ein Präventivschlag, um nicht von anderen geschimpft zu werden.
-- **[[Maren Urner — Radikal hoffnungsvoll#Drei Beispiele gelebter Hoffnung|Maren Urner]]:** Die Freedom Writers: Schüler, die Schule, Lehrerin und sich selbst hassten, wurden durch Hoffnung erreicht, nicht durch Disziplin.
+- **[[Maren Urner — Radikal hoffnungsvoll#Drei Beispiele gelebter Hoffnung|Maren Urner]]:** Die Freedom Writers: Schüler, die als unbelehrbar galten und Schule, Lehrerin und sich selbst hassten, erreichte die Lehrerin, indem sie sie Tagebuch schreiben ließ.
 - **[[Gerald Huether — Lebendigkeit und das Ende der Hierarchien#Einladen, Ermutigen, Inspirieren — Pädagogik ohne Objektivierung|Gerald Hüther]]:** Wer bewertet und belehrt, macht das Kind zum Objekt; führen darf man nur einladend.
 - **[[Robert Musil — Die Verwirrungen des Zoeglings Toerless#Die rote Kammer — der Raum, den die Institution nicht sieht|Robert Musil]]:** Demütigung gedeiht im toten Winkel der Institution, den eine Erziehung zur Fassade erzeugt.
 

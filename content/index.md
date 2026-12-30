@@ -22,6 +22,54 @@ Die Gedankenwelten (luc)
 
 *Alles fließt — auch eine Gedankenwelt. Hier sammelt sich, was zuletzt entstanden ist.*
 
+### Geistesblitz
+
+> **30.12.** — [[Geistesblitz/Maren Urner — Radikal hoffnungsvoll|Maren Urner — Radikal hoffnungsvoll: Denn unser Hirn gibt niemals auf]]
+>
+> Vor der überfluteten Straße warten die einen, die anderen denken an ein Boot. Für die Neurowissenschaftlerin Maren Urner ist Hoffnung eine Art zu denken, und man kann sie lernen.
+
+> **29.12.** — [[Geistesblitz/Katja Hoyer — Weimar, eine Stadt gewoehnt sich|Katja Hoyer — Weimar, eine Stadt gewöhnt sich]]
+>
+> Am Tag des Parteitags schreibt ein Buchbinder in sein Tagebuch, dass es Kuchen gab. Katja Hoyer folgt ihm und seinen Nachbarn durch zwanzig Jahre und fragt, ab wann es sich nicht mehr umkehren ließ.
+
+> **29.12.** — [[Geistesblitz/ARTE — Was ist Arbeit wert|Was ist Arbeit wert?]]
+>
+> Acht Kissen statt vier, die Matratze schwerer, der Lohn gleich. Eine ARTE-Doku fragt, wer festlegt, was Arbeit wert ist, und warum oft schlechter verdient, wer anderen nützt.
+
+> **29.12.** — [[Geistesblitz/Jacob Beautemps — Der Super-El-Nino 2026 und die Kunst der Zurueckhaltung|Der Super-El-Niño 2026 — und die Kunst der Zurückhaltung]]
+>
+> Im Juli 2026 war der Super-El-Niño eine Zahl: 81 Prozent. Jacob Beautemps erklärt, wie man sie liest. Inzwischen ist er da, und man sieht, wer rechtzeitig gehandelt hat.
+
+> **29.12.** — [[Geistesblitz/ARTE — Wer hat den Markt gemacht|Wer hat den Markt gemacht?]]
+>
+> Einen Python verkauft man nicht, sagt ein Ökonom aus Togo über sein Dorf. Aus Togo wurden Hunderttausende verkauft. Eine ARTE-Doku fragt, wer den Markt gemacht hat und wo er enden soll.
+
+> → *25 weitere in* [[Geistesblitz]]
+
+### Panorama
+
+> **30.12.** — [[Panorama/Was ist Hoffnung|Was ist Hoffnung?]]
+>
+> Ernst Bloch nannte sie enttäuschbar, Václav Havel löste sie vom Ausgang, Mark Benecke stellt sie jedem frei. Drei offene Fragen und die Stimmen, die sich daran reiben.
+
+> **29.12.** — [[Panorama/Wie teilt man eine endliche Welt|Wie teilt man eine endliche Welt?]]
+>
+> Wer glaubt, es reiche nicht für alle, greift zu. Am Bodensee einigten sich Fischer jedes Jahr neu, beim Ozon die ganze Welt. Offene Fragen dazu, wie man teilt, was nicht mehr wächst.
+
+> **29.12.** — [[Panorama/Wie werden gewoehnliche Menschen zu Taetern|Wie werden gewöhnliche Menschen zu Tätern?]]
+>
+> Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
+
+> **29.12.** — [[Panorama/Wann darf der Staat Preise setzen|Wann darf der Staat Preise setzen?]]
+>
+> Zwei Ökonominnen bauten 2022 dieselbe Gaspreisbremse und erzählen sie verschieden, als Signal und als Schutz. Drei offene Fragen: Muss der Preis in der Knappheit sprechen, wer bekommt die Entlastung, und wer verdient am Deckel?
+
+> **29.12.** — [[Panorama/Was macht die KI aus unserem Denken|Was macht die KI aus unserem Denken?]]
+>
+> Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben.
+
+> → *30 weitere in* [[Panorama]]
+
 ### Zeitgeist
 
 > **29.12.** — [[Zeitgeist/rp26 — Wer arm ist, soll traurig schauen|re:publica 26 — Wer arm ist, soll traurig schauen]]
@@ -69,54 +117,6 @@ Die Gedankenwelten (luc)
 > Ein gescheiter Mensch kann tot sein und ein einfacher lebendig. Erich Fromm 1973 über fünf Quellen, die für ihn eine sind, und über die Rache für ein ungelebtes Leben.
 
 > → *38 weitere in* [[Denker]]
-
-### Geistesblitz
-
-> **29.12.** — [[Geistesblitz/Katja Hoyer — Weimar, eine Stadt gewoehnt sich|Katja Hoyer — Weimar, eine Stadt gewöhnt sich]]
->
-> Am Tag des Parteitags schreibt ein Buchbinder in sein Tagebuch, dass es Kuchen gab. Katja Hoyer folgt ihm und seinen Nachbarn durch zwanzig Jahre und fragt, ab wann es sich nicht mehr umkehren ließ.
-
-> **29.12.** — [[Geistesblitz/ARTE — Was ist Arbeit wert|Was ist Arbeit wert?]]
->
-> Acht Kissen statt vier, die Matratze schwerer, der Lohn gleich. Eine ARTE-Doku fragt, wer festlegt, was Arbeit wert ist, und warum oft schlechter verdient, wer anderen nützt.
-
-> **29.12.** — [[Geistesblitz/Jacob Beautemps — Der Super-El-Nino 2026 und die Kunst der Zurueckhaltung|Der Super-El-Niño 2026 — und die Kunst der Zurückhaltung]]
->
-> Im Juli 2026 war der Super-El-Niño eine Zahl: 81 Prozent. Jacob Beautemps erklärt, wie man sie liest. Inzwischen ist er da, und man sieht, wer rechtzeitig gehandelt hat.
-
-> **29.12.** — [[Geistesblitz/ARTE — Wer hat den Markt gemacht|Wer hat den Markt gemacht?]]
->
-> Einen Python verkauft man nicht, sagt ein Ökonom aus Togo über sein Dorf. Aus Togo wurden Hunderttausende verkauft. Eine ARTE-Doku fragt, wer den Markt gemacht hat und wo er enden soll.
-
-> **29.12.** — [[Geistesblitz/ARTE — Neurodivers Anders denken besser arbeiten|ARTE Re: — Neurodivers: Anders denken, besser arbeiten?]]
->
-> Eine Auszubildende mit Tourette, ein autistischer IT-Berater, ein Forscher, der Zahlen in Farben sieht: ARTE fragt, wann Anderssein zur Stärke wird. Und wenn es niemandem nützt?
-
-> → *24 weitere in* [[Geistesblitz]]
-
-### Panorama
-
-> **29.12.** — [[Panorama/Wie teilt man eine endliche Welt|Wie teilt man eine endliche Welt?]]
->
-> Wer glaubt, es reiche nicht für alle, greift zu. Am Bodensee einigten sich Fischer jedes Jahr neu, beim Ozon die ganze Welt. Offene Fragen dazu, wie man teilt, was nicht mehr wächst.
-
-> **29.12.** — [[Panorama/Wie werden gewoehnliche Menschen zu Taetern|Wie werden gewöhnliche Menschen zu Tätern?]]
->
-> Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
-
-> **29.12.** — [[Panorama/Wann darf der Staat Preise setzen|Wann darf der Staat Preise setzen?]]
->
-> Zwei Ökonominnen bauten 2022 dieselbe Gaspreisbremse und erzählen sie verschieden, als Signal und als Schutz. Drei offene Fragen: Muss der Preis in der Knappheit sprechen, wer bekommt die Entlastung, und wer verdient am Deckel?
-
-> **29.12.** — [[Panorama/Was macht die KI aus unserem Denken|Was macht die KI aus unserem Denken?]]
->
-> Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben.
-
-> **29.12.** — [[Panorama/Wie handelt eine Demokratie|Wie handelt eine Demokratie?]]
->
-> Vom Willen zur Tat: Woran bleibt eine Demokratie hängen, wer berät und wer entscheidet, muss sie langsam sein, was kostet ein gebrochenes Versprechen, wer bewacht die Handelnden, und mit wem fängt sie nach einer Diktatur neu an? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
-
-> → *30 weitere in* [[Panorama]]
 
 ### Spuren
 

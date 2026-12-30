@@ -179,7 +179,7 @@ Der Lead Scientist vom Fraunhofer IAIS liefert die deutsche Parallele zu Onos Be
 Onos Kern — das Staunen als das eigentlich Menschliche, das die Notenjagd austreibt — ist exakt Aristoteles' *thaumázein* aus dieser Note: „Wer aufhört zu staunen, hört auf zu fragen." Beide setzen die offene Frage gegen die schnell ergoogelte Antwort; was bei Ono ökonomisch klingt (Wissen billig, Urteil teuer), formuliert diese Note philosophisch — das Aushalten der Lücke als die letzte seltene Fähigkeit.
 
 ### → [[Geistesblitz/Maren Urner — Radikal hoffnungsvoll|Maren Urner — Radikal hoffnungsvoll]]
-Urners KI-Paradox ist die direkte Kehrseite von Ono: nicht die Maschine, die menschlich wird, sondern der Mensch, der maschinell denkt — optimiert, standardisiert. Wo Ono die übersehene, verteilte Kreativität verteidigt, beschreibt Urner die Gefahr ihres Verschwindens als kognitive Gewohnheit.
+Urners letzter Satz ist die Kehrseite von Ono: Gefährlich werde es, wenn Menschen beginnen, wie die KI zu denken. Warum, lässt sie offen. Ono verteidigt die übersehene, verteilte Kreativität, und die ginge dabei wohl als Erstes verloren, so unsere Verbindung.
 
 ### → [[Denker/Markus Gabriel — KI als Resonanzfeld und Mu (scobel)|Markus Gabriel — KI als Resonanzfeld und Mu]]
 Ein produktiver Widerspruch: Gabriel sagt „KI *ist* Kreativität", Ono verortet Kreativität gerade im Menschlichen. Doch sie treffen sich frappant bei der *naiven Frage*: Gabriels „höhere geistige Freiheit, die an Dummheit grenzt" — die doof klingende Frage, die am weitesten trägt — ist Onos gute Frage und sein Plädoyer für die übersehenen Ramanujans.

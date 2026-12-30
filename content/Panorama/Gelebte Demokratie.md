@@ -197,4 +197,4 @@ Demokratische Räume von unten, auf dem Land: Vier Orte in Niedersachsen retten 
 | [[Panorama/NoAfD\|NoAfD]] | Die Defensive: Was gelebte Demokratie verteidigt |
 | [[Panorama/Wie kann Demokratie funktionieren\|Wie kann Demokratie funktionieren?]] | Die Bauweise: Wahl, Los, Abstimmung, Institutionen — wachsendes Schwester-Panorama |
 | [[Zeitgeist/rp26 — Stresstest fuer die Demokratie Ostdeutschland\|rp26 — Stresstest Demokratie Ostdeutschland]] | Mangelbedingungen · Demokratie ohne staatliche Förderstruktur im Osten |
-| [[Geistesblitz/Maren Urner — Radikal hoffnungsvoll\|Maren Urner — Radikal hoffnungsvoll]] | Neurobiologische Fundierung: Hoffnung als trainierbare Kapazität (Will Power + Way Power) — drei Praxisbeispiele: Positive Money, Freedom Writers, Funf |
+| [[Geistesblitz/Maren Urner — Radikal hoffnungsvoll\|Maren Urner — Radikal hoffnungsvoll]] | Hoffnung als Art zu denken, die man lernen kann (Willenskraft und Wegkraft, nach C. R. Snyder) — drei Praxisbeispiele: Positive Money, Freedom Writers, Fun Facts |

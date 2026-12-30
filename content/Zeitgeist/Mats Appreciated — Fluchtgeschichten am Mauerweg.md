@@ -170,7 +170,7 @@ Der dunkle Pol desselben Triptychons: Während aspekte zeigt, wie die vielen weg
 
 ### → [[Maren Urner — Radikal hoffnungsvoll]]
 
-Mats' Rahmenthese — Hoffnungslosigkeit sei oft ein Wahrnehmungsfehler, kein Weltzustand — ist fast wörtlich Urners neurologisches Argument, dass Hoffnung eine Denkweise aus Willens- und Wegkraft ist. Beide diagnostizieren denselben medialen Negativitätsbias und setzen ihm nicht Wegsehen, sondern genaueres Hinsehen entgegen.
+Mats' Rahmenthese — Hoffnungslosigkeit sei oft ein Wahrnehmungsfehler, kein Weltzustand — liegt nah bei Urner, die Hoffnung eine Art zu denken nennt, aus Willenskraft und Wegkraft. Mats setzt beim genaueren Hinsehen an, Urner bei der Frage, welche Wege man sich noch vorstellen kann.
 
 ### → [[Good News - Gute Nachrichten Juni 2026]]
 

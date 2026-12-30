@@ -199,7 +199,7 @@ Havels Unterscheidung — Hoffnung ist nicht Optimismus, sondern eine Haltung oh
 
 ### → [[Maren Urner — Radikal hoffnungsvoll]]
 
-Das kognitionswissenschaftliche Fundament der Naivitäts-Umkehrung: Urner beschreibt aktive Hoffnung als Willens- und Wegkraft — realistischer als der Fatalismus, der sich für nüchtern hält. Aziz führt denselben Punkt empirisch: Welcher der zwanzig Kriege ist gut ausgegangen?
+Auch Urner wehrt sich dagegen, dass Hoffnung als „naiv und dumm“ gilt. Sie beschreibt sie als Willenskraft und Wegkraft. Aziz führt denselben Punkt empirisch: Welcher der zwanzig Kriege ist gut ausgegangen?
 
 ### → [[Denker/Felwine Sarr - Gehoert Afrika die Zukunft|Felwine Sarr — Gehört Afrika die Zukunft?]]
 

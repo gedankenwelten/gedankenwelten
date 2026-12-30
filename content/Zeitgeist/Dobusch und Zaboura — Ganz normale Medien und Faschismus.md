@@ -176,7 +176,7 @@ Gutmairs Algorithmen-Kritik im Bundestalk und Dobusch/Zabouras Strukturanalyse d
 
 ### → [[Geistesblitz/Maren Urner — Radikal hoffnungsvoll|Urner — Radikal hoffnungsvoll]]
 
-Urners Begriff des Angst-Journalismus benennt die ökonomische Triebkraft hinter dem, was Dobusch/Zaboura als strukturelle Berufslogik beschreiben: Klick-Optimierung erzeugt Katastrophenframes, Katastrophenframes erzeugen Passivität, Passivität begünstigt populistische Narrative — ein Kreis, den Dobusch/Zaboura als Faschismus-Normalisierung beschreiben und Urner als Angst-Kontagion. Urners konstruktiver Journalismus (*Perspective Daily*) ist der direkte institutionelle Gegenvorschlag zu "Performing Balance by Practicing Bias".
+Urner spricht auf derselben re:publica darüber, was Dauerangst mit Menschen macht: Sie lähmt, und wer Angst hat, verbreitet sie weiter; in der Ankündigung ihres Vortrags heißt es, das verstärke populistische Stimmen. Dobusch und Zaboura zeigen, wie Redaktionen ohne böse Absicht dazu beitragen können, so unsere Verbindung. Der konstruktive Journalismus, den Urner mit *Perspective Daily* aufgebaut hat, ist ein möglicher Gegenvorschlag zu "Performing Balance by Practicing Bias".
 
 ### → [[Zeitgeist/Topfvollgold — Die Wahrheit ueber die Oeffentlich-Rechtlichen|Topfvollgold — Die Wahrheit über die Öffentlich-Rechtlichen]]
 

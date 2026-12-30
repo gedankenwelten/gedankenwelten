@@ -336,7 +336,7 @@ Moukheiber erzählt dieselbe Ursprungsgeschichte, mit dem Tiger statt dem Löwen
 
 ### → [[Geistesblitz/Maren Urner — Radikal hoffnungsvoll|Maren Urner — Radikal hoffnungsvoll]]
 
-Urner teilt Leppins Diagnose bis ins Bild der Savanne. Ihr Gegenmittel ist aber Hoffnung, aus Willenskraft und Wegkraft, und Hoffnung ist für sie ausdrücklich kein Optimismus. An dieser Unterscheidung hängt der Befund, den die Nachbesprechung aus Leppins Klima-Kapitel zieht: Eine optimistische Botschaft senkte in einem Experiment die Bereitschaft zu handeln. Leppins Video liefert vor allem das Gefühl, dass es besser wird, und wenig Wegkraft; nur bei der KI zeigt es, wie geteilte Unruhe zu Gesetzen wird.
+Urner teilt Leppins Diagnose, dass Dauerangst nicht gesund ist und niemanden handeln lässt. Ihr Gegenmittel ist aber Hoffnung, aus Willenskraft und Wegkraft, und Hoffnung ist für sie ausdrücklich kein Optimismus. An dieser Unterscheidung hängt der Befund, den die Nachbesprechung aus Leppins Klima-Kapitel zieht: Eine optimistische Botschaft senkte in einem Experiment die Bereitschaft zu handeln. Leppins Video liefert vor allem das Gefühl, dass es besser wird, und wenig Wegkraft; nur bei der KI zeigt es, wie geteilte Unruhe zu Gesetzen wird.
 
 ### → [[GoodNews/Good News - Gute Nachrichten November 2026 Teil 2|Good News — Gute Nachrichten November 2026 Teil 2]]
 

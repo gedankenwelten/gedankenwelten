@@ -2,7 +2,7 @@
 title: "Was ist Hoffnung?"
 date: 2026-12-24
 erstellt: 2026-12-24
-aktualisiert: 2026-12-29
+aktualisiert: 2026-12-30
 description: "Ernst Bloch nannte sie enttäuschbar, Václav Havel löste sie vom Ausgang, Mark Benecke stellt sie jedem frei. Drei offene Fragen und die Stimmen, die sich daran reiben."
 panorama-art: wachsend
 raetsel: "Das Eis liegt noch. Sie teeren schon das Boot."
@@ -81,6 +81,8 @@ Gut untersucht sind andere Antriebe: das Gefühl von Ungerechtigkeit, besonders 
 
 Auch das Beruhigen hat seinen Preis. Politik belastet viele Menschen im Alltag, und gerade das schlechte Gefühl drängt sie zum Handeln; wer sich ablenkt oder die Sache umdeutet, dem geht es besser, aber er will weniger tun ([Ford u. a. 2023](https://doi.org/10.1037/pspa0000335), Tagebuchstudien und Experimente, USA). Gemeinsam Erlebtes scheint beides zu verbinden: Nach Volksmärschen und Demonstrationen fühlten sich Teilnehmende einander näher und trauten sich mehr zu ([Páez u. a. 2015](https://doi.org/10.1037/pspi0000014), vier Studien).
 
+Und wenn die Wege wirklich versperrt sind? In Mexiko hob ein Kurs nach Snyders Theorie die Hoffnung von Kreditnehmerinnen etwas, ihre Betriebe liefen ein wenig besser, bei Umsatz und Gewinn blieb es unsicher ([Rojas Valdés u. a. 2021](https://doi.org/10.1093/oep/gpaa039), Feldexperiment). In Niger half sehr armen Frauen, die ohnehin monatlich Geld bekamen, ein Training samt Gesprächen im Dorf ähnlich viel wie ein größerer Geldbetrag, und am meisten half beides zusammen ([Bossuroy u. a. 2022](https://doi.org/10.1038/s41586-022-04647-8), randomisierter Versuch). Ermutigung wirkt also auch in Armut; ganz ohne materielle Hilfe wurde sie in keinem der beiden Versuche geprüft.
+
 Manchmal fehlt vielleicht weniger die Hoffnung als das Wissen voneinander. Weltweit wären 69 Prozent bereit, ein Prozent ihres Einkommens für den Klimaschutz zu geben, und in allen untersuchten Ländern unterschätzen die Befragten, wie viele andere das auch sind ([Andre u. a. 2024](https://doi.org/10.1038/s41558-024-01925-3), Befragung in 125 Ländern; gezahlt hat niemand).
 
 **Die Stimmen**
@@ -94,6 +96,7 @@ Manchmal fehlt vielleicht weniger die Hoffnung als das Wissen voneinander. Weltw
 - **[[Denker/Barbara Bleisch — Welcher Mensch moechte ich gewesen sein#Meine Steuer macht den Braten auch nicht fett|Barbara Bleisch]]:** Die eigene Steuer macht den Braten auch nicht fett, und trotzdem hört niemand deswegen auf zu zahlen. Beim Klima zählt für sie der faire Anteil; sie glaubt auch, dass jeder Beitrag wirkt, aber daran hängt es nicht. So gelesen kommt man ohne Hoffnung auf Erfolg aus, das ist unsere Folgerung.
 - **[[DenkerVita/Monika Ruehl#3. Hoffnung ist keine Strategie, und an der Regulierung ist nicht immer Brüssel schuld|Monika Rühl]]:** Die Direktorin des Schweizer Wirtschaftsverbands hielt den Gegnern des EU-Pakets vor, das „Prinzip Hoffnung“ sei keine Strategie: Wo ist eure Alternative?
 - **[[Denker/Walther Ziegler — Marx in 60 Minuten#Religionskritik — Opium des Volkes|Karl Marx]]** (bei Walther Ziegler): Wer die Unterdrückten auf ein Jenseits hoffen lässt, zieht ihre Kraft vom Diesseits ab.
+- **[[Geistesblitz/Maren Urner — Radikal hoffnungsvoll#Hoffnung als Denkweise Willenskraft + Wegkraft|Maren Urner]]:** Wer wenig Hoffnung hat, wartet vor der überfluteten Straße, wer viel hat, baut vielleicht ein Boot. In einem [Essay](https://www.republik.ch/2026/03/23/was-ich-meine-wenn-ich-hoffnung-sage) schreibt sie: „Denn nur wer hofft, kann handeln.“ Benecke würde das bestreiten.
 
 > [!question] Die Reibung
 > Celikates wäre es vor Kolleginnen aus der Türkei oder Hongkong fast peinlich, keine Hoffnung mehr zu haben, Benecke hält sie für Geschmackssache, und beide wollen, dass man handelt. *Wenn Menschen auch ohne Hoffnung das Richtige tun: Wozu verlangen wir sie dann voneinander, für die Sache oder für uns?*
@@ -133,6 +136,7 @@ Bewirkt das Ausmalen einer besseren Gesellschaft etwas? Ein wenig. Wer sich eine
 | 25.12.2026 | [[Zeitgeist/Maja Goepel — Wer darf auschecken#Beruhigt oder gelähmt?\|Maja Göpel — Wer darf auschecken?]] | Hilft Hoffnung beim Handeln? Was Rückzug und Ablenkung kosten (Ford 2019 und 2023), was gemeinsames Erleben kann und was nicht (Páez 2015, Tarr 2016) |
 | 25.12.2026 | [[Denker/Barbara Bleisch — Welcher Mensch moechte ich gewesen sein#Zählt mein Beitrag, wenn er nichts ändert?\|Barbara Bleisch — Welcher Mensch möchte ich gewesen sein?]] | Hilft Hoffnung beim Handeln? Der faire Beitrag ohne Aussicht auf Wirkung (Nefsky 2019), unterschätzte Bereitschaft der anderen (Andre 2024) · Bleisch als Stimme |
 | 29.12.2026 | [[Zeitgeist/Mark Benecke — Umwelt-Messungen Sommer 2026#Hilft es, die Leute zu erschrecken?\|Mark Benecke — Umwelt-Messungen Sommer 2026]] | Hilft Hoffnung beim Handeln? Was Schrecken bewirkt und was gemeinsame Wirksamkeit (Vlasceanu 2024, Goldwert 2026) |
+| 30.12.2026 | [[Geistesblitz/Maren Urner — Radikal hoffnungsvoll#Wenn der Weg wirklich versperrt ist\|Maren Urner — Radikal hoffnungsvoll]] | Hilft Hoffnung beim Handeln? Was Ermutigung in Armut bewirkt, neben Krediten und Geld (Rojas Valdés 2021, Bossuroy 2022), Snyder gegen Havel · Urner als Stimme |
 
 ---
 

@@ -318,7 +318,7 @@ Das Connecticut-Segment ist die Wiederholung eines Musters: Schon im April tilgt
 
 ### → [[Maren Urner — Radikal hoffnungsvoll]]
 
-Urner liefert das neurokognitive Fundament des Formats: Negativitätsbias, Angst-Journalismus, konstruktiver Journalismus als Gegenentwurf. Die August-Ausgabe ist zudem ein Testfall ihrer „radikalen Hoffnung" — die Klimaszenarien-Meldung hält Fortschritt (Worst-Case unrealistisch) und gebrochenes Versprechen (1,5 Grad fällt) in einem Atemzug zusammen, ohne in eine Richtung zu kippen.
+Urner hat den konstruktiven Journalismus in Deutschland mit aufgebaut, dem dieses Format nahesteht. Die August-Ausgabe ist, so unsere Verbindung, ein Testfall ihrer „radikalen Hoffnung“ — die Klimaszenarien-Meldung hält Fortschritt (Worst-Case unrealistisch) und gebrochenes Versprechen (1,5 Grad fällt) in einem Atemzug zusammen, ohne in eine Richtung zu kippen.
 
 ### → [[Tim Meyer und Jan Hegenberg — China Energiewende]]
 

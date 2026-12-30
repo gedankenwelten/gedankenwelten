@@ -301,7 +301,7 @@ Gesundheits-Parallele: Mai meldete Chiles Lepra-Elimination und −60 % Kinderst
 
 ### → [[Maren Urner — Radikal hoffnungsvoll]]
 
-Urner liefert das neurokognitive Fundament des ganzen GoodNews-Formats: Negativitätsbias, „Angst-Journalismus" und konstruktiver Journalismus als Gegenentwurf. Leppins neun Erfolgsmeldungen sind die praktische Anwendung ihrer „radikalen Hoffnung" — das Bessere zeigen, statt nur den täglichen Weltuntergang.
+Urner hat mit *Perspective Daily* den konstruktiven Journalismus in Deutschland mit aufgebaut, dem auch dieses Format nahesteht. Bei ihr ist Hoffnung allerdings mehr als gute Nachrichten: Sie braucht den Willen, etwas zu ändern, und eine Vorstellung vom Weg. Leppins neun Erfolgsmeldungen zeigen, dass es solche Wege gibt; gehen muss man sie selbst.
 
 ### → [[ARTE — Woher bekommen wir saubere Energie? (Gute Nachrichten vom Planeten)]]
 
