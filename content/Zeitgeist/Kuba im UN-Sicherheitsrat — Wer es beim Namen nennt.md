@@ -69,6 +69,8 @@ Sein stärkstes Argument richtet sich an den Saal. Dass so viele Kubaner auf ame
 
 Ob die Mehrheit der Kubaner denkt wie er, weiß niemand; auf der Insel kann man es nicht gefahrlos erheben, und auch er behauptet, für sie zu sprechen. Aber die Frage, die er stellt, bleibt im Raum. London, Kopenhagen und Riga erinnern später daran, dass sie die Lage der Menschenrechte in Kuba seit langem kritisieren. Waltz dankt Ferrer für seinen Mut, Havanna beschimpft ihn. Auf seinen Vorwurf geht keine der Regierungen ein, die er meint. *(Ferrer sprach auch über seine Verurteilung; was davon im Saal ankam, war falsch übersetzt → [[#Was zwischen den Sprachen verloren ging]])*
 
+→ [[DenkerVita/Jose Daniel Ferrer|DenkerVita]]
+
 ### Neunzig Meilen
 
 Mike Waltz, der Botschafter der USA, hat Bilder mitgebracht. Auf einem Plakat steht „90 MILES. MINUTES AWAY“ ([Guardian](https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump)). Präsident Trump habe seine Pflicht getan, er habe die Heimat vor einer wachsenden Bedrohung geschützt, „nur 90 Meilen vor meinem Heimatstaat Florida“. Nachts habe man zugeschlagen, damit niemand zu Schaden komme. „Er hatte verdammt recht, diesen Befehl zu geben“ [▶ 1:04:24](https://transcripts.un.org/en/sc/10314?t=1:04:24).

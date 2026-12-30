@@ -2606,3 +2606,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Thomas Bauer
 **Status:** ✓ Vollanalyse → [[DenkerVita/Thomas Bauer]]
+
+## José Daniel Ferrer
+**Status:** ✓ Vollanalyse → [[DenkerVita/Jose Daniel Ferrer]]

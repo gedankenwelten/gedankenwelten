@@ -98,6 +98,7 @@ Festhalten will er sich an der Gesellschaft. Als er im März zurückkam, habe er
 - [[DenkerVita/Marie-Kristin Boese|Marie-Kristin Boese]] — Im November 2026 kamen beide im [Weltspiegel-Podcast](https://www.youtube.com/watch?v=kXm_hQjDBJU) über Kuba zu Wort. Er war in diesem Jahr im Frühjahr und im November auf der Insel, der Korrespondentin lehnte Havanna zwei Anträge ab.
 - [[DenkerVita/Vijay Prashad|Vijay Prashad]] — Der marxistische Historiker hat 2024 mit Noam Chomsky ein [Gesprächsbuch über Kuba](https://thenewpress.org/books/on-cuba/) veröffentlicht, das der Revolution und der Macht der USA nachgeht. Hoffmann spricht neben dem Druck von außen auch vom Versagen der Regierung in Havanna. Das Buch haben wir nicht gelesen, die Gegenüberstellung ist unsere.
 - [[DenkerVita/Ilko-Sascha Kowalczuk|Ilko-Sascha Kowalczuk]] — Revolutionen seien Sache von Minderheiten, sagt der Historiker der DDR. Hoffmann hat untersucht, warum das Weggehen die DDR stürzen half und Kuba eher stützte: Es kommt darauf an, ob der Staat das Tor selbst bewacht. Die beiden nebeneinanderzustellen ist unsere Idee.
+- [[DenkerVita/Jose Daniel Ferrer|José Daniel Ferrer]] — Der Oppositionelle im Exil hält den US-Schlag gegen Havanna für den Anfang vom Ende des Regimes, Hoffmann meint, er schweiße dessen Elite zusammen.
 
 ## Gedankenwelten-Notes
 
