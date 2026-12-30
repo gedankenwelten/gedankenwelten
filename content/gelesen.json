@@ -10,8 +10,8 @@
   },
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
-   "leser": 224,
-   "aufrufe": 240
+   "leser": 225,
+   "aufrufe": 241
   },
   {
    "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -94,11 +94,6 @@
    "aufrufe": 12
   },
   {
-   "pfad": "/DenkerVita/Giulia-Enders",
-   "leser": 11,
-   "aufrufe": 15
-  },
-  {
    "pfad": "/Denker/Simone-Weil-Aufmerksamkeit,-die-seltenste-Grosszuegigkeit",
    "leser": 11,
    "aufrufe": 12
@@ -112,6 +107,11 @@
    "pfad": "/DenkerVita/Valentina-Chiofalo",
    "leser": 11,
    "aufrufe": 11
+  },
+  {
+   "pfad": "/DenkerVita/Giulia-Enders",
+   "leser": 10,
+   "aufrufe": 14
   },
   {
    "pfad": "/Geistesblitz/Christian-Bauckhage-Schon-wieder-Dekaden-vergangen",
@@ -234,11 +234,6 @@
    "aufrufe": 7
   },
   {
-   "pfad": "/Denker/Edgar-Morin-Das-komplexe-Denken",
-   "leser": 5,
-   "aufrufe": 6
-  },
-  {
    "pfad": "/DenkerVita/Freddy-Leppin",
    "leser": 5,
    "aufrufe": 6
@@ -272,6 +267,11 @@
    "pfad": "/Zeitgeist/PhoenixRunde-Machtpoker-in-Peking,-Trump-trifft-Xi",
    "leser": 4,
    "aufrufe": 6
+  },
+  {
+   "pfad": "/Denker/Edgar-Morin-Das-komplexe-Denken",
+   "leser": 4,
+   "aufrufe": 5
   },
   {
    "pfad": "/DenkerVita/Joerg-Baberowski",
@@ -315,8 +315,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 40,
-     "aufrufe": 41
+     "leser": 41,
+     "aufrufe": 42
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -359,11 +359,6 @@
      "aufrufe": 9
     },
     {
-     "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-     "leser": 7,
-     "aufrufe": 8
-    },
-    {
      "pfad": "/Geistesblitz/Albert-Moukheiber-Mein-Hirn-und-ich",
      "leser": 7,
      "aufrufe": 8
@@ -372,6 +367,11 @@
      "pfad": "/DenkerVita/Jan-Keno-Janssen",
      "leser": 6,
      "aufrufe": 8
+    },
+    {
+     "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
+     "leser": 6,
+     "aufrufe": 7
     },
     {
      "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
@@ -494,6 +494,11 @@
      "aufrufe": 2
     },
     {
+     "pfad": "/Denker/Shida-Bazyar-Die-Luecken",
+     "leser": 2,
+     "aufrufe": 2
+    },
+    {
      "pfad": "/DenkerVita/Andrew-Fraser",
      "leser": 2,
      "aufrufe": 2
@@ -602,11 +607,6 @@
      "pfad": "/Zeitgeist/Nico-Semsrott-Bruessel-sehen-und-sterben",
      "leser": 1,
      "aufrufe": 2
-    },
-    {
-     "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
-     "leser": 1,
-     "aufrufe": 1
     }
    ]
   },
@@ -620,8 +620,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 224,
-     "aufrufe": 240
+     "leser": 225,
+     "aufrufe": 241
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -704,11 +704,6 @@
      "aufrufe": 12
     },
     {
-     "pfad": "/DenkerVita/Giulia-Enders",
-     "leser": 11,
-     "aufrufe": 15
-    },
-    {
      "pfad": "/Denker/Simone-Weil-Aufmerksamkeit,-die-seltenste-Grosszuegigkeit",
      "leser": 11,
      "aufrufe": 12
@@ -722,6 +717,11 @@
      "pfad": "/DenkerVita/Valentina-Chiofalo",
      "leser": 11,
      "aufrufe": 11
+    },
+    {
+     "pfad": "/DenkerVita/Giulia-Enders",
+     "leser": 10,
+     "aufrufe": 14
     },
     {
      "pfad": "/Geistesblitz/Christian-Bauckhage-Schon-wieder-Dekaden-vergangen",
@@ -844,11 +844,6 @@
      "aufrufe": 7
     },
     {
-     "pfad": "/Denker/Edgar-Morin-Das-komplexe-Denken",
-     "leser": 5,
-     "aufrufe": 6
-    },
-    {
      "pfad": "/DenkerVita/Freddy-Leppin",
      "leser": 5,
      "aufrufe": 6
@@ -882,6 +877,11 @@
      "pfad": "/Zeitgeist/PhoenixRunde-Machtpoker-in-Peking,-Trump-trifft-Xi",
      "leser": 4,
      "aufrufe": 6
+    },
+    {
+     "pfad": "/Denker/Edgar-Morin-Das-komplexe-Denken",
+     "leser": 4,
+     "aufrufe": 5
     },
     {
      "pfad": "/DenkerVita/Joerg-Baberowski",
@@ -935,8 +935,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 225,
-     "aufrufe": 242
+     "leser": 226,
+     "aufrufe": 243
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -1240,8 +1240,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 225,
-     "aufrufe": 242
+     "leser": 226,
+     "aufrufe": 243
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -1535,8 +1535,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 187,
-     "aufrufe": 187
+     "leser": 188,
+     "aufrufe": 188
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -1604,17 +1604,17 @@
      "aufrufe": 13
     },
     {
-     "pfad": "/DenkerVita/Giulia-Enders",
-     "leser": 10,
-     "aufrufe": 10
-    },
-    {
      "pfad": "/DenkerVita/Byung-Chul-Han",
      "leser": 10,
      "aufrufe": 10
     },
     {
      "pfad": "/Geistesblitz/Judith-Mangelsdorf-Flourishing-und-Mattering",
+     "leser": 9,
+     "aufrufe": 9
+    },
+    {
+     "pfad": "/DenkerVita/Giulia-Enders",
      "leser": 9,
      "aufrufe": 9
     },
