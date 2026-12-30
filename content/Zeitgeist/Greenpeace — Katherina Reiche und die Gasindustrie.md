@@ -270,6 +270,10 @@ Und dann die andere Rechnung. 2010 stand Deutschland für 43,5 Prozent der weltw
 
 ## Verbindungen
 
+### → [[Zeitgeist/Arne Semsrott — Wer darf in die Akten sehen#Der Bund schaut nach Berlin|Arne Semsrott — Wer darf dem Staat in die Akten sehen?]]
+
+Was aus dem Plan wurde, das Informationsfreiheitsgesetz einzuschränken: Eine Ausnahme für kritische Infrastruktur strich die Regierung im Dezember 2026 nach viel Protest aus einem Gesetzentwurf. An der großen Reform hält sie fest.
+
 ### → [[Zeitgeist/MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus|MONITOR — Energiewende rückwärts?]]
 
 Der Anfang dessen, was hier bilanziert wird. MONITOR zeigte im Frühjahr 2026 den Gesetzentwurf, der den Netzausbau zum Taktgeber der Erneuerbaren machen sollte, und fragte, wem das nützt. Ein halbes Jahr später liest Greenpeace in den Akten des Ministeriums, dass auch die Arbeit an den Netzen hinterherhinkt: 2 von 18 Meilensteinen der Roadmap Systemstabilität waren erreicht (ob sie schon fällig waren, sagt Greenpeace nicht). Im Dezember 2026 hat der Bundestag den umstrittenen Vorbehalt aus dem Gesetz gestrichen.

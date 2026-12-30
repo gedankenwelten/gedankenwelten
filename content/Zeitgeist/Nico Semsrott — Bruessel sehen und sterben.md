@@ -300,6 +300,10 @@ Damit lässt sich Semsrotts eigener Versuch noch einmal lesen. Als er seine Fehl
 
 ## Verbindungen
 
+### → [[Zeitgeist/Arne Semsrott — Wer darf in die Akten sehen#Was ein Verzeichnis bewirkt|Arne Semsrott — Wer darf dem Staat in die Akten sehen?]]
+
+Eine Probe auf die Forschung hier: FragDenStaat, für das der Bruder arbeitet, schrieb die deutschen Steueroasen in ein Verzeichnis, Monate später durchsuchten Fahnder eines der Häuser. Dass auch die höhere Mindeststeuer darauf zurückgeht, gibt die Drucksache nicht her.
+
 ### → [[Wie handelt eine Demokratie#Wer bewacht die Handelnden?|Panorama: Wie handelt eine Demokratie?]]
 
 Dort steht Semsrott unter der Frage, wer die Handelnden bewacht, neben Stimmen, die ihm widersprechen: Ardalan Ibrahim will Beratungen geheim halten, Luhmann misstraut der ständigen Entlarvung.

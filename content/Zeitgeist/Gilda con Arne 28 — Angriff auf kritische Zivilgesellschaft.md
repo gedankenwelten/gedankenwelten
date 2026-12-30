@@ -107,7 +107,7 @@ Amadeu Antonio Stiftung, Hate Aid, Kreuzberger Initiative gegen Antisemitismus, 
 
 [▶ 54:42](local?t=3282)
 
-Parallel: **Informationsfreiheitsgesetze werden eingeschränkt** — in Berlin bereits vollzogen, in Mecklenburg-Vorpommern, Thüringen und Schleswig-Holstein geplant. Das Berliner IFG ermöglichte u.a. FragDenStaat die Berliner Fördermittelaffäre aufzudecken — das ist nun nicht mehr möglich.
+Parallel: **Informationsfreiheitsgesetze werden eingeschränkt** — in Berlin bereits vollzogen, in Mecklenburg-Vorpommern, Thüringen und Schleswig-Holstein geplant. Das Berliner IFG ermöglichte u.a. FragDenStaat die Berliner Fördermittelaffäre aufzudecken; wie viel davon mit den neuen Ausnahmen noch ginge, ist offen (→ [[Zeitgeist/Arne Semsrott — Wer darf in die Akten sehen#Geheim, was geheim ist|Arne Semsrott — Wer darf dem Staat in die Akten sehen?]]).
 
 > *„Wir sehen quasi diese Angriffe auf eine kritische Zivilgesellschaft über den Geldhahn, aber dazu eben auch über inhaltliche Änderungen."* — Arne Semsrott [▶ 55:27](local?t=3327)
 

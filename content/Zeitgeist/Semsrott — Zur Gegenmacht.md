@@ -120,7 +120,7 @@ Semsrott stellt drei konkrete FragDenStaat-Kampagnen als Modelle vor:
 
 *„Ja, da kann man 5 Jahre ‚Demokratie leben‘ mit finanzieren. Das Geld ist nicht weg, es ist nur anders verteilt.“* [▶ 18:39](https://www.youtube.com/watch?v=7waHkzEHcuw&t=1119)
 
-**Berliner Antisemitismus-Fördergeldaffäre** — FragDenStaat veröffentlichte interne Chats zwischen der Kultursenatorin (Sarah Wedl-Wilson, parteilos, von der CDU nominiert) und CDU-Abgeordneten, die zeigten, wie gezielt Fördermittel aus dem Antisemitismus-Bekämpfungsprogramm an CDU-nahe Projekte umgeleitet wurden — teilweise an eine Person, die in der Vergangenheit selbst mit Antisemitismus aufgefallen war. Die direkte Reaktion: SPD und CDU schränkten das Berliner Informationsfreiheitsgesetz ein, damit solche Dokumente künftig nicht mehr auf offiziellem Weg öffentlich werden könnten *(der Senat nennt die Sicherheitslage als Grund, beschlossen wurde die Änderung vor der Veröffentlichung der Chats → [[#Faktencheck|Faktencheck]])*.
+**Berliner Antisemitismus-Fördergeldaffäre** — FragDenStaat veröffentlichte interne Chats zwischen der Kultursenatorin (Sarah Wedl-Wilson, parteilos, von der CDU nominiert) und CDU-Abgeordneten, die zeigten, wie gezielt Fördermittel aus dem Antisemitismus-Bekämpfungsprogramm an CDU-nahe Projekte umgeleitet wurden — teilweise an eine Person, die in der Vergangenheit selbst mit Antisemitismus aufgefallen war. Die direkte Reaktion: SPD und CDU schränkten das Berliner Informationsfreiheitsgesetz ein, damit solche Dokumente künftig nicht mehr auf offiziellem Weg öffentlich werden könnten *(der Senat nennt die Sicherheitslage als Grund, beschlossen wurde die Änderung, bevor FragDenStaat die Chats im Wortlaut veröffentlichte → [[#Faktencheck|Faktencheck]])*.
 
 **Das Haberverfahren** — Seit 8 Jahren kämpft FragDenStaat gegen einen geheimen Erlass, nach dem zivilgesellschaftliche Organisationen vor staatlicher Förderung erst vom Verfassungsschutz gecheckt werden sollen. Lange interessierte das niemanden. Erst als Wolfram Weimer in diesem Jahr linke Buchläden nach diesem Verfahren vom Buchhandlungspreis strich, konnten Betroffene mit Rückenwind des Gegenrechtsschutzes Klage einreichen — und gewannen: Weimer darf die Buchläden nicht mehr „Extremisten" nennen. Das grundsätzliche Verfahren wird jetzt vor Gericht gebracht.
 
@@ -196,14 +196,14 @@ Das Schlussbild: Zivilgesellschaftliches Engagement nicht als Bürgerpflicht ver
 > [!success] Bestätigt — Abschiebungen nach Afghanistan mit Taliban-Kooperation
 > Die CDU/SPD-Bundesregierung hat Abschiebungen nach Afghanistan unter de-facto-Kooperation mit dem Taliban-Regime wieder aufgenommen. FragDenStaat recherchierte die Details (Mai 2026). Quelle: [Deutsche Deals mit Taliban — FragDenStaat](https://fragdenstaat.de/artikel/exklusiv/2026/05/gewonnen-abschiebungen-nach-afghanistan/)
 
-> [!success] Bestätigt — ca. 9.000 Menschen jährlich ins Gefängnis wegen Fahrens ohne Ticket
-> Die Zahl wird von Freiheitsfonds, taz, KriPoZ und anderen Quellen übereinstimmend genannt. Quelle: [Fahren ohne Fahrschein § 265a — KriPoZ](https://kripoz.de/2023/09/20/der-rechtsstaat-und-das-fahren-ohne-fahrschein-%C2%A7-265a-stgb-was-kostet-die-verfolgung-eines-umstrittenen-straftatbestands/)
+> [!warning] Vereinfacht — ca. 9.000 Menschen jährlich ins Gefängnis wegen Fahrens ohne Ticket
+> Eine amtliche Statistik gibt es nicht. Die Zahl ist eine Schätzung, die Freiheitsfonds und viele Medien nennen; eine kriminologische Studie kommt je nach Annahme auf rund 6.700 bis gut 12.000 im Jahr. Quelle: [Bögelein und Wilde 2023, *KriPoZ*](https://kripoz.de/wp-content/uploads/2023/09/boegelein-wilde-fahren-ohne-fahrschein-was-kostet-die-verfolgung-eines-umstrittenen-straftatbestands.pdf) (Schätzung aus Justizstatistiken)
 
 > [!success] Bestätigt — Größte Protestwelle der BRD-Geschichte 2024
 > Das Berliner Institut für Protest- und Bewegungsforschung stufte die Demonstrationen ab Januar 2024 (nach der Correctiv-Recherche zum Potsdamer Treffen) als "größte Protestwelle in der Geschichte der Bundesrepublik" ein — über 3,6 Millionen Teilnehmende bis März 2024. Quelle: [Demonstrationen gegen rechts — taz.de](https://taz.de/Demonstrationen-gegen-rechts/!6010897/)
 
 > [!warning] Vereinfacht — Berliner IFG „direkte Reaktion“ auf die Chats
-> Das Abgeordnetenhaus beschloss die Änderung am 26.03.2026 mit CDU und SPD (neue Ausnahmen u. a. für kritische Infrastruktur und Verschlusssachen); der Senat hatte den Entwurf schon Mitte Februar beschlossen und begründet ihn mit der Sicherheitslage nach den Anschlägen auf die Stromversorgung. Die Chats erschienen am 09.04.2026. Den Zusammenhang stellen FragDenStaat und die Opposition her, die Senatsinnenverwaltung bestreitet ihn. Quelle: [rbb24, März 2026](https://www.rbb24.de/politik/beitrag/2026/03/reform-informationsfreiheitsgesetz-berlin-akten-einschraenkungen.html) · [FragDenStaat, 09.04.2026](https://fragdenstaat.de/artikel/exklusiv/2026/04/cdu-fordermittel-chats/)
+> Das Abgeordnetenhaus beschloss die Änderung am 26.03.2026 mit CDU und SPD (neue Ausnahmen u. a. für kritische Infrastruktur und Verschlusssachen); der Senat hatte den Entwurf schon im Februar ins Parlament gebracht und begründet ihn mit der Sicherheitslage nach den Anschlägen auf die Stromversorgung. Über die Chats berichtete zuerst der *Tagesspiegel* am 03.03.2026, im Wortlaut veröffentlichte FragDenStaat sie am 09.04.2026; bekannt war die Affäre beim Beschluss also schon. Den Zusammenhang stellen FragDenStaat und die Opposition her; die Senatsinnenverwaltung nennt die Änderung „maßvoll“ und begründet sie mit dem Schutz der Infrastruktur. Quelle: [rbb24, März 2026](https://www.rbb24.de/politik/beitrag/2026/03/reform-informationsfreiheitsgesetz-berlin-akten-einschraenkungen.html) · [FragDenStaat, 09.04.2026](https://fragdenstaat.de/artikel/exklusiv/2026/04/cdu-fordermittel-chats/)
 
 > [!warning] Vereinfacht — DHL-Streik Leipzig: "11% mehr Lohn"
 > Die ver.di-Einigung sieht 5,6% rückwirkend ab Juli 2025 und weitere 5,4% ab Juli 2026 vor — 11% gesamt, aber gestaffelt über 26 Monate. Semsrotts Zahl stimmt als Gesamtbilanz. Quelle: [Tarifrunde DHL Hub Leipzig — ver.di](https://www.verdi.de/themen/nachrichten/++co++f673cefe-6318-11f0-b978-0bb0dcd921cf)
@@ -247,6 +247,10 @@ Das Schlussbild: Zivilgesellschaftliches Engagement nicht als Bürgerpflicht ver
 
 ## Verbindungen
 
+### → [[Zeitgeist/Arne Semsrott — Wer darf in die Akten sehen#Ein Anschlag und ein Gesetz|Arne Semsrott — Wer darf dem Staat in die Akten sehen?]]
+
+Sieben Monate später erzählt Semsrott die Berliner Geschichte noch einmal in derselben Reihenfolge. Dort liegt der Kalender daneben, Tag für Tag, und auch das stärkste Argument der Gegenseite.
+
 ### → [[Mats Appreciated — Fluchtgeschichten am Mauerweg]]
 
 Solidarität als helle, ansteckende Praxis: Fast jeder Gerettete am Mauerweg wurde selbst Fluchthelfer — Dankbarkeit, die handelt, als historischer Beleg für Semsrotts These vom Engagement aus Freude statt Pflicht.
@@ -285,7 +289,7 @@ MONITOR diagnostiziert exakt das Problem, das Semsrott "Mehrheitslüge" nennt: D
 
 ### → [[Zeitgeist/Steinke und Marinic — Quo vadis Meinungsfreiheit]]
 
-Steinke/Marinić analysieren, wie Staat und Justiz in den Meinungsraum eingreifen. Semsrott praktiziert das Gegenteil performativer Meinungsfreiheitsdebatten: Transparenz als Tat — Dokumente veröffentlichen, IFG-Anfragen stellen, Gerichtsentscheidungen trotz §353d publizieren. Die IFG-Einschränkung als direkte Staatsreaktion ist das beste Argument für die Dringlichkeit echter Handlungsräume.
+Steinke/Marinić analysieren, wie Staat und Justiz in den Meinungsraum eingreifen. Semsrott praktiziert das Gegenteil performativer Meinungsfreiheitsdebatten: Transparenz als Tat — Dokumente veröffentlichen, IFG-Anfragen stellen, Gerichtsentscheidungen trotz §353d publizieren. Dass Berlin das Informationsfreiheitsgesetz einschränkte, versteht er als Antwort darauf; der Senat nennt einen anderen Grund.
 
 ### → [[Zeitgeist/Nico Semsrott — Bruessel sehen und sterben]]
 
@@ -340,3 +344,6 @@ Semsrott wurde nach einer AfD-Anfrage aus der Stadtbibliothek Magdeburg ausgelad
 > - Die Konfliktachse von "innen/außen" auf "unten/oben" verschieben klingt logisch — *aber warum gelingt das im DHL-Streik und nicht in der Bundestagspolitik?* Was machen Gewerkschaften, das Parteien nicht können?
 > - Semsrott sagt, Engagement braucht Spaß und Freude. *Wie verhält sich das zur Ernsthaftigkeit der Bedrohung?* Ist das eine echte Strategie oder eine Schutzbehauptung gegen Burnout?
 > - Die 8 Jahre mit dem Haberverfahren zeigen: Langmut zahlt sich aus. *Aber wie unterscheidet man strategische Geduld von politischer Erschöpfung?*
+
+> [!note] Korrigiert am 30.12.2026
+> Die Zahl von 9.000 Inhaftierten im Jahr stand hier als bestätigt; sie ist eine Schätzung, eine Studie kommt auf rund 6.700 bis gut 12.000. Und über die Chats zur Berliner Fördergeldaffäre berichtete der *Tagesspiegel* schon am 3. März, FragDenStaat stellte sie im April im Wortlaut ins Netz.

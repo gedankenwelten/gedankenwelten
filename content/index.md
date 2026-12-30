@@ -24,6 +24,10 @@ Die Gedankenwelten (luc)
 
 ### Zeitgeist
 
+> **30.12.** — [[Zeitgeist/Arne Semsrott — Wer darf in die Akten sehen|Arne Semsrott — Wer darf dem Staat in die Akten sehen?]]
+>
+> Nach dem Anschlag auf das Berliner Stromnetz sollte weniger öffentlich sein. Arne Semsrott erzählt, warum er das Recht auf Akten verteidigt, und wir haben in den Akten nachgesehen.
+
 > **30.12.** — [[Zeitgeist/Wolff Heintschel von Heinegg — Was im Krieg erlaubt ist|Wolff Heintschel von Heinegg — Was im Krieg erlaubt ist]]
 >
 > Ein Völkerrechtler soll sagen, was im Krieg erlaubt ist. Fast jede Antwort hängt an einem kleinen Wort: solange, hinreichend, praktisch möglich.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Wer von Armut erzählt, soll sich traurig auf eine Schaukel setzen. Ein Panel über Klassismus fragt, was Menschen preisgeben müssen, damit man ihnen glaubt.
 
-> **29.12.** — [[Zeitgeist/Nico Semsrott — Bruessel sehen und sterben|Nico Semsrott — Brüssel sehen und sterben]]
->
-> Regeln, die niemand kontrolliert, ändern wenig. Nico Semsrott erzählt nach fünf Jahren im EU-Parlament, warum, und führt sich am Ende selbst als Beweis vor.
-
-> → *86 weitere in* [[Zeitgeist]]
+> → *87 weitere in* [[Zeitgeist]]
 
 ### Denker
 

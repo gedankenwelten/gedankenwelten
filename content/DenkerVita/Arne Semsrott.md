@@ -2,7 +2,9 @@
 title: Arne Semsrott — DenkerVita
 description: "Mit FragDenStaat zwingt Arne Semsrott Behörden, sich zu erklären. Wo ein Gesetz die Pressefreiheit beschneidet, verstößt er bewusst dagegen, um es vor Gericht prüfen zu lassen."
 date: 2026-04-25
-aktualisiert: 2026-04-25
+aktualisiert: 2026-12-30
+modernisiert: 2026-12-30
+raetsel: "Die Zeitung war verboten. Verkauft wurde sie aus dem Klohäuschen."
 tags: [denker-vita, pressefreiheit, transparenz, demokratie]
 ---
 
@@ -21,25 +23,27 @@ tags: [denker-vita, pressefreiheit, transparenz, demokratie]
 ## Biographischer Snapshot
 
 > [!info] Wer ist das?
-> **Arne Semsrott** (*1988, Hamburg*) — Journalist, Aktivist und Projektleiter von **FragDenStaat** bei der Open Knowledge Foundation Deutschland (seit 2014). Bruder von Nico Semsrott (Kabarettist, ehem. EU-Abgeordneter). Studium der Politikwissenschaft in Berlin und Istanbul (2010–2015). Ab 2018 im Vorstand von **LobbyControl**. Mit FragDenStaat Aufbau des **Gegenrechtsschutzes** (seit 2023, seit 2024 gemeinsam mit GFF und Verfassungsblog). Co-Host des Podcasts **Gilda con Arne** (mit Gilda Sahebi, seit September 2025). Zweifacher **Otto-Brenner-Preisträger** (Medienprojektpreis 2015, 2016). Autor von *Machtübernahme — Was passiert, wenn Rechtsextremisten regieren* (Droemer, 2024) und *Gegenmacht* (Droemer, 2026). Fachgebiete: Informationsfreiheit, Transparenz, Pressefreiheit, Open Data, Lobbyismus-Kontrolle, Rechtsextremismus-Prävention.
+> **Arne Semsrott** (geboren 1988 in Hamburg) — Journalist, Aktivist und Chefredakteur von **FragDenStaat** bei der Open Knowledge Foundation Deutschland, dabei seit 2014. Bruder von Nico Semsrott (Kabarettist, ehem. EU-Abgeordneter). Studium der Politikwissenschaft in Berlin und Istanbul (2010–2015). Ab 2018 einige Jahre im Vorstand von **LobbyControl**. Mit FragDenStaat Aufbau des **Gegenrechtsschutzes** (seit 2023, seit 2024 gemeinsam mit GFF und Verfassungsblog). Co-Host des Podcasts **Gilda con Arne** (mit Gilda Sahebi, seit September 2025). Zweifacher **Otto-Brenner-Preisträger** (Medienprojektpreis 2015, 2016). Autor von *Machtübernahme — Was passiert, wenn Rechtsextremisten regieren* (Droemer, 2024) und *Gegenmacht* (Droemer, 2026). Fachgebiete: Informationsfreiheit, Transparenz, Pressefreiheit, Open Data, Lobbyismus-Kontrolle, Rechtsextremismus-Prävention.
 
 ## Biografie
 
-Arne Semsrott wächst in Hamburg auf, und schon als Schüler zeigt sich, was ihn antreiben wird: der Drang, Institutionen herauszufordern. Mit seinem Bruder Nico und der übrigen Redaktion gründet er 2004 die Gegenzeitung **„Sophies Unterwelt"**, nachdem es bei der offiziellen Schülerzeitung Streit gab, wer das letzte Wort hat ([Spiegel](https://www.spiegel.de/lebenundlernen/schule/rebellische-schuelerzeitung-pressekrieg-um-sophies-unterwelt-a-362828.html)). Die Schulleitung verbietet sie. Trotzdem wird es zur zweitbesten Schülerzeitung Deutschlands gekürt. Der *Spiegel* listet den jungen Semsrott 2007 unter **„21 unter 21"** — die Karriere als institutioneller Querulant beginnt früh.
+Arne Semsrott wächst in Hamburg auf und besucht dort die Sophie-Barat-Schule, ein katholisches Privatgymnasium. Mit seinem Bruder Nico schreibt er für die offizielle Schülerzeitung, bis es Streit darüber gibt, wer das letzte Wort hat. Im Juni 2004 gründen die Brüder und der Rest der Redaktion ihre eigene, **„Sophies Unterwelt“** ([Spiegel, 2005](https://www.spiegel.de/lebenundlernen/schule/rebellische-schuelerzeitung-pressekrieg-um-sophies-unterwelt-a-362828.html)). Die Schulleitung verbietet sie, beim Hamburger Schülerzeitungswettbewerb gewinnt sie den ersten Preis. Die dritte Ausgabe verkaufen die Brüder und ihre Freunde deshalb aus einem Dixi-Klo vor dem Schultor, vierhundert Hefte in einer Stunde. Die letzte Ausgabe wird beim Schülerzeitungswettbewerb des *Spiegel* zur zweitbesten Deutschlands gekürt. Das Blatt porträtiert ihn 2007 in der Reihe „21 unter 21“ ([Spiegel, 2007](https://www.spiegel.de/lebenundlernen/schule/21-unter-21-arne-semsrott-weltverbesserer-mit-biss-a-510602.html)).
 
-Das Studium der Politikwissenschaft führt ihn nach Berlin und Istanbul (2010–2015) — zwei Städte, die unterschiedlicher nicht sein könnten, aber beide lehren ihn dasselbe: wie fragil Transparenz in Demokratien ist und wie schnell Staaten Informationen als Machtmittel nutzen.
+Von 2010 bis 2015 studiert er Politikwissenschaft in Berlin und Istanbul ([Wikipedia](https://de.wikipedia.org/wiki/Arne_Semsrott), eine bessere Quelle haben wir nicht gefunden). Fünf Jahre lang leitet er bei Transparency das Projekt Hochschulwatch. Dafür und für FragDenStaat bekommt er 2015 und 2016 den Otto-Brenner-Preis in der Kategorie Medienprojekt. Er schreibt für netzpolitik.org und *Le Monde diplomatique*, führt rund fünfzig Gruppen durch das Berliner Lobbyviertel und wird im Oktober 2018 in den Vorstand von LobbyControl gewählt ([LobbyControl, 2018](https://www.lobbycontrol.de/2018/10/drei-fuer-einen-lobbycontrol-waehlt-neuen-vorstand/)); heute gehört er ihm nicht mehr an ([Vorstand](https://www.lobbycontrol.de/ueber-uns/der-lobbycontrol-vorstand/)).
 
-**FragDenStaat** wird ab 2014 sein Hauptprojekt — und sein Lebenswerk. Was als kleine Plattform beginnt, auf der Bürger:innen IFG-Anfragen an Behörden stellen können, baut Semsrott zur **zentralen Infrastruktur für Informationsfreiheit in Deutschland** aus. Tausende Anfragen, Klagen, investigative Recherchen. FragDenStaat wird zum Werkzeug, das den Staat zwingt, sich selbst zu erklären.
+Sein Hauptprojekt ist **FragDenStaat**, das Portal, über das jeder bei einer Behörde Akten anfragen kann. Seit 2014 arbeitet er dafür, lange als Projektleiter ([Wikipedia](https://de.wikipedia.org/wiki/Arne_Semsrott)); heute ist er Chefredakteur ([FragDenStaat, 2026](https://fragdenstaat.de/artikel/klagen/2026/02/verurteilt-fur-die-pressefreiheit-jetzt-gehts-nach-karlsruhe/)). Aus dem Portal ist eine Redaktion geworden, die selbst recherchiert, klagt und Kampagnen führt.
 
-Parallel schreibt er von 2014 bis 2021 für **netzpolitik.org**. Für seine Transparenzprojekte, Hochschulwatch bei Transparency Deutschland und FragDenStaat, erhält er 2015 und 2016 den Medienprojektpreis des Otto Brenner Preises.
+Mit anderen zusammen startet er **OpenSCHUFA**. Menschen schicken ihre Schufa-Auskünfte ein, und aus den gesammelten Daten lässt sich auf die Faktoren schließen, nach denen die Auskunftei Menschen bewertet; Spiegel Online und der Bayerische Rundfunk werten sie aus. Das Projekt wird 2019 für den Grimme Online Award nominiert ([Grimme Online Award](https://www.grimme-online-award.de/2019/nominierte/n/d/openschufa/)).
 
-2018 initiiert er **OpenSCHUFA** mit — eine Kampagne, die erstmals systematisch Licht in das Scoring-System der Schufa bringt. Tausende Menschen spenden ihre Daten, die Kampagne wird für den Grimme Online Award nominiert. Es ist klassischer Semsrott: ein intransparentes System identifizieren, es öffentlich machen, die Betroffenen mobilisieren.
+2021 gründet er den **Freiheitsfonds**. Der bezahlt die Strafen von Menschen, die im Gefängnis sitzen, weil sie ohne Ticket gefahren sind und die Geldstrafe nicht aufbringen konnten. Ende 2026 sind es nach eigener Zählung mehr als 2.000 ([▶ 42:45](https://www.youtube.com/watch?v=5flfAeNg93E&t=2565)). Die Aktion hilft, und sie zeigt, dass in Deutschland Menschen im Gefängnis sitzen, weil ihnen Geld fehlt. Der Fonds will, dass der Paragraf aus dem Strafgesetz verschwindet ([Freiheitsfonds](https://www.freiheitsfonds.de/)).
 
-2021 folgt der **Freiheitsfonds** — Semsrott sammelt Geld, um Menschen aus **Ersatzfreiheitsstrafen wegen Schwarzfahrens** freizukaufen. Eine Aktion, die gleichzeitig humanitär und politisch ist: Sie macht sichtbar, dass in Deutschland Menschen im Gefängnis sitzen, weil sie arm sind, und die Debatte über Ersatzfreiheitsstrafen gewinnt an Fahrt.
+Im August 2023 veröffentlicht er Gerichtsbeschlüsse aus dem laufenden Verfahren gegen die „Letzte Generation“, mit Einverständnis der Beschuldigten und mit Absicht: **§ 353d** des Strafgesetzbuchs verbietet genau das, und er will den Paragrafen prüfen lassen. Das Landgericht Berlin I verwarnt ihn im Oktober 2024 und behält sich eine Geldstrafe von 1.000 Euro vor. Der Bundesgerichtshof bestätigt das im Juli 2025. Die Norm greife nur schonend in die Pressefreiheit ein, weil sie nur für die Dauer des Verfahrens gelte ([LTO, 28.01.2026](https://www.lto.de/recht/nachrichten/n/5str7825-bgh-353d-arne-semsrott-frag-den-staat-veroeffentlichung-von-gerichtsbeschluessen-strafbar)). Am 26. Februar 2026 reicht er mit der Gesellschaft für Freiheitsrechte Verfassungsbeschwerde ein ([FragDenStaat](https://fragdenstaat.de/artikel/klagen/2026/02/verurteilt-fur-die-pressefreiheit-jetzt-gehts-nach-karlsruhe/)). Entschieden ist sie, soweit wir sehen, nicht.
 
-Der **§353d-Fall** (2023–2025) wird sein bislang mutigster juristischer Kampf. Semsrott veröffentlicht bewusst amtliche Gerichtsbeschlüsse, um die Verfassungsmäßigkeit des Paragrafen anzufechten, der genau das verbietet. Er will einen **Präzedenzfall für Pressefreiheit** schaffen. Das Landgericht Berlin I verwarnt ihn im Oktober 2024 mit Strafvorbehalt, der BGH bestätigt das Urteil im Juli 2025 (bekannt geworden im Januar 2026). Semsrott kündigt mit der GFF eine **Verfassungsbeschwerde** an — der Fall ist laufend und könnte die Grenzen zwischen staatlicher Geheimhaltung und journalistischer Veröffentlichungspflicht neu definieren.
+Seit September 2025 spricht er jede Woche mit der Journalistin Gilda Sahebi im Podcast **Gilda con Arne** über Politik ([Wikipedia](https://de.wikipedia.org/wiki/Arne_Semsrott)).
 
-Mit FragDenStaat baut er ab 2023 den **Gegenrechtsschutz** auf, der Betroffenen autoritärer Maßnahmen Anwälte vermittelt und die Kosten trägt, seit August 2024 gemeinsam mit der Gesellschaft für Freiheitsrechte und dem Verfassungsblog. 2024 gehört er zudem den Fachbeiräten der österreichischen Bürgerstiftung COMÚN an. Seit September 2025 ist er Co-Host des Podcasts **Gilda con Arne** mit der Journalistin Gilda Sahebi — ein Format, das aktuelle politische Entwicklungen analysiert.
+Seit 2023 betreibt FragDenStaat den **Gegenrechtsschutz**, der Menschen Anwälte vermittelt und bezahlt, wenn sie mit Abmahnungen und Klagen eingeschüchtert werden. Im August 2024 kommen die Gesellschaft für Freiheitsrechte und der Verfassungsblog dazu, seitdem hilft er auch gegen rechtswidriges Handeln des Staates ([FragDenStaat, 2024](https://fragdenstaat.de/artikel/kampagne/2024/08/der-gegenrechtsschutz-ist-tot-es-lebe-der-gegenrechtsschutz/)). In Österreich sitzt er 2024 in einem Fachbeirat der Bürgerstiftung COMÚN ([Aussendung der Stiftung](https://www.ots.at/presseaussendung/OTS_20231227_OTS0001/soziales-oekologie-demokratie-stiftung-comn-fixiert-schwerpunkte-fuer-2024-bild)).
+
+2026 geht es um das Gesetz, von dem seine Arbeit lebt. Berlin nimmt im März die kritische Infrastruktur aus seinem Informationsfreiheitsgesetz heraus, im Juli beschließt die Koalition im Bund, den Zugang stark einzuschränken, und fast 700.000 Menschen unterschreiben dagegen ([▶ 33:43](https://www.youtube.com/watch?v=5flfAeNg93E&t=2023)). Was daraus wurde, erzählt er im Dezember auf dem Chaos Communication Congress, und wir haben seine Fassung mit den Dokumenten verglichen (→ [[Zeitgeist/Arne Semsrott — Wer darf in die Akten sehen|Vortrag auf dem 40C3]]).
 
 ## Bücher & Publikationen
 
@@ -56,6 +60,8 @@ Mit FragDenStaat baut er ab 2023 den **Gegenrechtsschutz** auf, der Betroffenen 
 - [Arne Semsrott von FragDenStaat | B. sucht Freiheit #12](https://www.youtube.com/watch?v=Bx7zdk_4awM) — Gespräch mit Stefan Brink über Informationsfreiheit und den Dialog mit dem Staat auf Augenhöhe
 - [Schmutzige Machtkämpfe mit dem Staat – Arne Semsrott von FragDenStaat](https://www.youtube.com/watch?v=HxfhMm7rN-o)
 
+- [#40c3: Best of Informationsfreiheit 2026 – Fragend schreiten wir voran](https://www.youtube.com/watch?v=5flfAeNg93E) (Dezember 2026), dazu unsere Note: [[Zeitgeist/Arne Semsrott — Wer darf in die Akten sehen|Vortrag auf dem 40C3]]
+
 ## Kernthesen
 
 1. **Informationsfreiheit ist kein Luxus, sondern Grundrecht.** Bürger:innen haben das Recht, zu wissen, was der Staat tut — und der Staat hat die Pflicht, es ihnen zu sagen. FragDenStaat ist das Werkzeug, das dieses Recht praktisch durchsetzbar macht.
@@ -68,6 +74,8 @@ Mit FragDenStaat baut er ab 2023 den **Gegenrechtsschutz** auf, der Betroffenen 
 
 5. **Strukturelle Ungerechtigkeit sichtbar machen ist politischer Aktivismus.** Ob Schufa-Scoring, Ersatzfreiheitsstrafen oder Behördengeheimnisse — Semsrott wählt Themen, bei denen Intransparenz konkret Menschen schadet, und macht sie öffentlich.
 
+6. **Nichts läuft von allein in eine Richtung.** *„Es gibt keinen Automatismus nach rechts. Das ist alles menschengemacht, und das bedeutet, Menschen können das aufhalten und umdrehen“* ([▶ 3:56](https://www.youtube.com/watch?v=5flfAeNg93E&t=236)). Dazu gehört für ihn, jahrelang vorzuarbeiten, bis sich ein Gelegenheitsfenster öffnet.
+
 ## Politische Einordnung
 
 Semsrott bewegt sich im **linksliberalen, zivilgesellschaftlichen Spektrum** — aber er ist kein Parteipolitiker und lässt sich schwer auf einer klassischen Links-Rechts-Achse verorten. Seine Arbeit ist weniger ideologisch als **institutionell-kritisch**: Er glaubt an den demokratischen Rechtsstaat, misstraut aber seinen Institutionen und will sie durch Transparenz besser machen.
@@ -75,6 +83,8 @@ Semsrott bewegt sich im **linksliberalen, zivilgesellschaftlichen Spektrum** —
 Mit LobbyControl und FragDenStaat steht er in der Tradition der **Watchdog-Organisationen** — Institutionen, die den Staat überwachen, statt ihn zu ersetzen. Das unterscheidet ihn von radikaleren Positionen: Er will keine andere Ordnung, sondern eine, die ihre eigenen Regeln einhält.
 
 Sein Anti-Rechtsextremismus-Engagement (*Machtübernahme*, Gegenrechtsschutz) zeigt die zweite Dimension: Er sieht Transparenz nicht nur als Selbstzweck, sondern als **Schutzschild gegen autoritäre Tendenzen**. Wer weiß, was der Staat tut, kann verhindern, dass er missbraucht wird.
+
+Er ist dabei Partei, und wer ihm zuhört, sollte mitlesen: In seinem Rückblick auf 2026 stimmt bei zwei Geschichten die Reihenfolge oder der Urheber nicht, beide Male zugunsten der eigenen Wirkung (→ [[Zeitgeist/Arne Semsrott — Wer darf in die Akten sehen#Faktencheck|Faktencheck]]).
 
 ## Verbindungen zu anderen Denkern
 
@@ -92,11 +102,17 @@ Sein Anti-Rechtsextremismus-Engagement (*Machtübernahme*, Gegenrechtsschutz) ze
 
 ## Gedankenwelten-Notes
 
+- [[Zeitgeist/Arne Semsrott — Wer darf in die Akten sehen|Arne Semsrott — Wer darf dem Staat in die Akten sehen?]]: der Streit um die Informationsfreiheit 2026, seine Erzählung und die Akten dazu
+- [[Zeitgeist/Semsrott — Zur Gegenmacht|Semsrott — Zur Gegenmacht]]: sein Vortrag auf der re:publica 2026
 - [[Gilda con Arne — Rechte Milliardaere kaufen Medien]]
 - [[Gilda con Arne 23 — AfD vorerst nicht gesichert rechtsextrem & Iran-Krieg Update]]
 - [[Gilda con Arne 24 — BaWü-Wahl, Weimar gegen Buchhandlungen & Iran-Fluchtnarrative]]
 - [[Gilda con Arne 27 — Die alte Tante SPD will zurück zu Opa Schröder]]
 - [[Gilda con Arne 28 — Angriff auf kritische Zivilgesellschaft]]
+- [[Gilda Sahebi und Arne Semsrott — GCA 33 Liegenddemos, Schwarz-Rot, Sea-Watch|Gilda con Arne 33]]
+- [[Gilda Sahebi und Arne Semsrott — GCA 35 Selbstzerstörung der Sozialdemokratie|Gilda con Arne 35]]
 - [[Nico Semsrott — Bruessel sehen und sterben]] — Nicos Bühnenshow über 5 Jahre EU-Parlament: die EU-Dimension von Arnes Transparenz-Kampf. Beide Brüder zeigen dasselbe Grundproblem auf verschiedenen Ebenen — Arne national (IFG, FragDenStaat), Nico auf EU-Ebene (Bürokostenpauschale, Reisekostenerschleichung).
 
 > [!note] Korrigiert am 29.10.2026: Hier stand, Semsrott sei seit 2024 „Beirat der österreichischen Stiftung COMÚN für Gegenrechtsschutz“. Belegt ist anderes: Den Gegenrechtsschutz hat FragDenStaat 2023 gestartet und betreibt ihn seit 2024 mit GFF und Verfassungsblog; im Fachbeirat der Stiftung COMÚN saß er 2024. Auch im Vorstand von LobbyControl ist er nicht mehr.
+
+> [!note] Modernisiert am 30.12.2026: Die Biografie nennt jetzt zu jedem Absatz ihre Quelle, Ausschmückungen ohne Beleg sind gestrichen. Hier stand, Semsrott habe eine Verfassungsbeschwerde angekündigt; eingereicht ist sie seit dem 26. Februar 2026.

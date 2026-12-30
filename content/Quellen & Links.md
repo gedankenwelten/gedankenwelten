@@ -6,6 +6,17 @@ tags:
   - links
 ---
 
+## Arne Semsrott — Wer darf dem Staat in die Akten sehen? (40C3)
+
+| | |
+|---|---|
+| **Vortrag / Video** | [#40c3: Best of Informationsfreiheit 2026 – Fragend schreiten wir voran](https://www.youtube.com/watch?v=5flfAeNg93E) (FragDenStaat, 29.12.2026, 59 Min., CC BY 4.0) |
+| **Akten** | [Drucksache 21/8283](https://dserver.bundestag.de/btd/21/082/2108283.pdf) · [Koalitionsausschuss 02.07.2026](https://www.bundesregierung.de/resource/blob/2196306/2445592/bc8e5e160d879f0bdd593121a96a45d2/2026-07-02-koaausschuss-data.pdf) · [Plenarprotokoll 19/78](https://www.parlament-berlin.de/ados/19/IIIPlen/protokoll/plen19-078-pp.pdf) |
+| **Forschung** | [RAND 2004](https://www.rand.org/pubs/monographs/MG142.html) · [Bergan & Cole 2015](https://doi.org/10.1007/s11109-014-9277-1) · [Butler & Nickerson 2011](https://doi.org/10.1561/100.00011019) · [Blumenau 2020](https://doi.org/10.1111/lsq.12291) |
+| **Notiz** | [[Zeitgeist/Arne Semsrott — Wer darf in die Akten sehen]] |
+| **Vita** | [[DenkerVita/Arne Semsrott]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Semsrott_Informationsfreiheit_40C3_Transkript.txt` |
+
 ## Gabriel Vignoli — Als Kuba das Geld abschaffen wollte
 
 | | |

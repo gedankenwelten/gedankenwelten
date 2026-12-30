@@ -360,6 +360,10 @@ Beim zweiten Punkt hat Fischer sachlich recht. Angreifer bleiben im weltweiten M
 
 ## Verbindungen
 
+### → [[Zeitgeist/Arne Semsrott — Wer darf in die Akten sehen#Schützt Geheimhaltung das Stromnetz?|Arne Semsrott — Wer darf dem Staat in die Akten sehen?]]
+
+Nach dem Anschlag auf das Berliner Stromnetz sollte weniger über kritische Infrastruktur öffentlich sein. Dort steht, was dafür spricht, dass sich aus harmlosen Stücken ein gefährliches Bild legen lässt, und was dagegen.
+
 ### → [[Zeitgeist/ARTE Re — Europas Fluesse ohne Wasser#Fluss, Schiene oder Straße?|ARTE Re — Europas Flüsse ohne Wasser]]
 
 Strotmanns Ahrtal-Lehre von Leitungen am selben Fluss hat am Rhein 2026 eine Entsprechung ohne Flut: Fluss und parallele Bahnstrecke fielen gleichzeitig aus.

@@ -321,6 +321,10 @@ Serbien hat einen dritten Weg genommen: eine Liste aus wenig bekannten Fachleute
 
 ## Verbindungen
 
+### → [[Zeitgeist/Arne Semsrott — Wer darf in die Akten sehen#Menschengemacht|Arne Semsrott — Wer darf dem Staat in die Akten sehen?]]
+
+Arne Semsrott beginnt seinen Vortrag auf dem Chaos Communication Congress mit Bildern aus Serbien und sieht am Anfang der Proteste eine Frage der Informationsfreiheit. Der Film nennt als Auslöser die Gewalt gegen Studierende.
+
 ### → [[Panorama/Wirkt Protest#Was erreicht die Straße?|Wirkt Protest? — Was erreicht die Straße?]]
 
 Die Reibung dort fragt, was aus einer Bewegung wird, die keine Institution werden will. Das Panorama kennt Serbien bisher vom Wahlabend; diese Note liefert die Monate davor, Plenen ohne Ergebnis und den Hunger am Morgen nach der womöglich größten Demonstration des Landes. Mit den ausgezogenen Ordnerwesten am 15. März ist sie auch ein Fall für „Und wenn es brennt?“: Eine Bewegung beendet ihre eigene Kundgebung, bevor sie die Kontrolle über die Gewalt verliert.

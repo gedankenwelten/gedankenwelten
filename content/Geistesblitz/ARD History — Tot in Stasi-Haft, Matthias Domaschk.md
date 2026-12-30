@@ -288,6 +288,10 @@ Renate Ellmenreich hat in allen Begegnungen mit den Beteiligten das Gefühl geha
 
 ## Verbindungen
 
+### → [[Zeitgeist/Arne Semsrott — Wer darf in die Akten sehen#„Die Akten gehören uns“|Arne Semsrott — Wer darf dem Staat in die Akten sehen?]]
+
+Dass Renate Ellmenreich ab 1992 überhaupt lesen durfte, geht auch auf Bürgerrechtler zurück, die im September 1990 die Stasi-Zentrale besetzten. „Die Akten gehören uns“, stand auf ihrem Laken.
+
 ### → [[Ralf K. Wuestenberg — Versoehnung und Amnestie#Deutschland mehr Recht, weniger Aussprache|Ralf K. Wüstenberg — Versöhnung und Amnestie]]
 
 Wüstenberg nennt den deutschen Weg nach 1989 vorbildlich, weil er Täter vor Gericht bringen konnte; was ihm fehlt, ist die Aussprache über Schuld. Der Fall Domaschk zeigt beides an einem Menschen: Strafanzeige, Ermittlungen, ein Prozess im Jahr 2000, verhandelt aber nur die überschrittene Frist für den Gewahrsam, und die beteiligten Offiziere schweigen. Renate Ellmenreichs Satz, helfen könne nur, dass sie reden, steht an der Stelle, an der Südafrika Wahrheit gegen Straffreiheit tauschte. Ob ein solcher Tausch hier getragen hätte, ist unsere Frage, nicht Wüstenbergs.

@@ -261,6 +261,10 @@ Dass auch gelungenes Erinnern entlasten kann, haben Psychologen an der ganzen Na
 
 ## Verbindungen
 
+### → [[Zeitgeist/Arne Semsrott — Wer darf in die Akten sehen#Menschengemacht|Arne Semsrott — Wer darf dem Staat in die Akten sehen?]]
+
+„Das ist alles menschengemacht“, sagt Arne Semsrott über den Weg nach rechts und meint es als Ermutigung. Bei Bazyar ist derselbe Gedanke eine Zumutung an die Wähler. Beides folgt daraus, so unsere Lesart.
+
 ### → [[Denker/Shida Bazyar — Die Luecken#Weil sie es sein wollen|Shida Bazyar — Die Lücken]]
 
 Den Gedanken von den zwei Beinen kennt man von ihr, wenn sie über ihren Roman spricht. Ihre Figuren sollten Nationalsozialisten sein, „weil sie das sein wollen“, als mündige Erwachsene. Neu ist, dass sie die Regel vom Schreibtisch nun auf Wähler von heute legt. Unsere Frage von damals nimmt sie mit: Als Haltung trägt der Satz, als Erklärung trägt er weniger weit.

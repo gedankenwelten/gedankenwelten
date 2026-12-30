@@ -285,7 +285,7 @@ Vier taz-Journalist:innen verhandeln denselben Grundkonflikt — staatliche Eins
 
 ### → [[Zeitgeist/Semsrott — Zur Gegenmacht]]
 
-Semsrott praktiziert das Gegenteil performativer Meinungsfreiheitsdebatten: Transparenz als Tat — Dokumente veröffentlichen, IFG-Anfragen stellen, die Grenzen des §353d austesten. Die IFG-Einschränkung als Staatsreaktion auf FragDenStaat stützt Marinićs These: Real umkämpfte Handlungsräume wiegen schwerer als abstrakte Freiheitsdiskurse.
+Semsrott praktiziert das Gegenteil performativer Meinungsfreiheitsdebatten: Transparenz als Tat — Dokumente veröffentlichen, IFG-Anfragen stellen, die Grenzen des §353d austesten. Dass Berlin danach das Informationsfreiheitsgesetz einschränkte, liest er als Antwort auf FragDenStaat, der Senat nennt den Schutz der Infrastruktur als Grund. Marinićs These stützt der Streit so oder so: Real umkämpfte Handlungsräume wiegen schwerer als abstrakte Freiheitsdiskurse.
 
 ### → [[Zeitgeist/Topfvollgold — Die Wahrheit ueber die Oeffentlich-Rechtlichen|Topfvollgold — Die Wahrheit über die Öffentlich-Rechtlichen]]
 

@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*511 Notes — automatisch generiert · nach Thema sortiert*
+*512 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -78,6 +78,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Ardalan Ibrahim — Die Partei fuer Losdemokratie|Ardalan Ibrahim — Die Partei für Losdemokratie]] — Ein Parteigründer will die Macht dem Los anvertrauen. Dass sich auch Reichtum gerechter verteilen lässt, glaubt er nicht. Vier Stunden Jung & Naiv über Aristokratie, Hinterzimmer und eine Demokratie, die es seiner Meinung nach nie gab.
 - [[Zeitgeist/Arlie Hochschild — Stolen Pride|Arlie Hochschild — Stolen Pride: Scham, Verlust und der Aufstieg der Rechten]] — Scham ist der Rohstoff, den Trump abbaut wie die Kumpel einst die Kohle — Hochschild seziert die emotionale Chemie, die Verlust in rechte Wut verwandelt.
 - [[Zeitgeist/Arnd Henze — Bonhoeffer und die Neue Rechte|Arnd Henze — Bonhoeffer und die Neue Rechte]] — Die Neue Rechte beruft sich auf Bonhoeffer. Für Arnd Henze ging dem eine Entkernung durch die eigenen Leute voraus; Bonhoeffers Erbe sei seine Methode: der klare Blick auf die Wirklichkeit.
+- [[Zeitgeist/Arne Semsrott — Wer darf in die Akten sehen|Arne Semsrott — Wer darf dem Staat in die Akten sehen?]] — Nach dem Anschlag auf das Berliner Stromnetz sollte weniger öffentlich sein. Arne Semsrott erzählt, warum er das Recht auf Akten verteidigt, und wir haben in den Akten nachgesehen.
 - [[Zeitgeist/Semsrott — Zur Gegenmacht|Arne Semsrott — Zur Gegenmacht]] — Die Regierung hat nur 27 Prozent der Menschen im Land hinter sich, rechnet Arne Semsrott vor. Er sucht die versteckten Mehrheiten – und eine Gegenmacht, die längst da ist.
 - [[Zeitgeist/Arolsen Archives — Wie Rechtsextreme Geschichte umdeuten|Arolsen Archives — Wie Rechtsextreme Geschichte umdeuten]] — Drei Ziffern und ein Buchstabe genügen, um den Holocaust zu relativieren: Das Social-Media-Team der Arolsen Archives entschlüsselt rechte Codes — und zeigt, wie man sie entwaffnet.
 - [[Zeitgeist/ARTE — Machtwechsel in Osteuropa|ARTE — Machtwechsel in Osteuropa, mit Steinen oder Stimmzetteln?]] — Drei Länder, drei junge Protestbewegungen: In Albanien fliegen Steine, in Serbien hat eine Studierendenliste die Wahl gewonnen, in Georgien ist der Protest nach zwei Jahren Repression kleiner geworden.

@@ -293,6 +293,10 @@ Den direktesten Weg, mehr Frauen ins Parlament zu bringen, haben in Deutschland 
 
 ## Verbindungen
 
+### → [[Zeitgeist/Arne Semsrott — Wer darf in die Akten sehen#Helfen Petitionen und Briefe an Abgeordnete?|Arne Semsrott — Wer darf dem Staat in die Akten sehen?]]
+
+Fast 700.000 Menschen unterschrieben 2026 für das Informationsfreiheitsgesetz. Dort steht, was Feldversuche darüber sagen, ob Briefe an Abgeordnete wirken, und warum fünf Millionen Unterschriften einmal nicht reichten.
+
 ### → [[Geistesblitz/Wolfgang Niess — Der 9. November|Wolfgang Niess — Der 9. November]]
 
 Die Gegenthese, erzählt um dasselbe Datum. Für Niess bringen die drei Tage nach dem 9. November 1918 Frauenwahlrecht, Pressefreiheit und Achtstundentag, sein Buch nennt die Revolution den „wahren Beginn unserer Demokratie“. Für Richter ist sie der Augenblick, in dem eine lange Vorarbeit ankam. Wer beide genau liest, sieht die Reibung an anderer Stelle: Niess beschreibt, laut Verlagstext seines Buches, eine friedliche Massenbewegung, die keine Diktatur wollte. 1918 passt darum schlecht in Richters Gegensatz von Petition und Barrikade.
