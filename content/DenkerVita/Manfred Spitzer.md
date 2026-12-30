@@ -193,7 +193,7 @@ der Tabaklobby vergleicht
 
 ## Verbindungen zu anderen Denkern
 
-- [[DenkerVita/Gerald Hüther]] — Zwei Hirnforscher mit pädagogischem Anspruch. Spitzer argumentiert mit Studien und würde Smartphones verbieten, Hüther setzt auf das Selbsterleben der Jugendlichen und hielte das Verbot schon für Fremdsteuerung.
+- [[DenkerVita/Gerald Hüther]] — Der andere bekannte Hirnforscher mit einer Botschaft an die Schulen. Spitzer würde Kindern Smartphones verbieten, Hüther sagt, ein Verbot raube ihnen die Chance, selbst zu merken, dass es ihnen nicht guttut.
 - [[DenkerVita/André Zimpel]] — Beide sehen, wie das Bildungssystem Begabung verschwendet: Spitzer bei Kindern, denen nie vorgelesen wurde, Zimpel bei Gehirnen, für die Schule nicht gebaut ist.
 - [[DenkerVita/Albert Moukheiber]] — Zwei Popularisierer der Hirnforschung: Spitzer über Plastizität und Bildschirme, Moukheiber über die Abkürzungen eines sparsamen Gehirns.
 

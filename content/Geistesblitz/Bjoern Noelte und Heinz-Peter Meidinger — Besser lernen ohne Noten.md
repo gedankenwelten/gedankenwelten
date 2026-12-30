@@ -313,7 +313,7 @@ Markovits' meritokratische Falle denkt Nöltes Satz über die Glockenkurve ins G
 
 ### → [[Geistesblitz/Gerald Huether — Lebendigkeit und das Ende der Hierarchien|Gerald Hüther — Lebendigkeit und das Ende der Hierarchien]]
 
-„Du darfst niemals einen anderen Menschen zum Objekt machen“, auch nicht zum Objekt deiner Bewertungen: Hüthers Satz ist die anthropologische Grundlage für Nöltes Einwand, die Note sei immer Fremdurteil. Meidinger hält den zu Hause unterrichteten Jungen dagegen, dem das Urteil von außen fehlte und der dadurch unsicher wurde. Zwischen beiden steht die Frage, ob es ein Urteil gibt, das einem Subjekt begegnet, statt es zu vermessen, und ob Nöltes Lerndialog genau das versucht.
+„Du darfst niemals einen anderen Menschen zum Objekt machen“, auch nicht zum Objekt deiner Bewertungen: Hüthers Gebot passt zu Nöltes Einwand, die Note sei immer Fremdurteil. Meidinger hält den zu Hause unterrichteten Jungen dagegen, dem das Urteil von außen fehlte und der dadurch unsicher wurde. Zwischen beiden steht die Frage, ob es ein Urteil gibt, das einem Subjekt begegnet, statt es zu vermessen, und ob Nöltes Lerndialog genau das versucht.
 
 ### → [[Geistesblitz/Manfred Spitzer — Hirnforscher Feldbach|Manfred Spitzer — Hirnforscher Vortrag in Feldbach]]
 

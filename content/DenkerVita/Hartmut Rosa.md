@@ -127,7 +127,7 @@ Wo Rosa die *dynamische Stabilisierung*, den Steigerungszwang ohne Ziel, philoso
 Beide machen Zeit zum politischen Kernbegriff. Rosas chronische Zeitnot der Moderne wird bei Bücker zur Verteilungsfrage: wer über seine Zeit verfügt und wer nicht, wer Muße hat und wer im Takt der Sorgearbeit läuft. Rosa beschreibt die Zeitstruktur soziologisch, Bücker politisiert sie: Resonanz braucht freie Zeit, und freie Zeit ist ungleich verteilt.
 
 ### → [[DenkerVita/Gerald Hüther|Gerald Hüther]]
-Von der neurobiologischen Seite trifft Hüther auf Rosas Resonanz-Intuition: Menschen entfalten sich unter Bedingungen von Verbundenheit und Selbstwirksamkeit, unter Druck und Verzweckung verkümmern sie. Beide kritisieren eine Kultur der Optimierung, Hüther im Gehirn, Rosa im Weltverhältnis. Die Sprache der „Beziehung statt Beherrschung“ teilen sie.
+Der Neurobiologe Gerald Hüther unterscheidet das Gelingen vom Erfolg: Eine Beziehung kann man nicht erfolgreich zu Ende bringen, sie gelingt oder nicht. Das liegt nah bei Rosas Resonanz, die sich auch nicht herstellen lässt. Die Brücke ist von uns.
 
 ### → [[DenkerVita/Udo Marquardt|Udo Marquardt]]
 Ein philosophischer Gesprächspartner für Rosas Grundfrage nach dem gelingenden Leben, die alte Frage nach der *eudaimonia*. Im Gespräch über die Zeit bezieht sich Marquardt mehrfach auf Rosa und dessen Weltverlust durch Beschleunigung; er hält die philosophische Traditionslinie offen, aus der Rosas Frage stammt.

@@ -184,7 +184,7 @@ Der direkte philosophische Gegenpart. Ricard behauptet aus der kontemplativen Tr
 
 ### → [[Gerald Huether — Lebendigkeit und das Ende der Hierarchien]]
 
-Hüther, Neurobiologe, liefert das Fundament der Veränderbarkeit: Neuroplastizität. Beide Notes teilen die Kernthese — das Gehirn ist kein fertig gebauter Computer, sondern im ständigen Um- und Aufbau. Hüther warnt zugleich vor genau dem, was die Doku kritisiert: der „Potenzial-heben"-Optimierungsindustrie. Sein „Gelingen statt Erfolg" rahmt das Fazit der Note („die Stabilität ist eine Kraft") philosophisch.
+Auch der Neurobiologe Gerald Hüther sagt, das Gehirn baue sich ein Leben lang um, und er ärgert sich wie die Doku über Leute, die Potenziale „heben“ wollen. In einem Punkt gibt ihm die Forschung hier nicht recht: „Es geht nicht um Gene“, meint er. Rund die Hälfte der Unterschiede zwischen Menschen geht aber auf sie zurück.
 
 ### → [[Albert Moukheiber — Mein Hirn und ich]]
 

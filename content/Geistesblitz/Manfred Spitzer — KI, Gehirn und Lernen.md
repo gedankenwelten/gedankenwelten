@@ -359,7 +359,7 @@ Beide arbeiten an der Schnittstelle von Neurowissenschaft und gesellschaftlicher
 
 ## Verbindung zu [[Gerald Huether — Lebendigkeit und das Ende der Hierarchien]]
 
-Beide sind Hirnforscher mit pädagogischem Anspruch — und beide kritisieren Schulroutine, KI-getriebene Außensteuerung und das Funktionieren-ohne-Lebendigkeit. Aber die Methode unterscheidet sich grundlegend: Spitzer arbeitet studien- und faktengetrieben (Smartphone-Nutzung → messbarer kognitiver Abbau), Hüther phänomenologisch-existenziell (das Hirn als Selbstorganisationssystem, das Lebendigkeit braucht). Wo Spitzer Smartphones verbieten würde, würde Hüther die Jugendlichen *einladen*, selbst die Konsequenzen zu spüren — Verbote wären für ihn schon wieder Objektivierung. Beide Diagnosen treffen sich, die pädagogischen Konsequenzen gehen auseinander.
+Zwei Hirnforscher, die sich um Kinder am Smartphone sorgen. Spitzer führt Studien an und ist für Verbote. Hüther spricht in Bildern und sagt, ein Verbot raube den Jugendlichen die Chance, selbst zu merken, dass sie dabei verblöden, und sich dagegen zu entscheiden. Die Sorge teilen sie, den Weg nicht.
 
 ### → [[Catrin Misselhorn — Grundfragen der Maschinenethik]]
 

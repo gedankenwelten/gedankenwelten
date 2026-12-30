@@ -232,7 +232,7 @@ Systemdesign-Frage: *Ermöglicht dieses System, dass Menschen in eine antwortend
 
 [[Gerald Huether — Lebendigkeit und das Ende der Hierarchien]]
 
-Hüthers Unterscheidung: *Gelingen* statt Erfolg. Nicht „hat es funktioniert?" (Systemlogik), sondern „hat es dem Leben gedient?" (Lebendigkeitslogik). Seine 200.000-Jahre-These: Individualisierte Gemeinschaften — nicht hierarchische Strukturen — sind der evolutionäre Normalfall. Die Hierarchie ist die Ausnahme der letzten 10.000 Jahre.
+Hüthers Unterscheidung: *Gelingen* statt Erfolg. Nicht „hat es funktioniert?" (Systemlogik), sondern „hat es dem Leben gedient?" (Lebendigkeitslogik). Dazu seine These: 200.000 Jahre lang hätten Menschen in Gemeinschaften ohne Hierarchie gelebt, erst seit 10.000 Jahren mit ihr. So glatt gibt es die Forschung nicht her, Rangordnungen gab es auch schon vor dem Ackerbau (→ [[Gerald Huether — Lebendigkeit und das Ende der Hierarchien#Faktencheck|Faktencheck]]).
 
 Das hat Konsequenzen für Systemdesign: **Hierarchie ist ein Werkzeug, kein Fundament.** Wenn die Hierarchie dem Leben dient, ist sie nützlich. Wenn das Leben der Hierarchie dient, ist sie pathologisch.
 

@@ -283,7 +283,7 @@ Von ihr hat Bleisch den Gedanken, dass Denken zu zweit geschieht. In der *Sterns
 
 Die Polarlichtreise mit Garantie ist Rosas Beispiel, dort erzählt er sie selbst: Bleibt der Himmel dunkel, gibt es Geld zurück. Bleischs *modale Offenheit* beschreibt, was auf der Seite des Reisenden dazugehört.
 
-### → [[Gerald Huether — Lebendigkeit und das Ende der Hierarchien#Erfolgreich vs. gelungen — ein deutsches Sprachgeheimnis|Gerald Hüther — Lebendigkeit und das Ende der Hierarchien]]
+### → [[Gerald Huether — Lebendigkeit und das Ende der Hierarchien#Erfolgreich oder gelungen|Gerald Hüther — Lebendigkeit und das Ende der Hierarchien]]
 
 Höhn bringt Hüthers Kuchen mit, der nicht erfolgreich sein, aber gelingen kann. Bleisch findet das schön und hakt nach: Auch das Gelingen ließe sich messen, *„von einer Skala von 1 bis 10, wie gelungen ist jetzt der Kuchen?“* [▶ 14:30](https://www.youtube.com/watch?v=pwHClVrcliY&t=870) Darum zieht sie das Wort *atelisch* vor.
 

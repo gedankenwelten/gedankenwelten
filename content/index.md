@@ -76,6 +76,10 @@ Die Gedankenwelten (luc)
 >
 > Vor der überfluteten Straße warten die einen, die anderen denken an ein Boot. Für die Neurowissenschaftlerin Maren Urner ist Hoffnung eine Art zu denken, und man kann sie lernen.
 
+> **30.12.** — [[Geistesblitz/Gerald Huether — Lebendigkeit und das Ende der Hierarchien|Gerald Hüther — Lebendigkeit und das Ende der Hierarchien]]
+>
+> Du darfst niemals einen anderen Menschen zum Objekt machen, sagt der Hirnforscher Gerald Hüther. Was daran Forschung ist, was Haltung, und warum am Ende Schlüsselblümchen stehen.
+
 > **29.12.** — [[Geistesblitz/Katja Hoyer — Weimar, eine Stadt gewoehnt sich|Katja Hoyer — Weimar, eine Stadt gewöhnt sich]]
 >
 > Am Tag des Parteitags schreibt ein Buchbinder in sein Tagebuch, dass es Kuchen gab. Katja Hoyer folgt ihm und seinen Nachbarn durch zwanzig Jahre und fragt, ab wann es sich nicht mehr umkehren ließ.
@@ -88,11 +92,7 @@ Die Gedankenwelten (luc)
 >
 > Im Juli 2026 war der Super-El-Niño eine Zahl: 81 Prozent. Jacob Beautemps erklärt, wie man sie liest. Inzwischen ist er da, und man sieht, wer rechtzeitig gehandelt hat.
 
-> **29.12.** — [[Geistesblitz/ARTE — Wer hat den Markt gemacht|Wer hat den Markt gemacht?]]
->
-> Einen Python verkauft man nicht, sagt ein Ökonom aus Togo über sein Dorf. Aus Togo wurden Hunderttausende verkauft. Eine ARTE-Doku fragt, wer den Markt gemacht hat und wo er enden soll.
-
-> → *25 weitere in* [[Geistesblitz]]
+> → *26 weitere in* [[Geistesblitz]]
 
 ### Kultur
 

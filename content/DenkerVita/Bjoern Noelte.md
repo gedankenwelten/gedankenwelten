@@ -69,7 +69,7 @@ Nölte steht in der Tradition der Reformpädagogik und der neueren Debatte um di
 ## Verbindungen zu anderen Denkern
 
 - [[DenkerVita/Heinz-Peter Meidinger]] — Das Gegenüber im Körber-Streitgespräch 2022: dieselbe Diagnose (Noten hängen an Lehrkraft, Klasse und Erwartung), der entgegengesetzte Schluss. Meidinger will die Note gerechter machen, Nölte will sie überflüssig machen.
-- [[DenkerVita/Gerald Hüther]] — Hüthers Gebot, niemanden „zum Objekt“ seiner Bewertungen zu machen, und seine Initiative Schule im Aufbruch teilen Nöltes Kern: Die Note ist Fremdurteil, und Lernen gelingt im Dialog zwischen Subjekten.
+- [[DenkerVita/Gerald Hüther]] — Hüthers Gebot, niemanden „zum Objekt“ seiner Bewertungen zu machen, und die von ihm mitgegründete Initiative Schule im Aufbruch teilen Nöltes Kern: Die Note ist Fremdurteil, und Lernen gelingt im Dialog zwischen Subjekten.
 - [[DenkerVita/André Zimpel]] — Zimpels Feedback als Dialog statt Bewertung und seine Kritik der Normalverteilung stützen Nöltes Lerndialoge und seine Ablehnung der Glockenkurve, nach der gute Noten schlechte brauchen.
 - [[DenkerVita/Stephan Marks]] — Marks' „Scham zumuten, ohne zu beschämen“ beschreibt die Aufgabe, an der Nöltes Lerndialoge nach seinem eigenen Eingeständnis am schwersten tragen: einen Misserfolg mitzuteilen, ohne ihn mit der Ziffer „abzuurteilen“.
 

@@ -256,7 +256,7 @@ Ksitigarbha als Archetypus des Therapeuten: wer selbst in der Hölle war, kann g
 
 ### → [[Gerald Huether — Lebendigkeit und das Ende der Hierarchien]]
 
-Hüther beschreibt, wie frühe Lösungen (Kontrolle, Leistung, Anpassung) sich ins Gehirn einschreiben und später als Fessel wirken. Brählers innerer Kritiker ist genau so eine frühe Lösung: ein Kind lernt, sich selbst zu kritisieren bevor andere es tun — als Schutzmechanismus. Beide beschreiben dieselbe Bewegung: weg vom Kontrollmodus, hin zu einem Selbst das aus innerer Sicherheit handelt.
+Der Neurobiologe Gerald Hüther erzählt, wie eine frühe Lösung, Kontrolle etwa oder Anpassung, später zur Fessel wird. Brählers innerer Kritiker lässt sich so lesen: Ein Kind schimpft sich selbst, bevor es andere tun. Bei Hüther ist das ein Bild vom Gehirn und keine geprüfte Theorie; bei Brähler ist es Erfahrung aus der Therapie.
 
 ### → [[Zeitgeist/Arlie Hochschild — Stolen Pride|Hochschild — Stolen Pride]]
 

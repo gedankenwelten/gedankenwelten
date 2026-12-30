@@ -64,7 +64,7 @@ Wenn nur zählt, was sich messen lässt, dann verschwindet zuerst das, was seine
 
 Warum lässt sich das Wichtigste so leicht übersehen? Weil ihm zuvor das Leben abgesprochen wurde.
 
-Shivas tiefster Befund ist eine Verkehrung: Das Lebendige — Boden, Saat, Fürsorge — wird als tot behandelt, und das Tote — das Kapital, das Patent — bekommt Leben eingehaucht. [[Gerald Huether — Lebendigkeit und das Ende der Hierarchien|Gerald Hüther]] beschreibt dieselbe Bewegung von der anderen Seite: Ein mechanistisches Weltbild behandelt Lebendiges wie eine Maschine, die man optimiert und vermisst, statt wie einen Organismus, der sich selbst organisiert. Und [[Tilo Wesche - Rechte der Natur Eigentum Kolonialismus|Tilo Wesche]] zeigt den juristischen Ort dieser Entlebendigung: Solange die Natur bloßes Eigentum ist, bloßes Objekt ohne Preis, bleibt sie in der Rechnung eine Null — bis sie zum Rechtssubjekt wird, das zählt.
+Shivas tiefster Befund ist eine Verkehrung: Das Lebendige — Boden, Saat, Fürsorge — wird als tot behandelt, und das Tote — das Kapital, das Patent — bekommt Leben eingehaucht. [[Gerald Huether — Lebendigkeit und das Ende der Hierarchien|Gerald Hüther]] sieht Ähnliches am Gehirn: Seine Zunft habe es lange „wie eine Maschine“ betrachtet und zerlegt, dabei organisiere sich Lebendiges selbst. Und [[Tilo Wesche - Rechte der Natur Eigentum Kolonialismus|Tilo Wesche]] zeigt den juristischen Ort dieser Entlebendigung: Solange die Natur bloßes Eigentum ist, bloßes Objekt ohne Preis, bleibt sie in der Rechnung eine Null — bis sie zum Rechtssubjekt wird, das zählt.
 
 ## Andere Maße — wie eine menschliche Ökonomie zählen würde
 
