@@ -350,6 +350,10 @@ Supiot hofft auf Arbeit, bei der man wieder mitredet. In einer französischen Sp
 
 Dort stehen die Zahlen zu der Schere, die Pollin beschreibt, für die USA und für Deutschland getrennt. Hier geht es um die Frage davor: ob Produktivität bei einem Menschen, der Betten macht, überhaupt zu messen ist.
 
+### → [[Geistesblitz/Gabriel Vignoli — Als Kuba das Geld abschaffen wollte#Ein bitteres Werkzeug|Gabriel Vignoli — Als Kuba das Geld abschaffen wollte]]
+
+Wer Gutes tut, solle das schon als Teil der Bezahlung sehen: Diese Denkweise greift Graeber an. In Kuba wurde in den Sechzigern etwas Verwandtes zum Programm. Moralische Anreize sollten den Lohn verdrängen, weil der Mensch keine Ware sei (der Vergleich ist unserer).
+
 ---
 
 ## Weiterdenken

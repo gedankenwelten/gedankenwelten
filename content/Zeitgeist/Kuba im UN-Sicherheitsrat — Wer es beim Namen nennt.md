@@ -399,6 +399,10 @@ Zwei Wochen zuvor, dieselbe Übung mit anderer Besetzung. In Doral widersprachen
 
 Im Saal sprechen Staaten über Kuba, dort sprechen Menschen von der Insel. Eine Frau zieht für ein paar Tage zu ihrer Tochter, ein Rentner schimpft in der Brotschlange auf die eigene Regierung, und eine alte Frau trägt auf der Kundgebung Fidel Castros Fahne.
 
+### → [[Geistesblitz/Gabriel Vignoli — Als Kuba das Geld abschaffen wollte#Wie viel ist Embargo, wie viel hausgemacht?|Gabriel Vignoli — Als Kuba das Geld abschaffen wollte]]
+
+Im Sicherheitsrat stritten die Staaten darüber, woher Kubas Not kommt. Dort streiten kubanische Ökonomen, und kaum einer gibt nur einer Seite die Schuld. Der amerikanische Vermerk von 1960, der auf Hunger setzte, ist im Original nachgelesen.
+
 ---
 
 ## Weiterdenken

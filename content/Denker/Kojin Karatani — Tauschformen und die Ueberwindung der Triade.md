@@ -305,6 +305,10 @@ Auch dort geht es darum, wie Menschen füreinander einstehen, erzählt aus dem A
 
 Der Ökonom Felwine Sarr beschreibt mit der Bruderschaft der Muriden im Senegal eine Wirtschaft, die auf dem gegebenen Wort beruht. Das erinnert an Tauschweise A (unsere Brücke). Von Staat und Weltmarkt aus gedacht, wie bei Karatani, bliebe zu fragen, wie weit solches Vertrauen reicht.
 
+### → [[Geistesblitz/Gabriel Vignoli — Als Kuba das Geld abschaffen wollte#Das Schwein für den Arzt|Gabriel Vignoli — Als Kuba das Geld abschaffen wollte]]
+
+1967 sollten kubanische Dörfer vorführen, wie man fast ohne Geld lebt. Es funktionierte nicht gut, und der Anthropologe Gabriel Vignoli vermutet, der Versuch sei den Menschen aufgezwungen worden. Das klingt wie ein Beispiel für Karatanis Satz, die vierte Tauschweise lasse sich nicht durch unseren Willen verwirklichen. Die Brücke ist unsere.
+
 ### → Weiter im Panorama
 
 [[Panorama/Wie teilt man eine endliche Welt#Trägt das Teilen vom Dorf bis zur Welt?|Trägt das Teilen vom Dorf bis zur Welt?]] · [[Panorama/Was ist Grosszuegigkeit|Was ist Großzügigkeit?]] · [[Panorama/Was ist Hoffnung#Ist Hoffnung dasselbe wie Zuversicht?|Ist Hoffnung dasselbe wie Zuversicht?]]

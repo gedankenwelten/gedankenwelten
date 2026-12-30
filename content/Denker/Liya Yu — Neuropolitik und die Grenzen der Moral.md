@@ -231,7 +231,7 @@ Luc nimmt Yus Bild vom abgeschalteten Mitdenken auf und fragt, ob Internate und 
 
 ### → [[Architekten des Lebendigen — Systeme die dem Leben dienen]]
 
-Mentalisierung als drittes Architekturprinzip: Systeme so designen, dass sie Begegnungen erzwingen, die den mPFC aktivieren. In-Group-Erweiterung als neuronaler Prozess, der durch geteilte Aktivität geschieht — die Genossenschaft ist eine neurologisch fundierte Institution
+Mentalisierung als drittes Architekturprinzip: Luc fragt dort, wie man Systeme baut, in denen Menschen sich ineinander hineindenken. Dass eine Genossenschaft die Grenze der eigenen Gruppe weitet, ist seine Folgerung aus Yu, kein Befund
 
 ### → [[Liya Yu — Der neuropolitische Gesellschaftsvertrag]]
 

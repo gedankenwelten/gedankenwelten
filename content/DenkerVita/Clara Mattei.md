@@ -72,6 +72,7 @@ Mattei ist Großnichte von Teresa Mattei (*1921–2013*), einer der jüngsten Mi
 
 - [Ökonomin Clara Mattei über die Geschichte von Austeritätspolitik — Jung & Naiv: Folge 822](https://www.youtube.com/watch?v=TDFzziArmEs) — Ausführliches ~3h-Interview über Austerität, Faschismus, Fabrikräte und FREE
 - [Clara Mattei Debunks 4 Myths About Capitalism | Full Lecture](https://www.youtube.com/watch?v=4C6qXS7ptdk) — Vorlesung am Tulsa Community College (veröffentlicht 18.11.2026, 50 Min.): vier Mythen über den Kapitalismus, von der Einhegung der Allmende bis zu Kaleckis Arbeitslosigkeit als Disziplin
+- [Why the US Attacked Cuba](https://www.youtube.com/watch?v=D68jmdifHTU) — Mattei fragt den Anthropologen Gabriel Vignoli nach Kubas Geld und Kubas Revolution (30.12.2026, 72 Min.), einen Tag nach dem US-Angriff aufgenommen
 - [FREE YouTube-Kanal](https://www.youtube.com/@freefreeforum) — Matteis eigene Gesprächsreihe mit Ökonomen, Steueranwälten und Aktivisten
 
 ---
@@ -108,9 +109,11 @@ Mattei bezeichnet sich als *antikapitalistisch* — nicht als kommunistisch oder
 - [[DenkerVita/William Forster Lloyd]] — Für Mattei beginnt der Kapitalismus mit der Einhegung der Allmende. Lloyd zählte die Einhegungen 1832 zu den Ursachen dafür, dass immer mehr Menschen nur noch vom Verkauf ihrer Arbeit lebten, und zog trotzdem das Privateigentum der offenen Weide vor.
 - [[DenkerVita/Russell Vought|Russell Vought]] — ein verwandter Einwand gegen ungewählte Fachleute, von rechts: Vought will unabhängige Behörden dem Präsidenten unterstellen, Mattei die Wirtschaftspolitik den Bürgern. Aufeinander beziehen sie sich in unseren Texten nicht
 - [[DenkerVita/Antonio Gramsci|Antonio Gramsci]] — Seine Zeitschrift *L’Ordine Nuovo* war die Stimme der Turiner Fabrikräte, auf die sich Mattei beruft.
+- [[DenkerVita/Gabriel Vignoli|Gabriel Vignoli]] — Der Anthropologe war an der New School ihr Kollege, sie saß in seinen Seminaren. Im Dezember 2026 fragt sie ihn zu seinem Buch über Kubas Geld, ob die Arbeiter dort je selbst bestimmten, was sie herstellen. Er räumt ein, dass am Ende die Führung entschied.
 
 ---
 
 ## Gedankenwelten-Notes
 
 - [[Clara Mattei — Geschichte der Austeritaetspolitik]] — Jung & Naiv Folge 822: Ausführliches Interview über *The Capital Order*, Fabrikräte, Liberalismus-Faschismus-Konvergenz, FREE und partizipatives Budgetieren; seit 28.11.2026 vertieft mit der Vorlesung in Tulsa (Wood, Polanyi, Pantaleoni und De Stefani, Kalecki)
+- [[Gabriel Vignoli — Als Kuba das Geld abschaffen wollte]] — das Gespräch mit Gabriel Vignoli auf ihrem eigenen Kanal: was geschah, als Arbeit und Lohn sich trennen sollten

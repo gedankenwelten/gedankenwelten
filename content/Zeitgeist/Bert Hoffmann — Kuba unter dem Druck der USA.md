@@ -346,6 +346,10 @@ Die Sitzung vom 29. Dezember 2026 in den Worten derer, die dort sprachen: 29 Sta
 
 Hoffmann erklärt die Lage, dort erzählen Menschen von der Insel, wie sie die Nacht des Angriffs und den Tag danach erlebt haben: unter dem Bett, in der Brotschlange, auf der Kundgebung.
 
+### → [[Geistesblitz/Gabriel Vignoli — Als Kuba das Geld abschaffen wollte|Gabriel Vignoli — Als Kuba das Geld abschaffen wollte]]
+
+Die Vorgeschichte, vom Geld her erzählt: der Geldumtausch von 1961, das Versorgungsheft, die Zuckerernte von 1970, und wie Fidel Castro das Geld eines Tages ganz loswerden wollte. Dort steht auch der amerikanische Vermerk von 1960, der den Hunger zum Mittel machen wollte, und was kubanische Ökonomen heute zur Schuldfrage sagen.
+
 ---
 
 ## Weiterdenken

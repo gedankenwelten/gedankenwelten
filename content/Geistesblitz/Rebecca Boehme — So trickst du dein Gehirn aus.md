@@ -232,7 +232,7 @@ Böhmes predictive coding erklärt neurobiologisch, warum Bourdieus Habitus so h
 
 ### → [[Architekten des Lebendigen — Systeme die dem Leben dienen]]
 
-Reappraisal als Schlüssel zum Verlassen der Schockstarre: Die Architekten können erst bauen, wenn sie den Raum zwischen Reiz und Reaktion geöffnet haben. Böhme liefert das neurowissenschaftliche Werkzeug für die vierte Reaktion — Begegnen statt Erstarren, Fliehen oder Bauen.
+Luc überträgt dort das Neubewerten auf die Schockstarre: Bauen kann erst, wer den Raum zwischen Reiz und Reaktion geöffnet hat. Böhme zeigt es an chronischen Schmerzen, der Schritt zur Gesellschaft ist unsere Übertragung.
 
 ### → [[Das unsichtbare Netzwerk — Die Macht in Dir]]
 

@@ -344,6 +344,10 @@ Scott zeigt, was Regeln kaputtmachen, Kühl, wen sie schützen. Wo Vorschriften 
 
 Gramsci fragte, warum die Vielen einer Ordnung zustimmen, die ihnen schadet. Scott hat ihm in *Weapons of the Weak* widersprochen: Im Denken seien die Untergeordneten am freiesten, gebunden seien sie im Tun. Dort steht der Einwand ausführlicher, neben einem Satz Manzonis, den Gramsci sich zweimal abschrieb und der Scott fast recht gibt.
 
+### → [[Geistesblitz/Gabriel Vignoli — Als Kuba das Geld abschaffen wollte#Ein Memorandum und ein Heft|Gabriel Vignoli — Als Kuba das Geld abschaffen wollte]]
+
+Kubas Versorgungsheft band seit 1962 jede Familie an einen Laden. Es teilte zu, was knapp war, und machte die Menschen für den Staat *„viel leichter zu identifizieren und zu lesen“*, sagt der Anthropologe Gabriel Vignoli. Ob er dabei an Scott denkt, sagt er nicht.
+
 ---
 
 ## Weiterdenken

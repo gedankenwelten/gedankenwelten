@@ -405,6 +405,10 @@ Sauer ist das Bild vom bösen Reichen zu bequem. Giridharadas bedient es strecke
 
 Die Soziologin Ramona Wuttig erklärt, was die Rangfolge am Laufen hält: Wer für einen mäßigen Lohn arbeitet, sieht die ganz unten und strengt sich weiter an. Den Boden, den Sauer will, fordert sie auch, bezahlt von denen, die viel haben.
 
+### → [[Geistesblitz/Gabriel Vignoli — Als Kuba das Geld abschaffen wollte#Maestra|Gabriel Vignoli — Als Kuba das Geld abschaffen wollte]]
+
+Kubas Jahr des Lesenlernens sieht aus wie Sauers Zeltlager: ein Ziel, ein Ende, und hunderttausend Jugendliche, die mitmachten. Vier Jahre später betrieb derselbe Staat Arbeitslager. Beides steht dort nebeneinander, Sauer selbst spricht über die DDR und die Sowjetunion.
+
 ---
 
 ## Weiterdenken

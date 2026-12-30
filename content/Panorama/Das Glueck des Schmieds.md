@@ -2,7 +2,7 @@
 title: "Das Glück des Schmieds"
 date: 2026-09-26
 erstellt: 2026-09-26
-aktualisiert: 2026-12-29
+aktualisiert: 2026-12-30
 description: "Jeder ist seines Glückes Schmied, sagt das Sprichwort. Aber wer hat den Hammer, wer den Amboss, wer die Kohle? Vier Fragen zu Fleiß, Wohlstand, Sicherheit und Herkunft."
 panorama-art: wachsend
 tags:
@@ -116,6 +116,8 @@ Seit Juli 2026 heißt die Leistung wieder Grundsicherung ([Bundestag](https://ww
 
 Finnland hat es andersherum probiert: 2.000 Arbeitslose bekamen per Los ein Grundeinkommen ohne Suchpflichten, und sie arbeiteten im ersten Jahr nicht weniger, am Ende etwas mehr, und waren zufriedener ([Verho, Hämäläinen & Kanninen 2022](https://doi.org/10.1257/pol.20200143)).
 
+Am weitesten ging der Kibbuz: gleicher Anteil für alle, egal wer was tat, und das über Jahrzehnte. In vier Volkszählungen von 1961 bis 1995 arbeiteten die Mitglieder mehr Stunden als die übrige jüdische Bevölkerung Israels. Ihr Problem war das Weggehen, in der Krise zogen die gut Ausgebildeten fort, und bis 2004 hatten die meisten Kibbuzim Löhne eingeführt ([Abramitzky 2011](https://doi.org/10.1257/jep.25.1.185), Auswertung der Volkszählungen). In einer Umfrage von 2005 bewerteten die gleicheren Kibbuzim ihre Arbeitsmoral allerdings schlechter. Beitreten und gehen konnte man dort freiwillig. Kuba ordnete in den späten Sechzigern etwas Verwandtes an und kehrte nach wenigen Jahren zu Lohnanreizen und Arbeitspflicht zurück (→ [[Geistesblitz/Gabriel Vignoli — Als Kuba das Geld abschaffen wollte#Arbeitet man besser für die Sache oder für den Lohn?|Arbeitet man besser für die Sache oder für den Lohn?]]).
+
 Die Geflüchteten aus der Ukraine sind ein seltenes Vergleichsexperiment. 2024 hatten in Polen 78 Prozent von ihnen Arbeit, in Tschechien 63, in Dänemark 62, in den Niederlanden 59, in Deutschland 31; die Zahlen sind nur eingeschränkt vergleichbar, weil Deutschland nur sozialversicherungspflichtige Stellen zählt ([OECD 2025](https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/11/international-migration-outlook-2025_355ae9fd/ae26c893-en.pdf)). Deutschland holt auf: Von denen, die 2022 kamen, arbeitete nach dreieinhalb Jahren etwa die Hälfte ([IAB 2026](https://doku.iab.de/kurzber/2026/kb2026-03.pdf)). Für den Abstand nennt die Forschung vor allem die Reihenfolge, in Polen und Dänemark zuerst Arbeit, in Deutschland zuerst Sprachkurs und Anerkennung; für einen Effekt der höheren Leistungen findet sie nur eine „schwache Tendenz, keine eindeutigen Belege“ ([IAB 2024](https://doku.iab.de/forschungsbericht/2024/fb1624.pdf)). Als der „Job-Turbo“ Ende 2023 die Reihenfolge lockerte, verdoppelten sich die Übergänge in Arbeit fast, in überwiegend reguläre und stabile Stellen ([PNAS 2026](https://doi.org/10.1073/pnas.2513863123)). Und gefragt, wohin sie gehen würden, achten Ukrainer weit mehr auf die Löhne als auf die Sozialleistungen ([Adema et al. 2025](https://doi.org/10.1073/pnas.2502420122)).
 
 **Die Stimmen**
@@ -126,6 +128,7 @@ Die Geflüchteten aus der Ukraine sind ein seltenes Vergleichsexperiment. 2024 h
 - **[[Veronika Grimm — Der Preis als Signal (Jung & Naiv 612)#Publikumsfragen|Veronika Grimm]]:** Arbeit muss sich mehr lohnen als Bürgergeld. Die Agenda 2010 habe mehr Menschen in Arbeit gebracht, ihr großer Fehler sei gewesen, die Kinder der Arbeitslosen zu vergessen.
 - **[[MONITOR — Die neue Grundsicherung#Solingen: zwei Zahlen, die niemand nebeneinander hält|Mike Häusgen]]:** Sein Jobcenter in Solingen sanktioniert nach seinen Worten ein bis zwei Prozent der Kunden und fördert mehr als zwanzig, aber in der Öffentlichkeit fänden nur noch die Sanktionen statt.
 - **[[Gilda Sahebi und Arne Semsrott — GCA 35 Selbstzerstörung der Sozialdemokratie#Die Missbrauchserzählung: Reagan, die "Welfare Queen" und die ZDF-Reportage|Gilda Sahebi]]:** Einzelfälle werden zur Systembeschreibung, von Reagans „Welfare Queen“ bis zur ZDF-Reportage über das Bürgergeld.
+- **[[Geistesblitz/Gabriel Vignoli — Als Kuba das Geld abschaffen wollte#Der Wasserhahn|Gabriel Vignoli]]:** Kubas Versuch, den Lohn durch Begeisterung zu ersetzen, ging nach hinten los, *„weil er den Menschen wahrscheinlich aufgezwungen wurde“*.
 - **[[Die geteilte Fuelle — eine Utopie der Maschinen-Aera#Leistung, neu geboren|Luc]]:** Wenn der Boden für alle gesichert ist, hört Arbeit auf, eine Drohung zu sein, und wird ein Beitrag.
 
 > [!question] Die Reibung
@@ -193,6 +196,7 @@ Wo zur Herkunft die Hautfarbe kommt, hält auch der Aufstieg nicht. In den USA k
 | 25.12.2026 | [[Zeitgeist/Florian Butollo — Das knappe Gut Arbeit#Was hat man davon, knapp zu sein?\|Florian Butollo — Das knappe Gut Arbeit]] | Arbeiten wir zu wenig: was Knappheit den Löhnen bringt (Börschlein, Bossler & Popp 2024; Autor, Dube & McGrew 2023), sinkendes Arbeitsvolumen vor 1991 (Bach u. a. 1977) · Stimme Butollo |
 | 25.12.2026 | [[Zeitgeist/Petersdorff und Seydack — Wie wir unsere Leichtigkeit retten#Was wurde aus dem Aufstieg?\|Petersdorff und Seydack — Wie wir unsere Leichtigkeit retten]] | Wessen Glück: wie viele mehr verdienen als ihre Eltern, Jahrgänge 1962 bis 1988 (Bönke u. a. 2024) · Stimme Petersdorff und Seydack neu gefasst |
 | 29.12.2026 | [[GoodNews/Good News - Gute Nachrichten Dezember 2026#Kostet eine kürzere Woche Arbeitsplätze?\|Good News — Gute Nachrichten Dezember 2026]] | Arbeiten wir zu wenig: kürzere Woche und Arbeitsplätze, Brasilien 1988 (Gonzaga u. a. 2003), Portugal 1996 (Raposo & van Ours 2010), Brasiliens neue 40-Stunden-Woche · Stimme Rick Azevedo |
+| 30.12.2026 | [[Geistesblitz/Gabriel Vignoli — Als Kuba das Geld abschaffen wollte#Arbeitet man besser für die Sache oder für den Lohn?\|Gabriel Vignoli — Als Kuba das Geld abschaffen wollte]] | Macht Sicherheit träge: Kibbuz (Abramitzky 2011, 2024), Belohnung und innere Freude (Deci u. a. 1999, Cameron u. a. 2001, Cerasoli u. a. 2014), Anerkennung gegen Provision (Ashraf u. a. 2014), WHO-Leitlinie 2018 · Stimme Vignoli |
 | 26.09.2026 | [[Herfried Muenkler — Die Sehnsucht nach Ordnung#Der Aufzug und der Schmied|Herfried Münkler — Die Sehnsucht nach Ordnung]] | Der Aufzug, das Sprichwort und Merz' Appell · Anstoß zu diesem Panorama |
 | 26.09.2026 | Gespräch (Luc) | Handlungsmacht als Abfolge: erst der Entschluss, dann die Werkzeuge |
 | 28.09.2026 | [[Omar Yaghi — Die Welt retten mit Chemie#Trauben und Käse am Zoll|Omar Yaghi — Die Welt retten mit Chemie?]] | Der amerikanische Traum aus Gewinnersicht, als Gegenstimme zu Bärfuss |

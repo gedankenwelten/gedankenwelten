@@ -2621,3 +2621,9 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Andreas Voßkuhle
 **Status:** ✓ Vollanalyse → [[DenkerVita/Andreas Voßkuhle]]
+
+## Gabriel Vignoli
+**Status:** ✓ Vollanalyse → [[DenkerVita/Gabriel Vignoli]]
+
+## Rigoberto Jiménez
+**Status:** ✓ Vollanalyse → [[DenkerVita/Rigoberto Jimenez]]

@@ -6,6 +6,30 @@ tags:
   - links
 ---
 
+## Gabriel Vignoli — Als Kuba das Geld abschaffen wollte
+
+| | |
+|---|---|
+| **Gespräch** | [Why the US Attacked Cuba: Minerals and the End of a Revolution](https://www.youtube.com/watch?v=D68jmdifHTU) (FREE, Clara Mattei und Gabriel Vignoli, 30.12.2026, 72 Min.) |
+| **Buch** | Gabriel Vignoli: [*Schizonomics*](https://doi.org/10.1007/978-3-032-24448-2) (Palgrave Macmillan 2026) |
+| **Reden und Akten** | [Castro 28.01.1967](http://www.cuba.cu/gobierno/discursos/1967/esp/f280167e.html) · [13.03.1968](http://www.cuba.cu/gobierno/discursos/1968/esp/f130368e.html) · [26.07.1970](http://www.cuba.cu/gobierno/discursos/1970/esp/f260770e.html) · [15.11.1973](http://www.cuba.cu/gobierno/discursos/1973/esp/f151173e.html) · [Mallory-Vermerk 1960](https://history.state.gov/historicaldocuments/frus1958-60v06/d499) |
+| **Forschung** | [Zimbalist 1989](https://doi.org/10.1017/S0023879100022676) · [Abramitzky 2011](https://doi.org/10.1257/jep.25.1.185) · [Ashraf u. a. 2014](https://doi.org/10.1016/j.jpubeco.2014.06.014) · [Weitzman 1977](https://doi.org/10.2307/3003300) · [Vidal 2022](https://media.realinstitutoelcano.org/wp-content/uploads/2022/02/dt-2022-pavel-el-impacto-economico-de-las-sanciones-estadounidense-a-cuba-1994-2020.pdf) |
+| **Notiz** | [[Geistesblitz/Gabriel Vignoli — Als Kuba das Geld abschaffen wollte]] |
+| **Vita** | [[DenkerVita/Gabriel Vignoli]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Mattei_Vignoli_Kuba_Transkript.txt` |
+
+## Televisión Serrana — Die vier Schwestern
+
+| | |
+|---|---|
+| **Filme** | [Las cuatro hermanas](https://www.youtube.com/watch?v=1PL1mpbserg) (Rigoberto Jiménez, 1998) · [La chivichana](https://www.youtube.com/watch?v=P9yHcbpux34) (Waldo Ramírez, 2000) · [A dónde vamos](https://www.youtube.com/watch?v=bZ052Sq3BkU) (Ariagna Fajardo, 2009) · [La última frontera](https://www.youtube.com/watch?v=gFiE-2qSJLA) (Carlos Y. Rodríguez, um 2015), alle spanisch |
+| **Sender** | [Lloga Sanz, Cine Documental 2021](https://revista.cinedocumental.com.ar/television-serrana-una-experiencia-efectiva-de-sostenibilidad-mediatica-desde-las-montanas-del-oriente-de-cuba/) · [IPS Cuba über Ariagna Fajardo](https://ipscuba.net/espacios/altercine/atisbos-desde-el-borde/el-documental-es-una-etica) |
+| **Rigoberto Jiménez** | [ENDAC](https://endac.org/encyclopedia/rigoberto-jimenez/) · [Juventud Rebelde 2006](https://web.archive.org/web/20200129210451/http://www.juventudrebelde.cu:80/cultura/2006-07-23/documentalista-asegura-que-la-television-serrana-fue-su-salvacion) · [Cubarte 2016](https://www.cubarte.cult.cu/periodico-cubarte/cafe-amargo-o-vivir-fuera-del-tiempo/) |
+| **Forschung** | [Lorentzen 2014](https://doi.org/10.1111/ajps.12065) · [Chen 2017](https://doi.org/10.1177/0097700417706704) · [Dykstra 1995](https://doi.org/10.1093/geronb/50b.5.s321) · [Pinquart 2003](https://doi.org/10.1177/02654075030201002) · [Rubinstein u. a. 1991](https://doi.org/10.1093/geronj/46.5.s270) |
+| **Notiz** | [[Kultur/Television Serrana — Die vier Schwestern]] |
+| **Vita** | [[DenkerVita/Rigoberto Jimenez]] |
+| **Transkript** | `Gedankenwelten/Transkripte/TVSerrana_*_Transkript.txt` (vier Dateien, Whisper, nicht nachgehört) |
+
 ## Benjamin Nathans — Auf den Erfolg unserer hoffnungslosen Sache
 
 | | |

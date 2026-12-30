@@ -1,7 +1,7 @@
 ---
 title: "Flemig reagiert auf Precht — Russland, „nichts zu holen“ und die Grenzen der Expertise"
 date: 2026-06-16
-aktualisiert: 2026-12-30
+aktualisiert: 25.10.2026
 modernisiert: 2026-12-30
 description: "„Es gibt hier nichts zu holen“, sagt der Philosoph über Deutschland und Russland. Der Kriegsreporter antwortet: Kriege werden um mehr geführt als um Beute. Wer hat die Forschung auf seiner Seite?"
 raetsel: "Der eine suchte im Boden. Der andere zeigte auf eine Stadt am Fluss."

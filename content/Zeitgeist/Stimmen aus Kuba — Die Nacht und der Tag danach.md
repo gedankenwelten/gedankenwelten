@@ -266,6 +266,14 @@ Der Völkerrechtler Kai Ambos versteht das Gefühl, man müsse doch etwas tun, u
 
 Diktatoren hassten Menschen mit Humor, sagt die belarussische Oppositionelle, weil das Lachen zeige, dass sie keine Angst haben. Die Verkäuferin mit dem Beruhigungsmittel führt es vor. In den Bildern, die Sánchez sammelt, steckt aber auch das andere: Wer vom Baseball redet, wenn er Bomben meint, passt noch auf.
 
+### → [[Geistesblitz/Gabriel Vignoli — Als Kuba das Geld abschaffen wollte#Das Schwein für den Arzt|Gabriel Vignoli — Als Kuba das Geld abschaffen wollte]]
+
+Schon 1967 und 1970 fragte Fidel Castro einen vollen Platz, und beide Male rief der Platz Nein. Dort steht auch, wie ein Wort seinen Sinn wechselte: *Lucha*, der Kampf, hieß einmal Unabhängigkeit, dann Sozialismus, und heute heißt es durchkommen.
+
+### → [[Kultur/Television Serrana — Die vier Schwestern#Wie viel Kritik verträgt ein Staatssender?|Televisión Serrana — Die vier Schwestern]]
+
+In den Bergen im Osten sagt ein Mann 2009 dem Staatsfernsehen ins Gesicht, die versprochene Hilfe sei nie gekommen, und fragt im selben Atemzug, ob man das bringen könne. Man brachte es. Auch das ist eine Stimme aus Kuba, nur eine ältere.
+
 ---
 
 ## Weiterdenken

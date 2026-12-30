@@ -357,6 +357,10 @@ Was geschah, als aus Versklavten freie Vertragspartner ohne Land wurden? Der Ök
 
 Beckert besteht darauf, dass ein Vertrag kategorisch etwas anderes ist als Sklaverei. In der ARTE-Doku erzählt der Ökonom Arthur MacEwan, warum man im Süden der USA für gefährliche Arbeit lieber Einwanderer anheuerte: Ihr Tod kostete den Unternehmer nichts. Frei waren sie, geschützt waren sie nicht. So lesen wir beide zusammen.
 
+### → [[Geistesblitz/Gabriel Vignoli — Als Kuba das Geld abschaffen wollte#Wovon im Gespräch niemand spricht|Gabriel Vignoli — Als Kuba das Geld abschaffen wollte]]
+
+Kann man die Arbeit verlassen? Beckerts Frage lässt sich auch an den Sozialismus stellen. In Kubas Lagern der Jahre 1965 bis 1968 schnitten Eingewiesene Zuckerrohr für sieben Pesos im Monat, und gehen durften sie nicht. Die Anwendung ist unsere.
+
 ---
 
 ## Weiterdenken

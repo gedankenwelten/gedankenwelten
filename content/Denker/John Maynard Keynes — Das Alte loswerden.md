@@ -359,6 +359,10 @@ Noch ein Streit unter Erben. Die Ökonomin Joan Robinson, die in Cambridge zu se
 
 Der Anthropologe David Graeber fragte, wo Keynes' Fünfzehn-Stunden-Woche geblieben ist, und antwortete mit einem Wort für überflüssige Stellen, *Bullshit Jobs*. In der Note steht, wie viele Menschen ihre eigene Arbeit wirklich für nutzlos halten.
 
+### → [[Geistesblitz/Gabriel Vignoli — Als Kuba das Geld abschaffen wollte#Der Wasserhahn|Gabriel Vignoli — Als Kuba das Geld abschaffen wollte]]
+
+*„Je mehr Geld wir auf der Straße hatten, desto ärmer waren wir“*, sagte Fidel Castro 1973. Alle bekamen Lohn, und die Läden waren leer. Vor einem ähnlichen Überhang saß Keynes 1940, nur wartete er auf ein Kriegsende (der Vergleich ist unserer).
+
 ---
 
 ## Weiterdenken

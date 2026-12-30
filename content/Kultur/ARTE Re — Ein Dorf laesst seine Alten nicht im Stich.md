@@ -281,6 +281,10 @@ Der Philosoph Joel Feinberg hat sich einen Ort ausgedacht, an dem alle hilfsbere
 
 Eine Firma in Leipzig lässt eine KI-Stimme bei alten Menschen anrufen, die allein leben. Ersetzen soll sie niemanden, sagt der Gründer Colin Grahm. Geht dreimal keiner ans Telefon, bekommen die Angehörigen eine E-Mail, wenn der angerufene Mensch dem zugestimmt hat. Herminia hat auch ein Telefon dabei, für den Notfall. Tomás geht sie trotzdem suchen.
 
+### → [[Kultur/Television Serrana — Die vier Schwestern#Ohne Mann, aber nicht allein|Televisión Serrana — Die vier Schwestern]]
+
+Vier Schwestern wurden auf einem Hof in den kubanischen Bergen miteinander alt, ohne Männer und ohne Verein. Zwei von ihnen lebten zuletzt in einem Altenheim. Was in Pescueza gebaut wurde, hätte ihnen vielleicht geholfen; das ist unser Gedanke.
+
 ---
 
 ## Weiterdenken

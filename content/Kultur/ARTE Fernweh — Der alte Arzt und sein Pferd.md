@@ -310,6 +310,10 @@ Auch Jérômes Kinder wollten nicht übernehmen, was seit sechs Generationen in 
 
 Auch Herminia, 84, will in ihrem Dorf bleiben. Dort hat ein Verein ein Haus eingerichtet, in dem sie abends schläft und morgens wieder losgeht.
 
+### → [[Kultur/Television Serrana — Die vier Schwestern#Eine Schule, ein Schüler|Televisión Serrana — Die vier Schwestern]]
+
+In der Sierra Maestra auf Kuba geht ein Lehrer fast immer zu Fuß zu einer Schule mit einem einzigen Schüler. Auch dort gab es einmal Laden und Strom, und auch dort fragt einer, was aus dem Berg wird, wenn alle gehen.
+
 ---
 
 ## Weiterdenken

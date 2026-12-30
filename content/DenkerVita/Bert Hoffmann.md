@@ -100,6 +100,7 @@ Festhalten will er sich an der Gesellschaft. Als er im März zurückkam, habe er
 - [[DenkerVita/Ilko-Sascha Kowalczuk|Ilko-Sascha Kowalczuk]] — Revolutionen seien Sache von Minderheiten, sagt der Historiker der DDR. Hoffmann hat untersucht, warum das Weggehen die DDR stürzen half und Kuba eher stützte: Es kommt darauf an, ob der Staat das Tor selbst bewacht. Die beiden nebeneinanderzustellen ist unsere Idee.
 - [[DenkerVita/Jose Daniel Ferrer|José Daniel Ferrer]] — Der Oppositionelle im Exil hält den US-Schlag gegen Havanna für den Anfang vom Ende des Regimes, Hoffmann meint, er schweiße dessen Elite zusammen.
 - [[DenkerVita/Yoani Sánchez|Yoani Sánchez]] — Im September nannte er die Journalistin als Beispiel dafür, dass jemand auf der Insel offen oppositionell arbeiten kann, wenn auch nicht unbehelligt ([▶ 130:57](https://www.youtube.com/watch?v=caDZqRVOzV8&t=7857)). Im November wurde sie auf dem Weg zum Markt festgenommen und kam nach Stunden frei. Was sie am Tag nach dem US-Angriff in der Stadt hörte, steht in [[Zeitgeist/Stimmen aus Kuba — Die Nacht und der Tag danach|Stimmen aus Kuba]].
+- [[DenkerVita/Gabriel Vignoli|Gabriel Vignoli]] — Der Anthropologe, halb Kubaner, forschte vierzehn Monate auf Havannas Schwarzmarkt. Beide machen Washington Vorwürfe, und beide nennen Fehler Havannas. Vignoli legt das Gewicht vor allem auf das Embargo, Hoffmann nennt an der langen Krise „vieles hausgemacht“. Die Gegenüberstellung ist unsere.
 
 ## Gedankenwelten-Notes
 

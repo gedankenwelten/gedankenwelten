@@ -313,6 +313,10 @@ Freunde sind sehr vielen wichtig und stehen doch selten im Testament; warum, wei
 
 Zum Existenzminimum gehört in Deutschland auch die Pflege zwischenmenschlicher Beziehungen, entschied das Bundesverfassungsgericht 2010. Friedman liest die Stelle vor und stutzt: *„Und das ist jetzt neu.“* Es ist Brownlees Gedanke, in Paragrafen übersetzt (die Brücke ist unsere).
 
+### → [[Kultur/Television Serrana — Die vier Schwestern#Ohne Mann, aber nicht allein|Televisión Serrana — Die vier Schwestern]]
+
+Allein und einsam sind zweierlei, auch auf einem Hof in der Sierra Maestra. Vier Schwestern haben dort ohne Männer gelebt. Eine klingt frei dabei, eine andere kennt Momente, in denen man an so vieles denkt.
+
 ---
 
 ## Weiterdenken

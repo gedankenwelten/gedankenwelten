@@ -674,6 +674,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Nandini Jammi|Nandini Jammi]]** — Marketingfachfrau und Aktivistin (USA), Mitgründerin von Sleeping Giants und Check My Ads (bis 2025); wer online wirbt, soll wissen, wen er damit bezahlt
 
+**[[DenkerVita/Rigoberto Jimenez|Rigoberto Jiménez]]** — Kubanischer Dokumentarfilmer aus der Sierra Maestra (* 1967), Mitgründer von Televisión Serrana; *Las cuatro hermanas*, *Café amargo*; Einsamkeit, Echo und das Kuba jenseits von Havanna
+
 **[[DenkerVita/Hillary Johnson|Hillary Johnson]]** — Journalismus, schrieb mit „Osler's Web“ die Chronik von ME/CFS und des Versagens der US-Behörden, wie sie es sieht
 
 **[[DenkerVita/Hans Jaeger|Hans Jäger]]** — Internist und HIV-Arzt der ersten Stunde, baute ab 1984 die Immunschwäche-Ambulanz in München-Schwabing auf; Begleitung statt Angst
@@ -1496,6 +1498,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Chizuko Ueno|Chizuko Ueno]]** — Soziologin und Feministin (geb. 1948, Toyama), emeritiert an der Universität Tokio; fragt, warum Sorgearbeit so wenig zählt, und verteidigt das Sterben allein zu Hause gegen das Wort vom „einsamen Tod“
 
 ## V
+
+**[[DenkerVita/Gabriel Vignoli|Gabriel Vignoli]]** — Anthropologe an der New School in New York (*Schizonomics*, 2026); liest Kubas Revolution an ihrem Geld und am Schwarzmarkt von Havanna ab
 
 **[[DenkerVita/Hans-Jürgen Völz|Hans-Jürgen Völz]]** — Chefvolkswirt des Mittelstandsverbands BVMW; hält den Sozialstaat für teuer und ineffizient und setzt auf Wachstum
 

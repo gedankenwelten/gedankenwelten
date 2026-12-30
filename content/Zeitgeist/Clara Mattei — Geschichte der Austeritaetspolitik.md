@@ -508,6 +508,10 @@ Der Mann, von dem Mattei sagt, er habe den Kapitalismus retten wollen. Dort steh
 
 Dieselbe These in einer ARTE-Doku von 2019: Arbeitslosigkeit hält die Löhne niedrig, weil sie Angst macht. Dort kommen Alan Budd und Alan Greenspan als Zeugen vor, und wir haben nachgelesen, was die beiden wirklich gesagt haben.
 
+### → [[Geistesblitz/Gabriel Vignoli — Als Kuba das Geld abschaffen wollte#Der Wasserhahn|Gabriel Vignoli — Als Kuba das Geld abschaffen wollte]]
+
+Im Dezember 2026 fragt Mattei selbst. Der Anthropologe Gabriel Vignoli erzählt ihr, wie Kuba ohne Lohnanreize auskommen wollte, und sie will wissen, ob die Leute für sich gearbeitet haben oder für den Staat. Am Ende kam ein Gesetz gegen Müßiggang. Mit Kalecki gelesen ist das das Gegenstück zur Arbeitslosigkeit: Wo die Angst vor der Entlassung fehlt, greift der Staat zur Pflicht (unsere Lesart).
+
 ---
 
 ## Weiterdenken

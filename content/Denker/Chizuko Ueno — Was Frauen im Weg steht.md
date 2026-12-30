@@ -398,6 +398,10 @@ Eine Haushälterin pflegt eine Frau über dreißig Jahre, erbt 1907 wirklich und
 
 In British Columbia hatte mehr als die Hälfte der Hitzetoten von 2021 allein gelebt. Uenos Unterscheidung hilft beim Lesen dieser Zahl: Gefährlich wird das Alleinsein dort, wo niemand kommt.
 
+### → [[Kultur/Television Serrana — Die vier Schwestern#Ohne Mann, aber nicht allein|Televisión Serrana — Die vier Schwestern]]
+
+Vier kubanische Schwestern leben in einem Film von 1998 allein in den Bergen, ohne Männer. *„Es gibt keinen, der mich beherrscht“*, sagt eine. Sie haben ohne Theorie ausprobiert, worüber Ueno schreibt, und stießen an dieselbe Frage: wer kommt, wenn man Hilfe braucht.
+
 ---
 
 ## Weiterdenken

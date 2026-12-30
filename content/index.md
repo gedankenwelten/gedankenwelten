@@ -36,15 +36,15 @@ Die Gedankenwelten (luc)
 >
 > Einen Tag nach den Bomben auf Havanna sprechen 29 Staaten im Sicherheitsrat. Zwölf nennen die USA und den Rechtsbruch beim Namen, zehn keines von beiden. Ein Protokoll der lauten und der leisen Sätze.
 
-> **30.12.** — [[Zeitgeist/Konstantin Flemig — Reaktion auf Precht, Russland und die Grenzen der Expertise|Flemig reagiert auf Precht — Russland, „nichts zu holen“ und die Grenzen der Expertise]]
->
-> „Es gibt hier nichts zu holen“, sagt der Philosoph über Deutschland und Russland. Der Kriegsreporter antwortet: Kriege werden um mehr geführt als um Beute. Wer hat die Forschung auf seiner Seite?
-
 > **29.12.** — [[Zeitgeist/rp26 — Wer arm ist, soll traurig schauen|re:publica 26 — Wer arm ist, soll traurig schauen]]
 >
 > Wer von Armut erzählt, soll sich traurig auf eine Schaukel setzen. Ein Panel über Klassismus fragt, was Menschen preisgeben müssen, damit man ihnen glaubt.
 
-> → *87 weitere in* [[Zeitgeist]]
+> **29.12.** — [[Zeitgeist/Nico Semsrott — Bruessel sehen und sterben|Nico Semsrott — Brüssel sehen und sterben]]
+>
+> Regeln, die niemand kontrolliert, ändern wenig. Nico Semsrott erzählt nach fünf Jahren im EU-Parlament, warum, und führt sich am Ende selbst als Beweis vor.
+
+> → *86 weitere in* [[Zeitgeist]]
 
 ### Denker
 
@@ -76,6 +76,10 @@ Die Gedankenwelten (luc)
 >
 > Manchmal weiß man etwas und weiß nicht, woher. Der Psychologe Gerd Gigerenzer nennt das Intelligenz. Sein Gegenspieler Daniel Kahneman fragt, woran man merkt, dass es stimmt.
 
+> **30.12.** — [[Geistesblitz/Gabriel Vignoli — Als Kuba das Geld abschaffen wollte|Als Kuba das Geld abschaffen wollte]]
+>
+> Ein Wochenende, und das alte Geld war wertlos. Sieben Jahre später wollte Fidel Castro das Geld ganz loswerden. Gabriel Vignoli erzählt, was in Kuba geschah, als Arbeit und Lohn sich trennen sollten.
+
 > **30.12.** — [[Geistesblitz/Benjamin Nathans — Auf den Erfolg unserer hoffnungslosen Sache|Benjamin Nathans — Auf den Erfolg unserer hoffnungslosen Sache]]
 >
 > Acht Menschen setzten sich 1968 auf den Roten Platz und wussten, dass es nichts ändern würde. Warum tut man das? Weil in einem Land, das jedes Schweigen als Ja zählt, auch Schweigen lügt.
@@ -88,17 +92,17 @@ Die Gedankenwelten (luc)
 >
 > Nimm die Stoiker beim Wort, und du darfst kein Urteil mehr fällen. Wie Arkesilaos vor 2.300 Jahren aus der strengsten Lehre vom Wissen die Skepsis machte und trotzdem zu leben verstand.
 
-> **30.12.** — [[Geistesblitz/Thomas Bauer — Auf der Suche nach Eindeutigkeit|Thomas Bauer — Auf der Suche nach Eindeutigkeit]]
->
-> Der Wein läuft über den Boden, und ein Richter soll einen Vers daraus gemacht haben, mit einem Wort aus dem Koran. Thomas Bauer fragt, warum wir so schlecht ertragen, was zweierlei bedeuten kann.
-
-> → *31 weitere in* [[Geistesblitz]]
+> → *32 weitere in* [[Geistesblitz]]
 
 ### Kultur
 
 > **30.12.** — [[Kultur/Hans Maggi — Kurdistan im Nordirak|Hans Maggi — Kurdistan im Nordirak]]
 >
 > Zwei Wochen mit dem Fahrrad durch eine Region, die man hier meist nur aus den Nachrichten kennt. Sie beschenkt ihre Gäste, bis das Ablehnen unmöglich wird.
+
+> **30.12.** — [[Kultur/Television Serrana — Die vier Schwestern|Televisión Serrana — Die vier Schwestern]]
+>
+> Vier Schwestern in der Sierra Maestra, kein Mann im Haus und eine Tür, die offen steht. Gefilmt von einem, der aus denselben Bergen kommt.
 
 > **25.12.** — [[Kultur/Hans Maggi — Liberia und Sierra Leone|Hans Maggi — Liberia und Sierra Leone]]
 >
@@ -112,11 +116,7 @@ Die Gedankenwelten (luc)
 >
 > Von weitem sehen die Häuser gewöhnlich aus, von nahem scheint der Himmel hindurch. Eine Russin fährt Monat für Monat in das besetzte Mariupol und erzählt, wen sie dort im Auto hat.
 
-> **23.12.** — [[Kultur/ARTE Re — Junge Franzosen uebernehmen alte Hoefe|ARTE Re — Junge Franzosen übernehmen alte Höfe]]
->
-> Ein Bauer hat keine Kinder, die den Hof wollen, zwei junge Leute haben keinen Hof. Im Aveyron finden sie zusammen, und dann kommt die Bank. Wem gehört das Land, von dem alle essen?
-
-> → *4 weitere in* [[Kultur]]
+> → *5 weitere in* [[Kultur]]
 
 ### Panorama
 
@@ -128,6 +128,10 @@ Die Gedankenwelten (luc)
 >
 > Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
 
+> **30.12.** — [[Panorama/Wann darf der Staat Preise setzen|Wann darf der Staat Preise setzen?]]
+>
+> Zwei Ökonominnen bauten 2022 dieselbe Gaspreisbremse und erzählen sie verschieden, als Signal und als Schutz. Drei offene Fragen: Muss der Preis in der Knappheit sprechen, wer bekommt die Entlastung, und wer verdient am Deckel?
+
 > **30.12.** — [[Panorama/Wie handelt man, wenn man nicht weiss, was kommt|Wie handelt man, wenn man nicht weiß, was kommt?]]
 >
 > Man muss los, bevor man sicher ist. Wann trägt das Gefühl, wann reicht das Wissen, und woran merkt man, dass man falschliegt? Fünf offene Fragen für alle, die entscheiden müssen.
@@ -136,11 +140,7 @@ Die Gedankenwelten (luc)
 >
 > Fast die Hälfte der Deutschen redet lieber vorsichtig, dabei erlaubt das Recht mehr, als viele denken. Fünf offene Fragen zu Strafe, Schweigen, Absagen, Fördergeld und Kunst.
 
-> **30.12.** — [[Panorama/Was macht die KI aus unserem Denken|Was macht die KI aus unserem Denken?]]
->
-> Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben.
-
-> → *31 weitere in* [[Panorama]]
+> → *32 weitere in* [[Panorama]]
 
 ### GoodNews
 
