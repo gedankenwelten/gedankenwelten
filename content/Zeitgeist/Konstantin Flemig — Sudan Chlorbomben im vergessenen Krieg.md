@@ -49,11 +49,11 @@ Quelle: [Schlimmster Bürgerkrieg der Welt – jetzt mit MASSENVERNICHTUNGSWAFFE
 
 [▶ 0:00](https://www.youtube.com/watch?v=0-EV7XRWuZI&t=0) — Flemig beginnt mit einem Satz, der wie Sarkasmus klingt und keiner ist: Willkommen im 21. Jahrhundert, in dem Staaten wieder Staaten überfallen und Bürgerkriege mit Massenvernichtungswaffen geführt werden. Gemeint ist der Sudan. Seit April 2023 kämpfen dort die Sudanese Armed Forces (SAF) unter General Abdel Fattah al-Burhan gegen die Rapid Support Forces (RSF), eine Miliz, die etwa die Hälfte des Landes hält und in Darfur Massaker mit Zehntausenden Toten verübt hat. Die Zahl der Toten insgesamt kennt niemand; Flemig spricht vorsichtig von Hunderttausenden und gibt zu, dass jede Schätzung „ins Blaue hinein" geht.
 
-Bemerkenswert ist, was er über sein eigenes Video sagt. Er rechnet nicht mit Reichweite:
+Bemerkenswert ist, was er über sein eigenes Video sagt. Er rechnet nicht mit besonders großer Reichweite und nennt den Grund:
 
 > *„Der Krieg im Sudan ist nicht wirklich ein Thema, was eine hohe Priorität in den westlichen Medien hat."* [▶ 0:46](https://www.youtube.com/watch?v=0-EV7XRWuZI&t=46)
 
-Ein Kanal, der vom Klick lebt, weiß vorher, dass dieses Thema keine Klicks bringt, und macht es trotzdem. Das erklärt auch den Titel — „jetzt mit MASSENVERNICHTUNGSWAFFEN!" —, der einen Krieg über die Wahrnehmungsschwelle heben soll und dabei mehr verspricht, als Flemig im Video selbst behauptet (→ Faktencheck). Und Flemig benennt ohne Umschweife, wie verworren die Lage ist. Das Giftgas sollte eine Miliz treffen, die Völkermord begeht; gebaut hat es die Armee, die gegen sie kämpft. Eine gute Seite gibt es in diesem Bild nicht.
+Wichtig findet er das Video „trotzdem oder gerade deswegen“. Zu seinem Titel, „jetzt mit MASSENVERNICHTUNGSWAFFEN!“, sagt er nichts. Wir lesen ihn als Versuch, einen Krieg über die Wahrnehmungsschwelle zu heben; er verspricht dabei mehr, als Flemig im Video selbst behauptet (→ Faktencheck). Und Flemig benennt ohne Umschweife, wie verworren die Lage ist. Das Giftgas sollte eine Miliz treffen, die Völkermord begeht; gebaut hat es die Armee, die gegen sie kämpft. Eine gute Seite gibt es in diesem Bild nicht.
 
 ### Vom Verdacht zum Dokument
 
@@ -187,7 +187,7 @@ Sein Schluss ist ein journalistisches Credo, das man ernst nehmen kann, ohne es 
 > Hier stand, die Untersuchungsmission der Vereinten Nationen sei im Juli 2026 zu dem Schluss gekommen, die RSF hätten in El Fasher Völkermord begangen. Ihr Bericht stammt vom Februar 2026 und urteilt vorsichtiger: Völkermordabsicht sei der einzige vernünftige Schluss, das Geschehen weise auf Völkermord hin. Der Juli-Bericht ergänzt die Belege. Förmlich festgestellt hat einen Völkermord der RSF im Januar 2025 die US-Regierung; ein Gericht hat darüber noch nicht geurteilt.
 
 > [!warning] Vereinfacht — Titel „jetzt mit MASSENVERNICHTUNGSWAFFEN"
-> Formal haltbar: Chemiewaffen zählen seit der UN-Definition von 1948 zu den Massenvernichtungswaffen, auch die UNODA führt sie so. Das Wort ruft aber Bilder von Massensterben hervor, die die Belege nicht tragen. Es geht um improvisierte 15-kg-Chlorbomben und einen belegten Einsatz ohne bestätigte Tote; Chlor verfliegt in der Hitze schnell. Flemig selbst sagt ab [▶ 13:45](https://www.youtube.com/watch?v=0-EV7XRWuZI&t=825), das sei „nicht die gleiche Kategorie wie in Syrien". Der Titel widerspricht also seiner eigenen Einordnung. Das Motiv legt er offen: wenig Reichweite, dazu die Bitte um Kanalmitgliedschaften. Einen Grund zur Verfälschung gibt es nicht, einen zur Zuspitzung schon.
+> Formal haltbar: Chemiewaffen zählen seit der UN-Definition von 1948 zu den Massenvernichtungswaffen, auch die UNODA führt sie so. Das Wort ruft aber Bilder von Massensterben hervor, die die Belege nicht tragen. Es geht um improvisierte 15-kg-Chlorbomben und einen belegten Einsatz ohne bestätigte Tote; Chlor verfliegt in der Hitze schnell. Flemig selbst sagt ab [▶ 13:45](https://www.youtube.com/watch?v=0-EV7XRWuZI&t=825), das sei „nicht die gleiche Kategorie wie in Syrien". Der Titel widerspricht also seiner eigenen Einordnung. Begründet hat Flemig den Titel im Video nicht. Er sagt nur, er rechne nicht mit besonders großer Reichweite, und bittet um Kanalmitgliedschaften. Wir lesen den Titel als Zuspitzung, nicht als Verfälschung.
 > Quellen: [UNODA — Chemical Weapons](https://disarmament.unoda.org/en/our-work/weapons-mass-destruction/chemical-weapons) · [The National — Experts demand Sudan inquiry](https://www.thenationalnews.com/news/mena/2026/09/10/chemical-weapons-experts-demand-sudan-chlorine-attack-inquiry/)
 
 > [!success] Bestätigt — OPCW: bisher nur ein Klärungsverfahren
@@ -200,6 +200,9 @@ Sein Schluss ist ein journalistisches Credo, das man ernst nehmen kann, ohne es 
 > - **Die Getroffenen.** In Al-Jaili traf es nach bisherigem Stand Raffineriearbeiter.
 > - **Vorwürfe gegen die Armee jenseits des Chlors.** Die UN-FFM berichtete im September 2026 über Drohnenangriffe mit zivilen Opfern, und Amnesty dokumentierte schon 2016 mutmaßliche Chemiewaffeneinsätze in Jebel Marra (Darfur).
 > - **Ein offener Widerspruch.** France 24 fand in Al-Jaili große Gasfässer statt Hussains Bomben. Eine unabhängige Prüfung vor Ort fehlt bis heute.
+
+> [!note] Korrigiert am 30.12.2026
+> Hier stand, Flemig wisse vorher, dass der Sudan „keine Klicks“ bringe, und lege offen, warum sein Titel zuspitzt. Gesagt hat er nur, dass er keine besonders große Reichweite erwartet. Die Deutung des Titels ist unsere.
 
 ---
 

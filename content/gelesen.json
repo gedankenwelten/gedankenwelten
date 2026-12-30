@@ -164,11 +164,6 @@
    "aufrufe": 7
   },
   {
-   "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
-   "leser": 7,
-   "aufrufe": 7
-  },
-  {
    "pfad": "/Denker/Rutger-Bregman-Ist-der-Mensch-wirklich-gut",
    "leser": 6,
    "aufrufe": 11
@@ -220,6 +215,11 @@
   },
   {
    "pfad": "/Zeitgeist/Maja-Goepel-Wieso-nur-die-Reichen-reicher-werden",
+   "leser": 6,
+   "aufrufe": 6
+  },
+  {
+   "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
    "leser": 6,
    "aufrufe": 6
   },
@@ -355,8 +355,8 @@
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-     "leser": 10,
-     "aufrufe": 11
+     "leser": 9,
+     "aufrufe": 10
     },
     {
      "pfad": "/DenkerVita/Marie-Kristin-Boese",
@@ -774,11 +774,6 @@
      "aufrufe": 7
     },
     {
-     "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
-     "leser": 7,
-     "aufrufe": 7
-    },
-    {
      "pfad": "/Denker/Rutger-Bregman-Ist-der-Mensch-wirklich-gut",
      "leser": 6,
      "aufrufe": 11
@@ -830,6 +825,11 @@
     },
     {
      "pfad": "/Zeitgeist/Maja-Goepel-Wieso-nur-die-Reichen-reicher-werden",
+     "leser": 6,
+     "aufrufe": 6
+    },
+    {
+     "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
      "leser": 6,
      "aufrufe": 6
     },
@@ -1779,11 +1779,6 @@
      "aufrufe": 3
     },
     {
-     "pfad": "/Zeitgeist/Marcant-Ausstieg-aus-der-rechten-Szene",
-     "leser": 3,
-     "aufrufe": 3
-    },
-    {
      "pfad": "/DenkerVita/Elias-Wald-Fuhrmann",
      "leser": 3,
      "aufrufe": 3
@@ -1825,6 +1820,11 @@
     },
     {
      "pfad": "/Zeitgeist/Martin-Sonneborn-Endloser-Krieg",
+     "leser": 3,
+     "aufrufe": 3
+    },
+    {
+     "pfad": "/Zeitgeist/Jens-Christian-Wagner-Buchenwald-und-deutsche-Erinnerung",
      "leser": 3,
      "aufrufe": 3
     }
