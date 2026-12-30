@@ -6,6 +6,19 @@ tags:
   - links
 ---
 
+## Andreas Voßkuhle und Michel Friedman — Würde
+
+| | |
+|---|---|
+| **Gespräch** | [DENKEN OHNE GELÄNDER, „Würde“](https://www.youtube.com/watch?v=XEiScSCA45M) (Jüdisches Museum Frankfurt, 20.10.2021, 1:35 Std.) |
+| **Bundesverfassungsgericht** | [Existenzminimum 2010](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2010/02/ls20100209_1bvl000109.html) · [NPD 2017](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2017/01/bs20170117_2bvb000113.html) · [Luftsicherheitsgesetz 2006](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2006/02/rs20060215_1bvr035705.html) · [1 BvR 2727/19, „Ugah, Ugah“](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2020/11/rk20201102_1bvr272719.html) · [Künast](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2021/12/rk20211219_1bvr107320.html) |
+| **Klassiker** | [Kant, AA VI, S. 437](https://korpora.org/kant/aa06/437.html) · [Schiller, Würde des Menschen](https://de.wikisource.org/wiki/W%C3%BCrde_des_Menschen) |
+| **Duisburg–Osnabrück** | [DFB-Sportgericht](https://www.dfb.de/fileadmin/_dfbdam/253415-Wiederholungsspiel_3._Liga_Duisburg_-_Osnabrueck_(Abbruch_nach_Diskriminierung)_(Urteil).pdf) · [dpa/tz zur Einstellung](https://www.tz.de/sport/fussball/spielabbruch-in-duisburg-ermittlungen-wegen-beleidigung-eingestellt-91258946.html) |
+| **Forschung** | [Caselli u. a. 2022](https://doi.org/10.1086/719967) · [Wood u. a. 2025](https://doi.org/10.1037/bul0000466) |
+| **Notiz** | [[Denker/Andreas Vosskuhle und Michel Friedman — Wuerde]] |
+| **Vita** | [[DenkerVita/Andreas Voßkuhle]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Vosskuhle_Friedman_Wuerde_Whisper_Transkript.txt` (Sprecher daneben) |
+
 ## Wolff Heintschel von Heinegg — Was im Krieg erlaubt ist
 
 | | |

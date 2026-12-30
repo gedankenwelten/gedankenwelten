@@ -304,6 +304,10 @@ Derselbe Gastgeber, dieselbe Reihe, ein anderer Abend. Dort geht es um die Hand,
 
 Friedman fragt nach der Schuld derer, die nach dem Krieg nichts taten. „Ihr wusstet, dass das passieren wird“, sagt Levit im Dezember 2026 den demokratischen Parteien nach der Wahl in Magdeburg. Es ist eine andere Zeit und eine andere Größenordnung; ähnlich ist nur die Frage, was man vorher hätte tun können (die Brücke ist unsere).
 
+### → [[Denker/Andreas Vosskuhle und Michel Friedman — Wuerde#„Keinen Tag“|Andreas Voßkuhle und Michel Friedman — Würde]]
+
+Vier Jahre vorher, dieselbe Reihe. Friedman fragt den früheren Gerichtspräsidenten, warum man die Täter erst als Greise anklagt, und hat die Antwort gleich dabei: Die Ankläger von damals hätten sich selbst anklagen müssen.
+
 ---
 
 ## Weiterdenken

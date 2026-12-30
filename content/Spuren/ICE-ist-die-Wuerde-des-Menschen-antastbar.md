@@ -973,6 +973,10 @@ Der Gedanke, der aus dieser Spur wuchs. Er sucht Ricards Stein nicht beim Staat,
 
 ARTE rechnet vor, was der Einsatz in Minneapolis die Wirtschaft kostete, die Stadt schätzt fast 700 Millionen Dollar. Die Note fragt, was vom Einwand bliebe, wenn die Abschiebungen sich rechneten.
 
+### → [[Denker/Andreas Vosskuhle und Michel Friedman — Wuerde#Wie klein ist der Kern der Würde?|Andreas Voßkuhle und Michel Friedman — Würde]]
+
+Warum der Satz aus Artikel 1 vor Gericht so wenig umfasst und gerade darum so viel aushält. Die Nachbesprechung geht vom Luftsicherheitsgesetz über das NPD-Urteil bis zu einer Betriebsratssitzung.
+
 ## Quellen
 
 **Maßstab**

@@ -62,6 +62,8 @@ Schwierig sind die Sätze, die man auf mehrere Arten verstehen kann. Seit dem So
 
 Schärfer werden könnte es auch an anderer Stelle. Seit dem 16. Dezember 2026 berät der Bundestag, ob Gerichte bei schwerer Volksverhetzung das Recht aberkennen dürfen, sich wählen zu lassen; gemeint sind Freiheitsstrafen ab einem Jahr. Die AfD sieht darin einen Angriff auf die Opposition ([Bundestag](https://www.bundestag.de/presse/hib/kurzmeldungen-1246304)).
 
+An einer Stelle weicht die Meinungsfreiheit immer: wenn jemand die Menschenwürde eines anderen antastet. Das ist selten, sagt Karlsruhe, und muss sorgfältig begründet werden. Ein Fall aus dem Alltag gehört dazu. Ein Betriebsrat hatte einen schwarzen Kollegen mit „Ugah, Ugah“ angeredet und wurde fristlos entlassen, zu Recht, denn die Würde werde angetastet, „wenn eine Person nicht als Mensch, sondern als Affe adressiert wird“ ([BVerfG, 1 BvR 2727/19](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2020/11/rk20201102_1bvr272719.html)).
+
 **Hilft es, Hass zu verbieten?** Für die Strafe gegen Einzelne haben wir keine Untersuchung gefunden, die das misst. Für den Druck auf Plattformen gibt es einen Hinweis. Nachdem Deutschland sie zum Löschen verpflichtet hatte, wurden Beiträge weniger hasserfüllt. Wo viele Menschen rechtsextremen Seiten in sozialen Medien folgten, gingen auch die Hassverbrechen gegen Geflüchtete etwas zurück, wohl weil Täter sich schwerer verabreden konnten. Die Einstellungen änderten sich nicht ([Jiménez Durán, Müller & Schwarz 2022](https://doi.org/10.2139/ssrn.4230296), Arbeitspapier, nicht begutachtet). Löschen kann also etwas verhindern, ohne jemanden zu überzeugen.
 
 **Die Stimmen**
@@ -75,8 +77,9 @@ Schärfer werden könnte es auch an anderer Stelle. Seit dem 16. Dezember 2026 b
 - **[[Susanne Baer und Robert Misik — Rote Linien#Streitbar, wehrhaft, militant|Robert Misik]]**, Publizist: Als Linker fragt er Linke, die nach Verboten rufen, ob sie das durchdacht haben: *„Wenn wir da anfangen, wirst als nächstes du verboten.“*
 - **[[Susanne Baer und Robert Misik — Rote Linien#Streitbar, wehrhaft, militant|Susanne Baer]]**, frühere Verfassungsrichterin: Wenn neben einem jemand *„ein bisschen völkisch“* redet, aufstehen und dagegenhalten; genau dafür sei die Meinungsfreiheit da.
 
-<details><summary>Weitere Stimmen (3)</summary>
+<details><summary>Weitere Stimmen (4)</summary>
 
+- **[[Denker/Andreas Vosskuhle und Michel Friedman — Wuerde#Warum ein aufgehobenes Urteil kein Freispruch ist|Andreas Voßkuhle]]**, früherer Präsident des Bundesverfassungsgerichts: Hebt Karlsruhe ein Urteil auf, ist damit nicht entschieden, *„wie der Fall ausgeht“*; am Ende kann derselbe Satz verboten bleiben.
 - **[[Elif Eralp — Berlin-Wahl 2026 bei Jung und Naiv#Neukölln und der Empfängerhorizont|Elif Eralp]]**, Linken-Politikerin und Juristin: Ob ein Lied strafbar ist und ob es auf die Bühne einer Partei gehört, sind zwei Fragen.
 - **[[Wertewesten — Eiserner Besen oder bessere Argumente#Heinrichs stärkstes Bild Zensur frisst ihre Kinder|Torsten Heinrich]]**, Historiker und YouTuber: Zensur dehnt sich fast immer aus und trifft irgendwann den, der auch der Gegenseite etwas zugesteht.
 - **[[Geistesblitz/Susan Benesch und Cathy Buerger — Wie aus Worten Gewalt wird#Benzin und Funke|Susan Benesch]]**, Menschenrechtlerin: Nur ein Teil der Hassrede führt zu Gewalt; ihr Begriff der gefährlichen Rede fragt darum, was Gewalt wahrscheinlicher macht.
@@ -233,6 +236,7 @@ Zwischen „strafbar“ und „gut so“ liegt also ein weites Feld, und dort en
 | 04.12.2026 | [[Denker/Ai Weiwei — Freiheit heisst Kampf#Schweigen wir aus Angst?\|Ai Weiwei — Freiheit heißt Kampf]] | Wer bringt uns zum Schweigen? Allensbach 1971 und 2021, Gibson & Sutherland 2023, Matthes u. a. 2018; der Vergleich mit China (Robinson & Tannenberg 2019, King u. a. 2013) |
 | 26.12.2026 | [[Wielga-Skolimowska, Gorschlueter, Guggolz — Unter Druck#Darf der Geldgeber ein Bekenntnis verlangen?\|Wielga-Skolimowska, Gorschlüter, Guggolz — Unter Druck]] | Gründungsnote: Darf der Geldgeber ein Bekenntnis verlangen? (AfD-Regierungsprogramm, Berliner Klausel, Möllers 2022 und 2024) · Wann wird aus Widerspruch Ausschluss? (Lüth 1958, Blinkfüer 1969, PACBI, ANC 1989) |
 | 30.12.2026 | [[Carolin Emcke und Eva von Redecker — Was hat man vom Hassen#Sind Trolle die Paramilitärs von heute?\|Carolin Emcke und Eva von Redecker — Was hat man vom Hassen?]] | Wer bringt uns zum Schweigen? Organisierte Trollgruppen 2017 (Kreißel u. a. 2018), Rückzug der Betroffenen (Lauter Hass – leiser Rückzug 2024, Håkansson & Josefsson 2026), vom Netz zur Tat (Müller & Schwarz 2021) |
+| 30.12.2026 | [[Denker/Andreas Vosskuhle und Michel Friedman — Wuerde#Wie klein ist der Kern der Würde?\|Andreas Voßkuhle und Michel Friedman — Würde]] | Wo endet die Meinung? Wann die Würde die Meinungsfreiheit immer schlägt: NPD-Urteil 2017 (Rn. 541, 635), BVerfG 2020 zu „Ugah, Ugah“ |
 
 ---
 

@@ -309,6 +309,10 @@ Elizabeth Brakes Einwand, die Last der Fürsorge träfe vor allem Frauen und Min
 
 Freunde sind sehr vielen wichtig und stehen doch selten im Testament; warum, weiß auch der Historiker nicht. Das Erbrecht fragt, ob jemand verwandt war. Brownlee würde vermutlich zuerst fragen, was die beiden füreinander empfanden, so unsere Lesart.
 
+### → [[Denker/Andreas Vosskuhle und Michel Friedman — Wuerde#Zu essen gebt ihm, zu wohnen|Andreas Voßkuhle und Michel Friedman — Würde]]
+
+Zum Existenzminimum gehört in Deutschland auch die Pflege zwischenmenschlicher Beziehungen, entschied das Bundesverfassungsgericht 2010. Friedman liest die Stelle vor und stutzt: *„Und das ist jetzt neu.“* Es ist Brownlees Gedanke, in Paragrafen übersetzt (die Brücke ist unsere).
+
 ---
 
 ## Weiterdenken

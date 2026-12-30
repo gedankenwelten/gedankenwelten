@@ -1525,6 +1525,9 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/JD Vance|JD Vance]]** — US-Vizepräsident seit 2025, schrieb über die Arbeiterstädte, die der Freihandel zurückließ; erklärte am Vorabend von Doral die Ära des Globalismus für beendet
 
+**[[DenkerVita/Andreas Voßkuhle|Andreas Voßkuhle]]** — Staatsrechtler in Freiburg (*1963), 2008 bis 2020 am Bundesverfassungsgericht, seit 2010 als Präsident; NPD-Urteil, EZB-Urteil, heute Vorsitzender von Gegen Vergessen – Für Demokratie.
+
+
 ## W
 
 **[[DenkerVita/Joerg Wimalasena|Jörg Wimalasena]]** — Journalist, 2019–2021 US-Korrespondent von Zeit Online in New York; sucht die Ursachen von Trumps Erfolg bei den Demokraten, die sich von der Arbeiterschaft abgewandt hätten (*Die Undemokraten*)

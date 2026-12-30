@@ -461,6 +461,10 @@ Rilke hat das Hinsehen geübt wie wenige, am Panther, am Stein. Vier Jahre nach 
 
 Schneiders Vater konnte zeichnen und schippte in Wechselschicht Schlamm. Was Weil an der Maschine erlebte, erzählt der Sohn an ein paar Blättern, die er aufbewahrt hat (unsere Verbindung).
 
+### → [[Denker/Andreas Vosskuhle und Michel Friedman — Wuerde#Weder Dame noch Herr|Andreas Voßkuhle und Michel Friedman — Würde]]
+
+Jemand verlässt einen Hörsaal, weil die Begrüßung ihn nicht mitgemeint hat. „Nicht gesehen“, sagt Friedman dazu. Voßkuhle wünscht sich, dass wir genauer hinschauen, und möchte das erwarten dürfen. Für Weil bleibt es ein Geschenk.
+
 ---
 
 ## Weiterdenken

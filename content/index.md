@@ -64,11 +64,11 @@ Die Gedankenwelten (luc)
 >
 > „Richtig befriedigt sehen die auch nicht aus“, sagt Carolin Emcke. Eva von Redecker sieht trotzdem einen Gewinn: Wer keine Zukunft hat, will seinen Anteil an der Zerstörung.
 
-> **29.12.** — [[Denker/Clare Carlisle — Spinozas Religion|Clare Carlisle — Spinozas Religion]]
+> **30.12.** — [[Denker/Andreas Vosskuhle und Michel Friedman — Wuerde|Andreas Voßkuhle und Michel Friedman — Würde]]
 >
-> Glaubst du an Gott? Clare Carlisle kann darauf weder Ja noch Nein sagen, und mit Spinoza erklärt sie, warum die Frage falsch gestellt ist.
+> Keinen Tag habe er erlebt, an dem seine Würde nicht angetastet wurde, sagt Michel Friedman dem früheren Präsidenten des Verfassungsgerichts. Was ist ein Versprechen wert, das nicht gehalten wird?
 
-> → *42 weitere in* [[Denker]]
+> → *43 weitere in* [[Denker]]
 
 ### Geistesblitz
 

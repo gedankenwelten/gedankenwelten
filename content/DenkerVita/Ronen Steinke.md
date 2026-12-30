@@ -106,6 +106,7 @@ Diese Wehrhaftigkeit hat bei ihm zwei Seiten. Er ist für ein AfD-Verbotsverfahr
 - [[DenkerVita/Gerhard Wiese|Gerhard Wiese]] — Einer der Ankläger aus dem Prozess, den Bauer durchsetzte. Als die Goethe-Universität Wiese 2024 zum Ehrendoktor machte, hielt Steinke die Laudatio.
 - [[DenkerVita/Robert Habeck|Robert Habeck]] — An seinen Strafanzeigen wegen Beleidigung hat Steinke seine Meinung geändert: Erst hielt er sie für richtig, heute sieht er die Ungleichheit zwischen Mächtigen und Bürgern.
 - [[DenkerVita/Kai Ambos|Kai Ambos]] — Auf ihn berief sich Steinke im April 2026, als er die juristische Schwelle zum Völkermord „verdammt hoch“ nannte. Seit dem Myanmar-Urteil vom November hält Ambos sie für etwas leichter erreichbar.
+- [[DenkerVita/Andreas Voßkuhle|Andreas Voßkuhle]] — schrieb das Vorwort zu Steinkes Biografie über Fritz Bauer. Im Gespräch mit Michel Friedman nennt er die Polizei vor jüdischen Einrichtungen ein „Eingeständnis“; Steinke kennt das Bild von der eigenen Bar Mizwa.
 
 ---
 

@@ -145,6 +145,10 @@ Die Frage aus diesem Abschnitt hat zwei Antworten bekommen: Oschmann sieht die K
 
 Einen Tag jünger, dieselbe Wurzel. Wo nur der Vorteil im Moment zählt, sieht keiner den Bogen des Steins: Das Lehrgeld, das ich heute kassiere, kommt Jahre später als Misstrauen zurück, in dem ich selbst leben muss.
 
+### → [[Denker/Andreas Vosskuhle und Michel Friedman — Wuerde#Klein, damit niemand herankommt|Andreas Voßkuhle und Michel Friedman — Würde]]
+
+Ein Verfassungsrichter erklärt, warum die Würde vor Gericht klein gehalten wird. Alles darüber hinaus müssten wir *„gemeinsam definieren“*. Dieser Gedanke hier ist ein Stück davon.
+
 ---
 
 ## Weiterdenken

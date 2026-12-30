@@ -263,6 +263,10 @@ Rina wünscht sich Normalität und rechnet auf Jahrzehnte nicht damit. Kusai, al
 
 Rina wünscht sich, dass Jüdischsein ganz normal ist. Renate Aris, 1935 in Dresden geboren, erzählt, was sie oft hört, wenn sie sich als Jüdin vorstellt: „Sie sind doch wie wir.“ So unsere Einordnung: Wer das überrascht sagt, hatte vorher ein anderes Bild.
 
+### → [[Denker/Andreas Vosskuhle und Michel Friedman — Wuerde#„Wo ist meine Kippa?“|Andreas Voßkuhle und Michel Friedman — Würde]]
+
+Dieselbe Polizei vor derselben Tür, von der anderen Seite betrachtet: Friedman fragt, was es heißt, dass der Staat das tun muss, und Voßkuhle nennt es *„auch ein Eingeständnis“*.
+
 ---
 
 ## Weiterdenken

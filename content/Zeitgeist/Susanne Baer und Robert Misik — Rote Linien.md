@@ -322,6 +322,10 @@ Baer erzählt, warum das Gericht die Freiheit in die Zeit stellte. Frauke Brosiu
 
 Baers „aufstehen und dagegenhalten“ und Misiks Frage an die eigenen Leute stehen dort bei der Grenze zwischen Meinung und Straftat.
 
+### → [[Denker/Andreas Vosskuhle und Michel Friedman — Wuerde#Drei Stunden ohne Gerät|Andreas Voßkuhle und Michel Friedman — Würde]]
+
+Voßkuhle saß im anderen Senat desselben Gerichts und schwärmt von den Beratungen: acht, zehn Stunden ohne Handy, *„sondern man schaut sich gegenseitig an und versucht sich zu überzeugen“*. Er hätte gern mehr solche Räume, auch außerhalb des Gerichts.
+
 ---
 
 ## Weiterdenken

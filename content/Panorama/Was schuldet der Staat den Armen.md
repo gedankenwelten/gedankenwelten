@@ -275,6 +275,10 @@ Eine verwandte Frage am Gaspreis: gezielt überweisen oder den Preis für alle h
 ### → [[Panorama/Kaufkraft|Kaufkraft]]
 Was als genug gilt, wächst mit, Smiths Hemd in Quadratmetern: Die Wohnfläche pro Kopf hat sich seit 1965 mehr als verdoppelt.
 
+### → [[Denker/Andreas Vosskuhle und Michel Friedman — Wuerde#Zu essen gebt ihm, zu wohnen|Andreas Voßkuhle und Michel Friedman — Würde]]
+
+Der frühere Präsident des Verfassungsgerichts liest die Zahlen zum Existenzminimum und ist *„vielleicht sogar etwas erschüttert“*, mit wie wenig einzelne Menschen auskommen müssen.
+
 ---
 
 ## Weiterdenken

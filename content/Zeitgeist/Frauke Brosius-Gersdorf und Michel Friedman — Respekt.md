@@ -425,6 +425,10 @@ Auch der Pianist Igor Levit urteilt über den Tag im Landtag, mit einem eigenen 
 
 Friedmans Frage, was eine Freiheit wert ist, die immer dieselben aushalten müssen, führt dort zur Grenze des Strafrechts.
 
+### → [[Denker/Andreas Vosskuhle und Michel Friedman — Wuerde#„Keinen Tag“|Andreas Voßkuhle und Michel Friedman — Würde]]
+
+Fünf Jahre früher auf derselben Bühne: Friedman stellt die Frage nach dem gebrochenen Versprechen schon einmal, dem früheren Präsidenten des Verfassungsgerichts. Der antwortet: *„Natürlich ist das gebrochen.“*
+
 ---
 
 ## Weiterdenken

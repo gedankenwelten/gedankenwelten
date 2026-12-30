@@ -124,7 +124,7 @@ Die Grünen schlugen Baer für das Bundesverfassungsgericht vor, gewählt wurde 
 - [[DenkerVita/Alexander Thiele|Alexander Thiele]] — Der Verfassungsrechtler hält ein Verbot für keine Lösung, weil es keine Brücke saniert. Baer nennt den Antrag einen Baustein und den wichtigeren die Bürgerinnen und Bürger, so weit liegen sie also nicht auseinander, finden wir.
 - [[DenkerVita/Robert Misik|Robert Misik]] — Ihr Gesprächspartner in Wien. Er will „wehrhaft“ durch ein offensiveres Wort ersetzen, sie bleibt bei „streitbar“.
 - [[DenkerVita/Michael Kirby|Michael Kirby]] — Am australischen High Court wich er häufig von der Mehrheit ab und hält das offene Widersprechen für richterliche Pflicht. Baer betont den Konsens im Senat, schrieb aber 2017 selbst ein Sondervotum. Nebeneinandergestellt haben wir sie.
-
+- [[DenkerVita/Andreas Voßkuhle|Andreas Voßkuhle]] — Präsident des Gerichts in ihren ersten neun Jahren dort, im anderen Senat. Beide erzählen von der Beratung als dem Ort, an dem man sich überzeugen muss.
 
 ---
 

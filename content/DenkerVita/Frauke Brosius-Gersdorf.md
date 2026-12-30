@@ -121,6 +121,7 @@ Alle Titel nach dem Katalog der Deutschen Nationalbibliothek über [lobid](https
 - [[DenkerVita/Dana-Sophia Valentiner|Dana-Sophia Valentiner]] — Die juristische Gegenposition: Nach dem GFF-Gutachten sei das Argument, ein Antrag scheitere in Karlsruhe, „nicht mehr haltbar“. Brosius-Gersdorf hält die Frage, ob die Verstöße das Gesamtbild der Partei prägen, für den schwierigen Kern.
 - [[DenkerVita/Claudia Wittig|Claudia Wittig]] — Mit der BSW-Politikerin sei sie bei *Hart aber fair* „ganz hervorragend in eine Sachdiskussion gekommen“, erzählt Brosius-Gersdorf. Im Befund trennt sie viel: Sie nennt Ziele im AfD-Programm menschenwürdewidrig, Wittig wusste auf die Frage nach der Einstufung als gesichert rechtsextremistisch nicht, „ob das meine Einschätzung ist“.
 - [[DenkerVita/Julian Reichelt|Julian Reichelt]] — Der NIUS-Chefredakteur schrieb im Sommer 2025 über ihre Kandidatur: „Muss verhindert werden!“, und rief dazu auf, den Unionsabgeordneten zu schreiben. Dass sie für Abtreibung bis zur Geburt oder für die Abschaffung des ganzen Paragrafen 218 sei, nennt sie „absolut falsch“; er besteht darauf, dass er kommentiert habe. Dass NIUS den Widerstand in der Union auslöste, ist nicht belegt, sie selbst spricht von einem Einfluss unter mehreren.
+- [[DenkerVita/Andreas Voßkuhle|Andreas Voßkuhle]] — Der frühere Gerichtspräsident nennt ihre gescheiterte Wahl einen Eindruck davon, „was uns erwartet“, wenn sich keine Zweidrittelmehrheiten mehr finden (*Das Parlament*, 2026).
 
 ---
 

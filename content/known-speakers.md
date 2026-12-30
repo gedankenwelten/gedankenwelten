@@ -2615,3 +2615,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Wolff Heintschel von Heinegg
 **Status:** ✓ Vollanalyse → [[DenkerVita/Wolff Heintschel von Heinegg]]
+
+## Andreas Voßkuhle
+**Status:** ✓ Vollanalyse → [[DenkerVita/Andreas Voßkuhle]]
