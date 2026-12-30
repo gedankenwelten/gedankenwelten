@@ -113,7 +113,7 @@ Der Schluss gehört einem Gedicht des palästinensisch-drusischen Dichters Samih
 
 ## Einordnung: das fehlende Drittel
 
-Diese Note schließt ein Triptychon: Die [[Spuren/Israel-Gaza-Voelkerrecht-im-Schatten-der-Aufmerksamkeit|Spur]] misst, wie Rechenschaft im Schatten versandet. [[Zeitgeist/Adam Johnson - How to Sell a Genocide|Johnson]] behauptet, wer den Schatten organisiert. Beides endet in einer Ohnmacht: Hinsehen allein ist kein Hebel mehr. Inon und Abu Sarah sind die Antwort auf genau diese Ohnmacht — nicht als Widerlegung (sie bestätigen die Diagnose sogar: „what bleeds leads", die Lauten sind die Minderheit), sondern als Praxis: Wenn Aufmerksamkeit allein nichts ändert, dann eben organisierte Wenige mit Vision, Roadmap und Termin. Ob 2030 hält, weiß niemand; die beiden wissen es auch nicht. Aber ihr Maßstab ist nicht Prognose, sondern Upekkhā in Aktion — Maoz' Vater, der Bauer, nach jeder verdorbenen Ernte: *„Nächstes Jahr säe ich wieder."*
+Diese Note schließt ein Triptychon: Die [[Spuren/Israel-Gaza-Voelkerrecht-im-Schatten-der-Aufmerksamkeit|Spur]] prüft, ob Rechenschaft im Schatten versandet. [[Zeitgeist/Adam Johnson - How to Sell a Genocide|Johnson]] behauptet, wer den Schatten organisiert. Beides endet in einer Ohnmacht: Hinsehen allein ist kein Hebel mehr. Inon und Abu Sarah sind die Antwort auf genau diese Ohnmacht — nicht als Widerlegung (sie bestätigen die Diagnose sogar: „what bleeds leads", die Lauten sind die Minderheit), sondern als Praxis: Wenn Aufmerksamkeit allein nichts ändert, dann eben organisierte Wenige mit Vision, Roadmap und Termin. Ob 2030 hält, weiß niemand; die beiden wissen es auch nicht. Aber ihr Maßstab ist nicht Prognose, sondern Upekkhā in Aktion — Maoz' Vater, der Bauer, nach jeder verdorbenen Ernte: *„Nächstes Jahr säe ich wieder."*
 
 ---
 
@@ -179,7 +179,7 @@ Dieselbe Grundfrage — was Frieden ist — von entgegengesetzten Enden: Inon un
 
 ### → [[Zeitgeist/Adam Johnson - How to Sell a Genocide|Adam Johnson — How to Sell a Genocide]] · [[Spuren/Israel-Gaza-Voelkerrecht-im-Schatten-der-Aufmerksamkeit|Israel und Gaza — Völkerrecht im Schatten der Aufmerksamkeit]]
 
-Das Triptychon (→ Einordnung oben): Die Spur misst das Versanden der Rechenschaft, Johnson benennt, wer den Schatten organisiert — diese Note ist die Praxis-Antwort auf die Ohnmacht, in der beide enden: Wenn Hinsehen allein kein Hebel mehr ist, dann organisierte Wenige mit Vision, Roadmap und Termin.
+Das Triptychon (→ Einordnung oben): Die Spur prüft, ob Rechenschaft versandet, Johnson behauptet, wer den Schatten organisiert — diese Note ist die Praxis-Antwort auf die Ohnmacht, in der beide enden: Wenn Hinsehen allein kein Hebel mehr ist, dann organisierte Wenige mit Vision, Roadmap und Termin.
 
 ### → [[Fabian Bernhardt - Ist die Rache der Ursprung der Moral]]
 

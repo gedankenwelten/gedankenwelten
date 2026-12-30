@@ -333,7 +333,7 @@ El-Gawharys zweite Lehre aus dem Holocaust, die internationale Gerichtsbarkeit a
 
 ### → [[Spuren/Israel-Gaza-Voelkerrecht-im-Schatten-der-Aufmerksamkeit|Israel und Gaza — Völkerrecht im Schatten der Aufmerksamkeit]]
 
-Die Spur misst, was aus El-Gawharys Kompass wird, wenn die Aufmerksamkeit sinkt: ob das Recht verweigert wird oder nur vertagt. Sie trägt auch nach, was die Folge vom 15. Oktober noch nicht wissen konnte (Stand 29.11.2026). Nach der Knesset-Wahl hat Gadi Eisenkot den Auftrag zur Regierungsbildung, Netanjahu regiert geschäftsführend; die Aussetzung des EU-Assoziierungsabkommens liegt weiter auf Eis, und auf eine Bürgerinitiative mit über einer Million Unterschriften muss die Kommission bis Mai 2027 antworten. Und die Spur korrigiert sich selbst: Weil der Gerichtshof im Fall Gambia gegen Myanmar nach sieben Jahren urteilte, liest sie die langen Fristen im Verfahren gegen Israel inzwischen eher als Normaltempo denn als Verschleppung.
+Die Spur misst, was aus El-Gawharys Kompass wird, wenn die Aufmerksamkeit sinkt: ob das Recht verweigert wird oder nur vertagt. Sie trägt auch nach, was die Folge vom 15. Oktober noch nicht wissen konnte (Stand 22.12.2026). Seit dem 10. Dezember regiert Gadi Eisenkot; die Aussetzung des EU-Assoziierungsabkommens liegt weiter auf Eis, und auf eine Bürgerinitiative mit über einer Million Unterschriften muss die Kommission bis Mai 2027 antworten. Und die Spur korrigiert sich selbst: Weil der Gerichtshof im Fall Gambia gegen Myanmar nach sieben Jahren urteilte, liest sie die langen Fristen im Verfahren gegen Israel inzwischen eher als Normaltempo denn als Verschleppung.
 
 ### → [[Andrew Fraser — Dhakas giftiger Alltag]]
 

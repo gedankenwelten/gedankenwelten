@@ -173,7 +173,7 @@ Vier Lücken, und die erste ist die größte.
 
 ### → [[Spuren/Israel-Gaza-Voelkerrecht-im-Schatten-der-Aufmerksamkeit|Israel und Gaza — Völkerrecht im Schatten der Aufmerksamkeit]]
 
-Die laufende Spur ist das Gegenstück mit Zeitachse: Wo dieses Panorama sieben Stimmen *nebeneinander* legt, verfolgt sie ein einzelnes Muster *über Monate* — ob das Versanden der Aufmerksamkeit mit dem Versanden der Rechenschaft zusammenfällt. Etkes' Frage „und wer ist die Armee?" ist dort als Wachpunkt eingetragen: Ein Urteil kann pünktlich und trotzdem folgenlos sein.
+Die laufende Spur ist das Gegenstück mit Zeitachse: Wo dieses Panorama sieben Stimmen *nebeneinander* legt, prüft sie eine einzelne Vermutung *über Monate*: ob weniger Rechenschaft geschieht, wenn weniger berichtet wird. Belegen konnte sie das bisher nicht. Die Frage „und wer ist IDF?“ aus dem Gespräch mit Etkes steht dort bei den Verbindungen, mit unserer Folgerung daraus: Ein Urteil kann pünktlich und trotzdem folgenlos sein.
 
 ### → [[Adam Johnson - How to Sell a Genocide]]
 

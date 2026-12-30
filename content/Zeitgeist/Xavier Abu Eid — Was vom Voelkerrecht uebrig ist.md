@@ -191,7 +191,7 @@ Saragusti beschreibt, wie israelische Redaktionen Gaza aus dem Programm schnitte
 
 ### → [[Spuren/Israel-Gaza-Voelkerrecht-im-Schatten-der-Aufmerksamkeit|Israel und Gaza — Völkerrecht im Schatten der Aufmerksamkeit]]
 
-Für die Spur ist Abu Eid der Kronzeuge ihrer eigenen These — und zugleich ihre Verschärfung. Die Spur fragt, ob Recht vertagt wird, bis niemand mehr hinsieht. Abu Eid hat den Weg durch alle Instanzen tatsächlich beschritten und formuliert den Befund von innen: Es fehle nicht an Werkzeugen, es fehle am Willen, sie anzuwenden. Sein Hinweis, dass die ICC-Haftbefehle *auch* Hamas-Führer trafen und man sie für alle hätte durchsetzen sollen, gehört in den Gleichmut-Spiegel.
+Die Spur fragt, ob Recht vertagt wird, bis niemand mehr hinsieht. Abu Eid hat den Weg durch alle Instanzen tatsächlich beschritten und formuliert den Befund von innen: Es fehle nicht an Werkzeugen, es fehle am Willen, sie anzuwenden. Sein Hinweis, dass die ICC-Haftbefehle *auch* Hamas-Führer trafen und man sie für alle hätte durchsetzen sollen, gehört für uns dazu.
 
 ### → [[Torsten Heinrich — Was die Tagesschau verschweigt]]
 

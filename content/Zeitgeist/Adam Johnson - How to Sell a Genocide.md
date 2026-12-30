@@ -121,7 +121,7 @@ Die neuen Formeln seien schon da: Die Forderung „keine US-Hilfen mehr für Isr
 
 ## Einordnung: der Gegenschuss zur Spur
 
-Diese Note ist bewusst das Komplement zur Spur [[Spuren/Israel-Gaza-Voelkerrecht-im-Schatten-der-Aufmerksamkeit|Völkerrecht im Schatten der Aufmerksamkeit]]. Die Spur beobachtet, *dass* die Aufmerksamkeit abfließt, während Recht vertagt wird; Johnson behauptet, *wer* den Abfluss organisiert und *wozu*: Zeit kaufen. Beides muss man auseinanderhalten — die Spur misst ein Muster mit registrierter Falsifikation, Johnson erzählt eine Absicht mit ausgewählten Belegen. Aber sein Kernbegriff verdient den Transfer: Das **Ceasefire-Theater** — die Simulation von Prozess, die Rechenschaft ersetzt — ist strukturell dasselbe, was die Spur auf der Rechtsebene verfolgt: Fristen bis 2029 als Simulation von Verfahren. Und seine ehrlichste Einsicht steht quer zu seiner eigenen Wut: *„You can't kill 80,000 people and hide it"* — die Propaganda hat die Meinung verloren und trotzdem die Politik behalten. Das ist die eigentliche, unbequeme Pointe: Aufmerksamkeit allein ist kein Hebel. Sie war es vielleicht nie.
+Diese Note ist bewusst das Komplement zur Spur [[Spuren/Israel-Gaza-Voelkerrecht-im-Schatten-der-Aufmerksamkeit|Völkerrecht im Schatten der Aufmerksamkeit]]. Die Spur beobachtet, *dass* die Aufmerksamkeit abfließt, während Recht vertagt wird; Johnson behauptet, *wer* den Abfluss organisiert und *wozu*: Zeit kaufen. Beides muss man auseinanderhalten — die Spur misst ein Muster mit registrierter Falsifikation, Johnson erzählt eine Absicht mit ausgewählten Belegen. Aber sein Kernbegriff verdient den Transfer: Das **Ceasefire-Theater** — die Simulation von Prozess, die Rechenschaft ersetzt — legt eine Frage an die Spur nahe: ob es auf der Rechtsebene etwas Ähnliches gibt. Belegt hat sie es nicht; die langen Fristen bis 2029, die danach aussahen, gehen auf die Parteien zurück. Und seine ehrlichste Einsicht steht quer zu seiner eigenen Wut: *„You can't kill 80,000 people and hide it"* — die Propaganda hat die Meinung verloren und trotzdem die Politik behalten. Das ist die eigentliche, unbequeme Pointe: Aufmerksamkeit allein ist kein Hebel. Sie war es vielleicht nie.
 
 ---
 
@@ -217,7 +217,7 @@ Die israelische Innenansicht zu Johnsons US-Befund: Saragusti leitet bei der Jou
 
 ### → [[Spuren/Israel-Gaza-Voelkerrecht-im-Schatten-der-Aufmerksamkeit|Israel und Gaza — Völkerrecht im Schatten der Aufmerksamkeit]]
 
-Der Gegenschuss (→ Einordnung oben): Die Spur *misst* mit registrierter Falsifikation, dass Aufmerksamkeit abfließt, während Recht vertagt wird; Johnson behauptet mit Zähl-Methodik, *wer* den Abfluss organisiert und wozu — Zeit kaufen. Sein „Ceasefire-Theater" ist die medienseitige Entsprechung der Verfahrenssimulation, die die Spur auf der Völkerrechtsebene verfolgt.
+Der Gegenschuss (→ Einordnung oben): Die Spur *misst* mit registrierter Falsifikation, dass Aufmerksamkeit abfließt, während Recht vertagt wird; Johnson behauptet mit Zähl-Methodik, *wer* den Abfluss organisiert und wozu — Zeit kaufen. Ob es zu seinem „Ceasefire-Theater" auf der Seite des Rechts eine Entsprechung gibt, fragt die Spur; belegt hat sie es nicht.
 
 ### → [[Rainer Mausfeld — Warum schweigen die Lämmer]]
 

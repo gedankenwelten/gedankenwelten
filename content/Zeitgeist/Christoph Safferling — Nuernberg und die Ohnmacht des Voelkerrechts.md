@@ -438,7 +438,7 @@ Das Panel nimmt Safferlings Spannung vorweg. Kalecks „Die Welt war nie in Ordn
 
 ### → [[Israel-Gaza-Voelkerrecht-im-Schatten-der-Aufmerksamkeit]]
 
-Die Spur verfolgt die Verfahren vor IGH und IStGH. Safferling bringt eine Achse hinein, die sie noch nicht misst: die Verhinderungspflicht der Vertragsstaaten, Deutschland eingeschlossen, und sein nüchternes „Nein“ auf die Frage, ob sich unter den Pressebedingungen in Gaza ein Völkermord feststellen lässt. Behält er recht, wird Rechenschaft eher über den Generalbundesanwalt greifbar als über Den Haag.
+Die Spur verfolgt die Verfahren vor IGH und IStGH. Safferling bringt eine Achse hinein, die sie seit dem 22.12. im Verfahren Nicaragua gegen Deutschland mitverfolgt: die Verhinderungspflicht der Vertragsstaaten, Deutschland eingeschlossen, und sein nüchternes „Nein“ auf die Frage, ob sich unter den Pressebedingungen in Gaza ein Völkermord feststellen lässt. Behält er recht, wird Rechenschaft eher über den Generalbundesanwalt greifbar als über Den Haag.
 
 ### → [[Wie umgehen mit Russland]]
 

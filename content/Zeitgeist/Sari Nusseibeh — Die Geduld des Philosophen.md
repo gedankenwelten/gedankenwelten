@@ -185,7 +185,7 @@ Das ist die unbequemste Position des ganzen Gesprächs, und sie ist es in beide 
 
 > [!success] Bestätigt — die Rechtslage, auf die Tilo sich beruft
 > Tilos Argument gibt die Rechtslage korrekt wieder. Die **Völkermordkonvention von 1948** verpflichtet Vertragsstaaten nicht nur zur Bestrafung, sondern ausdrücklich zur **Verhütung** von Völkermord; der Internationale Gerichtshof hat 2007 im Bosnien-Urteil klargestellt, dass diese Pflicht greift, sobald ein Staat von einem ernsthaften Risiko erfährt. Der IGH ordnete im Verfahren Südafrika gegen Israel vorsorgliche Maßnahmen an und sah ein „real and imminent risk of irreparable prejudice" (→ [[Spuren/Israel-Gaza-Voelkerrecht-im-Schatten-der-Aufmerksamkeit|Spur]]).
-> Was der IGH **nicht** getan hat: einen Völkermord festgestellt. Das Hauptverfahren ruht inhaltlich bis 2027/29. Nusseibehs Zynismus richtet sich nicht gegen die Rechtslage, sondern gegen die Erwartung, dass Staaten ihr folgen.
+> Was der IGH **nicht** getan hat: einen Völkermord festgestellt. Im Hauptverfahren laufen die Schriftsätze noch bis Mai 2029. Nusseibehs Zynismus richtet sich nicht gegen die Rechtslage, sondern gegen die Erwartung, dass Staaten ihr folgen.
 
 ---
 
@@ -213,7 +213,7 @@ Saragusti nennt Netanjahus Presseverachtung ein Drehbuch. Nusseibeh liefert dazu
 
 ### → [[Spuren/Israel-Gaza-Voelkerrecht-im-Schatten-der-Aufmerksamkeit|Israel und Gaza — Völkerrecht im Schatten der Aufmerksamkeit]]
 
-Nusseibeh ist der schärfste Einwand gegen die Spur — und deshalb für sie am wertvollsten. Die Spur misst, ob Recht vertagt wird. Nusseibeh sagt, das Recht sei nie das gewesen, was man dafür hielt: ein Werkzeug, das Staaten nach Interesse benutzen oder liegenlassen. Wäre er im Recht, wäre die Frage der Spur falsch gestellt — nicht *ob* Rechenschaft versandet, sondern *warum wir je erwarteten, dass sie es nicht tut*. Gehört in den Gleichmut-Spiegel.
+Nusseibeh ist der schärfste Einwand gegen die Spur — und deshalb für sie am wertvollsten. Die Spur misst, ob Recht vertagt wird. Nusseibeh sagt, das Recht sei nie das gewesen, was man dafür hielt: ein Werkzeug, das Staaten nach Interesse benutzen oder liegenlassen. Wäre er im Recht, wäre die Frage der Spur falsch gestellt — nicht *ob* Rechenschaft versandet, sondern *warum wir je erwarteten, dass sie es nicht tut*.
 
 ### → [[Denker/Chantal Mouffe — Das Politische und die Politik|Chantal Mouffe — Das Politische und die Politik]]
 

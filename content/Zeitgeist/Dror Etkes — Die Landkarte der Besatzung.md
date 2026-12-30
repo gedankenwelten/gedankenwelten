@@ -199,7 +199,7 @@ Der schärfste innere Widerspruch der Reihe. Nusseibeh sagt, er sei nicht überz
 
 ### → [[Spuren/Israel-Gaza-Voelkerrecht-im-Schatten-der-Aufmerksamkeit|Israel und Gaza — Völkerrecht im Schatten der Aufmerksamkeit]]
 
-Für die Spur ist Etkes der Beleg dafür, dass „Recht vertagt" nicht die ganze Geschichte ist. Beim IGH-Gutachten von 2024 wurde das Recht *gesprochen* — schnell, deutlich, ohne Vertagung. Was fehlt, ist nicht das Urteil, sondern jede Instanz, die es vollstrecken könnte. Etkes' Frage „Und wer ist die Armee?" gehört als Wachpunkt in den Gleichmut-Spiegel: Ein Rechtsprozess kann pünktlich sein und trotzdem folgenlos.
+Für die Spur ist Etkes der Beleg dafür, dass „Recht vertagt" nicht die ganze Geschichte ist. Beim IGH-Gutachten von 2024 wurde das Recht *gesprochen* — schnell, deutlich, ohne Vertagung. Was fehlt, ist nicht das Urteil, sondern jede Instanz, die es vollstrecken könnte. Die Frage „und wer ist IDF?“ steht dort bei den Verbindungen, mit unserer Folgerung: Ein Rechtsprozess kann pünktlich sein und trotzdem folgenlos.
 
 ### → [[Anat Saragusti — Zensur und Pressefreiheit in Israel]]
 

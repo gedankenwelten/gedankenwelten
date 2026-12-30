@@ -421,7 +421,7 @@ Die Folge neun Tage später, nach demselben Prinzip gebaut und mit dem gegenläu
 
 ### → [[Spuren/Israel-Gaza-Voelkerrecht-im-Schatten-der-Aufmerksamkeit|Israel, Gaza und das Völkerrecht im Schatten der Aufmerksamkeit]]
 
-Die Spur verfolgt seit Juni 2026 die These, das internationale System sei schnell dort, wo die Mächtigen ein Ergebnis wollen, und langsam dort, wo Rechenschaft entstünde — die Vertagung als Auswahlentscheidung. Die Sanktionen gegen Akane sind für sie ein hartes neues Datum: die Stufe nach der Vertagung. Wo Verzögerung nicht mehr reicht, wird die Instanz selbst angegriffen. Umgekehrt gibt die Spur dieser Note, was ihr fehlt — die Zeitachse. Der Befund „die Lücken werden größer, je öfter man sie benutzt" ist dort seit Wochen gemessen, samt Falsifikationsbedingung.
+Die Spur prüft seit Juni 2026, ob Rechenschaft vertagt wird, bis niemand mehr hinsieht. Die Sanktionen gegen Akane stehen dort im Eintrag vom 30.08.; seit Oktober ist das ganze Gericht gelistet, wirksam ab April 2027. Ihr wichtigster Beleg, die langen Fristen, fiel am 17.09. Umgekehrt gibt die Spur dieser Note, was ihr fehlt: die Zeitachse.
 
 ### → [[Gedanken/Der leere Turm - wie Macht herrenlos wird|Der leere Turm — wie Macht herrenlos wird]]
 

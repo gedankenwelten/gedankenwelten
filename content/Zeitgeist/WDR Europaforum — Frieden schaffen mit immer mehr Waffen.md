@@ -340,7 +340,7 @@ Joks Unterscheidung zwischen dem *Schweigen der Waffen* und dem *Frieden im Lebe
 
 ### → [[Israel-Gaza-Voelkerrecht-im-Schatten-der-Aufmerksamkeit|Israel und Gaza — Völkerrecht im Schatten der Aufmerksamkeit]]
 
-Die Spur ist der laufende Beleg für das, was Panmunjom in dreiundsiebzig Jahren zeigt — nur in Echtzeit und ohne Patina: Im neunten Monat „Waffenstillstand" lebt man im Zelt, holt Wasser vom Lastwagen und weiß nicht, ob die eigene Straße heute getroffen wird, ohne Wiederaufbau, ohne Datum. Und die Spur hält beide Seiten der Bilanz offen, die diese Note im Anlass-Callout zieht — sie notiert als Pflicht-Gegenbeobachtung, was der Waffenstillstand *hält*: keine Großoffensive, Geiseln frei, das Sterben um Größenordnungen geringer. Genau die Doppelung aus „Erfolg, wenn man Tote zählt" und „Scheitern, wenn man Leben zählt", nur mit einem Datum, das noch läuft.
+Ein Vergleich, so unsere Einordnung, mit dem, was Panmunjom in dreiundsiebzig Jahren zeigt. Als die Spur im Juli davon schrieb, im neunten Monat „Waffenstillstand", lebte man in Gaza im Zelt, holte Wasser vom Lastwagen und wusste nicht, ob die eigene Straße heute getroffen wird, ohne Wiederaufbau, ohne Datum. Und die Spur hält beide Seiten der Bilanz offen, die diese Note im Anlass-Callout zieht — sie notiert als Pflicht-Gegenbeobachtung, was der Waffenstillstand *hält*: keine Großoffensive, Geiseln frei, das Sterben um Größenordnungen geringer. Genau die Doppelung aus „Erfolg, wenn man Tote zählt" und „Scheitern, wenn man Leben zählt", nur mit einem Datum, das noch läuft.
 
 ### → [[Konstantin Flemig — Deutschland als Ruestungs-Grossmacht]]
 

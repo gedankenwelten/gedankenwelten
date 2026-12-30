@@ -802,7 +802,7 @@ Ein neues Datum zur Kostenseite dieser Spur, mit Vorbehalt. Der Tagesschau-Komme
 
 ### → [[Spuren/Israel-Gaza-Voelkerrecht-im-Schatten-der-Aufmerksamkeit|Israel & Gaza — Völkerrecht im Schatten der Aufmerksamkeit]]
 
-Schwester-Spur derselben Region: dort versandet das Recht im Verfahrenstempo, hier wird Völkerrecht im Angriff *selbst* zur Streitfrage (Tötung eines Staatsoberhaupts während Verhandlungen). Beide prüfen, was Gewalt mit der Ordnung macht, die sie zu schützen vorgibt.
+Schwester-Spur derselben Region: dort geht es um die Verfahren vor den Gerichten in Den Haag, hier wird Völkerrecht im Angriff *selbst* zur Streitfrage (Tötung eines Staatsoberhaupts während Verhandlungen). Beide prüfen, was Gewalt mit der Ordnung macht, die sie zu schützen vorgibt.
 
 ### → [[Denker/Abdolkarim Soroush — Reformation des Glaubens von innen|Abdolkarim Soroush]]
 
