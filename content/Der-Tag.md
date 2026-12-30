@@ -33,6 +33,14 @@ Ein Absatz, der ganz fett steht (`**Frohe Weihnachten**`), erscheint als Gruß u
 Die erste Note ist die große. Die Bestands-Notes werden über die Karte nach vorn geholt, nicht über ein
 hochgesetztes `aktualisiert:`.
 
+## 2026-12-31 · Silvester, die Nacht der Freiheit
+
+In der Nacht zum 1. Januar 1863 wachten Schwarze und Gegner der Sklaverei in vielen Orten der USA bis Mitternacht, in Kirchen und Versammlungsräumen. Am nächsten Tag erklärte Präsident Lincoln die Versklavten in den abtrünnigen Staaten für frei; in den Grenzstaaten, die zur Union hielten, blieb die Sklaverei vorerst bestehen. In manchen Schwarzen Gemeinden wird die „Watch Night“ bis heute gefeiert. Wie wartet man auf etwas, von dem man nicht weiß, ob es kommt?
+
+- [[Was ist Hoffnung]]
+- [[Carolin Emcke — Hoffnung in hoffnungslosen Zeiten]]
+- [[ARTE — Wer hat den Markt gemacht]] — was die Befreiten nach der Sklaverei verlangten, und was aus dem Versprechen wurde
+
 ## 2026-12-30 · 130. Todestag von José Rizal
 
 Am 30. Dezember 1896 ließ die spanische Kolonialregierung José Rizal vor den Toren Manilas erschießen, einen Augenarzt und Schriftsteller. Ein Kriegsgericht hatte ihn wegen Anstiftung zur Rebellion verurteilt, obwohl er jede Gewalt abgelehnt hatte. Seinen Roman *Noli me tangere* über die Willkür der Kolonialherren ließ er 1887 in Berlin drucken, in Leipzig übertrug er Schillers *Wilhelm Tell* ins Tagalog. Was kann ein Buch gegen ein Reich?
