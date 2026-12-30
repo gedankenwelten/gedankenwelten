@@ -118,6 +118,7 @@ Ihre Kritik endet nicht an Russlands Grenze. In Hamburg sagte sie im Januar 2026
 
 - [[DenkerVita/Michael Thumann|Michael Thumann]] — Er berichtete 1996 aus dem Tschetschenienkrieg und nennt Putin seit 2012 einen „Gelegenheitsnationalisten“; den Boden dafür, den unaufgearbeiteten Terror und die Neunziger, sucht Scherbakowa früher als er.
 - [[DenkerVita/David Van Reybrouck|David Van Reybrouck]] — Auch er schreibt Geschichte aus Gesprächen mit den letzten Zeugen, für den Kongo und für Indonesien.
+- [[DenkerVita/Benjamin Nathans|Benjamin Nathans]] — Er schrieb die Geschichte der sowjetischen Dissidenten, sie gründete mit einigen von ihnen Memorial. Der Trinkspruch, nach dem sein Buch heißt, kommt auch bei ihr vor.
 
 ---
 

@@ -1063,6 +1063,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Oliver Nachtwey|Oliver Nachtwey]]** — Soziologe (geb. 1975 in Unna), Universität Basel; *Die Abstiegsgesellschaft*, mit Carolin Amlinger *Zerstörungslust*
 
+**[[DenkerVita/Benjamin Nathans|Benjamin Nathans]]** — Historiker, University of Pennsylvania; *To the Success of Our Hopeless Cause* (Pulitzer-Preis 2025), die sowjetischen Dissidenten als Kinder des Systems, dem sie widersprachen
+
 **[[DenkerVita/Sari Nusseibeh|Sari Nusseibeh]]** — palästinensischer Philosoph (geb. 1949 in Damaskus), früher Präsident der Al-Quds-Universität; gewaltfreier Widerstand, unbequem für beide Seiten
 
 **[[DenkerVita/Mai Thi Nguyen-Kim|Mai Thi Nguyen-Kim]]** — Chemikerin und Wissenschaftsjournalistin (geb. 1987 in Heppenheim), maiLab, seit 2021 „MAITHINK X“ bei ZDFneo; fragt bei jeder Studie zuerst, wie gemessen wurde; *Die kleinste gemeinsame Wirklichkeit* (2021)

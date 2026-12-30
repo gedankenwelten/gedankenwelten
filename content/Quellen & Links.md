@@ -6,6 +6,19 @@ tags:
   - links
 ---
 
+## Benjamin Nathans — Auf den Erfolg unserer hoffnungslosen Sache
+
+| | |
+|---|---|
+| **Vortrag** | [Für den Erfolg unserer hoffnungslosen Sache](https://www.youtube.com/watch?v=IMWOiAlzfCI) (Carl Friedrich von Siemens Stiftung, München, 16.05.2022, 83 Min., deutsch) |
+| **Buch** | Benjamin Nathans, *To the Success of Our Hopeless Cause* (Princeton University Press 2024), nicht gelesen |
+| **Die acht selbst** | [Gorbanewskaja, *Polden*](https://imwerden.de/pdf/gorbanevskaya_polden_2017__izd.pdf) · [Bogoras, *Sny pamjati*](https://vtoraya-literatura.com/pdf/bogoraz_sny_pamyati_2009.pdf) · [Amalrik, Erinnerungen](https://vtoraya-literatura.com/pdf/amalrik_zapiski_dissidenta_1982_text.pdf) (alle russisch) |
+| **Akten** | [Chronik der laufenden Ereignisse zum Prozess](https://chronicle-of-current-events.com/1968/12/15/4-1-the-trial-of-the-demonstrators-on-red-square/) · [KGB-Vermerk vom 05.09.1968](https://bukovsky-archive.com/2020/08/25/5-september-1968-2102-a-red-square/) |
+| **Nachbesprechung** | [Arendt 1968](https://jochenteuffel.com/2023/06/08/hannah-arendt-uber-kollektive-verantwortung-1968/) · [Solschenizyn 1974](https://www.solzhenitsyncenter.org/live-not-by-lies) · [Goldberg 2020](https://doi.org/10.1093/oso/9780198856436.003.0008) · [DeSisto u. a. 2026](https://doi.org/10.1017/s0007123426101768) · [Ayanian u. a. 2021](https://doi.org/10.1037/pspi0000285) · [Pearlman 2016](https://doi.org/10.1017/s0007123416000235) |
+| **Notiz** | [[Geistesblitz/Benjamin Nathans — Auf den Erfolg unserer hoffnungslosen Sache]] |
+| **Vita** | [[DenkerVita/Benjamin Nathans]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Nathans_Dissidenten_Whisper_Transkript.txt` (Whisper, maßgeblich; YouTube-Automatik daneben) |
+
 ## Andreas Voßkuhle und Michel Friedman — Würde
 
 | | |

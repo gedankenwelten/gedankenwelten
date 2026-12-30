@@ -516,6 +516,10 @@ Menschen in Einzelhaft brächen langsam zusammen, sagt die Philosophin Kimberley
 
 Was ein unehrlicher Satz trotzdem wert sein kann: Der Historiker Philipp Gassert erzählt, wie Frederick Douglass und Martin Luther King die amerikanischen Gründer beim Wort nahmen. Scherbakowa beschreibt ein Land, in dem es dieses Wort nicht mehr gibt (unsere Brücke).
 
+### → [[Geistesblitz/Benjamin Nathans — Auf den Erfolg unserer hoffnungslosen Sache#War sie denn hoffnungslos?|Benjamin Nathans — Auf den Erfolg unserer hoffnungslosen Sache]]
+
+Woher der Trinkspruch kommt, den Bota erzählt, und wer da anstieß. Der Historiker Benjamin Nathans misst die Dissidenten an ihrem Ziel, einem Staat, der sein eigenes Recht achtet, und sagt, sie hätten es verfehlt. Hoffnungslos sei ihre Sache am Ende trotzdem nicht gewesen.
+
 ---
 
 ## Weiterdenken

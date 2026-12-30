@@ -117,6 +117,7 @@ Prägend wurde sein Jahr als Doktorand im zerfallenden Russland 1991/92: leere G
 
 - [[DenkerVita/Michael Thumann|Michael Thumann]] — Wo Baberowski vor der Gewissheit über Putins Motive warnt, legt sich der Moskau-Korrespondent fest: Furcht um die Macht im eigenen Land; Wandel durch Handel habe nur mit der saturierten Sowjetunion getragen.
 - [[DenkerVita/Juergen Angelow|Jürgen Angelow]] — Auch er hat den Angriff von 2022 nicht erwartet; beim Wort Kriegstüchtigkeit, das Baberowski bedenklich findet, hört er nur Verteidigungsfähigkeit.
+- [[DenkerVita/Benjamin Nathans|Benjamin Nathans]] — Baberowski führte ihn 2022 in München ein und nannte die sowjetischen Dissidenten Kinder des Systems, dem sie widersprachen. Entstehen konnten sie für ihn erst, als der Terror nach Stalins Tod nachließ.
 
 ---
 

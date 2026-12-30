@@ -132,6 +132,10 @@ Weil beginnt am anderen Ende. Die Pflicht komme vor dem Recht, schreibt sie in [
 
 Beide verteidigen den zivilen Ungehorsam, und beide bezweifeln, dass man dem Gesetz immer schon moralisch Gehorsam schuldet. Für Brownlee zeigt sich darin das Gewissen: Man lässt sich sehen und trägt die Kosten. Der Sozialphilosoph Celikates denkt von den Bewegungen her. Brownlee setzte 2012 auf Überzeugen, Celikates hält auch harte Konfrontation für vereinbar mit dem Wort „zivil“ ([Delmas & Brownlee, *Stanford Encyclopedia of Philosophy*](https://plato.stanford.edu/entries/civil-disobedience/)).
 
+### → [[DenkerVita/Benjamin Nathans|Benjamin Nathans]]
+
+Er beschreibt eine Bewegung, die sich öffentlich zeigte und den Preis dafür trug, ohne das Gesetz brechen zu wollen. Seine Dissidenten beriefen sich auf die sowjetische Verfassung. Neben Brownlees Verteidigung des Ungehorsams stellen wir sie, weil auch bei ihnen das Sichtbarwerden zählt.
+
 ---
 
 ## Gedankenwelten-Notes

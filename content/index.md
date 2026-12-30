@@ -76,6 +76,10 @@ Die Gedankenwelten (luc)
 >
 > Manchmal weiß man etwas und weiß nicht, woher. Der Psychologe Gerd Gigerenzer nennt das Intelligenz. Sein Gegenspieler Daniel Kahneman fragt, woran man merkt, dass es stimmt.
 
+> **30.12.** — [[Geistesblitz/Benjamin Nathans — Auf den Erfolg unserer hoffnungslosen Sache|Benjamin Nathans — Auf den Erfolg unserer hoffnungslosen Sache]]
+>
+> Acht Menschen setzten sich 1968 auf den Roten Platz und wussten, dass es nichts ändern würde. Warum tut man das? Weil in einem Land, das jedes Schweigen als Ja zählt, auch Schweigen lügt.
+
 > **30.12.** — [[Geistesblitz/Armin Nassehi — Entscheiden unter Unsicherheit|Armin Nassehi — Entscheiden unter Unsicherheit]]
 >
 > Wer den Weg kennt, muss nicht entscheiden. Der Soziologe Armin Nassehi zeigt, wie eine Gesellschaft handelt, obwohl niemand weiß, was kommt, und warum sie das meist nicht merkt.
@@ -88,11 +92,7 @@ Die Gedankenwelten (luc)
 >
 > Der Wein läuft über den Boden, und ein Richter soll einen Vers daraus gemacht haben, mit einem Wort aus dem Koran. Thomas Bauer fragt, warum wir so schlecht ertragen, was zweierlei bedeuten kann.
 
-> **30.12.** — [[Geistesblitz/Maren Urner — Radikal hoffnungsvoll|Maren Urner — Radikal hoffnungsvoll: Denn unser Hirn gibt niemals auf]]
->
-> Vor der überfluteten Straße warten die einen, die anderen denken an ein Boot. Für die Neurowissenschaftlerin Maren Urner ist Hoffnung eine Art zu denken, und man kann sie lernen.
-
-> → *30 weitere in* [[Geistesblitz]]
+> → *31 weitere in* [[Geistesblitz]]
 
 ### Kultur
 
@@ -120,6 +120,14 @@ Die Gedankenwelten (luc)
 
 ### Panorama
 
+> **30.12.** — [[Panorama/Wirkt Protest|Wirkt Protest?]]
+>
+> Wer laut wird, wird gehört, aber nicht unbedingt verstanden. Drei offene Fragen dazu, was Protest bewirkt: die Straße, die Störung und die Gewalt, mit dem Stand der Forschung und den Stimmen, die sich daran reiben.
+
+> **30.12.** — [[Panorama/Wie werden gewoehnliche Menschen zu Taetern|Wie werden gewöhnliche Menschen zu Tätern?]]
+>
+> Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
+
 > **30.12.** — [[Panorama/Wie handelt man, wenn man nicht weiss, was kommt|Wie handelt man, wenn man nicht weiß, was kommt?]]
 >
 > Man muss los, bevor man sicher ist. Wann trägt das Gefühl, wann reicht das Wissen, und woran merkt man, dass man falschliegt? Fünf offene Fragen für alle, die entscheiden müssen.
@@ -131,14 +139,6 @@ Die Gedankenwelten (luc)
 > **30.12.** — [[Panorama/Was macht die KI aus unserem Denken|Was macht die KI aus unserem Denken?]]
 >
 > Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben.
-
-> **30.12.** — [[Panorama/Wie handelt eine Demokratie|Wie handelt eine Demokratie?]]
->
-> Vom Willen zur Tat: Woran bleibt eine Demokratie hängen, wer berät und wer entscheidet, muss sie langsam sein, was kostet ein gebrochenes Versprechen, wer bewacht die Handelnden, und mit wem fängt sie nach einer Diktatur neu an? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
-
-> **30.12.** — [[Panorama/Wer macht die Meinung|Wer macht die Meinung?]]
->
-> Lenkt jemand die öffentliche Meinung, oder lenkt die Routine? Sechs offene Fragen zu Redaktionen, Besitzern, Plattformen, Staaten und Unterhaltung, und dazu, wann Misstrauen gegen Medien wach hält und wann es blind macht.
 
 > → *31 weitere in* [[Panorama]]
 

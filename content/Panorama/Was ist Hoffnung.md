@@ -60,7 +60,7 @@ Die Psychologie misst etwas Drittes. Der Psychologe C. R. Snyder verstand unter 
 <details><summary>Weitere Stimmen (2)</summary>
 
 - **[[Zeitgeist/Maja Goepel — Mut zur Zukunft#Mut, ehrlich hinzusehen|Maja Göpel]]** (mit Havel und Rebecca Solnit): Von zwei Definitionen der Hoffnung nimmt sie die zweite, es ist jetzt das Richtige zu tun; mutig sei heute vielleicht schon, ehrlich hinzusehen.
-- **[[Zeitgeist/Irina Scherbakowa und Alice Bota — Erinnern ist Widerstand|Alice Bota]]** (im Gespräch mit Irina Scherbakowa): Sie erzählt einen Trinkspruch, den Scherbakowa ihr verraten hat; die sowjetischen Dissidenten stießen auf den Erfolg der hoffnungslosen Sache an.
+- **[[Zeitgeist/Irina Scherbakowa und Alice Bota — Erinnern ist Widerstand|Alice Bota]]** (im Gespräch mit Irina Scherbakowa): Sie erzählt einen Trinkspruch, den Scherbakowa ihr verraten hat; die sowjetischen Dissidenten stießen auf den Erfolg der hoffnungslosen Sache an (woher er kommt und was aus ihnen wurde: [[Geistesblitz/Benjamin Nathans — Auf den Erfolg unserer hoffnungslosen Sache|Benjamin Nathans]]).
 
 </details>
 

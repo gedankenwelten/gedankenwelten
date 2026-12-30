@@ -193,6 +193,10 @@ Deborah Nelson behandelt beide in *Denken ohne Trost*. Dass Sontag ihre bekannte
 
 Die Politologin beruft sich in der Debatte über KI auf Arendts Macht, die im Miteinander entsteht, und stellt sie neben die Macht über andere.
 
+### → [[DenkerVita/Benjamin Nathans|Benjamin Nathans]]
+
+Der Historiker der sowjetischen Dissidenten schließt einen Vortrag mit ihr: Was sie über die wenigen sagte, die unter Hitler nicht mitmachten, passe genauso auf die acht vom Roten Platz.
+
 ---
 
 ## Gedankenwelten-Notes

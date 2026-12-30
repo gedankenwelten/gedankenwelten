@@ -67,6 +67,7 @@ Im Januar 2011 wählt ihn der Bundestag zum dritten Bundesbeauftragten für die 
 - [[DenkerVita/Renate Ellmenreich|Renate Ellmenreich]] — er begleitete sie 1993 für Kontraste bei der Suche nach den Verantwortlichen für Domaschks Tod.
 - [[DenkerVita/Ilko-Sascha Kowalczuk|Ilko-Sascha Kowalczuk]] — beide schreiben über die angepasste Mehrheit in der DDR: Jahns *Wir Angepassten* kennt keinen allgemein gültigen Maßstab für richtiges Verhalten in der Diktatur, Kowalczuk sieht die Mehrheit „hinter der Gardine“. Ein milderer und ein schärferer Blick auf dieselbe Mehrheit, so unsere Lesart.
 - [[DenkerVita/Ralf K. Wüstenberg|Ralf K. Wüstenberg]] — Jahns Achtung vor dem früheren Offizier, der redet und um Entschuldigung bittet, steht nahe bei Wüstenbergs Satz, Versöhnung könne es ohne Wahrheit nicht geben.
+- [[DenkerVita/Benjamin Nathans|Benjamin Nathans]] — Der Historiker erzählt von acht Menschen, die 1968 mit einer kleinen tschechoslowakischen Fahne auf dem Roten Platz saßen. Vierzehn Jahre später diente die polnische Fahne an Jahns Fahrrad als Vorwand für seine Verhaftung. Die Verbindung ziehen wir.
 
 ## Gedankenwelten-Notes
 

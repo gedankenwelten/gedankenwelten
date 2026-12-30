@@ -109,6 +109,7 @@ Sie hat sich mit Namen an deutschen Stimmen gerieben: in Aufsätzen über Gabrie
 - [[DenkerVita/Michael Thumann|Michael Thumann]] — Beide lehnen die Erzählung ab, Russland reagiere nur auf den Westen; Thumann datiert Putins Nationalismus auf 2012, Davies findet die imperiale Haltung gegenüber der Ukraine schon im Zarenreich.
 - [[DenkerVita/Joerg Baberowski|Jörg Baberowski]] — Der Gewalthistoriker erklärt Gewalt aus ihrer eigenen Dynamik; Davies' „nicht geplant, aber benutzt“ steht ihm beim Holodomor nahe und gibt der Gewalt doch eine Richtung gegen die ukrainische Nation.
 - [[DenkerVita/Omer Bartov|Omer Bartov]] — Sein Buch über Buczacz empfiehlt sie zum Holocaust in der Westukraine.
+- [[DenkerVita/Benjamin Nathans|Benjamin Nathans]] — Er schreibt über die sowjetischen Dissidenten, vor allem die Moskauer. Davies' Mahnung, russische Oppositionelle nicht zu romantisieren, gilt den heutigen; neben sein Buch gelegt haben wir sie.
 
 ---
 - [[DenkerVita/Benedict Anderson|Benedict Anderson]] — Nationen als vorgestellte Gemeinschaften, getragen von gedruckter Sprache, und eine Zeitordnung, in der Nationen „früh“ oder „spät“ heißen. Die Brücke zu Davies' Gegenfrage ist unsere.

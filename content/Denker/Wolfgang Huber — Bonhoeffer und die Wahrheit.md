@@ -293,6 +293,10 @@ Regel oder Verantwortung, diesmal an Maschinen geprüft: In einer simulierten We
 
 Bonhoeffer fragte sich, was die Kunst der mehrdeutigen Rede aus einem Menschen macht. Der Arabist Thomas Bauer vermisst diese Kunst und erzählt von einer Kultur, die sie zum Vergnügen übte. Zwischen beiden liegt die Frage, wann Offenlassen guttut und wann es ein klares Wort braucht.
 
+### → [[Geistesblitz/Benjamin Nathans — Auf den Erfolg unserer hoffnungslosen Sache#Schweigen hieß lügen|Benjamin Nathans — Auf den Erfolg unserer hoffnungslosen Sache]]
+
+„Schweigen hieß lügen“, sagte Larissa Bogoras 1968 vor einem Moskauer Gericht. Sie hatte gegen den Einmarsch in die Tschechoslowakei protestiert, weil ihr Staat jedes Schweigen als Zustimmung zählte. Bonhoeffer hatte das Schweigen schon in seine Bestimmung der Lüge aufgenommen; nebeneinandergelegt haben wir die beiden.
+
 ---
 
 ## Weiterdenken

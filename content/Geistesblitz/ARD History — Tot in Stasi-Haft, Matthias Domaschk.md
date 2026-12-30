@@ -312,6 +312,10 @@ Um Verzeihung bitten gelingt nach Boshammer nur, wer bekennt, dass es nicht in O
 
 Das Panorama zeigt Kämpfe um Gedenken zwischen Betroffenen, Staat und Parteien. In Jena wollte 1981 der Staat allein entscheiden: Beerdigung früh um acht, ein Freund den Tag über verhört, keine Beisetzung, die Stasi am Rand. Roland Jahns Traueranzeige holte das Gedenken mit dem Papier der Partei zurück. Und nach 1990 musste es weiter erkämpft werden: 1999 wurde der Zellentrakt in Gera trotz Protesten abgerissen, das Torhaus blieb nur, weil es besetzt wurde.
 
+### → [[Geistesblitz/Benjamin Nathans — Auf den Erfolg unserer hoffnungslosen Sache#Fünfzehn Minuten auf dem Roten Platz|Benjamin Nathans — Auf den Erfolg unserer hoffnungslosen Sache]]
+
+Matthias dachte bei seiner Unterschrift an das Kind, das einmal fragen würde. Acht Jahre früher schob die Dichterin Natalja Gorbanewskaja ihr drei Monate altes Kind im Wagen auf den Roten Platz, unter ihm lag die tschechoslowakische Fahne. Dass beides zusammengehört, ist unsere Lesart.
+
 ---
 
 ## Weiterdenken

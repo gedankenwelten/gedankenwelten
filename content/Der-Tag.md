@@ -37,6 +37,7 @@ hochgesetztes `aktualisiert:`.
 
 In der Nacht zum 1. Januar 1863 wachten Schwarze und Gegner der Sklaverei in vielen Orten der USA bis Mitternacht, in Kirchen und Versammlungsräumen. Am nächsten Tag erklärte Präsident Lincoln die Versklavten in den abtrünnigen Staaten für frei; in den Grenzstaaten, die zur Union hielten, blieb die Sklaverei vorerst bestehen. In manchen Schwarzen Gemeinden wird die „Watch Night“ bis heute gefeiert. Wie wartet man auf etwas, von dem man nicht weiß, ob es kommt?
 
+- [[Benjamin Nathans — Auf den Erfolg unserer hoffnungslosen Sache]] — acht Menschen auf dem Roten Platz, ein Kinderwagen und ein Trinkspruch
 - [[Was ist Hoffnung]]
 - [[Carolin Emcke — Hoffnung in hoffnungslosen Zeiten]]
 - [[ARTE — Wer hat den Markt gemacht]] — was die Befreiten nach der Sklaverei verlangten, und was aus dem Versprechen wurde

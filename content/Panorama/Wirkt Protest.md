@@ -2,7 +2,7 @@
 title: "Wirkt Protest?"
 date: 2026-11-06
 erstellt: 2026-11-06
-aktualisiert: 2026-12-28
+aktualisiert: 2026-12-30
 panorama-art: wachsend
 description: "Wer laut wird, wird gehört, aber nicht unbedingt verstanden. Drei offene Fragen dazu, was Protest bewirkt: die Straße, die Störung und die Gewalt, mit dem Stand der Forschung und den Stimmen, die sich daran reiben."
 raetsel: "Das Denkmal ist höflicher, als der Mann es war."
@@ -84,6 +84,8 @@ Manche protestieren, indem sie wegbleiben. Ein Boykott wirkt vor allem über die
 
 Ein Generalstreik trifft den, der gerade regiert. In sechzehn westeuropäischen Ländern verloren Regierungen, die beim Sozialen kürzten, bei der nächsten Wahl mehr, wenn es vorher einen Generalstreik gab, am meisten kurz vor dem Wahltag ([Hamann, Johnston & Kelly 2016](https://doi.org/10.5129/001041516819582900), Ländervergleich 1980–2012, nur die Zusammenfassung gelesen). In der Sache gaben Regierungen bei 75 Generalstreiks in über vierzig Prozent der Fälle nach ([Hamann, Johnston & Kelly 2013](https://doi.org/10.2139/ssrn.2313413), Arbeitspapier, nur die Zusammenfassung gelesen). Spanien passt 2026 nur halb dazu: Achtzehn Tage nach dem Generalstreik für Wohnen, Löhne und Preise verlor eine Regierung die Mehrheit, die das Soziale eher ausgebaut hatte, und bekam doch mehr Stimmen als zuvor (→ [[Zeitgeist/Ines Schwerdtner — Woran wir uns gewoehnt haben#Was macht ein Generalstreik mit einer Wahl?|Nachbesprechung zu Schwerdtner]]).
 
+Manche wollen gar nichts erreichen, oder rechnen jedenfalls nicht damit. Als 1968 acht Menschen auf dem Roten Platz saßen, hatten Freunde ihnen vorgerechnet, dass es nur schade; eine von ihnen sagte vor Gericht, für sie sei das keine Frage des Nutzens gewesen, es sei um ihre persönliche Verantwortung gegangen (→ [[Geistesblitz/Benjamin Nathans — Auf den Erfolg unserer hoffnungslosen Sache#Was bewirkt ein Protest, der nichts erreichen will?|Nachbesprechung zu Nathans]]). Unter Repression ist das nicht ungewöhnlich: Protestierende in Russland, der Ukraine, Hongkong und der Türkei trieb die Aussicht auf politischen Erfolg weniger als Empörung, Zugehörigkeit und moralische Pflicht ([Ayanian u. a. 2021](https://doi.org/10.1037/pspi0000285), vier Befragungen, nur die Zusammenfassung gelesen). Wirken können solche Ersten auf die, die zusehen. Geflohene Syrer erzählten, deren Beispiel habe in ihnen den Wunsch geweckt, sich selbst wieder achten zu können ([Pearlman 2016](https://doi.org/10.1017/s0007123416000235), Interviews, nur die Zusammenfassung gelesen), und in Leipzig machten die Montagsdemonstrationen öffentlich, was viele nur für sich wussten ([Lohmann 1994](https://doi.org/10.2307/2950679), nur die Zusammenfassung gelesen). Umgekehrt blieben in Hongkong Menschen eher zu Hause, wenn sie mit vielen anderen rechneten ([Cantoni u. a. 2019](https://doi.org/10.1093/qje/qjz002), Feldexperiment, nur die Zusammenfassung gelesen). Was ein ganz kleiner Protest in einer Diktatur bewirkt, ist unseres Wissens nicht gemessen.
+
 **Die Stimmen**
 
 - **[[Denker/Rutger Bregman — Ist der Mensch wirklich gut#Held vs. Radikaler — moralische Ambition|Rutger Bregman]]:** Bewusstsein wecken reiche nicht; wer die Welt ändern wolle, müsse irgendwann ein Gesetz durchs Parlament bringen.
@@ -97,6 +99,7 @@ Ein Generalstreik trifft den, der gerade regiert. In sechzehn westeuropäischen 
 - **[[Al Jazeera — Stephen Millers Krieg#Der Mann hinter dem Gesicht|Naureen Shah]]:** Rechenschaft erreicht den Mann ohne Wahlamt nicht; es fallen die Figuren auf dem Brett, das Gesicht vor dem Publikum wechselt, er bleibt.
 - **[[Zeitgeist/3Cat — Wake up Serbia, der Studentenaufstand#Eine Bewegung ohne Anführer|Serbiens Studierende]]:** Ohne Anführer kann niemand sie kaufen, aber auch niemand für sie entscheiden: viereinhalb Stunden Plenum ohne Ergebnis, „wir sind zwanzig“, und gewonnen hat eine Liste, auf der kein Studierender stand.
 - **[[Denker/Philipp Huebl — Moral und Empoerung#Wozu man sich empört|Philipp Hübl]]:** Wer sich empört, spricht immer auch über sich; je weiter die Aufregung über den Schaden hinausgeht, desto eher geht es um Ansehen. Vom Nutzen der Empörung spricht er kaum.
+- **[[Geistesblitz/Benjamin Nathans — Auf den Erfolg unserer hoffnungslosen Sache#War sie denn hoffnungslos?|Benjamin Nathans]]:** Am Ziel gemessen, einem Staat, der sein eigenes Recht achtet, sind die sowjetischen Dissidenten gescheitert; trotzdem hätten sie erheblich dazu beigetragen, dass das System seine Legitimität verlor, weil sie zeigten, dass es seine Gesetze nicht hielt.
 
 <details><summary>Weitere Stimmen (12)</summary>
 
@@ -223,6 +226,7 @@ Wo die Grenze zwischen Kraft und Gewalt verläuft, ist auch in den Daten nicht e
 
 | Datum | Note | vertieft |
 |---|---|---|
+| 30.12.2026 | [[Geistesblitz/Benjamin Nathans — Auf den Erfolg unserer hoffnungslosen Sache#Was bewirkt ein Protest, der nichts erreichen will?\|Benjamin Nathans — Auf den Erfolg unserer hoffnungslosen Sache]] | Was erreicht die Straße? Protest ohne Aussicht: der Rote Platz 1968, Antriebe unter Repression (Ayanian u. a. 2021), die Ersten und die Zuschauer (Pearlman 2016, Lohmann 1994, Cantoni u. a. 2019) · Nathans als Stimme |
 | 28.12.2026 | [[Zeitgeist/Ines Schwerdtner — Woran wir uns gewoehnt haben#Was macht ein Generalstreik mit einer Wahl?\|Ines Schwerdtner — Woran wir uns gewöhnt haben]] | Was erreicht die Straße? Generalstreik und Wahl (Hamann, Johnston & Kelly 2013, 2016), Spanien im November 2026 als halber Gegenfall · Schwerdtner als Stimme |
 | 26.12.2026 | [[Zeitgeist/Wielga-Skolimowska, Gorschlueter, Guggolz — Unter Druck#Was spricht für den Boykott?\|Wielga-Skolimowska, Gorschlüter, Guggolz — Unter Druck]] | Was erreicht die Straße? Boykott als Protest: Firmen geben über die Medien nach (King 2008), Gegenwirkung in Israel (Grossman u. a. 2018), Kulturboykott ungemessen · Wielga-Skolimowska |
 | 24.12.2026 | [[Denker/Philipp Huebl — Moral und Empoerung#Wann nützt Empörung?\|Philipp Hübl — Moral und Empörung]] | Was erreicht die Straße? Empörung als Antrieb (Agostini & van Zomeren 2021), Streit Spring u. a. 2018 gegen Brady & Crockett 2019, Petitionen im Netz (Leach u. a. 2025) · Stimme Hübl |

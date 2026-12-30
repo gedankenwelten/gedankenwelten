@@ -379,6 +379,10 @@ Hier bekommt Jenny Günthers Seite eine Ökonomin. Weber und Gassert berufen sic
 
 Die Gegenprobe kommt aus Russland. Die sowjetische Ideologie sei heuchlerisch gewesen, sagt die Memorial-Mitgründerin Irina Scherbakowa, man beschwor den Frieden und marschierte in Afghanistan ein. Aber es blieb ein Raum, in dem Frieden und Weltproletariat noch als Werte galten. Heute sei das „alles wie weggefegt“. So sieht es aus, wenn niemand mehr einen Satz ausspricht, an dem man ihn messen könnte (unsere Brücke zu Gasserts Anspruch, der stehen bleibt).
 
+### → [[Geistesblitz/Benjamin Nathans — Auf den Erfolg unserer hoffnungslosen Sache#Kinder des Systems|Benjamin Nathans — Auf den Erfolg unserer hoffnungslosen Sache]]
+
+Auch die sowjetischen Dissidenten nahmen ihren Staat beim Wort und verlangten, dass er seine eigenen Gesetze hält. Ein Gericht, das ihnen gegen den Staat recht geben konnte, hatten sie nicht. Der Historiker Benjamin Nathans erzählt, was sie trotzdem erreichten. Die Brücke zu Douglass und King schlagen wir.
+
 ---
 
 ## Weiterdenken

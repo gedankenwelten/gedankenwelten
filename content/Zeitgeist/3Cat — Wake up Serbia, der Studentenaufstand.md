@@ -361,6 +361,10 @@ Varoufakis ist „konstitutionell gegen Gewalt“, sieht aber eine Schwelle, an 
 
 Ein Jahr nach dem Ende dieses Films besucht ARTE Tracks East die Bewegung nach dem Wahlsieg. Golub erzählt von 380 oder 400 Tagen an der Fakultät, vier bis sechs Stunden Plenum an jedem Arbeitstag und der Pflicht-Zigarettenpause, ohne die man sich „an die Gurgel gegangen“ wäre. Daneben stehen Albanien, das nach Belgrad schaut, und Georgien, das die Studentin hier als Beispiel für Gewalt ohne Wirkung nennt.
 
+### → [[Geistesblitz/Benjamin Nathans — Auf den Erfolg unserer hoffnungslosen Sache#Schweigen hieß lügen|Benjamin Nathans — Auf den Erfolg unserer hoffnungslosen Sache]]
+
+In Serbien war das tägliche Schweigen der Protest. In Moskau protestierte Larissa Bogoras 1968, weil Schweigen dort als Zustimmung galt. Ihre Gruppe bestand aus acht Menschen und war nach einer Viertelstunde abgeführt. Den Vergleich ziehen wir.
+
 ---
 
 ## Weiterdenken

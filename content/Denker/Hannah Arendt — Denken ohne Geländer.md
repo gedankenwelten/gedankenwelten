@@ -278,6 +278,10 @@ Emcke stützt ihre erste Quelle der Hoffnung auf Arendts Begabung zum Neuanfang 
 
 Arendt vertraut in finsteren Zeiten den Zweiflern. Armin Nassehi schaut auf den Alltag und findet, dass eine Ordnung davon lebt, dass kaum jemand nachfragt. Wir lesen beides zusammen: Der Zweifel stört, und manchmal ist er das Einzige, was hilft.
 
+### → [[Geistesblitz/Benjamin Nathans — Auf den Erfolg unserer hoffnungslosen Sache#Mit sich selbst leben|Benjamin Nathans — Auf den Erfolg unserer hoffnungslosen Sache]]
+
+Der Historiker Benjamin Nathans überträgt Arendts Frage, ob man mit sich selbst leben kann, auf acht Menschen, die 1968 auf dem Roten Platz protestierten. Eine von ihnen, Larissa Bogoras, ging für sich weiter als Arendt: Es genügte ihr nicht, innerlich dagegen zu sein.
+
 ---
 
 ## Weiterdenken

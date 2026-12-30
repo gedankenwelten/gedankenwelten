@@ -297,6 +297,10 @@ In derselben Podcast-Reihe stellt Demirović bell hooks neben Marx und Gramsci. 
 
 Fromm verlangt vom Intellektuellen, nur der Wahrheit zu dienen und keinem Programm. Bei Gramsci schweben die Gebildeten nicht frei, er nennt sie Angestellte der herrschenden Gruppe. Den Streit zwischen beiden haben wir uns ausgedacht.
 
+### → [[Geistesblitz/Benjamin Nathans — Auf den Erfolg unserer hoffnungslosen Sache#Butterbrot in der einen Hand, Fähnchen in der anderen|Benjamin Nathans — Auf den Erfolg unserer hoffnungslosen Sache]]
+
+Moskau 1968: Betriebe schicken ihre Leute mit Fähnchen an die Straße, manche sind für den Einmarsch in die Tschechoslowakei, manche nur bestellt, und von außen sieht man den Unterschied nicht. Larissa Bogoras hielt sie alle für Zustimmende. Scott hätte vielleicht gefragt, was sie zu Hause sagten; das ist unsere Vermutung.
+
 ---
 
 ## Weiterdenken

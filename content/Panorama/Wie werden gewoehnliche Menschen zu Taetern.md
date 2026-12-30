@@ -2,7 +2,7 @@
 title: "Wie werden gewöhnliche Menschen zu Tätern?"
 date: 2026-10-10
 erstellt: 2026-10-10
-aktualisiert: 2026-12-29
+aktualisiert: 2026-12-30
 description: "Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren."
 raetsel: "Einer reicht das Blatt weiter. Einer behält die Hände leer."
 panorama-art: wachsend
@@ -235,6 +235,8 @@ Dass Menschen eine Auskunft meiden, die sie in die Pflicht nähme, lässt sich a
 
 Vor Gericht wird aus dem Dabeisein eine Schuldfrage. Im Frankfurter Auschwitz-Prozess hielten die Ankläger um Fritz Bauer schon den Dienst im Lager für Beihilfe. Der Bundesgerichtshof verwarf das 1969: Dann wäre auch der Arzt schuldig, der im Lager Kranke behandelt und gerettet hat. Seit dem Fall Gröning 2016 genügt ein umgrenzter Beitrag zum organisierten Morden, auch ohne eigenhändige Tat ([BGH 3 StR 49/16](https://www.hrr-strafrecht.de/hrr/3/16/3-49-16-1.php), Beschluss), und 2024 bestätigte das Gericht die Verurteilung einer Stenotypistin des Lagers Stutthof, die vom Morden wusste und weiterarbeitete ([BGH 2024](https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2024/2024166.html), Pressemitteilung). Alles, was im Lager geschah, wird dem Einzelnen auch heute nicht zugerechnet.
 
+Und wer es weiß und schweigt? Larissa Bogoras, die 1968 auf dem Roten Platz gegen den Einmarsch in die Tschechoslowakei protestierte, sagte vor Gericht, Schweigen habe für sie geheißen zu lügen, denn der Staat zählte es als Zustimmung (→ [[Geistesblitz/Benjamin Nathans — Auf den Erfolg unserer hoffnungslosen Sache#Kann man lügen, indem man schweigt?|Nachbesprechung zu Nathans]]). Hannah Arendt trennte im selben Jahr schärfer: Schuld hat nur ein Einzelner, politisch verantwortlich ist man auch für das, was andere im eigenen Namen tun, und Machtlosigkeit ist für sie eine gültige Entschuldigung für Untätigkeit, die sich freilich nur durch die Bereitschaft zu leiden beweisen lasse ([Arendt 1968](https://jochenteuffel.com/2023/06/08/hannah-arendt-uber-kollektive-verantwortung-1968/), Vortrag). Solschenizyn zog die Grenze 1974 anders als Bogoras für sich: Man müsse nicht auf den Platz gehen, nur nicht sagen, was man nicht denkt ([Solschenizyn 1974](https://www.solzhenitsyncenter.org/live-not-by-lies), Essay). Unter Unterdrückung lässt sich aus Schweigen keine Zustimmung ablesen, meint die Philosophie ([Goldberg 2020](https://doi.org/10.1093/oso/9780198856436.003.0008), nur die Zusammenfassung gelesen). Ob Menschen bloßes Schweigen als Lüge empfinden, ist unseres Wissens nicht gemessen.
+
 **Die Stimmen**
 
 - **[[Götz Aly — Wie konnte das geschehen#Sie wussten es|Götz Aly]]:** Die Deutschen wussten es, das zeigen Tagebücher und Feldpost; Thomas Mann rief ihnen zu, sie wüssten es und wollten es lieber nicht wissen, und am Tisch der Stuttgarterin Anna Haag fürchteten 1941 auch die Regimegegner die Rache mehr als Hitlers Sieg.
@@ -246,6 +248,7 @@ Vor Gericht wird aus dem Dabeisein eine Schuldfrage. Im Frankfurter Auschwitz-Pr
 - **[[Geistesblitz/Wolfgang Niess — Der 9. November#1938 Die Bühne für einen bestellten Volkszorn|Wolfgang Niess]]:** Nach dem Pogrom wurde das Morden den Blicken der Bevölkerung entzogen; die eigene Nachbesprechung der Note schränkt ein, das gelte für die Gaskammern, nicht für den Raub.
 - **[[Franziska Davies — Der Holodomor#Man konnte es wissen|Franziska Davies]]:** Über den Hunger in der Ukraine 1932/33 gilt dasselbe in anderem Land: Man konnte es wissen, wenn man es wissen wollte.
 - **[[Gerhard Wiese — Anklaeger im Auschwitz-Prozess#„Schlicht gesagt, sauer“|Gerhard Wiese]]:** Der Ankläger im Auschwitz-Prozess stellte 1965 den Antrag, jeden, der dort tätig war, wenigstens wegen Beihilfe zu bestrafen; die Höhe der Strafe solle sich nach dem richten, was er tat. Das Gericht folgte ihm nicht.
+- **[[Geistesblitz/Benjamin Nathans — Auf den Erfolg unserer hoffnungslosen Sache#Schweigen hieß lügen|Benjamin Nathans]]** (über Larissa Bogoras): Wo Zustimmung die Standardeinstellung war, brauchte man nichts zu tun und nichts zu sagen und log trotzdem; so verstand es Bogoras, und Nathans neigt dazu, sie beim Wort zu nehmen.
 
 <details><summary>Weitere Stimmen (7)</summary>
 
@@ -268,6 +271,7 @@ Vor Gericht wird aus dem Dabeisein eine Schuldfrage. Im Frankfurter Auschwitz-Pr
 
 | Datum | Note | vertieft |
 |---|---|---|
+| 30.12.2026 | [[Geistesblitz/Benjamin Nathans — Auf den Erfolg unserer hoffnungslosen Sache#Kann man lügen, indem man schweigt?\|Benjamin Nathans — Auf den Erfolg unserer hoffnungslosen Sache]] | Was weiß, wer nur dabei ist: Schweigen als Zustimmung (Bogoras 1968), Schuld und Verantwortung (Arendt 1968), Solschenizyn 1974, Goldberg 2020 · neu Nathans |
 | 28.12.2026 | [[Jens-Christian Wagner — Buchenwald und deutsche Erinnerung#Wer lieferte aus, wer half?\|Jens-Christian Wagner — Buchenwald und deutsche Erinnerung]] | Was hält Menschen davon ab? Geflohene KZ-Häftlinge und die Anwohner: Mittelbau-Dora (Hulsrøj 2023), Mauthausen Februar 1945 · Wagner-Stimme geschärft |
 | 28.12.2026 | [[Erich Fromm — Im Namen des Lebens#Macht Langeweile grausam?\|Erich Fromm — Im Namen des Lebens]] | Wird man zum Täter gemacht? Langeweile und Sadismus (Pfattheicher 2021, Gegenbefund Lee 2025) · Fromm-Stimme ergänzt |
 | 26.12.2026 | [[Frank Rexroth — Die Grosse Pest 1348#Muss eine Seuche Hass bringen?\|Frank Rexroth — Die Große Pest 1348]] | Was hält Menschen davon ab? Schutz in der Pestzeit: Nürnberger Rat 1348, Albrecht II., Städtevergleich (Jedwab u. a. 2019) · Rexroth als Stimme |

@@ -3,6 +3,9 @@ title: Known Speakers — DenkerVita Index
 tags: [meta]
 ---
 
+## Benjamin Nathans
+**Status:** ✓ Vollanalyse → [[DenkerVita/Benjamin Nathans]]
+
 ## Marlene Engelhorn
 **Status:** ✓ Vollanalyse → [[DenkerVita/Marlene Engelhorn]]
 
