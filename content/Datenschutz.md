@@ -8,7 +8,7 @@ aliases:
 
 # Datenschutzerklärung
 
-Stand: 26. Dezember 2026
+Stand: 30. Dezember 2026
 
 ## 1. Verantwortlicher
 
@@ -31,7 +31,7 @@ Diese Website wird auf eigener Infrastruktur betrieben (ein Server in Deutschlan
 
 Wir verwenden [Umami](https://umami.is/), eine cookielose, datenschutzfreundliche Webanalyse auf unserer eigenen Infrastruktur. Umami setzt **keine Cookies** und speichert **keine IP-Adressen**. Erfasst werden nur: aufgerufene Seite, Verweildauer, Referrer, Browser, Betriebssystem und Gerätetyp (aus der Browser-Kennung, die jeder Browser ohnehin mitschickt) sowie der **ungefähre Standort (Land, Region, Stadt)**. Den Standort leitet Cloudflare beim Aufruf aus der IP-Adresse ab und übergibt nur das Ergebnis. Bildschirmgröße und Spracheinstellung, die Umami üblicherweise ebenfalls überträgt, schicken wir bewusst nicht mit.
 
-Auf den Textseiten zählen wir zusätzlich, **wie lange und wie weit ein Text gelesen wurde**: die Sekunden, in denen die Seite sichtbar ist und gescrollt oder bewegt wird, und bis zu welchem Anteil des Textes gescrollt wurde. Beides wird beim Verlassen der Seite als zwei Zahlen übertragen, ohne weitere Angaben und nach denselben Regeln wie der Seitenaufruf. So sehen wir, ob ein Text gelesen oder nur angeklickt wird.
+Auf den Textseiten zählen wir zusätzlich, **wie lange und wie weit ein Text gelesen wurde**: die Sekunden, in denen die Seite sichtbar ist und gescrollt oder bewegt wird, und bis zu welchem Anteil des Textes gescrollt wurde. Beides wird beim Verlassen der Seite als zwei Zahlen übertragen, ohne weitere Angaben und nach denselben Regeln wie der Seitenaufruf. Unterwegs meldet die Seite außerdem höchstens viermal, dass ein weiteres Viertel des Textes erreicht ist. So sehen wir, ob ein Text gelesen oder nur angeklickt wird.
 
 Wird auf einer Textseite der eingebettete Videoplayer benutzt, zählen wir außerdem, **wie lange das Video lief** und wodurch es gestartet wurde (ein Zitat, eine Zeitmarke oder der Player selbst), sowie ob der Player blockiert war. Auch das sind nur Zahlen, übertragen beim Verlassen der Seite nach denselben Regeln. Wer den Player nicht benutzt, sendet nichts davon.
 
