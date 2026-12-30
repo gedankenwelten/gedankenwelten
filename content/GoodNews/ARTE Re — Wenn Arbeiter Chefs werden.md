@@ -241,7 +241,7 @@ Gabels stärkstes Argument lautet: Der Gründer trägt allein das Risiko, also g
 
 ### → [[Denker/Kojin Karatani — Tauschformen und die Ueberwindung der Triade|Kojin Karatani — Tauschformen und die Überwindung der Triade]]
 
-Karatanis Note fragt im Weiterdenken, warum Genossenschaften immer wieder an den Zwängen des Marktes scheitern. Die Reportage antwortet mit zwei Fällen nebeneinander. Beide Belegschaften wagen die Assoziation (Mode D). Gerettet wird die, die zusätzlich 570.000 Euro vom Département bekommt (Mode B) und am Markt zwölf Millionen Umsatz schaffen soll (Mode C). Maucourts Fonds, in den die Geretteten für die Nächsten einzahlen, ist gelebte Reziprozität, und er reicht für Sitek nicht: Wer aus dem Borromäischen Ring heraustritt, bleibt an die beiden anderen Ringe gebunden.
+Der japanische Philosoph Kojin Karatani setzt auf Genossenschaften und weiß, dass Staat und Markt ihnen Grenzen setzen. Die Reportage zeigt das an zwei Fällen nebeneinander. Beide Belegschaften tun sich zusammen. Gerettet wird die, die zusätzlich 570.000 Euro vom Département bekommt und am Markt zwölf Millionen Umsatz schaffen soll. Maucourts Fonds, in den die Geretteten für die Nächsten einzahlen, ist geübte Gegenseitigkeit, und er reicht für Sitek nicht. Mit Karatani gelesen (unsere Brücke) bleibt auch das Kleine an die Ringe von Staat und Kapital gebunden.
 
 ### → [[Denker/Erich Fromm — Die Welt lieben, SRF 1979|Erich Fromm — Die Welt lieben (SRF 1979)]]
 

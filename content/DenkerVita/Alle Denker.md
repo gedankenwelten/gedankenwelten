@@ -971,7 +971,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Marco Waehner|Marco Wähner]]** — Soziologe (Dr.), Postdoc am Center for Advanced Internet Studies (CAIS), Bochum; empirische Forschung zu dezentralen Netzwerken (Fediverse, Mastodon, Tor); dezentrale Netzwerke als Kollektivgut-Problem, originäre Instabilität, Zentralisierung trotz dezentraler Architektur, Vereine und Verbände als Träger
 
-**[[DenkerVita/Maren Urner|Maren Urner]]** — Neurowissenschaftlerin, Professorin für Nachhaltige Transformation (Münster UAS); Mitgründerin von *Perspective Daily* (konstruktiver Journalismus); Hope Theory, Angst vs. Hoffnung, dynamisches Denken; SPIEGEL-Bestsellerautorin *Schluss mit dem täglichen Weltuntergang*, *Raus aus der ewigen Dauerkrise*, *Radikal emotional*
+**[[DenkerVita/Maren Urner|Maren Urner]]** — Neurowissenschaftlerin, Professorin für Nachhaltige Transformation an der FH Münster, vorher für Medienpsychologie in Köln; Mitgründerin von *Perspective Daily* (konstruktiver Journalismus); Steinzeithirn, dynamisches Denken, „emotionale Blobs“, emotionale Reifeprüfung, Hoffnung nach C. R. Snyder; *Schluss mit dem täglichen Weltuntergang*, *Raus aus der ewigen Dauerkrise*, *Radikal emotional*
 
 **[[DenkerVita/Mark Reicher|Mark Reicher]]** — Informatiker und Geopolitik-YouTuber (VisualPolitik DE, eigener Kanal, Podcast *Wertewesten*); lebt in Prag; Moderator von VisualPolitik DE 2020–2024, nach der Trennung Vorwurf an dessen Autoren, Kreml-Propaganda nicht mehr von der Wirklichkeit zu unterscheiden; im Streit mit Heinrich der Strengere („eiserner Besen" gegen Kreml-nahe Stimmen im öffentlich finanzierten Raum); Differenzierung statt Objektivität
 

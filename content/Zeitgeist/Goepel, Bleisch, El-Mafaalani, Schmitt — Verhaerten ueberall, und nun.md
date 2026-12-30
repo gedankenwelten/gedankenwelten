@@ -300,7 +300,7 @@ Bleischs Vertrauensvorschuss von der anderen Seite: Mit Haghiri spricht sie übe
 
 ### → [[Kojin Karatani — Tauschformen und die Ueberwindung der Triade|Kojin Karatani — Tauschformen und die Überwindung der Triade]]
 
-Bleischs Mauss ist Karatanis Tauschform A: die Gabe, die bindet, verpflichtet und darum auch beschämen kann. Schmitts „jedem nach seinen Bedürfnissen“ wäre bei Karatani Tauschform D, die Wiederkehr der Gabe auf höherer Stufe, frei und ohne Schuld. El-Mafaalanis Superman-Satz trifft genau diese Stelle, denn eine verallgemeinerte Großzügigkeit hebt sich auf. Karatani antwortet, D existiere ohnehin nie dauerhaft und wirke als regulative Idee. Vielleicht ist das die einzige Form, in der Schmitts Utopie den Einwand übersteht.
+Mauss, auf den Bleisch sich beruft, ist auch die Quelle für Karatanis Tauschweise A: die Gabe, die bindet und zum Zurückgeben verpflichtet. Neben Schmitts „jedem nach seinen Bedürfnissen“ lässt sich Karatanis Tauschweise D stellen, die Wiederkehr der Gabe auf höherer Stufe, frei und gegenseitig zugleich (unsere Gegenüberstellung). El-Mafaalanis Superman-Satz trifft genau diese Stelle, denn eine verallgemeinerte Großzügigkeit hebt sich auf. Karatani würde D gar nicht erst zum Programm machen: Er hielt sie 2007 für eine Idee, der man sich nur nähert, und sagt heute, man könne sie nicht herbeiführen, nur im Kleinen die Gegenseitigkeit pflegen.
 
 ### → [[Fabian Bernhardt - Ist die Rache der Ursprung der Moral|Fabian Bernhardt — Ist die Rache der Ursprung der Moral?]]
 

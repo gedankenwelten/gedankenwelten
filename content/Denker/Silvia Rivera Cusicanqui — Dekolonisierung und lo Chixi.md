@@ -281,7 +281,7 @@ Beide denken Unterdrückung als fraktales, sich selbst reproduzierendes System �
 
 ### → [[Kojin Karatani — Tauschformen und die Ueberwindung der Triade]]
 
-Karatanis Mode D — Assoziation jenseits von Kapital, Nation und Staat — ist strukturell das, was Rivera Cusicanqui Neocomunidad nennt: temporäre Gemeinschaften der Affinität jenseits von Markt und Staat. Der Unterschied ist die Verortung: Karatani denkt weltgeschichtlich-abstrakt in Tauschformen, Rivera Cusicanqui vom Körper und vom Haus aus — die Aymara-Reziprozität (Karatanis Mode A) ist für sie keine Kategorie, sondern gelebte, reaktivierbare Praxis.
+Rivera Cusicanquis Neocomunidad, die oft nur vorübergehende Gemeinschaft jenseits von Markt und Staat, kommt dem nahe, was der japanische Philosoph Kojin Karatani heute empfiehlt: die alte Gegenseitigkeit im Kleinen üben, ohne zu glauben, daraus entstehe von selbst eine neue Ordnung. Karatani denkt vom Lauf der Weltgeschichte her, Rivera Cusicanqui vom Körper und vom Haus aus. Die Nähe ist unsere Einordnung.
 
 ### → [[Chantal Mouffe — Das Politische und die Politik]]
 

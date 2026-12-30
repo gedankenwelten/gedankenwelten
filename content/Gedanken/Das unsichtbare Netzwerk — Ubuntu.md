@@ -164,7 +164,7 @@ Mbembe denkt Ubuntu planetar — die Gemeinschaft alles Lebendigen als Vision. D
 
 ### → [[Kojin Karatani — Tauschformen und die Ueberwindung der Triade|Kojin Karatani — Tauschformen und die Überwindung der Triade]]
 
-Karatanis Reziprozität (Tauschform A) ist Ubuntu in ökonomischer Sprache — die Gabe, die bindet und verpflichtet. Seine Frage, ob Reziprozität auf höherer Stufe wiederkehren kann, ist die Frage dieser Note in Weltmaßstab.
+Der japanische Philosoph Kojin Karatani beschreibt die Gabe, die bindet und verpflichtet, als eine der Arten, wie Menschen seit der Sesshaftigkeit miteinander tauschen. Lange fragte er, ob diese Gegenseitigkeit auf höherer Stufe wiederkehren kann, ohne Zwang. Heute rät er, sie im Kleinen zu üben. Die Nähe zu Ubuntu ist unsere Brücke.
 
 ### → [[Adriaan van Wagensveld — Weniger Drama Vipassana ins Handeln|Adriaan van Wagensveld — Weniger Drama: Wie Vipassana dich ins Handeln bringt]]
 

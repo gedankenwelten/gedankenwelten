@@ -300,7 +300,7 @@ Die Schwester-Note desselben Morgens, eine Stunde früher. Bleisch suchte mit Ar
 
 ### → [[Kojin Karatani — Tauschformen und die Ueberwindung der Triade|Kojin Karatani — Tauschformen und die Überwindung der Triade]]
 
-Dath sagt, zur Gabe könne man nicht zurück, nur zu einer nächsten Stufe. Karatani nennt diese nächste Stufe Tauschform D, die Wiederkehr der Gabe auf höherer Ebene, ohne die Bindung von A. Die Großmutter in *Schlacht unterwegs* spricht im Grunde für D: Die Schuld ist so lang verkettet, dass sie zur Offenheit gegenüber allen wird. Karatani hält D für eine regulative Idee, die nie dauerhaft existiert; Dath will sie produzieren. Zwischen beiden liegt die Frage, ob man eine Utopie bauen oder nur auf sie zugehen kann.
+Dath sagt, zur Gabe könne man nicht zurück, nur zu einer nächsten Stufe. Auch der japanische Philosoph Kojin Karatani denkt an eine Wiederkehr der Gabe auf höherer Stufe, frei und ohne die Bindung von früher, er nennt sie Tauschweise D. Die Großmutter in *Schlacht unterwegs* lässt sich so lesen: Die Schuld ist so lang verkettet, dass sie zur Offenheit gegenüber allen wird (unsere Lesart). Nur im Weg sind sie uneins. Dath will die nächste Stufe produzieren, Karatani betont seit 2022, sie lasse sich nicht durch unseren Willen herbeiführen. Zwischen beiden liegt die Frage, ob man eine Utopie bauen kann.
 
 ### → [[Walther Ziegler — Marx in 60 Minuten]]
 

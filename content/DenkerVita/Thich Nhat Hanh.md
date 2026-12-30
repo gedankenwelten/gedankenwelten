@@ -121,6 +121,7 @@ Was ist Unparteilichkeit wert, wo einer den anderen unterdrückt? An seinen Reis
 - [[DenkerVita/Dalai Lama|Der Dalai Lama]] — auch er ein buddhistischer Mönch, der ins Exil musste und auf Gewaltlosigkeit bestand.
 - [[DenkerVita/Yasuo Deguchi|Yasuo Deguchi]] — Deguchi argumentiert, wo Thich Nhat Hanh zum Hinsehen einlädt: Nichts und niemand handelt für sich allein (unsere Einordnung).
 - [[DenkerVita/Matthieu Ricard|Matthieu Ricard]] — ein Franzose, der buddhistischer Mönch wurde. Er übersetzt den tibetischen Buddhismus in die Sprache der Wissenschaft und lässt sich dabei messen.
+- [[DenkerVita/Maren Urner|Maren Urner]] — die Neurowissenschaftlerin zitiert ihn in ihrem Buch *Radikal emotional*: Lieben heiße, den anderen verstehen zu wollen ([EnergieWinde, 2024](https://energiewinde.orsted.de/koepfe-der-energiewende/maren-urner-klimaschutz-psychologie-optimismus-gemeinsamkeit)).
 
 ---
 

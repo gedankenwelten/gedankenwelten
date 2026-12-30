@@ -154,6 +154,10 @@ Wo keine gemeinsame Zukunft mehr angeboten wird, hat es leichter, wer die Vergan
 
 „Ohne Großherzigkeit kann kein Widerstand gelingen“, sagt Emcke. Dort wird gefragt, wo Großzügigkeit beginnt und wer sie sich leisten kann.
 
+### → [[Denker/Kojin Karatani — Tauschformen und die Ueberwindung der Triade#Was er später anders sieht|Kojin Karatani — Tauschformen und die Überwindung der Triade]]
+
+Der japanische Philosoph Kojin Karatani hofft auf eine Ordnung jenseits von Kapital, Nation und Staat und sagt zugleich, herbeiführen lasse sie sich nicht. Auf Ernst Bloch und dessen Begriff der Hoffnung beruft er sich dabei selbst ([Interview, Oktober 2022](https://book.asahi.com/jinbun/article/14748689), japanisch).
+
 ---
 
 ## Weiterdenken

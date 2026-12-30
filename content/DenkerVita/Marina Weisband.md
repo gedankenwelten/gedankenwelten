@@ -100,7 +100,7 @@ Ihre Gesprächspartnerin in Lüneburg. Yu erklärt aus der Hirnforschung, wie En
 Beide halten die Rede von der gespaltenen Gesellschaft für übertrieben. Mau findet empirisch keine Lagerbildung, aber Triggerpunkte, an denen die Erregung eskaliert; Weisband erklärt das Gefühl der Spaltung damit, dass bisher Unsichtbare jetzt sichtbar sind.
 
 ### → [[DenkerVita/Maren Urner|Maren Urner]]
-In Lüneburg vermisste Weisband sie ausdrücklich in der Runde: Urners *Radikal emotional* zeigt, dass Politik nie unemotional ist. Weisbands Forderung, die Regierung müsse Jugendliche in ihrer Einsamkeit und ihrem Prüfungsstress ansprechen statt Aktentaschen auf TikTok zu zeigen, setzt Urners These in Regierungskommunikation um.
+In Lüneburg vermisste Weisband sie ausdrücklich in der Runde: Urners *Radikal emotional* zeigt, dass Politik nie unemotional ist. Weisbands Forderung, die Regierung müsse Jugendliche in ihrer Einsamkeit und ihrem Prüfungsstress ansprechen statt Aktentaschen auf TikTok zu zeigen, liegt, so lesen wir es, nah an Urners These.
 
 ### → [[DenkerVita/Jagoda Marinic|Jagoda Marinić]]
 Marinić moderierte das Gespräch mit Maja Göpel. Aus der Moderation kam die schärfste Frage, ob dieselbe Selbstwirksamkeit nicht auch die Stürmer des Kapitols antreibe, und Marinić hielt Weisbands These von der bloß sichtbar gewordenen Spaltung die Erfahrung aus Jugoslawien entgegen. Weisband antwortete, der Sturm sei gerade Ausdruck fehlender Selbstwirksamkeit gewesen.

@@ -4315,6 +4315,9 @@ tags:
 | **Vortrag / Video** | [Beyond the Trinity of Capital, Nation and State — Lecture 1](https://www.youtube.com/watch?v=X8suZQGC-tk) |
 | **Video** | [2022 Berggruen Prize Laureate](https://www.youtube.com/watch?v=dSdfmqZK3rc) |
 | **Transkript Lecture 1** | `Gedankenwelten/Transkripte/Karatani_Lecture1_Transkript.txt` |
+| **Transkript Lecture 2** | `Gedankenwelten/Transkripte/Karatani_Lecture2_Transkript.txt` ([neun Teile](https://www.youtube.com/playlist?list=PLDAA32E2B6851CF57)) |
+| **Zweitabschrift Lecture 1** | `Gedankenwelten/Transkripte/Karatani_Lecture1_Whisper_Transkript.txt` |
+| **Text** | [An Introduction to Modes of Exchange](http://www.kojinkaratani.com/en/pdf/An_Introduction_to_Modes_of_Exchange.pdf) (2017) |
 | **Transkript Berggruen** | `Gedankenwelten/Transkripte/Karatani_Modes_Exchange_Transkript.txt` |
 | **Notiz** | [[Denker/Kojin Karatani — Tauschformen und die Ueberwindung der Triade]] |
 | **DenkerVita** | [[DenkerVita/Kojin Karatani]] |
@@ -7036,6 +7039,16 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Vortrag / Video** | [re:publica 26 — Radikal hoffnungsvoll: Denn unser Hirn gibt niemals auf](https://www.youtube.com/watch?v=QRaOCV66bXk) |
 | **Notiz** | [[Geistesblitz/Maren Urner — Radikal hoffnungsvoll]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Urner_Hoffnung_Transkript.txt` |
+| **DenkerVita** | [[DenkerVita/Maren Urner]] |
+
+## Maren Urner — Quellen der Vita
+
+| | |
+|---|---|
+| **Vortrag** | [re:publica 24: Radikal emotional](https://www.youtube.com/watch?v=0qGKxcoXxgw) · Transkript `Gedankenwelten/Transkripte/Urner_Radikal_emotional_rp24_Transkript.txt` |
+| **Gespräch** | [Jung & Naiv, Folge 522 (2021)](https://www.youtube.com/watch?v=k75KUYM4UGI) · Transkript `Gedankenwelten/Transkripte/Urner_JungNaiv522_Transkript.txt` (automatische Untertitel, ohne Sprecher) |
+| **Streitgespräch** | [Deutschlandfunk Streitkultur mit Philipp Schrögel (2023)](https://www.deutschlandfunk.de/laehmt-die-klimakatastrophen-kommunikation-maren-urner-vs-philipp-schroegel-dlf-974310d3-100.html) |
+| **Gegenstimme** | [Heribert Prantl im NDR (2017), Webarchiv](https://web.archive.org/web/20170130061825/http://www.ndr.de/kultur/kulturdebatte/Kommentar-Brauchen-wir-Konstruktiven-Journalismus-,constructivejournalism112.html) |
 | **DenkerVita** | [[DenkerVita/Maren Urner]] |
 
 ## Christine Brähler — Selbstmitgefühl, Scham und reife Liebe

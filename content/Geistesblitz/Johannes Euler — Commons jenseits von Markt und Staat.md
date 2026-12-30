@@ -377,7 +377,7 @@ Der Wirtschaftshistoriker Arnaud Orain will heraus aus der „Dichotomie zwische
 
 ### → [[Denker/Kojin Karatani — Tauschformen und die Ueberwindung der Triade#Die vier Tauschformen: Karatanis Grundstruktur|Kojin Karatani — Tauschformen und die Überwindung der Triade]]
 
-Die stärkste Gegenstimme zu Eulers Schluss. Euler hält das Gemeinsame jenseits von Markt und Staat für alltäglich und wirklich, im Gemeinschaftsgarten wie in Cochabamba; Hierarchien räumt er dabei ausdrücklich ein, „aber wir sind erstmal gleichwertig“. Der Philosoph Kojin Karatani sagt über seine vierte Tauschform, die freie, gegenseitige Assoziation ohne Herrschaft und Warentausch, sie habe nie dauerhaft bestanden, „even if it has existed momentarily“, und wirke gerade darum als regulative Idee. Karatani spricht in unserer Note nicht von Commons; die Gegenüberstellung ist unsere. Sie fragt, ob das Kleine schon das Ganze ist.
+Die stärkste Gegenstimme zu Eulers Schluss. Euler hält das Gemeinsame jenseits von Markt und Staat für alltäglich und wirklich, im Gemeinschaftsgarten wie in Cochabamba; Hierarchien räumt er dabei ausdrücklich ein, „aber wir sind erstmal gleichwertig“. Der Philosoph Kojin Karatani sagt über seine vierte Tauschform, die freie, gegenseitige Assoziation ohne Herrschaft und Warentausch, sie habe nie dauerhaft bestanden, „even if it has existed momentarily“, und wirke trotzdem weiter, als regulative Idee. Das war 2007; heute rät er, die Gegenseitigkeit im Kleinen zu üben, und kommt Euler damit näher. Karatani spricht in unserer Note nicht von Commons; die Gegenüberstellung ist unsere. Sie fragt, ob das Kleine schon das Ganze ist.
 
 ### → [[Zeitgeist/BR Unkraut — Wem gehoert unser Wasser#Wasser haben oder Wasser brauchen|BR Unkraut — Wem gehört unser Wasser?]]
 

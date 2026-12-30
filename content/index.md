@@ -52,6 +52,10 @@ Die Gedankenwelten (luc)
 >
 > Mit 16 lebte Lukas Bärfuss auf der Straße, 2019 bekam er den Büchner-Preis. Ein Beweis will er nicht sein: Er habe viel Glück gehabt, und einen Schweizer Pass.
 
+> **30.12.** — [[Denker/Kojin Karatani — Tauschformen und die Ueberwindung der Triade|Kojin Karatani — Tauschformen und die Überwindung der Triade]]
+>
+> Kapital, Nation und Staat halten einander wie drei Ringe. 2007 suchte Kojin Karatani einen Ausweg, auf den man zugehen kann. Heute sagt er: Herbeiführen lässt er sich nicht.
+
 > **29.12.** — [[Denker/Clare Carlisle — Spinozas Religion|Clare Carlisle — Spinozas Religion]]
 >
 > Glaubst du an Gott? Clare Carlisle kann darauf weder Ja noch Nein sagen, und mit Spinoza erklärt sie, warum die Frage falsch gestellt ist.
@@ -64,11 +68,7 @@ Die Gedankenwelten (luc)
 >
 > Zehn Sekunden hielt er es beim eigenen Atem aus. 26 Jahre später fragt Yuval Noah Harari, ob uns das Meditieren eine Maschine lehren kann, die nicht weiß, was Leiden ist.
 
-> **29.12.** — [[Denker/John Maynard Keynes — Das Alte loswerden|John Maynard Keynes — Das Alte loswerden]]
->
-> Das Neue sei leicht, schrieb John Maynard Keynes, schwer sei es, das Alte loszuwerden. Über einen Ökonomen, der die Arbeitslosigkeit erklärte und selbst zu einer alten Idee wurde.
-
-> → *39 weitere in* [[Denker]]
+> → *40 weitere in* [[Denker]]
 
 ### Geistesblitz
 

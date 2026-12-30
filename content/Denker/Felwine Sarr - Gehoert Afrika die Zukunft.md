@@ -222,7 +222,7 @@ Graneß erklärt mit Tutu und Ramose, was Ubuntu als Denken in Beziehungen meint
 
 ### → [[Kojin Karatani — Tauschformen und die Ueberwindung der Triade]]
 
-Sarrs „Ökonomie der Beziehung" (Muriden, *homo africanus* statt *homo oeconomicus*) ist ökonomisch genau Karatanis Tauschmodus der Reziprozität, den er als Ausweg aus der Capital-Nation-State-Triade denkt. Beide suchen eine Wirtschaft, die Beziehung stiftet statt nur Güter zu bewegen — der eine aus senegalesischer Praxis, der andere aus welthistorischer Systematik.
+Sarrs „Ökonomie der Beziehung", die bei den Muriden auf dem gegebenen Wort beruht, erinnert an das, was der japanische Philosoph Kojin Karatani die Tauschweise der Gabe und Gegengabe nennt (unsere Brücke). Karatani traut ihr viel zu, solange sie klein bleibt. Sarr denkt sie für einen ganzen Kontinent.
 
 ### → [[Walther Ziegler — Smith in 60 Minuten]]
 

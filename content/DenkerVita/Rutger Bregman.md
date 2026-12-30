@@ -101,6 +101,7 @@ Die Kritik gilt vor allem dem Menschenbild. Steven Poole nannte *Humankind* im G
 - [[DenkerVita/Robert Musil]] — Bregman setzt gegen *Herr der Fliegen* den echten Schiffbruch von ʻAta. In Musils *Törless* genügen Langeweile, Distanz und ein toter Winkel, und die Söhne aus gutem Haus quälen einen Mitschüler. Ein Roman beweist nichts, aber er fragt: Reicht so wenig?
 - [[DenkerVita/Winnie Byanyima]] — Saß 2019 in Davos auf demselben Podium. Er sprach über Steuern, sie antwortete einem früheren Finanzchef von Yahoo, wer nur Arbeitslose zähle, zähle nicht die Würde der Menschen.
 - [[DenkerVita/Freddy Leppin]] — Der YouTuber stellt eine ähnliche Diagnose, dass die tägliche Nachrichtenflut die Welt dunkler malt, als sie ist. Bregmans Gegenmittel ist ein Journalismus, der Abstand nimmt und Strukturen zeigt, Leppins die andere Hälfte der Meldungen.
+- [[DenkerVita/Maren Urner]] — Die Neurowissenschaftlerin beruft sich ausdrücklich auf ihn. Er komme als Historiker zu dem Schluss, dass Menschen im Grunde gut sind, sie schaue „von der Neuro-Ebene“ darauf ([Jung & Naiv 2021, ▶ 45:58](https://www.youtube.com/watch?v=k75KUYM4UGI&t=2758)).
 
 ## Gedankenwelten-Notes
 

@@ -404,7 +404,7 @@ Matteis These (Austerität als politisches Disziplinierungsinstrument) ergänzt 
 
 ### → [[Kojin Karatani — Tauschformen und die Ueberwindung der Triade]]
 
-Mattei liefert die empirische Anatomie für Karatnais strukturelle These: Kapital, Staat und Nation kooperieren — die Brüsseler Konferenz 1920 zeigt das Borromäische Muster in Reinform. Karatani erklärt theoretisch, warum das so sein muss (Mode B und Mode C verstärken sich gegenseitig), Mattei zeigt es historisch an einem konkreten Fall.
+Der japanische Philosoph Kojin Karatani beschreibt Kapital, Nation und Staat als drei Ringe, die einander halten. Matteis Geschichte zeigt zwei davon bei der Arbeit: Als nach 1918 Fabrikräte und Streiks die Ordnung bedrohten, stützte der Staat das Kapital. Dass sich beides so zusammenlesen lässt, ist unsere Brücke; belegt wird Karatanis Theorie dadurch nicht.
 
 ### → [[Zeitgeist/NANO Talk — Arbeiten wir zu wenig oder voellig falsch]]
 
