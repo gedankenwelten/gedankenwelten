@@ -196,6 +196,7 @@ der Tabaklobby vergleicht
 - [[DenkerVita/Gerald Hüther]] — Der andere bekannte Hirnforscher mit einer Botschaft an die Schulen. Spitzer würde Kindern Smartphones verbieten, Hüther sagt, ein Verbot raube ihnen die Chance, selbst zu merken, dass es ihnen nicht guttut.
 - [[DenkerVita/André Zimpel]] — Beide sehen, wie das Bildungssystem Begabung verschwendet: Spitzer bei Kindern, denen nie vorgelesen wurde, Zimpel bei Gehirnen, für die Schule nicht gebaut ist.
 - [[DenkerVita/Albert Moukheiber]] — Zwei Popularisierer der Hirnforschung: Spitzer über Plastizität und Bildschirme, Moukheiber über die Abkürzungen eines sparsamen Gehirns.
+- [[DenkerVita/Gerd Gigerenzer|Gerd Gigerenzer]] — Spitzer nennt KI „künstliche Intuition“. Der Psychologe, der über Intuition forscht, sieht in ChatGPT Wortassoziationen: Es denke nicht.
 
 ## Gedankenwelten-Notes
 

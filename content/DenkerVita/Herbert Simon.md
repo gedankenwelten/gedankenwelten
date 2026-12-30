@@ -144,6 +144,7 @@ Seine Nobelvorlesung endet mit einem Satz, der die ganze Arbeit zusammenfasst: D
 - [[DenkerVita/Zhuangzi|Zhuangzi]] — Scobels Gegenüber für Simon. Beide halten die Welt für größer als jedes Modell. Simon sagt, wann man aufhören darf zu suchen, das *Zhuangzi* erzählt von einem, der den Suchenden vergisst.
 - [[DenkerVita/Niklas Luhmann|Niklas Luhmann]] — Auch bei ihm ist die Welt komplexer als jeder, der in ihr handelt, und auch er macht die Reduktion zur Bedingung des Handelns (→ [[scobel — Luhmann Abklaerung der Aufklaerung|Note]]). Simon schaut dabei auf den Einzelnen und seine Firma, Luhmann auf die Gesellschaft.
 - [[DenkerVita/Edgar Morin|Edgar Morin]] — Unsere Gegenüberstellung: Simon vermutet hinter dem verwickelten Verhalten einfache Mechanismen, Morin misstraut gerade dieser Vereinfachung und will den Widerspruch im Denken behalten.
+- [[DenkerVita/Gerd Gigerenzer|Gerd Gigerenzer]] — Der Psychologe will Simons Programm weiterführen und erforscht, welche einfachen Regeln in welcher Umgebung taugen. Er wehrt sich dagegen, begrenzte Vernunft als bloße Fehlerhaftigkeit zu lesen. Dass Computer denken, wie Simon meinte, sagt er von ChatGPT nicht.
 
 ---
 

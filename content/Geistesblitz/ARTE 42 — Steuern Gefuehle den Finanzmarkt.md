@@ -259,6 +259,10 @@ Wer die Gefühle der Anleger bündelt: Vermögensverwalter wie BlackRock, deren 
 
 Auch Shaikh kannte niemanden, der wie der Homo oeconomicus rechnet. Er fragt, warum die Menge trotzdem berechenbar ist, und findet die Antwort im begrenzten Geld.
 
+### → [[Geistesblitz/Gerd Gigerenzer — Bauchentscheidungen#Fünfhundert Jahre zu früh|Gerd Gigerenzer — Bauchentscheidungen]]
+
+Eine Regel, die auf kein Gefühl hört: das Geld zu gleichen Teilen auf alle Möglichkeiten verteilen. In einem großen Vergleich schlug keines von vierzehn Rechenmodellen sie durchgehend. Der Psychologe Gerd Gigerenzer erzählt, dass sogar der spätere Nobelpreisträger Harry Markowitz bei seiner eigenen Altersvorsorge einfach halbierte.
+
 ---
 
 ## Weiterdenken

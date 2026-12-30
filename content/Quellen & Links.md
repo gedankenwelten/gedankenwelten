@@ -6,6 +6,19 @@ tags:
   - links
 ---
 
+## Gerd Gigerenzer — Bauchentscheidungen
+
+| | |
+|---|---|
+| **Vortrag** | [Bauchentscheidungen, die Intelligenz des Unbewussten](https://www.youtube.com/watch?v=IderadHRCu8) (Heinz Nixdorf MuseumsForum Paderborn, 05.02.2013, 71 Min.) |
+| **Gegenstimme** | [Daniel Kahneman, Explorations of the Mind: Intuition](https://www.youtube.com/watch?v=dddFfRaBPqg) (Berkeley, 2007) · [Kahneman & Klein 2009](https://doi.org/10.1037/a0016755) |
+| **Gigerenzer heute** | [KIWIT-Podcast](https://www.youtube.com/watch?v=37Uf2QQrpYA) (Dezember 2026) |
+| **Aufsatz** | [Gigerenzer & Gaissmaier, Intuition und Führung](https://www.bertelsmann-stiftung.de/fileadmin/files/BSt/Publikationen/GrauePublikationen/GP_Intuition_und_Fuehrung.pdf) (2012) |
+| **Nachbesprechung** | [DeVaul u. a. 1987](https://doi.org/10.1001/jama.1987.03390010051027) · [NASA, Meldesystem ASRS](https://asrs.arc.nasa.gov/docs/ASRS_ProgramBriefing.pdf) · [Nikpayam, Kremer & de Véricourt 2026](https://doi.org/10.1287/mnsc.2024.07861) · [EuGH, C-203/22](https://curia.europa.eu/site/upload/docs/application/pdf/2025-02/cp250022de.pdf) |
+| **Notiz** | [[Geistesblitz/Gerd Gigerenzer — Bauchentscheidungen]] |
+| **Vita** | [[DenkerVita/Gerd Gigerenzer]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Gigerenzer_Bauchentscheidungen_IderadHRCu8_Transkript.txt` (Whisper daneben) |
+
 ## Thomas Bauer — Auf der Suche nach Eindeutigkeit
 
 | | |

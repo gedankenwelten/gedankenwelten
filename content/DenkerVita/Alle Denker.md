@@ -532,6 +532,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Georg Wilhelm Friedrich Hegel|Georg Wilhelm Friedrich Hegel]]** — Philosoph, Deutscher Idealismus; Dialektik, Weltgeist, Aufhebung, Geschichte als Fortschritt im Bewusstsein der Freiheit, Staat als Verwirklichung der Freiheit
 
+**[[DenkerVita/Gerd Gigerenzer|Gerd Gigerenzer]]** — Psychologe (*1947), erforscht einfache Entscheidungsregeln für eine ungewisse Welt und wirbt für Risikokompetenz
+
 **[[DenkerVita/Gerald Hüther|Gerald Hüther]]** — Neurobiologe, Bestsellerautor; Selbstorganisation, Potenzialentfaltung statt Anpassung, Schule im Aufbruch, Akademie für Potentialentfaltung
 
 **[[DenkerVita/Gerald Knaus|Gerald Knaus]]** — Österreichischer Sozialwissenschaftler, Gründer und Vorsitzender der European Stability Initiative (ESI); Architekt des EU-Türkei-Abkommens 2016, kommt aus der Balkan-Nachkriegs-Staatsbildung (UNMIK Kosovo, „European Raj"-Kritik) statt aus der Migrationsforschung; „humane Kontrolle" als dritter Weg zwischen offenen Grenzen und Abschottung, Mobilitätspartnerschaften mit Drittstaaten, Rückführungen als Preis für legale Wege — gefeiert für die Wirkung in der Ägäis, angegriffen für Moria, Pushbacks und Erpressbarkeit

@@ -128,7 +128,7 @@ Man könne auf einen Reiz automatisch reagieren oder innehalten und bewusst ents
 > Außen auf der Netzhaut sitzen weniger Farbrezeptoren, aber genug, um Farbe weit am Rand zu erkennen ([Hansen u. a. 2009](https://doi.org/10.1167/9.4.26), Experiment). Richtig ist, dass sie dort schwächer wird und wir das kaum bemerken.
 
 > [!warning] Umstritten — „Alles andere als Fehler“
-> Dass sich Übervorsicht lohnt, wenn ein Irrtum viel teurer ist als der andere, ist eine angesehene Theorie ([Haselton & Nettle 2006](https://doi.org/10.1207/s15327957pspr1001_3)). Sie passt zum Tiger, erklärt aber nicht jede Verzerrung, und überprüfen lässt sich die Urgeschichte schwer. Tversky und Kahneman sahen beides: Die Faustregeln des Denkens seien sparsam und meist wirksam, führten aber zu „systematischen und vorhersagbaren Fehlern“ ([1974](https://doi.org/10.1126/science.185.4157.1124), unsere Übersetzung). Der Psychologe Gerd Gigerenzer hält dagegen, viele angebliche Verzerrungen seien gar keine ([2018](https://doi.org/10.1561/105.00000092)). Der Film macht aus dem Streit eine einzige Ansicht.
+> Dass sich Übervorsicht lohnt, wenn ein Irrtum viel teurer ist als der andere, ist eine angesehene Theorie ([Haselton & Nettle 2006](https://doi.org/10.1207/s15327957pspr1001_3)). Sie passt zum Tiger, erklärt aber nicht jede Verzerrung, und überprüfen lässt sich die Urgeschichte schwer. Tversky und Kahneman sahen beides: Die Faustregeln des Denkens seien sparsam und meist wirksam, führten aber zu „systematischen und vorhersagbaren Fehlern“ ([1974](https://doi.org/10.1126/science.185.4157.1124), unsere Übersetzung). Der Psychologe [[DenkerVita/Gerd Gigerenzer|Gerd Gigerenzer]] hält dagegen, viele angebliche Verzerrungen seien gar keine ([2018](https://doi.org/10.1561/105.00000092)). Der Film macht aus dem Streit eine einzige Ansicht.
 
 > [!warning] Vereinfacht — zwei von drei schlechten Rückmeldungen
 > Das Verhältnis ist eine Veranschaulichung. Im ersten Versuch der Studie von 2017 lernte die Hälfte der Teilnehmenden aus Gutem fast siebenmal so stark wie aus Schlechtem, die andere Hälfte ausgewogen. Andere Forscher zeigten, dass bloßes Festhalten an einer Gewohnheit ein ähnliches Muster erzeugen kann ([Sugawara & Katahira 2021](https://doi.org/10.1038/s41598-020-80593-7)); Palminteri prüfte nach und fand den Effekt kleiner, aber vorhanden ([2023](https://doi.org/10.1037/bne0000541)). Dass wir ohne ihn nach Misserfolgen nicht mehr aufstünden, hat dieses Experiment nicht untersucht.
@@ -181,6 +181,10 @@ Freddy Leppin erzählt dieselbe Urgeschichte mit einem Löwen und fragt, warum u
 ### → [[Geistesblitz/Jim Al-Khalili — Woher das Gehirn kommt|Jim Al-Khalili — Woher das Gehirn kommt]]
 
 Woher das Vorhersagen kommen könnte: Wer aus dem Wasser an Land schaut, sieht weit und hat Zeit, den nächsten Schritt durchzuspielen. Im Labor springt ein blauer Fleck auf dem Bildschirm schon zur Futterstelle, bevor die Maus losläuft.
+
+### → [[Geistesblitz/Gerd Gigerenzer — Bauchentscheidungen#Woran merke ich es?|Gerd Gigerenzer — Bauchentscheidungen]]
+
+Der Streit, den der Film glättet. Der Psychologe Gerd Gigerenzer verteidigt die Faustregeln, in denen Kahneman vor allem Fehlerquellen sah, und die Note fragt beide, wann man dem eigenen Gefühl trauen darf.
 
 ---
 

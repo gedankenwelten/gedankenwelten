@@ -392,6 +392,10 @@ Zwölf Jahre später nimmt Bude den Vergleich unter Gleichen wieder auf und nenn
 
 Ulrich Schneider stritt als Chef des Paritätischen für das relative Maß, das Bude weniger wichtig findet. Was es misst, zeigt er an einem Rennrad: Der Junge war so arm wie am Tag zuvor, nur stand jetzt etwas neben seinem Roller.
 
+### → [[Geistesblitz/Gerd Gigerenzer — Bauchentscheidungen#Die zweitbeste Lösung|Gerd Gigerenzer — Bauchentscheidungen]]
+
+Was die Angst vor dem Fehler in einem Unternehmen anrichtet, erzählt der Psychologe Gerd Gigerenzer. Wer sich absichern will, nimmt die zweitbeste Lösung, die sich besser begründen lässt. Bei Bude gehört die Angst zu einer Generation, bei Gigerenzer zu Firmen, die Fehler bestrafen.
+
 ---
 
 ## Weiterdenken

@@ -414,6 +414,10 @@ Hampe hält das Reden vom Inneren der Maschine für unser eigenes, zurückgespie
 
 Harari kommen seine eigenen Gedanken zunehmend vor wie ein Sprachmodell, und das schaffe Abstand zu ihnen. Mit Hampe gelesen, ist auch das eine Selbstbeschreibung, die den verändert, der sie gebraucht. Die Anwendung auf Harari ist unsere.
 
+### → [[Geistesblitz/Gerd Gigerenzer — Bauchentscheidungen#Woran merke ich es?|Gerd Gigerenzer — Bauchentscheidungen]]
+
+Hampe nennt die Urteilskraft etwas, das wir benutzen und nicht beschreiben können. Der Psychologe Gerd Gigerenzer hält Intuition für entschlüsselbar, manchmal stecke eine einfache Regel dahinter. Und Daniel Kahneman, den die Note dazuholt, fragt, ob einer je erfahren hat, dass er falsch lag. Beim Abendessen der Berufungskommission wäre die Antwort meistens Nein, so unsere Lesart.
+
 ---
 
 ## Weiterdenken

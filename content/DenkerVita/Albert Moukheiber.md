@@ -116,6 +116,9 @@ Beide wollen, dass wir den eigenen Überzeugungen auf die Finger schauen, so uns
 ### → [[DenkerVita/Hélène Landemore|Hélène Landemore]]
 Sie macht aus der Klugheit der Gruppe ein Argument für das Los. Beim französischen Konvent zum Lebensende, den der ARTE-Film als Beispiel nennt, saß sie im Leitungsgremium.
 
+### → [[DenkerVita/Gerd Gigerenzer|Gerd Gigerenzer]]
+Der Psychologe hält viele angebliche Denkfehler für gar keine. Moukheiber sagt, dieselbe Abkürzung helfe hier und schade dort. Gigerenzer setzt darauf, dass man den Umgang mit Risiken lernen kann; Moukheiber zweifelt bei der KI, ob Aufklärung allein genügt.
+
 ---
 
 ## Gedankenwelten-Notes

@@ -392,6 +392,10 @@ Der Mann hinter Walburgs Schlusszitat. Die Studie über die Etablierten und die 
 ### → [[Zeitgeist/Musa Deli — Kinder die fuer ihre Eltern entscheiden#Ein Waschbecken für das gute Leben|Musa Deli — Kinder, die für ihre Eltern entscheiden]]
 Wie sich der Satz „die gehen ja wieder“ von innen anhört, erzählt Musa Deli. Seine Eltern sagten ihn selbst, um die Enge auszuhalten, und er nennt ihn eine Lebenslüge und zugleich einen Schutz.
 
+### → [[Geistesblitz/Gerd Gigerenzer — Bauchentscheidungen#Die Frau mit dem schwarzen Koffer|Gerd Gigerenzer — Bauchentscheidungen]]
+
+Ein Drogenfahnder erkennt am Flughafen eine Kurierin und kann nicht sagen, woran. Der Psychologe Gerd Gigerenzer erzählt das als Beispiel für Intuition. Die Note fragt nach denen, die er zu Unrecht anhielt, und findet beim US-Zoll Zahlen dazu: Schwarze Bürgerinnen wurden neunmal so oft geröntgt wie weiße, gefunden wurde bei ihnen weniger als halb so oft etwas.
+
 ---
 
 ## Weiterdenken

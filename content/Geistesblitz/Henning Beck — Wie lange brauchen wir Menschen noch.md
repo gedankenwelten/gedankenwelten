@@ -403,6 +403,10 @@ Meckel erzählt Becks Gedanken mit Kohle: Sparsamere Dampfmaschinen ließen den 
 
 Der Soziologe Butollo sieht dieselbe Bewegung und nennt einen anderen Grund. Bei Beck wächst der Anspruch, weil der Mensch besser werden will, bei Butollo, weil der Wettbewerb jede gesparte Stunde zur neuen Erwartung macht.
 
+### → [[Geistesblitz/Gerd Gigerenzer — Bauchentscheidungen#Kopf und Bauch|Gerd Gigerenzer — Bauchentscheidungen]]
+
+Der Psychologe Gerd Gigerenzer zieht eine ähnliche Grenze wie Beck, auch er mit dem Heiraten als Beispiel. Beim Roulette kann man rechnen, bei der Frage, wen man heiraten soll, kennt man nicht einmal alles, was geschehen könnte. Er hat dafür zwei Wörter, Risiko und Ungewissheit, und empfiehlt für das zweite einfache Faustregeln.
+
 ---
 
 ## Weiterdenken

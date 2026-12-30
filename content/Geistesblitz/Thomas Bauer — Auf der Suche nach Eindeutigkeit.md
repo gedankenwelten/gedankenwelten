@@ -346,6 +346,10 @@ Bauer fürchtet Menschen, die Maschinen sein möchten, weil sie sich dann nicht 
 
 Zwei Lesarten, beide gut begründet. Bauers Korangelehrte lassen beide gelten, die antiken Skeptiker, von denen der Philosoph Johannes Hübner erzählt, stimmen keiner zu. Ihr Zweifel wuchs aus dem strengsten Anspruch der Zeit: Die Stoiker wollten nur gelten lassen, was sich mit nichts verwechseln lässt. Uns erinnert das an Frenkel-Brunswiks Beobachtung, dass Starrheit ins Beliebige kippen kann. Beliebig war Arkesilaos allerdings nicht, bei ihm wurde weitergeredet, solange Gründe und Gegengründe gleich standen.
 
+### → [[Geistesblitz/Gerd Gigerenzer — Bauchentscheidungen#Woran merke ich es?|Gerd Gigerenzer — Bauchentscheidungen]]
+
+Man horche in sich hinein und frage nicht, wie das einzig Richtige dort hineingekommen sei, klagt Bauer. Der Psychologe Gerd Gigerenzer nimmt das Bauchgefühl in Schutz und nennt es eine Form von Intelligenz. Nach der Herkunft fragen Daniel Kahneman und Gary Klein: Trauen könne man einem Gefühl, wenn die Welt, in der es gelernt wurde, regelmäßig genug ist und man schnell und eindeutig erfährt, ob man falsch lag. In Fragen des Glaubens und der Politik gibt es so eine Rückmeldung selten, das ist unsere Folgerung. Dort sagt die Gewissheit also besonders wenig.
+
 ### → [[Zeitgeist/Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft#2. Individualisierung und Singularisierung|Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft]]
 
 Der Soziologe Wilhelm Heitmeyer beruft sich 2026 in seinem Vortrag auf Bauer: Eigentlich müsste man in einer Welt voller Widersprüche lernen, sie auszuhalten, doch diese Fähigkeit nehme ab. Daraus entstehe „die Suche nach unbedingter Klarheit und die Suche nach Durchsetzung und Überlegenheit“ ([▶ 48:56](https://www.youtube.com/watch?v=XGMlZmBjrlM&t=2936)). Was bei Heitmeyer wie ein Befund klingt, nennt Bauer selbst seine These, und eine Messreihe dafür haben wir nicht gefunden. Neu ist bei Heitmeyer der zweite Schritt: Bauer hält den Rückzug ins eigene Innere für den gängigsten Ausweg, Heitmeyer sieht, wie die Suche nach Klarheit andere trifft.

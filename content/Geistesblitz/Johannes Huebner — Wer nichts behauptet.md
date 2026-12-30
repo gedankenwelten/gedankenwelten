@@ -286,6 +286,10 @@ Wilholt weiß, dass Paris die Hauptstadt Frankreichs ist, obwohl er sein Leben n
 
 Auch sie hält das Urteil an, bei einem Auto, das zu langsam vor ihr fährt. Nach der Prüfung folgt bei ihr ein neues Urteil. Ruhig werde man aber schon durch den Abstand, sagt sie. Arkesilaos hätte das vielleicht gern gehört, so unsere Lesart: Wenn die Ruhe vor dem Urteil kommt, kann das Urteil noch eine Weile warten.
 
+### → [[Geistesblitz/Gerd Gigerenzer — Bauchentscheidungen#Der Ball kommt zu dem, der hinsieht|Gerd Gigerenzer — Bauchentscheidungen]]
+
+Wer einen hohen Ball fängt, urteilt nicht erst, wo er landen wird. Er sieht ihn an und läuft so, dass der Blickwinkel gleich bleibt. So erklärt es der Psychologe Gigerenzer. Vielleicht wäre das ein Beispiel nach dem Geschmack des Arkesilaos gewesen: handeln nach dem, was erscheint. Den Vergleich ziehen wir.
+
 ### → [[Denker/Dietrich Bonhoeffer — Theorie der Dummheit#Wer verantwortlich handelt, wird schuldig|Dietrich Bonhoeffer — Theorie der Dummheit]]
 
 Die stärkste Gegenstimme. Bonhoeffer rang mit der Frage, ob er bei einem Komplott mitmachen dürfe, an dessen Ende ein Mord stehen sollte, und konnte sie nach der Theologin Christine Schliesser nie recht auflösen. Er machte trotzdem mit. Um Skepsis geht es ihm dort nicht, die Gegenüberstellung ist unsere.

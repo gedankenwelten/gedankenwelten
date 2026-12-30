@@ -72,6 +72,10 @@ Die Gedankenwelten (luc)
 
 ### Geistesblitz
 
+> **30.12.** — [[Geistesblitz/Gerd Gigerenzer — Bauchentscheidungen|Gerd Gigerenzer — Bauchentscheidungen]]
+>
+> Manchmal weiß man etwas und weiß nicht, woher. Der Psychologe Gerd Gigerenzer nennt das Intelligenz. Sein Gegenspieler Daniel Kahneman fragt, woran man merkt, dass es stimmt.
+
 > **30.12.** — [[Geistesblitz/Armin Nassehi — Entscheiden unter Unsicherheit|Armin Nassehi — Entscheiden unter Unsicherheit]]
 >
 > Wer den Weg kennt, muss nicht entscheiden. Der Soziologe Armin Nassehi zeigt, wie eine Gesellschaft handelt, obwohl niemand weiß, was kommt, und warum sie das meist nicht merkt.
@@ -88,11 +92,7 @@ Die Gedankenwelten (luc)
 >
 > Vor der überfluteten Straße warten die einen, die anderen denken an ein Boot. Für die Neurowissenschaftlerin Maren Urner ist Hoffnung eine Art zu denken, und man kann sie lernen.
 
-> **30.12.** — [[Geistesblitz/Gerald Huether — Lebendigkeit und das Ende der Hierarchien|Gerald Hüther — Lebendigkeit und das Ende der Hierarchien]]
->
-> Du darfst niemals einen anderen Menschen zum Objekt machen, sagt der Hirnforscher Gerald Hüther. Was daran Forschung ist, was Haltung, und warum am Ende Schlüsselblümchen stehen.
-
-> → *29 weitere in* [[Geistesblitz]]
+> → *30 weitere in* [[Geistesblitz]]
 
 ### Kultur
 

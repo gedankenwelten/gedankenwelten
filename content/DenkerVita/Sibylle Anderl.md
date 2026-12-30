@@ -135,6 +135,7 @@ Eine Parteinähe ist nicht belegt. Ihre Haltung ist die einer Naturwissenschaftl
 - [[DenkerVita/Gabriel Yoran|Gabriel Yoran]] — Die schärfste Reibung: Für Yoran ist schlechte Technik das Problem, und den Rat zum besseren Einkauf, mit dem Anderl schließt, hält er für genau die Abschiebung, die sie am Fußabdruck kritisiert.
 - [[DenkerVita/Michael Hampe|Michael Hampe]] — Anderl verteidigt die Urteilskraft gegen das Metrisierbare, Hampe zeigt, dass niemand beschreiben kann, wie sie funktioniert.
 - [[DenkerVita/Roberto Simanowski|Roberto Simanowski]] — Beide berufen sich auf [[DenkerVita/Susan Sontag|Susan Sontags]] „Ich schreibe, um herauszufinden, was ich denke“; Simanowski lässt sich von der KI widersprechen, Anderl traut dem bestellten Widerspruch ohne Erfahrungshorizont wenig.*
+- [[DenkerVita/Gerd Gigerenzer|Gerd Gigerenzer]] — Der Psychologe lässt ChatGPT sein Englisch korrigieren, vergleicht Satz für Satz und lernt daraus. Schreiben lässt er es nicht, sonst gehe seine Stimme verloren. Anderl nutzt KI gar nicht zum Schreiben, weil sie dabei ihr Denken sortiert.
 
 ---
 
