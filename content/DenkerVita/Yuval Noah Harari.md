@@ -97,8 +97,9 @@ Israels sieht.
 - [Meditation, reality & AI (23.12.2026)](https://www.youtube.com/watch?v=5snuZNHUkDw) — mit Simon Whitesman, 68 Minuten, Englisch. Ab [▶ 31:19](https://www.youtube.com/watch?v=5snuZNHUkDw&t=1879) erzählt er ausführlich von seiner Meditation.
 - [Das Buch meines Lebens: Yuval Noah Harari über das biologische Drama unserer Spezies](https://www.youtube.com/watch?v=3DL3gmapVDY) — ARTE-Porträt: Harari erzählt vom evolutionären Drama des Menschen und den Fiktionen, die ihn zur beherrschenden Spezies machten.
 - [An Honest Conversation on AI and Humanity (World Economic Forum)](https://www.youtube.com/watch?v=QiT2yK-5-yg) — WEF-Gespräch über KI als erste Technologie, die selbst Entscheidungen trifft und Geschichten erzählt — und was das für Vertrauen, Macht und Demokratie bedeutet.
-- [Yuval Noah Harari: Why the World Won't End (Lex Fridman Podcast)](https://www.youtube.com/results?search_query=yuval+noah+harari+lex+fridman) — Langgespräch über KI, Israel, freien Willen und Meditation.
-- [TED — What explains the rise of humans?](https://www.youtube.com/results?search_query=harari+ted+rise+of+humans) — die Sapiens-Kernthese in 17 Minuten.
+- [Yuval Noah Harari: Human Nature, Intelligence, Power, and Conspiracies (Lex Fridman Podcast #390)](https://www.youtube.com/watch?v=Mde2q7GFCrw) — Langgespräch über KI, Israel, freien Willen und Meditation.
+- [TED — Why humans run the world](https://www.youtube.com/watch?v=nzj7Wg4DAbs) (2015, bei TED unter „What explains the rise of humans?“) — die Sapiens-Kernthese in 17 Minuten.
+- [If You Want To SUCCEED In Life, DEVELOP THESE SKILLS! (Jay Shetty Podcast)](https://www.youtube.com/watch?v=9qLHEaZNzbM) — aufgenommen im April 2019, veröffentlicht 2021, 62 Minuten, Englisch. Ein ruhiges Gespräch über Glück und Erwartungen, Langeweile, das Telefon in der Hand und den freien Willen. Freunde auf Facebook könne man „entfreunden“, sagt Harari darin, die Nachbarn nebenan nicht; an ihnen lerne man den Umgang mit Schwierigem ([▶ 47:23](https://www.youtube.com/watch?v=9qLHEaZNzbM&t=2843)).
 
 ## Kernthesen
 
@@ -129,7 +130,16 @@ Israels sieht.
    Aufmerksamkeit ringen, wird die Fähigkeit, den eigenen Geist zu kennen, zur politischen und
    existenziellen Grundfertigkeit. Meditation nennt er auch eine Art zu *forschen*.
 
-5. **Vorsicht ist keine Prophezeiung.** Harari besteht darauf, dass seine düsteren Szenarien Warnungen
+5. **Um den freien Willen muss man ringen.** Ob es ihn überhaupt gibt, lässt Harari im Gespräch mit dem
+   Podcaster Jay Shetty (2019) stehen. Falsch findet er die Vorstellung, man besitze ihn einfach, und jeder
+   Wunsch, der im Kopf auftaucht, sei schon sein Ausdruck: „Freier Wille ist nichts, was man hat. Freier Wille
+   ist etwas, um das man ringen muss“ ([▶ 9:02](https://www.youtube.com/watch?v=9qLHEaZNzbM&t=542), unsere Übersetzung).
+   Am leichtesten zu manipulieren seien Menschen, die ihre Gedanken und Wünsche für den Ausdruck eines echten
+   inneren Selbst halten und nie nachfragen, ob das stimmt ([▶ 7:56](https://www.youtube.com/watch?v=9qLHEaZNzbM&t=476)).
+   Das ist seine Ansicht; in der Philosophie ist umstritten, was freier Wille ist und ob wir ihn haben
+   ([Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/freewill/)).
+
+6. **Vorsicht ist keine Prophezeiung.** Harari besteht darauf, dass seine düsteren Szenarien Warnungen
    sind, keine Vorhersagen. Geschichte sei nicht determiniert; gerade weil die gefährlichen Pfade sichtbar
    gemacht werden, könne man sie meiden. Die Zukunft der Technologie sei eine Frage menschlicher
    Entscheidungen — nicht des technischen Schicksals.

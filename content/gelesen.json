@@ -54,14 +54,14 @@
    "aufrufe": 43
   },
   {
-   "pfad": "/DenkerVita/Albert-Moukheiber",
-   "leser": 28,
+   "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
+   "leser": 29,
    "aufrufe": 33
   },
   {
-   "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
+   "pfad": "/DenkerVita/Albert-Moukheiber",
    "leser": 28,
-   "aufrufe": 32
+   "aufrufe": 33
   },
   {
    "pfad": "/Denker/Platon-Das-Höhlengleichnis",
@@ -394,6 +394,11 @@
      "aufrufe": 5
     },
     {
+     "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
+     "leser": 4,
+     "aufrufe": 4
+    },
+    {
      "pfad": "/Denker/Philipp-Blom-Die-Unterwerfung",
      "leser": 4,
      "aufrufe": 4
@@ -405,11 +410,6 @@
     },
     {
      "pfad": "/Denker/Adorno-und-Becker-Erziehung-zur-Muendigkeit",
-     "leser": 3,
-     "aufrufe": 3
-    },
-    {
-     "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
      "leser": 3,
      "aufrufe": 3
     },
@@ -664,14 +664,14 @@
      "aufrufe": 43
     },
     {
-     "pfad": "/DenkerVita/Albert-Moukheiber",
-     "leser": 28,
+     "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
+     "leser": 29,
      "aufrufe": 33
     },
     {
-     "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
+     "pfad": "/DenkerVita/Albert-Moukheiber",
      "leser": 28,
-     "aufrufe": 32
+     "aufrufe": 33
     },
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
@@ -960,8 +960,8 @@
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-     "leser": 114,
-     "aufrufe": 130
+     "leser": 115,
+     "aufrufe": 131
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -1265,8 +1265,8 @@
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-     "leser": 114,
-     "aufrufe": 130
+     "leser": 115,
+     "aufrufe": 131
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -1580,8 +1580,8 @@
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-     "leser": 20,
-     "aufrufe": 20
+     "leser": 21,
+     "aufrufe": 21
     },
     {
      "pfad": "/DenkerVita/Jan-Keno-Janssen",
