@@ -174,7 +174,7 @@ In allen anderen Todesfällen ist niemand angeklagt. Bei Renée Good lehnte das 
 
 <details><summary>Weitere Stimmen (5)</summary>
 
-- **[[Koshi Politik — ICE-Anhörung im Kongress#Keine Konsequenzen — Zwei Tote|Todd Lyons]]** (damals amtierender ICE-Direktor): kann im Kongress nach Koschis Bericht nicht sagen, ob überhaupt ein Agent für Fehlverhalten entlassen wurde; die Fälle seien „in Bearbeitung“. Widerlegt ist das nicht, bestätigt auch nicht.
+- **[[Koshi Politik — ICE-Anhörung im Kongress#Die Zahl, die er nachreichen wollte|Todd Lyons]]** (damals amtierender ICE-Direktor): sagt dem Kongress im Februar 2026 zu, die Zahl der wegen Fehlverhaltens entlassenen Beamten nachzureichen, über Personalfälle spreche er nicht. Im gedruckten Protokoll samt schriftlichen Antworten steht sie nicht.
 - **[[Koshi Politik — ICE bestiehlt Immigranten#Joyce Vance — ehemalige US-Staatsanwältin|Joyce Vance]]** (frühere Bundesstaatsanwältin): Ob nicht zurückgegebene Habe von Freigelassenen organisiert verschwindet, müsste untersucht werden; unter Pam Bondi erwartete sie das nicht. Ein Verfahren gibt es nicht.
 - **[[Al Jazeera — Stephen Millers Krieg#Der Mann hinter dem Gesicht|Seth Magaziner]]** (Abgeordneter aus Rhode Island): Miller und Homan haben vor keinem Ausschuss ausgesagt; eine Vorladung lehnte die damalige republikanische Mehrheit ab.
 - **[[Koschi Politik — ICE erschiesst Joan Sebastian Guerrero#Das DHS-Statement, Wort für Wort|Manuel von Koschi Politik, mit Senator Angus King]]**: Notwehr lässt sich prüfen, „öffentliche Sicherheit“ ist eine Blankovollmacht; das Gesetz verlangt die Furcht des Beamten um die eigene Sicherheit.
@@ -289,7 +289,7 @@ Was der Vollzug draußen anrichtet, zeigt sich zuerst bei denen, die ihn kommen 
 | Februar 2026 | [[Koshi Politik — ICE Buffalo — Tod eines Flüchtlings]] | Nurul Amin Shah Alam, ausgesetzt bei Frost |
 | Februar 2026 | [[Koshi Politik — ICE Whistleblower packt aus]] | Ein früherer Jurist der Behörde über gekürzte Ausbildung und den vierten Verfassungszusatz |
 | Februar 2026 | [[Koshi Politik — DHS-Shutdown: Keine Einigung]] | Masken, Dienstnummern, Bodycams: die Reformforderungen im Senat |
-| Februar 2026 | [[Koshi Politik — ICE-Anhörung im Kongress]] | Racial Profiling und keine Konsequenzen |
+| Februar 2026 | [[Koshi Politik — ICE-Anhörung im Kongress]] | Die Chefs von ICE und CBP vor dem Ausschuss: Kontrollen, Masken, Pfefferspray und eine Zahl, die nicht kam |
 | Februar 2026 | [[Koshi Politik — ICE, Palantir und der Überwachungsstaat]] | Gesichtserkennung, Datenhändler, Palantir |
 
 Mit einem eigenen Abschnitt über ICE: [[Philipp Blom — Die strauchelnde Welt]] · [[Robin Celikates — Faschisierung, Hoffnung und die Krise des Systems]] · [[Ece Temelkuran — So beginnt Faschismus in Amerika]] · [[Eva von Redecker — Über den neuen Faschismus (Jung & Naiv 811)]] · [[Cathryn Cluever Ashbrook - Der amerikanische Weckruf]] · [[Brockschmidt Nocun — Codes der extremen US-Rechten]] · [[ARTE Mit offenen Karten — Trumps Wirtschaftspolitik]] · [[auslandsjournal — Ausgetrumpt]] · [[taz Bundestalk — Wie viel Macht bleibt Trump nach den Midterms]]

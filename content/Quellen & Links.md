@@ -5933,6 +5933,7 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | | |
 |---|---|
 | **Vortrag / Video** | [ICE Bosse werden GEGRILLT! Anhörung gerät völlig aus den Fugen!](https://www.youtube.com/watch?v=RTU_TeCoT9M) |
+| **Original** | [Protokoll der Anhörung vom 10.02.2026, Serial No. 119-38](https://www.govinfo.gov/content/pkg/CHRG-119hhrg63777/html/CHRG-119hhrg63777.htm) |
 | **Notiz** | [[Zeitgeist/Koshi Politik — ICE-Anhörung im Kongress]] |
 | **Transkript** | `Gedankenwelten/Transkripte/KoshiPolitik_ICE_Anhoerung_Transkript.txt` |
 
