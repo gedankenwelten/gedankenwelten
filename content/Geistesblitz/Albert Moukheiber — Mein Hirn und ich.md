@@ -91,7 +91,7 @@ Mit Denkmustern sei es ähnlich, sagt Moukheiber. Sie tragen uns schnell und mei
 
 ### Fehler oder Erbe?
 
-Kognitive Verzerrungen heißen diese Muster, wenn sie in die Irre führen. Den Begriff prägten in den 1970er Jahren die Psychologen Amos Tversky und Daniel Kahneman. Für den Film sind sie *„alles andere als Fehler“*, ein Ergebnis der Evolution. Besser, man sieht einen Tiger zu viel als einen zu wenig. [▶ 31:03] So einig, wie das klingt, ist sich die Forschung nicht: Tversky und Kahneman beschrieben sehr wohl systematische Fehler, andere halten manche davon für vernünftig *(→ [[#Faktencheck|Faktencheck]])*.
+Kognitive Verzerrungen heißen diese Muster, wenn sie in die Irre führen. Den Begriff prägten in den 1970er Jahren die Psychologen Amos Tversky und [[DenkerVita/Daniel Kahneman|Daniel Kahneman]]. Für den Film sind sie *„alles andere als Fehler“*, ein Ergebnis der Evolution. Besser, man sieht einen Tiger zu viel als einen zu wenig. [▶ 31:03] So einig, wie das klingt, ist sich die Forschung nicht: Tversky und Kahneman beschrieben sehr wohl systematische Fehler, andere halten manche davon für vernünftig *(→ [[#Faktencheck|Faktencheck]])*.
 
 Was im Einzelnen gemeint ist, zeigen drei Geschichten.
 

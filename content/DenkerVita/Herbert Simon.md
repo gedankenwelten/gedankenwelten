@@ -145,6 +145,7 @@ Seine Nobelvorlesung endet mit einem Satz, der die ganze Arbeit zusammenfasst: D
 - [[DenkerVita/Niklas Luhmann|Niklas Luhmann]] — Auch bei ihm ist die Welt komplexer als jeder, der in ihr handelt, und auch er macht die Reduktion zur Bedingung des Handelns (→ [[scobel — Luhmann Abklaerung der Aufklaerung|Note]]). Simon schaut dabei auf den Einzelnen und seine Firma, Luhmann auf die Gesellschaft.
 - [[DenkerVita/Edgar Morin|Edgar Morin]] — Unsere Gegenüberstellung: Simon vermutet hinter dem verwickelten Verhalten einfache Mechanismen, Morin misstraut gerade dieser Vereinfachung und will den Widerspruch im Denken behalten.
 - [[DenkerVita/Gerd Gigerenzer|Gerd Gigerenzer]] — Der Psychologe will Simons Programm weiterführen und erforscht, welche einfachen Regeln in welcher Umgebung taugen. Er wehrt sich dagegen, begrenzte Vernunft als bloße Fehlerhaftigkeit zu lesen. Dass Computer denken, wie Simon meinte, sagt er von ChatGPT nicht.
+- [[DenkerVita/Daniel Kahneman|Daniel Kahneman]] — Er wollte mit Amos Tversky eine Karte der Grenzen zeichnen, die Simon beschrieben hatte. Gigerenzer wirft den beiden vor, daraus einen Mangel gemacht zu haben.
 
 ---
 

@@ -16,7 +16,7 @@ tags:
 | **Aufsatz** | [Gigerenzer & Gaissmaier, Intuition und Führung](https://www.bertelsmann-stiftung.de/fileadmin/files/BSt/Publikationen/GrauePublikationen/GP_Intuition_und_Fuehrung.pdf) (2012) |
 | **Nachbesprechung** | [DeVaul u. a. 1987](https://doi.org/10.1001/jama.1987.03390010051027) · [NASA, Meldesystem ASRS](https://asrs.arc.nasa.gov/docs/ASRS_ProgramBriefing.pdf) · [Nikpayam, Kremer & de Véricourt 2026](https://doi.org/10.1287/mnsc.2024.07861) · [EuGH, C-203/22](https://curia.europa.eu/site/upload/docs/application/pdf/2025-02/cp250022de.pdf) |
 | **Notiz** | [[Geistesblitz/Gerd Gigerenzer — Bauchentscheidungen]] |
-| **Vita** | [[DenkerVita/Gerd Gigerenzer]] |
+| **Viten** | [[DenkerVita/Gerd Gigerenzer]] · [[DenkerVita/Daniel Kahneman]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Gigerenzer_Bauchentscheidungen_IderadHRCu8_Transkript.txt` (Whisper daneben) |
 
 ## Thomas Bauer — Auf der Suche nach Eindeutigkeit

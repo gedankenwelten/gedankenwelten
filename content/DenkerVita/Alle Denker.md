@@ -720,6 +720,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## K
 
+**[[DenkerVita/Daniel Kahneman|Daniel Kahneman]]** — Psychologe (1934–2024), Wirtschaftsnobelpreis 2002; zeigte mit Amos Tversky, wie wir uns beim Urteilen vorhersagbar irren, und nahm ein Kapitel seines Bestsellers selbst zurück
+
 **[[DenkerVita/John Maynard Keynes|John Maynard Keynes]]** — Ökonom (1883–1946, King's College, Cambridge); erklärte, warum eine Wirtschaft in Arbeitslosigkeit stecken bleibt, und wollte den Kapitalismus durch Steuerung retten; Liberaler, Versailles-Kritiker, Unterhändler in Bretton Woods; mit den Schatten Eugenik und antisemitische Sätze
 
 **[[DenkerVita/Lena Kotre|Lena Kotré]]** — innen- und „remigrationspolitische“ Sprecherin der AfD in Brandenburg; ein Profil aus ihren eigenen, datierten Sätzen

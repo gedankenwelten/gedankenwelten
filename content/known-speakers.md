@@ -713,6 +713,9 @@ Humboldt aktualisiert diesen Index automatisch nach jeder Tiefenanalyse.
 ## Gabriel Yoran
 **Status:** ✓ Vollanalyse → [[DenkerVita/Gabriel Yoran]]
 
+## Daniel Kahneman
+**Status:** ✓ Vollanalyse → [[DenkerVita/Daniel Kahneman]]
+
 ## Gerd Gigerenzer
 **Status:** ✓ Vollanalyse → [[DenkerVita/Gerd Gigerenzer]]
 
