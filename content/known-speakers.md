@@ -2597,3 +2597,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Armin Nassehi
 **Status:** ✓ Vollanalyse → [[DenkerVita/Armin Nassehi]]
+
+## Thomas Bauer
+**Status:** ✓ Vollanalyse → [[DenkerVita/Thomas Bauer]]

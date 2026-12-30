@@ -93,6 +93,7 @@ Gegen sein Werk gibt es ernsthafte Einwände, und sie gehören zum Bild:
 - [[DenkerVita/Steffen Mau|Steffen Mau]] — Der Gegenblick aus der Einstellungsforschung: In *Triggerpunkte* zeigt sich eine Gesellschaft, die in der Breite weit weniger gespalten ist als befürchtet und an wenigen neuralgischen Stellen hochkocht. Maus Polarisierungsunternehmer und Heitmeyers Mobilisierungsprofis beschreiben Ähnliches; offen bleibt zwischen ihnen, wie tief die Abwertung schon in der Mitte sitzt.
 - [[DenkerVita/Aladin El-Mafaalani|Aladin El-Mafaalani]] — Auf der Ebene der Einstellungen hat sich nach seinem Befund in zwanzig Jahren wenig verändert; gewachsen ist die digitale Vernetzung der Misstrauenden. Sein Integrationsparadox stellt neben Heitmeyers Diagnose des Zerfalls die Gegenlesart, dass mehr Reibung auch heißen kann: Mehr Menschen sitzen mit am Tisch.
 - [[DenkerVita/Christian Walburg|Christian Walburg]] — Der Kriminologe arbeitet an der Frage, die Heitmeyer als Beruhigungsformel abtut: Wie viel einer steigenden Kurve ist Tat, wie viel Anzeige? Für die Kriminalität Eingewanderter findet er beides, höhere Zahlen, die nicht allein aus häufigerem Anzeigen kommen, und leichte Delikte, bei denen das Anzeigen mitzählt; Kriminalität erklärt er wie Heitmeyer aus der Lebenslage.
+- [[DenkerVita/Thomas Bauer|Thomas Bauer]] — Von ihm übernimmt Heitmeyer den Gedanken, dass Menschen Widersprüche immer schlechter aushalten. Bauer nennt das seine These.
 
 ## Gedankenwelten-Notes
 

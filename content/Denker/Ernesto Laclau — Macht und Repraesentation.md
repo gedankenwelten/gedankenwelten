@@ -221,6 +221,10 @@ Bei beiden entsteht das Subjekt daran, dass es sich nicht festlegen kann. Žiže
 
 Hier steht der Gramsci, von dem Laclau ausgeht, mit den Fundstellen in den *Gefängnisheften*. Alex Demirović und Lia Becker bedauern dort, was Laclau mit Absicht getan hat: Hegemonie ohne die Klasse als festen Boden zu denken.
 
+### → [[Geistesblitz/Thomas Bauer — Auf der Suche nach Eindeutigkeit#Drei Wege hinaus|Thomas Bauer — Auf der Suche nach Eindeutigkeit]]
+
+Wer Mehrdeutigkeit nicht erträgt, sucht sich nach dem Arabisten Thomas Bauer einen Führer, dem er glauben kann. Perón zeigt, dass ein Führer selbst vom Mehrdeutigen leben kann. Gegeneinandergestellt haben wir die beiden.
+
 ---
 
 ## Weiterdenken

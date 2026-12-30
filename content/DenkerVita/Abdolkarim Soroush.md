@@ -110,6 +110,7 @@ Soroush will eine Gesellschaft, die religiös sein darf, und einen Staat, der ke
 - [[DenkerVita/Paul Heck|Paul Heck]] — katholischer Islamwissenschaftler, mit dem er 2008 in Georgetown darüber sprach, was von der politischen Tradition des Islam zu retten ist.
 - [[DenkerVita/Souleymane Bachir Diagne|Souleymane Bachir Diagne]] — Philosoph aus dem Senegal, der die Vielfalt der Religionen wie Soroush aus dem Islam selbst begründet (unsere Einordnung).
 - [[DenkerVita/Paul Ricoeur|Paul Ricœur]] — auch er wollte nach der Kritik noch glauben können. Soroush nennt ihn in den beiden Vorträgen nicht, die Nähe sehen wir.
+- [[DenkerVita/Thomas Bauer|Thomas Bauer]] — Der Arabist beschreibt eine klassische islamische Gelehrtenwelt, die mit vielen Lesarten des Korans gut leben konnte. Soroush begründet mit moderner Erkenntnistheorie, warum es keine letzte geben kann.
 
 ## Gedankenwelten-Notes
 

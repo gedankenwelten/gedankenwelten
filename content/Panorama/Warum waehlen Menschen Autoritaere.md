@@ -2,7 +2,7 @@
 title: "Warum wählen Menschen Autoritäre?"
 date: 2026-09-27
 erstellt: 2026-09-27
-aktualisiert: 2026-12-29
+aktualisiert: 2026-12-30
 description: "Aus Not oder aus Überzeugung, aus Kränkung oder aus Kalkül? Sechs offene Fragen dazu, warum Menschen autoritär wählen, von Weimar bis Schwerin, und die Stimmen, die sich an ihnen reiben."
 panorama-art: wachsend
 tags:
@@ -77,6 +77,8 @@ Ein Milieu kommt in der Debatte selten vor, die Inhaber kleiner Firmen. In viele
 
 Verteidigen gerade die Benachteiligten eine Ordnung, die ihnen schadet? Ein Team um John Jost fand 2003 in US-Umfragen Hinweise darauf ([Jost u. a. 2003](https://doi.org/10.1002/ejsp.127), Umfragedaten). Als Regel hat sich das nicht gehalten: In drei großen Datensätzen zeigte sich im Schnitt nichts oder das Gegenteil ([Brandt 2013](https://doi.org/10.1037/a0031751)). Der jüngste Streit geht um dieselben 28 Länder, zweimal gerechnet, mit entgegengesetztem Ergebnis ([Buchel u. a. 2021](https://doi.org/10.1111/pops.12707); [Owuamalam u. a. 2025](https://doi.org/10.1002/ejsp.3173)). Gelesen haben wir die Zusammenfassungen. Über die Wahl autoritärer Parteien sagen diese Studien nichts, nur über den Glauben, das System sei gerecht (→ [[Denker/Antonio Gramsci — Warum wir zustimmen#Verteidigen die unten die Ordnung, die ihnen schadet?|Nachbesprechung Gramsci]]).
 
+Macht das Unübersichtliche autoritär? Wer schnell Klarheit braucht, neigt im Schnitt eher zu Vorurteilen und autoritären Haltungen ([Roets & Van Hiel 2011](https://doi.org/10.1177/0963721411424894), Übersicht). Die Richtung ist aber offen: In Belgien ging das Gefühl, die Gesellschaft sei bedroht, späterem Autoritarismus voraus und umgekehrt, Sorgen im eigenen Leben sagten nichts voraus ([Onraet u. a. 2014](https://doi.org/10.1177/0146167214524256), drei Befragungswellen, Kurzfassung gelesen). Gemessen sind damit Haltungen, keine Wahlentscheidungen. Eine Klassenfahrt nach Marokko änderte gerade die Jugendlichen, die sonst schnell Klarheit brauchen; davon erzählt die [[Geistesblitz/Thomas Bauer — Auf der Suche nach Eindeutigkeit#Macht Unklares autoritär?|Nachbesprechung zu Thomas Bauer]].
+
 **Die Stimmen**
 
 - **[[Der Entscheidende Punkt — Nach den Landtagswahlen#Der materielle Kern|Jana Hensel]]:** Der Rechtsruck im Osten hat einen materiellen Kern, den die Öffentlichkeit über dem Reden von Einstellungen vernachlässigt hat; die soziale Frage wird inzwischen rechts beantwortet.
@@ -90,8 +92,10 @@ Verteidigen gerade die Benachteiligten eine Ordnung, die ihnen schadet? Ein Team
 - **[[DW Reporter — AfD und rechte Influencer in Sachsen-Anhalt#Was fehlt, ist nicht das Brot|Querfurt]]:** Die Clique hat Arbeit, die Arbeitslosigkeit hat sich mehr als halbiert; was fehlt, sind Jugendclub, Arzt und Anerkennung.
 - **[[Zeitgeist/Justus Bender — Deutschland 2033#Warum gute Politik nichts nützen soll|Justus Bender]]:** Geld ist es nicht. Die AfD sammle Menschen, die Ordnung lieben und zur Angst neigen, und sie wollten gesehen werden und sich rächen; ob sie wirklich ängstlicher sind als andere, darin widersprechen sich die Studien.
 
-<details><summary>Weitere Stimmen (30)</summary>
+<details><summary>Weitere Stimmen (32)</summary>
 
+- **[[Geistesblitz/Thomas Bauer — Auf der Suche nach Eindeutigkeit#Drei Wege hinaus|Thomas Bauer]]** (Arabist): Wer Mehrdeutigkeit nicht erträgt, wird gleichgültig, sucht einen Führer oder findet die eine Wahrheit in sich selbst. Dass die Fähigkeit weltweit schwinde, nennt er seine These.
+- **[[Zeitgeist/Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft#2. Individualisierung und Singularisierung|Wilhelm Heitmeyer]]** (Soziologe): Mit Bauer: Wer Widersprüche schlechter aushält, sucht nach unbedingter Klarheit und auch *„nach Durchsetzung und Überlegenheit“*.
 - **[[Zeitgeist/Joerg Wimalasena — Die Undemokraten#Klasse wird Modernisierung|Jörg Wimalasena]]** (Jacobin, Oktober 2026): Trumps Aufstieg sei die Geschichte vom Abstieg der Arbeiterschaft, vorangetrieben auch von den Demokraten; mit Statusverlust habe er nichts zu tun *(so sauber trennt die Forschung das nicht)*.
 - **[[Denker/Antonio Gramsci — Warum wir zustimmen#Zwei in einem Kopf|Antonio Gramsci]]** (*Gefängnishefte*, um 1932): Wer sich lange untergeordnet hat, spricht mit einer geliehenen Weltsicht und widerspricht ihr im eigenen Tun. Die Leute seien darum weder dumm noch verloren; James C. Scott hält dagegen, sie dächten längst freier, als sie reden.
 - **[[Zeitgeist/Stiglitz und Sheng — Wer schreibt die Regeln der Globalisierung#Ein Flugzeug, das nie landet|Andrew Sheng]]** (2018): *„Es ist die Unsicherheit um den Arbeitsplatz, die den Populismus geschaffen hat“*; die alte Theorie habe die Ungleichheit übersehen, und der Rückstoß kam in der Wahlkabine.
@@ -463,6 +467,7 @@ Auf der großen Bühne sieht der Gegenschlag so aus. Der Anteil der Menschen, di
 
 | Datum | Note | Vertieft |
 |---|---|---|
+| 30.12.2026 | [[Geistesblitz/Thomas Bauer — Auf der Suche nach Eindeutigkeit#Macht Unklares autoritär?\|Thomas Bauer — Auf der Suche nach Eindeutigkeit]] | Materieller Kern oder Einstellung? Bedürfnis nach Eindeutigkeit (Roets & Van Hiel 2011), Bedrohung und Haltung in beide Richtungen (Onraet u. a. 2014) · neu Thomas Bauer und Wilhelm Heitmeyer als Stimmen |
 | 29.12.2026 | [[Zeitgeist/Joerg Wimalasena — Die Undemokraten#Wann gingen die Arbeiter?\|Jörg Wimalasena — Die Undemokraten]] | Materieller Kern oder Einstellung? Wann die Demokraten ihre Arbeiter verloren (Kuziemko u. a. 2026, Choi u. a. 2024), der Streit um 2016 (Mutz 2018, Morgan 2018) · Wimalasena als Stimme |
 | 28.12.2026 | [[Denker/Antonio Gramsci — Warum wir zustimmen#Verteidigen die unten die Ordnung, die ihnen schadet?\|Antonio Gramsci — Warum wir zustimmen]] | Materieller Kern oder Einstellung? Rechtfertigen Benachteiligte das System? Jost u. a. 2003 gegen Brandt 2013, Buchel u. a. 2021 gegen Owuamalam u. a. 2025 · Gramsci als Stimme |
 | 27.12.2026 | [[Zeitgeist/Ingolfur Bluehdorn und Heinz Bude — Was wenn wir falsch lagen#Hat die Klimapolitik die Rechten groß gemacht?\|Ingolfur Blühdorn und Heinz Bude — Was, wenn wir falsch lagen?]] | Ist der Backlash der Preis des Fortschritts? Klimapolitik und Rechtswahl: Mailand (Colantone u. a. 2024), Gassteuer in den Niederlanden (Voeten 2024), Heizungsstreit (ZEW 2025) |

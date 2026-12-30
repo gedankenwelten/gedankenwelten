@@ -578,6 +578,10 @@ Saskia Esken beruft sich dort auf die Mitte-Studie, die auf Heitmeyers Konzept d
 
 Zwei Monate später sprach Andreas Speit bei derselben Stiftung. Er nimmt Heitmeyers *rohe Bürgerlichkeit* und zeigt sie an einer Schlange vor dem Pfandautomaten.
 
+### → [[Geistesblitz/Thomas Bauer — Auf der Suche nach Eindeutigkeit#Der Hund, der langsam zur Katze wird|Thomas Bauer — Auf der Suche nach Eindeutigkeit]]
+
+Hier spricht der Islamwissenschaftler selbst, auf den Heitmeyer sich beruft. Dass die Ambiguitätstoleranz weltweit schwinde, nennt Bauer seine These. Die Note erzählt, woher das Wort kommt und was die Forschung dazu bisher messen kann.
+
 ---
 
 ## Weiterführend

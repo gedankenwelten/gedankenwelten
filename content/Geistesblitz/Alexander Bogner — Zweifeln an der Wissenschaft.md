@@ -321,6 +321,10 @@ Bogner beschreibt ein Pult, an dem Wissenschaft und Regierung nebeneinanderstehe
 
 Ingolfur Blühdorn rät der Umweltbewegung, ihr Denken wieder als Weltsicht zu behandeln und nicht als Wahrheit. Das liegt nah bei Bogners Warnung, nur fehlt auf der Bühne die Trennung, auf die es Bogner ankommt: zwischen dem Befund und dem, was aus ihm folgen soll.
 
+### → [[Geistesblitz/Thomas Bauer — Auf der Suche nach Eindeutigkeit#Drei Wege hinaus|Thomas Bauer — Auf der Suche nach Eindeutigkeit]]
+
+Auch der Arabist Thomas Bauer beschreibt Menschen, die in sich hineinhorchen und dort die Wahrheit finden. Er erklärt es umgekehrt: Bei Bogner kränken Tatsachen, die keine Wahl lassen, bei Bauer überfordert eine Welt, die zu viele Deutungen zulässt.
+
 ### → [[Geistesblitz/Armin Nassehi — Entscheiden unter Unsicherheit#Als alle zusahen|Armin Nassehi — Entscheiden unter Unsicherheit]]
 
 Bogners Bericht empfiehlt, zu begründen statt zu verkünden. Nassehi beschreibt, warum das selten geschieht: Eine Entscheidung wirkt sicherer, solange niemand nach ihren Voraussetzungen fragt. Der Vergleich ist unserer.

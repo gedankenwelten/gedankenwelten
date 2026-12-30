@@ -267,6 +267,10 @@ Drei Jahre vor diesem Gespräch nannte Adorno in *Erziehung nach Auschwitz* die 
 
 Becker zählt die übliche Schülermitverwaltung zu den „Mündigkeitsspielereien“ und will Schüler ihren Lehrplan mitbestimmen lassen. Das Panorama zeigt, wie wenig daraus geworden ist: Zu Hause bestimmten in einer Befragung von 2005 drei Viertel der Jugendlichen viel mit, in der Schule rund jeder Siebte. Dort steht auch, wie an der Odenwaldschule das reformpädagogische Ideal der Nähe dem Missbrauch Deckung gab, eine Gefahr, von der das Gespräch schweigt.
 
+### → [[Geistesblitz/Thomas Bauer — Auf der Suche nach Eindeutigkeit#Der Hund, der langsam zur Katze wird|Thomas Bauer — Auf der Suche nach Eindeutigkeit]]
+
+Wer war die Kollegin, auf die Adorno sich hier beruft? Die Note erzählt von Else Frenkel-Brunswik, ihrer Flucht vor den Nationalsozialisten und ihrem Versuch mit den Bildern, auf denen ein Hund langsam zur Katze wird. Von ihr hat Bauer sein Wort Ambiguitätstoleranz.
+
 ---
 
 ## Weiterdenken

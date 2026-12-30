@@ -6,6 +6,19 @@ tags:
   - links
 ---
 
+## Thomas Bauer — Auf der Suche nach Eindeutigkeit
+
+| | |
+|---|---|
+| **Vortrag** | [Thomas Bauer – Auf der Suche nach Eindeutigkeit](https://www.youtube.com/watch?v=RI_n7lYStQU) (Carl-Auer Verlag, Tagung „Reden reicht nicht!?“, Würzburg, Mai 2025, veröffentlicht 15.07.2025, 50 Min.) |
+| **Von Bauer** | [Aufsatz gleichen Titels, 2019](https://www.uni-muenster.de/imperia/md/content/arabistikislam/publikationen/bauer/bauer_auf_der_suche_nach_eindeutigkeit.pdf) · [zeitzeichen 2013](https://zeitzeichen.net/index.php/archiv/2013_April_vieldeutigkeit-im-islam) · [MiGAZIN 2011](https://www.migazin.de/2011/09/06/uber-intellektuelle-vielfalt-in-der-muslimischen-tradition/) |
+| **Einwände** | [Lutz Berger 2018](https://doi.org/10.21941/berger.ueberlegungenzuthomasbauer) · [Rushain Abbasi 2023](https://themarginaliareview.com/the-ambiguities-of-being-muslim-and-modern-2/) |
+| **Ambiguitätstoleranz** | [Kranebitter & Gruber 2022 über Else Frenkel-Brunswik](https://doi.org/10.7146/serendipities.v7i1-2.132541) · [Costello u. a. 2023](https://doi.org/10.1037/pspp0000446) |
+| **Mamlukenzeit** | [Rapoport 2007, Frauen und Geschlecht](https://doi.org/10.6082/M1X34VM5) · [Barker 2016, Sklavenmärkte](https://doi.org/10.6082/M1V122XM) · [Homerin 2003, ʿĀʾisha al-Bāʿūnīya](https://doi.org/10.6082/M18W3BFC) |
+| **Notiz** | [[Geistesblitz/Thomas Bauer — Auf der Suche nach Eindeutigkeit]] |
+| **Vita** | [[DenkerVita/Thomas Bauer]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Bauer_Eindeutigkeit_RI_n7lYStQU_Transkript.txt` (Whisper daneben) |
+
 ## Armin Nassehi — Entscheiden unter Unsicherheit
 
 | | |

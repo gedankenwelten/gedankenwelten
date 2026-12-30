@@ -394,11 +394,6 @@
      "aufrufe": 5
     },
     {
-     "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-     "leser": 4,
-     "aufrufe": 4
-    },
-    {
      "pfad": "/Denker/Philipp-Blom-Die-Unterwerfung",
      "leser": 4,
      "aufrufe": 4
@@ -410,6 +405,11 @@
     },
     {
      "pfad": "/Denker/Adorno-und-Becker-Erziehung-zur-Muendigkeit",
+     "leser": 3,
+     "aufrufe": 3
+    },
+    {
+     "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
      "leser": 3,
      "aufrufe": 3
     },

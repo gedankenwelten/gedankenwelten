@@ -422,6 +422,10 @@ Kornmeier hält es für fast unmöglich, ein Ereignis im Nachhinein durch Interv
 
 Mai Thi Nguyen-Kim prüft das „Kann doch sein“ mit unsichtbaren Astraläffchen: Wer alles glaubt, was nicht endgültig widerlegt ist, muss auch an sie glauben. Über Kornmeier spricht sie nicht, die Gegenüberstellung ist unsere.
 
+### → [[Geistesblitz/Thomas Bauer — Auf der Suche nach Eindeutigkeit#Der Hund, der langsam zur Katze wird|Thomas Bauer — Auf der Suche nach Eindeutigkeit]]
+
+Auch die Psychologin Else Frenkel-Brunswik arbeitete mit Bildern, die sich Schritt für Schritt verwandeln. Sie wollte wissen, wie Menschen mit Unklarem umgehen. Der Arabist Thomas Bauer hat ihren Begriff auf ganze Kulturen übertragen.
+
 ---
 
 ## Weiterdenken

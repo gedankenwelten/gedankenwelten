@@ -130,6 +130,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## B
 
+**[[DenkerVita/Thomas Bauer|Thomas Bauer]]** — Arabist und Islamwissenschaftler (* 1961, Universität Münster), Leibniz-Preis 2013; fragt, wie viel Mehrdeutigkeit eine Kultur aushält und was verloren geht, wenn alles eindeutig sein soll
+
 **[[DenkerVita/Alena Buyx|Alena Buyx]]** — Ärztin und Philosophin, bis 2024 Vorsitzende des Deutschen Ethikrats; stellt der Autonomie die Solidarität zur Seite
 
 **[[DenkerVita/Bennet Brämer|Bennet Brämer]]** — Rechtsanwalt (geb. 1987 in Hennigsdorf), seit dem 8. Dezember 2026 Justizminister der AfD-Regierung in Sachsen-Anhalt

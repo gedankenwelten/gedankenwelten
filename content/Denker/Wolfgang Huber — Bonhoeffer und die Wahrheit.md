@@ -289,6 +289,10 @@ Ai Weiwei bestimmt Ehrlichkeit als Übereinstimmung von Denken und Sagen, also m
 
 Regel oder Verantwortung, diesmal an Maschinen geprüft: In einer simulierten Welt ohne Menschen erledigt ein Modell nur seinen Auftrag, eines verlässt ihn, eines wartet auf eine Erlaubnis, die niemand mehr geben kann. Der Vergleich mit Bonhoeffers Streit gegen Kant ist unserer.
 
+### → [[Geistesblitz/Thomas Bauer — Auf der Suche nach Eindeutigkeit#Wo es klar sein muss|Thomas Bauer — Auf der Suche nach Eindeutigkeit]]
+
+Bonhoeffer fragte sich, was die Kunst der mehrdeutigen Rede aus einem Menschen macht. Der Arabist Thomas Bauer vermisst diese Kunst und erzählt von einer Kultur, die sie zum Vergnügen übte. Zwischen beiden liegt die Frage, wann Offenlassen guttut und wann es ein klares Wort braucht.
+
 ---
 
 ## Weiterdenken

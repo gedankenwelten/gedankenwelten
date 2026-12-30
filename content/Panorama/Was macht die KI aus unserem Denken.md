@@ -2,7 +2,7 @@
 title: "Was macht die KI aus unserem Denken?"
 date: 2026-10-08
 erstellt: 2026-10-08
-aktualisiert: 2026-12-29
+aktualisiert: 2026-12-30
 description: "Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben."
 raetsel: "Der Spiegel nickt. Du hattest noch nichts gesagt."
 panorama-art: wachsend
@@ -65,6 +65,8 @@ Am Programmieren lässt sich das inzwischen genauer beobachten, weil dort jede A
 
 Auch die Sprache selbst wandert. Wörter, die ChatGPT besonders gern benutzt, wurden nach dessen Start im frei gesprochenen Englisch von Podcasts häufiger, und in einem Experiment übernahmen Menschen sie nach einem kurzen Gespräch ([Yakura u. a. 2024](https://doi.org/10.48550/arxiv.2409.01754), Preprint). Beim Programmieren per Zuruf geht weniger die Schrift verloren als der Grund: Der Code ist da, und niemand hat festgehalten, warum er so ist ([Storey 2026](https://doi.org/10.1145/3807966), Fachaufsatz ohne eigene Messung).
 
+Auch Entscheidungen lassen sich abgeben. In einem britischen Versuch folgten bis zu 79 Prozent dem persönlichen Rat eines Chatbots, und nach zwei bis drei Wochen ging es ihnen nicht besser als einer Gruppe, die nur über Hobbys gesprochen hatte ([Luettgau u. a. 2025](https://doi.org/10.48550/arxiv.2511.15352), randomisiert, Preprint). Bei einem moralischen Dilemma wirkte der Rat mit und ohne Begründung etwa gleich stark, als käme es vor allem auf die Entlastung an ([Krügel u. a. 2026](https://doi.org/10.1007/s43681-026-01005-6), Experiment). Gibt die Maschine zu, dass sie unsicher ist, urteilen Menschen besser und vertrauen ihr weniger ([Kim u. a. 2024](https://doi.org/10.1145/3630106.3658941), Experiment). Mehr in der [[Geistesblitz/Thomas Bauer — Auf der Suche nach Eindeutigkeit#Menschen, die lieber Maschinen wären|Nachbesprechung zu Thomas Bauer]].
+
 **Die Stimmen**
 
 - **[[Roberto Simanowski — Sprachmaschinen#Thamus hatte recht und irrte trotzdem|Roberto Simanowski]]:** Die Schrift entlastete das Gedächtnis und gab Raum fürs kritische Denken; *„wofür befreien wir uns, wenn wir uns vom Denken befreien?“*
@@ -80,8 +82,10 @@ Auch die Sprache selbst wandert. Wörter, die ChatGPT besonders gern benutzt, wu
 - **[[Der leere Turm - wie Macht herrenlos wird#Das Scharnier Last oder Urteil|Luc]]:** Entscheidend ist, was man abgibt, die Last oder das Urteil; die eigentliche Gefahr ist, dass Menschen nicht arbeitslos werden, sondern urteilslos.
 - **[[Denker/Hartmut Rosa — Warum uns die Energie ausgeht#Handelt man noch, wenn die KI malt?|Hartmut Rosa]]:** Wer mit der KI ein Bild macht, ist ihr mal voraus und dann hinterher, *„dann kuratierst du“*; beim Malen dagegen sei man mit dem Bild *„fast in einem ständigen Dialog“*. Matze Hielscher hält dagegen, er habe beim Entwerfen seines Gartens Resonanz gespürt.
 
-<details><summary>Weitere Stimmen (15)</summary>
+<details><summary>Weitere Stimmen (17)</summary>
 
+- **[[Geistesblitz/Thomas Bauer — Auf der Suche nach Eindeutigkeit#Drei Wege hinaus|Thomas Bauer]]** (Arabist): Bedrohlich sei weniger, dass Maschinen uns beherrschen, als *„dass die Menschen Maschinen sein möchten. Dann müssen sie sich nicht mehr entscheiden.“*
+- **[[Denker/Barbara Bleisch — Welcher Mensch moechte ich gewesen sein#Betreutes Denken|Barbara Bleisch]]** (Philosophin): Sich im Denken betreuen zu lassen ist bequem, schon Kant sprach von Feigheit und Faulheit. Der Preis der Mündigkeit ist, dass man auch für den eigenen Irrtum verantwortlich ist.
 - **[[Geistesblitz/Stephan Noller und Benedikt Koehler — OpenClaw, Anatomie der kommenden Welle#Der gesprochene Wunsch|Stephan Noller]]:** Die Maschine versteht ihn auch mit zwei Tippfehlern je Wort, also korrigiert er nichts mehr; „Verrottung der Sprache“ nennt er das und wettet, dass man es in zehn Jahren hören wird.
 - **[[Geistesblitz/Henning Beck — Wie lange brauchen wir Menschen noch#Die Schlauen schlauer, die Dummen dümmer|Henning Beck]]:** Der Hirnforscher wehrt sich gegen „KI macht dümmer“ und setzt dagegen: *„KI macht die Schlauen schlauer und macht die Dummen dümmer“*; wer unkritisch übernimmt, gehört zum „Prompt-Proletariat“, wer Erfahrungswissen hat, wird ermächtigt.
 
@@ -427,6 +431,7 @@ Ob man dieses Einsammeln Kolonialismus nennen soll, ist umstritten. Nick Couldry
 | 27.12.2026 | [[Zeitgeist/NANO Talk — Digitaler Kolonialismus#Wie weit trägt das Wort Kolonialismus?\|NANO Talk — Digitaler Kolonialismus]] | Wem gehört, was die Maschine von uns gelernt hat: Trägt das Wort Kolonialismus? Couldry & Mejias 2018, Kwet 2019, Tuck & Yang 2012, Calzati 2020 · Ziai |
 | 28.12.2026 | [[Denker/Zhao Tingyang — Verbales Denken und Neo-Aufklaerung#Gibt es die Logik der Verben schon?\|Zhao Tingyang — Verbales Denken und Neo-Aufklärung]] | Denkt die Maschine: Schließen Sprachmodelle auf Ursachen? Jin u. a. 2024, Zečević u. a. 2023 · dynamische Logik (Pratt 1976), Davidson 1967, Pearl 2010 · Zhao als Stimme |
 | 29.12.2026 | [[Denker/Yuval Noah Harari und Simon Whitesman — Was ist wirklich#Kann einer lehren, was er nicht erlebt hat?\|Yuval Noah Harari und Simon Whitesman — Was ist wirklich?]] | Denkt die Maschine: Kann einer lehren, was er nicht erlebt hat? Wu u. a. 2026 (KI als Anleiterin), Rubin u. a. 2025 (wer spricht, zählt) · Harari als Stimme |
+| 30.12.2026 | [[Geistesblitz/Thomas Bauer — Auf der Suche nach Eindeutigkeit#Menschen, die lieber Maschinen wären\|Thomas Bauer — Auf der Suche nach Eindeutigkeit]] | Verlernen wir das Denken, wenn wir es auslagern? Entscheidungen abgeben: Rat der Maschine befolgt, ohne dass es besser geht (Luettgau u. a. 2025), Rat als Entlastung (Krügel u. a. 2026), zugegebene Unsicherheit (Kim u. a. 2024) · neu Thomas Bauer und Barbara Bleisch als Stimmen |
 
 ---
 

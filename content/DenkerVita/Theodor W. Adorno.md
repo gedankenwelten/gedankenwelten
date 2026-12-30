@@ -89,6 +89,7 @@ Adorno war Marxist in dem Sinne, dass er den Kapitalismus als strukturelles Grun
 - [[DenkerVita/Silke Leopold|Silke Leopold]] — Adorno verteidigte Bach 1951 gegen die Liebhaber des alten Klangs. Die Musikwissenschaftlerin sang in den siebziger Jahren selbst in einem Monteverdi-Chor und sieht heute auch den Preis der Alten Musik.
 - [[DenkerVita/Elias Wald-Fuhrmann|Elias Wald-Fuhrmann]] — 1965 sprach Adorno im Radio über „Schöne Stellen“ und warnte davor, nur auf sie zu lauern. Wald-Fuhrmann ließ Menschen ihre schönen Stellen ins Labor mitbringen und maß, was dabei geschieht.
 - [[DenkerVita/Martin Saar|Martin Saar]] — Gegen Hartmut Rosa verteidigt er Adornos und Benjamins Sinn des Wortes Konstellation: das Sternbild als ganze Gestalt.
+- [[DenkerVita/Thomas Bauer|Thomas Bauer]] — Der Arabist hat den Begriff von Adornos Kollegin Else Frenkel-Brunswik auf ganze Kulturen übertragen.
 
 ## Gedankenwelten-Notes
 

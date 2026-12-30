@@ -80,6 +80,10 @@ Die Gedankenwelten (luc)
 >
 > Nimm die Stoiker beim Wort, und du darfst kein Urteil mehr fällen. Wie Arkesilaos vor 2.300 Jahren aus der strengsten Lehre vom Wissen die Skepsis machte und trotzdem zu leben verstand.
 
+> **30.12.** — [[Geistesblitz/Thomas Bauer — Auf der Suche nach Eindeutigkeit|Thomas Bauer — Auf der Suche nach Eindeutigkeit]]
+>
+> Der Wein läuft über den Boden, und ein Richter soll einen Vers daraus gemacht haben, mit einem Wort aus dem Koran. Thomas Bauer fragt, warum wir so schlecht ertragen, was zweierlei bedeuten kann.
+
 > **30.12.** — [[Geistesblitz/Maren Urner — Radikal hoffnungsvoll|Maren Urner — Radikal hoffnungsvoll: Denn unser Hirn gibt niemals auf]]
 >
 > Vor der überfluteten Straße warten die einen, die anderen denken an ein Boot. Für die Neurowissenschaftlerin Maren Urner ist Hoffnung eine Art zu denken, und man kann sie lernen.
@@ -88,11 +92,7 @@ Die Gedankenwelten (luc)
 >
 > Du darfst niemals einen anderen Menschen zum Objekt machen, sagt der Hirnforscher Gerald Hüther. Was daran Forschung ist, was Haltung, und warum am Ende Schlüsselblümchen stehen.
 
-> **29.12.** — [[Geistesblitz/Katja Hoyer — Weimar, eine Stadt gewoehnt sich|Katja Hoyer — Weimar, eine Stadt gewöhnt sich]]
->
-> Am Tag des Parteitags schreibt ein Buchbinder in sein Tagebuch, dass es Kuchen gab. Katja Hoyer folgt ihm und seinen Nachbarn durch zwanzig Jahre und fragt, ab wann es sich nicht mehr umkehren ließ.
-
-> → *28 weitere in* [[Geistesblitz]]
+> → *29 weitere in* [[Geistesblitz]]
 
 ### Kultur
 
@@ -120,6 +120,10 @@ Die Gedankenwelten (luc)
 
 ### Panorama
 
+> **30.12.** — [[Panorama/Was macht die KI aus unserem Denken|Was macht die KI aus unserem Denken?]]
+>
+> Verlernen wir, was wir der Maschine überlassen? Sechs offene Fragen zum Denken mit Sprachmodellen: zu ihren Werten, ihrer Gefälligkeit, ihrer Verantwortung, ob sie denkt, wem gehört, was sie von uns gelernt hat, und die Stimmen, die sich an ihnen reiben.
+
 > **30.12.** — [[Panorama/Wie handelt eine Demokratie|Wie handelt eine Demokratie?]]
 >
 > Vom Willen zur Tat: Woran bleibt eine Demokratie hängen, wer berät und wer entscheidet, muss sie langsam sein, was kostet ein gebrochenes Versprechen, wer bewacht die Handelnden, und mit wem fängt sie nach einer Diktatur neu an? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
@@ -128,17 +132,13 @@ Die Gedankenwelten (luc)
 >
 > Lenkt jemand die öffentliche Meinung, oder lenkt die Routine? Sechs offene Fragen zu Redaktionen, Besitzern, Plattformen, Staaten und Unterhaltung, und dazu, wann Misstrauen gegen Medien wach hält und wann es blind macht.
 
+> **30.12.** — [[Panorama/Warum waehlen Menschen Autoritaere|Warum wählen Menschen Autoritäre?]]
+>
+> Aus Not oder aus Überzeugung, aus Kränkung oder aus Kalkül? Sechs offene Fragen dazu, warum Menschen autoritär wählen, von Weimar bis Schwerin, und die Stimmen, die sich an ihnen reiben.
+
 > **30.12.** — [[Panorama/Wie kann Demokratie funktionieren|Wie kann Demokratie funktionieren?]]
 >
 > Wer entscheidet — Gewählte, Geloste oder alle? Und was hält die Mehrheit in Schranken? Sieben offene Fragen zur Bauweise der Demokratie, und die Stimmen, die sich an ihnen reiben.
-
-> **30.12.** — [[Panorama/Was ist Hoffnung|Was ist Hoffnung?]]
->
-> Ernst Bloch nannte sie enttäuschbar, Václav Havel löste sie vom Ausgang, Mark Benecke stellt sie jedem frei. Drei offene Fragen und die Stimmen, die sich daran reiben.
-
-> **30.12.** — [[Panorama/Forschung|Forschung]]
->
-> Wofür ist das Labor verantwortlich, wer bezahlt es, wie weit darf man ihm glauben, und was ändert die Maschine daran? Fünf offene Fragen an die Forschung und die Stimmen, die sich an ihnen reiben.
 
 > → *30 weitere in* [[Panorama]]
 

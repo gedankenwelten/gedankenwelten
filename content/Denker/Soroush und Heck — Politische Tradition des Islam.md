@@ -211,6 +211,10 @@ Die Mechanik unter Hecks Doppel-Ambivalenz: Wo Deutung sich mit Macht verheirate
 
 Soroushs Theorie ist die Anklageschrift gegen genau das Regime, das diese Spur lebend verfolgt: Die *Velayat-e Faqih* ist der Fall, in dem eine Deutung sich mit Staatsgewalt verheiratet und Häresie erzeugt. Die Spur fragt empirisch, ob der Krieg dieses Regime festigte; die Note liefert die philosophische Diagnose, warum der Gottesstaat nach Soroushs eigenem Traditionsverständnis ein Anachronismus ist.
 
+### → [[Geistesblitz/Thomas Bauer — Auf der Suche nach Eindeutigkeit#Für jedes Problem eine einzige Lösung|Thomas Bauer — Auf der Suche nach Eindeutigkeit]]
+
+Warum wurde aus vielen Lesarten eine? Der Arabist Thomas Bauer verweist vor allem auf den Zusammenstoß mit einem übermächtigen Europa, sein Kritiker Lutz Berger auch auf ältere Gewalt im Inneren. Soroushs Satz, dass Häresie erst mit der Macht entsteht, passt eher zu Berger, so unsere Einordnung.
+
 ---
 
 ### → [[Duezen Tekkal — Deutschland ist bedroht]]

@@ -58,6 +58,7 @@ Sein jüngstes Werk, *Political Theology and Islam* (2023), spannt den Bogen vom
 - **[[DenkerVita/Abdolkarim Soroush|Abdolkarim Soroush]]** — sein muslimisches Gegenüber am Berkley Center (2008): Beide retten die islamische politische Tradition vor ihrer Reduktion auf den Dschihadismus — Heck als katholischer Beobachter von außen mit der „Epistemologie der Freundschaft", Soroush als Reformer von innen.
 - **[[DenkerVita/Agnes Callard|Agnes Callard]]** — Hecks Wissen-als-Beziehung (acht Stunden Gespräch statt eines Interviews) ist die politische Schwester des sokratischen Denkens zu zweit.
 - **[[DenkerVita/Felwine Sarr|Felwine Sarr]]** — dieselbe Kritik am Kontrollwissen: Der Westen vermisst den Anderen (Islam/Afrika), statt sich auf ihn zu beziehen.
+- [[DenkerVita/Thomas Bauer|Thomas Bauer]] — Heck schreibt über den Zweifel im klassischen Islam, Bauer über die Mehrdeutigkeit. Bauer nennt seine katholische Herkunft selbst als Teil seines Blicks.
 
 ## Gedankenwelten-Notes
 

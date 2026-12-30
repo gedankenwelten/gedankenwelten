@@ -236,6 +236,10 @@ Der indische Jurist B.R. Ambedkar hielt seine Religion für nicht mehr reformier
 
 Der amerikanische Philosoph John Rawls hoffte auf einen „überlappenden Konsens“: Menschen mit verschiedenen Weltanschauungen einigen sich auf gerechte Regeln, jeder aus eigenen Gründen. Soroush liefert, so lesen wir ihn, einen solchen Grund von muslimischer Seite: die Gerechtigkeit, die keiner Religion fehlt.
 
+### → [[Geistesblitz/Thomas Bauer — Auf der Suche nach Eindeutigkeit#Ein Meer ohne Grund|Thomas Bauer — Auf der Suche nach Eindeutigkeit]]
+
+Soroush spricht von einem Ozean der Deutungen, ein Korangelehrter aus der Zeit um 1400 nannte den Koran ein Meer ohne Ufer. Der Arabist Thomas Bauer erzählt von ihm und meint, diese Weite sei in der Moderne verloren gegangen. Soroush gewinnt sie, so lesen wir ihn, mit modernen Mitteln zurück.
+
 ---
 
 ## Weiterdenken

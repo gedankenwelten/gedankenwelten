@@ -272,6 +272,14 @@ Vielleicht hilft die Münze, weil sie tut, was Nassehi der Perücke zuschreibt: 
 
 Vor 2.300 Jahren hielt man einem Philosophen vor, ohne Urteil könne niemand handeln. Die Antwort der Skeptiker hätte zu den Leuten auf dem Fahrrad gepasst: Man folgt dem, was sich zeigt, und nimmt die Tür statt der Wand. Zusammengestellt haben das wir.
 
+### → [[Geistesblitz/Thomas Bauer — Auf der Suche nach Eindeutigkeit#Drei Wege hinaus|Thomas Bauer — Auf der Suche nach Eindeutigkeit]]
+
+Der Arabist Thomas Bauer fürchtet Menschen, die lieber Maschinen wären, um nicht mehr entscheiden zu müssen. Mit Nassehi gelesen, wollen sie die Unsicherheit loswerden, ohne die es keine Entscheidung gibt.
+
+### → [[Geistesblitz/Gerd Gigerenzer — Bauchentscheidungen#Die zweitbeste Lösung|Gerd Gigerenzer — Bauchentscheidungen]]
+
+Nassehi zeigt, was Rituale und Hierarchien einer unsicheren Entscheidung geben. Der Psychologe Gigerenzer erzählt, was es kosten kann: Führungskräfte lassen die Lösung liegen, die sie für die beste halten, und nehmen eine, die sich besser begründen lässt, falls es schiefgeht. Die beiden sprechen nicht übereinander, die Gegenüberstellung ist unsere.
+
 ### → [[Zeitgeist/Anita Engels — Klimawende und kollektives Handeln#Das Scheitern erklären und umdrehen|Anita Engels — Klimawende und kollektives Handeln]]
 
 Die Soziologin Anita Engels hat in Bielefeld Luhmann noch erlebt und arbeitet mit Teilen seiner Theorie. An ihrem Hamburger Forschungsverbund könne man „sehr gut das Scheitern erklären“, sagt sie über die Klimawende, „aber ich möchte diese ganzen Punkte umdrehen“. Das ist auch eine Antwort auf die Frage, was nach Nassehis Beschreibung kommt. Den Bogen schlagen wir, sie spricht nicht über ihn.
