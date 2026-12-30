@@ -121,7 +121,9 @@ Schaupp schärft nach [▶ 54:52](https://www.youtube.com/watch?v=PCPoI5vGb6s&t=
 
 Schaupp formuliert die grundlegende Kritik: *„Wir haben aktuell eine halbe Demokratie, wo wir unsere Regierungen wählen können. Wir können aber nicht unsere Chefs wählen. Wir können nicht wählen, was und wie wir produzieren wollen."*
 
-In der Donut-Ökonomie (Kate Raworth) wäre Arbeit nicht länger Selbstzweck. Es ginge nicht mehr darum, das BIP zu steigern, sondern demokratisch auszuhandeln, was gesellschaftlich nützliche Arbeit ist. 40% der Beschäftigten in Deutschland bezweifeln laut aktuellen Umfragen, ob ihre Arbeit überhaupt irgendeinen Zweck hat — Graeber würde sagen: zu Recht.
+In der Donut-Ökonomie (Kate Raworth) wäre Arbeit nicht länger Selbstzweck. Es ginge nicht mehr darum, das BIP zu steigern, sondern demokratisch auszuhandeln, was gesellschaftlich nützliche Arbeit ist. Schaupp beruft sich dabei auf neue Umfragen aus Deutschland: Ungefähr 40 Prozent der Beschäftigten seien sich nicht sicher, ob ihre Arbeit überhaupt einen Zweck hat [▶ 51:01](https://www.youtube.com/watch?v=PCPoI5vGb6s&t=3061). Welche Umfragen er meint, sagt er nicht.
+
+Eine große Auswertung kommt auf weniger, fragt allerdings nach dem Nutzen für die Gesellschaft. Von 100.000 Beschäftigten aus 47 Ländern hielten rund acht Prozent ihre Arbeit für nutzlos, weitere 17 Prozent zweifelten ([Dur & van Lent 2019](https://doi.org/10.1111/irel.12227)). Ob David Graebers Buch *Bullshit Jobs* das erklärt, ist umstritten. In EU-Daten passte das Gefühl kaum zu seinen Vorhersagen, eher zu schlechter Führung ([Soffia u. a. 2021](https://doi.org/10.1177/09500170211015067)). Eine neuere Studie aus den USA stützt ihn ([Walo 2023](https://doi.org/10.1177/09500170231175771)).
 
 Redecker präzisiert das ökologische Argument: Es gibt eine *„dritte Arbeit"* — die Arbeit der Natur selbst. Ökologische Kreisläufe, Selbstregulation, Wiederherstellungsprozesse. Diese werden in ökonomischen Debatten nicht als Arbeit gesehen, sondern als Bestand, den man schonen oder verbrauchen kann. Das ist die blinde Stelle: *„Zu verstehen, wie viel Zeit schafft oder kostet unsere Arbeit [die natürliche Arbeit] — das ist eine ganz wichtige Perspektive."*
 
@@ -201,6 +203,9 @@ Das ist kein Sentimentalismus. Es ist eine politische Herleitung: Wer Sorgearbei
 > [!note] Noch einmal korrigiert am 25.12.2026
 > Dass Berufe mit viel KI mehr Arbeit bedeuten, stand hier als „bestätigt“, mit einem Link, der zu einem ganz anderen Bericht führte. Es gibt Studien dafür und eine große dagegen. Die Zahl der BBC ist jetzt richtig zugeordnet. Außerdem standen zwei Gedanken Eva von Redeckers bei Fabian Braesemann: dass mehr Zeit eine politische Entscheidung braucht und dass es den Algorithmus hinter ChatGPT seit 2017 gibt. Und beim Thema Demokratie hieß es, alle drei kämen zur selben Schlussfolgerung. Das gibt das Gespräch nicht her.
 
+> [!note] Korrigiert am 30.12.2026
+> Zu den 40 Prozent, die am Zweck ihrer Arbeit zweifeln, stand hier: „Graeber würde sagen: zu Recht.“ Das war unser Satz, nicht Schaupps, und er ließ aus, was Studien dazu finden. Jetzt steht beides da.
+
 ---
 
 ## Weiterführende Quellen
@@ -226,7 +231,7 @@ Das ist kein Sentimentalismus. Es ist eine politische Herleitung: Wer Sorgearbei
 *Im Gespräch erwähnte Werke und Konzepte:*
 - Eva von Redecker: *Dieser Drang nach Härte. Über den neuen Faschismus* (2026, S. Fischer)
 - Kate Raworth: *Donut Economics* (2017) — Wirtschaft zwischen sozialem Minimum und planetaren Grenzen
-- David Graeber: *Bullshit Jobs* (2018) — Kritik sinnloser Lohnarbeit; Schaupp zitiert Graeber implizit zur Umverteilung
+- David Graeber: *Bullshit Jobs* (2018) — Kritik sinnloser Lohnarbeit; Schaupp nennt ihn, als er Arbeit von den „Bullshit Jobs“ zu wirklich nützlicher Arbeit umverteilen will [▶ 36:37](https://www.youtube.com/watch?v=PCPoI5vGb6s&t=2197)
 - John Maynard Keynes: *Economic Possibilities for our Grandchildren* (1930) — Prognose der 15-Stunden-Woche bis 2030
 - IWF-Studie zu KI und Arbeit: ~60% der Jobs in fortgeschrittenen Volkswirtschaften von KI betroffen — [IMF: Gen-AI and the Future of Work (2024)](https://www.imf.org/-/media/files/publications/sdn/2024/english/sdnea2024001.pdf) (keine Massenarbeitslosigkeit erwartet)
 

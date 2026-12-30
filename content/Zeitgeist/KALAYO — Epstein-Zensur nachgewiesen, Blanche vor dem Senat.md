@@ -91,11 +91,11 @@ Rund 934 Mitarbeiter, hunderttausende Dollar an Überstunden, eigens produzierte
 
 ### Pay to Play und die Waffe der Ablenkung
 
-[▶ 34:12](https://www.youtube.com/watch?v=0GDMq54TjuM&t=2052) — Schiff weitet den Blick: Ermittlungen gegen Abgeordnete, die öffentlich sagten, Soldaten müssten rechtswidrige Befehle nicht befolgen — geltendes Recht, strafrechtlich verfolgt. Verfahren, die von Grand Juries zurückgewiesen wurden, was im US-System eine Seltenheit ist und auf politisch motivierte Anklagen deutet. Und der Eindruck eines Begnadigungswesens, in dem Nähe zu Trumps Umfeld und finanzielle Zuwendung über Verfahren entscheiden. Der Rahmen, den das Gespräch dafür findet, ist der stärkste Gedanke des Videos:
+[▶ 34:12](https://www.youtube.com/watch?v=0GDMq54TjuM&t=2052) — Schiff weitet den Blick: Ermittlungen gegen Abgeordnete, die öffentlich sagten, Soldaten müssten rechtswidrige Befehle nicht befolgen — geltendes Recht, strafrechtlich verfolgt. Verfahren, die von Grand Juries zurückgewiesen wurden, was im US-System eine Seltenheit ist und nach Schiffs Ansicht auf schwache oder politisch motivierte Fälle deutet. Und der Eindruck eines Begnadigungswesens, in dem Nähe zu Trumps Umfeld und finanzielle Zuwendung über Verfahren entscheiden. Der Rahmen, den das Gespräch dafür findet, ist der stärkste Gedanke des Videos. Von wem der beiden er stammt, sagt Kalayo nicht [▶ 36:29](https://www.youtube.com/watch?v=0GDMq54TjuM&t=2189):
 
-> *„Man spricht von einer Massenvernichtungswaffe der Ablenkung. Die Trump-Regierung produziert nahezu täglich neue Skandale, sodass in der Öffentlichkeit kaum noch irgendjemand in der Lage ist, die Tragweite dieser Skandale wahrzunehmen."*
+> *„Man spricht von einer Massenvernichtungswaffe der Ablenkung. Die Trump-Regierung produziert nahezu täglich neue Skandale, sodass in der Öffentlichkeit kaum noch irgendjemand in der Lage ist, die Tragweite von diesen Skandalen wahrzunehmen."*
 
-JD Vance selbst habe eingeräumt, Watergate würde heute „vermutlich nur noch wenige Stunden lang Schlagzeilen machen". Das ist, aus dem Mund des Vizepräsidenten, weniger Diagnose als Betriebsgeheimnis: Ein System, das Empörung im Stundentakt produziert, macht Empörung wertlos — und genau davon lebt es.
+Als Beispiel nennt der Gastgeber von MeidasTouch einen Satz von JD Vance: Selbst Watergate würde heute „vermutlich nur noch wenige Stunden lang Schlagzeilen machen“. Schiff nennt das ein bemerkenswertes Eingeständnis. Das ist, aus dem Mund des Vizepräsidenten, weniger Diagnose als Betriebsgeheimnis: Ein System, das Empörung im Stundentakt produziert, macht Empörung wertlos — und genau davon lebt es.
 
 ### Nachtrag — die Anhörung, die Kalayo ankündigte
 
@@ -149,6 +149,9 @@ Drei Momente aus dem Kreuzverhör tragen weiter als alle Empörung. Erstens, [�
 
 > [!note] Zur Gesamt-Rahmung („Zensur nachgewiesen", „überführt")
 > Kalayo erfindet keine Fakten, zieht aber die Interpretation durchgehend an die Obergrenze des Belegten. Bestätigt ist, *dass* systematisch geschult und geschwärzt wurde und *dass* Videos existieren und zurückgehalten werden — der *belastende Inhalt* (gezieltes Tilgen von Trumps Namen zur Deckung) ist die naheliegende, aber noch nicht durch die Primärdokumente bewiesene Schlussfolgerung. Dazu ein echter Faktenbruch (Keul „minderjährig").
+
+> [!note] Korrigiert am 30.12.2026
+> Die „Waffe der Ablenkung“ schrieben wir bei den Verbindungen Adam Schiff zu. Kalayo gibt sie nur als Gedanken aus dem Gespräch wieder. Den Satz von JD Vance zitiert der Gastgeber, und die Deutung der gescheiterten Verfahren ist Schiffs. Ece Temelkuran spricht vom Tempo als Werkzeug, nicht von Reizüberflutung als Waffe.
 
 ---
 
@@ -208,7 +211,7 @@ Zwei Wege zur selben Pay-to-Play-Diagnose: MONITOR leise und systemisch (Muster 
 
 ### → [[Ece Temelkuran — So beginnt Faschismus in Amerika]]
 
-Produktive Spannung: Temelkuran nennt Reizüberflutung als Waffe — wie Schiff —, deutet aber den *Epstein-Zirkus selbst* als Ablenkungsbühne, hinter der institutionell das Eigentliche geschieht. Diese Note kehrt das um: Epstein ist die Substanz, die im Skandal-Rauschen untergeht. Die beiden Notes streiten darüber, was Kulisse ist und was Ereignis.
+Produktive Spannung: Temelkuran sagt, Trump nutze das Tempo als Werkzeug, und in dem Gespräch mit Schiff, das Kalayo nacherzählt, ist von einer „Massenvernichtungswaffe der Ablenkung“ die Rede. Für sie sind aber gerade die Epstein-Akten der „Karneval der Schamlosigkeit“, hinter dessen Bühne etwas anderes geschieht, vermutlich an den Institutionen. Diese Note kehrt das um: Epstein ist die Substanz, die im Skandal-Rauschen untergeht. Die beiden Notes streiten darüber, was Kulisse ist und was Ereignis.
 
 ---
 

@@ -333,7 +333,10 @@ Butterwegge dokumentiert Armut in Deutschland; Mattei erklärt den strukturellen
 
 ### → [[Heinz Bude — Gesellschaft der Angst]]
 
-Bude argumentiert 2014 mit Keynes: Die „periodische Euthanasie des Rentiers" sei nötig, um den Kapitalismus funktionsfähig zu halten. Mattei zeigt historisch, dass genau das systematisch verhindert wird — Austerität als politisches Werkzeug zur Stabilisierung der Kapitalordnung
+Bude beruft sich 2014 auf Keynes' „Euthanasie des Rentiers“ und macht daraus eine regelmäßige Kappung großer Vermögen durch die Politik. Keynes selbst meinte etwas Leiseres: Kapital werde so reichlich, dass die Zinseinkommen allmählich verschwinden, „nothing sudden“, ohne Revolution ([*General Theory*, Kap. 24](https://www.marxists.org/reference/subject/economics/keynes/general-theory/ch24.htm)). Mattei erzählt die Gegengeschichte: Austerität als politisches Werkzeug, das die Kapitalordnung schützt.
+
+> [!note] Korrigiert am 30.12.2026
+> Hier stand die „periodische Euthanasie des Rentiers“ als Gedanke von Keynes. Das Periodische ist Budes Zusatz.
 
 ### → [[Erich Fromm — Haben oder Sein]]
 
