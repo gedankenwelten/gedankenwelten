@@ -21,7 +21,7 @@ aliases:
 Quelle: [Ukraine erobert MASSIV Gebiete zurück – Putin unter Druck!](https://www.youtube.com/watch?v=YZYD9buejbY)
 
 > [!info] Wer spricht?
-> **Konstantin Flemig** (geb. 1988, Böblingen) — deutscher Kriegsreporter, Dokumentarfilmer und Buchautor. Ausbildung an der Deutschen Journalistenschule München und der Filmakademie Baden-Württemberg; Mitglied der Rogue Film School (Werner Herzog). Co-Gründer und Host von *CRISIS – Hinter der Front* (funk/ARD/ZDF, 2022–2024), seit 2024 unabhängig tätig. YouTube-Kanal „Konstantin Flemig – Kriegsreporter" mit ca. 220.000 Abonnenten. War selbst mehrfach in Kramatorsk und Donezk vor Ort. Berichtete u.a. über die Butscha-Kriegsverbrechen (2022). Buch: *Freiheit unter Feuer* (Heyne Verlag). Dozent für Kriegs- und Krisenjournalismus an der Deutschen Journalistenschule. Politisch überparteilich-faktenjournalistisch; pro-ukrainische Perspektive durch Vor-Ort-Berichterstattung, kein Aktivist.
+> **Konstantin Flemig** (geb. 1988, Böblingen) — deutscher Kriegsreporter, Dokumentarfilmer und Buchautor. Ausbildung an der Deutschen Journalistenschule München und der Filmakademie Baden-Württemberg. Co-Gründer und Host von *CRISIS – Hinter der Front* (funk; er selbst 2022 bis Anfang 2024), seit 2024 unabhängig tätig. YouTube-Kanal „Konstantin Flemig – Kriegsreporter" mit 288.000 Abonnenten (Stand Dezember 2026). War selbst mehrfach in Kramatorsk und den Nachbarstädten. Berichtete u.a. über die Butscha-Kriegsverbrechen (2022). Buch: *Freiheit unter Feuer* (Ludwig, 2026). Dozent für Kriegs- und Krisenjournalismus an der Deutschen Journalistenschule. Politisch überparteilich-faktenjournalistisch; pro-ukrainische Perspektive durch Vor-Ort-Berichterstattung, kein Aktivist.
 
 ---
 
@@ -119,7 +119,7 @@ Quelle: [Ukraine erobert MASSIV Gebiete zurück – Putin unter Druck!](https://
 
 - [Institute for the Study of War (ISW)](https://www.understandingwar.org) — Tägliche Lageberichte Ukraine-Front; von Flemig implizit als Referenz genutzt
 - [DeepStateMap — Ukraine Front Lines](https://deepstatemap.live/en) — Open-Source-Kartierung der Frontlinien in Echtzeit
-- [Konstantin Flemig — *Freiheit unter Feuer*](https://www.penguin.de/autoren/konstantin-flemig/766083) — Buch über Kriegsreportage (Heyne Verlag)
+- [Konstantin Flemig — *Freiheit unter Feuer*](https://www.penguin.de/autoren/konstantin-flemig/766083) — Reportagen über junge Menschen im Krieg (Ludwig, 2026)
 
 ---
 

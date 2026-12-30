@@ -44,7 +44,7 @@ aliases:
 Quelle: [Neue Hinweise auf Genozid durch Russland: Verschleppte Kinder // Dezember 2026](https://www.youtube.com/watch?v=h3QdKtEADpw) — Konstantin Flemig, News-Briefing, 01.12.2026 (11 Min.)
 
 > [!info] Wer spricht?
-> **Konstantin Flemig** (geb. 1988, Böblingen) — deutscher Kriegsreporter, Dokumentarfilmer und Buchautor. Ausbildung an der Deutschen Journalistenschule München und der Filmakademie Baden-Württemberg; Co-Gründer und Host von *CRISIS – Hinter der Front* (funk/ARD/ZDF, 2022–2024), seit 2024 unabhängig mit dem YouTube-Kanal „Konstantin Flemig – Kriegsreporter“. War selbst mehrfach in Kramatorsk und Donezk. Buch: *Freiheit unter Feuer* (Heyne).
+> **Konstantin Flemig** (geb. 1988, Böblingen) — deutscher Kriegsreporter, Dokumentarfilmer und Buchautor. Ausbildung an der Deutschen Journalistenschule München und der Filmakademie Baden-Württemberg; Co-Gründer und Host von *CRISIS – Hinter der Front* (funk; er selbst 2022 bis Anfang 2024), seit 2024 unabhängig mit dem YouTube-Kanal „Konstantin Flemig – Kriegsreporter“. War selbst mehrfach in Kramatorsk und den Nachbarstädten. Buch: *Freiheit unter Feuer* (Ludwig, 2026).
 >
 > → [[DenkerVita/Konstantin Flemig|DenkerVita]]
 

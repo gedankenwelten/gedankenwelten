@@ -355,7 +355,7 @@ Derselbe Mann, der in Tübingen sein eigenes Handwerk auf Thukydides gründet: D
 
 ### → [[Zeitgeist/Konstantin Flemig — Reaktion auf Precht, Russland und die Grenzen der Expertise|Flemig reagiert auf Precht — Russland und die Grenzen der Expertise]]
 
-Die Note, die fragt, wann ein kompetenter Mensch besser schweigt — und diese Folge ist ihr Anschauungsmaterial in beide Richtungen. Theveßen und Röller markieren ihre Vermutung über die Low-Level-Agenten ausdrücklich als Spekulation, und genau deshalb trägt die Passage. Im selben Gespräch setzt Theveßen hinter die GRU-Behauptung das Siegel „das ist eindeutig belegt", und genau deshalb fällt sie. Der Unterschied liegt nicht in der Sachkenntnis, sondern in der Kennzeichnung — was die Precht-Note als die eigentliche Frage herausarbeitet, statt zu zählen, wer recht hat. Sie ergänzt zudem das Motiv-Argument, das hier fehlt: Prechts „in Deutschland gibt es nichts zu holen" ist die Gegenthese zu allem, was diese Folge voraussetzt, und Flemigs Einwand — Bedrohung heißt heute Bündnisverteidigung im Baltikum, nicht Panzer durch Polen — beschreibt dieselbe Schwelle, an der Berlin nun das Wort „Krieg" vermeidet.
+Dort geht es darum, wer über Krieg urteilen darf und wie er kenntlich macht, was er weiß und was er vermutet. Diese Folge liefert Beispiele für beides. Theveßen und Röller nennen ihre Vermutung über die Low-Level-Agenten ausdrücklich Spekulation, und deshalb trägt die Passage. Im selben Gespräch setzt Theveßen hinter die GRU-Behauptung das Siegel „das ist eindeutig belegt“, und deshalb fällt sie. Prechts „nichts zu holen“ ist zudem die Gegenthese zu allem, was diese Folge voraussetzt.
 
 ### → [[Zeitgeist/Presseclub — Drohnen, Sprengstoff, Sabotage|Presseclub — Drohnen, Sprengstoff, Sabotage]]
 

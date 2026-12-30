@@ -238,7 +238,7 @@ Teilt das erkenntnistheoretische Werkzeug der Note: die Unterscheidung von Fehle
 
 ### → [[Konstantin Flemig — Reaktion auf Precht, Russland und die Grenzen der Expertise]]
 
-Direkte Reibung an derselben Bruchstelle: Flemig führt vor, dass die Frage nicht lautet, wer recht hat, sondern wann man schweigen sollte — genau der Gleichmut, den die Doku bei sich selbst verletzt, wenn sie mit Musik und Montage arbeitet.
+Der Streit, der hinter der Doku steht: Will Russland im Osten der NATO überhaupt etwas? Precht hält einen Angriff dort für „völligen Blödsinn“, Flemig fürchtet einen begrenzten Griff nach einer Stadt wie Narva. Was die Doku zeigt, liegt dazwischen.
 
 ### → [[Martin Sonneborn — Endloser Krieg]]
 

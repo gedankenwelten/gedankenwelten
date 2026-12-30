@@ -320,7 +320,7 @@ Van Akens Schlusswort — *„warum soll ich bereit sein, was für das Land zu t
 
 ### → [[Konstantin Flemig — Reaktion auf Precht, Russland und die Grenzen der Expertise]]
 
-Die schärfste Gegenposition zu van Akens Zeithorizont, dort als eigener Abschnitt formuliert: *„Schwäche ist kein Beweis für Frieden."* Das ist Šešelgytės Casus-Belli-These in der deutschen Debatte. Flemig liefert außerdem das Szenario, das die Panel-Debatte stillschweigend voraussetzt, ohne es zu benennen — nicht Panzer durch Polen, sondern Narva: ein paar tausend Soldaten graben sich ein und testen, ob Artikel 5 hält. Und die Note diagnostiziert dieselbe Struktur wie diese: Precht und Flemig widerlegen einander nicht, sie reden über verschiedene Szenarien — so wie van Aken und Šešelgytė über verschiedene Zeitskalen. Aus der Gegenrichtung kommend, räumt Flemig van Akens Kostenargument ausdrücklich ein: Panzer seien „totes Geld", das „keine Jugend ausbildet".
+Flemig denkt hier in die Richtung von Šešelgytė: Dass Russland geschwächt ist, beruhigt ihn nicht. Er beschreibt den Fall, den das Podium voraussetzt, ohne ihn auszusprechen: keine Panzer durch Polen, sondern ein paar tausend Soldaten in Narva, die prüfen, ob Artikel 5 hält. Precht steht näher bei van Aken, er fürchtet, dass beide Seiten sich gegenseitig hochrüsten. Van Akens Kostenargument räumt Flemig ausdrücklich ein: Panzer seien „irgendwie totes Geld“, „die bilden keine Jugend aus“.
 
 ### → [[Ivan Krastev — Wie zukunftsfaehig ist Europa]]
 

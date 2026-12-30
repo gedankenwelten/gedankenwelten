@@ -22,6 +22,30 @@ Die Gedankenwelten (luc)
 
 *Alles fließt — auch eine Gedankenwelt. Hier sammelt sich, was zuletzt entstanden ist.*
 
+### Zeitgeist
+
+> **30.12.** — [[Zeitgeist/Konstantin Flemig — Reaktion auf Precht, Russland und die Grenzen der Expertise|Flemig reagiert auf Precht — Russland, „nichts zu holen“ und die Grenzen der Expertise]]
+>
+> „Es gibt hier nichts zu holen“, sagt der Philosoph über Deutschland und Russland. Der Kriegsreporter antwortet: Kriege werden um mehr geführt als um Beute. Wer hat die Forschung auf seiner Seite?
+
+> **29.12.** — [[Zeitgeist/rp26 — Wer arm ist, soll traurig schauen|re:publica 26 — Wer arm ist, soll traurig schauen]]
+>
+> Wer von Armut erzählt, soll sich traurig auf eine Schaukel setzen. Ein Panel über Klassismus fragt, was Menschen preisgeben müssen, damit man ihnen glaubt.
+
+> **29.12.** — [[Zeitgeist/Nico Semsrott — Bruessel sehen und sterben|Nico Semsrott — Brüssel sehen und sterben]]
+>
+> Regeln, die niemand kontrolliert, ändern wenig. Nico Semsrott erzählt nach fünf Jahren im EU-Parlament, warum, und führt sich am Ende selbst als Beweis vor.
+
+> **29.12.** — [[Zeitgeist/Ardalan Ibrahim — Die Partei fuer Losdemokratie|Ardalan Ibrahim — Die Partei für Losdemokratie]]
+>
+> Ein Parteigründer will die Macht dem Los anvertrauen. Dass sich auch Reichtum gerechter verteilen lässt, glaubt er nicht. Vier Stunden Jung & Naiv über Aristokratie, Hinterzimmer und eine Demokratie, die es seiner Meinung nach nie gab.
+
+> **29.12.** — [[Zeitgeist/Mark Benecke — Umwelt-Messungen Sommer 2026|Mark Benecke — Die neuen Umwelt-Messungen für Sommer 2026]]
+>
+> Eine Kurve von 1975, ein einzelner Käfer in Berlin und ein Sommer, der vieles bestätigte: was Mark Benecke im Mai 2026 zeigte, was daran trägt und wo er zu weit geht.
+
+> → *84 weitere in* [[Zeitgeist]]
+
 ### Geistesblitz
 
 > **30.12.** — [[Geistesblitz/Maren Urner — Radikal hoffnungsvoll|Maren Urner — Radikal hoffnungsvoll: Denn unser Hirn gibt niemals auf]]
@@ -99,30 +123,6 @@ Die Gedankenwelten (luc)
 > **30.12.** — [[GoodNews/Good News - Gute Nachrichten September 2026|Good News — Gute Nachrichten September 2026]]
 >
 > Milliarden gepflanzte Bäume, und wie viele stehen noch? Elf gute Meldungen, die meisten davon langsame Kurven, und eine Frage, die ausgerechnet die Werbung stellt.
-
-### Zeitgeist
-
-> **29.12.** — [[Zeitgeist/rp26 — Wer arm ist, soll traurig schauen|re:publica 26 — Wer arm ist, soll traurig schauen]]
->
-> Wer von Armut erzählt, soll sich traurig auf eine Schaukel setzen. Ein Panel über Klassismus fragt, was Menschen preisgeben müssen, damit man ihnen glaubt.
-
-> **29.12.** — [[Zeitgeist/Nico Semsrott — Bruessel sehen und sterben|Nico Semsrott — Brüssel sehen und sterben]]
->
-> Regeln, die niemand kontrolliert, ändern wenig. Nico Semsrott erzählt nach fünf Jahren im EU-Parlament, warum, und führt sich am Ende selbst als Beweis vor.
-
-> **29.12.** — [[Zeitgeist/Ardalan Ibrahim — Die Partei fuer Losdemokratie|Ardalan Ibrahim — Die Partei für Losdemokratie]]
->
-> Ein Parteigründer will die Macht dem Los anvertrauen. Dass sich auch Reichtum gerechter verteilen lässt, glaubt er nicht. Vier Stunden Jung & Naiv über Aristokratie, Hinterzimmer und eine Demokratie, die es seiner Meinung nach nie gab.
-
-> **29.12.** — [[Zeitgeist/Mark Benecke — Umwelt-Messungen Sommer 2026|Mark Benecke — Die neuen Umwelt-Messungen für Sommer 2026]]
->
-> Eine Kurve von 1975, ein einzelner Käfer in Berlin und ein Sommer, der vieles bestätigte: was Mark Benecke im Mai 2026 zeigte, was daran trägt und wo er zu weit geht.
-
-> **29.12.** — [[Zeitgeist/Joerg Wimalasena — Die Undemokraten|Jörg Wimalasena — Die Undemokraten]]
->
-> Eine Partei der Arbeiter lernt, bei den Reichen zu Abend zu essen. Jörg Wimalasena erzählt Trumps Aufstieg als Geschichte seiner Gegner.
-
-> → *83 weitere in* [[Zeitgeist]]
 
 ### Denker
 

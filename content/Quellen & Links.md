@@ -3640,9 +3640,10 @@ tags:
 |---|---|
 | **Video** | [Hat er das WIRKLICH gesagt? Kriegsreporter reagiert auf Richard David Precht](https://www.youtube.com/watch?v=ecG_GxYxPq4) |
 | **Primärquelle** | [Schlittern wir in den Dritten Weltkrieg? — Richard David Precht im Spitzengespräch](https://www.youtube.com/watch?v=tRuCpUKNewg) (DER SPIEGEL, Markus Feldenkirchen, 09.04.2025; Passage 13:49–16:24) |
-| **Precht seither** | [Star-Philosoph vs. Kriegsreporter streiten über Russland und Ukraine](https://www.youtube.com/watch?v=LhpNvfHolMU) (Ronzheimer, 24.10.2026) |
-| **DenkerVita** | [[DenkerVita/Richard David Precht]] |
-| **Notiz** | [[Konstantin Flemig — Reaktion auf Precht, Russland und die Grenzen der Expertise]] |
+| **Precht seither** | [Star-Philosoph vs. Kriegsreporter streiten über Russland und Ukraine](https://www.youtube.com/watch?v=LhpNvfHolMU) (Ronzheimer, 24.10.2026) · [Zwischen den Zeilen](https://www.youtube.com/watch?v=tEgY5HoW9Pw) (Bettina Böttinger, 10.11.2026) |
+| **Flemig seither** | [„Unfassbarer BULLSH\*T!“](https://www.youtube.com/watch?v=wCUqevPGFuE) (zweite Antwort, 26.11.2026) · [SO könnte Russlands Angriff auf die NATO aussehen](https://www.youtube.com/watch?v=GrNLNSRlHTM) (11.10.2026) |
+| **DenkerVita** | [[DenkerVita/Konstantin Flemig]] · [[DenkerVita/Richard David Precht]] |
+| **Notiz** | [[Konstantin Flemig — Reaktion auf Precht, Russland und die Grenzen der Expertise]] (modernisiert 30.12.2026) |
 | **Transkript** | `Gedankenwelten/Transkripte/Flemig_Precht_Reaktion_Transkript.txt` |
 | **Transkripte Original** | `Gedankenwelten/Transkripte/Precht_Spitzengespraech_Transkript.txt` · `Gedankenwelten/Transkripte/Precht_Ronzheimer_Transkript.txt` |
 

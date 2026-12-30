@@ -344,7 +344,7 @@ Theveßen gründet sein Handwerk auf Thukydides: Der erste Satz meldet, der zwei
 
 ### → [[Zeitgeist/Konstantin Flemig — Reaktion auf Precht, Russland und die Grenzen der Expertise|Konstantin Flemig — Reaktion auf Precht, Russland und die Grenzen der Expertise]]
 
-Die Note fragt, wann man eine Aussage als Vermutung kennzeichnen muss, statt zu zählen, wer recht hat — und der Presseclub führt beide Antworten in einer Sendung vor. Gurkovs Nord-Stream-These trägt, weil er sie selbst als These markiert („das will ich einfach mal so in den Raum stellen"); Diehls Widerspruch trägt, weil er dahinter eine Aktenlage legt statt eines Siegels. Und Prechts „in Deutschland gibt es nichts zu holen" ist die Gegenthese, an der sich Leipzig misst: Die Drohne lag zwischen Frachtmaschinen, die Munition in die Ukraine fliegen — es gab sehr wohl etwas zu holen, nur nicht das, was Precht sich unter Beute vorstellte.
+Die Note fragt, wer über Krieg reden darf und ob er dazusagt, was er weiß und was er vermutet. Der Presseclub führt beides in einer Sendung vor. Gurkovs Nord-Stream-These trägt, weil er sie selbst als These markiert („das will ich einfach mal so in den Raum stellen"); Diehls Widerspruch trägt, weil er dahinter eine Aktenlage legt statt eines Siegels. Und Prechts „in Deutschland gibt es nichts zu holen" ist die Gegenthese, an der sich Leipzig misst: Die Drohne lag zwischen Frachtmaschinen, die Munition in die Ukraine fliegen — es gab sehr wohl etwas zu holen, nur nicht das, was Precht sich unter Beute vorstellte.
 
 ### → [[Zeitgeist/Martin Sonneborn — Endloser Krieg|Martin Sonneborn — Endloser Krieg]]
 

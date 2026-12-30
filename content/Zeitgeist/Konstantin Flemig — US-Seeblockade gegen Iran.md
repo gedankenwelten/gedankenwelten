@@ -21,7 +21,7 @@ aliases:
 Quelle: [US-Seeblockade gegen Iran könnte extrem eskalieren...](https://www.youtube.com/watch?v=xoSyAJUoOU4)
 
 > [!info] Wer spricht?
-> **Konstantin Flemig** (geb. 1988, Böblingen) — deutscher Kriegsreporter, Dokumentarfilmer und Buchautor. Ausbildung an der Deutschen Journalistenschule München und der Filmakademie Baden-Württemberg; Mitglied der Rogue Film School (Werner Herzog). Co-Gründer und Host von *CRISIS – Hinter der Front* (funk/ARD/ZDF, 2022–2024), seit 2024 unabhängig tätig. YouTube-Kanal mit ca. 220.000 Abonnenten. Berichtete u.a. aus Kramatorsk, Donezk und über die Butscha-Kriegsverbrechen (2022). Buch: *Freiheit unter Feuer* (Heyne Verlag, April 2026). Politisch überparteilich-faktenjournalistisch.
+> **Konstantin Flemig** (geb. 1988, Böblingen) — deutscher Kriegsreporter, Dokumentarfilmer und Buchautor. Ausbildung an der Deutschen Journalistenschule München und der Filmakademie Baden-Württemberg. Co-Gründer und Host von *CRISIS – Hinter der Front* (funk; er selbst 2022 bis Anfang 2024), seit 2024 unabhängig tätig. YouTube-Kanal mit 288.000 Abonnenten (Stand Dezember 2026). Berichtete u.a. aus Kramatorsk und über die Butscha-Kriegsverbrechen (2022). Buch: *Freiheit unter Feuer* (Ludwig, April 2026). Politisch überparteilich-faktenjournalistisch.
 
 ---
 

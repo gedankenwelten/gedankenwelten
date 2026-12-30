@@ -240,7 +240,7 @@ Verb-Denken als Praxis hat denselben Charakter wie Gravitation: kein Programm, k
 Der Leuchtturm ist selbst ein Verb-Projekt: nicht „wir sind Aufklärer", sondern *wir klären auf* — immer noch, nicht fertig.
 
 ### → [[Zeitgeist/Konstantin Flemig — Reaktion auf Precht, Russland und die Grenzen der Expertise|Konstantin Flemig — Reaktion auf Precht]]
-Der Fall in der Praxis: Flemig entlarvt Prechts Begriffsmacht („nichts zu holen"), kippt aber selbst in die Allzuständigkeit, die er kritisiert — die Haltung des Lernenden als Gegengift gegen beide.
+Ein Fall aus der Praxis: Prechts „Es gibt hier nichts zu holen“ wird zum Schlagwort, das weiterwandert, als Clip und ohne die Sätze, die es einschränken. Flemig widerspricht dem Schlagwort, das ganze Gespräch dahinter zeigt er nicht.
 
 ### → [[Panorama/Gekaperte Zeichen|Gekaperte Zeichen]]
 Derselbe Vorgang eine Schicht tiefer: Begriffshoheit für Gesten und Symbole. Gegen die Umdeutung eines Zeichens hilft kein Gegenargument — man kann es nur weiter benutzen oder hergeben.

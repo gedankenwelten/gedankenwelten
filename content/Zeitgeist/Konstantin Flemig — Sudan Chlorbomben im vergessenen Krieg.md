@@ -37,7 +37,7 @@ aliases:
 Quelle: [Schlimmster Bürgerkrieg der Welt – jetzt mit MASSENVERNICHTUNGSWAFFEN!](https://www.youtube.com/watch?v=0-EV7XRWuZI) — Konstantin Flemig, veröffentlicht 13.09.2026
 
 > [!info] Wer spricht?
-> **Konstantin Flemig** (geb. 1988, Böblingen) — deutscher Kriegsreporter, Dokumentarfilmer und Buchautor. Ausbildung an der Deutschen Journalistenschule München und der Filmakademie Baden-Württemberg; Mitglied der Rogue Film School (Werner Herzog). Co-Gründer und Host von *CRISIS – Hinter der Front* (funk/ARD/ZDF, 2022–2024), seit 2024 unabhängig. YouTube-Kanal „Konstantin Flemig – Kriegsreporter". Buch: *Freiheit unter Feuer* (Heyne). Dozent für Kriegs- und Krisenjournalismus an der Deutschen Journalistenschule.
+> **Konstantin Flemig** (geb. 1988, Böblingen) — deutscher Kriegsreporter, Dokumentarfilmer und Buchautor. Ausbildung an der Deutschen Journalistenschule München und der Filmakademie Baden-Württemberg. Co-Gründer und Host von *CRISIS – Hinter der Front* (funk; er selbst 2022 bis Anfang 2024), seit 2024 unabhängig. YouTube-Kanal „Konstantin Flemig – Kriegsreporter". Buch: *Freiheit unter Feuer* (Ludwig, 2026). Dozent für Kriegs- und Krisenjournalismus an der Deutschen Journalistenschule.
 >
 > → [[DenkerVita/Konstantin Flemig|DenkerVita]]
 

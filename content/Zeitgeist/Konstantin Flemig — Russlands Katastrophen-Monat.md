@@ -35,7 +35,7 @@ aliases:
 Quelle: [Russland erlebt gerade MEHRERE Katastrophen hintereinander!](https://www.youtube.com/watch?v=8oPpE3YLLm0)
 
 > [!info] Wer spricht?
-> **Konstantin Flemig** (geb. 1988, Böblingen) — deutscher Kriegsreporter, Dokumentarfilmer und Buchautor. Ausbildung an der Deutschen Journalistenschule München und der Filmakademie Baden-Württemberg; Mitglied der Rogue Film School (Werner Herzog). Co-Gründer und Host von *CRISIS – Hinter der Front* (funk/ARD/ZDF, 2022–2024), seit 2024 unabhängig tätig. YouTube-Kanal „Konstantin Flemig – Kriegsreporter" mit ca. 220.000 Abonnenten. War selbst mehrfach in Kramatorsk und Donezk vor Ort. Buch: *Freiheit unter Feuer* (Heyne Verlag). Politisch überparteilich-faktenjournalistisch; pro-ukrainische Perspektive durch Vor-Ort-Berichterstattung, kein Aktivist.
+> **Konstantin Flemig** (geb. 1988, Böblingen) — deutscher Kriegsreporter, Dokumentarfilmer und Buchautor. Ausbildung an der Deutschen Journalistenschule München und der Filmakademie Baden-Württemberg. Co-Gründer und Host von *CRISIS – Hinter der Front* (funk; er selbst 2022 bis Anfang 2024), seit 2024 unabhängig tätig. YouTube-Kanal „Konstantin Flemig – Kriegsreporter" mit 288.000 Abonnenten (Stand Dezember 2026). War selbst mehrfach in Kramatorsk und den Nachbarstädten. Buch: *Freiheit unter Feuer* (Ludwig, 2026). Politisch überparteilich-faktenjournalistisch; pro-ukrainische Perspektive durch Vor-Ort-Berichterstattung, kein Aktivist.
 >
 > → [[DenkerVita/Konstantin Flemig|DenkerVita]]
 
@@ -189,7 +189,7 @@ Dieselbe Diagnose zweieinhalb Monate später, aus dem Mund von Katrin Eigendorf 
 Die direkte Vorgeschichte derselben Stimme: Dort die ukrainischen Geländegewinne und Putin „unter Druck" im April, hier zwei Monate später die Verdichtung auf die Heimatfront — Drohnen über Moskau, Benzinrationierung, Krim abgeschnürt. Zusammen lesen sich die beiden Notes als Flemigs These einer fortschreitenden Erosion: erst die Front, dann das Hinterland.
 
 ### → [[Zeitgeist/Konstantin Flemig — Reaktion auf Precht, Russland und die Grenzen der Expertise]]
-Der argumentative Gegenpol im eigenen Werk: Gegen Precht behauptet Flemig, der Koloss sei brüchiger als sein Mythos — der Katastrophen-Monat liefert dafür die empirische Munition (Ölverarbeitung auf Tiefstand seit 2009, Armee jenseits ihrer Rekrutierungskapazität). Doch die Precht-Note mahnt epistemische Demut an — ein heilsamer Vorbehalt gegen die Verlockung, aus einem schlechten Monat ein Kriegsende zu lesen.
+Im selben Monat widerspricht Flemig Richard David Precht, der aus Russlands Schwäche schließt, dass nichts mehr passieren werde. Der Katastrophen-Monat zeigt die Schwäche, die Precht-Note, warum sie Flemig nicht beruhigt: Auch ein angeschlagenes Russland könne an der Ostsee prüfen, ob die NATO zusammensteht.
 
 ### → [[Zeitgeist/Konstantin Flemig — Was Moskau verschweigt: Nazis und Sowjets verbündet]]
 Beide zielen auf denselben Kern — den russischen Selbst-Mythos. Dort der historische Gründungsmythos vom alleinigen Bezwinger des Faschismus, hier der militärische Mythos der Unbesiegbarkeit. Flemigs durchgehende Stoßrichtung: Russlands Stärke ist über weite Strecken Erzählung, und der Drohnenkrieg dekonstruiert sie schneller als jede Geschichtsdebatte.

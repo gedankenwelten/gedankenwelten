@@ -504,7 +504,7 @@ Celikates teilt Steinkes Kritik an abgesagten Veranstaltungen und eingeschränkt
 
 ### → [[Konstantin Flemig — Reaktion auf Precht, Russland und die Grenzen der Expertise]]
 
-Zwei Widersprüche zu Richard David Precht: Steinke hält dessen Klage über die schwindende Meinungsfreiheit für „Weinerlichkeit“, der Kriegsreporter Flemig widerlegt ihn beim Thema Russland und fragt, wann man über etwas besser schweigen sollte.
+Zwei Widersprüche zu Richard David Precht: Steinke hält dessen Klage über die schwindende Meinungsfreiheit für „Weinerlichkeit“, der Kriegsreporter Flemig widerspricht ihm beim Thema Russland und hält ihm vor, sich nicht vorbereitet zu haben.
 
 ### → [[Zeitgeist/Claudia Wittig und Rainer Rothfuss — Frieden mit Russland ueber die Brandmauer|Claudia Wittig und Rainer Rothfuß — Frieden mit Russland über die Brandmauer]]
 
