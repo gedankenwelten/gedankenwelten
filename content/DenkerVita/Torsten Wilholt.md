@@ -127,6 +127,7 @@ Wilholt ist kein politischer Autor im Sinn einer Parteinahme, doch seine Philoso
 
 - [[DenkerVita/Alexander Bogner|Alexander Bogner]] — Bogner macht aus der Trennung von Fallibilismus und Skeptizismus eine Soziologie des Zweifels und verlangt, Wissenschaft und Politik in ihren Zuständigkeiten zu trennen, eine Grenze, die Wilholts Werturteile in der Forschung durchlässiger machen.
 - [[DenkerVita/Mai Thi Nguyen-Kim|Mai Thi Nguyen-Kim]] — Ihre erste Frage an jede Studie, wie da eigentlich gemessen wurde, ist im Alltag das, was Wilholt als Frage nach dem verlässlichen Weg zur Überzeugung lehrt, so unsere Brücke.
+- [[DenkerVita/Johannes Hübner|Johannes Hübner]] — Er erzählt die Vorgeschichte des Maßstabs, vor dem Wilholt warnt: Bei den Stoikern durfte Wissen nur heißen, was jeden Irrtum ausschließt.
 
 ---
 

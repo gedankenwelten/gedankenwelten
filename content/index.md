@@ -72,6 +72,10 @@ Die Gedankenwelten (luc)
 
 ### Geistesblitz
 
+> **30.12.** — [[Geistesblitz/Johannes Huebner — Wer nichts behauptet|Johannes Hübner — Wer nichts behauptet]]
+>
+> Nimm die Stoiker beim Wort, und du darfst kein Urteil mehr fällen. Wie Arkesilaos vor 2.300 Jahren aus der strengsten Lehre vom Wissen die Skepsis machte und trotzdem zu leben verstand.
+
 > **30.12.** — [[Geistesblitz/Maren Urner — Radikal hoffnungsvoll|Maren Urner — Radikal hoffnungsvoll: Denn unser Hirn gibt niemals auf]]
 >
 > Vor der überfluteten Straße warten die einen, die anderen denken an ein Boot. Für die Neurowissenschaftlerin Maren Urner ist Hoffnung eine Art zu denken, und man kann sie lernen.
@@ -88,11 +92,7 @@ Die Gedankenwelten (luc)
 >
 > Acht Kissen statt vier, die Matratze schwerer, der Lohn gleich. Eine ARTE-Doku fragt, wer festlegt, was Arbeit wert ist, und warum oft schlechter verdient, wer anderen nützt.
 
-> **29.12.** — [[Geistesblitz/Jacob Beautemps — Der Super-El-Nino 2026 und die Kunst der Zurueckhaltung|Der Super-El-Niño 2026 — und die Kunst der Zurückhaltung]]
->
-> Im Juli 2026 war der Super-El-Niño eine Zahl: 81 Prozent. Jacob Beautemps erklärt, wie man sie liest. Inzwischen ist er da, und man sieht, wer rechtzeitig gehandelt hat.
-
-> → *26 weitere in* [[Geistesblitz]]
+> → *27 weitere in* [[Geistesblitz]]
 
 ### Kultur
 
@@ -120,6 +120,10 @@ Die Gedankenwelten (luc)
 
 ### Panorama
 
+> **30.12.** — [[Panorama/Wie handelt eine Demokratie|Wie handelt eine Demokratie?]]
+>
+> Vom Willen zur Tat: Woran bleibt eine Demokratie hängen, wer berät und wer entscheidet, muss sie langsam sein, was kostet ein gebrochenes Versprechen, wer bewacht die Handelnden, und mit wem fängt sie nach einer Diktatur neu an? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben.
+
 > **30.12.** — [[Panorama/Wer macht die Meinung|Wer macht die Meinung?]]
 >
 > Lenkt jemand die öffentliche Meinung, oder lenkt die Routine? Sechs offene Fragen zu Redaktionen, Besitzern, Plattformen, Staaten und Unterhaltung, und dazu, wann Misstrauen gegen Medien wach hält und wann es blind macht.
@@ -128,17 +132,13 @@ Die Gedankenwelten (luc)
 >
 > Ernst Bloch nannte sie enttäuschbar, Václav Havel löste sie vom Ausgang, Mark Benecke stellt sie jedem frei. Drei offene Fragen und die Stimmen, die sich daran reiben.
 
+> **30.12.** — [[Panorama/Forschung|Forschung]]
+>
+> Wofür ist das Labor verantwortlich, wer bezahlt es, wie weit darf man ihm glauben, und was ändert die Maschine daran? Fünf offene Fragen an die Forschung und die Stimmen, die sich an ihnen reiben.
+
 > **29.12.** — [[Panorama/Wie teilt man eine endliche Welt|Wie teilt man eine endliche Welt?]]
 >
 > Wer glaubt, es reiche nicht für alle, greift zu. Am Bodensee einigten sich Fischer jedes Jahr neu, beim Ozon die ganze Welt. Offene Fragen dazu, wie man teilt, was nicht mehr wächst.
-
-> **29.12.** — [[Panorama/Wie werden gewoehnliche Menschen zu Taetern|Wie werden gewöhnliche Menschen zu Tätern?]]
->
-> Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
-
-> **29.12.** — [[Panorama/Wann darf der Staat Preise setzen|Wann darf der Staat Preise setzen?]]
->
-> Zwei Ökonominnen bauten 2022 dieselbe Gaspreisbremse und erzählen sie verschieden, als Signal und als Schutz. Drei offene Fragen: Muss der Preis in der Knappheit sprechen, wer bekommt die Entlastung, und wer verdient am Deckel?
 
 > → *30 weitere in* [[Panorama]]
 

@@ -2591,3 +2591,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Alain Supiot
 **Status:** ✓ Vollanalyse → [[DenkerVita/Alain Supiot]]
+
+## Johannes Hübner
+**Status:** ✓ Vollanalyse → [[DenkerVita/Johannes Hübner]]

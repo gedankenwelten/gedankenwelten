@@ -547,6 +547,10 @@ Billige Gnade steht dort als Beispiel für eine Großzügigkeit, die nichts kost
 
 Schlink, Sohn eines Theologen der Bekennenden Kirche, widerspricht Bonhoeffer hier, ohne ihn zu nennen: Wer es sich mit einer Entscheidung so schwer macht, wie er kann, hat seiner Verantwortung genügt und ist nicht schuldig, auch wenn er sich irrt.
 
+### → [[Geistesblitz/Johannes Huebner — Wer nichts behauptet#Das Bad und der Berg|Johannes Hübner — Wer nichts behauptet]]
+
+Die alten Skeptiker hielten ihr Urteil zurück und handelten nach dem, was sich zeigte. Für den Weg ins Bad reicht das. Ob es auch für Bonhoeffers Frage gereicht hätte, bezweifeln wir.
+
 ---
 
 ## Weiterdenken

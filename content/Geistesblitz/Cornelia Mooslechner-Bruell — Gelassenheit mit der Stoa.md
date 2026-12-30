@@ -221,6 +221,10 @@ Die Lücke, neurowissenschaftlich erzählt. Böhme nennt sie einen Raum, den wir
 
 Der Einspruch. Pieper hält den Stoikern vor, sie wollten nicht wahrhaben, wie bedürftig der Mensch ist. Wer sein Glück ganz in sich selbst sucht, gleicht für ihn einem Durstigen, der sich für den Trank hält.
 
+### → [[Geistesblitz/Johannes Huebner — Wer nichts behauptet#Die besseren Stoiker|Johannes Hübner — Wer nichts behauptet]]
+
+Die Lücke hatte schon in der Antike einen Liebhaber auf der Gegenseite. Arkesilaos leitete aus der Regel der Stoiker ab, dass man nie zustimmen darf, und ließ sie offen. Hübner nennt die Skeptiker darum „die besseren Stoiker“.
+
 ---
 
 ## Weiterdenken

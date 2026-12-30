@@ -2,7 +2,7 @@
 title: "Wie handelt eine Demokratie?"
 date: 2026-09-27
 erstellt: 2026-09-27
-aktualisiert: 2026-12-29
+aktualisiert: 2026-12-30
 description: "Vom Willen zur Tat: Woran bleibt eine Demokratie hängen, wer berät und wer entscheidet, muss sie langsam sein, was kostet ein gebrochenes Versprechen, wer bewacht die Handelnden, und mit wem fängt sie nach einer Diktatur neu an? Sechs offene Fragen und die Stimmen, die sich an ihnen reiben."
 panorama-art: wachsend
 tags:
@@ -179,6 +179,8 @@ Ein Gegenbeispiel gibt es, und es ist gemessen. Nach rund 15.000 Hitzetoten im A
 
 Wie lange Vorsorge braucht, wenn die Krise vorbei ist, zeigt der Rhein. Nach dem Niedrigwasser 2018 beschloss das Verkehrsministerium 2019 einen Aktionsplan; die Wasserstandsvorhersagen wurden besser, die zentrale Baumaßnahme, die Vertiefung der Fahrrinne am Mittelrhein, hatte im Herbst 2026 für keinen Abschnitt einen Planfeststellungsbeschluss ([WSV](https://www.abladeoptimierung-mittelrhein.wsv.de/Webs/Projektseite/Mittelrheinoptimierung/DE/01_Startseite/startseite_node.html)). Ein Gesetz, das sie beschleunigen sollte, wurde Ende 2023 aufgehoben, und das Verfahren lief wieder auf dem gewöhnlichen Weg. Als das Wasser 2026 tiefer fiel als je gemessen, stand die Branche vor derselben Lage wie 2018 (→ [[Zeitgeist/ARTE Re — Europas Fluesse ohne Wasser#Fluss, Schiene oder Straße?|ARTE Re — Europas Flüsse ohne Wasser]]).
 
+Wann weiß man genug, um zu handeln? Eine feste Zahl gibt es dafür nicht. Die Medizin rechnet es am Einzelfall aus: Wie sicher eine Diagnose sein muss, bevor man behandelt, hängt davon ab, was die Behandlung nützt und was sie anrichten kann ([Pauker & Kassirer 1980](https://doi.org/10.1056/nejm198005153022003), theoretisches Modell). Auf die Politik übertragen, das ist unsere Lesart, dürfte eine Maßnahme, die sich zurücknehmen lässt, früher beginnen als eine, die bleibt.
+
 **Die Stimmen**
 
 - **[[Herfried Münkler — Europas Platz in der neuen Weltordnung#Was folgen soll|Herfried Münkler]]:** „Jetzt wird Schnellschach gespielt“; ein Europa mit 27 Vetos ist nicht zugfähig und braucht eine Führungsgruppe.
@@ -192,8 +194,9 @@ Wie lange Vorsorge braucht, wenn die Krise vorbei ist, zeigt der Rhein. Nach dem
 - **[[Dirk Specht — Das Ende des Erdoels beginnt jetzt#Die Maschine in Peking|Dirk Specht]]:** Chinas Staat sei im Kern eine „hervorragend aufgestellte Technokratie“, die ihre Pläne übererfülle, während Deutschland sich an Ziele gewöhnt habe, „die wir alle nicht glauben“; er möge das System nicht, es sei Autokratie und könne unter Xi kippen.
 - **[Die Gleichstellungsbeauftragte der Universität Gießen](https://www.youtube.com/watch?v=FKgygB8FLF4&t=2534)** (aus dem Publikum, [▶ 42:14](https://www.youtube.com/watch?v=FKgygB8FLF4&t=2534)): Unter dem Stichwort Entbürokratisierung heißt es in Hochschule und Stadtparlament gerade, man brauche keine Gleichstellungsbeauftragten mehr, deren Aufgabe doch sei, das Grundgesetz durchzusetzen; als sie sich zu „Entdemokratisierung“ verspricht, sagt sie, das sei wohl ihre eigentliche Angst [▶ 43:44](https://www.youtube.com/watch?v=FKgygB8FLF4&t=2624).
 
-<details><summary>Weitere Stimmen (20)</summary>
+<details><summary>Weitere Stimmen (21)</summary>
 
+- **[[Geistesblitz/Johannes Huebner — Wer nichts behauptet#Wann reicht es, um zu handeln?|Karneades]]** (leitete im 2. Jahrhundert v. Chr. Platons Akademie, bei uns in der Nachbesprechung zu Johannes Hübner): Ein Eindruck wird glaubhafter, je mehr Proben er übersteht, sicher wird er nie. Wie lange man prüft, richtet sich nach der Zeit und danach, was auf dem Spiel steht.
 - **[[Zeitgeist/taz Bundestalk — 2026 in vier Thesen#Alles ändert sich, nur das System nicht|Bernd Pickert]]** (taz): *„Alles ändert sich fürchterlich rasant. Die Demokratie und ihre Parteien kommen nicht hinterher“*. Sie so zu erhalten, wie sie ist, sei zu wenig.
 - **[[Zeitgeist/taz Bundestalk — 2026 in vier Thesen#Wie düster ist das Bild, und wie düster die Lage?|Stefan Reinecke]]** (taz): Dass autoritäre Regime besser funktionieren, dafür fehle ihm der Beweis; sie lernten nicht schnell genug.
 - **[[Zeitgeist/taz Bundestalk — 2026 in vier Thesen#Hoch verloren, zum Glück|Anja Krüger]]** (taz): Dass das System bremst, sei *„eine Stärke und eine Schwäche des Systems gleichermaßen“*, im Moment eher eine Stärke; es bremse auch Linke, wenn sie regieren.
@@ -407,6 +410,7 @@ Zu Hause fragte kaum jemand. Bei der Hälfte der Deutschen wurde in der Familie 
 
 | Datum | Note | Vertieft |
 |---|---|---|
+| 30.12.2026 | [[Geistesblitz/Johannes Huebner — Wer nichts behauptet#Wann reicht es, um zu handeln?\|Johannes Hübner — Wer nichts behauptet]] | Gründlich oder schnell? Wann man genug weiß, um zu handeln: die Proben des Karneades und die Schwellen der Medizin (Pauker & Kassirer 1980) · neu Karneades als Stimme |
 | 29.12.2026 | [[KoshiPolitik — Das perfide Spiel: Schuldzuweisungen in Trumps Amerika#Hilft es, jemanden zu opfern?\|Koschi Politik — Das perfide Spiel]] | Wer bewacht die Handelnden? Nützt es, einen Minister zu opfern (Dewan & Dowding 2005, González-Bustamante 2026)? |
 | 29.12.2026 | [[Nico Semsrott — Bruessel sehen und sterben#Verändert Transparenz das Verhalten?\|Nico Semsrott — Brüssel sehen und sterben]] | Wer bewacht die Handelnden? Prüfen und Veröffentlichen sind zweierlei: Nebeneinkünfte im Bundestag stiegen nach der Offenlegung (Neisser & Wehrhöfer 2026), angekündigte Prüfungen wirken (Olken 2007); dazu in der Note Avis u. a. 2018, Djankov u. a. 2010, Szakonyi 2021 |
 | 26.12.2026 | [[Zeitgeist/MONITOR — Energiewende rückwärts? Katharina Reiche und der E.ON-Lobbyismus#Der Weg einer Idee\|MONITOR — Energiewende rückwärts?]] | Warum bleibt die Sachfrage stecken? Wie der Redispatch-Vorbehalt von einer E.ON-Tochter in einen Gesetzentwurf kam und im Bundestag wieder herausfiel · Kellner als Stimme |

@@ -556,6 +556,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## H
 
+**[[DenkerVita/Johannes Hübner|Johannes Hübner]]** — Philosophie (Metaphysik, Erkenntnistheorie, Antike), Professor in Halle; fragt, wann viele Dinge ein Ganzes bilden und wie Platons Akademie skeptisch wurde
+
 **[[DenkerVita/Katja Hoyer|Katja Hoyer]]** — Deutsch-britische Historikerin (* 1985, Guben), King’s College London; erzählt Kaiserreich, DDR und Weimar vom Alltag her, *Diesseits der Mauer* löste 2023 in Deutschland heftigen Streit aus
 
 **[[DenkerVita/Bert Hoffmann|Bert Hoffmann]]** — Politikwissenschaftler (* 1966, Berlin), GIGA Hamburg und Honorarprofessor der FU Berlin; erforscht seit den Neunzigern Kuba: warum die Revolution Fidel überlebte und wie die Ungleichheit nach Hautfarbe zurückkehrt

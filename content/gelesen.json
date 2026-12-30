@@ -5,8 +5,8 @@
  "pfade": [
   {
    "pfad": "/DenkerVita/Hans-Maggi",
-   "leser": 412,
-   "aufrufe": 460
+   "leser": 413,
+   "aufrufe": 461
   },
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
@@ -54,14 +54,14 @@
    "aufrufe": 40
   },
   {
-   "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-   "leser": 29,
-   "aufrufe": 33
-  },
-  {
    "pfad": "/DenkerVita/Albert-Moukheiber",
    "leser": 28,
    "aufrufe": 33
+  },
+  {
+   "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
+   "leser": 28,
+   "aufrufe": 32
   },
   {
    "pfad": "/Denker/Platon-Das-Höhlengleichnis",
@@ -374,11 +374,6 @@
      "aufrufe": 7
     },
     {
-     "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-     "leser": 5,
-     "aufrufe": 5
-    },
-    {
      "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
      "leser": 5,
      "aufrufe": 5
@@ -397,6 +392,11 @@
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
      "leser": 4,
      "aufrufe": 5
+    },
+    {
+     "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
+     "leser": 4,
+     "aufrufe": 4
     },
     {
      "pfad": "/Denker/Philipp-Blom-Die-Unterwerfung",
@@ -615,8 +615,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 412,
-     "aufrufe": 460
+     "leser": 413,
+     "aufrufe": 461
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -664,14 +664,14 @@
      "aufrufe": 40
     },
     {
-     "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-     "leser": 29,
-     "aufrufe": 33
-    },
-    {
      "pfad": "/DenkerVita/Albert-Moukheiber",
      "leser": 28,
      "aufrufe": 33
+    },
+    {
+     "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
+     "leser": 28,
+     "aufrufe": 32
     },
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
@@ -925,8 +925,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 544,
-     "aufrufe": 604
+     "leser": 545,
+     "aufrufe": 605
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1230,8 +1230,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 544,
-     "aufrufe": 604
+     "leser": 545,
+     "aufrufe": 605
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1530,8 +1530,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 345,
-     "aufrufe": 345
+     "leser": 346,
+     "aufrufe": 346
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -1580,8 +1580,8 @@
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
-     "leser": 21,
-     "aufrufe": 21
+     "leser": 20,
+     "aufrufe": 20
     },
     {
      "pfad": "/DenkerVita/Jan-Keno-Janssen",

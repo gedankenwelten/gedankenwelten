@@ -202,3 +202,7 @@ Anke Graneß fragt, ob Descartes' Substanz, die keines anderen Dinges bedarf, ei
 
 Spinoza streicht Descartes' Zweiteilung: Körper und Geist sind dasselbe, einmal als Ding und einmal als Gedanke betrachtet. Die Frage, wie der Geist den Beinen Bescheid gibt, stellt sich damit nicht mehr.
 
+### → [[Geistesblitz/Johannes Huebner — Wer nichts behauptet#Der Zwilling|Johannes Hübner — Wer nichts behauptet]]
+
+Der böse Geist hat Vorfahren. Schon Arkesilaos fragte, ob nicht jede wahre Vorstellung einen falschen Zwilling haben könnte. Er zog daraus den Schluss, nie zuzustimmen; Descartes zweifelte weiter, bis etwas standhielt.
+

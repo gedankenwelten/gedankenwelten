@@ -6,6 +6,18 @@ tags:
   - links
 ---
 
+## Johannes Hübner — Wissen und Zweifel
+
+| | |
+|---|---|
+| **Vortrag** | [Wissen und Zweifel. Der Weg zur Skepsis in der Antike](https://www.youtube.com/watch?v=RKW0V0mDGWU) (Universität Stuttgart, 14.06.2022, 78 Min.) |
+| **Alte Texte** | Cicero, *Academica* [1](https://www.thelatinlibrary.com/cicero/acad.shtml) und [2](https://la.wikisource.org/wiki/Academica_Priora) · Diogenes Laertios [IV](https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_IV) und [IX](https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_IX) · [Sextus Empiricus, *Grundriss* I](https://www.gutenberg.org/ebooks/17556) · [Dīgha Nikāya 1](https://suttacentral.net/dn1/en/sujato) |
+| **Zum Weiterlesen** | [Hübner 2019, „Antike“](https://doi.org/10.1007/978-3-476-04632-1_2) · Stanford Encyclopedia: [Arcesilaus](https://plato.stanford.edu/entries/arcesilaus/), [Carneades](https://plato.stanford.edu/entries/carneades/), [Pyrrho](https://plato.stanford.edu/entries/pyrrho/) |
+| **Handeln und Ungewissheit** | [Pauker & Kassirer 1980](https://doi.org/10.1056/nejm198005153022003) · [Friedman u. a. 2018](https://doi.org/10.1093/isq/sqx078) · [de Berker u. a. 2016](https://doi.org/10.1038/ncomms10996) · [McEvoy u. a. 2019](https://doi.org/10.1016/j.cpr.2019.101778) |
+| **Notiz** | [[Geistesblitz/Johannes Huebner — Wer nichts behauptet]] |
+| **Vita** | [[DenkerVita/Johannes Hübner]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Huebner_Skepsis_RKW0V0mDGWU_Transkript.txt` (Whisper daneben) |
+
 ## John Maynard Keynes — Das Alte loswerden
 
 | | |

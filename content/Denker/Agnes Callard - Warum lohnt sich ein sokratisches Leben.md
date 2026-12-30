@@ -295,6 +295,10 @@ Der Hirnforscher Henning Beck hält menschliche Gespräche für anstrengend, „
 
 Ein halbes Jahr später spielt Barbara Bleisch ihrem Gast eine Stelle aus diesem Gespräch vor. Safranski stimmt halb zu: Andere brauche man auch, aber schon im Denken selbst finde ein Gespräch statt.
 
+### → [[Geistesblitz/Johannes Huebner — Wer nichts behauptet#Sokrates beim Wort genommen|Johannes Hübner — Wer nichts behauptet]]
+
+Der Widerspruch aus Platons eigener Schule. Callard hört im Nichtwissen des Sokrates einen Antrieb, Arkesilaos hörte darin die Aufforderung, sich des Urteils zu enthalten. Beide berufen sich auf denselben Mann.
+
 ---
 
 ## Weiterdenken

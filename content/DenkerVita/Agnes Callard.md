@@ -68,6 +68,7 @@ Callard ist keine politische Denkerin im Parteisinn — sie versteht sich als *p
 - **Platon & Sokrates** ([[Denker/Walther Ziegler — Platon in 60 Minuten|Walther Ziegler — Platon in 60 Minuten]]) — die Werkquelle: Anamnesis, Hebammenkunst, Symposion.
 
 - [[DenkerVita/Shawn Wilson|Shawn Wilson]] — Auch der Cree-Forscher setzt auf das Gespräch: In mündlicher Überlieferung löst die direkte Beziehung das Problem des anonymen Lesers, und wer erkennt, schuldet allen Beziehungen Rechenschaft, aus denen Wissen entsteht. Callard begründet das gemeinsame Prüfen anders, aus dem sokratischen Gespräch, das kein Wettstreit ist (unsere Gegenüberstellung).
+- [[DenkerVita/Johannes Hübner|Johannes Hübner]] — Auch er glaubt, dass Sokrates sein Nichtwissen ernst meinte. Er erzählt, wie Platons Schule daraus die Skepsis machte, die Callard gerade nicht darin findet.
 
 ## Gedankenwelten-Notes
 

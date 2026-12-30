@@ -126,6 +126,7 @@ In der Verteilungsfrage nennt er den „Klassenkampf“ beim Namen, „nicht, we
 
 - [[DenkerVita/Yasuo Deguchi|Yasuo Deguchi]] — Mit ihm schrieb Gabriel 2025 ein Buch über neuen moralischen Realismus und den WE-turn; Gabriel berät sein Institut in Kyoto.
 - **[[DenkerVita/John-Dylan Haynes|John-Dylan Haynes]]** — Auch er verteidigt den freien Willen, aber mit dem Satz, den Gabriels Buchtitel bestreitet: „Ich bin ja dieses Gehirn.“ Die Gegenüberstellung ist unsere.
+- [[DenkerVita/Johannes Hübner|Johannes Hübner]] — Der Hallenser Philosoph schrieb 2015 im *Philosophischen Jahrbuch* Anmerkungen zu Gabriels ontologischen Thesen ([Hübner 2015](https://doi.org/10.5771/0031-8183-2015-2-522), Aufsatz). Über die antike Skepsis haben beide gearbeitet.
 
 ---
 

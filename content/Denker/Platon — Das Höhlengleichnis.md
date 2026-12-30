@@ -276,6 +276,7 @@ Alle Übersetzungen sind gemeinfrei.
 - [[David Chalmers — Das Hard Problem des Bewusstseins]] — Die Neurowissenschaft kartiert Schatten (Korrelate) — Chalmers will wissen, was das Feuer anzündet. Hawkings „fire into the equations" ist die moderne Version von Platons Sonnen-Gleichnis: Was *ist* die Realität hinter den Erscheinungen?
 - [[Josef Pieper — Glueck im Schauen|Josef Pieper — Glück im Schauen]] — Pieper folgt dem Aufstieg des *Symposion* und findet das Glück im Schauen. Den Rückweg in die Höhle, den Platon hier verlangt, geht er in seinem Vortrag nicht mit.
 - [[Silke Leopold — Bachs Weihnachtsoratorium#Und sie fürchteten sich sehr|Silke Leopold — Bachs Weihnachtsoratorium]] — Noch jemand, dem das Licht zuerst Angst macht. Die Musikwissenschaftlerin Silke Leopold zeigt, wie Bach das Erschrecken der Hirten vertont. Sie müssen nirgends hinaufsteigen, das Licht kommt zu ihnen aufs Feld.
+- [[Geistesblitz/Johannes Huebner — Wer nichts behauptet#Sokrates beim Wort genommen|Johannes Hübner — Wer nichts behauptet]] — Gut hundert Jahre nach der *Politeia* leitete Arkesilaos Platons Schule und enthielt sich jedes Urteils. Er hielt das für Treue: Platon trete in seinen Dialogen nie selbst auf und zeige Diskussionen statt einer Lehre.
 
 ---
 

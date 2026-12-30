@@ -94,6 +94,7 @@ Descartes selbst war kein politischer Denker — aber sein Werk hat enorme polit
 
 - [[DenkerVita/Carl Mika|Carl Mika]] — Der Māori-Philosoph nennt die Zerstückelung, die Trennung aller Dinge voneinander, die Grundform der Kolonisierung, ein Gegenpol zu Descartes' Regel, jede Frage in möglichst viele Teile zu zerlegen (unsere Einordnung).
 - [[DenkerVita/Anke Graness|Anke Graneß]] — Die Hildesheimer Philosophin fragt, ob Descartes' Substanz, die zu ihrer Existenz keines anderen Dinges bedarf, eher eine europäische Sonderposition ist als ein universeller Standard ([[Geistesblitz/Anke Graness — Denken in Beziehungen|Denken in Beziehungen]]).
+- [[DenkerVita/Johannes Hübner|Johannes Hübner]] — Er führt die Bauart des cartesischen Zweifels auf Platons Akademie zurück, wo man schon überlegte, ob ein Gott uns falsche Vorstellungen eingeben könnte.
 
 ---
 

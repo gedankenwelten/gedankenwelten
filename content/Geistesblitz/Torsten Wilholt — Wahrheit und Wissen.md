@@ -306,6 +306,10 @@ Friedman nennt den Zweifel fast gleichbedeutend mit der Neugier, die Moderatorin
 
 Wilholt trennt Quellen, aus denen Wissen entspringt, von solchen, die es nur weitergeben. Ein Sprachmodell, das an den Texten anderer Modelle lernt, ist Weitergabe ohne Ursprung. Die Anwendung auf die KI ist unsere.
 
+### → [[Geistesblitz/Johannes Huebner — Wer nichts behauptet#Eine Faust und die Hand darum|Johannes Hübner — Wer nichts behauptet]]
+
+Hier sieht man, was geschieht, wenn eine Schule Wissen nur als Gewissheit gelten lässt. Die Stoiker hängten das Maß so hoch, dass Arkesilaos ihnen vorrechnen konnte, niemand erreiche es. Dass Wilholts Unterscheidung den Streit entschärft, ist unsere Lesart.
+
 ---
 
 ## Weiterdenken

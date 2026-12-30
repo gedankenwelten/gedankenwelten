@@ -152,6 +152,10 @@ Upekkhā ist die Haltung der ganzen Praxis. [[Vipassana — Vedana|Vedanā]] wir
 
 Spinoza kommt auf einem anderen Weg beim Gleichmut an. Wer sich von einem Affekt eine klare Idee bildet, ist ihm nicht mehr ausgeliefert, und was sich nicht vermeiden ließ, trägt er gelassen, wenn er das Seine getan hat. Er setzt beim Begriff an, Goenka bei der Empfindung. Die Gegenüberstellung ist unsere.
 
+### → [[Geistesblitz/Johannes Huebner — Wer nichts behauptet#Wer noch prüft|Johannes Hübner — Wer nichts behauptet]]
+
+Auch wer kein Urteil fällt, kann ein Sehender oder ein Blinder sein. Bei den alten Skeptikern kam erst das Prüfen, mit Gründen und Gegengründen, und dann die Enthaltung. Den Vergleich ziehen wir.
+
 ---
 
 ## Weiterdenken

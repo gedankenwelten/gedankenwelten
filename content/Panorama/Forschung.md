@@ -2,7 +2,7 @@
 title: "Forschung"
 date: 2026-09-28
 erstellt: 2026-09-28
-aktualisiert: 2026-12-27
+aktualisiert: 2026-12-30
 description: "Wofür ist das Labor verantwortlich, wer bezahlt es, wie weit darf man ihm glauben, und was ändert die Maschine daran? Fünf offene Fragen an die Forschung und die Stimmen, die sich an ihnen reiben."
 panorama-art: wachsend
 tags:
@@ -168,8 +168,9 @@ Manchmal irrt nicht eine Studie, sondern ein ganzes Fach, und auch die Korrektur
 - **[[Geistesblitz/Harald Lesch und Michel Friedman — Angst vor dem Wissen#Autorität auf Zeit|Michel Friedman]]:** Im selben Gespräch: Wissenschaftliche Autorität gilt nur, solange jemand bereit ist, sie *„temporär zu leben“*. Wer in der Pandemie nur Ausrufezeichen lieferte, habe ihr geschadet.
 - **[[Zeitgeist/Leopoldina — Was nach der Infektion bleibt#Das Magengeschwür aus der Vorlesung|Norbert Suttorp]]:** In der Vorlesung lernte er das Magengeschwür als seelische Krankheit kennen, heute behandelt man es mit Antibiotika. Bei Long Covid sagt er offen, was er nicht weiß, und verlangt Zeit, es herauszufinden.
 
-<details><summary>Weitere Stimmen (14)</summary>
+<details><summary>Weitere Stimmen (15)</summary>
 
+- **[[Geistesblitz/Johannes Huebner — Wer nichts behauptet#Wer noch prüft|Johannes Hübner]]** (Philosoph): Auch wer etwas in Frage stellt, hat eine „Bringschuld“ und muss sagen können, was dagegen spricht. „Zweifel ins Blaue hinein ist gar kein Zweifel“.
 - **[[Uwe Krueger — Netzwerke der Meinungsmacht#Eine Vertrauenskrise ohne klaren Vertrauensverlust|Uwe Krüger]]:** Dasselbe Muster bei den Medien: In den Langzeitdaten kein klarer Vertrauensverlust, aber jeder Fünfte glaubt, Politik und Medien manipulierten gemeinsam.
 - **[[Hoerren und Sorg — Die Insekten verschwinden#Kritik oder Agitation|Martin Sorg]]:** Kritik hat einen Datenbezug; wer gemessenen Daten etwas anderes zuschreibt, als sie zeigen, betreibt Agitation.
 - **[[Alles wird Strom — Warum Millionen Energiewende-Mythen glauben#Warum Millionen es glauben|Robin Schmid und Felix Goldbach]]:** Niemand, der Mythen teilt, ist doof, die Umgebung ist fies; die Taktik war nie, vom Gegenteil zu überzeugen, sondern Zweifel zu säen.
@@ -267,6 +268,7 @@ Dass das Genie ein Team ist, wusste schon die Wissenschaftssoziologie der 1960er
 
 | Datum | Note | Vertieft |
 |---|---|---|
+| 30.12.2026 | [[Geistesblitz/Johannes Huebner — Wer nichts behauptet#Zweifel, der sucht, und Zweifel, der verkauft wird\|Johannes Hübner — Wer nichts behauptet]] | Wie viel darf man der Wissenschaft glauben? Woran man suchenden von verkauftem Zweifel unterscheidet (Brown & Williamson 1969, Hübners „Bringschuld“) · neu Johannes Hübner als Stimme |
 | 27.12.2026 | [[Wolfram Eilenberger — Die größte Lüge der Philosophie#Dreht sich das Fach um sich selbst?\|Wolfram Eilenberger — Die größte Lüge der Philosophie]] | Braucht Wissen Grenzgänger? Wie abgeschieden die Philosophie zitiert (Chi & Conix 2022) · neu Wolfram Eilenberger und Hans Rott als Stimmen |
 | 26.12.2026 | [[Leonardo da Vinci — Schueler der Erfahrung#Was nützt eine Entdeckung, von der niemand erfährt?\|Leonardo da Vinci — Schüler der Erfahrung]] | Braucht Wissen Grenzgänger? Was aus Wissen wird, das im Heft bleibt: Faksimiles erst ab 1898, Vesalius 1543, Bellhouse & Talbot 1969, Merton 1961 |
 | 26.12.2026 | [[Zeitgeist/ARTE — Chronisch krank, chronisch ignoriert#Warum manche Krankheiten so wenig Geld bekommen\|ARTE — Chronisch krank, chronisch ignoriert]] | Wer bezahlt die Forschung? Geld und Krankheitslast (Gillum u. a. 2011, Mirin u. a. 2020, Mirin 2021), Patientengruppen als Treiber (Best 2012) · neu Afschin Gandjour als Stimme |
