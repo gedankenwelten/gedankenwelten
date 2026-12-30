@@ -74,6 +74,7 @@ Am Ende der ersten Studie stehen 17 Regeln. Diesen Katalog halte er auf seinem K
 
 ## Empfehlenswerte Videos & Vorträge
 
+- [Breaking Lab auf YouTube](https://www.youtube.com/c/BreakingLab) — der Kanal, zweimal in der Woche
 - [Dankesvortrag bei der Deutschen Physikalischen Gesellschaft](https://www.youtube.com/watch?v=FdPe0pNpGCI&t=740) (November 2024) — seine Regeln für das Erklären, in einer halben Stunde vorgeführt
 - [Zu Gast bei Tim Gabel](https://www.youtube.com/watch?v=8Xq2ucdHcgU) (erschienen Ende Dezember 2026, aufgenommen im November) — drei Stunden, das ausführlichste Gespräch, das wir kennen
 - [Zu Gast bei SPRIND](https://www.youtube.com/watch?v=xho73leAIFo) (März 2026) — über den Kanal, KI und Bildschirmzeit
