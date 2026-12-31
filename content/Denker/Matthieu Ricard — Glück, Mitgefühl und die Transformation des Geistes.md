@@ -541,7 +541,7 @@ Der Dalai Lama, Ricards Lehrer im Geist, gibt dem Mitgefühlstraining seinen pol
 **Panorama-Synthese:**
 - [[Autoritaerer Internationalismus]] — Ricards Warnung (*„ein achtsamer Söldner tötet alle"*) als Korrektiv: Achtsamkeit ohne ethische Ausrichtung ist keine Lösung. Und ein Hoffnungszeichen: Schon zwei Wochen Mitgefühlsübung machten Menschen in einem Experiment aus Davidsons Labor hilfsbereiter (Weng 2013).
 - [[Adriaan van Wagensveld — Weniger Drama Vipassana ins Handeln]] — Beide fordern: Kontemplation muss in Handeln münden, Mitgefühl ist keine passive Empfindung
-- [[Rebecca Boehme — So trickst du dein Gehirn aus]] — Böhme liefert den neurowissenschaftlichen Mechanismus für Ricards Praxis: Meditation trainiert den Präfrontalkortex, den „Raum zwischen Reiz und Reaktion" zu schaffen. Ihre McMindfulness-Kritik deckt sich mit Ricards Betonung langfristiger Übung statt Quick-Fix-Achtsamkeit.
+- [[Rebecca Boehme — So trickst du dein Gehirn aus]] — Den „Raum zwischen Reiz und Reaktion" könne man gut mit Meditation üben, sagt die Neurowissenschaftlerin Böhme. Gert Scobel kritisiert im selben Gespräch die „McMindfulness" der schnellen Häppchen; das passt zu Ricards Betonung langfristiger Übung.
 
 ### → [[Zeitgeist/Inon und Abu Sarah - The Future is Peace|Maoz Inon & Aziz Abu Sarah — The Future is Peace]]
 

@@ -72,7 +72,7 @@ Die EPÆG-Gruppe, die er leitet, ist ein weltweites Netzwerk von Forschenden zur
 Moukheiber und Carbon teilen die Grundthese: Das Gehirn empfängt die Welt nicht, es baut sie — aus Erwartung, Erfahrung und Sinnesdaten. Moukheiber betont die kognitiven Verzerrungen und den Selbstbetrug, Carbon die Ästhetik und die Adaptation; zusammen ergeben sie ein doppeltes Porträt eines Organs, das lieber ein stimmiges Modell erzeugt als ein wahres Bild.
 
 ### → [[DenkerVita/Rebecca Boehme|Rebecca Böhme]]
-Hier reibt sich etwas produktiv: Beide gehen vom konstruierenden Gehirn aus, aber Böhme lehnt Carbons starke „Halluzinations"-Lesart ab — für sie bleibt die Wahrnehmung an reale Signale des Körpers gebunden. Der Streit markiert die Grenze des Konstruktivismus: Wie frei erfindet das Gehirn wirklich, und wo zieht der Leib es zur Ordnung?
+Hier reibt sich etwas produktiv: Beide gehen vom konstruierenden Gehirn aus, aber Böhme lehnt die Lesart ab, Wahrnehmung sei eine Halluzination — für sie sind unsere Sinne mit einer wirklichen Umwelt gewachsen. Carbon nennt sie dabei nicht, nebeneinandergestellt haben wir die beiden. Der Streit markiert die Grenze des Konstruktivismus: Wie frei erfindet das Gehirn wirklich, und wo zieht der Leib es zur Ordnung?
 
 ### → [[DenkerVita/Markus Gabriel|Markus Gabriel]]
 Gabriel kommt von der anderen Seite: Sein Neuer Realismus wehrt sich dagegen, die Welt in ein bloßes Hirnmodell aufzulösen — wir erfassen Wirklichkeit, nicht nur Simulationen von ihr. Carbons empirischer Konstruktivismus ist damit Gabriels philosophischer Gegenspieler; an ihrer Reibung lässt sich die ganze Frage nach Wahrnehmung und Realität schärfen.
@@ -88,4 +88,4 @@ Carbon erforscht, warum Verschwörungsdenken den Geist reizt und wie das Postfak
 ## Gedankenwelten-Notes
 
 - [[Claus-Christian Carbon — Wahrnehmung und Wirklichkeit]] — Podcast-Interview über Wahrnehmung als Konstruktion, Realität, Identität und Konstruktivismus
-- [[Rebecca Boehme — So trickst du dein Gehirn aus]] — Böhme bezieht sich abgrenzend auf Carbons stärkeren Konstruktivismus (sie lehnt die „Halluzinations"-These ab)
+- [[Rebecca Boehme — So trickst du dein Gehirn aus]] — Böhme lehnt die „Halluzinations"-These ab; der Vergleich mit Carbons stärkerem Konstruktivismus ist von uns

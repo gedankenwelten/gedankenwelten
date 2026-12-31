@@ -282,7 +282,7 @@ Philosophischer Gegenspieler: Carbon beschreibt die konstruktivistische Seite de
 
 ### → [[Rebecca Boehme — So trickst du dein Gehirn aus]]
 
-Böhme als Gegengewicht: Sie distanziert sich ausdrücklich von der These, Wahrnehmung sei eine Halluzination (sie nennt dafür Anil Seth). Ihre Argumentation: Die Evolution hat unsere Sinne *in Interaktion* mit der realen Welt geformt — Wahrnehmung ist Konstruktion, aber eine, die an der Welt hängt. Carbon steht näher an der starken Konstruktionsthese, und doch sagt auch er, das Modell sei „nicht out of context", sondern baue darauf, wie es da draußen „höchstwahrscheinlich" aussieht. Die Spannung liegt im Gewicht, nicht im Gegensatz.
+Böhme als Gegengewicht: Sie distanziert sich ausdrücklich von der These, Wahrnehmung sei eine Halluzination (im Gespräch bringt Gert Scobel sie auf, Namen fallen keine). Ihre Argumentation: Die Evolution hat unsere Sinne *in Interaktion* mit der realen Welt geformt — Wahrnehmung ist Konstruktion, aber eine, die an der Welt hängt. Carbon steht näher an der starken Konstruktionsthese, und doch sagt auch er, das Modell sei „nicht out of context", sondern baue darauf, wie es da draußen „höchstwahrscheinlich" aussieht. Die Spannung liegt im Gewicht, nicht im Gegensatz.
 
 ### → [[Geistesblitz/Barbara Tversky — Denken beginnt nicht im Kopf]]
 

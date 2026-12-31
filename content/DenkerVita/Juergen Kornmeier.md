@@ -74,7 +74,7 @@ Vollständige Publikationsliste: [igpp.de — Jürgen Kornmeier](https://igpp.de
 
 **[[DenkerVita/Claus-Christian Carbon|Claus-Christian Carbon]]** — Der nächste Nachbar im Fach: derselbe Laborbefund, zwei Temperamente. Carbon macht aus der Konstruktion eine These über die Welt („die Außenwelt selber konstruierst du selber“), Kornmeier macht daraus eine Aussage über sein Messgerät.
 
-**[[DenkerVita/Rebecca Boehme|Rebecca Böhme]]** — Teilt den Predictive-Processing-Rahmen vollständig, zieht die Realitätsgrenze aber schärfer: Man kann hingehen und anfassen, die Welt kann uns eines Irrtums überführen. Kornmeiers Institut erforscht genau die Phänomene, die sich diesem Kriterium entziehen.
+**[[DenkerVita/Rebecca Boehme|Rebecca Böhme]]** — Teilt den Predictive-Processing-Rahmen vollständig, zieht die Realitätsgrenze aber schärfer: Man kann hingehen und anfassen. Kornmeiers Institut erforscht genau die Phänomene, die sich diesem Kriterium entziehen.
 
 **[[DenkerVita/David Chalmers|David Chalmers]]** — Kornmeier unterschreibt das Hard Problem (die Himbeere, deren Rot er nie mit fremden Augen sehen wird) und lehnt die Lösung ab. Wo Chalmers die Fundamentalgrößen erweitert, zählt Kornmeier die 22 konkurrierenden Theorien und liest sie als Beleg des Nichtverstehens.
 

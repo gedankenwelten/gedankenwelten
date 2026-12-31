@@ -1,18 +1,23 @@
 ---
 title: "Rebecca Böhme — So trickst du dein Gehirn aus"
 description: "Derselbe Milchshake macht unterschiedlich satt, je nachdem, was man über ihn glaubt. Rebecca Böhme erklärt das Gehirn als Vorhersagemaschine – und wo die Macht der Gedanken endet."
-aktualisiert: 2026-05-02
+raetsel: "Auf dem Etikett stand: satt. Da schwieg der Hunger."
+aktualisiert: 2026-12-31
+modernisiert: 2026-12-31
 date: 02.05.2026
 tags:
   - geistesblitz
   - neurowissenschaften
   - psychologie
   - bewusstsein
-  - year-2025
+  - wahrnehmung
+  - year-2026
 aliases:
   - Böhme Gehirn austricksen
   - Böhme Power of Mind
   - "Zeitgeist/Rebecca Boehme — So trickst du dein Gehirn aus"
+wiedervorlage: 2027-07-08
+wiedervorlage-frage: "Hat die US-Behörde FDA Psilocybin (COMP360) gegen schwer behandelbare Depression zugelassen? Frist war der 4. Juli 2027."
 ---
 
 # Rebecca Böhme — So trickst du dein Gehirn aus
@@ -27,14 +32,19 @@ aliases:
 
 </details>
 
-Quelle: [So trickst du dein Gehirn aus – scobel im Gespräch: Mit Rebecca Böhme](https://www.youtube.com/watch?v=LAUaLHbgTCo)
+> [!abstract] Worum es geht
+> Derselbe Milchshake macht unterschiedlich satt, je nachdem, was auf dem Etikett steht. Die Neurowissenschaftlerin Rebecca Böhme erklärt, warum das Gehirn lieber vorhersagt als abwartet, wie weit eine Erwartung in den Körper reicht und wo Schluss ist: Reich wird man vom Wünschen nicht, und Krebs heilt es auch nicht. Gert Scobel denkt laut mit. Wir haben auseinandergehalten, wer von beiden was sagt, und die Studien nachgelesen, auf die sie sich stützen.
+
+Quelle: [So trickst du dein Gehirn aus – scobel im Gespräch: Mit Rebecca Böhme](https://www.youtube.com/watch?v=LAUaLHbgTCo) (30. April 2026, 72 Minuten)
 
 > [!info] Wer spricht?
-> **Dr. Rebecca Böhme** — Neurowissenschaftlerin und Assistenzprofessorin am Zentrum für soziale und affektive Neurowissenschaften der Universität Linköping (Schweden). Leitet die Forschungsgruppe *The Böhmelab*. Doktorarbeit an der Charité Berlin (Psychiatrie/Psychotherapie), ausgezeichnet mit dem *For Women in Science*-Preis. Erforscht zwischenmenschliche Berührung, leibliche Selbstwahrnehmung und die Frage, wie Gehirn und Körper gemeinsam unser Selbsterleben formen.
+> **Rebecca Böhme** ist Neurowissenschaftlerin und Associate Professor an der Universität Linköping in Schweden. Dort leitet sie das *Böhme Lab* und untersucht, wie wir uns selbst spüren, was Berührung damit zu tun hat und wie das Gehirn zwischen Ich und Du unterscheidet. Promoviert wurde sie an der Charité in Berlin.
 >
-> Bücher: *Human Touch* (2019), *Resilienz* (2021), *The Power of the Mind* (2025, C.H. Beck)
+> Bücher: *Human Touch* (2019), *Resilienz* (2019), *Über das Unbehagen im Wohlstand* (2021, mit Gernot Böhme), *Mind your Glücksschwein* (2022), *The Power of the Mind* (2026), um das es hier geht
 >
 > → [[DenkerVita/Rebecca Boehme|DenkerVita]]
+>
+> Das Gespräch führt der Philosoph und Wissenschaftsjournalist **Gert Scobel** (→ [[DenkerVita/Gert Scobel|DenkerVita]]). Er redet selbst viel, und ein guter Teil der Gedanken hier ist von ihm.
 
 ---
 
@@ -42,139 +52,183 @@ Quelle: [So trickst du dein Gehirn aus – scobel im Gespräch: Mit Rebecca Böh
 
 ### Das Gehirn als Vorhersagemaschine
 
-[▶ 6:52](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=412) — Böhmes zentrale These: Das Gehirn ist kein passiver Empfänger von Sinneseindrücken, sondern ein Prognosesystem. Es will ständig vorhersagen, was als Nächstes passiert — evolutionsbiologisch die Voraussetzung fürs Überleben.
+[▶ 6:52](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=412) „Das Gehirn möchte etwas“, sagt Böhme und stockt gleich, denn eigentlich will ein Gehirn ja nichts. Anders lasse es sich aber schwer sagen: Es möchte immer schon wissen, was als Nächstes passiert. Seine Hauptaufgabe sei, dass wir überleben, danach vielleicht noch, dass wir uns fortpflanzen. Dafür muss es Bedürfnisse kommen sehen. Ihr Beispiel [▶ 7:38](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=458) ist so schlicht, dass man es fast überhört: Später werde ich Hunger haben, dann bin ich in der Stadt unterwegs, woher kriege ich dann etwas zu essen?
 
-> *„Die Hauptfunktion des Gehirns ist sicherzustellen, dass wir überleben. Dafür muss es sehen: welche Bedürfnisse entstehen, was kann ich von meiner Umwelt erwarten, und wie kann ich dann meine eigenen Bedürfnisse entsprechend decken?"*
+[▶ 8:23](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=503) Dasselbe geschieht mit allem, was auf uns einströmt. Da ist ein Lichtfleck, im Auge entsteht ein Reiz, Nervenzellen feuern. Was war das? Das Gehirn schätzt ab, was die wahrscheinlichste Ursache ist. [▶ 15:58](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=958) Etwas flattert vorbei: vermutlich ein Vogel, vielleicht eine Fledermaus, ein großer Schmetterling, ein Kolibri. War es am helllichten Tag doch eine Fledermaus, verschiebt sich die Erwartung ein kleines Stück, und beim nächsten Mal rechnet man eher damit.
 
-[▶ 7:38](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=458) — Das klingt banal, hat aber weitreichende Konsequenzen: Wenn das Gehirn primär Vorhersagen trifft, dann ist jede Wahrnehmung bereits eine Interpretation — gefiltert durch das, was wir erwarten. Böhme nutzt ein basales Beispiel: Ich weiß, ich bekomme später Hunger. Ich werde unterwegs sein. Woher kriege ich dann das Essen? Diese scheinbar triviale Antizipation ist die Grundfunktion, die alle Lebewesen erfüllen müssen — genug Energie sicherstellen, um weiter zu existieren.
+Scobel hält das, „glaube ich“, inzwischen für Commonsense in der Neurowissenschaft *(einflussreich, in seiner Reichweite umstritten → [[#Faktencheck|Faktencheck]])*.
 
-[▶ 8:23](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=503) — Daraus folgt: Auch die Interpretation von Sinnesreizen ist probabilistisch. Ein Lichtblitz wird nicht einfach registriert, sondern sofort gegen ein Modell abgeglichen — *was könnte das gewesen sein?* Das Gehirn rechnet Wahrscheinlichkeiten, nicht Gewissheiten. Es „möchte" verstehen, was einen Reiz ausgelöst hat, noch bevor es sicher sein kann.
+> [!question] Weitergedacht
+> Wenn mein Gehirn immer schon einen Schritt voraus ist: *woran merke ich dann, dass gerade etwas wirklich Neues passiert?*
 
 ### Kein radikaler Konstruktivismus — gegen die Halluzinations-These
 
-[▶ 10:40](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=640) — Böhme distanziert sich ausdrücklich von der These der „kontrollierten Halluzination" (Anil Seth). Ihr Argument ist evolutionsbiologisch: Das Gehirn hat sich *in ständiger Interaktion* mit der realen Umwelt entwickelt. Unsere Sinnesorgane sind nicht zufällig so — sie wurden auf die für uns relevante Wirklichkeit optimiert.
+[▶ 9:54](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=594) Es gibt eine beliebte Zuspitzung dieser Theorie. Scobel führt sie ein: Was wir sehen, sei bloß eine „kontrollierte Halluzination“. Böhme will davon einen „ganz großen Schritt weggehen“. [▶ 10:40](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=640) Gehirn und Sinnesorgane seien in ständigem Hin und Her mit einer Umwelt entstanden, die es da draußen wirklich gibt.
 
-> *„Unsere Wahrnehmung ist nicht eine Halluzination, sondern eine wirkliche Repräsentation der Wirklichkeit, und sie entsteht auch immer in Interaktion mit der Wirklichkeit."*
+> *„Unsere Wahrnehmung ist nicht eine Halluzination, sondern eine wirkliche Repräsentation der Wirklichkeit und sie entsteht auch immer in Interaktion mit der Wirklichkeit.“* ([▶ 13:42](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=822))
 
-[▶ 13:42](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=822) — Entscheidend ist der Zweiweg-Charakter: Wir sind keine passiven Konsumenten von Signalen. Wenn ich etwas sehe und nicht sicher bin, was es ist, *sitze ich nicht fest mit einer Halluzination*. Ich kann hingehen, es anfassen, hochheben, von allen Seiten anschauen. Diese aktive Interaktion mit der Wirklichkeit ist der Grund, warum wir uns nicht in selbstgebauten Modellen verlieren — die Realität *kann uns eines Irrtums überführen*.
+Dass das Gehirn stark filtert, ist für sie kein Einwand. [▶ 11:26](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=686) Ein Fisch bekomme vielleicht rohere Signale, sehe damit aber verschwommener. Und dass Adler schärfer sehen und Fledermäuse hören, was uns entgeht, ändere nichts: Es sei „völlig falsch zu behaupten, wir hätten keinen Zugang zur wahren Realität“ ([▶ 12:56](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=776)). Wir sehen nicht alles, aber das, was für uns wichtig ist.
 
-[▶ 14:27](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=867) — Das unterscheidet ihre Position vom radikalen Konstruktivismus und von der oft zitierten These „wir sehen nur 1% der Realität": Ja, Fledermäuse hören anders, Adler sehen schärfer — aber unsere Sinne decken ein breites Spektrum ab, *evolutionär optimiert auf das, was für uns essentiell ist*. Das ist kein Bug, sondern ein Feature.
+Der stärkste Teil ihrer Antwort ist der einfachste. Wer nicht sicher ist, was er da sieht, sitzt mit seinem Eindruck nicht fest: „Ich kann hingehen und es anfassen“ ([▶ 13:42](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=822)), es hochheben, von allen Seiten anschauen, in der Hand wiegen. [▶ 14:27](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=867) Scobel macht daraus einen Satz über die Wirklichkeit: Sie sei das, was uns „tatsächlich auch eines Irrtums überführen kann“.
 
 ### Die Milkshake-Studie — Wenn Erwartung den Körper verändert
 
-[▶ 18:59](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=1139) — Böhmes vielleicht überraschendstes Beispiel für die Macht der Vorhersage: Zwei Gruppen trinken *denselben* Milchshake. Einer Gruppe wird gesagt „gesunder Milchshake", der anderen „reichhaltiger Milchshake". Ergebnis: Die Reichhaltig-Gruppe fühlt sich satter, *und* ihr Körper zieht mit. Böhme erinnert sich an „mehr Ghrelin“; in der Originalstudie ([Crum et al. 2011, *Health Psychology*](https://doi.org/10.1037/a0023467)) ist es umgekehrt und passt gerade darum: Ghrelin ist das Hungerhormon, und sein Spiegel fiel nach dem „reichhaltigen“ Shake deutlich steiler ab als nach dem „gesunden“.
+[▶ 18:59](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=1139) Menschen trinken einen Milchshake. Einmal heißt er gesund, einmal reichhaltig, und beide Male ist es derselbe. Nach dem „reichhaltigen“ fühlen sie sich satter, und auch die Hormone der Verdauung reagieren anders.
 
-> *„Der einzige Unterschied zwischen diesen beiden Gruppen war nur, was man den Leuten mitgeteilt hatte. Und diese reine Mitteilung — da hat der Körper darauf anders reagiert."*
+Zwei Kleinigkeiten hat Böhme anders in Erinnerung, als sie in der Studie stehen ([Crum u. a. 2011](https://doi.org/10.1037/a0023467), 46 Teilnehmende). Es waren keine zwei Gruppen: Dieselben Leute kamen an zwei Tagen. Und vom Ghrelin wurde nicht „mehr“ ausgeschüttet. Es ist ein Hungerhormon, und sein Spiegel fiel nach dem reichhaltigen Etikett deutlich steiler ab. Für ihren Gedanken ist das sogar die bessere Pointe: Mit dem Glauben an den üppigen Shake ging das Hungersignal zurück. Wie fest der Befund steht, ist eine andere Frage *(eine kleine Studie, die unseres Wissens niemand direkt wiederholt hat → [[#Faktencheck|Faktencheck]])*.
 
-[▶ 21:17](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=1277) — Die Konsequenz ist radikal: Unsere Vorstellung von der Welt prägt nicht nur die *Wahrnehmung* der Welt, sondern die *körperliche Realität* selbst. Das Gehirn sendet Vorhersagen nicht nur an andere Hirnregionen, sondern an den gesamten Körper — Verdauung, Hormonhaushalt, Immunsystem. Erwartung ist keine bloß mentale Angelegenheit.
+[▶ 21:17](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=1277) Die große Folgerung zieht Scobel. Unsere Vorstellungen prägten „im Grunde genommen sogar die Welt selber“, jedenfalls hier die Reaktion des eigenen Körpers. Böhme lässt das stehen und wird zwanzig Minuten später sagen, wo es aufhört.
+
+> [!question] Weitergedacht
+> Auf fast allem, was wir essen, steht heute, wie gesund es ist. *Was macht das mit dem Sattwerden?*
 
 ### Wann Modelle sich verfestigen — Überzeugung als Precision-Gewichtung
 
-[▶ 22:47](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=1367) — Nicht alle Erwartungen sind gleich stark. Böhme führt das Konzept der *Precision* ein (ohne den technischen Begriff zu nutzen): Wie *überzeugt* bin ich von meiner Erwartung? Eine schwache Erwartung lässt sich leicht updaten. Eine starke, tausendfach bestätigte — kaum.
+[▶ 22:47](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=1367) Warum lässt sich die eine Erwartung leicht korrigieren und die andere kaum? Es kommt darauf an, wie überzeugt man von ihr ist. „Es war vielleicht ein Vogel, aber vielleicht auch nicht“, das gibt schnell nach. Wer dagegen „ganz ganz ganz stark“ überzeugt ist, bei dem formt die Erwartung schon das Sehen mit ([▶ 23:33](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=1413)). Dann bräuchte es „ganz ganz viele andere Erfahrungen“, sehr viele Fledermäuse also. In der Theorie heißt diese Gewichtung *precision*; Böhme kommt ohne das Fachwort aus.
 
-> *„Wenn ich ganz ganz stark davon überzeugt bin, dass meine Erwartung die Wirklichkeit widerspiegelt, dann wird diese Erwartung sehr viel größeren Einfluss haben auf meine Wahrnehmung. Da bräuchte es ganz ganz viele andere Erfahrungen."*
+[▶ 24:20](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=1460) Von hier aus sieht sie auf die Anorexie. Man kennt das Bild von der Frau, die im Spiegel eine breitere Frau sieht. Böhme vermutet den Anfang woanders: „Ich glaube, das basiert sehr viel mehr auf die Wahrnehmung des Körpers von innen heraus.“ Wer nicht richtig spürt, wo der eigene Körper aufhört, könne mit der Zeit eine falsche Vorstellung von seiner Größe entwickeln. Ganz genau wisse man es bis heute nicht, sagt sie dazu. Es ist ihr Forschungsfeld: 2022 ließ ihre Gruppe Menschen den eigenen Arm streicheln und von anderen gestreichelt werden. Bei den 25 Teilnehmenden mit Anorexie reagierte das Gehirn auf beide Berührungen stärker als bei Menschen ohne Diagnose ([Frost-Karlsson u. a. 2022](https://doi.org/10.1016/j.nicl.2022.103264), kleine Studie).
 
-[▶ 24:20](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=1460) — Das Beispiel der Anorexie macht die klinische Dimension greifbar: Die Betroffene hat ein festes Körpermodell entwickelt (größer als real), und dieses Modell ist so stark verankert, dass es gegen alle Evidenz resistent wird. Ob ich mein Modell update, hängt von Vertrauen in die Gegeninformation ab, vom Kontext, von der sozialen Beziehung zur widersprechenden Quelle — und von der schieren Häufigkeit bisheriger Bestätigung.
+[▶ 26:39](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=1599) Wer ändert eher sein Modell, und wer erklärt lieber die Erfahrung für falsch? Gewisse Unterschiede zwischen Menschen gebe es, meint Böhme, aber sie seien schwach. Mehr hänge an der Lage und daran, wer einen auf den Irrtum hinweist: jemand Vertrautes oder jemand, den man „super unsympathisch und irgendwie komisch“ findet ([▶ 27:25](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=1645)).
 
 ### Verschwörungsdenken als Vertrauensverschiebung
 
-[▶ 28:56](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=1736) — Böhme erklärt Verschwörungstheorien nicht als Dummheit oder Informationsdefizit, sondern als neuronales Vertrauensproblem: Menschen haben das Vertrauen in konventionelle Nachrichtenkanäle verloren und auf andere Quellen übertragen. Einmal verankert, folgt das Gehirn dem Pfad: „Das ist meine Gruppe, denen vertraue ich — also stimmt, was von dort kommt."
+[▶ 28:56](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=1736) Darum fängt sie auch bei den Verschwörungserzählungen mit dem Vertrauen an. Bei vielen sei es in die gewöhnlichen Nachrichten erschüttert, und es sei weitergewandert, zu einer Person, einer Plattform, einem Kanal.
 
-> *„Das Gehirn hat die Entscheidung getroffen. Das hier ist jetzt die Richtung. Das sind die Menschen, denen ich vertraue, da gehöre ich dazu. Und dann kann das schon in die Richtung gehen, dass das Gehirn sagt: okay, dann glaube ich jetzt alles, was von da kommt."*
+> *„Das sind die Menschen, denen ich vertraue, das ist meine Gruppe, da gehöre ich dazu“* ([▶ 29:41](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=1781))
 
-Scobel ergänzt die psychologische Evidenz: Kahneman und Tversky hätten „in vielerlei Variationen“ alle möglichen Formen kognitiver und emotionaler Verzerrung gezeigt; als Beispiel nennt er die Bestätigungstendenz (Confirmation Bias), die nach Bestätigung für das sucht, was man ohnehin glaubt. Perspektivwechsel — das, was Wittgenstein als zentrale Funktion der Philosophie sah — ist neuronale Schwerstarbeit.
+Dann könne es so weit gehen, dass das Gehirn sagt: „dann glaube ich jetzt alles, was von da kommt“ *(Vertrauen ist ein Teil der Erklärung → [[#Faktencheck|Faktencheck]])*.
 
-*(Faktencheck: vereinfacht — Verschwörungsdenken hat multiple psychologische Ursachen; Vertrauen ist ein wichtiger, aber nicht der einzige Faktor)*
+[▶ 30:26](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=1826) Scobel legt die Psychologie daneben: Daniel Kahneman und Amos Tversky hätten „in vielerlei Variationen“ gezeigt, wie sich Urteile verzerren, etwa indem man nur sucht, was einen bestätigt. Und er fragt mit Ludwig Wittgenstein nach dem Perspektivwechsel, den Philosophie ermöglichen soll. Mit Argumenten allein komme man da nicht weit. Kommt eines von jemandem, dem ich nicht traue, „dann zählt das Argument sozusagen nicht“ ([▶ 31:11](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=1871)).
+
+> [!question] Weitergedacht
+> *Wem müsste ich zuhören, um meine Meinung zu ändern, und warum gerade dem?*
 
 ### Reappraisal — Sprache als neuronaler Schalter
 
-[▶ 31:57](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=1917) — Faszinierend am Beispiel chronischer Schmerzen: Wenn die Gewebeschädigung längst ausgeheilt ist, aber der Schmerz chronifiziert bleibt, kann eine simple kognitive Intervention (Reappraisal) helfen. Allein das Bewusstwerden — *dieses Signal ist irrelevant, der Körper ist übererregt* — reguliert den Schmerz herunter, in manchen Fällen bis zur vollständigen Schmerzfreiheit.
+[▶ 31:57](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=1917) Manche Schmerzen bleiben, obwohl das Gewebe längst geheilt ist. Der Körper ist „zu aufgeregt“, sagt Böhme, und sendet ein Signal, das früher einmal wichtig war. Dann könne es helfen, sich genau das klarzumachen: Das Signal ist da, aber es bedeutet keine Gefahr mehr. *Reappraisal* heißt das, Neubewertung.
 
-[▶ 33:28](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=2008) — Studienergebnis: 50–60% der Teilnehmer mit chronischen Schmerzen waren ein Jahr nach einer simplen Reappraisal-Intervention schmerzfrei. Böhme erklärt den Mechanismus:
+[▶ 33:28](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=2008) Sie erinnert sich an eine kontrollierte Studie, nach der „ich glaube“ 50 oder 60 Prozent noch ein Jahr später schmerzfrei gewesen seien, nach einer „ganz einfachen“ Aufgabe. Eine Quelle nennt sie nicht; es passt zu einer Studie aus Boulder in Colorado, und so einfach war die nicht. Wer dort teilnahm, sprach erst eine Stunde mit einem Arzt, der auch vorhandene Aufnahmen der Wirbelsäule ansah, und hatte dann in vier Wochen acht Sitzungen bei Therapeuten, die auf diese Methode spezialisiert sind. Danach waren 33 von 50 schmerzfrei oder fast schmerzfrei ([Ashar u. a. 2022](https://doi.org/10.1001/jamapsychiatry.2021.2669)). Wer selbst Schmerzen hat, darf das als Hoffnung lesen, ein Versprechen ist es nicht. Und am Anfang stand die ärztliche Abklärung *(was die Studie zeigt und was nicht → [[#Faktencheck|Faktencheck]])*.
 
-> *„Wir nutzen eine menschliche Fähigkeit, die die anderen Tiere nicht haben — unsere Sprache. Einfach nur durch Worte haben wir diese Fähigkeit, da so eine Art Schalter umzulegen."*
+Was sie daran fasziniert, ist die Sprache, eine Fähigkeit, „die die anderen Tiere nicht haben“:
 
-[▶ 34:14](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=2054) — Der Präfrontalkortex — „der Erwachsene im Gehirn" — sagt den tieferliegenden Schmerzregionen: *„Hey, diese Signale, die da reinkommen, sind gar nicht so wichtig, wie wir die ganze Zeit dachten. Also seid mal leise."* Die Reize kommen vielleicht noch, aber sie werden nicht mehr ins Bewusstsein gebracht. Ein Feed-Forward-Mechanismus: mehr Ruhe kehrt ein, der Schmerzreiz verschwindet tatsächlich.
+> *„Das ist ja wirklich spannend, dass wir einfach nur durch Worte diese Fähigkeit haben, da so eine Art Schalter umzulegen.“* ([▶ 33:28](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=2008))
 
-[▶ 35:45](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=2145) — Scobel spitzt die philosophische Frage zu: Top-Down (Vorstellung reguliert Sinne) vs. Bottom-Up (Sinneswahrnehmung bricht durch). Es gibt kein Zentrum im Gehirn — wir haben es ständig mit verteilten Prozessen zu tun, ohne genau lokalisieren zu können, an welcher Schraube wir drehen müssen.
+[▶ 34:14](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=2054) Vermutlich, sagt sie, läuft es über den präfrontalen Kortex hinter der Stirn, den „Erwachsenen im Gehirn“. Der sage den tiefer liegenden Regionen: „Diese Schmerzreize, die sind gar nicht so wichtig, wie wir die ganze Zeit dachten. Also seid mal leise“ ([▶ 35:00](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=2100)).
+
+[▶ 35:45](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=2145) Von oben nach unten die Vorstellung, von unten nach oben der Reiz: Scobel fragt, ob man wisse, an welcher Schraube man da drehe. Bei einigen kleinen Zusammenhängen ja, sagt Böhme, aber im Tiermodell. Beim Menschen sei es so komplex, „dass wir das zum großen Teil nicht verstehen“ ([▶ 37:16](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=2236)).
 
 ### Grenzen der Gedankenkraft — gegen Manifestations-Ideologie
 
-[▶ 39:34](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=2374) — Böhme zieht eine scharfe Grenze gegen die positive Psychologie und Manifestations-Industrie. Drei klare Einschränkungen:
+[▶ 38:49](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=2329) Wenn Worte so viel vermögen, kann man sich dann alles Schlechte vom Leib denken? Scobel hält die Hoffnung der positiven Psychologie im Rückblick für „viel zu einseitig“. Böhme fängt beim Extremsten an, dem Manifestieren: sich jeden Morgen sagen, man werde reich, und plötzlich ist man reich. „Das ist natürlich Blödsinn“ ([▶ 40:19](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=2419)). Sich zu sagen, man sei leistungsfähig, könne vielleicht wirklich helfen, bei der Arbeit mehr zu schaffen. Ob man damit mehr Geld verdient, darauf habe man keinen Einfluss.
 
-1. **Manifestation ist magisches Denken** — „Ich sage mir jeden Morgen: ich werde reich. Und dann bin ich plötzlich reich. Das ist natürlich Blödsinn."
-2. **Anatomische Grenzen** — Es gibt keine direkte neuronale Verbindung zwischen Präfrontalkortex und Krebszellen. Gedankenkraft braucht anatomische Pfade. Beim Schmerz existiert diese Verbindung; bei Krebs nicht.
-3. **Schuldzuweisung an Kranke** — Die Idee „du hast deinen Krebs gewollt" ist nicht nur falsch, sondern schädlich. Scobel erinnert an [[DenkerVita/Susan Sontag|Susan Sontag]] (*Krankheit als Metapher*): Noch vor 30 Jahren haben Ärzte Magenkrebs als Folge von „alles in sich reinfressen" erklärt.
+[▶ 41:04](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=2464) Schlimmer wird es, wo es um Krankheit geht. Dann heißt es plötzlich, „du hast das halt gewollt“, und Menschen bekommen die Schuld an ihrem Krebs. Scobel erinnert an [[DenkerVita/Susan Sontag|Susan Sontag]] und ihr Buch *Krankheit als Metapher*: Noch vor vielleicht dreißig Jahren habe man bei Magenkrebs gehört, du frisst eben alles in dich hinein, auch von Ärzten. Böhme trennt zwei Dinge. Wie man lebt, beeinflusst das Risiko, und sie hebt den Alkohol hervor *(beim Krebs wiegt das Rauchen schwerer → [[#Faktencheck|Faktencheck]])*. Der bloße Gedanke tut es nicht:
 
-> *„Durch meine reine Gedankenkraft kann ich nicht plötzlich Krebs hervorrufen — und genauso gut kann ich ihn nicht heilen."*
+> *„Durch meine reine Gedankenkraft kann ich nicht plötzlich, weil ich mir das irgendwie herbeigewünscht hätte, Krebs hervorrufen in meinem Körper und genauso gut kann ich den aber auch nicht heilen.“* ([▶ 42:35](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=2555))
 
-Was *möglich* ist: indirekte Einflussnahme über Stressreduktion (Atemübungen, Selbstregulation) → Immunsystem. Aber dieser Weg ist lang, indirekt und von vielen anderen Faktoren abhängig.
+[▶ 43:20](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=2600) Ihr Grund ist anatomisch. Ein Gedanke braucht einen Weg. Zwischen Stirnhirn und Schmerzzentrum gibt es ihn, zu einer Krebszelle irgendwo im Körper führt keine direkte Verbindung. Höchstens indirekt gehe etwas, ergänzt Scobel, über weniger Stress und Atemübungen. Ja, sagt Böhme, chronischer Stress wirke auf das Immunsystem. Aber dann werde es sehr indirekt, unzählige andere Dinge spielten mit, „und vieles ist auch einfach Zufall“ ([▶ 44:05](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=2645)).
+
+> [!question] Weitergedacht
+> „Vieles ist auch einfach Zufall.“ *Warum ist dieser Satz für die einen ein Trost und für die anderen kaum auszuhalten?*
 
 ### Emotionale Ansteckung — Die Facebook-Studie und ihre politischen Folgen
 
-[▶ 44:53](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=2693) — Die berühmte Facebook-Studie macht emotionale Ansteckung empirisch greifbar: Otto in Frankfurt schreibt bei Regen einen negativen Post. Melanie in der Sonne Spaniens sieht das — und die Wahrscheinlichkeit steigt, dass *sie* ebenfalls etwas Negatives schreibt. Stimmung ist ansteckend, das wussten wir — aber durch soziale Netzwerke wird diese Ansteckung *globalisiert*.
+[▶ 45:39](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=2739) Otto sitzt in Frankfurt, es regnet, und er postet einen traurigen Smiley. Melanie sitzt in Spanien in der Sonne und liest das. Jetzt ist es wahrscheinlicher, dass auch sie etwas Negatives schreibt. Otto und Melanie hat Böhme sich ausgedacht, die Studie dahinter gibt es: Forscher nutzten den Regen in amerikanischen Städten, um zu messen, wie sich Stimmungen auf Facebook zu Freunden in trockenen Städten fortsetzen ([Coviello u. a. 2014](https://doi.org/10.1371/journal.pone.0090315)). Dass Laune ansteckt, wissen wir aus jedem Zimmer. Neu ist die Reichweite. Böhme sieht es „quasi wellenartig“ durch ganze Netzwerke laufen ([▶ 47:11](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=2831)).
 
-> *„Durch die sozialen Netzwerke kann es zu globalen Stimmungsanpassungsphänomenen kommen. Wir wissen, dass wir alle miteinander über sechs Verbindungen überall hinkommen."*
+Was im Gespräch fehlt, steht auch in dieser Studie: Die guten Posts steckten stärker an als die schlechten.
 
-[▶ 47:57](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=2877) — Scobel macht die politische Dimension auf: Wenn alle dieselben Talkshows konsumieren, entsteht kollektive Stimmungsansteckung — aktuell ein deutsches „Pessimismusloch". Er berichtet von der umgekehrten Erfahrung: Zwei Wochen Japan, Abschalten von deutschen Nachrichten, internationale Medien — und plötzlich verändert sich die Stimmung komplett.
+[▶ 47:57](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=2877) Scobel denkt an Deutschland, wo alle dieselben Talkshows sehen und man in einem „Pessimismusloch“ stecke. Knapp zwei Wochen Japan ohne deutsche Nachrichten hätten seine Stimmung komplett verändert. Aber man könne ja nicht aufhören zu berichten.
 
-[▶ 49:29](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=2969) — Böhme differenziert: Sich zu informieren ist moralische Pflicht. Aber das 24/7-Newsfeed-Regime ist etwas anderes — es hilft niemandem, wenn ich permanent in schlechter Stimmung bin. Die Tagesschau mit ihren roten „Eilmeldung"-Bannern aktiviert das Dopaminsystem und hält uns fest. Das fällt nicht mehr unter demokratische Informationspflicht, sondern unter Aufmerksamkeitsextraktion.
+[▶ 48:43](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=2923) Böhme findet es selbst schwierig. Man habe eine moralische Verantwortung, informiert zu sein, über Kriege, über Ungerechtigkeit. Nur eben nicht ununterbrochen. Fünfzehn Minuten Tagesschau seien etwas anderes als ein Feed, der ständig nachläuft, und auch die Tagesschau mache inzwischen „mit so großen roten Bannern“ auf sich aufmerksam ([▶ 49:29](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=2969)). Das rege unser Dopaminsystem an, sagt sie, da müsse man dann eben gucken.
+
+> *„Das hilft ja keinem, wenn ich die ganze Zeit ohne Pause das konsumiere. Dadurch kann ich niemandem helfen.“* ([▶ 50:14](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=3014))
+
+Wer nur noch stressige Nachrichten liest, sagt sie, ist kurz angebunden zu den Kindern und will keine Umarmung vom Partner. Gerade dort, wo man wirklich etwas Gutes tun könnte, verliere man die Fähigkeit dazu. Wie ein Tier, das vor Schreck erstarrt: „Man kann nur updaten, aber man kann nichts tun“ ([▶ 51:00](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=3060)).
+
+> [!question] Weitergedacht
+> *Wann war ich zuletzt nach den Nachrichten zu etwas fähig, wozu ich es vorher nicht war?*
+
+### Stimmen in Ghana, Vertrauen in Schweden
+
+[▶ 51:45](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=3105) Auch die Kultur redet bei den Erwartungen mit. Scobel hat in Böhmes Buch eine Stelle über Menschen gefunden, die Stimmen hören. In Ghana würden solche Erfahrungen eher in eine spirituelle Erzählung eingebettet, bei uns werde daraus eine Krankengeschichte. Dazu gibt es eine kleine Studie, für die je zwanzig Menschen mit Schizophrenie in den USA, in Indien und in Ghana befragt wurden. In den USA berichteten sie häufiger von gewalttätigen Befehlen und nannten eher ihre Diagnose; in Indien und Ghana hatten mehr von ihnen eine Beziehung zu ihren Stimmen ([Luhrmann u. a. 2015](https://doi.org/10.1192/bjp.bp.113.139048), Interviews).
+
+[▶ 53:16](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=3196) Und Böhme, die in Schweden lebt? Die Schweden hätten ein starkes Vertrauen ineinander und in ihre Regierung, sagt sie. Den Corona-Kurs, der draußen „Sonderweg“ hieß, habe man dort einfach für den guten Weg gehalten. So ein Grundvertrauen habe Vorteile. Aber was, wenn eine Regierung einmal etwas Unmoralisches vorschlägt, machen dann auch alle mit? In Deutschland werde „alles im Detail diskutiert“, in Schweden sei die Diskussionskultur schwächer. „Ich glaube, beides hat Vor- und Nachteile“ ([▶ 54:49](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=3289)).
 
 ### Psychedelika — REBUS, ALBUS und die offenen Fragen
 
-[▶ 55:36](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=3336) — Die REBUS-Hypothese (*Relaxed Beliefs Under Psychedelics*): Psychedelika lockern die Top-Down-Filter, sodass Modelle leichter aktualisiert werden können. Aber Böhme mahnt zur Vorsicht — wir sind „noch in den Kinderschuhen":
+[▶ 54:49](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=3289) Lassen sich festgefahrene Erwartungen chemisch lockern? So sieht es die REBUS-Hypothese, *relaxed beliefs under psychedelics*, die Scobel ins Gespräch bringt ([Carhart-Harris & Friston 2019](https://doi.org/10.1124/pr.118.017160), ein theoretisches Modell). Er spricht von „starken Hinweisen“ auf positive Wirkungen, etwa bei Depressionen. Böhme bremst. Über die Mechanismen sei das alles „noch recht theoretisch“, und es sei schwierig, dass schon jetzt so stark in Richtung Therapie geschoben werde ([▶ 56:21](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=3381)).
 
-- Forschung war in Europa lange verboten (nur ETH Zürich durfte)
-- Wirkungsmechanismen unklar — neben REBUS gibt es ALBUS (*Altered Beliefs*): eine Phase *gesteigerter* Überzeugungen während der Erfahrung
-- Set und Setting wahrscheinlich entscheidend, aber kaum systematisch erforscht
-- Die Neuroplastizitäts-These: geringe Dosen LSD fördern nach 24h messbar das Axon- und Dendritenwachstum — ein Zeitfenster erhöhter Lernfähigkeit
+Beides kann bei ihr nebeneinander stehen. Bei schwer behandelbaren Depressionen sehe man „wirklich überraschend gute Effekte“. Teilnehmende einer Studie hätten ihr gesagt, ohne diese Studie wären sie nicht mehr da. Vielleicht werde es nicht allen helfen, das müsse man mitbedenken, „aber ich glaube, es gibt auf jeden Fall Menschen, denen das helfen kann und helfen wird“ *(der Stand der Studien Ende 2026 ist gemischt → [[#Faktencheck|Faktencheck]])*.
 
-> *„Es gibt auf jeden Fall Menschen, denen das helfen kann und helfen wird. Gleichzeitig ist es wichtig mit zu bedenken, dass wir noch gar nicht viel verstanden haben, welche Mechanismen da vor sich gehen."*
+[▶ 57:06](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=3426) Neben REBUS stellt sie ALBUS, für *altered beliefs*. Danach lockern sich Überzeugungen nicht durchweg. Es gebe während der Erfahrung auch eine Phase, in der sie besonders stark werden und man glaubt, man habe jetzt die Welt verstanden.
 
-[▶ 57:51](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=3471) — Besonders spannend: Die Spannung innerhalb der psychedelischen Erfahrung selbst. ALBUS beschreibt eine Phase, in der Erwartungen *besonders stark* werden — man glaubt, die Welt durchschaut zu haben, den Sinn des Lebens gefunden zu haben. Erst danach kommt (möglicherweise) die Phase der Lockerung. Das erklärt, warum Kontext so wichtig ist.
+[▶ 58:37](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=3517) Sie forscht inzwischen selbst dazu. Vorher und nachher führt ihr Team therapeutische Gespräche, damit die Teilnehmenden einordnen können, was ihnen da begegnet ist. Wie sehr es auf die eigene Verfassung und die Umgebung ankommt, auf *Set* und *Setting*, wisse man noch kaum. Vermutlich ist es die Studie, von der sie schon früher erzählt hat. Dort geht es darum, ob Psilocybin Menschen helfen kann, die nach einem Verlust nicht aus der Trauer herausfinden ([PsyPost](https://www.psypost.org/altered-sense-of-self-in-psychosis-traced-to-the-spinal-cord/)). Es gebe auch die Theorie, erzählt sie, dass solche Stoffe das Gehirn für eine Weile lernfähiger machen, wieder ein bisschen „jünger“. Dann käme alles darauf an, was man in dieser Zeit tut.
+
+[▶ 59:24](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=3564) Scobel nennt als Nachweis dafür, dass schon wenig LSD nach zwei, drei Stunden Nervenverbindungen wachsen lasse *(gezeigt an Zellen und Tieren → [[#Faktencheck|Faktencheck]])*.
+
+> [!question] Weitergedacht
+> Eine Einsicht fühlt sich vollkommen gewiss an. *Woran erkenne ich am nächsten Tag, ob sie eine war?*
 
 ### Zwischen Reiz und Reaktion — Freiheit als trainierbare Fähigkeit
 
-[▶ 60:09](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=3609) — Scobel bringt das Viktor-Frankl-Zitat (Zuschreibung unsicher): *„Zwischen Reiz und Reaktion liegt ein Raum. In diesem Raum liegt unsere Macht zur Wahl unserer Reaktion. In unserer Reaktion liegt unsere Entwicklung und unsere Freiheit."*
+[▶ 60:09](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=3609) Scobel liest einen Satz vor, den viele Viktor Frankl zuschreiben, ohne dass man wisse, von wem er wirklich stammt: Zwischen Reiz und Reaktion liegt ein Raum, und in ihm liegen unsere Entwicklung und unsere Freiheit. Hat das mit Freiheit zu tun?
 
-Böhme antwortet ohne Zögern: Ja, das hat ganz wesentlich mit Freiheit zu tun — und diese Fähigkeit ist akut bedroht.
+[▶ 60:55](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=3655) „Auf jeden Fall“, sagt Böhme, ganz wesentlich sogar, und diese Fähigkeit sei gerade besonders in Bedrängnis. Meistens reagieren wir automatisch, und das ist in Ordnung, sonst müsste man über jede Kleinigkeit nachdenken.
 
-> *„Was wir wirklich brauchen, ist dieser Raum. Den haben wir nicht einfach. Meistens reagieren wir sehr automatisch. Aber wir müssen die Fähigkeit haben, in den Momenten wo es drauf ankommt, diesen Raum bewusst schaffen zu können."*
+> *„Und was wir wirklich brauchen, ist eben dieser Raum. Der Raum, den haben wir nicht einfach.“* ([▶ 61:41](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=3701))
 
-[▶ 62:26](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=3746) — Der neuroanatomische Grund: Der Präfrontalkortex braucht *Zeit*, um regulierend einzugreifen. Er ist langsamer als die automatische Reaktion. Smartphones mit ihren Bling-Bling-Notifications trainieren das Gegenteil: immer schneller reagieren, nie pausieren. Was wir trainieren müssen, ist *Aufmerksamkeitskontrolle* — die Fähigkeit zu entscheiden, worauf wir unsere Aufmerksamkeit richten.
+[▶ 62:26](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=3746) In den Momenten, auf die es ankommt, müsse man ihn schaffen können. Der präfrontale Kortex braucht nämlich ein wenig Zeit, bis er sich eine Strategie überlegt hat. Üben lasse sich das, mit Meditation, aber auch mitten im Alltag. Dazu gehört, selbst zu entscheiden, worauf man achtet, während es überall piept und klingelt und „irgendwelche glitzernden Symbole“ winken ([▶ 63:11](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=3791)).
 
-[▶ 63:56](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=3836) — Meditation kann das trainieren, aber Böhme warnt vor McMindfulness: Der Achtsamkeitsboom ist teils zur neoliberalen Konsumwelle verkommen — schnelle Häppchen statt langfristiger Transformation. Echte Veränderung braucht Wiederholung über Monate und Jahre.
+[▶ 63:56](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=3836) Scobel meditiert selbst und wird hier deutlich. So etwas brauche Monate und Jahre. Der Achtsamkeitsboom sei anfangs gut gewesen und inzwischen in vielem zu einer neoliberalen „McMindfulness“-Welle verkommen, schnell und in kleinen Häppchen ([▶ 64:44](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=3884)). Böhme schimpft nicht mit. Es gehe nicht „von jetzt auf morgen“, sagt sie, aber warum sei das etwas Schlechtes? „Der Mensch braucht ja Herausforderung“ ([▶ 65:31](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=3931)).
 
-Gleichzeitig vorsichtiger Optimismus: Böhme beobachtet auf Reisen Menschen die wieder Bücher lesen, stricken, sich lösen.
+[▶ 66:18](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=3978) Eine Zeit lang war sie recht pessimistisch, so viele Menschen, die nur am Handy hingen. Dann fiel ihr auf Reisen auf, dass wieder welche Bücher lasen, manche strickten. Daraus schöpft sie Hoffnung:
 
-> *„Wir Menschen sind viel weniger vorhersagbar, als diese KI- und Techkonzerne es sich wünschen würden. Wir haben so eine rebellische Seite."*
+> *„… dass wir Menschen halt doch sehr viel weniger vorhersagbar sind, als diese KI und Techkonzerne es sich wünschen würden, und dass wir so eine rebellische Seite haben“* ([▶ 67:03](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=4023))
+
+Nach einer Stunde über das Gehirn als Vorhersagemaschine ist das ein schöner Satz.
 
 ### Politische vs. individuelle Verantwortung — kein Entweder-Oder
 
-[▶ 68:33](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=4113) — Scobel zieht die Parallele zum CO₂-Fußabdruck: Man kann nicht alles auf den Einzelnen abwälzen. Es braucht kollektive, politische Prozesse. Böhme stimmt zu: Bildung über Manipulationsmechanismen *und* Regulierung der Techkonzerne sind nötig.
+[▶ 67:48](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=4068) Böhmes Buch, sagt Scobel, kritisiere auch die Selbstausbeutung im Namen der Selbstoptimierung. Also könne man es doch nicht dem Einzelnen überlassen, so wenig wie das Klima dem eigenen CO₂-Fußabdruck. Welche Politik bräuchte es?
 
-> *„Wenn man den Menschen klar macht: dieses Spiel geht es nicht darum, dass du Spaß haben sollst — es geht nur darum, dass du möglichst lange drauf starrst, damit sie möglichst viel Werbung in dich reinfüttern können. Da aktiviert man die rebellische Seite."*
+[▶ 69:20](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=4160) Zuerst Bildung, meint sie. Ihre eigenen Kinder fragt sie, was das Handy da gerade mit ihnen macht, wenn es blinkt und klingelt. Man müsse klar sagen, dass es bei so einem Spiel nicht um ihren Spaß geht. Es gehe darum, „dass du möglichst lange da drauf starrst“ und möglichst viel Werbung siehst. Damit wecke man die rebellische Seite. Und die großen Techkonzerne, „die müssen eigentlich besser reguliert werden“ ([▶ 70:05](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=4205)). Scobel stimmt zu und gibt offen zu, dass er im Moment auch nicht genau weiß, wie.
 
-[▶ 71:36](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=4296) — Aber: Der Einzelne kann nicht warten, bis die Politik handelt. Sein Leben ist nicht so lang. Selbstwirksamkeit im Kleinen ist kein neoliberaler Wellness-Quatsch — es ist ein Akt der Würde. Sich zu informieren, zu reflektieren und dann *selbst wirksam zu reagieren* gibt Selbstachtung zurück. Nicht als Pflicht, sondern als Möglichkeit: *„Nee, ich mache da jetzt nicht mit. Ich mache mein eigenes Ding."*
+[▶ 70:51](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=4251) Dann dreht sie die Frage um. Man dürfe dem Einzelnen nicht sagen, er sei selbst dafür verantwortlich, dass es ihm gut geht, „der ganze Wellnessquatsch“. Aber sein Leben sei nicht so lang, dass er auf die Politik warten könne. Wer unzufrieden ist, solle sich informieren, nachdenken und sich diesen Freiraum wieder nehmen. Das gebe auch ein Stück Selbstachtung zurück ([▶ 71:36](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=4296)): *„Nee, ich mache da jetzt nicht mit. Ich mache mein eigenes Ding.“*
 
 ---
 
 ## Faktencheck
 
-> [!success] Bestätigt — Bayesianisches Gehirn
-> Die *Predictive Processing*-Theorie (Karl Friston, Andy Clark) ist ein dominantes Paradigma in den Neurowissenschaften. Die Grundidee — das Gehirn minimiert Vorhersagefehler durch probabilistische Modelle — ist breit belegt. Quelle: [Clark, A. (2013). Whatever next? Predictive brains, situated agents](https://doi.org/10.1017/S0140525X12000477)
+*Stand: 31. Dezember 2026. Wo wir nur die Zusammenfassung eines Aufsatzes lesen konnten, steht es dabei.*
 
-> [!success] Bestätigt — Reappraisal bei chronischen Schmerzen
-> Die Boulder Back Pain Trial (Ashar et al., 2022) zeigte: 66% der Teilnehmer mit Pain Reprocessing Therapy waren nach Behandlung schmerzfrei oder nahezu schmerzfrei, vs. 20% Placebo. Effekt hielt nach einem Jahr an. Quelle: [Ashar et al. (2022), JAMA Psychiatry](https://doi.org/10.1001/jamapsychiatry.2021.2669)
+> [!warning] Starke Theorie, offene Reichweite — Das Gehirn als Vorhersagemaschine sei inzwischen Commonsense (Scobel, [▶ 6:06](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=366))
+> Die Idee gehört zu den einflussreichsten der heutigen Hirnforschung ([Clark 2013](https://doi.org/10.1017/S0140525X12000477), Grundlagentext). Wie gut Messungen am Gehirn sie stützen, wird noch geprüft; eine Übersicht, an der Clark selbst mitschrieb, nennt die Datenlage begrenzt, wenn auch wachsend ([Walsh u. a. 2020](https://doi.org/10.1111/nyas.14321), Zusammenfassung gelesen). Kritiker halten sie als Erklärung für alles für verfrüht ([Litwin & Miłkowski 2020](https://doi.org/10.1111/cogs.12867), Zusammenfassung gelesen).
 
-> [!success] Bestätigt — Emotionale Ansteckung auf Facebook
-> Die Studie von Coviello et al. (2014) analysierte Millionen von Facebook-Posts und fand tatsächlich, dass negative Posts sich wellenförmig durch Freundesnetzwerke verbreiten — unabhängig vom lokalen Wetter der Freunde. Quelle: [Coviello et al. (2014), PLOS ONE](https://doi.org/10.1371/journal.pone.0090315)
+> [!warning] Eine kleine Studie — Der Milchshake ([▶ 18:59](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=1139))
+> 46 Menschen tranken an zwei Tagen denselben Shake mit 380 Kalorien, einmal mit einem Etikett über 620, einmal über 140 Kalorien. Nach dem „reichhaltigen“ fiel das Hungerhormon Ghrelin deutlich steiler ab, und satt fühlten sie sich nach dem Etikett ([Crum u. a. 2011](https://doi.org/10.1037/a0023467), Zusammenfassung gelesen). Eine direkte Wiederholung haben wir nicht gefunden. Eine verwandte Studie stimmte Frauen mit einem Film auf Kontrolle oder Kontrollverlust ein und gab ihnen Schokolade: Appetit und Menge änderten sich, das Ghrelin nicht ([Franssen u. a. 2022](https://doi.org/10.1016/j.physbeh.2022.113746), Zusammenfassung gelesen). Dass Erwartung das Essen beeinflusst, ist damit gut denkbar; wie zuverlässig sie das Hormon bewegt, ist offen.
 
-> [!warning] Vereinfacht — Verschwörungsdenken als reines Vertrauensproblem
-> Böhmes Erklärung über Vertrauensverschiebung ist ein valider Teilaspekt, aber Verschwörungsdenken hat multiple Ursachen: Bedürfnis nach Kontrolle, epistemische Verunsicherung, narzisstische Motive, systematisches Misstrauen. Quelle: [Douglas et al. (2017), Current Directions in Psychological Science](https://doi.org/10.1177/0963721417718261)
+> [!warning] Ermutigend, aber kein Selbstläufer — Schmerzfrei durch Neubewertung ([▶ 33:28](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=2008))
+> 151 Menschen mit chronischen Rückenschmerzen, im Schnitt seit zehn Jahren und eher leicht bis mittelstark. Nach vier Wochen waren mit der Therapie 66 Prozent schmerzfrei oder fast, mit einem offen als solches angekündigten Placebo 20, mit der üblichen Behandlung 10 Prozent. Ein Jahr später lag der Schmerz im Mittel bei 1,5 von 10 Punkten, in den beiden anderen Gruppen bei rund 3 ([Ashar u. a. 2022](https://doi.org/10.1001/jamapsychiatry.2021.2669), randomisierte Studie). Die Autoren nennen die Grenzen selbst: gebildete, aktive Teilnehmende, und behandelt haben Fachleute, die für diese Methode stehen. Mehrere Beteiligte verdienen mit der Methode Geld. Eine Nachbeobachtung über fünf Jahre gibt es ([Ashar u. a. 2025](https://doi.org/10.1001/jamapsychiatry.2025.1844), wir konnten nur die Kurzfassung lesen). Eine Folgestudie mit gemischteren Teilnehmenden war im März 2026 noch nicht veröffentlicht ([University of Colorado](https://news.cuanschutz.edu/news-stories/pain-reprocessing-therapy-reduces-chronic-back-pain-for-years-study-finds)); eine Bestätigung durch unabhängige Forscher haben wir nicht gefunden.
 
-> [!warning] Vereinfacht — Axon-Wachstum durch LSD
-> Böhme erwähnt Axon-/Dendritenwachstum nach 24h LSD. Die Studie (Ly et al., 2018) zeigte erhöhte Dendritogenese und Synaptogenese in Zellkulturen und bei Drosophila — aber *in vitro/in vivo* bei Tieren, nicht direkt am Menschen belegt. Quelle: [Ly et al. (2018), Cell Reports](https://doi.org/10.1016/j.celrep.2018.05.022)
+> [!warning] Ein Teil der Erklärung — Verschwörungsdenken und Vertrauen ([▶ 28:56](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=1736))
+> Die Forschung nennt drei Bündel von Motiven: verstehen wollen, sich sicher fühlen wollen, und ein gutes Bild von sich und der eigenen Gruppe behalten ([Douglas u. a. 2017](https://doi.org/10.1177/0963721417718261), Übersichtsarbeit, Zusammenfassung gelesen). Böhmes „das ist meine Gruppe“ trifft vor allem das dritte.
+
+> [!warning] Verwechselte Reihenfolge — Alkohol als „vielleicht der größte Einfluss“ auf das Krebsrisiko ([▶ 42:35](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=2555))
+> Alkohol erhöht das Risiko, das stimmt. Mehr Fälle gehen aber auf das Rauchen zurück. In den USA waren es 2019 rund 19 Prozent aller Krebserkrankungen, beim Übergewicht 7,6 und beim Alkohol 5,4 Prozent ([Islami u. a. 2024](https://doi.org/10.3322/caac.21858), Modellrechnung, Zusammenfassung gelesen).
+
+> [!success] Bestätigt — Stimmungen stecken über Facebook an ([▶ 45:39](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=2739))
+> Ein Regentag senkte die Zahl der positiven Posts um 1,19 Prozent und hob die der negativen um 1,16 Prozent, und das setzte sich bei Freunden in trockenen Städten fort. Jeder zusätzliche positive Post zog 1,75 weitere bei Freunden nach sich, jeder negative 1,29 ([Coviello u. a. 2014](https://doi.org/10.1371/journal.pone.0090315)). Gemessen wurden Worte, keine Gefühle; auch Böhme sagt dieses „wenn“ dazu ([▶ 46:25](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=2785)).
+
+> [!warning] Nicht nur in Zürich — „Einen einzigen Bereich“ in Europa, an der ETH ([▶ 55:36](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=3336))
+> Scobel sagt „glaube ich“ dazu. Streng geregelt war und ist die Forschung, verboten war sie nicht überall. Eine Gruppe am Imperial College London veröffentlichte schon 2016 eine Psilocybin-Studie mit zwölf depressiven Patienten ([Carhart-Harris u. a. 2016](https://doi.org/10.1016/S2215-0366(16)30065-7)).
+
+> [!warning] An Zellen und Tieren gezeigt — LSD und neue Nervenverbindungen (Scobel, [▶ 59:24](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=3564))
+> In der bekanntesten Studie wuchsen Nervenzellen von Ratten in der Kulturschale mehr Fortsätze und Kontaktstellen, wenn sie 24 Stunden mit LSD oder verwandten Stoffen behandelt wurden, dazu kamen Versuche an Fliegenlarven und, mit dem Stoff DMT, an lebenden Ratten ([Ly u. a. 2018](https://doi.org/10.1016/j.celrep.2018.05.022)). Am Menschen hat sie das nicht gezeigt, und „zwei, drei Stunden“ haben wir darin nicht gefunden.
+
+> [!warning] Gemischt — Psilocybin gegen schwer behandelbare Depression ([▶ 56:21](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=3381))
+> In den beiden Zulassungsstudien der Firma Compass schnitt Psilocybin nach sechs Wochen im Mittel um 3,6 und 3,8 Punkte besser ab als die Vergleichsgruppe, auf einer Skala bis 60. Damit erreichten beide ihr Hauptziel, der Abstand ist aber nicht groß. Die US-Behörde FDA will bis zum 4. Juli 2027 über die Zulassung entscheiden ([Psychiatric Times, 23.12.2026](https://www.psychiatrictimes.com/view/fda-accepts-comp360-psilocybin-nda-for-treatment-resistant-depression)). In der EPISODE-Studie, einer kleineren, überwiegend in Deutschland, sprachen 17 Prozent auf die volle Dosis an, mit dem Scheinmedikament knapp 11. Das Hauptziel war damit verfehlt; andere Messwerte sprachen für den Wirkstoff. Es gab auch schwere Nebenwirkungen ([Mertens u. a. 2026](https://doi.org/10.1001/jamapsychiatry.2026.0132), Zusammenfassung gelesen).
+
+> [!info] Korrekturen
+> 31.12.2026: Die Note vom Mai 2026 ist am Gespräch entlang neu geschrieben. Mehrere Gedanken hatten wir Rebecca Böhme zugeschrieben, die Gert Scobel ausspricht: die Kritik an der „McMindfulness“, den Satz über LSD und neue Nervenverbindungen, die Folgerung aus dem Milchshake, die Wirklichkeit, die uns eines Irrtums überführt. Den Forscher Anil Seth nennt im Gespräch niemand. Im Faktencheck stand, negative Posts steckten an; laut Studie tun es beide, die positiven stärker. Die Schmerztherapie hatten wir als „simple Intervention“ beschrieben, es sind neun Termine. Einige Zitate waren zusammengezogen, jetzt stehen sie im Wortlaut. Neu sind Ghana, Schweden, die Anorexie von innen und der Stand der Forschung Ende 2026.
 
 ---
 
@@ -182,98 +236,48 @@ Gleichzeitig vorsichtiger Optimismus: Böhme beobachtet auf Reisen Menschen die 
 
 *Aus der Video-Beschreibung:*
 
-- [Human Touch: Warum körperliche Nähe so wichtig ist](https://kurzelinks.de/nw2i) — Böhmes erstes populärwissenschaftliches Buch (C.H. Beck)
-- [Resilienz: Die psychische Widerstandskraft](https://kurzelinks.de/bwzr) — Böhmes zweites Buch (C.H. Beck)
-- [The Power of the Mind: Was die Kraft unseres Denkens bewirken kann](https://kurzelinks.de/hqrl) — Das im Gespräch diskutierte aktuelle Buch (C.H. Beck)
+- [Human Touch: Warum körperliche Nähe so wichtig ist](https://kurzelinks.de/nw2i) (C.H. Beck, 2019)
+- [Resilienz: Die psychische Widerstandskraft](https://kurzelinks.de/bwzr) (C.H. Beck, 2019)
+- [The Power of the Mind: Was die Kraft unseres Denkens bewirken kann](https://kurzelinks.de/hqrl) (C.H. Beck, 2026)
 
-*Im Gespräch erwähnte Konzepte und Personen:*
+*Im Gespräch erwähnt:*
 
-- Karl Friston — *Free Energy Principle* und *Predictive Processing*
-- Daniel Kahneman & Amos Tversky — Kognitive Verzerrungen, Biases
-- Susan Sontag — *Krankheit als Metapher* (Kritik an Schuldzuweisung an Kranke)
-- Viktor Frankl (Zuschreibung unsicher) — „Zwischen Reiz und Reaktion liegt ein Raum"
-- REBUS-Hypothese — Carhart-Harris & Friston (2019): Relaxed Beliefs Under Psychedelics
+- Ryushun Kusanagi, *Die Kunst, nicht auf alles zu reagieren* (von Scobel erwähnt, [▶ 60:09](https://www.youtube.com/watch?v=LAUaLHbgTCo&t=3609))
+- Susan Sontag, *Krankheit als Metapher*
+- Daniel Kahneman und Amos Tversky über verzerrte Urteile
 
 ---
 
 ## Verbindungen
 
-### → [[Zeitgeist/republica26 — Social-Media-Verbot fuer Kinder]]
+- [[Albert Moukheiber — Mein Hirn und ich]] — Moukheiber zeigt, wie viel unser Gehirn ergänzt und abkürzt. Böhme fragt weiter, was sich daran ändern lässt und wo das aufhört.
+- [[Claus-Christian Carbon — Wahrnehmung und Wirklichkeit]] — „Die Außenwelt selber konstruierst du selber“, sagt der Psychologe. Böhme legt das Gewicht auf die Welt, mit der unsere Sinne gewachsen sind. Es ist eher ein Unterschied der Betonung als ein Widerspruch.
+- [[Markus Gabriel — Was ist Realitaet]] — Auch der Philosoph will den radikalen Konstruktivismus nicht. Er argumentiert philosophisch, Böhme mit der Evolution; nebeneinandergestellt haben wir sie.
+- [[Geistesblitz/Ulrich Ott — Meditation und das Ich#Ein Gehirn, das vorhersagt|Ulrich Ott — Meditation und das Ich]] — Im selben Format erklärt der Meditationsforscher, warum sich das vorhersagende Gehirn gegen die Gegenwart sträubt. Sein Bild vom Ego-Tunnel, das er sich bei Thomas Metzinger leiht, steht der Halluzinations-These näher, so unsere Einordnung.
+- [[Juergen Kornmeier — Grenzgebiete der Psychologie|Jürgen Kornmeier — Grenzgebiete der Psychologie]] — Sein Torwart, der den Ball nie in Echtzeit sehen könnte, ist das vorhersagende Gehirn in einem Bild. Zu Drogen sagt er, dort falle der Wirklichkeitscheck aus. Bei Böhme heißt dieser Check: hingehen und anfassen.
+- [[Wolfram Schultz — Dopamin mehr als ein Glueckshormon]] — Schultz hat gemessen, was geschieht, wenn eine Erwartung nicht stimmt: Dopaminzellen melden den Unterschied. Böhmes rote Eilmeldungen könnten die schnelle erste Antwort treffen, mit der diese Zellen auf alles Plötzliche reagieren (so unsere Einordnung).
+- [[Geistesblitz/Barbara Tversky — Denken beginnt nicht im Kopf]] — Beim Milchshake wirkt eine Vorstellung auf den Körper, bei Tversky hilft der Körper beim Denken, etwa mit Gesten. Dass beides zusammengehört, ist unsere Brücke.
+- [[Geistesblitz/Giulia Enders — Koerper als Verbuendeter|Giulia Enders — Körper als Verbündeter]] — Was wir einem Ding an Wert zuschreiben, einer selbst gezüchteten Zwiebel zum Beispiel, macht das Gefühl der Belohnung stärker, erzählt Enders. Das liegt nah am Etikett auf dem Milchshake.
+- [[Zeitgeist/Mai Thi Nguyen-Kim und Maja Goepel — Missverstehen Sie mich richtig#Die grüne Erdbeermilch|Mai Thi Nguyen-Kim und Maja Göpel — Missverstehen Sie mich richtig]] — Das Gegenstück zum Milchshake: eine grün gefärbte Erdbeermilch, die der Körper nach einer Transplantation mit dem Medikament verknüpft hat.
+- [[Geistesblitz/Cornelia Mooslechner-Bruell — Gelassenheit mit der Stoa#Die Lücke|Cornelia Mooslechner-Brüll — Gelassenheit üben mit der Stoa]] — Der Raum zwischen Reiz und Reaktion ist eine alte Übung. Schon Epiktet und Seneca raten, das Urteil aufzuschieben.
+- [[Matthieu Ricard — Glück, Mitgefühl und die Transformation des Geistes]] — Der buddhistische Mönch steht für das lange Üben, das Scobel gegen die schnellen Häppchen setzt.
+- [[Geistesblitz/Gert Scobel — Zuckersteuer, Nudging und die Frage der Schuld|Gert Scobel — Zuckersteuer, Nudging und die Frage der Schuld]] — Den Vergleich mit dem Fußabdruck, den er hier zieht, hat Scobel später zu einem ganzen Essay ausgebaut.
+- [[Geistesblitz/Jutta Roosen — Wie wirksam sind Zuckersteuer und Co]] — Aufklärung braucht Kraft, und eine verlockende Umgebung zehrt daran, sagt die Konsumforscherin. Auch Böhme will Bildung und Regeln zusammen.
+- [[Anna-Verena Nosthoff — Kybernetik und die Macht der Tech-Eliten (scobel)]] — Böhme will die Techkonzerne besser regulieren, Scobel weiß gerade nicht, wie. Nosthoff hält konkrete Regeln für möglich.
+- [[Zeitgeist/republica26 — Social-Media-Verbot fuer Kinder]] — Böhme erklärt ihren Kindern, was das Blinken will. Auf dem Podium geht es darum, ob das reicht oder ob es ein Verbot braucht.
+- [[Liya Yu — Neuropolitik und die Grenzen der Moral]] — „Das ist meine Gruppe“, sagt Böhmes Gehirn. Yu untersucht, was es mit denen macht, die nicht dazugehören. Die Brücke ist von uns.
+- [[Geistesblitz/ARTE 42 — Steuern Gefuehle den Finanzmarkt|ARTE 42 — Steuern Gefühle den Finanzmarkt?]] — Festhalten wider besseres Wissen und ansteckende Stimmung, diesmal an der Börse.
+- [[Gefangene des Systems — Elitenerziehung und die Verrohung der Macht]] — Luc nimmt dort Böhmes Vorhersagemaschine als Bild dafür, warum fest Geglaubtes so schwer weicht, und schreibt dazu, dass es ein Bild ist.
+- [[Architekten des Lebendigen — Systeme die dem Leben dienen]] — Luc überträgt das Neubewerten auf eine Gesellschaft in Schockstarre. Bei Böhme geht es um Schmerzen, der Schritt weiter ist unserer.
+- [[Das unsichtbare Netzwerk — Die Macht in Dir]] — Auch dort beginnt etwas in dem kleinen Raum, bevor man reagiert.
 
-Böhmes Predictive-Processing-Rahmen (das Gehirn als Vorhersagemaschine, Aufmerksamkeitsextraktion durch Neuigkeit) gibt dem re:publica 26-Panel über das Social-Media-Verbot sein neurobiologisches Fundament: Paschkes Argument, dass Kinder besonders vulnerable Nutzer sind, beruht auf demselben Mechanismus — der unreife Präfrontalkortex kann die Vorhersagefehler nicht kompensieren, die Push-Notifications und Algorithmen gezielt erzeugen.
+---
 
-### → [[Albert Moukheiber — Mein Hirn und ich]]
+## Weiterdenken
 
-Direkte thematische Überschneidung: Moukheiber beschreibt dasselbe Grundprinzip — das Gehirn rekonstruiert Wirklichkeit statt sie abzubilden, kognitive Verzerrungen als evolutionäre Anpassungen. Böhme ergänzt die neurowissenschaftliche Mechanik (bayesianische Vorhersage, Präfrontalkortex) und die Interventionsmöglichkeiten (Reappraisal, Meditation).
-
-### → [[Markus Gabriel — Was ist Realitaet]]
-
-Gabriel vertritt philosophischen Sinnesrealismus — wir *haben* Zugang zur Wirklichkeit. Böhme stützt das neurowissenschaftlich: Evolution hat unsere Sinne auf reale Interaktion mit der Umwelt optimiert. Beide distanzieren sich vom radikalen Konstruktivismus, Gabriel philosophisch, Böhme empirisch.
-
-### → [[Matthieu Ricard — Glück, Mitgefühl und die Transformation des Geistes]]
-
-Ricard verkörpert die kontemplative Seite dessen, was Böhme neurowissenschaftlich beschreibt: Mentales Training verändert messbar neuronale Strukturen. Böhmes Warnung vor McMindfulness trifft sich mit Ricards Betonung, dass echte Transformation langfristiges Üben erfordert — nicht Quick-Fix-Apps.
-
-### → [[Liya Yu — Neuropolitik und die Grenzen der Moral]]
-
-Beide arbeiten an der Schnittstelle Neurowissenschaft/Politik. Yu zeigt, warum Moraldiskurs in polarisierten Gesellschaften scheitert; Böhme erklärt den Mechanismus dahinter — festgefahrene Vorhersagemodelle und Vertrauensverschiebung hin zu In-Groups.
-
-### → [[Claus-Christian Carbon — Wahrnehmung und Wirklichkeit]]
-
-Direkte Gegenposition: Carbon vertritt einen stärkeren Konstruktivismus — die Augen seien nur „ein wichtiger Eintritt“, „die Außenwelt selber konstruierst du selber“. Böhme setzt dagegen und betont die evolutionäre Anpassung unserer Sinne *an* die Realität. Die Spannung ist produktiv: Carbon zeigt, *wie viel* konstruiert wird; Böhme zeigt, dass diese Konstruktion dennoch auf realer Interaktion basiert.
-
-### → [[Anna-Verena Nosthoff — Kybernetik und die Macht der Tech-Eliten (scobel)]]
-
-Böhmes Forderung nach Regulierung der Techkonzerne trifft auf Nosthoffs Analyse der kybernetischen Herrschaftsideologie. Beide sehen das Problem nicht nur im individuellen Verhalten, sondern in den Geschäftsmodellen, die Aufmerksamkeitsextraktion maximieren.
-
-### → [[Gefangene des Systems — Elitenerziehung und die Verrohung der Macht]]
-
-Böhmes predictive coding erklärt neurobiologisch, warum Bourdieus Habitus so hartnäckig ist: Früheste Vorhersagen werden zu neuronaler Architektur. Die Gefangenen sind nicht nur soziologisch gefangen (Bourdieu) — ihr Gehirn *prognostiziert* Verletzlichkeit als Gefahr und bestätigt die Prognose immer wieder selbst.
-
-### → [[Architekten des Lebendigen — Systeme die dem Leben dienen]]
-
-Luc überträgt dort das Neubewerten auf die Schockstarre: Bauen kann erst, wer den Raum zwischen Reiz und Reaktion geöffnet hat. Böhme zeigt es an chronischen Schmerzen, der Schritt zur Gesellschaft ist unsere Übertragung.
-
-### → [[Das unsichtbare Netzwerk — Die Macht in Dir]]
-
-Das Netzwerk-Essay als Praxisform von Böhmes Theorie: Jede aufrichtige Begegnung aktualisiert die Vorhersage des Gegenübers positiv (Prediction Error). Das ist Reappraisal im Sozialen — nicht am Kissen trainiert, sondern in der Begegnung. Die Myzel-Metapher als Bild für das, was neurowissenschaftlich messbar ist.
-
-### → [[Geistesblitz/Barbara Tversky — Denken beginnt nicht im Kopf]]
-
-Die Milkshake-Studie, die Böhme erzählt, und Tverskys Embodied Cognition treffen sich im selben Befund: Der Körper ist nicht passiver Empfänger, sondern aktiver Mitgestalter von Wahrnehmung und Kognition. Böhme zeigt, wie mentale Modelle den Körper physisch verändern (Ghrelin-Spiegel). Tversky zeigt, wie der Körper das Denken erst ermöglicht (Gesten, Deprivations-Experiment). Zwei-Wege-Kanal, beide Richtungen empirisch belegt.
-
-### → [[Wolfram Schultz — Dopamin mehr als ein Glueckshormon]]
-
-Böhme zeigt, wie Erwartung bis in den Körper wirkt; Schultz hat gemessen, was geschieht, wenn eine Erwartung nicht stimmt: Dopaminzellen melden den Unterschied, und das Gehirn lernt daraus. Böhmes rote Eilmeldungen könnten außerdem die schnelle erste Antwort treffen, mit der diese Zellen auf alles reagieren, was plötzlich auftaucht (so unsere Einordnung).
-
-### → [[Juergen Kornmeier — Grenzgebiete der Psychologie|Jürgen Kornmeier — Grenzgebiete der Psychologie]]
-
-Kornmeier teilt Böhmes Predictive-Processing-Rahmen bis ins Detail — der Torwart, der den Ball nie in Echtzeit verarbeiten könnte, ist ihr bayesianisches Gehirn in einem Bild. Und ihre Grenzziehung teilt er auch: Psychedelika setzen für ihn nur den Plausibilitätscheck außer Kraft, sie öffnen kein Fenster zur wahren Welt. Die Spannung liegt woanders: Böhmes Realitätsanker ist die aktive Interaktion — hingehen, anfassen, überprüfen. Kornmeiers Institut erforscht Phänomene, die sich genau dieser Prüfung entziehen, und er hält das aus, ohne die Prüfung aufzugeben.
-
-### → [[Geistesblitz/Jutta Roosen — Wie wirksam sind Zuckersteuer und Co]]
-
-Roosen zieht aus der Konsumforschung denselben Schluss wie Böhme aus der Hirnforschung: Aufklärung braucht Ressourcen, die eine verlockende Umgebung aufzehrt. Darum gehören Bildung und weniger Verlockung zusammen.
-
-### → [[Geistesblitz/Gert Scobel — Zuckersteuer, Nudging und die Frage der Schuld|Gert Scobel — Zuckersteuer, Nudging und die Frage der Schuld]]
-
-Die Parallele zum Fußabdruck, die Scobel hier im Gespräch andeutet, baut er später zu einem ganzen Essay aus; Böhmes „kein Entweder-Oder“ bekommt dort die Gegenposition und deren Grenze in den Daten.
-
-### → [[Geistesblitz/ARTE 42 — Steuern Gefuehle den Finanzmarkt|ARTE 42 — Steuern Gefühle den Finanzmarkt?]]
-
-Was Böhme an Überzeugungen zeigt, beschreibt der ARTE-Film als „paradoxes Festhalten" an der Börse: Selbst kluge Anleger klammern sich an eine Position, obwohl sie wissen, dass es absurd ist. Die emotionale Ansteckung ist dort der Stoff, aus dem Blasen und Paniken sind.
-
-### → [[Geistesblitz/Giulia Enders — Koerper als Verbuendeter|Giulia Enders — Körper als Verbündeter]]
-
-Was Böhme am Milchshake zeigt, beschreibt Giulia Enders beim Belohnen: Was das bewusste Denken einem Ding an Wert zuschreibt, einer selbst gezüchteten Zwiebel, zwei Stücken dunkler Schokolade, macht das Gefühl stärker. Böhmes Frage, wo die Macht der Gedanken endet, lässt sich an Enders' Verhandlungen mit sich selbst stellen.
-
-### → [[Geistesblitz/Ulrich Ott — Meditation und das Ich#Ein Gehirn, das vorhersagt|Ulrich Ott — Meditation und das Ich]]
-
-Im selben Format erklärt der Meditationsforscher Ulrich Ott, warum sich das vorhersagende Gehirn gegen die Gegenwart sträubt, und leiht sich dafür Metzingers Ego-Tunnel. Das Bild steht der Halluzinations-These näher, von der Böhme sich abgrenzt, so unsere Einordnung. Den Raum zwischen Reiz und Reaktion sucht auch er, auf seiner zweiten Stufe aber als plötzliche Einsicht.
-
-### → [[Zeitgeist/Mai Thi Nguyen-Kim und Maja Goepel — Missverstehen Sie mich richtig#Die grüne Erdbeermilch|Mai Thi Nguyen-Kim und Maja Göpel — Missverstehen Sie mich richtig]]
-
-Mai Thi Nguyen-Kim erzählt das Gegenstück zum Milchshake: eine grün gefärbte Erdbeermilch, die der Körper nach einer Organtransplantation mit dem Medikament verknüpft hat.
-
-### → [[Geistesblitz/Cornelia Mooslechner-Bruell — Gelassenheit mit der Stoa#Die Lücke|Cornelia Mooslechner-Brüll — Gelassenheit üben mit der Stoa]]
-
-Der Raum zwischen Reiz und Reaktion ist eine alte Übung. Schon Epiktet und Seneca raten, das Urteil aufzuschieben, und Mooslechner-Brüll führt es an einem Auto vor, das dreißig fährt, wo fünfzig erlaubt sind.
+> [!question] Was Sokrates vielleicht gefragt hätte
+> - Die Sinne sind mit der Welt gewachsen, sagt Böhme, darum zeigen sie sie uns. *Gilt das auch für eine Welt aus Bildschirmen, für die sie nie gemacht wurden?*
+> - Ein Etikett kann den Hunger dämpfen, ein Satz den Schmerz. *Wer darf dann die Etiketten schreiben, und muss er dabei die Wahrheit sagen?*
+> - Wer krank ist, soll nicht schuld sein. Wer unzufrieden ist, soll nicht warten. *Wo genau verläuft die Grenze zwischen ermutigen und verantwortlich machen?*
+> - Wenn auch gute Posts anstecken, sogar stärker: *warum fühlt sich das Netz dann nicht so an?*
+> - Welche meiner Überzeugungen hat zuletzt eine Fledermaus gesehen?

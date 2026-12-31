@@ -1163,7 +1163,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Paul Heck|Paul Heck]]** — Islamwissenschaftler (Georgetown, römisch-katholisch); Skeptizismus im klassischen Islam, politische Theologie, religiöser Pluralismus — Religion als etwas Größeres als Identität, „Epistemologie der Freundschaft“
 
-**[[DenkerVita/Paul Lance|Paul Lance]]** — Amerikanischer Aktivist; Trump als Faschismus-Muster, Apathie als Enabler, Ex-Republikaner, Perspektive aus dem amerikanischen Innenleben
+**[[DenkerVita/Paul Lance|Paul Lance]]** — Amerikanischer Videomacher („PaulForEquality“), bis 2016 Republikaner; gegen Rassismus, Trump und das Schweigen derer, die es besser wissen
 
 **[[DenkerVita/Pascal Kaufmann|Pascal Kaufmann]]** — Neurowissenschaftler & Unternehmer (Schweiz); Mitgründer von Starmind (2010), Lab42 (2022) und AlpineAI (2023, SwissGPT), Gründer der Mindfire-Stiftung (2017); will den „Brain Code“ knacken und hält Vertrauen für das, was KI-Modelle noch unterscheidet
 
@@ -1231,7 +1231,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Tobias Rüther|Tobias Rüther]]** — Suchtmediziner, Leiter der Tabakambulanz am LMU Klinikum München; Sucht als Krankheit nicht Willensschwäche, „das Problem dahinter", Motivation statt Abschreckung, Warnung vor designten Vape-Einsteigerprodukten
 
-**[[DenkerVita/Rebecca Boehme|Rebecca Böhme]]** — Neurowissenschaftlerin, Assistenzprofessorin Universität Linköping; Gehirn als bayesianische Vorhersagemaschine, Sprache als neuronaler Schalter, Freiheit trainierbar
+**[[DenkerVita/Rebecca Boehme|Rebecca Böhme]]** — Neurowissenschaftlerin, Associate Professor an der Universität Linköping; Berührung und leibliches Selbst, Gehirn als Vorhersagemaschine, Raum zwischen Reiz und Reaktion
 
 **[[DenkerVita/Stefan Reinecke|Stefan Reinecke]]** — Journalist im Parlamentsbüro der taz für SPD und Linkspartei, Biograf von Otto Schily und Hans-Christian Ströbele; traut Linken Siege zu, wenn Zukunftsbild und Umsetzbarkeit zusammenkommen
 

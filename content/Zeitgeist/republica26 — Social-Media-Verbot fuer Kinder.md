@@ -247,7 +247,7 @@ Paschke erklärt, warum unvorhersehbare Belohnung bindet: Das einundzwanzigste V
 
 ### → [[Geistesblitz/Rebecca Boehme — So trickst du dein Gehirn aus]]
 
-Böhmes Predictive Processing (das Gehirn als Vorhersagemaschine, Aufmerksamkeitsextraktion durch Neuigkeit) erklärt neurobiologisch, was Paschke klinisch beobachtet: Jugendliche können die Kontrolle nicht zurückgewinnen, weil das Design der Plattformen aktiv gegen ihre Vorhersagemodelle arbeitet. Böhmes "Trick" — rote Eilmeldungen, Push-Notifications — ist bei Kindern durch den unreifen Präfrontalkortex noch wirksamer als bei Erwachsenen.
+Die Neurowissenschaftlerin Böhme beschreibt, wie rote Eilmeldungen, Klingeln und blinkende Symbole die Aufmerksamkeit fortziehen und den Raum zwischen Reiz und Reaktion schrumpfen lassen. Ihren Kindern erklärt sie, was das Handy da mit ihnen macht, und sie will die Techkonzerne regulieren. Ein Verbot für Kinder ist in dem Gespräch kein Thema.
 
 ### → [[Denker/Renee DiResta — Invisible Rulers]]
 

@@ -262,7 +262,7 @@ Moukheiber beschreibt das Gehirn als Rekonstruktionsmaschine mit A-priori-Annahm
 
 ### → [[Geistesblitz/Rebecca Boehme — So trickst du dein Gehirn aus]]
 
-Die Milkshake-Studie, die Böhme erzählt (Crum et al. 2011), ist ein direkter empirischer Beleg für Tverskys These: Erwartung und Sprache verändern nicht nur die Wahrnehmung, sondern den Körper selbst — der Ghrelin-Spiegel folgt dem mentalen Modell, nicht dem physischen Reiz. Beide beschreiben denselben Zwei-Wege-Kanal zwischen Körper und Kognition, Böhme allerdings aus der Interventions-Perspektive.
+Die Milkshake-Studie, die Böhme erzählt (Crum et al. 2011, 46 Teilnehmende), geht den Weg andersherum als Tversky: Dort wirkt eine Erwartung auf den Körper, der Spiegel des Hungerhormons Ghrelin folgte dem Etikett. Bei Tversky hilft der Körper beim Denken. Dass beides zusammengehört, ist unsere Brücke.
 
 ### → [[Vipassana/Vipassana — Anatta]]
 

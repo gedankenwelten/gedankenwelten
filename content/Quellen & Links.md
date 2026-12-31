@@ -6948,6 +6948,8 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Vortrag / Video** | [So trickst du dein Gehirn aus – scobel im Gespräch: Mit Rebecca Böhme](https://www.youtube.com/watch?v=LAUaLHbgTCo) |
 | **Notiz** | [[Rebecca Boehme — So trickst du dein Gehirn aus]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Boehme_Gehirn_austricksen_Transkript.txt` |
+| **Sprecher** | `Gedankenwelten/Transkripte/Boehme_Gehirn_austricksen_Sprecher.txt` |
+| **Vita** | [[DenkerVita/Rebecca Boehme]] |
 
 ## taz Reingehen — ICE-Razzia Hyundai / Ein Jahr Schwarz-Rot
 

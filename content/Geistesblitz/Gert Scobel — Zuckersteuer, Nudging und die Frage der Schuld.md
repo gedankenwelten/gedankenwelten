@@ -341,7 +341,7 @@ Christoph Möllers sagt in einem Satz, was Scobels dritter Denkfehler ausführt:
 
 ### → [[Geistesblitz/Rebecca Boehme — So trickst du dein Gehirn aus#Politische vs. individuelle Verantwortung — kein Entweder-Oder|Rebecca Böhme — Politische vs. individuelle Verantwortung]]
 
-Die stärkste Gegenstimme kommt aus Scobels eigener Sendung. Im Gespräch mit der Neurowissenschaftlerin zieht er schon die Parallele zum Fußabdruck, und Böhme hält dagegen: Regulierung ja, aber der Einzelne kann nicht warten, bis die Politik handelt, und Selbstwirksamkeit im Kleinen ist eine Form von Würde. Die Langzeitdaten der Nachbesprechung stützen eher sie als die zugespitzte Fassung des Essays.
+Die stärkste Gegenstimme kommt aus Scobels eigener Sendung. Im Gespräch mit der Neurowissenschaftlerin zieht er schon die Parallele zum Fußabdruck, und Böhme hält dagegen: Regulierung ja, aber der Einzelne kann nicht warten, bis die Politik handelt, und wer im Kleinen etwas ändert, gewinnt Selbstachtung zurück. Die Langzeitdaten der Nachbesprechung stützen eher sie als die zugespitzte Fassung des Essays.
 
 ---
 

@@ -22,6 +22,30 @@ Die Gedankenwelten (luc)
 
 *Alles fließt — auch eine Gedankenwelt. Hier sammelt sich, was zuletzt entstanden ist.*
 
+### Geistesblitz
+
+> **31.12.** — [[Geistesblitz/Rebecca Boehme — So trickst du dein Gehirn aus|Rebecca Böhme — So trickst du dein Gehirn aus]]
+>
+> Derselbe Milchshake macht unterschiedlich satt, je nachdem, was man über ihn glaubt. Rebecca Böhme erklärt das Gehirn als Vorhersagemaschine – und wo die Macht der Gedanken endet.
+
+> **30.12.** — [[Geistesblitz/Gerd Gigerenzer — Bauchentscheidungen|Gerd Gigerenzer — Bauchentscheidungen]]
+>
+> Manchmal weiß man etwas und weiß nicht, woher. Der Psychologe Gerd Gigerenzer nennt das Intelligenz. Sein Gegenspieler Daniel Kahneman fragt, woran man merkt, dass es stimmt.
+
+> **30.12.** — [[Geistesblitz/Gabriel Vignoli — Als Kuba das Geld abschaffen wollte|Als Kuba das Geld abschaffen wollte]]
+>
+> Ein Wochenende, und das alte Geld war wertlos. Sieben Jahre später wollte Fidel Castro das Geld ganz loswerden. Gabriel Vignoli erzählt, was in Kuba geschah, als Arbeit und Lohn sich trennen sollten.
+
+> **30.12.** — [[Geistesblitz/Benjamin Nathans — Auf den Erfolg unserer hoffnungslosen Sache|Benjamin Nathans — Auf den Erfolg unserer hoffnungslosen Sache]]
+>
+> Acht Menschen setzten sich 1968 auf den Roten Platz und wussten, dass es nichts ändern würde. Warum tut man das? Weil in einem Land, das jedes Schweigen als Ja zählt, auch Schweigen lügt.
+
+> **30.12.** — [[Geistesblitz/Armin Nassehi — Entscheiden unter Unsicherheit|Armin Nassehi — Entscheiden unter Unsicherheit]]
+>
+> Wer den Weg kennt, muss nicht entscheiden. Der Soziologe Armin Nassehi zeigt, wie eine Gesellschaft handelt, obwohl niemand weiß, was kommt, und warum sie das meist nicht merkt.
+
+> → *28 weitere in* [[Geistesblitz]]
+
 ### Panorama
 
 > **31.12.** — [[Panorama/Wie teilt man eine endliche Welt|Wie teilt man eine endliche Welt?]]
@@ -99,30 +123,6 @@ Die Gedankenwelten (luc)
 > Keinen Tag habe er erlebt, an dem seine Würde nicht angetastet wurde, sagt Michel Friedman dem früheren Präsidenten des Verfassungsgerichts. Was ist ein Versprechen wert, das nicht gehalten wird?
 
 > → *40 weitere in* [[Denker]]
-
-### Geistesblitz
-
-> **30.12.** — [[Geistesblitz/Gerd Gigerenzer — Bauchentscheidungen|Gerd Gigerenzer — Bauchentscheidungen]]
->
-> Manchmal weiß man etwas und weiß nicht, woher. Der Psychologe Gerd Gigerenzer nennt das Intelligenz. Sein Gegenspieler Daniel Kahneman fragt, woran man merkt, dass es stimmt.
-
-> **30.12.** — [[Geistesblitz/Gabriel Vignoli — Als Kuba das Geld abschaffen wollte|Als Kuba das Geld abschaffen wollte]]
->
-> Ein Wochenende, und das alte Geld war wertlos. Sieben Jahre später wollte Fidel Castro das Geld ganz loswerden. Gabriel Vignoli erzählt, was in Kuba geschah, als Arbeit und Lohn sich trennen sollten.
-
-> **30.12.** — [[Geistesblitz/Benjamin Nathans — Auf den Erfolg unserer hoffnungslosen Sache|Benjamin Nathans — Auf den Erfolg unserer hoffnungslosen Sache]]
->
-> Acht Menschen setzten sich 1968 auf den Roten Platz und wussten, dass es nichts ändern würde. Warum tut man das? Weil in einem Land, das jedes Schweigen als Ja zählt, auch Schweigen lügt.
-
-> **30.12.** — [[Geistesblitz/Armin Nassehi — Entscheiden unter Unsicherheit|Armin Nassehi — Entscheiden unter Unsicherheit]]
->
-> Wer den Weg kennt, muss nicht entscheiden. Der Soziologe Armin Nassehi zeigt, wie eine Gesellschaft handelt, obwohl niemand weiß, was kommt, und warum sie das meist nicht merkt.
-
-> **30.12.** — [[Geistesblitz/Johannes Huebner — Wer nichts behauptet|Johannes Hübner — Wer nichts behauptet]]
->
-> Nimm die Stoiker beim Wort, und du darfst kein Urteil mehr fällen. Wie Arkesilaos vor 2.300 Jahren aus der strengsten Lehre vom Wissen die Skepsis machte und trotzdem zu leben verstand.
-
-> → *27 weitere in* [[Geistesblitz]]
 
 ### Kultur
 

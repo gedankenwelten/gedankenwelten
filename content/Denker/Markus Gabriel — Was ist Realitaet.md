@@ -234,7 +234,7 @@ Beide bestehen auf der Realität des Denkens als irreduzibler Kraft. Gabriel: �
 
 ### → [[Rebecca Boehme — So trickst du dein Gehirn aus]]
 
-Böhme stützt Gabriels Sinnesrealismus neurowissenschaftlich: Unsere Sinne haben sich evolutionär auf reale Interaktion mit der Umwelt optimiert — Wahrnehmung ist keine „kontrollierte Halluzination". Beide distanzieren sich vom radikalen Konstruktivismus, Gabriel philosophisch, Böhme empirisch.
+Böhme kommt von der Evolution her in Gabriels Nähe: Unsere Sinne seien im Umgang mit einer wirklichen Umwelt entstanden, Wahrnehmung sei darum keine Halluzination. Beide distanzieren sich vom radikalen Konstruktivismus, die Brücke ist von uns.
 
 ### → [[Jonathan Haidt — Die moralischen Wurzeln von Liberalen und Konservativen]]
 
