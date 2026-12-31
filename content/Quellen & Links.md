@@ -6986,6 +6986,7 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | **Vortrag / Video** | [Nach Palantir & PayPal: Thiel's letzter Schritt.](https://www.youtube.com/watch?v=eDkfm_4e9EQ) |
 | **Notiz** | [[Klarsprech — Peter Thiel und ObjectionAI]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Thiel_letzter_Schritt_Transkript.txt` |
+| **Sprecher, neue Abschrift** | `Gedankenwelten/Transkripte/Thiel_letzter_Schritt_Sprecher.txt` · `Thiel_letzter_Schritt_whisper.de.vtt` |
 
 ## Michael Sterner — Energiewende-Studie und Reiche-Blockade
 

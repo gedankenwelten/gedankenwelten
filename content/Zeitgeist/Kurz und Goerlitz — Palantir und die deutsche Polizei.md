@@ -200,7 +200,7 @@ Grenzgänger Studios rekonstruiert die Unternehmensgenese (CIA-Finanzierung, Kil
 
 ### → [[Zeitgeist/Klarsprech — Peter Thiel und ObjectionAI]]
 
-Klarsprech analysiert dieselbe Palantir-Infrastruktur aus der Perspektive der Konzernideologie (Karp: "I think in domination"); während Kurz/Görlitz die Rechtslage sezieren, legt Klarsprech die dahinterliegende Absicht frei.
+Klarsprech analysiert dieselbe Palantir-Infrastruktur aus der Perspektive der Konzernideologie (Karp: "I think in domination"); Kurz und Görlitz erklären die Rechtslage, Klarsprech das Weltbild der Konzernspitze.
 
 ### → [[Zeitgeist/Anna-Verena Nosthoff — Kybernetik und die Macht der Tech-Eliten (scobel)]]
 

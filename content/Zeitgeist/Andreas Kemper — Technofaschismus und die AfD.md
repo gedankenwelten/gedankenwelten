@@ -272,7 +272,7 @@ Weidel neben Markus Krall beim AWEF: praktische Illustration der libertär-fasch
 - [[Die Neuen Zwanziger — Salon Lektueren Januar 2026]] — Dagmar Herzogs Analyse der AfD-Bildpropaganda als akademische Unterfütterung von Kempers Forschungsfeld
 - [[Tilo Jung — Erben Wirtschaft AfD-Strategie]] — Jung fordert Vergesellschaftung von KI-Monopolen — Kempers Technofaschismus-Diagnose als praktische politische Forderung
 - [[Steffen Mau — Spaltung der Gesellschaft]] — Mau liefert den soziologischen Rahmen für Kempers AfD-Analyse: die AfD als „Polarisierungsunternehmer", die gezielt Triggerpunkte abscannen und Sollbruchstellen im Diskurs eskalieren
-- [[Klarsprech — Peter Thiel und ObjectionAI]] — Klarsprech dokumentiert denselben Thiel-Nexus, den Kemper analysiert, auf der US-Seite: PayPal-Mafia, Palantir, Vance-Mentoring, ObjectionAI. Kemper beschreibt die ideologische Ebene (Technofaschismus); Klarsprech zeigt die operative Umsetzung in vier Machtdimensionen.
+- [[Klarsprech — Peter Thiel und ObjectionAI]] — Palantir ist bei Kemper ein Stichwort in einer Liste; Klarsprech erzählt die Geschichte des Geldgebers dahinter, von PayPal über Vance bis zum KI-Tribunal für Journalisten, das nach sechs Wochen wieder offline war.
 
 ### → [[Grenzgaenger Studios — Wie Peter Thiel den Westen umbauen will]]
 
@@ -280,7 +280,7 @@ Grenzgänger Studios liefert das investigative Gesamtbild zu Kempers Technofasch
 
 ### → [[Zeitgeist/Morpheus - Whistleblower mundtot machen]]
 
-Morpheus zeigt Kempers Technofaschismus als Produkt: Objection.ai ist SLAPP als Service — algorithmische Einschüchterung, die keine Massenaufmärsche braucht, sondern 2.000 Dollar und eine KI, die auf jedem Artikel Angriffspunkte findet.
+Morpheus zeigt Kempers Technofaschismus als Produkt, so unsere Lesart: Objection.ai war SLAPP als Service, eine Einschüchterung für 2.000 Dollar mit einer KI, die in jedem Artikel Angriffspunkte findet. Ende Mai 2026 ging es offline.
 
 ### → [[Zeitgeist/IT Mario - 40.000 Bundestagsreden analysiert]]
 

@@ -30,6 +30,11 @@ Quelle: [Whistleblower MUNDTOT machen (powered by AI)](https://www.youtube.com/w
 
 ---
 
+> [!note] Stand Dezember 2026
+> Das Tribunal, von dem diese Note im Präsens erzählt, ging Ende Mai 2026 offline. Im Juli kam es als Rangliste für Journalisten zurück, *The Primary*, und die vergibt Ende Dezember weiter Punkte → [[Zeitgeist/Klarsprech — Peter Thiel und ObjectionAI#Was seither geschah|Was seither geschah]].
+
+---
+
 ## Persönliche Vorbemerkung: Die Drohung ist die Strafe
 
 [▶ 0:00](https://www.youtube.com/watch?v=Pre7Smb0cSc&t=0)
@@ -240,7 +245,7 @@ Morpheus' Vorgänger-Video: systematische Bias-Tests an KI-Modellen (6.000 API-C
 
 ### → [[Zeitgeist/Klarsprech — Peter Thiel und ObjectionAI]]
 
-Komplementär-Analyse desselben Instruments: Klarsprech seziert die vier Machtdimensionen (Politik, Überwachung, Justiz, Wahrheit), in die Objection.ai als abschließendes Puzzleteil einrastet. Wo diese Note den Einschüchterungseffekt auf Journalisten und Whistleblower ins Zentrum stellt, arbeitet Klarsprech die politische Architektur dahinter heraus.
+Dasselbe Tribunal aus größerem Abstand: Klarsprech erzählt, wie Thiel zu seinem Einfluss kam, und sieht in Objection.ai das letzte Puzzleteil. Wo diese Note die Einschüchterung von Journalisten und Whistleblowern untersucht, steht dort auch, was aus dem Tribunal wurde.
 
 ### → [[Zeitgeist/Grenzgaenger Studios — Wie Peter Thiel den Westen umbauen will]]
 

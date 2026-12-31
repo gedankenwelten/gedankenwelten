@@ -194,7 +194,7 @@ Varoufakis' Stufe 10 — die Allianz zwischen Faschismus und Big Tech — ist ex
 
 ### → [[Klarsprech — Peter Thiel und ObjectionAI]]
 
-Varoufakis' „broligarchy" als eine der drei MAGA-Säulen — Klarsprech dokumentiert ihren prominentesten Vertreter und seine vier Machtdimensionen.
+Varoufakis' „broligarchy" als eine der drei MAGA-Säulen — Klarsprech porträtiert einen ihrer bekanntesten Vertreter.
 
 ### → [[Heiner Flassbeck — Deutschlands Lohn-Irrsinn]]
 

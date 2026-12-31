@@ -275,7 +275,7 @@ Das Muster ist bereits sichtbar: Unter Social-Media-Posts steht zunehmend *„@G
 
 ### → [[Klarsprech — Peter Thiel und ObjectionAI]]
 
-Direkte Ergänzung: Klarsprech analysiert Thiels ObjectionAI als KI-Waffe gegen Journalisten — ein konkretes Beispiel für die Macht-durch-Technologie-Strategie, die Grenzgänger Studios im großen Bogen nachzeichnen. Zusammen ergeben beide Notes ein Vollbild: von der Biographie über die Ideologie bis zur konkreten Anwendung.
+Dieselbe Geschichte in 37 Minuten und mit viel Spott. Dazu kommt das KI-Tribunal für Journalisten, das Thiel mitfinanzierte, und was aus ihm wurde: Nach sechs Wochen war es offline.
 
 ### → [[Koshi Politik — ICE, Palantir und der Überwachungsstaat]]
 

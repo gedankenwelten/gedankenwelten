@@ -121,7 +121,7 @@ Folgevideo: Was in der Anhörung ans Licht kommt über ICE-Verhaltensweisen.
 
 ### → [[Klarsprech — Peter Thiel und ObjectionAI]]
 
-Klarsprech zeigt den Architekten hinter Palantir: Peter Thiel und sein Gesamtsystem aus Politik (Vance), Überwachung (Palantir), Justiz und jetzt Wahrheitskontrolle (ObjectionAI). Während Koschi die Opfer von Palantirs ICE-Software dokumentiert, zeigt Klarsprech die strategische Absicht dahinter.
+Klarsprech erzählt von dem Mann, der Palantir mitgegründet hat. Koschi zeigt, was die Software im Alltag der Abschiebebehörde anrichtet. Welche Absicht dahintersteht, bleibt bei Klarsprech eine Vermutung und ist dort auch so gekennzeichnet.
 
 ### → [[Grenzgaenger Studios — Wie Peter Thiel den Westen umbauen will]]
 
